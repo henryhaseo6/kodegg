@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T00:12:54.123Z",
+ "updatedAt": "2026-12-26T00:45:19.923Z",
  "v": 1,
  "versi": 1,
  "temuan": [
@@ -32,6 +32,22 @@
      "jenis": "berubah",
      "kutipan": "NTE V1.6 \"Crimson Vows and Final Bows\" launches December 23 with new Limited S-Class Characters #Nitsa & #Ellie",
      "alasan": "Catatan bilang board Ellie mulai 13 Januari, tapi pengumuman bilang Ellie rilis bareng v1.6 pada 23 Desember."
+    }
+   ]
+  },
+  {
+   "id": "1586173842806546498",
+   "game": "pixel-zombie-arena",
+   "waktu": "2026-12-26T00:08:24.272Z",
+   "url": "https://discord.com/channels/1575633135474057227/1575638168730992710/1586173802801270969",
+   "poin": [
+    {
+     "no": "angka7.4",
+     "bagian": "Season 3: Deep Freeze",
+     "teks": "Akhir pekan terakhir: 26 Desember, dengan Season XP 2x.",
+     "jenis": "berubah",
+     "kutipan": "Now until Monday, Dec 28, 08:00 UTC",
+     "alasan": "Catatan bilang Season XP 2x hanya sampai 26 Desember, tapi pesan ini memperpanjangnya sampai Senin 28 Desember pukul 08:00 UTC."
     }
    ]
   }
@@ -572,6 +588,8 @@
   "1586105407783567434": "d04f865328a8",
   "1586105710327103630": "55b712185a57",
   "1586104886812999781": "9c56e3019d6b",
-  "1586150652621627556": "b77925ddedae"
+  "1586150652621627556": "b77925ddedae",
+  "1586173842806546498": "faadc1ad8a30",
+  "1586179010361167962": "a727a67b557e"
  }
 }

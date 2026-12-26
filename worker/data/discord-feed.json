@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T00:01:25.626Z",
+ "updatedAt": "2026-12-26T00:33:18.139Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -29,12 +29,12 @@
   "1583072703068373043": "1585945270523265164",
   "1583100724567609525": "1584285119391338707",
   "1583708059933614231": "1585954604246634549",
-  "1583710403215630387": "1586008144759492650",
+  "1583710403215630387": "1586179010361167962",
   "1583839939781599292": "1585863250707218494",
   "1584088213268594859": "1586025449321140345",
   "1584114733475438642": "1586105710327103630",
   "1584467313623699549": "1585789835866669057",
-  "1584487925129805874": "1586150652621627556",
+  "1584487925129805874": "1586173842806546498",
   "1584636479571886150": "1586096681915514894",
   "1584951581517021235": "1585998346819076188",
   "1585613661584494734": "1586019471787823148",
@@ -42,36 +42,6 @@
   "1586003492919709857": "1586064016109998173"
  },
  "pesan": [
-  {
-   "id": "1584148516220047382",
-   "waktu": "2026-12-20T09:57:27.084Z",
-   "game": "steal-an-anime-pack",
-   "platform": "roblox",
-   "server": "Steal an Anime Pack",
-   "url": "https://discord.com/channels/1563463451089571970/1563855180477374484/1584147714105409669",
-   "channelAsal": null,
-   "kode": [],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "Hey! When do you guys want the **First Above All Units Restock** today? 1️⃣ <t:1797773400:t> **(<t:1797773400:R>)** 2️⃣ <t:1797774300:t> **(<t:1797774300:R>)** 3️⃣ <t:1797776100:t> **(<t:1797776100:R>)** 4️⃣ <t:1797777000:t> **(<t:1797777000:R>)** React below to vote! || @everyon",
-   "ai": true
-  },
-  {
-   "id": "1584148574491648145",
-   "waktu": "2026-12-20T09:57:56.538Z",
-   "game": "steal-an-anime-pack",
-   "platform": "roblox",
-   "server": "Steal an Anime Pack",
-   "url": "https://discord.com/channels/1563463451089571970/1563855180477374484/1584147837644439616",
-   "channelAsal": null,
-   "kode": [],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "BRO REACTIONS ARE FLYING",
-   "ai": true
-  },
   {
    "id": "1584148610021589085",
    "waktu": "2026-12-20T09:58:49.632Z",
@@ -15590,6 +15560,47 @@
    "kode": [],
    "kandidat": [],
    "cuplikan": "In servers version 628+, you can claim Spirit Bear's Galentines quest (will be invisible if you go to an older server but still active). Also, the bug with Sun Bear's old quests causing NPCs to not give quests is fixed there."
+  },
+  {
+   "id": "1586173842806546498",
+   "waktu": "2026-12-26T00:08:33.810000+00:00",
+   "game": "pixel-zombie-arena",
+   "platform": "roblox",
+   "server": "Pixel Zombie Arena",
+   "url": "https://discord.com/channels/1575633135474057227/1575638168730992710/1586173802801270969",
+   "channelAsal": "Pixel Zombie Arena #announcements",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "@Events Ping # 🎉 Weekend Event: 2x Season XP! It's the **Season 3 Final Weekend**! You earn **2x Season XP** from every run and from quests, so it's the best time to finish your Season Pass. ⏰ Now until **Monday, Dec 28, 08:00 UTC** (<t:1798444800:f> your time) 🏁 Season 3 ends "
+  },
+  {
+   "id": "1586179010361167962",
+   "waktu": "2026-12-26T00:29:05.851000+00:00",
+   "game": "throw-an-egg-into-space",
+   "platform": "roblox",
+   "server": "Throw An Egg Into Space",
+   "url": "https://discord.com/channels/1576959632059138091/1576960617716121671/1586178994808819784",
+   "channelAsal": "Throw An Egg Into Space #「🆕」update-log",
+   "kode": [
+    {
+     "code": "YINYANG",
+     "reward": null,
+     "endsAt": null
+    },
+    {
+     "code": "110KLIKES",
+     "reward": null,
+     "endsAt": null
+    }
+   ],
+   "kandidat": [
+    {
+     "kode": "YINYANG",
+     "status": "baru"
+    }
+   ],
+   "cuplikan": "# 🐉 DRAGON UPDATE LOG 🐉 🐉 5 DRAGON WORLDS: throw into ??? and a dragon can grab your egg 🥚 30 new pets, 10 new bars, 2 new trails 👑 new king pet to earn in ???: the FAT KING DRAGON ☯️ YIN & YANG pets: rarer than dark matter, and they earn x50 🌠 STARFALL every 30 minutes: go",
+   "ai": true
   }
  ]
 }

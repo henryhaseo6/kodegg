@@ -4,7 +4,7 @@
   "roblox:fisch": {
    "nama": "Fisch",
    "slug": "fisch",
-   "pemain": 289136,
+   "pemain": 298436,
    "jenis": "baru",
    "sejak": "2026-12-25T20:07:06.347Z",
    "kode": [
@@ -102,7 +102,7 @@
   "roblox:volleyballlegends": {
    "nama": "Volleyball Legends",
    "slug": "volleyball-legends",
-   "pemain": 96515,
+   "pemain": 99076,
    "jenis": "baru",
    "sejak": "2026-12-25T19:29:33.752Z",
    "kode": [
@@ -222,10 +222,142 @@
     }
    ]
   },
+  "roblox:throw-an-egg-into-space": {
+   "nama": "Throw An Egg Into Space",
+   "slug": "throw-an-egg-into-space",
+   "pemain": 73044,
+   "jenis": "baru",
+   "sejak": "2026-12-26T00:45:43.761Z",
+   "kode": [
+    {
+     "code": "YINYANG",
+     "reward": null,
+     "baru": true,
+     "resmi": true,
+     "s": "26b4de64b7",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "Throw An Egg Into Space #「🆕」update-log",
+        "waktu": "2026-12-26T00:29:05.851000+00:00",
+        "url": "https://discord.com/channels/1576959632059138091/1576960617716121671/1586178994808819784",
+        "teks": "…tars, win presents\n\nalso new:\n✨ eggs can change right before they hatch, the rarest ones get their own scene\n🗺️ new map, 6 players a server\n🤝 trade up to 20 pets at once\n🛒 2 limited pets in the shop: Eye of Winter + Arctic Mech\n🎒 cleaner menus\n\n🎟️ codes: YINYANG + 110KLIKES\n\n🍀 LUCK HOUR <t:1798293600:F>, x5 luck for everyone, up to x10\n\n@Update Pings"
+       }
+      ]
+     }
+    },
+    {
+     "code": "110KLIKES",
+     "reward": null,
+     "baru": true,
+     "resmi": true,
+     "s": "283c684e88",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "Throw An Egg Into Space #「🆕」update-log",
+        "waktu": "2026-12-26T00:29:05.851000+00:00",
+        "url": "https://discord.com/channels/1576959632059138091/1576960617716121671/1586178994808819784",
+        "teks": "…presents\n\nalso new:\n✨ eggs can change right before they hatch, the rarest ones get their own scene\n🗺️ new map, 6 players a server\n🤝 trade up to 20 pets at once\n🛒 2 limited pets in the shop: Eye of Winter + Arctic Mech\n🎒 cleaner menus\n\n🎟️ codes: YINYANG + 110KLIKES\n\n🍀 LUCK HOUR <t:1798293600:F>, x5 luck for everyone, up to x10\n\n@Update Pings"
+       }
+      ]
+     }
+    },
+    {
+     "code": "METEOR",
+     "reward": null,
+     "resmi": true,
+     "s": "1905641e46",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "Throw An Egg Into Space #「🆕」update-log (dimasukkan manual)",
+        "waktu": "2026-12-19T15:30:00Z",
+        "teks": "INFINITY UPDATE OUT NOW!\nCodes\n`METEOR` `70KLIKES`"
+       }
+      ]
+     }
+    },
+    {
+     "code": "70KLIKES",
+     "reward": null,
+     "resmi": true,
+     "s": "c4e3d50539",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "resmi": [
+       {
+        "asal": "Throw An Egg Into Space #「🆕」update-log (dimasukkan manual)",
+        "waktu": "2026-12-19T15:30:00Z",
+        "teks": "INFINITY UPDATE OUT NOW!\nCodes\n`METEOR` `70KLIKES`"
+       }
+      ]
+     }
+    },
+    {
+     "code": "HOHOHO",
+     "reward": "5 Minutes of Earnings",
+     "resmi": true,
+     "s": "57dd51c75f",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "Throw An Egg Into Space #update-log (dimasukkan manual)",
+        "waktu": "2026-12-12T16:32:00Z",
+        "teks": "UPDATE 3: THE CHRISTMAS UPDATE\nCODES\n`HOHOHO` `30KLIKES`"
+       },
+       {
+        "asal": "Throw An Egg Into Space #codes (dimasukkan manual)",
+        "waktu": "2026-12-17T17:03:00Z",
+        "teks": "OTHER ACTIVE CODES\n・HOHOHO\n・60KLIKES"
+       }
+      ]
+     }
+    },
+    {
+     "code": "TOSSCREW",
+     "reward": "+10% LUCK",
+     "resmi": true,
+     "s": "65f8a36171",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "Throw An Egg Into Space #codes (dimasukkan manual)",
+        "waktu": "2026-12-01T17:24:00Z",
+        "teks": "CODE: TOSSCREW\n\n+10% LUCK, COMMUNITY EXCLUSIVE"
+       }
+      ]
+     }
+    }
+   ],
+   "titip": [
+    {
+     "code": "YINYANG",
+     "reward": "",
+     "sejak": "2026-12-26T00:29:05.851Z",
+     "resmi": true,
+     "date": "2026-12-26T00:29:05.851Z"
+    },
+    {
+     "code": "110KLIKES",
+     "reward": "",
+     "sejak": "2026-12-26T00:29:05.851Z",
+     "resmi": true,
+     "date": "2026-12-26T00:29:05.851Z"
+    }
+   ]
+  },
   "roblox:animeadventures": {
    "nama": "Anime Adventures",
    "slug": "anime-adventures",
-   "pemain": 65501,
+   "pemain": 66003,
    "jenis": "baru",
    "sejak": "2026-12-25T20:07:06.347Z",
    "kode": [
@@ -357,7 +489,7 @@
   "roblox:ascendia-online": {
    "nama": "Ascendia Online",
    "slug": "ascendia-online",
-   "pemain": 9853,
+   "pemain": 9777,
    "jenis": "baru",
    "sejak": "2026-12-25T19:47:52.166Z",
    "kode": [
@@ -514,7 +646,7 @@
   "roblox:basketballzero": {
    "nama": "Basketball Zero",
    "slug": "basketball-zero",
-   "pemain": 8450,
+   "pemain": 8566,
    "jenis": "baru",
    "sejak": "2026-12-25T20:07:06.347Z",
    "kode": [
@@ -639,7 +771,7 @@
   "roblox:animon": {
    "nama": "Anímon",
    "slug": "animon",
-   "pemain": 6809,
+   "pemain": 6870,
    "jenis": "baru",
    "sejak": "2026-12-25T21:13:39.684Z",
    "kode": [
@@ -762,7 +894,7 @@
   "roblox:a-bizarre-run": {
    "nama": "A Bizarre Run",
    "slug": "a-bizarre-run",
-   "pemain": 4954,
+   "pemain": 4899,
    "jenis": "baru",
    "sejak": "2026-12-25T22:07:32.517Z",
    "kode": [
@@ -907,7 +1039,7 @@
   "roblox:block-tower": {
    "nama": "Block Tower",
    "slug": "block-tower",
-   "pemain": 4403,
+   "pemain": 4128,
    "jenis": "baru",
    "sejak": "2026-12-25T19:47:52.166Z",
    "kode": [
@@ -941,7 +1073,7 @@
   "roblox:1-huss-per-click": {
    "nama": "+1 Huss Per Click",
    "slug": "1-huss-per-click",
-   "pemain": 3989,
+   "pemain": 3858,
    "jenis": "baru",
    "sejak": "2026-12-25T20:07:06.347Z",
    "kode": [
@@ -1021,7 +1153,7 @@
   "roblox:survive-zombie-arena": {
    "nama": "Survive Zombie Arena",
    "slug": "survive-zombie-arena",
-   "pemain": 3288,
+   "pemain": 3847,
    "jenis": "baru",
    "sejak": "2026-12-26T00:13:08.728Z",
    "kode": [
@@ -1169,10 +1301,153 @@
     }
    ]
   },
+  "roblox:pixel-blade": {
+   "nama": "Pixel Blade",
+   "slug": "pixel-blade",
+   "pemain": 3692,
+   "jenis": "baru",
+   "sejak": "2026-12-26T00:45:43.761Z",
+   "kode": [
+    {
+     "code": "MERRYCHRISTMAS",
+     "reward": null,
+     "baru": true,
+     "s": "86b9348cdf",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "resmi": []
+     }
+    },
+    {
+     "code": "2DAYSLEFT",
+     "reward": "1 Wish and 5 Class Dice",
+     "s": "f8fb36c5eb",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "1 Wish and 5 Class Dice",
+      "resmi": []
+     }
+    },
+    {
+     "code": "MAGECLASS",
+     "reward": "1 Wish, 250 Coins and 3 Class Dice",
+     "s": "0126ca9b8f",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "1 Wish, 250 Coins and 3 Class Dice",
+      "resmi": []
+     }
+    },
+    {
+     "code": "SERPENT",
+     "reward": "1 Wish and 250 Coins",
+     "s": "7c7fc1377a",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "1 Wish and 250 Coins",
+      "resmi": []
+     }
+    },
+    {
+     "code": "MYTHICALS",
+     "reward": "Golden Tooth, 25 Angler Fish, and 500 Coins",
+     "s": "29f7086f0f",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg",
+       "Roblox Den"
+      ],
+      "hadiahSumber": "Golden Tooth, 25 Angler Fish, and 500 Coins",
+      "resmi": []
+     }
+    },
+    {
+     "code": "1MOREDAY",
+     "reward": "1 The Golden COD, 25 Angler Fish, 5 Class Dice, 300 Coins, and 67 Dead Sticks",
+     "s": "ec7b6bea96",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "1 The Golden COD, 25 Angler Fish, 5 Class Dice, 300 Coins, and 67 Dead Sticks",
+      "resmi": []
+     }
+    },
+    {
+     "code": "SPOOKY",
+     "reward": "1 Wish",
+     "s": "6746d4f608",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg",
+       "Roblox Den"
+      ],
+      "hadiahSumber": "1 Wish",
+      "resmi": []
+     }
+    },
+    {
+     "code": "SORRY4BUG",
+     "reward": "1 Wish",
+     "s": "dce719e4d3",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg",
+       "Roblox Den"
+      ],
+      "hadiahSumber": "1 Wish",
+      "resmi": []
+     }
+    },
+    {
+     "code": "OMEGAYT",
+     "reward": "3x Class Dice, 3x Revives, and 400 Coins",
+     "s": "2280a4aadd",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "3x Class Dice, 3x Revives, and 400 Coins",
+      "resmi": []
+     }
+    },
+    {
+     "code": "CHRONOS",
+     "reward": "1 Wish",
+     "s": "e9cddbcaf3",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg",
+       "Roblox Den"
+      ],
+      "hadiahSumber": "1 Wish",
+      "resmi": []
+     }
+    }
+   ],
+   "titip": [
+    {
+     "code": "MERRYCHRISTMAS",
+     "reward": "",
+     "denSejak": "2026-12-25T15:01:10.192Z",
+     "firstSeenAt": "2026-12-26T00:33:42.618Z",
+     "lemah": true,
+     "date": "2026-12-25T15:01:10.192Z"
+    }
+   ]
+  },
   "roblox:anime-final-quest": {
    "nama": "Anime Final Quest",
    "slug": "anime-final-quest",
-   "pemain": 1467,
+   "pemain": 1542,
    "jenis": "baru",
    "sejak": "2026-12-26T00:13:08.728Z",
    "kode": [
@@ -1310,7 +1585,7 @@
   "roblox:ishin": {
    "nama": "Ishin",
    "slug": "ishin",
-   "pemain": 1422,
+   "pemain": 1475,
    "jenis": "baru",
    "sejak": "2026-12-25T23:06:56.352Z",
    "kode": [
@@ -1341,7 +1616,7 @@
   "roblox:hunty-zombies": {
    "nama": "Hunty Zombies",
    "slug": "hunty-zombies",
-   "pemain": 1047,
+   "pemain": 1179,
    "jenis": "baru",
    "sejak": "2026-12-25T22:07:32.517Z",
    "kode": [
@@ -1408,7 +1683,7 @@
   "roblox:height-rng": {
    "nama": "Height RNG",
    "slug": "height-rng",
-   "pemain": 3226,
+   "pemain": 2960,
    "jenis": "susulan",
    "sejak": "2026-12-25T22:07:32.517Z",
    "kode": [
