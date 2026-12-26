@@ -1,0 +1,71 @@
+---
+// Baris berjalan: tiap wadah [data-jalan] yang isinya melebihi lebarnya bergerak sendiri dan berputar tanpa ujung.
+// Memakai geseran biasa (scrollLeft), bukan animasi CSS, jadi di HP tetap bisa digeser jari. Berhenti saat kursor di
+// atasnya, saat isinya difokus keyboard, dan sebentar sesudah disentuh. Salinan isinya cuma dibuat di browser dan
+// disembunyikan dari pembaca layar. Tanpa JavaScript atau dengan "kurangi gerakan", barisnya tetap bisa digeser biasa.
+---
+
+<style is:global>
+  [data-jalan] { display: flex; flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; }
+  [data-jalan]::-webkit-scrollbar { display: none; }
+  @media (prefers-reduced-motion: reduce) {
+    [data-jalan] { scrollbar-width: thin; }
+    [data-jalan]::-webkit-scrollbar { display: block; height: 6px; }
+  }
+</style>
+
+<script>
+  const LAJU = 32; // piksel per detik
+  const JEDA = 2500; // diam sesudah disentuh atau digeser
+  if (!matchMedia("(prefers-reduced-motion: reduce)").matches && "IntersectionObserver" in window) {
+    for (const el of document.querySelectorAll<HTMLElement>("[data-jalan]")) {
+      const asli = [...el.children] as HTMLElement[];
+      let salinan: HTMLElement[] = [], pos = 0, lalu = 0, diamSampai = 0, kursor = false, fokus = false, jari = false, tampak = false, putaran = 0;
+
+      const langkah = (t: number) => {
+        putaran = 0;
+        if (!tampak || !salinan.length) return;
+        // Selisih dari posisi terakhir kita berarti orangnya sendiri yang menggeser.
+        if (Math.abs(el.scrollLeft - pos) > 2) { pos = el.scrollLeft; diamSampai = t + JEDA; }
+        const lebar = salinan[0].offsetLeft - asli[0].offsetLeft;
+        if (!kursor && !fokus && !jari && t >= diamSampai) {
+          pos += (Math.min(t - lalu, 100) / 1000) * LAJU;
+          if (pos >= lebar) pos -= lebar;
+          el.scrollLeft = pos;
+        } else if (!jari && pos >= lebar) {
+          pos -= lebar;
+          el.scrollLeft = pos;
+        }
+        lalu = t;
+        putaran = requestAnimationFrame(langkah);
+      };
+      const jalan = () => { if (!putaran && tampak && salinan.length) { lalu = performance.now(); putaran = requestAnimationFrame(langkah); } };
+
+      // Muat seluruhnya di layar (misalnya baru satu game favorit): tak perlu bergerak.
+      const siapkan = () => {
+        const ujung = asli.at(-1), perlu = !!ujung && ujung.offsetLeft + ujung.offsetWidth - asli[0].offsetLeft > el.clientWidth + 1;
+        if (perlu === salinan.length > 0) return;
+        for (const s of salinan) s.remove();
+        salinan = perlu ? asli.map((a) => {
+          const s = a.cloneNode(true) as HTMLElement;
+          s.setAttribute("aria-hidden", "true");
+          for (const x of [s, ...s.querySelectorAll<HTMLElement>("a, button")]) if (x.matches("a, button")) x.tabIndex = -1;
+          return s;
+        }) : [];
+        el.append(...salinan);
+        if (!perlu) { pos = 0; el.scrollLeft = 0; }
+        jalan();
+      };
+
+      el.addEventListener("pointerenter", (e) => { if (e.pointerType === "mouse") kursor = true; });
+      el.addEventListener("pointerleave", () => { kursor = false; });
+      el.addEventListener("focusin", (e) => { fokus = (e.target as Element).matches(":focus-visible"); });
+      el.addEventListener("focusout", () => { fokus = false; });
+      el.addEventListener("touchstart", () => { jari = true; }, { passive: true });
+      for (const n of ["touchend", "touchcancel"]) el.addEventListener(n, () => { jari = false; diamSampai = performance.now() + JEDA; }, { passive: true });
+      new ResizeObserver(siapkan).observe(el);
+      document.fonts?.ready.then(siapkan);
+      new IntersectionObserver((e) => { tampak = e.at(-1)!.isIntersecting; jalan(); }).observe(el);
+    }
+  }
+</script>

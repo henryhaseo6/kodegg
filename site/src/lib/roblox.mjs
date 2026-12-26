@@ -693,7 +693,7 @@ export async function loadRobloxHome(limit = 8) {
       codeCount: activeByGame[gid] ?? 0,
     }))
     .sort((a, b) => b.players - a.players)
-    .slice(0, 7);
+    .slice(0, 8);
 
   return {
     updatedAt: raw.updatedAt ?? null,
