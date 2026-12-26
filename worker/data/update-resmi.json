@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T17:07:36.291Z",
+ "updatedAt": "2026-12-26T17:11:52.121Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -10246,6 +10246,37 @@
   ],
   "volleyballlegends": [
    {
+    "id": "1586429816473911478",
+    "waktu": "2026-12-26T17:01:28.308Z",
+    "url": "https://discord.com/channels/1328110081136398427/1358889836098093180/1586428749526868119",
+    "jenis": "event",
+    "sampai": "2026-12-27",
+    "judul": {
+     "id": "2X Christmas Gift Chances",
+     "en": "2X Christmas Gift Chances"
+    },
+    "isi": {
+     "id": "Peluang Elves dan Santa muncul di akhir match jadi dua kali lipat sampai 27 Desember 2026 pukul 16:30 UTC.",
+     "en": "Elves and Santa are twice as likely to show up at the end of a match until 27 December 2026 16:30 UTC."
+    },
+    "rincian": {
+     "id": [
+      "Match: berlaku untuk match Ranked atau Ice Fishing, dan kalau mereka muncul, semua pemain di match itu mendapat hadiah yang sama",
+      "Small Elf Sack: 1 Lucky Style Spin",
+      "Large Elf Sack: 5 Lucky Style Spins",
+      "Santa's Gift: 100 Lucky Style Spins",
+      "Hadiah: dibuka lewat halaman Misc di inventory"
+     ],
+     "en": [
+      "Matches: applies to Ranked or Ice Fishing matches, and if they show up, everyone in the match gets the same gift",
+      "Small Elf Sack: 1 Lucky Style Spin",
+      "Large Elf Sack: 5 Lucky Style Spins",
+      "Santa's Gift: 100 Lucky Style Spins",
+      "Gifts: open them from the Misc page in the inventory"
+     ]
+    }
+   },
+   {
     "id": "1586426154917691434",
     "waktu": "2026-12-26T16:29:06.142Z",
     "url": "https://www.roblox.com/events/7642335920972235315",
@@ -12521,7 +12552,8 @@
   "1586426532589600962": "cb3db7ae0d9d",
   "1586428379136378635": "5db9a86b8004",
   "1586428379136274681": "785f40bed1c2",
-  "1586426658943148045": "4b61b332538c"
+  "1586426658943148045": "4b61b332538c",
+  "1586429816473911478": "27dcd0d031b0"
  },
  "ditahan": []
 }
