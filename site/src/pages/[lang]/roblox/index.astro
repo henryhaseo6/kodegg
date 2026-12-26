@@ -60,9 +60,10 @@ const genreHubs = await loadRobloxGenreHubs();
 const present = new Set(games.flatMap((g) => g.genres));
 const genreFilters = GORDER.filter((k) => present.has(k));
 
+const fmtN = (n) => new Intl.NumberFormat(id ? "id-ID" : "en-GB").format(n);
 const meta = id
-  ? { title: `Kode Roblox ${my} — Semua Game | KodeGG`, desc: `Kode Roblox terbaru & aktif ${my} untuk ${games.length}+ game (Blox Fruits, Blue Lock Rivals, Type Soul, dll). Cari gamenya, lihat kode resmi dari developer, dicek tiap jam.` }
-  : { title: `Roblox Codes ${my} — All Games | KodeGG`, desc: `Latest active Roblox codes for ${my} across ${games.length}+ games (Blox Fruits, Blue Lock Rivals, Type Soul, and more). Find your game and official developer codes, checked every hour.` };
+  ? { title: `Kode Roblox ${my}: Kode Aktif Semua Game | KodeGG`, desc: `${fmtN(home.counts.active)} kode Roblox aktif ${my} dari ${fmtN(games.length)} game: Blox Fruits, Blue Lock Rivals, Type Soul, dan lainnya. Dicek tiap jam, termasuk kode dari developer.` }
+  : { title: `Roblox Codes ${my}: Active Codes for All Games | KodeGG`, desc: `${fmtN(home.counts.active)} active Roblox codes for ${my} from ${fmtN(games.length)} games: Blox Fruits, Blue Lock Rivals, Type Soul and more. Checked hourly, incl. developer codes.` };
 
 const site = Astro.site.href.replace(/\/$/, "");
 const jsonLd = [

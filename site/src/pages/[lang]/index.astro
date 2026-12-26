@@ -18,14 +18,14 @@ export function getStaticPaths() {
 
 const { lang } = Astro.params;
 const tr = t(lang);
-const [codes, feed, catalog, roblox, promo, semuaRoblox] = await Promise.all([loadCodes(), loadFeed(lang), loadCatalog(), loadRobloxHome(8), loadRobloxPromo(), loadRobloxCatalog()]);
+const [codes, feed, catalog, roblox, promo, semuaRoblox] = await Promise.all([loadCodes(), loadFeed(lang), loadCatalog(), loadRobloxHome(12), loadRobloxPromo(), loadRobloxCatalog()]);
 const sumberUpdate = { mobile: catalog.games.filter((g) => g.hasCodes && !g.pensiun), roblox: semuaRoblox, kodeMobile: codes.active };
 const [updates, kabar, semuaPanduan, populer] = await Promise.all([loadUpdateBeranda(sumberUpdate), loadUpdateBerita(sumberUpdate), loadPanduan(), loadUrutanPopuler()]);
 
 const my = monthYear(lang);
 const meta = lang === "id"
-  ? { title: "KodeGG — Kode Redeem, Panduan & Update Game Roblox & Mobile", desc: `Kode redeem ${my} yang dicek tiap jam, panduan, patch terbaru, dan kalender event untuk game Roblox & mobile: Blox Fruits, Genshin, Star Rail, dan lainnya.` }
-  : { title: "KodeGG — Redeem Codes, Guides & Updates: Roblox & Mobile Games", desc: `${my} redeem codes checked every hour, guides, the latest patches, and an event calendar for Roblox & mobile games: Blox Fruits, Genshin, Star Rail, and more.` };
+  ? { title: "KodeGG — Kode Redeem, Panduan & Update Game Roblox & Mobile", desc: `Kode redeem ${my} yang dicek tiap jam, panduan, patch terbaru, dan kalender event game Roblox & mobile: Blox Fruits, Genshin, dan lainnya.` }
+  : { title: "KodeGG — Redeem Codes, Guides & Updates: Roblox & Mobile Games", desc: `${my} redeem codes checked every hour, guides, patch notes and an event calendar for Roblox & mobile games: Blox Fruits, Genshin and more.` };
 
 const site = Astro.site.href.replace(/\/$/, "");
 const jsonLd = [
@@ -33,7 +33,7 @@ const jsonLd = [
     "@context": "https://schema.org",
     "@type": "WebSite",
     name: "KodeGG",
-    alternateName: "KodeGG — Portal Info Game Online",
+    alternateName: ["Kode GG", "kodegg.com"],
     url: `${site}/${lang}/`,
     inLanguage: lang === "id" ? "id-ID" : "en-US",
     description: meta.desc,

@@ -23,7 +23,7 @@ import { route, langPaths, robloxHome } from "../lib/routes.mjs";
 import { feedPayload } from "../lib/feedPayload.mjs";
 import { iconUrl } from "../../../worker/src/games.mjs";
 import { loadRobloxGame } from "../lib/roblox.mjs";
-import { susunPopuler } from "../lib/populer.mjs";
+import { JANGKAR_POPULER, susunPopuler } from "../lib/populer.mjs";
 
 const { lang, codes, catalog, feed, updates = [], panduan, roblox, semuaRoblox = [], populer = [], nKabar = 0, promo } = Astro.props;
 const tr = t(lang);
@@ -113,7 +113,7 @@ const nMobileMore = Math.max(0, codes.counts.active - 8);
     </form>
     <a class="hp-since" data-hp-since href={route("codes", lang)} hidden></a>
     <div class="hp-quick">
-      <span class="hp-qlb">{id ? "GAME POPULER" : "POPULAR GAMES"}</span>
+      <div class="hp-qlb pop"><h2 id="hp-pop">{id ? "Game populer" : "Popular games"}</h2><a href={`${route("discover", lang)}#${JANGKAR_POPULER}`}>{id ? "semua game populer" : "all popular games"} →</a></div>
       <div class="hp-chips" data-jalan>
         {popular.map((g) => (
           <a class:list={["hp-chip", { rbx: g.r }]} href={g.h}>
@@ -253,13 +253,13 @@ const nMobileMore = Math.max(0, codes.counts.active - 8);
                     <span class="hp-t">{g.name}</span>
                     {g.players ? (
                       <small class="hp-live" title={id ? "Pemain konkuren (data resmi Roblox, diperbarui tiap jam)" : "Concurrent players (official Roblox data, updated hourly)"}>
-                        <i aria-hidden="true"></i><b>{fmtPlayers(g.players)}</b> {id ? "sedang main" : "playing now"}
+                        <i aria-hidden="true"></i><b>{fmtPlayers(g.players)}</b> <span>{id ? "sedang main" : "playing now"}</span>
+                        <span class={g.codeCount > 0 ? "hp-rbxn" : "hp-none"}>{g.codeCount} {id ? "kode" : g.codeCount === 1 ? "code" : "codes"}</span>
                       </small>
                     ) : (
-                      <small>{g.genre}</small>
+                      <small>{g.genre}<span class={g.codeCount > 0 ? "hp-rbxn" : "hp-none"}>{g.codeCount} {id ? "kode" : g.codeCount === 1 ? "code" : "codes"}</span></small>
                     )}
                   </span>
-                  {g.codeCount > 0 ? <b class="hp-rbxn">{g.codeCount} {id ? "kode" : "codes"}</b> : <span class="hp-none">{id ? "0 kode" : "0 codes"}</span>}
                 </a>
               </li>
             ))}
@@ -307,6 +307,7 @@ const nMobileMore = Math.max(0, codes.counts.active - 8);
   .hp-quick { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
   .hp-qlb { display: flex; justify-content: space-between; gap: 12px; font-size: 10.5px; letter-spacing: 0.12em; color: var(--faint); }
   .hp-qlb h2 { margin: 0; font: inherit; font-weight: 700; text-transform: uppercase; color: var(--warn); }
+  .hp-qlb.pop h2 { color: #fff; }
   .hp-qlb a { font-size: 11.5px; letter-spacing: 0; color: var(--acc); text-decoration: none; }
   .hp-qlb a:hover { text-decoration: underline; }
   .hp-chips { gap: 6px; }
@@ -378,6 +379,12 @@ const nMobileMore = Math.max(0, codes.counts.active - 8);
   .hp-feed { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 560px), 1fr)); border-top: 1px solid #10141a; padding-bottom: 6px; }
   .hp-hot { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); }
   .hp-hot li { min-width: 0; }
+  /* Kolomnya sempit: jumlah pemain dan jumlah kode berbagi baris kedua, jadi tak ada yang terpotong. */
+  .hp-hot .hp-row { padding: 9px 20px; }
+  .hp-hot .hp-tx small { display: flex; align-items: center; gap: 6px; }
+  .hp-hot .hp-rbxn, .hp-hot .hp-none { margin-left: auto; font-size: 11px; font-weight: 700; text-shadow: none; }
+  .hp-hot .hp-rbxn { color: var(--rbx); }
+  .hp-hot .hp-none { color: var(--faint); font-weight: 400; }
   .hp-ic { width: 36px; height: 36px; flex: none; overflow: hidden; background: var(--surface2); }
   .hp-ic img { width: 100%; height: 100%; object-fit: cover; display: block; border-radius: 8px; }
   .hp-ic.sm { width: 26px; height: 26px; }
@@ -443,6 +450,8 @@ const nMobileMore = Math.max(0, codes.counts.active - 8);
     .hp-pd { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; padding: 2px 14px 16px; }
     .hp-ph, .hp-row { padding-left: 14px; padding-right: 14px; }
     .hp-hot { grid-template-columns: minmax(0, 1fr); }
+    .hp-hot li:nth-child(n + 9) { display: none; }
+    .hp-hot .hp-row { padding: 8px 14px; }
     .hp-promo, .hp-yt { margin-left: 14px; margin-right: 14px; }
   }
 </style>

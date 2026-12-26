@@ -41,8 +41,8 @@ const redeemSteps = {
 };
 
 const meta = id
-  ? { title: `Kode Promo Roblox ${my} (Aktif) — Item Gratis | KodeGG`, desc: `Kode promo Roblox terbaru ${my} yang masih aktif untuk item avatar gratis — ditukar di roblox.com. ${promo.active.length} kode aktif, diverifikasi.` }
-  : { title: `Roblox Promo Codes ${my} (Active) — Free Items | KodeGG`, desc: `Latest active Roblox promo codes for ${my} for free avatar items — redeemed on roblox.com. ${promo.active.length} active, verified.` };
+  ? { title: `Kode Promo Roblox ${my} (Aktif) — Item Gratis | KodeGG`, desc: `Kode promo Roblox ${my} untuk item avatar gratis, ditukar di roblox.com: ${promo.active.length} kode aktif, cara menukarnya, dan arsip ${promo.archive.length} kode lama.` }
+  : { title: `Roblox Promo Codes ${my} (Active) — Free Items | KodeGG`, desc: `Roblox promo codes for ${my} that give free avatar items on roblox.com: ${promo.active.length} active, how to redeem them, and ${promo.archive.length} expired codes.` };
 
 const site = Astro.site.href.replace(/\/$/, "");
 const faqs = [

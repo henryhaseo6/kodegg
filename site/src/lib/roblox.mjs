@@ -693,7 +693,7 @@ export async function loadRobloxHome(limit = 8) {
       codeCount: activeByGame[gid] ?? 0,
     }))
     .sort((a, b) => b.players - a.players)
-    .slice(0, 8);
+    .slice(0, 12); // beranda: 12 di komputer, 8 di HP
 
   return {
     updatedAt: raw.updatedAt ?? null,

@@ -1,6 +1,6 @@
 ---
-// Halaman "Jelajah Game" — database game online. Search + filter genre + sort +
-// pagination + favorit (localStorage). Dipakai kedua route bahasa.
+// Halaman "Jelajah": daftar game populer mobile + Roblox (urutan pengunjung 7 hari, lib/populer.mjs),
+// lalu database game mobile: search + filter genre + sort + pagination + favorit (localStorage).
 import AdSlot from "./AdSlot.astro";
 import Header from "./Header.astro";
 import Footer from "./Footer.astro";
@@ -8,6 +8,7 @@ import { t } from "../lib/i18n.mjs";
 import { langPaths } from "../lib/routes.mjs";
 import { GENRE_LABEL } from "../lib/catalog.mjs";
 import { loadCodes } from "../lib/codes.mjs";
+import { JANGKAR_POPULER } from "../lib/populer.mjs";
 
 const { lang, data } = Astro.props;
 const tr = t(lang);
@@ -29,16 +30,38 @@ const sorts = [
 <main id="main" class="jl">
   <section class="jl-top">
     <div>
-      <span class="jl-kick"><span class="kp-dot" aria-hidden="true"></span>{id ? "DATABASE GAME ONLINE" : "ONLINE GAME DATABASE"}</span>
+      <span class="jl-kick"><span class="kp-dot" aria-hidden="true"></span>{id ? "DAFTAR GAME" : "GAME LIST"}</span>
       <h1>{tr("cat.title")}</h1>
       <p>{tr("cat.desc")}</p>
     </div>
     <div class="jl-stats">
-      <span><b>{data.games.length}</b>{id ? "game" : "games"}</span>
-      <span><b>{data.games.filter((g) => g.hasActiveCodes).length}</b>{id ? "punya kode aktif" : "with active codes"}</span>
-      <a href={`/${lang}/roblox/`} class="jl-rbx">ROBLOX →</a>
+      <span><b>{data.games.length}</b>{id ? "game mobile" : "mobile games"}</span>
+      <a href={`/${lang}/roblox/`} class="jl-rbx">{id ? "SEMUA GAME ROBLOX" : "ALL ROBLOX GAMES"} →</a>
     </div>
   </section>
+  {data.populer?.length > 0 && (
+    <section class="jl-pop" id={JANGKAR_POPULER} aria-labelledby="jl-pop-j">
+      <h2 id="jl-pop-j">{id ? "Paling banyak dibuka minggu ini" : "Most opened this week"}</h2>
+      <ol>
+        {data.populer.map((g, i) => (
+          <li>
+            <span class="jl-rank">{String(i + 1).padStart(2, "0")}</span>
+            <span class="jl-ic">{g.ikon && <img src={g.ikon} alt="" width="40" height="40" loading="lazy" decoding="async" onerror="this.style.visibility='hidden'" />}</span>
+            <span class="jl-ptx">
+              <a class="jl-name" href={g.href}>{g.nama}</a>
+              <small>
+                <span class:list={[{ rbx: g.rbx }]}>{g.rbx ? "Roblox" : "Mobile"}</span>
+                <a class:list={[{ nol: !g.kode }]} href={g.href}>{g.kode > 0 ? `${g.kode} ${id ? "kode" : g.kode === 1 ? "code" : "codes"}` : id ? "arsip kode" : "code archive"}</a>
+                {g.panduan && <a href={g.panduan}>{id ? "panduan" : "guide"}</a>}
+              </small>
+            </span>
+          </li>
+        ))}
+      </ol>
+      <button type="button" class="kp-chip jl-lebih" data-pop-semua>{id ? `Tampilkan ${data.populer.length} game` : `Show all ${data.populer.length} games`}</button>
+    </section>
+  )}
+  <h2 class="jl-h2">{id ? "Semua game mobile" : "All mobile games"}</h2>
   <div class="jl-ctl">
     <label class="kp-search">
       <span aria-hidden="true">›</span>
@@ -109,6 +132,20 @@ const sorts = [
   .jl-stats { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 18px; font-size: 11.5px; color: var(--faint); text-transform: uppercase; }
   .jl-stats b { font-family: "Space Grotesk", sans-serif; font-size: 20px; color: var(--acc); margin-right: 4px; }
   .jl-rbx { color: var(--rbx); text-decoration: none; font-weight: 700; }
+  .jl-pop { padding: 16px 20px 18px; border-bottom: 1px solid var(--line); scroll-margin-top: 70px; }
+  .jl-pop h2, .jl-h2 { margin: 0; font-family: "Space Grotesk", sans-serif; font-weight: 700; font-size: 18px; letter-spacing: -0.01em; color: #fff; }
+  .jl-h2 { padding: 18px 20px 4px; }
+  .jl-pop ol { list-style: none; margin: 12px 0 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0 24px; }
+  .jl-pop li { display: flex; align-items: center; gap: 10px; min-width: 0; padding: 9px 0; border-top: 1px solid var(--line); }
+  .jl-pop .jl-rank { width: 20px; flex: none; }
+  .jl-pop .jl-ic { width: 40px; height: 40px; }
+  .jl-ptx { display: flex; flex-direction: column; gap: 3px; min-width: 0; }
+  .jl-ptx small { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 10px; font-size: 11.5px; color: var(--muted); }
+  .jl-ptx small .rbx { color: var(--rbx); }
+  .jl-ptx small a { color: var(--acc); text-decoration: none; }
+  .jl-ptx small a.nol { color: var(--muted); }
+  .jl-ptx small a:hover { text-decoration: underline; }
+  .jl-lebih { display: none; margin-top: 12px; }
   .jl-ctl { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; padding: 12px 20px; border-bottom: 1px solid var(--line); }
   .jl-ctl .kp-search { flex: 1 1 240px; display: flex; align-items: center; gap: 9px; height: 34px; padding: 0 11px; border: 1px solid var(--line3); background: var(--surface); }
   .jl-ctl .kp-search:focus-within { border-color: var(--acc); }
@@ -135,7 +172,15 @@ const sorts = [
   .jl-empty { text-align: center; color: var(--muted); font-size: 13px; padding: 34px 20px; }
   .hp-fav { cursor: pointer; flex: none; width: 30px; height: 30px; display: flex; align-items: center; justify-content: center; background: transparent; border: 1px solid var(--line3); color: var(--muted); }
   .hp-fav:hover, .hp-fav[aria-pressed="true"] { color: var(--acc); border-color: var(--acc); }
+  @media (max-width: 1100px) { .jl-pop ol { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
   @media (max-width: 760px) {
+    .jl-pop { padding: 14px 14px 16px; }
+    .jl-h2 { padding: 16px 14px 2px; }
+    .jl-pop ol { grid-template-columns: minmax(0, 1fr); }
+    /* HP: 12 game dulu, sisanya lewat tombol. */
+    .jl-pop:not(.semua) li:nth-child(n + 13) { display: none; }
+    .jl-pop:not(.semua) .jl-lebih { display: inline-flex; }
+    .jl-ptx small a { padding: 3px 0; }
     .jl-top, .jl-ctl { padding-left: 14px; padding-right: 14px; }
     .jl-head { display: none; }
     .jl-row { grid-template-columns: 26px minmax(0, 1fr) auto 32px; grid-template-areas: "r g n f" "r m m f"; gap: 2px 10px; padding: 10px 14px; }
@@ -150,6 +195,7 @@ const sorts = [
 
 <script is:inline define:vars={{ PAGE }}>
   (function () {
+    document.querySelector("[data-pop-semua]")?.addEventListener("click", (e) => e.currentTarget.parentElement.classList.add("semua"));
     const grid = document.querySelector("[data-grid]");
     if (!grid) return;
     const cards = Array.from(grid.querySelectorAll("[data-game-card]"));

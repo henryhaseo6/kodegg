@@ -29,3 +29,9 @@ test("panel event didengar di dokumen, jadi salinan kartu di baris berjalan ikut
   assert.match(modal, /document\.addEventListener\("click", [^\n]*closest\?\.\("\[data-feed\]"\)/);
   assert.doesNotMatch(modal, /querySelectorAll\("\[data-feed\]"\)/);
 });
+
+test("Roblox teramai 12 game di komputer, 8 di HP; game populer menaut ke daftar lengkapnya", () => {
+  assert.match(beranda, /\.hp-hot li:nth-child\(n \+ 9\) \{ display: none; \}/);
+  assert.match(beranda, /#\$\{JANGKAR_POPULER\}/);
+  assert.match(baca("CatalogPage"), /id=\{JANGKAR_POPULER\}/);
+});

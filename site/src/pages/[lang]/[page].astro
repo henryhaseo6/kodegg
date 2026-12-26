@@ -22,6 +22,7 @@ import { loadKalender } from "../../lib/kalender.mjs";
 import { loadUpdateBerita } from "../../lib/update-beranda.mjs";
 import { loadCodes } from "../../lib/codes.mjs";
 import { loadPanduan, urutTerbaru } from "../../lib/daftar-panduan.mjs";
+import { daftarPopuler, loadUrutanPopuler } from "../../lib/populer.mjs";
 import { loadFeed } from "../../lib/feed.mjs";
 import { monthYear } from "../../lib/seo.mjs";
 import { adsOn } from "../../lib/ads.mjs";
@@ -44,6 +45,8 @@ let desc;
 if (key === "discover") {
   Comp = CatalogPage;
   data = await loadCatalog();
+  const [roblox, codes, urutan] = await Promise.all([loadRobloxCatalog(), loadCodes(), loadUrutanPopuler()]);
+  data.populer = daftarPopuler({ urutan, lang, mobile: data.games, roblox, kodeMobile: codes.active });
   title = tr("cat.metaTitle");
   desc = tr("cat.metaDesc");
 } else if (key === "codes") {
@@ -51,11 +54,11 @@ if (key === "discover") {
   data = await loadCodes();
   const my = monthYear(lang);
   title = id
-    ? `Kode Redeem Game Online ${my} (Terbaru) — KodeGG`
-    : `Latest Online Game Redeem Codes ${my} — KodeGG`;
+    ? `Kode Redeem Game Mobile ${my}: Semua yang Aktif | KodeGG`
+    : `Mobile Game Redeem Codes ${my}: All Active Codes | KodeGG`;
   desc = id
-    ? `Kumpulan kode redeem aktif ${my}: Genshin Impact, Honkai: Star Rail, Zenless Zone Zero, dan lainnya. Diperbarui otomatis tiap jam + arsip kode kadaluarsa.`
-    : `Active redeem codes for ${my}: Genshin Impact, Honkai: Star Rail, Zenless Zone Zero, and more. Auto-updated hourly, with an archive of expired codes.`;
+    ? `${data.counts.active} kode redeem aktif ${my} untuk game mobile: Genshin Impact, Honkai: Star Rail, Kingshot, dan lainnya. Dicek tiap jam, lengkap dengan arsipnya.`
+    : `${data.counts.active} active redeem codes for ${my}: Genshin Impact, Honkai: Star Rail, Kingshot and more mobile games. Checked every hour, expired codes archived.`;
 } else if (key === "guides") {
   Comp = PanduanPage;
   data = urutTerbaru(await loadPanduan());
@@ -83,7 +86,7 @@ if (key === "discover") {
   desc = tr("fav.metaDesc");
 } else if (key === "about") {
   Comp = TentangPage;
-  title = id ? "Tentang KodeGG — Portal Info Game Online" : "About KodeGG — Online Game Info Portal";
+  title = id ? "Tentang KodeGG: Kode, Panduan & Update Game Roblox dan Mobile" : "About KodeGG: Roblox & Mobile Game Codes, Guides & Updates";
   desc = id
     ? "Siapa yang mengelola KodeGG, bagaimana kode dikumpulkan dan diperiksa, arti tiap tanda, dan cara melaporkan kesalahan."
     : "Who runs KodeGG, how codes are collected and checked, what each label means, and how to report a mistake.";
@@ -116,8 +119,8 @@ if (key === "discover") {
   const my = monthYear(lang);
   title = id ? `Kalender Event Game Roblox & Mobile ${my} | KodeGG` : `Roblox & Mobile Game Event Calendar ${my} | KodeGG`;
   desc = id
-    ? `Jadwal event, update, dan banner ${my} dari ${data.groups.length} game: Blox Fruits, Adopt Me!, Genshin Impact, dan lainnya. Jam mulai & selesai dalam zona waktumu.`
-    : `Event, update and banner schedule for ${my} from ${data.groups.length} games: Blox Fruits, Adopt Me!, Genshin Impact and more. Start & end times in your own time zone.`;
+    ? `Jadwal event, update, dan banner ${my} dari ${data.groups.length} game: Blox Fruits, Adopt Me!, Genshin Impact, dan lainnya. Jamnya mengikuti zona waktumu.`
+    : `Event, update and banner schedule for ${my} from ${data.groups.length} games: Blox Fruits, Adopt Me!, Genshin Impact and more. Times shown in your time zone.`;
 } else {
   Comp = KontakPage;
   title = id ? "Kontak — KodeGG" : "Contact — KodeGG";
@@ -140,6 +143,14 @@ const jsonLd = [
     ],
   },
 ];
+if (key === "discover" && data.populer.length) {
+  jsonLd.push({
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    name: tr("cat.title"),
+    itemListElement: data.populer.map((g, i) => ({ "@type": "ListItem", position: i + 1, name: g.nama, url: `${site}${g.href}` })),
+  });
+}
 if (key === "about") {
   jsonLd.push({
     "@context": "https://schema.org",

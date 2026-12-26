@@ -2,7 +2,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { eventGame, loadKalender, selangSeling, urutEvent } from "../src/lib/kalender.mjs";
-import { susunPopuler } from "../src/lib/populer.mjs";
+import { daftarPopuler, susunPopuler } from "../src/lib/populer.mjs";
 import { loadCatalog } from "../src/lib/catalog.mjs";
 import { loadRobloxCatalog } from "../src/lib/roblox.mjs";
 
@@ -55,4 +55,21 @@ test("game populer: urutan pengunjung dulu, sisanya cadangan, yang tak layak tam
   const game = new Map(["roblox/a", "roblox/b", "game/c", "game/d"].map((p) => [p, { p }]));
   assert.deepEqual(susunPopuler(["game/c", "roblox/mati", "roblox/b"], game, ["roblox/a", "game/c", "game/d"]).map((g) => g.p), ["game/c", "roblox/b", "roblox/a", "game/d"]);
   assert.equal(susunPopuler([], game, [...game.keys()], 2).length, 2);
+});
+
+test("daftar game populer: game tanpa kode ikut, game tutup tidak, panduan ditautkan bila ada", () => {
+  const d = daftarPopuler({
+    urutan: ["roblox/tutup", "game/genshin-impact", "roblox/fisch", "roblox/sepi"], lang: "en",
+    mobile: [{ id: "gi", slug: "genshin-impact", name: "Genshin Impact", cover: "", hasCodes: true }],
+    roblox: [
+      { id: "tutup", slug: "tutup", name: "Tutup", icon: "", hilang: true, indexable: true, activeCount: 0, players: 0 },
+      { id: "sepi", slug: "sepi", name: "Sepi", icon: "", hilang: false, indexable: false, activeCount: 0, players: 1 },
+      { id: "fisch", slug: "fisch", name: "Fisch", icon: "", hilang: false, indexable: true, activeCount: 0, players: 5 },
+      { id: "ramai", slug: "ramai", name: "Ramai", icon: "", hilang: false, indexable: true, activeCount: 3, players: 9 },
+    ],
+    kodeMobile: [{ game: "gi" }, { game: "gi" }],
+  });
+  assert.deepEqual(d.map((g) => [g.id, g.kode]), [["gi", 2], ["fisch", 0], ["ramai", 3]]);
+  assert.equal(d[1].panduan, "/en/roblox/fisch/guide/");
+  assert.equal(d[2].panduan, null);
 });
