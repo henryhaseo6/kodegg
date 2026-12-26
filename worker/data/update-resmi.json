@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T02:42:44.130Z",
+ "updatedAt": "2026-12-26T02:49:23.082Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -6534,6 +6534,23 @@
   ],
   "practical-basketball": [
    {
+    "id": "1586212466210119854",
+    "waktu": "2026-12-26T02:42:02.347Z",
+    "url": null,
+    "jenis": "event",
+    "kode": [
+     "PBXMAS2026"
+    ],
+    "judul": {
+     "id": "Present drops di semua server",
+     "en": "Present drops across all servers"
+    },
+    "isi": {
+     "id": "Present drop sedang berlangsung di semua server.",
+     "en": "Present drops are happening across all servers."
+    }
+   },
+   {
     "id": "1583620038459312665",
     "waktu": "2026-12-18T23:00:39.406Z",
     "url": "https://www.roblox.com/events/6110108455633289778",
@@ -11434,7 +11451,13 @@
   "1586211252873469992": "c5b953bb82fc",
   "1586211287564681382": "28e58f8819a1",
   "1586211519350186040": "3542108bd1d8",
-  "1586211628582699009": "c5bc1fe1a146"
+  "1586211628582699009": "c5bc1fe1a146",
+  "1586212654794547282": "1f2c56fef2fd",
+  "1586212694342508595": "b665760fd5b2",
+  "1586212576314921013": "078b77346f41",
+  "1586212603334762617": "fcc45ba32c69",
+  "1586212787246342326": "00c0e45d0c9a",
+  "1586212466210119854": "16fec4816628"
  },
  "ditahan": []
 }

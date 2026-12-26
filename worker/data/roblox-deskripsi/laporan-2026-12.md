@@ -5942,3 +5942,17 @@ Catatan AI: Dua kode dari baris CODES dengan pemisah koma. Deskripsi tidak menye
 
 **Tanpa kode & tanpa catatan (2):** Ascendia Online (berubah +1/−1 baris) · Build a Base and Steal (berubah +5/−1 baris)
 
+## 2026-12-26 02:49 UTC — API (claude-haiku-5-5)
+Dibaca 1 deskripsi · 1 kode · 1 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **MANDARIN** · License Plate Generator — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### License Plate Generator · 1926 pemain · [deskripsi](https://www.roblox.com/games/138578132401096/)
+Versi 2026-12-26 02:44 UTC · berubah +1/−1 baris
+  + `MANDARIN — New Year's event code!`
+  − `WINTER - code to celebrate the arrival of winter!`
+Kode:
+- BARU · **MANDARIN** — hadiah: 100 rolls — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+Catatan AI: MANDARIN diumumkan sebagai event code; hadiah 100 rolls diambil dari baris hadiah di bawahnya, bukan dari kalimat yang sama, jadi keterkaitannya diperkirakan. Ajakan join grup untuk bonus tidak dihitung sebagai kode.
+

@@ -1,198 +1,10 @@
 {
  "v": 1,
  "game": {
-  "roblox:fisch": {
-   "nama": "Fisch",
-   "slug": "fisch",
-   "pemain": 314031,
-   "jenis": "baru",
-   "sejak": "2026-12-25T20:07:06.347Z",
-   "kode": [
-    {
-     "code": "ImSoRed",
-     "reward": null,
-     "baru": true,
-     "s": "7618c4ba31",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "resmi": []
-     }
-    },
-    {
-     "code": "ImSoGreen",
-     "reward": null,
-     "baru": true,
-     "s": "4b43aae576",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "resmi": []
-     }
-    },
-    {
-     "code": "MerryChristmas",
-     "reward": "500 Peppermints, Santa Companion skin for Him, 15x Northstar Bait, 30x Gingerbread Grub, 30x Mistletoe Cluster, 30x Candy Cane Cluster, and 🎅 Title",
-     "baru": true,
-     "resmi": true,
-     "s": "8b99b28c50",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg"
-      ],
-      "hadiahSumber": "500 Peppermints, Santa Companion skin for Him, 15x Northstar Bait, 30x Gingerbread Grub, 30x Mistletoe Cluster, 30x Candy Cane Cluster, and 🎅 Title",
-      "resmi": [
-       {
-        "asal": "Fisch #updates (dimasukkan manual)",
-        "waktu": "2026-12-24T17:01:22Z",
-        "url": "https://discord.com/channels/1254502244926361620/1254504632114352239/1585703948164005921",
-        "teks": "Fisch\nCODE: MerryChristmas"
-       }
-      ]
-     }
-    },
-    {
-     "code": "MerryFischmas3",
-     "reward": "250 peppermints, 15 Northstar bait, 25 gingerbread grub, 25 mistletoe clusters, 25 candy cane clusters, and a title (requires level 25+)",
-     "resmi": true,
-     "s": "d0a4b54e31",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg"
-      ],
-      "hadiahSumber": "250 peppermints, 15 Northstar bait, 25 gingerbread grub, 25 mistletoe clusters, 25 candy cane clusters, and a title (requires level 25+)",
-      "resmi": [
-       {
-        "asal": "Fisch #updates (dimasukkan manual)",
-        "waktu": "2026-12-12T16:59:58Z",
-        "url": "https://discord.com/channels/1254502244926361620/1254504632114352239/1581354942004985947",
-        "teks": "Fisch\nCODE: MerryFischmas3"
-       }
-      ]
-     }
-    }
-   ],
-   "titip": [
-    {
-     "code": "MerryChristmas",
-     "reward": "500 Peppermints, Santa Companion skin for Him, 15x Northstar Bait, 30x Gingerbread Grub, 30x Mistletoe Cluster, 30x Candy Cane Cluster, and 🎅 Title",
-     "date": "2026-12-24T17:01:22.000Z",
-     "denSejak": "2026-12-23T11:52:32.941Z",
-     "firstSeenAt": "2026-12-24T17:53:42.466Z",
-     "resmi": true
-    },
-    {
-     "code": "ImSoRed",
-     "reward": "",
-     "denSejak": "2026-12-25T13:55:14.015Z",
-     "firstSeenAt": "2026-12-25T20:02:06.526Z",
-     "date": "2026-12-25T13:55:14.015Z"
-    },
-    {
-     "code": "ImSoGreen",
-     "reward": "",
-     "denSejak": "2026-12-25T13:55:14.015Z",
-     "firstSeenAt": "2026-12-25T20:02:06.526Z",
-     "date": "2026-12-25T13:55:14.015Z"
-    }
-   ]
-  },
-  "roblox:volleyballlegends": {
-   "nama": "Volleyball Legends",
-   "slug": "volleyball-legends",
-   "pemain": 96227,
-   "jenis": "baru",
-   "sejak": "2026-12-25T19:29:33.752Z",
-   "kode": [
-    {
-     "code": "PLEASE_GIMME_AKARI",
-     "reward": "3 Lucky Style Spins",
-     "baru": true,
-     "resmi": true,
-     "s": "0a25d8ea9b",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "resmi": [
-       {
-        "asal": "Volleyball Legends #codes",
-        "waktu": "2026-12-25T18:02:06.328Z",
-        "url": "https://discord.com/channels/1328110081136398427/1330373891402764338/1586081620622839819",
-        "teks": "# NEW CODES\n\nUPDATE_101 = 5 Lucky Style Spins\nMERRY_CHRISTMAS = 5 Lucky Style Spins\nLEAD_FEET_IS_BACK = 5 Lucky Ability Spins\nSPINS_TEST_CODE = 5 Normal Style Spins\nPLEASE_GIMME_AKARI  = 3 Lucky Style Spins"
-       }
-      ]
-     }
-    },
-    {
-     "code": "SPINS_TEST_CODE",
-     "reward": "5 Normal Style Spins",
-     "baru": true,
-     "resmi": true,
-     "s": "674b4cc47c",
-     "putusan": "ok"
-    },
-    {
-     "code": "KEEP_ON_SPINNING",
-     "reward": "2 Lucky Style Spins",
-     "baru": true,
-     "resmi": true,
-     "s": "4042d4ad36",
-     "putusan": "ok"
-    },
-    {
-     "code": "UPDATE_101",
-     "reward": "5 Lucky Style Spins",
-     "resmi": true,
-     "s": "fd34e0631d",
-     "putusan": "ok"
-    },
-    {
-     "code": "MERRY_CHRISTMAS",
-     "reward": "5 Lucky Style Spins",
-     "resmi": true,
-     "s": "f1b4fb3312",
-     "putusan": "ok"
-    },
-    {
-     "code": "LEAD_FEET_IS_BACK",
-     "reward": "5 Lucky Ability Spins",
-     "resmi": true,
-     "s": "674bb3700e",
-     "putusan": "ok"
-    }
-   ],
-   "titip": [
-    {
-     "code": "PLEASE_GIMME_AKARI",
-     "reward": "3 Lucky Style Spins",
-     "denSejak": "2026-12-25T15:19:32.638Z",
-     "firstSeenAt": "2026-12-25T20:02:06.526Z",
-     "resmi": true,
-     "date": "2026-12-25T18:02:06.328Z"
-    },
-    {
-     "code": "KEEP_ON_SPINNING",
-     "reward": "2 Lucky Style Spins",
-     "sejak": "2026-12-25T17:28:49.081Z",
-     "resmi": true,
-     "date": "2026-12-25T17:28:49.081Z"
-    },
-    {
-     "code": "SPINS_TEST_CODE",
-     "reward": "5 Normal Style Spins",
-     "sejak": "2026-12-25T19:31:19.511Z",
-     "resmi": true,
-     "date": "2026-12-25T19:31:19.511Z"
-    }
-   ]
-  },
   "roblox:throw-an-egg-into-space": {
    "nama": "Throw An Egg Into Space",
    "slug": "throw-an-egg-into-space",
-   "pemain": 75328,
+   "pemain": 80066,
    "jenis": "baru",
    "sejak": "2026-12-26T00:45:43.761Z",
    "kode": [
@@ -202,17 +14,7 @@
      "baru": true,
      "resmi": true,
      "s": "26b4de64b7",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "Throw An Egg Into Space #「🆕」update-log",
-        "waktu": "2026-12-26T00:29:05.851000+00:00",
-        "url": "https://discord.com/channels/1576959632059138091/1576960617716121671/1586178994808819784",
-        "teks": "…tars, win presents\n\nalso new:\n✨ eggs can change right before they hatch, the rarest ones get their own scene\n🗺️ new map, 6 players a server\n🤝 trade up to 20 pets at once\n🛒 2 limited pets in the shop: Eye of Winter + Arctic Mech\n🎒 cleaner menus\n\n🎟️ codes: YINYANG + 110KLIKES\n\n🍀 LUCK HOUR <t:1798293600:F>, x5 luck for everyone, up to x10\n\n@Update Pings"
-       }
-      ]
-     }
+     "putusan": "ok"
     },
     {
      "code": "110KLIKES",
@@ -220,88 +22,35 @@
      "baru": true,
      "resmi": true,
      "s": "283c684e88",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "Throw An Egg Into Space #「🆕」update-log",
-        "waktu": "2026-12-26T00:29:05.851000+00:00",
-        "url": "https://discord.com/channels/1576959632059138091/1576960617716121671/1586178994808819784",
-        "teks": "…presents\n\nalso new:\n✨ eggs can change right before they hatch, the rarest ones get their own scene\n🗺️ new map, 6 players a server\n🤝 trade up to 20 pets at once\n🛒 2 limited pets in the shop: Eye of Winter + Arctic Mech\n🎒 cleaner menus\n\n🎟️ codes: YINYANG + 110KLIKES\n\n🍀 LUCK HOUR <t:1798293600:F>, x5 luck for everyone, up to x10\n\n@Update Pings"
-       }
-      ]
-     }
+     "putusan": "ok"
     },
     {
      "code": "METEOR",
      "reward": null,
      "resmi": true,
      "s": "1905641e46",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "Throw An Egg Into Space #「🆕」update-log (dimasukkan manual)",
-        "waktu": "2026-12-19T15:30:00Z",
-        "teks": "INFINITY UPDATE OUT NOW!\nCodes\n`METEOR` `70KLIKES`"
-       }
-      ]
-     }
+     "putusan": "ok"
     },
     {
      "code": "70KLIKES",
      "reward": null,
      "resmi": true,
      "s": "c4e3d50539",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "resmi": [
-       {
-        "asal": "Throw An Egg Into Space #「🆕」update-log (dimasukkan manual)",
-        "waktu": "2026-12-19T15:30:00Z",
-        "teks": "INFINITY UPDATE OUT NOW!\nCodes\n`METEOR` `70KLIKES`"
-       }
-      ]
-     }
+     "putusan": "ok"
     },
     {
      "code": "HOHOHO",
      "reward": "5 Minutes of Earnings",
      "resmi": true,
      "s": "57dd51c75f",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "Throw An Egg Into Space #update-log (dimasukkan manual)",
-        "waktu": "2026-12-12T16:32:00Z",
-        "teks": "UPDATE 3: THE CHRISTMAS UPDATE\nCODES\n`HOHOHO` `30KLIKES`"
-       },
-       {
-        "asal": "Throw An Egg Into Space #codes (dimasukkan manual)",
-        "waktu": "2026-12-17T17:03:00Z",
-        "teks": "OTHER ACTIVE CODES\n・HOHOHO\n・60KLIKES"
-       }
-      ]
-     }
+     "putusan": "ok"
     },
     {
      "code": "TOSSCREW",
      "reward": "+10% LUCK",
      "resmi": true,
      "s": "65f8a36171",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "Throw An Egg Into Space #codes (dimasukkan manual)",
-        "waktu": "2026-12-01T17:24:00Z",
-        "teks": "CODE: TOSSCREW\n\n+10% LUCK, COMMUNITY EXCLUSIVE"
-       }
-      ]
-     }
+     "putusan": "ok"
     }
    ],
    "titip": [
@@ -321,162 +70,910 @@
     }
    ]
   },
-  "roblox:animeadventures": {
-   "nama": "Anime Adventures",
-   "slug": "anime-adventures",
-   "pemain": 67186,
+  "roblox:volleyball-spike-evolved": {
+   "nama": "Volleyball Spike Evolved",
+   "slug": "volleyball-spike-evolved",
+   "pemain": 5658,
    "jenis": "baru",
-   "sejak": "2026-12-25T20:07:06.347Z",
+   "sejak": "2026-12-26T02:07:28.884Z",
    "kode": [
     {
-     "code": "CHRISTMAS26",
-     "reward": "Free 2000 Gems and 25 Star Remnants",
+     "code": "WINTER2026",
+     "reward": null,
      "baru": true,
-     "s": "485438408f",
+     "resmi": true,
+     "s": "377cfbb110",
+     "putusan": "ok"
+    },
+    {
+     "code": "MERRYCHRISTMAS",
+     "reward": null,
+     "baru": true,
+     "resmi": true,
+     "s": "86b9348cdf",
+     "putusan": "ok"
+    },
+    {
+     "code": "BLACKFLASH",
+     "reward": null,
+     "baru": true,
+     "s": "789465b1b5",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "code": "WINTER2026",
+     "reward": "",
+     "denSejak": "2026-12-26T01:42:53.724Z",
+     "firstSeenAt": "2026-12-26T02:01:57.845Z",
+     "resmi": true,
+     "date": "2026-12-26T01:42:53.724Z"
+    },
+    {
+     "code": "MERRYCHRISTMAS",
+     "reward": "",
+     "denSejak": "2026-12-26T01:42:53.724Z",
+     "firstSeenAt": "2026-12-26T02:01:57.845Z",
+     "resmi": true,
+     "date": "2026-12-26T01:42:53.724Z"
+    },
+    {
+     "code": "BLACKFLASH",
+     "reward": "",
+     "denSejak": "2026-12-26T01:42:53.724Z",
+     "firstSeenAt": "2026-12-26T02:01:57.845Z",
+     "lemah": true,
+     "date": "2026-12-26T01:42:53.724Z"
+    }
+   ]
+  },
+  "roblox:survive-zombie-arena": {
+   "nama": "Survive Zombie Arena",
+   "slug": "survive-zombie-arena",
+   "pemain": 5099,
+   "jenis": "baru",
+   "sejak": "2026-12-26T00:13:08.728Z",
+   "kode": [
+    {
+     "code": "Happyholidays",
+     "reward": "2x Snowflakes for 12 hours",
+     "baru": true,
+     "s": "fbe1a9e681",
+     "putusan": "ok"
+    },
+    {
+     "code": "SZA1YEAR",
+     "reward": "Double Anniversary Crates",
+     "s": "ca44b458a3",
+     "putusan": "ok"
+    },
+    {
+     "code": "JINGLE",
+     "reward": "Double Snowflakes",
+     "s": "9bb0d83c54",
+     "putusan": "ok"
+    },
+    {
+     "code": "CYBER",
+     "reward": "2x Credits Boost for (24 Hours)",
+     "s": "9acf5dac9d",
+     "putusan": "ok"
+    },
+    {
+     "code": "DUNGEONS",
+     "reward": "2x Spooky Free Spins",
+     "s": "f5f2ac897e",
+     "putusan": "ok"
+    },
+    {
+     "code": "SPOOKY",
+     "reward": "2x Candy Corn XP for (12 Hours)",
+     "s": "bd85fe29df",
+     "putusan": "ok"
+    },
+    {
+     "code": "UPDATEDAYSWAG",
+     "reward": "1069 Credits, Bloodmoon Crate",
+     "s": "99474f79b8",
+     "putusan": "ok"
+    },
+    {
+     "code": "DELAY",
+     "reward": "2500 Credits, Bloodmoon Crate",
+     "s": "1a18c2d4ed",
+     "putusan": "ok"
+    },
+    {
+     "code": "GALACTIC",
+     "reward": "2x Void Shard (24 Hours)",
+     "s": "0c057b0d91",
+     "putusan": "ok"
+    },
+    {
+     "code": "Zombies",
+     "reward": "2500 Credits",
+     "s": "0df26bfb8f",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "code": "Happyholidays",
+     "reward": "2x Snowflakes for 12 hours",
+     "denSejak": "2026-12-25T22:55:24.482Z",
+     "firstSeenAt": "2026-12-26T00:02:01.921Z",
+     "date": "2026-12-25T22:55:24.482Z"
+    }
+   ]
+  },
+  "roblox:a-bizarre-run": {
+   "nama": "A Bizarre Run",
+   "slug": "a-bizarre-run",
+   "pemain": 4406,
+   "jenis": "baru",
+   "sejak": "2026-12-25T22:07:32.517Z",
+   "kode": [
+    {
+     "code": "MERRYCHRISTMAS",
+     "reward": "2500 CANDY CANES, 2 HEAVENLY, 2 ROKA, 5K CASH",
+     "baru": true,
+     "s": "2bc0e54cd2",
+     "putusan": "ok"
+    },
+    {
+     "code": "UPDATE7",
+     "reward": "1 Shiny Arrow, 1 Roka, 1 Heavenly Arrow, 3k Cash",
+     "baru": true,
+     "s": "8f134f61a6",
+     "putusan": "ok"
+    },
+    {
+     "code": "UPDATE6",
+     "reward": "1 Shiny Arrow, 1 Roka, 1 Heavenly Arrow, 3k Cash",
+     "s": "1dc5d0851c",
+     "putusan": "ok"
+    },
+    {
+     "code": "150KINTERESTED",
+     "reward": "1 Shiny Arrow",
+     "s": "2d4002b354",
+     "putusan": "ok"
+    },
+    {
+     "code": "SORRYFORCODEDELAY",
+     "reward": "2 Arrows, 2 Rokas",
+     "s": "3b55c2cd38",
+     "putusan": "ok"
+    },
+    {
+     "code": "SUNDAYUPDATE",
+     "reward": "Heavenly Arrow, Roka",
+     "s": "f7ddc530b2",
+     "putusan": "ok"
+    },
+    {
+     "code": "SIXPISTOLS",
+     "reward": "2 Arrows, 2 Roka",
+     "s": "2bc14ff3e3",
+     "putusan": "ok"
+    },
+    {
+     "code": "UPDATE5",
+     "reward": "1 Arrow, 2 Roka, 3K Cash",
+     "s": "e0ac8167a4",
+     "putusan": "ok"
+    },
+    {
+     "code": "UPDATE4",
+     "reward": "3K Cash, 1 Arrow, 2 Roka",
+     "s": "d98aeaab87",
+     "putusan": "ok"
+    },
+    {
+     "code": "400KLIKES",
+     "reward": "3K Cash, 1 Shiny Arrow, 1 Roka, 1 Heavenly Arrow",
+     "s": "4ac8bb6f91",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "code": "MERRYCHRISTMAS",
+     "reward": "2500 CANDY CANES, 2 HEAVENLY, 2 ROKA, 5K CASH",
+     "date": "2026-12-25T21:15:05.582Z",
+     "firstSeenAt": "2026-12-25T22:02:06.751Z"
+    },
+    {
+     "code": "UPDATE7",
+     "reward": "1 Shiny Arrow, 1 Roka, 1 Heavenly Arrow, 3k Cash",
+     "date": "2026-12-25T21:15:05.412Z",
+     "firstSeenAt": "2026-12-25T22:02:06.751Z"
+    }
+   ]
+  },
+  "roblox:pixel-blade": {
+   "nama": "Pixel Blade",
+   "slug": "pixel-blade",
+   "pemain": 4181,
+   "jenis": "baru",
+   "sejak": "2026-12-26T00:45:43.761Z",
+   "kode": [
+    {
+     "code": "MERRYCHRISTMAS",
+     "reward": null,
+     "baru": true,
+     "s": "86b9348cdf",
+     "putusan": "ok"
+    },
+    {
+     "code": "2DAYSLEFT",
+     "reward": "1 Wish and 5 Class Dice",
+     "s": "f8fb36c5eb",
+     "putusan": "ok"
+    },
+    {
+     "code": "MAGECLASS",
+     "reward": "1 Wish, 250 Coins and 3 Class Dice",
+     "s": "0126ca9b8f",
+     "putusan": "ok"
+    },
+    {
+     "code": "SERPENT",
+     "reward": "1 Wish and 250 Coins",
+     "s": "7c7fc1377a",
+     "putusan": "ok"
+    },
+    {
+     "code": "MYTHICALS",
+     "reward": "Golden Tooth, 25 Angler Fish, and 500 Coins",
+     "s": "29f7086f0f",
+     "putusan": "ok"
+    },
+    {
+     "code": "1MOREDAY",
+     "reward": "1 The Golden COD, 25 Angler Fish, 5 Class Dice, 300 Coins, and 67 Dead Sticks",
+     "s": "ec7b6bea96",
+     "putusan": "ok"
+    },
+    {
+     "code": "SPOOKY",
+     "reward": "1 Wish",
+     "s": "6746d4f608",
+     "putusan": "ok"
+    },
+    {
+     "code": "SORRY4BUG",
+     "reward": "1 Wish",
+     "s": "dce719e4d3",
+     "putusan": "ok"
+    },
+    {
+     "code": "OMEGAYT",
+     "reward": "3x Class Dice, 3x Revives, and 400 Coins",
+     "s": "2280a4aadd",
+     "putusan": "ok"
+    },
+    {
+     "code": "CHRONOS",
+     "reward": "1 Wish",
+     "s": "e9cddbcaf3",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "code": "MERRYCHRISTMAS",
+     "reward": "",
+     "denSejak": "2026-12-25T15:01:10.192Z",
+     "firstSeenAt": "2026-12-26T00:33:42.618Z",
+     "lemah": true,
+     "date": "2026-12-25T15:01:10.192Z"
+    }
+   ]
+  },
+  "roblox:block-tower": {
+   "nama": "Block Tower",
+   "slug": "block-tower",
+   "pemain": 4078,
+   "jenis": "baru",
+   "sejak": "2026-12-25T19:47:52.166Z",
+   "kode": [
+    {
+     "code": "MERRYCHRISTMAS",
+     "reward": "an exclusive skin and coins",
+     "baru": true,
+     "resmi": true,
+     "s": "349220dae0",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "code": "MERRYCHRISTMAS",
+     "reward": "an exclusive skin and coins",
+     "firstSeenAt": "2026-12-25T19:42:55.591Z",
+     "resmi": true,
+     "date": "2026-12-25T19:42:55.591Z"
+    }
+   ]
+  },
+  "roblox:anime-final-quest": {
+   "nama": "Anime Final Quest",
+   "slug": "anime-final-quest",
+   "pemain": 1637,
+   "jenis": "baru",
+   "sejak": "2026-12-26T00:13:08.728Z",
+   "kode": [
+    {
+     "code": "MERRY CHRISTMAS",
+     "reward": null,
+     "baru": true,
+     "s": "153df04542",
+     "putusan": "ok"
+    },
+    {
+     "code": "ROAD TO INSTINCT",
+     "reward": null,
+     "s": "49a1c9cab1",
+     "putusan": "ok"
+    },
+    {
+     "code": "EOS",
+     "reward": "30 Runes, 30 Gear Lucky Spins,25 Weapon Lucky Spins, 40 Raid Tickets, and 200K Cash",
+     "s": "6c49991848",
+     "putusan": "ok"
+    },
+    {
+     "code": "QOLQOLUPDATE",
+     "reward": "30 Runes, 30 Gear Lucky Spin ,25 Weapon Lucky Spin, 40 Raid Tickets, 200K Cash",
+     "s": "9fe20389f3",
+     "putusan": "ok"
+    },
+    {
+     "code": "GOKU",
+     "reward": "50 Runes, 100K Cash, 50 Weapon Lucky Spins",
+     "s": "168f6139fa",
+     "putusan": "ok"
+    },
+    {
+     "code": "QOLFEATURES",
+     "reward": "20 Raid Tickets, 30 Gear Lucky Spins",
+     "s": "6b1e36fe5c",
+     "putusan": "ok"
+    },
+    {
+     "code": "SORRYFORTHEDELAY",
+     "reward": "100 Runes, 30 Shiny Crystals",
+     "s": "0590968a03",
+     "putusan": "ok"
+    },
+    {
+     "code": "LORD",
+     "reward": "30 Raid Tickets, 30 Gear Lucky Spins",
+     "s": "78cf67610e",
+     "putusan": "ok"
+    },
+    {
+     "code": "HELLOHELLO",
+     "reward": "100 Runes, 100K gold, 50 Lucky Weapon Spins",
+     "s": "bb02f0ba75",
+     "putusan": "ok"
+    },
+    {
+     "code": "ASTO",
+     "reward": "1 Shiny Crystal",
+     "s": "3cb684932e",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "code": "MERRY CHRISTMAS",
+     "reward": "",
+     "denSejak": "2026-12-25T20:06:28.757Z",
+     "firstSeenAt": "2026-12-26T00:02:01.921Z",
+     "lemah": true,
+     "date": "2026-12-25T20:06:28.757Z"
+    }
+   ]
+  },
+  "roblox:hunty-zombies": {
+   "nama": "Hunty Zombies",
+   "slug": "hunty-zombies",
+   "pemain": 1376,
+   "jenis": "baru",
+   "sejak": "2026-12-25T22:07:32.517Z",
+   "kode": [
+    {
+     "code": "HappyChristmasHuntyZombies!",
+     "reward": "200 Spins, 200 Traits",
+     "baru": true,
+     "s": "3de5229af9",
+     "putusan": "ok"
+    },
+    {
+     "code": "WinterStar!",
+     "reward": "30 Weapon Spins, 20 Lucky Perk Spins, 20 Traits",
+     "s": "0062e82ddf",
+     "putusan": "ok"
+    },
+    {
+     "code": "NewCampaign!",
+     "reward": "30 Weapon Spins, 20 Lucky Perk Spins, 20 Traits",
+     "s": "bb9b086a72",
+     "putusan": "ok"
+    },
+    {
+     "code": "NewEndless!",
+     "reward": "30 Weapon Spins, 20 Lucky Perk Spins, 20 Traits",
+     "s": "e61f806911",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "code": "HappyChristmasHuntyZombies!",
+     "reward": "200 Spins, 200 Traits",
+     "date": "2026-12-25T21:17:18.570Z",
+     "denSejak": "2026-12-24T18:08:20.863Z",
+     "firstSeenAt": "2026-12-25T05:02:01.145Z"
+    }
+   ]
+  },
+  "roblox:practical-basketball": {
+   "nama": "Practical Basketball",
+   "slug": "practical-basketball",
+   "pemain": 62877,
+   "jenis": "baru",
+   "sejak": "2026-12-26T02:50:51.467Z",
+   "kode": [
+    {
+     "code": "PBXMAS2026",
+     "reward": null,
+     "baru": true,
+     "resmi": true,
+     "s": "6a8b3cffbc",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "Practical's Games",
+        "waktu": "2026-12-26T02:42:02.347000+00:00",
+        "teks": "Go in game NOW ❗\nxx:12\nPRESENT DROPS HAVE BEGAN ACROSS ALL SERVERS\nJolly Yung 🎅🎄 [tir], Role icon, Owner — 3:18 AM\n@everyone \nCode: PBXMAS2026"
+       },
+       {
+        "asal": "Practical's Games #announcements",
+        "waktu": "2026-12-25T23:18:09.971Z",
+        "url": "https://discord.com/channels/1060059704925098054/1060071649870884885/1586161159906656298",
+        "teks": "@everyone \nCode: **PBXMAS2026**"
+       }
+      ]
+     }
+    },
+    {
+     "code": "XMAS2026",
+     "reward": "30,000 Coins, 100 Tickets, 2x Coins, Badges, Rep (5 Games Each)",
+     "baru": true,
+     "resmi": true,
+     "s": "c7c8b5a123",
+     "putusan": "ok"
+    },
+    {
+     "code": "CHRISTMAS2026",
+     "reward": "15,000 Coins",
+     "resmi": true,
+     "s": "ccc5adc7a2",
+     "putusan": "ok"
+    },
+    {
+     "code": "XMASUPDATE",
+     "reward": "15,000 Coins",
+     "resmi": true,
+     "s": "10e0a45f75",
+     "putusan": "ok"
+    },
+    {
+     "code": "QUICKUPDATE",
+     "reward": "15,000 Coins",
+     "resmi": true,
+     "s": "79549e644d",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "code": "XMAS2026",
+     "reward": "30,000 Coins, 100 Tickets, 2x Coins, Badges, Rep (5 Games Each)",
+     "sejak": "2026-12-25T04:20:00.000Z",
+     "resmi": true,
+     "date": "2026-12-25T04:20:00.000Z",
+     "firstSeenAt": "2026-12-25T15:02:02.386Z",
+     "bulk": true
+    },
+    {
+     "code": "PBXMAS2026",
+     "reward": "",
+     "sejak": "2026-12-26T02:42:02.347Z",
+     "resmi": true,
+     "date": "2026-12-26T02:42:02.347Z"
+    }
+   ]
+  },
+  "roblox:shinobi-origins": {
+   "nama": "Shinobi Origins",
+   "slug": "shinobi-origins",
+   "pemain": 30995,
+   "jenis": "baru",
+   "sejak": "2026-12-26T02:50:51.467Z",
+   "kode": [
+    {
+     "code": "CANDYSHUTDOWN",
+     "reward": "30 Spins + 15 Min 2x Drop + 15K Candy + 1 Stat reset",
+     "baru": true,
+     "resmi": true,
+     "s": "d93c8175a7",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "Shinobi Origins #codes",
+        "waktu": "2026-12-25T21:15:21.385Z",
+        "url": "https://discord.com/channels/1572328438461890660/1572445218983383040/1586130253816930425",
+        "teks": "## CANDYSHUTDOWN\n\n- _+30 Spins, 15 Min 2x Drop, 15K Candy and 1 Stat reset!_\n\n<@&1573915974573232249>"
+       }
+      ]
+     }
+    },
+    {
+     "code": "SNOWY",
+     "reward": "1x Skill Tree Reset + 1x Stat Reset (your points) + 25,000 Candy Canes",
+     "baru": true,
+     "resmi": true,
+     "s": "63dabde8a2",
+     "putusan": "ok"
+    },
+    {
+     "code": "MERRYCHRISTMAS",
+     "reward": "100 SPINS + 15 MIN 2X LUCK",
+     "baru": true,
+     "resmi": true,
+     "s": "7769d59599",
+     "putusan": "ok"
+    },
+    {
+     "code": "SNOWNOW",
+     "reward": "30 SPINS",
+     "baru": true,
+     "resmi": true,
+     "s": "bb6293875b",
+     "putusan": "ok"
+    },
+    {
+     "code": "ICEKINGANDSANTA",
+     "reward": "2X DROP - 3 HOURS",
+     "baru": true,
+     "resmi": true,
+     "s": "f57d697983",
+     "putusan": "ok"
+    },
+    {
+     "code": "LOVEYALL",
+     "reward": "2X XP 20 MINUTES",
+     "baru": true,
+     "resmi": true,
+     "s": "fe16788759",
+     "putusan": "ok"
+    },
+    {
+     "code": "10MVISITS",
+     "reward": "2x Drops for 1 Hour",
+     "resmi": true,
+     "s": "164f6be93c",
+     "putusan": "ok"
+    },
+    {
+     "code": "BUGFIX",
+     "reward": "75 Spins, 15 minutes of 2x Drops",
+     "resmi": true,
+     "s": "1f8bfc3da5",
+     "putusan": "ok"
+    },
+    {
+     "code": "THELASTSHUTDOWN",
+     "reward": "100 Spins, 20 minutes of all buffs",
+     "resmi": true,
+     "s": "ff38d5665e",
+     "putusan": "ok"
+    },
+    {
+     "code": "SUZANOAWAITED",
+     "reward": "75 Spins, 3 Skill Tree Resets",
+     "resmi": true,
+     "s": "4a467ebe65",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "code": "MERRYCHRISTMAS",
+     "reward": "100 SPINS + 15 MIN 2X LUCK",
+     "sejak": "2026-12-24T23:01:53.329Z",
+     "resmi": true,
+     "date": "2026-12-24T23:01:53.329Z",
+     "firstSeenAt": "2026-12-25T19:42:55.591Z",
+     "bulk": true
+    },
+    {
+     "code": "SNOWNOW",
+     "reward": "30 SPINS",
+     "sejak": "2026-12-24T23:01:53.329Z",
+     "resmi": true,
+     "date": "2026-12-24T23:01:53.329Z",
+     "firstSeenAt": "2026-12-25T19:42:55.591Z",
+     "bulk": true
+    },
+    {
+     "code": "ICEKINGANDSANTA",
+     "reward": "2X DROP - 3 HOURS",
+     "sejak": "2026-12-24T23:01:53.329Z",
+     "resmi": true,
+     "date": "2026-12-24T23:01:53.329Z",
+     "firstSeenAt": "2026-12-25T19:42:55.591Z",
+     "bulk": true
+    },
+    {
+     "code": "LOVEYALL",
+     "reward": "2X XP 20 MINUTES",
+     "sejak": "2026-12-24T23:01:53.329Z",
+     "resmi": true,
+     "date": "2026-12-24T23:01:53.329Z",
+     "firstSeenAt": "2026-12-25T19:42:55.591Z",
+     "bulk": true
+    },
+    {
+     "code": "SNOWY",
+     "reward": "1x Skill Tree Reset + 1x Stat Reset (your points) + 25,000 Candy Canes",
+     "sejak": "2026-12-25T07:50:04.918Z",
+     "resmi": true,
+     "date": "2026-12-25T07:50:04.918Z",
+     "firstSeenAt": "2026-12-25T19:42:55.591Z",
+     "bulk": true
+    },
+    {
+     "code": "CANDYSHUTDOWN",
+     "reward": "30 Spins + 15 Min 2x Drop + 15K Candy + 1 Stat reset",
+     "sejak": "2026-12-25T21:15:21.385Z",
+     "resmi": true,
+     "date": "2026-12-25T21:15:21.385Z"
+    }
+   ]
+  },
+  "roblox:grimwilds": {
+   "nama": "Grimwilds",
+   "slug": "grimwilds",
+   "pemain": 14892,
+   "jenis": "baru",
+   "sejak": "2026-12-26T02:50:51.467Z",
+   "kode": [
+    {
+     "code": "20kccubonus",
+     "reward": null,
+     "baru": true,
+     "resmi": true,
+     "s": "77d04ccdec",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "Grimwilds #updates",
+        "waktu": "2026-12-25T23:07:44.712Z",
+        "url": "https://discord.com/channels/1487106852025270385/1581342366084767794/1586158537380208712",
+        "teks": "- 20kccubonus (code)"
+       }
+      ]
+     }
+    },
+    {
+     "code": "Christmas",
+     "reward": null,
+     "baru": true,
+     "resmi": true,
+     "s": "54a7e169d2",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "Grimwilds #announcement",
+        "waktu": "2026-12-25T05:00:35.213Z",
+        "url": "https://discord.com/channels/1487106852025270385/1487107095747629077/1585884945031757895",
+        "teks": "@everyone MERRY CHRISTMAS \nCode: Christmas"
+       },
+       {
+        "asal": "Grimwilds",
+        "waktu": "2026-12-24T22:04:50.182Z",
+        "url": "https://discord.com/channels/1487106852025270385/1585747756109005024/1585780317988327576",
+        "teks": "…youtu.be/rDrFn4sKOOM?is=Wf6bmRqfzWb1jdAF\n\nhttps://youtu.be/ZLDCebYKor8?is=3aEx9J3rskXTXK25\nKrampus | Grimwilds OST\nThe Krampus OST for the Grimsmas event on Grimwilds.\n\nComposed by Lazarus Music.\nGrimsmas Cheer! | Grimwilds OST\nThe Lobby OST from the Grimsmas Christmas event!\n\nComposed by Lazarus Music"
+       }
+      ]
+     }
+    },
+    {
+     "code": "35KLIKES",
+     "reward": "Likely rewards: 10 Race Rerolls and 5 Variant Rerolls",
+     "endsAt": "2026-12-29T15:06:35.766Z",
+     "resmi": true,
+     "s": "d27d3e98e7",
      "bukti": {
       "sumber": [
        "Roblox Den"
       ],
-      "hadiahSumber": "Free 2000 Gems and 25 Star Remnants",
-      "resmi": []
+      "hadiahSumber": "Likely rewards: 10 Race Rerolls and 5 Variant Rerolls",
+      "resmi": [
+       {
+        "asal": "Grimwilds #announcement",
+        "waktu": "2026-12-22T15:06:35.766Z",
+        "url": "https://discord.com/channels/1487106852025270385/1487107095747629077/1584950288647721011",
+        "teks": "Code: **35KLIKES** (lasts 7 days)\nNext code at 50K likes!"
+       }
+      ]
      }
     },
     {
-     "code": "MATCHMAKINGFIX1226",
-     "reward": "rewards (level 20+)",
-     "s": "ca196ba194",
+     "code": "GRIMSMAS",
+     "reward": "Likely rewards: 20 Race Rerolls and 10 Variant Rerolls",
+     "resmi": true,
+     "s": "89eb5ef4c3",
      "bukti": {
       "sumber": [
-       "RoCodes.gg"
-      ],
-      "hadiahSumber": "rewards (level 20+)",
-      "resmi": []
-     }
-    },
-    {
-     "code": "NIGHTMAREARENA",
-     "reward": "rewards (level 20+)",
-     "s": "9eef329a25",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg"
-      ],
-      "hadiahSumber": "rewards (level 20+)",
-      "resmi": []
-     }
-    },
-    {
-     "code": "SORRY4SHUTDOWN",
-     "reward": "rewards (level 20+)",
-     "s": "ee0caadfc5",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg"
-      ],
-      "hadiahSumber": "rewards (level 20+)",
-      "resmi": []
-     }
-    },
-    {
-     "code": "SWORDSMITH",
-     "reward": "rewards (level 20+)",
-     "s": "9a51e1e302",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg",
        "Roblox Den"
       ],
-      "hadiahSumber": "rewards (level 20+)",
-      "resmi": []
+      "hadiahSumber": "Likely rewards: 20 Race Rerolls and 10 Variant Rerolls",
+      "resmi": [
+       {
+        "asal": "Grimwilds #updates",
+        "waktu": "2026-12-21T22:20:02.681Z",
+        "url": "https://discord.com/channels/1487106852025270385/1581342366084767794/1584696981689868469",
+        "teks": "…ares healing. Once per fight, you or an ally dropping below 35% health gets a ward worth 12% of max health\n- Vow Ring: damage 1% → 0.5%, max health 0.5% → 0.25%, block 0.5% → 0.25% per Dread\n- Crown of Thorns: 1 → 3 elite kills per stack\n\n@everyone Use code **GRIMSMAS**."
+       },
+       {
+        "asal": "Grimwilds",
+        "waktu": "2026-12-24T22:04:50.182Z",
+        "url": "https://discord.com/channels/1487106852025270385/1585747756109005024/1585780317988327576",
+        "teks": "@everyone Behold! The Grimsmas Original Soundtrack!\n\nhttps://youtu.be/rDrFn4sKOOM?is=Wf6bmRqfzWb1jdAF\n\nhttps://youtu.be/ZLDCebYKor8?is=3aEx9J3rskXTXK25\nKrampus | Grimwilds OST\nThe Krampus OST for the Grimsmas event on Grimwilds.\n\nComposed by Lazarus Music.\nGrimsmas Cheer! | Grimwilds OST\nT…"
+       }
+      ]
      }
     },
     {
-     "code": "2MILLIONFAVES",
-     "reward": "Star Remnant and 2,000 Gems",
-     "s": "0805ff9c22",
+     "code": "RELEASE",
+     "reward": "Likely rewards: 12 Race Rerolls and 7 Variant Rerolls",
+     "resmi": true,
+     "s": "29437a5618",
      "bukti": {
       "sumber": [
-       "RoCodes.gg",
        "Roblox Den"
       ],
-      "hadiahSumber": "Star Remnant and 2,000 Gems",
-      "resmi": []
-     }
-    },
-    {
-     "code": "CELESTIALCOMPASSU21",
-     "reward": "Celestial Compass (Update 21)",
-     "s": "2b203db6a0",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg",
-       "Roblox Den"
-      ],
-      "hadiahSumber": "Celestial Compass (Update 21)",
-      "resmi": []
-     }
-    },
-    {
-     "code": "SUMMERCOMEBACK",
-     "reward": "Rewards (Requires Level 20+)",
-     "s": "8dd702bced",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg",
-       "Roblox Den"
-      ],
-      "hadiahSumber": "Rewards (Requires Level 20+)",
-      "resmi": []
-     }
-    },
-    {
-     "code": "AACOMEBACK",
-     "reward": "25 Star Remnants, 5 Star Fruit Capsules",
-     "s": "fe0394eb3d",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg",
-       "Roblox Den"
-      ],
-      "hadiahSumber": "25 Star Remnants, 5 Star Fruit Capsules",
-      "resmi": []
+      "hadiahSumber": "Likely rewards: 12 Race Rerolls and 7 Variant Rerolls",
+      "resmi": [
+       {
+        "asal": "Grimwilds #updates (dimasukkan manual)",
+        "waktu": "2026-12-12T16:58:00Z",
+        "teks": "Use code: RELEASE(this code doesn't require a level, but future ones will)"
+       },
+       {
+        "asal": "Grimwilds",
+        "waktu": "2026-12-25T05:38:36.915Z",
+        "url": "https://discord.com/channels/1487106852025270385/1585747756109005024/1585894515183591458",
+        "teks": "Expect the full Soundtrack release in around 2-3 weeks! Stay tuned!"
+       },
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "Use code RELEASE\nGrimwilds is a turn-based roguelike adventure on Roblox where you create your own hero and venture into an overgrown, hostile world alongside up to three friends.\n\nEngage in strategic turn-based combat where timing, coordination, and teamwork are essential to…"
+       }
+      ]
      }
     }
    ],
    "titip": [
     {
-     "code": "CHRISTMAS26",
-     "reward": "Free 2000 Gems and 25 Star Remnants",
-     "denSejak": "2026-12-25T19:52:53.403Z",
-     "firstSeenAt": "2026-12-25T20:02:06.526Z",
-     "date": "2026-12-25T19:52:53.403Z"
+     "code": "Christmas",
+     "reward": "",
+     "sejak": "2026-12-25T05:00:35.213Z",
+     "resmi": true,
+     "date": "2026-12-25T05:00:35.213Z"
+    },
+    {
+     "code": "20kccubonus",
+     "reward": "",
+     "sejak": "2026-12-25T23:07:44.712Z",
+     "resmi": true,
+     "date": "2026-12-25T23:07:44.712Z"
     }
    ]
   },
   "roblox:ascendia-online": {
    "nama": "Ascendia Online",
    "slug": "ascendia-online",
-   "pemain": 10240,
+   "pemain": 10466,
    "jenis": "baru",
    "sejak": "2026-12-25T19:47:52.166Z",
    "kode": [
+    {
+     "code": "XMAS4LIFE",
+     "reward": null,
+     "baru": true,
+     "resmi": true,
+     "s": "0b310c6c88",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "Ascendia Online",
+        "waktu": "2026-12-26T02:35:19.956000+00:00",
+        "teks": "restart with fixes now!\ncode: XMAS4LIFE\n15 race 15 lineage 5 blessings\nmode codes through out the day\nImage\nthe boss does % based damage and u do a min of 2.5k damage for the under lvl 130\n@everyone restarting servers now health of krampus is halfed required damage is 600k \naccessorys buffed\n@every…"
+       }
+      ]
+     }
+    },
+    {
+     "code": "LASTXMASRESTART",
+     "reward": null,
+     "baru": true,
+     "resmi": true,
+     "s": "b14e5c4dbb",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "Ascendia Online",
+        "waktu": "2026-12-26T02:35:19.956000+00:00",
+        "teks": "…ssings\nmode codes through out the day\nImage\nthe boss does % based damage and u do a min of 2.5k damage for the under lvl 130\n@everyone restarting servers now health of krampus is halfed required damage is 600k \naccessorys buffed\n@everyone FINal restart code : LASTXMASRESTART\nZEUS MADE A CODE w ZEUS : ZEUSXMAS\nalso the code: xmas doesnt work stop spamming please\n[Zeus] PING ME INSTEAD [ASCN], Role icon, Community Manager — 12:40 AM\nW Iby and Zeus\nalso guys camera fix will happen tomorrow\nand the hats making u bald\nto small fixes\n[…"
+       }
+      ]
+     }
+    },
+    {
+     "code": "ZEUSXMAS",
+     "reward": null,
+     "baru": true,
+     "resmi": true,
+     "s": "a4db4bf84f",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "Ascendia Online",
+        "waktu": "2026-12-26T02:35:19.956000+00:00",
+        "teks": "…e\nthe boss does % based damage and u do a min of 2.5k damage for the under lvl 130\n@everyone restarting servers now health of krampus is halfed required damage is 600k \naccessorys buffed\n@everyone FINal restart code : LASTXMASRESTART\nZEUS MADE A CODE w ZEUS : ZEUSXMAS\nalso the code: xmas doesnt work stop spamming please\n[Zeus] PING ME INSTEAD [ASCN], Role icon, Community Manager — 12:40 AM\nW Iby and Zeus\nalso guys camera fix will happen tomorrow\nand the hats making u bald\nto small fixes\n[Zeus] PING ME INSTEAD [ASCN], Role…"
+       }
+      ]
+     }
+    },
+    {
+     "code": "ZeusFix",
+     "reward": null,
+     "baru": true,
+     "resmi": true,
+     "s": "a77566a0e0",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "Ascendia Online",
+        "waktu": "2026-12-26T02:35:19.956000+00:00",
+        "teks": "…ing u bald\nto small fixes\n[Zeus] PING ME INSTEAD [ASCN], Role icon, Community Manager — 3:26 AM\n@everyone monarch race giveaway is now up! Sorry for the late fix peeps❤️\n[Zeus] PING ME INSTEAD [ASCN], Role icon, Community Manager — 3:38 AM\n@everyone Use code: ZeusFix\n\nSmall fix made for monarch giveaway bug that we have now fixed so make sure to enter that giveaway"
+       }
+      ]
+     }
+    },
     {
      "code": "MOVIE3",
      "reward": "20 Race Spins + 5 Lineage & Blessing spins",
      "baru": true,
      "resmi": true,
      "s": "ac70bef061",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "Ascendia Online #announcements",
-        "waktu": "2026-12-25T19:21:36.284Z",
-        "url": "https://discord.com/channels/1571014994550849537/1571795957987934249/1586101627268366367",
-        "teks": "NEW CODE: MOVIE3 - 20 Race Spins, 5 Lineage & Blessing spins!"
-       }
-      ]
-     }
+     "putusan": "ok"
     },
     {
      "code": "UPDATESOON",
@@ -485,20 +982,7 @@
      "baru": true,
      "resmi": true,
      "s": "e6d5ae410d",
-     "bukti": {
-      "sumber": [
-       "Beebom"
-      ],
-      "hadiahSumber": "5 Race Spins + 2 Blessing Spins",
-      "resmi": [
-       {
-        "asal": "Ascendia Online #announcements",
-        "waktu": "2026-12-25T07:31:46.018Z",
-        "url": "https://discord.com/channels/1571014994550849537/1571795957987934249/1585922990745591850",
-        "teks": "…AS FLOOR UPDATE ❄️🎄\n\nThe **XMAS Floor Update** drops <t:1798228800:F> ⏰\n🎁 That's <t:1798228800:R>!\n\n🔔 **Hit \"Notify Me\" on the event so you don't miss it:**\nhttps://www.roblox.com/events/7194628697496879700\n\n## 🎟️ CODES\n🎅 `XMAS` - **25 Race Spins** 🧬\n⏳ `UPDATESOON` - **5 Race Spins** 🧬 + **2 Blessing Spins** ✨\n\nSee you there, and Merry Christmas! 🎄⚔️\nGet some sleep and celebrate Xmas with your family!\n@everyone (More codes on Update; these codes last 1 week)\nXMAS EVENT - [🔥HADES] Ascendia Online\nxmas dungeon with ex…"
-       }
-      ]
-     }
+     "putusan": "ok"
     },
     {
      "code": "XMAS",
@@ -507,26 +991,7 @@
      "baru": true,
      "resmi": true,
      "s": "d2de15866c",
-     "bukti": {
-      "sumber": [
-       "Beebom"
-      ],
-      "hadiahSumber": "25 Race Spins",
-      "resmi": [
-       {
-        "asal": "Ascendia Online #announcements",
-        "waktu": "2026-12-25T07:31:46.018Z",
-        "url": "https://discord.com/channels/1571014994550849537/1571795957987934249/1585922990745591850",
-        "teks": "# 🎄❄️ XMAS FLOOR UPDATE ❄️🎄\n\nThe **XMAS Floor Update** drops <t:1798228800:F> ⏰\n🎁 That's <t:1798228800:R>!\n\n🔔 **Hit \"Notify Me\" on the event so you don't miss it:**\nhttps://www.roblox.com/events/7194628697496879700\n\n## 🎟️ CODES\n🎅 `XMAS` - **25 Race Spins** 🧬\n⏳ `UP…\n[batas waktu/kuota di pesan yang sama] @everyone (More codes on Update; these codes last 1 week)"
-       },
-       {
-        "asal": "Ascendia Online #announcements",
-        "waktu": "2026-12-25T19:37:17.331Z",
-        "url": "https://discord.com/channels/1571014994550849537/1571795957987934249/1586105574305566751",
-        "teks": "Another code: XMAS for X3 drop for 1 hour!!!"
-       }
-      ]
-     }
+     "putusan": "tahan"
     },
     {
      "code": "IBYISGOATED",
@@ -549,34 +1014,6 @@
      "endsAt": "2026-12-26T14:38:00Z",
      "resmi": true,
      "s": "df1b606340",
-     "putusan": "ok"
-    },
-    {
-     "code": "500CCU",
-     "reward": "10 Race, 10 Lineage & 3 Blessing Spins",
-     "resmi": true,
-     "s": "af1f7d98eb",
-     "putusan": "ok"
-    },
-    {
-     "code": "400CCU",
-     "reward": "5 Race Spins",
-     "resmi": true,
-     "s": "cabee809d7",
-     "putusan": "ok"
-    },
-    {
-     "code": "Wrath",
-     "reward": "3 Blessing Spins",
-     "resmi": true,
-     "s": "067257fd27",
-     "putusan": "ok"
-    },
-    {
-     "code": "FADE",
-     "reward": "3x Drop Rate (1 Hour)",
-     "resmi": true,
-     "s": "44c9d0b78f",
      "putusan": "ok"
     }
    ],
@@ -607,476 +1044,263 @@
      "sejak": "2026-12-25T19:21:36.284Z",
      "resmi": true,
      "date": "2026-12-25T19:21:36.284Z"
+    },
+    {
+     "code": "XMAS4LIFE",
+     "reward": "",
+     "sejak": "2026-12-26T02:35:19.956Z",
+     "resmi": true,
+     "date": "2026-12-26T02:35:19.956Z"
+    },
+    {
+     "code": "LASTXMASRESTART",
+     "reward": "",
+     "sejak": "2026-12-26T02:35:19.956Z",
+     "resmi": true,
+     "date": "2026-12-26T02:35:19.956Z"
+    },
+    {
+     "code": "ZEUSXMAS",
+     "reward": "",
+     "sejak": "2026-12-26T02:35:19.956Z",
+     "resmi": true,
+     "date": "2026-12-26T02:35:19.956Z"
+    },
+    {
+     "code": "ZeusFix",
+     "reward": "",
+     "sejak": "2026-12-26T02:35:19.956Z",
+     "resmi": true,
+     "date": "2026-12-26T02:35:19.956Z"
     }
    ]
   },
-  "roblox:basketballzero": {
-   "nama": "Basketball Zero",
-   "slug": "basketball-zero",
-   "pemain": 7875,
+  "roblox:operation-z-day": {
+   "nama": "Operation Z-Day",
+   "slug": "operation-z-day",
+   "pemain": 8548,
    "jenis": "baru",
-   "sejak": "2026-12-25T20:07:06.347Z",
+   "sejak": "2026-12-26T02:50:51.467Z",
    "kode": [
     {
-     "code": "Grinch",
+     "code": "DESCENT",
      "reward": null,
      "baru": true,
-     "s": "db6af260ce",
+     "resmi": true,
+     "s": "5c8ba79aef",
      "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "resmi": []
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "jCaffie's Games #codes",
+        "waktu": "2026-12-26T00:28:02.052Z",
+        "url": "https://discord.com/channels/741281919135907991/1580050404404891751/1586178742768763063",
+        "teks": "DESCENT"
+       },
+       {
+        "asal": "jCaffie's Games #sub-announcement",
+        "waktu": "2026-12-26T00:27:29.406Z",
+        "url": "https://discord.com/channels/741281919135907991/1580542446713053204/1586178605841522829",
+        "teks": "||@everyone||\n\nNEW CODES: CHRISTMAS2026, DESCENT"
+       }
+      ]
      }
     },
     {
-     "code": "15GRINCH",
+     "code": "CHRISTMAS2026",
      "reward": null,
      "baru": true,
-     "s": "ad5b9ec9b9",
+     "resmi": true,
+     "s": "e882b134ec",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "jCaffie's Games #codes",
+        "waktu": "2026-12-26T00:27:59.212Z",
+        "url": "https://discord.com/channels/741281919135907991/1580050404404891751/1586178730857070715",
+        "teks": "CHRISTMAS2026"
+       },
+       {
+        "asal": "jCaffie's Games #sub-announcement",
+        "waktu": "2026-12-26T00:27:29.406Z",
+        "url": "https://discord.com/channels/741281919135907991/1580542446713053204/1586178605841522829",
+        "teks": "||@everyone||\n\nNEW CODES: CHRISTMAS2026, DESCENT"
+       }
+      ]
+     }
+    },
+    {
+     "code": "15KDC",
+     "reward": "x2 Elite Implants",
+     "resmi": true,
+     "s": "73e244f9da",
      "bukti": {
       "sumber": [
        "Roblox Den"
       ],
-      "resmi": []
+      "resmi": [
+       {
+        "asal": "jCaffie's Games #codes (dimasukkan manual)",
+        "waktu": "2026-12-21T03:13:00Z",
+        "url": "https://discord.com/channels/741281919135907991/1580050404404891751/1584408401549463634",
+        "teks": "NEW CODE 15KDC x2 Elite Implants"
+       }
+      ]
      }
     },
     {
-     "code": "WINTERPASS",
-     "reward": "10 Lucky Spins, 10,000 Cash",
-     "s": "f9d3537ecb",
+     "code": "1MFAVORITES",
+     "reward": "1 Mythic Implant Case and 1 Elite Implant Case",
+     "resmi": true,
+     "s": "86253aee7f",
      "bukti": {
       "sumber": [
-       "RoCodes.gg"
+       "Beebom"
       ],
-      "hadiahSumber": "10 Lucky Spins, 10,000 Cash",
-      "resmi": []
+      "hadiahSumber": "1 Mythic Implant Case and 1 Elite Implant Case",
+      "resmi": [
+       {
+        "asal": "jCaffie's Games #codes (dimasukkan manual)",
+        "waktu": "2026-12-17T03:39:00Z",
+        "url": "https://discord.com/channels/741281919135907991/1580050404404891751/1582965514173550667",
+        "teks": "1MFAVORITES\n1MILLY"
+       }
+      ]
      }
     },
     {
-     "code": "15WINTERPASS",
-     "reward": "10 Lucky Spins, 50,000 Cash",
-     "s": "bdac92e2d8",
+     "code": "1MILLY",
+     "reward": "1 Mythic Crate",
+     "resmi": true,
+     "s": "c998dd5fe7",
      "bukti": {
       "sumber": [
-       "RoCodes.gg"
+       "Beebom"
       ],
-      "hadiahSumber": "10 Lucky Spins, 50,000 Cash",
-      "resmi": []
+      "hadiahSumber": "1 Mythic Crate",
+      "resmi": [
+       {
+        "asal": "jCaffie's Games #codes (dimasukkan manual)",
+        "waktu": "2026-12-17T03:39:00Z",
+        "url": "https://discord.com/channels/741281919135907991/1580050404404891751/1582965514173550667",
+        "teks": "1MFAVORITES\n1MILLY"
+       }
+      ]
      }
     },
     {
-     "code": "GHOUL",
-     "reward": "10 Lucky Spins, 10,000 Cash",
-     "s": "dee37f20f9",
+     "code": "LITTLEGIFT",
+     "reward": "Elite Implant Case, a Mutagen Vault, and 10,000 Credits",
+     "resmi": true,
+     "s": "86c105a17e",
      "bukti": {
       "sumber": [
-       "RoCodes.gg"
+       "Beebom"
       ],
-      "hadiahSumber": "10 Lucky Spins, 10,000 Cash",
-      "resmi": []
-     }
-    },
-    {
-     "code": "15GHOUL",
-     "reward": "10 Lucky Spins, 50,000 Cash",
-     "s": "64f224a966",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg"
-      ],
-      "hadiahSumber": "10 Lucky Spins, 50,000 Cash",
-      "resmi": []
-     }
-    },
-    {
-     "code": "15LUH",
-     "reward": "10 Lucky Spins, 50,000 Cash",
-     "s": "b6bdb536b7",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg",
-       "Roblox Den"
-      ],
-      "hadiahSumber": "10 Lucky Spins, 50,000 Cash",
-      "resmi": []
-     }
-    },
-    {
-     "code": "15FALL",
-     "reward": "50K, 10 Lucky Spins",
-     "s": "216d6a5643",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg",
-       "Roblox Den"
-      ],
-      "hadiahSumber": "50K, 10 Lucky Spins",
-      "resmi": []
-     }
-    }
-   ],
-   "titip": [
-    {
-     "code": "Grinch",
-     "reward": "",
-     "denSejak": "2026-12-25T18:17:29.133Z",
-     "firstSeenAt": "2026-12-25T20:02:06.526Z",
-     "lemah": true,
-     "date": "2026-12-25T18:17:29.133Z"
-    },
-    {
-     "code": "15GRINCH",
-     "reward": "",
-     "denSejak": "2026-12-25T18:17:29.133Z",
-     "firstSeenAt": "2026-12-25T20:02:06.526Z",
-     "lemah": true,
-     "date": "2026-12-25T18:17:29.133Z"
-    }
-   ]
-  },
-  "roblox:animon": {
-   "nama": "Anímon",
-   "slug": "animon",
-   "pemain": 6942,
-   "jenis": "baru",
-   "sejak": "2026-12-25T21:13:39.684Z",
-   "kode": [
-    {
-     "code": "MARINEFORD",
-     "reward": "100 Jewels",
-     "baru": true,
-     "s": "5b06608a24",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "100 Jewels",
-      "resmi": []
+      "hadiahSumber": "Elite Implant Case, a Mutagen Vault, and 10,000 Credits",
+      "resmi": [
+       {
+        "asal": "jCaffie's Games #codes (dimasukkan manual)",
+        "waktu": "2026-12-14T04:06:00Z",
+        "url": "https://discord.com/channels/741281919135907991/1580050404404891751/1581885063149396049",
+        "teks": "Sorry for the back to back restarts, heres a code:\nLITTLEGIFT"
+       },
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "CODES: LITTLEGIFT [NEW!] - HAPPYHOLIDAYS · ILIKEZOMBIES · 70KEVENT\n\n12/11 🎁 THE HOLIDAY MEGA UPDATE! 🎁\n🔔 SLAY BELLS Christmas event: earn bells for Christmas skins, wraps, nameplates and titles, plus a free reward track. Till Jan 3!\n⚔️ NEW MODE - CONQUEST! Every server figh…"
+       }
+      ]
      }
     },
     {
      "code": "HAPPYHOLIDAYS",
-     "reward": "100 Jewels",
-     "baru": true,
-     "s": "4133fba768",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "100 Jewels",
-      "resmi": []
-     }
-    },
-    {
-     "code": "NOTDELAYED",
-     "reward": "1000 Money, 25 Jewels",
-     "s": "15e9f9e7d5",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg"
-      ],
-      "hadiahSumber": "1000 Money, 25 Jewels",
-      "resmi": []
-     }
-    },
-    {
-     "code": "FIRSTTRAINERS",
-     "reward": "200 Jewels",
-     "s": "84c22c64ba",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg"
-      ],
-      "hadiahSumber": "200 Jewels",
-      "resmi": []
-     }
-    },
-    {
-     "code": "RELEASE",
-     "reward": "100 Jewels, 1k Berries",
-     "s": "56371283ec",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg"
-      ],
-      "hadiahSumber": "100 Jewels, 1k Berries",
-      "resmi": []
-     }
-    },
-    {
-     "code": "Sukuna!",
-     "reward": "100 Jewels",
-     "s": "5a60a5c5d1",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg"
-      ],
-      "hadiahSumber": "100 Jewels",
-      "resmi": []
-     }
-    },
-    {
-     "code": "DawnIsland!",
-     "reward": "100 Jewels",
-     "s": "71a2803006",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg"
-      ],
-      "hadiahSumber": "100 Jewels",
-      "resmi": []
-     }
-    },
-    {
-     "code": "HOLIDAYS",
-     "reward": "100 Jewels",
-     "s": "6c6a0c1c21",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg"
-      ],
-      "hadiahSumber": "100 Jewels",
-      "resmi": []
-     }
-    }
-   ],
-   "titip": [
-    {
-     "code": "MARINEFORD",
-     "reward": "100 Jewels",
-     "denSejak": "2026-12-25T20:49:32.261Z",
-     "firstSeenAt": "2026-12-25T21:01:57.056Z",
-     "date": "2026-12-25T20:49:32.261Z"
-    },
-    {
-     "code": "HAPPYHOLIDAYS",
-     "reward": "100 Jewels",
-     "denSejak": "2026-12-25T20:49:32.261Z",
-     "firstSeenAt": "2026-12-25T21:01:57.056Z",
-     "date": "2026-12-25T20:49:32.261Z"
-    }
-   ]
-  },
-  "roblox:volleyball-spike-evolved": {
-   "nama": "Volleyball Spike Evolved",
-   "slug": "volleyball-spike-evolved",
-   "pemain": 5056,
-   "jenis": "baru",
-   "sejak": "2026-12-26T02:07:28.884Z",
-   "kode": [
-    {
-     "code": "WINTER2026",
-     "reward": null,
-     "baru": true,
+     "reward": "1 Mythic Crate",
      "resmi": true,
-     "s": "377cfbb110",
+     "s": "d994e77604",
      "bukti": {
       "sumber": [
-       "Roblox Den"
+       "Beebom"
       ],
+      "hadiahSumber": "1 Mythic Crate",
       "resmi": [
        {
+        "asal": "jCaffie's Games #codes (dimasukkan manual)",
+        "waktu": "2026-12-12T00:33:00Z",
+        "url": "https://discord.com/channels/741281919135907991/1580050404404891751/1581106505053110293",
+        "teks": "HAPPYHOLIDAYS\nILIKEZOMBIES\n70KEVENT"
+       },
+       {
         "asal": "deskripsi game di Roblox",
-        "teks": "🎁 CODES: MERRYCHRISTMAS, WINTER2026\n👍 NEW CODES SOON!\n\n🏐 MAKE YOUR OWN SPIKER!\nStart as a rookie and build the spiker nobody can block.\n\n🎯 Roll traits & mix abilities to create your own build\n⚡ Play Solo Story mode, Coliseum Bosses, or Online PvP\n🏆 Grind Ranked matches and climb the global…"
+        "teks": "CODES: LITTLEGIFT [NEW!] - HAPPYHOLIDAYS · ILIKEZOMBIES · 70KEVENT\n\n12/11 🎁 THE HOLIDAY MEGA UPDATE! 🎁\n🔔 SLAY BELLS Christmas event: earn bells for Christmas skins, wraps, nameplates and titles, plus a free reward track. Till Jan 3!\n⚔️ NEW MODE - CONQUEST! Every server fights one weekly war to li…"
        }
       ]
      }
     },
     {
-     "code": "MERRYCHRISTMAS",
-     "reward": null,
-     "baru": true,
+     "code": "ILIKEZOMBIES",
+     "reward": "1 Implant Case and 10,000 Credits",
      "resmi": true,
-     "s": "86b9348cdf",
+     "s": "ed2d7b449d",
      "bukti": {
       "sumber": [
-       "Roblox Den"
+       "Beebom"
       ],
+      "hadiahSumber": "1 Implant Case and 10,000 Credits",
       "resmi": [
        {
+        "asal": "jCaffie's Games #codes (dimasukkan manual)",
+        "waktu": "2026-12-12T00:33:00Z",
+        "url": "https://discord.com/channels/741281919135907991/1580050404404891751/1581106505053110293",
+        "teks": "HAPPYHOLIDAYS\nILIKEZOMBIES\n70KEVENT"
+       },
+       {
         "asal": "deskripsi game di Roblox",
-        "teks": "🎁 CODES: MERRYCHRISTMAS, WINTER2026\n👍 NEW CODES SOON!\n\n🏐 MAKE YOUR OWN SPIKER!\nStart as a rookie and build the spiker nobody can block.\n\n🎯 Roll traits & mix abilities to create your own build\n⚡ Play Solo Story mode, Coliseum Bosses, or Online PvP\n🏆 Grind Ranked matches and climb…"
+        "teks": "CODES: LITTLEGIFT [NEW!] - HAPPYHOLIDAYS · ILIKEZOMBIES · 70KEVENT\n\n12/11 🎁 THE HOLIDAY MEGA UPDATE! 🎁\n🔔 SLAY BELLS Christmas event: earn bells for Christmas skins, wraps, nameplates and titles, plus a free reward track. Till Jan 3!\n⚔️ NEW MODE - CONQUEST! Every server fights one weekly war to liberate THE HEAR…"
        }
       ]
      }
     },
     {
-     "code": "BLACKFLASH",
-     "reward": null,
-     "baru": true,
-     "s": "789465b1b5",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "resmi": []
-     }
-    }
-   ],
-   "titip": [
-    {
-     "code": "BLACKFLASH",
-     "reward": "",
-     "denSejak": "2026-12-26T01:42:53.724Z",
-     "firstSeenAt": "2026-12-26T02:01:57.845Z",
-     "lemah": true,
-     "date": "2026-12-26T01:42:53.724Z"
-    },
-    {
-     "code": "WINTER2026",
-     "reward": "",
-     "denSejak": "2026-12-26T01:42:53.724Z",
-     "firstSeenAt": "2026-12-26T02:01:57.845Z",
+     "code": "70KEVENT",
+     "reward": "2 Mutagen Vaults",
      "resmi": true,
-     "date": "2026-12-26T01:42:53.724Z"
-    },
-    {
-     "code": "MERRYCHRISTMAS",
-     "reward": "",
-     "denSejak": "2026-12-26T01:42:53.724Z",
-     "firstSeenAt": "2026-12-26T02:01:57.845Z",
-     "resmi": true,
-     "date": "2026-12-26T01:42:53.724Z"
-    }
-   ]
-  },
-  "roblox:survive-zombie-arena": {
-   "nama": "Survive Zombie Arena",
-   "slug": "survive-zombie-arena",
-   "pemain": 4748,
-   "jenis": "baru",
-   "sejak": "2026-12-26T00:13:08.728Z",
-   "kode": [
-    {
-     "code": "Happyholidays",
-     "reward": "2x Snowflakes for 12 hours",
-     "baru": true,
-     "s": "fbe1a9e681",
+     "s": "f528f0960e",
      "bukti": {
       "sumber": [
-       "Roblox Den"
+       "Beebom"
       ],
-      "hadiahSumber": "2x Snowflakes for 12 hours",
-      "resmi": []
-     }
-    },
-    {
-     "code": "SZA1YEAR",
-     "reward": "Double Anniversary Crates",
-     "s": "ca44b458a3",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg"
-      ],
-      "hadiahSumber": "Double Anniversary Crates",
-      "resmi": []
-     }
-    },
-    {
-     "code": "JINGLE",
-     "reward": "Double Snowflakes",
-     "s": "9bb0d83c54",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg"
-      ],
-      "hadiahSumber": "Double Snowflakes",
-      "resmi": []
-     }
-    },
-    {
-     "code": "CYBER",
-     "reward": "2x Credits Boost for (24 Hours)",
-     "s": "9acf5dac9d",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg",
-       "Roblox Den"
-      ],
-      "hadiahSumber": "2x Credits Boost for (24 Hours)",
-      "resmi": []
-     }
-    },
-    {
-     "code": "DUNGEONS",
-     "reward": "2x Spooky Free Spins",
-     "s": "f5f2ac897e",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg",
-       "Roblox Den"
-      ],
-      "hadiahSumber": "2x Spooky Free Spins",
-      "resmi": []
-     }
-    },
-    {
-     "code": "SPOOKY",
-     "reward": "2x Candy Corn XP for (12 Hours)",
-     "s": "bd85fe29df",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg",
-       "Roblox Den"
-      ],
-      "hadiahSumber": "2x Candy Corn XP for (12 Hours)",
-      "resmi": []
-     }
-    },
-    {
-     "code": "UPDATEDAYSWAG",
-     "reward": "1069 Credits, Bloodmoon Crate",
-     "s": "99474f79b8",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg",
-       "Roblox Den"
-      ],
-      "hadiahSumber": "1069 Credits, Bloodmoon Crate",
-      "resmi": []
-     }
-    },
-    {
-     "code": "DELAY",
-     "reward": "2500 Credits, Bloodmoon Crate",
-     "s": "1a18c2d4ed",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg",
-       "Roblox Den"
-      ],
-      "hadiahSumber": "2500 Credits, Bloodmoon Crate",
-      "resmi": []
-     }
-    },
-    {
-     "code": "GALACTIC",
-     "reward": "2x Void Shard (24 Hours)",
-     "s": "0c057b0d91",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg",
-       "Roblox Den"
-      ],
-      "hadiahSumber": "2x Void Shard (24 Hours)",
-      "resmi": []
-     }
-    },
-    {
-     "code": "Zombies",
-     "reward": "2500 Credits",
-     "s": "0df26bfb8f",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg",
-       "Roblox Den"
-      ],
-      "hadiahSumber": "2500 Credits",
+      "hadiahSumber": "2 Mutagen Vaults",
       "resmi": [
        {
+        "asal": "jCaffie's Games #codes (dimasukkan manual)",
+        "waktu": "2026-12-12T00:33:00Z",
+        "url": "https://discord.com/channels/741281919135907991/1580050404404891751/1581106505053110293",
+        "teks": "HAPPYHOLIDAYS\nILIKEZOMBIES\n70KEVENT"
+       },
+       {
         "asal": "deskripsi game di Roblox",
-        "teks": "🧟 500+ ZOMBIES. ONE ARENA. NO MERCY.\n\n⚔️ Unlock powerful guns\n👹 Fight massive waves\n👥 Team up with friends\n🏆 Climb the wave leaderboard\n\nHow long can YOU last?"
+        "teks": "CODES: LITTLEGIFT [NEW!] - HAPPYHOLIDAYS · ILIKEZOMBIES · 70KEVENT\n\n12/11 🎁 THE HOLIDAY MEGA UPDATE! 🎁\n🔔 SLAY BELLS Christmas event: earn bells for Christmas skins, wraps, nameplates and titles, plus a free reward track. Till Jan 3!\n⚔️ NEW MODE - CONQUEST! Every server fights one weekly war to liberate THE HEARTLAND. 4 ne…"
+       }
+      ]
+     }
+    },
+    {
+     "code": "PREXMAS",
+     "reward": "10,000 Credits and 2 Mutagen Vaults",
+     "resmi": true,
+     "s": "043747351b",
+     "bukti": {
+      "sumber": [
+       "Beebom"
+      ],
+      "hadiahSumber": "10,000 Credits and 2 Mutagen Vaults",
+      "resmi": [
+       {
+        "asal": "jCaffie's Games #codes (dimasukkan manual)",
+        "waktu": "2026-12-09T02:42:00Z",
+        "url": "https://discord.com/channels/741281919135907991/1580050404404891751/1580051942791712862",
+        "teks": "PREXMAS"
        }
       ]
      }
@@ -1084,570 +1308,177 @@
    ],
    "titip": [
     {
-     "code": "Happyholidays",
-     "reward": "2x Snowflakes for 12 hours",
-     "denSejak": "2026-12-25T22:55:24.482Z",
-     "firstSeenAt": "2026-12-26T00:02:01.921Z",
-     "date": "2026-12-25T22:55:24.482Z"
+     "code": "CHRISTMAS2026",
+     "reward": "",
+     "sejak": "2026-12-26T00:27:59.212Z",
+     "resmi": true,
+     "date": "2026-12-26T00:27:59.212Z"
+    },
+    {
+     "code": "DESCENT",
+     "reward": "",
+     "sejak": "2026-12-26T00:28:02.052Z",
+     "resmi": true,
+     "date": "2026-12-26T00:28:02.052Z"
     }
    ]
   },
-  "roblox:a-bizarre-run": {
-   "nama": "A Bizarre Run",
-   "slug": "a-bizarre-run",
-   "pemain": 4421,
+  "roblox:survive-dr-doom": {
+   "nama": "Survive Dr Doom",
+   "slug": "survive-dr-doom",
+   "pemain": 3401,
    "jenis": "baru",
-   "sejak": "2026-12-25T22:07:32.517Z",
+   "sejak": "2026-12-26T02:50:51.467Z",
    "kode": [
     {
-     "code": "MERRYCHRISTMAS",
-     "reward": "2500 CANDY CANES, 2 HEAVENLY, 2 ROKA, 5K CASH",
+     "code": "12KLIKES",
+     "reward": "3 Lucky Spins",
+     "endsAt": "2026-12-26T05:00:00.000Z",
      "baru": true,
-     "s": "2bc0e54cd2",
+     "resmi": true,
+     "s": "6353c311bb",
      "bukti": {
-      "sumber": [
-       "RoCodes.gg"
-      ],
-      "hadiahSumber": "2500 CANDY CANES, 2 HEAVENLY, 2 ROKA, 5K CASH",
-      "resmi": []
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "Survive Dr. Doom #codes",
+        "waktu": "2026-12-26T02:30:09.359Z",
+        "url": "https://discord.com/channels/1579728667465224235/1579749191628882000/1586209475721826486",
+        "teks": "<@&1579747315252592731> 🎉 We hit **12,000 likes**! New code: **`12KLIKES`** — 3 Lucky Spins\n🔑 ACTIVE CODES\n**`GOODLUCK`** — 5 Lucky Spins\n*ends <t:1798261200:R>*\n\n**`12KLIKES`** — 3 Lucky Spins\n*like goal: 12,000 likes, ends at 14,000 likes*\n\n**`11KLIKES`** — 3 Lucky Spins\n*like goal: 11,000 likes, ends at 13,000 likes*\n👍 Next l…"
+       }
+      ]
      }
     },
     {
-     "code": "UPDATE7",
-     "reward": "1 Shiny Arrow, 1 Roka, 1 Heavenly Arrow, 3k Cash",
+     "code": "11KLIKES",
+     "reward": "3 Lucky Spins",
+     "endsAt": "2026-12-26T05:00:00.000Z",
      "baru": true,
-     "s": "8f134f61a6",
+     "resmi": true,
+     "s": "99389bfd35",
      "bukti": {
       "sumber": [
-       "RoCodes.gg"
+       "Roblox Den"
       ],
-      "hadiahSumber": "1 Shiny Arrow, 1 Roka, 1 Heavenly Arrow, 3k Cash",
-      "resmi": []
+      "hadiahSumber": "Likely rewards: 3 Lucky Spins",
+      "resmi": [
+       {
+        "asal": "Survive Dr. Doom #codes",
+        "waktu": "2026-12-26T02:30:09.359Z",
+        "url": "https://discord.com/channels/1579728667465224235/1579749191628882000/1586209475721826486",
+        "teks": "<@&1579747315252592731> 🎉 We hit **12,000 likes**! New code: **`12KLIKES`** — 3 Lucky Spins\n🔑 ACTIVE CODES\n**`GOODLUCK`** — 5 Lucky Spins\n*ends <t:1798261200:R>*\n\n**`12KLIKES`** — 3 Lucky Spins\n*like goal: 12,000 likes, ends at 14,000 likes*\n\n**`11KLIKES`** — 3 Lucky Spins\n*like goal: 11,000 likes, ends at 13,000 likes*\n👍 Next like goal\n**13,000 likes** unlocks a new code. Like the game to get there!\nHow to redeem\nPress **CODES** in the lobby and type a code in. Update codes work after 10 minutes of play."
+       },
+       {
+        "asal": "Survive Dr. Doom #codes (dimasukkan manual)",
+        "waktu": "2026-12-25T06:22:37Z",
+        "url": "https://discord.com/channels/1579728667465224235/1579749191628882000/1585905592252375162",
+        "teks": "`11KLIKES` — 3 Lucky Spins\nlike goal: 11,000 likes, ends at 13,000 likes\n\n`10KLIKES` — 3 Lucky Spins\nlike goal: 10,000 likes, ends at 12,000 likes"
+       }
+      ]
      }
     },
     {
-     "code": "UPDATE6",
-     "reward": "1 Shiny Arrow, 1 Roka, 1 Heavenly Arrow, 3k Cash",
-     "s": "1dc5d0851c",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg"
-      ],
-      "hadiahSumber": "1 Shiny Arrow, 1 Roka, 1 Heavenly Arrow, 3k Cash",
-      "resmi": []
-     }
-    },
-    {
-     "code": "150KINTERESTED",
-     "reward": "1 Shiny Arrow",
-     "s": "2d4002b354",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg"
-      ],
-      "hadiahSumber": "1 Shiny Arrow",
-      "resmi": []
-     }
-    },
-    {
-     "code": "SORRYFORCODEDELAY",
-     "reward": "2 Arrows, 2 Rokas",
-     "s": "3b55c2cd38",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg"
-      ],
-      "hadiahSumber": "2 Arrows, 2 Rokas",
-      "resmi": []
-     }
-    },
-    {
-     "code": "SUNDAYUPDATE",
-     "reward": "Heavenly Arrow, Roka",
-     "s": "f7ddc530b2",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg"
-      ],
-      "hadiahSumber": "Heavenly Arrow, Roka",
-      "resmi": []
-     }
-    },
-    {
-     "code": "SIXPISTOLS",
-     "reward": "2 Arrows, 2 Roka",
-     "s": "2bc14ff3e3",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg"
-      ],
-      "hadiahSumber": "2 Arrows, 2 Roka",
-      "resmi": []
-     }
-    },
-    {
-     "code": "UPDATE5",
-     "reward": "1 Arrow, 2 Roka, 3K Cash",
-     "s": "e0ac8167a4",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg"
-      ],
-      "hadiahSumber": "1 Arrow, 2 Roka, 3K Cash",
-      "resmi": []
-     }
-    },
-    {
-     "code": "UPDATE4",
-     "reward": "3K Cash, 1 Arrow, 2 Roka",
-     "s": "d98aeaab87",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg"
-      ],
-      "hadiahSumber": "3K Cash, 1 Arrow, 2 Roka",
-      "resmi": []
-     }
-    },
-    {
-     "code": "400KLIKES",
-     "reward": "3K Cash, 1 Shiny Arrow, 1 Roka, 1 Heavenly Arrow",
-     "s": "4ac8bb6f91",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg"
-      ],
-      "hadiahSumber": "3K Cash, 1 Shiny Arrow, 1 Roka, 1 Heavenly Arrow",
-      "resmi": []
-     }
+     "code": "GOODLUCK",
+     "reward": "5 Lucky Spins",
+     "endsAt": "2026-12-26T05:00:00.000Z",
+     "baru": true,
+     "resmi": true,
+     "s": "5354a75d60",
+     "putusan": "ok"
     }
    ],
    "titip": [
     {
-     "code": "MERRYCHRISTMAS",
-     "reward": "2500 CANDY CANES, 2 HEAVENLY, 2 ROKA, 5K CASH",
-     "date": "2026-12-25T21:15:05.582Z",
-     "firstSeenAt": "2026-12-25T22:02:06.751Z"
+     "code": "11KLIKES",
+     "reward": "3 Lucky Spins",
+     "denSejak": "2026-12-25T11:50:29.309Z",
+     "firstSeenAt": "2026-12-25T12:02:08.362Z",
+     "endsAt": "2026-12-26T05:00:00.000Z",
+     "resmi": true,
+     "date": "2026-12-25T06:22:37.000Z"
     },
     {
-     "code": "UPDATE7",
-     "reward": "1 Shiny Arrow, 1 Roka, 1 Heavenly Arrow, 3k Cash",
-     "date": "2026-12-25T21:15:05.412Z",
-     "firstSeenAt": "2026-12-25T22:02:06.751Z"
+     "code": "GOODLUCK",
+     "reward": "5 Lucky Spins",
+     "denSejak": "2026-12-25T11:50:29.309Z",
+     "firstSeenAt": "2026-12-25T12:02:08.362Z",
+     "endsAt": "2026-12-26T05:00:00.000Z",
+     "resmi": true,
+     "date": "2026-12-24T10:07:04.000Z"
+    },
+    {
+     "code": "12KLIKES",
+     "reward": "3 Lucky Spins",
+     "sejak": "2026-12-26T02:30:09.359Z",
+     "endsAt": "2026-12-26T05:00:00.000Z",
+     "resmi": true,
+     "date": "2026-12-26T02:30:09.359Z"
     }
    ]
   },
-  "roblox:block-tower": {
-   "nama": "Block Tower",
-   "slug": "block-tower",
-   "pemain": 4207,
+  "roblox:license-plate-generator": {
+   "nama": "License Plate Generator",
+   "slug": "license-plate-generator",
+   "pemain": 1926,
    "jenis": "baru",
-   "sejak": "2026-12-25T19:47:52.166Z",
+   "sejak": "2026-12-26T02:50:51.467Z",
    "kode": [
     {
-     "code": "MERRYCHRISTMAS",
-     "reward": "an exclusive skin and coins",
+     "code": "MANDARIN",
+     "reward": "100 rolls",
      "baru": true,
      "resmi": true,
-     "s": "349220dae0",
+     "s": "3686bc3532",
      "bukti": {
       "sumber": [],
       "resmi": [
        {
         "asal": "deskripsi game di Roblox",
-        "teks": "Break lucky blocks to get items, the best survivors win. 👑\n\nEarn coins to unlock skins and capes.\n\n🎮 Playable on Computer, Phone, Tablet, & Console!\n❤️ Like the game & join the group for rewards\n\nUse code MERRYCHRISTMAS for an exclusive skin and coins.\nValid until the 26th.\n\nCheating through unfair advantages will lead to a ban."
-       }
-      ]
-     }
-    }
-   ],
-   "titip": [
-    {
-     "code": "MERRYCHRISTMAS",
-     "reward": "an exclusive skin and coins",
-     "firstSeenAt": "2026-12-25T19:42:55.591Z",
-     "resmi": true,
-     "date": "2026-12-25T19:42:55.591Z"
-    }
-   ]
-  },
-  "roblox:1-huss-per-click": {
-   "nama": "+1 Huss Per Click",
-   "slug": "1-huss-per-click",
-   "pemain": 4071,
-   "jenis": "baru",
-   "sejak": "2026-12-25T20:07:06.347Z",
-   "kode": [
-    {
-     "code": "3MIL",
-     "reward": null,
-     "baru": true,
-     "resmi": true,
-     "s": "e39cfff88b",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "deskripsi game di Roblox",
-        "teks": "🏀 Welcome to +1 Huss Per Click!\n\n🎁 NEW CODES: 3MIL, 4MIL, XMAS\n\n👆 Every Click gives you +1 Huss\n🔥 Beat the opponents on every court to earn Wins\n🏀 Buy better Basketballs for more Huss per click\n⚔️ Battle other players in 1v1 Huss Battles\n🔁 Rebirth to unlock new AFK Courts\n🏷️ Unlock Titles that boost your…"
+        "teks": "…down the rarest ones!\n\n💎 6 rarities — all the way up to the legendary “A777AA 77”\n⭐ 34 special series like AMP — rarer and pricier in their own regions\n🚀 Level up luck and speed, turn on auto-roll and auto-sell\n🏆 And climb to the top of the leaderboard 🏆\n\nMANDARIN — New Year's event code!\n\n🎁 100 rolls — and your next plate is epic!\n👥 Join the group for a bonus: 10% faster rolls!"
        }
       ]
      }
     },
     {
-     "code": "4MIL",
-     "reward": null,
-     "baru": true,
-     "resmi": true,
-     "s": "b77f75d2dd",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "deskripsi game di Roblox",
-        "teks": "🏀 Welcome to +1 Huss Per Click!\n\n🎁 NEW CODES: 3MIL, 4MIL, XMAS\n\n👆 Every Click gives you +1 Huss\n🔥 Beat the opponents on every court to earn Wins\n🏀 Buy better Basketballs for more Huss per click\n⚔️ Battle other players in 1v1 Huss Battles\n🔁 Rebirth to unlock new AFK Courts\n🏷️ Unlock Titles that boost your Huss…"
-       }
-      ]
-     }
-    },
-    {
-     "code": "XMAS",
-     "reward": null,
-     "baru": true,
-     "resmi": true,
-     "s": "1b2657145e",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "deskripsi game di Roblox",
-        "teks": "🏀 Welcome to +1 Huss Per Click!\n\n🎁 NEW CODES: 3MIL, 4MIL, XMAS\n\n👆 Every Click gives you +1 Huss\n🔥 Beat the opponents on every court to earn Wins\n🏀 Buy better Basketballs for more Huss per click\n⚔️ Battle other players in 1v1 Huss Battles\n🔁 Rebirth to unlock new AFK Courts\n🏷️ Unlock Titles that boost your Huss and Wi…"
-       }
-      ]
-     }
-    }
-   ],
-   "titip": [
-    {
-     "code": "3MIL",
-     "reward": "",
-     "firstSeenAt": "2026-12-25T20:02:06.526Z",
-     "resmi": true,
-     "date": "2026-12-25T20:02:06.526Z"
-    },
-    {
-     "code": "4MIL",
-     "reward": "",
-     "firstSeenAt": "2026-12-25T20:02:06.526Z",
-     "resmi": true,
-     "date": "2026-12-25T20:02:06.526Z"
-    },
-    {
-     "code": "XMAS",
-     "reward": "",
-     "firstSeenAt": "2026-12-25T20:02:06.526Z",
-     "resmi": true,
-     "date": "2026-12-25T20:02:06.526Z"
-    }
-   ]
-  },
-  "roblox:pixel-blade": {
-   "nama": "Pixel Blade",
-   "slug": "pixel-blade",
-   "pemain": 3844,
-   "jenis": "baru",
-   "sejak": "2026-12-26T00:45:43.761Z",
-   "kode": [
-    {
-     "code": "MERRYCHRISTMAS",
-     "reward": null,
-     "baru": true,
-     "s": "86b9348cdf",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "resmi": []
-     }
-    },
-    {
-     "code": "2DAYSLEFT",
-     "reward": "1 Wish and 5 Class Dice",
-     "s": "f8fb36c5eb",
+     "code": "winter",
+     "reward": "Money Potion IV",
+     "s": "17bb6ce1f2",
      "bukti": {
       "sumber": [
        "RoCodes.gg"
       ],
-      "hadiahSumber": "1 Wish and 5 Class Dice",
-      "resmi": []
-     }
-    },
-    {
-     "code": "MAGECLASS",
-     "reward": "1 Wish, 250 Coins and 3 Class Dice",
-     "s": "0126ca9b8f",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg"
-      ],
-      "hadiahSumber": "1 Wish, 250 Coins and 3 Class Dice",
-      "resmi": []
-     }
-    },
-    {
-     "code": "SERPENT",
-     "reward": "1 Wish and 250 Coins",
-     "s": "7c7fc1377a",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "1 Wish and 250 Coins",
-      "resmi": []
-     }
-    },
-    {
-     "code": "MYTHICALS",
-     "reward": "Golden Tooth, 25 Angler Fish, and 500 Coins",
-     "s": "29f7086f0f",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg",
-       "Roblox Den"
-      ],
-      "hadiahSumber": "Golden Tooth, 25 Angler Fish, and 500 Coins",
-      "resmi": []
-     }
-    },
-    {
-     "code": "1MOREDAY",
-     "reward": "1 The Golden COD, 25 Angler Fish, 5 Class Dice, 300 Coins, and 67 Dead Sticks",
-     "s": "ec7b6bea96",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "1 The Golden COD, 25 Angler Fish, 5 Class Dice, 300 Coins, and 67 Dead Sticks",
-      "resmi": []
-     }
-    },
-    {
-     "code": "SPOOKY",
-     "reward": "1 Wish",
-     "s": "6746d4f608",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg",
-       "Roblox Den"
-      ],
-      "hadiahSumber": "1 Wish",
-      "resmi": []
-     }
-    },
-    {
-     "code": "SORRY4BUG",
-     "reward": "1 Wish",
-     "s": "dce719e4d3",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg",
-       "Roblox Den"
-      ],
-      "hadiahSumber": "1 Wish",
-      "resmi": []
-     }
-    },
-    {
-     "code": "OMEGAYT",
-     "reward": "3x Class Dice, 3x Revives, and 400 Coins",
-     "s": "2280a4aadd",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "3x Class Dice, 3x Revives, and 400 Coins",
-      "resmi": []
-     }
-    },
-    {
-     "code": "CHRONOS",
-     "reward": "1 Wish",
-     "s": "e9cddbcaf3",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg",
-       "Roblox Den"
-      ],
-      "hadiahSumber": "1 Wish",
+      "hadiahSumber": "Money Potion IV",
       "resmi": []
      }
     }
    ],
    "titip": [
     {
-     "code": "MERRYCHRISTMAS",
-     "reward": "",
-     "denSejak": "2026-12-25T15:01:10.192Z",
-     "firstSeenAt": "2026-12-26T00:33:42.618Z",
-     "lemah": true,
-     "date": "2026-12-25T15:01:10.192Z"
-    }
-   ]
-  },
-  "roblox:anime-final-quest": {
-   "nama": "Anime Final Quest",
-   "slug": "anime-final-quest",
-   "pemain": 1531,
-   "jenis": "baru",
-   "sejak": "2026-12-26T00:13:08.728Z",
-   "kode": [
-    {
-     "code": "MERRY CHRISTMAS",
-     "reward": null,
-     "baru": true,
-     "s": "153df04542",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "resmi": []
-     }
-    },
-    {
-     "code": "ROAD TO INSTINCT",
-     "reward": null,
-     "s": "49a1c9cab1",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg"
-      ],
-      "resmi": []
-     }
-    },
-    {
-     "code": "EOS",
-     "reward": "30 Runes, 30 Gear Lucky Spins,25 Weapon Lucky Spins, 40 Raid Tickets, and 200K Cash",
-     "s": "6c49991848",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg"
-      ],
-      "hadiahSumber": "30 Runes, 30 Gear Lucky Spins,25 Weapon Lucky Spins, 40 Raid Tickets, and 200K Cash",
-      "resmi": []
-     }
-    },
-    {
-     "code": "QOLQOLUPDATE",
-     "reward": "30 Runes, 30 Gear Lucky Spin ,25 Weapon Lucky Spin, 40 Raid Tickets, 200K Cash",
-     "s": "9fe20389f3",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg"
-      ],
-      "hadiahSumber": "30 Runes, 30 Gear Lucky Spin ,25 Weapon Lucky Spin, 40 Raid Tickets, 200K Cash",
-      "resmi": []
-     }
-    },
-    {
-     "code": "GOKU",
-     "reward": "50 Runes, 100K Cash, 50 Weapon Lucky Spins",
-     "s": "168f6139fa",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg"
-      ],
-      "hadiahSumber": "50 Runes, 100K Cash, 50 Weapon Lucky Spins",
-      "resmi": []
-     }
-    },
-    {
-     "code": "QOLFEATURES",
-     "reward": "20 Raid Tickets, 30 Gear Lucky Spins",
-     "s": "6b1e36fe5c",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg"
-      ],
-      "hadiahSumber": "20 Raid Tickets, 30 Gear Lucky Spins",
-      "resmi": []
-     }
-    },
-    {
-     "code": "SORRYFORTHEDELAY",
-     "reward": "100 Runes, 30 Shiny Crystals",
-     "s": "0590968a03",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg"
-      ],
-      "hadiahSumber": "100 Runes, 30 Shiny Crystals",
-      "resmi": []
-     }
-    },
-    {
-     "code": "LORD",
-     "reward": "30 Raid Tickets, 30 Gear Lucky Spins",
-     "s": "78cf67610e",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg"
-      ],
-      "hadiahSumber": "30 Raid Tickets, 30 Gear Lucky Spins",
-      "resmi": []
-     }
-    },
-    {
-     "code": "HELLOHELLO",
-     "reward": "100 Runes, 100K gold, 50 Lucky Weapon Spins",
-     "s": "bb02f0ba75",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg"
-      ],
-      "hadiahSumber": "100 Runes, 100K gold, 50 Lucky Weapon Spins",
-      "resmi": []
-     }
-    },
-    {
-     "code": "ASTO",
-     "reward": "1 Shiny Crystal",
-     "s": "3cb684932e",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg"
-      ],
-      "hadiahSumber": "1 Shiny Crystal",
-      "resmi": []
-     }
-    }
-   ],
-   "titip": [
-    {
-     "code": "MERRY CHRISTMAS",
-     "reward": "",
-     "denSejak": "2026-12-25T20:06:28.757Z",
-     "firstSeenAt": "2026-12-26T00:02:01.921Z",
-     "lemah": true,
-     "date": "2026-12-25T20:06:28.757Z"
+     "code": "MANDARIN",
+     "reward": "100 rolls",
+     "firstSeenAt": "2026-12-26T02:44:07.641Z",
+     "resmi": true,
+     "date": "2026-12-26T02:44:07.641Z"
     }
    ]
   },
   "roblox:ishin": {
    "nama": "Ishin",
    "slug": "ishin",
-   "pemain": 1493,
+   "pemain": 1481,
    "jenis": "baru",
    "sejak": "2026-12-25T23:06:56.352Z",
    "kode": [
     {
      "code": "HAPPYXMAS",
-     "reward": null,
+     "reward": "50 Rerolls",
      "baru": true,
-     "s": "b60e816c1c",
+     "s": "3916baf2eb",
      "bukti": {
       "sumber": [
        "Roblox Den"
       ],
+      "hadiahSumber": "50 Rerolls",
       "resmi": []
      }
     }
@@ -1655,102 +1486,10 @@
    "titip": [
     {
      "code": "HAPPYXMAS",
-     "reward": "",
+     "reward": "50 Rerolls",
      "denSejak": "2026-12-25T20:06:26.582Z",
      "firstSeenAt": "2026-12-25T23:01:52.725Z",
-     "lemah": true,
      "date": "2026-12-25T20:06:26.582Z"
-    }
-   ]
-  },
-  "roblox:hunty-zombies": {
-   "nama": "Hunty Zombies",
-   "slug": "hunty-zombies",
-   "pemain": 1196,
-   "jenis": "baru",
-   "sejak": "2026-12-25T22:07:32.517Z",
-   "kode": [
-    {
-     "code": "HappyChristmasHuntyZombies!",
-     "reward": "200 Spins, 200 Traits",
-     "baru": true,
-     "s": "3de5229af9",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg"
-      ],
-      "hadiahSumber": "200 Spins, 200 Traits",
-      "resmi": []
-     }
-    },
-    {
-     "code": "WinterStar!",
-     "reward": "30 Weapon Spins, 20 Lucky Perk Spins, 20 Traits",
-     "s": "0062e82ddf",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg"
-      ],
-      "hadiahSumber": "30 Weapon Spins, 20 Lucky Perk Spins, 20 Traits",
-      "resmi": []
-     }
-    },
-    {
-     "code": "NewCampaign!",
-     "reward": "30 Weapon Spins, 20 Lucky Perk Spins, 20 Traits",
-     "s": "bb9b086a72",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg"
-      ],
-      "hadiahSumber": "30 Weapon Spins, 20 Lucky Perk Spins, 20 Traits",
-      "resmi": []
-     }
-    },
-    {
-     "code": "NewEndless!",
-     "reward": "30 Weapon Spins, 20 Lucky Perk Spins, 20 Traits",
-     "s": "e61f806911",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg"
-      ],
-      "hadiahSumber": "30 Weapon Spins, 20 Lucky Perk Spins, 20 Traits",
-      "resmi": []
-     }
-    }
-   ],
-   "titip": [
-    {
-     "code": "HappyChristmasHuntyZombies!",
-     "reward": "200 Spins, 200 Traits",
-     "date": "2026-12-25T21:17:18.570Z",
-     "denSejak": "2026-12-24T18:08:20.863Z",
-     "firstSeenAt": "2026-12-25T05:02:01.145Z"
-    }
-   ]
-  },
-  "roblox:height-rng": {
-   "nama": "Height RNG",
-   "slug": "height-rng",
-   "pemain": 2983,
-   "jenis": "susulan",
-   "sejak": "2026-12-25T22:07:32.517Z",
-   "kode": [
-    {
-     "code": "CHRISTMAS",
-     "reward": "10,000 coins + 2x luck for 30 minutes",
-     "resmi": true,
-     "s": "cd6ca36387",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "deskripsi game di Roblox",
-        "teks": "🎄 CHRISTMAS UPDATE 🎄\n🏝️ All islands are 2x as wide\n⬇️ Sky Island, Cosmic World and Inferno are easier to unlock\n🎁 Use code CHRISTMAS for 10,000 coins + 2x luck for 30 minutes\n📖 New Index: find new heights for more coins and \n\n📏 How tall will YOU be? Roll for a rando…"
-       }
-      ]
-     }
     }
    ]
   }

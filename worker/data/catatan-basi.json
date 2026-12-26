@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T02:07:12.713Z",
+ "updatedAt": "2026-12-26T02:49:23.092Z",
  "v": 1,
  "versi": 1,
  "temuan": [
@@ -36,6 +36,30 @@
    ]
   },
   {
+   "id": "1586210968512364637",
+   "game": "bloxfruits",
+   "waktu": "2026-12-25T21:35:05.929Z",
+   "url": "https://discord.com/channels/586704051148816385/586709988978851841/1586135222154432554",
+   "poin": [
+    {
+     "no": "angka1.7",
+     "bagian": "Event Natal 2026",
+     "teks": "Buah gratis: Dari 25 sampai 27 Desember, satu buah tiap jam dari kado raksasa di Christmas Island. Kamu harus berdiri di sana saat dibagikan.",
+     "jenis": "berubah",
+     "kutipan": "Free gifts now land until January 4: every hour until December 27, every 2 hours until December 30, then every 4 hours",
+     "alasan": "Catatan menulis buah gratis hanya 25 sampai 27 Desember, tapi pengumuman ini memperpanjang sampai 4 Januari dengan jeda 2 dan 4 jam."
+    },
+    {
+     "no": "angka2.3",
+     "bagian": "Yang baru di Update 31",
+     "teks": "Fruit Shards: Jatuh dari Sea Events dan otomatis masuk ke buah yang sedang kamu pakai. Gunanya membuka form dan kemampuan baru.",
+     "jenis": "berubah",
+     "kutipan": "Shards only go to fruits with an upgrade that costs shards",
+     "alasan": "Catatan bilang Fruit Shards otomatis masuk ke buah yang sedang dipakai, sekarang hanya ke buah yang punya upgrade berbiaya shards."
+    }
+   ]
+  },
+  {
    "id": "1586173842806546498",
    "game": "pixel-zombie-arena",
    "waktu": "2026-12-26T00:08:24.272Z",
@@ -52,6 +76,22 @@
    ]
   },
   {
+   "id": "1586211580490809345",
+   "game": "operation-z-day",
+   "waktu": "2026-12-26T00:29:50.786Z",
+   "url": "https://discord.com/channels/741281919135907991/741281919320195127/1586179198832218225",
+   "poin": [
+    {
+     "no": "mendatang1",
+     "bagian": "Yang akan datang",
+     "teks": "Mode baru The Descent, 26 Desember 07.30 WIB — Turun jauh ke bawah tanah dengan regu berisi 4 orang. Awalnya sudah sulit, lalu makin gila. Developer menyebutnya bagian terbesar dari update Natal.",
+     "jenis": "berubah",
+     "kutipan": "1 to 4 players, level 10 and up",
+     "alasan": "Catatan menyebut The Descent dengan regu berisi 4 orang, sedangkan pengumuman ini membolehkan 1 sampai 4 pemain."
+    }
+   ]
+  },
+  {
    "id": "1586202033520892044",
    "game": "fish-it",
    "waktu": "2026-12-26T02:00:35.000Z",
@@ -64,6 +104,22 @@
      "jenis": "berubah",
      "kutipan": "RECEIVE A SPECIAL DEVELOPER CHRISTMAS CARD FOR JOINING ANY TIME ON CHRISTMAS DAY!",
      "alasan": "Catatan: kartu Natal bisa didapat dengan login 25 Des 12.00 sampai 26 Des 15.00 WIB. Pesan ini bilang kapan saja di hari Natal, jadi jendela waktunya beda."
+    }
+   ]
+  },
+  {
+   "id": "1586211287564681382",
+   "game": "fish-it",
+   "waktu": "2026-12-26T02:23:09.854Z",
+   "url": "https://discord.com/channels/1298127149919637525/1316285821510221856/1586207716190330983",
+   "poin": [
+    {
+     "no": "mendatang1",
+     "bagian": "Yang akan datang",
+     "teks": "Christmas Admin Event, 26 Desember 09.00 WIB — Event resminya di Roblox menulis +200K Luck dan X2 Mutations selama satu jam. Yang hadir juga mendapat satu Christmas Spin gratis.",
+     "jenis": "berubah",
+     "kutipan": "It will be awarded at *tomorrows* 200k luck event",
+     "alasan": "Catatan bilang yang hadir dapat Christmas Spin gratis, tapi pengumuman baru bilang spin itu salah dan akan diberikan di event 200k luck besok."
     }
    ]
   }
@@ -608,6 +664,25 @@
   "1586173842806546498": "faadc1ad8a30",
   "1586179010361167962": "a727a67b557e",
   "1586202033520892044": "2b42ab748b7a",
-  "1586191318776811595": "4f95fa1140ea"
+  "1586191318776811595": "4f95fa1140ea",
+  "1586210641327431791": "7bc793c08868",
+  "1586210778460201033": "4f8d05ade570",
+  "1586210911947853845": "c7434b1024aa",
+  "1586210968512364637": "1c4e30f82a47",
+  "1586211199362797640": "42b33f852590",
+  "1586211252873469992": "c5b953bb82fc",
+  "1586211287564681382": "28e58f8819a1",
+  "1586205165084483618": "3d01bfd6a05a",
+  "1586211492028747839": "93e920399957",
+  "1586211519350186040": "3542108bd1d8",
+  "1586211628582699009": "c5bc1fe1a146",
+  "1586211580490809345": "7730d459c78c",
+  "1586212160487301182": "475887cc9824",
+  "1586212466210119854": "16fec4816628",
+  "1586212576314921013": "078b77346f41",
+  "1586212603334762617": "fcc45ba32c69",
+  "1586212654794547282": "1f2c56fef2fd",
+  "1586212694342508595": "b665760fd5b2",
+  "1586212787246342326": "00c0e45d0c9a"
  }
 }
