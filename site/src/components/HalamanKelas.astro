@@ -48,7 +48,7 @@ const umum = menurutSoal(c.angka, "panduan").filter((a) => a !== tabelStat).map(
 const jejak = [...game.jejak, { label: N, href: kodePath }, { label: id ? "Panduan" : "Guide", href: panduan }];
 const jsonLd = [
   { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [{ label: "KodeGG", href: `/${lang}/` }, ...jejak, { label: h1, href: paths[lang] }].map((x, i) => ({ "@type": "ListItem", position: i + 1, name: x.label, item: `${site}${x.href}` })) },
-  { "@context": "https://schema.org", "@type": "Article", headline: h1, description: desc, inLanguage: lang, dateModified: ubah, mainEntityOfPage: `${site}${paths[lang]}`, image: `${site}${game.og}`, about: { "@type": "VideoGame", name: N }, author: { "@type": "Organization", name: "KodeGG", url: `${site}/` }, publisher: { "@type": "Organization", name: "KodeGG", url: `${site}/` } },
+  { "@context": "https://schema.org", "@type": "Article", headline: h1, description: desc, inLanguage: lang, dateModified: ubah, mainEntityOfPage: `${site}${paths[lang]}`, image: k.utama ? [`${site}${k.utama.src}`, `${site}${game.og}`] : `${site}${game.og}`, about: { "@type": "VideoGame", name: N }, author: { "@type": "Organization", name: "KodeGG", url: `${site}/` }, publisher: { "@type": "Organization", name: "KodeGG", url: `${site}/` } },
 ];
 ---
 
@@ -70,9 +70,17 @@ const jsonLd = [
       <div class="gp-main">
         <div class="hk-isi">
           <p class="hk-awal">{bagian.ket[lang]}</p>
-          <dl class="hk-fakta">
-            {fakta.map(([nama, x]) => <div><dt>{nama}</dt><dd>{x[lang]}</dd></div>)}
-          </dl>
+          <div class:list={["hk-atas", { "ada-foto": k.utama }]}>
+            {k.utama && (
+              <figure class="hk-utama">
+                <img src={k.utama.src} alt={k.utama[lang]} width={k.utama.lebar} height={k.utama.tinggi} fetchpriority="high" />
+                <figcaption>{k.utama[lang]}</figcaption>
+              </figure>
+            )}
+            <dl class="hk-fakta">
+              {fakta.map(([nama, x]) => <div><dt>{nama}</dt><dd>{x[lang]}</dd></div>)}
+            </dl>
+          </div>
           {asal && <p>{id ? "Subclass dari" : "A subclass of"}{" "}<a href={kelasPaths(game.dasar, asal.kelas.slug)[lang]}>{asal.kelas.nama}</a>. {id ? "Cara membukanya ada di" : "How to unlock it is in"}{" "}<a href={`${panduan}#how-to-unlock-the-subclasses`}>{id ? "panduan utama" : "the main guide"}</a>.</p>}
           {turunan.length > 0 && <p>{id ? "Subclass-nya" : "Its subclass is"}{" "}{turunan.map((a) => <a href={kelasPaths(game.dasar, a.kelas.slug)[lang]}>{a.kelas.nama}</a>)}.</p>}
 
@@ -131,7 +139,12 @@ const jsonLd = [
   .hk-awal { font-size: 17px; color: var(--txt); }
   .hk-isi h2 { margin: 34px 0 10px; font-family: "Space Grotesk", sans-serif; font-size: 22px; line-height: 1.3; color: #fff; }
   .hk-isi [id] { scroll-margin-top: 76px; }
-  .hk-fakta { margin: 18px 0; border: 1px solid var(--line3); background: var(--surface); }
+  .hk-atas { margin: 18px 0; }
+  .hk-atas.ada-foto { display: grid; grid-template-columns: 280px minmax(0, 1fr); gap: 20px; align-items: start; }
+  .hk-utama { margin: 0; }
+  .hk-utama img { display: block; box-sizing: border-box; width: 100%; height: auto; border: 1px solid var(--line3); background: var(--surface); }
+  .hk-utama figcaption { margin-top: 5px; font-size: 13px; line-height: 1.5; text-align: center; color: var(--muted); }
+  .hk-fakta { margin: 0; border: 1px solid var(--line3); background: var(--surface); }
   .hk-fakta > div { display: grid; grid-template-columns: 110px 1fr; gap: 2px 16px; padding: 10px 16px; }
   .hk-fakta > div + div { border-top: 1px solid var(--line3); }
   .hk-fakta dt { color: var(--muted); }
@@ -151,6 +164,8 @@ const jsonLd = [
   .hk-semua { text-align: center; text-decoration: none; }
   @media (max-width: 760px) {
     .hk-isi { padding: 18px 14px 24px; }
+    .hk-atas.ada-foto { grid-template-columns: minmax(0, 1fr); gap: 16px; }
+    .hk-utama img { height: min(100vw, 420px); object-fit: cover; object-position: 50% 40%; }
     .hk-fakta > div { grid-template-columns: 84px 1fr; padding: 10px 12px; }
     .hk-isi .hk-naik { bottom: 72px; }
   }
