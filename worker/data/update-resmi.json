@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T09:31:45.612Z",
+ "updatedAt": "2026-12-26T09:42:02.920Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -5348,6 +5348,51 @@
     "isi": {
      "id": "Event roleplay server-wide ini memberi token dan badge bagi pemain yang ikut serta.",
      "en": "This server-wide roleplay event lets players collect tokens and earn a badge by taking part."
+    }
+   }
+  ],
+  "mlbb": [
+   {
+    "id": "1586317012198498408",
+    "waktu": "2026-12-26T09:33:02.417Z",
+    "url": "https://discord.com/channels/342452785658331137/499431303482179584/1586315898040361023",
+    "jenis": "event",
+    "sampai": "2026-12-30",
+    "judul": {
+     "id": "Friend Fest Battle Privileges",
+     "en": "Friend Fest Battle Privileges"
+    },
+    "isi": {
+     "id": "Battle Privileges untuk naik rank berlangsung 24 sampai 30 Desember, dengan bonus Star Protection, Star-raising Points, dan free trial.",
+     "en": "Battle Privileges for ranking up run from 24 to 30 December, with Star Protection, Star-raising Points bonuses, and free trials."
+    },
+    "rincian": {
+     "id": [
+      "24 Desember: Star Protection ×1 dan Triple Star-raising Points for Teaming Up ×1",
+      "25 dan 26 Desember: Team Star Protection ×1 dan Triple Star-raising Points for Teaming Up ×1 tiap hari",
+      "27 Desember: Double Star-raising Points ×1 dan Double Protection Points ×1",
+      "28 sampai 30 Desember: 100 Skins Free Trial dan All Heroes Free Trial"
+     ],
+     "en": [
+      "24 December: Star Protection ×1 and Triple Star-raising Points for Teaming Up ×1",
+      "25 and 26 December: Team Star Protection ×1 and Triple Star-raising Points for Teaming Up ×1 each day",
+      "27 December: Double Star-raising Points ×1 and Double Protection Points ×1",
+      "28 to 30 December: 100 Skins Free Trial and All Heroes Free Trial"
+     ]
+    }
+   },
+   {
+    "id": "1586315748425338972",
+    "waktu": "2026-12-26T09:30:21.172Z",
+    "url": "https://discord.com/channels/342452785658331137/499431303482179584/1586315221730066554",
+    "jenis": "update",
+    "judul": {
+     "id": "Paket efek kolaborasi Avatar: The Last Airbender",
+     "en": "Avatar: The Last Airbender collab effect packs"
+    },
+    "isi": {
+     "id": "Interactive Effect Pack eksklusif kolaborasi MLBB × Avatar: The Last Airbender sudah tersedia. Recall Effect Pack dan Killing Notification Pack juga ada di Shop dalam game, hanya di wilayah yang dapat kolaborasinya.",
+     "en": "The collab-exclusive Interactive Effect Pack for MLBB × Avatar: The Last Airbender is now available. The Recall Effect Pack and Killing Notification Pack are also in the in-game Shop, only in regions where the collab is released."
     }
    }
   ],
@@ -11680,7 +11725,12 @@
   "1586300118275981342": "8bc9d2f88131",
   "1586306026452426814": "a994c147d7e6",
   "1586217141622670353": "ae7741af8a76",
-  "1586313532356563028": "257807987b00"
+  "1586313532356563028": "257807987b00",
+  "1586315748425338972": "0cd0073a6725",
+  "1586317050987684002": "00ab9fd1abf6",
+  "1586317128158543973": "a0fc56dd9144",
+  "1586317226561245205": "c41d3a19b083",
+  "1586317012198498408": "2257a919c5ac"
  },
  "ditahan": []
 }
