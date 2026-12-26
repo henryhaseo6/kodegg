@@ -64,7 +64,7 @@ export default {
   tabel: [
     {
       judul: t("Peluang spin biasa", "Normal spin odds"),
-      ket: t("Dari layar CLASSES yang dibagikan developer 20 Desember 2026. Dua class terbatasnya dari catatan Update 6, 26 Desember. Peluangnya bisa berubah sesudah update.", "From the CLASSES screen the developer shared on 20 December 2026. The two limited classes are from the Update 6 notes of 26 December. Odds can change after an update."),
+      ket: t("Dari layar CLASSES yang dibagikan developer 20 Desember 2026. Dua class terbatasnya dari catatan Update 6, 27 Desember. Peluangnya bisa berubah sesudah update.", "From the CLASSES screen the developer shared on 20 December 2026. The two limited classes are from the Update 6 notes of 26 December. Odds can change after an update."),
       kolom: { id: ["Rarity", "Peluang"], en: ["Rarity", "Chance"] },
       data: {
         id: [["Common", "45%"], ["Uncommon", "35%"], ["Rare", "14%"], ["Epic", "4%"], ["Legendary", "1,3%"], ["Mythical", "0,5%"], ["Cosmic", "0,1%"], ["God of Stories", "0,1%, terbatas"], ["Allfather", "0,1%, terbatas"]],
@@ -73,7 +73,7 @@ export default {
     },
     {
       judul: t("Jurus tiap class", "What each class does"),
-      ket: t("Hanya class yang dijelaskan di catatan update resmi, 12 sampai 26 Desember 2026.", "Only the classes explained in the official update notes, 12 to 26 December 2026."),
+      ket: t("Hanya class yang dijelaskan di catatan update resmi, 12 sampai 27 Desember 2026.", "Only the classes explained in the official update notes, 12 to 26 December 2026."),
       kolom: { id: ["Class", "Jurus"], en: ["Class", "Moves"] },
       data: {
         id: [
@@ -110,7 +110,7 @@ export default {
   angka: [
     {
       judul: t("Lucky Spin, pity, dan spin gratis", "Lucky Spins, pity and free spins"),
-      ket: t("Dari layar CLASSES 20 Desember, update 24 dan 26 Desember, dan deskripsi resmi gamenya.", "From the CLASSES screen on 20 December, the 24 and 26 December updates and the official game description."),
+      ket: t("Dari layar CLASSES 20 Desember, update 24 dan 27 Desember, dan deskripsi resmi gamenya.", "From the CLASSES screen on 20 December, the 24 and 26 December updates and the official game description."),
       baris: [
         { nama: "Lucky Spin", id: "Selalu memberi Epic atau lebih tinggi, dengan peluang Mythical 10x.", en: "Always gives Epic or better, with 10x Mythical luck." },
         { nama: t("Pity Mythic", "Mythic pity"), id: "Hitungannya sampai 400.", en: "The counter goes up to 400." },
@@ -138,7 +138,7 @@ export default {
     },
     {
       judul: t("Menghadapi Dr. Doom", "Facing Dr. Doom"),
-      ket: t("Kekuatannya menurut catatan update resmi sampai 26 Desember 2026.", "His abilities according to the official update notes up to 26 December 2026."),
+      ket: t("Kekuatannya menurut catatan update resmi sampai 27 Desember 2026.", "His abilities according to the official update notes up to 26 December 2026."),
       baris: [
         { nama: "Health", id: "Maksimal 3.000, dan disesuaikan otomatis supaya peluang menang kedua pihak mendekati 50/50.", en: "3,000 at most, and auto-balanced to aim for a 50/50 win rate." },
         { nama: "Lifesteal", id: "Makin kuat class yang ia kalahkan, makin banyak health yang ia dapat. Sejak Update 6 jumlahnya tinggal setengah.", en: "The stronger the class he defeats, the more he heals. Since Update 6 he heals half as much." },
@@ -154,7 +154,7 @@ export default {
     },
     {
       judul: t("Mode spesial tiap ronde ketiga", "Special modes every third round"),
-      ket: t("Dari update 12 dan 26 Desember 2026. Untuk sebagian besar mode, developer hanya menyebut namanya.", "From the 12 and 26 December 2026 updates. For most modes the developer only gives the name."),
+      ket: t("Dari update 12 dan 27 Desember 2026. Untuk sebagian besar mode, developer hanya menyebut namanya.", "From the 12 and 26 December 2026 updates. For most modes the developer only gives the name."),
       baris: [
         { nama: t("Kapan muncul", "When they appear"), id: "Tiap ronde ketiga, satu mode diundi ke salah satu map di voting.", en: "Every third round, one mode is rolled onto a map in the vote." },
         { nama: t("Dengan nama Doom", "Named after Doom"), id: "Doom Free For All dan Super Doom.", en: "Doom Free For All and Super Doom." },
@@ -164,7 +164,7 @@ export default {
     },
     {
       judul: t("Sepuluh map yang ada", "The ten maps"),
-      ket: t("Sembilan map lamanya dibuat ulang 22 Desember 2026, dengan lebih banyak benda yang bisa dihancurkan. Asgard menyusul 26 Desember.", "The nine older maps were remade on 22 December 2026, with more things to break. Asgard followed on 26 December."),
+      ket: t("Sembilan map lamanya dibuat ulang 23 Desember 2026, dengan lebih banyak benda yang bisa dihancurkan. Asgard menyusul 27 Desember.", "The nine older maps were remade on 22 December 2026, with more things to break. Asgard followed on 26 December."),
       baris: [
         { nama: t("Map tetap", "Permanent maps"), id: "Castle Doom, Pioneer Tower, Fallen Battleground, Defenders Compound, Defenders Tower, Gifted Academy, Doomgrad, dan Golden City.", en: "Castle Doom, Pioneer Tower, Fallen Battleground, Defenders Compound, Defenders Tower, Gifted Academy, Doomgrad and Golden City." },
         { nama: "Asgard", id: "Map baru dari Update 6.", en: "The new map from Update 6." },
@@ -173,7 +173,7 @@ export default {
     },
     {
       judul: t("Skin crate Update 6", "Update 6 skin crates"),
-      ket: t("Dari catatan update 26 Desember 2026. Tiap crate hanya ada 5.000 dan hilang begitu habis.", "From the 26 December 2026 update notes. There are only 5,000 of each crate, and sold out means gone."),
+      ket: t("Dari catatan update 27 Desember 2026. Tiap crate hanya ada 5.000 dan hilang begitu habis.", "From the 26 December 2026 update notes. There are only 5,000 of each crate, and sold out means gone."),
       baris: [
         { nama: "Mischief Crate", id: "15 skin, yang tertinggi Midnight King.", en: "15 skins, with Midnight King as the top one." },
         { nama: "Thunder Crate", id: "15 skin, sebagian dengan jurus baru. Yang tertinggi God Slayer.", en: "15 skins, some with new moves. The top one is God Slayer." },
