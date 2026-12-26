@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { loadUpdateBeranda, pilihBeranda, wakilUpdate } from "../src/lib/update-beranda.mjs";
+import { loadUpdateBeranda, loadUpdateBerita, pilihBeranda, updateBerita, wakilUpdate } from "../src/lib/update-beranda.mjs";
 import { loadCatalog } from "../src/lib/catalog.mjs";
 import { loadRobloxCatalog } from "../src/lib/roblox.mjs";
 
@@ -40,4 +40,26 @@ test("data asli: tiap game sekali, judul & tautan lengkap di kedua bahasa", asyn
     assert.ok(x.judul[l], `${x.id}: judul ${l}`);
     assert.match(x.tautan[l], new RegExp(`^/${l}/(game|roblox)/[a-z0-9-]+/(updates?/)?(#[a-z0-9-]+)?$`));
   }
+});
+
+test("halaman Berita: paling banyak dua update per game dari 14 hari, update besar didahulukan", () => {
+  const w = (...d) => updateBerita(d, now).map((x) => x.en[0]);
+  assert.deepEqual(w(u(1, "New map"), u(5, "New unit"), u(200, "Update 5", { besar: true })), ["Update 5", "New map"]);
+  assert.deepEqual(w(u(1, "Bug fixes"), u(2, "Server restart", { jenis: "jadwal" }), u(15 * 24, "Update 4", { besar: true }), u(-1, "Update 6")), []);
+  assert.deepEqual(w(u(40, "2x Weekend", { jenis: "event", sampai: "2026-12-23" }), u(50, "New pet")), ["New pet"], "event yang sudah selesai dilewati");
+  assert.deepEqual(updateBerita(undefined, now), []);
+});
+
+test("halaman Berita, data asli: banyak game dari kedua platform, terbaru dulu, tak lebih dari batasnya", async () => {
+  const [katalog, roblox] = await Promise.all([loadCatalog(), loadRobloxCatalog()]);
+  const data = { mobile: katalog.games.filter((g) => g.hasCodes), roblox };
+  const semua = await loadUpdateBerita(data, Date.now(), Infinity), d = await loadUpdateBerita(data, Date.now(), 25);
+  assert.deepEqual(d, semua.slice(0, 25));
+  assert.deepEqual(semua.map((x) => x.waktu), semua.map((x) => x.waktu).sort((a, b) => Date.parse(b) - Date.parse(a)));
+  const per = {};
+  for (const x of semua) {
+    per[x.id] = (per[x.id] ?? 0) + 1;
+    for (const l of ["id", "en"]) assert.ok(x.judul[l] && x.tautan[l].startsWith(`/${l}/`), `${x.id}: judul & tautan ${l}`);
+  }
+  assert.ok(Object.values(per).every((n) => n <= 2));
 });

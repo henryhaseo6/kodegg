@@ -14,11 +14,12 @@ import KontakPage from "../../components/KontakPage.astro";
 import PrivasiPage from "../../components/PrivasiPage.astro";
 import KetentuanPage from "../../components/KetentuanPage.astro";
 import KalenderPage from "../../components/KalenderPage.astro";
-import { loadEvents } from "../../lib/events.mjs";
 import { LANGS, t } from "../../lib/i18n.mjs";
 import { SLUGS, PAGE_KEYS, langPaths, route } from "../../lib/routes.mjs";
 import { loadCatalog } from "../../lib/catalog.mjs";
-import { loadRobloxSavedCards } from "../../lib/roblox.mjs";
+import { loadRobloxCatalog, loadRobloxSavedCards } from "../../lib/roblox.mjs";
+import { loadKalender } from "../../lib/kalender.mjs";
+import { loadUpdateBerita } from "../../lib/update-beranda.mjs";
 import { loadCodes } from "../../lib/codes.mjs";
 import { loadPanduan, urutTerbaru } from "../../lib/daftar-panduan.mjs";
 import { loadFeed } from "../../lib/feed.mjs";
@@ -64,9 +65,14 @@ if (key === "discover") {
     : `Guides for ${data.length} Roblox and mobile games: tier lists, builds, bosses, odds and upgrade costs. Search a game or topic and go straight to the part you need.`;
 } else if (key === "news") {
   Comp = FeedPage;
-  data = await loadFeed(lang);
+  const [feed, cat, codes, roblox] = await Promise.all([loadFeed(lang), loadCatalog(), loadCodes(), loadRobloxCatalog()]);
+  const updates = await loadUpdateBerita({ mobile: cat.games.filter((g) => g.hasCodes && !g.pensiun), roblox, kodeMobile: codes.active });
+  const halamanKode = Object.fromEntries(cat.games.filter((g) => g.hasCodes).map((g) => [g.id, { href: `/${lang}/game/${g.slug}/`, name: g.name }]));
+  data = { ...feed, updates, halamanKode, jumlahGame: new Set([...updates.map((u) => u.id), ...feed.items.map((it) => it.game)]).size };
   title = tr("feed.metaTitle");
-  desc = tr("feed.metaDesc");
+  desc = id
+    ? `Update resmi, event, dan berita terbaru dari ${data.jumlahGame} game Roblox dan mobile di satu halaman. Disusun dari pengumuman developer, diperbarui tiap jam.`
+    : `The latest official updates, events and news from ${data.jumlahGame} Roblox and mobile games on one page. Built from developer announcements, refreshed hourly.`;
 } else if (key === "saved") {
   Comp = FavoritPage;
   // Favorit lintas-vertikal: gabung game mobile + Roblox agar keduanya bisa
@@ -105,12 +111,13 @@ if (key === "discover") {
     : "KodeGG terms of service: the nature of redeem-code information, limits of liability, and our non-affiliation with game publishers.";
 } else if (key === "calendar") {
   Comp = KalenderPage;
-  data = await loadEvents(lang);
+  const [cat, roblox] = await Promise.all([loadCatalog(), loadRobloxCatalog()]);
+  data = await loadKalender(lang, { mobile: cat.games.filter((g) => g.hasCodes && !g.pensiun), roblox });
   const my = monthYear(lang);
-  title = id ? `Kalender Event Game Online ${my} — KodeGG` : `Online Game Event Calendar ${my} — KodeGG`;
+  title = id ? `Kalender Event Game Roblox & Mobile ${my} | KodeGG` : `Roblox & Mobile Game Event Calendar ${my} | KodeGG`;
   desc = id
-    ? `Kalender event & banner ${my}: Genshin Impact, Honkai: Star Rail, Zenless Zone Zero, dan lainnya — jam mulai & selesai otomatis dalam zona waktumu.`
-    : `Event & banner calendar for ${my}: Genshin Impact, Honkai: Star Rail, Zenless Zone Zero, and more — start & end times shown in your own time zone.`;
+    ? `Jadwal event, update, dan banner ${my} dari ${data.groups.length} game: Blox Fruits, Adopt Me!, Genshin Impact, dan lainnya. Jam mulai & selesai dalam zona waktumu.`
+    : `Event, update and banner schedule for ${my} from ${data.groups.length} games: Blox Fruits, Adopt Me!, Genshin Impact and more. Start & end times in your own time zone.`;
 } else {
   Comp = KontakPage;
   title = id ? "Kontak — KodeGG" : "Contact — KodeGG";

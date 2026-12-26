@@ -9,12 +9,28 @@
 //   Kunjungan dari luar situs: ["masuk", "www.google.com"]; negaranya ditambahkan di
 //   sini dari Cloudflare, jadi yang tersimpan "google>US" (sumber-kunjungan.mjs).
 //   → { ok, n } (n = kejadian yang tercatat; kejadian tak sah dibuang diam-diam)
+//   GET /api/hitung?populer=1 → { ok, game: ["roblox/fisch", …] } urutan game yang paling banyak
+//   dibuka & dicari 7 hari terakhir, TANPA angkanya (dibaca bot: worker/baca-populer.mjs)
 
-import { pastikanSkema, catat, saring, JENIS_GAME } from "../../worker/src/hitung-core.mjs";
+import { pastikanSkema, catat, saring, urutanPopuler, JENIS_GAME } from "../../worker/src/hitung-core.mjs";
 import { gameSah } from "../../worker/src/laporan-core.mjs";
 import { muatIndeks, tolakLintasSitus } from "../../worker/src/cf-bersama.mjs";
 
 const jawab = (obj, status = 200) => new Response(JSON.stringify(obj), { status, headers: { "content-type": "application/json; charset=utf-8" } });
+
+export async function onRequestGet({ request, env }) {
+  if (!env.DB) return jawab({ ok: false, alasan: "db" }, 503);
+  const url = new URL(request.url);
+  if (url.searchParams.get("populer") !== "1") return jawab({ ok: false, alasan: "q" }, 400);
+  const kunci = new Request(`${url.origin}/api/hitung?populer=1`, { method: "GET" });
+  const ada = await caches.default.match(kunci);
+  if (ada) return ada;
+  await pastikanSkema(env.DB);
+  const res = jawab({ ok: true, game: await urutanPopuler(env.DB) });
+  res.headers.set("cache-control", "public, max-age=1800");
+  await caches.default.put(kunci, res.clone());
+  return res;
+}
 
 export async function onRequestPost({ request, env }) {
   if (!env.DB) return jawab({ ok: false, alasan: "db" }, 503);

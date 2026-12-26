@@ -4,7 +4,8 @@
 //   kiri : kode baru masuk (mobile) · kode Roblox terbaru
 //   kanan: berakhir segera · game kamu (favorit) · kode promo · YouTube
 //   bawah, selebar halaman: panduan · update game terbaru · Roblox teramai
-// Game populer dan Berakhir segera = satu baris yang berjalan sendiri (BarisJalan.astro).
+// Game populer dan Berakhir segera = satu baris yang berjalan sendiri (BarisJalan.astro); di HP kotak angka juga.
+// Game populer = yang paling banyak dibuka & dicari pengunjung (lib/populer.mjs). Favorit punya bagian sendiri.
 // Di HP kedua kolom dilebur jadi satu urutan (display: contents + order).
 import AdSlot from "./AdSlot.astro";
 import BarisJalan from "./BarisJalan.astro";
@@ -21,8 +22,9 @@ import { route, langPaths, robloxHome } from "../lib/routes.mjs";
 import { feedPayload } from "../lib/feedPayload.mjs";
 import { iconUrl } from "../../../worker/src/games.mjs";
 import { loadRobloxGame } from "../lib/roblox.mjs";
+import { susunPopuler } from "../lib/populer.mjs";
 
-const { lang, codes, catalog, feed, updates = [], panduan, roblox, promo } = Astro.props;
+const { lang, codes, catalog, feed, updates = [], panduan, roblox, semuaRoblox = [], populer = [], nKabar = 0, promo } = Astro.props;
 const tr = t(lang);
 const id = lang === "id";
 const L = (p) => `/${lang}${p}${p.endsWith("/") ? "" : "/"}`;
@@ -62,15 +64,19 @@ const stats = [
   { n: fmtNum(roblox?.counts?.active ?? 0), label: id ? "kode Roblox aktif" : "active Roblox codes", href: robloxHome(lang), rbx: true },
   { n: fmtNum(catalog.games.length), label: id ? "game mobile" : "mobile games", href: route("discover", lang) },
   { n: fmtNum(roblox?.gamesCount ?? 0), label: id ? "game Roblox" : "Roblox games", href: robloxHome(lang), rbx: true },
+  { n: fmtNum(panduan?.jumlah ?? 0), label: id ? "panduan game" : "game guides", href: route("guides", lang) },
+  { n: fmtNum(nKabar), label: id ? "update & event" : "updates & events", href: route("news", lang) },
 ];
 const promoCode = promo?.active?.[0] ?? null;
 
-// Pintasan di bawah kolom cari: game POPULER (statis, untuk pengunjung baru);
-// skrip menggantinya dengan "Game kamu" bila ada favorit di perangkat ini.
-const popMobile = catalog.games.filter((g) => g.hasCodes && activeBy[g.id]).sort((a, b) => a.pop - b.pop).slice(0, 10).map((g) => ({ n: g.name, i: g.cover ?? "", h: L(`/game/${g.slug}`), c: activeBy[g.id] ?? 0 }));
-const popRoblox = trendingRoblox.filter((g) => g.codeCount > 0).slice(0, 5).map((g) => ({ n: g.name, i: g.icon, h: `${L("/roblox/")}${g.slug}/`, c: g.codeCount, r: 1 }));
-// Selang-seling dua mobile, satu Roblox, supaya keduanya terlihat sejak awal.
-const popular = popMobile.flatMap((g, i) => (i % 2 && popRoblox[(i - 1) / 2] ? [g, popRoblox[(i - 1) / 2]] : [g]));
+// Game populer: urutan dari pengunjung; cadangannya selang-seling dua mobile, satu Roblox teramai.
+const kartuGame = new Map([
+  ...catalog.games.filter((g) => g.hasCodes && activeBy[g.id]).map((g) => [`game/${g.slug}`, { n: g.name, i: g.cover ?? "", h: L(`/game/${g.slug}`), c: activeBy[g.id] }]),
+  ...semuaRoblox.filter((g) => !g.hilang && g.indexable && g.activeCount > 0).map((g) => [`roblox/${g.slug}`, { n: g.name, i: g.icon, h: `${L("/roblox/")}${g.slug}/`, c: g.activeCount, r: 1 }]),
+]);
+const popMobile = [...catalog.games].sort((a, b) => a.pop - b.pop).map((g) => `game/${g.slug}`).filter((p) => kartuGame.has(p)).slice(0, 10);
+const popRoblox = trendingRoblox.map((g) => `roblox/${g.slug}`);
+const popular = susunPopuler(populer, kartuGame, popMobile.flatMap((p, i) => (i % 2 && popRoblox[(i - 1) / 2] ? [p, popRoblox[(i - 1) / 2]] : [p])));
 // Kapan tiap kode aktif pertama kali tercatat, per game → badge "+N baru sejak
 // kunjunganmu" (dihitung di browser terhadap waktu kunjungan sebelumnya).
 const seen = {};
@@ -107,8 +113,8 @@ const nMobileMore = Math.max(0, codes.counts.active - 8);
       </form>
       <a class="hp-since" data-hp-since href={route("codes", lang)} hidden></a>
       <div class="hp-quick">
-        <span class="hp-qlb"><span data-quick-lb>{id ? "GAME POPULER" : "POPULAR GAMES"}</span><a href={route("saved", lang)} data-quick-manage hidden>{id ? "kelola" : "manage"} →</a></span>
-        <div class="hp-chips" data-quick data-jalan>
+        <span class="hp-qlb">{id ? "GAME POPULER" : "POPULAR GAMES"}</span>
+        <div class="hp-chips" data-jalan>
           {popular.map((g) => (
             <a class:list={["hp-chip", { rbx: g.r }]} href={g.h}>
               {g.i && <img src={g.i} alt={g.n} aria-hidden="true" width="20" height="20" loading="lazy" onerror="this.style.visibility='hidden'" />}
@@ -119,7 +125,7 @@ const nMobileMore = Math.max(0, codes.counts.active - 8);
         </div>
       </div>
     </div>
-    <div class="hp-stats">
+    <div class="hp-stats" data-jalan>
       {stats.map((s) => (
         <a href={s.href} class:list={{ rbx: s.rbx }}>
           <b>{s.n}</b>
@@ -230,7 +236,7 @@ const nMobileMore = Math.max(0, codes.counts.active - 8);
       <!-- UPDATE GAME TERBARU: tiap baris menaut ke halaman gamenya (lib/update-beranda.mjs) -->
       {updates.length > 0 && (
         <section class="hp-p o6" aria-labelledby="hp-update">
-          <div class="hp-ph"><h2 id="hp-update">{id ? "Update game terbaru" : "Latest game updates"}</h2><a href={route("news", lang)}>{id ? "berita & event" : "news & events"} →</a></div>
+          <div class="hp-ph"><h2 id="hp-update">{id ? "Update game terbaru" : "Latest game updates"}</h2><a href={route("news", lang)}>{id ? "semua update & event" : "all updates & events"} →</a></div>
           <div class="hp-feed">{updates.map((u) => <UpdateRow u={u} lang={lang} />)}</div>
         </section>
       )}
@@ -290,10 +296,10 @@ const nMobileMore = Math.max(0, codes.counts.active - 8);
   .hp-search > span { color: var(--acc); font-size: 16px; }
   .hp-search input { flex: 1; min-width: 0; background: transparent; border: 0; outline: none; color: var(--txt); font-family: var(--mono); font-size: 14px; }
   .hp-search input::placeholder { color: var(--faint); }
-  .hp-stats { display: grid; grid-template-columns: repeat(2, minmax(150px, 1fr)); border: 1px solid var(--line3); flex: 0 1 auto; }
+  .hp-stats[data-jalan] { display: grid; grid-template-columns: repeat(3, minmax(140px, 1fr)); overflow: visible; border: 1px solid var(--line3); flex: 0 1 auto; }
   .hp-stats a { display: flex; flex-direction: column; gap: 2px; padding: 12px 16px; text-decoration: none; border-right: 1px solid var(--line3); border-bottom: 1px solid var(--line3); }
-  .hp-stats a:nth-child(2n) { border-right: 0; }
-  .hp-stats a:nth-child(n + 3) { border-bottom: 0; }
+  .hp-stats a:nth-child(3n) { border-right: 0; }
+  .hp-stats a:nth-child(n + 4) { border-bottom: 0; }
   .hp-stats b { font-family: "Space Grotesk", sans-serif; font-size: 24px; color: var(--acc); }
   .hp-stats a.rbx b { color: var(--rbx); }
   .hp-stats span { font-size: 10.5px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--faint); }
@@ -304,19 +310,15 @@ const nMobileMore = Math.max(0, codes.counts.active - 8);
   .hp-since:hover { background: rgba(203, 255, 70, 0.1); }
   .hp-quick { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
   .hp-qlb { display: flex; gap: 12px; font-size: 10.5px; letter-spacing: 0.12em; color: var(--faint); }
-  .hp-qlb a { color: var(--acc); text-decoration: none; letter-spacing: 0; }
-  .hp-qlb a[hidden] { display: none; }
   .hp-chips { gap: 6px; }
   .hp-chip { flex: none; display: flex; align-items: center; gap: 7px; padding: 5px 9px 5px 6px; border: 1px solid var(--line3); text-decoration: none; color: var(--txt); font-size: 12px; white-space: nowrap; }
   .hp-chip img { width: 20px; height: 20px; border-radius: 5px; }
   .hp-chip b { font-size: 11px; color: var(--acc); }
   .hp-chip.rbx b { color: var(--rbx); }
-  .hp-chip b.new { background: var(--acc); color: var(--ink); padding: 0 5px; }
   .hp-chip:hover { border-color: var(--acc); }
   /* Chip game Roblox berborder ungu (warna vertikal Roblox) supaya beda dari game mobile. */
   .hp-chip.rbx { border-color: rgba(169, 148, 255, 0.7); }
   .hp-chip.rbx:hover { border-color: var(--rbx); background: #15122a; }
-  .hp-chip.add { color: var(--muted); border-style: dashed; }
   .hp-ph h2:has(+ .hp-tabs) { flex: 0 1 auto; }
   .hp-tabs { display: flex; border: 1px solid var(--line3); }
   /* Tab MOBILE | ROBLOX (Des 2026) — pola "nyala/redup":
@@ -386,6 +388,7 @@ const nMobileMore = Math.max(0, codes.counts.active - 8);
   .hp-tx a, .hp-tx > span, .hp-t { font-family: "Satoshi", system-ui, sans-serif; font-weight: 700; font-size: 13.5px; color: #fff; text-decoration: none; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
   .hp-tx a:hover { color: var(--acc); }
   .hp-tx small { font-size: 10.5px; color: var(--faint); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .hp-row b.new { padding: 1px 6px; font-size: 11px; background: var(--acc); color: var(--ink); white-space: nowrap; }
   .hp-has { font-size: 11px; color: var(--acc); white-space: nowrap; }
   .hp-none { font-size: 10.5px; color: var(--faint); white-space: nowrap; }
   .hp-list { list-style: none; margin: 0; padding: 0 0 8px; }
@@ -417,12 +420,12 @@ const nMobileMore = Math.max(0, codes.counts.active - 8);
   .hp-yt:hover { border-color: #ff3355; }
 
   /* Lebar menengah: statistik turun ke baris sendiri → bentangkan jadi 1 baris
-     4 kolom selebar hero (2×2 menempel kiri menyisakan ruang kosong besar). */
+     6 kolom selebar hero (3×2 menempel kiri menyisakan ruang kosong besar). */
   @media (max-width: 1100px) {
     .hp-hero-l { flex-basis: 100%; }
-    .hp-stats { width: 100%; grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    .hp-stats[data-jalan] { width: 100%; grid-template-columns: repeat(6, minmax(0, 1fr)); }
     .hp-stats a { border-bottom: 0; border-right: 1px solid var(--line3); }
-    .hp-stats a:nth-child(2n) { border-right: 1px solid var(--line3); }
+    .hp-stats a:nth-child(3n) { border-right: 1px solid var(--line3); }
     .hp-stats a:last-child { border-right: 0; }
   }
   @media (max-width: 1100px) {
@@ -435,15 +438,17 @@ const nMobileMore = Math.max(0, codes.counts.active - 8);
     .hp-grid { display: flex; flex-direction: column; align-items: stretch; }
     .hp-p { min-width: 0; }
     .hp-col { display: contents; }
-    .o3 { display: none; }
+    .o3:not(.ada) { display: none; }
     .o1 { order: 1; } .o2 { order: 2; } .o3 { order: 3; } .o4 { order: 4; } .o5 { order: 5; } .o6 { order: 6; } .o7 { order: 7; } .o8 { order: 8; }
   }
   @media (max-width: 760px) {
     .hp-hero { padding: 16px 14px; gap: 12px; }
     .hp-hero p { display: none; }
-    .hp-stats a { padding: 8px 6px; }
-    .hp-stats b { font-size: 16px; }
-    .hp-stats span { font-size: 8.5px; letter-spacing: 0.04em; }
+    /* HP: satu baris berjalan (BarisJalan.astro). */
+    .hp-stats[data-jalan] { display: flex; overflow-x: auto; }
+    .hp-stats a, .hp-stats a:last-child { flex: none; min-width: 108px; padding: 8px 14px; border-right: 1px solid var(--line3); }
+    .hp-stats b { font-size: 18px; }
+    .hp-stats span { font-size: 10px; letter-spacing: 0.04em; white-space: nowrap; }
     .hp-chips { margin: 0 -14px; padding: 0 14px; }
     .hp-rows > .kr:nth-child(n + 9) { display: none; }
     .hp-allrow { padding-left: 14px; padding-right: 14px; }
@@ -469,16 +474,16 @@ const nMobileMore = Math.max(0, codes.counts.active - 8);
       const ul = document.querySelector("[data-mine]");
       const empty = document.querySelector("[data-mine-empty]");
       if (!ul) return;
-      let pool = [];
-      try { pool = JSON.parse(document.querySelector("[data-mine-pool]")?.textContent || "[]"); } catch {}
-      const by = new Map(pool.map((g) => [g.id, g]));
+      ul.closest("section").classList.toggle("ada", set.size > 0); // di HP bagian ini cuma tampil bila ada favorit
+      const by = new Map(poolAll.map((g) => [g.id, g]));
       const mine = [...set].map((k) => by.get(k)).filter(Boolean).slice(0, 8);
       ul.innerHTML = mine
         .map((g) => {
+          const baru = newFor(g.id);
           const inner =
             `<span class="hp-ic sm">${g.i ? `<img src="${esc(g.i)}" alt="" width="26" height="26" loading="lazy">` : ""}</span>` +
             `<span class="hp-tx"><span class="hp-t">${esc(g.n)}</span><small>${g.r ? "ROBLOX" : id ? "MOBILE" : "MOBILE"}</small></span>` +
-            `<b class="${g.r ? "hp-rbxn" : "hp-has"}">${g.c} ${id ? "kode" : "codes"}</b>`;
+            (baru ? `<b class="new">+${baru} ${id ? "baru" : "new"}</b>` : `<b class="${g.r ? "hp-rbxn" : "hp-has"}">${g.c} ${id ? "kode" : "codes"}</b>`);
           return `<li>${g.h ? `<a class="hp-row" href="${esc(g.h)}">${inner}</a>` : `<span class="hp-row">${inner}</span>`}</li>`;
         })
         .join("");
@@ -515,28 +520,6 @@ const nMobileMore = Math.max(0, codes.counts.active - 8);
       }
     }
 
-    // Chip di bawah kolom cari: "Game kamu" (favorit) bila ada, selain itu tetap populer.
-    function renderQuick() {
-      const box = document.querySelector("[data-quick]");
-      if (!box) return;
-      const by = new Map(poolAll.map((g) => [g.id, g]));
-      const mine = [...set].map((k) => by.get(k)).filter(Boolean);
-      const lb = document.querySelector("[data-quick-lb]");
-      const mg = document.querySelector("[data-quick-manage]");
-      if (!mine.length) return;
-      lb.textContent = id ? "GAME KAMU" : "YOUR GAMES";
-      if (mg) mg.hidden = false;
-      box.innerHTML =
-        mine
-          .map((g) => {
-            const n = newFor(g.id);
-            const badge = n ? `<b class="new">+${n} ${id ? "baru" : "new"}</b>` : `<b>${g.c}</b>`;
-            const inner = `${g.i ? `<img src="${esc(g.i)}" alt="" width="20" height="20" loading="lazy">` : ""}<span>${esc(g.n)}</span>${badge}`;
-            return g.h ? `<a class="hp-chip${g.r ? " rbx" : ""}" href="${esc(g.h)}">${inner}</a>` : `<span class="hp-chip">${inner}</span>`;
-          })
-          .join("") + `<a class="hp-chip add" href="/${LANG}/${id ? "jelajah" : "discover"}/">+ ${id ? "tambah" : "add"}</a>`;
-    }
-
     // Tab Baru masuk: MOBILE | ROBLOX.
     const tabs = [...document.querySelectorAll("[data-tab]")];
     for (const t of tabs) {
@@ -548,6 +531,5 @@ const nMobileMore = Math.max(0, codes.counts.active - 8);
     }
 
     renderMine();
-    renderQuick();
   })();
 </script>

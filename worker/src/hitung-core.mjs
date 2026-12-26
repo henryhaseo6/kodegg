@@ -1,6 +1,6 @@
 // Penghitung anonim pemakaian situs (Des 2026) — pelengkap Cloudflare Web
 // Analytics, yang hanya melihat HALAMAN mana yang dibuka, bukan apa yang terjadi
-// di dalamnya. Enam hal yang ingin diketahui pemilik situs:
+// di dalamnya. Tujuh hal yang ingin diketahui pemilik situs:
 //   cari-kosong  pencarian Cari Cepat yang TAK menemukan apa pun (teks yang
 //                diketik, dirapikan, ≤40 huruf) → game/kode yang dicari orang
 //                tapi belum ada di situs
@@ -10,6 +10,9 @@
 //                "baru>game/genshin-impact", "hero>kode-redeem", "nav>berita"…
 //   salin        tombol SALIN per game ("roblox/fisch"; "semua:…" = SALIN SEMUA;
 //                "komunitas:…" = kode laporan komunitas)
+//   buka         halaman game yang dibuka ("roblox/fisch"; halaman Update,
+//                Panduan, Hero… dihitung ke gamenya). Dipakai menyusun baris
+//                "Game populer" di beranda (urutanPopuler), sejak 26 Des 2026
 //   masuk        kunjungan yang datang dari luar situs, per sumber dan negara:
 //                "google>US", "bing>ID", "langsung>PH", "contoh.com>BR"
 //                (nama sumber: sumber-kunjungan.mjs)
@@ -25,13 +28,13 @@
 //
 // Karena tanpa identitas tak ada batas per orang; yang dijaga adalah UKURAN
 // tabel, dengan dua cara:
-//   - salin & cari-klik: kuncinya path game, dicocokkan ke DAFTAR GAME ASLI
+//   - salin, cari-klik & buka: kuncinya path game, dicocokkan ke DAFTAR GAME ASLI
 //     (indeks Cari Cepat, seperti suara/laporan). Kunci karangan dibuang, jadi
 //     jumlah baris per hari terbatas sendiri oleh jumlah game (±1.300 × awalan)
 //     — tak perlu jatah, dan tetap lengkap berapa pun trafiknya.
 //   - cari-kosong & beranda (teks/tujuan bebas): kunci BARU per jenis per hari
 //     dibatasi MAKS_KUNCI; kunci lama tetap bertambah. Bila indeks game gagal
-//     dimuat, batas ini berlaku juga untuk salin & cari-klik.
+//     dimuat, batas ini berlaku juga untuk ketiganya.
 // Satu kiriman maksimal MAKS_EVENT kejadian. Spam paling banter memenuhi jatah
 // kunci teks-bebas satu hari, tak bisa membengkakkan database.
 //
@@ -59,6 +62,7 @@ export const POLA = {
   "cari-klik": new RegExp(`^(kode:)?${PATH}$`),
   beranda: /^[a-z0-9-]{1,20}>[a-z0-9:/._-]{1,100}$/,
   salin: new RegExp(`^((semua|komunitas):)?${PATH}$`),
+  buka: new RegExp(`^${PATH}$`),
   // dibentuk server: nama sumber + negara dari Cloudflare
   masuk: /^[a-z0-9:._-]{1,70}>[A-Z][A-Z0-9]$/,
   "masuk-salin": /^[a-z0-9:._-]{1,70}>[A-Z][A-Z0-9]$/,
@@ -67,7 +71,7 @@ export const JENIS = Object.keys(POLA);
 export const MAKS_EVENT = 20; // kejadian per kiriman
 export const MAKS_KUNCI = 1000; // kunci BARU per jenis per hari (jenis tanpa daftar sah)
 /** Jenis yang kuncinya path game → divalidasi ke daftar game, tanpa jatah kunci. */
-export const JENIS_GAME = ["salin", "cari-klik"];
+export const JENIS_GAME = ["salin", "cari-klik", "buka"];
 /** Jenis yang kuncinya "sumber>negara". Satu halaman hanya bisa dimasuki sekali → paling banyak satu per kiriman. */
 export const JENIS_SUMBER = ["masuk", "masuk-salin"];
 /** "semua:roblox/fisch" → "roblox/fisch" */
@@ -155,4 +159,24 @@ export async function catat(db, peta, now = Date.now(), { tanpaBatas = [] } = {}
     if (berubah(i)) n += tambah;
   }
   return n;
+}
+
+/**
+ * Game yang paling banyak dibuka dan dicari pengunjung, teramai dulu: "roblox/fisch", …
+ * Hanya URUTANNYA yang keluar dari sini, tanpa angka: hasilnya disimpan di repo publik.
+ * `buka` baru ada sejak 26 Des 2026, jadi hari-hari sebelumnya memakai jumlah SALIN.
+ */
+export async function urutanPopuler(db, now = Date.now(), { hari = 7, maks = 60 } = {}) {
+  const sejak = hariWIB(now - (hari - 1) * 864e5);
+  const awal = (await db.prepare(`SELECT MIN(hari) h FROM hitung WHERE jenis = 'buka'`).first())?.h ?? "9999-12-31";
+  const { results } = await db
+    .prepare(`SELECT kunci, SUM(n) n FROM hitung WHERE hari >= ? AND (jenis IN ('buka', 'cari-klik') OR (jenis = 'salin' AND hari <= ?)) GROUP BY kunci`)
+    .bind(sejak, awal)
+    .all();
+  const per = new Map();
+  for (const { kunci, n } of results ?? []) {
+    const g = pathGame(kunci);
+    if (POLA.buka.test(g)) per.set(g, (per.get(g) ?? 0) + Number(n));
+  }
+  return [...per].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0])).slice(0, maks).map(([g]) => g);
 }

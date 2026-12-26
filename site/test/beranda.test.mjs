@@ -7,7 +7,7 @@ const baca = (f) => readFileSync(new URL(`../src/components/${f}.astro`, import.
 const beranda = baca("HomePage"), jalan = baca("BarisJalan");
 
 test("game populer dan berakhir segera berjalan sendiri", () => {
-  assert.match(beranda, /<div class="hp-chips" data-quick data-jalan>/);
+  assert.match(beranda, /<div class="hp-chips" data-jalan>/);
   assert.match(beranda, /<ul class="hp-list" data-jalan>\s*\{ending\.map/);
   assert.match(beranda, /<BarisJalan \/>/);
 });

@@ -2,7 +2,8 @@
 // Modal detail feed (event & berita) + countdown. Dipicu klik [data-feed];
 // payload dari data-payload kartu. Selalu ada tombol "Buka di sumber".
 import { t } from "../lib/i18n.mjs";
-const { lang } = Astro.props;
+// `kode`: { <id game>: { href, name } } → tombol ke halaman kode gamenya.
+const { lang, kode = {} } = Astro.props;
 const tr = t(lang);
 const id = lang === "id";
 ---
@@ -21,11 +22,12 @@ const id = lang === "id";
         style="display:inline-flex; align-items:center; gap:8px; margin-top:18px; text-decoration:none; font-family:var(--mono); font-size:13px; font-weight:700; color:var(--ink); background:var(--acc); border-radius:11px; padding:11px 18px;">
         <span data-m-src-label></span> ↗
       </a>
+      <a data-m-kode href="#" style="display:none; margin:18px 0 0 10px; font-family:var(--mono); font-size:13px; font-weight:700; color:var(--acc);"></a>
     </div>
   </div>
 </div>
 
-<script is:inline define:vars={{ lang, L_CHAR: id ? "Karakter" : "Characters", L_WEAP: id ? "Senjata" : "Weapons", L_REW: id ? "Reward" : "Rewards", L_ENDS: id ? "Berakhir dalam" : "Ends in", L_ENDED: id ? "Berakhir" : "Ended", L_SRC: id ? "Buka di sumber" : "Open at source", L_NODETAIL: id ? "Detail lengkap belum tersedia dari sumber — buka di sumber untuk info penuh." : "Full details aren't available here — open at the source for more." }}>
+<script is:inline define:vars={{ lang, KODE: kode, L_CHAR: id ? "Karakter" : "Characters", L_WEAP: id ? "Senjata" : "Weapons", L_REW: id ? "Reward" : "Rewards", L_ENDS: id ? "Berakhir dalam" : "Ends in", L_ENDED: id ? "Berakhir" : "Ended", L_SRC: id ? "Buka di sumber" : "Open at source", L_NODETAIL: id ? "Detail lengkap belum tersedia dari sumber — buka di sumber untuk info penuh." : "Full details aren't available here — open at the source for more." }}>
   (function () {
     function fmt(ms) {
       if (ms <= 0) return null;
@@ -55,6 +57,7 @@ const id = lang === "id";
     const mMeta = modal.querySelector("[data-m-meta]");
     const mBody = modal.querySelector("[data-m-body]");
     const mSrc = modal.querySelector("[data-m-src]");
+    const mKode = modal.querySelector("[data-m-kode]");
     const mSrcLabel = modal.querySelector("[data-m-src-label]");
     const esc = (s) => String(s).replace(/[&<>"]/g, (ch) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[ch]));
 
@@ -76,6 +79,10 @@ const id = lang === "id";
 
     function open(card) {
       const d = JSON.parse(card.dataset.payload);
+      // Payload FeedRow tak mengulang yang sudah tertulis di barisnya (lib/feedPayload.mjs).
+      const isi = (k) => card.querySelector(k)?.textContent.trim() ?? "";
+      d.title ??= isi(".fr-title"); d.desc ??= isi(".fr-desc"); d.game ??= isi(".fr-g");
+      d.image ??= card.querySelector(".kg-media-img")?.getAttribute("src");
       const isEvent = d.kind === "event";
       mHero.style.background = d.type === "banner" ? "linear-gradient(150deg,rgba(139,107,255,0.2),var(--surface2))" : "var(--surface2)";
       mHero.querySelectorAll("img").forEach((x) => x.remove());
@@ -110,6 +117,10 @@ const id = lang === "id";
         (d.desc ? `<p style="font-size:14px; line-height:1.7; color:var(--muted); margin:0;">${esc(d.desc)}</p>` : "") +
         itemGrid(L_CHAR, d.characters, true) + itemGrid(L_WEAP, d.weapons, true) + itemGrid(L_REW, d.rewards, false);
       mBody.innerHTML = detail || `<p style="font-size:13.5px; color:var(--faint); margin:0; line-height:1.6;">${L_NODETAIL}</p>`;
+
+      const kd = KODE[card.dataset.game];
+      mKode.style.display = kd ? "inline-block" : "none";
+      if (kd) { mKode.href = kd.href; mKode.textContent = lang === "id" ? `Kode ${kd.name}` : `${kd.name} codes`; }
 
       // Tombol sumber — selalu ada bila ada url.
       if (d.url) {
