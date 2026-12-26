@@ -34,6 +34,7 @@ const cur =
 const tabs = [
   { label: tr("nav.codes"), page: "codes" },
   { label: "Roblox", page: "roblox", href: robloxHome(lang) },
+  { label: tr("nav.guides"), page: "guides" },
   { label: tr("nav.news"), page: "news" },
   { label: tr("nav.discover"), page: "discover" },
 ].map((n) => ({ ...n, href: n.href ?? route(n.page, lang), on: n.page === cur }));
@@ -42,6 +43,7 @@ const ICON = {
   home: '<path d="M3 11l9-7 9 7"></path><path d="M5 10v10h14V10"></path>',
   codes: '<path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"></path>',
   roblox: '<path d="M12 2l9 5v10l-9 5-9-5V7z"></path><path d="M12 22V12M21 7l-9 5-9-5"></path>',
+  guides: '<path d="M12 6C10 4.4 7 4 3 4v14c4 0 7 .4 9 2 2-1.6 5-2 9-2V4c-4 0-7 .4-9 2z"></path><path d="M12 6v14"></path>',
   news: '<path d="M4 4h13v16H6a2 2 0 0 1-2-2z"></path><path d="M17 8h3v10a2 2 0 0 1-2 2"></path><path d="M8 8h5M8 12h5M8 16h3"></path>',
   saved: '<circle cx="12" cy="8" r="4"></circle><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"></path>',
 };
@@ -49,6 +51,7 @@ const bottom = [
   { page: "home", label: id ? "Beranda" : "Home", href: `/${lang}/` },
   { page: "codes", label: tr("nav.codes"), href: route("codes", lang) },
   { page: "roblox", label: "Roblox", href: robloxHome(lang) },
+  { page: "guides", label: tr("nav.guides"), href: route("guides", lang) },
   { page: "news", label: id ? "Berita" : "News", href: route("news", lang) },
   { page: "saved", label: id ? "Saya" : "Me", href: route("saved", lang) },
 ];
@@ -347,6 +350,11 @@ const hhmm = stamp
       display: flex;
     }
   }
+  /* Tablet kecil: lima tab + tombol bahasa harus tetap muat. */
+  @media (max-width: 820px) {
+    .kg-bar { gap: 10px; }
+    .kg-tab { padding: 8px 7px; }
+  }
   /* HP: tab pindah ke nav bawah (pola aplikasi), header tinggal brand + aksi. */
   @media (max-width: 720px) {
     .kg-bar {
@@ -365,7 +373,7 @@ const hhmm = stamp
     }
     .kg-bottom {
       display: grid;
-      grid-template-columns: repeat(5, minmax(0, 1fr));
+      grid-template-columns: repeat(6, minmax(0, 1fr));
       position: fixed;
       left: 0;
       right: 0;

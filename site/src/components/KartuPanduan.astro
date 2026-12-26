@@ -1,0 +1,56 @@
+---
+// Satu kartu panduan (lib/daftar-panduan.mjs) di beranda dan di halaman semua panduan.
+// `lengkap` = dengan isi panduannya: tiga bagian pertama terlihat, sisanya dimunculkan pencarian halamannya.
+const { lang, g, lengkap = false, tingkat = "h3" } = Astro.props;
+const id = lang === "id", Judul = tingkat;
+const LAIN = { event: id ? "Event" : "Events", hero: id ? "Hero" : "Heroes", karakter: id ? "Karakter" : "Characters" };
+const tgl = new Date(g.ubah).toLocaleDateString(id ? "id-ID" : "en-GB", { timeZone: "Asia/Jakarta", day: "numeric", month: "short" });
+const TAMPIL = 3;
+---
+
+<article class:list={["kd", { "kd-l": lengkap }]}>
+  <a class="kd-a" href={g.tautan[lang]}>
+    <img class="kd-g" src={g.gambar.src} alt="" width="768" height="432" loading="lazy" decoding="async" style={`object-position: center ${g.gambar.posisi ?? 30}%`} />
+    <Judul>{g.nama}</Judul>
+    <span class="kd-t">{g.topik[lang]}</span>
+  </a>
+  {lengkap && (
+    <>
+      <ul class="kd-i">
+        {g.isi.map((x, i) => <li hidden={i >= TAMPIL}><a href={`${g.tautan[lang]}#${x.j}`}>{x[lang]}</a></li>)}
+      </ul>
+      {g.kelas.length > 0 && <p class="kd-k"><span>{id ? "Build tiap class:" : "Builds for each class:"}</span> {g.kelas.map((k, i) => <>{i > 0 && ", "}<a href={k.tautan[lang]}>{k.nama}</a></>)}</p>}
+      <p class="kd-f">
+        <span>{id ? `${g.isi.length} topik, diperbarui ${tgl}` : `${g.isi.length} topics, updated ${tgl}`}</span>
+        {g.halaman.map((h) => <a href={h.tautan[lang]}>{LAIN[h.kunci]}</a>)}
+      </p>
+    </>
+  )}
+</article>
+
+<style>
+  .kd { box-sizing: border-box; height: 100%; display: flex; flex-direction: column; border: 1px solid var(--line3); background: var(--surface); font-family: "Satoshi", system-ui, sans-serif; }
+  .kd:hover { border-color: var(--acc); }
+  .kd-a { display: block; padding-bottom: 12px; color: var(--txt); text-decoration: none; }
+  .kd-g { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; margin-bottom: 10px; background: var(--surface2); }
+  .kd-a :is(h2, h3) { margin: 0; padding: 0 14px; font-family: "Space Grotesk", sans-serif; font-weight: 700; font-size: 17px; line-height: 1.3; color: #fff; }
+  .kd-a:hover :is(h2, h3) { color: var(--acc); }
+  .kd-t { display: block; margin-top: 3px; padding: 0 14px; font-size: 14px; line-height: 1.45; color: #b7c1cd; }
+  .kd-i { margin: 0; padding: 2px 14px 12px; list-style: none; font-size: 14px; line-height: 1.4; }
+  .kd-i li { padding: 4px 0; }
+  .kd-i li[hidden] { display: none; }
+  .kd-i a, .kd-k a, .kd-f a { color: var(--acc2); text-decoration: none; }
+  .kd-i a:hover, .kd-k a:hover, .kd-f a:hover { text-decoration: underline; }
+  .kd-k { margin: 0; padding: 0 14px 12px; font-size: 14px; line-height: 1.6; color: #b7c1cd; }
+  .kd-f { display: flex; flex-wrap: wrap; gap: 2px 14px; margin: auto 0 0; padding: 9px 14px; border-top: 1px solid var(--line3); font-size: 13px; color: var(--muted); }
+  .kd-f span { flex: 1 1 auto; }
+  @media (max-width: 760px) {
+    .kd-a :is(h2, h3) { font-size: 16px; }
+    .kd:not(.kd-l) .kd-a :is(h2, h3), .kd:not(.kd-l) .kd-t { padding: 0 10px; }
+    .kd-l .kd-a { display: grid; grid-template-columns: 120px minmax(0, 1fr); column-gap: 12px; align-content: start; padding-bottom: 8px; }
+    .kd-l .kd-g { grid-row: 1 / 3; height: 100%; min-height: 84px; aspect-ratio: auto; margin: 0; }
+    .kd-l .kd-a :is(h2, h3) { padding: 10px 12px 0 0; }
+    .kd-l .kd-t { padding: 0 12px 6px 0; }
+    .kd-i a { display: block; padding: 3px 0; }
+  }
+</style>

@@ -15,6 +15,7 @@ const DICT = {
     "nav.discover": "Jelajah",
     "nav.saved": "Favorit",
     "nav.codes": "Kode",
+    "nav.guides": "Panduan",
     "nav.news": "Berita & Event",
 
     "page.live": "LIVE · DIPERBARUI TIAP JAM",
@@ -153,6 +154,7 @@ const DICT = {
     "nav.discover": "Discover",
     "nav.saved": "Saved",
     "nav.codes": "Codes",
+    "nav.guides": "Guides",
     "nav.news": "News & Events",
 
     "page.live": "LIVE · UPDATED HOURLY",

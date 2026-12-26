@@ -18,7 +18,9 @@ import "../styles/gamepage.css";
 import { isiPanduan as daftarIsi, jangkar, JANGKAR_KELAS, kelasGame, kelasPaths, kelompokEvent, menurutSoal, riwayatGame, subGame, subPaths, tandaUpdate } from "../lib/halaman-game.mjs";
 import { catatanGame } from "../lib/catatan.mjs";
 import { bannerUpdate } from "../lib/banner-event.mjs";
+import { loadPanduan, panduanLain } from "../lib/daftar-panduan.mjs";
 import { gambarAtas } from "../lib/gambar-atas.mjs";
+import { route } from "../lib/routes.mjs";
 import { judulPas } from "../lib/judul.mjs";
 
 interface Props {
@@ -58,6 +60,7 @@ const isiPanduan = [
 const ubah = [sub === "update" ? riwayat[0].waktu : null, c.diperbarui, c.diperbaruiBot].filter(Boolean).sort((a, b) => Date.parse(a) - Date.parse(b)).at(-1);
 
 // Update memakai gambar update terbarunya, jadi di riwayat gambar itu tak diulang (tautan event-nya pindah ke baris tautan).
+const semuaPanduan = await loadPanduan(), lain = sub === "panduan" ? panduanLain(semuaPanduan, game.id) : [];
 const atas = gambarAtas(game.id, sub, c, riwayat);
 const N = game.nama, T = (c[sub]?.topik ?? c.halaman.topik)[lang]; // Event, Hero & Karakter punya topik sendiri
 const awal = c.halaman[sub]?.[lang] ?? c[sub].ket[lang];
@@ -273,10 +276,19 @@ const JENIS = { update: "UPDATE", jadwal: id ? "JADWAL" : "SCHEDULE", event: "EV
           <a class="kg-btn-acc hg-semua" href={kodePath}>{kode.length ? (id ? `LIHAT ${kode.length} KODE AKTIF` : `SEE ${kode.length} ACTIVE CODES`) : id ? "LIHAT HALAMAN KODE" : "SEE THE CODE PAGE"}</a>
         </section>
         {sub === "panduan" ? (
+          <>
           <section class="gp-blk">
             <h2 class="gp-lbl">{id ? "Update terakhir" : "Latest updates"}</h2>
             <ul class="hg-k3">{riwayat.slice(0, 4).map((u) => <li><a href={subPaths(game.dasar, "update")[lang]}>{u[lang][0]}</a><span>{tgl(u.waktu)}</span></li>)}</ul>
           </section>
+          <section class="gp-blk">
+            <h2 class="gp-lbl">{id ? "Panduan game lain" : "More game guides"}</h2>
+            <ul class="hg-k3">
+              {lain.map((g) => <li><a href={g.tautan[lang]}>{g.nama}</a><span>{g.topik[lang]}</span></li>)}
+              <li><a href={route("guides", lang)}>{id ? `Semua ${semuaPanduan.length} panduan` : `All ${semuaPanduan.length} guides`}</a></li>
+            </ul>
+          </section>
+          </>
         ) : isiPanduan.length > 0 && (
           <section class="gp-blk">
             <h2 class="gp-lbl">{id ? `Di Panduan ${N}` : `In the ${N} guide`}</h2>

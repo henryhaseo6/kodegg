@@ -21,6 +21,7 @@ import { genreHubPath } from "./robloxGenres.mjs";
 import { PAGE_KEYS, langPaths } from "./routes.mjs";
 import { kelasGame, kelasPaths, menurutSoal, subGame, punyaHalaman, riwayatGame, subPaths } from "./halaman-game.mjs";
 import { catatanGame } from "./catatan.mjs";
+import { loadPanduan } from "./daftar-panduan.mjs";
 import { semuaUpdateGame } from "./update-resmi.mjs";
 
 export const SITE = "https://kodegg.com";
@@ -99,7 +100,9 @@ export async function isiSitemap() {
   const roblox = [];
   const genre = [];
   // "saved"/favorit di-noindex (isinya localStorage) → tak dimasukkan.
-  for (const key of PAGE_KEYS) if (key !== "saved") halaman.push({ paths: langPaths(key), lastmod: lmFor(key) });
+  for (const key of PAGE_KEYS) if (!["saved", "guides"].includes(key)) halaman.push({ paths: langPaths(key), lastmod: lmFor(key) });
+  const daftar = await loadPanduan();
+  halaman.push({ paths: langPaths("guides"), lastmod: hariDari(Math.max(...daftar.map((g) => Date.parse(g.ubah) || 0)), build), sidik: sidikIsi(daftar.map((g) => [g.dasar, g.topik]).sort()) });
   for (const g of gameEntries) game.push({ paths: { id: `/id/game/${g.slug}`, en: `/en/game/${g.slug}` }, lastmod: hariDari(Math.max(mobileUbah[g.id] ?? 0, catatanUbahMs(catatanGame(g.id))), codesMod), sidik: await sidikGame(g.id, resmiMobile[g.id]) });
 
   // Vertikal Roblox: hub + per-game (lastmod = kesegaran data Roblox).
@@ -182,6 +185,6 @@ export function sitemapIndeks(isi) {
 export const V_SIDIK = 1;
 export function daftarSidik(isi) {
   const halaman = {};
-  for (const e of [...isi.game, ...isi.roblox, ...isi.panduan]) if (e.sidik) halaman[ws(e.paths.id)] = [ws(e.paths.en), e.sidik, e.lastmod];
+  for (const e of [...isi.halaman, ...isi.game, ...isi.roblox, ...isi.panduan]) if (e.sidik) halaman[ws(e.paths.id)] = [ws(e.paths.en), e.sidik, e.lastmod];
   return { v: V_SIDIK, halaman };
 }
