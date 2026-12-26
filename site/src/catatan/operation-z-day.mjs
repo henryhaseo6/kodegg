@@ -7,6 +7,7 @@
 // Patch 1.5 (7 Des) dipakai hanya untuk bagian yang tidak diubah Holiday Update. Yang dicocokkan ke rekaman gym: +1% damage tiap
 // Strength Level, dan batas level 10 + 3 x rebirth (di layar: Rebirth 1, batas 13).
 // Holiday Update Part 2 (The North Pole, Astral Operators, SECRET SANTA, The Descent): #announcements, 24 Des 2026 01.11 UTC.
+// The Descent, skin Mythic, dan perubahan PARADOX: #announcements, 26 Des 2026 00.29 UTC.
 // Isi update 2 Desember diambil dari daftar yang dijanjikan developer sehari sebelumnya; pengumuman rilisnya tidak ada di ekspor.
 // Sengaja TIDAK ditulis: harga gamepass, nama guild dan pemain yang dihukum, lowongan moderator, dan syarat kreator. Tak ada yang diuji di dalam game.
 const t = (id, en) => ({ id, en });
@@ -39,17 +40,12 @@ export default {
       "Weapon, operator and Implant tier lists, builds for each mode, Mythic farming, skill tree, Guild Rush and the event.",
     ),
   },
-  diperbarui: "2026-12-24T05:18:00Z",
+  diperbarui: "2026-12-26T03:24:00Z",
   ringkas: t(
     "Operation Z-Day adalah game tembak zombie co-op di Roblox dari jCaffie. Kamu memilih satu dari 30 lebih operator, masing-masing dengan gadget dan kemampuan sendiri, lalu bertahan bersama regu dengan 80 lebih senjata. Gamenya dibuat 31 Oktober 2026 dan sudah dikunjungi 31 juta kali.",
     "Operation Z-Day is a co-op zombie shooter on Roblox by jCaffie. You pick one of 30+ operators, each with their own gadget and ability, then hold out with your squad using 80+ guns. The game was created on 31 October 2026 and has passed 31 million visits.",
   ),
   mendatang: [
-    {
-      sampai: "2026-12-26T03:00:00Z",
-      id: ["Mode baru The Descent, 26 Desember 07.30 WIB", "Turun jauh ke bawah tanah dengan regu berisi 4 orang. Awalnya sudah sulit, lalu makin gila. Developer menyebutnya bagian terbesar dari update Natal."],
-      en: ["New mode The Descent, 26 December 00:30 UTC", "Take a squad of 4 deep underground. It starts hard and gets crazy. The developer calls it the biggest part of the holiday update."],
-    },
     {
       sampai: "2027-01-03T00:00:00Z",
       id: ["Senjata gratis SECRET SANTA sebelum 3 Januari", "Untuk semua orang yang bermain sebelum tanggal itu."],
@@ -105,6 +101,19 @@ export default {
       ],
     },
     {
+      judul: t("The Descent: turun lantai demi lantai", "The Descent: fight your way down"),
+      ket: t("Mode baru sejak 26 Desember 2026. Dari pengumuman developer hari itu.", "A new mode since 26 December 2026. From the developer's announcement that day."),
+      baris: [
+        { nama: t("Syarat", "Requirements"), id: "1 sampai 4 pemain, level 10 ke atas.", en: "1 to 4 players, level 10 and up." },
+        { nama: "Floor", id: "Tiap floor lebih sulit dari sebelumnya dan punya zombie sendiri. Untuk sekarang batasnya floor 50.", en: "Every floor is harder than the last and has its own zombies. It is capped at floor 50 for now." },
+        { nama: "Checkpoint", id: "Ada di tiap 5 floor. Kamu punya 3 percobaan di satu floor, lalu kembali ke checkpoint terakhir. Run baru bisa dimulai dari checkpoint mana pun yang pernah kamu capai.", en: "One every 5 floors. You get 3 tries on a floor, then you go back to your last checkpoint. You can start from any checkpoint you have reached." },
+        { nama: "Ult", id: "Terisi lewat timer selama di mode ini, bukan dari kill.", en: "Charges on a timer in this mode, not from kills." },
+        { nama: t("Hadiah", "Rewards"), id: "Boss menjatuhkan crate. Ada titel dan nameplate baru di floor 25 dan 50.", en: "Bosses drop crates. There are new titles and nameplates for floors 25 and 50." },
+        { nama: "Leaderboard", id: "Papan besar di lobby menampilkan 10 regu yang turun paling dalam.", en: "A giant board in the lobby shows the 10 deepest squads." },
+        { nama: "Guild Descent", id: "Segera hadir, belum ada tanggalnya: floor baru tiap minggu, khusus untuk guild-mu.", en: "Coming soon, with no date yet: new floors every week, just for your guild." },
+      ],
+    },
+    {
       judul: t("Cara mendapatkan Mythic", "How to get Mythics"),
       ket: t("Dari panduan pemain, 6 sampai 12 Desember 2026. Dua peluang hariannya direset tiap hari.", "From player guides, 6 to 12 December 2026. The two daily chances reset every day."),
       baris: [
@@ -157,6 +166,7 @@ export default {
       baris: [
         { nama: "Operator Mastery", id: "Naik dengan memainkan operator Legendary dan Mythic. Mastery 20 meningkatkan satu kemampuan, dan Mastery 40 membuka ultimate baru.", en: "Goes up as you play Legendary and Mythic operators. Mastery 20 upgrades an ability, and Mastery 40 unlocks a new ultimate." },
         { nama: "Astral Operators", id: "Capai Mastery 40, selesaikan 5 tantangan, lalu tekan ASCEND di HQ. Operator Mythic-mu mendapat kemampuan dan tampilan baru, serta damage dan health lebih besar. Berlaku untuk PARADOX, RONIN, SLAMFIRE, BEHEMOTH, dan DYNAMO, sedangkan AEGIS segera menyusul.", en: "Reach Mastery 40, beat 5 challenges, then press ASCEND at the HQ. Your Mythic operator gets a new ability, a new look, and more damage and health. It works for PARADOX, RONIN, SLAMFIRE, BEHEMOTH and DYNAMO, with AEGIS coming very soon." },
+        { nama: t("Tampilan Astral", "Astral looks"), id: "Sejak 26 Desember, 15 skin Mythic tampil lebih bagus saat operatormu ASTRAL.", en: "Since 26 December, 15 Mythic skins get an upgraded look when you go ASTRAL." },
         { nama: "Gun Level", id: "Duplikat senjata Legendary dan Mythic jadi scrap. Pakai scrap untuk menaikkan senjata sampai +10, dengan +2% damage tiap level.", en: "Duplicate Legendary and Mythic guns become scrap. Use it to raise a gun up to +10, with +2% damage per level." },
         { nama: "Paragon", id: "Terbuka setelah 500 poin terpakai di skill tree. Ada 6 stat baru untuk poin berikutnya.", en: "Opens once you have spent 500 points in the skill tree. There are 6 new stats for the points after that." },
         { nama: "Skill point", id: "3 untuk tiap rebirth dan 2 untuk tiap level.", en: "3 for each rebirth and 2 for each level." },
@@ -188,12 +198,13 @@ export default {
     },
     {
       judul: t("Skill operator dan senjata baru", "New operators and guns explained"),
-      ket: t("Dari pengumuman developer dan panduan pemain, 30 November sampai 19 Desember 2026.", "From the developer's announcements and player guides, 30 November to 19 December 2026."),
+      ket: t("Dari pengumuman developer dan panduan pemain, 30 November sampai 26 Desember 2026.", "From the developer's announcements and player guides, 30 November to 26 December 2026."),
       baris: [
         { nama: "SLAMFIRE", id: "Mythic, petarung jarak dekat. GRAPPLE menarikmu ke gerombolan, MULE KICK menerjang sambil menembak, dan BOTH BARRELS memberi peluru tanpa batas.", en: "Mythic, a close-range brawler. GRAPPLE pulls you into the horde, MULE KICK dashes and shoots, and BOTH BARRELS gives you infinite ammo." },
         { nama: "BEHEMOTH", id: "Mythic, tank. PROVOKE mengurangi damage sampai 90%. Isi bar Pressure dulu sebelum memakai BLOWOUT, yang bisa mencapai 3.750 damage.", en: "Mythic, a tank. PROVOKE cuts damage by up to 90%. Fill the Pressure bar before using BLOWOUT, which can reach 3,750 damage." },
         { nama: "VERDANT", id: "Legendary, support. LIFEBLOOM memberi perisai, THICKET menahan zombie, dan HEARTWOOD membangkitkan temanmu.", en: "Legendary, a support. LIFEBLOOM gives a shield, THICKET holds zombies back, and HEARTWOOD revives your team." },
         { nama: "DYNAMO", id: "Mythic, memakai turret. Sejak 24 Desember ARC COIL menyetrum sampai 7 zombie, tadinya 10.", en: "Mythic, uses turrets. Since 24 December ARC COIL zaps up to 7 zombies, down from 10." },
+        { nama: "PARADOX", id: "Mythic. Sejak 26 Desember, HEXLINK dan HEX DART menyebarkan damage dari seluruh regumu.", en: "Mythic. Since 26 December, HEXLINK and HEX DART spread your whole squad's damage." },
         { nama: "AEGIS", id: "Naik jadi Mythic sejak 5 Desember.", en: "Moved up to Mythic on 5 December." },
         { nama: "MAGNITUDE", id: "Sniper. Headshot-nya memicu gelombang kejut di sekitar target.", en: "A sniper. Its headshots set off a shockwave around the target." },
         { nama: "VITRIOL", id: "LMG. Lendirnya membuat zombie menerima 12% damage lebih besar dari semua pemain.", en: "An LMG. Its slime makes zombies take 12% more damage from everyone." },
