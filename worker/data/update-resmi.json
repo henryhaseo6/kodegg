@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T05:21:43.355Z",
+ "updatedAt": "2026-12-26T05:31:58.995Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -6285,6 +6285,34 @@
   ],
   "pixel-zombie-arena": [
    {
+    "id": "1586253584490823886",
+    "waktu": "2026-12-26T05:25:04.075Z",
+    "url": "https://discord.com/channels/1575633135474057227/1575638168730992710/1586253493751119893",
+    "jenis": "update",
+    "judul": {
+     "id": "Update v7.9.4: Quick Fixes",
+     "en": "Update v7.9.4: Quick Fixes"
+    },
+    "isi": {
+     "id": "Teman di squad yang masih loading kini tetap aman sampai layarnya muncul, dan efek sisa Voidweaver tidak lagi menetap di layar. Server baru sudah memuat perbaikan ini; kalau belum terlihat, join ulang.",
+     "en": "A squad friend who is still loading stays safe until their screen is up, and leftover Voidweaver effects no longer stay on the screen. New servers have it now; rejoin if you don't see it yet."
+    },
+    "rincian": {
+     "id": [
+      "Squads: teman yang masih loading tetap aman sampai layarnya muncul",
+      "Voidweaver: efek sisa tidak lagi menetap di layar",
+      "Harga: harga di luar Shop kini menampilkan harga yang sebenarnya",
+      "Clan Boss: lift memberi tahu saat boss akan berganti"
+     ],
+     "en": [
+      "Squads: a friend who is still loading stays safe until their screen is up",
+      "Voidweaver: leftover effects no longer stay on the screen",
+      "Prices: prices outside the Shop now show your real price",
+      "Clan Boss: the lift tells you when the boss is about to change"
+     ]
+    }
+   },
+   {
     "id": "1586173842806546498",
     "waktu": "2026-12-26T00:08:24.272Z",
     "url": "https://discord.com/channels/1575633135474057227/1575638168730992710/1586173802801270969",
@@ -11553,7 +11581,8 @@
   "1586247272818578086": "30ad466c28ac",
   "1586247269890531432": "1a68c0dd285e",
   "1586249413544902686": "0b7e6c2b4b4e",
-  "1586250521612918800": "2ea1fee1b308"
+  "1586250521612918800": "2ea1fee1b308",
+  "1586253584490823886": "5a4eb338edba"
  },
  "ditahan": []
 }
