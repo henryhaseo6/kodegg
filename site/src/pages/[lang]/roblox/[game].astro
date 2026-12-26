@@ -39,7 +39,7 @@ import RelatedGames from "../../../components/RelatedGames.astro";
 import { existsSync } from "node:fs";
 import { LANGS } from "../../../lib/i18n.mjs";
 import { loadRobloxCatalog, loadRobloxGame, loadRobloxRelated, loadRobloxGenreHubs, loadRobloxTautan, kodeTerbaruPerGame, gameDiscordCepat } from "../../../lib/roblox.mjs";
-import { deskripsiKode } from "../../../lib/deskripsi-meta.mjs";
+import { deskripsiKode, kodeContoh } from "../../../lib/deskripsi-meta.mjs";
 import TautanGame from "../../../components/TautanGame.astro";
 import BuktiCek from "../../../components/BuktiCek.astro";
 import { RGENRE_LABEL, genreHubPath } from "../../../lib/robloxGenres.mjs";
@@ -216,7 +216,7 @@ if (g.players > 0 && !g.hilangSejak) {
 // Kode terbaru = yang tampil paling baru di daftar lintas game (tak diragukan & bertanggal).
 const kt = g.hilangSejak ? null : (await kodeTerbaruPerGame()).get(g.id);
 const desc = deskripsiKode({
-  lang, nama: g.name, roblox: true, aktif: semuaKode.length, resmi: resmi.length, arsip: g.archive.length + kodeTerakhir.length, hilang: !!g.hilangSejak, discord: discordCepat,
+  lang, nama: g.name, roblox: true, aktif: semuaKode.length, resmi: resmi.length, arsip: g.archive.length + kodeTerakhir.length, hilang: !!g.hilangSejak, discord: discordCepat, contoh: kodeContoh(semuaKode),
   terbaru: kt ? { code: kt.code, reward: kt.reward, ms: kt.rankMs } : null,
 });
 const meta = g.hilangSejak
