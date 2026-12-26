@@ -85,7 +85,7 @@ const hhmm = stamp
         name="q"
         type="search"
         autocomplete="off"
-        placeholder={id ? "ketik nama game atau kode…" : "type a game or code…"}
+        placeholder={id ? "cari game atau kode…" : "search a game or code…"}
         aria-label={id ? "Cari kode atau game" : "Search codes or games"}
       />
       <kbd aria-hidden="true">/</kbd>
@@ -212,6 +212,7 @@ const hhmm = stamp
   }
   .kg-search {
     flex: 1 1 260px;
+    container-type: inline-size;
     display: flex;
     align-items: center;
     gap: 10px;
@@ -240,6 +241,7 @@ const hhmm = stamp
   }
   .kg-search input::placeholder {
     color: var(--faint);
+    font-size: min(13px, calc((100cqi - 24px) / 13.6)); /* mengecil bersama kotaknya, supaya tak terpotong */
   }
   .kg-search input::-webkit-search-cancel-button {
     display: none;
@@ -338,16 +340,20 @@ const hhmm = stamp
   }
 
   @media (max-width: 1100px) {
-    .kg-sync-lb {
+    .kg-sync-lb, .kg-search kbd {
       display: none;
     }
   }
-  @media (max-width: 900px) {
+  /* Di bawah ini sisa tempat di antara tab dan tombol tak cukup untuk kotak cari. */
+  @media (max-width: 1040px) {
     .kg-search {
       display: none;
     }
     .kg-find {
       display: flex;
+    }
+    .kg-sync {
+      margin-left: auto;
     }
   }
   /* Tablet kecil: lima tab + tombol bahasa harus tetap muat. */

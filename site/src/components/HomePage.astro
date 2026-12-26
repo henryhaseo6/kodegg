@@ -1,10 +1,11 @@
 ---
 // Beranda — tampilan "Konsol" (Des 2026), acuan desain K10 (desktop) & K19
 // (HP). Isinya ringkasan yang menaut ke halaman penuh:
+//   atas, selebar halaman: judul · cari · game populer · berakhir segera · kotak angka
 //   kiri : kode baru masuk (mobile) · kode Roblox terbaru
-//   kanan: berakhir segera · game kamu (favorit) · kode promo · YouTube
+//   kanan: game kamu (favorit) · kode promo · YouTube
 //   bawah, selebar halaman: panduan · update game terbaru · Roblox teramai
-// Game populer dan Berakhir segera = satu baris yang berjalan sendiri (BarisJalan.astro); di HP kotak angka juga.
+// Game populer, Berakhir segera, dan kotak angka = masing-masing satu baris yang berjalan sendiri bila tak muat (BarisJalan.astro).
 // Game populer = yang paling banyak dibuka & dicari pengunjung (lib/populer.mjs). Favorit punya bagian sendiri.
 // Di HP kedua kolom dilebur jadi satu urutan (display: contents + order).
 import AdSlot from "./AdSlot.astro";
@@ -98,33 +99,51 @@ const nMobileMore = Math.max(0, codes.counts.active - 8);
     <!-- Judul + deskripsi di baris sendiri selebar hero: memanjang ke samping
          dulu, baru turun ke baris berikutnya kalau memang tidak muat. -->
     <div class="hp-hero-top">
-      <h1>{id ? "Kode redeem game online & Roblox " : "Redeem codes for online games & Roblox, "}<span>{id ? "terbaru hari ini." : "updated today."}</span></h1>
+      <h1>{id ? "Kode redeem, panduan & update game " : "Redeem codes, guides & updates for "}<span>{id ? "Roblox dan mobile." : "Roblox and mobile games."}</span></h1>
       <p>
         {id
-          ? "Semua sumber dicek tiap jam. Kode dari Discord resmi developer biasanya tampil kurang dari 15 menit setelah diumumkan, dan kode yang sudah mati tetap diarsipkan."
-          : "Every source is checked hourly. Codes from developers' official Discords usually show up within 15 minutes of being posted, and expired codes stay in the archive."}
+          ? "Kode yang dicek tiap jam, panduan, patch terbaru, dan kalender event di satu tempat. Kode dari Discord resmi developer biasanya tampil kurang dari 15 menit setelah diumumkan."
+          : "Codes checked every hour, guides, the latest patches, and an event calendar in one place. Codes from developers' official Discords usually show up within 15 minutes of being posted."}
       </p>
     </div>
-    <div class="hp-hero-l">
-      <form class="hp-search" action={route("codes", lang)} method="get" role="search" data-cari>
-        <span aria-hidden="true">›</span>
-        <input name="q" type="search" autocomplete="off" placeholder={id ? "cari game atau tempel kode…" : "search a game or paste a code…"} aria-label={id ? "Cari kode atau game" : "Search codes or games"} />
-        <button type="submit" class="kg-btn-acc">{id ? "CARI" : "SEARCH"}</button>
-      </form>
-      <a class="hp-since" data-hp-since href={route("codes", lang)} hidden></a>
-      <div class="hp-quick">
-        <span class="hp-qlb">{id ? "GAME POPULER" : "POPULAR GAMES"}</span>
-        <div class="hp-chips" data-jalan>
-          {popular.map((g) => (
-            <a class:list={["hp-chip", { rbx: g.r }]} href={g.h}>
-              {g.i && <img src={g.i} alt={g.n} aria-hidden="true" width="20" height="20" loading="lazy" onerror="this.style.visibility='hidden'" />}
-              <span>{g.n}</span>
-              <b>{g.c}</b>
-            </a>
-          ))}
-        </div>
+    <form class="hp-search" action={route("codes", lang)} method="get" role="search" data-cari>
+      <span aria-hidden="true">›</span>
+      <input name="q" type="search" autocomplete="off" placeholder={id ? "cari game atau kode…" : "search a game or code…"} aria-label={id ? "Cari kode atau game" : "Search codes or games"} />
+      <button type="submit" class="kg-btn-acc">{id ? "CARI" : "SEARCH"}</button>
+    </form>
+    <a class="hp-since" data-hp-since href={route("codes", lang)} hidden></a>
+    <div class="hp-quick">
+      <span class="hp-qlb">{id ? "GAME POPULER" : "POPULAR GAMES"}</span>
+      <div class="hp-chips" data-jalan>
+        {popular.map((g) => (
+          <a class:list={["hp-chip", { rbx: g.r }]} href={g.h}>
+            {g.i && <img src={g.i} alt={g.n} aria-hidden="true" width="20" height="20" loading="lazy" onerror="this.style.visibility='hidden'" />}
+            <span>{g.n}</span>
+            <b>{g.c}</b>
+          </a>
+        ))}
       </div>
     </div>
+    <!-- BERAKHIR SEGERA -->
+    {ending.length > 0 && (
+      <section class="hp-ending" aria-labelledby="hp-end">
+        <div class="hp-qlb"><h2 id="hp-end">{id ? "Berakhir segera" : "Ending soon"}</h2><a href={route("calendar", lang)}>{id ? "semua event" : "all events"} →</a></div>
+        <ul class="hp-list" data-jalan>
+          {ending.map((it) => (
+            <li>
+              <button type="button" class="hp-row" data-feed data-game={it.game} data-kind="event" data-payload={feedPayload(it, lang)}>
+                <span class="hp-ic sm"><img src={iconUrl(it.game)} alt={it.gameName} aria-hidden="true" width="26" height="26" loading="lazy" onerror="this.style.display='none'" /></span>
+                <span class="hp-tx">
+                  <span class="hp-t">{it.title}</span>
+                  <small>{it.gameName} · {it.type === "banner" ? "BANNER" : "EVENT"}</small>
+                </span>
+                <b class="hp-left" data-deadline={it.endsAt} data-ended={tr("ev.ended")}>—</b>
+              </button>
+            </li>
+          ))}
+        </ul>
+      </section>
+    )}
     <div class="hp-stats" data-jalan>
       {stats.map((s) => (
         <a href={s.href} class:list={{ rbx: s.rbx }}>
@@ -169,27 +188,6 @@ const nMobileMore = Math.max(0, codes.counts.active - 8);
     </div>
 
     <div class="hp-col hp-side">
-      <!-- BERAKHIR SEGERA -->
-      {ending.length > 0 && (
-        <section class="hp-p o2" aria-labelledby="hp-end">
-          <div class="hp-ph"><h2 id="hp-end" class="hp-warn">{id ? "Berakhir segera" : "Ending soon"}</h2><a href={route("news", lang)}>{id ? "semua event" : "all events"} →</a></div>
-          <ul class="hp-list" data-jalan>
-            {ending.map((it) => (
-              <li>
-                <button type="button" class="hp-row" data-feed data-game={it.game} data-kind="event" data-payload={feedPayload(it, lang)}>
-                  <span class="hp-ic sm"><img src={iconUrl(it.game)} alt={it.gameName} aria-hidden="true" width="26" height="26" loading="lazy" onerror="this.style.display='none'" /></span>
-                  <span class="hp-tx">
-                    <span class="hp-t">{it.title}</span>
-                    <small>{it.gameName} · {it.type === "banner" ? "BANNER" : "EVENT"}</small>
-                  </span>
-                  <b class="hp-left" data-deadline={it.endsAt} data-ended={tr("ev.ended")}>—</b>
-                </button>
-              </li>
-            ))}
-          </ul>
-        </section>
-      )}
-
       <!-- GAME KAMU — diisi skrip dari favorit (localStorage) -->
       <section class="hp-p o3" aria-labelledby="hp-mine">
         <div class="hp-ph"><h2 id="hp-mine">{id ? "Game kamu" : "Your games"}</h2><a href={route("saved", lang)}>{id ? "kelola" : "manage"} →</a></div>
@@ -279,37 +277,38 @@ const nMobileMore = Math.max(0, codes.counts.active - 8);
 
 <style is:global>
   .hp { font-family: var(--mono); }
-  .hp-hero { max-width: 1440px; margin: 0 auto; box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: flex-end; gap: 18px 40px; padding: 26px 20px 22px; border-bottom: 1px solid var(--line); }
-  .hp-hero-top { flex: 1 1 100%; min-width: 0; display: flex; flex-direction: column; gap: 10px; }
-  .hp-hero-l { flex: 1 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 10px; }
+  .hp-hero { max-width: 1440px; margin: 0 auto; box-sizing: border-box; display: flex; flex-direction: column; gap: 16px; padding: 26px 20px 22px; border-bottom: 1px solid var(--line); }
+  .hp-hero-top { min-width: 0; display: flex; flex-direction: column; gap: 10px; }
   .hp-hero h1 { margin: 0; font-family: "Space Grotesk", sans-serif; font-weight: 700; font-size: clamp(26px, 3.6vw, 40px); line-height: 1.1; letter-spacing: -0.02em; color: #fff; text-wrap: wrap; }
   .hp-hero h1 span { color: var(--acc); }
-  /* Judul EN ±10% lebih panjang dari ID: dari tablet ke atas ukurannya
-     mengikuti lebar layar supaya tetap satu baris (±30px font per 1px lebar
-     teks pada Space Grotesk; 60px = padding hero + scrollbar). */
+  /* Dari tablet ke atas ukurannya mengikuti lebar layar supaya tetap satu baris (±31px teks per
+     1px font pada Space Grotesk; 60px = padding hero + scrollbar). */
   @media (min-width: 761px) {
-    .hp-hero h1:lang(en) { font-size: clamp(22px, calc((100vw - 60px) / 30), 40px); }
+    .hp-hero h1 { font-size: clamp(22px, calc((100vw - 60px) / 31), 40px); }
   }
   .hp-hero p { margin: 0; font-family: "Satoshi", system-ui, sans-serif; font-size: 15px; line-height: 1.55; color: var(--muted); }
-  .hp-search { display: flex; align-items: center; gap: 10px; max-width: 620px; height: 44px; padding: 0 4px 0 14px; margin: 6px 0 0; background: var(--surface); border: 1px solid var(--line2); }
+  .hp-search { display: flex; align-items: center; gap: 10px; height: 46px; padding: 0 4px 0 14px; background: var(--surface); border: 1px solid var(--line2); }
   .hp-search:focus-within { border-color: var(--acc); }
   .hp-search > span { color: var(--acc); font-size: 16px; }
   .hp-search input { flex: 1; min-width: 0; background: transparent; border: 0; outline: none; color: var(--txt); font-family: var(--mono); font-size: 14px; }
-  .hp-search input::placeholder { color: var(--faint); }
-  .hp-stats[data-jalan] { display: grid; grid-template-columns: repeat(3, minmax(140px, 1fr)); overflow: visible; border: 1px solid var(--line3); flex: 0 1 auto; }
-  .hp-stats a { display: flex; flex-direction: column; gap: 2px; padding: 12px 16px; text-decoration: none; border-right: 1px solid var(--line3); border-bottom: 1px solid var(--line3); }
-  .hp-stats a:nth-child(3n) { border-right: 0; }
-  .hp-stats a:nth-child(n + 4) { border-bottom: 0; }
+  /* 13.6 = lebar tulisannya dalam em, 166px = sisa isi kotak: di layar sesempit apa pun tak terpotong. */
+  .hp-search input::placeholder { color: var(--faint); font-size: min(14px, calc((100vw - 166px) / 13.6)); }
+  .hp-stats { border: 1px solid var(--line3); }
+  .hp-stats a { flex: 1 0 auto; display: flex; flex-direction: column; gap: 2px; padding: 12px 16px; text-decoration: none; border-right: 1px solid var(--line3); }
+  .hp-stats a:last-child { border-right: 0; }
   .hp-stats b { font-family: "Space Grotesk", sans-serif; font-size: 24px; color: var(--acc); }
   .hp-stats a.rbx b { color: var(--rbx); }
-  .hp-stats span { font-size: 10.5px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--faint); }
+  .hp-stats span { font-size: 10.5px; letter-spacing: 0.08em; text-transform: uppercase; white-space: nowrap; color: var(--faint); }
   .hp-stats a:hover { background: #0a0d11; }
   .hp-since { display: flex; align-items: center; gap: 8px; align-self: flex-start; max-width: 100%; box-sizing: border-box; padding: 8px 12px; border-left: 3px solid var(--acc); background: rgba(203, 255, 70, 0.06); font-size: 12px; color: var(--txt); text-decoration: none; }
   .hp-since[hidden] { display: none; }
   .hp-since b { color: var(--acc); }
   .hp-since:hover { background: rgba(203, 255, 70, 0.1); }
   .hp-quick { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
-  .hp-qlb { display: flex; gap: 12px; font-size: 10.5px; letter-spacing: 0.12em; color: var(--faint); }
+  .hp-qlb { display: flex; justify-content: space-between; gap: 12px; font-size: 10.5px; letter-spacing: 0.12em; color: var(--faint); }
+  .hp-qlb h2 { margin: 0; font: inherit; font-weight: 700; text-transform: uppercase; color: var(--warn); }
+  .hp-qlb a { font-size: 11.5px; letter-spacing: 0; color: var(--acc); text-decoration: none; }
+  .hp-qlb a:hover { text-decoration: underline; }
   .hp-chips { gap: 6px; }
   .hp-chip { flex: none; display: flex; align-items: center; gap: 7px; padding: 5px 9px 5px 6px; border: 1px solid var(--line3); text-decoration: none; color: var(--txt); font-size: 12px; white-space: nowrap; }
   .hp-chip img { width: 20px; height: 20px; border-radius: 5px; }
@@ -370,7 +369,6 @@ const nMobileMore = Math.max(0, codes.counts.active - 8);
   .hp-pd { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin: 0; padding: 2px 20px 18px; list-style: none; }
   .hp-ph { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; padding: 14px 20px 10px; }
   .hp-ph h2 { margin: 0; flex: 1; font-family: var(--mono); font-weight: 700; font-size: 11.5px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--txt); }
-  .hp-ph h2.hp-warn { color: var(--warn); }
   .hp-ph a { font-size: 11.5px; color: var(--acc); text-decoration: none; }
   .hp-ph a.rbx { color: var(--rbx); }
   .hp-ph a:hover { text-decoration: underline; }
@@ -394,9 +392,10 @@ const nMobileMore = Math.max(0, codes.counts.active - 8);
   .hp-list { list-style: none; margin: 0; padding: 0 0 8px; }
   .hp-row { width: 100%; box-sizing: border-box; display: flex; align-items: center; gap: 10px; padding: 8px 20px; background: none; border: 0; border-top: 1px solid #10141a; text-align: left; cursor: pointer; text-decoration: none; color: var(--txt); font-family: var(--mono); }
   /* Berakhir segera: satu baris kartu yang berjalan. */
-  .o2 .hp-list { gap: 8px; padding: 0 20px 14px; }
-  .o2 .hp-list li { flex: 1 0 min(80%, 300px); min-width: 0; }
-  .o2 .hp-list .hp-row { height: 100%; border: 1px solid rgba(255, 177, 60, 0.4); padding: 10px 12px; }
+  .hp-ending { min-width: 0; display: flex; flex-direction: column; gap: 6px; }
+  .hp-ending .hp-list { gap: 8px; padding: 0; }
+  .hp-ending .hp-list li { flex: 1 0 min(80%, 300px); min-width: 0; }
+  .hp-ending .hp-list .hp-row { height: 100%; border: 1px solid rgba(255, 177, 60, 0.4); padding: 10px 12px; }
   .hp-row:hover { background: #0a0d11; }
   .hp-row:hover .hp-t { color: var(--acc); }
   .hp-left { font-size: 11.5px; color: var(--warn); white-space: nowrap; }
@@ -419,15 +418,6 @@ const nMobileMore = Math.max(0, codes.counts.active - 8);
   .hp-yt small { font-family: "Satoshi", system-ui, sans-serif; font-size: 12.5px; color: var(--muted); }
   .hp-yt:hover { border-color: #ff3355; }
 
-  /* Lebar menengah: statistik turun ke baris sendiri → bentangkan jadi 1 baris
-     6 kolom selebar hero (3×2 menempel kiri menyisakan ruang kosong besar). */
-  @media (max-width: 1100px) {
-    .hp-hero-l { flex-basis: 100%; }
-    .hp-stats[data-jalan] { width: 100%; grid-template-columns: repeat(6, minmax(0, 1fr)); }
-    .hp-stats a { border-bottom: 0; border-right: 1px solid var(--line3); }
-    .hp-stats a:nth-child(3n) { border-right: 1px solid var(--line3); }
-    .hp-stats a:last-child { border-right: 0; }
-  }
   @media (max-width: 1100px) {
     .hp-grid { grid-template-columns: minmax(0, 1fr); }
     .hp-side { border-left: 0; background: transparent; }
@@ -439,21 +429,18 @@ const nMobileMore = Math.max(0, codes.counts.active - 8);
     .hp-p { min-width: 0; }
     .hp-col { display: contents; }
     .o3:not(.ada) { display: none; }
-    .o1 { order: 1; } .o2 { order: 2; } .o3 { order: 3; } .o4 { order: 4; } .o5 { order: 5; } .o6 { order: 6; } .o7 { order: 7; } .o8 { order: 8; }
+    .o1 { order: 1; } .o3 { order: 3; } .o4 { order: 4; } .o5 { order: 5; } .o6 { order: 6; } .o7 { order: 7; } .o8 { order: 8; }
   }
   @media (max-width: 760px) {
     .hp-hero { padding: 16px 14px; gap: 12px; }
     .hp-hero p { display: none; }
-    /* HP: satu baris berjalan (BarisJalan.astro). */
-    .hp-stats[data-jalan] { display: flex; overflow-x: auto; }
-    .hp-stats a, .hp-stats a:last-child { flex: none; min-width: 108px; padding: 8px 14px; border-right: 1px solid var(--line3); }
+    .hp-stats a { padding: 8px 14px; }
     .hp-stats b { font-size: 18px; }
-    .hp-stats span { font-size: 10px; letter-spacing: 0.04em; white-space: nowrap; }
-    .hp-chips { margin: 0 -14px; padding: 0 14px; }
+    .hp-stats span { font-size: 10px; letter-spacing: 0.04em; }
+    .hp-chips, .hp-ending .hp-list { margin: 0 -14px; padding: 0 14px; }
     .hp-rows > .kr:nth-child(n + 9) { display: none; }
     .hp-allrow { padding-left: 14px; padding-right: 14px; }
     .hp-pd { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; padding: 2px 14px 16px; }
-    .o2 .hp-list { padding: 0 14px 12px; }
     .hp-ph, .hp-row { padding-left: 14px; padding-right: 14px; }
     .hp-hot { grid-template-columns: minmax(0, 1fr); }
     .hp-promo, .hp-yt { margin-left: 14px; margin-right: 14px; }
