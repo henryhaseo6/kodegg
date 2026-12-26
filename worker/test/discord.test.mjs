@@ -1,7 +1,7 @@
 // Pembaca feed Discord resmi (src/sources/discord.mjs, baca-discord.mjs).
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { teksPesan, kandidatKode, asalPesan, ambilPesan, channelFeed } from "../src/sources/discord.mjs";
+import { teksPesan, gambarPesan, kartuRoblox, kandidatKode, asalPesan, ambilPesan, channelFeed } from "../src/sources/discord.mjs";
 import { PETA_SERVER, SERVER_RESMI } from "../src/discord-sumber.mjs";
 import { catatPesan } from "../baca-discord.mjs";
 
@@ -13,6 +13,32 @@ test("daftar server resmi: ID unik dan tiap game punya platform", () => {
 test("teks pesan menggabungkan isi dan embed", () => {
   const t = teksPesan({ content: "Halo", embeds: [{ title: "Update", description: "Code: ABC123", fields: [{ name: "Hadiah", value: "50 gems" }] }] });
   assert.equal(t, "Halo\nUpdate\nCode: ABC123\nHadiah\n50 gems");
+});
+
+test("kartu tautan game Roblox tak ikut dibaca: isinya bisa deskripsi lama", () => {
+  // Pengumuman Update 6 Survive Dr Doom, 26 Des 2026: kartunya masih memuat deskripsi Update 5 dan kode yang sudah mati.
+  const angka = (...n) => n.map(([name, value]) => ({ name, value, inline: true }));
+  const kartu = {
+    title: "[❄️] Survive Dr Doom", url: "https://www.roblox.com/games/96834120797459/Survive-Dr-Doom", image: { url: "https://cdn/thumbnail.png" },
+    description: "🚨UPDATE 5 Added SOLSTICE CODES: HAPPYHOLIDAYS, KRAMPUS, UPDATE5!, UPDATE5-15MIN, 2.5KLIKES ❗ NEW HEROES",
+    fields: angka(["Playing", "2,425"], ["Visits", "2,731,721"], ["Max Players", "12"]),
+  };
+  const content = "@everyone ODINBROTHERS UPDATE OUT NOW! https://www.roblox.com/games/96834120797459/Survive-Dr-Doom";
+  const asal = { guild_id: "1579728667465224235", channel_id: "1579749106127998977", message_id: "1586458760459722955" };
+  const biasa = { id: "1", timestamp: "2026-12-26T19:00:43Z", content, embeds: [kartu], message_reference: asal, author: { username: "Survive Dr. Doom #announcements" } };
+  const forward = { ...biasa, content: "", embeds: [], message_snapshots: [{ message: { content, embeds: [kartu] } }] };
+  for (const m of [biasa, forward]) {
+    assert.equal(teksPesan(m), content);
+    assert.deepEqual(gambarPesan(m), []);
+    const c = catatPesan(m, new Map());
+    assert.equal(c.game, "survive-dr-doom");
+    assert.deepEqual([c.kode, c.ragu, c.gambar], [[], undefined, undefined]);
+  }
+  // Kode yang ditulis developer di pesannya sendiri tetap terbaca, begitu juga embed pengumuman biasa.
+  assert.deepEqual(catatPesan({ ...biasa, content: `New code: \`ODINBROTHERS\`\n${content}` }, new Map()).kode.map((k) => k.code), ["ODINBROTHERS"]);
+  // Game yang sedang sepi: kartunya tanpa Playing (Ability Craft Testing, 25 Des 2026).
+  assert.equal(kartuRoblox({ title: "Ability Craft Testing", fields: angka(["Visits", "893"], ["Max Players", "50"]) }), true);
+  for (const e of [null, {}, { title: "Update", description: "Code: ABC123" }, { fields: angka(["Hadiah", "50 gems"]) }, { fields: angka(["Max Players", "12"]) }]) assert.equal(kartuRoblox(e), false);
 });
 
 test("kandidat kode: backtick, 'Code:', daftar berkoma, teks tebal di baris kode", () => {

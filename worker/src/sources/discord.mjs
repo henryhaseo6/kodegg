@@ -21,7 +21,18 @@ function komponen(daftar) {
   return (daftar ?? []).flatMap((k) => (k ? [k, ...komponen(k.components), ...(k.accessory ? komponen([k.accessory]) : [])] : []));
 }
 
-/** Teks lengkap sebuah pesan: isi + embed (judul, deskripsi, field) + komponen. */
+/**
+ * Kartu pratinjau yang Discord tempelkan sendiri di bawah tautan roblox.com/games/…: judul, potongan deskripsi,
+ * lalu Playing / Visits / Max Players (Playing tak ada kalau gamenya sepi). Isinya bukan tulisan pengumuman dan bisa
+ * sudah lama: kartu di pengumuman Update 6 Survive Dr Doom (26 Des 2026) masih memuat deskripsi Update 5, jadi empat
+ * kode yang sudah mati tampil aktif lagi. Kode di deskripsi terbaru sudah dibaca dari Roblox langsung (deskripsi-kode.mjs).
+ */
+export function kartuRoblox(e) {
+  const nama = new Set((e?.fields ?? []).map((f) => String(f?.name ?? "").trim().toLowerCase()));
+  return nama.has("visits") && (nama.has("playing") || nama.has("max players"));
+}
+
+/** Teks lengkap sebuah pesan: isi + embed (judul, deskripsi, field) + komponen, tanpa kartu tautan game Roblox. */
 export function teksPesan(m) {
   const bagian = [];
   // Pesan yang di-FORWARD (Anime Crusaders X: "Forwarded — @Code Campers New Code:
@@ -30,6 +41,7 @@ export function teksPesan(m) {
     if (!x) continue;
     bagian.push(x.content ?? "");
     for (const e of x.embeds ?? []) {
+      if (kartuRoblox(e)) continue;
       bagian.push(e.title ?? "", e.description ?? "");
       for (const f of e.fields ?? []) bagian.push(f.name ?? "", f.value ?? "");
       // Kaki embed kadang memuat masa berlaku; selebihnya nama pencermin tweet.
@@ -128,6 +140,7 @@ export function gambarPesan(m, maks = 4) {
       if (/^image\//i.test(a.content_type ?? "") || /\.(png|jpe?g|webp|gif)(\?|$)/i.test(a.filename ?? a.url ?? "")) url.push(a.url);
     }
     for (const e of x?.embeds ?? []) {
+      if (kartuRoblox(e)) continue; // thumbnail game, bukan gambar pengumuman
       if (e.image?.url) url.push(e.image.url);
       else if (e.type === "image" && e.thumbnail?.url) url.push(e.thumbnail.url);
     }
