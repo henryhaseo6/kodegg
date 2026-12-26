@@ -15522,7 +15522,20 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "",
-   "gambarSejak": "2026-12-26T03:01:21.580Z"
+   "gambarSejak": "2026-12-26T03:01:21.580Z",
+   "ocr": {
+    "selesai": true,
+    "versi": 2,
+    "tanpaKode": true,
+    "waktu": "2026-12-26T03:14:43.223Z",
+    "gambar": 1,
+    "jejak": [
+     "1) SERVER STATS",
+     "All Members: 60207",
+     "Members: 60192",
+     "Bots: 15"
+    ]
+   }
   },
   {
    "id": "1586212919610441750",
