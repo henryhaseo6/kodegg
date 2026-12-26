@@ -1,105 +1,6 @@
 {
  "v": 1,
  "game": {
-  "roblox:arise-crossover": {
-   "nama": "Arise Crossover",
-   "slug": "arise-crossover",
-   "pemain": 2354,
-   "jenis": "baru",
-   "sejak": "2026-12-26T15:35:13.462Z",
-   "kode": [
-    {
-     "code": "FROZENTHRONE",
-     "reward": null,
-     "baru": true,
-     "resmi": true,
-     "s": "ea8ee99f1e",
-     "putusan": "ok"
-    },
-    {
-     "code": "MERRYMONARCHS",
-     "reward": null,
-     "baru": true,
-     "resmi": true,
-     "s": "cd27573fc8",
-     "putusan": "ok"
-    },
-    {
-     "code": "WINTERFALLS",
-     "reward": "Gems, Cash, Tickets, and more",
-     "resmi": true,
-     "s": "e390af2cb1",
-     "putusan": "ok"
-    },
-    {
-     "code": "HEAVENSGATE",
-     "reward": "Gems, Cash, 200 Tickets, 5 Spins, 3 Potion Bundles, 750 Soul Candy, 3 Halloween Raid Keys, 2 Legendary Cores",
-     "resmi": true,
-     "s": "c47779479a",
-     "putusan": "ok"
-    },
-    {
-     "code": "FINALARISE",
-     "reward": "Gems, Cash, 200 Tickets, 5 Spins, 3 Potion Bundles, 750 Soul Candy, 3 Halloween Raid Keys, 2 Legendary Cores",
-     "resmi": true,
-     "s": "aaf35a3801",
-     "putusan": "ok"
-    },
-    {
-     "code": "FINALMONARCH",
-     "reward": "Gems, Cash, 200 Tickets, 5 Spins, 3 Potion Bundles, 750 Soul Candy, 3 Halloween Raid Keys, 2 Legendary Cores",
-     "resmi": true,
-     "s": "ed1d849efc",
-     "putusan": "ok"
-    },
-    {
-     "code": "ARCHITECT",
-     "reward": "250 Tickets, 1,250 Soul Candy, 4 Legendary Cores, 4 Potion Bundles, 10 Spins, Gems Packs, and a Cash Pack",
-     "resmi": true,
-     "s": "024e8f97bc",
-     "putusan": "ok"
-    },
-    {
-     "code": "LABYRINTH",
-     "reward": "1,000 Soul Candy, 3 Ultimate Rank Up Runes, 150 Mythical Dust, 3 Arise Potions, and 3 Gems Pack 2",
-     "resmi": true,
-     "s": "b3d71b4285",
-     "putusan": "ok"
-    },
-    {
-     "code": "ECLIPSE",
-     "reward": "3 Halloween Keys, 1,000 Soul Candies, 1 Gems Pack 3, 1 Cash Pack 3, 3 Legendary Core, 1 Spin 5x, and 4 Potion Bundle",
-     "resmi": true,
-     "s": "6723944944",
-     "putusan": "ok"
-    },
-    {
-     "code": "TOTALECLIPSE",
-     "reward": "800 Soul Candies, 3 Double Dungeon Runes, 2 Gems Pack 2, 2 Cash pack 2, and 3 Weapon Potions",
-     "resmi": true,
-     "s": "677787029c",
-     "putusan": "ok"
-    }
-   ],
-   "titip": [
-    {
-     "code": "FROZENTHRONE",
-     "reward": "",
-     "denSejak": "2026-12-26T15:43:18.906Z",
-     "firstSeenAt": "2026-12-26T16:53:16.000Z",
-     "resmi": true,
-     "date": "2026-12-26T15:00:00.000Z"
-    },
-    {
-     "code": "MERRYMONARCHS",
-     "reward": "",
-     "denSejak": "2026-12-26T15:43:18.906Z",
-     "firstSeenAt": "2026-12-26T16:53:16.000Z",
-     "resmi": true,
-     "date": "2026-12-26T15:00:00.000Z"
-    }
-   ]
-  },
   "roblox:draw-to-score": {
    "nama": "Draw to Score!",
    "slug": "draw-to-score",
@@ -800,7 +701,7 @@
   "roblox:volleyballlegends": {
    "nama": "Volleyball Legends",
    "slug": "volleyball-legends",
-   "pemain": 119166,
+   "pemain": 117998,
    "jenis": "baru",
    "sejak": "2026-12-26T20:08:09.740Z",
    "kode": [
@@ -913,7 +814,7 @@
   "roblox:stand-out": {
    "nama": "STAND OUT",
    "slug": "stand-out",
-   "pemain": 44123,
+   "pemain": 44276,
    "jenis": "baru",
    "sejak": "2026-12-26T20:08:09.740Z",
    "kode": [
@@ -953,10 +854,77 @@
     }
    ]
   },
+  "roblox:half-punch": {
+   "nama": "Half Punch",
+   "slug": "half-punch",
+   "pemain": 34948,
+   "jenis": "baru",
+   "sejak": "2026-12-26T20:17:56.616Z",
+   "kode": [
+    {
+     "code": "SECRETLAB",
+     "reward": "1x Ultra Token",
+     "baru": true,
+     "resmi": true,
+     "s": "5eebfdc04c",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "Half Punch #codes",
+        "waktu": "2026-12-26T20:02:02.639Z",
+        "url": "https://discord.com/channels/1579919080624754788/1580907452281397258/1586474192004448447",
+        "teks": "🎟️ NEW REDEEM CODE:\nSECRETLAB\nReward : 1x Ultra Token  @everyone"
+       }
+      ]
+     }
+    },
+    {
+     "code": "CHRISTMAS",
+     "reward": "1x Ultra Token",
+     "baru": true,
+     "resmi": true,
+     "s": "9610a5fd7b",
+     "putusan": "ok"
+    },
+    {
+     "code": "GWENISTHEGOAT",
+     "reward": "1x Ultra Token",
+     "resmi": true,
+     "s": "dde53360fa",
+     "putusan": "ok"
+    },
+    {
+     "code": "100MVISITS",
+     "reward": "Double Earned Tokens x3",
+     "resmi": true,
+     "s": "5a2d200cc4",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "code": "CHRISTMAS",
+     "reward": "1x Ultra Token",
+     "sejak": "2026-12-25T13:41:42.429Z",
+     "resmi": true,
+     "date": "2026-12-25T13:41:42.429Z",
+     "firstSeenAt": "2026-12-26T03:01:57.206Z",
+     "bulk": true
+    },
+    {
+     "code": "SECRETLAB",
+     "reward": "1x Ultra Token",
+     "sejak": "2026-12-26T20:02:02.639Z",
+     "resmi": true,
+     "date": "2026-12-26T20:02:02.639Z"
+    }
+   ]
+  },
   "roblox:saber-simulator": {
    "nama": "Saber Simulator",
    "slug": "saber-simulator",
-   "pemain": 1869,
+   "pemain": 1843,
    "jenis": "baru",
    "sejak": "2026-12-26T20:08:09.740Z",
    "kode": [
@@ -1101,7 +1069,7 @@
   "roblox:jujutsu-civilization": {
    "nama": "Jujutsu Civilization",
    "slug": "jujutsu-civilization",
-   "pemain": 5715,
+   "pemain": 5859,
    "jenis": "susulan",
    "sejak": "2026-12-26T19:07:30.909Z",
    "kode": [
@@ -1130,15 +1098,15 @@
      }
     },
     {
-     "code": "SORRYFORDELAY!",
-     "reward": "Likely rewards: 15 Gene Rerolls and 10 Pick Rerolls",
-     "s": "40a8027f9e",
-     "putusan": "ok"
-    },
-    {
      "code": "10KLIKES!",
      "reward": "Likely rewards: 15 Gene Rerolls and 10 Pick Rerolls",
      "s": "11d9683999",
+     "putusan": "ok"
+    },
+    {
+     "code": "SORRYFORDELAY!",
+     "reward": "Likely rewards: 15 Gene Rerolls and 10 Pick Rerolls",
+     "s": "40a8027f9e",
      "putusan": "ok"
     },
     {
@@ -1154,12 +1122,6 @@
      }
     },
     {
-     "code": "2000CCU!",
-     "reward": "Likely rewards: 20 Gene Rerolls and 10 Pick Rerolls",
-     "s": "8e6f52049e",
-     "putusan": "ok"
-    },
-    {
      "code": "DomainsSoon",
      "reward": "Likely rewards: 5 Gene Rerolls",
      "s": "c8729ff497",
@@ -1169,6 +1131,12 @@
      "code": "KENJAKU",
      "reward": "Likely rewards: 25 Gene Rerolls and 10 Pick Rerolls",
      "s": "9ff55532f9",
+     "putusan": "ok"
+    },
+    {
+     "code": "2000CCU!",
+     "reward": "Likely rewards: 20 Gene Rerolls and 10 Pick Rerolls",
+     "s": "8e6f52049e",
      "putusan": "ok"
     },
     {

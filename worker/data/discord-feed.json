@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T20:01:25.576Z",
+ "updatedAt": "2026-12-26T20:12:25.684Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -32,7 +32,7 @@
   "1583710403215630387": "1586335733654757480",
   "1583839939781599292": "1586306104546173042",
   "1584088213268594859": "1586386811641528366",
-  "1584114733475438642": "1586474005693730959",
+  "1584114733475438642": "1586474323823304715",
   "1584467313623699549": "1586294402022641778",
   "1584487925129805874": "1586253584490823886",
   "1584636479571886150": "1586434184677695650",
@@ -42,79 +42,6 @@
   "1586003492919709857": "1586218666427682869"
  },
  "pesan": [
-  {
-   "id": "1584629306532040736",
-   "waktu": "2026-12-21T17:51:07.666000+00:00",
-   "jenis": "follow",
-   "game": null,
-   "platform": null,
-   "server": "Zynapse Studio #announcements",
-   "kandidat": []
-  },
-  {
-   "id": "1584629451831119873",
-   "waktu": "2026-12-21T17:51:42.308000+00:00",
-   "jenis": "follow",
-   "game": null,
-   "platform": null,
-   "server": "Zynapse Studio #codes",
-   "kandidat": []
-  },
-  {
-   "id": "1584629532915273860",
-   "waktu": "2026-12-21T17:52:01.640000+00:00",
-   "jenis": "follow",
-   "game": null,
-   "platform": null,
-   "server": "Zynapse Studio #updates",
-   "kandidat": []
-  },
-  {
-   "id": "1584633641718517891",
-   "waktu": "2026-12-20T15:47:35.777Z",
-   "game": "roll-for-cars",
-   "platform": "roblox",
-   "server": "Roll for Cars",
-   "url": "https://discord.com/channels/1561382357146144938/1578862621753479369/1584235830950629558",
-   "channelAsal": "Roll for Cars #codes",
-   "kode": [],
-   "dihapus": true,
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": ""
-  },
-  {
-   "id": "1584636374240206951",
-   "waktu": "2026-12-21T18:15:34.888Z",
-   "game": "roll-for-cars",
-   "platform": "roblox",
-   "server": "Roll for Cars",
-   "url": "https://discord.com/channels/1561382357146144938/1578862621753479369/1584635460506886155",
-   "channelAsal": "Roll for Cars #codes",
-   "kode": [
-    {
-     "code": "10KMEMBERS",
-     "reward": "5x cash boost for 20 minutes",
-     "endsAt": null
-    },
-    {
-     "code": "BESTCOMMUNITY",
-     "reward": "5x garage for 20 minutes",
-     "endsAt": null
-    },
-    {
-     "code": "ADVENT22",
-     "reward": "20 min cash",
-     "endsAt": null
-    }
-   ],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "Thanks To Everyone for Completing our 10kMembers Community On Discord 💖 This is Three Codes For You 😉 10KMEMBERS :- 5x cash boost for 20 minutes BESTCOMMUNITY :- 5x garage for 20 minutes ADVENT22 - 20 min cash",
-   "ai": true
-  },
   {
    "id": "1584636566972670017",
    "waktu": "2026-12-21T18:19:58.690000+00:00",
@@ -16144,6 +16071,88 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "Minor update: Limited stock quantities lowered based on demand. Check them out if you have any that you wanted to pick up before selling out! Happy holidays ❤️",
+   "ai": true
+  },
+  {
+   "id": "1586474046139408466",
+   "waktu": "2026-12-26T19:37:29.727Z",
+   "game": "murderers-vs-sheriffs",
+   "platform": "roblox",
+   "server": "[DUELS] Murderers vs Sheriffs Community",
+   "url": "https://discord.com/channels/1292354248213925918/1292508108316217467/1586468014163755130",
+   "channelAsal": null,
+   "kode": [],
+   "bahasa": "es",
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "> Actualización menor: Las cantidades limitadas de stock disminuyeron según la demanda. ¡Mira si tienes algo que quieras recoger antes de vender! Felices vacaciones -# English → Spanish",
+   "ai": true
+  },
+  {
+   "id": "1586474153719111812",
+   "waktu": "2026-12-26T19:57:45.904Z",
+   "game": "ragdoll-soccer",
+   "platform": "roblox",
+   "server": "Ragdoll Soccer",
+   "url": "https://discord.com/channels/1567118206815051927/1567260894222749808/1586473115179810880",
+   "channelAsal": null,
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "**RAGDOLL SOCCER LEAGUE** We are delighted to announce the official launch of the Ragdoll Soccer League (RSL). Officially operated and administered by professional teams within the Ragdoll Athletics Group, the league will deliver fully sponsored in-game prizes, professional organ",
+   "ai": true
+  },
+  {
+   "id": "1586474237240283209",
+   "waktu": "2026-12-26T20:01:17.581Z",
+   "game": "half-punch",
+   "platform": "roblox",
+   "server": "Half Punch",
+   "url": "https://discord.com/channels/1579919080624754788/1585784820246782042/1586474003017498808",
+   "channelAsal": null,
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "https://www.tiktok.com/t/ZPFbchCQg/ Watch the full video now! TikTok · slimemently",
+   "ai": true
+  },
+  {
+   "id": "1586474283197272257",
+   "waktu": "2026-12-26T20:02:02.639Z",
+   "game": "half-punch",
+   "platform": "roblox",
+   "server": "Half Punch",
+   "url": "https://discord.com/channels/1579919080624754788/1580907452281397258/1586474192004448447",
+   "channelAsal": "Half Punch #codes",
+   "kode": [
+    {
+     "code": "SECRETLAB",
+     "reward": "1x Ultra Token",
+     "endsAt": null
+    }
+   ],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "🎟️ NEW REDEEM CODE: SECRETLAB Reward : 1x Ultra Token @everyone",
+   "ai": true
+  },
+  {
+   "id": "1586474323823304715",
+   "waktu": "2026-12-26T20:02:14.125Z",
+   "game": "half-punch",
+   "platform": "roblox",
+   "server": "Half Punch",
+   "url": "https://discord.com/channels/1579919080624754788/1580907452281397258/1586474240180355165",
+   "channelAsal": "Half Punch #codes",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "Wait for your serv to restart.",
    "ai": true
   }
  ]

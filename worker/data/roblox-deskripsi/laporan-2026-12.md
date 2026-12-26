@@ -6529,3 +6529,17 @@ Kode:
 - BARU · **HAPPYHOLIDAYS26** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
 Catatan AI: Kode HAPPYHOLIDAYS26 diumumkan sebagai 'New code' di changelog; hadiahnya tidak disebut. Hadiah grup (20% Extra Coins, Chat Tag, Name Tag) bukan kode dan tidak dicatat.
 
+## 2026-12-26 20:17 UTC — API (claude-haiku-5-5)
+Dibaca 1 deskripsi · 3 kode · 0 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+### +1 Luffy Evolution · 797 pemain · [deskripsi](https://www.roblox.com/games/112445452505913/)
+Versi 2026-12-26 20:12 UTC · berubah +2/−2 baris
+  + `⚡ Evolve 9 times: each Evolution brings a new aura, a new attack and way more damage!`
+  + `🏝️ Battle pirate crews across 45 islands, each one ruled by a boss!`
+  − `⚡ Evolve 8 times: each Evolution brings a new aura, a new attack and way more damage!`
+  − `🏝️ Battle pirate crews across 30 islands, each one ruled by a boss!`
+Kode:
+- **XMAS** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **RELEASE** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **LUFFY** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+
