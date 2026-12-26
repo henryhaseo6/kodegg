@@ -6,8 +6,9 @@ import { mkdirSync, writeFileSync, readFileSync, existsSync } from "node:fs";
 import sharp from "sharp";
 
 const L = 1600, T = 640, LATAR = "#050607", LIME = "#CBFF46", UNGU = "#8B6BFF";
-// g(berkas, nama game, x fokus, y fokus, perbesaran): fokus = bagian gambar yang ditaruh di tengah potongan (0..1).
-const g = (src, nama, fx = 0.5, fy = 0.4, zoom = 1) => ({ src, nama, fx, fy, zoom });
+// g(berkas, nama game, x fokus, y fokus, perbesaran, turun): fokus = bagian gambar yang ditaruh di tengah potongan (0..1);
+// turun = gambar digeser ke bawah sekian piksel, untuk potongan miring yang sudut atasnya di luar kanvas.
+const g = (src, nama, fx = 0.5, fy = 0.4, zoom = 1, turun = 0) => ({ src, nama, fx, fy, zoom, turun });
 const c = "catatan/", k = "kode/", gl = "galeri/", a = "atas/";
 
 /** Titik persegi yang diputar `d` derajat mengelilingi tengah kanvas. */
@@ -58,14 +59,14 @@ const HALAMAN = {
     [putar(920, 0, 500, 500, -13), g(k + "toilet-tower-defense.webp", "Toilet Tower Defense", 0.52, 0.45), UNGU],
     [putar(920, 500, 240, 300, -13), g(k + "evade.webp", "Evade", 0.5, 0.3, 1.2)],
     [putar(1160, 500, 260, 300, -13), g(gl + "throw-an-egg-into-space.webp", "Throw an Egg into Space", 0.22, 0.4)],
-    [putar(1420, -80, 360, 360, -13), g(k + "bloxfruits.webp", "Blox Fruits", 0.77, 0.58, 1.3)],
-    [putar(1420, 280, 360, 520, -13), g(gl + "fish-it.webp", "Fish It!", 0.75, 0.45)],
+    [putar(1420, -80, 360, 360, -13), g(gl + "adoptme.webp", "Adopt Me!", 0.42, 0.33, 1.5)],
+    [putar(1420, 280, 360, 520, -13), g(gl + "volleyballlegends.webp", "Volleyball Legends", 0.385, 0, 1, 34)],
   ],
   // Segitiga tajam yang saling mengunci, dengan puncak di ketinggian berbeda.
   panduan: [
-    [[[0, 0], [430, 0], [130, 640], [0, 640]], g(gl + "voxel-wars.webp", "Voxel Wars", 0.3, 0.4)],
-    [[[430, 0], [620, 640], [130, 640]], g(a + "kingshot-hero.webp", "Kingshot", 0.27, 0.42)],
-    [[[430, 0], [900, 0], [760, 380], [620, 640]], g(gl + "project-bikelife.webp", "Project Bikelife", 0.42, 0.95, 1.65)],
+    [[[0, 0], [380, 0], [130, 640], [0, 640]], g(gl + "voxel-wars.webp", "Voxel Wars", 0.33, 0.4)],
+    [[[380, 0], [545, 0], [620, 640], [130, 640]], g(a + "kingshot-hero.webp", "Kingshot", 0.235, 0.42)],
+    [[[545, 0], [900, 0], [760, 380], [620, 640]], g(gl + "toilet-tower-defense.webp", "Toilet Tower Defense", 0.62, 0.45)],
     [[[760, 380], [1010, 640], [620, 640]], g(k + "sxs-1200.webp", "Sword x Staff", 0.518, 0.4, 2)],
     [[[900, 0], [1330, 0], [1230, 270], [1010, 640], [760, 380]], g(k + "grimwilds.webp", "Grimwilds", 0.7, 0.38), LIME],
     [[[1330, 0], [1600, 0], [1600, 330], [1230, 270]], g(c + "wuwa/1.3-1200.webp", "Wuthering Waves", 0.215, 0.21, 2.3)],
@@ -100,7 +101,7 @@ const teks = (t) => t.map(([x, y]) => `${x.toFixed(1)},${y.toFixed(1)}`).join(" 
 
 async function potongan([titik, gbr, tepi], i) {
   const xs = titik.map((p) => p[0]), ys = titik.map((p) => p[1]);
-  const x0 = Math.floor(Math.max(-40, Math.min(...xs))), y0 = Math.floor(Math.max(0, Math.min(...ys)));
+  const x0 = Math.floor(Math.max(-40, Math.min(...xs))), y0 = Math.floor(Math.max(0, Math.min(...ys))) + gbr.turun;
   const w = Math.ceil(Math.min(L + 40, Math.max(...xs))) - x0, h = Math.ceil(Math.min(T + 40, Math.max(...ys))) - y0;
   if (w < 60 || h < 60) return null; // praktis di luar kanvas
   const src = `public/assets/${gbr.src}`, m = await sharp(src).metadata();
