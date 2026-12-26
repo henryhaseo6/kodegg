@@ -77,6 +77,8 @@ export const kelompokEvent = (c) => c.event.kelompok.map((k) => ({ ...k, bagian:
  */
 export const kelasGame = (c) => menurutSoal(c?.angka, "kelas");
 export const JANGKAR_KELAS = "class-builds";
+/** Penanda bagian kartunya di Panduan. `c.kelas.topik: true` = halamannya per topik, bukan build per class (Build an AI). */
+export const jangkarKelas = (c) => (c.kelas?.topik ? "topic-guides" : JANGKAR_KELAS);
 /** "roblox/x", "warrior" → /id/roblox/x/panduan/warrior/ dan /en/roblox/x/guide/warrior/ */
 export const kelasPaths = (dasar, slug) => Object.fromEntries(Object.entries(subPaths(dasar, "panduan")).map(([l, p]) => [l, `${p}${slug}/`]));
 /** Isi satu halaman class: tiap baris jadi bagian sendiri, dengan penanda #tautan yang unik. */
@@ -93,7 +95,7 @@ export function isiKelas(bagian, lang) {
 
 /** Daftar isi halaman Panduan, urut seperti tampilannya: [{ j: penanda, h: judul }]. */
 export const isiPanduan = (c, lang) => [
-  c.kelas && { j: JANGKAR_KELAS, h: c.kelas.judul[lang] },
+  c.kelas && { j: jangkarKelas(c), h: c.kelas.judul[lang] },
   c.tier && { j: jangkar(c.tier.judul.en), h: c.tier.judul[lang] },
   ...[...(c.tabel ?? []), ...menurutSoal(c.angka, "panduan")].map((a) => ({ j: jangkar(a.judul.en), h: a.judul[lang] })),
   ...menurutSoal(c.lain, "panduan").map((x) => ({ j: jangkar(x.en[0]), h: x[lang][0] })),

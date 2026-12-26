@@ -148,7 +148,7 @@ const langkah = [
         <p><a class="ct-lanjut" href={subPaths(dasar, "update")[lang]}>{id ? `Lihat semua ${riwayat.length} update ${nama}` : `See all ${riwayat.length} ${nama} updates`}</a></p>
         <h3>{id ? `Panduan ${nama}` : `${nama} guide`}</h3>
         <p>{c.halaman.panduan[lang]}</p>
-        {kelas.length > 0 && <p>{id ? "Build per class:" : "Builds by class:"}{" "}{kelas.map((a, i) => <>{i > 0 && ", "}<a href={kelasPaths(dasar, a.kelas.slug)[lang]}>{a.kelas.nama}</a></>)}.</p>}
+        {kelas.length > 0 && <p>{c.kelas.topik ? (id ? "Panduan per topik:" : "Guides by topic:") : id ? "Build per class:" : "Builds by class:"}{" "}{kelas.map((a, i) => <>{i > 0 && ", "}<a href={kelasPaths(dasar, a.kelas.slug)[lang]}>{a.kelas.nama}</a></>)}.</p>}
         <ul>{isiPanduan.map((x) => <li><a href={`${subPaths(dasar, "panduan")[lang]}#${x.j}`}>{x.h}</a></li>)}</ul>
       </>
     ) : (

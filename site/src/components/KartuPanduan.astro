@@ -19,7 +19,7 @@ const TAMPIL = 3, JENIS = g.platform === "roblox" ? "Roblox" : "Mobile";
       <ul class="kd-i">
         {g.isi.slice(0, TAMPIL).map((x) => <li><a href={`${g.tautan[lang]}#${x.j}`}>{x[lang]}</a></li>)}
       </ul>
-      {g.kelas.length > 0 && <p class="kd-k"><span>{id ? "Build tiap class:" : "Builds for each class:"}</span> {g.kelas.map((k, i) => <>{i > 0 && ", "}<a href={k.tautan[lang]}>{k.nama}</a></>)}</p>}
+      {g.kelas.length > 0 && <p class="kd-k"><span>{g.topikan ? (id ? "Panduan tiap topik:" : "Guides by topic:") : id ? "Build tiap class:" : "Builds for each class:"}</span> {g.kelas.map((k, i) => <>{i > 0 && ", "}<a href={k.tautan[lang]}>{k.nama}</a></>)}</p>}
       <p class="kd-f">
         <span>{id ? `${JENIS}, ${g.isi.length} topik, diperbarui ${tgl}` : `${JENIS}, ${g.isi.length} topics, updated ${tgl}`}</span>
         {g.halaman.map((h) => <a href={h.tautan[lang]}>{LAIN[h.kunci]}</a>)}
