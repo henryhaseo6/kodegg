@@ -6172,3 +6172,74 @@ Dibaca 1 deskripsi · 0 kode · 0 kode baru · 0 ragu · ditolak pagar 0 · dile
 
 **Tanpa kode & tanpa catatan (1):** Roburbia (game baru dipantau / potret pertama)
 
+## 2026-12-26 14:07 UTC — API (claude-haiku-5-5)
+Dibaca 3 deskripsi · 11 kode · 3 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **REALM** · Spear and Hatch — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **UPDATE6** · Spear and Hatch — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **1MILLIONVISITS** · Train Your Pigeons — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### +1 Anime Destroy Planet · 892 pemain · [deskripsi](https://www.roblox.com/games/82536815219946/)
+Versi 2026-12-26 14:02 UTC · berubah +10/−7 baris
+  + `💥 Every second = +1 POWER! Fly through space, blast planets, destroy the galaxy! 🪐`
+  + `🆕 FLY UPDATE`
+  + `✈️ Fly from planet to planet!`
+  + `🐉 NEW WORLD 6: Emerald Dragon, with 10 new weapons`
+  + `⚔️ Reworked anime attacks`
+  + `🌌 6 worlds and 85 planets to destroy`
+  + `🔥 Unlock anime attacks: blades, beams, dragons & more`
+  + `🥚 Hatch pets & collect chibi disciples, Common to ETERNAL`
+  + `👹 Bosses, King of the Hill & giant planet events`
+  + `🔑 Codes: PLANET, CHIBILOVER, UPDATE, BLACKHOLE`
+  − `💥 Every second = +1 POWER! Blast planets, get stronger, destroy the galaxy! 🪐`
+  − `🆕 UPDATE: King of the Hill, Alien Invasion & new events!`
+  − `🪐 Destroy 15 planets per world, from the Moon to the Sun`
+  − `⚔️ Unlock anime attacks: blades, beams, dragons & more`
+  − `🥚 Hatch pets & disciples, Common to SECRET`
+  − `🌌 5 worlds to conquer, more coming soon!`
+  − `Codes : PLANET, CHIBILOVER, UPDATE, BLACKHOLE`
+Kode:
+- **PLANET** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **CHIBILOVER** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **UPDATE** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **BLACKHOLE** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+
+### Spear and Hatch · 4916 pemain · [deskripsi](https://www.roblox.com/games/110001648522881/)
+Versi 2026-12-26 14:02 UTC · berubah +13/−8 baris
+  + `🎁 NEW CODES: REALM & UPDATE6`
+  + `🌌 THE CORRUPTION UPDATE — REALM II IS LIVE!`
+  + `🎯 Master your throws and hatch legendary creatures!`
+  + `💪 Train to gain Power and unlock new worlds!`
+  + `🔱 Collect powerful spears for MORE LUCK!`
+  + `🌍 Explore 32 worlds across TWO REALMS!`
+  + `✨ Discover rare sizes, rarities and mutations!`
+  + `🧬 Fuse creatures into powerful Eclipse variants!`
+  + `⚔️ Experience an epic storyline and cinematic boss fights!`
+  + `👑 Unlock exclusive titles, auras and rare rewards!`
+  + `🎮 Play on PC, Mobile & Console!`
+  + `👁️ The portal has opened. Can YOU conquer Realm II?`
+  − `🎁 Codes: ASCEND & UPDATE3`
+  − `🎯 Master your throws and hatch rare creatures!`
+  − `💪 Train to gain Power and reach new worlds!`
+  − `🔱 Unlock powerful spears for MORE LUCK!`
+  − `🌍 Discover 90 creatures across 15 unique worlds!`
+  − `✨ Collect rare sizes & visual mutations!`
+  − `👑 Can YOU hatch a TITAN COSMIC?`
+  − `👍 Like & ⭐ Favorite for future updates!`
+Kode:
+- BARU · **REALM** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **UPDATE6** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### Train Your Pigeons · 5142 pemain · [deskripsi](https://www.roblox.com/games/123343012235169/)
+Versi 2026-12-26 14:02 UTC · berubah +1/−1 baris
+  + `CODE : FUSION, CYBORG, MERPATI50, MERPATI100, 1MILLIONVISITS`
+  − `CODE : FUSION, CYBORG, MERPATI50, MERPATI100`
+Kode:
+- **FUSION** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **CYBORG** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **MERPATI50** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **MERPATI100** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **1MILLIONVISITS** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+Catatan AI: Game masih dalam pengembangan (beta), tetapi kode tetap diambil karena diumumkan dalam daftar CODE.
+

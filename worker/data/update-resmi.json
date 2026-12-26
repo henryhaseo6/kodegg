@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T13:51:47.778Z",
+ "updatedAt": "2026-12-26T14:08:13.621Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -1873,6 +1873,20 @@
   ],
   "build-a-striker": [
    {
+    "id": "1586383211234557002",
+    "waktu": "2026-12-26T14:00:31.133Z",
+    "url": "https://www.roblox.com/events/7269073680647455331",
+    "jenis": "update",
+    "judul": {
+     "id": "Update 11 membawa karakter baru dan chemistry",
+     "en": "Update 11 brings new characters and chemistry"
+    },
+    "isi": {
+     "id": "Konten di Update 11 mencakup karakter baru, chemistry, dan tambahan lainnya.",
+     "en": "Update 11 content includes new characters, chemistry and other additions."
+    }
+   },
+   {
     "id": "1583846604942593386",
     "waktu": "2026-12-19T14:00:57.065Z",
     "url": "https://www.roblox.com/events/3873853433255690876",
@@ -2763,6 +2777,21 @@
   ],
   "deagle-arena": [
    {
+    "id": "1586383080942549604",
+    "waktu": "2026-12-26T14:00:00.069Z",
+    "url": "https://www.roblox.com/events/7547695167925519119",
+    "jenis": "update",
+    "sampai": "2027-01-02",
+    "judul": {
+     "id": "Winter Update #4: New Year Event dan map Firework",
+     "en": "Winter Update #4: New Year Event and Firework map"
+    },
+    "isi": {
+     "id": "New Year Event membawa map Firework dengan 2x event coins, event quests baru, dan New Year Pass 40 tier, berakhir 2 Januari. Ada juga Secret Deagle Champion baru di Premium Crate.",
+     "en": "The New Year Event brings a Firework map with 2x event coins, new event quests and a 40-tier New Year Pass, ending January 2. There is also a new Secret Deagle Champion in the Premium Crate."
+    }
+   },
+   {
     "id": "1583846482644553325",
     "waktu": "2026-12-19T14:00:27.907Z",
     "url": "https://www.roblox.com/events/2524870947226387065",
@@ -3300,6 +3329,21 @@
    }
   ],
   "drop-an-egg-to-the-core": [
+   {
+    "id": "1586383247233905569",
+    "waktu": "2026-12-26T14:00:39.716Z",
+    "url": "https://www.roblox.com/events/3756313064239137442",
+    "jenis": "event",
+    "sampai": "2026-12-26",
+    "judul": {
+     "id": "Boss fight bersama satu server dengan 5X LUCK",
+     "en": "Server-wide boss fight with 5X LUCK"
+    },
+    "isi": {
+     "id": "Jatuhkan egg untuk menyerang boss; makin dalam jatuhnya, makin besar damage. Semua pemain dapat hadiah jika boss kalah, dan setiap drop mendapat 5X LUCK selama 1 jam.",
+     "en": "Drop eggs to hit the boss; a deeper drop means more damage. Everyone gets a prize if the boss is beaten, and every drop has 5X LUCK for 1 hour."
+    }
+   },
    {
     "id": "1585688656890062220",
     "waktu": "2026-12-24T16:00:36.473Z",
@@ -8956,6 +9000,21 @@
   ],
   "the-morgue-shift": [
    {
+    "id": "1586383194873111950",
+    "waktu": "2026-12-26T14:00:27.232Z",
+    "url": "https://www.roblox.com/events/2680339024134144591",
+    "jenis": "event",
+    "sampai": "2026-12-26",
+    "judul": {
+     "id": "Admin Abuse Xmas bagi-bagi candy canes dan gingerbread",
+     "en": "Xmas Admin Abuse with free candy canes and gingerbread"
+    },
+    "isi": {
+     "id": "Pemain bisa mendapatkan candy canes dan gingerbread gratis dengan ikut event Admin Abuse untuk Xmas.",
+     "en": "Players can get free candy canes and gingerbread by joining the Admin Abuse event for Xmas."
+    }
+   },
+   {
     "id": "1585650820396053158",
     "waktu": "2026-12-24T13:30:15.550Z",
     "url": "https://www.roblox.com/events/7485098258170249872",
@@ -8972,6 +9031,21 @@
    }
   ],
   "the-portal": [
+   {
+    "id": "1586383278041811926",
+    "waktu": "2026-12-26T14:00:47.061Z",
+    "url": "https://www.roblox.com/events/5355376324378755691",
+    "jenis": "event",
+    "sampai": "2026-12-26",
+    "judul": {
+     "id": "Christmas Party dengan Admin Abuse dan kunjungan Santa",
+     "en": "Christmas Party with Admin Abuse and a visit from Santa"
+    },
+    "isi": {
+     "id": "Hanya satu malam: Snowy games, skate race, Santa's sleigh, dan show di Main Stage. Masuk lewat Go to Party di Event calendar, dibuka 15 menit sebelum party dan ditutup 15 menit setelah mulai.",
+     "en": "One night only: Snowy games, a skate race, Santa's sleigh and a Main Stage show. Join via Go to Party in the Event calendar, open from 15 minutes before the party until 15 minutes after it starts."
+    }
+   },
    {
     "id": "1582487617201524622",
     "waktu": "2026-12-15T20:00:49.139Z",
@@ -11927,7 +12001,14 @@
   "1586375293914841149": "48fb85d4824d",
   "1586379769648390316": "e8f7abd32e7e",
   "1584495277455188021": "3f7ea943dbb5",
-  "1586378420596772865": "c6cbcc8e5108"
+  "1586378420596772865": "c6cbcc8e5108",
+  "1586383106578432959": "eb70f96017da",
+  "1586383247233905569": "964e33d9f704",
+  "1586383080942549604": "11ffff34eb76",
+  "1586383194873111950": "c0437010b884",
+  "1586383278041811926": "df24965e2dda",
+  "1586383211234557002": "008754937f0f",
+  "1586383295942309963": "d2c3ffbd97fd"
  },
  "ditahan": []
 }

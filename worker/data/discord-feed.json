@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T13:01:28.214Z",
+ "updatedAt": "2026-12-26T14:01:44.303Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -32,50 +32,16 @@
   "1583710403215630387": "1586335733654757480",
   "1583839939781599292": "1586306104546173042",
   "1584088213268594859": "1586218524584583323",
-  "1584114733475438642": "1586365727223316632",
+  "1584114733475438642": "1586378420596772865",
   "1584467313623699549": "1586294402022641778",
   "1584487925129805874": "1586253584490823886",
-  "1584636479571886150": "1586354553404526645",
+  "1584636479571886150": "1586379769648390316",
   "1584951581517021235": "1586357546480967821",
   "1585613661584494734": "1586243970198016052",
   "1585708586577952921": "1586003308101894236",
   "1586003492919709857": "1586218666427682869"
  },
  "pesan": [
-  {
-   "id": "1584479245969920113",
-   "waktu": "2026-12-21T07:54:50.440000+00:00",
-   "jenis": "follow",
-   "game": null,
-   "platform": null,
-   "server": "Grow Wings! #❓︱codes",
-   "kandidat": []
-  },
-  {
-   "id": "1584483324615852142",
-   "waktu": "2026-12-21T08:11:02.865000+00:00",
-   "jenis": "follow",
-   "game": null,
-   "platform": null,
-   "server": "Guff Inco. #📣┃announcements",
-   "kandidat": []
-  },
-  {
-   "id": "1584486958972018829",
-   "waktu": "2026-12-21T08:22:11.054Z",
-   "game": "wos",
-   "platform": "mobile",
-   "server": "Whiteout Survival",
-   "url": "https://discord.com/channels/973157270554804264/973157271154614274/1584486127203520624",
-   "channelAsal": "Whiteout Survival #patch-notes",
-   "kode": [],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "**DEC 21 UPDATE** We will perform a server restart on UTC 12/21/2026, from 06:00 to 08:00. You may experience a brief disconnection lasting 2 to 3 minutes during this time. If disconnected, please try reconnecting. [New Content] 1. \"Fire Crystal Age\" Expansion - Phase 2: As the w",
-   "ai": true,
-   "dihapus": true
-  },
   {
    "id": "1584486994631856170",
    "waktu": "2026-12-21T08:22:37.407Z",
@@ -10956,7 +10922,7 @@
    "kandidat": [
     {
      "kode": "Christmas",
-     "status": "baru"
+     "status": "aktif"
     }
    ],
    "cuplikan": "@everyone MERRY CHRISTMAS Code: Christmas",
@@ -11522,11 +11488,11 @@
    "kandidat": [
     {
      "kode": "XMAS",
-     "status": "arsip"
+     "status": "aktif"
     },
     {
      "kode": "UPDATESOON",
-     "status": "baru"
+     "status": "aktif"
     }
    ],
    "cuplikan": "# 🎄❄️ XMAS FLOOR UPDATE ❄️🎄 The **XMAS Floor Update** drops <t:1798228800:F> ⏰ 🎁 That's <t:1798228800:R>! 🔔 **Hit \"Notify Me\" on the event so you don't miss it:** https://www.roblox.com/events/7194628697496879700 ## 🎟️ CODES 🎅 `XMAS` - **25 Race Spins** 🧬 ⏳ `UPDATESOON` - ",
@@ -13827,7 +13793,7 @@
    "kandidat": [
     {
      "kode": "MOVIE3",
-     "status": "baru"
+     "status": "aktif"
     }
    ],
    "cuplikan": "NEW CODE: MOVIE3 - 20 Race Spins, 5 Lineage & Blessing spins!",
@@ -13907,13 +13873,19 @@
    "server": "Ascendia Online",
    "url": "https://discord.com/channels/1571014994550849537/1571795957987934249/1586105574305566751",
    "channelAsal": "Ascendia Online #announcements",
-   "kode": [],
+   "kode": [
+    {
+     "code": "XMAS",
+     "reward": "X3 drop for 1 hour",
+     "endsAt": null
+    }
+   ],
    "kanal": "1584114733475438642",
    "masuk": "forward",
    "kandidat": [
     {
      "kode": "XMAS",
-     "status": "arsip"
+     "status": "aktif"
     }
    ],
    "cuplikan": "Another code: XMAS for X3 drop for 1 hour!!!",
@@ -14014,7 +13986,7 @@
    "kandidat": [
     {
      "kode": "YINYANG",
-     "status": "baru"
+     "status": "aktif"
     }
    ],
    "cuplikan": "# 🐉 DRAGON UPDATE LOG 🐉 🐉 5 DRAGON WORLDS: throw into ??? and a dragon can grab your egg 🥚 30 new pets, 10 new bars, 2 new trails 👑 new king pet to earn in ???: the FAT KING DRAGON ☯️ YIN & YANG pets: rarer than dark matter, and they earn x50 🌠 STARFALL every 30 minutes: go",
@@ -14094,19 +14066,19 @@
    "kandidat": [
     {
      "kode": "XMAS4LIFE",
-     "status": "baru"
+     "status": "aktif"
     },
     {
      "kode": "LASTXMASRESTART",
-     "status": "baru"
+     "status": "aktif"
     },
     {
      "kode": "xmas",
-     "status": "arsip"
+     "status": "aktif"
     },
     {
      "kode": "ZeusFix",
-     "status": "baru"
+     "status": "aktif"
     }
    ],
    "cuplikan": "restart with fixes now! code: XMAS4LIFE 15 race 15 lineage 5 blessings mode codes through out the day Image the boss does % based damage and u do a min of 2.5k damage for the under lvl 130 @everyone restarting servers now health of krampus is halfed required damage is 600k access",
@@ -15461,7 +15433,8 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "The MLBB × SpongeBob SquarePants collab skin event is ending soon! The first 1X Draw using Diamonds each day is 50% OFF. The first 10X Draw using Diamonds is 30% OFF. Your first 10 draws guarantee one of the permanent EXCLUSIVE ITEMS! Participate in the event to earn and use Shel",
-   "ai": true
+   "ai": true,
+   "dihapus": true
   },
   {
    "id": "1586317187826716709",
@@ -15885,6 +15858,48 @@
    "kandidat": [],
    "cuplikan": "I hope you all had a great Christmas day! We're hosting one more Christmas admin abuse <t:1798290000:R>!! See you all there! @everyone",
    "ai": true
+  },
+  {
+   "id": "1586375293914841149",
+   "waktu": "2026-12-26T13:22:34.178Z",
+   "game": "wuwa",
+   "platform": "mobile",
+   "server": "Wuthering Waves Official",
+   "url": "https://discord.com/channels/963760374543450182/996616891802075146/1586373660992868515",
+   "channelAsal": "Wuthering Waves Official #twitter-feed",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "Hello Rovers! **Wuthering_Waves** just posted a new Tweet! <a:ChixiaWave:1092659079207473234> <https://twitter.com/Wuthering_Waves/status/2136779069567930491> Midnight Podcast | Anna Pour another glass, and keep me company. Until dawn, I will remain by your side through the long ",
+   "ai": true
+  },
+  {
+   "id": "1586378420596772865",
+   "waktu": "2026-12-26T13:38:01.488Z",
+   "game": "wos",
+   "platform": "mobile",
+   "server": "Whiteout Survival",
+   "url": "https://discord.com/channels/973157270554804264/973163367118282802/1586377550412652605",
+   "channelAsal": "Whiteout Survival #📱social_media_feed",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "@here There is a new post on Facebook: https://www.facebook.com/photo.php?fbid=1171268362183961&set=a.244977714813035&type=3 A big round of applause for our creative Chiefs! 👏 You filled our anniversary avatar frame contest A big round of applause for our creative Chiefs! 👏 You",
+   "ai": true
+  },
+  {
+   "id": "1586379769648390316",
+   "waktu": "2026-12-26T13:46:50.595000+00:00",
+   "game": "mlbb",
+   "platform": "mobile",
+   "server": "Mobile Legends: Bang Bang",
+   "url": "https://discord.com/channels/342452785658331137/499431303482179584/1586316570588872735",
+   "channelAsal": "Mobile Legends: Bang Bang #official-news",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "The MLBB × SpongeBob SquarePants collab skin event is ending soon! The first 1X Draw using Diamonds each day is 50% OFF. The first 10X Draw using Diamonds is 30% OFF. Your first 10 draws guarantee one of the permanent EXCLUSIVE ITEMS! Participate in the event to earn and use Shel"
   }
  ]
 }
