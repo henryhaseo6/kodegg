@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T08:21:40.262Z",
+ "updatedAt": "2026-12-26T08:32:00.824Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -5346,6 +5346,36 @@
     "isi": {
      "id": "Event roleplay server-wide ini memberi token dan badge bagi pemain yang ikut serta.",
      "en": "This server-wide roleplay event lets players collect tokens and earn a badge by taking part."
+    }
+   }
+  ],
+  "mlbb": [
+   {
+    "id": "1586300118275981342",
+    "waktu": "2026-12-26T08:30:04.725Z",
+    "url": "https://discord.com/channels/342452785658331137/499431303482179584/1586300053251825755",
+    "jenis": "event",
+    "judul": {
+     "id": "M8 Pass",
+     "en": "M8 Pass"
+    },
+    "isi": {
+     "id": "Event M8 dimulai 1 Januari, dan M8 Pass memberi skin eksklusif Alpha dan Freya.",
+     "en": "The M8 events start on 1 January, and the M8 Pass gives exclusive Alpha and Freya skins."
+    },
+    "rincian": {
+     "id": [
+      "Follow event: sampai 31 Desember, dapat 10 Guess Coins tiap hari share dan 2 Banners of Morale setelah share di 5 hari",
+      "Alpha \"Nazar Sentinel\": gratis saat mencapai Level 45 di M8 Pass",
+      "Freya \"Ardent Blaze\": langsung didapat saat membeli M8 Pass",
+      "Freya \"Blaze of Dawn\": terbuka di Level 75 M8 Pass"
+     ],
+     "en": [
+      "Follow event: runs until 31 December, with 10 Guess Coins for each day you share and 2 Banners of Morale after sharing on 5 days",
+      "Alpha \"Nazar Sentinel\": free when you reach Level 45 on the M8 Pass",
+      "Freya \"Ardent Blaze\": unlocked right away when you buy the M8 Pass",
+      "Freya \"Blaze of Dawn\": unlocked at Level 75 on the M8 Pass"
+     ]
     }
    }
   ],
@@ -11674,7 +11704,8 @@
   "1586295766287122554": "1637ad8c9235",
   "1586296585871171586": "80a3de309976",
   "1586295636956024928": "5579e4db6223",
-  "1586295982369406998": "c257e736e918"
+  "1586295982369406998": "c257e736e918",
+  "1586300118275981342": "8bc9d2f88131"
  },
  "ditahan": []
 }
