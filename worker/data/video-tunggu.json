@@ -4,7 +4,7 @@
   "roblox:fisch": {
    "nama": "Fisch",
    "slug": "fisch",
-   "pemain": 301839,
+   "pemain": 314031,
    "jenis": "baru",
    "sejak": "2026-12-25T20:07:06.347Z",
    "kode": [
@@ -102,7 +102,7 @@
   "roblox:volleyballlegends": {
    "nama": "Volleyball Legends",
    "slug": "volleyball-legends",
-   "pemain": 97078,
+   "pemain": 96227,
    "jenis": "baru",
    "sejak": "2026-12-25T19:29:33.752Z",
    "kode": [
@@ -192,7 +192,7 @@
   "roblox:throw-an-egg-into-space": {
    "nama": "Throw An Egg Into Space",
    "slug": "throw-an-egg-into-space",
-   "pemain": 72291,
+   "pemain": 75328,
    "jenis": "baru",
    "sejak": "2026-12-26T00:45:43.761Z",
    "kode": [
@@ -324,7 +324,7 @@
   "roblox:animeadventures": {
    "nama": "Anime Adventures",
    "slug": "anime-adventures",
-   "pemain": 66315,
+   "pemain": 67186,
    "jenis": "baru",
    "sejak": "2026-12-25T20:07:06.347Z",
    "kode": [
@@ -456,7 +456,7 @@
   "roblox:ascendia-online": {
    "nama": "Ascendia Online",
    "slug": "ascendia-online",
-   "pemain": 9903,
+   "pemain": 10240,
    "jenis": "baru",
    "sejak": "2026-12-25T19:47:52.166Z",
    "kode": [
@@ -613,7 +613,7 @@
   "roblox:basketballzero": {
    "nama": "Basketball Zero",
    "slug": "basketball-zero",
-   "pemain": 8105,
+   "pemain": 7875,
    "jenis": "baru",
    "sejak": "2026-12-25T20:07:06.347Z",
    "kode": [
@@ -738,7 +738,7 @@
   "roblox:animon": {
    "nama": "Anímon",
    "slug": "animon",
-   "pemain": 6857,
+   "pemain": 6942,
    "jenis": "baru",
    "sejak": "2026-12-25T21:13:39.684Z",
    "kode": [
@@ -858,189 +858,93 @@
     }
    ]
   },
-  "roblox:a-bizarre-run": {
-   "nama": "A Bizarre Run",
-   "slug": "a-bizarre-run",
-   "pemain": 4661,
+  "roblox:volleyball-spike-evolved": {
+   "nama": "Volleyball Spike Evolved",
+   "slug": "volleyball-spike-evolved",
+   "pemain": 5056,
    "jenis": "baru",
-   "sejak": "2026-12-25T22:07:32.517Z",
+   "sejak": "2026-12-26T02:07:28.884Z",
    "kode": [
     {
-     "code": "MERRYCHRISTMAS",
-     "reward": "2500 CANDY CANES, 2 HEAVENLY, 2 ROKA, 5K CASH",
-     "baru": true,
-     "s": "2bc0e54cd2",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg"
-      ],
-      "hadiahSumber": "2500 CANDY CANES, 2 HEAVENLY, 2 ROKA, 5K CASH",
-      "resmi": []
-     }
-    },
-    {
-     "code": "UPDATE7",
-     "reward": "1 Shiny Arrow, 1 Roka, 1 Heavenly Arrow, 3k Cash",
-     "baru": true,
-     "s": "8f134f61a6",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg"
-      ],
-      "hadiahSumber": "1 Shiny Arrow, 1 Roka, 1 Heavenly Arrow, 3k Cash",
-      "resmi": []
-     }
-    },
-    {
-     "code": "UPDATE6",
-     "reward": "1 Shiny Arrow, 1 Roka, 1 Heavenly Arrow, 3k Cash",
-     "s": "1dc5d0851c",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg"
-      ],
-      "hadiahSumber": "1 Shiny Arrow, 1 Roka, 1 Heavenly Arrow, 3k Cash",
-      "resmi": []
-     }
-    },
-    {
-     "code": "150KINTERESTED",
-     "reward": "1 Shiny Arrow",
-     "s": "2d4002b354",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg"
-      ],
-      "hadiahSumber": "1 Shiny Arrow",
-      "resmi": []
-     }
-    },
-    {
-     "code": "SORRYFORCODEDELAY",
-     "reward": "2 Arrows, 2 Rokas",
-     "s": "3b55c2cd38",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg"
-      ],
-      "hadiahSumber": "2 Arrows, 2 Rokas",
-      "resmi": []
-     }
-    },
-    {
-     "code": "SUNDAYUPDATE",
-     "reward": "Heavenly Arrow, Roka",
-     "s": "f7ddc530b2",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg"
-      ],
-      "hadiahSumber": "Heavenly Arrow, Roka",
-      "resmi": []
-     }
-    },
-    {
-     "code": "SIXPISTOLS",
-     "reward": "2 Arrows, 2 Roka",
-     "s": "2bc14ff3e3",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg"
-      ],
-      "hadiahSumber": "2 Arrows, 2 Roka",
-      "resmi": []
-     }
-    },
-    {
-     "code": "UPDATE5",
-     "reward": "1 Arrow, 2 Roka, 3K Cash",
-     "s": "e0ac8167a4",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg"
-      ],
-      "hadiahSumber": "1 Arrow, 2 Roka, 3K Cash",
-      "resmi": []
-     }
-    },
-    {
-     "code": "UPDATE4",
-     "reward": "3K Cash, 1 Arrow, 2 Roka",
-     "s": "d98aeaab87",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg"
-      ],
-      "hadiahSumber": "3K Cash, 1 Arrow, 2 Roka",
-      "resmi": []
-     }
-    },
-    {
-     "code": "400KLIKES",
-     "reward": "3K Cash, 1 Shiny Arrow, 1 Roka, 1 Heavenly Arrow",
-     "s": "4ac8bb6f91",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg"
-      ],
-      "hadiahSumber": "3K Cash, 1 Shiny Arrow, 1 Roka, 1 Heavenly Arrow",
-      "resmi": []
-     }
-    }
-   ],
-   "titip": [
-    {
-     "code": "MERRYCHRISTMAS",
-     "reward": "2500 CANDY CANES, 2 HEAVENLY, 2 ROKA, 5K CASH",
-     "date": "2026-12-25T21:15:05.582Z",
-     "firstSeenAt": "2026-12-25T22:02:06.751Z"
-    },
-    {
-     "code": "UPDATE7",
-     "reward": "1 Shiny Arrow, 1 Roka, 1 Heavenly Arrow, 3k Cash",
-     "date": "2026-12-25T21:15:05.412Z",
-     "firstSeenAt": "2026-12-25T22:02:06.751Z"
-    }
-   ]
-  },
-  "roblox:block-tower": {
-   "nama": "Block Tower",
-   "slug": "block-tower",
-   "pemain": 4046,
-   "jenis": "baru",
-   "sejak": "2026-12-25T19:47:52.166Z",
-   "kode": [
-    {
-     "code": "MERRYCHRISTMAS",
-     "reward": "an exclusive skin and coins",
+     "code": "WINTER2026",
+     "reward": null,
      "baru": true,
      "resmi": true,
-     "s": "349220dae0",
+     "s": "377cfbb110",
      "bukti": {
-      "sumber": [],
+      "sumber": [
+       "Roblox Den"
+      ],
       "resmi": [
        {
         "asal": "deskripsi game di Roblox",
-        "teks": "Break lucky blocks to get items, the best survivors win. 👑\n\nEarn coins to unlock skins and capes.\n\n🎮 Playable on Computer, Phone, Tablet, & Console!\n❤️ Like the game & join the group for rewards\n\nUse code MERRYCHRISTMAS for an exclusive skin and coins.\nValid until the 26th.\n\nCheating through unfair advantages will lead to a ban."
+        "teks": "🎁 CODES: MERRYCHRISTMAS, WINTER2026\n👍 NEW CODES SOON!\n\n🏐 MAKE YOUR OWN SPIKER!\nStart as a rookie and build the spiker nobody can block.\n\n🎯 Roll traits & mix abilities to create your own build\n⚡ Play Solo Story mode, Coliseum Bosses, or Online PvP\n🏆 Grind Ranked matches and climb the global…"
        }
       ]
+     }
+    },
+    {
+     "code": "MERRYCHRISTMAS",
+     "reward": null,
+     "baru": true,
+     "resmi": true,
+     "s": "86b9348cdf",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "resmi": [
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "🎁 CODES: MERRYCHRISTMAS, WINTER2026\n👍 NEW CODES SOON!\n\n🏐 MAKE YOUR OWN SPIKER!\nStart as a rookie and build the spiker nobody can block.\n\n🎯 Roll traits & mix abilities to create your own build\n⚡ Play Solo Story mode, Coliseum Bosses, or Online PvP\n🏆 Grind Ranked matches and climb…"
+       }
+      ]
+     }
+    },
+    {
+     "code": "BLACKFLASH",
+     "reward": null,
+     "baru": true,
+     "s": "789465b1b5",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "resmi": []
      }
     }
    ],
    "titip": [
     {
-     "code": "MERRYCHRISTMAS",
-     "reward": "an exclusive skin and coins",
-     "firstSeenAt": "2026-12-25T19:42:55.591Z",
+     "code": "BLACKFLASH",
+     "reward": "",
+     "denSejak": "2026-12-26T01:42:53.724Z",
+     "firstSeenAt": "2026-12-26T02:01:57.845Z",
+     "lemah": true,
+     "date": "2026-12-26T01:42:53.724Z"
+    },
+    {
+     "code": "WINTER2026",
+     "reward": "",
+     "denSejak": "2026-12-26T01:42:53.724Z",
+     "firstSeenAt": "2026-12-26T02:01:57.845Z",
      "resmi": true,
-     "date": "2026-12-25T19:42:55.591Z"
+     "date": "2026-12-26T01:42:53.724Z"
+    },
+    {
+     "code": "MERRYCHRISTMAS",
+     "reward": "",
+     "denSejak": "2026-12-26T01:42:53.724Z",
+     "firstSeenAt": "2026-12-26T02:01:57.845Z",
+     "resmi": true,
+     "date": "2026-12-26T01:42:53.724Z"
     }
    ]
   },
   "roblox:survive-zombie-arena": {
    "nama": "Survive Zombie Arena",
    "slug": "survive-zombie-arena",
-   "pemain": 3971,
+   "pemain": 4748,
    "jenis": "baru",
    "sejak": "2026-12-26T00:13:08.728Z",
    "kode": [
@@ -1188,10 +1092,189 @@
     }
    ]
   },
+  "roblox:a-bizarre-run": {
+   "nama": "A Bizarre Run",
+   "slug": "a-bizarre-run",
+   "pemain": 4421,
+   "jenis": "baru",
+   "sejak": "2026-12-25T22:07:32.517Z",
+   "kode": [
+    {
+     "code": "MERRYCHRISTMAS",
+     "reward": "2500 CANDY CANES, 2 HEAVENLY, 2 ROKA, 5K CASH",
+     "baru": true,
+     "s": "2bc0e54cd2",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "2500 CANDY CANES, 2 HEAVENLY, 2 ROKA, 5K CASH",
+      "resmi": []
+     }
+    },
+    {
+     "code": "UPDATE7",
+     "reward": "1 Shiny Arrow, 1 Roka, 1 Heavenly Arrow, 3k Cash",
+     "baru": true,
+     "s": "8f134f61a6",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "1 Shiny Arrow, 1 Roka, 1 Heavenly Arrow, 3k Cash",
+      "resmi": []
+     }
+    },
+    {
+     "code": "UPDATE6",
+     "reward": "1 Shiny Arrow, 1 Roka, 1 Heavenly Arrow, 3k Cash",
+     "s": "1dc5d0851c",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "1 Shiny Arrow, 1 Roka, 1 Heavenly Arrow, 3k Cash",
+      "resmi": []
+     }
+    },
+    {
+     "code": "150KINTERESTED",
+     "reward": "1 Shiny Arrow",
+     "s": "2d4002b354",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "1 Shiny Arrow",
+      "resmi": []
+     }
+    },
+    {
+     "code": "SORRYFORCODEDELAY",
+     "reward": "2 Arrows, 2 Rokas",
+     "s": "3b55c2cd38",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "2 Arrows, 2 Rokas",
+      "resmi": []
+     }
+    },
+    {
+     "code": "SUNDAYUPDATE",
+     "reward": "Heavenly Arrow, Roka",
+     "s": "f7ddc530b2",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "Heavenly Arrow, Roka",
+      "resmi": []
+     }
+    },
+    {
+     "code": "SIXPISTOLS",
+     "reward": "2 Arrows, 2 Roka",
+     "s": "2bc14ff3e3",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "2 Arrows, 2 Roka",
+      "resmi": []
+     }
+    },
+    {
+     "code": "UPDATE5",
+     "reward": "1 Arrow, 2 Roka, 3K Cash",
+     "s": "e0ac8167a4",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "1 Arrow, 2 Roka, 3K Cash",
+      "resmi": []
+     }
+    },
+    {
+     "code": "UPDATE4",
+     "reward": "3K Cash, 1 Arrow, 2 Roka",
+     "s": "d98aeaab87",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "3K Cash, 1 Arrow, 2 Roka",
+      "resmi": []
+     }
+    },
+    {
+     "code": "400KLIKES",
+     "reward": "3K Cash, 1 Shiny Arrow, 1 Roka, 1 Heavenly Arrow",
+     "s": "4ac8bb6f91",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "3K Cash, 1 Shiny Arrow, 1 Roka, 1 Heavenly Arrow",
+      "resmi": []
+     }
+    }
+   ],
+   "titip": [
+    {
+     "code": "MERRYCHRISTMAS",
+     "reward": "2500 CANDY CANES, 2 HEAVENLY, 2 ROKA, 5K CASH",
+     "date": "2026-12-25T21:15:05.582Z",
+     "firstSeenAt": "2026-12-25T22:02:06.751Z"
+    },
+    {
+     "code": "UPDATE7",
+     "reward": "1 Shiny Arrow, 1 Roka, 1 Heavenly Arrow, 3k Cash",
+     "date": "2026-12-25T21:15:05.412Z",
+     "firstSeenAt": "2026-12-25T22:02:06.751Z"
+    }
+   ]
+  },
+  "roblox:block-tower": {
+   "nama": "Block Tower",
+   "slug": "block-tower",
+   "pemain": 4207,
+   "jenis": "baru",
+   "sejak": "2026-12-25T19:47:52.166Z",
+   "kode": [
+    {
+     "code": "MERRYCHRISTMAS",
+     "reward": "an exclusive skin and coins",
+     "baru": true,
+     "resmi": true,
+     "s": "349220dae0",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "Break lucky blocks to get items, the best survivors win. 👑\n\nEarn coins to unlock skins and capes.\n\n🎮 Playable on Computer, Phone, Tablet, & Console!\n❤️ Like the game & join the group for rewards\n\nUse code MERRYCHRISTMAS for an exclusive skin and coins.\nValid until the 26th.\n\nCheating through unfair advantages will lead to a ban."
+       }
+      ]
+     }
+    }
+   ],
+   "titip": [
+    {
+     "code": "MERRYCHRISTMAS",
+     "reward": "an exclusive skin and coins",
+     "firstSeenAt": "2026-12-25T19:42:55.591Z",
+     "resmi": true,
+     "date": "2026-12-25T19:42:55.591Z"
+    }
+   ]
+  },
   "roblox:1-huss-per-click": {
    "nama": "+1 Huss Per Click",
    "slug": "1-huss-per-click",
-   "pemain": 3919,
+   "pemain": 4071,
    "jenis": "baru",
    "sejak": "2026-12-25T20:07:06.347Z",
    "kode": [
@@ -1271,7 +1354,7 @@
   "roblox:pixel-blade": {
    "nama": "Pixel Blade",
    "slug": "pixel-blade",
-   "pemain": 3726,
+   "pemain": 3844,
    "jenis": "baru",
    "sejak": "2026-12-26T00:45:43.761Z",
    "kode": [
@@ -1411,41 +1494,10 @@
     }
    ]
   },
-  "roblox:ishin": {
-   "nama": "Ishin",
-   "slug": "ishin",
-   "pemain": 1498,
-   "jenis": "baru",
-   "sejak": "2026-12-25T23:06:56.352Z",
-   "kode": [
-    {
-     "code": "HAPPYXMAS",
-     "reward": null,
-     "baru": true,
-     "s": "b60e816c1c",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "resmi": []
-     }
-    }
-   ],
-   "titip": [
-    {
-     "code": "HAPPYXMAS",
-     "reward": "",
-     "denSejak": "2026-12-25T20:06:26.582Z",
-     "firstSeenAt": "2026-12-25T23:01:52.725Z",
-     "lemah": true,
-     "date": "2026-12-25T20:06:26.582Z"
-    }
-   ]
-  },
   "roblox:anime-final-quest": {
    "nama": "Anime Final Quest",
    "slug": "anime-final-quest",
-   "pemain": 1459,
+   "pemain": 1531,
    "jenis": "baru",
    "sejak": "2026-12-26T00:13:08.728Z",
    "kode": [
@@ -1580,10 +1632,41 @@
     }
    ]
   },
+  "roblox:ishin": {
+   "nama": "Ishin",
+   "slug": "ishin",
+   "pemain": 1493,
+   "jenis": "baru",
+   "sejak": "2026-12-25T23:06:56.352Z",
+   "kode": [
+    {
+     "code": "HAPPYXMAS",
+     "reward": null,
+     "baru": true,
+     "s": "b60e816c1c",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "resmi": []
+     }
+    }
+   ],
+   "titip": [
+    {
+     "code": "HAPPYXMAS",
+     "reward": "",
+     "denSejak": "2026-12-25T20:06:26.582Z",
+     "firstSeenAt": "2026-12-25T23:01:52.725Z",
+     "lemah": true,
+     "date": "2026-12-25T20:06:26.582Z"
+    }
+   ]
+  },
   "roblox:hunty-zombies": {
    "nama": "Hunty Zombies",
    "slug": "hunty-zombies",
-   "pemain": 1193,
+   "pemain": 1196,
    "jenis": "baru",
    "sejak": "2026-12-25T22:07:32.517Z",
    "kode": [
@@ -1650,7 +1733,7 @@
   "roblox:height-rng": {
    "nama": "Height RNG",
    "slug": "height-rng",
-   "pemain": 2908,
+   "pemain": 2983,
    "jenis": "susulan",
    "sejak": "2026-12-25T22:07:32.517Z",
    "kode": [

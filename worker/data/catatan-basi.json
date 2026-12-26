@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T00:45:19.923Z",
+ "updatedAt": "2026-12-26T02:07:12.713Z",
  "v": 1,
  "versi": 1,
  "temuan": [
@@ -48,6 +48,22 @@
      "jenis": "berubah",
      "kutipan": "Now until Monday, Dec 28, 08:00 UTC",
      "alasan": "Catatan bilang Season XP 2x hanya sampai 26 Desember, tapi pesan ini memperpanjangnya sampai Senin 28 Desember pukul 08:00 UTC."
+    }
+   ]
+  },
+  {
+   "id": "1586202033520892044",
+   "game": "fish-it",
+   "waktu": "2026-12-26T02:00:35.000Z",
+   "url": "https://www.roblox.com/events/3702782537190081009",
+   "poin": [
+    {
+     "no": "mendatang2",
+     "bagian": "Yang akan datang",
+     "teks": "Christmas Card 2026, 25 Desember 12.00 WIB sampai 26 Desember 15.00 WIB — Login di antara jam itu untuk mendapat kartu dari developer, dengan hadiah bonus di dalamnya.",
+     "jenis": "berubah",
+     "kutipan": "RECEIVE A SPECIAL DEVELOPER CHRISTMAS CARD FOR JOINING ANY TIME ON CHRISTMAS DAY!",
+     "alasan": "Catatan: kartu Natal bisa didapat dengan login 25 Des 12.00 sampai 26 Des 15.00 WIB. Pesan ini bilang kapan saja di hari Natal, jadi jendela waktunya beda."
     }
    ]
   }
@@ -590,6 +606,8 @@
   "1586104886812999781": "9c56e3019d6b",
   "1586150652621627556": "b77925ddedae",
   "1586173842806546498": "faadc1ad8a30",
-  "1586179010361167962": "a727a67b557e"
+  "1586179010361167962": "a727a67b557e",
+  "1586202033520892044": "2b42ab748b7a",
+  "1586191318776811595": "4f95fa1140ea"
  }
 }

@@ -5924,3 +5924,21 @@ Versi 2026-12-26 01:02 UTC · game baru dipantau / potret pertama
 Kode: tidak ada
 Catatan AI: Deskripsi hanya menyebut kode ada di Community Server tanpa menuliskannya, jadi tidak ada kode yang bisa disalin.
 
+## 2026-12-26 02:06 UTC — API (claude-haiku-5-5)
+Dibaca 3 deskripsi · 2 kode · 2 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **MERRYCHRISTMAS** · Volleyball Spike Evolved — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **WINTER2026** · Volleyball Spike Evolved — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+
+### Volleyball Spike Evolved · 5056 pemain · [deskripsi](https://www.roblox.com/games/73956715002927/)
+Versi 2026-12-26 02:01 UTC · berubah +1/−1 baris
+  + `🎁 CODES: MERRYCHRISTMAS, WINTER2026`
+  − `🎁 CODES: HIMO`
+Kode:
+- BARU · **MERRYCHRISTMAS** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- BARU · **WINTER2026** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+Catatan AI: Dua kode dari baris CODES dengan pemisah koma. Deskripsi tidak menyebut hadiahnya, sehingga hadiah dikosongkan.
+
+**Tanpa kode & tanpa catatan (2):** Ascendia Online (berubah +1/−1 baris) · Build a Base and Steal (berubah +5/−1 baris)
+
