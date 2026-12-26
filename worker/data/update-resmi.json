@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T02:21:48.582Z",
+ "updatedAt": "2026-12-26T02:42:44.130Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -1075,6 +1075,40 @@
   ],
   "ascendia-online": [
    {
+    "id": "1586210778460201033",
+    "waktu": "2026-12-26T02:35:19.956Z",
+    "url": null,
+    "jenis": "update",
+    "kode": [
+     "XMAS4LIFE",
+     "LASTXMASRESTART",
+     "ZEUSXMAS",
+     "ZeusFix"
+    ],
+    "judul": {
+     "id": "Restart dengan perbaikan Krampus",
+     "en": "Restart with Krampus fixes"
+    },
+    "isi": {
+     "id": "Health Krampus dibagi dua sehingga damage yang dibutuhkan jadi 600k, dan accessory di-buff.",
+     "en": "Krampus's health was halved so the required damage is now 600k, and accessories were buffed."
+    },
+    "rincian": {
+     "id": [
+      "Krampus: health dibagi dua, damage yang dibutuhkan 600k",
+      "Damage boss: berbasis persen, dan pemain di bawah level 130 memberi minimal 2.5k damage",
+      "Accessory: di-buff",
+      "Perbaikan kecil: ada beberapa perbaikan kecil, termasuk hat yang membuat karakter botak"
+     ],
+     "en": [
+      "Krampus: health halved, required damage is 600k",
+      "Boss damage: percent based, and players under level 130 deal a minimum of 2.5k damage",
+      "Accessories: buffed",
+      "Small fixes: several small fixes, including hats making characters bald"
+     ]
+    }
+   },
+   {
     "id": "1586105407783567434",
     "waktu": "2026-12-25T19:35:35.342Z",
     "url": "https://discord.com/channels/1571014994550849537/1571795957987934249/1586105146532692009",
@@ -1413,6 +1447,40 @@
   ],
   "blade-odyssey": [
    {
+    "id": "1586210911947853845",
+    "waktu": "2026-12-25T23:47:55.745Z",
+    "url": "https://discord.com/channels/1526292902312022036/1526292903364657220/1586168649985687675",
+    "jenis": "update",
+    "judul": {
+     "id": "UPDATE 6.1: HOTFIX",
+     "en": "UPDATE 6.1: HOTFIX"
+    },
+    "isi": {
+     "id": "Perbaikan untuk Starsong Phantom, Goddess of Death, Dungeon Tower, dan questline Gambler. Target gold quest Gambler juga diturunkan.",
+     "en": "Fixes for Starsong Phantom, Goddess of Death, the Dungeon Tower and the Gambler questline. The Gambler quest gold goals were also lowered."
+    },
+    "rincian": {
+     "id": [
+      "Starsong Phantom: ada penyesuaian, dan Exostrider (B) tidak lagi mengunci camera atau bentrok dengan Shift Lock Roblox. Di console dan mobile, tekan Aim untuk mematikan lock-nya",
+      "Goddess of Death: cutscene V tidak lagi terpotong atau merusak camera di controller, dan kill saat cutscene tidak lagi mengurangi cooldown",
+      "Dungeon Tower: floor panel lebih kecil dan tidak lagi menutupi tombol skill",
+      "Gambler: The Big Pot sekarang butuh 1M Gold (sebelumnya 5M), quest 32 butuh 500K, dan quest 5 butuh 150K. Gold yang sudah didapat tetap dihitung",
+      "Store: Mastery Share, VIP, dan Mastery Boost sekarang tampil sebagai sudah dimiliki saat diterima sebagai gift",
+      "Console: menu bisa diklik lagi dengan X, bukan R2",
+      "Masih diselidiki: laporan mob tak terlihat di Dungeon Tower"
+     ],
+     "en": [
+      "Starsong Phantom: received some adjustments, and Exostrider (B) no longer locks your camera or conflicts with Roblox's Shift Lock. On console and mobile, press Aim to turn its lock off",
+      "Goddess of Death: the V cutscene no longer gets cut off or breaks the camera on controllers, and kills during it no longer reduce its cooldown",
+      "Dungeon Tower: the floor panel is smaller and no longer covers your skill buttons",
+      "Gambler questline: The Big Pot now needs 1M Gold (was 5M), quest 32 needs 500K and quest 5 needs 150K. Gold you already earned still counts",
+      "Store: Mastery Share, VIP and Mastery Boost now show as owned when you receive them as gifts",
+      "Console: you can click menus with X again instead of R2",
+      "Still investigating: reports of invisible mobs in the Dungeon Tower"
+     ]
+    }
+   },
+   {
     "id": "1585311288710660097",
     "waktu": "2026-12-23T14:59:28.583Z",
     "url": "https://discord.com/channels/1526292902312022036/1552802378170769550/1585766281955770428",
@@ -1554,6 +1622,43 @@
    }
   ],
   "bloxfruits": [
+   {
+    "id": "1586210968512364637",
+    "waktu": "2026-12-25T21:35:05.929Z",
+    "url": "https://discord.com/channels/586704051148816385/586709988978851841/1586135222154432554",
+    "jenis": "update",
+    "sampai": "2027-01-04",
+    "judul": {
+     "id": "Patch Natal, performa, dan balance",
+     "en": "Christmas, performance and balance patch"
+    },
+    "isi": {
+     "id": "Hadiah gratis Natal kini berlangsung sampai 4 Januari, Far View mati secara default, dan M1 Awakened Dark jadi sekitar 35% lebih cepat.",
+     "en": "Free Christmas gifts now last until January 4, Far View is off by default, and Awakened Dark M1s are about 35% faster."
+    },
+    "rincian": {
+     "id": [
+      "Christmas Event: hadiah gratis sampai 4 Januari, tiap jam sampai 27 Desember, tiap 2 jam sampai 30 Desember, lalu tiap 4 jam",
+      "Performance: memory lebih hemat, file game lebih kecil, sea foam di PC jauh lebih ringan, dan lag dari skill dungeon boss berkurang",
+      "Far View: mati secara default, bisa dinyalakan lagi di Settings, di bawah Fast Mode",
+      "Balance: M1 Awakened Dark sekitar 35% lebih cepat dengan damage per hit yang sama, North Dragon lebih cepat melaju saat terbang datar atau menanjak",
+      "Dungeon: semua orang di dungeon island menjadi sekutu selama berada di sana",
+      "Shards dan Fruit Notifier: Shards hanya untuk buah dengan upgrade yang memakai shards, Fruit Notifier hanya memberi tahu pemain yang ada di server saat buah muncul",
+      "Relic Polisher: dihapus dari Sea 1 dan Sea 2, relic bisa dipoles atau diubah jadi Dust dari inventory",
+      "Bug fix: race trial, dungeon, ability upgrade, buah, boat, mobile, dan lainnya diperbaiki"
+     ],
+     "en": [
+      "Christmas Event: free gifts until January 4, every hour until December 27, every 2 hours until December 30, then every 4 hours",
+      "Performance: lower memory usage, smaller game files, much lighter sea foam on PC, and less lag from dungeon boss skills",
+      "Far View: off by default, can be turned back on in Settings, under Fast Mode",
+      "Balancing: Awakened Dark M1s are about 35% faster with the same damage per hit, and North Dragon gets up to speed faster when flying level or climbing",
+      "Dungeons: everyone on a dungeon island is allied while they're on it",
+      "Shards and Fruit Notifier: Shards only go to fruits with an upgrade that costs shards, and Fruit Notifier only alerts players who were in the server when the fruit spawned",
+      "Relic Polisher: removed from Sea 1 and Sea 2, relics can be polished or turned into Dust from your inventory",
+      "Bug fixes: race trials, dungeons, ability upgrades, fruits, boats, mobile and more"
+     ]
+    }
+   },
    {
     "id": "1585884936786483665",
     "waktu": "2026-12-25T05:00:33.247Z",
@@ -3598,31 +3703,31 @@
    {
     "id": "1585657619987697745",
     "waktu": "2026-12-24T06:45:33.895Z",
-    "url": "https://www.roblox.com/events/3702782537190081009",
-    "jenis": "update",
+    "url": "https://discord.com/channels/1298127149919637525/1316285821510221856/1586207716190330983",
+    "jenis": "event",
     "sampai": "2026-12-26",
     "judul": {
      "id": "Aktivitas Natal dan Christmas Bundle",
      "en": "Christmas activities and Christmas Bundle"
     },
     "isi": {
-     "id": "Ada Christmas Admin Event dengan +200K Luck dan X2 Mutations, Christmas Card 2026, Jolly Mutation, dan Christmas Bundle yang di-buff dengan pet Baby Yeti.",
-     "en": "There is a Christmas Admin Event with +200K Luck and X2 Mutations, the 2026 Christmas Card, the Jolly Mutation, and a Christmas Bundle buffed with the Baby Yeti pet."
+     "id": "Ada Christmas Admin Event dengan +200K Luck dan X2 Mutations, Christmas Card 2026, Jolly Mutation, dan Christmas Bundle yang kini berisi pet Baby Yeti.",
+     "en": "There is a Christmas Admin Event with +200K Luck and X2 Mutations, the 2026 Christmas Card, the Jolly Mutation, and a Christmas Bundle that now includes the Baby Yeti pet."
     },
     "rincian": {
      "id": [
-      "Christmas Admin Event: +200K Luck dan X2 Mutations, peserta mendapat Christmas Spin gratis, pada 26 December 2026 02:00 UTC",
+      "Christmas Admin Event: +200K Luck dan X2 Mutations pada 26 December 2026 02:00 UTC",
       "2026 Christmas Card: item spesial dari dev berisi hadiah bonus, login pada hari Natal, tersedia 25 December 2026 05:00 UTC sampai 26 December 2026 08:00 UTC",
       "Christmas Bundle: kini berisi pet Baby Yeti yang memancing untukmu, pembeli sebelumnya juga mendapatkannya",
       "Jolly Mutation: mutation terbatas untuk ikan Mythic+, tersedia 24 December 2026 17:00 UTC sampai 26 December 2026 08:00 UTC, memberi ikan topi Santa dan warna pink/merah",
       "Perbaikan kenyamanan: menu dialog NPC dan menu skin crate dibuat ulang"
      ],
      "en": [
-      "Christmas Admin Event: +200K Luck and X2 Mutations, attendees get a free Christmas Spin, on 26 December 2026 02:00 UTC",
+      "Christmas Admin Event: +200K Luck and X2 Mutations on 26 December 2026 02:00 UTC",
       "2026 Christmas Card: a special item from the devs with bonus rewards, log in on Christmas day, available 25 December 2026 05:00 UTC until 26 December 2026 08:00 UTC",
-      "Christmas Bundle: now includes the Baby Yeti pet that fishes for you, previous buyers get it too",
-      "Jolly Mutation: a limited mutation for Mythic+ fish, available 24 December 2026 17:00 UTC until 26 December 2026 08:00 UTC, gives fish a Santa hat and pink/red color",
-      "Quality of life: the NPC dialogue menu and skin crate menu were remade"
+      "Christmas Bundle: now includes the Baby Yeti pet that fishes for you, and previous buyers get it too",
+      "Jolly Mutation: a limited mutation for Mythic+ fish, available 24 December 2026 17:00 UTC until 26 December 2026 08:00 UTC, giving fish a Santa hat and a pink/red color scheme",
+      "Quality of life: the NPC dialogue menu and the skin crate menu were remade"
      ]
     }
    },
@@ -3911,6 +4016,20 @@
    }
   ],
   "grimwilds": [
+   {
+    "id": "1586211492028747839",
+    "waktu": "2026-12-25T23:00:38.266Z",
+    "url": "https://discord.com/channels/1487106852025270385/1581342366084767794/1586156748736176209",
+    "jenis": "update",
+    "judul": {
+     "id": "Shop UI dan bundle vanity",
+     "en": "Shop UI and vanity bundle"
+    },
+    "isi": {
+     "id": "Shop UI dirombak sedikit, dan ada bundle baru berisi satu vanity item yang hanya tersedia selama 1 minggu.",
+     "en": "The Shop UI was overhauled a bit, and a new bundle with a vanity item is available for only 1 week."
+    }
+   },
    {
     "id": "1586051598801698877",
     "waktu": "2026-12-25T16:01:05.163Z",
@@ -5955,6 +6074,43 @@
    }
   ],
   "operation-z-day": [
+   {
+    "id": "1586211580490809345",
+    "waktu": "2026-12-26T00:29:50.786Z",
+    "url": "https://discord.com/channels/741281919135907991/741281919320195127/1586179198832218225",
+    "jenis": "update",
+    "judul": {
+     "id": "THE DESCENT",
+     "en": "THE DESCENT"
+    },
+    "isi": {
+     "id": "Mode baru The Descent untuk 1 sampai 4 pemain level 10 ke atas, dengan lantai yang makin sulit sampai floor 50 untuk saat ini.",
+     "en": "The new THE DESCENT mode for 1 to 4 players at level 10 and up, with floors that get harder up to floor 50 for now."
+    },
+    "rincian": {
+     "id": [
+      "THE DESCENT: tiap floor punya zombie sendiri dan boss menjatuhkan crate",
+      "Checkpoint: ada tiap 5 floor, kamu punya 3 percobaan di satu floor sebelum kembali ke checkpoint terakhir, dan bisa mulai dari checkpoint mana pun yang sudah dicapai",
+      "Ult: terisi lewat timer di dalam mode ini, bukan dari kill",
+      "Mythic skin: OUTLAW untuk SLAMFIRE, GRIM REAPER untuk PARADOX, FALLEN ANGEL untuk AEGIS, MINOTAUR untuk BEHEMOTH, KITSUNE untuk RONIN, OVERLORD untuk DYNAMO",
+      "ASTRAL: 15 MYTHIC skin tampil lebih bagus saat kamu ASTRAL",
+      "Leaderboard: papan besar di lobby menampilkan 10 squad terdalam, title top 5 bercahaya dan bergerak, plus title dan nameplate baru untuk GAUNTLET wave 200 dan 250 dan DESCENT floor 25 dan 50",
+      "PARADOX: HEXLINK dan HEX DART sekarang membagi damage seluruh squad",
+      "Pemain baru: pembukaan baru dengan terbang naik helikopter"
+     ],
+     "en": [
+      "THE DESCENT: every floor has its own zombies and bosses drop crates",
+      "Checkpoints: one every 5 floors, you get 3 tries on a floor before going back to your last checkpoint, and you can start from any checkpoint you've reached",
+      "Ult: charges on a timer in the mode, not from kills",
+      "Mythic skins: OUTLAW for SLAMFIRE, GRIM REAPER for PARADOX, FALLEN ANGEL for AEGIS, MINOTAUR for BEHEMOTH, KITSUNE for RONIN, OVERLORD for DYNAMO",
+      "ASTRAL: 15 MYTHIC skins get an upgraded look when you go ASTRAL",
+      "Leaderboards: a giant board in the lobby shows the 10 deepest squads, top 5 titles glow and move, plus new titles and nameplates for GAUNTLET waves 200 and 250 and DESCENT floors 25 and 50",
+      "PARADOX: HEXLINK and HEX DART now spread your whole squad's damage",
+      "New players: a new opening where you fly in by helicopter"
+     ]
+    },
+    "besar": true
+   },
    {
     "id": "1584855977298231400",
     "waktu": "2026-12-22T08:48:41.788Z",
@@ -11266,7 +11422,19 @@
   "1586191318776811595": "4f95fa1140ea",
   "1586201886720951966": "6e54652ff46b",
   "1586202033520892044": "2b42ab748b7a",
-  "1586205165084483618": "3d01bfd6a05a"
+  "1586205165084483618": "3d01bfd6a05a",
+  "1586210911947853845": "c7434b1024aa",
+  "1586210968512364637": "1c4e30f82a47",
+  "1586211199362797640": "42b33f852590",
+  "1586211492028747839": "93e920399957",
+  "1586210641327431791": "7bc793c08868",
+  "1586210778460201033": "4f8d05ade570",
+  "1586212160487301182": "475887cc9824",
+  "1586211580490809345": "7730d459c78c",
+  "1586211252873469992": "c5b953bb82fc",
+  "1586211287564681382": "28e58f8819a1",
+  "1586211519350186040": "3542108bd1d8",
+  "1586211628582699009": "c5bc1fe1a146"
  },
  "ditahan": []
 }
