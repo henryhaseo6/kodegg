@@ -6,7 +6,7 @@
 // #faq ditulis staf Discord-nya: jarak dan durasi ability dari 8 Okt, peluang crate dari 11 Okt (crate-nya sudah pergi, jadi cuma pola
 // bonusnya yang dipakai), hadiah rank dari 7 Nov. Tanggalnya ditulis di halaman. Update 6 Okt menyebut Shield untuk Chaser dan Bear Trap
 // untuk Runner, FAQ-nya menjelaskan sebaliknya: perannya tak ditulis.
-// Batas "Hari Natal" tak disebut zona waktunya; pengingatnya hilang tengah malam PT (08.00 UTC), waktu yang dipakai developer.
+// Dragon Pole: #announcements, 26 Des 2026 18.07 UTC. Jadwal event Tahun Baru: event resminya di Roblox (Discord cuma menulis "Tuesday").
 // Sengaja TIDAK ditulis: harga Robux, uji ranked berhadiah Robux, saran VPN dari FAQ, bot ekonomi (kasino) Discord-nya, dan nama staf.
 // Gambar event Anime vs Superheroes tak dipakai karena memuat karakter berlisensi. Tak ada yang diuji di dalam game.
 const t = (id, en) => ({ id, en });
@@ -17,8 +17,8 @@ export default {
   halaman: {
     topik: t("Ability, Ranked & Merge", "Abilities, Ranked & Merging"),
     update: t(
-      "Update Huss Valley terbaru: hadiah Natal, map Doomsday, Heroes vs Anime, Ranked Season 2, dan mode 2v2.",
-      "The latest Huss Valley updates: Christmas gifts, the Doomsday map, Heroes vs Anime, Ranked Season 2 and the 2v2 mode.",
+      "Update Huss Valley terbaru: Dragon Pole, hadiah Natal, map Doomsday, Heroes vs Anime, dan Ranked Season 2.",
+      "The latest Huss Valley updates: Dragon Pole, Christmas gifts, the Doomsday map, Heroes vs Anime and Ranked Season 2.",
     ),
     panduan: t(
       "Panduan Huss Valley: fungsi tiap ability, hadiah Ranked, cara merge knife, mode permainan, clan, dan cara dapat gem.",
@@ -27,21 +27,26 @@ export default {
   },
   gambarMilik: "Huss Valley Official",
   gambarAsal: t("dari halaman, event, dan Discord resminya", "comes from its official page, events and Discord"),
-  diperbarui: "2026-12-25T10:16:00Z",
+  diperbarui: "2026-12-26T20:26:00Z",
   ringkas: t(
     "Huss Valley adalah game kejar-kejaran di Roblox. Satu Chaser menjaga lapangan, dan semua Runner harus menyeberang. Yang tertangkap ikut menjadi Chaser. Gamenya dibuat 31 Agustus 2026, menembus 100 ribu pemain bersamaan pada 4 Oktober, dan sudah dikunjungi lebih dari 429 juta kali. Kodenya memberi gem, coin, dan boost.",
     "Huss Valley is a tag game on Roblox. One Chaser guards the field and every Runner has to make it across. Anyone who gets caught becomes a Chaser too. It was created on 31 August 2026, reached 100 thousand players at once on 4 October and has passed 429 million visits. Its codes give gems, coins and boosts.",
   ),
   mendatang: [
     {
-      sampai: "2026-12-26T08:00:00Z",
-      id: ["Hadiah Hari Natal, 25 Desember", "Main 60 menit untuk emote HUSS HUSS HUSS gratis, dan buka pintu Day 25 di Advent Calendar. Seharian ada 2X coin, 2X gem, dan 2X luck di spinner. Developer tidak menyebut zona waktunya, jadi jangan ditunda."],
-      en: ["Christmas Day gifts, 25 December", "Play for 60 minutes to get the HUSS HUSS HUSS emote for free, and open the Day 25 door of the Advent Calendar. There are 2X coins, 2X gems and 2X luck on the spinner all day. The developer does not name a time zone, so don't leave it late."],
+      sampai: "2027-01-01T18:00:00Z",
+      id: ["Event Tahun Baru, 30 Desember 03.00 WIB sampai 2 Januari 01.00 WIB", "Emote paling populer kembali. Sebagian bisa didapat dengan bermain, sebagian dijual. Menurut event resminya di Roblox, ini kesempatan terakhir."],
+      en: ["New Year's event, 29 December 20:00 UTC to 1 January 18:00 UTC", "The most popular emotes come back, some to earn and some to buy. The official Roblox event says this is the last time."],
+    },
+    {
+      sampai: "2027-01-02T18:00:00Z",
+      id: ["Dragon Pole Bundle sampai 3 Januari, 01.00 WIB", "Isinya knife Legendary dan ability Kamehameha serta Super Saiyan."],
+      en: ["The Dragon Pole Bundle leaves on 2 January, 18:00 UTC", "It holds a Legendary knife and the Kamehameha and Super Saiyan abilities."],
     },
     {
       sampai: "2027-01-03T08:00:00Z",
-      id: ["Heroes vs Anime, sampai 2 Januari", "Pilih tim dan kumpulkan poin dari pertandingan untuk 10 hadiah gratis di Journey timmu."],
-      en: ["Heroes vs Anime, until 2 January", "Pick a team and earn points from matches for the 10 free rewards in your team's Journey."],
+      id: ["Heroes vs Anime, sampai 2 Januari", "Pilih tim dan kumpulkan poin dari pertandingan untuk 10 hadiah gratis di Journey timmu. Tim dan Journey bisa dibuka lewat tombol VS di bar atas."],
+      en: ["Heroes vs Anime, until 2 January", "Pick a team and earn points from matches for the 10 free rewards in your team's Journey. The VS button in the top bar opens both."],
     },
     {
       sampai: "2027-01-10T08:00:00Z",
@@ -92,7 +97,7 @@ export default {
     },
     {
       judul: t("Ability dari event dan update", "Abilities from events and updates"),
-      ket: t("Dari pengumuman resmi 20 Oktober sampai 22 Desember 2026. Sebagian cuma datang lewat bundle terbatas.", "From the official announcements between 20 October and 22 December 2026. Some only come with limited bundles."),
+      ket: t("Dari pengumuman resmi 20 Oktober sampai 26 Desember 2026. Sebagian cuma datang lewat bundle terbatas.", "From the official announcements between 20 October and 26 December 2026. Some only come with limited bundles."),
       kolom: { id: ["Ability", "Efek"], en: ["Ability", "Effect"] },
       data: {
         id: [
@@ -107,6 +112,9 @@ export default {
           ["Snow Roll", "Berubah jadi bola salju dan menembus barisan Chaser. Level 5 bisa mencengkeram, level 10 sampai 5 Chaser"],
           ["Force Throw", "Runner melempar batu untuk menjatuhkan Chaser. Level 5 batunya pecah, level 10 bisa ditahan dan dibidik"],
           ["Shield Throw", "Runner menahan pukulan dari depan atau melindungi rekan. Berhasil menyelamatkan rekan berarti tanpa cooldown"],
+          ["Kamehameha", "Chaser menahan tombol untuk mengisi, lalu melepas gelombang yang menangkap semua Runner di jalurnya. Level 5 jauh lebih lebar, level 10 bisa teleport saat mengisi"],
+          ["Super Saiyan", "Runner jadi lebih besar dan cepat dengan forcefield, dan cuma dive yang bisa menangkapnya. Level 5 menjatuhkan Chaser di dekatmu saat berubah, level 10 bisa teleport"],
+          ["Pole Extension", "Tongkat memanjang dan menahan rival pertama yang kena. Chaser bisa mengaktifkannya lagi untuk menarik diri ke targetnya"],
         ],
         en: [
           ["Soul Reap", "Pick up the soul of a caught teammate. Each soul is one free life and freezes the Chaser who catches you"],
@@ -120,6 +128,9 @@ export default {
           ["Snow Roll", "Turn into a snowball and roll through the Chasers. Level 5 can grab them, level 10 up to 5 Chasers"],
           ["Force Throw", "A Runner throws a rock to knock a Chaser down. At level 5 it shatters, at level 10 you can hold and aim it"],
           ["Shield Throw", "A Runner blocks a hit from the front or protects a teammate. Saving a teammate means no cooldown"],
+          ["Kamehameha", "A Chaser holds to charge, then releases a wave that catches every Runner in its path. Level 5 is much wider, level 10 can teleport while charging"],
+          ["Super Saiyan", "A Runner gets bigger and faster with a forcefield, and only a dive can catch them. Level 5 knocks down nearby Chasers when you transform, level 10 can teleport"],
+          ["Pole Extension", "The pole extends and pins the first rival it hits. Chasers can activate it again to pull themselves toward their target"],
         ],
       },
     },
@@ -239,6 +250,13 @@ export default {
     en: ["Summarised from the announcements on the", "official Huss Valley Discord"],
   },
   update: [
+    { waktu: "2026-12-26T18:08:00Z", besar: true, kode: [],
+      id: ["Dragon Pole", "Bundle dengan knife Legendary dan dua ability baru. Ada juga perbaikan untuk menu dan HP."],
+      en: ["Dragon Pole", "A bundle with a Legendary knife and two new abilities. Menus and phones got fixes too."],
+      rincian: {
+        id: ["Dragon Pole: knife Legendary dengan ability Pole Extension", "Kamehameha: ability Chaser, gelombang energi yang menangkap semua Runner di jalurnya", "Super Saiyan: ability Runner, lebih besar dan cepat dengan forcefield", "Isi bundle lainnya: emote Cloud Rider, dua cutscene eksklusif, dan 500 Gems", "Advent Calendar: tetap dibuka supaya hari yang terlewat masih bisa dikejar", "Spin Wheel: bisa dibuka saat pertandingan di PC", "Tombol VS: di bar atas, untuk memilih tim Heroes vs Anime atau membuka Journey", "HP: tampilan bundle lebih pas di layar", "Perbaikan: mouse tidak lagi terkunci saat memilih Runner, atau antara Chicken dan Hero"],
+        en: ["Dragon Pole: a Legendary knife with the Pole Extension ability", "Kamehameha: a Chaser ability, an energy wave that catches every Runner in its path", "Super Saiyan: a Runner ability, bigger and faster with a forcefield", "Also in the bundle: the Cloud Rider emote, two exclusive cutscenes and 500 Gems", "Advent Calendar: stays open so you can catch up on missed days", "Spin Wheel: can be opened during matches on PC", "VS button: in the top bar, to choose your Heroes vs Anime side or open your Journey", "Phones: bundle screens fit better", "Fixed: the mouse no longer locks when selecting a Runner, or between Chicken and Hero"],
+      } },
     { waktu: "2026-12-25T09:51:00Z", besar: true, kode: ["HUSSMASS"],
       gambar: gambar("natal", "Gambar event resmi Huss Valley: karakter berhoodie biru memegang dua bola basket di lapangan bersalju", "Official Huss Valley event image: a character in a blue hoodie holding two basketballs on a snowy field"),
       id: ["Hadiah Natal", "Emote gratis, hari terakhir Advent Calendar, boost seharian, dan kode baru."],
