@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T07:01:19.259Z",
+ "updatedAt": "2026-12-26T08:01:21.695Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -32,7 +32,7 @@
   "1583710403215630387": "1586219259544080429",
   "1583839939781599292": "1585863250707218494",
   "1584088213268594859": "1586218524584583323",
-  "1584114733475438642": "1586274583160422462",
+  "1584114733475438642": "1586292744119394338",
   "1584467313623699549": "1585789835866669057",
   "1584487925129805874": "1586253584490823886",
   "1584636479571886150": "1586270315556900867",
@@ -42,24 +42,6 @@
   "1586003492919709857": "1586218666427682869"
  },
  "pesan": [
-  {
-   "id": "1584425653380448391",
-   "waktu": "2026-12-21T04:21:52.971000+00:00",
-   "jenis": "follow",
-   "game": "wos",
-   "platform": "mobile",
-   "server": "Whiteout Survival #📝patch_notes",
-   "kandidat": []
-  },
-  {
-   "id": "1584425713245884490",
-   "waktu": "2026-12-21T04:22:07.244000+00:00",
-   "jenis": "follow",
-   "game": "wos",
-   "platform": "mobile",
-   "server": "Whiteout Survival #📱social_media_feed",
-   "kandidat": []
-  },
   {
    "id": "1584425736117289043",
    "waktu": "2026-12-21T04:22:12.697000+00:00",
@@ -15103,7 +15085,7 @@
     {
      "code": "12KLIKES",
      "reward": "3 Lucky Spins",
-     "endsAt": "2026-12-26T05:00:00.000Z"
+     "endsAt": null
     },
     {
      "code": "GOODLUCK",
@@ -15113,7 +15095,7 @@
     {
      "code": "11KLIKES",
      "reward": "3 Lucky Spins",
-     "endsAt": "2026-12-26T05:00:00.000Z"
+     "endsAt": null
     }
    ],
    "kanal": "1584114733475438642",
@@ -15734,6 +15716,36 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "- fixed car radio not opening on console (dpad right) - gorilla arms now help you break out of bombsights grab too, and grabbing someone over water breaks out after 1.5s like homelanmder - fixed owned halloween masks disappearing from the gunshop",
+   "ai": true
+  },
+  {
+   "id": "1586292639039496207",
+   "waktu": "2026-12-26T08:00:17.686Z",
+   "game": "stay-alive",
+   "platform": "roblox",
+   "server": "STAY ALIVE",
+   "url": "https://discord.com/channels/710812797025386516/1547251322674348163/1586292557866999970",
+   "channelAsal": "STAY ALIVE #announcements",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "<:emoji_11:1407340833203683348> Moderation System Update I’d like to announce that yesterday we upgraded our moderation system. From now on, our new AI assistant, <@1586121286206230530>, will be your main point of contact for moderation related matters. She can answer your questi",
+   "ai": true
+  },
+  {
+   "id": "1586292744119394338",
+   "waktu": "2026-12-26T08:00:49.440Z",
+   "game": "r1999",
+   "platform": "mobile",
+   "server": "Reverse: 1999",
+   "url": "https://discord.com/channels/928141101846650890/1130791835606982686/1586292691053051974",
+   "channelAsal": "Reverse: 1999 #twitter-feed",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "<@&1132507262020227103> Hey Timekeeper! New tweet has been posted on the Pirate Radio board. Please check it out! [Quoted](https://twitter.com/Reverse1999_GL/status/2136733758602526823) [@Reverse1999_GL](https://twitter.com/Reverse1999_GL/status/2134121551259963742) Reverse: 1999",
    "ai": true
   }
  ]

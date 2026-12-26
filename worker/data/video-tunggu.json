@@ -1,148 +1,18 @@
 {
  "v": 1,
  "game": {
-  "roblox:warzone": {
-   "nama": "Infection Gunfight",
-   "slug": "warzone",
-   "pemain": 16189,
-   "jenis": "semua",
-   "sejak": "2026-12-26T07:06:48.621Z",
+  "roblox:spear-and-hatch": {
+   "nama": "Spear and Hatch",
+   "slug": "spear-and-hatch",
+   "pemain": 2426,
+   "jenis": "susulan",
+   "sejak": "2026-12-26T08:07:21.015Z",
    "kode": [
     {
-     "code": "SPOOKY2025",
-     "reward": "50k Gems And 5 Luxury Spin Keys",
-     "s": "8a456e4ecb",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "50k Gems And 5 Luxury Spin Keys",
-      "resmi": []
-     }
-    },
-    {
-     "code": "ND1001REW",
-     "reward": "50k Gems And 10 Luxury Spin Keys",
-     "s": "5ab5408843",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "50k Gems And 10 Luxury Spin Keys",
-      "resmi": []
-     }
-    },
-    {
-     "code": "summer",
-     "reward": "10,000 Credits",
-     "s": "b2b8693542",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "10,000 Credits",
-      "resmi": []
-     }
-    },
-    {
-     "code": "5000gems",
-     "reward": "5k Gems",
-     "s": "4e8793f45c",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "5k Gems",
-      "resmi": []
-     }
-    },
-    {
-     "code": "2025",
-     "reward": "5k Gems",
-     "s": "601d44111f",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "5k Gems",
-      "resmi": []
-     }
-    },
-    {
-     "code": "PVEMODE",
-     "reward": "PVE Starter Pack",
-     "s": "a2b3ea1c77",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "PVE Starter Pack",
-      "resmi": []
-     }
-    },
-    {
-     "code": "SEASON2",
-     "reward": "[Awakened] M82A1 – Judgement For 1 Day",
-     "s": "f77eba8e2d",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "[Awakened] M82A1 – Judgement For 1 Day",
-      "resmi": []
-     }
-    },
-    {
-     "code": "FREELUXURY",
-     "reward": "30k Gems",
-     "s": "076857ad3b",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "30k Gems",
-      "resmi": []
-     }
-    },
-    {
-     "code": "TRYTHIS",
-     "reward": "Random S-Rank Weapon (3 days)",
-     "s": "38772a305b",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "Random S-Rank Weapon (3 days)",
-      "resmi": []
-     }
-    },
-    {
-     "code": "BANANA",
-     "reward": "Banana SMG",
-     "s": "c4adfccf86",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "Banana SMG",
-      "resmi": []
-     }
-    }
-   ]
-  },
-  "roblox:license-plate-generator": {
-   "nama": "License Plate Generator",
-   "slug": "license-plate-generator",
-   "pemain": 2224,
-   "jenis": "baru",
-   "sejak": "2026-12-26T07:06:48.621Z",
-   "kode": [
-    {
-     "code": "MANDARIN",
+     "code": "ASCEND",
      "reward": null,
-     "baru": true,
      "resmi": true,
-     "s": "7b9ac8b52e",
+     "s": "3b13fe95ce",
      "bukti": {
       "sumber": [
        "Roblox Den"
@@ -150,149 +20,27 @@
       "resmi": [
        {
         "asal": "deskripsi game di Roblox",
-        "teks": "…down the rarest ones!\n\n💎 6 rarities — all the way up to the legendary “A777AA 77”\n⭐ 34 special series like AMP — rarer and pricier in their own regions\n🚀 Level up luck and speed, turn on auto-roll and auto-sell\n🏆 And climb to the top of the leaderboard 🏆\n\nMANDARIN — New Year's event code!\n\n🎁 100 rolls — and your next plate is epic!\n👥 Join the group for a bonus: 10% faster rolls!"
+        "teks": "🎁 Codes: ASCEND & UPDATE3\n\n🥚 Welcome to Spear and Hatch!\n\n🎯 Master your throws and hatch rare creatures!\n💪 Train to gain Power and reach new worlds!\n🔱 Unlock powerful spears for MORE LUCK!\n💰 Earn money, even while OFFLINE!\n🌍 Discover 90 creatures across 15 unique world…"
        }
       ]
      }
     },
     {
-     "code": "winter",
-     "reward": "Money Potion IV",
-     "s": "17bb6ce1f2",
-     "putusan": "tahan"
-    }
-   ],
-   "titip": [
-    {
-     "code": "MANDARIN",
-     "reward": "",
-     "denSejak": "2026-12-25T19:29:18.530Z",
-     "firstSeenAt": "2026-12-26T04:02:00.796Z",
-     "resmi": true,
-     "date": "2026-12-25T19:29:18.530Z"
-    }
-   ]
-  },
-  "roblox:twisted": {
-   "nama": "Twisted",
-   "slug": "twisted",
-   "pemain": 1352,
-   "jenis": "baru",
-   "sejak": "2026-12-26T07:06:48.621Z",
-   "kode": [
-    {
-     "code": "XMAS26",
-     "reward": "$15K",
-     "baru": true,
-     "resmi": true,
-     "s": "2060ec63c5",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "Twisted (event Roblox) (dimasukkan manual)",
-        "waktu": "2026-12-25T22:30:51Z",
-        "url": "https://www.roblox.com/events/4469644387195945561",
-        "teks": "Use promo code \"XMAS26\" for $15K!"
-       }
-      ]
-     }
-    }
-   ],
-   "titip": [
-    {
-     "code": "XMAS26",
-     "reward": "$15K",
-     "sejak": "2026-12-25T22:30:51.000Z",
-     "resmi": true,
-     "date": "2026-12-25T22:30:51.000Z"
-    }
-   ]
-  },
-  "roblox:mukbang-students": {
-   "nama": "Mukbang Students",
-   "slug": "mukbang-students",
-   "pemain": 1284,
-   "jenis": "baru",
-   "sejak": "2026-12-26T07:06:48.621Z",
-   "kode": [
-    {
-     "code": "XMAS",
+     "code": "UPDATE3",
      "reward": null,
-     "baru": true,
      "resmi": true,
-     "s": "1b2657145e",
+     "s": "59c8ae953e",
      "bukti": {
-      "sumber": [],
+      "sumber": [
+       "Roblox Den"
+      ],
       "resmi": [
        {
         "asal": "deskripsi game di Roblox",
-        "teks": "🍔 NEW: SNACK BOOK\nCollect every snack. Golden, giant and rainbow ones hide in the drawers.\n🍎 Teacher Ticket: finish 3 classes and get a turn as teacher the next day\n🎁 Code: XMAS\n\n🍟 SNEAK SNACKS. DON'T GET CAUGHT. 🍟\n\nOne player is the TEACHER. Everyone else hides in a class full of NPC students... and the teacher has no idea which ones are real.\n\n📚 STUDENTS\nSnack, text and pass notes the second the teacher turns to write on the boa…"
+        "teks": "🎁 Codes: ASCEND & UPDATE3\n\n🥚 Welcome to Spear and Hatch!\n\n🎯 Master your throws and hatch rare creatures!\n💪 Train to gain Power and reach new worlds!\n🔱 Unlock powerful spears for MORE LUCK!\n💰 Earn money, even while OFFLINE!\n🌍 Discover 90 creatures across 15 unique worlds!\n✨ Colle…"
        }
       ]
      }
-    },
-    {
-     "code": "SNITCH",
-     "reward": null,
-     "resmi": true,
-     "s": "f06b7d9743",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "Mukbang Students (event Roblox) (dimasukkan manual)",
-        "waktu": "2026-12-14T09:12:10Z",
-        "url": "https://www.roblox.com/events/5331129620091765297",
-        "teks": "Code: SNITCH"
-       }
-      ]
-     }
-    },
-    {
-     "code": "release",
-     "reward": "50 Gems and 250 Gold",
-     "s": "53462c7cab",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "50 Gems and 250 Gold",
-      "resmi": []
-     }
-    },
-    {
-     "code": "mukbang",
-     "reward": "25 Gems",
-     "s": "2550b57399",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "25 Gems",
-      "resmi": []
-     }
-    },
-    {
-     "code": "LIGHTSOUT",
-     "reward": "40 Gems and 300 Gold",
-     "s": "53c524d2d8",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "40 Gems and 300 Gold",
-      "resmi": []
-     }
-    }
-   ],
-   "titip": [
-    {
-     "code": "XMAS",
-     "reward": "",
-     "firstSeenAt": "2026-12-26T07:01:51.706Z",
-     "resmi": true,
-     "date": "2026-12-26T07:01:51.706Z"
     }
    ]
   }

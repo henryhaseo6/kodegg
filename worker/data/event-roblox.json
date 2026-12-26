@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T07:06:32.570Z",
+ "updatedAt": "2026-12-26T08:07:09.461Z",
  "v": 1,
  "jadwal": {
   "1-anime-speed": [
@@ -476,6 +476,14 @@
     "judul": "Christmas Event Part 5",
     "mulai": "2026-12-26T16:00:07.126Z",
     "akhir": "2027-01-02T16:00:07.126Z"
+   }
+  ],
+  "backpacking": [
+   {
+    "id": "4747356097086620280",
+    "judul": "Next Backpacking Update!",
+    "mulai": "2027-01-08T20:23:28.245Z",
+    "akhir": "2027-01-29T01:23:28.245Z"
    }
   ],
   "baddies-brawl": [
@@ -1049,7 +1057,7 @@
    },
    {
     "id": "1734849520375824983",
-    "judul": "UPDATE COUNTDOWN",
+    "judul": "CHAPTER 2",
     "mulai": "2026-12-26T16:00:17.009Z",
     "akhir": "2026-12-28T16:00:17.009Z"
    },
@@ -1076,12 +1084,28 @@
     "akhir": "2027-01-03T20:00:12.268Z"
    }
   ],
+  "defeat-ragdolls-for-powers": [
+   {
+    "id": "4723340176861037204",
+    "judul": "Rework",
+    "mulai": "2026-12-31T19:00:41.058Z",
+    "akhir": "2026-12-31T23:45:41.058Z"
+   }
+  ],
   "defend-your-plushie": [
    {
     "id": "3998772415265112627",
     "judul": "New Christmas Patch",
     "mulai": "2026-12-26T11:00:29.917Z",
     "akhir": "2027-01-09T11:00:29.917Z"
+   }
+  ],
+  "destroy-a-vault": [
+   {
+    "id": "7358481501566140988",
+    "judul": "UPDATE + ADMIN ABUSE",
+    "mulai": "2026-12-26T19:00:54.808Z",
+    "akhir": "2027-01-02T19:00:54.808Z"
    }
   ],
   "detective-duck": [
@@ -1212,14 +1236,6 @@
     "judul": "NEW CRATES + CARS",
     "mulai": "2026-12-27T18:00:43.948Z",
     "akhir": "2026-12-29T00:00:43.948Z"
-   }
-  ],
-  "drink-the-ocean": [
-   {
-    "id": "7644859898137805463",
-    "judul": "FLOODED CITY",
-    "mulai": "2026-12-27T00:00:41.584Z",
-    "akhir": "2026-12-31T23:00:41.584Z"
    }
   ],
   "drive-a-kukirin": [
@@ -1660,20 +1676,6 @@
     "judul": "BIG UPDATE",
     "mulai": "2026-12-26T23:00:08.297Z",
     "akhir": "2027-01-02T23:00:00.000Z"
-   }
-  ],
-  "jailbird": [
-   {
-    "id": "6414296899995697837",
-    "judul": "Update",
-    "mulai": "2026-12-26T15:00:56.766Z",
-    "akhir": "2027-01-09T14:00:56.766Z"
-   },
-   {
-    "id": "7342061070680457842",
-    "judul": "Update",
-    "mulai": "2027-01-02T14:00:19.664Z",
-    "akhir": "2027-01-09T14:00:19.664Z"
    }
   ],
   "jujutsu-beatdown": [
@@ -2626,6 +2628,14 @@
     "akhir": "2027-01-02T00:00:14.126Z"
    }
   ],
+  "sneaky-thief": [
+   {
+    "id": "2355687181967819395",
+    "judul": "Next Update",
+    "mulai": "2027-01-02T19:00:47.973Z",
+    "akhir": "2027-01-09T21:00:47.973Z"
+   }
+  ],
   "snipe-for-animals": [
    {
     "id": "4156254318915355222",
@@ -2890,6 +2900,12 @@
     "judul": "TTD REWIND!!",
     "mulai": "2026-12-26T18:00:55.525Z",
     "akhir": "2026-12-29T18:00:55.525Z"
+   },
+   {
+    "id": "4170511044363551317",
+    "judul": "NEW YEARS!!",
+    "mulai": "2026-12-31T19:00:57.843Z",
+    "akhir": "2027-01-02T04:59:57.843Z"
    }
   ],
   "toons-universe": [
