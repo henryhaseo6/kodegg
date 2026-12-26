@@ -3,7 +3,7 @@
 // publik Roblox, 19 Des 2026), dan #faq serta #updates di Discord resminya Ultraw Games (disalin pemilik situs 19 Des 2026).
 // #updates memuat semua game Ultraw sejak 2019; yang dipakai di sini cuma bagian Restaurant Tycoon 3 (Mei 2025 ke atas).
 // Syarat bintang 5 dirangkum dari panduan pemain yang ditautkan FAQ itu (tqfuz, 13 Sep 2026). Wiki resminya
-// cuma ditautkan, isinya tidak disalin. Jumlah rincian hidangan di FAQ tak genap 332, jadi cuma totalnya yang ditulis.
+// cuma ditautkan, isinya tidak disalin. Ultraw DJ: #updates 26 Des 2026 12.00 UTC (v0.8.41), rilisnya dijadwalkan 16.00 UTC. Jumlah rincian hidangan di FAQ tak genap 332, jadi cuma totalnya yang ditulis.
 // Nama hidangan, badge, title, dan upgrade verbatim. Dua signature dish diganti
 // developer pada 24 Juli 2026 (Aloo Gobi, Dragon Sushi Roll); yang ditulis di sini penggantinya. Harga Robux tak
 // ditulis. Tak ada yang diuji di dalam game.
@@ -185,7 +185,7 @@ export default {
       en: "5 star requirements, the most expensive recipes, badge dishes, food stands, 35 badges, titles and rare customers.",
     },
   },
-  diperbarui: "2026-12-19T20:25:00Z",
+  diperbarui: "2026-12-26T13:26:00Z",
   ringkas: {
     id: "Restaurant Tycoon 3 adalah game membangun restoran di Roblox dari Ultraw. Kamu merancang bangunannya, memasak, melayani pelanggan, lalu merekrut staf sampai restoranmu bintang 5. Gamenya rilis 20 Agustus 2025 dan sudah dikunjungi 405 juta kali. Kodenya memberi cash, diamonds, atau satu set hiasan dari kreator.",
     en: "Restaurant Tycoon 3 is a restaurant building game on Roblox by Ultraw. You design the building, cook, serve customers and hire staff until you reach 5 stars. It was released on 20 August 2025 and has passed 405 million visits. Its codes give cash, diamonds, or a set of decorations from a content creator.",
@@ -193,11 +193,12 @@ export default {
   mendatang: [
     {
       sampai: "2026-12-26T18:00:00Z",
-      id: ["Update berikutnya 26 Desember, 23.00 WIB", "Isinya masih dirahasiakan. Kali ini jatuh di hari Sabtu, bukan Jumat seperti biasanya."],
-      en: ["The next update is on 26 December, 16:00 UTC", "Its contents are still secret. This one lands on a Saturday instead of the usual Friday."],
+      id: ["Ultraw DJ Update, 26 Desember pukul 23.00 WIB", "Ultraw DJ bisa dipesan untuk stage-mu dari menu Music seharga $17.500, dan ada 4 track baru. Sekali sehari, kamu bisa memulai show 5 menit untuk bonus cash 1.25x."],
+      en: ["Ultraw DJ Update, 26 December at 16:00 UTC", "You can book the Ultraw DJ for your stage from the Music menu for $17,500, and there are 4 new tracks. Once a day, you can start a 5 minute show for a 1.25x cash bonus."],
     },
   ],
   ejaan: [
+    { kode: "ultrawdj", id: "ultraw dan dj disambung, huruf kecil semua", en: "ultraw and dj joined together, all lowercase" },
     { kode: "moneymoneymoney", id: "money ditulis tiga kali tanpa spasi", en: "money written three times without spaces" },
     { kode: "UltrawEats", id: "Ultraw dan Eats disambung", en: "Ultraw and Eats joined together" },
     { kode: "01", id: "cuma angka nol dan satu", en: "just the digits zero and one" },
@@ -403,6 +404,10 @@ export default {
   update: UPDATE.map(([waktu, kode, id, en, rincian]) => ({ waktu, kode, ...(rincian ? { besar: true, rincian } : {}), id, en })),
   lain: [
     {
+      id: ["Bonus cash sekali sehari dari Ultraw DJ", "Mulai 26 Desember 2026 pukul 23.00 WIB, Ultraw DJ bisa dipesan dari menu Music seharga $17.500. Sekali sehari, mulai show 5 menit untuk bonus cash 1.25x. Tekan F di keyboard, Y di gamepad, atau ketuk Start Show di mobile."],
+      en: ["A once a day cash bonus from the Ultraw DJ", "From 26 December 2026 at 16:00 UTC, you can book the Ultraw DJ from the Music menu for $17,500. Once a day, start a 5 minute show for a 1.25x cash bonus. Press F on keyboard, Y on gamepad, or tap Start Show on mobile."],
+    },
+    {
       soal: "kode",
       id: ["Delapan pack kreator", "Pada Februari 2026 developer menyembunyikan 8 pack yang dibuka dengan kode kreator. Tiap pack berisi satu trofi, satu poster, dan satu patung. Yang diumumkan cuma kode UltrawEats, sisanya harus dicari sendiri."],
       en: ["Eight creator packs", "In February 2026 the developer hid 8 packs that open with content creator codes. Each holds a trophy, a poster and a statue. Only the UltrawEats code was announced, and players had to find the rest."],
@@ -414,8 +419,8 @@ export default {
     },
     {
       soal: "update",
-      id: ["Update keluar setiap Jumat malam", "Biasanya pukul 23.00 WIB, atau 22.00 WIB saat Inggris memakai jam musim panas. Sepanjang 2026 tidak pernah absen seminggu pun."],
-      en: ["Updates arrive every Friday", "Usually at 16:00 UTC, or 15:00 UTC during British Summer Time. They have not missed a single week in 2026."],
+      id: ["Update biasanya keluar Jumat malam", "Pukul 23.00 WIB, atau 22.00 WIB saat Inggris memakai jam musim panas. Sepanjang 2026 tidak pernah absen seminggu pun."],
+      en: ["Updates usually arrive on Fridays", "At 16:00 UTC, or 15:00 UTC during British Summer Time. They have not missed a single week in 2026."],
     },
     {
       id: ["Masakan awal yang paling menguntungkan", "FAQ resminya menyarankan masakan Jepang atau Inggris untuk restoran pertama. Sampai Desember 2026 ada 332 makanan dan 24 minuman, dan 200 di antaranya perlu dibuka untuk bintang 5."],
