@@ -1,6 +1,6 @@
 // Banner halaman utama (beranda, kode, Roblox, panduan, update, jelajah): potongan gambar resmi beberapa game
 // populer yang disatukan, dengan pola potongan berbeda tiap halaman (permintaan user 26 Des 2026).
-// Bahannya cuma gambar resmi yang sudah ada di public/assets. Jalankan dari site/: node scripts/buat-banner-halaman.mjs [halaman…]
+// Bahannya cuma gambar resmi yang sudah ada di public/assets (versi yang lebih tajam disimpan di scripts/bahan-banner). Jalankan dari site/: node scripts/buat-banner-halaman.mjs [halaman…]
 // Hasil: public/assets/banner/<halaman>.webp (1600×640) dan <halaman>-800.webp, lalu src/data/banner-halaman.json.
 import { mkdirSync, writeFileSync, readFileSync, existsSync } from "node:fs";
 import sharp from "sharp";
@@ -65,7 +65,7 @@ const HALAMAN = {
   // Segitiga tajam yang saling mengunci, dengan puncak di ketinggian berbeda.
   panduan: [
     [[[0, 0], [360, 0], [130, 640], [0, 640]], g(gl + "voxel-wars.webp", "Voxel Wars", 0.33, 0.4)],
-    [[[360, 0], [575, 0], [630, 640], [130, 640]], g(a + "kingshot-hero.webp", "Kingshot", 0.232, 0.4, 1.25)],
+    [[[360, 0], [575, 0], [630, 640], [130, 640]], g("../../scripts/bahan-banner/kingshot-raja.webp", "Kingshot", 0.218, 0.435, 1.75)],
     [[[575, 0], [900, 0], [760, 380], [630, 640]], g(gl + "toilet-tower-defense.webp", "Toilet Tower Defense", 0.62, 0.45)],
     [[[760, 380], [1010, 640], [630, 640]], g(k + "sxs-1200.webp", "Sword x Staff", 0.518, 0.4, 2)],
     [[[900, 0], [1330, 0], [1230, 270], [1010, 640], [760, 380]], g(k + "grimwilds.webp", "Grimwilds", 0.58, 0.38), LIME],
