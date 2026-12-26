@@ -203,7 +203,7 @@ test("Grimwilds: angka di Panduan sama di dua bahasa, termasuk perubahan Christm
   assert.equal(c.update[0].kode[0], "25KLIKES", "entri tulisan terakhir sebelum Christmas Update, yang diringkas otomatis");
   // Satu bagian build per class, dan tiap build bilang apa yang berubah sesudah ditulis.
   const build = c.angka.filter((t) => / build\b/.test(t.judul.en) && !/^Most/.test(t.judul.en));
-  assert.deepEqual(build.map((t) => t.judul.en.split(" build")[0]), ["Rogue", "Mistwalker", "Berserker", "Paladin", "Ranger", "Stormslinger", "Wizard", "Soulwarden", "Priest", "Bard", "Brawler", "Devourer"]);
+  assert.deepEqual(build.map((t) => t.judul.en.split(" build")[0]), ["Warrior", "Rogue", "Mistwalker", "Berserker", "Paladin", "Ranger", "Stormslinger", "Wizard", "Soulwarden", "Priest", "Bard", "Brawler", "Devourer"]);
   for (const t of build) assert.deepEqual(t.baris.filter((b) => b.nama.en === "Since the Christmas Update" || b.nama.en === "Race").length, 2, t.judul.en);
   assert.match(baris("Stormslinger build", "Since the Christmas Update").en, /half mana/);
   const stat = c.angka.find((t) => t.judul.en === "Recommended stats for each class").baris.map((b) => b.nama);
@@ -230,7 +230,7 @@ test("Butir, langkah, dan gambar di Panduan: lengkap di dua bahasa, dan filenya 
       gambar++;
     }
   }
-  assert.ok(gambar > 140, String(gambar));
+  assert.ok(gambar > 220, String(gambar));
   assert.ok(Object.fromEntries(semuaCatatan()).grimwilds.kreditGambar.en.includes("Goated Industries"));
 });
 

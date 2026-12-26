@@ -8,14 +8,21 @@
 // pesan di 12 utas #builds (19-26 Des) beserta gambarnya; ada di grimwilds-*.mjs. Rogue, Paladin, Ranger, dan
 // Priest menyusul dari ekspor kedua (39.471 pesan di 22 utas, 25 Nov-26 Des), yang juga membetulkan urutan stat
 // Stormslinger dan masa berlaku oath di Shrine of Oaths.
+// 26 Des 2026 (siang UTC): Warrior jadi class ke-13, dan semua class lain diperbarui dari ekspor ketiga (41.312 pesan
+// di 41 utas, sampai 26 Des), termasuk panduan solo Dread 84 milik SecLiQ. Satu modul per class.
+import { bard } from "./grimwilds-bard.mjs";
+import { berserker } from "./grimwilds-berserker.mjs";
 import { brawler, devourer } from "./grimwilds-devourer.mjs";
+import { mistwalker } from "./grimwilds-mistwalker.mjs";
 import { paladin } from "./grimwilds-paladin.mjs";
 import { priest } from "./grimwilds-priest.mjs";
 import { ranger } from "./grimwilds-ranger.mjs";
+import { wyrmkin } from "./grimwilds-ras.mjs";
 import { rogue } from "./grimwilds-rogue.mjs";
 import { soulwarden } from "./grimwilds-soulwarden.mjs";
-import { mistwalker, stormslinger } from "./grimwilds-stormslinger.mjs";
-import { bard, belanja, berserker, boss, subclass, wizard } from "./grimwilds-wizard.mjs";
+import { stormslinger } from "./grimwilds-stormslinger.mjs";
+import { warrior } from "./grimwilds-warrior.mjs";
+import { belanja, boss, subclass, wizard } from "./grimwilds-wizard.mjs";
 
 export default {
   // Halaman /update/ dan /panduan/ (lib/halaman-game.mjs).
@@ -26,11 +33,11 @@ export default {
       en: "Grimwilds updates from the test phase until now: the new class, reworked bosses, balance changes and codes. Summarised from the official announcements.",
     },
     panduan: {
-      id: "Build lengkap 12 class dengan gambar skill tree, boon, gear, dan urutan skill, plus tips boss dan cara buka subclass.",
-      en: "Full builds for 12 classes with skill tree screenshots, boons, gear and skill orders, plus boss tips and subclass unlocks.",
+      id: "Build lengkap 13 class dengan gambar skill tree, boon, gear, dan urutan skill, plus tips boss dan cara buka subclass.",
+      en: "Full builds for 13 classes with skill tree screenshots, boons, gear and skill orders, plus boss tips and subclass unlocks.",
     },
   },
-  diperbarui: "2026-12-26T05:41:00Z",
+  diperbarui: "2026-12-26T06:17:00Z",
   kreditGambar: {
     id: "Screenshot di halaman ini diambil pemain dan dibagikan di Discord resmi Grimwilds. Gambar gamenya milik Goated Industries. Ketuk gambar untuk ukuran penuh.",
     en: "The screenshots on this page were taken by players and shared on the official Grimwilds Discord. The game art belongs to Goated Industries. Tap a picture to see it at full size.",
@@ -78,20 +85,22 @@ export default {
         en: "The short version, from player builds in the official Discord's builds channel. The full build for each class is below, with the author named. A 2:1 ratio means two points in the first stat for every point in the second. Since 16 December, Con above 20 adds less health, and some of these builds are older than that.",
       },
       baris: [
+        { nama: "Warrior", id: "9-12 Con dulu, lalu 2:1 Str dan Con. Mulai Dread 60, 1:1.", en: "9 to 12 Con first, then 2:1 Str and Con. From Dread 60, 1:1." },
         { nama: "Rogue", id: "10 Dex, lalu 2:1 Str dan Con sampai 120-130 HP, sisanya Str.", en: "10 Dex, then 2:1 Str and Con until 120 to 130 HP, the rest into Str." },
-        { nama: "Mistwalker", id: "Kitsune: 20 Con, 20 Str, sisanya Con. Hellsworn: 15 Con, 20 Str, Con sampai 24-39, sisanya Str.", en: "Kitsune: 20 Con, 20 Str, the rest into Con. Hellsworn: 15 Con, 20 Str, Con to 24-39, the rest into Str." },
-        { nama: "Berserker", id: "Solo 2:1 atau 3:1 Con dan Str. Party dengan Priest atau Paladin, hampir semuanya Str.", en: "Solo 2:1 or 3:1 Con and Str. In a party with a Priest or Paladin, almost everything into Str." },
-        { nama: "Paladin", id: "Tank 10 Faith, sisanya Con. DPS solo 10 Str, 10 Faith, sisanya Con, atau sekitar 18 Faith, 20 Con, 25 Str.", en: "Tank 10 Faith, the rest into Con. Solo DPS 10 Str, 10 Faith, the rest into Con, or about 18 Faith, 20 Con and 25 Str." },
-        { nama: "Ranger", id: "1:1 Str dan Con sampai 8-13 Con, lalu 2:1. Berhenti di sekitar 15-22 Con. Jangan isi Dex.", en: "1:1 Str and Con until 8 to 13 Con, then 2:1. Stop at about 15 to 22 Con. No Dex." },
-        { nama: "Stormslinger", id: "10 Dex, lalu 2:1 Con dan Str sampai 18-20 Con, sisanya Str. Di party boleh 2:1 Str dan Con.", en: "10 Dex, then 2:1 Con and Str until 18 to 20 Con, the rest into Str. In a party, 2:1 Str and Con also works." },
+        { nama: "Mistwalker", id: "Solo 20 Con, lalu 2:1 Con dan Str. Untuk damage atau party 6-10 Dex, lalu 2:1 Str dan Con.", en: "Solo 20 Con, then 2:1 Con and Str. For damage or a party 6 to 10 Dex, then 2:1 Str and Con." },
+        { nama: "Berserker", id: "Solo 2:1 Str dan Con di hutan, lalu semuanya Con di Hollow. Party dengan Priest atau Paladin, 10:1 Str dan Con.", en: "Solo 2:1 Str and Con in the forest, then everything into Con in the Hollow. In a party with a Priest or Paladin, 10:1 Str and Con." },
+        { nama: "Paladin", id: "Tank 10 Faith dengan Priest atau 15 tanpa Priest, sisanya Con. DPS solo di Dread tinggi: 35 Con, lalu Faith.", en: "Tank 10 Faith with a Priest or 15 without one, the rest into Con. Solo DPS at high Dread: 35 Con, then Faith." },
+        { nama: "Ranger", id: "Party 2:1 Str dan Con, solo 2:1 Con dan Str. Jangan isi Dex.", en: "In a party 2:1 Str and Con, solo 2:1 Con and Str. No Dex." },
+        { nama: "Stormslinger", id: "Fisik: 10 Dex, lalu 2:1 Con dan Str sampai 18-20 Con, sisanya Str. Hybrid: 10 Dex, lalu 3 Str, 1 Con, 2 Int, berulang.", en: "Physical: 10 Dex, then 2:1 Con and Str until 18 to 20 Con, the rest into Str. Hybrid: 10 Dex, then 3 Str, 1 Con, 2 Int, repeated." },
         { nama: "Wizard", id: "Int sampai 100 mana, 15 Con, 10 Dex, lalu 2:1 Int dan Con.", en: "Int until 100 mana, 15 Con, 10 Dex, then 2:1 Int and Con." },
         { nama: "Soulwarden", id: "2:1 Con dan Int sampai sekitar 30 Con, sisanya Int.", en: "2:1 Con and Int until about 30 Con, the rest into Int." },
-        { nama: "Priest", id: "Healer 19-20 Faith, lalu 20 Con, sisanya Con. DPS 2:1 Con dan Faith, lalu hanya Faith.", en: "Healer 19 to 20 Faith, then 20 Con, the rest into Con. DPS 2:1 Con and Faith, then only Faith." },
-        { nama: "Bard", id: "Con dan Int seimbang, 1:1.", en: "Con and Int evenly, 1:1." },
+        { nama: "Priest", id: "Healer 20 Faith, lalu 20 Con, sisanya Faith. DPS 9 atau 19 Con, lalu hanya Faith.", en: "Healer 20 Faith, then 20 Con, the rest into Faith. DPS 9 or 19 Con, then only Faith." },
+        { nama: "Bard", id: "Con dan Int seimbang, 1:1. Kejar 20 Int dulu.", en: "Con and Int evenly, 1:1. Reach 20 Int first." },
         { nama: "Brawler", id: "2:1 Str dan Con sampai sekitar 12 Con, sisanya Str. Solo 2:1 Con dan Str.", en: "2:1 Str and Con until about 12 Con, the rest into Str. Solo 2:1 Con and Str." },
         { nama: "Devourer", id: "Di hutan 2:1 Str dan Con, di Hollow 2:1 Con dan Str. Tanpa Faith.", en: "In the forest 2:1 Str and Con, in the Hollow 2:1 Con and Str. No Faith." },
       ],
     },
+    warrior,
     rogue,
     mistwalker,
     berserker,
@@ -106,13 +115,15 @@ export default {
     devourer,
     {
       judul: { id: "Ras yang paling sering disarankan", en: "Most recommended races" },
-      ket: { id: "Dihitung dari 22 build yang ditulis sebelum Christmas Update. Beberapa penulis bilang ras tidak terlalu berpengaruh sampai Dread tinggi.", en: "Counted across 22 builds written before the Christmas Update. Several authors say race matters little until high Dread." },
+      ket: { id: "Dihitung dari 22 build yang ditulis sebelum Christmas Update, ditambah saran dari utas yang lebih baru. Beberapa penulis bilang ras tidak terlalu berpengaruh sampai Dread tinggi.", en: "Counted across 22 builds written before the Christmas Update, plus advice from newer threads. Several authors say race matters little until high Dread." },
       baris: [
         { nama: "Kitsune", id: "11 build. Punya skill penyembuh dan pengurang damage, jadi cocok untuk hampir semua class. Tidak cocok untuk Soulwarden. Sejak Christmas Update, Moon Veil menyembuhkan 5% max HP dan tidak bisa diperkuat lagi.", en: "11 builds. It brings a heal and damage reduction, so it suits almost every class. It does not work with Soulwarden. Since the Christmas Update, Moon Veil heals 5% of max health and nothing can boost it anymore." },
-        { nama: "Hellsworn", id: "8 build, terutama untuk class penyerang: Berserker, Ranger, Rogue, dan Stormslinger.", en: "8 builds, mostly for attackers: Berserker, Ranger, Rogue and Stormslinger." },
-        { nama: "Runemend", id: "5 build. Varian Runeborn yang menyembuhkan, dipilih Priest, Paladin, dan Bard.", en: "5 builds. A healing Runeborn variant picked by Priest, Paladin and Bard." },
+        { nama: "Hellsworn", id: "8 build, terutama untuk class penyerang: Berserker, Ranger, Rogue, Stormslinger, dan Warrior.", en: "8 builds, mostly for attackers: Berserker, Ranger, Rogue, Stormslinger and Warrior." },
+        { nama: "Runemend", id: "5 build. Varian Runeborn yang menyembuhkan party 3% max HP dan membuat buff-mu 10% lebih kuat. Dipilih Priest, Paladin, dan Bard.", en: "5 builds. A Runeborn variant that heals the party for 3% of max health and makes your buffs 10% stronger. Picked by Priest, Paladin and Bard." },
         { nama: "Corvin", id: "5 build, untuk Rogue, Ranger, Mistwalker, dan Stormslinger. Varian Goose paling sering disebut.", en: "5 builds, for Rogue, Ranger, Mistwalker and Stormslinger. The Goose variant is named most." },
         { nama: "Cerythian", id: "4 build. Gem-nya mengurangi damage yang diterima, cocok untuk support dan tank.", en: "4 builds. Its gems reduce the damage you take, which suits supports and tanks." },
+        { nama: "Stoneborn, Runeward", id: "Dua pilihan untuk bertahan. Stoneborn menerima 10% damage lebih sedikit, bagus untuk Warrior sampai sekitar level 30. Runeward, varian Runeborn, memberi ward gratis untuk tank di Dread tinggi.", en: "Two defensive picks. Stoneborn takes 10% less damage and suits a Warrior until about level 30. Runeward, a Runeborn variant, gives a free ward to tanks at high Dread." },
+        ...wyrmkin,
       ],
     },
     {
@@ -208,10 +219,22 @@ export default {
   ],
   panduan: {
     ket: {
-      id: "Ditulis pemain di channel builds. Semuanya berbahasa Inggris, dan tautannya baru terbuka kalau kamu sudah bergabung di Discord resminya. Yang bertanggal November ditulis sebelum game rilis, dan selain tiga yang pertama semuanya lebih tua dari Christmas Update. Tiga yang terakhir video YouTube.",
-      en: "Written by players in the builds channel. The links only open once you have joined the official Discord. The ones dated November were written before the game launched, and apart from the first three, all of them are older than the Christmas Update. The last three are YouTube videos.",
+      id: "Ditulis pemain di channel builds. Semuanya berbahasa Inggris, dan tautannya baru terbuka kalau kamu sudah bergabung di Discord resminya. Yang bertanggal November ditulis sebelum game rilis, dan sebagian lain lebih tua dari Christmas Update (21 Desember). Tiga yang terakhir video YouTube.",
+      en: "Written by players in the builds channel. The links only open once you have joined the official Discord. The ones dated November were written before the game launched, and some of the others are older than the Christmas Update (21 December). The last three are YouTube videos.",
     },
     daftar: [
+      { nama: "Warrior: Whirlwind + Retribution", oleh: "SinonPFS", waktu: "2026-12", url: "https://discord.com/channels/1487106852025270385/1585017820604014662", id: "Warrior untuk Dread tinggi, dengan urutan skill tree bernomor", en: "Warrior for high Dread, with a numbered skill tree order" },
+      { nama: "Warrior Build", oleh: "mewtwo1690", waktu: "2026-12", url: "https://discord.com/channels/1487106852025270385/1583679668077469868", id: "Warrior Whirlwind untuk pemula, solo dan party", en: "Whirlwind Warrior for beginners, solo and in a party" },
+      { nama: "Beginner Mistwalker Guide", oleh: "DevNature", waktu: "2026-12", url: "https://discord.com/channels/1487106852025270385/1584146430459650109", id: "Mistwalker untuk pemula, dengan skill tree lengkap", en: "Mistwalker for beginners, with the full skill tree" },
+      { nama: "Stable Solo Mistwalker", oleh: "ari", waktu: "2026-12", url: "https://discord.com/channels/1487106852025270385/1585571738010394674", id: "Mistwalker solo yang mengutamakan Con, 24 Desember", en: "a solo Mistwalker that puts Con first, 24 December" },
+      { nama: "Mistwalker Build", oleh: "Didi", waktu: "2026-12", url: "https://discord.com/channels/1487106852025270385/1585204218996981885", id: "Mistwalker damage, 23 Desember", en: "a damage Mistwalker, 23 December" },
+      { nama: "Hybrid Stormslinger", oleh: "ire7687", waktu: "2026-12", url: "https://discord.com/channels/1487106852025270385/1584738419454640188", id: "Stormslinger yang mencampur damage fisik dan magic", en: "a Stormslinger that mixes physical and magic damage" },
+      { nama: "Paladin Solo Build", oleh: "SecLiQ", waktu: "2026-12", url: "https://discord.com/channels/1487106852025270385/1586200724310720636", id: "Paladin yang menamatkan Dread 84 sendirian", en: "a Paladin that cleared Dread 84 alone" },
+      { nama: "Paladin Horse Build", oleh: "WeRT_1080", waktu: "2026-12", url: "https://discord.com/channels/1487106852025270385/1584985732987224074", id: "Paladin campuran tank dan damage", en: "a Paladin that mixes tank and damage" },
+      { nama: "Arch Priest", oleh: "Creeper_Boy13th", waktu: "2026-12", url: "https://discord.com/channels/1487106852025270385/1585796320117924001", id: "Priest penyembuh yang juga melemahkan musuh", en: "a healing Priest that also weakens enemies" },
+      { nama: "Tanky Healing Priest", oleh: "0penromee", waktu: "2026-12", url: "https://discord.com/channels/1487106852025270385/1585635128929943623", id: "Priest penyembuh yang lebih tahan lama", en: "a sturdier healing Priest" },
+      { nama: "Paladin Tank", oleh: "Kyluvia", waktu: "2026-12", url: "https://discord.com/channels/1487106852025270385/1582281916361744384", id: "Paladin tank dengan Taunt dan heal", en: "a tank Paladin with Taunt and healing" },
+      { nama: "Solo Brawler vs Ember Eater", oleh: "ashergaming11", waktu: "2026-12", url: "https://discord.com/channels/1487106852025270385/1585910478645891192", id: "cara membuka Devourer tanpa bantuan", en: "how to unlock the Devourer without help" },
       { nama: "Laced Turkish Kebab Devourer", oleh: "R_ooya1", waktu: "2026-12", url: "https://discord.com/channels/1487106852025270385/1584903222256992348", id: "Devourer versi baru, dengan gambar skill tree tiap jalur", en: "the reworked Devourer, with skill tree pictures for each path" },
       { nama: "To All Brawler Mains", oleh: "TheYgents", waktu: "2026-12", url: "https://discord.com/channels/1487106852025270385/1585137941179801651", id: "Brawler dengan urutan skill tree bernomor", en: "Brawler with a numbered skill tree order" },
       { nama: "For the Wanna Be Brawlers", oleh: "ashergaming11", waktu: "2026-12", url: "https://discord.com/channels/1487106852025270385/1584852062791802880", id: "Brawler untuk pemula, sampai membuka Devourer", en: "Brawler for beginners, up to unlocking the Devourer" },

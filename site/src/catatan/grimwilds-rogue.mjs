@@ -80,6 +80,24 @@ export const rogue = {
       ],
     },
     {
+      nama: t("Coiled lain: Backstab 14.000", "Another Coiled tree: a 14,000 Backstab"),
+      id: "Pemain ini mencatat Backstab 14.021 tanggal 24 Desember, naik dari 7.159 empat hari sebelumnya. Untuk angka itu dia butuh persiapan dan seorang Bard di party. Dia tidak menjelaskan alasannya, jadi pakai ini sebagai pembanding.",
+      en: "This player recorded a 14,021 Backstab on 24 December, up from 7,159 four days earlier. That number took preparation and a Bard in the party. They didn't explain the reasons, so use this as a comparison.",
+      butir: {
+        id: [
+          "Tree: cabang Ambush, keystone Coiled Strike, lalu Lacerate dan Hemorrhage sampai kedua ujungnya. Tanpa Bloodscent dan Wayfarer.",
+          "Oath yang berbeda dari urutan di atas: Oath of the Crimson Tally di VIII dan Oath of the Executioner di IX.",
+          "Pemain Coiled lain, yang menamatkan Dread 70, bilang build ini di Dread tinggi butuh Deep Sheath, One More for the Road, Gloomblade, Bleedout, dan heirloom Surgeon's Roll. Tujuannya melempar Fan of Blades penuh dari Stealth di tiap turn.",
+        ],
+        en: [
+          "Tree: the Ambush branch, the Coiled Strike keystone, then Lacerate and both ends of Hemorrhage. No Bloodscent and no Wayfarer.",
+          "Oaths that differ from the order above: Oath of the Crimson Tally at VIII and Oath of the Executioner at IX.",
+          "Another Coiled player, who cleared Dread 70, says that at high Dread the build needs Deep Sheath, One More for the Road, Gloomblade, Bleedout and the Surgeon's Roll heirloom. The aim is a full Fan of Blades from Stealth every turn.",
+        ],
+      },
+      foto: [g("rogue-tree-coiled-14k", "Skill tree Coiled dari pemain dengan Backstab 14.021", "The Coiled tree of the player with the 14,021 Backstab", true)],
+    },
+    {
       nama: t("Skill tree Floodgate", "Floodgate skill tree"),
       id: "Ambil keystone Floodgate di tengah secepatnya, kira-kira sesudah 15 poin di jalur merah. Sisanya ikuti nomor di gambar. Versi penuh di gambar ini butuh 44 poin, yang tercapai di level 41.",
       en: "Take the Floodgate keystone in the middle as soon as you can, after about 15 points in the red path. For the rest, follow the numbers in the picture. The full version shown here needs 44 points, which you reach at level 41.",
@@ -185,7 +203,7 @@ export const rogue = {
       en: "Deep Sheath comes first, and nobody disputes it. Players in the thread call a run without Deep Sheath a dead run.",
       butir: {
         id: [
-          "Legendary: Deep Sheath, lalu One More for the Road (Backstab gratis sesudah lemparan 5 pisau).",
+          "Legendary: Deep Sheath, lalu One More for the Road (Backstab gratis sesudah lemparan 5 pisau). Backstab gratis ini memakai damage dasarnya saja, tanpa bonus Backstab-mu, kata seorang pemain.",
           "Relic: Gloomblade untuk Floodgate, Sunless Step untuk dua build (Stealth cuma 5 mana dan menambah 2 Bleed).",
           "Rare: Drain Touch untuk lifesteal, Second Shadow, Killing Edge, Crimson Fan, Open Wound, dan Opportunist.",
           "Common: Razor Kiss sampai penuh di Floodgate, Wicked Edge di dua build. Wicked Edge dan True Strike rank 2 juga membuka Killing Edge.",
@@ -193,7 +211,7 @@ export const rogue = {
           "Boon Fan of Blades baru muncul sesudah kamu punya skill-nya di level 6. Gloomblade dan Sunless Step butuh Rogue level 25.",
         ],
         en: [
-          "Legendary: Deep Sheath, then One More for the Road (a free Backstab after a 5-knife throw).",
+          "Legendary: Deep Sheath, then One More for the Road (a free Backstab after a 5-knife throw). One player says this free Backstab only uses its base damage, without your Backstab bonuses.",
           "Relic: Gloomblade for Floodgate, Sunless Step for both builds (Stealth costs only 5 mana and adds 2 Bleed).",
           "Rare: Drain Touch for lifesteal, Second Shadow, Killing Edge, Crimson Fan, Open Wound and Opportunist.",
           "Common: Razor Kiss to the maximum on Floodgate, Wicked Edge on both builds. Wicked Edge and True Strike at rank 2 also unlock Killing Edge.",
@@ -215,13 +233,13 @@ export const rogue = {
       langkah: {
         id: [
           "Tandai Deep Sheath di Deck of Fortune. Menandai Legendary butuh tier II.",
-          "Simpan burn dan reroll untuk draft boon dari boss, karena di sana Legendary jauh lebih sering muncul. Di hutan itu Rootmaw, Yeti, dan boss terakhir zone-nya. Di Hollow semua boss.",
+          "Simpan burn dan reroll untuk draft boon dari boss, karena di sana Legendary jauh lebih sering muncul. Di hutan itu boss gua tambang, Yeti, dan boss terakhir zone-nya. Di Hollow semua boss.",
           "Bakar tiap Legendary yang salah di draft itu. Dengan Ash Reading, gantinya minimal serarity.",
           "Kalau belum keluar, biarkan draft-nya terbuka sampai camp berikutnya, lalu pakai reroll dari Lectern.",
         ],
         en: [
           "Mark Deep Sheath at the Deck of Fortune. Marking Legendaries needs tier II.",
-          "Keep your burns and rerolls for boon drafts from bosses, where Legendaries show up far more often. In the forest those are Rootmaw, the Yeti and the zone's last boss. In the Hollow it is every boss.",
+          "Keep your burns and rerolls for boon drafts from bosses, where Legendaries show up far more often. In the forest those are the mine boss, the Yeti and the zone's last boss. In the Hollow it is every boss.",
           "Burn every wrong Legendary in that draft. With Ash Reading the replacement has at least the same rarity.",
           "If it still doesn't show up, leave the draft open until the next camp and use the Lectern's reroll.",
         ],

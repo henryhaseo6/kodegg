@@ -148,125 +148,6 @@ export const wizard = {
   ],
 };
 
-export const berserker = {
-  judul: t("Build Berserker", "Berserker build"),
-  ket: t(
-    "Class yang mengumpulkan Rage dari luka dan memukul makin keras. Dari panduan kapk77 dan M4NRR (Desember), diperbarui dengan utas Berserker 102 sampai 26 Desember, karena Christmas Update mengubah cara memainkannya.",
-    "The class that builds Rage from its wounds and hits harder and harder. From the guides by kapk77 and M4NRR (December), updated with the Berserker 102 thread until 26 December, because the Christmas Update changed how it is played.",
-  ),
-  baris: [
-    { nama: t("Solo atau party", "Solo or party"), id: "Sejak Rage terkumpul lebih lambat, kebanyakan pemain memakainya untuk solo atau berdua dengan Priest. Dread 70 dan 80 sudah ditamatkan solo. Di party besar, pertarungan sering selesai sebelum Rage-mu penuh.", en: "Now that Rage builds more slowly, most people play it solo or as a duo with a Priest. Dread 70 and 80 have been cleared solo. In big parties, fights often end before your Rage is full." },
-    { nama: t("Ras", "Race"), id: "Hellsworn. kapk77 menyebutnya wajib. Kitsune memukul lebih lemah tapi bisa menghapus debuff.", en: "Hellsworn. kapk77 calls it a requirement. Kitsune hits softer but can clear debuffs." },
-    {
-      nama: t("Stat", "Stats"),
-      id: "Ini bagian yang paling banyak diperdebatkan di utasnya.",
-      en: "This is the most debated part of the thread.",
-      butir: {
-        id: [
-          "Solo: 2 atau 3 Con untuk setiap 1 Str, supaya lifesteal sempat bekerja. (kapk77)",
-          "Party dengan Priest atau Paladin: hampir semuanya Str, sekitar 10 Str untuk 1 Con. Ini saran terbaru, 24-25 Desember.",
-          "Party tanpa penyembuh: 2 Con untuk setiap 1 Str, target di atas 170 HP.",
-        ],
-        en: [
-          "Solo: 2 or 3 Con for every 1 Str, so lifesteal has time to work. (kapk77)",
-          "Party with a Priest or Paladin: almost everything into Str, about 10 Str to 1 Con. This is the newest advice, 24 to 25 December.",
-          "Party without a healer: 2 Con for every 1 Str, aiming for more than 170 HP.",
-        ],
-      },
-    },
-    { nama: t("Urutan skill solo", "Solo skill order"), id: "Hew, lalu ulangi Reckless Slashes. Simpan Bloodthirst untuk keadaan darurat. Jangan mengejar Wrathfall waktu solo: utasnya menyebut itu kesalahan pertama pemain baru.", en: "Hew, then keep repeating Reckless Slashes. Save Bloodthirst for emergencies. Don't chase Wrathfall when solo: the thread calls that the first mistake new players make." },
-    { nama: t("Urutan skill party", "Party skill order"), id: "Kumpulkan Rage dan tutup dengan Wrathfall. Biasanya butuh 5-6 ronde. Boon yang memberi 30 Rage di awal pertarungan mempercepatnya.", en: "Build Rage and finish with Wrathfall. It usually takes 5 to 6 rounds. A boon that gives 30 Rage at the start of a fight speeds that up." },
-    {
-      nama: "Skill tree",
-      id: "Kejar node besarnya dulu: tambahan 50 Rage di tengah atas, batas Rage, lalu cabang Reckless. Upgrade Reckless Slashes adalah lompatan damage yang paling terasa. Penuhi upgrade Rupture, dan kurangi poin di Bloodthirst.",
-      en: "Go for the big nodes first: the extra 50 Rage at the top middle, the Rage cap, then the Reckless branch. The Reckless Slashes upgrade is the damage jump you will notice most. Max the Rupture upgrades, and take points out of Bloodthirst.",
-      foto: [g("berserker-faultline", "Node Faultline di cabang Quake", "The Faultline node on the Quake branch")],
-    },
-    { nama: t("Gear awal", "Early gear"), id: "Set Bloodsworn dan pedang apa pun dengan base damage 13 ke atas. Tambah satu anting Alphafang dan satu Nightshade, Hunter's Tooth, Packleader's Cloak, Orehide Girdle, sepatu Delver, dan Ruby atau Emerald Ring. (kapk77)", en: "Bloodsworn set and any sword with 13 or more base damage. Add one Alphafang and one Nightshade earring, Hunter's Tooth, Packleader's Cloak, Orehide Girdle, Delver boots, and Ruby or Emerald Rings. (kapk77)" },
-    { nama: t("Gear akhir", "Late gear"), id: "Set Veinheart dengan Heartsplitter, atau Hoardcleaver kalau dapat (kapk77). Pilihan yang lebih baru di utasnya: Alpha's Chest yang menahan satu pukulan, jubah dan mahkota Goblin yang memberi Rage waktu kamu dipukul, Hollowheart Charm, dan sabuk Plunderer's Purse atau Orehide Girdle.", en: "Veinheart set with Heartsplitter, or Hoardcleaver if you find it (kapk77). Newer picks in the thread: Alpha's Chest, which absorbs a hit, the Goblin cape and crown, which give Rage when you are hit, Hollowheart Charm, and Plunderer's Purse or Orehide Girdle as the belt.",
-      foto: [g("alphas-chest", "Alpha's Chest dengan efek Shadow Pack", "Alpha's Chest with its Shadow Pack effect")] },
-    { nama: t("Boon", "Boons"), id: "Boundless Rage, Red Mist, dan Hardened ada di dua panduannya. kapk77 menambah World Breaker. M4NRR menambah Bloodstorm, Twin Fates, Death from Above, Wicked Edge, Warmed Up, dan relic Held Fast, Rootpulse, serta Wildgrowth.", en: "Boundless Rage, Red Mist and Hardened are in both guides. kapk77 adds World Breaker. M4NRR adds Bloodstorm, Twin Fates, Death from Above, Wicked Edge, Warmed Up, and the relics Held Fast, Rootpulse and Wildgrowth." },
-    {
-      nama: "Heirloom",
-      id: "Hrolf's Torc (level 18, 600 Rune) paling disukai sekarang: di 50 Rage ke atas, Reckless Slashes dan Earthsplitter tidak memakai mana. Bearsark War-Horn dulu andalan party, tapi sudah dilemahkan.",
-      en: "Hrolf's Torc (level 18, 600 Runes) is the current favourite: at 50 or more Rage, Reckless Slashes and Earthsplitter cost no mana. Bearsark War-Horn used to be the party pick, but it has been weakened.",
-      foto: [g("berserker-heirlooms", "Tiga heirloom Berserker sesudah Christmas Update", "The three Berserker heirlooms after the Christmas Update", true)],
-    },
-    { nama: "Oath", id: "Di Shrine of Oaths, dahulukan Oath of Apothecary, lalu Tithe. Waktu memilih vow untuk menaikkan Dread, hindari yang menambah damage musuh, dan lepas Bloodscent.", en: "At the Shrine of Oaths, take the Oath of Apothecary first, then Tithe. When choosing vows to raise your Dread, avoid the ones that add enemy damage, and drop Bloodscent." },
-    { nama: "Dread Relic", id: "Vow Ring atau Crown of Thorns (M4NRR). Dua-duanya dilemahkan di Christmas Update.", en: "Vow Ring or Crown of Thorns (M4NRR). Both were weakened in the Christmas Update." },
-    { nama: t("Boss yang layak dilawan", "Bosses worth fighting"), id: "Peanut dan Ironsnout, karena drop-nya cocok untuk Berserker. Rootwarren juga disarankan. Boss Waystation punya HP kecil, jadi habisi waktu HP-mu masih penuh.", en: "Peanut and Ironsnout, because their drops suit the Berserker. Rootwarren is recommended too. The Waystation boss has little health, so take it on while you are at full health." },
-    { nama: t("Sejak Christmas Update", "Since the Christmas Update"), id: "Rage terkumpul 25% lebih lambat. Bearsark War-Horn: damage teman +10% → +5%, dan cuma pukulan pertama tiap teman di setiap ronde yang memberi Rage. Sejak hotfix 22 Desember, tebasan sisa Reckless Slashes dihitung sebagai pukulan sungguhan.", en: "Rage builds 25% slower. Bearsark War-Horn: ally damage +10% → +5%, and only each ally's first hit each round gives Rage. Since the 22 December hotfix, Reckless Slashes' leftover slashes count as real hits." },
-  ],
-};
-
-export const bard = {
-  judul: t("Build Bard", "Bard build"),
-  ket: t(
-    "Class support yang masuk 16 Desember. Dari panduan ire7687 di hari yang sama, diperbarui dengan utasnya sampai 26 Desember, karena sejak Christmas Update sebagian besar lagunya bisa mengenai seluruh tim.",
-    "The support class added on 16 December. From ire7687's guide of the same day, updated with its thread until 26 December, because since the Christmas Update most of its songs can reach the whole team.",
-  ),
-  baris: [
-    { nama: t("Cara kerjanya", "How it works"), id: "Bard menguatkan teman, bukan menyerang sendiri. Kamu berpindah antara Lute, Drums, dan Flute, dan setiap alat punya skill sendiri. Nilainya tergantung teman yang memakai buff-mu tepat waktu.", en: "The Bard strengthens allies and does little damage itself. You switch between Lute, Drums and Flute, and each instrument has its own skills. Its value depends on teammates using your buffs in time." },
-    { nama: t("Tim", "Team"), id: "Jangan jadi satu-satunya support. Paladin adalah pasangan terbaik. Rogue dan class dengan damage bertahap, seperti Devourer, paling merasakan Echoing Affliction.", en: "Don't be the only support. Paladin is the best partner. Rogues and damage-over-time classes, such as the Devourer, get the most out of Echoing Affliction." },
-    { nama: t("Ras", "Race"), id: "Runemend, lalu Kitsune atau Cerythian. Runemend menghapus debuff, menyembuhkan teman 4% max HP, dan membuat buff-mu bertahan 1 turn lebih lama.", en: "Runemend, then Kitsune or Cerythian. Runemend clears debuffs, heals allies for 4% of max health, and makes your buffs last 1 turn longer." },
-    { nama: t("Stat", "Stats"), id: "Con dan Int seimbang, 1:1 (ire7687). Ada juga yang memakai 1 Con untuk setiap 2 Int supaya buff-nya lebih kuat. Con lebih banyak berarti ward lebih besar.", en: "Con and Int evenly, 1:1 (ire7687). Some players use 1 Con for every 2 Int to get stronger buffs. More Con means bigger wards." },
-    {
-      nama: t("Siapa diberi apa", "Who gets what"),
-      id: "Tidak ada urutan pasti, jadi pilih skill berdasarkan siapa yang butuh:",
-      en: "There is no fixed order, so choose skills by who needs them:",
-      butir: {
-        id: [
-          "Echoing Chord: penyerang dengan pukulan terbesar. Pukulan berikutnya terulang.",
-          "Iron Sonata: tank.",
-          "Protective Echo: teman yang sedang diincar.",
-          "Fracturing Chorus: target utama musuh.",
-          "Echoing Affliction: kalau ada teman yang memakai damage bertahap.",
-          "Rising Anthem: seluruh tim, terutama saat ult.",
-        ],
-        en: [
-          "Echoing Chord: the attacker with the biggest hit. Their next hit repeats.",
-          "Iron Sonata: the tank.",
-          "Protective Echo: whoever is being targeted.",
-          "Fracturing Chorus: the main enemy target.",
-          "Echoing Affliction: when a teammate uses damage over time.",
-          "Rising Anthem: the whole team, especially during your ult.",
-        ],
-      },
-      foto: [
-        g("bard-echoing-chord", "Tooltip Echoing Chord", "Echoing Chord tooltip"),
-        g("bard-long-echo", "Node Long Echo di skill tree", "The Long Echo node in the skill tree"),
-      ],
-    },
-    {
-      nama: t("Memilih beberapa teman sekaligus", "Targeting several allies at once"),
-      id: "Banyak yang bingung dengan tombolnya:",
-      en: "The controls confuse many players:",
-      langkah: { id: ["Pilih skill-nya.", "Klik bar HP teman satu per satu, bukan karakternya.", "Klik dua kali bar teman terakhir untuk menjalankan skill."], en: ["Pick the skill.", "Click your allies' health bars one by one, not their characters.", "Double-click the last ally's bar to cast the skill."] },
-    },
-    { nama: t("Ult di awal", "Reaching your ult"), id: "Harmonic Convergence butuh 8 stack yang terkumpul dari memainkan skill, atau 6 dengan Legendary Magnum Opus. Contoh dari utasnya: 2 dari Lute, 4 dari Drums, 2 dari Flute. Node yang memberi 2 stack untuk skill pertama tiap alat mempercepatnya.", en: "Harmonic Convergence needs 8 stacks, which you build by playing skills, or 6 with the Magnum Opus Legendary. An example from the thread: 2 from the Lute, 4 from the Drums, 2 from the Flute. The node that gives 2 stacks for the first skill on each instrument speeds this up." },
-    {
-      nama: t("Boon", "Boons"),
-      id: "Semua Legendary dan relic khusus Bard. Encore dan Legendary Iron Sonata paling berharga di awal, dan Spendthrift menjaga mana tetap penuh. Sisanya max HP, initiative, dan mana.",
-      en: "Every Legendary and relic made for Bard. Encore and the Iron Sonata Legendary are worth the most early on, and Spendthrift keeps your mana full. For the rest, max HP, initiative and mana.",
-      foto: [g("bard-chorus-line", "Legendary Chorus Line", "The Chorus Line Legendary")],
-    },
-    {
-      nama: "Oath",
-      id: "Oath V (Dread 25): Refrain memberimu ward 2% max HP setiap memainkan skill, Fanfare membuat buff bertahan 1 turn lebih lama. Oath VII (Dread 40): Bastion memperkuat ward 10%, Herald membuat Echoing Chord mengulang 2 pukulan.",
-      en: "Oath V (Dread 25): Refrain wards you for 2% of max health whenever you play a skill, Fanfare makes buffs last 1 turn longer. Oath VII (Dread 40): Bastion makes wards 10% stronger, Herald lets Echoing Chord repeat 2 hits.",
-      foto: [
-        g("bard-oath-5", "Pilihan Oath V: Refrain atau Fanfare", "Oath V choices: Refrain or Fanfare"),
-        g("bard-oath-7", "Pilihan Oath VII: Bastion atau Herald", "Oath VII choices: Bastion or Herald"),
-      ],
-    },
-    { nama: "Gear", id: "Lute apa pun, lalu Heartwood Ensemble di Hollow. Set Hearthsong atau Deepsong, tapi utamakan Glowreed. Iron Studs atau Veinglass, Deepvein Pendant atau Mother's Fang, Toll Stone, dan Deepvein Ring dengan satu Twinroot Ring. Punggungnya Peanut's Pelt atau Bone Ward. (ire7687)", en: "Any lute, then the Heartwood Ensemble in the Hollow. Hearthsong or Deepsong set, but go for Glowreed first. Iron Studs or Veinglass, Deepvein Pendant or Mother's Fang, the Toll Stone, and Deepvein Rings with one Twinroot Ring. Peanut's Pelt or Bone Ward on the back. (ire7687)" },
-    { nama: "Heirloom", id: "Tuning Fork, yang pertama. (ire7687)", en: "Tuning Fork, the first one. (ire7687)" },
-    { nama: t("Batas yang perlu diketahui", "Limits to know about"), id: "Ward menahan paling banyak 35% max HP. Damage resist dari Iron Sonata makin sedikit nilainya di atas 33% dan tidak pernah mencapai 50%, jadi jangan menumpuk semuanya di satu orang.", en: "A ward holds at most 35% of max health. Damage resist from Iron Sonata counts for less past 33% and never reaches 50%, so don't pile everything onto one person." },
-    { nama: "Solo", id: "Hampir tidak bisa, kecuali di Dread rendah. Class ini baru terasa enak sekitar segel kedua atau ketiga, waktu ward-mu melompat ke teman lain.", en: "Barely possible, except at low Dread. The class starts to feel good around the second or third seal, when your wards bounce to another ally." },
-    { nama: t("Sejak Christmas Update", "Since the Christmas Update"), id: "Rising Anthem, Protective Echo, Iron Sonata, dan Echoing Affliction bisa mengenai beberapa target, masing-masing dengan biaya mana penuh. Echoing Chord tetap untuk satu teman.", en: "Rising Anthem, Protective Echo, Iron Sonata and Echoing Affliction can hit several targets, each at the full mana cost. Echoing Chord still targets one ally." },
-  ],
-};
-
 /** Berlaku untuk semua class. */
 export const boss = {
   judul: t("Tips tiap boss dari pemain", "Boss tips from players"),
@@ -274,7 +155,7 @@ export const boss = {
   baris: [
     { nama: "Sable", id: "Boss burung gagak di zone pertama. Tiap ronde dia mengumumkan satu larangan di tengah layar. No Guarding: jangan Guard di ronde itu. Kneel: jangan menyerang dia di giliranmu. No Healing: jangan pakai skill atau item penyembuh, sedangkan lifesteal dan pasif aman. Kalau dilanggar, mahkotanya memukulmu.", en: "The raven boss of the first zone. Each round he announces one rule in the middle of the screen. No Guarding: don't Guard this round. Kneel: don't attack him on your turn. No Healing: don't use a healing skill or item, while lifesteal and passives are safe. Break the rule and the crown strikes you." },
     { nama: "Oriel", id: "Serangan areanya sering menghabisi summon Soulwarden dan pemain dengan HP kecil. Paladin paling mudah mengalahkannya.", en: "Area attacks that often wipe out a Soulwarden's summons and anyone with little health. A Paladin has the easiest time in this fight." },
-    { nama: t("Gua tambang (Rootmaw dan Ironsnout)", "The mine cave (Rootmaw and Ironsnout)"), id: "Sumber Orehide Girdle, sabuk dengan lifesteal. Rootmaw membuka pertarungan dengan Daze yang memotong dodge dan block, dan banyak run solo berakhir di sini. Datang sesudah setengah gear-mu jadi. Kalau dia menangkapmu di dalam gua, dia menyerang lebih dulu. Waktu lift mau berangkat, kamu punya 45 detik untuk kembali.", en: "The source of the Orehide Girdle, a belt with lifesteal. Rootmaw opens with a Daze that cuts dodge and block, and many solo runs end here. Come once half your gear is done. If it catches you inside the cave, it attacks first. When the lift is about to leave, you have 45 seconds to get back." },
+    { nama: t("Gua tambang (Ironsnout's Mine)", "The mine cave (Ironsnout's Mine)"), id: "Sejak 21 Desember gua ini punya peta dan boss baru, Ironsnout, menggantikan Rootmaw. Dari sini datang Orehide Girdle, sabuk dengan lifesteal, dan bahan Emerald Ring. Banyak run solo berakhir di sini karena pemain datang terlalu cepat, jadi tunggu sampai setengah gear-mu jadi. Waktu lift mau berangkat, kamu punya 45 detik untuk kembali.", en: "Since 21 December this cave has a new map and a new boss, Ironsnout, in place of Rootmaw. It gives the Orehide Girdle, a belt with lifesteal, and the material for Emerald Rings. Many solo runs end here because players come too early, so wait until half your gear is done. When the lift is about to leave, you have 45 seconds to get back." },
     { nama: "Murkwyrm, Thorn Garden, Hexmaw", id: "Tiga yang paling sering disarankan untuk dilewati kalau kamu tidak butuh drop-nya. Pertarungan Hexmaw sangat lama tanpa serangan area.", en: "The three that players most often tell you to skip unless you need the drop. The Hexmaw fight drags on if you have no area attacks." },
     {
       nama: "Undercoil",
@@ -325,18 +206,20 @@ export const belanja = {
     { nama: t("Membakar boon", "Burning boons"), id: "Cabang Wayfarer di skill tree punya Ash Reading: kamu bisa membakar satu boon supaya diganti yang lain, kadang dengan tingkat lebih tinggi. Berguna untuk membuang boon yang tidak cocok dengan class-mu.", en: "The Wayfarer branch of the skill tree has Ash Reading: burn a boon and another takes its place, sometimes of a higher rarity. It is a good way to get rid of boons that don't suit your class." },
     {
       nama: "Shrine of Oaths",
-      id: "Oath di sini berlaku sampai run selesai, kata seorang pemain Stormslinger, dan selalu punya harga. Boleh juga tidak memilih apa pun.",
-      en: "Oaths here last for the whole run, says one Stormslinger player, and always have a price. You can also choose none.",
+      id: "Waktu camp dibongkar, party memilih satu dari tiga oath. Oath itu berlaku sampai camp berikutnya, lalu kamu memilih lagi. Semuanya punya harga, dan kamu boleh tidak memilih apa pun.",
+      en: "When you break camp, your party votes on one of three oaths. It holds until the next camp, and then you choose again. Each one has a price, and you may choose none.",
       butir: {
         id: [
           "Paling serbaguna: Oath of Apothecary. Minum potion tidak memakan turn.",
-          "Untuk damage: Oath of the Hollow Crown. Musuh terkuat menerima 30% damage lebih, tapi juga memukul lebih keras.",
+          "Untuk damage: Oath of the Hollow Crown (350 Rune). Musuh dengan HP terbanyak menerima 30% damage lebih, tapi memukul 25% lebih keras.",
+          "Untuk damage dan lifesteal: Oath of the Tithe. Bayar 6% HP sebelum langkahmu untuk satu Mark. Tiap Mark memberi 3% damage dan 1,5% lifesteal, paling banyak 3 Mark.",
           "Untuk class yang sering membunuh: Oath of the Reaper. Tiap kill menyembuhkan 12% HP, tapi boss menerima 12% damage lebih sedikit darimu.",
           "Untuk boss di Hollow: Giant-Slayer. Bonusnya sekarang +12%, turun dari +20%.",
         ],
         en: [
           "Most useful overall: Oath of Apothecary. Drinking a potion costs no turn.",
-          "For damage: Oath of the Hollow Crown. The strongest enemy takes 30% more damage, but also hits harder.",
+          "For damage: Oath of the Hollow Crown (350 Runes). The enemy with the most health takes 30% more damage, but hits 25% harder.",
+          "For damage and lifesteal: Oath of the Tithe. Pay 6% of your health before your move for one Mark. Each Mark gives 3% damage and 1.5% lifesteal, up to 3 Marks.",
           "For classes that kill often: Oath of the Reaper. Each kill heals 12% of your health, but bosses take 12% less damage from you.",
           "For the Hollow's bosses: Giant-Slayer. Its bonus is now +12%, down from +20%.",
         ],
@@ -354,12 +237,16 @@ export const belanja = {
           "Hindari: Sharpened Fangs karena menaikkan damage musuh, Deep Oath karena tidak menambah Dread, dan Waning Light.",
           "Pikir dulu: Swarming Wilds, Gilded Hunt, Bloodscent, Elder Wilds, Grimwood Fog, Stirred Depths.",
           "Deeper Woods diperdebatkan. Dia mengambilnya, tapi pemain lain menyebutnya kesalahan.",
+          "Pilihan ini berbeda per class. Berserker solo malah mengambil Waning Light dan melewati Thornhide II dan III, Picked Clean, serta Spoiled Supplies.",
+          "Bloodscent juga diperdebatkan. Seorang Stormslinger yang main solo di Dread 84 menyebutnya Dread yang murah, sedangkan Berserker solo menghindarinya.",
         ],
         en: [
           "Take: the Eclipse vows first, then Thornhide, Cold Embers, Picked Clean, No Respite, Spoiled Supplies, and every The Grimwood and The Hollow Below vow.",
           "Avoid: Sharpened Fangs because it raises enemy damage, Deep Oath because it adds no Dread, and Waning Light.",
           "Think first: Swarming Wilds, Gilded Hunt, Bloodscent, Elder Wilds, Grimwood Fog, Stirred Depths.",
           "Deeper Woods is disputed. This player takes it, but another calls that a mistake.",
+          "The best choice differs by class. Solo Berserkers take Waning Light and skip Thornhide II and III, Picked Clean and Spoiled Supplies.",
+          "Bloodscent is disputed too. A Stormslinger who plays solo at Dread 84 calls it cheap Dread, while solo Berserkers avoid it.",
         ],
       },
     },
@@ -371,7 +258,7 @@ export const subclass = {
   judul: t("Cara membuka subclass", "How to unlock the subclasses"),
   ket: t("Menurut pemain: naikkan class dasarnya ke level 25, beli quest-nya di toko Rune (1.000 Rune untuk Devourer dan Soulwarden), lalu kalahkan boss-nya dalam satu run Dread 25. Syarat ini dari pemain, bukan dari developer.", "According to players: get the base class to level 25, buy the quest in the Rune shop (1,000 Runes for the Devourer and Soulwarden), then beat its boss on a Dread 25 run. These requirements come from players, not from the developer."),
   baris: [
-    { nama: "Devourer (Brawler)", id: "Boss-nya Ember Eater, yang langsung membunuhmu kalau HP-mu di bawah 25%. Bawa Priest untuk menghapus Witchfire, simpan Slip Counter, dan pukul para thrall. Kumpulkan stack dengan pukulan biasa, lalu pakai Haymaker untuk damage besar.", en: "The boss is the Ember Eater, which kills you outright once you drop below 25% health. Bring a Priest to clear Witchfire, keep Slip Counter ready, and hit the thralls. Build stacks with your basic attack, then use Haymaker for the big damage." },
+    { nama: "Devourer (Brawler)", id: "Boss-nya Ember Eater, yang langsung membunuhmu kalau HP-mu di bawah 25%. Bawa Priest untuk menghapus Witchfire, simpan Slip Counter, dan pukul para thrall. Kumpulkan stack dengan pukulan biasa, lalu pakai Haymaker untuk damage besar. Cara mengalahkannya sendirian ada di bagian Brawler. Sesudah menang, akhiri run dengan benar supaya terhitung.", en: "The boss is the Ember Eater, which kills you outright once you drop below 25% health. Bring a Priest to clear Witchfire, keep Slip Counter ready, and hit the thralls. Build stacks with your basic attack, then use Haymaker for the big damage. The Brawler section explains how to beat it alone. After the win, end the run properly so it counts." },
     { nama: "Soulwarden (Wizard)", id: "Capai Hollow, lalu kalahkan Barrow King di Sunken Barrow. Titik itu tidak selalu muncul di peta. Pertarungannya termasuk mudah.", en: "Reach the Hollow, then beat the Barrow King at the Sunken Barrow. That stop does not always appear on the map. The fight itself is fairly easy." },
     {
       nama: "Stormslinger (Ranger)",
@@ -394,6 +281,8 @@ export const subclass = {
         ],
       },
     },
-    { nama: "Mistwalker (Rogue)", id: "Langkahnya tidak ditulis lengkap di utas mana pun. Ada video langkah demi langkahnya di daftar panduan di bawah.", en: "No thread writes the steps out in full. There is a step-by-step video in the guide list below." },
+    { nama: "Mistwalker (Rogue)", id: "Butuh Rogue level 25. Ujiannya ada di sebuah labirin. Tips dari pemain ada di akhir bagian Mistwalker, dan video langkah demi langkahnya di daftar panduan di bawah.", en: "You need a level 25 Rogue. The trial takes place in a maze. Players' tips are at the end of the Mistwalker section, and a step-by-step video is in the guide list below." },
+    { nama: "Paladin (Priest)", id: "Main sebagai Priest di Dread 25 atau lebih. Beri total 500 heal dan kumpulkan 10 kill dengan Condemn, lalu pertahankan kapel tersegel di Hollow dari Knell. Rinciannya di awal bagian Paladin.", en: "Play as a Priest on Dread 25 or higher. Give 500 healing in total and get 10 Condemn kills, then defend the sealed chapel in the Hollow from the Knell. The details are at the start of the Paladin section." },
+    { nama: "Berserker (Warrior)", id: "Butuh Warrior level 25, quest The Red Summons seharga 1.000 Rune, dan run di Dread 25 atau lebih. Ujiannya di Red Cairn, yang muncul sesudah camp kedua. Langkah lengkapnya di akhir bagian Berserker.", en: "You need a level 25 Warrior, The Red Summons quest for 1,000 Runes, and a run on Dread 25 or higher. The trial is at the Red Cairn, which appears after the second camp. The full steps are at the end of the Berserker section." },
   ],
 };
