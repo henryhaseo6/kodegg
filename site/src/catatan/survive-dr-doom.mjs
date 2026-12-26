@@ -27,7 +27,7 @@ export default {
   },
   gambarMilik: "Highlands St",
   gambarAsal: t("dari halaman dan event resminya di Roblox", "comes from its official Roblox page and events"),
-  diperbarui: "2026-12-25T09:43:00Z",
+  diperbarui: "2026-12-26T03:24:00Z",
   ringkas: t(
     "Survive Dr Doom adalah game bertahan hidup di Roblox dari Highlands St. Tiap ronde satu pemain menjadi Dr. Doom, dan yang lain harus bertahan sampai waktunya habis dengan class pahlawan dari spin. Gamenya dibuat 6 November 2026 dan sudah dikunjungi lebih dari 2,3 juta kali. Kodenya memberi Lucky Spin.",
     "Survive Dr Doom is a Roblox survival game by Highlands St. Each round one player becomes Dr. Doom and everyone else has to last until the timer runs out, using hero classes from spins. It was created on 6 November 2026 and has passed 2.3 million visits. Its codes give Lucky Spins.",
@@ -50,6 +50,7 @@ export default {
     },
   ],
   ejaan: [
+    { kode: "12KLIKES", id: "angka 12, huruf K, lalu LIKES tanpa spasi", en: "the number 12, the letter K, then LIKES with no space" },
     { kode: "11KLIKES", id: "angka 11, huruf K, lalu LIKES tanpa spasi", en: "the number 11, the letter K, then LIKES with no space" },
     { kode: "GOODLUCK", id: "GOOD dan LUCK disambung tanpa spasi", en: "GOOD and LUCK joined with no space" },
   ],
@@ -166,8 +167,8 @@ export default {
   lain: [
     {
       soal: "kode",
-      id: ["Kapan kode like berikutnya keluar?", "Developer mengeluarkan kode baru tiap target like tercapai, dan target berikutnya per 25 Desember adalah 12.000 like. Papan kode resminya menulis batas tiap kode: 10KLIKES berakhir di 12.000 like dan 11KLIKES di 13.000 like. Kami membaca jumlah like-nya tiap jam dan mengarsipkan kode yang sudah lewat batas."],
-      en: ["When does the next like code arrive?", "The developer releases a new code at every like goal, and as of 25 December the next goal is 12,000 likes. The official code board lists when each one ends: 10KLIKES at 12,000 likes and 11KLIKES at 13,000 likes. We read the like count every hour and archive codes that are past their limit."],
+      id: ["Kapan kode like berikutnya keluar?", "Developer mengeluarkan kode baru tiap target like tercapai, dan target berikutnya per 26 Desember adalah 13.000 like. Papan kode resminya menulis batas tiap kode: 11KLIKES berakhir di 13.000 like dan 12KLIKES di 14.000 like. Kami membaca jumlah like-nya tiap jam dan mengarsipkan kode yang sudah lewat batas."],
+      en: ["When does the next like code arrive?", "The developer releases a new code at every like goal, and as of 26 December the next goal is 13,000 likes. The official code board lists when each one ends: 11KLIKES at 13,000 likes and 12KLIKES at 14,000 likes. We read the like count every hour and archive codes that are past their limit."],
     },
     {
       id: ["Solstice hilang? Cek inventory class terbatas", "Developer menulis bahwa Solstice masuk ke Limited Classes, bukan ke daftar class biasa. Buka CLASSES di lobby, lalu tekan Limited Classes. Class terbatas tidak memakan slot biasa dan menjadi milikmu selamanya."],
@@ -185,6 +186,9 @@ export default {
     en: ["Summarised from the announcements on the", "official Survive Dr. Doom Discord"],
   },
   update: [
+    { waktu: "2026-12-26T02:30:00Z", kode: ["12KLIKES"], url: "https://discord.com/channels/1579728667465224235/1579749191628882000/1586209475721826486",
+      id: ["12.000 like tercapai", "Kode baru memberi 3 Lucky Spin dan berlaku sampai gamenya mencapai 14.000 like."],
+      en: ["12,000 likes reached", "The new code gives 3 Lucky Spins and lasts until the game reaches 14,000 likes."] },
     { waktu: "2026-12-25T06:22:00Z", kode: ["11KLIKES", "10KLIKES"],
       id: ["11.000 like tercapai", "Kode baru memberi 3 Lucky Spin. Papan kode resminya hanya mencantumkan tiga kode aktif."],
       en: ["11,000 likes reached", "The new code gives 3 Lucky Spins. The official code board lists only three active codes."] },
