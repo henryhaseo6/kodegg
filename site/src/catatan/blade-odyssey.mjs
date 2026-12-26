@@ -1,5 +1,5 @@
 // Catatan KodeGG untuk Blade Odyssey (Roblox, TaleSun Studios). Bahan: #announcements, #updates, #codes, dan #faq Discord resminya
-// (26 Sep sampai 16 Des 2026, diekspor pemilik situs 22 Des 2026; Update 6 dari #updates, 23 Des; kodenya di worker/src/pengumuman-manual.mjs), wiki resmi yang
+// (26 Sep sampai 16 Des 2026, diekspor pemilik situs 22 Des 2026; Update 6 dan 6.1 dari #updates, 23 dan 25 Des; kodenya di worker/src/pengumuman-manual.mjs), wiki resmi yang
 // ditautkan developer 25 Okt, dan halaman Roblox gamenya. Sembilan gambar di #faq (13 Des) ditulis ulang jadi tabel di
 // blade-odyssey-tabel.mjs.
 //
@@ -28,7 +28,7 @@ export default {
   },
   gambarMilik: "TaleSun Studios",
   gambarAsal: t("dari Discord dan halaman Roblox resminya", "comes from its official Discord and Roblox page"),
-  diperbarui: "2026-12-23T16:48:00Z",
+  diperbarui: "2026-12-26T05:23:00Z",
   ringkas: t(
     "Blade Odyssey adalah action RPG bertema anime di Roblox dari TaleSun Studios. Kamu berlayar dari pulau ke pulau, melawan musuh dan boss, lalu mengumpulkan weapon, power, fruit, dan aksesori. Sejak Update 6 ada 13 pulau dan level maksimalnya 2.500. Gamenya sudah dikunjungi lebih dari 2 juta kali. Kodenya memberi aksesori gratis, dan kode Natalnya juga memberi title.",
     "Blade Odyssey is an anime-inspired action RPG on Roblox by TaleSun Studios. You sail from island to island, fight mobs and bosses, and collect weapons, powers, fruits and accessories. Since Update 6 there are 13 islands and the level cap is 2,500. The game has passed 2 million visits. Its codes give free accessories, and the Christmas code adds a title.",
@@ -125,11 +125,11 @@ export default {
     },
     {
       judul: t("World boss dan race dari quest", "World boss and quest races"),
-      ket: t("Dari catatan Update 4, 5, dan 6, serta daftar resmi 13 Desember.", "From the notes of Updates 4, 5 and 6 and the official lists of 13 December."),
+      ket: t("Dari catatan Update 4, 5, 6, dan 6.1, serta daftar resmi 13 Desember.", "From the notes of Updates 4, 5, 6 and 6.1 and the official lists of 13 December."),
       baris: [
         { nama: "Abyss Dragon", id: "Sejak Update 6 muncul di Shadow Realm tiap 3 jam, di waktu yang sama di semua server. Semua yang membantu mendapat hadiah.", en: "Since Update 6 it spawns in the Shadow Realm every 3 hours, at the same time in every server. Everyone who helps gets rewards." },
         { nama: "The Ghoul's Hunger", id: "100 quest dari Kaneki di Neon Oasis. Hadiah akhirnya race Ghoul.", en: "100 quests with Kaneki on Neon Oasis. Finishing it unlocks the Ghoul race." },
-        { nama: "The Gambler's Odyssey", id: "77 quest dari Lucky Lou di Neon Oasis. Hadiah akhirnya race Gambler. Sejak Update 6 tidak ada lagi quest roll trait.", en: "77 quests with Lucky Lou on Neon Oasis. Finishing it unlocks the Gambler race. Since Update 6 it no longer asks for trait rolls." },
+        { nama: "The Gambler's Odyssey", id: "77 quest dari Lucky Lou di Neon Oasis. Hadiah akhirnya race Gambler. Sejak Update 6 tidak ada lagi quest roll trait. Update 6.1 menurunkan target Gold-nya: The Big Pot jadi 1M (tadinya 5M), quest 32 jadi 500K, dan quest 5 jadi 150K. Gold yang sudah terkumpul tetap dihitung.", en: "77 quests with Lucky Lou on Neon Oasis. Finishing it unlocks the Gambler race. Since Update 6 it no longer asks for trait rolls. Update 6.1 lowered its Gold goals: The Big Pot needs 1M (was 5M), quest 32 needs 500K and quest 5 needs 150K. Gold you already earned still counts." },
         { nama: t("Hadiah lain", "Other rewards"), id: "Tiap rangkaian juga memberi 10 Trait Crystal, Gold, dan Essence of Rebirth.", en: "Each questline also gives 10 Trait Crystals, Gold and Essence of Rebirth." },
       ],
     },
