@@ -419,8 +419,8 @@ export default {
     },
     {
       soal: "update",
-      id: ["Update keluar setiap Jumat malam", "Biasanya pukul 23.00 WIB, atau 22.00 WIB saat Inggris memakai jam musim panas. Sepanjang 2026 tidak pernah absen seminggu pun."],
-      en: ["Updates arrive every Friday", "Usually at 16:00 UTC, or 15:00 UTC during British Summer Time. They have not missed a single week in 2026."],
+      id: ["Update biasanya keluar Jumat malam", "Pukul 23.00 WIB, atau 22.00 WIB saat Inggris memakai jam musim panas. Sepanjang 2026 tidak pernah absen seminggu pun."],
+      en: ["Updates usually arrive on Fridays", "At 16:00 UTC, or 15:00 UTC during British Summer Time. They have not missed a single week in 2026."],
     },
     {
       id: ["Masakan awal yang paling menguntungkan", "FAQ resminya menyarankan masakan Jepang atau Inggris untuk restoran pertama. Sampai Desember 2026 ada 332 makanan dan 24 minuman, dan 200 di antaranya perlu dibuka untuk bintang 5."],
