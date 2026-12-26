@@ -161,6 +161,28 @@ function batasWaktu(s) {
   return b.join("\n");
 }
 
+// Papan kode dengan keterangan di bawah tiap kode (Survive Dr Doom, 26 Des 2026): "`GOODLUCK` — 5 Lucky Spins" lalu
+// "ends <t:…:R>" di baris sendiri, dan di blok lain "`12KLIKES` — …" lalu "ends at 14,000 likes". Tanggal GOODLUCK
+// sempat menempel ke semua kode, jadi kode like yang masih hidup ikut diarsipkan. Tanggalnya milik kode di
+// bloknya sendiri, tapi hanya bila susunannya jelas: ada blok kode lain SESUDAHNYA, atau blok kode lain menulis batasnya
+// sendiri. Tanggal di ujung pesan tanpa tanda itu tetap berlaku untuk semua kode.
+const BARIS_BERAKHIR = /^[^\p{L}\p{N}<]*(?:(?:it|this[ \t]+code|code)[ \t]+)?(?:ends?|expires?|(?:(?:valid|available|active|works?)[ \t]+)?until|valid[ \t]+(?:through|till?))\b(?![^\n]*\b(?:likes?|visits?|favou?rites?|members?|ccu)\b)[^\n]*(?:\d|<t:)[^\n]*$/iu;
+const BATAS_SENDIRI = /^[^\p{L}\p{N}<]*(?:[^\n]*[,;(][ \t]*)?(?:(?:ends?|expires?|until)\b|no[ \t]+expir|never[ \t]+expire|permanent\b)/iu;
+const SUDAH_BERBATAS = /\b(?:expires?|ends?|until|permanent)\b/i;
+/** Baris tanggal yang cuma milik kode di bloknya: Map(nomor baris tanggal, dari 0 → Set kode huruf kecil). */
+function tanggalPerBlok(s) {
+  const b = s.split("\n"), blok = [];
+  for (let i = 0; i < b.length; i++) {
+    if (!b[i].trim()) continue;
+    const mulai = i;
+    while (i + 1 < b.length && b[i + 1].trim()) i++;
+    const baris = Array.from({ length: i - mulai + 1 }, (_, n) => mulai + n);
+    blok.push({ kode: baris.filter((j) => kodeBaris(b[j])), berakhir: baris.filter((j) => !kodeBaris(b[j]) && BARIS_BERAKHIR.test(b[j])), berbatas: baris.some((j) => !kodeBaris(b[j]) && (BATAS_SENDIRI.test(b[j]) || BARIS_BERAKHIR.test(b[j]))) });
+  }
+  return new Map(blok.filter((x, i) => x.kode.length && x.berakhir.length === 1 && x.kode.every((j) => j < x.berakhir[0] && !SUDAH_BERBATAS.test(b[j]))
+    && blok.some((y, n) => n !== i && y.kode.length && (n > i || y.berbatas))).map((x) => [x.berakhir[0], new Set(x.kode.map((j) => kodeBaris(b[j]).toLowerCase()))]));
+}
+
 /**
  * Teks siap baca: huruf hias → biasa, label/tanggal/kuota bahasa lain → Inggris
  * (discord-bahasa.mjs), jam 12 → 24, dan frasa yang memuat kata "code" tapi bukan
@@ -210,7 +232,9 @@ export function tanggalBerlaku(teks, waktuPesan, asal = "", kode = []) {
   if (kode.length !== 1) return tanggalTeks(s, waktuPesan, o);
   // Satu kode dari daftar: tanggal di barisnya sendiri menang, dan tanggal di baris kode lain bukan miliknya.
   const k = String(kode[0]).toLowerCase(), semua = semuaTanggal(s, waktuPesan, o);
-  return (semua.find((x) => x.baris.toLowerCase().includes(k)) ?? semua.find((x) => !kodeBaris(x.baris)))?.iso ?? null;
+  const milik = tanggalPerBlok(s);
+  const pemilik = (x) => milik.get(s.slice(0, x.i).split("\n").length - 1);
+  return (semua.find((x) => x.baris.toLowerCase().includes(k)) ?? semua.find((x) => pemilik(x)?.has(k)) ?? semua.find((x) => !kodeBaris(x.baris) && !pemilik(x)))?.iso ?? null;
 }
 /** SEMUA pernyataan masa berlaku dalam teks, urut posisi (pada teks siap baca): [{ i, iso }]. */
 export function semuaBerlaku(teks, waktuPesan, asal = "") {
@@ -935,6 +959,13 @@ export function kodeDariPengumuman(teks, { asal = "", waktu = null } = {}) {
     const depan = kecil.slice(s.lastIndexOf("\n", p.i - 1) + 1, p.i), sebut = hasil.filter((h) => depan.includes(h.code.toLowerCase()));
     if (sebut.length && sebut.length < hasil.length) p.milik = new Set(sebut);
   }
+  const perBlok = tanggalPerBlok(s), sendiri = new Map();
+  for (const p of bersama) {
+    const punya = perBlok.get(p.baris - 1);
+    if (!punya || p.milik) continue;
+    p.milik = new Set(hasil.filter((h) => punya.has(h.code.toLowerCase())));
+    for (const h of p.milik) sendiri.set(h, p.iso);
+  }
   const semuaBersama = bersama;
   for (const h of hasil) {
     if (h.endsAt) continue; // sudah dari baris tabelnya
@@ -942,6 +973,7 @@ export function kodeDariPengumuman(teks, { asal = "", waktu = null } = {}) {
     const bersama = semuaBersama.filter((x) => !x.milik || x.milik.has(h));
     const sebaris = pernyataan.filter((x) => x.baris === barisKode.get(h));
     if (sebaris.length) { h.endsAt = (sebaris.find((x) => x.i > p) ?? sebaris.at(-1)).iso; continue; }
+    if (sendiri.has(h)) { h.endsAt = sendiri.get(h); continue; }
     if (new Set(bersama.map((x) => x.iso)).size >= 2) {
       const pertama = Math.min(...hasil.map((x) => posisi(x.code)).filter((x) => x >= 0));
       const kepala = bersama[0].i < pertama;
