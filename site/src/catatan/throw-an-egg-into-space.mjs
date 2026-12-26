@@ -30,8 +30,8 @@ export default {
     },
     {
       sampai: "2027-01-02T15:00:00Z",
-      id: ["NEW YEAR ADMIN ABUSE, 2 Januari, 21.00 WIB", "Satu jam dengan x10 Luck dan hadiah gratis. Masuk sebelum mulai dan tetap di game sampai selesai."],
-      en: ["NEW YEAR ADMIN ABUSE, 2 January, 14:00 UTC", "One hour with x10 Luck and free gifts. Be in the game when it starts, and stay to the end."],
+      id: ["NEW YEAR ADMIN ABUSE, 2 Januari, 21.00 WIB", "Admin Abuse selama satu jam, dengan x10 Luck dan hadiah gratis. Masuk sebelum mulai dan tetap di game sampai selesai."],
+      en: ["NEW YEAR ADMIN ABUSE, 2 January, 14:00 UTC", "A one-hour Admin Abuse with x10 Luck and free gifts. Be in the game before it starts, and stay to the end."],
     },
     {
       sampai: "2027-01-07T23:59:00Z",
@@ -48,8 +48,8 @@ export default {
     { kode: "70KLIKES", id: "angka 70, huruf K, lalu LIKES, semuanya disambung", en: "the number 70, the letter K, then LIKES, all joined together" },
   ],
   ditolak: {
-    id: "Kode LIKES berganti seiring jumlah like gamenya. Yang terbaru 110KLIKES, dari update log 26 Desember. Jadi kalau 60KLIKES atau 70KLIKES ditolak, coba yang itu. Kolom kodenya ada di ikon gerigi di kanan atas.",
-    en: "The LIKES codes change as the game collects more likes. The newest is 110KLIKES, from the 26 December update log. If 60KLIKES or 70KLIKES is rejected, try that one. The code box is behind the Gear icon at the top right.",
+    id: "Kode LIKES berganti seiring jumlah like gamenya. Yang terbaru 110KLIKES, dari update log 26 Desember. Jadi kalau 60KLIKES atau 70KLIKES ditolak, coba 110KLIKES. Kolom kodenya ada di ikon gerigi di kanan atas.",
+    en: "The LIKES codes change as the game collects more likes. The newest is 110KLIKES, from the 26 December update log. If 60KLIKES or 70KLIKES is rejected, try 110KLIKES. The code box is behind the Gear icon at the top right.",
   },
   angka: [
     {
@@ -237,13 +237,13 @@ export default {
     },
     {
       soal: "kode",
-      id: ["Kode baru mengikuti jumlah like", "Contohnya 30KLIKES, 60KLIKES, 70KLIKES, dan 110KLIKES. Kode yang lama biasanya tidak dipajang lagi begitu yang baru keluar, jadi pakai secepatnya."],
-      en: ["New codes follow the like count", "Examples are 30KLIKES, 60KLIKES, 70KLIKES and 110KLIKES. The old one is usually no longer listed once a new one is out, so use it quickly."],
+      id: ["Kode baru mengikuti jumlah like", "Contohnya 30KLIKES, 60KLIKES, 70KLIKES, dan 110KLIKES. Di deskripsi gamenya, 70KLIKES menggantikan 60KLIKES pada 19 Desember. Jadi pakai kode LIKES secepatnya."],
+      en: ["New codes follow the like count", "Examples are 30KLIKES, 60KLIKES, 70KLIKES and 110KLIKES. In the game's description, 70KLIKES replaced 60KLIKES on 19 December. So use a LIKES code quickly."],
     },
     {
       soal: "update",
-      id: ["Update besar datang di akhir pekan", "BLIZZARD PART 2 keluar hari Minggu 6 Desember dan update Natal hari Sabtu 12 Desember. INFINITY UPDATE menyusul hari Sabtu 19 Desember. Achievements dan Weekly Quests jadi pengecualian, karena keluar hari Kamis 24 Desember."],
-      en: ["Big updates land on weekends", "BLIZZARD PART 2 came out on Sunday 6 December and the Christmas update on Saturday 12 December. The INFINITY UPDATE followed on Saturday 19 December. Achievements and Weekly Quests were an exception, arriving on Thursday 24 December."],
+      id: ["Update besar datang di akhir pekan", "BLIZZARD PART 2 keluar hari Minggu 6 Desember dan update Natal hari Sabtu 12 Desember. INFINITY UPDATE menyusul hari Sabtu 19 Desember. Achievements dan Weekly Quests jadi pengecualian, karena keluar hari Kamis 24 Desember. Update log DRAGON UPDATE keluar hari Sabtu 26 Desember."],
+      en: ["Big updates land on weekends", "BLIZZARD PART 2 came out on Sunday 6 December and the Christmas update on Saturday 12 December. The INFINITY UPDATE followed on Saturday 19 December. Achievements and Weekly Quests were an exception, arriving on Thursday 24 December. The DRAGON UPDATE log came out on Saturday 26 December."],
     },
     {
       id: ["Title dari leaderboard dan achievement", "Sejak 24 Desember 2026, title juga bisa didapat dari achievement, dan tampil di atas kepalamu. Setiap minggu, 10 besar di leaderboard mana pun mendapat title. Ada juga title per negara, jadi kamu tidak harus bersaing dengan seluruh dunia."],
