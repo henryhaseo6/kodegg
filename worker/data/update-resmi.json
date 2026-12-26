@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T14:42:20.727Z",
+ "updatedAt": "2026-12-26T15:12:42.864Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -10192,6 +10192,20 @@
   ],
   "wos": [
    {
+    "id": "1584495326822400002",
+    "waktu": "2026-12-21T08:23:26.608Z",
+    "url": "https://discord.com/channels/973157270554804264/973157271154614274/1584486444100096171",
+    "jenis": "update",
+    "judul": {
+     "id": "Fast Fishing dan optimasi Castle Battle",
+     "en": "Fast Fishing and Castle Battle optimization"
+    },
+    "isi": {
+     "id": "Fast Fishing hadir setelah progres State membuka Gen 3 Heroes: pakai Bait atau Treasure Chart untuk menuntaskan stage secara instan. Di Castle Battle, countdown teleport bisa dilihat satu menit sebelum dibuka. Spectral Ice Shack mendapat tier hadiah total belanja Vivid Jam.",
+     "en": "Fast Fishing arrives once State progress unlocks Gen 3 Heroes: spend Bait or Treasure Chart to clear stages instantly. In Castle Battle, the teleport countdown can be viewed one minute before teleporting opens. Spectral Ice Shack adds Vivid Jam spending reward tiers."
+    }
+   },
+   {
     "id": "1584495278025613347",
     "waktu": "2026-12-21T08:23:21.561Z",
     "url": "https://discord.com/channels/973157270554804264/973157271154614274/1584486422931443804",
@@ -12043,7 +12057,10 @@
   "1586389386671693937": "38d1c84dbd11",
   "1584495277933596729": "d584e626f869",
   "1584495278025613347": "fb6e6bb19f8c",
-  "1586392948411465820": "f6bd3013d4e6"
+  "1586392948411465820": "f6bd3013d4e6",
+  "1584495326822400002": "e2c4c17a027a",
+  "1586400218130288682": "fa1d13cba49a",
+  "1586400152422318223": "9411c502ffd9"
  },
  "ditahan": []
 }
