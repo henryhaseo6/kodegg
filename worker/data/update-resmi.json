@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T14:31:55.784Z",
+ "updatedAt": "2026-12-26T14:42:20.727Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -3833,6 +3833,22 @@
       "Halibut Harpoon: the Rod and Harpoon Gun forms are no longer forcibly linked, so either can be equipped without the other",
       "Bug fixes: Nevermoor missing from the crafting menu, the \"XMAS Halibut Harpoon\" skin not applying to the Harpoon Gun, and Miku's Melody triggering Crew Rating nullification"
      ]
+    }
+   }
+  ],
+  "fish-for-secret-animals": [
+   {
+    "id": "1586392948411465820",
+    "waktu": "2026-12-26T14:25:39.261Z",
+    "url": "https://discord.com/channels/1572449401169772596/1572450685600006165/1586389536781508689",
+    "jenis": "jadwal",
+    "judul": {
+     "id": "CHRISTMAS ADMIN ABUSE",
+     "en": "CHRISTMAS ADMIN ABUSE"
+    },
+    "isi": {
+     "id": "CHRISTMAS ADMIN ABUSE dimulai pada 26 Desember 2026 pukul 15:00 UTC, dan Update 8 disebut akan menyusul.",
+     "en": "CHRISTMAS ADMIN ABUSE starts on 26 December 2026 at 15:00 UTC, and Update 8 is said to be coming."
     }
    }
   ],
@@ -10176,6 +10192,20 @@
   ],
   "wos": [
    {
+    "id": "1584495278025613347",
+    "waktu": "2026-12-21T08:23:21.561Z",
+    "url": "https://discord.com/channels/973157270554804264/973157271154614274/1584486422931443804",
+    "jenis": "update",
+    "judul": {
+     "id": "Optimasi Endless Trial, Alliance Vote, dan Claim All",
+     "en": "Endless Trial, Alliance Vote and Claim All improvements"
+    },
+    "isi": {
+     "id": "Endless Trial mendapat dua tier hadiah Single-Attack Damage Achievement baru untuk 100.000 dan 350.000 damage ke Windhowler. Vote yang selesai kini punya tombol \"Reinitiate\", dan Claim All bisa dipakai untuk Weekly Card serta Monthly Card.",
+     "en": "Endless Trial gets two new Single-Attack Damage Achievement reward tiers for 100,000 and 350,000 damage to the Windhowler. Completed votes now have a \"Reinitiate\" button, and Claim All works for the Weekly Card and Monthly Card."
+    }
+   },
+   {
     "id": "1584500751160447097",
     "waktu": "2026-12-21T07:37:56.744Z",
     "url": "https://discord.com/channels/973157270554804264/973163367118282802/1584474994220732477",
@@ -12011,7 +12041,9 @@
   "1586383295942309963": "d2c3ffbd97fd",
   "1584495277459378228": "bb71d01293bb",
   "1586389386671693937": "38d1c84dbd11",
-  "1584495277933596729": "d584e626f869"
+  "1584495277933596729": "d584e626f869",
+  "1584495278025613347": "fb6e6bb19f8c",
+  "1586392948411465820": "f6bd3013d4e6"
  },
  "ditahan": []
 }
