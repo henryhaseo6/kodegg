@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T17:11:52.121Z",
+ "updatedAt": "2026-12-26T17:21:59.836Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -3969,6 +3969,32 @@
    }
   ],
   "fisch": [
+   {
+    "id": "1586432728725717195",
+    "waktu": "2026-12-26T17:05:40.083Z",
+    "url": "https://discord.com/channels/1254502244926361620/1254504632114352239/1586429805547753608",
+    "jenis": "update",
+    "judul": {
+     "id": "Version 2.16.0",
+     "en": "Version 2.16.0"
+    },
+    "isi": {
+     "id": "Companion Him bisa dibuka dengan menyerahkan ikan \"Him\" ke Divine Hunter, dan cooldown quest \"Keepers Guidance: Sovereign Supply\" turun dari 60 ke 30 menit.",
+     "en": "You can unlock the Him companion by offering the \"Him\" fish to the Divine Hunter, and the \"Keepers Guidance: Sovereign Supply\" quest cooldown dropped from 60 to 30 minutes."
+    },
+    "rincian": {
+     "id": [
+      "Keeperbound Affixes: ditambahkan untuk relic FischFright 3 dan Fischmas 3",
+      "Hades' Soul-Scythe: peluang Soultouched naik dari 40% ke 50%, dan 75% saat malam",
+      "Warmth-producing: Masterline Rod, Fallen Divinity, Nevermoor, Scalding Hook, Dusekkar Rod, Doomsekkar Rod, Sword of Light, Frostfire Rod, dan Wind Elemental (Fire & Omni Modes)"
+     ],
+     "en": [
+      "Keeperbound Affixes: added for FischFright 3 and Fischmas 3 relics",
+      "Hades' Soul-Scythe: Soultouched chance increased from 40% to 50%, and 75% during night",
+      "Warmth-producing: Masterline Rod, Fallen Divinity, Nevermoor, Scalding Hook, Dusekkar Rod, Doomsekkar Rod, Sword of Light, Frostfire Rod, and Wind Elemental (Fire & Omni Modes)"
+     ]
+    }
+   },
    {
     "id": "1585749937155739689",
     "waktu": "2026-12-24T19:57:14.379Z",
@@ -12553,7 +12579,12 @@
   "1586428379136378635": "5db9a86b8004",
   "1586428379136274681": "785f40bed1c2",
   "1586426658943148045": "4b61b332538c",
-  "1586429816473911478": "27dcd0d031b0"
+  "1586429816473911478": "27dcd0d031b0",
+  "1586432728725717195": "56fd9021201c",
+  "1586432820077666330": "93d59f2f7bf1",
+  "1586432925497557003": "c6ca048bf591",
+  "1586433014077063189": "ce85fe63d6a4",
+  "1586433042572910664": "11c79b2872da"
  },
  "ditahan": []
 }
