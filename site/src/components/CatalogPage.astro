@@ -3,6 +3,7 @@
 // lalu database game mobile: search + filter genre + sort + pagination + favorit (localStorage).
 import AdSlot from "./AdSlot.astro";
 import Header from "./Header.astro";
+import KepalaHalaman from "./KepalaHalaman.astro";
 import Footer from "./Footer.astro";
 import { t } from "../lib/i18n.mjs";
 import { langPaths } from "../lib/routes.mjs";
@@ -28,17 +29,10 @@ const sorts = [
 
 <Header lang={lang} active="discover" paths={langPaths("discover")} />
 <main id="main" class="jl">
-  <section class="jl-top">
-    <div>
-      <span class="jl-kick"><span class="kp-dot" aria-hidden="true"></span>{id ? "DAFTAR GAME" : "GAME LIST"}</span>
-      <h1>{tr("cat.title")}</h1>
-      <p>{tr("cat.desc")}</p>
-    </div>
-    <div class="jl-stats">
-      <span><b>{data.games.length}</b>{id ? "game mobile" : "mobile games"}</span>
-      <a href={`/${lang}/roblox/`} class="jl-rbx">{id ? "SEMUA GAME ROBLOX" : "ALL ROBLOX GAMES"} →</a>
-    </div>
-  </section>
+  <KepalaHalaman lang={lang} banner="jelajah" judul={tr("cat.title")} ket={tr("cat.desc")}>
+    <span><b>{data.games.length}</b>{id ? "game mobile" : "mobile games"}</span>
+    <a href={`/${lang}/roblox/`} class="kh-rbx">{id ? "Semua game Roblox" : "All Roblox games"} →</a>
+  </KepalaHalaman>
   {data.populer?.length > 0 && (
     <section class="jl-pop" id={JANGKAR_POPULER} aria-labelledby="jl-pop-j">
       <h2 id="jl-pop-j">{id ? "Paling banyak dibuka minggu ini" : "Most opened this week"}</h2>
@@ -124,14 +118,6 @@ const sorts = [
 
 <style is:global>
   .jl { font-family: var(--mono); max-width: 1440px; margin: 0 auto; }
-  .jl-top { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 14px 30px; padding: 20px 20px 16px; border-bottom: 1px solid var(--line); }
-  .jl-top > div:first-child { flex: 1 1 520px; min-width: 0; }
-  .jl-kick { display: flex; align-items: center; gap: 8px; font-size: 11px; letter-spacing: 0.14em; color: var(--acc); }
-  .jl-top h1 { margin: 8px 0 6px; font-family: "Space Grotesk", sans-serif; font-weight: 700; font-size: clamp(24px, 3.2vw, 32px); letter-spacing: -0.02em; color: #fff; }
-  .jl-top p { margin: 0; max-width: 760px; font-family: "Satoshi", system-ui, sans-serif; font-size: 14.5px; line-height: 1.55; color: var(--muted); }
-  .jl-stats { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 18px; font-size: 11.5px; color: var(--faint); text-transform: uppercase; }
-  .jl-stats b { font-family: "Space Grotesk", sans-serif; font-size: 20px; color: var(--acc); margin-right: 4px; }
-  .jl-rbx { color: var(--rbx); text-decoration: none; font-weight: 700; }
   .jl-pop { padding: 16px 20px 18px; border-bottom: 1px solid var(--line); scroll-margin-top: 70px; }
   .jl-pop h2, .jl-h2 { margin: 0; font-family: "Space Grotesk", sans-serif; font-weight: 700; font-size: 18px; letter-spacing: -0.01em; color: #fff; }
   .jl-h2 { padding: 18px 20px 4px; }
@@ -181,7 +167,7 @@ const sorts = [
     .jl-pop:not(.semua) li:nth-child(n + 13) { display: none; }
     .jl-pop:not(.semua) .jl-lebih { display: inline-flex; }
     .jl-ptx small a { padding: 3px 0; }
-    .jl-top, .jl-ctl { padding-left: 14px; padding-right: 14px; }
+    .jl-ctl { padding-left: 14px; padding-right: 14px; }
     .jl-head { display: none; }
     .jl-row { grid-template-columns: 26px minmax(0, 1fr) auto 32px; grid-template-areas: "r g n f" "r m m f"; gap: 2px 10px; padding: 10px 14px; }
     .jl-rank { grid-area: r; }

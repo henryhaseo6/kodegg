@@ -7,6 +7,7 @@
 // keyboard (j/k/c/enter), dan strip "sejak kunjungan terakhir".
 import AdSlot from "./AdSlot.astro";
 import Header from "./Header.astro";
+import KepalaHalaman from "./KepalaHalaman.astro";
 import Footer from "./Footer.astro";
 import CodeRow from "./CodeRow.astro";
 import CountdownScript from "./CountdownScript.astro";
@@ -85,18 +86,11 @@ const L = {
 <Header lang={lang} active="codes" paths={langPaths("codes")} />
 
 <main id="main" class="kp">
-  <section class="kp-top">
-    <div>
-      <div class="kp-live"><span class="kp-dot" aria-hidden="true"></span>{tr("page.live")}</div>
-      <h1>{tr("page.title")}</h1>
-      <p>{tr("page.desc")}</p>
-    </div>
-    <div class="kp-stats">
-      <span><b class="acc">{fmtNum(data.counts.active)}</b> {tr("stat.active")}</span>
-      <span><b>{fmtNum(data.games.length)}</b> {tr("stat.games")}</span>
-      <span><b>{fmtNum(data.counts.archived)}</b> {tr("stat.archived")}</span>
-    </div>
-  </section>
+  <KepalaHalaman lang={lang} banner="kode" judul={tr("page.title")} ket={tr("page.desc")} chip="MOBILE">
+    <span><b>{fmtNum(data.counts.active)}</b>{tr("stat.active")}</span>
+    <span><b>{fmtNum(data.games.length)}</b>{tr("stat.games")}</span>
+    <span><b>{fmtNum(data.counts.archived)}</b>{tr("stat.archived")}</span>
+  </KepalaHalaman>
 
   <!-- Strip "sejak kunjungan terakhir" — diisi skrip dari localStorage. -->
   <div class="kp-since" data-since hidden>
@@ -239,61 +233,6 @@ const L = {
 <style is:global>
   .kp {
     font-family: var(--mono);
-  }
-  .kp-top {
-    max-width: 1440px;
-    margin: 0 auto;
-    padding: 22px 20px 16px;
-    display: flex;
-    flex-wrap: wrap;
-    align-items: flex-end;
-    gap: 14px 30px;
-    border-bottom: 1px solid var(--line);
-    box-sizing: border-box;
-  }
-  .kp-top > div:first-child {
-    flex: 1 1 520px;
-  }
-  .kp-live {
-    display: flex;
-    align-items: center;
-    gap: 8px;
-    font-size: 11px;
-    letter-spacing: 0.14em;
-    color: var(--acc);
-  }
-  .kp-top h1 {
-    margin: 8px 0 6px;
-    font-family: "Space Grotesk", sans-serif;
-    font-weight: 700;
-    font-size: clamp(24px, 3.2vw, 32px);
-    color: #fff;
-    letter-spacing: -0.02em;
-  }
-  .kp-top p {
-    margin: 0;
-    max-width: 760px;
-    font-family: "Satoshi", system-ui, sans-serif;
-    font-size: 14.5px;
-    line-height: 1.55;
-    color: var(--muted);
-  }
-  .kp-stats {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 6px 18px;
-    font-size: 11.5px;
-    color: var(--faint);
-    text-transform: uppercase;
-  }
-  .kp-stats b {
-    font-family: "Space Grotesk", sans-serif;
-    font-size: 20px;
-    color: #fff;
-    margin-right: 4px;
-  }
-  .kp-stats b.acc {
-    color: var(--acc);
   }
   .kp-since {
     max-width: 1440px;
@@ -871,7 +810,6 @@ const L = {
     .ka-x {
       grid-area: x;
     }
-    .kp-top,
     .kp-ctl,
     .kp-ctl2,
     .kp-arch-h,

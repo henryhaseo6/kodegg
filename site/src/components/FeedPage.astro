@@ -6,6 +6,7 @@
 // Atas: strip "berakhir segera" + tautan Kalender. Saringan: platform, jenis, nama game.
 import AdSlot from "./AdSlot.astro";
 import Header from "./Header.astro";
+import KepalaHalaman from "./KepalaHalaman.astro";
 import Footer from "./Footer.astro";
 import FeedRow from "./FeedRow.astro";
 import UpdateRow from "./UpdateRow.astro";
@@ -35,19 +36,14 @@ const baris = [...data.updates.map((u) => ({ u, ms: Date.parse(u.waktu) })), ...
 
 <Header lang={lang} active="news" paths={langPaths("news")} />
 <main id="main" class="fp">
-  <section class="fp-top">
-    <div>
-      <h1>{tr("feed.title")}</h1>
-      <p>{tr("feed.desc")}</p>
-    </div>
-    <div class="fp-acts">
-      <span class="fp-stats"><b>{fmtNum(baris.length)}</b> {tr("feed.shown")} · <b>{fmtNum(data.jumlahGame)}</b> {id ? "game" : "games"}</span>
+  <KepalaHalaman lang={lang} banner="update" judul={tr("feed.title")} ket={tr("feed.desc")}>
+      <span><b>{fmtNum(baris.length)}</b>{tr("feed.shown")}</span>
+      <span><b>{fmtNum(data.jumlahGame)}</b>{id ? "game" : "games"}</span>
       <a class="kg-btn-acc" href={route("calendar", lang)}>
         <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18"></rect><path d="M16 2v4M8 2v4M3 10h18"></path></svg>
         {id ? "KALENDER EVENT" : "EVENT CALENDAR"}
       </a>
-    </div>
-  </section>
+  </KepalaHalaman>
 
   {ending.length > 0 && (
     <section class="fp-strip" aria-label={id ? "Berakhir segera" : "Ending soon"}>
@@ -101,14 +97,7 @@ const baris = [...data.updates.map((u) => ({ u, ms: Date.parse(u.waktu) })), ...
 
 <style is:global>
   .fp { font-family: var(--mono); }
-  .fp-top { max-width: 1440px; margin: 0 auto; box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: flex-end; gap: 14px 30px; padding: 20px 20px 16px; border-bottom: 1px solid var(--line); }
-  .fp-top > div:first-child { flex: 1 1 520px; min-width: 0; }
   .fp-kick { display: flex; align-items: center; gap: 8px; font-size: 11px; letter-spacing: 0.14em; color: var(--acc); }
-  .fp-top h1 { margin: 8px 0 6px; font-family: "Space Grotesk", sans-serif; font-weight: 700; font-size: clamp(24px, 3.2vw, 32px); letter-spacing: -0.02em; color: #fff; }
-  .fp-top p { margin: 0; max-width: 760px; font-family: "Satoshi", system-ui, sans-serif; font-size: 14.5px; line-height: 1.55; color: var(--muted); }
-  .fp-acts { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; }
-  .fp-stats { font-size: 11.5px; color: var(--faint); text-transform: uppercase; }
-  .fp-stats b { font-family: "Space Grotesk", sans-serif; font-size: 18px; color: #fff; }
   .fp-strip { max-width: 1440px; margin: 0 auto; box-sizing: border-box; display: flex; align-items: stretch; gap: 8px; padding: 12px 20px; border-bottom: 1px solid var(--line); overflow-x: auto; scrollbar-width: none; }
   .fp-strip-lb { flex: none; display: flex; align-items: center; padding-right: 6px; font-size: 10.5px; line-height: 1.3; letter-spacing: 0.12em; color: var(--warn); width: 76px; }
   .fp-end { flex: 1 1 250px; min-width: 230px; display: flex; align-items: center; gap: 10px; padding: 10px 12px; background: none; border: 1px solid rgba(255, 177, 60, 0.4); cursor: pointer; text-align: left; color: var(--txt); font-family: var(--mono); }
@@ -134,7 +123,7 @@ const baris = [...data.updates.map((u) => ({ u, ms: Date.parse(u.waktu) })), ...
   .fp-cari input::placeholder { color: var(--faint); }
   @media (max-width: 1000px) { .fp-grid { grid-template-columns: minmax(0, 1fr); } }
   @media (max-width: 760px) {
-    .fp-top, .fp-ctl { padding-left: 14px; padding-right: 14px; }
+    .fp-ctl { padding-left: 14px; padding-right: 14px; }
     .fp-strip { padding: 10px 14px; }
     .fp-strip-lb { display: none; }
     .fp-end { min-width: 240px; }

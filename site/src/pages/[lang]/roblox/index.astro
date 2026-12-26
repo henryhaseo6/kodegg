@@ -8,6 +8,7 @@
 import AdSlot from "../../../components/AdSlot.astro";
 import Base from "../../../layouts/Base.astro";
 import Header from "../../../components/Header.astro";
+import KepalaHalaman from "../../../components/KepalaHalaman.astro";
 import Footer from "../../../components/Footer.astro";
 import RobloxNav from "../../../components/RobloxNav.astro";
 import CopyScript from "../../../components/CopyScript.astro";
@@ -95,22 +96,13 @@ function fmtPlayers(n) {
   <Header lang={lang} active={null} paths={robloxHomePaths()} />
   <RobloxNav lang={lang} active="all" />
   <main id="main" class="rb">
-    <section class="rb-top">
-      <div>
-        <span class="rb-kick"><span class="kp-dot" aria-hidden="true"></span>{id ? "ROBLOX · SYNC CEPAT" : "ROBLOX · FAST SYNC"}</span>
-        <h1>{id ? "Kode Roblox terbaru" : "Latest Roblox codes"}</h1>
-        <p>
-          {id
+    <KepalaHalaman lang={lang} banner="roblox" ungu chip="ROBLOX" judul={id ? "Kode Roblox terbaru" : "Latest Roblox codes"} ket={id
             ? `Kode aktif untuk ${games.length.toLocaleString("id-ID")} game Roblox populer. Tiap jam kami membandingkan Discord resmi developer, deskripsi resmi game, dan beberapa situs pelacak kode. Cari game, lalu klik untuk lihat semua kode dan cara redeem.`
-            : `Active codes for ${games.length.toLocaleString("en-GB")} popular Roblox games. Every hour we compare developers' official Discords, official game descriptions and several code trackers. Search for a game, then click it to see all its codes and how to redeem them.`}
-        </p>
-      </div>
-      <div class="rb-stats">
-        {[[games.length, id ? "game" : "games"], [home.counts.active, id ? "kode aktif" : "active codes"], [home.counts.archived, id ? "arsip" : "archived"]].map(([n, label]) => (
+            : `Active codes for ${games.length.toLocaleString("en-GB")} popular Roblox games. Every hour we compare developers' official Discords, official game descriptions and several code trackers. Search for a game, then click it to see all its codes and how to redeem them.`}>
+      {[[games.length, id ? "game" : "games"], [home.counts.active, id ? "kode aktif" : "active codes"], [home.counts.archived, id ? "arsip" : "archived"]].map(([n, label]) => (
           <span><b>{new Intl.NumberFormat(id ? "id-ID" : "en-GB").format(n)}</b>{label}</span>
         ))}
-      </div>
-    </section>
+    </KepalaHalaman>
 
     <div class="rb-body">
       <section class="rb-main" aria-label={id ? "Daftar game Roblox" : "Roblox games"}>

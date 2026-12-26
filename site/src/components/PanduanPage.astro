@@ -5,6 +5,7 @@
 import Breadcrumb from "./Breadcrumb.astro";
 import Footer from "./Footer.astro";
 import Header from "./Header.astro";
+import KepalaHalaman from "./KepalaHalaman.astro";
 import KartuPanduan from "./KartuPanduan.astro";
 import { langPaths } from "../lib/routes.mjs";
 import { CARI_V } from "../lib/cariIndeks.mjs";
@@ -22,11 +23,14 @@ const terbaru = data[0]?.ubah;
 
 <Header lang={lang} active="guides" paths={langPaths("guides")} />
 <Breadcrumb items={[{ label: "KodeGG", href: `/${lang}/` }, { label: id ? "Panduan" : "Guides" }]} />
-<main id="main" class="pd" data-pd data-per={PER} data-isi={`/cari-panduan.json?v=${CARI_V}`}>
-  <h1>{id ? "Semua panduan game" : "All game guides"}</h1>
-  <p class="pd-awal">{id
+<main id="main">
+<KepalaHalaman lang={lang} banner="panduan" judul={id ? "Semua panduan game" : "All game guides"} ket={id
     ? `${data.length} game dengan ${f(topik)} topik: tier list, build, boss, peluang, dan biaya upgrade. Isinya dirangkum dari catatan resmi developer dan pemain di Discord gamenya.`
-    : `${data.length} games and ${f(topik)} topics: tier lists, builds, bosses, odds and upgrade costs. Put together from the developers' official notes and the players on each game's Discord.`}</p>
+    : `${data.length} games and ${f(topik)} topics: tier lists, builds, bosses, odds and upgrade costs. Put together from the developers' official notes and the players on each game's Discord.`}>
+  <span><b>{jumlah("roblox")}</b>{id ? "game Roblox" : "Roblox games"}</span>
+  <span><b>{jumlah("mobile")}</b>{id ? "game mobile" : "mobile games"}</span>
+</KepalaHalaman>
+<div class="pd" data-pd data-per={PER} data-isi={`/cari-panduan.json?v=${CARI_V}`}>
 
   <div class="pd-alat">
     <label class="pd-cari">
@@ -53,13 +57,12 @@ const terbaru = data[0]?.ubah;
     </div>
   </section>
   <noscript><style is:inline>.pd-daftar > li[hidden] { display: block !important; }</style></noscript>
+</div>
 </main>
 <Footer lang={lang} updatedAt={terbaru} />
 
 <style>
   .pd { max-width: 1440px; margin: 0 auto; box-sizing: border-box; padding: 24px 20px 10px; font-family: "Satoshi", system-ui, sans-serif; }
-  .pd h1 { margin: 0; font-family: "Space Grotesk", sans-serif; font-weight: 700; font-size: clamp(28px, 4vw, 42px); line-height: 1.1; letter-spacing: -0.02em; color: #fff; }
-  .pd-awal { margin: 10px 0 20px; max-width: 760px; font-size: 16px; line-height: 1.6; color: #b7c1cd; }
   .pd-alat { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 12px 16px; }
   .pd-cari { flex: 1 1 320px; max-width: 520px; }
   .pd-lb { display: block; margin-bottom: 6px; font-size: 14px; color: var(--muted); }
