@@ -1367,6 +1367,34 @@
    "pada": "2026-12-26T17:29:20.252Z",
    "sebab": "ditulis",
    "diputus": "2026-12-26T18:15:53.472Z"
+  },
+  {
+   "id": "fdf5fea22a",
+   "kunci": [
+    "baris",
+    "The nine maps",
+    "North Pole Village"
+   ],
+   "bagian": "The nine maps",
+   "nama": "North Pole Village",
+   "jenis": "berubah",
+   "lama": {
+    "id": "Map terbatas yang selalu muncul di voting. Hadir 14 hari sejak 18 Desember, jadi menurut hitungan kami sampai sekitar 1 Januari.",
+    "en": "A limited map that is always in the vote. It is here for 14 days from 18 December, so by our count until around 1 January."
+   },
+   "kutipan": "North Pole Village is no longer in every map vote",
+   "alasan": "North Pole Village dulunya selalu muncul di voting, sekarang tidak lagi muncul di setiap voting.",
+   "baru": {
+    "id": "Map terbatas yang tidak lagi muncul di setiap voting. Hadir 14 hari sejak 18 Desember, jadi menurut hitungan kami sampai sekitar 1 Januari.",
+    "en": "A limited map that is no longer in every vote. It is here for 14 days from 18 December, so by our count until around 1 January."
+   },
+   "game": "survive-dr-doom",
+   "pesan": "1586459576566284289",
+   "waktu": "2026-12-26T19:00:50.408Z",
+   "url": "https://discord.com/channels/1579728667465224235/1579749134636810310/1586458789551411293",
+   "status": "menunggu",
+   "kurang": "kalimatnya ikut berubah",
+   "pada": "2026-12-26T19:18:47.332Z"
   }
  ],
  "dibaca": {
@@ -2016,6 +2044,9 @@
   "1586453336725520498": "94df15fa98f9",
   "1586457328725524573": "195ab218e338",
   "1586457391392890884": "a781e5ccfb69",
-  "1586451265020371068": "a54aaa54e511"
+  "1586451265020371068": "a54aaa54e511",
+  "1586459641687052289": "6226cdcef874",
+  "1586459534589825148": "183ffac3e8fa",
+  "1586459576566284289": "c9ce1df24765"
  }
 }
