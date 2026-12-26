@@ -4,6 +4,7 @@
 // Level monster, lokasi boss, dan beacon Floor 3 dibaca dari gambar peta developer di #announcements, 20 Des
 // 2026 03.32 UTC. Nama dua NPC pemberi quest di peta itu buram, jadi tidak ditulis.
 // Race Monarch dan peluang tiap race dibaca dari gambar panel Destiny di #announcements, 20 Des 2026 05.21 UTC.
+// Krampus dan kode XMAS yang tak jalan: tulisan developer di #announcements, 25 Des 2026 sesudah 19.35 UTC (tempelan pemilik situs 26 Des).
 // Nama item, race, lineage, blessing, dan angkanya verbatim. Tier list & build = pendapat pemain, dan
 // halamannya menyebut begitu. Tak ada yang diuji di dalam game.
 export default {
@@ -19,7 +20,7 @@ export default {
       en: "Player picks for race, lineage and blessing, the odds of every race, Floor 3 monster levels, and both secret bosses.",
     },
   },
-  diperbarui: "2026-12-25T08:16:00Z",
+  diperbarui: "2026-12-26T02:58:00Z",
   ringkas: {
     id: "Ascendia Online adalah MMORPG di Roblox dari Joycade Studios, dengan dunia yang dibagi per floor dan terinspirasi dari Swordburst 2. Gamenya dibuka untuk umum 27 November 2026 dan sudah dikunjungi lebih dari 3 juta kali. Update besarnya keluar setiap Sabtu. Kodenya memberi race, lineage, dan blessing spins, atau drop rate 3x.",
     en: "Ascendia Online is an MMORPG on Roblox by Joycade Studios, with a world split into floors and inspired by Swordburst 2. It went public on 27 November 2026 and has passed 3 million visits. Big updates arrive every Saturday. Its codes give race, lineage and blessing spins, or a 3x drop rate.",
@@ -29,18 +30,13 @@ export default {
       // Pengumuman 25 Des 07.31 UTC menulis 20:00 UTC, tapi semenit kemudian (07.32) developer mengirim 19:00 UTC dengan
       // keterangan "update time ^". Event resminya di Roblox juga 19:00 UTC sampai 26 Des 16:00 UTC (dibaca 25 Des sesudah 08 UTC).
       sampai: "2026-12-26T16:00:00Z",
-      id: ["XMAS Floor Update, 26 Desember 02.00 WIB", "Di halaman event Roblox-nya, event ini berlangsung sampai 26 Desember pukul 23.00 WIB. Isinya dungeon Natal dengan boss dan senjata eksklusif. Kode lain dijanjikan saat updatenya keluar, dan satu kode 30 race spin kalau 5.000 orang atau lebih ikut berpartisipasi sebelum update."],
-      en: ["XMAS Floor Update, 25 December 19:00 UTC", "Its Roblox event page runs it until 26 December, 16:00 UTC. It brings a Christmas dungeon with an exclusive boss and weapon. More codes are promised when the update lands, plus a 30 race spin code if 5,000 or more people participate before the update."],
+      id: ["XMAS EVENT sampai 26 Desember, 23.00 WIB", "Itu jadwal di halaman event Roblox-nya. Isinya dungeon Natal dengan boss dan senjata eksklusif, dan pemain level 15 ke atas bisa masuk. Health boss-nya, Krampus, sudah dipotong setengah dan damage yang dibutuhkan sekarang 600k. Pemain di bawah level 130 memberi minimal 2.5k damage."],
+      en: ["XMAS EVENT until 26 December, 16:00 UTC", "That is the time on its Roblox event page. It has a Christmas dungeon with an exclusive boss and weapon, open to players from level 15. The boss, Krampus, had its health cut in half, and the required damage is now 600k. Players under level 130 deal at least 2.5k damage."],
     },
     {
       sampai: "2027-01-01T07:31:00Z",
-      id: ["XMAS dan UPDATESOON berlaku seminggu, sampai sekitar 1 Januari, 14.31 WIB", "XMAS memberi 25 Race Spins. UPDATESOON memberi 5 Race Spins dan 2 Blessing Spins. Jamnya dihitung dari pengumuman 25 Desember, karena developer cuma menulis kodenya berlaku 1 minggu."],
-      en: ["XMAS and UPDATESOON last a week, until around 1 January, 07:31 UTC", "XMAS gives 25 Race Spins. UPDATESOON gives 5 Race Spins and 2 Blessing Spins. The time is counted from the 25 December announcement, because the developer only wrote that the codes last 1 week."],
-    },
-    {
-      sampai: "2026-12-24T14:38:00Z",
-      id: ["Tiga kode berakhir sekitar 24 Desember, 21.38 WIB", "KANESRIGHTABTDATDOE, SubscribeToiaMiLb, dan SmallDelay. KANESRIGHTABTDATDOE adalah kode yang dijanjikan karena Hades extension molor. Developer menulis tanggalnya cuma perkiraan dan kodenya bisa mati lebih cepat, jadi pakai secepatnya."],
-      en: ["Three codes end around 24 December, 14:38 UTC", "KANESRIGHTABTDATDOE, SubscribeToiaMiLb and SmallDelay. KANESRIGHTABTDATDOE is the code promised for the Hades extension delay. The developer says the dates are estimates and codes may end sooner, so use them early."],
+      id: ["UPDATESOON berlaku seminggu, sampai sekitar 1 Januari, 14.31 WIB", "Hadiahnya 5 Race Spins dan 2 Blessing Spins. Jamnya dihitung dari pengumuman 25 Desember, karena developer cuma menulis kodenya berlaku 1 minggu."],
+      en: ["UPDATESOON lasts a week, until around 1 January, 07:31 UTC", "It gives 5 Race Spins and 2 Blessing Spins. The time is counted from the 25 December announcement, because the developer only wrote that the code lasts 1 week."],
     },
     {
       sampai: "2026-12-26T14:38:00Z",
@@ -54,8 +50,10 @@ export default {
     },
   ],
   ejaan: [
-    { kode: "KANESRIGHTABTDATDOE", id: "KANES, RIGHT, ABT, DAT, dan DOE disambung, huruf besar semua", en: "KANES, RIGHT, ABT, DAT and DOE joined together, all capitals" },
-    { kode: "SubscribeToiaMiLb", id: "SubscribeTo, lalu iaMiLb dengan hanya M dan L yang besar", en: "SubscribeTo, then iaMiLb with only the M and L in capitals" },
+    { kode: "XMAS4LIFE", id: "XMAS, angka 4, lalu LIFE, tanpa spasi", en: "XMAS, the number 4, then LIFE, no spaces" },
+    { kode: "LASTXMASRESTART", id: "LAST, XMAS, dan RESTART disambung, huruf besar semua", en: "LAST, XMAS and RESTART joined together, all capitals" },
+    { kode: "ZEUSXMAS", id: "ZEUS dan XMAS disambung, huruf besar semua", en: "ZEUS and XMAS joined together, all capitals" },
+    { kode: "ZeusFix", id: "huruf Z dan F besar, sisanya kecil", en: "a capital Z and F, the rest in lower case" },
     { kode: "IBYISGOATED", id: "IBY, IS, dan GOATED disambung, huruf besar semua", en: "IBY, IS and GOATED joined together, all capitals" },
     { kode: "FLOOR3NEW", id: "FLOOR, angka 3, lalu NEW, tanpa spasi", en: "FLOOR, the number 3, then NEW, no spaces" },
     { kode: "WhoDecidedThat", id: "tiga kata disambung, tiap kata diawali huruf besar", en: "three words joined together, each with a capital letter" },
@@ -63,8 +61,8 @@ export default {
     { kode: "FADE", id: "semuanya huruf besar", en: "all capitals" },
   ],
   ditolak: {
-    id: "Kodenya dimasukkan lewat Settings, lalu Codes. Beberapa kode cuma berlaku 1 hari sampai seminggu, dan yang dibagikan di acara Discord dibatasi 500 pemakaian.",
-    en: "Codes go in Settings, then Codes. Some only last from a day to a week, and the ones shared at Discord events are limited to 500 uses.",
+    id: "Kode XMAS memang tidak jalan. Developer sendiri yang menulisnya di Discord, jadi pakai kode Natal yang lain. Kodenya dimasukkan lewat Settings, lalu Codes. Beberapa kode cuma berlaku 1 hari sampai seminggu, dan yang dibagikan di acara Discord dibatasi 500 pemakaian.",
+    en: "The code XMAS does not work. The developer said so on Discord, so use the other Christmas codes. Codes go in Settings, then Codes. Some only last from a day to a week, and the ones shared at Discord events are limited to 500 uses.",
   },
   tier: {
     judul: { id: "Race, Lineage, dan Blessing terbaik", en: "Best Races, Lineages and Blessings" },
