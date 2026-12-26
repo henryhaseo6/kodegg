@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T16:51:55.071Z",
+ "updatedAt": "2026-12-26T16:59:08.202Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -5217,6 +5217,22 @@
     }
    }
   ],
+  "kontra": [
+   {
+    "id": "1586424846320318579",
+    "waktu": "2026-12-26T16:45:57.711Z",
+    "url": "https://www.roblox.com/events/5371391586336899739",
+    "jenis": "update",
+    "judul": {
+     "id": "Trade-Ups, Storage Units, dan Record & Replay di Kontra",
+     "en": "Trade-Ups, Storage Units and Record & Replay in Kontra"
+    },
+    "isi": {
+     "id": "Daftar fitur baru memuat Trade-Ups, Storage Units, dan Record & Replay, ditambah Analytics Redesign.",
+     "en": "The new features list includes Trade-Ups, Storage Units and Record & Replay, plus an Analytics Redesign."
+    }
+   }
+  ],
   "last-letter": [
    {
     "id": "1583982291821900642",
@@ -5643,6 +5659,39 @@
     "isi": {
      "id": "Event roleplay server-wide ini memberi token dan badge bagi pemain yang ikut serta.",
      "en": "This server-wide roleplay event lets players collect tokens and earn a badge by taking part."
+    }
+   }
+  ],
+  "mlbb": [
+   {
+    "id": "1586426392193798156",
+    "waktu": "2026-12-26T16:00:13.630Z",
+    "url": "https://discord.com/channels/342452785658331137/499431303482179584/1586413336809967657",
+    "jenis": "event",
+    "sampai": "2027-01-31",
+    "judul": {
+     "id": "January Exquisite Collection",
+     "en": "January Exquisite Collection"
+    },
+    "isi": {
+     "id": "Event 1 sampai 31 Januari dengan Collector skin baru Ixia \"Gilded Warden\" dan diskon 50% untuk 1X Draw pertama tiap hari.",
+     "en": "An event from 1 to 31 January with the new Collector skin Ixia \"Gilded Warden\" and 50% OFF on the first 1X Draw each day."
+    },
+    "rincian": {
+     "id": [
+      "Draw: 50% OFF untuk 1X Draw pertama per hari dengan Diamonds atau Crystals of Aurora",
+      "Shop: diskon 10% untuk Collector skin baru dan 20% untuk Luckybox skin yang kembali",
+      "StarLight: aktifkan StarLight Membership dengan 300 Diamonds untuk langsung dapat 300 Crystals of Aurora dan 2 Lightborn Keys lewat event Premium Supply",
+      "Collector skin kembali: Vexana \"The Sun Empress\", Gusion \"Night Owl\", Granger \"Agent Z\", Khufra \"Volcanic Overlord\"",
+      "Luckybox skin kembali: Chang'e \"Lunar Magic\", Claude \"Mecha Dragon\", Alice \"Wizardry Teacher\", dan skin lain"
+     ],
+     "en": [
+      "Draw: 50% OFF on the first 1X Draw per day using Diamonds or Crystals of Aurora",
+      "Shop: 10% OFF on the new Collector skin and 20% OFF on returning Luckybox skins",
+      "StarLight: activate StarLight Membership for 300 Diamonds to instantly receive 300 Crystals of Aurora and 2 Lightborn Keys via the Premium Supply event",
+      "Returning Collector skins: Vexana \"The Sun Empress\", Gusion \"Night Owl\", Granger \"Agent Z\", Khufra \"Volcanic Overlord\"",
+      "Returning Luckybox skins: Chang'e \"Lunar Magic\", Claude \"Mecha Dragon\", Alice \"Wizardry Teacher\", and other skins"
+     ]
     }
    }
   ],
@@ -10122,7 +10171,7 @@
    {
     "id": "1586426154917691434",
     "waktu": "2026-12-26T16:29:06.142Z",
-    "url": "https://discord.com/channels/1328110081136398427/1328110082226913470/1586420603492237463",
+    "url": "https://www.roblox.com/events/7642335920972235315",
     "jenis": "update",
     "sampai": "2027-01-09",
     "kode": [
@@ -10137,7 +10186,7 @@
     },
     "isi": {
      "id": "ENCHO dan HIDARI kembali sampai 27 Desember 2026 pukul 16:30 UTC, bersama 3 bundle baru dan hadiah Xmas Present baru.",
-     "en": "ENCHO and HIDARI are back until 27 December 2026 16:30 UTC, along with 3 new bundles and a new Xmas present."
+     "en": "ENCHO and HIDARI are back until 27 December 2026 at 16:30 UTC, along with 3 new bundles and a new Xmas Present reward."
     },
     "rincian": {
      "id": [
@@ -10146,17 +10195,19 @@
       "Nutcracker Bundle: The Nutcracker score effect, Walnut ball, The Nutcracker jersey, dan Ratking Creeping player card, stok hanya 5k",
       "The Classics Revisited Bundle: score effect [Supernova], [Time Stopper], dan [Moon Beam] dengan tampilan baru, stok hanya 5k, sampai 9 Januari 2027 pukul 16:30 UTC",
       "Krampus bundle: tetap tersedia",
+      "Santa dan elf: di Ranked ada peluang Santa dan elf menjatuhkan hadiah",
       "2X Lucky: lanjut tanpa henti sampai 1 Januari 2027 pukul 05:00 UTC",
       "Xmas Present: 500 Gems gratis, dan quest Win 10 Ranked Games untuk 10 Lucky Style Spins"
      ],
      "en": [
-      "ENCHO and HIDARI: back until 27 December 2026 16:30 UTC",
-      "Gingerbread Bundle: Gingerbread Dance score effect, Gingerbread ball and Gingerbread player card, until 31 December 2026 16:30 UTC",
-      "Nutcracker Bundle: The Nutcracker score effect, Walnut ball, The Nutcracker jersey and Ratking Creeping player card, only 5k in stock",
-      "The Classics Revisited Bundle: [Supernova], [Time Stopper] and [Moon Beam] score effects with a new look, only 5k in stock, until 9 January 2027 16:30 UTC",
+      "ENCHO and HIDARI: back until 27 December 2026 at 16:30 UTC",
+      "Gingerbread Bundle: Gingerbread Dance score effect, Gingerbread ball and Gingerbread player card, until 31 December 2026 at 16:30 UTC",
+      "Nutcracker Bundle: The Nutcracker score effect, Walnut ball, The Nutcracker jersey and Ratking Creeping player card, stock of only 5k",
+      "The Classics Revisited Bundle: [Supernova], [Time Stopper] and [Moon Beam] score effects with a new look, stock of only 5k, until 9 January 2027 at 16:30 UTC",
       "Krampus bundle: stays available",
-      "2X Lucky: continues non-stop until 1 January 2027 05:00 UTC",
-      "Xmas Present: 500 Gems for free, and a quest to Win 10 Ranked Games for 10 Lucky Style Spins"
+      "Santa and the elves: they can drop gifts in Ranked",
+      "2X Lucky: continues non-stop until 1 January 2027 at 05:00 UTC",
+      "Xmas Present: 500 free Gems, and a Win 10 Ranked Games quest for 10 Lucky Style Spins"
      ]
     }
    },
@@ -12374,7 +12425,12 @@
   "1584499952187478098": "4c37026d3ee4",
   "1586426154917691434": "01c26d76f03a",
   "1586426111087083644": "75b1b25dbbfe",
-  "1586426031705694281": "f8dfe7b2eb43"
+  "1586426031705694281": "f8dfe7b2eb43",
+  "1586420989884871633": "3791d3f1a4b6",
+  "1586424846320318579": "e33c95c36efb",
+  "1586426392193798156": "99566ae112fd",
+  "1586420910829798437": "0c3c0feddb52",
+  "1586426240586350684": "e70f6ebdfeed"
  },
  "ditahan": []
 }

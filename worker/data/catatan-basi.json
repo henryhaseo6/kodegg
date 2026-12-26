@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T16:18:10.156Z",
+ "updatedAt": "2026-12-26T16:59:08.211Z",
  "v": 1,
  "versi": 1,
  "temuan": [
@@ -32,6 +32,54 @@
      "jenis": "berubah",
      "kutipan": "NTE V1.6 \"Crimson Vows and Final Bows\" launches December 23 with new Limited S-Class Characters #Nitsa & #Ellie",
      "alasan": "Catatan bilang board Ellie mulai 13 Januari, tapi pengumuman bilang Ellie rilis bareng v1.6 pada 23 Desember."
+    }
+   ]
+  },
+  {
+   "id": "1586426154917691434",
+   "game": "volleyballlegends",
+   "waktu": "2026-12-26T16:29:06.142Z",
+   "url": "https://discord.com/channels/1328110081136398427/1328110082226913470/1586420603492237463",
+   "poin": [
+    {
+     "no": "angka1.5",
+     "bagian": "Jadwal event Natal 2026",
+     "teks": "Update 102: 26 Desember, 23.30 WIB. Isinya belum diumumkan.",
+     "jenis": "berubah",
+     "kutipan": "🎄 UPDATE 102 IS NOW LIVE!",
+     "alasan": "Catatan bilang isi Update 102 belum diumumkan, padahal sekarang sudah rilis dengan ENCHO, bundle, dan hadiah Natal baru."
+    },
+    {
+     "no": "angka1.9",
+     "bagian": "Jadwal event Natal 2026",
+     "teks": "3 bundle Natal: Sampai 26 Desember, 23.30 WIB.",
+     "jenis": "berubah",
+     "kutipan": "Available until 31 December 2026 16:30 UTC",
+     "alasan": "Catatan bilang 3 bundle Natal sampai 26 Desember 23.30 WIB, tapi Gingerbread sekarang sampai 31 Desember dan Classics sampai 9 Januari 2027."
+    }
+   ]
+  },
+  {
+   "id": "1586420910829798437",
+   "game": "volleyballlegends",
+   "waktu": "2026-12-26T16:30:19.417Z",
+   "url": "https://www.roblox.com/events/7642335920972235315",
+   "poin": [
+    {
+     "no": "angka3.18",
+     "bagian": "Kapan tiap style terakhir kembali",
+     "teks": "HIDARI: 25 Juli sampai 8 Agustus 2026. Sebelumnya 31 Desember 2025.",
+     "jenis": "berubah",
+     "kutipan": "ENCHO and HIDARI are back for 24 hours only!",
+     "alasan": "Catatan bilang HIDARI terakhir kembali 25 Juli sampai 8 Agustus 2026, padahal sekarang kembali lagi selama 24 jam."
+    },
+    {
+     "no": "angka3.21",
+     "bagian": "Kapan tiap style terakhir kembali",
+     "teks": "ENCHO: 27 Juni sampai 4 Juli 2026. Sebelumnya 28 Maret 2026.",
+     "jenis": "berubah",
+     "kutipan": "ENCHO and HIDARI are back for 24 hours only!",
+     "alasan": "Catatan bilang ENCHO terakhir kembali 27 Juni sampai 4 Juli 2026, padahal sekarang kembali lagi selama 24 jam."
     }
    ]
   }
@@ -657,6 +705,12 @@
   "1586411718219923487": "f9128c664bcb",
   "1586413285748693705": "dad225d76f74",
   "1586413631795626047": "592a0e708c37",
-  "1586413736678264933": "a36ab3fbd829"
+  "1586413736678264933": "a36ab3fbd829",
+  "1586426392193798156": "99566ae112fd",
+  "1586426240586350684": "e70f6ebdfeed",
+  "1586426111087083644": "75b1b25dbbfe",
+  "1586426154917691434": "01c26d76f03a",
+  "1586426031705694281": "f8dfe7b2eb43",
+  "1586420910829798437": "0c3c0feddb52"
  }
 }

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T16:13:03.596Z",
+  "updatedAt": "2026-12-26T16:53:05.813Z",
   "counts": {
     "active": 106,
     "archived": 200
@@ -38,22 +38,6 @@
       "publishedAt": "2026-12-26T04:00:06.000Z"
     },
     {
-      "game": "zzz",
-      "gameName": "Zenless Zone Zero",
-      "title": {
-        "en": "The Ridu Tour: Vlog Edition",
-        "id": "\"Tur Ridu - Edisi Vlog\""
-      },
-      "excerpt": {
-        "en": "\"Give it up for Ridu's rising stars — Madam Kafka and Miss Robin! They're here to bring us a short video of them taking a stroll through the city!\" \"Their journey's still ongoing! ",
-        "id": "\"Mari kita sambut bintang baru Ridu — Nona Kafka dan Nona Robin! Mereka hadir membawakan video pendek menjelajahi kota yang luar biasa untuk kita!\" \"Perjalanan mereka masih berlanj"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/26/cdf94e1ec421273056babd1313055028_4919240892449199835.png",
-      "url": "https://www.hoyolab.com/article/47950054",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-26T04:00:05.000Z"
-    },
-    {
       "game": "gi",
       "gameName": "Genshin Impact",
       "title": {
@@ -66,6 +50,22 @@
       },
       "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/25/0/8178ab396bf7f8aba92f61ab036eeaf3_2245606387858218126.jpeg",
       "url": "https://www.hoyolab.com/article/47950053",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-26T04:00:05.000Z"
+    },
+    {
+      "game": "zzz",
+      "gameName": "Zenless Zone Zero",
+      "title": {
+        "en": "The Ridu Tour: Vlog Edition",
+        "id": "\"Tur Ridu - Edisi Vlog\""
+      },
+      "excerpt": {
+        "en": "\"Give it up for Ridu's rising stars — Madam Kafka and Miss Robin! They're here to bring us a short video of them taking a stroll through the city!\" \"Their journey's still ongoing! ",
+        "id": "\"Mari kita sambut bintang baru Ridu — Nona Kafka dan Nona Robin! Mereka hadir membawakan video pendek menjelajahi kota yang luar biasa untuk kita!\" \"Perjalanan mereka masih berlanj"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/26/cdf94e1ec421273056babd1313055028_4919240892449199835.png",
+      "url": "https://www.hoyolab.com/article/47950054",
       "source": "HoYoLAB",
       "publishedAt": "2026-12-26T04:00:05.000Z"
     },
@@ -662,22 +662,6 @@
       "publishedAt": "2026-12-20T07:00:03.000Z"
     },
     {
-      "game": "hsr",
-      "gameName": "Honkai: Star Rail",
-      "title": {
-        "en": "Honkai: Star Rail × Zenless Zone Zero Collab Trailer: \"King of Drama\"",
-        "id": "Trailer Kolaborasi Honkai: Star Rail × Zenless Zone Zero: \"Raja Drama\""
-      },
-      "excerpt": {
-        "en": "\"A classic film requires a unique cast, a one-of-a-kind opening scene, a novel imagination, profound cinematography, and...\" \"A-And I think you can stop there...\" English Voice: El",
-        "id": "\"Sebuah film klasik membutuhkan pemeran yang unik, adegan pembuka yang istimewa, imajinasi yang segar, sinematografi yang mendalam, dan ...\" \"Ku-Kurasa cukup sampai di situ saja .."
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/20/56954be3652a96c8284102db23e8211a_5212802675959402705.jpg",
-      "url": "https://www.hoyolab.com/article/47881217",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-20T04:00:04.000Z"
-    },
-    {
       "game": "gi",
       "gameName": "Genshin Impact",
       "title": {
@@ -690,6 +674,22 @@
       },
       "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/18/0/caea5608baec0ea53553192c3d2a44f5_6390145067217718550.jpeg",
       "url": "https://www.hoyolab.com/article/47881218",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-20T04:00:04.000Z"
+    },
+    {
+      "game": "hsr",
+      "gameName": "Honkai: Star Rail",
+      "title": {
+        "en": "Honkai: Star Rail × Zenless Zone Zero Collab Trailer: \"King of Drama\"",
+        "id": "Trailer Kolaborasi Honkai: Star Rail × Zenless Zone Zero: \"Raja Drama\""
+      },
+      "excerpt": {
+        "en": "\"A classic film requires a unique cast, a one-of-a-kind opening scene, a novel imagination, profound cinematography, and...\" \"A-And I think you can stop there...\" English Voice: El",
+        "id": "\"Sebuah film klasik membutuhkan pemeran yang unik, adegan pembuka yang istimewa, imajinasi yang segar, sinematografi yang mendalam, dan ...\" \"Ku-Kurasa cukup sampai di situ saja .."
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/20/56954be3652a96c8284102db23e8211a_5212802675959402705.jpg",
+      "url": "https://www.hoyolab.com/article/47881217",
       "source": "HoYoLAB",
       "publishedAt": "2026-12-20T04:00:04.000Z"
     },

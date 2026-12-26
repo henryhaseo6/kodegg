@@ -43700,7 +43700,7 @@
   "ferin": {
    "tulis": "FERIN",
    "pertama": 1786208515719,
-   "terakhir": "2026-12-12"
+   "terakhir": "2026-12-26"
   },
   "sf90": {
    "tulis": "SF90",
@@ -43891,6 +43891,41 @@
   "plowing": {
    "tulis": "PLOWING",
    "pertama": 1797098809916,
+   "terakhir": "2026-12-26"
+  },
+  "flachbau": {
+   "tulis": "FLACHBAU",
+   "pertama": 1798304261077,
+   "terakhir": "2026-12-26"
+  },
+  "lowriders": {
+   "tulis": "LOWRIDERS",
+   "pertama": 1798304261077,
+   "terakhir": "2026-12-26"
+  },
+  "exhaust": {
+   "tulis": "EXHAUST",
+   "pertama": 1798304261077,
+   "terakhir": "2026-12-26"
+  },
+  "galor": {
+   "tulis": "GALOR",
+   "pertama": 1798304261077,
+   "terakhir": "2026-12-26"
+  },
+  "avant": {
+   "tulis": "AVANT",
+   "pertama": 1798304261077,
+   "terakhir": "2026-12-26"
+  },
+  "missed": {
+   "tulis": "MISSED",
+   "pertama": 1798304261077,
+   "terakhir": "2026-12-26"
+  },
+  "sticker": {
+   "tulis": "STICKER",
+   "pertama": 1798304261077,
    "terakhir": "2026-12-26"
   }
  },
@@ -111507,6 +111542,11 @@
   "stunt": {
    "tulis": "stunt",
    "pertama": 1797347331460,
+   "terakhir": "2026-12-26"
+  },
+  "pumps": {
+   "tulis": "Pumps",
+   "pertama": 1798304261077,
    "terakhir": "2026-12-26"
   }
  },

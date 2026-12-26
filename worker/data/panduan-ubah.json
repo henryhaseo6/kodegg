@@ -1274,6 +1274,62 @@
    "status": "menunggu",
    "kurang": "bukan perubahan angka di satu baris tabel",
    "pada": "2026-12-26T16:18:17.501Z"
+  },
+  {
+   "id": "284100ce1e",
+   "kunci": [
+    "baris",
+    "When each style was last available",
+    "ENCHO"
+   ],
+   "bagian": "When each style was last available",
+   "nama": "ENCHO",
+   "jenis": "berubah",
+   "lama": {
+    "id": "27 Juni sampai 4 Juli 2026. Sebelumnya 28 Maret 2026.",
+    "en": "27 June to 4 July 2026. Before that, 28 March 2026."
+   },
+   "kutipan": "ENCHO and HIDARI are here now until 27 December 2026 16:30 UTC. Get them while you can!",
+   "alasan": "ENCHO balik lagi sampai 27 Desember 2026, jadi jadwal terakhirnya bukan lagi 27 Juni sampai 4 Juli.",
+   "baru": {
+    "id": "26 sampai 27 Desember 2026. Sebelumnya 27 Juni sampai 4 Juli 2026.",
+    "en": "26 to 27 December 2026. Before that, 27 June to 4 July 2026."
+   },
+   "game": "volleyballlegends",
+   "pesan": "1586426154917691434",
+   "waktu": "2026-12-26T16:29:06.142Z",
+   "url": "https://discord.com/channels/1328110081136398427/1328110082226913470/1586420603492237463",
+   "status": "menunggu",
+   "kurang": "kalimatnya ikut berubah",
+   "pada": "2026-12-26T16:59:33.194Z"
+  },
+  {
+   "id": "0778ad82d8",
+   "kunci": [
+    "baris",
+    "When each style was last available",
+    "HIDARI"
+   ],
+   "bagian": "When each style was last available",
+   "nama": "HIDARI",
+   "jenis": "berubah",
+   "lama": {
+    "id": "25 Juli sampai 8 Agustus 2026. Sebelumnya 31 Desember 2025.",
+    "en": "25 July to 8 August 2026. Before that, 31 December 2025."
+   },
+   "kutipan": "ENCHO and HIDARI are here now until 27 December 2026 16:30 UTC. Get them while you can!",
+   "alasan": "HIDARI ikut kembali sampai 27 Desember 2026, jadi jadwal terakhirnya bergeser dari 25 Juli sampai 8 Agustus.",
+   "baru": {
+    "id": "26 sampai 27 Desember 2026. Sebelumnya 25 Juli sampai 8 Agustus 2026.",
+    "en": "26 to 27 December 2026. Before that, 25 July to 8 August 2026."
+   },
+   "game": "volleyballlegends",
+   "pesan": "1586426154917691434",
+   "waktu": "2026-12-26T16:29:06.142Z",
+   "url": "https://discord.com/channels/1328110081136398427/1328110082226913470/1586420603492237463",
+   "status": "menunggu",
+   "kurang": "kalimatnya ikut berubah",
+   "pada": "2026-12-26T16:59:33.194Z"
   }
  ],
  "dibaca": {
@@ -1891,6 +1947,12 @@
   "1586411718219923487": "f9128c664bcb",
   "1586413285748693705": "dad225d76f74",
   "1586413631795626047": "592a0e708c37",
-  "1586413736678264933": "a36ab3fbd829"
+  "1586413736678264933": "a36ab3fbd829",
+  "1586426392193798156": "99566ae112fd",
+  "1586426240586350684": "e70f6ebdfeed",
+  "1586426111087083644": "75b1b25dbbfe",
+  "1586426031705694281": "f8dfe7b2eb43",
+  "1586426154917691434": "01c26d76f03a",
+  "1586420910829798437": "0c3c0feddb52"
  }
 }

@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T16:12:37.492Z",
+ "updatedAt": "2026-12-26T16:52:33.454Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -28,161 +28,20 @@
   "1583056298260439101": "1585837891274145852",
   "1583072703068373043": "1585945270523265164",
   "1583100724567609525": "1584285119391338707",
-  "1583708059933614231": "1585954604246634549",
+  "1583708059933614231": "1586417674823536712",
   "1583710403215630387": "1586335733654757480",
   "1583839939781599292": "1586306104546173042",
   "1584088213268594859": "1586386811641528366",
-  "1584114733475438642": "1586413736678264933",
+  "1584114733475438642": "1586426392193798156",
   "1584467313623699549": "1586294402022641778",
   "1584487925129805874": "1586253584490823886",
-  "1584636479571886150": "1586411718219923487",
+  "1584636479571886150": "1586422537804320922",
   "1584951581517021235": "1586357546480967821",
   "1585613661584494734": "1586243970198016052",
   "1585708586577952921": "1586003308101894236",
   "1586003492919709857": "1586218666427682869"
  },
  "pesan": [
-  {
-   "id": "1584495278025613347",
-   "waktu": "2026-12-21T08:58:32.780000+00:00",
-   "game": "wos",
-   "platform": "mobile",
-   "server": "Whiteout Survival",
-   "url": "https://discord.com/channels/973157270554804264/973157271154614274/1584486422931443804",
-   "channelAsal": "Whiteout Survival #📝patch_notes",
-   "kode": [],
-   "kandidat": [],
-   "cuplikan": "15. Task List Optimization: The Task List now jumps to the next task scheduled for today. Chiefs can also add supported events to their phone's calendar to get reminders. 16. Alliance Vote Optimization: The details screen for a completed vote now has a \"Reinitiate\" button. R4 and"
-  },
-  {
-   "id": "1584495326822400002",
-   "waktu": "2026-12-21T08:58:44.414000+00:00",
-   "game": "wos",
-   "platform": "mobile",
-   "server": "Whiteout Survival",
-   "url": "https://discord.com/channels/973157270554804264/973157271154614274/1584486444100096171",
-   "channelAsal": "Whiteout Survival #📝patch_notes",
-   "kode": [],
-   "kandidat": [],
-   "cuplikan": "26. Spectral Ice Shack Optimization: Added cumulative Vivid Jam spending reward tiers. During the event, Chiefs can claim the corresponding rewards once their total Vivid Jam spending reaches the required amounts. 27. State of Power Preparation Points Rule Optimization: If a Chie"
-  },
-  {
-   "id": "1584495405687644161",
-   "waktu": "2026-12-21T08:37:48.814Z",
-   "game": "anime-crusaders",
-   "platform": "roblox",
-   "server": "Anime Crusaders X",
-   "url": "https://discord.com/channels/1216386578856022066/1399381537983823992/1584490060454174801",
-   "channelAsal": "Anime Crusaders X #announcements",
-   "kode": [],
-   "dihapus": true,
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "",
-   "gambar": 1,
-   "gambarSejak": "2026-12-21T12:42:07.855Z",
-   "ocr": {
-    "selesai": true,
-    "versi": 2,
-    "tanpaKode": true,
-    "waktu": "2026-12-21T12:52:45.374Z",
-    "gambar": 1,
-    "jejak": [
-     "AUNUUMEO",
-     "CRUSADERS"
-    ]
-   }
-  },
-  {
-   "id": "1584495442719146086",
-   "waktu": "2026-12-21T08:40:37.423Z",
-   "game": "anime-crusaders",
-   "platform": "roblox",
-   "server": "Anime Crusaders X",
-   "url": "https://discord.com/channels/1216386578856022066/1399381537983823992/1584490767651705044",
-   "channelAsal": "Anime Crusaders X #announcements",
-   "kode": [],
-   "dihapus": true,
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": ""
-  },
-  {
-   "id": "1584498021595615296",
-   "waktu": "2026-12-21T09:09:26.898000+00:00",
-   "jenis": "follow",
-   "game": "pixel-zombie-arena",
-   "platform": "roblox",
-   "server": "Pixel Zombie Arena #announcements",
-   "kandidat": []
-  },
-  {
-   "id": "1584498052159246456",
-   "waktu": "2026-12-21T09:09:34.185000+00:00",
-   "game": "hsr",
-   "platform": "mobile",
-   "server": "Honkai: Star Rail Official",
-   "url": "https://discord.com/channels/884849473329692723/894451265323552808/1584452467507077140",
-   "channelAsal": "Honkai: Star Rail Official #twitter-feed",
-   "kode": [],
-   "kandidat": [],
-   "cuplikan": "https://vxtwitter.com/honkaistarrail/status/2134891616359858209 Version 4.8 Update and Maintenance Notice Hello, Trailblazers! The Version 4.8 pre-installation will begin at 2026/12/21 14:00 (UTC+8). Trailblazers can download some resources in advance, allowing for faster game ac"
-  },
-  {
-   "id": "1584499952187478098",
-   "waktu": "2026-12-21T09:17:07.187000+00:00",
-   "game": "anime-crusaders",
-   "platform": "roblox",
-   "server": "Anime Crusaders X",
-   "url": "https://discord.com/channels/1216386578856022066/1399381537983823992/1584490767651705044",
-   "channelAsal": "Anime Crusaders X #「📢」announcements",
-   "kode": [],
-   "kandidat": [],
-   "cuplikan": "heads up if the boost isnt active in your run you need to rejoin!"
-  },
-  {
-   "id": "1584500751160447097",
-   "waktu": "2026-12-21T09:20:17.677000+00:00",
-   "game": "wos",
-   "platform": "mobile",
-   "server": "Whiteout Survival",
-   "url": "https://discord.com/channels/973157270554804264/973163367118282802/1584474994220732477",
-   "channelAsal": "Whiteout Survival #📱social_media_feed",
-   "kode": [],
-   "gambar": 1,
-   "kanal": "1584088213268594859",
-   "kandidat": [],
-   "cuplikan": "@here There is a new post on Facebook: https://www.facebook.com/photo.php?fbid=1165809559396508&set=a.244977714813035&type=3 Ice crystals sparkle and snowflakes swirl as the state gets ready for Wintertide Celebration! Come t Ice crystals sparkle and snowflakes swirl as the state",
-   "ai": true,
-   "gambarSejak": "2026-12-21T09:22:01.353Z",
-   "ocr": {
-    "selesai": true,
-    "versi": 2,
-    "tanpaKode": true,
-    "waktu": "2026-12-21T09:35:00.496Z",
-    "gambar": 1,
-    "jejak": [
-     "WHITE&UT",
-     "SURVIVAL",
-     "Event",
-     "Preview"
-    ]
-   }
-  },
-  {
-   "id": "1584505841569239082",
-   "waktu": "2026-12-21T09:40:31.325000+00:00",
-   "game": "gov",
-   "platform": "mobile",
-   "server": "NIKKE",
-   "url": "https://discord.com/channels/946719263866101821/946719766758973460/1584501389630111846",
-   "channelAsal": "NIKKE #game-news",
-   "kode": [],
-   "kandidat": [],
-   "cuplikan": "https://twitter.com/NIKKE_en/status/2134942342151049577 【List of Restricted Accounts Due to Misconduct (Updated on 2026/12/21)】 Commanders, Following the publication of the Misconduct Sanction List on November 20, we continue to detect and review misconduct. In this notice, we wi"
-  },
   {
    "id": "1584506969291759721",
    "waktu": "2026-12-21T09:30:18.984Z",
@@ -9367,7 +9226,7 @@
     },
     {
      "kode": "XMAS",
-     "status": "baru"
+     "status": "aktif"
     }
    ],
    "cuplikan": "USE CODE `BOMBSITE` AND `XMAS`",
@@ -15335,7 +15194,8 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "The December Exquisite Collection event is ending soon. The 10% OFF limited-time offer on the brand-new Collector skin Lylia \"Dragon Charmer\" is ending! This month, Collector skins Hanzo \"Soulfire Netherlord\", Harith \"Psychic\", Ruby \"Prismatic Plume\", and Wanwan \"Pixel Blast\" hav",
-   "ai": true
+   "ai": true,
+   "dihapus": true
   },
   {
    "id": "1586318143435972672",
@@ -15919,6 +15779,186 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "🌸 **Version 1.61 Sneak Peek** 🌸 Adventurers, does your favorite Flower Fairy Will have just the right attributes? In Version 1.61, you can keep them and give their levels another roll. ✨ Once your Will is eligible for Will Ascension, head to Will Generation and try Additional A",
+   "ai": true,
+   "dihapus": true
+  },
+  {
+   "id": "1586417674823536712",
+   "waktu": "2026-12-26T16:17:27.893000+00:00",
+   "game": "tlon",
+   "platform": "mobile",
+   "server": "The Legend of Neverland Global",
+   "url": "https://discord.com/channels/961211379472293908/961501958223577178/1586413335077978252",
+   "channelAsal": "The Legend of Neverland Global #🔝▸official-news",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "🌸 **Version 1.61 Sneak Peek** 🌸 Adventurers, does your favorite Flower Fairy Will have just the right attributes? In Version 1.61, you can keep them and give their levels another roll. ✨ Once your Will is eligible for Will Ascension, head to Will Generation and try Additional A"
+  },
+  {
+   "id": "1586422537804320922",
+   "waktu": "2026-12-26T16:36:47.318000+00:00",
+   "game": "mlbb",
+   "platform": "mobile",
+   "server": "Mobile Legends: Bang Bang",
+   "url": "https://discord.com/channels/342452785658331137/499431303482179584/1586316792911888497",
+   "channelAsal": "Mobile Legends: Bang Bang #official-news",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "The December Exquisite Collection event is ending soon. The 10% OFF limited-time offer on the brand-new Collector skin Lylia \"Dragon Charmer\" is ending! This month, Collector skins Hanzo \"Soulfire Netherlord\", Harith \"Psychic\", Ruby \"Prismatic Plume\", and Wanwan \"Pixel Blast\" hav"
+  },
+  {
+   "id": "1586425965536477316",
+   "waktu": "2026-12-26T16:17:27.893Z",
+   "game": null,
+   "platform": null,
+   "server": null,
+   "url": "https://discord.com/channels/1582805920658751550/1583708059933614231/1586417674823536712",
+   "channelAsal": null,
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "sebab": "server asalnya (ID 1582805920658751550) belum terdaftar",
+   "kandidat": [],
+   "cuplikan": "🌸 **Version 1.61 Sneak Peek** 🌸 Adventurers, does your favorite Flower Fairy Will have just the right attributes? In Version 1.61, you can keep them and give their levels another roll. ✨ Once your Will is eligible for Will Ascension, head to Will Generation and try Additional A",
+   "ai": true
+  },
+  {
+   "id": "1586426031705694281",
+   "waktu": "2026-12-26T16:29:37.776Z",
+   "game": "volleyballlegends",
+   "platform": "roblox",
+   "server": "Volleyball Legends",
+   "url": "https://discord.com/channels/1328110081136398427/1330373891402764338/1586420736174858383",
+   "channelAsal": "Volleyball Legends #codes",
+   "kode": [
+    {
+     "code": "DAILY_RETURNS",
+     "reward": "5 Lucky Style Spins",
+     "endsAt": null
+    },
+    {
+     "code": "ENCHO_IS_BACK",
+     "reward": "5 Lucky Style Spins",
+     "endsAt": null
+    },
+    {
+     "code": "BYE_2026",
+     "reward": "5 Lucky Ability Spins",
+     "endsAt": null
+    },
+    {
+     "code": "SERVERS_ARE_SUFFERING",
+     "reward": "5 Lucky Style Spins",
+     "endsAt": "2026-12-26T16:45:00.000Z"
+    }
+   ],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "# NEW CODES DAILY_RETURNS = 5 Lucky Style Spins ENCHO_IS_BACK = 5 Lucky Style Spins BYE_2026 = 5 Lucky Ability Spins # TEMPORARY CODE SERVERS_ARE_SUFFERING = 5 Lucky Style Spins (Expires <t:1798303500:R>)",
+   "ai": true
+  },
+  {
+   "id": "1586426111087083644",
+   "waktu": "2026-12-26T16:21:31.659Z",
+   "game": "volleyballlegends",
+   "platform": "roblox",
+   "server": "Volleyball Legends",
+   "url": "https://discord.com/channels/1328110081136398427/1328110082226913470/1586418697252380832",
+   "channelAsal": "Volleyball Legends #announcements",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "HELLO GUYS!!! @everyone https://youtu.be/UxxGcEmmrj4 PULL UP TO SEE WHO WILL RETURN NEXT!!😁 RETURNING IN 10 MINUTES... Which styles will return guys?!?!",
+   "ai": true
+  },
+  {
+   "id": "1586426154917691434",
+   "waktu": "2026-12-26T16:29:06.142Z",
+   "game": "volleyballlegends",
+   "platform": "roblox",
+   "server": "Volleyball Legends",
+   "url": "https://discord.com/channels/1328110081136398427/1328110082226913470/1586420603492237463",
+   "channelAsal": "Volleyball Legends #announcements",
+   "kode": [
+    {
+     "code": "DAILY_RETURNS",
+     "reward": "5 Lucky Style Spins",
+     "endsAt": "2027-01-09T16:30:00.000Z"
+    },
+    {
+     "code": "ENCHO_IS_BACK",
+     "reward": "5 Lucky Style Spins",
+     "endsAt": "2027-01-09T16:30:00.000Z"
+    },
+    {
+     "code": "BYE_2026",
+     "reward": "5 Lucky Ability Spins",
+     "endsAt": "2027-01-09T16:30:00.000Z"
+    },
+    {
+     "code": "SERVERS_ARE_SUFFERING",
+     "reward": "5 Lucky spins",
+     "endsAt": "2027-01-09T16:30:00.000Z"
+    }
+   ],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "# 🎄 UPDATE 102 IS NOW LIVE! @everyone **ENCHO + HIDARI** RETURN **3** NEW BUNDLES **SANTA & THE ELVES** IN RANKED 👀 **NEW XMAS PRESENT** 2x Lucky CONTINUES ## ENCHO + HIDARI RETURN **ENCHO** and **HIDARI** are here now until <t:1798389000:F>. Get them while you can! ## 3 NEW BU",
+   "ai": true
+  },
+  {
+   "id": "1586426240586350684",
+   "waktu": "2026-12-26T16:17:57.756Z",
+   "game": "volleyballlegends",
+   "platform": "roblox",
+   "server": "Volleyball Legends",
+   "url": "https://discord.com/channels/1328110081136398427/1358889836098093180/1586417800078041129",
+   "channelAsal": "Volleyball Legends #sub-announcements",
+   "kode": [
+    {
+     "code": "SERVERS_ARE_SUFFERING",
+     "reward": "5 Lucky spins",
+     "endsAt": "2026-12-26T16:45:00.000Z"
+    }
+   ],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "<@&1331080233956147200> The servers are suffering and so are the Spin Handouts - We're trying to resolve! In the meantime here's a code to make up for it! SERVERS_ARE_SUFFERING = 5 Lucky spins Expires <t:1798303500:R>!",
+   "ai": true
+  },
+  {
+   "id": "1586426319862759507",
+   "waktu": "2026-12-26T16:27:15.406Z",
+   "game": null,
+   "platform": "roblox",
+   "server": "Vikings Community",
+   "url": "https://discord.com/channels/445330765891371040/565265744133226504/1586420139031793705",
+   "channelAsal": "Vikings Community #announcements",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "sebab": "server Vikings Community menaungi beberapa game dan pesan ini tak menyebut yang mana",
+   "kandidat": [],
+   "cuplikan": "## ⚠️ Scam warning: \"I added you by accident\" Fake accounts are finding people through Discord servers, including Vikings, and sending them friend requests. They say they added you by accident or got the wrong person, act friendly, then ask you to play a mobile game with them. Af",
+   "ai": true
+  },
+  {
+   "id": "1586426392193798156",
+   "waktu": "2026-12-26T16:00:13.630Z",
+   "game": "mlbb",
+   "platform": "mobile",
+   "server": "Mobile Legends: Bang Bang",
+   "url": "https://discord.com/channels/342452785658331137/499431303482179584/1586413336809967657",
+   "channelAsal": "Mobile Legends: Bang Bang #official-news",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "The January Exquisite Collection event is coming soon! The brand-new Collector skin Ixia \"Gilded Warden\" will be available! Tap the video for a sneak peek at its visual effects. Limited-Time Offer: From 01/01 to 01/31, join the event for 50% OFF on your first 1X Draw per day usin",
    "ai": true
   }
  ]
