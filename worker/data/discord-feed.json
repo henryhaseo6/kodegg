@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T16:01:26.535Z",
+ "updatedAt": "2026-12-26T16:12:37.492Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -32,7 +32,7 @@
   "1583710403215630387": "1586335733654757480",
   "1583839939781599292": "1586306104546173042",
   "1584088213268594859": "1586386811641528366",
-  "1584114733475438642": "1586400218130288682",
+  "1584114733475438642": "1586413736678264933",
   "1584467313623699549": "1586294402022641778",
   "1584487925129805874": "1586253584490823886",
   "1584636479571886150": "1586411718219923487",
@@ -42,31 +42,6 @@
   "1586003492919709857": "1586218666427682869"
  },
  "pesan": [
-  {
-   "id": "1584495277459378228",
-   "waktu": "2026-12-21T08:58:32.645000+00:00",
-   "game": "wos",
-   "platform": "mobile",
-   "server": "Whiteout Survival",
-   "url": "https://discord.com/channels/973157270554804264/973157271154614274/1584486237736275970",
-   "channelAsal": "Whiteout Survival #📝patch_notes",
-   "kode": [],
-   "kandidat": [],
-   "cuplikan": "**DEC 21 UPDATE** We will perform a server restart on UTC 12/21/2026, from 06:00 to 08:00. You may experience a brief disconnection lasting 2 to 3 minutes during this time. If disconnected, please try reconnecting. [New Content] 1. \"Fire Crystal Age\" Expansion - Phase 2: As the w",
-   "ai": true
-  },
-  {
-   "id": "1584495277933596729",
-   "waktu": "2026-12-21T08:58:32.758000+00:00",
-   "game": "wos",
-   "platform": "mobile",
-   "server": "Whiteout Survival",
-   "url": "https://discord.com/channels/973157270554804264/973157271154614274/1584486336180654091",
-   "channelAsal": "Whiteout Survival #📝patch_notes",
-   "kode": [],
-   "kandidat": [],
-   "cuplikan": "7. Event Mission Optimization: Chief Gear and Chief Charm missions in Alliance Showdown, Armament Competition, King of Icefield, Hall of Chiefs, State of Power, and Alliance Mobilization will now track spending of specified upgrade materials instead of increases in Chief Gear and"
-  },
   {
    "id": "1584495278025613347",
    "waktu": "2026-12-21T08:58:32.780000+00:00",
@@ -15909,6 +15884,42 @@
    "kode": [],
    "kandidat": [],
    "cuplikan": "December StarLight is ending soon! Don't miss your last chance! For only 300 Diamonds, you can get the exclusive StarLight skin - Suyou \"Frostblade Duelist\"! Complete StarLight Tasks and level up to unlock the Painted Skin Suyou \"Primoblade Duelist\". In addition, StarLight Member"
+  },
+  {
+   "id": "1586413631795626047",
+   "waktu": "2026-12-26T16:00:13.646Z",
+   "game": "anime-pixel-legends",
+   "platform": "roblox",
+   "server": "Anime Pixel Legends",
+   "url": "https://discord.com/channels/1571332677007704127/1571333480300945448/1586413336877207725",
+   "channelAsal": "Anime Pixel Legends #update-log",
+   "kode": [
+    {
+     "code": "MASKSANDREAPERS",
+     "reward": "100K Gems + 1,500 Awakening Stones",
+     "endsAt": null
+    }
+   ],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "**🔥 DECEMBER 26 — GUILD REWORK** 🏰 Guilds - Guild progression up to Level 75 - 15 Guild Skills across three skill trees - Daily Guild Quests and improved check-in rewards - Guild-wide boosts and shared equipment - Weekly Guild Bosses and competitive rankings - Reworked Guild Sh",
+   "ai": true
+  },
+  {
+   "id": "1586413736678264933",
+   "waktu": "2026-12-26T16:00:13.217Z",
+   "game": "tlon",
+   "platform": "mobile",
+   "server": "The Legend of Neverland Global",
+   "url": "https://discord.com/channels/961211379472293908/961501958223577178/1586413335077978252",
+   "channelAsal": "The Legend of Neverland Global #🔝▸official-news",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "🌸 **Version 1.61 Sneak Peek** 🌸 Adventurers, does your favorite Flower Fairy Will have just the right attributes? In Version 1.61, you can keep them and give their levels another roll. ✨ Once your Will is eligible for Will Ascension, head to Will Generation and try Additional A",
+   "ai": true
   }
  ]
 }

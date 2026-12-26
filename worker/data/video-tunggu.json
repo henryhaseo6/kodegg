@@ -536,10 +536,53 @@
     }
    ]
   },
+  "roblox:anime-pixel-legends": {
+   "nama": "Anime Pixel Legends",
+   "slug": "anime-pixel-legends",
+   "pemain": 1369970,
+   "jenis": "baru",
+   "sejak": "2026-12-26T16:18:27.556Z",
+   "kode": [
+    {
+     "code": "MASKSANDREAPERS",
+     "reward": "100K Gems + 1,500 Awakening Stones",
+     "baru": true,
+     "resmi": true,
+     "s": "cd86eba39c",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "Anime Pixel Legends #update-log",
+        "waktu": "2026-12-26T16:00:13.646Z",
+        "url": "https://discord.com/channels/1571332677007704127/1571333480300945448/1586413336877207725",
+        "teks": "…nt pieces\n- New Secret Mask of the Owl Empress\n💎 Progression\n- Awakening Stones replace Mythic medals\n- Farm Awakening Stones through Raids and Infinite Mode\n- Masks and Reapers awakenings unlocked\n- New Pet, Charm and Equipment collection rewards\n🎁 Codes\n- MASKSANDREAPERS — 100K Gems, 1,500 Awakening Stones\n\n\n<@&1577812744399224963>"
+       }
+      ]
+     }
+    },
+    {
+     "code": "CONTRACTQUEEN",
+     "reward": "50K gems, 500 crest tokens. LEVEL REQ: 25",
+     "resmi": true,
+     "s": "98325cd692",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "code": "MASKSANDREAPERS",
+     "reward": "100K Gems + 1,500 Awakening Stones",
+     "sejak": "2026-12-26T16:00:13.646Z",
+     "resmi": true,
+     "date": "2026-12-26T16:00:13.646Z"
+    }
+   ]
+  },
   "roblox:fish-for-secret-animals": {
    "nama": "Fish for Secret Animals",
    "slug": "fish-for-secret-animals",
-   "pemain": 26178,
+   "pemain": 20085,
    "jenis": "baru",
    "sejak": "2026-12-26T15:35:13.462Z",
    "kode": [
@@ -776,7 +819,7 @@
   "roblox:arise-crossover": {
    "nama": "Arise Crossover",
    "slug": "arise-crossover",
-   "pemain": 3062,
+   "pemain": 2930,
    "jenis": "baru",
    "sejak": "2026-12-26T15:35:13.462Z",
    "kode": [
@@ -1002,7 +1045,7 @@
   "roblox:anime-fighters-simulator": {
    "nama": "Anime Fighters",
    "slug": "anime-fighters-simulator",
-   "pemain": 847,
+   "pemain": 865,
    "jenis": "baru",
    "sejak": "2026-12-26T15:35:13.462Z",
    "kode": [
@@ -1144,6 +1187,28 @@
      "firstSeenAt": "2026-12-26T15:22:46.026Z",
      "fetchedAt": "2026-12-26T15:22:46.026Z",
      "reward": ""
+    }
+   ]
+  },
+  "roblox:a-lions-pride": {
+   "nama": "A Lion's Pride",
+   "slug": "a-lions-pride",
+   "pemain": 2059,
+   "jenis": "susulan",
+   "sejak": "2026-12-26T16:18:27.556Z",
+   "kode": [
+    {
+     "code": "100kgroupmembers",
+     "reward": "Golden Leaf Necklace",
+     "s": "582843c46d",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg",
+       "Roblox Den"
+      ],
+      "hadiahSumber": "Golden Leaf Necklace",
+      "resmi": []
+     }
     }
    ]
   }

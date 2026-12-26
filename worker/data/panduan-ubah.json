@@ -1249,6 +1249,31 @@
    "pada": "2026-12-26T02:50:06.847Z",
    "sebab": "ditulis",
    "diputus": "2026-12-26T04:07:02.432Z"
+  },
+  {
+   "id": "26bc7a2e12",
+   "kunci": [
+    "baris",
+    "Bosses and their timers",
+    "Twin Devils"
+   ],
+   "bagian": "Bosses and their timers",
+   "nama": "Twin Devils",
+   "jenis": "hapus",
+   "lama": {
+    "id": "Dua boss sekaligus. Kalau salah satunya di bawah 30% HP, keduanya menyatu. Semua drop-nya LIMITED.",
+    "en": "Two bosses at once. When one drops below 30% HP they fuse. All their drops are LIMITED."
+   },
+   "kutipan": "- New two-phase raid replacing Twin Devils",
+   "alasan": "Twin Devils digantikan raid baru Owl Empress, jadi baris Twin Devils dihapus dari game.",
+   "baru": null,
+   "game": "anime-pixel-legends",
+   "pesan": "1586413631795626047",
+   "waktu": "2026-12-26T16:00:13.646Z",
+   "url": "https://discord.com/channels/1571332677007704127/1571333480300945448/1586413336877207725",
+   "status": "menunggu",
+   "kurang": "bukan perubahan angka di satu baris tabel",
+   "pada": "2026-12-26T16:18:17.501Z"
   }
  ],
  "dibaca": {
@@ -1864,6 +1889,8 @@
   "1586400152422318223": "9411c502ffd9",
   "1586400218130288682": "fa1d13cba49a",
   "1586411718219923487": "f9128c664bcb",
-  "1586413285748693705": "dad225d76f74"
+  "1586413285748693705": "dad225d76f74",
+  "1586413631795626047": "592a0e708c37",
+  "1586413736678264933": "a36ab3fbd829"
  }
 }
