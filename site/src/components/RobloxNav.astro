@@ -1,19 +1,15 @@
 ---
-// Sub-navigasi vertikal Roblox (tampilan Konsol): semua game · kode minggu ini
-// · kode promo. active = "all" | "week" | "promo".
+// Tab bagian Roblox, di bawah gambar atas: semua game, kode minggu ini, kode promo.
+// active = "all" | "week" | "promo"; genre = halaman daftar satu genre (bagian dari "semua game").
+import Tab from "./Tab.astro";
 import { robloxHome } from "../lib/routes.mjs";
-const { lang, active = "all" } = Astro.props;
+const { lang, active = "all", genre = false } = Astro.props;
 const id = lang === "id";
-const items = [
+const tab = [
   { k: "all", label: id ? "Semua game" : "All games", href: robloxHome(lang) },
   { k: "week", label: id ? "Kode minggu ini" : "Codes this week", href: `/${lang}/roblox/codes-this-week/` },
   { k: "promo", label: id ? "Kode promo" : "Promo codes", href: `/${lang}/roblox/promo-codes/` },
-];
+].map(({ k, ...x }) => ({ ...x, kini: k !== active ? undefined : genre ? ("true" as const) : ("page" as const) }));
 ---
 
-<nav class="rb-nav" aria-label="Roblox">
-  <span class="rb-nav-tag">ROBLOX</span>
-  {items.map((it) => (
-    <a href={it.href} class:list={{ on: it.k === active }} aria-current={it.k === active ? "page" : undefined}>{it.label}</a>
-  ))}
-</nav>
+<Tab label={id ? "Bagian Roblox" : "Roblox sections"} tab={tab} ungu />

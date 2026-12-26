@@ -1,0 +1,35 @@
+---
+// Baris tab di bawah gambar atas: bagian halaman game (TabGame) dan bagian Roblox (RobloxNav).
+interface Props { label: string; tab: { label: string; href: string; n?: number | null; /** "page" = halaman ini, "true" = halaman di dalam bagian itu. */ kini?: "page" | "true" }[]; ungu?: boolean }
+const { label, tab, ungu = false } = Astro.props;
+---
+
+<nav class:list={["tg", { ungu }]} aria-label={label}>
+  <div>
+    {tab.map((x) => (
+      <a href={x.href} aria-current={x.kini}>{x.label}{x.n != null && <span>{x.n}</span>}</a>
+    ))}
+  </div>
+</nav>
+
+<style>
+  .tg { border-bottom: 1px solid var(--line); background: var(--bg2); }
+  .tg > div { display: flex; max-width: 1440px; margin: 0 auto; padding: 0 20px; box-sizing: border-box; overflow-x: auto; }
+  .tg a { display: flex; align-items: baseline; gap: 8px; padding: 13px 18px 11px; border-bottom: 2px solid transparent; font-family: "Space Grotesk", sans-serif; font-size: 15px; font-weight: 700; color: var(--muted); text-decoration: none; white-space: nowrap; }
+  .tg a:first-child { margin-left: -18px; }
+  .tg a:hover { color: #fff; }
+  .tg a[aria-current] { color: #fff; border-color: var(--acc); }
+  .tg span { font-family: var(--mono); font-size: 11.5px; font-weight: 400; color: var(--faint); }
+  .tg a[aria-current] span { color: var(--acc); }
+  .tg.ungu a[aria-current] { border-color: var(--rbx); }
+  .tg.ungu a[aria-current] span { color: var(--rbx); }
+  @media (max-width: 760px) {
+    .tg > div { padding: 0; }
+    .tg a { flex: 1; justify-content: center; gap: 6px; padding: 13px 7px 11px; }
+    .tg a:first-child { margin-left: 0; }
+  }
+  @media (max-width: 365px) {
+    .tg a { gap: 4px; padding-left: 5px; padding-right: 5px; font-size: 13px; }
+    .tg span { font-size: 10.5px; }
+  }
+</style>

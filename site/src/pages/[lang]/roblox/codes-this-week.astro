@@ -24,6 +24,7 @@ import Base from "../../../layouts/Base.astro";
 import Header from "../../../components/Header.astro";
 import KepalaHalaman from "../../../components/KepalaHalaman.astro";
 import Footer from "../../../components/Footer.astro";
+import Breadcrumb from "../../../components/Breadcrumb.astro";
 import RobloxNav from "../../../components/RobloxNav.astro";
 import "../../../styles/roblox.css";
 import CopyScript from "../../../components/CopyScript.astro";
@@ -105,7 +106,7 @@ const jsonLd = [
 
 <Base lang={lang} title={meta.title} description={meta.desc} paths={PATHS} jsonLd={jsonLd} ogImage="/assets/og/roblox-hub.png">
   <Header lang={lang} active={null} paths={PATHS} />
-  <RobloxNav lang={lang} active="week" />
+  <Breadcrumb lang={lang} items={[{ label: "Roblox", href: robloxHome(lang) }, { label: id ? "Kode minggu ini" : "Codes this week" }]} />
   <main id="main" class="rb">
     <KepalaHalaman
       lang={lang}
@@ -120,6 +121,7 @@ const jsonLd = [
       <span><b>{data.totalKode}</b>{id ? "kode baru" : "new codes"}</span>
       <span><b>{data.totalGame}</b>{id ? "game" : "games"}</span>
     </KepalaHalaman>
+    <RobloxNav lang={lang} active="week" />
     <div class="rb-body">
       <div class="rb-main">
         {data.games.length === 0 ? (

@@ -22,7 +22,7 @@ const terbaru = data[0]?.ubah;
 ---
 
 <Header lang={lang} active="guides" paths={langPaths("guides")} />
-<Breadcrumb items={[{ label: "KodeGG", href: `/${lang}/` }, { label: id ? "Panduan" : "Guides" }]} />
+<Breadcrumb lang={lang} items={[{ label: id ? "Panduan" : "Guides" }]} />
 <main id="main">
 <KepalaHalaman lang={lang} banner="panduan" judul={id ? "Semua panduan game" : "All game guides"} ket={id
     ? `${data.length} game dengan ${f(topik)} topik: tier list, build, boss, peluang, dan biaya upgrade. Isinya dirangkum dari catatan resmi developer dan pemain di Discord gamenya.`

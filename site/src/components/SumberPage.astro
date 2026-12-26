@@ -52,7 +52,7 @@ const kelompok = [
 ---
 
 <Header lang={lang} active={null} paths={langPaths("sources")} />
-<Breadcrumb items={[{ label: id ? "Beranda" : "Home", href: route("home", lang) }, { label: id ? "Sumber data" : "Data sources" }]} />
+<Breadcrumb lang={lang} items={[{ label: id ? "Sumber data" : "Data sources" }]} />
 <main id="main" class="kg-doc sb">
   <h1>{id ? "Sumber data" : "Data sources"}</h1>
   <p class="sb-lead">
