@@ -9,6 +9,7 @@
 // jumlahnya ratusan; jam setempat & hitung mundurnya ditambahkan skrip). Yang tampil bertahap (TAHAP game).
 import AdSlot from "./AdSlot.astro";
 import Header from "./Header.astro";
+import Breadcrumb from "./Breadcrumb.astro";
 import KepalaHalaman from "./KepalaHalaman.astro";
 import Footer from "./Footer.astro";
 import EventRow from "./EventRow.astro";
@@ -49,6 +50,7 @@ const L = {
 ---
 
 <Header lang={lang} active="news" paths={langPaths("calendar")} />
+<Breadcrumb lang={lang} items={[{ label: tr("nav.news"), href: route("news", lang) }, { label: id ? "Kalender" : "Calendar" }]} />
 <main id="main" class="cal">
   <KepalaHalaman
     lang={lang}

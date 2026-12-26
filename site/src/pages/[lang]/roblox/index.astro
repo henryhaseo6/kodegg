@@ -10,6 +10,7 @@ import Base from "../../../layouts/Base.astro";
 import Header from "../../../components/Header.astro";
 import KepalaHalaman from "../../../components/KepalaHalaman.astro";
 import Footer from "../../../components/Footer.astro";
+import Breadcrumb from "../../../components/Breadcrumb.astro";
 import RobloxNav from "../../../components/RobloxNav.astro";
 import CopyScript from "../../../components/CopyScript.astro";
 import "../../../styles/roblox.css";
@@ -94,7 +95,7 @@ function fmtPlayers(n) {
 
 <Base lang={lang} title={meta.title} description={meta.desc} paths={robloxHomePaths()} jsonLd={jsonLd} ogImage="/assets/og/roblox-hub.png">
   <Header lang={lang} active={null} paths={robloxHomePaths()} />
-  <RobloxNav lang={lang} active="all" />
+  <Breadcrumb lang={lang} items={[{ label: "Roblox" }]} />
   <main id="main" class="rb">
     <KepalaHalaman lang={lang} banner="roblox" ungu chip="ROBLOX" judul={id ? "Kode Roblox terbaru" : "Latest Roblox codes"} ket={id
             ? `Kode aktif untuk ${games.length.toLocaleString("id-ID")} game Roblox populer. Tiap jam kami membandingkan Discord resmi developer, deskripsi resmi game, dan beberapa situs pelacak kode. Cari game, lalu klik untuk lihat semua kode dan cara redeem.`
@@ -103,6 +104,7 @@ function fmtPlayers(n) {
           <span><b>{new Intl.NumberFormat(id ? "id-ID" : "en-GB").format(n)}</b>{label}</span>
         ))}
     </KepalaHalaman>
+    <RobloxNav lang={lang} active="all" />
 
     <div class="rb-body">
       <section class="rb-main" aria-label={id ? "Daftar game Roblox" : "Roblox games"}>

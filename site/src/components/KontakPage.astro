@@ -20,7 +20,7 @@ const cards = id
 ---
 
 <Header lang={lang} active={null} paths={langPaths("contact")} />
-<Breadcrumb items={[{ label: id ? "Beranda" : "Home", href: route("home", lang) }, { label: id ? "Kontak" : "Contact" }]} />
+<Breadcrumb lang={lang} items={[{ label: id ? "Kontak" : "Contact" }]} />
 <main id="main" class="kg-doc">
   <h1>
     {id ? "Kontak" : "Contact"}

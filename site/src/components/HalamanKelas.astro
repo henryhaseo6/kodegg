@@ -55,7 +55,7 @@ const jsonLd = [
 
 <Base lang={lang} title={title} description={desc} paths={paths} jsonLd={jsonLd} ogImage={game.og} iklan>
   <Header lang={lang} active={null} paths={paths} />
-  <Breadcrumb items={[{ label: "KodeGG", href: `/${lang}/` }, ...jejak, { label: k.nama }]} />
+  <Breadcrumb lang={lang} items={[...jejak, { label: k.nama }]} />
   <main id="main" class:list={["gp", "hk", { "gp-rbx": game.roblox }]}>
     <section class:list={["gp-hero", { "ada-gambar": k.utama }]}>
       {k.utama && <GambarAtas lang={lang} nama={N} gambar={k.utama} alt={k.utama[lang]} ket={k.utama[lang]} />}

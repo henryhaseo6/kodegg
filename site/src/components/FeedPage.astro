@@ -6,6 +6,7 @@
 // Atas: strip "berakhir segera" + tautan Kalender. Saringan: platform, jenis, nama game.
 import AdSlot from "./AdSlot.astro";
 import Header from "./Header.astro";
+import Breadcrumb from "./Breadcrumb.astro";
 import KepalaHalaman from "./KepalaHalaman.astro";
 import Footer from "./Footer.astro";
 import FeedRow from "./FeedRow.astro";
@@ -35,6 +36,7 @@ const baris = [...data.updates.map((u) => ({ u, ms: Date.parse(u.waktu) })), ...
 ---
 
 <Header lang={lang} active="news" paths={langPaths("news")} />
+<Breadcrumb lang={lang} items={[{ label: tr("nav.news") }]} />
 <main id="main" class="fp">
   <KepalaHalaman lang={lang} banner="update" judul={tr("feed.title")} ket={tr("feed.desc")}>
       <span><b>{fmtNum(baris.length)}</b>{tr("feed.shown")}</span>

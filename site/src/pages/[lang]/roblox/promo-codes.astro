@@ -6,6 +6,7 @@ import Base from "../../../layouts/Base.astro";
 import Header from "../../../components/Header.astro";
 import KepalaHalaman from "../../../components/KepalaHalaman.astro";
 import Footer from "../../../components/Footer.astro";
+import Breadcrumb from "../../../components/Breadcrumb.astro";
 import RobloxNav from "../../../components/RobloxNav.astro";
 import "../../../styles/roblox.css";
 import CopyScript from "../../../components/CopyScript.astro";
@@ -94,7 +95,7 @@ const SectionHead = "font-family:'Space Grotesk',sans-serif; font-weight:700; fo
 
 <Base lang={lang} title={meta.title} description={meta.desc} paths={{ id: "/id/roblox/promo-codes/", en: "/en/roblox/promo-codes/" }} jsonLd={jsonLd} ogImage="/assets/og/roblox-promo.png">
   <Header lang={lang} active={null} paths={{ id: "/id/roblox/promo-codes/", en: "/en/roblox/promo-codes/" }} />
-  <RobloxNav lang={lang} active="promo" />
+  <Breadcrumb lang={lang} items={[{ label: "Roblox", href: robloxHome(lang) }, { label: id ? "Kode promo" : "Promo codes" }]} />
   <main id="main" class="rb">
     <KepalaHalaman
       lang={lang}
@@ -109,6 +110,7 @@ const SectionHead = "font-family:'Space Grotesk',sans-serif; font-weight:700; fo
       <span><b>{promo.active.length}</b>{id ? "aktif" : "active"}</span>
       <span><b>{promo.archive.length}</b>{id ? "arsip" : "archived"}</span>
     </KepalaHalaman>
+    <RobloxNav lang={lang} active="promo" />
     <div class="rb-body">
       <div class="rb-main">
         <div class="rb-sh">

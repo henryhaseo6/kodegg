@@ -42,7 +42,7 @@ const badge = [
 ---
 
 <Header lang={lang} active={null} paths={langPaths("about")} />
-<Breadcrumb items={[{ label: id ? "Beranda" : "Home", href: route("home", lang) }, { label: id ? "Tentang" : "About" }]} />
+<Breadcrumb lang={lang} items={[{ label: id ? "Tentang" : "About" }]} />
 <main id="main" class="kg-doc tt">
   <h1>{id ? "Tentang KodeGG" : "About KodeGG"}</h1>
   <p class="tt-lead">

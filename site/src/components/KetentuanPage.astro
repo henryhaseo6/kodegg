@@ -33,7 +33,7 @@ const sections = id
 ---
 
 <Header lang={lang} active={null} paths={langPaths("terms")} />
-<Breadcrumb items={[{ label: id ? "Beranda" : "Home", href: route("home", lang) }, { label: id ? "Ketentuan" : "Terms" }]} />
+<Breadcrumb lang={lang} items={[{ label: id ? "Ketentuan" : "Terms" }]} />
 <main id="main" class="kg-doc">
   <h1>
     {id ? "Ketentuan Layanan" : "Terms of Service"}

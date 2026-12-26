@@ -55,7 +55,7 @@ if (adsOn) {
 ---
 
 <Header lang={lang} active={null} paths={langPaths("privacy")} />
-<Breadcrumb items={[{ label: id ? "Beranda" : "Home", href: route("home", lang) }, { label: id ? "Privasi" : "Privacy" }]} />
+<Breadcrumb lang={lang} items={[{ label: id ? "Privasi" : "Privacy" }]} />
 <main id="main" class="kg-doc">
   <h1>
     {id ? "Kebijakan Privasi" : "Privacy Policy"}

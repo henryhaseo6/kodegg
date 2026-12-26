@@ -1,26 +1,31 @@
 ---
-// Breadcrumb — jejak navigasi ke halaman terkait. items: [{label, href?}].
-// Item terakhir = halaman saat ini (tanpa tautan).
-const { items = [] } = Astro.props;
+// Breadcrumb: baris tepat di bawah menu, sama letak dan tingginya di semua halaman (kecuali beranda dan 404).
+// "KodeGG" selalu yang pertama. items: [{label, href?}] sesudahnya; yang terakhir = halaman ini, tanpa tautan.
+// Selalu satu baris: kalau tak muat, nama terpanjang yang dipotong lebih dulu, yang lain tetap utuh.
+const { lang, items = [] } = Astro.props;
+const semua = [{ label: "KodeGG", href: `/${lang}/` }, ...items];
+const terpanjang = Math.max(...semua.map((x) => x.label.length));
+const potong = terpanjang > 9 ? semua.findIndex((x) => x.label.length === terpanjang) : -1;
 ---
 
-<nav aria-label="Breadcrumb" style="border-bottom:1px solid var(--line);"><div style="max-width:1440px; margin:0 auto; padding:10px 20px; box-sizing:border-box;">
-  <ol style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:0; padding:0; list-style:none; font-family:var(--mono); font-size:12px;">
-    {
-      items.map((it, i) => (
-        <li style="display:flex; align-items:center; gap:8px; min-width:0;">
-          {it.href ? (
-            <a href={it.href} class="gg-crumb" style="color:var(--faint); text-decoration:none;">
-              {it.label}
-            </a>
-          ) : (
-            <span aria-current="page" style="color:var(--muted); overflow:hidden; text-overflow:ellipsis; white-space:nowrap; max-width:48ch;">
-              {it.label}
-            </span>
-          )}
-          {i < items.length - 1 && <span aria-hidden="true" style="color:var(--line2);">/</span>}
-        </li>
-      ))
-    }
+<nav class="bc" aria-label="Breadcrumb">
+  <ol>
+    {semua.map((x, i) => <li class:list={{ potong: i === potong }}>{x.href ? <a href={x.href}>{x.label}</a> : <span aria-current="page">{x.label}</span>}</li>)}
   </ol>
-</div></nav>
+</nav>
+
+<style>
+  .bc { border-bottom: 1px solid var(--line); }
+  .bc ol { display: flex; max-width: 1440px; margin: 0 auto; padding: 10px 20px; box-sizing: border-box; list-style: none; font-family: var(--mono); font-size: 12px; line-height: 18px; white-space: nowrap; }
+  .bc li { display: flex; flex: 0 1 auto; min-width: 0; }
+  .bc li.potong { flex-shrink: 1000; min-width: 9ch; }
+  .bc li + li::before { content: "/"; margin: 0 8px; color: var(--line2); }
+  .bc a, .bc span { overflow: hidden; text-overflow: ellipsis; }
+  .bc a { color: var(--faint); text-decoration: none; }
+  .bc a:hover { color: var(--acc); }
+  .bc span { color: var(--muted); }
+  @media (max-width: 760px) {
+    .bc ol { padding-left: 14px; padding-right: 14px; }
+    .bc li + li::before { margin: 0 5px; }
+  }
+</style>

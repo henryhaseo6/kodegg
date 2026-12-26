@@ -102,14 +102,13 @@ function fmtPlayers(n) {
 <Base lang={lang} title={meta.title} description={meta.desc} paths={paths} jsonLd={jsonLd} noindex={pageNo > 1} ogImage="/assets/og/roblox-hub.png">
   <Header lang={lang} active={null} paths={paths} />
   <Breadcrumb
+    lang={lang}
     items={[
-      { label: "KodeGG", href: `/${lang}/` },
       { label: "Roblox", href: robloxHome(lang) },
       pageNo > 1 ? { label, href: genreHubPath(lang, slug) } : { label },
       ...(pageNo > 1 ? [{ label: id ? `Hal. ${pageNo}` : `Page ${pageNo}` }] : []),
     ]}
   />
-  <RobloxNav lang={lang} active={null} />
   <main id="main" class="rb">
     <KepalaHalaman
       lang={lang}
@@ -125,6 +124,7 @@ function fmtPlayers(n) {
         <span><b>{typeof n === "number" ? nf.format(n) : n}</b>{lb}</span>
       ))}
     </KepalaHalaman>
+    <RobloxNav lang={lang} genre />
 
     <div class="rb-body">
       <section class="rb-main" aria-label={id ? `Game Roblox ${label}` : `Roblox ${label} games`}>
