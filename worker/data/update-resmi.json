@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T11:31:51.849Z",
+ "updatedAt": "2026-12-26T12:12:04.533Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -7193,6 +7193,46 @@
   ],
   "restaurant-tycoon-3": [
    {
+    "id": "1586353564350152745",
+    "waktu": "2026-12-26T12:00:05.494Z",
+    "url": "https://discord.com/channels/285276870159630338/574234262405120007/1586352904707768381",
+    "jenis": "update",
+    "kode": [
+     "ultrawdj"
+    ],
+    "judul": {
+     "id": "Ultraw DJ Update",
+     "en": "Ultraw DJ Update"
+    },
+    "isi": {
+     "id": "Ultraw DJ bisa dipesan untuk stage-mu dari menu Music seharga $17.500, dan ada 4 track baru.",
+     "en": "The Ultraw DJ can be booked for your stage from the Music menu for $17,500, with 4 new tracks."
+    },
+    "rincian": {
+     "id": [
+      "Track: Wavetable, Galaxy, Stardust, dan Astro",
+      "DJ: menari di belakang deck miliknya, dengan speaker di kedua sisi",
+      "Band Shows: sekali sehari, mulai show 5 menit di Ultraw DJ untuk bonus cash 1.25x",
+      "Kontrol: tekan F di keyboard, Y di gamepad, atau ketuk Start Show di mobile",
+      "Badge: Showtime! badge baru",
+      "Statue: statue Gold dan Rock kini mempertahankan pakaian 3D avatar dengan warna statue",
+      "Tutorial: pemain baru bertemu VIP customer, dengan lebih sedikit popup sampai selesai",
+      "Perbaikan: Badge Rewards di menu milestones tampil baru, dan lights serta weather yang tetap mati sudah diperbaiki"
+     ],
+     "en": [
+      "Tracks: Wavetable, Galaxy, Stardust and Astro",
+      "DJ: dances behind his own deck with speakers on either side",
+      "Band Shows: once a day, start a 5 minute show on the Ultraw DJ for a 1.25x cash bonus",
+      "Controls: press F on keyboard, Y on gamepad, or tap Start Show on mobile",
+      "Badge: new Showtime! badge",
+      "Statues: Gold and Rock statues now keep the avatar's 3D clothing, in the statue's colour",
+      "Tutorial: new players meet a VIP customer, with fewer popups until it's done",
+      "Fixes: the Badge Rewards page in the milestones menu has a new look, and lights and weather staying off are fixed"
+     ]
+    },
+    "besar": true
+   },
+   {
     "id": "1583514187564038758",
     "waktu": "2026-12-18T16:00:02.586Z",
     "url": "https://www.roblox.com/events/2844121390337098309",
@@ -9943,6 +9983,43 @@
   ],
   "wos": [
    {
+    "id": "1584500751160447097",
+    "waktu": "2026-12-21T07:37:56.744Z",
+    "url": "https://discord.com/channels/973157270554804264/973163367118282802/1584474994220732477",
+    "jenis": "event",
+    "judul": {
+     "id": "Wintertide Celebration",
+     "en": "Wintertide Celebration"
+    },
+    "isi": {
+     "id": "Event bertema musim dingin dengan Penguin Park, tempat kamu menjatuhkan Ice Orb untuk mendapat Penguin Coins yang bisa ditukar di Penguin Shop.",
+     "en": "A winter-themed event with Penguin Park, where you drop Ice Orbs to earn Penguin Coins that can be redeemed in the Penguin Shop."
+    },
+    "rincian": {
+     "id": [
+      "Penguin Park: selesaikan misi event untuk mendapat Ice Orb, lalu jatuhkan ke papan dan kumpulkan Fun Points untuk hadiah milestone",
+      "Penguin Shop: tukar Penguin Coins dengan City Skins, March Skins, Avatar Frames, Nameplates, dan hadiah lain",
+      "Ice Bomb Frenzy: selesaikan Daily Missions untuk hadiah, dengan hadiah Epic tambahan kalau dibuka dengan membayar",
+      "Lost Loot: ikuti petunjuk Gina untuk menemukan barang tersembunyi, dengan peluang Daybreak Island Decorations dan Lucky Hero Gear Chests",
+      "Chiefs of Wintertide: Hall of Chiefs bertema Wintertide Celebration dengan poin, hadiah milestone, dan peringkat",
+      "Christmas Symphony: selesaikan target event untuk menyusun gambar dan mendapat hadiah",
+      "Top-up Benefits dan Holiday Greetings: hadiah dari total top-up, termasuk March Skin bertema festival, dan hadiah login harian dengan pass opsional",
+      "Find the Santa: Santa mengunjungi kotamu membawa hadiah kejutan"
+     ],
+     "en": [
+      "Penguin Park: complete event missions to earn Ice Orbs, drop them onto the board and collect Fun Points for milestone rewards",
+      "Penguin Shop: redeem Penguin Coins for City Skins, March Skins, Avatar Frames, Nameplates and other rewards",
+      "Ice Bomb Frenzy: complete Daily Missions for rewards, with extra Epic rewards if you pay to unlock them",
+      "Lost Loot: follow Gina's clues to recover hidden items for a chance at Daybreak Island Decorations and Lucky Hero Gear Chests",
+      "Chiefs of Wintertide: a Wintertide Celebration-themed Hall of Chiefs with points, milestone rewards and rankings",
+      "Christmas Symphony: complete event objectives to piece the picture together and earn rewards",
+      "Top-up Benefits and Holiday Greetings: rewards based on total top-ups, including a festival-themed March Skin, and daily login rewards with an optional pass",
+      "Find the Santa: Santa visits your city with a surprise gift"
+     ]
+    },
+    "besar": true
+   },
+   {
     "id": "1584212798324346902",
     "waktu": "2026-12-20T13:37:56.280Z",
     "url": "https://discord.com/channels/973157270554804264/973163367118282802/1584203201375371438",
@@ -11715,7 +11792,10 @@
   "1586337762871746561": "a8d9df857140",
   "1586337800532533251": "682ae27804fb",
   "1586338951382310924": "40face6ab3f5",
-  "1586344580775813225": "fbb428cf8e6d"
+  "1586344580775813225": "fbb428cf8e6d",
+  "1584500751160447097": "840d657a9b73",
+  "1586353564350152745": "15422906e5c3",
+  "1586353639713415179": "716ef674ba30"
  },
  "ditahan": []
 }
