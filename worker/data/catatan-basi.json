@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T17:07:36.298Z",
+ "updatedAt": "2026-12-26T17:29:07.161Z",
  "v": 1,
  "versi": 1,
  "temuan": [
@@ -80,6 +80,22 @@
      "jenis": "berubah",
      "kutipan": "ENCHO and HIDARI are back for 24 hours only!",
      "alasan": "Catatan bilang ENCHO terakhir kembali 27 Juni sampai 4 Juli 2026, padahal sekarang kembali lagi selama 24 jam."
+    }
+   ]
+  },
+  {
+   "id": "1586432728725717195",
+   "game": "fisch",
+   "waktu": "2026-12-26T17:05:40.083Z",
+   "url": "https://discord.com/channels/1254502244926361620/1254504632114352239/1586429805547753608",
+   "poin": [
+    {
+     "no": "angka5.ket",
+     "bagian": "Cara dapat Companion",
+     "teks": "Companion Satchel terbuka di Level 30. Petunjuk ini dari pengumuman update resminya.",
+     "jenis": "tambahan",
+     "kutipan": "to unlock the Him companion!",
+     "alasan": "Catatan belum punya companion Him, sedangkan pengumuman ini menambahkannya lewat menyerahkan ikan Him ke Divine Hunter."
     }
    ]
   }
@@ -716,6 +732,12 @@
   "1586428511962247683": "58b6a268107c",
   "1586426532589600962": "cb3db7ae0d9d",
   "1586426827629527121": "576b97276dc4",
-  "1586428379136274681": "785f40bed1c2"
+  "1586428379136274681": "785f40bed1c2",
+  "1586432925497557003": "c6ca048bf591",
+  "1586432728725717195": "56fd9021201c",
+  "1586432820077666330": "93d59f2f7bf1",
+  "1586433014077063189": "ce85fe63d6a4",
+  "1586433042572910664": "11c79b2872da",
+  "1586429816473911478": "27dcd0d031b0"
  }
 }

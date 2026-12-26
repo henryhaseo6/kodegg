@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T17:01:21.472Z",
+ "updatedAt": "2026-12-26T17:22:50.201Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -32,103 +32,16 @@
   "1583710403215630387": "1586335733654757480",
   "1583839939781599292": "1586306104546173042",
   "1584088213268594859": "1586386811641528366",
-  "1584114733475438642": "1586426827629527121",
+  "1584114733475438642": "1586433042572910664",
   "1584467313623699549": "1586294402022641778",
   "1584487925129805874": "1586253584490823886",
-  "1584636479571886150": "1586422537804320922",
+  "1584636479571886150": "1586432383551414429",
   "1584951581517021235": "1586357546480967821",
   "1585613661584494734": "1586243970198016052",
   "1585708586577952921": "1586003308101894236",
   "1586003492919709857": "1586218666427682869"
  },
  "pesan": [
-  {
-   "id": "1584510973534797845",
-   "waktu": "2026-12-21T10:00:54.881000+00:00",
-   "game": "ba",
-   "platform": "mobile",
-   "server": "Blue Archive Official(GL)",
-   "url": "https://discord.com/channels/890474004094263357/909652005612560425/1584496523335569428",
-   "channelAsal": "Blue Archive Official(GL) #game-news",
-   "kode": [],
-   "kandidat": [],
-   "cuplikan": "@Schale news Sensei, there will be scheduled maintenance and the service will be unavailable during <t:1797904800:F> through <t:1797919200:F> (your local time) Please check out the notices below for more information! ➡️ Official Maintenance Notice: <https://forum.nexon.com/bluear"
-  },
-  {
-   "id": "1584536536039297045",
-   "waktu": "2026-12-21T11:42:29.457000+00:00",
-   "jenis": "follow",
-   "game": "nte",
-   "platform": "mobile",
-   "server": "NTE Global Official #📢┆announcements",
-   "kandidat": []
-  },
-  {
-   "id": "1584536567161028631",
-   "waktu": "2026-12-21T11:42:36.877000+00:00",
-   "jenis": "follow",
-   "game": "nte",
-   "platform": "mobile",
-   "server": "NTE Global Official #📰┆community-events",
-   "kandidat": []
-  },
-  {
-   "id": "1584536595619389543",
-   "waktu": "2026-12-21T11:42:43.662000+00:00",
-   "jenis": "follow",
-   "game": "nte",
-   "platform": "mobile",
-   "server": "NTE Global Official #🌍┆social-feed",
-   "kandidat": []
-  },
-  {
-   "id": "1584536616905482353",
-   "waktu": "2026-12-21T11:42:48.737000+00:00",
-   "jenis": "follow",
-   "game": "nte",
-   "platform": "mobile",
-   "server": "NTE Global Official #🏷┆gift-code",
-   "kandidat": []
-  },
-  {
-   "id": "1584537200442482700",
-   "waktu": "2026-12-21T11:45:07.863000+00:00",
-   "game": "sxs",
-   "platform": "mobile",
-   "server": "Sword x Staff",
-   "url": "https://discord.com/channels/1410146553573802088/1427172679521407056/1584534033440841730",
-   "channelAsal": "Sword x Staff #🔔｜announcements",
-   "kode": [],
-   "kandidat": [],
-   "cuplikan": "# Sword × Staff Goes Big! See You on PC Team-Up Event Is Live! 🖥️ ✨ The best part of exploring Kanstein? The friends you bring along! 👇 How to Join (Choose One): • Got teammates? Tag them in the comments! https://www.facebook.com/share/p/1Bo6iskCTL/ https://x.com/SwordxStaff/st"
-  },
-  {
-   "id": "1584543416451207331",
-   "waktu": "2026-12-21T12:09:49.875000+00:00",
-   "game": "hi3",
-   "platform": "mobile",
-   "server": "Honkai Impact Official",
-   "url": "https://discord.com/channels/418652140454674432/438184521603743745/1584528198115401873",
-   "channelAsal": "Honkai Impact Official #hi3-twitter-feed",
-   "kode": [],
-   "kandidat": [],
-   "cuplikan": "https://vxtwitter.com/HonkaiImpact3rd/status/2134967115174027669 Happy birthday, Griseo! Griseo's Gift: JQSMMXE5TO ※ Griseo's Gift Validity: Today ~ 23:59, JAN 20, 2027 (UTC+8) #GriseoBirthdayParty #Griseo #HonkaiImpact3rd ``💖50 🔁16``"
-  },
-  {
-   "id": "1584548785785147487",
-   "waktu": "2026-12-21T12:04:53.276Z",
-   "game": "steal-an-anime-pack",
-   "platform": "roblox",
-   "server": "Steal an Anime Pack",
-   "url": "https://discord.com/channels/1563463451089571970/1563855255832367184/1584542172424831029",
-   "channelAsal": null,
-   "kode": [],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "The restocked items already got sold, due to ppl using autoclicker and all. And for the visuals you see like the units remaining, it's cuz the counters don't update every second",
-   "ai": true
-  },
   {
    "id": "1584548821029883919",
    "waktu": "2026-12-21T12:05:07.145Z",
@@ -15198,7 +15111,8 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "🚩One wave of the banner and the show begins! New hero Dori's wallpapers are here! (๑˃ᴗ˂)ﻭ She's the Troupe Floor Captain 🎪, but she's shy and easily scared. Whenever everyone's smiles need protecting, she raises her banner and bravely steps forward. Follow her banner and every ",
-   "ai": true
+   "ai": true,
+   "dihapus": true
   },
   {
    "id": "1586322948787142748",
@@ -15971,6 +15885,136 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "**The update drops in just 3 HOURS!** **No Admin Abuse this time — the update itself is already PEAK!** **Featuring the BEST MAP we've ever had!** **Get ready, this one's going to be INSANE! 🚀**",
+   "ai": true
+  },
+  {
+   "id": "1586429816473911478",
+   "waktu": "2026-12-26T17:01:28.308Z",
+   "game": "volleyballlegends",
+   "platform": "roblox",
+   "server": "Volleyball Legends",
+   "url": "https://discord.com/channels/1328110081136398427/1358889836098093180/1586428749526868119",
+   "channelAsal": "Volleyball Legends #sub-announcements",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "<@&1331080233956147200> **🎁 2X CHRISTMAS GIFT CHANCES** Elves and Santa are now **twice as likely** to show up at the end of your match! Finish a **ranked** or **Ice Fishing** match, and if they show up, everyone in the match gets the same gift: - **Small Elf Sack:** 1 Lucky Sty",
+   "ai": true
+  },
+  {
+   "id": "1586432383551414429",
+   "waktu": "2026-12-26T17:15:54.727000+00:00",
+   "game": "mlbb",
+   "platform": "mobile",
+   "server": "Mobile Legends: Bang Bang",
+   "url": "https://discord.com/channels/342452785658331137/499431303482179584/1586322727650861197",
+   "channelAsal": "Mobile Legends: Bang Bang #official-news",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "🚩One wave of the banner and the show begins! New hero Dori's wallpapers are here! (๑˃ᴗ˂)ﻭ She's the Troupe Floor Captain 🎪, but she's shy and easily scared. Whenever everyone's smiles need protecting, she raises her banner and bravely steps forward. Follow her banner and every "
+  },
+  {
+   "id": "1586432449347457046",
+   "waktu": "2026-12-26T17:15:54.727Z",
+   "game": null,
+   "platform": null,
+   "server": null,
+   "url": "https://discord.com/channels/1582805920658751550/1584636479571886150/1586432383551414429",
+   "channelAsal": null,
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "sebab": "server asalnya (ID 1582805920658751550) belum terdaftar",
+   "kandidat": [],
+   "cuplikan": "🚩One wave of the banner and the show begins! New hero Dori's wallpapers are here! (๑˃ᴗ˂)ﻭ She's the Troupe Floor Captain 🎪, but she's shy and easily scared. Whenever everyone's smiles need protecting, she raises her banner and bravely steps forward. Follow her banner and every ",
+   "ai": true
+  },
+  {
+   "id": "1586432728725717195",
+   "waktu": "2026-12-26T17:05:40.083Z",
+   "game": "fisch",
+   "platform": "roblox",
+   "server": "Fisch",
+   "url": "https://discord.com/channels/1254502244926361620/1254504632114352239/1586429805547753608",
+   "channelAsal": "Fisch #updates",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "tiny update today, had nothing planned due to the entire team being busy with christmas; but here's the changes: - Added Keeperbound Affixes for FischFright 3 and Fischmas 3 relics! - You can now offer the \"Him\" fish to the Divine Hunter to unlock the Him companion! - Reduced the",
+   "ai": true
+  },
+  {
+   "id": "1586432820077666330",
+   "waktu": "2026-12-26T17:07:31.313Z",
+   "game": "fisch",
+   "platform": "roblox",
+   "server": "Fisch",
+   "url": "https://discord.com/channels/1254502244926361620/1523751763981893793/1586430272080187466",
+   "channelAsal": "Fisch #qa-alerts",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "# ⚖️ Balancing Changes (v2.16.0) <:NicoUpvote:1571218966242664660> Increased Soultouched chance from Hades' Soul-Scythe (40% → 50%, 75% during night)",
+   "ai": true
+  },
+  {
+   "id": "1586432925497557003",
+   "waktu": "2026-12-26T17:16:12.298Z",
+   "game": "adoptme",
+   "platform": "roblox",
+   "server": "Adopt Me!",
+   "url": "https://discord.com/channels/602275027802652673/602277125105385475/1586432457249398856",
+   "channelAsal": "Adopt Me! #announcements",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "@here More of a personal message from me, we just shared an animated video featuring our Strawberry Hatchlings this year across our social channels and I'd love for you to check it out. It was made by our friends over at Framepoint, an animation studio who've worked with many oth",
+   "ai": true
+  },
+  {
+   "id": "1586433014077063189",
+   "waktu": "2026-12-26T17:17:56.196Z",
+   "game": "snipe-for-animals",
+   "platform": "roblox",
+   "server": "Snipe For Animals",
+   "url": "https://discord.com/channels/1573670144268574863/1576250868943290388/1586432893029322828",
+   "channelAsal": "Snipe For Animals #codes",
+   "kode": [
+    {
+     "code": "CANDYCANES",
+     "reward": "2x Training for 5 min",
+     "endsAt": null
+    }
+   ],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "### 🎯 FREE 2X TRAINING > `CANDYCANES` → 2x Training for 5 min!",
+   "ai": true
+  },
+  {
+   "id": "1586433042572910664",
+   "waktu": "2026-12-26T17:18:19.700Z",
+   "game": "snipe-for-animals",
+   "platform": "roblox",
+   "server": "Snipe For Animals",
+   "url": "https://discord.com/channels/1573670144268574863/1576250868943290388/1586432991612371136",
+   "channelAsal": "Snipe For Animals #codes",
+   "kode": [
+    {
+     "code": "GOLDENWEEK",
+     "reward": "2x Money for 5 min",
+     "endsAt": null
+    }
+   ],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "### 🏅 FREE 2X MONEY > `GOLDENWEEK` → 2x Money for 5 min!",
    "ai": true
   }
  ]
