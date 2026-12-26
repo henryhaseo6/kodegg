@@ -149,7 +149,7 @@
    "tahan": {}
   },
   "roblox:ascendia-online": {
-   "pada": "2026-12-26T02:27:02.073Z",
+   "pada": "2026-12-26T04:21:33.660Z",
    "ok": [
     "2acd76f527",
     "301df158e1",
@@ -162,7 +162,12 @@
     "44c9d0b78f",
     "bff7316782",
     "ac70bef061",
-    "e6d5ae410d"
+    "e6d5ae410d",
+    "84ca8c129c",
+    "b14e5c4dbb",
+    "a4db4bf84f",
+    "a77566a0e0",
+    "e7cd6ffeef"
    ],
    "tahan": {
     "d2de15866c": "XMAS"
@@ -299,6 +304,17 @@
    ],
    "tahan": {}
   },
+  "roblox:grimwilds": {
+   "pada": "2026-12-26T04:21:33.660Z",
+   "ok": [
+    "77d04ccdec",
+    "54a7e169d2",
+    "d27d3e98e7",
+    "89eb5ef4c3",
+    "29437a5618"
+   ],
+   "tahan": {}
+  },
   "roblox:half-punch": {
    "pada": "2026-12-25T14:20:47.839Z",
    "ok": [
@@ -377,6 +393,14 @@
     "bf6efb192d"
    ],
    "tahan": {}
+  },
+  "roblox:license-plate-generator": {
+   "pada": "2026-12-26T04:21:33.660Z",
+   "ok": [],
+   "tahan": {
+    "3686bc3532": "MANDARIN",
+    "17bb6ce1f2": "winter"
+   }
   },
   "roblox:mount-rng": {
    "pada": "2026-12-25T16:33:32.664Z",
@@ -533,13 +557,16 @@
    "tahan": {}
   },
   "roblox:survive-dr-doom": {
-   "pada": "2026-12-25T10:22:37.978Z",
+   "pada": "2026-12-26T04:21:33.660Z",
    "ok": [
     "5354a75d60",
     "df3ff2e44e",
     "d599720216"
    ],
-   "tahan": {}
+   "tahan": {
+    "6353c311bb": "12KLIKES",
+    "99389bfd35": "11KLIKES"
+   }
   },
   "roblox:survive-zombie-arena": {
    "pada": "2026-12-26T02:36:57.602Z",
@@ -630,11 +657,15 @@
    "tahan": {}
   },
   "roblox:volleyball-spike-evolved": {
-   "pada": "2026-12-26T02:36:57.602Z",
+   "pada": "2026-12-26T04:21:33.660Z",
    "ok": [
     "377cfbb110",
     "86b9348cdf",
-    "789465b1b5"
+    "789465b1b5",
+    "303545a65c",
+    "68f026f106",
+    "2aabb8de02",
+    "b267207c35"
    ],
    "tahan": {}
   },
