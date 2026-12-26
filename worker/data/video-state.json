@@ -1,9 +1,7 @@
 {
   "date": "2026-12-26",
-  "todayCount": 65,
+  "todayCount": 66,
   "posted": {
-    "fisch:AdventSoon": true,
-    "volleyballlegends:UPDATE_98": true,
     "volleyballlegends:KORUTO": true,
     "volleyballlegends:HIGH_NOON": true,
     "escape-huss-valley:THANKSGIVING": true,
@@ -4001,9 +3999,19 @@
     "survive-dr-doom:UPDATE6-15MIN": true,
     "survive-dr-doom:YUKON100": true,
     "arise-crossover:FROZENTHRONE": true,
-    "arise-crossover:MERRYMONARCHS": true
+    "arise-crossover:MERRYMONARCHS": true,
+    "draw-to-score:4KLIKES": true,
+    "draw-to-score:2V2": true
   },
   "log": [
+    {
+      "at": "2026-12-26T20:18:45.166Z",
+      "game": "draw-to-score",
+      "name": "Draw to Score!",
+      "videoId": "3BoEJWJxLK0",
+      "title": "Draw to Score! Codes (December 2026) 🎁 New Codes — Updated December 27, 2026 | KodeGG",
+      "mode": "upload"
+    },
     {
       "at": "2026-12-26T20:09:00.023Z",
       "game": "arise-crossover",
@@ -6395,14 +6403,6 @@
       "name": "Steal an Anime Pack",
       "videoId": "g1f-3FsAcWc",
       "title": "Steal an Anime Pack Codes (December 2026) 🎁 Kode Terbaru Update 20 Desember 2026 — KodeGG",
-      "mode": "upload"
-    },
-    {
-      "at": "2026-12-19T20:10:58.727Z",
-      "game": "fisch",
-      "name": "Fisch",
-      "videoId": "q6UCJ49LhBM",
-      "title": "Fisch Codes (December 2026) 🎁 New Codes — Updated December 20, 2026 | KodeGG",
       "mode": "upload"
     }
   ],
