@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T04:06:52.154Z",
+ "updatedAt": "2026-12-26T05:06:46.934Z",
  "v": 1,
  "versi": 1,
  "temuan": [
@@ -32,6 +32,22 @@
      "jenis": "berubah",
      "kutipan": "NTE V1.6 \"Crimson Vows and Final Bows\" launches December 23 with new Limited S-Class Characters #Nitsa & #Ellie",
      "alasan": "Catatan bilang board Ellie mulai 13 Januari, tapi pengumuman bilang Ellie rilis bareng v1.6 pada 23 Desember."
+    }
+   ]
+  },
+  {
+   "id": "1586233582152720385",
+   "game": "supes",
+   "waktu": "2026-12-26T03:53:21.807Z",
+   "url": "https://discord.com/channels/1571873730735382548/1574085233471398028/1586230415566446733",
+   "poin": [
+    {
+     "no": "angka5.8",
+     "bagian": "Cybernetics",
+     "teks": "Shield generator: Menahan peluru dengan setengah kekuatan menurut catatan awalnya. Diperkuat lagi 25 Desember, tanpa angka.",
+     "jenis": "berubah",
+     "kutipan": "nerfed shield generator (breaks faster, heals slower and takes longer to regen)",
+     "alasan": "Catatan bilang shield generator diperkuat 25 Desember, tapi pengumuman ini justru melemahkannya: lebih cepat pecah, regen lebih lambat."
     }
    ]
   }
@@ -606,6 +622,10 @@
   "1586220956412543210": "8f2b516f7c30",
   "1586226406831034429": "41b51c3f0321",
   "1586219234055163946": "745a1f2bb6dc",
-  "1586232318598352490": "8b6d4036b4c0"
+  "1586232318598352490": "8b6d4036b4c0",
+  "1586233582152720385": "cf0cf7c2eeb3",
+  "1586247269890531432": "1a68c0dd285e",
+  "1586242058958540933": "05766b3b23e4",
+  "1586243947041398857": "d4b84d7c3b74"
  }
 }

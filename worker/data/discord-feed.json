@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T04:01:23.023Z",
+ "updatedAt": "2026-12-26T05:01:21.105Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -24,7 +24,7 @@
  "lastIds": {
   "1582806347139907654": "1586163542992752709",
   "1582830229150499087": "1586014456343953484",
-  "1583047144301006979": "1586231411654795408",
+  "1583047144301006979": "1586243947041398857",
   "1583056298260439101": "1585837891274145852",
   "1583072703068373043": "1585945270523265164",
   "1583100724567609525": "1584285119391338707",
@@ -32,120 +32,16 @@
   "1583710403215630387": "1586219259544080429",
   "1583839939781599292": "1585863250707218494",
   "1584088213268594859": "1586218524584583323",
-  "1584114733475438642": "1586217660625199287",
+  "1584114733475438642": "1586247269890531432",
   "1584467313623699549": "1585789835866669057",
   "1584487925129805874": "1586226406831034429",
   "1584636479571886150": "1586096681915514894",
   "1584951581517021235": "1586205165084483618",
-  "1585613661584494734": "1586019471787823148",
+  "1585613661584494734": "1586243970198016052",
   "1585708586577952921": "1586003308101894236",
   "1586003492919709857": "1586218666427682869"
  },
  "pesan": [
-  {
-   "id": "1584403122200252426",
-   "waktu": "2026-12-20T23:47:23.108Z",
-   "game": "throw-an-egg-into-space",
-   "platform": "roblox",
-   "server": "Throw An Egg Into Space",
-   "url": "https://discord.com/channels/1576959632059138091/1576959633636196359/1584356573768187966",
-   "channelAsal": "Throw An Egg Into Space #announcements",
-   "kode": [],
-   "gambar": 1,
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "",
-   "gambarSejak": "2026-12-21T03:01:14.834Z",
-   "ocr": {
-    "selesai": true,
-    "versi": 2,
-    "tanpaKode": true,
-    "waktu": "2026-12-21T03:14:35.122Z",
-    "gambar": 1,
-    "jejak": [
-     "bzzuf",
-     "# general",
-     "@TheNoobGamer",
-     "LADMIN",
-     "@toxic_pro",
-     "WORST ADMIN ABUSE",
-     "@Robloxian_99",
-     "DEAD GAME L AA",
-     "zelvics @zelvics3",
-     "OWNER",
-     "Wadmin):",
-     "@X_rage_X",
-     "F#!@ THIS GAME",
-     "SHOW MORE V",
-     "288,045+ Messages",
-     "d a message to #general..."
-    ]
-   }
-  },
-  {
-   "id": "1584405998729175104",
-   "waktu": "2026-12-21T03:03:46.937000+00:00",
-   "game": "nte",
-   "platform": "mobile",
-   "server": "NTE Global Official",
-   "url": "https://discord.com/channels/1224197061889757204/1224240546734673922/1584403241251110984",
-   "channelAsal": "NTE Global Official #🌍┆social-feed",
-   "kode": [],
-   "kandidat": [],
-   "cuplikan": "@Official Media <https://twitter.com/NTE_GL/status/2134831221071069397> \"Theory of Fluidity\" Limited Board Coming Soon The \"Theory of Fluidity\" Limited Board is coming soon! Roll for a chance to get Nitsa, the featured limited S-class character! ▸ Available Dec 23, 2026 (after up"
-  },
-  {
-   "id": "1584406176617988158",
-   "waktu": "2026-12-21T03:04:29.349000+00:00",
-   "game": "nte",
-   "platform": "mobile",
-   "server": "NTE Global Official",
-   "url": "https://discord.com/channels/1224197061889757204/1224240546734673922/1584403242434175111",
-   "channelAsal": "NTE Global Official #🌍┆social-feed",
-   "kode": [],
-   "kandidat": [],
-   "cuplikan": "@Official Media <https://twitter.com/NTE_GL/status/2134834993214197835> \"Endgame Special\" Arc Research Program Coming Soon The \"Endgame Special\" Arc Research Program is coming soon, with boosted rates on the featured limited S-Class Arc \"e8=Q#\"! ▸ Available Dec 23, 2026 (after up"
-  },
-  {
-   "id": "1584407448700198984",
-   "waktu": "2026-12-21T03:09:32.637000+00:00",
-   "game": "r1999",
-   "platform": "mobile",
-   "server": "Reverse: 1999",
-   "url": "https://discord.com/channels/928141101846650890/1130791835606982686/1584405479981846549",
-   "channelAsal": "Reverse: 1999 #twitter-feed",
-   "kode": [],
-   "kandidat": [],
-   "cuplikan": "@Radio News Hey Timekeeper! New tweet has been posted on the Pirate Radio board. Please check it out! [Tweeted](https://twitter.com/Reverse1999_GL/status/2134846336159862908) Fuel Up, Red 38! Huntsworn Lilya is ready to take flight, Whoa, easy there! That's quite a ride! Thanks f"
-  },
-  {
-   "id": "1584407751403249677",
-   "waktu": "2026-12-21T03:10:44.807000+00:00",
-   "game": "r1999",
-   "platform": "mobile",
-   "server": "Reverse: 1999",
-   "url": "https://discord.com/channels/928141101846650890/1130791835606982686/1584405485497356329",
-   "channelAsal": "Reverse: 1999 #twitter-feed",
-   "kode": [],
-   "kandidat": [],
-   "cuplikan": "[▻](https://video.twimg.com/amplify_video/2133881653403725824/vid/avc1/720x1280/WtYvExnQSaIiFfBh.mp4)"
-  },
-  {
-   "id": "1584413263343394897",
-   "waktu": "2026-12-21T03:32:13.221Z",
-   "game": "grimwilds",
-   "platform": "roblox",
-   "server": "Grimwilds",
-   "url": "https://discord.com/channels/1487106852025270385/1575930135129886800/1584413155402977450",
-   "channelAsal": "Grimwilds #content",
-   "kode": [],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "https://www.youtube.com/watch?v=0EoHTxknHA0&t=46s Level 1 Rogue = 1.2k DPS | Grimwilds Im back and im going HARD ON GRIMWILDS. Stick around to see EVERYTHING Discord https://discord.gg/tasvYcNVMW Lo channel https://www.youtube.com/@ImLomein",
-   "ai": true
-  },
   {
    "id": "1584414421047054349",
    "waktu": "2026-12-21T03:37:14.974000+00:00",
@@ -12262,7 +12158,7 @@
    "kandidat": [
     {
      "kode": "XMAS",
-     "status": "baru"
+     "status": "arsip"
     },
     {
      "kode": "UPDATESOON",
@@ -14652,7 +14548,7 @@
    "kandidat": [
     {
      "kode": "XMAS",
-     "status": "baru"
+     "status": "arsip"
     }
    ],
    "cuplikan": "Another code: XMAS for X3 drop for 1 hour!!!",
@@ -14841,7 +14737,7 @@
     },
     {
      "kode": "xmas",
-     "status": "baru"
+     "status": "arsip"
     },
     {
      "kode": "ZeusFix",
@@ -14916,7 +14812,8 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "**NEW SERVERS** 🎄 **Christmas Event** * Free gifts now land until January 4: every hour until December 27, every 2 hours until December 30, then every 4 hours * Gift box enemies fixed * Sea 3 Christmas island enemies stay out of the center circle ⚡ **Performance** * Lower memory",
-   "ai": true
+   "ai": true,
+   "dihapus": true
   },
   {
    "id": "1586211199362797640",
@@ -15723,6 +15620,110 @@
    "kode": [],
    "kandidat": [],
    "cuplikan": "https://vxtwitter.com/HonkaiImpact3rd/status/2136658256470651097 What do you think Vi, in pure white, will evolve into after leveling up? Care to take a guess? Kudos to Captain @TeririBot for the amazing fanwork! #HonkaiImpact3rd ``💖71 🔁18``"
+  },
+  {
+   "id": "1586233507225538641",
+   "waktu": "2026-12-26T03:26:47.990Z",
+   "game": "nte",
+   "platform": "mobile",
+   "server": "NTE Global Official",
+   "url": "https://discord.com/channels/1224197061889757204/1224240546734673922/1586223730613420072",
+   "channelAsal": "NTE Global Official #🌍┆social-feed",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "<@&1245983337760297002> <https://twitter.com/NTE_GL/status/2136658273147502964> Ghroth Dispatch | Nemo \"I am Nemo, Tombdelver of Ghroth Island. Pleased to make your acquaintance.\" #NTE #NevernesstoEverness #Nemo https://t.co/fbWl1pJ8CK",
+   "dihapus": true
+  },
+  {
+   "id": "1586233582152720385",
+   "waktu": "2026-12-26T03:53:21.807Z",
+   "game": "supes",
+   "platform": "roblox",
+   "server": "SUPES",
+   "url": "https://discord.com/channels/1571873730735382548/1574085233471398028/1586230415566446733",
+   "channelAsal": "SUPES #updates",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "- fixed being able to shoot guns throguh wall by clipping them through - bulletproof windows actually stop bullets now from both sides (villas, beach houses, warehouses, apartments, barred windows and homes that cant be robbed rn) - reworked soldier mans super jump animations and",
+   "ai": true
+  },
+  {
+   "id": "1586242058958540933",
+   "waktu": "2026-12-26T04:29:00.967Z",
+   "game": "wuwa",
+   "platform": "mobile",
+   "server": "Wuthering Waves Official",
+   "url": "https://discord.com/channels/963760374543450182/996616891802075146/1586239387853651999",
+   "channelAsal": "Wuthering Waves Official #twitter-feed",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "Hello Rovers! **Wuthering_Waves** just posted a new Tweet! <a:ChixiaWave:1092659079207473234> <https://twitter.com/Wuthering_Waves/status/2136673358611914923> TO ANNA: Beep! WavesLine Messages from Little Cat Thinking about your study makes me miss it a bit. Next time I visit, I ",
+   "ai": true
+  },
+  {
+   "id": "1586243947041398857",
+   "waktu": "2026-12-26T04:47:07.962000+00:00",
+   "game": "zzz",
+   "platform": "mobile",
+   "server": "Zenless Zone Zero Official",
+   "url": "https://discord.com/channels/951972846152859699/972767979752275988/1586232976449077298",
+   "channelAsal": "Zenless Zone Zero Official #twitter-feed",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "https://vxtwitter.com/ZZZ_EN/status/2136673357844124155 The Ridu Tour: Vlog Edition \"Give it up for Ridu's rising stars — Madam Kafka and Miss Robin! They're here to bring us a short video of them taking a stroll through the city!\" \"Their journey's still ongoing! For collab inqui"
+  },
+  {
+   "id": "1586243970198016052",
+   "waktu": "2026-12-26T04:47:13.483000+00:00",
+   "game": "bloxfruits",
+   "platform": "roblox",
+   "server": "Blox Fruits",
+   "url": "https://discord.com/channels/586704051148816385/586709988978851841/1586135222154432554",
+   "channelAsal": "Blox Fruits #game-updates",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "**NEW SERVERS** 🎄 **Christmas Event** * Free gifts now land until January 4: every hour until December 27, every 2 hours until December 30, then every 4 hours * Gift box enemies fixed * Sea 3 Christmas island enemies stay out of the center circle ⚡ **Performance** * Lower memory"
+  },
+  {
+   "id": "1586247269890531432",
+   "waktu": "2026-12-26T05:00:00.596Z",
+   "game": "survive-dr-doom",
+   "platform": "roblox",
+   "server": "Survive Dr. Doom",
+   "url": "https://discord.com/channels/1579728667465224235/1579749191628882000/1586247187703013491",
+   "channelAsal": "Survive Dr. Doom #codes",
+   "kode": [
+    {
+     "code": "12KLIKES",
+     "reward": "3 Lucky Spins",
+     "endsAt": null
+    },
+    {
+     "code": "11KLIKES",
+     "reward": "3 Lucky Spins",
+     "endsAt": null
+    }
+   ],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [
+    {
+     "kode": "12KLIKES",
+     "status": "baru"
+    },
+    {
+     "kode": "11KLIKES",
+     "status": "aktif"
+    }
+   ],
+   "cuplikan": "🔑 ACTIVE CODES **`12KLIKES`** — 3 Lucky Spins *like goal: 12,000 likes, ends at 14,000 likes* **`11KLIKES`** — 3 Lucky Spins *like goal: 11,000 likes, ends at 13,000 likes* 👍 Next like goal **13,000 likes** unlocks a new code. Like the game to get there! How to redeem Press **C",
+   "ai": true
   }
  ]
 }

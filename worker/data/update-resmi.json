@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T04:51:39.839Z",
+ "updatedAt": "2026-12-26T05:06:46.931Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -7893,6 +7893,23 @@
     }
    }
   ],
+  "sols-rng": [
+   {
+    "id": "1586247272818578086",
+    "waktu": "2026-12-26T05:00:20.889Z",
+    "url": "https://www.roblox.com/events/3199380767316771378",
+    "jenis": "event",
+    "sampai": "2026-12-26",
+    "judul": {
+     "id": "Konser ketiga Ado’s TAKEOVER - Part 3 di Sol's RNG",
+     "en": "Third Ado’s TAKEOVER - Part 3 concert in Sol's RNG"
+    },
+    "isi": {
+     "id": "Konser dijadwalkan pada 26 Desember 2026 pukul 2:00 PM JST. Jam mulainya tiga jam lebih awal daripada dua konser sebelumnya.",
+     "en": "The concert is set for 26 December 2026 at 2:00 PM JST. It starts three hours earlier than the previous two concerts."
+    }
+   }
+  ],
   "sonic-speed-simulator": [
    {
     "id": "1583635165988383476",
@@ -10105,7 +10122,6 @@
   "1583313073329147970": "f05f90d5e0ac",
   "1583336333571792997": "6a41e5f75912",
   "1583346290031599717": "31d049b37a88",
-  "1582978646782644400": "1d259201f236",
   "1583111510119419987": "3f141bfe96a9",
   "1583108478946255009": "eaeccd583a6a",
   "1583110601381646459": "434efa3285c4",
@@ -11533,7 +11549,9 @@
   "1586232318598352490": "8b6d4036b4c0",
   "1586233582152720385": "cf0cf7c2eeb3",
   "1586242058958540933": "05766b3b23e4",
-  "1586243947041398857": "d4b84d7c3b74"
+  "1586243947041398857": "d4b84d7c3b74",
+  "1586247272818578086": "30ad466c28ac",
+  "1586247269890531432": "1a68c0dd285e"
  },
  "ditahan": []
 }
