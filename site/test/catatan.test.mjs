@@ -203,11 +203,35 @@ test("Grimwilds: angka di Panduan sama di dua bahasa, termasuk perubahan Christm
   assert.equal(c.update[0].kode[0], "25KLIKES", "entri tulisan terakhir sebelum Christmas Update, yang diringkas otomatis");
   // Satu bagian build per class, dan tiap build bilang apa yang berubah sesudah ditulis.
   const build = c.angka.filter((t) => / build\b/.test(t.judul.en) && !/^Most/.test(t.judul.en));
-  assert.deepEqual(build.map((t) => t.judul.en.split(" build")[0]), ["Rogue", "Mistwalker", "Berserker", "Paladin", "Ranger", "Stormslinger", "Wizard", "Soulwarden", "Priest", "Bard"]);
+  assert.deepEqual(build.map((t) => t.judul.en.split(" build")[0]), ["Rogue", "Mistwalker", "Berserker", "Paladin", "Ranger", "Stormslinger", "Wizard", "Soulwarden", "Priest", "Bard", "Brawler", "Devourer"]);
   for (const t of build) assert.deepEqual(t.baris.filter((b) => b.nama.en === "Since the Christmas Update" || b.nama.en === "Race").length, 2, t.judul.en);
   assert.match(baris("Stormslinger build", "Since the Christmas Update").en, /half mana/);
   const stat = c.angka.find((t) => t.judul.en === "Recommended stats for each class").baris.map((b) => b.nama);
   assert.deepEqual(stat, build.map((t) => t.judul.en.split(" build")[0]), "ringkasan stat memuat class yang sama");
+});
+
+test("Butir, langkah, dan gambar di Panduan: lengkap di dua bahasa, dan filenya sesuai ukuran yang ditulis", async () => {
+  const { existsSync } = await import("node:fs"), sharp = (await import("sharp")).default;
+  const n = (s) => (s.match(/\d[\d.,]*\d|\d/g) ?? []).map((x) => x.replace(/[.,]/g, "")).sort().join(" ");
+  let gambar = 0;
+  for (const [id, c] of semuaCatatan()) for (const bagian of c.angka ?? []) for (const b of bagian.baris) {
+    const di = `${id}: ${b.nama.en ?? b.nama}`;
+    for (const d of [b.butir, b.langkah].filter(Boolean)) {
+      assert.ok(d.id.length > 1 && d.id.length === d.en.length, di);
+      d.id.forEach((x, i) => { assert.ok(x.trim() && d.en[i].trim(), di); assert.equal(n(x), n(d.en[i]), `${di}: ${x}`); });
+    }
+    for (const g of b.foto ?? []) {
+      assert.ok(g.id.trim() && g.en.trim(), `${di}: keterangan ${g.src}`);
+      assert.equal(n(g.id), n(g.en), `${di}: ${g.id}`);
+      const f = new URL("../public" + g.src, import.meta.url);
+      assert.ok(existsSync(f), g.src);
+      const m = await sharp(f.pathname).metadata();
+      assert.deepEqual([g.lebar, g.tinggi], [m.width, m.height], g.src);
+      gambar++;
+    }
+  }
+  assert.ok(gambar > 70, String(gambar));
+  assert.ok(Object.fromEntries(semuaCatatan()).grimwilds.kreditGambar.en.includes("Goated Industries"));
 });
 
 test("Chop a Tree and Grow an Egg: 7 kode resmi ada di riwayat update, dan angkanya sama di dua bahasa", async () => {
