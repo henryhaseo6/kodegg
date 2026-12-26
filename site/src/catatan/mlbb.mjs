@@ -1,5 +1,6 @@
 // Catatan KodeGG untuk Mobile Legends: Bang Bang. Bahan: patch notes 2.1.88, 2.2.16, dan 2.2.38 di situs resminya (dibaca dalam
 // dua bahasa, 22 Des 2026), peringkat hero di mobilelegends.com/rank, dan ekspor Discord resminya (#official-news, #announcements).
+// M8 Pass, event Follow, Battle Privileges, dan skin Januari: #official-news, 26 Des 2026.
 // Istilah Indonesia mengikuti situs resminya. Tak ada yang diuji di dalam game. Tanggal acara memakai jam server gamenya.
 //
 // Situsnya aplikasi JavaScript: curl cuma dapat kerangkanya, jadi baca lewat browser. Tiap season baru (±3 bulan): entri update,
@@ -37,6 +38,15 @@ export const SEASON = [
 ];
 
 const UPDATE = [
+  {
+    waktu: "2026-12-26T00:00:00Z", kode: [],
+    id: ["M8 Pass dan skin gratis Alpha \"Nazar Sentinel\"", "Event M8 di dalam game mulai 1 Januari, dan beberapa skin baru untuk Januari diumumkan."],
+    en: ["The M8 Pass and a free Alpha \"Nazar Sentinel\" skin", "The in-game M8 events start on 1 January, and several new skins for January were announced."],
+    rincian: {
+      id: ["Alpha \"Nazar Sentinel\": gratis di Level 45 M8 Pass, yang mulai 1 Januari", "Freya \"Ardent Blaze\" dan \"Blaze of Dawn\": skin eksklusif M8 untuk pembeli pass, dan yang kedua terbuka di Level 75", "Event Follow sampai 31 Desember: hadiah harian karena membagikan event M8", "Skin juara M7: Grock \"Colossus of Light\" dan Lapu-Lapu \"Aurora Gaming PH\", segera hadir", "StarLight Januari: Lukas \"Wildfang Reckoner\", mulai 1 Januari"],
+      en: ["Alpha \"Nazar Sentinel\": free at Level 45 of the M8 Pass, which starts on 1 January", "Freya \"Ardent Blaze\" and \"Blaze of Dawn\": M8 exclusive skins for pass buyers, with the second one unlocked at Level 75", "Follow event until 31 December: daily rewards for sharing the M8 event", "M7 champion skins: Grock \"Colossus of Light\" and Lapu-Lapu \"Aurora Gaming PH\", coming soon", "January StarLight: Lukas \"Wildfang Reckoner\", from 1 January"],
+    },
+  },
   {
     waktu: "2026-12-16T00:00:00Z", besar: true, kode: [], url: `${A}3774759`,
     gambar: gambar("dori", "Gambar resmi Dori, hero baru Mobile Legends di season 43", "Official art of Dori, the new Mobile Legends hero in season 43"),
@@ -169,7 +179,7 @@ export default {
       "Current hero win and ban rates, Dori's skills, patch 2.2.38 numbers, Friend Fest dates and Bang Bang Mode.",
     ),
   },
-  diperbarui: "2026-12-24T18:04:00Z",
+  diperbarui: "2026-12-26T20:26:00Z",
   gambarAtas: { src: "/assets/catatan/mlbb-atas.webp", besar: "/assets/catatan/mlbb-atas-1200.webp", lebar: 768, tinggi: 432 },
   gambarMilik: "Moonton",
   gambarAsal: t("dari Discord dan situs resminya", "comes from its official Discord and website"),
@@ -178,6 +188,16 @@ export default {
     "Mobile Legends: Bang Bang is a 5v5 MOBA by Moonton for Android and iOS. A new season arrives every three months, and season 43, Whimsical Tour, began on 16 December 2026 with the new hero Dori. Redeem codes are rare and mostly shared during live streams.",
   ),
   mendatang: [
+    {
+      sampai: "2026-12-31T00:00:00Z",
+      id: ["Battle Privileges sampai 30 Desember", "Pada 27 Desember kamu mendapat Double Star-raising Points dan Double Protection Points, masing-masing satu kali. Dari 28 sampai 30 Desember, semua hero dan 100 skin bisa dicoba gratis."],
+      en: ["Battle Privileges until 30 December", "On 27 December you get Double Star-raising Points and Double Protection Points, once each. From 28 to 30 December, all heroes and 100 skins are free to try."],
+    },
+    {
+      sampai: "2027-01-01T00:00:00Z",
+      id: ["Event Follow M8 sampai 31 Desember", "Tiap hari kamu membagikannya, kamu mendapat 10 Guess Coins. Sesudah membagikannya di 5 hari, ada 2 Banners of Morale."],
+      en: ["The M8 Follow event ends on 31 December", "Each day you share it, you get 10 Guess Coins. Once you have shared on 5 days, you get 2 Banners of Morale."],
+    },
     {
       sampai: "2027-01-07T00:00:00Z",
       id: ["Bang Bang Mode Challenge sampai 6 Januari", "Mode Arcade 5v5 baru ini sudah dibuka. Misinya memberi hadiah dan Friend Coins, yang bisa ditukar dengan skin."],
@@ -200,8 +220,8 @@ export default {
     },
     {
       sampai: "2027-01-24T00:00:00Z",
-      id: ["M8 World Championship di Istanbul, 2 sampai 23 Januari", "Swiss Stage 3 sampai 10 Januari, Knockout Stage 14 sampai 19 Januari, dan Grand Finals 23 Januari. Event di dalam gamenya mulai 1 Januari."],
-      en: ["The M8 World Championship in Istanbul, 2 to 23 January", "Swiss Stage 3 to 10 January, Knockout Stage 14 to 19 January, and Grand Finals on 23 January. The in-game events start on 1 January."],
+      id: ["M8 World Championship di Istanbul, 2 sampai 23 Januari", "Swiss Stage 3 sampai 10 Januari, Knockout Stage 14 sampai 19 Januari, dan Grand Finals 23 Januari. Event di dalam gamenya mulai 1 Januari, dan Level 45 M8 Pass memberi Alpha \"Nazar Sentinel\" gratis."],
+      en: ["The M8 World Championship in Istanbul, 2 to 23 January", "Swiss Stage 3 to 10 January, Knockout Stage 14 to 19 January, and Grand Finals on 23 January. The in-game events start on 1 January, and Level 45 of the M8 Pass gives Alpha \"Nazar Sentinel\" for free."],
     },
   ],
   ejaan: [],
