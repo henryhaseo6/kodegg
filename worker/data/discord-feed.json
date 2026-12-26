@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T12:22:08.914Z",
+ "updatedAt": "2026-12-26T13:01:28.214Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -32,7 +32,7 @@
   "1583710403215630387": "1586335733654757480",
   "1583839939781599292": "1586306104546173042",
   "1584088213268594859": "1586218524584583323",
-  "1584114733475438642": "1586353639713415179",
+  "1584114733475438642": "1586365727223316632",
   "1584467313623699549": "1586294402022641778",
   "1584487925129805874": "1586253584490823886",
   "1584636479571886150": "1586354553404526645",
@@ -42,15 +42,6 @@
   "1586003492919709857": "1586218666427682869"
  },
  "pesan": [
-  {
-   "id": "1584479216458670193",
-   "waktu": "2026-12-21T07:54:43.404000+00:00",
-   "jenis": "follow",
-   "game": null,
-   "platform": null,
-   "server": "Grow Wings! #🛠︱patch-notes",
-   "kandidat": []
-  },
   {
    "id": "1584479245969920113",
    "waktu": "2026-12-21T07:54:50.440000+00:00",
@@ -15879,6 +15870,21 @@
    "kode": [],
    "kandidat": [],
    "cuplikan": "@here Kingshot just posted a photo here: https://www.facebook.com/photo.php?fbid=122273526116333444&set=a.122128992728333444&type=3 ! ✨ The Town got a Christmas glow-up! 💫 💬What do you think of the Wish Echo Town Skin? Got a favori Kingshot just posted a photo on Facebook! Post"
+  },
+  {
+   "id": "1586365727223316632",
+   "waktu": "2026-12-26T12:50:21.066Z",
+   "game": "chop-a-tree-and-grow-an-egg",
+   "platform": "roblox",
+   "server": "Chop a Tree and Grow an Egg",
+   "url": "https://discord.com/channels/1576877261209206834/1576877880351391764/1586365552933208086",
+   "channelAsal": "Chop a Tree and Grow an Egg #announcements",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "I hope you all had a great Christmas day! We're hosting one more Christmas admin abuse <t:1798290000:R>!! See you all there! @everyone",
+   "ai": true
   }
  ]
 }

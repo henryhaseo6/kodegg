@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T12:51:43.995Z",
+ "updatedAt": "2026-12-26T13:08:48.396Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -1255,6 +1255,21 @@
     }
    },
    {
+    "id": "1585363864781788850",
+    "waktu": "2026-12-23T18:30:00.000Z",
+    "url": "https://www.roblox.com/events/5345996242931155612",
+    "jenis": "event",
+    "sampai": "2027-01-01",
+    "judul": {
+     "id": "Christmas Anomalous Santa Event dengan boss fight",
+     "en": "Christmas Anomalous Santa Event features a boss fight"
+    },
+    "isi": {
+     "id": "Ikut boss fight untuk membuka Anomalous dan Christmas Skin series. Hingga 30 cosmetics bisa didapat dengan mengalahkan Santa berulang kali, dan semuanya hilang saat event berakhir.",
+     "en": "Join the boss fight to unlock the Anomalous and Christmas Skin series. Up to 30 cosmetics can be earned by repeatedly subjugating Santa, and they leave when the event ends."
+    }
+   },
+   {
     "id": "1583627422925788850",
     "waktu": "2026-12-18T23:30:00.000Z",
     "url": "https://www.roblox.com/events/5345996242931155612",
@@ -2137,6 +2152,22 @@
     }
    }
   ],
+  "carolina-leaners": [
+   {
+    "id": "1586213335341763483",
+    "waktu": "2026-12-26T02:45:29.564Z",
+    "url": "https://www.roblox.com/events/4526831039793988212",
+    "jenis": "update",
+    "judul": {
+     "id": "Holiday Update Pt. 2 membawa map expansion dan passive jobs",
+     "en": "Holiday Update Pt. 2 brings a map expansion and passive jobs"
+    },
+    "isi": {
+     "id": "Isinya mencakup Starlights, map expansion, passive jobs, dan new wheels.",
+     "en": "The contents include Starlights, a map expansion, passive jobs, and new wheels."
+    }
+   }
+  ],
   "cars-overboard": [
    {
     "id": "1586171801900753644",
@@ -2441,6 +2472,20 @@
    }
   ],
   "cook-and-sell": [
+   {
+    "id": "1586368182104085803",
+    "waktu": "2026-12-26T13:00:47.909Z",
+    "url": "https://www.roblox.com/events/1864128635575861903",
+    "jenis": "update",
+    "judul": {
+     "id": "Cooking Ranks: resep baru di setiap rank",
+     "en": "Cooking Ranks: new recipes at every rank"
+    },
+    "isi": {
+     "id": "Ambil tugas dari task board baru, kumpulkan XP, dan buka resep baru di tiap rank, termasuk muffins, cookies, tarts, mochi donuts, dan cheesecakes.",
+     "en": "Pick up tasks from the new task board, earn XP, and unlock new recipes at every rank, including muffins, cookies, tarts, mochi donuts, and cheesecakes."
+    }
+   },
    {
     "id": "1585024160609491241",
     "waktu": "2026-12-22T20:00:08.214Z",
@@ -5125,6 +5170,20 @@
    }
   ],
   "malam-sama-kembar": [
+   {
+    "id": "1586368122549311579",
+    "waktu": "2026-12-26T13:00:33.710Z",
+    "url": "https://www.roblox.com/events/3731890933153792595",
+    "jenis": "update",
+    "judul": {
+     "id": "Chapter 2 hadir dengan Part 1 dan Part 2",
+     "en": "Chapter 2 comes with Part 1 and Part 2"
+    },
+    "isi": {
+     "id": "Selain dua bagian tersebut, sejumlah cutscenes juga dirombak.",
+     "en": "Alongside the two parts, some cutscenes have also been reworked."
+    }
+   },
    {
     "id": "1584193789336161006",
     "waktu": "2026-12-20T13:00:32.275Z",
@@ -10361,27 +10420,7 @@
    }
   ]
  },
- "kodeNyasar": [
-  {
-   "id": "1586353118260826100",
-   "waktu": "2026-12-26T12:00:56.409Z",
-   "game": "raise-an-ant-colony",
-   "platform": "roblox",
-   "server": "Raise an Ant Colony (event Roblox)",
-   "url": "https://www.roblox.com/events/7249103602736824994",
-   "situs": true,
-   "event": true,
-   "cuplikan": "NEW UPDATE NEW MAP + NEW BOSS With this new update we bring: -New Jungle Map! 🦜 -Secret Dungeon! 🙈 -New Species! 👀 -Limited Cosmetics! 👒 -2 New Mystery Quests! 🔎 -2 New secret titles! 📌 Improvements: -Quality of life additions -Bug fixes 🐛 -Improved pathfinding Thanks for all the feedback and",
-   "kode": [],
-   "kandidat": [],
-   "ragu": [
-    {
-     "code": "JUNGLE",
-     "alasan": "tertulis di event resmi gamenya di Roblox, belum ada di daftar kode kita"
-    }
-   ]
-  }
- ],
+ "kodeNyasar": [],
  "dibaca": {
   "1583127284066554080": "e8bf8755812d",
   "1583278864787046412": "6049c514c1d8",
@@ -10406,7 +10445,6 @@
   "1583336333571792997": "6a41e5f75912",
   "1583346290031599717": "31d049b37a88",
   "1583111510119419987": "3f141bfe96a9",
-  "1583108478946255009": "eaeccd583a6a",
   "1583110601381646459": "434efa3285c4",
   "1583113102772281366": "c3749c8973b8",
   "1583115891569205291": "a895fd2a0d98",
@@ -10460,8 +10498,6 @@
   "1583725935910330382": "91c1da1e7ea2",
   "1583725948933771264": "3121bfedca05",
   "1583715114912321580": "8062a4e22136",
-  "1583078600620646514": "13b18e2f3a6f",
-  "1583085533293445281": "5a60c5700bf3",
   "1583721819867979801": "c64ebc44a043",
   "1583727126555791423": "d00911884d88",
   "1583727126652391455": "616ac465fc5c",
@@ -11193,7 +11229,7 @@
   "1583559625528423430": "143f3134bc92",
   "1585363589097726207": "e548df6ea956",
   "1585363668747550896": "70bd1173380f",
-  "1585363864781788850": "cd94f88a12b8",
+  "1585363864781788850": "9e40ea144c00",
   "1585371483654760295": "391d0020e046",
   "1585386568645458834": "042f7d5aff67",
   "1585386573044828417": "760502d13dc1",
@@ -11882,7 +11918,12 @@
   "1586352950765491068": "f79977cc1185",
   "1586342494391157462": "2d947aa19aa3",
   "1586360664518379461": "18c0fae5ec4c",
-  "1586365727223316632": "0bcf87277fdc"
+  "1586365727223316632": "0bcf87277fdc",
+  "1586368116521735763": "52641cdd233a",
+  "1586213335341763483": "a8275121e05a",
+  "1586368122549311579": "660c4b77647a",
+  "1586368182104085803": "36e786e7216c",
+  "1586368196951181905": "e7525a61e260"
  },
  "ditahan": []
 }
