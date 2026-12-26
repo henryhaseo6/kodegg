@@ -5956,3 +5956,14 @@ Kode:
 - BARU · **MANDARIN** — hadiah: 100 rolls — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
 Catatan AI: MANDARIN diumumkan sebagai event code; hadiah 100 rolls diambil dari baris hadiah di bawahnya, bukan dari kalimat yang sama, jadi keterkaitannya diperkirakan. Ajakan join grup untuk bonus tidak dihitung sebagai kode.
 
+## 2026-12-26 03:13 UTC — API (claude-haiku-5-5)
+Dibaca 1 deskripsi · 1 kode · 0 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+### Eat 1 Million Cookies · 7815 pemain · [deskripsi](https://www.roblox.com/games/128798909540153/)
+Versi 2026-12-26 03:01 UTC · berubah +1/−1 baris
+  + `⭐ 3X ADMIN HOURS ALL WEEKEND: Live countdown in-game!`
+  − `⭐ ADMIN HOURS: THREE 3x Admin Hours throughout Christmas Day!`
+Kode:
+- **SANTA** — hadiah: GIFT — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+Catatan AI: Hadiah 'GIFT' diambil dari kalimat 'for a GIFT' sesuai tulisan asli.
+

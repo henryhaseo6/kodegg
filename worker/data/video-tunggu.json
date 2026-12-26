@@ -1,530 +1,106 @@
 {
  "v": 1,
  "game": {
-  "roblox:throw-an-egg-into-space": {
-   "nama": "Throw An Egg Into Space",
-   "slug": "throw-an-egg-into-space",
-   "pemain": 80066,
+  "roblox:volleyballlegends": {
+   "nama": "Volleyball Legends",
+   "slug": "volleyball-legends",
+   "pemain": 95212,
    "jenis": "baru",
-   "sejak": "2026-12-26T00:45:43.761Z",
+   "sejak": "2026-12-26T03:13:47.351Z",
    "kode": [
     {
-     "code": "YINYANG",
-     "reward": null,
+     "code": "PLEASE_GIMME_AKARI",
+     "reward": "3 Lucky Style Spins",
      "baru": true,
      "resmi": true,
-     "s": "26b4de64b7",
-     "putusan": "ok"
+     "s": "0a25d8ea9b",
+     "putusan": "tahan"
     },
     {
-     "code": "110KLIKES",
-     "reward": null,
+     "code": "SPINS_TEST_CODE",
+     "reward": "5 Style Spins",
+     "endsAt": "2026-12-26T05:00:00.000Z",
      "baru": true,
      "resmi": true,
-     "s": "283c684e88",
+     "s": "2e6c000e17",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "Volleyball Legends #codes",
+        "waktu": "2026-12-25T19:46:42.559Z",
+        "url": "https://discord.com/channels/1328110081136398427/1330373891402764338/1586107945043628033",
+        "teks": "# NEW CODES\n\n- UPDATE_101 = 5 Lucky Style Spins\n- MERRY_CHRISTMAS = 5 Lucky Style Spins\n- LEAD_FEET_IS_BACK = 5 Lucky Ability Spins\n\n# TEMPORARY CODES\n- SPINS_TEST_CODE = 5 Style Spins (Expires <t:1798261200:R>)\n- GOOD_LUCK_SPINNING = Lucky Style Spins (Expires <t:1798246886:R>)"
+       },
+       {
+        "asal": "Volleyball Legends #codes",
+        "waktu": "2026-12-25T19:31:19.511Z",
+        "url": "https://discord.com/channels/1328110081136398427/1330373891402764338/1586104073499971700",
+        "teks": "# NEW CODES\n\n- UPDATE_101 = 5 Lucky Style Spins\n- MERRY_CHRISTMAS = 5 Lucky Style Spins\n- LEAD_FEET_IS_BACK = 5 Lucky Ability Spins\n- SPINS_TEST_CODE = 5 Normal Style Spins\n\n# TEMPORARY CODE\n- GOOD_LUCK_SPINNING = Lucky Style Spins (Expires <t:1798246886:R>)"
+       }
+      ]
+     }
+    },
+    {
+     "code": "KEEP_ON_SPINNING",
+     "reward": "2 Lucky Style Spins",
+     "baru": true,
+     "resmi": true,
+     "s": "4042d4ad36",
      "putusan": "ok"
     },
     {
-     "code": "METEOR",
-     "reward": null,
+     "code": "UPDATE_101",
+     "reward": "5 Lucky Style Spins",
      "resmi": true,
-     "s": "1905641e46",
+     "s": "fd34e0631d",
      "putusan": "ok"
     },
     {
-     "code": "70KLIKES",
-     "reward": null,
+     "code": "MERRY_CHRISTMAS",
+     "reward": "5 Lucky Style Spins",
      "resmi": true,
-     "s": "c4e3d50539",
+     "s": "f1b4fb3312",
      "putusan": "ok"
     },
     {
-     "code": "HOHOHO",
-     "reward": "5 Minutes of Earnings",
+     "code": "LEAD_FEET_IS_BACK",
+     "reward": "5 Lucky Ability Spins",
      "resmi": true,
-     "s": "57dd51c75f",
-     "putusan": "ok"
-    },
-    {
-     "code": "TOSSCREW",
-     "reward": "+10% LUCK",
-     "resmi": true,
-     "s": "65f8a36171",
+     "s": "674bb3700e",
      "putusan": "ok"
     }
    ],
    "titip": [
     {
-     "code": "YINYANG",
-     "reward": "",
-     "sejak": "2026-12-26T00:29:05.851Z",
+     "code": "PLEASE_GIMME_AKARI",
+     "reward": "3 Lucky Style Spins",
+     "denSejak": "2026-12-25T15:19:32.638Z",
+     "firstSeenAt": "2026-12-25T20:02:06.526Z",
      "resmi": true,
-     "date": "2026-12-26T00:29:05.851Z"
+     "date": "2026-12-25T18:02:06.328Z"
     },
     {
-     "code": "110KLIKES",
-     "reward": "",
-     "sejak": "2026-12-26T00:29:05.851Z",
+     "code": "KEEP_ON_SPINNING",
+     "reward": "2 Lucky Style Spins",
+     "sejak": "2026-12-25T17:28:49.081Z",
      "resmi": true,
-     "date": "2026-12-26T00:29:05.851Z"
-    }
-   ]
-  },
-  "roblox:volleyball-spike-evolved": {
-   "nama": "Volleyball Spike Evolved",
-   "slug": "volleyball-spike-evolved",
-   "pemain": 5658,
-   "jenis": "baru",
-   "sejak": "2026-12-26T02:07:28.884Z",
-   "kode": [
+     "date": "2026-12-25T17:28:49.081Z"
+    },
     {
-     "code": "WINTER2026",
-     "reward": null,
-     "baru": true,
+     "code": "SPINS_TEST_CODE",
+     "reward": "5 Style Spins",
+     "sejak": "2026-12-25T19:46:42.559Z",
+     "endsAt": "2026-12-26T05:00:00.000Z",
      "resmi": true,
-     "s": "377cfbb110",
-     "putusan": "ok"
-    },
-    {
-     "code": "MERRYCHRISTMAS",
-     "reward": null,
-     "baru": true,
-     "resmi": true,
-     "s": "86b9348cdf",
-     "putusan": "ok"
-    },
-    {
-     "code": "BLACKFLASH",
-     "reward": null,
-     "baru": true,
-     "s": "789465b1b5",
-     "putusan": "ok"
-    }
-   ],
-   "titip": [
-    {
-     "code": "WINTER2026",
-     "reward": "",
-     "denSejak": "2026-12-26T01:42:53.724Z",
-     "firstSeenAt": "2026-12-26T02:01:57.845Z",
-     "resmi": true,
-     "date": "2026-12-26T01:42:53.724Z"
-    },
-    {
-     "code": "MERRYCHRISTMAS",
-     "reward": "",
-     "denSejak": "2026-12-26T01:42:53.724Z",
-     "firstSeenAt": "2026-12-26T02:01:57.845Z",
-     "resmi": true,
-     "date": "2026-12-26T01:42:53.724Z"
-    },
-    {
-     "code": "BLACKFLASH",
-     "reward": "",
-     "denSejak": "2026-12-26T01:42:53.724Z",
-     "firstSeenAt": "2026-12-26T02:01:57.845Z",
-     "lemah": true,
-     "date": "2026-12-26T01:42:53.724Z"
-    }
-   ]
-  },
-  "roblox:survive-zombie-arena": {
-   "nama": "Survive Zombie Arena",
-   "slug": "survive-zombie-arena",
-   "pemain": 5099,
-   "jenis": "baru",
-   "sejak": "2026-12-26T00:13:08.728Z",
-   "kode": [
-    {
-     "code": "Happyholidays",
-     "reward": "2x Snowflakes for 12 hours",
-     "baru": true,
-     "s": "fbe1a9e681",
-     "putusan": "ok"
-    },
-    {
-     "code": "SZA1YEAR",
-     "reward": "Double Anniversary Crates",
-     "s": "ca44b458a3",
-     "putusan": "ok"
-    },
-    {
-     "code": "JINGLE",
-     "reward": "Double Snowflakes",
-     "s": "9bb0d83c54",
-     "putusan": "ok"
-    },
-    {
-     "code": "CYBER",
-     "reward": "2x Credits Boost for (24 Hours)",
-     "s": "9acf5dac9d",
-     "putusan": "ok"
-    },
-    {
-     "code": "DUNGEONS",
-     "reward": "2x Spooky Free Spins",
-     "s": "f5f2ac897e",
-     "putusan": "ok"
-    },
-    {
-     "code": "SPOOKY",
-     "reward": "2x Candy Corn XP for (12 Hours)",
-     "s": "bd85fe29df",
-     "putusan": "ok"
-    },
-    {
-     "code": "UPDATEDAYSWAG",
-     "reward": "1069 Credits, Bloodmoon Crate",
-     "s": "99474f79b8",
-     "putusan": "ok"
-    },
-    {
-     "code": "DELAY",
-     "reward": "2500 Credits, Bloodmoon Crate",
-     "s": "1a18c2d4ed",
-     "putusan": "ok"
-    },
-    {
-     "code": "GALACTIC",
-     "reward": "2x Void Shard (24 Hours)",
-     "s": "0c057b0d91",
-     "putusan": "ok"
-    },
-    {
-     "code": "Zombies",
-     "reward": "2500 Credits",
-     "s": "0df26bfb8f",
-     "putusan": "ok"
-    }
-   ],
-   "titip": [
-    {
-     "code": "Happyholidays",
-     "reward": "2x Snowflakes for 12 hours",
-     "denSejak": "2026-12-25T22:55:24.482Z",
-     "firstSeenAt": "2026-12-26T00:02:01.921Z",
-     "date": "2026-12-25T22:55:24.482Z"
-    }
-   ]
-  },
-  "roblox:a-bizarre-run": {
-   "nama": "A Bizarre Run",
-   "slug": "a-bizarre-run",
-   "pemain": 4406,
-   "jenis": "baru",
-   "sejak": "2026-12-25T22:07:32.517Z",
-   "kode": [
-    {
-     "code": "MERRYCHRISTMAS",
-     "reward": "2500 CANDY CANES, 2 HEAVENLY, 2 ROKA, 5K CASH",
-     "baru": true,
-     "s": "2bc0e54cd2",
-     "putusan": "ok"
-    },
-    {
-     "code": "UPDATE7",
-     "reward": "1 Shiny Arrow, 1 Roka, 1 Heavenly Arrow, 3k Cash",
-     "baru": true,
-     "s": "8f134f61a6",
-     "putusan": "ok"
-    },
-    {
-     "code": "UPDATE6",
-     "reward": "1 Shiny Arrow, 1 Roka, 1 Heavenly Arrow, 3k Cash",
-     "s": "1dc5d0851c",
-     "putusan": "ok"
-    },
-    {
-     "code": "150KINTERESTED",
-     "reward": "1 Shiny Arrow",
-     "s": "2d4002b354",
-     "putusan": "ok"
-    },
-    {
-     "code": "SORRYFORCODEDELAY",
-     "reward": "2 Arrows, 2 Rokas",
-     "s": "3b55c2cd38",
-     "putusan": "ok"
-    },
-    {
-     "code": "SUNDAYUPDATE",
-     "reward": "Heavenly Arrow, Roka",
-     "s": "f7ddc530b2",
-     "putusan": "ok"
-    },
-    {
-     "code": "SIXPISTOLS",
-     "reward": "2 Arrows, 2 Roka",
-     "s": "2bc14ff3e3",
-     "putusan": "ok"
-    },
-    {
-     "code": "UPDATE5",
-     "reward": "1 Arrow, 2 Roka, 3K Cash",
-     "s": "e0ac8167a4",
-     "putusan": "ok"
-    },
-    {
-     "code": "UPDATE4",
-     "reward": "3K Cash, 1 Arrow, 2 Roka",
-     "s": "d98aeaab87",
-     "putusan": "ok"
-    },
-    {
-     "code": "400KLIKES",
-     "reward": "3K Cash, 1 Shiny Arrow, 1 Roka, 1 Heavenly Arrow",
-     "s": "4ac8bb6f91",
-     "putusan": "ok"
-    }
-   ],
-   "titip": [
-    {
-     "code": "MERRYCHRISTMAS",
-     "reward": "2500 CANDY CANES, 2 HEAVENLY, 2 ROKA, 5K CASH",
-     "date": "2026-12-25T21:15:05.582Z",
-     "firstSeenAt": "2026-12-25T22:02:06.751Z"
-    },
-    {
-     "code": "UPDATE7",
-     "reward": "1 Shiny Arrow, 1 Roka, 1 Heavenly Arrow, 3k Cash",
-     "date": "2026-12-25T21:15:05.412Z",
-     "firstSeenAt": "2026-12-25T22:02:06.751Z"
-    }
-   ]
-  },
-  "roblox:pixel-blade": {
-   "nama": "Pixel Blade",
-   "slug": "pixel-blade",
-   "pemain": 4181,
-   "jenis": "baru",
-   "sejak": "2026-12-26T00:45:43.761Z",
-   "kode": [
-    {
-     "code": "MERRYCHRISTMAS",
-     "reward": null,
-     "baru": true,
-     "s": "86b9348cdf",
-     "putusan": "ok"
-    },
-    {
-     "code": "2DAYSLEFT",
-     "reward": "1 Wish and 5 Class Dice",
-     "s": "f8fb36c5eb",
-     "putusan": "ok"
-    },
-    {
-     "code": "MAGECLASS",
-     "reward": "1 Wish, 250 Coins and 3 Class Dice",
-     "s": "0126ca9b8f",
-     "putusan": "ok"
-    },
-    {
-     "code": "SERPENT",
-     "reward": "1 Wish and 250 Coins",
-     "s": "7c7fc1377a",
-     "putusan": "ok"
-    },
-    {
-     "code": "MYTHICALS",
-     "reward": "Golden Tooth, 25 Angler Fish, and 500 Coins",
-     "s": "29f7086f0f",
-     "putusan": "ok"
-    },
-    {
-     "code": "1MOREDAY",
-     "reward": "1 The Golden COD, 25 Angler Fish, 5 Class Dice, 300 Coins, and 67 Dead Sticks",
-     "s": "ec7b6bea96",
-     "putusan": "ok"
-    },
-    {
-     "code": "SPOOKY",
-     "reward": "1 Wish",
-     "s": "6746d4f608",
-     "putusan": "ok"
-    },
-    {
-     "code": "SORRY4BUG",
-     "reward": "1 Wish",
-     "s": "dce719e4d3",
-     "putusan": "ok"
-    },
-    {
-     "code": "OMEGAYT",
-     "reward": "3x Class Dice, 3x Revives, and 400 Coins",
-     "s": "2280a4aadd",
-     "putusan": "ok"
-    },
-    {
-     "code": "CHRONOS",
-     "reward": "1 Wish",
-     "s": "e9cddbcaf3",
-     "putusan": "ok"
-    }
-   ],
-   "titip": [
-    {
-     "code": "MERRYCHRISTMAS",
-     "reward": "",
-     "denSejak": "2026-12-25T15:01:10.192Z",
-     "firstSeenAt": "2026-12-26T00:33:42.618Z",
-     "lemah": true,
-     "date": "2026-12-25T15:01:10.192Z"
-    }
-   ]
-  },
-  "roblox:block-tower": {
-   "nama": "Block Tower",
-   "slug": "block-tower",
-   "pemain": 4078,
-   "jenis": "baru",
-   "sejak": "2026-12-25T19:47:52.166Z",
-   "kode": [
-    {
-     "code": "MERRYCHRISTMAS",
-     "reward": "an exclusive skin and coins",
-     "baru": true,
-     "resmi": true,
-     "s": "349220dae0",
-     "putusan": "ok"
-    }
-   ],
-   "titip": [
-    {
-     "code": "MERRYCHRISTMAS",
-     "reward": "an exclusive skin and coins",
-     "firstSeenAt": "2026-12-25T19:42:55.591Z",
-     "resmi": true,
-     "date": "2026-12-25T19:42:55.591Z"
-    }
-   ]
-  },
-  "roblox:anime-final-quest": {
-   "nama": "Anime Final Quest",
-   "slug": "anime-final-quest",
-   "pemain": 1637,
-   "jenis": "baru",
-   "sejak": "2026-12-26T00:13:08.728Z",
-   "kode": [
-    {
-     "code": "MERRY CHRISTMAS",
-     "reward": null,
-     "baru": true,
-     "s": "153df04542",
-     "putusan": "ok"
-    },
-    {
-     "code": "ROAD TO INSTINCT",
-     "reward": null,
-     "s": "49a1c9cab1",
-     "putusan": "ok"
-    },
-    {
-     "code": "EOS",
-     "reward": "30 Runes, 30 Gear Lucky Spins,25 Weapon Lucky Spins, 40 Raid Tickets, and 200K Cash",
-     "s": "6c49991848",
-     "putusan": "ok"
-    },
-    {
-     "code": "QOLQOLUPDATE",
-     "reward": "30 Runes, 30 Gear Lucky Spin ,25 Weapon Lucky Spin, 40 Raid Tickets, 200K Cash",
-     "s": "9fe20389f3",
-     "putusan": "ok"
-    },
-    {
-     "code": "GOKU",
-     "reward": "50 Runes, 100K Cash, 50 Weapon Lucky Spins",
-     "s": "168f6139fa",
-     "putusan": "ok"
-    },
-    {
-     "code": "QOLFEATURES",
-     "reward": "20 Raid Tickets, 30 Gear Lucky Spins",
-     "s": "6b1e36fe5c",
-     "putusan": "ok"
-    },
-    {
-     "code": "SORRYFORTHEDELAY",
-     "reward": "100 Runes, 30 Shiny Crystals",
-     "s": "0590968a03",
-     "putusan": "ok"
-    },
-    {
-     "code": "LORD",
-     "reward": "30 Raid Tickets, 30 Gear Lucky Spins",
-     "s": "78cf67610e",
-     "putusan": "ok"
-    },
-    {
-     "code": "HELLOHELLO",
-     "reward": "100 Runes, 100K gold, 50 Lucky Weapon Spins",
-     "s": "bb02f0ba75",
-     "putusan": "ok"
-    },
-    {
-     "code": "ASTO",
-     "reward": "1 Shiny Crystal",
-     "s": "3cb684932e",
-     "putusan": "ok"
-    }
-   ],
-   "titip": [
-    {
-     "code": "MERRY CHRISTMAS",
-     "reward": "",
-     "denSejak": "2026-12-25T20:06:28.757Z",
-     "firstSeenAt": "2026-12-26T00:02:01.921Z",
-     "lemah": true,
-     "date": "2026-12-25T20:06:28.757Z"
-    }
-   ]
-  },
-  "roblox:hunty-zombies": {
-   "nama": "Hunty Zombies",
-   "slug": "hunty-zombies",
-   "pemain": 1376,
-   "jenis": "baru",
-   "sejak": "2026-12-25T22:07:32.517Z",
-   "kode": [
-    {
-     "code": "HappyChristmasHuntyZombies!",
-     "reward": "200 Spins, 200 Traits",
-     "baru": true,
-     "s": "3de5229af9",
-     "putusan": "ok"
-    },
-    {
-     "code": "WinterStar!",
-     "reward": "30 Weapon Spins, 20 Lucky Perk Spins, 20 Traits",
-     "s": "0062e82ddf",
-     "putusan": "ok"
-    },
-    {
-     "code": "NewCampaign!",
-     "reward": "30 Weapon Spins, 20 Lucky Perk Spins, 20 Traits",
-     "s": "bb9b086a72",
-     "putusan": "ok"
-    },
-    {
-     "code": "NewEndless!",
-     "reward": "30 Weapon Spins, 20 Lucky Perk Spins, 20 Traits",
-     "s": "e61f806911",
-     "putusan": "ok"
-    }
-   ],
-   "titip": [
-    {
-     "code": "HappyChristmasHuntyZombies!",
-     "reward": "200 Spins, 200 Traits",
-     "date": "2026-12-25T21:17:18.570Z",
-     "denSejak": "2026-12-24T18:08:20.863Z",
-     "firstSeenAt": "2026-12-25T05:02:01.145Z"
+     "date": "2026-12-25T19:46:42.559Z"
     }
    ]
   },
   "roblox:practical-basketball": {
    "nama": "Practical Basketball",
    "slug": "practical-basketball",
-   "pemain": 62877,
+   "pemain": 64182,
    "jenis": "baru",
    "sejak": "2026-12-26T02:50:51.467Z",
    "kode": [
@@ -603,7 +179,7 @@
   "roblox:shinobi-origins": {
    "nama": "Shinobi Origins",
    "slug": "shinobi-origins",
-   "pemain": 30995,
+   "pemain": 30090,
    "jenis": "baru",
    "sejak": "2026-12-26T02:50:51.467Z",
    "kode": [
@@ -752,7 +328,7 @@
   "roblox:grimwilds": {
    "nama": "Grimwilds",
    "slug": "grimwilds",
-   "pemain": 14892,
+   "pemain": 15066,
    "jenis": "baru",
    "sejak": "2026-12-26T02:50:51.467Z",
    "kode": [
@@ -873,6 +449,18 @@
        }
       ]
      }
+    },
+    {
+     "code": "25KLIKES",
+     "reward": "Likely rewards: Variant Rerolls and 10 Race Rerolls",
+     "s": "50928d7cd8",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "Likely rewards: Variant Rerolls and 10 Race Rerolls",
+      "resmi": []
+     }
     }
    ],
    "titip": [
@@ -895,7 +483,7 @@
   "roblox:ascendia-online": {
    "nama": "Ascendia Online",
    "slug": "ascendia-online",
-   "pemain": 10466,
+   "pemain": 10358,
    "jenis": "baru",
    "sejak": "2026-12-25T19:47:52.166Z",
    "kode": [
@@ -1078,7 +666,7 @@
   "roblox:operation-z-day": {
    "nama": "Operation Z-Day",
    "slug": "operation-z-day",
-   "pemain": 8548,
+   "pemain": 8547,
    "jenis": "baru",
    "sejak": "2026-12-26T02:50:51.467Z",
    "kode": [
@@ -1326,7 +914,7 @@
   "roblox:survive-dr-doom": {
    "nama": "Survive Dr Doom",
    "slug": "survive-dr-doom",
-   "pemain": 3401,
+   "pemain": 3456,
    "jenis": "baru",
    "sejak": "2026-12-26T02:50:51.467Z",
    "kode": [
@@ -1419,7 +1007,7 @@
   "roblox:license-plate-generator": {
    "nama": "License Plate Generator",
    "slug": "license-plate-generator",
-   "pemain": 1926,
+   "pemain": 1906,
    "jenis": "baru",
    "sejak": "2026-12-26T02:50:51.467Z",
    "kode": [
@@ -1459,37 +1047,6 @@
      "firstSeenAt": "2026-12-26T02:44:07.641Z",
      "resmi": true,
      "date": "2026-12-26T02:44:07.641Z"
-    }
-   ]
-  },
-  "roblox:ishin": {
-   "nama": "Ishin",
-   "slug": "ishin",
-   "pemain": 1481,
-   "jenis": "baru",
-   "sejak": "2026-12-25T23:06:56.352Z",
-   "kode": [
-    {
-     "code": "HAPPYXMAS",
-     "reward": "50 Rerolls",
-     "baru": true,
-     "s": "3916baf2eb",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "50 Rerolls",
-      "resmi": []
-     }
-    }
-   ],
-   "titip": [
-    {
-     "code": "HAPPYXMAS",
-     "reward": "50 Rerolls",
-     "denSejak": "2026-12-25T20:06:26.582Z",
-     "firstSeenAt": "2026-12-25T23:01:52.725Z",
-     "date": "2026-12-25T20:06:26.582Z"
     }
    ]
   }

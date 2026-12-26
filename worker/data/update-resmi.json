@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T03:11:54.250Z",
+ "updatedAt": "2026-12-26T03:13:33.124Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -3809,6 +3809,20 @@
    }
   ],
   "for-glory": [
+   {
+    "id": "1586217018750297661",
+    "waktu": "2026-12-26T03:00:07.757Z",
+    "url": "https://www.roblox.com/events/8181315878632161877",
+    "jenis": "update",
+    "judul": {
+     "id": "Dungeons Update menghadirkan mode Dungeons",
+     "en": "Dungeons Update brings the new Dungeons mode"
+    },
+    "isi": {
+     "id": "Pemain bisa bertarung di ruang-ruang bawah tanah, melawan monster dan boss dungeon, serta mendapatkan loot langka dan harta karun.",
+     "en": "Players can fight through underground chambers, battle dungeon monsters and bosses, and claim rare loot and treasure."
+    }
+   },
    {
     "id": "1586126498543670884",
     "waktu": "2026-12-25T21:00:26.058Z",
@@ -11496,7 +11510,9 @@
   "1586219234055163946": "745a1f2bb6dc",
   "1586217591955918859": "db056991a3b5",
   "1586218524584583323": "af9a9b33e86c",
-  "1586213612903604235": "f01a991631d7"
+  "1586213612903604235": "f01a991631d7",
+  "1586217018750297661": "4c318f55c873",
+  "1586214114777108623": "af9a9b33e86c"
  },
  "ditahan": []
 }

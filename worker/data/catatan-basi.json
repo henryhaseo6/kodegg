@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T02:49:23.092Z",
+ "updatedAt": "2026-12-26T03:13:33.130Z",
  "v": 1,
  "versi": 1,
  "temuan": [
@@ -56,22 +56,6 @@
      "jenis": "berubah",
      "kutipan": "Shards only go to fruits with an upgrade that costs shards",
      "alasan": "Catatan bilang Fruit Shards otomatis masuk ke buah yang sedang dipakai, sekarang hanya ke buah yang punya upgrade berbiaya shards."
-    }
-   ]
-  },
-  {
-   "id": "1586173842806546498",
-   "game": "pixel-zombie-arena",
-   "waktu": "2026-12-26T00:08:24.272Z",
-   "url": "https://discord.com/channels/1575633135474057227/1575638168730992710/1586173802801270969",
-   "poin": [
-    {
-     "no": "angka7.4",
-     "bagian": "Season 3: Deep Freeze",
-     "teks": "Akhir pekan terakhir: 26 Desember, dengan Season XP 2x.",
-     "jenis": "berubah",
-     "kutipan": "Now until Monday, Dec 28, 08:00 UTC",
-     "alasan": "Catatan bilang Season XP 2x hanya sampai 26 Desember, tapi pesan ini memperpanjangnya sampai Senin 28 Desember pukul 08:00 UTC."
     }
    ]
   },
@@ -683,6 +667,13 @@
   "1586212603334762617": "fcc45ba32c69",
   "1586212654794547282": "1f2c56fef2fd",
   "1586212694342508595": "b665760fd5b2",
-  "1586212787246342326": "00c0e45d0c9a"
+  "1586212787246342326": "00c0e45d0c9a",
+  "1586212843760648457": "221fab0d0cff",
+  "1586212919610441750": "5f4da0ab958a",
+  "1586212952049193031": "08b642945f72",
+  "1586212983300816956": "29b5741fbfb2",
+  "1586213737193545819": "6a5d923ca487",
+  "1586213612903604235": "f01a991631d7",
+  "1586214114777108623": "af9a9b33e86c"
  }
 }
