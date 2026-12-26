@@ -4,9 +4,12 @@ import UbinAngka, { type Ubin } from "./UbinAngka.astro";
 interface Props { jenis?: "roblox" | "mobile"; isi: (Ubin | false | null | undefined)[]; ungu?: boolean }
 const { jenis, ungu = jenis === "roblox" } = Astro.props;
 const isi = Astro.props.isi.filter((x) => !!x) as Ubin[];
+// Perkiraan lebar satu baris (px) dengan ikon: di halaman game, tempatnya tergantung lebar layar dan tombol di sampingnya.
+const teks = (x: Ubin) => (x.daftar ? x.daftar.map((d) => d.label).join(", ") : String(x.n));
+const lebar = (jenis ? 93 : 0) + isi.reduce((n, x) => n + 61 + Math.max(teks(x).length * (x.teks || x.daftar ? 9 : 12.5), x.label.length * 7), 0);
 ---
 
-<div class:list={["kotak-angka", { padat: isi.length > 2 }]}>
+<div class:list={["kotak-angka", { padat: isi.length > 2, panjang: lebar > 600 }]}>
   {jenis && (
     <span class:list={["ka-jenis", { ungu }]}>
       <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linejoin="round" aria-hidden="true"><path d={jenis === "roblox" ? "M12 2.500l8.500 4.750v9.500L12 21.500l-8.500-4.750v-9.500zM3.500 7.250L12 12l8.500-4.750M12 12v9.500" : "M6 2h12v20H6zM10.500 18.500h3"}></path></svg>
@@ -18,21 +21,26 @@ const isi = Astro.props.isi.filter((x) => !!x) as Ubin[];
 
 <style is:global>
   /* Tiap kotak bergaris penuh dan saling menimpa 1px, jadi tetap rapi kalau turun baris. */
-  .kotak-angka { position: relative; display: flex; flex-wrap: wrap; width: fit-content; max-width: 100%; padding: 0 1px 1px 0; box-sizing: border-box; }
+  .kotak-angka { display: flex; flex-wrap: wrap; width: fit-content; max-width: 100%; padding: 0 1px 1px 0; box-sizing: border-box; }
   .kotak-angka > * { margin: 0 -1px -1px 0; border: 1px solid var(--line3); background-color: rgba(9, 13, 19, 0.88); }
-  .ka-jenis { display: flex; align-items: center; gap: 7px; padding: 0 13px 0 11px; font-family: var(--mono); font-size: 11.5px; font-weight: 700; color: #0b0f08; }
+  .ka-jenis svg { flex: none; }
+  .ka-jenis span { margin-left: 0.6em; }
+  .ka-jenis { display: flex; align-items: center; padding: var(--jenis, 0 13px 0 11px); font-family: var(--mono); font-size: var(--huruf, 11.5px); font-weight: 700; color: #0b0f08; }
   .kotak-angka > .ka-jenis { border-color: var(--acc); background-color: var(--acc); }
   .kotak-angka > .ka-jenis.ungu { border-color: var(--rbx); background-color: var(--rbx); }
   @media (max-width: 760px) {
     .kotak-angka { width: 100%; }
     .kotak-angka > * { flex: 1 1 auto; }
-    .ka-jenis { justify-content: center; min-height: 42px; padding: 0 10px 0 9px; font-size: 11px; }
+    .ka-jenis { justify-content: center; min-height: 42px; }
     /* Tiga kotak atau lebih: tanpa ikon supaya biasanya cukup satu baris; warnanya pindah ke angka. */
-    .padat > .ka-jenis { flex: none; padding: 0 8px; }
-    .padat > .ka-jenis span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
-    .padat > .ubin-angka { padding: 8px 8px 7px; }
-    .padat > .ubin-angka > svg { display: none; }
-    .padat > .ubin-angka b { color: var(--ua); }
-    .padat > .ubin-angka small { letter-spacing: 0; }
+    .padat { --ikon: none; --isi: 8px 8px 7px; --warna: 100%; --huruf: 0; --jenis: 0 8px; }
+    .padat > .ka-jenis { flex: none; }
+  }
+  /* Halaman game: bentuk padat yang sama begitu kolom judulnya lebih sempit dari sebaris kotak. */
+  @container judul (max-width: 600px) {
+    .padat { --ikon: none; --isi: 9px 12px 8px; --warna: 100%; --huruf: 0; --jenis: 0 11px; }
+  }
+  @container judul (max-width: 800px) {
+    .panjang { --ikon: none; --isi: 9px 12px 8px; --warna: 100%; --huruf: 0; --jenis: 0 11px; }
   }
 </style>
