@@ -5,11 +5,27 @@ import { g, t } from "./grimwilds-gambar.mjs";
 export const soulwarden = {
   judul: t("Build Soulwarden", "Soulwarden build"),
   ket: t(
-    "Subclass Wizard yang bertarung lewat dua summon, Soul Knight dan Heavy Bow Marksman. Dasarnya Soulwarden 101 karya sailzers (6 Desember), diperbarui dengan jawaban penulisnya dan pemain senior di utas yang sama sampai 26 Desember, termasuk urutan skill tree baru dari 25 Desember.",
-    "The Wizard subclass that fights through two summons, the Soul Knight and the Heavy Bow Marksman. Based on sailzers's Soulwarden 101 (6 December), brought up to date with answers from the author and veteran players in the same thread until 26 December, including the new skill tree order from 25 December.",
+    "Subclass Wizard yang bertarung lewat dua summon, Soul Knight dan Heavy Bow Marksman. Dasarnya Soulwarden 101 karya sailzers (6 Desember), diperbarui dengan jawaban penulisnya dan pemain senior di utas yang sama sampai 26 Desember, termasuk urutan skill tree baru dari penulisnya, 19 Desember.",
+    "The Wizard subclass that fights through two summons, the Soul Knight and the Heavy Bow Marksman. Based on sailzers's Soulwarden 101 (6 December), brought up to date with answers from the author and veteran players in the same thread until 26 December, including the author's new skill tree order from 19 December.",
   ),
   baris: [
-    { nama: t("Cara kerjanya", "How it works"), id: "Seranganmu menempelkan Soul Chain di musuh, paling banyak 3. Tiap chain membuat summon memukul 5% lebih keras. Pada 3 chain, heirloom Coffin Nail membuat summon-mu selalu crit. Ult-nya, Grave Union, menyatukan dua summon jadi Pale Reaper (damage) atau Grave Colossus (pertahanan). Class ini lemah di awal dan baru terasa kuat sekitar level 20 ke atas.", en: "Your attacks put Soul Chains on enemies, up to 3. Each chain makes your summons hit 5% harder. At 3 chains, the Coffin Nail heirloom makes your summons always crit. The ult, Grave Union, merges both summons into the Pale Reaper (damage) or the Grave Colossus (defence). The class is weak early and starts to feel strong around level 20 and up." },
+    {
+      nama: t("Cara kerjanya", "How it works"),
+      id: "Seranganmu menempelkan Soul Chain di musuh, dan summon-mu memanfaatkannya.",
+      en: "Your attacks put Soul Chains on enemies, and your summons make use of them.",
+      butir: {
+        id: [
+          "Soul Chain: paling banyak 3 per musuh. Tiap chain membuat summon memukul 5% lebih keras. Pada 3 chain, heirloom Coffin Nail membuat summon-mu selalu crit.",
+          "Ult, Grave Union: menyatukan dua summon jadi Pale Reaper (damage) atau Grave Colossus (pertahanan).",
+          "Class ini lemah di awal. Pemain tidak sepakat kapan mulai kuat: seorang pemain bilang di level 20-an, sailzers bilang sekitar level 35 sampai 40.",
+        ],
+        en: [
+          "Soul Chains: at most 3 per enemy. Each chain makes your summons hit 5% harder. At 3 chains, the Coffin Nail heirloom makes your summons always crit.",
+          "The ult, Grave Union: merges both summons into the Pale Reaper (damage) or the Grave Colossus (defence).",
+          "The class is weak early. Players disagree on when it gets strong: one says in the level 20s, sailzers says around level 35 to 40.",
+        ],
+      },
+    },
     {
       nama: t("Fungsi tiap skill", "What each skill does"),
       id: "Biaya mana dari tooltip di dalam game.",
@@ -58,8 +74,8 @@ export const soulwarden = {
     },
     {
       nama: t("Urutan skill tree", "Skill tree order"),
-      id: "Nomor di gambar adalah urutan cabang untuk solo. Di party, urutannya 1, 2, 5, 6, 3, 4, karena Grave Lord dan cabang Vanguard terutama berguna untuk bertahan sendirian.",
-      en: "The numbers in the picture are the branch order for solo. In a party the order is 1, 2, 5, 6, 3, 4, because Grave Lord and the Vanguard branch mostly help you survive alone.",
+      id: "Nomor di gambar adalah urutan cabang untuk solo. Untuk party, seorang pemain senior menyarankan 1, 2, 5, 6, 3, 4, karena Grave Lord dan cabang Vanguard terutama berguna untuk bertahan sendirian.",
+      en: "The numbers in the picture are the branch order for solo. For a party, one veteran player suggests 1, 2, 5, 6, 3, 4, because Grave Lord and the Vanguard branch mostly help you survive alone.",
       langkah: {
         id: [
           "Wayfarer di bawah, sampai Ash Reading. Di sini kamu bisa membakar boon dan menggantinya, dan penggantinya kadang naik dari Rare ke Legendary.",
@@ -79,7 +95,7 @@ export const soulwarden = {
         ],
       },
       foto: [
-        g("soulwarden-tree", "Urutan cabang yang diposting 25 Desember, dengan daftar node di kanan", "Branch order posted on 25 December, with the node list on the right", true),
+        g("soulwarden-tree", "Urutan cabang dari sailzers, 19 Desember, dengan daftar node di kanan", "sailzers's branch order from 19 December, with the node list on the right", true),
         g("soulwarden-keystones", "Dua keystone: Grave Lord (diambil) dan Death Knell (dilewati)", "The two keystones: Grave Lord (taken) and Death Knell (skipped)"),
         g("soulwarden-legion", "Node Legion", "The Legion node"),
         g("soulwarden-volley", "Node Volley of the Dead", "The Volley of the Dead node"),
@@ -95,8 +111,8 @@ export const soulwarden = {
     },
     {
       nama: t("Urutan skill dengan ult", "Skill order with the ult"),
-      id: "Ini pembuka untuk pertarungan besar. Urutan sesudahnya ada di baris berikut.",
-      en: "This is the opener for big fights. What to do after it is in the next row.",
+      id: "Pembuka seorang pemain untuk pertarungan besar, dengan ult di turn 2: 51 mana tidak cukup untuk Ghastly Armament dan Grave Union sekaligus. Kalau kamu mau ult di turn 1, lewati langkah 2 dan pakai Ghastly Armament tepat sesudah ult, seperti sailzers. Urutan sesudahnya ada di baris berikut.",
+      en: "One player's opener for big fights, with the ult on turn 2: 51 mana is not enough for both Ghastly Armament and Grave Union. If you want the ult on turn 1, skip step 2 and use Ghastly Armament right after the ult, as sailzers does. What to do after it is in the next row.",
       langkah: {
         id: ["Minum mana tonic (tidak memakan turn kalau punya Oath of Apothecary).", "Ghastly Armament ke musuh dengan HP paling banyak.", "Grave Union, pilih Pale Reaper.", "Empower. Dilewati kalau segel Dread 60 sudah terbuka, karena Reaper langsung Empowered.", "Soul Imbue ke dirimu.", "Invoke."],
         en: ["Drink a mana tonic (it costs no turn if you hold the Oath of Apothecary).", "Ghastly Armament on the enemy with the most health.", "Grave Union, pick the Pale Reaper.", "Empower. Skip this once the Dread 60 seal is broken, because the Reaper then arrives Empowered.", "Soul Imbue on yourself.", "Invoke."],
@@ -104,8 +120,8 @@ export const soulwarden = {
     },
     {
       nama: t("Selama ult, per jenis pertarungan", "During the ult, by type of fight"),
-      id: "Invoke Reaper makin keras kalau HP target makin sedikit, jadi pakai untuk menghabisi. Soul Imbue lebih baik saat musuhnya banyak. Urutan ini masih dipakai sailzers per 26 Desember:",
-      en: "The Reaper's Invoke hits harder the less health the target has left, so use it to finish enemies. Soul Imbue is better against many targets. sailzers still uses these orders as of 26 December:",
+      id: "Invoke Reaper makin keras kalau HP target makin sedikit, jadi pakai untuk menghabisi. Soul Imbue lebih baik saat musuhnya banyak. Pada 19 Desember sailzers memastikan tiga urutan pertama masih berlaku:",
+      en: "The Reaper's Invoke hits harder the less health the target has left, so use it to finish enemies. Soul Imbue is better against many targets. sailzers confirmed on 19 December that the first three orders still hold:",
       butir: {
         id: [
           "Gerombolan biasa: Ghastly Armament, Soul Imbue, lalu Invoke ke musuh yang masih hidup.",
@@ -140,7 +156,7 @@ export const soulwarden = {
       en: "Get Catch Your Breath to tier 3 first, then the rest. Boons that add magic damage or max health strengthen your summons too.",
       butir: {
         id: [
-          "Legendary: Two Graves paling penting, karena Colossus dan Reaper keluar bersamaan. Sesudahnya Soul Lord, Everbound, Encore. Kalau kamu masih di Dread rendah, tandai Soul Lord lebih dulu di Deck of Fortune.",
+          "Legendary: Two Graves paling penting, karena Colossus dan Reaper keluar bersamaan. Sesudahnya Soul Lord, Everbound, Encore. Kalau Deck of Fortune-mu sudah level 2 (baru bisa sesudah menamatkan Dread 60), tandai Soul Lord dulu untuk awal run, lalu Two Graves. Level 1 tidak bisa menandai Legendary.",
           "Two Graves baru ditawarkan sesudah kamu punya Grave Union, dan Soul Lord sesudah Empower. Jangan membakar kartu untuk mencarinya sebelum itu. Kartu lain terbuka bertahap, misalnya Everbound sekitar level 23.",
           "Relic: Tethered Start, Iron Vigil, lalu Drowned Bell. Drowned Bell: setiap pukulan ke-4 pada musuh yang sama 20% lebih keras dan membuatnya Dazed.",
           "Rare: Passing Chains, Restless Return (penting untuk solo di awal), Whole Again, lalu Wayfarer's Luck atau Echo of the Dead. Echo of the Dead menambah 1 chain dari Soul Imbue. Wayfarer's Luck terbuka sesudah 10 kemenangan.",
@@ -148,7 +164,7 @@ export const soulwarden = {
           "Bargain: Gambler's Coin cocok sesudah punya Coffin Nail. Crit damage naik 25%, dan ruginya cuma pada pukulan yang tidak crit.",
         ],
         en: [
-          "Legendary: Two Graves matters most, because the Colossus and the Reaper come out together. After that Soul Lord, Everbound, Encore. While you are still at low Dread, mark Soul Lord first in the Deck of Fortune.",
+          "Legendary: Two Graves matters most, because the Colossus and the Reaper come out together. After that Soul Lord, Everbound, Encore. Once your Deck of Fortune is level 2 (possible after clearing Dread 60), mark Soul Lord first for the early part of a run, then Two Graves. Level 1 can't mark Legendaries.",
           "Two Graves is only offered once you have Grave Union, and Soul Lord once you have Empower. Don't burn cards looking for them before that. Other cards unlock over time, such as Everbound around level 23.",
           "Relic: Tethered Start, Iron Vigil, then Drowned Bell. Drowned Bell: every 4th hit on the same enemy is 20% harder and leaves it Dazed.",
           "Rare: Passing Chains, Restless Return (important for early solo runs), Whole Again, then Wayfarer's Luck or Echo of the Dead. Echo of the Dead adds 1 chain from Soul Imbue. Wayfarer's Luck unlocks after 10 wins.",
@@ -191,7 +207,7 @@ export const soulwarden = {
           "V (Dread 25) Oath of the Vigil: Empower bertahan 3 turn, dari 2, jadi summon masih Empowered untuk satu serangan besar sesudah ult habis. Pilihan lainnya, Oath of the Grave, menambah 1 turn untuk Grave Union dan lebih cocok untuk bertahan.",
           "VI (Dread 30) Soul Harvest: 5 mana per chain setiap musuh yang dirantai mati, jadi 15 mana dari target dengan 3 chain. Pilihan lainnya, Grave Ward, memberi ward saat summon-mu mati.",
           "VII (Dread 40) Oath of the Pall: summon pulih 5% Soul Force di awal setiap turn-mu. Harganya 1.000 Rune, jadi sailzers menyarankan upgrade camp lebih dulu.",
-          "VIII (Dread 50) Oath of the Hush dan IX (Dread 60) Oath of the Wake. Teks efeknya belum terlihat di screenshot mana pun.",
+          "VIII (Dread 50) Oath of the Hush: damage yang kamu terima berkurang selama Grave Union aktif, sekitar 10% menurut hitungan pemain. IX (Dread 60) Oath of the Wake: kata para pemain, Reaper atau Colossus langsung muncul dalam keadaan Empowered.",
         ],
         en: [
           "I (Dread 5) Oath of Might: damage +3%. II (Dread 10) Oath of the Thread: Soul Force, your summons' health, is 15% larger.",
@@ -199,7 +215,7 @@ export const soulwarden = {
           "V (Dread 25) Oath of the Vigil: Empower lasts 3 turns, up from 2, so your summons are still Empowered for one big attack after the ult ends. The other option, Oath of the Grave, adds 1 turn to Grave Union and suits survival better.",
           "VI (Dread 30) Soul Harvest: 5 mana per chain whenever a chained enemy dies, so 15 mana from a target with 3 chains. The other option, Grave Ward, wards you when your summons die.",
           "VII (Dread 40) Oath of the Pall: your summons recover 5% Soul Force at the start of each of your turns. It costs 1,000 Runes, so sailzers suggests camp upgrades first.",
-          "VIII (Dread 50) Oath of the Hush and IX (Dread 60) Oath of the Wake. No screenshot so far shows what they do.",
+          "VIII (Dread 50) Oath of the Hush: you take less damage while Grave Union is up, about 10% by players' count. IX (Dread 60) Oath of the Wake: players say the Reaper or Colossus then arrives Empowered.",
         ],
       },
       foto: [
@@ -236,18 +252,18 @@ export const soulwarden = {
     },
     {
       nama: t("Urutan belanja Rune", "What to buy with Runes"),
-      id: "Urutan dari sailzers, 26 Desember:",
-      en: "The order from sailzers, 26 December:",
+      id: "Urutan dari seorang pemain senior di utasnya, 26 Desember. sailzers setuju dengan nomor 1, tapi menaruh shrine tepat sesudahnya:",
+      en: "The order from a veteran player in the thread, 26 December. sailzers agrees on number 1, but puts the shrine right after it:",
       langkah: {
         id: [
           "Coffin Nail.",
-          "Deck of Fortune, supaya kamu bisa menandai Two Graves dan Soul Lord.",
+          "Deck of Fortune, supaya kamu bisa menandai Catch Your Breath dan Passing Chains. Level 2, yang terbuka sesudah menamatkan Dread 60, juga bisa menandai Legendary seperti Two Graves dan Soul Lord.",
           "Shrine of Oaths, untuk Oath of Apothecary.",
           "Sisanya. Lectern wajib menurutnya, dan Trophy Rack bagus. Whetstone dan Eclipse Forge juga bagus, tapi ia sendiri tidak memakainya.",
         ],
         en: [
           "Coffin Nail.",
-          "Deck of Fortune, so you can mark Two Graves and Soul Lord.",
+          "Deck of Fortune, so you can mark Catch Your Breath and Passing Chains. Level 2, open after clearing Dread 60, also marks Legendaries such as Two Graves and Soul Lord.",
           "Shrine of Oaths, for the Oath of Apothecary.",
           "The rest. The author calls the Lectern a must and the Trophy Rack good. The Whetstone and Eclipse Forge are good too, but the author does not use them.",
         ],
@@ -282,7 +298,7 @@ export const soulwarden = {
       },
       foto: [g("soulwarden-elowens-vigil", "Elowen's Vigil, lentera Rare Tier III, tooltip dari 13 Desember. Angka hijau membandingkan dengan lentera yang sedang dipakai", "Elowen's Vigil, a Rare Tier III lantern, tooltip from 13 December. The green numbers compare it with the lantern being worn")],
     },
-    { nama: "Dread Relic", id: "Shroudstone untuk solo, karena musuh melewatkan turn pertamanya. Vow Ring efeknya tinggal setengah sejak Christmas Update, tapi masih dipakai di party.", en: "Shroudstone for solo, because enemies skip their first turn. Vow Ring has been halved since the Christmas Update, but it still sees use in parties." },
+    { nama: "Dread Relic", id: "Shroudstone untuk solo: musuh tidak bisa menargetmu di ronde pertama. Harganya, kamu bergerak paling akhir di ronde itu, tapi mulai Dread 25 urutanmu normal lagi. Vow Ring efeknya tinggal setengah sejak Christmas Update, tapi masih dipakai di party.", en: "Shroudstone for solo: enemies can't target you in the first round. The price is that you act last in that round, but from Dread 25 you act in your normal order. Vow Ring has been halved since the Christmas Update, but it still sees use in parties." },
     { nama: "Party", id: "Paladin adalah pasangan terbaik, lalu Priest. Peranmu penyerang kedua yang sekaligus mengurangi damage ke tim: Colossus memotong damage ke teman 20%. Buff dari Bard harus diarahkan ke kamu, bukan ke summon.", en: "Paladin is the best partner, then Priest. Your role is second attacker who also cuts the team's damage taken: the Colossus reduces damage to allies by 20%. Bard buffs should go on you, not on your summons." },
     { nama: "Solo", id: "Di awal, keberhasilannya bergantung pada Restless Return dan Catch Your Breath. Simpan mana potion untuk boss. Mulai sekitar Dread 45-50 kamu butuh Two Graves dan Con yang banyak. Penulis panduannya nyaman sampai Dread 60, dan pernah menamatkan 70 dan 80.", en: "Early on, success depends on Restless Return and Catch Your Breath. Save mana potions for bosses. From about Dread 45 to 50 you need Two Graves and plenty of Con. The guide's author is comfortable up to Dread 60, and has cleared 70 and 80." },
     {
@@ -315,14 +331,14 @@ export const soulwarden = {
       butir: {
         id: [
           "Kapan class ini mulai kuat: seorang pemain merasa sudah kuat begitu punya Empower. sailzers menilai baru stabil sekitar level 35 sampai 40.",
-          "Twin Fates: seorang pemain menganggapnya kartu bagus. sailzers belum membelinya, karena menambah Legendary lain membuat Two Graves dan Soul Lord lebih jarang muncul.",
-          "Con atau Int: sailzers menyarankan 2:1. Pemain lain tetap 1:1, karena Paladin dan Priest di timnya sudah melindungi.",
+          "Twin Fates (setiap draft berikutnya menampilkan 4 kartu): sailzers dan pemain lain menganggapnya kartu bagus. sailzers belum membelinya, karena menambah Legendary lain membuat Two Graves dan Soul Lord lebih jarang muncul.",
+          "Con atau Int: panduan sailzers menulis 2:1, tapi pada 25 Desember penulisnya bilang lebih sering membuat keduanya seimbang. Pemain lain tetap 1:1, karena Paladin dan Priest di timnya sudah melindungi.",
           "Kitsune: panduannya melarang, tapi seorang pemain bilang selalu memakainya di class ini.",
         ],
         en: [
           "When the class gets strong: one player finds it strong as soon as you have Empower. sailzers says it only settles around level 35 to 40.",
-          "Twin Fates: one player calls it a good card. sailzers has not bought it, because adding other Legendaries makes Two Graves and Soul Lord show up less often.",
-          "Con or Int: sailzers recommends 2:1. Another player stays at 1:1, because the Paladin and Priest in the party already protect them.",
+          "Twin Fates (every later draft shows 4 cards): sailzers and other players call it a good card. sailzers has not bought it, because adding other Legendaries makes Two Graves and Soul Lord show up less often.",
+          "Con or Int: sailzers's guide says 2:1, but on 25 December the author said they mostly keep the two even. Another player stays at 1:1, because the Paladin and Priest in the party already protect them.",
           "Kitsune: the guide advises against it, but one player says they have always used it on this class.",
         ],
       },
@@ -342,6 +358,6 @@ export const soulwarden = {
         ],
       },
     },
-    { nama: t("Sejak Christmas Update", "Since the Christmas Update"), id: "Oath of Blood tidak lagi menukar HP dengan mana, jadi saran lama untuk memakainya sampai dapat Apothecary sudah tidak berlaku. Sekarang oath itu cuma mengembalikan 15% max mana saat membunuh musuh. Pertarungan juga baru mulai sesudah summon Soulwarden keluar.", en: "Oath of Blood no longer trades health for mana, so the old advice to hold it until you find Apothecary is out of date. It now only restores 15% of your max mana on a kill. Fights also wait for a Soulwarden's summon before they start." },
+    { nama: t("Sejak Christmas Update", "Since the Christmas Update"), id: "Oath of Blood tidak lagi menukar HP dengan mana, jadi saran lama untuk memakainya sampai dapat Apothecary sudah tidak berlaku. Sekarang oath itu mengembalikan 15% max mana saat membunuh musuh, tapi Focus memberi 25% lebih sedikit. Pertarungan juga baru mulai sesudah summon Soulwarden keluar.", en: "Oath of Blood no longer trades health for mana, so the old advice to hold it until you find Apothecary is out of date. It now restores 15% of your max mana on a kill, but Focus gives 25% less. Fights also wait for a Soulwarden's summon before they start." },
   ],
 };

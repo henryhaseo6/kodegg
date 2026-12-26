@@ -18,14 +18,14 @@ export const stormslinger = {
       butir: {
         id: [
           "Bertambah kalau kamu memakai skill yang belum dipakai di isi peluru ini, dan waktu Live Wire membalas serangan.",
-          "Hilang kalau kamu mengulang skill yang sama sebelum reload, memakai Guard, Focus, atau potion.",
+          "Hilang waktu kamu reload, mengulang skill yang sama sebelum reload, atau memakai Guard, Focus, atau potion. Cuma reload dari boon Endless Volley yang tidak menghabiskan Discharge.",
           "Hilang juga kalau Live Wire tidak sempat membalas serangan. Jadi jangan pakai Live Wire kalau giliran berikutnya masih punyamu.",
           "Dapat dua turn berturut-turut? Pakai Arc Round atau Thunderclap di turn pertama, lalu Live Wire di turn kedua. Giliran teman di antaranya tidak menolong.",
           "Teman bisa membuatmu kehilangan stack, kalau mereka membunuh musuh yang seharusnya menyerangmu.",
         ],
         en: [
           "You gain it by using a skill you haven't used yet with this load of rounds, and when Live Wire counters an attack.",
-          "You lose it by repeating the same skill before a reload, or by using Guard, Focus or a potion.",
+          "You lose it when you reload, when you repeat a skill before reloading, and when you use Guard, Focus or a potion. Only the reload inside the Endless Volley boon costs no Discharge.",
           "You also lose it when Live Wire doesn't get to counter an attack. So don't use Live Wire when the next turn is still yours.",
           "Two turns in a row? Use Arc Round or Thunderclap on the first and Live Wire on the second. A teammate's turn in between doesn't help.",
           "Teammates can cost you stacks by killing the enemy that was about to attack you.",
@@ -42,7 +42,7 @@ export const stormslinger = {
           "Live Wire (10 mana): kamu bersiap, lalu membalas musuh yang menyerangmu. Damage balasannya naik dari 4 ke 6 di Christmas Update.",
           "Arc Round (15 mana): 12 magic damage, melompat ke musuh lain sebesar 75%, dan 15% lebih keras per Discharge. Skill ini mengikuti magic 100% dan physical 60%.",
           "Fan the Hammer (15 mana, terbuka di level 8): menembakkan sisa pelurumu sekaligus. Damage utama build physical.",
-          "Thunderclap (30 mana): 8 magic damage ke semua musuh dan memundurkan giliran mereka. Damage-nya kecil, jadi pakai kalau giliran yang kamu butuhkan.",
+          "Thunderclap (25 mana, atau 30 dengan heirloom Tin Weathervane): 8 magic damage ke semua musuh dan memundurkan giliran mereka. Damage-nya kecil, jadi pakai kalau giliran yang kamu butuhkan.",
           "Stormbringer (30 mana): ultimate. Giliranmu datang lebih cepat, tiap hit memanggil petir sebesar 57,5% damage dasarnya, dan kill mengisi ulang peluru.",
         ],
         en: [
@@ -50,7 +50,7 @@ export const stormslinger = {
           "Live Wire (10 mana): you take a stance and counter the enemy that attacks you. The counter's damage rose from 4 to 6 in the Christmas Update.",
           "Arc Round (15 mana): 12 magic damage, arcing to another enemy for 75%, and 15% harder per Discharge. It scales 100% with magic and 60% with physical.",
           "Fan the Hammer (15 mana, opens at level 8): fires the rounds you have left in one go. The main damage of the physical build.",
-          "Thunderclap (30 mana): 8 magic damage to every enemy, and it pushes their turns back. The damage is low, so use it when you need the turns.",
+          "Thunderclap (25 mana, or 30 with the Tin Weathervane heirloom): 8 magic damage to every enemy, and it pushes their turns back. The damage is low, so use it when you need the turns.",
           "Stormbringer (30 mana): the ultimate. Your turns come faster, every hit calls lightning for 57.5% of its base damage, and kills reload your guns.",
         ],
       },
@@ -70,7 +70,7 @@ export const stormslinger = {
           "Hybrid (Str dan Int, tanpa keystone): Live Wire dan Arc Round ikut memukul keras, jadi damage-nya lebih merata. Paling kuat di party, waktu musuh menyerang banyak orang. Build lengkapnya ada di baris Hybrid di bawah.",
           "Health: Str semua, HP dari gear dan boon, lalu bertahan lewat lifesteal. Dipakai penulisnya untuk run yang lebih aman.",
           "Kapan pindah ke hybrid masih diperdebatkan. Yang mencobanya di level 17 merasa lemah dan baru puas di level 31. Yang lain bilang awal permainannya justru mudah, karena Arc Round terbuka cepat.",
-          "Magic penuh jarang berhasil. Satu pemain memakainya di Dread 60 bersama tim, tapi BootTheSnoot menyebutnya boros mana dan menyarankan berhenti di hybrid.",
+          "Magic penuh jarang berhasil. Satu pemain memakainya di Dread 60 bersama tim, tapi BootTheSnoot menyebutnya tidak efisien dan menyarankan berhenti di hybrid.",
         ],
         en: [
           "Physical: the highest total damage and the usual advice for solo. It only peaks once the skill tree is full.",
@@ -183,7 +183,7 @@ export const stormslinger = {
           "Piercing Strikes (Rare): hit physical-mu mengabaikan 25% block dan ward. Pakai untuk memecah ward boss.",
           "Common: Hot Barrels, Warmed Up, Thickened Skin, Catch Your Breath, Sawtooth.",
           "Yang dibakar: Scavenger dan boon Twin Shot.",
-          "Gathering Clouds kuat kalau Discharge-mu terjaga, kata ire7687. Tapi hindari kalau kamu mau sampai boss terakhir, begitu juga Riven Sky: petirnya tetap keluar waktu Undercoil menatapmu, dan itu membunuhmu.",
+          "Gathering Clouds kuat kalau Discharge-mu terjaga, kata ire7687. Peringatan dari 27 November: petirnya, juga petir Riven Sky, tetap keluar waktu Undercoil menatap pemain, dan itu mematikan. Belum ada yang bilang apakah ini sudah diperbaiki, jadi hati-hati kalau kamu mau sampai boss terakhir.",
         ],
         en: [
           "Legendary: Twin Fates as early as possible. Encore if it shows up. Relentless gives 6% more damage for each turn in a row on the same target, up to 30%.",
@@ -193,7 +193,7 @@ export const stormslinger = {
           "Piercing Strikes (Rare): your physical hits ignore 25% of block and wards. Use it to break boss wards.",
           "Common: Hot Barrels, Warmed Up, Thickened Skin, Catch Your Breath, Sawtooth.",
           "Burn these: Scavenger and the Twin Shot boons.",
-          "Gathering Clouds is strong while you keep your Discharge up, says ire7687. But avoid it if you plan to reach the last boss, and Riven Sky too: the lightning still goes off while the Undercoil is gazing at you, and that kills you.",
+          "Gathering Clouds is strong while you keep your Discharge up, says ire7687. A warning from 27 November: its lightning, and that of Riven Sky, still went off while the Undercoil was gazing at the player, and that is deadly. Nobody has said whether this is fixed, so be careful if you plan to reach the last boss.",
         ],
       },
       foto: [
@@ -235,12 +235,12 @@ export const stormslinger = {
       en: "Players are split between the second and the third. The first is hardly ever mentioned.",
       butir: {
         id: [
-          "Tin Weathervane (level 18): musuh yang kamu dorong atau beri Shock menerima 10% damage lebih banyak dari semua orang. Dipakai ire7687 di physical dan hybrid, karena bonus Hair Trigger-nya tetap penuh.",
+          "Tin Weathervane (level 18): musuh yang kamu dorong atau beri Shock menerima 10% damage lebih banyak dari semua orang. Harganya: Thunderclap jadi 5 mana lebih mahal. Dipakai ire7687 di physical dan hybrid, karena bonus Hair Trigger-nya tetap penuh.",
           "Hair-Trigger Spring (level 25): skill pertama sesudah reload cuma setengah mana, tapi bonus Hair Trigger turun dari 25% ke 15%. Pilih ini kalau mana selalu kurang, terutama di awal run.",
           "Beberapa pemain mulai dengan Spring, lalu pindah ke Weathervane sesudah boon mananya lengkap. Pemain yang menamatkan Dread 84 solo dengan hybrid tetap memakai Spring.",
         ],
         en: [
-          "Tin Weathervane (level 18): enemies you push back or Shock take 10% more damage from everyone. ire7687 uses it for physical and hybrid, because it keeps the full Hair Trigger bonus.",
+          "Tin Weathervane (level 18): enemies you push back or Shock take 10% more damage from everyone. The price: Thunderclap costs 5 more mana. ire7687 uses it for physical and hybrid, because it keeps the full Hair Trigger bonus.",
           "Hair-Trigger Spring (level 25): the first skill after a reload costs half its mana, but Hair Trigger's bonus drops from 25% to 15%. Take this if you are always short on mana, especially early in a run.",
           "Some players start with the Spring and move to the Weathervane once their mana boons are in. The player who cleared Dread 84 solo with hybrid kept the Spring.",
         ],
@@ -255,7 +255,7 @@ export const stormslinger = {
         id: [
           "Senjata di hutan: Grizzlebore Flintlocks atau Tooth and Fang. Damage dasarnya sama, tapi Tooth and Fang memberi magic damage dan tembakan 15% lebih keras ke musuh yang ditandainya, jadi lebih cocok untuk hybrid.",
           "Senjata berikutnya: Usurper's Flintlocks atau Mirejaw. Deepstorm Flintlocks kalau kamu memakai Tin Weathervane, karena sama-sama memanfaatkan Shock.",
-          "Armor: set Courier untuk build health, Stormglass untuk physical. BootTheSnoot memecah setnya kalau mendapat The Unworthy's Coat.",
+          "Armor: set Courier untuk build health. Untuk physical, mulai dengan Stormglass dan ganti ke set Courier kalau bisa kamu dapat, kecuali charm-nya. BootTheSnoot memecah setnya kalau mendapat The Unworthy's Coat.",
           "Kalung: Hollowheart Charm untuk lifesteal, atau Deepvein Pendant supaya HP dan heal-mu lebih besar.",
           "Sabuk: Orehide Girdle atau Plunderer's Purse. Punggung: Packleader's Cloak, yang satu set dengan anting Alphafang.",
           "Cincin dan anting: Emerald Ring, lalu Nightshade atau Veinglass.",
@@ -263,7 +263,7 @@ export const stormslinger = {
         en: [
           "Forest weapon: Grizzlebore Flintlocks or Tooth and Fang. Their base damage is the same, but Tooth and Fang adds magic damage and 15% harder shots at the enemy it marks, so it suits hybrid better.",
           "Next weapon: Usurper's Flintlocks or Mirejaw. Deepstorm Flintlocks if you use Tin Weathervane, because both work with Shock.",
-          "Armour: the Courier set for the health build, Stormglass for physical. BootTheSnoot breaks up the set for The Unworthy's Coat.",
+          "Armour: the Courier set for the health build. For physical, start with Stormglass and switch to the Courier set if you can get it, except its charm. BootTheSnoot breaks up the set for The Unworthy's Coat.",
           "Necklace: Hollowheart Charm for lifesteal, or Deepvein Pendant for more health and bigger heals.",
           "Belt: Orehide Girdle or Plunderer's Purse. Back: Packleader's Cloak, which forms a set with the Alphafang earring.",
           "Rings and earrings: Emerald Rings, then Nightshade or Veinglass.",
@@ -320,11 +320,11 @@ export const stormslinger = {
       butir: {
         id: [
           "Banyak yang bertanya soal lengan Cylinder satunya, yang memberi mana waktu reload. ire7687 melewatinya, karena boon Mana Leech sudah menutup kebutuhan mana.",
-          "Sudah punya tree physical? Lepas Cold Iron, ambil Grounded, dan selesaikan Arc.",
+          "Sudah punya tree physical? Lepas Cold Iron dan lengan luar Cylinder (yang memberi mana saat reload), ambil Grounded, dan selesaikan Arc.",
         ],
         en: [
           "Many ask about the other Cylinder arm, the one that gives mana on a reload. ire7687 skips it, because the Mana Leech boon already covers your mana.",
-          "Already have the physical tree? Drop Cold Iron, take Grounded and finish Arc.",
+          "Already have the physical tree? Drop Cold Iron and the outer Cylinder arm (the one that gives mana on a reload), take Grounded and finish Arc.",
         ],
       },
       foto: [g("stormslinger-tree-hybrid", "Tree hybrid dari utas ire7687: ikuti nomor 1 sampai 7. Nama oath-nya ada di lingkaran luar", "The hybrid tree from ire7687's thread: follow numbers 1 to 7. The oath names are on the outer ring", true)],
@@ -416,17 +416,17 @@ export const stormslinger = {
       en: "The most common problem early in a run, before the mana boons arrive.",
       butir: {
         id: [
-          "Pakai Focus di turn 1. Discharge-mu masih kosong, jadi tidak ada yang hilang.",
+          "Pakai Focus di turn 1. Discharge-mu masih kosong, jadi tidak ada yang hilang, kecuali kamu punya boon Static Charge, yang memberimu 1 sejak awal.",
           "Tunda Stormbringer. Biayanya 30 mana, dan putaran dasarnya jalan tanpa skill itu.",
           "Di camp, seorang pemain dua kali memilih rest untuk +4 mana sebelum mencari Mana Leech atau Live Round.",
-          "Catch Your Breath rank 3 memberi cukup mana untuk Stormbringer di turn 1.",
+          "Catch Your Breath rank 3 membuatmu mulai dengan sekitar 22 mana. Itu cukup untuk sebagian besar skill di turn 1, tapi belum untuk Stormbringer, yang biayanya 30 dengan Oath of the Gun.",
           "Kalau masih kurang, pakai Hair-Trigger Spring dulu, bukan Tin Weathervane.",
         ],
         en: [
-          "Use Focus on turn 1. You have no Discharge yet, so nothing is lost.",
+          "Use Focus on turn 1. You have no Discharge yet, so nothing is lost, unless you hold the Static Charge boon, which starts you with 1.",
           "Hold back Stormbringer. It costs 30 mana, and the basic loop works without it.",
           "At camp, one player rests twice for +4 mana before looking for Mana Leech or Live Round.",
-          "Catch Your Breath at rank 3 gives enough mana for Stormbringer on turn 1.",
+          "Catch Your Breath at rank 3 starts you with about 22 mana. That covers most of your skills on turn 1, but not Stormbringer, which costs 30 with Oath of the Gun.",
           "If that is still not enough, start with Hair-Trigger Spring instead of Tin Weathervane.",
         ],
       },
@@ -529,7 +529,7 @@ export const stormslinger = {
         ],
       },
     },
-    { nama: t("Kelemahan yang perlu diingat", "Weak spots to remember"), id: "Tidak ada skill yang bisa menarget musuh Shrouded, cuma counter Live Wire yang mengenainya. Musuh dengan Tithing mengambil 6 mana tiap turn, dan lintah menghabiskan lifesteal-mu, jadi hindari di awal. Waktu melawan boss pembuka class ini, putuskan langkahmu sebelum giliranmu tiba: menunggu sekitar 3 detik saja bisa membuatmu langsung mati.", en: "No skill can target Shrouded enemies, only the Live Wire counter hits them. Tithing enemies take 6 mana every turn, and leeches eat your lifesteal, so avoid both early on. When you fight the boss that unlocks this class, decide your move before your turn comes: waiting about 3 seconds can get you killed outright." },
+    { nama: t("Kelemahan yang perlu diingat", "Weak spots to remember"), id: "Tidak ada skill yang bisa menarget musuh Shrouded, cuma counter Live Wire yang mengenainya. Pukulan pertama tiap turn dari musuh dengan Tithing mengambil satu buff atau 6 mana, dan semuanya kembali kalau musuh itu mati. Lintah menghabiskan lifesteal-mu. Hindari keduanya di awal. Waktu melawan boss pembuka class ini, putuskan langkahmu sebelum giliranmu tiba: menunggu sekitar 3 detik saja bisa membuatmu langsung mati.", en: "No skill can target Shrouded enemies, only the Live Wire counter hits them. The first hit each turn from an enemy with Tithing takes one of your buffs or 6 mana, and you get it all back when that enemy dies. Leeches eat your lifesteal. Avoid both early on. When you fight the boss that unlocks this class, decide your move before your turn comes: waiting about 3 seconds can get you killed outright." },
     {
       nama: t("Membuka class ini sebagai Ranger", "Unlocking it as a Ranger"),
       id: "Langkah menuju boss-nya ada di bagian Cara membuka subclass. Untuk fight-nya sendiri, para pemain menyarankan:",

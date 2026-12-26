@@ -95,8 +95,8 @@ export const bard = {
     },
     {
       nama: t("Mengisi ult", "Charging your ult"),
-      id: "Harmonic Convergence butuh 8 Resonance, yang terkumpul dari memainkan lagu.",
-      en: "Harmonic Convergence needs 8 Resonance, which you build by playing songs.",
+      id: "Harmonic Convergence butuh 8 Resonance, yang terkumpul dari memainkan lagu. Selama aktif kamu bisa memainkan lagu dari ketiga alat, dan kata ire7687 buff-mu jauh lebih kuat.",
+      en: "Harmonic Convergence needs 8 Resonance, which you build by playing songs. While it is active you can play songs from all three instruments, and ire7687 says your buffs do far more.",
       butir: {
         id: [
           "Lagu pertama di tiap alat memberi Resonance lebih banyak. Lagu berikutnya di alat yang sama memberi 1.",
@@ -347,7 +347,7 @@ export const bard = {
           "I (Dread 5) Oath of Vigor: max HP +3%. II (Dread 10) Oath of Harmony: ward yang kamu beri 8% lebih kuat.",
           "III (Dread 15) Wide Echo: Protective Echo juga melindungi teman di sebelah target, setengah kekuatannya. Di sekitar sini Bard mulai terasa enak dimainkan.",
           "IV (Dread 20) Oath of Iron: max HP +6%.",
-          "V (Dread 25) Oath of the Fanfare: buff bertahan 1 turn lebih lama. Pilihan lainnya, Refrain, memberimu ward 2% max HP setiap memainkan skill.",
+          "V (Dread 25) Oath of the Fanfare: buff bertahan 1 turn lebih lama. Pilihan lainnya, Refrain, memberimu ward 2% max HP setiap memainkan lagu.",
           "VI (Dread 30) Opening Note: skill pertama di setiap pertarungan tidak memakai Note.",
           "VII (Dread 40) Oath of the Herald: Echoing Chord mengulang 2 pukulan. Pilihan lainnya, Bastion, memperkuat ward 10%.",
           "VIII (Dread 50) Oath of the Steady Beat dan IX (Dread 60) Oath of the Coda. Teks efeknya belum terlihat di screenshot mana pun.",
@@ -356,7 +356,7 @@ export const bard = {
           "I (Dread 5) Oath of Vigor: max health +3%. II (Dread 10) Oath of Harmony: wards you give are 8% stronger.",
           "III (Dread 15) Wide Echo: Protective Echo also covers the ally beside the target at half strength. Around here the Bard starts to feel good to play.",
           "IV (Dread 20) Oath of Iron: max health +6%.",
-          "V (Dread 25) Oath of the Fanfare: buffs last 1 turn longer. The other option, Refrain, wards you for 2% of max health whenever you play a skill.",
+          "V (Dread 25) Oath of the Fanfare: buffs last 1 turn longer. The other option, Refrain, wards you for 2% of max health whenever you play a song.",
           "VI (Dread 30) Opening Note: your first ability each fight costs no Note.",
           "VII (Dread 40) Oath of the Herald: Echoing Chord repeats 2 hits. The other option, Bastion, makes wards 10% stronger.",
           "VIII (Dread 50) Oath of the Steady Beat and IX (Dread 60) Oath of the Coda. No screenshot so far shows what they do.",
