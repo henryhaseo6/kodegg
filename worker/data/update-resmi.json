@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T18:21:49.395Z",
+ "updatedAt": "2026-12-26T18:32:05.003Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -6606,15 +6606,15 @@
    {
     "id": "1586211580490809345",
     "waktu": "2026-12-26T00:29:50.786Z",
-    "url": "https://discord.com/channels/741281919135907991/741281919320195127/1586179198832218225",
+    "url": "https://discord.com/channels/741281919135907991/741281919320195127/1586451072883490819",
     "jenis": "update",
     "judul": {
      "id": "THE DESCENT",
      "en": "THE DESCENT"
     },
     "isi": {
-     "id": "Mode baru The Descent untuk 1 sampai 4 pemain level 10 ke atas, dengan lantai yang makin sulit sampai floor 50 untuk saat ini.",
-     "en": "The new THE DESCENT mode for 1 to 4 players at level 10 and up, with floors that get harder up to floor 50 for now."
+     "id": "Mode baru The Descent untuk 1 sampai 4 pemain level 10 ke atas, dengan lantai yang makin sulit sampai floor 50 untuk saat ini. Hotfix membuat floor berikutnya menunggu sampai kamu menekan CONTINUE.",
+     "en": "The Descent is a new mode for 1 to 4 players at level 10 and up, with floors that get harder up to floor 50 for now. A hotfix makes the next floor wait until you press CONTINUE."
     },
     "rincian": {
      "id": [
@@ -6623,19 +6623,19 @@
       "Ult: terisi lewat timer di dalam mode ini, bukan dari kill",
       "Mythic skin: OUTLAW untuk SLAMFIRE, GRIM REAPER untuk PARADOX, FALLEN ANGEL untuk AEGIS, MINOTAUR untuk BEHEMOTH, KITSUNE untuk RONIN, OVERLORD untuk DYNAMO",
       "ASTRAL: 15 MYTHIC skin tampil lebih bagus saat kamu ASTRAL",
-      "Leaderboard: papan besar di lobby menampilkan 10 squad terdalam, title top 5 bercahaya dan bergerak, plus title dan nameplate baru untuk GAUNTLET wave 200 dan 250 dan DESCENT floor 25 dan 50",
-      "PARADOX: HEXLINK dan HEX DART sekarang membagi damage seluruh squad",
-      "Pemain baru: pembukaan baru dengan terbang naik helikopter"
+      "Leaderboard: papan besar di lobby menampilkan 10 squad terdalam, plus title dan nameplate baru untuk GAUNTLET wave 200 dan 250 dan DESCENT floor 25 dan 50",
+      "Hotfix: floor berikutnya menunggu sampai CONTINUE ditekan, dan keluar lalu antre lagi memberi run yang berbeda",
+      "Perbaikan: squad tidak lebih dari 4 pemain, dan sayap FALLEN ANGEL tidak lagi menghalangi pandangan. Untuk wave 100 challenge ASTRAL, jangan ganti operator selama run GAUNTLET"
      ],
      "en": [
       "THE DESCENT: every floor has its own zombies and bosses drop crates",
-      "Checkpoints: one every 5 floors, you get 3 tries on a floor before going back to your last checkpoint, and you can start from any checkpoint you've reached",
-      "Ult: charges on a timer in the mode, not from kills",
+      "Checkpoint: one every 5 floors, you get 3 tries on a floor before going back to your last checkpoint, and you can start from any checkpoint you have reached",
+      "Ult: charges on a timer in this mode, not from kills",
       "Mythic skins: OUTLAW for SLAMFIRE, GRIM REAPER for PARADOX, FALLEN ANGEL for AEGIS, MINOTAUR for BEHEMOTH, KITSUNE for RONIN, OVERLORD for DYNAMO",
-      "ASTRAL: 15 MYTHIC skins get an upgraded look when you go ASTRAL",
-      "Leaderboards: a giant board in the lobby shows the 10 deepest squads, top 5 titles glow and move, plus new titles and nameplates for GAUNTLET waves 200 and 250 and DESCENT floors 25 and 50",
-      "PARADOX: HEXLINK and HEX DART now spread your whole squad's damage",
-      "New players: a new opening where you fly in by helicopter"
+      "ASTRAL: 15 MYTHIC skins look better when you are ASTRAL",
+      "Leaderboard: a big board in the lobby shows the 10 deepest squads, plus new titles and nameplates for GAUNTLET wave 200 and 250 and DESCENT floor 25 and 50",
+      "Hotfix: the next floor waits until you press CONTINUE, and leaving and queueing again gives a different run",
+      "Fixes: squads never go over 4 players, and FALLEN ANGEL's wings no longer block your view. For the ASTRAL wave 100 challenge, do not switch operators during your GAUNTLET run"
      ]
     },
     "besar": true
@@ -12681,7 +12681,9 @@
   "1586443711519423932": "573657f24280",
   "1586443596780282164": "e96f6a460bea",
   "1586447130418217125": "72e7ce24aeea",
-  "1586447898248482991": "dd3883297e5d"
+  "1586447898248482991": "dd3883297e5d",
+  "1586451265020371068": "a54aaa54e511",
+  "1586451333328675013": "216dae67c3ad"
  },
  "ditahan": []
 }
