@@ -13842,7 +13842,7 @@
   "explosive": {
    "tulis": "explosive",
    "pertama": 1785997647571,
-   "terakhir": "2026-12-21",
+   "terakhir": "2026-12-26",
    "awal": true
   },
   "viacom": {
@@ -19563,7 +19563,7 @@
   "explosive": {
    "tulis": "explosive",
    "pertama": 1785997647571,
-   "terakhir": "2026-12-21",
+   "terakhir": "2026-12-26",
    "awal": true
   },
   "rival": {
@@ -25478,7 +25478,7 @@
   "assault": {
    "tulis": "Assault",
    "pertama": 1785997647571,
-   "terakhir": "2026-12-21",
+   "terakhir": "2026-12-26",
    "awal": true
   },
   "forces": {
@@ -98677,7 +98677,7 @@
   "explosive": {
    "tulis": "explosive",
    "pertama": 1794672390152,
-   "terakhir": "2026-12-21"
+   "terakhir": "2026-12-26"
   }
  },
  "barber-showdown": {
@@ -103736,7 +103736,7 @@
   "assault": {
    "tulis": "ASSAULT",
    "pertama": 1794888365555,
-   "terakhir": "2026-12-21"
+   "terakhir": "2026-12-26"
   },
   "march": {
    "tulis": "march",
@@ -109150,7 +109150,7 @@
   "assault": {
    "tulis": "assault",
    "pertama": 1795525716076,
-   "terakhir": "2026-12-21"
+   "terakhir": "2026-12-26"
   },
   "carrier": {
    "tulis": "carrier",
@@ -115354,6 +115354,81 @@
    "tulis": "Godly",
    "pertama": 1798109583453,
    "terakhir": "2026-12-25"
+  },
+  "balloons": {
+   "tulis": "balloons",
+   "pertama": 1798287115592,
+   "terakhir": "2026-12-26"
+  },
+  "jubilee": {
+   "tulis": "Jubilee",
+   "pertama": 1798287115592,
+   "terakhir": "2026-12-26"
+  },
+  "speakerman": {
+   "tulis": "Speakerman",
+   "pertama": 1798287115592,
+   "terakhir": "2026-12-26"
+  },
+  "larry": {
+   "tulis": "Larry",
+   "pertama": 1798287115592,
+   "terakhir": "2026-12-26"
+  },
+  "crimson": {
+   "tulis": "Crimson",
+   "pertama": 1798287115592,
+   "terakhir": "2026-12-26"
+  },
+  "camerawoman": {
+   "tulis": "Camerawoman",
+   "pertama": 1798287115592,
+   "terakhir": "2026-12-26"
+  },
+  "injured": {
+   "tulis": "Injured",
+   "pertama": 1798287115592,
+   "terakhir": "2026-12-26"
+  },
+  "cameraman": {
+   "tulis": "Cameraman",
+   "pertama": 1798287115592,
+   "terakhir": "2026-12-26"
+  },
+  "swaps": {
+   "tulis": "swaps",
+   "pertama": 1798287115592,
+   "terakhir": "2026-12-26"
+  },
+  "mid-battle": {
+   "tulis": "mid-battle",
+   "pertama": 1798287115592,
+   "terakhir": "2026-12-26"
+  },
+  "acid": {
+   "tulis": "acid",
+   "pertama": 1798287115592,
+   "terakhir": "2026-12-26"
+  },
+  "claw": {
+   "tulis": "claw",
+   "pertama": 1798287115592,
+   "terakhir": "2026-12-26"
+  },
+  "macro": {
+   "tulis": "Macro",
+   "pertama": 1798287115592,
+   "terakhir": "2026-12-26"
+  },
+  "beaten": {
+   "tulis": "beaten",
+   "pertama": 1798287115592,
+   "terakhir": "2026-12-26"
+  },
+  "update10": {
+   "tulis": "UPDATE10",
+   "pertama": 1798287115592,
+   "terakhir": "2026-12-26"
   }
  },
  "kamehameha-simulator": {
@@ -117874,6 +117949,11 @@
    "tulis": "Unreal",
    "pertama": 1798236395617,
    "terakhir": "2026-12-26"
+  },
+  "1-in-10-trillion": {
+   "tulis": "1-in-10-trillion",
+   "pertama": 1798287115592,
+   "terakhir": "2026-12-26"
   }
  },
  "warzone": {
@@ -117932,6 +118012,21 @@
   "racer": {
    "tulis": "racer",
    "pertama": 1798276317924,
+   "terakhir": "2026-12-26"
+  },
+  "cyborg": {
+   "tulis": "CYBORG",
+   "pertama": 1798287115592,
+   "terakhir": "2026-12-26"
+  },
+  "merpati50": {
+   "tulis": "MERPATI50",
+   "pertama": 1798287115592,
+   "terakhir": "2026-12-26"
+  },
+  "merpati100": {
+   "tulis": "MERPATI100",
+   "pertama": 1798287115592,
    "terakhir": "2026-12-26"
   }
  }
