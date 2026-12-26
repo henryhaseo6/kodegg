@@ -4,8 +4,26 @@
 // 2026. Nama class, skill, boon, dan item verbatim. Tak ada yang diuji di dalam game.
 // 22 Des 2026: angka Christmas Update dari empat pesan #updates; semua build di atas lebih tua dari update itu.
 // 26 Des 2026: satu bagian build per class dari arsip #builds, ditambah "Sejak Christmas Update" dari #updates.
-// Sengaja tak ditulis: Hex Swing 3,5 damage (hotfix 22 Des mengubah serangan dasar Devourer), gambar skill tree
-// (teksnya tak ikut), dan siapa penulis panduan Floodgate (namanya tak ada di salinan).
+// 26 Des 2026 (sore): delapan build, tips boss, belanja Rune, dan cara membuka subclass ditulis ulang dari 29.924
+// pesan di 12 utas #builds (19-26 Des) beserta gambarnya; ada di grimwilds-*.mjs. Rogue, Paladin, Ranger, dan
+// Priest menyusul dari ekspor kedua (39.471 pesan di 22 utas, 25 Nov-26 Des), yang juga membetulkan urutan stat
+// Stormslinger dan masa berlaku oath di Shrine of Oaths.
+// 26 Des 2026 (siang UTC): Warrior jadi class ke-13, dan semua class lain diperbarui dari ekspor ketiga (41.312 pesan
+// di 41 utas, sampai 26 Des), termasuk panduan solo Dread 84 milik SecLiQ. Satu modul per class.
+import { bard } from "./grimwilds-bard.mjs";
+import { berserker } from "./grimwilds-berserker.mjs";
+import { brawler, devourer } from "./grimwilds-devourer.mjs";
+import { mistwalker } from "./grimwilds-mistwalker.mjs";
+import { paladin } from "./grimwilds-paladin.mjs";
+import { priest } from "./grimwilds-priest.mjs";
+import { ranger } from "./grimwilds-ranger.mjs";
+import { wyrmkin } from "./grimwilds-ras.mjs";
+import { rogue } from "./grimwilds-rogue.mjs";
+import { soulwarden } from "./grimwilds-soulwarden.mjs";
+import { stormslinger } from "./grimwilds-stormslinger.mjs";
+import { warrior } from "./grimwilds-warrior.mjs";
+import { belanja, boss, subclass, wizard } from "./grimwilds-wizard.mjs";
+
 export default {
   // Halaman /update/ dan /panduan/ (lib/halaman-game.mjs).
   halaman: {
@@ -15,11 +33,15 @@ export default {
       en: "Grimwilds updates from the test phase until now: the new class, reworked bosses, balance changes and codes. Summarised from the official announcements.",
     },
     panduan: {
-      id: "Build lengkap 10 class: ras, stat, gear, boon, dan urutan skill, dari 22 build pemain di Discord resminya.",
-      en: "Full builds for 10 classes: race, stats, gear, boons and skill order, from 22 player builds on the official Discord.",
+      id: "Build lengkap 13 class dengan gambar skill tree, boon, gear, dan urutan skill, plus tips boss dan cara buka subclass.",
+      en: "Full builds for 13 classes with skill tree screenshots, boons, gear and skill orders, plus boss tips and subclass unlocks.",
     },
   },
-  diperbarui: "2026-12-26T03:21:00Z",
+  diperbarui: "2026-12-26T06:31:00Z",
+  kreditGambar: {
+    id: "Screenshot di halaman ini diambil pemain dan dibagikan di Discord resmi Grimwilds. Gambar gamenya milik Goated Industries. Ketuk gambar untuk ukuran penuh.",
+    en: "The screenshots on this page were taken by players and shared on the official Grimwilds Discord. The game art belongs to Goated Industries. Tap a picture to see it at full size.",
+  },
   ringkas: {
     id: "Grimwilds adalah roguelike turn-based di Roblox dari Goated Industries, bisa dimainkan sampai empat orang. Gamenya rilis 12 Desember 2026, dan developer sudah membagikan empat belas kode sampai 26 Desember. Yang berbatas waktu bertahan 2 jam sampai 7 hari, jadi tukar kode baru secepatnya.",
     en: "Grimwilds is a turn-based roguelike on Roblox by Goated Industries for up to four players. It launched on 12 December 2026, and the developer had shared fourteen codes by 26 December. The time-limited ones last between 2 hours and 7 days, so redeem new codes quickly.",
@@ -63,236 +85,45 @@ export default {
         en: "The short version, from player builds in the official Discord's builds channel. The full build for each class is below, with the author named. A 2:1 ratio means two points in the first stat for every point in the second. Since 16 December, Con above 20 adds less health, and some of these builds are older than that.",
       },
       baris: [
+        { nama: "Warrior", id: "9-12 Con dulu, lalu 2:1 Str dan Con. Mulai Dread 60, 1:1.", en: "9 to 12 Con first, then 2:1 Str and Con. From Dread 60, 1:1." },
         { nama: "Rogue", id: "10 Dex, lalu 2:1 Str dan Con sampai 120-130 HP, sisanya Str.", en: "10 Dex, then 2:1 Str and Con until 120 to 130 HP, the rest into Str." },
-        { nama: "Mistwalker", id: "15 sampai 20 Con, lalu 10 sampai 20 Dex, sisanya Con.", en: "15 to 20 Con, then 10 to 20 Dex, the rest into Con." },
-        { nama: "Berserker", id: "Solo 2:1 atau 3:1 Con dan Str. Party 3:1 Str dan Con.", en: "Solo 2:1 or 3:1 Con and Str. Party 3:1 Str and Con." },
-        { nama: "Paladin", id: "Tank 15 Faith, sisanya Con. DPS 2:1 Con dan Faith sampai 15 Faith, lalu 2:1 Con dan Str.", en: "Tank 15 Faith, the rest into Con. DPS 2:1 Con and Faith until 15 Faith, then 2:1 Con and Str." },
-        { nama: "Ranger", id: "1:1 Str dan Con sampai 8-13 Con. Di party, Str lebih tinggi.", en: "1:1 Str and Con until 8 to 13 Con. In a party, keep Str higher." },
-        { nama: "Stormslinger", id: "10 Dex, lalu 2:1 Con dan Str sampai 18-20 Con, sisanya Str.", en: "10 Dex, then 2:1 Con and Str until 18 to 20 Con, the rest into Str." },
-        { nama: "Wizard", id: "Int sampai 100 mana, 15 Con, sekitar 10 Dex, lalu 2:1 Con dan Int.", en: "Int until 100 mana, 15 Con, about 10 Dex, then 2:1 Con and Int." },
-        { nama: "Soulwarden", id: "2 Con dan 1 Int di setiap level.", en: "2 Con and 1 Int at every level." },
-        { nama: "Priest", id: "Healer 19 Faith, lalu 20 Con dan 20 Faith, sisanya Con. DPS 2:1 Con dan Faith, lalu hanya Faith.", en: "Healer 19 Faith, then 20 Con and 20 Faith, the rest into Con. DPS 2:1 Con and Faith, then only Faith." },
-        { nama: "Bard", id: "Con dan Int seimbang, 1:1.", en: "Con and Int evenly, 1:1." },
+        { nama: "Mistwalker", id: "Solo 20 Con, lalu 2:1 Con dan Str. Untuk damage atau party 6-10 Dex, lalu 2:1 Str dan Con.", en: "Solo 20 Con, then 2:1 Con and Str. For damage or a party 6 to 10 Dex, then 2:1 Str and Con." },
+        { nama: "Berserker", id: "Solo 2:1 Str dan Con di hutan, lalu semuanya Con di Hollow. Party dengan Priest atau Paladin, 10:1 Str dan Con.", en: "Solo 2:1 Str and Con in the forest, then everything into Con in the Hollow. In a party with a Priest or Paladin, 10:1 Str and Con." },
+        { nama: "Paladin", id: "Tank 10 Faith dengan Priest atau 15 tanpa Priest, sisanya Con. DPS solo di Dread tinggi: 35 Con, lalu Faith.", en: "Tank 10 Faith with a Priest or 15 without one, the rest into Con. Solo DPS at high Dread: 35 Con, then Faith." },
+        { nama: "Ranger", id: "Party 2:1 Str dan Con, solo 2:1 Con dan Str. Jangan isi Dex.", en: "In a party 2:1 Str and Con, solo 2:1 Con and Str. No Dex." },
+        { nama: "Stormslinger", id: "Fisik: 10 Dex, lalu 2:1 Con dan Str sampai 18-20 Con, sisanya Str. Hybrid: 10 Dex, lalu 3 Str, 1 Con, 2 Int, berulang.", en: "Physical: 10 Dex, then 2:1 Con and Str until 18 to 20 Con, the rest into Str. Hybrid: 10 Dex, then 3 Str, 1 Con, 2 Int, repeated." },
+        { nama: "Wizard", id: "Int sampai 100 mana, 15 Con, 10 Dex, lalu 2:1 Int dan Con.", en: "Int until 100 mana, 15 Con, 10 Dex, then 2:1 Int and Con." },
+        { nama: "Soulwarden", id: "2:1 Con dan Int sampai sekitar 30 Con, sisanya Int.", en: "2:1 Con and Int until about 30 Con, the rest into Int." },
+        { nama: "Priest", id: "Healer 20 Faith, lalu 20 Con, sisanya Faith. DPS 9 atau 19 Con, lalu hanya Faith.", en: "Healer 20 Faith, then 20 Con, the rest into Faith. DPS 9 or 19 Con, then only Faith." },
+        { nama: "Bard", id: "Con dan Int seimbang, 1:1. Kejar 20 Int dulu.", en: "Con and Int evenly, 1:1. Reach 20 Int first." },
+        { nama: "Brawler", id: "2:1 Str dan Con sampai sekitar 12 Con, sisanya Str. Solo 2:1 Con dan Str.", en: "2:1 Str and Con until about 12 Con, the rest into Str. Solo 2:1 Con and Str." },
+        { nama: "Devourer", id: "Di hutan 2:1 Str dan Con, di Hollow 2:1 Con dan Str. Tanpa Faith.", en: "In the forest 2:1 Str and Con, in the Hollow 2:1 Con and Str. No Faith." },
       ],
     },
-    {
-      judul: { id: "Build Rogue", en: "Rogue build" },
-      ket: {
-        id: "Class stealth, yang paling dekat dengan gaya assassin: bleed, pisau, dan crit besar. Semuanya dari panduan Aleccx07, kecuali pilihan build dan boon yang diambil dari panduan Floodgate dan Coiled Knives. Dua-duanya ditulis November, sebelum game rilis.",
-        en: "The stealth class, and the closest thing to an assassin: bleed, knives and big crits. Everything is from Aleccx07's guide, except the choice of build and the boons, which come from the Floodgate and Coiled Knives guide. Both were written in November, before the game launched.",
-      },
-      baris: [
-        { nama: { id: "Pilih build", en: "Which build" }, id: "Coiled Knives bersiap di Stealth untuk damage besar sekaligus. Build ini lebih enak di awal dan untuk solo, jadi mulai dari sini. Floodgate susah di awal tapi kuat membersihkan gerombolan di party late game. Penulisnya menyarankan Floodgate mulai level 30.", en: "Coiled Knives sets up in Stealth for burst damage. It is better early and for solo runs, so start here. Floodgate struggles early but clears waves in late-game parties. Its author recommends Floodgate from level 30." },
-        { nama: { id: "Ras", en: "Race" }, id: "Kitsune dulu, lalu Hellsworn, Corvin (Goose atau Turkey), dan Runefleet.", en: "Kitsune first, then Hellsworn, Corvin (Goose or Turkey) and Runefleet." },
-        { nama: { id: "Stat", en: "Stats" }, id: "Kejar 10 Dex dulu. Lalu 2 Str untuk setiap 1 Con sampai 120-130 HP. Sisanya Str.", en: "Rush 10 Dex. Then 2 Str for every 1 Con until 120 to 130 HP. The rest goes into Str." },
-        { nama: { id: "Senjata", en: "Weapon" }, id: "Venomfang Dagger, lalu dagger dari Sable, lalu Rootfang Dagger di Hollow.", en: "Venomfang Dagger, then the dagger from Sable, then the Rootfang Dagger in the Hollow." },
-        { nama: "Armor", id: "Highwayman Hat atau Silk Cowl dengan Cutthroat Leathers. Di Hollow ganti ke Gloomweave Cowl dan Gloomweave Garb.", en: "Highwayman Hat or Silk Cowl with Cutthroat Leathers. In the Hollow, switch to the Gloomweave Cowl and Gloomweave Garb." },
-        { nama: { id: "Aksesori", en: "Accessories" }, id: "Hollowheart Charm dan Plunderer's Purse wajib. Pakai 2 Iron Studs di camp pertama, lalu Nightshade atau Alphafang. Dua Emerald Ring, dan di Hollow satu diganti Gloom-Eye Ring. Packleader's Cloak kalau punya Alphafang, kalau tidak Highwayman Cape.", en: "Hollowheart Charm and Plunderer's Purse are must-haves. Wear 2 Iron Studs from the first camp, then Nightshade or Alphafang. Two Emerald Rings, with one swapped for a Gloom-Eye Ring in the Hollow. Packleader's Cloak if you have Alphafang, otherwise the Highwayman Cape." },
-        { nama: { id: "Boon", en: "Boons" }, id: "Deep Sheath paling penting karena bisa memberi 3 pisau di ronde pertama. Sesudahnya One More for the Road, Gloom Blade, Sunless Step, Second Shadow, dan Razor Kiss. Lewati boon yang berhubungan dengan Strike. (Aleccx07)", en: "Deep Sheath matters most, since it can give you 3 knives in the first round. After that One More for the Road, Gloom Blade, Sunless Step, Second Shadow and Razor Kiss. Skip boons tied to Strike. (Aleccx07)" },
-        { nama: "Heirloom", id: "Yang ketiga.", en: "The third one." },
-        { nama: { id: "Sejak Christmas Update", en: "Since the Christmas Update" }, id: "Backstab dari Stealth selalu crit lagi sejak 16 Desember. Node Execution menembus ward: Backstab memberi 100% damage lebih ke ward. Rootfang Dagger dan Blood Scent tidak lagi menyembuhkan lewat Bleed. Gantinya, dagger itu menggandakan damage Bleed di bawah 20% HP (33% lebih pada boss), dan Major Hemorrhage menambah 1 Bleed ke semua musuh lain yang sedang berdarah. Oath of the Executioner (Dread 60): Thousand Cuts +25% damage, dan dari Stealth mengeksekusi musuh di bawah 40% HP.", en: "Backstab from Stealth always crits again since 16 December. Execution nodes break wards: Backstab deals 100% more to wards. Rootfang Dagger and Blood Scent no longer heal through Bleed. Instead, the dagger doubles Bleed damage below 20% health (33% more on bosses), and a Major Hemorrhage adds 1 Bleed to every other bleeding enemy. Oath of the Executioner (Dread 60): Thousand Cuts +25% damage, and it executes below 40% health from Stealth." },
-      ],
-    },
-    {
-      judul: { id: "Build Mistwalker", en: "Mistwalker build" },
-      ket: {
-        id: "Mengandalkan dodge dan block. SlumpedGod farming solo di Dread 80 dengan 49% dodge dan 40% block, dan kzuda menamatkan Dread 70 solo. Dua panduannya ditulis 16 dan 17 Desember, sebelum Christmas Update.",
-        en: "Built on dodge and block. SlumpedGod farms Dread 80 solo with 49% dodge and 40% block, and kzuda cleared Dread 70 solo. The two guides are from 16 and 17 December, before the Christmas Update.",
-      },
-      baris: [
-        { nama: { id: "Ras", en: "Race" }, id: "kzuda menganggap Kitsune wajib, dengan Human sebagai cadangan. SlumpedGod memakai Corvin dan bilang ras tidak terlalu berpengaruh sampai Dread tinggi.", en: "kzuda considers Kitsune essential, with Human as a backup. SlumpedGod plays Corvin and says race matters little until high Dread." },
-        { nama: { id: "Stat", en: "Stats" }, id: "kzuda: 15 sampai 20 Con, lalu 10 sampai 20 Dex, sisanya Con. SlumpedGod: 2:1 Con dan Str atau sebaliknya, dengan minimal 15 sampai 20 Str dan paling banyak 33 Con.", en: "kzuda: 15 to 20 Con, then 10 to 20 Dex, the rest into Con. SlumpedGod: 2:1 Con and Str or the other way round, with at least 15 to 20 Str and at most 33 Con." },
-        { nama: "Skill tree", id: "Kejar Fencer's Rhythm dulu. Kata SlumpedGod, sisa poinnya bebas.", en: "Get Fencer's Rhythm first. After that, SlumpedGod says the remaining points are up to you." },
-        { nama: { id: "Senjata", en: "Weapon" }, id: "Rapier biru apa pun yang passive-nya bagus, atau rapier ungu hasil craft (SlumpedGod). kzuda mulai dari scimitar Highwayman, yang menurutnya lebih baik dari rapier Alpha Wolf, lalu Mistheart rapier, lalu Thornseer.", en: "Any blue rapier with a good passive, or a crafted purple one (SlumpedGod). kzuda starts with the Highwayman scimitar, rated above the Alpha Wolf rapier, then the Mistheart rapier, then Thornseer." },
-        { nama: "Armor", id: "Fogweave atau Duelist. Menurut SlumpedGod semua set-nya bagus.", en: "Fogweave or Duelist. According to SlumpedGod every set is good." },
-        { nama: { id: "Aksesori", en: "Accessories" }, id: "Hollowheart Charm, Emerald Ring, Nightshade dan Alphafang, lalu Plunderer's Purse atau Orehide Girdle. kzuda memakai Velvet Mantle untuk mencapai 49% dodge.", en: "Hollowheart Charm, Emerald Rings, Nightshade and Alphafang, plus Plunderer's Purse or Orehide Girdle. kzuda wears the Velvet Mantle to reach 49% dodge." },
-        { nama: { id: "Boon", en: "Boons" }, id: "Thin Air dan Drain Touch, lalu Thickened Skin dan Wisp Blade. Parry Stance dan Iron Grip menambah block. Legendary pilihan SlumpedGod adalah Waltz of Blades. kzuda menyarankan burn Riposte Stance.", en: "Thin Air and Drain Touch, then Thickened Skin and Wisp Blade. Parry Stance and Iron Grip add block. SlumpedGod's Legendary pick is Waltz of Blades. kzuda advises burning Riposte Stance." },
-        { nama: { id: "Urutan skill", en: "Skill order" }, id: "Haunt, lalu Flicker ke musuh yang terkena Haunt. SlumpedGod juga memakai Riposte, Lunge, lalu Flicker, dan menyimpan mana untuk Enshroud saat mekanik boss.", en: "Haunt, then Flicker on the haunted enemy. SlumpedGod also uses Riposte, Lunge, then Flicker, and saves mana to Enshroud boss mechanics." },
-        { nama: "Heirloom", id: "Tidak perlu. Dua penulisnya sama-sama menghindari Heirloom Mistwalker, SlumpedGod sampai heirloom itu dirombak.", en: "None. Both authors avoid the Mistwalker Heirlooms, SlumpedGod until they are reworked." },
-        { nama: { id: "Sejak Christmas Update", en: "Since the Christmas Update" }, id: "Oath of Blood tidak lagi menukar HP dengan mana, padahal kzuda memakainya untuk mengisi mist penuh di turn pertama. Vow Ring memberi block setengah dari sebelumnya, jadi 40% block lebih susah dicapai. Twinroot Ring tidak lagi membagi penyembuhan ke teman.", en: "Oath of Blood no longer trades health for mana, and kzuda relied on it to fill the mist on turn one. Vow Ring gives half the block it used to, so 40% block is harder to reach. Twinroot Ring no longer shares healing with allies." },
-      ],
-    },
-    {
-      judul: { id: "Build Berserker", en: "Berserker build" },
-      ket: {
-        id: "Dua panduan yang mengejar satu pukulan besar: kapk77 dengan Wrathfall, dan M4NRR yang mencatat 16.001 damage. Ditulis 8 dan 17 Desember, sebelum Christmas Update.",
-        en: "Two guides that chase one huge hit: kapk77 with Wrathfall, and M4NRR with a recorded 16,001 damage. Written on 8 and 17 December, before the Christmas Update.",
-      },
-      baris: [
-        { nama: { id: "Solo atau party", en: "Solo or party" }, id: "Build kapk77 bisa untuk dua-duanya. Build M4NRR khusus party, karena butuh Priest yang mengisi HP-mu sampai penuh.", en: "kapk77's build works for both. M4NRR's is for parties only, because it needs a Priest who heals you back to full." },
-        { nama: { id: "Ras", en: "Race" }, id: "Hellsworn. kapk77 menyebutnya wajib.", en: "Hellsworn. kapk77 calls it a requirement." },
-        { nama: { id: "Stat", en: "Stats" }, id: "Solo 3:1 atau 2:1 Con dan Str, tergantung Dread. Party 3:1 Str dan Con. (kapk77) Kalau selalu ada Priest, semua ke Str, kecuali kamu kesulitan di awal. (M4NRR)", en: "Solo 3:1 or 2:1 Con and Str, depending on Dread. Party 3:1 Str and Con. (kapk77) With a Priest always around, everything into Str, unless you struggle early on. (M4NRR)" },
-        { nama: { id: "Gear awal", en: "Early gear" }, id: "Set Bloodsworn dan pedang apa pun dengan base damage 13 ke atas. Tambah satu anting Alphafang dan satu Nightshade, Hunter's Tooth, Packleader's Cloak, Orehide Girdle, sepatu Delver, dan Ruby atau Emerald Ring. (kapk77)", en: "Bloodsworn set and any sword with 13 or more base damage. Add one Alphafang and one Nightshade earring, Hunter's Tooth, Packleader's Cloak, Orehide Girdle, Delver boots, and Ruby or Emerald Rings. (kapk77)" },
-        { nama: { id: "Gear akhir", en: "Late gear" }, id: "Set Veinheart dengan Heartsplitter, atau Hoardcleaver kalau dapat. Antingnya dua Nightshade, atau tetap satu Alphafang dan satu Nightshade. Sisanya sama. (kapk77)", en: "Veinheart set with Heartsplitter, or Hoardcleaver if you find it. Two Nightshade earrings, or stay with one Alphafang and one Nightshade. The rest stays the same. (kapk77)" },
-        { nama: { id: "Boon", en: "Boons" }, id: "Boundless Rage, Red Mist, dan Hardened ada di dua daftar. kapk77 menambah World Breaker. M4NRR menambah Bloodstorm, Twin Fates, Death from Above, Wicked Edge, Warmed Up, dan relic Held Fast, Root Pulse, serta Wild Growth.", en: "Boundless Rage, Red Mist and Hardened are on both lists. kapk77 adds World Breaker. M4NRR adds Bloodstorm, Twin Fates, Death from Above, Wicked Edge, Warmed Up, and the relics Held Fast, Root Pulse and Wild Growth." },
-        { nama: "Heirloom", id: "M4NRR memakai Bearsark War-Horn, kapk77 yang kedua atau ketiga.", en: "M4NRR takes Bearsark War-Horn, kapk77 the second or third one." },
-        { nama: "Dread Relic", id: "Vow Ring atau Crown of Thorns. (M4NRR)", en: "Vow Ring or Crown of Thorns. (M4NRR)" },
-        { nama: { id: "Sejak Christmas Update", en: "Since the Christmas Update" }, id: "Rage terkumpul 25% lebih lambat. Bearsark War-Horn: damage teman +10% → +5%, dan cuma pukulan pertama tiap teman di setiap ronde yang memberi Rage.", en: "Rage builds 25% slower. Bearsark War-Horn: ally damage +10% → +5%, and only each ally's first hit each round gives Rage." },
-      ],
-    },
-    {
-      judul: { id: "Build Paladin", en: "Paladin build" },
-      ket: {
-        id: "Tank dan DPS memakai banyak gear yang sama. Sebagian besar dari panduan normalperson2_u (15 Desember), dengan tambahan dari Jane Paladin (November).",
-        en: "Tank and DPS share a lot of their gear. Mostly from normalperson2_u's guide (15 December), with additions from Jane Paladin's (November).",
-      },
-      baris: [
-        { nama: { id: "Tank atau DPS", en: "Tank or DPS" }, id: "Tank kalau tim belum punya. DPS kalau sudah ada tank dan Priest, atau kalau main solo.", en: "Tank when the team has none. DPS when there is already a tank and a Priest, or when you play solo." },
-        { nama: { id: "Ras", en: "Race" }, id: "Kitsune (Tenko), lalu Runemend, lalu Cerythian (Gemstag).", en: "Kitsune (Tenko), then Runemend, then Cerythian (Gemstag)." },
-        { nama: { id: "Stat", en: "Stats" }, id: "Tank: 15 Faith, sisanya Con. DPS: 2:1 Con dan Faith sampai 15 Faith, lalu 2:1 Con dan Str.", en: "Tank: 15 Faith, the rest into Con. DPS: 2:1 Con and Faith until 15 Faith, then 2:1 Con and Str." },
-        { nama: { id: "Senjata", en: "Weapon" }, id: "Senjata dari goblin fort dulu, lalu Dawnheart.", en: "The weapon from the goblin fort first, then Dawnheart." },
-        { nama: "Armor", id: "Zone 1: set Dawnwarden untuk tank, Zealot untuk DPS. Zone 2: set Sunken untuk tank, Lamplit untuk DPS.", en: "Zone 1: Dawnwarden set for tanks, Zealot for DPS. Zone 2: Sunken set for tanks, Lamplit for DPS." },
-        { nama: { id: "Aksesori", en: "Accessories" }, id: "Deepvein Pendant, Wardstone Talisman, sepatu Delver, Twinroot Ring, dan anting yang menambah HP, nantinya Veinglass. Punggungnya Velvet Mantle atau Veil Mantle. Jane Paladin memilih Packleader's Cloak untuk dodge.", en: "Deepvein Pendant, Wardstone Talisman, Delver boots, a Twinroot Ring, and earrings that add HP, later Veinglass. Velvet Mantle or Veil Mantle on the back. Jane Paladin picks Packleader's Cloak for the dodge." },
-        { nama: { id: "Boon tank", en: "Tank boons" }, id: "Yang utama Font of Life, Encore, Sanctified Ground, Thickened Skin, dan Iron Grip. Sesudahnya Paragon, Avatar of Judgement, Rootlight Crown, Iron Vow, dan Spreading Light.", en: "Font of Life, Encore, Sanctified Ground, Thickened Skin and Iron Grip come first. Then Paragon, Avatar of Judgement, Rootlight Crown, Iron Vow and Spreading Light." },
-        { nama: { id: "Boon DPS", en: "DPS boons" }, id: "Legendary, relic, dan common-nya sama dengan tank, ditambah Relentless, Deep Wound, Halo of Embers, dan Drowned Bell. Rare-nya Righteous Fury, Gathering Judgement, Crown of Zeal, dan Consecrated Steel.", en: "The same Legendaries, relics and commons as the tank, plus Relentless, Deep Wound, Halo of Embers and Drowned Bell. For rares, Righteous Fury, Gathering Judgement, Crown of Zeal and Consecrated Steel." },
-        { nama: { id: "Urutan skill", en: "Skill order" }, id: "Jaga Consecrate tetap aktif, dan pakai Rebuke ke boss yang pukulannya besar. Tank: pindah ke Aegis lewat Guard supaya musuh menyerangmu, ini butuh keystone Living Shield. DPS: tumpuk Holy Flame, lalu ledakkan dengan Smiting Blow atau Final Judgement. Final Judgement menyembuhkan teman di Aegis dan dirimu sendiri di Zeal. (Jane Paladin)", en: "Keep Consecrate up, and use Rebuke on bosses that hit hard. Tank: Guard-swap into Aegis so enemies target you, which needs the Living Shield keystone. DPS: stack Holy Flame, then detonate it with Smiting Blow or Final Judgement. Final Judgement heals allies in Aegis and yourself in Zeal. (Jane Paladin)" },
-        { nama: "Dread Relic", id: "Vow Ring, pilihan dua penulisnya.", en: "Vow Ring, the pick of both authors." },
-        { nama: { id: "Sejak Christmas Update", en: "Since the Christmas Update" }, id: "Hearth Oath 50% → 30%. Dengan Oath of the Dawnblade, setengah stack Holy Flame tersisa sesudah diledakkan. Dengan Twin Edge, Smiting Blow memukul dua kali, masing-masing 75%, di turn kamu ganti stance. Sunfall: setiap pukulan ketiga di Zeal memanggil sunbeam sebesar 40% dari pukulan itu. Lifewell 30% → 20%.", en: "Hearth Oath 50% → 30%. With Oath of the Dawnblade, half of Holy Flame's stacks stay when you detonate it. With Twin Edge, Smiting Blow strikes twice for 75% each on a turn you switch stance. Sunfall: every third hit in Zeal calls a sunbeam for 40% of the hit. Lifewell 30% → 20%." },
-      ],
-    },
-    {
-      judul: { id: "Build Ranger (archer)", en: "Ranger build (archer)" },
-      ket: {
-        id: "Class pemanah. Semuanya dari panduan Neqris (18 Desember), kecuali versi Dex di baris stat, yang ditulis pemain lain pada November. Dua-duanya lebih tua dari Christmas Update.",
-        en: "The bow class. Everything is from Neqris's guide (18 December), except the Dex version in the stats, which another player wrote in November. Both are older than the Christmas Update.",
-      },
-      baris: [
-        { nama: { id: "Ras", en: "Race" }, id: "Hellsworn atau Kitsune, lalu Corvin (Goose untuk damage), lalu Felari, Feyborn, atau Human.", en: "Hellsworn or Kitsune, then Corvin (Goose for damage), then Felari, Feyborn or Human." },
-        { nama: { id: "Stat", en: "Stats" }, id: "1:1 Str dan Con sampai 8-13 Con sebelum melawan Oriel dan Sable. Di party, Str harus lebih tinggi. Di Dread 84 dengan 2 pemain atau lebih, Neqris naik ke 18 sampai 22 Con sebelum Undercoil dan Vael. Versi Dex: 2:1 Dex dan Con sampai 15 atau 20 Dex, lalu 2:1 Str dan Con.", en: "1:1 Str and Con until 8 to 13 Con before facing Oriel and Sable. In a party, keep Str higher. At Dread 84 with 2 or more players, Neqris goes to 18 to 22 Con before Undercoil and Vael. The Dex version: 2:1 Dex and Con until 15 or 20 Dex, then 2:1 Str and Con." },
-        { nama: "Skill tree", id: "Wajib: Double Nock, First Blood, Arrow Storm, Next Quarry, Hit and Run, dan Exposed. Ranger terasa lambat sebelum node ini terbuka.", en: "Must-haves: Double Nock, First Blood, Arrow Storm, Next Quarry, Hit and Run, and Exposed. Ranger starts slowly until you have these nodes." },
-        { nama: { id: "Oath dari Dread Seal", en: "Dread Seal Oaths" }, id: "Prioritas tertinggi. Lompatan terbesarnya di Oath III (Piercing Shot), V (Oath of the Hawk), VI (Patient Hunter), VIII (Oath of the Squall), dan IX (Oath of the Endless Quiver).", en: "Top priority. The big jumps are Oath III (Piercing Shot), V (Oath of the Hawk), VI (Patient Hunter), VIII (Oath of the Squall) and IX (Oath of the Endless Quiver)." },
-        { nama: { id: "Senjata", en: "Weapon" }, id: "Di hutan: Fangstring Shortbow, Hornback Recurve, lalu Stag Bone, sesuai urutan itu. Di Hollow yang terbaik Widow Maker dan Rib String.", en: "In the forest: Fangstring Shortbow, Hornback Recurve, then Stag Bone, in that order. In the Hollow, Widow Maker and Rib String are the best." },
-        { nama: "Armor", id: "Cari busur dulu, sesudah itu Falconer's Leather. Pakai raven feather untuk armor ini sebelum Hawkeye Hood.", en: "Get a bow first, then Falconer's Leather. Spend raven feathers on that armor before the Hawkeye Hood." },
-        { nama: { id: "Aksesori", en: "Accessories" }, id: "Dua Nightshade Drop, atau satu dengan Alphafang. Dua Emerald Ring. Wyrmtooth Charm untuk damage atau Hollowheart Charm untuk bertahan. Plunderer's Purse wajib di awal, dan Packleader's Cloak memberi bonus set dengan Alphafang.", en: "Two Nightshade Drops, or one with an Alphafang. Two Emerald Rings. Wyrmtooth Charm for damage or Hollowheart Charm for sustain. Plunderer's Purse is a must early on, and Packleader's Cloak gives a set bonus with Alphafang." },
-        { nama: { id: "Boon", en: "Boons" }, id: "Legendary: Storm of Arrows, Rootlight Crown, Juggernaut, lalu Relentless. Rare: Drain Touch dulu, lalu Opportunist atau Cloudburst, lalu Riptide atau Blightcaller. Relic: Deep Wound, Glowshot, dan Drowned Bell.", en: "Legendary: Storm of Arrows, Rootlight Crown, Juggernaut, then Relentless. Rare: Drain Touch first, then Opportunist or Cloudburst, then Riptide or Blightcaller. Relic: Deep Wound, Glowshot and Drowned Bell." },
-        { nama: { id: "Boon untuk di-burn", en: "Boons to burn" }, id: "Kill Order, Scavenger, Trip Line, Sapwell Draught, Snare Field, dan Hunter's Call kalau solo.", en: "Kill Order, Scavenger, Trip Line, Sapwell Draught, Snare Field, and Hunter's Call when solo." },
-        { nama: "Heirloom", id: "Fletcher's Satchel.", en: "Fletcher's Satchel." },
-        { nama: { id: "Sejak Christmas Update", en: "Since the Christmas Update" }, id: "Hunter's Call 4% → 2% per Mark. Oath of Blood, pilihan Neqris di Oath Shrine, tidak lagi menukar HP dengan mana atau menambah damage.", en: "Hunter's Call 4% → 2% per Mark. Oath of Blood, Neqris's pick at the Oath Shrine, no longer trades health for mana or adds damage." },
-      ],
-    },
-    {
-      judul: { id: "Build Stormslinger", en: "Stormslinger build" },
-      ket: {
-        id: "Class pistol yang mengejar banyak giliran dalam satu ronde. Dari panduan BootTheSnoot (Desember) dan ire7687 (November). Update sesudahnya banyak mengubah class ini, jadi baca juga dua baris terakhir.",
-        en: "The pistol class, which aims for several turns each round. From the guides by BootTheSnoot (December) and ire7687 (November). Later updates changed this class a lot, so read the last two rows as well.",
-      },
-      baris: [
-        { nama: { id: "Ras", en: "Race" }, id: "Hellsworn atau Cinderscale Wyrmkin, lalu Revenant atau Corvin (Goose atau Owl). (ire7687)", en: "Hellsworn or Cinderscale Wyrmkin, then Revenant or Corvin (Goose or Owl). (ire7687)" },
-        { nama: { id: "Stat", en: "Stats" }, id: "10 Dex, lalu 2:1 Con dan Str sampai 18-20 Con, sesudahnya semua ke Str. (ire7687)", en: "10 Dex, then 2:1 Con and Str until 18 to 20 Con, then everything into Str. (ire7687)" },
-        { nama: { id: "Stat untuk party", en: "Stats for parties" }, id: "10 sampai 15 Str, lalu semua ke Con sampai 160-180 HP, sesudahnya semua ke Str. (BootTheSnoot)", en: "10 to 15 Str, then everything into Con until 160 to 180 HP, then everything into Str. (BootTheSnoot)" },
-        { nama: { id: "Stat untuk solo", en: "Stats for solo runs" }, id: "2:1 Str dan Con sampai 10 Con di Zone 1 dan 15 sampai 20 Con di Zone 2, sisanya Str. Usahakan punya 160 sampai 180 HP sebelum boss terakhir. (BootTheSnoot)", en: "2:1 Str and Con until 10 Con in Zone 1 and 15 to 20 Con in Zone 2, the rest into Str. Try to have 160 to 180 HP before the final boss. (BootTheSnoot)" },
-        { nama: { id: "Senjata", en: "Weapon" }, id: "Orebore Flintlocks atau Grizzlebore. BootTheSnoot juga memakai Mirejaw.", en: "Orebore Flintlocks or Grizzlebore. BootTheSnoot also uses Mirejaw." },
-        { nama: "Armor", id: "Set Stormglass, lalu set Courier.", en: "Stormglass set, then the Courier set." },
-        { nama: { id: "Aksesori", en: "Accessories" }, id: "Nightshade, dua Emerald Ring, Hollowheart Charm, dan sepatu Delver. Sabuknya Plunderer's Purse, Orehide Girdle, atau Leechhide Girdle.", en: "Nightshade, two Emerald Rings, Hollowheart Charm and Delver boots. For the belt, Plunderer's Purse, Orehide Girdle or Leechhide Girdle." },
-        { nama: { id: "Boon", en: "Boons" }, id: "Encore dulu, lalu Twin Fates dan Endless Volley. Lengkapi dengan Drain Touch, Thickened Skin, Sawtooth, dan relic Long Storm. (BootTheSnoot)", en: "Encore first, then Twin Fates and Endless Volley. Add Drain Touch, Thickened Skin, Sawtooth and the Long Storm relic. (BootTheSnoot)" },
-        { nama: "Heirloom", id: "Hair-Trigger Spring (BootTheSnoot) atau Tin Weathervane (ire7687).", en: "Hair-Trigger Spring (BootTheSnoot) or Tin Weathervane (ire7687)." },
-        { nama: { id: "Urutan skill dengan Encore", en: "Skill order with Encore" }, id: "Thunderclap, Stormbringer, Live Wire, Fan the Hammer, Arc Round, Live Wire, Fan the Hammer, lalu ulangi.", en: "Thunderclap, Stormbringer, Live Wire, Fan the Hammer, Arc Round, Live Wire, Fan the Hammer, then repeat." },
-        { nama: { id: "Urutan skill tanpa Encore", en: "Skill order without Encore" }, id: "Live Wire, Fan the Hammer, Stormbringer, Fan the Hammer, Live Wire, lalu ulangi. Sebelum ult terbuka: Live Wire, Fan the Hammer, Arc Round.", en: "Live Wire, Fan the Hammer, Stormbringer, Fan the Hammer, Live Wire, then repeat. Before your ult unlocks: Live Wire, Fan the Hammer, Arc Round." },
-        { nama: { id: "Patch 16 Desember", en: "16 December patch" }, id: "Fan the Hammer sekitar 20% lebih lemah lewat node dan boon-nya. Build ire7687 ditulis sebelum patch ini.", en: "Fan the Hammer is about 20% weaker through its nodes and boons. ire7687's build was written before this patch." },
-        { nama: { id: "Sejak Christmas Update", en: "Since the Christmas Update" }, id: "Arc Round 10 → 12 damage, ditambah 15% per Discharge, dan Thunderclap 6 → 8. Dua-duanya membuatmu Charged. Live Wire counter 4 → 6 damage. Hot Lead 0,24 → 0,22. Hair Trigger 35% → 25%. Hair-Trigger Spring: skill pertama sesudah reload tidak lagi gratis, tapi setengah mana.", en: "Arc Round 10 → 12 damage, plus 15% for each Discharge, and Thunderclap 6 → 8. Both make you Charged. Live Wire counter 4 → 6 damage. Hot Lead 0.24 → 0.22. Hair Trigger 35% → 25%. Hair-Trigger Spring: the first skill after a reload costs half mana instead of nothing." },
-      ],
-    },
-    {
-      judul: { id: "Build Wizard (mage)", en: "Wizard build (mage)" },
-      ket: {
-        id: "Dari panduan Momo (November, sebelum game rilis). Build ini khusus party dan paling kuat kalau timnya dibentuk di sekitar damage-mu.",
-        en: "From Momo's guide (November, before the game launched). It is for parties only, and strongest when the team is built around your damage.",
-      },
-      baris: [
-        { nama: { id: "Tim", en: "Team" }, id: "Selalu ajak Paladin. Untuk support kedua, Momo paling sering memilih Priest, Devourer, atau Stormslinger support. Tambah satu penyerang single target seperti Brawler atau Rogue.", en: "Always bring a Paladin. For the second support, Momo most often picks a Priest, a Devourer or a support Stormslinger. Add one single-target attacker such as a Brawler or Rogue." },
-        { nama: { id: "Ras", en: "Race" }, id: "Bebas. Menurut Momo tidak terlalu berpengaruh.", en: "Your choice. Momo says it barely matters." },
-        { nama: { id: "Stat", en: "Stats" }, id: "Int sampai 100 mana, Con sampai 15, lalu sekitar 10 Dex. Sesudahnya 2:1 antara Con dan Int, mana yang kurang.", en: "Int until 100 mana, Con to 15, then about 10 Dex. After that 2:1 between Con and Int, whichever you lack." },
-        { nama: { id: "Senjata", en: "Weapon" }, id: "Staff rare apa pun di awal, Heartwood Staff di akhir. Tanpa staff, kata Momo, damage-mu turun sekitar 50%.", en: "Any rare staff early, Heartwood Staff at the end. Without a staff, Momo says, your damage drops by about 50%." },
-        { nama: "Armor", id: "Highwayman's Hat dan Rimeward Robes.", en: "Highwayman's Hat and Rimeward Robes." },
-        { nama: { id: "Aksesori", en: "Accessories" }, id: "Alphafang dengan Nightshade atau Lurelight, Hunter's Tooth, Packleader's Cloak, Rootbound Belt, dan dua Emerald Ring.", en: "Alphafang with Nightshade or Lurelight, Hunter's Tooth, Packleader's Cloak, Rootbound Belt and two Emerald Rings." },
-        { nama: { id: "Boon", en: "Boons" }, id: "Legendary: Encore, Archmage, Starfall, Rootlight Crown. Relic: Wildgrowth, Detonation. Rare: Arcane Surplus, Killing Edge, Riptide, Blightcaller. Common: apa pun yang menambah crit.", en: "Legendary: Encore, Archmage, Starfall, Rootlight Crown. Relic: Wildgrowth, Detonation. Rare: Arcane Surplus, Killing Edge, Riptide, Blightcaller. Common: anything that adds crit." },
-        { nama: { id: "Urutan skill", en: "Skill order" }, id: "Selalu buka dengan Arcane Overflow. Pakai skill yang overcharged sampai terkumpul 3 arcane charge, isi mana sampai 100, lalu pakai Annihilation.", en: "Always open with Arcane Overflow. Use overcharged skills until you have 3 arcane charges, get to 100 mana, then use Annihilation." },
-        { nama: { id: "Kalau solo", en: "Playing solo" }, id: "Cari lifesteal, lalu ulur waktu dengan freeze dan ward.", en: "Look for lifesteal, then stall with freezes and wards." },
-        { nama: { id: "Sejak Christmas Update", en: "Since the Christmas Update" }, id: "Catatan resminya tidak mengubah angka skill Wizard. Yang melemah adalah Dread Relic pilihan Momo, Vow Ring dan Crown of Thorns.", en: "The official notes change no Wizard skill numbers. What got weaker are Momo's Dread Relics, Vow Ring and Crown of Thorns." },
-      ],
-    },
-    {
-      judul: { id: "Build Soulwarden", en: "Soulwarden build" },
-      ket: {
-        id: "Dari Soulwarden 101 karya sailzers (6 Desember). Tujuannya memakai ult di turn pertama, dan build ini butuh Soulwarden yang sudah maksimal.",
-        en: "From sailzers's Soulwarden 101 (6 December). The goal is to use your ult on turn one, and the build needs a maxed Soulwarden.",
-      },
-      baris: [
-        { nama: { id: "Ult di turn pertama", en: "Ult on turn one" }, id: "Butuh Oath of Apothecary dan Catch Your Breath tier 3. Dengan dua itu, satu mana potion memberi 51 mana, cukup untuk ult. Selalu bawa mana potion di Hollow.", en: "You need Oath of Apothecary and Catch Your Breath at tier 3. With both, one mana potion gives you 51 mana, enough for the ult. Always carry mana potions in the Hollow." },
-        { nama: { id: "Ras", en: "Race" }, id: "Cerythian, Runemend, atau Hellsworn. Kitsune tidak cocok dengan Soulwarden.", en: "Cerythian, Runemend or Hellsworn. Kitsune does not work with Soulwarden." },
-        { nama: { id: "Stat", en: "Stats" }, id: "2 Con dan 1 Int di setiap level.", en: "2 Con and 1 Int at every level." },
-        { nama: { id: "Gear awal", en: "Early gear" }, id: "Deepbound Cowl, Threadbound Shroud, dan Wardstone Lantern atau Last Hunter's Lamp. Lengkapi dengan sepatu Delver, Hexstone atau Emerald Ring, dan anting Nightshade atau Sapphire.", en: "Deepbound Cowl, Threadbound Shroud, and the Wardstone Lantern or Last Hunter's Lamp. Add Delver boots, Hexstone or Emerald Rings, and Nightshade or Sapphire Earrings." },
-        { nama: { id: "Gear akhir", en: "Late gear" }, id: "Heartwood Lantern dan Mourner's Cerements, yang penting untuk ketahanan colossus-mu. Kepala: Deepbound Cowl atau Mourner's Hood. Kalung: Deepvein Pendant atau Silver Eye. Sabuk: Gilded Hourglass atau War Horn. Cincin: Hexstone Ring atau Sunken Signet.", en: "Heartwood Lantern and Mourner's Cerements, which matters for keeping your colossus alive. Head: Deepbound Cowl or Mourner's Hood. Neck: Deepvein Pendant or Silver Eye. Belt: Gilded Hourglass or War Horn. Rings: Hexstone Ring or Sunken Signet." },
-        { nama: { id: "Boon", en: "Boons" }, id: "Two Graves sangat penting, lalu Everbound. Common: Catch Your Breath, Haunting, Vivid Echo, Wicked Edge. Rare: Passing Chains, Whole Again. Relic: Tethered Start, Iron Vigil, Drowned Bell.", en: "Two Graves is very important, then Everbound. Common: Catch Your Breath, Haunting, Vivid Echo, Wicked Edge. Rare: Passing Chains, Whole Again. Relic: Tethered Start, Iron Vigil, Drowned Bell." },
-        { nama: { id: "Oath di skill tree", en: "Oaths in the skill tree" }, id: "Oath of the Grave menjaga Grave Union aktif terus. Oath of Vigil membuatmu bisa memakai Soul Rend sesudah Grave Union habis.", en: "Oath of the Grave keeps Grave Union up the whole time. Oath of Vigil lets you use Soul Rend after Grave Union ends." },
-        { nama: { id: "Urutan skill", en: "Skill order" }, id: "Musuh biasa: Ghastly Armament, Soul Imbue, Invoke Reaper. Boss: Ghastly Armament, lalu langsung Invoke Reaper.", en: "Normal fights: Ghastly Armament, Soul Imbue, Invoke Reaper. Bosses: Ghastly Armament, then Invoke Reaper right away." },
-        { nama: "Heirloom", id: "Coffin Nail.", en: "Coffin Nail." },
-        { nama: { id: "Sejak Christmas Update", en: "Since the Christmas Update" }, id: "Oath of Blood, pengganti sementara sebelum punya Apothecary, sekarang cuma mengembalikan 15% max mana saat membunuh musuh. Pertarungan juga baru mulai sesudah summon Soulwarden keluar.", en: "Oath of Blood, the stopgap until you have Apothecary, now only restores 15% of your max mana on a kill. Fights also wait for a Soulwarden's summon before they start." },
-      ],
-    },
-    {
-      judul: { id: "Build Priest", en: "Priest build" },
-      ket: {
-        id: "Ada dua cara main: healer dari girolon (awal Desember) dan DPS dari otoerqotoroyo (16 Desember). Dua-duanya ditulis sebelum Christmas Update.",
-        en: "There are two ways to play: a healer by girolon (early December) and a DPS build by otoerqotoroyo (16 December). Both were written before the Christmas Update.",
-      },
-      baris: [
-        { nama: { id: "Ras", en: "Race" }, id: "Healer: Runemend, Duskborn, Cerythian, atau Kitsune. DPS: Kitsune.", en: "Healer: Runemend, Duskborn, Cerythian or Kitsune. DPS: Kitsune." },
-        { nama: { id: "Stat", en: "Stats" }, id: "Healer: Faith sampai 19, lalu Con dan Faith sampai 20, sisanya Con. DPS: 2:1 Con dan Faith di Zone 1, hanya Faith di Zone 2.", en: "Healer: Faith to 19, then Con and Faith to 20, the rest into Con. DPS: 2:1 Con and Faith in Zone 1, only Faith in Zone 2." },
-        { nama: { id: "Senjata", en: "Weapon" }, id: "Pilgrim Psalter, lalu Oriel's Psalter atau Book of Royal Decree, lalu Monarch's Testament atau The Verdict. (girolon)", en: "Pilgrim Psalter, then Oriel's Psalter or the Book of Royal Decree, then Monarch's Testament or The Verdict. (girolon)" },
-        { nama: { id: "Gear healer", en: "Healer gear" }, id: "Set Lightkeeper, lalu Lampbearer. Iron Studs, lalu Veinglass atau Amber. Deepvein Pendant, Packleader's Cloak, Wardstone Talisman, sepatu Delver, dan cincin Amber atau Inquisitor sampai dapat Twinroot Ring.", en: "Lightkeeper set, then Lampbearer. Iron Studs, then Veinglass or Amber. Deepvein Pendant, Packleader's Cloak, Wardstone Talisman, Delver boots, and an Amber or Inquisitor ring until you get a Twinroot Ring." },
-        { nama: { id: "Gear DPS", en: "DPS gear" }, id: "Awal: set Inquisitor, tome apa pun, anting dan cincin Amber, dan sabuk Coalforged. Akhir: tome Epic dan Veinglass, sisanya apa pun yang menambah damage.", en: "Early: Inquisitor set, any tome, Amber earrings and rings, and the Coalforged belt. Late: the Epic tome and Veinglass, and for the rest anything that adds damage." },
-        { nama: { id: "Skill tree healer", en: "Healer skill tree" }, id: "Blinding Radiance dan Saving Grace wajib. Holy Bearing menambah penyembuhan 15%, dan Ceaseless Prayer membuat Mend lebih cepat bisa dipakai lagi.", en: "Blinding Radiance and Saving Grace are must-takes. Holy Bearing adds 15% healing, and Ceaseless Prayer makes Mend available again sooner." },
-        { nama: { id: "Boon healer", en: "Healer boons" }, id: "Relic: Psalm of the Deep, jangan Twin Aspect. Legendary: Twofold Light, Encore, Font of Life, Choir. Rare: Shared Light, Purifying Touch, Lingering Care.", en: "Relic: Psalm of the Deep, not Twin Aspect. Legendary: Twofold Light, Encore, Font of Life, Choir. Rare: Shared Light, Purifying Touch, Lingering Care." },
-        { nama: { id: "Boon DPS", en: "DPS boons" }, id: "Turning Tides, Twin Aspect, Psalm of the Deep, Choir, Unbound Chains, dan Wrathful Eye. Ambil juga Shared Light, Font of Life, dan Brimming sebagai dasar penyembuhan.", en: "Turning Tides, Twin Aspect, Psalm of the Deep, Choir, Unbound Chains and Wrathful Eye. Also take Shared Light, Font of Life and Brimming as a base for healing." },
-        { nama: { id: "Urutan skill", en: "Skill order" }, id: "Healer: Focus di turn pertama, lalu Mend, Radiance, Mend, Bless. Lawan musuh yang pukulannya besar, mulai dari Radiance karena membutakan mereka.", en: "Healer: Focus on turn one, then Mend, Radiance, Mend, Bless. Against heavy hitters, start with Radiance because it blinds them." },
-        { nama: "Heirloom", id: "Yang pertama, karena tidak punya kekurangan. (girolon)", en: "The first one, since it has no downside. (girolon)" },
-        { nama: { id: "Tips boss", en: "Boss tip" }, id: "Selesaikan quest lilin di Oriel, dan simpan sampai Magister. (otoerqotoroyo)", en: "Finish the candle quest at Oriel, and hold on to it until Magister. (otoerqotoroyo)" },
-        { nama: { id: "Sejak Christmas Update", en: "Since the Christmas Update" }, id: "Twin Aspect: pukulan kedua Radiance 100% → 50% damage. Shared Light 40% → 25%. Kindled Ring mengurangi biaya Wrath Radiance 5 mana, bukan cooldown-nya. Even Scales: spell pertama sesudah ganti aspect 15% lebih kuat, menggantikan penyembuhan dari Smite. Wrath Condemn cuma menyimpan damage dari pukulan langsung.", en: "Twin Aspect: second Radiance hit 100% → 50% damage. Shared Light 40% → 25%. Kindled Ring makes Wrath Radiance cost 5 less mana instead of cutting its cooldown. Even Scales: your next spell after changing aspect is 15% stronger, replacing the healing from Smite. Wrath Condemn only stores damage from direct hits." },
-      ],
-    },
-    {
-      judul: { id: "Build Bard", en: "Bard build" },
-      ket: {
-        id: "Class support yang masuk 16 Desember. Dari panduan ire7687 di hari yang sama, sebelum Christmas Update.",
-        en: "The support class added on 16 December. From ire7687's guide of the same day, before the Christmas Update.",
-      },
-      baris: [
-        { nama: { id: "Tim", en: "Team" }, id: "Jangan jadi satu-satunya support. Pasangkan dengan Paladin.", en: "Do not be the only support. Pair up with a Paladin." },
-        { nama: { id: "Ras", en: "Race" }, id: "Runemend, lalu Kitsune atau Cerythian.", en: "Runemend, then Kitsune or Cerythian." },
-        { nama: { id: "Stat", en: "Stats" }, id: "Con dan Int seimbang, 1:1.", en: "Con and Int evenly, 1:1." },
-        { nama: { id: "Senjata", en: "Weapon" }, id: "Lute apa pun, lalu Heartwood Ensemble di Hollow.", en: "Any lute, then the Heartwood Ensemble in the Hollow." },
-        { nama: "Armor", id: "Set Hearthsong atau Deepsong, tapi utamakan Glowreed kalau dapat.", en: "Hearthsong or Deepsong set, but go for Glowreed if you can." },
-        { nama: { id: "Aksesori", en: "Accessories" }, id: "Iron Studs atau Veinglass, Deepvein Pendant atau Mother's Fang, dan Toll Stone. Pakai Deepvein Ring dan ganti salah satunya dengan Twinroot Ring. Punggungnya Peanut's Pelt atau Bone Ward.", en: "Iron Studs or Veinglass, Deepvein Pendant or Mother's Fang, and the Toll Stone. Wear Deepvein Rings and swap one for a Twinroot Ring. Peanut's Pelt or Bone Ward on the back." },
-        { nama: { id: "Boon", en: "Boons" }, id: "Semua Legendary dan relic khusus Bard. Sisanya boon max HP, initiative, dan mana.", en: "Every Legendary and relic made for Bard. For the rest, max HP, initiative and mana boons." },
-        { nama: { id: "Urutan skill", en: "Skill order" }, id: "Tidak ada urutan pasti, tapi biasanya Echoing Chord ke penyerang, Iron Sonata ke tank, Protective Echo ke tank dan teman yang belum terlindungi, lalu Fracturing Chorus. Saat ult, pakai Rising Anthem ke penyerang yang punya pukulan besar.", en: "There is no fixed order, but usually Echoing Chord on the attackers, Iron Sonata on the tank, Protective Echo on the tank and anyone still unprotected, then Fracturing Chorus. During your ult, use Rising Anthem on an attacker with a big hit." },
-        { nama: "Heirloom", id: "Tuning Fork, yang pertama.", en: "Tuning Fork, the first one." },
-        { nama: { id: "Sejak Christmas Update", en: "Since the Christmas Update" }, id: "Rising Anthem, Protective Echo, Iron Sonata, dan Echoing Affliction bisa mengenai beberapa target, masing-masing dengan biaya mana penuh.", en: "Rising Anthem, Protective Echo, Iron Sonata and Echoing Affliction can hit several targets, each at the full mana cost." },
-      ],
-    },
-    {
-      judul: { id: "Brawler dan Devourer: yang sudah diketahui", en: "Brawler and Devourer: what we know" },
-      ket: {
-        id: "Tidak satu pun dari 22 build pemain membahas dua class ini, jadi belum ada gear atau pembagian stat yang bisa kami sarankan. Ini yang tertulis di catatan update resmi.",
-        en: "None of the 22 player builds covers these two classes, so there is no gear or stat spread we can recommend yet. This is what the official update notes say.",
-      },
-      baris: [
-        { nama: { id: "Momentum Brawler", en: "Brawler Momentum" }, id: "Sejak 16 Desember, Momentum juga terkumpul dari pukulan yang ditahan efek seperti Ward, misalnya Decoy dan Wayside Ward.", en: "Since 16 December, Momentum also builds from hits stopped by Ward-style effects, such as Decoy and Wayside Ward." },
-        { nama: { id: "Stat Devourer", en: "Devourer stats" }, id: "Strength. Sejak Christmas Update class ini tidak lagi memakai Faith sama sekali.", en: "Strength. Since the Christmas Update the class no longer uses Faith at all." },
-        { nama: { id: "Senjata Devourer", en: "Devourer weapon" }, id: "Hammer. Ada 9 yang bisa didapat, dan Devourer tidak lagi berbagi gear dengan Brawler.", en: "Hammers. There are 9 to get, and Devourer no longer shares the Brawler's gear." },
-        { nama: { id: "Skill Devourer", en: "Devourer skills" }, id: "Serangan dasarnya memberi 2 Witchburn. Great Kindling mengayun sekali untuk tiap stack Witchburn lalu ditutup satu pukulan, dengan cooldown 2 turn. Devour the Flame memulihkan 5% HP yang hilang per stack.", en: "The basic attack applies 2 Witchburn. Great Kindling swings once for each Witchburn stack and finishes with a punch, on a 2-turn cooldown. Devour the Flame heals 5% of your missing health per stack." },
-        { nama: { id: "Jalur Devourer", en: "Devourer paths" }, id: "Inferno untuk damage bertahap, Pyrebreaker untuk burst.", en: "Inferno for damage over time, Pyrebreaker for burst." },
-      ],
-    },
+    warrior,
+    rogue,
+    mistwalker,
+    berserker,
+    paladin,
+    ranger,
+    stormslinger,
+    wizard,
+    soulwarden,
+    priest,
+    bard,
+    brawler,
+    devourer,
     {
       judul: { id: "Ras yang paling sering disarankan", en: "Most recommended races" },
-      ket: { id: "Dihitung dari 22 build yang ditulis sebelum Christmas Update. Beberapa penulis bilang ras tidak terlalu berpengaruh sampai Dread tinggi.", en: "Counted across 22 builds written before the Christmas Update. Several authors say race matters little until high Dread." },
+      ket: { id: "Dihitung dari 22 build yang ditulis sebelum Christmas Update, ditambah saran dari utas yang lebih baru. Beberapa penulis bilang ras tidak terlalu berpengaruh sampai Dread tinggi.", en: "Counted across 22 builds written before the Christmas Update, plus advice from newer threads. Several authors say race matters little until high Dread." },
       baris: [
         { nama: "Kitsune", id: "11 build. Punya skill penyembuh dan pengurang damage, jadi cocok untuk hampir semua class. Tidak cocok untuk Soulwarden. Sejak Christmas Update, Moon Veil menyembuhkan 5% max HP dan tidak bisa diperkuat lagi.", en: "11 builds. It brings a heal and damage reduction, so it suits almost every class. It does not work with Soulwarden. Since the Christmas Update, Moon Veil heals 5% of max health and nothing can boost it anymore." },
-        { nama: "Hellsworn", id: "8 build, terutama untuk class penyerang: Berserker, Ranger, Rogue, dan Stormslinger.", en: "8 builds, mostly for attackers: Berserker, Ranger, Rogue and Stormslinger." },
-        { nama: "Runemend", id: "5 build. Varian Runeborn yang menyembuhkan, dipilih Priest, Paladin, dan Bard.", en: "5 builds. A healing Runeborn variant picked by Priest, Paladin and Bard." },
+        { nama: "Hellsworn", id: "8 build, terutama untuk class penyerang: Berserker, Ranger, Rogue, Stormslinger, dan Warrior.", en: "8 builds, mostly for attackers: Berserker, Ranger, Rogue, Stormslinger and Warrior." },
+        { nama: "Runemend", id: "5 build. Varian Runeborn yang menyembuhkan party 3% max HP dan membuat buff-mu 10% lebih kuat. Dipilih Priest, Paladin, dan Bard.", en: "5 builds. A Runeborn variant that heals the party for 3% of max health and makes your buffs 10% stronger. Picked by Priest, Paladin and Bard." },
         { nama: "Corvin", id: "5 build, untuk Rogue, Ranger, Mistwalker, dan Stormslinger. Varian Goose paling sering disebut.", en: "5 builds, for Rogue, Ranger, Mistwalker and Stormslinger. The Goose variant is named most." },
         { nama: "Cerythian", id: "4 build. Gem-nya mengurangi damage yang diterima, cocok untuk support dan tank.", en: "4 builds. Its gems reduce the damage you take, which suits supports and tanks." },
+        { nama: "Stoneborn, Runeward", id: "Dua pilihan untuk bertahan. Stoneborn menerima 10% damage lebih sedikit, bagus untuk Warrior sampai sekitar level 30. Runeward, varian Runeborn, memberi ward gratis untuk tank di Dread tinggi.", en: "Two defensive picks. Stoneborn takes 10% less damage and suits a Warrior until about level 30. Runeward, a Runeborn variant, gives a free ward to tanks at high Dread." },
+        ...wyrmkin,
       ],
     },
     {
@@ -320,6 +151,9 @@ export default {
         { nama: "Oath of Blood", id: "Oath Shrine, 5 build. Dulu menukar HP dengan mana. Sejak Christmas Update, tiap kill mengembalikan 15% max mana, tapi Focus memberi 25% lebih sedikit.", en: "Oath Shrine, 5 builds. It used to pay health for mana. Since the Christmas Update, kills restore 15% of your max mana, but Focus gives 25% less." },
       ],
     },
+    belanja,
+    boss,
+    subclass,
     {
       judul: { id: "Perubahan angka di Christmas Update", en: "Balance changes in the Christmas Update" },
       ket: { id: "Dari catatan update resminya, untuk yang kena ke semua class. Perubahan khusus satu class ada di bagian build-nya. Angka sebelum panah berlaku sebelum update.", en: "From the official update notes, for changes that affect every class. Changes to a single class are in its build section. The number before the arrow is the old value." },
@@ -329,6 +163,7 @@ export default {
         { nama: "Camp Oath", id: "Giant-Slayer +20% → +12%. Rampart: ward 12% → 6% max HP, block +15% → +8%. Reaper tidak lagi memberi +15% damage saat membunuh. Sun: ward 50% → 20% dari penyembuhan. Gallows mengeksekusi di bawah 20% HP, dulu 30%, dan sesudahnya damage-mu turun 25% selama 2 turn.", en: "Giant-Slayer +20% → +12%. Rampart: ward 12% → 6% of max health, block +15% → +8%. Reaper no longer gives +15% damage on a kill. Sun: ward 50% → 20% of healing. Gallows kills below 20% health, down from 30%, and you deal 25% less damage for 2 turns after." },
         { nama: { id: "Cincin dan relic", en: "Rings and relics" }, id: "Vow Ring per Dread: damage 1% → 0,5%, max HP 0,5% → 0,25%, block 0,5% → 0,25%. Crown of Thorns: 1 → 3 elite kill per stack. Twinroot Ring: sekali per pertarungan, kamu atau teman yang turun di bawah 35% HP mendapat ward 12% max HP.", en: "Vow Ring per Dread: damage 1% → 0.5%, max health 0.5% → 0.25%, block 0.5% → 0.25%. Crown of Thorns: 1 → 3 elite kills per stack. Twinroot Ring: once per fight, you or an ally dropping below 35% health gets a ward worth 12% of max health." },
         { nama: { id: "Bonus set dan Encore", en: "Set bonuses and Encore" }, id: "Bonus set tidak lagi menghitung dua item yang sama, jadi sepasang anting yang sama dihitung satu. Encore tidak lagi terpakai oleh skill yang memang gratis.", en: "Set bonuses no longer count two copies of the same piece, so a matching pair of earrings counts once. Encore is no longer used up on a skill that was already free." },
+        { nama: { id: "Skill tree dan crit", en: "Skill tree and crit" }, id: "Crit chance dari oath, Held Breath, Itchy Finger, dan Fence's Ledger sekarang ikut dihitung ke batas crit. Node Peak tidak lagi memotong cooldown terpanjangmu 1 turn, tapi membuat langkah berikutnya 20% lebih kuat.", en: "Crit chance from oaths, Held Breath, Itchy Finger and Fence's Ledger now counts toward the crit soft cap. The Peak node no longer cuts your longest cooldown by 1 turn, and makes your next move 20% stronger instead." },
         { nama: { id: "Tempat gear didapat", en: "Where gear drops" }, id: "Gua Rootmaw jadi Ironsnout's Mine dengan boss baru, dan Blood Moon Wolf menggantikan Dire Wolf dengan 6 loot baru. Sumber drop yang disebut build lama bisa saja sudah berubah.", en: "Rootmaw's cave became Ironsnout's Mine with a new boss, and the Blood Moon Wolf replaced the Dire Wolf with 6 new pieces of loot. Drop sources named in older builds may have changed." },
         { nama: { id: "Senjata boss", en: "Boss weapons" }, id: "Sejak 23 Desember cukup 1 trophy untuk membuatnya, jadi bisa dibuat saat solo.", en: "Since 23 December they take 1 trophy to craft, so you can make them on a solo run." },
       ],
@@ -374,10 +209,6 @@ export default {
       en: ["Switching Paladin stances", "Click the small sword icon between the HP and Mana bars. Aegis cuts the damage you take by 10% and draws enemy attacks. Zeal adds 20% damage, but you take 10% more. (normalperson2_u)"],
     },
     {
-      id: ["Membuka subclass Devourer", "Menurut Pnut, kamu butuh Brawler level 25, satu run di Dread 25, dan 1.000 Rune. Syarat ini ditulis saat masa tes 1 Desember, jadi bisa saja sudah berubah. Class-nya sendiri dirombak di Christmas Update dan sekarang bergantung pada Strength."],
-      en: ["Unlocking the Devourer subclass", "According to Pnut you need a level 25 Brawler, a Dread 25 run and 1,000 Runes. This was written during the test phase on 1 December, so it may have changed. The class itself was reworked in the Christmas Update and now scales with Strength."],
-    },
-    {
       id: ["Cari teman main", "Pakai Find a Party untuk antre bersama pemain dari server lain. Fitur ini ada sejak 13 Desember, dan pemimpin party bisa menyerahkan posisi host."],
       en: ["Finding a party", "Use Find a Party to queue with players from other servers. It has been in the game since 13 December, and party leaders can hand over host."],
     },
@@ -388,11 +219,27 @@ export default {
   ],
   panduan: {
     ket: {
-      id: "Ditulis pemain di channel builds. Semuanya berbahasa Inggris, dan tautannya baru terbuka kalau kamu sudah bergabung di Discord resminya. Yang bertanggal November ditulis sebelum game rilis, dan semuanya lebih tua dari Christmas Update. Tiga yang terakhir video YouTube.",
-      en: "Written by players in the builds channel. The links only open once you have joined the official Discord. The ones dated November were written before the game launched, and all of them are older than the Christmas Update. The last three are YouTube videos.",
+      id: "Ditulis pemain di channel builds. Semuanya berbahasa Inggris, dan tautannya baru terbuka kalau kamu sudah bergabung di Discord resminya. Yang bertanggal November ditulis sebelum game rilis, dan sebagian lain lebih tua dari Christmas Update (21 Desember). Tiga yang terakhir video YouTube.",
+      en: "Written by players in the builds channel. The links only open once you have joined the official Discord. The ones dated November were written before the game launched, and some of the others are older than the Christmas Update (21 December). The last three are YouTube videos.",
     },
     daftar: [
+      { nama: "Warrior: Whirlwind + Retribution", oleh: "SinonPFS", waktu: "2026-12", url: "https://discord.com/channels/1487106852025270385/1585017820604014662", id: "Warrior untuk Dread tinggi, dengan urutan skill tree bernomor", en: "Warrior for high Dread, with a numbered skill tree order" },
+      { nama: "Warrior Build", oleh: "mewtwo1690", waktu: "2026-12", url: "https://discord.com/channels/1487106852025270385/1583679668077469868", id: "Warrior Whirlwind untuk pemula, solo dan party", en: "Whirlwind Warrior for beginners, solo and in a party" },
+      { nama: "Beginner Mistwalker Guide", oleh: "DevNature", waktu: "2026-12", url: "https://discord.com/channels/1487106852025270385/1584146430459650109", id: "Mistwalker untuk pemula, dengan skill tree lengkap", en: "Mistwalker for beginners, with the full skill tree" },
+      { nama: "Stable Solo Mistwalker", oleh: "ari", waktu: "2026-12", url: "https://discord.com/channels/1487106852025270385/1585571738010394674", id: "Mistwalker solo yang mengutamakan Con, 24 Desember", en: "a solo Mistwalker that puts Con first, 24 December" },
+      { nama: "Mistwalker Build", oleh: "Didi", waktu: "2026-12", url: "https://discord.com/channels/1487106852025270385/1585204218996981885", id: "Mistwalker damage, 23 Desember", en: "a damage Mistwalker, 23 December" },
+      { nama: "Hybrid Stormslinger", oleh: "ire7687", waktu: "2026-12", url: "https://discord.com/channels/1487106852025270385/1584738419454640188", id: "Stormslinger yang mencampur damage fisik dan magic", en: "a Stormslinger that mixes physical and magic damage" },
+      { nama: "Paladin Solo Build", oleh: "SecLiQ", waktu: "2026-12", url: "https://discord.com/channels/1487106852025270385/1586200724310720636", id: "Paladin yang menamatkan Dread 84 sendirian", en: "a Paladin that cleared Dread 84 alone" },
+      { nama: "Paladin Horse Build", oleh: "WeRT_1080", waktu: "2026-12", url: "https://discord.com/channels/1487106852025270385/1584985732987224074", id: "Paladin campuran tank dan damage", en: "a Paladin that mixes tank and damage" },
+      { nama: "Arch Priest", oleh: "Creeper_Boy13th", waktu: "2026-12", url: "https://discord.com/channels/1487106852025270385/1585796320117924001", id: "Priest penyembuh yang juga melemahkan musuh", en: "a healing Priest that also weakens enemies" },
+      { nama: "Tanky Healing Priest", oleh: "0penromee", waktu: "2026-12", url: "https://discord.com/channels/1487106852025270385/1585635128929943623", id: "Priest penyembuh yang lebih tahan lama", en: "a sturdier healing Priest" },
+      { nama: "Paladin Tank", oleh: "Kyluvia", waktu: "2026-12", url: "https://discord.com/channels/1487106852025270385/1582281916361744384", id: "Paladin tank dengan Taunt dan heal", en: "a tank Paladin with Taunt and healing" },
+      { nama: "Solo Brawler vs Ember Eater", oleh: "ashergaming11", waktu: "2026-12", url: "https://discord.com/channels/1487106852025270385/1585910478645891192", id: "cara membuka Devourer tanpa bantuan", en: "how to unlock the Devourer without help" },
+      { nama: "Laced Turkish Kebab Devourer", oleh: "R_ooya1", waktu: "2026-12", url: "https://discord.com/channels/1487106852025270385/1584903222256992348", id: "Devourer versi baru, dengan gambar skill tree tiap jalur", en: "the reworked Devourer, with skill tree pictures for each path" },
+      { nama: "To All Brawler Mains", oleh: "TheYgents", waktu: "2026-12", url: "https://discord.com/channels/1487106852025270385/1585137941179801651", id: "Brawler dengan urutan skill tree bernomor", en: "Brawler with a numbered skill tree order" },
+      { nama: "For the Wanna Be Brawlers", oleh: "ashergaming11", waktu: "2026-12", url: "https://discord.com/channels/1487106852025270385/1584852062791802880", id: "Brawler untuk pemula, sampai membuka Devourer", en: "Brawler for beginners, up to unlocking the Devourer" },
       { nama: "Ranger/Archer 103", oleh: "Neqris", waktu: "2026-12", url: "https://discord.com/channels/1487106852025270385/1583378400507334756", id: "panduan Ranger paling lengkap, dari level awal sampai gear akhir", en: "the most complete Ranger guide, from early levels to end-game gear" },
+      { nama: "Archer/Ranger", oleh: "Ymer2", waktu: "2026-11", url: "https://discord.com/channels/1487106852025270385/1575292470353461340", id: "utas Ranger terbesar, tempat pemain Dread 84 menjawab pertanyaan", en: "the largest Ranger thread, where Dread 84 players answer questions" },
       { nama: "General Paladin Guide", oleh: "normalperson2_u", waktu: "2026-12", url: "https://discord.com/channels/1487106852025270385/1582302998766424145", id: "Paladin tank dan DPS, dengan boon dan gear tiap zone", en: "tank and DPS Paladin, with boons and gear for each zone" },
       { nama: "Stormslinger Sustain DPS", oleh: "BootTheSnoot", waktu: "2026-12", url: "https://discord.com/channels/1487106852025270385/1583196883067867157", id: "Stormslinger yang tahan lama, ditulis sesudah patch 16 Desember", en: "a durable Stormslinger, written after the 16 December patch" },
       { nama: "Solo Mistwalker", oleh: "SlumpedGod", waktu: "2026-12", url: "https://discord.com/channels/1487106852025270385/1582939343775993966", id: "Mistwalker solo dengan block dan dodge tinggi", en: "solo Mistwalker built around block and dodge" },
@@ -405,8 +252,10 @@ export default {
       { nama: "Party Berserker", oleh: "M4NRR", waktu: "2026-12", url: "https://discord.com/channels/1487106852025270385/1583114300011053056", id: "Berserker semua Str yang bergantung pada Priest", en: "an all-Str Berserker that relies on a Priest" },
       { nama: "Rogue guide", oleh: "Aleccx07", waktu: "2026-11", url: "https://discord.com/channels/1487106852025270385/1576292783906619472", id: "Rogue crit, dengan gear dari Forest sampai Hollow", en: "crit Rogue with gear from the Forest to the Hollow" },
       { nama: "DPS Mage", oleh: "Momo", waktu: "2026-11", url: "https://discord.com/channels/1487106852025270385/1575927808448794876", id: "Wizard untuk party yang berpusat pada damage-nya", en: "Wizard for a party built around its damage" },
-      { nama: "Floodgate and Coiled Knives", oleh: { id: "pemain di Discord resminya", en: "a player on the official Discord" }, waktu: "2026-11", url: "https://discord.com/channels/1487106852025270385/1576041387282141224", id: "dua build Rogue dengan urutan boon", en: "two Rogue builds with a boon order" },
+      { nama: "Floodgate and Coiled Knives", oleh: "zutokaka", waktu: "2026-11", url: "https://discord.com/channels/1487106852025270385/1576041387282141224", id: "dua build Rogue dengan urutan boon", en: "two Rogue builds with a boon order" },
       { nama: "Paladin Guide", oleh: "Jane Paladin", waktu: "2026-11", url: "https://discord.com/channels/1487106852025270385/1575300836245115045", id: "Paladin tank dan DPS, dengan pilihan stat untuk tiap peran", en: "tank and DPS Paladin with a stat spread for each role" },
+      { nama: "Solo Paladin Build (DPS)", oleh: "BenjaminLaugt", waktu: "2026-11", url: "https://discord.com/channels/1487106852025270385/1576367969099845662", id: "Paladin DPS solo, masih diperbarui sesudah Christmas Update", en: "solo DPS Paladin, still updated after the Christmas Update" },
+      { nama: "Health Stormslinger", oleh: "RyoshiSama", waktu: "2026-11", url: "https://discord.com/channels/1487106852025270385/1576468854744285436", id: "Stormslinger yang bertahan lewat lifesteal, obrolannya terus diperbarui", en: "a Stormslinger that survives through lifesteal, still being updated in the chat" },
       { nama: "Phys DPS Stormslinger", oleh: "ire7687", waktu: "2026-11", url: "https://discord.com/channels/1487106852025270385/1575274249998827551", id: "Stormslinger fisik, dengan urutan skill dan tanpa Encore", en: "physical Stormslinger, with skill orders for runs with and without Encore" },
       { nama: "How to get Mistwalker", oleh: "Lomein", waktu: "2026-12", url: "https://www.youtube.com/watch?v=qygtLmmO5O4", id: "video cara membuka Mistwalker", en: "video on how to unlock Mistwalker" },
       { nama: "How to get Stormslinger", oleh: "Lomein", waktu: "2026-12", url: "https://www.youtube.com/watch?v=3rBX5zVbAbA", id: "video cara membuka Stormslinger", en: "video on how to unlock Stormslinger" },
