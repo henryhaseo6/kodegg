@@ -51,7 +51,7 @@ export default {
   },
   gambarMilik: "Chill Shark",
   gambarAsal: t("dari halaman, badge, dan event resminya di Roblox", "comes from its official Roblox page, badges and events"),
-  diperbarui: "2026-12-25T13:28:00Z",
+  diperbarui: "2026-12-26T05:23:00Z",
   ringkas: t(
     "Fish for Secret Animals adalah game memancing di Roblox dari Chill Shark, yang dulu bernama Catch Rare Fish. Latih Power di pull-up bar supaya lemparanmu makin jauh, tangkap Sea Beast, lalu taruh di pen supaya menghasilkan Cash tiap detik. Kode memberi umpan langka seperti Rainbow Worms dan Jackpot Bait.",
     "Fish for Secret Animals is a Roblox fishing game by Chill Shark, formerly called Catch Rare Fish. Train Power on the pull-up bar to cast further, catch Sea Beasts, and keep them in your pen to earn Cash every second. Codes give rare bait such as Rainbow Worms and Jackpot Bait.",
@@ -59,8 +59,8 @@ export default {
   mendatang: [
     {
       sampai: "2026-12-27T15:00:48Z",
-      id: ["CHRISTMAS ADMIN ABUSE, mulai 26 Desember pukul 22.00 WIB", "Itu jadwal event resminya di Roblox, dan berlangsung sehari penuh. Isinya belum diumumkan."],
-      en: ["CHRISTMAS ADMIN ABUSE, from 26 December at 15:00 UTC", "That is the time of the official Roblox event, which runs for a full day. The developer has not said what is in it."],
+      id: ["CHRISTMAS ADMIN ABUSE, mulai 26 Desember pukul 22.00 WIB", "Itu jadwal event resminya di Roblox, dan berlangsung sehari penuh. Di Discord, developer juga menjanjikan update besar di hari yang sama, tapi isinya belum diumumkan. 4X Weekend sudah berjalan. Developer tidak menulis apa yang dikali 4."],
+      en: ["CHRISTMAS ADMIN ABUSE, from 26 December at 15:00 UTC", "That is the time of the official Roblox event, which runs for a full day. On Discord, the developer also promised a major update for the same day, but has not said what is in it. The 4X Weekend is already live. The developer did not say what is multiplied by 4."],
     },
   ],
   ejaan: [
