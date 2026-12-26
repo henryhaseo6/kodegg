@@ -19,7 +19,7 @@ import { loadFeed } from "./feed.mjs";
 import { kodeDeskripsiPerGame, loadRobloxCatalog, loadRobloxHome, loadRobloxGenreHubs } from "./roblox.mjs";
 import { genreHubPath } from "./robloxGenres.mjs";
 import { PAGE_KEYS, langPaths } from "./routes.mjs";
-import { menurutSoal, subGame, punyaHalaman, riwayatGame, subPaths } from "./halaman-game.mjs";
+import { kelasGame, kelasPaths, menurutSoal, subGame, punyaHalaman, riwayatGame, subPaths } from "./halaman-game.mjs";
 import { catatanGame } from "./catatan.mjs";
 import { semuaUpdateGame } from "./update-resmi.mjs";
 
@@ -128,9 +128,10 @@ export async function isiSitemap() {
   const berhalaman = [...gameEntries.map((g) => [g.id, `game/${g.slug}`]), ...robloxGames.filter((g) => g.indexable).map((g) => [g.id, `roblox/${g.slug}`])].filter(([id]) => punyaHalaman(id));
   for (const [id, dasar] of berhalaman) {
     const c = catatanGame(id), tulis = catatanUbahMs(c), update = Date.parse((await riwayatGame(id))[0]?.waktu ?? "") || 0;
-    const { update: riwayat, event, hero, karakter, ...isi } = c;
-    const sidik = { update: sidikIsi([riwayat, await semuaUpdateGame(id), c.mendatang]), panduan: sidikIsi([isi]), event: sidikIsi([event, menurutSoal(c.angka, "event")]), hero: sidikIsi([hero]), karakter: sidikIsi([karakter]) };
+    const { update: riwayat, event, hero, karakter, ...isi } = c, kelas = kelasGame(c); // halaman per class punya sidiknya sendiri
+    const sidik = { update: sidikIsi([riwayat, await semuaUpdateGame(id), c.mendatang]), panduan: sidikIsi([{ ...isi, ...(kelas.length ? { angka: c.angka.map((a) => (kelas.includes(a) ? a.kelas : a)) } : {}) }]), event: sidikIsi([event, menurutSoal(c.angka, "event")]), hero: sidikIsi([hero]), karakter: sidikIsi([karakter]) };
     for (const key of subGame(id)) panduan.push({ paths: subPaths(dasar, key), lastmod: hariDari(key === "update" ? Math.max(tulis, update) : tulis, build), sidik: sidik[key] });
+    for (const a of kelas) panduan.push({ paths: kelasPaths(dasar, a.kelas.slug), lastmod: hariDari(tulis, build), sidik: sidikIsi([a]) });
   }
 
   return { halaman, game, roblox, genre, panduan };

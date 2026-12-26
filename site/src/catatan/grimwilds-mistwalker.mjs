@@ -31,8 +31,8 @@ export const mistwalker = {
     },
     {
       nama: t("Jalur untuk pemula", "Path for beginners"),
-      id: "Ikuti urutan ini kalau class-nya baru kamu buka. Penjelasan tiap langkah ada di baris-baris berikutnya.",
-      en: "Follow this order if you have only just unlocked the class. Each step is explained in the rows further down.",
+      id: "Ikuti urutan ini kalau class-nya baru kamu buka. Penjelasan tiap langkah ada di bagian-bagian berikutnya.",
+      en: "Follow this order if you have only just unlocked the class. Each step is explained in the sections further down.",
       langkah: {
         id: [
           "Sampai level 16 atau 17, main di party atau bawa mercenary Priest dengan peran support dan jalur healing. Ia bergerak sendiri, dan klik tengah pada musuh menandai targetnya.",
@@ -625,8 +625,8 @@ export const mistwalker = {
     },
     {
       nama: t("Membuka Mistwalker", "Unlocking Mistwalker"),
-      id: "Kamu butuh Rogue level 25. Tidak ada utas yang menulis langkahnya lengkap, tapi daftar panduan di halaman ini punya video langkah demi langkah. Tips pemain untuk ujian di labirinnya:",
-      en: "You need a level 25 Rogue. No thread writes the steps out in full, but the guide list on this page has a step-by-step video. Tips from players for the trial in the maze:",
+      id: "Kamu butuh Rogue level 25. Tidak ada utas yang menulis langkahnya lengkap, tapi daftar panduan pemain di bawah punya video langkah demi langkah. Tips pemain untuk ujian di labirinnya:",
+      en: "You need a level 25 Rogue. No thread writes the steps out in full, but the list of player guides below has a step-by-step video. Tips from players for the trial in the maze:",
       butir: {
         id: [
           "Kalau ada beberapa jalan di pintu masuk, jangan ikuti yang terang dulu. Tuasnya biasanya ada di jalan lain.",

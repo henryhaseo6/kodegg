@@ -111,8 +111,8 @@ export const soulwarden = {
     },
     {
       nama: t("Urutan skill dengan ult", "Skill order with the ult"),
-      id: "Pembuka seorang pemain untuk pertarungan besar, dengan ult di turn 2: 51 mana tidak cukup untuk Ghastly Armament dan Grave Union sekaligus. Kalau kamu mau ult di turn 1, lewati langkah 2 dan pakai Ghastly Armament tepat sesudah ult, seperti sailzers. Urutan sesudahnya ada di baris berikut.",
-      en: "One player's opener for big fights, with the ult on turn 2: 51 mana is not enough for both Ghastly Armament and Grave Union. If you want the ult on turn 1, skip step 2 and use Ghastly Armament right after the ult, as sailzers does. What to do after it is in the next row.",
+      id: "Pembuka seorang pemain untuk pertarungan besar, dengan ult di turn 2: 51 mana tidak cukup untuk Ghastly Armament dan Grave Union sekaligus. Kalau kamu mau ult di turn 1, lewati langkah 2 dan pakai Ghastly Armament tepat sesudah ult, seperti sailzers. Urutan sesudahnya ada di bagian berikutnya.",
+      en: "One player's opener for big fights, with the ult on turn 2: 51 mana is not enough for both Ghastly Armament and Grave Union. If you want the ult on turn 1, skip step 2 and use Ghastly Armament right after the ult, as sailzers does. What to do after it is in the next section.",
       langkah: {
         id: ["Minum mana tonic (tidak memakan turn kalau punya Oath of Apothecary).", "Ghastly Armament ke musuh dengan HP paling banyak.", "Grave Union, pilih Pale Reaper.", "Empower. Dilewati kalau segel Dread 60 sudah terbuka, karena Reaper langsung Empowered.", "Soul Imbue ke dirimu.", "Invoke."],
         en: ["Drink a mana tonic (it costs no turn if you hold the Oath of Apothecary).", "Ghastly Armament on the enemy with the most health.", "Grave Union, pick the Pale Reaper.", "Empower. Skip this once the Dread 60 seal is broken, because the Reaper then arrives Empowered.", "Soul Imbue on yourself.", "Invoke."],
@@ -303,8 +303,8 @@ export const soulwarden = {
     { nama: "Solo", id: "Di awal, keberhasilannya bergantung pada Restless Return dan Catch Your Breath. Simpan mana potion untuk boss. Mulai sekitar Dread 45-50 kamu butuh Two Graves dan Con yang banyak. Penulis panduannya nyaman sampai Dread 60, dan pernah menamatkan 70 dan 80.", en: "Early on, success depends on Restless Return and Catch Your Breath. Save mana potions for bosses. From about Dread 45 to 50 you need Two Graves and plenty of Con. The guide's author is comfortable up to Dread 60, and has cleared 70 and 80." },
     {
       nama: t("Tips boss", "Boss tips"),
-      id: "Yang khusus untuk Soulwarden. Tips umum tiap boss ada di bagian lain halaman ini.",
-      en: "Specific to the Soulwarden. General tips for each boss are elsewhere on this page.",
+      id: "Yang khusus untuk Soulwarden. Tips umum tiap boss ada di panduan utama.",
+      en: "Specific to the Soulwarden. General tips for each boss are in the main guide.",
       butir: {
         id: [
           "Di Dread tinggi, boss memasang Dread Ward di kisaran 66% dan 33% HP yang menghapus semua chain. Bangun lagi dengan Invoke Heavy Bow, Ghastly Armament, lalu Soul Imbue.",

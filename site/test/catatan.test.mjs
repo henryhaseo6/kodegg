@@ -202,12 +202,14 @@ test("Grimwilds: angka di Panduan sama di dua bahasa, termasuk perubahan Christm
   assert.match(baris("Boons worth taking", "Oath of Blood").en, /restore 15%/);
   assert.equal(c.update[0].kode[0], "25KLIKES", "entri tulisan terakhir sebelum Christmas Update, yang diringkas otomatis");
   // Satu bagian build per class, dan tiap build bilang apa yang berubah sesudah ditulis.
-  const build = c.angka.filter((t) => / build\b/.test(t.judul.en) && !/^Most/.test(t.judul.en));
+  const build = c.angka.filter((t) => t.soal === "kelas");
   assert.deepEqual(build.map((t) => t.judul.en.split(" build")[0]), ["Warrior", "Rogue", "Mistwalker", "Berserker", "Paladin", "Ranger", "Stormslinger", "Wizard", "Soulwarden", "Priest", "Bard", "Brawler", "Devourer"]);
   for (const t of build) assert.deepEqual(t.baris.filter((b) => b.nama.en === "Since the Christmas Update" || b.nama.en === "Race").length, 2, t.judul.en);
   assert.match(baris("Stormslinger build", "Since the Christmas Update").en, /half mana/);
-  const stat = c.angka.find((t) => t.judul.en === "Recommended stats for each class").baris.map((b) => b.nama);
-  assert.deepEqual(stat, build.map((t) => t.judul.en.split(" build")[0]), "ringkasan stat memuat class yang sama");
+  const stat = c.angka.find((t) => t.judul.en === "Recommended stats for each class").baris;
+  assert.deepEqual(stat.map((b) => b.nama), build.map((t) => t.kelas.nama), "ringkasan stat memuat class yang sama");
+  assert.deepEqual(stat.map((b) => b.kelas), build.map((t) => t.kelas.slug));
+  assert.deepEqual(build.map((t) => t.kelas.asal && `${t.kelas.nama} (${t.kelas.asal})`).filter(Boolean).sort(), c.angka.find((t) => t.judul.en === "How to unlock the subclasses").baris.map((b) => b.nama).sort(), "tiap subclass punya cara membukanya");
 });
 
 test("Butir, langkah, dan gambar di Panduan: lengkap di dua bahasa, dan filenya sesuai ukuran yang ditulis", async () => {

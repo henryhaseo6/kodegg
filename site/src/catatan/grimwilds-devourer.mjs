@@ -51,12 +51,12 @@ export const devourer = {
       butir: {
         id: [
           "Tanpa keystone: node Great Kindling di kanan, ditambah beberapa node bakar dan crit di kiri. Great Kindling jadi damage utama, dan Witchburn tetap mengurus gerombolan. Paling aman untuk naik level dan solo.",
-          "Pyrebreaker dengan keystone Pyre Surge: ayunan Great Kindling lebih keras, tapi Witchburn tidak lagi memberi damage. Pro dan kontranya ada di baris berikutnya.",
+          "Pyrebreaker dengan keystone Pyre Surge: ayunan Great Kindling lebih keras, tapi Witchburn tidak lagi memberi damage. Pro dan kontranya ada di bagian berikutnya.",
           "Inferno dengan keystone Plaguefire: damage bertahap untuk gerombolan. Kata R_ooya1, versi penuhnya butuh Oath VII. Sebelum itu, mainkan campurannya tanpa keystone.",
         ],
         en: [
           "No keystone: the Great Kindling nodes on the right, plus a few burn and crit nodes on the left. Great Kindling is your main damage, and Witchburn still handles groups. The safest way to level and to play solo.",
-          "Pyrebreaker with the Pyre Surge keystone: Great Kindling's swings hit harder, but Witchburn no longer deals damage. The next row has the arguments for and against.",
+          "Pyrebreaker with the Pyre Surge keystone: Great Kindling's swings hit harder, but Witchburn no longer deals damage. The next section has the arguments for and against.",
           "Inferno with the Plaguefire keystone: damage over time for groups. R_ooya1 says the full version needs Oath VII. Before that, play the mix without a keystone.",
         ],
       },

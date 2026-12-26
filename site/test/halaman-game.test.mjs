@@ -1,7 +1,7 @@
 // Halaman Update & Panduan per game (src/lib/halaman-game.mjs).
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { MIN_UPDATE, SUB, cukupUpdate, SUB_KEYS, gabungRiwayat, gameBerhalaman, isiPanduan, jangkar, kelompokEvent, menurutSoal, subDariSlug, subGame, subPaths } from "../src/lib/halaman-game.mjs";
+import { MIN_UPDATE, SUB, cukupUpdate, SUB_KEYS, gabungRiwayat, gameBerhalaman, isiKelas, isiPanduan, jangkar, JANGKAR_KELAS, kelasGame, kelasPaths, kelompokEvent, menurutSoal, subDariSlug, subGame, subPaths } from "../src/lib/halaman-game.mjs";
 import { catatanGame, semuaCatatan } from "../src/lib/catatan.mjs";
 
 const NOW = Date.parse("2026-12-19T12:00:00Z");
@@ -44,7 +44,7 @@ test("pembagian catatan: tiap bagian tepat di satu halaman", () => {
   const x = [{ a: 1 }, { a: 2, soal: "kode" }, { a: 3, soal: "update" }];
   assert.deepEqual(["panduan", "kode", "update"].map((s) => menurutSoal(x, s).map((y) => y.a)), [[1], [2], [3]]);
   assert.deepEqual(menurutSoal(undefined, "kode"), []);
-  for (const [id, c] of semuaCatatan()) for (const b of [c.angka ?? [], c.lain].flat()) assert.ok(["panduan", "kode", "update", ...(c.hero ? ["hero"] : []), ...(c.event ? ["event"] : [])].includes(b.soal ?? "panduan"), id);
+  for (const [id, c] of semuaCatatan()) for (const b of [c.angka ?? [], c.lain].flat()) assert.ok(["panduan", "kode", "update", ...(c.hero ? ["hero"] : []), ...(c.event ? ["event"] : []), ...(c.kelas ? ["kelas"] : [])].includes(b.soal ?? "panduan"), id);
 });
 
 test("halaman hanya untuk game yang bahannya cukup, dan isinya lengkap dua bahasa", () => {
@@ -113,4 +113,38 @@ for (const id of ["wos", "kingshot"]) test(`halaman Event ${id}: semua bagian ma
   // Potret hero di tabel rasio & Bear Hunt memang ada berkasnya.
   const { existsSync } = await import("node:fs");
   for (const x of [...c.tabel, ...bagian.flatMap((a) => a.tabel ?? [])].filter((y) => y.ikon)) for (const r of x.data) for (const i of x.ikon.kolom) for (const h of r[i].split(", ")) assert.ok(existsSync(new URL(`../public${x.ikon.url(h)}`, import.meta.url)), h);
+});
+
+test("halaman per class: alamat, judul, ringkasan, kartu, dan tautan antarhalamannya lengkap", async () => {
+  const { existsSync } = await import("node:fs"), { loadRobloxCatalog } = await import("../src/lib/roblox.mjs");
+  assert.deepEqual(kelasPaths("roblox/x", "warrior"), { id: "/id/roblox/x/panduan/warrior/", en: "/en/roblox/x/guide/warrior/" });
+  const berkelas = semuaCatatan().filter(([, c]) => kelasGame(c).length), roblox = new Set((await loadRobloxCatalog()).map((g) => g.id));
+  assert.ok(berkelas.some(([id]) => id === "grimwilds"));
+  for (const [id, c] of berkelas) {
+    assert.ok(c.halaman && roblox.has(id), `${id}: rute halaman class baru ada untuk game Roblox yang punya halaman Panduan`);
+    const semua = kelasGame(c), slug = new Set(semua.map((a) => a.kelas.slug)), nama = new Set(semua.map((a) => a.kelas.nama));
+    assert.equal(slug.size, semua.length, `${id}: alamat kembar`);
+    // Kartu di Panduan memakai penanda lama build-nya, jadi tautan #warrior-build yang sudah beredar tetap sampai.
+    const j = [...isiPanduan(c, "id").map((x) => x.j), ...semua.map((a) => jangkar(a.judul.en))];
+    assert.equal(new Set(j).size, j.length, `${id}: penanda kembar`);
+    assert.equal(isiPanduan(c, "en")[0].j, JANGKAR_KELAS);
+    for (const a of semua) {
+      const k = a.kelas, di = `${id} ${k.slug}`;
+      assert.match(k.slug, /^[a-z0-9-]+$/);
+      assert.ok(a.baris.length >= 10, `${di}: cuma ${a.baris.length} bagian`);
+      assert.ok(existsSync(new URL("../public" + k.gambar, import.meta.url)), k.gambar);
+      assert.ok(!k.asal || nama.has(k.asal), di);
+      for (const l of ["id", "en"]) {
+        assert.ok(k.ringkas[l].length <= 125, `${di} ${l}: ${k.ringkas[l].length} huruf`); // meta description bersama tanggalnya
+        assert.ok(k.kartu[l].length <= 65, `${di} ${l}: ${k.kartu[l].length} huruf`);
+        for (const x of [k.topik, k.solo, k.party, k.ras, k.heirloom]) assert.ok(x[l].trim(), di);
+      }
+      assert.deepEqual(isiKelas(a, "id").map((x) => x.j), isiKelas(a, "en").map((x) => x.j), di);
+      assert.ok(isiKelas(a, "en").every((x) => !["isi-halaman", "player-guides", "main"].includes(x.j)), di);
+    }
+    const rujuk = [...c.angka.flatMap((a) => a.baris.map((b) => b.kelas)), ...(c.panduan?.daftar ?? []).flatMap((p) => p.kelas ?? [])].filter(Boolean);
+    for (const x of rujuk) assert.ok(slug.has(x), `${id}: tautan ke class ${x}`);
+  }
+  // Nama baris yang sama tetap dapat penanda berbeda.
+  assert.deepEqual(isiKelas({ baris: [{ nama: "Solo" }, { nama: { id: "Sendiri", en: "Solo" } }] }, "id").map((x) => [x.j, x.h]), [["solo", "Solo"], ["solo-2", "Sendiri"]]);
 });

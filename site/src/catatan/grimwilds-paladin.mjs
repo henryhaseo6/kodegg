@@ -19,8 +19,8 @@ export const paladin = {
     },
     {
       nama: t("Membuka class ini", "Unlocking the class"),
-      id: "Quest-nya dijalankan sebagai Priest, dalam satu run di Dread 25 ke atas. Cara membeli quest-nya ada di bagian \"Cara membuka subclass\".",
-      en: "You do the quest as a Priest, in a single run at Dread 25 or higher. How to buy the quest is in the section \"How to unlock the subclasses\".",
+      id: "Quest-nya dijalankan sebagai Priest, dalam satu run di Dread 25 ke atas. Cara membeli quest-nya ada di panduan utama, bagian \"Cara membuka subclass\".",
+      en: "You do the quest as a Priest, in a single run at Dread 25 or higher. How to buy the quest is in the main guide, under \"How to unlock the subclasses\".",
       langkah: {
         id: [
           "Beri total 500 heal.",
@@ -399,8 +399,8 @@ export const paladin = {
     },
     {
       nama: "Solo",
-      id: "Paladin salah satu class solo terkuat. Sesudah update ada dua layar hasil solo di Dread 60. Dua pemain bilang sudah solo Dread 70, tanpa gambar, dan build lengkap di balik tamat solo Dread 84 dibagikan 26 Desember (lihat baris berikutnya).",
-      en: "Paladin is one of the strongest solo classes. Since the update there are two result screens of solo Dread 60. Two players say they soloed Dread 70, without a picture, and the full build behind a solo Dread 84 clear was shared on 26 December (see the next row).",
+      id: "Paladin salah satu class solo terkuat. Sesudah update ada dua layar hasil solo di Dread 60. Dua pemain bilang sudah solo Dread 70, tanpa gambar, dan build lengkap di balik tamat solo Dread 84 dibagikan 26 Desember (lihat bagian berikutnya).",
+      en: "Paladin is one of the strongest solo classes. Since the update there are two result screens of solo Dread 60. Two players say they soloed Dread 70, without a picture, and the full build behind a solo Dread 84 clear was shared on 26 December (see the next section).",
       butir: {
         id: [
           "Sebelum level 6 main hati-hati dan sering Guard. Sesudah itu, Consecrate dengan Blazing Sigil jadi sumber heal utamamu.",

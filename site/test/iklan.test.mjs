@@ -8,7 +8,7 @@ const berkas = readdirSync(SRC, { recursive: true }).filter((f) => f.endsWith(".
 const tag = (nama) => berkas.flatMap((f) => [...readFileSync(new URL(f.split("/").map(encodeURIComponent).join("/"), SRC), "utf8")
   .matchAll(new RegExp(`<${nama}\\s[^]*?(?<!=)>`, "g"))].map(([isi]) => ({ f, iklan: /\siklan(?:=\{([^}]*)\})?(?=[\s/>])/.exec(isi) })));
 
-const BOLEH = { "pages/[lang]/index.astro": "", "components/HomePage.astro": "", "components/HalamanGame.astro": "", "pages/[lang]/roblox/[game].astro": "iklan", "pages/[lang]/game/[game].astro": "!!catatan" };
+const BOLEH = { "pages/[lang]/index.astro": "", "components/HomePage.astro": "", "components/HalamanGame.astro": "", "components/HalamanKelas.astro": "", "pages/[lang]/roblox/[game].astro": "iklan", "pages/[lang]/game/[game].astro": "!!catatan" };
 
 test("hanya beranda dan halaman game bercatatan yang meminta kode iklan", () => {
   const semua = [...tag("Base"), ...tag("AdSlot")];

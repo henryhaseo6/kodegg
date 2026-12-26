@@ -67,14 +67,14 @@ export const stormslinger = {
       butir: {
         id: [
           "Physical: total damage paling tinggi dan paling disarankan untuk solo. Puncaknya baru terasa sesudah skill tree-nya penuh.",
-          "Hybrid (Str dan Int, tanpa keystone): Live Wire dan Arc Round ikut memukul keras, jadi damage-nya lebih merata. Paling kuat di party, waktu musuh menyerang banyak orang. Build lengkapnya ada di baris Hybrid di bawah.",
+          "Hybrid (Str dan Int, tanpa keystone): Live Wire dan Arc Round ikut memukul keras, jadi damage-nya lebih merata. Paling kuat di party, waktu musuh menyerang banyak orang. Build lengkapnya ada di bagian Hybrid di bawah.",
           "Health: Str semua, HP dari gear dan boon, lalu bertahan lewat lifesteal. Dipakai penulisnya untuk run yang lebih aman.",
           "Kapan pindah ke hybrid masih diperdebatkan. Yang mencobanya di level 17 merasa lemah dan baru puas di level 31. Yang lain bilang awal permainannya justru mudah, karena Arc Round terbuka cepat.",
           "Magic penuh jarang berhasil. Satu pemain memakainya di Dread 60 bersama tim, tapi BootTheSnoot menyebutnya tidak efisien dan menyarankan berhenti di hybrid.",
         ],
         en: [
           "Physical: the highest total damage and the usual advice for solo. It only peaks once the skill tree is full.",
-          "Hybrid (Str and Int, no keystone): Live Wire and Arc Round hit hard as well, so the damage is spread more evenly. Strongest in a party, when enemies attack many people. The full build is in the Hybrid rows below.",
+          "Hybrid (Str and Int, no keystone): Live Wire and Arc Round hit hard as well, so the damage is spread more evenly. Strongest in a party, when enemies attack many people. The full build is in the Hybrid sections below.",
           "Health: all Str, with health from gear and boons, staying alive through lifesteal. Its author uses it for safer runs.",
           "When to move to hybrid is still debated. A player who tried it at level 17 found it weak and was only happy at level 31. Others say the early game is easy, because Arc Round opens so soon.",
           "Full magic rarely works out. One player runs it at Dread 60 with a team, but BootTheSnoot calls it inefficient and says to stop at hybrid.",
@@ -83,8 +83,8 @@ export const stormslinger = {
     },
     {
       nama: t("Urutan skill tree", "Skill tree order"),
-      id: "Urutan untuk physical dan health. Dua-duanya mulai dari cabang Hammer di kiri, lalu node besar dulu dan node kecil belakangan. Urutan hybrid ada di barisnya sendiri.",
-      en: "The orders for physical and health. Both start with the Hammer branch on the left, then take the big nodes first and the small ones later. Hybrid has its own row.",
+      id: "Urutan untuk physical dan health. Dua-duanya mulai dari cabang Hammer di kiri, lalu node besar dulu dan node kecil belakangan. Urutan hybrid ada di bagiannya sendiri.",
+      en: "The orders for physical and health. Both start with the Hammer branch on the left, then take the big nodes first and the small ones later. Hybrid has its own section.",
       butir: {
         id: [
           "Physical (gambar pertama, nomor 1 sampai 11): Hammer sampai ujung, cabang Arc di kanan sampai node besar pertamanya, Cylinder, keystone Cold Iron, Tempest, sisa Arc, lalu Quickdraw. Untuk solo, penulisnya tidak memakai Grounded, Tempo, atau Wayfarer.",
@@ -116,20 +116,20 @@ export const stormslinger = {
           "Revenant: kebangkitannya jarang terpakai kalau kamu punya Priest yang bagus.",
           "Jadescale Wyrmkin: dodge untuk seluruh party, dan Dragon's Breath membuat teman berikutnya langsung dapat giliran. Seorang pemain bilang run solo jadi jauh lebih mudah.",
           "Stormscale Wyrmkin tidak cocok: efek Shocked-nya sudah kamu punya dari Arc Round.",
-          "Cinderscale masih ada di daftar BootTheSnoot, tapi bonus damage tetap Wyrmkin sudah dihapus di Christmas Update. Efek barunya ada di bagian ras.",
+          "Cinderscale masih ada di daftar BootTheSnoot, tapi bonus damage tetap Wyrmkin sudah dihapus di Christmas Update. Efek barunya ada di panduan utama, bagian ras.",
         ],
         en: [
           "Revenant: its revive is rarely used when you have a good Priest.",
           "Jadescale Wyrmkin: dodge for the whole party, and Dragon's Breath gives the next ally a turn right away. One player says it makes solo runs much easier.",
           "Stormscale Wyrmkin is a poor fit: you already apply its Shocked effect with Arc Round.",
-          "Cinderscale is still on BootTheSnoot's list, but Wyrmkin lost its flat damage bonus in the Christmas Update. The race section explains what it does now.",
+          "Cinderscale is still on BootTheSnoot's list, but Wyrmkin lost its flat damage bonus in the Christmas Update. The race section of the main guide explains what it does now.",
         ],
       },
     },
     {
       nama: t("Stat", "Stats"),
-      id: "Untuk physical dan health, tujuan akhirnya sama: cukup Con supaya tidak mati, sisanya Str. Yang berbeda cuma mana yang diisi duluan. Stat hybrid ada di barisnya sendiri.",
-      en: "For physical and health the end point is the same: enough Con to stay alive, the rest into Str. Players only differ on which comes first. Hybrid stats have their own row.",
+      id: "Untuk physical dan health, tujuan akhirnya sama: cukup Con supaya tidak mati, sisanya Str. Yang berbeda cuma mana yang diisi duluan. Stat hybrid ada di bagiannya sendiri.",
+      en: "For physical and health the end point is the same: enough Con to stay alive, the rest into Str. Players only differ on which comes first. Hybrid stats have their own section.",
       butir: {
         id: [
           "Physical, urutan ire7687 (disunting 22 Desember): 10 Dex, lalu 2 Con untuk setiap 1 Str sampai 18-20 Con, sesudah itu semuanya ke Str. Aman untuk pemula, karena zone pertama yang paling sering membunuh.",
@@ -172,8 +172,8 @@ export const stormslinger = {
     },
     {
       nama: t("Boon", "Boons"),
-      id: "Di antara kartu boon di toko Rune, beli Twin Fates dan Taproot lebih dulu. Boon khusus hybrid ada di barisnya sendiri.",
-      en: "Of the boon cards in the Rune shop, buy Twin Fates and Taproot first. Boons for hybrid have their own row.",
+      id: "Di antara kartu boon di toko Rune, beli Twin Fates dan Taproot lebih dulu. Boon khusus hybrid ada di bagiannya sendiri.",
+      en: "Of the boon cards in the Rune shop, buy Twin Fates and Taproot first. Boons for hybrid have their own section.",
       butir: {
         id: [
           "Legendary: Twin Fates seawal mungkin. Encore kalau muncul. Relentless memberi 6% damage lebih tiap turn berturut-turut ke target yang sama, sampai 30%.",
@@ -532,8 +532,8 @@ export const stormslinger = {
     { nama: t("Kelemahan yang perlu diingat", "Weak spots to remember"), id: "Tidak ada skill yang bisa menarget musuh Shrouded, cuma counter Live Wire yang mengenainya. Pukulan pertama tiap turn dari musuh dengan Tithing mengambil satu buff atau 6 mana, dan semuanya kembali kalau musuh itu mati. Lintah menghabiskan lifesteal-mu. Hindari keduanya di awal. Waktu melawan boss pembuka class ini, putuskan langkahmu sebelum giliranmu tiba: menunggu sekitar 3 detik saja bisa membuatmu langsung mati.", en: "No skill can target Shrouded enemies, only the Live Wire counter hits them. The first hit each turn from an enemy with Tithing takes one of your buffs or 6 mana, and you get it all back when that enemy dies. Leeches eat your lifesteal. Avoid both early on. When you fight the boss that unlocks this class, decide your move before your turn comes: waiting about 3 seconds can get you killed outright." },
     {
       nama: t("Membuka class ini sebagai Ranger", "Unlocking it as a Ranger"),
-      id: "Langkah menuju boss-nya ada di bagian Cara membuka subclass. Untuk fight-nya sendiri, para pemain menyarankan:",
-      en: "The steps to reach the boss are in the section How to unlock the subclasses. For the fight itself, players suggest:",
+      id: "Langkah menuju boss-nya ada di panduan utama, bagian Cara membuka subclass. Untuk fight-nya sendiri, para pemain menyarankan:",
+      en: "The steps to reach the boss are in the main guide, under How to unlock the subclasses. For the fight itself, players suggest:",
       butir: {
         id: [
           "Solo: hampir semua poin ke Con, 20 sampai 23 waktu kamu tiba, dan cuma 5 sampai 10 Str. Damage-nya datang dari boon.",

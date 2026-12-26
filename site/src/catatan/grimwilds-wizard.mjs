@@ -260,8 +260,9 @@ export const subclass = {
   baris: [
     {
       nama: "Devourer (Brawler)",
-      id: "Boss-nya Ember Eater, yang langsung membunuhmu kalau HP-mu di bawah 25%. Cara mengalahkannya sendirian ada di bagian Brawler.",
-      en: "The boss is the Ember Eater, which kills you outright once you drop below 25% health. The Brawler section explains how to beat it alone.",
+      kelas: "devourer",
+      id: "Boss-nya Ember Eater, yang langsung membunuhmu kalau HP-mu di bawah 25%. Cara mengalahkannya sendirian ada di halaman Brawler.",
+      en: "The boss is the Ember Eater, which kills you outright once you drop below 25% health. The Brawler page explains how to beat it alone.",
       langkah: {
         id: [
           "Kamu menemuinya di Hedgewood, sesudah menjebak thrall untuk iron key.",
@@ -277,9 +278,10 @@ export const subclass = {
         ],
       },
     },
-    { nama: "Soulwarden (Wizard)", id: "Capai Hollow, lalu kalahkan Barrow King di Sunken Barrow. Titik itu tidak selalu muncul di peta. Pertarungannya termasuk mudah.", en: "Reach the Hollow, then beat the Barrow King at the Sunken Barrow. That stop does not always appear on the map. The fight itself is fairly easy." },
+    { nama: "Soulwarden (Wizard)", kelas: "soulwarden", id: "Capai Hollow, lalu kalahkan Barrow King di Sunken Barrow. Titik itu tidak selalu muncul di peta. Pertarungannya termasuk mudah.", en: "Reach the Hollow, then beat the Barrow King at the Sunken Barrow. That stop does not always appear on the map. The fight itself is fairly easy." },
     {
       nama: "Stormslinger (Ranger)",
+      kelas: "stormslinger",
       id: "Butuh Ranger level 25 dan run di Dread 25 atau lebih. Quest-nya juga 1.000 Rune, di lobi: Rune Wilds, lalu Subclasses.",
       en: "You need a level 25 Ranger and a run on Dread 25 or higher. The quest costs 1,000 Runes too, in the lobby: Rune Wilds, then Subclasses.",
       langkah: {
@@ -299,8 +301,8 @@ export const subclass = {
         ],
       },
     },
-    { nama: "Mistwalker (Rogue)", id: "Butuh Rogue level 25. Ujiannya ada di sebuah labirin. Tips dari pemain ada di akhir bagian Mistwalker, dan video langkah demi langkahnya di daftar panduan di bawah.", en: "You need a level 25 Rogue. The trial takes place in a maze. Players' tips are at the end of the Mistwalker section, and a step-by-step video is in the guide list below." },
-    { nama: "Paladin (Priest)", id: "Main sebagai Priest di Dread 25 atau lebih. Beri total 500 heal dan kumpulkan 10 kill dengan Condemn, lalu pertahankan kapel tersegel di Hollow dari Knell. Rinciannya di awal bagian Paladin.", en: "Play as a Priest on Dread 25 or higher. Give 500 healing in total and get 10 Condemn kills, then defend the sealed chapel in the Hollow from the Knell. The details are at the start of the Paladin section." },
-    { nama: "Berserker (Warrior)", id: "Butuh Warrior level 25, quest The Red Summons seharga 1.000 Rune, dan run di Dread 25 atau lebih. Ujiannya di Red Cairn, yang muncul sesudah camp kedua. Langkah lengkapnya di akhir bagian Berserker.", en: "You need a level 25 Warrior, The Red Summons quest for 1,000 Runes, and a run on Dread 25 or higher. The trial is at the Red Cairn, which appears after the second camp. The full steps are at the end of the Berserker section." },
+    { nama: "Mistwalker (Rogue)", kelas: "mistwalker", id: "Butuh Rogue level 25. Ujiannya ada di sebuah labirin. Tips dari pemain dan video langkah demi langkahnya ada di akhir halaman Mistwalker.", en: "You need a level 25 Rogue. The trial takes place in a maze. Players' tips and a step-by-step video are at the end of the Mistwalker page." },
+    { nama: "Paladin (Priest)", kelas: "paladin", id: "Main sebagai Priest di Dread 25 atau lebih. Beri total 500 heal dan kumpulkan 10 kill dengan Condemn, lalu pertahankan kapel tersegel di Hollow dari Knell. Rinciannya ada di halaman Paladin.", en: "Play as a Priest on Dread 25 or higher. Give 500 healing in total and get 10 Condemn kills, then defend the sealed chapel in the Hollow from the Knell. The details are on the Paladin page." },
+    { nama: "Berserker (Warrior)", kelas: "berserker", id: "Butuh Warrior level 25, quest The Red Summons seharga 1.000 Rune, dan run di Dread 25 atau lebih. Ujiannya di Red Cairn, yang muncul sesudah camp kedua. Langkah lengkapnya di akhir halaman Berserker.", en: "You need a level 25 Warrior, The Red Summons quest for 1,000 Runes, and a run on Dread 25 or higher. The trial is at the Red Cairn, which appears after the second camp. The full steps are at the end of the Berserker page." },
   ],
 };
