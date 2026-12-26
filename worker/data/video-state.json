@@ -1,10 +1,7 @@
 {
   "date": "2026-12-26",
-  "todayCount": 63,
+  "todayCount": 64,
   "posted": {
-    "machine-party:PARTYPOWER": true,
-    "machine-party:EXTRASHIFT": true,
-    "machine-party:PARTYCRATE": true,
     "machine-party:DRONES": true,
     "machine-party:MACHINECREW": true,
     "fisch:AdventSoon": true,
@@ -4001,9 +3998,20 @@
     "fish-for-secret-animals:FIREWORKS": true,
     "fish-for-secret-animals:SPARKLER": true,
     "fish-for-secret-animals:BOOM": true,
-    "fish-for-secret-animals:Update4": true
+    "fish-for-secret-animals:Update4": true,
+    "survive-dr-doom:ODINBROTHERS": true,
+    "survive-dr-doom:UPDATE6-15MIN": true,
+    "survive-dr-doom:YUKON100": true
   },
   "log": [
+    {
+      "at": "2026-12-26T19:23:00.268Z",
+      "game": "survive-dr-doom",
+      "name": "Survive Dr Doom",
+      "videoId": "HYe6rHfFn64",
+      "title": "Survive Dr Doom Codes (December 2026) 🎁 New Codes — Updated December 27, 2026 | KodeGG",
+      "mode": "upload"
+    },
     {
       "at": "2026-12-26T19:20:18.466Z",
       "game": "fish-for-secret-animals",
@@ -6395,14 +6403,6 @@
       "name": "+1 Bow Forge",
       "videoId": "191dOQSixEo",
       "title": "+1 Bow Forge Codes (December 2026) 🎁 Kode Terbaru Update 19 Desember 2026 — KodeGG",
-      "mode": "upload"
-    },
-    {
-      "at": "2026-12-19T14:12:16.475Z",
-      "game": "motorcycle-mayhem",
-      "name": "Motorcycle Mayhem",
-      "videoId": "4b-1RnpiX98",
-      "title": "Motorcycle Mayhem Codes (December 2026) 🎁 New Codes — Updated December 19, 2026 | KodeGG",
       "mode": "upload"
     }
   ],
