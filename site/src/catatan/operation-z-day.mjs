@@ -32,8 +32,8 @@ export default {
   halaman: {
     topik: t("Tier List, Build & Farming Mythic", "Tier List, Builds & Mythic Farming"),
     update: t(
-      "Semua update Operation Z-Day sejak rilis: Extinction, Guild, Holiday Update, dan Operator Mastery, beserta 8 kode resminya.",
-      "Every Operation Z-Day update since release: Extinction, Guilds, the Holiday Update and Operator Mastery, with all 8 codes.",
+      "Semua update Operation Z-Day sejak rilis: Extinction, Guild, Holiday Update, dan Operator Mastery, beserta kode resminya.",
+      "Every Operation Z-Day update since release: Extinction, Guilds, the Holiday Update and Operator Mastery, with the official codes.",
     ),
     panduan: t(
       "Tier list senjata, operator, dan Implant, build tiap mode, cara farming Mythic, skill tree, Guild Rush, dan event Natal.",
@@ -162,7 +162,7 @@ export default {
     },
     {
       judul: t("Operator Mastery, Astral, Gun Level, dan Paragon", "Operator Mastery, Astral, Gun Levels and Paragon"),
-      ket: t("Jalur progres dari update 17 Desember 2026, ditambah Astral Operators dari update 24 Desember.", "Ways to progress from the 17 December 2026 update, plus Astral Operators from the 24 December update."),
+      ket: t("Jalur progres dari update 17 Desember 2026, ditambah Astral dari update 24 dan 26 Desember.", "Ways to progress from the 17 December 2026 update, plus Astral from the 24 and 26 December updates."),
       baris: [
         { nama: "Operator Mastery", id: "Naik dengan memainkan operator Legendary dan Mythic. Mastery 20 meningkatkan satu kemampuan, dan Mastery 40 membuka ultimate baru.", en: "Goes up as you play Legendary and Mythic operators. Mastery 20 upgrades an ability, and Mastery 40 unlocks a new ultimate." },
         { nama: "Astral Operators", id: "Capai Mastery 40, selesaikan 5 tantangan, lalu tekan ASCEND di HQ. Operator Mythic-mu mendapat kemampuan dan tampilan baru, serta damage dan health lebih besar. Berlaku untuk PARADOX, RONIN, SLAMFIRE, BEHEMOTH, dan DYNAMO, sedangkan AEGIS segera menyusul.", en: "Reach Mastery 40, beat 5 challenges, then press ASCEND at the HQ. Your Mythic operator gets a new ability, a new look, and more damage and health. It works for PARADOX, RONIN, SLAMFIRE, BEHEMOTH and DYNAMO, with AEGIS coming very soon." },
