@@ -16,11 +16,11 @@ import { warrior } from "./grimwilds-warrior.mjs";
 import { wizard } from "./grimwilds-wizard.mjs";
 import { t } from "./grimwilds-gambar.mjs";
 
-// Gambar utama halamannya utama-<class>.webp (4:5): potret dari layar "Choose Your Class" kalau ada screenshotnya,
+// Gambar utama halamannya atas-<class>.webp (16:9, di belakang judul): potret dari layar "Choose Your Class" kalau ada screenshotnya,
 // selain itu bagian tengah skill tree. Begitu ada potret baru: ganti berkasnya dan tambahkan class-nya di sini.
 const POTRET = new Set(["Paladin", "Soulwarden", "Devourer", "Bard"]);
 const utama = (nama) => ({
-  src: `/assets/catatan/grimwilds/utama-${nama.toLowerCase()}.webp`, lebar: 600, tinggi: 750,
+  src: `/assets/catatan/grimwilds/atas-${nama.toLowerCase()}.webp`, lebar: 768, tinggi: 432, posisi: POTRET.has(nama) ? 15 : 50,
   ...(POTRET.has(nama) ? t(`${nama} di layar pilih class`, `The ${nama} on the class selection screen`) : t(`Skill tree ${nama}`, `The ${nama} skill tree`)),
 });
 

@@ -1,0 +1,332 @@
+{
+ "grimwilds": {
+  "update": {
+   "src": "/assets/atas/grimwilds-update.webp",
+   "lebar": 768,
+   "tinggi": 432,
+   "asal": "roblox:127712195425873"
+  },
+  "posisi": {
+   "/assets/galeri/grimwilds.webp": 0
+  }
+ },
+ "ascendia-online": {
+  "update": {
+   "src": "/assets/atas/ascendia-online-update.webp",
+   "lebar": 768,
+   "tinggi": 432,
+   "asal": "roblox:86604856487879"
+  },
+  "posisi": {
+   "/assets/galeri/ascendia-online.webp": 10
+  }
+ },
+ "throw-an-egg-into-space": {
+  "update": {
+   "src": "/assets/atas/throw-an-egg-into-space-update.webp",
+   "lebar": 768,
+   "tinggi": 432,
+   "asal": "roblox:70990086379026"
+  }
+ },
+ "grow-wings": {
+  "update": {
+   "src": "/assets/atas/grow-wings-update.webp",
+   "lebar": 768,
+   "tinggi": 432,
+   "asal": "roblox:80620930796531 (bagian naganya)"
+  }
+ },
+ "kingshot": {
+  "update": {
+   "src": "/assets/atas/kingshot-update.webp",
+   "lebar": 768,
+   "tinggi": 432,
+   "asal": "appstore:7"
+  },
+  "event": {
+   "src": "/assets/atas/kingshot-event.webp",
+   "lebar": 768,
+   "tinggi": 432,
+   "asal": "appstore:5"
+  },
+  "hero": {
+   "src": "/assets/atas/kingshot-hero.webp",
+   "lebar": 768,
+   "tinggi": 432,
+   "asal": "appstore:8"
+  }
+ },
+ "wos": {
+  "update": {
+   "src": "/assets/atas/wos-update.webp",
+   "lebar": 768,
+   "tinggi": 432,
+   "asal": "appstore:4"
+  },
+  "event": {
+   "src": "/assets/atas/wos-event.webp",
+   "lebar": 768,
+   "tinggi": 432,
+   "asal": "appstore:5"
+  },
+  "hero": {
+   "src": "/assets/atas/wos-hero.webp",
+   "lebar": 768,
+   "tinggi": 432,
+   "asal": "appstore:7"
+  }
+ },
+ "gi": {
+  "panduan": {
+   "src": "/assets/atas/gi-panduan.webp",
+   "lebar": 768,
+   "tinggi": 432,
+   "posisi": 30,
+   "asal": "catatan:genshin/7.0-1080"
+  },
+  "karakter": {
+   "src": "/assets/atas/gi-karakter.webp",
+   "lebar": 768,
+   "tinggi": 432,
+   "posisi": 20,
+   "asal": "catatan:genshin/luna-5-1080"
+  }
+ },
+ "nikki": {
+  "panduan": {
+   "src": "/assets/catatan/nikki/2.8.webp",
+   "besar": "/assets/catatan/nikki/2.8-1200.webp",
+   "lebar": 768,
+   "tinggi": 432,
+   "posisi": 5
+  }
+ },
+ "hsr": {
+  "karakter": {
+   "src": "/assets/catatan/hsr/4.4.webp",
+   "besar": "/assets/catatan/hsr/4.4-1200.webp",
+   "lebar": 768,
+   "tinggi": 432
+  },
+  "posisi": {
+   "/assets/catatan/hsr/4.8.webp": 0
+  }
+ },
+ "zzz": {
+  "karakter": {
+   "src": "/assets/atas/zzz-karakter.webp",
+   "lebar": 768,
+   "tinggi": 432,
+   "posisi": 10,
+   "asal": "catatan:zzz/2.6-1200"
+  }
+ },
+ "endfield": {
+  "karakter": {
+   "src": "/assets/atas/endfield-karakter.webp",
+   "lebar": 768,
+   "tinggi": 432,
+   "posisi": 35,
+   "asal": "catatan:endfield/sketsa-pusaka-1200"
+  }
+ },
+ "e7": {
+  "karakter": {
+   "src": "/assets/catatan/epic-seven/politis.webp",
+   "besar": "/assets/catatan/epic-seven/politis-1200.webp",
+   "lebar": 768,
+   "tinggi": 432
+  }
+ },
+ "gtales": {
+  "karakter": {
+   "src": "/assets/catatan/guardian-tales/erina.webp",
+   "besar": "/assets/catatan/guardian-tales/erina-1200.webp",
+   "lebar": 768,
+   "tinggi": 432,
+   "posisi": 15
+  }
+ },
+ "r1999": {
+  "panduan": {
+   "src": "/assets/atas/r1999-panduan.webp",
+   "lebar": 768,
+   "tinggi": 432,
+   "posisi": 30,
+   "asal": "catatan:r1999/3.7-1200"
+  },
+  "karakter": {
+   "src": "/assets/atas/r1999-karakter.webp",
+   "lebar": 768,
+   "tinggi": 432,
+   "posisi": 20,
+   "asal": "catatan:r1999/3.5-1200"
+  }
+ },
+ "nte": {
+  "karakter": {
+   "src": "/assets/atas/nte-karakter.webp",
+   "lebar": 768,
+   "tinggi": 432,
+   "posisi": 20,
+   "asal": "catatan:nte/1.5-1200"
+  }
+ },
+ "tlon": {
+  "karakter": {
+   "src": "/assets/atas/tlon-karakter.webp",
+   "lebar": 768,
+   "tinggi": 432,
+   "posisi": 100,
+   "asal": "catatan:tlon/1.56-1200"
+  }
+ },
+ "wuwa": {
+  "panduan": {
+   "src": "/assets/catatan/wuwa/3.8.webp",
+   "besar": "/assets/catatan/wuwa/3.8-1200.webp",
+   "lebar": 768,
+   "tinggi": 432
+  },
+  "karakter": {
+   "src": "/assets/catatan/wuwa/3.6-hiyuki.webp",
+   "besar": "/assets/catatan/wuwa/3.6-hiyuki-1200.webp",
+   "lebar": 768,
+   "tinggi": 432
+  },
+  "posisi": {
+   "/assets/catatan/wuwa/4.0.webp": 0
+  }
+ },
+ "gov": {
+  "karakter": {
+   "src": "/assets/atas/gov-karakter.webp",
+   "lebar": 768,
+   "tinggi": 432,
+   "posisi": 20,
+   "asal": "catatan:nikke/sky-1200"
+  },
+  "posisi": {
+   "/assets/catatan/nikke/hoho.webp": 15
+  }
+ },
+ "fish-for-secret-animals": {
+  "lewati": [
+   "/assets/catatan/fish-for-secret-animals/naga.webp"
+  ],
+  "posisi": {
+   "/assets/galeri/fish-for-secret-animals.webp": 0
+  }
+ },
+ "towers-of-fortune": {
+  "lewati": [
+   "/assets/event/towers-of-fortune/8641710948771562141.webp"
+  ],
+  "posisi": {
+   "/assets/galeri/towers-of-fortune.webp": 0
+  }
+ },
+ "sxs": {
+  "lewati": [
+   "/assets/catatan/sword-x-staff/starfrost-fete.webp"
+  ]
+ },
+ "toilet-tower-defense": {
+  "lewati": [
+   "/assets/catatan/toilet-tower-defense/viking.webp"
+  ]
+ },
+ "anime-crusaders": {
+  "lewati": [
+   "/assets/event/anime-crusaders/5750391716846502562.webp"
+  ]
+ },
+ "driving-empire": {
+  "posisi": {
+   "/assets/catatan/driving-empire/winterfest.webp": 0,
+   "/assets/galeri/driving-empire.webp": 0
+  }
+ },
+ "my-avatar": {
+  "posisi": {
+   "/assets/catatan/my-avatar/winter-contest.webp": 0,
+   "/assets/galeri/my-avatar.webp": 0
+  }
+ },
+ "1-power-fruit-evolution": {
+  "posisi": {
+   "/assets/event/1-power-fruit-evolution/4829262850618950284.webp": 0
+  }
+ },
+ "100-days-at-sea": {
+  "posisi": {
+   "/assets/event/100-days-at-sea/1706898082414854778.webp": 0
+  }
+ },
+ "escape-huss-valley": {
+  "posisi": {
+   "/assets/catatan/escape-huss-valley/natal.webp": 0
+  }
+ },
+ "chop-a-tree-and-grow-an-egg": {
+  "posisi": {
+   "/assets/event/chop-a-tree-and-grow-an-egg/9019336556252627613.webp": 0
+  }
+ },
+ "practical-basketball": {
+  "posisi": {
+   "/assets/galeri/practical-basketball.webp": 0
+  }
+ },
+ "roll-for-cars": {
+  "posisi": {
+   "/assets/galeri/roll-for-cars.webp": 0
+  }
+ },
+ "steal-an-anime-pack": {
+  "posisi": {
+   "/assets/galeri/steal-an-anime-pack.webp": 0
+  }
+ },
+ "pixel-zombie-arena": {
+  "posisi": {
+   "/assets/event/pixel-zombie-arena/6075018210856534636.webp": 0
+  }
+ },
+ "blind-but-dangerous": {
+  "posisi": {
+   "/assets/catatan/blind-but-dangerous/musim-dingin.webp": 0
+  }
+ },
+ "get-a-grip": {
+  "posisi": {
+   "/assets/galeri/get-a-grip.webp": 0
+  }
+ },
+ "trench-decay": {
+  "posisi": {
+   "/assets/event/trench-decay/485985931487216239.webp": 0
+  }
+ },
+ "the-phone": {
+  "posisi": {
+   "/assets/catatan/the-phone/natal.webp": 0
+  }
+ },
+ "shinobi-origins": {
+  "posisi": {
+   "/assets/galeri/shinobi-origins.webp": 10
+  }
+ },
+ "volleyballlegends": {
+  "posisi": {
+   "/assets/event/volleyballlegends/2831134670052262666.webp": 10
+  }
+ },
+ "native-southerner": {
+  "posisi": {
+   "/assets/event/native-southerner/5024427732531020426.webp": 0
+  }
+ }
+}

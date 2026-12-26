@@ -24,7 +24,7 @@ import SyaratRedeem from "../../../components/SyaratRedeem.astro";
 import Lencana from "../../../components/Lencana.astro";
 import CodeInsights from "../../../components/CodeInsights.astro";
 import CatatanGame from "../../../components/CatatanGame.astro";
-import GambarKode from "../../../components/GambarKode.astro";
+import GambarAtas from "../../../components/GambarAtas.astro";
 import { gambarKode } from "../../../lib/banner-event.mjs";
 import UpdateResmi from "../../../components/UpdateResmi.astro";
 import JadwalEvent from "../../../components/JadwalEvent.astro";
@@ -293,7 +293,7 @@ const sampul = gambarKode(g.id);
   />
   <main id="main" class:list={["gp", "gp-rbx", { "gp-gone": g.hilangSejak }]}>
     <section class:list={["gp-hero", { "ada-gambar": sampul }]}>
-      {sampul && <GambarKode lang={lang} nama={g.name} gambar={sampul} milik={catatan?.gambarMilik} />}
+      {sampul && <GambarAtas lang={lang} nama={g.name} gambar={sampul} milik={catatan?.gambarMilik} />}
       <img class:list={["gp-cover", { "gp-mute": g.hilangSejak }]} src={g.icon} alt={g.name} width="60" height="60" onerror="this.style.visibility='hidden'" />
       <div class="gp-ttl">
         <h1>{codesH1}</h1>

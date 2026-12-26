@@ -1,0 +1,12 @@
+---
+// Gambar resmi di belakang judul semua halaman game (kode, update, panduan, event, hero, karakter, class).
+// Pasang sebagai anak pertama .gp-hero.ada-gambar. `ket` mengganti keterangan "Gambar resmi …"; `href` menautkannya.
+const { lang, nama, gambar, milik, alt, ket, href } = Astro.props;
+const id = lang === "id";
+const teks = ket ?? (milik ? (id ? `Gambar resmi, milik ${milik}` : `Official artwork by ${milik}`) : id ? "Gambar resmi developer" : "Official developer artwork");
+---
+
+<figure class="gp-gbr">
+  <img src={gambar.src} srcset={gambar.besar && `${gambar.src} ${gambar.lebar}w, ${gambar.besar} 1200w`} sizes="(max-width: 760px) 100vw, 768px" width={gambar.lebar} height={gambar.tinggi} fetchpriority="high" style={`object-position: center ${gambar.posisi ?? 30}%`} alt={alt ?? (id ? `Gambar resmi ${nama}` : `Official ${nama} artwork`)} />
+  <figcaption>{href ? <a href={href}>{teks}</a> : teks}</figcaption>
+</figure>

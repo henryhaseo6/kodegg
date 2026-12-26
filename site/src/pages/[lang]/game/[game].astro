@@ -24,7 +24,7 @@ import EventModal from "../../../components/EventModal.astro";
 import CodeInsights from "../../../components/CodeInsights.astro";
 import RelatedGames from "../../../components/RelatedGames.astro";
 import CatatanGame from "../../../components/CatatanGame.astro";
-import GambarKode from "../../../components/GambarKode.astro";
+import GambarAtas from "../../../components/GambarAtas.astro";
 import { gambarKode } from "../../../lib/banner-event.mjs";
 import UpdateResmi from "../../../components/UpdateResmi.astro";
 import TabGame from "../../../components/TabGame.astro";
@@ -231,7 +231,7 @@ const sampul = gambarKode(gid);
   />
   <main id="main" class="gp">
     <section class:list={["gp-hero", { "ada-gambar": sampul }]}>
-      {sampul && <GambarKode lang={lang} nama={gameMeta.name} gambar={sampul} milik={catatan?.gambarMilik} />}
+      {sampul && <GambarAtas lang={lang} nama={gameMeta.name} gambar={sampul} milik={catatan?.gambarMilik} />}
       {gameMeta.cover && <img class="gp-cover" class:list={{ "gp-mute": pensiun }} src={gameMeta.cover} alt={gameMeta.name} width="60" height="60" onerror="this.style.display='none'" />}
       <div class="gp-ttl">
         <h1>{id ? `Kode Redeem ${gameMeta.name}` : `${gameMeta.name} Redeem Codes`}</h1>

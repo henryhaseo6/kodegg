@@ -6,6 +6,7 @@ import Footer from "./Footer.astro";
 import Breadcrumb from "./Breadcrumb.astro";
 import AdSlot from "./AdSlot.astro";
 import CopyScript from "./CopyScript.astro";
+import GambarAtas from "./GambarAtas.astro";
 import GameTutup from "./GameTutup.astro";
 import HeroGame from "./HeroGame.astro";
 import IsiBaris from "./IsiBaris.astro";
@@ -16,7 +17,8 @@ import VideoResmi from "./VideoResmi.astro";
 import "../styles/gamepage.css";
 import { isiPanduan as daftarIsi, jangkar, JANGKAR_KELAS, kelasGame, kelasPaths, kelompokEvent, menurutSoal, riwayatGame, subGame, subPaths, tandaUpdate } from "../lib/halaman-game.mjs";
 import { catatanGame } from "../lib/catatan.mjs";
-import { bannerUpdate, gambarGaleri } from "../lib/banner-event.mjs";
+import { bannerUpdate } from "../lib/banner-event.mjs";
+import { gambarAtas } from "../lib/gambar-atas.mjs";
 import { judulPas } from "../lib/judul.mjs";
 
 interface Props {
@@ -55,10 +57,8 @@ const isiPanduan = [
 // Terakhir diperbarui: tulisan tangan, atau perubahan dari pengumuman developer (lib/panduan-ubah.mjs).
 const ubah = [sub === "update" ? riwayat[0].waktu : null, c.diperbarui, c.diperbaruiBot].filter(Boolean).sort((a, b) => Date.parse(a) - Date.parse(b)).at(-1);
 
-// Gambar resmi di bagian atas: selalu di Panduan, dan di Update kalau riwayatnya belum punya gambar sama sekali.
-// Game Roblox dari galerinya, game mobile dari App Store (gambarAtas di catatannya).
-const rilis = riwayat.find((u) => u.gambar)?.gambar, galeri = gambarGaleri(game.id) ?? c.gambarAtas;
-const atas = ["panduan", "event"].includes(sub) ? galeri ?? rilis : sub === "update" && !riwayat.some((u) => u.banner || u.gambar) ? galeri : null;
+// Update memakai gambar update terbarunya, jadi di riwayat gambar itu tak diulang (tautan event-nya pindah ke baris tautan).
+const atas = gambarAtas(game.id, sub, c, riwayat);
 const N = game.nama, T = (c[sub]?.topik ?? c.halaman.topik)[lang]; // Event, Hero & Karakter punya topik sendiri
 const awal = c.halaman[sub]?.[lang] ?? c[sub].ket[lang];
 const h1 = { update: id ? `Update ${N}` : `${N} Updates`, panduan: id ? `Panduan ${N}` : `${N} Guide`, event: id ? `Event ${N}` : `${N} Events`, hero: id ? `Hero ${N}` : `${N} Heroes`, karakter: id ? `Karakter ${N}` : `${N} Characters` }[sub];
@@ -86,7 +86,8 @@ const JENIS = { update: "UPDATE", jadwal: id ? "JADWAL" : "SCHEDULE", event: "EV
   <Header lang={lang} active={null} paths={paths} />
   <Breadcrumb items={[{ label: "KodeGG", href: `/${lang}/` }, ...game.jejak, { label: N, href: kodePath }, { label: { update: id ? "Update" : "Updates", panduan: id ? "Panduan" : "Guide", event: id ? "Event" : "Events", hero: id ? "Hero" : "Heroes", karakter: id ? "Karakter" : "Characters" }[sub] }]} />
   <main id="main" class:list={["gp", "hg", { "gp-rbx": game.roblox }]}>
-    <section class="gp-hero">
+    <section class:list={["gp-hero", { "ada-gambar": atas }]}>
+      {atas && <GambarAtas lang={lang} nama={N} gambar={atas} milik={c.gambarMilik} {...(atas.update && { ket: `${id ? "Gambar update" : "From the update of"} ${tgl(atas.update.waktu)}`, href: `#${tandaUpdate(atas.update, riwayat)}`, alt: id ? `Gambar resmi update ${atas.update.id[0]} di ${N}` : `Official artwork of the ${atas.update.en[0]} update in ${N}` })} />}
       {game.ikon && <img class="gp-cover" src={game.ikon} alt="" width="60" height="60" />}
       <div class="gp-ttl">
         <h1>{h1}</h1>
@@ -100,12 +101,6 @@ const JENIS = { update: "UPDATE", jadwal: id ? "JADWAL" : "SCHEDULE", event: "EV
       <div class="gp-main">
         <div class="hg-isi">
           <p class="hg-awal">{awal}</p>
-          {atas && (
-            <figure class="hg-atas">
-              <img src={atas.src} srcset={atas.besar && `${atas.src} 768w, ${atas.besar} 1200w`} sizes="(max-width: 700px) 93vw, 640px" width={atas.lebar} height={atas.tinggi} decoding="async" fetchpriority="high" alt={id ? `Gambar resmi ${N}` : `Official ${N} artwork`} />
-              <figcaption>{id ? `Gambar resmi ${N}, milik ${c.gambarMilik ?? "developer gamenya"}` : `Official ${N} artwork by ${c.gambarMilik ?? "the game's developer"}`}</figcaption>
-            </figure>
-          )}
 
           {sub === "hero" && <HeroGame lang={lang} hero={c.hero} angka={menurutSoal(c.angka, "hero")} milik={c.gambarMilik} />}
 
@@ -179,21 +174,22 @@ const JENIS = { update: "UPDATE", jadwal: id ? "JADWAL" : "SCHEDULE", event: "EV
                       <div>
                         <h3>{u[lang][0]}</h3>
                         <p>{u[lang][1]}</p>
-                        {u.banner && (
+                        {u.banner && u !== atas?.update && (
                           <a class="hg-bn" href={u.banner.url ?? undefined} target="_blank" rel="noopener nofollow">
                             <img src={u.banner.src} width="768" height="432" loading="lazy" decoding="async" alt={id ? `Banner event resmi ${u.id[0]} di ${N}` : `Official event banner for ${u.en[0]} in ${N}`} />
                           </a>
                         )}
-                        {u.gambar && <img class="hg-gb" src={u.gambar.src} srcset={u.gambar.besar && `${u.gambar.src} 768w, ${u.gambar.besar} 1200w`} sizes="(max-width: 620px) 93vw, 560px" width={u.gambar.lebar} height={u.gambar.tinggi} loading="lazy" decoding="async" alt={u.gambar[lang]} />}
+                        {u.gambar && u !== atas?.update && <img class="hg-gb" src={u.gambar.src} srcset={u.gambar.besar && `${u.gambar.src} 768w, ${u.gambar.besar} 1200w`} sizes="(max-width: 620px) 93vw, 560px" width={u.gambar.lebar} height={u.gambar.tinggi} loading="lazy" decoding="async" alt={u.gambar[lang]} />}
                         {u.rincian && <ul>{u.rincian[lang].map(pisahLabel).map(([l, r]) => <li>{l && <b>{l}:</b>}{l && " "}{r}</li>)}</ul>}
                         {u.video && <VideoResmi lang={lang} id={u.video.id} judul={u.video.judul} />}
                         {u.kode.length > 0 && (
                           <p class="hg-kode"><span>{id ? "Kode:" : "Codes:"}</span>{u.kode.map((k) => (mati(k) ? <s title={id ? "Sudah kedaluwarsa" : "Expired"}><code>{k}</code></s> : <code>{k}</code>))}</p>
                         )}
-                        {(u.url || u.log || u.otomatis) && (
+                        {(u.url || u.log || u.otomatis || (u === atas?.update && u.banner?.url)) && (
                           <p class="hg-link">
                             {u.url && <a href={u.url[lang] ?? u.url} target="_blank" rel="noopener nofollow">{id ? "Pengumuman resmi" : "Official announcement"}</a>}
                             {u.log && <a href={u.log} target="_blank" rel="noopener nofollow">{id ? "Update log resmi" : "Official update log"}</a>}
+                            {u === atas?.update && u.banner?.url && <a href={u.banner.url} target="_blank" rel="noopener nofollow">{id ? "Halaman event di Roblox" : "Event page on Roblox"}</a>}
                             {u.otomatis && <span>{JENIS[u.jenis]} · {id ? "ringkasan otomatis" : "automatic summary"}</span>}
                           </p>
                         )}
@@ -313,9 +309,6 @@ const JENIS = { update: "UPDATE", jadwal: id ? "JADWAL" : "SCHEDULE", event: "EV
   .hg-fakta dt { font-size: 14px; line-height: 1.75; color: var(--muted); }
   .hg-fakta dd { margin: 0; font-weight: 700; color: #fff; }
   .hg-fakta dd span { display: block; font-size: 15px; font-weight: 400; color: #b7c1cd; }
-  .hg-atas { max-width: 640px; margin: 14px auto 18px; }
-  .hg-atas img { display: block; box-sizing: border-box; width: 100%; height: auto; border: 1px solid var(--line3); background: var(--surface); }
-  .hg-atas figcaption { margin-top: 5px; font-size: 13px; text-align: center; color: var(--muted); }
   .hg-fg { max-width: 480px; margin: 10px 0 4px; }
   .hg-fg img { display: block; width: 100%; height: auto; border: 1px solid var(--line3); }
   .hg-fg figcaption { margin-top: 4px; font-size: 13px; font-weight: 400; color: var(--muted); }
