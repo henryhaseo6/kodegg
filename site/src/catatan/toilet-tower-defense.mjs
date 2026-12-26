@@ -1,9 +1,9 @@
 // Catatan KodeGG untuk Toilet Tower Defense (Roblox, Telanthric Development). Bahan: #update-logs, #announcements, dan #value-list-updates
-// Discord resminya (16 Jul 2023 sampai 24 Des 2026, diekspor pemilik situs 24 Des 2026, ditambah #update-logs 25 Des 2026; kodenya di worker/src/pengumuman-manual.mjs),
-// daftar badge dan event resminya di Roblox (API publik, 24 dan 25 Des 2026), serta potret unit dari situs resminya, toilettowerdefense.com.
+// Discord resminya (16 Jul 2023 sampai 24 Des 2026, diekspor pemilik situs 24 Des 2026, ditambah #update-logs 25 dan 26 Des 2026; kodenya di worker/src/pengumuman-manual.mjs),
+// daftar badge dan event resminya di Roblox (API publik, 24 sampai 26 Des 2026), serta potret unit dari situs resminya, toilettowerdefense.com.
 //
 // Nilai trading diisi "Value List Contributors" di server resmi, bukan developer: selalu tulis tanggalnya. Tabelnya memuat unit bernilai
-// tertinggi yang diperbarui 19–25 Des 2026; perbarui sekaligus dari #value-list-updates, jangan satu-satu. Pesan 25 Des 09.17 UTC sudah masuk.
+// tertinggi yang diperbarui 19–26 Des 2026; perbarui sekaligus dari #value-list-updates, jangan satu-satu. Pesan 26 Des 10.33 UTC sudah masuk.
 // Sengaja TIDAK ditulis: harga Robux, jumlah akun yang diblokir, nama staf, dan "New code: Rimzula. Use to feel sadness" (7 Des 2026,
 // ditulis seorang anggota tim, tanpa hadiah). Angka DPS dari situs resminya juga tidak dipakai: dari sebelum Rebalance Update.
 // Tak ada yang diuji di dalam game.
@@ -25,41 +25,26 @@ export default {
   halaman: {
     topik: t("Nilai Trading, Crate & Event Natal", "Trading Values, Crates & Christmas"),
     update: t(
-      "Semua update Toilet Tower Defense sejak game ini aktif lagi: rebalance, Astro Mode, Episode 80 sampai 83, dan event Natal.",
-      "Every Toilet Tower Defense update since the comeback: the rebalance, Astro Mode, Episodes 80 to 83 and the Christmas event.",
+      "Semua update Toilet Tower Defense sejak game ini aktif lagi: rebalance, Astro Mode, Episode 80 sampai 83, event Natal, dan Rewind.",
+      "Every Toilet Tower Defense update since the comeback: the rebalance, Astro Mode, Episodes 80 to 83, the Christmas event and Rewind.",
     ),
     panduan: t(
-      "Nilai trading unit Toilet Tower Defense, peluang crate, unit dengan DPS tertinggi, dan cara main event Natal 2026.",
-      "Toilet Tower Defense trading values, crate chances, the highest DPS units and how the 2026 Christmas event works.",
+      "Nilai trading unit Toilet Tower Defense, peluang crate, unit dengan DPS tertinggi, serta cara main event Rewind dan Natal 2026.",
+      "Toilet Tower Defense trading values, crate chances, the highest DPS units and how the Rewind and 2026 Christmas events work.",
     ),
   },
   gambarMilik: "Telanthric Development",
   gambarAsal: t("dari event resminya di Roblox dan situs resminya", "comes from its official Roblox events and website"),
-  diperbarui: "2026-12-25T16:38:00Z",
+  diperbarui: "2026-12-26T19:25:00Z",
   ringkas: t(
     "Toilet Tower Defense adalah tower defense dari Telanthric di Roblox: pasang Cameraman, Speakerman, dan TV Man untuk menahan gelombang toilet. Update dan kode rutin kembali sejak November 2026, setelah sekitar 3 tahun tanpa kode. Kodenya memberi boost, biasanya 2x luck untuk summon.",
     "Toilet Tower Defense is a Roblox tower defense game by Telanthric: place Cameramen, Speakermen and TV Men to hold back waves of toilets. Regular updates and codes returned in November 2026 after about 3 years without codes. Codes give boosts, usually 2x luck for summons.",
   ),
   mendatang: [
     {
-      sampai: "2026-12-26T05:00:00Z",
-      id: ["Boost Natal sampai 26 Desember, 12.00 WIB", "Semua Coins dobel dan peluang Camera Token naik 5 kali lipat. Setelah itu, 2x Coins tiap akhir pekan tetap berlaku seperti biasa. Kode ChristmasEve diumumkan bersamanya, jadi pakai sebelum Natal lewat."],
-      en: ["Christmas boosts until 26 December, 05:00 UTC", "All Coins are doubled and the Camera Token chance is 5 times higher. After that, the usual 2x Coins weekend still applies. The code ChristmasEve was announced with it, so use it before Christmas is over."],
-    },
-    {
-      sampai: "2026-12-26T05:00:00Z",
-      id: ["Hadiah di bawah pohon dibuka 25 Desember", "Mulai pukul 22.00 WIB, semua hadiah dari quest Elf Camerawoman bisa dibuka. Quest-nya berakhir di hari yang sama, jadi selesaikan dulu. Hadiah yang terlewat masih bisa dibuka sampai event Natal berakhir pada 6 Januari."],
-      en: ["Open your tree gifts on 25 December", "From 15:00 UTC you can open every gift you earned from the Elf Camerawoman. Her quests end that same day, so finish them first. Gifts you miss can still be opened until the Christmas event ends on 6 January."],
-    },
-    {
-      sampai: "2026-12-26T05:00:00Z",
-      id: ["Dua Admin Abuse saat Natal", "Mulai 26 Desember pukul 01.00 WIB dan pukul 11.00 WIB, masing-masing satu jam. Di keduanya ada unit gratis rahasia dan kode."],
-      en: ["Two Admin Abuse events at Christmas", "They start on 25 December at 18:00 UTC and 26 December at 04:00 UTC, one hour each. Both have a secret free unit and codes."],
-    },
-    {
-      sampai: "2026-12-29T18:00:00Z",
-      id: ["TTD REWIND mulai 27 Desember, 01.00 WIB", "Event resminya di Roblox menjanjikan mode lama kembali, sampai 30 Desember pukul 01.00 WIB. Developer juga menjanjikan \"The REAL update\" pada Sabtu, 26 Desember waktu New York."],
-      en: ["TTD REWIND starts on 26 December, 18:00 UTC", "The official Roblox event promises old modes coming back, until 29 December at 18:00 UTC. The developer also promised \"The REAL update\" for Saturday, 26 December."],
+      sampai: "2026-12-31T19:00:00Z",
+      id: ["New Year's Event mulai 1 Januari, 02.00 WIB", "Update berikutnya menurut developer. Event resminya di Roblox menyebut satu unit baru."],
+      en: ["New Year's Event starts on 31 December, 19:00 UTC", "This is the next update, according to the developer. Its official Roblox event mentions a new unit."],
     },
     {
       sampai: "2027-01-01T05:00:00Z",
@@ -70,6 +55,11 @@ export default {
       sampai: "2027-01-07T05:00:00Z",
       id: ["Event Natal berakhir 6 Januari", "Itu juga batas terakhir membuka hadiah di bawah pohon. Developer tidak menyebut jamnya."],
       en: ["The Christmas event ends on 6 January", "That is also your last chance to open the gifts under the tree. The developer gave no time of day."],
+    },
+    {
+      sampai: "2027-01-16T18:00:00Z",
+      id: ["Event Rewind sampai 17 Januari, 01.00 WIB", "Empat mode event lama kembali lewat portal Rewind di lobby. Kumpulkan Rewind Tickets dan Rewind Cores sebelum event-nya selesai."],
+      en: ["The Rewind event runs until 16 January, 18:00 UTC", "Four old event modes are back through the Rewind portal in the lobby. Collect Rewind Tickets and Rewind Cores before it ends."],
     },
   ],
   ejaan: [
@@ -101,9 +91,10 @@ export default {
         ["Chrono Clockman", "1.5m", tgl(25)],
         ["Jeffrey", "1m", tgl(21)],
         ["Engineer Speakerman", "650k–700k", tgl(25)],
-        ["Clone Titan TV Man", "625k–650k", tgl(21)],
         ["Titan Forcefield Man", "500k–550k", tgl(21)],
-        ["Titan Krampus", "500k", tgl(19)],
+        ["Clone Titan TV Man", "500k", tgl(26)],
+        ["Titan Krampus", "400k–425k", tgl(26)],
+        ["Owner Cameraman", "250k–300k", tgl(26)],
         ["Titan Clockmaker", "270k", tgl(23)],
       ]),
       ikon,
@@ -140,6 +131,30 @@ export default {
   ],
   angka: [
     {
+      judul: t("Mode event Rewind", "Rewind event modes"),
+      ket: t("Dari update 26 Desember. Masuk lewat portal Rewind di lobby. Event-nya berakhir 16 Januari waktu New York.", "From the 26 December update. Enter through the Rewind portal in the lobby. The event ends on 16 January, New York time."),
+      baris: [
+        { nama: "Easter 2024", id: "Easy, 10 wave.", en: "Easy, 10 waves." },
+        { nama: "Summer 2024", id: "Medium, 20 wave.", en: "Medium, 20 waves." },
+        { nama: "Christmas 2024", id: "Hard, 30 wave.", en: "Hard, 30 waves." },
+        { nama: "Halloween 2023", id: "Nightmare, 40 wave.", en: "Nightmare, 40 waves." },
+        { nama: t("Hadiah", "Rewards"), id: "Menang memberi Coins, Rewind Tickets, dan Rewind Cores. Ada 4 badge baru, 1 untuk tiap mode.", en: "Wins give Coins, Rewind Tickets and Rewind Cores. There are 4 new badges, 1 for each mode." },
+        { nama: "Rewind Quests", id: "Diambil di area Rewind.", en: "Pick them up in the Rewind area." },
+      ],
+    },
+    {
+      judul: t("Clock unit dan evolusi 5 star", "Clock units and 5-star evolutions"),
+      ket: t("Unit baru di Rewind Shop sejak 26 Desember. Peluang dan DPS-nya tidak diumumkan.", "New units in the Rewind Shop since 26 December. Their chances and DPS were not announced."),
+      baris: [
+        { nama: "Stopwatch Clockman", id: "Legendary, dan Mythic sesudah evolusi.", en: "Legendary, and Mythic once evolved." },
+        { nama: "Hourglass Large Clockman", id: "Mythic, dan Godly sesudah evolusi.", en: "Mythic, and Godly once evolved." },
+        { nama: t("Unit rahasia", "Secret unit"), id: "Godly, dan Ultimate sesudah evolusi. Terungkap begitu semua pemain mengumpulkan 1.000.000 kemenangan Rewind bersama.", en: "Godly, and Ultimate once evolved. It is revealed when all players together reach 1,000,000 Rewind wins." },
+        { nama: "Time Traveler Clockman", id: "Exclusive.", en: "Exclusive." },
+        { nama: t("Menambah star", "Adding stars"), id: "Gabungkan 2 clock unit yang sama dengan Rewind Cores. Di 5 star, unit berevolusi ke rarity berikutnya.", en: "Merge 2 of the same clock unit with Rewind Cores. At 5 stars the unit evolves into the next rarity." },
+        { nama: t("Nomor seri", "Serial numbers"), id: "Hanya untuk versi Ultimate, hasil evolusi dari unit Godly.", en: "Only on the Ultimate, which is the evolved Godly." },
+      ],
+    },
+    {
       judul: t("Mode Gift Factory", "Gift Factory mode"),
       ket: t("Mode event Natal sejak 5 Desember. Menang di sini memberi Presents.", "The Christmas event mode since 5 December. Winning here earns Presents."),
       baris: [
@@ -157,12 +172,12 @@ export default {
         { nama: "Krampus Crate", id: "500 Presents. Isinya Coal Cameraman, Krampus Cameraman, Titan Yeti TV Man, atau Titan Krampus (Celestial).", en: "500 Presents. Holds Coal Cameraman, Krampus Cameraman, Titan Yeti TV Man or Titan Krampus (Celestial)." },
         { nama: "Christmas Pass", id: "100 tier. Unitnya: Hot Cocoa Speakerwoman (tier 10), Christmas Lights Speakerman (25), Wreath Camerawoman (50), Nutcracker Cameraman (75), dan Titan Clockmaker (100).", en: "100 tiers. Its units: Hot Cocoa Speakerwoman (tier 10), Christmas Lights Speakerman (25), Wreath Camerawoman (50), Nutcracker Cameraman (75) and Titan Clockmaker (100)." },
         { nama: "Pass XP", id: "Didapat dari wave yang dikalahkan serta quest harian dan mingguan. Pengalinya naik kalau kamu mengalahkan banyak toilet.", en: "Comes from waves you beat plus daily and weekly quests. Its multiplier grows as you rack up toilet kills." },
-        { nama: "Advent Calendar", id: "Satu pintu tiap hari di lobby sampai Natal. Pintu 25 berisi Tree Large Cameraman.", en: "One door a day in the lobby until Christmas. Door 25 holds the Tree Large Cameraman." },
+        { nama: "Advent Calendar", id: "Satu pintu tiap hari di lobby, dan hari terakhirnya 25 Desember. Pintu 25 berisi Tree Large Cameraman.", en: "One door a day in the lobby, with 25 December as the last day. Door 25 holds the Tree Large Cameraman." },
       ],
     },
     {
       judul: t("Quest pohon Natal", "Christmas tree quests"),
-      ket: t("Bicara dengan Elf Camerawoman di dekat pohon Natal. Quest-nya berakhir 25 Desember, tapi hadiah di bawah pohon masih bisa dibuka sampai event Natal berakhir pada 6 Januari.", "Talk to the Elf Camerawoman by the Christmas tree. The quests end on 25 December, but gifts under the tree can still be opened until the Christmas event ends on 6 January."),
+      ket: t("Quest dari Elf Camerawoman ini sudah berakhir 25 Desember. Hadiah yang sudah kamu dapat masih bisa dibuka sampai event Natal berakhir pada 6 Januari.", "These quests from the Elf Camerawoman ended on 25 December. Gifts you already earned can still be opened until the Christmas event ends on 6 January."),
       baris: [
         { nama: t("Hadiah", "Gifts"), id: "Tiap quest yang selesai menaruh satu hadiah di bawah pohon.", en: "Every quest you finish puts one gift under the tree." },
         { nama: t("Naikkan levelnya", "Level them up"), id: "Terus bermain setelah mendapat hadiah. Level 2 memberi 1,5x isi, level 3 memberi 2x.", en: "Keep playing after you earn a gift. Level 2 gives 1.5x the reward, level 3 gives 2x." },
@@ -268,6 +283,13 @@ export default {
     en: ["Summarised from the update notes on the", "official Toilet Tower Defense Discord"],
   },
   update: [
+    { waktu: "2026-12-26T18:07:03Z", besar: true, kode: [], url: "https://discord.com/channels/1130182472924147854/1130183204666626128/1586445253173583973",
+      id: ["2026 Rewind Event", "Empat mode event lama kembali lewat portal baru di lobby, dan Rewind Shop menjual clock unit yang bisa berevolusi."],
+      en: ["2026 Rewind Event", "Four old event modes return through a new portal in the lobby, and the Rewind Shop sells clock units that can evolve."],
+      rincian: {
+        id: ["Mode: Easter 2024, Summer 2024, Christmas 2024, dan Halloween 2023", "Hadiah: Coins, Rewind Tickets, Rewind Cores, dan 4 badge baru", "Clock unit: Stopwatch Clockman, Hourglass Large Clockman, Time Traveler Clockman, dan satu unit yang masih dirahasiakan", "5-Star Evolutions: gabungkan 2 unit yang sama dengan Rewind Cores untuk menambah star", "Global Goal: unit rahasianya terungkap di 1.000.000 kemenangan Rewind semua pemain", "Traits: menunya dibuat ulang", "Perbaikan: menu unit tidak lagi macet kalau ditutup saat menjual, dan unit yang sudah terjual tidak lagi tampil di menu jual"],
+        en: ["Modes: Easter 2024, Summer 2024, Christmas 2024 and Halloween 2023", "Rewards: Coins, Rewind Tickets, Rewind Cores and 4 new badges", "Clock units: Stopwatch Clockman, Hourglass Large Clockman, Time Traveler Clockman and one unit that is still secret", "5-Star Evolutions: merge 2 of the same unit with Rewind Cores to add a star", "Global Goal: the secret unit is revealed at 1,000,000 Rewind wins across all players", "Traits: the menu was remade", "Fixes: the units menu no longer gets stuck if you close it while selling, and sold units no longer show in the sell menu"],
+      } },
     { waktu: "2026-12-25T05:26:56Z", besar: true, kode: [],
       id: ["Christmas Day Mini-Update", "Hadiah di bawah pohon Natal dibuka, Santa TV Man membagikan hadiah tiap jam, dan ada dua Admin Abuse dalam sehari."],
       en: ["Christmas Day Mini-Update", "The gifts under the Christmas tree open, Santa TV Man throws gifts every hour, and there are two Admin Abuse events in one day."],
