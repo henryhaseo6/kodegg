@@ -3,8 +3,9 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import { createHash } from "node:crypto";
 import { existsSync, readFileSync, readdirSync } from "node:fs";
-import { gambarGaleri, gambarKode } from "../src/lib/banner-event.mjs";
-import { MIN_UPDATE, SUB, cukupUpdate, SUB_KEYS, gabungRiwayat, gameBerhalaman, isiKelas, isiPanduan, jangkar, JANGKAR_KELAS, kelasGame, kelasPaths, kelompokEvent, menurutSoal, subDariSlug, subGame, subPaths } from "../src/lib/halaman-game.mjs";
+import { bannerUpdate, gambarGaleri, gambarKode } from "../src/lib/banner-event.mjs";
+import { gambarAtas, gambarEntri, pilihanAtas, updateBergambar } from "../src/lib/gambar-atas.mjs";
+import { MIN_UPDATE, SUB, cukupUpdate, SUB_KEYS, gabungRiwayat, gameBerhalaman, isiKelas, isiPanduan, jangkar, JANGKAR_KELAS, kelasGame, kelasPaths, kelompokEvent, menurutSoal, punyaHalaman, riwayatGame, subDariSlug, subGame, subPaths } from "../src/lib/halaman-game.mjs";
 import { catatanGame, semuaCatatan } from "../src/lib/catatan.mjs";
 
 const NOW = Date.parse("2026-12-19T12:00:00Z");
@@ -171,4 +172,29 @@ test("gambar halaman kode: tiap entri punya berkas, dan tiap berkas punya entri"
   const kode = JSON.parse(readFileSync("src/data/gambar-kode.json", "utf8"));
   const harap = Object.entries(kode).flatMap(([id, k]) => [`${id}.webp`, ...(k.besar ? [`${id}-1200.webp`] : [])]);
   assert.deepEqual(readdirSync("public/assets/kode").sort(), harap.sort());
+});
+
+test("gambar atas: Update memakai update terbaru yang gambarnya lebar dan belum dipakai halaman lain", () => {
+  const u = (src, lebar = 768, tinggi = 432) => ({ gambar: { src, lebar, tinggi } });
+  assert.equal(gambarEntri(u("kotak", 520, 520)), null);
+  assert.equal(gambarEntri({ banner: { src: "b" }, gambar: { src: "g", lebar: 900, tinggi: 400 } }).src, "b");
+  const r = [{}, u("kotak", 520, 520), u("panduan"), u("baru"), u("lama")];
+  assert.equal(updateBergambar(r, new Set(["panduan"])), r[3]);
+  assert.equal(updateBergambar(r.slice(0, 2), new Set()), null);
+});
+
+test("gambar atas: semua halaman satu game punya gambar, dan semuanya beda", async () => {
+  for (const [id, c] of semuaCatatan()) {
+    if (!punyaHalaman(id)) continue;
+    const riwayat = (await riwayatGame(id)).map((u) => ({ ...u, banner: u.besar ? bannerUpdate(id, u.waktu) : null }));
+    const semua = [["kode", gambarKode(id)], ...subGame(id).map((sub) => [sub, gambarAtas(id, sub, c, riwayat)])], isi = new Map();
+    for (const [sub, g] of semua) {
+      assert.ok(g?.src && g.lebar && g.tinggi, `${id} ${sub}: tak ada gambar`);
+      for (const f of [g.src, g.besar].filter(Boolean)) assert.ok(existsSync(`public${f}`), `${id} ${sub}: ${f}`);
+      const h = createHash("sha1").update(readFileSync(`public${g.src}`)).digest("hex");
+      assert.ok(!isi.has(h), `${id}: gambar ${sub} sama dengan ${isi.get(h)}; pilih yang lain di data/gambar-atas.json`);
+      isi.set(h, sub);
+    }
+    for (const f of pilihanAtas(id).lewati ?? []) assert.ok(existsSync(`public${f}`), `${id} lewati: ${f}`);
+  }
 });
