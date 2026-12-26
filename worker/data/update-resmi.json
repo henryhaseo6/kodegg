@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T02:49:23.082Z",
+ "updatedAt": "2026-12-26T02:52:08.073Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -4641,6 +4641,34 @@
   ],
   "jujutsu-shenanigans": [
    {
+    "id": "1586213231880577025",
+    "waktu": "2026-12-25T22:03:11.853Z",
+    "url": "https://discord.com/channels/866699859813859349/1223753648564080690/1586142293432340593",
+    "jenis": "update",
+    "judul": {
+     "id": "Node NPC di Skill Builder, Lighting Block, dan perubahan Roulette",
+     "en": "Skill Builder NPC nodes, Lighting Block and Roulette changes"
+    },
+    "isi": {
+     "id": "Skill Builder mendapat node NPC dan NPC Command, sedangkan Build Mode mendapat Lighting Block serta playstyle Receptionist untuk NPC Block. Di Roulette, EOJ kini memunculkan curses dalam wave.",
+     "en": "Skill Builder gets the NPC and NPC Command nodes, while Build Mode gets the Lighting Block and a Receptionist playstyle for the NPC Block. In Roulette, EOJ now summons curses in waves."
+    }
+   },
+   {
+    "id": "1586213110144966808",
+    "waktu": "2026-12-25T22:02:57.245Z",
+    "url": "https://discord.com/channels/866699859813859349/1223753648564080690/1586142232161951900",
+    "jenis": "update",
+    "judul": {
+     "id": "V1.88: move Nirvana Hired Hunter dan perubahan balance",
+     "en": "V1.88: Hired Hunter move Nirvana and balance changes"
+    },
+    "isi": {
+     "id": "Hired Hunter mendapat move Nirvana serta variant Colossal Strike dan Nimble Strike untuk Whiplash. Shop menambah 8 emote baru dan sejumlah skin, dengan item christmas dan winter terbatas waktu. Cooldown Special Sky Bender naik dari 8 ke 15 detik.",
+     "en": "Hired Hunter gets the Nirvana move plus Colossal Strike and Nimble Strike variants for Whiplash. The shop adds 8 new emotes and several skins, with christmas and winter items limited-time. Sky Bender's Special cooldown rises from 8 to 15 seconds."
+    }
+   },
+   {
     "id": "1581430630389505887",
     "waktu": "2026-12-12T22:00:43.845Z",
     "url": "https://www.roblox.com/events/8773071836459172418",
@@ -6546,8 +6574,8 @@
      "en": "Present drops across all servers"
     },
     "isi": {
-     "id": "Present drop sedang berlangsung di semua server.",
-     "en": "Present drops are happening across all servers."
+     "id": "Present drop sedang berlangsung di semua server, dan pengumumannya menyebut waktu xx:12.",
+     "en": "Present drops are happening across all servers, and the announcement mentions the time xx:12."
     }
    },
    {
@@ -11457,7 +11485,13 @@
   "1586212576314921013": "078b77346f41",
   "1586212603334762617": "fcc45ba32c69",
   "1586212787246342326": "00c0e45d0c9a",
-  "1586212466210119854": "16fec4816628"
+  "1586212466210119854": "16fec4816628",
+  "1586213110144966808": "d413b192b6b1",
+  "1586213231880577025": "15d121caead7",
+  "1586212843760648457": "221fab0d0cff",
+  "1586212919610441750": "5f4da0ab958a",
+  "1586212952049193031": "08b642945f72",
+  "1586212983300816956": "29b5741fbfb2"
  },
  "ditahan": []
 }
