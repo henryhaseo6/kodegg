@@ -38,7 +38,7 @@ const HALAMAN = {
     [bilah(300, 500, 0, 330), g(a + "kingshot-hero.webp", "Kingshot", 0.27, 0.4, 1.3)],
     [bilah(300, 500, 330, 640), g(a + "wos-hero.webp", "Whiteout Survival", 0.5, 0.42, 1.2)],
     [bilah(500, 735), g(c + "genshin/1.4-1080.webp", "Genshin Impact", 0.375, 0.42, 1.15)],
-    [bilah(735, 925, 0, 410), g(c + "nikki/1.1-1200.webp", "Infinity Nikki", 0.53, 0.38, 1.3)],
+    [bilah(735, 925, 0, 410), g(c + "nikki/1.1-1200.webp", "Infinity Nikki", 0.508, 0.33, 1.33)],
     [bilah(735, 925, 410, 640), g(k + "e7-1200.webp", "Epic Seven", 0.33, 0.4, 1.3)],
     [bilah(925, 1190), g(c + "hsr/1.4-1200.webp", "Honkai: Star Rail", 0.46, 0.2, 1.4), LIME],
     [bilah(1190, 1380, 0, 230), g(c + "nte/1.0-1200.webp", "Neverness to Everness", 0.5, 0.36, 1.75)],
