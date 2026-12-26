@@ -1,6 +1,6 @@
 // Catatan KodeGG untuk Ability Craft (Roblox, grup hella aura). Bahan: #codes, #updates, #game-announcements, #server-announcements,
 // #info, dan #rules Discord resminya (6 sampai 22 Des 2026, diekspor pemilik situs 22 Des 2026), serta deskripsi, event, galeri, dan
-// badge resminya di Roblox (API publik, 22 Des 2026).
+// badge resminya di Roblox (API publik, 22 Des 2026). Season 1 Ranked: #game-announcements 25 Des 2026 19.01 UTC, "13 days left" dari gambarnya.
 //
 // Baru lima update yang tercatat, jadi catatannya tampil di halaman kode saja, tanpa halaman Update dan Panduan sendiri. Update 12 Des
 // tak dirinci di Discord: isinya cuma dari pengumuman sehari sebelumnya dan badge yang dibuat hari itu. Jumlah ability per jumlah
@@ -11,7 +11,7 @@ const t = (id, en) => ({ id, en });
 const gbr = (nama, id, en) => ({ src: `/assets/catatan/ability-craft/${nama}.webp`, w: 768, h: 432, id, en });
 
 export default {
-  diperbarui: "2026-12-24T18:17:00Z",
+  diperbarui: "2026-12-26T02:27:00Z",
   ringkas: t(
     "Ability Craft adalah game bertarung di Roblox dari grup hella aura. Kamu mencampur sampai 3 fundamental, seperti Heat, Wind, Time, dan Shadow, menjadi satu ability, lalu memakainya di arena. Pukulan yang kena memberi Hits, dan Hits dipakai untuk membuka fundamental baru. Gamenya dibuat awal Oktober 2026 dan sudah dikunjungi lebih dari 33 juta kali. Kodenya memberi Hype Pack.",
     "Ability Craft is a fighting game on Roblox by the group hella aura. You mix up to 3 fundamentals, such as Heat, Wind, Time and Shadow, into one ability and take it into the arena. Landing attacks earns Hits, and Hits unlock new fundamentals. The game was created in early October 2026 and has passed 33 million visits. Its codes give Hype Packs.",
@@ -23,9 +23,9 @@ export default {
       en: ["HYPE26 ends around 26 December, 19:12 UTC", "Worked out from the code panel the developer showed on 20 December. It gives 5 free Hype Packs."],
     },
     {
-      sampai: "2026-12-26T06:00:00Z",
-      id: ["Season baru Ranked setiap Jumat", "Season 0 dimulai 19 Desember, jadi season berikutnya jatuh pada Jumat, 25 Desember. Rank terbaikmu menentukan hadiahnya, sampai 10 Hype Pack. Developer juga menjanjikan update Ranked yang besar di hari yang sama."],
-      en: ["A new Ranked season every Friday", "Season 0 began on 19 December, so the next one falls on Friday, 25 December. Your best rank decides the reward, up to 10 Hype Packs. The developer also promised a big ranked update that same day."],
+      sampai: "2027-01-08T19:01:00Z",
+      id: ["Season 1 Ranked sampai sekitar 8 Januari", "Dimulai 25 Desember. Gambar dari developer hari itu menulis \"13 days left\", jadi season ini lebih panjang dari Season 0."],
+      en: ["Ranked Season 1 runs until around 8 January", "It began on 25 December. The developer's image that day read \"13 days left\", so this season is longer than Season 0."],
     },
     {
       sampai: "2026-12-27T06:00:00Z",
@@ -99,6 +99,7 @@ export default {
       ket: t("Pertarungan 1v1 dengan peringkat, mulai 19 Desember 2026.", "Ranked 1v1 matches, live since 19 December 2026."),
       baris: [
         { nama: t("Urutan rank", "Rank order"), id: "Bronze, Silver, Gold, Platinum, Diamond, lalu Champion.", en: "Bronze, Silver, Gold, Platinum, Diamond, then Champion." },
+        { nama: "Unranked", id: "Mainkan 5 pertandingan untuk mendapat rank.", en: "Play 5 matches to get your rank." },
         { nama: "Trophies", id: "Menang menambah trophy. Terlalu sering kalah membuatmu turun rank.", en: "Winning adds trophies. Lose too many and you drop a rank." },
         { nama: "Map", id: "Sebelum tiap pertandingan, kamu bisa mem-ban satu map.", en: "You can ban one map before every match." },
         { nama: "Champion", id: "Champion teratas mendapat nomor peringkat di badge-nya.", en: "The top Champions get their number on their badge." },
