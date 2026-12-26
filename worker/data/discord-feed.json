@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T10:01:18.581Z",
+ "updatedAt": "2026-12-26T10:29:08.599Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -23,85 +23,25 @@
  ],
  "lastIds": {
   "1582806347139907654": "1586163542992752709",
-  "1582830229150499087": "1586250521612918800",
+  "1582830229150499087": "1586326232923115766",
   "1583047144301006979": "1586249413544902686",
   "1583056298260439101": "1585837891274145852",
   "1583072703068373043": "1585945270523265164",
   "1583100724567609525": "1584285119391338707",
   "1583708059933614231": "1585954604246634549",
-  "1583710403215630387": "1586295636956024928",
+  "1583710403215630387": "1586325225027412112",
   "1583839939781599292": "1586306104546173042",
   "1584088213268594859": "1586218524584583323",
-  "1584114733475438642": "1586322948787142748",
+  "1584114733475438642": "1586325779468386337",
   "1584467313623699549": "1586294402022641778",
   "1584487925129805874": "1586253584490823886",
-  "1584636479571886150": "1586318143435972672",
+  "1584636479571886150": "1586325701928288369",
   "1584951581517021235": "1586205165084483618",
   "1585613661584494734": "1586243970198016052",
   "1585708586577952921": "1586003308101894236",
   "1586003492919709857": "1586218666427682869"
  },
  "pesan": [
-  {
-   "id": "1584467160040870040",
-   "waktu": "2026-12-21T07:06:48.930000+00:00",
-   "game": "gov",
-   "platform": "mobile",
-   "server": "NIKKE",
-   "url": "https://discord.com/channels/946719263866101821/946719766758973460/1584462885235458092",
-   "channelAsal": "NIKKE #game-news",
-   "kode": [],
-   "kandidat": [],
-   "cuplikan": "https://twitter.com/NIKKE_en/status/2132820825069989989 【Temporary Fix for a Known Issue in Champion Arena】 Commanders, To provide Commanders with a fairer competitive environment in Champion Arena Season 4, we plan to implement the following temporary measures through a hotfix o"
-  },
-  {
-   "id": "1584467160372084809",
-   "waktu": "2026-12-21T07:06:49.009000+00:00",
-   "game": "gov",
-   "platform": "mobile",
-   "server": "NIKKE",
-   "url": "https://discord.com/channels/946719263866101821/946719766758973460/1584462897898070016",
-   "channelAsal": "NIKKE #game-news",
-   "kode": [],
-   "kandidat": [],
-   "cuplikan": "https://twitter.com/NIKKE_en/status/2133108509004996976 【December 16 Update Notice】 Commanders, We conducted an update on December 16, around 15:00 – 17:00 (UTC+9). Updated resources will be loaded after you log in to the game again. The update includes the following changes: 1. "
-  },
-  {
-   "id": "1584467161018269746",
-   "waktu": "2026-12-21T07:06:49.163000+00:00",
-   "game": "gov",
-   "platform": "mobile",
-   "server": "NIKKE",
-   "url": "https://discord.com/channels/946719263866101821/946719766758973460/1584462910334173185",
-   "channelAsal": "NIKKE #game-news",
-   "kode": [],
-   "kandidat": [],
-   "cuplikan": "https://twitter.com/NIKKE_en/status/2133759169656504652 【Co-Op Battle Start Notice】 The Co-Op battle has started. The enemy for this Co-Op battle is [Kraken]. 📅 Event Period Until 20 Dec, 23:59 (UTC+9) Join the battle via Lobby → Event → Coordinated Operation! [#NIKKE](<https://"
-  },
-  {
-   "id": "1584467161466933510",
-   "waktu": "2026-12-21T07:06:49.270000+00:00",
-   "game": "gov",
-   "platform": "mobile",
-   "server": "NIKKE",
-   "url": "https://discord.com/channels/946719263866101821/946719766758973460/1584462901912146013",
-   "channelAsal": "NIKKE #game-news",
-   "kode": [],
-   "kandidat": [],
-   "cuplikan": "https://twitter.com/NIKKE_en/status/2133728955328877056 【Avatar Distribution】 Commanders, thank you for your continued support! We have prepared the SD Avatar of Quiry: Blind Rudolph for your use! Don’t forget to set it as your profile picture and enjoy a wonderful Christmas with"
-  },
-  {
-   "id": "1584467162729422860",
-   "waktu": "2026-12-21T07:06:49.571000+00:00",
-   "game": "gov",
-   "platform": "mobile",
-   "server": "NIKKE",
-   "url": "https://discord.com/channels/946719263866101821/946719766758973460/1584462893662077018",
-   "channelAsal": "NIKKE #game-news",
-   "kode": [],
-   "kandidat": [],
-   "cuplikan": "[▻](https://video.twimg.com/amplify_video/2133051293866532864/vid/avc1/1920x1080/rJoMPVz5qIGoFvWx.mp4)"
-  },
   {
    "id": "1584467163811418122",
    "waktu": "2026-12-21T07:06:49.829000+00:00",
@@ -15623,7 +15563,8 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "The MLBB × Avatar: The Last Airbender collab-exclusive Interactive Effect Pack is now available! The collab-exclusive Recall Effect Pack and Killing Notification Pack are also now available in the in-game Shop. Get yours! -# Note: Available only in regions where the collab is rel",
-   "ai": true
+   "ai": true,
+   "dihapus": true
   },
   {
    "id": "1586317012198498408",
@@ -15802,7 +15743,74 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "<@&1132507262020227103> Hey Timekeeper! New tweet has been posted on the Pirate Radio board. Please check it out! [Tweeted](https://twitter.com/Reverse1999_GL/status/2136763973240316117) The First Chiming | New Year Fan Creation Special Program Livestream Giveaway The full progra",
+   "ai": true,
+   "dihapus": true
+  },
+  {
+   "id": "1586325225027412112",
+   "waktu": "2026-12-26T10:10:06.144000+00:00",
+   "game": "r1999",
+   "platform": "mobile",
+   "server": "Reverse: 1999",
+   "url": "https://discord.com/channels/928141101846650890/1130791835606982686/1586322890171879451",
+   "channelAsal": "Reverse: 1999 #twitter-feed",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "@Radio News Hey Timekeeper! New tweet has been posted on the Pirate Radio board. Please check it out! [Tweeted](https://twitter.com/Reverse1999_GL/status/2136763973240316117) The First Chiming | New Year Fan Creation Special Program Livestream Giveaway The full program lineup is "
+  },
+  {
+   "id": "1586325701928288369",
+   "waktu": "2026-12-26T10:11:59.846000+00:00",
+   "game": "mlbb",
+   "platform": "mobile",
+   "server": "Mobile Legends: Bang Bang",
+   "url": "https://discord.com/channels/342452785658331137/499431303482179584/1586315221730066554",
+   "channelAsal": "Mobile Legends: Bang Bang #official-news",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "The MLBB × Avatar: The Last Airbender collab-exclusive Interactive Effect Pack is now available! The collab-exclusive Recall Effect Pack and Killing Notification Pack are also now available in the in-game Shop. Get yours! -# Note: Available only in regions where the collab is rel"
+  },
+  {
+   "id": "1586325702729273375",
+   "waktu": "2026-12-26T10:01:14.720Z",
+   "game": "nikki",
+   "platform": "mobile",
+   "server": "Infinity Nikki",
+   "url": "https://discord.com/channels/1245702850340978751/1248178957258330173/1586322996073857088",
+   "channelAsal": "Infinity Nikki #newsfeed",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "♾️ Whimsical Moments | Cicia Street News 🎙️ A pink-haired traveler has recently become the talk of Cicia! Curious about all the buzz, our reporter took to the streets for a special interview. Along the way, they met a mysterious guest and heard plenty of enthusiastic reactions f",
    "ai": true
+  },
+  {
+   "id": "1586325779468386337",
+   "waktu": "2026-12-26T10:00:46.830Z",
+   "game": "wuwa",
+   "platform": "mobile",
+   "server": "Wuthering Waves Official",
+   "url": "https://discord.com/channels/963760374543450182/966212676533510175/1586322879094456433",
+   "channelAsal": "Wuthering Waves Official #youtube-feed",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "Hello Rovers! **Wuthering Waves** just posted a new video! <:JinhsiHeart:1322342872782999553> https://www.youtube.com/shorts/5Q8ZOZ8I70Q [Invitation... ACCEPTED] Fresh air, clear skies. Fancy a drive later? #NewFederation #ChapteroftheYear #WutheringWaves4ꓸ0 #Anna",
+   "ai": true
+  },
+  {
+   "id": "1586326232923115766",
+   "waktu": "2026-12-26T10:14:06.445000+00:00",
+   "game": "gi",
+   "platform": "mobile",
+   "server": "Genshin Impact Official",
+   "url": "https://discord.com/channels/522681957373575168/587911855448653825/1586232453557653624",
+   "channelAsal": "Genshin Impact Official #genshin-twitter",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "https://vxtwitter.com/GenshinImpact/status/2136673356510290282 Looking Ahead: The Journey Continues #GenshinImpact #TeyvatVSPhanes #TeamCryoArchon The battle against the Heavenly Principles has drawn to a close for now, and you and your twin are preparing to set out together... T"
   }
  ]
 }
