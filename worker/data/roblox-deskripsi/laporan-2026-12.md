@@ -6270,3 +6270,78 @@ Catatan AI: NEXT CODE AT 350K LIKES adalah target like, bukan kode. Daftar kontr
 
 **Tanpa kode & tanpa catatan (2):** Malam Sama Kembar (berubah +0/−1 baris) · Raise The Biggest Family (berubah +1/−1 baris)
 
+## 2026-12-26 15:34 UTC — API (claude-haiku-5-5)
+Dibaca 2 deskripsi · 21 kode · 18 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **FROZENTHRONE** · Arise Crossover — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **MERRYMONARCHS** · Arise Crossover — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **HEAVENSGATE** · Arise Crossover — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **FINALARISE** · Arise Crossover — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **FINALMONARCH** · Arise Crossover — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **ARCHITECT** · Arise Crossover — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **LABYRINTH** · Arise Crossover — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **ECLIPSE** · Arise Crossover — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **TOTALECLIPSE** · Arise Crossover — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **BLOODMOON** · Arise Crossover — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **BLOODMOONMANOR** · Arise Crossover — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **NIGHTFALLS** · Arise Crossover — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **PUMPKINHOLLOW** · Arise Crossover — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **MONARCHSNIGHT** · Arise Crossover — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **SOULCANDY** · Arise Crossover — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **ARISECROSSOVER** · Arise Crossover — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **WEAREBACK** · Arise Crossover — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **1BGZIRU** · Arise Crossover — ada di ARSIP (expired) di sumber → tidak tampil
+
+### Arise Crossover · 3179 pemain · [deskripsi](https://www.roblox.com/games/87039211657390/)
+Versi 2026-12-26 15:22 UTC · berubah +8/−8 baris
+  + `ARISE CROSSOVER | THE FROZEN THRONE ❄️ + CHAMPIONS ⚔️`
+  + `❄️ THE FROZEN THRONE (Part 3): new raid for 1 to 4 hunters! Beat the FROST SOVEREIGN and claim his shadow`
+  + `⚔️ NEW: CHAMPION TRIALS: Stormblade Vermillion, Swarmlord Ziru and Frostbear`
+  + `🏰 NEW: BOUNDLESS CASTLE: a solo climb with no top floor`
+  + `🏝️ NEW ISLAND: Fallen Midland`
+  + `🎁 Free Christmas gift for every hunter until January 6`
+  + `🎁 CODES: FROZENTHRONE, MERRYMONARCHS, KRAMPUSNIGHT, WINTERFALLS, HEAVENSGATE, FINALARISE, FINALMONARCH, ARCHITECT, LABYRINTH, ECLIPSE, TOTA`
+  + `Inspired by the anime SOLO LEVELING.`
+  − `ARISE CROSSOVER | KRAMPUS NIGHT 😈 + PIXEL GATE 🎮`
+  − `😈 KRAMPUS NIGHT (Part 2): new mode Krampus Hunt! Pick your targets and face the Krampus himself`
+  − `👑 Craft the YULE MONARCH with Snowflakes`
+  − `🎅 Santa's Helper: help newer players for the Northern Lights aura`
+  − `🎮 NEW: PIXEL GATE: Solo Leveling battles in pixel art, the endless Gate Tower and 8 Pixel shadows to WEAR`
+  − `❄️ Still live: 3 Christmas islands, Gift Rush, Blizzard Trial, WINTER PASS`
+  − `🎁 CODES: KRAMPUSNIGHT, WINTERFALLS, HEAVENSGATE, FINALARISE, FINALMONARCH, ARCHITECT, LABYRINTH, ECLIPSE, TOTALECLIPSE, BLOODMOON, BLOODMOO`
+  − `Inspired by the anime SOLO LEVELING. The official Arise 1.0 is a new game, already in development.`
+Kode:
+- BARU · **FROZENTHRONE** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **MERRYMONARCHS** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **KRAMPUSNIGHT** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **WINTERFALLS** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- BARU · **HEAVENSGATE** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- BARU · **FINALARISE** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- BARU · **FINALMONARCH** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- BARU · **ARCHITECT** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- BARU · **LABYRINTH** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- BARU · **ECLIPSE** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- BARU · **TOTALECLIPSE** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- BARU · **BLOODMOON** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- BARU · **BLOODMOONMANOR** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- BARU · **NIGHTFALLS** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- BARU · **PUMPKINHOLLOW** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- BARU · **MONARCHSNIGHT** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- BARU · **SOULCANDY** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- BARU · **ARISECROSSOVER** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- BARU · **WEAREBACK** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- BARU · **1BGZIRU** — ada di ARSIP (expired) di sumber → tidak tampil
+
+### Camper Van · 2016 pemain · [deskripsi](https://www.roblox.com/games/5152425034/)
+Versi 2026-12-26 15:22 UTC · berubah +3/−4 baris
+  + `[🎆 New Year Update]`
+  + `>🌲 New Destination`
+  + `>🔥 Hyper coil`
+  − `[❄️Winter Update]`
+  − `> 🎄Christmas Theme`
+  − `>🎶 Dynamic Music`
+  − `>🏡 New locations`
+Kode:
+- **WinterUpdate26** — hadiah: 67 tokens — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+

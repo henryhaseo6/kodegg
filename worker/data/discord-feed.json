@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T15:01:22.790Z",
+ "updatedAt": "2026-12-26T15:22:11.961Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -32,7 +32,7 @@
   "1583710403215630387": "1586335733654757480",
   "1583839939781599292": "1586306104546173042",
   "1584088213268594859": "1586386811641528366",
-  "1584114733475438642": "1586392948411465820",
+  "1584114733475438642": "1586400218130288682",
   "1584467313623699549": "1586294402022641778",
   "1584487925129805874": "1586253584490823886",
   "1584636479571886150": "1586379769648390316",
@@ -42,31 +42,6 @@
   "1586003492919709857": "1586218666427682869"
  },
  "pesan": [
-  {
-   "id": "1584487094242386042",
-   "waktu": "2026-12-21T08:23:26.608Z",
-   "game": "wos",
-   "platform": "mobile",
-   "server": "Whiteout Survival",
-   "url": "https://discord.com/channels/973157270554804264/973157271154614274/1584486444100096171",
-   "channelAsal": "Whiteout Survival #patch-notes",
-   "kode": [],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "26. Spectral Ice Shack Optimization: Added cumulative Vivid Jam spending reward tiers. During the event, Chiefs can claim the corresponding rewards once their total Vivid Jam spending reaches the required amounts. 27. State of Power Preparation Points Rule Optimization: If a Chie",
-   "ai": true,
-   "dihapus": true
-  },
-  {
-   "id": "1584487796666535999",
-   "waktu": "2026-12-21T08:28:49.085000+00:00",
-   "jenis": "follow",
-   "game": "operation-z-day",
-   "platform": "roblox",
-   "server": "jCaffie's Games #📢┃announcements",
-   "kandidat": []
-  },
   {
    "id": "1584487821291556946",
    "waktu": "2026-12-21T08:28:54.956000+00:00",
@@ -15894,6 +15869,57 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "[UPDATE 8 IS COMING](https://ro.blox.com/Ebh5?pid=share&is_retargeting=true&af_dp=roblox%3A%2F%2Fnavigation%2Fevent_details%3Feventid%3D5743707847856882319&af_web_dp=https%3A%2F%2Fwww.roblox.com%2Fevents%2F5743707847856882319) COME JOIN FISH FOR SECRET ANIMALS LAST <t:1798297200:",
+   "ai": true
+  },
+  {
+   "id": "1586400152422318223",
+   "waktu": "2026-12-26T15:04:47.029Z",
+   "game": "fish-for-secret-animals",
+   "platform": "roblox",
+   "server": "Fish for Secret Animals",
+   "url": "https://discord.com/channels/1572449401169772596/1573232393190514728/1586399384034091240",
+   "channelAsal": "Fish for Secret Animals #codes",
+   "kode": [
+    {
+     "code": "ROCKET",
+     "reward": null,
+     "endsAt": null
+    },
+    {
+     "code": "FIREWORKS",
+     "reward": null,
+     "endsAt": null
+    },
+    {
+     "code": "SPARKLER",
+     "reward": null,
+     "endsAt": null
+    },
+    {
+     "code": "BOOM",
+     "reward": null,
+     "endsAt": null
+    }
+   ],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "``BOOM`` ``ROCKET`` ``FIREWORKS`` ``SPARKLER``",
+   "ai": true
+  },
+  {
+   "id": "1586400218130288682",
+   "waktu": "2026-12-26T14:59:13.972Z",
+   "game": "throw-an-egg-into-space",
+   "platform": "roblox",
+   "server": "Throw An Egg Into Space",
+   "url": "https://discord.com/channels/1576959632059138091/1576959633636196359/1586397987092045875",
+   "channelAsal": "Throw An Egg Into Space #announcements",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "Thanks for coming to the LUCK HOUR!",
    "ai": true
   }
  ]
