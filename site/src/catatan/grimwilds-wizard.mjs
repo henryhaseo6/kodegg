@@ -153,8 +153,57 @@ export const boss = {
   judul: t("Tips tiap boss dari pemain", "Boss tips from players"),
   ket: t("Dikumpulkan dari obrolan 12 utas build, 19 sampai 26 Desember. Ini pengalaman pemain, bukan catatan developer.", "Collected from the chat in 12 build threads, 19 to 26 December. These are players' experiences, not developer notes."),
   baris: [
-    { nama: "Sable", id: "Boss burung gagak di zone pertama. Dia mengumumkan larangan di tengah layar, dan di Last Stand (tahap terakhirnya) ada larangan baru tiap turn. No Guarding: jangan Guard di ronde itu. Kneel: jangan menyerang dia di giliranmu. No Healing: jangan pakai skill atau item penyembuh, sedangkan lifesteal dan pasif aman. Kalau dilanggar, mahkotanya memukulmu.", en: "The raven boss of the first zone. He announces rules in the middle of the screen, and in his Last Stand (the final phase) there is a new one every turn. No Guarding: don't Guard this round. Kneel: don't attack him on your turn. No Healing: don't use a healing skill or item, while lifesteal and passives are safe. Break the rule and the crown strikes you.", foto: [g("sable-no-guarding", "Larangan No Guarding di tengah layar", "The No Guarding rule in the middle of the screen")] },
-    { nama: "Oriel", id: "Saudara Sable, di fight yang sama di akhir zona pertama. Serangan areanya sering menghabisi summon Soulwarden dan pemain dengan HP kecil. Paladin paling mudah mengalahkannya.", en: "Sable's brother, in the same fight at the end of the first zone. Their area attacks often wipe out a Soulwarden's summons and anyone with little health. A Paladin has the easiest time in this fight." },
+    {
+      nama: "Oriel",
+      id: "Boss pertama di akhir zona pertama. Sable, saudaranya, menyusul di fight yang sama. Serangan areanya sering menghabisi summon Soulwarden dan pemain dengan HP kecil. Paladin paling mudah mengalahkannya.",
+      en: "The first boss at the end of the first zone. Sable, his brother, follows in the same fight. Oriel's area attacks often wipe out a Soulwarden's summons and anyone with little health. A Paladin has the easiest time here.",
+      butir: {
+        id: [
+          "Dia dibantu Grim Huntsman, yang memanggil seekor serigala.",
+          "Di sekitar setengah HP dia berubah jadi Consumed.",
+          "Sesudah itu datang Vael's Bloom. Pilihannya: Guard, atau cabut tunas di bawah kakimu dengan Pluck the Bloom, skill gratis yang muncul di bar skill-mu.",
+          "Bisa juga habisi Oriel di turn itu, seperti di klip 80shinyonly (Paladin, 25 Desember). Gambar di sini dari klip itu.",
+        ],
+        en: [
+          "He has help from a Grim Huntsman, who brings a wolf.",
+          "At about half health he becomes Consumed.",
+          "Then comes Vael's Bloom. You either Guard, or pull out the sprout under your feet with Pluck the Bloom, a free skill that appears in your skill bar.",
+          "Finishing Oriel in that same turn works too, as in the clip by 80shinyonly (Paladin, 25 December). The pictures here come from that clip.",
+        ],
+      },
+      foto: [g("oriel-bloom", "Peringatan Vael's Bloom di tengah layar", "The Vael's Bloom warning in the middle of the screen"), g("oriel-pluck", "Pluck the Bloom muncul di bar skill, tanpa mana", "Pluck the Bloom shows up in the skill bar and costs no mana")],
+    },
+    {
+      nama: "Sable",
+      id: "Boss burung gagak, masuk begitu Oriel kalah. Dia mengumumkan larangan di tengah layar. Kalau dilanggar, mahkotanya memukulmu.",
+      en: "The raven boss, who enters as soon as Oriel falls. He announces rules in the middle of the screen. Break one and the crown strikes you.",
+      butir: {
+        id: [
+          "No Guarding: jangan Guard di ronde itu.",
+          "Kneel: jangan menyerang dia di giliranmu.",
+          "No Healing: jangan pakai skill atau item penyembuh. Lifesteal dan pasif aman.",
+          "He Reads You: ikon mata di skill-mu artinya dia sudah membaca skill itu. Kalau tetap kamu pakai, muncul jarum yang berputar. Tekan Space atau klik waktu jarumnya di bagian biru (frost), sampai muncul \"Outwitted\", dan skill-mu tetap jalan. Di klip 80shinyonly, skill tanpa ikon mata tidak memunculkan jarum.",
+          "Ascendant: di sekitar sepertiga HP dia terbang dan tidak turun lagi.",
+          "Last Stand: waktu hampir kalah dia minta kamu bertahan dua turn, dengan larangan baru tiap turn. Tidak perlu menyerang lagi. Guard saja kalau tidak sedang dilarang.",
+        ],
+        en: [
+          "No Guarding: don't Guard this round.",
+          "Kneel: don't attack him on your turn.",
+          "No Healing: don't use a healing skill or item. Lifesteal and passives are safe.",
+          "He Reads You: an eye icon on a skill means he has read it. If you use it anyway, a dial with a spinning needle appears. Press Space or click while the needle is in the blue part (the frost). \"Outwitted\" means you made it, and your skill goes through. In 80shinyonly's clip, skills without the eye never brought up the dial.",
+          "Ascendant: at about a third of his health he takes to the air and stays there.",
+          "Last Stand: when he is almost beaten, you have to survive two turns, with a new rule each turn. You don't need to attack any more. Just Guard, unless that is what he forbids.",
+        ],
+      },
+      foto: [
+        g("sable-no-guarding", "Larangan No Guarding", "The No Guarding rule"),
+        g("sable-kneel", "Larangan Kneel", "The Kneel rule"),
+        g("sable-no-healing", "Larangan No Healing, juga tertulis di kiri bawah layar", "The No Healing rule, also written at the bottom left of the screen"),
+        g("sable-eyes", "Ikon mata: Sable sudah membaca Rebuke dan Consecrate", "Eye icons: Sable has read Rebuke and Consecrate"),
+        g("sable-reads-1", "Tunggu jarumnya sampai ke bagian biru, lalu tekan Space atau klik", "Wait for the needle to reach the blue part, then press Space or click"),
+        g("sable-reads-2", "Outwitted: berhasil, skill-mu jalan seperti biasa", "Outwitted: you made it, and the skill works as usual"),
+      ],
+    },
     { nama: t("Gua tambang (Ironsnout's Mine)", "The mine cave (Ironsnout's Mine)"), id: "Sejak 21 Desember gua ini punya peta dan boss baru, Ironsnout, menggantikan Rootmaw. Dari sini datang Orehide Girdle, sabuk dengan lifesteal, dan bahan Emerald Ring. Banyak run solo berakhir di sini karena pemain datang terlalu cepat, jadi tunggu sampai setengah gear-mu jadi. Waktu lift mau berangkat, kamu punya 45 detik untuk kembali.", en: "Since 21 December this cave has a new map and a new boss, Ironsnout, in place of Rootmaw. It gives the Orehide Girdle, a belt with lifesteal, and the material for Emerald Rings. Many solo runs end here because players come too early, so wait until half your gear is done. When the lift is about to leave, you have 45 seconds to get back." },
     { nama: "Murkwyrm, Thorn Garden, Hexmaw", id: "Tiga yang paling sering disarankan untuk dilewati kalau kamu tidak butuh drop-nya. Pertarungan Hexmaw sangat lama tanpa serangan area.", en: "The three that players most often tell you to skip unless you need the drop. The Hexmaw fight drags on if you have no area attacks." },
     {
