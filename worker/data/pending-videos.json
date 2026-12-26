@@ -1,67 +1,6 @@
 [
   {
     "platform": "ROBLOX",
-    "id": "stand-out",
-    "name": "STAND OUT",
-    "displayName": "[SBR] STAND OUT",
-    "slug": "stand-out",
-    "players": 44276,
-    "redeemNote": {
-      "en": "To use codes in STAND OUT, you must first join the Studio Umbra: Europa community.",
-      "links": [
-        {
-          "label": "Studio Umbra: Europa",
-          "url": "https://www.roblox.com/communities/35845070/Studio-Umbra-Europa#!/about"
-        }
-      ],
-      "kind": "syarat"
-    },
-    "alias": null,
-    "rank": 44276,
-    "newCodes": [
-      {
-        "code": "300KLIKESWOWREALEU",
-        "reward": "",
-        "denSejak": "2026-12-26T16:52:33.028Z",
-        "firstSeenAt": "2026-12-26T20:02:05.794Z",
-        "lemah": true,
-        "date": "2026-12-26T16:52:33.028Z"
-      }
-    ],
-    "activeCount": 2,
-    "fetchedAt": "2026-12-26T20:12:59.251Z",
-    "kodeResmi": [],
-    "allCodes": [
-      "300KLIKESWOWREALEU",
-      "THANKFULFORSTANDOUT"
-    ],
-    "displayCodes": [
-      {
-        "code": "300KLIKESWOWREALEU",
-        "reward": "",
-        "isNew": true
-      },
-      {
-        "code": "THANKFULFORSTANDOUT",
-        "reward": "3 Mysterious Arrows, 500 Dalas, and 2x EXP (60 minutes)",
-        "isNew": false
-      }
-    ],
-    "descCodes": [
-      {
-        "code": "300KLIKESWOWREALEU",
-        "reward": "",
-        "isNew": true
-      },
-      {
-        "code": "THANKFULFORSTANDOUT",
-        "reward": "3 Mysterious Arrows, 500 Dalas, and 2x EXP (60 minutes)",
-        "isNew": false
-      }
-    ]
-  },
-  {
-    "platform": "ROBLOX",
     "id": "half-punch",
     "name": "Half Punch",
     "displayName": "[WEAPONS] Half Punch",
