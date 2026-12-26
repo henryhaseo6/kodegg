@@ -24,6 +24,7 @@ import SyaratRedeem from "../../../components/SyaratRedeem.astro";
 import Lencana from "../../../components/Lencana.astro";
 import CodeInsights from "../../../components/CodeInsights.astro";
 import CatatanGame from "../../../components/CatatanGame.astro";
+import KotakAngka from "../../../components/KotakAngka.astro";
 import GambarAtas from "../../../components/GambarAtas.astro";
 import { gambarKode } from "../../../lib/banner-event.mjs";
 import UpdateResmi from "../../../components/UpdateResmi.astro";
@@ -271,6 +272,9 @@ const archRows = [
 
 // Gambar resmi di belakang judul (beda dari gambar di halaman Update dan Panduan).
 const sampul = gambarKode(g.id);
+const genre = genreHubs.length
+  ? genreHubs.slice(0, 2).map((h) => ({ label: h.label, href: genreHubPath(lang, h.slug) }))
+  : (g.genres ?? []).slice(0, 2).map((k) => ({ label: RGENRE_LABEL[k] ?? k }));
 ---
 
 <Base lang={lang} title={meta.title} description={meta.desc} paths={robloxGamePaths(slug)} jsonLd={jsonLd} noindex={!g.indexable} iklan={iklan} ogImage={existsSync(`public/assets/og/roblox/${g.id}.png`) ? `/assets/og/roblox/${g.id}.png` : "/assets/og/roblox-hub.png"}>
@@ -289,17 +293,16 @@ const sampul = gambarKode(g.id);
       <img class:list={["gp-cover", { "gp-mute": g.hilangSejak }]} src={g.icon} alt={g.name} width="60" height="60" onerror="this.style.visibility='hidden'" />
       <div class="gp-ttl">
         <h1>{codesH1}</h1>
-        <span class="gp-sub">
-          <span class="gp-tag">ROBLOX</span>{" "}
-          {g.hilangSejak
-            ? <span class="gp-bad">{id ? `tutup sejak ${hilangTgl}` : `closed since ${hilangTgl}`}</span>
-            : <span title={id ? "Pemain konkuren (data resmi Roblox, tiap jam)" : "Concurrent players (official Roblox data, hourly)"}><b>{fmtPlayers(g.players || 0)}</b> {id ? "pemain" : "players"}</span>}
-          <span> · <b>{g.hilangSejak ? jumlahTercatat : resmi.length + lain.length}</b> {g.hilangSejak ? (id ? "kode di arsip" : jumlahTercatat === 1 ? "archived code" : "archived codes") : id ? "kode aktif" : "active codes"}</span>
-          {g.verifiedCount > 0 && !g.hilangSejak && <span class="gp-ok"> · ✓ {g.verifiedCount} {id ? "terverifikasi" : "verified"}</span>}
-          {genreHubs.length
-            ? <span> · {genreHubs.slice(0, 2).map((h, i) => <>{i > 0 && " · "}<a class="gp-genre" href={genreHubPath(lang, h.slug)}>{h.label}</a></>)}</span>
-            : g.genres?.length ? <span> · {g.genres.slice(0, 2).map((k) => RGENRE_LABEL[k] ?? k).join(" · ")}</span> : null}
-        </span>
+        <KotakAngka jenis="roblox" isi={[
+          g.hilangSejak
+            ? { n: hilangTgl, label: id ? "tutup sejak" : "closed since", ikon: "waktu", nada: "merah", teks: true }
+            : { n: fmtPlayers(g.players || 0), label: id ? "pemain" : "players", ikon: "pemain", ket: id ? "Pemain konkuren (data resmi Roblox, tiap jam)" : "Concurrent players (official Roblox data, hourly)" },
+          g.hilangSejak
+            ? { n: jumlahTercatat, label: id ? "kode di arsip" : jumlahTercatat === 1 ? "archived code" : "archived codes", ikon: "arsip" }
+            : { n: semuaKode.length, label: id ? "kode aktif" : semuaKode.length === 1 ? "active code" : "active codes", ikon: "kode" },
+          !g.hilangSejak && g.verifiedCount > 0 && { n: g.verifiedCount, label: id ? "terverifikasi" : "verified", ikon: "cek", nada: "hijau" },
+          genre.length > 0 && { daftar: genre, label: "genre", ikon: "genre" },
+        ]} />
       </div>
       <div class="gp-acts">
         <button class="kg-btn gp-fav" data-fav={g.id} type="button" aria-pressed="false" aria-label={id ? "Simpan ke favorit" : "Save to favorites"}>

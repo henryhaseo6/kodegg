@@ -20,5 +20,5 @@ test("tiap halaman yang memasang menu memasang breadcrumb tepat di bawahnya", ()
 test("tab Roblox ada di bawah gambar atas, bukan di atasnya", () => {
   const pakai = berkas.map((f) => [f, readFileSync(new URL(f, akar), "utf8")]).filter(([, s]) => s.includes("<RobloxNav "));
   assert.equal(pakai.length, 4);
-  for (const [f, s] of pakai) assert.match(s, /<\/KepalaHalaman>\s*<RobloxNav lang=\{lang\} /, f);
+  for (const [f, s] of pakai) assert.match(s, /<KepalaHalaman[\s\S]*?\n\s*(?:\]\} )?\/>\s*<RobloxNav lang=\{lang\} /, f);
 });

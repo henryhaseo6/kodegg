@@ -97,13 +97,13 @@ function fmtPlayers(n) {
   <Header lang={lang} active={null} paths={robloxHomePaths()} />
   <Breadcrumb lang={lang} items={[{ label: "Roblox" }]} />
   <main id="main" class="rb">
-    <KepalaHalaman lang={lang} banner="roblox" ungu chip="ROBLOX" judul={id ? "Kode Roblox terbaru" : "Latest Roblox codes"} ket={id
+    <KepalaHalaman lang={lang} banner="roblox" jenis="roblox" judul={id ? "Kode Roblox terbaru" : "Latest Roblox codes"} ket={id
             ? `Kode aktif untuk ${games.length.toLocaleString("id-ID")} game Roblox populer. Tiap jam kami membandingkan Discord resmi developer, deskripsi resmi game, dan beberapa situs pelacak kode. Cari game, lalu klik untuk lihat semua kode dan cara redeem.`
-            : `Active codes for ${games.length.toLocaleString("en-GB")} popular Roblox games. Every hour we compare developers' official Discords, official game descriptions and several code trackers. Search for a game, then click it to see all its codes and how to redeem them.`}>
-      {[[games.length, id ? "game" : "games"], [home.counts.active, id ? "kode aktif" : "active codes"], [home.counts.archived, id ? "arsip" : "archived"]].map(([n, label]) => (
-          <span><b>{new Intl.NumberFormat(id ? "id-ID" : "en-GB").format(n)}</b>{label}</span>
-        ))}
-    </KepalaHalaman>
+            : `Active codes for ${games.length.toLocaleString("en-GB")} popular Roblox games. Every hour we compare developers' official Discords, official game descriptions and several code trackers. Search for a game, then click it to see all its codes and how to redeem them.`} angka={[
+      { n: fmtN(games.length), label: id ? "game" : "games", ikon: "game" },
+      { n: fmtN(home.counts.active), label: id ? "kode aktif" : "active codes", ikon: "kode" },
+      { n: fmtN(home.counts.archived), label: id ? "kode diarsip" : "archived codes", ikon: "arsip" },
+    ]} />
     <RobloxNav lang={lang} active="all" />
 
     <div class="rb-body">

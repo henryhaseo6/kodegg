@@ -111,16 +111,17 @@ const jsonLd = [
     <KepalaHalaman
       lang={lang}
       banner="minggu-ini"
-      ungu
-      chip="ROBLOX"
+      jenis="roblox"
       judul={id ? `Kode Roblox Minggu Ini (${my})` : `Roblox Game Codes This Week (${my})`}
       ket={id
         ? `Semua kode Roblox yang terdaftar dalam 7 hari terakhir dari ${data.katalogGame.toLocaleString("id-ID")} game yang dipantau. Diurutkan dari game yang paling ramai, diperbarui tiap jam.`
         : `Every Roblox code listed in the last 7 days across ${data.katalogGame.toLocaleString("en-GB")} tracked games. Sorted by most players, updated hourly.`}
-    >
-      <span><b>{data.totalKode}</b>{id ? "kode baru" : "new codes"}</span>
-      <span><b>{data.totalGame}</b>{id ? "game" : "games"}</span>
-    </KepalaHalaman>
+      angka={[
+        { n: data.totalKode, label: id ? "kode baru" : "new codes", ikon: "kode" },
+        { n: data.totalGame, label: id ? "game" : "games", ikon: "game" },
+        { n: id ? "7 hari" : "7 days", label: id ? "terakhir" : "covered", ikon: "waktu" },
+      ]}
+    />
     <RobloxNav lang={lang} active="week" />
     <div class="rb-body">
       <div class="rb-main">

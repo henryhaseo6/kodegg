@@ -57,11 +57,13 @@ const L = {
     banner="kalender"
     judul={id ? "Kalender event semua game" : "Event calendar for every game"}
     ket={id ? "Event dan banner game Roblox dan mobile dengan jam mulai dan berakhirnya." : "Events and banners in Roblox and mobile games, with their start and end times."}
+    angka={[
+      { n: angka(events.length), label: id ? "event & banner" : "events & banners", ikon: "event" },
+      { n: angka(groups.length), label: id ? "game" : "games", ikon: "game" },
+      { n: angka(soon), label: id ? "berakhir < 48 jam" : "ending < 48h", ikon: "waktu", nada: "kuning" },
+      { n: angka(upcoming), label: id ? "belum mulai" : "not started", ikon: "update" },
+    ]}
   >
-    <span><b>{angka(events.length)}</b>{id ? "event & banner" : "events & banners"}</span>
-    <span><b>{angka(groups.length)}</b>{id ? "game" : "games"}</span>
-    <span class="cal-warn"><b>{angka(soon)}</b>{id ? "berakhir dalam 48 jam" : "ending within 48h"}</span>
-    <span><b>{angka(upcoming)}</b>{id ? "belum mulai" : "not started yet"}</span>
     <span>{id ? "Waktu lokalmu" : "Your local time"} <span data-kg-zone>GMT+7</span></span>
     <span class="cal-view">
       <a href={route("news", lang)}>{id ? "DAFTAR" : "LIST"}</a>
@@ -114,7 +116,6 @@ const L = {
 <style is:global>
   .cal { font-family: var(--mono); }
   .cal .fp-empty { text-align: center; color: var(--muted); font-size: 13px; padding: 34px 20px; }
-  .cal .kh-meta .cal-warn, .cal .kh-meta .cal-warn b { color: var(--warn); }
   .cal-view { display: flex; border: 1px solid var(--line3); font-size: 11.5px; font-weight: 700; }
   .cal-view > * { padding: 7px 12px; color: var(--muted); text-decoration: none; }
   .cal-view .on { background: var(--surface2); color: var(--acc); }

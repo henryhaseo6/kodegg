@@ -38,9 +38,10 @@ const baris = [...data.updates.map((u) => ({ u, ms: Date.parse(u.waktu) })), ...
 <Header lang={lang} active="news" paths={langPaths("news")} />
 <Breadcrumb lang={lang} items={[{ label: tr("nav.news") }]} />
 <main id="main" class="fp">
-  <KepalaHalaman lang={lang} banner="update" judul={tr("feed.title")} ket={tr("feed.desc")}>
-      <span><b>{fmtNum(baris.length)}</b>{tr("feed.shown")}</span>
-      <span><b>{fmtNum(data.jumlahGame)}</b>{id ? "game" : "games"}</span>
+  <KepalaHalaman lang={lang} banner="update" judul={tr("feed.title")} ket={tr("feed.desc")} angka={[
+      { n: fmtNum(baris.length), label: tr("feed.shown"), ikon: "update" },
+      { n: fmtNum(data.jumlahGame), label: id ? "game" : "games", ikon: "game" },
+    ]}>
       <a class="kg-btn-acc" href={route("calendar", lang)}>
         <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18"></rect><path d="M16 2v4M8 2v4M3 10h18"></path></svg>
         {id ? "KALENDER EVENT" : "EVENT CALENDAR"}

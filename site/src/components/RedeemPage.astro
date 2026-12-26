@@ -88,11 +88,11 @@ const L = {
 <Breadcrumb lang={lang} items={[{ label: tr("nav.codes") }]} />
 
 <main id="main" class="kp">
-  <KepalaHalaman lang={lang} banner="kode" judul={tr("page.title")} ket={tr("page.desc")} chip="MOBILE">
-    <span><b>{fmtNum(data.counts.active)}</b>{tr("stat.active")}</span>
-    <span><b>{fmtNum(data.games.length)}</b>{tr("stat.games")}</span>
-    <span><b>{fmtNum(data.counts.archived)}</b>{tr("stat.archived")}</span>
-  </KepalaHalaman>
+  <KepalaHalaman lang={lang} banner="kode" judul={tr("page.title")} ket={tr("page.desc")} jenis="mobile" angka={[
+    { n: fmtNum(data.counts.active), label: tr("stat.active"), ikon: "kode" },
+    { n: fmtNum(data.games.length), label: tr("stat.games"), ikon: "game" },
+    { n: fmtNum(data.counts.archived), label: tr("stat.archived"), ikon: "arsip" },
+  ]} />
 
   <!-- Strip "sejak kunjungan terakhir" — diisi skrip dari localStorage. -->
   <div class="kp-since" data-since hidden>

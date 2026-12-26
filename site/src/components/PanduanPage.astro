@@ -26,10 +26,11 @@ const terbaru = data[0]?.ubah;
 <main id="main">
 <KepalaHalaman lang={lang} banner="panduan" judul={id ? "Semua panduan game" : "All game guides"} ket={id
     ? `${data.length} game dengan ${f(topik)} topik: tier list, build, boss, peluang, dan biaya upgrade. Isinya dirangkum dari catatan resmi developer dan pemain di Discord gamenya.`
-    : `${data.length} games and ${f(topik)} topics: tier lists, builds, bosses, odds and upgrade costs. Put together from the developers' official notes and the players on each game's Discord.`}>
-  <span><b>{jumlah("roblox")}</b>{id ? "game Roblox" : "Roblox games"}</span>
-  <span><b>{jumlah("mobile")}</b>{id ? "game mobile" : "mobile games"}</span>
-</KepalaHalaman>
+    : `${data.length} games and ${f(topik)} topics: tier lists, builds, bosses, odds and upgrade costs. Put together from the developers' official notes and the players on each game's Discord.`} angka={[
+    { n: f(topik), label: id ? "topik panduan" : "guide topics", ikon: "panduan" },
+    { n: jumlah("roblox"), label: id ? "game Roblox" : "Roblox games", ikon: "game", nada: "ungu" },
+    { n: jumlah("mobile"), label: id ? "game mobile" : "mobile games", ikon: "mobile" },
+  ]} />
 <div class="pd" data-pd data-per={PER} data-isi={`/cari-panduan.json?v=${CARI_V}`}>
 
   <div class="pd-alat">

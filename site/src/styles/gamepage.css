@@ -1,13 +1,10 @@
 /* Tata letak halaman per game (mobile & Roblox) — tampilan Konsol. */
 .gp { font-family: var(--mono); }
 .gp-hero { max-width: 1440px; margin: 0 auto; box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: center; gap: 14px 16px; padding: 20px; border-bottom: 1px solid var(--line); }
-.gp-cover { width: 60px; height: 60px; border-radius: 12px; object-fit: cover; flex: none; }
+.gp-cover { width: 92px; height: 92px; border-radius: 14px; object-fit: cover; flex: none; }
 .gp-cover.gp-mute { filter: grayscale(0.6); }
-.gp-ttl { flex: 1 1 360px; min-width: 0; display: flex; flex-direction: column; gap: 6px; }
+.gp-ttl { container: judul / inline-size; flex: 1 1 480px; min-width: 0; display: flex; flex-direction: column; gap: 10px; }
 .gp-ttl h1 { margin: 0; font-family: "Space Grotesk", sans-serif; font-weight: 700; font-size: clamp(24px, 3.2vw, 30px); line-height: 1.15; color: #fff; letter-spacing: -0.01em; }
-.gp-sub { font-size: 12px; color: var(--muted); }
-.gp-sub b { color: var(--acc); }
-.gp-warn { color: var(--warn); }
 .gp-acts { display: flex; flex-wrap: wrap; gap: 8px; }
 /* Gambar resmi di belakang judul halaman kode, update, panduan, dst. (GambarAtas.astro): kanan di komputer, di atas judul di HP. */
 .gp-hero.ada-gambar { position: relative; isolation: isolate; overflow: hidden; min-height: 260px; padding-bottom: 28px; align-items: flex-end; }
@@ -18,6 +15,13 @@
 .gp-gbr figcaption a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
 .gp-gbr figcaption a:hover { color: #fff; }
 .ada-gambar .gp-acts > * { background-color: var(--bg); }
+/* HP dan tablet: gambar selebar layar di atas, judul dan kotak angkanya di bawah gambar. */
+@media (max-width: 1100px) {
+  .gp-hero.ada-gambar { min-height: 0; padding-top: min(42vw, 310px); }
+  .gp-gbr { width: 100%; }
+  .gp-gbr img { height: min(54vw, 400px); -webkit-mask-image: none; mask-image: none; }
+  .gp-gbr::after { inset: min(21.6vw, 160px) 0 auto; height: calc(min(32.4vw, 240px) + 1px); }
+}
 .gp-fav[aria-pressed="true"] { color: var(--acc); border-color: var(--acc); }
 .gp-yt svg { color: #ff3355; }
 .gp-notice { max-width: 900px; margin: 18px 20px 0; padding: 14px 18px; border: 1px solid rgba(255, 177, 60, 0.45); background: rgba(255, 177, 60, 0.07); }
@@ -91,14 +95,13 @@
   .gp-side { position: static; max-height: none; overflow: visible; }
 }
 @media (max-width: 760px) {
-  .gp-hero { padding: 16px 14px; }
-  .gp-cover { width: 48px; height: 48px; }
-  .gp-hero.ada-gambar { min-height: 0; padding-top: min(42vw, 230px); padding-bottom: 28px; align-items: center; }
-  .ada-gambar .gp-ttl { flex-basis: 220px; }
-  .gp-gbr { width: 100%; }
-  .gp-gbr img { height: min(54vw, 300px); -webkit-mask-image: none; mask-image: none; }
-  .gp-gbr::after { inset: min(21.6vw, 120px) 0 auto; height: calc(min(32.4vw, 180px) + 1px); }
-  .gp-acts { width: 100%; }
+  /* Ikon di samping judul, lalu kotak angka dan tombol selebar layar. */
+  .gp-hero { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 12px; padding: 16px 14px; }
+  .gp-cover { width: 52px; height: 52px; border-radius: 12px; }
+  .gp-ttl { display: contents; }
+  .gp-ttl h1 { grid-column: 2; }
+  .gp-hero .kotak-angka, .gp-acts { grid-column: 1 / -1; }
+  .gp-hero.ada-gambar { align-items: center; }
   .gp-acts > * { flex: 1 1 auto; }
   .gp-sh, .gp-sisa { padding-left: 14px; padding-right: 14px; }
   .gp-hint { display: none; }
@@ -111,10 +114,6 @@
 }
 
 /* ---- Varian Roblox (aksen ungu) & game yang hilang dari Roblox ---- */
-.gp-rbx .gp-sub b { color: var(--rbx); }
-.gp-tag { font-size: 10px; font-weight: 700; color: var(--rbx); border: 1px solid rgba(169, 148, 255, 0.5); padding: 1px 6px; }
-.gp-ok { color: var(--ok); }
-.gp-bad { color: var(--danger); }
 .gp-play { border-color: rgba(169, 148, 255, 0.55); }
 .gp-play:hover { border-color: var(--rbx) !important; color: var(--rbx) !important; }
 .gp-off { color: #4b5563; border-color: var(--line3); cursor: not-allowed; }
@@ -141,5 +140,3 @@
 .gp-srcline { font-size: 11.5px; line-height: 1.6; color: var(--muted); }
 .gp-srcline a { color: var(--txt); }
 .gp-rbx .gp-next { border-left-color: var(--rbx); }
-.gp-genre { color: inherit; text-decoration: underline; text-decoration-color: var(--line2); text-underline-offset: 3px; }
-.gp-genre:hover { color: var(--rbx); text-decoration-color: currentColor; }
