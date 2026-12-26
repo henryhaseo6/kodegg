@@ -154,6 +154,11 @@ jobs:
       - name: Baca vote kode berkuota
         run: node worker/baca-vote-kuota.mjs || true
 
+      # Urutan game yang paling banyak dibuka & dicari pengunjung (tanpa angka) →
+      # data/populer.json → baris "Game populer" di beranda.
+      - name: Baca urutan game populer
+        run: node worker/baca-populer.mjs || true
+
       # Pengumuman yang kodenya HANYA di gambar (AFK Arena #gift-code) dibaca
       # OCR oleh workflow baca-gambar.yml (macOS), dipicu di langkah terakhir.
       - name: Cek gambar pengumuman yang menunggu OCR

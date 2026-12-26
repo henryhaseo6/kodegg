@@ -1,10 +1,10 @@
 ---
-// Satu baris feed (tampilan Konsol): gambar kecil UTUH (contain + blur) ·
-// jenis · game · waktu · sumber · judul · cuplikan. Klik → panel baca di
-// samping (desktop) atau modal detail (HP); payload dari lib/feedPayload.mjs.
+// Satu baris feed (tampilan Konsol): gambar kecil UTUH, jenis, game, waktu, sumber,
+// judul, cuplikan. Klik → modal detail (FeedModal). Update dari developer game memakai
+// UpdateRow, yang menaut ke halaman gamenya.
 import { t } from "../lib/i18n.mjs";
 import { newsDate } from "../lib/news.mjs";
-import { feedPayload } from "../lib/feedPayload.mjs";
+import { payloadBaris } from "../lib/feedPayload.mjs";
 import { dateRangeOnly } from "../lib/time.mjs";
 import "../styles/feedrow.css";
 
@@ -23,17 +23,14 @@ const upcoming = running && it.startsAt && Date.parse(it.startsAt) > Date.now();
   type="button"
   data-feed
   data-game={it.game}
+  data-platform="mobile"
   data-kind={it.kind}
   data-archive={archived ? "1" : undefined}
-  data-search={it.search}
-  data-payload={feedPayload(it, lang)}
+  data-payload={payloadBaris(it, lang)}
 >
   <span class="fr-img kg-media">
     {it.image ? (
-      <>
-        <img class="kg-media-bg" src={it.image} alt={it.title} aria-hidden="true" referrerpolicy="no-referrer" loading="lazy" decoding="async" onerror="this.remove()" />
-        <img class="kg-media-img" src={it.image} alt={it.title} referrerpolicy="no-referrer" loading="lazy" decoding="async" onerror="this.style.display='none'" />
-      </>
+      <img class="kg-media-img" src={it.image} alt={it.title} referrerpolicy="no-referrer" loading="lazy" decoding="async" onerror="this.style.display='none'" />
     ) : (
       <span class="fr-noimg">{it.gameName}</span>
     )}
@@ -41,7 +38,7 @@ const upcoming = running && it.startsAt && Date.parse(it.startsAt) > Date.now();
   </span>
   <span class="fr-tx">
     <span class="fr-meta">
-      {it.gameName}
+      <span class="fr-g">{it.gameName}</span>
       {" · "}
       {isEvent && it.startsAt && it.endsAt ? (
         <span data-kg-t="drange" data-a={it.startsAt} data-b={it.endsAt}>{dateRangeOnly(it.startsAt, it.endsAt, lang)}</span>

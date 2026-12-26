@@ -1,10 +1,12 @@
 ---
-// Kalender event & banner — tampilan "Konsol" (desain K29 desktop / K30 HP).
+// Kalender event & banner SEMUA game (lib/kalender.mjs) — tampilan "Konsol" (desain K29 desktop / K30 HP).
 // HTML statis = daftar lengkap per game (EventRow: bisa dibaca crawler & tanpa
 // JS, klik → modal detail). Dengan JS: timeline 4 minggu (desktop) atau agenda
 // 7 hari (HP), digambar di browser supaya hari & jam mengikuti ZONA WAKTU
-// PENGUNJUNG (label GMT±X dari kgTime). Bar/agenda membuka modal lewat baris
-// daftar yang sama, jadi isinya identik.
+// PENGUNJUNG (label GMT±X dari kgTime). Skrip membaca eventnya dari baris daftar,
+// dan klik di bar/agenda meneruskan klik ke barisnya: modal detail untuk event
+// HoYoverse, halaman gamenya untuk yang lain (baris .rg: sependek mungkin, karena
+// jumlahnya ratusan; jam setempat & hitung mundurnya ditambahkan skrip). Yang tampil bertahap (TAHAP game).
 import AdSlot from "./AdSlot.astro";
 import Header from "./Header.astro";
 import Footer from "./Footer.astro";
@@ -13,37 +15,22 @@ import EventModal from "./EventModal.astro";
 import CountdownScript from "./CountdownScript.astro";
 import { t } from "../lib/i18n.mjs";
 import { langPaths, route } from "../lib/routes.mjs";
-import { iconUrl } from "../../../worker/src/games.mjs";
+import { range as timeRange } from "../lib/time.mjs";
 import "../styles/gamepage.css";
 
 const { lang, data } = Astro.props;
 const tr = t(lang);
 const id = lang === "id";
 const nowMs = Date.now();
-const events = (data.events ?? []).filter((e) => e.startsAt && e.endsAt);
-
-// Kelompok per game (urutan: game dengan event terbanyak dulu).
-const groups = [];
-const byGame = new Map();
-events.forEach((e, i) => {
-  if (!byGame.has(e.game)) {
-    const g = { id: e.game, name: e.gameName, icon: iconUrl(e.game), items: [] };
-    byGame.set(e.game, g);
-    groups.push(g);
-  }
-  byGame.get(e.game).items.push({ e, i });
-});
-groups.sort((a, b) => b.items.length - a.items.length);
-for (const g of groups)
-  g.items.sort((a, b) => (Date.parse(a.e.startsAt) > nowMs) - (Date.parse(b.e.startsAt) > nowMs) || Date.parse(a.e.endsAt) - Date.parse(b.e.endsAt));
-
-const running = events.filter((e) => Date.parse(e.startsAt) <= nowMs && Date.parse(e.endsAt) > nowMs).length;
-const upcoming = events.filter((e) => Date.parse(e.startsAt) > nowMs).length;
-const soon = events.filter((e) => Date.parse(e.startsAt) <= nowMs && Date.parse(e.endsAt) > nowMs && Date.parse(e.endsAt) - nowMs < 48 * 3600e3).length;
-
-const calJson = JSON.stringify(
-  events.map((e, i) => ({ i, g: e.game, n: e.gameName, ic: iconUrl(e.game), t: e.title, ty: e.type, s: e.startsAt, e: e.endsAt })),
-);
+const groups = data.groups;
+const events = groups.flatMap((g) => g.items);
+const jalan = (e) => Date.parse(e.startsAt) <= nowMs;
+const upcoming = events.filter((e) => !jalan(e)).length;
+const soon = events.filter((e) => jalan(e) && Date.parse(e.endsAt) - nowMs < 48 * 3600e3).length;
+const angka = (n) => new Intl.NumberFormat(id ? "id-ID" : "en-GB").format(n);
+const ringkas = (iso) => new Date(iso).toISOString().slice(0, 16) + "Z";
+/** "sampai 14 Jan 2027": sumbernya cuma menyebut tanggal akhir. */
+const sampai = (e) => `${id ? "sampai" : "until"} ${new Intl.DateTimeFormat(id ? "id-ID" : "en-GB", { day: "numeric", month: "short", year: "numeric", timeZone: "UTC" }).format(new Date(e.endsAt))}`;
 const L = {
   start: id ? "mulai" : "starts",
   until: id ? "s.d." : "until",
@@ -55,6 +42,7 @@ const L = {
   now: id ? "SEKARANG" : "NOW",
   fav: id ? "★ FAVORIT" : "★ SAVED",
   empty: id ? "Tidak ada event di rentang ini." : "No events in this range.",
+  selesai: tr("ev.ended"),
   emptyFav: id ? "Belum ada game favorit — tekan ★ di halaman game." : "No saved games yet — tap ★ on a game page.",
 };
 ---
@@ -63,12 +51,11 @@ const L = {
 <main id="main" class="cal">
   <section class="cal-top">
     <div>
-      <span class="fp-kick"><span class="kp-dot" aria-hidden="true"></span>{id ? "EVENT & BANNER · ZONA WAKTUMU" : "EVENTS & BANNERS · YOUR TIME ZONE"}</span>
-      <h1>{id ? "Kalender event" : "Event calendar"}</h1>
+      <h1>{id ? "Kalender event semua game" : "Event calendar for every game"}</h1>
       <p class="cal-sub">
-        {events.length} {id ? "event & banner" : "events & banners"} ·
-        <span class="cal-warn">{soon} {id ? "berakhir dalam 48 jam" : "ending within 48h"}</span> ·
-        <span class="cal-up">{upcoming} {id ? "belum mulai" : "not started yet"}</span> ·
+        {angka(events.length)} {id ? "event & banner dari" : "events & banners from"} {angka(groups.length)} {id ? "game" : "games"} ·
+        <span class="cal-warn">{angka(soon)} {id ? "berakhir dalam 48 jam" : "ending within 48h"}</span> ·
+        <span class="cal-up">{angka(upcoming)} {id ? "belum mulai" : "not started yet"}</span> ·
         {id ? "waktu lokalmu" : "your local time"} <span data-kg-zone>GMT+7</span>
       </p>
     </div>
@@ -80,11 +67,13 @@ const L = {
 
   <div class="cal-ctl" data-cal-ctl hidden>
     <span class="cal-chips" role="group" aria-label="Filter">
-      <button type="button" class="kp-chip on" data-scope="all" aria-pressed="true">{id ? "SEMUA GAME" : "ALL GAMES"} · {groups.length}</button>
+      <button type="button" class="kp-chip on" data-scope="all" aria-pressed="true">{id ? "SEMUA GAME" : "ALL GAMES"}</button>
+      <button type="button" class="kp-chip" data-scope="roblox" aria-pressed="false">ROBLOX</button>
+      <button type="button" class="kp-chip" data-scope="mobile" aria-pressed="false">MOBILE</button>
       <button type="button" class="kp-chip" data-scope="fav" aria-pressed="false">{L.fav}</button>
-      <button type="button" class="kp-chip on" data-type="all" aria-pressed="true">{id ? "SEMUA JENIS" : "ALL TYPES"}</button>
-      <button type="button" class="kp-chip" data-type="banner" aria-pressed="false">{id ? "HANYA BANNER" : "BANNERS ONLY"}</button>
+      <button type="button" class="kp-chip" data-banner aria-pressed="false">{id ? "HANYA BANNER" : "BANNERS ONLY"}</button>
     </span>
+    <label class="cal-cari"><span aria-hidden="true">›</span><input data-cal-cari type="search" autocomplete="off" placeholder={id ? "cari game atau event" : "search a game or event"} aria-label={id ? "Cari game atau event" : "Search a game or event"} /></label>
     <span class="cal-legend" aria-hidden="true">
       <span><i class="lg-ev"></i>event</span><span><i class="lg-ban"></i>banner</span><span><i class="lg-soon"></i>{id ? "berakhir < 48 jam" : "ends < 48h"}</span><span><i class="lg-up"></i>{id ? "belum mulai" : "not started"}</span>
     </span>
@@ -95,36 +84,35 @@ const L = {
     </span>
   </div>
   <div class="cal-vis" data-cal></div>
+  <button type="button" class="cal-lagi" data-lagi="tl" hidden></button>
 
   <AdSlot kind="inline" lang={lang} />
   <section class="cal-list" aria-labelledby="cal-all">
-    <div class="gp-sh cal-sh"><h2 id="cal-all">{id ? "Semua event & banner" : "All events & banners"} <span class="gp-n">({events.length})</span></h2></div>
-    {events.length === 0 ? (
-      <p class="fp-empty">{id ? "Belum ada event berjalan." : "No live events right now."}</p>
-    ) : (
-      groups.map((g) => (
-        <div class="cal-grp" data-cal-grp={g.id}>
-          <div class="cal-gh"><img src={g.icon} alt="" width="20" height="20" loading="lazy" onerror="this.style.visibility='hidden'" /><b>{g.name}</b><small>{g.items.length}</small></div>
-          <div class="er-head" aria-hidden="true"><span>{id ? "JENIS" : "TYPE"}</span><span>{id ? "JUDUL" : "TITLE"}</span><span>{id ? "PERIODE" : "PERIOD"}</span><span>STATUS</span></div>
-          {g.items.map(({ e, i }) => <div data-cal-idx={i}><EventRow e={e} lang={lang} /></div>)}
-        </div>
-      ))
-    )}
-    <p class="cal-note">{id ? "Sumber: pengumuman resmi penerbit · nama & waktu apa adanya. Baru game yang sumber event-nya tersedia." : "Source: official publisher announcements · names & times as published. Only games with an event source are included."}</p>
+    <div class="gp-sh cal-sh"><h2 id="cal-all">{id ? "Semua event & tanggal penting" : "All events & key dates"} <span class="gp-n">({angka(events.length)})</span></h2></div>
+    {groups.length === 0 && <p class="fp-empty">{id ? "Belum ada event berjalan." : "No live events right now."}</p>}
+    {groups.map((g) => (
+      <div class="cal-grp" data-cal-grp={g.id} data-platform={g.platform}>
+        <div class="cal-gh"><img src={g.icon} alt="" width="20" height="20" loading="lazy" onerror="this.style.visibility='hidden'" />{g.href ? <a href={g.href}>{g.name}</a> : <b>{g.name}</b>}<small>{g.platform === "roblox" ? "Roblox" : "Mobile"}</small></div>
+        {g.items.map((e) => e.game ? <EventRow e={e} lang={lang} /> : (
+          <a class="er rg" href={g.href} data-start={ringkas(e.startsAt)} data-end={ringkas(e.endsAt)} data-hari={e.hari ? "1" : undefined}><span class="er-title">{e.title}</span><span class="er-period">{e.hari ? sampai(e) : timeRange(e.startsAt, e.endsAt, lang)}</span></a>
+        ))}
+        {g.penting.map((p) => <a class="cal-pt" href={g.href}><b>{p.judul}</b><span>{p.isi}</span></a>)}
+      </div>
+    ))}
+    <button type="button" class="cal-lagi" data-lagi="ls" hidden></button>
+    <p class="cal-note">{id ? "Sumber: pengumuman resmi developer dan event resmi di Roblox. Nama event ditulis apa adanya." : "Source: official developer announcements and official Roblox events. Event names are kept as published."}</p>
   </section>
 </main>
 <EventModal lang={lang} />
 <Footer lang={lang} updatedAt={data.updatedAt} />
 <CountdownScript lang={lang} />
-<script type="application/json" data-cal-data set:html={calJson} />
 
 <style is:global>
   .cal { font-family: var(--mono); }
-  .cal .fp-kick { display: flex; align-items: center; gap: 8px; font-size: 11px; letter-spacing: 0.14em; color: var(--acc); }
   .cal .fp-empty { text-align: center; color: var(--muted); font-size: 13px; padding: 34px 20px; }
   .cal-top { max-width: 1440px; margin: 0 auto; box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: flex-end; gap: 14px 30px; padding: 20px 20px 16px; border-bottom: 1px solid var(--line); }
   .cal-top > div:first-child { flex: 1 1 520px; min-width: 0; }
-  .cal-top h1 { margin: 8px 0 6px; font-family: "Space Grotesk", sans-serif; font-weight: 700; font-size: clamp(24px, 3.2vw, 32px); letter-spacing: -0.02em; color: #fff; }
+  .cal-top h1 { margin: 0 0 6px; font-family: "Space Grotesk", sans-serif; font-weight: 700; font-size: clamp(24px, 3.2vw, 32px); letter-spacing: -0.02em; color: #fff; }
   .cal-sub { margin: 0; font-size: 12px; color: var(--muted); }
   .cal-warn { color: var(--warn); }
   .cal-up { color: var(--acc); }
@@ -163,7 +151,9 @@ const L = {
   .tl-now span { position: absolute; top: -16px; right: 4px; font-size: 9.5px; font-weight: 700; color: var(--ink); background: var(--acc); padding: 1px 5px; white-space: nowrap; }
   .tl-gh { position: relative; z-index: 1; display: flex; align-items: center; gap: 10px; padding: 12px 20px 6px; border-top: 1px solid var(--line); }
   .tl-gh img { width: 20px; height: 20px; border-radius: 5px; }
-  .tl-gh b { font-family: "Space Grotesk", sans-serif; font-size: 14px; color: #fff; }
+  .tl-gh a { text-decoration: none; }
+  .tl-gh a:hover { color: var(--acc); }
+  .tl-gh a, .tl-gh b { font-weight: 700; font-family: "Space Grotesk", sans-serif; font-size: 14px; color: #fff; }
   .tl-gh small { font-size: 11px; color: var(--faint); }
   .tl-gh .fav { font-size: 10px; color: var(--acc); }
   .tl-gh button { margin-left: auto; cursor: pointer; background: none; border: 0; font-family: var(--mono); font-size: 11px; color: var(--acc); }
@@ -175,6 +165,10 @@ const L = {
   .tl-name:hover span { color: var(--acc); }
   .tl-track { flex: 1; position: relative; border-left: 1px solid var(--line); }
   .tl-bar { position: absolute; top: 5px; bottom: 5px; display: flex; align-items: center; padding: 0 8px; overflow: hidden; white-space: nowrap; font-size: 10.5px; color: var(--muted); background: #141a21; border: 1px solid var(--line2); cursor: pointer; font-family: var(--mono); }
+  /* Balok pendek: tulisannya di sampingnya, supaya tak terpotong. */
+  .tl-lb { position: absolute; top: 5px; bottom: 5px; display: flex; align-items: center; padding: 0 8px; white-space: nowrap; font-size: 10.5px; color: var(--muted); }
+  .tl-lb.soon { color: var(--warn); }
+  .tl-lb.up { color: var(--acc); }
   .tl-bar.ban { background: rgba(169, 148, 255, 0.22); border-color: var(--rbx); color: #c9bdff; }
   .tl-bar.soon { background: rgba(255, 177, 60, 0.16); border-color: var(--warn); color: var(--warn); }
   .tl-bar.up { background: transparent; border: 1px dashed var(--acc); color: var(--acc); }
@@ -192,17 +186,34 @@ const L = {
   .ag-k.soon { color: var(--warn); }
   .ag-it img { width: 24px; height: 24px; border-radius: 6px; flex: none; }
   .ag-it span:last-child { font-family: "Satoshi", system-ui, sans-serif; font-size: 13px; color: #fff; line-height: 1.3; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  .ag-it small { display: block; font-family: var(--mono); font-size: 10.5px; color: var(--faint); }
   .ag-more { display: block; padding: 6px 14px; font-size: 11px; color: var(--acc); }
   .cal-list { max-width: 1440px; margin: 0 auto; border-top: 1px solid var(--line); }
   .cal-sh { border-top: 0; }
   .cal-grp { border-bottom: 1px solid var(--line); }
   .cal-gh { display: flex; align-items: center; gap: 10px; padding: 12px 20px 6px; }
   .cal-gh img { width: 20px; height: 20px; border-radius: 5px; }
-  .cal-gh b { font-family: "Space Grotesk", sans-serif; font-size: 14px; color: #fff; }
+  .cal-gh a, .cal-gh b { text-decoration: none; font-weight: 700; font-family: "Space Grotesk", sans-serif; font-size: 14px; color: #fff; }
   .cal-gh small { font-size: 11px; color: var(--faint); }
+  .cal-gh a:hover { color: var(--acc); }
+  .er.rg { text-decoration: none; }
+  .er.rg::before { content: "EVENT"; font-size: 10.5px; font-weight: 700; color: var(--muted); }
+  @media (max-width: 760px) { .er.rg::before { grid-area: type; } }
+  .cal-pt { display: block; padding: 9px 20px; border-bottom: 1px solid #10141a; text-decoration: none; font-family: "Satoshi", system-ui, sans-serif; font-size: 13px; line-height: 1.5; color: var(--muted); }
+  .cal-pt b { display: block; font-size: 13.5px; color: #fff; }
+  .cal-pt:hover b { color: var(--acc); }
+  .cal-pt span { display: block; max-width: 900px; }
+  .cal-lagi { display: block; margin: 14px auto; cursor: pointer; padding: 9px 18px; background: none; border: 1px solid var(--line2); color: var(--acc); font-family: var(--mono); font-size: 12px; font-weight: 700; }
+  .cal-lagi:hover { border-color: var(--acc); }
+  .cal-lagi[hidden] { display: none; }
+  .cal-cari { flex: 1 1 200px; max-width: 320px; display: flex; align-items: center; gap: 9px; height: 32px; padding: 0 11px; border: 1px solid var(--line3); background: var(--surface); }
+  .cal-cari:focus-within { border-color: var(--acc); }
+  .cal-cari span { color: var(--acc); }
+  .cal-cari input { flex: 1; min-width: 0; background: transparent; border: 0; outline: none; color: var(--txt); font-family: var(--mono); font-size: 12.5px; }
+  .cal-cari input::placeholder { color: var(--faint); }
   .cal-note { margin: 0; padding: 14px 20px 18px; font-size: 11px; color: var(--faint); }
   @media (max-width: 760px) {
-    .cal-top, .cal-ctl, .cal-gh, .cal-note { padding-left: 14px; padding-right: 14px; }
+    .cal-top, .cal-ctl, .cal-gh, .cal-note, .cal-pt { padding-left: 14px; padding-right: 14px; }
     .cal-legend { display: none; }
   }
 </style>
@@ -213,9 +224,32 @@ const L = {
     const box = document.querySelector("[data-cal]");
     const ctl = document.querySelector("[data-cal-ctl]");
     if (!box) return;
-    let evs = [];
-    try { evs = JSON.parse(document.querySelector("[data-cal-data]")?.textContent || "[]"); } catch {}
-    if (!evs.length) return;
+    const TAHAP = 12; // game per tahap
+    const polos = (s) => (s || "").toLowerCase().normalize("NFKD").replace(/[\u0300-\u036f]/g, "");
+    // Event dibaca dari baris daftarnya. Urutan game = urutan dari server (teramai dulu).
+    const evs = [], grup = [];
+    for (const el of document.querySelectorAll("[data-cal-grp]")) {
+      const nama = el.querySelector(".cal-gh a, .cal-gh b"), g = { el, id: el.dataset.calGrp, platform: el.dataset.platform, nama: nama.textContent, href: nama.getAttribute("href"), ikon: el.querySelector("img").getAttribute("src"), evs: [], no: grup.length };
+      for (const baris of el.querySelectorAll(".er")) {
+        const s = Date.parse(baris.dataset.start), e = Date.parse(baris.dataset.end), t = baris.querySelector(".er-title").textContent;
+        const ev = { i: evs.length, baris, G: g, t, ty: baris.dataset.type ?? "event", s, e, hari: baris.hasAttribute("data-hari") };
+        evs.push(ev); g.evs.push(ev);
+        if (baris.matches(".rg")) {
+          if (!ev.hari) {
+            baris.querySelector(".er-period").textContent = window.kgTime?.render("range", new Date(s), new Date(e)) || baris.querySelector(".er-period").textContent;
+            const up = s > Date.now();
+            baris.insertAdjacentHTML("beforeend", `<span class="er-st${up ? " er-up" : ""}"><span data-er-label>${up ? (id ? "mulai" : "starts") : id ? "sisa" : "ends"}</span><span data-deadline="${new Date(up ? s : e).toISOString()}" data-ended="${L.selesai}">—</span></span>`);
+          }
+          continue;
+        }
+        // Statusnya dihitung saat situs dibangun; yang sudah mulai sejak itu dibetulkan di sini.
+        const lb = baris.querySelector("[data-er-label]");
+        if (lb && s <= Date.now()) { lb.textContent = id ? "sisa" : "ends"; lb.nextElementSibling.setAttribute("data-deadline", baris.dataset.end); baris.querySelector(".er-st").classList.remove("er-up"); }
+      }
+      g.cari = polos([g.nama, ...[...el.querySelectorAll(".er-title, .cal-pt b")].map((x) => x.textContent)].join(" "));
+      grup.push(g);
+    }
+    if (!grup.length) return;
     ctl.hidden = false;
     const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
     const loc = id ? "id-ID" : "en-GB";
@@ -228,16 +262,24 @@ const L = {
     let favs = [];
     try { favs = JSON.parse(localStorage.getItem("kodegg:fav") || "[]"); } catch {}
     const fav = new Set(favs);
-    const state = { scope: "all", type: "all", start: (() => { const x = new Date(); x.setHours(0, 0, 0, 0); x.setDate(x.getDate() - ((x.getDay() + 6) % 7)); return x; })(), open: new Set() };
+    const state = { scope: "all", banner: false, q: "", tl: TAHAP, ls: TAHAP, start: (() => { const x = new Date(); x.setHours(0, 0, 0, 0); x.setDate(x.getDate() - ((x.getDay() + 6) % 7)); return x; })(), open: new Set() };
     // Buka modal lewat baris daftar yang sama (sudah terikat ke EventModal).
-    const openIdx = (i) => document.querySelector(`[data-cal-idx="${i}"] [data-event]`)?.click();
+    const openIdx = (i) => evs[i]?.baris.click();
     box.addEventListener("click", (e) => {
       const el = e.target.closest("[data-i]");
       if (el) return openIdx(el.dataset.i);
       const mo = e.target.closest("[data-more]");
       if (mo) { const g = mo.dataset.more; state.open.has(g) ? state.open.delete(g) : state.open.add(g); render(); }
     });
-    const pass = (ev) => (state.scope === "all" || fav.has(ev.g)) && (state.type === "all" || ev.ty === state.type);
+    const passG = (g) => (state.scope === "all" || (state.scope === "fav" ? fav.has(g.id) : g.platform === state.scope)) && state.q.split(/\s+/).every((k) => g.cari.includes(k));
+    const pass = (ev) => !state.banner || ev.ty === "banner";
+    const kosong = () => `<p class="tl-empty">${esc(state.scope === "fav" && !fav.size ? L.emptyFav : L.empty)}</p>`;
+    const favDulu = (a, b) => fav.has(b.id) - fav.has(a.id) || a.no - b.no;
+    function lagi(kunci, sisa) {
+      const b = document.querySelector(`[data-lagi="${kunci}"]`);
+      b.hidden = sisa <= 0;
+      b.textContent = id ? `Tampilkan ${Math.min(TAHAP, sisa)} game lagi` : `Show ${Math.min(TAHAP, sisa)} more games`;
+    }
     const desktop = () => window.matchMedia("(min-width: 900px)").matches;
 
     function timeline() {
@@ -253,30 +295,27 @@ const L = {
       h += '<div class="tl-days">' + days.map((d) => `<span class="${d.getDay() === 1 ? "mon " : ""}${d.getDay() === 0 || d.getDay() === 6 ? "we " : ""}${d.toDateString() === today ? "td" : ""}">${d.getDate()}</span>`).join("") + "</div>";
       h += '<div class="tl-body"><div class="tl-grid" aria-hidden="true">' + days.map((d) => `<span class="${d.getDay() === 1 ? "mon" : ""}"></span>`).join("") + "</div>";
       if (now >= A && now < B.getTime()) h += `<div class="tl-now" style="left:calc(var(--left) + (100% - var(--left)) * ${pct(now) / 100})"><span>${L.now} ${fT(new Date(now))}</span></div>`;
-      const inWin = evs.filter((ev) => pass(ev) && Date.parse(ev.e) > A && Date.parse(ev.s) < B.getTime());
-      const games = [];
-      const by = new Map();
-      for (const ev of inWin) { if (!by.has(ev.g)) { by.set(ev.g, []); games.push(ev.g); } by.get(ev.g).push(ev); }
-      games.sort((a, b) => fav.has(b) - fav.has(a) || by.get(b).length - by.get(a).length);
-      if (!games.length) h += `<p class="tl-empty">${esc(state.scope === "fav" && !fav.size ? L.emptyFav : L.empty)}</p>`;
-      for (const g of games) {
-        const list = by.get(g).sort((a, b) => (Date.parse(a.s) > now) - (Date.parse(b.s) > now) || Date.parse(a.e) - Date.parse(b.e));
+      const games = grup.filter(passG).map((g) => [g, g.evs.filter((ev) => pass(ev) && ev.e > A && ev.s < B.getTime())]).filter(([, d]) => d.length).sort(([a], [b]) => favDulu(a, b));
+      if (!games.length) h += kosong();
+      lagi("tl", games.length - state.tl);
+      for (const [G, list] of games.slice(0, state.tl)) {
+        const g = G.id;
         const shown = state.open.has(g) ? list : list.slice(0, 5);
-        const f = list[0];
-        h += `<div class="tl-gh"><img src="${esc(f.ic)}" alt=""><b>${esc(f.n)}</b>${fav.has(g) ? `<span class="fav">★</span>` : ""}<small>${list.length}</small>${list.length > 5 ? `<button type="button" data-more="${esc(g)}">${state.open.has(g) ? "−" : `+${list.length - 5} ${L.more}`}</button>` : ""}</div>`;
+        h += `<div class="tl-gh"><img src="${esc(G.ikon)}" alt="">${G.href ? `<a href="${esc(G.href)}">${esc(G.nama)}</a>` : `<b>${esc(G.nama)}</b>`}${fav.has(g) ? `<span class="fav">★</span>` : ""}<small>${list.length}</small>${list.length > 5 ? `<button type="button" data-more="${esc(g)}">${state.open.has(g) ? "−" : `+${list.length - 5} ${L.more}`}</button>` : ""}</div>`;
         for (const ev of shown) {
-          const s = Date.parse(ev.s), e = Date.parse(ev.e);
+          const { s, e } = ev;
           const up = s > now, done = e <= now, soon = !up && !done && e - now < 48 * 36e5;
           const cls = ["tl-bar", ev.ty === "banner" ? "ban" : "", soon ? "soon" : "", up ? "up" : "", done ? "done" : ""].join(" ");
           const l = pct(s), w = Math.max(pct(e) - l, 1.2);
-          const lab = (s < A ? "‹ " : "") + (up ? `${L.start} ${fDT(new Date(s))}` : `${L.until} ${fDT(new Date(e))}`) + (e > B.getTime() ? " ›" : "");
+          const lab = (s < A ? "‹ " : "") + (up ? `${L.start} ${fDT(new Date(s))}` : `${L.until} ${ev.hari ? new Intl.DateTimeFormat(loc, { day: "numeric", month: "short", timeZone: "UTC" }).format(e) : fDT(new Date(e))}`) + (e > B.getTime() ? " ›" : "");
           h += `<div class="tl-row"><span class="tl-name" data-i="${ev.i}"><em class="${ev.ty === "banner" ? "ban" : ""}">${ev.ty === "banner" ? "BANNER" : "EVENT"}</em><span>${esc(ev.t)}</span></span>`;
-          h += `<span class="tl-track"><button type="button" class="${cls}" data-i="${ev.i}" style="left:${l.toFixed(2)}%;width:${w.toFixed(2)}%" title="${esc(ev.t)}">${esc(lab)}</button></span></div>`;
+          h += `<span class="tl-track"><button type="button" class="${cls}" data-i="${ev.i}" style="left:${l.toFixed(2)}%;width:${w.toFixed(2)}%" title="${esc(ev.t)}">${w < 17 ? "" : esc(lab)}</button>${w < 17 ? `<span class="tl-lb${soon ? " soon" : up ? " up" : ""}" style="${l + w < 78 ? `left:${(l + w).toFixed(2)}%` : `right:${(100 - l).toFixed(2)}%`}">${esc(lab)}</span>` : ""}</span></div>`;
         }
       }
       return h + "</div></div>";
     }
 
+    const AWAL = 7; // baris per hari sebelum "lainnya"
     function agenda() {
       const base = new Date(); base.setHours(0, 0, 0, 0);
       let h = "";
@@ -285,39 +324,55 @@ const L = {
         const d1 = new Date(d0); d1.setDate(d1.getDate() + 1);
         const items = [];
         for (const ev of evs) {
-          if (!pass(ev)) continue;
-          const s = Date.parse(ev.s), e = Date.parse(ev.e);
-          if (e >= d0 && e < d1 && e > now) items.push({ t: e, k: "end", ev });
+          if (!pass(ev) || !passG(ev.G)) continue;
+          const { s, e } = ev;
+          if (!ev.hari && e >= d0 && e < d1 && e > now && (s <= now || s < d0)) items.push({ t: e, k: "end", ev });
           if (s >= d0 && s < d1 && s > now) items.push({ t: s, k: "start", ev });
         }
         if (!items.length) continue;
-        items.sort((a, b) => a.t - b.t);
         const lbl = k === 0 ? L.today : k === 1 ? L.tomorrow : new Intl.DateTimeFormat(loc, { weekday: "long" }).format(d0).toUpperCase();
         h += `<div class="ag-day"><b class="${k === 0 ? "td" : ""}">${esc(lbl)}</b><small>${fD(d0)} · ${items.length}</small></div>`;
         const key = "ag" + k;
-        const list = state.open.has(key) ? items : items.slice(0, 4);
+        // Belum dibuka: tujuh dari game teramai. Tetap diurutkan menurut jamnya.
+        const list = (state.open.has(key) ? [...items] : [...items].sort((a, b) => favDulu(a.ev.G, b.ev.G)).slice(0, AWAL)).sort((a, b) => a.t - b.t);
         for (const it of list) {
           const soon = it.k === "end" && it.t - now < 48 * 36e5;
-          h += `<button type="button" class="ag-it" data-i="${it.ev.i}"><span class="ag-k ${it.k === "start" ? "st" : soon ? "soon" : ""}"><b>${it.k === "start" ? L.begins : L.ends}</b>${fT(new Date(it.t))}</span><img src="${esc(it.ev.ic)}" alt=""><span>${esc(it.ev.t)}</span></button>`;
+          h += `<button type="button" class="ag-it" data-i="${it.ev.i}"><span class="ag-k ${it.k === "start" ? "st" : soon ? "soon" : ""}"><b>${it.k === "start" ? L.begins : L.ends}</b>${fT(new Date(it.t))}</span><img src="${esc(it.ev.G.ikon)}" alt="" loading="lazy"><span>${esc(it.ev.t)}<small>${esc(it.ev.G.nama)}</small></span></button>`;
         }
-        if (items.length > 4) h += `<a href="#" class="ag-more" data-more="${key}">${state.open.has(key) ? "−" : `+${items.length - 4} ${L.more}`}</a>`;
+        if (items.length > AWAL) h += `<a href="#" class="ag-more" data-more="${key}">${state.open.has(key) ? "−" : `+${items.length - AWAL} ${L.more}`}</a>`;
       }
-      return h || `<p class="tl-empty">${esc(state.scope === "fav" && !fav.size ? L.emptyFav : L.empty)}</p>`;
+      lagi("tl", 0);
+      return h || kosong();
     }
 
+    // Daftar lengkap di bawah: saringan yang sama, juga bertahap.
+    function daftar() {
+      const cocok = grup.filter((g) => passG(g) && (!state.banner || g.evs.some(pass)));
+      const tampil = new Set(cocok.slice(0, state.ls));
+      for (const g of grup) g.el.style.display = tampil.has(g) ? "" : "none";
+      for (const ev of evs) ev.baris.style.display = pass(ev) ? "" : "none";
+      lagi("ls", cocok.length - state.ls);
+    }
     function render() {
+      daftar();
       box.innerHTML = desktop() ? timeline() : agenda();
       document.querySelector(".cal-nav").style.display = desktop() ? "" : "none";
       box.querySelectorAll("a[data-more]").forEach((a) => a.addEventListener("click", (e) => e.preventDefault()));
     }
-    for (const b of document.querySelectorAll("[data-scope],[data-type]")) {
+    const ubah = (isi) => { Object.assign(state, { tl: TAHAP, ls: TAHAP }, isi); render(); };
+    for (const b of document.querySelectorAll("[data-scope]")) {
       b.addEventListener("click", () => {
-        const k = b.hasAttribute("data-scope") ? "scope" : "type";
-        state[k] = b.dataset[k];
-        for (const x of document.querySelectorAll(`[data-${k}]`)) { const on = x === b; x.classList.toggle("on", on); x.setAttribute("aria-pressed", String(on)); }
-        render();
+        for (const x of document.querySelectorAll("[data-scope]")) { const on = x === b; x.classList.toggle("on", on); x.setAttribute("aria-pressed", String(on)); }
+        ubah({ scope: b.dataset.scope });
       });
     }
+    document.querySelector("[data-banner]").addEventListener("click", (e) => {
+      const on = !state.banner;
+      e.currentTarget.classList.toggle("on", on); e.currentTarget.setAttribute("aria-pressed", String(on));
+      ubah({ banner: on });
+    });
+    document.querySelector("[data-cal-cari]").addEventListener("input", (e) => ubah({ q: polos(e.target.value).trim() }));
+    for (const b of document.querySelectorAll("[data-lagi]")) b.addEventListener("click", () => { state[b.dataset.lagi] += TAHAP; render(); });
     for (const b of document.querySelectorAll("[data-shift]")) b.addEventListener("click", () => { state.start.setDate(state.start.getDate() + Number(b.dataset.shift)); render(); });
     window.matchMedia("(min-width: 900px)").addEventListener?.("change", render);
     render();

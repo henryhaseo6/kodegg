@@ -1,6 +1,7 @@
 // "Update game terbaru" di beranda (24 Des 2026), pengganti "Berita & event terbaru" yang isinya cuma
 // HoYoLAB dan Wuthering Waves. Sumbernya sama dengan halaman Update tiap game: tulisan tangan di
-// src/catatan/ + ringkasan otomatis pengumuman resmi (lib/update-resmi.mjs).
+// src/catatan/ + ringkasan otomatis pengumuman resmi (lib/update-resmi.mjs). Halaman Berita memakai
+// data yang sama untuk SEMUA game (loadUpdateBerita, 25 Des 2026).
 import { gambarGaleri, bannerUpdate } from "./banner-event.mjs";
 import { punyaHalaman, riwayatGame, subPaths, tandaUpdate } from "./halaman-game.mjs";
 import { semuaUpdateGame } from "./update-resmi.mjs";
@@ -12,16 +13,25 @@ const LONGGAR_MS = 12 * JAM; // `sampai` = akhir hari UTC, sama dengan lib/updat
 // Perbaikan kecil, tips, dan acara di luar gamenya bukan alasan orang membuka gamenya; tetap ada di halaman Update.
 const KECIL = /\b(fix(es|ed)?|hot ?fix(es)?|bug ?fix(es)?|quick patch|maintenance|tips?|discord|reddit|twitch|giveaway|contest|survey)\b/i;
 
+/** Update yang layak dipajang, terbaru dulu. `umurMaks(u)` = batas umurnya dalam ms. Murni. */
+const layakTampil = (riwayat, umurMaks, now) => (riwayat ?? []).filter((u) => {
+  const umur = now - Date.parse(u.waktu ?? "");
+  if (!(umur >= 0 && umur <= umurMaks(u))) return false; // termasuk tanggal rusak & jadwal ke depan
+  if (u.jenis === "jadwal" || !u.id?.[0] || !u.en?.[0]) return false;
+  if (u.sampai && Date.parse(`${u.sampai}T23:59:59Z`) + LONGGAR_MS < now) return false;
+  return u.besar || !KECIL.test(u.en[0]);
+}).sort((a, b) => Date.parse(b.waktu) - Date.parse(a.waktu));
+
 /** Satu update yang layak mewakili gamenya di beranda, atau null: update besar dulu, lalu yang terbaru. Murni. */
 export function wakilUpdate(riwayat, now = Date.now()) {
-  const layak = (riwayat ?? []).filter((u) => {
-    const umur = now - Date.parse(u.waktu ?? "");
-    if (!(umur >= 0 && umur <= (u.besar ? SEGAR_BESAR_MS : SEGAR_MS))) return false; // termasuk tanggal rusak & jadwal ke depan
-    if (u.jenis === "jadwal" || !u.id?.[0] || !u.en?.[0]) return false;
-    if (u.sampai && Date.parse(`${u.sampai}T23:59:59Z`) + LONGGAR_MS < now) return false;
-    return u.besar || !KECIL.test(u.en[0]);
-  }).sort((a, b) => Date.parse(b.waktu) - Date.parse(a.waktu));
+  const layak = layakTampil(riwayat, (u) => (u.besar ? SEGAR_BESAR_MS : SEGAR_MS), now);
   return layak.find((u) => u.besar) ?? layak[0] ?? null;
+}
+
+/** Update satu game untuk halaman Berita: paling banyak `maks` dari `hari` terakhir, update besar didahulukan. Murni. */
+export function updateBerita(riwayat, now = Date.now(), { hari = 14, maks = 2 } = {}) {
+  const layak = layakTampil(riwayat, () => hari * 24 * JAM, now);
+  return [...layak.filter((u) => u.besar), ...layak.filter((u) => !u.besar)].slice(0, maks);
 }
 
 /**
@@ -40,32 +50,39 @@ export function pilihBeranda(calon, { maks = 6, jatahMobile = 2 } = {}) {
 /** Bentuk entri otomatis disamakan dengan tulisan tangan: `id`/`en` = [judul, isi]. */
 const samakan = (u) => (u.judul ? { ...u, id: [u.judul.id, u.isi?.id], en: [u.judul.en, u.isi?.en] } : u);
 
-/**
- * @param {object[]} mobile  game mobile yang punya halaman kode (loadCatalog)
- * @param {object[]} roblox  loadRobloxCatalog()
- * @param {object[]} kodeMobile  kode mobile aktif (loadCodes), untuk jumlah kode tiap game
- */
-export async function loadUpdateBeranda({ mobile, roblox, kodeMobile = [] }, now = Date.now()) {
+/** Baris update dari semua game yang halamannya terindeks. `pilih(riwayat)` → update yang dipakai dari satu game. */
+async function barisUpdate({ mobile, roblox, kodeMobile = [] }, pilih, now) {
   const jumlah = {};
   for (const c of kodeMobile) jumlah[c.game] = (jumlah[c.game] ?? 0) + 1;
   const game = [
     ...mobile.map((g) => ({ id: g.id, nama: g.name, ikon: g.cover ?? "", platform: "mobile", ramai: -g.pop, dasar: `game/${g.slug}`, kode: jumlah[g.id] ?? 0 })),
-    // Game yang hilang atau halamannya noindex tak dipajang di beranda.
+    // Game yang hilang atau halamannya noindex tak dipajang.
     ...roblox.filter((g) => !g.hilang && g.indexable).map((g) => ({ id: g.id, nama: g.name, ikon: g.icon, platform: "roblox", ramai: g.players, dasar: `roblox/${g.slug}`, kode: g.activeCount })),
   ];
   const calon = [];
   for (const g of game) {
     const berhalaman = punyaHalaman(g.id);
     const riwayat = berhalaman ? await riwayatGame(g.id, now) : (await semuaUpdateGame(g.id)).map(samakan);
-    const u = wakilUpdate(riwayat, now);
-    if (!u) continue;
-    const tanda = berhalaman ? `#${tandaUpdate(u, riwayat)}` : "";
     const dasar = berhalaman ? subPaths(g.dasar, "update") : { id: `/id/${g.dasar}/`, en: `/en/${g.dasar}/` };
-    calon.push({
-      ...g, waktu: u.waktu, event: u.jenis === "event", judul: { id: u.id[0], en: u.en[0] }, isi: { id: u.id[1] ?? "", en: u.en[1] ?? "" },
-      gambar: u.gambar?.src ?? bannerUpdate(g.id, u.waktu)?.src ?? gambarGaleri(g.id)?.src ?? null,
-      tautan: { id: dasar.id + tanda, en: dasar.en + tanda },
-    });
+    for (const u of pilih(riwayat)) {
+      const tanda = berhalaman ? `#${tandaUpdate(u, riwayat)}` : "";
+      calon.push({
+        ...g, waktu: u.waktu, event: u.jenis === "event", judul: { id: u.id[0], en: u.en[0] }, isi: { id: u.id[1] ?? "", en: u.en[1] ?? "" },
+        gambar: u.gambar?.src ?? bannerUpdate(g.id, u.waktu)?.src ?? gambarGaleri(g.id)?.src ?? null,
+        tautan: { id: dasar.id + tanda, en: dasar.en + tanda },
+      });
+    }
   }
-  return pilihBeranda(calon);
+  return calon;
 }
+
+/**
+ * @param {{mobile:object[], roblox:object[], kodeMobile?:object[]}} data  mobile: game yang punya halaman kode
+ *   (loadCatalog) · roblox: loadRobloxCatalog() · kodeMobile: kode mobile aktif (loadCodes), untuk jumlah kodenya
+ */
+export const loadUpdateBeranda = async (data, now = Date.now()) =>
+  pilihBeranda(await barisUpdate(data, (r) => [wakilUpdate(r, now)].filter(Boolean), now));
+
+/** Halaman Berita: update semua game, terbaru dulu. `maks` menjaga berat halamannya (batas lunak Bing 1 MB). */
+export const loadUpdateBerita = async (data, now = Date.now(), maks = 300) =>
+  (await barisUpdate(data, (r) => updateBerita(r, now), now)).sort((a, b) => Date.parse(b.waktu) - Date.parse(a.waktu)).slice(0, maks);

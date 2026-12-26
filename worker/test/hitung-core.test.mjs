@@ -3,9 +3,10 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import { DatabaseSync } from "node:sqlite";
 import { readFileSync } from "node:fs";
-import { saring, catat, pastikanSkema, rapikanCari, MAKS_EVENT, MAKS_KUNCI, JENIS_GAME } from "../src/hitung-core.mjs";
+import { saring, catat, pastikanSkema, rapikanCari, MAKS_EVENT, MAKS_KUNCI, JENIS_GAME, urutanPopuler } from "../src/hitung-core.mjs";
 import { namaSumber, kodeNegara } from "../src/sumber-kunjungan.mjs";
-import { onRequestPost } from "../../functions/api/hitung.js";
+import { onRequestGet, onRequestPost } from "../../functions/api/hitung.js";
+import { bacaUrutan } from "../src/populer.mjs";
 
 function d1() {
   const raw = new DatabaseSync(":memory:");
@@ -212,4 +213,52 @@ test("endpoint masuk: negara diambil dari Cloudflare; kueri di komentar hitung-c
     { sumber: "google", masuk: 2, salin: 1, persen: 50 },
     { sumber: "langsung", masuk: 1, salin: 0, persen: 0 },
   ]);
+});
+
+test("game populer: dibuka + diklik dari pencarian 7 hari terakhir; salin cuma pengisi sebelum 'buka' dicatat", async () => {
+  const db = d1();
+  const hari = (n) => NOW - n * 864e5;
+  await pastikanSkema(db);
+  const isiBaris = db.raw.prepare("INSERT INTO hitung (hari, jenis, kunci, n) VALUES (?, ?, ?, ?)");
+  const h = (n) => new Date(hari(n) + 7 * 36e5).toISOString().slice(0, 10);
+  isiBaris.run(h(3), "salin", "semua:roblox/fisch", 9);
+  isiBaris.run(h(2), "buka", "roblox/fisch", 1);
+  isiBaris.run(h(1), "buka", "game/genshin-impact", 8);
+  isiBaris.run(h(1), "cari-klik", "kode:roblox/rivals", 4);
+  isiBaris.run(h(0), "salin", "roblox/rivals", 99); // sesudah "buka" ada, salinan tak dihitung lagi
+  isiBaris.run(h(20), "cari-klik", "roblox/evade", 500); // terlalu lama
+  isiBaris.run(h(0), "beranda", "trend>roblox/evade", 500); // jenis lain
+  assert.deepEqual(await urutanPopuler(db, NOW), ["roblox/fisch", "game/genshin-impact", "roblox/rivals"]);
+  assert.deepEqual(await urutanPopuler(db, NOW, { maks: 1 }), ["roblox/fisch"]);
+});
+
+test("saring: 'buka' hanya path halaman game", () => {
+  assert.deepEqual([...(saring([["buka", "roblox/fisch"], ["buka", "semua:roblox/fisch"], ["buka", "roblox/fisch/panduan"]]) ?? [])].length, 1);
+});
+
+test("GET /api/hitung?populer=1: hanya urutannya, tanpa angka; selain itu ditolak", async () => {
+  const lama = globalThis.caches;
+  const simpan = new Map();
+  globalThis.caches = { default: { match: async (r) => simpan.get(r.url)?.clone(), put: async (r, x) => void simpan.set(r.url, x) } };
+  try {
+    const env = { DB: d1() };
+    const minta = (q, e = env) => onRequestGet({ request: new Request(`https://kodegg.com/api/hitung${q}`), env: e });
+    assert.equal((await minta("?populer=1", {})).status, 503);
+    assert.equal((await minta("")).status, 400);
+    await pastikanSkema(env.DB);
+    env.DB.raw.prepare("INSERT INTO hitung (hari, jenis, kunci, n) VALUES (?, 'buka', 'roblox/fisch', 7)").run(new Date(Date.now() + 7 * 36e5).toISOString().slice(0, 10));
+    const r = await minta("?populer=1");
+    assert.deepEqual(await r.json(), { ok: true, game: ["roblox/fisch"] });
+    assert.equal(simpan.size, 1);
+  } finally {
+    globalThis.caches = lama;
+  }
+});
+
+test("bacaUrutan: path tak sah & kembar dibuang; terlalu sedikit → tak dipakai", () => {
+  const game = ["roblox/a", "roblox/b", "roblox/a", "../x", 5, "game/c", "game/d", "roblox/e"];
+  assert.deepEqual(bacaUrutan({ ok: true, game }), ["roblox/a", "roblox/b", "game/c", "game/d", "roblox/e"]);
+  assert.equal(bacaUrutan({ ok: true, game: ["roblox/a"] }), null);
+  assert.equal(bacaUrutan({ ok: false, game }), null);
+  assert.equal(bacaUrutan(null), null);
 });

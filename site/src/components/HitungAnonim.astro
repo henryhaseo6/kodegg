@@ -90,6 +90,15 @@
     else masuk();
   }
 
+  // ---------- Halaman game yang dibuka (untuk "Game populer" di beranda) ----------
+  const GAME = /^(game|roblox)\/[a-z0-9-]+/.exec(tujuan(location.href))?.[0];
+  const NAV = performance.getEntriesByType("navigation")[0] as PerformanceNavigationTiming | undefined;
+  if (GAME && !navigator.webdriver && NAV?.type !== "reload" && NAV?.type !== "back_forward") {
+    const buka = () => hitung("buka", GAME);
+    if ((document as any).prerendering) document.addEventListener("prerenderingchange", buka, { once: true });
+    else buka();
+  }
+
   // ---------- Klik di BERANDA, per bagian ----------
   const BERANDA = /^\/(id|en)\/?$/.test(location.pathname);
   function bagian(el: Element): string {
@@ -99,7 +108,7 @@
     const sec = el.closest("section[aria-labelledby]");
     if (sec) return (sec.getAttribute("aria-labelledby") ?? "").replace(/^hp-/, "") || "lain";
     if (el.closest(".hp-stats")) return "stats"; // kotak angka di dalam hero
-    if (el.closest(".hp-quick")) return "chip"; // "game populer" / "game kamu" di hero
+    if (el.closest(".hp-quick")) return "chip"; // "game populer" di hero
     if (el.closest(".hp-hero")) return "hero";
     if (el.closest(".kg-bottom")) return "navbawah";
     if (el.closest(".kg-head")) return "header";

@@ -1,6 +1,6 @@
 ---
-// Satu baris "Update game terbaru" di beranda (lib/update-beranda.mjs). Beda dengan FeedRow: ini
-// tautan ke halaman game di situs kita, bukan tombol pembuka panel berita.
+// Satu baris update game (lib/update-beranda.mjs), di beranda dan halaman Update & Event. Beda dengan
+// FeedRow: ini tautan ke halaman game di situs kita, bukan tombol pembuka panel berita.
 import { newsDate } from "../lib/news.mjs";
 import "../styles/feedrow.css";
 
@@ -8,7 +8,7 @@ const { u, lang } = Astro.props;
 const id = lang === "id";
 ---
 
-<a class="fr" href={u.tautan[lang]}>
+<a class="fr" href={u.tautan[lang]} data-game={u.id} data-kind={u.event ? "event" : "update"} data-platform={u.platform}>
   <span class="fr-img kg-media">
     {u.gambar
       ? <img class="kg-media-img" src={u.gambar} alt={u.judul[lang]} aria-hidden="true" loading="lazy" decoding="async" onerror="this.style.display='none'" />
@@ -16,7 +16,7 @@ const id = lang === "id";
     <span class:list={["fr-kind", { ev: u.event }]}>{u.event ? "EVENT" : "UPDATE"}</span>
   </span>
   <span class="fr-tx">
-    <span class="fr-meta">{u.nama} · <time datetime={u.waktu}>{newsDate(Date.parse(u.waktu), lang)}</time></span>
+    <span class="fr-meta"><span class="fr-g">{u.nama}</span>{" · "}<time datetime={u.waktu}>{newsDate(Date.parse(u.waktu), lang)}</time></span>
     <span class="fr-title">{u.judul[lang]}</span>
     {u.isi[lang] && <span class="fr-desc">{u.isi[lang]}</span>}
     {u.kode > 0 && <span class="fr-go">{u.kode} {id ? "kode aktif" : u.kode === 1 ? "active code" : "active codes"}</span>}

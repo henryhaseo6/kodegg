@@ -128,12 +128,13 @@ const locale = lang === "id" ? "id_ID" : "en_US";
           if (kind === "dt") return dt(a) + " " + tz(a);
           if (kind === "dtfull") return fD(a, true) + " " + fT(a) + " " + tz(a);
           if (kind === "range" && b) return dt(a) + " – " + dt(b) + " " + tz(b);
+          if (kind === "date") return fD(a);
           if (kind === "drange" && b) return fD(a) + " – " + fD(b, true);
           return null;
         }
         function apply(root) {
           for (const el of (root || document).querySelectorAll("[data-kg-t]")) {
-            const a = new Date(el.dataset.a || ""), b = el.dataset.b ? new Date(el.dataset.b) : null;
+            const a = new Date(el.dataset.a || el.getAttribute("datetime") || ""), b = el.dataset.b ? new Date(el.dataset.b) : null;
             if (isNaN(a) || (b && isNaN(b))) continue;
             const s = render(el.dataset.kgT, a, b);
             if (s) el.textContent = s;

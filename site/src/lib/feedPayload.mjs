@@ -24,3 +24,9 @@ export function feedPayload(it, lang) {
     rewards: it.rewards ?? [],
   });
 }
+
+/** Untuk FeedRow: tanpa isian kosong dan tanpa yang sudah tertulis di barisnya (FeedModal membacanya dari sana). */
+export function payloadBaris(it, lang) {
+  const { game, title, desc, image, ...sisa } = JSON.parse(feedPayload(it, lang));
+  return JSON.stringify(Object.fromEntries(Object.entries(sisa).filter(([, v]) => v.length)));
+}

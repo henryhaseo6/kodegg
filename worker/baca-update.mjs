@@ -206,7 +206,7 @@ async function main() {
       // Sudah diringkas, dan (bila gamenya punya catatan yang lebih tua) sudah dibandingkan.
       sudah: (id, game, waktu) => !!lama.dibaca[id] && (!catatan[game] || Date.parse(waktu) <= Date.parse(catatan[game].diperbarui) || !!basi[id]),
     }),
-    cepat ? { log: [], pesan: [], jadwal: eventLama.jadwal } : bacaEvent(roblox, eventLama.jadwal, { catatan }),
+    cepat ? { log: [], pesan: [], jadwal: eventLama.jadwal, jalan: eventLama.jalan } : bacaEvent(roblox, eventLama.jadwal, { jalanLama: eventLama.jalan, catatan }),
     cepat ? { log: [], pesan: [], temuan: [], sumber: pantauLama.sumber } : bacaHalaman(pantauLama, { sumber: { ...PANTAU, ...dokumenCatatan(catatan, (g) => (GAMES[g] ? "mobile" : "roblox")) } }),
   ]);
   for (const l of [...dariSitus.log, ...dariEvent.log, ...dariHalaman.log]) console.log(l);
@@ -276,7 +276,7 @@ async function main() {
   const { updatedAt: _, ...dulu } = lama;
   if (JSON.stringify(isi) !== JSON.stringify(dulu)) await writeFile(OUT, JSON.stringify({ updatedAt: new Date().toISOString(), ...isi }, null, 1) + "\n");
   if (cepat) return keluar({ tayang: tayang.length });
-  if (JSON.stringify(dariEvent.jadwal) !== JSON.stringify(eventLama.jadwal)) await writeFile(resolve(DATA, "event-roblox.json"), JSON.stringify({ updatedAt: new Date().toISOString(), v: 1, jadwal: dariEvent.jadwal }, null, 1) + "\n");
+  if (JSON.stringify([dariEvent.jadwal, dariEvent.jalan]) !== JSON.stringify([eventLama.jadwal, eventLama.jalan])) await writeFile(resolve(DATA, "event-roblox.json"), JSON.stringify({ updatedAt: new Date().toISOString(), v: 1, jadwal: dariEvent.jadwal, jalan: dariEvent.jalan }, null, 1) + "\n");
   // Bahan yang sama dipakai untuk menjaga catatan game tetap benar (src/catatan-basi.mjs).
   // Keadaan situs disimpan terakhir: perubahan wiki yang belum tercatat dibaca lagi jam berikutnya.
   try {

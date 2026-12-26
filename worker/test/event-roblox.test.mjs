@@ -121,3 +121,15 @@ test("kata biasa di daftar kode: hanya sesudah kode yang jelas dan dengan jumlah
   assert.deepEqual(baca("Active Codes\n- Autumn26: 5 spins\n- Crownwood: 5 spins"), ["Autumn26", "Crownwood"]);
   assert.deepEqual(baca("New Codes\n- Bosses: more coins from every fight\n- Autumn26: 5 spins"), ["Autumn26"]);
 });
+
+test("event yang sedang berjalan disimpan di `jalan`, termasuk jadwal lama yang baru saja mulai", async () => {
+  const e = (id, title, startUtc, endUtc) => ({ id, title, eventTime: { startUtc, endUtc }, eventStatus: "active", eventVisibility: "public" });
+  const jam = (n) => new Date(NOW + n * 36e5).toISOString();
+  const x = uraiEvent("telur", [e("1", "Winter", jam(-30), jam(20)), e("2", "Lewat", jam(-30), jam(-2)), e("3", "???", jam(-30), jam(20)), e("4", "Papan", jam(-24 * 80), jam(24)), e("5", "Cepat", jam(-1), jam(2))], { now: NOW });
+  assert.deepEqual(x.jalan.map((v) => v.judul), ["Cepat", "Winter"], "yang lewat, tanpa judul, dan yang berbulan-bulan tak masuk");
+  const mulai = { id: "9", judul: "Baru mulai", mulai: jam(-1), akhir: jam(5) };
+  const usai = { id: "8", judul: "Usai", mulai: jam(-9), akhir: jam(-1) };
+  const r = await bacaEvent({ a: { universeId: 1, name: "A", players: 1 }, b: { universeId: 2, name: "B", players: 2 } }, { a: [mulai], hilang: [mulai] }, { now: NOW, jalanLama: { b: [usai] }, ambil: async () => ({ ok: false, status: 500 }) });
+  assert.deepEqual(r.jalan, { a: [mulai] });
+  assert.deepEqual(r.jadwal, {});
+});

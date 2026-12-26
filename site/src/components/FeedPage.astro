@@ -1,26 +1,25 @@
 ---
-// Halaman Berita & Event — tampilan "Konsol" (Des 2026), acuan desain K4/K8.
-// SATU feed: event (ada masa waktu) + berita digabung, terbaru dulu.
-//   atas  : strip "berakhir segera" + tautan Kalender
-//   kiri  : daftar (filter jenis + game, paginasi)
-//   kanan : panel baca — banner UTUH + ringkasan + tombol ke sumber (desktop)
-// Di HP panel baca tak tampil; klik membuka modal detail (FeedModal).
+// Halaman Update & Event (dulu "Berita & Event", sampai 26 Des 2026 cuma lima game HoYoverse dan
+// Wuthering Waves): SATU daftar untuk semua game, terbaru dulu.
+//   UpdateRow : update, patch & event resmi semua game Roblox & mobile → halaman gamenya di situs ini
+//   FeedRow   : event, banner & berita HoYoLAB dan Wuthering Waves → modal detail (FeedModal)
+// Atas: strip "berakhir segera" + tautan Kalender. Saringan: platform, jenis, nama game.
 import AdSlot from "./AdSlot.astro";
 import Header from "./Header.astro";
 import Footer from "./Footer.astro";
 import FeedRow from "./FeedRow.astro";
+import UpdateRow from "./UpdateRow.astro";
 import FeedModal from "./FeedModal.astro";
 import CountdownScript from "./CountdownScript.astro";
 import { t } from "../lib/i18n.mjs";
 import { langPaths, route } from "../lib/routes.mjs";
 import { feedPayload } from "../lib/feedPayload.mjs";
-import { loadCatalog } from "../lib/catalog.mjs";
 import { iconUrl } from "../../../worker/src/games.mjs";
 
 const { lang, data } = Astro.props;
 const tr = t(lang);
 const id = lang === "id";
-const PAGE = 12; // baris per halaman
+const PAGE = 20; // baris per halaman (dua lajur di layar lebar)
 const ARSIP_TAMPIL = 40; // kartu arsip (event/berita yang sudah lewat) yang ikut di halaman
 const fmtNum = (n) => new Intl.NumberFormat(id ? "id-ID" : "en-GB").format(n);
 const nowMs = Date.now();
@@ -30,23 +29,19 @@ const ending = data.items
   .filter((it) => it.kind === "event" && Date.parse(it.endsAt ?? "") > nowMs && Date.parse(it.startsAt ?? "") <= nowMs)
   .sort((a, b) => Date.parse(a.endsAt) - Date.parse(b.endsAt))
   .slice(0, 4);
-const nEvents = data.items.filter((it) => it.kind === "event").length;
 
-// Game yang punya halaman kode → tombol "lihat kode" di panel baca.
-const catalog = await loadCatalog();
-const codePages = Object.fromEntries(catalog.games.filter((g) => g.hasCodes).map((g) => [g.id, { href: `/${lang}/game/${g.slug}/`, name: g.name }]));
+const baris = [...data.updates.map((u) => ({ u, ms: Date.parse(u.waktu) })), ...data.items.map((it) => ({ it, ms: it.sortMs }))].sort((a, b) => b.ms - a.ms);
 ---
 
 <Header lang={lang} active="news" paths={langPaths("news")} />
 <main id="main" class="fp">
   <section class="fp-top">
     <div>
-      <span class="fp-kick"><span class="kp-dot" aria-hidden="true"></span>{tr("feed.live")}</span>
       <h1>{tr("feed.title")}</h1>
       <p>{tr("feed.desc")}</p>
     </div>
     <div class="fp-acts">
-      <span class="fp-stats"><b>{fmtNum(data.counts.news)}</b> {id ? "berita" : "articles"} · <b>{fmtNum(data.counts.events)}</b> event</span>
+      <span class="fp-stats"><b>{fmtNum(baris.length)}</b> {tr("feed.shown")} · <b>{fmtNum(data.jumlahGame)}</b> {id ? "game" : "games"}</span>
       <a class="kg-btn-acc" href={route("calendar", lang)}>
         <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18"></rect><path d="M16 2v4M8 2v4M3 10h18"></path></svg>
         {id ? "KALENDER EVENT" : "EVENT CALENDAR"}
@@ -64,55 +59,43 @@ const codePages = Object.fromEntries(catalog.games.filter((g) => g.hasCodes).map
           <i data-deadline={it.endsAt} data-ended={tr("ev.ended")}>—</i>
         </button>
       ))}
-      <a class="fp-cal" href={route("calendar", lang)}>{id ? "KALENDER" : "CALENDAR"}<small>{nEvents} event →</small></a>
+      <a class="fp-cal" href={route("calendar", lang)}>{id ? "KALENDER" : "CALENDAR"}<small>{id ? "semua game" : "all games"} →</small></a>
     </section>
   )}
 
-  <div class="fp-body">
-    <section class="fp-main" aria-label={tr("feed.title")}>
-      <div class="fp-ctl">
-        <div class="fp-chips" data-kind-tabs role="group" aria-label="Filter">
-          <button data-kind="all" class="kp-chip on" type="button" aria-pressed="true">{tr("feed.all")}</button>
-          <button data-kind="event" class="kp-chip" type="button" aria-pressed="false">{tr("feed.events")}</button>
-          <button data-kind="news" class="kp-chip" type="button" aria-pressed="false">{tr("feed.news")}</button>
-          <button data-kind="archive" class="kp-chip" type="button" aria-pressed="false">{tr("feed.archive")}</button>
-        </div>
-        <select class="kp-sel" data-game aria-label={tr("news.all")}>
-          <option value="all">{tr("news.all")}</option>
-          {data.games.map((g) => <option value={g.id}>{g.name}</option>)}
-        </select>
-        <span class="fp-count"><span data-count>{fmtNum(data.items.length)}</span> {tr("feed.shown")}</span>
+  <section class="fp-body" aria-label={tr("feed.title")}>
+    <div class="fp-ctl">
+      <div class="fp-chips" data-platform-tabs role="group" aria-label="Platform">
+        <button data-pilih="all" class="kp-chip on" type="button" aria-pressed="true">{tr("feed.all")}</button>
+        <button data-pilih="roblox" class="kp-chip" type="button" aria-pressed="false">Roblox</button>
+        <button data-pilih="mobile" class="kp-chip" type="button" aria-pressed="false">Mobile</button>
       </div>
-      <div data-grid>
-        {data.items.map((it) => <FeedRow it={it} lang={lang} />)}
-        {/* Arsip dibatasi ARSIP_TAMPIL terbaru: dulu ~370 kartu arsip (masing-masing
-            membawa data panel baca ±1,6 KB) membuat halaman ini ~2 MB, lewat batas
-            lunak 1 MB Bing (Site Scan 14 Des 2026). */}
-        {data.archive.slice(0, ARSIP_TAMPIL).map((it) => <FeedRow it={it} lang={lang} archived />)}
-      </div>
-      <p data-empty class="fp-empty" style="display:none;">{tr("feed.empty")}</p>
-      <nav data-pager class="kp-pager" aria-label="Pagination"></nav>
-      <AdSlot kind="inline" lang={lang} />
-    </section>
-
-    <aside class="fp-read" data-reader aria-live="polite">
-      <span class="fp-lbl">{id ? "DIBACA · KLIK BERITA DI KIRI" : "READING · PICK AN ITEM ON THE LEFT"}</span>
-      <div class="fp-r-img kg-media" data-r-img></div>
-      <span class="fp-r-meta" data-r-meta></span>
-      <h2 class="fp-r-title" data-r-title></h2>
-      <span class="fp-r-when" data-r-when hidden></span>
-      <p class="fp-r-desc" data-r-desc></p>
-      <div class="fp-r-btns">
-        <a class="kg-btn-acc" data-r-src href="#" target="_blank" rel="noopener nofollow"></a>
-        <a class="kg-btn" data-r-codes href="#" hidden></a>
-      </div>
-      <span class="fp-r-note">{id ? "ringkasan & banner dari sumber resmi; isi lengkap dibaca di situs sumbernya" : "summary & banner from the official source; read the full post on the source site"}</span>
-      <AdSlot kind="side" lang={lang} class="kg-ad-flush" />
-      <script type="application/json" data-code-pages set:html={JSON.stringify(codePages)} />
-    </aside>
-  </div>
+      <label class="fp-cari">
+        <span aria-hidden="true">›</span>
+        <input data-saring type="search" autocomplete="off" aria-label={tr("feed.cari")} placeholder={tr("feed.cari")} />
+      </label>
+      <select class="kp-sel" data-jenis aria-label={tr("feed.jenis")}>
+        <option value="all">{tr("feed.jenis")}</option>
+        <option value="update">Update</option>
+        <option value="event">{tr("feed.events")}</option>
+        <option value="news">{tr("feed.news")}</option>
+        <option value="archive">{tr("feed.archive")}</option>
+      </select>
+      <span class="fp-count"><span data-count aria-live="polite">{fmtNum(baris.length)}</span> {tr("feed.shown")}</span>
+    </div>
+    <div data-grid class="fp-grid">
+      {baris.map(({ u, it }) => (u ? <UpdateRow u={u} lang={lang} /> : <FeedRow it={it} lang={lang} />))}
+      {/* Arsip dibatasi ARSIP_TAMPIL terbaru: dulu ~370 kartu arsip (masing-masing
+          membawa data panel baca ±1,6 KB) membuat halaman ini ~2 MB, lewat batas
+          lunak 1 MB Bing (Site Scan 14 Des 2026). */}
+      {data.archive.slice(0, ARSIP_TAMPIL).map((it) => <FeedRow it={it} lang={lang} archived />)}
+    </div>
+    <p data-empty class="fp-empty" style="display:none;">{tr("feed.empty")}</p>
+    <nav data-pager class="kp-pager" aria-label="Pagination"></nav>
+    <AdSlot kind="inline" lang={lang} />
+  </section>
 </main>
-<FeedModal lang={lang} />
+<FeedModal lang={lang} kode={data.halamanKode} />
 <Footer lang={lang} updatedAt={data.updatedAt} />
 <CountdownScript lang={lang} />
 
@@ -138,29 +121,18 @@ const codePages = Object.fromEntries(catalog.games.filter((g) => g.hasCodes).map
   .fp-cal { flex: none; display: flex; flex-direction: column; justify-content: center; gap: 3px; padding: 0 16px; border: 1px solid var(--line2); font-size: 11.5px; font-weight: 700; color: var(--acc); text-decoration: none; }
   .fp-cal small { font-weight: 400; color: var(--muted); }
   .fp-cal:hover { border-color: var(--acc); }
-  .fp-body { max-width: 1440px; margin: 0 auto; display: grid; grid-template-columns: minmax(0, 1fr) 440px; align-items: start; }
-  .fp-main { min-width: 0; border-right: 1px solid var(--line); }
+  .fp-body { max-width: 1440px; margin: 0 auto; }
+  .fp-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .fp-ctl { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; padding: 12px 20px; border-bottom: 1px solid var(--line); }
   .fp-chips { display: flex; flex-wrap: wrap; gap: 6px; }
   .fp-count { font-size: 11.5px; color: var(--faint); }
   .fp-empty { text-align: center; color: var(--muted); font-size: 13px; padding: 34px 20px; }
-  .fp-read { position: sticky; top: 57px; max-height: calc(100vh - 57px); overflow-y: auto; box-sizing: border-box; background: var(--bg2); padding: 16px 20px 20px; display: flex; flex-direction: column; gap: 10px; }
-  .fp-lbl { font-size: 10.5px; letter-spacing: 0.12em; color: var(--faint); }
-  .fp-r-img { width: 100%; aspect-ratio: 16 / 9; max-height: 60vh; background: var(--surface2); border: 1px solid var(--line3); }
-  .fp-r-meta { font-size: 11px; color: var(--muted); }
-  .fp-r-title { margin: 0; font-family: "Satoshi", system-ui, sans-serif; font-weight: 700; font-size: 20px; line-height: 1.3; color: #fff; }
-  .fp-r-when { font-size: 11.5px; color: var(--muted); }
-  .fp-r-when[hidden] { display: none; }
-  .fp-r-when b { color: var(--warn); }
-  .fp-r-desc { margin: 0; font-family: "Satoshi", system-ui, sans-serif; font-size: 14px; line-height: 1.65; color: #b7c1cd; white-space: pre-line; }
-  .fp-r-btns { display: flex; flex-wrap: wrap; gap: 8px; }
-  .fp-r-btns > * { flex: 1 1 auto; }
-  .fp-r-note { font-size: 10.5px; line-height: 1.5; color: #4b5563; }
-  @media (max-width: 1100px) {
-    .fp-body { grid-template-columns: minmax(0, 1fr); }
-    .fp-main { border-right: 0; }
-    .fp-read { display: none; }
-  }
+  .fp-cari { flex: 1 1 220px; max-width: 420px; display: flex; align-items: center; gap: 9px; height: 34px; padding: 0 11px; border: 1px solid var(--line3); background: var(--surface); }
+  .fp-cari:focus-within { border-color: var(--acc); }
+  .fp-cari span { color: var(--acc); }
+  .fp-cari input { flex: 1; min-width: 0; background: transparent; border: 0; outline: none; color: var(--txt); font-family: var(--mono); font-size: 12.5px; }
+  .fp-cari input::placeholder { color: var(--faint); }
+  @media (max-width: 1000px) { .fp-grid { grid-template-columns: minmax(0, 1fr); } }
   @media (max-width: 760px) {
     .fp-top, .fp-ctl { padding-left: 14px; padding-right: 14px; }
     .fp-strip { padding: 10px 14px; }
@@ -174,14 +146,17 @@ const codePages = Object.fromEntries(catalog.games.filter((g) => g.hasCodes).map
     const id = LANG === "id";
     const grid = document.querySelector("[data-grid]");
     if (!grid) return;
-    const cards = Array.from(grid.querySelectorAll("[data-feed]"));
-    const gameEl = document.querySelector("[data-game]");
-    const kindBtns = Array.from(document.querySelectorAll("[data-kind-tabs] [data-kind]"));
+    const polos = (s) => (s || "").toLowerCase().normalize("NFKD").replace(/[\u0300-\u036f]/g, "").replace(/\s+/g, " ").trim();
+    const teks = (c, k) => c.querySelector(k)?.textContent ?? "";
+    const cards = Array.from(grid.children, (el) => ({ el, kind: el.hasAttribute("data-archive") ? "archive" : el.dataset.kind, platform: el.dataset.platform, cari: polos(`${teks(el, ".fr-g")} ${teks(el, ".fr-title")}`) }));
+    const tabs = Array.from(document.querySelectorAll("[data-platform-tabs] [data-pilih]"));
+    const cariEl = document.querySelector("[data-saring]");
+    const jenisEl = document.querySelector("[data-jenis]");
     const countEl = document.querySelector("[data-count]");
     const emptyEl = document.querySelector("[data-empty]");
     const pager = document.querySelector("[data-pager]");
-    const state = { game: "all", kind: "all", page: 1 };
-    const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
+    const angka = new Intl.NumberFormat(id ? "id-ID" : "en-GB");
+    const state = { platform: "all", kind: "all", q: "", page: 1 };
 
     // Status hitung mundur di baris: mulai vs berakhir dihitung ulang di klien.
     for (const el of document.querySelectorAll("[data-fr-cd]")) {
@@ -191,18 +166,15 @@ const codePages = Object.fromEntries(catalog.games.filter((g) => g.hasCodes).map
       el.querySelector("[data-deadline]").setAttribute("data-deadline", up ? el.dataset.s : el.dataset.e);
     }
 
-    // Deep-link ?game=… dari halaman lain.
-    const want = new URLSearchParams(location.search).get("game");
-    if (want && gameEl && [...gameEl.options].some((o) => o.value === want)) { state.game = want; gameEl.value = want; }
+    // Tautan lama ?game=<id>: dicari dengan nama gamenya.
+    const mau = new URLSearchParams(location.search).get("game");
+    const asal = mau && cards.find((c) => c.el.dataset.game === mau);
+    if (asal && cariEl) { cariEl.value = teks(asal.el, ".fr-g"); state.q = polos(cariEl.value); }
 
-    const filtered = () =>
-      cards.filter((c) => {
-        if (state.game !== "all" && c.dataset.game !== state.game) return false;
-        const isArch = c.hasAttribute("data-archive");
-        if (state.kind === "archive") return isArch;
-        if (isArch) return false;
-        return state.kind === "all" || c.dataset.kind === state.kind;
-      });
+    const cocok = (c) =>
+      (state.kind === "archive" ? c.kind === "archive" : c.kind !== "archive" && (state.kind === "all" || c.kind === state.kind)) &&
+      (state.platform === "all" || c.platform === state.platform) &&
+      state.q.split(" ").every((k) => c.cari.includes(k));
     function pageList(cur, total) {
       const w = new Set([1, total, cur, cur - 1, cur + 1]);
       const arr = [...w].filter((n) => n >= 1 && n <= total).sort((a, b) => a - b);
@@ -210,73 +182,18 @@ const codePages = Object.fromEntries(catalog.games.filter((g) => g.hasCodes).map
       for (const n of arr) { if (n - prev > 1) out.push("…"); out.push(n); prev = n; }
       return out;
     }
-
-    // ---------- Panel baca (desktop) ----------
-    const reader = document.querySelector("[data-reader]");
-    const R = (s) => reader?.querySelector(s);
-    let pages = {};
-    try { pages = JSON.parse(R("[data-code-pages]")?.textContent || "{}"); } catch {}
-    const readerOn = () => reader && getComputedStyle(reader).display !== "none";
-    let current = null;
-    function show(card) {
-      if (!reader) return;
-      let d = {};
-      try { d = JSON.parse(card.dataset.payload || "{}"); } catch {}
-      if (current) current.classList.remove("fr-sel");
-      current = card;
-      card.classList.add("fr-sel");
-      const box = R("[data-r-img]");
-      box.innerHTML = "";
-      box.style.aspectRatio = "16 / 9";
-      if (d.image) {
-        const bg = Object.assign(document.createElement("img"), { src: d.image, alt: "", className: "kg-media-bg", referrerPolicy: "no-referrer" });
-        const im = Object.assign(document.createElement("img"), { src: d.image, alt: "", className: "kg-media-img", referrerPolicy: "no-referrer" });
-        im.onload = () => { if (im.naturalWidth) box.style.aspectRatio = `${im.naturalWidth} / ${im.naturalHeight}`; };
-        im.onerror = () => { im.remove(); bg.remove(); };
-        box.append(bg, im);
-      }
-      const kind = d.kind === "event" ? (d.type === "banner" ? "BANNER" : "EVENT") : (id ? "BERITA" : "NEWS");
-      R("[data-r-meta]").textContent = [kind, d.game, d.kind === "event" ? "" : d.posted, d.source].filter(Boolean).join(" · ");
-      R("[data-r-title]").textContent = d.title || "";
-      const when = R("[data-r-when]");
-      if (d.kind === "event" && d.startsAt && d.endsAt) {
-        const live = Date.parse(d.endsAt) > Date.now();
-        const up = Date.parse(d.startsAt) > Date.now();
-        // Jam diformat ke zona pengunjung oleh kgTime (Base.astro).
-        when.innerHTML = `<span data-kg-t="range" data-a="${esc(d.startsAt)}" data-b="${esc(d.endsAt)}">${esc(d.dates || "")}</span>` + (live ? ` · ${up ? (id ? "mulai dalam" : "starts in") : id ? "berakhir dalam" : "ends in"} <b data-deadline="${esc(up ? d.startsAt : d.endsAt)}" data-ended="${id ? "Berakhir" : "Ended"}">…</b>` : "");
-        when.hidden = false;
-        window.kgTime?.apply(when);
-      } else when.hidden = true;
-      R("[data-r-desc]").textContent = d.desc || "";
-      const src = R("[data-r-src]");
-      src.hidden = !d.url;
-      src.href = d.url || "#";
-      src.textContent = `${id ? "BUKA DI" : "OPEN ON"} ${(d.source || (id ? "SUMBER" : "SOURCE")).toUpperCase()} ↗`;
-      const cp = R("[data-r-codes]");
-      const pg = pages[card.dataset.game];
-      cp.hidden = !pg;
-      if (pg) { cp.href = pg.href; cp.textContent = `${id ? "LIHAT KODE" : "SEE CODES"} ${pg.name.toUpperCase()} →`; }
-    }
-    // Desktop: klik mengisi panel baca (fase capture → modal tak ikut terbuka).
-    grid.addEventListener("click", (e) => {
-      const card = e.target.closest("[data-feed]");
-      if (!card || !readerOn()) return;
-      e.stopPropagation();
-      show(card);
-    }, true);
-
     function apply() {
-      const shown = filtered();
+      const shown = cards.filter(cocok);
       const total = Math.max(1, Math.ceil(shown.length / PAGE));
       if (state.page > total) state.page = total;
       const start = (state.page - 1) * PAGE;
       const vis = new Set(shown.slice(start, start + PAGE));
-      for (const c of cards) c.style.display = vis.has(c) ? "" : "none";
-      if (countEl) countEl.textContent = String(shown.length);
+      for (const c of cards) c.el.style.display = vis.has(c) ? "" : "none";
+      if (countEl) countEl.textContent = angka.format(shown.length);
       if (emptyEl) emptyEl.style.display = shown.length ? "none" : "block";
       pager.innerHTML = "";
       if (total > 1) {
-        const go = (n) => { state.page = n; apply(); grid.scrollIntoView({ behavior: "smooth", block: "start" }); };
+        const go = (n) => { state.page = n; apply(); document.querySelector(".fp-ctl").scrollIntoView({ behavior: "smooth", block: "start" }); };
         const b = (label, n, on, dis) => {
           const x = document.createElement("button");
           x.type = "button"; x.textContent = label; x.disabled = !!dis;
@@ -291,15 +208,14 @@ const codePages = Object.fromEntries(catalog.games.filter((g) => g.hasCodes).map
         }
         b("›", state.page + 1, false, state.page === total);
       }
-      if (readerOn() && shown[start] && (!current || !vis.has(current))) show(shown[start]);
     }
-    gameEl?.addEventListener("change", (e) => { state.game = e.target.value; state.page = 1; apply(); });
-    kindBtns.forEach((b) =>
+    const ubah = (isi) => { Object.assign(state, isi, { page: 1 }); apply(); };
+    cariEl?.addEventListener("input", () => ubah({ q: polos(cariEl.value) }));
+    jenisEl?.addEventListener("change", () => ubah({ kind: jenisEl.value }));
+    tabs.forEach((b) =>
       b.addEventListener("click", () => {
-        state.kind = b.dataset.kind;
-        state.page = 1;
-        kindBtns.forEach((x) => { const on = x === b; x.classList.toggle("on", on); x.setAttribute("aria-pressed", String(on)); });
-        apply();
+        tabs.forEach((x) => { const on = x === b; x.classList.toggle("on", on); x.setAttribute("aria-pressed", String(on)); });
+        ubah({ platform: b.dataset.pilih });
       }),
     );
     apply();

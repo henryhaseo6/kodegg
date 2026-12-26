@@ -6,7 +6,8 @@ import { loadCodes } from "../../lib/codes.mjs";
 import { loadFeed } from "../../lib/feed.mjs";
 import { loadCatalog } from "../../lib/catalog.mjs";
 import { loadRobloxCatalog, loadRobloxHome, loadRobloxPromo } from "../../lib/roblox.mjs";
-import { loadUpdateBeranda } from "../../lib/update-beranda.mjs";
+import { loadUpdateBeranda, loadUpdateBerita } from "../../lib/update-beranda.mjs";
+import { loadUrutanPopuler } from "../../lib/populer.mjs";
 import { loadPanduan, panduanBeranda } from "../../lib/daftar-panduan.mjs";
 import { langPaths, route } from "../../lib/routes.mjs";
 import { monthYear } from "../../lib/seo.mjs";
@@ -18,8 +19,8 @@ export function getStaticPaths() {
 const { lang } = Astro.params;
 const tr = t(lang);
 const [codes, feed, catalog, roblox, promo, semuaRoblox] = await Promise.all([loadCodes(), loadFeed(lang), loadCatalog(), loadRobloxHome(8), loadRobloxPromo(), loadRobloxCatalog()]);
-const updates = await loadUpdateBeranda({ mobile: catalog.games.filter((g) => g.hasCodes && !g.pensiun), roblox: semuaRoblox, kodeMobile: codes.active });
-const semuaPanduan = await loadPanduan();
+const sumberUpdate = { mobile: catalog.games.filter((g) => g.hasCodes && !g.pensiun), roblox: semuaRoblox, kodeMobile: codes.active };
+const [updates, kabar, semuaPanduan, populer] = await Promise.all([loadUpdateBeranda(sumberUpdate), loadUpdateBerita(sumberUpdate), loadPanduan(), loadUrutanPopuler()]);
 
 const my = monthYear(lang);
 const meta = lang === "id"
@@ -60,5 +61,5 @@ const jsonLd = [
 ---
 
 <Base lang={lang} title={meta.title} description={meta.desc} paths={langPaths("home")} jsonLd={jsonLd} iklan>
-  <HomePage lang={lang} codes={codes} catalog={catalog} feed={feed} updates={updates} panduan={{ pilihan: panduanBeranda(semuaPanduan), jumlah: semuaPanduan.length }} roblox={roblox} promo={promo} />
+  <HomePage lang={lang} codes={codes} catalog={catalog} feed={feed} updates={updates} panduan={{ pilihan: panduanBeranda(semuaPanduan), jumlah: semuaPanduan.length }} roblox={roblox} semuaRoblox={semuaRoblox} populer={populer} nKabar={kabar.length + feed.items.length} promo={promo} />
 </Base>
