@@ -25,6 +25,8 @@ const MILIK_GAME_LAIN = {
   mlbb: ["E8BESLBQZLZUD"],
   // Kode Treasure Quest (Luck Potion & Speed Potion), diumumkan 5 Jul 2024 di #codes Nosniy Games yang juga dipakai RIVALS (24 Des 2026).
   rivals: ["SUMMERRR", "WRATH"],
+  // Diumumkan developer untuk Jungle Life (https://www.roblox.com/events/7055630523357594197), dicatat Roblox Den di Ocean Life (26 Des 2026).
+  "ocean-life": ["KINGLOUIE"],
   "restaurant-tycoon-3": ["builder26", "BikeRide", "Bugs2026", "christmasmiracle"],
   "restaurant-tycoon-2": ["UltrawEats", "grass99", "horse2026", "vip123", "heart5", "gift123", "snowball", "bacon", "thanks5", "outrage", "spotlight", "birthday", "spook1", "10million", "RT3", "EarlyBird"],
 };

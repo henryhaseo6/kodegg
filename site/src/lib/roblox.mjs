@@ -360,7 +360,7 @@ const olahDeskripsi = memoOnFiles(DESK, async () => {
     {
       const sama = (per[g] ?? []).find((x) => x.code.toLowerCase() === k.code.toLowerCase());
       if (sama) {
-        Object.assign(sama, { urlDiscord: k.url, rewardResmi: k.reward ?? null, sejakDiscord: sama.sejakDiscord ?? k.date, ...(k.tungguRestart ? { tungguRestart: k.tungguRestart } : {}) });
+        Object.assign(sama, { urlDiscord: k.url, rewardResmi: k.reward ?? null, endsAt: k.endsAt ?? sama.endsAt ?? null, sejakDiscord: sama.sejakDiscord ?? k.date, ...(k.tungguRestart ? { tungguRestart: k.tungguRestart } : {}) });
         continue;
       }
       const { jenis, cocok } = golongkanKode(k.code, aktifPer[g], arsipPer[g]);
@@ -528,6 +528,20 @@ const bySort = (a, b) =>
   b.rankMs - a.rankMs || (b.srcNew === true ? 1 : 0) - (a.srcNew === true ? 1 : 0) || b.firstSeenMs - a.firstSeenMs;
 
 /**
+ * Hadiah satu kartu resmi. Tulisan developer di pengumuman Discord menang (verbatim, dan sumber sering cuma
+ * "Rewards not confirmed"), lalu hadiah sumber, lalu hadiah di deskripsi game. Kecuali hadiah sumbernya cuma dugaan
+ * Roblox Den ("Likely rewards: …"): deskripsi yang menyebut angka menang (26 Des 2026: Southwest Florida CHRISTMAS26
+ * resminya $150,000, dugaan Den 50,000 Cash). Yang samar ("free gems", "FREE LUCKY SPINS") tetap kalah dari dugaan. Murni.
+ * @param {{reward?: string|null, rewardResmi?: string|null, dari?: string}} k  entri kodeDeskripsiPerGame
+ * @param {{reward?: string|null}|null} [a]  kartu sumber untuk kode yang sama
+ */
+export function hadiahKartu(k, a = null) {
+  const spesifik = k.dari !== "discord" && /\d/.test(k.reward ?? "") && !hadiahSamar(k.reward);
+  if (!k.rewardResmi && spesifik && /^\s*likely rewards?\b/i.test(a?.reward ?? "")) return k.reward;
+  return k.rewardResmi || a?.reward || k.reward;
+}
+
+/**
  * Kartu kelompok resmi satu game: kode yang ditulis developer (deskripsi game / Discord resmi),
  * dilebur dengan kartu sumber lain yang mencatat kode yang sama. Dipakai halaman game DAN
  * daftar lintas game (kartuLintasGame), supaya satu kode bersumber & berlabel sama di mana pun
@@ -544,6 +558,7 @@ function kartuResmi(id, g, active, daftar) {
   for (const k of daftar ?? []) {
     const a = k.aktif ? perKode.get(k.aktif) : null;
     if (a && terpakai.has(a.code)) continue;
+    const reward = hadiahKartu(k, a);
     const dasar = {
       dariDeskripsi: k.dari !== "discord",
       dariDiscord: k.dari === "discord" || !!k.urlDiscord,
@@ -557,14 +572,12 @@ function kartuResmi(id, g, active, daftar) {
       // Tanggal pengumuman Discord resmi (juga untuk kode deskripsi yang diumumkan di Discord).
       discordSejak: k.dari === "discord" ? k.sejak : k.sejakDiscord ?? null,
       urlDeskripsi,
-      search: `${g.name ?? ""} ${k.code} ${a?.reward ?? k.reward ?? ""}`.toLowerCase(),
+      search: `${g.name ?? ""} ${k.code} ${reward ?? ""}`.toLowerCase(),
     };
     if (a) {
       terpakai.add(a.code);
       const beda = k.code !== a.code;
-      // Hadiah: tulisan developer di pengumuman Discord resmi menang (verbatim,
-      // dan sumber sering cuma "Rewards not confirmed"); selain itu hadiah sumber.
-      const kartu = { ...a, ...dasar, code: k.code, altCode: beda ? a.code : (a.altCode ?? null), altDariSumber: beda, reward: k.rewardResmi || a.reward || k.reward, endsAt: k.endsAt ?? a.endsAt ?? null, terkonfirmasi: true, ...(k.masihAktif || a.editorial ? { check: false, srcCheck: false } : {}) }; // editorial: CEK DULU-nya cuma karena belum ada yang mengonfirmasi
+      const kartu = { ...a, ...dasar, code: k.code, altCode: beda ? a.code : (a.altCode ?? null), altDariSumber: beda, reward, endsAt: k.endsAt ?? a.endsAt ?? null, terkonfirmasi: true, ...(k.masihAktif || a.editorial ? { check: false, srcCheck: false } : {}) }; // editorial: CEK DULU-nya cuma karena belum ada yang mengonfirmasi
       // Kartu kembar (ejaan lain dari sumber lain) dilebur ke sini: sumbernya
       // digabung, ejaannya jadi "ejaan lain" bila slot itu masih kosong.
       // Status: VERIFIED bila salah satu terverifikasi; CEK DULU dari sumber
@@ -586,7 +599,7 @@ function kartuResmi(id, g, active, daftar) {
       }
       resmi.push(kartu);
     } else {
-      resmi.push({ ...dasar, game: id, code: k.code, reward: k.rewardResmi || k.reward, endsAt: k.endsAt ?? null, terkonfirmasi: false, ...(k.ragu ? { srcCheck: true } : {}), name: g.name, icon: robloxIconUrl(id), gameSlug: g.slug ?? id });
+      resmi.push({ ...dasar, game: id, code: k.code, reward, endsAt: k.endsAt ?? null, terkonfirmasi: false, ...(k.ragu ? { srcCheck: true } : {}), name: g.name, icon: robloxIconUrl(id), gameSlug: g.slug ?? id });
     }
   }
   return { resmi, terpakai, urlDeskripsi };

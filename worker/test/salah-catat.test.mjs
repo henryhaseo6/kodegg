@@ -80,3 +80,8 @@ test("Huss Valley: kode dari halaman Escape Huss Valley dan halaman Den lama dib
   ];
   assert.deepEqual(buangSalahCatat(d).map((c) => `${c.game}:${c.code}`), ["escape-huss-valley:CANDY", "escape-huss-valley:ITSGYMTIME", "escape-huss-valley:HUSSMASS", "escape-huss-valley:HUSSYORK", "escape-huss:LARP"]);
 });
+
+test("KINGLOUIE (kode Jungle Life) dibuang dari Ocean Life, tetap ada di Jungle Life", () => {
+  const d = [{ game: "ocean-life", code: "KINGLOUIE" }, { game: "ocean-life", code: "KingLouie" }, { game: "ocean-life", code: "RELEASE" }, { game: "jungle-life", code: "KINGLOUIE" }];
+  assert.deepEqual(buangSalahCatat(d).map((c) => `${c.game}:${c.code}`), ["ocean-life:RELEASE", "jungle-life:KINGLOUIE"]);
+});
