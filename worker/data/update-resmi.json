@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T17:21:59.836Z",
+ "updatedAt": "2026-12-26T18:12:11.336Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -3729,6 +3729,42 @@
   ],
   "escape-huss-valley": [
    {
+    "id": "1586445653217906691",
+    "waktu": "2026-12-26T18:07:43.681Z",
+    "url": "https://discord.com/channels/1551684901907210300/1551691084508307609/1586445423449604099",
+    "jenis": "update",
+    "sampai": "2027-01-02",
+    "judul": {
+     "id": "Dragon Pole Bundle",
+     "en": "Dragon Pole Bundle"
+    },
+    "isi": {
+     "id": "Dragon Pole Bundle berisi Legendary Knife, dua ability baru, emote, cutscene, dan 500 Gems, tersedia sampai 2 Januari pukul 10 AM PT.",
+     "en": "The Dragon Pole Bundle has a Legendary Knife, two new abilities, an emote, cutscenes and 500 Gems, available until 2 January at 10 AM PT."
+    },
+    "rincian": {
+     "id": [
+      "Dragon Pole: Legendary Knife dengan ability Pole Extension untuk menahan rival pertama yang terkena",
+      "KAMEHAMEHA: ability Chaser, tahan untuk mengisi lalu lepaskan gelombang energi. Level 5 lebih lebar, Level 10 (Kaioken) bisa teleport saat mengisi",
+      "SUPER SAIYAN: ability Runner, jadi lebih besar dan cepat dengan forcefield. Level 5 (Super Saiyan 3), Level 10 (Super Saiyan Blue)",
+      "Isi bundle lain: Cloud Rider Emote, Exclusive Hero / Last Runner Cutscene, Exclusive Crossing Cutscene, dan 500 Gems",
+      "Quality of life: bundle baru langsung muncul di SHOP dan MY KNIVES, Spin Wheel bisa dibuka saat match di PC, dan ada tombol VS di top bar",
+      "Advent Calendar: tetap terbuka untuk mengejar hari yang terlewat",
+      "Bug fix: mouse terkunci saat memilih Runner atau Chicken dan Hero, serta arrow Heroes vs Anime di The Gym yang salah arah"
+     ],
+     "en": [
+      "Dragon Pole: a Legendary Knife with the Pole Extension ability that pins the first rival it hits",
+      "KAMEHAMEHA: a Chaser ability, hold to charge and release an energy wave. Level 5 is wider, Level 10 (Kaioken) can teleport while charging",
+      "SUPER SAIYAN: a Runner ability, bigger and faster with a forcefield. Level 5 (Super Saiyan 3), Level 10 (Super Saiyan Blue)",
+      "Also in the bundle: Cloud Rider Emote, Exclusive Hero / Last Runner Cutscene, Exclusive Crossing Cutscene and 500 Gems",
+      "Quality of life: new bundles appear instantly in SHOP and MY KNIVES, the Spin Wheel opens during matches on PC, and there is a VS button in the top bar",
+      "Advent Calendar: stays open to catch up on missed days",
+      "Bug fixes: mouse getting locked when selecting a Runner or choosing between Chicken and Hero, and the Heroes vs Anime arrow pointing to the wrong place in The Gym"
+     ]
+    },
+    "besar": true
+   },
+   {
     "id": "1583946392064762164",
     "waktu": "2026-12-19T20:37:28.169Z",
     "url": "https://www.roblox.com/events/8893392042118480490",
@@ -3972,7 +4008,7 @@
    {
     "id": "1586432728725717195",
     "waktu": "2026-12-26T17:05:40.083Z",
-    "url": "https://discord.com/channels/1254502244926361620/1254504632114352239/1586429805547753608",
+    "url": "https://discord.com/channels/1254502244926361620/1254504632114352239/1586440451630833765",
     "jenis": "update",
     "judul": {
      "id": "Version 2.16.0",
@@ -3980,18 +4016,20 @@
     },
     "isi": {
      "id": "Companion Him bisa dibuka dengan menyerahkan ikan \"Him\" ke Divine Hunter, dan cooldown quest \"Keepers Guidance: Sovereign Supply\" turun dari 60 ke 30 menit.",
-     "en": "You can unlock the Him companion by offering the \"Him\" fish to the Divine Hunter, and the \"Keepers Guidance: Sovereign Supply\" quest cooldown dropped from 60 to 30 minutes."
+     "en": "The Him companion can be unlocked by offering the \"Him\" fish to the Divine Hunter, and the \"Keepers Guidance: Sovereign Supply\" quest cooldown dropped from 60 to 30 minutes."
     },
     "rincian": {
      "id": [
       "Keeperbound Affixes: ditambahkan untuk relic FischFright 3 dan Fischmas 3",
       "Hades' Soul-Scythe: peluang Soultouched naik dari 40% ke 50%, dan 75% saat malam",
-      "Warmth-producing: Masterline Rod, Fallen Divinity, Nevermoor, Scalding Hook, Dusekkar Rod, Doomsekkar Rod, Sword of Light, Frostfire Rod, dan Wind Elemental (Fire & Omni Modes)"
+      "Warmth-producing: Masterline Rod, Fallen Divinity, Nevermoor, Scalding Hook, Dusekkar Rod, Doomsekkar Rod, Sword of Light, Frostfire Rod, dan Wind Elemental (Fire & Omni Modes)",
+      "Fallen Divinity: sekarang memakai custom UI"
      ],
      "en": [
       "Keeperbound Affixes: added for FischFright 3 and Fischmas 3 relics",
-      "Hades' Soul-Scythe: Soultouched chance increased from 40% to 50%, and 75% during night",
-      "Warmth-producing: Masterline Rod, Fallen Divinity, Nevermoor, Scalding Hook, Dusekkar Rod, Doomsekkar Rod, Sword of Light, Frostfire Rod, and Wind Elemental (Fire & Omni Modes)"
+      "Hades' Soul-Scythe: Soultouched chance went up from 40% to 50%, and 75% at night",
+      "Warmth-producing: Masterline Rod, Fallen Divinity, Nevermoor, Scalding Hook, Dusekkar Rod, Doomsekkar Rod, Sword of Light, Frostfire Rod, and Wind Elemental (Fire & Omni Modes)",
+      "Fallen Divinity: now has a custom UI"
      ]
     }
    },
@@ -5719,39 +5757,6 @@
     "isi": {
      "id": "Event roleplay server-wide ini memberi token dan badge bagi pemain yang ikut serta.",
      "en": "This server-wide roleplay event lets players collect tokens and earn a badge by taking part."
-    }
-   }
-  ],
-  "mlbb": [
-   {
-    "id": "1586426392193798156",
-    "waktu": "2026-12-26T16:00:13.630Z",
-    "url": "https://discord.com/channels/342452785658331137/499431303482179584/1586413336809967657",
-    "jenis": "event",
-    "sampai": "2027-01-31",
-    "judul": {
-     "id": "January Exquisite Collection",
-     "en": "January Exquisite Collection"
-    },
-    "isi": {
-     "id": "Event 1 sampai 31 Januari dengan Collector skin baru Ixia \"Gilded Warden\" dan diskon 50% untuk 1X Draw pertama tiap hari.",
-     "en": "An event from 1 to 31 January with the new Collector skin Ixia \"Gilded Warden\" and 50% OFF on the first 1X Draw each day."
-    },
-    "rincian": {
-     "id": [
-      "Draw: 50% OFF untuk 1X Draw pertama per hari dengan Diamonds atau Crystals of Aurora",
-      "Shop: diskon 10% untuk Collector skin baru dan 20% untuk Luckybox skin yang kembali",
-      "StarLight: aktifkan StarLight Membership dengan 300 Diamonds untuk langsung dapat 300 Crystals of Aurora dan 2 Lightborn Keys lewat event Premium Supply",
-      "Collector skin kembali: Vexana \"The Sun Empress\", Gusion \"Night Owl\", Granger \"Agent Z\", Khufra \"Volcanic Overlord\"",
-      "Luckybox skin kembali: Chang'e \"Lunar Magic\", Claude \"Mecha Dragon\", Alice \"Wizardry Teacher\", dan skin lain"
-     ],
-     "en": [
-      "Draw: 50% OFF on the first 1X Draw per day using Diamonds or Crystals of Aurora",
-      "Shop: 10% OFF on the new Collector skin and 20% OFF on returning Luckybox skins",
-      "StarLight: activate StarLight Membership for 300 Diamonds to instantly receive 300 Crystals of Aurora and 2 Lightborn Keys via the Premium Supply event",
-      "Returning Collector skins: Vexana \"The Sun Empress\", Gusion \"Night Owl\", Granger \"Agent Z\", Khufra \"Volcanic Overlord\"",
-      "Returning Luckybox skins: Chang'e \"Lunar Magic\", Claude \"Mecha Dragon\", Alice \"Wizardry Teacher\", and other skins"
-     ]
     }
    }
   ],
@@ -9832,6 +9837,42 @@
   ],
   "toilet-tower-defense": [
    {
+    "id": "1586445714525786135",
+    "waktu": "2026-12-26T18:07:03.084Z",
+    "url": "https://discord.com/channels/1130182472924147854/1130183204666626128/1586445253173583973",
+    "jenis": "update",
+    "sampai": "2027-01-16",
+    "judul": {
+     "id": "2026 Rewind Event",
+     "en": "2026 Rewind Event"
+    },
+    "isi": {
+     "id": "Portal Rewind di lobby membuka 4 mode event lama yang kembali, dan Rewind Shop menjual Clock Units baru. Event-nya berakhir 16 Januari pukul 1 PM EST.",
+     "en": "The Rewind portal in the lobby opens 4 returning old event modes, and the Rewind Shop sells new Clock Units. The event ends 16 January at 1 PM EST."
+    },
+    "rincian": {
+     "id": [
+      "Mode: Easter 2024 (Easy, 10 waves), Summer 2024 (Medium, 20 waves), Christmas 2024 (Hard, 30 waves), dan Halloween 2023 (Nightmare, 40 waves)",
+      "Hadiah: menang di mode-mode itu memberi Coins, Rewind Tickets, dan Rewind Cores, plus 4 badge baru, 1 untuk tiap mode",
+      "Clock Units: Stopwatch Clockman (Legendary/Mythic), Hourglass Large Clockman (Mythic/Godly), ??? (Godly/Ultimate), dan Time Traveler Clockman (Exclusive) di Rewind Shop",
+      "5-Star Evolutions: gabungkan 2 clock unit yang sama dengan Rewind Cores untuk menambah 1 star, dan di 5 star unit berevolusi ke rarity berikutnya",
+      "Global Goal: kemenangan Rewind semua pemain dihitung bersama, dan di 1.000.000 wins Godly/Ultimate terungkap",
+      "Quest: Rewind Quests tersedia di area Rewind",
+      "Perbaikan: menu traits dibuat ulang, menu units yang macet saat ditutup ketika menjual diperbaiki, dan unit yang sudah terjual tidak lagi tampil di menu jual"
+     ],
+     "en": [
+      "Modes: Easter 2024 (Easy, 10 waves), Summer 2024 (Medium, 20 waves), Christmas 2024 (Hard, 30 waves) and Halloween 2023 (Nightmare, 40 waves)",
+      "Rewards: winning these modes gives Coins, Rewind Tickets and Rewind Cores, plus 4 new badges, 1 for each mode",
+      "Clock Units: Stopwatch Clockman (Legendary/Mythic), Hourglass Large Clockman (Mythic/Godly), ??? (Godly/Ultimate) and Time Traveler Clockman (Exclusive) in the Rewind Shop",
+      "5-Star Evolutions: merge 2 of the same clock unit with Rewind Cores to add a star, and at 5 stars the unit evolves into the next rarity",
+      "Global Goal: everyone's Rewind wins count together, and at 1,000,000 wins the Godly/Ultimate is revealed",
+      "Quests: Rewind Quests are available in the Rewind area",
+      "Fixes: the traits menu was remade, the units menu getting stuck when closed while selling was fixed, and sold units no longer show in the sell menu"
+     ]
+    },
+    "besar": true
+   },
+   {
     "id": "1585894215458492589",
     "waktu": "2026-12-25T05:26:56.514Z",
     "url": "https://discord.com/channels/1130182472924147854/1130183204666626128/1585891577489002587",
@@ -12584,7 +12625,14 @@
   "1586432820077666330": "93d59f2f7bf1",
   "1586432925497557003": "c6ca048bf591",
   "1586433014077063189": "ce85fe63d6a4",
-  "1586433042572910664": "11c79b2872da"
+  "1586433042572910664": "11c79b2872da",
+  "1586444133436760268": "a9b878ac57be",
+  "1586445714525786135": "b697f36dc2f5",
+  "1586445653217906691": "e840fca926d3",
+  "1586444045692178525": "105647c5ba48",
+  "1586444299229470790": "a783df47b2bd",
+  "1586444992195469343": "913751ef78f5",
+  "1586445052551364670": "0bdbc9ada26c"
  },
  "ditahan": []
 }
