@@ -2,7 +2,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { createHash } from "node:crypto";
-import { existsSync, readFileSync } from "node:fs";
+import { existsSync, readFileSync, readdirSync } from "node:fs";
 import { gambarGaleri, gambarKode } from "../src/lib/banner-event.mjs";
 import { MIN_UPDATE, SUB, cukupUpdate, SUB_KEYS, gabungRiwayat, gameBerhalaman, isiKelas, isiPanduan, jangkar, JANGKAR_KELAS, kelasGame, kelasPaths, kelompokEvent, menurutSoal, subDariSlug, subGame, subPaths } from "../src/lib/halaman-game.mjs";
 import { catatanGame, semuaCatatan } from "../src/lib/catatan.mjs";
@@ -165,4 +165,10 @@ test("gambar halaman kode: tiap game bercatatan punya, dan beda dari gambar di P
     if (panduan) assert.notEqual(sidik(g.src), sidik(panduan.src), id);
   }
   assert.equal(gambarKode("tak-ada"), null);
+});
+
+test("gambar halaman kode: tiap entri punya berkas, dan tiap berkas punya entri", () => {
+  const kode = JSON.parse(readFileSync("src/data/gambar-kode.json", "utf8"));
+  const harap = Object.entries(kode).flatMap(([id, k]) => [`${id}.webp`, ...(k.besar ? [`${id}-1200.webp`] : [])]);
+  assert.deepEqual(readdirSync("public/assets/kode").sort(), harap.sort());
 });
