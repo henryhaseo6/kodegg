@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T23:31:46.880Z",
+ "updatedAt": "2026-12-26T00:11:51.262Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -6043,6 +6043,21 @@
   ],
   "pixel-zombie-arena": [
    {
+    "id": "1586173842806546498",
+    "waktu": "2026-12-26T00:08:24.272Z",
+    "url": "https://discord.com/channels/1575633135474057227/1575638168730992710/1586173802801270969",
+    "jenis": "event",
+    "sampai": "2026-12-28",
+    "judul": {
+     "id": "Weekend Event: 2x Season XP",
+     "en": "Weekend Event: 2x Season XP"
+    },
+    "isi": {
+     "id": "Di akhir pekan terakhir Season 3, setiap run dan quest memberi 2x Season XP sampai 28 Desember 2026 pukul 08:00 UTC. Season 3 berakhir 1 Januari 2027 pukul 00:00 UTC.",
+     "en": "On the final weekend of Season 3, every run and quest gives 2x Season XP until 28 December 2026 08:00 UTC. Season 3 ends on 1 January 2027 at 00:00 UTC."
+    }
+   },
+   {
     "id": "1586150652621627556",
     "waktu": "2026-12-25T22:36:18.158Z",
     "url": "https://discord.com/channels/1575633135474057227/1575638168730992710/1586150624599220445",
@@ -11136,7 +11151,8 @@
   "1586156698183126580": "a13dda7737a5",
   "1586163463892508717": "3d7926ba946c",
   "1586163444980260924": "2ee06ed10f4b",
-  "1586163542992752709": "3951a15f19b3"
+  "1586163542992752709": "3951a15f19b3",
+  "1586173842806546498": "faadc1ad8a30"
  },
  "ditahan": []
 }
