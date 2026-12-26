@@ -909,6 +909,118 @@
   },
   {
     "platform": "ROBLOX",
+    "id": "ragdoll-craft-sandbox",
+    "name": "Ragdoll Craft Sandbox",
+    "displayName": "Ragdoll Craft Sandbox",
+    "slug": "ragdoll-craft-sandbox",
+    "players": 686,
+    "redeemNote": null,
+    "alias": null,
+    "rank": 686,
+    "newCodes": [
+      {
+        "code": "UPDATE6",
+        "reward": "1,000 coins",
+        "sejak": "2026-12-26T20:00:14.000Z",
+        "resmi": true,
+        "date": "2026-12-26T20:00:14.000Z"
+      }
+    ],
+    "activeCount": 7,
+    "fetchedAt": "2026-12-26T22:11:11.258Z",
+    "kodeResmi": [
+      "UPDATE6",
+      "UPDATE5",
+      "2.5KLIKES",
+      "2KLIKES",
+      "UPDATE4"
+    ],
+    "allCodes": [
+      "1KLIKES",
+      "RELEASE",
+      "UPDATE6",
+      "UPDATE5",
+      "2.5KLIKES",
+      "2KLIKES",
+      "UPDATE4"
+    ],
+    "displayCodes": [
+      {
+        "code": "UPDATE6",
+        "reward": "1,000 coins",
+        "isNew": true
+      },
+      {
+        "code": "UPDATE5",
+        "reward": "1,000 coins",
+        "isNew": false
+      },
+      {
+        "code": "2.5KLIKES",
+        "reward": "1,250 free coins",
+        "isNew": false
+      },
+      {
+        "code": "2KLIKES",
+        "reward": "1,000 free coins",
+        "isNew": false
+      },
+      {
+        "code": "UPDATE4",
+        "reward": "1,000 free coins",
+        "isNew": false
+      },
+      {
+        "code": "1KLIKES",
+        "reward": "500 Coins",
+        "isNew": false
+      },
+      {
+        "code": "RELEASE",
+        "reward": "250 Free Coins",
+        "isNew": false
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "UPDATE6",
+        "reward": "1,000 coins",
+        "isNew": true
+      },
+      {
+        "code": "UPDATE5",
+        "reward": "1,000 coins",
+        "isNew": false
+      },
+      {
+        "code": "2.5KLIKES",
+        "reward": "1,250 free coins",
+        "isNew": false
+      },
+      {
+        "code": "2KLIKES",
+        "reward": "1,000 free coins",
+        "isNew": false
+      },
+      {
+        "code": "UPDATE4",
+        "reward": "1,000 free coins",
+        "isNew": false
+      },
+      {
+        "code": "1KLIKES",
+        "reward": "500 Coins",
+        "isNew": false
+      },
+      {
+        "code": "RELEASE",
+        "reward": "250 Free Coins",
+        "isNew": false
+      }
+    ]
+  },
+  {
+    "platform": "ROBLOX",
     "id": "corsa-legends",
     "name": "Corsa Legends",
     "displayName": "[🌲CHRISTMAS + LIMITEDS!] Corsa Legends [ALPHA]",
