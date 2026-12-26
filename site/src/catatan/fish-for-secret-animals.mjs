@@ -59,8 +59,8 @@ export default {
   mendatang: [
     {
       sampai: "2026-12-27T15:00:48Z",
-      id: ["CHRISTMAS ADMIN ABUSE, mulai 26 Desember pukul 22.00 WIB", "Itu jadwal event resminya di Roblox, dan berlangsung sehari penuh. Di Discord, developer juga menjanjikan update besar di hari yang sama. Isinya belum diumumkan."],
-      en: ["CHRISTMAS ADMIN ABUSE, from 26 December at 15:00 UTC", "That is the time of the official Roblox event, which runs for a full day. On Discord, the developer also promised a major update for the same day. They have not said what is in it."],
+      id: ["CHRISTMAS ADMIN ABUSE, mulai 26 Desember pukul 22.00 WIB", "Itu jadwal event resminya di Roblox, dan berlangsung sehari penuh. Di Discord, developer juga menjanjikan update besar di hari yang sama, tapi isinya belum diumumkan. 4X Weekend sudah berjalan. Developer tidak menulis apa yang dikali 4."],
+      en: ["CHRISTMAS ADMIN ABUSE, from 26 December at 15:00 UTC", "That is the time of the official Roblox event, which runs for a full day. On Discord, the developer also promised a major update for the same day, but has not said what is in it. The 4X Weekend is already live. The developer did not say what is multiplied by 4."],
     },
   ],
   ejaan: [
