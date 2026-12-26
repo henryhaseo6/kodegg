@@ -15289,7 +15289,28 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "",
-   "gambarSejak": "2026-12-26T02:43:26.218Z"
+   "gambarSejak": "2026-12-26T02:43:26.218Z",
+   "ocr": {
+    "selesai": true,
+    "versi": 2,
+    "tanpaKode": true,
+    "waktu": "2026-12-26T02:52:03.479Z",
+    "gambar": 1,
+    "jejak": [
+     "XMAS4LIFE",
+     "15 Race spins, 15",
+     "Lineage spins, 5",
+     "Blessing spins",
+     "161, no limit",
+     "XMAS2GOOD",
+     "3x Drops 60 min",
+     "131, no limit",
+     "161 uses",
+     "131 uses"
+    ]
+   },
+   "kuota": 1,
+   "kuotaJumlah": 161
   },
   {
    "id": "1586210911947853845",
@@ -15380,7 +15401,26 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "",
-   "gambarSejak": "2026-12-26T02:43:26.218Z"
+   "gambarSejak": "2026-12-26T02:43:26.218Z",
+   "ocr": {
+    "selesai": true,
+    "versi": 2,
+    "tanpaKode": true,
+    "waktu": "2026-12-26T02:52:13.965Z",
+    "gambar": 1,
+    "jejak": [
+     "Admin Event",
+     "Super Luck",
+     "Global effect, +5,000% Luck!",
+     "Limited Time",
+     "Admin Event",
+     "Mutated",
+     "Global effect, x2 mutation",
+     "chance!",
+     "Limited Time",
+     "• Server Luck: x4"
+    ]
+   }
   },
   {
    "id": "1586211492028747839",
