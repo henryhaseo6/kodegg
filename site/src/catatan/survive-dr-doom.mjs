@@ -28,7 +28,7 @@ export default {
   },
   gambarMilik: "Highlands St",
   gambarAsal: t("dari halaman dan event resminya di Roblox", "comes from its official Roblox page and events"),
-  diperbarui: "2026-12-26T19:25:00Z",
+  diperbarui: "2026-12-26T21:22:00Z",
   ringkas: t(
     "Survive Dr Doom adalah game bertahan hidup di Roblox dari Highlands St. Tiap ronde satu pemain menjadi Dr. Doom, dan yang lain harus bertahan sampai waktunya habis dengan class pahlawan dari spin. Gamenya dibuat 6 November 2026 dan sudah dikunjungi lebih dari 2,7 juta kali. Kodenya memberi Lucky Spin.",
     "Survive Dr Doom is a Roblox survival game by Highlands St. Each round one player becomes Dr. Doom and everyone else has to last until the timer runs out, using hero classes from spins. It was created on 6 November 2026 and has passed 2.7 million visits. Its codes give Lucky Spins.",
@@ -54,8 +54,8 @@ export default {
     { kode: "ODINBROTHERS", id: "ODIN dan BROTHERS disambung tanpa spasi", en: "ODIN and BROTHERS joined with no space" },
     { kode: "UPDATE6-15MIN", id: "UPDATE6, tanda hubung, lalu 15MIN, tanpa spasi", en: "UPDATE6, a hyphen, then 15MIN, with no spaces" },
     { kode: "YUKON100", id: "YUKON lalu angka 100, tanpa spasi", en: "YUKON then the number 100, with no space" },
+    { kode: "13KLIKES", id: "angka 13, huruf K, lalu LIKES tanpa spasi", en: "the number 13, the letter K, then LIKES with no space" },
     { kode: "12KLIKES", id: "angka 12, huruf K, lalu LIKES tanpa spasi", en: "the number 12, the letter K, then LIKES with no space" },
-    { kode: "11KLIKES", id: "angka 11, huruf K, lalu LIKES tanpa spasi", en: "the number 11, the letter K, then LIKES with no space" },
   ],
   ditolak: t(
     "Kode like di game ini cepat mati: tiap kode berakhir begitu like-nya bertambah 2.000 dari angka di namanya. Sejak Update 6 kamu harus player level 5 dulu untuk menukar kode. UPDATE6-15MIN juga meminta kamu bertahan 15 menit di satu server, dan sebagian kode mengharuskan kamu bergabung dengan grup Roblox-nya.",
@@ -64,7 +64,7 @@ export default {
   tabel: [
     {
       judul: t("Peluang spin biasa", "Normal spin odds"),
-      ket: t("Dari layar CLASSES yang dibagikan developer 20 Desember 2026. Dua class terbatasnya dari catatan Update 6, 26 Desember. Peluangnya bisa berubah sesudah update.", "From the CLASSES screen the developer shared on 20 December 2026. The two limited classes are from the Update 6 notes of 26 December. Odds can change after an update."),
+      ket: t("Dari layar CLASSES yang dibagikan developer 20 Desember 2026. Dua class terbatasnya dari catatan Update 6, 27 Desember. Peluangnya bisa berubah sesudah update.", "From the CLASSES screen the developer shared on 20 December 2026. The two limited classes are from the Update 6 notes of 26 December. Odds can change after an update."),
       kolom: { id: ["Rarity", "Peluang"], en: ["Rarity", "Chance"] },
       data: {
         id: [["Common", "45%"], ["Uncommon", "35%"], ["Rare", "14%"], ["Epic", "4%"], ["Legendary", "1,3%"], ["Mythical", "0,5%"], ["Cosmic", "0,1%"], ["God of Stories", "0,1%, terbatas"], ["Allfather", "0,1%, terbatas"]],
@@ -73,7 +73,7 @@ export default {
     },
     {
       judul: t("Jurus tiap class", "What each class does"),
-      ket: t("Hanya class yang dijelaskan di catatan update resmi, 12 sampai 26 Desember 2026.", "Only the classes explained in the official update notes, 12 to 26 December 2026."),
+      ket: t("Hanya class yang dijelaskan di catatan update resmi, 12 sampai 27 Desember 2026.", "Only the classes explained in the official update notes, 12 to 26 December 2026."),
       kolom: { id: ["Class", "Jurus"], en: ["Class", "Moves"] },
       data: {
         id: [
@@ -110,7 +110,7 @@ export default {
   angka: [
     {
       judul: t("Lucky Spin, pity, dan spin gratis", "Lucky Spins, pity and free spins"),
-      ket: t("Dari layar CLASSES 20 Desember, update 24 dan 26 Desember, dan deskripsi resmi gamenya.", "From the CLASSES screen on 20 December, the 24 and 26 December updates and the official game description."),
+      ket: t("Dari layar CLASSES 20 Desember, update 24 dan 27 Desember, dan deskripsi resmi gamenya.", "From the CLASSES screen on 20 December, the 24 and 26 December updates and the official game description."),
       baris: [
         { nama: "Lucky Spin", id: "Selalu memberi Epic atau lebih tinggi, dengan peluang Mythical 10x.", en: "Always gives Epic or better, with 10x Mythical luck." },
         { nama: t("Pity Mythic", "Mythic pity"), id: "Hitungannya sampai 400.", en: "The counter goes up to 400." },
@@ -138,7 +138,7 @@ export default {
     },
     {
       judul: t("Menghadapi Dr. Doom", "Facing Dr. Doom"),
-      ket: t("Kekuatannya menurut catatan update resmi sampai 26 Desember 2026.", "His abilities according to the official update notes up to 26 December 2026."),
+      ket: t("Kekuatannya menurut catatan update resmi sampai 27 Desember 2026.", "His abilities according to the official update notes up to 26 December 2026."),
       baris: [
         { nama: "Health", id: "Maksimal 3.000, dan disesuaikan otomatis supaya peluang menang kedua pihak mendekati 50/50.", en: "3,000 at most, and auto-balanced to aim for a 50/50 win rate." },
         { nama: "Lifesteal", id: "Makin kuat class yang ia kalahkan, makin banyak health yang ia dapat. Sejak Update 6 jumlahnya tinggal setengah.", en: "The stronger the class he defeats, the more he heals. Since Update 6 he heals half as much." },
@@ -154,7 +154,7 @@ export default {
     },
     {
       judul: t("Mode spesial tiap ronde ketiga", "Special modes every third round"),
-      ket: t("Dari update 12 dan 26 Desember 2026. Untuk sebagian besar mode, developer hanya menyebut namanya.", "From the 12 and 26 December 2026 updates. For most modes the developer only gives the name."),
+      ket: t("Dari update 12 dan 27 Desember 2026. Untuk sebagian besar mode, developer hanya menyebut namanya.", "From the 12 and 26 December 2026 updates. For most modes the developer only gives the name."),
       baris: [
         { nama: t("Kapan muncul", "When they appear"), id: "Tiap ronde ketiga, satu mode diundi ke salah satu map di voting.", en: "Every third round, one mode is rolled onto a map in the vote." },
         { nama: t("Dengan nama Doom", "Named after Doom"), id: "Doom Free For All dan Super Doom.", en: "Doom Free For All and Super Doom." },
@@ -164,7 +164,7 @@ export default {
     },
     {
       judul: t("Sepuluh map yang ada", "The ten maps"),
-      ket: t("Sembilan map lamanya dibuat ulang 22 Desember 2026, dengan lebih banyak benda yang bisa dihancurkan. Asgard menyusul 26 Desember.", "The nine older maps were remade on 22 December 2026, with more things to break. Asgard followed on 26 December."),
+      ket: t("Sembilan map lamanya dibuat ulang 23 Desember 2026, dengan lebih banyak benda yang bisa dihancurkan. Asgard menyusul 27 Desember.", "The nine older maps were remade on 22 December 2026, with more things to break. Asgard followed on 26 December."),
       baris: [
         { nama: t("Map tetap", "Permanent maps"), id: "Castle Doom, Pioneer Tower, Fallen Battleground, Defenders Compound, Defenders Tower, Gifted Academy, Doomgrad, dan Golden City.", en: "Castle Doom, Pioneer Tower, Fallen Battleground, Defenders Compound, Defenders Tower, Gifted Academy, Doomgrad and Golden City." },
         { nama: "Asgard", id: "Map baru dari Update 6.", en: "The new map from Update 6." },
@@ -173,7 +173,7 @@ export default {
     },
     {
       judul: t("Skin crate Update 6", "Update 6 skin crates"),
-      ket: t("Dari catatan update 26 Desember 2026. Tiap crate hanya ada 5.000 dan hilang begitu habis.", "From the 26 December 2026 update notes. There are only 5,000 of each crate, and sold out means gone."),
+      ket: t("Dari catatan update 27 Desember 2026. Tiap crate hanya ada 5.000 dan hilang begitu habis.", "From the 26 December 2026 update notes. There are only 5,000 of each crate, and sold out means gone."),
       baris: [
         { nama: "Mischief Crate", id: "15 skin, yang tertinggi Midnight King.", en: "15 skins, with Midnight King as the top one." },
         { nama: "Thunder Crate", id: "15 skin, sebagian dengan jurus baru. Yang tertinggi God Slayer.", en: "15 skins, some with new moves. The top one is God Slayer." },
@@ -193,8 +193,8 @@ export default {
   lain: [
     {
       soal: "kode",
-      id: ["Kapan kode like berikutnya keluar?", "Developer mengeluarkan kode baru tiap target like tercapai, dan target berikutnya per 26 Desember adalah 13.000 like. Papan kode resminya menulis batas tiap kode: 11KLIKES berakhir di 13.000 like dan 12KLIKES di 14.000 like. Kami membaca jumlah like-nya tiap jam dan mengarsipkan kode yang sudah lewat batas."],
-      en: ["When does the next like code arrive?", "The developer releases a new code at every like goal, and as of 26 December the next goal is 13,000 likes. The official code board lists when each one ends: 11KLIKES at 13,000 likes and 12KLIKES at 14,000 likes. We read the like count every hour and archive codes that are past their limit."],
+      id: ["Kapan kode like berikutnya keluar?", "Developer mengeluarkan kode baru tiap target like tercapai, dan target berikutnya per 27 Desember adalah 14.000 like. Papan kode resminya menulis batas tiap kode: 12KLIKES berakhir di 14.000 like dan 13KLIKES di 15.000 like. Kami membaca jumlah like-nya tiap jam dan mengarsipkan kode yang sudah lewat batas."],
+      en: ["When does the next like code arrive?", "The developer releases a new code at every like goal, and as of 26 December the next goal is 14,000 likes. The official code board lists when each one ends: 12KLIKES at 14,000 likes and 13KLIKES at 15,000 likes. We read the like count every hour and archive codes that are past their limit."],
     },
     {
       id: ["Solstice hilang? Cek inventory class terbatas", "Developer menulis bahwa Solstice masuk ke Limited Classes, bukan ke daftar class biasa. Buka CLASSES di lobby, lalu tekan Limited Classes. Class terbatas tidak memakan slot biasa dan menjadi milikmu selamanya."],
@@ -212,6 +212,9 @@ export default {
     en: ["Summarised from the announcements on the", "official Survive Dr. Doom Discord"],
   },
   update: [
+    { waktu: "2026-12-26T20:52:00Z", kode: ["13KLIKES"], url: "https://discord.com/channels/1579728667465224235/1579749191628882000/1586486769203937462",
+      id: ["13.000 like tercapai", "Kode baru memberi 3 Lucky Spin dan berlaku sampai gamenya mencapai 15.000 like."],
+      en: ["13,000 likes reached", "The new code gives 3 Lucky Spins and lasts until the game reaches 15,000 likes."] },
     { waktu: "2026-12-26T19:00:50Z", besar: true, kode: ["ODINBROTHERS", "UPDATE6-15MIN", "YUKON100"], url: "https://discord.com/channels/1579728667465224235/1579749134636810310/1586458789551411293",
       id: ["Update 6: God of Stories", "Dua class terbatas baru, mode Incursion tanpa Doom, map Asgard, dan rework untuk Arch Sorcerer serta Overmind."],
       en: ["Update 6: God of Stories", "Two new limited classes, the Incursion mode without a Doom, the Asgard map, and reworks for Arch Sorcerer and Overmind."],
