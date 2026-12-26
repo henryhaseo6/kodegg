@@ -99,7 +99,9 @@ test("issue: ditutup pemilik situs → tak dikirim lagi; catatan diperbarui → 
 
 test("alur lengkap: dibandingkan sekali, disimpan, tak ditanya lagi; API gagal → tetap di antrean", async () => {
   const data = await mkdtemp(join(tmpdir(), "basi-"));
-  const waktu = "2026-12-19T10:00:00Z", id = idDari(waktu);
+  // Pengumumannya harus lebih baru dari catatannya yang asli, jadi jamnya dihitung dari `diperbarui` catatan itu.
+  const { default: catatan } = await import("../../site/src/catatan/ragdoll-soccer.mjs");
+  const waktu = new Date(Date.parse(catatan.diperbarui) + 36e5).toISOString(), id = idDari(waktu), kini = Date.parse(waktu) + 36e5;
   const semua = [{ p: { id, game: "ragdoll-soccer", waktu, url: `https://discord.com/channels/1/2/${id}` }, teks: "There is now a mercy rule of 20 goals in club matches, up from 15. Have fun everyone out there!" }];
   let n = 0;
   const client = { messages: { create: async ({ messages }) => {
@@ -108,11 +110,11 @@ test("alur lengkap: dibandingkan sekali, disimpan, tak ditanya lagi; API gagal �
     return { stop_reason: "end_turn", usage: { input_tokens: 10, output_tokens: 5 }, content: [{ type: "text", text: JSON.stringify({ hasil: m.pesan.map((p) => ({ id: p.id, temuan: [{ no: poin.no, jenis: "berubah", kutipan: "mercy rule of 20 goals in club matches", alasan: "Dari 15 gol jadi 20 gol." }] })) }) }] };
   } } };
   const rusak = { messages: { create: async () => { throw new Error("529"); } } };
-  const gagal = await cekCatatan(semua, { data, client: rusak, now: NOW });
+  const gagal = await cekCatatan(semua, { data, client: rusak, now: kini });
   assert.deepEqual([gagal.temuan.length, Object.keys(gagal.dibaca).length], [0, 0]);
-  const r = await cekCatatan(semua, { data, client, now: NOW });
+  const r = await cekCatatan(semua, { data, client, now: kini });
   assert.equal(r.temuan[0].poin[0].jenis, "berubah");
-  await cekCatatan(semua, { data, client, now: NOW });
+  await cekCatatan(semua, { data, client, now: kini });
   assert.equal(n, 1);
   assert.equal(JSON.parse(await readFile(join(data, "catatan-basi.json"), "utf8")).temuan.length, 1);
 });
