@@ -1,11 +1,11 @@
-// Mistwalker: panduan kzuda, DevNature, SlumpedGod, ari, Didi, dan faury di kanal builds Discord resmi, 12 sampai 26 Desember 2026.
+// Mistwalker: panduan kzuda, DevNature, SlumpedGod, ari, Didi, dan kiobipower123 di kanal builds Discord resmi, 12 sampai 26 Desember 2026.
 import { g, t } from "./grimwilds-gambar.mjs";
 
 export const mistwalker = {
   judul: t("Build Mistwalker", "Mistwalker build"),
   ket: t(
-    "Subclass Rogue yang bertahan dengan dodge dan membalas serangan dengan Riposte, salah satu pilihan solo terbaik. Dirangkum dari panduan kzuda, DevNature, SlumpedGod, ari, Didi, dan faury di Discord resmi sampai 26 Desember.",
-    "The Rogue subclass that survives by dodging and answers attacks with Riposte, one of the best solo picks. Summarised from the guides by kzuda, DevNature, SlumpedGod, ari, Didi and faury on the official Discord, up to 26 December.",
+    "Subclass Rogue yang bertahan dengan dodge dan membalas serangan dengan Riposte, salah satu pilihan solo terbaik. Dirangkum dari panduan kzuda, DevNature, SlumpedGod, ari, Didi, dan kiobipower123 di Discord resmi sampai 26 Desember.",
+    "The Rogue subclass that survives by dodging and answers attacks with Riposte, one of the best solo picks. Summarised from the guides by kzuda, DevNature, SlumpedGod, ari, Didi and kiobipower123 on the official Discord, up to 26 December.",
   ),
   baris: [
     {
@@ -63,7 +63,7 @@ export const mistwalker = {
       langkah: {
         id: [
           "Pilih vow dengan hati-hati: lepas Thornhide, Sharpened Fangs, dan vow yang membuat musuh mencuri buff atau mana.",
-          "Tiga camp pertama: tandai Sharp Reply, Drain Touch, Thin Air, lalu Wisp Blade di Deck of Fortune.",
+          "Tiga camp pertama: tandai Sharp Reply, Drain Touch, Thin Air, dan Cold Hands, lalu Wisp Blade di Deck of Fortune.",
           "Ambil Oath of the Tithe selama lifesteal-mu masih kecil. Pindah ke Hollow Crown saat lifesteal dan boon sudah bagus.",
           "Sebelum Hollow, punya minimal 25 Con, sekitar 130 HP, dan lifesteal 6 sampai 8%.",
           "Di Hollow, cari Stillwater untuk mana, Stonehide dan Outmatched untuk Dread 60 ke atas, dan Moored supaya kebal Mired, Dazed, dan Rooted.",
@@ -72,7 +72,7 @@ export const mistwalker = {
         ],
         en: [
           "Choose your vows with care: leave off Thornhide, Sharpened Fangs, and any vow that lets enemies steal buffs or mana.",
-          "First three camps: mark Sharp Reply, Drain Touch, Thin Air, then Wisp Blade at the Deck of Fortune.",
+          "First three camps: mark Sharp Reply, Drain Touch, Thin Air and Cold Hands, then Wisp Blade at the Deck of Fortune.",
           "Take the Oath of the Tithe while your lifesteal is low. Switch to Hollow Crown once your lifesteal and boons are good.",
           "Before the Hollow, have at least 25 Con, about 130 health, and 6 to 8% lifesteal.",
           "In the Hollow, look for Stillwater for mana, Stonehide and Outmatched for Dread 60 and up, and Moored to be immune to Mired, Dazed and Rooted.",
@@ -92,7 +92,7 @@ export const mistwalker = {
           "Flicker (15 mana): tiga tusukan. Kalau Mist cukup, versinya berubah jadi Mistflicker, yang menurut kzuda memperpanjang Riposte 1 turn.",
           "Haunt (15 mana, level 4): serangan musuh itu meleset 20%, dan tusukan wisp memberimu Mist.",
           "Enshrouded (20 mana): tidak bisa disentuh selama 1 turn dan semua debuff hilang.",
-          "Shrouding: versi untuk teman, menukar posisi dua orang dengan 40 Mist. Klik dua bar HP di kiri atas, dan kamu tidak bisa memilih diri sendiri.",
+          "Shrouding: versi untuk teman, menukar posisi dua orang dengan 40 Mist. Klik dua bar HP di kiri atas. Pemain belum sepakat apakah kamu bisa memilih dirimu sendiri.",
           "Pale Requiem (25 mana, level 8): ultimate yang menghabiskan semua Mist. Cuma sepadan dengan boon Pale Certainty.",
         ],
         en: [
@@ -101,7 +101,7 @@ export const mistwalker = {
           "Flicker (15 mana): three thrusts. With enough Mist it becomes Mistflicker, which according to kzuda extends Riposte by 1 turn.",
           "Haunt (15 mana, level 4): that enemy misses 20% of its attacks, and the wisp's stab gives you Mist.",
           "Enshrouded (20 mana): untouchable for 1 turn, and every debuff is gone.",
-          "Shrouding: the version for allies, which swaps two people's places for 40 Mist. Click the two health bars at the top left. You can't pick yourself.",
+          "Shrouding: the version for allies, which swaps two people's places for 40 Mist. Click the two health bars at the top left. Players disagree on whether you can pick yourself.",
           "Pale Requiem (25 mana, level 8): the ultimate, which spends all your Mist. Only worth it with the Pale Certainty boon.",
         ],
       },
@@ -116,14 +116,14 @@ export const mistwalker = {
           "Ambil Thin Air (Rare). Boon ini butuh Flicker dan bisa muncul sejak level 3.",
           "Ambil Cold Hands (Common). Boon ini butuh Haunt, jadi baru muncul dari level 4.",
           "Rank 1 dari keduanya sudah cukup. Sesudah itu tandai Wisp Blade.",
-          "Begitu Wisp Blade ada, cari Waltz of Blades (Legendary): setiap dodge menambah tusukan untuk Flicker berikutnya, sampai 7 pukulan.",
+          "Begitu Wisp Blade ada, cari Waltz of Blades (Legendary): setiap dodge menambah 1 tusukan untuk Flicker berikutnya, sampai 3 tusukan tambahan.",
         ],
         en: [
           "Mark Sharp Reply and Drain Touch at the Deck of Fortune first. They get your Riposte and your healing going early.",
           "Take Thin Air (Rare). It needs Flicker and can show up from level 3.",
           "Take Cold Hands (Common). It needs Haunt, so it only shows up from level 4.",
           "Rank 1 of each is enough. After that, mark Wisp Blade.",
-          "Once you have Wisp Blade, look for Waltz of Blades (Legendary): each dodge adds a thrust to your next Flicker, for up to 7 hits.",
+          "Once you have Wisp Blade, look for Waltz of Blades (Legendary): each dodge adds 1 thrust to your next Flicker, up to 3 extra.",
         ],
       },
       foto: [g("mistwalker-wisp-blade", "Kartu Wisp Blade", "The Wisp Blade card")],
@@ -516,7 +516,7 @@ export const mistwalker = {
           "ari, paling stabil: Con dulu, banyak Guard, cabang Wayfarer untuk membakar boon. Cocok kalau kamu sering mati.",
           "SlumpedGod, block dan dodge: Str dulu, tanpa Dex dan tanpa heirloom. Block 40%-nya memakai Vow Ring sebelum dilemahkan, jadi sekarang lebih sulit dicapai.",
           "DevNature, untuk mulai: 10 Dex, Con minimal 24, seal untuk HP. Penulisnya menamatkan Dread 70 dengan cara ini.",
-          "Didi dan faury, damage: 2 Str untuk tiap 1 Con. Didi menambah Dex dan memilih seal damage. Cocok kalau kamu sudah hafal serangan boss.",
+          "Didi dan kiobipower123, damage: 2 Str untuk tiap 1 Con. Didi menambah Dex dan memilih seal damage. Cocok kalau kamu sudah hafal serangan boss.",
           "Wisp Blade: kzuda, SlumpedGod, dan Didi menganggapnya wajib. DevNature dan ari mendahulukan lifesteal, dan ada penulis yang bilang run tetap bisa selesai tanpanya.",
         ],
         en: [
@@ -525,7 +525,7 @@ export const mistwalker = {
           "ari, the most stable: Con first, a lot of Guard, the Wayfarer branch for burning boons. Good if you die often.",
           "SlumpedGod, block and dodge: Str first, no Dex and no heirloom. The 40% block used the Vow Ring before it was weakened, so it is harder to reach now.",
           "DevNature, to get started: 10 Dex, at least 24 Con, seals for health. The author cleared Dread 70 this way.",
-          "Didi and faury, damage: 2 Str for every 1 Con. Didi adds Dex and picks the damage seals. Good once you know the boss attacks by heart.",
+          "Didi and kiobipower123, damage: 2 Str for every 1 Con. Didi adds Dex and picks the damage seals. Good once you know the boss attacks by heart.",
           "Wisp Blade: kzuda, SlumpedGod and Didi treat it as a must. DevNature and ari put lifesteal first, and one author says a run can be finished without it.",
         ],
       },
@@ -538,7 +538,7 @@ export const mistwalker = {
         id: [
           "Hindari: Thornhide, Sharpened Fangs, Stirred Depths, dan vow yang mencuri buff atau mana. Kalau terpaksa, ambil rank rendah.",
           "Kalau musuh memukul terlalu sakit, lepas Bloodscent, Gilded Hunt, atau Elder Wilds II.",
-          "Relatif aman: Shift Change, Grizzled Wilds, Grimwood Fog, Deeper Woods, dan kebanyakan vow camp dan persediaan.",
+          "Relatif aman: Shift Change, Grizzled Wilds, dan kebanyakan vow camp dan persediaan. Grimwood Fog dan Deeper Woods diperdebatkan: beberapa pemain mengambilnya, kzuda menyarankan menghindarinya.",
           "Rute yang bagus di Hollow: Tithe Hold, Ossarch, dan mimic di Lost Delver. Jangan masuk Tithe Hold dengan HP rendah, karena boss-nya pernah memukul 230.",
           "Hindari di Hollow: node kepiting dan penambang, Veinheart, Murkwyrm, dan Thorn Garden kecuali kamu mengejar Seer's Thorn.",
           "Lama run di layar hasil: 46 menit untuk Dread 70 yang cepat, dan hampir 2 jam untuk Dread 84.",
@@ -546,7 +546,7 @@ export const mistwalker = {
         en: [
           "Avoid: Thornhide, Sharpened Fangs, Stirred Depths, and vows that steal buffs or mana. If you must take one, take a low rank.",
           "If enemies hit too hard, drop Bloodscent, Gilded Hunt or Elder Wilds II.",
-          "Fairly safe: Shift Change, Grizzled Wilds, Grimwood Fog, Deeper Woods, and most of the camp and supply vows.",
+          "Fairly safe: Shift Change, Grizzled Wilds, and most of the camp and supply vows. Grimwood Fog and Deeper Woods are disputed: some players take them, kzuda advises against both.",
           "Good stops in the Hollow: the Tithe Hold, the Ossarch, and the mimic at the Lost Delver. Do not enter the Tithe Hold with low health, because its boss has hit for 230.",
           "Avoid in the Hollow: crab and miner nodes, the Veinheart, the Murkwyrm, and the Thorn Garden unless you want Seer's Thorn.",
           "Run time on the result screens: 46 minutes for a fast Dread 70, and just under 2 hours for Dread 84.",

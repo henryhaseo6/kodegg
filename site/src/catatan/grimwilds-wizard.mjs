@@ -153,8 +153,8 @@ export const boss = {
   judul: t("Tips tiap boss dari pemain", "Boss tips from players"),
   ket: t("Dikumpulkan dari obrolan 12 utas build, 19 sampai 26 Desember. Ini pengalaman pemain, bukan catatan developer.", "Collected from the chat in 12 build threads, 19 to 26 December. These are players' experiences, not developer notes."),
   baris: [
-    { nama: "Sable", id: "Boss burung gagak di zone pertama. Tiap ronde dia mengumumkan satu larangan di tengah layar. No Guarding: jangan Guard di ronde itu. Kneel: jangan menyerang dia di giliranmu. No Healing: jangan pakai skill atau item penyembuh, sedangkan lifesteal dan pasif aman. Kalau dilanggar, mahkotanya memukulmu.", en: "The raven boss of the first zone. Each round he announces one rule in the middle of the screen. No Guarding: don't Guard this round. Kneel: don't attack him on your turn. No Healing: don't use a healing skill or item, while lifesteal and passives are safe. Break the rule and the crown strikes you." },
-    { nama: "Oriel", id: "Serangan areanya sering menghabisi summon Soulwarden dan pemain dengan HP kecil. Paladin paling mudah mengalahkannya.", en: "Area attacks that often wipe out a Soulwarden's summons and anyone with little health. A Paladin has the easiest time in this fight." },
+    { nama: "Sable", id: "Boss burung gagak di zone pertama. Dia mengumumkan larangan di tengah layar, dan di Last Stand (tahap terakhirnya) ada larangan baru tiap turn. No Guarding: jangan Guard di ronde itu. Kneel: jangan menyerang dia di giliranmu. No Healing: jangan pakai skill atau item penyembuh, sedangkan lifesteal dan pasif aman. Kalau dilanggar, mahkotanya memukulmu.", en: "The raven boss of the first zone. He announces rules in the middle of the screen, and in his Last Stand (the final phase) there is a new one every turn. No Guarding: don't Guard this round. Kneel: don't attack him on your turn. No Healing: don't use a healing skill or item, while lifesteal and passives are safe. Break the rule and the crown strikes you." },
+    { nama: "Oriel", id: "Saudara Sable, di fight yang sama di akhir zona pertama. Serangan areanya sering menghabisi summon Soulwarden dan pemain dengan HP kecil. Paladin paling mudah mengalahkannya.", en: "Sable's brother, in the same fight at the end of the first zone. Their area attacks often wipe out a Soulwarden's summons and anyone with little health. A Paladin has the easiest time in this fight." },
     { nama: t("Gua tambang (Ironsnout's Mine)", "The mine cave (Ironsnout's Mine)"), id: "Sejak 21 Desember gua ini punya peta dan boss baru, Ironsnout, menggantikan Rootmaw. Dari sini datang Orehide Girdle, sabuk dengan lifesteal, dan bahan Emerald Ring. Banyak run solo berakhir di sini karena pemain datang terlalu cepat, jadi tunggu sampai setengah gear-mu jadi. Waktu lift mau berangkat, kamu punya 45 detik untuk kembali.", en: "Since 21 December this cave has a new map and a new boss, Ironsnout, in place of Rootmaw. It gives the Orehide Girdle, a belt with lifesteal, and the material for Emerald Rings. Many solo runs end here because players come too early, so wait until half your gear is done. When the lift is about to leave, you have 45 seconds to get back." },
     { nama: "Murkwyrm, Thorn Garden, Hexmaw", id: "Tiga yang paling sering disarankan untuk dilewati kalau kamu tidak butuh drop-nya. Pertarungan Hexmaw sangat lama tanpa serangan area.", en: "The three that players most often tell you to skip unless you need the drop. The Hexmaw fight drags on if you have no area attacks." },
     {
@@ -185,7 +185,7 @@ export const boss = {
       },
       foto: [g("krampus-duck", "Tanda Duck: menunduk", "The Duck prompt"), g("krampus-jump", "Tanda Jump: melompat", "The Jump prompt")],
     },
-    { nama: "Dread Ward", id: "Mulai sekitar Dread 50, boss memasang ward di kisaran 66% dan 33% HP. Ward itu menghapus semua debuff, termasuk Witchburn, Soul Chain, dan Haunt. Habiskan stack-mu tepat sebelum batas itu, dan simpan boon penembus ward seperti Piercing Strike.", en: "From about Dread 50, bosses raise a ward at around 66% and 33% health. It wipes every debuff, including Witchburn, Soul Chains and Haunt. Spend your stacks just before that point, and keep a ward-breaking boon such as Piercing Strike." },
+    { nama: "Dread Ward", id: "Mulai sekitar Dread 50, boss memasang ward di kisaran 66% dan 33% HP. Ward itu menghapus semua debuff, termasuk Witchburn, Soul Chain, dan Haunt. Habiskan stack-mu tepat sebelum batas itu, dan simpan Piercing Strikes, boon yang membuat pukulan fisikmu mengabaikan 25% ward dan block.", en: "From about Dread 50, bosses raise a ward at around 66% and 33% health. It wipes every debuff, including Witchburn, Soul Chains and Haunt. Spend your stacks just before that point, and keep Piercing Strikes, a boon that makes your physical hits ignore 25% of wards and block." },
   ],
 };
 
@@ -198,8 +198,8 @@ export const belanja = {
       id: "Simpan Rune untuk oath di skill tree juga, karena satu oath bisa mengubah cara bermain class-mu.",
       en: "Keep Runes for the skill tree oaths as well, because a single oath can change how your class plays.",
       langkah: {
-        id: ["Shrine of Oaths, tier 1 seharga 1.000 Rune. Terbuka sesudah mengalahkan semua boss opsional di Dread 8 ke atas. Ada juga yang membeli Deck of Fortune lebih dulu.", "Deck of Fortune (900 Rune), untuk menandai boon yang kamu incar.", "Kartu boon Twin Fates (800 Rune): pilihan boon berikutnya selalu 4 kartu. Taproot (900 Rune) menyusul, karena baru terasa di Hollow.", "Lectern tier 1, satu reroll gratis di tiap camp. Tier 2 tidak sepadan.", "Trophy Rack dan Cartographer."],
-        en: ["Shrine of Oaths, tier 1 for 1,000 Runes. Unlocked by beating every optional boss at Dread 8 or higher. Some players buy the Deck of Fortune first.", "Deck of Fortune (900 Runes), to mark the boons you want.", "The Twin Fates boon card (800 Runes): every later draft shows 4 cards. Taproot (900 Runes) can wait, because it only pays off in the Hollow.", "Lectern tier 1, one free reroll at each camp. Tier 2 is not worth it.", "Trophy Rack and Cartographer."],
+        id: ["Shrine of Oaths, tier 1 seharga 1.000 Rune. Terbuka sesudah mengalahkan semua boss opsional di Dread 8 ke atas. Ada juga yang membeli Deck of Fortune lebih dulu.", "Deck of Fortune (900 Rune), untuk menandai boon yang kamu incar.", "Kartu boon Twin Fates (800 Rune): pilihan boon berikutnya selalu 4 kartu. Taproot (900 Rune) menyusul, karena baru terasa di Hollow.", "Lectern tier 1, satu reroll gratis di tiap camp. Tier 2 tidak sepadan.", "Trophy Rack dan Cartographer. Ingat: selain Whetstone, cuma 3 stasiun camp yang bisa kamu bawa per run."],
+        en: ["Shrine of Oaths, tier 1 for 1,000 Runes. Unlocked by beating every optional boss at Dread 8 or higher. Some players buy the Deck of Fortune first.", "Deck of Fortune (900 Runes), to mark the boons you want.", "The Twin Fates boon card (800 Runes): every later draft shows 4 cards. Taproot (900 Runes) can wait, because it only pays off in the Hollow.", "Lectern tier 1, one free reroll at each camp. Tier 2 is not worth it.", "Trophy Rack and Cartographer. Note: apart from the Whetstone, you can only bring 3 camp stations into each run."],
       },
     },
     { nama: "Heirloom", id: "Tiap class punya tiga, terbuka di level 10, 18, dan 25, dengan harga 350, 600, dan 900 Rune. Cuma satu yang bisa dipakai, dan harus diklik lagi sesudah dibeli supaya terpasang.", en: "Every class has three, unlocked at levels 10, 18 and 25, for 350, 600 and 900 Runes. You can only use one at a time, and you have to click it again after buying to equip it." },
@@ -211,14 +211,14 @@ export const belanja = {
       butir: {
         id: [
           "Paling serbaguna: Oath of Apothecary. Minum potion tidak memakan turn.",
-          "Untuk damage: Oath of the Hollow Crown (350 Rune). Musuh dengan HP terbanyak menerima 30% damage lebih, tapi memukul 25% lebih keras.",
+          "Untuk damage: Oath of the Hollow Crown (350 Rune). Musuh dengan HP terbanyak menerima 30% damage lebih, tapi memukul 25% lebih keras (19% kalau Shrine-mu sudah tier 2, seperti di gambar).",
           "Untuk damage dan lifesteal: Oath of the Tithe. Bayar 6% HP sebelum langkahmu untuk satu Mark. Tiap Mark memberi 3% damage dan 1,5% lifesteal, paling banyak 3 Mark.",
           "Untuk class yang sering membunuh: Oath of the Reaper. Tiap kill menyembuhkan 12% HP, tapi boss menerima 12% damage lebih sedikit darimu.",
           "Untuk boss di Hollow: Giant-Slayer. Bonusnya sekarang +12%, turun dari +20%.",
         ],
         en: [
           "Most useful overall: Oath of Apothecary. Drinking a potion costs no turn.",
-          "For damage: Oath of the Hollow Crown (350 Runes). The enemy with the most health takes 30% more damage, but hits 25% harder.",
+          "For damage: Oath of the Hollow Crown (350 Runes). The enemy with the most health takes 30% more damage, but hits 25% harder (19% once your Shrine is tier 2, as in the picture).",
           "For damage and lifesteal: Oath of the Tithe. Pay 6% of your health before your move for one Mark. Each Mark gives 3% damage and 1.5% lifesteal, up to 3 Marks.",
           "For classes that kill often: Oath of the Reaper. Each kill heals 12% of your health, but bosses take 12% less damage from you.",
           "For the Hollow's bosses: Giant-Slayer. Its bonus is now +12%, down from +20%.",
@@ -233,7 +233,7 @@ export const belanja = {
       en: "Vows raise your Dread. These choices are from one Stormslinger player, 22 December, who calls them a personal opinion.",
       butir: {
         id: [
-          "Ambil: vow Eclipse paling dulu, lalu Thornhide, Cold Embers, Picked Clean, No Respite, Spoiled Supplies, dan semua vow The Grimwood dan The Hollow Below.",
+          "Ambil: vow Eclipse paling dulu, lalu Cold Embers, Picked Clean, No Respite, Spoiled Supplies, dan semua vow The Grimwood dan The Hollow Below. Dia juga mengambil Thornhide, tapi pemain Mistwalker solo menghindarinya karena menambah HP musuh.",
           "Hindari: Sharpened Fangs karena menaikkan damage musuh, Deep Oath karena tidak menambah Dread, dan Waning Light.",
           "Pikir dulu: Swarming Wilds, Gilded Hunt, Bloodscent, Elder Wilds, Grimwood Fog, Stirred Depths.",
           "Deeper Woods diperdebatkan. Dia mengambilnya, tapi pemain lain menyebutnya kesalahan.",
@@ -241,7 +241,7 @@ export const belanja = {
           "Bloodscent juga diperdebatkan. Seorang Stormslinger yang main solo di Dread 84 menyebutnya Dread yang murah, sedangkan Berserker solo menghindarinya.",
         ],
         en: [
-          "Take: the Eclipse vows first, then Thornhide, Cold Embers, Picked Clean, No Respite, Spoiled Supplies, and every The Grimwood and The Hollow Below vow.",
+          "Take: the Eclipse vows first, then Cold Embers, Picked Clean, No Respite, Spoiled Supplies, and every The Grimwood and The Hollow Below vow. They also take Thornhide, but solo Mistwalkers avoid it because it raises enemy health.",
           "Avoid: Sharpened Fangs because it raises enemy damage, Deep Oath because it adds no Dread, and Waning Light.",
           "Think first: Swarming Wilds, Gilded Hunt, Bloodscent, Elder Wilds, Grimwood Fog, Stirred Depths.",
           "Deeper Woods is disputed. This player takes it, but another calls that a mistake.",
@@ -250,15 +250,33 @@ export const belanja = {
         ],
       },
     },
-    { nama: "Dread Relic", id: "Sumber yang paling pasti adalah Dread Champion. Vow Champion's Road menambah kemunculannya.", en: "The most reliable source is a Dread Champion. The Champion's Road vow makes them appear more often." },
+    { nama: "Dread Relic", id: "Sumber yang paling pasti adalah Dread Champion. Vow Champion's Road menambah kemunculannya, tapi baru terbuka sesudah seal Dread 50.", en: "The most reliable source is a Dread Champion. The Champion's Road vow makes them appear more often, but it only opens after the Dread 50 seal." },
   ],
 };
 
 export const subclass = {
   judul: t("Cara membuka subclass", "How to unlock the subclasses"),
-  ket: t("Menurut pemain: naikkan class dasarnya ke level 25, beli quest-nya di toko Rune (1.000 Rune untuk Devourer dan Soulwarden), lalu kalahkan boss-nya dalam satu run Dread 25. Syarat ini dari pemain, bukan dari developer.", "According to players: get the base class to level 25, buy the quest in the Rune shop (1,000 Runes for the Devourer and Soulwarden), then beat its boss on a Dread 25 run. These requirements come from players, not from the developer."),
+  ket: t("Menurut pemain: naikkan class dasarnya ke level 25, beli quest-nya di toko Rune (1.000 Rune untuk tiap subclass), lalu kalahkan boss-nya dalam satu run Dread 25. Syarat ini dari pemain, bukan dari developer.", "According to players: get the base class to level 25, buy the quest in the Rune shop (1,000 Runes for each subclass), then beat its boss on a Dread 25 run. These requirements come from players, not from the developer."),
   baris: [
-    { nama: "Devourer (Brawler)", id: "Boss-nya Ember Eater, yang langsung membunuhmu kalau HP-mu di bawah 25%. Bawa Priest untuk menghapus Witchfire, simpan Slip Counter, dan pukul para thrall. Kumpulkan stack dengan pukulan biasa, lalu pakai Haymaker untuk damage besar. Cara mengalahkannya sendirian ada di bagian Brawler. Sesudah menang, akhiri run dengan benar supaya terhitung.", en: "The boss is the Ember Eater, which kills you outright once you drop below 25% health. Bring a Priest to clear Witchfire, keep Slip Counter ready, and hit the thralls. Build stacks with your basic attack, then use Haymaker for the big damage. The Brawler section explains how to beat it alone. After the win, end the run properly so it counts." },
+    {
+      nama: "Devourer (Brawler)",
+      id: "Boss-nya Ember Eater, yang langsung membunuhmu kalau HP-mu di bawah 25%. Cara mengalahkannya sendirian ada di bagian Brawler.",
+      en: "The boss is the Ember Eater, which kills you outright once you drop below 25% health. The Brawler section explains how to beat it alone.",
+      langkah: {
+        id: [
+          "Kamu menemuinya di Hedgewood, sesudah menjebak thrall untuk iron key.",
+          "Bawa Priest untuk menghapus Witchfire, simpan Slip Counter, dan pukul zombie yang muncul di fight itu.",
+          "Kumpulkan stack dengan pukulan biasa, lalu pakai Haymaker untuk damage besar.",
+          "Sesudah menang, akhiri run dengan benar supaya terhitung.",
+        ],
+        en: [
+          "You meet it at the Hedgewood, after trapping the thrall for the iron key.",
+          "Bring a Priest to clear Witchfire, keep Slip Counter ready, and hit the zombies that show up in the fight.",
+          "Build stacks with your basic attack, then use Haymaker for the big damage.",
+          "After the win, end the run properly so it counts.",
+        ],
+      },
+    },
     { nama: "Soulwarden (Wizard)", id: "Capai Hollow, lalu kalahkan Barrow King di Sunken Barrow. Titik itu tidak selalu muncul di peta. Pertarungannya termasuk mudah.", en: "Reach the Hollow, then beat the Barrow King at the Sunken Barrow. That stop does not always appear on the map. The fight itself is fairly easy." },
     {
       nama: "Stormslinger (Ranger)",
@@ -267,14 +285,14 @@ export const subclass = {
       langkah: {
         id: [
           "Capai bagian kedua Hollow, sesudah camp 2 atau 3, lalu pilih event The Stormbreak kalau muncul di peta.",
-          "Maju lalu belok kiri dan panjat rintangannya. Putar alat cuacanya sampai semua panah menghadap ke tengah, sebelum waktunya habis.",
+          "Maju lalu belok kiri dan panjat rintangannya. Putar alat cuacanya sampai semua panah menghadap ke tengah, sebelum waktunya habis. Seorang pemain juga menyarankan membawa tongkat yang ada di rintangan ke panah-panah itu, karena sesudah itu petirnya tidak menyambar.",
           "Berdiri di pinggir arena, karena petir besar menyambar bagian tengah. Tekan E di NPC untuk mulai.",
           "Putuskan langkahmu sebelum giliranmu tiba. Kalau kamu diam sekitar 3 detik, boss-nya menembakmu sampai mati.",
           "Di bawah setengah HP dia jauh lebih kuat. Tahan damage di dekat titik itu, lalu habiskan sisanya sekaligus.",
         ],
         en: [
           "Reach the second part of the Hollow, after camp 2 or 3, and pick The Stormbreak event if it shows on the map.",
-          "Go straight, then left, and climb the obstacles. Turn the weather devices until every arrow points to the middle, before the time runs out.",
+          "Go straight, then left, and climb the obstacles. Turn the weather devices until every arrow points to the middle, before the time runs out. One player also suggests carrying the rods from the climb to those arrows, because the lightning did not strike after that.",
           "Stand at the edge of the arena, because heavy lightning strikes the middle. Press E at the NPC to start.",
           "Decide your move before your turn comes. If you wait about 3 seconds, the boss shoots you dead.",
           "Below half health he gets much stronger. Hold your damage near that point, then finish the rest in one go.",

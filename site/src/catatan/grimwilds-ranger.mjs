@@ -36,14 +36,14 @@ export const ranger = {
       butir: {
         id: [
           "Untuk Aimed Shot dan Marked for Death: Cluster (3 tembakan ke target acak, masing-masing 30%) atau Grudge (makin keras kalau targetnya baru memberi banyak damage).",
-          "Untuk Arrow Rain: Hamstring (memundurkan giliran target 2 langkah) atau Explosive (40% ke musuh di sekitar target).",
+          "Untuk Arrow Rain: Hamstring (memundurkan giliran tiap musuh 1 langkah, atau 2 langkah kalau dipakai ke satu target) atau Explosive (40% ke musuh di sekitar target).",
           "Untuk Fall Back: Decoy (menahan satu serangan) atau Tether, karena damage Fall Back paling kecil.",
           "Phantasmal kelihatan kuat, tapi kurang bagus di tembakan besar: panah pertamanya sudah menghabiskan Mark, jadi gemanya mengenai musuh tanpa Mark. Pengecualiannya kalau boon Pin-mu sudah rank 3.",
           "Bounty memberi 2 panah kalau targetnya mati sebelum giliranmu berikutnya.",
         ],
         en: [
           "For Aimed Shot and Marked for Death: Cluster (3 shots at random targets, 30% each) or Grudge (hits harder if the target has just dealt a lot of damage).",
-          "For Arrow Rain: Hamstring (pushes the target's turn back by 2) or Explosive (40% to enemies around the target).",
+          "For Arrow Rain: Hamstring (pushes each enemy's turn back by 1, or by 2 with a single-target skill) or Explosive (40% to enemies around the target).",
           "For Fall Back: Decoy (blocks one attack) or Tether, because Fall Back does the least damage.",
           "Phantasmal looks strong but is poor on big shots: the first arrow already spends the Marks, so the echo hits an unmarked enemy. The exception is when your Pin boon is at rank 3.",
           "Bounty gives you 2 arrows if its target dies before your next turn.",
@@ -64,14 +64,14 @@ export const ranger = {
           "Oranye, level 7 sampai 12: kanan (Volley) sampai Arrow Rain turun 5 kali per pemakaian.",
           "Kuning, level 13 sampai 16: kanan bawah (Footwork) sampai Hit and Run. Sesudah Fall Back, Arrow Rain berikutnya tidak memakai mana.",
           "Hijau, level 17 sampai 19: node awal Long Draw di kiri atas.",
-          "Biru, level 19 ke atas: sisanya bebas. Kejar pasif besarnya satu per satu: Exposed, Steady Aim, Predator, dan cabang Wayfarer.",
+          "Biru, level 19 ke atas: sisanya bebas. Kejar pasif besarnya satu per satu: Exposed, node Steady Aim di cabang Long Draw (menambah 15% crit damage ke pasif bawaanmu), Predator, dan cabang Wayfarer.",
         ],
         en: [
           "Red, level 1 to 6: the left (Quarry). A single Quick Shot fills an enemy's Marks on turn 1 and gives you an arrow.",
           "Orange, level 7 to 12: the right (Volley) until Arrow Rain falls 5 times per cast.",
           "Yellow, level 13 to 16: the lower right (Footwork) up to Hit and Run. After Fall Back, your next Arrow Rain costs no mana.",
           "Green, level 17 to 19: the first Long Draw nodes at the upper left.",
-          "Blue, level 19 and up: the rest in any order. Go for the big passives one at a time: Exposed, Steady Aim, Predator and the Wayfarer branch.",
+          "Blue, level 19 and up: the rest in any order. Go for the big passives one at a time: Exposed, the Steady Aim node in the Long Draw branch (it adds 15% crit damage to the passive you already have), Predator and the Wayfarer branch.",
         ],
       },
       foto: [
@@ -88,7 +88,7 @@ export const ranger = {
       butir: {
         id: [
           "Exposed: musuh dengan Mark penuh tidak bisa dodge atau block, jadi tembakan besarmu pasti kena.",
-          "Steady Aim: 15% crit chance lebih ke musuh yang kamu tembak di turn sebelumnya. Tembak dulu target yang mau dihabisi. Ini salah satu alasan banyak pemain tidak menaruh poin di Dex.",
+          "Steady Aim, pasif bawaan class ini: 15% crit chance lebih ke musuh yang kamu tembak di turn sebelumnya. Tembak dulu target yang mau dihabisi. Ini salah satu alasan banyak pemain tidak menaruh poin di Dex.",
           "Sesudah Arrow Rain, cuma musuh paling kanan yang dihitung sebagai musuh yang kamu tembak.",
           "Survivalist: pertama kali HP-mu turun di bawah setengah, kamu jadi Evasive dan pulih 14% HP, ditambah 0,3% per poin Dex. Ini satu-satunya heal bawaan class ini, dan cuma jalan di dalam fight.",
           "Wayfarer (bawah): Rare terjamin di tiap camp, dan kartu yang kamu bakar diganti kartu dengan rarity yang sama atau lebih tinggi. Neqris mengambilnya karena Ranger butuh banyak boon tertentu.",
@@ -98,7 +98,7 @@ export const ranger = {
         ],
         en: [
           "Exposed: enemies with full Marks can't dodge or block, so your big shots always land.",
-          "Steady Aim: 15% more crit chance against the enemy you shot on your last turn. Shoot the target you want to kill one turn earlier. It is one reason many players put no points into Dex.",
+          "Steady Aim, a passive every Ranger already has: 15% more crit chance against the enemy you shot on your last turn. Shoot the target you want to kill one turn earlier. It is one reason many players put no points into Dex.",
           "After Arrow Rain, only the enemy furthest to the right counts as the one you shot.",
           "Survivalist: the first time you drop below half health, you become Evasive and heal 14% of your health, plus 0.3% per point of Dex. It is the only healing built into the class, and it only works inside a fight.",
           "Wayfarer (bottom): a guaranteed Rare at every camp, and a card you burn is replaced with one of the same rarity or better. Neqris takes it because Ranger needs many specific boons.",
@@ -114,14 +114,14 @@ export const ranger = {
     },
     {
       nama: t("Oath dari Dread Seal", "Dread Seal Oaths"),
-      id: "Urutan yang dipakai pemain Dread tinggi, dari Dread 5 sampai 60. Lompatan terbesar ada di III, V, VIII, dan IX.",
-      en: "The order high Dread Rangers use, from Dread 5 to 60. The biggest jumps are III, V, VIII and IX.",
+      id: "Urutan yang dipakai pemain Dread tinggi, dari Dread 5 sampai 60. Lompatan terbesar ada di III, V, VI, VIII, dan IX.",
+      en: "The order high Dread Rangers use, from Dread 5 to 60. The biggest jumps are III, V, VI, VIII and IX.",
       butir: {
         id: [
           "I Oath of Might (+3% damage), II Fleet Oath (+5% dodge), IV Oath of Ruin (+6% damage).",
           "III Piercing Shot: Aimed Shot memantul ke satu musuh lain sebesar 50%.",
-          "V Oath of the Hawk.",
-          "VI Deadeye: tiap Headshot dari Marked for Death mengembalikan 15 mana. Neqris pindah ke sini sesudah Christmas Update karena mana jadi lebih langka. Patient Hunter (Mark bertahan 5 turn, bukan 3) adalah pilihan lamanya.",
+          "V Oath of the Hawk. Neqris menyebutnya salah satu lompatan besar, tapi isinya belum pernah dibagikan.",
+          "VI Deadeye: tiap Headshot (Marked for Death ke musuh dengan Mark penuh) mengembalikan 15 mana. Neqris pindah ke sini sesudah Christmas Update karena mana jadi lebih langka. Patient Hunter (Mark bertahan 5 turn, bukan 3) adalah pilihan lamanya.",
           "VII Oath of the Bead: Aimed Shot dapat +10% crit chance ke musuh dengan Mark penuh.",
           "VIII Oath of the Squall: Arrow Rain mengembalikan 2 mana untuk tiap Mark yang ditempelkannya.",
           "IX Oath of the Endless Quiver: Arrow Rain siap 1 turn lebih cepat, jadi bisa dipakai hampir tiap turn. Alternatifnya Oath of the Talon, 4% crit damage per Mark.",
@@ -129,8 +129,8 @@ export const ranger = {
         en: [
           "I Oath of Might (+3% damage), II Fleet Oath (+5% dodge), IV Oath of Ruin (+6% damage).",
           "III Piercing Shot: Aimed Shot bounces to another enemy for 50%.",
-          "V Oath of the Hawk.",
-          "VI Deadeye: every Headshot from Marked for Death restores 15 mana. Neqris switched to it after the Christmas Update because mana got scarcer. Patient Hunter (Marks last 5 turns instead of 3) was the earlier pick.",
+          "V Oath of the Hawk. Neqris calls it one of the big jumps, but nobody has shared its text yet.",
+          "VI Deadeye: every Headshot (Marked for Death on an enemy with full Marks) restores 15 mana. Neqris switched to it after the Christmas Update because mana got scarcer. Patient Hunter (Marks last 5 turns instead of 3) was the earlier pick.",
           "VII Oath of the Bead: Aimed Shot gets +10% crit chance against an enemy with full Marks.",
           "VIII Oath of the Squall: Arrow Rain gives back 2 mana for every Mark it applies.",
           "IX Oath of the Endless Quiver: Arrow Rain is ready 1 turn sooner, so you can use it almost every turn. The alternative is Oath of the Talon, 4% crit damage per Mark.",
@@ -145,12 +145,12 @@ export const ranger = {
       butir: {
         id: [
           "Hollow Crown (350 Rune): musuh dengan HP terbanyak menerima 30% damage lebih dari semua hero, tapi memukul 25% lebih sakit.",
-          "Gilded Hand: 25% damage lebih selama kamu memegang 500 gold atau lebih. Angka ini dari 19-20 Desember.",
+          "Gilded Hand: 1% damage lebih untuk tiap 20 gold yang kamu bawa, paling banyak 25%. Harganya, kamu kehilangan 4% gold untuk tiap 10% HP yang hilang. Angka ini dari 19-20 Desember.",
           "Jangan tertukar dengan Oath of the Hunt, yang tidak cocok untuk Ranger.",
         ],
         en: [
           "Hollow Crown (350 Runes): the enemy with the most health takes 30% more damage from every hero, but hits 25% harder.",
-          "Gilded Hand: 25% more damage while you hold 500 gold or more. This number is from 19-20 December.",
+          "Gilded Hand: 1% more damage for every 20 gold you carry, up to 25%. The price: you lose 4% of your gold for every 10% health you lose. This number is from 19-20 December.",
           "Don't confuse it with Oath of the Hunt, which doesn't suit Ranger.",
         ],
       },
@@ -200,17 +200,17 @@ export const ranger = {
     },
     {
       nama: t("Lawan boss di Dread 50 ke atas", "Bosses from Dread 50"),
-      id: "Mulai Dread 50, boss memasang ward sekitar 35% dan menghapus Mark-mu, kira-kira tiga kali per fight. Habiskan Mark sebelum titik ward berikutnya.",
-      en: "From Dread 50, bosses put up a ward worth about 35% and clear your Marks, roughly three times per fight. Spend your Marks before the next ward point.",
+      id: "Mulai Dread 50, boss memasang ward waktu HP-nya sekitar 66% dan 33%, dan ward itu menghapus Mark-mu. Habiskan Mark sebelum titik ward berikutnya.",
+      en: "From Dread 50, bosses put up a ward at around 66% and 33% health, and it clears your Marks. Spend your Marks before the next ward point.",
       butir: {
         id: [
-          "Pembukaan Neqris: Fall Back dengan Parting Shot (dua panah), Arrow Rain, Aimed Shot, supaya ward pecah di turn 3. Lalu ulangi.",
+          "Pembukaan Neqris: Fall Back dengan Parting Shot (dua panah), Arrow Rain, Aimed Shot, supaya boss sampai ke titik ward-nya di turn 3. Lalu ulangi.",
           "Panah kedua Parting Shot tidak keluar kalau panah pertamanya kena ward, di-dodge, atau meleset.",
           "Pukulan ketiga: Widowmaker mengulang tiap pukulan ketiga, dan kalung Wyrmtooth Charm membuatnya 40% lebih sakit. Sebagian pemain mengatur supaya pukulan ketiganya jatuh di Aimed Shot. Neqris sudah berhenti memakainya, karena ward dan dodge musuh sering mengacaukan hitungannya.",
           "Aimed Shot atau Marked for Death terlambat siap? Kemungkinan besar kamu kena Poison.",
         ],
         en: [
-          "Neqris's opening: Fall Back with Parting Shot (two arrows), Arrow Rain, Aimed Shot, so the ward breaks on turn 3. Then repeat.",
+          "Neqris's opening: Fall Back with Parting Shot (two arrows), Arrow Rain, Aimed Shot, so the boss reaches its ward point on turn 3. Then repeat.",
           "Parting Shot's second arrow doesn't come if the first one hits a ward, is dodged or misses.",
           "The third hit: Widowmaker repeats every third hit, and the Wyrmtooth Charm necklace makes it deal 40% more. Some players arrange their hits so the third one is an Aimed Shot. Neqris gave up on it, because enemy wards and dodges keep ruining the count.",
           "Is Aimed Shot or Marked for Death not ready in time? You are most likely Poisoned.",
@@ -302,7 +302,7 @@ export const ranger = {
           "Lifesteal: Plunderer's Purse (Waystation), Hollowheart Charm, Orehide Girdle, atau Leechhide Girdle (3%, dari leech di Hollow).",
           "Anting: satu Nightshade Drop dan satu Alphafang. Bahan Nightshade dari toko atau Hedgewood. Cadangannya Lurelight Charm.",
           "Cincin: dua Emerald Ring. Sunken Signet lebih bagus tapi jarang jatuh. Gloom-Eye Ring cuma kalau musuh sering Vulnerable.",
-          "Kalung untuk damage: Wyrmtooth Charm. Punggung: Packleader's Cloak, atau Crayback di Hollow kalau ingin lebih awet.",
+          "Kalung untuk damage: Wyrmtooth Charm, atau kalung dari Sable (12% damage lebih) atau Goblin King (15% selama kamu memegang 300 gold atau lebih). Punggung: Packleader's Cloak, atau Crayback di Hollow kalau ingin lebih awet. Koreksi Neqris 25 Desember: jubah dari Waystation paling kuat melawan banyak musuh, dan jubah Goblin King menahan satu pukulan mematikan per fight.",
           "Gilded Hourglass (sabuk dari toko): sekali per fight, gerakan yang harusnya mengakhiri turn-mu tidak mengakhirinya.",
           "Sepatu tidak terlalu penting: Delver's Treads atau Bearpaw Treads.",
         ],
@@ -312,7 +312,7 @@ export const ranger = {
           "Lifesteal: Plunderer's Purse (the Waystation), Hollowheart Charm, Orehide Girdle or Leechhide Girdle (3%, from leeches in the Hollow).",
           "Earrings: one Nightshade Drop and one Alphafang. Nightshade materials come from the shop or Hedgewood. The fallback is the Lurelight Charm.",
           "Rings: two Emerald Rings. Sunken Signet is better but rarely drops. The Gloom-Eye Ring only if enemies are often Vulnerable.",
-          "Necklace for damage: Wyrmtooth Charm. Back: Packleader's Cloak, or Crayback in the Hollow for more survival.",
+          "Necklace for damage: Wyrmtooth Charm, or the necklace from Sable (12% more damage) or the Goblin King (15% while you hold 300 gold or more). Back: Packleader's Cloak, or Crayback in the Hollow for more survival. Neqris's correction of 25 December: the Waystation back is the strongest against many enemies, and the Goblin King's cape stops one killing blow per fight.",
           "Gilded Hourglass (a belt from the shop): once per fight, the move that would end your turn doesn't.",
           "Boots matter little: Delver's Treads or Bearpaw Treads.",
         ],
@@ -391,8 +391,8 @@ export const ranger = {
     },
     {
       nama: t("Sejak Christmas Update", "Since the Christmas Update"),
-      id: "Hunter's Call 4% → 2% per Mark. Oath of Blood tidak lagi menukar HP dengan mana, jadi untuk Arrow Rain di turn 1 kamu sekarang butuh Fall Back. Pengganti yang sebenarnya adalah bargain Lantern of Vael. Kalau panduan lain menyuruh memakai Oath of Blood, itu sebelum update. Vow Ring jadi separuhnya. Dua Alphafang tidak lagi dihitung sebagai satu set.",
-      en: "Hunter's Call 4% → 2% per Mark. Oath of Blood no longer trades health for mana, so for Arrow Rain on turn 1 you now need Fall Back. The real replacement is the bargain Lantern of Vael. If another guide tells you to take Oath of Blood, it was written before the update. Vow Ring was halved. Two Alphafangs no longer count as a set.",
+      id: "Hunter's Call 4% → 2% per Mark. Oath of Blood tidak lagi menukar HP dengan mana, jadi biasanya kamu membuka dengan Fall Back di turn 1 dan memakai Arrow Rain di turn 2. Pengganti yang sebenarnya adalah bargain Lantern of Vael. Kalau panduan lain menyuruh memakai Oath of Blood, itu sebelum update. Vow Ring jadi separuhnya. Dua Alphafang tidak lagi dihitung sebagai satu set.",
+      en: "Hunter's Call 4% → 2% per Mark. Oath of Blood no longer trades health for mana, so you usually open with Fall Back on turn 1 and use Arrow Rain on turn 2. The real replacement is the bargain Lantern of Vael. If another guide tells you to take Oath of Blood, it was written before the update. Vow Ring was halved. Two Alphafangs no longer count as a set.",
     },
   ],
 };
