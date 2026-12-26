@@ -23,8 +23,8 @@ export default {
   },
   diperbarui: "2026-12-26T05:23:00Z",
   ringkas: t(
-    "Pixel Zombie Arena adalah game bertahan dari gelombang zombie di Roblox, dibuat OMG - One More Games. Kamu bisa main sendiri atau berempat, memilih class, lalu menahan zombie di tiga map: Rooftops, Cargo Ship, dan Subway. Gamenya dibuat 29 September 2026 dan sudah dikunjungi 26 juta kali.",
-    "Pixel Zombie Arena is a zombie wave defense game on Roblox by OMG - One More Games. Play solo or in a squad of four, pick a class, then hold the line on three maps: Rooftops, Cargo Ship and Subway. The game was created on 29 September 2026 and has passed 26 million visits.",
+    "Pixel Zombie Arena adalah game bertahan dari gelombang zombie di Roblox, dibuat OMG - One More Games. Kamu bisa main sendiri atau berempat, memilih class, lalu menahan zombie di tiga map: Rooftops, Cargo Ship, dan Subway. Gamenya dibuat 29 September 2026 dan sudah dikunjungi lebih dari 29 juta kali.",
+    "Pixel Zombie Arena is a zombie wave defense game on Roblox by OMG - One More Games. Play solo or in a squad of four, pick a class, then hold the line on three maps: Rooftops, Cargo Ship and Subway. The game was created on 29 September 2026 and has passed 29 million visits.",
   ),
   mendatang: [
     {
@@ -84,7 +84,7 @@ export default {
         { nama: t("Jatah harian", "Daily runs"), id: "3 run gratis, ditambah 3 lagi seharga 50 Clan Tokens per run. Latihan selalu gratis dan tidak dihitung.", en: "3 free runs, plus 3 more for 50 Clan Tokens each. Practice is always free and does not count." },
         { nama: t("Batas damage", "Damage limit"), id: "Satu run menghitung sampai 200M damage, naik dari 100M di v7.8.5.", en: "One run counts up to 200M damage, up from 100M since v7.8.5." },
         { nama: "Ult Battery", id: "Jatuh 50 detik setelah pertarungan mulai, satu untuk tiap pemain yang punya Ultimate. Isinya 25% Ultimate.", en: "Drops 50 seconds into the fight, one for each player with an Ultimate. Each one fills 25% of it." },
-        { nama: "Ultimate", id: "Sejak v7.9.2, Ultimate class apa pun membunuh semua zombie yang terkena, kecuali boss.", en: "Since v7.9.2, an Ultimate from any class kills every zombie it hits, except the boss." },
+        { nama: "Ultimate", id: "Sejak v7.9.2, di Clan Boss, Ultimate class apa pun membunuh semua zombie yang terkena, kecuali boss.", en: "Since v7.9.2, in the Clan Boss fight, an Ultimate from any class kills every zombie it hits, except the boss." },
         { nama: t("Boss kalah saat kamu bertarung", "Boss beaten during your run"), id: "Kalau clan-mu mengalahkan boss mingguan di tengah run-mu, jatah run itu dikembalikan.", en: "If your clan defeats the weekly boss during your run, you get that try back." },
         { nama: "Boss Rewards", id: "Sampai 9 hadiah dari total damage clan. Kamu harus ikut minimal 1 run minggu itu untuk mengambilnya.", en: "Up to 9 rewards from your clan's total damage. You must do at least 1 run that week to claim them." },
         { nama: "Dragon Slayer", id: "Class dari Clan Shop ini memberi 50% damage lebih besar ke naga. Kamu tidak bisa terluka saat Dragon Thrust dan 1 detik setelah mendarat dari Dragonfall.", en: "This class from the Clan Shop deals 50% more damage to dragons. You can't be hurt during Dragon Thrust, or for 1 second after landing from Dragonfall." },
