@@ -1,12 +1,7 @@
 {
   "date": "2026-12-26",
-  "todayCount": 62,
+  "todayCount": 63,
   "posted": {
-    "machine-party:COLDCURRENT": true,
-    "machine-party:ICEPARTY": true,
-    "machine-party:WELCOME": true,
-    "machine-party:HALLOWEENTIME": true,
-    "machine-party:PENGUIN": true,
     "machine-party:PARTYPOWER": true,
     "machine-party:EXTRASHIFT": true,
     "machine-party:PARTYCRATE": true,
@@ -4001,9 +3996,22 @@
     "volleyballlegends:SERVERS_ARE_SUFFERING": true,
     "volleyballlegends:DAILY_RETURNS": true,
     "volleyballlegends:BYE_2026": true,
-    "volleyballlegends:ENCHO_IS_BACK": true
+    "volleyballlegends:ENCHO_IS_BACK": true,
+    "fish-for-secret-animals:ROCKET": true,
+    "fish-for-secret-animals:FIREWORKS": true,
+    "fish-for-secret-animals:SPARKLER": true,
+    "fish-for-secret-animals:BOOM": true,
+    "fish-for-secret-animals:Update4": true
   },
   "log": [
+    {
+      "at": "2026-12-26T19:20:18.466Z",
+      "game": "fish-for-secret-animals",
+      "name": "Fish for Secret Animals",
+      "videoId": "v0MbHhb9Ooo",
+      "title": "Fish for Secret Animals Codes (December 2026) 🎁 New Codes — Updated December 27, 2026 | KodeGG",
+      "mode": "upload"
+    },
     {
       "at": "2026-12-26T19:08:19.779Z",
       "game": "volleyballlegends",
@@ -6395,14 +6403,6 @@
       "name": "Motorcycle Mayhem",
       "videoId": "4b-1RnpiX98",
       "title": "Motorcycle Mayhem Codes (December 2026) 🎁 New Codes — Updated December 19, 2026 | KodeGG",
-      "mode": "upload"
-    },
-    {
-      "at": "2026-12-19T14:12:16.475Z",
-      "game": "pixel-odyssey",
-      "name": "Pixel Odyssey",
-      "videoId": "7a1aXSHlPwQ",
-      "title": "Pixel Odyssey Codes (December 2026) 🎁 New Codes — Updated December 19, 2026 | KodeGG",
       "mode": "upload"
     }
   ],
