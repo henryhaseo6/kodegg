@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T15:35:04.229Z",
+ "updatedAt": "2026-12-26T16:08:02.460Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -2837,6 +2837,20 @@
   ],
   "death-order-simon-says": [
    {
+    "id": "1586413350982864732",
+    "waktu": "2026-12-26T16:00:17.009Z",
+    "url": "https://www.roblox.com/events/1734849520375824983",
+    "jenis": "update",
+    "judul": {
+     "id": "CHAPTER 2: penjara dibangun ulang, ada killer dan senjata baru",
+     "en": "CHAPTER 2: rebuilt prison, new killer and new weapons"
+    },
+    "isi": {
+     "id": "Ada Death Row baru, Gold strikes usai 30 kill dalam satu match, kabur lebih awal lewat kunci tersembunyi, obby buatan sendiri di Custom Games, 200 kustomisasi baru, serta menu, locker, dan shop baru.",
+     "en": "Adds a new Death Row, Gold strikes after 30 kills in one match, early escape via hidden keys, building your own obby in Custom Games, 200 new customizations, and a new menu, locker and shop."
+    }
+   },
+   {
     "id": "1586156698183126580",
     "waktu": "2026-12-25T23:00:26.213Z",
     "url": "https://www.roblox.com/events/3420297865784853148",
@@ -3051,6 +3065,21 @@
    }
   ],
   "detective-duck": [
+   {
+    "id": "1586413484764608034",
+    "waktu": "2026-12-26T16:00:48.905Z",
+    "url": "https://www.roblox.com/events/2516914976717931077",
+    "jenis": "event",
+    "sampai": "2026-12-27",
+    "judul": {
+     "id": "Weekly case [SPACESHIP]: siapa yang mengambil Sandwich?",
+     "en": "[SPACESHIP] weekly case: who took the Sandwich?"
+    },
+    "isi": {
+     "id": "Pemain ditantang memecahkan weekly case eksklusif tentang hilangnya Sandwich.",
+     "en": "Players are challenged to solve an exclusive weekly case about the missing Sandwich."
+    }
+   },
    {
     "id": "1586050891776526014",
     "waktu": "2026-12-25T16:00:00.000Z",
@@ -4160,6 +4189,22 @@
     "isi": {
      "id": "Update sistem kereta: kereta yang melewati platform 1 dan 2 kini bisa berbelok. Update ini juga mencakup perubahan terrain, perluasan map, dan perbaikan bug.",
      "en": "Train system upgrade: trains going through platforms 1 and 2 can now turn. The update also includes terrain changes, map expansion, and bug fixes."
+    }
+   }
+  ],
+  "ghost-driver": [
+   {
+    "id": "1586413304669882763",
+    "waktu": "2026-12-26T16:00:05.967Z",
+    "url": "https://www.roblox.com/events/7387296370079695426",
+    "jenis": "update",
+    "judul": {
+     "id": "Holiday Drop 3 of 3 hadirkan mobil berlisensi baru",
+     "en": "Holiday Drop 3 of 3 brings a new licensed car"
+    },
+    "isi": {
+     "id": "Ini bagian terakhir dari rangkaian tiga hari yang menghadirkan tiga mobil berlisensi baru.",
+     "en": "This is the last part of a three-day series bringing three new licensed cars."
     }
    }
   ],
@@ -5641,6 +5686,21 @@
    }
   ],
   "murder-infinite": [
+   {
+    "id": "1586413279641910576",
+    "waktu": "2026-12-26T16:00:00.000Z",
+    "url": "https://www.roblox.com/events/7110266365048652371",
+    "jenis": "event",
+    "sampai": "2027-01-23",
+    "judul": {
+     "id": "Clan Battle berhadiah Firework knife dan Firework gun",
+     "en": "Clan Battle with Firework knife and Firework gun rewards"
+    },
+    "isi": {
+     "id": "Setiap round yang dimenangkan clan dihitung, dan 100 clan teratas mendapat Firework knife dan Firework gun. Clan memuat hingga 15 pemain, dan battle berlangsung 4 minggu.",
+     "en": "Every round your clan wins counts, and the top 100 clans get the Firework knife and Firework gun. A clan holds up to 15 players, and the battle lasts 4 weeks."
+    }
+   },
    {
     "id": "1585673463895729619",
     "waktu": "2026-12-24T15:00:14.181Z",
@@ -7417,18 +7477,18 @@
    {
     "id": "1586353564350152745",
     "waktu": "2026-12-26T12:00:05.494Z",
-    "url": "https://discord.com/channels/285276870159630338/574234262405120007/1586352904707768381",
+    "url": "https://www.roblox.com/events/7229817108599800441",
     "jenis": "update",
     "kode": [
      "ultrawdj"
     ],
     "judul": {
-     "id": "Ultraw DJ Update",
-     "en": "Ultraw DJ Update"
+     "id": "DJ Set Update",
+     "en": "DJ Set Update"
     },
     "isi": {
      "id": "Ultraw DJ bisa dipesan untuk stage-mu dari menu Music seharga $17.500, dan ada 4 track baru.",
-     "en": "The Ultraw DJ can be booked for your stage from the Music menu for $17,500, with 4 new tracks."
+     "en": "The Ultraw DJ can be booked for your stage from the Music menu for $17,500, and there are 4 new tracks."
     },
     "rincian": {
      "id": [
@@ -7439,7 +7499,7 @@
       "Badge: Showtime! badge baru",
       "Statue: statue Gold dan Rock kini mempertahankan pakaian 3D avatar dengan warna statue",
       "Tutorial: pemain baru bertemu VIP customer, dengan lebih sedikit popup sampai selesai",
-      "Perbaikan: Badge Rewards di menu milestones tampil baru, dan lights serta weather yang tetap mati sudah diperbaiki"
+      "Perbaikan: tampilan baru Badge Rewards di menu milestones, dan lights serta weather yang tetap mati sudah diperbaiki"
      ],
      "en": [
       "Tracks: Wavetable, Galaxy, Stardust and Astro",
@@ -7449,7 +7509,7 @@
       "Badge: new Showtime! badge",
       "Statues: Gold and Rock statues now keep the avatar's 3D clothing, in the statue's colour",
       "Tutorial: new players meet a VIP customer, with fewer popups until it's done",
-      "Fixes: the Badge Rewards page in the milestones menu has a new look, and lights and weather staying off are fixed"
+      "Fixes: new look for Badge Rewards in the milestones menu, and lights and weather staying off are fixed"
      ]
     },
     "besar": true
@@ -7561,6 +7621,23 @@
     "isi": {
      "id": "Event Natal menghadirkan misi harian untuk hadiah stempel, Advent Calendar, dan SNOWFLAKE TOKENS dari musuh Natal untuk memutar roda hadiah terbatas. Ada 3 kelas baru: foreman, hotshot, dan astronaut.",
      "en": "The Christmas event adds daily quests for stamp rewards, an Advent Calendar, and limited-time SNOWFLAKE TOKENS from Christmas enemies for the reward wheel. The three new classes are foreman, hotshot, and astronaut."
+    }
+   }
+  ],
+  "roblox-cat-battles": [
+   {
+    "id": "1586413298163789466",
+    "waktu": "2026-12-26T16:00:04.416Z",
+    "url": "https://www.roblox.com/events/2565547896309154387",
+    "jenis": "event",
+    "sampai": "2026-12-30",
+    "judul": {
+     "id": "Winterfest Part 2: Festive Shop, skin, dan map baru",
+     "en": "Winterfest Part 2: Festive Shop, new skins and maps"
+    },
+    "isi": {
+     "id": "Bagian kedua Winterfest menambahkan Festive Shop yang baru, deretan skin baru, serta map baru ke Cat Battles.",
+     "en": "The second part of Winterfest adds a new Festive Shop, new skins, and new maps to Cat Battles."
     }
    }
   ],
@@ -7816,6 +7893,22 @@
     "isi": {
      "id": "Mulai 22 Desember pukul 16:00 UTC, pemain bisa membuka looks dan patterns baru serta memasang aksesori khusus hewannya, misalnya broken tusk untuk elephant atau tampilan baru untuk lion.",
      "en": "From 22 December at 16:00 UTC, players can unlock new looks and patterns and add accessories made for their animal, such as a broken tusk for the elephant or a new look for the lion."
+    }
+   }
+  ],
+  "scp-architect-x": [
+   {
+    "id": "1586413279641733500",
+    "waktu": "2026-12-26T16:00:00.000Z",
+    "url": "https://www.roblox.com/events/8118839378251481769",
+    "jenis": "update",
+    "judul": {
+     "id": "SCP 3008, SCP 017, SCP 978, dan NPC Pathfinding Overhaul",
+     "en": "SCP 3008, SCP 017, SCP 978, and NPC Pathfinding Overhaul"
+    },
+    "isi": {
+     "id": "Daftar isinya juga mencakup 3008 Skin (Gem/Robux), Glass Skin (Robux), New Premium Stairs Pack (Gem/Robux), dan 3008 Props (Gem/Robux).",
+     "en": "The list also includes 3008 Skin (Gem/Robux), Glass Skin (Robux), New Premium Stairs Pack (Gem/Robux), and 3008 Props (Gem/Robux)."
     }
    }
   ],
@@ -10627,7 +10720,27 @@
    }
   ]
  },
- "kodeNyasar": [],
+ "kodeNyasar": [
+  {
+   "id": "1586050988757558299",
+   "waktu": "2026-12-25T16:00:23.122Z",
+   "game": "eat-1-million-cookies",
+   "platform": "roblox",
+   "server": "Eat 1 Million Cookies (event Roblox)",
+   "url": "https://www.roblox.com/events/1237325409656373841",
+   "situs": true,
+   "event": true,
+   "cuplikan": "SANTA IS HERE! 🎅 SAVE SANTA + ADMIN HOURS! 🎄 Christmas Events END January 2nd ⭐ 3X ADMIN HOURS ALL WEEKEND: Live countdown in-game! 🎅 Santa is MISSING! Talk to the elves in spawn to find him! 🌌 NEW Void Class, the best class yet! - Think you can roll it? ❓ CHAPTER 2 JANUARY 2nd, ARE YOU READY?! ",
+   "kode": [],
+   "kandidat": [],
+   "ragu": [
+    {
+     "code": "10MVISITS",
+     "alasan": "tertulis di event resmi gamenya di Roblox, belum ada di daftar kode kita"
+    }
+   ]
+  }
+ ],
  "dibaca": {
   "1583127284066554080": "e8bf8755812d",
   "1583278864787046412": "6049c514c1d8",
@@ -12155,7 +12268,22 @@
   "1586398345281212282": "c42d54c5c9d0",
   "1586286357884801635": "3b2a478db0bd",
   "1586398356283645809": "5dc8c271b6c9",
-  "1586398239320957636": "104d06613858"
+  "1586398239320957636": "104d06613858",
+  "1586413279641938685": "0322ba9c316f",
+  "1586050988757558299": "e11d1c4cefac",
+  "1586413309530386670": "cb4b4c858658",
+  "1586413359988308531": "b2b62c2c6586",
+  "1586413451499931663": "1cfb4f6b1900",
+  "1586413301502825964": "c0b1b5f0106e",
+  "1586413304669882763": "6c5fbc6298d6",
+  "1586413484764608034": "a758b195345b",
+  "1586413298163789466": "23fae360aa9f",
+  "1586413350982864732": "0b716b8eab67",
+  "1586413279641910576": "b3f593a88560",
+  "1586413279641733500": "4ee5ddea9613",
+  "1586413279641928697": "aa592af86bf0",
+  "1586411718219923487": "f9128c664bcb",
+  "1586413285748693705": "dad225d76f74"
  },
  "ditahan": []
 }

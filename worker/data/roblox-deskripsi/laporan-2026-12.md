@@ -6345,3 +6345,13 @@ Versi 2026-12-26 15:22 UTC · berubah +3/−4 baris
 Kode:
 - **WinterUpdate26** — hadiah: 67 tokens — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
 
+## 2026-12-26 16:07 UTC — API (claude-haiku-5-5)
+Dibaca 1 deskripsi · 1 kode · 0 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+### Car Dealership Tycoon · 3975 pemain · [deskripsi](https://www.roblox.com/games/1554960397/)
+Versi 2026-12-26 16:02 UTC · berubah +0/−2 baris
+  − `🎄 Join the six-game holiday event across CDT, Twilight Daycare, Easy Obby, Easy Teamwork Obby, Team Stepmon Run, and Untitled Fling Game!`
+  − `© 2026 Feld Motor Sports, Inc.`
+Kode:
+- **WINTERISCOMING** — hadiah: 100 Candy Canes — ada di ARSIP (expired) di sumber → tidak tampil
+

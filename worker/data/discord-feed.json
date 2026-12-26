@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T15:22:11.961Z",
+ "updatedAt": "2026-12-26T16:01:26.535Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -35,44 +35,13 @@
   "1584114733475438642": "1586400218130288682",
   "1584467313623699549": "1586294402022641778",
   "1584487925129805874": "1586253584490823886",
-  "1584636479571886150": "1586379769648390316",
+  "1584636479571886150": "1586411718219923487",
   "1584951581517021235": "1586357546480967821",
   "1585613661584494734": "1586243970198016052",
   "1585708586577952921": "1586003308101894236",
   "1586003492919709857": "1586218666427682869"
  },
  "pesan": [
-  {
-   "id": "1584487821291556946",
-   "waktu": "2026-12-21T08:28:54.956000+00:00",
-   "jenis": "follow",
-   "game": "operation-z-day",
-   "platform": "roblox",
-   "server": "jCaffie's Games #📣┃sub-announcement",
-   "kandidat": []
-  },
-  {
-   "id": "1584487973557248145",
-   "waktu": "2026-12-21T08:29:31.259000+00:00",
-   "jenis": "follow",
-   "game": "operation-z-day",
-   "platform": "roblox",
-   "server": "jCaffie's Games #📰┃server-news",
-   "kandidat": []
-  },
-  {
-   "id": "1584495277455188021",
-   "waktu": "2026-12-21T08:58:32.644000+00:00",
-   "game": "wos",
-   "platform": "mobile",
-   "server": "Whiteout Survival",
-   "url": "https://discord.com/channels/973157270554804264/973157271154614274/1584486127203520624",
-   "channelAsal": "Whiteout Survival #📝patch_notes",
-   "kode": [],
-   "kandidat": [],
-   "cuplikan": "**DEC 21 UPDATE** We will perform a server restart on UTC 12/21/2026, from 06:00 to 08:00. You may experience a brief disconnection lasting 2 to 3 minutes during this time. If disconnected, please try reconnecting. [New Content] 1. \"Fire Crystal Age\" Expansion - Phase 2: As the w",
-   "ai": true
-  },
   {
    "id": "1584495277459378228",
    "waktu": "2026-12-21T08:58:32.645000+00:00",
@@ -15372,30 +15341,11 @@
    "url": "https://discord.com/channels/342452785658331137/499431303482179584/1586316655821070469",
    "channelAsal": "Mobile Legends: Bang Bang #official-news",
    "kode": [],
-   "gambar": 1,
    "kanal": "1584114733475438642",
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "",
-   "gambarSejak": "2026-12-26T09:42:40.760Z",
-   "ocr": {
-    "selesai": true,
-    "versi": 2,
-    "tanpaKode": true,
-    "waktu": "2026-12-26T10:10:49.593Z",
-    "gambar": 1,
-    "jejak": [
-     "MOBILE",
-     "LEGENDS",
-     "BANG",
-     "BANG",
-     "ESTART",
-     "EXCLUSIVE",
-     "EXCLUSIVE",
-     "DECEMBER STARLIGHT",
-     "LAST CHANCE"
-    ]
-   }
+   "dihapus": true
   },
   {
    "id": "1586317226561245205",
@@ -15642,7 +15592,8 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "Hello Rovers! **Wuthering Waves** just posted a new video! <:JinhsiHeart:1322342872782999553> https://www.youtube.com/watch?v=PVIWbT80RyA Midnight Podcast | Anna Pour another glass, and keep me company. Until dawn, I will remain by your side through the long night. ✦Download Wuth",
-   "ai": true
+   "ai": true,
+   "dihapus": true
   },
   {
    "id": "1586342331580289067",
@@ -15799,7 +15750,8 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "Hello Rovers! **Wuthering_Waves** just posted a new Tweet! <a:ChixiaWave:1092659079207473234> <https://twitter.com/Wuthering_Waves/status/2136779069567930491> Midnight Podcast | Anna Pour another glass, and keep me company. Until dawn, I will remain by your side through the long ",
-   "ai": true
+   "ai": true,
+   "dihapus": true
   },
   {
    "id": "1586378420596772865",
@@ -15921,6 +15873,42 @@
    "kandidat": [],
    "cuplikan": "Thanks for coming to the LUCK HOUR!",
    "ai": true
+  },
+  {
+   "id": "1586409393417887848",
+   "waktu": "2026-12-26T15:44:33.452000+00:00",
+   "game": "wuwa",
+   "platform": "mobile",
+   "server": "Wuthering Waves Official",
+   "url": "https://discord.com/channels/963760374543450182/966212676533510175/1586337965158703225",
+   "channelAsal": "Wuthering Waves Official #youtube-feed",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "Hello Rovers! **Wuthering Waves** just posted a new video! <:JinhsiHeart:1322342872782999553> https://www.youtube.com/watch?v=PVIWbT80RyA Midnight Podcast | Anna Pour another glass, and keep me company. Until dawn, I will remain by your side through the long night. ✦Download Wuth"
+  },
+  {
+   "id": "1586410775595978794",
+   "waktu": "2026-12-26T15:50:02.989000+00:00",
+   "game": "wuwa",
+   "platform": "mobile",
+   "server": "Wuthering Waves Official",
+   "url": "https://discord.com/channels/963760374543450182/996616891802075146/1586373660992868515",
+   "channelAsal": "Wuthering Waves Official #twitter-feed",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "Hello Rovers! **Wuthering_Waves** just posted a new Tweet! <a:ChixiaWave:1092659079207473234> <https://twitter.com/Wuthering_Waves/status/2136779069567930491> Midnight Podcast | Anna Pour another glass, and keep me company. Until dawn, I will remain by your side through the long "
+  },
+  {
+   "id": "1586411718219923487",
+   "waktu": "2026-12-26T15:53:47.728000+00:00",
+   "game": "mlbb",
+   "platform": "mobile",
+   "server": "Mobile Legends: Bang Bang",
+   "url": "https://discord.com/channels/342452785658331137/499431303482179584/1586316655821070469",
+   "channelAsal": "Mobile Legends: Bang Bang #official-news",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "December StarLight is ending soon! Don't miss your last chance! For only 300 Diamonds, you can get the exclusive StarLight skin - Suyou \"Frostblade Duelist\"! Complete StarLight Tasks and level up to unlock the Painted Skin Suyou \"Primoblade Duelist\". In addition, StarLight Member"
   }
  ]
 }
