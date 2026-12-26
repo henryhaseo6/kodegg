@@ -133,6 +133,7 @@ test("halaman per class: alamat, judul, ringkasan, kartu, dan tautan antarhalama
       assert.match(k.slug, /^[a-z0-9-]+$/);
       assert.ok(a.baris.length >= 10, `${di}: cuma ${a.baris.length} bagian`);
       assert.ok(existsSync(new URL("../public" + k.gambar, import.meta.url)), k.gambar);
+      if (k.utama) assert.ok(existsSync(new URL("../public" + k.utama.src, import.meta.url)) && k.utama.lebar && k.utama.tinggi && k.utama.id && k.utama.en, k.utama.src);
       assert.ok(!k.asal || nama.has(k.asal), di);
       for (const l of ["id", "en"]) {
         assert.ok(k.ringkas[l].length <= 125, `${di} ${l}: ${k.ringkas[l].length} huruf`); // meta description bersama tanggalnya
