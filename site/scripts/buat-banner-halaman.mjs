@@ -26,7 +26,7 @@ const HALAMAN = {
     [[[0, 0], [620, 0], [870, 100], [770, 350], [0, 220]], g(gl + "adoptme.webp", "Adopt Me!", 0.46, 0.36)],
     [[[0, 220], [770, 350], [430, 640], [0, 640]], g(gl + "road-to-area-51.webp", "Road to Area 51", 0.62, 0.42)],
     [[[770, 350], [910, 600], [880, 640], [430, 640]], g(gl + "driving-empire.webp", "Driving Empire", 0.62, 0.68, 1.5)],
-    [[[620, 0], [1200, 0], [1140, 50], [870, 100]], g(a + "nte-karakter.webp", "Neverness to Everness", 0.75, 0.4)],
+    [[[620, 0], [1200, 0], [1140, 50], [870, 100]], g(a + "nte-karakter.webp", "Neverness to Everness", 0.95, 0.36, 1.5)],
     [[[1200, 0], [1600, 0], [1600, 190], [1290, 250], [1140, 50]], g(gl + "petsim99.webp", "Pet Simulator 99", 0.5, 0.42)],
     [[[1600, 190], [1600, 500], [1190, 540], [1290, 250]], g(c + "tlon/1.24-1200.webp", "The Legend of Neverland", 0.82, 0.32, 1.25)],
     [[[1600, 500], [1600, 640], [880, 640], [910, 600], [1190, 540]], g(k + "fisch.webp", "Fisch", 0.55, 0.6)],
@@ -36,7 +36,7 @@ const HALAMAN = {
   kode: [
     [bilah(-20, 300), g(c + "mlbb/dori-besar.webp", "Mobile Legends: Bang Bang", 0.46, 0.36, 1.05)],
     [bilah(300, 500, 0, 330), g(a + "kingshot-hero.webp", "Kingshot", 0.27, 0.4, 1.3)],
-    [bilah(300, 500, 330, 640), g(a + "wos-hero.webp", "Whiteout Survival", 0.5, 0.42, 1.2)],
+    [bilah(300, 500, 330, 640), g(a + "wos-hero.webp", "Whiteout Survival", 0.435, 0.42, 1.2)],
     [bilah(500, 735), g(c + "genshin/1.4-1080.webp", "Genshin Impact", 0.375, 0.42, 1.15)],
     [bilah(735, 925, 0, 410), g(c + "nikki/1.1-1200.webp", "Infinity Nikki", 0.508, 0.33, 1.33)],
     [bilah(735, 925, 410, 640), g(k + "e7-1200.webp", "Epic Seven", 0.33, 0.4, 1.3)],
@@ -51,14 +51,14 @@ const HALAMAN = {
     [putar(-140, 220, 260, 260, -13), g(gl + "ragdoll-soccer.webp", "Ragdoll Soccer", 0.5, 0.5, 1.4)],
     [putar(120, 220, 340, 340, -13), g(gl + "illegal-soccer.webp", "Illegal Soccer", 0.27, 0.5)],
     [putar(280, -200, 180, 420, -13), g(k + "nights99.webp", "99 Nights in the Forest", 0.55, 0.2, 1.3)],
-    [putar(460, -120, 300, 300, -13), g(gl + "practical-basketball.webp", "Practical Basketball", 0.72, 0.42)],
-    [putar(460, 180, 460, 460, -13), g(gl + "grow-wings.webp", "Grow Wings!", 0.47, 0.42)],
+    [putar(460, -120, 300, 300, -13), g(gl + "practical-basketball.webp", "Practical Basketball", 0.8, 0, 1.25)],
+    [putar(460, 180, 460, 460, -13), g(gl + "grow-wings.webp", "Grow Wings!", 0.42, 0.42)],
     [putar(460, 640, 460, 300, -13), g(gl + "mechanic-legends-wffi.webp", "Mechanic Legends", 0.5, 0.6)],
     [putar(760, -120, 160, 300, -13), g(k + "road-to-area-51.webp", "Road to Area 51", 0.5, 0.4)],
     [putar(920, 0, 500, 500, -13), g(k + "toilet-tower-defense.webp", "Toilet Tower Defense", 0.52, 0.45), UNGU],
     [putar(920, 500, 240, 300, -13), g(k + "evade.webp", "Evade", 0.5, 0.3, 1.2)],
     [putar(1160, 500, 260, 300, -13), g(gl + "throw-an-egg-into-space.webp", "Throw an Egg into Space", 0.22, 0.4)],
-    [putar(1420, -80, 360, 360, -13), g(k + "bloxfruits.webp", "Blox Fruits", 0.72, 0.4)],
+    [putar(1420, -80, 360, 360, -13), g(k + "bloxfruits.webp", "Blox Fruits", 0.77, 0.58, 1.3)],
     [putar(1420, 280, 360, 520, -13), g(gl + "fish-it.webp", "Fish It!", 0.75, 0.45)],
   ],
   // Segitiga tajam yang saling mengunci, dengan puncak di ketinggian berbeda.
@@ -66,9 +66,9 @@ const HALAMAN = {
     [[[0, 0], [430, 0], [130, 640], [0, 640]], g(gl + "voxel-wars.webp", "Voxel Wars", 0.3, 0.4)],
     [[[430, 0], [620, 640], [130, 640]], g(a + "kingshot-hero.webp", "Kingshot", 0.27, 0.42)],
     [[[430, 0], [900, 0], [760, 380], [620, 640]], g(gl + "project-bikelife.webp", "Project Bikelife", 0.42, 0.95, 1.65)],
-    [[[760, 380], [1010, 640], [620, 640]], g(k + "sxs-1200.webp", "Sword x Staff", 0.4, 0.5, 1.7)],
+    [[[760, 380], [1010, 640], [620, 640]], g(k + "sxs-1200.webp", "Sword x Staff", 0.518, 0.4, 2)],
     [[[900, 0], [1330, 0], [1230, 270], [1010, 640], [760, 380]], g(k + "grimwilds.webp", "Grimwilds", 0.7, 0.38), LIME],
-    [[[1330, 0], [1600, 0], [1600, 330], [1230, 270]], g(c + "wuwa/1.3-1200.webp", "Wuthering Waves", 0.16, 0.24, 2)],
+    [[[1330, 0], [1600, 0], [1600, 330], [1230, 270]], g(c + "wuwa/1.3-1200.webp", "Wuthering Waves", 0.215, 0.21, 2.3)],
     [[[1230, 270], [1600, 330], [1600, 640], [1010, 640]], g(gl + "operation-z-day.webp", "Operation Z-Day", 0.45, 0.36)],
   ],
   // Garis petir zigzag.
@@ -81,17 +81,17 @@ const HALAMAN = {
   ],
   // Sarang lebah dengan satu segi enam besar di depan.
   jelajah: [
-    [heks(60, 130, 215), g(gl + "fish-for-secret-animals.webp", "Fish for Secret Animals", 0.2, 0.9, 1.5)],
+    [heks(60, 130, 215), g(gl + "fish-for-secret-animals.webp", "Fish for Secret Animals", 0.08, 0.9, 1.5)],
     [heks(60, 502, 215), g(gl + "a-dusty-trip.webp", "A Dusty Trip", 0.45, 0.55)],
-    [heks(382, -56, 215), g(c + "wuwa/1.2-1200.webp", "Wuthering Waves", 0.55, 0.3)],
+    [heks(382, -56, 215), g(c + "wuwa/1.2-1200.webp", "Wuthering Waves", 0.45, 0.17, 1.5)],
     [heks(382, 316, 215), g(gl + "petsim99.webp", "Pet Simulator 99", 0.5, 0.42)],
     [heks(382, 688, 215), g(gl + "native-southerner.webp", "Native Southerner", 0.25, 0.4)],
-    [heks(704, 130, 215), g(c + "nikki/1.2-1200.webp", "Infinity Nikki", 0.5, 0.5)],
+    [heks(704, 130, 215), g(c + "nikki/1.2-1200.webp", "Infinity Nikki", 0.45, 0.5, 1.05)],
     [heks(704, 502, 215), g(gl + "grimwilds.webp", "Grimwilds", 0.3, 0.9, 1.25)],
     [heks(1026, -56, 215), g(gl + "driving-empire.webp", "Driving Empire", 0.5, 0.6)],
-    [heks(1026, 688, 215), g(gl + "practical-basketball.webp", "Practical Basketball", 0.7, 0.4)],
+    [heks(1026, 688, 215), g(k + "fisch.webp", "Fisch", 0.55, 0.6)],
     [heks(1470, 80, 215), g(k + "road-to-area-51.webp", "Road to Area 51", 0.5, 0.45)],
-    [heks(1470, 560, 215), g(c + "tlon/1.26-1200.webp", "The Legend of Neverland", 0.76, 0.3, 1.2)],
+    [heks(1470, 560, 215), g(c + "tlon/1.26-1200.webp", "The Legend of Neverland", 0.81, 0.3, 1.3)],
     [heks(1110, 320, 290), g(c + "genshin/1.4-1080.webp", "Genshin Impact", 0.375, 0.42, 1.15), LIME],
   ],
 };
@@ -100,7 +100,7 @@ const teks = (t) => t.map(([x, y]) => `${x.toFixed(1)},${y.toFixed(1)}`).join(" 
 
 async function potongan([titik, gbr, tepi], i) {
   const xs = titik.map((p) => p[0]), ys = titik.map((p) => p[1]);
-  const x0 = Math.floor(Math.max(-40, Math.min(...xs))), y0 = Math.floor(Math.max(-40, Math.min(...ys)));
+  const x0 = Math.floor(Math.max(-40, Math.min(...xs))), y0 = Math.floor(Math.max(0, Math.min(...ys)));
   const w = Math.ceil(Math.min(L + 40, Math.max(...xs))) - x0, h = Math.ceil(Math.min(T + 40, Math.max(...ys))) - y0;
   if (w < 60 || h < 60) return null; // praktis di luar kanvas
   const src = `public/assets/${gbr.src}`, m = await sharp(src).metadata();
