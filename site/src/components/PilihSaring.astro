@@ -1,0 +1,13 @@
+---
+// Dropdown saringan: tulisan pilihan yang aktif + panah, dengan <select> bening di atasnya
+// (tulisan select-nya 16px, supaya iPhone tidak memperbesar layar waktu dibuka).
+import "../styles/saring.css";
+interface Props { label: string; kini: string; kelas?: string; atributPilih?: Record<string, unknown>; [atribut: string]: unknown }
+const { label, kini, kelas, atributPilih, ...sisa } = Astro.props;
+---
+
+<span class:list={["sr-pilih", kelas]} {...sisa}>
+  <span data-kini aria-hidden="true">{kini}</span>
+  <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M4 8l8 8 8-8" /></svg>
+  <select aria-label={label} autocomplete="off" {...atributPilih}><slot /></select>
+</span>

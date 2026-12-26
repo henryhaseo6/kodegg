@@ -39,7 +39,6 @@
 .gp-done.all { color: var(--acc); }
 .gp-fill { flex: 1; }
 .gp-hint { font-size: 11.5px; color: var(--faint); }
-.gp-chips { display: flex; gap: 6px; flex-wrap: wrap; }
 .gp-sisa { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 12px; padding: 10px 20px; border-bottom: 1px solid var(--line); background: var(--bg2); }
 .gp-sisa[hidden] { display: none; }
 .gp-lbl { display: block; margin: 0; font-family: var(--mono); font-weight: 400; font-size: 10.5px; letter-spacing: 0.12em; color: var(--faint); text-transform: uppercase; }

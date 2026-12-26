@@ -8,6 +8,8 @@ import AdSlot from "./AdSlot.astro";
 import Header from "./Header.astro";
 import Breadcrumb from "./Breadcrumb.astro";
 import KepalaHalaman from "./KepalaHalaman.astro";
+import GrupSaring from "./GrupSaring.astro";
+import KotakCari from "./KotakCari.astro";
 import Footer from "./Footer.astro";
 import FeedRow from "./FeedRow.astro";
 import UpdateRow from "./UpdateRow.astro";
@@ -41,12 +43,7 @@ const baris = [...data.updates.map((u) => ({ u, ms: Date.parse(u.waktu) })), ...
   <KepalaHalaman lang={lang} banner="update" judul={tr("feed.title")} ket={tr("feed.desc")} angka={[
       { n: fmtNum(baris.length), label: tr("feed.shown"), ikon: "update" },
       { n: fmtNum(data.jumlahGame), label: id ? "game" : "games", ikon: "game" },
-    ]}>
-      <a class="kg-btn-acc" href={route("calendar", lang)}>
-        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18"></rect><path d="M16 2v4M8 2v4M3 10h18"></path></svg>
-        {id ? "KALENDER EVENT" : "EVENT CALENDAR"}
-      </a>
-  </KepalaHalaman>
+    ]} tombol={{ label: id ? "Kalender event" : "Event calendar", href: route("calendar", lang), ikon: "event" }} />
 
   {ending.length > 0 && (
     <section class="fp-strip" aria-label={id ? "Berakhir segera" : "Ending soon"}>
@@ -63,24 +60,21 @@ const baris = [...data.updates.map((u) => ({ u, ms: Date.parse(u.waktu) })), ...
   )}
 
   <section class="fp-body" aria-label={tr("feed.title")}>
-    <div class="fp-ctl">
-      <div class="fp-chips" data-platform-tabs role="group" aria-label="Platform">
-        <button data-pilih="all" class="kp-chip on" type="button" aria-pressed="true">{tr("feed.all")}</button>
-        <button data-pilih="roblox" class="kp-chip" type="button" aria-pressed="false">Roblox</button>
-        <button data-pilih="mobile" class="kp-chip" type="button" aria-pressed="false">Mobile</button>
-      </div>
-      <label class="fp-cari">
-        <span aria-hidden="true">›</span>
-        <input data-saring type="search" autocomplete="off" aria-label={tr("feed.cari")} placeholder={tr("feed.cari")} />
-      </label>
-      <select class="kp-sel" data-jenis aria-label={tr("feed.jenis")}>
-        <option value="all">{tr("feed.jenis")}</option>
-        <option value="update">Update</option>
-        <option value="event">{tr("feed.events")}</option>
-        <option value="news">{tr("feed.news")}</option>
-        <option value="archive">{tr("feed.archive")}</option>
-      </select>
-      <span class="fp-count"><span data-count aria-live="polite">{fmtNum(baris.length)}</span> {tr("feed.shown")}</span>
+    <div class="saring">
+      <KotakCari label={tr("feed.cari")} data-saring />
+      <GrupSaring label="Platform" semua={id ? "Semua game" : "All games"} data-platform-tabs pilihan={[
+        { label: tr("feed.all"), on: true, "data-pilih": "all" },
+        { label: "Roblox", "data-pilih": "roblox" },
+        { label: "Mobile", "data-pilih": "mobile" },
+      ]} />
+      <GrupSaring label={id ? "Jenis kabar" : "Post type"} pilihan={[
+        { label: tr("feed.jenis"), on: true, "data-jenis": "all" },
+        { label: "Update", "data-jenis": "update" },
+        { label: tr("feed.events"), "data-jenis": "event" },
+        { label: tr("feed.news"), "data-jenis": "news" },
+        { label: tr("feed.archive"), "data-jenis": "archive" },
+      ]} />
+      <span class="sr-n"><span data-count aria-live="polite">{fmtNum(baris.length)}</span> {tr("feed.shown")}</span>
     </div>
     <div data-grid class="fp-grid">
       {baris.map(({ u, it }) => (u ? <UpdateRow u={u} lang={lang} /> : <FeedRow it={it} lang={lang} />))}
@@ -115,18 +109,9 @@ const baris = [...data.updates.map((u) => ({ u, ms: Date.parse(u.waktu) })), ...
   .fp-cal:hover { border-color: var(--acc); }
   .fp-body { max-width: 1440px; margin: 0 auto; }
   .fp-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .fp-ctl { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; padding: 12px 20px; border-bottom: 1px solid var(--line); }
-  .fp-chips { display: flex; flex-wrap: wrap; gap: 6px; }
-  .fp-count { font-size: 11.5px; color: var(--faint); }
   .fp-empty { text-align: center; color: var(--muted); font-size: 13px; padding: 34px 20px; }
-  .fp-cari { flex: 1 1 220px; max-width: 420px; display: flex; align-items: center; gap: 9px; height: 34px; padding: 0 11px; border: 1px solid var(--line3); background: var(--surface); }
-  .fp-cari:focus-within { border-color: var(--acc); }
-  .fp-cari span { color: var(--acc); }
-  .fp-cari input { flex: 1; min-width: 0; background: transparent; border: 0; outline: none; color: var(--txt); font-family: var(--mono); font-size: 12.5px; }
-  .fp-cari input::placeholder { color: var(--faint); }
   @media (max-width: 1000px) { .fp-grid { grid-template-columns: minmax(0, 1fr); } }
   @media (max-width: 760px) {
-    .fp-ctl { padding-left: 14px; padding-right: 14px; }
     .fp-strip { padding: 10px 14px; }
     .fp-strip-lb { display: none; }
     .fp-end { min-width: 240px; }
@@ -143,7 +128,7 @@ const baris = [...data.updates.map((u) => ({ u, ms: Date.parse(u.waktu) })), ...
     const cards = Array.from(grid.children, (el) => ({ el, kind: el.hasAttribute("data-archive") ? "archive" : el.dataset.kind, platform: el.dataset.platform, cari: polos(`${teks(el, ".fr-g")} ${teks(el, ".fr-title")}`) }));
     const tabs = Array.from(document.querySelectorAll("[data-platform-tabs] [data-pilih]"));
     const cariEl = document.querySelector("[data-saring]");
-    const jenisEl = document.querySelector("[data-jenis]");
+    const jenisBtn = Array.from(document.querySelectorAll("[data-jenis]"));
     const countEl = document.querySelector("[data-count]");
     const emptyEl = document.querySelector("[data-empty]");
     const pager = document.querySelector("[data-pager]");
@@ -185,7 +170,7 @@ const baris = [...data.updates.map((u) => ({ u, ms: Date.parse(u.waktu) })), ...
       if (emptyEl) emptyEl.style.display = shown.length ? "none" : "block";
       pager.innerHTML = "";
       if (total > 1) {
-        const go = (n) => { state.page = n; apply(); document.querySelector(".fp-ctl").scrollIntoView({ behavior: "smooth", block: "start" }); };
+        const go = (n) => { state.page = n; apply(); document.querySelector(".saring").scrollIntoView({ behavior: "smooth", block: "start" }); };
         const b = (label, n, on, dis) => {
           const x = document.createElement("button");
           x.type = "button"; x.textContent = label; x.disabled = !!dis;
@@ -203,13 +188,14 @@ const baris = [...data.updates.map((u) => ({ u, ms: Date.parse(u.waktu) })), ...
     }
     const ubah = (isi) => { Object.assign(state, isi, { page: 1 }); apply(); };
     cariEl?.addEventListener("input", () => ubah({ q: polos(cariEl.value) }));
-    jenisEl?.addEventListener("change", () => ubah({ kind: jenisEl.value }));
-    tabs.forEach((b) =>
+    const pasang = (tombol, isi) => tombol.forEach((b) =>
       b.addEventListener("click", () => {
-        tabs.forEach((x) => { const on = x === b; x.classList.toggle("on", on); x.setAttribute("aria-pressed", String(on)); });
-        ubah({ platform: b.dataset.pilih });
+        tombol.forEach((x) => { const on = x === b; x.classList.toggle("on", on); x.setAttribute("aria-pressed", String(on)); });
+        ubah(isi(b));
       }),
     );
+    pasang(tabs, (b) => ({ platform: b.dataset.pilih }));
+    pasang(jenisBtn, (b) => ({ kind: b.dataset.jenis }));
     apply();
   })();
 </script>

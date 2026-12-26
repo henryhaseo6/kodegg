@@ -1,8 +1,10 @@
 ---
 // Baris angka di kepala semua halaman: label Roblox/Mobile (opsional) lalu kotak-kotak angka yang menyambung.
+// tombol = kotak tautan berwarna di ujungnya.
 import UbinAngka, { type Ubin } from "./UbinAngka.astro";
-interface Props { jenis?: "roblox" | "mobile"; isi: (Ubin | false | null | undefined)[]; ungu?: boolean }
-const { jenis, ungu = jenis === "roblox" } = Astro.props;
+import { IKON } from "../lib/ikon-angka.mjs";
+interface Props { jenis?: "roblox" | "mobile"; isi: (Ubin | false | null | undefined)[]; ungu?: boolean; tombol?: { label: string; href: string; ikon: string } }
+const { jenis, tombol, ungu = jenis === "roblox" } = Astro.props;
 const isi = Astro.props.isi.filter((x) => !!x) as Ubin[];
 // Perkiraan lebar satu baris (px) dengan ikon: di halaman game, tempatnya tergantung lebar layar dan tombol di sampingnya.
 const teks = (x: Ubin) => (x.daftar ? x.daftar.map((d) => d.label).join(", ") : String(x.n));
@@ -17,6 +19,12 @@ const lebar = (jenis ? 93 : 0) + isi.reduce((n, x) => n + 61 + Math.max(teks(x).
     </span>
   )}
   {isi.map((x) => <UbinAngka {...(ungu && { nada: "ungu" })} {...x} />)}
+  {tombol && (
+    <a class="ka-tombol" href={tombol.href}>
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d={IKON[tombol.ikon]}></path></svg>
+      <span>{tombol.label}</span>
+    </a>
+  )}
 </div>
 
 <style is:global>
@@ -28,7 +36,11 @@ const lebar = (jenis ? 93 : 0) + isi.reduce((n, x) => n + 61 + Math.max(teks(x).
   .ka-jenis { display: flex; align-items: center; padding: var(--jenis, 0 13px 0 11px); font-family: var(--mono); font-size: var(--huruf, 11.5px); font-weight: 700; color: #0b0f08; }
   .kotak-angka > .ka-jenis { border-color: var(--acc); background-color: var(--acc); }
   .kotak-angka > .ka-jenis.ungu { border-color: var(--rbx); background-color: var(--rbx); }
+  .kotak-angka > .ka-tombol { display: flex; align-items: center; gap: 9px; padding: 0 16px 0 14px; border-color: var(--acc); background-color: var(--acc); font-family: var(--mono); font-size: 12px; font-weight: 700; line-height: 1.25; text-transform: uppercase; text-decoration: none; color: #0b0f08; }
+  .ka-tombol svg { flex: none; }
+  .kotak-angka > .ka-tombol:hover { background-color: #fff; border-color: #fff; }
   @media (max-width: 760px) {
+    .kotak-angka > .ka-tombol { flex: 1 1 0; min-height: 46px; padding: 0 10px; }
     .kotak-angka { width: 100%; }
     .kotak-angka > * { flex: 1 1 auto; }
     .ka-jenis { justify-content: center; min-height: 42px; }

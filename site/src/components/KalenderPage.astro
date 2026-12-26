@@ -11,6 +11,8 @@ import AdSlot from "./AdSlot.astro";
 import Header from "./Header.astro";
 import Breadcrumb from "./Breadcrumb.astro";
 import KepalaHalaman from "./KepalaHalaman.astro";
+import GrupSaring from "./GrupSaring.astro";
+import KotakCari from "./KotakCari.astro";
 import Footer from "./Footer.astro";
 import EventRow from "./EventRow.astro";
 import EventModal from "./EventModal.astro";
@@ -56,30 +58,26 @@ const L = {
     lang={lang}
     banner="kalender"
     judul={id ? "Kalender event semua game" : "Event calendar for every game"}
-    ket={id ? "Event dan banner game Roblox dan mobile dengan jam mulai dan berakhirnya." : "Events and banners in Roblox and mobile games, with their start and end times."}
     angka={[
       { n: angka(events.length), label: id ? "event & banner" : "events & banners", ikon: "event" },
       { n: angka(groups.length), label: id ? "game" : "games", ikon: "game" },
       { n: angka(soon), label: id ? "berakhir < 48 jam" : "ending < 48h", ikon: "waktu", nada: "kuning" },
       { n: angka(upcoming), label: id ? "belum mulai" : "not started", ikon: "update" },
     ]}
+    tombol={{ label: id ? "Daftar update" : "All updates", href: route("news", lang), ikon: "panduan" }}
   >
-    <span>{id ? "Waktu lokalmu" : "Your local time"} <span data-kg-zone>GMT+7</span></span>
-    <span class="cal-view">
-      <a href={route("news", lang)}>{id ? "DAFTAR" : "LIST"}</a>
-      <span class="on">{id ? "KALENDER" : "CALENDAR"}</span>
-    </span>
+    <Fragment slot="ket">{id ? "Event dan banner game Roblox dan mobile. Jam mulai dan berakhirnya mengikuti waktu lokalmu" : "Events and banners in Roblox and mobile games, with start and end times in your local time"} (<span data-kg-zone>GMT+7</span>).</Fragment>
   </KepalaHalaman>
 
-  <div class="cal-ctl" data-cal-ctl hidden>
-    <span class="cal-chips" role="group" aria-label="Filter">
-      <button type="button" class="kp-chip on" data-scope="all" aria-pressed="true">{id ? "SEMUA GAME" : "ALL GAMES"}</button>
-      <button type="button" class="kp-chip" data-scope="roblox" aria-pressed="false">ROBLOX</button>
-      <button type="button" class="kp-chip" data-scope="mobile" aria-pressed="false">MOBILE</button>
-      <button type="button" class="kp-chip" data-scope="fav" aria-pressed="false">{L.fav}</button>
-      <button type="button" class="kp-chip" data-banner aria-pressed="false">{id ? "HANYA BANNER" : "BANNERS ONLY"}</button>
-    </span>
-    <label class="cal-cari"><span aria-hidden="true">›</span><input data-cal-cari type="search" autocomplete="off" placeholder={id ? "cari game atau event" : "search a game or event"} aria-label={id ? "Cari game atau event" : "Search a game or event"} /></label>
+  <div class="saring rapat" data-cal-ctl hidden>
+    <KotakCari label={id ? "cari game atau event" : "search a game or event"} data-cal-cari />
+    <GrupSaring label="Platform" semua={id ? "Semua game" : "All games"} pilihan={[
+      { label: id ? "Semua" : "All", on: true, "data-scope": "all" },
+      { label: "Roblox", "data-scope": "roblox" },
+      { label: "Mobile", "data-scope": "mobile" },
+      { label: L.fav, "data-scope": "fav" },
+    ]} />
+    <GrupSaring label="Banner" pilihan={[{ label: id ? "Hanya banner" : "Banners only", "data-banner": "" }]} />
     <span class="cal-legend" aria-hidden="true">
       <span><i class="lg-ev"></i>event</span><span><i class="lg-ban"></i>banner</span><span><i class="lg-soon"></i>{id ? "berakhir < 48 jam" : "ends < 48h"}</span><span><i class="lg-up"></i>{id ? "belum mulai" : "not started"}</span>
     </span>
@@ -116,20 +114,14 @@ const L = {
 <style is:global>
   .cal { font-family: var(--mono); }
   .cal .fp-empty { text-align: center; color: var(--muted); font-size: 13px; padding: 34px 20px; }
-  .cal-view { display: flex; border: 1px solid var(--line3); font-size: 11.5px; font-weight: 700; }
-  .cal-view > * { padding: 7px 12px; color: var(--muted); text-decoration: none; }
-  .cal-view .on { background: var(--surface2); color: var(--acc); }
-  .cal-ctl { max-width: 1440px; margin: 0 auto; box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; padding: 12px 20px; border-bottom: 1px solid var(--line); }
-  .cal-ctl[hidden] { display: none; }
-  .cal-chips { display: flex; flex-wrap: wrap; gap: 6px; }
-  .cal-legend { flex: 1; display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 6px 14px; font-size: 11px; color: var(--faint); }
+  .cal-legend { flex: 1 0 auto; display: flex; justify-content: flex-end; gap: 6px 14px; font-size: 11px; color: var(--faint); }
   .cal-legend span { display: flex; align-items: center; gap: 6px; }
   .cal-legend i { width: 18px; height: 9px; display: inline-block; }
   .lg-ev { background: #141a21; border: 1px solid var(--line2); }
   .lg-ban { background: rgba(169, 148, 255, 0.22); border: 1px solid var(--rbx); }
   .lg-soon { background: rgba(255, 177, 60, 0.16); border: 1px solid var(--warn); }
   .lg-up { border: 1px dashed var(--acc); }
-  .cal-nav { display: flex; border: 1px solid var(--line3); font-size: 11.5px; }
+  .cal-nav { display: flex; align-items: center; box-sizing: border-box; height: 38px; border: 1px solid var(--line3); font-size: 12px; }
   .cal-nav button { cursor: pointer; background: none; border: 0; color: var(--muted); padding: 5px 10px; font-family: var(--mono); font-size: 13px; }
   .cal-nav button:hover { color: var(--acc); }
   .cal-nav span { padding: 5px 10px; border-left: 1px solid var(--line3); border-right: 1px solid var(--line3); color: var(--txt); white-space: nowrap; }
@@ -206,14 +198,9 @@ const L = {
   .cal-lagi { display: block; margin: 14px auto; cursor: pointer; padding: 9px 18px; background: none; border: 1px solid var(--line2); color: var(--acc); font-family: var(--mono); font-size: 12px; font-weight: 700; }
   .cal-lagi:hover { border-color: var(--acc); }
   .cal-lagi[hidden] { display: none; }
-  .cal-cari { flex: 1 1 200px; max-width: 320px; display: flex; align-items: center; gap: 9px; height: 32px; padding: 0 11px; border: 1px solid var(--line3); background: var(--surface); }
-  .cal-cari:focus-within { border-color: var(--acc); }
-  .cal-cari span { color: var(--acc); }
-  .cal-cari input { flex: 1; min-width: 0; background: transparent; border: 0; outline: none; color: var(--txt); font-family: var(--mono); font-size: 12.5px; }
-  .cal-cari input::placeholder { color: var(--faint); }
   .cal-note { margin: 0; padding: 14px 20px 18px; font-size: 11px; color: var(--faint); }
   @media (max-width: 760px) {
-    .cal-ctl, .cal-gh, .cal-note, .cal-pt { padding-left: 14px; padding-right: 14px; }
+    .cal-gh, .cal-note, .cal-pt { padding-left: 14px; padding-right: 14px; }
     .cal-legend { display: none; }
   }
 </style>

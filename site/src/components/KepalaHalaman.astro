@@ -1,25 +1,24 @@
 ---
 // Bagian atas halaman utama dan halaman daftar (kalender, kode minggu ini, promo, genre). Modelnya sama dengan
 // halaman panduan game (GambarAtas), tapi gambarnya gabungan beberapa game populer: scripts/buat-banner-halaman.mjs.
-// angka = kotak-kotak di bawah penjelasan (KotakAngka); slot "judul" mengganti isi h1; slot bawaan = tombol di bawah angkanya.
+// angka = kotak-kotak di bawah penjelasan (KotakAngka); slot "judul" dan "ket" mengganti isinya; tombol = kotak tautan di ujung kotak angka.
 import KotakAngka from "./KotakAngka.astro";
 import game from "../data/banner-halaman.json";
-const { lang, judul, ket, jenis, angka = [] } = Astro.props;
+const { lang, judul, ket, jenis, angka = [], tombol } = Astro.props;
 const banner = game[Astro.props.banner] ? Astro.props.banner : "roblox"; // genre baru yang belum punya banner
 const id = lang === "id", nama = new Intl.ListFormat(id ? "id-ID" : "en-GB").format(game[banner]);
 const src = `/assets/banner/${banner}`;
 ---
 
-<section class="kh">
+<section class:list={["kh", { "kh-utama": banner === "beranda" }]}>
   <figure class="kh-gbr">
     <img src={`${src}-800.webp`} srcset={`${src}-800.webp 800w, ${src}.webp 1600w`} sizes="(max-width: 1100px) 100vw, 900px" width="1600" height="640" fetchpriority="high" alt={id ? `Potongan gambar resmi dari ${nama}` : `Collage of official artwork from ${nama}`} />
     <figcaption>{id ? "Gambar resmi dari developer tiap game" : "Official artwork from each game's developer"}</figcaption>
   </figure>
   <div class="kh-isi">
     <h1><slot name="judul">{judul}</slot></h1>
-    <p>{ket}</p>
-    {angka.length > 0 && <KotakAngka jenis={jenis} isi={angka} />}
-    {Astro.slots.has("default") && <div class="kh-meta"><slot /></div>}
+    <p><slot name="ket">{ket}</slot></p>
+    {angka.length > 0 && <KotakAngka jenis={jenis} isi={angka} tombol={tombol} />}
   </div>
 </section>
 
@@ -31,9 +30,10 @@ const src = `/assets/banner/${banner}`;
   .kh-gbr figcaption { position: absolute; z-index: 1; right: 10px; bottom: 5px; font-family: var(--mono); font-size: 9.5px; line-height: 1.3; color: var(--muted); text-shadow: 0 0 4px var(--bg), 0 0 2px var(--bg); }
   .kh-isi { min-width: 0; max-width: min(850px, max(68%, 600px)); display: flex; flex-direction: column; gap: 10px; }
   .kh h1 { margin: 0; font-family: "Space Grotesk", sans-serif; font-weight: 700; font-size: clamp(28px, 3.6vw, 42px); line-height: 1.1; letter-spacing: -0.02em; color: #fff; text-shadow: 0 0 10px var(--bg), 0 0 3px var(--bg); }
+  /* Beranda: baris pertama berhenti sebelum masuk ke gambar. */
+  @media (min-width: 1101px) { .kh-utama h1 { max-width: 15.8em; } }
   .kh h1 span { color: var(--acc); }
   .kh p { max-width: 620px; margin: 0; font-family: "Satoshi", system-ui, sans-serif; font-size: 15px; line-height: 1.55; color: #b7c1cd; text-shadow: 0 0 6px var(--bg), 0 0 2px var(--bg); }
-  .kh-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 18px; font-family: var(--mono); font-size: 12px; color: var(--muted); }
   .kh .kotak-angka { margin-top: 6px; }
   /* HP dan tablet: gambar di atas judul; keterangannya di pojok kanan bawah header, bukan di atas gambar. */
   @media (max-width: 1100px) {

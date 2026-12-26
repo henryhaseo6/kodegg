@@ -9,6 +9,9 @@ import AdSlot from "./AdSlot.astro";
 import Header from "./Header.astro";
 import Breadcrumb from "./Breadcrumb.astro";
 import KepalaHalaman from "./KepalaHalaman.astro";
+import GrupSaring from "./GrupSaring.astro";
+import PilihSaring from "./PilihSaring.astro";
+import KotakCari from "./KotakCari.astro";
 import Footer from "./Footer.astro";
 import CodeRow from "./CodeRow.astro";
 import CountdownScript from "./CountdownScript.astro";
@@ -130,34 +133,25 @@ const L = {
     </aside>
 
     <section class="kp-main" aria-label={L.stream}>
-      <div class="kp-ctl">
+      <div class="saring kp-atas">
         <h2>{L.stream}</h2>
-        <div class="kp-chips" role="group" aria-label="Filter">
-          <button type="button" class="kp-chip on" data-mode="all" aria-pressed="true">{L.all}</button>
-          <button type="button" class="kp-chip" data-mode="new" aria-pressed="false" data-new-toggle>{L.new} · {nNew}</button>
-          {nSoon > 0 && <button type="button" class="kp-chip kp-chip-warn" data-mode="soon" aria-pressed="false">{L.soon} · {nSoon}</button>}
-          {nRegion > 0 && <button type="button" class="kp-chip" data-mode="region" aria-pressed="false">{L.region} · {nRegion}</button>}
-          <button type="button" class="kp-chip" data-mode="since" aria-pressed="false" data-since-chip hidden>{L.since}</button>
-          <a class="kp-chip kp-chip-mute" href="#arsip">{L.arch} · {fmtNum(data.counts.archived)}</a>
-        </div>
+        <GrupSaring label="Filter" semua={id ? "Semua kode" : "All codes"} pilihan={[
+          { label: L.all, on: true, "data-mode": "all" },
+          { label: L.new, n: nNew, "data-mode": "new" },
+          nSoon > 0 && { label: L.soon, n: nSoon, nada: "kuning", "data-mode": "soon" },
+          nRegion > 0 && { label: L.region, n: nRegion, "data-mode": "region" },
+          { label: L.since, "data-mode": "since", "data-since-chip": "", hidden: true },
+          { label: L.arch, n: fmtNum(data.counts.archived), nada: "redup", href: "#arsip" },
+        ]} />
       </div>
-      <div class="kp-ctl2">
-        <label class="kp-search">
-          <span aria-hidden="true">›</span>
-          <input data-search-input type="search" autocomplete="off" aria-label={tr("ctl.search")} placeholder={tr("ctl.search")} />
-        </label>
-        <select class="kp-sel kp-sel-game" data-game-select aria-label={tr("ctl.allGames")}>
+      <div class="saring">
+        <KotakCari label={tr("ctl.search")} data-search-input />
+        <PilihSaring label={tr("ctl.allGames")} kini={tr("ctl.allGames")} kelas="kp-sel-game" atributPilih={{ "data-game-select": "" }}>
           <option value="all">{tr("ctl.allGames")}</option>
           {data.games.map((g) => <option value={g.id}>{g.name}</option>)}
-        </select>
-        <label class="kp-sort">
-          <span>{L.sort}:</span>
-          <select class="kp-sel" data-sort-select aria-label={tr("ctl.sortNew")}>
-            <option value="new">{tr("ctl.sortNew")}</option>
-            <option value="az">{tr("ctl.sortAZ")}</option>
-          </select>
-        </label>
-        <span class="kp-count"><span data-count>{data.active.length}</span> {tr("ctl.shown")}</span>
+        </PilihSaring>
+        <GrupSaring label={L.sort} pilihan={[{ label: tr("ctl.sortNew"), on: true, "data-urut": "new" }, { label: tr("ctl.sortAZ"), "data-urut": "az" }]} />
+        <span class="sr-n"><span data-count>{data.active.length}</span> {tr("ctl.shown")}</span>
       </div>
 
       <div class="kr-head" aria-hidden="true"><span>{L.colGame}</span><span>{L.colCode}</span><span>{L.colRew}</span><span>{L.colSt}</span><span></span></div>
@@ -363,8 +357,8 @@ const L = {
     text-decoration: none;
   }
   .kp-vert .on {
-    background: var(--surface2);
-    color: var(--acc);
+    background: var(--acc);
+    color: #0b0f08;
   }
   .kp-vert a:hover {
     color: var(--rbx);
@@ -425,85 +419,12 @@ const L = {
   .kp-main {
     min-width: 0;
   }
-  .kp-ctl {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: 8px 12px;
-    padding: 14px 20px 10px;
-  }
-  .kp-ctl h2 {
-    margin: 0 6px 0 0;
-    font-family: "Space Grotesk", sans-serif;
-    font-weight: 700;
-    font-size: 18px;
-    color: #fff;
-  }
-  .kp-chips {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 6px;
-  }
-  .kp-ctl2 {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: 8px 12px;
-    padding: 0 20px 12px;
-    border-bottom: 1px solid var(--line);
-  }
-  .kp-search {
-    flex: 1 1 260px;
-    display: flex;
-    align-items: center;
-    gap: 9px;
-    height: 34px;
-    padding: 0 11px;
-    border: 1px solid var(--line3);
-    background: var(--surface);
-  }
-  .kp-search:focus-within {
-    border-color: var(--acc);
-  }
-  .kp-search span {
-    color: var(--acc);
-  }
-  .kp-search input {
-    flex: 1;
-    min-width: 0;
-    background: transparent;
-    border: 0;
-    outline: none;
-    color: var(--txt);
-    font-family: var(--mono);
-    font-size: 12.5px;
-  }
-  .kp-search input::placeholder {
-    color: var(--faint);
-  }
-  .kp-sel {
-    font-family: var(--mono);
-    font-size: 12px;
-    color: var(--txt);
-    background: var(--surface);
-    border: 1px solid var(--line3);
-    padding: 7px 8px;
-    outline: none;
-    cursor: pointer;
+  .kp-atas {
+    padding-bottom: 0;
+    border-bottom: 0;
   }
   .kp-sel-game {
     display: none;
-  }
-  .kp-sort {
-    display: flex;
-    align-items: center;
-    gap: 6px;
-    font-size: 11.5px;
-    color: var(--faint);
-  }
-  .kp-count {
-    font-size: 11.5px;
-    color: var(--faint);
   }
   .kp-saran {
     display: flex;
@@ -791,7 +712,7 @@ const L = {
       display: none;
     }
     .kp-sel-game {
-      display: block;
+      display: inline-flex;
     }
     .kp-keys {
       display: none;
@@ -812,22 +733,11 @@ const L = {
     .ka-x {
       grid-area: x;
     }
-    .kp-ctl,
-    .kp-ctl2,
     .kp-arch-h,
     .kp-arch-desc,
     .kp-how {
       padding-left: 14px;
       padding-right: 14px;
-    }
-    .kp-chips {
-      flex-wrap: nowrap;
-      overflow-x: auto;
-      max-width: 100%;
-      scrollbar-width: none;
-    }
-    .kp-chip {
-      flex: none;
     }
     .kp-since {
       padding: 10px 14px;
@@ -857,7 +767,7 @@ const L = {
     const $ = (s) => document.querySelector(s);
     const searchEl = $("[data-search-input]");
     const gameEl = $("[data-game-select]");
-    const sortEl = $("[data-sort-select]");
+    const urutBtns = Array.from(document.querySelectorAll("[data-urut]"));
     const countEl = $("[data-count]");
     const emptyEl = $("[data-empty]");
     const pager = $("[data-pager]");
@@ -1124,6 +1034,10 @@ const L = {
       if (!selected || !visible.has(selected)) select(shownRows[start] || null);
       for (const b of allGameBtns()) b.classList.toggle("on", b.dataset.gameBtn === state.game);
       if (gameEl && gameEl.value !== state.game && [...gameEl.options].some((o) => o.value === state.game)) gameEl.value = state.game;
+      if (gameEl) {
+        gameEl.parentElement.querySelector("[data-kini]").textContent = gameEl.selectedOptions[0]?.text ?? "";
+        gameEl.parentElement.classList.toggle("ubah", gameEl.selectedIndex > 0);
+      }
       applyArchive();
     }
     function setMode(m) {
@@ -1229,7 +1143,10 @@ const L = {
       }
     }
     gameEl?.addEventListener("change", (e) => setGame(e.target.value));
-    sortEl?.addEventListener("change", (e) => { state.sort = e.target.value; state.page = 1; apply(); });
+    for (const b of urutBtns) b.addEventListener("click", () => {
+      for (const x of urutBtns) { const on = x === b; x.classList.toggle("on", on); x.setAttribute("aria-pressed", String(on)); }
+      state.sort = b.dataset.urut; state.page = 1; apply();
+    });
     for (const b of modeBtns) b.addEventListener("click", () => setMode(state.mode === b.dataset.mode && b.dataset.mode !== "all" ? "all" : b.dataset.mode));
     document.querySelector(".kp-side")?.addEventListener("click", (e) => {
       const b = e.target.closest("[data-game-btn]");
