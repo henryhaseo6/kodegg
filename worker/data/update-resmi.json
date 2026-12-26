@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T05:31:58.995Z",
+ "updatedAt": "2026-12-26T06:13:43.849Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -4005,6 +4005,23 @@
     "isi": {
      "id": "2x EXP, Skill EXP, dan Life Skill EXP aktif di semua server selama Christmas Sale. Tiga chest rain memberi pemain di dalam game 5 Fruit Chests, 25 Trait Rerolls, dan 5 Race Rerolls; bergabung terlambat hingga satu jam tetap dapat.",
      "en": "2x EXP, Skill EXP and Life Skill EXP run in every server during the Christmas Sale. Three chest rains give players in game 5 Fruit Chests, 25 Trait Rerolls and 5 Race Rerolls; joining up to an hour late still counts."
+    }
+   }
+  ],
+  "greenville": [
+   {
+    "id": "1586126490557955643",
+    "waktu": "2026-12-25T21:00:24.154Z",
+    "url": "https://www.roblox.com/events/7294560295754793617",
+    "jenis": "event",
+    "sampai": "2026-12-31",
+    "judul": {
+     "id": "Event Christmas: bantu Santa menyelamatkan Christmas",
+     "en": "Christmas event: help Santa save Christmas"
+    },
+    "isi": {
+     "id": "Santa membutuhkan bantuan pemain tahun ini, dengan tugas menyelamatkan Christmas.",
+     "en": "Santa needs players' help this year, with the task of saving Christmas."
     }
    }
   ],
@@ -9483,6 +9500,23 @@
     }
    }
   ],
+  "twisted": [
+   {
+    "id": "1586149255775877764",
+    "waktu": "2026-12-25T22:30:51.805Z",
+    "url": "https://www.roblox.com/events/4469644387195945561",
+    "jenis": "event",
+    "sampai": "2026-12-28",
+    "judul": {
+     "id": "HIGH RISK Weekend di semua server",
+     "en": "HIGH RISK Weekend across all servers"
+    },
+    "isi": {
+     "id": "Selama HIGH RISK Weekend, HIGH RISK berlaku di semua server.",
+     "en": "During HIGH RISK Weekend, HIGH RISK is in effect on all servers."
+    }
+   }
+  ],
   "typical-colors-2": [
    {
     "id": "1582532737792276077",
@@ -10123,7 +10157,27 @@
    }
   ]
  },
- "kodeNyasar": [],
+ "kodeNyasar": [
+  {
+   "id": "1586149255775877764",
+   "waktu": "2026-12-25T22:30:51.805Z",
+   "game": "twisted",
+   "platform": "roblox",
+   "server": "Twisted (event Roblox)",
+   "url": "https://www.roblox.com/events/4469644387195945561",
+   "situs": true,
+   "event": true,
+   "cuplikan": "HIGH RISK Weekend HIGH RISK in ALL servers Use promo code \"XMAS26\" for $15K!",
+   "kode": [],
+   "kandidat": [],
+   "ragu": [
+    {
+     "code": "XMAS26",
+     "alasan": "tertulis di event resmi gamenya di Roblox, belum ada di daftar kode kita"
+    }
+   ]
+  }
+ ],
  "dibaca": {
   "1583127284066554080": "e8bf8755812d",
   "1583278864787046412": "6049c514c1d8",
@@ -10143,8 +10197,6 @@
   "1583412687076073513": "31e37d7a5b94",
   "1583448072577486909": "63fec90f37fa",
   "1583461949327278215": "c0ddece71404",
-  "1583000179236282390": "c0d4d7797657",
-  "1583000178233970773": "550d351f60c2",
   "1583036090766598155": "b83cb431b790",
   "1583460541647691779": "5167cea7a6de",
   "1583313073329147970": "f05f90d5e0ac",
@@ -11507,7 +11559,7 @@
   "1586111394510655148": "12696c536964",
   "1585985272393894982": "51a1a2ec95c9",
   "1586126552553813576": "09441917b691",
-  "1586126490557955643": "f9cc8f8164b7",
+  "1586126490557955643": "3762aa6ecabd",
   "1586127717315996222": "51bd46e7ff90",
   "1586126483884468962": "f038585b26cd",
   "1586066188688876414": "77e87f797dbe",
@@ -11582,7 +11634,8 @@
   "1586247269890531432": "1a68c0dd285e",
   "1586249413544902686": "0b7e6c2b4b4e",
   "1586250521612918800": "2ea1fee1b308",
-  "1586253584490823886": "5a4eb338edba"
+  "1586253584490823886": "5a4eb338edba",
+  "1586149255775877764": "2e5e46d0a08b"
  },
  "ditahan": []
 }

@@ -1,92 +1,142 @@
 {
  "v": 1,
  "game": {
-  "roblox:bloxstrike": {
-   "nama": "BloxStrike",
-   "slug": "bloxstrike",
-   "pemain": 7237,
+  "roblox:azure-latch": {
+   "nama": "Azure Latch",
+   "slug": "azure-latch",
+   "pemain": 20246,
    "jenis": "baru",
-   "sejak": "2026-12-26T05:07:13.146Z",
+   "sejak": "2026-12-26T06:13:57.280Z",
    "kode": [
     {
-     "code": "CHRISTMAS2026",
+     "code": "LATCHMAS",
      "reward": null,
      "baru": true,
-     "s": "e882b134ec",
+     "s": "f7752b8aa5",
      "bukti": {
       "sumber": [
        "Roblox Den"
       ],
       "resmi": []
      }
-    }
-   ],
-   "titip": [
+    },
     {
-     "code": "CHRISTMAS2026",
-     "reward": "",
-     "denSejak": "2026-12-26T04:53:57.470Z",
-     "firstSeenAt": "2026-12-26T05:01:57.017Z",
-     "lemah": true,
-     "date": "2026-12-26T04:53:57.470Z"
-    }
-   ]
-  },
-  "roblox:survive-dr-doom": {
-   "nama": "Survive Dr Doom",
-   "slug": "survive-dr-doom",
-   "pemain": 3127,
-   "jenis": "baru",
-   "sejak": "2026-12-26T02:50:51.467Z",
-   "kode": [
-    {
-     "code": "12KLIKES",
-     "reward": "3 Lucky Spins",
-     "baru": true,
-     "resmi": true,
-     "s": "26367502da",
+     "code": "AARIN2",
+     "reward": "200 Candies",
+     "s": "634e97f953",
      "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "Survive Dr. Doom #codes",
-        "waktu": "2026-12-26T05:00:00.596Z",
-        "url": "https://discord.com/channels/1579728667465224235/1579749191628882000/1586247187703013491",
-        "teks": "🔑 ACTIVE CODES\n**`12KLIKES`** — 3 Lucky Spins\n*like goal: 12,000 likes, ends at 14,000 likes*\n\n**`11KLIKES`** — 3 Lucky Spins\n*like goal: 11,000 likes, ends at 13,000 likes*\n👍 Next like goal\n**13,000 likes** unlocks a new code. Like the game to get there!\nHow to redeem\nPress **CODES**…"
-       },
-       {
-        "asal": "Survive Dr. Doom #codes",
-        "waktu": "2026-12-26T02:30:09.359Z",
-        "url": "https://discord.com/channels/1579728667465224235/1579749191628882000/1586209475721826486",
-        "teks": "<@&1579747315252592731> 🎉 We hit **12,000 likes**! New code: **`12KLIKES`** — 3 Lucky Spins\n🔑 ACTIVE CODES\n**`GOODLUCK`** — 5 Lucky Spins\n*ends <t:1798261200:R>*\n\n**`12KLIKES`** — 3 Lucky Spins\n*like goal: 12,000 likes, ends at 14,000 likes*\n\n**`11KLIKES`** — 3 Lucky Spins\n*like goal: 11,000 likes, ends at 13,000 likes*\n👍 Next l…"
-       }
-      ]
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "200 Candies",
+      "resmi": []
      }
     },
     {
-     "code": "11KLIKES",
-     "reward": "3 Lucky Spins",
-     "baru": true,
-     "resmi": true,
-     "s": "df3ff2e44e",
-     "putusan": "ok"
+     "code": "SIKEE",
+     "reward": "300 Candies",
+     "s": "f03c3eb8ed",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "300 Candies",
+      "resmi": []
+     }
+    },
+    {
+     "code": "AARIN67",
+     "reward": "400 Candies",
+     "s": "b10dafe09f",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "400 Candies",
+      "resmi": []
+     }
+    },
+    {
+     "code": "WOOOPY",
+     "reward": "500 Candies",
+     "s": "9f61d7df7c",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "500 Candies",
+      "resmi": []
+     }
+    },
+    {
+     "code": "BambamBoom",
+     "reward": "2,000 Candies",
+     "s": "f326ac3898",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "2,000 Candies",
+      "resmi": []
+     }
+    },
+    {
+     "code": "10MOREMINS",
+     "reward": "Random MVP",
+     "s": "a34d00ee73",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "Random MVP",
+      "resmi": []
+     }
+    },
+    {
+     "code": "WOWZIE",
+     "reward": "1,000 Candies",
+     "s": "32df386612",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "1,000 Candies",
+      "resmi": []
+     }
+    },
+    {
+     "code": "AARIN1",
+     "reward": "100 Candies",
+     "s": "67212c7fa3",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "100 Candies",
+      "resmi": []
+     }
+    },
+    {
+     "code": "YOENJOYTHISCODE",
+     "reward": "Random MVP",
+     "s": "e433c1484e",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "Random MVP",
+      "resmi": []
+     }
     }
    ],
    "titip": [
     {
-     "code": "11KLIKES",
-     "reward": "3 Lucky Spins",
-     "denSejak": "2026-12-25T11:50:29.309Z",
-     "firstSeenAt": "2026-12-25T12:02:08.362Z",
-     "resmi": true,
-     "date": "2026-12-25T06:22:37.000Z"
-    },
-    {
-     "code": "12KLIKES",
-     "reward": "3 Lucky Spins",
-     "sejak": "2026-12-26T05:00:00.596Z",
-     "resmi": true,
-     "date": "2026-12-26T05:00:00.596Z"
+     "code": "LATCHMAS",
+     "reward": "",
+     "denSejak": "2026-12-24T10:54:55.703Z",
+     "firstSeenAt": "2026-12-26T06:01:55.071Z",
+     "lemah": true,
+     "date": "2026-12-24T10:54:55.703Z"
     }
    ]
   }
