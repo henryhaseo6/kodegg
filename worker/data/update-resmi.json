@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T18:41:52.091Z",
+ "updatedAt": "2026-12-26T19:07:12.218Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -2508,6 +2508,21 @@
   ],
   "clover-retribution": [
    {
+    "id": "1586458621985412642",
+    "waktu": "2026-12-26T19:00:10.457Z",
+    "url": "https://www.roblox.com/events/6318947783187497554",
+    "jenis": "event",
+    "sampai": "2027-01-25",
+    "judul": {
+     "id": "Christmas 2026 Update bawa The Gift Drive dan Yuletide Magic",
+     "en": "Christmas 2026 Update brings The Gift Drive and Yuletide Magic"
+    },
+    "isi": {
+     "id": "The Gift Drive, event Natal, berlangsung sampai 25 Januari. Update ini juga akan membawa Unhinged world boss, Housing, serta 2 class baru: Huntsman dan Diabolist.",
+     "en": "The Gift Drive, a Christmas event, runs until 25 January. The update will also bring an Unhinged world boss, Housing, and 2 new classes: Huntsman and Diabolist."
+    }
+   },
+   {
     "id": "1581785454293439810",
     "waktu": "2026-12-13T21:30:40.456Z",
     "url": "https://www.roblox.com/events/6397308704749912851",
@@ -4214,6 +4229,22 @@
     "isi": {
      "id": "Season 3 dibuka dengan event satu jam di Park yang dipimpin Captain Wyatt, berisi koin gratis dan boss fight melawan Baron Blank. Pemain bisa bekerja sama menggunakan kekuatan hero untuk mengalahkannya.",
      "en": "Season 3 opens with a one-hour event in the Park hosted by Captain Wyatt, with free coins and a boss fight against Baron Blank. Players can team up and use hero powers to take him down."
+    }
+   }
+  ],
+  "flashpoint-worlds-collide": [
+   {
+    "id": "1586458813303663946",
+    "waktu": "2026-12-26T19:00:56.071Z",
+    "url": "https://www.roblox.com/events/1612345480042381997",
+    "jenis": "update",
+    "judul": {
+     "id": "December Update 2: Captain Cold bossfight dan dread flash suit",
+     "en": "December Update 2: Captain Cold bossfight and dread flash suit"
+    },
+    "isi": {
+     "id": "Update ini akan memuat Captain Cold bossfight dan dread flash suit untuk mengalahkan black flash dalam adu lari 10 kali. Tanggalnya masih bisa berubah.",
+     "en": "The update will include a Captain Cold bossfight and a dread flash suit for outrunning black flash 10 times. Its date may still change."
     }
    }
   ],
@@ -8849,6 +8880,20 @@
   ],
   "steal-an-anime-pack": [
    {
+    "id": "1586457391392890884",
+    "waktu": "2026-12-26T18:54:26.633Z",
+    "url": "https://discord.com/channels/1563463451089571970/1563859607842193428/1586457179882393753",
+    "jenis": "update",
+    "judul": {
+     "id": "Quick Buff: Dragon Balls",
+     "en": "Quick Buff: Dragon Balls"
+    },
+    "isi": {
+     "id": "Drop rate Dragon Balls dinaikkan. Kamu perlu masuk ulang ke raid atau dungeon supaya perubahannya berlaku.",
+     "en": "Dragon Balls drop rates have been increased. You need to rejoin the raid or dungeon for the change to apply."
+    }
+   },
+   {
     "id": "1585615950336491641",
     "waktu": "2026-12-24T11:11:14.498Z",
     "url": "https://discord.com/channels/1563463451089571970/1563859607842193428/1585615835488321567",
@@ -12684,7 +12729,15 @@
   "1586447898248482991": "dd3883297e5d",
   "1586451265020371068": "a54aaa54e511",
   "1586451333328675013": "216dae67c3ad",
-  "1586453336725520498": "94df15fa98f9"
+  "1586453336725520498": "94df15fa98f9",
+  "1586458704147723268": "0a876fa6e50d",
+  "1586458699940227452": "bd13bc97b60c",
+  "1586458791833146424": "d00e0074551b",
+  "1586458808006845923": "9a325cb9ca39",
+  "1586458621985412642": "18f346795a9b",
+  "1586458813303663946": "12a473556221",
+  "1586457391392890884": "a781e5ccfb69",
+  "1586457328725524573": "195ab218e338"
  },
  "ditahan": []
 }

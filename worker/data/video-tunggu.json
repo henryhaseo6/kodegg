@@ -1,68 +1,6 @@
 {
  "v": 1,
  "game": {
-  "roblox:snipe-for-animals": {
-   "nama": "Snipe For Animals",
-   "slug": "snipe-for-animals",
-   "pemain": 150595,
-   "jenis": "baru",
-   "sejak": "2026-12-26T17:29:34.054Z",
-   "kode": [
-    {
-     "code": "GOLDENWEEK",
-     "reward": "2x Money for 5 min",
-     "baru": true,
-     "resmi": true,
-     "s": "c25ddc3e4d",
-     "putusan": "ok"
-    },
-    {
-     "code": "CANDYCANES",
-     "reward": "2x Training for 5 min",
-     "baru": true,
-     "resmi": true,
-     "s": "eab6dee53d",
-     "putusan": "ok"
-    },
-    {
-     "code": "GUNDRIP",
-     "reward": "2x Money for 5 minutes",
-     "resmi": true,
-     "s": "328e4472e5",
-     "putusan": "ok"
-    },
-    {
-     "code": "KING",
-     "reward": "2x Training for 5 minutes",
-     "resmi": true,
-     "s": "b5d5deb952",
-     "putusan": "ok"
-    },
-    {
-     "code": "R4NG3",
-     "reward": "2x Training for 5 minutes",
-     "resmi": true,
-     "s": "d3aef8d30c",
-     "putusan": "ok"
-    }
-   ],
-   "titip": [
-    {
-     "code": "CANDYCANES",
-     "reward": "2x Training for 5 min",
-     "sejak": "2026-12-26T17:17:56.196Z",
-     "resmi": true,
-     "date": "2026-12-26T17:17:56.196Z"
-    },
-    {
-     "code": "GOLDENWEEK",
-     "reward": "2x Money for 5 min",
-     "sejak": "2026-12-26T17:18:19.700Z",
-     "resmi": true,
-     "date": "2026-12-26T17:18:19.700Z"
-    }
-   ]
-  },
   "roblox:volleyballlegends": {
    "nama": "Volleyball Legends",
    "slug": "volleyball-legends",
@@ -1049,6 +987,260 @@
      "firstSeenAt": "2026-12-26T13:02:02.727Z",
      "fetchedAt": "2026-12-26T13:02:02.727Z",
      "lemah": true
+    }
+   ]
+  },
+  "roblox:survive-dr-doom": {
+   "nama": "Survive Dr Doom",
+   "slug": "survive-dr-doom",
+   "pemain": 3340,
+   "jenis": "baru",
+   "sejak": "2026-12-26T19:07:30.909Z",
+   "kode": [
+    {
+     "code": "ODINBROTHERS",
+     "reward": null,
+     "baru": true,
+     "resmi": true,
+     "s": "ef8072fa17",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "💀 SURVIVE DR. DOOM  💀\n\n🚨UPDATE 6 Added GOD OF STORIES, ALLFATHER, NEW SKIN CRATES, INCURSION, NEW MAP ASGARD, class reworks for ARCH SORCERER and OVERMIND, and Fixed Bugs\nCODES: ODINBROTHERS, UPDATE6-15MIN, YUKON100, 12KLIKES, 11KLIKES\n\n❗ NEW HEROES, SKINS & SCENARIOS COMING SOON ❗\n\n🎭 Become Dr. Doom – One player takes the throne and hunts the whole server.\n🏃 Survive the Round – Team up, fight back and last the full round, or take Doom down.\n📦…"
+       }
+      ]
+     }
+    },
+    {
+     "code": "UPDATE6-15MIN",
+     "reward": null,
+     "baru": true,
+     "resmi": true,
+     "s": "170847a74c",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "💀 SURVIVE DR. DOOM  💀\n\n🚨UPDATE 6 Added GOD OF STORIES, ALLFATHER, NEW SKIN CRATES, INCURSION, NEW MAP ASGARD, class reworks for ARCH SORCERER and OVERMIND, and Fixed Bugs\nCODES: ODINBROTHERS, UPDATE6-15MIN, YUKON100, 12KLIKES, 11KLIKES\n\n❗ NEW HEROES, SKINS & SCENARIOS COMING SOON ❗\n\n🎭 Become Dr. Doom – One player takes the throne and hunts the whole server.\n🏃 Survive the Round – Team up, fight back and last the full round, or take Doom down.\n📦 Open Chests –…"
+       }
+      ]
+     }
+    },
+    {
+     "code": "YUKON100",
+     "reward": null,
+     "baru": true,
+     "resmi": true,
+     "s": "7aac1b4b86",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "💀 SURVIVE DR. DOOM  💀\n\n🚨UPDATE 6 Added GOD OF STORIES, ALLFATHER, NEW SKIN CRATES, INCURSION, NEW MAP ASGARD, class reworks for ARCH SORCERER and OVERMIND, and Fixed Bugs\nCODES: ODINBROTHERS, UPDATE6-15MIN, YUKON100, 12KLIKES, 11KLIKES\n\n❗ NEW HEROES, SKINS & SCENARIOS COMING SOON ❗\n\n🎭 Become Dr. Doom – One player takes the throne and hunts the whole server.\n🏃 Survive the Round – Team up, fight back and last the full round, or take Doom down.\n📦 Open Chests – Grab gear…"
+       }
+      ]
+     }
+    },
+    {
+     "code": "12KLIKES",
+     "reward": "3 Lucky Spins",
+     "baru": true,
+     "resmi": true,
+     "s": "26367502da",
+     "putusan": "ok"
+    },
+    {
+     "code": "11KLIKES",
+     "reward": "3 Lucky Spins",
+     "baru": true,
+     "resmi": true,
+     "s": "df3ff2e44e",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "code": "12KLIKES",
+     "reward": "3 Lucky Spins",
+     "denSejak": "2026-12-26T13:50:37.951Z",
+     "firstSeenAt": "2026-12-26T14:02:10.982Z",
+     "resmi": true,
+     "date": "2026-12-26T02:30:09.359Z"
+    },
+    {
+     "code": "11KLIKES",
+     "reward": "3 Lucky Spins",
+     "denSejak": "2026-12-25T11:50:29.309Z",
+     "firstSeenAt": "2026-12-25T12:02:08.362Z",
+     "resmi": true,
+     "date": "2026-12-25T06:22:37.000Z"
+    },
+    {
+     "code": "ODINBROTHERS",
+     "reward": "",
+     "firstSeenAt": "2026-12-26T19:01:57.911Z",
+     "resmi": true,
+     "date": "2026-12-26T19:01:57.911Z"
+    },
+    {
+     "code": "UPDATE6-15MIN",
+     "reward": "",
+     "firstSeenAt": "2026-12-26T19:01:57.911Z",
+     "resmi": true,
+     "date": "2026-12-26T19:01:57.911Z"
+    },
+    {
+     "code": "YUKON100",
+     "reward": "",
+     "firstSeenAt": "2026-12-26T19:01:57.911Z",
+     "resmi": true,
+     "date": "2026-12-26T19:01:57.911Z"
+    }
+   ]
+  },
+  "roblox:jujutsu-civilization": {
+   "nama": "Jujutsu Civilization",
+   "slug": "jujutsu-civilization",
+   "pemain": 4828,
+   "jenis": "susulan",
+   "sejak": "2026-12-26T19:07:30.909Z",
+   "kode": [
+    {
+     "code": "LITTLEDELAY!",
+     "reward": null,
+     "s": "7c772c7614",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "resmi": []
+     }
+    },
+    {
+     "code": "BALANCING",
+     "reward": "Likely rewards: 10 Gene Rerolls, Gene Rolls and 5 Pick Rolls",
+     "s": "da43d9bea1",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "Likely rewards: 10 Gene Rerolls, Gene Rolls and 5 Pick Rolls",
+      "resmi": []
+     }
+    },
+    {
+     "code": "10KLIKES!",
+     "reward": "Likely rewards: 15 Gene Rerolls and 10 Pick Rerolls",
+     "s": "11d9683999",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "Likely rewards: 15 Gene Rerolls and 10 Pick Rerolls",
+      "resmi": []
+     }
+    },
+    {
+     "code": "SORRYFORDELAY!",
+     "reward": "Likely rewards: 15 Gene Rerolls and 10 Pick Rerolls",
+     "s": "40a8027f9e",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "Likely rewards: 15 Gene Rerolls and 10 Pick Rerolls",
+      "resmi": []
+     }
+    },
+    {
+     "code": "MERRYCHRISTMAS",
+     "reward": "Likely rewards: 75 Gene Rerolls",
+     "s": "70fdeb8dc9",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "Likely rewards: 75 Gene Rerolls",
+      "resmi": []
+     }
+    },
+    {
+     "code": "2000CCU!",
+     "reward": "Likely rewards: 20 Gene Rerolls and 10 Pick Rerolls",
+     "s": "8e6f52049e",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "Likely rewards: 20 Gene Rerolls and 10 Pick Rerolls",
+      "resmi": []
+     }
+    },
+    {
+     "code": "KENJAKU",
+     "reward": "Likely rewards: 25 Gene Rerolls and 10 Pick Rerolls",
+     "s": "9ff55532f9",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "Likely rewards: 25 Gene Rerolls and 10 Pick Rerolls",
+      "resmi": []
+     }
+    },
+    {
+     "code": "DomainsSoon",
+     "reward": "Likely rewards: 5 Gene Rerolls",
+     "s": "c8729ff497",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "Likely rewards: 5 Gene Rerolls",
+      "resmi": []
+     }
+    },
+    {
+     "code": "1KLIKES",
+     "reward": "Likely rewards: 5 Pick Rerolls",
+     "s": "8cc1a2f207",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "Likely rewards: 5 Pick Rerolls",
+      "resmi": []
+     }
+    }
+   ]
+  },
+  "roblox:penny-to-billionaire": {
+   "nama": "Penny to Billionaire",
+   "slug": "penny-to-billionaire",
+   "pemain": 2467,
+   "jenis": "susulan",
+   "sejak": "2026-12-26T19:07:30.909Z",
+   "kode": [
+    {
+     "code": "LAUNCH",
+     "reward": null,
+     "resmi": true,
+     "s": "3f7eb66343",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "resmi": [
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "…York and Monaco\n🚗 COLLECT supercars, private jets and mega yachts\n🎁 CLAIM a reward every day: day 7 is the big one\n👑 CLIMB the rich list and become the richest player in the world\n\nPlay on your phone like a real app, or on PC with a full dashboard.\n\nCodes: LAUNCH\n\nAll companies, brands and money in this game are made up.\n\nMade by KnD Games."
+       }
+      ]
+     }
     }
    ]
   }

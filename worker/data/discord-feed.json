@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T18:22:20.477Z",
+ "updatedAt": "2026-12-26T19:01:19.085Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -32,7 +32,7 @@
   "1583710403215630387": "1586335733654757480",
   "1583839939781599292": "1586306104546173042",
   "1584088213268594859": "1586386811641528366",
-  "1584114733475438642": "1586447898248482991",
+  "1584114733475438642": "1586457391392890884",
   "1584467313623699549": "1586294402022641778",
   "1584487925129805874": "1586253584490823886",
   "1584636479571886150": "1586434184677695650",
@@ -42,51 +42,6 @@
   "1586003492919709857": "1586218666427682869"
  },
  "pesan": [
-  {
-   "id": "1584587392176885762",
-   "waktu": "2026-12-21T15:04:34.505000+00:00",
-   "jenis": "follow",
-   "game": null,
-   "platform": null,
-   "server": "Towers of Fortune #📍│sub-announcements",
-   "kandidat": []
-  },
-  {
-   "id": "1584587442688753760",
-   "waktu": "2026-12-21T15:04:46.548000+00:00",
-   "jenis": "follow",
-   "game": null,
-   "platform": null,
-   "server": "Towers of Fortune #🗒│update-log",
-   "kandidat": []
-  },
-  {
-   "id": "1584587446144733309",
-   "waktu": "2026-12-21T15:04:47.372000+00:00",
-   "jenis": "follow",
-   "game": null,
-   "platform": null,
-   "server": "Towers of Fortune #⭐│codes",
-   "kandidat": []
-  },
-  {
-   "id": "1584589997997297799",
-   "waktu": "2026-12-21T15:14:55.781000+00:00",
-   "jenis": "follow",
-   "game": null,
-   "platform": null,
-   "server": "+1 Power Fruit Evolution #📢┊announcements",
-   "kandidat": []
-  },
-  {
-   "id": "1584590047242494065",
-   "waktu": "2026-12-21T15:15:07.522000+00:00",
-   "jenis": "follow",
-   "game": null,
-   "platform": null,
-   "server": "+1 Power Fruit Evolution #📢┊updates",
-   "kandidat": []
-  },
   {
    "id": "1584597441825611857",
    "waktu": "2026-12-21T15:43:45.135Z",
@@ -16008,6 +15963,81 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "dw, ohio mode and clock map will come back soon enough",
+   "ai": true
+  },
+  {
+   "id": "1586451265020371068",
+   "waktu": "2026-12-26T18:28:54.817Z",
+   "game": "toilet-tower-defense",
+   "platform": "roblox",
+   "server": "Toilet Tower Defense",
+   "url": "https://discord.com/channels/1130182472924147854/1130183204666626128/1586450754980286485",
+   "channelAsal": "Toilet Tower Defense #update-logs",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "and i didnt add the clock event because im planning to do a clock event 2 next month",
+   "ai": true
+  },
+  {
+   "id": "1586451333328675013",
+   "waktu": "2026-12-26T18:30:10.611Z",
+   "game": "operation-z-day",
+   "platform": "roblox",
+   "server": "jCaffie's Games",
+   "url": "https://discord.com/channels/741281919135907991/741281919320195127/1586451072883490819",
+   "channelAsal": "jCaffie's Games #announcements",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "@everyone # 🔧 HOTFIX IS LIVE! Rejoin to get it! ## 🕳️ THE DESCENT - **Take a break!** The next floor waits till you press CONTINUE - Leave and queue again: you get a different run ## ✅ FIXED - Squads never go over 4 players - FALLEN ANGEL's wings don't block your view anymore #",
+   "ai": true
+  },
+  {
+   "id": "1586453336725520498",
+   "waktu": "2026-12-26T18:34:33.600Z",
+   "game": "project-bikelife",
+   "platform": "roblox",
+   "server": "Project Bikelife",
+   "url": "https://discord.com/channels/1515766175471112323/1515766176171561050/1586452175939309729",
+   "channelAsal": "Project Bikelife #announcement",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "🏆 Competition winner: Best Christmas Game GFX Winner: <@1431128683355050087> / Its_UrBoiBobby Prize: 10,000 Robux + in-game feature https://apply.projectbikelife.com/competitions/1 Project Bikelife | Recruitment Explore opportunities within Project Bikelife. Discover open positi",
+   "ai": true
+  },
+  {
+   "id": "1586457328725524573",
+   "waktu": "2026-12-26T18:46:46.303Z",
+   "game": "project-bikelife",
+   "platform": "roblox",
+   "server": "Project Bikelife",
+   "url": "https://discord.com/channels/1515766175471112323/1515766176171561050/1586455249118564413",
+   "channelAsal": "Project Bikelife #announcement",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "Judging deadline extended for Best PBL Short / Clip: Dec 26, 2026 · 11:59 PM EST. https://apply.projectbikelife.com/competitions/2 Project Bikelife | Recruitment Explore opportunities within Project Bikelife. Discover open positions, submit applications, and track your progress.",
+   "ai": true
+  },
+  {
+   "id": "1586457391392890884",
+   "waktu": "2026-12-26T18:54:26.633Z",
+   "game": "steal-an-anime-pack",
+   "platform": "roblox",
+   "server": "Steal an Anime Pack",
+   "url": "https://discord.com/channels/1563463451089571970/1563859607842193428/1586457179882393753",
+   "channelAsal": null,
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "* 🐉 Quick Buff We've increased Dragon Balls drop rates Give it a few hours of farming and let us know what you think about the changes please: https://discord.com/channels/1563463451089571970/1563888760905666660 (You need to rejoin raid/dugeon)",
    "ai": true
   }
  ]
