@@ -1,6 +1,145 @@
 [
   {
     "platform": "ROBLOX",
+    "id": "survive-dr-doom",
+    "name": "Survive Dr Doom",
+    "displayName": "[UPD‼️] Survive Dr Doom",
+    "slug": "survive-dr-doom",
+    "players": 2741,
+    "redeemNote": {
+      "en": "Press CODES in the lobby and type a code in. You must be level 5 to redeem codes. Some codes need you to be in our Roblox group.",
+      "id": "Tekan CODES di lobby, lalu ketik kodenya. Kamu harus level 5 dulu untuk menukar kode. Sebagian kode mengharuskan kamu bergabung dengan grup Roblox-nya.",
+      "links": [
+        {
+          "label": "Highlands St",
+          "url": "https://www.roblox.com/communities/41864646"
+        }
+      ]
+    },
+    "alias": null,
+    "rank": 2741,
+    "newCodes": [
+      {
+        "code": "12KLIKES",
+        "reward": "3 Lucky Spins",
+        "denSejak": "2026-12-26T13:50:37.951Z",
+        "firstSeenAt": "2026-12-26T14:02:10.982Z",
+        "resmi": true,
+        "date": "2026-12-26T02:30:09.359Z"
+      },
+      {
+        "code": "13KLIKES",
+        "reward": "3 Lucky Spins",
+        "sejak": "2026-12-26T20:52:01.277Z",
+        "resmi": true,
+        "date": "2026-12-26T20:52:01.277Z"
+      },
+      {
+        "code": "ODINBROTHERS",
+        "reward": "$5,000 Cash + 2 Lucky Spins + 10 Class Spins + 1 Daily Spin",
+        "sejak": "2026-12-26T20:52:01.277Z",
+        "endsAt": "2027-01-02T19:00:00.000Z",
+        "resmi": true,
+        "date": "2026-12-26T19:01:57.911Z"
+      },
+      {
+        "code": "UPDATE6-15MIN",
+        "reward": "$5,000 Cash + 3 Lucky Spins + 15 Class Spins + 2 Daily Spins",
+        "sejak": "2026-12-26T20:52:01.277Z",
+        "endsAt": "2027-01-02T19:00:00.000Z",
+        "resmi": true,
+        "date": "2026-12-26T19:01:57.911Z"
+      },
+      {
+        "code": "YUKON100",
+        "reward": "5 Lucky Spins",
+        "sejak": "2026-12-26T20:52:01.277Z",
+        "endsAt": "2026-12-27T19:00:00.000Z",
+        "resmi": true,
+        "date": "2026-12-26T19:01:57.911Z"
+      }
+    ],
+    "activeCount": 5,
+    "fetchedAt": "2026-12-26T21:02:00.175Z",
+    "kodeResmi": [
+      "13KLIKES",
+      "ODINBROTHERS",
+      "UPDATE6-15MIN",
+      "YUKON100",
+      "12KLIKES"
+    ],
+    "allCodes": [
+      "12KLIKES",
+      "11KLIKES",
+      "GOODLUCK",
+      "13KLIKES",
+      "ODINBROTHERS",
+      "UPDATE6-15MIN",
+      "YUKON100"
+    ],
+    "displayCodes": [
+      {
+        "code": "13KLIKES",
+        "reward": "3 Lucky Spins",
+        "isNew": true
+      },
+      {
+        "code": "ODINBROTHERS",
+        "reward": "$5,000 Cash + 2 Lucky Spins + 10 Class Spins + 1 Daily Spin",
+        "isNew": true,
+        "endsAt": "2027-01-02T19:00:00.000Z"
+      },
+      {
+        "code": "UPDATE6-15MIN",
+        "reward": "$5,000 Cash + 3 Lucky Spins + 15 Class Spins + 2 Daily Spins",
+        "isNew": true,
+        "endsAt": "2027-01-02T19:00:00.000Z"
+      },
+      {
+        "code": "YUKON100",
+        "reward": "5 Lucky Spins",
+        "isNew": true,
+        "endsAt": "2026-12-27T19:00:00.000Z"
+      },
+      {
+        "code": "12KLIKES",
+        "reward": "3 Lucky Spins",
+        "isNew": true
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "13KLIKES",
+        "reward": "3 Lucky Spins",
+        "isNew": true
+      },
+      {
+        "code": "ODINBROTHERS",
+        "reward": "$5,000 Cash + 2 Lucky Spins + 10 Class Spins + 1 Daily Spin",
+        "isNew": true,
+        "endsAt": "2027-01-02T19:00:00.000Z"
+      },
+      {
+        "code": "UPDATE6-15MIN",
+        "reward": "$5,000 Cash + 3 Lucky Spins + 15 Class Spins + 2 Daily Spins",
+        "isNew": true,
+        "endsAt": "2027-01-02T19:00:00.000Z"
+      },
+      {
+        "code": "YUKON100",
+        "reward": "5 Lucky Spins",
+        "isNew": true,
+        "endsAt": "2026-12-27T19:00:00.000Z"
+      },
+      {
+        "code": "12KLIKES",
+        "reward": "3 Lucky Spins",
+        "isNew": true
+      }
+    ]
+  },
+  {
+    "platform": "ROBLOX",
     "id": "saber-simulator",
     "name": "Saber Simulator",
     "displayName": "[🎄] Saber Simulator",
@@ -138,6 +277,173 @@
       {
         "code": "BALLOON",
         "reward": "31 Shiny Charms, 31 Rainbow Charms and 31 Void Charms",
+        "isNew": false
+      }
+    ]
+  },
+  {
+    "platform": "ROBLOX",
+    "id": "anime-nexus-rng-x",
+    "name": "Anime Nexus RNG X",
+    "displayName": "[🗡️UPD 8] Anime Nexus RNG X : GATES",
+    "slug": "anime-nexus-rng-x",
+    "players": 1430,
+    "redeemNote": {
+      "en": "To use codes in Anime Nexus RNG X, you must join the An Sample anime Game Roblox Community.",
+      "links": [
+        {
+          "label": "An Sample anime Game Roblox Community",
+          "url": "https://www.roblox.com/share/g/860795869"
+        }
+      ],
+      "kind": "syarat"
+    },
+    "alias": null,
+    "rank": 1430,
+    "newCodes": [
+      {
+        "code": "SJWUPDATE",
+        "reward": "",
+        "firstSeenAt": "2026-12-26T21:02:00.175Z",
+        "resmi": true,
+        "date": "2026-12-26T21:02:00.175Z"
+      },
+      {
+        "code": "ARISE",
+        "reward": "",
+        "firstSeenAt": "2026-12-26T21:02:00.175Z",
+        "resmi": true,
+        "date": "2026-12-26T21:02:00.175Z"
+      },
+      {
+        "code": "SHADOWMONARCH",
+        "reward": "",
+        "firstSeenAt": "2026-12-26T21:02:00.175Z",
+        "resmi": true,
+        "date": "2026-12-26T21:02:00.175Z"
+      },
+      {
+        "code": "DOUBLEDUNGEON",
+        "reward": "",
+        "firstSeenAt": "2026-12-26T21:02:00.175Z",
+        "resmi": true,
+        "date": "2026-12-26T21:02:00.175Z"
+      }
+    ],
+    "activeCount": 13,
+    "fetchedAt": "2026-12-26T21:02:00.175Z",
+    "kodeResmi": [
+      "SJWUPDATE",
+      "ARISE",
+      "SHADOWMONARCH",
+      "DOUBLEDUNGEON"
+    ],
+    "allCodes": [
+      "XMASUPDATE",
+      "ULTRAINSTINCT",
+      "RINGOUT",
+      "SPIRITBOMB",
+      "DEMONLORD",
+      "GREATSAGE",
+      "TEMPESTUPDATE",
+      "LABYRINTH",
+      "100LIKES",
+      "SJWUPDATE",
+      "ARISE",
+      "SHADOWMONARCH",
+      "DOUBLEDUNGEON"
+    ],
+    "displayCodes": [
+      {
+        "code": "SJWUPDATE",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "ARISE",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "SHADOWMONARCH",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "DOUBLEDUNGEON",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "TEMPESTUPDATE",
+        "reward": "",
+        "isNew": false
+      },
+      {
+        "code": "XMASUPDATE",
+        "reward": "Tons of Rewards",
+        "isNew": false
+      },
+      {
+        "code": "ULTRAINSTINCT",
+        "reward": "Tons of Rewards",
+        "isNew": false
+      },
+      {
+        "code": "RINGOUT",
+        "reward": "Tons of Rewards",
+        "isNew": false
+      },
+      {
+        "code": "SPIRITBOMB",
+        "reward": "Tons of Rewards",
+        "isNew": false
+      },
+      {
+        "code": "DEMONLORD",
+        "reward": "",
+        "isNew": false
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "SJWUPDATE",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "ARISE",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "SHADOWMONARCH",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "DOUBLEDUNGEON",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "TEMPESTUPDATE",
+        "reward": "",
+        "isNew": false
+      },
+      {
+        "code": "XMASUPDATE",
+        "reward": "Tons of Rewards",
+        "isNew": false
+      },
+      {
+        "code": "ULTRAINSTINCT",
+        "reward": "Tons of Rewards",
+        "isNew": false
+      },
+      {
+        "code": "RINGOUT",
+        "reward": "Tons of Rewards",
         "isNew": false
       }
     ]
