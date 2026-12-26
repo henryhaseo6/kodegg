@@ -18,7 +18,6 @@ const DICT = {
     "nav.guides": "Panduan",
     "nav.news": "Update & Event",
 
-    "page.live": "LIVE · DIPERBARUI TIAP JAM",
     "page.title": "Semua kode redeem game mobile",
     "page.desc":
       "Kode aktif dikumpulkan tiap jam dari Discord resmi developer dan situs pencatat kode. Kode yang sudah mati tetap ada di arsip. Kode Roblox ada di halaman Roblox.",
@@ -154,7 +153,6 @@ const DICT = {
     "nav.guides": "Guides",
     "nav.news": "Updates & Events",
 
-    "page.live": "LIVE · UPDATED HOURLY",
     "page.title": "All mobile game redeem codes",
     "page.desc":
       "Active codes collected every hour from developers' official Discords and code trackers. Expired codes stay in the archive. Roblox codes have their own page.",

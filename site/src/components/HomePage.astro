@@ -11,6 +11,7 @@
 import AdSlot from "./AdSlot.astro";
 import BarisJalan from "./BarisJalan.astro";
 import Header from "./Header.astro";
+import KepalaHalaman from "./KepalaHalaman.astro";
 import Footer from "./Footer.astro";
 import CodeRow from "./CodeRow.astro";
 import KartuPanduan from "./KartuPanduan.astro";
@@ -95,17 +96,12 @@ const nMobileMore = Math.max(0, codes.counts.active - 8);
 <Header lang={lang} active={null} paths={langPaths("home")} />
 
 <main id="main" class="hp">
-  <section class="hp-hero">
-    <!-- Judul + deskripsi di baris sendiri selebar hero: memanjang ke samping
-         dulu, baru turun ke baris berikutnya kalau memang tidak muat. -->
-    <div class="hp-hero-top">
-      <h1>{id ? "Kode redeem, panduan & update game " : "Redeem codes, guides & updates for "}<span>{id ? "Roblox dan mobile." : "Roblox and mobile games."}</span></h1>
-      <p>
-        {id
+  <KepalaHalaman lang={lang} banner="beranda" ket={id
           ? "Kode yang dicek tiap jam, panduan, patch terbaru, dan kalender event di satu tempat. Kode dari Discord resmi developer biasanya tampil kurang dari 15 menit setelah diumumkan."
-          : "Codes checked every hour, guides, the latest patches, and an event calendar in one place. Codes from developers' official Discords usually show up within 15 minutes of being posted."}
-      </p>
-    </div>
+          : "Codes checked every hour, guides, the latest patches, and an event calendar in one place. Codes from developers' official Discords usually show up within 15 minutes of being posted."}>
+    <Fragment slot="judul">{id ? "Kode redeem, panduan & update game " : "Redeem codes, guides & updates for "}<span>{id ? "Roblox dan mobile." : "Roblox and mobile games."}</span></Fragment>
+  </KepalaHalaman>
+  <section class="hp-hero">
     <form class="hp-search" action={route("codes", lang)} method="get" role="search" data-cari>
       <span aria-hidden="true">›</span>
       <input name="q" type="search" autocomplete="off" placeholder={id ? "cari game atau kode…" : "search a game or code…"} aria-label={id ? "Cari kode atau game" : "Search codes or games"} />
@@ -277,16 +273,7 @@ const nMobileMore = Math.max(0, codes.counts.active - 8);
 
 <style is:global>
   .hp { font-family: var(--mono); }
-  .hp-hero { max-width: 1440px; margin: 0 auto; box-sizing: border-box; display: flex; flex-direction: column; gap: 16px; padding: 26px 20px 22px; border-bottom: 1px solid var(--line); }
-  .hp-hero-top { min-width: 0; display: flex; flex-direction: column; gap: 10px; }
-  .hp-hero h1 { margin: 0; font-family: "Space Grotesk", sans-serif; font-weight: 700; font-size: clamp(26px, 3.6vw, 40px); line-height: 1.1; letter-spacing: -0.02em; color: #fff; text-wrap: wrap; }
-  .hp-hero h1 span { color: var(--acc); }
-  /* Dari tablet ke atas ukurannya mengikuti lebar layar supaya tetap satu baris (±31px teks per
-     1px font pada Space Grotesk; 60px = padding hero + scrollbar). */
-  @media (min-width: 761px) {
-    .hp-hero h1 { font-size: clamp(22px, calc((100vw - 60px) / 31), 40px); }
-  }
-  .hp-hero p { margin: 0; font-family: "Satoshi", system-ui, sans-serif; font-size: 15px; line-height: 1.55; color: var(--muted); }
+  .hp-hero { max-width: 1440px; margin: 0 auto; box-sizing: border-box; display: flex; flex-direction: column; gap: 16px; padding: 18px 20px 22px; border-bottom: 1px solid var(--line); }
   .hp-search { display: flex; align-items: center; gap: 10px; height: 46px; padding: 0 4px 0 14px; background: var(--surface); border: 1px solid var(--line2); }
   .hp-search:focus-within { border-color: var(--acc); }
   .hp-search > span { color: var(--acc); font-size: 16px; }
@@ -440,7 +427,7 @@ const nMobileMore = Math.max(0, codes.counts.active - 8);
   }
   @media (max-width: 760px) {
     .hp-hero { padding: 16px 14px; gap: 12px; }
-    .hp-hero p { display: none; }
+    .hp .kh p { display: none; }
     .hp-stats a { padding: 8px 14px; }
     .hp-stats b { font-size: 18px; }
     .hp-stats span { font-size: 10px; letter-spacing: 0.04em; }
