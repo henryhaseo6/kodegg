@@ -1,6 +1,297 @@
 [
   {
     "platform": "ROBLOX",
+    "id": "stand-out",
+    "name": "STAND OUT",
+    "displayName": "[SBR] STAND OUT",
+    "slug": "stand-out",
+    "players": 44276,
+    "redeemNote": {
+      "en": "To use codes in STAND OUT, you must first join the Studio Umbra: Europa community.",
+      "links": [
+        {
+          "label": "Studio Umbra: Europa",
+          "url": "https://www.roblox.com/communities/35845070/Studio-Umbra-Europa#!/about"
+        }
+      ],
+      "kind": "syarat"
+    },
+    "alias": null,
+    "rank": 44276,
+    "newCodes": [
+      {
+        "code": "300KLIKESWOWREALEU",
+        "reward": "",
+        "denSejak": "2026-12-26T16:52:33.028Z",
+        "firstSeenAt": "2026-12-26T20:02:05.794Z",
+        "lemah": true,
+        "date": "2026-12-26T16:52:33.028Z"
+      }
+    ],
+    "activeCount": 2,
+    "fetchedAt": "2026-12-26T20:12:59.251Z",
+    "kodeResmi": [],
+    "allCodes": [
+      "300KLIKESWOWREALEU",
+      "THANKFULFORSTANDOUT"
+    ],
+    "displayCodes": [
+      {
+        "code": "300KLIKESWOWREALEU",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "THANKFULFORSTANDOUT",
+        "reward": "3 Mysterious Arrows, 500 Dalas, and 2x EXP (60 minutes)",
+        "isNew": false
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "300KLIKESWOWREALEU",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "THANKFULFORSTANDOUT",
+        "reward": "3 Mysterious Arrows, 500 Dalas, and 2x EXP (60 minutes)",
+        "isNew": false
+      }
+    ]
+  },
+  {
+    "platform": "ROBLOX",
+    "id": "half-punch",
+    "name": "Half Punch",
+    "displayName": "[WEAPONS] Half Punch",
+    "slug": "half-punch",
+    "players": 34948,
+    "redeemNote": null,
+    "alias": null,
+    "rank": 34948,
+    "newCodes": [
+      {
+        "code": "CHRISTMAS",
+        "reward": "1x Ultra Token",
+        "sejak": "2026-12-25T13:41:42.429Z",
+        "resmi": true,
+        "date": "2026-12-25T13:41:42.429Z",
+        "firstSeenAt": "2026-12-26T03:01:57.206Z",
+        "bulk": true
+      },
+      {
+        "code": "SECRETLAB",
+        "reward": "1x Ultra Token",
+        "sejak": "2026-12-26T20:02:02.639Z",
+        "resmi": true,
+        "date": "2026-12-26T20:02:02.639Z"
+      }
+    ],
+    "activeCount": 4,
+    "fetchedAt": "2026-12-26T20:12:59.251Z",
+    "kodeResmi": [
+      "SECRETLAB",
+      "CHRISTMAS",
+      "GWENISTHEGOAT",
+      "100MVISITS"
+    ],
+    "allCodes": [
+      "100MVISITS",
+      "GWENISTHEGOAT",
+      "CHRISTMAS",
+      "SECRETLAB"
+    ],
+    "displayCodes": [
+      {
+        "code": "SECRETLAB",
+        "reward": "1x Ultra Token",
+        "isNew": true
+      },
+      {
+        "code": "CHRISTMAS",
+        "reward": "1x Ultra Token",
+        "isNew": true
+      },
+      {
+        "code": "GWENISTHEGOAT",
+        "reward": "1x Ultra Token",
+        "isNew": false
+      },
+      {
+        "code": "100MVISITS",
+        "reward": "Double Earned Tokens x3",
+        "isNew": false
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "SECRETLAB",
+        "reward": "1x Ultra Token",
+        "isNew": true
+      },
+      {
+        "code": "CHRISTMAS",
+        "reward": "1x Ultra Token",
+        "isNew": true
+      },
+      {
+        "code": "GWENISTHEGOAT",
+        "reward": "1x Ultra Token",
+        "isNew": false
+      },
+      {
+        "code": "100MVISITS",
+        "reward": "Double Earned Tokens x3",
+        "isNew": false
+      }
+    ]
+  },
+  {
+    "platform": "ROBLOX",
+    "id": "saber-simulator",
+    "name": "Saber Simulator",
+    "displayName": "[🎄] Saber Simulator",
+    "slug": "saber-simulator",
+    "players": 1843,
+    "redeemNote": null,
+    "alias": null,
+    "rank": 1843,
+    "newCodes": [
+      {
+        "code": "HAPPYHOLIDAYS26",
+        "reward": "",
+        "firstSeenAt": "2026-12-26T20:02:05.794Z",
+        "resmi": true,
+        "date": "2026-12-26T20:02:05.794Z"
+      }
+    ],
+    "activeCount": 22,
+    "fetchedAt": "2026-12-26T20:12:59.251Z",
+    "kodeResmi": [
+      "HAPPYHOLIDAYS26"
+    ],
+    "allCodes": [
+      "DASHINGSNOW",
+      "HOLIDAY26",
+      "BLACKFRIDAY26",
+      "TURKEYTURKEY",
+      "FRIDAYTHE13TH",
+      "LEAVESSS",
+      "BALLOON",
+      "HAUNTEDHOUSE31",
+      "JACKOLANTERN",
+      "HALLOWEEN26",
+      "SPOOKYSZN",
+      "FALL26",
+      "RAIN",
+      "600M",
+      "NEWYEAR26",
+      "FIREWORKS",
+      "SUNNY",
+      "MASTER3395",
+      "ASTRO",
+      "ZARCO",
+      "JS",
+      "HAPPYHOLIDAYS26"
+    ],
+    "displayCodes": [
+      {
+        "code": "HAPPYHOLIDAYS26",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "DASHINGSNOW",
+        "reward": "",
+        "isNew": false
+      },
+      {
+        "code": "HOLIDAY26",
+        "reward": "",
+        "isNew": false
+      },
+      {
+        "code": "BLACKFRIDAY26",
+        "reward": "",
+        "isNew": false
+      },
+      {
+        "code": "TURKEYTURKEY",
+        "reward": "20 Void Charms, 40 Shiny Charms and 30 Rainbow Charms",
+        "isNew": false
+      },
+      {
+        "code": "FRIDAYTHE13TH",
+        "reward": "35 Void Charms",
+        "isNew": false
+      },
+      {
+        "code": "LEAVESSS",
+        "reward": "26 Void Charms, 26 Shiny Charms and 26 Rainbow Charms",
+        "isNew": false
+      },
+      {
+        "code": "BALLOON",
+        "reward": "31 Shiny Charms, 31 Rainbow Charms and 31 Void Charms",
+        "isNew": false
+      },
+      {
+        "code": "HAUNTEDHOUSE31",
+        "reward": "31 Shiny, Rainbow, and Void Charms",
+        "isNew": false
+      },
+      {
+        "code": "JACKOLANTERN",
+        "reward": "31x Void Charms, 31x Shiny Charms, and 31x Rainbow Charms",
+        "isNew": false
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "HAPPYHOLIDAYS26",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "DASHINGSNOW",
+        "reward": "",
+        "isNew": false
+      },
+      {
+        "code": "HOLIDAY26",
+        "reward": "",
+        "isNew": false
+      },
+      {
+        "code": "BLACKFRIDAY26",
+        "reward": "",
+        "isNew": false
+      },
+      {
+        "code": "TURKEYTURKEY",
+        "reward": "20 Void Charms, 40 Shiny Charms and 30 Rainbow Charms",
+        "isNew": false
+      },
+      {
+        "code": "FRIDAYTHE13TH",
+        "reward": "35 Void Charms",
+        "isNew": false
+      },
+      {
+        "code": "LEAVESSS",
+        "reward": "26 Void Charms, 26 Shiny Charms and 26 Rainbow Charms",
+        "isNew": false
+      },
+      {
+        "code": "BALLOON",
+        "reward": "31 Shiny Charms, 31 Rainbow Charms and 31 Void Charms",
+        "isNew": false
+      }
+    ]
+  },
+  {
+    "platform": "ROBLOX",
     "id": "anime-fighters-simulator",
     "name": "Anime Fighters",
     "displayName": "[🛡️CLANS❄️] Anime Fighters",
