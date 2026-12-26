@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T04:41:45.773Z",
+ "updatedAt": "2026-12-26T04:51:39.839Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -1622,43 +1622,6 @@
    }
   ],
   "bloxfruits": [
-   {
-    "id": "1586210968512364637",
-    "waktu": "2026-12-25T21:35:05.929Z",
-    "url": "https://discord.com/channels/586704051148816385/586709988978851841/1586135222154432554",
-    "jenis": "update",
-    "sampai": "2027-01-04",
-    "judul": {
-     "id": "Patch Natal, performa, dan balance",
-     "en": "Christmas, performance and balance patch"
-    },
-    "isi": {
-     "id": "Hadiah gratis Natal kini berlangsung sampai 4 Januari, Far View mati secara default, dan M1 Awakened Dark jadi sekitar 35% lebih cepat.",
-     "en": "Free Christmas gifts now last until January 4, Far View is off by default, and Awakened Dark M1s are about 35% faster."
-    },
-    "rincian": {
-     "id": [
-      "Christmas Event: hadiah gratis sampai 4 Januari, tiap jam sampai 27 Desember, tiap 2 jam sampai 30 Desember, lalu tiap 4 jam",
-      "Performance: memory lebih hemat, file game lebih kecil, sea foam di PC jauh lebih ringan, dan lag dari skill dungeon boss berkurang",
-      "Far View: mati secara default, bisa dinyalakan lagi di Settings, di bawah Fast Mode",
-      "Balance: M1 Awakened Dark sekitar 35% lebih cepat dengan damage per hit yang sama, North Dragon lebih cepat melaju saat terbang datar atau menanjak",
-      "Dungeon: semua orang di dungeon island menjadi sekutu selama berada di sana",
-      "Shards dan Fruit Notifier: Shards hanya untuk buah dengan upgrade yang memakai shards, Fruit Notifier hanya memberi tahu pemain yang ada di server saat buah muncul",
-      "Relic Polisher: dihapus dari Sea 1 dan Sea 2, relic bisa dipoles atau diubah jadi Dust dari inventory",
-      "Bug fix: race trial, dungeon, ability upgrade, buah, boat, mobile, dan lainnya diperbaiki"
-     ],
-     "en": [
-      "Christmas Event: free gifts until January 4, every hour until December 27, every 2 hours until December 30, then every 4 hours",
-      "Performance: lower memory usage, smaller game files, much lighter sea foam on PC, and less lag from dungeon boss skills",
-      "Far View: off by default, can be turned back on in Settings, under Fast Mode",
-      "Balancing: Awakened Dark M1s are about 35% faster with the same damage per hit, and North Dragon gets up to speed faster when flying level or climbing",
-      "Dungeons: everyone on a dungeon island is allied while they're on it",
-      "Shards and Fruit Notifier: Shards only go to fruits with an upgrade that costs shards, and Fruit Notifier only alerts players who were in the server when the fruit spawned",
-      "Relic Polisher: removed from Sea 1 and Sea 2, relics can be polished or turned into Dust from your inventory",
-      "Bug fixes: race trials, dungeons, ability upgrades, fruits, boats, mobile and more"
-     ]
-    }
-   },
    {
     "id": "1585884936786483665",
     "waktu": "2026-12-25T05:00:33.247Z",
@@ -11569,7 +11532,8 @@
   "1586176873300589712": "778a8fa64171",
   "1586232318598352490": "8b6d4036b4c0",
   "1586233582152720385": "cf0cf7c2eeb3",
-  "1586242058958540933": "05766b3b23e4"
+  "1586242058958540933": "05766b3b23e4",
+  "1586243947041398857": "d4b84d7c3b74"
  },
  "ditahan": []
 }
