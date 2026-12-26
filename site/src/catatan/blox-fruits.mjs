@@ -5,6 +5,7 @@
 //
 // Angka balance = Balance Patch 001 (blog 6 Agu 2026, rilis 7 Agu). Developer menulis balance masih akan berubah, dan Dark, Flame, Ice,
 // serta Light dirombak di Update 31 (24 Des 2026). Catatan Update 31 di #game-updates tak memuat angka balance.
+// Patch "NEW SERVERS" (buah gratis sampai 4 Januari, Fruit Shards, dungeon, Relics) = #game-updates, 25 Des 2026 21.35 UTC (26 Des WIB).
 // Event Natal = catatan Update 31, ditambah Bulletin #028 untuk yang tak disebut di sana.
 // Sengaja TIDAK ditulis: harga Robux, Chromatic Gacha Box dan fruit box berbayar, nilai trading (developer bilang tak ada situs nilai
 // resmi), lomba dan pemenangnya, lowongan QA, video kreator di #youtube-content, dan cerita fiksi di Bulletin.
@@ -27,16 +28,16 @@ export default {
   },
   gambarMilik: "Gamer Robot Inc",
   gambarAsal: t("dari halaman dan event resminya di Roblox", "comes from its official Roblox page and events"),
-  diperbarui: "2026-12-24T17:05:00Z",
+  diperbarui: "2026-12-26T03:24:00Z",
   ringkas: t(
     "Blox Fruits adalah game aksi RPG di Roblox dari Gamer Robot Inc. Kamu jadi ahli pedang atau pemakai Blox Fruit, menaikkan level dengan melawan musuh dan bos, lalu berlayar mencari pulau dan rahasia. Gamenya ada sejak Januari 2019 dan sudah dikunjungi lebih dari 66 miliar kali.",
     "Blox Fruits is an action RPG on Roblox by Gamer Robot Inc. You play as a swordsman or a Blox Fruit user, level up by fighting enemies and bosses, and sail out to find islands and secrets. It has been around since January 2019 and has passed 66 billion visits.",
   ),
   mendatang: [
     {
-      sampai: "2026-12-27T03:00:00Z",
-      id: ["Buah gratis tiap jam saat Natal", "Mulai 25 Desember pukul 12.00 WIB sampai 27 Desember pukul 10.00 WIB, kado raksasa di Christmas Island memberi satu buah gratis tiap jam ke semua yang berdiri di sana. Ketuk ikon kompas untuk teleport ke North Pole."],
-      en: ["A free fruit every hour for Christmas", "From 25 December, 05:00 UTC until 27 December, 03:00 UTC a giant present on Christmas Island gives everyone standing there one free fruit every hour. Tap the compass to teleport to the North Pole."],
+      sampai: "2027-01-04T05:00:00Z",
+      id: ["Buah gratis di Christmas Island sampai 4 Januari", "Kado raksasa memberi satu buah gratis ke semua yang berdiri di sana: tiap jam sampai 27 Desember, tiap 2 jam sampai 30 Desember, lalu tiap 4 jam. Ketuk ikon kompas untuk teleport ke North Pole."],
+      en: ["Free fruit on Christmas Island until 4 January", "A giant present gives everyone standing there one free fruit: every hour until 27 December, every 2 hours until 30 December, then every 4 hours. Tap the compass to teleport to the North Pole."],
     },
     {
       sampai: "2027-01-04T05:00:00Z",
@@ -233,7 +234,7 @@ export default {
   angka: [
     {
       judul: t("Event Natal 2026", "Christmas event 2026"),
-      ket: t("Dari catatan Update 31, 24 Desember. Kotak hadiah, toko candy, dan candy dari pengantaran berasal dari blog resmi 16 Desember.", "From the Update 31 notes of 24 December. Gift boxes, the candy shop and candy for deliveries come from the official blog of 16 December."),
+      ket: t("Dari catatan Update 31, 24 Desember. Kotak hadiah, toko candy, dan candy dari pengantaran berasal dari blog resmi 16 Desember, dan jadwal buah gratis dari patch Hari Natal.", "From the Update 31 notes of 24 December. Gift boxes, the candy shop and candy for deliveries come from the official blog of 16 December, and the free fruit schedule from the Christmas Day patch."),
       baris: [
         { nama: "Delivery", id: "Turun lewat cerobong di Christmas Island untuk mengantar hadiah, paling banyak 8 tiap jam. Stoknya terisi lagi tiap jam, di tanda 00:30. Menurut blog resmi, tiap pengantaran memberi candy.", en: "Go down the chimneys on Christmas Island to deliver gifts, up to 8 an hour. They restock at the 00:30 mark of each hour. The official blog says every delivery earns candy." },
         { nama: "Krampus", id: "Bos Natal baru yang dipanggil di Christmas Island. Mengalahkannya memberi candy dan Secret Rewards.", en: "A new Christmas boss you summon at Christmas Island. Defeating it gives candy and Secret Rewards." },
@@ -241,20 +242,21 @@ export default {
         { nama: t("Buah ber-skin", "Skinned fruits"), id: "Frostbound Dragon (North), Ravenous Venom, Snow Leopard Tiger, Daydream Portal, Sundown Dark, Moonstone Ice, Requiem Eagle, dan Bluesteel Rocket.", en: "Frostbound Dragon (North), Ravenous Venom, Snow Leopard Tiger, Daydream Portal, Sundown Dark, Moonstone Ice, Requiem Eagle and Bluesteel Rocket." },
         { nama: t("Toko candy", "Candy shop"), id: "Candy juga bisa ditukar dengan aksesori dan sleigh yang kembali.", en: "Candy also buys returning accessories and sleighs." },
         { nama: t("Kotak hadiah", "Gift boxes"), id: "Tersebar di berbagai pulau. Isinya hiasan untuk pohon Natal, tapi kadang juga musuh.", en: "Spread across the islands. They hold decorations for the big tree, but sometimes enemies too." },
-        { nama: t("Buah gratis", "Free fruit"), id: "Dari 25 sampai 27 Desember, satu buah tiap jam dari kado raksasa di Christmas Island. Kamu harus berdiri di sana saat dibagikan.", en: "From 25 to 27 December, one fruit every hour from the giant present on Christmas Island. You have to be standing there when it is handed out." },
+        { nama: t("Buah gratis", "Free fruit"), id: "Dari kado raksasa di Christmas Island, sampai 4 Januari: tiap jam sampai 27 Desember, tiap 2 jam sampai 30 Desember, lalu tiap 4 jam. Kamu harus berdiri di sana saat dibagikan.", en: "From the giant present on Christmas Island, until 4 January: every hour until 27 December, every 2 hours until 30 December, then every 4 hours. You have to be standing there when it is handed out." },
       ],
     },
     {
       judul: t("Yang baru di Update 31", "What is new in Update 31"),
-      ket: t("Dari catatan update resmi, 24 Desember 2026.", "From the official update notes, 24 December 2026."),
+      ket: t("Dari catatan update resmi 24 Desember 2026 dan patch Hari Natal.", "From the official update notes of 24 December 2026 and the Christmas Day patch."),
       baris: [
         { nama: "Venom", id: "M1 dan skill baru. Hydra Form berkepala tiga langsung tersedia, sedangkan Crawler Form yang cepat dibuka dengan Fruit Shards di menu Hidden Abilities.", en: "New M1s and skills. The three-headed Hydra Form comes by default, while the fast Crawler Form is unlocked with Fruit Shards in the Hidden Abilities menu." },
         { nama: "Dragon (North)", id: "Tubuh lebih besar dan serangan masif. Permanent Dragon tetap memberi East dan West, tapi North dibuka terpisah dengan Fruit Shards.", en: "A larger body and massive attacks. Permanent Dragon still grants East and West, but North is unlocked separately with Fruit Shards." },
-        { nama: "Fruit Shards", id: "Jatuh dari Sea Events dan otomatis masuk ke buah yang sedang kamu pakai. Gunanya membuka form dan kemampuan baru.", en: "They drop from Sea Events and are automatically absorbed into the fruit you have equipped. Use them to unlock forms and new abilities." },
+        { nama: "Fruit Shards", id: "Jatuh dari Sea Events dan otomatis masuk ke buah yang sedang kamu pakai. Sejak patch Hari Natal, hanya buah yang punya upgrade berbiaya shards yang menerimanya. Gunanya membuka form dan kemampuan baru.", en: "They drop from Sea Events and are automatically absorbed into the fruit you have equipped. Since the Christmas Day patch they only go to fruits with an upgrade that costs shards. Use them to unlock forms and new abilities." },
         { nama: "Hidden Abilities", id: "Yang baru ada untuk Venom, Dragon, Flame, Ice, Dark, Light, Eagle, dan Pain.", en: "New ones for Venom, Dragon, Flame, Ice, Dark, Light, Eagle and Pain." },
         { nama: "Lairs", id: "Pulau dengan tantangan PvE berwaktu. Kalahkan musuh untuk kunci, lalu lawan bos terakhirnya. Hadiahnya termasuk Relics dan Fruit Shards. Makin cepat selesai, makin tinggi rank dan makin bagus hadiahnya.", en: "Islands with timed PvE challenges. Defeat enemies for keys, then fight the final boss. Rewards include Relics and Fruit Shards. Faster runs earn a higher rank and better rewards." },
-        { nama: "Relics", id: "Equipment baru yang memberi bonus stat, dengan 12 set. Memakai 2 atau 4 bagian dari set yang sama membuka bonus set.", en: "New equipment that gives stat bonuses, with 12 sets. Wearing 2 or 4 pieces of the same set unlocks a set bonus." },
+        { nama: "Relics", id: "Equipment baru yang memberi bonus stat, dengan 12 set. Memakai 2 atau 4 bagian dari set yang sama membuka bonus set. Relic Polisher sudah tidak ada di Sea 1 dan Sea 2: poles relic atau ubah jadi Dust langsung dari inventory.", en: "New equipment that gives stat bonuses, with 12 sets. Wearing 2 or 4 pieces of the same set unlocks a set bonus. The Relic Polisher is gone from Sea 1 and Sea 2: polish relics or turn them into Dust from your inventory." },
         { nama: "Chef", id: "Subclass baru yang dipelajari di bagian belakang Tiki Outpost. Kumpulkan bahan dan masak 7 hidangan yang memberi bonus PvE.", en: "A new subclass, learned at the back of Tiki Outpost. Forage ingredients and cook 7 dishes that give PvE bonuses." },
+        { nama: "Fruit Notifier", id: "Sejak patch Hari Natal hanya memberi tahu pemain yang sudah ada di server saat buahnya muncul.", en: "Since the Christmas Day patch it only alerts players who were in the server when the fruit spawned." },
         { nama: "Third Sea", id: "Pulau acak muncul saat berlayar, dengan chest terkubur dan bahan masakan. HUD kini punya kompas dan peta baru.", en: "Random islands appear while you sail, with buried chests and cooking ingredients. The HUD has a new compass and map." },
       ],
     },
@@ -287,6 +289,7 @@ export default {
       baris: [
         { nama: t("Cara masuk", "How to enter"), id: "Bicara dengan Lucian di Sea 2 atau Sea 3, atau pakai Realm Teleporter di Server Browser.", en: "Talk to Lucian in Sea 2 or Sea 3, or use the Realm Teleporter in the Server Browser." },
         { nama: "Stats", id: "Stat poinmu tidak berpengaruh. Semua pemain mulai dengan jumlah yang sama di tiap run.", en: "Your stat points do not matter. Everyone starts each run with the same amount." },
+        { nama: t("Sekutu", "Allies"), id: "Sejak patch Hari Natal 2026, semua orang di dungeon island jadi sekutu selama berada di sana.", en: "Since the Christmas Day 2026 patch, everyone on a dungeon island is allied while they are on it." },
         { nama: "Power-up", id: "Kartu acak yang kembali kosong di setiap run.", en: "Random cards that reset every run." },
         { nama: t("Tingkat kesulitan", "Difficulty"), id: "Normal, Hard, dan Challenge. Challenge bisa memberi sampai 3 trinket.", en: "Normal, Hard and Challenge. Challenge can drop up to 3 trinkets." },
         { nama: "Trinket Expert", id: "Membeli dan menggabungkan (fuse) trinket supaya lebih kuat.", en: "Buy trinkets, or fuse them together to make them stronger." },
@@ -344,8 +347,8 @@ export default {
       en: ["My mutated Kitsune vanished after storing it. Where is it?", "It is almost certainly still there. Fruit skins and mutations are stored below the Common fruits, so scroll down past Rocket in your inventory."],
     },
     {
-      id: ["Game terasa berat. Apa yang bisa dicoba?", "Nyalakan Fast Mode. Sejak 18 Desember, mode ini juga mengurangi efek partikel secara otomatis, sehingga pertarungan lebih lancar di perangkat lemah."],
-      en: ["The game runs slowly. What can I try?", "Turn on Fast Mode. Since 18 December it also scales particle effects down automatically, so fights run smoother on weaker devices."],
+      id: ["Game terasa berat. Apa yang bisa dicoba?", "Nyalakan Fast Mode. Sejak 18 Desember, mode ini juga mengurangi efek partikel secara otomatis, sehingga pertarungan lebih lancar di perangkat lemah. Far View juga memengaruhi performa: sejak 26 Desember setelan ini mati secara default, dan bisa dinyalakan lagi di Settings, di bawah Fast Mode."],
+      en: ["The game runs slowly. What can I try?", "Turn on Fast Mode. Since 18 December it also scales particle effects down automatically, so fights run smoother on weaker devices. Far View affects performance too: since 25 December it is off by default, and you can turn it back on in Settings, under Fast Mode."],
     },
     {
       id: ["Apa yang didapat dari bermain bersama teman?", "Friendship XP Boost memberi 15% EXP tambahan untuk tiap teman di server, sampai 45%. Bonus ini terakhir disebut saat event Valentine 2026."],
