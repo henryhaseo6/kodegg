@@ -28,7 +28,7 @@ export default {
   },
   gambarMilik: "Highlands St",
   gambarAsal: t("dari halaman dan event resminya di Roblox", "comes from its official Roblox page and events"),
-  diperbarui: "2026-12-26T19:25:00Z",
+  diperbarui: "2026-12-26T21:22:00Z",
   ringkas: t(
     "Survive Dr Doom adalah game bertahan hidup di Roblox dari Highlands St. Tiap ronde satu pemain menjadi Dr. Doom, dan yang lain harus bertahan sampai waktunya habis dengan class pahlawan dari spin. Gamenya dibuat 6 November 2026 dan sudah dikunjungi lebih dari 2,7 juta kali. Kodenya memberi Lucky Spin.",
     "Survive Dr Doom is a Roblox survival game by Highlands St. Each round one player becomes Dr. Doom and everyone else has to last until the timer runs out, using hero classes from spins. It was created on 6 November 2026 and has passed 2.7 million visits. Its codes give Lucky Spins.",
@@ -54,8 +54,8 @@ export default {
     { kode: "ODINBROTHERS", id: "ODIN dan BROTHERS disambung tanpa spasi", en: "ODIN and BROTHERS joined with no space" },
     { kode: "UPDATE6-15MIN", id: "UPDATE6, tanda hubung, lalu 15MIN, tanpa spasi", en: "UPDATE6, a hyphen, then 15MIN, with no spaces" },
     { kode: "YUKON100", id: "YUKON lalu angka 100, tanpa spasi", en: "YUKON then the number 100, with no space" },
+    { kode: "13KLIKES", id: "angka 13, huruf K, lalu LIKES tanpa spasi", en: "the number 13, the letter K, then LIKES with no space" },
     { kode: "12KLIKES", id: "angka 12, huruf K, lalu LIKES tanpa spasi", en: "the number 12, the letter K, then LIKES with no space" },
-    { kode: "11KLIKES", id: "angka 11, huruf K, lalu LIKES tanpa spasi", en: "the number 11, the letter K, then LIKES with no space" },
   ],
   ditolak: t(
     "Kode like di game ini cepat mati: tiap kode berakhir begitu like-nya bertambah 2.000 dari angka di namanya. Sejak Update 6 kamu harus player level 5 dulu untuk menukar kode. UPDATE6-15MIN juga meminta kamu bertahan 15 menit di satu server, dan sebagian kode mengharuskan kamu bergabung dengan grup Roblox-nya.",
@@ -193,8 +193,8 @@ export default {
   lain: [
     {
       soal: "kode",
-      id: ["Kapan kode like berikutnya keluar?", "Developer mengeluarkan kode baru tiap target like tercapai, dan target berikutnya per 26 Desember adalah 13.000 like. Papan kode resminya menulis batas tiap kode: 11KLIKES berakhir di 13.000 like dan 12KLIKES di 14.000 like. Kami membaca jumlah like-nya tiap jam dan mengarsipkan kode yang sudah lewat batas."],
-      en: ["When does the next like code arrive?", "The developer releases a new code at every like goal, and as of 26 December the next goal is 13,000 likes. The official code board lists when each one ends: 11KLIKES at 13,000 likes and 12KLIKES at 14,000 likes. We read the like count every hour and archive codes that are past their limit."],
+      id: ["Kapan kode like berikutnya keluar?", "Developer mengeluarkan kode baru tiap target like tercapai, dan target berikutnya per 27 Desember adalah 14.000 like. Papan kode resminya menulis batas tiap kode: 12KLIKES berakhir di 14.000 like dan 13KLIKES di 15.000 like. Kami membaca jumlah like-nya tiap jam dan mengarsipkan kode yang sudah lewat batas."],
+      en: ["When does the next like code arrive?", "The developer releases a new code at every like goal, and as of 26 December the next goal is 14,000 likes. The official code board lists when each one ends: 12KLIKES at 14,000 likes and 13KLIKES at 15,000 likes. We read the like count every hour and archive codes that are past their limit."],
     },
     {
       id: ["Solstice hilang? Cek inventory class terbatas", "Developer menulis bahwa Solstice masuk ke Limited Classes, bukan ke daftar class biasa. Buka CLASSES di lobby, lalu tekan Limited Classes. Class terbatas tidak memakan slot biasa dan menjadi milikmu selamanya."],
@@ -212,6 +212,9 @@ export default {
     en: ["Summarised from the announcements on the", "official Survive Dr. Doom Discord"],
   },
   update: [
+    { waktu: "2026-12-26T20:52:00Z", kode: ["13KLIKES"], url: "https://discord.com/channels/1579728667465224235/1579749191628882000/1586486769203937462",
+      id: ["13.000 like tercapai", "Kode baru memberi 3 Lucky Spin dan berlaku sampai gamenya mencapai 15.000 like."],
+      en: ["13,000 likes reached", "The new code gives 3 Lucky Spins and lasts until the game reaches 15,000 likes."] },
     { waktu: "2026-12-26T19:00:50Z", besar: true, kode: ["ODINBROTHERS", "UPDATE6-15MIN", "YUKON100"], url: "https://discord.com/channels/1579728667465224235/1579749134636810310/1586458789551411293",
       id: ["Update 6: God of Stories", "Dua class terbatas baru, mode Incursion tanpa Doom, map Asgard, dan rework untuk Arch Sorcerer serta Overmind."],
       en: ["Update 6: God of Stories", "Two new limited classes, the Incursion mode without a Doom, the Asgard map, and reworks for Arch Sorcerer and Overmind."],
