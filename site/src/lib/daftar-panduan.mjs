@@ -15,6 +15,9 @@ export const urutPanduan = (daftar) => {
   return [...daftar].sort((a, b) => u(a) - u(b) || b.ramai - a.ramai);
 };
 
+/** Urutan halaman semua panduan: yang terakhir ditulis atau diperbarui di atas, Roblox dan mobile digabung. Murni. */
+export const urutTerbaru = (daftar) => [...daftar].sort((a, b) => Date.parse(b.ubah) - Date.parse(a.ubah));
+
 /** Enam panduan untuk beranda, dengan `jatahMobile` tempat untuk game mobile. Kekurangan satu pihak diisi pihak lain. Murni. */
 export function panduanBeranda(daftar, { maks = 6, jatahMobile = 2 } = {}) {
   const roblox = daftar.filter((g) => g.platform === "roblox"), mobile = daftar.filter((g) => g.platform === "mobile");
@@ -30,7 +33,7 @@ export function panduanLain(daftar, id, maks = 5) {
 }
 
 let janji;
-/** Semua game yang punya halaman Panduan: Roblox dulu, lalu mobile. */
+/** Semua game yang punya halaman Panduan: Roblox dulu, lalu mobile, masing-masing dari yang teramai. */
 export const loadPanduan = () => (janji ??= muat());
 async function muat() {
   const [catalog, roblox] = await Promise.all([loadCatalog(), loadRobloxCatalog()]);

@@ -1,7 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { existsSync, readFileSync } from "node:fs";
-import { loadPanduan, panduanBeranda, panduanLain, urutPanduan } from "../src/lib/daftar-panduan.mjs";
+import { loadPanduan, panduanBeranda, panduanLain, urutPanduan, urutTerbaru } from "../src/lib/daftar-panduan.mjs";
 import { semuaCatatan } from "../src/lib/catatan.mjs";
 import { gameBerhalaman, punyaHalaman } from "../src/lib/halaman-game.mjs";
 import { langPaths } from "../src/lib/routes.mjs";
@@ -13,6 +13,13 @@ const rbx = [1, 2, 3, 4, 5, 6, 7].map((n) => g(`r${n}`, "roblox", 100 - n)), mob
 
 test("urutan: panduan unggulan dulu, lalu yang teramai", () => {
   assert.deepEqual(ids(urutPanduan([g("a", "roblox", 5), g("b", "roblox", 50), g("grimwilds", "roblox", 1)])), ["grimwilds", "b", "a"]);
+});
+
+test("halaman semua panduan: yang terakhir diperbarui di atas, Roblox dan mobile digabung", () => {
+  const u = (id, ubah) => ({ id, ubah });
+  const d = [u("lama", "2026-12-20T00:00:00Z"), u("baru", "2026-12-26T09:22:00Z"), u("tengah", "2026-12-26T01:00:00.000Z")];
+  assert.deepEqual(ids(urutTerbaru(d)), ["baru", "tengah", "lama"]);
+  assert.deepEqual(ids(d), ["lama", "baru", "tengah"], "daftar aslinya tak diubah");
 });
 
 test("beranda: enam panduan, dua di antaranya game mobile", () => {
@@ -57,6 +64,8 @@ test("halaman semua panduan: di sitemap, menu, footer, dan beranda", async () =>
   assert.equal(baca("Header").match(/page: "guides"/g).length, 2, "menu atas dan nav bawah");
   assert.match(baca("HomePage"), /aria-labelledby="hp-panduan"/);
   assert.match(baca("HalamanGame"), /route\("guides", lang\)/);
-  const tampil = (f) => +baca(f).match(/const TAMPIL = (\d+)/)[1];
+  const tampil = (f) => +baca(f).match(/TAMPIL = (\d+)/)[1];
+  assert.match(baca("PanduanPage"), /const PER = 12\b/);
+  assert.match(baca("PanduanPage"), /hidden=\{i >= PER\}/, "sisanya disembunyikan, bukan dibuang dari HTML");
   assert.equal(tampil("KartuPanduan"), tampil("PanduanPage"), "jumlah topik yang terlihat sama sebelum dan sesudah menyaring");
 });

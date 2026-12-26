@@ -1,29 +1,28 @@
 ---
-// Semua panduan game: Roblox lalu mobile, dengan pencarian sampai ke isi panduannya ("tier list", "boss").
-// Tanpa JavaScript semua kartunya tetap tampil; skripnya cuma menyaring.
+// Semua panduan game, yang terakhir ditulis atau diperbarui di atas. Kartunya muncul 12 sekaligus sambil digulir: semua
+// tautannya sudah ada di HTML (dibaca mesin pencari), gambarnya baru diambil saat kartunya muncul. Pencarian sampai ke
+// topik di dalam panduan memakai /cari-panduan.json. Tanpa JavaScript semua kartunya tampil.
 import Breadcrumb from "./Breadcrumb.astro";
 import Footer from "./Footer.astro";
 import Header from "./Header.astro";
 import KartuPanduan from "./KartuPanduan.astro";
 import { langPaths } from "../lib/routes.mjs";
+import { CARI_V } from "../lib/cariIndeks.mjs";
 
 const { lang, data } = Astro.props;
 const id = lang === "id";
 const topik = data.reduce((n, g) => n + g.isi.length, 0);
 const f = (n) => new Intl.NumberFormat(id ? "id-ID" : "en-GB").format(n);
-const grup = [
-  { k: "roblox", judul: id ? "Panduan game Roblox" : "Roblox game guides", isi: data.filter((g) => g.platform === "roblox") },
-  { k: "mobile", judul: id ? "Panduan game mobile" : "Mobile game guides", isi: data.filter((g) => g.platform === "mobile") },
-];
-const pilih = [["semua", id ? "Semua" : "All", data.length], ["roblox", "Roblox", grup[0].isi.length], ["mobile", "Mobile", grup[1].isi.length]];
+const PER = 12, jumlah = (p) => data.filter((g) => g.platform === p).length;
+const pilih = [["semua", id ? "Semua" : "All", data.length], ["roblox", "Roblox", jumlah("roblox")], ["mobile", "Mobile", jumlah("mobile")]];
 // Kata yang ada di banyak judul bagian; ditekan = mengisi kolom cari.
 const kata = id ? ["Tier list", "Build", "Boss", "Peluang", "Pity", "Event"] : ["Tier list", "Build", "Boss", "Odds", "Pity", "Event"];
-const terbaru = data.map((g) => g.ubah).sort((a, b) => Date.parse(a) - Date.parse(b)).at(-1);
+const terbaru = data[0]?.ubah;
 ---
 
 <Header lang={lang} active="guides" paths={langPaths("guides")} />
 <Breadcrumb items={[{ label: "KodeGG", href: `/${lang}/` }, { label: id ? "Panduan" : "Guides" }]} />
-<main id="main" class="pd" data-pd>
+<main id="main" class="pd" data-pd data-per={PER} data-isi={`/cari-panduan.json?v=${CARI_V}`}>
   <h1>{id ? "Semua panduan game" : "All game guides"}</h1>
   <p class="pd-awal">{id
     ? `${data.length} game dengan ${f(topik)} topik: tier list, build, boss, peluang, dan biaya upgrade. Isinya dirangkum dari catatan resmi developer dan pemain di Discord gamenya.`
@@ -43,14 +42,17 @@ const terbaru = data.map((g) => g.ubah).sort((a, b) => Date.parse(a) - Date.pars
   </div>
   <p class="pd-hasil" data-pd-hasil role="status" hidden data-satu={id ? "1 game cocok" : "1 game matches"} data-banyak={id ? "{n} game cocok" : "{n} games match"} data-kosong={id ? "Belum ada panduan yang cocok. Coba nama game atau kata lain." : "No guide matches yet. Try a game name or another word."} data-grup={id ? "Tidak ada yang cocok di pilihan ini. Coba tekan Semua." : "Nothing matches in this group. Try All."}></p>
 
-  {grup.map((x) => (
-    <section data-pd-bagian={x.k} aria-labelledby={`pd-${x.k}`}>
-      <h2 id={`pd-${x.k}`}>{x.judul}</h2>
-      <ul class="pd-daftar">
-        {x.isi.map((g) => <li data-pd-kartu data-nama={`${g.nama} ${g.topik[lang]} ${g.kelas.map((k) => k.nama).join(" ")}`.toLowerCase()}><KartuPanduan lang={lang} g={g} lengkap /></li>)}
-      </ul>
-    </section>
-  ))}
+  <section aria-labelledby="pd-daftar">
+    <h2 id="pd-daftar">{id ? "Terbaru diperbarui" : "Recently updated"}</h2>
+    <ul class="pd-daftar">
+      {data.map((g, i) => <li data-pd-kartu={g.id} data-grup={g.platform} data-nama={`${g.nama} ${g.topik[lang]} ${g.kelas.map((k) => k.nama).join(" ")}`.toLowerCase()} hidden={i >= PER}><KartuPanduan lang={lang} g={g} lengkap /></li>)}
+    </ul>
+    <div class="pd-lagi" data-pd-lagi hidden>
+      <p data-pd-hitung data-teks={id ? "{n} dari {t} panduan" : "{n} of {t} guides"}></p>
+      <button type="button">{id ? "Tampilkan lagi" : "Show more"}</button>
+    </div>
+  </section>
+  <noscript><style is:inline>.pd-daftar > li[hidden] { display: block !important; }</style></noscript>
 </main>
 <Footer lang={lang} updatedAt={terbaru} />
 
@@ -76,6 +78,8 @@ const terbaru = data.map((g) => g.ubah).sort((a, b) => Date.parse(a) - Date.pars
   .pd h2 { margin: 0 0 14px; font-family: "Space Grotesk", sans-serif; font-weight: 700; font-size: 22px; color: #fff; }
   .pd-daftar { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 16px; margin: 0; padding: 0; list-style: none; }
   .pd [hidden] { display: none; }
+  .pd-lagi { margin-top: 20px; text-align: center; }
+  .pd-lagi p { margin: 0 0 10px; font-size: 15px; color: var(--muted); }
   @media (max-width: 760px) {
     .pd { padding: 18px 14px 6px; }
     .pd-pilih, .pd-kata { width: 100%; overflow-x: auto; scrollbar-width: none; }
@@ -87,41 +91,82 @@ const terbaru = data.map((g) => g.ubah).sort((a, b) => Date.parse(a) - Date.pars
 <script>
   const akar = document.querySelector<HTMLElement>("[data-pd]");
   if (akar) {
-    const TAMPIL = 3; // sama dengan KartuPanduan.astro
+    const PER = Number(akar.dataset.per), TAMPIL = 3; // TAMPIL sama dengan KartuPanduan.astro
     const semua = <T extends HTMLElement>(s: string, e: ParentNode = akar) => [...e.querySelectorAll<T>(s)];
-    const cari = akar.querySelector<HTMLInputElement>("[data-pd-cari]")!, hasil = akar.querySelector<HTMLElement>("[data-pd-hasil]")!;
-    const bagian = semua("[data-pd-bagian]").map((el) => ({
-      el, grup: el.dataset.pdBagian,
-      kartu: semua("[data-pd-kartu]", el).map((k) => ({ el: k, nama: k.dataset.nama ?? "", isi: semua(".kd-i li", k).map((li) => ({ li, teks: (li.textContent ?? "").toLowerCase() })) })),
-    }));
-    let grup = "semua";
-    const saring = () => {
+    const satu = <T extends HTMLElement>(s: string) => akar.querySelector<T>(s)!;
+    const cari = satu<HTMLInputElement>("[data-pd-cari]"), hasil = satu("[data-pd-hasil]"), lagi = satu("[data-pd-lagi]"), hitung = satu("[data-pd-hitung]");
+    type Topik = { j: string; h: string; teks: string };
+    const topik = (j: string, h: string): Topik => ({ j, h, teks: h.toLowerCase() });
+    const kartu = semua("[data-pd-kartu]").map((el) => {
+      const ul = el.querySelector<HTMLElement>(".kd-i")!, tautan = el.querySelector<HTMLAnchorElement>(".kd-a")!.getAttribute("href")!;
+      const awal = semua<HTMLAnchorElement>("a", ul).map((a) => topik(a.hash.slice(1), a.textContent ?? ""));
+      return { el, ul, tautan, awal, isi: awal, tampil: awal.map((x) => x.j).join(), nama: el.dataset.nama ?? "", grup: el.dataset.grup };
+    });
+    let grup = "semua", batas = PER, cocokTerakhir = 0;
+
+    // Topik lengkap baru diambil saat orang mulai mencari; sebelum sampai, pencarian memakai nama game dan topik yang tampil.
+    let ambil: Promise<void> | undefined;
+    const muatIsi = () => (ambil ??= fetch(akar.dataset.isi!).then((r) => (r.ok ? r.json() : Promise.reject())).then((d: Record<string, [string, string, string][]>) => {
+      for (const k of kartu) k.isi = d[k.el.dataset.pdKartu!]?.map(([j, h, en]) => topik(j, document.documentElement.lang === "en" ? en : h)) ?? k.awal;
+      tampilkan();
+    }).catch(() => { ambil = undefined; }));
+
+    const isiKartu = (k: (typeof kartu)[number], daftar: Topik[]) => {
+      const kunci = daftar.map((x) => x.j).join();
+      if (kunci === k.tampil) return;
+      k.tampil = kunci;
+      k.ul.replaceChildren(...daftar.map((x) => {
+        const li = document.createElement("li"), a = document.createElement("a");
+        a.href = `${k.tautan}#${x.j}`;
+        a.textContent = x.h;
+        li.append(a);
+        return li;
+      }));
+    };
+
+    const tampilkan = () => {
       const q = cari.value.toLowerCase().trim(), kata = q.split(/\s+/).filter(Boolean);
       const ada = (s: string) => kata.every((k) => s.includes(k));
       let n = 0;
-      for (const b of bagian) {
-        let di = 0;
-        for (const k of b.kartu) {
-          // Bagian panduan yang cocok ditampilkan di kartunya, jadi "boss" langsung menunjuk bagian boss-nya.
-          const cocok = kata.length ? k.isi.filter((x) => ada(x.teks)) : [];
-          const lolos = (grup === "semua" || grup === b.grup) && (!kata.length || cocok.length > 0 || ada(`${k.nama} ${k.isi.map((x) => x.teks).join(" ")}`));
-          k.el.hidden = !lolos;
-          if (!lolos) continue;
-          di++;
-          const tampil = new Set((cocok.length ? cocok : k.isi).slice(0, cocok.length ? 6 : TAMPIL));
-          for (const x of k.isi) x.li.hidden = !tampil.has(x);
-        }
-        b.el.hidden = di === 0;
-        n += di;
+      for (const k of kartu) {
+        // Topik yang cocok ditampilkan di kartunya, jadi "boss" langsung menunjuk bagian boss-nya.
+        const cocok = kata.length ? k.isi.filter((x) => ada(x.teks)) : [];
+        const lolos = (grup === "semua" || grup === k.grup) && (!kata.length || cocok.length > 0 || ada(`${k.nama} ${k.isi.map((x) => x.teks).join(" ")}`));
+        if (lolos) n++;
+        k.el.hidden = !lolos || n > batas;
+        if (!k.el.hidden) isiKartu(k, cocok.length ? cocok.slice(0, 6) : k.awal);
       }
+      cocokTerakhir = n;
       hasil.hidden = !kata.length;
       hasil.textContent = n === 0 ? (grup === "semua" ? hasil.dataset.kosong! : hasil.dataset.grup!) : n === 1 ? hasil.dataset.satu! : hasil.dataset.banyak!.replace("{n}", String(n));
-      for (const t of semua<HTMLButtonElement>("[data-pd-kata]")) t.setAttribute("aria-pressed", String(t.dataset.pdKata === q));
-      for (const t of semua<HTMLButtonElement>("[data-pd-grup]")) t.setAttribute("aria-pressed", String(t.dataset.pdGrup === grup));
+      lagi.hidden = n <= batas;
+      hitung.textContent = hitung.dataset.teks!.replace("{n}", String(Math.min(batas, n))).replace("{t}", String(n));
+      for (const t of semua("[data-pd-kata]")) t.setAttribute("aria-pressed", String(t.dataset.pdKata === q));
+      for (const t of semua("[data-pd-grup]")) t.setAttribute("aria-pressed", String(t.dataset.pdGrup === grup));
+      // Penanda yang masih di layar sesudah kartunya bertambah harus dilaporkan lagi oleh pengamatnya.
+      if (!lagi.hidden) { pengamat?.unobserve(lagi); pengamat?.observe(lagi); }
     };
+    const tambah = () => { if (cocokTerakhir > batas) { batas += PER; tampilkan(); } };
+    const saring = () => { batas = PER; if (cari.value.trim()) muatIsi(); tampilkan(); };
+    const pengamat = "IntersectionObserver" in window ? new IntersectionObserver((e) => { if (e.some((x) => x.isIntersecting)) tambah(); }, { rootMargin: "500px 0px" }) : null;
+
+    // Tombol Kembali dari sebuah panduan: kartu yang tadi sudah muncul langsung ditampilkan, supaya posisinya tak loncat.
+    const KUNCI = "kg-panduan";
+    try {
+      const nav = performance.getEntriesByType("navigation")[0] as PerformanceNavigationTiming | undefined;
+      if (nav?.type === "back_forward") {
+        const s = JSON.parse(sessionStorage.getItem(KUNCI) ?? "null");
+        if (s) { grup = s.grup; cari.value = s.q; batas = Math.max(PER, s.batas); }
+      }
+      addEventListener("pagehide", () => { try { sessionStorage.setItem(KUNCI, JSON.stringify({ grup, q: cari.value, batas })); } catch { /* penyimpanan mati */ } });
+    } catch { /* penyimpanan mati: mulai dari 12 lagi */ }
+
+    lagi.querySelector("button")!.addEventListener("click", tambah);
+    cari.addEventListener("focus", () => { muatIsi(); }, { once: true });
     cari.addEventListener("input", saring);
-    for (const t of semua<HTMLButtonElement>("[data-pd-grup]")) t.addEventListener("click", () => { grup = t.dataset.pdGrup!; saring(); });
-    for (const t of semua<HTMLButtonElement>("[data-pd-kata]")) t.addEventListener("click", () => { cari.value = t.getAttribute("aria-pressed") === "true" ? "" : t.dataset.pdKata!; saring(); });
-    if (cari.value) saring(); // browser mengembalikan isi kolom sesudah tombol Kembali
+    for (const t of semua("[data-pd-grup]")) t.addEventListener("click", () => { grup = t.dataset.pdGrup!; saring(); });
+    for (const t of semua("[data-pd-kata]")) t.addEventListener("click", () => { cari.value = t.getAttribute("aria-pressed") === "true" ? "" : t.dataset.pdKata!; saring(); });
+    if (cari.value.trim()) muatIsi();
+    tampilkan();
   }
 </script>
