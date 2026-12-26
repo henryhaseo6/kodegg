@@ -1398,6 +1398,13 @@ export const PENGUMUMAN_MANUAL = [
     // Dicocokkan dengan teks utuh event-nya 26 Des 2026: event-nya sampai 30 Des 12:00 UTC, tanggal berakhir kodenya tak disebut.
     { game: "raise-an-ant-colony", nama: "Raise an Ant Colony", event: "7249103602736824994", waktu: "2026-12-26T12:00:56Z", teks: 'Use code: "JUNGLE" for 400 DNA!', kode: [{ code: "JUNGLE", reward: "400 DNA" }] },
   ].map(({ nama, event, ...e }) => ({ platform: "roblox", server: `${nama} (event Roblox)`, url: `https://www.roblox.com/events/${event}`, dariTeks: true, ...e })),
+  // Deskripsi resmi game di Roblox, dicocokkan dengan teks utuhnya 26 Des 2026. Tanpa url, supaya di situs tetap disebut "deskripsi resmi".
+  ...[
+    // Situs pencatat menebak "300 Coins".
+    { game: "ocean-life", nama: "Ocean Life", waktu: "2026-12-19T14:04:18Z", teks: "Redeem code RELEASE for 350 coins!", kode: [{ code: "RELEASE", reward: "350 coins" }] },
+    // Jam dan zona waktunya tak disebut: dianggap sampai akhir 26 Des UTC. Hadiah rincinya dari situs pencatat.
+    { game: "block-tower", nama: "Block Tower", waktu: "2026-12-25T19:42:55Z", berlaku: "2026-12-26T23:59:59Z", teks: "Use code MERRYCHRISTMAS for an exclusive skin and coins.\nValid until the 26th.", kode: [{ code: "MERRYCHRISTMAS", reward: "Gingerbread Skin and 500 Coins" }] },
+  ].map(({ nama, ...e }) => ({ platform: "roblox", server: `${nama} (deskripsi game di Roblox)`, dariTeks: true, ...e })),
 ];
 
 /** Entri manual → bentuk yang sama dengan pesan di data/discord-feed.json. */
