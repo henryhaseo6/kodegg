@@ -9,7 +9,13 @@ const beranda = baca("HomePage"), jalan = baca("BarisJalan");
 test("game populer dan berakhir segera berjalan sendiri", () => {
   assert.match(beranda, /<div class="hp-chips" data-jalan>/);
   assert.match(beranda, /<ul class="hp-list" data-jalan>\s*\{ending\.map/);
+  assert.match(beranda, /<div class="hp-stats" data-jalan>/);
   assert.match(beranda, /<BarisJalan \/>/);
+});
+
+test("susunan atas: cari, game populer, berakhir segera, kotak angka, semuanya sebelum kolom kode", () => {
+  const letak = ['class="hp-search"', 'class="hp-quick"', 'class="hp-ending" aria-labelledby="hp-end"', 'class="hp-stats"', 'class="hp-grid"'].map((x) => beranda.indexOf(x));
+  assert.ok(letak.every((n, i) => n > (letak[i - 1] ?? 0)), letak.join());
 });
 
 test("baris berjalan: hormati 'kurangi gerakan', salinannya tak dibaca pembaca layar", () => {

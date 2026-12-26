@@ -24,8 +24,8 @@ const [updates, kabar, semuaPanduan, populer] = await Promise.all([loadUpdateBer
 
 const my = monthYear(lang);
 const meta = lang === "id"
-  ? { title: "KodeGG — Kode Redeem Game Online & Roblox: Event, Berita", desc: `Kode redeem terbaru ${my} untuk game online & Roblox, event & banner, dan berita — otomatis, diperbarui tiap jam. Genshin, Star Rail, Zenless, Blox Fruits, dan lainnya.` }
-  : { title: "KodeGG — Online Game & Roblox Redeem Codes: Events, News", desc: `Latest ${my} redeem codes for online games & Roblox, events & banners, and news — automated, updated hourly. Genshin, Star Rail, Zenless, Blox Fruits, and more.` };
+  ? { title: "KodeGG — Kode Redeem, Panduan & Update Game Roblox & Mobile", desc: `Kode redeem ${my} yang dicek tiap jam, panduan, patch terbaru, dan kalender event untuk game Roblox & mobile: Blox Fruits, Genshin, Star Rail, dan lainnya.` }
+  : { title: "KodeGG — Redeem Codes, Guides & Updates: Roblox & Mobile Games", desc: `${my} redeem codes checked every hour, guides, the latest patches, and an event calendar for Roblox & mobile games: Blox Fruits, Genshin, Star Rail, and more.` };
 
 const site = Astro.site.href.replace(/\/$/, "");
 const jsonLd = [

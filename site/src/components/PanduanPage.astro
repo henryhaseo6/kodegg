@@ -65,7 +65,7 @@ const terbaru = data[0]?.ubah;
   .pd-lb { display: block; margin-bottom: 6px; font-size: 14px; color: var(--muted); }
   .pd-cari input { box-sizing: border-box; width: 100%; height: 44px; padding: 0 14px; border: 1px solid var(--line2); border-radius: 0; background: var(--surface); color: var(--txt); font: inherit; font-size: 16px; outline: none; }
   .pd-cari input:focus { border-color: var(--acc); }
-  .pd-cari input::placeholder { color: var(--faint); }
+  .pd-cari input::placeholder { color: var(--faint); font-size: min(16px, calc((100vw - 73px) / 17.4)); }
   .pd-pilih, .pd-kata { display: flex; }
   .pd button { height: 44px; padding: 0 14px; border: 1px solid var(--line2); background: transparent; color: var(--txt); font: inherit; font-size: 15px; cursor: pointer; white-space: nowrap; }
   .pd button + button { margin-left: -1px; }
