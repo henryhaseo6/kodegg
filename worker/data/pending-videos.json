@@ -1,6 +1,507 @@
 [
   {
     "platform": "ROBLOX",
+    "id": "anime-pixel-legends",
+    "name": "Anime Pixel Legends",
+    "displayName": "Anime Pixel Legends",
+    "slug": "anime-pixel-legends",
+    "players": 1255872,
+    "redeemNote": null,
+    "alias": null,
+    "rank": 1255872,
+    "newCodes": [
+      {
+        "code": "MASKSANDREAPERS",
+        "reward": "100K Gems + 1,500 Awakening Stones",
+        "sejak": "2026-12-26T16:13:01.081Z",
+        "resmi": true,
+        "date": "2026-12-26T16:13:01.081Z"
+      }
+    ],
+    "activeCount": 2,
+    "fetchedAt": "2026-12-26T17:23:17.784Z",
+    "kodeResmi": [
+      "MASKSANDREAPERS",
+      "CONTRACTQUEEN"
+    ],
+    "allCodes": [
+      "PIXELMAS",
+      "CONTRACTQUEEN",
+      "MASKSANDREAPERS"
+    ],
+    "displayCodes": [
+      {
+        "code": "MASKSANDREAPERS",
+        "reward": "100K Gems + 1,500 Awakening Stones",
+        "isNew": true
+      },
+      {
+        "code": "CONTRACTQUEEN",
+        "reward": "50K gems, 500 crest tokens. LEVEL REQ: 25",
+        "isNew": false
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "MASKSANDREAPERS",
+        "reward": "100K Gems + 1,500 Awakening Stones",
+        "isNew": true
+      },
+      {
+        "code": "CONTRACTQUEEN",
+        "reward": "50K gems, 500 crest tokens. LEVEL REQ: 25",
+        "isNew": false
+      }
+    ]
+  },
+  {
+    "platform": "ROBLOX",
+    "id": "snipe-for-animals",
+    "name": "Snipe For Animals",
+    "displayName": "Snipe For Animals",
+    "slug": "snipe-for-animals",
+    "players": 150595,
+    "redeemNote": null,
+    "alias": null,
+    "rank": 150595,
+    "newCodes": [
+      {
+        "code": "CANDYCANES",
+        "reward": "2x Training for 5 min",
+        "sejak": "2026-12-26T17:17:56.196Z",
+        "resmi": true,
+        "date": "2026-12-26T17:17:56.196Z"
+      },
+      {
+        "code": "GOLDENWEEK",
+        "reward": "2x Money for 5 min",
+        "sejak": "2026-12-26T17:18:19.700Z",
+        "resmi": true,
+        "date": "2026-12-26T17:18:19.700Z"
+      }
+    ],
+    "activeCount": 5,
+    "fetchedAt": "2026-12-26T17:23:17.784Z",
+    "kodeResmi": [
+      "GOLDENWEEK",
+      "CANDYCANES",
+      "GUNDRIP",
+      "KING",
+      "R4NG3"
+    ],
+    "allCodes": [
+      "GUNDRIP",
+      "KING",
+      "R4NG3",
+      "GOLDENWEEK",
+      "CANDYCANES"
+    ],
+    "displayCodes": [
+      {
+        "code": "GOLDENWEEK",
+        "reward": "2x Money for 5 min",
+        "isNew": true
+      },
+      {
+        "code": "CANDYCANES",
+        "reward": "2x Training for 5 min",
+        "isNew": true
+      },
+      {
+        "code": "GUNDRIP",
+        "reward": "2x Money for 5 minutes",
+        "isNew": false
+      },
+      {
+        "code": "KING",
+        "reward": "2x Training for 5 minutes",
+        "isNew": false
+      },
+      {
+        "code": "R4NG3",
+        "reward": "2x Training for 5 minutes",
+        "isNew": false
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "GOLDENWEEK",
+        "reward": "2x Money for 5 min",
+        "isNew": true
+      },
+      {
+        "code": "CANDYCANES",
+        "reward": "2x Training for 5 min",
+        "isNew": true
+      },
+      {
+        "code": "GUNDRIP",
+        "reward": "2x Money for 5 minutes",
+        "isNew": false
+      },
+      {
+        "code": "KING",
+        "reward": "2x Training for 5 minutes",
+        "isNew": false
+      },
+      {
+        "code": "R4NG3",
+        "reward": "2x Training for 5 minutes",
+        "isNew": false
+      }
+    ]
+  },
+  {
+    "platform": "ROBLOX",
+    "id": "fish-for-secret-animals",
+    "name": "Fish for Secret Animals",
+    "displayName": "[4x WEEKEND] Fish for Secret Animals!",
+    "slug": "fish-for-secret-animals",
+    "players": 12936,
+    "redeemNote": null,
+    "alias": null,
+    "rank": 12936,
+    "newCodes": [
+      {
+        "code": "ROCKET",
+        "reward": "",
+        "sejak": "2026-12-26T15:04:47.029Z",
+        "resmi": true,
+        "date": "2026-12-26T15:04:47.029Z"
+      },
+      {
+        "code": "FIREWORKS",
+        "reward": "",
+        "sejak": "2026-12-26T15:04:47.029Z",
+        "resmi": true,
+        "date": "2026-12-26T15:04:47.029Z"
+      },
+      {
+        "code": "SPARKLER",
+        "reward": "",
+        "sejak": "2026-12-26T15:04:47.029Z",
+        "resmi": true,
+        "date": "2026-12-26T15:04:47.029Z"
+      },
+      {
+        "code": "BOOM",
+        "reward": "",
+        "sejak": "2026-12-26T15:04:47.029Z",
+        "resmi": true,
+        "date": "2026-12-26T15:04:47.029Z"
+      }
+    ],
+    "activeCount": 18,
+    "fetchedAt": "2026-12-26T17:23:17.784Z",
+    "kodeResmi": [
+      "ROCKET",
+      "FIREWORKS",
+      "SPARKLER",
+      "BOOM",
+      "SANTA",
+      "CHRISTMAS",
+      "SNOWDAY",
+      "UPDATE6",
+      "MEGAFISH",
+      "KRAKEN",
+      "FROZEN",
+      "LEGENDS",
+      "Update4",
+      "Pirates",
+      "UPDATE3",
+      "ANOMALYSEA",
+      "TREASURY",
+      "FISHFORANIMALS"
+    ],
+    "allCodes": [
+      "SANTA",
+      "CHRISTMAS",
+      "SNOWDAY",
+      "UPDATE6",
+      "MEGAFISH",
+      "KRAKEN",
+      "FROZEN",
+      "UPDATE5",
+      "LEGENDS",
+      "UPDATE4",
+      "UPDATE3",
+      "GHOSTSEA",
+      "PIRATES",
+      "TREASURY",
+      "ANOMALYSEA",
+      "FISHFORANIMALS",
+      "ROCKET",
+      "FIREWORKS",
+      "SPARKLER",
+      "BOOM",
+      "Update4",
+      "Pirates"
+    ],
+    "displayCodes": [
+      {
+        "code": "ROCKET",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "FIREWORKS",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "SPARKLER",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "BOOM",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "SANTA",
+        "reward": "10 AA Tokens",
+        "isNew": false
+      },
+      {
+        "code": "CHRISTMAS",
+        "reward": "3 Presents Baits",
+        "isNew": false
+      },
+      {
+        "code": "SNOWDAY",
+        "reward": "1 Jackpot Bait",
+        "isNew": false
+      },
+      {
+        "code": "UPDATE6",
+        "reward": "3 Rainbow Worms",
+        "isNew": false
+      },
+      {
+        "code": "MEGAFISH",
+        "reward": "1 Jackpot Bait",
+        "isNew": false
+      },
+      {
+        "code": "KRAKEN",
+        "reward": "2 Neptune's Pearls",
+        "isNew": false
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "ROCKET",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "FIREWORKS",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "SPARKLER",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "BOOM",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "SANTA",
+        "reward": "10 AA Tokens",
+        "isNew": false
+      },
+      {
+        "code": "CHRISTMAS",
+        "reward": "3 Presents Baits",
+        "isNew": false
+      },
+      {
+        "code": "SNOWDAY",
+        "reward": "1 Jackpot Bait",
+        "isNew": false
+      },
+      {
+        "code": "UPDATE6",
+        "reward": "3 Rainbow Worms",
+        "isNew": false
+      }
+    ]
+  },
+  {
+    "platform": "ROBLOX",
+    "id": "arise-crossover",
+    "name": "Arise Crossover",
+    "displayName": "[FROZEN THRONE] ARISE CROSSOVER",
+    "slug": "arise-crossover",
+    "players": 2354,
+    "redeemNote": null,
+    "alias": null,
+    "rank": 2354,
+    "newCodes": [
+      {
+        "code": "FROZENTHRONE",
+        "reward": "",
+        "denSejak": "2026-12-26T15:43:18.906Z",
+        "firstSeenAt": "2026-12-26T16:53:16.000Z",
+        "resmi": true,
+        "date": "2026-12-26T15:00:00.000Z"
+      },
+      {
+        "code": "MERRYMONARCHS",
+        "reward": "",
+        "denSejak": "2026-12-26T15:43:18.906Z",
+        "firstSeenAt": "2026-12-26T16:53:16.000Z",
+        "resmi": true,
+        "date": "2026-12-26T15:00:00.000Z"
+      }
+    ],
+    "activeCount": 21,
+    "fetchedAt": "2026-12-26T17:23:17.784Z",
+    "kodeResmi": [
+      "FROZENTHRONE",
+      "MERRYMONARCHS",
+      "WINTERFALLS",
+      "HEAVENSGATE",
+      "FINALARISE",
+      "FINALMONARCH",
+      "ARCHITECT",
+      "LABYRINTH",
+      "ECLIPSE",
+      "TOTALECLIPSE",
+      "BLOODMOON",
+      "BLOODMOONMANOR",
+      "NIGHTFALLS",
+      "PUMPKINHOLLOW",
+      "MONARCHSNIGHT",
+      "SOULCANDY",
+      "ARISECROSSOVER",
+      "WEAREBACK"
+    ],
+    "allCodes": [
+      "WINTERFALLS",
+      "HEAVENSGATE",
+      "FINALARISE",
+      "FINALMONARCH",
+      "ARCHITECT",
+      "LABYRINTH",
+      "TOTALECLIPSE",
+      "ECLIPSE",
+      "BLOODMOON",
+      "BLOODMOONMANOR",
+      "SOULCANDY",
+      "PUMPKINHOLLOW",
+      "MONARCHSNIGHT",
+      "ARISECROSSOVER",
+      "NIGHTFALLS",
+      "WEAREBACK",
+      "SORRYFORTHEWAIT",
+      "ONEYEARLATER",
+      "FROZENTHRONE",
+      "MERRYMONARCHS",
+      "TRICKORTREAT"
+    ],
+    "displayCodes": [
+      {
+        "code": "FROZENTHRONE",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "MERRYMONARCHS",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "WINTERFALLS",
+        "reward": "Gems, Cash, Tickets, and more",
+        "isNew": false
+      },
+      {
+        "code": "HEAVENSGATE",
+        "reward": "Gems, Cash, 200 Tickets, 5 Spins, 3 Potion Bundles, 750 Soul Candy, 3 Halloween Raid Keys, 2 Legendary Cores",
+        "isNew": false
+      },
+      {
+        "code": "FINALARISE",
+        "reward": "Gems, Cash, 200 Tickets, 5 Spins, 3 Potion Bundles, 750 Soul Candy, 3 Halloween Raid Keys, 2 Legendary Cores",
+        "isNew": false
+      },
+      {
+        "code": "FINALMONARCH",
+        "reward": "Gems, Cash, 200 Tickets, 5 Spins, 3 Potion Bundles, 750 Soul Candy, 3 Halloween Raid Keys, 2 Legendary Cores",
+        "isNew": false
+      },
+      {
+        "code": "ARCHITECT",
+        "reward": "250 Tickets, 1,250 Soul Candy, 4 Legendary Cores, 4 Potion Bundles, 10 Spins, Gems Packs, and a Cash Pack",
+        "isNew": false
+      },
+      {
+        "code": "LABYRINTH",
+        "reward": "1,000 Soul Candy, 3 Ultimate Rank Up Runes, 150 Mythical Dust, 3 Arise Potions, and 3 Gems Pack 2",
+        "isNew": false
+      },
+      {
+        "code": "ECLIPSE",
+        "reward": "3 Halloween Keys, 1,000 Soul Candies, 1 Gems Pack 3, 1 Cash Pack 3, 3 Legendary Core, 1 Spin 5x, and 4 Potion Bundle",
+        "isNew": false
+      },
+      {
+        "code": "TOTALECLIPSE",
+        "reward": "800 Soul Candies, 3 Double Dungeon Runes, 2 Gems Pack 2, 2 Cash pack 2, and 3 Weapon Potions",
+        "isNew": false
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "FROZENTHRONE",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "MERRYMONARCHS",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "WINTERFALLS",
+        "reward": "Gems, Cash, Tickets, and more",
+        "isNew": false
+      },
+      {
+        "code": "HEAVENSGATE",
+        "reward": "Gems, Cash, 200 Tickets, 5 Spins, 3 Potion Bundles, 750 Soul Candy, 3 Halloween Raid Keys, 2 Legendary Cores",
+        "isNew": false
+      },
+      {
+        "code": "FINALARISE",
+        "reward": "Gems, Cash, 200 Tickets, 5 Spins, 3 Potion Bundles, 750 Soul Candy, 3 Halloween Raid Keys, 2 Legendary Cores",
+        "isNew": false
+      },
+      {
+        "code": "FINALMONARCH",
+        "reward": "Gems, Cash, 200 Tickets, 5 Spins, 3 Potion Bundles, 750 Soul Candy, 3 Halloween Raid Keys, 2 Legendary Cores",
+        "isNew": false
+      },
+      {
+        "code": "ARCHITECT",
+        "reward": "250 Tickets, 1,250 Soul Candy, 4 Legendary Cores, 4 Potion Bundles, 10 Spins, Gems Packs, and a Cash Pack",
+        "isNew": false
+      },
+      {
+        "code": "LABYRINTH",
+        "reward": "1,000 Soul Candy, 3 Ultimate Rank Up Runes, 150 Mythical Dust, 3 Arise Potions, and 3 Gems Pack 2",
+        "isNew": false
+      }
+    ]
+  },
+  {
+    "platform": "ROBLOX",
     "id": "draw-to-score",
     "name": "Draw to Score!",
     "displayName": "[SEASON 1] Draw to Score!",
@@ -67,6 +568,211 @@
       {
         "code": "APOLOGY",
         "reward": "Likely rewards: 10 Lucky Spins",
+        "isNew": false
+      }
+    ]
+  },
+  {
+    "platform": "ROBLOX",
+    "id": "anime-fighters-simulator",
+    "name": "Anime Fighters",
+    "displayName": "[🛡️CLANS❄️] Anime Fighters",
+    "slug": "anime-fighters-simulator",
+    "players": 865,
+    "redeemNote": null,
+    "alias": null,
+    "rank": 865,
+    "newCodes": [
+      {
+        "game": "anime-fighters-simulator",
+        "gameName": "Anime Fighters",
+        "source": "RoCodes.gg",
+        "sources": [
+          "RoCodes.gg"
+        ],
+        "sourceUrls": {
+          "RoCodes.gg": "https://rocodes.gg/codes/anime-fighters"
+        },
+        "code": "CLANSHOP",
+        "date": "2026-12-26T15:04:10.406Z",
+        "verified": false,
+        "firstSeenAt": "2026-12-26T15:22:46.026Z",
+        "fetchedAt": "2026-12-26T15:22:46.026Z",
+        "reward": ""
+      }
+    ],
+    "activeCount": 76,
+    "fetchedAt": "2026-12-26T17:23:17.784Z",
+    "kodeResmi": [],
+    "allCodes": [
+      "CLANSHOP",
+      "CLANS",
+      "BOSSRUSH",
+      "SKINMASTER",
+      "CHAOSKINGDOM",
+      "SWORDSANCTUM",
+      "NEONCITY",
+      "TEMPEST",
+      "SORRYFORNOCODEHALLOWEEN!",
+      "HAPPYHALLOWEEN!",
+      "HALLOWED",
+      "STOHESS",
+      "ALICIZATION",
+      "LUNARSOLAR",
+      "DUNGEONCITY",
+      "WATERGATE",
+      "WECANSEEYOU",
+      "UPDATE103",
+      "MECHABLOX",
+      "ARTIFACTS",
+      "LIMITBREAK",
+      "UPDATE102",
+      "UPDATE101",
+      "UPDATE100",
+      "SHINYSBACK",
+      "AKIRACODE",
+      "HappyNewYear!",
+      "AFSX_2026",
+      "NEWYEAR2026",
+      "OPM_UPDATE",
+      "AFS_CHRISTMAS",
+      "HAPPY_HOLIDAYS",
+      "AFSX_SOON",
+      "SorryForDelay",
+      "IncubatorBuffs",
+      "GoldenWind",
+      "ThisIsRequiem",
+      "IncubatorIsBack",
+      "PainInvasion",
+      "DokjaIsHere",
+      "MajorBugFix",
+      "CLEANERSHIDEOUT!",
+      "GACHIAKUTA!",
+      "newdivinesoon!",
+      "PhantomsHideout!",
+      "World72!",
+      "PhantomTroupe",
+      "PRISMATICS!",
+      "SakamotoDays!",
+      "AssassinsPark!",
+      "WORLD71!",
+      "AFSXOTW!",
+      "FIREFORCE!",
+      "SUMMERTOKENFIX!",
+      "AFSXSOON!!",
+      "AFSCOMBACK!",
+      "SUMMEREVENT!",
+      "BOSSSTUDIOSUMMER!",
+      "SECRETSUMMERCODE!",
+      "BPxEVENT!",
+      "YOUTUBEBACK!!",
+      "Bundles!",
+      "LagFixed!",
+      "UPDATE71!",
+      "ChallengerArrival!",
+      "UPD70!",
+      "Sorry4Maintenance!",
+      "UPD69!",
+      "SorryQuest!",
+      "UPD68!",
+      "OopsieWhoopsie",
+      "UPD67!",
+      "CalebsBDAY!",
+      "Update66!",
+      "X7Weekend!",
+      "OopsieDaisies!"
+    ],
+    "displayCodes": [
+      {
+        "code": "CLANSHOP",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "CLANS",
+        "reward": "Boss Rush Tokens",
+        "isNew": false
+      },
+      {
+        "code": "BOSSRUSH",
+        "reward": "Boss Rush Tokens",
+        "isNew": false
+      },
+      {
+        "code": "SKINMASTER",
+        "reward": "Illusion Tickets",
+        "isNew": false
+      },
+      {
+        "code": "CHAOSKINGDOM",
+        "reward": "",
+        "isNew": false
+      },
+      {
+        "code": "SWORDSANCTUM",
+        "reward": "",
+        "isNew": false
+      },
+      {
+        "code": "NEONCITY",
+        "reward": "Boosts, Tokens, Gear, and Many Other Rewards",
+        "isNew": false
+      },
+      {
+        "code": "TEMPEST",
+        "reward": "",
+        "isNew": false
+      },
+      {
+        "code": "SORRYFORNOCODEHALLOWEEN!",
+        "reward": "",
+        "isNew": false
+      },
+      {
+        "code": "HAPPYHALLOWEEN!",
+        "reward": "",
+        "isNew": false
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "CLANSHOP",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "CLANS",
+        "reward": "Boss Rush Tokens",
+        "isNew": false
+      },
+      {
+        "code": "BOSSRUSH",
+        "reward": "Boss Rush Tokens",
+        "isNew": false
+      },
+      {
+        "code": "SKINMASTER",
+        "reward": "Illusion Tickets",
+        "isNew": false
+      },
+      {
+        "code": "CHAOSKINGDOM",
+        "reward": "",
+        "isNew": false
+      },
+      {
+        "code": "SWORDSANCTUM",
+        "reward": "",
+        "isNew": false
+      },
+      {
+        "code": "NEONCITY",
+        "reward": "Boosts, Tokens, Gear, and Many Other Rewards",
+        "isNew": false
+      },
+      {
+        "code": "TEMPEST",
+        "reward": "",
         "isNew": false
       }
     ]
@@ -741,6 +1447,113 @@
       {
         "code": "DISCOMEMBA",
         "reward": "Discombobulate Weapon Skin",
+        "isNew": false
+      }
+    ]
+  },
+  {
+    "platform": "ROBLOX",
+    "id": "1-huss-training",
+    "name": "+1 Huss Training",
+    "displayName": "[UPD 5] +1 Huss Training 🏀",
+    "slug": "1-huss-training",
+    "players": 526,
+    "redeemNote": null,
+    "alias": null,
+    "rank": 526,
+    "newCodes": [
+      {
+        "code": "UPDATE5",
+        "reward": "",
+        "denSejak": "2026-12-26T17:00:24.857Z",
+        "firstSeenAt": "2026-12-26T17:02:04.656Z",
+        "resmi": true,
+        "date": "2026-12-26T16:53:16.000Z"
+      },
+      {
+        "code": "TRADING",
+        "reward": "",
+        "denSejak": "2026-12-26T17:00:24.857Z",
+        "firstSeenAt": "2026-12-26T17:02:04.656Z",
+        "resmi": true,
+        "date": "2026-12-26T16:53:16.000Z"
+      },
+      {
+        "code": "DUELS",
+        "reward": "",
+        "denSejak": "2026-12-26T17:00:24.857Z",
+        "firstSeenAt": "2026-12-26T17:02:04.656Z",
+        "resmi": true,
+        "date": "2026-12-26T16:53:16.000Z"
+      }
+    ],
+    "activeCount": 5,
+    "fetchedAt": "2026-12-26T17:23:17.784Z",
+    "kodeResmi": [
+      "UPDATE5",
+      "TRADING",
+      "DUELS",
+      "CUTSCENES",
+      "GETHUSSING"
+    ],
+    "allCodes": [
+      "UPDATE5",
+      "TRADING",
+      "DUELS",
+      "CUTSCENES",
+      "GETHUSSING"
+    ],
+    "displayCodes": [
+      {
+        "code": "UPDATE5",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "TRADING",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "DUELS",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "CUTSCENES",
+        "reward": "",
+        "isNew": false
+      },
+      {
+        "code": "GETHUSSING",
+        "reward": "",
+        "isNew": false
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "UPDATE5",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "TRADING",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "DUELS",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "CUTSCENES",
+        "reward": "",
+        "isNew": false
+      },
+      {
+        "code": "GETHUSSING",
+        "reward": "",
         "isNew": false
       }
     ]
