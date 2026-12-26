@@ -9,6 +9,7 @@ import { judulPas } from "../../../../../lib/judul.mjs";
 import AdSlot from "../../../../../components/AdSlot.astro";
 import Base from "../../../../../layouts/Base.astro";
 import Header from "../../../../../components/Header.astro";
+import KepalaHalaman from "../../../../../components/KepalaHalaman.astro";
 import Footer from "../../../../../components/Footer.astro";
 import RobloxNav from "../../../../../components/RobloxNav.astro";
 import Breadcrumb from "../../../../../components/Breadcrumb.astro";
@@ -110,22 +111,20 @@ function fmtPlayers(n) {
   />
   <RobloxNav lang={lang} active={null} />
   <main id="main" class="rb">
-    <section class="rb-top">
-      <div>
-        <span class="rb-kick"><span class="kp-dot" aria-hidden="true"></span>{`ROBLOX · GENRE · ${label.toUpperCase()}`}</span>
-        <h1>{id ? `Kode Roblox ${label}` : `Roblox ${label} codes`}</h1>
-        <p>
-          {id
-            ? `Kode aktif ${my} untuk ${hub.games.length} game Roblox bergenre ${label}, diurutkan dari yang paling banyak dimainkan sekarang. Klik game untuk lihat semua kodenya dan cara redeem.`
-            : `Active ${my} codes for ${hub.games.length} Roblox ${label} games, sorted by how many people are playing right now. Click a game for all its codes and how to redeem them.`}
-        </p>
-      </div>
-      <div class="rb-stats">
-        {[[hub.games.length, id ? "game" : "games"], [totalKode, id ? "kode aktif" : "active codes"], [`${pageNo}/${total}`, id ? "halaman" : "page"]].map(([n, lb]) => (
-          <span><b>{typeof n === "number" ? nf.format(n) : n}</b>{lb}</span>
-        ))}
-      </div>
-    </section>
+    <KepalaHalaman
+      lang={lang}
+      banner={`genre-${slug}`}
+      ungu
+      chip={label.toUpperCase()}
+      judul={id ? `Kode Roblox ${label}` : `Roblox ${label} codes`}
+      ket={id
+        ? `Kode aktif ${my} untuk ${hub.games.length} game Roblox bergenre ${label}, diurutkan dari yang paling banyak dimainkan sekarang. Klik game untuk lihat semua kodenya dan cara redeem.`
+        : `Active ${my} codes for ${hub.games.length} Roblox ${label} games, sorted by how many people are playing right now. Click a game for all its codes and how to redeem them.`}
+    >
+      {[[hub.games.length, id ? "game" : "games"], [totalKode, id ? "kode aktif" : "active codes"], [`${pageNo}/${total}`, id ? "halaman" : "page"]].map(([n, lb]) => (
+        <span><b>{typeof n === "number" ? nf.format(n) : n}</b>{lb}</span>
+      ))}
+    </KepalaHalaman>
 
     <div class="rb-body">
       <section class="rb-main" aria-label={id ? `Game Roblox ${label}` : `Roblox ${label} games`}>

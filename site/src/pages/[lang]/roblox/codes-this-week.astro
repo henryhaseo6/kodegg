@@ -22,6 +22,7 @@
 import AdSlot from "../../../components/AdSlot.astro";
 import Base from "../../../layouts/Base.astro";
 import Header from "../../../components/Header.astro";
+import KepalaHalaman from "../../../components/KepalaHalaman.astro";
 import Footer from "../../../components/Footer.astro";
 import RobloxNav from "../../../components/RobloxNav.astro";
 import "../../../styles/roblox.css";
@@ -106,21 +107,19 @@ const jsonLd = [
   <Header lang={lang} active={null} paths={PATHS} />
   <RobloxNav lang={lang} active="week" />
   <main id="main" class="rb">
-    <section class="rb-top">
-      <div>
-        <span class="rb-kick"><span class="kp-dot" aria-hidden="true"></span>{id ? "ROBLOX · 7 HARI TERAKHIR" : "ROBLOX · LAST 7 DAYS"}</span>
-        <h1>{id ? `Kode Roblox Minggu Ini (${my})` : `Roblox Game Codes This Week (${my})`}</h1>
-        <p>
-          {id
-            ? `${data.totalKode} kode terdaftar dalam 7 hari terakhir · ${data.totalGame} game · dipantau ${data.katalogGame} game · diurut pemain terbanyak · diperbarui tiap jam`
-            : `${data.totalKode} codes listed in the last 7 days · ${data.totalGame} games · ${data.katalogGame} games tracked · sorted by most players · updated hourly`}
-        </p>
-      </div>
-      <div class="rb-stats">
-        <span><b>{data.totalKode}</b>{id ? "kode baru" : "new codes"}</span>
-        <span><b>{data.totalGame}</b>game</span>
-      </div>
-    </section>
+    <KepalaHalaman
+      lang={lang}
+      banner="minggu-ini"
+      ungu
+      chip="ROBLOX"
+      judul={id ? `Kode Roblox Minggu Ini (${my})` : `Roblox Game Codes This Week (${my})`}
+      ket={id
+        ? `Semua kode Roblox yang terdaftar dalam 7 hari terakhir dari ${data.katalogGame.toLocaleString("id-ID")} game yang dipantau. Diurutkan dari game yang paling ramai, diperbarui tiap jam.`
+        : `Every Roblox code listed in the last 7 days across ${data.katalogGame.toLocaleString("en-GB")} tracked games. Sorted by most players, updated hourly.`}
+    >
+      <span><b>{data.totalKode}</b>{id ? "kode baru" : "new codes"}</span>
+      <span><b>{data.totalGame}</b>{id ? "game" : "games"}</span>
+    </KepalaHalaman>
     <div class="rb-body">
       <div class="rb-main">
         {data.games.length === 0 ? (

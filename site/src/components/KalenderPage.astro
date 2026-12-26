@@ -9,6 +9,7 @@
 // jumlahnya ratusan; jam setempat & hitung mundurnya ditambahkan skrip). Yang tampil bertahap (TAHAP game).
 import AdSlot from "./AdSlot.astro";
 import Header from "./Header.astro";
+import KepalaHalaman from "./KepalaHalaman.astro";
 import Footer from "./Footer.astro";
 import EventRow from "./EventRow.astro";
 import EventModal from "./EventModal.astro";
@@ -49,21 +50,22 @@ const L = {
 
 <Header lang={lang} active="news" paths={langPaths("calendar")} />
 <main id="main" class="cal">
-  <section class="cal-top">
-    <div>
-      <h1>{id ? "Kalender event semua game" : "Event calendar for every game"}</h1>
-      <p class="cal-sub">
-        {angka(events.length)} {id ? "event & banner dari" : "events & banners from"} {angka(groups.length)} {id ? "game" : "games"} ·
-        <span class="cal-warn">{angka(soon)} {id ? "berakhir dalam 48 jam" : "ending within 48h"}</span> ·
-        <span class="cal-up">{angka(upcoming)} {id ? "belum mulai" : "not started yet"}</span> ·
-        {id ? "waktu lokalmu" : "your local time"} <span data-kg-zone>GMT+7</span>
-      </p>
-    </div>
+  <KepalaHalaman
+    lang={lang}
+    banner="kalender"
+    judul={id ? "Kalender event semua game" : "Event calendar for every game"}
+    ket={id ? "Event dan banner game Roblox dan mobile dengan jam mulai dan berakhirnya." : "Events and banners in Roblox and mobile games, with their start and end times."}
+  >
+    <span><b>{angka(events.length)}</b>{id ? "event & banner" : "events & banners"}</span>
+    <span><b>{angka(groups.length)}</b>{id ? "game" : "games"}</span>
+    <span class="cal-warn"><b>{angka(soon)}</b>{id ? "berakhir dalam 48 jam" : "ending within 48h"}</span>
+    <span><b>{angka(upcoming)}</b>{id ? "belum mulai" : "not started yet"}</span>
+    <span>{id ? "Waktu lokalmu" : "Your local time"} <span data-kg-zone>GMT+7</span></span>
     <span class="cal-view">
       <a href={route("news", lang)}>{id ? "DAFTAR" : "LIST"}</a>
       <span class="on">{id ? "KALENDER" : "CALENDAR"}</span>
     </span>
-  </section>
+  </KepalaHalaman>
 
   <div class="cal-ctl" data-cal-ctl hidden>
     <span class="cal-chips" role="group" aria-label="Filter">
@@ -110,12 +112,7 @@ const L = {
 <style is:global>
   .cal { font-family: var(--mono); }
   .cal .fp-empty { text-align: center; color: var(--muted); font-size: 13px; padding: 34px 20px; }
-  .cal-top { max-width: 1440px; margin: 0 auto; box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: flex-end; gap: 14px 30px; padding: 20px 20px 16px; border-bottom: 1px solid var(--line); }
-  .cal-top > div:first-child { flex: 1 1 520px; min-width: 0; }
-  .cal-top h1 { margin: 0 0 6px; font-family: "Space Grotesk", sans-serif; font-weight: 700; font-size: clamp(24px, 3.2vw, 32px); letter-spacing: -0.02em; color: #fff; }
-  .cal-sub { margin: 0; font-size: 12px; color: var(--muted); }
-  .cal-warn { color: var(--warn); }
-  .cal-up { color: var(--acc); }
+  .cal .kh-meta .cal-warn, .cal .kh-meta .cal-warn b { color: var(--warn); }
   .cal-view { display: flex; border: 1px solid var(--line3); font-size: 11.5px; font-weight: 700; }
   .cal-view > * { padding: 7px 12px; color: var(--muted); text-decoration: none; }
   .cal-view .on { background: var(--surface2); color: var(--acc); }
@@ -213,7 +210,7 @@ const L = {
   .cal-cari input::placeholder { color: var(--faint); }
   .cal-note { margin: 0; padding: 14px 20px 18px; font-size: 11px; color: var(--faint); }
   @media (max-width: 760px) {
-    .cal-top, .cal-ctl, .cal-gh, .cal-note, .cal-pt { padding-left: 14px; padding-right: 14px; }
+    .cal-ctl, .cal-gh, .cal-note, .cal-pt { padding-left: 14px; padding-right: 14px; }
     .cal-legend { display: none; }
   }
 </style>
