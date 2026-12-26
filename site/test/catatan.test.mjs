@@ -230,7 +230,7 @@ test("Butir, langkah, dan gambar di Panduan: lengkap di dua bahasa, dan filenya 
       gambar++;
     }
   }
-  assert.ok(gambar > 70, String(gambar));
+  assert.ok(gambar > 140, String(gambar));
   assert.ok(Object.fromEntries(semuaCatatan()).grimwilds.kreditGambar.en.includes("Goated Industries"));
 });
 

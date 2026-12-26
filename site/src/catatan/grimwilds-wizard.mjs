@@ -6,13 +6,13 @@ import { g, t } from "./grimwilds-gambar.mjs";
 export const wizard = {
   judul: t("Build Wizard (mage)", "Wizard build (mage)"),
   ket: t(
-    "Class sihir yang mengumpulkan mana untuk satu ledakan besar. Dari panduan Momo dan hampir dua ribu pesan di utasnya sampai 26 Desember. Kuat di party, lemah sebelum oath-nya terbuka.",
-    "The magic class that saves up mana for one big burst. From Momo's guide and almost two thousand messages in its thread until 26 December. Strong in a party, weak until its oaths are unlocked.",
+    "Class sihir yang mengumpulkan mana untuk satu ledakan besar. Dari panduan Momo dan sekitar 3.500 pesan di utasnya sampai 26 Desember. Kuat di party, lemah sebelum oath-nya terbuka.",
+    "The magic class that saves up mana for one big burst. From Momo's guide and about 3,500 messages in its thread until 26 December. Strong in a party, weak until its oaths are unlocked.",
   ),
   baris: [
     { nama: t("Cara kerjanya", "How it works"), id: "Overcharge mengubah mana berlebih jadi damage, jadi makin banyak mana waktu kamu menembak, makin besar hasilnya. Skill yang overcharged juga memberi Arcane Charge. Kumpulkan 3, lalu lepaskan semuanya lewat Arcane Annihilation. Selain itu kamu bisa membekukan musuh: 3 stack Chilled membuat musuh biasa Frozen (boss tidak bisa).", en: "Overcharge turns spare mana into damage, so the more mana you have when you cast, the bigger the hit. Overcharged skills also give Arcane Charges. Collect 3, then release them all with Arcane Annihilation. You can also freeze enemies: 3 stacks of Chilled leave a normal enemy Frozen (bosses are immune)." },
     { nama: t("Tim", "Team"), id: "Paladin adalah pasangan terbaik, dan berdua bisa menamatkan Dread 84. Priest atau mercenary Priest juga cocok. Sepakati dengan teman supaya tidak memukul musuh yang beku, karena pukulan berikutnya memecahkan es itu.", en: "Paladin is the best partner, and the two of you can clear Dread 84. A Priest or a Priest mercenary works too. Agree with your team not to hit frozen enemies, because the next hit breaks the ice." },
-    { nama: t("Ras", "Race"), id: "Hampir semua ras bisa. Untuk damage: Hellsworn atau Corvin. Untuk bertahan: Cerythian, Runeborn, atau Kitsune.", en: "Almost any race works. For damage: Hellsworn or Corvin. For survival: Cerythian, Runeborn or Kitsune." },
+    { nama: t("Ras", "Race"), id: "Hampir semua ras bisa. Untuk damage: Hellsworn, Corvin, atau Runeborn. Untuk bertahan: Cerythian atau Kitsune. Rimescale Wyrmkin yang dulu disarankan kehilangan bonus damage-nya di Christmas Update, kata pemain.", en: "Almost any race works. For damage: Hellsworn, Corvin or Runeborn. For survival: Cerythian or Kitsune. Rimescale Wyrmkin, an earlier pick, lost its damage bonus in the Christmas Update, players say." },
     {
       nama: t("Stat", "Stats"),
       id: "Con di atas 20 menambah HP lebih sedikit sejak 16 Desember.",
@@ -56,11 +56,12 @@ export const wizard = {
       id: "Semua cabang bisa dipakai kecuali Flow, yang menurut penulisnya terlalu untung-untungan. Font of Power tidak wajib, karena memotong 15 max mana.",
       en: "Every branch works except Flow, which the author calls too random. Font of Power is optional, because it costs 15 max mana.",
       langkah: {
-        id: ["Ley dan Arcane Charge, sampai Wellspring: Arcane Overflow bertahan 1 turn lebih lama.", "Frost Lance untuk Chilled.", "Wayfarer kalau ingin mencari boon, atau Blizzard kalau ingin membekukan."],
-        en: ["Ley and Arcane Charge, up to Wellspring: Arcane Overflow lasts 1 more turn.", "Frost Lance for Chilled.", "Wayfarer if you want to fish for boons, or Blizzard if you want to freeze."],
+        id: ["Dua cabang wajib menurut Momo: Charge di kiri sampai Overload (Overcharge yang mencapai batas memberi 2 Arcane Charge, bukan 1), dan Cataclysm di kiri atas sampai Arcane Echo dan Singularity.", "Ley sampai Wellspring: Arcane Overflow bertahan 1 turn lebih lama.", "Frost Lance untuk Chilled.", "Wayfarer kalau ingin mencari boon, atau Blizzard kalau ingin membekukan."],
+        en: ["The two branches Momo calls mandatory: Charge on the left up to Overload (an Overcharge that reaches its cap gives 2 Arcane Charges instead of 1), and Cataclysm at the upper left up to Arcane Echo and Singularity.", "Ley up to Wellspring: Arcane Overflow lasts 1 more turn.", "Frost Lance for Chilled.", "Wayfarer if you want to fish for boons, or Blizzard if you want to freeze."],
       },
       foto: [
-        g("wizard-tree", "Contoh skill tree 22 poin di cabang Ley dan Charge", "Example skill tree with 22 points in the Ley and Charge branches", true),
+        g("wizard-tree-core", "Node wajib menurut Momo, dengan 9 oath", "The nodes Momo calls mandatory, with all 9 oaths", true),
+        g("wizard-tree", "Contoh skill tree 22 poin di cabang Ley, Charge, dan Cataclysm", "Example skill tree with 22 points in the Ley, Charge and Cataclysm branches", true),
         g("wizard-wellspring", "Node Wellspring", "The Wellspring node"),
       ],
     },
@@ -73,11 +74,13 @@ export const wizard = {
           "Oath III: selalu Resonance. Sesudah Overcharge, regenerasi mana jadi dua kali lipat di turn berikutnya.",
           "Oath V (Dread 25): Oath of Rime. Musuh membeku satu stack lebih cepat, jadi satu Blizzard sudah cukup.",
           "Oath VI (Dread 30): Shatter untuk gerombolan, Ley Conduit untuk menyimpan 1 Arcane Charge.",
+          "Sembilan oath di tree penulisnya: Might, Ward Oath, Resonance, Ruin, Rime, Ley Conduit, Lingering Ice, Long Freeze, Infinity.",
         ],
         en: [
           "Oath III: always Resonance. After an Overcharge, your mana regeneration doubles on the next turn.",
           "Oath V (Dread 25): Oath of Rime. Enemies freeze one stack sooner, so a single Blizzard is enough.",
           "Oath VI (Dread 30): Shatter for groups, Ley Conduit to keep 1 Arcane Charge.",
+          "The nine oaths in the author's tree: Might, Ward Oath, Resonance, Ruin, Rime, Ley Conduit, Lingering Ice, Long Freeze, Infinity.",
         ],
       },
       foto: [
@@ -88,42 +91,59 @@ export const wizard = {
     },
     {
       nama: t("Boon", "Boons"),
-      id: "Archmage dan Starfall adalah dua yang selalu dicari.",
-      en: "Archmage and Starfall are the two everyone looks for.",
+      id: "Urutan Legendary dari Momo, 18 Desember: Encore, Archmage, Starfall.",
+      en: "Momo's order for the Legendaries, 18 December: Encore, Archmage, Starfall.",
       butir: {
         id: [
-          "Legendary: Archmage, Starfall, Encore (terutama di party). Twin Fates kalau dapat di awal.",
+          "Encore: untuk Wizard skill pertama tidak gratis, tapi biayanya jadi semurah Arcane Bolt. Sisa mananya tetap jadi Overcharge.",
+          "Archmage menaikkan batas Overcharge, Starfall menambah satu tembakan Annihilation untuk tiap 3 Arcane Charge. Twin Fates kalau dapat di awal.",
           "Relic: Wildgrowth, Black Ice, Detonation.",
-          "Rare: Arcane Surplus dan Mounting Power, yang saling menguatkan. Sesudahnya Killing Edge, Riptide, Blightcaller.",
+          "Rare: Arcane Surplus, lalu Killing Edge, Riptide, Blightcaller. Mounting Power cuma menghitung skill yang tidak overcharged, jadi kurang cocok dengan urutan skill di atas.",
           "Common: semua yang menambah crit chance dan crit damage.",
           "Untuk build beku: Ice Age dan Absolute Zero.",
         ],
         en: [
-          "Legendary: Archmage, Starfall, Encore (especially in a party). Twin Fates if you find it early.",
+          "Encore: for Wizard the first skill isn't free, but costs only as much as Arcane Bolt. The rest of your mana still becomes Overcharge.",
+          "Archmage raises the Overcharge cap, and Starfall adds one Annihilation volley for every 3 Arcane Charges. Twin Fates if you find it early.",
           "Relic: Wildgrowth, Black Ice, Detonation.",
-          "Rare: Arcane Surplus and Mounting Power, which strengthen each other. After that Killing Edge, Riptide, Blightcaller.",
+          "Rare: Arcane Surplus, then Killing Edge, Riptide, Blightcaller. Mounting Power only counts spells that aren't overcharged, so it fits the skill order above poorly.",
           "Common: anything that adds crit chance and crit damage.",
           "For freeze builds: Ice Age and Absolute Zero.",
         ],
       },
       foto: [
+        g("wizard-boons-core", "Detonation, Starfall, Absolute Zero, dan Archmage", "Detonation, Starfall, Absolute Zero and Archmage", true),
         g("wizard-boons-legendary", "Starfall, Archmage, dan Black Ice", "Starfall, Archmage and Black Ice"),
         g("wizard-boons-freeze", "Boon untuk build beku: Absolute Zero dan Ice Age", "Boons for freeze builds: Absolute Zero and Ice Age"),
       ],
     },
     {
       nama: "Gear",
-      id: "Staff paling penting: tanpa staff yang bagus damage-mu turun sekitar setengah. Pakai staff rare apa pun di awal, lalu The Warden's Tear (epic, dari bahan boss kembar) atau Heartwood Staff. Lengkapi dengan Highwayman Hat untuk crit, Rimeward Robes untuk ward gratis, anting Alphafang atau dua Nightshade, Hunter's Tooth, Packleader's Cloak, dan dua Emerald Ring.",
-      en: "The staff matters most: without a good one your damage drops by about half. Use any rare staff early, then The Warden's Tear (epic, from the twin bosses' materials) or the Heartwood Staff. Add the Highwayman Hat for crit, Rimeward Robes for a free ward, Alphafang earrings or two Nightshade, Hunter's Tooth, Packleader's Cloak and two Emerald Rings.",
+      id: "Staff paling penting: tanpa staff yang bagus damage-mu turun sekitar setengah.",
+      en: "The staff matters most: without a good one your damage drops by about half.",
+      butir: {
+        id: [
+          "Staff: rare apa pun di awal, lalu Heartwood Staff untuk damage. The Warden's Tear (epic, dari bahan boss kembar) lebih cocok untuk support dan solo, kata penulisnya.",
+          "Helm dan armor: Highwayman Hat untuk crit, Rimeward Robes untuk ward gratis.",
+          "Anting: Alphafang atau dua Nightshade. Cincin: dua Emerald Ring.",
+          "Kalung: Hunter's Tooth. Silvereye juga bagus, dengan sekitar 10% crit chance. Punggung: Packleader's Cloak.",
+        ],
+        en: [
+          "Staff: any rare one early, then the Heartwood Staff for damage. The author calls The Warden's Tear (epic, from the twin bosses' materials) a better fit for support and solo.",
+          "Helmet and armour: Highwayman Hat for crit, Rimeward Robes for a free ward.",
+          "Earrings: Alphafang or two Nightshade. Rings: two Emerald Rings.",
+          "Necklace: Hunter's Tooth. Silvereye is good too, with about 10% crit chance. Back: Packleader's Cloak.",
+        ],
+      },
     },
     {
       nama: "Heirloom",
-      id: "Ley-Bound Codex (level 25, 900 Rune) paling banyak dipilih, karena memberi 1 Arcane Charge tiap turn selama Overflow. Hoarfrost Locket untuk support yang membekukan musuh. Mirrorglass Focus memberi damage terbesar tapi paling sulit dimainkan.",
-      en: "Ley-Bound Codex (level 25, 900 Runes) is the most popular pick, because it gives 1 Arcane Charge every turn during Overflow. Hoarfrost Locket suits supports who freeze enemies. Mirrorglass Focus gives the most damage but is the hardest to play.",
+      id: "Ley-Bound Codex (level 25, 900 Rune) paling gampang dan paling banyak dipilih, karena memberi 1 Arcane Charge tiap turn selama Overflow. Momo sendiri memakai Mirrorglass Focus (level 10, 350 Rune): damage terbesar, tapi kamu harus terus berganti skill. Hoarfrost Locket (600 Rune) untuk support yang membekukan musuh.",
+      en: "Ley-Bound Codex (level 25, 900 Runes) is the easiest and most popular pick, because it gives 1 Arcane Charge every turn during Overflow. Momo uses Mirrorglass Focus (level 10, 350 Runes): the most damage, but you have to keep changing spells. Hoarfrost Locket (600 Runes) suits supports who freeze enemies.",
       foto: [g("wizard-heirlooms", "Tiga heirloom Wizard: Mirrorglass Focus, Hoarfrost Locket, Ley-Bound Codex", "The three Wizard heirlooms: Mirrorglass Focus, Hoarfrost Locket, Ley-Bound Codex", true)],
     },
     { nama: t("Main sebagai support", "Playing support"), id: "Isi Con jauh lebih banyak, pakai Arcane Barrier ke teman, dan bekukan musuh terus-menerus. Di sini Encore dan Hoarfrost Locket paling berguna.", en: "Put far more into Con, use Arcane Barrier on your allies, and keep enemies frozen. This is where Encore and Hoarfrost Locket help most." },
-    { nama: "Solo", id: "Bisa, tapi sulit sampai oath-mu banyak. Di bawah Dread 30-40 lebih baik bawa teman. Kalau tetap solo, ulur waktu dengan freeze, ward, dan mana potion sampai ledakanmu siap, dan cari lifesteal.", en: "Possible, but hard until you have many oaths. Below Dread 30 to 40, bring a partner. If you still go solo, stall with freezes, wards and mana potions until your burst is ready, and look for lifesteal." },
+    { nama: "Solo", id: "Bisa, tapi sulit sampai oath-mu banyak. Di bawah Dread 30-40 lebih baik bawa teman. Kalau tetap solo, ulur waktu dengan freeze, ward, dan mana potion sampai ledakanmu siap, dan cari lifesteal sampai sekitar 12-15%. Untuk solo, Momo memakai 2 Con untuk setiap 1 Int.", en: "Possible, but hard until you have many oaths. Below Dread 30 to 40, bring a partner. If you still go solo, stall with freezes, wards and mana potions until your burst is ready, and look for lifesteal, about 12 to 15%. For solo, Momo uses 2 Con for every 1 Int." },
     { nama: t("Sejak Christmas Update", "Since the Christmas Update"), id: "Catatan resminya tidak mengubah angka skill Wizard. Yang melemah adalah Dread Relic yang biasa dipakai, Vow Ring dan Crown of Thorns.", en: "The official notes change no Wizard skill numbers. What got weaker are the usual Dread Relics, Vow Ring and Crown of Thorns." },
   ],
 };
@@ -252,6 +272,7 @@ export const boss = {
   judul: t("Tips tiap boss dari pemain", "Boss tips from players"),
   ket: t("Dikumpulkan dari obrolan 12 utas build, 19 sampai 26 Desember. Ini pengalaman pemain, bukan catatan developer.", "Collected from the chat in 12 build threads, 19 to 26 December. These are players' experiences, not developer notes."),
   baris: [
+    { nama: "Sable", id: "Boss burung gagak di zone pertama. Tiap ronde dia mengumumkan satu larangan di tengah layar. No Guarding: jangan Guard di ronde itu. Kneel: jangan menyerang dia di giliranmu. No Healing: jangan pakai skill atau item penyembuh, sedangkan lifesteal dan pasif aman. Kalau dilanggar, mahkotanya memukulmu.", en: "The raven boss of the first zone. Each round he announces one rule in the middle of the screen. No Guarding: don't Guard this round. Kneel: don't attack him on your turn. No Healing: don't use a healing skill or item, while lifesteal and passives are safe. Break the rule and the crown strikes you." },
     { nama: "Oriel", id: "Serangan areanya sering menghabisi summon Soulwarden dan pemain dengan HP kecil. Paladin paling mudah mengalahkannya.", en: "Area attacks that often wipe out a Soulwarden's summons and anyone with little health. A Paladin has the easiest time in this fight." },
     { nama: t("Gua tambang (Rootmaw dan Ironsnout)", "The mine cave (Rootmaw and Ironsnout)"), id: "Sumber Orehide Girdle, sabuk dengan lifesteal. Rootmaw membuka pertarungan dengan Daze yang memotong dodge dan block, dan banyak run solo berakhir di sini. Datang sesudah setengah gear-mu jadi. Kalau dia menangkapmu di dalam gua, dia menyerang lebih dulu. Waktu lift mau berangkat, kamu punya 45 detik untuk kembali.", en: "The source of the Orehide Girdle, a belt with lifesteal. Rootmaw opens with a Daze that cuts dodge and block, and many solo runs end here. Come once half your gear is done. If it catches you inside the cave, it attacks first. When the lift is about to leave, you have 45 seconds to get back." },
     { nama: "Murkwyrm, Thorn Garden, Hexmaw", id: "Tiga yang paling sering disarankan untuk dilewati kalau kamu tidak butuh drop-nya. Pertarungan Hexmaw sangat lama tanpa serangan area.", en: "The three that players most often tell you to skip unless you need the drop. The Hexmaw fight drags on if you have no area attacks." },
@@ -304,11 +325,44 @@ export const belanja = {
     { nama: t("Membakar boon", "Burning boons"), id: "Cabang Wayfarer di skill tree punya Ash Reading: kamu bisa membakar satu boon supaya diganti yang lain, kadang dengan tingkat lebih tinggi. Berguna untuk membuang boon yang tidak cocok dengan class-mu.", en: "The Wayfarer branch of the skill tree has Ash Reading: burn a boon and another takes its place, sometimes of a higher rarity. It is a good way to get rid of boons that don't suit your class." },
     {
       nama: "Shrine of Oaths",
-      id: "Oath di sini berlaku sampai camp berikutnya dan selalu punya harga. Oath of Apothecary paling serbaguna: minum potion tidak memakan turn. Oath of the Hollow Crown untuk damage: musuh terkuat menerima 30% damage lebih, tapi juga memukul lebih keras.",
-      en: "Oaths here last until the next camp and always have a price. The Oath of Apothecary is the most useful: drinking a potion costs no turn. The Oath of the Hollow Crown is for damage: the strongest enemy takes 30% more damage, but also hits harder.",
+      id: "Oath di sini berlaku sampai run selesai, kata seorang pemain Stormslinger, dan selalu punya harga. Boleh juga tidak memilih apa pun.",
+      en: "Oaths here last for the whole run, says one Stormslinger player, and always have a price. You can also choose none.",
+      butir: {
+        id: [
+          "Paling serbaguna: Oath of Apothecary. Minum potion tidak memakan turn.",
+          "Untuk damage: Oath of the Hollow Crown. Musuh terkuat menerima 30% damage lebih, tapi juga memukul lebih keras.",
+          "Untuk class yang sering membunuh: Oath of the Reaper. Tiap kill menyembuhkan 12% HP, tapi boss menerima 12% damage lebih sedikit darimu.",
+          "Untuk boss di Hollow: Giant-Slayer. Bonusnya sekarang +12%, turun dari +20%.",
+        ],
+        en: [
+          "Most useful overall: Oath of Apothecary. Drinking a potion costs no turn.",
+          "For damage: Oath of the Hollow Crown. The strongest enemy takes 30% more damage, but also hits harder.",
+          "For classes that kill often: Oath of the Reaper. Each kill heals 12% of your health, but bosses take 12% less damage from you.",
+          "For the Hollow's bosses: Giant-Slayer. Its bonus is now +12%, down from +20%.",
+        ],
+      },
       foto: [g("oath-hollow-crown", "Oath of the Hollow Crown", "Oath of the Hollow Crown"), g("oath-blood", "Oath of Blood sesudah Christmas Update", "Oath of Blood after the Christmas Update")],
     },
     { nama: t("Batas crit", "Crit caps"), id: "Di atas 100%, tambahan crit damage makin sedikit nilainya dan tidak pernah mencapai 175%. Crit chance juga punya batas, dan dari Emerald Ring serta boon saja biasanya sudah cukup, jadi 10 Dex sudah banyak untuk hampir semua class.", en: "Past 100%, extra crit damage counts for less and never reaches 175%. Crit chance has a cap too, and Emerald Rings and boons usually get you there, so 10 Dex is plenty for almost every class." },
+    {
+      nama: "Vow",
+      id: "Vow menaikkan Dread. Pilihan ini dari seorang pemain Stormslinger, 22 Desember, dan dia menyebutnya pendapat pribadi.",
+      en: "Vows raise your Dread. These choices are from one Stormslinger player, 22 December, who calls them a personal opinion.",
+      butir: {
+        id: [
+          "Ambil: vow Eclipse paling dulu, lalu Thornhide, Cold Embers, Picked Clean, No Respite, Spoiled Supplies, dan semua vow The Grimwood dan The Hollow Below.",
+          "Hindari: Sharpened Fangs karena menaikkan damage musuh, Deep Oath karena tidak menambah Dread, dan Waning Light.",
+          "Pikir dulu: Swarming Wilds, Gilded Hunt, Bloodscent, Elder Wilds, Grimwood Fog, Stirred Depths.",
+          "Deeper Woods diperdebatkan. Dia mengambilnya, tapi pemain lain menyebutnya kesalahan.",
+        ],
+        en: [
+          "Take: the Eclipse vows first, then Thornhide, Cold Embers, Picked Clean, No Respite, Spoiled Supplies, and every The Grimwood and The Hollow Below vow.",
+          "Avoid: Sharpened Fangs because it raises enemy damage, Deep Oath because it adds no Dread, and Waning Light.",
+          "Think first: Swarming Wilds, Gilded Hunt, Bloodscent, Elder Wilds, Grimwood Fog, Stirred Depths.",
+          "Deeper Woods is disputed. This player takes it, but another calls that a mistake.",
+        ],
+      },
+    },
     { nama: "Dread Relic", id: "Sumber yang paling pasti adalah Dread Champion. Vow Champion's Road menambah kemunculannya.", en: "The most reliable source is a Dread Champion. The Champion's Road vow makes them appear more often." },
   ],
 };
@@ -319,7 +373,27 @@ export const subclass = {
   baris: [
     { nama: "Devourer (Brawler)", id: "Boss-nya Ember Eater, yang langsung membunuhmu kalau HP-mu di bawah 25%. Bawa Priest untuk menghapus Witchfire, simpan Slip Counter, dan pukul para thrall. Kumpulkan stack dengan pukulan biasa, lalu pakai Haymaker untuk damage besar.", en: "The boss is the Ember Eater, which kills you outright once you drop below 25% health. Bring a Priest to clear Witchfire, keep Slip Counter ready, and hit the thralls. Build stacks with your basic attack, then use Haymaker for the big damage." },
     { nama: "Soulwarden (Wizard)", id: "Capai Hollow, lalu kalahkan Barrow King di Sunken Barrow. Titik itu tidak selalu muncul di peta. Pertarungannya termasuk mudah.", en: "Reach the Hollow, then beat the Barrow King at the Sunken Barrow. That stop does not always appear on the map. The fight itself is fairly easy." },
-    { nama: "Stormslinger (Ranger)", id: "Putuskan langkahmu sebelum giliranmu tiba. Kalau kamu diam sekitar 3 detik, boss-nya menembakmu sampai mati. Satu trio berhasil tanpa Priest atau Paladin.", en: "Decide your move before your turn comes. If you wait about 3 seconds, the boss shoots you dead. One trio managed it without a Priest or Paladin." },
+    {
+      nama: "Stormslinger (Ranger)",
+      id: "Butuh Ranger level 25 dan run di Dread 25 atau lebih. Quest-nya juga 1.000 Rune, di lobi: Rune Wilds, lalu Subclasses.",
+      en: "You need a level 25 Ranger and a run on Dread 25 or higher. The quest costs 1,000 Runes too, in the lobby: Rune Wilds, then Subclasses.",
+      langkah: {
+        id: [
+          "Capai bagian kedua Hollow, sesudah camp 2 atau 3, lalu pilih event The Stormbreak kalau muncul di peta.",
+          "Maju lalu belok kiri dan panjat rintangannya. Putar alat cuacanya sampai semua panah menghadap ke tengah, sebelum waktunya habis.",
+          "Berdiri di pinggir arena, karena petir besar menyambar bagian tengah. Tekan E di NPC untuk mulai.",
+          "Putuskan langkahmu sebelum giliranmu tiba. Kalau kamu diam sekitar 3 detik, boss-nya menembakmu sampai mati.",
+          "Di bawah setengah HP dia jauh lebih kuat. Tahan damage di dekat titik itu, lalu habiskan sisanya sekaligus.",
+        ],
+        en: [
+          "Reach the second part of the Hollow, after camp 2 or 3, and pick The Stormbreak event if it shows on the map.",
+          "Go straight, then left, and climb the obstacles. Turn the weather devices until every arrow points to the middle, before the time runs out.",
+          "Stand at the edge of the arena, because heavy lightning strikes the middle. Press E at the NPC to start.",
+          "Decide your move before your turn comes. If you wait about 3 seconds, the boss shoots you dead.",
+          "Below half health he gets much stronger. Hold your damage near that point, then finish the rest in one go.",
+        ],
+      },
+    },
     { nama: "Mistwalker (Rogue)", id: "Langkahnya tidak ditulis lengkap di utas mana pun. Ada video langkah demi langkahnya di daftar panduan di bawah.", en: "No thread writes the steps out in full. There is a step-by-step video in the guide list below." },
   ],
 };
