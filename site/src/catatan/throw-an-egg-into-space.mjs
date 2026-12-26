@@ -2,6 +2,7 @@
 // sub-announcements, update-log, dan codes di Discord resminya (disalin pemilik situs 19 dan 20 Des 2026),
 // event resmi gamenya di Roblox, badge resminya beserta jumlah pemain yang mendapatkannya (API Roblox,
 // 19 Des 2026 16.45 UTC+4), dan deskripsi resminya. Tanggal arena = tanggal badge atau event-nya dibuat.
+// Ditambah update log DRAGON UPDATE (26 Des 2026) dan event resminya di Roblox.
 // Nama arena, pet, dan tombol verbatim. Tak ada yang diuji di dalam game.
 export default {
   // Halaman /update/ dan /panduan/ (lib/halaman-game.mjs).
@@ -16,21 +17,21 @@ export default {
       en: "Arena order, how many players have made it, the rarest pet tiers, and the settings that save you time.",
     },
   },
-  diperbarui: "2026-12-24T19:19:00Z",
+  diperbarui: "2026-12-26T02:37:00Z",
   ringkas: {
     id: "Throw An Egg Into Space adalah game simulator di Roblox dari Port Studioz. Kamu melempar telur setinggi mungkin, menetaskan pet, lalu menaruh pet di kandang supaya menghasilkan cash. Gamenya muncul di Roblox pada 10 November 2026, dan pada 19 Desember rekornya sudah 480 ribu pemain sekaligus.",
     en: "Throw An Egg Into Space is a simulator on Roblox by Port Studioz. You throw your egg as high as you can, hatch a pet, then put it in your pen to earn cash. It appeared on Roblox on 10 November 2026, and by 19 December its record was 480 thousand players at once.",
   },
   mendatang: [
     {
-      sampai: "2026-12-25T18:00:00Z",
-      id: ["CHRISTMAS DAY, 25 Desember, 21.00 WIB", "Event LIVE bersama semua pemain di server-mu, dengan satu Admin Abuse sebelum dan satu lagi sesudahnya."],
-      en: ["CHRISTMAS DAY, 25 December, 14:00 UTC", "A LIVE event with everyone in your server, with one Admin Abuse before it and another right after."],
-    },
-    {
       sampai: "2026-12-26T15:00:00Z",
       id: ["LUCK HOUR, 26 Desember, 21.00 WIB", "Satu jam dengan x5 Luck di tiap lemparan, lalu x10 Luck di 15 menit terakhir. Auto Throw juga ikut dihitung."],
       en: ["LUCK HOUR, 26 December, 14:00 UTC", "One hour of x5 Luck on every throw, then x10 Luck in the last 15 minutes. It works with Auto Throw too."],
+    },
+    {
+      sampai: "2027-01-02T15:00:00Z",
+      id: ["NEW YEAR ADMIN ABUSE, 2 Januari, 21.00 WIB", "Satu jam dengan x10 Luck dan hadiah gratis. Masuk sebelum mulai dan tetap di game sampai selesai."],
+      en: ["NEW YEAR ADMIN ABUSE, 2 January, 14:00 UTC", "One hour with x10 Luck and free gifts. Be in the game when it starts, and stay to the end."],
     },
     {
       sampai: "2027-01-07T23:59:00Z",
@@ -39,14 +40,16 @@ export default {
     },
   ],
   ejaan: [
+    { kode: "YINYANG", id: "YIN dan YANG disambung tanpa spasi", en: "YIN and YANG joined together, no space" },
+    { kode: "110KLIKES", id: "angka 110, huruf K, lalu LIKES, semuanya disambung", en: "the number 110, the letter K, then LIKES, all joined together" },
     { kode: "METEOR", id: "huruf besar semua", en: "all capitals" },
     { kode: "TOSSCREW", id: "TOSS dan CREW disambung tanpa spasi", en: "TOSS and CREW joined together, no space" },
     { kode: "HOHOHO", id: "HO ditulis tiga kali, tanpa spasi", en: "HO written three times, no space" },
     { kode: "70KLIKES", id: "angka 70, huruf K, lalu LIKES, semuanya disambung", en: "the number 70, the letter K, then LIKES, all joined together" },
   ],
   ditolak: {
-    id: "Setiap kali target like baru tercapai, developer mengganti kode LIKES yang lama di deskripsi gamenya. Jadi kalau 60KLIKES ditolak, coba 70KLIKES. Kolom kodenya ada di ikon gerigi di kanan atas.",
-    en: "Each time the game reaches a new like goal, the developer replaces the old LIKES code in the game's description. If 60KLIKES is rejected, try 70KLIKES. The code box is behind the Gear icon at the top right.",
+    id: "Kode LIKES berganti seiring jumlah like gamenya. Yang terbaru 110KLIKES, dari update log 26 Desember. Jadi kalau 60KLIKES atau 70KLIKES ditolak, coba yang itu. Kolom kodenya ada di ikon gerigi di kanan atas.",
+    en: "The LIKES codes change as the game collects more likes. The newest is 110KLIKES, from the 26 December update log. If 60KLIKES or 70KLIKES is rejected, try that one. The code box is behind the Gear icon at the top right.",
   },
   angka: [
     {
@@ -69,6 +72,7 @@ export default {
         { nama: "The PC", id: "91 ribu pemain. Ditambahkan 12 Desember.", en: "91 thousand players. Added on 12 December." },
         { nama: "???", id: "53 ribu pemain. Ditambahkan 12 Desember, dan jadi pintu ke area Infinity.", en: "53 thousand players. Added on 12 December, and the way into the Infinity areas." },
         { nama: { id: "Area Infinity", en: "Infinity areas" }, id: "Ada di ??? sejak 19 Desember: Earth Incursion, Twin Suns (peluang 1 banding 4), Galaxy Collision (1 banding 10), dan Black Hole (1 banding 75). Peluang Black Hole awalnya 1 banding 200.", en: "Found at ??? since 19 December: Earth Incursion, Twin Suns (1 in 4), Galaxy Collision (1 in 10) and Black Hole (1 in 75). The Black Hole started out at 1 in 200." },
+        { nama: "5 DRAGON WORLDS", id: "Dari DRAGON UPDATE. Lempar ke ???, dan seekor naga bisa merebut telurmu. Ada 30 pet baru, dan king pet FAT KING DRAGON bisa didapat di ???.", en: "From the DRAGON UPDATE. Throw into ??? and a dragon can grab your egg. There are 30 new pets, and the FAT KING DRAGON king pet can be earned in ???." },
       ],
     },
     {
@@ -82,6 +86,7 @@ export default {
         { nama: "Eternal", id: "Lebih langka daripada Secret. Pernah didapat 3,3 juta pemain.", en: "Rarer than Secret. Hatched by 3.3 million players." },
         { nama: "Divine", id: "Tingkat paling langka yang punya badge. Pernah didapat 1,1 juta pemain.", en: "The rarest tier with its own badge. Hatched by 1.1 million players." },
         { nama: "Rainbow", id: "Varian warna yang punya badge sendiri. Rainbow Egg juga dijual di Present Shop.", en: "A variant with its own badge. The Present Shop also sells a Rainbow Egg." },
+        { nama: "YIN & YANG", id: "Dari DRAGON UPDATE. Lebih langka daripada Dark Matter, dengan hasil cash 50 kali lipat.", en: "From the DRAGON UPDATE. Rarer than Dark Matter, and they earn x50." },
         { nama: "FROZEN", id: "Varian dari Blizzard, dengan hasil cash dan harga jual dua kali lipat.", en: "A variant from Blizzards that earns and sells for 2x." },
         { nama: "Meteor", id: "Pet dari hujan meteor, dengan hasil cash 1,5 kali lipat.", en: "Pets from meteor showers, which earn 1.5x." },
         { nama: { id: "Ukuran raksasa", en: "Giant sizes" }, id: "COLOSSAL, TITANIC, dan BEHEMOTH. Salah satunya cukup untuk badge Big Game.", en: "COLOSSAL, TITANIC and BEHEMOTH. Any of them unlocks the Big Game badge." },
@@ -117,6 +122,7 @@ export default {
         { nama: "Present Shop", id: "Tangkap hadiah selama melempar, lalu tukar dengan Rainbow Egg, Super Lucky Throws, pet FROZEN, atau cash. Gingerbread Pen harganya 4.000 hadiah, dan satu pet besar yang berganti tiap minggu 3.000 hadiah. Stoknya diisi ulang setiap hari.", en: "Catch presents while you throw, then spend them on a Rainbow Egg, Super Lucky Throws, a FROZEN pet or cash. The Gingerbread Pen costs 4,000 presents, and a big pet that changes every week costs 3,000. The stock refills daily." },
         { nama: "Blizzard", id: "Badai di seluruh server sejam sekali, tepat di awal jam. Sebelum 19 Desember masih setiap 30 menit. Dua dari lima lemparan menghasilkan pet FROZEN.", en: "A server-wide storm once an hour, on the hour. It was every 30 minutes before 19 December. Two in five tosses come out FROZEN." },
         { nama: { id: "Hujan meteor", en: "Meteor showers" }, id: "Setiap jam di menit 15, 30, dan 45.", en: "Every hour at :15, :30 and :45." },
+        { nama: "STARFALL", id: "Setiap 30 menit. Masuk lewat gate, tangkap bintang jatuh, dan menangkan hadiah.", en: "Every 30 minutes. Go through the gate, catch falling stars and win presents." },
         { nama: "Stardust Egg", id: "Gratis di kandangmu setiap 12 jam. Isinya selalu HUGE, dan GOLD atau lebih bagus.", en: "Free at your pen every 12 hours, always HUGE and GOLD or better." },
         { nama: { id: "Hadiah harian", en: "Daily prizes" }, id: "Tiga hadiah tiap hari, di 20, 60, dan 120 hadiah Natal.", en: "Three prizes a day, at 20, 60 and 120 presents." },
       ],
@@ -141,7 +147,7 @@ export default {
         en: "This covers trades in the game and on the official Discord.",
       },
       baris: [
-        { nama: { id: "Di dalam game", en: "In the game" }, id: "Ada peringatan sebelum kamu menyetujui trade yang sangat tidak adil.", en: "You get a warning before a really unfair deal." },
+        { nama: { id: "Di dalam game", en: "In the game" }, id: "Ada peringatan sebelum kamu menyetujui trade yang sangat tidak adil. Sejak DRAGON UPDATE, sampai 20 pet bisa ditukar sekaligus.", en: "You get a warning before a really unfair deal. Since the DRAGON UPDATE you can trade up to 20 pets at once." },
         { nama: { id: "Di Discord", en: "On Discord" }, id: "Pakai perintah /trade dan isi formulirnya. Kedua pemain harus setuju lewat DM sebelum masuk ke channel privat.", en: "Use the /trade command and fill out the form. Both players have to accept in a DM before they get a private channel." },
         { nama: { id: "Penipu", en: "Scammers" }, id: "Laporkan ke staf lewat tiket di Discord resminya.", en: "Report them to the staff through a ticket on the official Discord." },
       ],
@@ -231,8 +237,8 @@ export default {
     },
     {
       soal: "kode",
-      id: ["Kode baru mengikuti jumlah like", "Contohnya 30KLIKES, 60KLIKES, dan 70KLIKES. Kode yang lama biasanya hilang dari deskripsi begitu yang baru keluar, jadi pakai secepatnya."],
-      en: ["New codes follow the like count", "Examples are 30KLIKES, 60KLIKES and 70KLIKES. The old one tends to leave the description once a new one is out, so use it quickly."],
+      id: ["Kode baru mengikuti jumlah like", "Contohnya 30KLIKES, 60KLIKES, 70KLIKES, dan 110KLIKES. Kode yang lama biasanya tidak dipajang lagi begitu yang baru keluar, jadi pakai secepatnya."],
+      en: ["New codes follow the like count", "Examples are 30KLIKES, 60KLIKES, 70KLIKES and 110KLIKES. The old one is usually no longer listed once a new one is out, so use it quickly."],
     },
     {
       soal: "update",
