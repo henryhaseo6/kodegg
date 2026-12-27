@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T14:11:50.000Z",
+ "updatedAt": "2026-12-27T14:42:14.572Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -9236,6 +9236,42 @@
   ],
   "snipe-for-animals": [
    {
+    "id": "1586753368292986964",
+    "waktu": "2026-12-27T14:29:36.624Z",
+    "url": "https://discord.com/channels/1573670144268574863/1573674628704894986/1586752920219815937",
+    "jenis": "update",
+    "sampai": "2027-01-02",
+    "judul": {
+     "id": "THE GOLDEN WEEK UPDATE",
+     "en": "THE GOLDEN WEEK UPDATE"
+    },
+    "isi": {
+     "id": "Natal sudah berakhir dan Goblin mengambil alih, dengan Golden Chest Event, Goblin Gold Mine, dan Gold Eggs. Golden Chest tersedia sampai 2 Januari.",
+     "en": "Christmas is over and the Goblins have taken over, with the Golden Chest Event, Goblin Gold Mine, and Gold Eggs. The Golden Chest leaves on 2 January."
+    },
+    "rincian": {
+     "id": [
+      "Golden Chest Event: masuk ke Golden Chest dan curi harta karun naga, hancurkan tumpukan emas untuk menemukan Gold Eggs, dibuka tiap 30 menit pada menit :15 dan :45",
+      "Goblin Gold Mine: Candy Cane diganti GOLD, dibuka tiap 30 menit pada menit :00 dan :30",
+      "Goblin Shop: dapatkan Goblin Coins lalu belanja di Goblin Shop yang baru",
+      "Goblin Dice: menyalin roll terbaikmu",
+      "Goblin Potion: membuka 7x Goblin Mutation dan aura eksklusifnya",
+      "Gold Eggs: 6 hewan baru dengan berbagai ukuran dan mutation, termasuk TITANICS, dan ada Golden Treasure Dragon",
+      "Bounty Hunter: kembali dengan daily quest dan hadiah"
+     ],
+     "en": [
+      "Golden Chest Event: enter the Golden Chest and steal the dragon's treasure, smash gold piles to find Gold Eggs, opens every 30 minutes at :15 and :45",
+      "Goblin Gold Mine: Candy Canes are replaced with GOLD, opens every 30 minutes at :00 and :30",
+      "Goblin Shop: earn Goblin Coins and shop at the new Goblin Shop",
+      "Goblin Dice: copies your best roll",
+      "Goblin Potion: unlocks the 7x Goblin Mutation and its exclusive aura",
+      "Gold Eggs: 6 new animals in different sizes and mutations, including TITANICS, plus the Golden Treasure Dragon",
+      "Bounty Hunter: returns with daily quests and rewards"
+     ]
+    },
+    "besar": true
+   },
+   {
     "id": "1586017679905394850",
     "waktu": "2026-12-25T13:44:45.058Z",
     "url": "https://discord.com/channels/1573670144268574863/1573674628704894986/1586016855242579989",
@@ -13680,7 +13716,9 @@
   "1586739648674275534": "371b58e22589",
   "1586745587615906877": "a40717783e81",
   "1586746840315854952": "5005c0a3f2ce",
-  "1586747237885546658": "3074800650f5"
+  "1586747237885546658": "3074800650f5",
+  "1586753442955919421": "4d6fbe087e0b",
+  "1586753368292986964": "fc0749eb21e1"
  },
  "ditahan": []
 }
