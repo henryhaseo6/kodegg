@@ -458,6 +458,23 @@ export const PENGUMUMAN_MANUAL = [
     game: "road-to-area-51", platform: "roblox", server: "Road to Area 51 #announcements", dariTeks: true, ...e,
     url: `https://discord.com/channels/1575963981313474720/1575966903778672691/${id}`, kode: kode.map((code) => ({ code })),
   })),
+  // Meme Defense — #codes, #announcements, #general (ekspor pemilik situs 27 Des 2026). Kode rilis dimatikan developer sesudah 24 jam.
+  // Empat kode rilisnya tak pernah ditulis di Discord ("in the WIKI UI"): nama dan hadiahnya dari Beebom, dan ikut mati menurut
+  // kalimat yang sama (penulisnya bicara sebagai developer di #general; pemain melaporkan semua kode ditolak sejak 26 Des 14.08 UTC).
+  ...[
+    { waktu: "2026-12-26T20:18:51Z", kanal: "codes/1393715304827195513/1586478424896180436", berlaku: "2026-12-28T20:18:51Z",
+      teks: "`100KFAVOURITES` - 15 trait shards (level req 15)\n`10KLIKES` - 1k gems (level req 15)\n`3MVISITS` - 750 gems, 10 trait shards\n\nAll 3 expire in 2 days!",
+      kode: { "100KFAVOURITES": "15 trait shards (level req 15)", "10KLIKES": "1k gems (level req 15)", "3MVISITS": "750 gems, 10 trait shards" } },
+    { waktu: "2026-12-26T19:31:35Z", kanal: "general/1393887956875481158/1586466527278923940", mati: true, berlaku: "2026-12-26T14:00:00Z", teks: "will release new codes today the old release codes were disabled after 24 hours",
+      kode: { ROBLOXISSUE: null, MORETRAITS: "30 Trait Shards", RELEASE: "2K Gems, 5 Cubes, and 20 Trait Shards", "1YEAREDELAY": "5 Locks, 1K Gems, and 20 Trait Shards",
+        DELAYDEFENDERS: "2K Gems, and 20 Cubes", ONEMOREDELAY: "5 Cursed Fingers, 5 Locks, and 1K Gems", SORRYFOREA: "1K Gems, and 10 Cubes" } },
+    { waktu: "2026-12-25T10:34:48Z", kanal: "announcements/1393714979072643214/1585969055934713968", mati: true, teks: "use code\nROBLOXISSUE", kode: { ROBLOXISSUE: null } },
+    { waktu: "2026-12-24T23:07:52Z", kanal: "announcements/1393714979072643214/1585796184188919820", mati: true, teks: "NEW CODE `MORETRAITS`", kode: { MORETRAITS: "30 Trait Shards" } },
+  ].map(({ kanal, kode, ...e }) => ({
+    game: "meme-defense", platform: "roblox", server: `Meme Defense #${kanal.split("/")[0]}`, dariTeks: true, ...e,
+    url: `https://discord.com/channels/1290114207462854737/${kanal.split("/").slice(1).join("/")}`,
+    kode: Object.entries(kode).map(([code, reward]) => ({ code, ...(reward ? { reward } : {}) })),
+  })),
   // Doomsday Defense — #codes (ekspor pemilik situs 25 Des 2026). Isinya cuma kode, tanpa hadiah dan masa berlaku. Pesan teratasnya
   // "These will expire next update!" tak menyebut kode yang mana: jadi catatan di halamannya, bukan endsAt. Update 3 dijadwalkan 30 Des
   // 17.00 UTC → cek kode lama sesudah itu.

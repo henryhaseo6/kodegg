@@ -190,6 +190,11 @@ export const ROBLOX_REDEEM_NOTE = {
     id: "Kamu harus bergabung dengan grup Roblox Road to Area 51 dulu. Kalau kode baru ditolak, coba masuk ke server yang baru.",
     links: [{ label: "Road to Area 51", url: "https://www.roblox.com/communities/51718762" }],
   },
+  // "(level req 15)" pada dua dari tiga kode (#codes, 26 Des 2026).
+  "meme-defense": {
+    en: "100KFAVOURITES and 10KLIKES need level 15.",
+    id: "100KFAVOURITES dan 10KLIKES butuh level 15.",
+  },
   // Angka 5 dari Roblox Den; developer menulis "a certain amount of wins in-game" (#announcements, 2 Mar 2025).
   "skibidi-tower-defense": {
     en: "You need at least 5 wins before you can redeem codes.",

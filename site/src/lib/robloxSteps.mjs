@@ -370,6 +370,22 @@ export const LANGKAH_STANDAR = {
 };
 
 export const LANGKAH_MANUAL = {
+  // "Codes in the WIKI UI > Check the top of your screen in the lobby!" (#announcements, 24 Des 2026); pemain: "go to index and go to codes"
+  // (#general, 26 Des 2026). Beebom masih menunjuk tombol tiket di kiri atas.
+  "meme-defense": {
+    id: [
+      "Jalankan Meme Defense di Roblox dan tunggu sampai kamu ada di lobby",
+      "Buka Wiki lewat tombol di bagian atas layar",
+      "Pilih bagian Codes",
+      "Ketik kodenya persis seperti tertulis, lalu konfirmasi",
+    ],
+    en: [
+      "Launch Meme Defense on Roblox and wait until you are in the lobby",
+      "Open the Wiki from the top of the screen",
+      "Go to the Codes section",
+      "Type the code exactly as written, then confirm",
+    ],
+  },
   // Dari FAQ resmi developernya (biggames.io/faq/pet-simulator-99, 23 Des 2026), bukan dari membuka gamenya.
   petsim99: {
     id: [
