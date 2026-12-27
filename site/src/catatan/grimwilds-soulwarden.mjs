@@ -5,8 +5,8 @@ import { g, t } from "./grimwilds-gambar.mjs";
 export const soulwarden = {
   judul: t("Build Soulwarden", "Soulwarden build"),
   ket: t(
-    "Subclass Wizard yang bertarung lewat dua summon, Soul Knight dan Heavy Bow Marksman. Dasarnya Soulwarden 101 karya sailzers (6 Desember), diperbarui dengan jawaban penulisnya dan pemain senior di utas yang sama sampai 26 Desember, termasuk urutan skill tree baru dari penulisnya, 19 Desember.",
-    "The Wizard subclass that fights through two summons, the Soul Knight and the Heavy Bow Marksman. Based on sailzers's Soulwarden 101 (6 December), brought up to date with answers from the author and veteran players in the same thread until 26 December, including the author's new skill tree order from 19 December.",
+    "Subclass Wizard yang bertarung lewat dua summon, Soul Knight dan Heavy Bow Marksman. Dasarnya Soulwarden 101 karya sailzers (6 Desember), diperbarui dengan jawaban penulisnya dan pemain senior di utas yang sama sampai 27 Desember, termasuk urutan skill tree baru dari penulisnya, 19 Desember.",
+    "The Wizard subclass that fights through two summons, the Soul Knight and the Heavy Bow Marksman. Based on sailzers's Soulwarden 101 (6 December), brought up to date with answers from the author and veteran players in the same thread until 27 December, including the author's new skill tree order from 19 December.",
   ),
   baris: [
     {
@@ -36,7 +36,7 @@ export const soulwarden = {
           "Empower (15 mana): memperkuat satu summon. Heavy Bow menambah chain dan paling stabil, Greatsword memukul lebih keras tapi menghabiskan chain, Tower Shield untuk bertahan.",
           "Invoke (10 mana): menyuruh summon menyerang. Pale Reaper memukul makin keras kalau HP target makin sedikit.",
           "Ghastly Armament (12 mana): summon terus menyerang target itu selama 2 turn tanpa disuruh, 3 turn dengan node Legion.",
-          "Soul Imbue (12 mana): mengulang perintah sesudahnya. Pakai ke dirimu sendiri. Invoke tidak ikut diulang.",
+          "Soul Imbue (12 mana): mengulang perintah sesudahnya. Pakai ke dirimu sendiri. Invoke dan Empower tidak ikut diulang.",
           "Unburden (10 mana): meledakkan chain. Hampir tidak pernah sepadan, karena crit dan bonus damage-mu ikut hilang.",
           "Grave Union (40 mana): ult.",
         ],
@@ -45,7 +45,7 @@ export const soulwarden = {
           "Empower (15 mana): strengthens one summon. Heavy Bow adds chains and is the steadiest, Greatsword hits harder but uses up the chains, Tower Shield is for defence.",
           "Invoke (10 mana): orders a summon to attack. The Pale Reaper hits harder the lower the target's health is.",
           "Ghastly Armament (12 mana): your summons keep attacking that target for 2 turns without orders, 3 turns with the Legion node.",
-          "Soul Imbue (12 mana): repeats the order that follows. Use it on yourself. It does not repeat Invoke.",
+          "Soul Imbue (12 mana): repeats the order that follows. Use it on yourself. It does not repeat Invoke or Empower.",
           "Unburden (10 mana): detonates the chains. Almost never worth it, because your crits and bonus damage go with them.",
           "Grave Union (40 mana): the ult.",
         ],
@@ -135,6 +135,21 @@ export const soulwarden = {
         g("soulwarden-legion", "Node Legion", "The Legion node"),
         g("soulwarden-volley", "Node Volley of the Dead", "The Volley of the Dead node"),
       ],
+    },
+    {
+      nama: t("Belum level maksimal? Ambil kiri dulu", "Not at max level yet? Go left first"),
+      id: "Urutan di atas dibuat untuk karakter yang sudah penuh. Beberapa pemain yang masih naik level mendahulukan Shackles, dan pada 27 Desember penulisnya setuju urutan itu mungkin perlu diubah.",
+      en: "The order above is written for a maxed character. Several players who are still levelling take Shackles first, and on 27 December the author agreed that the order probably needs a change.",
+      butir: {
+        id: [
+          "Ambil Shackles sampai Volley of the Dead lebih awal. Dengan node itu, tiap panah dari Heavy Bow yang sedang Empowered menambah 1 Soul Chain, jadi sekali Invoke bisa langsung 3 chain.",
+          "Sebelum level 8 kamu belum punya Grave Union, jadi cabang yang menguatkan ult belum terasa.",
+        ],
+        en: [
+          "Take Shackles up to Volley of the Dead early. With that node, each bolt from an Empowered Heavy Bow adds 1 Soul Chain, so a single Invoke can put on all 3.",
+          "You don't have Grave Union before level 8, so branches that strengthen the ult do nothing yet.",
+        ],
+      },
     },
     { nama: t("Ras", "Race"), id: "Cerythian atau Runemend untuk bertahan, Hellsworn untuk damage. Pengaruh ras kecil di class ini. Kitsune kurang cocok karena aksi tambahannya lambat. Trik Jadescale yang memberi giliran gratis lewat summon sudah diperbaiki sekitar 25 Desember.", en: "Cerythian or Runemend to survive, Hellsworn for damage. Race matters little on this class. Kitsune is a poor fit because its extra actions come slowly. The Jadescale trick that gave free turns through summons was fixed around 25 December." },
     { nama: t("Stat", "Stats"), id: "2 Con dan 1 Int di setiap level sampai sekitar 30 Con, lalu sisanya Int. HP summon dihitung dari max HP-mu, jadi Con juga berarti damage. Di party dengan Paladin, 1:1 sudah cukup. Untuk gear, utamakan max HP dan crit damage. Crit chance tidak perlu, karena Coffin Nail sudah membuat summon selalu crit.", en: "2 Con and 1 Int at every level until about 30 Con, then the rest into Int. Your summons' health comes from your own max health, so Con also means damage. In a party with a Paladin, 1:1 is enough. On gear, look for max health and crit damage. You don't need crit chance, because Coffin Nail already makes your summons always crit." },
@@ -344,6 +359,62 @@ export const soulwarden = {
     { nama: "Dread Relic", id: "Shroudstone untuk solo: musuh tidak bisa menargetmu di ronde pertama. Harganya, kamu bergerak paling akhir di ronde itu, tapi mulai Dread 25 urutanmu normal lagi. Vow Ring efeknya tinggal setengah sejak Christmas Update, tapi masih dipakai di party.", en: "Shroudstone for solo: enemies can't target you in the first round. The price is that you act last in that round, but from Dread 25 you act in your normal order. Vow Ring has been halved since the Christmas Update, but it still sees use in parties." },
     { nama: "Party", id: "Paladin adalah pasangan terbaik, lalu Priest. Peranmu penyerang kedua yang sekaligus mengurangi damage ke tim: Colossus memotong damage ke teman 20%. Buff dari Bard harus diarahkan ke kamu, bukan ke summon.", en: "Paladin is the best partner, then Priest. Your role is second attacker who also cuts the team's damage taken: the Colossus reduces damage to allies by 20%. Bard buffs should go on you, not on your summons." },
     { nama: "Solo", id: "Di awal, keberhasilannya bergantung pada Restless Return dan Catch Your Breath. Simpan mana potion untuk boss. Mulai sekitar Dread 45-50 kamu butuh Two Graves dan Con yang banyak. Penulis panduannya nyaman sampai Dread 60, dan pernah menamatkan 70 dan 80.", en: "Early on, success depends on Restless Return and Catch Your Breath. Save mana potions for bosses. From about Dread 45 to 50 you need Two Graves and plenty of Con. The guide's author is comfortable up to Dread 60, and has cleared 70 and 80." },
+    {
+      nama: t("Summon yang kalah, kemunculannya, dan Colossus", "Fallen summons, how they return, and the Colossus"),
+      id: "Summon yang kalah bisa kembali, tapi itu memakan mana. Dua boon Rare mengubah hitungannya.",
+      en: "A fallen summon can come back, but that costs mana. Two Rare boons change the maths.",
+      butir: {
+        id: [
+          "Mengembalikan satu summon butuh sekitar 20 mana, kata pemain.",
+          "Restless Return: summon yang kembali langsung Empowered selama 2 turn-mu, dan biayanya berkurang 5 mana.",
+          "Whole Again: waktu Grave Union habis, Knight dan Marksman kembali dengan Soul Force penuh dan Empowered selama 1 turn. Kartu ini baru muncul sesudah level 8.",
+          "Grave Colossus menarik serangan: 300 threat untukmu. Seluruh tim menerima 20% damage lebih sedikit, dan kamu sendiri 30%.",
+        ],
+        en: [
+          "Bringing one summon back costs about 20 mana, players say.",
+          "Restless Return: a fallen summon comes back Empowered for 2 of your turns, and returning costs 5 less mana.",
+          "Whole Again: when Grave Union ends, your Knight and Marksman return at full Soul Force and Empowered for 1 turn. The card only shows up after level 8.",
+          "The Grave Colossus draws attacks: it gives you 300 threat. The whole team takes 20% less damage, and you take 30% less.",
+        ],
+      },
+      foto: [
+        g("soulwarden-returning-boons", "Boon Restless Return dan Whole Again", "The Restless Return and Whole Again boons"),
+      ],
+    },
+    {
+      nama: t("Yang percuma di class ini", "What does nothing on this class"),
+      id: "Dari tanya jawab pemain senior, 26 dan 27 Desember.",
+      en: "From veteran players' answers, 26 and 27 December.",
+      butir: {
+        id: [
+          "Lifesteal: damage-mu datang dari summon, jadi lifesteal di gear dan boon tidak menyembuhkanmu.",
+          "Drain Touch dan Deep Well cuma memenuhi slot boon. Foreseen tetap bekerja, yaitu menyelamatkanmu dari 1 pukulan mematikan per run, tapi seorang pemain senior menganggapnya Legendary pengisi.",
+          "Grave Union sebelum tree-nya jadi: damage-nya kalah dari dua summon yang rutin diperintah.",
+          "Memukul tong di Goblin Fort dengan summon: kata seorang pemain, tong itu cuma kena lewat skill Ghastly, kemungkinan Ghastly Assault.",
+        ],
+        en: [
+          "Lifesteal: your damage comes from the summons, so lifesteal on gear and boons doesn't heal you.",
+          "Drain Touch and Deep Well only take up boon slots. Foreseen does work, saving you from 1 lethal hit per run, but one veteran player calls it a filler Legendary.",
+          "Grave Union before the tree is ready: it deals less than two summons you keep giving orders to.",
+          "Hitting the kegs in Goblin Fort with summons: one player says only the Ghastly skill reaches them, most likely Ghastly Assault.",
+        ],
+      },
+    },
+    {
+      nama: t("Bargain dan potion yang cocok", "Bargains and potions that fit"),
+      id: "Dipakai pemain senior di utas yang sama.",
+      en: "Used by veteran players in the same thread.",
+      butir: {
+        id: [
+          "Bargain: Gambler's Coin, Drowned Oath, dan Lantern of Vael. Sesudah punya Lantern, boon penambah mana tidak berguna lagi.",
+          "Oath of the Apothecary: Bearblood's Draught memberi 20% damage, Deepvein Tonic menambah crit damage, dan potion juga membersihkan efek buruk. Itu menolong waktu melawan Thornseer dan Rootbound Delver.",
+        ],
+        en: [
+          "Bargains: Gambler's Coin, Drowned Oath and Lantern of Vael. Once you have the Lantern, mana boons are no longer useful.",
+          "Oath of the Apothecary: Bearblood's Draught gives 20% damage, Deepvein Tonic adds crit damage, and potions also cleanse harmful effects. That helps against Thornseers and Rootbound Delvers.",
+        ],
+      },
+    },
     {
       nama: t("Tips boss", "Boss tips"),
       id: "Yang khusus untuk Soulwarden. Tips umum tiap boss ada di panduan utama.",

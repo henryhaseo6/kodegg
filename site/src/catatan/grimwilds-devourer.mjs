@@ -7,8 +7,8 @@ import { g, t } from "./grimwilds-gambar.mjs";
 export const devourer = {
   judul: t("Build Devourer", "Devourer build"),
   ket: t(
-    "Subclass Brawler yang dirombak total di Christmas Update. Sekarang class penyerang dengan hammer yang cuma butuh Strength, jadi build tank atau healer lama tidak berlaku lagi. Isinya dari panduan R_ooya1 dan obrolan para pemain Devourer, 21 sampai 26 Desember. Angka efeknya dari tooltip di dalam game.",
-    "The Brawler subclass, rebuilt from scratch in the Christmas Update. It is now a hammer-wielding damage class that only needs Strength, so old tank and healer builds no longer work. This comes from R_ooya1's guide and the Devourer players' chat, 21 to 26 December. Effect numbers come from in-game tooltips.",
+    "Subclass Brawler yang dirombak total di Christmas Update. Sekarang class penyerang dengan hammer yang cuma butuh Strength, jadi build tank atau healer lama tidak berlaku lagi. Isinya dari panduan R_ooya1 dan obrolan para pemain Devourer, 21 sampai 27 Desember. Angka efeknya dari tooltip di dalam game.",
+    "The Brawler subclass, rebuilt from scratch in the Christmas Update. It is now a hammer-wielding damage class that only needs Strength, so old tank and healer builds no longer work. This comes from R_ooya1's guide and the Devourer players' chat, 21 to 27 December. Effect numbers come from in-game tooltips.",
   ),
   baris: [
     {
@@ -61,7 +61,7 @@ export const devourer = {
         ],
       },
       foto: [
-        g("devourer-tree-hybrid", "Skill tree dari utas R_ooya1, tanpa keystone. Node yang menyala adalah yang diambil", "The skill tree from R_ooya1's thread, without a keystone. Lit nodes are the ones taken", true),
+        g("devourer-tree-hybrid", "Skill tree hybrid R_ooya1, 26 Desember, tanpa keystone. Node yang menyala adalah yang diambil", "R_ooya1's hybrid skill tree, 26 December, without a keystone. Lit nodes are the ones taken", true),
         g("devourer-tree-dot", "Skill tree Inferno milik R_ooya1", "R_ooya1's Inferno skill tree", true),
       ],
     },
@@ -259,22 +259,25 @@ export const devourer = {
         id: [
           "Common: Tinder sampai rank 3 dulu, lalu Kindler's Grip (Great Kindling +10% per rank, sampai +30%), Sawtooth, Warmed Up. Slow Burn untuk Inferno.",
           "Rare: Leaping Flame, Kill Shot, Flashpoint, dan Stoke the Pyre, yang menaikkan batas stack ke 6, atau 8 selama Hexflame.",
+          "Cara mendapat Stoke the Pyre: Reliquary menulis syarat Devourer level 5, dan R_ooya1 bilang kamu harus level 5 di dalam run sebelum bisa menandainya. Seorang pemain tetap belum bisa di level itu, dan belum ada yang tahu sebabnya.",
           "Drain Touch (Rare) kalau solo atau belum punya lifesteal.",
           "Relic: Spreading Hex.",
-          "Legendary: pertama boon yang disebut pemain Free Hexmancy, yang membuat Pyre Sweep dan Witchbrand gratis selama Hexflame, kata R_ooya1. Lalu Undying Pyre supaya kamu tidak mati oleh api sendiri, dan Encore untuk satu skill gratis di awal fight.",
+          "Legendary: pertama Free Hexcraft, yang membuat Pyre Sweep dan Witchbrand gratis selama Hexflame. Pemain sering menyebutnya Free Hexmancy. Lalu Undying Pyre supaya kamu tidak mati oleh api sendiri, dan Encore untuk satu skill gratis di awal fight.",
           "Yang dibakar: boon penyembuh teman seperti Font of Life, dan apa pun yang cuma memperkuat Devour the Flame.",
         ],
         en: [
           "Common: Tinder up to rank 3 first, then Kindler's Grip (Great Kindling +10% per rank, up to +30%), Sawtooth, Warmed Up. Slow Burn for Inferno.",
           "Rare: Leaping Flame, Kill Shot, Flashpoint, and Stoke the Pyre, which raises the stack cap to 6, or 8 during Hexflame.",
+          "How to get Stoke the Pyre: the Reliquary lists Devourer level 5 as the condition, and R_ooya1 says you must be level 5 in the run before you can mark it. One player still couldn't at that level, and nobody knows why yet.",
           "Drain Touch (Rare) when solo or without lifesteal.",
           "Relic: Spreading Hex.",
-          "Legendary: first the boon that players call Free Hexmancy, which makes Pyre Sweep and Witchbrand free during Hexflame, says R_ooya1. Then Undying Pyre so your own fire doesn't kill you, and Encore for one free skill at the start of a fight.",
+          "Legendary: first Free Hexcraft, which makes Pyre Sweep and Witchbrand free during Hexflame. Players often call it Free Hexmancy. Then Undying Pyre so your own fire doesn't kill you, and Encore for one free skill at the start of a fight.",
           "Burn these: boons that heal allies, such as Font of Life, and anything that only improves Devour the Flame.",
         ],
       },
       foto: [
         g("devourer-boons-common", "Boon Common: Slow Burn, Tinder, Sawtooth", "Common boons: Slow Burn, Tinder, Sawtooth"),
+        g("devourer-stoke-the-pyre", "Stoke the Pyre di Reliquary", "Stoke the Pyre in the Reliquary"),
         g("devourer-boons-rare", "Boon Rare: Stoke the Pyre, Leaping Flame, Kill Shot, Flashpoint", "Rare boons: Stoke the Pyre, Leaping Flame, Kill Shot, Flashpoint"),
         g("devourer-boons-legendary", "Undying Pyre, Eternal Pyre, Spreading Hex, dan Mercy Stroke", "Undying Pyre, Eternal Pyre, Spreading Hex and Mercy Stroke"),
       ],
@@ -286,6 +289,8 @@ export const devourer = {
       butir: {
         id: [
           "Oath III (Dread 15): Backdraft untuk burst, Cinderfall untuk Inferno.",
+          "Hybrid versi R_ooya1, 26 Desember, dari I sampai IX: Might, Coven, Cinderfall, Ruin, Anvil, Pyre Glow, Ember, Forge, Pyre Queen.",
+          "Oath II (Dread 10): Ash Oath membuat musuh yang terkena Witchburn-mu memberi 5% damage lebih sedikit, atau Oath of the Coven. Tree burst memakai Ash Oath, tree hybrid memakai Coven.",
           "Oath V (Dread 25): Oath of the Anvil untuk angka besar di party, Oath of the Witchfire supaya Hexflame cuma 15 mana. Satu pemain solo memilih Witchfire karena lebih stabil.",
           "Oath VI (Dread 30): Pyre Glow, +3% damage per musuh yang terbakar, sampai 12%.",
           "Oath VII (Dread 40): Oath of the Ember untuk hybrid dan Inferno karena apinya jadi bisa crit, Oath of the Bellows untuk burst.",
@@ -294,6 +299,8 @@ export const devourer = {
         ],
         en: [
           "Oath III (Dread 15): Backdraft for burst, Cinderfall for Inferno.",
+          "R_ooya1's hybrid as of 26 December, from I to IX: Might, Coven, Cinderfall, Ruin, Anvil, Pyre Glow, Ember, Forge, Pyre Queen.",
+          "Oath II (Dread 10): the Ash Oath makes enemies with your Witchburn deal 5% less damage, or take the Oath of the Coven. The burst tree uses the Ash Oath, the hybrid tree the Coven.",
           "Oath V (Dread 25): Oath of the Anvil for big numbers in a party, Oath of the Witchfire to bring Hexflame down to 15 mana. One solo player prefers Witchfire because it is steadier.",
           "Oath VI (Dread 30): Pyre Glow, +3% damage per burning enemy, up to 12%.",
           "Oath VII (Dread 40): Oath of the Ember for hybrid and Inferno because the fire can then crit, Oath of the Bellows for burst.",
@@ -376,6 +383,24 @@ export const devourer = {
       },
     },
     {
+      nama: t("Oath of Apothecary dan armor Ashveil", "The Oath of Apothecary and Ashveil armour"),
+      id: "Dua hal yang baru dibahas pemain senior sesudah Christmas Update.",
+      en: "Two things veteran players brought up after the Christmas Update.",
+      butir: {
+        id: [
+          "Oath of Apothecary: potion membersihkan Witchburn di badanmu tanpa memakan turn, dan potion mana memungkinkan Hexflame di turn pertama. Paling berguna di party tanpa Priest atau Paladin. Jangan pasang vow Spoiled Supplies bersamanya.",
+          "Ashveil Wraps: tiap tick Witchburn-mu punya peluang 25% untuk membakar sekali lagi. Dengan dua bagian set, Devour the Flame memberi ward sebesar 5% max HP.",
+        ],
+        en: [
+          "Oath of Apothecary: a potion clears your own Witchburn without costing a turn, and a mana potion allows Hexflame on turn one. Most useful in a party without a Priest or Paladin. Don't pair it with the Spoiled Supplies vow.",
+          "Ashveil Wraps: each tick of your Witchburn has a 25% chance to burn a second time. With two pieces of the set, Devour the Flame gives a ward worth 5% of your max health.",
+        ],
+      },
+      foto: [
+        g("devourer-ashveil-wraps", "Ashveil Wraps", "Ashveil Wraps"),
+      ],
+    },
+    {
       nama: t("Kesalahan umum", "Common mistakes"),
       id: "Yang paling sering disesali di chat:",
       en: "The regrets that come up most in chat:",
@@ -427,8 +452,8 @@ export const brawler = {
     { nama: t("Cara kerjanya", "How it works"), id: "Kumpulkan Momentum dengan Jab dan Slip Counter, lalu habiskan dengan Haymaker. Makin penuh Momentum, makin besar pukulannya, jadi usahakan selalu penuh. Lemah di pertarungan panjang dan melawan gerombolan. Laba-laba adalah musuh terburuknya.", en: "Build Momentum with Jab and Slip Counter, then spend it with Haymaker. The more Momentum, the bigger the punch, so try to stay at the cap. It is weak in long fights and against groups. Spiders are its worst enemy." },
     {
       nama: t("Fungsi tiap skill", "What each skill does"),
-      id: "Batas Momentum normalnya 5. Node Unstoppable menaikkannya ke 7.",
-      en: "The normal Momentum cap is 5. The Unstoppable node raises it to 7.",
+      id: "Batas Momentum normalnya 5. Node Unstoppable menaikkannya ke 7, dan pemain senior menghitung sampai 11 dengan boon Champion dan build yang lengkap.",
+      en: "The normal Momentum cap is 5. The Unstoppable node raises it to 7, and veteran players count on up to 11 with the Champion boon and a complete build.",
       butir: {
         id: [
           "Jab: gratis, dua pukulan, untuk menambah Momentum.",
@@ -436,7 +461,7 @@ export const brawler = {
           "Haymaker: menghabiskan Momentum untuk satu pukulan besar.",
           "Uppercut: pasti crit pada musuh yang Dazed. Ada yang jarang memakainya karena Jab gratis.",
           "Ground Pound: serangan ke semua musuh, jarang dipakai.",
-          "Limitbreaker: untuk sementara Momentum tidak habis, dengan damage sedikit lebih kecil. Pakai di turn pertama lawan boss.",
+          "Limitbreaker: untuk sementara Momentum tidak habis, dengan damage sedikit lebih kecil. Pakai secepatnya lawan boss. Mana di turn pertama sering belum cukup: Focus dulu dan pakai di turn kedua, atau ambil Oath of Apothecary supaya potion mana tidak memakan turn.",
         ],
         en: [
           "Jab: free, two hits, builds Momentum.",
@@ -444,7 +469,7 @@ export const brawler = {
           "Haymaker: spends Momentum on one big punch.",
           "Uppercut: always crits a Dazed enemy. Some rarely use it, because Jab is free.",
           "Ground Pound: hits all enemies, rarely used.",
-          "Limitbreaker: for a while your Momentum is not spent, at slightly lower damage. Use it on turn one against bosses.",
+          "Limitbreaker: for a while your Momentum is not spent, at slightly lower damage. Use it as early as you can against bosses. You often lack the mana on turn one: Focus first and use it on turn two, or take the Oath of Apothecary so a mana potion costs no turn.",
         ],
       },
     },
@@ -548,11 +573,16 @@ export const brawler = {
     },
     {
       nama: "Heirloom",
-      id: "Loaded Wraps (level 10, 350 Rune) membuat Haymaker lebih mudah memberi Daze, jadi cocok dengan Knockout. Sparring Pads (level 18, 600 Rune) untuk party, karena Slip Counter ikut melindungi teman yang paling terluka. Champion's Belt terbuka di level 25.",
-      en: "Loaded Wraps (level 10, 350 Runes) makes it easier for Haymaker to Daze, so it goes well with Knockout. Sparring Pads (level 18, 600 Runes) is for parties, because Slip Counter also protects your most wounded ally. Champion's Belt unlocks at level 25.",
+      id: "Loaded Wraps (level 10, 350 Rune) membuat Haymaker lebih mudah memberi Daze, jadi cocok dengan Knockout. Sparring Pads (level 18, 600 Rune) untuk party, karena Slip Counter ikut melindungi teman yang paling terluka. Champion's Belt terbuka di level 25 dan masih diperdebatkan, karena cooldown Limitbreaker jadi lebih lama. Seorang Brawler senior tidak memakai heirloom sama sekali waktu solo.",
+      en: "Loaded Wraps (level 10, 350 Runes) makes it easier for Haymaker to Daze, so it goes well with Knockout. Sparring Pads (level 18, 600 Runes) is for parties, because Slip Counter also protects your most wounded ally. Champion's Belt unlocks at level 25 and is disputed, because Limitbreaker's cooldown gets longer. One veteran Brawler uses no heirloom at all when alone.",
       foto: [g("brawler-heirlooms", "Tiga heirloom Brawler dan syarat levelnya", "The three Brawler heirlooms and their level requirements", true)],
     },
     { nama: "Solo", id: "Paling enak bertiga atau berdua. Kalau tetap solo, isi Con lebih banyak, ambil cabang Slip lebih dulu, dan selalu simpan Slip Counter untuk serangan besar. TheYgents menyarankan bisa menamatkan Dread 10 solo dulu sebelum mengambil cabang berikutnya.", en: "It plays best in a group of two or three. If you still go solo, put more into Con, take the Slip branch earlier, and always keep Slip Counter for the big hits. TheYgents suggests clearing Dread 10 solo first, before taking the next branches." },
+    {
+      nama: t("Kapan Brawler paling kuat", "When the Brawler is strongest"),
+      id: "Kata beberapa pemain, antara Dread 25 dan 50, dan oath di Dread 30 adalah titik baliknya. Sebelum itu terasa berat, sesudah itu damage-nya mulai tertinggal. Sebagai patokan, satu Haymaker dengan Momentum penuh rata-rata 1.000 damage, atau 3.000 kalau crit.",
+      en: "Several players say between Dread 25 and 50, with the Dread 30 oath as the turning point. Before that it is hard going, and after it the damage starts to fall behind. As a guide, one Haymaker at full Momentum averages 1,000 damage, or 3,000 with a crit.",
+    },
     {
       nama: t("Solo lawan Ember Eater (membuka Devourer)", "Solo against the Ember Eater (unlocking Devourer)"),
       id: "Cara ashergaming11 mengalahkan boss pembuka Devourer sendirian, dibagikan 25 Desember. Dia bilang separuhnya keberuntungan, jadi siapkan diri untuk mengulang beberapa kali.",

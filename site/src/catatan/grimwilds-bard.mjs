@@ -4,8 +4,8 @@ import { g, t } from "./grimwilds-gambar.mjs";
 export const bard = {
   judul: t("Build Bard", "Bard build"),
   ket: t(
-    "Class support yang masuk 16 Desember: kamu menguatkan teman, melemahkan musuh, dan hampir tidak menyerang sendiri. Dasarnya panduan ire7687, dilengkapi dengan jawaban di utasnya sampai 26 Desember dan teks tooltip dari dalam game.",
-    "The support class added on 16 December: you strengthen allies, weaken enemies and hardly attack yourself. Based on ire7687's guide, completed with answers from its thread until 26 December and with in-game tooltip text.",
+    "Class support yang masuk 16 Desember: kamu menguatkan teman, melemahkan musuh, dan hampir tidak menyerang sendiri. Dasarnya panduan ire7687, dilengkapi dengan jawaban di utasnya sampai 27 Desember dan teks tooltip dari dalam game.",
+    "The support class added on 16 December: you strengthen allies, weaken enemies and hardly attack yourself. Based on ire7687's guide, completed with answers from its thread until 27 December and with in-game tooltip text.",
   ),
   baris: [
     {
@@ -174,6 +174,7 @@ export const bard = {
         id: [
           "Boss bersiap memukul keras: dahulukan Protective Echo, kalau bisa ke semua orang.",
           "Seorang teman terus diincar: arahkan semua lagu Drum ke dia.",
+          "Banyak efek buruk di tim: dengan node yang cocok, Purifying Melody melepas 2 efek buruk dari tiap teman dan memindahkannya ke musuh acak.",
           "Pembagian waktunya: Drum adalah tempat utamamu, tiga turn penuh. Lute satu atau dua turn, Flute satu lagu saja.",
           "Ada Rogue atau Devourer: pakai Echoing Affliction tepat sebelum mereka menempelkan efek buruknya.",
           "Turn pertama dengan Encore, boon yang menggratiskan skill pertama: langsung Rising Anthem atau Iron Sonata ke seluruh tim.",
@@ -182,6 +183,7 @@ export const bard = {
         en: [
           "A boss is winding up a big hit: play Protective Echo first, on everyone if you can.",
           "One ally keeps getting targeted: put all your Drum songs on them.",
+          "Lots of harmful effects on the team: with its skill tree node, Purifying Melody takes 2 of them off each ally and puts them on a random enemy.",
           "How to split your time: the Drum is your main place, for all three turns. One or two turns on the Lute, a single song on the Flute.",
           "A Rogue or Devourer in the party: play Echoing Affliction right before they apply their harmful effect.",
           "First turn with Encore, the boon that makes your first skill free: open with Rising Anthem or Iron Sonata on the whole team.",
@@ -428,12 +430,14 @@ export const bard = {
           "Paladin: pasangan terbaik. Dia menyembuhkan tanpa perlu diminta, dan sebagai tank dia memakai Iron Sonata dan ward sepenuhnya.",
           "Penyerang dengan satu pukulan besar, seperti Berserker, paling untung dari Echoing Chord, Rising Anthem, dan Fracturing Chorus.",
           "Rogue dan Devourer: Echoing Affliction mempercepat stack mereka.",
+          "Dread 84 tanpa tank berat. Satu tim Bard, Priest, Rogue, dan Mistwalker sering kalah sebelum Iron Sonata sampai ke semua orang. Mereka lalu memakai Interlude supaya bisa memainkan 2 Iron Sonata di turn pertama, tapi itu pun belum cukup. Saran ire7687: bawa tank.",
           "Kekuatan khusus Bard: di Dread tinggi ada cuaca yang mematikan penyembuhan dan lifesteal. Ward tetap bekerja, kata ire7687.",
         ],
         en: [
           "Paladin: the best partner. They heal without being asked, and as a tank they make full use of Iron Sonata and wards.",
           "Attackers with one big hit, such as the Berserker, gain the most from Echoing Chord, Rising Anthem and Fracturing Chorus.",
           "Rogue and Devourer: Echoing Affliction speeds up their stacks.",
+          "Dread 84 without a tank is hard. One team of Bard, Priest, Rogue and Mistwalker often died before Iron Sonata reached everyone. They then used Interlude to play 2 Iron Sonatas on the first turn, but even that wasn't enough. ire7687's advice is to bring a tank.",
           "A special strength: at high Dread there is weather that shuts off healing and lifesteal. Wards still work, says ire7687.",
         ],
       },

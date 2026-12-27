@@ -8,8 +8,8 @@ import { g, t } from "./grimwilds-gambar.mjs";
 export const paladin = {
   judul: t("Build Paladin", "Paladin build"),
   ket: t(
-    "Bisa jadi tank yang menyembuhkan satu tim, atau DPS yang membakar musuh dengan api suci. Salah satu class paling kuat untuk solo. Digabung dari tujuh utas Paladin di Discord resminya, termasuk panduan SecLiQ untuk Dread 84 solo, sampai 26 Desember.",
-    "It can be a tank that heals the whole team, or a damage dealer that burns enemies with holy fire. One of the strongest solo classes. Combined from seven Paladin threads on the official Discord, including SecLiQ's solo Dread 84 guide, up to 26 December.",
+    "Bisa jadi tank yang menyembuhkan satu tim, atau DPS yang membakar musuh dengan api suci. Salah satu class paling kuat untuk solo. Digabung dari tujuh utas Paladin di Discord resminya, termasuk panduan SecLiQ untuk Dread 84 solo, sampai 27 Desember.",
+    "It can be a tank that heals the whole team, or a damage dealer that burns enemies with holy fire. One of the strongest solo classes. Combined from seven Paladin threads on the official Discord, including SecLiQ's solo Dread 84 guide, up to 27 December.",
   ),
   baris: [
     {
@@ -425,6 +425,24 @@ export const paladin = {
       },
     },
     {
+      nama: t("Tree DPS solo dengan urutan bernomor", "A solo DPS tree in numbered order"),
+      id: "Urutan 1 sampai 5 digambar pemain lain di tree yang sudah penuh, 26 Desember. Cabang ke-5 paling kecil pengaruhnya waktu solo, jadi ambil node Catch Breath dulu: Guard menyembuhkan 4% max HP.",
+      en: "The order 1 to 5 was drawn by another player on a finished tree, 26 December. The 5th branch matters least when alone, so take the Catch Breath node first: Guarding heals 4% of your max health.",
+      butir: {
+        id: [
+          "Tersangkut di Dread 50 solo? Bagian tersulitnya bertahan sampai level 6. Sesudah itu seorang pemain menyelesaikan sisanya dengan Zeal, Smiting Blow, Guard, lalu Consecrate.",
+          "Waktu sendirian, lepas Living Shield dan cabang Reckoning. Ambil cabang atas sampai pindah stance dengan Guard, lalu keystone Holy Wrath.",
+        ],
+        en: [
+          "Stuck at Dread 50 solo? The hard part is lasting until level 6. After that, one player clears the rest with Zeal, Smiting Blow, Guard, then Consecrate.",
+          "When alone, drop Living Shield and the Reckoning branch. Take the top branch up to the Guard stance switch, then the Holy Wrath keystone.",
+        ],
+      },
+      foto: [
+        g("paladin-tree-numbered", "Tree DPS solo. Garis warna dan angkanya digambar oleh pemain", "The solo DPS tree. The coloured lines and numbers were drawn by the player", true),
+      ],
+    },
+    {
       nama: t("Build solo Dread 84", "Solo Dread 84 build"),
       id: "Dari panduan SecLiQ, 26 Desember. Daya tahannya datang dari ward dan lifesteal, dan Font of Life tidak ada di daftarnya. Panduannya tidak menyebut kapan Dread 84 itu ditamatkan.",
       en: "From SecLiQ's guide, 26 December. It survives on ward and lifesteal, and Font of Life isn't on the list. The guide doesn't say when that Dread 84 run was cleared.",
@@ -635,6 +653,21 @@ export const paladin = {
           "Coilscale: Cleansing Fire can clear the effect of its gaze, players say.",
           "Bosses clear harmful effects at every quarter of their health, so set off Holy Flame before that.",
           "Avoid enemies with Blighted, Taxing and Tithing together. Your heals end up feeding them.",
+        ],
+      },
+    },
+    {
+      nama: t("Boss dengan ward di Dread tinggi", "Bosses with a ward at high Dread"),
+      id: "Mulai Dread 50, boss melepas semua efek setiap kali kehilangan sepertiga HP, lalu memasang ward, sekitar 10% dari HP-nya kata seorang pemain.",
+      en: "From Dread 50, a boss sheds all effects each time it loses a third of its health, then puts up a ward, about 10% of its health according to one player.",
+      butir: {
+        id: [
+          "Ledakkan Holy Flame-mu sebelum HP boss sampai ke titik itu, karena stack yang tersisa hilang.",
+          "Consecrate tetap menempelkan Holy Flame ke musuh yang punya ward, kata penulis Horse build. Pakai Consecrate selama ward-nya ada, dan simpan pukulan besar untuk sebelum atau sesudahnya.",
+        ],
+        en: [
+          "Set off your Holy Flame before the boss reaches that point, because the stacks left on it are lost.",
+          "Consecrate still places Holy Flame on enemies with a ward, says the author of the Horse build. Use it while the ward is up, and save your big hits for before or after.",
         ],
       },
     },
