@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T22:06:48.139Z",
+ "updatedAt": "2026-12-27T23:06:52.628Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -3909,6 +3909,22 @@
     "isi": {
      "id": "Update 19 menambahkan lantai baru dan item baru, serta perubahan lainnya.",
      "en": "Update 19 adds a new floor and new items, plus more changes."
+    }
+   }
+  ],
+  "emergency-emden": [
+   {
+    "id": "1586798054580082916",
+    "waktu": "2026-12-27T17:28:57.494Z",
+    "url": "https://www.roblox.com/events/8193044240685728425",
+    "jenis": "update",
+    "judul": {
+     "id": "Kembang api, tablet polisi, dan sistem baru di Emergency Emden",
+     "en": "Fireworks, police tablet and new systems in Emergency Emden"
+    },
+    "isi": {
+     "id": "Firework hut dibuka dengan baterai Nova 16, Aurora 25, dan Titan 49. Ada juga tablet baru untuk polisi beserta police reports, hit system baru untuk vending machine dan display case, death system baru, serta ikon cuff timer baru.",
+     "en": "The firework hut is open with Nova 16, Aurora 25 and Titan 49 batteries. There is also a new police tablet with police reports, a new hit system for vending machines and display cases, a new death system and a new cuff timer icon."
     }
    }
   ],
@@ -12325,7 +12341,6 @@
  },
  "kodeNyasar": [],
  "dibaca": {
-  "1583612973836935190": "bcbaab5bea32",
   "1583622542638456974": "192fdc1445ef",
   "1583622586754142313": "f6a99b02e283",
   "1583622542361370772": "f7cd236cda44",
@@ -12348,22 +12363,16 @@
   "1583773989707186310": "d4ae042d4afb",
   "1583795766970032209": "2d9cb662f9f1",
   "1583799720500003009": "518e49df32ca",
-  "1583620060495662826": "a56dbcc21947",
-  "1583619969559537362": "b8f6c70cb538",
-  "1583619878173591178": "38deafc26b11",
-  "1583620038459312665": "55eaaadac4b6",
   "1583831413508117605": "4a576442dc30",
   "1583831360181851249": "737229f884f1",
   "1583623831245895112": "aa3890686af7",
   "1583831363478985429": "604b1ccc58b6",
-  "1583607309220458627": "8b73e659922c",
   "1583847899563823249": "1f264a751b0c",
   "1583846482644553325": "6a8f9f8732e4",
   "1583831510996941053": "760d76aa3539",
   "1583838850836242409": "71b8e19f4c13",
   "1583845223564934944": "7f8929916c89",
   "1583861675991139303": "edd837b0b804",
-  "1583619873177638232": "c6b5d04de1e7",
   "1583861703916630508": "a322ea974342",
   "1583865575984333051": "de5db4d1b30d",
   "1583876796012126640": "f59d00b3ba7e",
@@ -12450,14 +12459,12 @@
   "1583952133240181003": "c20cfefe8e51",
   "1583946392064762164": "8735851c69ea",
   "1583635165988383476": "edf280010002",
-  "1583612348617245163": "6fec22641815",
   "1583952171690163335": "583608f770e6",
   "1583823914533562250": "12c818936374",
   "1583891664077264145": "765e584b46eb",
   "1583650316812100626": "2617cebb5284",
   "1583906853216548486": "9f5fbf82bdd4",
   "1583882998897244833": "02a1714f694f",
-  "1583616321453999685": "4ff12e4c11a7",
   "1583959808258775577": "36fe83cdfbee",
   "1583958493294633673": "51c51019342c",
   "1583967321897862145": "b9ab1b3f8c62",
@@ -12682,7 +12689,6 @@
   "1583906926645756254": "d6ad3cd9ce95",
   "1584601506089506178": "f1e09da4c518",
   "1584602048756981862": "f6a2d74e47e0",
-  "1583620008285133746": "b10f08aa6fcd",
   "1584616682034143055": "1a9d0f8517a4",
   "1584617384763727905": "5fb57624fab3",
   "1584617558810566791": "3f5c4696f5fb",
@@ -13970,7 +13976,9 @@
   "1586820597663404043": "fdb0bdffcaab",
   "1586836391810048222": "d09ade2c0cb9",
   "1586836459665760491": "24837382a6a2",
-  "1586854760211021879": "75f9a6852795"
+  "1586854760211021879": "75f9a6852795",
+  "1586881604906615784": "5d5c5e515049",
+  "1586798054580082916": "a645a793676b"
  },
  "ditahan": []
 }

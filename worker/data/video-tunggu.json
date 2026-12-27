@@ -2103,6 +2103,39 @@
     }
    ]
   },
+  "roblox:rogue-demon": {
+   "nama": "Rogue Demon",
+   "slug": "rogue-demon",
+   "pemain": 1248,
+   "jenis": "baru",
+   "sejak": "2026-12-27T22:06:57.692Z",
+   "kode": [
+    {
+     "code": "TWENTY27",
+     "reward": null,
+     "baru": true,
+     "resmi": true,
+     "s": "167eab3169",
+     "putusan": "ok"
+    },
+    {
+     "code": "350KLIKES",
+     "reward": "213 Rogue Coins",
+     "resmi": true,
+     "s": "81e464658d",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "code": "TWENTY27",
+     "reward": "",
+     "firstSeenAt": "2026-12-27T22:01:59.619Z",
+     "resmi": true,
+     "date": "2026-12-27T22:01:59.619Z"
+    }
+   ]
+  },
   "roblox:ninja-time": {
    "nama": "Ninja Time",
    "slug": "ninja-time",
@@ -3484,55 +3517,33 @@
     }
    ]
   },
-  "roblox:rogue-demon": {
-   "nama": "Rogue Demon",
-   "slug": "rogue-demon",
-   "pemain": 1248,
+  "roblox:diesel-n-steel": {
+   "nama": "Diesel n' Steel",
+   "slug": "diesel-n-steel",
+   "pemain": 555,
    "jenis": "baru",
-   "sejak": "2026-12-27T22:06:57.692Z",
+   "sejak": "2026-12-27T23:07:00.099Z",
    "kode": [
     {
-     "code": "TWENTY27",
+     "code": "XMAS26!",
      "reward": null,
      "baru": true,
-     "resmi": true,
-     "s": "167eab3169",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "deskripsi game di Roblox",
-        "teks": "🚨360K LIKES FOR NEXT CODE! 🚨\nRECENT CODES (PRESS P IN GAME):\nFREEMOVESETS\n350KLIKES\nTWENTY27\n\nInspired by the show, \"Demon Slayer\".\n\nKeybinds for keyboard users can be found on the bottom right corner of the screen.\n\nNote: Some skills are required to be held, aimed, or used with M2.\n\nCONTROLLER BINDS:\nLeft Thumbstick - Navigate interface (when cursor…"
-       }
-      ]
-     }
-    },
-    {
-     "code": "350KLIKES",
-     "reward": "213 Rogue Coins",
-     "resmi": true,
-     "s": "81e464658d",
+     "s": "f04edaa75f",
      "bukti": {
       "sumber": [
        "Roblox Den"
       ],
-      "hadiahSumber": "213 Rogue Coins",
-      "resmi": [
-       {
-        "asal": "deskripsi game di Roblox",
-        "teks": "🚨360K LIKES FOR NEXT CODE! 🚨\nRECENT CODES (PRESS P IN GAME):\nFREEMOVESETS\n350KLIKES\nTWENTY27\n\nInspired by the show, \"Demon Slayer\".\n\nKeybinds for keyboard users can be found on the bottom right corner of the screen.\n\nNote: Some skills are required to be held, aimed, or used with M2.\n\nCONTROLLER BINDS:\nLeft Thumbstick - Navigate interface (wh…"
-       }
-      ]
+      "resmi": []
      }
     }
    ],
    "titip": [
     {
-     "code": "TWENTY27",
+     "code": "XMAS26!",
      "reward": "",
-     "firstSeenAt": "2026-12-27T22:01:59.619Z",
-     "resmi": true,
-     "date": "2026-12-27T22:01:59.619Z"
+     "denSejak": "2026-12-27T15:08:17.750Z",
+     "firstSeenAt": "2026-12-27T23:01:53.220Z",
+     "date": "2026-12-27T15:08:17.750Z"
     }
    ]
   }

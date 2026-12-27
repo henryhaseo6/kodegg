@@ -7193,3 +7193,21 @@ Kode:
 - BARU · **TWENTY27** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
 Catatan AI: 360K LIKES adalah target like untuk kode berikutnya, bukan kode. Hadiah tidak disebut dalam deskripsi, jadi dikosongkan.
 
+## 2026-12-27 23:06 UTC — API (claude-haiku-5-5)
+Dibaca 2 deskripsi · 1 kode · 1 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **CASH** · build-a-boat-to-explore — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### build-a-boat-to-explore · 0 pemain
+Versi 2026-12-27 23:01 UTC · game baru dipantau / potret pertama
+Kode:
+- BARU · **CASH** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### The Vampire Legacies 2 · 763 pemain · [deskripsi](https://www.roblox.com/games/10561456271/)
+Versi 2026-12-27 23:01 UTC · berubah +1/−1 baris
+  + `👍 Next code at 47,000 likes! Click 🔔 Notify to receive an update when the next code drops`
+  − `👍 Next code at 46,000 likes! Click 🔔 Notify to receive an update when the next code drops`
+Kode: tidak ada
+Catatan AI: Hanya target like 'Next code at 47,000 likes' yang disebut, tidak ada kode yang bisa diketik, jadi tidak diambil.
+

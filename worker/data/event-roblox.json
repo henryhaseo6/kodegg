@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T22:06:48.147Z",
+ "updatedAt": "2026-12-27T23:06:52.636Z",
  "v": 1,
  "jadwal": {
   "1-anime-speed": [
@@ -370,6 +370,14 @@
     "akhir": "2027-01-04T00:00:34.692Z"
    }
   ],
+  "baddies": [
+   {
+    "id": "5590589705531032237",
+    "judul": "BATTLEPASS + NYE EVENT!",
+    "mulai": "2027-01-02T22:00:27.174Z",
+    "akhir": "2027-01-03T22:00:27.174Z"
+   }
+  ],
   "baddies-brawl": [
    {
     "id": "1190062896615391906",
@@ -550,14 +558,6 @@
     "akhir": "2027-01-01T11:00:00.000Z"
    }
   ],
-  "build-and-hide-to-survive": [
-   {
-    "id": "6036520363488314123",
-    "judul": "New content",
-    "mulai": "2026-12-27T23:00:57.444Z",
-    "akhir": "2026-12-29T23:00:57.444Z"
-   }
-  ],
   "cameraman-tower-defense": [
    {
     "id": "3279273670410896003",
@@ -719,7 +719,7 @@
   "collect-cat-cards": [
    {
     "id": "1420531060728529514",
-    "judul": "UPD + ADMIN ABUSE!!",
+    "judul": "NEW YEARS EVENT",
     "mulai": "2027-01-02T17:00:04.994Z",
     "akhir": "2027-01-03T17:00:04.994Z"
    }
@@ -854,6 +854,14 @@
     "judul": "Rework",
     "mulai": "2026-12-31T19:00:41.058Z",
     "akhir": "2026-12-31T23:45:41.058Z"
+   }
+  ],
+  "destroy-planets-for-powers": [
+   {
+    "id": "8684927738934592273",
+    "judul": "Doom vs Thor",
+    "mulai": "2026-12-29T14:00:07.768Z",
+    "akhir": "2026-12-30T14:00:07.768Z"
    }
   ],
   "detective-duck": [
@@ -3014,14 +3022,6 @@
     "akhir": "2027-01-03T18:00:03.286Z"
    }
   ],
-  "blade-odyssey": [
-   {
-    "id": "4692274249180774996",
-    "judul": "NEW BATTLEPASS",
-    "mulai": "2026-12-24T22:06:14.199Z",
-    "akhir": "2026-12-27T23:06:14.199Z"
-   }
-  ],
   "blair": [
    {
     "id": "2466295776513491572",
@@ -3168,6 +3168,12 @@
     "judul": "Christmas Part 1",
     "mulai": "2026-11-28T20:00:57.626Z",
     "akhir": "2027-01-08T19:00:57.626Z"
+   },
+   {
+    "id": "2189862535338001069",
+    "judul": "Christmas Part 2",
+    "mulai": "2026-12-11T19:15:57.626Z",
+    "akhir": "2027-01-08T19:00:57.626Z"
    }
   ],
   "bubu-and-dudu-obby": [
@@ -3254,12 +3260,6 @@
   ],
   "build-a-tower-defense": [
    {
-    "id": "266616823856890484",
-    "judul": "Live Event",
-    "mulai": "2026-12-26T16:00:01.906Z",
-    "akhir": "2026-12-27T22:55:01.906Z"
-   },
-   {
     "id": "1769302912273613363",
     "judul": "Christmas",
     "mulai": "2026-11-28T18:00:24.974Z",
@@ -3308,6 +3308,14 @@
     "judul": "Christmas Event",
     "mulai": "2026-12-06T11:00:16.354Z",
     "akhir": "2026-12-28T11:00:16.354Z"
+   }
+  ],
+  "build-and-hide-to-survive": [
+   {
+    "id": "6036520363488314123",
+    "judul": "New content",
+    "mulai": "2026-12-27T23:00:57.444Z",
+    "akhir": "2026-12-29T23:00:57.444Z"
    }
   ],
   "build-your-own-idol-group": [
@@ -4088,6 +4096,14 @@
     "akhir": "2027-01-08T14:00:48.793Z"
    }
   ],
+  "emergency-emden": [
+   {
+    "id": "8193044240685728425",
+    "judul": "New Year 2027 Fireworks",
+    "mulai": "2026-12-27T17:28:57.494Z",
+    "akhir": "2027-01-03T22:55:57.494Z"
+   }
+  ],
   "emergency-response-liberty-county": [
    {
     "id": "3300818221038436951",
@@ -4322,14 +4338,6 @@
     "judul": "Fright Before Doomsday",
     "mulai": "2026-12-24T09:00:07.235Z",
     "akhir": "2027-01-14T09:00:07.235Z"
-   }
-  ],
-  "freeze-for-ugc": [
-   {
-    "id": "2107436670757503743",
-    "judul": "2x TIME + NEW UGC!",
-    "mulai": "2026-12-25T16:30:56.625Z",
-    "akhir": "2026-12-27T22:30:56.625Z"
    }
   ],
   "fruit-zombie-survival": [
@@ -6868,14 +6876,6 @@
     "judul": "SNOWBALL FIGHT",
     "mulai": "2026-12-18T16:00:53.603Z",
     "akhir": "2027-01-08T16:00:53.603Z"
-   }
-  ],
-  "titan-tower-defense": [
-   {
-    "id": "1118283931093565699",
-    "judul": "[ 2X] Weekend",
-    "mulai": "2026-12-25T23:00:00.000Z",
-    "akhir": "2026-12-27T23:00:43.000Z"
    }
   ],
   "toilet-masters-tower-defense": [
