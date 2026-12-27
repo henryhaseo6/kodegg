@@ -46,6 +46,40 @@ export const urutEvent = (daftar, now = Date.now()) => {
 /** Selang-seling satu mobile, satu Roblox, masing-masing dari yang teramai. Murni. */
 export const selangSeling = (a, b) => Array.from({ length: Math.max(a.length, b.length) }, (_, i) => [a[i], b[i]]).flat().filter(Boolean);
 
+// Baris "Berakhir segera" di beranda. Jam selesai event Roblox sering cuma jadwal pengumuman updatenya: isi
+// updatenya tetap ada di game sesudah itu. Jadi yang dipakai hanya judul yang jelas berbatas waktu.
+const BERBATAS = /\b(?:free|gifts?|giftsplosion|bonus|[2-9]\s?x|x\s?[2-9]|double|triple|weekend|week \d+|day \d+|events?|season \d+|contest|tournament|league|hunt|rush|raid|festival|party|limited|returns?|hours?)\b/i;
+const CUMA_UPDATE = /\b(?:up|upd|updates?|patch|release[ds]?|out now|new|rework|chapter|admin abuse|aa|v?\d+\.\d+)\b|\?/i;
+export const eventBerbatas = (judul) => BERBATAS.test(judul ?? "") && !CUMA_UPDATE.test(judul ?? "");
+
+const HARI = 86400e3, SEGERA_HARI = 4, SEGERA_HARI_MOBILE = 7, SEGERA_ROBLOX = 7;
+const tanpaEmojiRusak = (s) => (s ?? "").replace(/\uFFFD/g, "").replace(/\s+/g, " ").trim(); // separuh emoji dari judul HoYoLAB
+
+/**
+ * Selang-seling Roblox (game teramai dulu) dan mobile (paling cepat selesai dulu), satu event per game. Murni.
+ * @param {{feed:object[], roblox:object[], jalan:object}} data  butir feed beranda · loadRobloxCatalog() · event-roblox.json `jalan`
+ * @returns {{feed?:object, id,game,ikon,judul,akhir,href?}[]}
+ */
+export function berakhirSegera({ feed = [], roblox = [], jalan = {} }, lang, now = Date.now()) {
+  const mobile = [], ada = new Set();
+  const berjalan = (a, b) => ms(a) > 0 && ms(a) <= now && ms(b) > now;
+  for (const it of feed.filter((x) => x.kind === "event" && berjalan(x.startsAt, x.endsAt) && ms(x.endsAt) <= now + SEGERA_HARI_MOBILE * HARI).sort((a, b) => ms(a.endsAt) - ms(b.endsAt))) {
+    if (ada.has(it.game)) continue;
+    ada.add(it.game);
+    mobile.push({ feed: it, id: it.game, game: it.gameName, ikon: iconUrl(it.game), judul: tanpaEmojiRusak(it.title), akhir: it.endsAt });
+  }
+  const rb = [];
+  for (const g of [...roblox].sort((a, b) => b.players - a.players)) {
+    if (rb.length >= SEGERA_ROBLOX) break;
+    if (g.hilang || !g.indexable) continue;
+    const e = (jalan[g.id] ?? []).filter((x) => berjalan(x.mulai, x.akhir) && ms(x.akhir) <= now + SEGERA_HARI * HARI && eventBerbatas(x.judul)).sort((a, b) => ms(a.akhir) - ms(b.akhir))[0];
+    if (e) rb.push({ id: g.id, game: g.name, ikon: g.icon, judul: e.judul, akhir: e.akhir, href: `/${lang}/roblox/${g.slug}/` });
+  }
+  return selangSeling(rb, mobile);
+}
+
+export const loadBerakhirSegera = async (lang, feed, roblox) => berakhirSegera({ feed, roblox, jalan: (await bacaAman(EVENT)).jalan ?? {} }, lang);
+
 /**
  * @param {{mobile:object[], roblox:object[]}} data  game mobile berhalaman kode (loadCatalog) · loadRobloxCatalog()
  * @returns {Promise<{updatedAt, groups:{id,name,icon,platform,href,items:object[],penting:object[]}[]}>}
