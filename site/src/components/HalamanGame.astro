@@ -19,6 +19,7 @@ import "../styles/gamepage.css";
 import { isiPanduan as daftarIsi, jangkar, jangkarKelas, kelasGame, kelasPaths, kelompokEvent, menurutSoal, riwayatGame, subGame, subPaths, tandaUpdate } from "../lib/halaman-game.mjs";
 import { catatanGame } from "../lib/catatan.mjs";
 import { bannerUpdate } from "../lib/banner-event.mjs";
+import BolehSalin from "./BolehSalin.astro";
 import { loadPanduan, panduanLain } from "../lib/daftar-panduan.mjs";
 import { gambarAtas } from "../lib/gambar-atas.mjs";
 import { route } from "../lib/routes.mjs";
@@ -262,6 +263,7 @@ const JENIS = { update: "UPDATE", jadwal: id ? "JADWAL" : "SCHEDULE", event: "EV
                   </tbody></table>
                 </section>
               )}
+              <BolehSalin lang={lang} />
             </>
           )}
         </div>

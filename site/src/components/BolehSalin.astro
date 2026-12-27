@@ -1,0 +1,19 @@
+---
+// Satu baris di bawah tiap halaman panduan: data dan kutipan dipakai dengan tautan ke halamannya, tidak disalin utuh. Aturan lengkapnya di
+// KetentuanPage.astro, bagian #copying.
+import { route } from "../lib/routes.mjs";
+
+const { lang } = Astro.props;
+const id = lang === "id";
+---
+
+<p class="bs">
+  {id
+    ? "Memakai data atau kutipan dari panduan ini? Pasang tautan ke halaman ini sebagai sumbernya, dan jangan menyalinnya utuh. Lihat"
+    : "Using data or quotes from this guide? Please link to this page as the source, and don't copy all of it. See"}{" "}<a href={`${route("terms", lang)}#copying`}>{id ? "aturan lengkapnya" : "the full rules"}</a>.
+</p>
+
+<style>
+  .bs { margin: 36px 0 0; padding-top: 14px; border-top: 1px solid var(--line3); font-size: 14px; line-height: 1.6; color: var(--muted); }
+  .bs a { color: var(--tautan, var(--acc2)); }
+</style>
