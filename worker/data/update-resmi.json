@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T00:11:32.128Z",
+ "updatedAt": "2026-12-27T00:51:59.337Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -7025,6 +7025,20 @@
   ],
   "pixel-zombie-arena": [
    {
+    "id": "1586545088421695651",
+    "waktu": "2026-12-27T00:43:26.777Z",
+    "url": "https://discord.com/channels/1575633135474057227/1575638168730992710/1586545009212268675",
+    "jenis": "update",
+    "judul": {
+     "id": "Gaya rambut baru dan perbaikan loading truck",
+     "en": "New hairstyles and a loading truck fix"
+    },
+    "isi": {
+     "id": "Twin Curls dan Wild Mullet seharga 8.000 Money per gaya di Outfits, Samurai Tail 450 Clan Tokens di New Stock Clan Shop, Storm Spikes 40.000 Money dari Mystery Merchant. Loading truck tak lagi berkedip ke layar lain saat menuju match. Rejoin jika belum muncul.",
+     "en": "Twin Curls and Wild Mullet cost 8,000 Money each in Outfits, Samurai Tail 450 Clan Tokens in the Clan Shop's New Stock, and Storm Spikes 40,000 Money from the Mystery Merchant. The loading truck no longer blinks to another screen en route to a match. Rejoin if not visible."
+    }
+   },
+   {
     "id": "1586253584490823886",
     "waktu": "2026-12-26T05:25:04.075Z",
     "url": "https://discord.com/channels/1575633135474057227/1575638168730992710/1586253493751119893",
@@ -13048,7 +13062,8 @@
   "1586519217786749088": "eb66581a0b19",
   "1586066029040269254": "3fea160f867a",
   "1586534075597368064": "8c4f5ad1f46e",
-  "1586526642631711370": "626ab4190c94"
+  "1586526642631711370": "626ab4190c94",
+  "1586545088421695651": "17f8ff03fc30"
  },
  "ditahan": []
 }

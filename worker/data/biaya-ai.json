@@ -105,7 +105,11 @@
    "update-codes:ringkasan": 0.013098,
    "update-codes:periksa": 0.010448,
    "update-codes:catatan": 0.000863,
-   "update-codes:saring": 0.000625
+   "update-codes:saring": 0.000625,
+   "discord-cepat:saring": 0.00017,
+   "discord-cepat:entri": 0.03492,
+   "discord-cepat:ringkasan": 0.017312,
+   "discord-cepat:periksa": 0.006318
   }
  }
 }
