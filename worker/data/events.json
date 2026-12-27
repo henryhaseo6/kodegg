@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T04:02:03.531Z",
+  "updatedAt": "2026-12-27T04:23:05.771Z",
   "counts": {
     "active": 59,
     "archived": 200
@@ -153,6 +153,33 @@
       "url": "https://www.hoyolab.com/article/47913275"
     },
     {
+      "game": "gi",
+      "gameName": "Genshin Impact",
+      "type": "event",
+      "typeName": "Event",
+      "title": {
+        "en": "\"Adventurer's Booster Bundles\" - Round 54 Available for a Limited Time",
+        "id": "\"Bundle Bertualang\" Hadir Kembali untuk Waktu Terbatas!"
+      },
+      "subtitle": {
+        "en": "Adventurer's Booster Bundles",
+        "id": "Bundle Bertualang"
+      },
+      "desc": {
+        "en": "Round 54 of Adventurer's Booster Bundles is available for a limited time in the Shop! 〓Adventurer's Instructional Bundle〓 Duration: After the Version 7.3 update – 2026/12/30 23:59 Purchase Requirements: Adventure Rank 25 or above Bundle Contents: Virtuous Share Bundle ×25, Mora ×150,000 Bundle Price: Now 10% off for a limited time! The price after discount is 680 Genesis Crystals. Can be purchased up to three times in total. ※ Virtuous Share Bundle: After usage, you can select any one 3-star Talent Level-Up Material from all the options available in the current Version. 〓Adventurer's Jumbo Ore Bundle〓 Duration: After the Version 7.3 update – 2026/12/30 23:59 Purchase Requirements: Adventure Rank 25 or above Bundle Contents: Mystic Enhancement Ore ×100, Mora ×100,000 Bundle Price: Now 10% off for a limited time! The price after discount is 680 Genesis Crystals. Can be purchased up to five times in total.",
+        "id": "Bundle Bertualang kini hadir di Toko untuk waktu terbatas! 〓 Adventurer's Instructional Bundle 〓 Waktu Tersedia: Setelah update Versi 7.3 - 2026/12/30 23:59 Syarat Pembelian: Rank Adventure Lv. 25 ke atas Isi Bundle: Virtuous Share Bundle ×25 dan Mora ×150.000 Harga Bundle: Harga Bundle diskon 10% untuk waktu terbatas, harga setelah diskon menjadi 680 Genesis Crystal. Selama periode diskon, Bundle hanya dapat dibeli 3 kali. ※ Virtuous Share Bundle: Kamu bisa memilih salah satu dari semua jenis Material Penguatan Talenta 3★ yang ada di versi ini. 〓 Adventurer's Jumbo Ore Bundle 〓 Waktu Tersedia: Setelah update Versi 7.3 - 2026/12/30 23:59 Syarat Pembelian: Rank Adventure Lv. 25 ke atas Isi Bundle: Mystic Enhancement Ore ×100 dan Mora ×100.000 Harga Bundle: Harga Bundle diskon 10% untuk waktu terbatas, harga setelah diskon menjadi 680 Genesis Crystal. Selama periode diskon, Bundle hanya dapat dibeli 5 kali."
+      },
+      "image": "https://sdk.hoyoverse.com/upload/ann/2026/12/03/3e07db07365ed33c172f3dd505f6b92a_589675550910185674_transformed.jpg",
+      "startsAt": "2026-12-14T04:00:00.000Z",
+      "endsAt": "2026-12-30T15:59:59.000Z",
+      "postedAt": "2026-12-14T04:00:00.000Z",
+      "characters": [],
+      "weapons": [],
+      "rewards": [],
+      "source": "HoYoverse",
+      "url": "https://genshin.hoyoverse.com/en/news"
+    },
+    {
       "game": "hsr",
       "gameName": "Honkai: Star Rail",
       "type": "event",
@@ -178,33 +205,6 @@
       "rewards": [],
       "source": "HoYoverse",
       "url": "https://hsr.hoyoverse.com/en/news"
-    },
-    {
-      "game": "gi",
-      "gameName": "Genshin Impact",
-      "type": "event",
-      "typeName": "Event",
-      "title": {
-        "en": "\"Adventurer's Booster Bundles\" - Round 54 Available for a Limited Time",
-        "id": "\"Bundle Bertualang\" Hadir Kembali untuk Waktu Terbatas!"
-      },
-      "subtitle": {
-        "en": "Adventurer's Booster Bundles",
-        "id": "Bundle Bertualang"
-      },
-      "desc": {
-        "en": "Round 54 of Adventurer's Booster Bundles is available for a limited time in the Shop! 〓Adventurer's Instructional Bundle〓 Duration: After the Version 7.3 update – 2026/12/30 23:59 Purchase Requirements: Adventure Rank 25 or above Bundle Contents: Virtuous Share Bundle ×25, Mora ×150,000 Bundle Price: Now 10% off for a limited time! The price after discount is 680 Genesis Crystals. Can be purchased up to three times in total. ※ Virtuous Share Bundle: After usage, you can select any one 3-star Talent Level-Up Material from all the options available in the current Version. 〓Adventurer's Jumbo Ore Bundle〓 Duration: After the Version 7.3 update – 2026/12/30 23:59 Purchase Requirements: Adventure Rank 25 or above Bundle Contents: Mystic Enhancement Ore ×100, Mora ×100,000 Bundle Price: Now 10% off for a limited time! The price after discount is 680 Genesis Crystals. Can be purchased up to five times in total.",
-        "id": "Bundle Bertualang kini hadir di Toko untuk waktu terbatas! 〓 Adventurer's Instructional Bundle 〓 Waktu Tersedia: Setelah update Versi 7.3 - 2026/12/30 23:59 Syarat Pembelian: Rank Adventure Lv. 25 ke atas Isi Bundle: Virtuous Share Bundle ×25 dan Mora ×150.000 Harga Bundle: Harga Bundle diskon 10% untuk waktu terbatas, harga setelah diskon menjadi 680 Genesis Crystal. Selama periode diskon, Bundle hanya dapat dibeli 3 kali. ※ Virtuous Share Bundle: Kamu bisa memilih salah satu dari semua jenis Material Penguatan Talenta 3★ yang ada di versi ini. 〓 Adventurer's Jumbo Ore Bundle 〓 Waktu Tersedia: Setelah update Versi 7.3 - 2026/12/30 23:59 Syarat Pembelian: Rank Adventure Lv. 25 ke atas Isi Bundle: Mystic Enhancement Ore ×100 dan Mora ×100.000 Harga Bundle: Harga Bundle diskon 10% untuk waktu terbatas, harga setelah diskon menjadi 680 Genesis Crystal. Selama periode diskon, Bundle hanya dapat dibeli 5 kali."
-      },
-      "image": "https://sdk.hoyoverse.com/upload/ann/2026/12/03/3e07db07365ed33c172f3dd505f6b92a_589675550910185674_transformed.jpg",
-      "startsAt": "2026-12-14T04:00:00.000Z",
-      "endsAt": "2026-12-31T04:59:59.000Z",
-      "postedAt": "2026-12-14T04:00:00.000Z",
-      "characters": [],
-      "weapons": [],
-      "rewards": [],
-      "source": "HoYoverse",
-      "url": "https://genshin.hoyoverse.com/en/news"
     },
     {
       "game": "zzz",
@@ -423,7 +423,7 @@
       },
       "image": "https://sdk.hoyoverse.com/upload/ann/2026/12/03/b6853f032fb09cb2b643964c18e80467_3774562794291537879_transformed.jpg",
       "startsAt": "2026-12-14T04:00:00.000Z",
-      "endsAt": "2027-01-05T22:59:00.000Z",
+      "endsAt": "2027-01-05T09:59:00.000Z",
       "postedAt": "2026-12-14T04:00:00.000Z",
       "characters": [],
       "weapons": [],
@@ -450,7 +450,7 @@
       },
       "image": "https://sdk.hoyoverse.com/upload/ann/2026/12/03/21950242dbca340cba011181ad3c433a_272234883063065089_transformed.jpg",
       "startsAt": "2026-12-14T04:00:00.000Z",
-      "endsAt": "2027-01-05T22:59:00.000Z",
+      "endsAt": "2027-01-05T09:59:00.000Z",
       "postedAt": "2026-12-14T04:00:00.000Z",
       "characters": [],
       "weapons": [],
@@ -477,7 +477,7 @@
       },
       "image": "https://sdk.hoyoverse.com/upload/ann/2026/12/09/6a4b2f5dda237ccec23fa888d4057c94_3102694493107309613_transformed.jpg",
       "startsAt": "2026-12-14T04:00:00.000Z",
-      "endsAt": "2027-01-05T22:59:00.000Z",
+      "endsAt": "2027-01-05T09:59:00.000Z",
       "postedAt": "2026-12-14T04:00:00.000Z",
       "characters": [],
       "weapons": [],
@@ -1167,30 +1167,6 @@
       "game": "gi",
       "gameName": "Genshin Impact",
       "type": "event",
-      "typeName": null,
-      "title": {
-        "en": "The Version 7.3 Genius Column Submission Event Begins! Share Your Stage Insights to Win Handsome Rewards!",
-        "id": "Event Kontes Kolom Bakat Versi 7.3 dimulai! Bagikan wawasanmu dan menangkan hadiah!"
-      },
-      "subtitle": "",
-      "desc": {
-        "en": "Hello, Traveler! Version 7.3 is now live! Share your stage insights for a chance to win Primogems and Arcane Keystones! Event Duration December 18, 2026 – January 26, 2027 23:59 (UTC+8) Results: The list of winners will be updated in this e",
-        "id": "Halo, Traveler! Versi 7.3 sudah hadir! Ayo bagikan pendapatmu tentang stage-nya untuk mendapatkan Primogem dan Arcane Keystone~ [Waktu Event] 18 Desember 2026 - 26 Januari 2027 23:59 (UTC+8) Pengumuman Pemenang: Daftar pemenang akan diperba"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/18/f353e17ef6de39216c47d4498fb6e7ab_3579895875495724753.png",
-      "startsAt": "2026-12-18T09:00:00.000Z",
-      "endsAt": "2027-01-26T15:59:00.000Z",
-      "postedAt": "2026-12-18T09:00:07.000Z",
-      "characters": [],
-      "weapons": [],
-      "rewards": [],
-      "source": "HoYoLAB",
-      "url": "https://www.hoyolab.com/article/47857299"
-    },
-    {
-      "game": "gi",
-      "gameName": "Genshin Impact",
-      "type": "event",
       "typeName": "Event",
       "title": {
         "en": "Complete the Archon Quest \"The World She Loves\" within the specified duration to obtain additional Primogems, Character Ascension Materials, and other rewards",
@@ -1206,7 +1182,7 @@
       },
       "image": "https://sdk.hoyoverse.com/upload/ann/2026/12/03/e56eefd79d6dfb55a4899aac18d37c31_2798811161843866994_transformed.jpg",
       "startsAt": "2026-12-14T04:00:00.000Z",
-      "endsAt": "2027-01-26T19:59:59.000Z",
+      "endsAt": "2027-01-26T06:59:59.000Z",
       "postedAt": "2026-12-14T04:00:00.000Z",
       "characters": [],
       "weapons": [],
@@ -1233,13 +1209,37 @@
       },
       "image": "https://sdk.hoyoverse.com/upload/ann/2026/10/22/1848aa6ab1abbbfd8d5635f931dd8076_3177586817696557418_transformed.png",
       "startsAt": "2026-11-02T04:00:00.000Z",
-      "endsAt": "2027-01-26T19:59:59.000Z",
+      "endsAt": "2027-01-26T06:59:59.000Z",
       "postedAt": "2026-11-02T04:00:00.000Z",
       "characters": [],
       "weapons": [],
       "rewards": [],
       "source": "HoYoverse",
       "url": "https://genshin.hoyoverse.com/en/news"
+    },
+    {
+      "game": "gi",
+      "gameName": "Genshin Impact",
+      "type": "event",
+      "typeName": null,
+      "title": {
+        "en": "The Version 7.3 Genius Column Submission Event Begins! Share Your Stage Insights to Win Handsome Rewards!",
+        "id": "Event Kontes Kolom Bakat Versi 7.3 dimulai! Bagikan wawasanmu dan menangkan hadiah!"
+      },
+      "subtitle": "",
+      "desc": {
+        "en": "Hello, Traveler! Version 7.3 is now live! Share your stage insights for a chance to win Primogems and Arcane Keystones! Event Duration December 18, 2026 – January 26, 2027 23:59 (UTC+8) Results: The list of winners will be updated in this e",
+        "id": "Halo, Traveler! Versi 7.3 sudah hadir! Ayo bagikan pendapatmu tentang stage-nya untuk mendapatkan Primogem dan Arcane Keystone~ [Waktu Event] 18 Desember 2026 - 26 Januari 2027 23:59 (UTC+8) Pengumuman Pemenang: Daftar pemenang akan diperba"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/18/f353e17ef6de39216c47d4498fb6e7ab_3579895875495724753.png",
+      "startsAt": "2026-12-18T09:00:00.000Z",
+      "endsAt": "2027-01-26T15:59:00.000Z",
+      "postedAt": "2026-12-18T09:00:07.000Z",
+      "characters": [],
+      "weapons": [],
+      "rewards": [],
+      "source": "HoYoLAB",
+      "url": "https://www.hoyolab.com/article/47857299"
     },
     {
       "game": "gi",

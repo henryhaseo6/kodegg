@@ -1,6 +1,67 @@
 {
  "v": 1,
  "game": {
+  "roblox:fish-it": {
+   "nama": "Fish It",
+   "slug": "fish-it",
+   "pemain": 104746,
+   "jenis": "baru",
+   "sejak": "2026-12-27T02:49:37.362Z",
+   "kode": [
+    {
+     "code": "NEWYEARS27",
+     "reward": "free 2027 Firework Crown halo (from Dec 31)",
+     "baru": true,
+     "resmi": true,
+     "s": "7a5e734deb",
+     "putusan": "ok"
+    },
+    {
+     "code": "CHRISTMAS26",
+     "reward": "Candy Cane Halo",
+     "resmi": true,
+     "s": "16a83766ba",
+     "putusan": "ok"
+    },
+    {
+     "code": "BDAYSPINYAY",
+     "reward": "Birthday Spin",
+     "resmi": true,
+     "s": "29f5ca4560",
+     "putusan": "ok"
+    },
+    {
+     "code": "2NDBIRTHDAY",
+     "reward": "Birthday Halo",
+     "resmi": true,
+     "s": "a7160c6aa5",
+     "putusan": "ok"
+    },
+    {
+     "code": "ELEMENTAL26",
+     "reward": "Emberheart",
+     "resmi": true,
+     "s": "c73d2b1bcc",
+     "putusan": "ok"
+    },
+    {
+     "code": "MERDEKA",
+     "reward": "Kerupuk Lantern",
+     "resmi": true,
+     "s": "61b43bd681",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "code": "NEWYEARS27",
+     "reward": "free 2027 Firework Crown halo (from Dec 31)",
+     "sejak": "2026-12-27T02:13:03.552Z",
+     "resmi": true,
+     "date": "2026-12-27T02:13:03.552Z"
+    }
+   ]
+  },
   "roblox:shinobi-origins": {
    "nama": "Shinobi Origins",
    "slug": "shinobi-origins",
@@ -105,6 +166,34 @@
      "sejak": "2026-12-26T21:11:00.543Z",
      "resmi": true,
      "date": "2026-12-26T21:11:00.543Z"
+    }
+   ]
+  },
+  "roblox:kizuna": {
+   "nama": "Kizuna",
+   "slug": "kizuna",
+   "pemain": 3091,
+   "jenis": "baru",
+   "sejak": "2026-12-27T02:49:37.362Z",
+   "kode": [
+    {
+     "code": "LATECHRISTMAS",
+     "reward": "120 Rerolls",
+     "endsAt": "2027-01-02T21:59:59Z",
+     "baru": true,
+     "resmi": true,
+     "s": "cfb85c66ab",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "code": "LATECHRISTMAS",
+     "reward": "120 Rerolls",
+     "sejak": "2026-12-26T21:46:36.967Z",
+     "endsAt": "2027-01-02T21:59:59Z",
+     "resmi": true,
+     "date": "2026-12-26T21:46:36.967Z"
     }
    ]
   },
@@ -1104,127 +1193,27 @@
     }
    ]
   },
-  "roblox:fish-it": {
-   "nama": "Fish It",
-   "slug": "fish-it",
-   "pemain": 104746,
+  "roblox:mechanic-legends-wffi": {
+   "nama": "Mechanic Legends",
+   "slug": "mechanic-legends-wffi",
+   "pemain": 2995,
    "jenis": "baru",
-   "sejak": "2026-12-27T02:49:37.362Z",
+   "sejak": "2026-12-27T04:29:12.113Z",
    "kode": [
     {
-     "code": "NEWYEARS27",
-     "reward": "free 2027 Firework Crown halo (from Dec 31)",
+     "code": "XMAS50K",
+     "reward": "$50,000 cash",
      "baru": true,
      "resmi": true,
-     "s": "7a5e734deb",
+     "s": "64404669e7",
      "bukti": {
       "sumber": [],
       "resmi": [
        {
-        "asal": "Fish It! #game-updates",
-        "waktu": "2026-12-27T02:13:03.552Z",
-        "url": "https://discord.com/channels/1298127149919637525/1316285821510221856/1586567561041022998",
-        "teks": "…ay got a card from the dev team to keep forever, plus free spins. Thank you for playing!\n\n🎄 Christmas Eve Event\nSanta flew over and left the limited Jolly mutation behind! It put Santa hats on Mythic and above fish, and now it's gone for good.\n\n🎉 Free Code: NEWYEARS27\nRedeem code NEWYEARS27 from Dec 31 for a free 2027 Firework Crown halo!\n\n⚙️ Quality of Life & Fixes\n• Talking to NPCs has a new and improved look\n• The skin crate screen has been remade\n• You can now skip the mutation washing cutscene\n• The Krampushorn Plushi…"
-       }
-      ]
-     }
-    },
-    {
-     "code": "CHRISTMAS26",
-     "reward": "Candy Cane Halo",
-     "resmi": true,
-     "s": "16a83766ba",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg"
-      ],
-      "hadiahSumber": "Candy Cane Halo",
-      "resmi": [
-       {
-        "asal": "Fish It! #📢┃game-updates (dimasukkan manual)",
-        "waktu": "2026-12-13T02:03:22Z",
-        "url": "https://discord.com/channels/1298127149919637525/1316285821510221856/1581491693595660349",
-        "teks": "New Code\nRedeem CHRISTMAS26 to claim your FREE Candy Cane Halo!"
-       }
-      ]
-     }
-    },
-    {
-     "code": "BDAYSPINYAY",
-     "reward": "Birthday Spin",
-     "resmi": true,
-     "s": "29f5ca4560",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "Birthday Spin",
-      "resmi": [
-       {
-        "asal": "Fish It! #📢┃game-updates (dimasukkan manual)",
-        "waktu": "2026-11-29T02:17:00Z",
-        "teks": "@everyone For limited time you can use: `BDAYSPINYAY` for a free birthday spin"
-       }
-      ]
-     }
-    },
-    {
-     "code": "2NDBIRTHDAY",
-     "reward": "Birthday Halo",
-     "resmi": true,
-     "s": "a7160c6aa5",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "Birthday Halo",
-      "resmi": [
-       {
-        "asal": "Fish It! #📢┃game-updates (dimasukkan manual)",
-        "waktu": "2026-11-29T02:09:54Z",
-        "url": "https://discord.com/channels/1298127149919637525/1316285821510221856/1576419909817077922",
-        "teks": "2ND ANNIVERSARY + ANOMALY UPDATE @everyone\nHappy 2nd Birthday, Fish It!\nThank you for 2 amazing years! Redeem code 2NDBIRTHDAY for a free Birthday Halo!"
-       }
-      ]
-     }
-    },
-    {
-     "code": "ELEMENTAL26",
-     "reward": "Emberheart",
-     "resmi": true,
-     "s": "c73d2b1bcc",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg",
-       "Roblox Den"
-      ],
-      "hadiahSumber": "Emberheart",
-      "resmi": [
-       {
-        "asal": "Fish It! #📢┃game-updates (dimasukkan manual)",
-        "waktu": "2026-09-06T00:58:44Z",
-        "url": "https://discord.com/channels/1298127149919637525/1316285821510221856/1545961416094392350",
-        "teks": "New Code!: ELEMENTAL26\nPLAY NOW: https://www.roblox.com/games/121864768012064/Fish-It"
-       }
-      ]
-     }
-    },
-    {
-     "code": "MERDEKA",
-     "reward": "Kerupuk Lantern",
-     "resmi": true,
-     "s": "61b43bd681",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg",
-       "Roblox Den"
-      ],
-      "hadiahSumber": "Kerupuk Lantern",
-      "resmi": [
-       {
-        "asal": "Fish It! #🔥┃announcements (dimasukkan manual)",
-        "waktu": "2026-08-17T01:50:00Z",
-        "teks": "To help celebrate, we are running MEGA Luck for the next 4 hours and you can redeem the following code for a special lantern\n\nCode: `MERDEKA`"
+        "asal": "Mechanic Legends #announcements",
+        "waktu": "2026-12-27T04:11:24.001Z",
+        "url": "https://discord.com/channels/1491314257126756352/1502177517770117251/1586597342482534461",
+        "teks": "…hile you can!\n- Snow is starting to melt.. Christmas event is departing soon! \n\nWe've heard the demand for v12 engines also.. New v12 car dropping next update 👀  And new shop + new customer job requests\n\n❤️ Thank you all for the support & feedback\nUse code **XMAS50K** for $50,000 cash!"
        }
       ]
      }
@@ -1232,55 +1221,11 @@
    ],
    "titip": [
     {
-     "code": "NEWYEARS27",
-     "reward": "free 2027 Firework Crown halo (from Dec 31)",
-     "sejak": "2026-12-27T02:13:03.552Z",
+     "code": "XMAS50K",
+     "reward": "$50,000 cash",
+     "sejak": "2026-12-27T04:11:24.001Z",
      "resmi": true,
-     "date": "2026-12-27T02:13:03.552Z"
-    }
-   ]
-  },
-  "roblox:kizuna": {
-   "nama": "Kizuna",
-   "slug": "kizuna",
-   "pemain": 3091,
-   "jenis": "baru",
-   "sejak": "2026-12-27T02:49:37.362Z",
-   "kode": [
-    {
-     "code": "LATECHRISTMAS",
-     "reward": "120 Rerolls",
-     "endsAt": "2027-01-02T21:59:59Z",
-     "baru": true,
-     "resmi": true,
-     "s": "cfb85c66ab",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "Kizuna #update-logs",
-        "waktu": "2026-12-26T21:46:36.967Z",
-        "url": "https://discord.com/channels/1534551286375120979/1534551290552516690/1586500508443480085",
-        "teks": "those were the old upd codes, new code is **LATECHRISTMAS**"
-       },
-       {
-        "asal": "Kizuna #announcements",
-        "waktu": "2026-12-26T21:38:42.771Z",
-        "url": "https://discord.com/channels/1534551286375120979/1534697065165361194/1586498519521431623",
-        "teks": "**codes: MERRYCHRISTMAS, RIPMYWIFI and LATECHRISTMAS**\n-# ├ 70 and 30 free rerolls till <t:1798326000:f>\n-# └ 120 free rerolls till <t:1798927199:f>, redeem them in the codes page of the menu\n\n**2x rerolls till <t:1798328400:t>**\n-# └ every pack you buy or gift gives double\n\n<@&1534551286802944143>"
-       }
-      ]
-     }
-    }
-   ],
-   "titip": [
-    {
-     "code": "LATECHRISTMAS",
-     "reward": "120 Rerolls",
-     "sejak": "2026-12-26T21:46:36.967Z",
-     "endsAt": "2027-01-02T21:59:59Z",
-     "resmi": true,
-     "date": "2026-12-26T21:46:36.967Z"
+     "date": "2026-12-27T04:11:24.001Z"
     }
    ]
   }

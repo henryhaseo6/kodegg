@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T04:22:03.511Z",
+ "updatedAt": "2026-12-27T04:28:30.602Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -1556,6 +1556,20 @@
    }
   ],
   "bee-swarm-simulator": [
+   {
+    "id": "1586599972332380224",
+    "waktu": "2026-12-26T21:32:09.949Z",
+    "url": "https://discord.com/channels/427553293862961153/427560506832715796/1586496871906672664",
+    "jenis": "event",
+    "judul": {
+     "id": "Rencana aura bonus Pollen dan Convert rate",
+     "en": "Planned bonus auras for Pollen and Convert rate"
+    },
+    "isi": {
+     "id": "Setelah perbaikan selesai dan reboot, aura blessing x1.25 Pollen dan Convert rate direncanakan aktif sepekan penuh. Aura x2 Pollen/Convert rate menyusul pada Sabtu dan Minggu, berlaku serentak untuk semua, tidak bergantung pada waktu klaim hive.",
+     "en": "Once fixes are done and a reboot happens, an aura blessing with x1.25 Pollen and Convert rate is planned to last all week. A x2 Pollen/Convert rate aura follows on a Saturday and Sunday, for everyone at once, not tied to when you claim the hive."
+    }
+   },
    {
     "id": "1586163542992752709",
     "waktu": "2026-12-25T17:44:08.560Z",
@@ -11688,7 +11702,6 @@
   "1583448072577486909": "63fec90f37fa",
   "1583461949327278215": "c0ddece71404",
   "1583460541647691779": "5167cea7a6de",
-  "1583336333571792997": "6a41e5f75912",
   "1583346290031599717": "31d049b37a88",
   "1583432578751270974": "95deb0ea521d",
   "1583447431809470475": "3b861a70b885",
@@ -13322,7 +13335,9 @@
   "1586596410478960641": "3fd7e32c0199",
   "1586596512367120387": "e471b52b92a1",
   "1586596323250151529": "5d4cd84e0315",
-  "1586597917584527462": "0727b794666a"
+  "1586597917584527462": "0727b794666a",
+  "1586599971841515703": "10339d70f9ef",
+  "1586599972332380224": "9741feb377c9"
  },
  "ditahan": []
 }
