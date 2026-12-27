@@ -1,6 +1,19 @@
 {
  "v": 1,
  "game": {
+  "mobile:gov": {
+   "pada": "2026-12-27T11:21:56.864Z",
+   "ok": [
+    "c49df0777b",
+    "42fec0e549",
+    "1f0e415719",
+    "0cd97af167",
+    "623e27ffc2"
+   ],
+   "tahan": {
+    "dc9d6b73dc": "COUNTER2027GIFT"
+   }
+  },
   "mobile:isekai": {
    "pada": "2026-12-25T16:33:32.664Z",
    "ok": [
@@ -34,6 +47,21 @@
    "tahan": {
     "b7f71a36e9": "636b53121e"
    }
+  },
+  "mobile:zzz": {
+   "pada": "2026-12-27T11:21:56.864Z",
+   "ok": [
+    "3b589194f9",
+    "08c939aaa4",
+    "f101bcbe4e",
+    "ab363fd730",
+    "9046059cb7",
+    "d280ffd1e5",
+    "10ee961c8c",
+    "32cc37c7ba",
+    "0bc07e3220"
+   ],
+   "tahan": {}
   },
   "roblox:1-anime-destroy-planet": {
    "pada": "2026-12-25T15:20:36.054Z",
@@ -641,7 +669,7 @@
    }
   },
   "roblox:dream-car-collection": {
-   "pada": "2026-12-25T13:20:37.914Z",
+   "pada": "2026-12-27T11:21:56.864Z",
    "ok": [
     "fdbf68e426",
     "76bc8df2e2",
@@ -652,7 +680,8 @@
     "97fee70d25",
     "daa45cacf7",
     "dd6425d217",
-    "86fa561da9"
+    "86fa561da9",
+    "a9e055ccc4"
    ],
    "tahan": {}
   },
