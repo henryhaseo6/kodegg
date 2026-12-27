@@ -101,6 +101,25 @@ export async function fetchPlayers(universeIds, { coba: COBA = 4 } = {}) {
   return { hasil: out, diperiksa };
 }
 
+/** Semua yang datang dari fetchPlayers (rumusnya di fetch-roblox.mjs). */
+const DARI_API = ["players", "peakHari", "peak7", "rawName", "rootPlaceId", "visits", "favorit", "dibuat", "diperbarui"];
+
+/**
+ * Batch yang GAGAL: pakai angka run sebelumnya (mutasi `g`).
+ *
+ * Data tiap game disusun ulang dari nol saat sumbernya ditarik, jadi tanpa ini satu batch
+ * gagal mengosongkan 50 game sejam penuh. 27 Des 2026: Anime Pixel Legends (1,2 juta pemain)
+ * lenyap dari "Roblox teramai", dan puncak 7 harinya ikut terhapus.
+ *
+ * `pemainLama` = sejak kapan angkanya cuma bawaan; dipakai mendahulukan game ini di run berikutnya.
+ */
+export function bawaAngka(g, lalu, now = Date.now()) {
+  if (!lalu || String(lalu.universeId) !== String(g.universeId)) return; // identitasnya berganti: itu angka game lain
+  for (const k of DARI_API) if (g[k] == null && lalu[k] != null) g[k] = lalu[k];
+  if (lalu.genreSrc === "roblox" && !g.genreSrc) { g.genres = lalu.genres; g.genreSrc = "roblox"; }
+  if (g.players != null) g.pemainLama = lalu.pemainLama ?? new Date(now).toISOString();
+}
+
 /**
  * Game yang DISEMBUNYIKAN Roblox karena belum punya rating usia. API jumlah pemain tak
  * menjawab game seperti ini, sama persis dengan game yang dihapus — padahal gamenya

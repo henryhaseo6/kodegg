@@ -25,7 +25,7 @@ import { ROBLOX_GAMES, DISCOVERY_PER_RUN, robloxSlug, ROBLOX_NAME_OVERRIDE, ROBL
 import { pilihHowTo } from "./src/langkah-sumber.mjs";
 import { fetchRoCodes } from "./src/sources/rocodes.mjs";
 import { fetchRobloxDen, fetchRobloxDenIndex } from "./src/sources/robloxden.mjs";
-import { fetchPlayers, resolveUniverse, tanpaRating } from "./src/pemain-roblox.mjs";
+import { bawaAngka, fetchPlayers, resolveUniverse, tanpaRating } from "./src/pemain-roblox.mjs";
 import { catatHilang } from "./src/game-hilang.mjs";
 import { lengkapiUid, kandidatPanen, giliranPanen } from "./src/panen.mjs";
 import { scoutDen } from "./src/den-scout.mjs";
@@ -1829,19 +1829,22 @@ async function main() {
   //
   // Jeda 5 detik di fetchPlayers seharusnya sudah mencegah 429 sama sekali. Ini
   // lapis kedua: kalau toh ada batch yang gagal, yang dikorbankan adalah game
-  // yang SUDAH punya angka dari run sebelumnya (nilainya tetap terbawa), bukan
-  // game yang belum punya apa-apa.
+  // yang SUDAH punya angka dari run sebelumnya (dibawa bawaAngka), bukan game
+  // yang belum punya apa-apa. Yang dilihat data run SEBELUMNYA: data run ini
+  // baru disusun ulang, jadi hampir semuanya masih kosong. Yang angkanya cuma
+  // bawaan ikut didahulukan, supaya tak basi berjam-jam.
   const semuaUid = [...new Set(Object.values(mergedGames).map((g) => g.universeId).filter(Boolean))];
-  const belumAda = new Set(Object.values(mergedGames).filter((g) => g.universeId && g.players == null).map((g) => String(g.universeId)));
+  const belumAda = new Set(Object.entries(mergedGames).filter(([gid, g]) => g.universeId && (prev.games?.[gid]?.players == null || prev.games[gid].pemainLama)).map(([, g]) => String(g.universeId)));
   const uids = [...semuaUid.filter((u) => belumAda.has(String(u))), ...semuaUid.filter((u) => !belumAda.has(String(u)))];
-  if (belumAda.size) console.log(`[players] ${belumAda.size} game belum pernah dapat data — didahulukan di antrean permintaan`);
+  if (belumAda.size) console.log(`[players] ${belumAda.size} game belum punya angka atau angkanya bawaan — didahulukan di antrean permintaan`);
   const { hasil: players, diperiksa: uidDiperiksa } = await fetchPlayers(uids);
   // Yang tak dijawab: benar-benar hilang, atau cuma belum punya rating usia (null = tak terbaca).
   const belumRating = await tanpaRating(uids.filter((u) => uidDiperiksa.has(String(u)) && !players[u]));
   const hilang = [], menunggu = [];
   for (const [gid, g] of Object.entries(mergedGames)) {
     const pd = g.universeId ? players[g.universeId] : null;
-    if (pd) { if (pd.playing != null) { g.players = pd.playing; catatPuncak(g, pd.playing, prev.games?.[gid]?.peakHari); } if (pd.name) g.rawName = pd.name; if (pd.rootPlaceId) g.rootPlaceId = pd.rootPlaceId; } // rawName = nama asli Roblox (+emoji/tag) utk visual video
+    if (!pd && g.universeId && !uidDiperiksa.has(String(g.universeId))) bawaAngka(g, prev.games?.[gid]);
+    if (pd) { delete g.pemainLama; if (pd.playing != null) { g.players = pd.playing; catatPuncak(g, pd.playing, prev.games?.[gid]?.peakHari); } if (pd.name) g.rawName = pd.name; if (pd.rootPlaceId) g.rootPlaceId = pd.rootPlaceId; } // rawName = nama asli Roblox (+emoji/tag) utk visual video
     // GAME HILANG DARI ROBLOX (dihapus/di-private). Halaman roblox.com-nya
     // menjawab "Content not accessible", jadi kodenya tak bisa dipakai siapa pun
     // — kita masih menerbitkan halaman berisi kode untuk game yang tak bisa
