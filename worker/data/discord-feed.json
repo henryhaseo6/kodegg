@@ -16332,8 +16332,9 @@
    "kode": [
     {
      "code": "EDEN2027GIFT",
-     "reward": null,
-     "endsAt": null
+     "reward": "Ultra Boost Module ×50",
+     "endsAt": null,
+     "hadiahDariGambar": true
     }
    ],
    "gambar": 1,
@@ -16342,7 +16343,23 @@
    "kandidat": [],
    "cuplikan": "EDEN2027GIFT",
    "gambarSejak": "2026-12-27T11:01:22.806Z",
-   "ai": true
+   "ai": true,
+   "ocr": {
+    "selesai": true,
+    "versi": 2,
+    "waktu": "2026-12-27T11:13:08.982Z",
+    "gambar": 1,
+    "hadiah": "Ultra Boost Module ×50",
+    "jejak": [
+     "NEW YEAR SPECIAL LIVESTREAM",
+     "EXCLUSIVE REWARD Ш",
+     "EDEN2027GIFT",
+     "*Advanced Recruit Voucher x2<",
+     "Ultra Boost Module x50",
+     "* This CD-Key is valid until Wednesday, January 27, 2027, at 23:59 (UTC+9).",
+     "Simply enter the code on screen,"
+    ]
+   }
   },
   {
    "id": "1586698819033243658",
