@@ -1224,14 +1224,14 @@ test("SUPES: sepuluh kode resmi, yang lewat seminggu diragukan, gambarnya ada, d
   // Halaman per topik: tiap gambar dipakai dan ada, ukurannya benar, dan angkanya sama sampai ke butir dan keterangan gambarnya.
   const { UKURAN, POWER } = await import("../src/catatan/supes-gambar.mjs"), sharp = (await import("sharp")).default;
   const topik = c.angka.filter((a) => a.soal === "kelas"), foto = topik.flatMap((a) => a.baris.flatMap((b) => b.foto ?? []));
-  assert.deepEqual(topik.map((a) => a.kelas.slug), ["powers", "serum-prestige"]);
+  assert.deepEqual(topik.map((a) => a.kelas.slug), ["powers", "serum-prestige", "cyberware", "anti-supe"]);
   assert.deepEqual(foto.map((f) => f.src.split("/").at(-1).slice(0, -5)).sort(), Object.keys(UKURAN).sort());
   for (const f of foto) {
     const m = await sharp(new URL(`../public${f.src}`, import.meta.url).pathname).metadata();
     assert.deepEqual([m.width, m.height], [f.lebar, f.tinggi], f.src);
     assert.equal(n(f.id), n(f.en), f.en);
   }
-  for (const a of topik) for (const b of a.baris) (b.butir?.id ?? []).forEach((x, i) => assert.equal(n(x), n(b.butir.en[i]), x));
+  for (const a of topik) for (const b of a.baris) for (const l of [b.butir, b.langkah]) (l?.id ?? []).forEach((x, i) => assert.equal(n(x), n(l.en[i]), x));
   for (const p of POWER) assert.ok(existsSync(new URL(`../public${c.tabel[0].ikon.url(p)}`, import.meta.url)), p);
 });
 
