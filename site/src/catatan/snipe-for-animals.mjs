@@ -1,7 +1,8 @@
 // Catatan KodeGG untuk Snipe For Animals (Roblox, Marde Studios). Bahan: #announcements, #sub-announcements, #codes, dan
 // #official-links Discord resminya (21 Nov sampai 19 Des 2026, diekspor pemilik situs 21 Des 2026; kodenya di
 // worker/src/pengumuman-manual.mjs), serta deskripsi, event, dan badge resminya di Roblox (API publik, 21 Des 2026).
-// Ditambah #sub-announcements 23 Des dan Candy Cane Drive dari #announcements 25 Des 2026.
+// Ditambah #sub-announcements 23 Des, Candy Cane Drive dari #announcements 25 Des, serta Golden Week dari #announcements 27 Des
+// dan event resminya di Roblox (27 Des 2026), dan dua kode di #codes 26 Des. Bagian Natal dibiarkan sebagai arsip, ditandai sudah selesai.
 //
 // Yang sudah selesai ditulis sebagai sudah selesai: Golden Sun digantikan Blizzard (Update 2), dan Frost Machine pergi 19 Des.
 // Nama hewan, senjata, telur, stage, dan rarity verbatim. "8 AM New York time" = 13.00 UTC di musim dingin = 20.00 WIB.
@@ -20,26 +21,26 @@ const jumlah = (n, l) => (n >= 1e6 ? `${(Math.floor(n / 1e5) / 10).toLocaleStrin
 export default {
   // Halaman /update/ dan /panduan/ (lib/halaman-game.mjs).
   halaman: {
-    topik: t("Arena Portal, The Rift & Event Natal", "Arena Portal, The Rift & Christmas"),
+    topik: t("Golden Chest, Goblin Gold Mine & Daily Quest", "Golden Chest, Goblin Gold Mine & Daily Quests"),
     update: t(
-      "Semua update Snipe For Animals sejak dibuat November 2026: Alien Planet, Blizzard, Christmas Update, XMAS P2, dan Candy Cane Drive, beserta kodenya.",
-      "Every Snipe For Animals update since it was created in November 2026: Alien Planet, Blizzard, the Christmas Update, XMAS P2 and the Candy Cane Drive, with the codes.",
+      "Semua update Snipe For Animals sejak dibuat November 2026: Alien Planet, Blizzard, Christmas Update, Candy Cane Drive, dan Golden Week, beserta kodenya.",
+      "Every Snipe For Animals update since it was created in November 2026: Alien Planet, Blizzard, the Christmas Update, the Candy Cane Drive and Golden Week, with the codes.",
     ),
     panduan: t(
-      "Jadwal Arena Portal dan The Rift, Candy Cane Drive, cara dapat Candy Cane, Christmas Pass, Daily Quest, dan semua stage.",
-      "Arena Portal and Rift times, the Candy Cane Drive, how to get Candy Canes, the Christmas Pass, Daily Quests and every stage.",
+      "Jadwal Golden Chest dan Goblin Gold Mine, Goblin Shop, Gold Eggs, Daily Quest, mutation, stage baru, dan arsip event Natal.",
+      "Golden Chest and Goblin Gold Mine times, Goblin Shop, Gold Eggs, Daily Quests, mutations, stages and the Christmas archive.",
     ),
   },
-  diperbarui: "2026-12-25T14:30:00Z",
+  diperbarui: "2026-12-27T15:23:00Z",
   ringkas: t(
-    "Snipe For Animals adalah simulator di Roblox dari Marde Studios. Kamu menembak hewan dari sejauh mungkin, menaruhnya di pen untuk menghasilkan uang, lalu membeli senjata yang lebih bagus. Gamenya dibuat 14 November 2026 dan sudah dikunjungi 255 juta kali. Kodenya memberi boost singkat atau Lucky Snipe, dan kebanyakan cepat mati.",
-    "Snipe For Animals is a Roblox simulator by Marde Studios. You snipe animals from as far away as you can, keep them in your pen to earn money, then buy better guns. The game was created on 14 November 2026 and has passed 255 million visits. Its codes give a short boost or a Lucky Snipe, and most of them expire quickly.",
+    "Snipe For Animals adalah simulator di Roblox dari Marde Studios. Kamu menembak hewan dari sejauh mungkin, menaruhnya di pen untuk menghasilkan uang, lalu membeli senjata yang lebih bagus. Gamenya dibuat 14 November 2026 dan sudah dikunjungi 335 juta kali. Kodenya memberi boost singkat atau Lucky Snipe, dan kebanyakan cepat mati.",
+    "Snipe For Animals is a Roblox simulator by Marde Studios. You snipe animals from as far away as you can, keep them in your pen to earn money, then buy better guns. The game was created on 14 November 2026 and has passed 335 million visits. Its codes give a short boost or a Lucky Snipe, and most of them expire quickly.",
   ),
   mendatang: [
     {
-      sampai: "2026-12-27T13:00:00Z",
-      id: ["Event Natal berakhir 27 Desember 20.00 WIB", "Kumpulkan minimal 1.000 Candy Cane sebelum itu supaya kebagian hadiah Candy Cane Drive kalau target bersamanya tercapai. Christmas Pass dan Christmas Dice juga berakhir tanggal 27. Event berikutnya, Golden Week + AA!, dijadwalkan mulai di jam yang sama."],
-      en: ["The Christmas event ends on 27 December at 13:00 UTC", "Earn at least 1,000 Candy Canes before then to receive the Candy Cane Drive reward if the shared goal is reached. The Christmas Pass and Christmas Dice also end on the 27th. The next event, Golden Week + AA!, is scheduled to start at the same time."],
+      sampai: "2027-01-02T13:00:00Z",
+      id: ["Golden Chest pergi pada 2 Januari", "Developer tidak menulis jamnya, jadi ambil Gold Eggs sebelum tanggal itu. Event berikutnya di halaman Roblox-nya, Old Year Event + AA!, dijadwalkan mulai 2 Januari pukul 20.00 WIB."],
+      en: ["The Golden Chest leaves on 2 January", "The developer did not give a time, so get your Gold Eggs before that date. The next event on its Roblox page, Old Year Event + AA!, is scheduled to start on 2 January at 13:00 UTC."],
     },
   ],
   ejaan: [
@@ -52,63 +53,76 @@ export default {
   angka: [
     {
       judul: t("Jadwal yang berulang tiap 30 menit", "What repeats every 30 minutes"),
-      ket: t("Dari catatan Update 2 sampai 4 dan pengumuman 25 Desember 2026.", "From the notes of Update 2 to 4 and the 25 December 2026 announcement."),
+      ket: t("Dari catatan Update 2 sampai 4 dan pengumuman Golden Week, 27 Desember 2026.", "From the notes of Update 2 to 4 and the Golden Week announcement, 27 December 2026."),
       baris: [
-        { nama: "Arena Portal", id: "Terbuka di menit ke-15 dan ke-45 tiap jam, selama 5 menit.", en: "Opens at :15 and :45 every hour, for 5 minutes." },
-        { nama: "The Rift", id: "Retakan di langit di atas stage Snow, tiap 30 menit. Tembak untuk masuk ke tambangnya. Pengumuman 25 Desember menyebut Candy Cane Mine, catatan Update 4 menyebut Goblin Mine.", en: "A tear in the sky above the Snow stage, every 30 minutes. Shoot it to enter the mine. The 25 December announcement says Candy Cane Mine, the Update 4 notes say Goblin Mine." },
+        { nama: "Golden Chest", id: "Terbuka di menit ke-15 dan ke-45 tiap jam. Pergi pada 2 Januari.", en: "Opens at :15 and :45 every hour. It leaves on 2 January." },
+        { nama: "Goblin Gold Mine", id: "Terbuka di menit ke-00 dan ke-30 tiap jam. Di event Natal, jalan masuk ke tambang goblin adalah The Rift, retakan di langit di atas stage Snow yang harus ditembak. Pengumuman Golden Week tidak menyebut jalan masuknya.", en: "Opens at :00 and :30 every hour. During the Christmas event, the way into the goblins' mine was The Rift, a tear in the sky above the Snow stage that you had to shoot. The Golden Week announcement does not mention the entrance." },
+        { nama: "Arena Portal", id: "Di event Natal terbuka di menit ke-15 dan ke-45, selama 5 menit. Pengumuman Golden Week tidak menyebutnya lagi. Golden Chest terbuka di menit yang sama.", en: "During the Christmas event it opened at :15 and :45, for 5 minutes. The Golden Week announcement no longer mentions it. The Golden Chest opens at the same minutes." },
         { nama: "Blizzard", id: "Tiap 30 menit selama 5 menit. 3 stage sesudah Snow membeku, dan chat menyebut stage mana yang kena.", en: "Every 30 minutes for 5 minutes. It freezes 3 stages past the Snow, and the chat says which ones got hit." },
         { nama: "Golden Sun", id: "Sudah digantikan Blizzard sejak Update 2.", en: "Replaced by the Blizzard since Update 2." },
       ],
     },
     {
-      judul: t("Candy Cane Drive dan hadiahnya", "The Candy Cane Drive and its rewards"),
-      ket: t("Dari pengumuman 25 Desember 2026. Semua server mengumpulkan bersama selama 48 jam.", "From the 25 December 2026 announcement. All servers collect together for 48 hours."),
+      judul: t("Golden Week: Golden Chest, Goblin Shop, dan Gold Eggs", "Golden Week: the Golden Chest, Goblin Shop and Gold Eggs"),
+      ket: t("Dari pengumuman Golden Week, 27 Desember 2026.", "From the Golden Week announcement, 27 December 2026."),
+      baris: [
+        { nama: "Golden Chest", id: "Masuk dan curi harta karun naganya. Hancurkan tumpukan emas untuk menemukan Gold Eggs.", en: "Enter it and steal the dragon's treasure. Smash the gold piles to discover Gold Eggs." },
+        { nama: "Gold Eggs", id: "6 hewan baru dengan berbagai ukuran dan mutation, termasuk TITANICS. Salah satunya Golden Treasure Dragon.", en: "6 new animals in different sizes and mutations, including TITANICS. One of them is the Golden Treasure Dragon." },
+        { nama: "Goblin Gold Mine", id: "Candy Cane di sini sudah diganti GOLD. Tambang ini memberimu Goblin Coins.", en: "Candy Canes here have been replaced with GOLD. The mine earns you Goblin Coins." },
+        { nama: "Goblin Shop", id: "Toko baru untuk Goblin Coins yang kamu dapat dari tambang.", en: "A new shop for the Goblin Coins you earn from the mine." },
+        { nama: "Goblin Dice", id: "Menyalin roll terbaikmu.", en: "Copies your best roll." },
+        { nama: "Goblin Potion", id: "Membuka 7x Goblin Mutation dan aura eksklusifnya.", en: "Unlocks the 7x Goblin Mutation and its exclusive aura." },
+      ],
+    },
+    {
+      judul: t("Candy Cane Drive dan hadiahnya (sudah selesai)", "The Candy Cane Drive and its rewards (ended)"),
+      ket: t("Dari pengumuman 25 Desember 2026. Semua server mengumpulkan bersama selama 48 jam, dan event Natalnya sudah berakhir. Pengumuman Golden Week tidak menyebut hasil akhirnya.", "From the 25 December 2026 announcement. All servers collected together for 48 hours, and the Christmas event is over. The Golden Week announcement does not mention the final result."),
       baris: [
         { nama: t("Targetnya", "The goal"), id: "10 miliar Candy Cane dari semua server.", en: "10 billion Candy Canes across all servers." },
         { nama: t("50% (5 miliar)", "50% (5 billion)"), id: "Santa datang dan menjatuhkan present ke hewan, yang mengubahnya jadi Peppermint Mutation (15x Money).", en: "Santa arrives and drops presents on animals, turning them into the Peppermint Mutation (15x Money)." },
         { nama: t("100% (10 miliar)", "100% (10 billion)"), id: "Membuka Peppermint Sabertooth yang eksklusif.", en: "Unlocks the exclusive Peppermint Sabertooth." },
-        { nama: t("Syaratnya", "The requirement"), id: "Dapatkan minimal 1.000 Candy Cane selama event. Yang dihitung cuma yang didapat selama Drive, dan membelanjakannya tidak mengurangi progresmu.", en: "Earn at least 1,000 Candy Canes during the event. Only those earned during the Drive count, and spending them does not lower your progress." },
+        { nama: t("Syaratnya", "The requirement"), id: "Minimal 1.000 Candy Cane selama event. Yang dihitung cuma yang didapat selama Drive, dan membelanjakannya tidak mengurangi progres.", en: "At least 1,000 Candy Canes during the event. Only those earned during the Drive counted, and spending them did not lower your progress." },
       ],
     },
     {
-      judul: t("Cara mengumpulkan Candy Cane", "How to collect Candy Canes"),
-      ket: t("Mata uang event Natal. Dari catatan Update 3, 4, dan pengumuman 25 Desember.", "The Christmas event currency. From the notes of Update 3 and 4 and the 25 December announcement."),
+      judul: t("Cara mengumpulkan Candy Cane di event Natal (sudah selesai)", "How Candy Canes were collected at Christmas (ended)"),
+      ket: t("Mata uang event Natal. Sejak Golden Week, Candy Cane di tambang goblin diganti GOLD. Dari catatan Update 3, 4, dan pengumuman 25 Desember.", "The Christmas event currency. Since Golden Week, the Candy Canes in the goblins' mine are replaced with GOLD. From the notes of Update 3 and 4 and the 25 December announcement."),
       baris: [
-        { nama: "Arena Portal", id: "Tiap musuh yang kamu kalahkan memberi Candy Cane. Pengumuman 25 Desember menulis Gun Game: masuk lewat portal di spawn tiap 30 menit dan kalahkan musuh.", en: "Every enemy you defeat gives Candy Canes. The 25 December announcement lists a Gun Game: enter the portal at spawn every 30 minutes and defeat enemies." },
-        { nama: "Nutcracker", id: "Boss yang muncul tiap 5 wave. Kalau kalah, semua yang ada di arena mendapat 500 Candy Cane.", en: "A boss that shows up every 5 waves. Beat him and everyone in the arena gets 500 Candy Canes." },
-        { nama: "Candy Cane Mine", id: "Tembak rift di atas Snow, lelehkan shard, lalu pakai Candy Cane Press. Catatan Update 4 menulis rift ini menuju Goblin Mine, tempat kamu mengisi karung lalu meluncur turun.", en: "Shoot the rift above Snow, melt shards, then use the Candy Cane Press. The Update 4 notes said this rift led to the Goblin Mine, where you filled a sack and slid back down." },
-        { nama: "Christmas Pass", id: "Naikkan tier-nya lewat quest per jam dan harian, lalu klaim hadiah Candy Cane-nya.", en: "Raise its tier through hourly and daily quests, then claim its Candy Cane rewards." },
-        { nama: "Candy Cane Shop", id: "Tempat membelanjakannya, termasuk untuk Aurora Egg.", en: "Where you spend them, including on the Aurora Egg." },
+        { nama: "Arena Portal", id: "Tiap musuh yang dikalahkan memberi Candy Cane. Pengumuman 25 Desember menulis Gun Game: masuk lewat portal di spawn tiap 30 menit.", en: "Every enemy defeated gave Candy Canes. The 25 December announcement listed a Gun Game: enter the portal at spawn every 30 minutes." },
+        { nama: "Nutcracker", id: "Boss yang muncul tiap 5 wave. Kalau kalah, semua yang ada di arena mendapat 500 Candy Cane.", en: "A boss that showed up every 5 waves. Beating him gave everyone in the arena 500 Candy Canes." },
+        { nama: "Candy Cane Mine", id: "Caranya dulu: tembak rift di atas Snow, lelehkan shard, lalu pakai Candy Cane Press. Catatan Update 4 menulis rift ini menuju Goblin Mine, tempat kamu mengisi karung lalu meluncur turun. Di Golden Week namanya Goblin Gold Mine, dengan GOLD sebagai pengganti Candy Cane.", en: "Players shot the rift above Snow, melted shards, then used the Candy Cane Press. The Update 4 notes said this rift led to the Goblin Mine, where you filled a sack and slid back down. In Golden Week it is called the Goblin Gold Mine, with GOLD in place of Candy Canes." },
+        { nama: "Christmas Pass", id: "Tier-nya naik lewat quest per jam dan harian, dengan Candy Cane di antara hadiahnya. Berakhir 27 Desember.", en: "Its tier went up through hourly and daily quests, with Candy Canes among the rewards. It ended on 27 December." },
+        { nama: "Candy Cane Shop", id: "Tempat membelanjakannya, termasuk untuk Aurora Egg. Pengumuman Golden Week tidak menyebut apakah sisa Candy Cane masih bisa dipakai.", en: "Where you spent them, including on the Aurora Egg. The Golden Week announcement does not say whether leftover Candy Canes can still be used." },
       ],
     },
     {
-      judul: t("Christmas Presents dan Skin Shop", "Christmas Presents and the Skin Shop"),
-      ket: t("Dari pengumuman 25 Desember 2026.", "From the 25 December 2026 announcement."),
+      judul: t("Christmas Presents dan Skin Shop di event Natal", "Christmas Presents and the Skin Shop at Christmas"),
+      ket: t("Dari pengumuman 25 Desember 2026. Event Natalnya sudah berakhir, dan pengumuman Golden Week tidak menyebut keduanya.", "From the 25 December 2026 announcement. The Christmas event is over, and the Golden Week announcement mentions neither."),
       baris: [
-        { nama: "Christmas Presents", id: "Present berkedip yang muncul di berbagai stage. Tembak untuk hadiah gratis, antara lain Lucky Snipe, Mystery Egg, Aurora Egg, Rainbow Egg, dan Christmas Egg.", en: "Flashing presents that appear across the stages. Snipe them for free rewards, including Lucky Snipes, Mystery Eggs, Aurora Eggs, Rainbow Eggs and Christmas Eggs." },
-        { nama: t("Boost dari present", "Boosts from presents"), id: "Bisa juga dapat 100x Luck, tangkapan Rainbow yang dijamin, dan boost lain.", en: "You can also get 100x Luck, guaranteed Rainbow catches and other boosts." },
+        { nama: "Christmas Presents", id: "Present berkedip yang muncul di berbagai stage. Yang menembaknya mendapat hadiah gratis, antara lain Lucky Snipe, Mystery Egg, Aurora Egg, Rainbow Egg, dan Christmas Egg.", en: "Flashing presents that appeared across the stages. Sniping them gave free rewards, including Lucky Snipes, Mystery Eggs, Aurora Eggs, Rainbow Eggs and Christmas Eggs." },
+        { nama: t("Boost dari present", "Boosts from presents"), id: "Isinya bisa juga 100x Luck, tangkapan Rainbow yang dijamin, dan boost lain.", en: "They could also give 100x Luck, guaranteed Rainbow catches and other boosts." },
         { nama: "Skin Shop", id: "Skin senjata yang berganti tiap hari.", en: "Gun skins that rotate every day." },
         { nama: "Candy Cane Sniper", id: "Skin terbatas. Naikkan levelnya dengan menembak hewan untuk membuka Gift Wrap Scope, Peppermint Aura, serta animasi, peluru, dan kill effect khusus.", en: "A limited skin. Level it up by sniping animals to unlock its Gift Wrap Scope, Peppermint Aura, and custom animations, bullets and kill effects." },
       ],
     },
     {
-      judul: t("Isi Arena Portal", "Inside the Arena Portal"),
-      ket: t("Dari catatan Update 3, 12 Desember 2026.", "From the Update 3 notes, 12 December 2026."),
+      judul: t("Isi Arena Portal di event Natal", "Inside the Arena Portal at Christmas"),
+      ket: t("Dari catatan Update 3, 12 Desember 2026. Pengumuman Golden Week tidak menyebut portal ini lagi.", "From the Update 3 notes, 12 December 2026. The Golden Week announcement no longer mentions this portal."),
       baris: [
-        { nama: t("Musuhnya", "The enemies"), id: "Goblin, gingerbread man, present mimic, dan snowman jahat. Kamu melawannya bersama satu server.", en: "Goblins, gingerbread men, present mimics and evil snowmen. You fight them with your whole server." },
-        { nama: t("Senjata Natal", "Christmas guns"), id: "Ada 10, dan terbuka seiring jumlah kill-mu.", en: "There are 10, and they unlock as you get kills." },
+        { nama: t("Musuhnya", "The enemies"), id: "Goblin, gingerbread man, present mimic, dan snowman jahat. Dilawan bersama satu server.", en: "Goblins, gingerbread men, present mimics and evil snowmen. You fought them with your whole server." },
+        { nama: t("Senjata Natal", "Christmas guns"), id: "Ada 10, yang terbuka seiring jumlah kill.", en: "There were 10, unlocked as you got kills." },
         { nama: "Santa Hat", id: "Drop langka dari musuh dan Nutcracker. Pasang di satu pet untuk +10% Money dari pet itu, selamanya.", en: "A rare drop from enemies and the Nutcracker. Put one on a pet for +10% Money from that pet, forever." },
         { nama: "Top Waves", id: "Papan peringkat untuk wave terjauh.", en: "A leaderboard for the furthest wave." },
       ],
     },
     {
       judul: t("Telur dan hewan Natal", "Christmas eggs and animals"),
-      ket: t("Dari catatan Update 3 dan 4.", "From the notes of Update 3 and 4."),
+      ket: t("Dari catatan Update 3 dan 4. Event Natalnya sudah berakhir.", "From the notes of Update 3 and 4. The Christmas event is over."),
       baris: [
-        { nama: "Aurora Egg", id: "6 hewan, dari Aurora Hare sampai Aurora Dragon. Dari Candy Cane Shop atau Christmas Pass.", en: "6 animals, from the Aurora Hare to the Aurora Dragon. From the Candy Cane Shop or the Christmas Pass." },
-        { nama: "Christmas Egg", id: "6 hewan, dari Winter Rose sampai Yule Dragon. Ada di Shop.", en: "6 animals, from the Winter Rose to the Yule Dragon. Found in the Shop." },
-        { nama: "Christmas Pass", id: "50 tier, dengan Snow Lion, Krampus, dan Peppermint Cobra di antara hadiahnya.", en: "50 tiers, with the Snow Lion, Krampus and Peppermint Cobra among the rewards." },
-        { nama: "Christmas Dice", id: "Selalu keluar angka 7, hanya sampai 27 Desember.", en: "Always rolls a 7, only until 27 December." },
+        { nama: "Aurora Egg", id: "6 hewan, dari Aurora Hare sampai Aurora Dragon. Selama event didapat dari Candy Cane Shop atau Christmas Pass.", en: "6 animals, from the Aurora Hare to the Aurora Dragon. During the event it came from the Candy Cane Shop or the Christmas Pass." },
+        { nama: "Christmas Egg", id: "6 hewan, dari Winter Rose sampai Yule Dragon. Selama event dijual di Shop.", en: "6 animals, from the Winter Rose to the Yule Dragon. It was in the Shop during the event." },
+        { nama: "Christmas Pass", id: "50 tier, dengan Snow Lion, Krampus, dan Peppermint Cobra di antara hadiahnya. Berakhir 27 Desember.", en: "50 tiers, with the Snow Lion, Krampus and Peppermint Cobra among the rewards. It ended on 27 December." },
+        { nama: "Christmas Dice", id: "Selalu keluar angka 7. Hanya ada sampai 27 Desember.", en: "Always rolls a 7. It was only around until 27 December." },
         { nama: "Blizzard Yeti Egg", id: "Hadiah Frost Machine. Mesinnya sudah pergi pada 19 Desember.", en: "The Frost Machine reward. The machine left on 19 December." },
       ],
     },
@@ -118,13 +132,14 @@ export default {
       baris: [
         { nama: "Titanic", id: "Ukuran terbesar, x40. Hanya 1 dari 15.000 tangkapan.", en: "The biggest size, x40. Only 1 in 15,000 catches." },
         { nama: "Frost", id: "Mutation dengan x15 cash. Dulu hanya didapat dari Frost Machine.", en: "A mutation worth x15 cash. It only came from the Frost Machine." },
-        { nama: "Peppermint", id: "Mutation dengan 15x Money, dari present yang dijatuhkan Santa di Candy Cane Drive.", en: "A mutation worth 15x Money, from the presents Santa drops in the Candy Cane Drive." },
+        { nama: "Peppermint", id: "Mutation dengan 15x Money, dari present yang dijatuhkan Santa di Candy Cane Drive. Event-nya sudah selesai.", en: "A mutation worth 15x Money, from the presents Santa dropped in the Candy Cane Drive. That event is over." },
+        { nama: "Goblin", id: "Mutation 7x yang dibuka dengan Goblin Potion.", en: "A 7x mutation, unlocked with the Goblin Potion." },
         { nama: "ASCENDED & INFINITE", id: "Dua rarity terbaru. Ada 4 hewan seperti ini di Subzero.", en: "The two newest rarities. There are 4 such animals in Subzero." },
       ],
     },
     {
       judul: t("Daily Quest dari Bounty Hunter", "Daily Quests from the Bounty Hunter"),
-      ket: t("Dari catatan Update 1, 28 November 2026.", "From the Update 1 notes, 28 November 2026."),
+      ket: t("Dari catatan Update 1, 28 November 2026. Pengumuman Golden Week menulis Bounty Hunter kembali dengan quest dan hadiah harian, tanpa menyebut apakah rinciannya berubah.", "From the Update 1 notes, 28 November 2026. The Golden Week announcement says the Bounty Hunter is back with daily quests and rewards, without saying whether the details changed."),
       baris: [
         { nama: t("Cara membukanya", "How to unlock it"), id: "Naikkan Range sampai mencapai stage Desert. Bounty Hunter ada di spawn.", en: "Raise your Range until it reaches the Desert stage. The Bounty Hunter is at spawn." },
         { nama: t("Jam berganti", "Reset time"), id: "Setiap hari jam 20.00 WIB, atau jam 8 pagi waktu New York.", en: "Every day at 13:00 UTC, which is 8 AM in New York." },
@@ -163,6 +178,16 @@ export default {
     en: ["Summarised from the announcements on the", "official Snipe For Animals Discord"],
   },
   update: [
+    { waktu: "2026-12-27T14:29:00Z", besar: true, kode: [], url: "https://discord.com/channels/1573670144268574863/1573674628704894986/1586752920219815937",
+      id: ["The Golden Week Update", "Natal selesai dan para Goblin mengambil alih, dengan Golden Chest, Goblin Gold Mine, dan Gold Eggs."],
+      en: ["The Golden Week Update", "Christmas is over and the Goblins have taken over, with the Golden Chest, the Goblin Gold Mine and Gold Eggs."],
+      rincian: {
+        id: ["Golden Chest: terbuka di menit ke-15 dan ke-45, pergi 2 Januari", "Goblin Gold Mine: Candy Cane diganti GOLD, terbuka di menit ke-00 dan ke-30", "Goblin Shop: toko baru untuk Goblin Coins", "Goblin Dice: menyalin roll terbaikmu", "Goblin Potion: membuka 7x Goblin Mutation dan aura eksklusifnya", "Gold Eggs: 6 hewan baru, termasuk Golden Treasure Dragon", "Bounty Hunter: kembali dengan quest dan hadiah harian"],
+        en: ["Golden Chest: opens at :15 and :45, leaves on 2 January", "Goblin Gold Mine: Candy Canes are replaced with GOLD, opens at :00 and :30", "Goblin Shop: a new shop for Goblin Coins", "Goblin Dice: copies your best roll", "Goblin Potion: unlocks the 7x Goblin Mutation and its exclusive aura", "Gold Eggs: 6 new animals, including the Golden Treasure Dragon", "Bounty Hunter: back with daily quests and rewards"],
+      } },
+    { waktu: "2026-12-26T17:18:00Z", kode: [], url: "https://discord.com/channels/1573670144268574863/1576250868943290388/1586432991612371136",
+      id: ["Kode CANDYCANES dan GOLDENWEEK", "CANDYCANES memberi 2x Training dan GOLDENWEEK memberi 2x Money, masing-masing selama 5 menit. Developer tidak menulis batas waktunya."],
+      en: ["The CANDYCANES and GOLDENWEEK codes", "CANDYCANES gives 2x Training and GOLDENWEEK gives 2x Money, each for 5 minutes. The developer did not give an end date."] },
     { waktu: "2026-12-25T13:44:00Z", besar: true, kode: [], url: "https://discord.com/channels/1573670144268574863/1573674628704894986/1586016855242579989",
       id: ["Christmas Update: Candy Cane Drive", "Semua server punya 48 jam untuk mengumpulkan 10 miliar Candy Cane bersama."],
       en: ["Christmas Update: Candy Cane Drive", "All servers have 48 hours to collect 10 billion Candy Canes together."],
