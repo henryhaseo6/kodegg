@@ -112348,7 +112348,7 @@
   "temple": {
    "tulis": "Temple",
    "pertama": 1797602815477,
-   "terakhir": "2026-12-21"
+   "terakhir": "2026-12-27"
   },
   "traveling": {
    "tulis": "Traveling",
@@ -114429,6 +114429,51 @@
   "curses": {
    "tulis": "curses",
    "pertama": 1798074354757,
+   "terakhir": "2026-12-27"
+  },
+  "hiredhunter": {
+   "tulis": "HIREDHUNTER",
+   "pertama": 1798383444852,
+   "terakhir": "2026-12-27"
+  },
+  "strawdoll": {
+   "tulis": "STRAWDOLL",
+   "pertama": 1798383444852,
+   "terakhir": "2026-12-27"
+  },
+  "livingvolcano": {
+   "tulis": "LIVINGVOLCANO",
+   "pertama": 1798383444852,
+   "terakhir": "2026-12-27"
+  },
+  "silent": {
+   "tulis": "silent",
+   "pertama": 1798383444852,
+   "terakhir": "2026-12-27"
+  },
+  "straw": {
+   "tulis": "STRAW",
+   "pertama": 1798383444852,
+   "terakhir": "2026-12-27"
+  },
+  "doll": {
+   "tulis": "DOLL",
+   "pertama": 1798383444852,
+   "terakhir": "2026-12-27"
+  },
+  "nails": {
+   "tulis": "nails",
+   "pertama": 1798383444852,
+   "terakhir": "2026-12-27"
+  },
+  "resonance": {
+   "tulis": "Resonance",
+   "pertama": 1798383444852,
+   "terakhir": "2026-12-27"
+  },
+  "firebugs": {
+   "tulis": "firebugs",
+   "pertama": 1798383444852,
    "terakhir": "2026-12-27"
   }
  },
@@ -117717,6 +117762,16 @@
    "pertama": 1798034764590,
    "terakhir": "2026-12-27",
    "sudahPunya": true
+  },
+  "worldcast": {
+   "tulis": "WORLDCAST",
+   "pertama": 1798383444852,
+   "terakhir": "2026-12-27"
+  },
+  "nova": {
+   "tulis": "NOVA",
+   "pertama": 1798383444852,
+   "terakhir": "2026-12-27"
   }
  },
  "build-a-muay-thai-gym": {

@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T14:06:49.664Z",
+ "updatedAt": "2026-12-27T14:58:00.396Z",
  "v": 1,
  "versi": 1,
  "temuan": [
@@ -32,6 +32,22 @@
      "jenis": "berubah",
      "kutipan": "NTE V1.6 \"Crimson Vows and Final Bows\" launches December 23 with new Limited S-Class Characters #Nitsa & #Ellie",
      "alasan": "Catatan bilang board Ellie mulai 13 Januari, tapi pengumuman bilang Ellie rilis bareng v1.6 pada 23 Desember."
+    }
+   ]
+  },
+  {
+   "id": "1586753368292986964",
+   "game": "snipe-for-animals",
+   "waktu": "2026-12-27T14:29:36.624Z",
+   "url": "https://discord.com/channels/1573670144268574863/1573674628704894986/1586752920219815937",
+   "poin": [
+    {
+     "no": "angka3.3",
+     "bagian": "Cara mengumpulkan Candy Cane",
+     "teks": "Candy Cane Mine: Tembak rift di atas Snow, lelehkan shard, lalu pakai Candy Cane Press. Catatan Update 4 menulis rift ini menuju Goblin Mine, tempat kamu mengisi karung lalu meluncur turun.",
+     "jenis": "berubah",
+     "kutipan": "Candy Canes have been replaced with GOLD!",
+     "alasan": "Catatan bilang Candy Cane Mine dan Goblin Mine memakai Candy Cane, tapi pengumuman bilang Candy Canes sudah diganti GOLD di Goblin Gold Mine."
     }
    ]
   }
@@ -781,6 +797,11 @@
   "1586722778734657829": "c896328eba63",
   "1586722808791048326": "00bcf4f84085",
   "1586737147606470742": "f78f17cbeefc",
-  "1586739648674275534": "371b58e22589"
+  "1586739648674275534": "371b58e22589",
+  "1586756246084657194": "d80b9dba4ccf",
+  "1586747237885546658": "3074800650f5",
+  "1586753368292986964": "fc0749eb21e1",
+  "1586753442955919421": "4d6fbe087e0b",
+  "1586746840315854952": "5005c0a3f2ce"
  }
 }

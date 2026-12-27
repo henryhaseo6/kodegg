@@ -6871,3 +6871,75 @@ Kode:
 - **29MVISITS** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
 - **1150KMEMBERS** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
 
+## 2026-12-27 14:57 UTC — API (claude-haiku-5-5)
+Dibaca 3 deskripsi · 12 kode · 7 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **UFO** · Fish For Space Animals — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **WORLDCAST** · Fish For Space Animals — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **NOVA** · Fish For Space Animals — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **HIREDHUNTER** · Jujutsu Ragdoll — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **STRAWDOLL** · Jujutsu Ragdoll — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **LIVINGVOLCANO** · Jujutsu Ragdoll — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **PULL** · Pull a Seed — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### Fish For Space Animals · 3833 pemain · [deskripsi](https://www.roblox.com/games/98084707306045/)
+Versi 2026-12-27 14:53 UTC · berubah +3/−3 baris
+  + `Fly through 28 cosmic zones and catch 244 space animals, from Common to Transcendent.`
+  + `Hunt Titans, and team up to fight the Megalodon every hour!`
+  + `🎁 Use codes UFO, WORLDCAST, NOVA, MEGALODON, HUNT, RAINBOW and RELEASE for free items!`
+  − `Fly through 27 cosmic zones and catch 220 space animals, from Common to Transcendent.`
+  − `Team up to fight the Megalodon every hour!`
+  − `Use code RELEASE, MEGALODON, HUNT, RAINBOW for free items!`
+Kode:
+- BARU · **UFO** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **WORLDCAST** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **NOVA** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **MEGALODON** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **HUNT** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **RAINBOW** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **RELEASE** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+
+### Jujutsu Ragdoll · 3379 pemain · [deskripsi](https://www.roblox.com/games/73856467901047/)
+Versi 2026-12-27 14:53 UTC · berubah +13/−12 baris
+  + `HIREDHUNTER : $500 + 2x XP & cash, 15 min`
+  + `STRAWDOLL : $600`
+  + `LIVINGVOLCANO : $400 + 2x XP & cash, 15 min`
+  + `🔥 NEW UPDATE: 3 NEW FIGHTERS`
+  + `⛓️ HIRED HUNTER: a blade on a chain and a silent step`
+  + `🔨 STRAW DOLL: hammer, nails and Resonance (Early Access)`
+  + `🌋 LIVING VOLCANO: lava, firebugs and a giant meteor (Early Access)`
+  + `🌀 BLACK HOLE and SWITCHER are out for everyone`
+  + `💰 More cash from bosses and the Night Parade`
+  + `🎁 Day 2 gift: the TEN SHADOWS fighter`
+  + `👊 21 fighters, plus weapons like the tri-staff and cleaver`
+  + `🌃 NIGHT PARADE: endless waves, monsters and giant bosses`
+  − `ABSOLUTEZERO : $600`
+  − `SWITCHER : $400 + 2x XP & cash, 15 min`
+  − `CHRISTMAS : $400 + 2x XP & cash, 15 min`
+  − `❄️ WINTER UPDATE: 3 NEW FIGHTERS`
+  − `🔴 TOMORROW'S STRONGEST: every punch is a Black Flash`
+  − `🧊 ABSOLUTE ZERO: freeze everyone, then shatter the ice`
+  − `👏 SWITCHER: clap and trade places (Early Access)`
+  − `🌃 NIGHT PARADE: endless waves, new monsters and giant bosses`
+  − `🦘 Double jump, dash and your own keys`
+  − `👊 18 fighters, plus weapons like the tri-staff and cleaver`
+  − `🗺️ 4 maps: temple lobby, snowy village, metro and pillar temple`
+  − `👹 Map bosses, a caged boss and curses hiding around the map`
+Kode:
+- BARU · **HIREDHUNTER** — hadiah: $500 + 2x XP & cash, 15 min — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **STRAWDOLL** — hadiah: $600 — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **LIVINGVOLCANO** — hadiah: $400 + 2x XP & cash, 15 min — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **STRONGEST** — hadiah: $500 + 2x XP & cash, 15 min — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+
+### Pull a Seed · 8396 pemain · [deskripsi](https://www.roblox.com/games/102393510184784/)
+Versi 2026-12-27 14:53 UTC · berubah +3/−2 baris
+  + `🎟️ USE CODE “PULL” FOR LUCKY PULL`
+  + `🔓 NEXT CODE AT 5k LIKES!`
+  + `Old code: LUCKY`
+  − `🎟️ USE CODE “LUCKY” FOR LUCKY SEED`
+  − `🔓 NEXT CODE AT 1K LIKES!`
+Kode:
+- BARU · **PULL** — hadiah: LUCKY PULL — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+Catatan AI: Old code LUCKY tidak diambil karena ditandai sebagai kode lama. NEXT CODE AT 5k LIKES adalah target like, bukan kode.
+

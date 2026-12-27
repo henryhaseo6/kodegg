@@ -1,4 +1,366 @@
 {
  "v": 1,
- "game": {}
+ "game": {
+  "roblox:pull-a-seed": {
+   "nama": "Pull a Seed",
+   "slug": "pull-a-seed",
+   "pemain": 8396,
+   "jenis": "baru",
+   "sejak": "2026-12-27T14:58:31.245Z",
+   "kode": [
+    {
+     "code": "PULL",
+     "reward": "LUCKY PULL",
+     "baru": true,
+     "resmi": true,
+     "s": "214d88c714",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "🌱 Plant a mystery seed, let it grow, then PULL it out and see what you got!\n\n🎟️ USE CODE “PULL” FOR LUCKY PULL\n🔓 NEXT CODE AT 5k LIKES!\nOld code: LUCKY\n\n🍀 The longer it grows, the luckier it gets, up to x10,000 Luck. Water it to grow 5x faster!\n⛏️ 12 soil layers to dig into, from Topsoil down to the Di…"
+       }
+      ]
+     }
+    }
+   ],
+   "titip": [
+    {
+     "code": "PULL",
+     "reward": "LUCKY PULL",
+     "firstSeenAt": "2026-12-27T14:53:16.889Z",
+     "resmi": true,
+     "date": "2026-12-27T14:53:16.889Z"
+    }
+   ]
+  },
+  "roblox:fish-for-space-animals": {
+   "nama": "Fish For Space Animals",
+   "slug": "fish-for-space-animals",
+   "pemain": 3833,
+   "jenis": "baru",
+   "sejak": "2026-12-27T14:58:31.245Z",
+   "kode": [
+    {
+     "code": "UFO",
+     "reward": null,
+     "baru": true,
+     "resmi": true,
+     "s": "770bec681c",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "…Void and Water, in sizes up to Infinite.\nPlace your animals in your Pond to earn cash, and train your Strength to cast farther.\nHunt Titans, and team up to fight the Megalodon every hour!\n\n🎮 Supports Desktop, Console, Mobile, and Tablet players\n\n🎁 Use codes UFO, WORLDCAST, NOVA, MEGALODON, HUNT, RAINBOW and RELEASE for free items!"
+       }
+      ]
+     }
+    },
+    {
+     "code": "WORLDCAST",
+     "reward": null,
+     "baru": true,
+     "resmi": true,
+     "s": "e11da7179d",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "…and Water, in sizes up to Infinite.\nPlace your animals in your Pond to earn cash, and train your Strength to cast farther.\nHunt Titans, and team up to fight the Megalodon every hour!\n\n🎮 Supports Desktop, Console, Mobile, and Tablet players\n\n🎁 Use codes UFO, WORLDCAST, NOVA, MEGALODON, HUNT, RAINBOW and RELEASE for free items!"
+       }
+      ]
+     }
+    },
+    {
+     "code": "NOVA",
+     "reward": null,
+     "baru": true,
+     "resmi": true,
+     "s": "aa304f7ceb",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "…in sizes up to Infinite.\nPlace your animals in your Pond to earn cash, and train your Strength to cast farther.\nHunt Titans, and team up to fight the Megalodon every hour!\n\n🎮 Supports Desktop, Console, Mobile, and Tablet players\n\n🎁 Use codes UFO, WORLDCAST, NOVA, MEGALODON, HUNT, RAINBOW and RELEASE for free items!"
+       }
+      ]
+     }
+    },
+    {
+     "code": "MEGALODON",
+     "reward": null,
+     "resmi": true,
+     "s": "6b321b7401",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "resmi": [
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "…catch 244 space animals, from Common to Transcendent.\nFind rare mutations like Gold, Rainbow, Void and Water, in sizes up to Infinite.\nPlace your animals in your Pond to earn cash, and train your Strength to cast farther.\nHunt Titans, and team up to fight the Megalodon every hour!\n\n🎮 Supports Desktop, Console, Mobile, and Tablet players\n\n🎁 Use codes UFO, WORLDCAST, NOVA, MEGALODON, HUNT, RAINBOW and RELEASE for free items!"
+       }
+      ]
+     }
+    },
+    {
+     "code": "HUNT",
+     "reward": null,
+     "resmi": true,
+     "s": "665463547a",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "resmi": [
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "…cast.\nFly through 28 cosmic zones and catch 244 space animals, from Common to Transcendent.\nFind rare mutations like Gold, Rainbow, Void and Water, in sizes up to Infinite.\nPlace your animals in your Pond to earn cash, and train your Strength to cast farther.\nHunt Titans, and team up to fight the Megalodon every hour!\n\n🎮 Supports Desktop, Console, Mobile, and Tablet players\n\n🎁 Use codes UFO, WORLDCAST, NOVA, MEGALODON, HUNT, RAINBOW and RELEASE for free items!"
+       }
+      ]
+     }
+    },
+    {
+     "code": "RAINBOW",
+     "reward": null,
+     "resmi": true,
+     "s": "7806408d8a",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "resmi": [
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "🎣 Welcome to Fish for Space Animals!\n\nHow to play:\nCast your rod into space and time your tap for a perfect cast.\nFly through 28 cosmic zones and catch 244 space animals, from Common to Transcendent.\nFind rare mutations like Gold, Rainbow, Void and Water, in sizes up to Infinite.\nPlace your animals in your Pond to earn cash, and train your Strength to cast farther.\nHunt Titans, and team up to fight the Megalodon every hour!\n\n🎮 Supports Desktop, Console, Mobile, and Tablet players\n\n🎁 Use code…"
+       }
+      ]
+     }
+    },
+    {
+     "code": "RELEASE",
+     "reward": null,
+     "resmi": true,
+     "s": "be100323b2",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "resmi": [
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "…animals in your Pond to earn cash, and train your Strength to cast farther.\nHunt Titans, and team up to fight the Megalodon every hour!\n\n🎮 Supports Desktop, Console, Mobile, and Tablet players\n\n🎁 Use codes UFO, WORLDCAST, NOVA, MEGALODON, HUNT, RAINBOW and RELEASE for free items!"
+       }
+      ]
+     }
+    }
+   ],
+   "titip": [
+    {
+     "code": "UFO",
+     "reward": "",
+     "firstSeenAt": "2026-12-27T14:53:16.889Z",
+     "resmi": true,
+     "date": "2026-12-27T14:53:16.889Z"
+    },
+    {
+     "code": "WORLDCAST",
+     "reward": "",
+     "firstSeenAt": "2026-12-27T14:53:16.889Z",
+     "resmi": true,
+     "date": "2026-12-27T14:53:16.889Z"
+    },
+    {
+     "code": "NOVA",
+     "reward": "",
+     "firstSeenAt": "2026-12-27T14:53:16.889Z",
+     "resmi": true,
+     "date": "2026-12-27T14:53:16.889Z"
+    }
+   ]
+  },
+  "roblox:jujutsu-ragdoll": {
+   "nama": "Jujutsu Ragdoll",
+   "slug": "jujutsu-ragdoll",
+   "pemain": 3379,
+   "jenis": "baru",
+   "sejak": "2026-12-27T14:58:31.245Z",
+   "kode": [
+    {
+     "code": "HIREDHUNTER",
+     "reward": "$500 + 2x XP & cash, 15 min",
+     "baru": true,
+     "resmi": true,
+     "s": "74a502a8a9",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "🩸 JUJUTSU RAGDOLL 🩸\n\n🎟️ CODES (🎁 Rewards → CODES)\nHIREDHUNTER : $500 + 2x XP & cash, 15 min\nSTRAWDOLL : $600\nLIVINGVOLCANO : $400 + 2x XP & cash, 15 min\nSTRONGEST : $500 + 2x XP & cash, 15 min\n\n🔥 NEW UPDATE: 3 NEW FIGHTERS\n⛓️ HIRED HUNTER: a blade on a chain and a silent step\n🔨 STRAW DOLL: hammer, nails and Resonance…"
+       }
+      ]
+     }
+    },
+    {
+     "code": "STRAWDOLL",
+     "reward": "$600",
+     "baru": true,
+     "resmi": true,
+     "s": "90707377c7",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "🩸 JUJUTSU RAGDOLL 🩸\n\n🎟️ CODES (🎁 Rewards → CODES)\nHIREDHUNTER : $500 + 2x XP & cash, 15 min\nSTRAWDOLL : $600\nLIVINGVOLCANO : $400 + 2x XP & cash, 15 min\nSTRONGEST : $500 + 2x XP & cash, 15 min\n\n🔥 NEW UPDATE: 3 NEW FIGHTERS\n⛓️ HIRED HUNTER: a blade on a chain and a silent step\n🔨 STRAW DOLL: hammer, nails and Resonance (Early Access)\n🌋 LIVING VOLCANO: lava,…"
+       }
+      ]
+     }
+    },
+    {
+     "code": "LIVINGVOLCANO",
+     "reward": "$400 + 2x XP & cash, 15 min",
+     "baru": true,
+     "resmi": true,
+     "s": "2b6d2b218e",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "🩸 JUJUTSU RAGDOLL 🩸\n\n🎟️ CODES (🎁 Rewards → CODES)\nHIREDHUNTER : $500 + 2x XP & cash, 15 min\nSTRAWDOLL : $600\nLIVINGVOLCANO : $400 + 2x XP & cash, 15 min\nSTRONGEST : $500 + 2x XP & cash, 15 min\n\n🔥 NEW UPDATE: 3 NEW FIGHTERS\n⛓️ HIRED HUNTER: a blade on a chain and a silent step\n🔨 STRAW DOLL: hammer, nails and Resonance (Early Access)\n🌋 LIVING VOLCANO: lava, firebugs and a giant…"
+       }
+      ]
+     }
+    },
+    {
+     "code": "STRONGEST",
+     "reward": "$500 + 2x XP & cash, 15 min",
+     "resmi": true,
+     "s": "76c7291166",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "resmi": [
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "🩸 JUJUTSU RAGDOLL 🩸\n\n🎟️ CODES (🎁 Rewards → CODES)\nHIREDHUNTER : $500 + 2x XP & cash, 15 min\nSTRAWDOLL : $600\nLIVINGVOLCANO : $400 + 2x XP & cash, 15 min\nSTRONGEST : $500 + 2x XP & cash, 15 min\n\n🔥 NEW UPDATE: 3 NEW FIGHTERS\n⛓️ HIRED HUNTER: a blade on a chain and a silent step\n🔨 STRAW DOLL: hammer, nails and Resonance (Early Access)\n🌋 LIVING VOLCANO: lava, firebugs and a giant meteor (Early Access)\n🌀 BLACK HOLE and…"
+       }
+      ]
+     }
+    },
+    {
+     "code": "ABSOLUTEZERO",
+     "reward": null,
+     "s": "16a4b0b365",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "resmi": []
+     }
+    },
+    {
+     "code": "SWITCHER",
+     "reward": null,
+     "s": "3fca23fdfc",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "resmi": [
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "…: $500 + 2x XP & cash, 15 min\n\n🔥 NEW UPDATE: 3 NEW FIGHTERS\n⛓️ HIRED HUNTER: a blade on a chain and a silent step\n🔨 STRAW DOLL: hammer, nails and Resonance (Early Access)\n🌋 LIVING VOLCANO: lava, firebugs and a giant meteor (Early Access)\n🌀 BLACK HOLE and SWITCHER are out for everyone\n💰 More cash from bosses and the Night Parade\n🎁 Day 2 gift: the TEN SHADOWS fighter\n\n💥 Real ragdoll physics: dummies fly and smash through walls\n👊 21 fighters, plus weapons like the tri-staff and cleaver\n🌃 NIGHT PARADE: endless waves,…"
+       }
+      ]
+     }
+    }
+   ],
+   "titip": [
+    {
+     "code": "HIREDHUNTER",
+     "reward": "$500 + 2x XP & cash, 15 min",
+     "firstSeenAt": "2026-12-27T14:53:16.889Z",
+     "resmi": true,
+     "date": "2026-12-27T14:53:16.889Z"
+    },
+    {
+     "code": "STRAWDOLL",
+     "reward": "$600",
+     "firstSeenAt": "2026-12-27T14:53:16.889Z",
+     "resmi": true,
+     "date": "2026-12-27T14:53:16.889Z"
+    },
+    {
+     "code": "LIVINGVOLCANO",
+     "reward": "$400 + 2x XP & cash, 15 min",
+     "firstSeenAt": "2026-12-27T14:53:16.889Z",
+     "resmi": true,
+     "date": "2026-12-27T14:53:16.889Z"
+    }
+   ]
+  },
+  "roblox:kizuna": {
+   "nama": "Kizuna",
+   "slug": "kizuna",
+   "pemain": 2833,
+   "jenis": "baru",
+   "sejak": "2026-12-27T14:58:31.245Z",
+   "kode": [
+    {
+     "code": "PEEKABOOOFDOOM",
+     "reward": "20 rrs",
+     "endsAt": "2026-12-28T14:35:39.738Z",
+     "baru": true,
+     "resmi": true,
+     "s": "42d8ce8c9c",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "Kizuna",
+        "waktu": "2026-12-27T14:35:39.738Z",
+        "url": "https://discord.com/channels/1534551286375120979/1534697209566728252/1586754443230191838",
+        "teks": "@here the issue has been fixed and you should be unbanned shortly without appealing if you are of the ~60 folks who were false banned\n\nsry for restart, we added a code for 20 rrs: [`PEEKABOOOFDOOM`](<https://kizunahigh.com/codes>) (active for 24h, enjoy)\n-# to be clear the code is for the restart & the pings. we're going to take steps to make sure people can't get falsebanned this heavily again, don't expect this to be a normal thing"
+       }
+      ]
+     }
+    },
+    {
+     "code": "LATECHRISTMAS",
+     "reward": "120 Rerolls",
+     "endsAt": "2027-01-02T21:59:59Z",
+     "baru": true,
+     "resmi": true,
+     "s": "cfb85c66ab",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "code": "LATECHRISTMAS",
+     "reward": "120 Rerolls",
+     "sejak": "2026-12-26T21:46:36.967Z",
+     "endsAt": "2027-01-02T21:59:59Z",
+     "resmi": true,
+     "date": "2026-12-26T21:46:36.967Z"
+    },
+    {
+     "code": "PEEKABOOOFDOOM",
+     "reward": "20 rrs",
+     "sejak": "2026-12-27T14:35:39.738Z",
+     "endsAt": "2026-12-28T14:35:39.738Z",
+     "resmi": true,
+     "date": "2026-12-27T14:35:39.738Z"
+    }
+   ]
+  }
+ }
 }
