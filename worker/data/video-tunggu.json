@@ -633,6 +633,80 @@
     }
    ]
   },
+  "roblox:grimwilds": {
+   "nama": "Grimwilds",
+   "slug": "grimwilds",
+   "pemain": 13992,
+   "jenis": "baru",
+   "sejak": "2026-12-27T19:07:25.836Z",
+   "kode": [
+    {
+     "code": "50KLIKES",
+     "reward": null,
+     "endsAt": "2027-01-03T18:46:58.498Z",
+     "baru": true,
+     "resmi": true,
+     "s": "1c8c91ad0a",
+     "putusan": "ok"
+    },
+    {
+     "code": "20kccubonus",
+     "reward": "5 Race Rerolls and 5 Variant Rerolls",
+     "baru": true,
+     "resmi": true,
+     "s": "2c8fd49de5",
+     "putusan": "ok"
+    },
+    {
+     "code": "Christmas",
+     "reward": "Race Rerolls and Variant Rerolls",
+     "resmi": true,
+     "s": "6d9837a176",
+     "putusan": "ok"
+    },
+    {
+     "code": "35KLIKES",
+     "reward": "10 Race Rerolls and 5 Variant Rerolls",
+     "endsAt": "2026-12-29T15:06:35Z",
+     "resmi": true,
+     "s": "19e9ef68a9",
+     "putusan": "ok"
+    },
+    {
+     "code": "GRIMSMAS",
+     "reward": "Race Rerolls and Variant Rerolls",
+     "resmi": true,
+     "s": "3ec9766568",
+     "putusan": "ok"
+    },
+    {
+     "code": "RELEASE",
+     "reward": "12 Race Rerolls and 7 Variant Rerolls",
+     "resmi": true,
+     "s": "f5b7e00f59",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "code": "20kccubonus",
+     "reward": "5 Race Rerolls and 5 Variant Rerolls",
+     "sejak": "2026-12-25T23:07:44.712Z",
+     "resmi": true,
+     "date": "2026-12-25T23:07:44.712Z",
+     "firstSeenAt": "2026-12-26T13:02:02.727Z",
+     "srcNew": true
+    },
+    {
+     "code": "50KLIKES",
+     "reward": "",
+     "sejak": "2026-12-27T18:46:58.498Z",
+     "endsAt": "2027-01-03T18:46:58.498Z",
+     "resmi": true,
+     "date": "2026-12-27T18:46:58.498Z"
+    }
+   ]
+  },
   "roblox:ascendia-online": {
    "nama": "Ascendia Online",
    "slug": "ascendia-online",
@@ -921,6 +995,31 @@
     }
    ]
   },
+  "roblox:jujutsu-infinite": {
+   "nama": "Jujutsu Infinite",
+   "slug": "jujutsu-infinite",
+   "pemain": 5084,
+   "jenis": "baru",
+   "sejak": "2026-12-27T20:06:58.837Z",
+   "kode": [
+    {
+     "code": "REALM_2_OUT",
+     "reward": "100 Spins",
+     "baru": true,
+     "s": "f9a5fa0b61",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "code": "REALM_2_OUT",
+     "reward": "100 Spins",
+     "date": "2026-12-27T18:49:15.090Z",
+     "denSejak": "2026-12-22T05:09:02.427Z",
+     "firstSeenAt": "2026-12-25T14:02:02.517Z"
+    }
+   ]
+  },
   "roblox:slayers-2": {
    "nama": "Slayers 2",
    "slug": "slayers-2",
@@ -1112,6 +1211,78 @@
      "firstSeenAt": "2026-12-27T17:43:01.577Z",
      "resmi": true,
      "date": "2026-12-27T17:43:01.577Z"
+    }
+   ]
+  },
+  "roblox:night-rider": {
+   "nama": "Night Rider",
+   "slug": "night-rider",
+   "pemain": 3789,
+   "jenis": "baru",
+   "sejak": "2026-12-27T20:06:58.837Z",
+   "kode": [
+    {
+     "code": "WINTERWEEKFIVE",
+     "reward": "$15,000 & 2x Cash & 2x XP for 30 minutes",
+     "baru": true,
+     "s": "fd918dbc2d",
+     "putusan": "ok"
+    },
+    {
+     "code": "WINTERWEEKFOUR",
+     "reward": "$15,000 & 2x Cash & 2x XP (30 minutes)",
+     "s": "873487157b",
+     "putusan": "ok"
+    },
+    {
+     "code": "WINTERWEEKTHREE",
+     "reward": "15,000 Cash, Double XP & Cash (30 minutes)",
+     "s": "0a4d271228",
+     "putusan": "ok"
+    },
+    {
+     "code": "WINTERWEEKTWO",
+     "reward": "$15,000 & 2x Cash & 2x XP for 30 minutes!",
+     "s": "02be0513c6",
+     "putusan": "ok"
+    },
+    {
+     "code": "WINTEREVENT",
+     "reward": "15K Cash, Double Cash & XP (30 minutes)",
+     "s": "d8e1b4c7a5",
+     "putusan": "ok"
+    },
+    {
+     "code": "BOOST",
+     "reward": "Double Cash & XP (30 minutes)",
+     "s": "918c9deeef",
+     "putusan": "ok"
+    },
+    {
+     "code": "COMMUNITYSERVER",
+     "reward": "7,500 Cash",
+     "s": "ea30b1889f",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "game": "night-rider",
+     "gameName": "Night Rider",
+     "source": "RoCodes.gg",
+     "sources": [
+      "RoCodes.gg"
+     ],
+     "sourceUrls": {
+      "RoCodes.gg": "https://rocodes.gg/codes/night-rider"
+     },
+     "code": "WINTERWEEKFIVE",
+     "reward": "$15,000 & 2x Cash & 2x XP for 30 minutes",
+     "date": "2026-12-27T19:30:21.335Z",
+     "endsAt": null,
+     "verified": false,
+     "firstSeenAt": "2026-12-27T20:02:09.205Z",
+     "fetchedAt": "2026-12-27T20:02:09.205Z"
     }
    ]
   },
@@ -1366,6 +1537,61 @@
      "date": "2026-12-12T15:07:25.947Z",
      "firstSeenAt": "2026-12-12T15:03:54.775Z",
      "resmi": true
+    }
+   ]
+  },
+  "roblox:drop-an-egg-to-the-core": {
+   "nama": "Drop An Egg To The Core",
+   "slug": "drop-an-egg-to-the-core",
+   "pemain": 2446,
+   "jenis": "baru",
+   "sejak": "2026-12-27T20:06:58.837Z",
+   "kode": [
+    {
+     "code": "2027",
+     "reward": null,
+     "baru": true,
+     "resmi": true,
+     "s": "4db1c84cc6",
+     "putusan": "ok"
+    },
+    {
+     "code": "DIGDEEP",
+     "reward": null,
+     "baru": true,
+     "resmi": true,
+     "s": "2fcb33ada9",
+     "putusan": "ok"
+    },
+    {
+     "code": "1000LIKES",
+     "reward": "Likely rewards: 10 Super Lucky Drops",
+     "resmi": true,
+     "s": "102a5e28ae",
+     "putusan": "ok"
+    },
+    {
+     "code": "100LIKES",
+     "reward": "Likely rewards: 1 Super Lucky Drops and 1 Mega Lucky Drops",
+     "resmi": true,
+     "s": "d3cb6afb19",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "code": "2027",
+     "reward": "",
+     "firstSeenAt": "2026-12-27T20:02:09.205Z",
+     "resmi": true,
+     "date": "2026-12-27T20:02:09.205Z"
+    },
+    {
+     "code": "DIGDEEP",
+     "reward": "",
+     "firstSeenAt": "2026-12-27T20:02:09.205Z",
+     "resmi": true,
+     "date": "2026-12-27T20:02:09.205Z"
     }
    ]
   },
@@ -3207,379 +3433,91 @@
     }
    ]
   },
-  "roblox:grimwilds": {
-   "nama": "Grimwilds",
-   "slug": "grimwilds",
-   "pemain": 13992,
+  "mobile:hi3": {
+   "nama": "Honkai Impact 3rd",
+   "slug": "honkai-impact-3rd",
+   "pemain": 0,
    "jenis": "baru",
-   "sejak": "2026-12-27T19:07:25.836Z",
+   "sejak": "2026-12-27T21:15:45.329Z",
    "kode": [
     {
-     "code": "50KLIKES",
-     "reward": null,
-     "endsAt": "2027-01-03T18:46:58.498Z",
+     "code": "ZYI8UOJY6Z",
+     "reward": "Crystals ×100",
      "baru": true,
-     "resmi": true,
-     "s": "1c8c91ad0a",
+     "s": "b500f4a996",
      "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "Grimwilds #announcement",
-        "waktu": "2026-12-27T18:46:58.498Z",
-        "url": "https://discord.com/channels/1487106852025270385/1487107095747629077/1586817688133701906",
-        "teks": "Code: **50KLIKES** (lasts 7 days)\nNext code at 65K likes!"
-       }
-      ]
+      "sumber": [
+       "wiki"
+      ],
+      "hadiahSumber": "Crystals ×100",
+      "resmi": []
      }
     },
     {
-     "code": "20kccubonus",
-     "reward": "5 Race Rerolls and 5 Variant Rerolls",
-     "baru": true,
-     "resmi": true,
-     "s": "2c8fd49de5",
-     "putusan": "ok"
-    },
-    {
-     "code": "Christmas",
-     "reward": "Race Rerolls and Variant Rerolls",
-     "resmi": true,
-     "s": "6d9837a176",
-     "putusan": "ok"
-    },
-    {
-     "code": "35KLIKES",
-     "reward": "10 Race Rerolls and 5 Variant Rerolls",
-     "endsAt": "2026-12-29T15:06:35Z",
-     "resmi": true,
-     "s": "19e9ef68a9",
-     "putusan": "ok"
-    },
-    {
-     "code": "GRIMSMAS",
-     "reward": "Race Rerolls and Variant Rerolls",
-     "resmi": true,
-     "s": "3ec9766568",
-     "putusan": "ok"
-    },
-    {
-     "code": "RELEASE",
-     "reward": "12 Race Rerolls and 7 Variant Rerolls",
-     "resmi": true,
-     "s": "f5b7e00f59",
-     "putusan": "ok"
-    }
-   ],
-   "titip": [
-    {
-     "code": "20kccubonus",
-     "reward": "5 Race Rerolls and 5 Variant Rerolls",
-     "sejak": "2026-12-25T23:07:44.712Z",
-     "resmi": true,
-     "date": "2026-12-25T23:07:44.712Z",
-     "firstSeenAt": "2026-12-26T13:02:02.727Z",
-     "srcNew": true
-    },
-    {
-     "code": "50KLIKES",
-     "reward": "",
-     "sejak": "2026-12-27T18:46:58.498Z",
-     "endsAt": "2027-01-03T18:46:58.498Z",
-     "resmi": true,
-     "date": "2026-12-27T18:46:58.498Z"
-    }
-   ]
-  },
-  "roblox:jujutsu-infinite": {
-   "nama": "Jujutsu Infinite",
-   "slug": "jujutsu-infinite",
-   "pemain": 5084,
-   "jenis": "baru",
-   "sejak": "2026-12-27T20:06:58.837Z",
-   "kode": [
-    {
-     "code": "REALM_2_OUT",
-     "reward": "100 Spins",
-     "baru": true,
-     "s": "f9a5fa0b61",
+     "code": "JQSMMXE5TO",
+     "reward": "Stamina Potion ×1 · Asterite ×500 · HOHO Vacation Tickets ×4",
+     "endsAt": "2027-01-20T15:59:59.000Z",
+     "s": "6cdd09ffc0",
      "bukti": {
       "sumber": [
-       "RoCodes.gg"
+       "YouTube",
+       "crimsonwitch",
+       "wiki"
       ],
-      "hadiahSumber": "100 Spins",
+      "hadiahSumber": "Stamina Potion ×1 · Asterite ×500 · HOHO Vacation Tickets ×4",
+      "resmi": []
+     }
+    },
+    {
+     "code": "SEEYOU2027",
+     "reward": "Crystals ×60",
+     "s": "e737f80d3f",
+     "bukti": {
+      "sumber": [
+       "crimsonwitch",
+       "wiki"
+      ],
+      "hadiahSumber": "Crystals ×60",
+      "resmi": []
+     }
+    },
+    {
+     "code": "N61QCLK6JK",
+     "reward": "Stamina Potion ×1 · Asterite ×500 · HOHO Vacation Tickets ×4",
+     "endsAt": "2027-01-06T15:59:59.000Z",
+     "s": "8349a0af64",
+     "bukti": {
+      "sumber": [
+       "YouTube",
+       "crimsonwitch",
+       "wiki"
+      ],
+      "hadiahSumber": "Stamina Potion ×1 · Asterite ×500 · HOHO Vacation Tickets ×4",
+      "resmi": []
+     }
+    },
+    {
+     "code": "L3SRL2HW5K",
+     "reward": "Stamina Potion ×1 · Asterite ×500 · HOHO Vacation Tickets ×4",
+     "endsAt": "2026-12-29T15:59:59.000Z",
+     "s": "46e2af4605",
+     "bukti": {
+      "sumber": [
+       "YouTube",
+       "crimsonwitch",
+       "wiki"
+      ],
+      "hadiahSumber": "Stamina Potion ×1 · Asterite ×500 · HOHO Vacation Tickets ×4",
       "resmi": []
      }
     }
    ],
    "titip": [
     {
-     "code": "REALM_2_OUT",
-     "reward": "100 Spins",
-     "date": "2026-12-27T18:49:15.090Z",
-     "denSejak": "2026-12-22T05:09:02.427Z",
-     "firstSeenAt": "2026-12-25T14:02:02.517Z"
-    }
-   ]
-  },
-  "roblox:night-rider": {
-   "nama": "Night Rider",
-   "slug": "night-rider",
-   "pemain": 3789,
-   "jenis": "baru",
-   "sejak": "2026-12-27T20:06:58.837Z",
-   "kode": [
-    {
-     "code": "WINTERWEEKFIVE",
-     "reward": "$15,000 & 2x Cash & 2x XP for 30 minutes",
-     "baru": true,
-     "s": "fd918dbc2d",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg"
-      ],
-      "hadiahSumber": "$15,000 & 2x Cash & 2x XP for 30 minutes",
-      "resmi": []
-     }
-    },
-    {
-     "code": "WINTERWEEKFOUR",
-     "reward": "$15,000 & 2x Cash & 2x XP (30 minutes)",
-     "s": "873487157b",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg"
-      ],
-      "hadiahSumber": "$15,000 & 2x Cash & 2x XP (30 minutes)",
-      "resmi": []
-     }
-    },
-    {
-     "code": "WINTERWEEKTHREE",
-     "reward": "15,000 Cash, Double XP & Cash (30 minutes)",
-     "s": "0a4d271228",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg"
-      ],
-      "hadiahSumber": "15,000 Cash, Double XP & Cash (30 minutes)",
-      "resmi": []
-     }
-    },
-    {
-     "code": "WINTERWEEKTWO",
-     "reward": "$15,000 & 2x Cash & 2x XP for 30 minutes!",
-     "s": "02be0513c6",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg"
-      ],
-      "hadiahSumber": "$15,000 & 2x Cash & 2x XP for 30 minutes!",
-      "resmi": []
-     }
-    },
-    {
-     "code": "WINTEREVENT",
-     "reward": "15K Cash, Double Cash & XP (30 minutes)",
-     "s": "d8e1b4c7a5",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg"
-      ],
-      "hadiahSumber": "15K Cash, Double Cash & XP (30 minutes)",
-      "resmi": []
-     }
-    },
-    {
-     "code": "BOOST",
-     "reward": "Double Cash & XP (30 minutes)",
-     "s": "918c9deeef",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg",
-       "Roblox Den"
-      ],
-      "hadiahSumber": "Double Cash & XP (30 minutes)",
-      "resmi": []
-     }
-    },
-    {
-     "code": "COMMUNITYSERVER",
-     "reward": "7,500 Cash",
-     "s": "ea30b1889f",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg",
-       "Roblox Den"
-      ],
-      "hadiahSumber": "7,500 Cash",
-      "resmi": []
-     }
-    }
-   ],
-   "titip": [
-    {
-     "game": "night-rider",
-     "gameName": "Night Rider",
-     "source": "RoCodes.gg",
-     "sources": [
-      "RoCodes.gg"
-     ],
-     "sourceUrls": {
-      "RoCodes.gg": "https://rocodes.gg/codes/night-rider"
-     },
-     "code": "WINTERWEEKFIVE",
-     "reward": "$15,000 & 2x Cash & 2x XP for 30 minutes",
-     "date": "2026-12-27T19:30:21.335Z",
-     "endsAt": null,
-     "verified": false,
-     "firstSeenAt": "2026-12-27T20:02:09.205Z",
-     "fetchedAt": "2026-12-27T20:02:09.205Z"
-    }
-   ]
-  },
-  "roblox:drop-an-egg-to-the-core": {
-   "nama": "Drop An Egg To The Core",
-   "slug": "drop-an-egg-to-the-core",
-   "pemain": 2446,
-   "jenis": "baru",
-   "sejak": "2026-12-27T20:06:58.837Z",
-   "kode": [
-    {
-     "code": "2027",
-     "reward": null,
-     "baru": true,
-     "resmi": true,
-     "s": "4db1c84cc6",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "deskripsi game di Roblox",
-        "teks": "…as deep as you can\n🎯 Tap the meter for a PERFECT drop\n🐣 Every egg hatches a pet where it lands\n💰 Put pets in your pen to earn cash\n💪 Lift bars to get stronger\n🌋 Break through the Underworld, Earth's Core and beyond\n\n🎁 ACTIVE CODES\n・100LIKES\n・1000LIKES\n・2027\n・DIGDEEP\n\n\n👍 LIKE THE GAME FOR MORE CODES (next code at 10000 likes!)\n⭐ JOIN OUR GROUP FOR A FREE FROST EGG + 2x LUCK"
-       }
-      ]
-     }
-    },
-    {
-     "code": "DIGDEEP",
-     "reward": null,
-     "baru": true,
-     "resmi": true,
-     "s": "2fcb33ada9",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "deskripsi game di Roblox",
-        "teks": "…ep as you can\n🎯 Tap the meter for a PERFECT drop\n🐣 Every egg hatches a pet where it lands\n💰 Put pets in your pen to earn cash\n💪 Lift bars to get stronger\n🌋 Break through the Underworld, Earth's Core and beyond\n\n🎁 ACTIVE CODES\n・100LIKES\n・1000LIKES\n・2027\n・DIGDEEP\n\n\n👍 LIKE THE GAME FOR MORE CODES (next code at 10000 likes!)\n⭐ JOIN OUR GROUP FOR A FREE FROST EGG + 2x LUCK"
-       }
-      ]
-     }
-    },
-    {
-     "code": "1000LIKES",
-     "reward": "Likely rewards: 10 Super Lucky Drops",
-     "resmi": true,
-     "s": "102a5e28ae",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "Likely rewards: 10 Super Lucky Drops",
-      "resmi": [
-       {
-        "asal": "deskripsi game di Roblox",
-        "teks": "…op your egg as deep as you can\n🎯 Tap the meter for a PERFECT drop\n🐣 Every egg hatches a pet where it lands\n💰 Put pets in your pen to earn cash\n💪 Lift bars to get stronger\n🌋 Break through the Underworld, Earth's Core and beyond\n\n🎁 ACTIVE CODES\n・100LIKES\n・1000LIKES\n・2027\n・DIGDEEP\n\n\n👍 LIKE THE GAME FOR MORE CODES (next code at 10000 likes!)\n⭐ JOIN OUR GROUP FOR A FREE FROST EGG + 2x LUCK"
-       }
-      ]
-     }
-    },
-    {
-     "code": "100LIKES",
-     "reward": "Likely rewards: 1 Super Lucky Drops and 1 Mega Lucky Drops",
-     "resmi": true,
-     "s": "d3cb6afb19",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "Likely rewards: 1 Super Lucky Drops and 1 Mega Lucky Drops",
-      "resmi": [
-       {
-        "asal": "deskripsi game di Roblox",
-        "teks": "…lay:\n🥚 Drop your egg as deep as you can\n🎯 Tap the meter for a PERFECT drop\n🐣 Every egg hatches a pet where it lands\n💰 Put pets in your pen to earn cash\n💪 Lift bars to get stronger\n🌋 Break through the Underworld, Earth's Core and beyond\n\n🎁 ACTIVE CODES\n・100LIKES\n・1000LIKES\n・2027\n・DIGDEEP\n\n\n👍 LIKE THE GAME FOR MORE CODES (next code at 10000 likes!)\n⭐ JOIN OUR GROUP FOR A FREE FROST EGG + 2x LUCK"
-       }
-      ]
-     }
-    },
-    {
-     "code": "XMAS25",
-     "reward": null,
-     "s": "3253bede23",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "resmi": []
-     }
-    },
-    {
-     "code": "XMAS24",
-     "reward": "Likely rewards: 3 Super Lucky Drops",
-     "s": "4af49e1616",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "Likely rewards: 3 Super Lucky Drops",
-      "resmi": []
-     }
-    },
-    {
-     "code": "release",
-     "reward": "Likely rewards: 5 Super Lucky Drops",
-     "s": "7ab83827b8",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "Likely rewards: 5 Super Lucky Drops",
-      "resmi": []
-     }
-    },
-    {
-     "code": "core",
-     "reward": "Likely rewards: Super Lucky Drops",
-     "s": "adb4baf474",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "Likely rewards: Super Lucky Drops",
-      "resmi": [
-       {
-        "asal": "deskripsi game di Roblox",
-        "teks": "Welcome to Drop An Egg To The Core!\n\nHow to Play:\n🥚 Drop your egg as deep as you can\n🎯 Tap the meter for a PERFECT drop\n🐣 Every egg hatches a pet where it lands\n💰 Put pets in your pen to earn cash\n💪 Lift bars to get stronger\n🌋 Break through the Underworld, Earth's Core and beyond\n\n🎁 ACT…"
-       }
-      ]
-     }
-    }
-   ],
-   "titip": [
-    {
-     "code": "2027",
-     "reward": "",
-     "firstSeenAt": "2026-12-27T20:02:09.205Z",
-     "resmi": true,
-     "date": "2026-12-27T20:02:09.205Z"
-    },
-    {
-     "code": "DIGDEEP",
-     "reward": "",
-     "firstSeenAt": "2026-12-27T20:02:09.205Z",
-     "resmi": true,
-     "date": "2026-12-27T20:02:09.205Z"
+     "code": "ZYI8UOJY6Z",
+     "game": "hi3",
+     "gameName": "Honkai Impact 3rd",
+     "reward": "Crystals ×100"
     }
    ]
   }

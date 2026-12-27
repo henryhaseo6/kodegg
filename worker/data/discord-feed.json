@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T20:01:28.214Z",
+ "updatedAt": "2026-12-27T21:01:38.967Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -32,7 +32,7 @@
   "1583710403215630387": "1586705142177210583",
   "1583839939781599292": "1586636845876256868",
   "1584088213268594859": "1586766450658378032",
-  "1584114733475438642": "1586836391810048222",
+  "1584114733475438642": "1586836459665760491",
   "1584467313623699549": "1586294402022641778",
   "1584487925129805874": "1586596512367120387",
   "1584636479571886150": "1586813274505093262",
@@ -42,18 +42,6 @@
   "1586003492919709857": "1586626966075867340"
  },
  "pesan": [
-  {
-   "id": "1584969689489215633",
-   "waktu": "2026-12-22T16:23:41.287000+00:00",
-   "game": "afka",
-   "platform": "mobile",
-   "server": "AFK Arena",
-   "url": "https://discord.com/channels/441477431501783060/551555695305293868/1584963512743235749",
-   "channelAsal": "AFK Arena #classic-updates",
-   "kode": [],
-   "kandidat": [],
-   "cuplikan": "## [AFK Arena × Is It Wrong to Try to Pick Up Girls in a Dungeon? V] Collaboration Heroes' Skills Showcase! ✨ Be sure to check out the special skills unique to these collaboration heroes right now!"
-  },
   {
    "id": "1584969763283800185",
    "waktu": "2026-12-22T16:23:58.881000+00:00",
@@ -16710,6 +16698,21 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "Hey guys! 👋 # Restock is <t:1798401600:R>! ⏰ *Please note that this is NOT an Above All restock. We're restocking the LIMITED Coaches and Mounts that you guys didn't have enough time to buy when the servers restarted!",
+   "ai": true
+  },
+  {
+   "id": "1586836459665760491",
+   "waktu": "2026-12-27T19:57:17.736Z",
+   "game": "roll-for-cars",
+   "platform": "roblox",
+   "server": "Roll for Cars",
+   "url": "https://discord.com/channels/1561382357146144938/1579176385665179851/1586835384900259903",
+   "channelAsal": "Roll for Cars #sub-announcements",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "Thank you to <@887362326100078633> for helping create the first tournament for Racing in Roll For Cars. The winners from today's tournament are: 🥇 : <@1584975567265079449> 🥈 : <@541674840835489822> 🥉 : <@1310558115577462808> 🏅 : <@951758537690873876> 🥇 Took home 200 Robux, \ud83e",
    "ai": true
   }
  ]
