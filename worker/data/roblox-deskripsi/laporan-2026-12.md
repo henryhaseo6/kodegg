@@ -6771,3 +6771,51 @@ Kode:
 - **premium** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
 Catatan AI: Kode 50klikes ditandai ❌ sehingga dianggap kedaluwarsa dan tidak diambil. Kode 1klikes sampai 35klikes bertanda ✅ dan diambil. Kode premium diambil karena disebut sebagai exclusive redeem code. Hadiah tidak diisi karena deskripsi hanya menyebut 'free cash' secara umum untuk sekelompok kode.
 
+## 2026-12-27 12:36 UTC — API (claude-haiku-5-5)
+Dibaca 2 deskripsi · 4 kode · 3 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **1MVISITS** · Height RNG — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **5KCCU** · Height RNG — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **NEWYEAR2027** · Ice Fishing Simulator — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### Height RNG · 3269 pemain · [deskripsi](https://www.roblox.com/games/81184490179594/)
+Versi 2026-12-27 12:23 UTC · berubah +17/−15 baris
+  + `🛠️ THE REWORK UPDATE 🛠️`
+  + `💎 10 NEW rarities, up to 1 in 250 TRILLION`
+  + `🎬 ALL cutscenes reworked + 3 NEW ones for the rarest rolls`
+  + `🔮 Roll Runes for permanent luck and coins`
+  + `👑 NEW world: Golden Kingdom`
+  + `🎁 Codes: CHRISTMAS, 1MVISITS, 5KCCU`
+  + `📏 How tall will YOU be? Roll a random height and grow in front of everyone!`
+  + `🎲 110 rarities, from a 1-stud Common to FINALITY at almost 75,000 studs`
+  + `✨ Rarer heights get bigger auras, epic cutscenes and a server-wide announcement`
+  + `🪙 Earn coins with every roll and upgrade your Luck, Roll Speed and more`
+  + `🔁 Auto Roll while you relax`
+  + `🌍 Unlock 5 worlds with more luck and coins`
+  − `🎄 CHRISTMAS UPDATE 🎄`
+  − `🏝️ All islands are 2x as wide`
+  − `⬇️ Sky Island, Cosmic World and Inferno are easier to unlock`
+  − `🎁 Use code CHRISTMAS for 10,000 coins + 2x luck for 30 minutes`
+  − `📖 New Index: find new heights for more coins and`
+  − `📏 How tall will YOU be? Roll for a random height and grow right in front of everyone!`
+  − `🎲 51 rarities, from a 1-stud Common to the 1-in-10-trillion ALPHA at over 30,000 studs tall`
+  − `✨ Rarer heights get bigger, brighter auras`
+  − `🎬 Ultra-rare rolls get their own epic cutscene and are announced to the whole server`
+  − `🪙 Earn coins from every roll and spend them on upgrades: Luck, Roll Speed, Second Chance, Tall Genes and more`
+  − `🌍 Unlock 4 worlds: Starter Plaza, Sky Island, Cosmic World and Inferno`
+  − `🏆 Climb the global Tallest and Rarest leaderboards and earn a statue on the podium`
+Kode:
+- **CHRISTMAS** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **1MVISITS** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **5KCCU** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### Ice Fishing Simulator · 1208 pemain · [deskripsi](https://www.roblox.com/games/14350413280/)
+Versi 2026-12-27 12:23 UTC · berubah +2/−2 baris
+  + `💎 Use code 'NEWYEAR2027' for 500 Gems`
+  + `⚠️ The fireworks shows have flashing lights.`
+  − `💎 Use code 'CHRISTMAS2026' for 500 Gems`
+  − `⚠️ The light show has flashing lights.`
+Kode:
+- BARU · **NEWYEAR2027** — hadiah: 500 Gems — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+

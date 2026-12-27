@@ -1,108 +1,485 @@
 {
  "v": 1,
  "game": {
-  "roblox:survive-dr-doom": {
-   "nama": "Survive Dr Doom",
-   "slug": "survive-dr-doom",
-   "pemain": 2990,
+  "roblox:steal-an-anime-pack": {
+   "nama": "Steal an Anime Pack",
+   "slug": "steal-an-anime-pack",
+   "pemain": 80631,
    "jenis": "baru",
-   "sejak": "2026-12-27T11:39:08.550Z",
+   "sejak": "2026-12-27T12:37:07.906Z",
    "kode": [
     {
-     "code": "14KLIKES",
-     "reward": "3 Lucky Spins",
+     "code": "DragonBolls",
+     "reward": "x2 Dragon Bolls Luck (2h)",
+     "endsAt": "2027-01-03T23:59:59.000Z",
      "baru": true,
      "resmi": true,
-     "s": "f3a7fc57ac",
+     "s": "02ce9d4036",
      "bukti": {
       "sumber": [],
       "resmi": [
        {
-        "asal": "Survive Dr. Doom #codes",
-        "waktu": "2026-12-27T11:13:08.096Z",
-        "url": "https://discord.com/channels/1579728667465224235/1579749191628882000/1586703475549540384",
-        "teks": "<@&1579747315252592731> 🎉 We hit **14,000 likes**! New code: **`14KLIKES`** — 3 Lucky Spins\n🔑 ACTIVE CODES\n**`ODINBROTHERS`** — $5,000 Cash • 2 Lucky Spins • 10 Class Spins • 1 Daily Spin\n*ends <t:1798916400:R>*\n\n**`UPDATE6-15MIN`** — $5,000 Cash • 3 Lucky Spins • 15 Class Spins • 2 Daily Spins\n*stay 15 min in one server, ends <t…"
+        "asal": "Steal an Anime Pack",
+        "waktu": "2026-12-27T12:14:07.197Z",
+        "url": "https://discord.com/channels/1563463451089571970/1563853819241308272/1586718822931505183",
+        "teks": "# 🎁 11 NEW CODES\n**They expire at the end of January 3 (UTC)!**\n\n## 🐉 RAIDS + DUGEONS\n- `DragonBolls` → **x2 Dragon Bolls Luck** (2h)\n- `KrampusIsHere` → **x2 Raids Luck** (1h)\n- `UPDATE65` → **x2 Dugeon Drops** (2h45)\n\n## 🎄 CHRISTMAS\n- `SantaGifts` → **x2 Gift Luck** (4h)\n- `ShinyGems` → **15 Magic Gems**\n- `LetItSnow` → **15 Snowflakes**\n\n## 🍀 LUCK\n- `Ic…"
        }
       ]
      }
     },
     {
-     "code": "13KLIKES",
-     "reward": "3 Lucky Spins",
+     "code": "KrampusIsHere",
+     "reward": "x2 Raids Luck (1h)",
+     "endsAt": "2027-01-03T23:59:59.000Z",
      "baru": true,
      "resmi": true,
-     "s": "1fd339bdcd",
-     "putusan": "ok"
+     "s": "109b621637",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "Steal an Anime Pack",
+        "waktu": "2026-12-27T12:14:07.197Z",
+        "url": "https://discord.com/channels/1563463451089571970/1563853819241308272/1586718822931505183",
+        "teks": "# 🎁 11 NEW CODES\n**They expire at the end of January 3 (UTC)!**\n\n## 🐉 RAIDS + DUGEONS\n- `DragonBolls` → **x2 Dragon Bolls Luck** (2h)\n- `KrampusIsHere` → **x2 Raids Luck** (1h)\n- `UPDATE65` → **x2 Dugeon Drops** (2h45)\n\n## 🎄 CHRISTMAS\n- `SantaGifts` → **x2 Gift Luck** (4h)\n- `ShinyGems` → **15 Magic Gems**\n- `LetItSnow` → **15 Snowflakes**\n\n## 🍀 LUCK\n- `IceGrades` → **x2 Grades Luck** (1h), works on Chris…"
+       }
+      ]
+     }
     },
     {
-     "code": "YUKON100",
-     "reward": "5 Lucky Spins",
-     "endsAt": "2026-12-27T19:00:00.000Z",
+     "code": "UPDATE65",
+     "reward": "x2 Dugeon Drops (2h45)",
+     "endsAt": "2027-01-03T23:59:59.000Z",
      "baru": true,
      "resmi": true,
-     "s": "d7dc111122",
-     "putusan": "ok"
+     "s": "52117c97b2",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "Steal an Anime Pack",
+        "waktu": "2026-12-27T12:14:07.197Z",
+        "url": "https://discord.com/channels/1563463451089571970/1563853819241308272/1586718822931505183",
+        "teks": "# 🎁 11 NEW CODES\n**They expire at the end of January 3 (UTC)!**\n\n## 🐉 RAIDS + DUGEONS\n- `DragonBolls` → **x2 Dragon Bolls Luck** (2h)\n- `KrampusIsHere` → **x2 Raids Luck** (1h)\n- `UPDATE65` → **x2 Dugeon Drops** (2h45)\n\n## 🎄 CHRISTMAS\n- `SantaGifts` → **x2 Gift Luck** (4h)\n- `ShinyGems` → **15 Magic Gems**\n- `LetItSnow` → **15 Snowflakes**\n\n## 🍀 LUCK\n- `IceGrades` → **x2 Grades Luck** (1h), works on Christmas Grades too\n- `FrozenTraits` → **x…"
+       }
+      ]
+     }
     },
     {
-     "code": "ODINBROTHERS",
-     "reward": "$5,000 Cash + 2 Lucky Spins + 10 Class Spins + 1 Daily Spin",
-     "endsAt": "2027-01-02T19:00:00.000Z",
+     "code": "SantaGifts",
+     "reward": "x2 Gift Luck (4h)",
+     "endsAt": "2027-01-03T23:59:59.000Z",
      "baru": true,
      "resmi": true,
-     "s": "ccd3b56193",
-     "putusan": "ok"
+     "s": "dc96ea7848",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "Steal an Anime Pack",
+        "waktu": "2026-12-27T12:14:07.197Z",
+        "url": "https://discord.com/channels/1563463451089571970/1563853819241308272/1586718822931505183",
+        "teks": "# 🎁 11 NEW CODES\n**They expire at the end of January 3 (UTC)!**\n\n## 🐉 RAIDS + DUGEONS\n- `DragonBolls` → **x2 Dragon Bolls Luck** (2h)\n- `KrampusIsHere` → **x2 Raids Luck** (1h)\n- `UPDATE65` → **x2 Dugeon Drops** (2h45)\n\n## 🎄 CHRISTMAS\n- `SantaGifts` → **x2 Gift Luck** (4h)\n- `ShinyGems` → **15 Magic Gems**\n- `LetItSnow` → **15 Snowflakes**\n\n## 🍀 LUCK\n- `IceGrades` → **x2 Grades Luck** (1h), works on Christmas Grades too\n- `FrozenTraits` → **x2 Traits Luck** (1h), works on Christmas Traits too\n- `Boundl…"
+       }
+      ]
+     }
     },
     {
-     "code": "UPDATE6-15MIN",
-     "reward": "$5,000 Cash + 3 Lucky Spins + 15 Class Spins + 2 Daily Spins",
-     "endsAt": "2027-01-02T19:00:00.000Z",
+     "code": "ShinyGems",
+     "reward": "15 Magic Gems",
+     "endsAt": "2027-01-03T23:59:59.000Z",
      "baru": true,
      "resmi": true,
-     "s": "71b8926dc9",
-     "putusan": "ok"
+     "s": "3b5a03401b",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "Steal an Anime Pack",
+        "waktu": "2026-12-27T12:14:07.197Z",
+        "url": "https://discord.com/channels/1563463451089571970/1563853819241308272/1586718822931505183",
+        "teks": "…They expire at the end of January 3 (UTC)!**\n\n## 🐉 RAIDS + DUGEONS\n- `DragonBolls` → **x2 Dragon Bolls Luck** (2h)\n- `KrampusIsHere` → **x2 Raids Luck** (1h)\n- `UPDATE65` → **x2 Dugeon Drops** (2h45)\n\n## 🎄 CHRISTMAS\n- `SantaGifts` → **x2 Gift Luck** (4h)\n- `ShinyGems` → **15 Magic Gems**\n- `LetItSnow` → **15 Snowflakes**\n\n## 🍀 LUCK\n- `IceGrades` → **x2 Grades Luck** (1h), works on Christmas Grades too\n- `FrozenTraits` → **x2 Traits Luck** (1h), works on Christmas Traits too\n- `BoundlessCraft` → **x2 Craft Luck** (30 min)…\n[batas waktu/kuota di pesan yang sama] **They expire at the end of January 3 (UTC)!**"
+       }
+      ]
+     }
+    },
+    {
+     "code": "LetItSnow",
+     "reward": "15 Snowflakes",
+     "endsAt": "2027-01-03T23:59:59.000Z",
+     "baru": true,
+     "resmi": true,
+     "s": "e43e939d7d",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "Steal an Anime Pack",
+        "waktu": "2026-12-27T12:14:07.197Z",
+        "url": "https://discord.com/channels/1563463451089571970/1563853819241308272/1586718822931505183",
+        "teks": "…3 (UTC)!**\n\n## 🐉 RAIDS + DUGEONS\n- `DragonBolls` → **x2 Dragon Bolls Luck** (2h)\n- `KrampusIsHere` → **x2 Raids Luck** (1h)\n- `UPDATE65` → **x2 Dugeon Drops** (2h45)\n\n## 🎄 CHRISTMAS\n- `SantaGifts` → **x2 Gift Luck** (4h)\n- `ShinyGems` → **15 Magic Gems**\n- `LetItSnow` → **15 Snowflakes**\n\n## 🍀 LUCK\n- `IceGrades` → **x2 Grades Luck** (1h), works on Christmas Grades too\n- `FrozenTraits` → **x2 Traits Luck** (1h), works on Christmas Traits too\n- `BoundlessCraft` → **x2 Craft Luck** (30 min)\n- `AwakenMe` → **x2 Awaken Odds**…\n[batas waktu/kuota di pesan yang sama] **They expire at the end of January 3 (UTC)!**"
+       }
+      ]
+     }
+    },
+    {
+     "code": "IceGrades",
+     "reward": "x2 Grades Luck (1h)",
+     "endsAt": "2027-01-03T23:59:59.000Z",
+     "baru": true,
+     "resmi": true,
+     "s": "b9b2ebf7b0",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "Steal an Anime Pack",
+        "waktu": "2026-12-27T12:14:07.197Z",
+        "url": "https://discord.com/channels/1563463451089571970/1563853819241308272/1586718822931505183",
+        "teks": "…ls` → **x2 Dragon Bolls Luck** (2h)\n- `KrampusIsHere` → **x2 Raids Luck** (1h)\n- `UPDATE65` → **x2 Dugeon Drops** (2h45)\n\n## 🎄 CHRISTMAS\n- `SantaGifts` → **x2 Gift Luck** (4h)\n- `ShinyGems` → **15 Magic Gems**\n- `LetItSnow` → **15 Snowflakes**\n\n## 🍀 LUCK\n- `IceGrades` → **x2 Grades Luck** (1h), works on Christmas Grades too\n- `FrozenTraits` → **x2 Traits Luck** (1h), works on Christmas Traits too\n- `BoundlessCraft` → **x2 Craft Luck** (30 min)\n- `AwakenMe` → **x2 Awaken Odds** (15 min)\n\n## 🔮 ITEMS\n- `MerryChristmas` → **…\n[batas waktu/kuota di pesan yang sama] **They expire at the end of January 3 (UTC)!**"
+       }
+      ]
+     }
+    },
+    {
+     "code": "FrozenTraits",
+     "reward": "x2 Traits Luck (1h)",
+     "endsAt": "2027-01-03T23:59:59.000Z",
+     "baru": true,
+     "resmi": true,
+     "s": "d0f367713e",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "Steal an Anime Pack",
+        "waktu": "2026-12-27T12:14:07.197Z",
+        "url": "https://discord.com/channels/1563463451089571970/1563853819241308272/1586718822931505183",
+        "teks": "…** (1h)\n- `UPDATE65` → **x2 Dugeon Drops** (2h45)\n\n## 🎄 CHRISTMAS\n- `SantaGifts` → **x2 Gift Luck** (4h)\n- `ShinyGems` → **15 Magic Gems**\n- `LetItSnow` → **15 Snowflakes**\n\n## 🍀 LUCK\n- `IceGrades` → **x2 Grades Luck** (1h), works on Christmas Grades too\n- `FrozenTraits` → **x2 Traits Luck** (1h), works on Christmas Traits too\n- `BoundlessCraft` → **x2 Craft Luck** (30 min)\n- `AwakenMe` → **x2 Awaken Odds** (15 min)\n\n## 🔮 ITEMS\n- `MerryChristmas` → **5 Divinity Spins**\n\n> 🧪 The first 3 codes give you a **potion in your Bac…\n[batas waktu/kuota di pesan yang sama] **They expire at the end of January 3 (UTC)!**"
+       }
+      ]
+     }
+    },
+    {
+     "code": "BoundlessCraft",
+     "reward": "x2 Craft Luck (30 min)",
+     "endsAt": "2027-01-03T23:59:59.000Z",
+     "baru": true,
+     "resmi": true,
+     "s": "14db1bc668",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "Steal an Anime Pack",
+        "waktu": "2026-12-27T12:14:07.197Z",
+        "url": "https://discord.com/channels/1563463451089571970/1563853819241308272/1586718822931505183",
+        "teks": "…aGifts` → **x2 Gift Luck** (4h)\n- `ShinyGems` → **15 Magic Gems**\n- `LetItSnow` → **15 Snowflakes**\n\n## 🍀 LUCK\n- `IceGrades` → **x2 Grades Luck** (1h), works on Christmas Grades too\n- `FrozenTraits` → **x2 Traits Luck** (1h), works on Christmas Traits too\n- `BoundlessCraft` → **x2 Craft Luck** (30 min)\n- `AwakenMe` → **x2 Awaken Odds** (15 min)\n\n## 🔮 ITEMS\n- `MerryChristmas` → **5 Divinity Spins**\n\n> 🧪 The first 3 codes give you a **potion in your Backpack**: use it inside a raid or a Dugeon. The other boosts start as soon as…\n[batas waktu/kuota di pesan yang sama] **They expire at the end of January 3 (UTC)!**"
+       }
+      ]
+     }
+    },
+    {
+     "code": "AwakenMe",
+     "reward": "x2 Awaken Odds (15 min)",
+     "endsAt": "2027-01-03T23:59:59.000Z",
+     "baru": true,
+     "resmi": true,
+     "s": "0bc19d5728",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "Steal an Anime Pack",
+        "waktu": "2026-12-27T12:14:07.197Z",
+        "url": "https://discord.com/channels/1563463451089571970/1563853819241308272/1586718822931505183",
+        "teks": "…**15 Magic Gems**\n- `LetItSnow` → **15 Snowflakes**\n\n## 🍀 LUCK\n- `IceGrades` → **x2 Grades Luck** (1h), works on Christmas Grades too\n- `FrozenTraits` → **x2 Traits Luck** (1h), works on Christmas Traits too\n- `BoundlessCraft` → **x2 Craft Luck** (30 min)\n- `AwakenMe` → **x2 Awaken Odds** (15 min)\n\n## 🔮 ITEMS\n- `MerryChristmas` → **5 Divinity Spins**\n\n> 🧪 The first 3 codes give you a **potion in your Backpack**: use it inside a raid or a Dugeon. The other boosts start as soon as you enter the code!\n> 🐉 Dragon Bolls Luc…\n[batas waktu/kuota di pesan yang sama] **They expire at the end of January 3 (UTC)!**"
+       }
+      ]
+     }
     }
    ],
    "titip": [
     {
-     "code": "YUKON100",
-     "reward": "5 Lucky Spins",
-     "denSejak": "2026-12-27T02:51:18.701Z",
-     "firstSeenAt": "2026-12-27T03:02:03.516Z",
-     "endsAt": "2026-12-27T19:00:00.000Z",
+     "code": "DragonBolls",
+     "reward": "x2 Dragon Bolls Luck (2h)",
+     "sejak": "2026-12-27T12:14:07.197Z",
+     "endsAt": "2027-01-03T23:59:59.000Z",
      "resmi": true,
-     "date": "2026-12-26T19:00:39.186Z"
+     "date": "2026-12-27T12:14:07.197Z"
     },
     {
-     "code": "ODINBROTHERS",
-     "reward": "$5,000 Cash + 2 Lucky Spins + 10 Class Spins + 1 Daily Spin",
-     "denSejak": "2026-12-27T02:51:18.701Z",
-     "firstSeenAt": "2026-12-27T03:02:03.516Z",
-     "endsAt": "2027-01-02T19:00:00.000Z",
+     "code": "KrampusIsHere",
+     "reward": "x2 Raids Luck (1h)",
+     "sejak": "2026-12-27T12:14:07.197Z",
+     "endsAt": "2027-01-03T23:59:59.000Z",
      "resmi": true,
-     "date": "2026-12-26T19:00:39.186Z"
+     "date": "2026-12-27T12:14:07.197Z"
     },
     {
-     "code": "UPDATE6-15MIN",
-     "reward": "$5,000 Cash + 3 Lucky Spins + 15 Class Spins + 2 Daily Spins",
-     "denSejak": "2026-12-27T02:51:18.701Z",
-     "firstSeenAt": "2026-12-27T03:02:03.516Z",
-     "endsAt": "2027-01-02T19:00:00.000Z",
+     "code": "UPDATE65",
+     "reward": "x2 Dugeon Drops (2h45)",
+     "sejak": "2026-12-27T12:14:07.197Z",
+     "endsAt": "2027-01-03T23:59:59.000Z",
      "resmi": true,
-     "date": "2026-12-26T19:00:39.186Z"
+     "date": "2026-12-27T12:14:07.197Z"
     },
     {
-     "code": "14KLIKES",
-     "reward": "3 Lucky Spins",
-     "sejak": "2026-12-27T11:13:08.096Z",
+     "code": "SantaGifts",
+     "reward": "x2 Gift Luck (4h)",
+     "sejak": "2026-12-27T12:14:07.197Z",
+     "endsAt": "2027-01-03T23:59:59.000Z",
      "resmi": true,
-     "date": "2026-12-27T11:13:08.096Z"
+     "date": "2026-12-27T12:14:07.197Z"
     },
     {
-     "code": "13KLIKES",
-     "reward": "3 Lucky Spins",
-     "sejak": "2026-12-27T11:13:08.096Z",
+     "code": "ShinyGems",
+     "reward": "15 Magic Gems",
+     "sejak": "2026-12-27T12:14:07.197Z",
+     "endsAt": "2027-01-03T23:59:59.000Z",
      "resmi": true,
-     "date": "2026-12-27T11:13:08.096Z"
+     "date": "2026-12-27T12:14:07.197Z"
+    },
+    {
+     "code": "LetItSnow",
+     "reward": "15 Snowflakes",
+     "sejak": "2026-12-27T12:14:07.197Z",
+     "endsAt": "2027-01-03T23:59:59.000Z",
+     "resmi": true,
+     "date": "2026-12-27T12:14:07.197Z"
+    },
+    {
+     "code": "IceGrades",
+     "reward": "x2 Grades Luck (1h)",
+     "sejak": "2026-12-27T12:14:07.197Z",
+     "endsAt": "2027-01-03T23:59:59.000Z",
+     "resmi": true,
+     "date": "2026-12-27T12:14:07.197Z"
+    },
+    {
+     "code": "FrozenTraits",
+     "reward": "x2 Traits Luck (1h)",
+     "sejak": "2026-12-27T12:14:07.197Z",
+     "endsAt": "2027-01-03T23:59:59.000Z",
+     "resmi": true,
+     "date": "2026-12-27T12:14:07.197Z"
+    },
+    {
+     "code": "BoundlessCraft",
+     "reward": "x2 Craft Luck (30 min)",
+     "sejak": "2026-12-27T12:14:07.197Z",
+     "endsAt": "2027-01-03T23:59:59.000Z",
+     "resmi": true,
+     "date": "2026-12-27T12:14:07.197Z"
+    },
+    {
+     "code": "AwakenMe",
+     "reward": "x2 Awaken Odds (15 min)",
+     "sejak": "2026-12-27T12:14:07.197Z",
+     "endsAt": "2027-01-03T23:59:59.000Z",
+     "resmi": true,
+     "date": "2026-12-27T12:14:07.197Z"
+    },
+    {
+     "code": "MerryChristmas",
+     "reward": "5 Divinity Spins",
+     "sejak": "2026-12-27T12:14:07.197Z",
+     "endsAt": "2027-01-03T23:59:59.000Z",
+     "resmi": true,
+     "date": "2026-12-27T12:14:07.197Z"
+    }
+   ]
+  },
+  "roblox:height-rng": {
+   "nama": "Height RNG",
+   "slug": "height-rng",
+   "pemain": 3269,
+   "jenis": "baru",
+   "sejak": "2026-12-27T12:37:07.906Z",
+   "kode": [
+    {
+     "code": "1MVISITS",
+     "reward": null,
+     "baru": true,
+     "resmi": true,
+     "s": "01709ecf95",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "🛠️ THE REWORK UPDATE 🛠️\n💎 10 NEW rarities, up to 1 in 250 TRILLION\n🎬 ALL cutscenes reworked + 3 NEW ones for the rarest rolls\n🔮 Roll Runes for permanent luck and coins\n👑 NEW world: Golden Kingdom\n🎁 Codes: CHRISTMAS, 1MVISITS, 5KCCU\n\n📏 How tall will YOU be? Roll a random height and grow in front of everyone!\n\n🎲 110 rarities, from a 1-stud Common to FINALITY at almost 75,000 studs\n✨ Rarer heights get bigger auras, epic cutscenes and a server-wide announcement\n🪙 Earn coins with e…"
+       }
+      ]
+     }
+    },
+    {
+     "code": "5KCCU",
+     "reward": null,
+     "baru": true,
+     "resmi": true,
+     "s": "f6a5368fa7",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "🛠️ THE REWORK UPDATE 🛠️\n💎 10 NEW rarities, up to 1 in 250 TRILLION\n🎬 ALL cutscenes reworked + 3 NEW ones for the rarest rolls\n🔮 Roll Runes for permanent luck and coins\n👑 NEW world: Golden Kingdom\n🎁 Codes: CHRISTMAS, 1MVISITS, 5KCCU\n\n📏 How tall will YOU be? Roll a random height and grow in front of everyone!\n\n🎲 110 rarities, from a 1-stud Common to FINALITY at almost 75,000 studs\n✨ Rarer heights get bigger auras, epic cutscenes and a server-wide announcement\n🪙 Earn coins with every ro…"
+       }
+      ]
+     }
+    },
+    {
+     "code": "CHRISTMAS",
+     "reward": null,
+     "resmi": true,
+     "s": "65d9527232",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "🛠️ THE REWORK UPDATE 🛠️\n💎 10 NEW rarities, up to 1 in 250 TRILLION\n🎬 ALL cutscenes reworked + 3 NEW ones for the rarest rolls\n🔮 Roll Runes for permanent luck and coins\n👑 NEW world: Golden Kingdom\n🎁 Codes: CHRISTMAS, 1MVISITS, 5KCCU\n\n📏 How tall will YOU be? Roll a random height and grow in front of everyone!\n\n🎲 110 rarities, from a 1-stud Common to FINALITY at almost 75,000 studs\n✨ Rarer heights get bigger auras, epic cutscenes and a server-wide announcement\n🪙 Earn co…"
+       }
+      ]
+     }
+    }
+   ],
+   "titip": [
+    {
+     "code": "1MVISITS",
+     "reward": "",
+     "firstSeenAt": "2026-12-27T12:23:16.136Z",
+     "resmi": true,
+     "date": "2026-12-27T12:23:16.136Z"
+    },
+    {
+     "code": "5KCCU",
+     "reward": "",
+     "firstSeenAt": "2026-12-27T12:23:16.136Z",
+     "resmi": true,
+     "date": "2026-12-27T12:23:16.136Z"
+    }
+   ]
+  },
+  "roblox:ice-fishing-simulator": {
+   "nama": "Ice Fishing Simulator",
+   "slug": "ice-fishing-simulator",
+   "pemain": 1208,
+   "jenis": "baru",
+   "sejak": "2026-12-27T12:37:07.906Z",
+   "kode": [
+    {
+     "code": "NEWYEAR2027",
+     "reward": "500 Gems",
+     "baru": true,
+     "resmi": true,
+     "s": "cdff8e27f5",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "💎 Use code 'NEWYEAR2027' for 500 Gems\n\n🐟 Catch, Collect, Cash In!\nDrill your ice hole and reel in fish of every rarity, including rare Albino, Gold and Void variants. Fill your coolers and sell at the Fish Market, where prices shift every in-game day.\n\n🔥 Cook Your Catch!\nCut fish…"
+       }
+      ]
+     }
+    },
+    {
+     "code": "CHRISTMAS2026",
+     "reward": "500 Gems",
+     "s": "29bdabf5ac",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "500 Gems",
+      "resmi": []
+     }
+    },
+    {
+     "code": "BIGFISH",
+     "reward": "500 Gems",
+     "s": "93647335e0",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg",
+       "Roblox Den"
+      ],
+      "hadiahSumber": "500 Gems",
+      "resmi": []
+     }
+    },
+    {
+     "code": "WildGuestGames",
+     "reward": "5000 Coins",
+     "s": "62f4bdf0a9",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg",
+       "Roblox Den"
+      ],
+      "hadiahSumber": "5000 Coins",
+      "resmi": []
+     }
+    },
+    {
+     "code": "THANKS",
+     "reward": "500 Gems",
+     "s": "03d2ad7820",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg",
+       "Roblox Den"
+      ],
+      "hadiahSumber": "500 Gems",
+      "resmi": []
+     }
+    },
+    {
+     "code": "ICE",
+     "reward": "5000 Coins",
+     "s": "45bb2e3f01",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg",
+       "Roblox Den"
+      ],
+      "hadiahSumber": "5000 Coins",
+      "resmi": [
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "💎 Use code 'NEWYEAR2027' for 500 Gems\n\n🐟 Catch, Collect, Cash In!\nDrill your ice hole and reel in fish of every rarity, including rare Albino, Gold and Void variants. Fill your coolers and sell at the Fish Market, where prices shift every in-game day.\n\n🔥 Cook Your Catch!\nCut fish into fillets and cook dishes on a grill or smoker for time…"
+       }
+      ]
+     }
+    },
+    {
+     "code": "FISH",
+     "reward": "500 Gems",
+     "s": "22e0588399",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg",
+       "Roblox Den"
+      ],
+      "hadiahSumber": "500 Gems",
+      "resmi": [
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "💎 Use code 'NEWYEAR2027' for 500 Gems\n\n🐟 Catch, Collect, Cash In!\nDrill your ice hole and reel in fish of every rarity, including rare Albino, Gold and Void variants. Fill your coolers and sell at the Fish Market, where prices shift every in-game day.\n\n🔥 Cook Your Catch!\nCut fish into fillets and cook dishes on a grill or smoker for timed boosts. Discover new…"
+       }
+      ]
+     }
+    }
+   ],
+   "titip": [
+    {
+     "code": "NEWYEAR2027",
+     "reward": "500 Gems",
+     "firstSeenAt": "2026-12-27T12:23:16.136Z",
+     "resmi": true,
+     "date": "2026-12-27T12:23:16.136Z"
     }
    ]
   }

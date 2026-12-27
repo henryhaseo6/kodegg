@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T12:32:04.483Z",
+ "updatedAt": "2026-12-27T12:36:34.754Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -5771,6 +5771,22 @@
     "isi": {
      "id": "Update ini mendesain ulang map, menambahkan mainan dan alat baru, memperbaiki bug, serta konten baru.",
      "en": "This update redesigns the map, adds new toys and tools, fixes bugs, and adds new content."
+    }
+   }
+  ],
+  "lifetogether": [
+   {
+    "id": "1586723052543291410",
+    "waktu": "2026-12-27T12:30:55.615Z",
+    "url": "https://www.roblox.com/events/9213695667520799502",
+    "jenis": "update",
+    "judul": {
+     "id": "Pets & Family Update: hewan peliharaan dan app Family yang dirombak",
+     "en": "Pets & Family Update: new pets and a revamped Family app"
+    },
+    "isi": {
+     "id": "Hewan peliharaan baru bisa dibawa ke rumah dan jadi bagian keluarga. App Family dirombak, dengan cara baru berinteraksi dengan anak dan roleplay bersama, plus berbagai peningkatan dan perubahan.",
+     "en": "New pets can be welcomed into your home as part of the family. The Family app is revamped, with new ways to interact with your children and roleplay together, plus various improvements and changes."
     }
    }
   ],
@@ -13643,7 +13659,7 @@
   "1586715497205036284": "82f472df2db1",
   "1586715499721442520": "d838c5e8825a",
   "1586715320335251169": "1990d3d12d1b",
-  "1586715275380822308": "d313243a2236",
+  "1586715275380822308": "6ddf18582154",
   "1586714740892110992": "5732b8d8ec70",
   "1583455143742913410": "92e3663e11ac",
   "1583453778740074264": "512a6afb3863",
@@ -13654,7 +13670,8 @@
   "1586719889153065023": "01f49fd6ec24",
   "1586722737936932936": "dcf315e9eed0",
   "1586722778734657829": "c896328eba63",
-  "1586722808791048326": "00bcf4f84085"
+  "1586722808791048326": "00bcf4f84085",
+  "1586723052543291410": "63c1193c5696"
  },
  "ditahan": []
 }

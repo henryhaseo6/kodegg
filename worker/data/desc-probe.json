@@ -45695,6 +45695,11 @@
    "tulis": "CHRISTMAS2026",
    "pertama": 1797296865383,
    "terakhir": "2026-12-25"
+  },
+  "newyear2027": {
+   "tulis": "NEWYEAR2027",
+   "pertama": 1798374949465,
+   "terakhir": "2026-12-27"
   }
  },
  "the-portal": {
@@ -59567,7 +59572,7 @@
   "christmas2026": {
    "tulis": "Christmas2026",
    "pertama": 1797718095563,
-   "terakhir": "2026-12-25"
+   "terakhir": "2026-12-27"
   },
   "beater": {
    "tulis": "Beater",
@@ -60971,7 +60976,7 @@
   "christmas2026": {
    "tulis": "Christmas2026",
    "pertama": 1798108132267,
-   "terakhir": "2026-12-25"
+   "terakhir": "2026-12-27"
   }
  },
  "cabin-crew-simulator": {
@@ -71365,7 +71370,7 @@
   "ultra-rare": {
    "tulis": "ultra-rare",
    "pertama": 1791813910880,
-   "terakhir": "2026-12-25"
+   "terakhir": "2026-12-27"
   },
   "counting": {
    "tulis": "counting",
@@ -77164,7 +77169,7 @@
   "ultra-rare": {
    "tulis": "ultra-rare",
    "pertama": 1787994243907,
-   "terakhir": "2026-12-25"
+   "terakhir": "2026-12-27"
   },
   "immortals": {
    "tulis": "Immortals",
@@ -85349,7 +85354,7 @@
   "ultra-rare": {
    "tulis": "ultra-rare",
    "pertama": 1790615229624,
-   "terakhir": "2026-12-25"
+   "terakhir": "2026-12-27"
   },
   "1-in": {
    "tulis": "1-in",
@@ -95699,7 +95704,7 @@
   "inferno": {
    "tulis": "INFERNO",
    "pertama": 1793408757946,
-   "terakhir": "2026-12-25",
+   "terakhir": "2026-12-27",
    "sudahPunya": true
   },
   "powerup": {
@@ -101023,7 +101028,7 @@
   "inferno": {
    "tulis": "Inferno",
    "pertama": 1795111630685,
-   "terakhir": "2026-12-25"
+   "terakhir": "2026-12-27"
   },
   "top-hat": {
    "tulis": "Top-Hat",
@@ -115509,7 +115514,7 @@
   "inferno": {
    "tulis": "Inferno",
    "pertama": 1797834223144,
-   "terakhir": "2026-12-25"
+   "terakhir": "2026-12-27"
   },
   "satellite": {
    "tulis": "Satellite",
@@ -117646,6 +117651,12 @@
    "tulis": "Write",
    "pertama": 1798359392361,
    "terakhir": "2026-12-27"
+  },
+  "christmas2026": {
+   "tulis": "CHRISTMAS2026",
+   "pertama": 1798374949465,
+   "terakhir": "2026-12-27",
+   "sudahPunya": true
   }
  },
  "driving-simulator": {
@@ -118525,6 +118536,31 @@
   "1-in-10-trillion": {
    "tulis": "1-in-10-trillion",
    "pertama": 1798287115592,
+   "terakhir": "2026-12-27"
+  },
+  "trillion": {
+   "tulis": "TRILLION",
+   "pertama": 1798374949465,
+   "terakhir": "2026-12-27"
+  },
+  "5kccu": {
+   "tulis": "5KCCU",
+   "pertama": 1798374949465,
+   "terakhir": "2026-12-27"
+  },
+  "finality": {
+   "tulis": "FINALITY",
+   "pertama": 1798374949465,
+   "terakhir": "2026-12-27"
+  },
+  "announcement": {
+   "tulis": "announcement",
+   "pertama": 1798374949465,
+   "terakhir": "2026-12-27"
+  },
+  "godslayer": {
+   "tulis": "Godslayer",
+   "pertama": 1798374949465,
    "terakhir": "2026-12-27"
   }
  },
