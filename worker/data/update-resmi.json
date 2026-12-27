@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T18:12:03.813Z",
+ "updatedAt": "2026-12-27T18:15:28.262Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -3725,6 +3725,20 @@
    }
   ],
   "drop-an-egg-to-the-core": [
+   {
+    "id": "1586805978459522554",
+    "waktu": "2026-12-27T18:00:26.694Z",
+    "url": "https://www.roblox.com/events/3446241948579529335",
+    "jenis": "update",
+    "judul": {
+     "id": "5 mini game baru, open world, dan New Year Calendar",
+     "en": "5 new mini games, an open world and New Year Calendar"
+    },
+    "isi": {
+     "id": "Isi update mencakup open world dengan 24 hidden eggs, Quests, 12 titles penambah cash, Firework Egg, Midnight Egg, pens baru, dan Drop Power bar. New Year Calendar memberi hadiah gratis setiap hari.",
+     "en": "The update includes an open world with 24 hidden eggs, Quests, 12 titles that give more cash, Firework Egg, Midnight Egg, new pens and a Drop Power bar. New Year Calendar gives a free gift daily."
+    }
+   },
    {
     "id": "1586383247233905569",
     "waktu": "2026-12-26T14:00:39.716Z",
@@ -13919,7 +13933,7 @@
   "1586775911217824444": "65491d64a156",
   "1586698408428137704": "ff0661a1c926",
   "1586775738412279522": "87ec40ffbe15",
-  "1586775667507214076": "77ec35aaf50f",
+  "1586775667507214076": "42a843f381ff",
   "1586774338634260602": "d303d6817fe1",
   "1586778409592606304": "07b4256acdef",
   "1586735419885081097": "82b138bd5419",
@@ -13943,7 +13957,8 @@
   "1586806581318656116": "46d8af512024",
   "1586806609458495642": "5806d6e72015",
   "1586806639334395905": "3eab38326c8d",
-  "1586803944397476058": "77f55da02d76"
+  "1586803944397476058": "77f55da02d76",
+  "1586805978459522554": "d824025abf30"
  },
  "ditahan": []
 }

@@ -621,7 +621,7 @@
   "roblox:volleyballlegends": {
    "nama": "Volleyball Legends",
    "slug": "volleyball-legends",
-   "pemain": 216306,
+   "pemain": 178383,
    "jenis": "baru",
    "sejak": "2026-12-27T17:07:28.910Z",
    "kode": [
@@ -767,7 +767,7 @@
   "roblox:native-southerner": {
    "nama": "คนใต้เนทีฟ - Native Southerner",
    "slug": "native-southerner",
-   "pemain": 37133,
+   "pemain": 32279,
    "jenis": "baru",
    "sejak": "2026-12-27T15:21:26.723Z",
    "kode": [
@@ -995,7 +995,7 @@
   "roblox:roll-for-cars": {
    "nama": "Roll for Cars",
    "slug": "roll-for-cars",
-   "pemain": 17847,
+   "pemain": 17491,
    "jenis": "baru",
    "sejak": "2026-12-27T17:18:48.838Z",
    "kode": [
@@ -1170,10 +1170,22 @@
   "roblox:jujutsu-civilization": {
    "nama": "Jujutsu Civilization",
    "slug": "jujutsu-civilization",
-   "pemain": 5235,
+   "pemain": 5438,
    "jenis": "baru",
    "sejak": "2026-12-27T17:28:38.065Z",
    "kode": [
+    {
+     "code": "5KCCU!",
+     "reward": null,
+     "baru": true,
+     "s": "4622f92a5c",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "resmi": []
+     }
+    },
     {
      "code": "4KCCU!",
      "reward": null,
@@ -1191,18 +1203,6 @@
      "reward": null,
      "baru": true,
      "s": "def126fcb6",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "resmi": []
-     }
-    },
-    {
-     "code": "5KCCU!",
-     "reward": null,
-     "baru": true,
-     "s": "4622f92a5c",
      "bukti": {
       "sumber": [
        "Roblox Den"
@@ -1243,15 +1243,7 @@
    ],
    "titip": [
     {
-     "code": "4KCCU!",
-     "reward": "",
-     "denSejak": "2026-12-27T04:15:28.278Z",
-     "firstSeenAt": "2026-12-27T17:23:29.194Z",
-     "lemah": true,
-     "date": "2026-12-27T04:15:28.278Z"
-    },
-    {
-     "code": "3KCCU!",
+     "code": "5KCCU!",
      "reward": "",
      "denSejak": "2026-12-27T04:15:28.278Z",
      "firstSeenAt": "2026-12-27T17:23:29.194Z",
@@ -1267,7 +1259,15 @@
      "date": "2026-12-26T15:19:35.793Z"
     },
     {
-     "code": "5KCCU!",
+     "code": "4KCCU!",
+     "reward": "",
+     "denSejak": "2026-12-27T04:15:28.278Z",
+     "firstSeenAt": "2026-12-27T17:23:29.194Z",
+     "lemah": true,
+     "date": "2026-12-27T04:15:28.278Z"
+    },
+    {
+     "code": "3KCCU!",
      "reward": "",
      "denSejak": "2026-12-27T04:15:28.278Z",
      "firstSeenAt": "2026-12-27T17:23:29.194Z",
@@ -1279,7 +1279,7 @@
   "roblox:superhero-doomsday-survival": {
    "nama": "Superhero Doomsday Survival",
    "slug": "superhero-doomsday-survival",
-   "pemain": 3859,
+   "pemain": 4002,
    "jenis": "baru",
    "sejak": "2026-12-27T17:47:48.844Z",
    "kode": [
@@ -1341,7 +1341,7 @@
   "roblox:toilet-masters-tower-defense": {
    "nama": "Toilet Masters Tower Defense",
    "slug": "toilet-masters-tower-defense",
-   "pemain": 3482,
+   "pemain": 3302,
    "jenis": "baru",
    "sejak": "2026-12-27T16:07:45.247Z",
    "kode": [
@@ -1463,10 +1463,154 @@
     }
    ]
   },
+  "roblox:weak-legacy-2": {
+   "nama": "Weak Legacy 2",
+   "slug": "weak-legacy-2",
+   "pemain": 1857,
+   "jenis": "baru",
+   "sejak": "2026-12-27T18:15:37.416Z",
+   "kode": [
+    {
+     "code": "XMAS!",
+     "reward": null,
+     "baru": true,
+     "s": "4ccb4ec6a8",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "resmi": []
+     }
+    },
+    {
+     "code": "CONTRACTS",
+     "reward": "25 Vanity Shards, Breathing Art Reset, Race Reset, 10 Clan Spins",
+     "s": "4990f6d834",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "25 Vanity Shards, Breathing Art Reset, Race Reset, 10 Clan Spins",
+      "resmi": []
+     }
+    },
+    {
+     "code": "THUNDERISPEAK",
+     "reward": "50 clan spins, five fate spins, and one breathing or art reset potion",
+     "s": "d3da2bdc03",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "50 clan spins, five fate spins, and one breathing or art reset potion",
+      "resmi": []
+     }
+    },
+    {
+     "code": "VANITY!",
+     "reward": "25 vanity shards, 30 clan spins, and five fate spins",
+     "s": "95a5659a64",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "25 vanity shards, 30 clan spins, and five fate spins",
+      "resmi": []
+     }
+    },
+    {
+     "code": "STONEBREATHING",
+     "reward": "5 Scrolls, 10 Clan Spins, 10 Mystery Ore",
+     "s": "92914696ab",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "5 Scrolls, 10 Clan Spins, 10 Mystery Ore",
+      "resmi": []
+     }
+    },
+    {
+     "code": "4000CCU",
+     "reward": "50 Clan Spins, 10 Fate Spins, Breathing Art Reset",
+     "s": "278067fc8c",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg",
+       "Roblox Den"
+      ],
+      "hadiahSumber": "50 Clan Spins, 10 Fate Spins, Breathing Art Reset",
+      "resmi": []
+     }
+    },
+    {
+     "code": "SWORDSMITHRAID",
+     "reward": "50 Clan Spins, 10 Fate Spins, 1 Breathing or Art Reset Potion",
+     "s": "019dff84ab",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg",
+       "Roblox Den"
+      ],
+      "hadiahSumber": "50 Clan Spins, 10 Fate Spins, 1 Breathing or Art Reset Potion",
+      "resmi": []
+     }
+    },
+    {
+     "code": "2000CCU",
+     "reward": "50 Clan Spins",
+     "s": "998adf252f",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg",
+       "Roblox Den"
+      ],
+      "hadiahSumber": "50 Clan Spins",
+      "resmi": []
+     }
+    },
+    {
+     "code": "LETSGO",
+     "reward": "150 Clan Spins",
+     "s": "79d58d96d9",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg",
+       "Roblox Den"
+      ],
+      "hadiahSumber": "150 Clan Spins",
+      "resmi": []
+     }
+    },
+    {
+     "code": "FATESPINS",
+     "reward": "20 Fate Spins",
+     "s": "26ec2f3d48",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg",
+       "Roblox Den"
+      ],
+      "hadiahSumber": "20 Fate Spins",
+      "resmi": []
+     }
+    }
+   ],
+   "titip": [
+    {
+     "code": "XMAS!",
+     "reward": "",
+     "denSejak": "2026-12-27T17:02:13.428Z",
+     "firstSeenAt": "2026-12-27T18:02:04.270Z",
+     "lemah": true,
+     "date": "2026-12-27T17:02:13.428Z"
+    }
+   ]
+  },
   "roblox:poly-loot": {
    "nama": "Poly Loot",
    "slug": "poly-loot",
-   "pemain": 782,
+   "pemain": 732,
    "jenis": "baru",
    "sejak": "2026-12-27T17:18:48.838Z",
    "kode": [
@@ -1570,7 +1714,7 @@
   "roblox:build-an-ai": {
    "nama": "Build an AI",
    "slug": "build-an-ai",
-   "pemain": 43523,
+   "pemain": 42506,
    "jenis": "susulan",
    "sejak": "2026-12-27T16:07:45.247Z",
    "kode": [
@@ -1729,7 +1873,7 @@
   "roblox:the-pran": {
    "nama": "The Pran",
    "slug": "the-pran",
-   "pemain": 4095,
+   "pemain": 3623,
    "jenis": "susulan",
    "sejak": "2026-12-27T17:18:48.838Z",
    "kode": [
