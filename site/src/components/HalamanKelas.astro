@@ -15,10 +15,11 @@ import GambarAtas from "./GambarAtas.astro";
 import GameTutup from "./GameTutup.astro";
 import IsiBaris from "./IsiBaris.astro";
 import KartuKelas from "./KartuKelas.astro";
+import TanggalBagian from "./TanggalBagian.astro";
 import TabGame from "./TabGame.astro";
 import "../styles/gamepage.css";
 import { isiKelas, jangkar, kelasGame, kelasPaths, menurutSoal, riwayatGame, subGame, subPaths } from "../lib/halaman-game.mjs";
-import { catatanGame } from "../lib/catatan.mjs";
+import { catatanGame, tanggalGame } from "../lib/catatan.mjs";
 import { judulPas } from "../lib/judul.mjs";
 
 interface Props {
@@ -29,14 +30,14 @@ interface Props {
 }
 const { lang, kelas: slug, game, kode } = Astro.props;
 const id = lang === "id";
-const c = catatanGame(game.id), semua = kelasGame(c), bagian = semua.find((a) => a.kelas.slug === slug), k = bagian.kelas;
+const c = catatanGame(game.id), cap = tanggalGame(game.id), semua = kelasGame(c), bagian = semua.find((a) => a.kelas.slug === slug), k = bagian.kelas;
 const isi = isiKelas(bagian, lang);
 const riwayat = await riwayatGame(game.id);
 const paths = kelasPaths(game.dasar, slug), panduan = subPaths(game.dasar, "panduan")[lang], kodePath = `/${lang}/${game.dasar}/`;
 const site = Astro.site.href.replace(/\/$/, "");
 const N = game.nama;
 
-const tgl = (iso, month) => new Date(iso).toLocaleDateString(id ? "id-ID" : "en-GB", { timeZone: "Asia/Jakarta", day: "numeric", month, year: "numeric" });
+const tgl = (iso, month) => new Date(iso).toLocaleDateString(id ? "id-ID" : "en-GB", { timeZone: id ? "Asia/Jakarta" : "UTC", day: "numeric", month, year: "numeric" });
 const ubah = [c.diperbarui, c.diperbaruiBot].filter(Boolean).sort((a, b) => Date.parse(a) - Date.parse(b)).at(-1);
 
 const topik = Boolean(k.judul);
@@ -77,6 +78,8 @@ const jsonLd = [
       <div class="gp-main">
         <div class="hk-isi">
           <p class="hk-awal">{bagian.ket[lang]}</p>
+          {cap.bagian(bagian)?.baru && <TanggalBagian lang={lang} cap={cap.bagian(bagian)} />}
+          {bagian.baris.some((b) => cap.baris(bagian, b)) && <p class="hk-sumber">{id ? "Bagian yang ditambah atau diubah belakangan punya tanggalnya sendiri." : "Parts added or changed later have their own date."}</p>}
           <dl class="hk-fakta">
             {fakta.map(([nama, x]) => <div><dt>{nama}</dt><dd>{x[lang]}</dd></div>)}
           </dl>
@@ -90,7 +93,7 @@ const jsonLd = [
           <div>{/* Wadah tombol "Daftar isi": menempel di bawah layar baru sesudah daftar isinya lewat. */}
           {c.kreditGambar && <p class="hk-sumber">{c.kreditGambar[lang]}</p>}
 
-          {isi.map((x) => <section id={x.j}><h2>{x.h}</h2><div class="hk-b"><IsiBaris lang={lang} b={x.b} /></div></section>)}
+          {isi.map((x) => <section id={x.j}><h2>{x.h}</h2><TanggalBagian lang={lang} cap={cap.baris(bagian, x.b)} /><div class="hk-b"><IsiBaris lang={lang} b={x.b} /></div></section>)}
 
           {dariPemain.length > 0 && (
             <section id="player-guides">

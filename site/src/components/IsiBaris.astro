@@ -1,12 +1,10 @@
 ---
-// Isi satu baris panduan (`angka[].baris[]` di src/catatan/): teks, warna, butir, langkah bernomor, gambar, dan
-// tanggal perubahan dari bot. Dipakai halaman Panduan (HalamanGame) dan halaman per class (HalamanKelas).
+// Isi satu baris panduan (`angka[].baris[]` di src/catatan/): teks, warna, butir, langkah bernomor, dan gambar.
+// Tanggal editnya di TanggalBagian.astro. Dipakai halaman Panduan (HalamanGame) dan halaman per class (HalamanKelas).
 interface Props { lang: "id" | "en"; b: any }
 const { lang, b } = Astro.props;
-const id = lang === "id";
 // Butir dan langkah tampil sesuai urutan menulisnya di catatan: tips tambahan biasanya ditulis sesudah langkahnya.
 const daftar = Object.keys(b).filter((k) => (k === "butir" || k === "langkah") && b[k]);
-const tgl = (iso) => new Date(iso).toLocaleDateString(id ? "id-ID" : "en-GB", { timeZone: "Asia/Jakarta", day: "numeric", month: "short", year: "numeric" });
 ---
 
 {b[lang]}
@@ -24,7 +22,6 @@ const tgl = (iso) => new Date(iso).toLocaleDateString(id ? "id-ID" : "en-GB", { 
     ))}
   </div>
 )}
-{b.ubah && <span class="ib-ubah">{id ? "Diperbarui" : "Updated"} {tgl(b.ubah.waktu)}{b.ubah.url && <>{", "}<a href={b.ubah.url} target="_blank" rel="noopener nofollow">{b.ubah.halaman ? (id ? "sumbernya" : "source") : id ? "pengumuman resmi" : "official announcement"}</a></>}</span>}
 
 <style>
   a { color: var(--tautan, var(--acc2)); }
@@ -42,5 +39,4 @@ const tgl = (iso) => new Date(iso).toLocaleDateString(id ? "id-ID" : "en-GB", { 
   .ib-gal img { display: block; box-sizing: border-box; width: 100%; height: auto; border: 1px solid var(--line3); background: var(--surface); }
   .ib-gal a:hover img { border-color: var(--acc); }
   .ib-gal figcaption { margin-top: 5px; font-size: 13px; line-height: 1.5; text-align: center; color: var(--muted); }
-  .ib-ubah { display: block; margin-top: 4px; font-size: 13px; color: var(--faint); }
 </style>

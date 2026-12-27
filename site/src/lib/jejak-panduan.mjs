@@ -1,0 +1,96 @@
+// TANGGAL PER BAGIAN PANDUAN (27 Des 2026): tanggal di kepala halaman berlaku untuk seluruh halaman, padahal satu
+// editan biasanya cuma menyentuh beberapa bagian. Di sini tiap baris, tabel, dan tips dikenali dari isinya: yang
+// berubah atau baru mendapat jam `diperbarui` catatannya, yang tak disentuh tetap memakai tanggal lamanya.
+//
+// Tak ada yang perlu ditulis tangan. Jejaknya tersimpan di worker/data/jejak-panduan.json (worker/jejak-panduan.mjs,
+// update-codes.yml tiap jam); editan yang belum sempat tercatat dihitung waktu situs dibangun, jadi tanggalnya langsung benar.
+//   - Isi halaman waktu pertama kali tayang tak bertanggal: itu tulisan asli.
+//   - Mengubah tanda baca atau huruf besar saja tidak dihitung editan.
+//   - Merapikan kata tanpa menaikkan `diperbarui` juga tidak: tanggal bagiannya tetap.
+import { createHash } from "node:crypto";
+import { existsSync, readFileSync } from "node:fs";
+import { resolve } from "node:path";
+
+const daftar = (x) => [x ?? []].flat();
+const sidik = (s) => createHash("sha256").update(s).digest("hex").slice(0, 8);
+const nama = (b) => b.nama?.en ?? b.nama;
+// Yang dibandingkan cuma huruf dan angkanya. Titik dan koma di dalam angka tetap ikut (1.5 bukan 15).
+const polos = (x) => JSON.stringify(x, (k, v) => (typeof v === "string" ? v.toLowerCase().replace(/(?<!\d)[.,]|[.,](?!\d)|[^\p{L}\p{N}.,]+/gu, " ").replace(/ +/g, " ").trim() : v));
+
+/** Semua bagian satu catatan yang punya tanggal sendiri: [{ kunci, isi }]. `kunci` unik dalam satu game. Murni. */
+export function bagianCatatan(c) {
+  const out = [], pakai = new Map();
+  const tambah = (kunci, isi) => { const n = (pakai.get(kunci) ?? 0) + 1; pakai.set(kunci, n); out.push({ kunci: n > 1 ? `${kunci}|${n}` : kunci, isi }); };
+  for (const a of daftar(c?.angka)) {
+    tambah(`ket|${a.judul.en}`, a.ket);
+    for (const { nama: _, kelas: __, ...b } of daftar(a.baris).map((b) => ({ ...b }))) tambah(`baris|${a.judul.en}|${nama({ nama: _ })}`, b);
+  }
+  for (const l of daftar(c?.lain)) tambah(`lain|${l.en[0]}`, [l.id, l.en]);
+  for (const t of [...daftar(c?.tabel), ...daftar(c?.event?.jadwal), ...daftar(c?.karakter?.tabel)]) tambah(`tabel|${t.judul.en}`, [t.ket, t.kolom, t.data]);
+  if (c?.tier) tambah(`tier|${c.tier.judul.en}`, [c.tier.ket, c.tier.daftar, c.tier.bawah]);
+  if (c?.panduan) tambah("panduan", [c.panduan.ket, c.panduan.daftar]);
+  return out;
+}
+
+/**
+ * Jejak baru satu game. Murni.
+ * @param {{ d: string, b: Record<string, string[]> }|null} lama  tiap bagian: [sidik isi] atau [sidik isi, ISO, "baru"|"ubah"]
+ * @returns jejak dengan bentuk yang sama
+ */
+export function jejakBaru(lama, c, waktu = c.diperbarui) {
+  const kini = bagianCatatan(c).map((x) => [sidik(x.kunci), sidik(polos(x.isi))]);
+  const b = {}, dicatat = !lama || Date.parse(waktu) > Date.parse(lama.d); // tanpa `diperbarui` baru = cuma dirapikan
+  const ada = new Set(kini.map(([k]) => k)), pindah = new Map(Object.entries(lama?.b ?? {}).filter(([k]) => !ada.has(k)).map(([, v]) => [v[0], v]));
+  for (const [k, s] of kini) {
+    const l = lama?.b[k] ?? pindah.get(s); // judulnya saja yang diganti: bagiannya tetap sama
+    if (!lama) b[k] = [s];
+    else if (l && (l[0] === s || !dicatat)) b[k] = [s, ...l.slice(1)];
+    else b[k] = dicatat ? [s, waktu, l ? "ubah" : "baru"] : [s];
+  }
+  return { d: dicatat ? waktu : lama.d, b };
+}
+
+let simpanan;
+export function semuaJejak() {
+  if (simpanan) return simpanan;
+  const cwd = process.cwd(), f = [process.env.KODEGG_JEJAK, resolve(cwd, "../worker/data/jejak-panduan.json"), resolve(cwd, "worker/data/jejak-panduan.json"), resolve(cwd, "data/jejak-panduan.json")].find((x) => x && existsSync(x));
+  try { simpanan = f ? JSON.parse(readFileSync(f, "utf8")).game : {}; } catch { simpanan = {}; }
+  return simpanan;
+}
+
+/**
+ * Tanggal tiap bagian untuk ditampilkan. Murni.
+ * @param {object} c  catatan tulisan tangan (tanpa perubahan bot: itu membawa tanggalnya sendiri, `ubah`)
+ * @returns {{ bagian(a): Cap|null, baris(a, b): Cap|null, lain(l): Cap|null, tabel(t): Cap|null, tier(): Cap|null, panduan(): Cap|null, ada: boolean }}  Cap = { waktu, baru }
+ */
+export function tanggalBagian(jejak, c) {
+  const j = jejak && c ? jejakBaru(jejak, c) : null;
+  const cap = (kunci) => { const v = j?.b[sidik(kunci)]; return v?.[1] ? { waktu: v[1], baru: v[2] === "baru" } : null; };
+  const barisnya = (a) => daftar(a.baris).filter((b) => !b.ubah?.waktu).map((b) => cap(`baris|${a.judul.en}|${nama(b)}`));
+  // Bagian yang seluruhnya lahir sesudah halamannya terbit: satu tanggal di bawah judulnya. Tanggal di barisnya cuma untuk
+  // yang ditambah atau diubah sesudah itu.
+  const lahir = (a) => {
+    const isi = barisnya(a), n = {};
+    if (!isi.length || isi.some((x) => !x)) return null; // ada baris dari tulisan asli
+    for (const x of isi) if (x.baru) n[x.waktu] = (n[x.waktu] ?? 0) + 1;
+    const [waktu, jumlah] = Object.entries(n).sort((x, y) => y[1] - x[1])[0] ?? [];
+    return jumlah * 2 >= isi.length ? { waktu, baru: true } : null;
+  };
+  return {
+    bagian(a) {
+      const k = cap(`ket|${a.judul.en}`);
+      // Pengantarnya saja yang berubah. Kalau barisnya berubah di editan yang sama, tanggal di barisnya sudah cukup.
+      return lahir(a) ?? (k && !barisnya(a).some((x) => x && x.waktu >= k.waktu) ? k : null);
+    },
+    baris(a, b) {
+      const l = b.ubah?.waktu ? { waktu: b.ubah.waktu, baru: false, sumber: b.ubah } : null, x = cap(`baris|${a.judul.en}|${nama(b)}`), k = x && x.waktu <= (lahir(a)?.waktu ?? "") ? null : x;
+      return l && k ? (k.waktu > l.waktu ? k : l) : l ?? k;
+    },
+    lain: (l) => (l.ubah?.waktu ? { waktu: l.ubah.waktu, baru: false, sumber: l.ubah } : cap(`lain|${l.en[0]}`)),
+    tabel: (t) => cap(`tabel|${t.judul.en}`),
+    tier: () => (c?.tier ? cap(`tier|${c.tier.judul.en}`) : null),
+    panduan: () => cap("panduan"),
+    /** Ada bagian yang berubah sesudah halamannya terbit? */
+    ada: Object.values(j?.b ?? {}).some((v) => v[1]),
+  };
+}

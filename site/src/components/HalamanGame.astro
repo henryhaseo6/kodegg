@@ -12,12 +12,13 @@ import GameTutup from "./GameTutup.astro";
 import HeroGame from "./HeroGame.astro";
 import IsiBaris from "./IsiBaris.astro";
 import KartuKelas from "./KartuKelas.astro";
+import TanggalBagian from "./TanggalBagian.astro";
 import TabelAngka from "./TabelAngka.astro";
 import TabGame from "./TabGame.astro";
 import VideoResmi from "./VideoResmi.astro";
 import "../styles/gamepage.css";
 import { isiPanduan as daftarIsi, jangkar, jangkarKelas, kelasGame, kelasPaths, kelompokEvent, menurutSoal, riwayatGame, subGame, subPaths, tandaUpdate } from "../lib/halaman-game.mjs";
-import { catatanGame } from "../lib/catatan.mjs";
+import { catatanGame, tanggalGame } from "../lib/catatan.mjs";
 import { bannerUpdate } from "../lib/banner-event.mjs";
 import BolehSalin from "./BolehSalin.astro";
 import { loadPanduan, panduanLain } from "../lib/daftar-panduan.mjs";
@@ -34,7 +35,7 @@ interface Props {
 }
 const { lang, sub, game, kode } = Astro.props;
 const id = lang === "id";
-const c = catatanGame(game.id);
+const c = catatanGame(game.id), cap = tanggalGame(game.id);
 const riwayat = (await riwayatGame(game.id)).map((u) => ({ ...u, banner: u.besar ? bannerUpdate(game.id, u.waktu) : null }));
 const paths = subPaths(game.dasar, sub);
 const kodePath = `/${lang}/${game.dasar}/`;
@@ -60,6 +61,8 @@ const isiPanduan = [
 
 // Terakhir diperbarui: tulisan tangan, atau perubahan dari pengumuman developer (lib/panduan-ubah.mjs).
 const ubah = [sub === "update" ? riwayat[0].waktu : null, c.diperbarui, c.diperbaruiBot].filter(Boolean).sort((a, b) => Date.parse(a) - Date.parse(b)).at(-1);
+// Harinya memakai jam yang sama dengan tanggal per bagian (TanggalBagian.astro).
+const tglUbah = (o) => new Date(ubah).toLocaleDateString(id ? "id-ID" : "en-GB", { timeZone: id ? "Asia/Jakarta" : "UTC", ...o });
 
 // Update memakai gambar update terbarunya, jadi di riwayat gambar itu tak diulang (tautan event-nya pindah ke baris tautan).
 const semuaPanduan = await loadPanduan(), lain = sub === "panduan" ? panduanLain(semuaPanduan, game.id) : [];
@@ -75,7 +78,7 @@ const title = sub === "update"
 const desc = judulPas(sub === "update"
   ? id ? [`Update terakhir ${N} adalah ${baru}, ${tglPanjang(terakhir.waktu)}. Lihat isi, kode, dan jadwal dari ${riwayat.length} update yang tercatat.`, `Isi, kode, dan jadwal dari ${riwayat.length} update ${N}. Yang terbaru: ${baru}.`, `Isi, kode, dan jadwal dari ${riwayat.length} update ${N}.`]
     : [`The latest ${N} update is ${baru}, ${tglPanjang(terakhir.waktu)}. See what changed, the codes and the schedule across ${riwayat.length} updates.`, `What changed, the codes and the schedule across ${riwayat.length} ${N} updates. Latest: ${baru}.`, `What changed, the codes and the schedule across ${riwayat.length} ${N} updates.`]
-  : [`${awal} ${id ? "Diperbarui" : "Updated"} ${tglPanjang(ubah)}.`, awal], 160);
+  : [`${awal} ${id ? "Diperbarui" : "Updated"} ${tglUbah({ day: "numeric", month: "long", year: "numeric" })}.`, awal], 160);
 
 
 const jsonLd = [
@@ -96,7 +99,7 @@ const JENIS = { update: "UPDATE", jadwal: id ? "JADWAL" : "SCHEDULE", event: "EV
       {game.ikon && <img class="gp-cover" src={game.ikon} alt="" width="60" height="60" />}
       <div class="gp-ttl">
         <h1>{h1}</h1>
-        <KotakAngka jenis={game.roblox ? "roblox" : "mobile"} isi={[{ n: tgl(ubah), waktu: ubah, label: id ? "diperbarui" : "updated", ikon: "waktu", teks: true }]} />
+        <KotakAngka jenis={game.roblox ? "roblox" : "mobile"} isi={[{ n: tglUbah({ day: "numeric", month: "short", year: "numeric" }), waktu: ubah, label: id ? "diperbarui" : "updated", ikon: "waktu", teks: true }]} />
       </div>
     </section>
     <TabGame lang={lang} dasar={game.dasar} aktif={sub} kode={game.jumlahKode ?? kode.length} update={riwayat.length} sub={subGame(game.id)} />
@@ -106,6 +109,7 @@ const JENIS = { update: "UPDATE", jadwal: id ? "JADWAL" : "SCHEDULE", event: "EV
       <div class="gp-main">
         <div class="hg-isi">
           <p class="hg-awal">{awal}</p>
+          {["panduan", "event", "karakter"].includes(sub) && cap.ada && <p class="hg-sumber">{id ? "Bagian yang ditambah atau diubah sesudah halaman ini terbit punya tanggalnya sendiri." : "Parts added or changed after this page went up have their own date."}</p>}
 
           {sub === "hero" && <HeroGame lang={lang} hero={c.hero} angka={menurutSoal(c.angka, "hero")} milik={c.gambarMilik} />}
 
@@ -115,15 +119,16 @@ const JENIS = { update: "UPDATE", jadwal: id ? "JADWAL" : "SCHEDULE", event: "EV
                 <a href={`#${jangkar(c.event.jadwal.judul.en)}`}>{c.event.jadwal.judul[lang]}</a>
                 {kelompokEvent(c).map((k) => <><span>{k.judul[lang]}</span>{k.bagian.map((a) => <a href={`#${jangkar(a.judul.en)}`}>{a.pendek?.[lang] ?? a.judul[lang]}</a>)}</>)}
               </nav>
-              <section id={jangkar(c.event.jadwal.judul.en)}><h2>{c.event.jadwal.judul[lang]}</h2><p>{c.event.jadwal.ket[lang]}</p><TabelAngka lang={lang} tabel={c.event.jadwal} /></section>
+              <section id={jangkar(c.event.jadwal.judul.en)}><h2>{c.event.jadwal.judul[lang]}</h2><TanggalBagian lang={lang} cap={cap.tabel(c.event.jadwal)} /><p>{c.event.jadwal.ket[lang]}</p><TabelAngka lang={lang} tabel={c.event.jadwal} /></section>
               {kelompokEvent(c).map((k) => (
                 <section>
                   <h2 class="hg-kel">{k.judul[lang]}</h2>
                   {k.bagian.map((a) => (
                     <section class="hg-ev" id={jangkar(a.judul.en)}>
                       <h3>{a.judul[lang]}</h3>
+                      <TanggalBagian lang={lang} cap={cap.bagian(a)} />
                       <p>{a.ket[lang]}</p>
-                      <table><tbody>{a.baris.map((b) => <tr><th scope="row">{b.nama[lang] ?? b.nama}</th><td>{b[lang]}</td></tr>)}</tbody></table>
+                      <table><tbody>{a.baris.map((b) => <tr><th scope="row">{b.nama[lang] ?? b.nama}<TanggalBagian lang={lang} cap={cap.baris(a, b)} /></th><td>{b[lang]}</td></tr>)}</tbody></table>
                       {[a.tabel ?? []].flat().map((x) => <><h4>{x.judul[lang]}</h4>{x.ket && <p>{x.ket[lang]}</p>}<TabelAngka lang={lang} tabel={x} /></>)}
                     </section>
                   ))}
@@ -140,7 +145,7 @@ const JENIS = { update: "UPDATE", jadwal: id ? "JADWAL" : "SCHEDULE", event: "EV
                 {c.karakter.tabel.map((x) => <a href={`#${jangkar(x.judul.en)}`}>{x.judul[lang]}</a>)}
               </nav>
               {c.karakter.tabel.map((x) => (
-                <section id={jangkar(x.judul.en)}><h2>{x.judul[lang]}</h2><p>{x.ket[lang]}</p><TabelAngka lang={lang} tabel={x} /></section>
+                <section id={jangkar(x.judul.en)}><h2>{x.judul[lang]}</h2><TanggalBagian lang={lang} cap={cap.tabel(x)} /><p>{x.ket[lang]}</p><TabelAngka lang={lang} tabel={x} /></section>
               ))}
               <p class="hg-sumber">{c.karakter.sumber[lang][0]}{" "}<a href={c.karakter.sumber.url} target="_blank" rel="noopener nofollow">{c.karakter.sumber[lang][1]}</a>.{c.gambarMilik && (id ? ` Potret karakternya milik ${c.gambarMilik}.` : ` The character portraits belong to ${c.gambarMilik}.`)}</p>
               <CopyScript />
@@ -223,6 +228,7 @@ const JENIS = { update: "UPDATE", jadwal: id ? "JADWAL" : "SCHEDULE", event: "EV
               {c.tier && (
                 <section id={jangkar(c.tier.judul.en)}>
                   <h2>{c.tier.judul[lang]}</h2>
+                  <TanggalBagian lang={lang} cap={cap.tier()} />
                   <p>{c.tier.ket[lang]}{c.tier.tautan && <>{" "}<a href={c.tier.tautan.url} target="_blank" rel="noopener nofollow">{c.tier.tautan[lang]}</a>.</>}</p>
                   <div class="hg-tier">
                     {c.tier.daftar.map((d) => (
@@ -238,23 +244,25 @@ const JENIS = { update: "UPDATE", jadwal: id ? "JADWAL" : "SCHEDULE", event: "EV
                 </section>
               )}
               {(c.tabel ?? []).map((x) => (
-                <section id={jangkar(x.judul.en)}><h2>{x.judul[lang]}</h2><p>{x.ket[lang]}</p><TabelAngka lang={lang} tabel={x} /></section>
+                <section id={jangkar(x.judul.en)}><h2>{x.judul[lang]}</h2><TanggalBagian lang={lang} cap={cap.tabel(x)} /><p>{x.ket[lang]}</p><TabelAngka lang={lang} tabel={x} /></section>
               ))}
               {angka.map((a) => (
                 <section id={jangkar(a.judul.en)}>
                   <h2>{a.judul[lang]}</h2>
+                  <TanggalBagian lang={lang} cap={cap.bagian(a)} />
                   <p>{a.ket[lang]}{a.tautan && <>{" "}<a href={a.tautan.url[lang]} target="_blank" rel="noopener nofollow">{a.tautan[lang]}</a>.</>}</p>
-                  <table><tbody>{a.baris.map((b) => <tr><th scope="row">{b.kelas ? <a href={kelasPaths(game.dasar, b.kelas)[lang]}>{b.nama[lang] ?? b.nama}</a> : b.nama[lang] ?? b.nama}</th><td>
+                  <table><tbody>{a.baris.map((b) => <tr><th scope="row">{b.kelas ? <a href={kelasPaths(game.dasar, b.kelas)[lang]}>{b.nama[lang] ?? b.nama}</a> : b.nama[lang] ?? b.nama}<TanggalBagian lang={lang} cap={cap.baris(a, b)} /></th><td>
                     <IsiBaris lang={lang} b={b} />
                   </td></tr>)}</tbody></table>
                 </section>
               ))}
               {kiat.map((x) => (
-                <section id={jangkar(x.en[0])}><h2>{x[lang][0]}</h2><p>{x[lang][1]}</p></section>
+                <section id={jangkar(x.en[0])}><h2>{x[lang][0]}</h2><TanggalBagian lang={lang} cap={cap.lain(x)} /><p>{x[lang][1]}</p></section>
               ))}
               {c.panduan && (
                 <section id="player-guides">
                   <h2>{c.panduan.judul?.[lang] ?? (id ? "Panduan dari pemain" : "Guides by players")}</h2>
+                  <TanggalBagian lang={lang} cap={cap.panduan()} />
                   <p>{c.panduan.ket[lang]}</p>
                   <table><tbody>
                     {c.panduan.daftar.map((p) => (

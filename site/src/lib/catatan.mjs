@@ -76,6 +76,7 @@ import hsr from "../catatan/hsr.mjs";
 import myAvatar from "../catatan/my-avatar.mjs";
 import nikke from "../catatan/nikke.mjs";
 import kingshot from "../catatan/kingshot.mjs";
+import { semuaJejak, tanggalBagian } from "./jejak-panduan.mjs";
 import { semuaUbah, terapkanUbah } from "./panduan-ubah.mjs";
 
 const CATATAN = { kingshot, "my-avatar": myAvatar, petsim99: petSimulator99, "the-phone": thePhone, "mechanic-legends-wffi": mechanicLegends, "1-power-fruit-evolution": powerFruit, "100-days-at-sea": seratusHari, "a-dusty-trip": aDustyTrip, adoptme: adoptMe, "anime-crusaders": animeCrusaders, "anime-pixel-legends": animePixelLegends, "ascendia-online": ascendia, "attack-on-titan-revolution": attackOnTitan, "blade-odyssey": bladeOdyssey,
@@ -87,6 +88,14 @@ export const catatanGame = (id) => {
   if (!jadi.has(id)) jadi.set(id, terapkanUbah(CATATAN[id], semuaUbah()[id]));
   return jadi.get(id);
 };
+/** Tulisan tangannya saja, tanpa perubahan bot: untuk mencatat tanggal tiap bagian (lib/jejak-panduan.mjs). */
+const cap = new Map();
+/** Tanggal tiap bagian panduan satu game, untuk ditampilkan. */
+export const tanggalGame = (id) => {
+  if (!cap.has(id)) cap.set(id, tanggalBagian(semuaJejak()[id], CATATAN[id]));
+  return cap.get(id);
+};
+export const catatanTulis = () => Object.entries(CATATAN);
 export const semuaCatatan = () => Object.keys(CATATAN).map((id) => [id, catatanGame(id)]);
 
 const BARU_MS = 30 * 864e5;
