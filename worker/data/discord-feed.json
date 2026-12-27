@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T13:01:35.115Z",
+ "updatedAt": "2026-12-27T14:01:22.043Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -22,8 +22,8 @@
   "1586003492919709857"
  ],
  "lastIds": {
-  "1582806347139907654": "1586599972332380224",
-  "1582830229150499087": "1586566809539186689",
+  "1582806347139907654": "1586739648674275534",
+  "1582830229150499087": "1586737147606470742",
   "1583047144301006979": "1586707018629124140",
   "1583056298260439101": "1586611602621333596",
   "1583072703068373043": "1586579414710354013",
@@ -42,42 +42,6 @@
   "1586003492919709857": "1586626966075867340"
  },
  "pesan": [
-  {
-   "id": "1584933463205617705",
-   "waktu": "2026-12-22T13:29:10.596Z",
-   "game": "ascendia-online",
-   "platform": "roblox",
-   "server": "Ascendia Online",
-   "url": "https://discord.com/channels/1571014994550849537/1571795957987934249/1584925772227809373",
-   "channelAsal": "Ascendia Online #announcements",
-   "kode": [
-    {
-     "code": "ANUBISFIX",
-     "reward": "5 race spins + 5 lineage spins + 1 blessing spin",
-     "endsAt": null
-    }
-   ],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "ANUBISFIX - 5 race spins, 5 lineage spins, 1 blessing spin",
-   "ai": true
-  },
-  {
-   "id": "1584933584840556690",
-   "waktu": "2026-12-22T13:29:12.087Z",
-   "game": "ascendia-online",
-   "platform": "roblox",
-   "server": "Ascendia Online",
-   "url": "https://discord.com/channels/1571014994550849537/1571795957987934249/1584925778481512459",
-   "channelAsal": "Ascendia Online #announcements",
-   "kode": [],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "lasts a week",
-   "ai": true
-  },
   {
    "id": "1584934351613988935",
    "waktu": "2026-12-22T12:55:01.377Z",
@@ -16601,6 +16565,33 @@
    "kode": [],
    "kandidat": [],
    "cuplikan": "@here Kingshot just posted a photo here: https://www.facebook.com/photo.php?fbid=122273634170333444&set=a.122128992728333444&type=3 ! 🦌 The sleigh’s still making the rounds, but Winter of Plenty is winding down! 🛷 🔔 How’s the event g Kingshot just posted a photo on Facebook! P"
+  },
+  {
+   "id": "1586737147606470742",
+   "waktu": "2026-12-27T13:26:56.140000+00:00",
+   "game": "hsr",
+   "platform": "mobile",
+   "server": "Honkai: Star Rail Official",
+   "url": "https://discord.com/channels/884849473329692723/894451265323552808/1586685976070066257",
+   "channelAsal": "Honkai: Star Rail Official #twitter-feed",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "https://vxtwitter.com/honkaistarrail/status/2137126341480759437 ✨ #BeforeTheNextStop Event With Rewards ✨ 🌟 Let's Have A Vacation Here! Firefly's Dream Getaway Is... What are your vacation plans? 🎁 Let's pack up all our fond memories and hopes before setting off for our next st"
+  },
+  {
+   "id": "1586739648674275534",
+   "waktu": "2026-12-27T13:36:34.540Z",
+   "game": "roll-for-cars",
+   "platform": "roblox",
+   "server": "Roll for Cars",
+   "url": "https://discord.com/channels/1561382357146144938/1579176385665179851/1586739573592039555",
+   "channelAsal": "Roll for Cars #sub-announcements",
+   "kode": [],
+   "kanal": "1582806347139907654",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "Interested in the community run Drag event later today? Read the rules and sign up here: https://discord.com/channels/1561382357146144938/1586079193538633951 There are still 10 positions left before it's full! 🏁",
+   "ai": true
   }
  ]
 }

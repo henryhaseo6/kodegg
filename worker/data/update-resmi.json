@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T13:41:48.422Z",
+ "updatedAt": "2026-12-27T14:06:49.653Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -3785,6 +3785,22 @@
     "isi": {
      "id": "Rework lengkap DCYF akan datang dengan rework untuk banyak counter, termasuk Jotaro, Base, Chainsaw, dan Chop, serta map baru, Chainsaw 2 Counter baru, transformasi Beast Mode baru, dan quest.",
      "en": "The complete DCYF rework will include reworks for many counters, including Jotaro, Base, Chainsaw, and Chop, plus a new map, a new Chainsaw 2 Counter, a new Beast Mode transformation, and quests."
+    }
+   }
+  ],
+  "dungeon-rng": [
+   {
+    "id": "1586745587615906877",
+    "waktu": "2026-12-27T14:00:28.395Z",
+    "url": "https://www.roblox.com/events/4792787827184239243",
+    "jenis": "update",
+    "judul": {
+     "id": "Raid Boss The Six-Faced Emperor hadir",
+     "en": "Raid Boss The Six-Faced Emperor has arrived"
+    },
+    "isi": {
+     "id": "Lemparan dadu di kepalanya menentukan aksinya, dengan DOUBLE damage saat Shocked dan TRIPLE damage saat Asleep. Lawan bersama seluruh server; bisa bergabung dari floor mana pun.",
+     "en": "The roll on his die head decides his next move, with DOUBLE damage when Shocked and TRIPLE damage when Asleep. Team up with your whole server and join from any floor."
     }
    }
   ],
@@ -11992,8 +12008,6 @@
  },
  "kodeNyasar": [],
  "dibaca": {
-  "1583479085340958902": "4d92efb5aef5",
-  "1583479721704947804": "dbc12a35332e",
   "1583520735870189671": "5a4693cf69b1",
   "1583550718890082469": "8fff53d103e2",
   "1583550745142104096": "e2b73fbaee89",
@@ -12055,7 +12069,6 @@
   "1583831510996941053": "760d76aa3539",
   "1583559577339831738": "e56be11c7e28",
   "1583838850836242409": "71b8e19f4c13",
-  "1583476633821455961": "f8d22a33af48",
   "1583845223564934944": "7f8929916c89",
   "1583861675991139303": "edd837b0b804",
   "1583619873177638232": "c6b5d04de1e7",
@@ -12067,7 +12080,6 @@
   "1583876709001213065": "4d7827002ab5",
   "1583876564582476816": "55cb6f44202a",
   "1583876713262985075": "b8271bb16bb1",
-  "1583483977728209837": "5aacaf95e2ff",
   "1583846599896299405": "7af2e48bf2ef",
   "1583876583104589466": "f8979a34d433",
   "1583876639212236664": "b17ee5430358",
@@ -12420,7 +12432,6 @@
   "1584601506089506178": "f1e09da4c518",
   "1584602048756981862": "f6a2d74e47e0",
   "1583620008285133746": "b10f08aa6fcd",
-  "1583484013359138724": "32c093d31e7a",
   "1584616682034143055": "1a9d0f8517a4",
   "1584617384763727905": "5fb57624fab3",
   "1584617558810566791": "3f5c4696f5fb",
@@ -13666,7 +13677,8 @@
   "1586722808791048326": "00bcf4f84085",
   "1586723052543291410": "63c1193c5696",
   "1586737147606470742": "f78f17cbeefc",
-  "1586739648674275534": "371b58e22589"
+  "1586739648674275534": "371b58e22589",
+  "1586745587615906877": "a40717783e81"
  },
  "ditahan": []
 }
