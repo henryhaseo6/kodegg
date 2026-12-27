@@ -23,7 +23,7 @@ export default {
   },
   gambarMilik: "Kizuna High",
   gambarAsal: t("dari halaman resminya di Roblox dan trailer resmi di Discord-nya", "comes from its official Roblox page and the official trailers on its Discord"),
-  diperbarui: "2026-12-22T08:40:00Z",
+  diperbarui: "2026-12-27T03:23:00Z",
   ringkas: t(
     "Kizuna adalah game sekolah Jepang di Roblox dari grup Kizuna High. Kamu masuk kelas, bekerja, ikut klub, lalu berkelahi sepulang sekolah, di server sampai 50 pemain. Penampilan dan fighting style didapat lewat reroll, dan itulah hadiah hampir semua kodenya. Rilis 14 November 2026, gamenya sudah dikunjungi lebih dari 4,9 juta kali.",
     "Kizuna is a Japanese high school game on Roblox by the group Kizuna High. You go to class, get a job, join a club and fight after school, in servers of up to 50 players. Looks and fighting styles come from rerolls, which is what almost every code gives. Released on 14 November 2026, it has already passed 4.9 million visits.",
@@ -41,8 +41,7 @@ export default {
     },
   ],
   ejaan: [
-    { kode: "MERRYCHRISTMAS", id: "semua huruf besar, tanpa spasi", en: "all capitals, no spaces" },
-    { kode: "RIPMYWIFI", id: "RIP, MY, lalu WIFI, tanpa spasi", en: "RIP, MY, then WIFI, no spaces" },
+    { kode: "LATECHRISTMAS", id: "LATE lalu CHRISTMAS, huruf besar semua, tanpa spasi", en: "LATE then CHRISTMAS, all capitals, no spaces" },
   ],
   ditolak: t(
     "Tulis dengan huruf besar persis seperti di sini, dan ingat tiap kode hanya sekali per akun. CONTENTCREATOR juga ada di daftar resminya, tapi khusus content creator, jadi akan ditolak untuk pemain biasa.",
