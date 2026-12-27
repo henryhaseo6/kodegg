@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T17:07:08.442Z",
+ "updatedAt": "2026-12-27T17:12:02.840Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -6322,6 +6322,22 @@
     }
    }
   ],
+  "mlbb": [
+   {
+    "id": "1586793454044713043",
+    "waktu": "2026-12-27T16:00:11.342Z",
+    "url": "https://discord.com/channels/342452785658331137/499431303482179584/1586775715079004255",
+    "jenis": "update",
+    "judul": {
+     "id": "Skin eksklusif M8 Freya",
+     "en": "Freya M8 exclusive skins"
+    },
+    "isi": {
+     "id": "Freya \"Blaze of Dawn\" dan \"Ardent Blaze\", skin eksklusif M8, tersedia di M8 Pass mulai 1 Januari.",
+     "en": "Freya \"Blaze of Dawn\" and \"Ardent Blaze\", the M8 exclusive skins, will be available in the M8 Pass from 1 January."
+    }
+   }
+  ],
   "monster-forest": [
    {
     "id": "1585595415125089744",
@@ -8991,6 +9007,20 @@
   ],
   "shinobi-origins": [
    {
+    "id": "1586793390358536312",
+    "waktu": "2026-12-27T16:31:23.695Z",
+    "url": "https://discord.com/channels/1572328438461890660/1572407869205385388/1586783568296808459",
+    "jenis": "jadwal",
+    "judul": {
+     "id": "New Year Update ditunda",
+     "en": "New Year Update postponed"
+    },
+    "isi": {
+     "id": "New Year Update ditunda dari jadwal sebelumnya. Developer menyebut ingin membawa lebih banyak konten, Bloodline, dan fitur.",
+     "en": "The New Year Update has been postponed from its earlier schedule. The developer says it will bring more content, Bloodlines, and features."
+    }
+   },
+   {
     "id": "1585928958577352776",
     "waktu": "2026-12-25T07:40:47.362Z",
     "url": "https://discord.com/channels/1572328438461890660/1572434300400304138/1585925261306757212",
@@ -9995,6 +10025,20 @@
    }
   ],
   "supes": [
+   {
+    "id": "1586793273807216671",
+    "waktu": "2026-12-27T16:45:25.012Z",
+    "url": "https://discord.com/channels/1571873730735382548/1574085233471398028/1586787097036066949",
+    "jenis": "update",
+    "judul": {
+     "id": "Howitzer di Bombsight diperbaiki",
+     "en": "Howitzer fix on Bombsight"
+    },
+    "isi": {
+     "id": "Howitzer yang kadang tidak berfungsi di bombisight sudah diperbaiki.",
+     "en": "The howitzer sometimes not working on bombisight has been fixed."
+    }
+   },
    {
     "id": "1586638008801689772",
     "waktu": "2026-12-27T06:49:55.650Z",
@@ -11396,7 +11440,7 @@
    {
     "id": "1586783347450250080",
     "waktu": "2026-12-27T16:30:31.041Z",
-    "url": "https://www.roblox.com/events/6930759726122795587",
+    "url": "https://discord.com/channels/1328110081136398427/1328110082226913470/1586783259210162320",
     "jenis": "update",
     "sampai": "2027-01-01",
     "judul": {
@@ -11404,21 +11448,23 @@
      "en": "NEW EVO: IKASAMA"
     },
     "isi": {
-     "id": "NEW EVO: IKASAMA sudah tersedia sampai 1 Januari, dan HAKKA serta YOGAN kembali selama 24 jam.",
-     "en": "NEW EVO: IKASAMA is available until 1 January, and HAKKA and YOGAN are back for 24 hours."
+     "id": "IKASAMA, style EVO baru, tersedia sampai 1 Januari 2027 pukul 16:30 UTC, dan HAKKA serta YOGAN kembali selama 24 jam.",
+     "en": "IKASAMA, a new EVO style, is available until 1 January 2027 16:30 UTC, and HAKKA and YOGAN are back for 24 hours."
     },
     "rincian": {
      "id": [
-      "NEW EVO: IKASAMA: bisa didapat sebelum 1 Januari",
-      "HAKKA dan YOGAN: kembali hanya selama 24 jam",
-      "Present: ada present baru dengan lucky spin gratis",
-      "2x Luck: masih berlangsung sampai New Year's Eve"
+      "IKASAMA: style EVO baru, tersedia sampai 1 Januari 2027 pukul 16:30 UTC",
+      "HAKKA dan YOGAN: kembali hanya selama 24 jam, ambil sebelum 28 Desember 2026 pukul 16:30 UTC",
+      "Xmas Present: 5 Lucky Style Spins gratis",
+      "Quest: bermain 80 menit (AFK termasuk) untuk 10 Lucky Style Spins",
+      "LUCKY SPIN HANDOUT: masih berlangsung"
      ],
      "en": [
-      "NEW EVO: IKASAMA: can be obtained before 1 January",
-      "HAKKA and YOGAN: back for 24 hours only",
-      "Present: another present with free lucky spins is live",
-      "2x Luck: still on until New Year's Eve"
+      "IKASAMA: a new EVO style, available until 1 January 2027 16:30 UTC",
+      "HAKKA and YOGAN: back for 24 hours only, get them before 28 December 2026 16:30 UTC",
+      "Xmas Present: 5 free Lucky Style Spins",
+      "Quest: play for 80 mins (AFK included) for 10 Lucky Style Spins",
+      "LUCKY SPIN HANDOUT: still on"
      ]
     },
     "besar": true
@@ -13871,7 +13917,18 @@
   "1586774338634260602": "d303d6817fe1",
   "1586778409592606304": "07b4256acdef",
   "1586735419885081097": "82b138bd5419",
-  "1586783347450250080": "e834d0f61c25"
+  "1586783347450250080": "e834d0f61c25",
+  "1586793454044713043": "14e49449b3c8",
+  "1586793273807216671": "b98d8c90b001",
+  "1586793390358536312": "540584607635",
+  "1586792982215004392": "6662fa552567",
+  "1586793203229794429": "7e0a20b0d189",
+  "1586793029706977322": "82238629fffb",
+  "1586793059641856148": "e9295316f12b",
+  "1586793148598718676": "3800a4feb71a",
+  "1586793085067595857": "3ce646d3743d",
+  "1586793349627650280": "61b367387492",
+  "1584954834916737229": "bf6fae425ab9"
  },
  "ditahan": []
 }
