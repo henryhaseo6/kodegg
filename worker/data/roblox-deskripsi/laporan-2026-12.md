@@ -6859,3 +6859,15 @@ Kode:
 - BARU · **500LIKES** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
 Catatan AI: 'NEXT CODE AT 5,000 LIKES' tidak diambil karena merupakan target like, bukan kode. Hadiah tidak disebutkan dan dikosongkan.
 
+## 2026-12-27 13:06 UTC — API (claude-haiku-5-5)
+Dibaca 1 deskripsi · 3 kode · 0 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+### Run a Sari-Sari Store · 5378 pemain · [deskripsi](https://www.roblox.com/games/104178853788462/)
+Versi 2026-12-27 13:02 UTC · berubah +1/−1 baris
+  + `🎆 NEW YEAR EVENT: Earn the new Lucky Coins, count down to midnight for a huge fireworks show and a New Year gift, fight the Firework Golem,`
+  − `📢 NEW QUALITY OF LIFE UPDATE: Buy a classic radio from the new Radio Vendor and play your own music in your store and house, let your resto`
+Kode:
+- **NEWYEAR** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **29MVISITS** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **1150KMEMBERS** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
