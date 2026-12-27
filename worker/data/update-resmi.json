@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T12:11:52.316Z",
+ "updatedAt": "2026-12-27T12:22:03.422Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -7773,6 +7773,20 @@
   ],
   "project-delta": [
    {
+    "id": "1586718184713625631",
+    "waktu": "2026-12-27T12:09:19.431Z",
+    "url": "https://discord.com/channels/445330765891371040/937339700610474014/1586717615953281055",
+    "jenis": "update",
+    "judul": {
+     "id": "Patch 0.66f",
+     "en": "Patch 0.66f"
+    },
+    "isi": {
+     "id": "Patch 0.66f memperbaiki tombol use/equip yang bisa diklik untuk item di dalam vault dan skinning item di dalam vault.",
+     "en": "Patch 0.66f fixed being able to click use/equip for items inside the vault, and skinning items inside the vault."
+    }
+   },
+   {
     "id": "1586705142177210583",
     "waktu": "2026-12-27T11:16:03.102Z",
     "url": "https://discord.com/channels/445330765891371040/937339700610474014/1586704209577902285",
@@ -9538,6 +9552,44 @@
    }
   ],
   "steal-an-anime-pack": [
+   {
+    "id": "1586718326770499747",
+    "waktu": "2026-12-27T12:11:50.752Z",
+    "url": "https://discord.com/channels/1563463451089571970/1563859607842193428/1586718250639695885",
+    "jenis": "update",
+    "sampai": "2027-01-07",
+    "judul": {
+     "id": "MINI UPDATE (UPDATE 6.5)",
+     "en": "MINI UPDATE (UPDATE 6.5)"
+    },
+    "isi": {
+     "id": "Ada 35 unit baru, Krampus Raid, Craft Machine baru, dan AWAKENINGS untuk unit DIVINITY+. Event Christmas berlangsung sampai 7 Januari.",
+     "en": "This adds 35 new units, the Krampus Raid, a new Craft Machine and AWAKENINGS for DIVINITY+ units. The Christmas event runs until 7 January."
+    },
+    "rincian": {
+     "id": [
+      "Unit: 35 unit baru, termasuk 6 di Krampus Raid dan 5 di Craft Machine lewat BOUNDLESS CRAFT",
+      "Krampus: 3 form [IMPOSSIBLE], temukan 6 bagian tubuhnya untuk memanggilnya",
+      "Shenran: 2 form baru [IMPOSSIBLE], 10% Crimson dan 1% Eclipse saat dipanggil",
+      "Raid KRAMPUS: taruh Christmas gifts di Krampus Key untuk membukanya, kalahkan Nutcracker lalu Krampus raksasa, dan ambil Snow globes setelah tiap wave",
+      "Raid KRAMPUS: Christmas Aura [BOUNDLESS] x500 speed, dan +40% luck (bukan 20%) untuk tiap teman yang ikut",
+      "Christmas: Christmas Grades lewat spin dengan Magic Gems, Christmas Traits dengan Snowflakes, dan XMAS Syringe hanya dari Krampus Raid",
+      "AWAKENINGS: unit DIVINITY+ bisa awaken dengan tampilan baru dan stat naik besar (peluang 5%), dan Awakening Core menambah peluangnya",
+      "Item baru: DNA Modifier menghapus mutasi unit, Size Modifier mengulang size unit, dan Dragon Bolls drop x8 lebih sering"
+     ],
+     "en": [
+      "Units: 35 new units, including 6 in the Krampus Raid and 5 in the Craft Machine through the new BOUNDLESS CRAFT",
+      "Krampus: 3 forms [IMPOSSIBLE], find the 6 parts of his body to summon him",
+      "Shenran: 2 new forms [IMPOSSIBLE], 10% Crimson and 1% Eclipse when you summon him",
+      "KRAMPUS raid: put your Christmas gifts in the Krampus Key to unlock it, beat the Nutcracker then the giant Krampus, and get Snow globes after every wave",
+      "KRAMPUS raid: Christmas Aura [BOUNDLESS] x500 speed, and +40% luck (instead of 20%) for each friend with you",
+      "Christmas: Christmas Grades by spinning with Magic Gems, Christmas Traits with Snowflakes, and the XMAS Syringe from the Krampus Raid only",
+      "AWAKENINGS: DIVINITY+ units can awaken with a new look and a huge stat increase (5% chance), and the Awakening Core improves the odds",
+      "New items: DNA Modifier removes a unit's mutation, Size Modifier rerolls its size, and Dragon Bolls drop x8 more often"
+     ]
+    },
+    "besar": true
+   },
    {
     "id": "1586457391392890884",
     "waktu": "2026-12-26T18:54:26.633Z",
@@ -13595,7 +13647,11 @@
   "1586714740892110992": "5732b8d8ec70",
   "1583455143742913410": "92e3663e11ac",
   "1583453778740074264": "512a6afb3863",
-  "1586716547894870124": "8479f43849c7"
+  "1586716547894870124": "8479f43849c7",
+  "1586718184713625631": "b888760eef95",
+  "1586718326770499747": "47eb8476edd6",
+  "1586718891219099799": "c4d3cbe62c07",
+  "1586719889153065023": "01f49fd6ec24"
  },
  "ditahan": []
 }
