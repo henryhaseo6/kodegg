@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T08:01:33.554Z",
+ "updatedAt": "2026-12-27T08:23:40.745Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -29,10 +29,10 @@
   "1583072703068373043": "1586579414710354013",
   "1583100724567609525": "1584285119391338707",
   "1583708059933614231": "1586417674823536712",
-  "1583710403215630387": "1586611918850887784",
+  "1583710403215630387": "1586660167343153217",
   "1583839939781599292": "1586636845876256868",
   "1584088213268594859": "1586645833766535288",
-  "1584114733475438642": "1586653849391726693",
+  "1584114733475438642": "1586658854375137351",
   "1584467313623699549": "1586294402022641778",
   "1584487925129805874": "1586596512367120387",
   "1584636479571886150": "1586434184677695650",
@@ -42,30 +42,6 @@
   "1586003492919709857": "1586626966075867340"
  },
  "pesan": [
-  {
-   "id": "1584837251547009078",
-   "waktu": "2026-12-22T07:37:25.621000+00:00",
-   "game": "nte",
-   "platform": "mobile",
-   "server": "NTE Global Official",
-   "url": "https://discord.com/channels/1224197061889757204/1224240546734673922/1584832709610442812",
-   "channelAsal": "NTE Global Official #🌍┆social-feed",
-   "kode": [],
-   "kandidat": [],
-   "cuplikan": "@Official Media <https://twitter.com/NTE_GL/status/2135223806151238005> Version 1.6 \"Crimson Vows and Final Bows\" Update Notice Hey Appraisers, NTE will undergo maintenance on Dec 23, 06:00 – 11:00 (UTC+8). Once it's done, the all-new Version 1.6 \"Crimson Vows and Final Bows\" goe"
-  },
-  {
-   "id": "1584837318408273935",
-   "waktu": "2026-12-22T07:37:41.562000+00:00",
-   "game": "nte",
-   "platform": "mobile",
-   "server": "NTE Global Official",
-   "url": "https://discord.com/channels/1224197061889757204/1224240546734673922/1584832710847766580",
-   "channelAsal": "NTE Global Official #🌍┆social-feed",
-   "kode": [],
-   "kandidat": [],
-   "cuplikan": "@Official Media <https://twitter.com/NTE_GL/status/2135238912264319453> New \"Camp &amp; Roam\" Mystery Boxes coming soon! Available: Dec 23 (after update) – Feb 3, 05:59 (UTC+8) Details: Spend Fons or Annulith to open \"Camp &amp; Roam\" Mystery Boxes. The cost goes up with each box"
-  },
   {
    "id": "1584843088189460480",
    "waktu": "2026-12-22T07:55:01.734Z",
@@ -16304,6 +16280,33 @@
    "kandidat": [],
    "cuplikan": "@everyone server reboot in 20 minutes (<t:1798359300:R>)",
    "ai": true
+  },
+  {
+   "id": "1586658854375137351",
+   "waktu": "2026-12-27T08:14:24.173Z",
+   "game": null,
+   "platform": "roblox",
+   "server": "Vikings Community",
+   "url": "https://discord.com/channels/445330765891371040/937339700610474014/1586658496156532797",
+   "channelAsal": null,
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "``` 0.66c **Improvements/Fixes/Optimizations** -- * Boss can now buy equipment, keys, keycards * Added vote kick to gun game * Added gun randomization to gun game * Added metro map to gun game * Fixed taking damage by running into a stasionary vehicle * Attempted to fix UAZ wheel",
+   "dihapus": true
+  },
+  {
+   "id": "1586660167343153217",
+   "waktu": "2026-12-27T08:21:02.615000+00:00",
+   "game": "project-delta",
+   "platform": "roblox",
+   "server": "Vikings Community",
+   "url": "https://discord.com/channels/445330765891371040/937339700610474014/1586658496156532797",
+   "channelAsal": "Vikings Community #📝╎project-delta-updates",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "``` 0.66c **Improvements/Fixes/Optimizations** -- * Boss can now buy equipment, keys, keycards * Added vote kick to gun game * Added gun randomization to gun game * Added metro map to gun game * Fixed taking damage by running into a stasionary vehicle * Attempted to fix UAZ wheel"
   }
  ]
 }
