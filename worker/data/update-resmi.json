@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T19:07:07.658Z",
+ "updatedAt": "2026-12-27T19:12:06.829Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -9761,6 +9761,37 @@
   ],
   "steal-an-anime-pack": [
    {
+    "id": "1586820597663404043",
+    "waktu": "2026-12-27T18:58:13.638Z",
+    "url": "https://discord.com/channels/1563463451089571970/1563855255832367184/1586820519875837987",
+    "jenis": "update",
+    "kode": [
+     "EuiNyxTeerMVP"
+    ],
+    "judul": {
+     "id": "Perbaikan bug raid setelah update terakhir",
+     "en": "Raid bug fixes after the last update"
+    },
+    "isi": {
+     "id": "Beberapa bug di raid dan shop diperbaiki, termasuk unit yang kalah di awal raid dan Skip Cinematics yang tidak bisa dibeli.",
+     "en": "Several bugs in raids and shops are fixed, including units defeated at the start of a raid and Skip Cinematics that couldn't be bought."
+    },
+    "rincian": {
+     "id": [
+      "Raid: unit tidak lagi kalah di awal raid, dan x2 Raids Luck tampil di dalam raid",
+      "Skip Cinematics: sekarang bisa dibeli",
+      "Shop: Essence / Golden Seal sekarang berganti dengan benar di beberapa tab",
+      "Lainnya: masih ada perbaikan bug lain"
+     ],
+     "en": [
+      "Raids: units no longer get defeated at the start of a raid, and x2 Raids Luck shows during raids",
+      "Skip Cinematics: can now be bought",
+      "Shop: Essence / Golden Seal now switches correctly in some tabs",
+      "Other: more bug fixes"
+     ]
+    }
+   },
+   {
     "id": "1586718326770499747",
     "waktu": "2026-12-27T12:11:50.752Z",
     "url": "https://discord.com/channels/1563463451089571970/1563859607842193428/1586718250639695885",
@@ -9801,7 +9832,7 @@
    {
     "id": "1586457391392890884",
     "waktu": "2026-12-26T18:54:26.633Z",
-    "url": "https://discord.com/channels/1563463451089571970/1563859607842193428/1586457179882393753",
+    "url": "https://discord.com/channels/1563463451089571970/1563855255832367184/1586820978728632391",
     "jenis": "update",
     "judul": {
      "id": "Quick Buff: Dragon Balls",
@@ -9809,7 +9840,7 @@
     },
     "isi": {
      "id": "Drop rate Dragon Balls dinaikkan. Kamu perlu masuk ulang ke raid atau dungeon supaya perubahannya berlaku.",
-     "en": "Dragon Balls drop rates have been increased. You need to rejoin the raid or dungeon for the change to apply."
+     "en": "Dragon Balls drop rates were increased. You need to rejoin the raid or dungeon for the change to take effect."
     }
    },
    {
@@ -13959,7 +13990,10 @@
   "1586803944397476058": "77f55da02d76",
   "1586805978459522554": "d824025abf30",
   "1586817838725992469": "13070182bfc3",
-  "1586821163240752288": "f5d4d725bac3"
+  "1586821163240752288": "f5d4d725bac3",
+  "1586821246333616149": "c2b6a0f4eeb6",
+  "1586821189530296372": "796b7b883c35",
+  "1586820597663404043": "fdb0bdffcaab"
  },
  "ditahan": []
 }
