@@ -169,6 +169,32 @@
     }
    ]
   },
+  "roblox:slap-volleyball": {
+   "nama": "Slap Volleyball",
+   "slug": "slap-volleyball",
+   "pemain": 17128,
+   "jenis": "baru",
+   "sejak": "2026-12-27T04:57:56.898Z",
+   "kode": [
+    {
+     "code": "NEWYEAR",
+     "reward": null,
+     "baru": true,
+     "s": "096a37da28",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "code": "NEWYEAR",
+     "reward": "",
+     "denSejak": "2026-12-27T04:52:43.424Z",
+     "firstSeenAt": "2026-12-27T04:53:19.586Z",
+     "lemah": true,
+     "date": "2026-12-27T04:52:43.424Z"
+    }
+   ]
+  },
   "roblox:kizuna": {
    "nama": "Kizuna",
    "slug": "kizuna",
@@ -194,6 +220,32 @@
      "endsAt": "2027-01-02T21:59:59Z",
      "resmi": true,
      "date": "2026-12-26T21:46:36.967Z"
+    }
+   ]
+  },
+  "roblox:mechanic-legends-wffi": {
+   "nama": "Mechanic Legends",
+   "slug": "mechanic-legends-wffi",
+   "pemain": 2848,
+   "jenis": "baru",
+   "sejak": "2026-12-27T04:29:12.113Z",
+   "kode": [
+    {
+     "code": "XMAS50K",
+     "reward": "$50,000 cash",
+     "baru": true,
+     "resmi": true,
+     "s": "64404669e7",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "code": "XMAS50K",
+     "reward": "$50,000 cash",
+     "sejak": "2026-12-27T04:11:24.001Z",
+     "resmi": true,
+     "date": "2026-12-27T04:11:24.001Z"
     }
    ]
   },
@@ -1190,73 +1242,6 @@
      "firstSeenAt": "2026-12-26T13:02:02.727Z",
      "fetchedAt": "2026-12-26T13:02:02.727Z",
      "lemah": true
-    }
-   ]
-  },
-  "roblox:slap-volleyball": {
-   "nama": "Slap Volleyball",
-   "slug": "slap-volleyball",
-   "pemain": 17128,
-   "jenis": "baru",
-   "sejak": "2026-12-27T04:57:56.898Z",
-   "kode": [
-    {
-     "code": "NEWYEAR",
-     "reward": null,
-     "baru": true,
-     "s": "096a37da28",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "resmi": []
-     }
-    }
-   ],
-   "titip": [
-    {
-     "code": "NEWYEAR",
-     "reward": "",
-     "denSejak": "2026-12-27T04:52:43.424Z",
-     "firstSeenAt": "2026-12-27T04:53:19.586Z",
-     "lemah": true,
-     "date": "2026-12-27T04:52:43.424Z"
-    }
-   ]
-  },
-  "roblox:mechanic-legends-wffi": {
-   "nama": "Mechanic Legends",
-   "slug": "mechanic-legends-wffi",
-   "pemain": 2848,
-   "jenis": "baru",
-   "sejak": "2026-12-27T04:29:12.113Z",
-   "kode": [
-    {
-     "code": "XMAS50K",
-     "reward": "$50,000 cash",
-     "baru": true,
-     "resmi": true,
-     "s": "64404669e7",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "Mechanic Legends #announcements",
-        "waktu": "2026-12-27T04:11:24.001Z",
-        "url": "https://discord.com/channels/1491314257126756352/1502177517770117251/1586597342482534461",
-        "teks": "…hile you can!\n- Snow is starting to melt.. Christmas event is departing soon! \n\nWe've heard the demand for v12 engines also.. New v12 car dropping next update 👀  And new shop + new customer job requests\n\n❤️ Thank you all for the support & feedback\nUse code **XMAS50K** for $50,000 cash!"
-       }
-      ]
-     }
-    }
-   ],
-   "titip": [
-    {
-     "code": "XMAS50K",
-     "reward": "$50,000 cash",
-     "sejak": "2026-12-27T04:11:24.001Z",
-     "resmi": true,
-     "date": "2026-12-27T04:11:24.001Z"
     }
    ]
   }
