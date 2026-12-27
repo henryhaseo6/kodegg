@@ -1,8 +1,9 @@
-// Dua halaman topik Ascendia Online: build (race, lineage, blessing, skill) dan perlengkapan (Krampus, senjata, forge). Angka item, skill,
+// Halaman topik Ascendia Online (boss dan leveling ada di ascendia-rute.mjs): build (race, lineage, blessing, skill) dan perlengkapan (Krampus, senjata, forge). Angka item, skill,
 // dan peluang dibaca dari kartu dan panel di dalam game (screenshot pemain di #general Discord resminya, 26 dan 27 Des 2026, dipotong
 // tanpa chat dan nama). Pilihan build = pendapat pemain dari chat yang sama dan forum panduannya (terakhir diubah 20 Des 2026), dan
 // halamannya menyebut begitu. Tak ada yang diuji di dalam game.
 import { g, n } from "./ascendia-panduan.mjs";
+import { boss, leveling } from "./ascendia-rute.mjs";
 const G = "/assets/catatan/ascendia-online";
 const halaman = (slug, nama, bagian, kelas) => ({
   ...bagian, soal: "kelas",
@@ -213,5 +214,21 @@ export const topik = [
     ringkas: n("Peluang drop Krampus, stat senjata dan armor Natal, belanja Candys, Merge, dan quality.", "Krampus drop odds, stats of the Christmas weapons and armor, what to buy with Candys, merging and quality."),
     utama: { posisi: 6, id: "Gambar item: Joycade Studios", en: "Item art: Joycade Studios" },
     fakta: [[n("Syarat", "Needed"), n("Level 15 dan 600.000 damage", "Level 15 and 600,000 damage")], [n("Divine", "Divine"), n("0,1% per item", "0.1% per item")], [n("Mastered", "Mastered"), n("4 salinan, +60% damage", "4 copies, +60% damage")]],
+  }),
+  halaman("bosses", "Bosses", boss, {
+    judul: n("Boss Ascendia Online", "Ascendia Online bosses"),
+    topik: n("Lokasi, Boss Rahasia & Drop", "Locations, Secret Bosses & Drops"),
+    kartu: n("Lokasi boss utama, dua boss rahasia, dan drop-nya.", "Where the main bosses are, two secret ones and drops."),
+    ringkas: n("Lokasi boss Floor 1 sampai Underworld, cara memanggil Vespera dan The Crimson Knight, parry, dan drop.", "Boss locations from Floor 1 to the Underworld, how to reach Vespera and the Crimson Knight, parrying and drops."),
+    utama: { posisi: 30, id: "Gambar: Joycade Studios", en: "Art: Joycade Studios" },
+    fakta: [[n("Boss rahasia", "Secret bosses"), n("Vespera dan The Crimson Knight", "Vespera and the Crimson Knight")], [n("Sering dipakai AFK", "Popular for AFK"), n("Vaelrime, menara Floor 2", "Vaelrime, Floor 2 tower")], [n("Boss terakhir", "Last boss"), n("Overlord di The Underworld", "The Overlord in The Underworld")]],
+  }),
+  halaman("leveling", "Leveling", leveling, {
+    judul: n("Rute leveling Ascendia Online", "Ascendia Online leveling guide"),
+    topik: n("Cara Cepat Level 1 sampai 200", "The Fast Way from Level 1 to 200"),
+    kartu: n("Rute level 1-200, pindah floor, dan putaran boss.", "The route from 1-200, changing floors and boss loops."),
+    ringkas: n("Rute level 1 sampai 200, cara pindah ke Floor 2 dan 3, quest board terbaik, dan putaran boss untuk EXP.", "The route from level 1 to 200, how to reach Floors 2 and 3, the best quest boards and boss loops for EXP."),
+    utama: { posisi: 45, id: "Bocoran Floor 4. Gambar: Joycade Studios", en: "Floor 4 preview. Art: Joycade Studios" },
+    fakta: [[n("Batas level", "Level cap"), n("200", "200")], [n("Level 40 sampai 70", "Level 40 to 70"), n("Vespera di Floor 1", "Vespera on Floor 1")], [n("Level 70 sampai 190", "Level 70 to 190"), n("Menara Floor 2", "The Floor 2 tower")]],
   }),
 ];

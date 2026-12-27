@@ -1346,7 +1346,7 @@ export const PENGUMUMAN_MANUAL = [
         { code: "FORTHECOM", reward: "5 Race & 5 Lineage Spins", endsAt: "2026-12-27T14:38:00Z" },
         { code: "ANUBISFIX", reward: "5 Race Spins, 5 Lineage Spins & 1 Blessing Spin", endsAt: "2026-12-28T14:38:00Z" },
       ] },
-    // Tempelan pemilik situs 26 Des 02.35 UTC. Baris ini ada di antara "restart with fixes now!" (25 Des 19.45 UTC) dan pesan Zeus
+    // Tempelan pemilik situs 26 Des 02.35 UTC. Baris ini ada di antara "restart with fixes now!" (25 Des 19.45 UTC) dan pesan staf
     // 20.40 UTC, jadi jamnya kira-kira. Bot tak menangkap hadiah XMAS4LIFE karena hadiahnya di baris berikutnya.
     { waktu: "2026-12-25T20:00:00Z", kanal: "announcements", teks: "code: XMAS4LIFE\n15 race 15 lineage 5 blessings", kode: [{ code: "XMAS4LIFE", reward: "15 Race, 15 Lineage & 5 Blessing Spins" }] },
     // Gambar panel kode, 25 Des 19.50 UTC (dibaca OCR; ejaan dan hadiah XMAS4LIFE di gambar yang sama cocok dengan teks developernya).

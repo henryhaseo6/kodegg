@@ -1266,9 +1266,9 @@ test("Anime Pixel Legends: tiga halaman topik, tiap gambar dipakai dan ukurannya
   for (const b of baris) for (const l of [b.butir, b.langkah]) (l?.id ?? []).forEach((x, i) => assert.equal(n(x), n(l.en[i]), x));
 });
 
-test("Ascendia Online: dua halaman topik, tiap gambar dipakai dan ukurannya benar, angkanya sama sampai ke butirnya", async () => {
+test("Ascendia Online: empat halaman topik, tiap gambar dipakai dan ukurannya benar, angkanya sama sampai ke butirnya", async () => {
   const c = catatanGame("ascendia-online"), { UKURAN } = await import("../src/catatan/ascendia-panduan.mjs"), sharp = (await import("sharp")).default;
-  assert.deepEqual(c.angka.filter((a) => a.soal === "kelas").map((a) => a.kelas.slug), ["builds", "gear"]);
+  assert.deepEqual(c.angka.filter((a) => a.soal === "kelas").map((a) => a.kelas.slug), ["builds", "gear", "bosses", "leveling"]);
   const n = (s) => (s.match(/\d[\d.,]*\d|\d/g) ?? []).map((x) => x.replace(/[.,]/g, "")).sort().join(" ");
   const baris = c.angka.flatMap((a) => a.baris), foto = baris.flatMap((b) => b.foto ?? []);
   assert.deepEqual([...new Set(foto.map((f) => f.src.split("/").at(-1).slice(0, -5)))].sort(), Object.keys(UKURAN).sort());
