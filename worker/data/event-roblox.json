@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T11:18:03.816Z",
+ "updatedAt": "2026-12-27T11:38:34.537Z",
  "v": 1,
  "jadwal": {
   "1-anime-speed": [
@@ -1166,14 +1166,6 @@
     "judul": "THE AWAKENING",
     "mulai": "2027-01-02T20:00:15.053Z",
     "akhir": "2027-01-04T20:00:15.053Z"
-   }
-  ],
-  "grand-piece-online": [
-   {
-    "id": "4025352149706867287",
-    "judul": "UPDATE 14",
-    "mulai": "2026-12-27T11:20:56.362Z",
-    "akhir": "2027-02-14T12:20:56.362Z"
    }
   ],
   "grimoires-era-62y4": [
@@ -2481,6 +2473,12 @@
    }
   ],
   "volleyballlegends": [
+   {
+    "id": "6930759726122795587",
+    "judul": "NEW EVO STYLE",
+    "mulai": "2026-12-27T16:30:31.041Z",
+    "akhir": "2026-12-31T13:31:31.041Z"
+   },
    {
     "id": "4767472364376162954",
     "judul": "WHO WILL RETURN NEXT?!",
@@ -4664,6 +4662,14 @@
     "judul": "Christmas Update",
     "mulai": "2026-12-23T20:00:14.072Z",
     "akhir": "2026-12-30T20:00:14.072Z"
+   }
+  ],
+  "grand-piece-online": [
+   {
+    "id": "4025352149706867287",
+    "judul": "UPDATE 14",
+    "mulai": "2026-12-27T11:20:56.362Z",
+    "akhir": "2027-02-14T12:20:56.362Z"
    }
   ],
   "greenville": [
@@ -7359,7 +7365,7 @@
     "id": "7642335920972235315",
     "judul": "ENCHO AND HIDARI RETURN",
     "mulai": "2026-12-26T16:30:19.417Z",
-    "akhir": "2027-01-01T16:20:19.417Z"
+    "akhir": "2026-12-27T16:20:19.417Z"
    }
   ],
   "vox-seas": [

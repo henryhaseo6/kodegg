@@ -1,445 +1,108 @@
 {
  "v": 1,
  "game": {
-  "mobile:gov": {
-   "nama": "Goddess of Victory: NIKKE",
-   "slug": "goddess-of-victory-nikke",
-   "pemain": 0,
+  "roblox:survive-dr-doom": {
+   "nama": "Survive Dr Doom",
+   "slug": "survive-dr-doom",
+   "pemain": 2883,
    "jenis": "baru",
-   "sejak": "2026-12-27T10:44:26.186Z",
+   "sejak": "2026-12-27T11:39:08.550Z",
    "kode": [
     {
-     "code": "DOROTHY2027GIFT",
-     "reward": "Advanced Recruit Vouchers + Burst Manual Boxes + Code Manual Boxes + Darling for a Day",
-     "endsAt": "2027-01-27T14:59:59.000Z",
-     "baru": true,
-     "s": "c49df0777b",
-     "bukti": {
-      "sumber": [
-       "Discord resmi"
-      ],
-      "hadiahSumber": "Advanced Recruit Vouchers + Burst Manual Boxes + Code Manual Boxes + Darling for a Day",
-      "resmi": [
-       {
-        "asal": "NIKKE #game-news",
-        "waktu": "2026-12-27T11:02:50.478Z",
-        "url": "https://discord.com/channels/946719263866101821/946719766758973460/1586700885071896581",
-        "teks": "…ers for your continued support of GODDESS OF VICTORY: NIKKE!\n\nAs a token of our appreciation, we've prepared a variety of gifts for you, including Advanced Recruit Vouchers, Burst Manual Boxes, Code Manual Boxes, and Darling for a Day!\n\n🎁 Redemption Codes\n1. DOROTHY2027GIFT\n2. MATIS2027GIFT\n3. EDEN2027GIFT\n4. COUNTERS2027GIFT\n5. GODDESS2027GIFT\n\n📅 Redemption Period\nUntil 27 Jan, 2027, at 23:59 (UTC+9)\n\nFind out how to redeem your codes in the thread below!\n\n#NIKKENewYear2027"
-       },
-       {
-        "asal": "NIKKE #cd-keys",
-        "waktu": "2026-12-27T10:12:50.522Z",
-        "url": "https://discord.com/channels/946719263866101821/1037895627494916167/1586688302344445963",
-        "teks": "DOROTHY2027GIFT"
-       }
-      ]
-     }
-    },
-    {
-     "code": "MATIS2027GIFT",
-     "reward": "Advanced Recruit Vouchers + Burst Manual Boxes + Code Manual Boxes + Darling for a Day",
-     "endsAt": "2027-01-27T14:59:59.000Z",
-     "baru": true,
-     "s": "42fec0e549",
-     "bukti": {
-      "sumber": [
-       "Discord resmi"
-      ],
-      "hadiahSumber": "Advanced Recruit Vouchers + Burst Manual Boxes + Code Manual Boxes + Darling for a Day",
-      "resmi": [
-       {
-        "asal": "NIKKE #game-news",
-        "waktu": "2026-12-27T11:02:50.478Z",
-        "url": "https://discord.com/channels/946719263866101821/946719766758973460/1586700885071896581",
-        "teks": "…ued support of GODDESS OF VICTORY: NIKKE!\n\nAs a token of our appreciation, we've prepared a variety of gifts for you, including Advanced Recruit Vouchers, Burst Manual Boxes, Code Manual Boxes, and Darling for a Day!\n\n🎁 Redemption Codes\n1. DOROTHY2027GIFT\n2. MATIS2027GIFT\n3. EDEN2027GIFT\n4. COUNTERS2027GIFT\n5. GODDESS2027GIFT\n\n📅 Redemption Period\nUntil 27 Jan, 2027, at 23:59 (UTC+9)\n\nFind out how to redeem your codes in the thread below!\n\n#NIKKENewYear2027"
-       },
-       {
-        "asal": "NIKKE #cd-keys",
-        "waktu": "2026-12-27T10:26:55.702Z",
-        "url": "https://discord.com/channels/946719263866101821/1037895627494916167/1586691847286165595",
-        "teks": "MATIS2027GIFT"
-       }
-      ]
-     }
-    },
-    {
-     "code": "EDEN2027GIFT",
-     "reward": "Advanced Recruit Vouchers + Burst Manual Boxes + Code Manual Boxes + Darling for a Day",
-     "endsAt": "2027-01-27T14:59:59.000Z",
-     "baru": true,
-     "s": "1f0e415719",
-     "bukti": {
-      "sumber": [
-       "Discord resmi"
-      ],
-      "hadiahSumber": "Advanced Recruit Vouchers + Burst Manual Boxes + Code Manual Boxes + Darling for a Day",
-      "resmi": [
-       {
-        "asal": "NIKKE #game-news",
-        "waktu": "2026-12-27T11:02:50.478Z",
-        "url": "https://discord.com/channels/946719263866101821/946719766758973460/1586700885071896581",
-        "teks": "…DDESS OF VICTORY: NIKKE!\n\nAs a token of our appreciation, we've prepared a variety of gifts for you, including Advanced Recruit Vouchers, Burst Manual Boxes, Code Manual Boxes, and Darling for a Day!\n\n🎁 Redemption Codes\n1. DOROTHY2027GIFT\n2. MATIS2027GIFT\n3. EDEN2027GIFT\n4. COUNTERS2027GIFT\n5. GODDESS2027GIFT\n\n📅 Redemption Period\nUntil 27 Jan, 2027, at 23:59 (UTC+9)\n\nFind out how to redeem your codes in the thread below!\n\n#NIKKENewYear2027"
-       },
-       {
-        "asal": "NIKKE #cd-keys",
-        "waktu": "2026-12-27T10:46:30.630Z",
-        "url": "https://discord.com/channels/946719263866101821/1037895627494916167/1586696775291506710",
-        "teks": "EDEN2027GIFT"
-       }
-      ]
-     }
-    },
-    {
-     "code": "COUNTER2027GIFT",
-     "reward": null,
-     "baru": true,
-     "s": "dc9d6b73dc",
-     "bukti": {
-      "sumber": [
-       "Discord resmi"
-      ],
-      "resmi": [
-       {
-        "asal": "NIKKE #cd-keys",
-        "waktu": "2026-12-27T10:53:40.871Z",
-        "url": "https://discord.com/channels/946719263866101821/1037895627494916167/1586698579853058088",
-        "teks": "COUNTER2027GIFT"
-       }
-      ]
-     }
-    },
-    {
-     "code": "COUNTERS2027GIFT",
-     "reward": "Advanced Recruit Vouchers + Burst Manual Boxes + Code Manual Boxes + Darling for a Day",
-     "endsAt": "2027-01-27T14:59:59.000Z",
-     "baru": true,
-     "s": "0cd97af167",
-     "bukti": {
-      "sumber": [
-       "Discord resmi"
-      ],
-      "hadiahSumber": "Advanced Recruit Vouchers + Burst Manual Boxes + Code Manual Boxes + Darling for a Day",
-      "resmi": [
-       {
-        "asal": "NIKKE #game-news",
-        "waktu": "2026-12-27T11:02:50.478Z",
-        "url": "https://discord.com/channels/946719263866101821/946719766758973460/1586700885071896581",
-        "teks": "…: NIKKE!\n\nAs a token of our appreciation, we've prepared a variety of gifts for you, including Advanced Recruit Vouchers, Burst Manual Boxes, Code Manual Boxes, and Darling for a Day!\n\n🎁 Redemption Codes\n1. DOROTHY2027GIFT\n2. MATIS2027GIFT\n3. EDEN2027GIFT\n4. COUNTERS2027GIFT\n5. GODDESS2027GIFT\n\n📅 Redemption Period\nUntil 27 Jan, 2027, at 23:59 (UTC+9)\n\nFind out how to redeem your codes in the thread below!\n\n#NIKKENewYear2027"
-       }
-      ]
-     }
-    },
-    {
-     "code": "GODDESS2027GIFT",
-     "reward": "Advanced Recruit Vouchers + Burst Manual Boxes + Code Manual Boxes + Darling for a Day",
-     "endsAt": "2027-01-27T14:59:59.000Z",
-     "baru": true,
-     "s": "623e27ffc2",
-     "bukti": {
-      "sumber": [
-       "Discord resmi"
-      ],
-      "hadiahSumber": "Advanced Recruit Vouchers + Burst Manual Boxes + Code Manual Boxes + Darling for a Day",
-      "resmi": [
-       {
-        "asal": "NIKKE #game-news",
-        "waktu": "2026-12-27T11:02:50.478Z",
-        "url": "https://discord.com/channels/946719263866101821/946719766758973460/1586700885071896581",
-        "teks": "…of our appreciation, we've prepared a variety of gifts for you, including Advanced Recruit Vouchers, Burst Manual Boxes, Code Manual Boxes, and Darling for a Day!\n\n🎁 Redemption Codes\n1. DOROTHY2027GIFT\n2. MATIS2027GIFT\n3. EDEN2027GIFT\n4. COUNTERS2027GIFT\n5. GODDESS2027GIFT\n\n📅 Redemption Period\nUntil 27 Jan, 2027, at 23:59 (UTC+9)\n\nFind out how to redeem your codes in the thread below!\n\n#NIKKENewYear2027"
-       },
-       {
-        "asal": "NIKKE #cd-keys",
-        "waktu": "2026-12-27T10:54:52.407Z",
-        "url": "https://discord.com/channels/946719263866101821/1037895627494916167/1586698879896920315",
-        "teks": "GODDESS2027GIFT"
-       }
-      ]
-     }
-    }
-   ],
-   "titip": [
-    {
-     "code": "COUNTERS2027GIFT",
-     "game": "gov",
-     "gameName": "Goddess of Victory: NIKKE",
-     "reward": "Advanced Recruit Vouchers + Burst Manual Boxes + Code Manual Boxes + Darling for a Day",
-     "endsAt": "2027-01-27T14:59:59.000Z"
-    },
-    {
-     "code": "GODDESS2027GIFT",
-     "game": "gov",
-     "gameName": "Goddess of Victory: NIKKE",
-     "reward": "Advanced Recruit Vouchers + Burst Manual Boxes + Code Manual Boxes + Darling for a Day",
-     "endsAt": "2027-01-27T14:59:59.000Z"
-    },
-    {
-     "code": "COUNTER2027GIFT",
-     "reward": "",
-     "date": "2026-12-27T10:53:40.871Z",
-     "firstSeenAt": "2026-12-27T11:01:44.900Z"
-    },
-    {
-     "code": "DOROTHY2027GIFT",
-     "reward": "Advanced Recruit Vouchers + Burst Manual Boxes + Code Manual Boxes + Darling for a Day",
-     "date": "2026-12-27T11:02:50.478Z",
-     "firstSeenAt": "2026-12-27T10:38:49.930Z",
-     "endsAt": "2027-01-27T14:59:59.000Z"
-    },
-    {
-     "code": "MATIS2027GIFT",
-     "reward": "Advanced Recruit Vouchers + Burst Manual Boxes + Code Manual Boxes + Darling for a Day",
-     "date": "2026-12-27T11:02:50.478Z",
-     "firstSeenAt": "2026-12-27T10:38:49.930Z",
-     "endsAt": "2027-01-27T14:59:59.000Z"
-    },
-    {
-     "code": "EDEN2027GIFT",
-     "reward": "Advanced Recruit Vouchers + Burst Manual Boxes + Code Manual Boxes + Darling for a Day",
-     "date": "2026-12-27T11:02:50.478Z",
-     "firstSeenAt": "2026-12-27T11:01:44.900Z",
-     "endsAt": "2027-01-27T14:59:59.000Z"
-    }
-   ]
-  },
-  "mobile:zzz": {
-   "nama": "Zenless Zone Zero",
-   "slug": "zenless-zone-zero",
-   "pemain": 0,
-   "jenis": "baru",
-   "sejak": "2026-12-27T11:07:03.434Z",
-   "kode": [
-    {
-     "code": "SEASUNBRINGER",
-     "reward": null,
-     "baru": true,
-     "s": "3b589194f9",
-     "bukti": {
-      "sumber": [
-       "zenlesscodes.com"
-      ],
-      "resmi": []
-     }
-    },
-    {
-     "code": "sunbringerbangboo34",
-     "reward": "Polychrome ×50",
-     "s": "08c939aaa4",
-     "bukti": {
-      "sumber": [
-       "zenlesscodes.com",
-       "wiki"
-      ],
-      "hadiahSumber": "Polychrome ×50",
-      "resmi": []
-     }
-    },
-    {
-     "code": "RETURN2ZZZ",
-     "reward": "Polychrome ×60 · Denny ×6,666",
-     "s": "f101bcbe4e",
-     "bukti": {
-      "sumber": [
-       "hoyo-codes",
-       "zenlesscodes.com",
-       "wiki"
-      ],
-      "hadiahSumber": "Polychrome ×60 · Denny ×6,666",
-      "resmi": []
-     }
-    },
-    {
-     "code": "INKSHIFT34",
-     "reward": "Polychrome ×20 · Denny ×2,222",
-     "s": "ab363fd730",
-     "bukti": {
-      "sumber": [
-       "hoyo-codes",
-       "crimsonwitch",
-       "zenlesscodes.com",
-       "game8",
-       "wiki"
-      ],
-      "hadiahSumber": "Polychrome ×20 · Denny ×2,222",
-      "resmi": []
-     }
-    },
-    {
-     "code": "HOLLOWRUN34",
-     "reward": "Polychrome ×20 · Denny ×2,222",
-     "s": "9046059cb7",
-     "bukti": {
-      "sumber": [
-       "hoyo-codes",
-       "crimsonwitch",
-       "zenlesscodes.com",
-       "game8",
-       "wiki"
-      ],
-      "hadiahSumber": "Polychrome ×20 · Denny ×2,222",
-      "resmi": []
-     }
-    },
-    {
-     "code": "LEVELUP34",
-     "reward": "Polychrome ×20 · Denny ×2,222",
-     "s": "d280ffd1e5",
-     "bukti": {
-      "sumber": [
-       "hoyo-codes",
-       "crimsonwitch",
-       "zenlesscodes.com",
-       "game8",
-       "wiki"
-      ],
-      "hadiahSumber": "Polychrome ×20 · Denny ×2,222",
-      "resmi": []
-     }
-    },
-    {
-     "code": "ZZZ34SUNBRINGER",
-     "reward": "Polychrome ×60 · Denny ×6,666",
-     "s": "10ee961c8c",
-     "bukti": {
-      "sumber": [
-       "hoyo-codes",
-       "crimsonwitch",
-       "zenlesscodes.com",
-       "game8",
-       "wiki"
-      ],
-      "hadiahSumber": "Polychrome ×60 · Denny ×6,666",
-      "resmi": []
-     }
-    },
-    {
-     "code": "ZZZHSRCOLLAB",
-     "reward": "Polychrome ×50",
-     "s": "32cc37c7ba",
-     "bukti": {
-      "sumber": [
-       "hoyo-codes",
-       "crimsonwitch",
-       "zenlesscodes.com",
-       "game8",
-       "wiki"
-      ],
-      "hadiahSumber": "Polychrome ×50",
-      "resmi": []
-     }
-    },
-    {
-     "code": "ZENLESSGIFT",
-     "reward": "Polychrome ×50 · Official Investigator Log ×2 · W-Engine Power Supply ×3 · Bangboo Algorithm Module ×1",
-     "s": "0bc07e3220",
-     "bukti": {
-      "sumber": [
-       "hoyo-codes",
-       "crimsonwitch",
-       "zenlesscodes.com",
-       "game8",
-       "wiki",
-       "curated"
-      ],
-      "hadiahSumber": "Polychrome ×50 · Official Investigator Log ×2 · W-Engine Power Supply ×3 · Bangboo Algorithm Module ×1",
-      "resmi": []
-     }
-    }
-   ],
-   "titip": [
-    {
-     "code": "SEASUNBRINGER",
-     "reward": "",
-     "date": "2026-12-27T00:00:00.000Z",
-     "firstSeenAt": "2026-12-27T11:01:44.900Z"
-    }
-   ]
-  },
-  "roblox:dream-car-collection": {
-   "nama": "Dream Car Collection",
-   "slug": "dream-car-collection",
-   "pemain": 676,
-   "jenis": "baru",
-   "sejak": "2026-12-27T11:18:26.067Z",
-   "kode": [
-    {
-     "code": "CODE15",
-     "reward": null,
+     "code": "14KLIKES",
+     "reward": "3 Lucky Spins",
      "baru": true,
      "resmi": true,
-     "s": "a9e055ccc4",
+     "s": "f3a7fc57ac",
      "bukti": {
       "sumber": [],
       "resmi": [
        {
-        "asal": "deskripsi game di Roblox",
-        "teks": "🔥NEW CARS ON WEDNESDAY!\n🎁 Use Code CODE15 \n\n👋 Welcome to Dream Car Collection! \n\n💵 CARS EARN AND CRATES GROW WHILE OFFLINE 🤑 \n\n🏁Race for all-or-nothing with friends!\n🪞120+ Shiny, Realistic Cars \n🏎️Realistic Open World Driving [ALPHA]\n🧼ASMR Car Cleaning\n🎬5+ Car Edits\n\n🏁━━━🏎️💨━━━━🏎️💨━━━🏁…"
+        "asal": "Survive Dr. Doom #codes",
+        "waktu": "2026-12-27T11:13:08.096Z",
+        "url": "https://discord.com/channels/1579728667465224235/1579749191628882000/1586703475549540384",
+        "teks": "<@&1579747315252592731> 🎉 We hit **14,000 likes**! New code: **`14KLIKES`** — 3 Lucky Spins\n🔑 ACTIVE CODES\n**`ODINBROTHERS`** — $5,000 Cash • 2 Lucky Spins • 10 Class Spins • 1 Daily Spin\n*ends <t:1798916400:R>*\n\n**`UPDATE6-15MIN`** — $5,000 Cash • 3 Lucky Spins • 15 Class Spins • 2 Daily Spins\n*stay 15 min in one server, ends <t…"
        }
       ]
      }
     },
     {
-     "code": "LARP",
-     "reward": "3 Crate Roll Luck Potions",
+     "code": "13KLIKES",
+     "reward": "3 Lucky Spins",
+     "baru": true,
      "resmi": true,
-     "s": "76bc8df2e2",
+     "s": "1fd339bdcd",
      "putusan": "ok"
     },
     {
-     "code": "SPINCHRISTMAS",
-     "reward": "1 reward spin with a 1% chance at a Dream Car Container",
-     "s": "730bb4245a",
+     "code": "YUKON100",
+     "reward": "5 Lucky Spins",
+     "endsAt": "2026-12-27T19:00:00.000Z",
+     "baru": true,
+     "resmi": true,
+     "s": "d7dc111122",
      "putusan": "ok"
     },
     {
-     "code": "LASTLAP",
-     "reward": "1 free Race Car Pack at Rebirth 16+ or 5,000 Gems at Rebirth 15 and below",
-     "s": "59d01212d5",
+     "code": "ODINBROTHERS",
+     "reward": "$5,000 Cash + 2 Lucky Spins + 10 Class Spins + 1 Daily Spin",
+     "endsAt": "2027-01-02T19:00:00.000Z",
+     "baru": true,
+     "resmi": true,
+     "s": "ccd3b56193",
      "putusan": "ok"
     },
     {
-     "code": "CARSMASDISCORD",
-     "reward": "Reward Spin (1% 10,000 Gems chance)",
-     "s": "e121ee5d50",
-     "putusan": "ok"
-    },
-    {
-     "code": "SLEIGHBELLS",
-     "reward": "Reward Spins (1% Race Car Pack chance)",
-     "s": "2456eaedc1",
-     "putusan": "ok"
-    },
-    {
-     "code": "SECRETGLOW",
-     "reward": "Hazard Stripes Underglow",
-     "s": "97fee70d25",
-     "putusan": "ok"
-    },
-    {
-     "code": "BLACKICE",
-     "reward": "Blackmarket Pack",
-     "s": "daa45cacf7",
-     "putusan": "ok"
-    },
-    {
-     "code": "COOKIES",
-     "reward": "500 Cookies",
-     "s": "dd6425d217",
-     "putusan": "ok"
-    },
-    {
-     "code": "HOLYGEMS",
-     "reward": "5,000 Gems",
-     "s": "86fa561da9",
+     "code": "UPDATE6-15MIN",
+     "reward": "$5,000 Cash + 3 Lucky Spins + 15 Class Spins + 2 Daily Spins",
+     "endsAt": "2027-01-02T19:00:00.000Z",
+     "baru": true,
+     "resmi": true,
+     "s": "71b8926dc9",
      "putusan": "ok"
     }
    ],
    "titip": [
     {
-     "code": "CODE15",
-     "reward": "",
-     "firstSeenAt": "2026-12-27T11:13:05.627Z",
+     "code": "YUKON100",
+     "reward": "5 Lucky Spins",
+     "denSejak": "2026-12-27T02:51:18.701Z",
+     "firstSeenAt": "2026-12-27T03:02:03.516Z",
+     "endsAt": "2026-12-27T19:00:00.000Z",
      "resmi": true,
-     "date": "2026-12-27T11:13:05.627Z"
+     "date": "2026-12-26T19:00:39.186Z"
+    },
+    {
+     "code": "ODINBROTHERS",
+     "reward": "$5,000 Cash + 2 Lucky Spins + 10 Class Spins + 1 Daily Spin",
+     "denSejak": "2026-12-27T02:51:18.701Z",
+     "firstSeenAt": "2026-12-27T03:02:03.516Z",
+     "endsAt": "2027-01-02T19:00:00.000Z",
+     "resmi": true,
+     "date": "2026-12-26T19:00:39.186Z"
+    },
+    {
+     "code": "UPDATE6-15MIN",
+     "reward": "$5,000 Cash + 3 Lucky Spins + 15 Class Spins + 2 Daily Spins",
+     "denSejak": "2026-12-27T02:51:18.701Z",
+     "firstSeenAt": "2026-12-27T03:02:03.516Z",
+     "endsAt": "2027-01-02T19:00:00.000Z",
+     "resmi": true,
+     "date": "2026-12-26T19:00:39.186Z"
+    },
+    {
+     "code": "14KLIKES",
+     "reward": "3 Lucky Spins",
+     "sejak": "2026-12-27T11:13:08.096Z",
+     "resmi": true,
+     "date": "2026-12-27T11:13:08.096Z"
+    },
+    {
+     "code": "13KLIKES",
+     "reward": "3 Lucky Spins",
+     "sejak": "2026-12-27T11:13:08.096Z",
+     "resmi": true,
+     "date": "2026-12-27T11:13:08.096Z"
     }
    ]
   }

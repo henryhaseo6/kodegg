@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T11:31:55.157Z",
+ "updatedAt": "2026-12-27T11:38:34.528Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -4712,6 +4712,22 @@
     "isi": {
      "id": "2x EXP, Skill EXP, dan Life Skill EXP aktif di semua server selama Christmas Sale. Tiga chest rain memberi pemain di dalam game 5 Fruit Chests, 25 Trait Rerolls, dan 5 Race Rerolls; bergabung terlambat hingga satu jam tetap dapat.",
      "en": "2x EXP, Skill EXP and Life Skill EXP run in every server during the Christmas Sale. Three chest rains give players in game 5 Fruit Chests, 25 Trait Rerolls and 5 Race Rerolls; joining up to an hour late still counts."
+    }
+   }
+  ],
+  "grand-piece-online": [
+   {
+    "id": "1586705439600063544",
+    "waktu": "2026-12-27T11:20:56.362Z",
+    "url": "https://www.roblox.com/events/4025352149706867287",
+    "jenis": "update",
+    "judul": {
+     "id": "Update 14: Gear 4, Mera V2, dan Lunarian",
+     "en": "Update 14: Gear 4, Mera V2 and Lunarian"
+    },
+    "isi": {
+     "id": "Gear 4 bisa dibuka permanen lewat quest Poneglyph saat Gomu aktif atau dengan Gear 4 Fruit. Rose Kingdom dibangun ulang, Lunarian punya roll chance 0.1%, dan Mera V2 bisa memakai Dragon Claw jika kedua item Sabo terpasang di stat slot.",
+     "en": "Gear 4 can be permanently unlocked through its Poneglyph quest with Gomu active or with the Gear 4 Fruit. Rose Kingdom is rebuilt, Lunarian has a 0.1% roll chance, and Mera V2 can use Dragon Claw with both Sabo items in stat slots."
     }
    }
   ],
@@ -11885,10 +11901,8 @@
   "1583550718890082469": "8fff53d103e2",
   "1583550745142104096": "e2b73fbaee89",
   "1583567162088493127": "5341a5a32d3c",
-  "1583448072577486909": "63fec90f37fa",
   "1583461949327278215": "c0ddece71404",
   "1583460541647691779": "5167cea7a6de",
-  "1583447431809470475": "3b861a70b885",
   "1583490668553314336": "1424c9def3e4",
   "1583584815297339548": "264b9dd883a3",
   "1583585033627631845": "264b9dd883a3",
@@ -13543,7 +13557,8 @@
   "1586700980311957525": "94fa5ebbde6d",
   "1586705142177210583": "9fccf8b2a8e6",
   "1586707021384785962": "675342175d54",
-  "1586707018629124140": "d863240714ac"
+  "1586707018629124140": "d863240714ac",
+  "1586705439600063544": "1d54fab75704"
  },
  "ditahan": []
 }
