@@ -10,8 +10,19 @@
 // Homelander = "the patriot" di catatan 12, 14, 24, dan 26 Des serta di badge; Soldier Boy = "soldier man" di catatan 15 Des. Disimpulkan dari
 // kemampuan yang sama (laser, terbang; perisai). Patch 25 Des memakai kedua nama Homelander untuk satu bug yang sama.
 // Sengaja TIDAK ditulis: harga Robux, nama staf, lowongan, urusan internal server. Tak ada yang diuji di dalam game.
+// Trello resminya (file ekspor dari pemilik situs, 27 Des 2026; terakhir diubah 25 Des 01.09 UTC) dipakai untuk peluang, prestige, tombol, dan
+// hadiah kode; halaman per topiknya di supes-power.mjs dan supes-serum.mjs.
+import { ikon } from "./supes-gambar.mjs";
+import { power } from "./supes-power.mjs";
+import { serum } from "./supes-serum.mjs";
+
 const t = (id, en) => ({ id, en });
 const gbr = (nama, id, en) => ({ src: `/assets/catatan/supes/${nama}.webp`, lebar: 768, tinggi: 432, id, en });
+
+const halaman = (slug, nama, bagian, kelas) => ({
+  ...bagian, soal: "kelas",
+  kelas: { slug, nama, gambar: `/assets/catatan/supes/kartu-${slug}.webp`, ...kelas, utama: { src: `/assets/catatan/supes/atas-${slug}.webp`, lebar: 768, tinggi: 432, ...kelas.utama } },
+});
 
 export default {
   // Halaman /update/ dan /panduan/ (lib/halaman-game.mjs).
@@ -28,7 +39,7 @@ export default {
   },
   gambarMilik: "bird game okey",
   gambarAsal: t("dari halaman resminya di Roblox", "comes from its official Roblox page"),
-  diperbarui: "2026-12-27T09:52:00Z",
+  diperbarui: "2026-12-27T10:31:00Z",
   ringkas: t(
     "SUPES adalah game pertarungan open world di Roblox dari grup bird game okey. Kamu mulai sebagai penjahat biasa, membeli senjata dan mobil, merampok bank bersama crew, lalu melawan para supe atau menjadi salah satunya lewat Serum V. Mati berarti kehilangan sebagian besar barang yang tidak diasuransikan. Rilis 4 Desember 2026, gamenya sudah dikunjungi lebih dari 3 juta kali.",
     "SUPES is an open world fighting game on Roblox by the group bird game okey. You start as an ordinary criminal, buy guns and cars, rob banks with your crew, and then fight the supes or become one with Serum V. Dying costs you most of the loot you have not insured. Released on 4 December 2026, it has already passed 3 million visits.",
@@ -53,49 +64,71 @@ export default {
     "Developer pernah menulis bahwa kode 400LIKES berlaku seminggu, jadi lima kode sampai 15 Desember kami tandai mungkin habis. BOMBSITE sudah kami arsipkan, karena sejak 25 Desember beberapa pemain di Discord resminya melapor kode itu expired. SPIDER beredar di situs lain, tapi tidak pernah ditulis di Discord resminya.",
     "The developer once wrote that the 400LIKES code lasts a week, so we mark the five codes up to 15 December as possibly expired. We archived BOMBSITE because several players on the official Discord have reported it as expired since 25 December. SPIDER is listed on another site but was never posted on the official Discord.",
   ),
+  kelas: {
+    topik: true,
+    judul: t("Panduan per topik", "Guides by topic"),
+    ket: t("Halaman bergambar yang lebih rinci: tombol dan bonus tiap power, lalu peluang serum, prestige, dan affinity.", "Illustrated pages with more detail: the buttons and bonuses of every power, then serum odds, prestige and affinity."),
+  },
   tabel: [
     {
-      judul: t("Semua power dan kemampuannya", "Every power and what it does"),
-      ket: t("Dari catatan update resmi, 9 sampai 27 Desember. Kemampuan Bomb Site dan Storm dirangkum dari patch-nya, karena daftar lengkapnya belum ada.", "From the official update notes, 9 to 27 December. Bomb Site and Storm are pieced together from the patches, as there is no full list yet."),
-      kolom: { id: ["Power", "Kemampuan", "Yang perlu diingat"], en: ["Power", "Abilities", "Good to know"] },
+      judul: t("Semua power dan peluangnya", "Every power and its odds"),
+      ket: t("Peluang dari Serum V saat kamu belum punya power, sejak update 24 Desember.", "Serum V odds when you have no power yet, since the 24 December update."),
+      ikon,
+      kolom: { id: ["Power", "Peluang dan ciri khas"], en: ["Power", "Odds and what it is known for"] },
       data: {
         id: [
-          ["Bomb Site", "Terbang, bertarung di udara, menukik, meledak (cooldown 20 detik), direct hit, dan human missile. Bisa mengangkat mobil dan membuka paksa pintu berat seperti bank vault", "Legendary baru sejak 24 Desember, dari Serum V dan V-1. Lebih tahan damage sesaat setelah menukik, tapi terbang lebih lambat saat HP rendah. Sejak 25 Desember grab dan dive slam-nya lebih jarang menjatuhkan pemain ber-HP rendah dalam sekali serang. Sejak 26 Desember menukik memotong HP-nya sendiri jauh lebih sedikit, dan korban grab-nya lepas setelah 1,5 detik di atas air. Satu kemampuan lagi menyusul"],
-          ["Storm", "M1 dash, lightning bolt, spear, stormquake, dan beam. Beam-nya bisa mengambil, mengayun, dan melempar helikopter dan boat kecil", "Juga disebut Stormfront. Epic baru sejak 24 Desember, setingkat dengan Telekinesis. Combo penuhnya sempat dilemahkan 25 Desember, lalu beam, spear, dan stormquake-nya diperkuat di hari yang sama. Lebih kuat melawan cybernetics dan perisai"],
-          ["Homelander", "Terbang, laser mata, X-ray, neck grab yang bisa melempar lawan, dan Uproot dari genetics lab", "Juga disebut the Patriot. Pukulan berat bisa menghentikan laser atau menjatuhkannya saat terbang. X-ray menyala sampai 20 detik dan bisa dimatikan lebih cepat. Sejak 26 Desember fast flight memakai lebih banyak stamina. Sejak 27 Desember 45 damage dalam 0,5 detik cukup untuk menjatuhkannya dari udara, jadi rifle seperti AK bisa melakukannya lewat tembakan ke badan. Grab saat fast flight sekarang mengenai siapa saja yang PvP-nya menyala"],
-          ["Soldier Boy", "Radiation blast, perisai yang bisa dilempar dan memantul, serta lunge dan slam. Chest blast-nya bisa diarahkan ke atas", "Juga disebut Soldier Man. Perisainya punya 580 HP dan pulih sendiri. Radiasinya mengambil 1 level power lawan"],
-          ["Telekinesis", "Mengangkat bangunan dan tubuh, terbang di atas batu, dan Upheaval yang bisa mengangkat mobil", "Infinity terbuka di power level 5 dan aktif sendiri. Upheaval dibuka di genetics lab"],
-          ["Spider", "Web swing, web shot, slingshot, dan memanjat dinding", "Peluang 12% dari Serum V dan damage masuk berkurang 25%, keduanya dari catatan 19 Desember. Diperkuat besar 26 Desember: lebih tahan, pukulan lebih keras dengan short dash, dan swing jauh lebih murah"],
-          ["A-Train", "Sprint super cepat yang bisa menyeberangi air, slow time, dan ground drag di mastery 3", "Tembakan berat ke kaki menghentikan larinya, cooldown 3 detik"],
-          ["Jumper", "Teleport, dan pukulan (M1) yang ikut teleport di mastery 3", "Punya panic teleport untuk lepas dari ragdoll dan stun"],
-          ["Translucent", "Menyerang dari belakang", "Serangan dari belakang +15%, dengan damage lebih ke anggota tubuh dan bleed"],
+          ["The Patriot", "1.2%, legendary. Homelander: terbang dan laser mata"],
+          ["Bomb Site", "1.6%, legendary. Terbang seperti rudal lalu meledak"],
+          ["Soldier Man", "2%, legendary. Soldier Boy: perisai dan radiasi"],
+          ["Telekinesis", "5%, epic. Mengangkat mobil, gedung, dan pemain"],
+          ["Storm", "5%, epic. Terbang dan menembakkan petir"],
+          ["Spider", "12%, rare. Berayun dan menembakkan jaring"],
+          ["The Train", "25%. A-Train: lari super cepat"],
+          ["Transparent", "20.7%, common. Menghilang lalu menyerang dari belakang"],
+          ["Jumper", "27.5%, common. Teleport, juga untuk kabur saat kena stun"],
         ],
         en: [
-          ["Bomb Site", "Flight, air combat, a dive, an explosion (20-second cooldown), direct hit and human missile. Can lift cars and rip open heavy doors like the bank vault", "A new legendary since 24 December, from Serum V and V-1. Resists damage for a moment after a dive, but flies slower on low HP. Since 25 December his grab and dive slam one-shot low-HP players less often. Since 26 December diving costs him far less of his own HP, and people he grabs break free after 1.5 seconds over water. One more ability is on the way"],
-          ["Storm", "An m1 dash, lightning bolts, a spear, stormquake and a beam. The beam can grab, swing and throw helicopters and small boats", "Also called Stormfront. A new epic since 24 December, on the same tier as Telekinesis. Her full combo was toned down on 25 December, then her beam, spear and stormquake were buffed the same day. Stronger against cybernetics and shields"],
-          ["Homelander", "Flight, laser eyes, X-ray, a neck grab that can throw people, and Uproot from the genetics lab", "Also called the Patriot. Heavy hits can cancel his laser or knock him out of the air. X-ray is a toggle that lasts up to 20 seconds. Since 26 December fast flight uses more stamina. Since 27 December 45 damage within 0.5 seconds is enough to shoot him out of the sky, so rifles like the AK can do it with body shots. His fast-flight grab now works on anyone with PvP on"],
-          ["Soldier Boy", "Radiation blast, a shield that can be thrown and ricochets, plus a lunge and a slam. His chest blast can be aimed upwards", "Also called Soldier Man. His shield has 580 HP and repairs itself. His radiation takes 1 power level from others"],
-          ["Telekinesis", "Lifts buildings and bodies, rides rocks, and Upheaval, which can lift cars", "Infinity unlocks at power level 5 and works passively. Upheaval is unlocked at the genetics lab"],
-          ["Spider", "Web swing, web shots, slingshot and wall climbing", "12% odds from Serum V and 25% less damage taken, both from the 19 December notes. Heavily buffed on 26 December: tankier, harder punches with a short dash, and far cheaper swinging"],
-          ["A-Train", "Super-fast sprint that can cross water, slow time, and a ground drag at mastery 3", "Heavy shots to the legs stop his run, with a 3-second cooldown"],
-          ["Jumper", "Teleporting, plus punches (M1) that teleport at mastery 3", "Has a panic teleport to escape ragdolls and stuns"],
-          ["Translucent", "Attacks from behind", "Attacks from behind deal +15%, with extra limb damage and bleed"],
+          ["The Patriot", "1.2%, legendary. Homelander: flight and laser eyes"],
+          ["Bomb Site", "1.6%, legendary. Flies like a missile, then explodes"],
+          ["Soldier Man", "2%, legendary. Soldier Boy: a shield and radiation"],
+          ["Telekinesis", "5%, epic. Lifts cars, buildings and players"],
+          ["Storm", "5%, epic. Flies and fires lightning"],
+          ["Spider", "12%, rare. Swings and shoots webs"],
+          ["The Train", "25%. A-Train: super-fast running"],
+          ["Transparent", "20.7%, common. Turns invisible and strikes from behind"],
+          ["Jumper", "27.5%, common. Teleports, also to escape stuns"],
         ],
       },
     },
   ],
   angka: [
+    halaman("powers", "Powers", power, {
+      judul: t("Panduan Semua Power SUPES", "SUPES Powers Guide"),
+      topik: t("Tombol, Overboost & Mastery", "Controls, Overboost & Mastery"),
+      kartu: t("Tombol, overboost, dan mastery sembilan power", "Buttons, overboost and mastery of all nine powers"),
+      ringkas: t("Tombol dan cooldown tiap power SUPES, yang berubah di level 5, dan cara melawan The Patriot.", "Buttons and cooldowns of every SUPES power, what changes at level 5, and how to bring down The Patriot."),
+      utama: { id: "Gambar resmi SUPES: pemain menembakkan laser ke arah mobil polisi", en: "Official SUPES artwork: a player firing lasers at police cars" },
+      fakta: [[t("Power", "Powers"), t("9", "9")], [t("Legendary", "Legendary"), t("3", "3")], [t("Overboost", "Overboost"), t("Level 5", "Level 5")]],
+    }),
+    halaman("serum-prestige", "Serum V & Prestige", serum, {
+      judul: t("Panduan Serum V & Prestige SUPES", "SUPES Serum V & Prestige Guide"),
+      topik: t("Peluang, Resep & Affinity", "Odds, Recipes & Affinity"),
+      kartu: t("Peluang, resep, level 5, dan affinity", "Odds, recipes, level 5 and affinity"),
+      ringkas: t("Peluang Serum V dan V-1, resepnya, cara aman ke level 5, syarat prestige, dan cara kerja affinity.", "Serum V and V-1 odds, recipes, the safe way to level 5, prestige requirements and how affinity works."),
+      utama: { id: "Gambar resmi SUPES: supe berlari dengan jejak listrik biru", en: "Official SUPES artwork: a supe running with a blue electric trail" },
+      fakta: [[t("Legendary", "Legendary"), t("4.8%", "4.8%")], [t("Pity", "Pity"), t("50 roll", "50 rolls")], [t("Prestige I", "Prestige I"), t("Level 70", "Level 70")]],
+    }),
     {
       judul: t("Serum V, V-1, dan Rokakaka", "Serum V, V-1 and Rokakaka"),
       ket: t("Dari catatan update resmi. Peluang yang tidak ditulis developer tidak kami tebak.", "From the official update notes. We do not guess odds the developer never published."),
       baris: [
-        { nama: "Serum V", id: "Memberi power acak. Dosis berikutnya menaikkan level power-mu, sampai level 5.", en: "Gives a random power. Further doses raise your power level, up to level 5." },
+        { nama: "Serum V", kelas: "serum-prestige", id: "Memberi power acak. Dosis berikutnya menaikkan level power-mu, sampai level 5.", en: "Gives a random power. Further doses raise your power level, up to level 5." },
         { nama: "V-1", id: "Langsung menaikkan power ke level maksimal dan jauh lebih langka. Sejak 24 Desember peluang power-nya 30% Homelander (the Patriot), 40% Soldier Boy, dan 30% Bomb Site.", en: "Takes any power straight to max level and is far rarer. Since 24 December its odds are 30% Homelander (the Patriot), 40% Soldier Boy and 30% Bomb Site." },
         { nama: "Temp V", id: "Power sementara. Didapat dari hadiah login hari ke-3 dan beberapa dealer.", en: "A temporary power. It comes from the day 3 login reward and some dealers." },
-        { nama: "Pity", id: "Sejak 24 Desember Serum V punya pity legendary di 50 roll. Pity dari 19 Desember menjamin Homelander, Soldier Boy, atau A-Train. Developer tidak menyebut apakah yang lama itu masih berlaku.", en: "Since 24 December Serum V has a legendary pity at 50 rolls. The pity from 19 December guaranteed Homelander, Soldier Boy or A-Train. The developer has not said whether that older one still applies." },
+        { nama: "Pity", kelas: "serum-prestige", id: "Setelah 50 roll power tanpa legendary, Serum V menjamin satu. Hitunganmu terlihat di layar peluang Serum V.", en: "After 50 power rolls without a legendary, Serum V guarantees one. Your count shows on the Serum V odds screen." },
         { nama: t("Rokakaka", "Rokakaka"), id: "Buah untuk mereset power supaya bisa diundi lagi. Ada di peti langka, oil rig, airdrop, dan kadang di dealer. Maksimal bawa 10.", en: "A fruit that resets your power so you can roll again. Found in rare chests, on the oil rig, in airdrops and sometimes at dealers. You can carry up to 10." },
         { nama: t("Batas bawa", "Carry limit"), id: "3 Serum V di inventory dan 3 lagi di vault. Gamepass menambah masing-masing 1.", en: "3 Serum V in your inventory and 3 more in your vault. A gamepass adds 1 to each." },
-        { nama: "Overdose", id: "Dosis berlebih bisa membunuhmu. Kalau power sudah level maksimal, gamenya tidak mengizinkanmu memakai Serum V.", en: "Too much can kill you. Once your power is at max level, the game no longer lets you use Serum V." },
+        { nama: "Overdose", id: "Di level 4, Serum V punya peluang 50% untuk membunuhmu. V-1 aman. Kalau power sudah level maksimal, gamenya tidak mengizinkanmu memakai Serum V.", en: "At level 4 a Serum V has a 50% chance to kill you. V-1 is safe. Once your power is at max level, the game no longer lets you use Serum V." },
       ],
     },
     {
@@ -113,11 +146,12 @@ export default {
     },
     {
       judul: t("Prestige dan genetics lab", "Prestige and the genetics lab"),
-      ket: t("Hadir 24 Desember. Syarat naik prestige tidak ditulis di catatan update, tapi ada halaman panduannya di dalam game.", "Added on 24 December. The update notes do not say what a prestige requires, but the game has a guide page for it."),
+      ket: t("Hadir 24 Desember. Syaratnya dari Trello resmi.", "Added on 24 December. The requirements come from the official Trello."),
       baris: [
-        { nama: "Prestige", id: "Ada prestige rank, prestige skin, badge untuk prestige I sampai V, dan affinity roll. Kalau kamu sudah bisa naik prestige, sebuah penanda mengarah ke Dezer. PvP yang menyala paksa di bawah level 8 untuk pemain prestige sudah diperbaiki.", en: "There are prestige ranks, prestige skins, badges for prestige I to V, and affinity rolls. Once you can prestige, a marker points you to Dezer. PvP being forced on below level 8 for prestiged players has been fixed." },
-        { nama: "Genetics lab", id: "Ada di dalam ruang cybernetics, tempat passive affinity roll dan lab ability.", en: "It sits inside the cybernetics room and offers passive affinity rolls and lab abilities." },
-        { nama: "Lab ability", id: "Baru ada dua: Upheaval untuk Telekinesis dan Uproot untuk Homelander. Uproot sekarang cukup prestige 1. Developer akan menambah lagi.", en: "Two so far: Upheaval for Telekinesis and Uproot for Homelander. Uproot now needs only prestige 1. The developer plans to add more." },
+        { nama: "Prestige", kelas: "serum-prestige", id: "Temui Dezer di Downtown, dekat bank, dengan $200,000. Prestige I butuh level 70. Kamu kembali ke level 0, tapi uang, senjata, mobil, dan unlock-mu tetap ada.", en: "Find Dezer Downtown, near the bank, with $200,000. Prestige I needs level 70. You go back to level 0, but keep your cash, guns, cars and unlocks." },
+        { nama: "Affinity", kelas: "serum-prestige", id: "Prestige memberi affinity roll, yang menaikkan peluang satu legendary, satu epic, dan satu common.", en: "Prestige gives affinity rolls, which raise the odds of one legendary, one epic and one common." },
+        { nama: "Genetics lab", kelas: "serum-prestige", id: "Ada di selokan, di dalam Shrine's Palace. Di sini kamu memakai affinity roll dan membuka lab ability.", en: "It is in the sewers, inside Shrine's Palace. This is where you use affinity rolls and unlock lab abilities." },
+        { nama: "Lab ability", kelas: "powers", id: "Sudah ada tiga: Upheaval untuk Telekinesis, Uproot untuk The Patriot, dan Super jump untuk Soldier Man. Semuanya butuh prestige 1 dan mastery rank 4.", en: "Three so far: Upheaval for Telekinesis, Uproot for The Patriot and Super jump for Soldier Man. All need prestige 1 and mastery rank 4." },
       ],
     },
     {
@@ -125,7 +159,7 @@ export default {
       ket: t("Aturan sejak 15 Desember, dengan perubahan 19 dan 24 Desember.", "Rules since 15 December, with the changes of 19 and 24 December."),
       baris: [
         { nama: "Common", id: "Turun 1 level setelah 3 kali mati.", en: "Loses 1 level after 3 deaths." },
-        { nama: "Epic", id: "Turun 1 level setelah 2 kali mati.", en: "Loses 1 level after 2 deaths." },
+        { nama: t("Rare dan epic", "Rare and epic"), id: "Turun 1 level setelah 2 kali mati.", en: "Loses 1 level after 2 deaths." },
         { nama: t("Level 5 boosted", "Boosted level 5"), id: "Turun 1 level setiap kali mati.", en: "Loses 1 level on every death." },
         { nama: "NPC", id: "Mati karena NPC di server biasa tidak menurunkan level power.", en: "Dying to NPCs on standard servers does not cost power levels." },
         { nama: t("Mati berturut-turut", "Dying twice in a row"), id: "Setelah dibunuh pemain, ada jeda aman 3 menit. Terbunuh lagi di waktu itu tidak menghilangkan gear atau power recovery-mu.", en: "After a player kills you there is a 3-minute grace. Getting killed again in that time does not cost your gear or power recovery." },
