@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T04:22:46.198Z",
+ "updatedAt": "2026-12-27T04:52:41.355Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -32,7 +32,7 @@
   "1583710403215630387": "1586581252352381022",
   "1583839939781599292": "1586502848714121480",
   "1584088213268594859": "1586386811641528366",
-  "1584114733475438642": "1586597917584527462",
+  "1584114733475438642": "1586605730226507797",
   "1584467313623699549": "1586294402022641778",
   "1584487925129805874": "1586596512367120387",
   "1584636479571886150": "1586434184677695650",
@@ -42,30 +42,6 @@
   "1586003492919709857": "1586218666427682869"
  },
  "pesan": [
-  {
-   "id": "1584783982581653555",
-   "waktu": "2026-12-22T04:05:45.310000+00:00",
-   "game": "wuwa",
-   "platform": "mobile",
-   "server": "Wuthering Waves Official",
-   "url": "https://discord.com/channels/963760374543450182/996616891802075146/1584430494643134538",
-   "channelAsal": "Wuthering Waves Official #twitter-feed",
-   "kode": [],
-   "kandidat": [],
-   "cuplikan": "Hello Rovers! **Wuthering_Waves** just posted a new Tweet! <a:ChixiaWave:1092659079207473234> <https://twitter.com/Wuthering_Waves/status/2134861418348576785> Wuthering Waves EP—Anna - \"APPETITE\" No point in hiding. You can't deny it, my APPETITE. Production: Wuthering Waves Voca"
-  },
-  {
-   "id": "1584784032926011454",
-   "waktu": "2026-12-22T04:05:57.313000+00:00",
-   "game": "wuwa",
-   "platform": "mobile",
-   "server": "Wuthering Waves Official",
-   "url": "https://discord.com/channels/963760374543450182/996616891802075146/1584609578094694431",
-   "channelAsal": "Wuthering Waves Official #twitter-feed",
-   "kode": [],
-   "kandidat": [],
-   "cuplikan": "Hello Rovers! **Wuthering_Waves** just posted a new Tweet! <a:ChixiaWave:1092659079207473234> <https://twitter.com/Wuthering_Waves/status/2134982231122989075> Wuthering Waves Fan Creation Event \"Lilies in a Dying Dream\" has concluded, and we want to express our heartfelt apprecia"
-  },
   {
    "id": "1584784332482945074",
    "waktu": "2026-12-22T04:07:08.733000+00:00",
@@ -16255,6 +16231,37 @@
    "kode": [],
    "kandidat": [],
    "cuplikan": "Because these fixes are taking me a while, here is my plan. When the fixes are done and I reboot, there will be an aura blessing that gives x1.25 Pollen and Convert rate that lasts all week. Then, next Saturday and Sunday, there will be an aura that grants x2 Pollen/Convert rate."
+  },
+  {
+   "id": "1586605687260315648",
+   "waktu": "2026-12-27T04:43:16.196Z",
+   "game": "steal-an-anime-pack",
+   "platform": "roblox",
+   "server": "Steal an Anime Pack",
+   "url": "https://discord.com/channels/1563463451089571970/1563855255832367184/1586605362809806900",
+   "channelAsal": null,
+   "kode": [],
+   "gambar": 3,
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "",
+   "gambarSejak": "2026-12-27T04:52:41.306Z"
+  },
+  {
+   "id": "1586605730226507797",
+   "waktu": "2026-12-27T04:43:35.077Z",
+   "game": "steal-an-anime-pack",
+   "platform": "roblox",
+   "server": "Steal an Anime Pack",
+   "url": "https://discord.com/channels/1563463451089571970/1563855255832367184/1586605442002325597",
+   "channelAsal": null,
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "huge credits to : <@823912876892225548>",
+   "ai": true
   }
  ]
 }

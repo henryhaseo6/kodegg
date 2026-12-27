@@ -1193,10 +1193,41 @@
     }
    ]
   },
+  "roblox:slap-volleyball": {
+   "nama": "Slap Volleyball",
+   "slug": "slap-volleyball",
+   "pemain": 17595,
+   "jenis": "baru",
+   "sejak": "2026-12-27T04:57:56.898Z",
+   "kode": [
+    {
+     "code": "NEWYEAR",
+     "reward": null,
+     "baru": true,
+     "s": "096a37da28",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "resmi": []
+     }
+    }
+   ],
+   "titip": [
+    {
+     "code": "NEWYEAR",
+     "reward": "",
+     "denSejak": "2026-12-27T04:52:43.424Z",
+     "firstSeenAt": "2026-12-27T04:53:19.586Z",
+     "lemah": true,
+     "date": "2026-12-27T04:52:43.424Z"
+    }
+   ]
+  },
   "roblox:mechanic-legends-wffi": {
    "nama": "Mechanic Legends",
    "slug": "mechanic-legends-wffi",
-   "pemain": 2995,
+   "pemain": 2869,
    "jenis": "baru",
    "sejak": "2026-12-27T04:29:12.113Z",
    "kode": [
