@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T14:42:14.572Z",
+ "updatedAt": "2026-12-27T14:52:04.975Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -5602,6 +5602,23 @@
    }
   ],
   "kizuna": [
+   {
+    "id": "1586756246084657194",
+    "waktu": "2026-12-27T14:35:39.738Z",
+    "url": "https://discord.com/channels/1534551286375120979/1534697209566728252/1586754443230191838",
+    "jenis": "update",
+    "kode": [
+     "PEEKABOOOFDOOM"
+    ],
+    "judul": {
+     "id": "Perbaikan false ban Peek-a-boo",
+     "en": "Peek-a-boo false ban fix"
+    },
+    "isi": {
+     "id": "Masalah false ban sudah diperbaiki dan sekitar 60 pemain yang terkena akan di-unban tanpa perlu appeal.",
+     "en": "The false ban issue has been fixed, and the roughly 60 players who were hit will be unbanned without needing to appeal."
+    }
+   },
    {
     "id": "1586572871600181343",
     "waktu": "2026-12-26T21:38:42.771Z",
@@ -13718,7 +13735,8 @@
   "1586746840315854952": "5005c0a3f2ce",
   "1586747237885546658": "3074800650f5",
   "1586753442955919421": "4d6fbe087e0b",
-  "1586753368292986964": "fc0749eb21e1"
+  "1586753368292986964": "fc0749eb21e1",
+  "1586756246084657194": "d80b9dba4ccf"
  },
  "ditahan": []
 }
