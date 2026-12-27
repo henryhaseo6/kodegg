@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T09:11:03.144Z",
+ "updatedAt": "2026-12-27T09:41:55.259Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -4655,6 +4655,34 @@
    }
   ],
   "gov": [
+   {
+    "id": "1586678115936116863",
+    "waktu": "2026-12-27T09:13:50.339Z",
+    "url": "https://discord.com/channels/946719263866101821/946719766758973460/1586673453740724390",
+    "jenis": "update",
+    "judul": {
+     "id": "Domain PC Launcher diganti, update launcher dirilis",
+     "en": "PC Launcher domain replaced in latest update"
+    },
+    "isi": {
+     "id": "Domain PC Launcher yang tidak dikelola tim diganti dengan domain resmi lewat update PC Launcher terbaru. Tutup PC Launcher lalu buka lagi supaya update terpasang.",
+     "en": "The PC Launcher domain that was not under the team's management was replaced with an officially managed one in the latest PC Launcher update. Close the PC Launcher and restart it to apply the update."
+    },
+    "rincian": {
+     "id": [
+      "Fungsi domain: dipakai untuk memuat berkas tampilan launcher yang tersimpan di PC, seperti layar login, layar utama, dan pop-up",
+      "Hasil pemeriksaan: tidak ditemukan tanda PC Launcher diubah pihak lain atau ancaman keamanan terkait domain ini",
+      "Kemungkinan masalah: kalau berkas pengaturan redirecturl.ini tidak normal, PC Launcher bisa mengirim permintaan ke server luar domain tersebut",
+      "Tindak lanjut: domain lain yang terkait PC Launcher sudah diperiksa untuk mencegah masalah serupa"
+     ],
+     "en": [
+      "Domain purpose: it was used to load launcher interface files stored on the PC, such as the login screen, main screen and pop-ups",
+      "Investigation result: no signs of PC Launcher tampering or security threats related to this domain were found",
+      "Possible issue: if the redirecturl.ini configuration file was abnormal, the PC Launcher could send requests to the domain's external server",
+      "Follow-up: other domains associated with the PC Launcher were reviewed to help prevent similar issues"
+     ]
+    }
+   },
    {
     "id": "1584467160372084809",
     "waktu": "2026-12-21T06:49:52.756Z",
@@ -13461,7 +13489,8 @@
   "1586638008801689772": "dc7a41dfbafb",
   "1586644263771308143": "42a5fc4279d4",
   "1586660167343153217": "6303962e7f60",
-  "1586669365309349930": "8e54da2ab22e"
+  "1586669365309349930": "8e54da2ab22e",
+  "1586678115936116863": "2d36540370d1"
  },
  "ditahan": []
 }
