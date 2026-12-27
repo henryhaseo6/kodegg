@@ -3,6 +3,14 @@
 export const t = (id, en) => ({ id, en });
 export const UKURAN = {
   "affinity": [900, 572],
+  "anti-supe-rounds": [569, 78],
+  "blowtorch": [176, 213],
+  "cyberware-marker": [300, 68],
+  "dealer-tent": [285, 259],
+  "heist-rewards": [440, 470],
+  "neutraliser-rounds": [540, 78],
+  "rounds": [740, 165],
+  "slayer-sword": [510, 450],
   "affinity-42": [900, 138],
   "controls-soldier": [310, 215],
   "dezer": [300, 310],

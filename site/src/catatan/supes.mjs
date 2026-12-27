@@ -11,7 +11,9 @@
 // kemampuan yang sama (laser, terbang; perisai). Patch 25 Des memakai kedua nama Homelander untuk satu bug yang sama.
 // Sengaja TIDAK ditulis: harga Robux, nama staf, lowongan, urusan internal server. Tak ada yang diuji di dalam game.
 // Trello resminya (file ekspor dari pemilik situs, 27 Des 2026; terakhir diubah 25 Des 01.09 UTC) dipakai untuk peluang, prestige, tombol, dan
-// hadiah kode; halaman per topiknya di supes-power.mjs dan supes-serum.mjs.
+// hadiah kode; halaman per topiknya di supes-power.mjs, supes-serum.mjs, supes-cyberware.mjs, dan supes-anti-supe.mjs.
+import { antiSupe } from "./supes-anti-supe.mjs";
+import { cyberware } from "./supes-cyberware.mjs";
 import { ikon } from "./supes-gambar.mjs";
 import { power } from "./supes-power.mjs";
 import { serum } from "./supes-serum.mjs";
@@ -39,7 +41,7 @@ export default {
   },
   gambarMilik: "bird game okey",
   gambarAsal: t("dari halaman resminya di Roblox", "comes from its official Roblox page"),
-  diperbarui: "2026-12-27T10:31:00Z",
+  diperbarui: "2026-12-27T10:54:00Z",
   ringkas: t(
     "SUPES adalah game pertarungan open world di Roblox dari grup bird game okey. Kamu mulai sebagai penjahat biasa, membeli senjata dan mobil, merampok bank bersama crew, lalu melawan para supe atau menjadi salah satunya lewat Serum V. Mati berarti kehilangan sebagian besar barang yang tidak diasuransikan. Rilis 4 Desember 2026, gamenya sudah dikunjungi lebih dari 3 juta kali.",
     "SUPES is an open world fighting game on Roblox by the group bird game okey. You start as an ordinary criminal, buy guns and cars, rob banks with your crew, and then fight the supes or become one with Serum V. Dying costs you most of the loot you have not insured. Released on 4 December 2026, it has already passed 3 million visits.",
@@ -67,7 +69,7 @@ export default {
   kelas: {
     topik: true,
     judul: t("Panduan per topik", "Guides by topic"),
-    ket: t("Halaman bergambar yang lebih rinci: tombol dan bonus tiap power, lalu peluang serum, prestige, dan affinity.", "Illustrated pages with more detail: the buttons and bonuses of every power, then serum odds, prestige and affinity."),
+    ket: t("Halaman bergambar yang lebih rinci: tombol tiap power, peluang serum dan prestige, semua implan, serta cara melawan supe tanpa power.", "Illustrated pages with more detail: the buttons of every power, serum odds and prestige, every implant, and how to fight supes without a power."),
   },
   tabel: [
     {
@@ -117,6 +119,22 @@ export default {
       ringkas: t("Peluang Serum V dan V-1, resepnya, cara aman ke level 5, syarat prestige, dan cara kerja affinity.", "Serum V and V-1 odds, recipes, the safe way to level 5, prestige requirements and how affinity works."),
       utama: { id: "Gambar resmi SUPES: supe berlari dengan jejak listrik biru", en: "Official SUPES artwork: a supe running with a blue electric trail" },
       fakta: [[t("Legendary", "Legendary"), t("4.8%", "4.8%")], [t("Pity", "Pity"), t("50 roll", "50 rolls")], [t("Prestige I", "Prestige I"), t("Level 70", "Level 70")]],
+    }),
+    halaman("cyberware", "Cyberware", cyberware, {
+      judul: t("Panduan Cyberware SUPES", "SUPES Cyberware Guide"),
+      topik: t("Semua Implan, Bahan & Harga", "Every Implant, Material & Price"),
+      kartu: t("Sembilan implan, bahannya, dan cara memperbaikinya", "Nine implants, their materials and how to repair them"),
+      ringkas: t("Efek, bahan, dan harga sembilan implan SUPES, cara mengisi power cell, dan titik lemahnya.", "What all nine SUPES implants do, their materials and prices, how to charge power cells, and their weak spots."),
+      utama: { id: "Gambar resmi SUPES: perampok bertopeng membawa tabung V-1 dari kereta lapis baja, dikejar helikopter polisi", en: "Official SUPES artwork: a masked robber carrying a V-1 canister off an armoured train, chased by a police helicopter" },
+      fakta: [[t("Implan", "Implants"), t("9", "9")], [t("Slot", "Slots"), t("6", "6")], [t("Tingkat", "Marks"), t("Mk I sampai V", "Mk I to V")]],
+    }),
+    halaman("anti-supe", "Supe Slayer", antiSupe, {
+      judul: t("Panduan Supe Slayer & Rare Dealer SUPES", "SUPES Supe Slayer & Rare Dealer Guide"),
+      topik: t("Pedang & Peluru", "Sword & Rounds"),
+      kartu: t("Pedang, peluru anti-supe, dan harga Rare Dealer", "The sword, anti-supe rounds and Rare Dealer prices"),
+      ringkas: t("Cara mendapat pedang Supe Slayer, beda tiap peluru khusus, lokasi Rare Dealer, dan harga barangnya.", "How to get the Supe Slayer sword, how the special rounds differ, where the Rare Dealer is, and his prices."),
+      utama: { id: "Gambar resmi SUPES: tiga perampok bersenjata di ruang brankas, dengan supe bermata merah di belakang mereka", en: "Official SUPES artwork: three armed robbers in a bank vault with a red-eyed supe behind them" },
+      fakta: [[t("Rare Dealer", "Rare Dealer"), t("Tiap 30 menit", "Every 30 minutes")], [t("Lokasi", "Places"), t("4", "4")], [t("Peluru khusus", "Special rounds"), t("5 jenis", "5 kinds")]],
     }),
     {
       judul: t("Serum V, V-1, dan Rokakaka", "Serum V, V-1 and Rokakaka"),
@@ -170,9 +188,9 @@ export default {
       judul: t("Cybernetics", "Cybernetics"),
       ket: t("Hadir 19 Desember untuk pemain tanpa power, lalu ditambah dan diperkuat 24 dan 25 Desember. Tiga di antaranya dilemahkan 26 Desember.", "Added on 19 December for players without a power, then expanded and buffed on 24 and 25 December. Three of them were nerfed on 26 December."),
       baris: [
-        { nama: t("Tempatnya", "Where"), id: "Lab di dalam sewers. Kamu bisa memasang penanda arah ke sana dari map. Penjaganya membiarkan supe masuk selama tidak memulai perkelahian.", en: "The lab inside the sewers. You can set a waypoint to it from the map. Its security lets supes in unless they start fighting." },
-        { nama: t("Bahan", "Materials"), id: "Isi ulang dead power cell di power box, yang sekarang juga ada di dalam lab. Bagiannya dari loot, toko, dan misi.", en: "Charge dead power cells at power boxes, and the lab now has one inside. Parts come from loot, shops and missions." },
-        { nama: t("Pilihan", "Options"), id: "Arm cannon, supe jammer, shield generator, reinforced heart, heart pump, leg braces, sandevistan, dan gorilla arms. Ada juga speedster heart, yang ditulis developer \"for the train\".", en: "Arm cannon, supe jammer, shield generator, reinforced heart, heart pump, leg braces, sandevistan and gorilla arms. There is also a speedster heart, which the developer lists as \"for the train\"." },
+        { nama: t("Tempatnya", "Where"), kelas: "cyberware", id: "Lab di dalam sewers. Kamu bisa memasang penanda arah ke sana dari map. Penjaganya membiarkan supe masuk selama tidak memulai perkelahian.", en: "The lab inside the sewers. You can set a waypoint to it from the map. Its security lets supes in unless they start fighting." },
+        { nama: t("Bahan", "Materials"), kelas: "cyberware", id: "Isi ulang dead power cell di power box, yang sekarang juga ada di dalam lab. Bagiannya dari loot, toko, dan misi.", en: "Charge dead power cells at power boxes, and the lab now has one inside. Parts come from loot, shops and missions." },
+        { nama: t("Pilihan", "Options"), kelas: "cyberware", id: "Arm cannon, supe jammer, shield generator, reinforced heart, heart pump, leg braces, sandevistan, dan gorilla arms. Ada juga speedster heart, yang ditulis developer \"for the train\".", en: "Arm cannon, supe jammer, shield generator, reinforced heart, heart pump, leg braces, sandevistan and gorilla arms. There is also a speedster heart, which the developer lists as \"for the train\"." },
         { nama: "Sandevistan", id: "Punya slow-mo bullets dan replay, tapi pemakaiannya dibatasi strain. Replay-nya bisa dimatikan di Settings. Sejak 26 Desember jeda antar burst lebih lama, supe tidak terlalu diperlambat, dan lebih cepat overheat.", en: "Has slow-mo bullets and a replay, but strain limits its use. You can turn the replays off in Settings. Since 26 December the wait between bursts is longer, supes are slowed less, and it overheats faster." },
         { nama: "Gorilla arms", id: "Bisa membuka paksa pintu di semua mark dan mengangkat mobil di mk 3. Juga membantumu lepas dari neck grab Homelander dan, sejak 26 Desember, grab Bomb Site.", en: "Can rip open doors at every mark and lift cars at mk 3. They also help you break out of Homelander's neck grab and, since 26 December, Bomb Site's grab." },
         { nama: "Leg braces", id: "Charged super jump terbuka sejak mk 1.", en: "The charged super jump unlocks at mk 1." },
@@ -180,7 +198,7 @@ export default {
         { nama: "Shield generator", id: "Menahan peluru dengan setengah kekuatan menurut catatan awalnya. Diperkuat 25 Desember, lalu dilemahkan 26 Desember: lebih cepat pecah, pulih lebih lambat, dan regen butuh waktu lebih lama.", en: "Blocks bullets at half strength according to the earlier notes. Buffed on 25 December, then nerfed on 26 December: it breaks faster, heals slower and takes longer to regen." },
         { nama: "Supe jammer", id: "Mematikan power supe untuk sementara. Sejak 26 Desember lock-on dan cooldown-nya lebih lama, power mati lebih singkat, dan orang yang berada di tanah tidak bisa dikunci.", en: "Turns a supe's powers off for a while. Since 26 December its lock-on and cooldown are longer, powers are off for less time, and it cannot lock onto people on the ground." },
         { nama: t("Kelemahan", "Weakness"), id: "Sejak 25 Desember cybernetics lemah saat kamu berenang di air. Damage-nya baru masuk setelah lebih dari 30 detik di air, dan jumlahnya sudah jauh dikurangi di hari yang sama. Sejak 27 Desember EMP juga mematikan implan untuk sementara.", en: "Since 25 December, cybernetics are weak to swimming in water. The damage only starts after more than 30 seconds in the water, and it was cut a lot the same day. Since 27 December, EMPs also turn your implants off for a while." },
-        { nama: t("Mod arm cannon", "Arm cannon mods"), id: "Immunity breaker dan seeker pod.", en: "Immunity breaker and seeker pod." },
+        { nama: t("Mod arm cannon", "Arm cannon mods"), kelas: "cyberware", id: "Immunity breaker memberi damage penuh ke supe, dan seeker pod menembakkan misil yang mengunci target.", en: "Immunity breaker deals full damage to supes, and seeker pod fires a missile that locks on." },
         { nama: t("Kalau rusak", "When it breaks"), id: "Implan yang mencapai 0% tidak hancur saat kamu mati. Ia mati sampai diperbaiki di Sarah. Sejak 24 Desember perbaikannya lebih murah dan implan jauh lebih awet saat kamu mati.", en: "An implant at 0% is not destroyed when you die. It stays offline until you repair it at Sarah's. Since 24 December repairs are cheaper and dying wears implants down much less." },
       ],
     },
@@ -214,12 +232,13 @@ export default {
     },
     {
       judul: t("Event, heist, dan boss di map", "Events, heists and bosses on the map"),
-      ket: t("Dari catatan update resmi, 14 sampai 27 Desember.", "From the official update notes, 14 to 27 December."),
+      ket: t("Dari catatan update resmi, 14 sampai 27 Desember, dan Trello resminya.", "From the official update notes, 14 to 27 December, and the official Trello."),
       baris: [
         { nama: "Santa", id: "Terbang tiap setengah jam dan menjatuhkan kado. Dia bisa ditembak jatuh. Supe yang bisa terbang boleh membawa kadonya sambil terbang ke pohon.", en: "Flies over every half hour and drops presents. You can shoot him down. Supes who can fly may carry the presents to the tree in the air." },
-        { nama: "Supe Slayer", id: "Boss yang menjatuhkan Supe Slayer sword. Armor dan mask-nya punya peluang 1%. Sejak 26 Desember, mengambil Supe Slayer sword kedua memberi pilihan: isi ulang nyawa milikmu atau tukar.", en: "A boss who drops the Supe Slayer sword. His armor and mask have a 1% drop chance. Since 26 December, picking up a second Supe Slayer sword asks whether to replenish the lives on yours or swap them." },
+        { nama: "Supe Slayer", kelas: "anti-supe", id: "Boss yang menjatuhkan Supe Slayer sword. Armor dan mask-nya punya peluang 1%. Sejak 26 Desember, mengambil Supe Slayer sword kedua memberi pilihan: isi ulang nyawa milikmu atau tukar.", en: "A boss who drops the Supe Slayer sword. His armor and mask have a 1% drop chance. Since 26 December, picking up a second Supe Slayer sword asks whether to replenish the lives on yours or swap them." },
+        { nama: "Rare Dealer", kelas: "anti-supe", id: "Muncul tiap 30 menit selama 8 menit di salah satu dari 4 tempat. Ia menjual senjata berat, pedang Supe Slayer, dan blowtorch.", en: "Appears every 30 minutes for 8 minutes in one of 4 places. He sells heavy weapons, the Supe Slayer sword and the blowtorch." },
         { nama: "Supe Raid", id: "World event sejak 14 Desember.", en: "A world event since 14 December." },
-        { nama: "Supe Jailbreak", id: "World event sejak 14 Desember.", en: "A world event since 14 December." },
+        { nama: "Supermax Breakout", id: "World event sejak 14 Desember, dulu bernama Supe Jailbreak. Kawal tahanannya ke helipad Oil Rig, atau buru dia.", en: "A world event since 14 December, first called Supe Jailbreak. Escort the prisoner to the Oil Rig helipad, or hunt him down." },
         { nama: "Vigil Express", id: "Heist kereta lapis baja sejak 24 Desember, dengan helikopter dan pilihan untuk membuat keretanya keluar rel. Cooldown-nya kembali 30 menit sejak 27 Desember.", en: "An armoured train heist since 24 December, with helicopters and the option to derail the train. Its cooldown is back to 30 minutes since 27 December." },
         { nama: "Raid Sub-Level 4", id: "Heist baru lainnya: menyerbu black site di dalam sewers.", en: "The other new heist: a raid on a black site in the sewers." },
         { nama: "Wanted", id: "Sampai 6 bintang sejak 24 Desember. SWAT bisa mendobrak rumahmu, jalan bisa diblokade, dan supe officer datang di bintang 5. Polisi juga bisa disuap.", en: "Up to 6 stars since 24 December. SWAT can breach your home, roads get blocked, and supe officers show up at 5 stars. You can also pay the cops off." },
