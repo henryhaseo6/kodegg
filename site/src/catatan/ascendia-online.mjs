@@ -6,7 +6,9 @@
 // Race Monarch dan peluang tiap race dibaca dari gambar panel Destiny di #announcements, 20 Des 2026 05.21 UTC.
 // Krampus dan kode XMAS yang tak jalan: tulisan developer di #announcements, 25 Des 2026 sesudah 19.35 UTC (tempelan pemilik situs 26 Des).
 // Nama item, race, lineage, blessing, dan angkanya verbatim. Tier list & build = pendapat pemain, dan
-// halamannya menyebut begitu. Tak ada yang diuji di dalam game.
+// halamannya menyebut begitu. Tak ada yang diuji di dalam game. Bagian dari ekspor 27 Des 2026: ascendia-panduan.mjs dan ascendia-topik.mjs.
+import { afk, buildSingkat, g, krampus, lokasi, naikLevel, pasar, underworld } from "./ascendia-panduan.mjs";
+import { topik } from "./ascendia-topik.mjs";
 export default {
   // Halaman /update/ dan /panduan/ (lib/halaman-game.mjs).
   halaman: {
@@ -16,22 +18,20 @@ export default {
       en: "The update history of Ascendia Online from its official Discord since it went public on 27 November 2026: Gloomweaver, Floor 2, Sin of Wrath, Floor 3, the Monarch race, and the codes.",
     },
     panduan: {
-      id: "Race, lineage, dan blessing terbaik menurut pemain, peluang tiap race, level monster Floor 3, dan lokasi dua boss rahasia.",
-      en: "Player picks for race, lineage and blessing, the odds of every race, Floor 3 monster levels, and both secret bosses.",
+      id: "Build dan tier list Ascendia Online, rute level 1 sampai 200, event Krampus, lokasi boss tiap floor, AFK, dan Market.",
+      en: "Ascendia Online builds and tier list, the route from level 1 to 200, the Krampus event, boss locations, AFK and the Market.",
     },
   },
-  diperbarui: "2026-12-27T05:24:00Z",
+  diperbarui: "2026-12-27T17:31:00Z",
   ringkas: {
-    id: "Ascendia Online adalah MMORPG di Roblox dari Joycade Studios, dengan dunia yang dibagi per floor dan terinspirasi dari Swordburst 2. Gamenya dibuka untuk umum 27 November 2026 dan sudah dikunjungi lebih dari 3 juta kali. Update besarnya keluar setiap Sabtu. Kodenya memberi race, lineage, dan blessing spins, atau drop rate 3x.",
-    en: "Ascendia Online is an MMORPG on Roblox by Joycade Studios, with a world split into floors and inspired by Swordburst 2. It went public on 27 November 2026 and has passed 3 million visits. Big updates arrive every Saturday. Its codes give race, lineage and blessing spins, or a 3x drop rate.",
+    id: "Ascendia Online adalah MMORPG di Roblox dari Joycade Studios, dengan dunia yang dibagi per floor dan terinspirasi dari Swordburst 2. Gamenya dibuka untuk umum 27 November 2026 dan sudah dikunjungi lebih dari 4 juta kali. Update besarnya keluar setiap Sabtu. Kodenya memberi race, lineage, dan blessing spins, atau drop rate 3x.",
+    en: "Ascendia Online is an MMORPG on Roblox by Joycade Studios, with a world split into floors and inspired by Swordburst 2. It went public on 27 November 2026 and has passed 4 million visits. Big updates arrive every Saturday. Its codes give race, lineage and blessing spins, or a 3x drop rate.",
   },
   mendatang: [
     {
-      // Pengumuman 25 Des 07.31 UTC menulis 20:00 UTC, tapi semenit kemudian (07.32) developer mengirim 19:00 UTC dengan
-      // keterangan "update time ^". Event resminya di Roblox juga 19:00 UTC sampai 26 Des 16:00 UTC (dibaca 25 Des sesudah 08 UTC).
-      sampai: "2026-12-26T16:00:00Z",
-      id: ["XMAS EVENT sampai 26 Desember, 23.00 WIB", "Itu jadwal di halaman event Roblox-nya. Isinya dungeon Natal dengan boss dan senjata eksklusif, dan pemain level 15 ke atas bisa masuk. Health boss-nya, Krampus, sudah dipotong setengah dan damage yang dibutuhkan sekarang 600k. Pemain di bawah level 130 memberi minimal 2.5k damage."],
-      en: ["XMAS EVENT until 26 December, 16:00 UTC", "That is the time on its Roblox event page. It has a Christmas dungeon with an exclusive boss and weapon, open to players from level 15. The boss, Krampus, had its health cut in half, and the required damage is now 600k. Players under level 130 deal at least 2.5k damage."],
+      sampai: "2026-12-28T14:38:00Z",
+      id: ["ANUBISFIX berakhir sekitar 28 Desember, 21.38 WIB", "Jamnya dihitung dari pengumuman developer."],
+      en: ["ANUBISFIX ends around 28 December, 14:38 UTC", "The time is counted from the developer's announcement."],
     },
     {
       sampai: "2027-01-01T07:31:00Z",
@@ -39,14 +39,10 @@ export default {
       en: ["UPDATESOON lasts a week, until around 1 January, 07:31 UTC", "It gives 5 Race Spins and 2 Blessing Spins. The time is counted from the 25 December announcement, because the developer only wrote that the code lasts 1 week."],
     },
     {
-      sampai: "2026-12-26T14:38:00Z",
-      id: ["ANUBIS dan FLOOR3NEW berakhir sekitar 26 Desember, 21.38 WIB", "ANUBIS memberi 3 Blessing Spins, dan FLOOR3NEW memberi drop rate 3x selama 20 menit."],
-      en: ["ANUBIS and FLOOR3NEW end around 26 December, 14:38 UTC", "ANUBIS gives 3 Blessing Spins, and FLOOR3NEW gives a 3x drop rate for 20 minutes."],
-    },
-    {
-      sampai: "2026-12-28T14:38:00Z",
-      id: ["Kode berikutnya berakhir 27 dan 28 Desember, sekitar 21.38 WIB", "LOVEUGUYS dan FORTHECOM sampai 27 Desember, lalu ANUBISFIX sampai 28 Desember."],
-      en: ["The next codes end on 27 and 28 December, around 14:38 UTC", "LOVEUGUYS and FORTHECOM last until 27 December, and ANUBISFIX until 28 December."],
+      // Plat di #general, 27 Des 2026 04.05 UTC: "gonna be added wit floor 4 on saturday".
+      sampai: "2027-01-02T23:59:00Z",
+      id: ["Floor 4 direncanakan Sabtu, 2 Januari", "Developer menyebutnya di chat Discord, belum lewat pengumuman resmi, jadi jadwalnya masih bisa mundur."],
+      en: ["Floor 4 is planned for Saturday, 2 January", "The developer mentioned it in the Discord chat, not in an official announcement, so it can still slip."],
     },
   ],
   ejaan: [
@@ -55,9 +51,7 @@ export default {
     { kode: "ZEUSXMAS", id: "ZEUS dan XMAS disambung, huruf besar semua", en: "ZEUS and XMAS joined together, all capitals" },
     { kode: "ZeusFix", id: "huruf Z dan F besar, sisanya kecil", en: "a capital Z and F, the rest in lower case" },
     { kode: "IBYISGOATED", id: "IBY, IS, dan GOATED disambung, huruf besar semua", en: "IBY, IS and GOATED joined together, all capitals" },
-    { kode: "FLOOR3NEW", id: "FLOOR, angka 3, lalu NEW, tanpa spasi", en: "FLOOR, the number 3, then NEW, no spaces" },
     { kode: "WhoDecidedThat", id: "tiga kata disambung, tiap kata diawali huruf besar", en: "three words joined together, each with a capital letter" },
-    { kode: "GoatedCommunity", id: "huruf G dan C besar, sisanya kecil", en: "a capital G and C, the rest in lower case" },
     { kode: "FADE", id: "semuanya huruf besar", en: "all capitals" },
   ],
   ditolak: {
@@ -67,11 +61,11 @@ export default {
   tier: {
     judul: { id: "Race, Lineage, dan Blessing terbaik", en: "Best Races, Lineages and Blessings" },
     ket: {
-      id: "Ini pendapat pemain, bukan tier list resmi. Daftarnya disusun pemain di forum panduan Discord resmi Ascendia dan terakhir diubah 15 Desember 2026, sebelum Floor 3 dan race Monarch keluar.",
-      en: "This is player opinion, not an official tier list. It was put together by players in the guide forum of Ascendia's official Discord and last changed on 15 December 2026, before Floor 3 and the Monarch race came out.",
+      id: "Ini pendapat pemain, bukan tier list resmi. Daftarnya disusun pemain di forum panduan Discord resmi Ascendia. Race dan lineage-nya terakhir diubah 20 Desember 2026, sesudah race Monarch keluar. Bagian blessing-nya lebih tua, dari 17 Desember. Di chat seminggu kemudian, banyak pemain menaruh Hanma lebih rendah dan Heavenly Restriction lebih tinggi.",
+      en: "This is player opinion, not an official tier list. It was put together by players in the guide forum of Ascendia's official Discord. The races and lineages were last changed on 20 December 2026, after the Monarch race came out. The blessings are older, from 17 December. In the chat a week later, many players ranked Hanma lower and Heavenly Restriction higher.",
     },
     daftar: [
-      { nama: { id: "Race", en: "Race" }, S: "Cyborg, Viltrumite", A: "Angel, Demon" },
+      { nama: { id: "Race", en: "Race" }, S: "Monarch (SSS), Cyborg, Viltrumite", A: "Angel, Demon" },
       { nama: { id: "Lineage", en: "Lineage" }, S: "Otsutsuki, Hanma, Ackerman", A: "Gojo, Kamado" },
       { nama: { id: "Blessing", en: "Blessing" }, S: "Sin of Wrath, Godspeed", A: "Phoenix, Sunshine, Heavenly Restriction" },
     ],
@@ -80,7 +74,15 @@ export default {
       en: "Sunshine moves up to S when paired with the Divine Axe Rhitta. At the bottom of the list are High Elf, Beastkin, Elf and Human for races; Tanaka, Ishi and Yamada for lineages; and Thunder Breathing for blessings.",
     },
   },
+  // Halaman topik di /panduan/<slug>/ (ascendia-topik.mjs).
+  kelas: {
+    topik: true,
+    judul: { id: "Panduan per topik", en: "Guides by topic" },
+    ket: { id: "Halaman bergambar yang lebih rinci: build dengan pasukan Monarch dan skill boss, lalu drop Krampus, senjata, dan Forge.", en: "Illustrated pages with more detail: builds with the Monarch army and boss skills, then Krampus drops, weapons and the Forge." },
+  },
+  kreditGambar: { id: "Gambar dari dalam game berasal dari screenshot pemain di Discord resminya, dipotong tanpa chat dan nama.", en: "In-game pictures come from players' screenshots on the official Discord, cropped to leave out chat and names." },
   angka: [
+    ...topik,
     {
       judul: { id: "Peluang mendapat tiap Race", en: "The odds of every Race" },
       ket: { id: "Dari panel Race odds di dalam game, 20 Desember 2026. Angkanya dibulatkan oleh gamenya, jadi jumlahnya tidak persis 100%.", en: "From the in-game Race odds panel, 20 December 2026. The game rounds these numbers, so they do not add up to exactly 100%." },
@@ -93,52 +95,9 @@ export default {
         { nama: "Secret, 0.05%", id: "Monarch. Kira-kira 1 dari 2.000 spin.", en: "Monarch. Roughly 1 in 2,000 spins." },
       ],
     },
-    {
-      judul: { id: "Race Monarch", en: "The Monarch Race" },
-      ket: { id: "Race Secret pertama. Dibaca dari gambar yang dibagikan developer 20 Desember 2026, dan mungkin masih ada skill lain yang tidak terlihat di situ.", en: "The first Secret race. Read from an image the developer shared on 20 December 2026, which may not show every skill." },
-      baris: [
-        { nama: { id: "Bonus stat", en: "Stat bonuses" }, id: "Damage +30%, Stamina regen +25%, Move speed +15%, serta Defense, Stamina, dan Experience +10%.", en: "Damage +30%, Stamina regen +25%, Move speed +15%, plus Defense, Stamina and Experience at +10%." },
-        { nama: "Arise", id: "Peluang 1% tiap kill yang dihitung milikmu untuk membangkitkan monster itu. Tidak berlaku untuk world boss dan boss Floor 3.", en: "A 1% chance per credited kill to raise that monster. World bosses and Floor 3 bosses do not count." },
-        { nama: { id: "Pasukan", en: "Army" }, id: "Memimpin sampai 5 warrior, dari skill tree Race.", en: "Command up to 5 warriors, from the Race tree." },
-        { nama: "Monarch's Domain", id: "Selama 15 detik, damage naik 25% dan gerakmu 30% lebih cepat. Pasukanmu menyerang 50% lebih cepat, dan tiap warrior mendapat shadow copy dengan 40% power.", en: "For 15 seconds, deal 25% more damage and move 30% faster. Your army attacks 50% faster and each warrior gains a shadow copy at 40% power." },
-        { nama: "Command of the Monarch", id: "Menyuruh warrior yang aktif memakai signature attack ke monster dalam jarak 60 studs. Serangan Captain 50% lebih sakit.", en: "Orders your active warriors to use their signature attacks on a monster within 60 studs. The Captain's attack deals 50% more damage." },
-      ],
-    },
-    {
-      judul: { id: "Build yang disarankan pemain", en: "Builds players recommend" },
-      ket: { id: "Susunannya race, lineage, lalu blessing. Dari panduan pemain yang sama.", en: "Listed as race, lineage, then blessing. From the same player guide." },
-      baris: [
-        { nama: "Cyborg + Sin of Wrath", id: "Dengan lineage Ackerman atau Otsutsuki.", en: "With the Ackerman or Otsutsuki lineage." },
-        { nama: "Viltrumite + Heavenly Restriction", id: "Dengan lineage Ackerman.", en: "With the Ackerman lineage." },
-        { nama: "Viltrumite + Otsutsuki", id: "Dengan Sin of Wrath atau Godspeed.", en: "With Sin of Wrath or Godspeed." },
-        { nama: { id: "Serangan jarak jauh", en: "Ranged" }, id: "Viltrumite, Ackerman atau Otsutsuki, dan Sin of Wrath. Tambahkan Divine Orb yang didapat dari Tusk.", en: "Viltrumite, Ackerman or Otsutsuki, and Sin of Wrath. Add the Divine Orb that drops from Tusk." },
-      ],
-    },
-    {
-      judul: { id: "Yang dilakukan tiap Blessing", en: "What each Blessing does" },
-      ket: { id: "Angkanya ditulis pemain dari keterangan di dalam game, kecuali Star Platinum yang dari catatan developer. Bisa berubah di update berikutnya.", en: "The numbers were copied by players from the in-game descriptions, except Star Platinum, which is from the developer's notes. They may change in the next update." },
-      baris: [
-        { nama: "Sin of Wrath", id: "Skill aktifnya bertahan 30 detik dan memberi damage 2x senjatamu.", en: "Its active ability lasts 30 seconds and deals 2x your current weapon." },
-        { nama: "Godspeed", id: "Bentuk khusus dengan 2x sprint speed dan 2x attack speed.", en: "A form with 2x sprint speed and 2x attack speed." },
-        { nama: "Heavenly Restriction", id: "1.7x sprint speed, 1.6x damage, dan attack speed sampai 2x lewat skill tree. Skill aktif dari race dan lineage tidak bisa dipakai selama bentuk ini.", en: "1.7x sprint speed, 1.6x damage, and up to 2x attack speed through the skill tree. Active race and lineage skills are disabled in this form." },
-        { nama: "Phoenix", id: "Saat mati, kamu bangkit lagi. Kalau sudah maksimal, health dan stamina kembali penuh. Ada juga mount Phoenix yang bisa terbang.", en: "You rise again when you die, with full health and stamina once maxed. It also comes with a flying Phoenix mount." },
-        { nama: "Sunshine", id: "Sampai 20% damage resistance dan 1.8x damage boost.", en: "Up to 20% damage resistance and a 1.8x damage boost." },
-        { nama: "Star Platinum", id: "Tidak memakai stamina. Stand bertahan 30 detik, dan butuh 10 detik tersimpan sebelum bisa dipanggil lagi.", en: "Uses no stamina. The stand lasts 30 seconds and needs 10 seconds stored before it can be summoned again." },
-      ],
-    },
-    {
-      judul: { id: "Kelebihan Race dan Lineage", en: "What the top Races and Lineages are good at" },
-      ket: { id: "Menurut panduan pemain, 15 Desember 2026.", en: "According to the player guide, 15 December 2026." },
-      baris: [
-        { nama: "Cyborg", id: "Attack speed, damage, dan gerakan cepat. Tidak bisa dipakai bersama Heavenly Restriction.", en: "Attack speed, damage and mobility. It cannot be used with Heavenly Restriction." },
-        { nama: "Viltrumite", id: "Damage.", en: "Damage." },
-        { nama: "Angel", id: "Penyembuhan.", en: "Healing." },
-        { nama: "Demon", id: "Damage, dengan skill yang mengambil kekuatan dari anggota party.", en: "Damage, with an ability that feeds on party members." },
-        { nama: "Otsutsuki", id: "Damage dan life steal.", en: "Damage and life steal." },
-        { nama: "Ackerman", id: "Damage terhadap boss.", en: "Damage against bosses." },
-        { nama: "Gojo", id: "Pertahanan. Limitless membuatmu kebal 10 detik, dengan cooldown 70 detik kalau semua skill pengurang cooldown diambil.", en: "Defense. Limitless makes you invincible for 10 seconds, with a 70 second cooldown once every cooldown skill is taken." },
-      ],
-    },
+    buildSingkat,
+    krampus,
+    naikLevel,
     {
       judul: { id: "Semua boss Floor 3", en: "Every Floor 3 boss" },
       ket: { id: "Dari catatan update dan peta yang dibagikan developer, 20 Desember 2026. XP, health, dan damage sebagian boss diubah pada 23 Desember WIB. Angkanya ada di bagian balance Floor 3.", en: "From the developer's update notes and map, 20 December 2026. XP, health and damage changed for some bosses on 22 December. See the Floor 3 balance section for the numbers." },
@@ -146,11 +105,11 @@ export default {
         { nama: "Varkesh", id: "Level 120, di Sunken Observatory. Quest-nya diambil di kota, di sisi yang menghadap gurun.", en: "Level 120, at the Sunken Observatory. His quest starts in town, on the side facing the desert." },
         { nama: "Centaur", id: "Level 140, di Dragon Ruins.", en: "Level 140, at the Dragon Ruins." },
         { nama: "Sun Sphinx", id: "Level 146, di Dry Aqueduct. Quest-nya juga diambil di kota.", en: "Level 146, at the Dry Aqueduct. This quest starts in town too." },
-        { nama: "Dune Worm", id: "Level 150, di Cliff Dunes. World boss ini bisa muncul tiap 30 menit atau dipanggil lewat Store. Ikut mengalahkannya memberi title Desert Hero.", en: "Level 150, at the Cliff Dunes. This world boss can rise every 30 minutes or be summoned from the Store. Helping to slay it gives the Desert Hero title." },
+        { nama: "Dune Worm", id: "Level 150, di Cliff Dunes. World boss ini punya peluang muncul tiap 30 menit, 50% menurut seorang tester, atau bisa dipanggil lewat Store. Ikut mengalahkannya memberi title Desert Hero.", en: "Level 150, at the Cliff Dunes. This world boss has a chance to rise every 30 minutes, 50% according to a tester, or can be summoned from the Store. Helping to slay it gives the Desert Hero title." },
         { nama: "Anubis", id: "Level 160, boss terakhir floor ini di The Last Sun Dungeon. Mengalahkannya memberi title Desert Conqueror.", en: "Level 160, the floor's final boss in The Last Sun Dungeon. Defeating him gives the Desert Conqueror title." },
         { nama: "Minotaur Warlord", id: "Level 168, menunggu di Court of Apis di dalam dungeon yang sama.", en: "Level 168, waiting in the Court of Apis inside the same dungeon." },
         { nama: "Tusk", id: "Punya dungeon baru dengan drop rate 2 kali lipat dari Floor 2. Bicara dengan anggota Hunter Association di kota.", en: "Has a new dungeon with double his Floor 2 drop rates. Talk to the Hunter Association member in town." },
-        { nama: "Ashen Patriarch, Infernal Jailer, Cerberus, Overlord", id: "Ada di catatan balance developer, tapi level dan lokasinya belum disebut.", en: "Listed in the developer's balance notes, with no level or location given yet." },
+        { nama: "Cerberus, Overlord", id: "Di The Underworld. Jalannya ada di bagian The Underworld.", en: "In The Underworld. The route is in the Underworld section." },
       ],
     },
     {
@@ -195,13 +154,14 @@ export default {
         { nama: "Scorpion", id: "Level 112.", en: "Level 112." },
         { nama: "Sand Viper", id: "Level 118.", en: "Level 118." },
         { nama: "Wasp", id: "Level 124.", en: "Level 124." },
-        { nama: "Dunelance", id: "Level 130, di sekitar Dragon Ruins dan sesudahnya.", en: "Level 130, around the Dragon Ruins and beyond." },
+        { nama: "Dunelance", id: "Level 130, di sekitar Dragon Ruins dan sesudahnya.", en: "Level 130, around the Dragon Ruins and beyond.", foto: [g("dunelance", "Dunelance di gurun Floor 3.", "Dunelances in the Floor 3 desert.")] },
         { nama: "Sand Golem", id: "Level 137, banyak di sekitar Dry Aqueduct.", en: "Level 137, mostly around the Dry Aqueduct." },
         { nama: "Rocknose", id: "Level 144.", en: "Level 144." },
         { nama: "Armored Armadillo", id: "Level 156, di ujung gurun dan di depan pintu The Last Sun Dungeon.", en: "Level 156, at the far end of the desert and in front of The Last Sun Dungeon door." },
         { nama: "Shadow", id: "Monarch bisa membangkitkan monster biasa di gurun ini sebagai shadow.", en: "Monarchs can raise the regular monsters of this desert as shadows." },
       ],
     },
+    underworld,
     {
       judul: { id: "Boss rahasia Floor 1: Vespera", en: "Floor 1 secret boss: Vespera" },
       ket: { id: "Disebut juga The Gloomweaver. Kamu harus level 30 ke atas.", en: "Also known as The Gloomweaver. You need to be level 30 or higher." },
@@ -215,6 +175,7 @@ export default {
         { nama: { id: "Waktu muncul", en: "Respawn" }, id: "3 menit, sejak 5 Desember 2026.", en: "3 minutes, since 5 December 2026." },
       ],
     },
+    lokasi,
     {
       judul: { id: "Boss rahasia Floor 2: The Crimson Knight", en: "Floor 2 secret boss: The Crimson Knight" },
       ket: { id: "Dulu bernama Igris, jadi panduan lama masih memakai nama itu. Syaratnya level 64 dan sudah mengalahkan Rimefang Alpha.", en: "It used to be called Igris, so older guides still use that name. You need level 64 and a win over Rimefang Alpha." },
@@ -223,31 +184,12 @@ export default {
         { nama: { id: "Langkah 2", en: "Step 2" }, id: "Ikuti bayangan menara yang terlihat di langit.", en: "Head for the tower, whose outline you can see in the sky." },
         { nama: { id: "Langkah 3", en: "Step 3" }, id: "Masuk dan aktifkan beacon kalau belum.", en: "Go inside and activate the beacon if you have not yet." },
         { nama: { id: "Langkah 4", en: "Step 4" }, id: "Naik tangga sampai ke kepala patung.", en: "Climb the stairs to the head of the statue." },
-        { nama: { id: "Langkah 5", en: "Step 5" }, id: "Berdiri di depannya dan ketik \"Honor me\" di chat, atau diam beberapa detik.", en: "Stand in front of it and say \"Honor me\" in the chat, or stand still for a few seconds." },
+        { nama: { id: "Langkah 5", en: "Step 5" }, id: "Berdiri di depannya dan ketik \"Honor me\" di chat, atau diam sekitar 10 detik. Diam saja lebih aman, karena ada pemain yang ditegur Roblox sesudah mengetiknya.", en: "Stand in front of it and say \"Honor me\" in the chat, or stand still for about 10 seconds. Waiting is safer, since some players got a Roblox warning for typing it." },
         { nama: { id: "Hadiah", en: "Drops" }, id: "Crimson Broadsword dan Crimson Armor. Shadow Armor dengan 1180 health juga bisa keluar, tapi peluangnya cuma 0.01%.", en: "The Crimson Broadsword and Crimson Armor. Shadow Armor with 1180 health can drop too, but only at 0.01%." },
       ],
     },
-    {
-      judul: { id: "Dari level 1 sampai Floor 3", en: "From level 1 to Floor 3" },
-      ket: { id: "Rute dari panduan pemain di Discord resminya, sedangkan syarat Floor 3 dari developer.", en: "The route from a player guide on the official Discord, with the Floor 3 requirement from the developer." },
-      baris: [
-        { nama: { id: "Awal", en: "Start" }, id: "Selesaikan tutorial, karena di situ kamu belajar cara naik level dan menempa senjata.", en: "Finish the tutorial. It teaches you how leveling and forging work." },
-        { nama: { id: "Sesudah itu", en: "Next" }, id: "Kerjakan quest dari quest board sampai bertemu Lazy Dave, lalu ambil quest di area pantai.", en: "Do quests from the quest board until you meet Lazy Dave, then take the beach quests." },
-        { nama: { id: "Level 15 sampai 20", en: "Level 15 to 20" }, id: "Pindah ke High Plateau. Ikuti jalan dari desa awal, belok kiri sesudah serigala, lalu panjat lewat parkour.", en: "Move to the High Plateau. Follow the trail from the starter village, go left past the wolves, then do the parkour up." },
-        { nama: { id: "Level 30 sampai 40", en: "Level 30 to 40" }, id: "Masuk ke menara, kalahkan boss-nya kalau sanggup, lalu cari pintu menuju Floor 2.", en: "Enter the tower, fight the boss if you can, then look for the door to Floor 2." },
-        { nama: { id: "Ke Floor 3", en: "To Floor 3" }, id: "Kalahkan Vaelrime, lalu attune World Gate di Floor 2. Musuh di sana mulai dari level 102.", en: "Beat Vaelrime, then attune Floor 2's World Gate. Enemies there start at level 102." },
-        { nama: { id: "Batas level", en: "Level cap" }, id: "175 sejak Floor 3 keluar pada 20 Desember 2026. Sebelumnya 135.", en: "175 since Floor 3 came out on 20 December 2026. It was 135 before that." },
-      ],
-    },
-    {
-      judul: { id: "Pengaturan yang berguna untuk grinding", en: "Settings that help when grinding" },
-      ket: { id: "Ditambahkan developer 17 Desember 2026.", en: "Added by the developer on 17 December 2026." },
-      baris: [
-        { nama: "Auto Skills", id: "Pilih skill mana yang dipakai otomatis, urutannya, dan berapa stamina yang dibutuhkan.", en: "Choose which skills to use, their order, and how much stamina they need." },
-        { nama: "No Player Collision", id: "Pemain lain tidak bisa mendorongmu, termasuk saat kamu AFK.", en: "Other players can't push you around, even when you're AFK." },
-        { nama: "Auto-Open Chests", id: "Peti terbuka sendiri.", en: "Chests open by themselves." },
-      ],
-    },
+    afk,
+    pasar,
     {
       judul: { id: "Stamina, parry, dan berenang", en: "Stamina, parrying and swimming" },
       ket: { id: "Dari catatan Update 1.3 developer.", en: "From the developer's Update 1.3 notes." },
@@ -349,8 +291,8 @@ export default {
   lain: [
     {
       soal: "kode",
-      id: ["Simpan kode drop rate untuk saat grinding", "FADE memberi drop rate 3x selama 1 jam dan tidak punya batas waktu. Akhir pekan ada luck 2x untuk semua pemain, jadi waktu terbaik memakainya adalah Sabtu atau Minggu. FLOOR3NEW (20 menit) mungkin sudah habis, karena batasnya sekitar 26 Desember."],
-      en: ["Save drop rate codes for a grind", "FADE gives a 3x drop rate for 1 hour and has no end date. Weekends have 2x luck for everyone, so Saturday or Sunday is the best time to use it. FLOOR3NEW (20 minutes) may have expired, as it was due to end around 26 December."],
+      id: ["Simpan kode drop rate untuk saat grinding", "FADE memberi drop rate 3x selama 1 jam dan tidak punya batas waktu. Akhir pekan ada luck 2x untuk semua pemain, jadi waktu terbaik memakainya adalah Sabtu atau Minggu."],
+      en: ["Save drop rate codes for a grind", "FADE gives a 3x drop rate for 1 hour and has no end date. Weekends have 2x luck for everyone, so Saturday or Sunday is the best time to use it."],
     },
     {
       soal: "update",
@@ -374,8 +316,8 @@ export default {
       en: ["Weekly quests get better at high levels", "At level 100 each weekly gives 2 S chests, and finishing all three gives a crystal. They reset on Monday."],
     },
     {
-      id: ["Lihat sisa spin sebelum memakai kode", "Race dan Lineage spins menampilkan berapa spin lagi sampai Legendary terjamin, jadi kamu tahu seberapa dekat spin dari kode membawamu ke sana."],
-      en: ["Check the spin counter before using a code", "Race and Lineage spins show how many are left until a guaranteed Legendary, so you can see how close the spins from a code will get you."],
+      id: ["Lihat sisa spin sebelum memakai kode", "Race dan Lineage dijamin Legendary dalam 45 spin, dan layarnya menampilkan berapa spin lagi sampai Legendary terjamin, jadi kamu tahu seberapa dekat spin dari kode membawamu ke sana."],
+      en: ["Check the spin counter before using a code", "Race and Lineage guarantee a Legendary within 45 spins, and the screen shows how many are left until a guaranteed Legendary, so you can see how close the spins from a code will get you."],
     },
     {
       id: ["Farming pakai banyak akun sekarang dilarang", "Pengumuman 27 Desember 2026: pemain yang ketahuan farming dengan banyak akun akan di-ban, dan aturan ini langsung berlaku. Yang saat itu masih farming diberi peringatan dulu. Ban karena cheating bersifat permanen."],

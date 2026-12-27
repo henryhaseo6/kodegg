@@ -15,6 +15,9 @@ const SALAH_CATAT = {
   // "Crates" & "REVERT2 achievements" = potongan kalimat; LAYERS100K = salah ketik PLAYERS100K (hadiah dan tanggalnya
   // sama persis). Dicocokkan dengan 190 kode di #announcements resminya, 20 Des 2026.
   "attack-on-titan-revolution": ["Crates", "REVERT2 achievements", "LAYERS100K"],
+  // Salah ketik di Roblox Den: resminya SmallDelay (tanpa spasi, habis 24 Des) dan LOVEUGUYS / LOVEYAGUYS. Dicocokkan dengan seluruh
+  // #announcements dan #updates resminya, 27 Nov sampai 27 Des 2026.
+  "ascendia-online": ["Small Delay", "LOVEYOUGUYS"],
 };
 // Kode yang diumumkan developer untuk game LAIN, jadi ejaan huruf besar/kecilnya tak penting (19 Des 2026).
 // Ultraw Games mengumumkan semua gamenya di satu channel #updates, dan situs lain salah menaruhnya:
