@@ -573,6 +573,19 @@
    ],
    "tahan": {}
   },
+  "roblox:build-an-ai": {
+   "pada": "2026-12-27T18:21:52.977Z",
+   "ok": [
+    "e4f78fa7d7",
+    "fa42c60388",
+    "d7b27382cd",
+    "047df5adec",
+    "aeb401b28a",
+    "615c3c23a7",
+    "f252e24acb"
+   ],
+   "tahan": {}
+  },
   "roblox:build-an-engine": {
    "pada": "2026-12-27T17:11:37.171Z",
    "ok": [
@@ -1089,7 +1102,7 @@
    "tahan": {}
   },
   "roblox:jujutsu-civilization": {
-   "pada": "2026-12-26T23:21:03.362Z",
+   "pada": "2026-12-27T18:21:52.977Z",
    "ok": [
     "7c772c7614",
     "11d9683999",
@@ -1103,7 +1116,11 @@
     "9ad500af51",
     "dfe5a9048d",
     "2a64b14416",
-    "412e4c4862"
+    "412e4c4862",
+    "4622f92a5c",
+    "686afaa6eb",
+    "def126fcb6",
+    "8cfc753821"
    ],
    "tahan": {
     "da43d9bea1": "BALANCING"
@@ -1271,6 +1288,22 @@
    ],
    "tahan": {}
   },
+  "roblox:native-southerner": {
+   "pada": "2026-12-27T18:21:52.977Z",
+   "ok": [
+    "5183994eb1",
+    "2dafe7dd83",
+    "346244142d",
+    "46a2cc0834",
+    "2f1ba0253c",
+    "53298a238e",
+    "346f607440",
+    "079d05bbd0",
+    "d7ed4e9d6e",
+    "d109ffec6c"
+   ],
+   "tahan": {}
+  },
   "roblox:nfl-universe-football": {
    "pada": "2026-12-26T13:24:55.645Z",
    "ok": [
@@ -1372,6 +1405,15 @@
     "dce719e4d3",
     "2280a4aadd",
     "e9cddbcaf3"
+   ],
+   "tahan": {}
+  },
+  "roblox:poly-loot": {
+   "pada": "2026-12-27T18:21:52.977Z",
+   "ok": [
+    "8267aa1602",
+    "32235ef187",
+    "c8a540c46c"
    ],
    "tahan": {}
   },
@@ -1541,7 +1583,7 @@
    "tahan": {}
   },
   "roblox:roll-for-cars": {
-   "pada": "2026-12-27T10:21:18.273Z",
+   "pada": "2026-12-27T18:21:52.977Z",
    "ok": [
     "82e75ca34e",
     "a527a72cb9",
@@ -1551,7 +1593,11 @@
     "7b1d72ae9d",
     "baec0f57b0",
     "2acaab8326",
-    "ec9921606b"
+    "ec9921606b",
+    "930a557eee",
+    "c710dd454d",
+    "5e572172fd",
+    "01ac8c2867"
    ],
    "tahan": {
     "c0b66cbc81": "AUTOMERGE"
@@ -1815,12 +1861,13 @@
    "tahan": {}
   },
   "roblox:superhero-doomsday-survival": {
-   "pada": "2026-12-27T13:21:17.893Z",
+   "pada": "2026-12-27T18:21:52.977Z",
    "ok": [
     "cc7e3f14f4",
     "be100323b2",
     "f61a0797ef",
-    "c143983a1c"
+    "c143983a1c",
+    "01709ecf95"
    ],
    "tahan": {}
   },
@@ -1894,7 +1941,7 @@
    "tahan": {}
   },
   "roblox:the-pran": {
-   "pada": "2026-12-26T13:24:55.645Z",
+   "pada": "2026-12-27T18:21:52.977Z",
    "ok": [
     "7969efd1c4",
     "d9c231aada",
@@ -1904,11 +1951,11 @@
     "d6a3cb2656",
     "e91c51b66e",
     "dba8c7a510",
-    "a5b2289da1"
+    "a5b2289da1",
+    "59c8ae953e",
+    "a589860249"
    ],
-   "tahan": {
-    "59c8ae953e": "UPDATE3"
-   }
+   "tahan": {}
   },
   "roblox:the-vampire-legacies-2": {
    "pada": "2026-12-26T13:24:55.645Z",
@@ -1969,9 +2016,17 @@
    "tahan": {}
   },
   "roblox:toilet-masters-tower-defense": {
-   "pada": "2026-12-26T12:21:20.864Z",
+   "pada": "2026-12-27T18:21:52.977Z",
    "ok": [
-    "c02060caa6"
+    "c02060caa6",
+    "610f00c962",
+    "9537bdebc9",
+    "f091b26ad1",
+    "b87f618444",
+    "a6ef737438",
+    "4d49fc2332",
+    "aae72ccbea",
+    "03d9cef47f"
    ],
    "tahan": {}
   },
@@ -2086,7 +2141,7 @@
    "tahan": {}
   },
   "roblox:volleyballlegends": {
-   "pada": "2026-12-27T17:11:37.171Z",
+   "pada": "2026-12-27T18:21:52.977Z",
    "ok": [
     "674b4cc47c",
     "fd34e0631d",
@@ -2099,7 +2154,10 @@
     "326bb7724e",
     "26d191d375",
     "4063d80f8f",
-    "8da0589965"
+    "8da0589965",
+    "4943049181",
+    "07fb79c3a0",
+    "d82306976b"
    ],
    "tahan": {}
   },
@@ -2152,6 +2210,22 @@
     "076857ad3b",
     "38772a305b",
     "c4adfccf86"
+   ],
+   "tahan": {}
+  },
+  "roblox:weak-legacy-2": {
+   "pada": "2026-12-27T18:21:52.977Z",
+   "ok": [
+    "4ccb4ec6a8",
+    "4990f6d834",
+    "d3da2bdc03",
+    "95a5659a64",
+    "92914696ab",
+    "278067fc8c",
+    "019dff84ab",
+    "998adf252f",
+    "79d58d96d9",
+    "26ec2f3d48"
    ],
    "tahan": {}
   },
