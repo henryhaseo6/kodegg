@@ -1,5 +1,91 @@
 [
   {
+    "platform": "MOBILE",
+    "id": "hi3",
+    "name": "Honkai Impact 3rd",
+    "slug": "honkai-impact-3rd",
+    "players": 0,
+    "rank": 1000000000,
+    "newCodes": [
+      {
+        "code": "ZYI8UOJY6Z",
+        "game": "hi3",
+        "gameName": "Honkai Impact 3rd",
+        "reward": "Crystals ×100"
+      }
+    ],
+    "activeCount": 5,
+    "fetchedAt": "2026-12-27T21:01:54.691Z",
+    "kodeResmi": [],
+    "allCodes": [
+      "JQSMMXE5TO",
+      "N61QCLK6JK",
+      "L3SRL2HW5K",
+      "SEEYOU2027",
+      "ZYI8UOJY6Z"
+    ],
+    "displayCodes": [
+      {
+        "code": "ZYI8UOJY6Z",
+        "reward": "Crystals ×100",
+        "isNew": true
+      },
+      {
+        "code": "JQSMMXE5TO",
+        "reward": "Stamina Potion ×1 · Asterite ×500 · HOHO Vacation Tickets ×4",
+        "isNew": false,
+        "endsAt": "2027-01-20T15:59:59.000Z"
+      },
+      {
+        "code": "SEEYOU2027",
+        "reward": "Crystals ×60",
+        "isNew": false
+      },
+      {
+        "code": "N61QCLK6JK",
+        "reward": "Stamina Potion ×1 · Asterite ×500 · HOHO Vacation Tickets ×4",
+        "isNew": false,
+        "endsAt": "2027-01-06T15:59:59.000Z"
+      },
+      {
+        "code": "L3SRL2HW5K",
+        "reward": "Stamina Potion ×1 · Asterite ×500 · HOHO Vacation Tickets ×4",
+        "isNew": false,
+        "endsAt": "2026-12-29T15:59:59.000Z"
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "ZYI8UOJY6Z",
+        "reward": "Crystals ×100",
+        "isNew": true
+      },
+      {
+        "code": "JQSMMXE5TO",
+        "reward": "Stamina Potion ×1 · Asterite ×500 · HOHO Vacation Tickets ×4",
+        "isNew": false,
+        "endsAt": "2027-01-20T15:59:59.000Z"
+      },
+      {
+        "code": "SEEYOU2027",
+        "reward": "Crystals ×60",
+        "isNew": false
+      },
+      {
+        "code": "N61QCLK6JK",
+        "reward": "Stamina Potion ×1 · Asterite ×500 · HOHO Vacation Tickets ×4",
+        "isNew": false,
+        "endsAt": "2027-01-06T15:59:59.000Z"
+      },
+      {
+        "code": "L3SRL2HW5K",
+        "reward": "Stamina Potion ×1 · Asterite ×500 · HOHO Vacation Tickets ×4",
+        "isNew": false,
+        "endsAt": "2026-12-29T15:59:59.000Z"
+      }
+    ]
+  },
+  {
     "platform": "ROBLOX",
     "id": "volleyballlegends",
     "name": "Volleyball Legends",
