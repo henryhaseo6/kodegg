@@ -4,6 +4,7 @@
 // dari tabel stat di Panduan (baris dengan `kelas` yang sama), jadi angkanya tak ditulis dua kali.
 // Dipakai juga untuk halaman per topik (Build an AI): `kelas.judul` menggantikan "Build X", dan `kelas.fakta` = [[label, isi]]
 // menggantikan Solo/Party/Ras/Heirloom.
+import BolehSalin from "./BolehSalin.astro";
 import Base from "../layouts/Base.astro";
 import Header from "./Header.astro";
 import Footer from "./Footer.astro";
@@ -108,6 +109,7 @@ const jsonLd = [
             <h2>{topik ? (id ? "Topik lain" : "Other topics") : id ? "Build class lain" : "Other class builds"}</h2>
             <KartuKelas lang={lang} dasar={game.dasar} kelas={semua.filter((a) => a !== bagian)} />
           </section>
+          <BolehSalin lang={lang} />
           <a class="hk-naik" href="#isi-halaman">{id ? "Daftar isi" : "Contents"}</a>
           </div>
         </div>
