@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T11:21:44.295Z",
+ "updatedAt": "2026-12-27T11:31:55.157Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -10047,6 +10047,27 @@
   ],
   "survive-dr-doom": [
    {
+    "id": "1586707021384785962",
+    "waktu": "2026-12-27T11:13:08.096Z",
+    "url": "https://discord.com/channels/1579728667465224235/1579749191628882000/1586703475549540384",
+    "jenis": "update",
+    "kode": [
+     "14KLIKES",
+     "ODINBROTHERS",
+     "UPDATE6-15MIN",
+     "YUKON100",
+     "13KLIKES"
+    ],
+    "judul": {
+     "id": "14.000 like tercapai",
+     "en": "14,000 likes reached"
+    },
+    "isi": {
+     "id": "Kode baru memberi 3 Lucky Spin dan berlaku sampai gamenya mencapai 16.000 like.",
+     "en": "A new code gives 3 Lucky Spins and is valid until the game reaches 16,000 likes."
+    }
+   },
+   {
     "id": "1586459576566284289",
     "waktu": "2026-12-26T19:00:50.408Z",
     "url": "https://discord.com/channels/1579728667465224235/1579749134636810310/1586458789551411293",
@@ -13520,7 +13541,9 @@
   "1586702499757162507": "10345017a0ba",
   "1586701617623994399": "0da2c9c82dc1",
   "1586700980311957525": "94fa5ebbde6d",
-  "1586705142177210583": "9fccf8b2a8e6"
+  "1586705142177210583": "9fccf8b2a8e6",
+  "1586707021384785962": "675342175d54",
+  "1586707018629124140": "d863240714ac"
  },
  "ditahan": []
 }
