@@ -854,6 +854,21 @@
    ],
    "tahan": {}
   },
+  "roblox:drop-an-egg-to-the-core": {
+   "pada": "2026-12-27T20:21:25.092Z",
+   "ok": [
+    "4db1c84cc6",
+    "2fcb33ada9",
+    "102a5e28ae",
+    "d3cb6afb19"
+   ],
+   "tahan": {
+    "3253bede23": "XMAS25",
+    "4af49e1616": "XMAS24",
+    "7ab83827b8": "release",
+    "adb4baf474": "core"
+   }
+  },
   "roblox:eat-1-million-cookies": {
    "pada": "2026-12-25T16:33:32.664Z",
    "ok": [
@@ -1013,7 +1028,7 @@
    "tahan": {}
   },
   "roblox:grimwilds": {
-   "pada": "2026-12-27T16:55:45.008Z",
+   "pada": "2026-12-27T20:21:25.092Z",
    "ok": [
     "77d04ccdec",
     "54a7e169d2",
@@ -1024,7 +1039,8 @@
     "6d9837a176",
     "19e9ef68a9",
     "f5b7e00f59",
-    "3ec9766568"
+    "3ec9766568",
+    "1c8c91ad0a"
    ],
    "tahan": {}
   },
@@ -1194,6 +1210,13 @@
    "tahan": {
     "da43d9bea1": "BALANCING"
    }
+  },
+  "roblox:jujutsu-infinite": {
+   "pada": "2026-12-27T20:21:25.092Z",
+   "ok": [
+    "f9a5fa0b61"
+   ],
+   "tahan": {}
   },
   "roblox:jujutsu-ragdoll": {
    "pada": "2026-12-27T15:20:59.334Z",
@@ -1391,6 +1414,19 @@
     "3632a3faa4",
     "00a2b092ab",
     "a4589d46a6"
+   ],
+   "tahan": {}
+  },
+  "roblox:night-rider": {
+   "pada": "2026-12-27T20:21:25.092Z",
+   "ok": [
+    "fd918dbc2d",
+    "873487157b",
+    "0a4d271228",
+    "02be0513c6",
+    "d8e1b4c7a5",
+    "918c9deeef",
+    "ea30b1889f"
    ],
    "tahan": {}
   },
