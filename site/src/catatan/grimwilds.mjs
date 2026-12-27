@@ -33,14 +33,14 @@ export default {
       en: "Full builds for 13 classes with skill tree screenshots, boons, gear and skill orders, plus boss tips and subclass unlocks.",
     },
   },
-  diperbarui: "2026-12-27T05:25:00Z",
+  diperbarui: "2026-12-27T19:24:00Z",
   kreditGambar: {
     id: "Screenshot di halaman ini diambil pemain dan dibagikan di Discord resmi Grimwilds. Gambar gamenya milik Goated Industries. Ketuk gambar untuk ukuran penuh.",
     en: "The screenshots on this page were taken by players and shared on the official Grimwilds Discord. The game art belongs to Goated Industries. Tap a picture to see it at full size.",
   },
   ringkas: {
-    id: "Grimwilds adalah roguelike turn-based di Roblox dari Goated Industries, bisa dimainkan sampai empat orang. Gamenya rilis 12 Desember 2026, dan developer sudah membagikan empat belas kode sampai 26 Desember. Yang berbatas waktu bertahan 2 jam sampai 7 hari, jadi tukar kode baru secepatnya.",
-    en: "Grimwilds is a turn-based roguelike on Roblox by Goated Industries for up to four players. It launched on 12 December 2026, and the developer had shared fourteen codes by 26 December. The time-limited ones last between 2 hours and 7 days, so redeem new codes quickly.",
+    id: "Grimwilds adalah roguelike turn-based di Roblox dari Goated Industries, bisa dimainkan sampai empat orang. Gamenya rilis 12 Desember 2026, dan developer sudah membagikan lima belas kode sampai 28 Desember. Yang berbatas waktu bertahan 2 jam sampai 7 hari, jadi tukar kode baru secepatnya.",
+    en: "Grimwilds is a turn-based roguelike on Roblox by Goated Industries for up to four players. It launched on 12 December 2026, and the developer had shared fifteen codes by 27 December. The time-limited ones last between 2 hours and 7 days, so redeem new codes quickly.",
   },
   mendatang: [
     {
@@ -54,15 +54,16 @@ export default {
       en: ["Jadescale and Yulestag, until 11 January", "These two rare race variants are only available until that date: Jadescale for Wyrmkin and Yulestag for Cerythian. The developer did not give a time."],
     },
     {
-      sampai: "2026-12-29T15:06:00Z",
-      id: ["Kode berikutnya di 50 ribu like", "Developer menjanjikannya waktu membagikan 35KLIKES. Pada 22 Desember jumlahnya sudah lewat 36 ribu."],
-      en: ["Next code at 50K likes", "The developer promised it when sharing 35KLIKES. On 22 December the game had passed 36K likes."],
+      sampai: "2027-01-03T18:46:00Z",
+      id: ["Kode berikutnya di 65 ribu like", "Developer menjanjikannya waktu membagikan 50KLIKES. Pada 28 Desember jumlahnya sudah lewat 50 ribu."],
+      en: ["Next code at 65K likes", "The developer promised it when sharing 50KLIKES. On 27 December the game had passed 50K likes."],
     },
   ],
   ejaan: [
     { kode: "20kccubonus", id: "semuanya huruf kecil: angka 20, kccu, lalu bonus", en: "all lowercase: the number 20, kccu, then bonus" },
     { kode: "Christmas", id: "C besar, sisanya huruf kecil", en: "capital C, the rest lowercase" },
     { kode: "GRIMSMAS", id: "GRIM lalu SMAS, bukan XMAS", en: "GRIM, then SMAS, not XMAS" },
+    { kode: "50KLIKES", id: "angka 50, huruf K, lalu LIKES", en: "the number 50, the letter K, then LIKES" },
     { kode: "35KLIKES", id: "angka 35, huruf K, lalu LIKES", en: "the number 35, the letter K, then LIKES" },
     { kode: "25KLIKES", id: "angka 25, huruf K, lalu LIKES", en: "the number 25, the letter K, then LIKES" },
     { kode: "20KLIKES", id: "angka 20, huruf K, lalu LIKES", en: "the number 20, the letter K, then LIKES" },
@@ -179,8 +180,8 @@ export default {
   lain: [
     {
       soal: "kode",
-      id: ["Berapa lama kodenya berlaku", "8KLIKES dan 12KLIKES cuma 3 hari, 16KLIKES, 20KLIKES, 25KLIKES, dan 1MVISITS 4 hari, 35KLIKES 7 hari, dan SMALLFIX habis dalam 2 jam. RELEASE, HOTFIX1, 5KLIKES, GRIMSMAS, Christmas, dan 20kccubonus diumumkan tanpa batas waktu."],
-      en: ["How long codes last", "8KLIKES and 12KLIKES lasted only 3 days, 16KLIKES, 20KLIKES, 25KLIKES and 1MVISITS 4 days, 35KLIKES lasts 7 days, and SMALLFIX was gone after 2 hours. RELEASE, HOTFIX1, 5KLIKES, GRIMSMAS, Christmas and 20kccubonus were announced without an end date."],
+      id: ["Berapa lama kodenya berlaku", "8KLIKES dan 12KLIKES cuma 3 hari, 16KLIKES, 20KLIKES, 25KLIKES, dan 1MVISITS 4 hari, 35KLIKES dan 50KLIKES 7 hari, dan SMALLFIX habis dalam 2 jam. RELEASE, HOTFIX1, 5KLIKES, GRIMSMAS, Christmas, dan 20kccubonus diumumkan tanpa batas waktu."],
+      en: ["How long codes last", "8KLIKES and 12KLIKES lasted only 3 days, 16KLIKES, 20KLIKES, 25KLIKES and 1MVISITS 4 days, 35KLIKES and 50KLIKES last 7 days, and SMALLFIX was gone after 2 hours. RELEASE, HOTFIX1, 5KLIKES, GRIMSMAS, Christmas and 20kccubonus were announced without an end date."],
     },
     {
       soal: "kode",
