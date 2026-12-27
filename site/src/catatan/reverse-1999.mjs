@@ -112,7 +112,7 @@ export default {
       "Current banners, the version 4.0 schedule and rewards, over 200 free summons for new players, and when new codes appear.",
     ),
   },
-  diperbarui: "2026-12-21T14:30:00Z",
+  diperbarui: "2026-12-27T05:24:00Z",
   ringkas: t(
     "Reverse: 1999 adalah RPG strategi giliran dari Bluepoch tentang Vertin, yang menyelamatkan orang dari \"Storm\", badai yang memutar balik waktu. Server globalnya dibuka 26 Oktober 2023 untuk iOS, Android, dan PC, dan versi baru datang kira-kira tiap enam minggu.",
     "Reverse: 1999 is a turn-based strategy RPG by Bluepoch about Vertin, who saves people from the \"Storm\" that turns back time. Its global server opened on 26 October 2023 for iOS, Android and PC, and a new version arrives roughly every six weeks.",
@@ -120,8 +120,8 @@ export default {
   mendatang: [
     {
       sampai: "2026-12-29T09:59:00Z",
-      id: ["Banner Flutterpage sampai 29 Desember, 16.59 WIB", "The Book of Whys. Setelah itu banner regulernya ganti."],
-      en: ["Flutterpage's banner runs until 29 December, 09:59 UTC", "The Book of Whys. The regular banner changes after that."],
+      id: ["Banner Flutterpage sampai 29 Desember, 16.59 WIB", "The Book of Whys. Setelah itu banner regulernya ganti ke Kiperina."],
+      en: ["Flutterpage's banner runs until 29 December, 09:59 UTC", "The Book of Whys. The regular banner then changes to Kiperina."],
     },
     {
       sampai: "2027-01-07T09:59:00Z",
@@ -194,8 +194,8 @@ export default {
       {
         judul: t("Riwayat banner tiap karakter 6★", "Banner history of every 6★ character"),
         ket: t(
-          "Server global, sampai 18 Desember 2026, urut dari banner terbaru. Yang dihitung cuma banner yang memajang karakter itu sendiri. Kolom Ripples adalah hari terakhir karakternya bisa dipilih di Ripples on the Water. Kolom Euphoria adalah versi saat Euphoria-nya keluar.",
-          "Global server, up to 18 December 2026, newest banner first. Only banners featuring that one character are counted. The Ripples column is the last day the character could be picked on Ripples on the Water. The Euphoria column is the version their Euphoria arrived in.",
+          "Server global, dari pengumuman sampai 27 Desember 2026, urut dari banner terbaru. Yang dihitung cuma banner yang memajang karakter itu sendiri. Kolom Ripples adalah hari terakhir karakternya bisa dipilih di Ripples on the Water. Kolom Euphoria adalah versi saat Euphoria-nya keluar.",
+          "Global server, from announcements up to 27 December 2026, newest banner first. Only banners featuring that one character are counted. The Ripples column is the last day the character could be picked on Ripples on the Water. The Euphoria column is the version their Euphoria arrived in.",
         ),
         kolom: { id: ["Karakter", "Banner terakhir", "Berapa kali", "Ripples", "Euphoria", "Afflatus"], en: ["Character", "Last banner", "Times", "Ripples", "Euphoria", "Afflatus"] },
         data: BANNER, ikon: { url: potret, kolom: [0] },
@@ -216,11 +216,12 @@ export default {
   angka: [
     {
       judul: t("Banner sekarang dan berikutnya", "Current and upcoming banners"),
-      ket: t("Per 21 Desember 2026. Semuanya berganti pukul 17.00 WIB.", "As of 21 December 2026. All of them change at 10:00 UTC."),
+      ket: t("Per 27 Desember 2026. Semuanya berganti pukul 17.00 WIB.", "As of 27 December 2026. All of them change at 10:00 UTC."),
       baris: [
         { nama: "The Unswerving Navigator", id: "Huntsworn Lilya (Star), sampai 28 Januari. Ini Carnival Limited, dan hitungan guarantee-nya tidak dibagi dengan banner lain.", en: "Huntsworn Lilya (Star), until 28 January. This is Carnival Limited, and its guarantee is not shared with other banners." },
         { nama: "On Fate's Cue", id: "Beryl (Intellect), sampai 7 Januari. Banner ulang Carnival Limited dengan hitungan guarantee sendiri.", en: "Beryl (Intellect), until 7 January. A Carnival Limited rerun with its own guarantee count." },
         { nama: "The Book of Whys", id: "Flutterpage (Star), sampai 29 Desember. Ini banner reguler yang ganti tiap 14 hari.", en: "Flutterpage (Star), until 29 December. This is the regular banner that changes every 14 days." },
+        { nama: "Wirewalking in Zero Gravity", id: "Kiperina (Star), 29 Desember sampai 12 Januari. Ini banner reguler berikutnya, dengan Barbara (Spirit) dan Tennant (Beast) sebagai 5★ rate-up.", en: "Kiperina (Star), 29 December to 12 January. This is the next regular banner, with Barbara (Spirit) and Tennant (Beast) as the 5★ rate-ups." },
         { nama: "Ripples on the Water", id: "Pilih satu dari 37, Centurion, Voyager, Isolde, J, atau Regulus, sampai 28 Januari. Pilihannya bisa diganti kapan saja.", en: "Pick one of 37, Centurion, Voyager, Isolde, J or Regulus, until 28 January. You can change your pick at any time." },
         { nama: "From the Lake's Heart", id: "Pilih satu karakter limited lama, 1 sampai 22 Januari: Nautika, Lucy, Anjo Nala, Liang Yue, atau Jiu Niangzi.", en: "Pick one past limited character, 1 to 22 January: Nautika, Lucy, Anjo Nala, Liang Yue or Jiu Niangzi." },
         { nama: "To Be and to Burn", id: "Drake (Beast), karakter 6★ baru, 7 sampai 28 Januari.", en: "Drake (Beast), a new 6★ character, 7 to 28 January." },
@@ -252,7 +253,7 @@ export default {
       ket: t("Yang baru mulai pukul 17.00 WIB di tanggalnya.", "New things start at 10:00 UTC on the day."),
       baris: [
         { nama: t("24 Desember", "24 December"), id: "Garment Regulus The Greatest Chord, event Art of Illumination, The Sun's Thrall di Mane's Bulletin, dan event A Snowflake Like No Other dengan 180 Clear Drop sampai 7 Januari.", en: "Regulus's garment The Greatest Chord, the Art of Illumination event, The Sun's Thrall in Mane's Bulletin, and A Snowflake Like No Other with 180 Clear Drops until 7 January." },
-        { nama: t("29 Desember", "29 December"), id: "Banner reguler berikutnya.", en: "The next regular banner." },
+        { nama: t("29 Desember", "29 December"), id: "Banner reguler Wirewalking in Zero Gravity dengan Kiperina, sampai 12 Januari.", en: "The regular banner Wirewalking in Zero Gravity with Kiperina, until 12 January." },
         { nama: t("31 Desember", "31 December"), id: "Distortion of Faith Type II di Mane's Bulletin.", en: "Distortion of Faith Type II in Mane's Bulletin." },
         { nama: t("1 Januari", "1 January"), id: "Banner pilihan From the Lake's Heart dibuka sampai 22 Januari. Lucidscape diulang, dengan 700 Clear Drop.", en: "The From the Lake's Heart selection banner opens until 22 January. Lucidscape resets, with 700 Clear Drops." },
         { nama: t("7 Januari", "7 January"), id: "Banner Drake dan putaran kedua login harian dimulai, dan banner Beryl selesai. Event Critter Crash: Roaming in Mor Pankh juga dibuka.", en: "Drake's banner and the second round of daily logins start, and Beryl's banner ends. The Critter Crash: Roaming in Mor Pankh event opens too." },
