@@ -230,6 +230,9 @@ export const SERVER_RESMI = [
   // Survive Dr Doom (25 Des 2026): #announcements menaut place 96834120797459 dan grup Highlands St (41864646), pemilik gamenya di
   // Roblox, dan papan kodenya "Updates by itself from the game". Undangan ini kedaluwarsa 11 Jan 2027: minta yang permanen.
   { guildId: "1579728667465224235", game: "survive-dr-doom", platform: "roblox", server: "Survive Dr. Doom", invite: "https://discord.gg/fHZJuBbpH" },
+  // Meme Defense (27 Des 2026): #information menaut place 84239731451245 dan grup Wunderkind Studio (34931713), pemilik gamenya di
+  // Roblox, dan rilis 24 Des cocok dengan event resminya. Undangannya permanen (API undangan).
+  { guildId: "1290114207462854737", game: "meme-defense", platform: "roblox", server: "Meme Defense", invite: "https://discord.gg/memedefense" },
   // Road to Area 51 (25 Des 2026): isi #update-log sama kata demi kata dengan event resminya di Roblox (grup Road to Area 51, 51718762).
   // Undangannya yang disebut developer satu-satunya yang resmi (#announcements, 13 Des 2026), karena banyak server tiruan.
   { guildId: "1575963981313474720", game: "road-to-area-51", platform: "roblox", server: "Road to Area 51", invite: "https://discord.gg/area51roblox" },
