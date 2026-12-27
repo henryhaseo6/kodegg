@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T10:42:09.660Z",
+ "updatedAt": "2026-12-27T10:44:03.294Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -4658,7 +4658,7 @@
    {
     "id": "1586693464160993301",
     "waktu": "2026-12-27T10:24:50.345Z",
-    "url": "https://discord.com/channels/946719263866101821/946719766758973460/1586691573276614707",
+    "url": "https://discord.com/channels/946719263866101821/946719766758973460/1586689560803410083",
     "jenis": "update",
     "sampai": "2027-01-21",
     "judul": {
@@ -4667,20 +4667,22 @@
     },
     "isi": {
      "id": "Story Event baru dengan full voice, FAIRY TALE'S END, berlangsung dari 31 Desember 2026 (setelah maintenance) sampai 21 Januari 2027 pukul 04:59 (UTC+9).",
-     "en": "The new fully voiced Story Event FAIRY TALE'S END runs from 31 December 2026 (after maintenance) until 21 January 2027, 04:59 (UTC+9)."
+     "en": "The new fully voiced Story Event, FAIRY TALE'S END, runs from 31 December 2026 (after maintenance) until 21 January 2027 at 04:59 (UTC+9)."
     },
     "rincian": {
      "id": [
       "Cerita: Goddess Squad akhirnya masuk ke Ark, dan acara penyambutan untuk para goddess dari Ark akan dimulai",
       "Isi lain: Pilgrim Pick Up Recruitment, kostum, rerun event, mode permainan baru, dan fitur baru",
+      "SSR baru: Dorothy: Goddess (Pilgrim, Goddess, SMG: Grateful OZ), Pick Up Recruitment dibuka bersamaan",
       "Kostum limited: Dorothy: Goddess - Goddess of Victory lewat Costume Gacha, 1 Januari 2027 pukul 00:00 sampai 22 Januari 2027 pukul 04:59 (UTC+9)",
       "Fitur kostum: Kostum Goddess of Victory membawa full VO, Burst Skill cutscene, standing pose, SD special motion, dan combat effect khusus kostum"
      ],
      "en": [
-      "Story: the Goddess Squad finally enters the Ark, and the welcome reception the Ark prepared for them is about to begin",
-      "Also coming: Pilgrim Pick Up Recruitments, costumes, rerun events, new gameplay modes and new features",
-      "Limited costume: Dorothy: Goddess - Goddess of Victory via Costume Gacha, from 1 January 2027, 00:00 until 22 January 2027, 04:59 (UTC+9)",
-      "Costume features: the Goddess of Victory costume comes with full VO, a Burst Skill cutscene, a standing pose, an SD special motion and a costume-exclusive combat effect"
+      "Story: the Goddess Squad finally enters the Ark, and a welcome event for the goddesses of the Ark is about to begin",
+      "Also included: Pilgrim Pick Up Recruitment, costumes, event reruns, a new game mode, and new features",
+      "New SSR: Dorothy: Goddess (Pilgrim, Goddess, SMG: Grateful OZ), with a Pick Up Recruitment starting at the same time",
+      "Limited costume: Dorothy: Goddess - Goddess of Victory via Costume Gacha, from 1 January 2027 at 00:00 until 22 January 2027 at 04:59 (UTC+9)",
+      "Costume features: the Goddess of Victory costume has full VO, a Burst Skill cutscene, a standing pose, an SD special motion, and costume-specific combat effects"
      ]
     },
     "besar": true
@@ -13534,7 +13536,10 @@
   "1586694615409361030": "0c0c64d47440",
   "1586694894343159889": "ead2d90b9307",
   "1584905531657822309": "32ad6172230c",
-  "1586693093107695641": "452fe4dbac67"
+  "1586693093107695641": "452fe4dbac67",
+  "1586693175458922548": "73f13d165c8c",
+  "1586693274645692487": "0c0c64d47440",
+  "1586693328563478612": "ead2d90b9307"
  },
  "ditahan": []
 }
