@@ -11,7 +11,7 @@ const seni = (berkas, versi) => gambar(berkas, `Gambar resmi NIKKE untuk versi $
 
 const UPDATE = [
   {
-    waktu: "2026-12-27T10:53:00Z", kode: ["DOROTHY2027GIFT", "MATIS2027GIFT", "EDEN2027GIFT", "COUNTERS2027GIFT", "GODDESS2027GIFT"], url: A + "1586691321500794901",
+    waktu: "2026-12-27T10:53:00Z", kode: ["DOROTHY2027GIFT", "MATIS2027GIFT", "EDEN2027GIFT", "COUNTERS2027GIFT", "GODDESS2027GIFT"], url: A + "1586691321500794901", gambar: seni("fairytale", "FAIRY TALE'S END"),
     id: ["Livestream Tahun Baru: lima kode dan Dorothy: Goddess", "Livestream-nya memperkenalkan Dorothy: Goddess dan event FAIRY TALE'S END yang rilis 31 Desember. Tiap kodenya berisi Advanced Recruit Voucher ×2 plus hadiah lain, dan berlaku sampai 27 Januari."],
     en: ["New Year livestream: five codes and Dorothy: Goddess", "The stream introduced Dorothy: Goddess and the FAIRY TALE'S END event, out on 31 December. Each code holds Advanced Recruit Voucher ×2 plus other rewards, and works until 27 January."],
     rincian: {
@@ -265,7 +265,7 @@ export default {
       "The NIKKE event schedule, when new codes appear, Recruit and Mileage rules, the level 160 wall, and Anomaly Interception.",
     ),
   },
-  diperbarui: "2026-12-27T11:13:00Z",
+  diperbarui: "2026-12-27T11:25:00Z",
   gambarAtas: { src: "/assets/catatan/nikke-atas.webp", besar: "/assets/catatan/nikke-atas-1200.webp", lebar: 768, tinggi: 432 },
   gambarMilik: "SHIFT UP",
   ringkas: t(

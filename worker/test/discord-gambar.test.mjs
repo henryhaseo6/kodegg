@@ -595,3 +595,14 @@ test("vote: kode resmi tanpa tanggal diarsipkan, diumumkan ulang → hidup lagi"
   // Suara lama tak langsung mematikannya lagi.
   assert.deepEqual(pilihMati(calon, (c) => suara[c.code], baru, now + 864e5), {});
 });
+
+test("hadiah: rangkuman tanpa jumlah tak menimpa hadiah tiap kode (NIKKE, 27 Des 2026)", () => {
+  const p = (id, waktu, kode) => ({ id, waktu, game: "gov", platform: "mobile", url: `https://discord.com/channels/1/2/${id}`, cuplikan: "", kode });
+  const semua = "Advanced Recruit Vouchers + Burst Manual Boxes", now = Date.parse("2026-12-27T12:00:00Z");
+  const baca = (...pesan) => Object.fromEntries((kodeDiscord({ pesan }, { platform: "mobile", manual: [], now }).aktif.get("gov") ?? []).map((k) => [k.code, k.reward]));
+  const awal = p("1", "2026-12-27T10:00:00Z", [{ code: "EDEN2027GIFT", reward: "Ultra Boost Module ×50" }]);
+  assert.deepEqual(baca(awal, p("2", "2026-12-27T11:00:00Z", [{ code: "EDEN2027GIFT", reward: semua }, { code: "GODDESS2027GIFT", reward: semua }])), { EDEN2027GIFT: "Ultra Boost Module ×50", GODDESS2027GIFT: semua });
+  // Hadiah berjumlah, atau yang cuma disebut untuk satu kode, tetap memperbarui yang lama.
+  assert.equal(baca(awal, p("2", "2026-12-27T11:00:00Z", [{ code: "EDEN2027GIFT", reward: "Gems ×100" }, { code: "B2027GIFT", reward: "Gems ×100" }])).EDEN2027GIFT, "Gems ×100");
+  assert.equal(baca(awal, p("2", "2026-12-27T11:00:00Z", [{ code: "EDEN2027GIFT", reward: "Recruit Voucher" }])).EDEN2027GIFT, "Recruit Voucher");
+});

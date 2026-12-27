@@ -1,0 +1,52 @@
+# STOK GAMBAR RESMI (27 Des 2026, ide pemilik situs): gambar di pengumuman developer yang masuk lewat Follow dan
+# Forward disimpan utuh di cabang `gambar` repo PRIVAT kodegg-arsip, untuk dipakai lagi atau dipotong menjadi banner.
+# Terpisah dari bot kode: gagal di sini tak menunda kode, situs, atau video. Jadwal GitHub sering terlambat, dan itu
+# tak apa-apa: posisi terakhir tiap channel dicatat, jadi run berikutnya melanjutkan.
+name: stok-gambar
+
+on:
+  schedule:
+    - cron: "37 */3 * * *"
+  workflow_dispatch:
+
+concurrency:
+  group: stok-gambar
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  simpan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      ADA_ARSIP: ${{ secrets.ARSIP_KUNCI != '' }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 1
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+      - name: Ambil indeks stok (repo privat)
+        if: env.ADA_ARSIP == 'true'
+        uses: actions/checkout@v5
+        with:
+          repository: ${{ github.repository_owner }}/kodegg-arsip
+          ssh-key: ${{ secrets.ARSIP_KUNCI }}
+          ref: gambar
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout: |
+            /indeks.jsonl
+            /posisi.json
+            /README.md
+          sparse-checkout-cone-mode: false
+          path: stok
+      - name: Simpan gambar resmi yang baru
+        if: env.ADA_ARSIP == 'true'
+        env:
+          DISCORD_BOT_TOKEN: ${{ secrets.DISCORD_BOT_TOKEN }}
+          DISCORD_FEED_CHANNEL: ${{ vars.DISCORD_FEED_CHANNEL || secrets.DISCORD_FEED_CHANNEL }}
+        run: bash .github/skrip/simpan-stok.sh stok
