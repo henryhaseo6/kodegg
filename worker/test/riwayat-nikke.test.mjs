@@ -34,7 +34,7 @@ test("kode livestream tahun baru: hidup sampai 27 Januari, hadiah tulisan tangan
   const feed = { pesan: [{ id: "1", waktu: "2026-12-27T10:26:55.702Z", game: "gov", platform: "mobile", server: "NIKKE", url, kode: [{ code: "MATIS2027GIFT", reward: "Skill Manual Box ×2", endsAt: "2027-01-27T14:59:59.000Z", hadiahDariGambar: true }] }] };
   const di = (now) => kodeDiscord(feed, { platform: "mobile", now: Date.parse(now), manual: pesanManual(RIWAYAT_NIKKE) });
   const aktif = di("2027-01-27T14:00:00Z").aktif.get("gov");
-  assert.deepEqual(nama(aktif).sort(), ["COUNTER2027GIFT", "COUNTERS2027GIFT", "DOROTHY2027GIFT", "EDEN2027GIFT", "MATIS2027GIFT"]);
+  assert.deepEqual(nama(aktif).sort(), ["COUNTERS2027GIFT", "DOROTHY2027GIFT", "EDEN2027GIFT", "GODDESS2027GIFT", "MATIS2027GIFT"]);
   assert.equal(aktif.find((k) => k.code === "MATIS2027GIFT").reward, "Advanced Recruit Voucher ×2 · Skill Manual Box ×2");
   assert.deepEqual(nama(di("2027-01-27T15:01:00Z").aktif.get("gov")), []);
 });

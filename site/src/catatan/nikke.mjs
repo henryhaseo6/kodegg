@@ -11,13 +11,12 @@ const seni = (berkas, versi) => gambar(berkas, `Gambar resmi NIKKE untuk versi $
 
 const UPDATE = [
   {
-    // Kode keempat ditulis beda di teks dan di bannernya; dua-duanya dicatat (worker/src/riwayat-nikke.mjs).
-    waktu: "2026-12-27T10:53:00Z", kode: ["DOROTHY2027GIFT", "MATIS2027GIFT", "EDEN2027GIFT", "COUNTERS2027GIFT", "COUNTER2027GIFT"], url: A + "1586691321500794901",
-    id: ["Livestream Tahun Baru: empat kode dan Dorothy: Goddess", "Livestream-nya memperkenalkan Dorothy: Goddess dan event FAIRY TALE'S END yang rilis 31 Desember. Tiap kodenya berisi Advanced Recruit Voucher ×2 plus satu hadiah lain."],
-    en: ["New Year livestream: four codes and Dorothy: Goddess", "The stream introduced Dorothy: Goddess and the FAIRY TALE'S END event, out on 31 December. Each code holds Advanced Recruit Voucher ×2 plus one more reward."],
+    waktu: "2026-12-27T10:53:00Z", kode: ["DOROTHY2027GIFT", "MATIS2027GIFT", "EDEN2027GIFT", "COUNTERS2027GIFT", "GODDESS2027GIFT"], url: A + "1586691321500794901",
+    id: ["Livestream Tahun Baru: lima kode dan Dorothy: Goddess", "Livestream-nya memperkenalkan Dorothy: Goddess dan event FAIRY TALE'S END yang rilis 31 Desember. Tiap kodenya berisi Advanced Recruit Voucher ×2 plus hadiah lain, dan berlaku sampai 27 Januari."],
+    en: ["New Year livestream: five codes and Dorothy: Goddess", "The stream introduced Dorothy: Goddess and the FAIRY TALE'S END event, out on 31 December. Each code holds Advanced Recruit Voucher ×2 plus other rewards, and works until 27 January."],
     rincian: {
-      id: ["Kode keempat ditulis COUNTER2027GIFT di Discord resminya, tapi COUNTERS2027GIFT di gambarnya. Kalau yang satu gagal, coba yang lain", "SSR baru: Dorothy: Goddess (Pilgrim, SMG), dengan Pick Up Recruitment sendiri", "Story event FAIRY TALE'S END, ber-voice penuh: 31 Desember sesudah maintenance sampai 21 Januari", "Kostum terbatas Goddess of Victory untuk Dorothy: Goddess lewat Costume Gacha: 1 sampai 22 Januari (UTC+9)", "Hadiah Tahun Baru setara lebih dari 115 recruit, dari event komunitas, mail Tahun Baru, dan event di dalam game", "Teaser kolaborasi baru berbentuk Event Quest. Nama game-nya belum dibuka"],
-      en: ["The official Discord writes the fourth code as COUNTER2027GIFT, but its image says COUNTERS2027GIFT. If one fails, try the other", "New SSR: Dorothy: Goddess (Pilgrim, SMG), with her own Pick Up Recruitment", "Fully voiced story event FAIRY TALE'S END: 31 December after maintenance until 21 January", "Limited costume Goddess of Victory for Dorothy: Goddess through the Costume Gacha: 1 to 22 January (UTC+9)", "New Year rewards worth over 115 recruits, from community events, New Year mail and in-game events", "Teaser for a new collaboration in the form of an Event Quest. The partner has not been named"],
+      id: ["Kode keempat yang benar COUNTERS2027GIFT, pakai S. Channel kode Discord resminya salah ketik COUNTER2027GIFT", "SSR baru: Dorothy: Goddess (Pilgrim, SMG), dengan Pick Up Recruitment sendiri", "Story event FAIRY TALE'S END, ber-voice penuh: 31 Desember sesudah maintenance sampai 21 Januari", "Kostum terbatas Goddess of Victory untuk Dorothy: Goddess lewat Costume Gacha: 1 sampai 22 Januari (UTC+9)", "Hadiah Tahun Baru setara lebih dari 115 recruit, dari event komunitas, mail Tahun Baru, dan event di dalam game", "Teaser kolaborasi baru berbentuk Event Quest. Nama game-nya belum dibuka"],
+      en: ["The fourth code is COUNTERS2027GIFT, with an S. The official Discord code channel mistyped it as COUNTER2027GIFT", "New SSR: Dorothy: Goddess (Pilgrim, SMG), with her own Pick Up Recruitment", "Fully voiced story event FAIRY TALE'S END: 31 December after maintenance until 21 January", "Limited costume Goddess of Victory for Dorothy: Goddess through the Costume Gacha: 1 to 22 January (UTC+9)", "New Year rewards worth over 115 recruits, from community events, New Year mail and in-game events", "Teaser for a new collaboration in the form of an Event Quest. The partner has not been named"],
     },
   },
   {
@@ -266,12 +265,12 @@ export default {
       "The NIKKE event schedule, when new codes appear, Recruit and Mileage rules, the level 160 wall, and Anomaly Interception.",
     ),
   },
-  diperbarui: "2026-12-27T11:08:00Z",
+  diperbarui: "2026-12-27T11:13:00Z",
   gambarAtas: { src: "/assets/catatan/nikke-atas.webp", besar: "/assets/catatan/nikke-atas-1200.webp", lebar: 768, tinggi: 432 },
   gambarMilik: "SHIFT UP",
   ringkas: t(
-    "GODDESS OF VICTORY: NIKKE adalah RPG tembak-menembak dari SHIFT UP, dibuka 4 November 2022. Versi baru datang tiap dua sampai tiga minggu, dan yang sekarang adalah A.C.P.U.! HO HO HOLD IT!. Kode paling berharga keluar dari livestream besar, dan livestream Tahun Baru 27 Desember memberi empat kode baru.",
-    "GODDESS OF VICTORY: NIKKE is a shooter RPG by SHIFT UP that launched on 4 November 2022. A new version arrives every two to three weeks, and the current one is A.C.P.U.! HO HO HOLD IT!. The most valuable codes come from the big livestreams, and the New Year stream on 27 December gave four new ones.",
+    "GODDESS OF VICTORY: NIKKE adalah RPG tembak-menembak dari SHIFT UP, dibuka 4 November 2022. Versi baru datang tiap dua sampai tiga minggu, dan yang sekarang adalah A.C.P.U.! HO HO HOLD IT!. Kode paling berharga keluar dari livestream besar, dan livestream Tahun Baru 27 Desember memberi lima kode baru.",
+    "GODDESS OF VICTORY: NIKKE is a shooter RPG by SHIFT UP that launched on 4 November 2022. A new version arrives every two to three weeks, and the current one is A.C.P.U.! HO HO HOLD IT!. The most valuable codes come from the big livestreams, and the New Year stream on 27 December gave five new ones.",
   ),
   mendatang: [
     {
@@ -369,7 +368,7 @@ export default {
       ket: t("Dari 290 kode di Discord resminya sejak 2022.", "From the 290 codes posted on the official Discord since 2022."),
       baris: [
         { nama: t("Livestream anniversary", "Anniversary livestreams"), id: "Akhir April dan akhir Oktober, beberapa hari sebelum versinya rilis. Livestream 24 Oktober 2026 memberi lima kode, termasuk FORGETMENOT dengan Recruit Voucher ×10.", en: "Late April and late October, a few days before the version launches. The 24 October 2026 stream gave five codes, including FORGETMENOT with Recruit Voucher ×10." },
-        { nama: t("Livestream Tahun Baru", "New Year livestream"), id: "Livestream 29 Desember 2025 memberi lima kode, dan empat di antaranya berisi Advanced Recruit Voucher ×2. Livestream 27 Desember 2026 memberi empat kode dengan voucher yang sama, berlaku sampai 27 Januari 2027.", en: "The 29 December 2025 stream gave five codes, and four of them held Advanced Recruit Voucher ×2. The 27 December 2026 stream gave four codes with the same vouchers, valid until 27 January 2027." },
+        { nama: t("Livestream Tahun Baru", "New Year livestream"), id: "Livestream 29 Desember 2025 memberi lima kode, dan empat di antaranya berisi Advanced Recruit Voucher ×2. Livestream 27 Desember 2026 memberi lima kode, semuanya dengan voucher yang sama, berlaku sampai 27 Januari 2027.", en: "The 29 December 2025 stream gave five codes, and four of them held Advanced Recruit Voucher ×2. The 27 December 2026 stream gave five codes, all with the same vouchers, valid until 27 January 2027." },
         { nama: t("Livestream musim panas", "Summer livestream"), id: "WAVETOYOU2026 pada 27 Juni 2026, dengan Advanced Recruit Voucher ×10.", en: "WAVETOYOU2026 on 27 June 2026, with Advanced Recruit Voucher ×10." },
         { nama: t("Masa berlaku", "How long they last"), id: "Kode livestream berlaku sekitar 25 sampai 42 hari.", en: "Livestream codes last about 25 to 42 days." },
         { nama: t("Acara dan media sosial", "Events and social media"), id: "Kode kecil tanpa tanggal akhir, biasanya Gem ×100 atau Ultra Boost Module ×20.", en: "Small codes with no end date, usually Gem ×100 or Ultra Boost Module ×20." },

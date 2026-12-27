@@ -5,6 +5,8 @@ const SALAH_CATAT = {
   // CourageAndFriendship & HALLOWEEN2026 = kode AFK Journey (hadiahnya Diamonds, Gold, Origami
   // Hamsters), dicatat redeem-code-tracker juga di game ini. Arsip AFK Journey tetap memuatnya.
   tlon: ["Launch", "Open", "Type", "Enjoy", "CourageAndFriendship", "HALLOWEEN2026"],
+  // Salah ketik di #cd-keys resminya; yang benar COUNTERS2027GIFT (rangkuman resmi 27 Des 2026).
+  gov: ["COUNTER2027GIFT"],
   isekai: ["Open", "Select", "Paste", "Enjoy"],
   // Kode afiliasi di tautan toko resminya (store.centurygames.com/wos?code=…), bukan kode hadiah (25 Des 2026).
   wos: ["636b53121e"],

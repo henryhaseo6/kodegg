@@ -289,12 +289,13 @@ const RIWAYAT = [
   ["2026-11-01T22:23:00Z", C, "1566578511689424996", null, [["NIKKE4thYongsan", "Ultra Boost Module ×20 · Credit, Core Dust, and Battle Data Case (1H) ×1"]]],
   ["2026-11-02T12:06:00Z", C, "1566785497840357457", null, [["4ANNIVVICTORY", "Growth Set ×3 · Skill Manual Box ×3 · Burst Manual Box ×3 · Custom Module ×3"]]],
   ["2026-11-17T06:17:00Z", C, "1572133555645972510", null, [["NIKKENOWAND4EVER", "Recruit Voucher ×10 · Growth Set (1H) ×6 · Ultra Boost Module ×10 · Skill Manual Box ×5 · Profile Custom Pack ×50"]]],
-  // Livestream tahun baru: hadiah dan masa berlaku dari banner tiap kode. Kode keempat ditulis COUNTER… di teks
-  // pesannya tapi COUNTERS… di bannernya; dua-duanya dicatat sampai ada pengumuman resmi yang memastikan.
+  // Livestream tahun baru: hadiah dan masa berlaku dari banner tiap kode. Kode keempat salah ketik
+  // COUNTER… di pesan #cd-keys; yang benar COUNTERS… (banner dan rangkuman resminya, #game-news 1586700885071896581).
   ["2026-12-27T10:12:50Z", C, "1586688302344445963", "2027-01-27T14:59:00Z", [["DOROTHY2027GIFT", "Advanced Recruit Voucher ×2 · Growth Set (24H) ×1"]]],
   ["2026-12-27T10:26:55Z", C, "1586691847286165595", "2027-01-27T14:59:00Z", [["MATIS2027GIFT", "Advanced Recruit Voucher ×2 · Skill Manual Box ×2"]]],
   ["2026-12-27T10:46:00Z", C, "1586696775291506710", "2027-01-27T14:59:00Z", [["EDEN2027GIFT", "Advanced Recruit Voucher ×2 · Ultra Boost Module ×50"]]],
-  ["2026-12-27T10:53:00Z", C, "1586698579853058088", "2027-01-27T14:59:00Z", [["COUNTERS2027GIFT", "Advanced Recruit Voucher ×2 · Burst Manual Box ×2"], ["COUNTER2027GIFT", "Advanced Recruit Voucher ×2 · Burst Manual Box ×2"]]],
+  ["2026-12-27T10:53:00Z", C, "1586698579853058088", "2027-01-27T14:59:00Z", [["COUNTERS2027GIFT", "Advanced Recruit Voucher ×2 · Burst Manual Box ×2"]]],
+  ["2026-12-27T10:54:52Z", C, "1586698879896920315", "2027-01-27T14:59:00Z", [["GODDESS2027GIFT", "Advanced Recruit Voucher ×2 · Code Manual Selection Box ×20 · Darling for a Day ×3"]]],
 ];
 
 export const RIWAYAT_NIKKE = RIWAYAT.map(([waktu, kanal, id, sampai, kode]) => ({
