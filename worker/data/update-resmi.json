@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T02:11:58.002Z",
+ "updatedAt": "2026-12-27T02:42:24.056Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -4213,16 +4213,42 @@
    {
     "id": "1586564437358229843",
     "waktu": "2026-12-27T02:00:38.808Z",
-    "url": "https://www.roblox.com/events/8174015307124048435",
+    "url": "https://discord.com/channels/1298127149919637525/1316285821510221856/1586567561041022998",
     "jenis": "update",
+    "kode": [
+     "NEWYEARS27"
+    ],
     "judul": {
-     "id": "Christmas Week 3",
-     "en": "Christmas Week 3"
+     "id": "CHRISTMAS PART 3",
+     "en": "CHRISTMAS PART 3"
     },
     "isi": {
-     "id": "Minggu ketiga event Natal menambahkan ICEBREAKER, sebuah SECRET baru.",
-     "en": "Week three of the Christmas event adds ICEBREAKER, a new SECRET."
-    }
+     "id": "Christmas Part 3 menambah Santa's Workshop di Christmas Train dan SECRET baru Icebreaker Nessie di Yeti's Cavern.",
+     "en": "Christmas Part 3 adds Santa's Workshop on the Christmas Train and a new SECRET, Icebreaker Nessie, in Yeti's Cavern."
+    },
+    "rincian": {
+     "id": [
+      "Santa's Workshop: pemberhentian baru di Christmas Train, tempat membuat wreath, menukar present, dan melihat Santa's list",
+      "The Conductor's Lost Key: terowongan setelah Yeti's Cavern terkunci, bicara dengan conductor lalu pancing Workshop Key untuk membukanya",
+      "Icebreaker Nessie: SECRET baru yang ada di Yeti's Cavern",
+      "Present Rain + Toy Factory: present jatuh di Christmas Island selama 10 menit pertama setiap jam, bisa ditukar di Toy Factory dengan Coins, Ornaments, Potions, dan peluang langka mendapat boat Twin Vee Peppermint",
+      "Naughty or Nice List: bisa dicek sekali sehari, Nice memberi x2 Luck selama 60 menit, Naughty langka dan memberi Lump of Coal Lantern",
+      "Lost Sleigh Bells Quest: temukan 8 bell di Christmas Island untuk mendapat rod skin Bells",
+      "Send a Gift: Blobfish, Penguin, Dolphin, dan Whale Presents dibeli dari elves di Christmas Island, dikirim ke teman, dan tetap terbungkus sampai 31 Desember",
+      "Lainnya: Build-a-Wreath bersama Holly, Forgotten Chest dengan FORGOTTEN rod skin, tombol Weather dipindah ke dropdown menu, dan cutscene mutation washing bisa di-skip"
+     ],
+     "en": [
+      "Santa's Workshop: a new stop on the Christmas Train where you can build a wreath, trade in presents and check Santa's list",
+      "The Conductor's Lost Key: the tunnel past Yeti's Cavern is locked, so talk to the conductor and fish up the Workshop Key to open it",
+      "Icebreaker Nessie: a new SECRET fish in Yeti's Cavern",
+      "Present Rain + Toy Factory: presents fall over Christmas Island for the first 10 minutes of every hour and can be traded at the Toy Factory for Coins, Ornaments, Potions and a rare chance at the Twin Vee Peppermint boat",
+      "Naughty or Nice List: check it once a day, Nice gives x2 Luck for 60 minutes, Naughty is rare and gives a Lump of Coal Lantern",
+      "Lost Sleigh Bells Quest: find all 8 bells on Christmas Island to earn the Bells rod skin",
+      "Send a Gift: Blobfish, Penguin, Dolphin and Whale Presents are bought from the elves on Christmas Island, sent to friends, and stay wrapped until 31 December",
+      "Other: Build-a-Wreath with Holly, a Forgotten Chest with a FORGOTTEN rod skin, the Weather button moved into the dropdown menu, and the mutation washing cutscene can be skipped"
+     ]
+    },
+    "besar": true
    },
    {
     "id": "1585657619987697745",
@@ -5412,19 +5438,66 @@
   ],
   "kizuna": [
    {
-    "id": "1585853376787120289",
-    "waktu": "2026-12-24T23:16:28.784Z",
-    "url": "https://discord.com/channels/1534551286375120979/1534697065165361194/1585798347631886406",
-    "jenis": "jadwal",
+    "id": "1586572871600181343",
+    "waktu": "2026-12-26T21:38:42.771Z",
+    "url": "https://discord.com/channels/1534551286375120979/1534697065165361194/1586498519521431623",
+    "jenis": "event",
     "sampai": "2026-12-26",
+    "kode": [
+     "MERRYCHRISTMAS",
+     "RIPMYWIFI",
+     "LATECHRISTMAS"
+    ],
     "judul": {
-     "id": "Jadwal rilis update Class of '26",
-     "en": "Class of '26 update release time"
+     "id": "2x rerolls",
+     "en": "2x rerolls"
     },
     "isi": {
-     "id": "Class of '26 rilis 26 December 2026 pukul 21:30 UTC. Developer menyebutnya update terbesar Kizuna sejauh ini, yang mengarah ke graduation Tahun Baru.",
-     "en": "Class of '26 drops on 26 December 2026 at 21:30 UTC. The developer calls it Kizuna's biggest update yet, leading into the New Year's graduation."
+     "id": "Setiap pack yang dibeli atau dihadiahkan memberi reroll dua kali lipat sampai 26 December 2026 23:40 UTC.",
+     "en": "Every pack you buy or gift gives double rerolls until 26 December 2026 23:40 UTC."
     }
+   },
+   {
+    "id": "1585853376787120289",
+    "waktu": "2026-12-24T23:16:28.784Z",
+    "url": "https://discord.com/channels/1534551286375120979/1534551290552516690/1586497348526276689",
+    "jenis": "update",
+    "sampai": "2027-01-03",
+    "kode": [
+     "MERRYCHRISTMAS",
+     "RIPMYWIFI"
+    ],
+    "judul": {
+     "id": "Class of '26",
+     "en": "Class of '26"
+    },
+    "isi": {
+     "id": "Class of '26 membawa graduation night pada 1 January 2027, game last bus dan tennis, 3 style baru, dan sekolah yang kini berada di samping town.",
+     "en": "Class of '26 adds graduation night on 1 January 2027, the last bus and tennis games, 3 new styles, and a school that now sits next to the town."
+    },
+    "rincian": {
+     "id": [
+      "Graduation night: 1 January 2027 04:54 UTC, seluruh server lulus di panggung gym lalu ke yard untuk tengah malam, dan match serta fight berhenti selama acara tanpa kehilangan rating",
+      "Shrine: ada di town hill, lempar ¥5, bunyikan bell untuk fortune harian, dan red envelope bisa diisi yen atau reroll lalu diberikan ke orang lain",
+      "Games: last bus untuk sampai 12 pemain, dan tennis 1v1 atau 2v2 di school yard",
+      "Combat: 3 style baru (peek-a-boo, savate, brawler), makeshift chainsaw seharga ¥2.500 di goro's, serta parrying dan hitbox dikembalikan seperti sebelum update 19 December",
+      "Sekolah: seluruh sekolah dipindah ke samping town, 5 mata pelajaran punya game sendiri, dan ada 10 club di clubs app yang bertemu pukul 16:30",
+      "Town: gardening dengan 16 plant, garden flute dengan 6 lagu, dan yuki, teman sekelas yang mengenalkan sekolah ke murid baru",
+      "Penampilan: 83 face baru, 12 hair, 18 accessory, new phone, dan instrumen di music tab goro's",
+      "Lainnya: 9 christmas piece untuk apartment di goro's sampai 3 January 2027 15:00 UTC, field of view slider, dan banyak perbaikan bug"
+     ],
+     "en": [
+      "Graduation night: 1 January 2027 04:54 UTC, the whole server graduates on stage in the gym then heads to the yard for midnight, and matches and fights stop during it with no rating loss",
+      "Shrine: up on the town hill, toss ¥5 and ring the bell for your daily fortune, and red envelopes can be filled with yen or rerolls and given to someone",
+      "Games: last bus for up to 12 players, and tennis 1v1 or 2v2 in the school yard",
+      "Combat: 3 new styles (peek-a-boo, savate, brawler), the makeshift chainsaw for ¥2,500 at goro's, and parrying and hitboxes restored to how they were before the 19 December update",
+      "School: the whole school moved next to the town, 5 subjects have their own games, and there are 10 clubs in the clubs app that meet at 16:30",
+      "Town: gardening with 16 plants, garden flute with 6 songs, and yuki, a classmate who shows new students around",
+      "Looks: 83 new faces, 12 hairs, 18 accessories, a new phone, and instruments in the music tab at goro's",
+      "Other: 9 christmas pieces for your apartment at goro's until 3 January 2027 15:00 UTC, a field of view slider, and many bug fixes"
+     ]
+    },
+    "besar": true
    },
    {
     "id": "1581445545984201354",
@@ -13138,7 +13211,19 @@
   "1586556834914477532": "de211f5608ad",
   "1586564437358229843": "828b169c9795",
   "1586566487307456644": "d4ca478475a2",
-  "1586566809539186689": "77535e4a473f"
+  "1586566809539186689": "77535e4a473f",
+  "1586572397090443436": "d128bab00931",
+  "1586572618335780864": "308a6c710602",
+  "1586572731368079505": "c3769234a566",
+  "1586572910259347588": "f67f2ac42ddf",
+  "1586572974537056309": "19a85bb5735d",
+  "1586573011782340682": "263bffe4a6b5",
+  "1586573050139115567": "c353214bae75",
+  "1586572871600181343": "ef965f90e048",
+  "1586572447015116823": "cfcd6cf14e07",
+  "1586573093428658361": "0ff5873ee0d5",
+  "1586573128392380427": "7d4bf123547e",
+  "1586573167420514375": "3b3a01c68382"
  },
  "ditahan": []
 }
