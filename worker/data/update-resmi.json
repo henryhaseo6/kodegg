@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T18:51:56.501Z",
+ "updatedAt": "2026-12-27T19:07:07.658Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -2886,11 +2886,11 @@
     "sampai": "2027-02-06",
     "judul": {
      "id": "Battle Pass Season 3 dan map indoor baru Museum",
-     "en": "Battle Pass Season 3 and the new indoor Museum map"
+     "en": "Battle Pass Season 3 and the new Museum indoor map"
     },
     "isi": {
-     "id": "Battle Pass Season 3 punya 40 tiers, dengan set Cactus di Free track dan Dynamite di Plus track, berakhir 6 Februari. Set limited Blood Skeleton dan Hood berakhir 2 Januari. Ada juga delapan Battle Pass emotes baru.",
-     "en": "Battle Pass Season 3 has 40 tiers, with the Cactus set on the Free track and Dynamite on the Plus track, and ends February 6. The limited Blood Skeleton and Hood sets end January 2. There are also eight new Battle Pass emotes."
+     "id": "Battle Pass Season 3 punya 40 tier dan 8 emote baru, berakhir 6 Februari. Set limited Blood Skeleton dan Hood berakhir 2 Januari. Ada juga map indoor baru, Museum.",
+     "en": "Battle Pass Season 3 has 40 tiers and 8 new emotes, ending 6 February. The limited Blood Skeleton and Hood sets end 2 January. There is also a new indoor map, Museum."
     }
    }
   ],
@@ -6400,6 +6400,21 @@
    }
   ],
   "murder-duels": [
+   {
+    "id": "1586821163240752288",
+    "waktu": "2026-12-27T19:00:47.028Z",
+    "url": "https://www.roblox.com/events/8197167488881001076",
+    "jenis": "event",
+    "sampai": "2026-12-29",
+    "judul": {
+     "id": "Gift box yang dibeli atau diklaim bisa dibuka",
+     "en": "Bought or claimed gift boxes can be opened"
+    },
+    "isi": {
+     "id": "Pemain bisa membuka gift yang sudah dibeli atau diklaim. Setiap gift box berisi 1 item.",
+     "en": "Players can open the gifts they bought or claimed. Each gift box has 1 item inside."
+    }
+   },
    {
     "id": "1586079862924798107",
     "waktu": "2026-12-25T17:55:07.260Z",
@@ -13718,7 +13733,7 @@
   "1586428379136446936": "33eefdb29e56",
   "1586428489966362395": "f768b51c8337",
   "1586428439005666147": "8875ff84897c",
-  "1586428441774601159": "c5d5d78ad673",
+  "1586428441774601159": "9dc1dfe112f6",
   "1586428534833671998": "26df5dcd95d4",
   "1586428511962247683": "58b6a268107c",
   "1586426532589600962": "cb3db7ae0d9d",
@@ -13943,7 +13958,8 @@
   "1586806639334395905": "3eab38326c8d",
   "1586803944397476058": "77f55da02d76",
   "1586805978459522554": "d824025abf30",
-  "1586817838725992469": "13070182bfc3"
+  "1586817838725992469": "13070182bfc3",
+  "1586821163240752288": "f5d4d725bac3"
  },
  "ditahan": []
 }

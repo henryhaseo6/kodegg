@@ -7041,3 +7041,76 @@ Kode:
 - BARU · **1MVISITS** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
 Catatan AI: Kode diambil dari daftar CODES. NEXT CODE AT 5,000 LIKES adalah target like, bukan kode.
 
+## 2026-12-27 19:06 UTC — API (claude-haiku-5-5)
+Dibaca 5 deskripsi · 6 kode · 5 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **QOLUpdate** · 8-Ball X — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **GOODvsEVIL** · 8-Ball X — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **NEWMAP** · 8-Ball X — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **MerryXMax** · 8-Ball X — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **KennyClaus** · 8-Ball X — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+
+### 8-Ball X · 18 pemain · [deskripsi](https://www.roblox.com/games/105423512432229/)
+Versi 2026-12-27 18:53 UTC · game baru dipantau / potret pertama
+Kode:
+- BARU · **QOLUpdate** — hadiah: 10,000 Coins, 10 Skill Spins, 5 Lucky Spins — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- BARU · **GOODvsEVIL** — hadiah: 500 Snowballs, 5,000 Coins, 10 Skill Spins, 2 Lucky Spins — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- BARU · **NEWMAP** — hadiah: 300 Snowballs, 3 Event Tickets, 10,000 Coins, 20 Skill Spins — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- BARU · **MerryXMax** — hadiah: 1,000 Snowballs, 5 Lucky Spins — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- BARU · **KennyClaus** — hadiah: 1,000 Snowballs, 5 Lucky Spins — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+
+### The Ditch Hotel · 498 pemain · [deskripsi](https://www.roblox.com/games/83379330867218/)
+Versi 2026-12-27 18:53 UTC · berubah +18/−15 baris
+  + `🎆 THE DITCH HOTEL – NEW YEAR'S EVE UPDATE! 🎆`
+  + `Welcome to The Ditch Hotel, where every room has somebody inside… and none of them want to be disturbed. 🚪👀`
+  + `🏨 HOW TO PLAY`
+  + `Knock on the room doors and RUN before they open!`
+  + `Get paid for every door you ditch 💰`
+  + `Lose angry guests in the halls, or duck into a hiding spot 🫣`
+  + `Ditch enough rooms, then escape for bonus cash!`
+  + `😡 WHO'S BEHIND THE DOOR?`
+  + `Grandma, the screaming dad, the retired soldier… and some guests you REALLY don't want to wake up. 😬`
+  + `NEW YEAR'S EVE`
+  + `A live countdown to midnight in the lobby ⏰`
+  + `Be online at midnight for a HUGE cash bonus 🎉`
+  − `🔔 KNOCK. RUN. DON'T GET CAUGHT. 🔔`
+  − `Welcome to The Ditch Hotel. Every room has somebody inside. Knock on their door, RUN before they open it, and get paid for every door you di`
+  − `🆕 UPDATE:`
+  − `🧻 TEE PEE - NEW limited knock!`
+  − `😤 CRASH OUT is BACK - limited time!`
+  − `🍌 BANANA BARRAGE - they SLIP on the peel!`
+  − `🚪 FLOOR 13 - the scary hotel. If you dare...`
+  − `🎟️ CODES: FLOOR13 · TEEPEED`
+  − `🗺️ MAPS: The Hotel, Floor 13, The North Pole, The School, The Neighborhood and more`
+  − `👊 30+ knocks: kicks, sledgehammers, fire alarms, air horns, banana barrages...`
+  − `😱 Guests: grandmas, screaming dads, guard dogs, and worse`
+  − `🎄 The Christmas Pass: 40 levels of rewards (ends January 1!)`
+Kode: tidak ada
+Catatan AI: Deskripsi hanya menyebut kode ada di tautan sosial game, tidak ada kode yang tertulis.
+
+### Tukang Parkir Simulator · 549 pemain · [deskripsi](https://www.roblox.com/games/106431382581460/)
+Versi 2026-12-27 18:53 UTC · berubah +10/−7 baris
+  + `🏝️ ZONE 7 IS NOW OUT!: Sultan Island`
+  + `🆕 LATEST UPDATE`
+  + `🚤 Sultan Island: park yachts and helicopters`
+  + `🏁 Racing: Circuit and Drag Race`
+  + `🔧 Vehicle mods: paint, wheels, accessories`
+  + `🗺️ New maps in zones 1-6`
+  + `💵 Collect parking fees, earn Rupiah, and unlock new zones.`
+  + `🏠 Buy a house, from a small boarding room to a luxury mansion.`
+  + `🐐 Handle chaos: runaway goats, kiddie ride carts, supercars blocking the road!`
+  + `👥 Join our group for free in-game rewards`
+  − `✈️ ZONE 7 IS NOW OUT!: Sultan Island`
+  − `💵 Collect parking fees, earn Rupiah, and keep your lot full.`
+  − `🗺️ Unlock new zones: Warung, Indoapril, Terminal, Plaza, and more.`
+  − `🏠 Buy and upgrade your house, from a small boarding room to a luxury mansion.`
+  − `🐐 Handle chaos: runaway goats, kiddie ride carts, supercars blocking the road, and more!`
+  − `📱 Use your phone to buy motorbikes, redeem codes, and track your collection in the Index.`
+  − `👥 Join our group for free in-game rewards and community`
+Kode:
+- **PULAUSULTAN** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+Catatan AI: Hadiah kode PULAUSULTAN tidak disebut di deskripsi.
+
+**Tanpa kode & tanpa catatan (2):** Deep Clean ASMR (berubah +0/−1 baris) · Moodeng Fruit (game baru dipantau / potret pertama)
+

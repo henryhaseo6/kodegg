@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T18:15:28.272Z",
+ "updatedAt": "2026-12-27T19:07:07.665Z",
  "v": 1,
  "versi": 1,
  "temuan": [
@@ -36,42 +36,18 @@
    ]
   },
   {
-   "id": "1586792982215004392",
-   "game": "volleyballlegends",
-   "waktu": "2026-12-27T16:30:10.003Z",
-   "url": "https://discord.com/channels/1328110081136398427/1328110082226913470/1586783259210162320",
+   "id": "1586817838725992469",
+   "game": "grimwilds",
+   "waktu": "2026-12-27T18:46:58.498Z",
+   "url": "https://discord.com/channels/1487106852025270385/1487107095747629077/1586817688133701906",
    "poin": [
     {
-     "no": "angka3.16",
-     "bagian": "Kapan tiap style terakhir kembali",
-     "teks": "HAKKA: 5 September 2026, selama 2 minggu. Sebelumnya 25 Desember 2025.",
-     "jenis": "berubah",
-     "kutipan": "HAKKA and YOGAN have returned for 24 hours only!",
-     "alasan": "Catatan bilang HAKKA terakhir kembali 5 September 2026 selama 2 minggu, sekarang kembali 27 Desember selama 24 jam."
-    },
-    {
-     "no": "angka3.10",
-     "bagian": "Kapan tiap style terakhir kembali",
-     "teks": "YOGAN: 21 November sampai 5 Desember 2026. Sebelumnya 17 Januari 2026.",
-     "jenis": "berubah",
-     "kutipan": "HAKKA and YOGAN have returned for 24 hours only!",
-     "alasan": "Catatan bilang YOGAN terakhir kembali 21 November sampai 5 Desember 2026, sekarang kembali lagi 27 Desember selama 24 jam."
-    }
-   ]
-  },
-  {
-   "id": "1586793390358536312",
-   "game": "shinobi-origins",
-   "waktu": "2026-12-27T16:31:23.695Z",
-   "url": "https://discord.com/channels/1572328438461890660/1572407869205385388/1586783568296808459",
-   "poin": [
-    {
-     "no": "mendatang1",
+     "no": "mendatang3",
      "bagian": "Yang akan datang",
-     "teks": "Update besar Tahun Baru, 9 Januari 2027 pukul 04.00 WIB — Jadwalnya mundur dari 28 Desember. Halaman event resminya sekarang mencantumkan BIG UPDATE sampai 11 Januari pukul 06.00 WIB. Isinya belum diumumkan.",
+     "teks": "Kode berikutnya di 50 ribu like — Developer menjanjikannya waktu membagikan 35KLIKES. Pada 22 Desember jumlahnya sudah lewat 36 ribu.",
      "jenis": "berubah",
-     "kutipan": "we've decided to postpone our New Year Update",
-     "alasan": "Catatan menulis update Tahun Baru tanggal 9 Januari 2027, tapi pengumuman ini menyebut update itu ditunda, jadi jadwal 9 Januari tidak berlaku lagi."
+     "kutipan": "Next code at 65K likes!",
+     "alasan": "Catatan menulis kode berikutnya di 50 ribu like, tapi pengumuman ini menyebut 65 ribu like, jadi angkanya berubah."
     }
    ]
   }
@@ -844,6 +820,11 @@
   "1584954834916737229": "bf6fae425ab9",
   "1586794143718449264": "baa5441e6756",
   "1586794637614645269": "ad89c5959275",
-  "1586803944397476058": "77f55da02d76"
+  "1586803944397476058": "77f55da02d76",
+  "1586817838725992469": "13070182bfc3",
+  "1586806552046870601": "afc2e9bf8d49",
+  "1586806581318656116": "46d8af512024",
+  "1586806609458495642": "5806d6e72015",
+  "1586806639334395905": "3eab38326c8d"
  }
 }
