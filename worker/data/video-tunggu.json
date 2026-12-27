@@ -9,6 +9,27 @@
    "sejak": "2026-12-27T10:44:26.186Z",
    "kode": [
     {
+     "code": "MATIS2027GIFT",
+     "reward": "Skill Manual Box ×2",
+     "endsAt": "2027-01-27T14:59:59.000Z",
+     "baru": true,
+     "s": "ee0101d0c6",
+     "bukti": {
+      "sumber": [
+       "Discord resmi"
+      ],
+      "hadiahSumber": "Skill Manual Box ×2",
+      "resmi": [
+       {
+        "asal": "NIKKE #cd-keys",
+        "waktu": "2026-12-27T10:26:55.702Z",
+        "url": "https://discord.com/channels/946719263866101821/1037895627494916167/1586691847286165595",
+        "teks": "MATIS2027GIFT"
+       }
+      ]
+     }
+    },
+    {
      "code": "DOROTHY2027GIFT",
      "reward": null,
      "baru": true,
@@ -28,10 +49,10 @@
      }
     },
     {
-     "code": "MATIS2027GIFT",
+     "code": "EDEN2027GIFT",
      "reward": null,
      "baru": true,
-     "s": "24daaa01ca",
+     "s": "da6bb4912a",
      "bukti": {
       "sumber": [
        "Discord resmi"
@@ -39,9 +60,28 @@
       "resmi": [
        {
         "asal": "NIKKE #cd-keys",
-        "waktu": "2026-12-27T10:26:55.702Z",
-        "url": "https://discord.com/channels/946719263866101821/1037895627494916167/1586691847286165595",
-        "teks": "MATIS2027GIFT"
+        "waktu": "2026-12-27T10:46:30.630Z",
+        "url": "https://discord.com/channels/946719263866101821/1037895627494916167/1586696775291506710",
+        "teks": "EDEN2027GIFT"
+       }
+      ]
+     }
+    },
+    {
+     "code": "COUNTER2027GIFT",
+     "reward": null,
+     "baru": true,
+     "s": "dc9d6b73dc",
+     "bukti": {
+      "sumber": [
+       "Discord resmi"
+      ],
+      "resmi": [
+       {
+        "asal": "NIKKE #cd-keys",
+        "waktu": "2026-12-27T10:53:40.871Z",
+        "url": "https://discord.com/channels/946719263866101821/1037895627494916167/1586698579853058088",
+        "teks": "COUNTER2027GIFT"
        }
       ]
      }
@@ -49,15 +89,181 @@
    ],
    "titip": [
     {
-     "code": "DOROTHY2027GIFT",
+     "code": "EDEN2027GIFT",
      "game": "gov",
      "gameName": "Goddess of Victory: NIKKE",
      "reward": ""
     },
     {
-     "code": "MATIS2027GIFT",
+     "code": "COUNTER2027GIFT",
      "game": "gov",
      "gameName": "Goddess of Victory: NIKKE",
+     "reward": ""
+    },
+    {
+     "code": "DOROTHY2027GIFT",
+     "reward": "",
+     "date": "2026-12-27T10:12:50.522Z",
+     "firstSeenAt": "2026-12-27T10:38:49.930Z"
+    },
+    {
+     "code": "MATIS2027GIFT",
+     "reward": "Skill Manual Box ×2",
+     "date": "2026-12-27T10:26:55.702Z",
+     "firstSeenAt": "2026-12-27T10:38:49.930Z",
+     "endsAt": "2027-01-27T14:59:59.000Z"
+    }
+   ]
+  },
+  "mobile:zzz": {
+   "nama": "Zenless Zone Zero",
+   "slug": "zenless-zone-zero",
+   "pemain": 0,
+   "jenis": "baru",
+   "sejak": "2026-12-27T11:07:03.434Z",
+   "kode": [
+    {
+     "code": "SEASUNBRINGER",
+     "reward": null,
+     "baru": true,
+     "s": "3b589194f9",
+     "bukti": {
+      "sumber": [
+       "zenlesscodes.com"
+      ],
+      "resmi": []
+     }
+    },
+    {
+     "code": "sunbringerbangboo34",
+     "reward": "Polychrome ×50",
+     "s": "08c939aaa4",
+     "bukti": {
+      "sumber": [
+       "zenlesscodes.com",
+       "wiki"
+      ],
+      "hadiahSumber": "Polychrome ×50",
+      "resmi": []
+     }
+    },
+    {
+     "code": "RETURN2ZZZ",
+     "reward": "Polychrome ×60 · Denny ×6,666",
+     "s": "f101bcbe4e",
+     "bukti": {
+      "sumber": [
+       "hoyo-codes",
+       "zenlesscodes.com",
+       "wiki"
+      ],
+      "hadiahSumber": "Polychrome ×60 · Denny ×6,666",
+      "resmi": []
+     }
+    },
+    {
+     "code": "INKSHIFT34",
+     "reward": "Polychrome ×20 · Denny ×2,222",
+     "s": "ab363fd730",
+     "bukti": {
+      "sumber": [
+       "hoyo-codes",
+       "crimsonwitch",
+       "zenlesscodes.com",
+       "game8",
+       "wiki"
+      ],
+      "hadiahSumber": "Polychrome ×20 · Denny ×2,222",
+      "resmi": []
+     }
+    },
+    {
+     "code": "HOLLOWRUN34",
+     "reward": "Polychrome ×20 · Denny ×2,222",
+     "s": "9046059cb7",
+     "bukti": {
+      "sumber": [
+       "hoyo-codes",
+       "crimsonwitch",
+       "zenlesscodes.com",
+       "game8",
+       "wiki"
+      ],
+      "hadiahSumber": "Polychrome ×20 · Denny ×2,222",
+      "resmi": []
+     }
+    },
+    {
+     "code": "LEVELUP34",
+     "reward": "Polychrome ×20 · Denny ×2,222",
+     "s": "d280ffd1e5",
+     "bukti": {
+      "sumber": [
+       "hoyo-codes",
+       "crimsonwitch",
+       "zenlesscodes.com",
+       "game8",
+       "wiki"
+      ],
+      "hadiahSumber": "Polychrome ×20 · Denny ×2,222",
+      "resmi": []
+     }
+    },
+    {
+     "code": "ZZZ34SUNBRINGER",
+     "reward": "Polychrome ×60 · Denny ×6,666",
+     "s": "10ee961c8c",
+     "bukti": {
+      "sumber": [
+       "hoyo-codes",
+       "crimsonwitch",
+       "zenlesscodes.com",
+       "game8",
+       "wiki"
+      ],
+      "hadiahSumber": "Polychrome ×60 · Denny ×6,666",
+      "resmi": []
+     }
+    },
+    {
+     "code": "ZZZHSRCOLLAB",
+     "reward": "Polychrome ×50",
+     "s": "32cc37c7ba",
+     "bukti": {
+      "sumber": [
+       "hoyo-codes",
+       "crimsonwitch",
+       "zenlesscodes.com",
+       "game8",
+       "wiki"
+      ],
+      "hadiahSumber": "Polychrome ×50",
+      "resmi": []
+     }
+    },
+    {
+     "code": "ZENLESSGIFT",
+     "reward": "Polychrome ×50 · Official Investigator Log ×2 · W-Engine Power Supply ×3 · Bangboo Algorithm Module ×1",
+     "s": "0bc07e3220",
+     "bukti": {
+      "sumber": [
+       "hoyo-codes",
+       "crimsonwitch",
+       "zenlesscodes.com",
+       "game8",
+       "wiki",
+       "curated"
+      ],
+      "hadiahSumber": "Polychrome ×50 · Official Investigator Log ×2 · W-Engine Power Supply ×3 · Bangboo Algorithm Module ×1",
+      "resmi": []
+     }
+    }
+   ],
+   "titip": [
+    {
+     "code": "SEASUNBRINGER",
+     "game": "zzz",
+     "gameName": "Zenless Zone Zero",
      "reward": ""
     }
    ]

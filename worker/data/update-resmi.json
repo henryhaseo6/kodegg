@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T10:44:03.294Z",
+ "updatedAt": "2026-12-27T11:06:51.800Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -4655,38 +4655,6 @@
    }
   ],
   "gov": [
-   {
-    "id": "1586693464160993301",
-    "waktu": "2026-12-27T10:24:50.345Z",
-    "url": "https://discord.com/channels/946719263866101821/946719766758973460/1586689560803410083",
-    "jenis": "update",
-    "sampai": "2027-01-21",
-    "judul": {
-     "id": "FAIRY TALE'S END",
-     "en": "FAIRY TALE'S END"
-    },
-    "isi": {
-     "id": "Story Event baru dengan full voice, FAIRY TALE'S END, berlangsung dari 31 Desember 2026 (setelah maintenance) sampai 21 Januari 2027 pukul 04:59 (UTC+9).",
-     "en": "The new fully voiced Story Event, FAIRY TALE'S END, runs from 31 December 2026 (after maintenance) until 21 January 2027 at 04:59 (UTC+9)."
-    },
-    "rincian": {
-     "id": [
-      "Cerita: Goddess Squad akhirnya masuk ke Ark, dan acara penyambutan untuk para goddess dari Ark akan dimulai",
-      "Isi lain: Pilgrim Pick Up Recruitment, kostum, rerun event, mode permainan baru, dan fitur baru",
-      "SSR baru: Dorothy: Goddess (Pilgrim, Goddess, SMG: Grateful OZ), Pick Up Recruitment dibuka bersamaan",
-      "Kostum limited: Dorothy: Goddess - Goddess of Victory lewat Costume Gacha, 1 Januari 2027 pukul 00:00 sampai 22 Januari 2027 pukul 04:59 (UTC+9)",
-      "Fitur kostum: Kostum Goddess of Victory membawa full VO, Burst Skill cutscene, standing pose, SD special motion, dan combat effect khusus kostum"
-     ],
-     "en": [
-      "Story: the Goddess Squad finally enters the Ark, and a welcome event for the goddesses of the Ark is about to begin",
-      "Also included: Pilgrim Pick Up Recruitment, costumes, event reruns, a new game mode, and new features",
-      "New SSR: Dorothy: Goddess (Pilgrim, Goddess, SMG: Grateful OZ), with a Pick Up Recruitment starting at the same time",
-      "Limited costume: Dorothy: Goddess - Goddess of Victory via Costume Gacha, from 1 January 2027 at 00:00 until 22 January 2027 at 04:59 (UTC+9)",
-      "Costume features: the Goddess of Victory costume has full VO, a Burst Skill cutscene, a standing pose, an SD special motion, and costume-specific combat effects"
-     ]
-    },
-    "besar": true
-   },
    {
     "id": "1586678115936116863",
     "waktu": "2026-12-27T09:13:50.339Z",
@@ -11879,17 +11847,12 @@
   "1583479085340958902": "4d92efb5aef5",
   "1583479721704947804": "dbc12a35332e",
   "1583520735870189671": "5a4693cf69b1",
-  "1583426612471398422": "cadc6513de9a",
-  "1583426678070448193": "8b2b54d6cee3",
   "1583550718890082469": "8fff53d103e2",
   "1583550745142104096": "e2b73fbaee89",
   "1583567162088493127": "5341a5a32d3c",
-  "1583420129239244835": "a108a156f0b3",
-  "1583412687076073513": "31e37d7a5b94",
   "1583448072577486909": "63fec90f37fa",
   "1583461949327278215": "c0ddece71404",
   "1583460541647691779": "5167cea7a6de",
-  "1583432578751270974": "95deb0ea521d",
   "1583447431809470475": "3b861a70b885",
   "1583490668553314336": "1424c9def3e4",
   "1583584815297339548": "264b9dd883a3",
@@ -11985,7 +11948,6 @@
   "1583891702203659096": "c6f583d71974",
   "1583635172522237056": "b8953641e3dd",
   "1583846513438756379": "cb0341e01622",
-  "1583423579751248588": "a8151fd2149d",
   "1583892769787740334": "538d91bb5f5a",
   "1583906768932093324": "a7e7e2fe9295",
   "1583906905146112403": "2bd87944cd83",
@@ -12075,7 +12037,6 @@
   "1583967335965498880": "6c266c1c4e0e",
   "1583689268558048589": "9011bd9a7fb6",
   "1583499202129599754": "57021e880af7",
-  "1583438908149701834": "8480211035c9",
   "1583967321218318229": "5dc9858c8bfc",
   "1583861701777598678": "8a40af75ea25",
   "1583635086069629100": "5bb6f6600ead",
@@ -13539,7 +13500,8 @@
   "1586693093107695641": "452fe4dbac67",
   "1586693175458922548": "73f13d165c8c",
   "1586693274645692487": "0c0c64d47440",
-  "1586693328563478612": "ead2d90b9307"
+  "1586693328563478612": "ead2d90b9307",
+  "1586699607306666175": "c4482ff52fa7"
  },
  "ditahan": []
 }
