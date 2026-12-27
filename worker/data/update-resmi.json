@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T02:42:24.056Z",
+ "updatedAt": "2026-12-27T02:48:21.101Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -5796,6 +5796,32 @@
    }
   ],
   "mechanic-legends-wffi": [
+   {
+    "id": "1586573241038938295",
+    "waktu": "2026-12-27T02:10:08.365Z",
+    "url": "https://discord.com/channels/1491314257126756352/1502177517770117251/1586566826253353002",
+    "jenis": "event",
+    "judul": {
+     "id": "Christmas Auction Island",
+     "en": "Christmas Auction Island"
+    },
+    "isi": {
+     "id": "Developer akan menjalankan ulang auction yang lebih kecil karena ada penundaan. Akses ke Winter Island tetap dibuka sampai auction itu dan sedikit sesudahnya.",
+     "en": "The developer will re-run a smaller auction because of the delays. Access to Winter Island stays open until then and a bit after."
+    },
+    "rincian": {
+     "id": [
+      "Auction: dijalankan ulang dalam skala lebih kecil karena penundaan",
+      "Winter Island: aksesnya tetap ada sampai auction itu dan sedikit sesudahnya, jadi pulaunya bisa dijelajahi dulu",
+      "LM-R: mobil eksklusif yang diperlihatkan di auction, dan akan ada lebih banyak lagi di beberapa server"
+     ],
+     "en": [
+      "Auction: re-run on a smaller scale because of the delays",
+      "Winter Island: access stays until the auction and a bit after, so you can explore the island in the meantime",
+      "LM-R: the auction exclusive that was unveiled, with more coming up in some servers"
+     ]
+    }
+   },
    {
     "id": "1585960596405489725",
     "waktu": "2026-12-25T10:00:16.558Z",
@@ -11602,17 +11628,13 @@
   "1583448072577486909": "63fec90f37fa",
   "1583461949327278215": "c0ddece71404",
   "1583460541647691779": "5167cea7a6de",
-  "1583313073329147970": "f05f90d5e0ac",
   "1583336333571792997": "6a41e5f75912",
   "1583346290031599717": "31d049b37a88",
-  "1583304799519244349": "c88a5616980b",
   "1583319830411485186": "e09fe2317be9",
   "1583334679535423673": "e75c4982a562",
   "1583432578751270974": "95deb0ea521d",
   "1583318003250892821": "45fc86a63a39",
-  "1583311062625689702": "95646004d2c8",
   "1583447431809470475": "3b861a70b885",
-  "1583306739531645043": "5d29cd18bb29",
   "1583490668553314336": "1424c9def3e4",
   "1583340360162082908": "c0c2c9e67331",
   "1583340356823548047": "ed98a9fd4687",
@@ -13223,7 +13245,15 @@
   "1586572447015116823": "cfcd6cf14e07",
   "1586573093428658361": "0ff5873ee0d5",
   "1586573128392380427": "7d4bf123547e",
-  "1586573167420514375": "3b3a01c68382"
+  "1586573167420514375": "3b3a01c68382",
+  "1586573587626860595": "50b7c8d07d7f",
+  "1586574131942527008": "58a40722f4cd",
+  "1586573241038938295": "6481d08f55ef",
+  "1586573270461980754": "87937c49cc4c",
+  "1586573345900728363": "1d0e4d632521",
+  "1586573531225784443": "20e8aabcea35",
+  "1586574262095978660": "b22ae0e44979",
+  "1586574008646762508": "fad6420371a1"
  },
  "ditahan": []
 }
