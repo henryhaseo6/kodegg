@@ -28,7 +28,7 @@ export default {
   },
   gambarMilik: "Wrench Work",
   gambarAsal: t("dari Discord dan halaman resminya di Roblox", "comes from its Discord and official Roblox page"),
-  diperbarui: "2026-12-27T03:23:00Z",
+  diperbarui: "2026-12-27T03:29:00Z",
   ringkas: t(
     "Mechanic Legends adalah game bengkel mobil di Roblox dari Wrench Work. Kamu membeli mobil rusak di junkyard, memperbaikinya, lalu memodifikasi atau menjualnya. Kamu juga bisa mengerjakan mobil pelanggan. Map-nya bernama Los Archilis dan satu server berisi paling banyak 12 pemain. Kodenya biasanya memberi uang game, dan muncul saat ada update baru.",
     "Mechanic Legends is a Roblox car workshop game by Wrench Work. You buy wrecks from the junkyard, fix them, then modify or sell them. You can also work on customer cars. The map is called Los Archilis, and a server holds up to 12 players. Its codes usually give in-game cash and arrive with a new update.",
@@ -38,11 +38,6 @@ export default {
       sampai: "2026-12-27T00:00:00Z",
       id: ["Avelin Vektor Speedster keluar dari Store, 27 Desember pukul 07.00 WIB", "Developer menyebutnya kesempatan terakhir."],
       en: ["The Avelin Vektor Speedster leaves the Store, 27 December 00:00 UTC", "The developer calls it the last chance."],
-    },
-    {
-      sampai: "2026-12-27T17:00:00Z",
-      id: ["Christmas Auction diulang 27 Desember", "Karena ada penundaan, developer menjalankan ulang lelang yang lebih kecil. Hitung mundur di gambarnya mengarah ke sekitar pukul 10.00 WIB. Winter Island tetap bisa dimasuki sampai lelang itu dan sedikit sesudahnya."],
-      en: ["The Christmas Auction runs again on 27 December", "Because of the delays, the developer is re-running a smaller auction. The countdown in their image points to about 03:00 UTC. Winter Island stays open until then and a bit after."],
     },
     {
       sampai: "2026-12-31T17:00:00Z",
@@ -102,12 +97,12 @@ export default {
       judul: t("Mobil langka dan tempat mencarinya", "Rare cars and where to find them"),
       ket: t("Mobil yang ditambahkan sejak November, dari pengumuman update.", "Cars added since November, from the update announcements."),
       baris: [
-        { nama: "LM-R", id: "Mobil eksklusif yang diperlihatkan di Christmas Auction, 27 Desember. Developer menulis masih ada lagi di beberapa server.", en: "The exclusive car unveiled at the Christmas Auction on 27 December. The developer wrote that more were coming up in some servers." },
+        { nama: "LM-R", id: "Mobil eksklusif yang diperlihatkan di Christmas Auction, 27 Desember. Sesudah itu developer menulis akan ada lagi di beberapa server, tanpa menyebut mobil apa.", en: "The exclusive car unveiled at the Christmas Auction on 27 December. The developer then wrote that more was coming up in some servers, without naming any cars." },
         { nama: "Avelin Vektor GT", id: "Hanya di Christmas Junkyard, sejak 22 Desember. Supercar 2007 dengan mesin 5.4L V8. Developer menyebutnya Epic, dengan perkiraan nilai sekitar $400k.", en: "Only in the Christmas Junkyard, since 22 December. A 2007 supercar with a 5.4L V8. The developer calls it an Epic, with an estimated value of about $400k." },
         { nama: "Avelin Vektor GT Aero", id: "SUPER RARE sejak 22 Desember. Ada di junkyard biasa, dengan peluang lebih besar di Christmas Junkyard, dan menjadi hadiah paling langka di Christmas Auction Garage. Mesinnya 5.4L V8.", en: "SUPER RARE, added on 22 December. It appears in the normal junkyard, with better odds in the Christmas Junkyard, and is the rarest prize in the Christmas Auction Garage. It has a 5.4L V8." },
         { nama: "Takumi Tenrai", id: "Super rare sejak 22 Desember. Supercar 2012 dengan mesin 4.8L V10 yang berputar sampai 9,000 RPM. Ada di junkyard biasa, dengan peluang lebih besar di Christmas Junkyard, dan bisa muncul dalam 2 warna Natal.", en: "Super rare, added on 22 December. A 2012 supercar with a 4.8L V10 that revs to 9,000 RPM. It appears in the normal junkyard, with better odds in the Christmas Junkyard, and can come in 2 Christmas colors." },
         { nama: "Takumi Tenrai Circuit", id: "Ada di exclusive shop untuk waktu terbatas, diumumkan 25 Desember. Developer tidak menyebut kapan mobil ini keluar dari sana.", en: "In the exclusive shop for a limited time, announced on 25 December. The developer has not said when it leaves." },
-        { nama: "Avelin Vektor Speedster", id: "Hanya di Store, dan keluar dari sana 27 Desember (WIB). Supercar 2009 tanpa atap, dengan 4 pilihan warna dan helm yang bisa dicat warna sendiri.", en: "Only in the Store, and it leaves on 27 December (UTC). A 2009 supercar with no roof, in 4 colorways, with a helmet you can paint its own color." },
+        { nama: "Avelin Vektor Speedster", id: "Dijual di Store sampai 27 Desember (WIB). Supercar 2009 tanpa atap, dengan 4 pilihan warna dan helm yang bisa dicat warna sendiri.", en: "Sold in the Store until 27 December (UTC). A 2009 supercar with no roof, in 4 colorways, with a helmet you can paint its own color." },
         { nama: "Tahara Tracer", id: "Junkyard. Sedan turbo 1996 dengan mesin 2.6L Inline 6 dan transmisi manual 5 percepatan. Punya warna pabrik yang lebih langka.", en: "Junkyard. A 1996 turbo sedan with a 2.6L Inline 6 and a 5-speed manual. It has rarer factory colors." },
         { nama: "Nisho Zenith Apex-R", id: "Junkyard dan Auction Garage. Versi Apex-R NSM SUPER RARE.", en: "Junkyard and Auction Garages. The Apex-R NSM version is SUPER RARE." },
         { nama: "Hoshin Pei", id: "Junkyard dan Auction Garage. Truk kei mungil berlabel RARE.", en: "Junkyard and Auction Garage. A tiny kei truck labelled RARE." },
