@@ -1093,7 +1093,8 @@ test("Meme Defense: kode di riwayat update sama dengan kode resminya, tiap gamba
   const id = "meme-defense", c = catatanGame(id), resmi = new Set(pesanManual().filter((p) => p.game === id).flatMap((p) => p.kode.map((k) => k.code)));
   assert.deepEqual(c.update.flatMap((u) => u.kode).sort(), [...resmi].sort());
   for (const e of c.ejaan) assert.ok(resmi.has(e.kode), e.kode);
-  const dipakai = new Set([...c.angka.flatMap((a) => a.baris.flatMap((b) => b.foto ?? [])), ...c.update.map((u) => u.gambar).filter(Boolean)].map((f) => f.src));
+  const kelas = c.angka.flatMap((a) => (a.kelas ? [{ src: a.kelas.gambar }, a.kelas.utama] : []));
+  const dipakai = new Set([...c.angka.flatMap((a) => a.baris.flatMap((b) => b.foto ?? [])), ...c.update.map((u) => u.gambar).filter(Boolean), ...kelas].map((f) => f.src));
   for (const s of dipakai) assert.ok(existsSync(new URL(`../public${s}`, import.meta.url)), s);
   assert.deepEqual(readdirSync(new URL("../public/assets/catatan/meme-defense/", import.meta.url)).filter((f) => !dipakai.has(`/assets/catatan/meme-defense/${f}`)), [], "gambar yatim");
   const n = (s) => (s.match(/\d[\d.,]*\d|\d/g) ?? []).map((x) => x.replace(/[.,]/g, "")).sort().join(" ");

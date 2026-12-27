@@ -6,7 +6,15 @@
 // Belum diketahui sampai 27 Des: akhir event Jupiter, akhir season Meme Rift dan battle pass, arti Mana Skin, tempat mengambil hadiah
 // turnamen, harga disk Pop King. Tak ada yang diuji di dalam game.
 import { g, t } from "./meme-defense-gambar.mjs";
+import { raid } from "./meme-defense-raid.mjs";
+import { trait } from "./meme-defense-trait.mjs";
+import { unit } from "./meme-defense-unit.mjs";
 import { update } from "./meme-defense-update.mjs";
+
+const halaman = (slug, nama, bagian, kelas) => ({
+  ...bagian, soal: "kelas",
+  kelas: { slug, nama, gambar: `/assets/catatan/meme-defense/kartu-${slug}.webp`, ...kelas, utama: { src: `/assets/catatan/meme-defense/atas-${slug}.webp`, lebar: 768, tinggi: 432, ...kelas.utama } },
+});
 
 export default {
   halaman: {
@@ -16,13 +24,13 @@ export default {
       "The latest Meme Defense updates: new codes, the December 2026 release, the Time Chamber and its history since 2025.",
     ),
     panduan: t(
-      "Panduan Meme Defense: tier list unit, evolusi, trait, farm Gems, raid Cursed Beach, event Jupiter, dan Meme Rift.",
+      "Panduan Meme Defense: tier list, passive dan evolusi tiap unit, teks trait, farm Gems, raid, Jupiter, dan Meme Rift.",
       "Meme Defense guide: unit tier list, evolutions, traits, Gems farming, Cursed Beach raid, Jupiter event and Meme Rift.",
     ),
   },
   gambarMilik: "Wunderkind Studio",
   gambarAsal: t("dari halaman game dan Discord resminya", "comes from its official page and Discord"),
-  diperbarui: "2026-12-27T07:35:00Z",
+  diperbarui: "2026-12-27T08:16:00Z",
   ringkas: t(
     "Meme Defense adalah game tower defense di Roblox dengan unit dari karakter meme. Kamu summon unit, mengembangkannya lewat evolusi dan trait, lalu membawanya ke story, raid, event 2011 Jupiter Incident, dan menara Meme Rift. Gamenya dirilis 25 Desember 2026 pagi WIB.",
     "Meme Defense is a Roblox tower defense game whose units are meme characters. You summon units, improve them with evolutions and traits, and take them into the story, raids, the 2011 Jupiter Incident event and the Meme Rift tower. It was released on 24 December 2026.",
@@ -114,7 +122,7 @@ export default {
       kolom: { id: ["Unit", "Item dan tempatnya"], en: ["Unit", "Item and where it drops"] },
       data: {
         id: [
-          ["67 Kid", "White Earth, Happy Home Mastery"],
+          ["67 Kid", "White Earth, Happy Home Mastery. Pity sekitar 30"],
           ["Lazybones", "Blaster, Snowed In Mastery. Pity sekitar 50-55"],
           ["Zapper", "Item dari Royal Clash Mastery, disebut kumis oleh seorang pemain"],
           ["Sorceress", "Tongkat, raid Royal Arena. Pity sekitar 50-55"],
@@ -124,9 +132,11 @@ export default {
           ["Butcher", "1 Human Heart, dibuat di Crafting"],
           ["Toju", "Inverted Spear of Heaven, raid shop, sekitar 1,500 koin raid"],
           ["Chad", "Dumbbell, Royal Clash Mastery"],
+          ["Gowjo", "Six Eyes, raid shop"],
+          ["Pop King", "10 CD Disc, toko gold (Bazaar)"],
         ],
         en: [
-          ["67 Kid", "White Earth, Happy Home Mastery"],
+          ["67 Kid", "White Earth, Happy Home Mastery. Pity around 30"],
           ["Lazybones", "Blaster, Snowed In Mastery. Pity around 50-55"],
           ["Zapper", "An item from Royal Clash Mastery that one player calls a mustache"],
           ["Sorceress", "Staff, Royal Arena raid. Pity around 50-55"],
@@ -136,6 +146,8 @@ export default {
           ["Butcher", "1 Human Heart, made at Crafting"],
           ["Toju", "Inverted Spear of Heaven, raid shop, about 1,500 raid coins"],
           ["Chad", "Dumbbell, Royal Clash Mastery"],
+          ["Gowjo", "Six Eyes, raid shop"],
+          ["Pop King", "10 CD Discs, gold shop (Bazaar)"],
         ],
       },
     },
@@ -149,7 +161,7 @@ export default {
       data: {
         id: [
           ["Meme God", "Mythical, 0.1%. +300% damage, -5% SPA, +5% range, dan satu kartu pilihan. Pity 3,000"],
-          ["Emperor", "Mythical, 0.3%. Kata pemain, damage naik sekitar 75% kalau paling banyak 4 unit ada di range-nya. Pity 1,500"],
+          ["Emperor", "Mythical, 0.3%. +150% damage, -10% SPA, -10% range. Kurang dari 4 unit lain di range: +75% damage lagi. Pity 1,500"],
           ["Ether", "Mythical, 0.75%. Kata pemain, menaikkan damage over time sekitar 80%"],
           ["Knight", "Mythical, 0.85%. +135% damage, -10% SPA, dan +5% range untuk tiap unit ber-trait Knight di dekatnya, paling banyak 2"],
           ["Haste III, Force III, Scout III", "Legendary, 7%"],
@@ -158,7 +170,7 @@ export default {
         ],
         en: [
           ["Meme God", "Mythical, 0.1%. +300% damage, -5% SPA, +5% range and one card of your choice. Pity at 3,000"],
-          ["Emperor", "Mythical, 0.3%. Players say damage rises by about 75% while no more than 4 units are in its range. Pity at 1,500"],
+          ["Emperor", "Mythical, 0.3%. +150% damage, -10% SPA, -10% range. Fewer than 4 other units in range: another +75% damage. Pity at 1,500"],
           ["Ether", "Mythical, 0.75%. Players say it raises damage over time by about 80%"],
           ["Knight", "Mythical, 0.85%. +135% damage, -10% SPA, and +5% range for each nearby unit with Knight, up to 2"],
           ["Haste III, Force III, Scout III", "Legendary, 7%"],
@@ -212,7 +224,48 @@ export default {
       },
     },
   ],
+  kelas: {
+    topik: true,
+    judul: t("Panduan per topik", "Guides by topic"),
+    ket: t("Halaman bergambar yang lebih rinci: setiap unit satu per satu, teks trait dan nilai grade, lalu raid, Jupiter, dan Meme Rift.", "Illustrated pages with more detail: every unit one by one, trait texts and grade values, then raids, Jupiter and the Meme Rift."),
+  },
   angka: [
+    halaman("units", "Units & Evolutions", unit, {
+      judul: t("Panduan Unit & Evolusi Meme Defense", "Meme Defense Units & Evolutions Guide"),
+      topik: t("Passive, Harga & Trait", "Passives, Costs & Traits"),
+      kartu: t("Passive, angka, evolusi, dan trait tiap unit.", "Passives, numbers, evolutions and traits per unit."),
+      ringkas: t("Raga, 67 Kid, Gowjo, dan unit lain: passive, harga pasang, bahan evolusi, dan trait terbaiknya.", "Raga, 67 Kid, Gowjo and more: passives, placement costs, evolution items and the best traits."),
+      utama: { posisi: 40, ...t("Raga dan bentuk evolusinya, Raga (Adapted)", "Raga and his evolution, Raga (Adapted)") },
+      fakta: [
+        [t("Unit pertama", "First unit"), t("67 Kid dari banner", "67 Kid from the banner")],
+        [t("Unit farm", "Farm units"), t("Mr. B.E.S.T 550 yen, Hakuro 750 yen", "Mr. B.E.S.T 550 yen, Hakuro 750 yen")],
+        [t("Biaya evolusi", "Evolution cost"), t("25,000 sampai 50,000 gold", "25,000 to 50,000 gold")],
+      ],
+    }),
+    halaman("traits-stats", "Traits, Stats & Curses", trait, {
+      judul: t("Panduan Trait, Stat & Curse Meme Defense", "Meme Defense Traits, Stats & Curses Guide"),
+      topik: t("Meme God, Emperor & Grade 67", "Meme God, Emperor & Grade 67"),
+      kartu: t("Teks trait, kartu Meme God, dan nilai grade.", "Trait texts, Meme God cards and grade values."),
+      ringkas: t("Teks lengkap Meme God, Emperor, dan trait farm, nilai grade dari C- sampai 67, Stat Transfer, dan peluang curse.", "Full texts of Meme God, Emperor and farm traits, grade values from C- to 67, Stat Transfer and curse odds."),
+      utama: { posisi: 15, ...t("67 Kid (siiix seeven) di layar curse", "67 Kid (siiix seeven) on the curse screen") },
+      fakta: [
+        ["Meme God", t("0.1%, pity 3,000", "0.1%, pity at 3,000")],
+        ["Emperor", t("0.3%, pity 1,500", "0.3%, pity at 1,500")],
+        [t("Grade tertinggi", "Highest grade"), t("67, peluang 0.15%", "67, 0.15% chance")],
+      ].map(([a, b]) => [typeof a === "string" ? t(a, a) : a, b]),
+    }),
+    halaman("raids", "Raids, Jupiter & Meme Rift", raid, {
+      judul: t("Panduan Raid, Jupiter & Meme Rift Meme Defense", "Meme Defense Raids, Jupiter & Meme Rift Guide"),
+      topik: t("Tim Solo & HP Boss", "Solo Teams & Boss HP"),
+      kartu: t("Tim solo, HP boss, empat jalur, dan lantai sulit.", "Solo teams, boss HP, four lanes and hard floors."),
+      ringkas: t("Tim solo untuk Cursed Beach, HP boss, empat jalur Jupiter, lantai sulit Meme Rift, dan turnamen Duo.", "Solo teams for Cursed Beach, boss HP, the four Jupiter lanes, hard Meme Rift floors and the Duo tournament."),
+      utama: { posisi: 45, ...t("Map pantai, gambar developer dari September 2025", "The beach map, a developer picture from September 2025") },
+      fakta: [
+        ["Cursed Beach", t("Raga, 1% atau 2% di Hard", "Raga, 1% or 2% on Hard")],
+        ["Jupiter", t("CaseOh 2%, 20 wave", "CaseOh 2%, 20 waves")],
+        ["Meme Rift", t("Hadiah yang sudah terlihat sampai lantai 170", "Rewards seen up to floor 170")],
+      ].map(([a, b]) => [t(a, a), b]),
+    }),
     {
       judul: t("Mulai dari mana", "Where to start"),
       ket: t(
@@ -304,9 +357,9 @@ export default {
         "Passive numbers come from the unit cards. Which unit is better is the opinion of players.",
       ),
       baris: [
-        { nama: "67 Kid", id: "Mythical pertama yang disarankan hampir semua pemain. Damage-nya Magical, areanya penuh sesudah upgrade terakhir, dan ia punya ability nuke. Karena Magical, ia juga berguna di event Jupiter.", en: "The first mythical almost everyone recommends. He deals Magical damage, hits the full area after his last upgrade, and has a nuke ability. Being Magical, he also works in the Jupiter event." },
+        { nama: "67 Kid", kelas: "units", id: "Mythical pertama yang disarankan hampir semua pemain. Damage-nya Magical, areanya penuh sesudah upgrade terakhir, dan ia punya ability nuke. Karena Magical, ia juga berguna di event Jupiter.", en: "The first mythical almost everyone recommends. He deals Magical damage, hits the full area after his last upgrade, and has a nuke ability. Being Magical, he also works in the Jupiter event." },
         { nama: "Lazybones", id: "Pembunuh boss. Kata pemain, damage-nya dua kali lipat ke boss, jadi ia melengkapi 67 Kid yang membersihkan wave.", en: "A boss killer. Players say he deals double damage to bosses, which pairs well with 67 Kid clearing the waves." },
-        { nama: "Raga", id: "Sering disebut unit terbaik yang bisa di-farm. Elemennya Light dan damage-nya True, jadi ia tidak terhalang resistance Physical. Serangannya berbentuk garis, jadi arah pemasangannya penting.", en: "Often called the best unit you can farm. He is Light and deals True damage, so Physical resistance does not stop him. He attacks in a line, so his position matters." },
+        { nama: "Raga", kelas: "units", id: "Sering disebut unit terbaik yang bisa di-farm. Elemennya Light dan damage-nya True, jadi ia tidak terhalang resistance Physical. Serangannya berbentuk garis, jadi arah pemasangannya penting.", en: "Often called the best unit you can farm. He is Light and deals True damage, so Physical resistance does not stop him. He attacks in a line, so his position matters." },
         {
           nama: "CaseOh",
           id: "Passive Supermassive Black Hole menambah satu stack tiap kali ia membunuh musuh, paling banyak 100. Tiap stack memberi +1% damage dan +0.1% range.",
@@ -336,7 +389,7 @@ export default {
         },
         { nama: t("Unit farm", "Farm units"), id: "Mr. B.E.S.T (550 yen) cocok untuk stage pendek sekitar 15 wave. Hakuro (750 yen) lebih bagus untuk 20 wave ke atas. Kebanyakan pemain cukup membawa satu unit farm.", en: "Mr. B.E.S.T (550 yen) suits short stages of about 15 waves. Hakuro (750 yen) is better from 20 waves up. Most players bring only one farm unit." },
         { nama: "Itaduro", id: "Damage-nya sendiri lemah, tapi unit bertema JJK di range-nya mendapat +15% damage dan -5% SPA. Bonusnya tidak bertumpuk, jadi satu Itaduro cukup. Pasang dia bersama Gowjo, Raga, Toju, dan Hakuro.", en: "His own damage is weak, but JJK units in his range get +15% damage and -5% SPA. The bonus does not stack, so one Itaduro is enough. Place him with Gowjo, Raga, Toju and Hakuro." },
-        { nama: "Pop King", id: "Tester menaruhnya di tier S, tapi banyak pemain aktif tidak setuju. Mereka bilang ia cuma menyerang tiap 15-20 detik. Jangan habiskan Trait Shards untuknya dulu.", en: "Testers put him in tier S, but many active players disagree. They say he attacks only every 15-20 seconds. Do not spend your Trait Shards on him yet." },
+        { nama: "Pop King", id: "Tester menaruhnya di tier S, tapi banyak pemain aktif tidak setuju. Mereka bilang ia cuma menyerang tiap 16-20 detik. Jangan habiskan Trait Shards untuknya dulu.", en: "Testers put him in tier S, but many active players disagree. They say he attacks only every 16-20 seconds. Do not spend your Trait Shards on him yet." },
         { nama: t("Dua salinan unit yang sama", "Two copies of the same unit"), id: "Kamu tidak bisa membawa dua salinan yang sudah evolusi. Satu yang sudah dan satu yang belum evolusi bisa dibawa bersama.", en: "You cannot equip two evolved copies. One evolved and one unevolved copy can go in the same team." },
       ],
     },
@@ -378,7 +431,7 @@ export default {
           en: "Raga needs only one. Act 3 drops both the wheel and Raga, so there is no need to farm Acts 1 and 2 first. Many players own dozens of wheels before Raga finally drops.",
           foto: [g("adapted-wheel", "Adapted Wheel di inventory", "The Adapted Wheel in the inventory")],
         },
-        { nama: t("Yang tidak berubah", "What stays the same"), id: "Nilai Stat Potential tidak naik karena evolusi. Kata pemain, trait dan stat ikut terbawa.", en: "Evolving does not raise your Stat Potential grades. Players say traits and stats carry over." },
+        { nama: t("Yang tidak berubah", "What stays the same"), id: "Nilai Stat Potential tidak naik karena evolusi. Kata pemain, trait dan stat ikut terbawa, tapi level unit bisa turun.", en: "Evolving does not raise your Stat Potential grades. Players say traits and stats carry over, but the unit's level can drop." },
       ],
     },
     {
@@ -387,6 +440,7 @@ export default {
       baris: [
         {
           nama: "Meme God",
+          kelas: "traits-stats",
           id: "Trait terbaik untuk unit damage. Pemasangan unitnya dibatasi menjadi 1, jadi unit yang biasanya bisa dipasang dua kali kehilangan satu salinan.",
           en: "The best trait for damage units. It limits the unit to 1 placement, so a unit you could normally place twice loses one copy.",
           foto: [g("trait-meme-god", "Kartu Meme God: peluang 0.1%, +300% damage, dan pity 3,000", "The Meme God card: 0.1% chance, +300% damage and pity at 3,000")],
@@ -401,14 +455,14 @@ export default {
               "Rage: serangan 20% lebih cepat selama 10 detik sesudah 20 kill.",
               "Arch-Mage: +50% DoT. Cuma berguna untuk unit yang memang punya damage over time.",
               "Overseer: +10% range.",
-              "Midas: -15% damage, tapi uang dari musuh yang mati naik 35%. Cocok untuk unit farm.",
+              "Midas: -15% damage, tapi uang dari musuh yang ia bunuh naik 35%. Jarang dipilih, dan berbeda dari trait farm yang juga bernama Midas.",
             ],
             en: [
               "Power Up: damage rises by 2% every wave, up to 100%. The favourite for damage units.",
               "Rage: attacks 20% faster for 10 seconds after 20 kills.",
               "Arch-Mage: +50% DoT. Only useful on units that already deal damage over time.",
               "Overseer: +10% range.",
-              "Midas: -15% damage, but 35% more money from eliminations. Good on farm units.",
+              "Midas: -15% damage, but 35% more money from eliminations. Rarely picked, and not the same as the farm trait that is also called Midas.",
             ],
           },
           foto: [g("meme-god-cards", "Tiga kartu Meme God: Midas, Overseer, dan Arch-Mage", "Three Meme God cards: Midas, Overseer and Arch-Mage", true)],
@@ -437,6 +491,7 @@ export default {
       baris: [
         {
           nama: "Stat Potential",
+          kelas: "traits-stats",
           id: "Stat Cube me-roll ulang nilai Damage, SPA, dan Range. Stat Lock menahan satu stat supaya tidak ikut berubah. Contoh dari layarnya: nilai SS punya peluang 1.05% dan memberi +18.5% damage.",
           en: "Stat Cubes reroll your Damage, SPA and Range grades. A Stat Lock keeps one stat from changing. An example from the screen: grade SS has a 1.05% chance and gives +18.5% damage.",
           foto: [g("stat-potential", "Layar Stat Potential dengan tiga stat dan bar Worthiness 1,957 dari 10,000", "The Stat Potential screen with three stats and a Worthiness bar at 1,957 of 10,000", true)],
@@ -444,7 +499,7 @@ export default {
         { nama: "Worthiness", id: "Bar ini terisi saat unitnya membunuh musuh. Makin penuh, makin tinggi nilai terendah yang bisa keluar di roll berikutnya. Boost pertama ada di 3,000 kill, jadi tunggu itu dulu sebelum memakai Stat Cube.", en: "This bar fills as the unit takes down enemies. The fuller it is, the higher the lowest grade your next roll can land. The first boost comes at 3,000 takedowns, so wait for it before you use Stat Cubes." },
         { nama: "Soul Transfer", id: "Memindahkan trait dan stat ke salinan lain dari unit yang sama. Biayanya 30,000 gold. Unit tujuan tetap memakai level dan status shiny-nya sendiri, dan unit asalnya dihapus.", en: "Moves traits and stats to another copy of the same unit for 30,000 gold. The target keeps its own level and shiny look, and the source unit is deleted." },
         { nama: "Stat Transfer", id: "Memindahkan nilai Stat Potential yang kamu pilih ke unit lain. Kata pemain, biayanya 10,000 gold per stat dan rarity kedua unit harus sama. Unit yang dikorbankan tidak hilang, tapi level dan trait-nya hilang, dan nilai yang dipindahkan di-roll ulang.", en: "Moves the Stat Potential grades you choose to another unit. Players say it costs 10,000 gold per stat and both units need the same rarity. The sacrificed unit stays, but it loses its level and traits, and the grades you moved are rerolled on it." },
-        { nama: "Curse", id: "NPC c00lkid di area Play, dekat toko koin, memakai 1 Cursed Finger tiap roll. Satu stat naik dan satu stat turun. Curse tidak bisa dihapus, cuma bisa di-roll ulang. Cursed Finger dijual di raid shop.", en: "The c00lkid NPC in the Play area, near the coin shop, uses 1 Cursed Finger per roll. One stat goes up and another goes down. A curse cannot be removed, only rerolled. The raid shop sells Cursed Fingers." },
+        { nama: "Curse", kelas: "traits-stats", id: "NPC c00lkid di area Play, dekat toko koin, memakai 1 Cursed Finger tiap roll. Satu stat naik dan satu stat turun. Curse tidak bisa dihapus, cuma bisa di-roll ulang. Cursed Finger dijual di raid shop.", en: "The c00lkid NPC in the Play area, near the coin shop, uses 1 Cursed Finger per roll. One stat goes up and another goes down. A curse cannot be removed, only rerolled. The raid shop sells Cursed Fingers." },
         { nama: t("Curse yang dicari", "Curses to aim for"), id: "Kebanyakan pemain mencari damage lebih besar atau serangan lebih cepat dengan mengorbankan range. Perhatikan tandanya: SPA plus berarti serangan lebih lambat.", en: "Most players look for more damage or faster attacks at the cost of range. Watch the sign: a plus on SPA means slower attacks." },
         { nama: t("Level unit", "Unit levels"), id: "Unit cuma naik level dari makanan, bukan dari bermain. Level tertingginya 50. Sumber makanan terbaik menurut pemain adalah Snowed In Mastery.", en: "Units level up from food, not from playing. The maximum is level 50. Players name Snowed In Mastery as the best source of food." },
       ],
@@ -475,6 +530,7 @@ export default {
       baris: [
         {
           nama: t("Hadiah Act 3", "Act 3 rewards"),
+          kelas: "raids",
           id: "Setiap menang memberi 125 Gems. Koin raid-nya 117 di Normal dan 245 di Hard. Peluang Raga juga dua kali lipat di Hard, dari 1% menjadi 2%, sedangkan pity-nya sama.",
           en: "Each win pays 125 Gems. You get 117 raid coins on Normal and 245 on Hard. The Raga chance also doubles on Hard, from 1% to 2%, while the pity stays the same.",
           foto: [g("map-cursed-beach", "Map pantai dari developer, September 2025. Tampilannya sekarang bisa berbeda", "The beach map, shown by the developers in September 2025. It may look different now", true)],
@@ -495,7 +551,7 @@ export default {
       ket: t("Tempat farm CaseOh dan Burrito. Stage-nya punya 20 wave.", "Where you farm CaseOh and the Burrito. The stage has 20 waves."),
       baris: [
         { nama: t("Tipe damage", "Damage type"), id: "Musuhnya kebal 100% terhadap damage Physical. Bawa unit Magical atau True. Itaduro, Butcher, dan Ultra Knight hampir tidak berguna di sini.", en: "Enemies resist 100% of Physical damage. Bring Magical or True damage units. Itaduro, Butcher and Ultra Knight are close to useless here." },
-        { nama: t("Empat jalur", "Four paths"), id: "Pasang satu unit kuat di tiap jalur. 67 Kid, Raga, Lazybones, Sorceress, dan CaseOh yang sudah evolusi disebut mampu menjaga satu jalur sendirian. Tidak semua jalur langsung aktif, jadi kamu punya waktu mengumpulkan yen. Boss datang dari jalur pertama, kata dua pemain.", en: "Put one strong unit on each path. Evolved 67 Kid, Raga, Lazybones, Sorceress and CaseOh are named as able to hold a path alone. The paths do not all open at once, so you have time to build up yen. Two players say the boss comes down the first path." },
+        { nama: t("Empat jalur", "Four paths"), kelas: "raids", id: "Pasang satu unit kuat di tiap jalur. 67 Kid, Raga, Lazybones, Sorceress, dan CaseOh yang sudah evolusi disebut mampu menjaga satu jalur sendirian. Tidak semua jalur langsung aktif, jadi kamu punya waktu mengumpulkan yen. Boss datang dari jalur pertama, kata dua pemain.", en: "Put one strong unit on each path. Evolved 67 Kid, Raga, Lazybones, Sorceress and CaseOh are named as able to hold a path alone. The paths do not all open at once, so you have time to build up yen. Two players say the boss comes down the first path." },
         {
           nama: "The Ringing",
           id: "Sebagian musuh membawa lingkaran ungu. Unit yang terlalu lama di dalamnya dihapus dan tidak bisa dipasang lagi di pertandingan itu. Pasang unit agak jauh dari jalur, sebar, dan bunuh musuh itu secepatnya. Doom tidak menahannya.",
@@ -516,6 +572,7 @@ export default {
       baris: [
         {
           nama: t("Lantai 1 sampai 50", "Floors 1 to 50"),
+          kelas: "raids",
           id: "Bagian ini mudah dan hadiahnya paling padat, jadi selesaikan sejak awal. Sesudah lantai 50, hadiah cuma datang tiap 30 lantai.",
           en: "This part is easy and pays the most, so clear it early. After floor 50 a reward comes only every 30 floors.",
           foto: [g("rift-floors", "Hadiah lantai 50, 80, 110, 140, dan 170 di layar Meme Rift", "Rewards for floors 50, 80, 110, 140 and 170 on the Meme Rift screen")],

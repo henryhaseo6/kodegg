@@ -1,0 +1,283 @@
+// Halaman "Raids, Jupiter & Meme Rift" di panduan Meme Defense. Bahan: layar Stage Info, raid, turnamen, dan Meme Rift di screenshot
+// pemain, serta obrolan #questions dan #general Discord resminya, 24 sampai 27 Desember 2026. Yang cuma dari obrolan ditulis sebagai
+// kata pemain. Belum pasti dan ditulis begitu: jadwal restock raid shop dan apakah HP musuh naik kalau pemainnya lebih banyak.
+import { g, t } from "./meme-defense-gambar.mjs";
+
+export const raid = {
+  judul: t("Panduan raid, Jupiter, dan Meme Rift", "Raid, Jupiter and Meme Rift guide"),
+  ket: t(
+    "HP boss dan musuh, tim yang berhasil sendirian, tempat memasang unit, dan hadiah tiap mode. Dari layar game dan obrolan pemain, 24 sampai 27 Desember 2026.",
+    "Boss and enemy health, teams that cleared it alone, where to place units and what each mode pays. From game screens and player chat, 24 to 27 December 2026.",
+  ),
+  baris: [
+    {
+      nama: t("Mode mana untuk apa", "Which mode for what"),
+      id: "Mulai dari yang kamu butuhkan:",
+      en: "Start from what you need:",
+      butir: {
+        id: [
+          "Raga dan Adapted Wheel: raid Cursed Beach.",
+          "Item evolusi Sorceress dan Ultra Knight: raid Royal Arena.",
+          "CaseOh dan Burrito: event 2011 Jupiter Incident.",
+          "Gems dan Trait Shards sekali ambil: Meme Rift.",
+          "Essence: hourly challenge, lalu stage Mastery.",
+        ],
+        en: [
+          "Raga and the Adapted Wheel: the Cursed Beach raid.",
+          "Evolution items for Sorceress and Ultra Knight: the Royal Arena raid.",
+          "CaseOh and the Burrito: the 2011 Jupiter Incident event.",
+          "One-time Gems and Trait Shards: the Meme Rift.",
+          "Essence: hourly challenges, then Mastery stages.",
+        ],
+      },
+    },
+    {
+      nama: t("Cursed Beach: tiga act", "Cursed Beach: the three acts"),
+      id: "Act 1 bernama Cursed Tide, Act 2 Dead in the Water, dan Act 3 Pulling the Strings. Act 1 dan 3 punya 25 wave.",
+      en: "Act 1 is Cursed Tide, Act 2 Dead in the Water and Act 3 Pulling the Strings. Acts 1 and 3 have 25 waves.",
+      butir: {
+        id: [
+          "Boss Act 1 di Nightmare punya 1,001,898 HP.",
+          "Boss Act 3 kira-kira 400K HP di Normal dan 1.2M sampai 1.5M di Hard, kata pemain.",
+          "Satu layar hadiah raid memperlihatkan 125 Gems, Soul Essence dengan peluang 50%, dan Adapted Wheel 3%.",
+          "Sebagian musuh bangkit lagi dan menjadi tidak terlihat, kata pemain. Sisakan satu unit di ujung jalur.",
+        ],
+        en: [
+          "The Act 1 boss on Nightmare has 1,001,898 HP.",
+          "Players put the Act 3 boss at roughly 400K HP on Normal and 1.2M to 1.5M on Hard.",
+          "One raid reward screen shows 125 Gems, Soul Essence at 50% and the Adapted Wheel at 3%.",
+          "Players say some enemies stand up again and turn invisible. Keep one unit at the end of the path.",
+        ],
+      },
+      foto: [g("raid-rewards", "Hadiah raid: 125 Gems, Soul Essence 50%, Adapted Wheel 3%", "Raid rewards: 125 Gems, Soul Essence 50%, Adapted Wheel 3%")],
+    },
+    {
+      nama: t("Bertahan dari stun Cursed Beach", "Living with the Cursed Beach stun"),
+      id: "Stun-nya datang berkala selama sekitar 5 sampai 8 detik dan mengenai unit di seluruh map, meski Doom terpasang. Cara pemain menghadapinya:",
+      en: "The stun comes on a timer, lasts about 5 to 8 seconds and hits units all over the map, even with Doom placed. How players deal with it:",
+      butir: {
+        id: [
+          "Bawa Raga kalau sudah punya. Ia cuma terkena satu kali, lalu kebal.",
+          "Sebar unit damage, dan taruh satu atau dua di ujung jalur untuk musuh yang lolos selama stun.",
+          "Unit yang terkena stun bisa dijual lalu dipasang lagi. Jangan lakukan ini saat merekam macro, karena rekamannya jadi kacau.",
+          "Dua unit stun, misalnya dua Zapper, menahan musuh selama unitmu berhenti.",
+        ],
+        en: [
+          "Bring Raga if you have him. He is stunned once and then immune.",
+          "Spread out your damage units, and keep one or two at the end of the path for enemies that slip through during a stun.",
+          "You can sell a stunned unit and place it again. Do not do this while recording a macro, because it breaks the recording.",
+          "Two stun units, for example two Zappers, hold enemies while your units are stopped.",
+        ],
+      },
+    },
+    {
+      nama: t("Tempat memasang unit di Act 3", "Where to place units in Act 3"),
+      id: "Dua susunan yang berhasil di Nightmare:",
+      en: "Two setups that worked on Nightmare:",
+      butir: {
+        id: [
+          "Di bagian lurus sebelum belokan, ditambah dua unit jauh di belakang. Tim ini mencapai wave 25 dalam 5:42.",
+          "Semua unit di dalam belokan di tengah map. Pemainnya butuh sekitar 8:30.",
+          "Di Normal kamu juga bisa memasang di depan, dekat tempat musuh muncul.",
+        ],
+        en: [
+          "On the straight part before the corner, plus two units far back. This team reached wave 25 in 5:42.",
+          "All units inside the bend in the middle of the map. That player needed about 8:30.",
+          "On Normal you can also set up at the front, close to where enemies appear.",
+        ],
+      },
+      foto: [g("beach-placement", "Unit berbaris di bagian lurus sebelum belokan, Act 3 Nightmare", "Units lined up on the straight part before the corner, Act 3 on Nightmare", true)],
+    },
+    {
+      nama: t("Tim solo untuk Act 3", "Solo teams for Act 3"),
+      id: "Tim yang dipakai pemain untuk menang sendirian:",
+      en: "Teams players used to win on their own:",
+      butir: {
+        id: [
+          "Sorceress, Itaduro, Mr. B.E.S.T, 67 Kid, Butcher, dan Zapper.",
+          "67 Kid, Lazybones, Sorceress, dan Zapper yang sudah evolusi, ditambah satu unit farm.",
+          "67 Kid, Toju, Jogu, dan Itaduro.",
+          "67 Kid, Golden Feddy, dan Zapper yang sudah evolusi dengan trait setingkat Knight. Satu Zapper di depan, satu di belakang.",
+          "Lazybones, Hakuro, Doom, Honeybun Bandit, Zapper, dan 67 Kid.",
+        ],
+        en: [
+          "Sorceress, Itaduro, Mr. B.E.S.T, 67 Kid, Butcher and Zapper.",
+          "Evolved 67 Kid, Lazybones, Sorceress and Zapper, plus one farm unit.",
+          "67 Kid, Toju, Jogu and Itaduro.",
+          "Evolved 67 Kid, Golden Feddy and Zapper with traits on the level of Knight. One Zapper at the front, one at the back.",
+          "Lazybones, Hakuro, Doom, Honeybun Bandit, Zapper and 67 Kid.",
+        ],
+      },
+    },
+    {
+      nama: t("Berapa lama sampai Raga keluar", "How long until Raga drops"),
+      id: "Peluangnya 1% di Normal dan 2% di Hard, dengan pity 300 kemenangan. Keberuntungannya sangat beragam: ada yang mendapatkannya di kemenangan ke-4, ke-31, dan ke-36, dan ada yang belum mendapatkannya sesudah 156. Dengan 6 menit per putaran, 300 kemenangan memakan sekitar 30 jam. Pilih Hard selama waktunya tidak lebih dari dua kali Normal.",
+      en: "The chance is 1% on Normal and 2% on Hard, with a pity of 300 wins. Luck varies a lot: players got him on win 4, 31 and 36, and one still had nothing after 156. At 6 minutes per run, 300 wins take about 30 hours. Pick Hard as long as it does not take more than twice as long as Normal.",
+    },
+    {
+      nama: t("Raid Royal Arena", "Royal Arena raid"),
+      id: "Tempat tongkat Sorceress dan gada Ultra Knight. Peluangnya naik di tiap act, kata pemain:",
+      en: "Home of the Sorceress staff and the Ultra Knight mace. Players say the chance rises with each act:",
+      butir: {
+        id: [
+          "Normal: 1% di Act 1, 2% di Act 2, 3% di Act 3.",
+          "Hard: dua kali lipat, jadi 6% di Act 3.",
+          "Pity-nya sekitar 50, dan kedua item bisa jatuh di act yang sama.",
+        ],
+        en: [
+          "Normal: 1% in Act 1, 2% in Act 2, 3% in Act 3.",
+          "Hard: twice that, so 6% in Act 3.",
+          "The pity is around 50, and both items can drop in the same act.",
+        ],
+      },
+    },
+    {
+      nama: t("Belanja di raid shop", "What to buy in the raid shop"),
+      id: "Koin raid didapat dari raid. Urutan belanja yang masuk akal:",
+      en: "You earn raid coins in raids. A sensible order:",
+      butir: {
+        id: [
+          "Item evolusi dulu kalau kamu punya unitnya: Inverted Spear of Heaven untuk Toju (sekitar 1,500 koin) dan Six Eyes untuk Gowjo.",
+          "Trait Shard: 50 koin, paling banyak 50 per restock.",
+          "Cursed Finger: 150 koin, paling banyak 15 per restock.",
+          "Jadwal restock-nya belum pasti. Ada pemain yang menyebut 3 hari, ada yang menyebut seminggu.",
+        ],
+        en: [
+          "Evolution items first if you own the unit: the Inverted Spear of Heaven for Toju (about 1,500 coins) and the Six Eyes for Gowjo.",
+          "Trait Shards: 50 coins, up to 50 per restock.",
+          "Cursed Fingers: 150 coins, up to 15 per restock.",
+          "The restock schedule is not certain. Some players say 3 days, others a week.",
+        ],
+      },
+    },
+    {
+      nama: t("Jupiter: musuh dan hadiahnya", "Jupiter: enemies and rewards"),
+      id: "Musuhnya berupa kunci, dan semuanya kebal Physical. HP di Nightmare:",
+      en: "The enemies are keys, and all of them are immune to Physical damage. Their HP on Nightmare:",
+      butir: {
+        id: [
+          "Wave 2: Rusted Key 1.61K, Bronze Key 3.22K, Silver Key 7.08K, Gold Key 12.9K.",
+          "Wave 17: Rusted Key 6.27K, Bronze Key 12.5K, Silver Key 27.6K, Gold Key 310.6K.",
+          "Boss di wave 20 adalah Ultra Key.",
+          "Drop: CaseOh 2% dan Burrito 5%. Stage Info menulis 2 Burrito, tapi layar kemenangan seorang pemain memperlihatkan 1.",
+          "Satu kemenangan memakan waktu sekitar 7 sampai 9 menit. Gems-nya cuma 50, jadi mainkan ini untuk CaseOh, bukan untuk Gems.",
+        ],
+        en: [
+          "Wave 2: Rusted Key 1.61K, Bronze Key 3.22K, Silver Key 7.08K, Gold Key 12.9K.",
+          "Wave 17: Rusted Key 6.27K, Bronze Key 12.5K, Silver Key 27.6K, Gold Key 310.6K.",
+          "The boss on wave 20 is the Ultra Key.",
+          "Drops: CaseOh 2% and the Burrito at 5%. Stage Info lists 2 Burritos, but one player's win screen shows 1.",
+          "One win takes about 7 to 9 minutes. It pays only 50 Gems, so play it for CaseOh, not for Gems.",
+        ],
+      },
+      foto: [g("jupiter-enemies", "Musuh Jupiter di wave 2 beserta HP-nya", "The Jupiter enemies on wave 2 with their HP", true)],
+    },
+    {
+      nama: t("Jupiter: menjaga empat jalur", "Jupiter: holding four lanes"),
+      id: "Kata seorang pemain, jalur baru terbuka tiap 5 wave sampai ada empat. Boss datang dari jalur pertama. Pemain baru paling sering kalah di wave 10, saat portal berikutnya terbuka.",
+      en: "One player says a new lane opens every 5 waves until there are four. The boss comes down the first one. New players lose most often on wave 10, when another portal opens.",
+      langkah: {
+        id: [
+          "Bangun jalur pertama dengan unit terkuatmu, dan pasang unit farm.",
+          "Sebelum wave 5, 10, dan 15, siapkan yen untuk memasang satu unit di jalur yang baru.",
+          "Pasang semua unit di luar lingkaran ungu musuh, supaya The Ringing tidak menghapusnya.",
+          "Simpan upgrade terakhir untuk jalur pertama sebelum boss datang di wave 20.",
+        ],
+        en: [
+          "Build the first lane with your strongest unit, and place your farm unit.",
+          "Before waves 5, 10 and 15, keep enough yen to place one unit on the new lane.",
+          "Place every unit outside the purple circles of the enemies, so The Ringing does not delete it.",
+          "Save the last upgrades for the first lane before the boss arrives on wave 20.",
+        ],
+      },
+      foto: [g("jupiter-team", "Tim Jupiter: 67 Kid, Zapper, Lazybones, Toju, Raga, dan Hakuro", "A Jupiter team: 67 Kid, Zapper, Lazybones, Toju, Raga and Hakuro")],
+    },
+    {
+      nama: t("Jupiter sendirian dengan macro", "Jupiter alone with the Macro"),
+      id: "Seorang pemain memenangkannya sendirian dengan Raga yang sudah evolusi, Raga yang belum evolusi, Lazybones, 67 Kid, dan Jogu di empat jalur. Yang lain menyebut Raga, 67 Kid, dan Lazybones ditambah satu Mythical bagus sebagai syarat minimal. Jangan pakai Toju di sini, karena macro tidak mengganti senjatanya.",
+      en: "One player won it alone with an evolved Raga, an unevolved Raga, Lazybones, 67 Kid and Jogu on the four lanes. Another calls Raga, 67 Kid and Lazybones plus one more good Mythical the minimum. Leave Toju out here, because the Macro does not switch his weapon.",
+    },
+    {
+      nama: t("Meme Rift: baca Stage Elements dulu", "Meme Rift: read Stage Elements first"),
+      id: "Panel di kanan atas menulis elemen yang diperkuat dan dilemahkan di lantai itu. Di lantai 41 seorang pemain melihat Earth +25% dan Blitz -45%, jadi Zapper kehilangan hampir setengah damage-nya di sana. Kalau kamu kalah di satu lantai, cek panel ini sebelum me-roll trait.",
+      en: "A panel at the top right shows which elements are boosted and weakened on that floor. On floor 41 one player saw Earth +25% and Blitz -45%, so Zapper loses almost half his damage there. If you lose on a floor, check this panel before you roll traits.",
+      foto: [g("stage-elements", "Stage Elements di lantai 41: Earth +25%, Blitz -45%", "Stage Elements on floor 41: Earth +25%, Blitz -45%")],
+    },
+    {
+      nama: t("Meme Rift: di mana pemain berhenti", "Meme Rift: where players get stuck"),
+      id: "Patokan dari pemain yang sudah naik tinggi:",
+      en: "Landmarks from players who climbed high:",
+      butir: {
+        id: [
+          "Lantai 1 sampai 50: hadiah sering datang. Selesaikan ini lebih dulu.",
+          "Sekitar lantai 130: musuh NUKE mulai menghapus unit di dekatnya saat mati.",
+          "Lantai 150: musuh punya 800K sampai 1.5M HP dan menurunkan damage unitmu, kata seorang pemain.",
+          "Lantai 160: banyak tim kuat berhenti di sini.",
+          "Map tiap blok diambil dari story, misalnya Pizza Place, Happy Home, dan Royal Clash.",
+        ],
+        en: [
+          "Floors 1 to 50: rewards come often. Clear this part first.",
+          "Around floor 130: NUKE enemies start removing nearby units when they die.",
+          "Floor 150: enemies have 800K to 1.5M HP and lower your damage, according to one player.",
+          "Floor 160: many strong teams stop here.",
+          "Each block reuses a story map, for example Pizza Place, Happy Home and Royal Clash.",
+        ],
+      },
+    },
+    {
+      nama: t("Weekly challenge", "Weekly challenge"),
+      id: "Hadiahnya sekali per minggu, jadi mengulangnya tidak memberi apa-apa.",
+      en: "It pays once per week, so repeating it gives nothing.",
+      butir: {
+        id: [
+          "Di minggu rilis, musuh NUKE dengan lingkaran merah menghapus atau memberi stun ke unit saat mati.",
+          "Doom menahan ledakannya di sini. Tanpa Doom, pasang unit di luar lingkaran merah.",
+          "Stage ini tidak bisa dibuka sebagai room untuk teman, kata pemain. Pakai matchmaking.",
+        ],
+        en: [
+          "In release week, NUKE enemies with a red circle deleted or stunned units when they died.",
+          "Doom does suppress the explosion here. Without him, place your units outside the red circle.",
+          "Players say you cannot host it as a room for friends. Use matchmaking.",
+        ],
+      },
+    },
+    {
+      nama: t("Turnamen Duo", "Duo tournament"),
+      id: "Dua pemain, 20 menit, dan skornya total damage. Reset setiap Kamis. Di minggu rilis map-nya Happy Home, dengan Physical x2, Bloom x2, dan Magic x0.65. Ada juga modifier Explosive yang terpotong di gambar ini.",
+      en: "Two players, 20 minutes, scored by total damage. It resets every Thursday. In release week the map was Happy Home, with Physical x2, Bloom x2 and Magic x0.65. There is also an Explosive modifier, cut off in this picture.",
+      butir: {
+        id: [
+          "Dengan aturan itu, pilih unit Physical seperti Itaduro, Butcher, dan Ultra Knight. Ultra Knight juga menambah damage unit Physical lain di range-nya sebesar x1.25.",
+          "Baca Modifiers & Resistances di kartunya tiap minggu, karena tim Solo dan Duo yang ideal bisa berbeda.",
+          "Bracket membandingkanmu dengan sekelompok pemain, sedangkan Global dengan semua pemain.",
+        ],
+        en: [
+          "Under those rules, pick Physical units such as Itaduro, Butcher and Ultra Knight. Ultra Knight also gives other Physical units in his range x1.25 damage.",
+          "Read Modifiers & Resistances on the card every week, because the ideal Solo and Duo teams can differ.",
+          "Bracket compares you with a group of players, while Global covers everyone.",
+        ],
+      },
+      foto: [g("duo-tournament", "Kartu turnamen Duo di minggu rilis", "The Duo tournament card in release week")],
+    },
+    {
+      nama: "Snowed In Mastery",
+      id: "Stage farm yang memberi banyak hal sekaligus. Layar Stage Info-nya memperlihatkan:",
+      en: "A farming stage that pays many things at once. Its Stage Info screen shows:",
+      butir: {
+        id: [
+          "Hadiah tiap menang: 125 Gems, 320 gold, dan 4 sampai 8 Pizza.",
+          "Peluang 25% untuk 2 kaleng dan 25% untuk 3 sampai 5 essence. Item evolusi Lazybones juga jatuh di sini.",
+          "Musuh: Brisk 5.65K sampai 16.9K HP, Plane sekitar 3.1K, dan RoboCat sekitar 24.8K.",
+          "Kemenangan pertama di tiap Mastery memberi 400 Gems, kata pemain.",
+        ],
+        en: [
+          "Rewards per win: 125 Gems, 320 gold and 4 to 8 Pizzas.",
+          "A 25% chance at 2 cans and 25% at 3 to 5 essences. The Lazybones evolution item drops here too.",
+          "Enemies: Brisk 5.65K to 16.9K HP, Plane about 3.1K and RoboCat about 24.8K.",
+          "Players say the first win on each Mastery pays 400 Gems.",
+        ],
+      },
+      foto: [g("snowed-mastery", "Musuh dan hadiah Snowed In Mastery di Stage Info", "Enemies and rewards of Snowed In Mastery in Stage Info", true)],
+    },
+  ],
+};
