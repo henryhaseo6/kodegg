@@ -28,7 +28,7 @@ export default {
     ),
     panduan: t(
       "Jadwal Golden Chest dan Goblin Gold Mine, Goblin Shop, Gold Eggs, Daily Quest, mutation, stage baru, dan arsip event Natal.",
-      "Golden Chest and Goblin Gold Mine times, the Goblin Shop, Gold Eggs, Daily Quests, mutations, new stages and the Christmas archive.",
+      "Golden Chest and Goblin Gold Mine times, Goblin Shop, Gold Eggs, Daily Quests, mutations, stages and the Christmas archive.",
     ),
   },
   diperbarui: "2026-12-27T15:23:00Z",
