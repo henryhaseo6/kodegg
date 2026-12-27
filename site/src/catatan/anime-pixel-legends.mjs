@@ -4,21 +4,23 @@
 // angka berubah di update berikutnya, yang dipakai yang TERBARU. Gambar tier list milik developer:
 // ditulis ulang sebagai teks, tak diunggah. Tiga gambar cara menukar dan tabel hadiah gratis: screenshot
 // pemilik situs dari dalam game, 23 Des 2026 (dipotong supaya nama pemain di chat tak ikut). Ditambah #announcements, #codes, dan
-// #update-log 25 dan 26 Des 2026, serta event Roblox "GUILD REWORK!".
+// #update-log 25 dan 26 Des 2026, serta event Roblox "GUILD REWORK!". Tier list resmi 26 Des 2026 dari ekspor #tier-list; nama unitnya
+// dicocokkan dari gambar kartunya. Jalur berkembang, gear, crest, dan tim: anime-pixel-panduan.mjs.
+import { awal, gear, asal, susunan, singkatan, g } from "./anime-pixel-panduan.mjs";
 export default {
   // Halaman /update/ dan /panduan/ (lib/halaman-game.mjs).
   halaman: {
-    topik: { id: "Tier List, Summon & Drop Rate", en: "Tier List, Summons & Drop Rates" },
+    topik: { id: "Tier List, Tim & Gear Terbaik", en: "Tier List, Best Teams & Gear" },
     update: {
       id: "Update Anime Pixel Legends dari rilis sampai sekarang: banner, raid, world, Auction House, dan kodenya. Diringkas dari Discord resminya.",
       en: "Anime Pixel Legends updates from launch until now: banners, raids, worlds, the Auction House and codes. Summarised from the official Discord.",
     },
     panduan: {
-      id: "Tier list resmi, harga summon, pity, drop rate raid, dan aturan lelang Anime Pixel Legends.",
-      en: "The official tier list, summon prices, pity, raid drop rates and auction rules for Anime Pixel Legends.",
+      id: "Tier list resmi, tim untuk tiap boss, urutan gear, crest, dan pet, Awakening Stones, serta pity Anime Pixel Legends.",
+      en: "Anime Pixel Legends tier list, a team for every boss, gear, crest and pet order, Awakening Stones and pity.",
     },
   },
-  diperbarui: "2026-12-26T17:47:00Z",
+  diperbarui: "2026-12-27T15:08:00Z",
   ringkas: {
     id: "Anime Pixel Legends adalah RPG turn-based di Roblox: kumpulkan hero piksel bergaya anime, susun tim, lalu mainkan story, raid, dan wave tanpa akhir. Gamenya dirilis 15 November 2026, dan sebulan kemudian sudah dimainkan lebih dari 1 juta orang sekaligus. Timnya semula hanya dua orang. Pada 10 Desember developer mengumumkan tim yang lebih besar karena gamenya tumbuh terlalu cepat.",
     en: "Anime Pixel Legends is a turn-based RPG on Roblox: collect anime-inspired pixel heroes, build a team, then play story, raids, and endless waves. It launched on 15 November 2026, and a month later more than 1 million people were playing at once. The team started as just two people. On 10 December the developer announced a bigger one, because the game grew too fast for them to keep up.",
@@ -29,14 +31,9 @@ export default {
       id: ["Event Pixelmas sampai 2 Januari", "Kerjakan quest harian untuk mengumpulkan Frost Shards, lalu tukar di Pixelmas Event Shop atau pakai untuk membuka Frost Crystals."],
       en: ["The Pixelmas event runs until 2 January", "Complete daily quests to earn Frost Shards, then spend them in the Pixelmas Event Shop or use them to open Frost Crystals."],
     },
-    {
-      sampai: "2026-12-30T00:00:00Z",
-      id: ["Banner THE QUEEN'S HOUNDS cuma 15 hari", "Dibuka 15 Desember, dengan Secret Contract Queen serta Mythic Sawtooth Hound dan Crimson Hound."],
-      en: ["THE QUEEN'S HOUNDS banner lasts 15 days", "It opened on 15 December with the Secret Contract Queen and the Mythics Sawtooth Hound and Crimson Hound."],
-    },
   ],
   ejaan: [
-    { kode: "MASKSANDREAPERS", id: "MASKS, AND, dan REAPERS disambung tanpa spasi", en: "MASKS, AND and REAPERS joined together, no spaces" },
+    { kode: "MASKSANDREAPERS", id: "MASKS dengan S, lalu AND dan REAPERS, disambung tanpa spasi. Beberapa pemain gagal karena menulis MASK", en: "MASKS with an S, then AND and REAPERS, joined with no spaces. Some players fail because they type MASK" },
     { kode: "MERRYCHRISTMAS", id: "MERRY dan CHRISTMAS disambung tanpa spasi", en: "MERRY and CHRISTMAS joined together, no space" },
     { kode: "PIXELMAS", id: "PIXEL dan MAS disambung, huruf besar semua", en: "PIXEL and MAS joined together, all capitals" },
     { kode: "CONTRACTQUEEN", id: "CONTRACT dan QUEEN disambung tanpa spasi", en: "CONTRACT and QUEEN joined together, no space" },
@@ -48,21 +45,26 @@ export default {
   tier: {
     judul: { id: "Tier list resmi dari developer", en: "Official tier list from the developer" },
     ket: {
-      id: "Dibagikan di Discord resminya. Daftar unit dan item bertanggal 2 Desember 2026, jadi belum memuat unit yang keluar sesudahnya, seperti Contract Queen. Di sini hanya tier S dan A.",
-      en: "Shared on the official Discord. The unit and item lists date from 2 December 2026, so they don't include units released after that, such as Contract Queen. Only tiers S and A are shown here.",
+      id: "Dibagikan di Discord resminya. Daftar unit dan gear bertanggal 26 Desember 2026. Baris team-up dan pet masih dari 2 Desember, jadi belum memuat yang keluar sesudahnya. Di sini hanya tier S dan A.",
+      en: "Shared on the official Discord. The unit and gear lists date from 26 December 2026. The team-up and pet rows are still from 2 December, so they miss anything released later. Only tiers S and A are shown here.",
     },
     daftar: [
-      { nama: { id: "Unit DPS", en: "DPS units" }, S: "Soul King, Number One Hero, Final Moon Fang", A: "Crimson Lioness, Spirit Saint" },
-      { nama: { id: "Unit Tank", en: "Tank units" }, S: "Thousand Blades Knight, Guardian Overseer", A: "Wrath Shield Hero" },
-      { nama: { id: "Unit Support", en: "Support units" }, S: "Chief of the Kingdom of Science", A: "Wing of Darkness, Requiem Gangstar, Goddess of Light, Dragon's Curse, Rejection Princess" },
-      { nama: { id: "Team-up", en: "Team-ups" }, S: "Promise of the Wizard King (+35% ATK, +20% CRIT, +30% SP DMG), The Inherited Mask (+35% ATK, +30% CRIT DMG, +25% SP DMG)", A: "Brothers of the Flame, Band of the Hawk, Supreme Being and Overseer" },
-      { nama: { id: "Pet", en: "Pets" }, S: "Wish Dragon, Ten-Tails", A: "Cursed Queen" },
-      { nama: { id: "Item DPS", en: "DPS items" }, S: "Hellfire Fang, Mad Clown Scythe, Fused Devil Scythe, Judgment Flail, Gun Devil's Maw, Blazing Bat, Beast's End Scythe, Thousand-Hand Fan, Three-Section Staff, Lance of the First", A: "Staff of Seven Jewels, Slime Lord's Katana, Skeleton Knight Gauntlet, Event Horizon, Devilbreaker" },
-      { nama: { id: "Item Tank", en: "Tank items" }, S: "Undying Rose Bulwark, Abyssal Carapace", A: "Dragon Emperor Robe" },
-      { nama: { id: "Item Support", en: "Support items" }, S: "Crown of the Black Eclipse, Eclipse Scepter", A: "Gun Devil Heart, Crown of the Void, High Shaman Crown" },
+      { nama: { id: "Unit DPS", en: "DPS units" }, S: "Masked Sovereign, Stitched Scythemaster, Soul King, Crimson Lioness, Number One Hero, Final Moon Fang", A: "Absolute Despair, Dragonfire Brawler, Twilight Wing, Demon Lord of the Tempest, Conqueror of Flames, Mask Maker" },
+      { nama: { id: "Unit Tank", en: "Tank units" }, S: "Thousand Blades Knight, Guardian Overseer", A: "Sawtooth Warhound, Wrath Shield Hero" },
+      { nama: { id: "Unit Support & Healer", en: "Support & healer units" }, S: "Contract Queen", A: "Chief of the Kingdom of Science, Requiem Gangstar, Unbound Captain, Krampus" },
+      { nama: { id: "Gear DPS", en: "DPS gear" }, S: "Golden Dragon Cannon, Hellfire Fang, Mad Clown Scythe, Lance of the First, Fused Devil Scythe, Arsenal Horror's Maw, Blazing Bat, One-Eyed Mask, Staff of Seven Jewels", A: "Judgment Flail, Beast's End Scythe, Thousand-Hand Fan, Three-Section Staff, Slime Lord's Katana, Mask of the Owl Empress, Skeleton Knight Gauntlet, Event Horizon, Devilbreaker" },
+      { nama: { id: "Gear Tank", en: "Tank gear" }, S: "Cloud Lotus Throne, Undying Rose Bulwark, Heavenly Dragon Mantle", A: "Abyssal Carapace, Dragon Emperor Robe, Witch's Hat, Arsenal Horror Heart" },
+      { nama: { id: "Gear Support", en: "Support gear" }, S: "Cloud Lotus Throne, Crown of the Black Eclipse, Eclipse Scepter", A: "Arsenal Horror Heart, Glacier Leash, Crown of the Void, High Shaman Crown, Witch's Hat, Judgment Flail, Twin Soul Pendant" },
+      { nama: { id: "Team-up (2 Des)", en: "Team-ups (2 Dec)" }, S: "Promise of the Wizard King (+35% ATK, +20% CRIT, +30% SP DMG), The Inherited Mask (+35% ATK, +30% CRIT DMG, +25% SP DMG)", A: "Brothers of the Flame, Band of the Hawk, Supreme Being and Overseer" },
+      { nama: { id: "Pet (2 Des)", en: "Pets (2 Dec)" }, S: "Wish Dragon, Ten-Tails", A: "Cursed Queen" },
     ],
   },
   angka: [
+    ...awal,
+    ...susunan,
+    ...gear.slice(0, 1),
+    asal,
+    ...gear.slice(1),
     {
       judul: { id: "Hadiah gratis tanpa kode", en: "Free rewards without a code" },
       ket: { id: "Semuanya ada di menu REWARDS, tab DAILY. Dicatat dari layar gamenya, 23 Desember 2026.", en: "All of it is in the REWARDS menu, on the DAILY tab. Taken from the game screen on 23 December 2026." },
@@ -76,10 +78,10 @@ export default {
       judul: { id: "Harga summon dan pity", en: "Summon prices and pity" },
       ket: { id: "Angka terbaru yang disebut developer. Gold dan Diamond Summon turun harga pada 4 Desember.", en: "The latest numbers given by the developer. Gold and Diamond Summons got cheaper on 4 December." },
       baris: [
-        { nama: "Summon", id: "x1 = 100 gems, x10 = 1.000 gems, x50 = 5.000 gems.", en: "x1 = 100 gems, x10 = 1,000 gems, x50 = 5,000 gems." },
+        { nama: "Summon", id: "Di Standard Banner: x1 = 100 gems, x10 = 1.000 gems, x50 = 5.000 gems. Menurut pemain, banner limited 10 kali lebih mahal, 50.000 gems untuk x50.", en: "On the Standard Banner: x1 = 100 gems, x10 = 1,000 gems, x50 = 5,000 gems. Players say limited banners cost 10 times as much, 50,000 gems for x50." },
         { nama: "Gold Summon", id: "1.500 gems, dihitung 15 pity.", en: "1,500 gems, counts as 15 pity." },
         { nama: "Diamond Summon", id: "7.500 gems, dihitung 75 pity.", en: "7,500 gems, counts as 75 pity." },
-        { nama: "Mythic pity", id: "Dipakai bersama di semua banner. Mythic apa pun meresetnya, jadi jangan sisakan pity untuk banner tertentu.", en: "Shared across every banner. Any Mythic resets it, so you can't save pity for one banner." },
+        { nama: "Mythic pity", id: "Mythic apa pun mereset pity. Dulu pity dipakai bersama di semua banner, tapi menurut pemain pity banner limited sekarang terpisah dan tidak terbawa ke banner berikutnya. Unit Secret dan Divine tidak punya pity.", en: "Any Mythic resets the pity. It used to be shared across every banner, but players say limited banners now have their own and it doesn't carry over to the next one. Secret and Divine units have no pity." },
         { nama: "Standard Banner", id: "Mythic unggulannya ganti tiap 20 menit dan tidak pernah sama dua kali berturut-turut. Next Up menunjukkan Mythic berikutnya.", en: "The featured Mythic changes every 20 minutes and never repeats twice in a row. Next Up shows which Mythic comes next." },
         { nama: "Mythic Tokens", id: "Mythic dobel setelah +5 memberi token. 10 token bisa dijadikan Mythic pilihan di Blacksmith.", en: "Duplicate Mythics after +5 give tokens. 10 tokens craft any Mythic at the Blacksmith." },
         { nama: "Crest", id: "Secret crest terjamin di 10.000 roll.", en: "A Secret crest is guaranteed at 10,000 rolls." },
@@ -107,7 +109,7 @@ export default {
         { nama: "Christmas Bingo", id: "Tantangan dan hadiah harian.", en: "Daily challenges and rewards." },
         { nama: "Santa's Sleigh", id: "Hadiah untuk satu server.", en: "Server-wide rewards." },
         { nama: "Pixelmas Event Shop", id: "Tukar Frost Shards dengan skin Divine Yule King, skin pet Santa Saw Pup, Mythic Tokens, dan lainnya.", en: "Spend Frost Shards on the Divine Yule King skin, the Santa Saw Pup pet skin, Mythic Tokens and more." },
-        { nama: "Frost Crystals", id: "Dibuka dengan Frost Shards. Salah satu isinya Winter Egg.", en: "Opened with Frost Shards. One of the possible rewards is the Winter Egg." },
+        { nama: "Frost Crystals", id: "Harganya 200 Frost Shards, 600 untuk x3, dan 2.000 untuk x10, jadi tidak ada diskon. Salah satu isinya Winter Egg.", en: "One costs 200 Frost Shards, x3 costs 600 and x10 costs 2,000, so there is no bulk discount. One of the possible rewards is the Winter Egg.", foto: [g("frost-crystal", "Harga membuka Frost Crystal.", "The price of opening a Frost Crystal.")] },
         { nama: "Winter Egg", id: "Berisi 8 pet musim dingin, termasuk Secret Aurora Wolf. Isinya dijamin Mythic atau lebih tinggi.", en: "Holds 8 winter pets, including the Secret Aurora Wolf. Every hatch is guaranteed Mythic or higher." },
         { nama: "Pixelmas Pet Charms Capsule", id: "Berisi 12 Pet Charm bertema Natal.", en: "Holds 12 Christmas-themed pet charms." },
       ],
@@ -118,7 +120,8 @@ export default {
       baris: [
         { nama: { id: "Syarat", en: "Requirement" }, id: "Terbuka di level 25. Kamu melawan tim milik pemain lain.", en: "Unlocks at level 25. You battle other players' teams." },
         { nama: { id: "Season", en: "Seasons" }, id: "Berlangsung 28 hari, dari peringkat Rookie sampai Master.", en: "Last 28 days, from Rookie up to Master." },
-        { nama: { id: "Hadiah", en: "Rewards" }, id: "Arena Tokens untuk Arena Shop, hadiah tiap naik peringkat, peti season, dan title.", en: "Arena Tokens for the Arena Shop, rank milestone rewards, seasonal chests and titles." },
+        { nama: { id: "Hadiah", en: "Rewards" }, id: "Tiap kemenangan memberi 40 Arena Tokens. Peti di akhir season berisi 100 token untuk Rookie sampai 1.800 lebih untuk Master. Title didapat dari Gold ke atas.", en: "Every win pays 40 Arena Tokens. The end-of-season chest holds 100 tokens for Rookie up to 1,800 or more for Master. You earn a title from Gold upwards.",
+          foto: [g("arena-ranks", "Poin yang dibutuhkan dan isi peti tiap peringkat.", "Points needed and chest contents for each rank.", true)] },
       ],
     },
     {
@@ -128,7 +131,7 @@ export default {
         { nama: "World Boss", id: "Muncul tiap 6 jam dan bertahan 1 jam. Satu boss dengan 1 BILLION HP untuk semua server. Isi loot bag tergantung damage-mu, dengan tambahan untuk 10 besar.", en: "Shows up every 6 hours and stays for 1 hour. One boss with 1 BILLION HP for every server. Loot bags depend on your damage, with extra for the top 10." },
         { nama: "Owl Empress", id: "Raid dua fase yang menggantikan Twin Devils sejak 26 Desember, dengan lima equipment baru dan Secret Mask of the Owl Empress.", en: "A two-phase raid that replaced Twin Devils on 26 December, with five new equipment pieces and the Secret Mask of the Owl Empress." },
         { nama: "Elemental Rush", id: "5 boss, masing-masing 3 kemenangan per hari. Elemental Keys membuka boss mana pun kapan saja dan bisa di-trade.", en: "5 bosses, 3 wins a day each. Elemental Keys let you fight any of them anytime and can be traded." },
-        { nama: "Guild Boss", id: "Bertingkat NORMAL, HARD, dan NIGHTMARE, sampai 3 Guild Loot Bag per hari. Semua anggota dapat loot, juga yang tidak ikut menyerang. Guild rework 26 Desember menambah Weekly Guild Bosses.", en: "Comes in NORMAL, HARD and NIGHTMARE, with up to 3 Guild Loot Bags a day. Every member gets loot, even without attacking. The 26 December Guild rework added Weekly Guild Bosses." },
+        { nama: "Guild Boss", id: "Bertingkat NORMAL, HARD, dan NIGHTMARE. Guild rework 26 Desember menambah Weekly Guild Bosses. Kamu cuma bisa melawannya bersama satu guild tiap minggu, jadi pikirkan dulu sebelum pindah guild.", en: "Comes in NORMAL, HARD and NIGHTMARE. The 26 December Guild rework added Weekly Guild Bosses. You can only fight it with one guild per week, so think twice before you switch guilds." },
         { nama: "Boss Rush", id: "AUTO CONTINUE lanjut sendiri setelah 15 detik kalau tidak ada yang menjawab.", en: "AUTO CONTINUE moves on by itself after 15 seconds if nobody answers." },
       ],
     },
@@ -149,7 +152,9 @@ export default {
       baris: [
         { nama: "Trading", id: "Mulai level 25.", en: "From level 25." },
         { nama: { id: "Cara kerja", en: "How it works" }, id: "Pasang penawaran jual atau beli. Penawaranmu terus diproses walaupun kamu sedang offline.", en: "Place buy or sell offers. They keep filling even while you're offline." },
-        { nama: { id: "Jumlah penawaran", en: "Offer slots" }, id: "3 untuk pemain biasa, 8 untuk VIP.", en: "3 for regular players, 8 for VIP players." },
+        { nama: "Exchange", id: "Nama tombolnya di dalam game. Menurut pemain, Exchange terbuka di level 50.", en: "That's the button's name in the game. Players say the Exchange opens at level 50." },
+        { nama: { id: "Biaya jual", en: "Selling costs" }, id: "Pajaknya 10% dari harga jual, ditambah biaya pasang 2.500 gems di layar yang kami lihat. Penawaran berlaku 2 hari.", en: "The tax is 10% of the sale price, plus a 2,500 gem listing fee on the screens we saw. Offers last 2 days." },
+        { nama: { id: "Jumlah penawaran", en: "Offer slots" }, id: "3 untuk pemain biasa. VIP mendapat tambahan sesuai levelnya.", en: "3 for regular players. VIP adds more depending on its level." },
         { nama: { id: "Harga", en: "Prices" }, id: "Ada harga panduan untuk tiap barang, dan batas pembelian yang berbeda menurut barangnya.", en: "Guide prices are shown, and purchase limits differ per item." },
         { nama: "Filter", id: "Gear dan pet bisa disaring menurut atributnya.", en: "Gear and pets can be filtered by attribute." },
       ],
@@ -161,10 +166,13 @@ export default {
         { nama: "Pet Skins", id: "Menambah HP dan ATK pet: Rare 2%, Epic 4%, Legendary 6%, Mythic 8%. Dibuka dengan Pet Capsule Tokens.", en: "Boost your pet's HP and ATK: Rare 2%, Epic 4%, Legendary 6%, Mythic 8%. Opened with Pet Capsule Tokens." },
         { nama: "Food", id: "10 makanan dari 30 bahan, menguatkan seluruh tim. Makanan yang sama bisa ditumpuk: tiap satu menambah 1 jam, paling lama 5 jam.", en: "10 foods from 30 ingredients that buff your whole team. The same food stacks: each one adds 1 hour, up to 5 hours." },
         { nama: "Guild", id: "Sampai 60 anggota, rank D sampai X. Sejak Guild rework 26 Desember, guild bisa naik sampai Level 75, dengan 15 Guild Skills di tiga skill tree dan Daily Guild Quests. Hadiah check-in juga ditingkatkan.", en: "Up to 60 members, ranked D to X. Since the Guild rework on 26 December, guilds can progress up to Level 75, with 15 Guild Skills across three skill trees and Daily Guild Quests. Check-in rewards were improved too." },
+        { nama: "Guild Skills", id: "Tiap naik level, guild dapat 1 skill point. Tiga pohonnya mengurus Power, Loot, dan Boss. Contohnya Strong, +2% ATK per level sampai +10% untuk semua anggota.", en: "A guild earns 1 skill point per level. The three trees cover Power, Loot and Boss. Strong, for example, gives every member +2% ATK per level, up to +10%." },
+        { nama: "Guild boost", id: "Luck Boost memberi +25% peluang drop gear, dan Resource Boost +25% ore serta Crest Tokens. Anggota bisa menambah 15 menit Luck Boost seharga 150K gems, paling lama 24 jam.", en: "Luck Boost gives +25% gear drop chance, and Resource Boost +25% ore and Crest Tokens. Members can add 15 minutes of Luck Boost for 150K gems, up to 24 hours." },
         { nama: "Reaper Season", id: "Mulai 26 Desember, dengan Guild Pass 30 tier yang hadiahnya bisa diulang.", en: "Started on 26 December, with a 30-tier Guild Pass and repeatable rewards." },
         { nama: "Friend Boost", id: "Sampai +20% gems.", en: "Up to +20% gems." },
       ],
     },
+    singkatan,
   ],
   sumberUpdate: {
     url: "https://discord.gg/animepixelegend",
@@ -172,6 +180,13 @@ export default {
     en: ["Summarised from the update-log and announcements channels on the", "official Anime Pixel Legends Discord"],
   },
   update: [
+    { waktu: "2026-12-26T16:00:00Z", kode: ["MASKSANDREAPERS"], besar: true,
+      rincian: {
+        id: ["Guild: progres sampai Level 75, 15 Guild Skills, Daily Guild Quests, Weekly Guild Bosses, dan Guild Shop baru", "Reaper Season: Guild Pass 30 tier dengan hadiah yang bisa diulang", "Unit dan pet: Mythic Dragonfire Brawler dan Secret Reaper Raven", "Reaper Chests: berisi Absolute Despair, bersama set equipment Reaper", "Owl Empress Raid: raid dua fase yang menggantikan Twin Devils, dengan 5 equipment baru", "Secret: Mask of the Owl Empress", "Awakening Stones: menggantikan medali Mythic, didapat dari raid dan Infinite Mode", "Awakening: unit Mythic dari Masks and Reapers sudah bisa di-awaken", "Koleksi: hadiah baru untuk koleksi Pet, Charm, dan Equipment"],
+        en: ["Guilds: progression up to Level 75, 15 Guild Skills, Daily Guild Quests, Weekly Guild Bosses and a new Guild Shop", "Reaper Season: a 30-tier Guild Pass with repeatable rewards", "Unit and pet: the Mythic Dragonfire Brawler and the Secret Reaper Raven", "Reaper Chests: feature Absolute Despair, alongside a Reaper equipment set", "Owl Empress Raid: a two-phase raid replacing Twin Devils, with 5 new equipment pieces", "Secret: Mask of the Owl Empress", "Awakening Stones: replace Mythic medals and come from raids and Infinite Mode", "Awakening: the Masks and Reapers Mythics can now be awakened", "Collections: new rewards for Pet, Charm and Equipment collections"],
+      },
+      id: ["GUILD REWORK", "Guild dirombak total, raid Owl Empress menggantikan Twin Devils, dan Awakening Stones menggantikan medali Mythic."],
+      en: ["GUILD REWORK", "Guilds were fully reworked, the Owl Empress raid replaced Twin Devils, and Awakening Stones replaced Mythic medals."] },
     { waktu: "2026-12-25T14:23:26Z", kode: ["MERRYCHRISTMAS"], besar: true,
       rincian: {
         id: ["Masks and Reapers: 12 fighter terbatas baru", "Divine dan Secret: Masked Sovereign (Divine) dan Stitched Scythemaster (Secret)", "Mythic: Twilight Wing dan Mask Maker, dengan Team-Up Mask and Maker", "Krampus: fighter Mythic Support terbatas dari ketiga tingkat Krampus Raid", "Pixelmas: 12 Days of Free Presents, Christmas Bingo, Santa's Sleigh, dan Welcome Back rewards", "Title: Pixelmas 2026"],
@@ -197,7 +212,7 @@ export default {
       en: ["Auction House rework announced", "According to the developer, Roblox couldn't handle everyone posting auctions at once. The system is being rebuilt."] },
     { waktu: "2026-12-12T16:00:00Z", kode: [],
       rincian: {
-        id: ["Guild: yang masih punya tempat didahulukan di daftar", "Quest Board: Auto-Pick Best Party", "Raid: recommended power disesuaikan, dan menyerah langsung mengakhiri raid", "Infinite Mode: wave tertinggi dan gem per jam saat idle ditampilkan", "HP: teks lebih besar dan mudah dibaca"],
+        id: ["Guild: yang masih punya tempat didahulukan di daftar", "Quest Board: Auto-Pick Best Party", "Raid: recommended power disesuaikan, dan menyerah langsung mengakhiri raid", "Infinite Mode: wave tertinggi dan gem per jam saat idle ditampilkan", "Ponsel: teks lebih besar dan mudah dibaca"],
         en: ["Guilds: those with free spots are listed first", "Quest Board: Auto-Pick Best Party", "Raids: recommended power was rebalanced, and giving up ends the raid right away", "Infinite Mode: shows your highest wave and hourly idle gems", "Mobile: larger, easier to read text"],
       },
       id: ["Big QOL Update", "Perbaikan tampilan dan kenyamanan di guild, raid, dan Infinite Mode."],
