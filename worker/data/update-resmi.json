@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T02:48:21.101Z",
+ "updatedAt": "2026-12-27T02:51:45.071Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -5796,6 +5796,20 @@
    }
   ],
   "mechanic-legends-wffi": [
+   {
+    "id": "1586575390548164688",
+    "waktu": "2026-12-27T02:43:14.052Z",
+    "url": "https://discord.com/channels/1491314257126756352/1502177517770117251/1586575154828541983",
+    "jenis": "event",
+    "judul": {
+     "id": "Christmas Present di bawah pohon",
+     "en": "Christmas Present under the tree"
+    },
+    "isi": {
+     "id": "Selesaikan 10 customer job, lalu buka Christmas Present di bawah pohon. Setiap pemain dapat satu, dengan peluang kecil berisi Kogata Works Body Kit untuk Hoshin Pei.",
+     "en": "Finish 10 customer jobs, then open the Christmas Present under the tree. Every player gets one, with a small chance of the Kogata Works Body Kit for the Hoshin Pei."
+    }
+   },
    {
     "id": "1586573241038938295",
     "waktu": "2026-12-27T02:10:08.365Z",
@@ -13253,7 +13267,8 @@
   "1586573345900728363": "1d0e4d632521",
   "1586573531225784443": "20e8aabcea35",
   "1586574262095978660": "b22ae0e44979",
-  "1586574008646762508": "fad6420371a1"
+  "1586574008646762508": "fad6420371a1",
+  "1586575390548164688": "208c9f5e834f"
  },
  "ditahan": []
 }
