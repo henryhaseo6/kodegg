@@ -101,15 +101,16 @@
    "discord-cepat:ringkasan": 0.122842
   },
   "2026-12-27": {
-   "update-codes:entri": 0.024128,
-   "update-codes:ringkasan": 0.023394,
-   "update-codes:periksa": 0.010448,
-   "update-codes:catatan": 0.001986,
-   "update-codes:saring": 0.001606,
+   "update-codes:entri": 0.050098,
+   "update-codes:ringkasan": 0.030874,
+   "update-codes:periksa": 0.015646,
+   "update-codes:catatan": 0.003396,
+   "update-codes:saring": 0.002555,
    "discord-cepat:saring": 0.00017,
    "discord-cepat:entri": 0.03492,
    "discord-cepat:ringkasan": 0.017312,
-   "discord-cepat:periksa": 0.006318
+   "discord-cepat:periksa": 0.006318,
+   "update-codes:deskripsi": 0.00054
   }
  }
 }
