@@ -41,8 +41,8 @@ export default {
     },
     {
       sampai: "2027-01-01T16:30:00Z",
-      id: ["IKASAMA sampai 1 Januari, 23.30 WIB", "Style EVO baru, pertama kali tersedia 27 Desember. Style ini tidak ikut berganti tiap hari."],
-      en: ["IKASAMA until 1 January, 16:30 UTC", "A brand new EVO style, first available on 27 December. It is not part of the daily change."],
+      id: ["IKASAMA sampai 1 Januari, 23.30 WIB", "Style EVO baru, pertama kali tersedia 27 Desember. Style ini tidak ikut berganti tiap hari. Selama 2X Lucky, peluang EVO 0,5% dan pity-nya 200."],
+      en: ["IKASAMA until 1 January, 16:30 UTC", "A brand new EVO style, first available on 27 December. It is not part of the daily change. During 2X Lucky, the EVO chance is 0.5% and its pity is 200."],
     },
   ],
   ejaan: [
