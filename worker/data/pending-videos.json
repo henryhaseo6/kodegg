@@ -1,6 +1,326 @@
 [
   {
     "platform": "ROBLOX",
+    "id": "build-an-engine",
+    "name": "Build an engine",
+    "displayName": "[3D RACES] Build an engine",
+    "slug": "build-an-engine",
+    "players": 12202,
+    "redeemNote": null,
+    "alias": null,
+    "rank": 12202,
+    "newCodes": [
+      {
+        "code": "HAPPYHOLIDAYS",
+        "reward": "2x coins",
+        "firstSeenAt": "2026-12-27T17:02:03.742Z",
+        "resmi": true,
+        "date": "2026-12-27T17:02:03.742Z"
+      }
+    ],
+    "activeCount": 3,
+    "fetchedAt": "2026-12-27T17:13:36.514Z",
+    "kodeResmi": [
+      "HAPPYHOLIDAYS"
+    ],
+    "allCodes": [
+      "500KVISITS",
+      "1MVISITS",
+      "HAPPYHOLIDAYS"
+    ],
+    "displayCodes": [
+      {
+        "code": "HAPPYHOLIDAYS",
+        "reward": "2x coins",
+        "isNew": true
+      },
+      {
+        "code": "500KVISITS",
+        "reward": "2x Coins (30 Minutes)",
+        "isNew": false
+      },
+      {
+        "code": "1MVISITS",
+        "reward": "Race Crate",
+        "isNew": false
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "HAPPYHOLIDAYS",
+        "reward": "2x coins",
+        "isNew": true
+      },
+      {
+        "code": "500KVISITS",
+        "reward": "2x Coins (30 Minutes)",
+        "isNew": false
+      },
+      {
+        "code": "1MVISITS",
+        "reward": "Race Crate",
+        "isNew": false
+      }
+    ]
+  },
+  {
+    "platform": "ROBLOX",
+    "id": "heavyweight-fishing",
+    "name": "Heavyweight Fishing",
+    "displayName": "Heavyweight Fishing",
+    "slug": "heavyweight-fishing",
+    "players": 4609,
+    "redeemNote": null,
+    "alias": null,
+    "rank": 4609,
+    "newCodes": [
+      {
+        "code": "Xmas",
+        "reward": "",
+        "date": "2026-12-27T16:55:13.412Z",
+        "firstSeenAt": "2026-12-27T17:02:03.742Z"
+      }
+    ],
+    "activeCount": 1,
+    "fetchedAt": "2026-12-27T17:13:36.514Z",
+    "kodeResmi": [],
+    "allCodes": [
+      "Xmas"
+    ],
+    "displayCodes": [
+      {
+        "code": "Xmas",
+        "reward": "",
+        "isNew": true
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "Xmas",
+        "reward": "",
+        "isNew": true
+      }
+    ]
+  },
+  {
+    "platform": "ROBLOX",
+    "id": "draw-to-score",
+    "name": "Draw to Score!",
+    "displayName": "[2V2] Draw to Score!",
+    "slug": "draw-to-score",
+    "players": 2338,
+    "redeemNote": null,
+    "alias": null,
+    "rank": 2338,
+    "newCodes": [
+      {
+        "code": "2V2",
+        "reward": "Likely rewards: 4 Lucky Spins",
+        "denSejak": "2026-12-26T16:37:27.565Z",
+        "firstSeenAt": "2026-12-26T16:53:16.000Z",
+        "resmi": true,
+        "date": "2026-12-26T15:01:57.372Z"
+      },
+      {
+        "code": "4KLIKES",
+        "reward": "Likely rewards: 5 Lucky Spins and 5,000 Cash",
+        "denSejak": "2026-12-26T16:37:27.565Z",
+        "firstSeenAt": "2026-12-26T16:53:16.000Z",
+        "resmi": true,
+        "date": "2026-12-26T15:01:57.372Z"
+      }
+    ],
+    "activeCount": 5,
+    "fetchedAt": "2026-12-27T17:13:36.514Z",
+    "kodeResmi": [
+      "4KLIKES",
+      "2V2"
+    ],
+    "allCodes": [
+      "2V2",
+      "4KLIKES",
+      "3KLIKES",
+      "APOLOGY",
+      "UPDATE2"
+    ],
+    "displayCodes": [
+      {
+        "code": "2V2",
+        "reward": "Likely rewards: 4 Lucky Spins",
+        "isNew": true
+      },
+      {
+        "code": "4KLIKES",
+        "reward": "Likely rewards: 5 Lucky Spins and 5,000 Cash",
+        "isNew": true
+      },
+      {
+        "code": "3KLIKES",
+        "reward": "Likely rewards: 5 Lucky Spins and 5,000 Cash",
+        "isNew": false
+      },
+      {
+        "code": "APOLOGY",
+        "reward": "Likely rewards: 10 Lucky Spins",
+        "isNew": false
+      },
+      {
+        "code": "UPDATE2",
+        "reward": "Likely rewards: 4 Lucky Spins and 3,000 Cash",
+        "isNew": false
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "2V2",
+        "reward": "Likely rewards: 4 Lucky Spins",
+        "isNew": true
+      },
+      {
+        "code": "4KLIKES",
+        "reward": "Likely rewards: 5 Lucky Spins and 5,000 Cash",
+        "isNew": true
+      },
+      {
+        "code": "3KLIKES",
+        "reward": "Likely rewards: 5 Lucky Spins and 5,000 Cash",
+        "isNew": false
+      },
+      {
+        "code": "APOLOGY",
+        "reward": "Likely rewards: 10 Lucky Spins",
+        "isNew": false
+      },
+      {
+        "code": "UPDATE2",
+        "reward": "Likely rewards: 4 Lucky Spins and 3,000 Cash",
+        "isNew": false
+      }
+    ]
+  },
+  {
+    "platform": "ROBLOX",
+    "id": "build-a-moto-garage",
+    "name": "Build a Moto Garage",
+    "displayName": "Build a Moto Garage 🔧",
+    "slug": "build-a-moto-garage",
+    "players": 2030,
+    "redeemNote": null,
+    "alias": null,
+    "rank": 2030,
+    "newCodes": [
+      {
+        "code": "100KMOTEROS",
+        "reward": "",
+        "denSejak": "2026-12-27T16:30:17.377Z",
+        "firstSeenAt": "2026-12-27T17:02:03.742Z",
+        "bulk": true,
+        "resmi": true,
+        "date": "2026-12-27T16:30:17.377Z"
+      },
+      {
+        "code": "50KMOTEROS",
+        "reward": "",
+        "denSejak": "2026-12-27T03:30:37.578Z",
+        "firstSeenAt": "2026-12-27T17:02:03.742Z",
+        "bulk": true,
+        "lemah": true,
+        "date": "2026-12-27T03:30:37.578Z"
+      },
+      {
+        "code": "KRYGSTUDIO",
+        "reward": "",
+        "denSejak": "2026-12-27T03:30:37.578Z",
+        "firstSeenAt": "2026-12-27T17:02:03.742Z",
+        "bulk": true,
+        "resmi": true,
+        "date": "2026-12-27T03:30:37.578Z"
+      }
+    ],
+    "activeCount": 6,
+    "fetchedAt": "2026-12-27T17:13:36.514Z",
+    "kodeResmi": [
+      "TALLERDEMOTOS",
+      "250KVISITAS",
+      "NAVIDAD49",
+      "100KMOTEROS",
+      "KRYGSTUDIO"
+    ],
+    "allCodes": [
+      "100KMOTEROS",
+      "50KMOTEROS",
+      "KRYGSTUDIO",
+      "250KVISITAS",
+      "NAVIDAD49",
+      "TALLERDEMOTOS"
+    ],
+    "displayCodes": [
+      {
+        "code": "100KMOTEROS",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "KRYGSTUDIO",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "50KMOTEROS",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "TALLERDEMOTOS",
+        "reward": "",
+        "isNew": false
+      },
+      {
+        "code": "250KVISITAS",
+        "reward": "",
+        "isNew": false
+      },
+      {
+        "code": "NAVIDAD49",
+        "reward": "",
+        "isNew": false
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "100KMOTEROS",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "KRYGSTUDIO",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "50KMOTEROS",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "TALLERDEMOTOS",
+        "reward": "",
+        "isNew": false
+      },
+      {
+        "code": "250KVISITAS",
+        "reward": "",
+        "isNew": false
+      },
+      {
+        "code": "NAVIDAD49",
+        "reward": "",
+        "isNew": false
+      }
+    ]
+  },
+  {
+    "platform": "ROBLOX",
     "id": "hunty-zombies",
     "name": "Hunty Zombies",
     "displayName": "[NOW!] Hunty Zombie",
@@ -148,6 +468,84 @@
         "code": "RICCY",
         "reward": "Rice Shower Anime",
         "isNew": false
+      }
+    ]
+  },
+  {
+    "platform": "ROBLOX",
+    "id": "ninja-time",
+    "name": "Ninja Time",
+    "displayName": "[Christmas🎄] Ninja Time",
+    "slug": "ninja-time",
+    "players": 1217,
+    "redeemNote": null,
+    "alias": null,
+    "rank": 1217,
+    "newCodes": [
+      {
+        "game": "ninja-time",
+        "gameName": "Ninja Time",
+        "source": "RoCodes.gg",
+        "sources": [
+          "RoCodes.gg"
+        ],
+        "sourceUrls": {
+          "RoCodes.gg": "https://rocodes.gg/codes/ninja-time"
+        },
+        "code": "HappyHolidays!",
+        "date": "2026-12-27T16:55:43.857Z",
+        "verified": false,
+        "firstSeenAt": "2026-12-27T17:02:03.742Z",
+        "fetchedAt": "2026-12-27T17:02:03.742Z",
+        "reward": "25 Spins"
+      },
+      {
+        "game": "ninja-time",
+        "gameName": "Ninja Time",
+        "source": "RoCodes.gg",
+        "sources": [
+          "RoCodes.gg"
+        ],
+        "sourceUrls": {
+          "RoCodes.gg": "https://rocodes.gg/codes/ninja-time"
+        },
+        "code": "Onto2027!",
+        "date": "2026-12-27T16:55:43.686Z",
+        "verified": false,
+        "firstSeenAt": "2026-12-27T17:02:03.742Z",
+        "fetchedAt": "2026-12-27T17:02:03.742Z",
+        "reward": "25 Spins"
+      }
+    ],
+    "activeCount": 2,
+    "fetchedAt": "2026-12-27T17:13:36.514Z",
+    "kodeResmi": [],
+    "allCodes": [
+      "HappyHolidays!",
+      "Onto2027!"
+    ],
+    "displayCodes": [
+      {
+        "code": "HappyHolidays!",
+        "reward": "25 Spins",
+        "isNew": true
+      },
+      {
+        "code": "Onto2027!",
+        "reward": "25 Spins",
+        "isNew": true
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "HappyHolidays!",
+        "reward": "25 Spins",
+        "isNew": true
+      },
+      {
+        "code": "Onto2027!",
+        "reward": "25 Spins",
+        "isNew": true
       }
     ]
   },
