@@ -28,7 +28,7 @@ export default {
   },
   gambarMilik: "Highlands St",
   gambarAsal: t("dari halaman dan event resminya di Roblox", "comes from its official Roblox page and events"),
-  diperbarui: "2026-12-26T21:22:00Z",
+  diperbarui: "2026-12-27T02:31:00Z",
   ringkas: t(
     "Survive Dr Doom adalah game bertahan hidup di Roblox dari Highlands St. Tiap ronde satu pemain menjadi Dr. Doom, dan yang lain harus bertahan sampai waktunya habis dengan class pahlawan dari spin. Gamenya dibuat 6 November 2026 dan sudah dikunjungi lebih dari 2,7 juta kali. Kodenya memberi Lucky Spin.",
     "Survive Dr Doom is a Roblox survival game by Highlands St. Each round one player becomes Dr. Doom and everyone else has to last until the timer runs out, using hero classes from spins. It was created on 6 November 2026 and has passed 2.7 million visits. Its codes give Lucky Spins.",
@@ -64,7 +64,7 @@ export default {
   tabel: [
     {
       judul: t("Peluang spin biasa", "Normal spin odds"),
-      ket: t("Dari layar CLASSES yang dibagikan developer 20 Desember 2026. Dua class terbatasnya dari catatan Update 6, 27 Desember. Peluangnya bisa berubah sesudah update.", "From the CLASSES screen the developer shared on 20 December 2026. The two limited classes are from the Update 6 notes of 26 December. Odds can change after an update."),
+      ket: t("Dari layar CLASSES yang dibagikan developer 21 Desember 2026. Dua class terbatasnya dari catatan Update 6, 27 Desember. Peluangnya bisa berubah sesudah update.", "From the CLASSES screen the developer shared on 20 December 2026. The two limited classes are from the Update 6 notes of 26 December. Odds can change after an update."),
       kolom: { id: ["Rarity", "Peluang"], en: ["Rarity", "Chance"] },
       data: {
         id: [["Common", "45%"], ["Uncommon", "35%"], ["Rare", "14%"], ["Epic", "4%"], ["Legendary", "1,3%"], ["Mythical", "0,5%"], ["Cosmic", "0,1%"], ["God of Stories", "0,1%, terbatas"], ["Allfather", "0,1%, terbatas"]],
@@ -73,7 +73,7 @@ export default {
     },
     {
       judul: t("Jurus tiap class", "What each class does"),
-      ket: t("Hanya class yang dijelaskan di catatan update resmi, 12 sampai 27 Desember 2026.", "Only the classes explained in the official update notes, 12 to 26 December 2026."),
+      ket: t("Hanya class yang dijelaskan di catatan update resmi, 13 sampai 27 Desember 2026.", "Only the classes explained in the official update notes, 12 to 26 December 2026."),
       kolom: { id: ["Class", "Jurus"], en: ["Class", "Moves"] },
       data: {
         id: [
@@ -81,7 +81,7 @@ export default {
           ["Allfather", "Terbatas. Storm Cleave, Lightning Rush, Godbolt, Thunder Rift. Di level 3: Storm King"],
           ["Arch Sorcerer", "Mandala Discs, dan Sling Ring yang membuat Doom jatuh lewat trapdoor. Di level 3: Infinite Selves dan Portal Storm"],
           ["Overmind", "Legion Strike di tombol X, tanpa pukulan klik kiri lagi. Drone bertahan dua kali lebih lama sejak Update 6"],
-          ["Solstice", "Terbatas, sudah keluar dari spin 26 Desember. Sun Fists, Comet, Sun Lance, Supernova. Isi meter dengan damage, lalu tekan Z sekali per ronde untuk The Void"],
+          ["Solstice", "Terbatas, sudah keluar dari spin sejak Update 6. Sun Fists, Comet, Sun Lance, Supernova. Isi meter dengan damage, lalu tekan Z sekali per ronde untuk The Void"],
           ["Chaos Witch", "Mythical. M1 Hex Bolts, tahan Q untuk Chaos Grip, tahan R untuk Scarlet Nova"],
           ["Wildcard", "Rare. Q Grand Finale, R Vanishing Act, F Full Deck"],
           ["Size Shifter", "Ant Rush: mengecil, menerjang, lalu uppercut. Giant Man: membesar, menginjak, lalu menendang Doom melintasi map"],
@@ -95,7 +95,7 @@ export default {
           ["Allfather", "Limited. Storm Cleave, Lightning Rush, Godbolt, Thunder Rift. At level 3: Storm King"],
           ["Arch Sorcerer", "Mandala Discs, and a Sling Ring that drops Doom through a trapdoor. At level 3: Infinite Selves and Portal Storm"],
           ["Overmind", "Legion Strike on X, with no more left click punch. Drones last twice as long since Update 6"],
-          ["Solstice", "Limited, left the spins on 26 December. Sun Fists, Comet, Sun Lance, Supernova. Fill the meter with damage, then press Z once a round for The Void"],
+          ["Solstice", "Limited, left the spins with Update 6. Sun Fists, Comet, Sun Lance, Supernova. Fill the meter with damage, then press Z once a round for The Void"],
           ["Chaos Witch", "Mythical. M1 Hex Bolts, hold Q for Chaos Grip, hold R for Scarlet Nova"],
           ["Wildcard", "Rare. Q Grand Finale, R Vanishing Act, F Full Deck"],
           ["Size Shifter", "Ant Rush: shrink, race in, then uppercut. Giant Man: grow, stomp, then boot Doom across the map"],
@@ -110,7 +110,7 @@ export default {
   angka: [
     {
       judul: t("Lucky Spin, pity, dan spin gratis", "Lucky Spins, pity and free spins"),
-      ket: t("Dari layar CLASSES 20 Desember, update 24 dan 27 Desember, dan deskripsi resmi gamenya.", "From the CLASSES screen on 20 December, the 24 and 26 December updates and the official game description."),
+      ket: t("Dari layar CLASSES 21 Desember, update 24 dan 27 Desember, dan deskripsi resmi gamenya.", "From the CLASSES screen on 20 December, the 24 and 26 December updates and the official game description."),
       baris: [
         { nama: "Lucky Spin", id: "Selalu memberi Epic atau lebih tinggi, dengan peluang Mythical 10x.", en: "Always gives Epic or better, with 10x Mythical luck." },
         { nama: t("Pity Mythic", "Mythic pity"), id: "Hitungannya sampai 400.", en: "The counter goes up to 400." },
@@ -122,7 +122,7 @@ export default {
     },
     {
       judul: t("Bonus class level", "Class level bonuses"),
-      ket: t("Main satu ronde dengan sebuah class untuk menaikkan levelnya. Dari update 12 Desember 2026 dan sesudahnya.", "Play rounds as a class to level it up. From the 12 December 2026 update and later ones."),
+      ket: t("Main satu ronde dengan sebuah class untuk menaikkan levelnya. Dari update 13 Desember 2026 dan sesudahnya.", "Play rounds as a class to level it up. From the 12 December 2026 update and later ones."),
       baris: [
         { nama: "LV 1", id: "+5% Damage.", en: "+5% Damage." },
         { nama: "LV 2", id: "-10% Cooldown.", en: "-10% Cooldowns." },
@@ -154,7 +154,7 @@ export default {
     },
     {
       judul: t("Mode spesial tiap ronde ketiga", "Special modes every third round"),
-      ket: t("Dari update 12 dan 27 Desember 2026. Untuk sebagian besar mode, developer hanya menyebut namanya.", "From the 12 and 26 December 2026 updates. For most modes the developer only gives the name."),
+      ket: t("Dari update 13 dan 27 Desember 2026. Untuk sebagian besar mode, developer hanya menyebut namanya.", "From the 12 and 26 December 2026 updates. For most modes the developer only gives the name."),
       baris: [
         { nama: t("Kapan muncul", "When they appear"), id: "Tiap ronde ketiga, satu mode diundi ke salah satu map di voting.", en: "Every third round, one mode is rolled onto a map in the vote." },
         { nama: t("Dengan nama Doom", "Named after Doom"), id: "Doom Free For All dan Super Doom.", en: "Doom Free For All and Super Doom." },
@@ -168,7 +168,7 @@ export default {
       baris: [
         { nama: t("Map tetap", "Permanent maps"), id: "Castle Doom, Pioneer Tower, Fallen Battleground, Defenders Compound, Defenders Tower, Gifted Academy, Doomgrad, dan Golden City.", en: "Castle Doom, Pioneer Tower, Fallen Battleground, Defenders Compound, Defenders Tower, Gifted Academy, Doomgrad and Golden City." },
         { nama: "Asgard", id: "Map baru dari Update 6.", en: "The new map from Update 6." },
-        { nama: "North Pole Village", id: "Map terbatas. Sejak Update 6 tidak lagi muncul di setiap voting. Hadir 14 hari sejak 18 Desember, jadi menurut hitungan kami sampai sekitar 1 Januari.", en: "A limited map. Since Update 6 it is no longer in every map vote. It is here for 14 days from 18 December, so by our count until around 1 January." },
+        { nama: "North Pole Village", id: "Map terbatas. Sejak Update 6 tidak lagi muncul di setiap voting. Hadir 14 hari sejak Update 5, jadi menurut hitungan kami sampai sekitar awal Januari.", en: "A limited map. Since Update 6 it is no longer in every map vote. It is here for 14 days from Update 5, so by our count until around the start of January." },
       ],
     },
     {

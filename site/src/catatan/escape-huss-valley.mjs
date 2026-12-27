@@ -27,7 +27,7 @@ export default {
   },
   gambarMilik: "Huss Valley Official",
   gambarAsal: t("dari halaman, event, dan Discord resminya", "comes from its official page, events and Discord"),
-  diperbarui: "2026-12-26T20:26:00Z",
+  diperbarui: "2026-12-27T02:31:00Z",
   ringkas: t(
     "Huss Valley adalah game kejar-kejaran di Roblox. Satu Chaser menjaga lapangan, dan semua Runner harus menyeberang. Yang tertangkap ikut menjadi Chaser. Gamenya dibuat 31 Agustus 2026, menembus 100 ribu pemain bersamaan pada 4 Oktober, dan sudah dikunjungi lebih dari 429 juta kali. Kodenya memberi gem, coin, dan boost.",
     "Huss Valley is a tag game on Roblox. One Chaser guards the field and every Runner has to make it across. Anyone who gets caught becomes a Chaser too. It was created on 31 August 2026, reached 100 thousand players at once on 4 October and has passed 429 million visits. Its codes give gems, coins and boosts.",
@@ -97,7 +97,7 @@ export default {
     },
     {
       judul: t("Ability dari event dan update", "Abilities from events and updates"),
-      ket: t("Dari pengumuman resmi 20 Oktober sampai 26 Desember 2026. Sebagian cuma datang lewat bundle terbatas.", "From the official announcements between 20 October and 26 December 2026. Some only come with limited bundles."),
+      ket: t("Dari pengumuman resmi 20 Oktober sampai 27 Desember 2026. Sebagian cuma datang lewat bundle terbatas.", "From the official announcements between 20 October and 26 December 2026. Some only come with limited bundles."),
       kolom: { id: ["Ability", "Efek"], en: ["Ability", "Effect"] },
       data: {
         id: [
