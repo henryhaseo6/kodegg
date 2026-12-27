@@ -1,7 +1,7 @@
 // Panduan Anime Pixel Legends: jalur berkembang, gear, crest, pet, tim per boss, dan Awakening Stones. Bahan: panduan
 // buatan pemain yang dibagikan di #questions-help Discord resminya (26 Des 2026), screenshot layar game dari channel yang sama
 // (25 sampai 27 Des 2026, dipotong tanpa chat dan nama pemain), serta #tier-list resmi 26 Des 2026.
-const UKURAN = {"awakening-stones":[720,513],"frost-crystal":[440,553],"arena-ranks":[720,246],"crest-secret":[720,270],"crest-twin-dragon":[360,295],"siege-golem-drops":[720,264],"story-abyss":[720,191],"unit-s":[760,168],"unit-a":[760,166],"gear-dps":[760,133],"gear-tank":[600,281]};
+export const UKURAN = {"awakening-stones":[720,513],"frost-crystal":[440,553],"arena-ranks":[720,246],"crest-secret":[720,270],"crest-twin-dragon":[360,295],"siege-golem-drops":[720,264],"story-abyss":[720,191],"unit-s":[760,168],"unit-a":[760,166],"gear-dps":[760,133],"gear-tank":[600,281],"card-cannon":[440,466],"card-mantle":[440,464],"card-owl-mask":[520,395],"card-scythe":[440,499],"guild-best-hit":[560,214],"idle-gems":[560,202],"raid-owl":[560,373],"reforge-perfect":[560,333],"rush-adam":[640,246],"unit-cq":[440,288],"unit-krampus":[400,241],"unit-ms":[440,296],"unit-n1h":[440,273],"unit-sk":[440,284],"unit-ss":[440,305]};
 export const g = (nama, id, en, penuh = false) => {
   const u = UKURAN[nama];
   if (!u) throw new Error("gambar Anime Pixel Legends tidak dikenal: " + nama);
@@ -27,7 +27,7 @@ export const awal = [
         },
         foto: [g("siege-golem-drops", "Isi raid Siege Golem. Peluang di gambar sudah digandakan oleh 2x Drops.", "Siege Golem raid drops. The odds shown are already doubled by 2x Drops.", true)],
         id: "Gear Secret dijatuhkan raid dengan peluang kecil, jadi tingkat Abyss paling menguntungkan kalau timmu kuat.", en: "Raids drop Secret gear at low odds, so Abyss pays off best if your team can handle it." },
-      { nama: n("Menuju tim terkuat", "Building the strongest team"),
+      { kelas: "secret-units", nama: n("Menuju tim terkuat", "Building the strongest team"),
         langkah: {
           id: ["Naikkan unit Secret ke +5. Contract Queen cukup +0.", "Naikkan semua gear Secret ke +10.", "Beli pet Ten-Tails atau Aurora Wolf.", "Beli Stitched Scythemaster, lalu Soul King, lalu Contract Queen."],
           en: ["Take your Secret units to +5. Contract Queen is fine at +0.", "Take every Secret gear piece to +10.", "Buy a Ten-Tails or Aurora Wolf pet.", "Buy Stitched Scythemaster, then Soul King, then Contract Queen."],
@@ -42,11 +42,11 @@ export const awal = [
       { nama: n("Untuk apa", "What they do"), id: "Dipakai untuk awakening unit Mythic. Mask Maker butuh 6.000. Pemain menyebut angka yang sama untuk Mythic baru lain dari Masks and Reapers.", en: "They awaken Mythic units. Mask Maker needs 6,000. Players report the same number for the other new Mythics from Masks and Reapers." },
       { nama: n("Cara mendapatkannya", "Where to get them"),
         butir: {
-          id: ["Menang raid: 1, 2, atau 3, tergantung tingkat kesulitannya.", "Infinite: 2 untuk tiap wave boss yang kamu lewati.", "Arena Shop: 1.500 seharga 500 Arena Tokens, sekali seminggu.", "Guild Shop: 1.500 seharga 100 Guild Tokens, sekali seminggu.", "Christmas Bingo: satu garis diagonal memberi 300, selama eventnya berjalan.", "Kode MASKSANDREAPERS: 1.500."],
-          en: ["Winning raids: 1, 2 or 3, depending on the difficulty.", "Infinite: 2 for every boss wave you clear.", "Arena Shop: 1,500 for 500 Arena Tokens, once a week.", "Guild Shop: 1,500 for 100 Guild Tokens, once a week.", "Christmas Bingo: one diagonal line gives 300 while the event runs.", "The code MASKSANDREAPERS: 1,500."],
+          id: ["Menang raid: 1, 2, atau 3, tergantung tingkat kesulitannya.", "Boss guild: sampai 180 sehari, mengikuti pukulan terbaikmu.", "Infinite: 2 untuk tiap wave boss yang kamu lewati.", "Arena Shop: 1.500 seharga 500 Arena Tokens, sekali seminggu.", "Guild Shop: 1.500 seharga 100 Guild Tokens, sekali seminggu.", "Christmas Bingo: satu garis diagonal memberi 300, selama eventnya berjalan.", "Kode MASKSANDREAPERS: 1.500."],
+          en: ["Winning raids: 1, 2 or 3, depending on the difficulty.", "Guild boss: up to 180 a day, based on your best hit.", "Infinite: 2 for every boss wave you clear.", "Arena Shop: 1,500 for 500 Arena Tokens, once a week.", "Guild Shop: 1,500 for 100 Guild Tokens, once a week.", "Christmas Bingo: one diagonal line gives 300 while the event runs.", "The code MASKSANDREAPERS: 1,500."],
         },
         foto: [g("awakening-stones", "Layar AWAKEN menunjukkan sisa batu yang kurang dan sumber utamanya.", "The AWAKEN screen shows how many stones you still need and the main sources.")],
-        id: "Beli dulu jatah mingguan di dua toko itu, karena hasil raid sedikit sekali.", en: "Buy the weekly stock in both shops first, because raids give very few." },
+        id: "Utamakan boss guild dan jatah mingguan di dua toko, karena hasil raid sedikit sekali.", en: "Put the guild boss and the weekly stock in both shops first, because raids give very few." },
       { nama: n("Tempatnya di menu", "Where to find the menu"), id: "Buka HEROES, lalu tab AWAKEN. Unit harus level 60 dulu, dan setelah awakening batas levelnya naik ke 80. Unit Secret dan Divine cuma punya satu bentuk, jadi tidak perlu awakening.", en: "Open HEROES, then the AWAKEN tab. A unit must reach level 60 first, and awakening raises its cap to 80. Secret and Divine units have only one form, so they don't need awakening." },
     ],
   },
@@ -64,7 +64,7 @@ export const gear = [
         },
         foto: [g("gear-dps", "Gear DPS tier S di tier list resmi. Staff of Seven Jewels juga tier S.", "S-tier DPS gear on the official tier list. The Staff of Seven Jewels is S tier too.", true)],
         id: "Maw dipasang di Number One Hero karena tiap tim butuh armor break, dan ia masuk ke hampir semua tim. Kamu jadi tidak perlu memindah-mindah gear.", en: "The Maw goes on Number One Hero because every team needs armor break and he fits almost every team. That way you don't have to keep moving gear around." },
-      { nama: n("DPS, tahap terakhir", "DPS, final stage"),
+      { kelas: "gear-stats", nama: n("DPS, tahap terakhir", "DPS, final stage"),
         butir: {
           id: ["Number One Hero: Arsenal Horror's Maw dan Mad Clown Scythe.", "Soul King, Masked Sovereign, Stitched Scythemaster, dan Final Moon Fang: One-Eyed Mask dan Lance of the First.", "Crimson Lioness: Blazing Bat dan Fused Devil Scythe, lalu Scythe diganti Hellfire Fang."],
           en: ["Number One Hero: Arsenal Horror's Maw and the Mad Clown Scythe.", "Soul King, Masked Sovereign, Stitched Scythemaster and Final Moon Fang: One-Eyed Mask and Lance of the First.", "Crimson Lioness: Blazing Bat and the Fused Devil Scythe, then swap the Scythe for Hellfire Fang."],
@@ -123,13 +123,13 @@ export const asal = {
   judul: n("Di mana gear terbaik didapat", "Where the best gear drops"),
   ket: n("Raid dari layar game dan pengumuman resmi. Sisanya dari jawaban pemain, 24 sampai 27 Desember 2026.", "Raids come from the game screen and official posts. The rest comes from players' answers, 24 to 27 December 2026."),
   baris: [
-    { nama: "Raid",
+    { kelas: "gear-stats", nama: "Raid",
       butir: {
         id: ["Arsenal Horror: Arsenal Horror's Maw.", "Siege Golem: Staff of Seven Jewels.", "Krampus: Glacier Leash.", "Owl Empress: Mask of the Owl Empress."],
         en: ["Arsenal Horror: Arsenal Horror's Maw.", "Siege Golem: Staff of Seven Jewels.", "Krampus: Glacier Leash.", "Owl Empress: Mask of the Owl Empress."],
       },
       id: "Semuanya gear Secret, jadi peluangnya kecil di tingkat mana pun.", en: "All of these are Secret, so the odds are low on every difficulty." },
-    { nama: "Elemental Rush",
+    { kelas: "raids-bosses", nama: "Elemental Rush",
       butir: {
         id: ["Adam: Lance of the First.", "Ifrit: Hellfire Fang.", "Statue of God: Judgment Flail."],
         en: ["Adam: Lance of the First.", "Ifrit: Hellfire Fang.", "Statue of God: Judgment Flail."],
@@ -137,11 +137,11 @@ export const asal = {
       id: "Simpan Elemental Keys untuk boss yang gear-nya kamu butuhkan.", en: "Save your Elemental Keys for the boss whose gear you need." },
     { nama: "Story",
       butir: {
-        id: ["Stage 13-5 di World 2: Mad Clown Scythe.", "Stage 10-5: Blazing Bat."],
-        en: ["Stage 13-5 in World 2: Mad Clown Scythe.", "Stage 10-5: Blazing Bat."],
+        id: ["Stage 13-5 di World 2: Mad Clown Scythe.", "Sky Dungeon (chapter 10): Blazing Bat, dari boss-nya."],
+        en: ["Stage 13-5 in World 2: Mad Clown Scythe.", "Sky Dungeon (chapter 10): Blazing Bat, from its bosses."],
       },
-      id: "Belum ada jawaban pasti apakah stage lain di chapter yang sama juga menjatuhkannya.", en: "Nobody has confirmed whether other stages in the same chapter drop them too." },
-    { nama: "Secret Boss", id: "Golden Dragon Cannon, Cloud Lotus Throne, dan Heavenly Dragon Mantle. Boss ini kadang muncul di story dan Infinite.", en: "Golden Dragon Cannon, Cloud Lotus Throne and Heavenly Dragon Mantle. This boss sometimes shows up in the story and Infinite." },
+      kelas: "raids-bosses", id: "Untuk Blazing Bat, pemain paling sering mengulang stage 10-5. Menurut mereka, cuma stage boss, yaitu stage kelima tiap chapter, yang menjatuhkan gear Secret.", en: "For the Blazing Bat, players mostly repeat stage 10-5. They say only boss stages, the fifth stage of each chapter, drop Secret gear." },
+    { kelas: "raids-bosses", nama: "Secret Boss", id: "Golden Dragon Cannon, Cloud Lotus Throne, dan Heavenly Dragon Mantle. Boss ini kadang muncul di story dan Infinite.", en: "Golden Dragon Cannon, Cloud Lotus Throne and Heavenly Dragon Mantle. This boss sometimes shows up in the story and Infinite." },
     { nama: "Reaper Chests", id: "One-Eyed Mask. Pemain mendapatkannya dari Reaper Chests di guild.", en: "One-Eyed Mask. Players get it from Reaper Chests in the guild." },
   ],
 };
@@ -180,7 +180,7 @@ export const singkatan = {
   judul: n("Singkatan yang dipakai pemain", "Abbreviations players use"),
   ket: n("Nama di chat sering beda dari nama di game. Unit Mythic dan Legendary juga ganti nama setelah awakening.", "Names in chat often differ from the game. Mythic and Legendary units also change names after awakening."),
   baris: [
-    { nama: n("Secret dan Divine", "Secret and Divine"),
+    { kelas: "secret-units", nama: n("Secret dan Divine", "Secret and Divine"),
       butir: (() => { const a = ["SK: Soul King", "MS, Kaneki: Masked Sovereign", "N1H: Number One Hero", "FMF, Ichigo: Final Moon Fang", "CL: Crimson Lioness", "CQ, Makima: Contract Queen", "SS, Juuzou: Stitched Scythemaster", "AD: Absolute Despair"]; return { id: a, en: a }; })(),
       id: "SK dan MS adalah Divine, sisanya Secret. Satu catatan pemain menyebut SK, MS, N1H, dan CQ sebagai tim meta saat ini.", en: "SK and MS are Divine, the rest are Secret. One player's notes name SK, MS, N1H and CQ as the current meta team." },
     { nama: n("Mythic dan Legendary", "Mythic and Legendary"),

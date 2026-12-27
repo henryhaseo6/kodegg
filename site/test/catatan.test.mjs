@@ -1252,6 +1252,20 @@ test("Shinobi Origins: tiap gambar halaman topik dipakai dan ukurannya benar, da
   }
 });
 
+test("Anime Pixel Legends: tiga halaman topik, tiap gambar dipakai dan ukurannya benar, angkanya sama sampai ke butirnya", async () => {
+  const c = catatanGame("anime-pixel-legends"), { UKURAN } = await import("../src/catatan/anime-pixel-panduan.mjs"), sharp = (await import("sharp")).default;
+  assert.deepEqual(c.angka.filter((a) => a.soal === "kelas").map((a) => a.kelas.slug), ["gear-stats", "secret-units", "raids-bosses"]);
+  const n = (s) => (s.match(/\d[\d.,]*\d|\d/g) ?? []).map((x) => x.replace(/[.,]/g, "")).sort().join(" ");
+  const baris = c.angka.flatMap((a) => a.baris), foto = baris.flatMap((b) => b.foto ?? []);
+  assert.deepEqual([...new Set(foto.map((f) => f.src.split("/").at(-1).slice(0, -5)))].sort(), Object.keys(UKURAN).sort());
+  for (const f of foto) {
+    const m = await sharp(new URL(`../public${f.src}`, import.meta.url).pathname).metadata();
+    assert.deepEqual([m.width, m.height], [f.lebar, f.tinggi], f.src);
+    assert.equal(n(f.id), n(f.en), f.en);
+  }
+  for (const b of baris) for (const l of [b.butir, b.langkah]) (l?.id ?? []).forEach((x, i) => assert.equal(n(x), n(l.en[i]), x));
+});
+
 test("Mobile Legends: season urut, peringkat hero berurutan dan berpotret, dan angkanya sama di dua bahasa", async () => {
   const { existsSync, readdirSync } = await import("node:fs"), { BAN, MENANG, potret, SEASON } = await import("../src/catatan/mlbb.mjs");
   const c = catatanGame("mlbb"), ada = (b) => existsSync(new URL(`../public${b}`, import.meta.url));

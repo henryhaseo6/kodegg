@@ -7,6 +7,7 @@
 // #update-log 25 dan 26 Des 2026, serta event Roblox "GUILD REWORK!". Tier list resmi 26 Des 2026 dari ekspor #tier-list; nama unitnya
 // dicocokkan dari gambar kartunya. Jalur berkembang, gear, crest, dan tim: anime-pixel-panduan.mjs.
 import { awal, gear, asal, susunan, singkatan, g } from "./anime-pixel-panduan.mjs";
+import { topik } from "./anime-pixel-topik.mjs";
 export default {
   // Halaman /update/ dan /panduan/ (lib/halaman-game.mjs).
   halaman: {
@@ -20,7 +21,7 @@ export default {
       en: "Anime Pixel Legends tier list, a team for every boss, gear, crest and pet order, Awakening Stones and pity.",
     },
   },
-  diperbarui: "2026-12-27T15:08:00Z",
+  diperbarui: "2026-12-27T15:33:00Z",
   ringkas: {
     id: "Anime Pixel Legends adalah RPG turn-based di Roblox: kumpulkan hero piksel bergaya anime, susun tim, lalu mainkan story, raid, dan wave tanpa akhir. Gamenya dirilis 15 November 2026, dan sebulan kemudian sudah dimainkan lebih dari 1 juta orang sekaligus. Timnya semula hanya dua orang. Pada 10 Desember developer mengumumkan tim yang lebih besar karena gamenya tumbuh terlalu cepat.",
     en: "Anime Pixel Legends is a turn-based RPG on Roblox: collect anime-inspired pixel heroes, build a team, then play story, raids, and endless waves. It launched on 15 November 2026, and a month later more than 1 million people were playing at once. The team started as just two people. On 10 December the developer announced a bigger one, because the game grew too fast for them to keep up.",
@@ -59,7 +60,14 @@ export default {
       { nama: { id: "Pet (2 Des)", en: "Pets (2 Dec)" }, S: "Wish Dragon, Ten-Tails", A: "Cursed Queen" },
     ],
   },
+  // Halaman topik di /panduan/<slug>/ (anime-pixel-topik.mjs).
+  kelas: {
+    topik: true,
+    judul: { id: "Panduan per topik", en: "Guides by topic" },
+    ket: { id: "Halaman bergambar yang lebih rinci: stat dan passive gear terbaik, unit Secret dan Divine, serta raid, Elemental Rush, dan boss lain.", en: "Illustrated pages with more detail: stats and passives of the best gear, the Secret and Divine units, and the raids, Elemental Rush and other bosses." },
+  },
   angka: [
+    ...topik,
     ...awal,
     ...susunan,
     ...gear.slice(0, 1),
@@ -128,10 +136,10 @@ export default {
       judul: { id: "Boss dan jadwalnya", en: "Bosses and their timers" },
       ket: { id: "Jumlah dan waktu dari update log resmi.", en: "Counts and timers from the official update log." },
       baris: [
-        { nama: "World Boss", id: "Muncul tiap 6 jam dan bertahan 1 jam. Satu boss dengan 1 BILLION HP untuk semua server. Isi loot bag tergantung damage-mu, dengan tambahan untuk 10 besar.", en: "Shows up every 6 hours and stays for 1 hour. One boss with 1 BILLION HP for every server. Loot bags depend on your damage, with extra for the top 10." },
-        { nama: "Owl Empress", id: "Raid dua fase yang menggantikan Twin Devils sejak 26 Desember, dengan lima equipment baru dan Secret Mask of the Owl Empress.", en: "A two-phase raid that replaced Twin Devils on 26 December, with five new equipment pieces and the Secret Mask of the Owl Empress." },
+        { nama: "World Boss", id: "Muncul tiap 6 jam dan bertahan 1 jam. Satu boss dengan HP bersama untuk semua server. Isi loot bag tergantung damage-mu, dengan tambahan untuk 10 besar.", en: "Shows up every 6 hours and stays for 1 hour. One boss with a shared HP bar for every server. Loot bags depend on your damage, with extra for the top 10." },
+        { kelas: "raids-bosses", nama: "Owl Empress", id: "Raid dua fase yang menggantikan Twin Devils sejak 26 Desember, dengan lima equipment baru dan Secret Mask of the Owl Empress.", en: "A two-phase raid that replaced Twin Devils on 26 December, with five new equipment pieces and the Secret Mask of the Owl Empress." },
         { nama: "Elemental Rush", id: "5 boss, masing-masing 3 kemenangan per hari. Elemental Keys membuka boss mana pun kapan saja dan bisa di-trade.", en: "5 bosses, 3 wins a day each. Elemental Keys let you fight any of them anytime and can be traded." },
-        { nama: "Guild Boss", id: "Bertingkat NORMAL, HARD, dan NIGHTMARE. Guild rework 26 Desember menambah Weekly Guild Bosses. Kamu cuma bisa melawannya bersama satu guild tiap minggu, jadi pikirkan dulu sebelum pindah guild.", en: "Comes in NORMAL, HARD and NIGHTMARE. The 26 December Guild rework added Weekly Guild Bosses. You can only fight it with one guild per week, so think twice before you switch guilds." },
+        { kelas: "raids-bosses", nama: "Guild Boss", id: "Sejak guild rework 26 Desember, bossnya mingguan dan naik level tiap kali dikalahkan. Hadiah hariannya mengikuti pukulan terbaikmu. Kamu cuma bisa melawannya bersama satu guild tiap minggu, jadi pikirkan dulu sebelum pindah guild.", en: "Since the 26 December Guild rework, the boss is weekly and gains a level each time it is beaten. The daily reward follows your best hit. You can only fight it with one guild per week, so think twice before you switch guilds." },
         { nama: "Boss Rush", id: "AUTO CONTINUE lanjut sendiri setelah 15 detik kalau tidak ada yang menjawab.", en: "AUTO CONTINUE moves on by itself after 15 seconds if nobody answers." },
       ],
     },
@@ -139,7 +147,7 @@ export default {
       judul: { id: "Menguatkan gear", en: "Making gear stronger" },
       ket: { id: "Aturan sejak UPDATE 3.2, 2 Desember.", en: "The rules since UPDATE 3.2 on 2 December." },
       baris: [
-        { nama: "Limit Break", id: "Gear +5 bisa naik sampai +10 memakai salinan item yang sama: 1 untuk +6, sampai 5 untuk +10.", en: "Takes +5 gear up to +10 using copies of the same item: 1 for +6, up to 5 for +10." },
+        { nama: "Limit Break", id: "Gear +5 bisa naik sampai +10 memakai salinan item yang sama, 1 untuk tiap level, jadi total 5 dari +5 ke +10.", en: "Takes +5 gear up to +10 using copies of the same item, 1 per level, so 5 in total from +5 to +10." },
         { nama: "Overcap", id: "Stat yang melewati batas tetap berguna: tiap kelebihan 10% memberi +1% ATK atau HP, paling banyak +10%.", en: "Stats past their cap still count: every 10% over gives +1% ATK or HP, up to +10%." },
         { nama: { id: "Item kembar", en: "Duplicate items" }, id: "Satu fighter tidak bisa memakai dua item yang sama.", en: "A fighter can't equip two of the same item." },
         { nama: "Auto Reforge", id: "Bisa menargetkan tier item itu sendiri untuk persentase yang lebih tinggi, dan menunjukkan pity-nya selama berjalan.", en: "Can target the piece's own tier for a higher %, and shows your pity while it runs." },
