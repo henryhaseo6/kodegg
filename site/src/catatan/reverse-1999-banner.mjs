@@ -1,9 +1,10 @@
 // Reverse: 1999: riwayat banner rate-up 6★ per karakter, dari postingan banner di #twitter-feed Discord resminya (akun resmi
-// Reverse1999_GL, Okt 2023 sampai 18 Des 2026; diekspor pemilik situs 21 Des 2026). Dicocokkan dengan daftar banner wiki
+// Reverse1999_GL, Okt 2023 sampai 18 Des 2026; diekspor pemilik situs 21 Des 2026; Kiperina dari postingan 27 Des 2026). Dicocokkan dengan daftar banner wiki
 // Fandom: 136 banner yang ada di keduanya tanggalnya sama persis. Banner Sentinel 11-25 Agu 2026 cuma ada di wiki.
 // Jam gantinya 05:00 (UTC-5). Tambahkan banner baru dengan mengubah baris karakternya, lalu urutkan dari yang terbaru.
 /** [karakter, banner sendiri terakhir, berapa kali, terakhir di Ripples on the Water (hari terakhir), versi Euphoria, afflatus]. */
 export const BANNER = [
+  ["Kiperina", "2026-12-29 – 2027-01-12", "3", "–", "–", "Star"],
   ["Beryl", "2026-12-18 – 2027-01-07", "2", "–", "4.0", "Intellect"],
   ["Huntsworn Lilya", "2026-12-17 – 2027-01-28", "1", "–", "–", "Star"],
   ["Flutterpage", "2026-12-15 – 2026-12-29", "4", "–", "–", "Star"],
@@ -27,7 +28,6 @@ export const BANNER = [
   ["Marsha", "2026-07-14 – 2026-07-28", "2", "–", "–", "Beast"],
   ["Barcarola", "2026-06-30 – 2026-07-14", "2", "–", "–", "Star"],
   ["J", "2026-06-16 – 2026-06-30", "3", "2027-01-28", "3.8", "Beast"],
-  ["Kiperina", "2026-06-02 – 2026-06-16", "2", "–", "–", "Star"],
   ["Lorentz Butterfly", "2026-05-28 – 2026-06-18", "1", "–", "–", "Intellect"],
   ["Kakania", "2026-05-19 – 2026-06-02", "3", "–", "–", "Plant"],
   ["Cheng Heguang", "2026-05-07 – 2026-05-28", "1", "–", "–", "Star"],

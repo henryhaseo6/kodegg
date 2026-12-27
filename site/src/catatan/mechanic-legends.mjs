@@ -1,6 +1,6 @@
 // Catatan KodeGG untuk Mechanic Legends (Roblox, grup Wrench Work 229375011). Bahan: #announcements, #sub-announcements, dan
 // #game-codes Discord resminya (22 Okt sampai 21 Des 2026, diekspor pemilik situs 21 Des 2026; kodenya di worker/src/pengumuman-manual.mjs)
-// dan API publik Roblox (hari yang sama). Update Natal: pengumuman lengkap 22 Des 2026 11:03 UTC, penjelasan Christmas Junkyard 12:17 UTC (peluang mobil dari gambar layar game di pesan itu); akhir event-nya dari halaman event Roblox. Update kecil 23 Des 2026: pengumuman 09:18 UTC. Tabel mesin baru dan Takumi Tenrai Circuit: pengumuman 25 Des 2026, 14:22 dan 10:00 UTC.
+// dan API publik Roblox (hari yang sama). Update Natal: pengumuman lengkap 22 Des 2026 11:03 UTC, penjelasan Christmas Junkyard 12:17 UTC (peluang mobil dari gambar layar game di pesan itu); akhir event-nya dari halaman event Roblox. Update kecil 23 Des 2026: pengumuman 09:18 UTC. Tabel mesin baru dan Takumi Tenrai Circuit: pengumuman 25 Des 2026, 14:22 dan 10:00 UTC. Hudson LM-R, Kogata Works, dan XMAS50K: pengumuman 27 Des 2026 04:11 UTC.
 //
 // Tabel engine swap = tabel resmi 25 Des, menggantikan yang 29 Okt. Di sana "Nisho Revala S", "Tahara Traser", "Reizan Tenrai", dan "Avelin Speedster";
 // dipakai nama dari pengumuman update-nya (Nisho Revela S, Tahara Tracer, Takumi Tenrai, Avelin Vektor Speedster). Tabel "Mobil pertama" BUKAN dari developer:
@@ -28,17 +28,12 @@ export default {
   },
   gambarMilik: "Wrench Work",
   gambarAsal: t("dari Discord dan halaman resminya di Roblox", "comes from its Discord and official Roblox page"),
-  diperbarui: "2026-12-27T03:29:00Z",
+  diperbarui: "2026-12-27T05:24:00Z",
   ringkas: t(
     "Mechanic Legends adalah game bengkel mobil di Roblox dari Wrench Work. Kamu membeli mobil rusak di junkyard, memperbaikinya, lalu memodifikasi atau menjualnya. Kamu juga bisa mengerjakan mobil pelanggan. Map-nya bernama Los Archilis dan satu server berisi paling banyak 12 pemain. Kodenya biasanya memberi uang game, dan muncul saat ada update baru.",
     "Mechanic Legends is a Roblox car workshop game by Wrench Work. You buy wrecks from the junkyard, fix them, then modify or sell them. You can also work on customer cars. The map is called Los Archilis, and a server holds up to 12 players. Its codes usually give in-game cash and arrive with a new update.",
   ),
   mendatang: [
-    {
-      sampai: "2026-12-27T00:00:00Z",
-      id: ["Avelin Vektor Speedster keluar dari Store, 27 Desember pukul 07.00 WIB", "Developer menyebutnya kesempatan terakhir."],
-      en: ["The Avelin Vektor Speedster leaves the Store, 27 December 00:00 UTC", "The developer calls it the last chance."],
-    },
     {
       sampai: "2026-12-31T17:00:00Z",
       id: ["Event Natal berakhir 1 Januari pukul 00.00 WIB", "Tanggal ini dari halaman event Roblox-nya. 250 teratas di Candy Cane Leaderboard saat event berakhir mendapat Christmas Go-Kart."],
@@ -46,11 +41,12 @@ export default {
     },
   ],
   ejaan: [
+    { kode: "XMAS50K", id: "huruf besar semua, tanpa spasi", en: "all capitals, no spaces" },
     { kode: "CANDYCANE", id: "huruf besar semua di pengumuman update 22 Desember, tapi candycane di ucapan Natal 24 Desember. Kalau satu ditolak, coba yang satunya", en: "all capitals in the 22 December update post, but candycane in the 24 December Christmas message. If one is rejected, try the other" },
   ],
   ditolak: t(
-    "Yang diumumkan developer sejak 22 Desember hanya CANDYCANE dan TheBestGift. Tujuh kode sebelumnya sudah ditandai mati di daftar resminya, termasuk ROLLRACE dan sorryforthewait.",
-    "The only codes announced since 22 December are CANDYCANE and TheBestGift. The seven earlier codes are marked as inactive on the official list, including ROLLRACE and sorryforthewait.",
+    "Yang diumumkan developer sejak 22 Desember hanya CANDYCANE, TheBestGift, dan XMAS50K. Tujuh kode sebelumnya sudah ditandai mati di daftar resminya, termasuk ROLLRACE dan sorryforthewait.",
+    "The only codes announced since 22 December are CANDYCANE, TheBestGift and XMAS50K. The seven earlier codes are marked as inactive on the official list, including ROLLRACE and sorryforthewait.",
   ),
   angka: [
     {
@@ -71,7 +67,7 @@ export default {
     },
     {
       judul: t("Mesin yang cocok untuk tiap mobil", "Which engines fit each car"),
-      ket: t("Tabel resmi developer, 25 Desember. Takumi Tenrai Circuit dan Takumi S320 tidak ada di tabel itu.", "The developer's own table from 25 December. The Takumi Tenrai Circuit and Takumi S320 are not in it."),
+      ket: t("Tabel resmi developer, 25 Desember. Takumi Tenrai Circuit, Takumi S320, dan Hudson LM-R tidak ada di tabel itu.", "The developer's own table from 25 December. The Takumi Tenrai Circuit, Takumi S320 and Hudson LM-R are not in it."),
       baris: [
         swap("Akiro XNR", I6, I4, V8),
         swap("Avelin B10", "5.2L V10", I4, I6, V8),
@@ -95,9 +91,10 @@ export default {
     },
     {
       judul: t("Mobil langka dan tempat mencarinya", "Rare cars and where to find them"),
-      ket: t("Mobil yang ditambahkan sejak November, dari pengumuman update.", "Cars added since November, from the update announcements."),
+      ket: t("Mobil dan warna langka yang ditambahkan sejak November, dari pengumuman update.", "Cars and rare paints added since November, from the update announcements."),
       baris: [
-        { nama: "LM-R", id: "Mobil eksklusif yang diperlihatkan di Christmas Auction, 27 Desember. Sesudah itu developer menulis akan ada lagi di beberapa server, tanpa menyebut mobil apa.", en: "The exclusive car unveiled at the Christmas Auction on 27 December. The developer then wrote that more was coming up in some servers, without naming any cars." },
+        { nama: "Hudson LM-R", id: "Super rare sejak 27 Desember. Mobil balap 2005 dengan mesin 5.7L V8 dan transmisi sequential. Sejauh ini hanya ada di Christmas Auction, dan developer menulis akan mengembangkannya lagi.", en: "Super rare, added on 27 December. A 2005 race car with a 5.7L V8 and a sequential transmission. So far it was only in the Christmas Auction, and the developer says they will be expanding on it." },
+        { nama: "Special Auction Paints", id: "Sebagian mobil dari Christmas Auction punya warna unobtainable. Mobil yang tampak biasa pun bisa saja memakai cat Rare.", en: "Some cars from the Christmas Auction came in unobtainable colors. Even a car that looks regular could have a Rare paint." },
         { nama: "Avelin Vektor GT", id: "Hanya di Christmas Junkyard, sejak 22 Desember. Supercar 2007 dengan mesin 5.4L V8. Developer menyebutnya Epic, dengan perkiraan nilai sekitar $400k.", en: "Only in the Christmas Junkyard, since 22 December. A 2007 supercar with a 5.4L V8. The developer calls it an Epic, with an estimated value of about $400k." },
         { nama: "Avelin Vektor GT Aero", id: "SUPER RARE sejak 22 Desember. Ada di junkyard biasa, dengan peluang lebih besar di Christmas Junkyard, dan menjadi hadiah paling langka di Christmas Auction Garage. Mesinnya 5.4L V8.", en: "SUPER RARE, added on 22 December. It appears in the normal junkyard, with better odds in the Christmas Junkyard, and is the rarest prize in the Christmas Auction Garage. It has a 5.4L V8." },
         { nama: "Takumi Tenrai", id: "Super rare sejak 22 Desember. Supercar 2012 dengan mesin 4.8L V10 yang berputar sampai 9,000 RPM. Ada di junkyard biasa, dengan peluang lebih besar di Christmas Junkyard, dan bisa muncul dalam 2 warna Natal.", en: "Super rare, added on 22 December. A 2012 supercar with a 4.8L V10 that revs to 9,000 RPM. It appears in the normal junkyard, with better odds in the Christmas Junkyard, and can come in 2 Christmas colors." },
@@ -126,6 +123,7 @@ export default {
         { nama: "Super Seven", id: "Untuk MT7.", en: "For the MT7." },
         { nama: "Clubsport", id: "Untuk Bauer R3.", en: "For the Bauer R3." },
         { nama: "Source Lab", id: "Untuk Nisho Revela S, dengan velg Feeling 56CR.", en: "For the Nisho Revela S, with Feeling 56CR wheels." },
+        { nama: "Kogata Works", id: "Untuk Hoshin Pei, sejak 27 Desember: wide fenders, bumpers, side skirts, spoiler, dan roof aero. Asalnya dari Christmas Auction atau Christmas Present di bawah pohon.", en: "For the Hoshin Pei, since 27 December: wide fenders, bumpers, side skirts, a spoiler and a roof aero. It comes from the Christmas Auction or the Christmas Present under the tree." },
         { nama: t("Beli langsung", "Buying one"), id: "Body kit kadang muncul di rak Featured di Performance Shop. Isinya berganti tiap 24 jam.", en: "The Featured stands at the Performance Shop sometimes stock a body kit. They change every 24 hours." },
       ],
     },
@@ -190,13 +188,13 @@ export default {
   lain: [
     {
       soal: "kode",
-      id: ["Kapan kode Mechanic Legends berikutnya?", "Belum ada tanggalnya. Yang terbaru CANDYCANE dan TheBestGift, rilis bersama update Natal 22 Desember. Kode baru biasanya muncul bersama update atau saat update terlambat, jadi cek lagi setelah ada update baru."],
-      en: ["When is the next Mechanic Legends code?", "No date has been announced. The latest are CANDYCANE and TheBestGift, released with the Christmas update on 22 December. New codes usually come with an update, or when one ran late, so check back after each new update."],
+      id: ["Kapan kode Mechanic Legends berikutnya?", "Belum ada tanggalnya. Yang terbaru XMAS50K, diumumkan 27 Desember. Kode baru biasanya muncul bersama update atau saat update terlambat. Update berikutnya membawa mobil V12 baru, toko baru, dan job pelanggan baru, tapi tanggalnya belum disebut."],
+      en: ["When is the next Mechanic Legends code?", "No date has been announced. The latest is XMAS50K, announced on 27 December. New codes usually come with an update, or when one ran late. The next update brings a new V12 car, a new shop and new customer job requests, but it has no date yet."],
     },
     {
       soal: "kode",
-      id: ["Kenapa kode seperti LAUNCH atau 30KLIKES ditolak?", "Kode itu tidak pernah diumumkan developer. Selain CANDYCANE dan TheBestGift, daftar resminya hanya memuat 7 kode yang semuanya sudah mati: ROLLRACE, sorryforthewait, preauctionhype, paintshopupdate, nextupdatehype, newupdatewhodis, dan delaylegends."],
-      en: ["Why are codes like LAUNCH or 30KLIKES rejected?", "The developer never announced them. Besides CANDYCANE and TheBestGift, the official list only has 7 codes, all inactive now: ROLLRACE, sorryforthewait, preauctionhype, paintshopupdate, nextupdatehype, newupdatewhodis and delaylegends."],
+      id: ["Kenapa kode seperti LAUNCH atau 30KLIKES ditolak?", "Kode itu tidak pernah diumumkan developer. Selain CANDYCANE, TheBestGift, dan XMAS50K, developer hanya pernah mengumumkan 7 kode, dan semuanya sudah mati: ROLLRACE, sorryforthewait, preauctionhype, paintshopupdate, nextupdatehype, newupdatewhodis, dan delaylegends."],
+      en: ["Why are codes like LAUNCH or 30KLIKES rejected?", "The developer never announced them. Besides CANDYCANE, TheBestGift and XMAS50K, the developer has only announced 7 codes, all inactive now: ROLLRACE, sorryforthewait, preauctionhype, paintshopupdate, nextupdatehype, newupdatewhodis and delaylegends."],
     },
     {
       id: ["Apakah junkyard di VIP server lebih jelek?", "Hanya untuk mobil gelombang pertama. Developer menurunkan peluangnya 15% di VIP server supaya pemain tidak keluar masuk server demi mobil baru. Gelombang pertama itu berganti lebih cepat, yaitu 6 menit, dan sesudahnya peluangnya sama dengan server biasa. Christmas Junkyard hanya ada di server publik."],
