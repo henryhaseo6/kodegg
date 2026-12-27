@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T09:11:03.152Z",
+ "updatedAt": "2026-12-27T10:04:28.401Z",
  "v": 1,
  "jadwal": {
   "1-anime-speed": [
@@ -1949,7 +1949,7 @@
   "sailor-piece": [
    {
     "id": "8216924844141445792",
-    "judul": null,
+    "judul": "ANNIVERSARY UPDATE",
     "mulai": "2027-01-01T00:20:56.776Z",
     "akhir": "2027-01-06T05:15:56.776Z"
    }
@@ -2175,6 +2175,12 @@
    }
   ],
   "steal-a-wild-horse": [
+   {
+    "id": "3014053216693387911",
+    "judul": "NEW YEAR 5X",
+    "mulai": "2026-12-31T10:00:28.068Z",
+    "akhir": "2027-01-02T12:00:28.068Z"
+   },
    {
     "id": "5331119360387973738",
     "judul": "Firework Festival",
@@ -2856,14 +2862,6 @@
     "judul": "Champion Tokens",
     "mulai": "2026-12-24T15:00:00.000Z",
     "akhir": "2026-12-27T23:59:00.000Z"
-   }
-  ],
-  "anime-dice": [
-   {
-    "id": "2724109416925364803",
-    "judul": "Winter Event",
-    "mulai": "2026-12-21T07:25:46.427Z",
-    "akhir": "2026-12-27T09:20:46.427Z"
    }
   ],
   "anime-dimensions": [
@@ -4124,14 +4122,6 @@
     "akhir": "2026-12-30T17:00:30.269Z"
    }
   ],
-  "drag-an-egg": [
-   {
-    "id": "6954216542682874520",
-    "judul": "NEW AREAS + TRAILS",
-    "mulai": "2026-12-21T02:50:45.453Z",
-    "akhir": "2026-12-27T10:00:45.453Z"
-   }
-  ],
   "dragon-arena": [
    {
     "id": "8119935903467700833",
@@ -4208,14 +4198,6 @@
     "judul": "Drillmas",
     "mulai": "2026-12-19T13:00:22.431Z",
     "akhir": "2027-01-16T13:00:22.431Z"
-   }
-  ],
-  "drive-a-kukirin": [
-   {
-    "id": "4075803745942897272",
-    "judul": "Economy + Admin Abuse",
-    "mulai": "2026-12-26T20:00:22.901Z",
-    "akhir": "2026-12-27T10:00:22.901Z"
    }
   ],
   "drive-world": [
@@ -5392,14 +5374,6 @@
     "judul": "New map, new weapons",
     "mulai": "2026-12-24T09:50:05.904Z",
     "akhir": "2027-02-01T11:45:05.904Z"
-   }
-  ],
-  "motorcycle-racing": [
-   {
-    "id": "1276108773263540850",
-    "judul": "CHRISTMAS UPDATE",
-    "mulai": "2026-12-25T10:00:00.000Z",
-    "akhir": "2026-12-27T10:00:00.000Z"
    }
   ],
   "mount-rng": [
@@ -6974,14 +6948,6 @@
     "judul": "Holidays & More!",
     "mulai": "2026-12-24T14:00:25.951Z",
     "akhir": "2027-01-05T18:00:25.951Z"
-   }
-  ],
-  "super-league-soccer": [
-   {
-    "id": "1288845239840277114",
-    "judul": "UPDATE",
-    "mulai": "2026-12-24T17:50:10.940Z",
-    "akhir": "2026-12-27T10:00:10.940Z"
    }
   ],
   "super-tag": [

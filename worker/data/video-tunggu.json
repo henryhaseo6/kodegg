@@ -1,79 +1,202 @@
 {
  "v": 1,
  "game": {
-  "roblox:drag-an-egg": {
-   "nama": "Drag An Egg",
-   "slug": "drag-an-egg",
-   "pemain": 6230,
+  "roblox:roll-for-cars": {
+   "nama": "Roll for Cars",
+   "slug": "roll-for-cars",
+   "pemain": 12526,
    "jenis": "baru",
-   "sejak": "2026-12-27T09:11:15.275Z",
+   "sejak": "2026-12-27T10:04:49.075Z",
    "kode": [
     {
-     "code": "WORLD2",
-     "reward": "3 FREE Instant Hatches and 2x Luck for 15 minutes",
+     "code": "22MVISITS",
+     "reward": "5X cash for 10 mins",
+     "endsAt": "2027-01-02T18:30:00.000Z",
      "baru": true,
      "resmi": true,
-     "s": "3c47b54cb6",
+     "s": "82e75ca34e",
      "bukti": {
       "sumber": [],
       "resmi": [
        {
-        "asal": "deskripsi game di Roblox",
-        "teks": "⭐ Use code: WORLD2 to claim 3 FREE Instant Hatches and 2x Luck for 15 minutes! ⭐\n\nWelcome to Drag An Egg! \n\nHow to Play:\n➰ Lasso eggs and drag them back to your base!\n🐣 Hatch eggs to discover pets!\n🐉 Ride your pets and explore the map!\n💰 Earn cash and grow your collection!\n\ud83d…"
+        "asal": "Roll for Cars #codes",
+        "waktu": "2026-12-27T09:20:27.727Z",
+        "url": "https://discord.com/channels/1561382357146144938/1578862621753479369/1586675120506675252",
+        "teks": "New code \n**22MVISITS** - 5X cash for 10 mins  | expire on: <t:1798914600:s> \n@everyone"
        }
       ]
      }
     },
     {
-     "code": "Overlord",
-     "reward": "X3 Giant Stallion Egg, 10 Instant Hatches, and X3 Luck for 30 Min",
-     "s": "9ad86df55e",
-     "putusan": "ok"
+     "code": "ADVENT25",
+     "reward": "30 Mins cash",
+     "endsAt": "2026-12-30T18:30:00.000Z",
+     "resmi": true,
+     "s": "a527a72cb9",
+     "bukti": {
+      "sumber": [
+       "Beebom"
+      ],
+      "hadiahSumber": "30 Mins cash",
+      "resmi": [
+       {
+        "asal": "Roll for Cars #codes",
+        "waktu": "2026-12-24T18:38:31.194Z",
+        "url": "https://discord.com/channels/1561382357146144938/1578862621753479369/1585728396749709383",
+        "teks": "New code \n**ADVENT25** - 30 Mins cash | expire on: <t:1798655400:s> \n@everyone"
+       }
+      ]
+     }
     },
     {
-     "code": "KRAMPUS",
-     "reward": "2 Giant Blizzard Eggs, 5 Instant Hatches, and 2x Luck (15 Minutes)",
-     "s": "2711a1c982",
-     "putusan": "ok"
+     "code": "ADVENT24",
+     "reward": "2O Mins cash",
+     "endsAt": "2026-12-29T18:30:00.000Z",
+     "resmi": true,
+     "s": "da82399bdd",
+     "bukti": {
+      "sumber": [
+       "Beebom"
+      ],
+      "hadiahSumber": "20 Mins cash",
+      "resmi": [
+       {
+        "asal": "Roll for Cars #codes",
+        "waktu": "2026-12-23T16:57:26.849Z",
+        "url": "https://discord.com/channels/1561382357146144938/1578862621753479369/1585340573177348360",
+        "teks": "New code \n**ADVENT24** - 2O Mins cash | expire on: <t:1798569000:s> \n@everyone"
+       }
+      ]
+     }
     },
     {
-     "code": "SNOWDAY",
-     "reward": "3 Instant Hatches and 2x Luck (15 Minutes)",
-     "s": "8bc38519c6",
-     "putusan": "ok"
+     "code": "UPDATE2POINT7",
+     "reward": "2x cash 10 Mins",
+     "resmi": true,
+     "s": "04dfc00a2c",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "Roll for Cars #codes",
+        "waktu": "2026-12-22T17:11:33.493Z",
+        "url": "https://discord.com/channels/1561382357146144938/1578862621753479369/1584981736394326057",
+        "teks": "New code \n**UPDATE2POINT7** - 2x cash 10 Mins\n@everyone"
+       }
+      ]
+     }
     },
     {
-     "code": "IRONTYRANT",
-     "reward": "2 Giant Shell Eggs and 2x Luck (15 Minutes)",
-     "s": "8eb497c688",
-     "putusan": "ok"
+     "code": "200KCOMMUNITY",
+     "reward": "5X Luck Boost for 20 Minutes",
+     "endsAt": "2026-12-29T18:30:00.000Z",
+     "resmi": true,
+     "s": "d36e3fb1f5",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "Roll for Cars #codes",
+        "waktu": "2026-12-22T15:59:28.478Z",
+        "url": "https://discord.com/channels/1561382357146144938/1578862621753479369/1584963595966349365",
+        "teks": "Thanks To Everyone for Completing our 200k  Community Members  💖\n\n1) **200KCOMMUNITY** - 5X Luck Boost for 20 Minutes |  expires at: <t:1798569000:s> \n\n2) **ADVENT23** - 10 Minutes of Cash  |  expires at: <t:1798569000:s> \n@everyone"
+       }
+      ]
+     }
     },
     {
-     "code": "SUPERHERO",
-     "reward": "Giant Shell Egg and 2x Luck (15 Minutes)",
-     "s": "a2489b4f28",
-     "putusan": "ok"
+     "code": "ADVENT23",
+     "reward": "10 Minutes of Cash",
+     "endsAt": "2026-12-29T18:30:00.000Z",
+     "resmi": true,
+     "s": "7b1d72ae9d",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "Roll for Cars #codes",
+        "waktu": "2026-12-22T15:59:28.478Z",
+        "url": "https://discord.com/channels/1561382357146144938/1578862621753479369/1584963595966349365",
+        "teks": "Thanks To Everyone for Completing our 200k  Community Members  💖\n\n1) **200KCOMMUNITY** - 5X Luck Boost for 20 Minutes |  expires at: <t:1798569000:s> \n\n2) **ADVENT23** - 10 Minutes of Cash  |  expires at: <t:1798569000:s> \n@everyone"
+       }
+      ]
+     }
     },
     {
-     "code": "RELEASE",
-     "reward": "$3,000 and 2x Luck (15 Minutes)",
-     "s": "04652f7876",
-     "putusan": "ok"
+     "code": "10KMEMBERS",
+     "reward": "5x Money Boost for 20 minutes",
+     "endsAt": "2026-12-28T18:30:00.000Z",
+     "resmi": true,
+     "s": "baec0f57b0",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "Roll for Cars #codes (dimasukkan manual)",
+        "waktu": "2026-12-21T19:52:08Z",
+        "url": "https://discord.com/channels/1561382357146144938/1578862621753479369/1584659761255944274",
+        "teks": "Thanks To Everyone for Completing our 10kMembers Community On Discord 💖\nHere is Three Codes For You 😉\n1) 10KMEMBERS - 5x Money Boost for 20 minutes | expires at: <t:1798482600:s>\n2) BESTCOMMUNITY - 5x Faster Garage for 20 minutes | expires at: <t:1798482600:s>\n3) ADVENT22 - 20 Minutes of Cash | expires at…"
+       }
+      ]
+     }
     },
     {
-     "code": "JINGLEJAW",
-     "reward": "3 Instant Hatches and 2x Luck (15 Minutes)",
-     "s": "30384f460b",
-     "putusan": "ok"
+     "code": "BESTCOMMUNITY",
+     "reward": "5x Faster Garage for 20 minutes",
+     "endsAt": "2026-12-28T18:30:00.000Z",
+     "resmi": true,
+     "s": "2acaab8326",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "Roll for Cars #codes (dimasukkan manual)",
+        "waktu": "2026-12-21T19:52:08Z",
+        "url": "https://discord.com/channels/1561382357146144938/1578862621753479369/1584659761255944274",
+        "teks": "Thanks To Everyone for Completing our 10kMembers Community On Discord 💖\nHere is Three Codes For You 😉\n1) 10KMEMBERS - 5x Money Boost for 20 minutes | expires at: <t:1798482600:s>\n2) BESTCOMMUNITY - 5x Faster Garage for 20 minutes | expires at: <t:1798482600:s>\n3) ADVENT22 - 20 Minutes of Cash | expires at: <t:1798482600:s>"
+       }
+      ]
+     }
+    },
+    {
+     "code": "ADVENT22",
+     "reward": "20 Minutes of Cash",
+     "endsAt": "2026-12-28T18:30:00.000Z",
+     "resmi": true,
+     "s": "ec9921606b",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "Roll for Cars #codes (dimasukkan manual)",
+        "waktu": "2026-12-21T19:52:08Z",
+        "url": "https://discord.com/channels/1561382357146144938/1578862621753479369/1584659761255944274",
+        "teks": "…To Everyone for Completing our 10kMembers Community On Discord 💖\nHere is Three Codes For You 😉\n1) 10KMEMBERS - 5x Money Boost for 20 minutes | expires at: <t:1798482600:s>\n2) BESTCOMMUNITY - 5x Faster Garage for 20 minutes | expires at: <t:1798482600:s>\n3) ADVENT22 - 20 Minutes of Cash | expires at: <t:1798482600:s>"
+       }
+      ]
+     }
+    },
+    {
+     "code": "AUTOMERGE",
+     "reward": "2x Garage 20 Min",
+     "s": "c0b66cbc81",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "2x Garage 20 Min",
+      "resmi": []
+     }
     }
    ],
    "titip": [
     {
-     "code": "WORLD2",
-     "reward": "3 FREE Instant Hatches and 2x Luck for 15 minutes",
-     "firstSeenAt": "2026-12-27T09:02:06.900Z",
+     "code": "22MVISITS",
+     "reward": "5X cash for 10 mins",
+     "sejak": "2026-12-27T09:20:27.727Z",
+     "endsAt": "2027-01-02T18:30:00.000Z",
      "resmi": true,
-     "date": "2026-12-27T09:02:06.900Z"
+     "date": "2026-12-27T09:20:27.727Z"
     }
    ]
   }
