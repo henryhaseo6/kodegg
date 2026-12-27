@@ -76,6 +76,12 @@ export function hadiahBerlevel(k, teks) {
  */
 const hadiahKode = (k, p) => (p.manual ? k.reward ?? null : tanpaBoostAcara(p.cuplikan, k.reward ?? null, k.code));
 
+/**
+ * Postingan rangkuman menyebut isi SEMUA kodenya sekaligus tanpa jumlah ("Advanced Recruit Vouchers, Burst Manual Boxes, …",
+ * livestream NIKKE 27 Des 2026), jadi tiap kode tercatat berhadiah sama. Itu ringkasan, bukan hadiah kode itu.
+ */
+const hadiahGabungan = (k, p) => !p.manual && !!k.reward && !/\d/.test(k.reward) && (p.kode ?? []).filter((x) => x.reward === k.reward).length > 1;
+
 /** Kode Discord per game untuk satu platform: { aktif, lama: Map(game → kode[]), mati: kode[], habis: kode[] }. */
 // `manual` = pengumuman resmi yang dimasukkan tangan (pengumuman-manual.mjs),
 // digabung dengan feed lalu diurutkan menurut waktu terbit.
@@ -173,6 +179,8 @@ export function kodeDiscord(feed, { platform, now = Date.now(), umurMaksMs = UMU
         const d = m.get(g);
         const i = d ? d.findIndex((x) => x.code.toLowerCase() === k.code.toLowerCase()) : -1;
         if (i < 0) continue;
+        // Hadiah kode itu sendiri, lengkap dengan jumlahnya, tak ditimpa ringkasan bersama.
+        if (hadiahGabungan(k, p) && /\d/.test(d[i].reward ?? "")) item.reward = d[i].reward;
         item.reward ??= d[i].reward;
         if (!k.permanen) item.endsAt ??= d[i].endsAt; // "permanent" di pengumuman baru menang
         // Kode yang sama diumumkan lagi dalam bahasa lain (Wuthering Waves 7 bahasa, menit
