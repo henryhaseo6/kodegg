@@ -1,5 +1,5 @@
 // Catatan KodeGG untuk Project Delta (Roblox, Vikings Studio). Bahan: channel project-delta-updates
-// (166 catatan patch, 0.02 pada 30 Jan 2022 sampai 0.66b pada 16 Des 2026) dan project-delta-rules di
+// (166 catatan patch, 0.02 pada 30 Jan 2022 sampai 0.66b pada 16 Des 2026; 0.66c dari feed, 27 Des) dan project-delta-rules di
 // Discord resmi Vikings Community, ditambah channel announcements (Januari 2024 sampai Desember 2026), semuanya disalin pemilik situs 19 Des 2026, serta deskripsi resmi
 // di Roblox.
 // Angka = yang TERAKHIR ditulis di patch log; developer mengakui tidak semua perubahan dicatat (0.28:
@@ -18,7 +18,7 @@ export default {
       en: "Maps, bosses, keys, ammo damage, revive rules, and the things that can get your account banned.",
     },
   },
-  diperbarui: "2026-12-19T11:06:00Z",
+  diperbarui: "2026-12-27T16:59:00Z",
   ringkas: {
     id: "Project Delta adalah game tembak-menembak dan bertahan hidup di Roblox dari Vikings Studio, dengan latar dunia sesudah bencana pembangkit nuklir. Kamu mencari loot, melawan pemain lain dan boss, lalu keluar lewat titik exit. Kodenya memberi Delta Bux, mata uang untuk skin.",
     en: "Project Delta is a survival shooter on Roblox by Vikings Studio, set after a nuclear power plant disaster. You scavenge for loot, fight other players and bosses, then leave through an exit. Its codes give Delta Bux, the currency for skins.",
@@ -56,7 +56,7 @@ export default {
         { nama: "City-13", id: "Map kota sejak Maret 2025, dijaga paling banyak 12 occupant soldiers dan 8 scavs. Jangan pakai EDF flare di sini, karena pesawatnya tidak akan datang.", en: "The city map, added in March 2025, with up to 12 occupant soldiers and 8 scavs. Don't use an EDF flare here, because the plane won't come." },
         { nama: "Metro Tunnels", id: "Map bawah tanah sejak Mei 2026, untuk bermain sendiri atau bersama party. Nyawamu cuma satu dan loot tidak terisi lagi, tapi pemain lain tidak bisa melukaimu.", en: "The underground map, added in May 2026, played alone or with your party. You only have one life and loot doesn't restock, but other players can't hurt you." },
         { nama: "Metro PVP", id: "Versi Metro untuk melawan pemain, sejak Agustus 2026. Terbuka sesudah quest Red Bunker dari Tarmo selesai.", en: "The player-versus-player Metro, added in August 2026. It unlocks after Tarmo's Red Bunker quest." },
-        { nama: "Gun Game", id: "Mode ronde cepat dengan papan peringkat sendiri, sejak Januari 2026.", en: "A quick round-based mode with its own leaderboard, added in January 2026." },
+        { nama: "Gun Game", id: "Mode ronde cepat dengan papan peringkat sendiri, sejak Januari 2026. Patch 0.66c menambah vote kick, senjata acak, dan map metro.", en: "A quick round-based mode with its own leaderboard, added in January 2026. Patch 0.66c added a vote kick, gun randomization and a metro map." },
         { nama: "Veteran servers", id: "Khusus pemain dengan waktu main 75 jam ke atas.", en: "Only for players with 75 or more hours played." },
       ],
     },
@@ -157,7 +157,7 @@ export default {
         { nama: { id: "Ranjau", en: "Landmines" }, id: "Terpasang lagi sesudah 30 menit.", en: "They come back after 30 minutes." },
         { nama: { id: "Musuh di Airfield", en: "Airfield enemies" }, id: "Muncul lagi sesudah 20 menit.", en: "They respawn after 20 minutes." },
         { nama: { id: "Harga jual", en: "Selling price" }, id: "Mengikuti durability, dan trader menolak item yang rusak berat. Nilainya terlihat di menu inspect.", en: "Based on durability, and traders refuse heavily damaged items. The value shows up in the inspect menu." },
-        { nama: { id: "Barang barter", en: "Barter items" }, id: "NPC Boss membelinya dengan harga 0,71 kali, sedangkan NPC lain 0,6 kali.", en: "The NPC called Boss buys them at 0.71x, while every other NPC pays 0.6x." },
+        { nama: { id: "Barang barter", en: "Barter items" }, id: "NPC Boss membelinya dengan harga 0,71 kali, sedangkan NPC lain 0,6 kali. Sejak patch 0.66c, Boss juga membeli equipment, key, dan keycard.", en: "The NPC called Boss buys them at 0.71x, while every other NPC pays 0.6x. Since patch 0.66c, Boss also buys equipment, keys and keycards." },
         { nama: { id: "Memberi item ke teman", en: "Giving items to friends" }, id: "Pakai trade. Sejak Agustus 2026 item tidak bisa dijatuhkan di lobby.", en: "Use a trade. Items can't be dropped in the lobby since August 2026." },
         { nama: "Vault", id: "Rubles di vault bisa langsung dipakai belanja di lobby. Patch 0.6 menambah 10 tingkat upgrade.", en: "Rubles can be spent straight from the vault in the lobby. Patch 0.6 added 10 more upgrade tiers." },
       ],

@@ -18,7 +18,7 @@ export default {
       en: "Which seeds pay off fastest, what each raft level gives you, and how to chase the legendary fish.",
     },
   },
-  diperbarui: "2026-12-24T18:17:00Z",
+  diperbarui: "2026-12-27T16:59:00Z",
   ringkas: {
     id: "Native Southerner (คนใต้เนทีฟ) adalah game Roblox buatan Thailand tentang hidup di desa laut: memancing, berkebun durian, berjualan, dan menaikkan level rakit. Setelah beta 22–27 November, gamenya resmi dibuka 29 November 2026. Developernya rajin memberi kode saat jumlah kunjungan atau pemain mencapai target baru, dan pengumuman terbarunya juga ditulis dalam bahasa Indonesia.",
     en: "Native Southerner (คนใต้เนทีฟ) is a Thai-made Roblox game about life in a sea village: fishing, growing durians, trading, and upgrading your raft. After a beta on 22–27 November, it officially opened on 29 November 2026. The developer often gives out codes when visits or player counts hit a new milestone, and recent announcements also come in English.",
@@ -146,6 +146,9 @@ export default {
     en: ["Summarised from the news and update channels on the", "official Native Southerner Discord"],
   },
   update: [
+    { waktu: "2026-12-27T14:57:40Z", kode: ["THX60M"], url: "https://discord.com/channels/1570993525959565333/1576843229330935899/1586759983251324929",
+      id: ["Kode THX60M untuk 60 juta kunjungan", "Untuk 200.000 pemain pertama, dan berlaku 14 hari kalau kuotanya belum habis. Kali ini tiket mancing otomatis 1 jamnya jadi 12, dari 10 di kode THX50M."],
+      en: ["The THX60M code for 60 million visits", "For the first 200,000 players, and valid for 14 days unless it runs out first. This time it gives 12 auto-fishing tickets of 1 hour each, up from 10 in the THX50M code."] },
     { waktu: "2026-12-24T17:49:16Z", kode: [], url: "https://discord.com/channels/1570993525959565333/1574132486311645345/1585716003680288911",
       id: ["Rebirth 6–10: jeda 5 hari untuk semua", "Syarat main 5 hari, 45 menit per hari, dihapus. Jeda Rebirth 6 sampai 10 sekarang sama, yaitu 5 hari penuh sejak rebirth terakhirmu. Syarat lainnya tetap."],
       en: ["Rebirths 6–10: a 5-day wait for all", "The rule to play on 5 days, 45 minutes each, was removed. Rebirths 6 to 10 now all have the same wait, 5 full days from your last rebirth. The other requirements stay the same."] },

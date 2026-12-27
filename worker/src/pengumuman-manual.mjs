@@ -188,9 +188,10 @@ export const PENGUMUMAN_MANUAL = [
   { game: "snipe-for-animals", platform: "roblox", waktu: "2026-12-22T00:23:37.604Z", server: "Snipe For Animals #codes", url: "https://discord.com/channels/1573670144268574863/1576250868943290388/1584728082130935869", dariTeks: true,
     teks: "FREE 2X MONEY\n`GUNDRIP` → 2x Money for 5 min!", kode: [{ code: "GUNDRIP", reward: "2x Money for 5 minutes" }] },
   // Build an AI — #announcements (ekspor pemilik situs 21 Des 2026). Tak satu pun menulis batas waktu. Untuk boost 2x
-  // developer tak menyebut lamanya, jadi hadiahnya dibiarkan kosong supaya "10 minutes" dari situs lain tetap tampil.
+  // developer tak menyebut lamanya. DESERT dan SANDSTORM dibiarkan kosong supaya hadiah dari situs lain tetap tampil. GARAGE dan
+  // OVERCLOCK ditulis di sini karena Roblox Den menulisnya "2 Cash" dan "2 Training"; "10 minutes"-nya dari situs pencatat (dua situs sama).
   { game: "build-an-ai", platform: "roblox", waktu: "2026-12-06T21:37:52Z", server: "Build an AI #announcements", url: "https://discord.com/channels/1578094177370243194/1578097667895197848/1579250551105790096", dariTeks: true,
-    teks: "New codes: 20KCCU (a free GPU Crate), GARAGE (2x cash) and OVERCLOCK (2x training)", kode: [{ code: "20KCCU", reward: "1 GPU Crate" }, { code: "GARAGE" }, { code: "OVERCLOCK" }] },
+    teks: "New codes: 20KCCU (a free GPU Crate), GARAGE (2x cash) and OVERCLOCK (2x training)", kode: [{ code: "20KCCU", reward: "1 GPU Crate" }, { code: "GARAGE", reward: "2x Cash for 10 minutes" }, { code: "OVERCLOCK", reward: "2x Training for 10 minutes" }] },
   { game: "build-an-ai", platform: "roblox", waktu: "2026-12-11T08:38:45Z", server: "Build an AI #announcements", url: "https://discord.com/channels/1578094177370243194/1578097667895197848/1580866419443241003", dariTeks: true,
     teks: "New codes: DESERT (2x cash), SANDSTORM (2x training) and 40KCCU (2 free GPU Crates)", kode: [{ code: "DESERT" }, { code: "SANDSTORM" }, { code: "40KCCU", reward: "2 GPU Crates" }] },
   { game: "build-an-ai", platform: "roblox", waktu: "2026-12-15T03:58:27Z", server: "Build an AI #announcements", url: "https://discord.com/channels/1578094177370243194/1578097667895197848/1582245431809671180", dariTeks: true,
@@ -730,8 +731,9 @@ export const PENGUMUMAN_MANUAL = [
   { game: "fish-it", platform: "roblox", waktu: "2026-09-06T00:58:44Z", server: "Fish It! #📢┃game-updates", url: "https://discord.com/channels/1298127149919637525/1316285821510221856/1545961416094392350", masihAktif: "2026-12-19T15:55:00Z", teks: "New Code!: ELEMENTAL26\nPLAY NOW: https://www.roblox.com/games/121864768012064/Fish-It" },
   { game: "fish-it", platform: "roblox", waktu: "2026-11-29T02:09:54Z", server: "Fish It! #📢┃game-updates", url: "https://discord.com/channels/1298127149919637525/1316285821510221856/1576419909817077922", masihAktif: "2026-12-19T15:55:00Z", teks: "2ND ANNIVERSARY + ANOMALY UPDATE @everyone\nHappy 2nd Birthday, Fish It!\nThank you for 2 amazing years! Redeem code 2NDBIRTHDAY for a free Birthday Halo!" },
   { game: "fish-it", platform: "roblox", waktu: "2026-12-13T02:03:22Z", server: "Fish It! #📢┃game-updates", url: "https://discord.com/channels/1298127149919637525/1316285821510221856/1581491693595660349", teks: "New Code\nRedeem CHRISTMAS26 to claim your FREE Candy Cane Halo!" },
-  // NEWYEARS27: baru bisa ditukar mulai 31 Des, jadi syaratnya ikut ditulis di hadiahnya.
-  { game: "fish-it", platform: "roblox", waktu: "2026-12-27T02:13:03.552Z", server: "Fish It! #game-updates", url: "https://discord.com/channels/1298127149919637525/1316285821510221856/1586567561041022998", teks: "Free Code: NEWYEARS27\nRedeem code NEWYEARS27 from Dec 31 for a free 2027 Firework Crown halo!", dariTeks: true, kode: [{ code: "NEWYEARS27", reward: "free 2027 Firework Crown halo (from Dec 31)" }] },
+  // NEWYEARS27: baru bisa ditukar mulai 31 Des, jadi syaratnya ikut ditulis di hadiahnya. Jamnya disamakan dengan salinan
+  // terbaru pengumuman ini di feed (27 Des 06.48 UTC), supaya entri ini yang menang.
+  { game: "fish-it", platform: "roblox", waktu: "2026-12-27T06:48:22.344Z", server: "Fish It! #game-updates", url: "https://discord.com/channels/1298127149919637525/1316285821510221856/1586567561041022998", teks: "Free Code: NEWYEARS27\nRedeem code NEWYEARS27 from Dec 31 for a free 2027 Firework Crown halo!", dariTeks: true, kode: [{ code: "NEWYEARS27", reward: "free 2027 Firework Crown halo (from Dec 31)" }] },
   // Tanpa tautan pesan: copasan pemilik situs 19 Des 2026. Keduanya dilihat masih aktif di browser hari itu.
   // Kode lamanya yang sudah mati: riwayat-fish-it.mjs.
   { game: "fish-it", platform: "roblox", waktu: "2026-08-17T01:50:00Z", server: "Fish It! #🔥┃announcements", url: null, masihAktif: "2026-12-19T15:55:00Z", teks: "To help celebrate, we are running MEGA Luck for the next 4 hours and you can redeem the following code for a special lantern\n\nCode: `MERDEKA`", dariTeks: true, kode: [{ code: "MERDEKA", reward: "Kerupuk Lantern" }] },
@@ -824,15 +826,19 @@ export const PENGUMUMAN_MANUAL = [
     teks: "โค้ด: SORRY แทนคำขอโทษ\nได้รับ\nตั๋วกระสุนฟรี 3 ใบ\nบัตรประกันตัว 10 ใบ\nมี 10,000 สิทธิ์\nใช้ได้คนละ 1 ครั้ง · หมดเขต 18 ธ.ค. ตี 5",
     kode: [{ code: "SORRY", reward: "3 free ammo tickets, 10 bail cards" }] },
   ...[
+    // Bot melewatkan masa berlaku 14 harinya. Jamnya sama dengan pesan di feed, supaya entri ini yang menang.
+    { waktu: "2026-12-27T14:57:40.582Z", id: "1586759983251324929", dariTeks: true,
+      teks: "🎉 Thanks for 60 MILLION visits! `THX60M` • First 200,000 players!\n🎁 2 meal coupons, 2 drink coupons, 2 Sea ×2 cards, 2 Land ×2 cards and 12 auto-fishing tickets (1h each), 1-day party speaker and Angkot rentals, 10 bail cards.\n⏳ Redeem in-game • 14 days • Once per account",
+      kode: [{ code: "THX60M", reward: "2 meal coupons, 2 drink coupons, 2 Sea ×2 cards, 2 Land ×2 cards and 12 auto-fishing tickets (1h each), 1-day party speaker and Angkot rentals, 10 bail cards", endsAt: "2027-01-10T14:57:40.582Z", batas: 200000 }] },
     // Ekspor channel pemilik situs 20 Des 2026; bot sudah menangkap kodenya, hadiahnya dari bagian EN.
     { waktu: "2026-12-20T16:02:36Z", id: "1584239610941153432", dariTeks: true,
       teks: "EN Happy Birthday, FishDude! Redeem HBDFISH in-game for a 3h auto-fishing ticket, 2-day Angkot rental, 1-day Family Trike rental and 10 bail cards. First 100,000 players, once each. Ends 3 Jan 2027 at 22:48 ICT. Auto-fishing time continues offline.",
-      kode: [{ code: "HBDFISH", reward: "3h auto-fishing ticket, 2-day Angkot rental, 1-day Family Trike rental and 10 bail cards", endsAt: "2027-01-03T15:48:00Z" }] },
+      kode: [{ code: "HBDFISH", reward: "3h auto-fishing ticket, 2-day Angkot rental, 1-day Family Trike rental and 10 bail cards", endsAt: "2027-01-03T15:48:00Z", batas: 100000 }] },
     { waktu: "2026-12-20T14:04:00Z", id: "1584210004758499462", dariTeks: true,
       teks: "EN Celebrating 80K & 40M! THX80K: 8 auto-fishing tickets (2h each), 1-day party speaker rental, 10 bail cards. THX40M: 6 auto-fishing tickets (1h each), 1-day Lv.2 boat rental, 5 Golden Sator packs, 5 bail cards. Both codes also give 1 rice coupon, 1 water coupon, 2 Land ×2 and 2 Sea ×2 cards (1h each). 100,000 uses per code, once per player. Expires 3 Jan 2027 (Thai time).",
       kode: [
-        { code: "THX80K", reward: "8 auto-fishing tickets (2h each), 1-day party speaker rental, 10 bail cards, 1 rice coupon, 1 water coupon, 2 Land ×2 and 2 Sea ×2 cards (1h each)", endsAt: "2027-01-03T16:59:59Z" },
-        { code: "THX40M", reward: "6 auto-fishing tickets (1h each), 1-day Lv.2 boat rental, 5 Golden Sator packs, 5 bail cards, 1 rice coupon, 1 water coupon, 2 Land ×2 and 2 Sea ×2 cards (1h each)", endsAt: "2027-01-03T16:59:59Z" },
+        { code: "THX80K", reward: "8 auto-fishing tickets (2h each), 1-day party speaker rental, 10 bail cards, 1 rice coupon, 1 water coupon, 2 Land ×2 and 2 Sea ×2 cards (1h each)", endsAt: "2027-01-03T16:59:59Z", batas: 100000 },
+        { code: "THX40M", reward: "6 auto-fishing tickets (1h each), 1-day Lv.2 boat rental, 5 Golden Sator packs, 5 bail cards, 1 rice coupon, 1 water coupon, 2 Land ×2 and 2 Sea ×2 cards (1h each)", endsAt: "2027-01-03T16:59:59Z", batas: 100000 },
       ] },
     // Screenshot & tautan pemilik situs 18 Des 2026.
     { waktu: "2026-12-18T09:20:02Z", id: "1583413525252939827", dariTeks: true,
@@ -1448,6 +1454,8 @@ export const PENGUMUMAN_MANUAL = [
     { game: "ocean-life", nama: "Ocean Life", waktu: "2026-12-19T14:04:18Z", teks: "Redeem code RELEASE for 350 coins!", kode: [{ code: "RELEASE", reward: "350 coins" }] },
     // Satuannya ditulis sekali untuk dua kode, jadi bacaan bot untuk 2KLIKES cuma "1,000".
     { game: "ragdoll-craft-sandbox", nama: "Ragdoll Craft Sandbox", waktu: "2026-12-13T03:06:35Z", teks: "Use code 2.5KLIKES for 1,250 free coins and 2KLIKES for 1,000!", kode: [{ code: "2KLIKES", reward: "1,000 free coins" }] },
+    // Dicocokkan dengan teks utuh deskripsinya 27 Des 2026. Situs pencatat menulis "2 Coins for (30 Minutes)".
+    { game: "toilet-masters-tower-defense", nama: "Toilet Masters Tower Defense", waktu: "2026-12-26T12:02:00.856Z", teks: "Code UPDATE10 in the Shop: 150 Coins and x2 Coins for 30 minutes!", kode: [{ code: "UPDATE10", reward: "150 Coins and x2 Coins for 30 minutes" }] },
     // Jam dan zona waktunya tak disebut: dianggap sampai akhir 26 Des UTC. Hadiah rincinya dari situs pencatat.
     { game: "block-tower", nama: "Block Tower", waktu: "2026-12-25T19:42:55Z", berlaku: "2026-12-26T23:59:59Z", teks: "Use code MERRYCHRISTMAS for an exclusive skin and coins.\nValid until the 26th.", kode: [{ code: "MERRYCHRISTMAS", reward: "Gingerbread Skin and 500 Coins" }] },
   ].map(({ nama, ...e }) => ({ platform: "roblox", server: `${nama} (deskripsi game di Roblox)`, dariTeks: true, ...e })),
