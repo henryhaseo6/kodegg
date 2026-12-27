@@ -3355,6 +3355,60 @@
   },
   {
     "platform": "ROBLOX",
+    "id": "rogue-demon",
+    "name": "Rogue Demon",
+    "displayName": "Rogue Demon [STONE & CRYO]",
+    "slug": "rogue-demon",
+    "players": 1248,
+    "redeemNote": null,
+    "alias": null,
+    "rank": 1248,
+    "newCodes": [
+      {
+        "code": "TWENTY27",
+        "reward": "",
+        "firstSeenAt": "2026-12-27T22:01:59.619Z",
+        "resmi": true,
+        "date": "2026-12-27T22:01:59.619Z"
+      }
+    ],
+    "activeCount": 2,
+    "fetchedAt": "2026-12-27T22:01:59.619Z",
+    "kodeResmi": [
+      "TWENTY27",
+      "350KLIKES"
+    ],
+    "allCodes": [
+      "350KLIKES",
+      "TWENTY27"
+    ],
+    "displayCodes": [
+      {
+        "code": "TWENTY27",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "350KLIKES",
+        "reward": "213 Rogue Coins",
+        "isNew": false
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "TWENTY27",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "350KLIKES",
+        "reward": "213 Rogue Coins",
+        "isNew": false
+      }
+    ]
+  },
+  {
+    "platform": "ROBLOX",
     "id": "ninja-time",
     "name": "Ninja Time",
     "displayName": "[Christmas🎄] Ninja Time",
