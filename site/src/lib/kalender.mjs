@@ -53,7 +53,7 @@ const CUMA_UPDATE = /\b(?:up|upd|updates?|patch|release[ds]?|out now|new|rework|
 export const eventBerbatas = (judul) => BERBATAS.test(judul ?? "") && !CUMA_UPDATE.test(judul ?? "");
 
 const HARI = 86400e3, SEGERA_HARI = 4, SEGERA_HARI_MOBILE = 7, SEGERA_ROBLOX = 7;
-const tanpaEmojiRusak = (s) => (s ?? "").replace(/\uFFFD/g, "").replace(/\s+/g, " ").trim(); // separuh emoji dari judul HoYoLAB
+const tanpaEmojiRusak = (s) => (s ?? "").toWellFormed().replace(/\uFFFD/g, "").replace(/\s+/g, " ").trim(); // separuh emoji (surrogate tunggal) dari judul HoYoLAB baru menjadi U+FFFD saat halamannya ditulis
 
 /**
  * Selang-seling Roblox (game teramai dulu) dan mobile (paling cepat selesai dulu), satu event per game. Murni.
