@@ -1,37 +1,10 @@
 {
-  "updatedAt": "2026-12-27T19:08:43.252Z",
+  "updatedAt": "2026-12-27T20:01:50.042Z",
   "counts": {
-    "active": 58,
+    "active": 57,
     "archived": 200
   },
   "events": [
-    {
-      "game": "gi",
-      "gameName": "Genshin Impact",
-      "type": "event",
-      "typeName": "Event",
-      "title": {
-        "en": "\"A Study in Divergence\" Event: Difference Check Challenge",
-        "id": "Event \"Pencarian Kebenaran Unik\": Tantangan Mencari Perbedaan"
-      },
-      "subtitle": {
-        "en": "A Study in Divergence",
-        "id": "Pencarian Kebenaran Unik"
-      },
-      "desc": {
-        "en": "〓Event Rewards〓 〓Event Duration〓 2026/12/18 10:00 – 2026/12/28 03:59 〓Eligibility〓 Adventure Rank 20 or above And complete Archon Quest Prologue: Act III \"Song of the Dragon and Freedom\" ※ Complete the Archon Quest Chapter VII: Act VIII \"The World She Loves\" and the World Quest \"The Long-Failed 'Graph Adversarial Technology'\" first to get the best experience from this event. 〓Event Details〓 ● During the event, Travelers will put their observation skills to the test using a specially designed Kamera. Rotate the view and zoom in or out to examine both the 3D Intended and Divergent Scenes from different angles and spot the differences between them. ● Find all 7 differences in each stage to complete the challenge and claim the corresponding rewards. ● There are a total of 5 stages and a new stage will be unlocked each day for the first 5 days of the event.",
-        "id": "〓 Hadiah Event 〓 〓 Waktu Event 〓 2026/12/18 10:00 - 2026/12/28 03:59 〓 Syarat Partisipasi 〓 Rank Adventure Lv. 20 ke atas Dan telah menyelesaikan Quest Archon Prolog: Bag. III \"Lagu Naga dan Kebebasan\" ※ Pengalaman bermain akan lebih baik setelah menyelesaikan Quest Archon Chapter VII: Bag. VIII \"Dunia yang Ia Cintai\" dan Quest Dunia \"Pengenalan Gambar Anti-Kriminal yang Sudah Gagal Sedari Dulu\". 〓 Penjelasan Event 〓 ● Dalam event ini, Traveler perlu menggunakan Kamera khusus untuk melihat gambar stereoskopik, dengan memutar dan memperbesar tampilan sembari mengamati Adegan A dan Adegan B secara bersamaan, untuk menemukan titik-titik perbedaan di antara keduanya. ● Temukan 7 perbedaan dalam setiap stage untuk menyelesaikan tantangannya dan mendapatkan hadiah yang sesuai. ● Dalam 5 hari pertama setelah event dimulai, satu stage baru akan terbuka setiap harinya dengan total 5 stage."
-      },
-      "image": "https://sdk.hoyoverse.com/upload/ann/2026/12/03/0f02ca5312abd38f05d2d0142f6dcaad_8772580555059843944_transformed.jpg",
-      "startsAt": "2026-12-18T02:00:00.000Z",
-      "endsAt": "2026-12-27T19:59:59.000Z",
-      "postedAt": "2026-12-16T04:00:00.000Z",
-      "characters": [],
-      "weapons": [],
-      "rewards": [],
-      "source": "HoYoLAB",
-      "url": "https://www.hoyolab.com/article/47811355"
-    },
     {
       "game": "tot",
       "gameName": "Tears of Themis",
@@ -333,30 +306,6 @@
       "url": "https://www.hoyolab.com/article/47788146"
     },
     {
-      "game": "gi",
-      "gameName": "Genshin Impact",
-      "type": "event",
-      "typeName": null,
-      "title": {
-        "en": "Version 7.3 Share HoYoverse Top-Up Center Event: Win Primogems, Phase 1",
-        "id": "Event Berbagi Top-Up Center HoYoverse Versi 7.3 untuk Memenangkan Primogem — Tahap 1"
-      },
-      "subtitle": "",
-      "desc": {
-        "en": "Olah! Hello, Traveler~ The official HoYoverse Top-Up Center for Genshin Impact is now live in Version 7.3! Make a top-up at the Top-Up Center and you'll receive Primogems ×300 if this is your first purchase since the release of Version \"Lun",
-        "id": "Olah! Apa kabar, Traveler? Top-Up Center resmi HoYoverse untuk Genshin Impact Versi 7.3 telah hadir! Kunjungi Top-Up Center dan dapatkan Primogem ×300 untuk top-up pertamamu sejak Versi \"Candra VI\" dirilis! Kamu juga bisa menikmati"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/15/309c7e8c3cb8b2827012ad45a3dccdd3_3796222597680130316.jpg",
-      "startsAt": "2026-12-16T02:00:00.000Z",
-      "endsAt": "2027-01-04T15:59:59.000Z",
-      "postedAt": "2026-12-16T02:00:11.000Z",
-      "characters": [],
-      "weapons": [],
-      "rewards": [],
-      "source": "HoYoLAB",
-      "url": "https://www.hoyolab.com/article/47808675"
-    },
-    {
       "game": "zzz",
       "gameName": "Zenless Zone Zero",
       "type": "event",
@@ -379,6 +328,30 @@
       "rewards": [],
       "source": "HoYoLAB",
       "url": "https://www.hoyolab.com/article/47628511"
+    },
+    {
+      "game": "gi",
+      "gameName": "Genshin Impact",
+      "type": "event",
+      "typeName": null,
+      "title": {
+        "en": "Version 7.3 Share HoYoverse Top-Up Center Event: Win Primogems, Phase 1",
+        "id": "Event Berbagi Top-Up Center HoYoverse Versi 7.3 untuk Memenangkan Primogem — Tahap 1"
+      },
+      "subtitle": "",
+      "desc": {
+        "en": "Olah! Hello, Traveler~ The official HoYoverse Top-Up Center for Genshin Impact is now live in Version 7.3! Make a top-up at the Top-Up Center and you'll receive Primogems ×300 if this is your first purchase since the release of Version \"Lun",
+        "id": "Olah! Apa kabar, Traveler? Top-Up Center resmi HoYoverse untuk Genshin Impact Versi 7.3 telah hadir! Kunjungi Top-Up Center dan dapatkan Primogem ×300 untuk top-up pertamamu sejak Versi \"Candra VI\" dirilis! Kamu juga bisa menikmati"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/15/309c7e8c3cb8b2827012ad45a3dccdd3_3796222597680130316.jpg",
+      "startsAt": "2026-12-16T02:00:00.000Z",
+      "endsAt": "2027-01-04T15:59:59.000Z",
+      "postedAt": "2026-12-16T02:00:11.000Z",
+      "characters": [],
+      "weapons": [],
+      "rewards": [],
+      "source": "HoYoLAB",
+      "url": "https://www.hoyolab.com/article/47808675"
     },
     {
       "game": "gi",
@@ -1513,6 +1486,31 @@
     }
   ],
   "archive": [
+    {
+      "game": "gi",
+      "gameName": "Genshin Impact",
+      "type": "event",
+      "typeName": null,
+      "title": {
+        "en": "\"A Study in Divergence\" Event: Difference Check Challenge",
+        "id": "Event \"Pencarian Kebenaran Unik\": Tantangan Mencari Perbedaan"
+      },
+      "subtitle": "",
+      "desc": {
+        "en": "〓Event Rewards〓 〓Event Duration〓 2026/12/18 10:00 – 2026/12/28 03:59 〓Eligibility〓 Adventure Rank 20 or above And complete Archon Quest Prologue: Act III \"Song of the Dragon and Freedom\" ※ Complete the Archon Quest Chapter VII: Act VIII \"Th",
+        "id": "〓 Hadiah Event 〓 〓 Waktu Event 〓 2026/12/18 10:00 - 2026/12/28 03:59 〓 Syarat Partisipasi 〓 Rank Adventure Lv. 20 ke atas Dan telah menyelesaikan Quest Archon Prolog: Bag. III \"Lagu Naga dan Kebebasan\" ※ Pengalaman bermain akan lebih baik s"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/14/0f02ca5312abd38f05d2d0142f6dcaad_7090549445982878846.jpg",
+      "startsAt": "2026-12-18T02:00:00.000Z",
+      "endsAt": "2026-12-27T19:59:00.000Z",
+      "postedAt": "2026-12-16T04:00:07.000Z",
+      "characters": [],
+      "weapons": [],
+      "rewards": [],
+      "source": "HoYoLAB",
+      "url": "https://www.hoyolab.com/article/47811355",
+      "archivedAt": "2026-12-27T20:01:50.042Z"
+    },
     {
       "game": "gi",
       "gameName": "Genshin Impact",
@@ -6711,31 +6709,6 @@
       "rewards": [],
       "source": "HoYoLAB",
       "url": "https://www.hoyolab.com/article/46076842",
-      "archivedAt": "2026-08-02T16:02:56.507Z"
-    },
-    {
-      "game": "zzz",
-      "gameName": "Zenless Zone Zero",
-      "type": "event",
-      "typeName": null,
-      "title": {
-        "en": "HoYo FEST Social Media Check-in Event",
-        "id": "Event Absen Media Sosial di HoYo FEST"
-      },
-      "subtitle": "",
-      "desc": {
-        "en": "We're finally here at the HoYo FEST event site! Come check in and share all the amazing moments that you've captured, Proxies! You can even win special rewards! ▼ Event Duration Participation Period: 2026/07/30 – 2026/08/02 23:59 (UTC+8) ▼ ",
-        "id": "Akhirnya sampai juga di lokasi acara HoYo FEST! Yuk, absen dan bagikan momen seru Proxy sekalian di sini! Ada kesempatan untuk memenangkan hadiah khusus juga, loh~ ▼ Waktu Event Waktu Partisipasi: 30 Juli 2026 - 2 Agustus 2026 23.59 (UTC+8)"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/07/29/579a1d8667b8131df26694d258fce08d_6755716515555848906.jpg",
-      "startsAt": "2026-07-30T10:00:00.000Z",
-      "endsAt": "2026-08-02T15:59:59.000Z",
-      "postedAt": "2026-07-30T10:00:04.000Z",
-      "characters": [],
-      "weapons": [],
-      "rewards": [],
-      "source": "HoYoLAB",
-      "url": "https://www.hoyolab.com/article/46059455",
       "archivedAt": "2026-08-02T16:02:56.507Z"
     }
   ]

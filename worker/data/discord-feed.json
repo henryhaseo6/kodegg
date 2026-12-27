@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T19:08:20.975Z",
+ "updatedAt": "2026-12-27T20:01:28.214Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -32,7 +32,7 @@
   "1583710403215630387": "1586705142177210583",
   "1583839939781599292": "1586636845876256868",
   "1584088213268594859": "1586766450658378032",
-  "1584114733475438642": "1586821246333616149",
+  "1584114733475438642": "1586836391810048222",
   "1584467313623699549": "1586294402022641778",
   "1584487925129805874": "1586596512367120387",
   "1584636479571886150": "1586813274505093262",
@@ -42,51 +42,6 @@
   "1586003492919709857": "1586626966075867340"
  },
  "pesan": [
-  {
-   "id": "1584969027279917067",
-   "waktu": "2026-12-22T16:21:03.404000+00:00",
-   "game": "afka",
-   "platform": "mobile",
-   "server": "AFK Arena",
-   "url": "https://discord.com/channels/441477431501783060/442959257466568715/1584963589389688846",
-   "channelAsal": "AFK Arena #gift-code",
-   "kode": [
-    {
-     "code": "goafkxdanmachi",
-     "reward": null,
-     "endsAt": null
-    },
-    {
-     "code": "afkxdanmachigo",
-     "reward": null,
-     "endsAt": null,
-     "game": "afkac"
-    }
-   ],
-   "gambar": 1,
-   "kanal": "1583047144301006979",
-   "kandidat": [],
-   "cuplikan": "## [AFK Arena × Is It Wrong to Try to Pick Up Girls in a Dungeon? V] is finally here! 🔥 Here's a gift code to celebrate together: Classic: goafkxdanmachi Companions：afkxdanmachigo",
-   "ai": true,
-   "gambarSejak": "2026-12-22T16:22:30.361Z",
-   "ocr": {
-    "selesai": true,
-    "versi": 2,
-    "waktu": "2026-12-22T16:41:59.772Z",
-    "gambar": 1,
-    "jejak": [
-     "JALOK",
-     "ARENA",
-     "16 1 Wrong to Tr l Pick Up",
-     "Girls ina Dungeon?&",
-     "Cressover Begins December 16 €",
-     "Is It Wreng te Seek",
-     "Adventure in Esperia?",
-     "©Lilith Games",
-     "©Fujino Omori-SB Creative Corp/Danmachi6 Project"
-    ]
-   }
-  },
   {
    "id": "1584969689489215633",
    "waktu": "2026-12-22T16:23:41.287000+00:00",
@@ -16740,6 +16695,21 @@
     }
    ],
    "cuplikan": "🔑 ACTIVE CODES **`ODINBROTHERS`** — $5,000 Cash • 2 Lucky Spins • 10 Class Spins • 1 Daily Spin *ends <t:1798916400:R>* **`UPDATE6-15MIN`** — $5,000 Cash • 3 Lucky Spins • 15 Class Spins • 2 Daily Spins *stay 15 min in one server, ends <t:1798916400:R>* **`14KLIKES`** — 3 Lucky ",
+   "ai": true
+  },
+  {
+   "id": "1586836391810048222",
+   "waktu": "2026-12-27T19:49:24.124Z",
+   "game": "steal-an-anime-pack",
+   "platform": "roblox",
+   "server": "Steal an Anime Pack",
+   "url": "https://discord.com/channels/1563463451089571970/1563855255832367184/1586833398427689122",
+   "channelAsal": null,
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "Hey guys! 👋 # Restock is <t:1798401600:R>! ⏰ *Please note that this is NOT an Above All restock. We're restocking the LIMITED Coaches and Mounts that you guys didn't have enough time to buy when the servers restarted!",
    "ai": true
   }
  ]

@@ -7114,3 +7114,54 @@ Catatan AI: Hadiah kode PULAUSULTAN tidak disebut di deskripsi.
 
 **Tanpa kode & tanpa catatan (2):** Deep Clean ASMR (berubah +0/−1 baris) · Moodeng Fruit (game baru dipantau / potret pertama)
 
+## 2026-12-27 20:06 UTC — API (claude-haiku-5-5)
+Dibaca 3 deskripsi · 5 kode · 3 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **2027** · Drop An Egg To The Core — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **DIGDEEP** · Drop An Egg To The Core — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **HAPPY2027** · Roll a Fisherman — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### Drop An Egg To The Core · 2446 pemain · [deskripsi](https://www.roblox.com/games/126736795799098/)
+Versi 2026-12-27 20:02 UTC · berubah +2/−3 baris
+  + `・2027`
+  + `・DIGDEEP`
+  − `・core`
+  − `・release`
+  − `・XMAS25`
+Kode:
+- **100LIKES** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **1000LIKES** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- BARU · **2027** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **DIGDEEP** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+Catatan AI: Daftar ACTIVE CODES diambil sebagai kode. Hadiah tidak disebut per kode, sehingga dikosongkan. Target like (next code at 10000 likes) dan ajakan join group tidak diambil.
+
+### Noob Experiment: Warzone · 495 pemain · [deskripsi](https://www.roblox.com/games/102935804413553/)
+Versi 2026-12-27 20:02 UTC · berubah +1/−1 baris
+  + `- Big Update: Xmas + Siege (12/23)`
+  − `- Mini Update: Spooky Mode (10/30)`
+Kode: tidak ada
+Catatan AI: Tidak ada kode yang diumumkan. Tautan grup dan ajakan like tidak diambil.
+
+### Roll a Fisherman · 102 pemain · [deskripsi](https://www.roblox.com/games/90920025162454/)
+Versi 2026-12-27 20:02 UTC · berubah +9/−8 baris
+  + `🎆 NEW YEAR’S FIREWORKS UPDATE!`
+  + `🎇 Launch fireworks and instantly collect 2 minutes of fish!`
+  + `🌙 Get the LIMITED Midnight mutation (10x) from your first 3 launches each day!`
+  + `⏳ Launch 15 Fireworks to unlock Father Time!`
+  + `🕛 Hourly fireworks shows and worldwide New Year’s Eve countdowns!`
+  + `🛥️ NEW Wreath Dock and Candy Cane Cruiser!`
+  + `🎄 Claim ALL missed Advent Calendar presents for FREE!`
+  + `🍬 Double Candy Canes on January 2 and 3!`
+  + `🎁 Use code HAPPY2027 for 3 Fireworks + 3 Spins!`
+  − `🎄 WINTER FESTIVAL UPDATE • DEC 20 – JAN 3`
+  − `🚂 Take the North Pole Express from Main Island to Santa’s Workshop! No rebirths needed.`
+  − `🎅 Only 10 Golden Santas will be sold across all servers!`
+  − `🍬 Hunt for presents, complete Santa’s Requests and swap spare Festive Fish for Candy Canes.`
+  − `🐟 Catch 7 Festive Fish now and 6 more on Dec 25, including the Snowglobe Turtle!`
+  − `💂 Catch 12 different Festive Fish to unlock the Nutcracker. Place him on your dock to fill the bell 25% faster!`
+  − `🌌 Watch for Northern Lights and Candy Cane Rush!`
+  − `🎁 Use code MERRY for 500 Candy Canes + 3 spins!`
+Kode:
+- BARU · **HAPPY2027** — hadiah: 3 Fireworks + 3 Spins — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
