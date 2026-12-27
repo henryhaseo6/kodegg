@@ -320,6 +320,47 @@
   },
   {
     "platform": "ROBLOX",
+    "id": "slap-volleyball",
+    "name": "Slap Volleyball",
+    "displayName": "[UPD🎅] Slap Volleyball!",
+    "slug": "slap-volleyball",
+    "players": 17128,
+    "redeemNote": null,
+    "alias": null,
+    "rank": 17128,
+    "newCodes": [
+      {
+        "code": "NEWYEAR",
+        "reward": "",
+        "denSejak": "2026-12-27T04:52:43.424Z",
+        "firstSeenAt": "2026-12-27T04:53:19.586Z",
+        "lemah": true,
+        "date": "2026-12-27T04:52:43.424Z"
+      }
+    ],
+    "activeCount": 1,
+    "fetchedAt": "2026-12-27T05:02:10.798Z",
+    "kodeResmi": [],
+    "allCodes": [
+      "NEWYEAR"
+    ],
+    "displayCodes": [
+      {
+        "code": "NEWYEAR",
+        "reward": "",
+        "isNew": true
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "NEWYEAR",
+        "reward": "",
+        "isNew": true
+      }
+    ]
+  },
+  {
+    "platform": "ROBLOX",
     "id": "kizuna",
     "name": "Kizuna",
     "displayName": "[CLASS OF '26!] KIZUNA 絆",
@@ -360,6 +401,48 @@
         "reward": "120 Rerolls",
         "isNew": true,
         "endsAt": "2027-01-02T21:59:59Z"
+      }
+    ]
+  },
+  {
+    "platform": "ROBLOX",
+    "id": "mechanic-legends-wffi",
+    "name": "Mechanic Legends",
+    "displayName": "[🎁] 🔧 Mechanic Legends",
+    "slug": "mechanic-legends-wffi",
+    "players": 2848,
+    "redeemNote": null,
+    "alias": null,
+    "rank": 2848,
+    "newCodes": [
+      {
+        "code": "XMAS50K",
+        "reward": "$50,000 cash",
+        "sejak": "2026-12-27T04:11:24.001Z",
+        "resmi": true,
+        "date": "2026-12-27T04:11:24.001Z"
+      }
+    ],
+    "activeCount": 1,
+    "fetchedAt": "2026-12-27T05:02:10.798Z",
+    "kodeResmi": [
+      "XMAS50K"
+    ],
+    "allCodes": [
+      "XMAS50K"
+    ],
+    "displayCodes": [
+      {
+        "code": "XMAS50K",
+        "reward": "$50,000 cash",
+        "isNew": true
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "XMAS50K",
+        "reward": "$50,000 cash",
+        "isNew": true
       }
     ]
   },
