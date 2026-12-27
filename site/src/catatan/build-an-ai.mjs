@@ -36,7 +36,7 @@ export default {
       "From your first PC to the Desert Hall, how to get an A grade, build the rocket and set up your Space Data Center.",
     ),
   },
-  diperbarui: "2026-12-27T04:20:00Z",
+  diperbarui: "2026-12-27T04:55:00Z",
   ringkas: t(
     "Build an AI adalah tycoon di Roblox tentang merakit komputer di garasi, melatih AI, lalu membesarkannya sampai jadi data center. Gamenya dibuat 14 November 2026 dan sudah dikunjungi 51 juta kali. Kodenya memberi GPU Crate, boost Cash atau training, dan patung avatarmu sendiri.",
     "Build an AI is a Roblox tycoon where you put together a computer in your garage, train an AI, then grow it into a data center. The game was created on 14 November 2026 and has passed 51 million visits. Its codes give GPU Crates, Cash or training boosts, and a statue of your own avatar.",
@@ -122,7 +122,7 @@ export default {
       ringkas: t("Cara mendapat grade A, arti \"demand full\", pendapatan tiap tahap, contract, offline, dan main bareng teman.", "How to get an A grade, what \"demand full\" means, income at each stage, contracts, offline and co-op."),
       utama: { posisi: 0, ...t("Training Study Buddy menjelang selesai", "Study Buddy close to the end of training") },
       fakta: [
-        [t("AI model", "AI models"), t("10, dari Chatterbox sampai Starmind", "10, from Chatterbox to Starmind")],
+        [t("AI model", "AI models"), t("11, dari Chatterbox sampai Galaxy Brain", "11, from Chatterbox to Galaxy Brain")],
         [t("Grade A", "Grade A"), t("Ditentukan di 2 menit terakhir", "Decided in the last 2 minutes")],
         [t("Offline", "Offline"), t("5%, paling lama 8 jam", "5%, for 8 hours at most")],
         [t("Contract", "Contracts"), t("2 sekaligus", "2 at a time")],

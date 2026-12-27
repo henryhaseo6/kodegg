@@ -123,6 +123,12 @@ const UKURAN = {
   "loft-fan-pile": [520, 490],
   "small-warehouse-full-power": [321, 308],
   "gen7-demand": [721, 139],
+  "starmind-result": [640, 678],
+  "corbel-z8": [875, 350],
+  "station-full": [363, 284],
+  "pad-repair": [800, 682],
+  "station-store": [1000, 536],
+  "galaxy-brain-run": [740, 85],
 };
 
 export const t = (id, en) => ({ id, en });
