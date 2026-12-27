@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T00:11:32.134Z",
+ "updatedAt": "2026-12-27T01:07:27.285Z",
  "v": 1,
  "jadwal": {
   "1-anime-speed": [
@@ -84,6 +84,14 @@
     "judul": null,
     "mulai": "2026-12-27T19:00:25.572Z",
     "akhir": "2027-01-02T20:42:25.572Z"
+   }
+  ],
+  "1-power-fruit-evolution": [
+   {
+    "id": "6108782719186108976",
+    "judul": "AA + Awakenings",
+    "mulai": "2026-12-27T14:30:14.105Z",
+    "akhir": "2026-12-27T15:30:14.105Z"
    }
   ],
   "1-power-per-click": [
@@ -360,14 +368,6 @@
     "judul": "NEW YEARS DROP",
     "mulai": "2027-01-01T05:00:09.204Z",
     "akhir": "2027-01-08T05:00:09.204Z"
-   }
-  ],
-  "basketball-legends": [
-   {
-    "id": "992473062930776731",
-    "judul": "Winter Admin Abuse",
-    "mulai": "2026-12-27T01:00:04.338Z",
-    "akhir": "2026-12-27T01:35:04.338Z"
    }
   ],
   "be-a-lucky-block": [
@@ -974,8 +974,8 @@
    {
     "id": "2511426816068158032",
     "judul": "Reverse + Nuke Release",
-    "mulai": "2026-12-28T17:00:06.243Z",
-    "akhir": "2027-01-04T17:00:06.243Z"
+    "mulai": "2026-12-29T17:00:06.243Z",
+    "akhir": "2027-01-05T17:00:06.243Z"
    }
   ],
   "escape-huss-valley": [
@@ -1356,14 +1356,6 @@
     "akhir": "2027-01-15T17:00:42.785Z"
    }
   ],
-  "mechanic-legends-wffi": [
-   {
-    "id": "3305416752864821882",
-    "judul": "Event Auction",
-    "mulai": "2026-12-27T01:00:53.923Z",
-    "akhir": "2027-01-01T04:00:53.923Z"
-   }
-  ],
   "midnight-chasers-highway-racing": [
    {
     "id": "9105275644914303760",
@@ -1378,6 +1370,14 @@
     "judul": "PROJECT A UPDATE!",
     "mulai": "2026-12-30T16:00:50.347Z",
     "akhir": "2027-01-01T16:00:50.347Z"
+   }
+  ],
+  "mine-a-planet": [
+   {
+    "id": "2093508556478349886",
+    "judul": "Admin Weekend",
+    "mulai": "2027-01-02T17:00:00.000Z",
+    "akhir": "2027-01-03T17:00:00.000Z"
    }
   ],
   "mini-war": [
@@ -2110,7 +2110,7 @@
    {
     "id": "5632744539545535133",
     "judul": "CAPRI and D...",
-    "mulai": "2026-12-27T01:00:26.244Z",
+    "mulai": "2026-12-27T01:30:26.244Z",
     "akhir": "2026-12-31T23:00:26.244Z"
    }
   ],
@@ -2311,7 +2311,7 @@
   "wild-horse-islands": [
    {
     "id": "242088277040038555",
-    "judul": "Magical Forest Part 2",
+    "judul": "Magical Forest Pt. 2",
     "mulai": "2027-01-08T18:00:24.501Z",
     "akhir": "2027-01-29T18:00:24.501Z"
    }
@@ -2956,6 +2956,14 @@
     "judul": "Season 1 Winter '26",
     "mulai": "2026-11-28T19:00:14.597Z",
     "akhir": "2027-01-17T00:00:14.597Z"
+   }
+  ],
+  "basketball-legends": [
+   {
+    "id": "992473062930776731",
+    "judul": "Winter Admin Abuse",
+    "mulai": "2026-12-27T01:00:04.338Z",
+    "akhir": "2026-12-27T01:35:04.338Z"
    }
   ],
   "basketballzero": [
@@ -5190,6 +5198,12 @@
     "judul": "CHRISTMAS EVENT",
     "mulai": "2026-12-20T20:00:14.938Z",
     "akhir": "2026-12-31T17:00:14.938Z"
+   },
+   {
+    "id": "3305416752864821882",
+    "judul": "Event Auction",
+    "mulai": "2026-12-27T01:00:53.923Z",
+    "akhir": "2027-01-01T04:00:53.923Z"
    }
   ],
   "mechs-vs-kaijus-ragdoll": [
@@ -5327,8 +5341,8 @@
   "mugen": [
    {
     "id": "7872045379773137532",
-    "judul": "NEW MYTHIC STYLE + XMAS",
-    "mulai": "2026-12-26T20:00:24.976Z",
+    "judul": "NEW BOSS + XMAS",
+    "mulai": "2026-12-26T21:45:24.976Z",
     "akhir": "2026-12-31T21:10:24.976Z"
    }
   ],
@@ -5698,14 +5712,6 @@
     "judul": "PSX CLASSIC!",
     "mulai": "2026-12-26T17:00:00.000Z",
     "akhir": "2027-01-08T17:00:00.000Z"
-   }
-  ],
-  "phonk-clicker": [
-   {
-    "id": "4295086221081838347",
-    "judul": "New Update!",
-    "mulai": "2026-12-26T22:00:43.394Z",
-    "akhir": "2026-12-27T01:00:43.394Z"
    }
   ],
   "phonk-slap": [
