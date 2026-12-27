@@ -189,7 +189,7 @@ export const PENGUMUMAN_MANUAL = [
     teks: "FREE 2X MONEY\n`GUNDRIP` → 2x Money for 5 min!", kode: [{ code: "GUNDRIP", reward: "2x Money for 5 minutes" }] },
   // Build an AI — #announcements (ekspor pemilik situs 21 Des 2026). Tak satu pun menulis batas waktu. Untuk boost 2x
   // developer tak menyebut lamanya. DESERT dan SANDSTORM dibiarkan kosong supaya hadiah dari situs lain tetap tampil. GARAGE dan
-  // OVERCLOCK ditulis di sini karena Roblox Den menulisnya "2 Cash"; "10 minutes"-nya dari situs pencatat (dua situs sama).
+  // OVERCLOCK ditulis di sini karena Roblox Den menulisnya "2 Cash" dan "2 Training"; "10 minutes"-nya dari situs pencatat (dua situs sama).
   { game: "build-an-ai", platform: "roblox", waktu: "2026-12-06T21:37:52Z", server: "Build an AI #announcements", url: "https://discord.com/channels/1578094177370243194/1578097667895197848/1579250551105790096", dariTeks: true,
     teks: "New codes: 20KCCU (a free GPU Crate), GARAGE (2x cash) and OVERCLOCK (2x training)", kode: [{ code: "20KCCU", reward: "1 GPU Crate" }, { code: "GARAGE", reward: "2x Cash for 10 minutes" }, { code: "OVERCLOCK", reward: "2x Training for 10 minutes" }] },
   { game: "build-an-ai", platform: "roblox", waktu: "2026-12-11T08:38:45Z", server: "Build an AI #announcements", url: "https://discord.com/channels/1578094177370243194/1578097667895197848/1580866419443241003", dariTeks: true,

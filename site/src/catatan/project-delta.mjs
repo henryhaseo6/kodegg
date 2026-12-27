@@ -1,5 +1,5 @@
 // Catatan KodeGG untuk Project Delta (Roblox, Vikings Studio). Bahan: channel project-delta-updates
-// (166 catatan patch, 0.02 pada 30 Jan 2022 sampai 0.66b pada 16 Des 2026) dan project-delta-rules di
+// (166 catatan patch, 0.02 pada 30 Jan 2022 sampai 0.66b pada 16 Des 2026; 0.66c dari feed, 27 Des) dan project-delta-rules di
 // Discord resmi Vikings Community, ditambah channel announcements (Januari 2024 sampai Desember 2026), semuanya disalin pemilik situs 19 Des 2026, serta deskripsi resmi
 // di Roblox.
 // Angka = yang TERAKHIR ditulis di patch log; developer mengakui tidak semua perubahan dicatat (0.28:

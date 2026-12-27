@@ -158,8 +158,8 @@ export default {
   },
   update: [
     { waktu: "2026-12-27T15:00:37Z", besar: true, kode: [], url: "https://www.roblox.com/events/4979015862328623789",
-      id: ["Update 2.9: New Cars and More", "125 mobil dan 23 container baru, dengan mutation Celestial yang pendapatannya 100x. Dirilis bersama jadwal Admin Abuse 4."],
-      en: ["Update 2.9: New Cars and More", "125 new cars and 23 new containers, with a Celestial mutation that earns 100x. It was scheduled together with Admin Abuse 4."],
+      id: ["Update 2.9: New Cars and More", "125 mobil dan 23 container baru, dengan mutation Celestial yang pendapatannya 100x. Jadwalnya bersamaan dengan Admin Abuse 4."],
+      en: ["Update 2.9: New Cars and More", "125 new cars and 23 new containers, with a Celestial mutation that earns 100x. It was scheduled at the same time as Admin Abuse 4."],
       rincian: {
         id: ["Mobil: 125 mobil baru", "Container: 23 jenis baru", "Keluarga mobil: 5 baru, 3 di antaranya Police", "Rebirth: 10 level baru", "Track: 10 lantai tambahan", "Mutation: Celestial, dengan pendapatan 100x", "Keseimbangan: progression dan Luck disetel ulang", "Perbaikan: bug dan optimasi"],
         en: ["Cars: 125 new ones", "Containers: 23 new ones", "Car families: 5 new, 3 of them Police", "Rebirth: 10 new levels", "Track: 10 additional floors", "Mutation: Celestial, with 100x earnings", "Balance: progression and Luck were rebalanced", "Fixes: bugs and optimizations"],
@@ -168,8 +168,8 @@ export default {
       id: ["Update 2.7: Christmas Store", "Store dirombak, dengan container Natal dan booster permanen."],
       en: ["Update 2.7: Christmas Store", "A redesigned Store, with a Christmas container and permanent boosters."],
       rincian: {
-        id: ["Store: tampilan baru", "Christmas Container: container musiman", "Permanent Boosters: boost yang bertahan untuk Cash, Luck, dan Garage Speed", "Instant Garage: sebentar lagi tidak dijual, tapi yang sudah punya tetap memilikinya", "Christmas Tree: pohon baru dengan gift untuk Natal dan Tahun Baru. Timer gift-nya mulai belakangan", "Perbaikan: beberapa bug"],
-        en: ["Store: a brand-new look", "Christmas Container: a seasonal container", "Permanent Boosters: lasting boosts to Cash, Luck and Garage Speed", "Instant Garage: going off sale soon, but owners keep it", "Christmas Tree: a new tree with gifts for Christmas and New Year's. Its gift timer starts later", "Fixes: several bugs"],
+        id: ["Store: tampilan baru", "Christmas Container: container musiman", "Permanent Boosters: boost yang bertahan untuk Cash, Luck, dan Garage Speed", "Instant Garage: developer menulis item ini akan berhenti dijual, dan yang sudah punya tetap memilikinya", "Christmas Tree: pohon baru dengan gift untuk Natal dan Tahun Baru. Timer gift-nya mulai belakangan", "Perbaikan: bug"],
+        en: ["Store: a brand-new look", "Christmas Container: a seasonal container", "Permanent Boosters: lasting boosts to Cash, Luck and Garage Speed", "Instant Garage: the developer said it would go off sale, and owners keep it", "Christmas Tree: a new tree with gifts for Christmas and New Year's. Its gift timer starts later", "Fixes: bugs"],
       } },
     { waktu: "2026-12-21T18:15:00Z", kode: ["10KMEMBERS", "BESTCOMMUNITY", "ADVENT22"],
       id: ["Kode 10 ribu anggota Discord", "Tiga kode berlaku sampai 29 Desember, 01.30 WIB. Sesudahnya developer menulis ulang daftar kodenya, dan empat kode lama tidak tercantum lagi."],

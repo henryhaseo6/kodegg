@@ -143,8 +143,8 @@ export default {
     },
     {
       sampai: "2027-01-07T23:59:00Z",
-      id: ["Event Natal sampai 7 Januari", "Magic Gems, Snowflakes, dan Krampus Raid ada di event ini. Developer tidak menulis jam selesainya."],
-      en: ["The Christmas event runs until 7 January", "Magic Gems, Snowflakes and the Krampus Raid belong to this event. The developer did not give an end time."],
+      id: ["Event Natal sampai 7 Januari", "Selama event ini kamu bisa spin Christmas Grades dengan Magic Gems dan Christmas Traits dengan Snowflakes. Jam selesainya tidak ditulis, begitu juga apakah Krampus Raid ikut berakhir."],
+      en: ["The Christmas event runs until 7 January", "During the event you can spin Christmas Grades with Magic Gems and Christmas Traits with Snowflakes. The developer did not give an end time, or say whether the Krampus Raid ends too."],
     },
   ],
   ejaan: [
