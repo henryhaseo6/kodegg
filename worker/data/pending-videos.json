@@ -1,6 +1,640 @@
 [
   {
     "platform": "ROBLOX",
+    "id": "volleyballlegends",
+    "name": "Volleyball Legends",
+    "displayName": "Volleyball Legends",
+    "slug": "volleyball-legends",
+    "players": 178383,
+    "redeemNote": {
+      "en": "To use codes in Volleyball Legends, you must first be at least level 15 in-game.",
+      "links": [],
+      "kind": "syarat"
+    },
+    "alias": null,
+    "rank": 178383,
+    "newCodes": [
+      {
+        "code": "DAILY_RETURNS",
+        "reward": "5 Lucky Style Spins",
+        "date": "2026-12-26T16:29:06.142Z",
+        "denSejak": "2026-12-26T16:52:37.522Z",
+        "firstSeenAt": "2026-12-26T16:53:16.000Z",
+        "resmi": true
+      },
+      {
+        "code": "ENCHO_IS_BACK",
+        "reward": "5 Lucky Style Spins",
+        "date": "2026-12-26T16:29:06.142Z",
+        "denSejak": "2026-12-26T16:52:37.522Z",
+        "firstSeenAt": "2026-12-26T16:53:16.000Z",
+        "resmi": true
+      },
+      {
+        "code": "BYE_2026",
+        "reward": "5 Lucky Ability Spins",
+        "date": "2026-12-26T16:29:06.142Z",
+        "denSejak": "2026-12-26T16:52:37.522Z",
+        "firstSeenAt": "2026-12-26T16:53:16.000Z",
+        "resmi": true
+      },
+      {
+        "code": "ITSCAT_70K",
+        "reward": "5 Lucky Style Spins",
+        "sejak": "2026-12-27T17:15:09.621Z",
+        "resmi": true,
+        "date": "2026-12-27T17:15:09.621Z"
+      },
+      {
+        "code": "ITSCAT_70K_AGAIN",
+        "reward": "5 Lucky Style Spins",
+        "sejak": "2026-12-27T17:15:09.621Z",
+        "resmi": true,
+        "date": "2026-12-27T17:15:09.621Z"
+      },
+      {
+        "code": "KRAZY_130K",
+        "reward": "5 Lucky Style Spins",
+        "sejak": "2026-12-27T17:15:09.621Z",
+        "resmi": true,
+        "date": "2026-12-27T17:15:09.621Z"
+      }
+    ],
+    "activeCount": 8,
+    "fetchedAt": "2026-12-27T18:02:04.270Z",
+    "kodeResmi": [
+      "ITSCAT_70K",
+      "ITSCAT_70K_AGAIN",
+      "KRAZY_130K",
+      "DAILY_RETURNS",
+      "ENCHO_IS_BACK",
+      "BYE_2026"
+    ],
+    "allCodes": [
+      "DAILY_RETURNS",
+      "ENCHO_IS_BACK",
+      "BYE_2026",
+      "IKASAMA_STOLE_MY_SPINS",
+      "ITSCAT_70K",
+      "ITSCAT_70K_AGAIN",
+      "KRAZY_130K"
+    ],
+    "displayCodes": [
+      {
+        "code": "ITSCAT_70K",
+        "reward": "5 Lucky Style Spins",
+        "isNew": true
+      },
+      {
+        "code": "ITSCAT_70K_AGAIN",
+        "reward": "5 Lucky Style Spins",
+        "isNew": true
+      },
+      {
+        "code": "KRAZY_130K",
+        "reward": "5 Lucky Style Spins",
+        "isNew": true
+      },
+      {
+        "code": "DAILY_RETURNS",
+        "reward": "5 Lucky Style Spins",
+        "isNew": true
+      },
+      {
+        "code": "ENCHO_IS_BACK",
+        "reward": "5 Lucky Style Spins",
+        "isNew": true
+      },
+      {
+        "code": "BYE_2026",
+        "reward": "5 Lucky Ability Spins",
+        "isNew": true
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "ITSCAT_70K",
+        "reward": "5 Lucky Style Spins",
+        "isNew": true
+      },
+      {
+        "code": "ITSCAT_70K_AGAIN",
+        "reward": "5 Lucky Style Spins",
+        "isNew": true
+      },
+      {
+        "code": "KRAZY_130K",
+        "reward": "5 Lucky Style Spins",
+        "isNew": true
+      },
+      {
+        "code": "DAILY_RETURNS",
+        "reward": "5 Lucky Style Spins",
+        "isNew": true
+      },
+      {
+        "code": "ENCHO_IS_BACK",
+        "reward": "5 Lucky Style Spins",
+        "isNew": true
+      },
+      {
+        "code": "BYE_2026",
+        "reward": "5 Lucky Ability Spins",
+        "isNew": true
+      }
+    ]
+  },
+  {
+    "platform": "ROBLOX",
+    "id": "native-southerner",
+    "name": "คนใต้เนทีฟ - Native Southerner",
+    "displayName": "คนใต้เนทีฟ - Native Southerner",
+    "slug": "native-southerner",
+    "players": 32279,
+    "redeemNote": null,
+    "alias": null,
+    "rank": 32279,
+    "newCodes": [
+      {
+        "code": "THX60M",
+        "reward": "2 meal coupons, 2 drink coupons, 2 Sea ×2 cards, 2 Land ×2 cards and 12 auto-fishing tickets (1h each), 1-day party speaker and Angkot rentals, 10 bail cards",
+        "sejak": "2026-12-27T14:57:40.582Z",
+        "endsAt": "2027-01-10T14:57:40.582Z",
+        "kuota": 3,
+        "kuotaJumlah": 200000,
+        "resmi": true,
+        "date": "2026-12-27T14:57:40.582Z"
+      }
+    ],
+    "activeCount": 10,
+    "fetchedAt": "2026-12-27T18:02:04.270Z",
+    "kodeResmi": [
+      "THX60M",
+      "THX50M",
+      "THX80K",
+      "THX40M",
+      "THX30M",
+      "THX10M",
+      "THX3M",
+      "THX2M",
+      "THX1M",
+      "RELEASE"
+    ],
+    "allCodes": [
+      "THX50M",
+      "THX80K",
+      "THX40M",
+      "THX30M",
+      "THX20M",
+      "THX2M",
+      "THX10M",
+      "RELEASE",
+      "THX1M",
+      "THX3M",
+      "THX60M"
+    ],
+    "displayCodes": [
+      {
+        "code": "THX60M",
+        "reward": "2 meal coupons, 2 drink coupons, 2 Sea ×2 cards, 2 Land ×2 cards and 12 auto-fishing tickets (1h each), 1-day party speaker and Angkot rentals, 10 bail cards",
+        "isNew": true,
+        "endsAt": "2027-01-10T14:57:40.582Z",
+        "kuota": 3,
+        "kuotaJumlah": 200000
+      },
+      {
+        "code": "THX50M",
+        "reward": "2 food coupons + 2 drink coupons + 2 Sea & 2 Land ×2 cards (1h each) + 10 auto-fishing tickets (1h each) + 1-day party speaker and Angkot rentals + 10 bail cards",
+        "isNew": false,
+        "endsAt": "2027-01-06T13:48:27.295Z",
+        "kuota": 3,
+        "kuotaJumlah": 200000
+      },
+      {
+        "code": "THX80K",
+        "reward": "8 auto-fishing tickets (2h each), 1-day party speaker rental, 10 bail cards, 1 rice coupon, 1 water coupon, 2 Land ×2 and 2 Sea ×2 cards (1h each)",
+        "isNew": false,
+        "endsAt": "2027-01-03T16:59:59Z"
+      },
+      {
+        "code": "THX40M",
+        "reward": "6 auto-fishing tickets (1h each), 1-day Lv.2 boat rental, 5 Golden Sator packs, 5 bail cards, 1 rice coupon, 1 water coupon, 2 Land ×2 and 2 Sea ×2 cards (1h each)",
+        "isNew": false,
+        "endsAt": "2027-01-03T16:59:59Z"
+      },
+      {
+        "code": "THX30M",
+        "reward": "auto-fishing ticket 12 h, 2 Sea ×2 cards and 2 Land ×2 cards (1 h each), party speaker 1 day, 10 bail cards, 1 rice coupon & 1 drink coupon",
+        "isNew": false,
+        "endsAt": "2026-12-29T18:37:00.000Z"
+      },
+      {
+        "code": "THX10M",
+        "reward": "auto-fishing ticket 3 h, Sea ×2 card 2 h, Land ×2 card 2 h, Huatong boat Lv2 12 h, 10 beta seed packs, 5 bail cards, 1 rice coupon & 1 drink coupon",
+        "isNew": false
+      },
+      {
+        "code": "THX3M",
+        "reward": "auto-fishing ticket 3 h, Sea ×2 card 2 h, Land ×2 card 2 h, Huatong boat Lv2 6 h, 10 beta seed packs, 1 rice coupon & 1 drink coupon",
+        "isNew": false
+      },
+      {
+        "code": "THX2M",
+        "reward": "20,000 cash, auto-fishing ticket 6 h, family trike 12 h, 10 beta seed packs, rice & drink coupons ×2",
+        "isNew": false
+      },
+      {
+        "code": "THX1M",
+        "reward": "15,000 cash, auto-fishing ticket 6 h, Sea ×2 card 2 h, Land ×2 card 2 h, boombox speaker 1 day, 10 beta seed packs",
+        "isNew": false
+      },
+      {
+        "code": "RELEASE",
+        "reward": "2 auto-fishing tickets (3 h each), Sea ×2 card 2 h, Land ×2 card 2 h, boombox speaker 1 day, 10 beta seed packs",
+        "isNew": false
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "THX60M",
+        "reward": "2 meal coupons, 2 drink coupons, 2 Sea ×2 cards, 2 Land ×2 cards and 12 auto-fishing tickets (1h each), 1-day party speaker and Angkot rentals, 10 bail cards",
+        "isNew": true,
+        "endsAt": "2027-01-10T14:57:40.582Z",
+        "kuota": 3,
+        "kuotaJumlah": 200000
+      },
+      {
+        "code": "THX50M",
+        "reward": "2 food coupons + 2 drink coupons + 2 Sea & 2 Land ×2 cards (1h each) + 10 auto-fishing tickets (1h each) + 1-day party speaker and Angkot rentals + 10 bail cards",
+        "isNew": false,
+        "endsAt": "2027-01-06T13:48:27.295Z",
+        "kuota": 3,
+        "kuotaJumlah": 200000
+      },
+      {
+        "code": "THX80K",
+        "reward": "8 auto-fishing tickets (2h each), 1-day party speaker rental, 10 bail cards, 1 rice coupon, 1 water coupon, 2 Land ×2 and 2 Sea ×2 cards (1h each)",
+        "isNew": false,
+        "endsAt": "2027-01-03T16:59:59Z"
+      },
+      {
+        "code": "THX40M",
+        "reward": "6 auto-fishing tickets (1h each), 1-day Lv.2 boat rental, 5 Golden Sator packs, 5 bail cards, 1 rice coupon, 1 water coupon, 2 Land ×2 and 2 Sea ×2 cards (1h each)",
+        "isNew": false,
+        "endsAt": "2027-01-03T16:59:59Z"
+      },
+      {
+        "code": "THX30M",
+        "reward": "auto-fishing ticket 12 h, 2 Sea ×2 cards and 2 Land ×2 cards (1 h each), party speaker 1 day, 10 bail cards, 1 rice coupon & 1 drink coupon",
+        "isNew": false,
+        "endsAt": "2026-12-29T18:37:00.000Z"
+      },
+      {
+        "code": "THX10M",
+        "reward": "auto-fishing ticket 3 h, Sea ×2 card 2 h, Land ×2 card 2 h, Huatong boat Lv2 12 h, 10 beta seed packs, 5 bail cards, 1 rice coupon & 1 drink coupon",
+        "isNew": false
+      },
+      {
+        "code": "THX3M",
+        "reward": "auto-fishing ticket 3 h, Sea ×2 card 2 h, Land ×2 card 2 h, Huatong boat Lv2 6 h, 10 beta seed packs, 1 rice coupon & 1 drink coupon",
+        "isNew": false
+      },
+      {
+        "code": "THX2M",
+        "reward": "20,000 cash, auto-fishing ticket 6 h, family trike 12 h, 10 beta seed packs, rice & drink coupons ×2",
+        "isNew": false
+      }
+    ]
+  },
+  {
+    "platform": "ROBLOX",
+    "id": "roll-for-cars",
+    "name": "Roll for Cars",
+    "displayName": "Roll for Cars [🏎️]",
+    "slug": "roll-for-cars",
+    "players": 17491,
+    "redeemNote": null,
+    "alias": null,
+    "rank": 17491,
+    "newCodes": [
+      {
+        "code": "22MVISITS",
+        "reward": "5X cash for 10 mins",
+        "sejak": "2026-12-27T09:20:27.727Z",
+        "endsAt": "2027-01-02T18:30:00.000Z",
+        "resmi": true,
+        "date": "2026-12-27T09:20:27.727Z"
+      },
+      {
+        "code": "40000CCU",
+        "reward": "Christmas Container x1",
+        "sejak": "2026-12-27T16:30:23.627Z",
+        "endsAt": "2026-12-28T15:00:00.000Z",
+        "resmi": true,
+        "date": "2026-12-27T16:30:23.627Z"
+      },
+      {
+        "code": "HotTea4",
+        "reward": "Admin Abuse 4 Limited Car",
+        "sejak": "2026-12-27T16:30:23.627Z",
+        "endsAt": "2026-12-28T15:00:00.000Z",
+        "resmi": true,
+        "date": "2026-12-27T16:30:23.627Z"
+      },
+      {
+        "code": "ThisCode",
+        "reward": "Money Gift",
+        "sejak": "2026-12-27T16:30:23.627Z",
+        "endsAt": "2026-12-28T15:00:00.000Z",
+        "resmi": true,
+        "date": "2026-12-27T16:30:23.627Z"
+      },
+      {
+        "code": "LastCode",
+        "reward": "Money Gift",
+        "sejak": "2026-12-27T16:30:23.627Z",
+        "endsAt": "2026-12-28T15:00:00.000Z",
+        "resmi": true,
+        "date": "2026-12-27T16:30:23.627Z"
+      }
+    ],
+    "activeCount": 14,
+    "fetchedAt": "2026-12-27T18:02:04.270Z",
+    "kodeResmi": [
+      "40000CCU",
+      "HotTea4",
+      "ThisCode",
+      "LastCode",
+      "22MVISITS",
+      "ADVENT25",
+      "ADVENT24",
+      "UPDATE2POINT7",
+      "200KCOMMUNITY",
+      "ADVENT23",
+      "10KMEMBERS",
+      "BESTCOMMUNITY",
+      "ADVENT22"
+    ],
+    "allCodes": [
+      "AUTOMERGE",
+      "ADVENT24",
+      "ADVENT25",
+      "40000CCU",
+      "HotTea4",
+      "ThisCode",
+      "LastCode",
+      "22MVISITS",
+      "UPDATE2POINT7",
+      "200KCOMMUNITY",
+      "ADVENT23",
+      "10KMEMBERS",
+      "BESTCOMMUNITY",
+      "ADVENT22"
+    ],
+    "displayCodes": [
+      {
+        "code": "40000CCU",
+        "reward": "Christmas Container x1",
+        "isNew": true,
+        "endsAt": "2026-12-28T15:00:00.000Z"
+      },
+      {
+        "code": "HotTea4",
+        "reward": "Admin Abuse 4 Limited Car",
+        "isNew": true,
+        "endsAt": "2026-12-28T15:00:00.000Z"
+      },
+      {
+        "code": "ThisCode",
+        "reward": "Money Gift",
+        "isNew": true,
+        "endsAt": "2026-12-28T15:00:00.000Z"
+      },
+      {
+        "code": "LastCode",
+        "reward": "Money Gift",
+        "isNew": true,
+        "endsAt": "2026-12-28T15:00:00.000Z"
+      },
+      {
+        "code": "22MVISITS",
+        "reward": "5X cash for 10 mins",
+        "isNew": true,
+        "endsAt": "2027-01-02T18:30:00.000Z"
+      },
+      {
+        "code": "ADVENT25",
+        "reward": "30 Mins cash",
+        "isNew": false,
+        "endsAt": "2026-12-30T18:30:00.000Z"
+      },
+      {
+        "code": "ADVENT24",
+        "reward": "2O Mins cash",
+        "isNew": false,
+        "endsAt": "2026-12-29T18:30:00.000Z"
+      },
+      {
+        "code": "UPDATE2POINT7",
+        "reward": "2x cash 10 Mins",
+        "isNew": false
+      },
+      {
+        "code": "200KCOMMUNITY",
+        "reward": "5X Luck Boost for 20 Minutes",
+        "isNew": false,
+        "endsAt": "2026-12-29T18:30:00.000Z"
+      },
+      {
+        "code": "ADVENT23",
+        "reward": "10 Minutes of Cash",
+        "isNew": false,
+        "endsAt": "2026-12-29T18:30:00.000Z"
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "40000CCU",
+        "reward": "Christmas Container x1",
+        "isNew": true,
+        "endsAt": "2026-12-28T15:00:00.000Z"
+      },
+      {
+        "code": "HotTea4",
+        "reward": "Admin Abuse 4 Limited Car",
+        "isNew": true,
+        "endsAt": "2026-12-28T15:00:00.000Z"
+      },
+      {
+        "code": "ThisCode",
+        "reward": "Money Gift",
+        "isNew": true,
+        "endsAt": "2026-12-28T15:00:00.000Z"
+      },
+      {
+        "code": "LastCode",
+        "reward": "Money Gift",
+        "isNew": true,
+        "endsAt": "2026-12-28T15:00:00.000Z"
+      },
+      {
+        "code": "22MVISITS",
+        "reward": "5X cash for 10 mins",
+        "isNew": true,
+        "endsAt": "2027-01-02T18:30:00.000Z"
+      },
+      {
+        "code": "ADVENT25",
+        "reward": "30 Mins cash",
+        "isNew": false,
+        "endsAt": "2026-12-30T18:30:00.000Z"
+      },
+      {
+        "code": "ADVENT24",
+        "reward": "2O Mins cash",
+        "isNew": false,
+        "endsAt": "2026-12-29T18:30:00.000Z"
+      },
+      {
+        "code": "UPDATE2POINT7",
+        "reward": "2x cash 10 Mins",
+        "isNew": false
+      }
+    ]
+  },
+  {
+    "platform": "ROBLOX",
+    "id": "jujutsu-civilization",
+    "name": "Jujutsu Civilization",
+    "displayName": "Jujutsu Civilization [DOMAINS + XMAS]",
+    "slug": "jujutsu-civilization",
+    "players": 5438,
+    "redeemNote": null,
+    "alias": null,
+    "rank": 5438,
+    "newCodes": [
+      {
+        "code": "5KCCU!",
+        "reward": "",
+        "denSejak": "2026-12-27T04:15:28.278Z",
+        "firstSeenAt": "2026-12-27T17:23:29.194Z",
+        "lemah": true,
+        "date": "2026-12-27T04:15:28.278Z"
+      },
+      {
+        "code": "DOMAINS!",
+        "reward": "",
+        "denSejak": "2026-12-26T15:19:35.793Z",
+        "firstSeenAt": "2026-12-27T17:23:29.194Z",
+        "lemah": true,
+        "date": "2026-12-26T15:19:35.793Z"
+      },
+      {
+        "code": "4KCCU!",
+        "reward": "",
+        "denSejak": "2026-12-27T04:15:28.278Z",
+        "firstSeenAt": "2026-12-27T17:23:29.194Z",
+        "lemah": true,
+        "date": "2026-12-27T04:15:28.278Z"
+      },
+      {
+        "code": "3KCCU!",
+        "reward": "",
+        "denSejak": "2026-12-27T04:15:28.278Z",
+        "firstSeenAt": "2026-12-27T17:23:29.194Z",
+        "lemah": true,
+        "date": "2026-12-27T04:15:28.278Z"
+      }
+    ],
+    "activeCount": 7,
+    "fetchedAt": "2026-12-27T18:02:04.270Z",
+    "kodeResmi": [],
+    "allCodes": [
+      "5KCCU!",
+      "DOMAINS!",
+      "4KCCU!",
+      "3KCCU!",
+      "BALANCING",
+      "LITTLEDELAY!",
+      "MERRYCHRISTMAS"
+    ],
+    "displayCodes": [
+      {
+        "code": "5KCCU!",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "4KCCU!",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "3KCCU!",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "DOMAINS!",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "BALANCING",
+        "reward": "Likely rewards: 10 Gene Rerolls and 5 Pick Rerolls",
+        "isNew": false
+      },
+      {
+        "code": "LITTLEDELAY!",
+        "reward": "Likely rewards: 15 Gene Rerolls and 5 Pick Rerolls",
+        "isNew": false
+      },
+      {
+        "code": "MERRYCHRISTMAS",
+        "reward": "Likely rewards: 75 Gene Rerolls and 30 Pick Rerolls",
+        "isNew": false
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "5KCCU!",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "4KCCU!",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "3KCCU!",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "DOMAINS!",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "BALANCING",
+        "reward": "Likely rewards: 10 Gene Rerolls and 5 Pick Rerolls",
+        "isNew": false
+      },
+      {
+        "code": "LITTLEDELAY!",
+        "reward": "Likely rewards: 15 Gene Rerolls and 5 Pick Rerolls",
+        "isNew": false
+      },
+      {
+        "code": "MERRYCHRISTMAS",
+        "reward": "Likely rewards: 75 Gene Rerolls and 30 Pick Rerolls",
+        "isNew": false
+      }
+    ]
+  },
+  {
+    "platform": "ROBLOX",
     "id": "heavyweight-fishing",
     "name": "Heavyweight Fishing",
     "displayName": "Heavyweight Fishing",
@@ -35,6 +669,224 @@
         "code": "Xmas",
         "reward": "",
         "isNew": true
+      }
+    ]
+  },
+  {
+    "platform": "ROBLOX",
+    "id": "superhero-doomsday-survival",
+    "name": "Superhero Doomsday Survival",
+    "displayName": "🌎 Superhero Doomsday Survival",
+    "slug": "superhero-doomsday-survival",
+    "players": 4002,
+    "redeemNote": null,
+    "alias": null,
+    "rank": 4002,
+    "newCodes": [
+      {
+        "code": "1MVISITS",
+        "reward": "",
+        "firstSeenAt": "2026-12-27T17:43:01.577Z",
+        "resmi": true,
+        "date": "2026-12-27T17:43:01.577Z"
+      }
+    ],
+    "activeCount": 5,
+    "fetchedAt": "2026-12-27T18:02:04.270Z",
+    "kodeResmi": [
+      "1MVISITS",
+      "100LIKES",
+      "RELEASE",
+      "10KVISITS",
+      "500LIKES"
+    ],
+    "allCodes": [
+      "1MVISITS",
+      "100LIKES",
+      "RELEASE",
+      "10KVISITS",
+      "500LIKES"
+    ],
+    "displayCodes": [
+      {
+        "code": "1MVISITS",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "100LIKES",
+        "reward": "",
+        "isNew": false
+      },
+      {
+        "code": "RELEASE",
+        "reward": "",
+        "isNew": false
+      },
+      {
+        "code": "10KVISITS",
+        "reward": "",
+        "isNew": false
+      },
+      {
+        "code": "500LIKES",
+        "reward": "",
+        "isNew": false
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "1MVISITS",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "100LIKES",
+        "reward": "",
+        "isNew": false
+      },
+      {
+        "code": "RELEASE",
+        "reward": "",
+        "isNew": false
+      },
+      {
+        "code": "10KVISITS",
+        "reward": "",
+        "isNew": false
+      },
+      {
+        "code": "500LIKES",
+        "reward": "",
+        "isNew": false
+      }
+    ]
+  },
+  {
+    "platform": "ROBLOX",
+    "id": "toilet-masters-tower-defense",
+    "name": "Toilet Masters Tower Defense",
+    "displayName": "[❄️NEW] Toilet Masters Tower Defense",
+    "slug": "toilet-masters-tower-defense",
+    "players": 3302,
+    "redeemNote": null,
+    "alias": null,
+    "rank": 3302,
+    "newCodes": [
+      {
+        "code": "UPDATE10",
+        "reward": "150 Coins and x2 Coins for 30 minutes",
+        "sejak": "2026-12-26T12:02:00.856Z",
+        "resmi": true,
+        "date": "2026-12-26T12:02:00.856Z",
+        "firstSeenAt": "2026-12-26T13:02:02.727Z",
+        "bulk": true,
+        "srcNew": true
+      }
+    ],
+    "activeCount": 9,
+    "fetchedAt": "2026-12-27T18:02:04.270Z",
+    "kodeResmi": [
+      "UPDATE10"
+    ],
+    "allCodes": [
+      "UPDATE10",
+      "RAIDS",
+      "ADMINABUSE",
+      "15KLIKES",
+      "20KLIKES",
+      "CHRISTMAS",
+      "UPDATE7",
+      "UPDATE6",
+      "UPDATE5"
+    ],
+    "displayCodes": [
+      {
+        "code": "UPDATE10",
+        "reward": "150 Coins and x2 Coins for 30 minutes",
+        "isNew": true
+      },
+      {
+        "code": "RAIDS",
+        "reward": "150 Coins",
+        "isNew": false
+      },
+      {
+        "code": "ADMINABUSE",
+        "reward": "150 Coins",
+        "isNew": false
+      },
+      {
+        "code": "15KLIKES",
+        "reward": "X150 Coins",
+        "isNew": false
+      },
+      {
+        "code": "20KLIKES",
+        "reward": "X150 Coins",
+        "isNew": false
+      },
+      {
+        "code": "CHRISTMAS",
+        "reward": "150 Coins and 100 Snowflakes",
+        "isNew": false
+      },
+      {
+        "code": "UPDATE7",
+        "reward": "150 Coins",
+        "isNew": false
+      },
+      {
+        "code": "UPDATE6",
+        "reward": "150 Coins",
+        "isNew": false
+      },
+      {
+        "code": "UPDATE5",
+        "reward": "150 Coins",
+        "isNew": false
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "UPDATE10",
+        "reward": "150 Coins and x2 Coins for 30 minutes",
+        "isNew": true
+      },
+      {
+        "code": "RAIDS",
+        "reward": "150 Coins",
+        "isNew": false
+      },
+      {
+        "code": "ADMINABUSE",
+        "reward": "150 Coins",
+        "isNew": false
+      },
+      {
+        "code": "15KLIKES",
+        "reward": "X150 Coins",
+        "isNew": false
+      },
+      {
+        "code": "20KLIKES",
+        "reward": "X150 Coins",
+        "isNew": false
+      },
+      {
+        "code": "CHRISTMAS",
+        "reward": "150 Coins and 100 Snowflakes",
+        "isNew": false
+      },
+      {
+        "code": "UPDATE7",
+        "reward": "150 Coins",
+        "isNew": false
+      },
+      {
+        "code": "UPDATE6",
+        "reward": "150 Coins",
+        "isNew": false
       }
     ]
   },
@@ -251,6 +1103,136 @@
       {
         "code": "NAVIDAD49",
         "reward": "",
+        "isNew": false
+      }
+    ]
+  },
+  {
+    "platform": "ROBLOX",
+    "id": "weak-legacy-2",
+    "name": "Weak Legacy 2",
+    "displayName": "[🩸MUZAN] Weak Legacy 2",
+    "slug": "weak-legacy-2",
+    "players": 1857,
+    "redeemNote": null,
+    "alias": null,
+    "rank": 1857,
+    "newCodes": [
+      {
+        "code": "XMAS!",
+        "reward": "",
+        "denSejak": "2026-12-27T17:02:13.428Z",
+        "firstSeenAt": "2026-12-27T18:02:04.270Z",
+        "lemah": true,
+        "date": "2026-12-27T17:02:13.428Z"
+      }
+    ],
+    "activeCount": 10,
+    "fetchedAt": "2026-12-27T18:02:04.270Z",
+    "kodeResmi": [],
+    "allCodes": [
+      "CONTRACTS",
+      "THUNDERISPEAK",
+      "VANITY!",
+      "STONEBREATHING",
+      "4000CCU",
+      "SWORDSMITHRAID",
+      "2000CCU",
+      "LETSGO",
+      "FATESPINS",
+      "XMAS!"
+    ],
+    "displayCodes": [
+      {
+        "code": "XMAS!",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "CONTRACTS",
+        "reward": "25 Vanity Shards, Breathing Art Reset, Race Reset, 10 Clan Spins",
+        "isNew": false
+      },
+      {
+        "code": "THUNDERISPEAK",
+        "reward": "50 clan spins, five fate spins, and one breathing or art reset potion",
+        "isNew": false
+      },
+      {
+        "code": "VANITY!",
+        "reward": "25 vanity shards, 30 clan spins, and five fate spins",
+        "isNew": false
+      },
+      {
+        "code": "STONEBREATHING",
+        "reward": "5 Scrolls, 10 Clan Spins, 10 Mystery Ore",
+        "isNew": false
+      },
+      {
+        "code": "4000CCU",
+        "reward": "50 Clan Spins, 10 Fate Spins, Breathing Art Reset",
+        "isNew": false
+      },
+      {
+        "code": "SWORDSMITHRAID",
+        "reward": "50 Clan Spins, 10 Fate Spins, 1 Breathing or Art Reset Potion",
+        "isNew": false
+      },
+      {
+        "code": "2000CCU",
+        "reward": "50 Clan Spins",
+        "isNew": false
+      },
+      {
+        "code": "LETSGO",
+        "reward": "150 Clan Spins",
+        "isNew": false
+      },
+      {
+        "code": "FATESPINS",
+        "reward": "20 Fate Spins",
+        "isNew": false
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "XMAS!",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "CONTRACTS",
+        "reward": "25 Vanity Shards, Breathing Art Reset, Race Reset, 10 Clan Spins",
+        "isNew": false
+      },
+      {
+        "code": "THUNDERISPEAK",
+        "reward": "50 clan spins, five fate spins, and one breathing or art reset potion",
+        "isNew": false
+      },
+      {
+        "code": "VANITY!",
+        "reward": "25 vanity shards, 30 clan spins, and five fate spins",
+        "isNew": false
+      },
+      {
+        "code": "STONEBREATHING",
+        "reward": "5 Scrolls, 10 Clan Spins, 10 Mystery Ore",
+        "isNew": false
+      },
+      {
+        "code": "4000CCU",
+        "reward": "50 Clan Spins, 10 Fate Spins, Breathing Art Reset",
+        "isNew": false
+      },
+      {
+        "code": "SWORDSMITHRAID",
+        "reward": "50 Clan Spins, 10 Fate Spins, 1 Breathing or Art Reset Potion",
+        "isNew": false
+      },
+      {
+        "code": "2000CCU",
+        "reward": "50 Clan Spins",
         "isNew": false
       }
     ]
@@ -812,6 +1794,121 @@
         "code": "JAGUAR",
         "reward": "350 Coins",
         "isNew": false
+      }
+    ]
+  },
+  {
+    "platform": "ROBLOX",
+    "id": "poly-loot",
+    "name": "Poly Loot",
+    "displayName": "[❄️ARCTIC] Poly Loot⚔️",
+    "slug": "poly-loot",
+    "players": 732,
+    "redeemNote": null,
+    "alias": null,
+    "rank": 732,
+    "newCodes": [
+      {
+        "game": "poly-loot",
+        "gameName": "Poly Loot",
+        "source": "RoCodes.gg",
+        "sources": [
+          "RoCodes.gg"
+        ],
+        "sourceUrls": {
+          "RoCodes.gg": "https://rocodes.gg/codes/poly-loot"
+        },
+        "code": "ARCTIC",
+        "date": "2026-12-27T16:59:54.788Z",
+        "verified": false,
+        "firstSeenAt": "2026-12-27T17:13:36.514Z",
+        "fetchedAt": "2026-12-27T17:13:36.514Z",
+        "reward": "",
+        "endsAt": "2027-01-03T00:00:00.000-05:00"
+      },
+      {
+        "game": "poly-loot",
+        "gameName": "Poly Loot",
+        "source": "RoCodes.gg",
+        "sources": [
+          "RoCodes.gg"
+        ],
+        "sourceUrls": {
+          "RoCodes.gg": "https://rocodes.gg/codes/poly-loot"
+        },
+        "code": "SHIPBREAKER",
+        "date": "2026-12-27T16:59:54.634Z",
+        "verified": false,
+        "firstSeenAt": "2026-12-27T17:13:36.514Z",
+        "fetchedAt": "2026-12-27T17:13:36.514Z",
+        "reward": "",
+        "endsAt": "2027-01-03T00:00:00.000-05:00"
+      },
+      {
+        "game": "poly-loot",
+        "gameName": "Poly Loot",
+        "source": "RoCodes.gg",
+        "sources": [
+          "RoCodes.gg"
+        ],
+        "sourceUrls": {
+          "RoCodes.gg": "https://rocodes.gg/codes/poly-loot"
+        },
+        "code": "PENGUIN",
+        "date": "2026-12-27T16:59:54.476Z",
+        "verified": false,
+        "firstSeenAt": "2026-12-27T17:13:36.514Z",
+        "fetchedAt": "2026-12-27T17:13:36.514Z",
+        "reward": "",
+        "endsAt": "2027-01-03T00:00:00.000-05:00"
+      }
+    ],
+    "activeCount": 3,
+    "fetchedAt": "2026-12-27T18:02:04.270Z",
+    "kodeResmi": [],
+    "allCodes": [
+      "ARCTIC",
+      "SHIPBREAKER",
+      "PENGUIN"
+    ],
+    "displayCodes": [
+      {
+        "code": "ARCTIC",
+        "reward": "",
+        "isNew": true,
+        "endsAt": "2027-01-03T00:00:00.000-05:00"
+      },
+      {
+        "code": "SHIPBREAKER",
+        "reward": "",
+        "isNew": true,
+        "endsAt": "2027-01-03T00:00:00.000-05:00"
+      },
+      {
+        "code": "PENGUIN",
+        "reward": "",
+        "isNew": true,
+        "endsAt": "2027-01-03T00:00:00.000-05:00"
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "ARCTIC",
+        "reward": "",
+        "isNew": true,
+        "endsAt": "2027-01-03T00:00:00.000-05:00"
+      },
+      {
+        "code": "SHIPBREAKER",
+        "reward": "",
+        "isNew": true,
+        "endsAt": "2027-01-03T00:00:00.000-05:00"
+      },
+      {
+        "code": "PENGUIN",
+        "reward": "",
+        "isNew": true,
+        "endsAt": "2027-01-03T00:00:00.000-05:00"
       }
     ]
   },
