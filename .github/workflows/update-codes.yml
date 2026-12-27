@@ -259,6 +259,13 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: node worker/panduan.mjs setujui
 
+      # Tanggal per bagian di halaman Panduan: bagian mana yang ditambah atau diubah sejak run lalu.
+      # Gagal pun aman, editan yang belum tercatat dihitung waktu situs dibangun (site/src/lib/jejak-panduan.mjs).
+      - name: Catat tanggal bagian panduan
+        timeout-minutes: 1
+        continue-on-error: true
+        run: node worker/jejak-panduan.mjs
+
       # ANTREAN CEK EDITOR (25 Des 2026): video kode baru menunggu diperiksa sesi editor dulu, lihat
       # worker/video/antre-cek.mjs. Disusun SEBELUM data disimpan supaya antreannya sudah ada di main
       # waktu sesi editor berikutnya jalan. Situs & notifikasi tak ikut menunggu. Mematikannya: isi
