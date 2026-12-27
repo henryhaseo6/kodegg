@@ -6,8 +6,8 @@
 // Race Monarch dan peluang tiap race dibaca dari gambar panel Destiny di #announcements, 20 Des 2026 05.21 UTC.
 // Krampus dan kode XMAS yang tak jalan: tulisan developer di #announcements, 25 Des 2026 sesudah 19.35 UTC (tempelan pemilik situs 26 Des).
 // Nama item, race, lineage, blessing, dan angkanya verbatim. Tier list & build = pendapat pemain, dan
-// halamannya menyebut begitu. Tak ada yang diuji di dalam game. Bagian dari ekspor 27 Des 2026: ascendia-panduan.mjs dan ascendia-topik.mjs.
-import { afk, buildSingkat, g, krampus, lokasi, naikLevel, pasar, underworld } from "./ascendia-panduan.mjs";
+// halamannya menyebut begitu. Tak ada yang diuji di dalam game. Bagian dari ekspor 27 Des 2026: ascendia-panduan.mjs, ascendia-topik.mjs, dan ascendia-rute.mjs.
+import { afk, buildSingkat, g, krampus, lokasi, naikLevel, pasar } from "./ascendia-panduan.mjs";
 import { topik } from "./ascendia-topik.mjs";
 export default {
   // Halaman /update/ dan /panduan/ (lib/halaman-game.mjs).
@@ -22,7 +22,7 @@ export default {
       en: "Ascendia Online builds and tier list, the route from level 1 to 200, the Krampus event, boss locations, AFK and the Market.",
     },
   },
-  diperbarui: "2026-12-27T17:31:00Z",
+  diperbarui: "2026-12-27T18:16:00Z",
   ringkas: {
     id: "Ascendia Online adalah MMORPG di Roblox dari Joycade Studios, dengan dunia yang dibagi per floor dan terinspirasi dari Swordburst 2. Gamenya dibuka untuk umum 27 November 2026 dan sudah dikunjungi lebih dari 4 juta kali. Update besarnya keluar setiap Sabtu. Kodenya memberi race, lineage, dan blessing spins, atau drop rate 3x.",
     en: "Ascendia Online is an MMORPG on Roblox by Joycade Studios, with a world split into floors and inspired by Swordburst 2. It went public on 27 November 2026 and has passed 4 million visits. Big updates arrive every Saturday. Its codes give race, lineage and blessing spins, or a 3x drop rate.",
@@ -39,7 +39,7 @@ export default {
       en: ["UPDATESOON lasts a week, until around 1 January, 07:31 UTC", "It gives 5 Race Spins and 2 Blessing Spins. The time is counted from the 25 December announcement, because the developer only wrote that the code lasts 1 week."],
     },
     {
-      // Plat di #general, 27 Des 2026 04.05 UTC: "gonna be added wit floor 4 on saturday".
+      // Developer di #general, 27 Des 2026 04.05 UTC: "gonna be added wit floor 4 on saturday".
       sampai: "2027-01-02T23:59:00Z",
       id: ["Floor 4 direncanakan Sabtu, 2 Januari", "Developer menyebutnya di chat Discord, belum lewat pengumuman resmi, jadi jadwalnya masih bisa mundur."],
       en: ["Floor 4 is planned for Saturday, 2 January", "The developer mentioned it in the Discord chat, not in an official announcement, so it can still slip."],
@@ -78,7 +78,7 @@ export default {
   kelas: {
     topik: true,
     judul: { id: "Panduan per topik", en: "Guides by topic" },
-    ket: { id: "Halaman bergambar yang lebih rinci: build dengan pasukan Monarch dan skill boss, lalu drop Krampus, senjata, dan Forge.", en: "Illustrated pages with more detail: builds with the Monarch army and boss skills, then Krampus drops, weapons and the Forge." },
+    ket: { id: "Halaman bergambar yang lebih rinci: build, drop Krampus dan senjata, boss utama dari Floor 1 sampai The Underworld, dan rute leveling sampai 200.", en: "Illustrated pages with more detail: builds, Krampus drops and weapons, the main bosses from Floor 1 to The Underworld, and the leveling route to 200." },
   },
   kreditGambar: { id: "Gambar dari dalam game berasal dari screenshot pemain di Discord resminya, dipotong tanpa chat dan nama.", en: "In-game pictures come from players' screenshots on the official Discord, cropped to leave out chat and names." },
   angka: [
@@ -98,20 +98,7 @@ export default {
     buildSingkat,
     krampus,
     naikLevel,
-    {
-      judul: { id: "Semua boss Floor 3", en: "Every Floor 3 boss" },
-      ket: { id: "Dari catatan update dan peta yang dibagikan developer, 20 Desember 2026. XP, health, dan damage sebagian boss diubah pada 23 Desember WIB. Angkanya ada di bagian balance Floor 3.", en: "From the developer's update notes and map, 20 December 2026. XP, health and damage changed for some bosses on 22 December. See the Floor 3 balance section for the numbers." },
-      baris: [
-        { nama: "Varkesh", id: "Level 120, di Sunken Observatory. Quest-nya diambil di kota, di sisi yang menghadap gurun.", en: "Level 120, at the Sunken Observatory. His quest starts in town, on the side facing the desert." },
-        { nama: "Centaur", id: "Level 140, di Dragon Ruins.", en: "Level 140, at the Dragon Ruins." },
-        { nama: "Sun Sphinx", id: "Level 146, di Dry Aqueduct. Quest-nya juga diambil di kota.", en: "Level 146, at the Dry Aqueduct. This quest starts in town too." },
-        { nama: "Dune Worm", id: "Level 150, di Cliff Dunes. World boss ini punya peluang muncul tiap 30 menit, 50% menurut seorang tester, atau bisa dipanggil lewat Store. Ikut mengalahkannya memberi title Desert Hero.", en: "Level 150, at the Cliff Dunes. This world boss has a chance to rise every 30 minutes, 50% according to a tester, or can be summoned from the Store. Helping to slay it gives the Desert Hero title." },
-        { nama: "Anubis", id: "Level 160, boss terakhir floor ini di The Last Sun Dungeon. Mengalahkannya memberi title Desert Conqueror.", en: "Level 160, the floor's final boss in The Last Sun Dungeon. Defeating him gives the Desert Conqueror title." },
-        { nama: "Minotaur Warlord", id: "Level 168, menunggu di Court of Apis di dalam dungeon yang sama.", en: "Level 168, waiting in the Court of Apis inside the same dungeon." },
-        { nama: "Tusk", id: "Punya dungeon baru dengan drop rate 2 kali lipat dari Floor 2. Bicara dengan anggota Hunter Association di kota.", en: "Has a new dungeon with double his Floor 2 drop rates. Talk to the Hunter Association member in town." },
-        { nama: "Cerberus, Overlord", id: "Di The Underworld. Jalannya ada di bagian The Underworld.", en: "In The Underworld. The route is in the Underworld section." },
-      ],
-    },
+    lokasi,
     {
       judul: { id: "Balance Floor 3: XP naik, boss lebih lemah", en: "Floor 3 balance: more XP, weaker bosses" },
       ket: { id: "Dari catatan developer, 23 Desember 2026, 04.33 WIB. Semua angka dibandingkan dengan sebelum update itu.", en: "From the developer's notes, 22 December 2026, 21:33 UTC. Every number is compared with before that update." },
@@ -159,33 +146,6 @@ export default {
         { nama: "Rocknose", id: "Level 144.", en: "Level 144." },
         { nama: "Armored Armadillo", id: "Level 156, di ujung gurun dan di depan pintu The Last Sun Dungeon.", en: "Level 156, at the far end of the desert and in front of The Last Sun Dungeon door." },
         { nama: "Shadow", id: "Monarch bisa membangkitkan monster biasa di gurun ini sebagai shadow.", en: "Monarchs can raise the regular monsters of this desert as shadows." },
-      ],
-    },
-    underworld,
-    {
-      judul: { id: "Boss rahasia Floor 1: Vespera", en: "Floor 1 secret boss: Vespera" },
-      ket: { id: "Disebut juga The Gloomweaver. Kamu harus level 30 ke atas.", en: "Also known as The Gloomweaver. You need to be level 30 or higher." },
-      baris: [
-        { nama: { id: "Langkah 1", en: "Step 1" }, id: "Pergi ke High Plateau.", en: "Go to the High Plateau." },
-        { nama: { id: "Langkah 2", en: "Step 2" }, id: "Cari kuburan di sana.", en: "Find the graveyard there." },
-        { nama: { id: "Langkah 3", en: "Step 3" }, id: "Ke belakang patung di tengah, lalu berdiri di atas makam yang nisannya patah.", en: "Go behind the statue in the middle and stand on the grave with the broken tombstone." },
-        { nama: { id: "Hadiah", en: "Drops" }, id: "Gloomweaver Scythe dengan skill Silkbind, Gloomweaver Regalia (Divine), Vespera's Cape (Divine), dan Gloom Silk.", en: "Gloomweaver Scythe with the Silkbind skill, Gloomweaver Regalia (Divine), Vespera's Cape (Divine) and Gloom Silk." },
-        { nama: { id: "Saat bertarung", en: "During the fight" }, id: "Ia menunggu di jaringnya dan turun begitu kamu mendekat. Jauhi lingkaran kuning tempat ia mendarat.", en: "She waits on her web and drops down when you come near. Watch for the yellow ring where she lands." },
-        { nama: { id: "Cara keluar", en: "Getting out" }, id: "Pilih LEAVE CAVE di tab Travel, atau tahan CLIMB OUT di ujung atas.", en: "Choose LEAVE CAVE in the Travel tab, or hold CLIMB OUT at the top of the climb." },
-        { nama: { id: "Waktu muncul", en: "Respawn" }, id: "3 menit, sejak 5 Desember 2026.", en: "3 minutes, since 5 December 2026." },
-      ],
-    },
-    lokasi,
-    {
-      judul: { id: "Boss rahasia Floor 2: The Crimson Knight", en: "Floor 2 secret boss: The Crimson Knight" },
-      ket: { id: "Dulu bernama Igris, jadi panduan lama masih memakai nama itu. Syaratnya level 64 dan sudah mengalahkan Rimefang Alpha.", en: "It used to be called Igris, so older guides still use that name. You need level 64 and a win over Rimefang Alpha." },
-      baris: [
-        { nama: { id: "Langkah 1", en: "Step 1" }, id: "Dari Emberhold, pergi ke ujung danau di bawah jembatan.", en: "From Emberhold, go to the start of the lake under the bridge." },
-        { nama: { id: "Langkah 2", en: "Step 2" }, id: "Ikuti bayangan menara yang terlihat di langit.", en: "Head for the tower, whose outline you can see in the sky." },
-        { nama: { id: "Langkah 3", en: "Step 3" }, id: "Masuk dan aktifkan beacon kalau belum.", en: "Go inside and activate the beacon if you have not yet." },
-        { nama: { id: "Langkah 4", en: "Step 4" }, id: "Naik tangga sampai ke kepala patung.", en: "Climb the stairs to the head of the statue." },
-        { nama: { id: "Langkah 5", en: "Step 5" }, id: "Berdiri di depannya dan ketik \"Honor me\" di chat, atau diam sekitar 10 detik. Diam saja lebih aman, karena ada pemain yang ditegur Roblox sesudah mengetiknya.", en: "Stand in front of it and say \"Honor me\" in the chat, or stand still for about 10 seconds. Waiting is safer, since some players got a Roblox warning for typing it." },
-        { nama: { id: "Hadiah", en: "Drops" }, id: "Crimson Broadsword dan Crimson Armor. Shadow Armor dengan 1180 health juga bisa keluar, tapi peluangnya cuma 0.01%.", en: "The Crimson Broadsword and Crimson Armor. Shadow Armor with 1180 health can drop too, but only at 0.01%." },
       ],
     },
     afk,
