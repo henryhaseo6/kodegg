@@ -18,6 +18,15 @@ export const UKURAN = {
   "odds-v1": [783, 356],
   "prestige-skins": [732, 334],
   "v-incubator": [196, 134],
+  "mission-cards": [745, 178],
+  "payday": [712, 537],
+  "upgrades-body": [411, 177],
+  "garage": [801, 204],
+  "materials": [622, 181],
+  "police-ranks": [809, 419],
+  "map-downtown": [489, 286],
+  "map-legend": [414, 743],
+  "seals-fits": [325, 156],
 };
 export const g = (nama, id, en, penuh = false) => {
   const u = UKURAN[nama];

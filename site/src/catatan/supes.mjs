@@ -11,12 +11,15 @@
 // kemampuan yang sama (laser, terbang; perisai). Patch 25 Des memakai kedua nama Homelander untuk satu bug yang sama.
 // Sengaja TIDAK ditulis: harga Robux, nama staf, lowongan, urusan internal server. Tak ada yang diuji di dalam game.
 // Trello resminya (file ekspor dari pemilik situs, 27 Des 2026; terakhir diubah 25 Des 01.09 UTC) dipakai untuk peluang, prestige, tombol, dan
-// hadiah kode; halaman per topiknya di supes-power.mjs, supes-serum.mjs, supes-cyberware.mjs, dan supes-anti-supe.mjs.
+// hadiah kode; halaman per topiknya di supes-power.mjs, supes-serum.mjs, supes-cyberware.mjs, supes-anti-supe.mjs, supes-misi.mjs, supes-uang.mjs, dan supes-peta.mjs.
 import { antiSupe } from "./supes-anti-supe.mjs";
 import { cyberware } from "./supes-cyberware.mjs";
 import { ikon } from "./supes-gambar.mjs";
+import { misi } from "./supes-misi.mjs";
+import { peta } from "./supes-peta.mjs";
 import { power } from "./supes-power.mjs";
 import { serum } from "./supes-serum.mjs";
+import { uang } from "./supes-uang.mjs";
 
 const t = (id, en) => ({ id, en });
 const gbr = (nama, id, en) => ({ src: `/assets/catatan/supes/${nama}.webp`, lebar: 768, tinggi: 432, id, en });
@@ -41,7 +44,7 @@ export default {
   },
   gambarMilik: "bird game okey",
   gambarAsal: t("dari halaman resminya di Roblox", "comes from its official Roblox page"),
-  diperbarui: "2026-12-27T10:54:00Z",
+  diperbarui: "2026-12-27T12:13:00Z",
   ringkas: t(
     "SUPES adalah game pertarungan open world di Roblox dari grup bird game okey. Kamu mulai sebagai penjahat biasa, membeli senjata dan mobil, merampok bank bersama crew, lalu melawan para supe atau menjadi salah satunya lewat Serum V. Mati berarti kehilangan sebagian besar barang yang tidak diasuransikan. Rilis 4 Desember 2026, gamenya sudah dikunjungi lebih dari 3 juta kali.",
     "SUPES is an open world fighting game on Roblox by the group bird game okey. You start as an ordinary criminal, buy guns and cars, rob banks with your crew, and then fight the supes or become one with Serum V. Dying costs you most of the loot you have not insured. Released on 4 December 2026, it has already passed 3 million visits.",
@@ -69,7 +72,7 @@ export default {
   kelas: {
     topik: true,
     judul: t("Panduan per topik", "Guides by topic"),
-    ket: t("Halaman bergambar yang lebih rinci: tombol tiap power, peluang serum dan prestige, semua implan, serta cara melawan supe tanpa power.", "Illustrated pages with more detail: the buttons of every power, serum odds and prestige, every implant, and how to fight supes without a power."),
+    ket: t("Halaman bergambar yang lebih rinci: tombol tiap power, peluang serum dan prestige, semua implan, cara melawan supe tanpa power, bayaran semua misi, cara naik level, dan peta kotanya.", "Illustrated pages with more detail: the buttons of every power, serum odds and prestige, every implant, how to fight supes without a power, the pay of every mission, how to level up, and the city map."),
   },
   tabel: [
     {
@@ -136,6 +139,30 @@ export default {
       utama: { id: "Gambar resmi SUPES: tiga perampok bersenjata di ruang brankas, dengan supe bermata merah di belakang mereka", en: "Official SUPES artwork: three armed robbers in a bank vault with a red-eyed supe behind them" },
       fakta: [[t("Rare Dealer", "Rare Dealer"), t("Tiap 30 menit", "Every 30 minutes")], [t("Lokasi", "Places"), t("4", "4")], [t("Peluru khusus", "Special rounds"), t("5 jenis", "5 kinds")]],
     }),
+    halaman("missions", "Missions", misi, {
+      judul: t("Panduan Misi & Heist SUPES", "SUPES Missions & Heists Guide"),
+      topik: t("Bayaran, XP & Drop", "Pay, XP & Drops"),
+      kartu: t("Bayaran dan drop semua misi dan heist", "Pay and drops of every mission and heist"),
+      ringkas: t("Cash, XP, Gems, dan drop semua misi SUPES, alat untuk tiap heist, dan bayaran world event.", "Cash, XP, Gems and drops of every SUPES mission, what to bring to each heist, and world event pay."),
+      utama: { id: "Gambar resmi SUPES: perampok melayang di atas jalan penuh mobil polisi", en: "Official SUPES artwork: a robber high above a street full of police cars" },
+      fakta: [[t("Heist terbuka", "Heists open"), t("Level 10", "Level 10")], [t("Heist terbesar", "Top heist"), t("$37,500", "$37,500")], [t("Pro Server", "Pro Server"), t("Level 15", "Level 15")]],
+    }),
+    halaman("money-leveling", "Money & Level", uang, {
+      judul: t("Panduan Uang & Level SUPES", "SUPES Money & Leveling Guide"),
+      topik: t("XP, Gems & Upgrade", "XP, Gems & Upgrades"),
+      kartu: t("XP terbesar, payday, Gems gratis, dan upgrade", "Most XP, payday, free Gems and upgrades"),
+      ringkas: t("Misi dengan XP terbesar, payday, tempat menjual loot, Gems tanpa Robux, dan cara menjaga barangmu.", "The missions with the most XP, payday, where to sell loot, Gems without Robux, and how to keep your gear."),
+      utama: { id: "Gambar resmi SUPES: supe berperisai mengangkat mobil merah di atas kepalanya", en: "Official SUPES artwork: a supe with a shield lifting a red car above his head" },
+      fakta: [[t("XP misi terbesar", "Most mission XP"), t("6,000", "6,000")], [t("Upgrade", "Upgrades"), t("14", "14")], [t("ATM", "ATMs"), t("24", "24")]],
+    }),
+    halaman("map", "Map & City", peta, {
+      judul: t("Peta & Kota SUPES", "SUPES Map & City Guide"),
+      topik: t("Tempat, Rumah & Polisi", "Places, Homes & Police"),
+      kartu: t("Letak toko, harga rumah, dan pangkat polisi", "Shop locations, home prices and police ranks"),
+      ringkas: t("Letak bank, Garage, Scrapyard, dan Ironworks di map SUPES, harga rumah, gudang crew, dan pangkat polisi.", "Where the bank, Garage, Scrapyard and Ironworks are on the SUPES map, plus home prices, warehouses and police ranks."),
+      utama: { id: "Map SUPES: Downtown, Harbor, dan East End dengan ikon tokonya", en: "The SUPES map: Downtown, Harbor and East End with their shop icons" },
+      fakta: [[t("Gun store", "Gun stores"), t("5", "5")], [t("Rumah termurah", "Cheapest home"), t("$15,000", "$15,000")], [t("Jadi polisi", "Join the police"), t("Level 5", "Level 5")]],
+    }),
     {
       judul: t("Serum V, V-1, dan Rokakaka", "Serum V, V-1 and Rokakaka"),
       ket: t("Dari catatan update resmi. Peluang yang tidak ditulis developer tidak kami tebak.", "From the official update notes. We do not guess odds the developer never published."),
@@ -154,10 +181,10 @@ export default {
       ket: t("Dari catatan update resmi, 6 sampai 14 Desember.", "From the official update notes, 6 to 14 December."),
       baris: [
         { nama: t("Pesawat Serum V", "Serum V plane"), id: "Tembak jatuh pesawatnya. Satu case berisi 3 dosis.", en: "Shoot the plane down. One case holds 3 doses." },
-        { nama: "Fight a Supe", id: "Misi mulai level 15 untuk mengumpulkan bahan Serum V.", en: "A mission from level 15 that pays Serum V materials." },
-        { nama: "Lab Raid", id: "Tidak lagi gagal kalau kamu mati. Sampelnya jatuh di tempat kamu mati.", en: "It no longer fails when you die. The samples drop where you fell." },
-        { nama: "Crafting", id: "Bahannya dari misi, loot, dan pesawat.", en: "Materials come from missions, loot and planes." },
-        { nama: t("Login harian", "Daily login"), id: "Hari ke-3 memberi Temp V, hari ke-7 memberi Serum V case.", en: "Day 3 gives Temp V and day 7 gives a Serum V case." },
+        { nama: "Fight a Supe", kelas: "missions", id: "Misi mulai level 15 untuk mengumpulkan bahan Serum V.", en: "A mission from level 15 that pays Serum V materials." },
+        { nama: "Lab Raid", kelas: "missions", id: "Tidak lagi gagal kalau kamu mati. Sampelnya jatuh di tempat kamu mati.", en: "It no longer fails when you die. The samples drop where you fell." },
+        { nama: "Crafting", kelas: "map", id: "Bahannya dari misi, loot, dan pesawat.", en: "Materials come from missions, loot and planes." },
+        { nama: t("Login harian", "Daily login"), kelas: "money-leveling", id: "Hari ke-3 memberi Temp V, hari ke-7 memberi Serum V case.", en: "Day 3 gives Temp V and day 7 gives a Serum V case." },
         { nama: "Supe Pass", id: "Tier 5 jalur gratis berisi Serum V case.", en: "Tier 5 of the free track is a Serum V case." },
         { nama: "V incubator", id: "Dibuat di rare dealer untuk mencoba mengembalikan power yang hilang. Makin murni, makin besar peluangnya.", en: "Crafted at the rare dealer to try to win back a lost power. The purer it is, the better the chance." },
       ],
@@ -206,13 +233,13 @@ export default {
       judul: t("Melindungi barangmu", "Protecting your loot"),
       ket: t("Mati membuat barang yang tidak diasuransikan hilang.", "Dying costs you the loot you have not insured."),
       baris: [
-        { nama: t("Asuransi", "Insurance"), id: "Yang pertama gratis di bank.", en: "Your first one is free at the bank." },
+        { nama: t("Asuransi", "Insurance"), kelas: "money-leveling", id: "Yang pertama gratis di bank.", en: "Your first one is free at the bank." },
         { nama: "Vault", id: "Membobol vault orang butuh minimal 40 detik.", en: "Breaking into someone's vault takes at least 40 seconds." },
         { nama: "Fortify", id: "Bayar gems untuk mengunci sampai setengah isi vault dan uangmu. Barangnya bisa kamu pilih sendiri.", en: "Pay gems to lock up to half of your vault items and cash. You choose which items." },
         { nama: "Carry weight", id: "Mulai dari 15 dan bisa naik ke 30 lewat mastery Strong Back.", en: "Starts at 15 and goes up to 30 with the Strong Back mastery." },
         { nama: "NPC", id: "Kalau kamu mati terutama karena NPC, barangmu tidak hilang.", en: "If NPCs did most of the damage, you keep your items." },
         { nama: "Restart server", id: "Tidak dihitung sebagai combat log.", en: "Does not count as a combat log." },
-        { nama: t("Slot karakter", "Character slots"), id: "Sampai 10 slot sejak 24 Desember, dan slot 3 bisa dibeli dengan gems. Mobil, rumah, dan livery dipakai bersama, tapi barang simpanan terpisah untuk tiap karakter.", en: "Up to 10 slots since 24 December, and slot 3 can be bought with gems. Cars, homes and liveries are shared, but stashed items stay separate for each character." },
+        { nama: t("Slot karakter", "Character slots"), kelas: "map", id: "Sampai 10 slot sejak 24 Desember, dan slot 3 bisa dibeli dengan gems. Mobil, rumah, dan livery dipakai bersama, tapi barang simpanan terpisah untuk tiap karakter.", en: "Up to 10 slots since 24 December, and slot 3 can be bought with gems. Cars, homes and liveries are shared, but stashed items stay separate for each character." },
         { nama: t("Barang dari kode", "Items from codes"), id: "Bertanda \"code\", tidak bisa dijatuhkan atau di-trade.", en: "Marked \"code\", and cannot be dropped or traded." },
       ],
     },
@@ -222,11 +249,11 @@ export default {
       baris: [
         { nama: t("Di bawah level 8", "Below level 8"), id: "Pemula dilindungi dari PvP. Tapi crate dan heist otomatis menyalakan PvP-mu.", en: "Rookies are protected from PvP. Crates and heists switch your PvP on automatically, though." },
         { nama: t("Loot misi", "Mission loot"), id: "Sejak 27 Desember mengambil loot misi menyalakan PvP-mu, dan loot tidak bisa diambil saat spawn protection masih aktif. Kalau mission case ditahan atau dibawa terbang menjauh, drop timer berjalan dan anggota crew boleh mengambilnya.", en: "Since 27 December, picking up mission loot turns your PvP on, and you cannot take loot while you have spawn protection. Stalling with a mission case or flying off with it starts a drop timer and lets crewmates take it." },
-        { nama: "Level 10", id: "Semua heist terbuka, dan peluru anti-supe bisa dibuat.", en: "All heists open up, and anti-supe rounds can be crafted." },
+        { nama: "Level 10", kelas: "missions", id: "Semua heist terbuka, dan peluru anti-supe bisa dibuat.", en: "All heists open up, and anti-supe rounds can be crafted." },
         { nama: "Level 15", id: "Misi Fight a Supe dan Pro Server terbuka.", en: "The Fight a Supe mission and Pro Servers open up." },
-        { nama: "Pro Server", id: "PvP selalu menyala. Bayaran misi dan bounty lebih besar, dan world event 25% lebih sering.", en: "PvP is always on. Missions and bounties pay more, and there are 25% more world events." },
-        { nama: "Bank heist", id: "Misi pengintaian cukup diselesaikan sekali, lalu bank heist terbuka seterusnya.", en: "Do the scouting mission once and the bank heist stays unlocked." },
-        { nama: t("Main bareng teman", "Playing with friends"), id: "Bonus 15% cash dan XP bersama teman atau anggota crew.", en: "15% more cash and XP with friends or crewmates." },
+        { nama: "Pro Server", kelas: "missions", id: "PvP selalu menyala. Bayaran misi dan bounty lebih besar, dan world event 25% lebih sering.", en: "PvP is always on. Missions and bounties pay more, and there are 25% more world events." },
+        { nama: "Bank heist", kelas: "missions", id: "Misi pengintaian cukup diselesaikan sekali, lalu bank heist terbuka seterusnya.", en: "Do the scouting mission once and the bank heist stays unlocked." },
+        { nama: t("Main bareng teman", "Playing with friends"), kelas: "money-leveling", id: "Bonus 15% cash dan XP bersama teman atau anggota crew.", en: "15% more cash and XP with friends or crewmates." },
         { nama: t("Isi server", "Server size"), id: "Paling banyak 30 pemain.", en: "Up to 30 players." },
       ],
     },
@@ -237,10 +264,10 @@ export default {
         { nama: "Santa", id: "Terbang tiap setengah jam dan menjatuhkan kado. Dia bisa ditembak jatuh. Supe yang bisa terbang boleh membawa kadonya sambil terbang ke pohon.", en: "Flies over every half hour and drops presents. You can shoot him down. Supes who can fly may carry the presents to the tree in the air." },
         { nama: "Supe Slayer", kelas: "anti-supe", id: "Boss yang menjatuhkan Supe Slayer sword. Armor dan mask-nya punya peluang 1%. Sejak 26 Desember, mengambil Supe Slayer sword kedua memberi pilihan: isi ulang nyawa milikmu atau tukar.", en: "A boss who drops the Supe Slayer sword. His armor and mask have a 1% drop chance. Since 26 December, picking up a second Supe Slayer sword asks whether to replenish the lives on yours or swap them." },
         { nama: "Rare Dealer", kelas: "anti-supe", id: "Muncul tiap 30 menit selama 8 menit di salah satu dari 4 tempat. Ia menjual senjata berat, pedang Supe Slayer, dan blowtorch.", en: "Appears every 30 minutes for 8 minutes in one of 4 places. He sells heavy weapons, the Supe Slayer sword and the blowtorch." },
-        { nama: "Supe Raid", id: "World event sejak 14 Desember.", en: "A world event since 14 December." },
-        { nama: "Supermax Breakout", id: "World event sejak 14 Desember, dulu bernama Supe Jailbreak. Kawal tahanannya ke helipad Oil Rig, atau buru dia.", en: "A world event since 14 December, first called Supe Jailbreak. Escort the prisoner to the Oil Rig helipad, or hunt him down." },
-        { nama: "Vigil Express", id: "Heist kereta lapis baja sejak 24 Desember, dengan helikopter dan pilihan untuk membuat keretanya keluar rel. Cooldown-nya kembali 30 menit sejak 27 Desember.", en: "An armoured train heist since 24 December, with helicopters and the option to derail the train. Its cooldown is back to 30 minutes since 27 December." },
-        { nama: "Raid Sub-Level 4", id: "Heist baru lainnya: menyerbu black site di dalam sewers.", en: "The other new heist: a raid on a black site in the sewers." },
+        { nama: "Supe Raid", kelas: "missions", id: "World event sejak 14 Desember.", en: "A world event since 14 December." },
+        { nama: "Supermax Breakout", kelas: "missions", id: "World event sejak 14 Desember, dulu bernama Supe Jailbreak. Kawal tahanannya ke helipad Oil Rig, atau buru dia.", en: "A world event since 14 December, first called Supe Jailbreak. Escort the prisoner to the Oil Rig helipad, or hunt him down." },
+        { nama: "Vigil Express", kelas: "missions", id: "Heist kereta lapis baja sejak 24 Desember, dengan helikopter dan pilihan untuk membuat keretanya keluar rel. Cooldown-nya kembali 30 menit sejak 27 Desember.", en: "An armoured train heist since 24 December, with helicopters and the option to derail the train. Its cooldown is back to 30 minutes since 27 December." },
+        { nama: "Raid Sub-Level 4", kelas: "missions", id: "Heist baru lainnya: menyerbu black site di dalam sewers.", en: "The other new heist: a raid on a black site in the sewers." },
         { nama: "Wanted", id: "Sampai 6 bintang sejak 24 Desember. SWAT bisa mendobrak rumahmu, jalan bisa diblokade, dan supe officer datang di bintang 5. Polisi juga bisa disuap.", en: "Up to 6 stars since 24 December. SWAT can breach your home, roads get blocked, and supe officers show up at 5 stars. You can also pay the cops off." },
       ],
     },

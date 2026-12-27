@@ -80,7 +80,7 @@ test("berakhir segera: judul yang cuma mengumumkan update dilewati", () => {
 });
 
 test("berakhir segera: selang-seling Roblox dan mobile, satu per game, yang jauh dan game tutup tidak ikut", () => {
-  const feed = [["gi", 28], ["gi", 27], ["zzz", 27.5]].map(([game, h]) => ({ kind: "event", game, gameName: game, title: `\uFFFD ${game}${h}`, startsAt: "2026-12-20T00:00:00Z", endsAt: new Date(Date.parse("2026-12-01T00:00:00Z") + (h - 1) * 86400e3).toISOString() }));
+  const feed = [["gi", 28], ["gi", 27], ["zzz", 27.5]].map(([game, h]) => ({ kind: "event", game, gameName: game, title: `\uFFFD ${game}${h} \uD83C`, startsAt: "2026-12-20T00:00:00Z", endsAt: new Date(Date.parse("2026-12-01T00:00:00Z") + (h - 1) * 86400e3).toISOString() }));
   const g = (id, players, x = {}) => ({ id, slug: id, name: id, icon: `/${id}.png`, players, indexable: true, ...x });
   const jalan = Object.fromEntries(["ramai", "sepi", "tutup", "jauh"].map((id) => [id, [ev(id, "2026-12-20T00:00:00Z", id === "jauh" ? "2027-01-20T00:00:00Z" : "2026-12-28T00:00:00Z", "2X Weekend")]]));
   const r = berakhirSegera({ feed, jalan, roblox: [g("sepi", 1), g("ramai", 9), g("tutup", 99, { hilang: true }), g("jauh", 50)] }, "en", NOW);
