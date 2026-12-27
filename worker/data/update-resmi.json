@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T05:06:47.391Z",
+ "updatedAt": "2026-12-27T05:12:14.454Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -1459,6 +1459,21 @@
    }
   ],
   "ba": [
+   {
+    "id": "1586611473222864976",
+    "waktu": "2026-12-27T04:26:00.847Z",
+    "url": "https://discord.com/channels/890474004094263357/909652005612560425/1586601020241477652",
+    "jenis": "event",
+    "sampai": "2026-12-29",
+    "judul": {
+     "id": "Say-Bing! Immortalized dan Grand Assault Shiro & Kuro",
+     "en": "Say-Bing! Immortalized and Shiro & Kuro Grand Assault"
+    },
+    "isi": {
+     "id": "Event Story Say-Bing! Immortalized, Mini Story The Road to the Dragon Palace (Ep. 1–2), dan Grand Assault Shiro & Kuro (Urban Warfare) hadir 29 Desember 2026 02:00 UTC. Joint Firing Drill: Shooting Drill berakhir 28 Desember 2026 19:00 UTC. Tanpa maintenance.",
+     "en": "Event Story Say-Bing! Immortalized, Mini Story The Road to the Dragon Palace (Ep. 1–2), and Grand Assault Shiro & Kuro (Urban Warfare) arrive 29 December 2026 02:00 UTC. Joint Firing Drill: Shooting Drill ends 28 December 2026 19:00 UTC. No maintenance."
+    }
+   },
    {
     "id": "1583426612471398422",
     "waktu": "2026-12-18T09:33:02.218Z",
@@ -13319,7 +13334,10 @@
   "1586597917584527462": "0727b794666a",
   "1586599971841515703": "10339d70f9ef",
   "1586599972332380224": "9741feb377c9",
-  "1586609693714719829": "b25c7354a91d"
+  "1586609693714719829": "b25c7354a91d",
+  "1586611473222864976": "1291b6fe0e4c",
+  "1586611596342464632": "821cb7951652",
+  "1584788493291229205": "35212dff07cf"
  },
  "ditahan": []
 }
