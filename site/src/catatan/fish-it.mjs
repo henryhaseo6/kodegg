@@ -16,7 +16,7 @@ export default {
       en: "Charybdis boss times, how to craft the Withering and Voidspire Rods, SECRET fish locations, charms and halo colors.",
     },
   },
-  diperbarui: "2026-12-26T03:24:00Z",
+  diperbarui: "2026-12-27T03:23:00Z",
   ringkas: {
     id: "Fish It! adalah game memancing di Roblox dari Fish Atelier. Kamu menjelajahi pulau, mengumpulkan rod, dan memburu ikan dengan lebih dari 1 juta variasi. Gamenya ada sejak Oktober 2024 dan sudah dikunjungi 4,8 miliar kali. Kebanyakan kodenya memberi kosmetik, dan baru bisa ditukar mulai level 10.",
     en: "Fish It! is a Roblox fishing game by Fish Atelier. You explore islands, collect rods and hunt fish with more than 1 million variations. It has been around since October 2024 and has passed 4.8 billion visits. Most of its codes give cosmetics, and you need level 10 to redeem them.",
@@ -39,9 +39,9 @@ export default {
       en: ["Jolly mutation, 24 December 17:00 UTC to 26 December 08:00 UTC", "This limited mutation is only found on Mythic+ fish. It gives them a Santa hat and a pink and red color scheme."],
     },
     {
-      sampai: "2026-12-27T05:00:00Z",
-      id: ["Christmas Week 3 mulai 27 Desember, 09.00 WIB", "Halaman event resminya di Roblox menyebut SECRET baru bernama Icebreaker. Isi lainnya belum diumumkan."],
-      en: ["Christmas Week 3 starts 27 December, 02:00 UTC", "The official Roblox event page mentions a new Icebreaker SECRET. The rest has not been announced yet."],
+      sampai: "2026-12-31T23:59:59Z",
+      id: ["Kode NEWYEARS27 bisa ditukar mulai 31 Desember", "Hadiahnya 2027 Firework Crown halo. Developer tidak menyebut jamnya."],
+      en: ["The NEWYEARS27 code can be redeemed from 31 December", "It gives a 2027 Firework Crown halo. The developer did not give a time."],
     },
     {
       sampai: "2027-01-10T02:00:00Z",
@@ -50,12 +50,13 @@ export default {
     },
   ],
   ejaan: [
+    { kode: "NEWYEARS27", id: "huruf besar semua, diakhiri angka 27, dan baru bisa ditukar mulai 31 Desember", en: "all capitals, ends with the number 27, and only works from 31 December" },
     { kode: "2NDBIRTHDAY", id: "diawali angka 2, lalu huruf besar semua", en: "starts with the number 2, then all capitals" },
     { kode: "ELEMENTAL26", id: "diakhiri angka 26", en: "ends with the number 26" },
   ],
   ditolak: {
-    id: "Pastikan kamu sudah level 10. Kolom kodenya ada di bagian paling bawah menu Shop.",
-    en: "Make sure you are level 10. The code box is at the very bottom of the Shop menu.",
+    id: "NEWYEARS27 baru bisa ditukar mulai 31 Desember. Untuk kode lain, pastikan kamu sudah level 10. Kolom kodenya ada di bagian paling bawah menu Shop.",
+    en: "NEWYEARS27 can only be redeemed from 31 December. For the other codes, make sure you are level 10. The code box is at the very bottom of the Shop menu.",
   },
   angka: [
     {
@@ -91,6 +92,20 @@ export default {
         { nama: "Snowflakes", id: "Didapat dengan memancing di Winter Cavern. Tukar ke Snowman Salesman dengan topi, syal, dan hiasan lain untuk boneka saljumu.", en: "Earned by fishing in the Winter Cavern. Spend them at the Snowman Salesman on hats, scarves and more for your snowman." },
         { nama: "Snowfall Class", id: "Masuk ke class spins biasa, cuma untuk waktu terbatas.", en: "Added to the normal class spins for a limited time." },
         { nama: "Christmas Pet Egg", id: "Menggantikan telur Steampunk dengan pet Natal.", en: "Replaces the Steampunk eggs with Christmas ones." },
+      ],
+    },
+    {
+      judul: { id: "Santa's Workshop dan kegiatan Natal terbaru", en: "Santa's Workshop and the newest Christmas activities" },
+      ket: { id: "Dari update Christmas Part 3.", en: "From the Christmas Part 3 update." },
+      baris: [
+        { nama: "Santa's Workshop", id: "Pemberhentian baru di Christmas Train. Terowongan setelah Yeti's Cavern terkunci, jadi bicara dengan conductor di sana, lalu pancing Workshop Key untuk membuka jalannya.", en: "A new stop on the Christmas Train. The tunnel past Yeti's Cavern is locked, so talk to the conductor there, then fish up the Workshop Key to open the way." },
+        { nama: "Build-a-Wreath", id: "Temui Holly di workshop dan hias wreath dengan ornaments, pine cones, bows, dan lights. Bisa dipegang atau digantung di aquarium.", en: "Visit Holly in the workshop and decorate a wreath with ornaments, pine cones, bows and lights. Hold it in your hand or hang it in your aquarium." },
+        { nama: "Present Rain", id: "Present jatuh di Christmas Island selama 10 menit pertama setiap jam. Tukar di Toy Factory dengan Coins, Ornaments, Potions, dan peluang langka mendapat boat Twin Vee Peppermint.", en: "Presents fall over Christmas Island for the first 10 minutes of every hour. Trade them in at the Toy Factory for Coins, Ornaments, Potions and a rare chance at the Twin Vee Peppermint boat." },
+        { nama: "Naughty or Nice List", id: "Cek daftar Santa sekali sehari. Nice memberi x2 Luck selama 60 menit. Naughty langka, tapi memberi Lump of Coal Lantern.", en: "Check Santa's list once a day. Nice gives x2 Luck for 60 minutes. Naughty is rare, but it comes with a Lump of Coal Lantern." },
+        { nama: "Lost Sleigh Bells Quest", id: "Temukan 8 bell di Christmas Island dengan mengikuti bunyi gemerincingnya. Hadiahnya Bells rod skin.", en: "Follow the jingling on Christmas Island and find all 8 bells to earn the Bells rod skin." },
+        { nama: "Send a Gift", id: "Beli Blobfish, Penguin, Dolphin, dan Whale Presents dari elves di Christmas Island, lalu kirim ke teman. Present-nya tetap terbungkus sampai 31 Desember, dan di tiap present ada lantern langka yang bisa ditemukan.", en: "Buy Blobfish, Penguin, Dolphin and Whale Presents from the elves on Christmas Island and send them to friends. They stay wrapped until 31 December, and each one has a rare lantern to find." },
+        { nama: "Forgotten Chest", id: "Winter skin chest baru, dengan FORGOTTEN rod skin sebagai isi teratasnya.", en: "A new winter skin chest with a FORGOTTEN rod skin at the very top." },
+        { nama: "Christmas Cannons", id: "Content creator bisa menembakkan present ke kerumunan. Ambil satu dan biarkan mengikutimu selama 3 jam untuk melihat isinya. Ada peluang mendapat Santa Hat Bobber yang langka.", en: "Content creators can fire presents at the crowd. Pick one up and let it follow you for 3 hours to see what is inside. You might get the rare Santa Hat Bobber." },
       ],
     },
     {
@@ -140,6 +155,7 @@ export default {
         { nama: "Mariana Trench", id: "Trench Warden (FORGOTTEN), di bagian terdalamnya.", en: "Trench Warden (FORGOTTEN), in its deepest depths." },
         { nama: { id: "Perairan Kohana", en: "Waters around Kohana" }, id: "Everbloom (FORGOTTEN).", en: "Everbloom (FORGOTTEN)." },
         { nama: { id: "Tempat lain", en: "Other places" }, id: "Coral Reaper di Stingray Shores, Panther Eel di Sisyphus Statue, Viridis Lurker di Sacred Temple, dan Elpirate Gran Maja di Crystal Depths.", en: "Coral Reaper at Stingray Shores, Panther Eel at Sisyphus Statue, Viridis Lurker in the Sacred Temple, and Elpirate Gran Maja in the Crystal Depths." },
+        { nama: "Yeti's Cavern", id: "Icebreaker Nessie, SECRET baru dari update Christmas Part 3. Developer tidak menyebut peluangnya.", en: "Icebreaker Nessie, a new SECRET from the Christmas Part 3 update. The developer did not give its odds." },
         { nama: { id: "Khusus saat event", en: "Only during events" }, id: "Glacial Serpent saat Glacial Serpent Hunt, satu ekor per event. Thunderzilla (FORGOTTEN) saat Thunderzilla Hunt. Satu ikan FORGOTTEN lagi di kolam Winter Cavern, 8 jam sesudah Yeti tumbang.", en: "Glacial Serpent during the Glacial Serpent Hunt, one per event. Thunderzilla (FORGOTTEN) during the Thunderzilla Hunt. One more FORGOTTEN fish in the Winter Cavern pool, for 8 hours after the Yeti goes down." },
       ],
     },
@@ -147,6 +163,7 @@ export default {
       judul: { id: "Pulau dan cara masuknya", en: "Islands and how to get in" },
       ket: { id: "Tempat yang butuh langkah khusus, dari yang terbaru.", en: "Places that need a special step, newest first." },
       baris: [
+        { nama: "Santa's Workshop", id: "Pancing Workshop Key untuk membuka terowongan setelah Yeti's Cavern.", en: "Fish up the Workshop Key to open the tunnel past Yeti's Cavern." },
         { nama: "Winter Cavern", id: "Naik Christmas Train dari pulau Natal, sesudah mengejar Golden Ticket milik Conductor.", en: "Ride the Christmas Train from the Christmas island, after chasing down the Conductor's Golden Ticket." },
         { nama: "Cloudstone Temple", id: "Kuil melayang di atas Highwind Isles. Bantu Inventor menyelesaikan Mine Radar. Science Laundromat di sana mencuci mutation dari ikanmu menjadi Mutation Essence.", en: "A floating temple above Highwind Isles. Help the Inventor finish his Mine Radar. The Science Laundromat there washes mutations off your fish into Mutation Essence." },
         { nama: "Highwind Isles", id: "Pecahkan teka-teki Lighthouse di dekat Elemental Island.", en: "Solve the Lighthouse puzzle off the coast of Elemental Island." },
