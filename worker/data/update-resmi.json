@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T06:32:04.534Z",
+ "updatedAt": "2026-12-27T07:12:05.471Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -9640,6 +9640,36 @@
   ],
   "supes": [
    {
+    "id": "1586638008801689772",
+    "waktu": "2026-12-27T06:49:55.650Z",
+    "url": "https://discord.com/channels/1571873730735382548/1574085233471398028/1586637237230108673",
+    "jenis": "update",
+    "judul": {
+     "id": "Perbaikan keybind dan anti-griefing mission case",
+     "en": "Keybind fixes and mission case anti-griefing"
+    },
+    "isi": {
+     "id": "Mission case kini punya anti-griefing, dan Homelander bisa dijatuhkan dengan 45 damage dalam 0.5s. Keybind yang bentrok di console dan pc diperbaiki.",
+     "en": "Mission cases now have anti-griefing, and Homelander can be shot down with 45 damage within 0.5s. Conflicting keybinds on console and pc were fixed."
+    },
+    "rincian": {
+     "id": [
+      "Keybind: bentrokan di console dan pc diperbaiki, termasuk cop supe jammer dengan respond to crime, raid routing, dan daftar tombol thermal vision yang terpotong di tv",
+      "Console: kursor tidak lagi macet di car radio dan kotak track id home radio, jadi music id bisa dimainkan lagi dengan controller",
+      "Mission case: kalau diulur atau dibawa terbang, muncul drop timer dan crewmate bisa mengambilnya. Mengambil mission loot menyalakan pvp, dan loot tidak bisa diambil saat spawn protection",
+      "Homelander: bisa dijatuhkan dengan 45 damage dalam 0.5s, tidak perlu satu tembakan 45+. Rifle seperti ak bisa menjatuhkannya lewat body shot",
+      "Grab: fast-flight grab Patriot kini mengenai semua pemain yang pvp-nya menyala"
+     ],
+     "en": [
+      "Keybinds: conflicts across console and pc were fixed, including cop supe jammer vs respond to crime, raid routing, and the thermal vision key list getting cut off on tv",
+      "Console: the cursor no longer gets stuck on the car radio and home radio track id box, so music ids can be played on controller again",
+      "Mission cases: stalling with one or flying off with it triggers a drop timer and lets crewmates take it. Picking up mission loot turns pvp on, and loot cannot be grabbed with spawn protection",
+      "Homelander: can be shot out of the sky by dealing 45 damage within 0.5s instead of a single 45+ shot. Rifles like the ak can knock him down on body shots",
+      "Grab: the Patriot's fast-flight grab now works on any player with pvp on"
+     ]
+    }
+   },
+   {
     "id": "1586274583160422462",
     "waktu": "2026-12-26T06:48:20.690Z",
     "url": "https://discord.com/channels/1571873730735382548/1574085233471398028/1586274451073540137",
@@ -13375,7 +13405,8 @@
   "1586619552693882926": "63ff3bf0ae8b",
   "1586619547815776300": "75b91518a234",
   "1586630012461776990": "c5177d9bd2dd",
-  "1586630189595492444": "08078035a82d"
+  "1586630189595492444": "08078035a82d",
+  "1586638008801689772": "dc7a41dfbafb"
  },
  "ditahan": []
 }
