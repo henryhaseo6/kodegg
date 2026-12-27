@@ -1577,6 +1577,91 @@
   },
   {
     "platform": "ROBLOX",
+    "id": "demon-soul-simulator",
+    "name": "Demon Soul Simulator",
+    "displayName": "[🎄] Demon Soul Simulator",
+    "slug": "demon-soul-simulator",
+    "players": 973,
+    "redeemNote": null,
+    "alias": null,
+    "rank": 973,
+    "newCodes": [
+      {
+        "game": "demon-soul-simulator",
+        "gameName": "Demon Soul Simulator",
+        "source": "RoCodes.gg",
+        "sources": [
+          "RoCodes.gg"
+        ],
+        "sourceUrls": {
+          "RoCodes.gg": "https://rocodes.gg/codes/demon-soul-simulator"
+        },
+        "code": "x26mythic10",
+        "reward": "10 Mythical Chests",
+        "date": "2026-12-25T09:02:02.864Z",
+        "endsAt": null,
+        "verified": false,
+        "firstSeenAt": "2026-12-27T18:53:08.673Z",
+        "fetchedAt": "2026-12-27T18:53:08.673Z",
+        "resmi": true
+      },
+      {
+        "game": "demon-soul-simulator",
+        "gameName": "Demon Soul Simulator",
+        "source": "RoCodes.gg",
+        "sources": [
+          "RoCodes.gg"
+        ],
+        "sourceUrls": {
+          "RoCodes.gg": "https://rocodes.gg/codes/demon-soul-simulator"
+        },
+        "code": "x26ginger24",
+        "reward": "24 Gingerbread Men",
+        "date": "2026-12-25T09:02:02.864Z",
+        "endsAt": null,
+        "verified": false,
+        "firstSeenAt": "2026-12-27T18:53:08.673Z",
+        "fetchedAt": "2026-12-27T18:53:08.673Z",
+        "resmi": true
+      }
+    ],
+    "activeCount": 2,
+    "fetchedAt": "2026-12-27T18:53:08.673Z",
+    "kodeResmi": [
+      "x26ginger24",
+      "x26mythic10"
+    ],
+    "allCodes": [
+      "x26mythic10",
+      "x26ginger24"
+    ],
+    "displayCodes": [
+      {
+        "code": "x26mythic10",
+        "reward": "10 Mythical Chests",
+        "isNew": true
+      },
+      {
+        "code": "x26ginger24",
+        "reward": "24 Gingerbread Men",
+        "isNew": true
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "x26mythic10",
+        "reward": "10 Mythical Chests",
+        "isNew": true
+      },
+      {
+        "code": "x26ginger24",
+        "reward": "24 Gingerbread Men",
+        "isNew": true
+      }
+    ]
+  },
+  {
+    "platform": "ROBLOX",
     "id": "dream-car-collection",
     "name": "Dream Car Collection",
     "displayName": "[💎X2] 💭Dream Car Collection",
