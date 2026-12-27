@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T14:58:00.385Z",
+ "updatedAt": "2026-12-27T15:21:12.517Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -8670,6 +8670,41 @@
   ],
   "roll-for-cars": [
    {
+    "id": "1586760726989577158",
+    "waktu": "2026-12-27T15:00:37.903Z",
+    "url": "https://www.roblox.com/events/4979015862328623789",
+    "jenis": "update",
+    "judul": {
+     "id": "Update 2.9: New Cars and More",
+     "en": "Update 2.9: New Cars and More"
+    },
+    "isi": {
+     "id": "Update 2.9 menambah 125 car baru, 5 car family baru termasuk 3 Police family, 10 level Rebirth, dan 10 lantai track.",
+     "en": "Update 2.9 adds 125 new cars, 5 new car families including 3 Police families, 10 Rebirth levels and 10 track floors."
+    },
+    "rincian": {
+     "id": [
+      "Car: 125 car baru",
+      "Car family: 5 family baru, 3 di antaranya Police",
+      "Rebirth: 10 level Rebirth baru",
+      "Track: 10 lantai track tambahan",
+      "Mutation: Celestial baru dengan pendapatan 100x",
+      "Balance: progression dan Luck diseimbangkan ulang",
+      "Bug: perbaikan bug dan optimasi"
+     ],
+     "en": [
+      "Cars: 125 new cars",
+      "Car families: 5 new families, 3 of them Police",
+      "Rebirth: 10 new Rebirth levels",
+      "Track: 10 additional track floors",
+      "Mutation: new Celestial mutation with 100x earnings",
+      "Balance: progression and Luck rebalanced",
+      "Fixes: bug fixes and optimizations"
+     ]
+    },
+    "besar": true
+   },
+   {
     "id": "1584935014645243916",
     "waktu": "2026-12-22T13:57:46.466Z",
     "url": "https://discord.com/channels/1561382357146144938/1561382360916688908/1584932969108213760",
@@ -13734,7 +13769,9 @@
   "1586747237885546658": "3074800650f5",
   "1586753442955919421": "4d6fbe087e0b",
   "1586753368292986964": "fc0749eb21e1",
-  "1586756246084657194": "d80b9dba4ccf"
+  "1586756246084657194": "d80b9dba4ccf",
+  "1586760568013529752": "745294422503",
+  "1586760726989577158": "5f0a4d719e10"
  },
  "ditahan": []
 }

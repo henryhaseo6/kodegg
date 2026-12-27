@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T14:58:00.396Z",
+ "updatedAt": "2026-12-27T15:21:12.533Z",
  "v": 1,
  "versi": 1,
  "temuan": [
@@ -48,6 +48,22 @@
      "jenis": "berubah",
      "kutipan": "Candy Canes have been replaced with GOLD!",
      "alasan": "Catatan bilang Candy Cane Mine dan Goblin Mine memakai Candy Cane, tapi pengumuman bilang Candy Canes sudah diganti GOLD di Goblin Gold Mine."
+    }
+   ]
+  },
+  {
+   "id": "1586760726989577158",
+   "game": "roll-for-cars",
+   "waktu": "2026-12-27T15:00:37.903Z",
+   "url": "https://www.roblox.com/events/4979015862328623789",
+   "poin": [
+    {
+     "no": "mendatang1",
+     "bagian": "Yang akan datang",
+     "teks": "Update 2.9 dan Admin Abuse 4, 27 Desember 22.00 WIB — Lebih dari 100 mobil baru, 22 container, 5 keluarga mobil (3 di antaranya Police), 10 level rebirth, 10 lantai track, dan mutation Celestial. Admin Abuse 4 dijadwalkan satu jam.",
+     "jenis": "berubah",
+     "kutipan": "23 new containers",
+     "alasan": "Catatan menulis Update 2.9 membawa 22 container, tapi pengumuman ini menyebut 23 new containers."
     }
    ]
   }
@@ -802,6 +818,7 @@
   "1586747237885546658": "3074800650f5",
   "1586753368292986964": "fc0749eb21e1",
   "1586753442955919421": "4d6fbe087e0b",
-  "1586746840315854952": "5005c0a3f2ce"
+  "1586746840315854952": "5005c0a3f2ce",
+  "1586760726989577158": "5f0a4d719e10"
  }
 }
