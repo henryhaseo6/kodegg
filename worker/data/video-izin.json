@@ -2,13 +2,18 @@
  "v": 1,
  "game": {
   "mobile:gov": {
-   "pada": "2026-12-27T11:21:56.864Z",
+   "pada": "2026-12-27T16:55:45.008Z",
    "ok": [
     "c49df0777b",
     "42fec0e549",
     "1f0e415719",
     "0cd97af167",
-    "623e27ffc2"
+    "623e27ffc2",
+    "9b2a5fa37d",
+    "12c941338a",
+    "4544461bb0",
+    "43b76f5330",
+    "6ba28848c0"
    ],
    "tahan": {
     "dc9d6b73dc": "COUNTER2027GIFT"
@@ -247,8 +252,24 @@
    ],
    "tahan": {}
   },
+  "roblox:anime-incursions": {
+   "pada": "2026-12-27T16:55:45.008Z",
+   "ok": [
+    "8f624feec1",
+    "eb4d05a754",
+    "4ccb4ec6a8",
+    "7120fc3667",
+    "d6a0f4a7ba",
+    "578f18739d",
+    "886eb6ab86",
+    "4048340fc6",
+    "c1e7bf7807",
+    "be5253256e"
+   ],
+   "tahan": {}
+  },
   "roblox:anime-nexus-rng-x": {
-   "pada": "2026-12-26T21:22:11.671Z",
+   "pada": "2026-12-27T16:55:45.008Z",
    "ok": [
     "510238d6e1",
     "2219d6e777",
@@ -259,7 +280,12 @@
     "0ed6afbdd0",
     "5fc35f5a99",
     "096e6aeacb",
-    "433789cb23"
+    "433789cb23",
+    "fe9b209494",
+    "4ba6f87631",
+    "c446f9953e",
+    "aeeb94ab31",
+    "cc7e3f14f4"
    ],
    "tahan": {}
   },
@@ -384,6 +410,13 @@
    ],
    "tahan": {}
   },
+  "roblox:backpacking": {
+   "pada": "2026-12-27T16:55:45.008Z",
+   "ok": [
+    "91d7898246"
+   ],
+   "tahan": {}
+  },
   "roblox:backrooms": {
    "pada": "2026-12-26T13:24:55.645Z",
    "ok": [
@@ -393,6 +426,13 @@
     "46d73211ac",
     "b5ed8850b9",
     "96a6621fc3"
+   ],
+   "tahan": {}
+  },
+  "roblox:backseat-offroad": {
+   "pada": "2026-12-27T16:55:45.008Z",
+   "ok": [
+    "7a84f60d36"
    ],
    "tahan": {}
   },
@@ -433,6 +473,13 @@
     "ad9fa9fdb8",
     "13fdbed30b",
     "e36aad7a02"
+   ],
+   "tahan": {}
+  },
+  "roblox:blast-through-buildings": {
+   "pada": "2026-12-27T16:55:45.008Z",
+   "ok": [
+    "a620c4d2a7"
    ],
    "tahan": {}
   },
@@ -642,6 +689,13 @@
    ],
    "tahan": {}
   },
+  "roblox:do-not-swerve": {
+   "pada": "2026-12-27T16:55:45.008Z",
+   "ok": [
+    "6c3bbe6270"
+   ],
+   "tahan": {}
+  },
   "roblox:drag-an-egg": {
    "pada": "2026-12-27T09:20:44.862Z",
    "ok": [
@@ -657,16 +711,17 @@
    "tahan": {}
   },
   "roblox:draw-to-score": {
-   "pada": "2026-12-26T15:22:08.376Z",
+   "pada": "2026-12-27T16:55:45.008Z",
    "ok": [
     "b5ad765d65",
     "4afb55bcd4",
-    "e158e2ccd3"
+    "e158e2ccd3",
+    "1f82bcc209",
+    "ea35284d2f",
+    "c9e5f1bac6",
+    "b30fa69f9a"
    ],
-   "tahan": {
-    "c9e5f1bac6": "3KLIKES",
-    "b30fa69f9a": "UPDATE2"
-   }
+   "tahan": {}
   },
   "roblox:dream-car-collection": {
    "pada": "2026-12-27T11:21:56.864Z",
@@ -851,13 +906,18 @@
    "tahan": {}
   },
   "roblox:grimwilds": {
-   "pada": "2026-12-26T04:21:33.660Z",
+   "pada": "2026-12-27T16:55:45.008Z",
    "ok": [
     "77d04ccdec",
     "54a7e169d2",
     "d27d3e98e7",
     "89eb5ef4c3",
-    "29437a5618"
+    "29437a5618",
+    "2c8fd49de5",
+    "6d9837a176",
+    "19e9ef68a9",
+    "f5b7e00f59",
+    "3ec9766568"
    ],
    "tahan": {}
   },
@@ -1180,7 +1240,7 @@
    }
   },
   "roblox:operation-z-day": {
-   "pada": "2026-12-26T03:22:37.253Z",
+   "pada": "2026-12-27T16:55:45.008Z",
    "ok": [
     "5c8ba79aef",
     "e882b134ec",
@@ -1191,7 +1251,9 @@
     "d994e77604",
     "ed2d7b449d",
     "f528f0960e",
-    "043747351b"
+    "043747351b",
+    "03caee2ad2",
+    "cbe63dfc82"
    ],
    "tahan": {}
   },
@@ -1413,6 +1475,13 @@
    ],
    "tahan": {}
   },
+  "roblox:roblox-promo": {
+   "pada": "2026-12-27T16:55:45.008Z",
+   "ok": [
+    "a7ea2c6cdd"
+   ],
+   "tahan": {}
+  },
   "roblox:roll-for-cars": {
    "pada": "2026-12-27T10:21:18.273Z",
    "ok": [
@@ -1599,12 +1668,13 @@
    "tahan": {}
   },
   "roblox:sols-rng": {
-   "pada": "2026-12-26T13:24:55.645Z",
+   "pada": "2026-12-27T16:55:45.008Z",
    "ok": [
     "01e271d37b",
     "ce161ba9f0",
     "9ea4fc68e6",
-    "b34fe72404"
+    "b34fe72404",
+    "b9d0d35d60"
    ],
    "tahan": {}
   },
@@ -1679,6 +1749,13 @@
    ],
    "tahan": {}
   },
+  "roblox:super-tag": {
+   "pada": "2026-12-27T16:55:45.008Z",
+   "ok": [
+    "22a0fb219b"
+   ],
+   "tahan": {}
+  },
   "roblox:superhero-doomsday-survival": {
    "pada": "2026-12-27T13:21:17.893Z",
    "ok": [
@@ -1686,6 +1763,18 @@
     "be100323b2",
     "f61a0797ef",
     "c143983a1c"
+   ],
+   "tahan": {}
+  },
+  "roblox:supes": {
+   "pada": "2026-12-27T16:55:45.008Z",
+   "ok": [
+    "dead0024ee",
+    "64bfaf5121",
+    "b2ddf16f38",
+    "a3685940cd",
+    "01b44e8820",
+    "f8202ecb70"
    ],
    "tahan": {}
   },
@@ -1777,15 +1866,32 @@
    ],
    "tahan": {}
   },
+  "roblox:throw-a-coin": {
+   "pada": "2026-12-27T16:55:45.008Z",
+   "ok": [
+    "0370addd48",
+    "096a37da28",
+    "c287f506fb",
+    "77c493064c",
+    "d48a23e0e0",
+    "69e93ce153",
+    "0d0bded0b1",
+    "1f8fd618c5"
+   ],
+   "tahan": {}
+  },
   "roblox:throw-an-egg-into-space": {
-   "pada": "2026-12-26T02:36:57.602Z",
+   "pada": "2026-12-27T16:55:45.008Z",
    "ok": [
     "26b4de64b7",
     "283c684e88",
     "1905641e46",
     "c4e3d50539",
     "57dd51c75f",
-    "65f8a36171"
+    "65f8a36171",
+    "9b0da529a8",
+    "36e2778860",
+    "543a0ddc64"
    ],
    "tahan": {}
   },
@@ -1831,6 +1937,14 @@
     "bac186ef60",
     "d5950a3a3c",
     "d5bd67e9f1"
+   ],
+   "tahan": {}
+  },
+  "roblox:tukang-parkir-simulator": {
+   "pada": "2026-12-27T16:55:45.008Z",
+   "ok": [
+    "0c2d76eb56",
+    "9553572bda"
    ],
    "tahan": {}
   },
