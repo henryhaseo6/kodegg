@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T02:07:44.198Z",
+ "updatedAt": "2026-12-27T02:11:58.002Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -6932,6 +6932,39 @@
   ],
   "petsim99": [
    {
+    "id": "1586566809539186689",
+    "waktu": "2026-12-26T17:09:03.704Z",
+    "url": "https://discord.com/channels/349051257702580224/371150675393904640/1586430659595866265",
+    "jenis": "update",
+    "judul": {
+     "id": "Save Christmas",
+     "en": "Save Christmas"
+    },
+    "isi": {
+     "id": "Event Natal baru: roll untuk menggerakkan SLED, hancurkan rintangan demi loot, lawan EVIL SANTA, dan ada HUGE Gingerbread Cat di PSX Classic.",
+     "en": "A new Christmas event: roll to power your SLED, smash obstacles for loot, fight EVIL SANTA, and find a HUGE Gingerbread Cat in PSX Classic."
+    },
+    "rincian": {
+     "id": [
+      "Sled: roll untuk menambah tenaga SLED",
+      "Loot: hancurkan rintangan untuk mendapat loot",
+      "Frozen Titanic: pet TITANIC yang membeku bisa dibebaskan",
+      "Boss: lawan EVIL SANTA",
+      "PSX Classic: HUGE Gingerbread Cat tersedia",
+      "Leaderboard: ada dua LEADERBOARDS yang bisa dikejar"
+     ],
+     "en": [
+      "Sled: roll to power your SLED",
+      "Loot: smash obstacles to get loot",
+      "Frozen Titanic: a frozen TITANIC can be freed",
+      "Boss: fight EVIL SANTA",
+      "PSX Classic: a HUGE Gingerbread Cat is available",
+      "Leaderboards: there are two LEADERBOARDS to top"
+     ]
+    },
+    "besar": true
+   },
+   {
     "id": "1585899896832758866",
     "waktu": "2026-12-25T06:00:00.000Z",
     "url": "https://www.roblox.com/events/3164742402407793314",
@@ -7556,6 +7589,31 @@
    }
   ],
   "r1999": [
+   {
+    "id": "1586566487307456644",
+    "waktu": "2026-12-27T02:00:54.201Z",
+    "url": "https://discord.com/channels/928141101846650890/1130791835606982686/1586564501921341553",
+    "jenis": "event",
+    "sampai": "2027-01-12",
+    "judul": {
+     "id": "Banner Wirewalking in Zero Gravity",
+     "en": "Banner Wirewalking in Zero Gravity"
+    },
+    "isi": {
+     "id": "Banner Wirewalking in Zero Gravity berlaku dari 29 Desember 2026 pukul 05:00 sampai 12 Januari 2027 pukul 04:59 (UTC-5), dengan rate-up 6★ Kiperina.",
+     "en": "The Wirewalking in Zero Gravity banner runs from 29 December 2026 at 05:00 until 12 January 2027 at 04:59 (UTC-5), with a rate-up on 6★ Kiperina."
+    },
+    "rincian": {
+     "id": [
+      "6★: Kiperina (Star)",
+      "5★: Barbara (Spirit) dan Tennant (Beast)"
+     ],
+     "en": [
+      "6★: Kiperina (Star)",
+      "5★: Barbara (Spirit) and Tennant (Beast)"
+     ]
+    }
+   },
    {
     "id": "1585954604246634549",
     "waktu": "2026-12-25T09:00:21.322Z",
@@ -13078,7 +13136,9 @@
   "1586549193286410623": "2b77ab0f1bb1",
   "1586500206491455148": "c91182d95216",
   "1586556834914477532": "de211f5608ad",
-  "1586564437358229843": "828b169c9795"
+  "1586564437358229843": "828b169c9795",
+  "1586566487307456644": "d4ca478475a2",
+  "1586566809539186689": "77535e4a473f"
  },
  "ditahan": []
 }
