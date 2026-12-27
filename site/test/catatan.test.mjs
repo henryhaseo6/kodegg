@@ -1209,9 +1209,10 @@ test("SUPES: sembilan kode resmi, yang lewat seminggu diragukan, gambarnya ada, 
   const { existsSync } = await import("node:fs");
   const { pesanManual } = await import("../../worker/src/pengumuman-manual.mjs");
   const { kodeDiscord } = await import("../../worker/src/sources/discord-resmi.mjs");
-  const c = catatanGame("supes"), manual = pesanManual().filter((p) => p.game === "supes"), resmi = manual.flatMap((p) => p.kode.map((k) => k.code));
+  const c = catatanGame("supes"), manual = pesanManual().filter((p) => p.game === "supes"), resmi = manual.filter((p) => !p.mati).flatMap((p) => p.kode.map((k) => k.code));
   assert.equal(resmi.length, 9);
-  // BOMBSITE dan XMAS (24 Des) dibaca bot langsung dari #updates, jadi tak ada di daftar manual.
+  assert.deepEqual(manual.filter((p) => p.mati).flatMap((p) => p.kode.map((k) => k.code)), ["BOMBSITE"]);
+  // BOMBSITE dan XMAS (24 Des) dibaca bot langsung dari #updates; di daftar manual cuma ada laporan pemain bahwa BOMBSITE sudah mati.
   assert.deepEqual(c.update.flatMap((u) => u.kode).sort(), [...resmi, "BOMBSITE", "XMAS"].sort());
   const aktif = kodeDiscord({ pesan: [] }, { platform: "roblox", now: Date.parse("2026-12-22T09:00:00Z"), manual }).aktif.get("supes");
   assert.deepEqual(aktif.filter((k) => !k.cekKuota).map((k) => k.code).sort(), ["2500LIKES", "7000LIKES", "CHRISTMAS", "ROKA"]);
