@@ -927,6 +927,133 @@
   },
   {
     "platform": "ROBLOX",
+    "id": "grimwilds",
+    "name": "Grimwilds",
+    "displayName": "[❄️ XMAS] Grimwilds",
+    "slug": "grimwilds",
+    "players": 13992,
+    "redeemNote": {
+      "en": "To use codes in Grimwilds, you must first join the Grimwilds Roblox Community and reach global level 8.",
+      "links": [
+        {
+          "label": "Grimwilds Roblox Community",
+          "url": "https://www.roblox.com/communities/16762062/Goated-Industries#!/about"
+        }
+      ],
+      "kind": "syarat"
+    },
+    "alias": null,
+    "rank": 13992,
+    "newCodes": [
+      {
+        "code": "20kccubonus",
+        "reward": "5 Race Rerolls and 5 Variant Rerolls",
+        "sejak": "2026-12-25T23:07:44.712Z",
+        "resmi": true,
+        "date": "2026-12-25T23:07:44.712Z",
+        "firstSeenAt": "2026-12-26T13:02:02.727Z",
+        "srcNew": true
+      },
+      {
+        "code": "50KLIKES",
+        "reward": "",
+        "sejak": "2026-12-27T18:46:58.498Z",
+        "endsAt": "2027-01-03T18:46:58.498Z",
+        "resmi": true,
+        "date": "2026-12-27T18:46:58.498Z"
+      }
+    ],
+    "activeCount": 6,
+    "fetchedAt": "2026-12-27T20:02:09.205Z",
+    "kodeResmi": [
+      "50KLIKES",
+      "20kccubonus",
+      "Christmas",
+      "35KLIKES",
+      "GRIMSMAS",
+      "RELEASE"
+    ],
+    "allCodes": [
+      "20kccubonus",
+      "Christmas",
+      "35KLIKES",
+      "GRIMSMAS",
+      "25KLIKES",
+      "20KLIKES",
+      "RELEASE",
+      "50KLIKES"
+    ],
+    "displayCodes": [
+      {
+        "code": "50KLIKES",
+        "reward": "",
+        "isNew": true,
+        "endsAt": "2027-01-03T18:46:58.498Z"
+      },
+      {
+        "code": "20kccubonus",
+        "reward": "5 Race Rerolls and 5 Variant Rerolls",
+        "isNew": true
+      },
+      {
+        "code": "Christmas",
+        "reward": "Race Rerolls and Variant Rerolls",
+        "isNew": false
+      },
+      {
+        "code": "35KLIKES",
+        "reward": "10 Race Rerolls and 5 Variant Rerolls",
+        "isNew": false,
+        "endsAt": "2026-12-29T15:06:35Z"
+      },
+      {
+        "code": "GRIMSMAS",
+        "reward": "Race Rerolls and Variant Rerolls",
+        "isNew": false
+      },
+      {
+        "code": "RELEASE",
+        "reward": "12 Race Rerolls and 7 Variant Rerolls",
+        "isNew": false
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "50KLIKES",
+        "reward": "",
+        "isNew": true,
+        "endsAt": "2027-01-03T18:46:58.498Z"
+      },
+      {
+        "code": "20kccubonus",
+        "reward": "5 Race Rerolls and 5 Variant Rerolls",
+        "isNew": true
+      },
+      {
+        "code": "Christmas",
+        "reward": "Race Rerolls and Variant Rerolls",
+        "isNew": false
+      },
+      {
+        "code": "35KLIKES",
+        "reward": "10 Race Rerolls and 5 Variant Rerolls",
+        "isNew": false,
+        "endsAt": "2026-12-29T15:06:35Z"
+      },
+      {
+        "code": "GRIMSMAS",
+        "reward": "Race Rerolls and Variant Rerolls",
+        "isNew": false
+      },
+      {
+        "code": "RELEASE",
+        "reward": "12 Race Rerolls and 7 Variant Rerolls",
+        "isNew": false
+      }
+    ]
+  },
+  {
+    "platform": "ROBLOX",
     "id": "ascendia-online",
     "name": "Ascendia Online",
     "displayName": "[🎄XMAS] Ascendia Online",
@@ -1420,6 +1547,46 @@
   },
   {
     "platform": "ROBLOX",
+    "id": "jujutsu-infinite",
+    "name": "Jujutsu Infinite",
+    "displayName": "[🌍 REALM TWO] Jujutsu Infinite",
+    "slug": "jujutsu-infinite",
+    "players": 5084,
+    "redeemNote": null,
+    "alias": null,
+    "rank": 5084,
+    "newCodes": [
+      {
+        "code": "REALM_2_OUT",
+        "reward": "100 Spins",
+        "date": "2026-12-27T18:49:15.090Z",
+        "denSejak": "2026-12-22T05:09:02.427Z",
+        "firstSeenAt": "2026-12-25T14:02:02.517Z"
+      }
+    ],
+    "activeCount": 1,
+    "fetchedAt": "2026-12-27T20:02:09.205Z",
+    "kodeResmi": [],
+    "allCodes": [
+      "REALM_2_OUT"
+    ],
+    "displayCodes": [
+      {
+        "code": "REALM_2_OUT",
+        "reward": "100 Spins",
+        "isNew": true
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "REALM_2_OUT",
+        "reward": "100 Spins",
+        "isNew": true
+      }
+    ]
+  },
+  {
+    "platform": "ROBLOX",
     "id": "slayers-2",
     "name": "Slayers 2",
     "displayName": "[❄️ WINTER PT. 1] Project Slayers 2",
@@ -1708,6 +1875,123 @@
       {
         "code": "500LIKES",
         "reward": "",
+        "isNew": false
+      }
+    ]
+  },
+  {
+    "platform": "ROBLOX",
+    "id": "night-rider",
+    "name": "Night Rider",
+    "displayName": "[🎁GIFT] Night Rider 🏍️",
+    "slug": "night-rider",
+    "players": 3789,
+    "redeemNote": null,
+    "alias": null,
+    "rank": 3789,
+    "newCodes": [
+      {
+        "game": "night-rider",
+        "gameName": "Night Rider",
+        "source": "RoCodes.gg",
+        "sources": [
+          "RoCodes.gg"
+        ],
+        "sourceUrls": {
+          "RoCodes.gg": "https://rocodes.gg/codes/night-rider"
+        },
+        "code": "WINTERWEEKFIVE",
+        "reward": "$15,000 & 2x Cash & 2x XP for 30 minutes",
+        "date": "2026-12-27T19:30:21.335Z",
+        "endsAt": null,
+        "verified": false,
+        "firstSeenAt": "2026-12-27T20:02:09.205Z",
+        "fetchedAt": "2026-12-27T20:02:09.205Z"
+      }
+    ],
+    "activeCount": 7,
+    "fetchedAt": "2026-12-27T20:02:09.205Z",
+    "kodeResmi": [],
+    "allCodes": [
+      "WINTERWEEKFIVE",
+      "WINTERWEEKFOUR",
+      "WINTERWEEKTHREE",
+      "WINTERWEEKTWO",
+      "WINTEREVENT",
+      "BOOST",
+      "COMMUNITYSERVER"
+    ],
+    "displayCodes": [
+      {
+        "code": "WINTERWEEKFIVE",
+        "reward": "$15,000 & 2x Cash & 2x XP for 30 minutes",
+        "isNew": true
+      },
+      {
+        "code": "WINTERWEEKFOUR",
+        "reward": "$15,000 & 2x Cash & 2x XP (30 minutes)",
+        "isNew": false
+      },
+      {
+        "code": "WINTERWEEKTHREE",
+        "reward": "15,000 Cash, Double XP & Cash (30 minutes)",
+        "isNew": false
+      },
+      {
+        "code": "WINTERWEEKTWO",
+        "reward": "$15,000 & 2x Cash & 2x XP for 30 minutes!",
+        "isNew": false
+      },
+      {
+        "code": "WINTEREVENT",
+        "reward": "15K Cash, Double Cash & XP (30 minutes)",
+        "isNew": false
+      },
+      {
+        "code": "BOOST",
+        "reward": "Double Cash & XP (30 minutes)",
+        "isNew": false
+      },
+      {
+        "code": "COMMUNITYSERVER",
+        "reward": "7,500 Cash",
+        "isNew": false
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "WINTERWEEKFIVE",
+        "reward": "$15,000 & 2x Cash & 2x XP for 30 minutes",
+        "isNew": true
+      },
+      {
+        "code": "WINTERWEEKFOUR",
+        "reward": "$15,000 & 2x Cash & 2x XP (30 minutes)",
+        "isNew": false
+      },
+      {
+        "code": "WINTERWEEKTHREE",
+        "reward": "15,000 Cash, Double XP & Cash (30 minutes)",
+        "isNew": false
+      },
+      {
+        "code": "WINTERWEEKTWO",
+        "reward": "$15,000 & 2x Cash & 2x XP for 30 minutes!",
+        "isNew": false
+      },
+      {
+        "code": "WINTEREVENT",
+        "reward": "15K Cash, Double Cash & XP (30 minutes)",
+        "isNew": false
+      },
+      {
+        "code": "BOOST",
+        "reward": "Double Cash & XP (30 minutes)",
+        "isNew": false
+      },
+      {
+        "code": "COMMUNITYSERVER",
+        "reward": "7,500 Cash",
         "isNew": false
       }
     ]
@@ -2137,6 +2421,91 @@
       {
         "code": "BETTERTRADING",
         "reward": "50,000 Cash",
+        "isNew": false
+      }
+    ]
+  },
+  {
+    "platform": "ROBLOX",
+    "id": "drop-an-egg-to-the-core",
+    "name": "Drop An Egg To The Core",
+    "displayName": "Drop An Egg To The Core",
+    "slug": "drop-an-egg-to-the-core",
+    "players": 2446,
+    "redeemNote": null,
+    "alias": null,
+    "rank": 2446,
+    "newCodes": [
+      {
+        "code": "2027",
+        "reward": "",
+        "firstSeenAt": "2026-12-27T20:02:09.205Z",
+        "resmi": true,
+        "date": "2026-12-27T20:02:09.205Z"
+      },
+      {
+        "code": "DIGDEEP",
+        "reward": "",
+        "firstSeenAt": "2026-12-27T20:02:09.205Z",
+        "resmi": true,
+        "date": "2026-12-27T20:02:09.205Z"
+      }
+    ],
+    "activeCount": 4,
+    "fetchedAt": "2026-12-27T20:02:09.205Z",
+    "kodeResmi": [
+      "2027",
+      "DIGDEEP",
+      "1000LIKES",
+      "100LIKES"
+    ],
+    "allCodes": [
+      "100LIKES",
+      "1000LIKES",
+      "2027",
+      "DIGDEEP"
+    ],
+    "displayCodes": [
+      {
+        "code": "2027",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "DIGDEEP",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "1000LIKES",
+        "reward": "Likely rewards: 10 Super Lucky Drops",
+        "isNew": false
+      },
+      {
+        "code": "100LIKES",
+        "reward": "Likely rewards: 1 Super Lucky Drops and 1 Mega Lucky Drops",
+        "isNew": false
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "2027",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "DIGDEEP",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "1000LIKES",
+        "reward": "Likely rewards: 10 Super Lucky Drops",
+        "isNew": false
+      },
+      {
+        "code": "100LIKES",
+        "reward": "Likely rewards: 1 Super Lucky Drops and 1 Mega Lucky Drops",
         "isNew": false
       }
     ]
