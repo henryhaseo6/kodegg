@@ -44,6 +44,9 @@ jobs:
             /README.md
           sparse-checkout-cone-mode: false
           path: stok
+      - name: Pasang pengubah gambar
+        if: env.ADA_ARSIP == 'true'
+        run: cd worker && npm i sharp --no-save --no-audit --no-fund --silent
       - name: Simpan gambar resmi yang baru
         if: env.ADA_ARSIP == 'true'
         env:

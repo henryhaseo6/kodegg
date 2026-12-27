@@ -4,7 +4,7 @@ import { existsSync, mkdtempSync, readFileSync, readdirSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { test } from "node:test";
-import { alamat, gambarStok, jenisIsi, pilihPesan, simpan } from "../stok-gambar.mjs";
+import { alamat, bahasaLain, gambarStok, hemat, jenisIsi, pilihPesan, simpan } from "../stok-gambar.mjs";
 
 const JPG = (n) => Buffer.concat([Buffer.from([0xff, 0xd8, 0xff, 0xe0]), Buffer.from(`gambar ${n}`)]);
 const kini = Date.now(), jam = (n) => new Date(kini - n * 36e5).toISOString();
@@ -56,4 +56,23 @@ test("stok gambar: kembar disimpan sekali, unduhan gagal dicoba lagi, forward ya
   const baris = readFileSync(join(dir, "indeks.jsonl"), "utf8").trim().split("\n").map((x) => JSON.parse(x));
   assert.equal(baris.length, 3);
   assert.ok(baris.every((x) => existsSync(join(dir, x.f)) && x.game === "gov" && x.sha.length === 64));
+});
+
+test("stok gambar: poster versi bahasa lain dilewati, Inggris dan Indonesia tidak", () => {
+  for (const x of ["Hallo Rover! **WW_DE_Official** hat einen neuen Tweet gepostet!", "Bonjour Nomades! **WW_FR_Official** vient de publier un nouveau Tweet!", "Saudacoes! **WW_BR_Official_** postou", "https://vxtwitter.com/TearsofThemisJP/status/1", "안녕하세요, 방랑자 여러분!"]) assert.ok(bahasaLain(x), x);
+  for (const x of ["Hello Rovers! **Wuthering_Waves** just posted a new Tweet!", "https://vxtwitter.com/TearsofThemisEN/status/1", "https://twitter.com/NIKKE_en/status/2137130065829957790", "**WW_devteam** just posted a new Tweet!", "Halo semuanya, event baru sudah dibuka!", ""]) assert.ok(!bahasaLain(x), x);
+});
+
+test("stok gambar: WebP dipakai hanya kalau lebih kecil", async () => {
+  const palsu = (n) => () => ({ webp: () => ({ toBuffer: async () => Buffer.alloc(n) }) }), b = Buffer.alloc(100);
+  assert.deepEqual(await hemat(b, "png", palsu(40)).then((h) => [h.ext, h.b.length]), ["webp", 40]);
+  assert.deepEqual(await hemat(b, "jpg", palsu(140)).then((h) => [h.ext, h.b.length]), ["jpg", 100]);
+  assert.equal((await hemat(b, "jpg", () => { throw new Error("rusak"); })).ext, "jpg");
+});
+
+test("stok gambar: developer yang cuma berbahasa Thailand tetap disimpan, versi Thailand game lain tidak", async () => {
+  const dir = mkdtempSync(join(tmpdir(), "stok-")), teks = "ก่อนอื่นผมขอโทษทุกคนด้วยนะครับ หลายคนทักมาว่า";
+  const feed = new Map([catatan("20", { game: "native-southerner" }), catatan("21", { game: "wuwa" })]);
+  const r = await simpan(dir, { channel: [{ id: "c", pesan: [pesan("20", { content: teks }), pesan("21", { content: teks })] }], feed, fetchImpl: async (u) => new Response(JPG(u)) });
+  assert.deepEqual([...r.game], ["native-southerner"]);
 });

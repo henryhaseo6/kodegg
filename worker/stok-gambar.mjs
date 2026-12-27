@@ -5,8 +5,8 @@
 //   node worker/stok-gambar.mjs <folder stok> --uji   → cuma menghitung, tanpa mengunduh
 //
 // <folder stok> = checkout cabang `gambar` di repo PRIVAT kodegg-arsip:
-//   <game>/<tanggal>-<ID pesan>-<n>.<ext>    gambar aslinya
-//   indeks.jsonl    satu baris per gambar { f, game, platform, w, url, lebar, tinggi, b, sha, ket }
+//   <game>/<tanggal>-<ID pesan>-<n>.<ext>    ukuran aslinya, disimpan sebagai WebP bila lebih kecil (rata-rata 1,1 MB per gambar tanpa ini)
+//   indeks.jsonl    satu baris per gambar { f, game, platform, w, url, lebar, tinggi, b, sha (berkas asli), ket }
 //   posisi.json     { <ID channel>: <ID pesan terakhir yang sudah dibaca> }
 // Gambar event bisa memuat karakter kolaborasi berlisensi pihak ketiga: menyimpannya di sini bukan izin memasangnya di situs.
 // Log Actions repo ini publik: yang dicetak cuma jumlah, tak pernah isi pesannya.
@@ -16,6 +16,7 @@ import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { ambilPesan, channelFeed, idWaktu, kartuRoblox, teksPesan, UA_DISCORD } from "./src/sources/discord.mjs";
 import { catatPesan } from "./baca-discord.mjs";
+import { BAHASA_SITUS, bahasaTeks } from "./src/discord-bahasa.mjs";
 import { dariFollow } from "./src/kotak-masuk.mjs";
 import { NAMA_UPDATE } from "./src/update-resmi.mjs";
 
@@ -64,6 +65,27 @@ export function jenisIsi(b) {
   return null;
 }
 
+// Akun khusus satu bahasa ("**WW_DE_Official** hat einen neuen Tweet"): posternya sama dengan versi Inggrisnya, cuma tulisannya beda.
+const NAMA_AKUN = /\*\*(\w+)\*\*|(?:x|\w*twitter)\.com\/(\w+)\/status/;
+
+// Developernya cuma menulis dalam bahasanya sendiri (Thailand), jadi tak ada versi Inggris yang menggantikannya.
+const SATU_BAHASA = new Set(["native-southerner"]);
+
+/** Pengumuman berbahasa yang tak dipakai situs. Murni. */
+export function bahasaLain(teks) {
+  const akun = NAMA_AKUN.exec(teks), nama = akun?.[1] ?? akun?.[2];
+  return (!!nama && /_(?:DE|FR|ES|BR|PT|IT|RU|TR|PL|VN|TH|KR|JP|CN|TW)(?:_|$)|(?:[a-z])(?:DE|FR|ES|BR|PT|TH|KR|JP|CN|TW)$/.test(nama)) || !BAHASA_SITUS.has(bahasaTeks(teks) ?? "en");
+}
+
+/** WebP kualitas tinggi dalam ukuran aslinya; berkas aslinya dipertahankan kalau WebP-nya tak lebih kecil. */
+export async function hemat(b, ext, sharp) {
+  if (!sharp || ext === "webp") return { b, ext };
+  try {
+    const w = await sharp(b).webp({ quality: 92 }).toBuffer();
+    return w.length < b.length ? { b: w, ext: "webp" } : { b, ext };
+  } catch { return { b, ext }; }
+}
+
 /**
  * Pesan yang diambil gambarnya: pengumuman resmi yang gamenya dikenal. Tempelan pemilik situs (bisa memuat nama pemain),
  * server komunitas, dan pengumuman yang sudah ditarik developernya tidak. Murni.
@@ -87,7 +109,7 @@ async function unduh(url, fetchImpl) {
 const baca = async (f, awal) => { try { return await readFile(f, "utf8"); } catch (e) { if (e.code === "ENOENT") return awal; throw e; } };
 
 /** @param {{id: string, pesan: object[]}[]} o.channel  pesan tiap channel, urut lama → baru */
-export async function simpan(dir, { channel, feed, posisi = {}, uji = false, fetchImpl = fetch }) {
+export async function simpan(dir, { channel, feed, posisi = {}, uji = false, sharp = null, fetchImpl = fetch }) {
   const indeks = (await baca(join(dir, "indeks.jsonl"), "")).split("\n").filter(Boolean).map((x) => JSON.parse(x));
   const sha = new Set(indeks.map((x) => x.sha)), ada = new Set(indeks.map((x) => x.f.split("/").pop().replace(/\.\w+$/, "")));
   const pemilik = new Map(indeks.filter((x) => x.url).map((x) => [x.url, x.f.split("-").at(-2)])); // pengumuman → ID pesan yang gambarnya disimpan
@@ -97,7 +119,7 @@ export async function simpan(dir, { channel, feed, posisi = {}, uji = false, fet
     for (const m of c.pesan) {
       const p = pilihPesan(m, feed);
       // Pengumuman yang sama datang dua kali (Follow dan Forward).
-      const g = p && (pemilik.get(p.url) ?? m.id) === m.id ? gambarStok(m) : [];
+      const g = p && (pemilik.get(p.url) ?? m.id) === m.id && (SATU_BAHASA.has(p.game) || !bahasaLain(teksPesan(m))) ? gambarStok(m) : [];
       const umur = Date.now() - Date.parse(m.timestamp ?? 0);
       // Forward yang belum dicatat bot per jam: gamenya belum diketahui, tunggu run berikutnya.
       if (!p && umur < 864e5 && m.type !== 12 && !dariFollow(m) && !feed.has(m.id)) tertahan = true;
@@ -109,15 +131,15 @@ export async function simpan(dir, { channel, feed, posisi = {}, uji = false, fet
         if (ada.has(nama)) continue;
         let b;
         try { b = await unduh(x.url, fetchImpl); } catch { r.gagal++; gagal = true; continue; }
-        const ext = b && jenisIsi(b);
-        if (!ext) continue;
+        const jenis = b && jenisIsi(b);
+        if (!jenis) continue;
         const s = createHash("sha256").update(b).digest("hex");
         if (sha.has(s)) { r.kembar++; continue; }
-        const f = `${p.game}/${nama}.${ext}`;
+        const h = await hemat(b, jenis, sharp), f = `${p.game}/${nama}.${h.ext}`;
         await mkdir(join(dir, p.game), { recursive: true });
-        await writeFile(join(dir, f), b);
-        await appendFile(join(dir, "indeks.jsonl"), JSON.stringify({ f, game: p.game, platform: p.platform, w: p.waktu ?? m.timestamp, url: p.url ?? null, lebar: x.lebar, tinggi: x.tinggi, b: b.length, sha: s, ket: teksPesan(m).replace(/\s+/g, " ").trim().slice(0, 160) }) + "\n");
-        sha.add(s); ada.add(nama); r.baru++; r.byte += b.length; r.game.add(p.game);
+        await writeFile(join(dir, f), h.b);
+        await appendFile(join(dir, "indeks.jsonl"), JSON.stringify({ f, game: p.game, platform: p.platform, w: p.waktu ?? m.timestamp, url: p.url ?? null, lebar: x.lebar, tinggi: x.tinggi, b: h.b.length, sha: s, ket: teksPesan(m).replace(/\s+/g, " ").trim().slice(0, 160) }) + "\n");
+        sha.add(s); ada.add(nama); r.baru++; r.byte += h.b.length; r.game.add(p.game);
       }
       // Yang gagal paling lama dicoba selama 2 hari; sesudah itu dilewati supaya channelnya tak macet.
       if (gagal && umur < 2 * 864e5) tertahan = true;
@@ -141,7 +163,8 @@ async function main() {
     try { channel.push({ id, pesan: await ambilPesan({ token, channel: id, after: posisi[id] ?? idWaktu(MULAI), maksHalaman: 40 }) }); }
     catch (e) { console.log(`::warning title=Stok gambar::satu channel tak terbaca (${e.status ?? "?"})`); }
   }
-  const r = await simpan(dir, { channel, feed, posisi, uji: process.argv.includes("--uji") });
+  const sharp = await import("sharp").then((x) => x.default).catch(() => { console.log("::warning title=Stok gambar::sharp tak terpasang, gambar disimpan apa adanya"); return null; });
+  const r = await simpan(dir, { channel, feed, posisi, sharp, uji: process.argv.includes("--uji") });
   console.log(`Stok gambar: +${r.baru} gambar (${(r.byte / 1e6).toFixed(1)} MB) dari ${r.game.size} game, ${r.kembar} kembar, ${r.gagal} gagal diunduh${r.penuh ? ", sisanya run berikutnya" : ""}`);
 }
 
