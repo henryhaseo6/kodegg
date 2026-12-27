@@ -12,23 +12,23 @@ export const urutPanduan = (daftar) => [...daftar].sort((a, b) => b.ramai - a.ra
 /** Urutan halaman semua panduan: yang terakhir ditulis atau diperbarui di atas, Roblox dan mobile digabung. Murni. */
 export const urutTerbaru = (daftar) => [...daftar].sort((a, b) => Date.parse(b.ubah) - Date.parse(a.ubah));
 
-/** `n` panduan: `nRamai` teramai, lalu yang terakhir diperbarui di antara `calonBaru`; sisa tempat diisi yang teramai berikutnya. */
-function pilihPanduan(grup, n, nRamai, calonBaru) {
+/** `n` panduan: `nRamai` teramai, lalu `nBaru` yang terakhir diperbarui di antara `calonBaru`; sisa tempat diisi yang teramai berikutnya. */
+function pilihPanduan(grup, n, nRamai, nBaru, calonBaru) {
   const urut = urutPanduan(grup), ramai = urut.slice(0, Math.min(n, nRamai));
-  const baru = urutTerbaru(calonBaru.filter((g) => !ramai.includes(g))).slice(0, Math.min(n, nRamai * 2) - ramai.length);
+  const baru = urutTerbaru(calonBaru.filter((g) => !ramai.includes(g))).slice(0, Math.min(nBaru, n - ramai.length));
   return [...ramai, ...baru, ...urut.filter((g) => !ramai.includes(g) && !baru.includes(g))].slice(0, n);
 }
 
 /**
- * Enam panduan untuk beranda (27 Des 2026), supaya kartunya ikut berganti:
- * Roblox = dua teramai + dua panduan BERTOPIK yang terakhir diperbarui, mobile = satu teramai + satu yang terakhir diperbarui.
+ * Delapan panduan untuk beranda (27 Des 2026), supaya kartunya ikut berganti:
+ * Roblox = dua teramai + empat panduan BERTOPIK yang terakhir diperbarui, mobile = satu teramai + satu yang terakhir diperbarui.
  * Kekurangan satu pihak diisi pihak lain. Murni.
  */
-export function panduanBeranda(daftar, { maks = 6, jatahMobile = 2 } = {}) {
+export function panduanBeranda(daftar, { maks = 8, jatahMobile = 2 } = {}) {
   const roblox = daftar.filter((g) => g.platform === "roblox"), mobile = daftar.filter((g) => g.platform === "mobile");
   const nMobile = Math.min(mobile.length, Math.max(jatahMobile, maks - roblox.length));
   // Cuma yang punya halaman per topik: editan kecil di panduan biasa tak menggeser kartunya.
-  return [...pilihPanduan(roblox, maks - nMobile, 2, roblox.filter((g) => g.kelas?.length)), ...pilihPanduan(mobile, nMobile, 1, mobile)];
+  return [...pilihPanduan(roblox, maks - nMobile, 2, 4, roblox.filter((g) => g.kelas?.length)), ...pilihPanduan(mobile, nMobile, 1, 1, mobile)];
 }
 
 /** Panduan sesudah game ini di platform yang sama, memutar: tautannya terbagi rata, bukan ke game teramai terus. Murni. */
