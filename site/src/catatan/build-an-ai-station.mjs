@@ -6,8 +6,8 @@ import { g, t } from "./build-an-ai-gambar.mjs";
 export const station = {
   judul: t("Panduan Space Data Center", "Space Data Center guide"),
   ket: t(
-    "Membangun data center di orbit untuk melatih Starmind (Gen 10): apa yang dikirim lebih dulu, kebutuhan tiap can, dan cara naik ke sana. Angkanya dari layar game di screenshot pemain, 26 Desember 2026.",
-    "Building a data center in orbit to train Starmind (Gen 10): what to send first, what each can needs, and how to get up there. The numbers come from game screens in player screenshots, 26 December 2026.",
+    "Membangun data center di orbit untuk melatih Starmind (Gen 10): apa yang dikirim lebih dulu, kebutuhan tiap can, dan cara naik ke sana. Angkanya dari layar game di screenshot pemain, 26 dan 27 Desember 2026.",
+    "Building a data center in orbit to train Starmind (Gen 10): what to send first, what each can needs, and how to get up there. The numbers come from game screens in player screenshots, 26 and 27 December 2026.",
   ),
   baris: [
     {
@@ -156,13 +156,13 @@ export const station = {
         id: [
           "Pesan Corbel Z8 di Rigstock. Beli per delapan, supaya pallet-nya penuh.",
           "Ambil di dock atau di lahan dekat engine test site.",
-          "Muat ke payload bay seperti cargo lain, lalu terbangkan.",
+          "Muat dengan tombol Load di tab Flights, lalu terbangkan. Forklift tidak bisa untuk pallet server, kata beberapa pemain.",
           "Di station, ambil dari cargo lock dan pasang di rack.",
         ],
         en: [
           "Order Corbel Z8 in Rigstock. Buy in eights so the pallets are full.",
           "Pick them up at the dock or on the lot near the engine test site.",
-          "Load them into the payload bay like any other cargo and fly them.",
+          "Load them with the Load button on the Flights tab and fly them. The forklift does not work for server pallets, several players say.",
           "On the station, take them from the cargo lock and rack them.",
         ],
       },
@@ -179,6 +179,50 @@ export const station = {
       foto: [g("z8-pallet", "Pallet Corbel Z8 di cargo lock", "A pallet of Corbel Z8 in the cargo lock")],
     },
     {
+      nama: t("Harga dan tenaga Corbel Z8", "Corbel Z8 price and power"),
+      id: "Z8 baru bisa dibeli sesudah core station-mu ada di orbit. Ada dua pilihan di Rigstock.",
+      en: "The Z8 only unlocks once your station's core is in orbit. Rigstock sells it in two forms.",
+      butir: {
+        id: [
+          "Siap pakai: $4.8B per server, 512,000 TF, memakai 5,727 W, dan hanya masuk ke liquid rack.",
+          "Chassis kosong: $6,000,000 dengan 8 slot kartu Zenith. Kartunya dibeli terpisah.",
+          "Satu pallet berisi 8 server siap pakai berarti $38.4B, menurut hitungan kami.",
+        ],
+        en: [
+          "Ready-built: $4.8B a server, 512,000 TF, uses 5,727 W, and fits liquid racks only.",
+          "Empty chassis: $6,000,000 with 8 Zenith card slots. The cards are bought separately.",
+          "A full pallet of 8 ready-built servers comes to $38.4B, by our count.",
+        ],
+      },
+      foto: [
+        g("corbel-z8", "Corbel Z8 di Rigstock: chassis kosong dan versi siap pakai, masih terkunci", "Corbel Z8 in Rigstock: the empty chassis and the ready-built version, both still locked"),
+      ],
+    },
+    {
+      nama: t("Kabel dan alat di station", "Cables and tools on the station"),
+      id: "Toko tetap bisa dibuka di station, tapi yang diantar langsung ke cargo lock hanya kabel tertentu. Sisanya ikut roket.",
+      en: "You can still open the store on the station, but only some leads come straight to the cargo lock. Everything else goes up by rocket.",
+      butir: {
+        id: [
+          "Buka halaman 2 di kategori Cables. Yang tiba dalam kira-kira 1 menit: Rack cord, Power patch lead, Network patch lead, dan Coolant hose.",
+          "Untuk listrik, beli Power patch lead, bukan Power lead. Dua kabel itu sering tertukar, dan yang kedua tidak diantar ke station.",
+          "Menunggu di Desert Hall sampai penerbangan berikutnya: Long network lead dan Fiber lead.",
+          "Network patch lead panjangnya 8 studs, Long network lead 24 studs. Kirim yang panjang lebih dulu kalau rack-mu jauh dari switch.",
+          "Pallet jack tidak bisa dibawa ke station, kata beberapa pemain. Server dipindahkan satu per satu dengan tangan. Di station ada Hand Cart: seorang pemain memakainya untuk kabel, dan pemain lain tidak bisa menaruh server di atasnya.",
+        ],
+        en: [
+          "Open page 2 of the Cables category. These arrive in about 1 minute: Rack cord, Power patch lead, Network patch lead and Coolant hose.",
+          "For power, buy the Power patch lead, not the Power lead. The two are easy to mix up, and the second one is not delivered to the station.",
+          "These wait at the Desert Hall for your next flight: Long network lead and Fiber lead.",
+          "A Network patch lead is 8 studs long and a Long network lead 24. Send the long ones up early if a rack sits far from the switch.",
+          "You cannot bring a pallet jack to the station, several players say. You move the servers one by one by hand. There is a Hand Cart up there: one player uses it for cables, and another could not put servers on it.",
+        ],
+      },
+      foto: [
+        g("station-store", "Rigstock dibuka dari station. Lingkaran merah dari pemain: kabel yang tiba dalam 1 menit", "Rigstock opened from the station. The red circles are the player's: leads that arrive in 1 minute", true),
+      ],
+    },
+    {
       nama: t("Station yang sudah penuh", "A full station"),
       id: "Papan \"Your station\" di dalam station menunjukkan ukuran akhirnya: hub dan 6 bagian.",
       en: "The \"Your station\" board inside the station shows the final size: the hub and 6 sections.",
@@ -189,6 +233,7 @@ export const station = {
           "Compute-nya kira-kira 98.3M TF, kata seorang pemain. Itu cocok dengan angka di layar pemain lain.",
           "Menurut hitungan kami, itu 7 truss dan 79 pallet. Dengan 8 pallet sekali terbang, kira-kira 10 penerbangan. Dengan Glider kira-kira 16.",
           "Part station-nya kira-kira $569B menurut hitungan yang sama, belum termasuk server, bahan bakar, dan refurbish.",
+          "Pendapatan: layar seorang pemain dengan station penuh menunjukkan 126M TF, sudah termasuk gedung di bumi, dan $42.6B per menit. Itu lebih dari 4 kali lipat $78 per TF, jadi kemungkinan ada boost yang aktif.",
         ],
         en: [
           "6 cans, 48 racks and 192 servers.",
@@ -196,10 +241,12 @@ export const station = {
           "Compute is about 98.3M TF, one player says. That matches the numbers on other players' screens.",
           "By our count that is 7 trusses and 79 pallets. At 8 pallets a flight that is about 10 flights. With the Glider it is about 16.",
           "The station parts come to about $569B by the same count, before servers, fuel and refurbishing.",
+          "Income: the screen of one player with a full station shows 126M TF, buildings on Earth included, and $42.6B a minute. That is more than 4 times what $78 per TF gives, so a boost was probably running.",
         ],
       },
       foto: [
         g("station-map", "Papan station: 3 dari 6 can sudah jadi, semua wing dan radiator terbuka", "The station board: 3 of 6 cans are done, with every wing and radiator open", true),
+        g("station-full", "Station penuh: keenam can terisi, listrik dan panas di 1,100 dari 1,152 kW", "A full station: all six cans filled, power and heat at 1,100 of 1,152 kW"),
         g("station-corridor", "Lorong di dalam station", "The corridor inside the station", true),
       ],
     },
@@ -211,16 +258,58 @@ export const station = {
         id: [
           "Makin banyak server di orbit, makin cepat. Tulisan di layarnya: \"More servers train Starmind faster\".",
           "Contoh dari pemain: masih 10 jam di 10.5%, dan pemain dengan lebih banyak server masih 3 jam 30 menit di 44.6%.",
-          "Gen 10 adalah yang tertinggi saat ini, per 26 Desember 2026.",
-          "Cara mendapat grade A untuk Starmind belum diketahui.",
+          "Hasil grade B: 6,600 Smarts dan bayaran $78 per TF. Omnimind (Gen 9) membayar $72. Mulai dari 5,980 atau 6,000 tidak ada bedanya.",
+          "Dua layar hasil yang kami lihat sama-sama grade B, dengan 3 dari 5 tes lulus.",
         ],
         en: [
           "The more servers you have in orbit, the faster it goes. The screen says \"More servers train Starmind faster\".",
           "Examples from players: 10 hours left at 10.5%, and 3 hours 30 minutes left at 44.6% for someone with more servers.",
-          "Gen 10 is the highest for now, as of 26 December 2026.",
-          "Nobody has worked out how to get an A grade for Starmind yet.",
+          "A grade B result: 6,600 Smarts and $78 per TF. Omnimind (Gen 9) pays $72. Starting from 5,980 or 6,000 makes no difference.",
+          "Both result screens we have seen are grade B, with 3 of 5 tests passed.",
         ],
       },
+      foto: [g("starmind-result", "Layar hasil Starmind: 6,600 Smarts, grade B, $78 per TF", "The Starmind result screen: 6,600 Smarts, grade B, $78 per TF")],
+    },
+    {
+      nama: t("Grade A untuk Starmind", "An A grade for Starmind"),
+      id: "Kelihatannya bisa. Layar hasilnya belum kami lihat, tapi dua pemain memulai Galaxy Brain dari kira-kira 6,620 Smarts, bukan 6,600.",
+      en: "It looks possible. We have not seen the result screen, but two players started Galaxy Brain from about 6,620 Smarts instead of 6,600.",
+      butir: {
+        id: [
+          "Angka 6,620 itu hitungan kami dari progress di layar mereka. Selisih 20 juga berlaku di Omnimind: 5,980 untuk B dan 6,000 untuk A.",
+          "Salah satu dari dua pemain itu bilang gangguannya memang muncul. Tidak jelas ia sedang di station atau di desert.",
+          "Lima pemain lain bilang tidak ada gangguan yang muncul. Dua dari mereka sedang di station, dan hasilnya tetap B.",
+          "Saran dari dua pemain: tunggu 2 menit terakhir, lalu cari kabel yang lepas atau breaker yang turun. Waktunya 30 detik. Yang satu menyarankan menunggu di station, tapi itu tebakannya.",
+          "Yang pasti, training-nya punya \"FINAL STRETCH\" dengan hitungan mundur seperti Gen lain. Jadi masuklah ke game sebelum itu mulai.",
+        ],
+        en: [
+          "The 6,620 is our count from the progress on their screens. Omnimind has the same gap of 20: 5,980 for a B and 6,000 for an A.",
+          "One of those two players says the fault did show up. It is not clear whether they were on the station or in the desert.",
+          "Five other players say no fault showed up. Two of them were on the station and still got a B.",
+          "Advice from two players: wait for the last 2 minutes, then look for a loose cable or a tripped breaker. You have 30 seconds. One of them says to wait on the station, but that is a guess.",
+          "What is certain is that the run has a \"FINAL STRETCH\" with a countdown, like the other gens. So be in the game before it starts.",
+        ],
+      },
+    },
+    {
+      nama: t("Sesudah Starmind: Galaxy Brain (Gen 11)", "After Starmind: Galaxy Brain (Gen 11)"),
+      id: "Pengumuman update-nya hanya menyebut Gen 10, tapi di layar beberapa pemain sudah ada Gen 11 bernama Galaxy Brain.",
+      en: "The update announcement only mentions Gen 10, but several players' screens already show a Gen 11 called Galaxy Brain.",
+      butir: {
+        id: [
+          "Training-nya lebih lama. Tiga layar pemain: 15.8% dengan sisa 18 jam 4 menit, 18.2% dengan sisa 10 jam 35 menit, dan 38.5% dengan sisa 22 jam 21 menit.",
+          "Sisa waktunya berbeda-beda, kemungkinan karena jumlah server tiap pemain juga berbeda.",
+          "Smarts akhirnya kira-kira 6,900 menurut hitungan kami dari layar yang sama. Layar hasilnya belum kami lihat, jadi bayaran per TF-nya belum diketahui, per 27 Desember 2026.",
+        ],
+        en: [
+          "It trains longer. Three players' screens: 15.8% with 18 hours 4 minutes left, 18.2% with 10 hours 35 minutes left, and 38.5% with 22 hours 21 minutes left.",
+          "The time left varies, most likely because each player has a different number of servers.",
+          "It should end at about 6,900 Smarts, by our count from the same screens. We have not seen a result screen yet, so its pay per TF is unknown as of 27 December 2026.",
+        ],
+      },
+      foto: [
+        g("galaxy-brain-run", "Galaxy Brain di 38.5% di layar seorang pemain", "Galaxy Brain at 38.5% on a player's screen"),
+      ],
     },
     {
       nama: t("Pendapatan terlihat turun", "Income looks lower"),

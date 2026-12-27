@@ -1,4 +1,4 @@
-// Halaman "Training & Income" di panduan Build an AI: sepuluh AI model, grade A, demand cap, contract, offline, co-op.
+// Halaman "Training & Income" di panduan Build an AI: sebelas AI model, grade A, demand cap, contract, offline, co-op.
 // Bahan: layar game di screenshot pemain dan obrolan #community-help Discord resminya, 20 sampai 26 Desember 2026, serta
 // #announcements. Hitungan kami sendiri disebut di teksnya. Training AI tidak punya pilihan tempo: Careful/Steady/Rush milik roket.
 import { g, t } from "./build-an-ai-gambar.mjs";
@@ -6,8 +6,8 @@ import { g, t } from "./build-an-ai-gambar.mjs";
 export const latih = {
   judul: t("Panduan training dan pendapatan", "Training and income guide"),
   ket: t(
-    "Cara melatih AI model berikutnya, mendapat grade A, menembus \"demand full\", memilih contract, dan main bareng teman. Angkanya dari layar game di screenshot pemain, 17 sampai 26 Desember 2026.",
-    "How to train the next AI model, get an A grade, get past \"demand full\", pick contracts and play with friends. The numbers come from game screens in player screenshots, 17 to 26 December 2026.",
+    "Cara melatih AI model berikutnya, mendapat grade A, menembus \"demand full\", memilih contract, dan main bareng teman. Angkanya dari layar game di screenshot pemain, 17 sampai 27 Desember 2026.",
+    "How to train the next AI model, get an A grade, get past \"demand full\", pick contracts and play with friends. The numbers come from game screens in player screenshots, 17 to 27 December 2026.",
   ),
   baris: [
     {
@@ -32,7 +32,7 @@ export const latih = {
       },
     },
     {
-      nama: t("Sepuluh AI model", "The ten AI models"),
+      nama: t("Sebelas AI model", "The eleven AI models"),
       id: "Smarts adalah skor totalnya, dan menentukan posisimu di Top models. Angka dalam kurung untuk grade A.",
       en: "Smarts is the total score, and it decides your place in Top models. Numbers in brackets are for an A grade.",
       butir: {
@@ -44,7 +44,8 @@ export const latih = {
           "Gen 7 Frontier: Smarts 5,500, demand cap $192M per menit. Big Warehouse yang penuh belum mencapainya.",
           "Gen 8 Hivemind: Smarts 5,880, bayaran $66 per TF, demand cap sekitar $1.06B per menit (A sekitar $1.16B). Dilatih di desert site.",
           "Gen 9 Omnimind: Smarts 5,980 (A 6,000), bayaran $72 per TF, demand cap $2.1B per menit (A $2.3B).",
-          "Gen 10 Starmind: hanya bisa dilatih di orbit. Lihat halaman Space Data Center.",
+          "Gen 10 Starmind: Smarts 6,600 (A kira-kira 6,620, hitungan kami), bayaran $78 per TF. Hanya bisa dilatih di orbit, lihat halaman Space Data Center.",
+          "Gen 11 Galaxy Brain: kira-kira 6,900 Smarts menurut hitungan kami. Bayarannya belum kami lihat.",
         ],
         en: [
           "Gen 1 Chatterbox, Gen 2 Study Buddy (an A ends at 1,390), Gen 3 Coder (demand cap $18,000 a minute, A $19,800).",
@@ -54,7 +55,8 @@ export const latih = {
           "Gen 7 Frontier: 5,500 Smarts, demand cap $192M a minute. A full Big Warehouse does not reach it.",
           "Gen 8 Hivemind: 5,880 Smarts, pays $66 per TF, demand cap about $1.06B a minute (A about $1.16B). Trains at the desert site.",
           "Gen 9 Omnimind: 5,980 Smarts (A 6,000), pays $72 per TF, demand cap $2.1B a minute (A $2.3B).",
-          "Gen 10 Starmind: trains only in orbit. See the Space Data Center page.",
+          "Gen 10 Starmind: 6,600 Smarts (A about 6,620, by our count), pays $78 per TF. Trains only in orbit, see the Space Data Center page.",
+          "Gen 11 Galaxy Brain: about 6,900 Smarts by our count. We have not seen its pay yet.",
         ],
       },
       foto: [g("top-models", "Tangga Top models, sebelum update 26 Desember", "The Top models ladder, before the 26 December update")],
@@ -104,8 +106,8 @@ export const latih = {
     },
     {
       nama: t("Cara mendapat grade A", "How to get an A grade"),
-      id: "Hasil biasa adalah B. Di akhir training muncul satu gangguan, dan memperbaikinya tepat waktu mengubah B jadi A. Pemain mengalaminya di Gen awal maupun akhir, jadi latihlah sejak awal. Untuk Gen 10 belum diketahui.",
-      en: "The normal result is a B. One fault appears at the end of training, and fixing it in time turns the B into an A. Players met it on early and late gens alike, so practise from the start. For Gen 10 it is not known yet.",
+      id: "Hasil biasa adalah B. Di akhir training muncul satu gangguan, dan memperbaikinya tepat waktu mengubah B jadi A. Pemain mengalaminya di Gen awal maupun akhir, jadi latihlah sejak awal. Untuk Gen 10 ceritanya berbeda-beda, lihat halaman Space Data Center.",
+      en: "The normal result is a B. One fault appears at the end of training, and fixing it in time turns the B into an A. Players met it on early and late gens alike, so practise from the start. For Gen 10 the reports differ, see the Space Data Center page.",
       langkah: {
         id: [
           "Masuk ke game sekitar 5 menit sebelum training selesai.",
@@ -379,12 +381,12 @@ export const latih = {
       en: "Neither the game screens nor the chat we read had an answer.",
       butir: {
         id: [
-          "Demand cap untuk Gen 1 dan 2, dan angka lengkap Gen 10 Starmind.",
+          "Demand cap untuk Gen 1, 2, dan 10, dan bayaran Gen 11 Galaxy Brain.",
           "Cara memakai waktu \"Banked\" di jendela Skip ahead.",
           "Apakah boost 2x harus aktif saat contract ditandatangani atau saat bayarannya diambil.",
         ],
         en: [
-          "The demand caps of Gen 1 and 2, and the full numbers for Gen 10 Starmind.",
+          "The demand caps of Gen 1, 2 and 10, and what Gen 11 Galaxy Brain pays.",
           "How to spend \"Banked\" time in the Skip ahead window.",
           "Whether a 2x boost has to be active when you sign a contract or when you collect it.",
         ],
