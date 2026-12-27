@@ -2,7 +2,8 @@
 // resminya (4 sampai 21 Des 2026, diekspor pemilik situs 22 Des 2026; kodenya di worker/src/pengumuman-manual.mjs), serta deskripsi,
 // badge, dan event resminya di Roblox (API publik, 22 Des 2026). Ditambah catatan update 24 Des 2026 (#updates) serta jumlah kunjungan,
 // badge Prestige, dan event Roblox yang dibaca 25 Des 2026, lalu patch susulan 24 Des 23.52 UTC (#updates) dan 25 Des (diteruskan pemilik
-// situs sekitar 03.03 UTC), patch 25 Des 04.50, 15.51, serta susulannya 16.33 UTC, dan patch 26 Des 03.53 UTC (#updates). Bomb Site juga ditulis "bombsight", Storm juga "stormfront".
+// situs sekitar 03.03 UTC), patch 25 Des 04.50, 15.51, serta susulannya 16.33 UTC, dan patch 26 Des 03.53 UTC (#updates).
+// Patch 26 Des 06.48 dan 27 Des 06.49 UTC, serta jawaban pemain di #questions, dari ekspor pemilik situs 27 Des 2026. Bomb Site juga ditulis "bombsight", Storm juga "stormfront".
 //
 // Balance-nya berubah hampir tiap hari, jadi hanya angka TERAKHIR yang dipakai, dan yang sudah ditarik lagi ditinggalkan (resep Serum V
 // 10 Des, syarat pity 15 serum yang dinaikkan beberapa jam kemudian, perlindungan level 15 dan 20 sebelum menjadi 8).
@@ -27,12 +28,17 @@ export default {
   },
   gambarMilik: "bird game okey",
   gambarAsal: t("dari halaman resminya di Roblox", "comes from its official Roblox page"),
-  diperbarui: "2026-12-26T05:23:00Z",
+  diperbarui: "2026-12-27T09:52:00Z",
   ringkas: t(
-    "SUPES adalah game pertarungan open world di Roblox dari grup bird game okey. Kamu mulai sebagai penjahat biasa, membeli senjata dan mobil, merampok bank bersama crew, lalu melawan para supe atau menjadi salah satunya lewat Serum V. Mati berarti kehilangan sebagian besar barang yang tidak diasuransikan. Rilis 4 Desember 2026, gamenya sudah dikunjungi lebih dari 2,4 juta kali.",
-    "SUPES is an open world fighting game on Roblox by the group bird game okey. You start as an ordinary criminal, buy guns and cars, rob banks with your crew, and then fight the supes or become one with Serum V. Dying costs you most of the loot you have not insured. Released on 4 December 2026, it has already passed 2.4 million visits.",
+    "SUPES adalah game pertarungan open world di Roblox dari grup bird game okey. Kamu mulai sebagai penjahat biasa, membeli senjata dan mobil, merampok bank bersama crew, lalu melawan para supe atau menjadi salah satunya lewat Serum V. Mati berarti kehilangan sebagian besar barang yang tidak diasuransikan. Rilis 4 Desember 2026, gamenya sudah dikunjungi lebih dari 3 juta kali.",
+    "SUPES is an open world fighting game on Roblox by the group bird game okey. You start as an ordinary criminal, buy guns and cars, rob banks with your crew, and then fight the supes or become one with Serum V. Dying costs you most of the loot you have not insured. Released on 4 December 2026, it has already passed 3 million visits.",
   ),
   mendatang: [
+    {
+      sampai: "2027-01-02T16:05:00Z",
+      id: ["Update berikutnya dijadwalkan 2 Januari", "Kata developer isinya bukan cuma satu power baru. Ada juga sesuatu yang pada dasarnya mirip power."],
+      en: ["The next update is planned for 2 January", "The developer says it is more than one new power. It also brings something that is basically like a power."],
+    },
     {
       sampai: "2027-02-01T00:00:00Z",
       id: ["Supe Pass berjalan sampai akhir Januari", "Jalur gratisnya memberi Serum V case, salah satunya di tier 5."],
@@ -44,19 +50,19 @@ export default {
     { kode: "THXFOR1KLIKES", id: "THXFOR, angka 1, lalu KLIKES", en: "THXFOR, the number 1, then KLIKES" },
   ],
   ditolak: t(
-    "Developer pernah menulis bahwa kode 400LIKES berlaku seminggu, jadi lima kode sampai 15 Desember kami tandai mungkin habis. SPIDER beredar di situs lain, tapi tidak pernah ditulis di Discord resminya.",
-    "The developer once wrote that the 400LIKES code lasts a week, so we mark the five codes up to 15 December as possibly expired. SPIDER is listed on another site but was never posted on the official Discord.",
+    "Developer pernah menulis bahwa kode 400LIKES berlaku seminggu, jadi lima kode sampai 15 Desember kami tandai mungkin habis. BOMBSITE sudah kami arsipkan, karena sejak 25 Desember beberapa pemain di Discord resminya melapor kode itu expired. SPIDER beredar di situs lain, tapi tidak pernah ditulis di Discord resminya.",
+    "The developer once wrote that the 400LIKES code lasts a week, so we mark the five codes up to 15 December as possibly expired. We archived BOMBSITE because several players on the official Discord have reported it as expired since 25 December. SPIDER is listed on another site but was never posted on the official Discord.",
   ),
   tabel: [
     {
       judul: t("Semua power dan kemampuannya", "Every power and what it does"),
-      ket: t("Dari catatan update resmi, 9 sampai 26 Desember. Kemampuan Bomb Site dan Storm dirangkum dari patch-nya, karena daftar lengkapnya belum ada.", "From the official update notes, 9 to 26 December. Bomb Site and Storm are pieced together from the patches, as there is no full list yet."),
+      ket: t("Dari catatan update resmi, 9 sampai 27 Desember. Kemampuan Bomb Site dan Storm dirangkum dari patch-nya, karena daftar lengkapnya belum ada.", "From the official update notes, 9 to 27 December. Bomb Site and Storm are pieced together from the patches, as there is no full list yet."),
       kolom: { id: ["Power", "Kemampuan", "Yang perlu diingat"], en: ["Power", "Abilities", "Good to know"] },
       data: {
         id: [
-          ["Bomb Site", "Terbang, bertarung di udara, menukik, meledak (cooldown 20 detik), direct hit, dan human missile. Bisa mengangkat mobil dan membuka paksa pintu berat seperti bank vault", "Legendary baru sejak 24 Desember, dari Serum V dan V-1. Lebih tahan damage sesaat setelah menukik, tapi terbang lebih lambat saat HP rendah. Sejak 25 Desember grab dan dive slam-nya lebih jarang menjatuhkan pemain ber-HP rendah dalam sekali serang. Sejak 26 Desember menukik memotong HP-nya sendiri jauh lebih sedikit. Satu kemampuan lagi menyusul"],
+          ["Bomb Site", "Terbang, bertarung di udara, menukik, meledak (cooldown 20 detik), direct hit, dan human missile. Bisa mengangkat mobil dan membuka paksa pintu berat seperti bank vault", "Legendary baru sejak 24 Desember, dari Serum V dan V-1. Lebih tahan damage sesaat setelah menukik, tapi terbang lebih lambat saat HP rendah. Sejak 25 Desember grab dan dive slam-nya lebih jarang menjatuhkan pemain ber-HP rendah dalam sekali serang. Sejak 26 Desember menukik memotong HP-nya sendiri jauh lebih sedikit, dan korban grab-nya lepas setelah 1,5 detik di atas air. Satu kemampuan lagi menyusul"],
           ["Storm", "M1 dash, lightning bolt, spear, stormquake, dan beam. Beam-nya bisa mengambil, mengayun, dan melempar helikopter dan boat kecil", "Juga disebut Stormfront. Epic baru sejak 24 Desember, setingkat dengan Telekinesis. Combo penuhnya sempat dilemahkan 25 Desember, lalu beam, spear, dan stormquake-nya diperkuat di hari yang sama. Lebih kuat melawan cybernetics dan perisai"],
-          ["Homelander", "Terbang, laser mata, X-ray, neck grab yang bisa melempar lawan, dan Uproot dari genetics lab", "Juga disebut the Patriot. Pukulan berat bisa menghentikan laser atau menjatuhkannya saat terbang. X-ray menyala sampai 20 detik dan bisa dimatikan lebih cepat. Sejak 26 Desember dia lebih sulit dijatuhkan, tapi fast flight memakai lebih banyak stamina"],
+          ["Homelander", "Terbang, laser mata, X-ray, neck grab yang bisa melempar lawan, dan Uproot dari genetics lab", "Juga disebut the Patriot. Pukulan berat bisa menghentikan laser atau menjatuhkannya saat terbang. X-ray menyala sampai 20 detik dan bisa dimatikan lebih cepat. Sejak 26 Desember fast flight memakai lebih banyak stamina. Sejak 27 Desember 45 damage dalam 0,5 detik cukup untuk menjatuhkannya dari udara, jadi rifle seperti AK bisa melakukannya lewat tembakan ke badan. Grab saat fast flight sekarang mengenai siapa saja yang PvP-nya menyala"],
           ["Soldier Boy", "Radiation blast, perisai yang bisa dilempar dan memantul, serta lunge dan slam. Chest blast-nya bisa diarahkan ke atas", "Juga disebut Soldier Man. Perisainya punya 580 HP dan pulih sendiri. Radiasinya mengambil 1 level power lawan"],
           ["Telekinesis", "Mengangkat bangunan dan tubuh, terbang di atas batu, dan Upheaval yang bisa mengangkat mobil", "Infinity terbuka di power level 5 dan aktif sendiri. Upheaval dibuka di genetics lab"],
           ["Spider", "Web swing, web shot, slingshot, dan memanjat dinding", "Peluang 12% dari Serum V dan damage masuk berkurang 25%, keduanya dari catatan 19 Desember. Diperkuat besar 26 Desember: lebih tahan, pukulan lebih keras dengan short dash, dan swing jauh lebih murah"],
@@ -65,9 +71,9 @@ export default {
           ["Translucent", "Menyerang dari belakang", "Serangan dari belakang +15%, dengan damage lebih ke anggota tubuh dan bleed"],
         ],
         en: [
-          ["Bomb Site", "Flight, air combat, a dive, an explosion (20-second cooldown), direct hit and human missile. Can lift cars and rip open heavy doors like the bank vault", "A new legendary since 24 December, from Serum V and V-1. Resists damage for a moment after a dive, but flies slower on low HP. Since 25 December his grab and dive slam one-shot low-HP players less often. Since 26 December diving costs him far less of his own HP. One more ability is on the way"],
+          ["Bomb Site", "Flight, air combat, a dive, an explosion (20-second cooldown), direct hit and human missile. Can lift cars and rip open heavy doors like the bank vault", "A new legendary since 24 December, from Serum V and V-1. Resists damage for a moment after a dive, but flies slower on low HP. Since 25 December his grab and dive slam one-shot low-HP players less often. Since 26 December diving costs him far less of his own HP, and people he grabs break free after 1.5 seconds over water. One more ability is on the way"],
           ["Storm", "An m1 dash, lightning bolts, a spear, stormquake and a beam. The beam can grab, swing and throw helicopters and small boats", "Also called Stormfront. A new epic since 24 December, on the same tier as Telekinesis. Her full combo was toned down on 25 December, then her beam, spear and stormquake were buffed the same day. Stronger against cybernetics and shields"],
-          ["Homelander", "Flight, laser eyes, X-ray, a neck grab that can throw people, and Uproot from the genetics lab", "Also called the Patriot. Heavy hits can cancel his laser or knock him out of the air. X-ray is a toggle that lasts up to 20 seconds. Since 26 December he is harder to shoot down, but fast flight uses more stamina"],
+          ["Homelander", "Flight, laser eyes, X-ray, a neck grab that can throw people, and Uproot from the genetics lab", "Also called the Patriot. Heavy hits can cancel his laser or knock him out of the air. X-ray is a toggle that lasts up to 20 seconds. Since 26 December fast flight uses more stamina. Since 27 December 45 damage within 0.5 seconds is enough to shoot him out of the sky, so rifles like the AK can do it with body shots. His fast-flight grab now works on anyone with PvP on"],
           ["Soldier Boy", "Radiation blast, a shield that can be thrown and ricochets, plus a lunge and a slam. His chest blast can be aimed upwards", "Also called Soldier Man. His shield has 580 HP and repairs itself. His radiation takes 1 power level from others"],
           ["Telekinesis", "Lifts buildings and bodies, rides rocks, and Upheaval, which can lift cars", "Infinity unlocks at power level 5 and works passively. Upheaval is unlocked at the genetics lab"],
           ["Spider", "Web swing, web shots, slingshot and wall climbing", "12% odds from Serum V and 25% less damage taken, both from the 19 December notes. Heavily buffed on 26 December: tankier, harder punches with a short dash, and far cheaper swinging"],
@@ -134,12 +140,12 @@ export default {
         { nama: t("Bahan", "Materials"), id: "Isi ulang dead power cell di power box, yang sekarang juga ada di dalam lab. Bagiannya dari loot, toko, dan misi.", en: "Charge dead power cells at power boxes, and the lab now has one inside. Parts come from loot, shops and missions." },
         { nama: t("Pilihan", "Options"), id: "Arm cannon, supe jammer, shield generator, reinforced heart, heart pump, leg braces, sandevistan, dan gorilla arms. Ada juga speedster heart, yang ditulis developer \"for the train\".", en: "Arm cannon, supe jammer, shield generator, reinforced heart, heart pump, leg braces, sandevistan and gorilla arms. There is also a speedster heart, which the developer lists as \"for the train\"." },
         { nama: "Sandevistan", id: "Punya slow-mo bullets dan replay, tapi pemakaiannya dibatasi strain. Replay-nya bisa dimatikan di Settings. Sejak 26 Desember jeda antar burst lebih lama, supe tidak terlalu diperlambat, dan lebih cepat overheat.", en: "Has slow-mo bullets and a replay, but strain limits its use. You can turn the replays off in Settings. Since 26 December the wait between bursts is longer, supes are slowed less, and it overheats faster." },
-        { nama: "Gorilla arms", id: "Bisa membuka paksa pintu di semua mark dan mengangkat mobil di mk 3. Juga bisa melepaskanmu dari neck grab Homelander.", en: "Can rip open doors at every mark and lift cars at mk 3. They also let you break out of Homelander's neck grab." },
+        { nama: "Gorilla arms", id: "Bisa membuka paksa pintu di semua mark dan mengangkat mobil di mk 3. Juga membantumu lepas dari neck grab Homelander dan, sejak 26 Desember, grab Bomb Site.", en: "Can rip open doors at every mark and lift cars at mk 3. They also help you break out of Homelander's neck grab and, since 26 December, Bomb Site's grab." },
         { nama: "Leg braces", id: "Charged super jump terbuka sejak mk 1.", en: "The charged super jump unlocks at mk 1." },
         { nama: "Heart pump", id: "Menambah HP maksimal dan mempercepat regen. Sejak 25 Desember jantung dan implan lain juga memberi lebih banyak HP dan ketahanan damage.", en: "Adds max HP and speeds up regen. Since 25 December your heart and other implants also give more HP and damage resistance." },
         { nama: "Shield generator", id: "Menahan peluru dengan setengah kekuatan menurut catatan awalnya. Diperkuat 25 Desember, lalu dilemahkan 26 Desember: lebih cepat pecah, pulih lebih lambat, dan regen butuh waktu lebih lama.", en: "Blocks bullets at half strength according to the earlier notes. Buffed on 25 December, then nerfed on 26 December: it breaks faster, heals slower and takes longer to regen." },
         { nama: "Supe jammer", id: "Mematikan power supe untuk sementara. Sejak 26 Desember lock-on dan cooldown-nya lebih lama, power mati lebih singkat, dan orang yang berada di tanah tidak bisa dikunci.", en: "Turns a supe's powers off for a while. Since 26 December its lock-on and cooldown are longer, powers are off for less time, and it cannot lock onto people on the ground." },
-        { nama: t("Kelemahan", "Weakness"), id: "Sejak 25 Desember cybernetics lemah saat kamu berenang di air. Damage-nya baru masuk setelah lebih dari 30 detik di air, dan jumlahnya sudah jauh dikurangi di hari yang sama.", en: "Since 25 December, cybernetics are weak to swimming in water. The damage only starts after more than 30 seconds in the water, and it was cut a lot the same day." },
+        { nama: t("Kelemahan", "Weakness"), id: "Sejak 25 Desember cybernetics lemah saat kamu berenang di air. Damage-nya baru masuk setelah lebih dari 30 detik di air, dan jumlahnya sudah jauh dikurangi di hari yang sama. Sejak 27 Desember EMP juga mematikan implan untuk sementara.", en: "Since 25 December, cybernetics are weak to swimming in water. The damage only starts after more than 30 seconds in the water, and it was cut a lot the same day. Since 27 December, EMPs also turn your implants off for a while." },
         { nama: t("Mod arm cannon", "Arm cannon mods"), id: "Immunity breaker dan seeker pod.", en: "Immunity breaker and seeker pod." },
         { nama: t("Kalau rusak", "When it breaks"), id: "Implan yang mencapai 0% tidak hancur saat kamu mati. Ia mati sampai diperbaiki di Sarah. Sejak 24 Desember perbaikannya lebih murah dan implan jauh lebih awet saat kamu mati.", en: "An implant at 0% is not destroyed when you die. It stays offline until you repair it at Sarah's. Since 24 December repairs are cheaper and dying wears implants down much less." },
       ],
@@ -160,9 +166,10 @@ export default {
     },
     {
       judul: t("Level, PvP, dan server", "Levels, PvP and servers"),
-      ket: t("Dari catatan 10 sampai 19 Desember.", "From the notes of 10 to 19 December."),
+      ket: t("Dari catatan 10 sampai 27 Desember.", "From the notes of 10 to 27 December."),
       baris: [
         { nama: t("Di bawah level 8", "Below level 8"), id: "Pemula dilindungi dari PvP. Tapi crate dan heist otomatis menyalakan PvP-mu.", en: "Rookies are protected from PvP. Crates and heists switch your PvP on automatically, though." },
+        { nama: t("Loot misi", "Mission loot"), id: "Sejak 27 Desember mengambil loot misi menyalakan PvP-mu, dan loot tidak bisa diambil saat spawn protection masih aktif. Kalau mission case ditahan atau dibawa terbang menjauh, drop timer berjalan dan anggota crew boleh mengambilnya.", en: "Since 27 December, picking up mission loot turns your PvP on, and you cannot take loot while you have spawn protection. Stalling with a mission case or flying off with it starts a drop timer and lets crewmates take it." },
         { nama: "Level 10", id: "Semua heist terbuka, dan peluru anti-supe bisa dibuat.", en: "All heists open up, and anti-supe rounds can be crafted." },
         { nama: "Level 15", id: "Misi Fight a Supe dan Pro Server terbuka.", en: "The Fight a Supe mission and Pro Servers open up." },
         { nama: "Pro Server", id: "PvP selalu menyala. Bayaran misi dan bounty lebih besar, dan world event 25% lebih sering.", en: "PvP is always on. Missions and bounties pay more, and there are 25% more world events." },
@@ -173,13 +180,13 @@ export default {
     },
     {
       judul: t("Event, heist, dan boss di map", "Events, heists and bosses on the map"),
-      ket: t("Dari catatan update resmi, 14 sampai 26 Desember.", "From the official update notes, 14 to 26 December."),
+      ket: t("Dari catatan update resmi, 14 sampai 27 Desember.", "From the official update notes, 14 to 27 December."),
       baris: [
         { nama: "Santa", id: "Terbang tiap setengah jam dan menjatuhkan kado. Dia bisa ditembak jatuh. Supe yang bisa terbang boleh membawa kadonya sambil terbang ke pohon.", en: "Flies over every half hour and drops presents. You can shoot him down. Supes who can fly may carry the presents to the tree in the air." },
         { nama: "Supe Slayer", id: "Boss yang menjatuhkan Supe Slayer sword. Armor dan mask-nya punya peluang 1%. Sejak 26 Desember, mengambil Supe Slayer sword kedua memberi pilihan: isi ulang nyawa milikmu atau tukar.", en: "A boss who drops the Supe Slayer sword. His armor and mask have a 1% drop chance. Since 26 December, picking up a second Supe Slayer sword asks whether to replenish the lives on yours or swap them." },
         { nama: "Supe Raid", id: "World event sejak 14 Desember.", en: "A world event since 14 December." },
         { nama: "Supe Jailbreak", id: "World event sejak 14 Desember.", en: "A world event since 14 December." },
-        { nama: "Vigil Express", id: "Heist kereta lapis baja sejak 24 Desember, dengan helikopter dan pilihan untuk membuat keretanya keluar rel.", en: "An armoured train heist since 24 December, with helicopters and the option to derail the train." },
+        { nama: "Vigil Express", id: "Heist kereta lapis baja sejak 24 Desember, dengan helikopter dan pilihan untuk membuat keretanya keluar rel. Cooldown-nya kembali 30 menit sejak 27 Desember.", en: "An armoured train heist since 24 December, with helicopters and the option to derail the train. Its cooldown is back to 30 minutes since 27 December." },
         { nama: "Raid Sub-Level 4", id: "Heist baru lainnya: menyerbu black site di dalam sewers.", en: "The other new heist: a raid on a black site in the sewers." },
         { nama: "Wanted", id: "Sampai 6 bintang sejak 24 Desember. SWAT bisa mendobrak rumahmu, jalan bisa diblokade, dan supe officer datang di bintang 5. Polisi juga bisa disuap.", en: "Up to 6 stars since 24 December. SWAT can breach your home, roads get blocked, and supe officers show up at 5 stars. You can also pay the cops off." },
       ],
@@ -197,8 +204,8 @@ export default {
       en: ["When is the next code?", "When the game reaches 15,000 likes, according to its official Roblox description. Codes also tend to arrive with big updates, like CHRISTMAS and BOMBSITE."],
     },
     {
-      id: ["Apa saja yang bisa di-trade?", "Hampir semuanya sejak 19 Desember: outfit, mask, snowmobile, barang event, serum, token, dan crate. Yang tetap tidak bisa adalah barang dari kode. Trade gamepass pernah dijanjikan, tapi belum ada di catatan update 24 Desember."],
-      en: ["What can be traded?", "Almost everything since 19 December: outfits, masks, snowmobiles, event gear, serums, tokens and crates. Items from codes stay untradable. Gamepass trading was promised, but it is not in the update notes of 24 December."],
+      id: ["Apa saja yang bisa di-trade?", "Hampir semuanya sejak 19 Desember: outfit, mask, snowmobile, barang event, serum, token, dan crate. Yang tetap tidak bisa adalah barang dari kode. Gamepass juga bisa. Menurut pemain, kirim dulu gamepass itu sebagai gift ke dirimu sendiri, lalu masukkan ke trade."],
+      en: ["What can be traded?", "Almost everything since 19 December: outfits, masks, snowmobiles, event gear, serums, tokens and crates. Items from codes stay untradable. Gamepasses can be traded too. Players say you gift the pass to yourself first, then add it to the trade."],
     },
     {
       id: ["Apa saja barang Natal di SUPES?", "Candy cane (tetap ada walau kamu mati), freeze gun, snowball launcher, present launcher, ice brass knuckles, ornament grenade, lump of coal, hot chocolate, dan snowmobile. Ada juga outfit, mask, skin senjata, corak mobil, dan dekorasi rumah. Kado bisa berisi bahan V dan V-1 catalyst yang langka. Sejak 24 Desember Christmas skin case menggantikan Halloween case, dengan skin senjata dan corak mobil Natal yang baru."],
@@ -220,6 +227,20 @@ export default {
     en: ["Summarised from the announcements on the", "official SUPES Discord"],
   },
   update: [
+    { waktu: "2026-12-27T06:49:55Z", kode: [],
+      id: ["Homelander lebih mudah ditembak jatuh", "EMP sekarang mematikan implan untuk sementara, dan mission case tidak bisa lagi ditahan atau dibawa kabur terbang. Banyak tombol yang bentrok juga dibereskan."],
+      en: ["Homelander is easier to shoot down", "EMPs now turn implants off for a while, and mission cases can no longer be stalled or flown away with. Many clashing keys were sorted out too."],
+      rincian: {
+        id: ["Homelander: jatuh dari udara setelah kena 45 damage dalam 0,5 detik, tidak harus dari satu tembakan. Rifle seperti AK bisa menjatuhkannya lewat tembakan ke badan", "Homelander: grab saat fast flight mengenai pemain mana pun yang PvP-nya menyala", "Cybernetics: EMP mematikan implan untuk sementara", "Misi: menahan mission case atau membawanya terbang menjauh memulai drop timer, dan anggota crew boleh mengambilnya", "Misi: mengambil loot menyalakan PvP, dan tidak bisa dilakukan saat spawn protection aktif. Kartu misi menampilkan sisa XP dan gems yang masih bisa didapat", "Vigil Express: cooldown kembali ke 30 menit", "Stash: gold bar, chain, dan courier case bisa diambil lagi", "Mobile: pilihan shift lock di Settings, bagian Controls", "Klakson musik: cooldown 5 detik", "Tutorial: senjata awal tetap ada kalau kamu keluar sebelum selesai", "Breakout supe: ditarik lagi dari air ke pengawalnya atau ke tempat kering", "Perbaikan: tombol yang bentrok di console dan PC, kotak music ID di radio mobil dan rumah pada console, serum yang dibeli tertukar menjadi cash, gamepass hasil trade yang hilang setelah ganti karakter, dan rumah yang dirampok saat pemiliknya masih di loading screen"],
+        en: ["Homelander: falls out of the sky after 45 damage within 0.5 seconds, no longer only from a single shot. Rifles like the AK can do it with body shots", "Homelander: his fast-flight grab works on any player with PvP on", "Cybernetics: EMPs turn implants off for a while", "Missions: stalling with a mission case or flying off with it starts a drop timer and lets crewmates take it", "Missions: picking up loot turns PvP on and is not possible with spawn protection. Mission cards show the exact XP and gems you can still earn", "Vigil Express: cooldown back down to 30 minutes", "Stash: gold bars, chains and the courier case can be taken out again", "Mobile: a shift lock option under Settings, Controls", "Musical car horns: a 5-second cooldown", "Tutorial: you keep the starter guns if you leave before finishing", "Breakout supe: pulled back out of water to their escort or dry ground", "Fixes: clashing keys on console and PC, the music ID box on car and home radios on console, bought serums being swapped for cash, traded gamepasses going missing after a character swap, and homes being raided while the owner was still loading in"],
+      } },
+    { waktu: "2026-12-26T06:48:20Z", kode: [],
+      id: ["Lebih mudah lepas dari grab Bomb Site", "Patch kecil. Radio mobil di console dan mask Halloween yang hilang juga diperbaiki."],
+      en: ["Easier to escape Bomb Site's grab", "A small patch. The car radio on console and missing Halloween masks were fixed too."],
+      rincian: {
+        id: ["Gorilla arms: membantu lepas dari grab Bomb Site", "Bomb Site: korban grab lepas setelah 1,5 detik di atas air, sama seperti Homelander", "Console: radio mobil bisa dibuka lagi lewat D-pad kanan", "Mask Halloween yang sudah dimiliki tidak lagi hilang dari gun shop"],
+        en: ["Gorilla arms: help you break out of Bomb Site's grab", "Bomb Site: grabbed players break free after 1.5 seconds over water, the same as with Homelander", "Console: the car radio opens again with D-pad right", "Halloween masks you own no longer disappear from the gun shop"],
+      } },
     { waktu: "2026-12-26T03:53:22Z", kode: [],
       id: ["Spider diperkuat, tiga cybernetics dilemahkan", "Spider mendapat buff besar. Shield generator, supe jammer, dan sandevistan dilemahkan, dan menembak menembus dinding sudah diperbaiki."],
       en: ["Spider buffed, three cybernetics nerfed", "Spider got a heavy buff. The shield generator, supe jammer and sandevistan were nerfed, and shooting through walls was fixed."],

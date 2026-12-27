@@ -578,6 +578,10 @@ export const PENGUMUMAN_MANUAL = [
     teks: "use code ROKA", kode: [{ code: "ROKA" }] },
   { game: "supes", platform: "roblox", waktu: "2026-12-21T22:55:32Z", server: "SUPES #announcements", url: "https://discord.com/channels/1571873730735382548/1574083738915315712/1584705916773597265", dariTeks: true,
     teks: "NEW CODE 7000LIKES", kode: [{ code: "7000LIKES" }] },
+  // BOMBSITE (diumumkan 24 Des 19.46 UTC): di #questions dan #general, tujuh pemain berbeda melapor "expired" sejak 25 Des 10.48 UTC,
+  // terakhir 27 Des 00.44; cuma satu bilang masih bisa (25 Des 13.08). Ekspor pemilik situs 27 Des. XMAS masih disebut jalan, dibiarkan.
+  { game: "supes", platform: "roblox", waktu: "2026-12-27T00:44:00Z", server: "SUPES #questions (laporan pemain)", url: null, dariTeks: true, mati: true,
+    teks: "bombsite code already expired", kode: [{ code: "BOMBSITE", endsAt: "2026-12-25T14:24:00Z" }] },
   // Blade Odyssey — #announcements dan #updates (ekspor pemilik situs 22 Des 2026). Dua kode itu masih ada di "CURRENT AVAILABLE
   // CODE" (#codes), yang dilanjutkan 24 Nov dan 11 Des dengan "NO NEW CODE". BLADEODYSSEYTEST khusus closed beta, berakhir 19 Okt.
   { game: "blade-odyssey", platform: "roblox", waktu: "2026-09-26T01:11:40Z", server: "Blade Odyssey #announcements", url: "https://discord.com/channels/1526292902312022036/1552802378170769550/1553212430874845225", dariTeks: true, mati: true,
