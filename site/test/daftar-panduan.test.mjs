@@ -11,8 +11,8 @@ const g = (id, platform, ramai) => ({ id, platform, ramai });
 const ids = (d) => d.map((x) => x.id);
 const rbx = [1, 2, 3, 4, 5, 6, 7].map((n) => g(`r${n}`, "roblox", 100 - n)), mob = [1, 2, 3].map((n) => g(`m${n}`, "mobile", -n));
 
-test("urutan: panduan unggulan dulu, lalu yang teramai", () => {
-  assert.deepEqual(ids(urutPanduan([g("a", "roblox", 5), g("b", "roblox", 50), g("build-an-ai", "roblox", 3), g("grimwilds", "roblox", 1)])), ["grimwilds", "build-an-ai", "b", "a"]);
+test("urutan: yang teramai di depan, tak ada yang dikunci", () => {
+  assert.deepEqual(ids(urutPanduan([g("a", "roblox", 5), g("b", "roblox", 50), g("grimwilds", "roblox", 1)])), ["b", "a", "grimwilds"]);
 });
 
 test("halaman semua panduan: yang terakhir diperbarui di atas, Roblox dan mobile digabung", () => {
@@ -22,11 +22,20 @@ test("halaman semua panduan: yang terakhir diperbarui di atas, Roblox dan mobile
   assert.deepEqual(ids(d), ["lama", "baru", "tengah"], "daftar aslinya tak diubah");
 });
 
-test("beranda: enam panduan, dua di antaranya game mobile", () => {
-  assert.deepEqual(ids(panduanBeranda([...rbx, ...mob])), ["r1", "r2", "r3", "r4", "m1", "m2"]);
-  assert.deepEqual(ids(panduanBeranda(rbx)), ["r1", "r2", "r3", "r4", "r5", "r6"]);
+test("beranda: delapan panduan, dua di antaranya game mobile", () => {
+  assert.deepEqual(ids(panduanBeranda([...rbx, ...mob])), ["r1", "r2", "r3", "r4", "r5", "r6", "m1", "m2"]);
+  assert.deepEqual(ids(panduanBeranda(rbx)), ["r1", "r2", "r3", "r4", "r5", "r6", "r7"]);
   assert.deepEqual(ids(panduanBeranda([...rbx.slice(0, 3), ...mob])), ["r1", "r2", "r3", "m1", "m2", "m3"]);
   assert.deepEqual(panduanBeranda([]), []);
+});
+
+test("beranda: dua teramai, empat panduan bertopik terbaru, mobile satu teramai dan satu terbaru", () => {
+  const x = (id, platform, ramai, hari, topik = 0) => ({ ...g(id, platform, ramai), ubah: `2026-12-${hari}T00:00:00Z`, kelas: Array(topik).fill({}) });
+  const d = [x("ramai1", "roblox", 900, 20), x("ramai2", "roblox", 800, 27, 3), x("ramai3", "roblox", 700, 28), x("topikLama", "roblox", 9, 21, 13), x("topikBaru", "roblox", 2, 27, 5), x("topikTengah", "roblox", 5, 25, 7),
+    x("mob1", "mobile", 0, 20), x("mob2", "mobile", -1, 21), x("mob3", "mobile", -8, 27)];
+  assert.deepEqual(ids(panduanBeranda(d)), ["ramai1", "ramai2", "topikBaru", "topikTengah", "topikLama", "ramai3", "mob1", "mob3"]);
+  const banyak = [...d, x("topik4", "roblox", 1, 24, 2), x("topik5", "roblox", 1, 19, 2)];
+  assert.deepEqual(ids(panduanBeranda(banyak)), ["ramai1", "ramai2", "topikBaru", "topikTengah", "topik4", "topikLama", "mob1", "mob3"]);
 });
 
 test("panduan lain: platform yang sama, memutar, tanpa game itu sendiri", () => {
@@ -43,8 +52,11 @@ test("daftar asli: semua game berhalaman ikut, lengkap dua bahasa, tautannya ada
   assert.ok(semua.length >= 50 && semua.length <= [...semuaCatatan()].filter(([id]) => punyaHalaman(id)).length, `${semua.length} panduan`);
   assert.ok(kurang.length <= 10, `tak dipajang: ${kurang}`);
   assert.equal(ada.size, semua.length, "tak ada yang dobel");
-  assert.deepEqual(ids(semua.slice(0, 2)), ["grimwilds", "build-an-ai"]);
-  assert.ok(semua[0].kelas.length >= 13, "tautan build tiap class");
+  assert.ok(semua.find((x) => x.id === "grimwilds").kelas.length >= 13, "tautan build tiap class");
+  const muka = panduanBeranda(semua);
+  assert.equal(muka.length, 8);
+  assert.equal(new Set(ids(muka)).size, 8, "beranda tanpa dobel");
+  assert.ok(muka.slice(2, 6).every((x) => x.kelas.length), "kartu 3 sampai 6 panduan bertopik");
   for (const x of semua) {
     assert.match(x.tautan.id, /^\/id\/(roblox|game)\/[a-z0-9-]+\/panduan\/$/, x.id);
     assert.match(x.tautan.en, /^\/en\/(roblox|game)\/[a-z0-9-]+\/guide\/$/, x.id);
