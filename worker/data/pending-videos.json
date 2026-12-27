@@ -146,6 +146,129 @@
   },
   {
     "platform": "ROBLOX",
+    "id": "animeadventures",
+    "name": "Anime Adventures",
+    "displayName": "[⏰UPDATE📖] Anime Adventures",
+    "slug": "anime-adventures",
+    "players": 63782,
+    "redeemNote": null,
+    "alias": null,
+    "rank": 63782,
+    "newCodes": [
+      {
+        "code": "CHRISTMAS26",
+        "reward": "Free 2000 Gems and 25 Star Remnants",
+        "date": "2026-12-27T18:55:06.267Z",
+        "denSejak": "2026-12-25T19:52:53.403Z",
+        "firstSeenAt": "2026-12-25T20:02:06.526Z"
+      }
+    ],
+    "activeCount": 9,
+    "fetchedAt": "2026-12-27T19:08:59.429Z",
+    "kodeResmi": [],
+    "allCodes": [
+      "CHRISTMAS26",
+      "MATCHMAKINGFIX1226",
+      "NIGHTMAREARENA",
+      "SORRY4SHUTDOWN",
+      "SWORDSMITH",
+      "2MILLIONFAVES",
+      "CELESTIALCOMPASSU21",
+      "SUMMERCOMEBACK",
+      "AACOMEBACK"
+    ],
+    "displayCodes": [
+      {
+        "code": "CHRISTMAS26",
+        "reward": "Free 2000 Gems and 25 Star Remnants",
+        "isNew": true
+      },
+      {
+        "code": "MATCHMAKINGFIX1226",
+        "reward": "rewards (level 20+)",
+        "isNew": false
+      },
+      {
+        "code": "NIGHTMAREARENA",
+        "reward": "rewards (level 20+)",
+        "isNew": false
+      },
+      {
+        "code": "SORRY4SHUTDOWN",
+        "reward": "rewards (level 20+)",
+        "isNew": false
+      },
+      {
+        "code": "SWORDSMITH",
+        "reward": "rewards (level 20+)",
+        "isNew": false
+      },
+      {
+        "code": "2MILLIONFAVES",
+        "reward": "Star Remnant and 2,000 Gems",
+        "isNew": false
+      },
+      {
+        "code": "CELESTIALCOMPASSU21",
+        "reward": "Celestial Compass (Update 21)",
+        "isNew": false
+      },
+      {
+        "code": "SUMMERCOMEBACK",
+        "reward": "Rewards (Requires Level 20+)",
+        "isNew": false
+      },
+      {
+        "code": "AACOMEBACK",
+        "reward": "25 Star Remnants, 5 Star Fruit Capsules",
+        "isNew": false
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "CHRISTMAS26",
+        "reward": "Free 2000 Gems and 25 Star Remnants",
+        "isNew": true
+      },
+      {
+        "code": "MATCHMAKINGFIX1226",
+        "reward": "rewards (level 20+)",
+        "isNew": false
+      },
+      {
+        "code": "NIGHTMAREARENA",
+        "reward": "rewards (level 20+)",
+        "isNew": false
+      },
+      {
+        "code": "SORRY4SHUTDOWN",
+        "reward": "rewards (level 20+)",
+        "isNew": false
+      },
+      {
+        "code": "SWORDSMITH",
+        "reward": "rewards (level 20+)",
+        "isNew": false
+      },
+      {
+        "code": "2MILLIONFAVES",
+        "reward": "Star Remnant and 2,000 Gems",
+        "isNew": false
+      },
+      {
+        "code": "CELESTIALCOMPASSU21",
+        "reward": "Celestial Compass (Update 21)",
+        "isNew": false
+      },
+      {
+        "code": "SUMMERCOMEBACK",
+        "reward": "Rewards (Requires Level 20+)",
+        "isNew": false
+      }
+    ]
+  },
+  {
+    "platform": "ROBLOX",
     "id": "native-southerner",
     "name": "คนใต้เนทีฟ - Native Southerner",
     "displayName": "คนใต้เนทีฟ - Native Southerner",
