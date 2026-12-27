@@ -320,6 +320,98 @@
   },
   {
     "platform": "ROBLOX",
+    "id": "meme-defense",
+    "name": "Meme Defense",
+    "displayName": "[RELEASE] Meme Defense",
+    "slug": "meme-defense",
+    "players": 19757,
+    "redeemNote": {
+      "en": "100KFAVOURITES and 10KLIKES need level 15.",
+      "id": "100KFAVOURITES dan 10KLIKES butuh level 15."
+    },
+    "alias": null,
+    "rank": 19757,
+    "newCodes": [
+      {
+        "code": "100KFAVOURITES",
+        "reward": "15 trait shards (level req 15)",
+        "sejak": "2026-12-26T20:18:51.000Z",
+        "endsAt": "2026-12-28T20:18:51Z",
+        "resmi": true,
+        "date": "2026-12-26T20:18:51.000Z"
+      },
+      {
+        "code": "10KLIKES",
+        "reward": "1k gems (level req 15)",
+        "sejak": "2026-12-26T20:18:51.000Z",
+        "endsAt": "2026-12-28T20:18:51Z",
+        "resmi": true,
+        "date": "2026-12-26T20:18:51.000Z"
+      },
+      {
+        "code": "3MVISITS",
+        "reward": "750 gems, 10 trait shards",
+        "sejak": "2026-12-26T20:18:51.000Z",
+        "endsAt": "2026-12-28T20:18:51Z",
+        "resmi": true,
+        "date": "2026-12-26T20:18:51.000Z"
+      }
+    ],
+    "activeCount": 3,
+    "fetchedAt": "2026-12-27T07:07:32.062Z",
+    "kodeResmi": [
+      "100KFAVOURITES",
+      "10KLIKES",
+      "3MVISITS"
+    ],
+    "allCodes": [
+      "100KFAVOURITES",
+      "10KLIKES",
+      "3MVISITS"
+    ],
+    "displayCodes": [
+      {
+        "code": "100KFAVOURITES",
+        "reward": "15 trait shards (level req 15)",
+        "isNew": true,
+        "endsAt": "2026-12-28T20:18:51Z"
+      },
+      {
+        "code": "10KLIKES",
+        "reward": "1k gems (level req 15)",
+        "isNew": true,
+        "endsAt": "2026-12-28T20:18:51Z"
+      },
+      {
+        "code": "3MVISITS",
+        "reward": "750 gems, 10 trait shards",
+        "isNew": true,
+        "endsAt": "2026-12-28T20:18:51Z"
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "100KFAVOURITES",
+        "reward": "15 trait shards (level req 15)",
+        "isNew": true,
+        "endsAt": "2026-12-28T20:18:51Z"
+      },
+      {
+        "code": "10KLIKES",
+        "reward": "1k gems (level req 15)",
+        "isNew": true,
+        "endsAt": "2026-12-28T20:18:51Z"
+      },
+      {
+        "code": "3MVISITS",
+        "reward": "750 gems, 10 trait shards",
+        "isNew": true,
+        "endsAt": "2026-12-28T20:18:51Z"
+      }
+    ]
+  },
+  {
+    "platform": "ROBLOX",
     "id": "slap-volleyball",
     "name": "Slap Volleyball",
     "displayName": "[UPD🎅] Slap Volleyball!",
@@ -582,6 +674,166 @@
         "code": "12KLIKES",
         "reward": "3 Lucky Spins",
         "isNew": true
+      }
+    ]
+  },
+  {
+    "platform": "ROBLOX",
+    "id": "hunty-zombies",
+    "name": "Hunty Zombies",
+    "displayName": "[NOW!] Hunty Zombie",
+    "slug": "hunty-zombies",
+    "players": 2137,
+    "redeemNote": {
+      "en": "To use codes in Hunty Zombie, you must first have reached at least level 5 in-game.",
+      "links": [],
+      "kind": "syarat"
+    },
+    "alias": null,
+    "rank": 2137,
+    "newCodes": [
+      {
+        "code": "HappyChristmasHuntyZombies!",
+        "reward": "200 Spins, 200 Traits",
+        "date": "2026-12-25T21:17:18.570Z",
+        "denSejak": "2026-12-24T18:08:20.863Z",
+        "firstSeenAt": "2026-12-25T05:02:01.145Z"
+      },
+      {
+        "code": "ChristmasSwordRework",
+        "reward": "",
+        "denSejak": "2026-12-27T04:57:02.903Z",
+        "firstSeenAt": "2026-12-27T07:07:32.062Z",
+        "lemah": true,
+        "date": "2026-12-27T04:57:02.903Z"
+      },
+      {
+        "code": "KCEvo",
+        "reward": "",
+        "denSejak": "2026-12-27T04:57:02.903Z",
+        "firstSeenAt": "2026-12-27T07:07:32.062Z",
+        "lemah": true,
+        "date": "2026-12-27T04:57:02.903Z"
+      },
+      {
+        "code": "GambitXPERSONA",
+        "reward": "",
+        "denSejak": "2026-12-27T04:57:02.903Z",
+        "firstSeenAt": "2026-12-27T07:07:32.062Z",
+        "lemah": true,
+        "date": "2026-12-27T04:57:02.903Z"
+      }
+    ],
+    "activeCount": 13,
+    "fetchedAt": "2026-12-27T07:07:32.062Z",
+    "kodeResmi": [],
+    "allCodes": [
+      "HappyChristmasHuntyZombies!",
+      "WinterStar!",
+      "NewCampaign!",
+      "NewEndless!",
+      "HotFix71.1!",
+      "Frostess!",
+      "FieryQueen!",
+      "ChristmasSoon!",
+      "ChristmasSwordRework",
+      "KCEvo",
+      "GambitXPERSONA",
+      "RUPTURESHOTFIX",
+      "SorryForBadCode"
+    ],
+    "displayCodes": [
+      {
+        "code": "ChristmasSwordRework",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "KCEvo",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "GambitXPERSONA",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "HappyChristmasHuntyZombies!",
+        "reward": "200 Spins, 200 Traits",
+        "isNew": true
+      },
+      {
+        "code": "WinterStar!",
+        "reward": "30 Weapon Spins, 20 Lucky Perk Spins, 20 Traits",
+        "isNew": false
+      },
+      {
+        "code": "NewCampaign!",
+        "reward": "30 Weapon Spins, 20 Lucky Perk Spins, 20 Traits",
+        "isNew": false
+      },
+      {
+        "code": "NewEndless!",
+        "reward": "30 Weapon Spins, 20 Lucky Perk Spins, 20 Traits",
+        "isNew": false
+      },
+      {
+        "code": "HotFix71.1!",
+        "reward": "30 LWS, 20 LPS and 100 Traits",
+        "isNew": false
+      },
+      {
+        "code": "Frostess!",
+        "reward": "30 Weapon Spins, 20 Lucky Perk Spins, 20 Traits",
+        "isNew": false
+      },
+      {
+        "code": "FieryQueen!",
+        "reward": "30 Weapon Spins, 20 Lucky Perk Spins, 20 Traits",
+        "isNew": false
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "ChristmasSwordRework",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "KCEvo",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "GambitXPERSONA",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "HappyChristmasHuntyZombies!",
+        "reward": "200 Spins, 200 Traits",
+        "isNew": true
+      },
+      {
+        "code": "WinterStar!",
+        "reward": "30 Weapon Spins, 20 Lucky Perk Spins, 20 Traits",
+        "isNew": false
+      },
+      {
+        "code": "NewCampaign!",
+        "reward": "30 Weapon Spins, 20 Lucky Perk Spins, 20 Traits",
+        "isNew": false
+      },
+      {
+        "code": "NewEndless!",
+        "reward": "30 Weapon Spins, 20 Lucky Perk Spins, 20 Traits",
+        "isNew": false
+      },
+      {
+        "code": "HotFix71.1!",
+        "reward": "30 LWS, 20 LPS and 100 Traits",
+        "isNew": false
       }
     ]
   },
