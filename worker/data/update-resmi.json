@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T23:07:32.310Z",
+ "updatedAt": "2026-12-27T00:11:32.128Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -378,6 +378,33 @@
    }
   ],
   "a-dusty-trip": [
+   {
+    "id": "1586526642631711370",
+    "waktu": "2026-12-26T23:30:27.843Z",
+    "url": "https://www.roblox.com/events/1759834351977235213",
+    "jenis": "update",
+    "judul": {
+     "id": "NEW YEARS QUEST",
+     "en": "NEW YEARS QUEST"
+    },
+    "isi": {
+     "id": "Quest baru untuk menyambut tahun baru, bersama barang, prefab, class, dan konten musim dingin baru.",
+     "en": "A new quest to celebrate the new year, along with new items, prefabs, classes and winter content."
+    },
+    "rincian": {
+     "id": [
+      "Quest: New Quest bertema tahun baru",
+      "Winter: konten musim dingin baru",
+      "Lainnya: item, prefab, class, dan QOL"
+     ],
+     "en": [
+      "Quest: a new quest themed around the new year",
+      "Winter: new winter content",
+      "Also: items, prefabs, classes and QOL"
+     ]
+    },
+    "besar": true
+   },
    {
     "id": "1581472116401488747",
     "waktu": "2026-12-13T00:45:34.881Z",
@@ -8975,6 +9002,22 @@
     }
    }
   ],
+  "steal-a-sanrio-egg": [
+   {
+    "id": "1586534075597368064",
+    "waktu": "2026-12-27T00:00:00.000Z",
+    "url": "https://www.roblox.com/events/3010398163990348429",
+    "jenis": "update",
+    "judul": {
+     "id": "Area baru dan admin abuse di Steal A Sanrio Egg",
+     "en": "New area and admin abuse in Steal A Sanrio Egg"
+    },
+    "isi": {
+     "id": "Pemain mendapat area yang benar-benar baru untuk dijelajahi, disertai admin abuse.",
+     "en": "Players get a brand new area to explore, along with admin abuse."
+    }
+   }
+  ],
   "steal-a-superpower": [
    {
     "id": "1581747575248211059",
@@ -11481,10 +11524,8 @@
   "1583559714183667174": "28c5777e8ed2",
   "1583574577807447827": "34dfe3979c52",
   "1583521924179750888": "f8a8041c6103",
-  "1583272768526275405": "5419598da7ec",
   "1583604773684144877": "0c6f63ea1316",
   "1583521891187498534": "b7e398a7cbb3",
-  "1583272637563019483": "31179ce9aa98",
   "1583499196471096919": "7bdb3b4991e4",
   "1583589860223480969": "d5cdb4e3c8e5",
   "1583831510996941053": "760d76aa3539",
@@ -11659,7 +11700,6 @@
   "1583514272628040219": "5f3153369dfd",
   "1583559686777640653": "0012c919c9d5",
   "1583861615500181614": "212cc714a8a7",
-  "1583272747613008062": "3f2baa85310f",
   "1583982291821900642": "83d0cfb18247",
   "1584006218790338633": "128ae670cf3c",
   "1583529408126691268": "002434c0a75d",
@@ -12202,7 +12242,6 @@
   "1584721028569908610": "520bb69e4099",
   "1583876787745175525": "beb5ac347d9f",
   "1583514365553241663": "d497e2dd3fa0",
-  "1583271476692552704": "77fba0d3c06d",
   "1585416803445058900": "f5d166a4b0e1",
   "1585416898555031025": "5b066b6cb1a5",
   "1585416758465710625": "4c673b0712b7",
@@ -13007,7 +13046,9 @@
   "1586066001769582980": "b4ef59811cc6",
   "1586496326861760847": "768af8d23ec2",
   "1586519217786749088": "eb66581a0b19",
-  "1586066029040269254": "3fea160f867a"
+  "1586066029040269254": "3fea160f867a",
+  "1586534075597368064": "8c4f5ad1f46e",
+  "1586526642631711370": "626ab4190c94"
  },
  "ditahan": []
 }
