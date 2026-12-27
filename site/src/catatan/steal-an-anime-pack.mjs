@@ -1,7 +1,7 @@
 // Catatan KodeGG untuk Steal an Anime Pack. Bahan: channel codes, update-log, announcement,
 // sub-announcement & faq di Discord resminya (disalin pemilik situs 18 Des 2026, channel biasa yang
 // tak bisa di-Follow), gambar channel dungeon-index (13 Des) & tier-list (27 Nov) yang dikirim 19 Des
-// 2026, rincian Update 6 di update-log (23 Des), deskripsi resmi di Roblox, dan data kode kita. FAQ, kartu unit, dan daftar gear dibuat tim
+// 2026, rincian Update 6 (23 Des) dan 6.5 (27 Des) di update-log, event resminya di Roblox (dibaca 27 Des), deskripsi resmi di Roblox, dan data kode kita. FAQ, kartu unit, dan daftar gear dibuat tim
 // servernya; gambarnya ditulis ulang sebagai teks, tak diunggah. Nama unit, item, dan angka verbatim;
 // developer menulis "Dugeon" untuk dungeon. Tak ada yang diuji di dalam game. Harga Robux dan jual
 // beli lewat perantara sengaja tak dimuat.
@@ -126,21 +126,30 @@ export default {
       en: "Steal an Anime Pack updates from UPDATE 1 to the latest patch: summon banners, dungeons, the festive event and codes. Summarised from the official Discord.",
     },
     panduan: {
-      id: "Isi Update 6, kemampuan 33 unit banner, buff 27 gear, dan prioritas drop dungeon di Steal an Anime Pack.",
-      en: "What Update 6 adds, abilities of 33 banner units, buffs of 27 gear items and dungeon drop priorities.",
+      id: "Isi Update 6 dan 6.5, kemampuan 33 unit banner, buff 27 gear, dan prioritas drop dungeon di Steal an Anime Pack.",
+      en: "What Updates 6 and 6.5 add, abilities of 33 banner units, buffs of 27 gear items and dungeon drop priorities.",
     },
   },
-  diperbarui: "2026-12-24T12:36:00Z",
+  diperbarui: "2026-12-27T16:59:00Z",
   ringkas: {
     id: "Steal an Anime Pack adalah game Roblox tentang mencuri pack anime, mengumpulkan unitnya, lalu memakai unit itu untuk mencari uang dan melawan dungeon. Kodenya memberi boost singkat, seperti 3x Speed atau 2x Dungeon Drop Chances, dan hampir selalu keluar bersama update atau Admin Abuse.",
     en: "Steal an Anime Pack is a Roblox game about stealing anime packs, collecting their units, and using those units to earn cash and fight dungeons. Its codes give short boosts, such as 3x Speed or 2x Dungeon Drop Chances, and almost always arrive with an update or an Admin Abuse.",
   },
-  mendatang: {
-    sampai: "2026-12-28T09:00:00Z",
-    id: ["XMAS, AWAKENINGS, dan Admin Abuse, 27 Desember pukul 21.15 WIB", "Itu jadwal resminya di Roblox. Di Discord, developer menulis Sabtu atau Minggu ini, jadi waktunya masih bisa berubah."],
-    en: ["XMAS, AWAKENINGS and Admin Abuse, 27 December at 14:15 UTC", "That is the official schedule on Roblox. On Discord the developer wrote this Saturday or Sunday, so the time may still change."],
-  },
+  mendatang: [
+    {
+      sampai: "2027-01-03T09:00:00Z",
+      id: ["UPDATE 7 + WELCOME 2027!, 2 Januari pukul 22.30 WIB", "Itu jadwal resminya di Roblox. Developer menjanjikan live event, boss, hadiah gratis, dan Admin Abuse paling gila sejauh ini."],
+      en: ["UPDATE 7 + WELCOME 2027!, 2 January at 15:30 UTC", "That is the official schedule on Roblox. The developer promises a live event, a boss, free gifts and the craziest Admin Abuse so far."],
+    },
+    {
+      sampai: "2027-01-07T23:59:00Z",
+      id: ["Event Natal sampai 7 Januari", "Magic Gems, Snowflakes, dan Krampus Raid ada di event ini. Developer tidak menulis jam selesainya."],
+      en: ["The Christmas event runs until 7 January", "Magic Gems, Snowflakes and the Krampus Raid belong to this event. The developer did not give an end time."],
+    },
+  ],
   ejaan: [
+    { kode: "UPDATE65", id: "tanpa titik, walaupun nama update-nya 6.5", en: "no dot, even though the update is called 6.5" },
+    { kode: "DragonBolls", id: "tertulis Bolls, bukan Balls", en: "written as Bolls, not Balls" },
     { kode: "HellsParadise", id: "satu kata tanpa tanda petik, dengan H dan P besar", en: "one word without an apostrophe, with a capital H and P" },
     { kode: "SorrySaap", id: "satu kata, dan Saap ditulis dengan S besar saja", en: "one word, with only the S of Saap in capitals" },
     { kode: "UPDATE6", id: "semuanya huruf besar", en: "all in capital letters" },
@@ -148,10 +157,27 @@ export default {
     { kode: "UPDATE5", id: "semuanya huruf besar", en: "all in capital letters" },
   ],
   ditolak: {
-    id: "Kode di game ini cepat mati. Dari enam pengumuman kode antara 18 November dan 7 Desember, empat berakhir sekitar 7 hari setelah diumumkan, satu sekitar 3 hari, dan satu 2 minggu. Tujuh kode Update 6 berlaku seminggu sejak 23 Desember, sedangkan kode 12 Desember tidak menyebut tanggal berakhir, jadi tukarkan secepatnya. Kalau kode Update 6 ditolak, masuk lagi ke server lain, karena kode itu baru aktif sesudah server di-restart untuk update tersebut. Tombol CODES juga ada di dalam dungeon.",
-    en: "Codes in this game expire quickly. Of six code announcements between 18 November and 7 December, four ended about 7 days after they were posted, one after about 3 days, and one after 2 weeks. The seven Update 6 codes last one week from 23 December, while the 12 December codes came without an end date, so redeem them as soon as you can. If an Update 6 code is rejected, rejoin another server, because these codes only work after the servers restart for that update. The CODES button is available inside dungeons too.",
+    id: "Kode di game ini cepat mati. Dari enam pengumuman kode antara 18 November dan 7 Desember, empat berakhir sekitar 7 hari setelah diumumkan, satu sekitar 3 hari, dan satu 2 minggu. Tujuh kode Update 6 berlaku seminggu sejak 23 Desember, dan 11 kode Update 6.5 sampai 4 Januari pukul 06.59 WIB, sedangkan kode 12 Desember tidak menyebut tanggal berakhir, jadi tukarkan secepatnya. Kalau kode Update 6 atau 6.5 ditolak, masuk lagi ke server lain, karena kode itu baru aktif sesudah server di-restart untuk update tersebut. Tombol CODES juga ada di dalam dungeon.",
+    en: "Codes in this game expire quickly. Of six code announcements between 18 November and 7 December, four ended about 7 days after they were posted, one after about 3 days, and one after 2 weeks. The seven Update 6 codes last one week from 23 December and the 11 Update 6.5 codes until 3 January at 23:59 UTC, while the 12 December codes came without an end date, so redeem them as soon as you can. If an Update 6 or 6.5 code is rejected, rejoin another server, because these codes only work after the servers restart for that update. The CODES button is available inside dungeons too.",
   },
   angka: [
+    {
+      judul: { id: "Update 6.5: Krampus Raid, AWAKENINGS, dan event Natal", en: "Update 6.5: Krampus Raid, AWAKENINGS and the Christmas event" },
+      ket: { id: "Dari update log di Discord resminya, 27 Desember 2026. Ada 35 unit baru, dan event Natalnya sampai 7 Januari.", en: "From the update log on the official Discord, 27 December 2026. It adds 35 new units, and the Christmas event runs until 7 January." },
+      baris: [
+        { nama: "Krampus Raid", id: "Taruh Christmas gifts di Krampus Key untuk membukanya. Kalahkan Nutcracker, lalu Krampus raksasa. Sesudah tiap wave ada Snow globes berisi hadiah, dan 6 unit baru ada di raid ini.", en: "Put your Christmas gifts in the Krampus Key to unlock it. Beat the Nutcracker, then the giant Krampus. Snow globes give rewards after every wave, and 6 new units are in this raid." },
+        { nama: { id: "Bareng teman", en: "With friends" }, id: "Di Krampus Raid, tiap teman yang ikut memberi +40% luck, bukan 20%.", en: "In the Krampus Raid, each friend with you gives +40% luck instead of 20%." },
+        { nama: "Christmas Aura", id: "Aura BOUNDLESS dengan x500 speed, tercantum di bagian Krampus Raid.", en: "A BOUNDLESS aura with x500 speed, listed under the Krampus Raid." },
+        { nama: "Krampus", id: "Unit IMPOSSIBLE dengan 3 bentuk. Temukan 6 bagian tubuhnya untuk memanggilnya.", en: "An IMPOSSIBLE unit with 3 forms. Find the 6 parts of his body to summon him." },
+        { nama: "SHENRAN", id: "Dapat 2 bentuk baru: saat dipanggil, peluangnya 10% Crimson dan 1% Eclipse. Dragon Bolls juga jatuh lebih sering, naik x8.", en: "Gains 2 new forms: when you summon him, the chance is 10% for Crimson and 1% for Eclipse. Dragon Bolls also drop more often, an x8 increase." },
+        { nama: "AWAKENINGS", id: "Unit DIVINITY ke atas bisa awaken, dengan peluang 5%. Tampilannya baru dan stat-nya naik besar. Awakening Core dari raid dan dungeon menaikkan peluangnya.", en: "Units from DIVINITY up can awaken, with a 5% chance. They get a new look and a huge stat increase. The Awakening Core, found in raids and dungeons, improves the odds." },
+        { nama: "Christmas Grades & Traits", id: "Spin Christmas Grades memakai Magic Gems, dan Christmas Traits memakai Snowflakes. Dua-duanya ada di Christmas gifts dan Krampus Raid.", en: "Christmas Grades are spun with Magic Gems, and Christmas Traits with Snowflakes. Both come from Christmas gifts and the Krampus Raid." },
+        { nama: "XMAS Syringe", id: "Memberi mutasi terbatas CHRISTMAS. Cuma ada di Krampus Raid.", en: "Gives the limited CHRISTMAS mutation. Only found in the Krampus Raid." },
+        { nama: "Craft Machine", id: "Mesinnya baru, dengan 5 unit baru. BOUNDLESS CRAFT memakai fragment baru.", en: "A new machine with 5 new units. BOUNDLESS CRAFT uses new fragments." },
+        { nama: "DNA Modifier", id: "Menghapus mutasi dari unit.", en: "Removes a mutation from a unit." },
+        { nama: "Size Modifier", id: "Mengacak ulang size unit.", en: "Rerolls a unit's size." },
+      ],
+    },
     {
       judul: { id: "Update 6: yang baru dan cara mendapatkannya", en: "Update 6: what is new and how to get it" },
       ket: { id: "Dari rincian update di Discord resminya, 23 Desember 2026.", en: "From the update log on the official Discord, 23 December 2026." },
@@ -370,6 +396,10 @@ export default {
       en: ["The first codes", "Two 10-minute boost codes on 25 and 26 October."] },
   ],
   lain: [
+    {
+      id: ["Kode Update 6.5 yang memberi potion", "DragonBolls, KrampusIsHere, dan UPDATE65 memberi potion di Backpack, jadi pakai di dalam raid atau dungeon. Dragon Bolls Luck bekerja di Infinite Train, Ghoul's Playground, dan Valley. Boost dari kode Update 6.5 lainnya langsung berjalan begitu kodenya dimasukkan, jadi masukkan saat kamu siap bermain."],
+      en: ["Update 6.5 codes that give a potion", "DragonBolls, KrampusIsHere and UPDATE65 put a potion in your Backpack, so use it inside a raid or a dungeon. Dragon Bolls Luck works in Infinite Train, Ghoul's Playground and the Valley. The boosts from the other Update 6.5 codes start as soon as you enter the code, so enter them when you are ready to play."],
+    },
     {
       id: ["STARFALL atau ECLIPSE", "Sebelum Update 6, peluang DIVINITY di kedua banner hampir sama: 0,05% di STARFALL dan 0,048% di ECLIPSE, dijumlah dari kartu unitnya. Bedanya di isi. Unit DIVINITY STARFALL punya DMG lebih tinggi untuk dungeon, sedangkan yang dari ECLIPSE menghasilkan uang lebih banyak."],
       en: ["STARFALL or ECLIPSE", "Before Update 6, the DIVINITY chance was nearly the same on both banners: 0.05% on STARFALL and 0.048% on ECLIPSE, added up from the unit cards. The units differ. STARFALL's DIVINITY units have higher DMG for dungeons, while those from ECLIPSE earn more money."],
