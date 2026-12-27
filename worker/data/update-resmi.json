@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T11:38:34.528Z",
+ "updatedAt": "2026-12-27T12:11:17.722Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -1198,6 +1198,20 @@
    }
   ],
   "arrow-a-dragon": [
+   {
+    "id": "1586715499721442520",
+    "waktu": "2026-12-27T12:00:54.882Z",
+    "url": "https://www.roblox.com/events/2361901762885059210",
+    "jenis": "update",
+    "judul": {
+     "id": "GLITCH + OLYMPUS: 2 zone baru dengan 32 dragon",
+     "en": "GLITCH + OLYMPUS: 2 new zones with 32 dragons"
+    },
+    "isi": {
+     "id": "GLITCH WORLD (3.700 m) membawa 16 pixel dragon dan rarity GLITCH, MOUNT OLYMPUS (4.000 m) membawa 16 dragon para dewa. Ada juga BAIT SHOP, MOST WANTED harian, dan ENCLOSURE THEMES.",
+     "en": "GLITCH WORLD (3,700 m) brings 16 pixel dragons and the GLITCH rarity, while MOUNT OLYMPUS (4,000 m) brings 16 dragons of the gods. There are also BAIT SHOP, daily MOST WANTED, and ENCLOSURE THEMES."
+    }
+   },
    {
     "id": "1585378459659473245",
     "waktu": "2026-12-23T19:27:59.690Z",
@@ -5333,6 +5347,23 @@
     "isi": {
      "id": "Pemain bisa mencoba gameplay yang dirombak, mengeluarkan Hissatsu, dan ikut membantu membentuk masa depan game ini.",
      "en": "Players can try the revamped gameplay, unleash their Hissatsu and help shape the future of the game."
+    }
+   }
+  ],
+  "infinite-tower-tycoon": [
+   {
+    "id": "1586715320335251169",
+    "waktu": "2026-12-27T12:00:12.113Z",
+    "url": "https://www.roblox.com/events/9158267621494358630",
+    "jenis": "event",
+    "sampai": "2027-01-03",
+    "judul": {
+     "id": "New Year Event: New Year Floor (27) dan New Year 2027 Season",
+     "en": "New Year Event: New Year Floor (27) and New Year 2027 Season"
+    },
+    "isi": {
+     "id": "Bangun New Year Floor (27), kumpulkan New Year Crates, dan kumpulkan Stars di New Year 2027 Season yang singkat untuk mendapat Season badge. Star Cannon baru bisa menembak Stars untuk menambah perolehannya.",
+     "en": "Build the New Year Floor (27), collect New Year Crates, and gather Stars in the short New Year 2027 Season to earn the Season badge. The new Star Cannon can shoot Stars to collect even more."
     }
    }
   ],
@@ -12122,7 +12153,6 @@
   "1583989968928932975": "40a39454f7ff",
   "1583877846421007257": "46c59ac4a357",
   "1583650140504352570": "4afa1c7d828f",
-  "1583455143742913410": "92e3663e11ac",
   "1583680492602128641": "3fa12e828932",
   "1583514272628040219": "5f3153369dfd",
   "1583559686777640653": "0012c919c9d5",
@@ -12442,7 +12472,6 @@
   "1584896282571575317": "92bef836156d",
   "1584896413412753431": "1fe794775fc1",
   "1584898954833961105": "972b55b16203",
-  "1583453778740074264": "512a6afb3863",
   "1584905789406056514": "c2148c34082b",
   "1584903574855622658": "e5dbdb7bf115",
   "1584741069130838187": "a6f772f419b8",
@@ -13558,7 +13587,12 @@
   "1586705142177210583": "9fccf8b2a8e6",
   "1586707021384785962": "675342175d54",
   "1586707018629124140": "d863240714ac",
-  "1586705439600063544": "1d54fab75704"
+  "1586705439600063544": "1d54fab75704",
+  "1586715497205036284": "82f472df2db1",
+  "1586715499721442520": "d838c5e8825a",
+  "1586715320335251169": "1990d3d12d1b",
+  "1586715275380822308": "d313243a2236",
+  "1586714740892110992": "5732b8d8ec70"
  },
  "ditahan": []
 }

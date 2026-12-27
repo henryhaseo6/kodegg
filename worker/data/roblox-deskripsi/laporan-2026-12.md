@@ -6747,3 +6747,27 @@ Kode:
 - **LARP** — hadiah: a luck boost — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
 Catatan AI: CODE15 diambil dari 'Use Code CODE15' tanpa hadiah yang disebut. [ALPHA] dan [BETA] adalah label status game, bukan kode.
 
+## 2026-12-27 12:10 UTC — API (claude-haiku-5-5)
+Dibaca 1 deskripsi · 6 kode · 0 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+### Infinite Tower Tycoon · 2687 pemain · [deskripsi](https://www.roblox.com/games/10272636261/)
+Versi 2026-12-27 12:02 UTC · berubah +5/−5 baris
+  + `→ New Year floor (27) is here! 🎉`
+  + `→ A short New Year 2027 Season! ⭐`
+  + `→ Collect Stars and progress through the Season! ⭐`
+  + `→ Unlock exclusive New Year 2027 dropper skins! ✨`
+  + `Winter event coming soon! ❄️`
+  − `→ Neverfinity zombies, keys, and crates are now available! [beta] ⚙️`
+  − `→ Neverfinity Zombies require Level 4K+ to spawn (this requirement will be lowered in the future).  ⭐`
+  − `→ Added more Clone Health upgrades! 💪`
+  − `→ Slightly improved some zombie animations! ⭐`
+  − `New Year floor coming soon! 🎁`
+Kode:
+- **1klikes** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **5klikes** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **10klikes** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **25klikes** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **35klikes** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **premium** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+Catatan AI: Kode 50klikes ditandai ❌ sehingga dianggap kedaluwarsa dan tidak diambil. Kode 1klikes sampai 35klikes bertanda ✅ dan diambil. Kode premium diambil karena disebut sebagai exclusive redeem code. Hadiah tidak diisi karena deskripsi hanya menyebut 'free cash' secara umum untuk sekelompok kode.
+

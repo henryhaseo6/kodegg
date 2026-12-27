@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T11:32:58.240Z",
+ "updatedAt": "2026-12-27T12:01:24.968Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -32,7 +32,7 @@
   "1583710403215630387": "1586705142177210583",
   "1583839939781599292": "1586636845876256868",
   "1584088213268594859": "1586645833766535288",
-  "1584114733475438642": "1586707091740033185",
+  "1584114733475438642": "1586714740892110992",
   "1584467313623699549": "1586294402022641778",
   "1584487925129805874": "1586596512367120387",
   "1584636479571886150": "1586697153756135567",
@@ -42,18 +42,6 @@
   "1586003492919709857": "1586626966075867340"
  },
  "pesan": [
-  {
-   "id": "1584920712659861645",
-   "waktu": "2026-12-22T13:09:04.301000+00:00",
-   "game": "gi",
-   "platform": "mobile",
-   "server": "Genshin Impact Official",
-   "url": "https://discord.com/channels/522681957373575168/587911855448653825/1584876001975083024",
-   "channelAsal": "Genshin Impact Official #genshin-twitter",
-   "kode": [],
-   "kandidat": [],
-   "cuplikan": "https://vxtwitter.com/GenshinImpact/status/2135315160784945264 Qingping: Decisive Match Master of the Zhulu School #GenshinImpact #Qingping If you were to name the finest weiqi players of the age on the strength of their play alone, Qingping would hardly be the first to spring to"
-  },
   {
    "id": "1584932668578201693",
    "waktu": "2026-12-22T13:12:27.113Z",
@@ -16508,6 +16496,21 @@
    "kandidat": [],
    "cuplikan": "``` 0.66e **Improvements/Fixes/Optimizations** --Minor * Fixed mon50 ```",
    "dihapus": true
+  },
+  {
+   "id": "1586714740892110992",
+   "waktu": "2026-12-27T11:54:50.192Z",
+   "game": "build-an-ai",
+   "platform": "roblox",
+   "server": "Build an AI",
+   "url": "https://discord.com/channels/1578094177370243194/1579867457919647896/1586713970100928734",
+   "channelAsal": "Build an AI #faq",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "<@551408987212349453>'s rocket part 2 update FAQ: (sorry for double ping Wrath!) https://cdn.discordapp.com/attachments/1586604227692728453/1586694660989001728/Secret.gif [ROCKET PART 1 UPDATE] Guide by <@769532092903325696>: https://docs.google.com/document/d/1qFfwpufLtvOaKRar7-",
+   "ai": true
   }
  ]
 }
