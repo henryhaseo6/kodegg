@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T07:21:42.247Z",
+ "updatedAt": "2026-12-27T08:23:00.003Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -7696,6 +7696,42 @@
     }
    }
   ],
+  "project-delta": [
+   {
+    "id": "1586660167343153217",
+    "waktu": "2026-12-27T08:14:24.173Z",
+    "url": "https://discord.com/channels/445330765891371040/937339700610474014/1586658496156532797",
+    "jenis": "update",
+    "judul": {
+     "id": "Patch 0.66c",
+     "en": "Patch 0.66c"
+    },
+    "isi": {
+     "id": "Boss sekarang bisa membeli equipment, key, dan keycard, dan gun game mendapat vote kick, gun acak, serta metro map.",
+     "en": "Boss can now buy equipment, keys, and keycards, and gun game gets vote kick, gun randomization, and the metro map."
+    },
+    "rincian": {
+     "id": [
+      "Gun game: ditambah vote kick, gun randomization, dan metro map",
+      "Boss: sekarang bisa membeli equipment, key, dan keycard",
+      "Balance: damage range grenade trap sedikit di-nerf",
+      "Perbaikan: damage saat menabrak vehicle yang diam, loot item yang tidak bisa didapat dari container mana pun, dan dupe",
+      "UAZ: ada usaha memperbaiki wheel yang tersangkut di dalam tanah sesudah repair",
+      "Perbaikan kecil: SCAR-H muncul tanpa handle di gift, dan car muncul dengan headlight menyala",
+      "Optimasi: server code untuk banyak fungsi"
+     ],
+     "en": [
+      "Gun game: added vote kick, gun randomization, and the metro map",
+      "Boss: can now buy equipment, keys, and keycards",
+      "Balance: grenade trap damage range was slightly nerfed",
+      "Fixes: taking damage from running into a stationary vehicle, loot items unobtainable from any container, and a dupe",
+      "UAZ: attempted fix for wheels getting stuck inside the ground after repair",
+      "Minor fixes: SCAR-H spawning without a handle in gifts, and cars spawning with headlights on",
+      "Optimization: server code for many functions"
+     ]
+    }
+   }
+  ],
   "project-egoist": [
    {
     "id": "1581385237345730049",
@@ -13411,7 +13447,8 @@
   "1586630012461776990": "c5177d9bd2dd",
   "1586630189595492444": "08078035a82d",
   "1586638008801689772": "dc7a41dfbafb",
-  "1586644263771308143": "42a5fc4279d4"
+  "1586644263771308143": "42a5fc4279d4",
+  "1586660167343153217": "bbf813fa4484"
  },
  "ditahan": []
 }
