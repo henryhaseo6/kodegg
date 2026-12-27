@@ -10,6 +10,8 @@ export const UKURAN = {
   "ice-scythe-card": [560, 505],
   "masks-outfits": [700, 241],
   "weapon-icons": [625, 374],
+  "clan-prestige": [640, 187],
+  "stat-points": [365, 590],
   "jutsu-list": [760, 454],
   "modes": [624, 336],
   "obuto-outfit": [302, 295],

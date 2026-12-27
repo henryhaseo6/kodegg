@@ -7,7 +7,7 @@
 // terakhirnya: latihan Suzanu (hotfix 19 Des menulis 5 kemenangan berjeda 20 menit, patch 20 Des menggantinya jadi 3
 // latihan tanpa jeda), jalur Kuromu/Shikaku/Suzanu (skill tree, pindah ke Mastery 22 Des), Phase Shift (tak lagi memantulkan serangan boss), dan drop Kuromu Mode (1% jadi 1,45%).
 // Sengaja TIDAK ditulis: harga Robux, bundle, dan urusan staff. Tak ada yang diuji di dalam game.
-// Halaman per topik (27 Des 2026) ada di shinobi-akuma.mjs, shinobi-kuromu.mjs, shinobi-natal.mjs, dan shinobi-senjata.mjs, stat dan gear di shinobi-build.mjs:
+// Halaman per topik (27 Des 2026) ada di shinobi-akuma.mjs, shinobi-kuromu.mjs, shinobi-natal.mjs, shinobi-senjata.mjs, dan shinobi-level.mjs, stat dan gear di shinobi-build.mjs:
 // tambahannya dari #questions Discord resminya, 25 sampai 27 Des 2026.
 import { t } from "./shinobi-gambar.mjs";
 import { akuma } from "./shinobi-akuma.mjs";
@@ -15,6 +15,7 @@ import { build } from "./shinobi-build.mjs";
 import { kuromu } from "./shinobi-kuromu.mjs";
 import { natal } from "./shinobi-natal.mjs";
 import { senjata } from "./shinobi-senjata.mjs";
+import { level } from "./shinobi-level.mjs";
 
 const halaman = (slug, nama, bagian, kelas) => ({
   ...bagian, soal: "kelas",
@@ -34,7 +35,7 @@ export default {
       "Best stats and gear, Bloodline rarities, Spin pity, every boss drop, how to unlock Suzanu, and the Kuromu Raid.",
     ),
   },
-  diperbarui: "2026-12-27T13:30:00Z",
+  diperbarui: "2026-12-27T13:51:00Z",
   ringkas: t(
     "Shinobi Origins adalah action RPG bertema ninja di Roblox dari Anime Core Studio. Kamu memutar Spins untuk mendapat elemen dan Bloodline, lalu naik level lewat misi, boss, dan raid. Gamenya dibuka ulang 13 Desember 2026, lalu disusul Update 1 enam hari kemudian dan Christmas Update pada 25 Desember. Kodenya kebanyakan memberi Spins dan 2x Luck.",
     "Shinobi Origins is a ninja action RPG on Roblox by Anime Core Studio. You use Spins to get elements and a Bloodline, then level up through missions, bosses and raids. The game reopened on 13 December 2026, Update 1 followed six days later, and the Christmas Update on 24 December. Most codes give Spins and 2x Luck.",
@@ -62,10 +63,18 @@ export default {
   kelas: {
     topik: true,
     judul: t("Panduan per topik", "Guides by topic"),
-    ket: t("Halaman bergambar yang lebih rinci: build dan semua senjata, memilih mata Akuma dan membuka Suzanu, Kuromu dan Shikaku Raid, serta boss Natal dan 6 segel Ice Scythe.", "Illustrated pages with more detail: builds and every weapon, choosing an Akuma eye and unlocking Suzanu, the Kuromu and Shikaku raids, and the Christmas bosses with the 6 seals of the Ice Scythe."),
+    ket: t("Halaman bergambar yang lebih rinci: naik level dan rank, build dan semua senjata, memilih mata Akuma dan membuka Suzanu, Kuromu dan Shikaku Raid, serta boss Natal dan 6 segel Ice Scythe.", "Illustrated pages with more detail: levels and ranks, builds and every weapon, choosing an Akuma eye and unlocking Suzanu, the Kuromu and Shikaku raids, and the Christmas bosses with the 6 seals of the Ice Scythe."),
   },
   angka: [
     build,
+    halaman("levels-ranks", "Levels & Ranks", level, {
+      judul: t("Panduan Level & Rank Shinobi Origins", "Shinobi Origins Levels & Ranks Guide"),
+      topik: t("Naik Level Cepat & Title", "Level Up Fast & Titles"),
+      kartu: t("Naik level, rank, title, Spins, dan clan", "Levelling, ranks, titles, Spins and clans"),
+      ringkas: t("Rute tercepat ke level 275, ujian ninja rank sampai Sanin, title terbaik, sumber Spins, dan cara kerja clan.", "The fastest route to level 275, the rank exams up to Sanin, the best titles, where Spins come from, and how clans work."),
+      utama: { id: "Gambar resmi: Zaruto dan Sazuke", en: "Official artwork: Zaruto and Sazuke" },
+      fakta: [[t("Level maksimal", "Level cap"), t("275", "275")], [t("Pity Mythic", "Mythic pity"), t("800 Spins", "800 Spins")], [t("Slot title", "Title slots"), t("3", "3")]],
+    }),
     halaman("builds-weapons", "Builds & Weapons", senjata, {
       judul: t("Panduan Build & Senjata Shinobi Origins", "Shinobi Origins Builds & Weapons Guide"),
       topik: t("Senjata & Outfit Terbaik", "Best Weapon & Outfit"),
@@ -115,11 +124,11 @@ export default {
       judul: t("Spins: pity dan cara menghematnya", "Spins: pity and how to waste fewer"),
       ket: t("Dari log rilis, Update 1, dan hotfix 19 Desember 2026.", "From the release log, Update 1 and the 19 December 2026 hotfix."),
       baris: [
-        { nama: "Pity", id: "Epic di putaran ke-100, Legendary di ke-200, dan Mythic di ke-800.", en: "Epic at 100 spins, Legendary at 200 and Mythic at 800." },
+        { kelas: "levels-ranks", nama: "Pity", id: "Epic di putaran ke-100, Legendary di ke-200, dan Mythic di ke-800.", en: "Epic at 100 spins, Legendary at 200 and Mythic at 800." },
         { nama: "Preferred Bloodline", id: "Klik satu Bloodline di daftar rarity, dan peluangnya naik 1,5x di dalam rarity-nya.", en: "Click a Bloodline in the rarity list to raise its chance 1.5x within its rarity." },
         { nama: "SKIP", id: "Tandai Legendary atau Mythic yang tidak kamu incar. Auto Spin tidak akan berhenti di situ.", en: "Mark a Legendary or Mythic you do not want. Auto Spin will not stop on it." },
-        { nama: "Auto Spin", id: "Satu klik memutar terus sampai dapat Bloodline Legendary.", en: "One click keeps rolling until you get a Legendary Bloodline." },
-        { nama: t("Kode 2x Luck", "2x Luck codes"), id: "Cuma jalan 5 sampai 60 menit, jadi tukarkan saat kamu siap memutar Spins.", en: "They only last 5 to 60 minutes, so redeem them when you are ready to roll." },
+        { nama: "Auto Spin", id: "Satu klik memutar terus sampai dapat Bloodline Legendary. Fitur ini berbayar.", en: "One click keeps rolling until you get a Legendary Bloodline. It is a paid extra." },
+        { kelas: "levels-ranks", nama: t("Kode 2x Luck", "2x Luck codes"), id: "Cuma jalan 5 sampai 60 menit, jadi tukarkan saat kamu siap memutar Spins.", en: "They only last 5 to 60 minutes, so redeem them when you are ready to roll." },
       ],
     },
     {
@@ -217,10 +226,11 @@ export default {
       judul: t("Naik level, misi, dan ninja rank", "Levelling, missions and ninja ranks"),
       ket: t("Dari catatan 13 sampai 19 Desember 2026, ditambah Christmas Update.", "From the notes between 13 and 19 December 2026, plus the Christmas Update."),
       baris: [
-        { nama: t("Level maksimal", "Level cap"), id: "275 sejak Christmas Update. Sebelumnya 75 saat rilis, lalu 100, lalu 200.", en: "275 since the Christmas Update. It was 75 at release, then 100, then 200." },
+        { kelas: "levels-ranks", nama: t("Level maksimal", "Level cap"), id: "275 sejak Christmas Update. Sebelumnya 75 saat rilis, lalu 100, lalu 200.", en: "275 since the Christmas Update. It was 75 at release, then 100, then 200." },
         { nama: t("Batas stat", "Stat cap"), id: "225 sejak Christmas Update, naik dari 150.", en: "225 since the Christmas Update, up from 150." },
         { nama: "HP", id: "Mulai dari 100, lalu bertambah 7 tiap level.", en: "Starts at 100 and grows by 7 every level." },
         {
+          kelas: "levels-ranks",
           nama: t("Cara tercepat naik level", "The fastest way to level"),
           id: "Saran pemain di Discord resmi, 25 sampai 27 Desember:",
           en: "What players on the official Discord suggest, 25 to 27 December:",
@@ -238,13 +248,13 @@ export default {
             en: ["Level your Akuma eye's Mastery to 100, then unlock Suzanu.", "Max Ninjutsu, then Taijutsu.", "Repeat the Kuromu Raid until you get Kuromu Mode.", "Only then go for the Ice Scythe or the snow skins."],
           },
         },
-        { nama: t("Misi", "Missions"), id: "Rank F sampai S, dan bisa dibagikan ke party. XP satu misi dibatasi 1,2 bar level, atau 2 untuk misi Special.", en: "Rank F to S, and you can share them with your party. One mission gives at most 1.2 level bars of XP, or 2 for Special missions." },
+        { kelas: "levels-ranks", nama: t("Misi", "Missions"), id: "Rank F sampai S, dan bisa dibagikan ke party. XP satu misi dibatasi 1,2 bar level, atau 2 untuk misi Special.", en: "Rank F to S, and you can share them with your party. One mission gives at most 1.2 level bars of XP, or 2 for Special missions." },
         { nama: t("Misi level 200 sampai 275", "Missions from level 200 to 275"), id: "Christmas Update menambah 19 misi rank A di rentang ini.", en: "The Christmas Update added 19 rank A missions in this range." },
         { nama: t("Misi tanpa bertarung", "Missions without fighting"), id: "Ada 20, dari rank F sampai A: mengantar surat, menjinakkan kunai, berpatroli, dan menangkap anak kucing yang bisa teleport.", en: "There are 20, from rank F to A: deliver letters, defuse kunai, run patrols and catch kittens that teleport." },
-        { nama: "Ninja rank", id: "Academy Student, Chunin, Jonin, ANBO, lalu Sanin, masing-masing dengan ujian. ANBO dan Sanin tidak lagi meminta misi S.", en: "Academy Student, Chunin, Jonin, ANBO, then Sanin, each with an exam. ANBO and Sanin no longer need S missions." },
+        { kelas: "levels-ranks", nama: "Ninja rank", id: "Academy Student, Chunin, Jonin, ANBO, lalu Sanin, masing-masing dengan ujian. ANBO dan Sanin tidak lagi meminta misi S.", en: "Academy Student, Chunin, Jonin, ANBO, then Sanin, each with an exam. ANBO and Sanin no longer need S missions." },
         { nama: "Sand Village", id: "Terbuka untuk semua pemain, tapi disarankan mulai level 100.", en: "Open to every player, but level 100 is recommended." },
-        { nama: "Titles", id: "Didapat dari rank, misi, boss, waktu bermain, dan PvP. Pasang sampai 3 sekaligus untuk buff-nya.", en: "Earned from ranks, missions, bosses, playtime and PvP. Equip up to 3 at once for their buffs." },
-        { nama: "Clan", id: "Muat sampai 30 anggota. Misi, boss, raid, dan kemenangan PvP menaikkan peringkat mingguannya.", en: "Holds up to 30 members. Missions, bosses, raids and PvP wins raise its weekly ranking." },
+        { kelas: "levels-ranks", nama: "Titles", id: "Didapat dari rank, misi, boss, waktu bermain, dan PvP. Pasang sampai 3 sekaligus untuk buff-nya.", en: "Earned from ranks, missions, bosses, playtime and PvP. Equip up to 3 at once for their buffs." },
+        { kelas: "levels-ranks", nama: "Clan", id: "Muat sampai 30 anggota. Misi, boss, raid, dan kemenangan PvP menaikkan peringkat mingguannya.", en: "Holds up to 30 members. Missions, bosses, raids and PvP wins raise its weekly ranking." },
       ],
     },
     {
