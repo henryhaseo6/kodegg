@@ -2,6 +2,7 @@
 // Satu gambar resmi per game Roblox untuk bagian atas halaman Panduan (21 Des 2026): node site/scripts/ambil-galeri-game.mjs [game…]
 // Gambarnya = galeri yang dipasang developer di halaman gamenya, lewat API publik Roblox. Yang mana dari galerinya dipilih
 // dengan mata: src/data/galeri-game.json = { game: ID aset }. Hindari yang penuh panah, angka clickbait, atau "???".
+// Nilai "discord:…" = gambar resmi dari pengumuman developer, dipasang dengan tangan (galerinya cuma punya satu gambar, sudah dipakai halaman kode).
 // Untuk melihat pilihan satu game: node site/scripts/ambil-galeri-game.mjs --daftar <game>
 // Gambar halaman KODE (harus beda dari yang di atas): node site/scripts/ambil-galeri-game.mjs --kode <game> <ID aset> [posisi 0-100]
 // → assets/kode/<game>.webp + data/gambar-kode.json. posisi = bagian mana yang tampil saat dipotong melebar (0 atas, 100 bawah).
