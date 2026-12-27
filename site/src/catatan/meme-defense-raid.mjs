@@ -39,17 +39,21 @@ export const raid = {
         id: [
           "Boss Act 1 di Nightmare punya 1,001,898 HP.",
           "Boss Act 3 kira-kira 400K HP di Normal dan 1.2M sampai 1.5M di Hard, kata pemain.",
-          "Satu layar hadiah raid memperlihatkan 125 Gems, Soul Essence dengan peluang 50%, dan Adapted Wheel 3%.",
+          "Hadiah Act 3 di Normal: 125 Gems, 100-125 koin raid, 1 Soul Essence (50%), Adapted Wheel (3%), dan Raga (1%).",
+          "Hadiah Act 3 di Hard: 125 Gems, 200-250 koin raid, 2 Soul Essence (50%), Adapted Wheel (6%), dan Raga (2%).",
+          "Layar raid menunjukkan pity 300 untuk Raga dan 55 untuk Adapted Wheel.",
           "Sebagian musuh bangkit lagi dan menjadi tidak terlihat, kata pemain. Sisakan satu unit di ujung jalur.",
         ],
         en: [
           "The Act 1 boss on Nightmare has 1,001,898 HP.",
           "Players put the Act 3 boss at roughly 400K HP on Normal and 1.2M to 1.5M on Hard.",
-          "One raid reward screen shows 125 Gems, Soul Essence at 50% and the Adapted Wheel at 3%.",
+          "Act 3 rewards on Normal: 125 Gems, 100-125 raid coins, 1 Soul Essence (50%), Adapted Wheel (3%) and Raga (1%).",
+          "Act 3 rewards on Hard: 125 Gems, 200-250 raid coins, 2 Soul Essence (50%), Adapted Wheel (6%) and Raga (2%).",
+          "The raid screen shows a pity of 300 for Raga and 55 for the Adapted Wheel.",
           "Players say some enemies stand up again and turn invisible. Keep one unit at the end of the path.",
         ],
       },
-      foto: [g("raid-rewards", "Hadiah raid: 125 Gems, Soul Essence 50%, Adapted Wheel 3%", "Raid rewards: 125 Gems, Soul Essence 50%, Adapted Wheel 3%")],
+      foto: [g("raid-rewards", "Hadiah di Normal: 125 Gems, Soul Essence 50%, Adapted Wheel 3%", "Rewards on Normal: 125 Gems, Soul Essence 50%, Adapted Wheel 3%"), g("raid-rewards-hard", "Hadiah Act 3 di Hard: Raga 2% dan Adapted Wheel 6%", "Act 3 rewards on Hard: Raga 2% and Adapted Wheel 6%", true)],
     },
     {
       nama: t("Bertahan dari stun Cursed Beach", "Living with the Cursed Beach stun"),
@@ -278,6 +282,24 @@ export const raid = {
         ],
       },
       foto: [g("snowed-mastery", "Musuh dan hadiah Snowed In Mastery di Stage Info", "Enemies and rewards of Snowed In Mastery in Stage Info", true)],
+    },
+    {
+      nama: "Happy Home Mastery",
+      id: "Tempat mencari item evolusi 67 Kid dan Doom. Boss-nya 1x1x1. Layar stage-nya di Hard memperlihatkan:",
+      en: "The place to farm the evolution items for 67 Kid and Doom. The boss is 1x1x1. Its stage screen on Hard shows:",
+      butir: {
+        id: [
+          "White Earth untuk 67 Kid: peluang 5%, pity 30.",
+          "Boombox untuk Doom: peluang 5%, pity 40.",
+          "Gems tiap menang dinaikkan pada 25 Desember, menjadi sekitar 100-110 kata pemain. Gambar ini lebih lama, jadi masih menulis 35 Gems.",
+        ],
+        en: [
+          "White Earth for 67 Kid: 5% chance, pity at 30.",
+          "Boombox for Doom: 5% chance, pity at 40.",
+          "Gems per win went up on 25 December, to about 100-110 according to players. This picture is older, so it still shows 35 Gems.",
+        ],
+      },
+      foto: [g("happy-home-mastery", "Layar Happy Home Mastery pada 24 Desember, dengan bar pity Boombox dan White Earth", "The Happy Home Mastery screen on 24 December, with the Boombox and White Earth pity bars")],
     },
   ],
 };

@@ -20,6 +20,8 @@ export const trait = {
           "Punya trait bagus? Tekan tombol panah untuk pindah slot, lalu roll di sana. Trait lama tetap tersimpan.",
           "\"Placement limit\" di kartu trait adalah batas, bukan tambahan. Knight membatasi unit sampai 2, sedangkan Emperor dan Meme God sampai 1.",
           "Pasang filter dulu. Roll berhenti sendiri begitu trait yang kamu kunci keluar.",
+          "Trait Index berisi 17 trait serang: 4 Mythical, 7 Legendary, 3 Epic, dan 3 Rare. Peluang keempat Mythical digabung 2%.",
+          "Pity menjamin trait itu begitu barnya penuh: Ether 750, Emperor 1,500, Meme God 3,000.",
           "Trait History cuma menyimpan 50 roll terakhir, kata seorang pemain.",
         ],
         en: [
@@ -27,10 +29,12 @@ export const trait = {
           "Got a good trait? Press the arrows to switch slots, then roll there. The old trait stays stored.",
           "\"Placement limit\" on a trait card is a cap, not a bonus. Knight caps a unit at 2, while Emperor and Meme God cap it at 1.",
           "Set the filter first. Rolling stops by itself as soon as a trait you locked comes up.",
+          "The Trait Index lists 17 attack traits: 4 Mythical, 7 Legendary, 3 Epic and 3 Rare. All four Mythicals together have a 2% chance.",
+          "Pity guarantees a trait when its bar fills: Ether at 750, Emperor at 1,500, Meme God at 3,000.",
           "One player says Trait History keeps only the last 50 rolls.",
         ],
       },
-      foto: [g("two-slots", "Dua slot trait: Knight tersimpan, Emperor aktif", "Two trait slots: Knight stored, Emperor active")],
+      foto: [g("two-slots", "Dua slot trait: Knight tersimpan, Emperor aktif", "Two trait slots: Knight stored, Emperor active"), g("trait-index", "Trait Index dengan peluang, efek, dan bar pity", "The Trait Index with odds, effects and pity bars", true)],
     },
     {
       nama: "Meme God",
@@ -114,18 +118,18 @@ export const trait = {
     },
     {
       nama: "Ether",
-      id: "Mythical, 0.75%, batas pemasangan 2. Kata pemain, menaikkan damage over time sekitar 80%. Kalau passive unitmu tidak menyebut burn, bleed, atau slash, trait ini tidak menambah apa-apa.",
-      en: "Mythical, 0.75%, placement limit 2. Players say it raises damage over time by about 80%. If your unit's passives do not mention burn, bleed or slash, it adds nothing.",
+      id: "Mythical, 0.75%, pity 750, batas pemasangan 2. Teks lengkapnya: +125% damage, +85% DoT, -5% SPA, +10% range. Bonus DoT-nya cuma berguna kalau passive unitmu menyebut burn, bleed, atau slash.",
+      en: "Mythical, 0.75%, pity at 750, placement limit 2. The full text: +125% damage, +85% DoT, -5% SPA, +10% range. The DoT bonus only helps if your unit's passives mention burn, bleed or slash.",
       butir: {
         id: [
           "Cocok: Jogu, Doom yang sudah evolusi, dan Toju dengan Playful Cloud.",
           "Butcher: kebanyakan pemain menyarankannya, tapi seorang pemilik mengukur bleed-nya dan tidak melihat perubahan.",
-          "Tidak cocok: Raga, 67 Kid, Lazybones, CaseOh, dan Zapper.",
+          "Untuk unit tanpa DoT, Knight lebih baik di batas pemasangan yang sama: +135% damage dan -10% SPA. Ether cuma unggul di range (+10%). Ini berlaku untuk Raga, 67 Kid, Lazybones, CaseOh, dan Zapper.",
         ],
         en: [
           "Good on: Jogu, evolved Doom, and Toju with Playful Cloud.",
           "Butcher: most players recommend it, but one owner measured his bleed and saw no change.",
-          "Not for: Raga, 67 Kid, Lazybones, CaseOh and Zapper.",
+          "On units without DoT, Knight is better at the same placement limit: +135% damage and -10% SPA. Ether only wins on range (+10%). That goes for Raga, 67 Kid, Lazybones, CaseOh and Zapper.",
         ],
       },
     },
