@@ -5042,6 +5042,50 @@
   },
   {
     "platform": "ROBLOX",
+    "id": "diesel-n-steel",
+    "name": "Diesel n' Steel",
+    "displayName": "🚍Diesel n' Steel",
+    "slug": "diesel-n-steel",
+    "players": 555,
+    "redeemNote": {
+      "en": "To redeem codes in Diesel n' Steel, you must first have a minimum of 500 in-game EXP.",
+      "links": [],
+      "kind": "syarat"
+    },
+    "alias": null,
+    "rank": 555,
+    "newCodes": [
+      {
+        "code": "XMAS26!",
+        "reward": "",
+        "denSejak": "2026-12-27T15:08:17.750Z",
+        "firstSeenAt": "2026-12-27T23:01:53.220Z",
+        "date": "2026-12-27T15:08:17.750Z"
+      }
+    ],
+    "activeCount": 1,
+    "fetchedAt": "2026-12-27T23:01:53.220Z",
+    "kodeResmi": [],
+    "allCodes": [
+      "XMAS26!"
+    ],
+    "displayCodes": [
+      {
+        "code": "XMAS26!",
+        "reward": "",
+        "isNew": true
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "XMAS26!",
+        "reward": "",
+        "isNew": true
+      }
+    ]
+  },
+  {
+    "platform": "ROBLOX",
     "id": "trench-decay",
     "name": "Trench Decay",
     "displayName": "[🔥UPDATE] TRENCH: DECAY",
