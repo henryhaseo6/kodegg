@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T05:31:46.304Z",
+ "updatedAt": "2026-12-27T05:42:01.127Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -3156,6 +3156,36 @@
     "isi": {
      "id": "Winter Forest Map baru ditambahkan bersama SFX baru untuk banyak objek dan item, serta berbagai perubahan QoL dan perbaikan bug.",
      "en": "A new Winter Forest Map has been added, along with new SFX for many objects and items, a lot of QoL changes, and bug fixes."
+    }
+   }
+  ],
+  "deceive": [
+   {
+    "id": "1586619685766439073",
+    "waktu": "2026-12-27T05:39:30.269Z",
+    "url": "https://discord.com/channels/1575988472617902331/1576008005982355509/1586619514697818177",
+    "jenis": "update",
+    "judul": {
+     "id": "DECEIVE Small Update",
+     "en": "DECEIVE Small Update"
+    },
+    "isi": {
+     "id": "Ada loading screen baru dengan logo, dan sekarang paid Items/game passes bisa dihadiahkan ke teman.",
+     "en": "There is a new loading screen with a logo, and paid Items/game passes can now be gifted to friends."
+    },
+    "rincian": {
+     "id": [
+      "Loading screen: tampilan baru dengan logo",
+      "Gift: paid Items/game passes bisa dihadiahkan ke teman",
+      "Quick chat: mini panel baru untuk tertawa atau berteriak saat lampu mati",
+      "Suara: voice distortion diperbaiki agar pemain lebih sulit dikenali dari suaranya saat lampu mati"
+     ],
+     "en": [
+      "Loading screen: new design with the logo",
+      "Gifting: paid Items/game passes can be gifted to friends",
+      "Quick chat: a new mini panel to laugh or scream when the lights go out",
+      "Voice: improved voice distortion makes players harder to identify by voice when the lights go out"
+     ]
     }
    }
   ],
@@ -13340,7 +13370,10 @@
   "1584788493291229205": "35212dff07cf",
   "1586616315848949831": "d50afce88c88",
   "1586616371507364000": "2bdfb861b465",
-  "1586616400779415594": "93902c182172"
+  "1586616400779415594": "93902c182172",
+  "1586619685766439073": "ec7bf34d65cc",
+  "1586619552693882926": "63ff3bf0ae8b",
+  "1586619547815776300": "75b91518a234"
  },
  "ditahan": []
 }
