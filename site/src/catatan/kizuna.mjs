@@ -1,6 +1,6 @@
 // Catatan KodeGG untuk Kizuna (Roblox, grup Kizuna High 206710124). Bahan: #announcements, #sub-announcements, #update-logs, dan #rules
 // Discord resminya (10 Agu sampai 22 Des 2026, diekspor pemilik situs 22 Des 2026; kodenya di worker/src/pengumuman-manual.mjs), screenshot
-// kizunahigh.com/codes (22 Des 2026), trailer resmi di Discord-nya, serta deskripsi, badge, dan event resminya di Roblox.
+// kizunahigh.com/codes (22 Des 2026), trailer resmi di Discord-nya, serta deskripsi, badge, dan event resminya di Roblox. Class of '26: #update-logs 26 Des 2026, 21:33 sampai 21:47 UTC.
 //
 // kizunahigh.com menolak bot, jadi tidak dibaca otomatis; halaman /board/ di sana hanya disebut, tidak disalin. Banner event Update 4,
 // Update 5, dan Class of '26 memakai foto atlet sungguhan, jadi tidak dipakai. Rarity style hanya untuk yang disebut di catatan update.
@@ -23,16 +23,16 @@ export default {
   },
   gambarMilik: "Kizuna High",
   gambarAsal: t("dari halaman resminya di Roblox dan trailer resmi di Discord-nya", "comes from its official Roblox page and the official trailers on its Discord"),
-  diperbarui: "2026-12-27T03:29:00Z",
+  diperbarui: "2026-12-27T05:24:00Z",
   ringkas: t(
     "Kizuna adalah game sekolah Jepang di Roblox dari grup Kizuna High. Kamu masuk kelas, bekerja, ikut klub, lalu berkelahi sepulang sekolah, di server sampai 50 pemain. Penampilan dan fighting style didapat lewat reroll, dan itulah hadiah hampir semua kodenya. Rilis 14 November 2026, gamenya sudah dikunjungi lebih dari 4,9 juta kali.",
     "Kizuna is a Japanese high school game on Roblox by the group Kizuna High. You go to class, get a job, join a club and fight after school, in servers of up to 50 players. Looks and fighting styles come from rerolls, which is what almost every code gives. Released on 14 November 2026, it has already passed 4.9 million visits.",
   ),
   mendatang: [
     {
-      sampai: "2026-12-26T21:30:00Z",
-      id: ["Class of '26, 27 Desember 04.30 WIB", "Developernya menyebut ini update terbesar Kizuna sejauh ini, menuju kelulusan Tahun Baru. Hampir setiap update besar membawa kode baru."],
-      en: ["Class of '26, 26 December at 21:30 UTC", "The developer calls it the biggest Kizuna update so far, leading into the New Year's graduation. Nearly every big update has brought new codes."],
+      sampai: "2027-01-01T05:00:00Z",
+      id: ["Graduation night, 1 Januari pukul 11.54 WIB", "Seluruh server lulus di panggung gym, lalu pindah ke halaman menunggu tengah malam. Ada penghargaan untuk club teratas dan pemegang rekor. Match dan fight berhenti selama acara, dan tidak ada yang kehilangan rating."],
+      en: ["Graduation night, 1 January at 04:54 UTC", "The whole server graduates on stage in the gym, then heads to the yard for midnight. There are awards for the top clubs and record holders. Matches and fights stop while it is on, and nobody loses rating."],
     },
     {
       sampai: "2027-01-01T05:00:00Z",
@@ -122,6 +122,7 @@ export default {
         { nama: "Takedown", id: "Tombolnya kembali ke X sejak Update 5, dan tidak lagi bentrok dengan grab.", en: "Back on X since Update 5, and it no longer clashes with grabs." },
         { nama: "Adrenaline", id: "Menyala saat 2 orang atau lebih mengeroyokmu. Makin besar damage yang kamu terima, makin besar pemulihannya. Terisi lagi dalam 60 detik.", en: "Kicks in when 2 or more people gang up on you. The more damage you took, the more it heals. It recharges in 60 seconds." },
         { nama: "Grip", id: "Sekarang stat sendiri yang di-roll di halaman pribadi. Sebelum itu semua style memakai grip dasar. Update 5 menambah 5 grip baru.", en: "Now its own stat, rolled on your personal page. Until you roll one, every style uses the basic grip. Update 5 added 5 new ones." },
+        { nama: t("Jangkauan dan serangan meleset", "Reach and missed attacks"), id: "Sejak Class of '26, tangan kosong, bat, dan gitar menjangkau jarak yang sama di tiap swing. Flurry atau chained crit yang meleset atau di-block membuatmu terbuka lebih lama.", en: "Since Class of '26, fists, the bat and the guitar reach the same distance on every swing. Missing a flurry or chained crit, or having it blocked, leaves you open for longer." },
         { nama: t("Warna pukulan", "Hit colours"), id: "Biru untuk pukulan biasa, merah untuk charged hit, crit, dan counter.", en: "Blue for normal hits, red for charged hits, crits and counters." },
       ],
     },
@@ -134,6 +135,8 @@ export default {
         { nama: "Makeshift RPG", id: "Komponennya ada di lemari kepala sekolah atau di Goro. Hanya 3 per server.", en: "The pieces are in the principal's case or at Goro's. Only 3 per server." },
         { nama: "Firecracker", id: "Curi dari lemari kepala sekolah. Tahan untuk menyalakan, lepas untuk melempar.", en: "Steal them from the principal's case. Hold to light, let go to throw." },
         { nama: t("Gitar listrik", "Electric guitar"), id: "Ambil dari stand di music room.", en: "Grab it from the stand in the music room." },
+        { nama: "Makeshift chainsaw", id: "¥2.500 di toko Goro, atau cari yang muncul di sekitar sekolah atau kota tiap 15 menit. Dengarkan suara mesinnya. Ketuk R untuk crit, tahan untuk rev, dan nyalakan lagi dengan pull start kalau mesinnya mati. Ada 23 skin di rak skin Goro.", en: "¥2,500 at Goro's, or find the one that turns up around school or town every 15 minutes. Listen for the engine. Tap R for the crit, hold it to rev, and pull start it when it stalls. There are 23 skins on Goro's skin rack." },
+        { nama: t("Auto roll weapon skin", "Auto roll for weapon skins"), id: "Centang tier yang kamu mau di toko Goro. Auto roll berhenti saat mendapat skin baru.", en: "Tick the tiers you want at Goro's, and it stops on a new one." },
         { nama: "Spray can", id: "Gratis di art room, untuk graffiti.", en: "Free in the art room, for graffiti." },
       ],
     },
@@ -144,6 +147,7 @@ export default {
         { nama: "School job", id: "Dibayar sekitar 25% lebih besar sejak Update 3.", en: "Pays about 25% more since Update 3." },
         { nama: "Tomo Mart clerk", id: "Layani pembeli, pel tumpahan, dan jatuhkan pencuri. Kamu juga mendapat bagian saat pemain berbelanja di shift-mu.", en: "Ring up shoppers, mop spills and take down shoplifters. You also get a cut when players buy something on your shift." },
         { nama: t("Memancing", "Fishing"), id: "Ambil joran di dermaga pantai, lalu jual ikannya di cat cafe Kevin. Ada 10 jenis ikan saat fiturnya dirilis.", en: "Take a rod off the rack on the beach dock, then sell the fish at Kevin's cat cafe. There were 10 kinds of fish at launch." },
+        { nama: t("Berkebun", "Gardening"), id: "Jual bunga dari kebunmu ke cat cafe.", en: "Sell the flowers you grow to the cat cafe." },
         { nama: "Vending machine", id: "Sewa mesin merah di jalan kota, lalu jual masakan dan ikanmu dengan harga sendiri.", en: "Rent a red machine on the town streets and sell your own food and fish at your own prices." },
         { nama: t("Menulis dan menggambar", "Writing and drawing"), id: "Terbitkan buku di school library atau doujin di toko Maxwell. Harga buku paling tinggi ¥1.000.", en: "Publish books in the school library or doujin at Maxwell's. A book can cost up to ¥1,000." },
         { nama: t("Pajak yen", "Yen tax"), id: "15% sejak Update 3, turun dari 20%.", en: "15% since Update 3, down from 20%." },
@@ -156,6 +160,20 @@ export default {
         { nama: t("Buka brankasnya", "Open the safe"), id: "Brankasnya di belakang meja kepala sekolah. Putar dial dan temukan 3 angkanya.", en: "It sits behind the principal's desk. Turn the dial and find all 3 numbers." },
         { nama: t("Lewati satu angka", "Skip a number"), id: "Hack lewat KZ-NET, atau ambil kunci dari penjaga yang pingsan.", en: "Hack it on KZ-NET, or take a key off a knocked out guard." },
         { nama: t("Bawa kabur", "Get away"), id: "Begitu terbuka, alarm mengunci sekolah. Kamu dibayar setelah tas uangnya keluar dari gerbang depan. Kalau jatuh, siapa pun bisa mengambilnya.", en: "Once it is open, the alarm locks the school down. You get paid when the cash bag is out of the front gate. If you drop it, anyone can grab it." },
+      ],
+    },
+    {
+      judul: t("Kegiatan baru sejak Class of '26", "New activities since Class of '26"),
+      ket: t("Dari catatan update resmi, 27 Desember.", "From the official update log, 26 December."),
+      baris: [
+        { nama: "Last bus", id: "Sampai 12 pemain terjebak di desa dengan bus rusak dan satu pelaku. Kerjakan errand untuk memperbaiki bus, cari bukti, gelar sidang di bawah desa, lalu pergi sebelum 20:00. Buka di phone, game table, atau komputer. Teman sekelas mengisi kursi kosong, jadi kamu bisa main sendirian.", en: "Up to 12 of you are stuck in a village with a broken bus and a culprit. Run errands to fix the bus, find evidence, hold court under the town and leave before 20:00. Play it on your phone, at a game table or on a computer. Classmates fill the empty seats, so you can play alone." },
+        { nama: "Tennis", id: "Lapangannya di halaman sekolah, untuk 1v1 atau 2v2. Tahan tombol hit untuk bersiap, lalu lepas saat lingkarannya menutup untuk perfect shot. Tombol soft membuat bola jatuh pendek atau lob. Kalau sendirian, seorang murid jadi lawanmu. Voli sekarang hanya di pantai.", en: "The court is in the school yard, for 1v1 or 2v2. Hold hit to get ready and let go as the ring closes for a perfect shot. The soft button drops it short or lobs it. If you are alone, a student takes the other side. Volleyball is only at the beach now." },
+        { nama: "Class games", id: "English, history, math, geography, dan Japanese masing-masing punya game sendiri. Music, P.E., dan literature masuk ke jadwal.", en: "English, history, math, geography and Japanese each have their own game. Music, P.E. and literature join the timetable." },
+        { nama: "School clubs", id: "Ada 10 club di app clubs, dari cooking sampai martial arts. Gabung satu, lalu kumpul sepulang kelas pukul 16:30 di dalam game. Hampir semua kegiatan menaikkan guts, brains, heart, style, atau skill, untukmu dan untuk club yang kamu dirikan.", en: "There are 10 clubs in the clubs app, from cooking to martial arts. Join one and meet after class at 16:30 in-game time. Almost anything you do raises guts, brains, heart, style or skill, for you and for the club you founded." },
+        { nama: "Gardening", id: "Ada 16 tanaman untuk kotak tanam di atap sekolah atau pot di rumah. Goro menjual benihnya, dan paket bunga biasa muncul di atap sekolah. Buat bouquet, hair clip, dan bracelet, atau beri orang bunga untuk menaikkan bond. Buah dan sayur masuk ke dapurmu.", en: "There are 16 plants to grow in the boxes on the school roof or in pots at home. Goro sells the seeds, and packs of common flowers turn up on the school roof. Make bouquets, hair clips and bracelets, or give someone flowers to grow your bond. Fruit and veg go to your kitchen." },
+        { nama: "The shrine", id: "Di bukit kota. Lempar ¥5, bunyikan loncengnya, dan dapatkan ramalan hari itu. Ramalan buruk bisa diikat dan ditinggal di raknya. Di stand-nya ada red envelope untuk diisi yen atau reroll, lalu diberikan ke orang lain.", en: "Up on the town hill. Toss ¥5, ring the bell and get your fortune for the day. Tie a bad one to the rack and leave it there. The stand has red envelopes to fill with yen or rerolls and hand to someone." },
+        { nama: "Garden flute", id: "Duduk di teras town garden dan mainkan satu dari 6 lagu, sampai 3 pemain sekaligus.", en: "Sit on the porch of the town garden and play one of 6 songs, up to 3 of you at once." },
+        { nama: "Yuki", id: "Teman sekelas yang mengirim pesan ke murid baru dan menunjukkan phone, sekolah, dan kota. Pesannya bisa kamu mute.", en: "A classmate who texts new students and shows them the phone, the school and the town. You can mute her." },
       ],
     },
     {
@@ -173,9 +191,9 @@ export default {
       ket: t("Sejak update 4.5, 14 Desember.", "Since update 4.5, 14 December."),
       baris: [
         { nama: "Snowflake", id: "Didapat dari bermain, lempar bola salju, membuat snowman, naik sled, masuk kelas, bekerja, dan arcade.", en: "Earned by playing, snowball hits, snowmen, sled rides, class, jobs and the arcade." },
-        { nama: "Christmas shop", id: "Buka present dengan snowflake untuk aksesori musim dingin. Kalau isinya sudah kamu punya, kamu mendapat snowflake.", en: "Open presents with snowflakes for winter accessories. If you already own the item, you get snowflakes back." },
+        { nama: "Christmas shop", id: "Buka present dengan snowflake untuk aksesori musim dingin. Kalau isinya sudah kamu punya, kamu mendapat snowflake. Class of '26 menambah 2 outfit, winter knit dan silent night.", en: "Open presents with snowflakes for winter accessories. If you already own the item, you get snowflakes back. Class of '26 added 2 outfits, winter knit and silent night." },
         { nama: t("Present gratis", "Free present"), id: "Satu setiap hari, dan makin besar kalau kamu rajin datang.", en: "One every day, and it grows the more days you come back." },
-        { nama: t("Christmas di toko Goro", "Christmas at Goro's"), id: "Pohon, lampu, wreath, dan dekorasi lain untuk apartemen, sampai 3 Januari jam 22.00 WIB.", en: "A tree, lights, a wreath and other apartment decor, until 3 January at 15:00 UTC." },
+        { nama: t("Christmas di toko Goro", "Christmas at Goro's"), id: "Pohon, lampu, wreath, dan dekorasi lain untuk apartemen, sampai 3 Januari jam 22.00 WIB. Class of '26 membawa 9 dekorasi, misalnya sofa sudut merah, karpet bintang, dan fairy lights.", en: "A tree, lights, a wreath and other apartment decor, until 3 January at 15:00 UTC. Class of '26 brought 9 pieces, like a red corner sofa, a star rug and fairy lights." },
         { nama: "Ice rink", id: "Laut di pantai membeku. Shift untuk boost, spasi untuk lompat, tahan Q untuk berputar.", en: "The sea at the beach froze over. Shift to boost, space to jump, hold Q to twirl." },
       ],
     },
@@ -186,6 +204,7 @@ export default {
         { nama: "Build mode", id: "Tekan BUILD di decorate mode untuk menggambar ruangan, dinding, dan lantai atas sendiri.", en: "Hit BUILD in decorate mode to draw your own rooms, walls and an upstairs." },
         { nama: "Roommate", id: "Teman bisa pindah masuk setelah bond kalian rank 10. Paling banyak 6 roommate.", en: "A friend can move in once your bond hits rank 10. Up to 6 roommates." },
         { nama: "Pet", id: "Adopsi shiba, kucing, puppy, bulldog, atau kelinci di lantai atas cat cafe Kevin. Beri makan, minum, dan ajak main di rumah supaya bisa diajari trik.", en: "Adopt a shiba, cat, puppy, bulldog or rabbit upstairs at Kevin's cat cafe. Keep it fed, watered and played with at home to teach it tricks." },
+        { nama: t("Alat musik", "Instruments"), id: "Tab music di toko Goro berisi dua gitar, bass, drum kit, stage keyboard, dan home studio. Semuanya bisa dimainkan di rumah.", en: "The music tab at Goro's has two guitars, a bass, a drum kit, a stage keyboard and a home studio, all playable at home." },
         { nama: t("Kelinci", "Rabbits"), id: "Ada 5 warna, dan Dutch yang langka.", en: "There are 5 coats, and Dutch is the rare one." },
       ],
     },
@@ -202,8 +221,8 @@ export default {
       en: ["Why do Kizuna codes expire so fast?", "Update codes usually last about a week, and apology codes sometimes only 45 minutes. The official list is on kizunahigh.com/codes. The developer warns that kizunahigh.org is not theirs."],
     },
     {
-      id: ["Bisakah reroll dikirim atau ditukar?", "Tidak. Trading reroll dihapus pada 3 Desember karena berisiko melanggar aturan Roblox. Kartu KASSEN dan part BEY punya trade table sendiri."],
-      en: ["Can I send or trade rerolls?", "No. Reroll trading was removed on 3 December because it risked breaking Roblox rules. KASSEN cards and BEY parts have their own trade table."],
+      id: ["Bisakah reroll dikirim atau ditukar?", "Sejak Class of '26 kamu bisa memberikannya: isi red envelope di shrine dengan reroll, lalu serahkan ke orang lain. Trading reroll tetap tidak ada, karena dihapus pada 3 Desember akibat berisiko melanggar aturan Roblox. Kartu KASSEN dan part BEY punya trade table sendiri."],
+      en: ["Can I send or trade rerolls?", "Since Class of '26 you can give them away: fill a red envelope at the shrine with rerolls and hand it to someone. Reroll trading is still gone, removed on 3 December because it risked breaking Roblox rules. KASSEN cards and BEY parts have their own trade table."],
     },
     {
       id: ["Bagaimana mematikan PvP?", "Hanya bisa di server RP, lewat settings. Namamu jadi teal dan kamu tidak bisa dipukul, tapi juga tidak bisa membawa senjata, menolong orang, mengambil bounty, atau ikut safe job. Jeda antarpergantian 30 detik."],
@@ -221,6 +240,13 @@ export default {
     en: ["Summarised from the announcements on the", "official Kizuna Discord"],
   },
   update: [
+    { waktu: "2026-12-26T21:33:41Z", diumumkan: "2026-12-26T21:47:01Z", besar: true, kode: ["LATECHRISTMAS"], url: "https://discord.com/channels/1534551286375120979/1534551290552516690/1586497253902782625",
+      id: ["Class of '26", "Sekolah pindah tepat ke sebelah kota menjelang kelulusan Tahun Baru, bersama 3 fighting style, game Last bus, tennis, dan gardening."],
+      en: ["Class of '26", "The school moved right next to the town ahead of the New Year's graduation, along with 3 fighting styles, the Last bus game, tennis and gardening."],
+      rincian: {
+        id: ["Graduation night: 1 Januari, seluruh server lulus di panggung gym", "Style: Peek-a-boo (Mythic), Savate (Rare), dan Brawler (Common)", "Fight: parry kembali seperti sebelum update 19 Desember, dan hitbox seperti dulu", "Senjata: makeshift chainsaw dengan 23 skin, dan auto roll untuk weapon skin", "Last bus: sampai 12 pemain, di phone, game table, atau komputer", "Sekolah: 10 school club, dan game sendiri untuk 5 mata pelajaran", "Kota: shrine dengan ramalan harian dan red envelope", "Gardening: 16 tanaman, di atap sekolah atau di rumah", "Phone: 13 warna, 9 companion, 20 case, dan 13 charm", "Penampilan: 83 wajah, 12 rambut, dan 18 aksesori", "Musik: alat musik di toko Goro, dan garden flute dengan 6 lagu", "Ranked: hanya mempertemukan pemain yang region-nya cocok dengan server", "Settings: slider field of view"],
+        en: ["Graduation night: 1 January, the whole server graduates on stage in the gym", "Styles: Peek-a-boo (Mythic), Savate (Rare) and Brawler (Common)", "Fights: parrying is back to how it was before the 19 December update, and hitboxes to how they used to be", "Weapon: a makeshift chainsaw with 23 skins, plus auto roll for weapon skins", "Last bus: up to 12 players, on your phone, at a game table or on a computer", "School: 10 school clubs, and 5 subjects with their own game", "Town: a shrine with daily fortunes and red envelopes", "Gardening: 16 plants, on the school roof or at home", "Phone: 13 colours, 9 companions, 20 cases and 13 charms", "Looks: 83 faces, 12 hairs and 18 accessories", "Music: instruments at Goro's, and a garden flute with 6 songs", "Ranked: only pairs people whose regions fit the server", "Settings: a field of view slider"],
+      } },
     { waktu: "2026-12-20T03:57:24Z", besar: true, kode: ["MERRYCHRISTMAS", "RIPMYWIFI", "ALWAYSDELAYING"],
       id: ["Update 5: ice skating dan Oshi-zumo", "Laut membeku jadi arena ice skating. Grip sekarang di-roll terpisah dari style, dan yen bisa dipinjamkan ke pemain lain."],
       en: ["Update 5: ice skating and Oshi-zumo", "The sea froze into an ice rink. Grips are now rolled separately from styles, and you can lend yen to other players."],
