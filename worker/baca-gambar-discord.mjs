@@ -33,7 +33,7 @@ import { PETA_SERVER, keluargaGame } from "./src/discord-sumber.mjs";
 import { tanggalBerlaku } from "./src/discord-kode.mjs";
 import { bahasaTeks, BAHASA_SITUS } from "./src/discord-bahasa.mjs";
 import { modeDisebut, modeKanal, modeLabel } from "./src/discord-mode.mjs";
-import { bentukKode, kodeDariGambar, hadiahDariGambar, infoGambar, kodeDiGambar, VERSI_OCR } from "./src/discord-ocr.mjs";
+import { bentukKode, kodeBedaGambar, kodeDariGambar, hadiahDariGambar, infoGambar, kodeDiGambar, VERSI_OCR } from "./src/discord-ocr.mjs";
 import { bacaRoblox } from "./src/roblox-store.mjs";
 import { kodeKita } from "./baca-discord.mjs";
 import { tempelOcr } from "./src/gabung-ocr.mjs";
@@ -176,7 +176,9 @@ async function prosesSatu(p, { token, bin, dir, kodeGame, now }) {
   const dariTeks = (p.kode ?? []).filter((k) => !k.dariGambar);
   if (dariTeks.length) {
     const info = infoGambar(hasil, { waktu: waktuPesan, kode: dariTeks.map((k) => k.code) });
-    return { selesai: true, gambar: url.length, kode: pasangBerlaku(pasangHadiah(dariTeks, hadiah), info.endsAt), kuota: p.kuota ? null : info.kuota, ragu: [], hadiah, jejak, waktu: new Date(now).toISOString() };
+    const beda = dariTeks.length === 1 ? kodeBedaGambar(hasil, dariTeks[0].code) : null;
+    const ragu = beda ? [{ teks: beda, calon: beda, alasan: `di teks pengumumannya tertulis ${dariTeks[0].code}, jadi salah satunya salah ketik` }] : [];
+    return { selesai: true, gambar: url.length, kode: pasangBerlaku(pasangHadiah(dariTeks, hadiah), info.endsAt), kuota: p.kuota ? null : info.kuota, ragu, hadiah, jejak, waktu: new Date(now).toISOString() };
   }
   const r = pilihKode(hasil, p, {
     mode: asal?.mode ?? null,

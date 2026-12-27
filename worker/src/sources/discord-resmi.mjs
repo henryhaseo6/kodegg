@@ -100,6 +100,7 @@ export function kodeDiscord(feed, { platform, now = Date.now(), umurMaksMs = UMU
       wilayahKode.set(key, w);
     }
   }
+  const hadiahTangan = new Map((manual ?? []).filter((p) => p.url).flatMap((p) => (p.kode ?? []).filter((k) => k.reward).map((k) => [`${p.url}:${String(k.code).toLowerCase()}`, k.reward])));
   const aktif = new Map(), lama = new Map(), mati = [], habis = [];
   for (const p of pesan) {
     const t = Date.parse(p.waktu ?? "") || 0;
@@ -131,8 +132,10 @@ export function kodeDiscord(feed, { platform, now = Date.now(), umurMaksMs = UMU
       // sama (k.game, dari label CLASSIC/COMPANIONS atau channel asal).
       const g = k.game ?? p.game;
       const keluarga = keluargaGame(g);
+      // Bacaan gambar bisa separuh; yang ditulis tangan untuk pengumuman yang sama selalu menang.
+      const tangan = k.hadiahDariGambar ? hadiahTangan.get(`${p.url}:${k.code.toLowerCase()}`) : null;
       const item = {
-        game: g, code: k.code, reward: hadiahBerlevel({ ...k, reward: hadiahKode(k, p) }, p.cuplikan), endsAt: k.endsAt ?? null, date: new Date(t).toISOString(), url: p.url ?? null, server: p.server ?? null,
+        game: g, code: k.code, reward: tangan ?? hadiahBerlevel({ ...k, reward: hadiahKode(k, p) }, p.cuplikan), endsAt: k.endsAt ?? null, date: new Date(t).toISOString(), url: p.url ?? null, server: p.server ?? null,
         ...(k.dariGambar ? { dariGambar: true } : {}),
         ...(k.permanen ? { permanen: true } : {}),
         ...(keluarga.length > 1 ? { keluarga } : {}),

@@ -359,6 +359,37 @@ export function saringSalahBaca(itemDiscord, itemLain) {
   });
 }
 
+/** Beda huruf paling sedikit antara dua kata (Levenshtein). */
+function bedaHuruf(a, b) {
+  let atas = Array.from({ length: b.length + 1 }, (_, j) => j);
+  for (let i = 1; i <= a.length; i++) {
+    const ini = [i];
+    for (let j = 1; j <= b.length; j++) ini[j] = Math.min(ini[j - 1] + 1, atas[j] + 1, atas[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+    atas = ini;
+  }
+  return atas[b.length];
+}
+
+/**
+ * Kode di gambar yang ejaannya BEDA dari kode di teks pengumuman yang sama (NIKKE 27 Des 2026:
+ * teks "COUNTER2027GIFT", banner "COUNTERS2027GIFT"). Salah satunya salah ketik, dan bot tak bisa
+ * tahu yang mana → dialarmkan. Hanya bila SEMUA bacaan menemukan ejaan yang sama, tak satu pun
+ * memuat ejaan teksnya, dan bedanya bukan sekadar huruf mirip (O/0). Murni. → kode | null
+ */
+export function kodeBedaGambar(gambar, code) {
+  const k = String(code ?? "").toLowerCase();
+  if (k.length < 6) return null;
+  for (const g of gambar ?? []) {
+    const per = (g.varian ?? []).filter((v) => Array.isArray(v.baris)).map((v) => v.baris.flatMap((b) => String(b.teks ?? "").split(/\s+/)).map(bersihKata).filter(Boolean));
+    if (!per.length || per.some((d) => d.some((x) => x.toLowerCase() === k || cocokDikenal(x.toLowerCase(), [k])))) continue;
+    for (const x of new Set(per[0])) {
+      if (!/^[A-Za-z0-9]{6,24}$/.test(x) || bedaHuruf(x.toLowerCase(), k) > Math.min(2, Math.floor(k.length / 6))) continue;
+      if (per.every((d) => d.includes(x)) && sahPotong(g, x) !== false) return x;
+    }
+  }
+  return null;
+}
+
 // ── HADIAH DARI GAMBAR ─────────────────────────────────────────────────────
 // Banner hadiah resmi (NIKKE WAVETOYOU2026): "ADVANCED RECRUIT / VOUCHER ×10",
 // "GROWTH SET: 24H x1", "DARLING FOR A DAY ×3", "ULTRA BOOST MODULE / ×50".
@@ -369,9 +400,13 @@ export function saringSalahBaca(itemDiscord, itemLain) {
 const JUMLAH = /(?:^|\s)[×xX✕]\s?(\d[\d,]*)\s*$/;
 const LABEL_HURUF = /^[A-Za-z0-9 :'’&+\-./()]+$/;
 
+// Bingkai pita di kiri-kanan label terbaca sebagai tanda baca: "- Advanced Recruit Voucher x2^"
+// (NIKKE, 27 Des 2026). Tanpa ini barisnya terbuang dan hadiahnya tampil separuh.
+const tanpaHiasan = (t) => String(t ?? "").replace(/^[^\p{L}\p{N}(×✕]+|[^\p{L}\p{N})]+$/gu, "");
+
 /** Daftar hadiah dari SATU varian OCR, urut posisi (atas→bawah, kiri→kanan). */
 export function hadiahVarian(baris) {
-  const b = (baris ?? []).map((x, i) => ({ i, teks: String(x.teks ?? "").trim(), k: x.kotak })).filter((x) => x.teks && Array.isArray(x.k));
+  const b = (baris ?? []).map((x, i) => ({ i, teks: tanpaHiasan(x.teks), k: x.kotak })).filter((x) => x.teks && Array.isArray(x.k));
   const dipakai = new Set();
   const diAtas = (z, a) => {
     const celah = a.k[1] - (z.k[1] + z.k[3]);

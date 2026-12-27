@@ -139,7 +139,7 @@ export function catatPesan(m, kita, { sebelumnya = null } = {}) {
     const tPesan = Date.parse(m.timestamp ?? "") || 0;
     const dekat = sebelumnya && tPesan - (Date.parse(sebelumnya.waktu ?? "") || 0) <= JEDA_PENGANTAR_MS;
     const pengantar = dekat && !sebelumnya.kode?.length && /\bcodes?\b|\bredeem/i.test(sebelumnya.cuplikan ?? "");
-    if (k && (pengantar || /\bcodes?\b|redeem|gift/i.test(channelAsal.split("#").at(-1) ?? ""))) {
+    if (k && (pengantar || /\bcodes?\b|redeem|gift|\bcd-?keys?\b/i.test(channelAsal.split("#").at(-1) ?? ""))) {
       kode = [{ code: k, reward: null, endsAt: null }];
       // "expires soon"/kuota di pengantar berlaku juga untuk kode-kode sesudahnya.
       const kPengantar = sebelumnya?.kuota ?? (sebelumnya?.segeraMati ? 1 : null);
@@ -197,7 +197,9 @@ export function catatPesan(m, kita, { sebelumnya = null } = {}) {
   // Juga bila masa berlakunya tak disebut di teks (game mobile: sering hanya di banner).
   const perluOcr = !ragu.length && (!kode.length || (kode.length === 1 && !kode[0].reward && BAHASA_SITUS.has(resmi.bahasa ?? "en")) || (asal?.platform === "mobile" && kode.every((k) => !k.endsAt && !k.permanen)));
   // Screenshot di kotak-masuk tanpa teks: selalu dibaca, tak ada kalimat yang bisa jadi petunjuk.
-  const gambar = (resmi.konteks || (m.masuk && !dihapus && tanpaIsi(teks))) && perluOcr ? gambarPesan(m).length : 0;
+  // Sama untuk pesan yang isinya cuma kodenya: "DOROTHY2027GIFT" (15 huruf) dulu dianggap punya
+  // kalimat, jadi banner hadiahnya terlewat (NIKKE, 27 Des 2026).
+  const gambar = (resmi.konteks || (m.masuk && !dihapus && (tanpaIsi(teks) || kodeTunggal(teks)))) && perluOcr ? gambarPesan(m).length : 0;
   // Kata biasa yang dilabeli kode ("codes for free deltabux:" + "FREE", "plsfix") → email, tak
   // dipasang. Dicatat sesudah `perluOcr` supaya salah duga di sini tak menghentikan OCR gambarnya.
   for (const x of resmi.polos ?? []) if (!kenal?.has(x.toLowerCase()) && !kode.some((k) => k.code.toLowerCase() === x.toLowerCase())) ragu.push({ code: x, alasan: "kata biasa yang ditulis sebagai kode, jadi tidak dipasang otomatis", bentuk: true });
