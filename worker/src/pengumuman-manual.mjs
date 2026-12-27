@@ -571,17 +571,20 @@ export const PENGUMUMAN_MANUAL = [
   { game: "supes", platform: "roblox", waktu: "2026-12-15T23:03:37Z", server: "SUPES #announcements", url: "https://discord.com/channels/1571873730735382548/1574083738915315712/1582533621921874021", dariTeks: true,
     teks: "NEW CODE: THXFOR1KLIKES", kode: [{ code: "THXFOR1KLIKES", cek: true }] },
   { game: "supes", platform: "roblox", waktu: "2026-12-18T01:43:51Z", server: "SUPES #announcements", url: "https://discord.com/channels/1571873730735382548/1574083738915315712/1583298723558195423", dariTeks: true,
-    teks: "Ok new code\n2500LIKES", kode: [{ code: "2500LIKES" }] },
+    teks: "Ok new code\n2500LIKES", kode: [{ code: "2500LIKES", reward: "$15,000, 30 Gems, 2 Rokakaka, 2 Pure V samples, 2 Stabilizers, 4 V vials" }] },
   { game: "supes", platform: "roblox", waktu: "2026-12-19T17:50:00Z", server: "SUPES #announcements", url: "https://discord.com/channels/1571873730735382548/1574083738915315712/1583904250013155542", dariTeks: true,
-    teks: "Use code CHRISTMAS", kode: [{ code: "CHRISTMAS" }] },
+    teks: "Use code CHRISTMAS", kode: [{ code: "CHRISTMAS", reward: "$12,500, 25 Gems, 1 Rokakaka, 1 Ornament Grenade" }] },
   { game: "supes", platform: "roblox", waktu: "2026-12-20T18:10:59Z", server: "SUPES #updates", url: "https://discord.com/channels/1571873730735382548/1574085233471398028/1584271916875649095", dariTeks: true,
-    teks: "use code ROKA", kode: [{ code: "ROKA" }] },
+    teks: "use code ROKA", kode: [{ code: "ROKA", reward: "30 Gems, 5 Rokakaka" }] },
   { game: "supes", platform: "roblox", waktu: "2026-12-21T22:55:32Z", server: "SUPES #announcements", url: "https://discord.com/channels/1571873730735382548/1574083738915315712/1584705916773597265", dariTeks: true,
-    teks: "NEW CODE 7000LIKES", kode: [{ code: "7000LIKES" }] },
+    teks: "NEW CODE 7000LIKES", kode: [{ code: "7000LIKES", reward: "$25,000, 50 Gems, 3 Rokakaka, 4 Pure V samples, 4 Stabilizers, 8 V vials" }] },
+  // Hadiah kode SUPES dari kartu "Codes" di Trello resminya (file ekspor dari pemilik situs, 27 Des 2026).
+  { game: "supes", platform: "roblox", waktu: "2026-12-24T19:46:00Z", server: "SUPES #updates", url: null, dariTeks: true,
+    teks: "USE CODE BOMBSITE AND XMAS", kode: [{ code: "XMAS", reward: "$20,000, 40 Gems, 3 Rokakaka, 3 Pure V samples, 3 Stabilizers, 6 V vials, 1 Lump of Coal" }] },
   // BOMBSITE (diumumkan 24 Des 19.46 UTC): di #questions dan #general, tujuh pemain berbeda melapor "expired" sejak 25 Des 10.48 UTC,
   // terakhir 27 Des 00.44; cuma satu bilang masih bisa (25 Des 13.08). Ekspor pemilik situs 27 Des. XMAS masih disebut jalan, dibiarkan.
   { game: "supes", platform: "roblox", waktu: "2026-12-27T00:44:00Z", server: "SUPES #questions (laporan pemain)", url: null, dariTeks: true, mati: true,
-    teks: "bombsite code already expired", kode: [{ code: "BOMBSITE", endsAt: "2026-12-25T14:24:00Z" }] },
+    teks: "bombsite code already expired", kode: [{ code: "BOMBSITE", reward: "$25,000, 50 Gems, 4 Pure V samples, 4 Stabilizers, 8 V vials", endsAt: "2026-12-25T14:24:00Z" }] },
   // Blade Odyssey — #announcements dan #updates (ekspor pemilik situs 22 Des 2026). Dua kode itu masih ada di "CURRENT AVAILABLE
   // CODE" (#codes), yang dilanjutkan 24 Nov dan 11 Des dengan "NO NEW CODE". BLADEODYSSEYTEST khusus closed beta, berakhir 19 Okt.
   { game: "blade-odyssey", platform: "roblox", waktu: "2026-09-26T01:11:40Z", server: "Blade Odyssey #announcements", url: "https://discord.com/channels/1526292902312022036/1552802378170769550/1553212430874845225", dariTeks: true, mati: true,

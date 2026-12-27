@@ -1205,22 +1205,34 @@ test("STAY ALIVE: lima kode resmi, POOL diragukan, titik di kodenya utuh, dan an
   for (const t of c.tabel) t.data.en.forEach((r, i) => r.forEach((x, k) => assert.equal(n(t.data.id[i][k]), n(x), x)));
 });
 
-test("SUPES: sembilan kode resmi, yang lewat seminggu diragukan, gambarnya ada, dan angkanya sama di dua bahasa", async () => {
+test("SUPES: sepuluh kode resmi, yang lewat seminggu diragukan, gambarnya ada, dan angkanya sama di dua bahasa", async () => {
   const { existsSync } = await import("node:fs");
   const { pesanManual } = await import("../../worker/src/pengumuman-manual.mjs");
   const { kodeDiscord } = await import("../../worker/src/sources/discord-resmi.mjs");
   const c = catatanGame("supes"), manual = pesanManual().filter((p) => p.game === "supes"), resmi = manual.filter((p) => !p.mati).flatMap((p) => p.kode.map((k) => k.code));
-  assert.equal(resmi.length, 9);
+  assert.equal(resmi.length, 10);
   assert.deepEqual(manual.filter((p) => p.mati).flatMap((p) => p.kode.map((k) => k.code)), ["BOMBSITE"]);
-  // BOMBSITE dan XMAS (24 Des) dibaca bot langsung dari #updates; di daftar manual cuma ada laporan pemain bahwa BOMBSITE sudah mati.
-  assert.deepEqual(c.update.flatMap((u) => u.kode).sort(), [...resmi, "BOMBSITE", "XMAS"].sort());
-  const aktif = kodeDiscord({ pesan: [] }, { platform: "roblox", now: Date.parse("2026-12-22T09:00:00Z"), manual }).aktif.get("supes");
-  assert.deepEqual(aktif.filter((k) => !k.cekKuota).map((k) => k.code).sort(), ["2500LIKES", "7000LIKES", "CHRISTMAS", "ROKA"]);
+  // BOMBSITE dibaca bot langsung dari #updates; di daftar manual cuma ada laporan pemain bahwa kode itu sudah mati.
+  assert.deepEqual(c.update.flatMap((u) => u.kode).sort(), [...resmi, "BOMBSITE"].sort());
+  const aktif = kodeDiscord({ pesan: [] }, { platform: "roblox", now: Date.parse("2026-12-25T09:00:00Z"), manual }).aktif.get("supes");
+  assert.deepEqual(aktif.filter((k) => !k.cekKuota).map((k) => k.code).sort(), ["2500LIKES", "7000LIKES", "CHRISTMAS", "ROKA", "XMAS"]);
   for (const u of [...c.update, ...c.mendatang]) if (u.gambar) assert.ok(existsSync(new URL(`../public${u.gambar.src}`, import.meta.url)), u.gambar.src);
   const n = (s) => (s.match(/\d[\d.,]*\d|\d/g) ?? []).map((x) => x.replace(/[.,]/g, "")).sort().join(" ");
   for (const t of c.angka) for (const b of t.baris) assert.equal(n(b.id), n(b.en), b.nama.en ?? b.nama);
   for (const u of c.update) if (u.rincian) u.rincian.id.forEach((r, i) => assert.equal(n(r), n(u.rincian.en[i]), r));
   c.tabel[0].data.en.forEach((r, i) => r.forEach((x, k) => assert.equal(n(c.tabel[0].data.id[i][k]), n(x), x)));
+  // Halaman per topik: tiap gambar dipakai dan ada, ukurannya benar, dan angkanya sama sampai ke butir dan keterangan gambarnya.
+  const { UKURAN, POWER } = await import("../src/catatan/supes-gambar.mjs"), sharp = (await import("sharp")).default;
+  const topik = c.angka.filter((a) => a.soal === "kelas"), foto = topik.flatMap((a) => a.baris.flatMap((b) => b.foto ?? []));
+  assert.deepEqual(topik.map((a) => a.kelas.slug), ["powers", "serum-prestige"]);
+  assert.deepEqual(foto.map((f) => f.src.split("/").at(-1).slice(0, -5)).sort(), Object.keys(UKURAN).sort());
+  for (const f of foto) {
+    const m = await sharp(new URL(`../public${f.src}`, import.meta.url).pathname).metadata();
+    assert.deepEqual([m.width, m.height], [f.lebar, f.tinggi], f.src);
+    assert.equal(n(f.id), n(f.en), f.en);
+  }
+  for (const a of topik) for (const b of a.baris) (b.butir?.id ?? []).forEach((x, i) => assert.equal(n(x), n(b.butir.en[i]), x));
+  for (const p of POWER) assert.ok(existsSync(new URL(`../public${c.tabel[0].ikon.url(p)}`, import.meta.url)), p);
 });
 
 test("Mobile Legends: season urut, peringkat hero berurutan dan berpotret, dan angkanya sama di dua bahasa", async () => {
