@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T04:57:50.958Z",
+ "updatedAt": "2026-12-27T05:06:47.391Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -1795,16 +1795,16 @@
    {
     "id": "1585884936786483665",
     "waktu": "2026-12-25T05:00:33.247Z",
-    "url": "https://www.roblox.com/events/6317664776765964908",
+    "url": "https://www.roblox.com/events/8026320726344729137",
     "jenis": "event",
     "sampai": "2026-12-27",
     "judul": {
-     "id": "Buah gratis tiap jam saat Natal",
-     "en": "Free Fruit Every Hour at Christmas"
+     "id": "Buah gratis tiap 2 jam saat Natal",
+     "en": "Free fruit every 2 hours at Christmas"
     },
     "isi": {
-     "id": "Ketuk ikon kompas untuk teleport ke North Pole dan ambil buah gratis yang dibagikan tiap jam.",
-     "en": "Tap the compass indicator to teleport to the North Pole and grab the free fruit given out every hour."
+     "id": "Ketuk ikon kompas untuk teleport ke North Pole dan ambil buah gratis yang dibagikan tiap 2 jam.",
+     "en": "Tap the compass indicator to teleport to the North Pole and grab a free fruit given out every 2 hours."
     }
    }
   ],
@@ -13318,7 +13318,8 @@
   "1586596323250151529": "5d4cd84e0315",
   "1586597917584527462": "0727b794666a",
   "1586599971841515703": "10339d70f9ef",
-  "1586599972332380224": "9741feb377c9"
+  "1586599972332380224": "9741feb377c9",
+  "1586609693714719829": "b25c7354a91d"
  },
  "ditahan": []
 }
