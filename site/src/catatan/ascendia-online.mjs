@@ -20,7 +20,7 @@ export default {
       en: "Player picks for race, lineage and blessing, the odds of every race, Floor 3 monster levels, and both secret bosses.",
     },
   },
-  diperbarui: "2026-12-26T02:58:00Z",
+  diperbarui: "2026-12-27T05:24:00Z",
   ringkas: {
     id: "Ascendia Online adalah MMORPG di Roblox dari Joycade Studios, dengan dunia yang dibagi per floor dan terinspirasi dari Swordburst 2. Gamenya dibuka untuk umum 27 November 2026 dan sudah dikunjungi lebih dari 3 juta kali. Update besarnya keluar setiap Sabtu. Kodenya memberi race, lineage, dan blessing spins, atau drop rate 3x.",
     en: "Ascendia Online is an MMORPG on Roblox by Joycade Studios, with a world split into floors and inspired by Swordburst 2. It went public on 27 November 2026 and has passed 3 million visits. Big updates arrive every Saturday. Its codes give race, lineage and blessing spins, or a 3x drop rate.",
@@ -376,6 +376,10 @@ export default {
     {
       id: ["Lihat sisa spin sebelum memakai kode", "Race dan Lineage spins menampilkan berapa spin lagi sampai Legendary terjamin, jadi kamu tahu seberapa dekat spin dari kode membawamu ke sana."],
       en: ["Check the spin counter before using a code", "Race and Lineage spins show how many are left until a guaranteed Legendary, so you can see how close the spins from a code will get you."],
+    },
+    {
+      id: ["Farming pakai banyak akun sekarang dilarang", "Pengumuman 27 Desember 2026: pemain yang ketahuan farming dengan banyak akun akan di-ban, dan aturan ini langsung berlaku. Yang saat itu masih farming diberi peringatan dulu. Ban karena cheating bersifat permanen."],
+      en: ["Farming with multiple accounts is now banned", "Announced on 27 December 2026: players found farming with multiple accounts will be banned, effective immediately. Those already farming at that moment get a warning first. Bans for cheating are permanent."],
     },
     {
       id: ["Kalau melihat orang curang", "Ketik /calladmin di dalam game untuk memanggil admin."],
