@@ -7024,3 +7024,20 @@ Versi 2026-12-27 17:02 UTC · berubah +9/−9 baris
 Kode:
 - BARU · **HAPPYHOLIDAYS** — hadiah: 2x coins — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
 
+## 2026-12-27 17:47 UTC — API (claude-haiku-5-5)
+Dibaca 1 deskripsi · 5 kode · 1 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **1MVISITS** · Superhero Doomsday Survival — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### Superhero Doomsday Survival · 3859 pemain · [deskripsi](https://www.roblox.com/games/74102227094730/)
+Versi 2026-12-27 17:43 UTC · berubah +1/−0 baris
+  + `- 1MVISITS`
+Kode:
+- **100LIKES** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **RELEASE** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **10KVISITS** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **500LIKES** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **1MVISITS** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+Catatan AI: Kode diambil dari daftar CODES. NEXT CODE AT 5,000 LIKES adalah target like, bukan kode.
+
