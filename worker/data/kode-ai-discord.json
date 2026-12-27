@@ -6939,6 +6939,65 @@
    "kode": [],
    "mati": [],
    "ragu": []
+  },
+  "1586718184713625631": {
+   "sidik": "acaf7bb93174",
+   "versi": 2,
+   "waktu": "2026-12-27T12:21:43.770Z",
+   "kode": [],
+   "mati": [],
+   "ragu": []
+  },
+  "1586718326770499747": {
+   "sidik": "e7fe804d9629",
+   "versi": 2,
+   "waktu": "2026-12-27T12:21:40.823Z",
+   "kode": [],
+   "hadiah": {},
+   "mati": [],
+   "ragu": []
+  },
+  "1586718891219099799": {
+   "sidik": "2c16387138cd",
+   "versi": 2,
+   "waktu": "2026-12-27T12:21:40.823Z",
+   "kode": [
+    "DragonBolls",
+    "KrampusIsHere",
+    "UPDATE65",
+    "SantaGifts",
+    "ShinyGems",
+    "LetItSnow",
+    "IceGrades",
+    "FrozenTraits",
+    "BoundlessCraft",
+    "AwakenMe",
+    "MerryChristmas"
+   ],
+   "hadiah": {
+    "dragonbolls": "x2 Dragon Bolls Luck (2h)",
+    "krampusishere": "x2 Raids Luck (1h)",
+    "update65": "x2 Dugeon Drops (2h45)",
+    "santagifts": "x2 Gift Luck (4h)",
+    "shinygems": "15 Magic Gems",
+    "letitsnow": "15 Snowflakes",
+    "icegrades": "x2 Grades Luck (1h)",
+    "frozentraits": "x2 Traits Luck (1h)",
+    "boundlesscraft": "x2 Craft Luck (30 min)",
+    "awakenme": "x2 Awaken Odds (15 min)",
+    "merrychristmas": "5 Divinity Spins"
+   },
+   "mati": [],
+   "ragu": []
+  },
+  "1586719889153065023": {
+   "sidik": "01f49fd6ec24",
+   "versi": 2,
+   "waktu": "2026-12-27T12:21:40.823Z",
+   "kode": [],
+   "hadiah": {},
+   "mati": [],
+   "ragu": []
   }
  }
 }
