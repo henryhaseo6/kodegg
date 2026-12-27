@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T02:48:21.107Z",
+ "updatedAt": "2026-12-27T03:13:06.637Z",
  "v": 1,
  "jadwal": {
   "1-anime-speed": [
@@ -8,6 +8,14 @@
     "judul": "3 FREE REVIVES",
     "mulai": "2026-12-30T16:00:22.867Z",
     "akhir": "2027-01-04T17:11:22.867Z"
+   }
+  ],
+  "1-avengers-evolution": [
+   {
+    "id": "2800955301524800273",
+    "judul": "ADMIN ABUSE + UPDATE!",
+    "mulai": "2027-01-02T17:00:19.206Z",
+    "akhir": "2027-01-02T18:00:19.206Z"
    }
   ],
   "1-backflip-keyboard-escape": [
@@ -276,6 +284,14 @@
     "akhir": "2027-01-08T18:13:49.267Z"
    }
   ],
+  "anime-girl-card-farm": [
+   {
+    "id": "6577751264461980266",
+    "judul": "ADMIN ABUSE & UPDATE",
+    "mulai": "2027-01-02T16:00:03.669Z",
+    "akhir": "2027-01-02T17:00:03.669Z"
+   }
+  ],
   "anime-girl-rng": [
    {
     "id": "4992874152888238703",
@@ -462,14 +478,6 @@
     "judul": "THE SECRET OF BALLS",
     "mulai": "2027-01-01T08:00:54.787Z",
     "akhir": "2027-01-08T08:00:54.787Z"
-   }
-  ],
-  "build-a-mosque": [
-   {
-    "id": "4592342925398114900",
-    "judul": "Grand Mosque Event",
-    "mulai": "2026-12-27T03:00:17.304Z",
-    "akhir": "2027-01-02T03:00:17.304Z"
    }
   ],
   "build-a-pet-factory": [
@@ -1055,7 +1063,7 @@
   "flood-a-house": [
    {
     "id": "6416773911838589575",
-    "judul": "RANKED UPDATE",
+    "judul": "SEASON ONE",
     "mulai": "2027-01-02T18:00:10.132Z",
     "akhir": "2027-01-03T18:00:10.132Z"
    }
@@ -2472,7 +2480,7 @@
    {
     "id": "3099331294419616528",
     "judul": "Update + Admin Abuse",
-    "mulai": "2026-12-26T17:30:50.348Z",
+    "mulai": "2026-12-26T20:00:50.348Z",
     "akhir": "2027-01-02T17:25:50.348Z"
    }
   ],
@@ -3104,12 +3112,6 @@
   ],
   "bloxfruits": [
    {
-    "id": "6317664776765964908",
-    "judul": "Free Fruit Every Hour",
-    "mulai": "2026-12-25T05:00:33.247Z",
-    "akhir": "2026-12-27T03:00:33.247Z"
-   },
-   {
     "id": "5718913046485795411",
     "judul": "Venom Fruit Rework",
     "mulai": "2026-12-24T14:00:47.299Z",
@@ -3146,14 +3148,6 @@
     "judul": "MASTER Chris Prince Style",
     "mulai": "2026-12-26T18:00:28.305Z",
     "akhir": "2026-12-27T07:55:28.305Z"
-   }
-  ],
-  "bobbys-daycare": [
-   {
-    "id": "1615569963700060788",
-    "judul": "[NEW] CHAPTER 3!",
-    "mulai": "2026-12-05T22:00:24.573Z",
-    "akhir": "2026-12-27T03:03:24.573Z"
    }
   ],
   "booga-booga": [
@@ -3276,6 +3270,12 @@
     "judul": "Golden Rebirth",
     "mulai": "2026-12-25T02:00:35.160Z",
     "akhir": "2026-12-31T14:00:35.160Z"
+   },
+   {
+    "id": "4592342925398114900",
+    "judul": "Grand Mosque Event",
+    "mulai": "2026-12-27T03:00:17.304Z",
+    "akhir": "2027-01-02T03:00:17.304Z"
    }
   ],
   "build-a-muay-thai-gym": [
@@ -4885,12 +4885,6 @@
    }
   ],
   "iron-soul-dungeon": [
-   {
-    "id": "5788360428373541460",
-    "judul": "Christmas &Black Thursday",
-    "mulai": "2026-12-24T03:00:02.693Z",
-    "akhir": "2026-12-27T03:00:02.693Z"
-   },
    {
     "id": "4611296322792850009",
     "judul": "Christmas Event",
@@ -6660,20 +6654,6 @@
     "judul": "Volcano & Jurassic",
     "mulai": "2026-12-25T15:00:21.243Z",
     "akhir": "2027-01-01T15:00:21.243Z"
-   }
-  ],
-  "sneak-out-with-friends": [
-   {
-    "id": "9011275476620149310",
-    "judul": "BIG UPDATE!",
-    "mulai": "2026-12-22T19:00:26.211Z",
-    "akhir": "2026-12-27T03:00:26.211Z"
-   },
-   {
-    "id": "2437678441145959033",
-    "judul": "CHRISTMAS UPDATE!",
-    "mulai": "2026-12-19T19:00:27.898Z",
-    "akhir": "2026-12-27T03:00:27.898Z"
    }
   ],
   "sneaky-thief": [

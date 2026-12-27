@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T03:11:48.467Z",
+ "updatedAt": "2026-12-27T03:13:06.631Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -1921,6 +1921,21 @@
    }
   ],
   "build-a-mosque": [
+   {
+    "id": "1586579446658508062",
+    "waktu": "2026-12-27T03:00:17.304Z",
+    "url": "https://www.roblox.com/events/4592342925398114900",
+    "jenis": "event",
+    "sampai": "2027-01-02",
+    "judul": {
+     "id": "Grand Mosque Event: bangun masjid raksasa bersama",
+     "en": "Grand Mosque Event: build a giant mosque together"
+    },
+    "isi": {
+     "id": "Selama event 7 hari, pemain satu server membangun masjid raksasa di island baru, dan masjid baru dimulai tiap jam. 10 builder teratas mendapat Nur dan hadiah, dengan Rose Cat dan Ruby Cat untuk 3 teratas.",
+     "en": "During the 7-day event, players in a server build a giant mosque on a new island, with a new mosque starting every hour. The top 10 builders win Nur and prizes, with Rose Cat and Ruby Cat for the top 3."
+    }
+   },
    {
     "id": "1585839646326723135",
     "waktu": "2026-12-25T02:00:35.160Z",
@@ -13270,7 +13285,9 @@
   "1586574008646762508": "fad6420371a1",
   "1586575390548164688": "208c9f5e834f",
   "1586579525234466987": "d8c7970952ec",
-  "1586581252352381022": "cda2b09a91de"
+  "1586581252352381022": "cda2b09a91de",
+  "1585794450113149110": "ad7e4eb22a40",
+  "1586579446658508062": "c10edf30ca1e"
  },
  "ditahan": []
 }

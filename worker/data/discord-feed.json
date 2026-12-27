@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T02:43:02.614Z",
+ "updatedAt": "2026-12-27T03:01:25.420Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -26,13 +26,13 @@
   "1582830229150499087": "1586566809539186689",
   "1583047144301006979": "1586249413544902686",
   "1583056298260439101": "1585837891274145852",
-  "1583072703068373043": "1585945270523265164",
+  "1583072703068373043": "1586579414710354013",
   "1583100724567609525": "1584285119391338707",
   "1583708059933614231": "1586417674823536712",
   "1583710403215630387": "1586566487307456644",
   "1583839939781599292": "1586502848714121480",
   "1584088213268594859": "1586386811641528366",
-  "1584114733475438642": "1586574388105445599",
+  "1584114733475438642": "1586579525234466987",
   "1584467313623699549": "1586294402022641778",
   "1584487925129805874": "1586545088421695651",
   "1584636479571886150": "1586434184677695650",
@@ -42,45 +42,6 @@
   "1586003492919709857": "1586218666427682869"
  },
  "pesan": [
-  {
-   "id": "1584770770561933317",
-   "waktu": "2026-12-22T03:13:15.319000+00:00",
-   "game": "r1999",
-   "platform": "mobile",
-   "server": "Reverse: 1999",
-   "url": "https://discord.com/channels/928141101846650890/1130791835606982686/1584767683709243413",
-   "channelAsal": "Reverse: 1999 #twitter-feed",
-   "kode": [],
-   "kandidat": [],
-   "cuplikan": "@Radio News Hey Timekeeper! New tweet has been posted on the Pirate Radio board. Please check it out! [Tweeted](https://twitter.com/Reverse1999_GL/status/2135208705067004147) [A Snowflake Like No Other] Event Coming Soon ▼Event Intro Participate in the event to earn various rewar"
-  },
-  {
-   "id": "1584771764439875650",
-   "waktu": "2026-12-22T03:17:12.278000+00:00",
-   "game": "tot",
-   "platform": "mobile",
-   "server": "Tears of Themis Official Server",
-   "url": "https://discord.com/channels/836849831413547019/836849832236154973/1584767827510829228",
-   "channelAsal": "Tears of Themis Official Server #twitter-announcements",
-   "kode": [],
-   "kandidat": [],
-   "cuplikan": "https://vxtwitter.com/TearsofThemisEN/status/2135208795009601863 Tears of Themis × Anhui Travel ✦The Unfettered Journey✦ Trailer 🔄Repost🎁S-Chip ×1,800 (10 winners) ⌛End Date:2026/12/28 23:59 (UTC+9) The Unfettered Journey collaboration event begins on 2026/12/31 at 12:00! #Tear"
-  },
-  {
-   "id": "1584773245708542143",
-   "waktu": "2026-12-22T03:14:56.918Z",
-   "game": "grimwilds",
-   "platform": "roblox",
-   "server": "Grimwilds",
-   "url": "https://discord.com/channels/1487106852025270385/1581342366084767794/1584771196698755083",
-   "channelAsal": "Grimwilds #updates",
-   "kode": [],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "## **Mobile:** - Fixed the attribute points and boon cards covering the move stick at camp - Chat no longer covers Trader and Leave at camp - Smaller jump button in the lobby - Lobby UI is a bit smaller on phones",
-   "ai": true
-  },
   {
    "id": "1584775092917768326",
    "waktu": "2026-12-22T03:30:25.849000+00:00",
@@ -16223,6 +16184,50 @@
    "kandidat": [],
    "cuplikan": "<@&1132507262020227103> Hey Timekeeper! New tweet has been posted on the Pirate Radio board. Please check it out! [Tweeted](https://twitter.com/Reverse1999_GL/status/2137005553326887339) Pick up Banner [Wirewalking in Zero Gravity] ▼Time 2026-12-29 05:00 - 2027-01-12 04:59 (UTC-5",
    "dihapus": true
+  },
+  {
+   "id": "1586575390548164688",
+   "waktu": "2026-12-27T02:43:14.052Z",
+   "game": "mechanic-legends-wffi",
+   "platform": "roblox",
+   "server": "Mechanic Legends",
+   "url": "https://discord.com/channels/1491314257126756352/1502177517770117251/1586575154828541983",
+   "channelAsal": "Mechanic Legends #announcements",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "With the next auction starting soon, make sure to claim your **Christmas Present** under the tree! <:pray:1294716031243386930> Finish 10 customer jobs, then open it 🎁 Everyone gets one, and there's a small chance yours has the Kogata Works Body Kit for the Hoshin Pei 👀 Let us k",
+   "ai": true
+  },
+  {
+   "id": "1586579414710354013",
+   "waktu": "2026-12-27T03:00:09.687000+00:00",
+   "game": "sdsgc",
+   "platform": "mobile",
+   "server": "<The Seven Deadly Sins:Grand Cross> Official",
+   "url": "https://discord.com/channels/1318390752849432607/1323542124284874794/1586579386532888782",
+   "channelAsal": "<The Seven Deadly Sins:Grand Cross> Official #👓social_feed",
+   "kode": [],
+   "wilayah": "KR",
+   "bahasa": "ko",
+   "kandidat": [],
+   "cuplikan": "안녕하세요. 모험가님! <일곱 개의 대죄: Grand Cross> 공식 SNS 채널에 등록된 새로운 소식을 확인해 보세요! https://www.youtube.com/post/UgkxSGGdAfAHZP-Bwa9crr_PL3HPPadMBgoe"
+  },
+  {
+   "id": "1586579525234466987",
+   "waktu": "2026-12-27T03:00:06.768Z",
+   "game": "nte",
+   "platform": "mobile",
+   "server": "NTE Global Official",
+   "url": "https://discord.com/channels/1224197061889757204/1224240546734673922/1586579402467057847",
+   "channelAsal": "NTE Global Official #🌍┆social-feed",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "<@&1245983337760297002> https://www.youtube.com/shorts/MQAKI8T9BPM Ghroth Dispatch | YAO \"Hello, I'm YAO. It's a pleasure to meet you, and I do hope we'll get along.\" #NTE #NevernesstoEverness #YAO",
+   "ai": true
   }
  ]
 }
