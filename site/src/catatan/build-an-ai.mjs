@@ -36,7 +36,7 @@ export default {
       "From your first PC to the Desert Hall, how to get an A grade, build the rocket and set up your Space Data Center.",
     ),
   },
-  diperbarui: "2026-12-26T20:35:00Z",
+  diperbarui: "2026-12-27T04:20:00Z",
   ringkas: t(
     "Build an AI adalah tycoon di Roblox tentang merakit komputer di garasi, melatih AI, lalu membesarkannya sampai jadi data center. Gamenya dibuat 14 November 2026 dan sudah dikunjungi 51 juta kali. Kodenya memberi GPU Crate, boost Cash atau training, dan patung avatarmu sendiri.",
     "Build an AI is a Roblox tycoon where you put together a computer in your garage, train an AI, then grow it into a data center. The game was created on 14 November 2026 and has passed 51 million visits. Its codes give GPU Crates, Cash or training boosts, and a statue of your own avatar.",
@@ -96,7 +96,7 @@ export default {
       ringkas: t("Merakit PC pertama, mendinginkan City loft, belanjaan server Corbel N4, kabel network, dan Row B.", "Building the first PC, cooling the City loft, the Corbel N4 parts list, network wiring and Row B."),
       utama: { posisi: 45, ...t("Meja garage dengan PC pertama", "The garage bench with the first PC") },
       fakta: [
-        [t("Garage", "Garage"), t("3,600 W", "3,600 W")],
+        [t("Garage", "Garage"), t("3,600 W, sampai 7,800 W", "3,600 W, up to 7,800 W")],
         [t("City loft", "City loft"), t("$25,000, 14,400 W", "$25,000, 14,400 W")],
         [t("Small Warehouse", "Small Warehouse"), t("$750,000, 72,000 W, 8 rack", "$750,000, 72,000 W, 8 racks")],
         [t("Server pertama", "First server"), t("Corbel N4, dirakit dengan tangan", "Corbel N4, built by hand")],
