@@ -1,6 +1,57 @@
 {
  "v": 1,
  "game": {
+  "mobile:hi3": {
+   "nama": "Honkai Impact 3rd",
+   "slug": "honkai-impact-3rd",
+   "pemain": 0,
+   "jenis": "baru",
+   "sejak": "2026-12-27T21:15:45.329Z",
+   "kode": [
+    {
+     "code": "ZYI8UOJY6Z",
+     "reward": "Crystals ×100",
+     "baru": true,
+     "s": "b500f4a996",
+     "putusan": "ok"
+    },
+    {
+     "code": "JQSMMXE5TO",
+     "reward": "Stamina Potion ×1 · Asterite ×500 · HOHO Vacation Tickets ×4",
+     "endsAt": "2027-01-20T15:59:59.000Z",
+     "s": "6cdd09ffc0",
+     "putusan": "ok"
+    },
+    {
+     "code": "SEEYOU2027",
+     "reward": "Crystals ×60",
+     "s": "e737f80d3f",
+     "putusan": "ok"
+    },
+    {
+     "code": "N61QCLK6JK",
+     "reward": "Stamina Potion ×1 · Asterite ×500 · HOHO Vacation Tickets ×4",
+     "endsAt": "2027-01-06T15:59:59.000Z",
+     "s": "8349a0af64",
+     "putusan": "ok"
+    },
+    {
+     "code": "L3SRL2HW5K",
+     "reward": "Stamina Potion ×1 · Asterite ×500 · HOHO Vacation Tickets ×4",
+     "endsAt": "2026-12-29T15:59:59.000Z",
+     "s": "46e2af4605",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "code": "ZYI8UOJY6Z",
+     "game": "hi3",
+     "gameName": "Honkai Impact 3rd",
+     "reward": "Crystals ×100"
+    }
+   ]
+  },
   "roblox:volleyballlegends": {
    "nama": "Volleyball Legends",
    "slug": "volleyball-legends",
@@ -3433,91 +3484,55 @@
     }
    ]
   },
-  "mobile:hi3": {
-   "nama": "Honkai Impact 3rd",
-   "slug": "honkai-impact-3rd",
-   "pemain": 0,
+  "roblox:rogue-demon": {
+   "nama": "Rogue Demon",
+   "slug": "rogue-demon",
+   "pemain": 1248,
    "jenis": "baru",
-   "sejak": "2026-12-27T21:15:45.329Z",
+   "sejak": "2026-12-27T22:06:57.692Z",
    "kode": [
     {
-     "code": "ZYI8UOJY6Z",
-     "reward": "Crystals ×100",
+     "code": "TWENTY27",
+     "reward": null,
      "baru": true,
-     "s": "b500f4a996",
+     "resmi": true,
+     "s": "167eab3169",
      "bukti": {
-      "sumber": [
-       "wiki"
-      ],
-      "hadiahSumber": "Crystals ×100",
-      "resmi": []
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "🚨360K LIKES FOR NEXT CODE! 🚨\nRECENT CODES (PRESS P IN GAME):\nFREEMOVESETS\n350KLIKES\nTWENTY27\n\nInspired by the show, \"Demon Slayer\".\n\nKeybinds for keyboard users can be found on the bottom right corner of the screen.\n\nNote: Some skills are required to be held, aimed, or used with M2.\n\nCONTROLLER BINDS:\nLeft Thumbstick - Navigate interface (when cursor…"
+       }
+      ]
      }
     },
     {
-     "code": "JQSMMXE5TO",
-     "reward": "Stamina Potion ×1 · Asterite ×500 · HOHO Vacation Tickets ×4",
-     "endsAt": "2027-01-20T15:59:59.000Z",
-     "s": "6cdd09ffc0",
+     "code": "350KLIKES",
+     "reward": "213 Rogue Coins",
+     "resmi": true,
+     "s": "81e464658d",
      "bukti": {
       "sumber": [
-       "YouTube",
-       "crimsonwitch",
-       "wiki"
+       "Roblox Den"
       ],
-      "hadiahSumber": "Stamina Potion ×1 · Asterite ×500 · HOHO Vacation Tickets ×4",
-      "resmi": []
-     }
-    },
-    {
-     "code": "SEEYOU2027",
-     "reward": "Crystals ×60",
-     "s": "e737f80d3f",
-     "bukti": {
-      "sumber": [
-       "crimsonwitch",
-       "wiki"
-      ],
-      "hadiahSumber": "Crystals ×60",
-      "resmi": []
-     }
-    },
-    {
-     "code": "N61QCLK6JK",
-     "reward": "Stamina Potion ×1 · Asterite ×500 · HOHO Vacation Tickets ×4",
-     "endsAt": "2027-01-06T15:59:59.000Z",
-     "s": "8349a0af64",
-     "bukti": {
-      "sumber": [
-       "YouTube",
-       "crimsonwitch",
-       "wiki"
-      ],
-      "hadiahSumber": "Stamina Potion ×1 · Asterite ×500 · HOHO Vacation Tickets ×4",
-      "resmi": []
-     }
-    },
-    {
-     "code": "L3SRL2HW5K",
-     "reward": "Stamina Potion ×1 · Asterite ×500 · HOHO Vacation Tickets ×4",
-     "endsAt": "2026-12-29T15:59:59.000Z",
-     "s": "46e2af4605",
-     "bukti": {
-      "sumber": [
-       "YouTube",
-       "crimsonwitch",
-       "wiki"
-      ],
-      "hadiahSumber": "Stamina Potion ×1 · Asterite ×500 · HOHO Vacation Tickets ×4",
-      "resmi": []
+      "hadiahSumber": "213 Rogue Coins",
+      "resmi": [
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "🚨360K LIKES FOR NEXT CODE! 🚨\nRECENT CODES (PRESS P IN GAME):\nFREEMOVESETS\n350KLIKES\nTWENTY27\n\nInspired by the show, \"Demon Slayer\".\n\nKeybinds for keyboard users can be found on the bottom right corner of the screen.\n\nNote: Some skills are required to be held, aimed, or used with M2.\n\nCONTROLLER BINDS:\nLeft Thumbstick - Navigate interface (wh…"
+       }
+      ]
      }
     }
    ],
    "titip": [
     {
-     "code": "ZYI8UOJY6Z",
-     "game": "hi3",
-     "gameName": "Honkai Impact 3rd",
-     "reward": "Crystals ×100"
+     "code": "TWENTY27",
+     "reward": "",
+     "firstSeenAt": "2026-12-27T22:01:59.619Z",
+     "resmi": true,
+     "date": "2026-12-27T22:01:59.619Z"
     }
    ]
   }

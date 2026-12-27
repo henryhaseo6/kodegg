@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T21:15:36.172Z",
+ "updatedAt": "2026-12-27T22:06:48.147Z",
  "v": 1,
  "jadwal": {
   "1-anime-speed": [
@@ -442,6 +442,14 @@
     "akhir": "2027-01-02T20:00:03.669Z"
    }
   ],
+  "booga-booga": [
+   {
+    "id": "7264304466116084344",
+    "judul": "NEW MAP",
+    "mulai": "2027-01-08T18:00:15.672Z",
+    "akhir": "2027-01-29T18:00:15.672Z"
+   }
+  ],
   "brainrot-card-battles": [
    {
     "id": "6512389423137686171",
@@ -478,6 +486,14 @@
     "judul": "THE SECRET OF BALLS",
     "mulai": "2027-01-01T08:00:54.787Z",
     "akhir": "2027-01-08T08:00:54.787Z"
+   }
+  ],
+  "build-a-mosque": [
+   {
+    "id": "4410497733151031921",
+    "judul": "BIG UPDATE: ISLAND!",
+    "mulai": "2027-01-01T09:00:01.324Z",
+    "akhir": "2027-01-16T15:00:01.324Z"
    }
   ],
   "build-a-pet-factory": [
@@ -5134,12 +5150,6 @@
   ],
   "murder-duels": [
    {
-    "id": "6794370766291993196",
-    "judul": "FREE GIFTS",
-    "mulai": "2026-12-25T17:55:07.260Z",
-    "akhir": "2026-12-27T22:00:07.260Z"
-   },
-   {
     "id": "8197167488881001076",
     "judul": "GIFTS OPEN",
     "mulai": "2026-12-27T19:00:47.028Z",
@@ -6604,12 +6614,6 @@
   ],
   "strongman-simulator": [
    {
-    "id": "4891932926601724589",
-    "judul": "OP LIMITED PETS",
-    "mulai": "2026-12-23T13:15:08.390Z",
-    "akhir": "2026-12-27T22:00:08.390Z"
-   },
-   {
     "id": "1354473727582143242",
     "judul": "CHRISTMAS 2026",
     "mulai": "2026-12-08T13:51:34.274Z",
@@ -6816,14 +6820,6 @@
     "judul": "DRAGON UPDATE OUT NOW!",
     "mulai": "2026-12-25T14:00:57.116Z",
     "akhir": "2027-01-01T10:00:57.116Z"
-   }
-  ],
-  "throw-food-for-baddies": [
-   {
-    "id": "3363454532219699795",
-    "judul": "Admin Abuse + UPD",
-    "mulai": "2026-12-27T21:00:49.323Z",
-    "akhir": "2026-12-27T22:00:49.323Z"
    }
   ],
   "throw-powers-for-superheroes": [

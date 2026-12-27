@@ -7178,3 +7178,18 @@ Catatan AI: Hadiah untuk kode 3KLIKES tidak disebut di deskripsi.
 
 **Tanpa kode & tanpa catatan (2):** Roll for Cars (berubah +11/−10 baris) · Would You Rather: MIX Outfit Tower (berubah +1/−1 baris)
 
+## 2026-12-27 22:06 UTC — API (claude-haiku-5-5)
+Dibaca 1 deskripsi · 3 kode · 1 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **TWENTY27** · Rogue Demon — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### Rogue Demon · 1248 pemain · [deskripsi](https://www.roblox.com/games/9103898828/)
+Versi 2026-12-27 22:01 UTC · berubah +1/−0 baris
+  + `TWENTY27`
+Kode:
+- **FREEMOVESETS** — ada di ARSIP (expired) di sumber → tidak tampil
+- **350KLIKES** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- BARU · **TWENTY27** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+Catatan AI: 360K LIKES adalah target like untuk kode berikutnya, bukan kode. Hadiah tidak disebut dalam deskripsi, jadi dikosongkan.
+
