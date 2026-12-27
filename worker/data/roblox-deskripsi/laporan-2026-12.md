@@ -6980,3 +6980,47 @@ Versi 2026-12-27 16:02 UTC · berubah +2/−2 baris
 Kode:
 - BARU · **PULAUSULTAN** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
 
+## 2026-12-27 17:06 UTC — API (claude-haiku-5-5)
+Dibaca 2 deskripsi · 6 kode · 6 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **TALLERDEMOTOS** · Build a Moto Garage — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **250KVISITAS** · Build a Moto Garage — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **NAVIDAD49** · Build a Moto Garage — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **KRYGSTUDIO** · Build a Moto Garage — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **100KMOTEROS** · Build a Moto Garage — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **HAPPYHOLIDAYS** · Build an engine — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### Build a Moto Garage · 2040 pemain · [deskripsi](https://www.roblox.com/games/116163212249425/)
+Versi 2026-12-27 17:02 UTC · game baru dipantau / potret pertama
+Kode:
+- BARU · **TALLERDEMOTOS** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- BARU · **250KVISITAS** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- BARU · **NAVIDAD49** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- BARU · **KRYGSTUDIO** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- BARU · **100KMOTEROS** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+Catatan AI: KRYGSTUDIO dan 100KMOTEROS ditujukan untuk anggota Kryg Studio, tetapi tetap diambil sebagai kode. Tidak ada hadiah yang disebutkan.
+
+### Build an engine · 12407 pemain · [deskripsi](https://www.roblox.com/games/134447305906678/)
+Versi 2026-12-27 17:02 UTC · berubah +9/−9 baris
+  + `NEW: 3D circuit races! Drive your own car on 3 tracks, solo or against players`
+  + `NEW: W12, Diesel V10 and Diesel V12`
+  + `CODE: HAPPYHOLIDAYS for 2x coins (Settings)`
+  + `- 28 engines: single to W16, 2-strokes, diesels, rotaries and jets`
+  + `- Top 3 times on each track win coins and a title every season`
+  + `- Drag race players or beat 72 rivals in the race career`
+  + `- Upgrade your race car in the Car Shop`
+  + `- Start a New Garage for permanent upgrades`
+  + `- +10% coins per friend in your server (up to +50%)`
+  − `NEW: 4 engines! V10, W16, 2-Rotor and 3-Rotor`
+  − `NEW: See the air, fire and exhaust gas flow through your engine`
+  − `NEW: Smoother shifting, neutral gear and louder exhausts`
+  − `- 25 engines: single to W16, 2-strokes, diesels, rotaries and jets`
+  − `- Shift yourself or use auto shift`
+  − `- Race career: 72 rivals on 4 tracks`
+  − `- Build your own race car in the Car Shop`
+  − `- Race players and win the weekly season`
+  − `- +10% coins per friend in your server`
+Kode:
+- BARU · **HAPPYHOLIDAYS** — hadiah: 2x coins — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+

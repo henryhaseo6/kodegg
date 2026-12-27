@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T16:07:32.055Z",
+ "updatedAt": "2026-12-27T17:07:08.442Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -9495,6 +9495,20 @@
   ],
   "speed-boat-tsunami": [
    {
+    "id": "1586735419885081097",
+    "waktu": "2026-12-27T13:20:04.219Z",
+    "url": "https://www.roblox.com/events/3331848316309865027",
+    "jenis": "update",
+    "judul": {
+     "id": "Fleets and Boat Skins: ada Fleet System, Flagship Skins, dan Racing",
+     "en": "Fleets and Boat Skins: Fleet System, Flagship Skins and Racing"
+    },
+    "isi": {
+     "id": "Lewat Fleet System, pemain bisa hatch boat dari Eggs, trade dengan teman, dan membangun fleet. Setiap boat mendapat tampilan baru, dan di Racing kamu bisa menantang teman, menghindari tsunami, serta memenangkan Eggs dan Coins.",
+     "en": "The Fleet System lets players hatch boats from Eggs, trade with friends and build a fleet. Every boat gets new looks to unlock, and Racing lets you challenge friends, dodge tsunamis and win Eggs and Coins."
+    }
+   },
+   {
     "id": "1585960294810528038",
     "waktu": "2026-12-25T10:00:00.000Z",
     "url": "https://www.roblox.com/events/7968346497607664181",
@@ -11379,6 +11393,36 @@
    }
   ],
   "volleyballlegends": [
+   {
+    "id": "1586783347450250080",
+    "waktu": "2026-12-27T16:30:31.041Z",
+    "url": "https://www.roblox.com/events/6930759726122795587",
+    "jenis": "update",
+    "sampai": "2027-01-01",
+    "judul": {
+     "id": "NEW EVO: IKASAMA",
+     "en": "NEW EVO: IKASAMA"
+    },
+    "isi": {
+     "id": "NEW EVO: IKASAMA sudah tersedia sampai 1 Januari, dan HAKKA serta YOGAN kembali selama 24 jam.",
+     "en": "NEW EVO: IKASAMA is available until 1 January, and HAKKA and YOGAN are back for 24 hours."
+    },
+    "rincian": {
+     "id": [
+      "NEW EVO: IKASAMA: bisa didapat sebelum 1 Januari",
+      "HAKKA dan YOGAN: kembali hanya selama 24 jam",
+      "Present: ada present baru dengan lucky spin gratis",
+      "2x Luck: masih berlangsung sampai New Year's Eve"
+     ],
+     "en": [
+      "NEW EVO: IKASAMA: can be obtained before 1 January",
+      "HAKKA and YOGAN: back for 24 hours only",
+      "Present: another present with free lucky spins is live",
+      "2x Luck: still on until New Year's Eve"
+     ]
+    },
+    "besar": true
+   },
    {
     "id": "1586774338634260602",
     "waktu": "2026-12-27T15:51:59.828Z",
@@ -13824,7 +13868,10 @@
   "1586698408428137704": "ff0661a1c926",
   "1586775738412279522": "87ec40ffbe15",
   "1586775667507214076": "77ec35aaf50f",
-  "1586774338634260602": "d303d6817fe1"
+  "1586774338634260602": "d303d6817fe1",
+  "1586778409592606304": "07b4256acdef",
+  "1586735419885081097": "82b138bd5419",
+  "1586783347450250080": "e834d0f61c25"
  },
  "ditahan": []
 }

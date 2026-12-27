@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T16:07:32.062Z",
+ "updatedAt": "2026-12-27T17:07:08.447Z",
  "v": 1,
  "jadwal": {
   "1-anime-speed": [
@@ -125,12 +125,6 @@
    }
   ],
   "1-speed-evolve": [
-   {
-    "id": "3672440971504779824",
-    "judul": "+1 Speed Evolve Admin",
-    "mulai": "2026-12-27T16:10:53.764Z",
-    "akhir": "2026-12-27T17:00:53.764Z"
-   },
    {
     "id": "6326751040697926241",
     "judul": "Speed Evolve Admin Abuse",
@@ -425,12 +419,6 @@
    }
   ],
   "blast-through-buildings": [
-   {
-    "id": "6132741978324075132",
-    "judul": "Update + Admin Abuse",
-    "mulai": "2026-12-27T17:00:33.797Z",
-    "akhir": "2026-12-27T17:30:33.797Z"
-   },
    {
     "id": "6393997966019002931",
     "judul": "Admin Abuse",
@@ -926,6 +914,14 @@
     "akhir": "2026-12-31T00:00:43.948Z"
    }
   ],
+  "drive-a-kukirin": [
+   {
+    "id": "544820389845533335",
+    "judul": "New Scooter Brands!",
+    "mulai": "2027-01-01T18:00:50.188Z",
+    "akhir": "2027-01-02T18:00:50.188Z"
+   }
+  ],
   "drop-an-egg-to-the-core": [
    {
     "id": "3446241948579529335",
@@ -1282,10 +1278,10 @@
   ],
   "jujutsu-ragdoll": [
    {
-    "id": "1008752201069363779",
+    "id": "2162118049168228930",
     "judul": "New Update",
-    "mulai": "2026-12-27T20:00:51.070Z",
-    "akhir": "2026-12-29T14:00:51.070Z"
+    "mulai": "2027-01-01T16:00:47.008Z",
+    "akhir": "2027-01-04T17:00:47.008Z"
    }
   ],
   "jump-for-cases": [
@@ -1473,12 +1469,6 @@
    }
   ],
   "night-rider": [
-   {
-    "id": "7956547631317123684",
-    "judul": "WINTER EVENT WEEK 5",
-    "mulai": "2026-12-27T17:00:17.335Z",
-    "akhir": "2027-01-01T04:03:17.335Z"
-   },
    {
     "id": "566058572151128624",
     "judul": "WINTER EVENT WEEK 6",
@@ -2106,6 +2096,14 @@
     "akhir": "2026-12-31T00:00:35.176Z"
    }
   ],
+  "steal-a-balut": [
+   {
+    "id": "6136899690779771538",
+    "judul": "New Year Update",
+    "mulai": "2027-01-02T12:00:50.405Z",
+    "akhir": "2027-01-02T13:00:50.405Z"
+   }
+  ],
   "steal-a-wild-horse": [
    {
     "id": "3014053216693387911",
@@ -2276,6 +2274,12 @@
   ],
   "toilet-masters-tower-defense": [
    {
+    "id": "6392663644636840496",
+    "judul": "Toilet Masters..",
+    "mulai": "2026-12-31T16:00:08.745Z",
+    "akhir": "2026-12-31T16:30:08.745Z"
+   },
+   {
     "id": "2491925692080587333",
     "judul": "UPDATE 11",
     "mulai": "2027-01-09T14:00:21.333Z",
@@ -2378,16 +2382,10 @@
   ],
   "volleyballlegends": [
    {
-    "id": "6930759726122795587",
-    "judul": "NEW EVO STYLE",
-    "mulai": "2026-12-27T16:30:31.041Z",
-    "akhir": "2026-12-31T13:31:31.041Z"
-   },
-   {
-    "id": "4767472364376162954",
-    "judul": "WHO WILL RETURN NEXT?!",
-    "mulai": "2026-12-27T16:30:42.899Z",
-    "akhir": "2026-12-28T16:00:42.899Z"
+    "id": "4302935968054379164",
+    "judul": "NEXT STYLE RETURNS",
+    "mulai": "2026-12-28T16:30:36.574Z",
+    "akhir": "2026-12-29T15:35:36.574Z"
    }
   ],
   "wild-horse-islands": [
@@ -2612,12 +2610,6 @@
   ],
   "1-stone-skipping": [
    {
-    "id": "6427967423393170031",
-    "judul": "SPECIAL WORLD + AA",
-    "mulai": "2026-12-26T17:00:47.402Z",
-    "akhir": "2026-12-27T17:00:47.402Z"
-   },
-   {
     "id": "4050241157729485396",
     "judul": "WINTER EVENT",
     "mulai": "2026-12-19T17:00:05.458Z",
@@ -2816,14 +2808,6 @@
     "judul": "SWJ SAVE ME",
     "mulai": "2026-12-26T21:00:02.283Z",
     "akhir": "2027-01-02T18:00:02.283Z"
-   }
-  ],
-  "anime-pixel-legends": [
-   {
-    "id": "1527573155619668529",
-    "judul": "GUILD REWORK!",
-    "mulai": "2026-12-26T16:00:55.602Z",
-    "akhir": "2026-12-27T17:00:55.602Z"
    }
   ],
   "anime-zero": [
@@ -3082,12 +3066,6 @@
   ],
   "blade-odyssey": [
    {
-    "id": "4435426599376126530",
-    "judul": "ELBAF UPDATE",
-    "mulai": "2026-12-23T16:02:08.691Z",
-    "akhir": "2026-12-27T17:02:08.691Z"
-   },
-   {
     "id": "4692274249180774996",
     "judul": "NEW BATTLEPASS",
     "mulai": "2026-12-24T22:06:14.199Z",
@@ -3103,6 +3081,12 @@
    }
   ],
   "blast-through-buildings": [
+   {
+    "id": "6132741978324075132",
+    "judul": "Update + Admin Abuse",
+    "mulai": "2026-12-27T17:00:33.797Z",
+    "akhir": "2026-12-27T17:30:33.797Z"
+   },
    {
     "id": "4397352768678003300",
     "judul": "Update + Admin Abuse",
@@ -3194,14 +3178,6 @@
     "judul": "WINTER UPDATE",
     "mulai": "2026-12-25T17:00:00.000Z",
     "akhir": "2026-12-29T08:00:00.000Z"
-   }
-  ],
-  "brainrot-evolution": [
-   {
-    "id": "6177249356750652020",
-    "judul": "NEXT UPDATE?!",
-    "mulai": "2026-12-26T15:00:00.000Z",
-    "akhir": "2026-12-27T17:00:00.000Z"
    }
   ],
   "brainrot-tower-defense": [
@@ -3528,14 +3504,6 @@
     "judul": "ADMIN ABUSE",
     "mulai": "2026-12-26T21:00:22.522Z",
     "akhir": "2026-12-27T21:00:22.522Z"
-   }
-  ],
-  "case-simulator-rng": [
-   {
-    "id": "7681668598336717585",
-    "judul": "Admin Abuse + Updates",
-    "mulai": "2026-12-26T18:00:21.373Z",
-    "akhir": "2026-12-27T17:00:21.373Z"
    }
   ],
   "catch-a-monster": [
@@ -3980,14 +3948,6 @@
     "akhir": "2027-01-01T04:00:20.153Z"
    }
   ],
-  "dont-steal-my-eggs": [
-   {
-    "id": "5087532865749647922",
-    "judul": "NEXT UPDATE?!",
-    "mulai": "2026-12-26T14:30:00.000Z",
-    "akhir": "2026-12-27T16:30:00.000Z"
-   }
-  ],
   "doodle-world": [
    {
     "id": "6637236380216984237",
@@ -4120,14 +4080,6 @@
     "judul": "CHRISTMAS UPDATE!",
     "mulai": "2026-12-24T17:00:58.986Z",
     "akhir": "2026-12-31T17:12:58.986Z"
-   }
-  ],
-  "duel-stars": [
-   {
-    "id": "7505650617648546460",
-    "judul": "LANTERN BUNDLE",
-    "mulai": "2026-12-14T02:10:00.727Z",
-    "akhir": "2026-12-27T17:00:00.727Z"
    }
   ],
   "dueling-grounds": [
@@ -4940,6 +4892,12 @@
     "judul": "Winter Update!",
     "mulai": "2026-12-24T00:45:57.767Z",
     "akhir": "2026-12-28T22:28:57.767Z"
+   },
+   {
+    "id": "1008752201069363779",
+    "judul": "New Characters",
+    "mulai": "2026-12-27T14:00:51.070Z",
+    "akhir": "2026-12-29T14:00:51.070Z"
    }
   ],
   "jujutsu-shenanigans": [
@@ -5234,14 +5192,6 @@
     "akhir": "2026-12-28T14:00:14.399Z"
    }
   ],
-  "mine-a-planet": [
-   {
-    "id": "7565910223012102777",
-    "judul": "Admin Weekend",
-    "mulai": "2026-12-26T17:00:00.000Z",
-    "akhir": "2026-12-27T17:00:00.000Z"
-   }
-  ],
   "mini-city-tycoon": [
    {
     "id": "1177170166763618930",
@@ -5496,6 +5446,14 @@
     "akhir": "2027-01-04T04:55:43.677Z"
    }
   ],
+  "night-rider": [
+   {
+    "id": "7956547631317123684",
+    "judul": "WINTER EVENT WEEK 5",
+    "mulai": "2026-12-27T17:00:17.335Z",
+    "akhir": "2027-01-01T04:03:17.335Z"
+   }
+  ],
   "nights99": [
    {
     "id": "2841170468698980947",
@@ -5618,12 +5576,6 @@
   ],
   "penny-to-billionaire": [
    {
-    "id": "6436367971435807307",
-    "judul": "Boss Hour Update",
-    "mulai": "2026-12-26T17:00:13.912Z",
-    "akhir": "2026-12-27T17:00:13.912Z"
-   },
-   {
     "id": "994940302397670009",
     "judul": "Christmas Event",
     "mulai": "2026-12-07T20:15:56.587Z",
@@ -5658,14 +5610,6 @@
     "judul": "Full Xmas Event",
     "mulai": "2026-12-25T19:00:32.233Z",
     "akhir": "2027-01-08T07:00:32.233Z"
-   }
-  ],
-  "ping-pong-training": [
-   {
-    "id": "1475924008819098251",
-    "judul": "UPDATE + ADMIN ABUSE!",
-    "mulai": "2026-12-26T17:00:26.424Z",
-    "akhir": "2026-12-27T17:00:26.424Z"
    }
   ],
   "pinkie-promise": [
@@ -5948,14 +5892,6 @@
     "judul": "NEXT UPDATE?!",
     "mulai": "2026-12-26T16:30:00.000Z",
     "akhir": "2026-12-27T18:30:00.000Z"
-   }
-  ],
-  "race-your-lucky-block": [
-   {
-    "id": "3323446860770837133",
-    "judul": "NEXT UPDATE?!",
-    "mulai": "2026-12-26T15:00:00.000Z",
-    "akhir": "2026-12-27T17:00:00.000Z"
    }
   ],
   "racket-rivals": [
@@ -6524,14 +6460,6 @@
     "akhir": "2026-12-31T21:43:15.966Z"
    }
   ],
-  "shoot-to-steal-an-egg": [
-   {
-    "id": "2260491187035177534",
-    "judul": "NEW CONTENT + AA",
-    "mulai": "2026-12-27T15:00:25.869Z",
-    "akhir": "2026-12-27T17:00:25.869Z"
-   }
-  ],
   "shrek-in-the-backrooms": [
    {
     "id": "6542376432350397010",
@@ -6692,6 +6620,14 @@
     "akhir": "2026-12-31T19:00:32.273Z"
    }
   ],
+  "speed-boat-tsunami": [
+   {
+    "id": "3331848316309865027",
+    "judul": "BIG UPDATE!",
+    "mulai": "2026-12-27T13:20:04.219Z",
+    "akhir": "2026-12-31T14:20:04.219Z"
+   }
+  ],
   "spider-rising-spider-man": [
    {
     "id": "1301141416898069133",
@@ -6760,14 +6696,6 @@
     "judul": "Giant Tree",
     "mulai": "2026-12-25T17:00:47.061Z",
     "akhir": "2026-12-31T17:00:47.061Z"
-   }
-  ],
-  "steal-an-anime-pack": [
-   {
-    "id": "3542990286493975162",
-    "judul": "AWAKENINGS, XMAS + AA",
-    "mulai": "2026-12-27T15:15:46.996Z",
-    "akhir": "2026-12-28T09:00:46.996Z"
    }
   ],
   "steal-the-show": [
@@ -7138,12 +7066,6 @@
   ],
   "traitor-vs-sheriff-duels": [
    {
-    "id": "1292831592428995156",
-    "judul": "ADMIN ABUSE",
-    "mulai": "2026-12-26T17:00:49.403Z",
-    "akhir": "2026-12-27T17:00:49.403Z"
-   },
-   {
     "id": "5781990010590986827",
     "judul": "CHRISTMAS UPDATE!",
     "mulai": "2026-12-04T17:00:16.733Z",
@@ -7234,10 +7156,16 @@
   ],
   "volleyballlegends": [
    {
-    "id": "7642335920972235315",
-    "judul": "ENCHO AND HIDARI RETURN",
-    "mulai": "2026-12-26T16:30:19.417Z",
-    "akhir": "2026-12-27T16:20:19.417Z"
+    "id": "4767472364376162954",
+    "judul": "HAKKA AND YOGAN",
+    "mulai": "2026-12-27T16:30:42.899Z",
+    "akhir": "2026-12-28T16:00:42.899Z"
+   },
+   {
+    "id": "6930759726122795587",
+    "judul": "NEW EVO: IKASAMA",
+    "mulai": "2026-12-27T16:30:31.041Z",
+    "akhir": "2026-12-31T13:31:31.041Z"
    }
   ],
   "vox-seas": [

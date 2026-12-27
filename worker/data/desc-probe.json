@@ -15771,7 +15771,7 @@
   "flow": {
    "tulis": "Flow",
    "pertama": 1785997647571,
-   "terakhir": "2026-12-24",
+   "terakhir": "2026-12-27",
    "awal": true
   },
   "state": {
@@ -16455,7 +16455,7 @@
   "flow": {
    "tulis": "Flow",
    "pertama": 1785997647571,
-   "terakhir": "2026-12-24",
+   "terakhir": "2026-12-27",
    "awal": true
   },
   "goalbound": {
@@ -76712,7 +76712,7 @@
   "flow": {
    "tulis": "flow",
    "pertama": 1791839076364,
-   "terakhir": "2026-12-24"
+   "terakhir": "2026-12-27"
   },
   "carrier": {
    "tulis": "Carrier",
@@ -117643,6 +117643,21 @@
    "tulis": "rotaries",
    "pertama": 1798125340802,
    "terakhir": "2026-12-27"
+  },
+  "circuit": {
+   "tulis": "circuit",
+   "pertama": 1798391176507,
+   "terakhir": "2026-12-27"
+  },
+  "diesel": {
+   "tulis": "Diesel",
+   "pertama": 1798391176507,
+   "terakhir": "2026-12-27"
+  },
+  "happyholidays": {
+   "tulis": "HAPPYHOLIDAYS",
+   "pertama": 1798391176507,
+   "terakhir": "2026-12-27"
   }
  },
  "parkour-fighting-game": {
@@ -119153,6 +119168,150 @@
   "hardcore": {
    "tulis": "HARDCORE",
    "pertama": 1798384759742,
+   "terakhir": "2026-12-27"
+  }
+ },
+ "build-a-moto-garage": {
+  "49cc": {
+   "tulis": "49cc",
+   "pertama": 1798391176507,
+   "terakhir": "2026-12-27"
+  },
+  "125cc": {
+   "tulis": "125cc",
+   "pertama": 1798391176507,
+   "terakhir": "2026-12-27"
+  },
+  "grandpa": {
+   "tulis": "grandpa",
+   "pertama": 1798391176507,
+   "terakhir": "2026-12-27"
+  },
+  "moped": {
+   "tulis": "moped",
+   "pertama": 1798391176507,
+   "terakhir": "2026-12-27"
+  },
+  "cylinder": {
+   "tulis": "cylinder",
+   "pertama": 1798391176507,
+   "terakhir": "2026-12-27"
+  },
+  "exhaust": {
+   "tulis": "exhaust",
+   "pertama": 1798391176507,
+   "terakhir": "2026-12-27"
+  },
+  "carburetor": {
+   "tulis": "carburetor",
+   "pertama": 1798391176507,
+   "terakhir": "2026-12-27"
+  },
+  "crankshaft": {
+   "tulis": "crankshaft",
+   "pertama": 1798391176507,
+   "terakhir": "2026-12-27"
+  },
+  "piston": {
+   "tulis": "piston",
+   "pertama": 1798391176507,
+   "terakhir": "2026-12-27"
+  },
+  "gearbox": {
+   "tulis": "gearbox",
+   "pertama": 1798391176507,
+   "terakhir": "2026-12-27"
+  },
+  "languages": {
+   "tulis": "languages",
+   "pertama": 1798391176507,
+   "terakhir": "2026-12-27"
+  },
+  "tallerdemotos": {
+   "tulis": "TALLERDEMOTOS",
+   "pertama": 1798391176507,
+   "terakhir": "2026-12-27",
+   "sudahPunya": true
+  },
+  "250kvisitas": {
+   "tulis": "250KVISITAS",
+   "pertama": 1798391176507,
+   "terakhir": "2026-12-27",
+   "sudahPunya": true
+  },
+  "navidad49": {
+   "tulis": "NAVIDAD49",
+   "pertama": 1798391176507,
+   "terakhir": "2026-12-27",
+   "sudahPunya": true
+  },
+  "kryg": {
+   "tulis": "Kryg",
+   "pertama": 1798391176507,
+   "terakhir": "2026-12-27"
+  },
+  "krygstudio": {
+   "tulis": "KRYGSTUDIO",
+   "pertama": 1798391176507,
+   "terakhir": "2026-12-27",
+   "sudahPunya": true
+  },
+  "100kmoteros": {
+   "tulis": "100KMOTEROS",
+   "pertama": 1798391176507,
+   "terakhir": "2026-12-27",
+   "sudahPunya": true
+  },
+  "loading": {
+   "tulis": "loading",
+   "pertama": 1798391176507,
+   "terakhir": "2026-12-27"
+  },
+  "redesigned": {
+   "tulis": "redesigned",
+   "pertama": 1798391176507,
+   "terakhir": "2026-12-27"
+  },
+  "menus": {
+   "tulis": "menus",
+   "pertama": 1798391176507,
+   "terakhir": "2026-12-27"
+  },
+  "clutches": {
+   "tulis": "clutches",
+   "pertama": 1798391176507,
+   "terakhir": "2026-12-27"
+  },
+  "variators": {
+   "tulis": "variators",
+   "pertama": 1798391176507,
+   "terakhir": "2026-12-27"
+  }
+ },
+ "1-corrupted-scythe-evolution": {
+  "corrupted": {
+   "tulis": "Corrupted",
+   "pertama": 1798391176507,
+   "terakhir": "2026-12-27"
+  },
+  "corruption": {
+   "tulis": "Corruption",
+   "pertama": 1798391176507,
+   "terakhir": "2026-12-27"
+  },
+  "scythes": {
+   "tulis": "scythes",
+   "pertama": 1798391176507,
+   "terakhir": "2026-12-27"
+  },
+  "deadlier": {
+   "tulis": "deadlier",
+   "pertama": 1798391176507,
+   "terakhir": "2026-12-27"
+  },
+  "scythe": {
+   "tulis": "SCYTHE",
+   "pertama": 1798391176507,
    "terakhir": "2026-12-27"
   }
  }
