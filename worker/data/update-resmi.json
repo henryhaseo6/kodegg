@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T08:29:08.932Z",
+ "updatedAt": "2026-12-27T08:41:53.581Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -7707,8 +7707,8 @@
      "en": "Patch 0.66c"
     },
     "isi": {
-     "id": "Boss sekarang bisa membeli equipment, key, dan keycard, dan gun game mendapat vote kick, gun acak, serta metro map.",
-     "en": "Boss can now buy equipment, keys, and keycards, and gun game gets vote kick, gun randomization, and the metro map."
+     "id": "Boss sekarang bisa membeli equipment, key, dan keycard, dan gun game mendapat vote kick, gun randomization, serta metro map.",
+     "en": "Boss can now buy equipment, key, and keycard, and gun game gets vote kick, gun randomization, and a metro map."
     },
     "rincian": {
      "id": [
@@ -7721,12 +7721,12 @@
       "Optimasi: server code untuk banyak fungsi"
      ],
      "en": [
-      "Gun game: added vote kick, gun randomization, and the metro map",
+      "Gun game: added vote kick, gun randomization, and a metro map",
       "Boss: can now buy equipment, keys, and keycards",
       "Balance: grenade trap damage range was slightly nerfed",
-      "Fixes: taking damage from running into a stationary vehicle, loot items unobtainable from any container, and a dupe",
-      "UAZ: attempted fix for wheels getting stuck inside the ground after repair",
-      "Minor fixes: SCAR-H spawning without a handle in gifts, and cars spawning with headlights on",
+      "Fixes: taking damage by running into a stationary vehicle, loot items being unobtainable from any container, and a dupe",
+      "UAZ: attempted to fix wheels getting stuck inside the ground after repair",
+      "Minor fixes: SCAR-H spawning without a handle in a gift, and cars spawning with headlights on",
       "Optimization: server code for many functions"
      ]
     }
@@ -13446,7 +13446,7 @@
   "1586630189595492444": "08078035a82d",
   "1586638008801689772": "dc7a41dfbafb",
   "1586644263771308143": "42a5fc4279d4",
-  "1586660167343153217": "bbf813fa4484"
+  "1586660167343153217": "6303962e7f60"
  },
  "ditahan": []
 }
