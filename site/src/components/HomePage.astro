@@ -25,6 +25,7 @@ import { route, langPaths, robloxHome } from "../lib/routes.mjs";
 import { feedPayload } from "../lib/feedPayload.mjs";
 import { iconUrl } from "../../../worker/src/games.mjs";
 import { loadRobloxGame } from "../lib/roblox.mjs";
+import { loadBerakhirSegera } from "../lib/kalender.mjs";
 import { JANGKAR_POPULER, susunPopuler } from "../lib/populer.mjs";
 
 const { lang, codes, catalog, feed, updates = [], panduan, roblox, semuaRoblox = [], populer = [], nKabar = 0, promo } = Astro.props;
@@ -47,11 +48,8 @@ function fmtPlayers(n) {
 }
 const slugOf = Object.fromEntries(catalog.games.map((g) => [g.id, g.slug]));
 
-// Berakhir segera: event/banner yang masih berjalan, paling cepat selesai dulu.
-const ending = feed.items
-  .filter((it) => it.kind === "event" && Date.parse(it.endsAt ?? "") > nowMs && Date.parse(it.startsAt ?? "") <= nowMs)
-  .sort((a, b) => Date.parse(a.endsAt) - Date.parse(b.endsAt))
-  .slice(0, 10);
+// Berakhir segera: event Roblox dan mobile yang masih berjalan, satu per game (lib/kalender.mjs).
+const ending = await loadBerakhirSegera(lang, feed.items, semuaRoblox);
 
 // Game kamu: daftar kecil semua game (mobile + Roblox teramai) untuk dicocokkan
 // dengan favorit di localStorage oleh skrip — HTML statis tak tahu favoritmu.
@@ -126,18 +124,22 @@ const nMobileMore = Math.max(0, codes.counts.active - 8);
       <section class="hp-ending" aria-labelledby="hp-end">
         <div class="hp-qlb"><h2 id="hp-end">{id ? "Berakhir segera" : "Ending soon"}</h2><a href={route("calendar", lang)}>{id ? "semua event" : "all events"} →</a></div>
         <ul class="hp-list" data-jalan>
-          {ending.map((it) => (
-            <li>
-              <button type="button" class="hp-row" data-feed data-game={it.game} data-kind="event" data-payload={feedPayload(it, lang)}>
-                <span class="hp-ic sm"><img src={iconUrl(it.game)} alt={it.gameName} aria-hidden="true" width="26" height="26" loading="lazy" onerror="this.style.display='none'" /></span>
-                <span class="hp-tx">
-                  <span class="hp-t">{it.title}</span>
-                  <small>{it.gameName} · {it.type === "banner" ? "BANNER" : "EVENT"}</small>
-                </span>
-                <b class="hp-left" data-deadline={it.endsAt} data-ended={tr("ev.ended")}>—</b>
-              </button>
-            </li>
-          ))}
+          {ending.map((e) => {
+            const Kartu = e.href ? "a" : "button";
+            const isi = e.href ? { href: e.href } : { type: "button", "data-feed": true, "data-game": e.id, "data-kind": "event", "data-payload": feedPayload(e.feed, lang) };
+            return (
+              <li>
+                <Kartu class="hp-row" {...isi}>
+                  <span class="hp-ic sm"><img src={e.ikon} alt={e.game} aria-hidden="true" width="26" height="26" loading="lazy" onerror="this.style.display='none'" /></span>
+                  <span class="hp-tx">
+                    <span class="hp-t">{e.judul}</span>
+                    <small>{e.game} · {e.feed?.type === "banner" ? "BANNER" : "EVENT"}</small>
+                  </span>
+                  <b class="hp-left" data-deadline={e.akhir} data-ended={tr("ev.ended")}>—</b>
+                </Kartu>
+              </li>
+            );
+          })}
         </ul>
       </section>
     )}

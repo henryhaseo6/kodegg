@@ -1,7 +1,7 @@
 // Kalender event semua game (src/lib/kalender.mjs) dan urutan game populer (src/lib/populer.mjs).
 import test from "node:test";
 import assert from "node:assert/strict";
-import { eventGame, loadKalender, selangSeling, urutEvent } from "../src/lib/kalender.mjs";
+import { berakhirSegera, eventBerbatas, eventGame, loadKalender, selangSeling, urutEvent } from "../src/lib/kalender.mjs";
 import { daftarPopuler, susunPopuler } from "../src/lib/populer.mjs";
 import { loadCatalog } from "../src/lib/catalog.mjs";
 import { loadRobloxCatalog } from "../src/lib/roblox.mjs";
@@ -72,4 +72,19 @@ test("daftar game populer: game tanpa kode ikut, game tutup tidak, panduan ditau
   assert.deepEqual(d.map((g) => [g.id, g.kode]), [["gi", 2], ["fisch", 0], ["ramai", 3]]);
   assert.equal(d[1].panduan, "/en/roblox/fisch/guide/");
   assert.equal(d[2].panduan, null);
+});
+
+test("berakhir segera: judul yang cuma mengumumkan update dilewati", () => {
+  for (const x of ["Free Fruit Every 2 Hours", "CHRISTMAS WEEK 2", "Free Crates + 2X Stamps", "2X BUX WEEKEND", "Christmas Gift Hunt", "New Year Outfit Contest".replace("New Year ", "")]) assert.ok(eventBerbatas(x), x);
+  for (const x of ["GUILD REWORK!", "XMAS UPDATE!", "Meme Defense Release", "UPD + Space Data Center", "SECRET LAB", "Update + Free Gifts", "RIFT EVENT: New Dragons", "Christmas Event?", "", null]) assert.ok(!eventBerbatas(x), String(x));
+});
+
+test("berakhir segera: selang-seling Roblox dan mobile, satu per game, yang jauh dan game tutup tidak ikut", () => {
+  const feed = [["gi", 28], ["gi", 27], ["zzz", 27.5]].map(([game, h]) => ({ kind: "event", game, gameName: game, title: `\uFFFD ${game}${h}`, startsAt: "2026-12-20T00:00:00Z", endsAt: new Date(Date.parse("2026-12-01T00:00:00Z") + (h - 1) * 86400e3).toISOString() }));
+  const g = (id, players, x = {}) => ({ id, slug: id, name: id, icon: `/${id}.png`, players, indexable: true, ...x });
+  const jalan = Object.fromEntries(["ramai", "sepi", "tutup", "jauh"].map((id) => [id, [ev(id, "2026-12-20T00:00:00Z", id === "jauh" ? "2027-01-20T00:00:00Z" : "2026-12-28T00:00:00Z", "2X Weekend")]]));
+  const r = berakhirSegera({ feed, jalan, roblox: [g("sepi", 1), g("ramai", 9), g("tutup", 99, { hilang: true }), g("jauh", 50)] }, "en", NOW);
+  assert.deepEqual(r.map((e) => e.id), ["ramai", "gi", "sepi", "zzz"]);
+  assert.equal(r[1].judul, "gi27");
+  assert.equal(r[0].href, "/en/roblox/ramai/");
 });
