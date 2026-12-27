@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T06:52:37.648Z",
+ "updatedAt": "2026-12-27T07:06:45.805Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -32,7 +32,7 @@
   "1583710403215630387": "1586611918850887784",
   "1583839939781599292": "1586636845876256868",
   "1584088213268594859": "1586386811641528366",
-  "1584114733475438642": "1586619685766439073",
+  "1584114733475438642": "1586638008801689772",
   "1584467313623699549": "1586294402022641778",
   "1584487925129805874": "1586596512367120387",
   "1584636479571886150": "1586434184677695650",
@@ -42,18 +42,6 @@
   "1586003492919709857": "1586626966075867340"
  },
  "pesan": [
-  {
-   "id": "1584835587570143236",
-   "waktu": "2026-12-22T07:30:48.898000+00:00",
-   "game": "wuwa",
-   "platform": "mobile",
-   "server": "Wuthering Waves Official",
-   "url": "https://discord.com/channels/963760374543450182/996616891802075146/1584786418432221278",
-   "channelAsal": "Wuthering Waves Official #twitter-feed",
-   "kode": [],
-   "kandidat": [],
-   "cuplikan": "Hello Rovers! **Wuthering_Waves** just posted a new Tweet! <a:ChixiaWave:1092659079207473234> <https://twitter.com/Wuthering_Waves/status/2135204991917036019> Let's snap a pic together! https://t.co/mKMNsVg1q5"
-  },
   {
    "id": "1584835626849665067",
    "waktu": "2026-12-22T07:30:58.263000+00:00",
@@ -16284,6 +16272,21 @@
    "cuplikan": "# CHRISTMAS PART 3 @everyone 🎅 Santa's Workshop A brand new stop on the Christmas Train! Step inside to build a wreath, trade in presents and check Santa's list. 🔑 The Conductor's Lost Key The tunnel past Yeti's Cavern is locked and the key is missing! Talk to the conductor the",
    "ai": true,
    "gambarSejak": "2026-12-27T06:52:37.610Z"
+  },
+  {
+   "id": "1586638008801689772",
+   "waktu": "2026-12-27T06:49:55.650Z",
+   "game": "supes",
+   "platform": "roblox",
+   "server": "SUPES",
+   "url": "https://discord.com/channels/1571873730735382548/1574085233471398028/1586637237230108673",
+   "channelAsal": "SUPES #updates",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "- fixed conflicting keybinds across console and pc (cop supe jammer vs respond to crime, raid routing, thermal vision key list getting cut off on tv, and dozens of other overlaps) - fixed console cursor getting stuck on the car radio and home radio track id box so you can actuall",
+   "ai": true
   }
  ]
 }

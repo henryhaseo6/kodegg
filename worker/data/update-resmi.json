@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T07:12:05.471Z",
+ "updatedAt": "2026-12-27T07:12:24.538Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -9645,27 +9645,31 @@
     "url": "https://discord.com/channels/1571873730735382548/1574085233471398028/1586637237230108673",
     "jenis": "update",
     "judul": {
-     "id": "Perbaikan keybind dan anti-griefing mission case",
-     "en": "Keybind fixes and mission case anti-griefing"
+     "id": "Patch keybind, anti-griefing mission case, dan Homelander",
+     "en": "Keybind, mission case anti-griefing and Homelander patch"
     },
     "isi": {
-     "id": "Mission case kini punya anti-griefing, dan Homelander bisa dijatuhkan dengan 45 damage dalam 0.5s. Keybind yang bentrok di console dan pc diperbaiki.",
-     "en": "Mission cases now have anti-griefing, and Homelander can be shot down with 45 damage within 0.5s. Conflicting keybinds on console and pc were fixed."
+     "id": "Keybind yang bentrok di console dan pc diperbaiki, mission case kini punya anti-griefing, dan Homelander lebih mudah ditembak jatuh. EMP sekarang mematikan cyberware implants sementara.",
+     "en": "Conflicting keybinds on console and pc were fixed, mission cases now have anti-griefing, and Homelander is easier to shoot down. EMPs now temporarily disable cyberware implants."
     },
     "rincian": {
      "id": [
-      "Keybind: bentrokan di console dan pc diperbaiki, termasuk cop supe jammer dengan respond to crime, raid routing, dan daftar tombol thermal vision yang terpotong di tv",
-      "Console: kursor tidak lagi macet di car radio dan kotak track id home radio, jadi music id bisa dimainkan lagi dengan controller",
-      "Mission case: kalau diulur atau dibawa terbang, muncul drop timer dan crewmate bisa mengambilnya. Mengambil mission loot menyalakan pvp, dan loot tidak bisa diambil saat spawn protection",
-      "Homelander: bisa dijatuhkan dengan 45 damage dalam 0.5s, tidak perlu satu tembakan 45+. Rifle seperti ak bisa menjatuhkannya lewat body shot",
-      "Grab: fast-flight grab Patriot kini mengenai semua pemain yang pvp-nya menyala"
+      "Keybind: bentrokan di console dan pc diperbaiki, termasuk cop supe jammer vs respond to crime, raid routing, dan daftar tombol thermal vision yang terpotong di tv",
+      "Mission case: menahan atau terbang membawanya memicu drop timer dan crewmate bisa mengambilnya. Mengambil mission loot menyalakan pvp, dan loot tidak bisa diambil saat spawn protection",
+      "Homelander: bisa ditembak jatuh dengan 45 damage dalam 0.5s, tidak harus satu tembakan 45+. Rifle seperti ak bisa menjatuhkannya lewat body shot",
+      "Patriot: grab fast-flight kini berlaku untuk semua pemain yang pvp-nya menyala",
+      "Cyberware: EMP mematikan implant sementara",
+      "Stash dan horn: gold bars, chains, dan courier case bisa diambil lagi dari stash. Musical car horn punya cooldown 5s",
+      "Perbaikan: console cursor macet di car radio dan home radio track id box, serum v / v-1 yang dibeli otomatis tertukar cash, item trade pass hilang, rumah diraid saat loading screen, dan banyak bug lain"
      ],
      "en": [
       "Keybinds: conflicts across console and pc were fixed, including cop supe jammer vs respond to crime, raid routing, and the thermal vision key list getting cut off on tv",
-      "Console: the cursor no longer gets stuck on the car radio and home radio track id box, so music ids can be played on controller again",
       "Mission cases: stalling with one or flying off with it triggers a drop timer and lets crewmates take it. Picking up mission loot turns pvp on, and loot cannot be grabbed with spawn protection",
-      "Homelander: can be shot out of the sky by dealing 45 damage within 0.5s instead of a single 45+ shot. Rifles like the ak can knock him down on body shots",
-      "Grab: the Patriot's fast-flight grab now works on any player with pvp on"
+      "Homelander: can be shot out of the sky by dealing 45 damage within 0.5s instead of needing a single 45+ shot. Rifles like the ak can knock him down on body shots",
+      "Patriot: the fast-flight grab now works on any player with pvp on",
+      "Cyberware: emps temporarily disable implants",
+      "Stash and horns: gold bars, chains and the courier case can be taken back out of the stash. Musical car horns have a 5s cooldown",
+      "Fixes: console cursor stuck on the car radio and home radio track id box, bought serum v / v-1 getting auto-swapped for cash, missing traded pass items, homes raided on the loading screen, and many other bugs"
      ]
     }
    },
