@@ -1087,6 +1087,25 @@ test("Skibidi Tower Defense: 14 kode resmi tercatat, superbased dan CHRISTMAS202
   for (const t of c.tabel) t.data.en.forEach((r, i) => r.forEach((x, k) => assert.equal(n(t.data.id[i][k]), n(x), x)));
 });
 
+test("Meme Defense: kode di riwayat update sama dengan kode resminya, tiap gambar ada, dan angkanya sama di dua bahasa", async () => {
+  const { existsSync, readdirSync } = await import("node:fs");
+  const { pesanManual } = await import("../../worker/src/pengumuman-manual.mjs");
+  const id = "meme-defense", c = catatanGame(id), resmi = new Set(pesanManual().filter((p) => p.game === id).flatMap((p) => p.kode.map((k) => k.code)));
+  assert.deepEqual(c.update.flatMap((u) => u.kode).sort(), [...resmi].sort());
+  for (const e of c.ejaan) assert.ok(resmi.has(e.kode), e.kode);
+  const dipakai = new Set([...c.angka.flatMap((a) => a.baris.flatMap((b) => b.foto ?? [])), ...c.update.map((u) => u.gambar).filter(Boolean)].map((f) => f.src));
+  for (const s of dipakai) assert.ok(existsSync(new URL(`../public${s}`, import.meta.url)), s);
+  assert.deepEqual(readdirSync(new URL("../public/assets/catatan/meme-defense/", import.meta.url)).filter((f) => !dipakai.has(`/assets/catatan/meme-defense/${f}`)), [], "gambar yatim");
+  const n = (s) => (s.match(/\d[\d.,]*\d|\d/g) ?? []).map((x) => x.replace(/[.,]/g, "")).sort().join(" ");
+  for (const a of c.angka) for (const b of a.baris) {
+    assert.equal(n(b.id), n(b.en), b.nama.en ?? b.nama);
+    for (const d of [b.butir, b.langkah].filter(Boolean)) d.id.forEach((x, i) => assert.equal(n(x), n(d.en[i]), x));
+    for (const f of b.foto ?? []) assert.equal(n(f.id), n(f.en), f.src);
+  }
+  for (const u of c.update) { assert.equal(n(u.id[1]), n(u.en[1]), u.id[0]); u.rincian?.id.forEach((r, i) => assert.equal(n(r), n(u.rincian.en[i]), r)); }
+  for (const x of c.tabel) x.data.en.forEach((r, i) => r.forEach((s, k) => assert.equal(n(x.data.id[i][k]), n(s), s)));
+});
+
 test("Practical Basketball: 4 kode Desember aktif, 500KMEMBERS mungkin habis, sisanya mati, dan angkanya sama di dua bahasa", async () => {
   const { existsSync } = await import("node:fs");
   const { pesanManual } = await import("../../worker/src/pengumuman-manual.mjs");
