@@ -145,12 +145,12 @@ const artiDeskripsi = (id ? "Deskripsi resmi: ditulis developer di deskripsi res
   </div>)}
 
   <div class="kr-code">
-    {isClaim ? <span class="kr-claim-lb">{id ? "giveaway" : "giveaway"}</span> : <code>{card.code}</code>}
+    {isClaim ? <span class="kr-claim-lb">{id ? "giveaway" : "giveaway"}</span> : <code class="kr-jl"><span>{card.code}</span></code>}
     {
       card.altCode && (
         <>
           <code
-            class="kr-alt"
+            class="kr-alt kr-jl"
             title={
               card.altDariSumber
                 ? id
@@ -161,7 +161,7 @@ const artiDeskripsi = (id ? "Deskripsi resmi: ditulis developer di deskripsi res
                   : "Sources spell it differently — if the top one fails, try this."
             }
           >
-            {card.altCode}
+            <span>{card.altCode}</span>
           </code>
           <button class="kr-copy kr-copy-alt" data-copy={card.altCode} data-label={tr("card.copy")} data-done={tr("card.copied")} type="button">
             {id ? "salin ejaan lain" : "copy alt spelling"}
@@ -172,7 +172,7 @@ const artiDeskripsi = (id ? "Deskripsi resmi: ditulis developer di deskripsi res
   </div>
 
   <div class="kr-rew">
-    {berikon ? <span class="kr-item">{berikon.map((x) => (x.pemisah ? <i>{x.teks}</i> : <span>{x.ikon && <img src={x.ikon} width="22" height="22" loading="lazy" decoding="async" alt="" />}{x.teks}</span>))}</span> : card.reward ? <span>{card.reward}</span> : <span class="kr-none">{tr("card.noReward")}</span>}
+    {berikon ? <span class="kr-jl"><span class="kr-item">{berikon.map((x) => (x.pemisah ? <i>{x.teks}</i> : <span>{x.ikon && <img src={x.ikon} width="22" height="22" loading="lazy" decoding="async" alt="" />}{x.teks}</span>))}</span></span> : card.reward ? <span class="kr-jl"><span>{card.reward}</span></span> : <span class="kr-none kr-jl"><span>{tr("card.noReward")}</span></span>}
     {
       card.regions?.length > 0 && (
         <span class="kr-region" title={id ? "Akun di server lain akan mendapat error saat menukar kode ini." : "Accounts on other servers will get an error with this code."}>
@@ -212,7 +212,7 @@ const artiDeskripsi = (id ? "Deskripsi resmi: ditulis developer di deskripsi res
     }
     {
       !logoSumber && (card.dariDeskripsi || card.dariDiscord || allSources.length > 0) && (
-        <span class="kr-src">
+        <span class="kr-src kr-jl"><span>
           {"via "}
           {card.dariDiscord && (
             <Fragment>
@@ -246,7 +246,7 @@ const artiDeskripsi = (id ? "Deskripsi resmi: ditulis developer di deskripsi res
               )}
             </Fragment>
           ))}
-        </span>
+        </span></span>
       )
     }
   </div>
@@ -455,10 +455,54 @@ const artiDeskripsi = (id ? "Deskripsi resmi: ditulis developer di deskripsi res
     font-weight: 700;
     color: var(--acc);
     letter-spacing: 0.03em;
+  }
+  /* Kode, hadiah, dan sumber masing-masing satu baris (permintaan pemilik situs, 27 Des 2026). Yang lebih panjang dari
+     kolomnya bergeser sampai ujung lalu kembali, jadi tetap terbaca utuh (kode Roblox peka huruf, ada yang 60 huruf);
+     yang muat diam. Berhenti saat barisnya disorot atau difokus. Skrip di bawah cuma mengukur dan menyalakannya. */
+  .kr-jl {
+    display: block;
     max-width: 100%;
-    /* Kode panjang (s.d. 60 huruf, Evade "TrollgeTung…") turun baris, bukan
-       dipotong "…": kode Roblox peka huruf, harus terbaca utuh. */
-    overflow-wrap: anywhere;
+    overflow: hidden;
+    white-space: nowrap;
+  }
+  .kr-jl > span {
+    display: inline-block;
+    white-space: nowrap;
+    vertical-align: top;
+  }
+  .kr-jl.kr-lebih {
+    mask-image: linear-gradient(to right, transparent, #000 var(--kr-kiri), #000 calc(100% - var(--kr-kanan)), transparent);
+  }
+  .kr-jl.kr-lebih.kr-gerak {
+    animation: kr-tepi var(--kr-lama) linear infinite alternate;
+  }
+  .kr-jl.kr-lebih.kr-gerak > span {
+    animation: kr-geser var(--kr-lama) linear infinite alternate;
+  }
+  .kr:hover .kr-jl,
+  .kr:focus-within .kr-jl,
+  .kr:hover .kr-jl > span,
+  .kr:focus-within .kr-jl > span {
+    animation-play-state: paused;
+  }
+  /* Tepi memudar hanya di sisi yang teksnya masih berlanjut: tanpa itu potongan kode di ujung terlihat seperti kode utuh. */
+  @property --kr-kiri { syntax: "<length>"; inherits: false; initial-value: 0px; }
+  @property --kr-kanan { syntax: "<length>"; inherits: false; initial-value: 18px; }
+  @keyframes kr-tepi {
+    0%, 14% { --kr-kiri: 0px; --kr-kanan: 18px; }
+    20%, 80% { --kr-kiri: 18px; --kr-kanan: 18px; }
+    86%, 100% { --kr-kiri: 18px; --kr-kanan: 0px; }
+  }
+  @keyframes kr-geser {
+    0%, 14% { transform: none; }
+    86%, 100% { transform: translateX(var(--kr-geser)); }
+  }
+  /* "Kurangi gerakan" atau tanpa JavaScript: turun baris seperti dulu. */
+  @media (prefers-reduced-motion: reduce), (scripting: none) {
+    .kr-jl, .kr-jl > span { white-space: normal; overflow-wrap: anywhere; }
+    .kr-jl > .kr-item { flex-wrap: wrap; }
+    .kr-jl.kr-lebih { mask-image: none; }
+    .kr-jl.kr-lebih.kr-gerak, .kr-jl.kr-lebih.kr-gerak > span { animation: none; }
   }
   .kr.kr-rbx .kr-code code:not(.kr-alt) {
     color: var(--rbx);
@@ -481,14 +525,8 @@ const artiDeskripsi = (id ? "Deskripsi resmi: ditulis developer di deskripsi res
     color: var(--txt);
     line-height: 1.4;
   }
-  .kr-rew > span:first-child {
-    display: -webkit-box;
-    -webkit-line-clamp: 2;
-    -webkit-box-orient: vertical;
-    overflow: hidden;
-  }
-  /* Hadiah berikon: tiap item utuh di satu baris, pemisahnya tetap ada untuk pembaca layar & salin teks. */
-  .kr-rew > .kr-item:first-child { display: flex; flex-wrap: wrap; gap: 4px 12px; overflow: visible; }
+  /* Hadiah berikon: pemisahnya tetap ada untuk pembaca layar & salin teks. */
+  .kr-jl > .kr-item { display: inline-flex; gap: 4px 12px; }
   .kr-item > span { display: inline-flex; align-items: center; gap: 5px; }
   .kr-item img { flex: none; width: 22px; height: 22px; object-fit: contain; }
   .kr-item > i { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: pre; }
@@ -852,3 +890,32 @@ const artiDeskripsi = (id ? "Deskripsi resmi: ditulis developer di deskripsi res
     }
   }
 </style>
+
+<script>
+  // Baris yang lebih panjang dari kolomnya (.kr-jl) diukur saat terlihat, lalu digeser CSS (kr-geser). Yang di luar layar diam.
+  const LAJU = 34; // piksel per detik
+  const semua = document.querySelectorAll<HTMLElement>(".kr-jl");
+  if (semua.length && "IntersectionObserver" in window) {
+    const ukur = (daftar: HTMLElement[]) => {
+      // Semua dibaca dulu baru ditulis, supaya tata letak dihitung sekali saja.
+      const lebih = daftar.map((el) => (el.firstElementChild as HTMLElement).offsetWidth - el.clientWidth);
+      daftar.forEach((el, i) => {
+        const perlu = lebih[i] > 1;
+        el.classList.toggle("kr-lebih", perlu);
+        if (!perlu) return;
+        el.style.setProperty("--kr-geser", `${-lebih[i]}px`);
+        el.style.setProperty("--kr-lama", `${Math.max(4, lebih[i] / LAJU / 0.72).toFixed(1)}s`);
+      });
+    };
+    const lebar = new ResizeObserver((e) => ukur(e.map((x) => x.target as HTMLElement)));
+    const lihat = new IntersectionObserver((e) => {
+      for (const x of e) {
+        x.target.classList.toggle("kr-gerak", x.isIntersecting);
+        if (x.isIntersecting) lebar.observe(x.target);
+        else lebar.unobserve(x.target);
+      }
+    }, { rootMargin: "80px" });
+    for (const el of semua) lihat.observe(el);
+    document.fonts?.ready.then(() => ukur([...document.querySelectorAll<HTMLElement>(".kr-jl.kr-gerak")]));
+  }
+</script>
