@@ -6670,3 +6670,19 @@ Versi 2026-12-27 04:02 UTC · berubah +1/−0 baris
 Kode: tidak ada
 Catatan AI: Deskripsi berisi changelog dan panduan memancing tanpa kode redeem yang bisa diketik; 'Remember to join the group' dan 'Roblox Plus' bukan kode.
 
+## 2026-12-27 08:18 UTC — API (claude-haiku-5-5)
+Dibaca 2 deskripsi · 3 kode · 0 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+### Exoria · 53 pemain · [deskripsi](https://www.roblox.com/games/118854798381382/)
+Versi 2026-12-27 08:02 UTC · berubah +2/−2 baris
+  + `🎁 Codes: WINTEREVENT   · GUILDUPDATE  · UPDATE11`
+  + `👍 Next code at 6,200 likes!`
+  − `🎁 Codes: WINTEREVENT     · GUILDUPDATE · 5.6KLIKES · UPDATE11`
+  − `👍 Next code at 5,700 likes!`
+Kode:
+- **WINTEREVENT** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **GUILDUPDATE** — ada di ARSIP (expired) di sumber → tidak tampil
+- **UPDATE11** — ada di ARSIP (expired) di sumber → tidak tampil
+
+**Tanpa kode & tanpa catatan (1):** The Mimic (berubah +1/−2 baris)
+

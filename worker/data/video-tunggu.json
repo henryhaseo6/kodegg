@@ -169,6 +169,68 @@
     }
    ]
   },
+  "roblox:meme-defense": {
+   "nama": "Meme Defense",
+   "slug": "meme-defense",
+   "pemain": 19757,
+   "jenis": "baru",
+   "sejak": "2026-12-27T07:12:40.806Z",
+   "kode": [
+    {
+     "code": "100KFAVOURITES",
+     "reward": "15 trait shards (level req 15)",
+     "endsAt": "2026-12-28T20:18:51Z",
+     "baru": true,
+     "resmi": true,
+     "s": "69f5d9ee94",
+     "putusan": "ok"
+    },
+    {
+     "code": "10KLIKES",
+     "reward": "1k gems (level req 15)",
+     "endsAt": "2026-12-28T20:18:51Z",
+     "baru": true,
+     "resmi": true,
+     "s": "957e180190",
+     "putusan": "ok"
+    },
+    {
+     "code": "3MVISITS",
+     "reward": "750 gems, 10 trait shards",
+     "endsAt": "2026-12-28T20:18:51Z",
+     "baru": true,
+     "resmi": true,
+     "s": "b83f33d6f6",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "code": "100KFAVOURITES",
+     "reward": "15 trait shards (level req 15)",
+     "sejak": "2026-12-26T20:18:51.000Z",
+     "endsAt": "2026-12-28T20:18:51Z",
+     "resmi": true,
+     "date": "2026-12-26T20:18:51.000Z"
+    },
+    {
+     "code": "10KLIKES",
+     "reward": "1k gems (level req 15)",
+     "sejak": "2026-12-26T20:18:51.000Z",
+     "endsAt": "2026-12-28T20:18:51Z",
+     "resmi": true,
+     "date": "2026-12-26T20:18:51.000Z"
+    },
+    {
+     "code": "3MVISITS",
+     "reward": "750 gems, 10 trait shards",
+     "sejak": "2026-12-26T20:18:51.000Z",
+     "endsAt": "2026-12-28T20:18:51Z",
+     "resmi": true,
+     "date": "2026-12-26T20:18:51.000Z"
+    }
+   ]
+  },
   "roblox:slap-volleyball": {
    "nama": "Slap Volleyball",
    "slug": "slap-volleyball",
@@ -339,6 +401,112 @@
      "endsAt": "2026-12-27T19:00:00.000Z",
      "resmi": true,
      "date": "2026-12-26T19:01:57.911Z"
+    }
+   ]
+  },
+  "roblox:hunty-zombies": {
+   "nama": "Hunty Zombies",
+   "slug": "hunty-zombies",
+   "pemain": 2137,
+   "jenis": "baru",
+   "sejak": "2026-12-27T07:12:40.806Z",
+   "kode": [
+    {
+     "code": "ChristmasSwordRework",
+     "reward": null,
+     "baru": true,
+     "s": "b720eef508",
+     "putusan": "ok"
+    },
+    {
+     "code": "KCEvo",
+     "reward": null,
+     "baru": true,
+     "s": "d3bb4afff3",
+     "putusan": "ok"
+    },
+    {
+     "code": "GambitXPERSONA",
+     "reward": null,
+     "baru": true,
+     "s": "ed80154c28",
+     "putusan": "ok"
+    },
+    {
+     "code": "HappyChristmasHuntyZombies!",
+     "reward": "200 Spins, 200 Traits",
+     "baru": true,
+     "s": "3de5229af9",
+     "putusan": "ok"
+    },
+    {
+     "code": "WinterStar!",
+     "reward": "30 Weapon Spins, 20 Lucky Perk Spins, 20 Traits",
+     "s": "0062e82ddf",
+     "putusan": "ok"
+    },
+    {
+     "code": "NewCampaign!",
+     "reward": "30 Weapon Spins, 20 Lucky Perk Spins, 20 Traits",
+     "s": "bb9b086a72",
+     "putusan": "ok"
+    },
+    {
+     "code": "NewEndless!",
+     "reward": "30 Weapon Spins, 20 Lucky Perk Spins, 20 Traits",
+     "s": "e61f806911",
+     "putusan": "ok"
+    },
+    {
+     "code": "HotFix71.1!",
+     "reward": "30 LWS, 20 LPS and 100 Traits",
+     "s": "dddc4956d8",
+     "putusan": "ok"
+    },
+    {
+     "code": "Frostess!",
+     "reward": "30 Weapon Spins, 20 Lucky Perk Spins, 20 Traits",
+     "s": "dd8621b4f4",
+     "putusan": "ok"
+    },
+    {
+     "code": "FieryQueen!",
+     "reward": "30 Weapon Spins, 20 Lucky Perk Spins, 20 Traits",
+     "s": "249639a43e",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "code": "HappyChristmasHuntyZombies!",
+     "reward": "200 Spins, 200 Traits",
+     "date": "2026-12-25T21:17:18.570Z",
+     "denSejak": "2026-12-24T18:08:20.863Z",
+     "firstSeenAt": "2026-12-25T05:02:01.145Z"
+    },
+    {
+     "code": "ChristmasSwordRework",
+     "reward": "",
+     "denSejak": "2026-12-27T04:57:02.903Z",
+     "firstSeenAt": "2026-12-27T07:07:32.062Z",
+     "lemah": true,
+     "date": "2026-12-27T04:57:02.903Z"
+    },
+    {
+     "code": "KCEvo",
+     "reward": "",
+     "denSejak": "2026-12-27T04:57:02.903Z",
+     "firstSeenAt": "2026-12-27T07:07:32.062Z",
+     "lemah": true,
+     "date": "2026-12-27T04:57:02.903Z"
+    },
+    {
+     "code": "GambitXPERSONA",
+     "reward": "",
+     "denSejak": "2026-12-27T04:57:02.903Z",
+     "firstSeenAt": "2026-12-27T07:07:32.062Z",
+     "lemah": true,
+     "date": "2026-12-27T04:57:02.903Z"
     }
    ]
   },
@@ -1245,110 +1413,159 @@
     }
    ]
   },
-  "roblox:meme-defense": {
-   "nama": "Meme Defense",
-   "slug": "meme-defense",
-   "pemain": 19757,
+  "roblox:gakuran": {
+   "nama": "Gakuran",
+   "slug": "gakuran",
+   "pemain": 5539,
    "jenis": "baru",
-   "sejak": "2026-12-27T07:12:40.806Z",
+   "sejak": "2026-12-27T08:18:17.543Z",
    "kode": [
     {
-     "code": "100KFAVOURITES",
-     "reward": "15 trait shards (level req 15)",
-     "endsAt": "2026-12-28T20:18:51Z",
+     "code": "BLESSEVERYONEUP",
+     "reward": "Get 10 rerolls and 1000 Yen",
      "baru": true,
-     "resmi": true,
-     "s": "69f5d9ee94",
+     "s": "6da248065d",
      "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "Meme Defense #codes (dimasukkan manual)",
-        "waktu": "2026-12-26T20:18:51Z",
-        "url": "https://discord.com/channels/1290114207462854737/1393715304827195513/1586478424896180436",
-        "teks": "`100KFAVOURITES` - 15 trait shards (level req 15)\n`10KLIKES` - 1k gems (level req 15)\n`3MVISITS` - 750 gems, 10 trait shards\n\nAll 3 expire in 2 days!"
-       }
-      ]
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "Get 10 rerolls and 1000 Yen",
+      "resmi": []
      }
     },
     {
-     "code": "10KLIKES",
-     "reward": "1k gems (level req 15)",
-     "endsAt": "2026-12-28T20:18:51Z",
+     "code": "CHRISTMASPT2",
+     "reward": "Get 10 rerolls and 1000 Yen",
      "baru": true,
-     "resmi": true,
-     "s": "957e180190",
+     "s": "3215afaef0",
      "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "Meme Defense #codes (dimasukkan manual)",
-        "waktu": "2026-12-26T20:18:51Z",
-        "url": "https://discord.com/channels/1290114207462854737/1393715304827195513/1586478424896180436",
-        "teks": "`100KFAVOURITES` - 15 trait shards (level req 15)\n`10KLIKES` - 1k gems (level req 15)\n`3MVISITS` - 750 gems, 10 trait shards\n\nAll 3 expire in 2 days!"
-       }
-      ]
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "Get 10 rerolls and 1000 Yen",
+      "resmi": []
      }
     },
     {
-     "code": "3MVISITS",
-     "reward": "750 gems, 10 trait shards",
-     "endsAt": "2026-12-28T20:18:51Z",
-     "baru": true,
-     "resmi": true,
-     "s": "b83f33d6f6",
+     "code": "GAKURANOG",
+     "reward": "Get 10 rerolls and 1000 Yen",
+     "s": "cd3f90efc6",
      "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "Meme Defense #codes (dimasukkan manual)",
-        "waktu": "2026-12-26T20:18:51Z",
-        "url": "https://discord.com/channels/1290114207462854737/1393715304827195513/1586478424896180436",
-        "teks": "`100KFAVOURITES` - 15 trait shards (level req 15)\n`10KLIKES` - 1k gems (level req 15)\n`3MVISITS` - 750 gems, 10 trait shards\n\nAll 3 expire in 2 days!"
-       }
-      ]
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "Get 10 rerolls and 1000 Yen",
+      "resmi": []
+     }
+    },
+    {
+     "code": "FROSTYFISH",
+     "reward": null,
+     "s": "cd46cc58db",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "resmi": []
+     }
+    },
+    {
+     "code": "GINGERBREAD",
+     "reward": null,
+     "s": "557ca984b1",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "resmi": []
+     }
+    },
+    {
+     "code": "HOHOHO",
+     "reward": null,
+     "s": "94de11ec1d",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "resmi": []
+     }
+    },
+    {
+     "code": "XMAS2026",
+     "reward": null,
+     "s": "492bbe701d",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "resmi": []
+     }
+    },
+    {
+     "code": "SUBZERO",
+     "reward": null,
+     "s": "26a1ad961d",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "resmi": []
+     }
+    },
+    {
+     "code": "SSJGOKU",
+     "reward": "Get 10 rerolls and 1000 Yen",
+     "s": "e840c42e60",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "Get 10 rerolls and 1000 Yen",
+      "resmi": []
+     }
+    },
+    {
+     "code": "SNOWFLAKE",
+     "reward": null,
+     "s": "77892bad4c",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "resmi": []
      }
     }
    ],
    "titip": [
     {
-     "code": "100KFAVOURITES",
-     "reward": "15 trait shards (level req 15)",
-     "sejak": "2026-12-26T20:18:51.000Z",
-     "endsAt": "2026-12-28T20:18:51Z",
-     "resmi": true,
-     "date": "2026-12-26T20:18:51.000Z"
+     "code": "BLESSEVERYONEUP",
+     "reward": "Get 10 rerolls and 1000 Yen",
+     "denSejak": "2026-12-27T07:55:35.698Z",
+     "firstSeenAt": "2026-12-27T08:02:10.323Z",
+     "date": "2026-12-27T07:55:35.698Z"
     },
     {
-     "code": "10KLIKES",
-     "reward": "1k gems (level req 15)",
-     "sejak": "2026-12-26T20:18:51.000Z",
-     "endsAt": "2026-12-28T20:18:51Z",
-     "resmi": true,
-     "date": "2026-12-26T20:18:51.000Z"
-    },
-    {
-     "code": "3MVISITS",
-     "reward": "750 gems, 10 trait shards",
-     "sejak": "2026-12-26T20:18:51.000Z",
-     "endsAt": "2026-12-28T20:18:51Z",
-     "resmi": true,
-     "date": "2026-12-26T20:18:51.000Z"
+     "code": "CHRISTMASPT2",
+     "reward": "Get 10 rerolls and 1000 Yen",
+     "denSejak": "2026-12-27T07:55:35.698Z",
+     "firstSeenAt": "2026-12-27T08:02:10.323Z",
+     "date": "2026-12-27T07:55:35.698Z"
     }
    ]
   },
-  "roblox:hunty-zombies": {
-   "nama": "Hunty Zombies",
-   "slug": "hunty-zombies",
-   "pemain": 2137,
+  "roblox:anime-final-quest": {
+   "nama": "Anime Final Quest",
+   "slug": "anime-final-quest",
+   "pemain": 2821,
    "jenis": "baru",
-   "sejak": "2026-12-27T07:12:40.806Z",
+   "sejak": "2026-12-27T08:18:17.543Z",
    "kode": [
     {
-     "code": "ChristmasSwordRework",
+     "code": "HELLOSANTA",
      "reward": null,
      "baru": true,
-     "s": "b720eef508",
+     "s": "279fd1f550",
      "bukti": {
       "sumber": [
        "Roblox Den"
@@ -1357,10 +1574,10 @@
      }
     },
     {
-     "code": "KCEvo",
+     "code": "MERRYCHRISTMASAFQ",
      "reward": null,
      "baru": true,
-     "s": "d3bb4afff3",
+     "s": "31e5edb34e",
      "bukti": {
       "sumber": [
        "Roblox Den"
@@ -1369,110 +1586,75 @@
      }
     },
     {
-     "code": "GambitXPERSONA",
+     "code": "ROAD TO INSTINCT",
      "reward": null,
-     "baru": true,
-     "s": "ed80154c28",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "resmi": []
-     }
-    },
-    {
-     "code": "HappyChristmasHuntyZombies!",
-     "reward": "200 Spins, 200 Traits",
-     "baru": true,
-     "s": "3de5229af9",
+     "s": "49a1c9cab1",
      "putusan": "ok"
     },
     {
-     "code": "WinterStar!",
-     "reward": "30 Weapon Spins, 20 Lucky Perk Spins, 20 Traits",
-     "s": "0062e82ddf",
-     "putusan": "ok"
-    },
-    {
-     "code": "NewCampaign!",
-     "reward": "30 Weapon Spins, 20 Lucky Perk Spins, 20 Traits",
-     "s": "bb9b086a72",
-     "putusan": "ok"
-    },
-    {
-     "code": "NewEndless!",
-     "reward": "30 Weapon Spins, 20 Lucky Perk Spins, 20 Traits",
-     "s": "e61f806911",
-     "putusan": "ok"
-    },
-    {
-     "code": "HotFix71.1!",
-     "reward": "30 LWS, 20 LPS and 100 Traits",
-     "s": "dddc4956d8",
+     "code": "EOS",
+     "reward": null,
+     "s": "5a5508c885",
      "bukti": {
       "sumber": [
        "RoCodes.gg"
       ],
-      "hadiahSumber": "30 LWS, 20 LPS and 100 Traits",
       "resmi": []
      }
     },
     {
-     "code": "Frostess!",
-     "reward": "30 Weapon Spins, 20 Lucky Perk Spins, 20 Traits",
-     "s": "dd8621b4f4",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg"
-      ],
-      "hadiahSumber": "30 Weapon Spins, 20 Lucky Perk Spins, 20 Traits",
-      "resmi": []
-     }
+     "code": "QOLQOLUPDATE",
+     "reward": "30 Runes, 30 Gear Lucky Spin ,25 Weapon Lucky Spin, 40 Raid Tickets, 200K Cash",
+     "s": "9fe20389f3",
+     "putusan": "ok"
     },
     {
-     "code": "FieryQueen!",
-     "reward": "30 Weapon Spins, 20 Lucky Perk Spins, 20 Traits",
-     "s": "249639a43e",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg"
-      ],
-      "hadiahSumber": "30 Weapon Spins, 20 Lucky Perk Spins, 20 Traits",
-      "resmi": []
-     }
+     "code": "GOKU",
+     "reward": "50 Runes, 100K Cash, 50 Weapon Lucky Spins",
+     "s": "168f6139fa",
+     "putusan": "ok"
+    },
+    {
+     "code": "QOLFEATURES",
+     "reward": "20 Raid Tickets, 30 Gear Lucky Spins",
+     "s": "6b1e36fe5c",
+     "putusan": "ok"
+    },
+    {
+     "code": "SORRYFORTHEDELAY",
+     "reward": "100 Runes, 30 Shiny Crystals",
+     "s": "0590968a03",
+     "putusan": "ok"
+    },
+    {
+     "code": "LORD",
+     "reward": "30 Raid Tickets, 30 Gear Lucky Spins",
+     "s": "78cf67610e",
+     "putusan": "ok"
+    },
+    {
+     "code": "HELLOHELLO",
+     "reward": "100 Runes, 100K gold, 50 Lucky Weapon Spins",
+     "s": "bb02f0ba75",
+     "putusan": "ok"
     }
    ],
    "titip": [
     {
-     "code": "HappyChristmasHuntyZombies!",
-     "reward": "200 Spins, 200 Traits",
-     "date": "2026-12-25T21:17:18.570Z",
-     "denSejak": "2026-12-24T18:08:20.863Z",
-     "firstSeenAt": "2026-12-25T05:02:01.145Z"
+     "code": "HELLOSANTA",
+     "reward": "",
+     "denSejak": "2026-12-26T20:31:32.742Z",
+     "firstSeenAt": "2026-12-27T08:02:10.323Z",
+     "lemah": true,
+     "date": "2026-12-26T20:31:32.742Z"
     },
     {
-     "code": "ChristmasSwordRework",
+     "code": "MERRYCHRISTMASAFQ",
      "reward": "",
-     "denSejak": "2026-12-27T04:57:02.903Z",
-     "firstSeenAt": "2026-12-27T07:07:32.062Z",
+     "denSejak": "2026-12-26T20:31:32.742Z",
+     "firstSeenAt": "2026-12-27T08:02:10.323Z",
      "lemah": true,
-     "date": "2026-12-27T04:57:02.903Z"
-    },
-    {
-     "code": "KCEvo",
-     "reward": "",
-     "denSejak": "2026-12-27T04:57:02.903Z",
-     "firstSeenAt": "2026-12-27T07:07:32.062Z",
-     "lemah": true,
-     "date": "2026-12-27T04:57:02.903Z"
-    },
-    {
-     "code": "GambitXPERSONA",
-     "reward": "",
-     "denSejak": "2026-12-27T04:57:02.903Z",
-     "firstSeenAt": "2026-12-27T07:07:32.062Z",
-     "lemah": true,
-     "date": "2026-12-27T04:57:02.903Z"
+     "date": "2026-12-26T20:31:32.742Z"
     }
    ]
   }
