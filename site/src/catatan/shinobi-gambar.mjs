@@ -8,6 +8,8 @@ export const UKURAN = {
   "frostbite": [401, 336],
   "ice-king-outfit": [312, 232],
   "ice-scythe-card": [560, 505],
+  "masks-outfits": [700, 241],
+  "weapon-icons": [625, 374],
   "jutsu-list": [760, 454],
   "modes": [624, 336],
   "obuto-outfit": [302, 295],

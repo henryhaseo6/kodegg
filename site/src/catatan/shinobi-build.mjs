@@ -33,6 +33,7 @@ export const build = {
       },
     },
     {
+      kelas: "builds-weapons",
       nama: t("Contoh stat di level 275", "Example stats at level 275"),
       id: "Dua susunan yang terlihat di layar pemain:",
       en: "Two spreads seen on players' screens:",
@@ -47,6 +48,7 @@ export const build = {
       en: "A level 275 player with 76 Defense and 76 Chakra still has 2,576 HP and 2,922 chakra without any mode. With the Akuma eye, Shikaku Mode and Suzanu on, that becomes 3,741 HP and 6,220 chakra. Filling up Defense only adds a few hundred HP according to players.",
     },
     {
+      kelas: "builds-weapons",
       nama: t("Gear yang paling sering dipakai", "The gear most players use"),
       id: "Untuk build jurus:",
       en: "For a jutsu build:",
@@ -62,6 +64,7 @@ export const build = {
       foto: [g("shark-sword", "Kartu Shark Sword dari pemain dengan 2 poin Weapon. Pedang ini juga mencuri 4 chakra tiap pukulan", "The Shark Sword card from a player with 2 Weapon points. This sword also steals 4 chakra per hit")],
     },
     {
+      kelas: "builds-weapons",
       nama: t("Elemen yang layak diambil", "The elements worth taking"),
       id: "Pemain menyarankan Lightning dulu, lalu Fire. Yang paling dicari jurus terakhirnya: Kyrin (70 chakra, cooldown 24 detik) dan Fireflys (70 chakra, cooldown 18 detik).",
       en: "Players suggest Lightning first, then Fire. The last jutsu of each is the one they want: Kyrin (70 chakra, 24-second cooldown) and Fireflys (70 chakra, 18-second cooldown).",

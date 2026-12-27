@@ -7,13 +7,14 @@
 // terakhirnya: latihan Suzanu (hotfix 19 Des menulis 5 kemenangan berjeda 20 menit, patch 20 Des menggantinya jadi 3
 // latihan tanpa jeda), jalur Kuromu/Shikaku/Suzanu (skill tree, pindah ke Mastery 22 Des), Phase Shift (tak lagi memantulkan serangan boss), dan drop Kuromu Mode (1% jadi 1,45%).
 // Sengaja TIDAK ditulis: harga Robux, bundle, dan urusan staff. Tak ada yang diuji di dalam game.
-// Halaman per topik (27 Des 2026) ada di shinobi-akuma.mjs, shinobi-kuromu.mjs, dan shinobi-natal.mjs, stat dan gear di shinobi-build.mjs:
+// Halaman per topik (27 Des 2026) ada di shinobi-akuma.mjs, shinobi-kuromu.mjs, shinobi-natal.mjs, dan shinobi-senjata.mjs, stat dan gear di shinobi-build.mjs:
 // tambahannya dari #questions Discord resminya, 25 sampai 27 Des 2026.
 import { t } from "./shinobi-gambar.mjs";
 import { akuma } from "./shinobi-akuma.mjs";
 import { build } from "./shinobi-build.mjs";
 import { kuromu } from "./shinobi-kuromu.mjs";
 import { natal } from "./shinobi-natal.mjs";
+import { senjata } from "./shinobi-senjata.mjs";
 
 const halaman = (slug, nama, bagian, kelas) => ({
   ...bagian, soal: "kelas",
@@ -33,7 +34,7 @@ export default {
       "Best stats and gear, Bloodline rarities, Spin pity, every boss drop, how to unlock Suzanu, and the Kuromu Raid.",
     ),
   },
-  diperbarui: "2026-12-27T13:09:00Z",
+  diperbarui: "2026-12-27T13:30:00Z",
   ringkas: t(
     "Shinobi Origins adalah action RPG bertema ninja di Roblox dari Anime Core Studio. Kamu memutar Spins untuk mendapat elemen dan Bloodline, lalu naik level lewat misi, boss, dan raid. Gamenya dibuka ulang 13 Desember 2026, lalu disusul Update 1 enam hari kemudian dan Christmas Update pada 25 Desember. Kodenya kebanyakan memberi Spins dan 2x Luck.",
     "Shinobi Origins is a ninja action RPG on Roblox by Anime Core Studio. You use Spins to get elements and a Bloodline, then level up through missions, bosses and raids. The game reopened on 13 December 2026, Update 1 followed six days later, and the Christmas Update on 24 December. Most codes give Spins and 2x Luck.",
@@ -61,10 +62,18 @@ export default {
   kelas: {
     topik: true,
     judul: t("Panduan per topik", "Guides by topic"),
-    ket: t("Halaman bergambar yang lebih rinci: memilih mata Akuma dan membuka Suzanu, Kuromu dan Shikaku Raid, serta boss Natal dan 6 segel Ice Scythe.", "Illustrated pages with more detail: choosing an Akuma eye and unlocking Suzanu, the Kuromu and Shikaku raids, and the Christmas bosses with the 6 seals of the Ice Scythe."),
+    ket: t("Halaman bergambar yang lebih rinci: build dan semua senjata, memilih mata Akuma dan membuka Suzanu, Kuromu dan Shikaku Raid, serta boss Natal dan 6 segel Ice Scythe.", "Illustrated pages with more detail: builds and every weapon, choosing an Akuma eye and unlocking Suzanu, the Kuromu and Shikaku raids, and the Christmas bosses with the 6 seals of the Ice Scythe."),
   },
   angka: [
     build,
+    halaman("builds-weapons", "Builds & Weapons", senjata, {
+      judul: t("Panduan Build & Senjata Shinobi Origins", "Shinobi Origins Builds & Weapons Guide"),
+      topik: t("Senjata & Outfit Terbaik", "Best Weapon & Outfit"),
+      kartu: t("Build boss, senjata, dan PvP, plus semua gear", "Boss, weapon and PvP builds, plus all gear"),
+      ringkas: t("Build jurus untuk boss, build senjata dan PvP, cara mendapat semua senjata, dan outfit serta aksesori terbaik.", "The jutsu build for bosses, weapon and PvP builds, how to get every weapon, and the best outfits and accessories."),
+      utama: { id: "Ice Scythe dengan keenam segelnya pecah", en: "The Ice Scythe with all six seals broken" },
+      fakta: [[t("Batas tiap stat", "Stat cap"), t("225", "225")], [t("Upgrade senjata", "Weapon upgrades"), t("+8", "+8")], [t("Loadouts gratis", "Free loadouts"), t("3", "3")]],
+    }),
     halaman("akuma-suzanu", "Akuma & Suzanu", akuma, {
       judul: t("Panduan Akuma & Suzanu Shinobi Origins", "Shinobi Origins Akuma & Suzanu Guide"),
       topik: t("Mata Terbaik & Kamui", "Best Eye & Kamui"),
@@ -117,7 +126,7 @@ export default {
       judul: t("Lima elemen dan jurusnya", "The five elements and their jutsus"),
       ket: t("Tiap elemen punya 3 jutsu, dan sejak Update 1 damage-nya mengikuti rarity. Angkanya dari patch 15 dan 19 Desember 2026.", "Each element has 3 jutsus, and since Update 1 its damage scales with rarity. Numbers come from the 15 and 19 December 2026 patches."),
       baris: [
-        { nama: "Lightning (Legendary)", id: "Serangannya punya 25% peluang memperlambat musuh. Cooldown Kyrin 24 detik.", en: "Its attacks have a 25% chance to slow enemies. Kyrin has a 24-second cooldown." },
+        { kelas: "builds-weapons", nama: "Lightning (Legendary)", id: "Serangannya punya 25% peluang memperlambat musuh. Cooldown Kyrin 24 detik.", en: "Its attacks have a 25% chance to slow enemies. Kyrin has a 24-second cooldown." },
         { nama: "Wind (Rare)", id: "Wind Blade mendorong musuh lebih jauh.", en: "Wind Blade pushes enemies farther." },
         { nama: "Fire (Uncommon)", id: "Fire Breath punya cooldown 17 detik, dan bola yang di-charge maksimal 3,5x ukurannya.", en: "Fire Breath has a 17-second cooldown, and its charged ball grows to 3.5x at most." },
         { nama: "Water (Common)", id: "Water Pump menjangkau 88 studs.", en: "Water Pump reaches 88 studs." },
@@ -242,14 +251,14 @@ export default {
       judul: t("Senjata Mythic, senjata Natal, dan Forge", "Mythic weapons, Christmas weapons and the Forge"),
       ket: t("Dari log rilis, Update 1, Christmas Update, dan Christmas Patch. Di PC, skill senjata dipakai dengan klik kanan + E.", "From the release log, Update 1, the Christmas Update and the Christmas Patch. On PC, weapon skills are on right click + E."),
       baris: [
-        { nama: "Gonpai", id: "War fan Mythic dari Obuto. Combo M1 5 pukulan yang ditutup hembusan angin, ditambah skill Great Tornado.", en: "A Mythic war fan from Obuto. A 5-hit M1 combo that ends in a gust of wind, plus the Great Tornado skill." },
-        { nama: "Kaijin", id: "Kunai Mythic dari Minado. Pukulan ke-5 disertai dash, dan Flash Mark membuatmu teleport ke kunai yang dilempar.", en: "A Mythic kunai from Minado. The 5th hit comes with a dash, and Flash Mark teleports you to the thrown kunai." },
+        { kelas: "builds-weapons", nama: "Gonpai", id: "War fan Mythic dari Obuto. Combo M1 5 pukulan yang ditutup hembusan angin, ditambah skill Great Tornado.", en: "A Mythic war fan from Obuto. A 5-hit M1 combo that ends in a gust of wind, plus the Great Tornado skill." },
+        { kelas: "builds-weapons", nama: "Kaijin", id: "Kunai Mythic dari Minado. Pukulan ke-5 disertai dash, dan Flash Mark membuatmu teleport ke kunai yang dilempar.", en: "A Mythic kunai from Minado. The 5th hit comes with a dash, and Flash Mark teleports you to the thrown kunai." },
         { nama: t("Penembus guard", "Guard breakers"), id: "Cleaversword, Shark Sword, dan Blood Scythe lebih cepat mematahkan guard musuh.", en: "Cleaversword, Shark Sword and Blood Scythe break an enemy's guard faster." },
-        { nama: "Blood Scythe", id: "Sejak Christmas Update punya skill Ritual Slash, putaran penuh yang mencuri nyawa.", en: "Since the Christmas Update it has a skill, Ritual Slash, a full spin that steals life." },
+        { kelas: "builds-weapons", nama: "Blood Scythe", id: "Sejak Christmas Update punya skill Ritual Slash, putaran penuh yang mencuri nyawa.", en: "Since the Christmas Update it has a skill, Ritual Slash, a full spin that steals life." },
         { kelas: "christmas-event", nama: "Ice Scythe (Unique Limited)", id: "Patahkan 6 seal-nya untuk membangkitkan kekuatan penuhnya. Peluang drop dari Ice King naik dari 0,1% ke 1%, dan weapon bonus-nya dari +150% ke +200% (di 150 Weapon point).", en: "Break its 6 seals to wake its full power. Its drop chance from the Ice King rose from 0.1% to 1%, and its weapon bonus from +150% to +200% (at 150 Weapon points)." },
-        { nama: "Ice Katana (Limited)", id: "Combo cepat dan Frost Crescent, tebasan yang melesat melintasi medan.", en: "A fast combo and Frost Crescent, a slash that flies across the field." },
-        { nama: "Candy Cane Sword (Limited)", id: "Menjatuhkan kado yang meledak di kepala target.", en: "Drops an exploding present on your target's head." },
-        { nama: "Forge", id: "Naikkan senjata sampai +8 di Blacksmith.", en: "Upgrade a weapon up to +8 at the Blacksmith." },
+        { kelas: "builds-weapons", nama: "Ice Katana (Limited)", id: "Combo cepat dan Frost Crescent, tebasan yang melesat melintasi medan.", en: "A fast combo and Frost Crescent, a slash that flies across the field." },
+        { kelas: "builds-weapons", nama: "Candy Cane Sword (Limited)", id: "Menjatuhkan kado yang meledak di kepala target.", en: "Drops an exploding present on your target's head." },
+        { kelas: "builds-weapons", nama: "Forge", id: "Naikkan senjata sampai +8 di Blacksmith.", en: "Upgrade a weapon up to +8 at the Blacksmith." },
       ],
     },
     {
