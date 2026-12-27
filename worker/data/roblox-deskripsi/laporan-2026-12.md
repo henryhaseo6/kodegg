@@ -6730,3 +6730,20 @@ Dibaca 1 deskripsi · 0 kode · 0 kode baru · 0 ragu · ditolak pagar 0 · dile
 
 **Tanpa kode & tanpa catatan (1):** Would You Rather: MIX Outfit Tower (berubah +1/−1 baris)
 
+## 2026-12-27 11:17 UTC — API (claude-haiku-5-5)
+Dibaca 1 deskripsi · 2 kode · 1 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **CODE15** · Dream Car Collection — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### Dream Car Collection · 676 pemain · [deskripsi](https://www.roblox.com/games/76841016201110/)
+Versi 2026-12-27 11:13 UTC · berubah +2/−2 baris
+  + `🔥NEW CARS ON WEDNESDAY!`
+  + `🎁 Use Code CODE15`
+  − `🚨🎄Christmas Event all day!`
+  − `🎁 CODE "CHRISTMAS" -> Free Gamepass!`
+Kode:
+- BARU · **CODE15** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **LARP** — hadiah: a luck boost — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+Catatan AI: CODE15 diambil dari 'Use Code CODE15' tanpa hadiah yang disebut. [ALPHA] dan [BETA] adalah label status game, bukan kode.
+
