@@ -1,6 +1,112 @@
 [
   {
     "platform": "ROBLOX",
+    "id": "fish-it",
+    "name": "Fish It",
+    "displayName": "[❄️UPD] Fish It! 🐟",
+    "slug": "fish-it",
+    "players": 104746,
+    "redeemNote": {
+      "en": "To redeem codes in Fish It!, you must be at least level 10.",
+      "links": [],
+      "kind": "syarat"
+    },
+    "alias": null,
+    "rank": 104746,
+    "newCodes": [
+      {
+        "code": "NEWYEARS27",
+        "reward": "free 2027 Firework Crown halo (from Dec 31)",
+        "sejak": "2026-12-27T02:13:03.552Z",
+        "resmi": true,
+        "date": "2026-12-27T02:13:03.552Z"
+      }
+    ],
+    "activeCount": 6,
+    "fetchedAt": "2026-12-27T04:02:12.272Z",
+    "kodeResmi": [
+      "NEWYEARS27",
+      "CHRISTMAS26",
+      "BDAYSPINYAY",
+      "2NDBIRTHDAY",
+      "ELEMENTAL26",
+      "MERDEKA"
+    ],
+    "allCodes": [
+      "CHRISTMAS26",
+      "ELEMENTAL26",
+      "MERDEKA",
+      "NEWYEARS27",
+      "BDAYSPINYAY",
+      "2NDBIRTHDAY"
+    ],
+    "displayCodes": [
+      {
+        "code": "NEWYEARS27",
+        "reward": "free 2027 Firework Crown halo (from Dec 31)",
+        "isNew": true
+      },
+      {
+        "code": "CHRISTMAS26",
+        "reward": "Candy Cane Halo",
+        "isNew": false
+      },
+      {
+        "code": "BDAYSPINYAY",
+        "reward": "Birthday Spin",
+        "isNew": false
+      },
+      {
+        "code": "2NDBIRTHDAY",
+        "reward": "Birthday Halo",
+        "isNew": false
+      },
+      {
+        "code": "ELEMENTAL26",
+        "reward": "Emberheart",
+        "isNew": false
+      },
+      {
+        "code": "MERDEKA",
+        "reward": "Kerupuk Lantern",
+        "isNew": false
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "NEWYEARS27",
+        "reward": "free 2027 Firework Crown halo (from Dec 31)",
+        "isNew": true
+      },
+      {
+        "code": "CHRISTMAS26",
+        "reward": "Candy Cane Halo",
+        "isNew": false
+      },
+      {
+        "code": "BDAYSPINYAY",
+        "reward": "Birthday Spin",
+        "isNew": false
+      },
+      {
+        "code": "2NDBIRTHDAY",
+        "reward": "Birthday Halo",
+        "isNew": false
+      },
+      {
+        "code": "ELEMENTAL26",
+        "reward": "Emberheart",
+        "isNew": false
+      },
+      {
+        "code": "MERDEKA",
+        "reward": "Kerupuk Lantern",
+        "isNew": false
+      }
+    ]
+  },
+  {
+    "platform": "ROBLOX",
     "id": "shinobi-origins",
     "name": "Shinobi Origins",
     "displayName": "[CHRISTMAS🎄] Shinobi Origins",
@@ -209,6 +315,51 @@
         "code": "10MVISITS",
         "reward": "2x Drops for 1 Hour",
         "isNew": false
+      }
+    ]
+  },
+  {
+    "platform": "ROBLOX",
+    "id": "kizuna",
+    "name": "Kizuna",
+    "displayName": "[CLASS OF '26!] KIZUNA 絆",
+    "slug": "kizuna",
+    "players": 3091,
+    "redeemNote": null,
+    "alias": null,
+    "rank": 3091,
+    "newCodes": [
+      {
+        "code": "LATECHRISTMAS",
+        "reward": "120 Rerolls",
+        "sejak": "2026-12-26T21:46:36.967Z",
+        "endsAt": "2027-01-02T21:59:59Z",
+        "resmi": true,
+        "date": "2026-12-26T21:46:36.967Z"
+      }
+    ],
+    "activeCount": 1,
+    "fetchedAt": "2026-12-27T04:02:12.272Z",
+    "kodeResmi": [
+      "LATECHRISTMAS"
+    ],
+    "allCodes": [
+      "LATECHRISTMAS"
+    ],
+    "displayCodes": [
+      {
+        "code": "LATECHRISTMAS",
+        "reward": "120 Rerolls",
+        "isNew": true,
+        "endsAt": "2027-01-02T21:59:59Z"
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "LATECHRISTMAS",
+        "reward": "120 Rerolls",
+        "isNew": true,
+        "endsAt": "2027-01-02T21:59:59Z"
       }
     ]
   },
