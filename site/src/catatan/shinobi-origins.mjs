@@ -35,7 +35,7 @@ export default {
       "Best stats and gear, Bloodline rarities, Spin pity, every boss drop, how to unlock Suzanu, and the Kuromu Raid.",
     ),
   },
-  diperbarui: "2026-12-27T13:51:00Z",
+  diperbarui: "2026-12-27T18:23:00Z",
   ringkas: t(
     "Shinobi Origins adalah action RPG bertema ninja di Roblox dari Anime Core Studio. Kamu memutar Spins untuk mendapat elemen dan Bloodline, lalu naik level lewat misi, boss, dan raid. Gamenya dibuka ulang 13 Desember 2026, lalu disusul Update 1 enam hari kemudian dan Christmas Update pada 25 Desember. Kodenya kebanyakan memberi Spins dan 2x Luck.",
     "Shinobi Origins is a ninja action RPG on Roblox by Anime Core Studio. You use Spins to get elements and a Bloodline, then level up through missions, bosses and raids. The game reopened on 13 December 2026, Update 1 followed six days later, and the Christmas Update on 24 December. Most codes give Spins and 2x Luck.",
@@ -43,8 +43,8 @@ export default {
   mendatang: [
     {
       sampai: "2027-01-10T23:00:00Z",
-      id: ["Update besar Tahun Baru, 9 Januari 2027 pukul 04.00 WIB", "Jadwalnya mundur dari 28 Desember. Halaman event resminya sekarang mencantumkan BIG UPDATE sampai 11 Januari pukul 06.00 WIB. Isinya belum diumumkan."],
-      en: ["Big New Year update, 8 January 2027 at 21:00 UTC", "It moved from 28 December. The official event page now lists a BIG UPDATE until 10 January at 23:00 UTC. What it brings has not been announced."],
+      id: ["Update besar Tahun Baru, 9 Januari 2027 pukul 04.00 WIB", "Jadwalnya mundur dari 28 Desember. Developer bilang mereka menundanya supaya update-nya lebih besar dan lebih matang, tanpa menyebut tanggal di pengumuman itu. Tanggal di sini dari halaman event resminya, yang mencantumkan BIG UPDATE sampai 11 Januari pukul 06.00 WIB. Isinya belum diumumkan."],
+      en: ["Big New Year update, 8 January 2027 at 21:00 UTC", "It moved from 28 December. The developer says they postponed it to make the update bigger and more polished, without naming a date in that announcement. The date here comes from the official event page, which lists a BIG UPDATE until 10 January at 23:00 UTC. What it brings has not been announced."],
     },
   ],
   ejaan: [
