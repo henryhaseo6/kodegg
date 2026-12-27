@@ -6,8 +6,8 @@ import { g, t } from "./grimwilds-gambar.mjs";
 export const wizard = {
   judul: t("Build Wizard (mage)", "Wizard build (mage)"),
   ket: t(
-    "Class sihir yang mengumpulkan mana untuk satu ledakan besar. Dari panduan Momo dan sekitar 3.500 pesan di utasnya sampai 26 Desember. Kuat di party, lemah sebelum oath-nya terbuka.",
-    "The magic class that saves up mana for one big burst. From Momo's guide and about 3,500 messages in its thread until 26 December. Strong in a party, weak until its oaths are unlocked.",
+    "Class sihir yang mengumpulkan mana untuk satu ledakan besar. Dari panduan Momo dan sekitar 3.500 pesan di utasnya sampai 27 Desember. Kuat di party, lemah sebelum oath-nya terbuka.",
+    "The magic class that saves up mana for one big burst. From Momo's guide and about 3,500 messages in its thread until 27 December. Strong in a party, weak until its oaths are unlocked.",
   ),
   baris: [
     { nama: t("Cara kerjanya", "How it works"), id: "Overcharge mengubah mana berlebih jadi damage, jadi makin banyak mana waktu kamu menembak, makin besar hasilnya. Skill yang overcharged juga memberi Arcane Charge. Kumpulkan 3, lalu lepaskan semuanya lewat Arcane Annihilation. Selain itu kamu bisa membekukan musuh: 3 stack Chilled membuat musuh biasa Frozen (boss tidak bisa).", en: "Overcharge turns spare mana into damage, so the more mana you have when you cast, the bigger the hit. Overcharged skills also give Arcane Charges. Collect 3, then release them all with Arcane Annihilation. You can also freeze enemies: 3 stacks of Chilled leave a normal enemy Frozen (bosses are immune)." },
@@ -50,6 +50,30 @@ export const wizard = {
         ],
       },
       foto: [g("wizard-blizzard", "Tooltip Blizzard. Pemain melihat pukulan pertamanya memberi 2 Chilled, walau di sini tertulis 1", "Blizzard tooltip. Players see its first strike apply 2 Chilled, although it says 1 here")],
+    },
+    {
+      nama: t("Annihilation di turn 3 atau 4", "Annihilation on turn 3 or 4"),
+      id: "Cara main satu pemain di Dread 30 sampai 45, dengan tree dan boon dari Momo.",
+      en: "How one player runs it at Dread 30 to 45, with Momo's tree and boons.",
+      langkah: {
+        id: [
+          "Arcane Overflow.",
+          "Arcane Bolt atau Arcane Barrier yang overcharged, untuk mengisi Arcane Charge.",
+          "Focus.",
+          "Arcane Annihilation dengan sekitar 110 mana. Dia melaporkan 800 damage lebih dengan 2 sampai 3 charge.",
+        ],
+        en: [
+          "Arcane Overflow.",
+          "An overcharged Arcane Bolt or Arcane Barrier, to build Arcane Charges.",
+          "Focus.",
+          "Arcane Annihilation with about 110 mana. They report over 800 damage with 2 to 3 charges.",
+        ],
+      },
+    },
+    {
+      nama: t("Overcharge memakan semua mana", "Overcharge takes all your mana"),
+      id: "Itu bukan bug. Skill yang overcharged selalu menghabiskan seluruh mana-mu, walau angkanya menunjukkan lebih kecil, kata Momo. Jumlah Arcane Charge terlihat sebagai buff paling kiri, dan sebagai bola cahaya kecil di sekitar karaktermu.",
+      en: "That is not a bug. An overcharged spell always uses all of your mana, even when the number shown is lower, says Momo. Your Arcane Charges show up as the buff furthest to the left, and as small lights circling your character.",
     },
     {
       nama: t("Urutan skill tree", "Skill tree order"),
@@ -125,13 +149,13 @@ export const wizard = {
         id: [
           "Staff: rare apa pun di awal, lalu Heartwood Staff untuk damage. The Warden's Tear (epic, dari bahan boss kembar) lebih cocok untuk support dan solo, kata penulisnya.",
           "Helm dan armor: Highwayman Hat untuk crit, Rimeward Robes untuk ward gratis.",
-          "Anting: Alphafang atau dua Nightshade. Cincin: dua Emerald Ring.",
+          "Anting: Alphafang atau dua Nightshade. Cincin: dua Emerald Ring. Kalau crit chance-mu sudah 35%, Momo lebih memilih Deepvein Ring.",
           "Kalung: Hunter's Tooth. Silvereye juga bagus, dengan sekitar 10% crit chance. Punggung: Packleader's Cloak.",
         ],
         en: [
           "Staff: any rare one early, then the Heartwood Staff for damage. The author calls The Warden's Tear (epic, from the twin bosses' materials) a better fit for support and solo.",
           "Helmet and armour: Highwayman Hat for crit, Rimeward Robes for a free ward.",
-          "Earrings: Alphafang or two Nightshade. Rings: two Emerald Rings.",
+          "Earrings: Alphafang or two Nightshade. Rings: two Emerald Rings. Once you have 35% crit chance, Momo prefers a Deepvein Ring.",
           "Necklace: Hunter's Tooth. Silvereye is good too, with about 10% crit chance. Back: Packleader's Cloak.",
         ],
       },
@@ -151,7 +175,7 @@ export const wizard = {
 /** Berlaku untuk semua class. */
 export const boss = {
   judul: t("Tips tiap boss dari pemain", "Boss tips from players"),
-  ket: t("Dikumpulkan dari obrolan 12 utas build, 19 sampai 26 Desember. Ini pengalaman pemain, bukan catatan developer.", "Collected from the chat in 12 build threads, 19 to 26 December. These are players' experiences, not developer notes."),
+  ket: t("Dikumpulkan dari obrolan 12 utas build, 19 sampai 27 Desember. Ini pengalaman pemain, bukan catatan developer.", "Collected from the chat in 12 build threads, 19 to 27 December. These are players' experiences, not developer notes."),
   baris: [
     {
       nama: "Oriel",
@@ -207,13 +231,46 @@ export const boss = {
     { nama: t("Gua tambang (Ironsnout's Mine)", "The mine cave (Ironsnout's Mine)"), id: "Sejak 21 Desember gua ini punya peta dan boss baru, Ironsnout, menggantikan Rootmaw. Dari sini datang Orehide Girdle, sabuk dengan lifesteal, dan bahan Emerald Ring. Banyak run solo berakhir di sini karena pemain datang terlalu cepat, jadi tunggu sampai setengah gear-mu jadi. Waktu lift mau berangkat, kamu punya 45 detik untuk kembali.", en: "Since 21 December this cave has a new map and a new boss, Ironsnout, in place of Rootmaw. It gives the Orehide Girdle, a belt with lifesteal, and the material for Emerald Rings. Many solo runs end here because players come too early, so wait until half your gear is done. When the lift is about to leave, you have 45 seconds to get back." },
     { nama: "Murkwyrm, Thorn Garden, Hexmaw", id: "Tiga yang paling sering disarankan untuk dilewati kalau kamu tidak butuh drop-nya. Pertarungan Hexmaw sangat lama tanpa serangan area.", en: "The three that players most often tell you to skip unless you need the drop. The Hexmaw fight drags on if you have no area attacks." },
     {
-      nama: "Undercoil",
-      id: "Boss ular di Hollow. Usahakan HP di atas 200 dan bawa antivenom potion.",
-      en: "The snake boss in the Hollow. Try to have more than 200 HP and bring an antivenom potion.",
-      butir: {
-        id: ["Baca petunjuk di kiri bawah layar setiap turn.", "Jangan menyerang matanya, karena damage-nya kembali ke kamu.", "Waktu dia menatapmu, lakukan apa pun selain menyerang.", "Guard untuk serangan ekor.", "Simpan ult atau skill bertahan untuk bagian di dalam perutnya."],
-        en: ["Read the hint at the bottom left of the screen every turn.", "Don't attack its eyes, because the damage comes back to you.", "While it holds its gaze on you, do anything except attack.", "Guard against the tail attack.", "Save your ult or a defensive skill for the part inside its stomach."],
+      nama: "The Rootwarren",
+      id: "Ekspedisi di Hollow yang sering dilewati karena lama. Hadiahnya Foreman's Pickblade, dan mengalahkannya membuka vow Shift Change. Rutenya dari kzuda, 26 Desember:",
+      en: "An expedition in the Hollow that many skip because it takes long. It rewards Foreman's Pickblade, and beating it opens the Shift Change vow. The route is from kzuda, 26 December:",
+      langkah: {
+        id: [
+          "Lari ke lift.",
+          "Sesudah fight di lift, belok kanan untuk knot pertama.",
+          "Keluar lagi, ikuti tangga, lalu belok kiri ke ruang penambang. Lewat tengah sambil menghindari mereka. Ambil kuncinya dulu, baru beliungnya, lalu lari balik lewat tengah.",
+          "Turun lagi ke pohon besar di tengah untuk knot berikutnya.",
+          "Di jalan naik ada dinding yang bisa dihancurkan, dengan satu knot di belakangnya.",
+          "Di ruang katup, putar 4 katup sesuai urutan di papan supaya airnya berhenti naik. Jumlahnya selalu 4, jadi cari lagi kalau kamu cuma melihat 3.",
+        ],
+        en: [
+          "Run to the lift.",
+          "After the lift fight, turn right for the first knot.",
+          "Go back out, follow the stairs, and turn left into the miner room. Go through the middle while avoiding them. Take the key first, then the pick, and run back through the middle.",
+          "Go back down to the big tree in the middle for the next knot.",
+          "On the way up there are walls you can break, with a knot behind them.",
+          "In the valve room, turn the 4 valves in the order on the sign to stop the rising water. There are always 4, so look again if you only see 3.",
+        ],
       },
+    },
+    {
+      nama: "Undercoil",
+      id: "Boss ular di Hollow. Usahakan HP di atas 200 dan bawa antivenom potion. Tiap serangan besarnya diumumkan satu turn sebelumnya, dan Bestiary di dalam game menjelaskan semuanya.",
+      en: "The snake boss in the Hollow. Try to have more than 200 HP and bring an antivenom potion. It announces every big attack one turn ahead, and the Bestiary in the game explains them all.",
+      butir: {
+        id: ["Baca petunjuk di kiri bawah layar setiap turn.", "Venom Bloom: rahangnya terbuka di depan satu hero, lalu menyapu hero itu dan yang di sebelahnya. Damage 5 dan Poison selama 3 turn. Hancurkan taringnya dulu untuk membatalkannya.", "Held Gaze: jangan menyerang sebelum turn dia berikutnya. Kalau menyerang, tatapannya memukul keras dan kamu jadi Vulnerable. Kalau menahan diri, cuma tergores.", "Draw the Coil: turn berikutnya tubuhnya menimpa semua hero. Guard mengurangi damage-nya jadi sepertiga, dan menghancurkan lilitannya membatalkan serangan.", "Quill Rattle: 2 hero ditandai, atau 3 di party berempat. Guard mengurangi damage-nya jadi kurang dari sepertiga dan mencegah Bleed.", "The Throat Swells: turn berikutnya seluruh party ditelan ke tempat Magister Vael.", "Simpan ult atau skill bertahan untuk bagian di dalam perutnya."],
+        en: ["Read the hint at the bottom left of the screen every turn.", "Venom Bloom: it opens its jaws in front of one hero, then drags them through that hero and the neighbours. 5 damage and Poison for 3 turns. Break the fangs first to stop it.", "Held Gaze: don't attack before its next turn. If you do, the gaze lands hard and leaves you Vulnerable. If you hold back, it only grazes you.", "Draw the Coil: next turn the coil falls on every hero. Guard cuts it to a third, and breaking the coil stops it.", "Quill Rattle: 2 heroes are marked, or 3 in a party of four. Guard takes it under a third and prevents the Bleed.", "The Throat Swells: next turn the whole party is swallowed, to where Magister Vael waits.", "Save your ult or a defensive skill for the part inside its stomach."],
+      },
+      foto: [
+        g("undercoil-1", "Bestiary Undercoil, bagian pertama", "The Undercoil's Bestiary page, first part"),
+        g("undercoil-2", "Bestiary Undercoil, bagian kedua", "The Undercoil's Bestiary page, second part"),
+        g("undercoil-3", "Tambahan mulai Dread 10, 20, 30, dan 45", "What Dread 10, 20, 30 and 45 add"),
+      ],
+    },
+    {
+      nama: "The Stormbreak",
+      id: "Kalau satu sigil pecah, petirnya bisa langsung membunuh hero dengan HP sedikit. Itu terjadi di dua run yang berbeda di Dread 25-30, salah satunya pada pemain dengan sekitar 92 HP.",
+      en: "If a sigil breaks, the lightning can kill a hero with little health outright. It happened in two separate runs at Dread 25 to 30, one of them to a player with about 92 health.",
     },
     {
       nama: "Magister Vael",
@@ -302,8 +359,8 @@ export const belanja = {
     { nama: t("Batas crit", "Crit caps"), id: "Di atas 100%, tambahan crit damage makin sedikit nilainya dan tidak pernah mencapai 175%. Crit chance juga punya batas, dan dari Emerald Ring serta boon saja biasanya sudah cukup, jadi 10 Dex sudah banyak untuk hampir semua class.", en: "Past 100%, extra crit damage counts for less and never reaches 175%. Crit chance has a cap too, and Emerald Rings and boons usually get you there, so 10 Dex is plenty for almost every class." },
     {
       nama: "Vow",
-      id: "Vow menaikkan Dread. Pilihan ini dari seorang pemain Stormslinger, 22 Desember, dan dia menyebutnya pendapat pribadi.",
-      en: "Vows raise your Dread. These choices are from one Stormslinger player, 22 December, who calls them a personal opinion.",
+      id: "Vow menaikkan Dread. Isi tiap vow ada di panduan umum. Pilihan ini dari seorang pemain Stormslinger, 22 Desember, dan dia menyebutnya pendapat pribadi.",
+      en: "Vows raise your Dread. The general guide lists what each one does. These choices are from one Stormslinger player, 22 December, who calls them a personal opinion.",
       butir: {
         id: [
           "Ambil: vow Eclipse paling dulu, lalu Cold Embers, Picked Clean, No Respite, Spoiled Supplies, dan semua vow The Grimwood dan The Hollow Below. Dia juga mengambil Thornhide, tapi pemain Mistwalker solo menghindarinya karena menambah HP musuh.",

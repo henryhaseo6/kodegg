@@ -91,7 +91,7 @@ export const ranger = {
           "Steady Aim, pasif bawaan class ini: 15% crit chance lebih ke musuh yang kamu tembak di turn sebelumnya. Tembak dulu target yang mau dihabisi. Ini salah satu alasan banyak pemain tidak menaruh poin di Dex.",
           "Sesudah Arrow Rain, cuma musuh paling kanan yang dihitung sebagai musuh yang kamu tembak.",
           "Survivalist: pertama kali HP-mu turun di bawah setengah, kamu jadi Evasive dan pulih 14% HP, ditambah 0,3% per poin Dex. Ini satu-satunya heal bawaan class ini, dan cuma jalan di dalam fight.",
-          "Wayfarer (bawah): Rare terjamin di tiap camp, dan kartu yang kamu bakar diganti kartu dengan rarity yang sama atau lebih tinggi. Neqris mengambilnya karena Ranger butuh banyak boon tertentu.",
+          "Wayfarer (bawah): draft pertama sesudah tiap dua camp pasti berisi kartu Rare atau lebih tinggi, dan kartu yang kamu bakar diganti kartu dengan rarity yang sama atau lebih tinggi. Neqris mengambilnya karena Ranger butuh banyak boon tertentu.",
           "Cabang kiri tetap dipakai walau Quick Shot jarang keluar sesudah level 6. Tanpa cabang itu, hutan di Dread tinggi terlalu berat.",
           "Kebanyakan melewati dua keystone-nya. Single Quarry cuma untung di boss: menambah 15% ke satu musuh, tapi memotong 15% ke yang lain, jadi merugikan Arrow Rain.",
           "Lewati juga cabang Bear Trap dan In Stride.",
@@ -101,7 +101,7 @@ export const ranger = {
           "Steady Aim, a passive every Ranger already has: 15% more crit chance against the enemy you shot on your last turn. Shoot the target you want to kill one turn earlier. It is one reason many players put no points into Dex.",
           "After Arrow Rain, only the enemy furthest to the right counts as the one you shot.",
           "Survivalist: the first time you drop below half health, you become Evasive and heal 14% of your health, plus 0.3% per point of Dex. It is the only healing built into the class, and it only works inside a fight.",
-          "Wayfarer (bottom): a guaranteed Rare at every camp, and a card you burn is replaced with one of the same rarity or better. Neqris takes it because Ranger needs many specific boons.",
+          "Wayfarer (bottom): the first draft after every other camp always has a Rare or better card, and a card you burn is replaced with one of the same rarity or better. Neqris takes it because Ranger needs many specific boons.",
           "Keep the left branch even though you rarely use Quick Shot after level 6. Without it the forest at high Dread is too hard.",
           "Most players skip both keystones. Single Quarry only pays off on bosses: it adds 15% to one enemy but takes 15% off all the others, which hurts Arrow Rain.",
           "Skip the Bear Trap branch and In Stride too.",
@@ -109,6 +109,7 @@ export const ranger = {
       },
       foto: [
         g("ranger-steady-aim", "Pasif Steady Aim", "The Steady Aim passive"),
+        g("ranger-keen-eye", "Node Keen Eye di cabang Wayfarer", "The Keen Eye node in the Wayfarer branch"),
         g("ranger-survivalist", "Pasif Survivalist di cabang Footwork", "The Survivalist passive in the Footwork branch"),
       ],
     },
@@ -245,6 +246,32 @@ export const ranger = {
       foto: [g("wyrmtooth-charm", "Wyrmtooth Charm dari Murkwyrm di Hollow", "Wyrmtooth Charm from the Murkwyrm in the Hollow")],
     },
     {
+      nama: t("Pilihan lain: Strength penuh dengan dua tombol", "Another option: all Strength with two buttons"),
+      id: "Dibagikan 27 Desember oleh pemain yang sama dengan build Strength Stormslinger. Di tree yang penuh, cooldown Aimed Shot dan Arrow Rain sama-sama 1 turn, jadi kamu tinggal bergantian memakai keduanya, ditambah ult.",
+      en: "Shared on 27 December by the player behind the all-Strength Stormslinger build. With a full tree, Aimed Shot and Arrow Rain both have a 1-turn cooldown, so you simply alternate them and add the ult.",
+      butir: {
+        id: [
+          "Stat: 10 sampai 15 Con, sisanya Str. Ras apa pun boleh.",
+          "Oath: Vigor, Fleet, Piercing Shot, Iron, Hawk, Patient Hunter, Bead, Squall, Endless Quiver.",
+          "Keystone-nya Single Quarry, yang justru dilewati kebanyakan pemain lain.",
+          "Heirloom Fletcher's Satchel, Veinglass Earring, 2 Emerald Ring atau satu diganti Gloom-Eye, kalung Wyrmtooth Charm, dan jubah yang menambah max HP.",
+          "Boon: Catch Your Breath III, lifesteal II, dan Twin Fates.",
+          "Untuk mulai, penulisnya dan seorang pemain lain menyarankan sisi kanan tree dulu demi Arrow Rain. Neqris tetap menyarankan sisi kiri.",
+        ],
+        en: [
+          "Stats: 10 to 15 Con, the rest into Str. Any race works.",
+          "Oaths: Vigor, Fleet, Piercing Shot, Iron, Hawk, Patient Hunter, Bead, Squall, Endless Quiver.",
+          "It takes the Single Quarry keystone, which most other players skip.",
+          "The Fletcher's Satchel heirloom, Veinglass Earrings, 2 Emerald Rings or one of them swapped for a Gloom-Eye, the Wyrmtooth Charm necklace and a cape with max health.",
+          "Boons: Catch Your Breath III, lifesteal II and Twin Fates.",
+          "To start, the author and another player suggest the right side of the tree first, for Arrow Rain. Neqris still recommends the left side.",
+        ],
+      },
+      foto: [
+        g("ranger-tree-single-quarry", "Tree Strength penuh dengan keystone Single Quarry menyala", "The all-Strength tree with the Single Quarry keystone lit", true),
+      ],
+    },
+    {
       nama: t("Boon yang dicari", "Boons to look for"),
       id: "Satu run memberi sekitar 25 sampai 30 boon, tapi kamu cuma bisa menandai 10 kartu. Tandai Legendary, Rare, dan Relic saja. Urutan Neqris per 24-26 Desember:",
       en: "A run gives about 25 to 30 boons, but you can only mark 10 cards. Mark Legendary, Rare and Relic cards only. Neqris's order as of 24-26 December:",
@@ -304,7 +331,7 @@ export const ranger = {
           "Packcaller baru sejak Christmas Update, dari Blood Moon Wolf. Tiap Mark yang penuh memanggil serigala: 8 damage dan 1 Bleed.",
           "Widowmaker di Hollow: tiap pukulan ketiga memukul lagi sebesar setengahnya. Cocok dengan Arrow Rain yang memukul berkali-kali.",
           "Ribstring dari The Bone Court: Aimed Shot yang memakai 3 Mark jadi 25% lebih sakit dan mengenai musuh lain sebesar 30%.",
-          "Di Dread tinggi pendapat pemain terbelah, jadi pakai yang kamu dapat duluan.",
+          "Pilih yang mana? Kata Neqris, Ribstring lebih baik untuk menghabisi gerombolan, tapi mahal dan susah didapat. Pemain lain memilih Widowmaker untuk boss yang disiapkan 3 turn.",
         ],
         en: [
           "In the forest, best first: Hog-Caller (Goblin Fort), Packcaller (the Alpha's den), Wellmouth Longbow (HexMaw).",
@@ -312,7 +339,7 @@ export const ranger = {
           "Packcaller is new since the Christmas Update, from the Blood Moon Wolf. Every time an enemy reaches full Marks, a wolf bites it for 8 damage and 1 Bleed.",
           "Widowmaker in the Hollow: every third hit strikes again for half its damage. It fits Arrow Rain, which lands many hits.",
           "Ribstring from The Bone Court: an Aimed Shot that spends 3 Marks deals 25% more and hits every other enemy for 30%.",
-          "At high Dread players are split, so use whichever you find first.",
+          "Which one? Neqris says Ribstring is better for clearing groups, but expensive and hard to get. Another player prefers Widowmaker for bosses with a 3-turn setup.",
         ],
       },
       foto: [g("packcaller", "Packcaller, busur baru dari Blood Moon Wolf", "Packcaller, the new bow from the Blood Moon Wolf"), g("widowmaker", "Widowmaker", "Widowmaker"), g("ribstring", "Ribstring", "Ribstring")],
@@ -364,6 +391,7 @@ export const ranger = {
       butir: {
         id: [
           "Cari lifesteal sebelum hutan selesai. Tanpa itu run solo biasanya gagal.",
+          "Batas solo menurut Neqris sekitar Dread 70, dan di atas Dread 60 tidak realistis tanpa ras Mythic. Arrow Rain mulai kurang sesudah Dread 71, waktu vow menambah HP musuh terlalu banyak.",
           "Sewa Priest di tavern. Sewanya permanen. Pilih yang punya oath Wide Mercy, lalu atur perannya ke support.",
           "Ambil semua vow kecuali yang menaikkan damage musuh.",
           "Fokus satu musuh dulu, dan Guard di turn pertama kalau tembakan pembukanya mengarah ke kamu.",
@@ -371,6 +399,7 @@ export const ranger = {
         ],
         en: [
           "Get lifesteal before the forest ends. Without it a solo run usually fails.",
+          "Neqris puts the solo limit around Dread 70, and says going above Dread 60 isn't realistic without a Mythic race. Arrow Rain falls off after about Dread 71, when vows add too much enemy health.",
           "Hire a Priest mercenary at the tavern. The hire is permanent. Pick one with the Wide Mercy oath, then set its role to support.",
           "Take every vow except the ones that raise enemy damage.",
           "Focus one enemy at a time, and Guard on the first turn if the opening shot is aimed at you.",

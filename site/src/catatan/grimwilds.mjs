@@ -8,12 +8,16 @@
 // pesan di 12 utas #builds (19-26 Des) beserta gambarnya; ada di grimwilds-*.mjs. Rogue, Paladin, Ranger, dan
 // Priest menyusul dari ekspor kedua (39.471 pesan di 22 utas, 25 Nov-26 Des), yang juga membetulkan urutan stat
 // Stormslinger dan masa berlaku oath di Shrine of Oaths.
+// 27 Des 2026: ekspor #builds 26 dan 27 Desember (9.589 pesan, 408 gambar): isi vow, seal, Undercoil, Rootwarren,
+// party, dan tambahan di semua halaman class.
 // 26 Des 2026 (siang UTC): Warrior jadi class ke-13, dan semua class lain diperbarui dari ekspor ketiga (41.312 pesan
 // di 41 utas, sampai 26 Des), termasuk panduan solo Dread 84 milik SecLiQ. Satu modul per class.
 // 26 Des 2026 (sore UTC): tiap class dapat halaman sendiri (grimwilds-kelas.mjs). Halaman Panduan tinggal kartu
 // ke-13 class dan bagian yang berlaku untuk semuanya.
+import { g } from "./grimwilds-gambar.mjs";
 import { kelas } from "./grimwilds-kelas.mjs";
 import { wyrmkin } from "./grimwilds-ras.mjs";
+import { party, seal, vow } from "./grimwilds-vow.mjs";
 import { belanja, boss, subclass } from "./grimwilds-wizard.mjs";
 
 export default {
@@ -29,7 +33,7 @@ export default {
       en: "Full builds for 13 classes with skill tree screenshots, boons, gear and skill orders, plus boss tips and subclass unlocks.",
     },
   },
-  diperbarui: "2026-12-26T08:54:00Z",
+  diperbarui: "2026-12-27T05:25:00Z",
   kreditGambar: {
     id: "Screenshot di halaman ini diambil pemain dan dibagikan di Discord resmi Grimwilds. Gambar gamenya milik Goated Industries. Ketuk gambar untuk ukuran penuh.",
     en: "The screenshots on this page were taken by players and shared on the official Grimwilds Discord. The game art belongs to Goated Industries. Tap a picture to see it at full size.",
@@ -136,10 +140,13 @@ export default {
         { nama: "Opportunist, Riptide, Blightcaller", id: "Rare, masing-masing 5 build. Menurut zutokaka tambahan damage-nya 15%, 15%, dan 10%.", en: "Rare, 5 builds each. According to zutokaka they add 15%, 15% and 10% damage." },
         { nama: "Font of Life", id: "Legendary, 5 build, semuanya Priest atau Paladin. Sejak Christmas Update, 30% overhealing dialirkan ke teman yang paling terluka. Sebelumnya boon ini menambah penyembuhan dan ward 25%.", en: "Legendary, 5 builds, all Priest or Paladin. Since the Christmas Update, 30% of overhealing goes to your most wounded ally. Before that, it added 25% to healing and wards." },
         { nama: "Oath of Blood", id: "Oath Shrine, 5 build. Dulu menukar HP dengan mana. Sejak Christmas Update, tiap kill mengembalikan 15% max mana, tapi Focus memberi 25% lebih sedikit.", en: "Oath Shrine, 5 builds. It used to pay health for mana. Since the Christmas Update, kills restore 15% of your max mana, but Focus gives 25% less." },
+        { nama: { id: "Boon khusus Hollow", en: "Boons only in the Hollow" }, id: "Outmatched memberi +2%, +4%, atau +6% damage untuk tiap level target di atas level run-mu, sampai 3 level. Prospector's Pick memberi +10%, +20%, atau +30% damage ke musuh yang Warded, Shelled, atau sedang Guard. Dua-duanya Common dan cuma muncul di Hollow.", en: "Outmatched gives +2%, +4% or +6% damage for each level the target is above your run level, up to 3 levels. Prospector's Pick gives +10%, +20% or +30% damage to enemies that are Warded, Shelled or Guarding. Both are Common and only show up in the Hollow.", foto: [g("boon-outmatched", "Outmatched di Reliquary", "Outmatched in the Reliquary"), g("boon-prospectors-pick", "Prospector's Pick di Reliquary", "Prospector's Pick in the Reliquary")] },
       ],
     },
     belanja,
+    vow,
     boss,
+    party,
     subclass,
     {
       judul: { id: "Perubahan angka di Christmas Update", en: "Balance changes in the Christmas Update" },
@@ -161,6 +168,7 @@ export default {
       baris: [
         { nama: { id: "Rune per Dread", en: "Runes per Dread" }, id: "Setiap tingkat Dread menambah 7,5% Rune dari semua sumber. Sebelum 16 Desember angkanya 6%.", en: "Every Dread level adds 7.5% to all Rune payouts. It was 6% before 16 December." },
         { nama: "Dread Seal", id: "Menamatkan Grimwood dihitung sampai Dread 15. Mulai Dread 16 kamu harus menamatkan Hollow Below.", en: "Clearing Grimwood counts up to Dread 15. From Dread 16 you need to clear the Hollow Below." },
+        ...seal,
         { nama: { id: "Harga Oath", en: "Oath prices" }, id: "100, 150, 250, 350, 500, 800, 1.000, 1.500, lalu 2.000 Rune.", en: "100, 150, 250, 350, 500, 800, 1,000, 1,500, then 2,000 Runes." },
         { nama: { id: "Slot ras ke-8", en: "Race slot 8" }, id: "Terbuka setelah menamatkan Dread 50 dan membayar 2.500 Rune.", en: "Unlocked by clearing Dread 50 and paying 2,500 Runes." },
         { nama: "Constitution", id: "Setiap poin memberi 2 HP sampai 20 poin, lalu makin sedikit. 30 Con memberi 56 HP, 40 Con 68 HP, dan 50 Con 77 HP.", en: "Each point gives 2 HP up to 20 points, then less. 30 Con gives 56 HP, 40 Con 68 HP and 50 Con 77 HP." },

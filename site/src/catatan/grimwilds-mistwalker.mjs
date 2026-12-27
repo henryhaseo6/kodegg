@@ -4,8 +4,8 @@ import { g, t } from "./grimwilds-gambar.mjs";
 export const mistwalker = {
   judul: t("Build Mistwalker", "Mistwalker build"),
   ket: t(
-    "Subclass Rogue yang bertahan dengan dodge dan membalas serangan dengan Riposte, salah satu pilihan solo terbaik. Dirangkum dari panduan kzuda, DevNature, SlumpedGod, ari, Didi, dan kiobipower123 di Discord resmi sampai 26 Desember.",
-    "The Rogue subclass that survives by dodging and answers attacks with Riposte, one of the best solo picks. Summarised from the guides by kzuda, DevNature, SlumpedGod, ari, Didi and kiobipower123 on the official Discord, up to 26 December.",
+    "Subclass Rogue yang bertahan dengan dodge dan membalas serangan dengan Riposte, salah satu pilihan solo terbaik. Dirangkum dari panduan kzuda, DevNature, SlumpedGod, ari, Didi, dan kiobipower123 di Discord resmi sampai 27 Desember.",
+    "The Rogue subclass that survives by dodging and answers attacks with Riposte, one of the best solo picks. Summarised from the guides by kzuda, DevNature, SlumpedGod, ari, Didi and kiobipower123 on the official Discord, up to 27 December.",
   ),
   baris: [
     {
@@ -116,6 +116,7 @@ export const mistwalker = {
           "Ambil Thin Air (Rare). Boon ini butuh Flicker dan bisa muncul sejak level 3.",
           "Ambil Cold Hands (Common). Boon ini butuh Haunt, jadi baru muncul dari level 4.",
           "Rank 1 dari keduanya sudah cukup. Sesudah itu tandai Wisp Blade.",
+          "Sudah punya keduanya tapi Wisp Blade tidak muncul? Kartunya memang jarang, bukan rusak. Tandai di Deck of Fortune. Kata ari kamu tidak membutuhkannya untuk tamat, cuma membuat fight lebih cepat.",
           "Begitu Wisp Blade ada, cari Waltz of Blades (Legendary): setiap dodge menambah 1 tusukan untuk Flicker berikutnya, sampai 3 tusukan tambahan.",
         ],
         en: [
@@ -123,6 +124,7 @@ export const mistwalker = {
           "Take Thin Air (Rare). It needs Flicker and can show up from level 3.",
           "Take Cold Hands (Common). It needs Haunt, so it only shows up from level 4.",
           "Rank 1 of each is enough. After that, mark Wisp Blade.",
+          "Own both and still no Wisp Blade? The card is simply rare, not broken. Mark it at the Deck of Fortune. ari says you don't need it to clear, it only makes fights faster.",
           "Once you have Wisp Blade, look for Waltz of Blades (Legendary): each dodge adds 1 thrust to your next Flicker, up to 3 extra.",
         ],
       },
@@ -223,23 +225,33 @@ export const mistwalker = {
       butir: {
         id: [
           "Pemula (kzuda): 20 Con, 15 Str, lalu Con lagi.",
-          "Solo stabil (ari): 20 Con, lalu 1 Str untuk tiap 2 Con.",
+          "Solo stabil (ari): 20 Con, lalu 1 Str untuk tiap 2 Con. Belakangan ari menulis bahwa Str hampir tidak perlu: dahulukan HP, dengan target sekitar 200 di akhir Hollow.",
           "Solo damage (SlumpedGod): 2 Str untuk tiap 1 Con, minimal 15-20 Str, Con paling banyak 33, tanpa Dex. Kebalikannya, 1 Str untuk 2 Con, juga bisa.",
           "Seimbang (DevNature): 10 Dex dan 10 Str, lalu Con, minimal 24 Con.",
           "Damage atau party (Didi): 6-10 Dex, lalu 2 Str untuk tiap 1 Con.",
           "Menurut ras (kzuda): Kitsune 20 Con, 20 Str, sisanya Con. Hellsworn 15 Con, 20 Str, Con sampai 24, 29, atau 39, sisanya Str.",
+          "Di party (kzuda): 20 Con kalau tidak ada Paladin atau Priest, 10 Con kalau ada. Lalu 20 Str, 24 Con, dan sisanya Str.",
           "Dex paling banyak 10. Empat poin Dex cuma menambah 0,8% dodge.",
         ],
         en: [
           "Beginner (kzuda): 20 Con, 15 Str, then Con again.",
-          "Stable solo (ari): 20 Con, then 1 Str for every 2 Con.",
+          "Stable solo (ari): 20 Con, then 1 Str for every 2 Con. More recently ari wrote that Str is hardly needed: put health first and aim for about 200 by the end of the Hollow.",
           "Damage solo (SlumpedGod): 2 Str for every 1 Con, at least 15 to 20 Str, at most 33 Con, no Dex. The reverse, 1 Str for 2 Con, works too.",
           "Balanced (DevNature): 10 Dex and 10 Str, then Con, at least 24 Con.",
           "Damage or party (Didi): 6 to 10 Dex, then 2 Str for every 1 Con.",
           "By race (kzuda): Kitsune 20 Con, 20 Str, the rest Con. Hellsworn 15 Con, 20 Str, Con up to 24, 29 or 39, the rest Str.",
+          "In a party (kzuda): 20 Con without a Paladin or Priest, 10 Con with one. Then 20 Str, 24 Con, and the rest Str.",
           "No more than 10 Dex. Four points of Dex add only 0.8% dodge.",
         ],
       },
+    },
+    {
+      nama: t("Contoh stat di akhir run", "Example of late-run stats"),
+      id: "Layar seorang pemain dari utas ari, 26 Desember: 10 Str, 39 Con, 4 Dex, 225 max HP, 48,5% dodge, dan 32,8% block.",
+      en: "One player's screen from ari's thread, 26 December: 10 Str, 39 Con, 4 Dex, 225 max health, 48.5% dodge and 32.8% block.",
+      foto: [
+        g("mistwalker-stats", "Stat build yang mengutamakan Con", "The stats of a build that puts Con first"),
+      ],
     },
     {
       nama: t("Target dodge, block, dan lifesteal", "Dodge, block and lifesteal targets"),
@@ -365,7 +377,7 @@ export const mistwalker = {
           "Rare: Second Haunt, Sweeping Blow, Staggering Blow, Piercing Strikes untuk boss yang Guard, Gleaming Edge, Fracture, Mercy Stroke, Opportunist.",
           "Rare di Hollow: Moored (kebal Mired, Dazed, dan Rooted), Riptide, Blightcaller. Di awal run, Shrug mengisi peran Moored.",
           "Relic: Wildgrowth, Pale Watch (Haunt otomatis ke musuh dengan HP terbanyak saat Whiteout), Rootpulse (tiap turn keempat skill gratis dan +15% damage), Echoing Thrust, Drowned Bell.",
-          "Legendary: Waltz of Blades begitu Wisp Blade ada, Twin Fates kalau dapat di awal, Encore (skill bermana pertama gratis), Rootlight Crown, Taproot, Juggernaut.",
+          "Legendary: Waltz of Blades begitu Wisp Blade ada, Twin Fates kalau dapat di awal, Encore (skill bermana pertama gratis, baru muncul sesudah kamu membuka Oath VI), Rootlight Crown, Taproot, Juggernaut.",
         ],
         en: [
           "Common: Thickened Skin (health), Cold Hands and Sharp Reply up to rank 3, Iron Grip or Parry Stance (block), Wicked Edge (crit damage).",
@@ -374,7 +386,7 @@ export const mistwalker = {
           "Rare: Second Haunt, Sweeping Blow, Staggering Blow, Piercing Strikes for bosses that Guard, Gleaming Edge, Fracture, Mercy Stroke, Opportunist.",
           "Rare in the Hollow: Moored (immune to Mired, Dazed and Rooted), Riptide, Blightcaller. Early in a run, Shrug fills Moored's role.",
           "Relic: Wildgrowth, Pale Watch (Haunts the enemy with the most health by itself at Whiteout), Rootpulse (every fourth turn skills are free and deal +15% damage), Echoing Thrust, Drowned Bell.",
-          "Legendary: Waltz of Blades once you have Wisp Blade, Twin Fates if you find it early, Encore (the first skill that costs mana is free), Rootlight Crown, Taproot, Juggernaut.",
+          "Legendary: Waltz of Blades once you have Wisp Blade, Twin Fates if you find it early, Encore (the first skill that costs mana is free, only shows up once you have unlocked Oath VI), Rootlight Crown, Taproot, Juggernaut.",
         ],
       },
       foto: [
@@ -536,8 +548,8 @@ export const mistwalker = {
     },
     {
       nama: t("Solo: vow, rute, dan lama run", "Solo: vows, route and run time"),
-      id: "Vow menaikkan Dread, dan pilihannya sering lebih menentukan daripada build. Per 26 Desember, Dread 70 solo disebut bisa ditamatkan. Klip Dread 84 solo yang beredar dibuat sebelum Christmas Update.",
-      en: "Vows raise your Dread, and choosing them well often decides more than your build. As of 26 December, Dread 70 solo is said to be doable. The Dread 84 solo clips going around are from before the Christmas Update.",
+      id: "Vow menaikkan Dread, dan pilihannya sering lebih menentukan daripada build. Pada 26 Desember ari menandai panduan solo stabilnya sebagai tamat Dread 84 dan membagikan video run penuhnya, yang belum kami tonton. Layar hasil pemain lain di hari yang sama menunjukkan Dread 80 solo dalam 1:45:48.",
+      en: "Vows raise your Dread, and choosing them well often decides more than your build. On 26 December ari marked the stable solo guide as having cleared Dread 84 and shared a video of the full run, which we have not watched. Another player's result screen from the same day shows Dread 80 solo in 1:45:48.",
       butir: {
         id: [
           "Hindari: Thornhide, Sharpened Fangs, Stirred Depths, dan vow yang mencuri buff atau mana. Kalau terpaksa, ambil rank rendah.",
@@ -558,6 +570,25 @@ export const mistwalker = {
       },
     },
     {
+      nama: t("Vow yang dilepas untuk class ini", "Vows to leave out on this class"),
+      id: "Saran kzuda, 26 Desember.",
+      en: "kzuda's advice, 26 December.",
+      butir: {
+        id: [
+          "Old Grudges paling buruk, karena membawa affix Tithing. Musuh dengan affix itu mencuri buff-mu, termasuk Riposte.",
+          "Lepas juga Gilded Hunt, Swarming Wilds, Grimwood Fog, dan Deeper Woods.",
+          "Ambil Elder Wilds, Deep Oath, dan Waning Light. Thornhide I dan Sharpened Fangs I masih aman.",
+          "Untuk rute, ari melewati Hexmaw dan ekspedisi Rootwarren, karena dua-duanya makan waktu.",
+        ],
+        en: [
+          "Old Grudges is the worst one, because it brings the Tithing affix. Those enemies steal your buffs, Riposte included.",
+          "Leave out Gilded Hunt, Swarming Wilds, Grimwood Fog and Deeper Woods too.",
+          "Take Elder Wilds, Deep Oath and Waning Light. Thornhide I and Sharpened Fangs I are fine.",
+          "For the route, ari skips Hexmaw and the Rootwarren expedition, because both take too long.",
+        ],
+      },
+    },
+    {
       nama: "Party",
       id: "Peranmu bergeser jadi pendukung sekaligus penyerang kedua: Mist yang penuh memberi teman sekitar 22% damage resist, ditambah crit damage dan dodge.",
       en: "Your role shifts to support and second attacker: a full Mist gives allies about 22% damage resist, plus crit damage and dodge.",
@@ -566,6 +597,7 @@ export const mistwalker = {
           "Pasang Haunt ke musuh yang paling berbahaya, dan jaga Mist tetap tebal.",
           "Riposte jarang terpicu karena musuh menyerang orang lain. Pakai terutama untuk crit damage dari Oath of the Salle.",
           "Hindari teman yang memakai taunt. Priest dan Paladin tanpa taunt cocok, dan duo dengan Stormslinger menamatkan Dread 84 sebelum Christmas Update.",
+          "Berdua, Rogue adalah teman yang baik: Riposte menambah 100 threat ke kamu, sedangkan Stealth menurunkan threat Rogue sebesar 35.",
           "Shrouding untuk menarik teman dari serangan mematikan. Wide Shroud membuatnya lebih murah.",
           "Satu jenis Wyrmkin saja per party, karena dua cuaca yang berbeda cuma bekerja setengahnya.",
           "Tree party Didi tetap memakai Fencer's Rhythm. Shepherd of Mist di kanan adalah pilihan support, dan jarang dipakai.",
@@ -574,6 +606,7 @@ export const mistwalker = {
           "Put Haunt on the most dangerous enemy, and keep the Mist thick.",
           "Riposte seldom goes off because enemies attack someone else. Use it mainly for the crit damage from the Oath of the Salle.",
           "Avoid allies who taunt. A Priest and a Paladin without taunt fit well, and a duo with a Stormslinger cleared Dread 84 before the Christmas Update.",
+          "As a duo, a Rogue is a good partner: Riposte adds 100 threat to you, while Stealth lowers the Rogue's by 35.",
           "Use Shrouding to pull an ally out of a deadly attack. Wide Shroud makes it cheaper.",
           "Bring only one kind of Wyrmkin per party, because two different weathers each work at half strength.",
           "Didi's party tree still uses Fencer's Rhythm. Shepherd of Mist on the right is the support option, and few people use it.",

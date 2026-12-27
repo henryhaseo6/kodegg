@@ -6,8 +6,8 @@ import { g, t } from "./grimwilds-gambar.mjs";
 export const warrior = {
   judul: t("Build Warrior", "Warrior build"),
   ket: t(
-    "Petarung baris depan yang makin kuat waktu diserang: block mengisi mana, lalu Whirlwind Slashes menghabiskannya dalam satu putaran besar. Digabung dari dua panduan di Discord resminya, build Whirlwind dari mewtwo1690 dan build Retribution dari SinonPFS, ditambah jawaban di kedua utas sampai 26 Desember.",
-    "A front-line fighter that gets stronger when attacked: blocks fill your mana, then Whirlwind Slashes spends it all in one big spin. Combined from two guides on the official Discord, the Whirlwind build by mewtwo1690 and the Retribution build by SinonPFS, plus the answers in both threads up to 26 December.",
+    "Petarung baris depan yang makin kuat waktu diserang: block mengisi mana, lalu Whirlwind Slashes menghabiskannya dalam satu putaran besar. Digabung dari dua panduan di Discord resminya, build Whirlwind dari mewtwo1690 dan build Retribution dari SinonPFS, ditambah jawaban di kedua utas sampai 27 Desember.",
+    "A front-line fighter that gets stronger when attacked: blocks fill your mana, then Whirlwind Slashes spends it all in one big spin. Combined from two guides on the official Discord, the Whirlwind build by mewtwo1690 and the Retribution build by SinonPFS, plus the answers in both threads up to 27 December.",
   ),
   baris: [
     {
@@ -121,6 +121,7 @@ export const warrior = {
           "Dread 60 ke atas: 1 Str untuk setiap 1 Con.",
           "Int: 3-6 poin, sesudah Str sekitar 30. Ini saran SinonPFS supaya mana-mu lewat dari 70.",
           "Target HP menurut SinonPFS: 150 sampai Dread 60, dan 250 ke atas di Dread yang lebih tinggi. Con di atas 20 memberi HP lebih sedikit per poin.",
+          "Pada 26 Desember SinonPFS menjawab lebih tegas: berhenti di 30 Str, 3 sampai 6 Int, sisanya Con. Untuk tank murni, semuanya ke Con.",
           "Jangan mengejar crit chance. Crit pentingmu datang dari heirloom dan oath, jadi crit damage lebih berguna.",
         ],
         en: [
@@ -129,6 +130,7 @@ export const warrior = {
           "Dread 60 and up: 1 Str for every 1 Con.",
           "Int: 3 to 6 points, once Str is around 30. This is SinonPFS's advice for getting past 70 mana.",
           "Health targets by SinonPFS: 150 up to Dread 60, and 250 or more on higher Dread. Con above 20 gives less health per point.",
+          "On 26 December SinonPFS gave a firmer answer: stop at 30 Str, 3 to 6 Int, the rest into Con. For a pure tank, everything into Con.",
           "Don't chase crit chance. Your important crits come from the heirloom and an oath, so crit damage is worth more.",
         ],
       },
@@ -142,12 +144,14 @@ export const warrior = {
           "Awal: Stoneborn, karena menerima 10% damage lebih sedikit. Pakai sampai sekitar level 30.",
           "Terbaik untuk damage: Hellsworn, varian apa pun. Kedua penulis menyarankannya, walaupun keduanya belum punya ras ini sampai 25 Desember.",
           "Dread 84 dan tank: Runeborn varian Runeward. Ward gratisnya menahan 2-3 serangan sebelum pecah.",
+          "Runeward untuk main sendiri, Runemend kalau kamu main di party, kata SinonPFS.",
           "Pilihan bagus lain: Kitsune untuk bertahan, lalu Vespertil, Revenant, dan Cerythian.",
         ],
         en: [
           "Early: Stoneborn, because it takes 10% less damage. Use it until about level 30.",
           "Best for damage: Hellsworn, any variant. Both authors recommend it, although neither of them had it yet by 25 December.",
           "Dread 84 and tanks: Runeborn, the Runeward variant. Its free ward holds 2 to 3 attacks before it breaks.",
+          "Runeward when you play alone, Runemend when you play in a party, says SinonPFS.",
           "Other good picks: Kitsune for defence, then Vespertil, Revenant and Cerythian.",
         ],
       },
@@ -328,7 +332,7 @@ export const warrior = {
           "Relic Rootpulse, dibeli dengan Rune di lobby: tiap turn keempat, skill-mu tidak memakai mana dan 15% lebih keras.",
           "Relic Cyclone: Whirlwind mengenai semua musuh. Bagus di party, tidak perlu waktu solo karena musuhnya sedikit.",
           "Relic Iron Tide: damage untuk Retribution terus menumpuk antar turn, dan batasnya jadi dua kali lipat. Dengan ini Retribution kuat di build mana pun.",
-          "Legendary Encore: skill pertama yang memakai mana di tiap fight jadi gratis. Ambil begitu muncul. Baru ada sesudah segel Dread 25 terbuka.",
+          "Legendary Encore: skill pertama yang memakai mana di tiap fight jadi gratis. Ambil begitu muncul. Baru muncul sesudah kamu membuka Oath VI, dari segel Dread 30.",
           "Legendary lain: Juggernaut, Rootlight Crown, Relentless, dan Warpath.",
         ],
         en: [
@@ -337,7 +341,7 @@ export const warrior = {
           "Relic Rootpulse, bought with Runes in the lobby: every fourth turn your skills cost no mana and hit 15% harder.",
           "Relic Cyclone: Whirlwind hits every enemy. Good in a party, not needed solo because you face few enemies.",
           "Relic Iron Tide: damage for Retribution keeps building up across turns, and its limit doubles. With it, Retribution is strong in either build.",
-          "Legendary Encore: the first skill that costs mana in each fight is free. Take it as soon as it shows up. It only exists after you break the Dread 25 seal.",
+          "Legendary Encore: the first skill that costs mana in each fight is free. Take it as soon as it shows up. It only shows up once you have unlocked Oath VI, from the Dread 30 seal.",
           "Other Legendaries: Juggernaut, Rootlight Crown, Relentless and Warpath.",
         ],
       },
@@ -528,6 +532,7 @@ export const warrior = {
         id: [
           "Sewa merc Priest. mewtwo1690 bilang merc apa pun membantu, dan Priest pilihan pertamanya.",
           "Beli Deck of Fortune lebih awal, karena build ini bergantung pada beberapa boon tertentu.",
+          "Batas solo yang bisa diandalkan sekitar Dread 70-75, kata pemain senior. Dread 80 dan 84 butuh banyak keberuntungan, misalnya Twin Fates di awal.",
           "Tamatkan Dread 20 dulu sebelum Dread 25. Lompatan dari 15 ke 25 paling berat, sesudahnya lebih mudah.",
           "Vow untuk Dread 25: mewtwo1690 tidak memakai Gilded Hunt, Sharpened Fangs, Elder Wilds, dan Cold Embers II. Kalau totalmu belum sampai 25, dia menyarankan menambah Waning Light dan Spoiled Supplies.",
           "Oath VIII diganti ke Anvil, dan boon Cyclone boleh dilewati.",
@@ -535,9 +540,44 @@ export const warrior = {
         en: [
           "Hire a Priest merc. mewtwo1690 says any merc helps, and Priest is their first choice.",
           "Buy the Deck of Fortune early, because this build depends on a few certain boons.",
+          "The reliable solo limit is around Dread 70 to 75, veteran players say. Dread 80 and 84 need a lot of luck, such as an early Twin Fates.",
           "Clear Dread 20 before Dread 25. The jump from 15 to 25 is the hardest, after that it gets easier.",
           "Vows for Dread 25: mewtwo1690 leaves out Gilded Hunt, Sharpened Fangs, Elder Wilds and Cold Embers II. If your total falls short of 25, they suggest adding Waning Light and Spoiled Supplies.",
           "Change oath VIII to Anvil, and you can skip the Cyclone boon.",
+        ],
+      },
+    },
+    {
+      nama: t("Membagi 7 tanda di Deck of Fortune", "How to spend 7 marks at the Deck of Fortune"),
+      id: "Rencana mewtwo1690 dengan Deck level 1, 27 Desember.",
+      en: "mewtwo1690's plan with a level 1 Deck, 27 December.",
+      butir: {
+        id: [
+          "2 di Cleaving Arc, 2 di lifesteal (Drain Touch).",
+          "1 di boon yang menyebarkan 15% damage-mu ke musuh lain, 1 di Wayfarer's Luck.",
+          "Sisanya di Thickened Skin, Stillwater, atau boon damage.",
+        ],
+        en: [
+          "2 on Cleaving Arc, 2 on lifesteal (Drain Touch).",
+          "1 on the boon that spreads 15% of your damage to other enemies, 1 on Wayfarer's Luck.",
+          "The rest on Thickened Skin, Stillwater or a damage boon.",
+        ],
+      },
+    },
+    {
+      nama: t("HP cuma 120-130 di Dread 45?", "Only 120 to 130 health at Dread 45?"),
+      id: "Pemain yang bertanya mati sekali pukul di Hollow, dan ternyata belum pernah mengambil boon HP.",
+      en: "The player who asked died to one hit in the Hollow, and had never taken a health boon.",
+      butir: {
+        id: [
+          "Thickened Skin sampai 3/3: +18% max HP.",
+          "Rootlight Crown: +4% damage dan max HP per relic, sampai 20%. Taproot juga membantu di Hollow.",
+          "Kalau masih kurang, ganti satu Dread Seal Oath ke pilihan yang memberi HP.",
+        ],
+        en: [
+          "Thickened Skin up to 3/3: +18% max health.",
+          "Rootlight Crown: +4% damage and max health per relic, up to 20%. Taproot helps in the Hollow as well.",
+          "If that isn't enough, swap one Dread Seal Oath to the option that gives health.",
         ],
       },
     },

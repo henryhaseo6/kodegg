@@ -312,6 +312,30 @@ export const priest = {
       },
     },
     {
+      nama: t("Healer yang menaikkan damage tim", "A healer that raises the team's damage"),
+      id: "Build dari 27 Desember, dari pemain yang menamatkan Dread 84 solo dengan Stormslinger. Penyembuhannya tetap jalan, tapi tiga skill-nya juga menambah damage teman.",
+      en: "A build from 27 December, by the player who cleared Dread 84 solo as a Stormslinger. It still heals, but three of its skills also raise your allies' damage.",
+      butir: {
+        id: [
+          "Urutan skill: Mend, lalu Bless atau Radiance, lalu yang satunya, dan ulangi.",
+          "Stat: 20 Con lalu Faith semua, atau 20 Faith lalu Con semua.",
+          "Oath: Vigor, Mercy, Wide Mercy, Iron, Dawn, Unbroken Faith, Plenty, Penance, Dawnbreak. Yang terakhir tidak terlalu berpengaruh.",
+          "Boon yang ditandai: Catch Your Breath III, Abundance, Twin Fates, Thickened Skin III. Sesudah itu ambil semua yang menambah damage teman.",
+          "Ras Kitsune, Wyrmkin dengan scale Dawnscale, atau Revenant, dan gear apa pun yang menambah HP.",
+        ],
+        en: [
+          "Skill order: Mend, then Bless or Radiance, then the other one, and repeat.",
+          "Stats: 20 Con and then all Faith, or 20 Faith and then all Con.",
+          "Oaths: Vigor, Mercy, Wide Mercy, Iron, Dawn, Unbroken Faith, Plenty, Penance, Dawnbreak. The last one hardly matters.",
+          "Boons to mark: Catch Your Breath III, Abundance, Twin Fates, Thickened Skin III. After that, take everything that raises your allies' damage.",
+          "Race: Kitsune, a Wyrmkin with the Dawnscale scale, or Revenant, and any gear with health.",
+        ],
+      },
+      foto: [
+        g("priest-tree-damage-buff", "Tree healer yang menaikkan damage tim. Daftar oath lengkapnya ada di atas", "The tree of the healer that raises team damage. The full oath list is above", true),
+      ],
+    },
+    {
       nama: t("Build DPS", "The DPS build"),
       id: "Dari otoerqotoroyo. Versi ini menamatkan Dread 84 dengan ending Krampus pada 24 Desember, bersama Ranger, Rogue, dan Mistwalker, dalam 3:13:02. Priest-nya memberi 148.007 damage dan 10.643 heal.",
       en: "By otoerqotoroyo. This version cleared Dread 84 with the Krampus ending on 24 December, together with a Ranger, a Rogue and a Mistwalker, in 3:13:02. The Priest dealt 148,007 damage and healed 10,643.",
@@ -324,6 +348,7 @@ export const priest = {
           "Boon damage: penulisnya sengaja tidak membagikan daftar sesudah update. Di daftar lamanya ada Turning Tides, Twin Aspect, Psalm of the Deep, Choir, dan Wrathful Eye. Twin Aspect sejak itu dilemahkan.",
           "Rare baru dengan syarat, seperti Grim Tally atau Blightcaller, menambah lebih banyak daripada Common yang sama untuk kedua kalinya.",
           "Dread Relic: Vow Ring, lalu Crown of Thorns, lalu Grave Wax. Hindari Bargain, kecuali ada teman yang bisa memberimu ward.",
+          "Pada 26 Desember penulisnya mengoreksi satu pilihannya sendiri: jangan ambil node Health +1. Ambil Saving Grace, lalu satu node Con atau Faith. Stat datar lebih besar hasilnya daripada node persen.",
         ],
         en: [
           "Oaths: Vigor, Mercy, Wide Mercy, Iron, Judgment, Unbroken Faith, Brand, Penance, Zenith.",
@@ -333,6 +358,7 @@ export const priest = {
           "Damage boons: the author chose not to share a list since the update. The older list has Turning Tides, Twin Aspect, Psalm of the Deep, Choir and Wrathful Eye. Twin Aspect has been weakened since.",
           "A new Rare with a condition, such as Grim Tally or Blightcaller, adds more than a second copy of the same Common.",
           "Dread Relic: Vow Ring, then Crown of Thorns, then Grave Wax. Avoid Bargains, unless a teammate can ward you.",
+          "On 26 December the author corrected one of their own picks: don't take the Health +1 node. Take Saving Grace, then one Con or Faith node. Flat stats give more than the percentage nodes.",
         ],
       },
       foto: [g("priest-tree-dps", "Skill tree DPS dari run Dread 84, 24 Desember", "The DPS tree from the Dread 84 run, 24 December", true)],

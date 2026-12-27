@@ -203,7 +203,7 @@ export const rogue = {
       en: "Deep Sheath comes first, and nobody disputes it. Players in the thread call a run without Deep Sheath a dead run.",
       butir: {
         id: [
-          "Legendary: Deep Sheath, lalu One More for the Road (Backstab gratis sesudah lemparan 5 pisau). Backstab gratis ini memakai damage dasarnya saja, tanpa bonus Backstab-mu, kata seorang pemain.",
+          "Legendary: Deep Sheath, lalu One More for the Road (Backstab gratis sesudah lemparan 5 pisau). Backstab gratis ini tidak mendapat bonus Stealth maupun 60% dari Coiled, kata dua pemain: sekitar 2.000 damage, dibanding sekitar 6.000 dari Backstab biasa dengan 5 Bleed.",
           "Relic: Gloomblade untuk Floodgate, Sunless Step untuk dua build (Stealth cuma 5 mana dan menambah 2 Bleed).",
           "Rare: Drain Touch untuk lifesteal, Second Shadow, Killing Edge, Crimson Fan, Open Wound, dan Opportunist.",
           "Common: Razor Kiss sampai penuh di Floodgate, Wicked Edge di dua build. Wicked Edge dan True Strike rank 2 juga membuka Killing Edge.",
@@ -211,7 +211,7 @@ export const rogue = {
           "Boon Fan of Blades baru muncul sesudah kamu punya skill-nya di level 6. Gloomblade dan Sunless Step butuh Rogue level 25.",
         ],
         en: [
-          "Legendary: Deep Sheath, then One More for the Road (a free Backstab after a 5-knife throw). One player says this free Backstab only uses its base damage, without your Backstab bonuses.",
+          "Legendary: Deep Sheath, then One More for the Road (a free Backstab after a 5-knife throw). This free Backstab gets neither the Stealth bonus nor the 60% from Coiled, two players say: about 2,000 damage, against about 6,000 from a normal Backstab with 5 Bleed.",
           "Relic: Gloomblade for Floodgate, Sunless Step for both builds (Stealth costs only 5 mana and adds 2 Bleed).",
           "Rare: Drain Touch for lifesteal, Second Shadow, Killing Edge, Crimson Fan, Open Wound and Opportunist.",
           "Common: Razor Kiss to the maximum on Floodgate, Wicked Edge on both builds. Wicked Edge and True Strike at rank 2 also unlock Killing Edge.",
@@ -449,13 +449,15 @@ export const rogue = {
           "Coiled sebelum Dread 50: zutokaka menyarankannya untuk pemula. Aleccx07 menganggap Coiled baru jalan sesudah Hidden Edge dari Dread 50.",
           "Build terkuat di akhir: sejak update keduanya condong ke Bleed (Floodgate). Pemain lain merasa Coiled tetap lebih sakit ke satu musuh.",
           "Oath Shrine sesudah update: Aleccx07 memilih Oath of the Fang atau Giantslayer tergantung Dread, pemain lain memakai Spore.",
-          "Dread Relic belum banyak dibahas lagi. Vow Ring dan Crown of Thorns, pilihan lamanya, sudah dilemahkan.",
+          "Dread Relic: sesudah keduanya dilemahkan, zutokaka menilai Crown of Thorns jauh lebih baik daripada Vow Ring. Satu Rogue lain tetap memilih Vow Ring.",
+          "Floodgate atau Coiled di akhir run: zutokaka sekarang mencatat sekitar 10.000 damage dari lemparan 6 pisau Floodgate, dibanding sekitar 5.000 dengan Coiled. Rogue senior lain tidak setuju.",
         ],
         en: [
           "Coiled before Dread 50: zutokaka recommends it to beginners. Aleccx07 thinks Coiled only works after Hidden Edge from Dread 50.",
           "The strongest endgame build: since the update both lean towards Bleed (Floodgate). Other players feel Coiled still hits a single enemy harder.",
           "Shrine oath after the update: Aleccx07 picks Oath of the Fang or Giantslayer depending on the Dread, others use Spore.",
-          "Dread Relics have barely been discussed again. Vow Ring and Crown of Thorns, the old picks, were weakened.",
+          "Dread Relic: since both were weakened, zutokaka rates Crown of Thorns far above Vow Ring. One other Rogue still picks Vow Ring.",
+          "Floodgate or Coiled late in a run: zutokaka now sees about 10,000 damage from a 6-knife Floodgate throw, against about 5,000 with Coiled. The other veteran Rogue disagrees.",
         ],
       },
     },

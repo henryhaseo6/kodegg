@@ -39,25 +39,31 @@ export const stormslinger = {
       butir: {
         id: [
           "Twin Shot (gratis): cuma pengisi di level awal.",
-          "Live Wire (10 mana): kamu bersiap, lalu membalas musuh yang menyerangmu. Damage balasannya naik dari 4 ke 6 di Christmas Update.",
+          "Live Wire (10 mana): reload, lalu seluruh party jadi Charged selama 1 turn. Musuh pertama yang memukulmu, atau yang serangannya kamu hindari, disambar petir, dan kamu langsung dapat giliran lagi. Damage petirnya naik dari 4 ke 6 di Christmas Update.",
           "Arc Round (15 mana): 12 magic damage, melompat ke musuh lain sebesar 75%, dan 15% lebih keras per Discharge. Skill ini mengikuti magic 100% dan physical 60%.",
           "Fan the Hammer (15 mana, terbuka di level 8): menembakkan sisa pelurumu sekaligus. Damage utama build physical.",
+          "Dengan node Hammer Down, Fan the Hammer juga membuat seluruh party Charged. Selang-seling dengan Live Wire, kamu bisa sering dapat giliran tambahan.",
           "Thunderclap (25 mana, atau 30 dengan heirloom Tin Weathervane): 8 magic damage ke semua musuh dan memundurkan giliran mereka. Damage-nya kecil, jadi pakai kalau giliran yang kamu butuhkan.",
           "Stormbringer (30 mana): ultimate. Giliranmu datang lebih cepat, tiap hit memanggil petir sebesar 57,5% damage dasarnya, dan kill mengisi ulang peluru.",
+          "Mana kurang untuk Stormbringer di turn kedua? Itu normal di level awal. Jangan jadikan pembuka: pakai Fan the Hammer dan Arc Round dulu. Node Slick Hands memberi 5 mana tiap reload.",
         ],
         en: [
           "Twin Shot (free): just a filler for early levels.",
-          "Live Wire (10 mana): you take a stance and counter the enemy that attacks you. The counter's damage rose from 4 to 6 in the Christmas Update.",
+          "Live Wire (10 mana): you reload and leave the whole party Charged for 1 turn. The first enemy to hit you, or that you dodge, is struck by lightning, and you get to act right after it. The lightning's damage rose from 4 to 6 in the Christmas Update.",
           "Arc Round (15 mana): 12 magic damage, arcing to another enemy for 75%, and 15% harder per Discharge. It scales 100% with magic and 60% with physical.",
           "Fan the Hammer (15 mana, opens at level 8): fires the rounds you have left in one go. The main damage of the physical build.",
+          "With the Hammer Down node, Fan the Hammer leaves the whole party Charged too. Alternate it with Live Wire and you get extra turns often.",
           "Thunderclap (25 mana, or 30 with the Tin Weathervane heirloom): 8 magic damage to every enemy, and it pushes their turns back. The damage is low, so use it when you need the turns.",
           "Stormbringer (30 mana): the ultimate. Your turns come faster, every hit calls lightning for 57.5% of its base damage, and kills reload your guns.",
+          "Not enough mana for Stormbringer on turn two? That is normal early on. Don't open with it: use Fan the Hammer and Arc Round first. The Slick Hands node gives 5 mana on every reload.",
         ],
       },
       foto: [
         g("stormslinger-skill-bar", "Bar skill dengan biaya mananya, 26 Desember. Tombol 2 adalah skill ras Kitsune, bukan skill class", "The skill bar with its mana costs, 26 December. Key 2 is a Kitsune race skill, not a class skill", true),
+        g("stormslinger-charged", "Buff Charged dari Live Wire", "The Charged buff from Live Wire"),
         g("stormslinger-arc-round", "Tooltip Arc Round sesudah Christmas Update", "Arc Round tooltip after the Christmas Update"),
         g("stormslinger-thunderclap", "Tooltip Thunderclap", "Thunderclap tooltip"),
+        g("stormslinger-slick-hands", "Node Slick Hands", "The Slick Hands node"),
       ],
     },
     {
@@ -70,14 +76,14 @@ export const stormslinger = {
           "Hybrid (Str dan Int, tanpa keystone): Live Wire dan Arc Round ikut memukul keras, jadi damage-nya lebih merata. Paling kuat di party, waktu musuh menyerang banyak orang. Build lengkapnya ada di bagian Hybrid di bawah.",
           "Health: Str semua, HP dari gear dan boon, lalu bertahan lewat lifesteal. Dipakai penulisnya untuk run yang lebih aman.",
           "Kapan pindah ke hybrid masih diperdebatkan. Yang mencobanya di level 17 merasa lemah dan baru puas di level 31. Yang lain bilang awal permainannya justru mudah, karena Arc Round terbuka cepat.",
-          "Magic penuh jarang berhasil. Satu pemain memakainya di Dread 60 bersama tim, tapi BootTheSnoot menyebutnya tidak efisien dan menyarankan berhenti di hybrid.",
+          "Magic penuh masih diperdebatkan. BootTheSnoot menyebutnya tidak efisien dan menyarankan berhenti di hybrid, tapi sesudah Fan the Hammer dilemahkan ada pemain yang lebih suka magic di Dread tinggi. Build-nya ada di bawah.",
         ],
         en: [
           "Physical: the highest total damage and the usual advice for solo. It only peaks once the skill tree is full.",
           "Hybrid (Str and Int, no keystone): Live Wire and Arc Round hit hard as well, so the damage is spread more evenly. Strongest in a party, when enemies attack many people. The full build is in the Hybrid sections below.",
           "Health: all Str, with health from gear and boons, staying alive through lifesteal. Its author uses it for safer runs.",
           "When to move to hybrid is still debated. A player who tried it at level 17 found it weak and was only happy at level 31. Others say the early game is easy, because Arc Round opens so soon.",
-          "Full magic rarely works out. One player runs it at Dread 60 with a team, but BootTheSnoot calls it inefficient and says to stop at hybrid.",
+          "Full magic is still debated. BootTheSnoot calls it inefficient and says to stop at hybrid, but since Fan the Hammer was weakened one player prefers magic at high Dread. That build is further down.",
         ],
       },
     },
@@ -209,18 +215,22 @@ export const stormslinger = {
       en: "The nine oaths of the physical build: Might, Thunder, Grounding Wire, Ruin, Tempest, Last Spark, Draw, Smoking Barrel, Iron Sights.",
       butir: {
         id: [
-          "Isi oath begitu segelnya terbuka. Tiap oath memakan Rune dan 1 skill point, jadi dari 44 poin di tree yang penuh, 9 dipakai oath.",
+          "Tiap oath memakan Rune dan 1 skill point, jadi dari 44 poin di tree yang penuh, 9 dipakai oath.",
+          "Seorang pemain senior mendahulukan poin tree, terutama Arc Round dan node magic, dan baru mengisi oath belakangan. Menurutnya cuma oath III, V, dan VIII yang lompatannya besar. Yang lain menganggap VI dan VII sekadar pengisi.",
           "Dua pilihan di satu segel boleh ditukar gratis di lobi, jadi oath tidak menghalangimu mencoba hybrid.",
           "Oath V: Tempest untuk physical, Gun untuk hybrid. Penulis build health bilang dua-duanya boleh.",
           "Oath IX (Dread 60), Iron Sights: +10% crit chance untuk Twin Shot dan Fan the Hammer di 3 Discharge atau lebih.",
           "Di Shrine of Oaths, build health memakai Oath of the Reaper di hutan, lalu Oath of the Hollow Crown di Hollow atau kalau ada Priest.",
+          "Pengganti Oath of Blood sesudah dilemahkan, kata seorang pemain senior: Apothecary selalu kuat, Torrent juga jalan, dan Fang kalau kamu memakai set Alpha.",
         ],
         en: [
-          "Swear each oath as soon as its seal opens. Every oath takes Runes and 1 skill point, so out of the 44 points in a full tree, 9 go to oaths.",
+          "Every oath takes Runes and 1 skill point, so out of the 44 points in a full tree, 9 go to oaths.",
+          "One veteran player puts tree points first, above all Arc Round and the magic nodes, and swears oaths later. In their view only oaths III, V and VIII are big jumps. Others call VI and VII filler.",
           "You can swap between the two options of a seal for free in the lobby, so oaths won't stop you from trying hybrid.",
           "Oath V: Tempest for physical, Gun for hybrid. The health build's author says either works.",
           "Oath IX (Dread 60), Iron Sights: +10% crit chance for Twin Shot and Fan the Hammer at 3 or more Discharge.",
           "At the Shrine of Oaths, the health build takes Oath of the Reaper in the forest, then Oath of the Hollow Crown in the Hollow or with a Priest.",
+          "What replaces Oath of Blood since it was weakened, one veteran player says: Apothecary is always strong, Torrent works too, and Fang if you wear the Alpha set.",
         ],
       },
       foto: [
@@ -272,6 +282,55 @@ export const stormslinger = {
       foto: [
         g("stormslinger-forest-guns", "Dua pistol untuk hutan: Grizzlebore Flintlocks (kiri) dan Tooth and Fang (kanan)", "Two forest guns: Grizzlebore Flintlocks (left) and Tooth and Fang (right)", true),
         g("stormslinger-flintlocks", "Usurper's Flintlocks dan Deepstorm Flintlocks berdampingan", "Usurper's Flintlocks and Deepstorm Flintlocks side by side", true),
+      ],
+    },
+    {
+      nama: t("Build Strength penuh yang tamat Dread 84 sendirian", "The all-Strength build that cleared Dread 84 alone"),
+      id: "Dibagikan seorang pemain pada 27 Desember, bersama layar hasil run-nya: Dread 84 solo dalam 43 turn dan 1 jam 27 menit, dengan pukulan terbesar 282 dari Arc Round.",
+      en: "Shared by one player on 27 December together with the result screen: Dread 84 solo in 43 turns and 1 hour 27 minutes, with a biggest hit of 282 from Arc Round.",
+      butir: {
+        id: [
+          "Stat: 10 sampai 15 Con, sisanya Str. Tanpa Dex. Kalau gear-mu belum ada, mulai 1:1 Con dan Str.",
+          "Oath: Vigor, Quickdraw, Grounding Wire, Iron, Gun, Last Spark, Endless Sky, Smoking Barrel, Iron Sights. Smoking Barrel membuat cooldown Fan the Hammer jadi 1 turn.",
+          "Boon yang ditandai: Catch Your Breath III, lifesteal II, Twin Fates, Thickened Skin III, Piercing Strikes, Spell Sap.",
+          "Gear: The Unworthy Crown atau helm Courier, armor dan kalung Courier, 2 Veinglass Earring, 2 Emerald Ring, senjata Epic, dan jubah yang menambah max HP.",
+          "Ras: Kitsune supaya tahan lama, Hellsworn di party atau bersama Priest. Oath Shrine: Hollow Crown.",
+          "Encounter yang dihindari di Dread 84: Goblin Fort, Rootwarren karena terlalu lama, Tithe Hold, Lure Pools, dan Silt Beds. Jangan pakai Arc Round ke Wraith.",
+        ],
+        en: [
+          "Stats: 10 to 15 Con, the rest into Str. No Dex. Without gear, start with Con and Str 1:1.",
+          "Oaths: Vigor, Quickdraw, Grounding Wire, Iron, Gun, Last Spark, Endless Sky, Smoking Barrel, Iron Sights. Smoking Barrel brings Fan the Hammer down to a 1-turn cooldown.",
+          "Boons to mark: Catch Your Breath III, lifesteal II, Twin Fates, Thickened Skin III, Piercing Strikes, Spell Sap.",
+          "Gear: The Unworthy Crown or a Courier helmet, Courier armour and necklace, 2 Veinglass Earrings, 2 Emerald Rings, an Epic weapon and a cape with max health.",
+          "Race: Kitsune to last longer, Hellsworn in a party or with a Priest. Shrine oath: Hollow Crown.",
+          "Encounters to skip at Dread 84: Goblin Fort, the Rootwarren because it takes too long, Tithe Hold, Lure Pools and Silt Beds. Don't use Arc Round on Wraiths.",
+        ],
+      },
+      foto: [
+        g("stormslinger-tree-strength", "Tree build Strength penuh. Nomornya urutan dari penulisnya, dan angka 12 sampai 18 memang muncul dua kali di gambar aslinya", "The all-Strength tree. The numbers are the author's order, and 12 to 18 do appear twice in the original picture", true),
+        g("unworthy-crown", "The Unworthy Crown", "The Unworthy Crown"),
+      ],
+    },
+    {
+      nama: t("Build magic untuk Dread tinggi", "A magic build for high Dread"),
+      id: "Dari satu pemain yang banyak menjawab di dua utas. Dia sampai ke Undercoil sendirian di Dread 84, belum tamat. Ini build untuk belakangan: pemain lain yang memakai Int penuh sejak awal butuh sekitar 50 turn untuk satu boss.",
+      en: "From one player who answers a lot in two threads. They reached the Undercoil alone at Dread 84, not a clear. It is a late build: another player who went full Int from the start needed about 50 turns for one boss.",
+      butir: {
+        id: [
+          "Stat: 2 Con untuk tiap 1 Int kalau solo atau di Dread tinggi, dan kebalikannya di Dread rendah.",
+          "Oath: Vigor, Thunder, Grounding Wire, Iron, Gun, Last Spark, Draw, Smoking Barrel, Storm King.",
+          "Cara main: selang-seling Live Wire dan Fan the Hammer supaya terus Charged dan dapat giliran tambahan, lalu habiskan giliran itu untuk Arc Round dan Fan the Hammer.",
+          "Ambil Return Fire dan Static Charge dulu, supaya Conductor bisa muncul.",
+        ],
+        en: [
+          "Stats: 2 Con for every 1 Int when solo or at high Dread, and the other way round at low Dread.",
+          "Oaths: Vigor, Thunder, Grounding Wire, Iron, Gun, Last Spark, Draw, Smoking Barrel, Storm King.",
+          "How to play: alternate Live Wire and Fan the Hammer to stay Charged and get extra turns, then spend those turns on Arc Round and Fan the Hammer.",
+          "Take Return Fire and Static Charge first, so that Conductor can show up.",
+        ],
+      },
+      foto: [
+        g("stormslinger-tree-magic", "Tree build magic dengan 9 oath. Garis merah dan biru adalah coretan pemainnya", "The magic tree with all 9 oaths. The red and blue lines were drawn by the player", true),
       ],
     },
     {
