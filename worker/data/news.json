@@ -1,10 +1,26 @@
 {
-  "updatedAt": "2026-12-27T03:01:58.505Z",
+  "updatedAt": "2026-12-27T04:02:11.196Z",
   "counts": {
-    "active": 107,
+    "active": 106,
     "archived": 200
   },
   "articles": [
+    {
+      "game": "zzz",
+      "gameName": "Zenless Zone Zero",
+      "title": {
+        "en": "Random Play | Holographic Trial - Kafka",
+        "id": "Random Play | Holographic Trial - Kafka"
+      },
+      "excerpt": {
+        "en": "\"Caught in the net.\" \"...No escape for you.\"",
+        "id": "\"Caught in the net.\" \"...No escape for you.\""
+      },
+      "image": "https://vod-static.hoyolab.com/4/2026-12-27/transcoded/142136409316170190848_captions.0000000.jpg",
+      "url": "https://www.hoyolab.com/article/47959591",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-27T04:00:01.000Z"
+    },
     {
       "game": "zzz",
       "gameName": "Zenless Zone Zero",
@@ -342,22 +358,6 @@
       "publishedAt": "2026-12-23T04:00:07.000Z"
     },
     {
-      "game": "hsr",
-      "gameName": "Honkai: Star Rail",
-      "title": {
-        "en": "\"Event With Rewards\" Honkai: Star Rail × Zenless Zone Zero Collaboration Strategy Discussion Event",
-        "id": "[Event Berhadiah] Event Diskusi Panduan Strategi Kolaborasi \"Honkai: Star Rail\" × \"Zenless Zone Zero\""
-      },
-      "excerpt": {
-        "en": "Traveler from the Film Reel The phantom of Finality returns once more, and destiny's coercion follows like a shadow. Deep within the anomaly, a traveler from another cosmos eagerly",
-        "id": "Pengembara dari Rol Film Bayangan Finality muncul kembali, ancaman takdir terus membayangi. Jauh di dalam anomali tersebut, seorang pengembara dari alam semesta lain menantikan ked"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/21/b44ef4354aa7d8e9bbd51b6b561454d2_5322580988937759890.jpg",
-      "url": "https://www.hoyolab.com/article/47913650",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-23T04:00:06.000Z"
-    },
-    {
       "game": "tot",
       "gameName": "Tears of Themis",
       "title": {
@@ -370,6 +370,22 @@
       },
       "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/22/2cb6fede78b342303da55b425e4b2e53_5870879245607031715.jpg",
       "url": "https://www.hoyolab.com/article/47913649",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-23T04:00:06.000Z"
+    },
+    {
+      "game": "hsr",
+      "gameName": "Honkai: Star Rail",
+      "title": {
+        "en": "\"Event With Rewards\" Honkai: Star Rail × Zenless Zone Zero Collaboration Strategy Discussion Event",
+        "id": "[Event Berhadiah] Event Diskusi Panduan Strategi Kolaborasi \"Honkai: Star Rail\" × \"Zenless Zone Zero\""
+      },
+      "excerpt": {
+        "en": "Traveler from the Film Reel The phantom of Finality returns once more, and destiny's coercion follows like a shadow. Deep within the anomaly, a traveler from another cosmos eagerly",
+        "id": "Pengembara dari Rol Film Bayangan Finality muncul kembali, ancaman takdir terus membayangi. Jauh di dalam anomali tersebut, seorang pengembara dari alam semesta lain menantikan ked"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/21/b44ef4354aa7d8e9bbd51b6b561454d2_5322580988937759890.jpg",
+      "url": "https://www.hoyolab.com/article/47913650",
       "source": "HoYoLAB",
       "publishedAt": "2026-12-23T04:00:06.000Z"
     },
@@ -1174,22 +1190,6 @@
       "publishedAt": "2026-12-15T10:00:03.000Z"
     },
     {
-      "game": "gi",
-      "gameName": "Genshin Impact",
-      "title": {
-        "en": "\"Contest Season\" Season Opening Announcement",
-        "id": "Pengumuman Dimulainya \"Musim Kontes\""
-      },
-      "excerpt": {
-        "en": "〓Season Duration〓 Preparation Phase: After the Version 7.3 update – 2026/12/17 09:59 Play Phase: 2026/12/17 10:00 – 2027/01/26 03:59 Showcase Phase: 2027/01/26 04:00 – End of Versi",
-        "id": "〓 Waktu Musim 〓 Periode Persiapan: Setelah update Versi 7.3 - 2026/12/17 09:59 Periode Bermain: 2026/12/17 10:00 - 2027/01/26 03:59 Periode Penampilan: 2027/01/26 04:00 - Akhir Ver"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/14/ab189dab91079c9f3027170b88cd13b7_2066063736514837066.jpg",
-      "url": "https://www.hoyolab.com/article/47800870",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-15T09:00:04.000Z"
-    },
-    {
       "game": "wuwa",
       "gameName": "Wuthering Waves",
       "title": {
@@ -1508,22 +1508,6 @@
       "url": "https://www.hoyolab.com/article/47655485",
       "source": "HoYoLAB",
       "publishedAt": "2026-12-04T04:30:04.000Z"
-    },
-    {
-      "game": "zzz",
-      "gameName": "Zenless Zone Zero",
-      "title": {
-        "en": "Version 3.4 Enigma of the Labyrinth Gameplay Update Introduction (Part II)",
-        "id": "Pengenalan Update Gameplay V3.4 \"Labirin Misterius\" (Bagian 2)"
-      },
-      "excerpt": {
-        "en": "Hi, Proxies! In this issue, we'll introduce the new Processing Gold system and the limited-time game mode Enigma of the Labyrinth: Auction Tycoon, both coming in Version 3.4. Let's",
-        "id": "Halo, Proxy! Edisi ini akan memperkenalkan sistem baru \"Kalkulasi Emas\" dan gameplay waktu terbatas \"Labirin Misterius: Juragan Lelang\" di Labirin Misterius versi 3.4. Mari kita si"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/03/0/8701ac3e869e3de91817947c6e7e4560_3420773748381805156.jpeg",
-      "url": "https://www.hoyolab.com/article/47654971",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-04T04:00:04.000Z"
     },
     {
       "game": "hsr",
