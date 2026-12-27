@@ -6943,3 +6943,40 @@ Kode:
 - BARU · **PULL** — hadiah: LUCKY PULL — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
 Catatan AI: Old code LUCKY tidak diambil karena ditandai sebagai kode lama. NEXT CODE AT 5k LIKES adalah target like, bukan kode.
 
+## 2026-12-27 16:07 UTC — API (claude-haiku-5-5)
+Dibaca 3 deskripsi · 6 kode · 6 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **RELEASE** · 1-corrupted-scythe-evolution — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **SCYTHE** · 1-corrupted-scythe-evolution — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **CRATE** · 1-corrupted-scythe-evolution — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **WORLD17** · Throw a Coin — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **NEWYEAR** · Throw a Coin — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **PULAUSULTAN** · Tukang Parkir Simulator — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### 1-corrupted-scythe-evolution · 0 pemain
+Versi 2026-12-27 16:02 UTC · game baru dipantau / potret pertama
+Kode:
+- BARU · **RELEASE** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **SCYTHE** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **CRATE** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### Throw a Coin · 3329 pemain · [deskripsi](https://www.roblox.com/games/115681808123944/)
+Versi 2026-12-27 16:02 UTC · berubah +2/−2 baris
+  + `NEW: World 17 and two new codes!`
+  + `USE CODES: WORLD17, NEWYEAR`
+  − `NEW: World 16 (Christmas World), Santa and two new codes!`
+  − `USE CODE: WORLD16`
+Kode:
+- BARU · **WORLD17** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **NEWYEAR** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### Tukang Parkir Simulator · 1890 pemain · [deskripsi](https://www.roblox.com/games/106431382581460/)
+Versi 2026-12-27 16:02 UTC · berubah +2/−2 baris
+  + `✈️ ZONE 7 IS NOW OUT!: Sultan Island`
+  + `🤑 NEW CODE : PULAUSULTAN 🤑`
+  − `✈️ ZONE 6 IS NOW OUT!: International Airport`
+  − `🤑 NEW CODE : PARKIRLIAR 🤑`
+Kode:
+- BARU · **PULAUSULTAN** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+

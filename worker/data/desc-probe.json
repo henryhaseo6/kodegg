@@ -28597,6 +28597,16 @@
    "tulis": "WORLD16",
    "pertama": 1797782723862,
    "terakhir": "2026-12-27"
+  },
+  "world17": {
+   "tulis": "WORLD17",
+   "pertama": 1798387598630,
+   "terakhir": "2026-12-27"
+  },
+  "newyear": {
+   "tulis": "NEWYEAR",
+   "pertama": 1798387598630,
+   "terakhir": "2026-12-27"
   }
  },
  "one-fruit-simulator": {
@@ -116187,6 +116197,17 @@
   "wear": {
    "tulis": "Wear",
    "pertama": 1798359392361,
+   "terakhir": "2026-12-27"
+  },
+  "sultan": {
+   "tulis": "Sultan",
+   "pertama": 1798387598630,
+   "terakhir": "2026-12-27",
+   "sudahPunya": true
+  },
+  "pulausultan": {
+   "tulis": "PULAUSULTAN",
+   "pertama": 1798387598630,
    "terakhir": "2026-12-27"
   }
  },

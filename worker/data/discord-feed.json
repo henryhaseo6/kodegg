@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T15:01:26.879Z",
+ "updatedAt": "2026-12-27T16:01:26.831Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -31,8 +31,8 @@
   "1583708059933614231": "1586417674823536712",
   "1583710403215630387": "1586705142177210583",
   "1583839939781599292": "1586636845876256868",
-  "1584088213268594859": "1586645833766535288",
-  "1584114733475438642": "1586760126659039305",
+  "1584088213268594859": "1586766450658378032",
+  "1584114733475438642": "1586774338634260602",
   "1584467313623699549": "1586294402022641778",
   "1584487925129805874": "1586596512367120387",
   "1584636479571886150": "1586697153756135567",
@@ -42,51 +42,6 @@
   "1586003492919709857": "1586626966075867340"
  },
  "pesan": [
-  {
-   "id": "1584934795828404385",
-   "waktu": "2026-12-22T13:46:31.992Z",
-   "game": "build-an-army",
-   "platform": "roblox",
-   "server": "Guff Inco.",
-   "url": "https://discord.com/channels/1569721273779753062/1569722216608825475/1584930140159217675",
-   "channelAsal": "Guff Inco. #announcements",
-   "kode": [],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "Congratulations <@938244665877102592>, <@1402252062795763722>, <@1330127557219188750>, <@1319494976140349460>, <@715614714352369714>! You won the **1 Inverted Mammoth**!",
-   "ai": true
-  },
-  {
-   "id": "1584934827306516581",
-   "waktu": "2026-12-22T13:48:15.138Z",
-   "game": "build-an-army",
-   "platform": "roblox",
-   "server": "Guff Inco.",
-   "url": "https://discord.com/channels/1569721273779753062/1569722216608825475/1584930572784898179",
-   "channelAsal": "Guff Inco. #announcements",
-   "kode": [],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "Make sure to claim within 12 hrs by messaging <@427481828451024899> or your prize will be rerolled!",
-   "ai": true
-  },
-  {
-   "id": "1584934932625756211",
-   "waktu": "2026-12-22T14:00:12.572Z",
-   "game": "throw-an-egg-into-space",
-   "platform": "roblox",
-   "server": "Throw An Egg Into Space",
-   "url": "https://discord.com/channels/1576959632059138091/1576959633636196359/1584933581921452093",
-   "channelAsal": "Throw An Egg Into Space #announcements",
-   "kode": [],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "thx",
-   "ai": true
-  },
   {
    "id": "1584935014645243916",
    "waktu": "2026-12-22T13:57:46.466Z",
@@ -16516,7 +16471,8 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "@here There is a new post on Facebook: https://www.facebook.com/photo.php?fbid=1172271302083667&set=a.244977714813035&type=3 How are you enjoying Wintertide Celebration so far? ❄️ Share your suggestions in the comments below How are you enjoying Wintertide Celebration so far? ❄️ ",
-   "ai": true
+   "ai": true,
+   "dihapus": true
   },
   {
    "id": "1586747237885546658",
@@ -16616,6 +16572,48 @@
     }
    ],
    "cuplikan": "## 🎉 คนใต้เนทีฟ ยอดเข้าเล่นทะลุ 60 ล้านครั้งแล้ววว! ❤️ 🌴 ขอบคุณทุกคนที่พาเรามาถึงตรงนี้ ไปกันต่อออออ ใครที่บอก “อีกตัวแล้วนอน” จนฟ้าสว่าง เดฟเพิ่มตั๋วออโต้จาก 10 เป็น **12 ใบ** ไปนอนกันบ้างนะ 😂 🎁 โค้ด `THX60M` 🔥 **200,000 คนแรกเท่านั้น!** 🍚 คูปองข้าว 2 ใบ 💧 คูปองน้ำ 2 ใบ \ud83c",
+   "ai": true
+  },
+  {
+   "id": "1586766450658378032",
+   "waktu": "2026-12-27T15:23:22.532000+00:00",
+   "game": "wos",
+   "platform": "mobile",
+   "server": "Whiteout Survival",
+   "url": "https://discord.com/channels/973157270554804264/973163367118282802/1586739924562874450",
+   "channelAsal": "Whiteout Survival #📱social_media_feed",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "@here There is a new post on Facebook: https://www.facebook.com/photo.php?fbid=1172271302083667&set=a.244977714813035&type=3 How are you enjoying Wintertide Celebration so far? ❄️ Share your suggestions in the comments below How are you enjoying Wintertide Celebration so far? ❄️ "
+  },
+  {
+   "id": "1586772097148002408",
+   "waktu": "2026-12-27T15:45:30.801Z",
+   "game": "roll-for-cars",
+   "platform": "roblox",
+   "server": "Roll for Cars",
+   "url": "https://discord.com/channels/1561382357146144938/1579176385665179851/1586772021822365859",
+   "channelAsal": "Roll for Cars #sub-announcements",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "<@&1577383699199164661> Don't forget to verify with RoVer in order to participate in Giveaways and Discord server events!",
+   "ai": true
+  },
+  {
+   "id": "1586774338634260602",
+   "waktu": "2026-12-27T15:51:59.828Z",
+   "game": "volleyballlegends",
+   "platform": "roblox",
+   "server": "Volleyball Legends",
+   "url": "https://discord.com/channels/1328110081136398427/1328110082226913470/1586773653519994940",
+   "channelAsal": "Volleyball Legends #announcements",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "@everyone ARE WE READY FOR THE STYLE REVEAL?? 🤡 ♦️ ♣️ https://www.youtube.com/watch?v=zvxz2HzCcwY BE THERE AT <t:1798387200:t> (<t:1798387200:R>) ALSO LUCKY SPIN HANDOUT IS NOW LIVE!! Don't miss out! WHO WILL RETURN TODAY?! Wait...who is that?",
    "ai": true
   }
  ]

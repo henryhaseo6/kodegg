@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T15:21:12.528Z",
+ "updatedAt": "2026-12-27T16:07:32.062Z",
  "v": 1,
  "jadwal": {
   "1-anime-speed": [
@@ -128,8 +128,14 @@
    {
     "id": "3672440971504779824",
     "judul": "+1 Speed Evolve Admin",
-    "mulai": "2026-12-27T16:00:53.764Z",
+    "mulai": "2026-12-27T16:10:53.764Z",
     "akhir": "2026-12-27T17:00:53.764Z"
+   },
+   {
+    "id": "6326751040697926241",
+    "judul": "Speed Evolve Admin Abuse",
+    "mulai": "2027-01-03T16:00:02.494Z",
+    "akhir": "2027-01-03T17:00:02.494Z"
    }
   ],
   "1-speed-keyboard-escape": [
@@ -633,23 +639,15 @@
   "cast-for-fish": [
    {
     "id": "6729265248817251000",
-    "judul": "NEW UPDATE",
+    "judul": "NEW YEAR’S EVENT",
     "mulai": "2027-01-02T14:00:38.147Z",
     "akhir": "2027-01-03T14:00:38.147Z"
-   }
-  ],
-  "catch-a-pet-and-ride-it": [
-   {
-    "id": "502770029652214380",
-    "judul": null,
-    "mulai": "2026-12-27T16:00:52.035Z",
-    "akhir": "2026-12-27T16:45:52.035Z"
    }
   ],
   "catch-and-tame": [
    {
     "id": "7529127547429323404",
-    "judul": "New Update!",
+    "judul": "New Year's Event!",
     "mulai": "2026-12-27T19:00:53.902Z",
     "akhir": "2026-12-28T20:00:53.902Z"
    },
@@ -738,12 +736,12 @@
     "akhir": "2027-01-09T13:00:33.219Z"
    }
   ],
-  "cook-and-sell": [
+  "conquer-europe-ww-2": [
    {
-    "id": "405712517174788732",
-    "judul": "New Shop Layout!",
-    "mulai": "2026-12-27T16:00:00.000Z",
-    "akhir": "2026-12-30T16:00:00.000Z"
+    "id": "8063568482595373681",
+    "judul": "New Techs Update",
+    "mulai": "2026-12-28T10:00:00.000Z",
+    "akhir": "2027-01-11T10:00:00.000Z"
    }
   ],
   "cookie-playground": [
@@ -824,20 +822,12 @@
     "akhir": "2027-01-02T23:30:09.674Z"
    }
   ],
-  "deep-clean-asmr": [
-   {
-    "id": "2648129222377341712",
-    "judul": "NEW CLEANING LEVELS",
-    "mulai": "2026-12-27T16:00:16.905Z",
-    "akhir": "2027-01-02T19:00:16.905Z"
-   }
-  ],
   "deep-fishing": [
    {
-    "id": "2720719370247602957",
-    "judul": "CRYSTAL and FISH",
-    "mulai": "2026-12-27T16:00:58.105Z",
-    "akhir": "2026-12-31T16:00:58.105Z"
+    "id": "4051638196069597963",
+    "judul": "Don't get SWALLOWED",
+    "mulai": "2027-01-03T16:00:56.811Z",
+    "akhir": "2027-01-08T16:00:56.811Z"
    }
   ],
   "defeat-anime-rng": [
@@ -932,8 +922,8 @@
    {
     "id": "2974279501592265318",
     "judul": "NEW CRATES + CARS",
-    "mulai": "2026-12-27T18:00:43.948Z",
-    "akhir": "2026-12-29T00:00:43.948Z"
+    "mulai": "2026-12-30T17:00:43.948Z",
+    "akhir": "2026-12-31T00:00:43.948Z"
    }
   ],
   "drop-an-egg-to-the-core": [
@@ -1041,7 +1031,7 @@
   "fish-for-space-animals": [
    {
     "id": "8433875786852860515",
-    "judul": "NEW YEAR + ADMIN ABUSE",
+    "judul": "NEW YEAR + UPDATE",
     "mulai": "2027-01-02T15:00:14.856Z",
     "akhir": "2027-01-05T15:00:14.856Z"
    }
@@ -1494,6 +1484,20 @@
     "judul": "WINTER EVENT WEEK 6",
     "mulai": "2027-01-03T17:00:10.961Z",
     "akhir": "2027-01-07T23:22:10.961Z"
+   }
+  ],
+  "ninja-time": [
+   {
+    "id": "4698258549118206610",
+    "judul": null,
+    "mulai": "2027-01-01T19:00:02.571Z",
+    "akhir": "2027-01-08T07:00:02.571Z"
+   },
+   {
+    "id": "7905984079913419437",
+    "judul": "NEW UPDATE",
+    "mulai": "2027-01-08T19:00:02.571Z",
+    "akhir": "2027-01-14T18:30:02.571Z"
    }
   ],
   "noob-experiment-warzone": [
@@ -2218,6 +2222,12 @@
     "judul": "NEW YEARS EVE ADMIN ABUSE",
     "mulai": "2026-12-31T14:30:36.846Z",
     "akhir": "2026-12-31T15:30:36.846Z"
+   },
+   {
+    "id": "3027112947324420710",
+    "judul": "WORLD 18 + ADMIN ABUSE",
+    "mulai": "2027-01-03T15:00:00.000Z",
+    "akhir": "2027-01-10T15:00:00.000Z"
    }
   ],
   "throw-an-egg-into-space": [
@@ -2514,14 +2524,6 @@
     "judul": "WORLD BOSS UPDATE",
     "mulai": "2026-12-24T20:30:36.612Z",
     "akhir": "2026-12-30T21:30:36.612Z"
-   }
-  ],
-  "1-power-fruit-evolution": [
-   {
-    "id": "6108782719186108976",
-    "judul": "AA + Awakenings",
-    "mulai": "2026-12-27T14:30:14.105Z",
-    "akhir": "2026-12-27T15:30:14.105Z"
    }
   ],
   "1-power-per-click": [
@@ -3018,14 +3020,6 @@
     "akhir": "2027-01-01T00:00:49.849Z"
    }
   ],
-  "be-a-lucky-block": [
-   {
-    "id": "2586273792370278992",
-    "judul": "NEXT UPDATE?!",
-    "mulai": "2026-12-26T14:00:00.000Z",
-    "akhir": "2026-12-27T16:00:00.000Z"
-   }
-  ],
   "be-npc-or-die": [
    {
     "id": "2412529044791886423",
@@ -3454,14 +3448,6 @@
     "akhir": "2027-01-10T20:18:43.481Z"
    }
   ],
-  "capybara-evolution": [
-   {
-    "id": "6530869750990504508",
-    "judul": "NEXT UPDATE?!",
-    "mulai": "2026-12-26T14:00:00.000Z",
-    "akhir": "2026-12-27T16:00:00.000Z"
-   }
-  ],
   "capybaras-vs-plants": [
    {
     "id": "9132693574308201082",
@@ -3630,14 +3616,6 @@
     "akhir": "2026-12-31T10:59:05.168Z"
    }
   ],
-  "clone-to-steal-eggs": [
-   {
-    "id": "1129840761569935980",
-    "judul": "NEXT UPDATE?!",
-    "mulai": "2026-12-26T14:00:00.000Z",
-    "akhir": "2026-12-27T16:00:00.000Z"
-   }
-  ],
   "clover-retribution": [
    {
     "id": "6318947783187497554",
@@ -3684,15 +3662,9 @@
   ],
   "conquer-europe-ww-2": [
    {
-    "id": "4102130602514448944",
-    "judul": "Winter Update",
-    "mulai": "2026-12-11T21:30:00.000Z",
-    "akhir": "2027-01-01T21:30:00.000Z"
-   },
-   {
-    "id": "7362443515917369904",
-    "judul": "Front Lines Update",
-    "mulai": "2026-12-21T15:00:00.000Z",
+    "id": "4784162129473307271",
+    "judul": "2x XP New Year Event",
+    "mulai": "2026-12-27T10:53:00.000Z",
     "akhir": "2027-01-04T15:00:00.000Z"
    }
   ],
@@ -3710,6 +3682,12 @@
     "judul": "Cooking Ranks!",
     "mulai": "2026-12-26T13:00:47.909Z",
     "akhir": "2026-12-29T18:00:47.909Z"
+   },
+   {
+    "id": "405712517174788732",
+    "judul": "New Shop Layout!",
+    "mulai": "2026-12-27T16:00:00.000Z",
+    "akhir": "2026-12-30T16:00:00.000Z"
    },
    {
     "id": "786050233193857644",
@@ -3900,6 +3878,22 @@
     "akhir": "2026-12-27T20:00:49.113Z"
    }
   ],
+  "deep-clean-asmr": [
+   {
+    "id": "2648129222377341712",
+    "judul": "NEW CLEANING LEVELS",
+    "mulai": "2026-12-27T16:00:16.905Z",
+    "akhir": "2027-01-02T19:00:16.905Z"
+   }
+  ],
+  "deep-fishing": [
+   {
+    "id": "2720719370247602957",
+    "judul": "CRYSTAL and FISH",
+    "mulai": "2026-12-27T16:00:58.105Z",
+    "akhir": "2026-12-31T16:00:58.105Z"
+   }
+  ],
   "defeat-anime-rng": [
    {
     "id": "8502392790072820307",
@@ -3938,22 +3932,6 @@
     "judul": "CHRISTMAS UPD + AA",
     "mulai": "2026-12-25T16:00:33.044Z",
     "akhir": "2026-12-28T14:00:33.044Z"
-   }
-  ],
-  "detective-duck": [
-   {
-    "id": "2516914976717931077",
-    "judul": "[SPACESHIP] WEEKLY CASE",
-    "mulai": "2026-12-26T16:00:48.905Z",
-    "akhir": "2026-12-27T16:00:48.905Z"
-   }
-  ],
-  "dig-the-desert": [
-   {
-    "id": "8567242349239992892",
-    "judul": "MARS",
-    "mulai": "2026-12-26T16:00:12.565Z",
-    "akhir": "2026-12-27T16:00:12.565Z"
    }
   ],
   "dinosaur-simulator": [
@@ -5526,6 +5504,14 @@
     "akhir": "2026-12-29T09:55:50.041Z"
    }
   ],
+  "ninja-time": [
+   {
+    "id": "557788218995638944",
+    "judul": "CHRISTMAS UPDATE [PART 1]",
+    "mulai": "2026-12-27T04:20:49.141Z",
+    "akhir": "2026-12-28T17:20:49.141Z"
+   }
+  ],
   "noob-experiment-warzone": [
    {
     "id": "1430581520608920117",
@@ -6330,12 +6316,6 @@
   ],
   "roll-for-cars": [
    {
-    "id": "1269686237915120401",
-    "judul": "ADMIN ABUSE 4",
-    "mulai": "2026-12-27T15:00:37.903Z",
-    "akhir": "2026-12-27T16:00:37.903Z"
-   },
-   {
     "id": "4979015862328623789",
     "judul": "UPDATE 2.9",
     "mulai": "2026-12-27T15:00:37.903Z",
@@ -7028,14 +7008,6 @@
     "akhir": "2027-01-01T05:55:28.680Z"
    }
   ],
-  "the-presentation-experience": [
-   {
-    "id": "1511094124267307682",
-    "judul": "2X Passive Points",
-    "mulai": "2026-12-26T16:00:02.680Z",
-    "akhir": "2026-12-27T16:00:02.680Z"
-   }
-  ],
   "the-vampire-legacies-2": [
    {
     "id": "4849856983368598147",
@@ -7050,14 +7022,6 @@
     "judul": "HUGE UPDATE",
     "mulai": "2026-12-24T17:00:08.350Z",
     "akhir": "2027-01-29T18:00:08.350Z"
-   }
-  ],
-  "throw-a-coin": [
-   {
-    "id": "3027112947324420710",
-    "judul": "WORLD 17 + ADMIN ABUSE",
-    "mulai": "2026-12-27T15:00:00.000Z",
-    "akhir": "2027-01-03T15:00:00.000Z"
    }
   ],
   "throw-an-egg-into-space": [

@@ -1,61 +1,10 @@
 {
-  "updatedAt": "2026-12-27T15:01:50.732Z",
+  "updatedAt": "2026-12-27T16:01:52.284Z",
   "counts": {
-    "active": 60,
+    "active": 58,
     "archived": 200
   },
   "events": [
-    {
-      "game": "hsr",
-      "gameName": "Honkai: Star Rail",
-      "type": "event",
-      "typeName": "Notices",
-      "title": {
-        "en": "Discord \"Account Linking Check-In Event\" Reminder",
-        "id": "Pengingat \"Event Check In Penghubungan Akun\" Discord"
-      },
-      "subtitle": {
-        "en": "Discord \"Account Linking Check-In Event\" Reminder",
-        "id": "Pengingat \"Event Check In Penghubungan Akun\" Discord"
-      },
-      "desc": {
-        "en": "Dear Trailblazers, With the release of Version 4.8 \"Traveler from the Film Reel,\" the Discord \"Account Linking Check-In\" event has been updated with a brand-new batch of redemption codes! What are you waiting for? Head over to Discord to link your account and join the official Discord server to claim your rewards! Link account Important Reminder: Trailblazers who link their accounts for the first time will also receive an extra 30 Stellar Jades.",
-        "id": "Dear Trailblazer, Seiring dengan rilisnya Versi 4.8 \"Pengembara dari Rol Film\", event \"Check In Penghubungan Akun\" Discord telah memperbarui sekumpulan kode penukaran baru! Tunggu apa lagi? Segera menuju Discord untuk menyelesaikan penghubungan akun, dan bergabunglah dengan server Discord resmi untuk mengambil hadiah! Buka halaman penghubungan Pengingat Penting: Trailblazer yang pertama kali menyelesaikan penghubungan akun juga akan memperoleh tambahan 30 Stellar Jade."
-      },
-      "image": "https://sdk.hoyoverse.com/upload/ann/2026/12/10/908595270fb0f379f3beaab2eeb8b386_2867094685869175493_transformed.png",
-      "startsAt": "2026-12-23T08:00:00.000Z",
-      "endsAt": "2026-12-27T15:59:59.000Z",
-      "postedAt": "2026-12-23T08:00:00.000Z",
-      "characters": [],
-      "weapons": [],
-      "rewards": [],
-      "source": "HoYoverse",
-      "url": "https://hsr.hoyoverse.com/en/news"
-    },
-    {
-      "game": "gi",
-      "gameName": "Genshin Impact",
-      "type": "event",
-      "typeName": null,
-      "title": {
-        "en": "Primogem Rewards: Participate in Anastasya and Danica's Topic Discussions and Earn Primogems",
-        "id": "[Berhadiah Primogem] Ikuti Diskusi Bertema Anastasya dan Danica untuk Memenangkan Primogem"
-      },
-      "subtitle": "",
-      "desc": {
-        "en": "Olah! Hello, Traveler~ Join the discussion to get guaranteed avatar frames, and for a chance to win Primogems~ Anastasya Topic Discussion \"There is a plant in Snezhnaya called the Frostfairy Flower, which blooms in its season, no matter how",
-        "id": "Olah~ Apa kabar, Traveler? Ikuti diskusinya untuk langsung mendapatkan Bingkai Avatar, serta kesempatan memenangkan Primogem~ Diskusi Tema Anastasya \"Di Snezhnaya, ada tanaman yang disebut 'Frostfairy Flower'. Seberapa pun dahsyat dan kejam"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/15/84abf5129e277d603890f3963db55061_7112793341443269130.png",
-      "startsAt": "2026-12-16T02:00:00.000Z",
-      "endsAt": "2026-12-27T15:59:59.000Z",
-      "postedAt": "2026-12-16T02:00:07.000Z",
-      "characters": [],
-      "weapons": [],
-      "rewards": [],
-      "source": "HoYoLAB",
-      "url": "https://www.hoyolab.com/article/47808674"
-    },
     {
       "game": "gi",
       "gameName": "Genshin Impact",
@@ -198,7 +147,7 @@
       },
       "image": "https://sdk.hoyoverse.com/upload/ann/2026/12/03/3e07db07365ed33c172f3dd505f6b92a_589675550910185674_transformed.jpg",
       "startsAt": "2026-12-14T04:00:00.000Z",
-      "endsAt": "2026-12-30T15:59:59.000Z",
+      "endsAt": "2026-12-30T22:59:59.000Z",
       "postedAt": "2026-12-14T04:00:00.000Z",
       "characters": [],
       "weapons": [],
@@ -384,30 +333,6 @@
       "url": "https://www.hoyolab.com/article/47788146"
     },
     {
-      "game": "gi",
-      "gameName": "Genshin Impact",
-      "type": "event",
-      "typeName": null,
-      "title": {
-        "en": "Version 7.3 Share HoYoverse Top-Up Center Event: Win Primogems, Phase 1",
-        "id": "Event Berbagi Top-Up Center HoYoverse Versi 7.3 untuk Memenangkan Primogem — Tahap 1"
-      },
-      "subtitle": "",
-      "desc": {
-        "en": "Olah! Hello, Traveler~ The official HoYoverse Top-Up Center for Genshin Impact is now live in Version 7.3! Make a top-up at the Top-Up Center and you'll receive Primogems ×300 if this is your first purchase since the release of Version \"Lun",
-        "id": "Olah! Apa kabar, Traveler? Top-Up Center resmi HoYoverse untuk Genshin Impact Versi 7.3 telah hadir! Kunjungi Top-Up Center dan dapatkan Primogem ×300 untuk top-up pertamamu sejak Versi \"Candra VI\" dirilis! Kamu juga bisa menikmati"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/15/309c7e8c3cb8b2827012ad45a3dccdd3_3796222597680130316.jpg",
-      "startsAt": "2026-12-16T02:00:00.000Z",
-      "endsAt": "2027-01-04T15:59:59.000Z",
-      "postedAt": "2026-12-16T02:00:11.000Z",
-      "characters": [],
-      "weapons": [],
-      "rewards": [],
-      "source": "HoYoLAB",
-      "url": "https://www.hoyolab.com/article/47808675"
-    },
-    {
       "game": "zzz",
       "gameName": "Zenless Zone Zero",
       "type": "event",
@@ -434,6 +359,30 @@
     {
       "game": "gi",
       "gameName": "Genshin Impact",
+      "type": "event",
+      "typeName": null,
+      "title": {
+        "en": "Version 7.3 Share HoYoverse Top-Up Center Event: Win Primogems, Phase 1",
+        "id": "Event Berbagi Top-Up Center HoYoverse Versi 7.3 untuk Memenangkan Primogem — Tahap 1"
+      },
+      "subtitle": "",
+      "desc": {
+        "en": "Olah! Hello, Traveler~ The official HoYoverse Top-Up Center for Genshin Impact is now live in Version 7.3! Make a top-up at the Top-Up Center and you'll receive Primogems ×300 if this is your first purchase since the release of Version \"Lun",
+        "id": "Olah! Apa kabar, Traveler? Top-Up Center resmi HoYoverse untuk Genshin Impact Versi 7.3 telah hadir! Kunjungi Top-Up Center dan dapatkan Primogem ×300 untuk top-up pertamamu sejak Versi \"Candra VI\" dirilis! Kamu juga bisa menikmati"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/15/309c7e8c3cb8b2827012ad45a3dccdd3_3796222597680130316.jpg",
+      "startsAt": "2026-12-16T02:00:00.000Z",
+      "endsAt": "2027-01-04T15:59:59.000Z",
+      "postedAt": "2026-12-16T02:00:11.000Z",
+      "characters": [],
+      "weapons": [],
+      "rewards": [],
+      "source": "HoYoLAB",
+      "url": "https://www.hoyolab.com/article/47808675"
+    },
+    {
+      "game": "gi",
+      "gameName": "Genshin Impact",
       "type": "banner",
       "typeName": "Event",
       "title": {
@@ -450,7 +399,7 @@
       },
       "image": "https://sdk.hoyoverse.com/upload/ann/2026/12/03/b6853f032fb09cb2b643964c18e80467_3774562794291537879_transformed.jpg",
       "startsAt": "2026-12-14T04:00:00.000Z",
-      "endsAt": "2027-01-05T09:59:00.000Z",
+      "endsAt": "2027-01-05T16:59:00.000Z",
       "postedAt": "2026-12-14T04:00:00.000Z",
       "characters": [],
       "weapons": [],
@@ -477,7 +426,7 @@
       },
       "image": "https://sdk.hoyoverse.com/upload/ann/2026/12/03/21950242dbca340cba011181ad3c433a_272234883063065089_transformed.jpg",
       "startsAt": "2026-12-14T04:00:00.000Z",
-      "endsAt": "2027-01-05T09:59:00.000Z",
+      "endsAt": "2027-01-05T16:59:00.000Z",
       "postedAt": "2026-12-14T04:00:00.000Z",
       "characters": [],
       "weapons": [],
@@ -504,7 +453,7 @@
       },
       "image": "https://sdk.hoyoverse.com/upload/ann/2026/12/09/6a4b2f5dda237ccec23fa888d4057c94_3102694493107309613_transformed.jpg",
       "startsAt": "2026-12-14T04:00:00.000Z",
-      "endsAt": "2027-01-05T09:59:00.000Z",
+      "endsAt": "2027-01-05T16:59:00.000Z",
       "postedAt": "2026-12-14T04:00:00.000Z",
       "characters": [],
       "weapons": [],
@@ -1209,7 +1158,7 @@
       },
       "image": "https://sdk.hoyoverse.com/upload/ann/2026/12/03/e56eefd79d6dfb55a4899aac18d37c31_2798811161843866994_transformed.jpg",
       "startsAt": "2026-12-14T04:00:00.000Z",
-      "endsAt": "2027-01-26T06:59:59.000Z",
+      "endsAt": "2027-01-26T13:59:59.000Z",
       "postedAt": "2026-12-14T04:00:00.000Z",
       "characters": [],
       "weapons": [],
@@ -1236,7 +1185,7 @@
       },
       "image": "https://sdk.hoyoverse.com/upload/ann/2026/10/22/1848aa6ab1abbbfd8d5635f931dd8076_3177586817696557418_transformed.png",
       "startsAt": "2026-11-02T04:00:00.000Z",
-      "endsAt": "2027-01-26T06:59:59.000Z",
+      "endsAt": "2027-01-26T13:59:59.000Z",
       "postedAt": "2026-11-02T04:00:00.000Z",
       "characters": [],
       "weapons": [],
@@ -1564,6 +1513,31 @@
     }
   ],
   "archive": [
+    {
+      "game": "gi",
+      "gameName": "Genshin Impact",
+      "type": "event",
+      "typeName": null,
+      "title": {
+        "en": "Primogem Rewards: Participate in Anastasya and Danica's Topic Discussions and Earn Primogems",
+        "id": "[Berhadiah Primogem] Ikuti Diskusi Bertema Anastasya dan Danica untuk Memenangkan Primogem"
+      },
+      "subtitle": "",
+      "desc": {
+        "en": "Olah! Hello, Traveler~ Join the discussion to get guaranteed avatar frames, and for a chance to win Primogems~ Anastasya Topic Discussion \"There is a plant in Snezhnaya called the Frostfairy Flower, which blooms in its season, no matter how",
+        "id": "Olah~ Apa kabar, Traveler? Ikuti diskusinya untuk langsung mendapatkan Bingkai Avatar, serta kesempatan memenangkan Primogem~ Diskusi Tema Anastasya \"Di Snezhnaya, ada tanaman yang disebut 'Frostfairy Flower'. Seberapa pun dahsyat dan kejam"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/15/84abf5129e277d603890f3963db55061_7112793341443269130.png",
+      "startsAt": "2026-12-16T02:00:00.000Z",
+      "endsAt": "2026-12-27T15:59:59.000Z",
+      "postedAt": "2026-12-16T02:00:07.000Z",
+      "characters": [],
+      "weapons": [],
+      "rewards": [],
+      "source": "HoYoLAB",
+      "url": "https://www.hoyolab.com/article/47808674",
+      "archivedAt": "2026-12-27T16:01:52.284Z"
+    },
     {
       "game": "zzz",
       "gameName": "Zenless Zone Zero",
@@ -6763,31 +6737,6 @@
       "source": "HoYoLAB",
       "url": "https://www.hoyolab.com/article/46059455",
       "archivedAt": "2026-08-02T16:02:56.507Z"
-    },
-    {
-      "game": "tot",
-      "gameName": "Tears of Themis",
-      "type": "event",
-      "typeName": null,
-      "title": {
-        "en": "Romantic Gift",
-        "id": "Romantic Gift"
-      },
-      "subtitle": "",
-      "desc": {
-        "en": "Love comes right on time, destined to last a lifetime. On 2026/7/22, the Romantic Gift limited-time event begins! ✦ Event Period 2026/7/22 11:00 - 8/1 04:00 (UTC+9) ✦ Event Details During the event, Attorneys can consume AP to participate i",
-        "id": "Love comes right on time, destined to last a lifetime. On 2026/7/22, the Romantic Gift limited-time event begins! ✦ Event Period 2026/7/22 11:00 - 8/1 04:00 (UTC+9) ✦ Event Details During the event, Attorneys can consume AP to participate i"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/07/13/d0466e0f860ba83e980a382be64d679a_8656960317886833501.jpg",
-      "startsAt": "2026-07-22T02:00:00.000Z",
-      "endsAt": "2026-07-31T19:00:00.000Z",
-      "postedAt": "2026-07-20T03:00:03.000Z",
-      "characters": [],
-      "weapons": [],
-      "rewards": [],
-      "source": "HoYoLAB",
-      "url": "https://www.hoyolab.com/article/45927315",
-      "archivedAt": "2026-07-31T19:02:05.081Z"
     }
   ]
 }

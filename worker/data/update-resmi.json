@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T15:51:55.826Z",
+ "updatedAt": "2026-12-27T16:07:32.055Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -2700,6 +2700,21 @@
   ],
   "conquer-europe-ww-2": [
    {
+    "id": "1586698408428137704",
+    "waktu": "2026-12-27T10:53:00.000Z",
+    "url": "https://www.roblox.com/events/4784162129473307271",
+    "jenis": "event",
+    "sampai": "2027-01-04",
+    "judul": {
+     "id": "2x XP New Year Event: XP ganda untuk awali 2027",
+     "en": "2x XP New Year Event: double XP to start 2027"
+    },
+    "isi": {
+     "id": "Dapatkan XP ganda untuk setiap kill, city, country, dan win. Ada juga hydrogen bomb, drones, poison gas, dan bridges baru untuk dicoba.",
+     "en": "Earn double XP for every kill, city, country and win. There are also the new hydrogen bomb, drones, poison gas and bridges to try."
+    }
+   },
+   {
     "id": "1584586240819644867",
     "waktu": "2026-12-21T15:00:00.000Z",
     "url": "https://www.roblox.com/events/7362443515917369904",
@@ -3230,6 +3245,22 @@
     "isi": {
      "id": "Mode dekorasi Christmas menghadirkan dunia baru bertema Natal, salju, dan dekorasi kue bertema Christmas.",
      "en": "Christmas Decorating Mode adds a new Christmas-inspired world, snowfall, and new cake decorations."
+    }
+   }
+  ],
+  "deep-clean-asmr": [
+   {
+    "id": "1586775738412279522",
+    "waktu": "2026-12-27T16:00:16.905Z",
+    "url": "https://www.roblox.com/events/2648129222377341712",
+    "jenis": "update",
+    "judul": {
+     "id": "Level pembersihan baru: fish tank dan hairbrush",
+     "en": "New cleaning levels: fish tank and hairbrush"
+    },
+    "isi": {
+     "id": "Update berikutnya membawa 2+ level pembersihan baru, termasuk membersihkan fish tank yang sangat kotor dan memulihkan hairbrush yang penuh rambut.",
+     "en": "The next update brings 2+ new cleaning levels, including cleaning a filthy fish tank and restoring a gross, hair-filled hairbrush."
     }
    }
   ],
@@ -11349,6 +11380,21 @@
   ],
   "volleyballlegends": [
    {
+    "id": "1586774338634260602",
+    "waktu": "2026-12-27T15:51:59.828Z",
+    "url": "https://discord.com/channels/1328110081136398427/1328110082226913470/1586773653519994940",
+    "jenis": "event",
+    "sampai": "2026-12-27",
+    "judul": {
+     "id": "Lucky Style Spin Handout",
+     "en": "Lucky Style Spin Handout"
+    },
+    "isi": {
+     "id": "Event Lucky Style Spin Handout sedang berlangsung pada 27 Desember 2026.",
+     "en": "The Lucky Style Spin Handout event is live on 27 December 2026."
+    }
+   },
+   {
     "id": "1586429816473911478",
     "waktu": "2026-12-26T17:01:28.308Z",
     "url": "https://discord.com/channels/1328110081136398427/1358889836098093180/1586428749526868119",
@@ -13772,7 +13818,13 @@
   "1586756246084657194": "d80b9dba4ccf",
   "1586760568013529752": "745294422503",
   "1586760726989577158": "5f0a4d719e10",
-  "1586772097148002408": "0051075f2875"
+  "1586772097148002408": "0051075f2875",
+  "1586760781210238367": "8bfaf68b66af",
+  "1586775911217824444": "65491d64a156",
+  "1586698408428137704": "ff0661a1c926",
+  "1586775738412279522": "87ec40ffbe15",
+  "1586775667507214076": "77ec35aaf50f",
+  "1586774338634260602": "d303d6817fe1"
  },
  "ditahan": []
 }
