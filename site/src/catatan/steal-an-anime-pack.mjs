@@ -6,6 +6,9 @@
 // developer menulis "Dugeon" untuk dungeon. Tak ada yang diuji di dalam game. Harga Robux dan jual
 // beli lewat perantara sengaja tak dimuat.
 
+// Halaman topik (Shenran, tim dungeon, Infinite Train, trait & mutasi) ada di saap-topik.mjs, dari export channel questions 27 Des 2026.
+import { g, topik } from "./saap-topik.mjs";
+
 // Kartu unit banner Update 5. Kolom: nama, banner, peluang (%), uang per detik, damage, HP, nama ult,
 // lama efeknya (detik), lalu efeknya: d = team DMG, a = attack speed, h = HP, s = [speed, detik],
 // sembuh (%), wave yang dilewati, dan daftar efek lain. null = di kartunya tertulis ???%.
@@ -120,17 +123,17 @@ const punya = (efek) => { const n = semuaUnit.filter((u) => u[8].lain?.includes(
 export default {
   // Halaman /update/ dan /panduan/ (lib/halaman-game.mjs).
   halaman: {
-    topik: { id: "Unit, Gear & Dungeon", en: "Units, Gear & Dungeons" },
+    topik: { id: "Shenran, Tim & Trait", en: "Shenran, Teams & Traits" },
     update: {
       id: "Update Steal an Anime Pack dari UPDATE 1 sampai patch terbaru: banner summon, dungeon, event Natal, dan kodenya. Diringkas dari Discord resminya.",
       en: "Steal an Anime Pack updates from UPDATE 1 to the latest patch: summon banners, dungeons, the festive event and codes. Summarised from the official Discord.",
     },
     panduan: {
-      id: "Isi Update 6 dan 6.5, kemampuan 33 unit banner, buff 27 gear, dan prioritas drop dungeon di Steal an Anime Pack.",
-      en: "What Updates 6 and 6.5 add, abilities of 33 banner units, buffs of 27 gear items and dungeon drop priorities.",
+      id: "Lokasi 7 Dragon Bolls, tim dungeon dan raid, 19 trait, Krampus Raid, serta 33 unit banner dan 27 gear.",
+      en: "All 7 Dragon Bolls, dungeon and raid teams, 19 traits, the Krampus Raid, plus 33 banner units and 27 gear items.",
     },
   },
-  diperbarui: "2026-12-27T16:59:00Z",
+  diperbarui: "2026-12-27T20:40:00Z",
   ringkas: {
     id: "Steal an Anime Pack adalah game Roblox tentang mencuri pack anime, mengumpulkan unitnya, lalu memakai unit itu untuk mencari uang dan melawan dungeon. Kodenya memberi boost singkat, seperti 3x Speed atau 2x Dungeon Drop Chances, dan hampir selalu keluar bersama update atau Admin Abuse.",
     en: "Steal an Anime Pack is a Roblox game about stealing anime packs, collecting their units, and using those units to earn cash and fight dungeons. Its codes give short boosts, such as 3x Speed or 2x Dungeon Drop Chances, and almost always arrive with an update or an Admin Abuse.",
@@ -157,10 +160,31 @@ export default {
     { kode: "UPDATE5", id: "semuanya huruf besar", en: "all in capital letters" },
   ],
   ditolak: {
-    id: "Kode di game ini cepat mati. Dari enam pengumuman kode antara 18 November dan 7 Desember, empat berakhir sekitar 7 hari setelah diumumkan, satu sekitar 3 hari, dan satu 2 minggu. Tujuh kode Update 6 berlaku seminggu sejak 23 Desember, dan 11 kode Update 6.5 sampai 4 Januari pukul 06.59 WIB, sedangkan kode 12 Desember tidak menyebut tanggal berakhir, jadi tukarkan secepatnya. Kalau kode Update 6 atau 6.5 ditolak, masuk lagi ke server lain, karena kode itu baru aktif sesudah server di-restart untuk update tersebut. Tombol CODES juga ada di dalam dungeon.",
-    en: "Codes in this game expire quickly. Of six code announcements between 18 November and 7 December, four ended about 7 days after they were posted, one after about 3 days, and one after 2 weeks. The seven Update 6 codes last one week from 23 December and the 11 Update 6.5 codes until 3 January at 23:59 UTC, while the 12 December codes came without an end date, so redeem them as soon as you can. If an Update 6 or 6.5 code is rejected, rejoin another server, because these codes only work after the servers restart for that update. The CODES button is available inside dungeons too.",
+    id: "Kode di game ini cepat mati. Dari enam pengumuman kode antara 18 November dan 7 Desember, empat berakhir sekitar 7 hari setelah diumumkan, satu sekitar 3 hari, dan satu 2 minggu. Tujuh kode Update 6 berlaku seminggu sejak 23 Desember, 11 kode Update 6.5 sampai 4 Januari pukul 06.59 WIB, dan EuiNyxTeerMVP cuma 2 hari, sedangkan kode 12 Desember tidak menyebut tanggal berakhir, jadi tukarkan secepatnya. Kalau kode Update 6 atau 6.5 ditolak, masuk lagi ke server lain, karena kode itu baru aktif sesudah server di-restart untuk update tersebut. Tombol CODES juga ada di dalam dungeon.",
+    en: "Codes in this game expire quickly. Of six code announcements between 18 November and 7 December, four ended about 7 days after they were posted, one after about 3 days, and one after 2 weeks. The seven Update 6 codes last one week from 23 December, the 11 Update 6.5 codes until 3 January at 23:59 UTC and EuiNyxTeerMVP only 2 days, while the 12 December codes came without an end date, so redeem them as soon as you can. If an Update 6 or 6.5 code is rejected, rejoin another server, because these codes only work after the servers restart for that update. The CODES button is available inside dungeons too.",
+  },
+  gambarMilik: "Steal an Anime Pack",
+  gambarAsal: { id: "dari halaman resminya di Roblox dan screenshot pemain di Discord resminya", en: "comes from its official Roblox page and player screenshots on its official Discord" },
+  // Halaman topik di /panduan/<slug>/ (saap-topik.mjs).
+  kelas: {
+    topik: true,
+    judul: { id: "Panduan per topik", en: "Guides by topic" },
+    ket: { id: "Halaman yang lebih rinci untuk hal yang paling sering ditanyakan pemain.", en: "More detailed pages on what players ask about most." },
   },
   angka: [
+    ...topik,
+    {
+      judul: { id: "Mulai dari mana", en: "Where to start" },
+      ket: { id: "Rangkuman saran pemain di Discord resminya, 27 dan 28 Desember 2026. Angka item dari layar di dalam game.", en: "A summary of player advice on the official Discord, 26 and 27 December 2026. Item numbers come from in-game screens." },
+      baris: [
+        { nama: { id: "Naikkan Speed dan uang dulu", en: "Raise Speed and money first" }, id: "Pakai treadmill, base upgrade, dan coach, lalu ambil pack dari zone terjauh yang bisa kamu capai. Unit penghasil uang tetap bekerja di base selama kamu AFK di sana.", en: "Use treadmills, base upgrades and coaches, then take packs from the furthest zone you can reach. Money units keep earning in your base while you are AFK there." },
+        { nama: { id: "Dungeon dulu, raid belakangan", en: "Dungeons first, raids later" }, kelas: "dungeon-teams", id: "Unit Cosmic ke atas yang punya ult sudah boleh masuk. Banyak pemain menyarankan Ghoul's Playground, tapi kalau timmu cepat kalah, coba Double Dungeons dulu. Raid butuh tim yang jauh lebih kuat.", en: "Cosmic or higher units with an ult can enter. Many players suggest Ghoul's Playground, but if your team dies quickly, try Double Dungeons first. Raids need a much stronger team." },
+        { nama: { id: "Belanja pertama", en: "First purchases" }, kelas: "dungeon-teams", id: "Tukar Essence dengan gamepass x2 Dugeon Luck dan Fast Dugeon, dan simpan Golden Seal untuk unit DIVINITY di Limited Shop.", en: "Trade Essence for the x2 Dugeon Luck and Fast Dugeon gamepasses, and save Golden Seals for DIVINITY units in the Limited Shop." },
+        { nama: { id: "Kuatkan satu unit utama", en: "Build up one main unit" }, kelas: "traits-mutations", id: "Untuk unit tempur, dahulukan dua mutasi dan trait yang bagus. Grade cuma menaikkan Income, jadi simpan Gems-nya untuk unit penghasil uang.", en: "For a fighting unit, put two mutations and a good trait first. Grades only raise Income, so save the Gems for your money units." },
+        { nama: { id: "Kejar Shenran selama masih ada", en: "Chase Shenran while he is here" }, kelas: "shenran", id: "Dua bola di map bisa diambil siapa saja, bahkan tanpa tim yang kuat.", en: "Anyone can get the two balls on the map, even without a strong team." },
+        { nama: { id: "Lalu masuk ke raid", en: "Then move on to raids" }, kelas: "infinite-train", id: "Raid memberi Trait Reroll, Moon Shard, dan gear BOUNDLESS. Baca dulu kenapa banyak tim kalah di wave pertama.", en: "Raids give Trait Rerolls, Moon Shards and BOUNDLESS gear. Read first why so many teams lose on the opening wave." },
+      ],
+    },
     {
       judul: { id: "Update 6.5: Krampus Raid, AWAKENINGS, dan event Natal", en: "Update 6.5: Krampus Raid, AWAKENINGS and the Christmas event" },
       ket: { id: "Dari update log di Discord resminya, 27 Desember 2026. Ada 35 unit baru, dan event Natalnya sampai 7 Januari.", en: "From the update log on the official Discord, 27 December 2026. It adds 35 new units, and the Christmas event runs until 7 January." },
@@ -169,11 +193,11 @@ export default {
         { nama: { id: "Bareng teman", en: "With friends" }, id: "Di Krampus Raid, tiap teman yang ikut memberi +40% luck, bukan 20%.", en: "In the Krampus Raid, each friend with you gives +40% luck instead of 20%." },
         { nama: "Christmas Aura", id: "Aura BOUNDLESS dengan x500 speed, tercantum di bagian Krampus Raid.", en: "A BOUNDLESS aura with x500 speed, listed under the Krampus Raid." },
         { nama: "Krampus", id: "Unit IMPOSSIBLE dengan 3 bentuk. Temukan 6 bagian tubuhnya untuk memanggilnya.", en: "An IMPOSSIBLE unit with 3 forms. Find the 6 parts of his body to summon him." },
-        { nama: "SHENRAN", id: "Dapat 2 bentuk baru: saat dipanggil, peluangnya 10% Crimson dan 1% Eclipse. Dragon Bolls juga jatuh lebih sering, naik x8.", en: "Gains 2 new forms: when you summon him, the chance is 10% for Crimson and 1% for Eclipse. Dragon Bolls also drop more often, an x8 increase." },
-        { nama: "AWAKENINGS", id: "Unit DIVINITY ke atas bisa awaken, dengan peluang 5%. Tampilannya baru dan stat-nya naik besar. Awakening Core dari raid dan dungeon menaikkan peluangnya.", en: "Units from DIVINITY up can awaken, with a 5% chance. They get a new look and a huge stat increase. The Awakening Core, found in raids and dungeons, improves the odds." },
+        { nama: "SHENRAN", kelas: "shenran", id: "Dapat 2 bentuk baru: saat dipanggil, peluangnya 10% Crimson dan 1% Eclipse. Dragon Bolls juga jatuh lebih sering, naik x8.", en: "Gains 2 new forms: when you summon him, the chance is 10% for Crimson and 1% for Eclipse. Dragon Bolls also drop more often, an x8 increase." },
+        { nama: "AWAKENINGS", kelas: "traits-mutations", id: "Unit DIVINITY ke atas bisa awaken, dengan peluang 5%. Tampilannya baru dan stat-nya naik besar. Awakening Core dari raid dan dungeon menaikkan peluangnya.", en: "Units from DIVINITY up can awaken, with a 5% chance. They get a new look and a huge stat increase. The Awakening Core, found in raids and dungeons, improves the odds." },
         { nama: "Christmas Grades & Traits", id: "Spin Christmas Grades memakai Magic Gems, dan Christmas Traits memakai Snowflakes. Dua-duanya ada di Christmas gifts dan Krampus Raid.", en: "Christmas Grades are spun with Magic Gems, and Christmas Traits with Snowflakes. Both come from Christmas gifts and the Krampus Raid." },
         { nama: "XMAS Syringe", id: "Memberi mutasi terbatas CHRISTMAS. Cuma ada di Krampus Raid.", en: "Gives the limited CHRISTMAS mutation. Only found in the Krampus Raid." },
-        { nama: "Craft Machine", id: "Mesinnya baru, dengan 5 unit baru. BOUNDLESS CRAFT memakai fragment baru.", en: "A new machine with 5 new units. BOUNDLESS CRAFT uses new fragments." },
+        { nama: "Craft Machine", id: "Mesinnya baru, dengan 5 unit baru. BOUNDLESS CRAFT memakai fragment baru, dan fragment lama bisa ditukar di Fragment Exchange. Satu fragment baru butuh 200, 350, atau 500 fragment lama, tergantung jenisnya.", en: "A new machine with 5 new units. BOUNDLESS CRAFT uses new fragments, and old ones can be traded in the Fragment Exchange. One new fragment costs 200, 350 or 500 old ones, depending on the kind.", foto: [g("fragment", "Fragment Exchange di Craft Machine", "The Fragment Exchange in the Craft Machine")] },
         { nama: "DNA Modifier", id: "Menghapus mutasi dari unit.", en: "Removes a mutation from a unit." },
         { nama: "Size Modifier", id: "Mengacak ulang size unit.", en: "Rerolls a unit's size." },
       ],
@@ -182,10 +206,10 @@ export default {
       judul: { id: "Update 6: yang baru dan cara mendapatkannya", en: "Update 6: what is new and how to get it" },
       ket: { id: "Dari rincian update di Discord resminya, 23 Desember 2026.", en: "From the update log on the official Discord, 23 December 2026." },
       baris: [
-        { nama: "SHENRAN", id: "Unit IMPOSSIBLE pertama, cuma tersedia 14 hari. Kumpulkan 7 Dragon Bolls: 2 di map, 2 di raid, 2 di Ghoul's Playground, dan 1 di Valley Of The End.", en: "The first IMPOSSIBLE unit, available for 14 days only. Collect the 7 Dragon Bolls: 2 on the map, 2 in the raid, 2 in Ghoul's Playground and 1 in Valley Of The End." },
+        { nama: "SHENRAN", kelas: "shenran", id: "Unit IMPOSSIBLE pertama, awalnya cuma tersedia 14 hari. Kumpulkan 7 Dragon Bolls: 2 di map, 2 di raid, 2 di Ghoul's Playground, dan 1 di Valley Of The End.", en: "The first IMPOSSIBLE unit, at first available for 14 days only. Collect the 7 Dragon Bolls: 2 on the map, 2 in the raid, 2 in Ghoul's Playground and 1 in Valley Of The End." },
         { nama: "GHOUL'S PLAYGROUND", id: "Dungeon baru dengan 8 unit sampai BOUNDLESS dan 17 gear. IXA Quinque, senjata raid terkuat, tersembunyi di sini.", en: "A new dungeon with 8 units up to BOUNDLESS and 17 gears. IXA Quinque, the strongest raid weapon, is hidden here." },
         { nama: "Kagune Aura", id: "Aura BOUNDLESS dari Ghoul's Playground, cuma tersedia 7 hari.", en: "A BOUNDLESS aura from Ghoul's Playground, available for 7 days only." },
-        { nama: "INFINITE TRAIN", id: "Raid baru dengan 8 unit dan 10 raid gear. Tiap wave ada luck chest, dan luck di mode Hard dan Nightmare jauh lebih besar. Developer menyarankan masuk bersama guild atau teman.", en: "A new raid with 8 units and 10 raid gears. Every wave has luck chests, and Hard and Nightmare give far more luck. The developer recommends going with your guild or friends." },
+        { nama: "INFINITE TRAIN", kelas: "infinite-train", id: "Raid baru dengan 8 unit dan 10 raid gear. Tiap wave ada luck chest, dan luck di mode Hard dan Nightmare jauh lebih besar. Developer menyarankan masuk bersama guild atau teman.", en: "A new raid with 8 units and 10 raid gears. Every wave has luck chests, and Hard and Nightmare give far more luck. The developer recommends going with your guild or friends." },
         { nama: "MOONFALL", id: "Banner dengan 10 unit baru, sampai Mikima Final Form dan Rios Gremary. Memakai Moon Shards, atau Blood Moon Shards untuk PAID x10.", en: "A banner with 10 new units, up to Mikima Final Form and Rios Gremary. It uses Moon Shards, or Blood Moon Shards for PAID x10." },
         { nama: { id: "Duo baru", en: "New duos" }, id: "Goja & Sakuna di STARFALL, dan Goko & Vegota di ECLIPSE.", en: "Goja & Sakuna on STARFALL, and Goko & Vegota on ECLIPSE." },
         { nama: "HELL'S PARADISE", id: "Zone baru dengan 24 unit sampai BOUNDLESS. Siang jadi Paradise, malam jadi Hell.", en: "A new zone with 24 units up to BOUNDLESS. It is Paradise by day and Hell by night." },
@@ -199,9 +223,9 @@ export default {
         { nama: "Cell Transfer", id: "Dari INFINITE TRAIN. Memindahkan satu grade atau trait ke unit lain.", en: "From INFINITE TRAIN. Moves a grade or a trait to another unit." },
         { nama: "Centipede Core", id: "Dari GHOUL'S PLAYGROUND. Mengorbankan 2 unit untuk menaikkan cash unit lain.", en: "From GHOUL'S PLAYGROUND. Sacrifices 2 units to boost another one's cash." },
         { nama: "Universal Syringe", id: "Memilih sendiri mutasi yang kamu mau. Item ini langka.", en: "Lets you choose the mutation you want. This item is rare." },
-        { nama: "GALAXY", id: "Mutasi x35, yang paling langka sejauh ini.", en: "An x35 mutation, the rarest one yet." },
+        { nama: "GALAXY", kelas: "traits-mutations", id: "Mutasi x35, yang paling langka sejauh ini.", en: "An x35 mutation, the rarest one yet." },
         { nama: "Grade", id: "Seraph (x1000) dan Genesis (x2000).", en: "Seraph (x1000) and Genesis (x2000)." },
-        { nama: "Trait", id: "Seraphim, Hellfire, dan Godslayer.", en: "Seraphim, Hellfire and Godslayer." },
+        { nama: "Trait", kelas: "traits-mutations", id: "Seraphim, Hellfire, dan Godslayer.", en: "Seraphim, Hellfire and Godslayer." },
         { nama: "TURBO MODE", id: "Auto Roll 2x lebih cepat untuk Grade dan Trait, gratis.", en: "2x Auto Roll for Grades and Traits, free." },
         { nama: "Speed", id: "Makin besar Speed-mu, makin cepat kamu berjalan.", en: "The more Speed you have, the faster you walk." },
       ],
@@ -243,8 +267,8 @@ export default {
       baris: tabelUnit("IMMORTAL"),
     },
     {
-      judul: { id: "Semua gear dungeon dan bonusnya", en: "Every dungeon gear and its buffs" },
-      ket: { id: "Dari yang terkuat, menurut channel tier-list 27 November 2026. Dalam kurung: slot dan peluang drop-nya.", en: "Strongest first, from the tier-list channel on 27 November 2026. In brackets: the slot and the drop chance." },
+      judul: { id: "Gear dari Double Dungeons dan Infinity Castle", en: "Gear from Double Dungeons and Infinity Castle" },
+      ket: { id: "Dari yang terkuat, menurut channel tier-list 27 November 2026. Gear Update 6 yang lebih kuat ada di halaman tim dungeon. Dalam kurung: slot dan peluang drop-nya. Di layar GEARS yang sekarang, slot Backpack bernama Upper.", en: "Strongest first, from the tier-list channel on 27 November 2026. The stronger gear from Update 6 is on the dungeon teams page. In brackets: the slot and the drop chance. On the current GEARS screen the Backpack slot is called Upper." },
       baris: GEAR.map(([nama, slot, p, sp, lk, dmg, dari]) => ({ nama, id: `x${sp} Speed, x${lk} Luck, +${dmg}% Damage (${slot}, ${koma(persen(p))}% di ${dari}).`, en: `x${sp} Speed, x${lk} Luck, +${dmg}% Damage (${slot}, ${persen(p)}% in ${dari}).` })),
     },
     {
@@ -279,7 +303,7 @@ export default {
         { nama: "STARFALL", id: "Memakai Star Shards yang jatuh di semua dungeon. Pity-nya memberi DIVINITY.", en: "Uses Star Shards, which drop in every dungeon. Its pity gives a DIVINITY." },
         { nama: "Limited Shop", id: "Isi dan stoknya berganti tiap 12 jam. Peluang unit ABOVE ALL hanya 0.1%.", en: "Changes and restocks every 12 hours. ABOVE ALL units have only a 0.1% chance." },
         { nama: "Grade Pity", id: "Urutannya Z+, God, Infinity, Omega, lalu 龍 (x250) di 4.000 spin.", en: "The order is Z+, God, Infinity, Omega, then 龍 (x250) at 4,000 spins." },
-        { nama: "Raid", id: "Tiap chest yang dibuka mengisi DIVINITY PITY BAR, dan 300 chest menjamin 1 DIVINITY. Makin langka chest-nya, makin bagus isinya. AUTO sudah menyala sejak awal, dan ada setting Skip Cinematics.", en: "Every chest you open fills the DIVINITY PITY BAR, and 300 chests guarantee 1 DIVINITY. The rarer the chest, the better the loot. AUTO is on by default, and there is a Skip Cinematics setting." },
+        { nama: "Raid", kelas: "infinite-train", id: "Tiap chest yang dibuka mengisi DIVINITY PITY BAR. Update log menulis 300 chest untuk 1 DIVINITY, tapi layar raid pada 27 Desember menghitung sampai 100. Makin langka chest-nya, makin bagus isinya. AUTO sudah menyala sejak awal, dan Skip Cinematics tampaknya harus dibeli.", en: "Every chest you open fills the DIVINITY PITY BAR. The update log says 300 chests for 1 DIVINITY, but the raid screen on 27 December counts to 100. The rarer the chest, the better the loot. AUTO is on by default, and Skip Cinematics now appears to be a purchase." },
         { nama: { id: "Wave dungeon", en: "Dungeon wave" }, id: "Disimpan 30 menit kalau koneksi terputus, tapi hilang kalau menekan LEAVE.", en: "Kept for 30 minutes if you disconnect, but lost if you press LEAVE." },
         { nama: "Mount", id: "Tiger, Nimbus, dan Kitsune Fox: speed +10%, uang +5%. Eagle: +30% dan +15%. Wings: +50% dan +25%. Dragon: +100% dan +50%.", en: "Tiger, Nimbus and Kitsune Fox: +10% speed, +5% money. Eagle: +30% and +15%. Wings: +50% and +25%. Dragon: +100% and +50%." },
       ],
