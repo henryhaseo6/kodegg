@@ -838,9 +838,7 @@ test("Pet Simulator 99: tiap update tercatat, tabel pet dan hadiah lengkap, dua 
     }
     assert.equal(akhir, batas, nama);
   }
-  const ada = (b) => existsSync(new URL(`../public${b}`, import.meta.url)), berkas = new Set(c.update.flatMap((u) => (u.gambar ? [u.gambar.src, u.gambar.besar] : [])));
-  // Update 108 ditulis sebelum gambarnya dipasang; update lain wajib bergambar.
-  assert.deepEqual(c.update.filter((u) => !u.gambar).map((u) => u.en[0]), ["Save Christmas! (Update 108)"]);
+  const ada = (b) => existsSync(new URL(`../public${b}`, import.meta.url)), berkas = new Set(c.update.flatMap((u) => [u.gambar.src, u.gambar.besar]));
   for (const b of [...berkas, ...BERIKON.map(urlPet)]) assert.ok(ada(b), b);
   const yatim = (d, set) => readdirSync(new URL(`../public/assets/catatan/${d}/`, import.meta.url)).filter((f) => !set.has(`/assets/catatan/${d}/${f}`));
   assert.deepEqual([...yatim("pet-simulator-99", berkas), ...yatim("pet-simulator-99-pet", new Set(BERIKON.map(urlPet)))], []);

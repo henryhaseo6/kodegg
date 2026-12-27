@@ -7,12 +7,7 @@ const dua = (data) => ({ id: data.map((r) => r.map((x) => lokal(x.id ?? x))), en
 const slug = (n) => n.toLowerCase().replace(/['’]/g, "").replace(/[^a-z0-9]+/g, "-");
 // Di game, ikon versi Huge, Titanic, dan Gargantuan dari satu pet tidak sama, jadi nama berkasnya memakai nama lengkap.
 export const urlPet = (n) => `/assets/catatan/pet-simulator-99-pet/${slug(n)}.webp`;
-// Pet dari Update 108: ikonnya belum diunduh. Hapus namanya dari sini begitu berkasnya ada.
-const TANPA_IKON = new Set([
-  "Gargantuan Santa Dominus", "Titanic Snowman Yeti", "Titanic Yulemare Horse", "Titanic Sleigh Cat", "Titanic Festive Elf", "Huge Frostfire Bison", "Huge Smoresman",
-  "Huge Foxfire Fennec", "Huge Yulehowl Wolf", "Huge Festive Cardinal", "Huge Silver Moose", "Huge Gingerbread Cat", "Huge Gingerbread Corgi",
-]);
-const ikon = { url: (n) => (TANPA_IKON.has(n) ? null : urlPet(n)), kolom: [0] };
+const ikon = { url: urlPet, kolom: [0] };
 
 const telurLama = t("Roll di Christmas RNG Egg, atau dari Mega Chest", "Roll the Christmas RNG Egg, or the Mega Chest");
 const telur = t("Roll di Christmas RNG Egg", "Roll the Christmas RNG Egg"), beku = t("Frozen Pets dan Evil Santa", "Frozen Pets and Evil Santa"), tanpaPeluang = t("Peluangnya tidak ditulis", "Odds not stated");
@@ -189,4 +184,4 @@ export const TITANIC = {
   ]),
 };
 
-export const BERIKON = [...new Set([EVENT, EVENT_LAMA, GARGANTUAN, TITANIC].flatMap((x) => x.data.en.map((r) => r[0])))].filter((n) => !TANPA_IKON.has(n));
+export const BERIKON = [...new Set([EVENT, EVENT_LAMA, GARGANTUAN, TITANIC].flatMap((x) => x.data.en.map((r) => r[0])))];

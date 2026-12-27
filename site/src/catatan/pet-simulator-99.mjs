@@ -6,24 +6,23 @@
 // resminya cuma menulis tanggal, jadi `waktu` = tengah hari UTC supaya tanggalnya sama dengan situs resminya. `diumumkan` di entri
 // teratas = jam pengumumannya di Discord, batas untuk menyembunyikan ringkasan otomatis update yang sama. Untuk memperbarui: baca
 // post/pet-simulator-99-update-<n berikutnya>, tambah satu entri (pindahkan `diumumkan`), dan ganti tabel EVENT/HADIAH.
-// Update 108: `diumumkan` = jam mulai event Roblox-nya. Gambar update dan ikon pet barunya belum dipasang (BELUM_BERGAMBAR, TANPA_IKON).
+// Update 108: `diumumkan` = jam mulai event Roblox-nya.
 // Sengaja TIDAK ditulis: Forever Pack dan paket Robux lain, giveaway, harga, Admin Abuse, nama pemain dan staf. Tak ada yang
 // diuji di dalam game.
 import { EVENT, EVENT_LAMA, GARGANTUAN, HADIAH, TITANIC } from "./pet-simulator-99-tabel.mjs";
 
 const t = (id, en) => ({ id, en });
 /** Satu update resmi. r = pasangan rincian [id, en]. */
-const BELUM_BERGAMBAR = new Set([108]);
 const versi = (n, tanggal, nama, ketId, ketEn, r, diumumkan) => ({
   waktu: `${tanggal}T12:00:00Z`,
   ...(diumumkan && { diumumkan }),
   besar: true,
   kode: [],
   url: `https://www.biggames.io/post/pet-simulator-99-update-${n}`,
-  ...(!BELUM_BERGAMBAR.has(n) && { gambar: {
+  gambar: {
     src: `/assets/catatan/pet-simulator-99/${n}.webp`, besar: `/assets/catatan/pet-simulator-99/${n}-1200.webp`, lebar: 768, tinggi: 432,
     id: `Gambar resmi Pet Simulator 99 Update ${n}, ${nama}`, en: `Official art for Pet Simulator 99 Update ${n}, ${nama}`,
-  } }),
+  },
   id: [`${nama} (Update ${n})`, ketId],
   en: [`${nama} (Update ${n})`, ketEn],
   rincian: { id: r.map((x) => x[0]), en: r.map((x) => x[1]) },
@@ -265,7 +264,7 @@ export default {
   },
   gambarMilik: "BIG Games",
   gambarAsal: t("dari situs resmi BIG Games", "comes from the official BIG Games website"),
-  diperbarui: "2026-12-27T02:31:00Z",
+  diperbarui: "2026-12-27T02:46:00Z",
   ringkas: t(
     "Pet Simulator 99 adalah game koleksi pet di Roblox dari BIG Games. Kamu memecah koin, membuka telur, dan membangun tim dari 3.000 lebih pet. Update baru terbit tiap Sabtu, dan sejak Desember 2023 sudah ada 108. Event Natalnya masih berjalan, sekarang dengan Save Christmas: kejar Evil Santa menuruni gunung dengan sled.",
     "Pet Simulator 99 is a pet collecting game on Roblox by BIG Games. You break coins, hatch eggs and build a team from more than 3,000 pets. A new update comes out every Saturday, and there have been 108 since December 2023. Its Christmas event is still running, now with Save Christmas: chase Evil Santa down the mountain on a sled.",
