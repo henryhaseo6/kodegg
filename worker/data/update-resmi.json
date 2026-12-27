@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T18:15:28.262Z",
+ "updatedAt": "2026-12-27T18:51:56.501Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -6333,22 +6333,6 @@
     "isi": {
      "id": "Event roleplay server-wide ini memberi token dan badge bagi pemain yang ikut serta.",
      "en": "This server-wide roleplay event lets players collect tokens and earn a badge by taking part."
-    }
-   }
-  ],
-  "mlbb": [
-   {
-    "id": "1586793454044713043",
-    "waktu": "2026-12-27T16:00:11.342Z",
-    "url": "https://discord.com/channels/342452785658331137/499431303482179584/1586775715079004255",
-    "jenis": "update",
-    "judul": {
-     "id": "Skin eksklusif M8 Freya",
-     "en": "Freya M8 exclusive skins"
-    },
-    "isi": {
-     "id": "Freya \"Blaze of Dawn\" dan \"Ardent Blaze\", skin eksklusif M8, tersedia di M8 Pass mulai 1 Januari.",
-     "en": "Freya \"Blaze of Dawn\" and \"Ardent Blaze\", the M8 exclusive skins, will be available in the M8 Pass from 1 January."
     }
    }
   ],
@@ -13958,7 +13942,8 @@
   "1586806609458495642": "5806d6e72015",
   "1586806639334395905": "3eab38326c8d",
   "1586803944397476058": "77f55da02d76",
-  "1586805978459522554": "d824025abf30"
+  "1586805978459522554": "d824025abf30",
+  "1586817838725992469": "13070182bfc3"
  },
  "ditahan": []
 }
