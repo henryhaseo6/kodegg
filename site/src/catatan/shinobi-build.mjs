@@ -71,9 +71,10 @@ export const build = {
       foto: [g("jutsu-list", "Biaya chakra dan cooldown jurus Lightning dan Fire", "Chakra cost and cooldown of the Lightning and Fire jutsus", true)],
     },
     {
+      kelas: "levels-ranks",
       nama: t("Title terkuat", "The strongest titles"),
-      id: "Kamu bisa memasang 3 title. Dipakai bersama, pemain membaca total +15% damage, +5% HP, dan +5% XP dari tiga ini:",
-      en: "You can equip 3 titles. Together, players read +15% damage, +5% HP and +5% XP from these three:",
+      id: "Kamu bisa memasang 3 title. Dipakai bersama, seorang pemain menghitung total +15% damage, +5% HP, dan +5% XP dari tiga ini:",
+      en: "You can equip 3 titles. Together, one player counted +15% damage, +5% HP and +5% XP from these three:",
       butir: {
         id: ["Great Shinobi War Hero: kalahkan Kuromu 50 kali.", "World Threat: kalahkan 100 boss.", "Legend of the Shinobi World: selesaikan 50 misi rank S, menurut hitungan pemain.", "Sementara belum dapat: Sanin dari ujian rank, atau Beast Hunter dari 10 kemenangan melawan Kuromu."],
         en: ["Great Shinobi War Hero: beat Kuromu 50 times.", "World Threat: beat 100 bosses.", "Legend of the Shinobi World: finish 50 rank S missions, by players' count.", "Until you have them: Sanin from the rank exam, or Beast Hunter from 10 wins against Kuromu."],

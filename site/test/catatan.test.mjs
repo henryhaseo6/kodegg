@@ -1237,7 +1237,7 @@ test("SUPES: sepuluh kode resmi, yang lewat seminggu diragukan, gambarnya ada, d
 
 test("Shinobi Origins: tiap gambar halaman topik dipakai dan ukurannya benar, dan angkanya sama sampai ke butirnya", async () => {
   const c = catatanGame("shinobi-origins"), { UKURAN } = await import("../src/catatan/shinobi-gambar.mjs"), sharp = (await import("sharp")).default;
-  assert.deepEqual(c.angka.filter((a) => a.soal === "kelas").map((a) => a.kelas.slug), ["builds-weapons", "akuma-suzanu", "kuromu-shikaku", "christmas-event"]);
+  assert.deepEqual(c.angka.filter((a) => a.soal === "kelas").map((a) => a.kelas.slug), ["levels-ranks", "builds-weapons", "akuma-suzanu", "kuromu-shikaku", "christmas-event"]);
   const n = (s) => (s.match(/\d[\d.,]*\d|\d/g) ?? []).map((x) => x.replace(/[.,]/g, "")).sort().join(" ");
   const baris = c.angka.flatMap((a) => a.baris), foto = baris.flatMap((b) => b.foto ?? []);
   assert.deepEqual([...new Set(foto.map((f) => f.src.split("/").at(-1).slice(0, -5)))].sort(), Object.keys(UKURAN).sort());
