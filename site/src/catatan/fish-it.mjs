@@ -16,7 +16,7 @@ export default {
       en: "Charybdis boss times, how to craft the Withering and Voidspire Rods, SECRET fish locations, charms and halo colors.",
     },
   },
-  diperbarui: "2026-12-27T03:23:00Z",
+  diperbarui: "2026-12-27T03:29:00Z",
   ringkas: {
     id: "Fish It! adalah game memancing di Roblox dari Fish Atelier. Kamu menjelajahi pulau, mengumpulkan rod, dan memburu ikan dengan lebih dari 1 juta variasi. Gamenya ada sejak Oktober 2024 dan sudah dikunjungi 4,8 miliar kali. Kebanyakan kodenya memberi kosmetik, dan baru bisa ditukar mulai level 10.",
     en: "Fish It! is a Roblox fishing game by Fish Atelier. You explore islands, collect rods and hunt fish with more than 1 million variations. It has been around since October 2024 and has passed 4.8 billion visits. Most of its codes give cosmetics, and you need level 10 to redeem them.",
@@ -55,8 +55,8 @@ export default {
     { kode: "ELEMENTAL26", id: "diakhiri angka 26", en: "ends with the number 26" },
   ],
   ditolak: {
-    id: "NEWYEARS27 baru bisa ditukar mulai 31 Desember. Untuk kode lain, pastikan kamu sudah level 10. Kolom kodenya ada di bagian paling bawah menu Shop.",
-    en: "NEWYEARS27 can only be redeemed from 31 December. For the other codes, make sure you are level 10. The code box is at the very bottom of the Shop menu.",
+    id: "Pastikan kamu sudah level 10. NEWYEARS27 baru bisa ditukar mulai 31 Desember. Kolom kodenya ada di bagian paling bawah menu Shop.",
+    en: "Make sure you are level 10. NEWYEARS27 can only be redeemed from 31 December. The code box is at the very bottom of the Shop menu.",
   },
   angka: [
     {
@@ -98,12 +98,12 @@ export default {
       judul: { id: "Santa's Workshop dan kegiatan Natal terbaru", en: "Santa's Workshop and the newest Christmas activities" },
       ket: { id: "Dari update Christmas Part 3.", en: "From the Christmas Part 3 update." },
       baris: [
-        { nama: "Santa's Workshop", id: "Pemberhentian baru di Christmas Train. Terowongan setelah Yeti's Cavern terkunci, jadi bicara dengan conductor di sana, lalu pancing Workshop Key untuk membuka jalannya.", en: "A new stop on the Christmas Train. The tunnel past Yeti's Cavern is locked, so talk to the conductor there, then fish up the Workshop Key to open the way." },
+        { nama: "Santa's Workshop", id: "Pemberhentian baru di Christmas Train. Terowongan setelah Yeti's Cavern terkunci, jadi bicara dengan Conductor di sana, lalu pancing Workshop Key untuk membuka jalannya.", en: "A new stop on the Christmas Train. The tunnel past Yeti's Cavern is locked, so talk to the Conductor there, then fish up the Workshop Key to open the way." },
         { nama: "Build-a-Wreath", id: "Temui Holly di workshop dan hias wreath dengan ornaments, pine cones, bows, dan lights. Bisa dipegang atau digantung di aquarium.", en: "Visit Holly in the workshop and decorate a wreath with ornaments, pine cones, bows and lights. Hold it in your hand or hang it in your aquarium." },
         { nama: "Present Rain", id: "Present jatuh di Christmas Island selama 10 menit pertama setiap jam. Tukar di Toy Factory dengan Coins, Ornaments, Potions, dan peluang langka mendapat boat Twin Vee Peppermint.", en: "Presents fall over Christmas Island for the first 10 minutes of every hour. Trade them in at the Toy Factory for Coins, Ornaments, Potions and a rare chance at the Twin Vee Peppermint boat." },
         { nama: "Naughty or Nice List", id: "Cek daftar Santa sekali sehari. Nice memberi x2 Luck selama 60 menit. Naughty langka, tapi memberi Lump of Coal Lantern.", en: "Check Santa's list once a day. Nice gives x2 Luck for 60 minutes. Naughty is rare, but it comes with a Lump of Coal Lantern." },
         { nama: "Lost Sleigh Bells Quest", id: "Temukan 8 bell di Christmas Island dengan mengikuti bunyi gemerincingnya. Hadiahnya Bells rod skin.", en: "Follow the jingling on Christmas Island and find all 8 bells to earn the Bells rod skin." },
-        { nama: "Send a Gift", id: "Beli Blobfish, Penguin, Dolphin, dan Whale Presents dari elves di Christmas Island, lalu kirim ke teman. Present-nya tetap terbungkus sampai 31 Desember, dan di tiap present ada lantern langka yang bisa ditemukan.", en: "Buy Blobfish, Penguin, Dolphin and Whale Presents from the elves on Christmas Island and send them to friends. They stay wrapped until 31 December, and each one has a rare lantern to find." },
+        { nama: "Send a Gift", id: "Blobfish, Penguin, Dolphin, dan Whale Presents dijual oleh elves di Christmas Island dan bisa dikirim ke teman. Present-nya tetap terbungkus sampai 31 Desember, dan di tiap present ada lantern langka yang bisa ditemukan.", en: "The elves on Christmas Island sell Blobfish, Penguin, Dolphin and Whale Presents that you can send to friends. They stay wrapped until 31 December, and each one has a rare lantern to find." },
         { nama: "Forgotten Chest", id: "Winter skin chest baru, dengan FORGOTTEN rod skin sebagai isi teratasnya.", en: "A new winter skin chest with a FORGOTTEN rod skin at the very top." },
         { nama: "Christmas Cannons", id: "Content creator bisa menembakkan present ke kerumunan. Ambil satu dan biarkan mengikutimu selama 3 jam untuk melihat isinya. Ada peluang mendapat Santa Hat Bobber yang langka.", en: "Content creators can fire presents at the crowd. Pick one up and let it follow you for 3 hours to see what is inside. You might get the rare Santa Hat Bobber." },
       ],
