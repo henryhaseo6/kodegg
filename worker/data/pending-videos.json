@@ -1,1 +1,1952 @@
-[]
+[
+  {
+    "platform": "ROBLOX",
+    "id": "fish-for-space-animals",
+    "name": "Fish For Space Animals",
+    "displayName": "Fish For Space Animals [🪐]",
+    "slug": "fish-for-space-animals",
+    "players": 6386,
+    "redeemNote": null,
+    "alias": null,
+    "rank": 6386,
+    "newCodes": [
+      {
+        "code": "UFO",
+        "reward": "",
+        "firstSeenAt": "2026-12-27T14:53:16.889Z",
+        "resmi": true,
+        "date": "2026-12-27T14:53:16.889Z"
+      },
+      {
+        "code": "WORLDCAST",
+        "reward": "",
+        "firstSeenAt": "2026-12-27T14:53:16.889Z",
+        "resmi": true,
+        "date": "2026-12-27T14:53:16.889Z"
+      },
+      {
+        "code": "NOVA",
+        "reward": "",
+        "firstSeenAt": "2026-12-27T14:53:16.889Z",
+        "resmi": true,
+        "date": "2026-12-27T14:53:16.889Z"
+      }
+    ],
+    "activeCount": 7,
+    "fetchedAt": "2026-12-27T15:02:06.258Z",
+    "kodeResmi": [
+      "UFO",
+      "WORLDCAST",
+      "NOVA",
+      "MEGALODON",
+      "HUNT",
+      "RAINBOW",
+      "RELEASE"
+    ],
+    "allCodes": [
+      "RAINBOW",
+      "MEGALODON",
+      "HUNT",
+      "RELEASE",
+      "UFO",
+      "WORLDCAST",
+      "NOVA"
+    ],
+    "displayCodes": [
+      {
+        "code": "UFO",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "WORLDCAST",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "NOVA",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "MEGALODON",
+        "reward": "",
+        "isNew": false
+      },
+      {
+        "code": "HUNT",
+        "reward": "",
+        "isNew": false
+      },
+      {
+        "code": "RAINBOW",
+        "reward": "",
+        "isNew": false
+      },
+      {
+        "code": "RELEASE",
+        "reward": "",
+        "isNew": false
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "UFO",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "WORLDCAST",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "NOVA",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "MEGALODON",
+        "reward": "",
+        "isNew": false
+      },
+      {
+        "code": "HUNT",
+        "reward": "",
+        "isNew": false
+      },
+      {
+        "code": "RAINBOW",
+        "reward": "",
+        "isNew": false
+      },
+      {
+        "code": "RELEASE",
+        "reward": "",
+        "isNew": false
+      }
+    ]
+  },
+  {
+    "platform": "ROBLOX",
+    "id": "spear-and-hatch",
+    "name": "Spear and Hatch",
+    "displayName": "Spear and Hatch",
+    "slug": "spear-and-hatch",
+    "players": 6054,
+    "redeemNote": null,
+    "alias": null,
+    "rank": 6054,
+    "newCodes": [
+      {
+        "code": "REALM",
+        "reward": "",
+        "firstSeenAt": "2026-12-26T15:01:57.372Z",
+        "resmi": true,
+        "date": "2026-12-26T14:02:10.982Z"
+      },
+      {
+        "code": "UPDATE6",
+        "reward": "",
+        "firstSeenAt": "2026-12-26T15:01:57.372Z",
+        "resmi": true,
+        "date": "2026-12-26T14:02:10.982Z"
+      }
+    ],
+    "activeCount": 4,
+    "fetchedAt": "2026-12-27T15:02:06.258Z",
+    "kodeResmi": [
+      "REALM",
+      "UPDATE6"
+    ],
+    "allCodes": [
+      "REALM",
+      "UPDATE6",
+      "ASCEND",
+      "UPDATE3"
+    ],
+    "displayCodes": [
+      {
+        "code": "REALM",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "UPDATE6",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "ASCEND",
+        "reward": "",
+        "isNew": false
+      },
+      {
+        "code": "UPDATE3",
+        "reward": "",
+        "isNew": false
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "REALM",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "UPDATE6",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "ASCEND",
+        "reward": "",
+        "isNew": false
+      },
+      {
+        "code": "UPDATE3",
+        "reward": "",
+        "isNew": false
+      }
+    ]
+  },
+  {
+    "platform": "ROBLOX",
+    "id": "raise-an-ant-colony",
+    "name": "Raise an Ant Colony",
+    "displayName": "[JUNGLE] Raise an Ant Colony 🐜",
+    "slug": "raise-an-ant-colony",
+    "players": 4674,
+    "redeemNote": null,
+    "alias": null,
+    "rank": 4674,
+    "newCodes": [
+      {
+        "code": "JUNGLE",
+        "reward": "400 DNA",
+        "sejak": "2026-12-26T12:00:56.000Z",
+        "resmi": true,
+        "date": "2026-12-26T12:00:56.000Z"
+      }
+    ],
+    "activeCount": 2,
+    "fetchedAt": "2026-12-27T15:02:06.258Z",
+    "kodeResmi": [
+      "JUNGLE"
+    ],
+    "allCodes": [
+      "ANTVENTURE",
+      "JUNGLE"
+    ],
+    "displayCodes": [
+      {
+        "code": "JUNGLE",
+        "reward": "400 DNA",
+        "isNew": true
+      },
+      {
+        "code": "ANTVENTURE",
+        "reward": "250 DNA",
+        "isNew": false
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "JUNGLE",
+        "reward": "400 DNA",
+        "isNew": true
+      },
+      {
+        "code": "ANTVENTURE",
+        "reward": "250 DNA",
+        "isNew": false
+      }
+    ]
+  },
+  {
+    "platform": "ROBLOX",
+    "id": "jujutsu-ragdoll",
+    "name": "Jujutsu Ragdoll",
+    "displayName": "[UPD] Jujutsu Ragdoll 🩸",
+    "slug": "jujutsu-ragdoll",
+    "players": 4182,
+    "redeemNote": null,
+    "alias": null,
+    "rank": 4182,
+    "newCodes": [
+      {
+        "code": "HIREDHUNTER",
+        "reward": "$500 + 2x XP & cash, 15 min",
+        "firstSeenAt": "2026-12-27T14:53:16.889Z",
+        "resmi": true,
+        "date": "2026-12-27T14:53:16.889Z"
+      },
+      {
+        "code": "STRAWDOLL",
+        "reward": "$600",
+        "firstSeenAt": "2026-12-27T14:53:16.889Z",
+        "resmi": true,
+        "date": "2026-12-27T14:53:16.889Z"
+      },
+      {
+        "code": "LIVINGVOLCANO",
+        "reward": "$400 + 2x XP & cash, 15 min",
+        "firstSeenAt": "2026-12-27T14:53:16.889Z",
+        "resmi": true,
+        "date": "2026-12-27T14:53:16.889Z"
+      }
+    ],
+    "activeCount": 6,
+    "fetchedAt": "2026-12-27T15:02:06.258Z",
+    "kodeResmi": [
+      "HIREDHUNTER",
+      "STRAWDOLL",
+      "LIVINGVOLCANO",
+      "STRONGEST"
+    ],
+    "allCodes": [
+      "ABSOLUTEZERO",
+      "SWITCHER",
+      "STRONGEST",
+      "HIREDHUNTER",
+      "STRAWDOLL",
+      "LIVINGVOLCANO"
+    ],
+    "displayCodes": [
+      {
+        "code": "HIREDHUNTER",
+        "reward": "$500 + 2x XP & cash, 15 min",
+        "isNew": true
+      },
+      {
+        "code": "STRAWDOLL",
+        "reward": "$600",
+        "isNew": true
+      },
+      {
+        "code": "LIVINGVOLCANO",
+        "reward": "$400 + 2x XP & cash, 15 min",
+        "isNew": true
+      },
+      {
+        "code": "STRONGEST",
+        "reward": "$500 + 2x XP & cash, 15 min",
+        "isNew": false
+      },
+      {
+        "code": "ABSOLUTEZERO",
+        "reward": "",
+        "isNew": false
+      },
+      {
+        "code": "SWITCHER",
+        "reward": "",
+        "isNew": false
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "HIREDHUNTER",
+        "reward": "$500 + 2x XP & cash, 15 min",
+        "isNew": true
+      },
+      {
+        "code": "STRAWDOLL",
+        "reward": "$600",
+        "isNew": true
+      },
+      {
+        "code": "LIVINGVOLCANO",
+        "reward": "$400 + 2x XP & cash, 15 min",
+        "isNew": true
+      },
+      {
+        "code": "STRONGEST",
+        "reward": "$500 + 2x XP & cash, 15 min",
+        "isNew": false
+      },
+      {
+        "code": "ABSOLUTEZERO",
+        "reward": "",
+        "isNew": false
+      },
+      {
+        "code": "SWITCHER",
+        "reward": "",
+        "isNew": false
+      }
+    ]
+  },
+  {
+    "platform": "ROBLOX",
+    "id": "height-rng",
+    "name": "Height RNG",
+    "displayName": "[🛠️REWORK] Height RNG 📏",
+    "slug": "height-rng",
+    "players": 3691,
+    "redeemNote": null,
+    "alias": null,
+    "rank": 3691,
+    "newCodes": [
+      {
+        "code": "1MVISITS",
+        "reward": "",
+        "firstSeenAt": "2026-12-27T12:23:16.136Z",
+        "resmi": true,
+        "date": "2026-12-27T12:23:16.136Z"
+      },
+      {
+        "code": "5KCCU",
+        "reward": "",
+        "firstSeenAt": "2026-12-27T12:23:16.136Z",
+        "resmi": true,
+        "date": "2026-12-27T12:23:16.136Z"
+      }
+    ],
+    "activeCount": 3,
+    "fetchedAt": "2026-12-27T15:02:06.258Z",
+    "kodeResmi": [
+      "1MVISITS",
+      "5KCCU",
+      "CHRISTMAS"
+    ],
+    "allCodes": [
+      "1MVISITS",
+      "5KCCU",
+      "CHRISTMAS"
+    ],
+    "displayCodes": [
+      {
+        "code": "1MVISITS",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "5KCCU",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "CHRISTMAS",
+        "reward": "",
+        "isNew": false
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "1MVISITS",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "5KCCU",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "CHRISTMAS",
+        "reward": "",
+        "isNew": false
+      }
+    ]
+  },
+  {
+    "platform": "ROBLOX",
+    "id": "skyfront-military-flight-sim",
+    "name": "Skyfront: Military Flight Sim",
+    "displayName": "[❄️UPD] Skyfront: Military Flight Sim",
+    "slug": "skyfront-military-flight-sim",
+    "players": 3560,
+    "redeemNote": null,
+    "alias": null,
+    "rank": 3560,
+    "newCodes": [
+      {
+        "code": "LOWPASS",
+        "reward": "",
+        "denSejak": "2026-12-26T04:16:51.219Z",
+        "firstSeenAt": "2026-12-26T13:02:02.727Z",
+        "lemah": true,
+        "date": "2026-12-26T04:16:51.219Z"
+      }
+    ],
+    "activeCount": 2,
+    "fetchedAt": "2026-12-27T15:02:06.258Z",
+    "kodeResmi": [
+      "XMAS",
+      "NUKE"
+    ],
+    "allCodes": [
+      "LOWPASS",
+      "SKYFRONT"
+    ],
+    "displayCodes": [
+      {
+        "code": "LOWPASS",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "SKYFRONT",
+        "reward": "",
+        "isNew": false
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "LOWPASS",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "SKYFRONT",
+        "reward": "",
+        "isNew": false
+      }
+    ]
+  },
+  {
+    "platform": "ROBLOX",
+    "id": "train-your-pigeons",
+    "name": "Train Your Pigeons",
+    "displayName": "Train Your Pigeons - (skybound Pigeons)",
+    "slug": "train-your-pigeons",
+    "players": 3435,
+    "redeemNote": null,
+    "alias": null,
+    "rank": 3435,
+    "newCodes": [
+      {
+        "code": "FUSION",
+        "reward": "",
+        "firstSeenAt": "2026-12-26T12:02:00.856Z",
+        "resmi": true,
+        "date": "2026-12-26T12:02:00.856Z"
+      },
+      {
+        "code": "CYBORG",
+        "reward": "",
+        "firstSeenAt": "2026-12-26T12:02:00.856Z",
+        "resmi": true,
+        "date": "2026-12-26T12:02:00.856Z"
+      },
+      {
+        "code": "MERPATI50",
+        "reward": "",
+        "firstSeenAt": "2026-12-26T12:02:00.856Z",
+        "resmi": true,
+        "date": "2026-12-26T12:02:00.856Z"
+      },
+      {
+        "code": "MERPATI100",
+        "reward": "",
+        "firstSeenAt": "2026-12-26T12:02:00.856Z",
+        "resmi": true,
+        "date": "2026-12-26T12:02:00.856Z"
+      },
+      {
+        "code": "1MILLIONVISITS",
+        "reward": "",
+        "firstSeenAt": "2026-12-26T14:02:10.982Z",
+        "resmi": true,
+        "date": "2026-12-26T14:02:10.982Z"
+      }
+    ],
+    "activeCount": 5,
+    "fetchedAt": "2026-12-27T15:02:06.258Z",
+    "kodeResmi": [
+      "1MILLIONVISITS",
+      "FUSION",
+      "CYBORG",
+      "MERPATI50",
+      "MERPATI100"
+    ],
+    "allCodes": [
+      "1MILLIONVISITS",
+      "FUSION",
+      "CYBORG",
+      "MERPATI50",
+      "MERPATI100"
+    ],
+    "displayCodes": [
+      {
+        "code": "1MILLIONVISITS",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "FUSION",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "CYBORG",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "MERPATI50",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "MERPATI100",
+        "reward": "",
+        "isNew": true
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "1MILLIONVISITS",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "FUSION",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "CYBORG",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "MERPATI50",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "MERPATI100",
+        "reward": "",
+        "isNew": true
+      }
+    ]
+  },
+  {
+    "platform": "ROBLOX",
+    "id": "1-huss-per-click",
+    "name": "+1 Huss Per Click",
+    "displayName": "[W3🎄] +1 Huss Per Click",
+    "slug": "1-huss-per-click",
+    "players": 3382,
+    "redeemNote": null,
+    "alias": null,
+    "rank": 3382,
+    "newCodes": [
+      {
+        "code": "3MIL",
+        "reward": "",
+        "firstSeenAt": "2026-12-25T20:02:06.526Z",
+        "resmi": true,
+        "date": "2026-12-25T20:02:06.526Z"
+      },
+      {
+        "code": "4MIL",
+        "reward": "",
+        "firstSeenAt": "2026-12-25T20:02:06.526Z",
+        "resmi": true,
+        "date": "2026-12-25T20:02:06.526Z"
+      },
+      {
+        "code": "XMAS",
+        "reward": "",
+        "firstSeenAt": "2026-12-25T20:02:06.526Z",
+        "resmi": true,
+        "date": "2026-12-25T20:02:06.526Z"
+      }
+    ],
+    "activeCount": 3,
+    "fetchedAt": "2026-12-27T15:02:06.258Z",
+    "kodeResmi": [
+      "3MIL",
+      "4MIL",
+      "XMAS"
+    ],
+    "allCodes": [
+      "3MIL",
+      "4MIL",
+      "XMAS"
+    ],
+    "displayCodes": [
+      {
+        "code": "3MIL",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "4MIL",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "XMAS",
+        "reward": "",
+        "isNew": true
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "3MIL",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "4MIL",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "XMAS",
+        "reward": "",
+        "isNew": true
+      }
+    ]
+  },
+  {
+    "platform": "ROBLOX",
+    "id": "hyper-goal",
+    "name": "Hyper Goal",
+    "displayName": "Hyper Goal",
+    "slug": "hyper-goal",
+    "players": 3344,
+    "redeemNote": null,
+    "alias": null,
+    "rank": 3344,
+    "newCodes": [
+      {
+        "code": "CHRISTMAS2026",
+        "reward": "",
+        "denSejak": "2026-12-26T00:19:06.122Z",
+        "firstSeenAt": "2026-12-26T00:33:42.618Z",
+        "resmi": true,
+        "date": "2026-12-25T19:01:53.235Z"
+      },
+      {
+        "code": "NEWYEAR2027",
+        "reward": "",
+        "denSejak": "2026-12-26T00:19:06.122Z",
+        "firstSeenAt": "2026-12-26T00:33:42.618Z",
+        "resmi": true,
+        "date": "2026-12-25T19:01:53.235Z"
+      },
+      {
+        "code": "YACHT",
+        "reward": "",
+        "denSejak": "2026-12-26T00:19:06.122Z",
+        "firstSeenAt": "2026-12-26T00:33:42.618Z",
+        "resmi": true,
+        "date": "2026-12-25T19:01:53.235Z"
+      }
+    ],
+    "activeCount": 6,
+    "fetchedAt": "2026-12-27T15:02:06.258Z",
+    "kodeResmi": [
+      "CHRISTMAS2026",
+      "NEWYEAR2027",
+      "YACHT",
+      "GOALBOMB",
+      "KICKOFF",
+      "RELEASE"
+    ],
+    "allCodes": [
+      "CHRISTMAS2026",
+      "NEWYEAR2027",
+      "YACHT",
+      "GOALBOMB",
+      "KICKOFF",
+      "RELEASE"
+    ],
+    "displayCodes": [
+      {
+        "code": "CHRISTMAS2026",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "NEWYEAR2027",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "YACHT",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "GOALBOMB",
+        "reward": "",
+        "isNew": false
+      },
+      {
+        "code": "KICKOFF",
+        "reward": "",
+        "isNew": false
+      },
+      {
+        "code": "RELEASE",
+        "reward": "",
+        "isNew": false
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "CHRISTMAS2026",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "NEWYEAR2027",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "YACHT",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "GOALBOMB",
+        "reward": "",
+        "isNew": false
+      },
+      {
+        "code": "KICKOFF",
+        "reward": "",
+        "isNew": false
+      },
+      {
+        "code": "RELEASE",
+        "reward": "",
+        "isNew": false
+      }
+    ]
+  },
+  {
+    "platform": "ROBLOX",
+    "id": "survive-dr-doom",
+    "name": "Survive Dr Doom",
+    "displayName": "[UPD‼️] Survive Dr Doom",
+    "slug": "survive-dr-doom",
+    "players": 3144,
+    "redeemNote": {
+      "en": "Press CODES in the lobby and type a code in. You must be level 5 to redeem codes. Some codes need you to be in our Roblox group.",
+      "id": "Tekan CODES di lobby, lalu ketik kodenya. Kamu harus level 5 dulu untuk menukar kode. Sebagian kode mengharuskan kamu bergabung dengan grup Roblox-nya.",
+      "links": [
+        {
+          "label": "Highlands St",
+          "url": "https://www.roblox.com/communities/41864646"
+        }
+      ]
+    },
+    "alias": null,
+    "rank": 3144,
+    "newCodes": [
+      {
+        "code": "YUKON100",
+        "reward": "5 Lucky Spins",
+        "denSejak": "2026-12-27T02:51:18.701Z",
+        "firstSeenAt": "2026-12-27T03:02:03.516Z",
+        "endsAt": "2026-12-27T19:00:00.000Z",
+        "resmi": true,
+        "date": "2026-12-26T19:00:39.186Z"
+      },
+      {
+        "code": "UPDATE6-15MIN",
+        "reward": "$5,000 Cash + 3 Lucky Spins + 15 Class Spins + 2 Daily Spins",
+        "denSejak": "2026-12-27T02:51:18.701Z",
+        "firstSeenAt": "2026-12-27T03:02:03.516Z",
+        "endsAt": "2027-01-02T19:00:00.000Z",
+        "resmi": true,
+        "date": "2026-12-26T19:00:39.186Z"
+      },
+      {
+        "code": "ODINBROTHERS",
+        "reward": "$5,000 Cash + 2 Lucky Spins + 10 Class Spins + 1 Daily Spin",
+        "denSejak": "2026-12-27T02:51:18.701Z",
+        "firstSeenAt": "2026-12-27T03:02:03.516Z",
+        "endsAt": "2027-01-02T19:00:00.000Z",
+        "resmi": true,
+        "date": "2026-12-26T19:00:39.186Z"
+      },
+      {
+        "code": "14KLIKES",
+        "reward": "3 Lucky Spins",
+        "sejak": "2026-12-27T11:13:08.096Z",
+        "resmi": true,
+        "date": "2026-12-27T11:13:08.096Z"
+      },
+      {
+        "code": "13KLIKES",
+        "reward": "3 Lucky Spins",
+        "sejak": "2026-12-27T11:13:08.096Z",
+        "resmi": true,
+        "date": "2026-12-27T11:13:08.096Z"
+      }
+    ],
+    "activeCount": 5,
+    "fetchedAt": "2026-12-27T15:02:06.258Z",
+    "kodeResmi": [
+      "14KLIKES",
+      "13KLIKES",
+      "ODINBROTHERS",
+      "UPDATE6-15MIN",
+      "YUKON100"
+    ],
+    "allCodes": [
+      "YUKON100",
+      "UPDATE6-15MIN",
+      "ODINBROTHERS",
+      "12KLIKES",
+      "11KLIKES",
+      "14KLIKES",
+      "13KLIKES"
+    ],
+    "displayCodes": [
+      {
+        "code": "14KLIKES",
+        "reward": "3 Lucky Spins",
+        "isNew": true
+      },
+      {
+        "code": "13KLIKES",
+        "reward": "3 Lucky Spins",
+        "isNew": true
+      },
+      {
+        "code": "YUKON100",
+        "reward": "5 Lucky Spins",
+        "isNew": true,
+        "endsAt": "2026-12-27T19:00:00.000Z"
+      },
+      {
+        "code": "UPDATE6-15MIN",
+        "reward": "$5,000 Cash + 3 Lucky Spins + 15 Class Spins + 2 Daily Spins",
+        "isNew": true,
+        "endsAt": "2027-01-02T19:00:00.000Z"
+      },
+      {
+        "code": "ODINBROTHERS",
+        "reward": "$5,000 Cash + 2 Lucky Spins + 10 Class Spins + 1 Daily Spin",
+        "isNew": true,
+        "endsAt": "2027-01-02T19:00:00.000Z"
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "14KLIKES",
+        "reward": "3 Lucky Spins",
+        "isNew": true
+      },
+      {
+        "code": "13KLIKES",
+        "reward": "3 Lucky Spins",
+        "isNew": true
+      },
+      {
+        "code": "YUKON100",
+        "reward": "5 Lucky Spins",
+        "isNew": true,
+        "endsAt": "2026-12-27T19:00:00.000Z"
+      },
+      {
+        "code": "UPDATE6-15MIN",
+        "reward": "$5,000 Cash + 3 Lucky Spins + 15 Class Spins + 2 Daily Spins",
+        "isNew": true,
+        "endsAt": "2027-01-02T19:00:00.000Z"
+      },
+      {
+        "code": "ODINBROTHERS",
+        "reward": "$5,000 Cash + 2 Lucky Spins + 10 Class Spins + 1 Daily Spin",
+        "isNew": true,
+        "endsAt": "2027-01-02T19:00:00.000Z"
+      }
+    ]
+  },
+  {
+    "platform": "ROBLOX",
+    "id": "young-street-ontario",
+    "name": "Young Street Ontario",
+    "displayName": "(🏠HOUSE REVAMP) Young Street, Ontario RP",
+    "slug": "young-street-ontario",
+    "players": 2829,
+    "redeemNote": null,
+    "alias": null,
+    "rank": 2829,
+    "newCodes": [
+      {
+        "code": "200KLIKES",
+        "reward": "",
+        "firstSeenAt": "2026-12-26T21:02:00.175Z",
+        "resmi": true,
+        "date": "2026-12-26T21:02:00.175Z"
+      }
+    ],
+    "activeCount": 2,
+    "fetchedAt": "2026-12-27T15:02:06.258Z",
+    "kodeResmi": [
+      "200KLIKES",
+      "190KLIKES"
+    ],
+    "allCodes": [
+      "200KLIKES",
+      "190KLIKES"
+    ],
+    "displayCodes": [
+      {
+        "code": "200KLIKES",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "190KLIKES",
+        "reward": "",
+        "isNew": false
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "200KLIKES",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "190KLIKES",
+        "reward": "",
+        "isNew": false
+      }
+    ]
+  },
+  {
+    "platform": "ROBLOX",
+    "id": "blind-but-dangerous",
+    "name": "Blind But Dangerous",
+    "displayName": "[ 🎄XMAS ] blind but dangerous",
+    "slug": "blind-but-dangerous",
+    "players": 2798,
+    "redeemNote": {
+      "en": "To use codes in blind but dangerous, you must first join the nεхus Roblox Community",
+      "links": [
+        {
+          "label": "nεхus Roblox Community",
+          "url": "https://www.roblox.com/communities/13105595/n-us#!/about"
+        }
+      ],
+      "kind": "syarat"
+    },
+    "alias": null,
+    "rank": 2798,
+    "newCodes": [
+      {
+        "code": "XMASUPDATE",
+        "reward": "",
+        "sejak": "2026-12-25T15:04:45.489Z",
+        "resmi": true,
+        "date": "2026-12-25T15:04:45.489Z"
+      }
+    ],
+    "activeCount": 4,
+    "fetchedAt": "2026-12-27T15:02:06.258Z",
+    "kodeResmi": [
+      "XMASUPDATE",
+      "10MVISITS",
+      "UPDATEYIPEE",
+      "LONGTIMENOSEE"
+    ],
+    "allCodes": [
+      "XMASUPDATE",
+      "10MVISITS",
+      "UPDATEYIPEE",
+      "LONGTIMENOSEE"
+    ],
+    "displayCodes": [
+      {
+        "code": "XMASUPDATE",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "10MVISITS",
+        "reward": "",
+        "isNew": false
+      },
+      {
+        "code": "UPDATEYIPEE",
+        "reward": "1,000 Tix",
+        "isNew": false
+      },
+      {
+        "code": "LONGTIMENOSEE",
+        "reward": "1,000 Tix",
+        "isNew": false
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "XMASUPDATE",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "10MVISITS",
+        "reward": "",
+        "isNew": false
+      },
+      {
+        "code": "UPDATEYIPEE",
+        "reward": "1,000 Tix",
+        "isNew": false
+      },
+      {
+        "code": "LONGTIMENOSEE",
+        "reward": "1,000 Tix",
+        "isNew": false
+      }
+    ]
+  },
+  {
+    "platform": "ROBLOX",
+    "id": "run-a-sari-sari-store",
+    "name": "Run a Sari-Sari Store",
+    "displayName": "[🎄] Run a Sari-Sari Store!",
+    "slug": "run-a-sari-sari-store",
+    "players": 2398,
+    "redeemNote": null,
+    "alias": null,
+    "rank": 2398,
+    "newCodes": [
+      {
+        "code": "NEWYEAR",
+        "reward": "",
+        "firstSeenAt": "2026-12-27T12:42:48.394Z",
+        "resmi": true,
+        "date": "2026-12-27T12:42:48.394Z"
+      },
+      {
+        "code": "29MVISITS",
+        "reward": "",
+        "firstSeenAt": "2026-12-27T12:42:48.394Z",
+        "resmi": true,
+        "date": "2026-12-27T12:42:48.394Z"
+      },
+      {
+        "code": "1150KMEMBERS",
+        "reward": "",
+        "firstSeenAt": "2026-12-27T12:42:48.394Z",
+        "resmi": true,
+        "date": "2026-12-27T12:42:48.394Z"
+      }
+    ],
+    "activeCount": 3,
+    "fetchedAt": "2026-12-27T15:02:06.258Z",
+    "kodeResmi": [
+      "NEWYEAR",
+      "29MVISITS",
+      "1150KMEMBERS"
+    ],
+    "allCodes": [
+      "NEWYEAR",
+      "29MVISITS",
+      "1150KMEMBERS"
+    ],
+    "displayCodes": [
+      {
+        "code": "NEWYEAR",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "29MVISITS",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "1150KMEMBERS",
+        "reward": "",
+        "isNew": true
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "NEWYEAR",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "29MVISITS",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "1150KMEMBERS",
+        "reward": "",
+        "isNew": true
+      }
+    ]
+  },
+  {
+    "platform": "ROBLOX",
+    "id": "a-bizarre-run",
+    "name": "A Bizarre Run",
+    "displayName": "[🎅CHRISTMAS UPDATE🎄] A Bizarre Run",
+    "slug": "a-bizarre-run",
+    "players": 2388,
+    "redeemNote": null,
+    "alias": null,
+    "rank": 2388,
+    "newCodes": [
+      {
+        "code": "MERRYCHRISTMAS",
+        "reward": "2500 CANDY CANES, 2 HEAVENLY, 2 ROKA, 5K CASH",
+        "date": "2026-12-25T21:15:05.582Z",
+        "denSejak": "2026-12-25T22:54:13.226Z",
+        "firstSeenAt": "2026-12-25T22:02:06.751Z"
+      },
+      {
+        "code": "UPDATE7",
+        "reward": "1 Shiny Arrow, 1 Roka, 1 Heavenly Arrow, 3k Cash",
+        "date": "2026-12-25T21:15:05.412Z",
+        "denSejak": "2026-12-25T22:54:13.226Z",
+        "firstSeenAt": "2026-12-25T22:02:06.751Z"
+      }
+    ],
+    "activeCount": 13,
+    "fetchedAt": "2026-12-27T15:02:06.258Z",
+    "kodeResmi": [],
+    "allCodes": [
+      "MERRYCHRISTMAS",
+      "UPDATE7",
+      "UPDATE6",
+      "150KINTERESTED",
+      "SORRYFORCODEDELAY",
+      "SUNDAYUPDATE",
+      "SIXPISTOLS",
+      "UPDATE5",
+      "UPDATE4",
+      "400KLIKES",
+      "MIDWEEKUPDATE",
+      "UPDATE3",
+      "EYEQUESTFIX"
+    ],
+    "displayCodes": [
+      {
+        "code": "MERRYCHRISTMAS",
+        "reward": "2500 CANDY CANES, 2 HEAVENLY, 2 ROKA, 5K CASH",
+        "isNew": true
+      },
+      {
+        "code": "UPDATE7",
+        "reward": "1 Shiny Arrow, 1 Roka, 1 Heavenly Arrow, 3k Cash",
+        "isNew": true
+      },
+      {
+        "code": "UPDATE6",
+        "reward": "1 Shiny Arrow, 1 Roka, 1 Heavenly Arrow, 3k Cash",
+        "isNew": false
+      },
+      {
+        "code": "150KINTERESTED",
+        "reward": "1 Shiny Arrow",
+        "isNew": false
+      },
+      {
+        "code": "SORRYFORCODEDELAY",
+        "reward": "2 Arrows, 2 Rokas",
+        "isNew": false
+      },
+      {
+        "code": "SUNDAYUPDATE",
+        "reward": "Heavenly Arrow, Roka",
+        "isNew": false
+      },
+      {
+        "code": "SIXPISTOLS",
+        "reward": "2 Arrows, 2 Roka",
+        "isNew": false
+      },
+      {
+        "code": "UPDATE5",
+        "reward": "1 Arrow, 2 Roka, 3K Cash",
+        "isNew": false
+      },
+      {
+        "code": "UPDATE4",
+        "reward": "3K Cash, 1 Arrow, 2 Roka",
+        "isNew": false
+      },
+      {
+        "code": "400KLIKES",
+        "reward": "3K Cash, 1 Shiny Arrow, 1 Roka, 1 Heavenly Arrow",
+        "isNew": false
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "MERRYCHRISTMAS",
+        "reward": "2500 CANDY CANES, 2 HEAVENLY, 2 ROKA, 5K CASH",
+        "isNew": true
+      },
+      {
+        "code": "UPDATE7",
+        "reward": "1 Shiny Arrow, 1 Roka, 1 Heavenly Arrow, 3k Cash",
+        "isNew": true
+      },
+      {
+        "code": "UPDATE6",
+        "reward": "1 Shiny Arrow, 1 Roka, 1 Heavenly Arrow, 3k Cash",
+        "isNew": false
+      },
+      {
+        "code": "150KINTERESTED",
+        "reward": "1 Shiny Arrow",
+        "isNew": false
+      },
+      {
+        "code": "SORRYFORCODEDELAY",
+        "reward": "2 Arrows, 2 Rokas",
+        "isNew": false
+      },
+      {
+        "code": "SUNDAYUPDATE",
+        "reward": "Heavenly Arrow, Roka",
+        "isNew": false
+      },
+      {
+        "code": "SIXPISTOLS",
+        "reward": "2 Arrows, 2 Roka",
+        "isNew": false
+      },
+      {
+        "code": "UPDATE5",
+        "reward": "1 Arrow, 2 Roka, 3K Cash",
+        "isNew": false
+      }
+    ]
+  },
+  {
+    "platform": "ROBLOX",
+    "id": "twisted",
+    "name": "Twisted",
+    "displayName": "Twisted [BETA]",
+    "slug": "twisted",
+    "players": 1652,
+    "redeemNote": null,
+    "alias": null,
+    "rank": 1652,
+    "newCodes": [
+      {
+        "code": "XMAS26",
+        "reward": "$15K",
+        "sejak": "2026-12-25T22:30:51.000Z",
+        "resmi": true,
+        "date": "2026-12-25T22:30:51.000Z"
+      }
+    ],
+    "activeCount": 1,
+    "fetchedAt": "2026-12-27T15:02:06.258Z",
+    "kodeResmi": [
+      "XMAS26"
+    ],
+    "allCodes": [
+      "XMAS26"
+    ],
+    "displayCodes": [
+      {
+        "code": "XMAS26",
+        "reward": "$15K",
+        "isNew": true
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "XMAS26",
+        "reward": "$15K",
+        "isNew": true
+      }
+    ]
+  },
+  {
+    "platform": "ROBLOX",
+    "id": "mount-rng",
+    "name": "Mount RNG",
+    "displayName": "[🐲X2 LUCK] MOUNT RNG",
+    "slug": "mount-rng",
+    "players": 1508,
+    "redeemNote": null,
+    "alias": null,
+    "rank": 1508,
+    "newCodes": [
+      {
+        "code": "LEOPARD26",
+        "reward": "",
+        "firstSeenAt": "2026-12-25T16:02:02.933Z",
+        "resmi": true,
+        "date": "2026-12-25T16:02:02.933Z"
+      }
+    ],
+    "activeCount": 4,
+    "fetchedAt": "2026-12-27T15:02:06.258Z",
+    "kodeResmi": [
+      "LEOPARD26"
+    ],
+    "allCodes": [
+      "ICECOLD2026",
+      "CHRISTMAS2026",
+      "RICCY",
+      "LEOPARD26"
+    ],
+    "displayCodes": [
+      {
+        "code": "LEOPARD26",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "ICECOLD2026",
+        "reward": "",
+        "isNew": false
+      },
+      {
+        "code": "CHRISTMAS2026",
+        "reward": "",
+        "isNew": false
+      },
+      {
+        "code": "RICCY",
+        "reward": "Rice Shower Anime",
+        "isNew": false
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "LEOPARD26",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "ICECOLD2026",
+        "reward": "",
+        "isNew": false
+      },
+      {
+        "code": "CHRISTMAS2026",
+        "reward": "",
+        "isNew": false
+      },
+      {
+        "code": "RICCY",
+        "reward": "Rice Shower Anime",
+        "isNew": false
+      }
+    ]
+  },
+  {
+    "platform": "ROBLOX",
+    "id": "ice-fishing-simulator",
+    "name": "Ice Fishing Simulator",
+    "displayName": "[🎆] Ice Fishing Simulator 🐟",
+    "slug": "ice-fishing-simulator",
+    "players": 1163,
+    "redeemNote": null,
+    "alias": null,
+    "rank": 1163,
+    "newCodes": [
+      {
+        "code": "NEWYEAR2027",
+        "reward": "500 Gems",
+        "firstSeenAt": "2026-12-27T12:23:16.136Z",
+        "resmi": true,
+        "date": "2026-12-27T12:23:16.136Z"
+      }
+    ],
+    "activeCount": 7,
+    "fetchedAt": "2026-12-27T15:02:06.258Z",
+    "kodeResmi": [
+      "NEWYEAR2027"
+    ],
+    "allCodes": [
+      "CHRISTMAS2026",
+      "BIGFISH",
+      "WildGuestGames",
+      "THANKS",
+      "ICE",
+      "FISH",
+      "NEWYEAR2027"
+    ],
+    "displayCodes": [
+      {
+        "code": "NEWYEAR2027",
+        "reward": "500 Gems",
+        "isNew": true
+      },
+      {
+        "code": "CHRISTMAS2026",
+        "reward": "500 Gems",
+        "isNew": false
+      },
+      {
+        "code": "BIGFISH",
+        "reward": "500 Gems",
+        "isNew": false
+      },
+      {
+        "code": "WildGuestGames",
+        "reward": "5000 Coins",
+        "isNew": false
+      },
+      {
+        "code": "THANKS",
+        "reward": "500 Gems",
+        "isNew": false
+      },
+      {
+        "code": "ICE",
+        "reward": "5000 Coins",
+        "isNew": false
+      },
+      {
+        "code": "FISH",
+        "reward": "500 Gems",
+        "isNew": false
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "NEWYEAR2027",
+        "reward": "500 Gems",
+        "isNew": true
+      },
+      {
+        "code": "CHRISTMAS2026",
+        "reward": "500 Gems",
+        "isNew": false
+      },
+      {
+        "code": "BIGFISH",
+        "reward": "500 Gems",
+        "isNew": false
+      },
+      {
+        "code": "WildGuestGames",
+        "reward": "5000 Coins",
+        "isNew": false
+      },
+      {
+        "code": "THANKS",
+        "reward": "500 Gems",
+        "isNew": false
+      },
+      {
+        "code": "ICE",
+        "reward": "5000 Coins",
+        "isNew": false
+      },
+      {
+        "code": "FISH",
+        "reward": "500 Gems",
+        "isNew": false
+      }
+    ]
+  },
+  {
+    "platform": "ROBLOX",
+    "id": "dream-car-collection",
+    "name": "Dream Car Collection",
+    "displayName": "[💎X2] 💭Dream Car Collection",
+    "slug": "dream-car-collection",
+    "players": 836,
+    "redeemNote": null,
+    "alias": null,
+    "rank": 836,
+    "newCodes": [
+      {
+        "code": "CODE15",
+        "reward": "",
+        "firstSeenAt": "2026-12-27T11:13:05.627Z",
+        "resmi": true,
+        "date": "2026-12-27T11:13:05.627Z"
+      }
+    ],
+    "activeCount": 14,
+    "fetchedAt": "2026-12-27T15:02:06.258Z",
+    "kodeResmi": [
+      "CODE15",
+      "LARP"
+    ],
+    "allCodes": [
+      "SPINCHRISTMAS",
+      "LASTLAP",
+      "CARSMASDISCORD",
+      "SLEIGHBELLS",
+      "SECRETGLOW",
+      "BLACKICE",
+      "COOKIES",
+      "HOLYGEMS",
+      "UPDATE8SPIN",
+      "VENENO",
+      "LARP",
+      "RELEASE",
+      "DISCORDWELCOME",
+      "CODE15"
+    ],
+    "displayCodes": [
+      {
+        "code": "CODE15",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "LARP",
+        "reward": "3 Crate Roll Luck Potions",
+        "isNew": false
+      },
+      {
+        "code": "SPINCHRISTMAS",
+        "reward": "1 reward spin with a 1% chance at a Dream Car Container",
+        "isNew": false
+      },
+      {
+        "code": "LASTLAP",
+        "reward": "1 free Race Car Pack at Rebirth 16+ or 5,000 Gems at Rebirth 15 and below",
+        "isNew": false
+      },
+      {
+        "code": "CARSMASDISCORD",
+        "reward": "Reward Spin (1% 10,000 Gems chance)",
+        "isNew": false
+      },
+      {
+        "code": "SLEIGHBELLS",
+        "reward": "Reward Spins (1% Race Car Pack chance)",
+        "isNew": false
+      },
+      {
+        "code": "SECRETGLOW",
+        "reward": "Hazard Stripes Underglow",
+        "isNew": false
+      },
+      {
+        "code": "BLACKICE",
+        "reward": "Blackmarket Pack",
+        "isNew": false
+      },
+      {
+        "code": "COOKIES",
+        "reward": "500 Cookies",
+        "isNew": false
+      },
+      {
+        "code": "HOLYGEMS",
+        "reward": "5,000 Gems",
+        "isNew": false
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "CODE15",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "LARP",
+        "reward": "3 Crate Roll Luck Potions",
+        "isNew": false
+      },
+      {
+        "code": "SPINCHRISTMAS",
+        "reward": "1 reward spin with a 1% chance at a Dream Car Container",
+        "isNew": false
+      },
+      {
+        "code": "LASTLAP",
+        "reward": "1 free Race Car Pack at Rebirth 16+ or 5,000 Gems at Rebirth 15 and below",
+        "isNew": false
+      },
+      {
+        "code": "CARSMASDISCORD",
+        "reward": "Reward Spin (1% 10,000 Gems chance)",
+        "isNew": false
+      },
+      {
+        "code": "SLEIGHBELLS",
+        "reward": "Reward Spins (1% Race Car Pack chance)",
+        "isNew": false
+      },
+      {
+        "code": "SECRETGLOW",
+        "reward": "Hazard Stripes Underglow",
+        "isNew": false
+      },
+      {
+        "code": "BLACKICE",
+        "reward": "Blackmarket Pack",
+        "isNew": false
+      }
+    ]
+  },
+  {
+    "platform": "ROBLOX",
+    "id": "jungle-life",
+    "name": "Jungle Life",
+    "displayName": "[🦧] Jungle Life",
+    "slug": "jungle-life",
+    "players": 818,
+    "redeemNote": null,
+    "alias": null,
+    "rank": 818,
+    "newCodes": [
+      {
+        "code": "KINGLOUIE",
+        "reward": "free coins",
+        "sejak": "2026-12-25T16:00:00.000Z",
+        "resmi": true,
+        "date": "2026-12-25T16:00:00.000Z"
+      }
+    ],
+    "activeCount": 5,
+    "fetchedAt": "2026-12-27T15:02:06.258Z",
+    "kodeResmi": [
+      "KINGLOUIE"
+    ],
+    "allCodes": [
+      "ANACONDA",
+      "DUMBO",
+      "KUNGFU",
+      "JAGUAR",
+      "KINGLOUIE"
+    ],
+    "displayCodes": [
+      {
+        "code": "KINGLOUIE",
+        "reward": "free coins",
+        "isNew": true
+      },
+      {
+        "code": "ANACONDA",
+        "reward": "300 Coins",
+        "isNew": false
+      },
+      {
+        "code": "DUMBO",
+        "reward": "750 Coins",
+        "isNew": false
+      },
+      {
+        "code": "KUNGFU",
+        "reward": "Coins",
+        "isNew": false
+      },
+      {
+        "code": "JAGUAR",
+        "reward": "350 Coins",
+        "isNew": false
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "KINGLOUIE",
+        "reward": "free coins",
+        "isNew": true
+      },
+      {
+        "code": "ANACONDA",
+        "reward": "300 Coins",
+        "isNew": false
+      },
+      {
+        "code": "DUMBO",
+        "reward": "750 Coins",
+        "isNew": false
+      },
+      {
+        "code": "KUNGFU",
+        "reward": "Coins",
+        "isNew": false
+      },
+      {
+        "code": "JAGUAR",
+        "reward": "350 Coins",
+        "isNew": false
+      }
+    ]
+  },
+  {
+    "platform": "ROBLOX",
+    "id": "ragdoll-craft-sandbox",
+    "name": "Ragdoll Craft Sandbox",
+    "displayName": "Ragdoll Craft Sandbox",
+    "slug": "ragdoll-craft-sandbox",
+    "players": 592,
+    "redeemNote": null,
+    "alias": null,
+    "rank": 592,
+    "newCodes": [
+      {
+        "code": "UPDATE6",
+        "reward": "1,000 coins",
+        "sejak": "2026-12-26T20:00:14.000Z",
+        "resmi": true,
+        "date": "2026-12-26T20:00:14.000Z"
+      }
+    ],
+    "activeCount": 7,
+    "fetchedAt": "2026-12-27T15:02:06.258Z",
+    "kodeResmi": [
+      "UPDATE6",
+      "UPDATE5",
+      "2.5KLIKES",
+      "2KLIKES",
+      "UPDATE4"
+    ],
+    "allCodes": [
+      "1KLIKES",
+      "RELEASE",
+      "UPDATE6",
+      "UPDATE5",
+      "2.5KLIKES",
+      "2KLIKES",
+      "UPDATE4"
+    ],
+    "displayCodes": [
+      {
+        "code": "UPDATE6",
+        "reward": "1,000 coins",
+        "isNew": true
+      },
+      {
+        "code": "UPDATE5",
+        "reward": "1,000 coins",
+        "isNew": false
+      },
+      {
+        "code": "2.5KLIKES",
+        "reward": "1,250 free coins",
+        "isNew": false
+      },
+      {
+        "code": "2KLIKES",
+        "reward": "1,000 free coins",
+        "isNew": false
+      },
+      {
+        "code": "UPDATE4",
+        "reward": "1,000 free coins",
+        "isNew": false
+      },
+      {
+        "code": "1KLIKES",
+        "reward": "500 Coins",
+        "isNew": false
+      },
+      {
+        "code": "RELEASE",
+        "reward": "250 Free Coins",
+        "isNew": false
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "UPDATE6",
+        "reward": "1,000 coins",
+        "isNew": true
+      },
+      {
+        "code": "UPDATE5",
+        "reward": "1,000 coins",
+        "isNew": false
+      },
+      {
+        "code": "2.5KLIKES",
+        "reward": "1,250 free coins",
+        "isNew": false
+      },
+      {
+        "code": "2KLIKES",
+        "reward": "1,000 free coins",
+        "isNew": false
+      },
+      {
+        "code": "UPDATE4",
+        "reward": "1,000 free coins",
+        "isNew": false
+      },
+      {
+        "code": "1KLIKES",
+        "reward": "500 Coins",
+        "isNew": false
+      },
+      {
+        "code": "RELEASE",
+        "reward": "250 Free Coins",
+        "isNew": false
+      }
+    ]
+  },
+  {
+    "platform": "ROBLOX",
+    "id": "kizuna",
+    "name": "Kizuna",
+    "displayName": "Kizuna",
+    "slug": "kizuna",
+    "players": 0,
+    "redeemNote": null,
+    "alias": null,
+    "rank": 0,
+    "newCodes": [
+      {
+        "code": "LATECHRISTMAS",
+        "sejak": "2026-12-26T21:46:36.967Z",
+        "resmi": true,
+        "date": "2026-12-26T21:46:36.967Z",
+        "reward": "120 Rerolls",
+        "endsAt": "2027-01-02T21:59:59Z"
+      },
+      {
+        "code": "PEEKABOOOFDOOM",
+        "sejak": "2026-12-27T14:35:39.738Z",
+        "resmi": true,
+        "date": "2026-12-27T14:35:39.738Z",
+        "reward": "20 rrs",
+        "endsAt": "2026-12-28T14:35:39.738Z"
+      }
+    ],
+    "activeCount": 2,
+    "fetchedAt": "2026-12-27T15:02:06.258Z",
+    "kodeResmi": [
+      "PEEKABOOOFDOOM",
+      "LATECHRISTMAS"
+    ],
+    "allCodes": [
+      "PEEKABOOOFDOOM",
+      "LATECHRISTMAS"
+    ],
+    "displayCodes": [
+      {
+        "code": "PEEKABOOOFDOOM",
+        "reward": "20 rrs",
+        "isNew": true,
+        "endsAt": "2026-12-28T14:35:39.738Z"
+      },
+      {
+        "code": "LATECHRISTMAS",
+        "reward": "120 Rerolls",
+        "isNew": true,
+        "endsAt": "2027-01-02T21:59:59Z"
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "PEEKABOOOFDOOM",
+        "reward": "20 rrs",
+        "isNew": true,
+        "endsAt": "2026-12-28T14:35:39.738Z"
+      },
+      {
+        "code": "LATECHRISTMAS",
+        "reward": "120 Rerolls",
+        "isNew": true,
+        "endsAt": "2027-01-02T21:59:59Z"
+      }
+    ]
+  }
+]
