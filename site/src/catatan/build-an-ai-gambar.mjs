@@ -117,6 +117,12 @@ const UKURAN = {
   "work-orders": [1000, 585],
   "your-saves": [1000, 421],
   "z8-pallet": [460, 753],
+  "garage-four-pcs": [1000, 488],
+  "garage-circuits": [690, 370],
+  "loft-six-rigs": [680, 430],
+  "loft-fan-pile": [520, 490],
+  "small-warehouse-full-power": [321, 308],
+  "gen7-demand": [721, 139],
 };
 
 export const t = (id, en) => ({ id, en });

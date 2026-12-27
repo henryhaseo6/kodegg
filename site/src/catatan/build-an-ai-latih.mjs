@@ -6,8 +6,8 @@ import { g, t } from "./build-an-ai-gambar.mjs";
 export const latih = {
   judul: t("Panduan training dan pendapatan", "Training and income guide"),
   ket: t(
-    "Cara melatih AI model berikutnya, mendapat grade A, menembus \"demand full\", memilih contract, dan main bareng teman. Angkanya dari layar game di screenshot pemain, 20 sampai 26 Desember 2026.",
-    "How to train the next AI model, get an A grade, get past \"demand full\", pick contracts and play with friends. The numbers come from game screens in player screenshots, 20 to 26 December 2026.",
+    "Cara melatih AI model berikutnya, mendapat grade A, menembus \"demand full\", memilih contract, dan main bareng teman. Angkanya dari layar game di screenshot pemain, 17 sampai 26 Desember 2026.",
+    "How to train the next AI model, get an A grade, get past \"demand full\", pick contracts and play with friends. The numbers come from game screens in player screenshots, 17 to 26 December 2026.",
   ),
   baris: [
     {
@@ -37,21 +37,21 @@ export const latih = {
       en: "Smarts is the total score, and it decides your place in Top models. Numbers in brackets are for an A grade.",
       butir: {
         id: [
-          "Gen 1 Chatterbox, Gen 2 Study Buddy (A berakhir di 1,390), Gen 3 Coder (demand cap sekitar $18,000 per menit).",
+          "Gen 1 Chatterbox, Gen 2 Study Buddy (A berakhir di 1,390), Gen 3 Coder (demand cap $18,000 per menit, A $19,800).",
           "Gen 4 Analyst: Smarts 2,930, demand cap $105,000 per menit (A $115,500).",
           "Gen 5 Agent: Smarts 3,870, demand cap $1.2M sampai $1.3M per menit. Menurut hitungan kami, itu beda grade B dan A.",
           "Gen 6 Researcher: Smarts 4,880, demand cap $8.1M per menit (A $8.9M).",
-          "Gen 7 Frontier: Smarts 5,500. Big Warehouse yang penuh belum mencapai demand cap-nya.",
+          "Gen 7 Frontier: Smarts 5,500, demand cap $192M per menit. Big Warehouse yang penuh belum mencapainya.",
           "Gen 8 Hivemind: Smarts 5,880, bayaran $66 per TF, demand cap sekitar $1.06B per menit (A sekitar $1.16B). Dilatih di desert site.",
           "Gen 9 Omnimind: Smarts 5,980 (A 6,000), bayaran $72 per TF, demand cap $2.1B per menit (A $2.3B).",
           "Gen 10 Starmind: hanya bisa dilatih di orbit. Lihat halaman Space Data Center.",
         ],
         en: [
-          "Gen 1 Chatterbox, Gen 2 Study Buddy (an A ends at 1,390), Gen 3 Coder (demand cap about $18,000 a minute).",
+          "Gen 1 Chatterbox, Gen 2 Study Buddy (an A ends at 1,390), Gen 3 Coder (demand cap $18,000 a minute, A $19,800).",
           "Gen 4 Analyst: 2,930 Smarts, demand cap $105,000 a minute (A $115,500).",
           "Gen 5 Agent: 3,870 Smarts, demand cap $1.2M to $1.3M a minute. By our count that is the difference between a B and an A.",
           "Gen 6 Researcher: 4,880 Smarts, demand cap $8.1M a minute (A $8.9M).",
-          "Gen 7 Frontier: 5,500 Smarts. A full Big Warehouse does not reach its demand cap.",
+          "Gen 7 Frontier: 5,500 Smarts, demand cap $192M a minute. A full Big Warehouse does not reach it.",
           "Gen 8 Hivemind: 5,880 Smarts, pays $66 per TF, demand cap about $1.06B a minute (A about $1.16B). Trains at the desert site.",
           "Gen 9 Omnimind: 5,980 Smarts (A 6,000), pays $72 per TF, demand cap $2.1B a minute (A $2.3B).",
           "Gen 10 Starmind: trains only in orbit. See the Space Data Center page.",
@@ -190,20 +190,20 @@ export const latih = {
       en: "If the HUD says \"demand full\", only the next gen raises it. If not, add servers or move to a bigger building.",
       butir: {
         id: [
-          "Gen 3 Coder: sekitar $18,000 per menit, di City loft maupun Small Warehouse.",
+          "Gen 3 Coder: $18,000 per menit (A $19,800), di City loft maupun Small Warehouse.",
           "Small Warehouse, Gen 4: $105,000 per menit (A $115,500).",
           "Small Warehouse, Gen 5: $1.2M sampai $1.3M per menit.",
           "Big Warehouse, Gen 6: $8.1M per menit (A $8.9M). Batas ini tercapai di 150,000 TF, jadi rack berikutnya hanya mempercepat training Gen 7.",
-          "Big Warehouse penuh, Gen 7: sekitar 184M per menit (A 203M).",
+          "Big Warehouse penuh, Gen 7: sekitar 184M per menit (A 203M). Dengan dua rack di Desert Hall kamu mencapai batasnya, 192M.",
           "Desert Hall, Gen 8: sekitar 1.06B per menit (A 1.16B), tercapai di sekitar 16M TF menurut hitungan kami.",
           "Desert Hall penuh E8 ditambah Big Warehouse yang penuh, Gen 9: 1.9B per menit (A 2.1B). Hall-nya saja sekitar 1.8B. Tanpa server di station compute-mu belum mencapai demand cap, jadi \"demand full\" tidak muncul.",
         ],
         en: [
-          "Gen 3 Coder: about $18,000 a minute, in the City loft and the Small Warehouse alike.",
+          "Gen 3 Coder: $18,000 a minute (A $19,800), in the City loft and the Small Warehouse alike.",
           "Small Warehouse, Gen 4: $105,000 a minute (A $115,500).",
           "Small Warehouse, Gen 5: $1.2M to $1.3M a minute.",
           "Big Warehouse, Gen 6: $8.1M a minute (A $8.9M). You reach this limit at 150,000 TF, so further racks only speed up training Gen 7.",
-          "Full Big Warehouse, Gen 7: about 184M a minute (A 203M).",
+          "Full Big Warehouse, Gen 7: about 184M a minute (A 203M). Two racks in the Desert Hall take you to the limit, 192M.",
           "Desert Hall, Gen 8: about 1.06B a minute (A 1.16B), reached at around 16M TF by our count.",
           "Desert Hall full of E8 plus a full Big Warehouse, Gen 9: 1.9B a minute (A 2.1B). The hall alone gives about 1.8B. Without servers on the station you do not reach the demand cap, so \"demand full\" does not appear.",
         ],
@@ -284,14 +284,14 @@ export const latih = {
           "Jangan tinggalkan pekerjaan kru yang panjang kalau uangmu pas-pasan, karena kru yang bekerja digaji penuh. Seorang pemain rugi $21.8B dalam 47 menit karena gaji.",
           "Training, pembangunan, dan pekerjaan kru tetap jalan saat kamu offline.",
           "Pause training kalau selesainya saat kamu tidur dan kamu mengejar grade A.",
-          "Apakah training offline berhenti sesudah 8 jam belum pasti. Pemain memberi jawaban yang berbeda.",
+          "Hitung paling banyak 8 jam training offline. Seorang pemain mengujinya: sesudah 12 jam pergi, waktunya hanya berkurang 8 jam. Pemain lain yang sering membantu bilang hal yang sama. Dua pemain tidak setuju, tapi tanpa bukti yang jelas.",
         ],
         en: [
           "Fill both slots with 4-hour contracts, because contracts still pay in full.",
           "Do not leave long crew jobs running if money is tight, because working crew are paid in full. One player lost $21.8B in 47 minutes to wages.",
           "Training, building and crew work go on while you are offline.",
           "Pause training if it would end while you sleep and you want the A.",
-          "Whether offline training stops after 8 hours is not certain. Players give different answers.",
+          "Count on 8 hours of offline training at most. One player tested it: after 12 hours away, only 8 hours had come off the timer. Another regular helper says the same. Two players disagree, but without clear proof.",
         ],
       },
       foto: [

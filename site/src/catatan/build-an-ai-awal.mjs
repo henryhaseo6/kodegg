@@ -6,8 +6,8 @@ import { g, t } from "./build-an-ai-gambar.mjs";
 export const awal = {
   judul: t("Panduan awal game", "Early game guide"),
   ket: t(
-    "Dari PC pertama di garage, mengatasi panas di City loft, sampai delapan rack di Small Warehouse. Angkanya dari layar game di screenshot pemain, 20 sampai 26 Desember 2026.",
-    "From the first PC in the garage, through the heat in the City loft, to eight racks in the Small Warehouse. The numbers come from game screens in player screenshots, 20 to 26 December 2026.",
+    "Dari PC pertama di garage, mengatasi panas di City loft, sampai delapan rack di Small Warehouse. Angkanya dari layar game di screenshot pemain, 17 sampai 26 Desember 2026.",
+    "From the first PC in the garage, through the heat in the City loft, to eight racks in the Small Warehouse. The numbers come from game screens in player screenshots, 17 to 26 December 2026.",
   ),
   baris: [
     {
@@ -16,12 +16,12 @@ export const awal = {
       en: "Each place has its own limits on power, cooling and space.",
       butir: {
         id: [
-          "Garage: listrik 3,600 W di dua sirkuit. Tempat awalmu.",
+          "Garage: listrik 3,600 W di dua sirkuit, bisa naik jadi 7,800 W. Tempat awalmu.",
           "City loft: $25,000. Listrik 14,400 W, muat 8 rig, pendinginan 5,000 W dengan pintu terbuka.",
           "Small Warehouse: $750,000. Listrik 72,000 W, 8 bay rack, pendinginan 16,000 W dengan pintu dock terbuka. Listriknya bisa naik jadi 144,000 W.",
         ],
         en: [
-          "Garage: 3,600 W of power on two circuits. Your starting place.",
+          "Garage: 3,600 W of power on two circuits, up to 7,800 W with upgrades. Your starting place.",
           "City loft: $25,000. 14,400 W of power, room for 8 rigs, 5,000 W of cooling with the door open.",
           "Small Warehouse: $750,000. 72,000 W of power, 8 rack bays, 16,000 W of cooling with the dock door open. Power can go up to 144,000 W.",
         ],
@@ -70,6 +70,35 @@ export const awal = {
         ],
       },
       foto: [g("n4-no-gpu", "Corbel N4 tanpa kartu, dengan tulisan \"No GPU\"", "A Corbel N4 without cards, showing \"No GPU\"")],
+    },
+    {
+      nama: t("Listrik garage dan 4 PC", "Garage power and 4 PCs"),
+      id: "Sesudah semua upgrade Electrician dibeli, listriknya naik dari 3,600 W di dua sirkuit jadi 7,800 W di empat sirkuit.",
+      en: "Once you own every Electrician upgrade, power goes from 3,600 W on two circuits to 7,800 W on four.",
+      butir: {
+        id: [
+          "Keempatnya bernama BENCH WALL, SHELF WALL, LEFT WALL, dan DOOR WALL. Lihat baloknya di kiri bawah layar.",
+          "Kesalahan di foto: 4 PC dicolokkan ke BENCH dan SHELF saja. Kedua breaker turun, padahal LEFT WALL masih kosong.",
+          "Colokkan tiap PC ke dinding yang berbeda: satu di BENCH, satu di SHELF, satu di LEFT, dan satu di DOOR. Yang dihitung stopkontaknya, bukan tempat PC-nya berdiri. Ini saran beberapa pemain di Discord.",
+          "Isi tiap PC menurut salah satu dari mereka: Stanza Mid, Plinth Duo, 2 Varro Apex 40, RAM 32 GB, storage 1 TB, dan 3 Gale 140. PSU-nya yang 1200 Twin. Dengan yang 850, PC-nya tidak mau menyala karena ada 2 kartu.",
+          "Yang terbesar kami lihat dari resep seorang pemain: 4 PC itu ditambah 3 Stanza Mini dengan 1 Varro Surge 12 di tiap case. Kami belum melihat screenshot-nya.",
+          "Buka pintu garage, lalu arahkan semua box fan ke luar. Tulisan \"Aimed at nothing\" berarti arahnya belum pas.",
+          "Pemain berbeda pendapat soal langkah berikutnya. Sebagian melewati City loft dan menabung untuk Small Warehouse di garage, sebagian lagi pindah karena listrik di sana lebih besar.",
+        ],
+        en: [
+          "They are called BENCH WALL, SHELF WALL, LEFT WALL and DOOR WALL. Watch their bars at the bottom left of the screen.",
+          "The mistake in the photo: 4 PCs on BENCH and SHELF only. Both breakers tripped while LEFT WALL was still empty.",
+          "Plug each PC into a different wall: one on BENCH, one on SHELF, one on LEFT and one on DOOR. What counts is the socket, not where the PC stands. This tip comes from several players on Discord.",
+          "One of them gave these parts for each PC: Stanza Mid, Plinth Duo, 2 Varro Apex 40, 32 GB of RAM, 1 TB of storage and 3 Gale 140. Use the 1200 Twin PSU. With the 850 the PCs would not start, because of the 2 cards.",
+          "The biggest garage we found is one player's recipe: those 4 PCs plus 3 Stanza Minis with 1 Varro Surge 12 each. We have not seen a screenshot of it.",
+          "Open the garage door and point every box fan out of it. \"Aimed at nothing\" means the direction is not right yet.",
+          "Players disagree on what comes next. Some skip the City loft and save for the Small Warehouse in the garage, others move because the loft has more power.",
+        ],
+      },
+      foto: [
+        g("garage-four-pcs", "Empat PC di rak garage. Di foto ini masih memakai PSU 850, yang ternyata terlalu kecil", "Four PCs on the garage shelf. They still have the 850 PSU here, which turned out too small"),
+        g("garage-circuits", "Contoh yang salah: BENCH dan SHELF merah, LEFT WALL kosong", "How not to do it: BENCH and SHELF in the red, LEFT WALL empty"),
+      ],
     },
     {
       nama: t("Case dan kartu untuk City loft", "Cases and cards for the City loft"),
@@ -125,16 +154,39 @@ export const awal = {
       butir: {
         id: [
           "Jumlah kipasnya berbeda-beda: dua pemain memakai 12 dan 20, seorang pemain menjalankan 2 Lattice tanpa kipas, dan seorang lagi tetap kepanasan dengan 20 kipas.",
-          "Satu pemain menjalankan 6 Lattice dengan 20 kipas: 3,300 TF dan 10.9 kW.",
-          "Dengan Gen 3, pendapatan berhenti sekitar $18,000 per menit. Rig tambahan tidak menaikkannya, tapi mempercepat training Gen 4, dan itu yang menaikkan batasnya.",
+          "Dengan Gen 3, pendapatan berhenti di $18,000 per menit, atau $19,800 dengan grade A. Rig tambahan tidak menaikkannya, tapi mempercepat training Gen 4, dan itu yang menaikkan batasnya.",
         ],
         en: [
           "Fan counts vary: two players used 12 and 20, one ran 2 Lattices without any, and one still overheated with 20.",
-          "One player ran 6 Lattices with 20 fans: 3,300 TF and 10.9 kW.",
-          "With Gen 3, income stops at about $18,000 a minute. Extra rigs do not raise that, but they speed up training Gen 4, which does.",
+          "With Gen 3, income stops at $18,000 a minute, or $19,800 with an A grade. Extra rigs do not raise that, but they speed up training Gen 4, which does.",
         ],
       },
       foto: [g("loft-too-hot", "Contoh yang salah: kipas menghadap ke dalam, ruangan 51 °C", "How not to do it: fans facing in, room at 51 °C")],
+    },
+    {
+      nama: t("Setup terbesar untuk City loft", "The biggest City loft setup"),
+      id: "Resep ini dibagikan dua pemain yang sering membantu di Discord. Screenshot salah satunya menunjukkan 3,300 TF dengan listrik 10.9 kW.",
+      en: "Two players who often help on Discord share this recipe. A screenshot from one of them shows 3,300 TF at 10.9 kW.",
+      langkah: {
+        id: [
+          "Pasang Dryer splitter di stopkontak DRYER.",
+          "Rakit 3 Stanza Lattice 6 dengan 6 Varro Atelier 110, dan colokkan ketiganya ke splitter itu.",
+          "Rakit 3 Lattice lagi dengan 4 Atelier 110. Colokkan masing-masing ke WORKBENCH, RIG WALL, dan KITCHEN.",
+          "Colokkan 2 Power strip ke LIVING ROOM, lalu 2 lagi ke strip itu. Sekarang ada 22 colokan.",
+          "Taruh 20 sampai 22 box fan menghadap pintu balkon yang terbuka. Tiap kipas harus bertuliskan \"Blowing heat out the door\".",
+        ],
+        en: [
+          "Put a Dryer splitter on the DRYER socket.",
+          "Build 3 Stanza Lattice 6 with 6 Varro Atelier 110 each, and plug all three into that splitter.",
+          "Build 3 more Lattices with 4 Atelier 110 each. Plug one into WORKBENCH, one into RIG WALL and one into KITCHEN.",
+          "Plug 2 Power strips into LIVING ROOM, then 2 more into those strips. That gives you 22 sockets.",
+          "Place 20 to 22 box fans facing the open balcony door. Each one has to say \"Blowing heat out the door\".",
+        ],
+      },
+      foto: [
+        g("loft-six-rigs", "Enam Lattice: tiga di Dryer splitter, tiga di stopkontak lain. Rig-nya boleh di lantai", "Six Lattices: three on the Dryer splitter, three on other sockets. Rigs can stand on the floor", true),
+        g("loft-fan-pile", "Kipas dan Power strip di depan pintu balkon yang terbuka", "Fans and Power strips at the open balcony door"),
+      ],
     },
     {
       nama: t("Breaker turun", "Tripped breakers"),
@@ -325,6 +377,30 @@ export const awal = {
       foto: [g("glacier-30", "Gale Glacier 30: \"cooling pad only\"", "The Gale Glacier 30: \"cooling pad only\"")],
     },
     {
+      nama: t("Compute terbesar di Small Warehouse", "The most compute for the Small Warehouse"),
+      id: "Sesudah delapan rack penuh, masih ada listrik di BENCH, DOCK, OFFICE, dan HVAC. Resep seorang pemain memakainya untuk empat node tambahan, dan compute-nya naik dari 51,200 ke 55,130 TF.",
+      en: "With eight racks full, there is still power left on BENCH, DOCK, OFFICE and HVAC. One player's recipe uses it for four extra nodes, which takes you from 51,200 to 55,130 TF.",
+      langkah: {
+        id: [
+          "Rakit 3 Corbel N4 dengan tangan, masing-masing dengan 2 Varro Rackline 400 dan 1 Varro Atelier 110. Taruh di dekat tangga.",
+          "Dengan Long power lead, colokkan masing-masing ke BENCH, DOCK, dan OFFICE. Untuk OFFICE, taruh dulu Power strip di pintu kantor.",
+          "Sambungkan network-nya dengan Long network lead ke port kosong di belakang rack.",
+          "Pasang Drop splitter di stopkontak HVAC keempat. Colokkan satu N4 lagi dengan 3 Rackline 400 di sana.",
+          "Tetap pakai 3 Gale Glacier 30, dan buka pintu dock.",
+        ],
+        en: [
+          "Build 3 Corbel N4 by hand, each with 2 Varro Rackline 400 and 1 Varro Atelier 110. Put them near the stairs.",
+          "With Long power leads, plug one into BENCH, one into DOCK and one into OFFICE. For OFFICE, put a Power strip at the office door first.",
+          "Connect their network with Long network leads to spare ports on the back of a rack.",
+          "Put a Drop splitter on the fourth HVAC socket. Plug in one more N4 there, with 3 Rackline 400.",
+          "Keep using 3 Gale Glacier 30 units, and leave the dock door open.",
+        ],
+      },
+      foto: [
+        g("small-warehouse-full-power", "Semua sirkuit terpakai: 55.1k TF dengan 101 kW", "Every circuit in use: 55.1k TF at 101 kW"),
+      ],
+    },
+    {
       nama: t("Kapan pindah lagi", "When to move on"),
       id: "Di Small Warehouse kamu bisa melatih AI sampai Gen 6 Researcher. Gen 7 dilatih di Big Warehouse.",
       en: "In the Small Warehouse you can train your AI up to Gen 6 Researcher. Gen 7 trains in the Big Warehouse.",
@@ -332,12 +408,14 @@ export const awal = {
         id: [
           "\"demand full\" berarti AI-mu yang jadi batasnya. Latih Gen berikutnya, jangan menambah server.",
           "Big Warehouse berharga $120M atau $200M, tergantung save-mu.",
+          "Node tambahan di atas mempercepat training. Uangnya baru ikut naik di Gen 6, sekitar $212,000 per menit menurut hitungan kami. Di Gen 5 pendapatanmu sudah mentok.",
           "Simpan kode boost 2x sampai kedelapan rack-mu jalan, dan isi dua slot contract.",
           "Kru belum bisa direkrut di sini.",
         ],
         en: [
           "\"demand full\" means your AI is the limit. Train the next gen instead of adding servers.",
           "The Big Warehouse costs $120M or $200M, depending on your save.",
+          "The extra nodes above speed up training. They only add money at Gen 6, about $212,000 a minute by our count. At Gen 5 your income is already at its limit.",
           "Save your 2x boost codes until all eight racks run, and fill both contract slots.",
           "You cannot hire crew here yet.",
         ],

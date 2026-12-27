@@ -6,8 +6,8 @@ import { g, t } from "./build-an-ai-gambar.mjs";
 export const gurun = {
   judul: t("Panduan Big Warehouse, Desert Hall, dan kru", "Big Warehouse, Desert Hall and crew guide"),
   ket: t(
-    "Listrik dan liquid loop tiap pod, membangun Desert Hall, memasang fiber, dan memakai Technician. Angkanya dari layar game di screenshot pemain, 20 sampai 26 Desember 2026.",
-    "Power and liquid loops for each pod, building the Desert Hall, laying fiber and using Technicians. The numbers come from game screens in player screenshots, 20 to 26 December 2026.",
+    "Listrik dan liquid loop tiap pod, membangun Desert Hall, memasang fiber, dan memakai Technician. Angkanya dari layar game di screenshot pemain, 17 sampai 26 Desember 2026.",
+    "Power and liquid loops for each pod, building the Desert Hall, laying fiber and using Technicians. The numbers come from game screens in player screenshots, 17 to 26 December 2026.",
   ),
   baris: [
     {
@@ -16,12 +16,12 @@ export const gurun = {
       en: "The Browser calls it Hall 9. It has 60 bays in 3 pods, 6 rows, and 1,000,000 W of power.",
       butir: {
         id: [
-          "Harganya $120M di sebagian save dan $200M di save lain. Menurut dua pemain harganya pernah diubah.",
+          "Harganya $200M di semua laporan sebelum Rocket Program Update (19 Desember). Sejak itu sebagian save membayar $120M dan sebagian lagi tetap $200M. Seorang pemain bilang harganya berbeda dengan teman yang mulai di hari yang sama. Kami belum menemukan penyebabnya.",
           "Rack lamamu ikut pindah ke pod 1. Colokkan lagi Rack cord dan kabel network-nya.",
           "AC dan kipas lama tidak berguna lagi, karena gedung ini memakai chiller di atap.",
         ],
         en: [
-          "It costs $120M on some saves and $200M on others. Two players say the price was changed.",
+          "It cost $200M in every report before the Rocket Program Update (19 December). Since then some saves pay $120M and others still $200M. One player says a friend who started on the same day pays the other price. We have not found the reason.",
           "Your old racks move into pod 1. Plug their Rack cords and network leads back in.",
           "Old ACs and fans are no use here, because this building uses roof chillers.",
         ],
@@ -85,6 +85,28 @@ export const gurun = {
       nama: t("Macet di $8.1M per menit?", "Stuck at $8.1M a minute?"),
       id: "Itu demand cap untuk Gen 6, dan menambah server tidak menaikkannya. Latih Gen 7 Frontier. Dengan 60 rack penuh, pendapatanmu jadi sekitar 184M per menit.",
       en: "That is the demand cap for Gen 6, and more servers will not raise it. Train Gen 7 Frontier. With 60 full racks your income goes to about 184M a minute.",
+    },
+    {
+      nama: t("Mentok di 184M, padahal batasnya 192M?", "Stuck at 184M, but the limit is 192M?"),
+      id: "Itu normal. Big Warehouse yang penuh punya 3,072,000 TF, dan itu memang hanya cukup untuk sekitar 184M per menit dengan Gen 7.",
+      en: "That is normal. A full Big Warehouse has 3,072,000 TF, and with Gen 7 that is only enough for about 184M a minute.",
+      butir: {
+        id: [
+          "Layar training menulis batasnya: \"Demand pays at most $192M/min now\". Itu untuk grade B.",
+          "Mengisi slot RAM dan sled yang kosong tidak menambah apa pun. Node tambahan di BENCH hanya memberi kurang dari 1M per menit menurut hitungan kami.",
+          "Sisanya datang dari Desert Hall. Lima Corbel A8 sudah cukup menurut hitungan kami, jadi rack kedua di sana langsung membuatnya \"demand full\".",
+          "Sesudah itu rack baru hanya mempercepat training. Bagian Big Warehouse bisa turun karena kedua gedung berbagi batas yang sama. Gen 8 menaikkan batasnya ke $1B.",
+        ],
+        en: [
+          "The training screen shows the limit: \"Demand pays at most $192M/min now\". That is for a B grade.",
+          "Filling the empty RAM and sled slots adds nothing. Extra nodes on BENCH give less than 1M a minute by our count.",
+          "The rest comes from the Desert Hall. Five Corbel A8s are enough by our count, so your second rack there takes you to \"demand full\".",
+          "After that, new racks only speed up training. The Big Warehouse's share can drop, because both buildings share one limit. Gen 8 raises it to $1B.",
+        ],
+      },
+      foto: [
+        g("gen7-demand", "Batas Gen 7 di layar training", "The Gen 7 limit on the training screen", true),
+      ],
     },
     {
       nama: t("Membeli lahan dan membangun Desert Hall", "Buying the land and building the Desert Hall"),
