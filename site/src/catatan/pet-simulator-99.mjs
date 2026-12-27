@@ -265,7 +265,7 @@ export default {
   },
   gambarMilik: "BIG Games",
   gambarAsal: t("dari situs resmi BIG Games", "comes from the official BIG Games website"),
-  diperbarui: "2026-12-26T20:26:00Z",
+  diperbarui: "2026-12-27T02:31:00Z",
   ringkas: t(
     "Pet Simulator 99 adalah game koleksi pet di Roblox dari BIG Games. Kamu memecah koin, membuka telur, dan membangun tim dari 3.000 lebih pet. Update baru terbit tiap Sabtu, dan sejak Desember 2023 sudah ada 108. Event Natalnya masih berjalan, sekarang dengan Save Christmas: kejar Evil Santa menuruni gunung dengan sled.",
     "Pet Simulator 99 is a pet collecting game on Roblox by BIG Games. You break coins, hatch eggs and build a team from more than 3,000 pets. A new update comes out every Saturday, and there have been 108 since December 2023. Its Christmas event is still running, now with Save Christmas: chase Evil Santa down the mountain on a sled.",
@@ -296,7 +296,7 @@ export default {
   angka: [
     {
       judul: t("Save Christmas: cara main event sled", "Save Christmas: how the sled event works"),
-      ket: t("Dari catatan resmi Update 108, 26 Desember 2026.", "From the official notes of Update 108, 26 December 2026."),
+      ket: t("Dari catatan resmi Update 108, 27 Desember 2026.", "From the official notes of Update 108, 26 December 2026."),
       baris: [
         { nama: "Night Sled", id: "Ambil sled di Santa's Workshop, lalu selamatkan sebanyak mungkin pet dalam satu run. Tiap Night sedikit lebih sulit.", en: "Grab a sled in Santa's Workshop and save as many pets as you can in a single run. Each Night gets a little tougher." },
         { nama: t("Roll di jalan", "Rolling on the run"), id: "Tiap pet hasil roll menambah tenaga sled, dan pet yang lebih langka membawamu lebih jauh. Pakai dice sejak awal supaya cepat sepanjang jalan. Kalau menabrak, pet-nya tetap milikmu.", en: "Every pet you roll powers up your sled, and rarer pets take you further. Use dice early to go faster the whole ride. If you crash, you still keep the pets." },
