@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T17:47:41.285Z",
+ "updatedAt": "2026-12-27T18:12:03.813Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -10026,6 +10026,40 @@
   ],
   "supes": [
    {
+    "id": "1586806552046870601",
+    "waktu": "2026-12-27T18:00:03.076Z",
+    "url": "https://discord.com/channels/1571873730735382548/1574085233471398028/1586805879397679167",
+    "jenis": "update",
+    "judul": {
+     "id": "Anti-team protection diperkuat",
+     "en": "Anti-team protection buffed"
+    },
+    "isi": {
+     "id": "Anti-team protection saat kamu dikeroyok jauh lebih kuat, dan membunuh penyerang saat diserang tim memberi health pack. Sebagian perubahan sudah live, sebagian baru ada di server baru.",
+     "en": "Anti-team protection when you get jumped is much stronger, and killing an attacker while teamed on gives you a health pack. Some changes are live, others are on new servers only."
+    },
+    "rincian": {
+     "id": [
+      "Anti-team protection: damage reduction jauh lebih kuat, jendela lebih panjang yaitu 10s, dan damage dari luar jauh berkurang saat kena grab",
+      "Membunuh penyerang: saat diserang tim, kamu dapat health pack dan stamina pulih",
+      "Stun dan ragdoll: lebih singkat saat dikeroyok, dengan get-up protection lebih lama agar tim tidak bisa stunlock",
+      "Stormfront: lightning beam sekarang dihitung untuk team beam protection",
+      "Cybernetic human dan pengguna supe slayer: sekarang dihitung dengan benar untuk anti-team protection melawan supe",
+      "Legendary supe: kelompok besar non supe tidak bisa lagi menembus proteksinya",
+      "Server: sebagian perubahan sudah live, sebagian hanya di server baru"
+     ],
+     "en": [
+      "Anti-team protection: much stronger damage reduction, a longer 10s window, and much less outside damage while grabbed",
+      "Killing an attacker: when teamed on, you get a health pack and stamina is restored",
+      "Stuns and ragdolls: shorter when jumped, with longer get-up protection so teams can't stunlock you",
+      "Stormfront: lightning beams now count for team beam protection",
+      "Cybernetic humans and supe slayer users: now count properly toward anti-team protection against supes",
+      "Legendary supes: big groups of non supes can no longer bypass the protection",
+      "Servers: some changes are live, some are on new servers only"
+     ]
+    }
+   },
+   {
     "id": "1586793273807216671",
     "waktu": "2026-12-27T16:45:25.012Z",
     "url": "https://discord.com/channels/1571873730735382548/1574085233471398028/1586787097036066949",
@@ -13904,7 +13938,12 @@
   "1586793677139869878": "b3a601ce8693",
   "1586794890744954891": "2a1b366b9c5a",
   "1586794143718449264": "baa5441e6756",
-  "1586794637614645269": "ad89c5959275"
+  "1586794637614645269": "ad89c5959275",
+  "1586806552046870601": "afc2e9bf8d49",
+  "1586806581318656116": "46d8af512024",
+  "1586806609458495642": "5806d6e72015",
+  "1586806639334395905": "3eab38326c8d",
+  "1586803944397476058": "77f55da02d76"
  },
  "ditahan": []
 }
