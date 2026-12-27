@@ -1284,7 +1284,10 @@ export const PENGUMUMAN_MANUAL = [
   // salah ketik yang langsung diganti 1MVISITS → keduanya untuk arsip. HOTFIX1 tanpa tanggal; sejak
   // 17 Des tak lagi ada di Roblox Den, jadi badge CEK DULU datang dari sana.
   // 25KLIKES terbit sesudah Follow tersambung tapi tak pernah masuk feed: disalin dari ekspor #announcement 25 Des 2026.
+  // 35KLIKES dan GRIMSMAS sama: tak ada di feed, jadi di situs cuma tercatat dari Roblox Den, tanpa masa berlaku 35KLIKES (27 Des 2026).
   ...[
+    { waktu: "2026-12-22T15:06:35Z", kanal: "announcement", url: "https://discord.com/channels/1487106852025270385/1487107095747629077/1584950288647721011", berlaku: "2026-12-29T15:06:35Z", teks: "Code: 35KLIKES (lasts 7 days)\nNext code at 50K likes!", kode: ["35KLIKES"] },
+    { waktu: "2026-12-21T22:20:02Z", kanal: "updates", url: "https://discord.com/channels/1487106852025270385/1581342366084767794/1584696981689868469", teks: "Use code GRIMSMAS.", kode: ["GRIMSMAS"] },
     { waktu: "2026-12-20T19:35:00Z", kanal: "announcement", url: "https://discord.com/channels/1487106852025270385/1487107095747629077/1584293097947406358", berlaku: "2026-12-24T19:35:00Z", teks: "Code: 25KLIKES (lasts 4 days)\nNext code at 35K likes!", kode: ["25KLIKES"] },
     { waktu: "2026-12-19T18:04:00Z", kanal: "announcement", berlaku: "2026-12-23T18:04:00Z", teks: "Code: 20KLIKES (lasts 4 days)\nNext code at 25K likes!", kode: ["20KLIKES"] },
     { waktu: "2026-12-18T05:22:00Z", kanal: "announcement", berlaku: "2026-12-22T05:22:00Z", teks: "Code: 16KLIKES (lasts 4 days)\nNext code at 20K likes!", kode: ["16KLIKES"] },
