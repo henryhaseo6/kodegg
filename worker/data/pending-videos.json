@@ -2642,6 +2642,112 @@
   },
   {
     "platform": "ROBLOX",
+    "id": "infinite-tower-tycoon",
+    "name": "Infinite Tower Tycoon",
+    "displayName": "Infinite Tower Tycoon",
+    "slug": "infinite-tower-tycoon",
+    "players": 1631,
+    "redeemNote": {
+      "en": "To use codes in Infinite Tower Tycoon, you must first unlock the Redeem Code Machine in your tycoon.",
+      "links": [],
+      "kind": "syarat"
+    },
+    "alias": null,
+    "rank": 1631,
+    "newCodes": [
+      {
+        "code": "35klikes",
+        "reward": "Free Cash",
+        "date": "2026-08-06T13:04:00.182Z",
+        "firstSeenAt": "2026-08-06T13:01:05.225Z",
+        "bulk": true,
+        "resmi": true
+      }
+    ],
+    "activeCount": 15,
+    "fetchedAt": "2026-12-27T19:08:59.429Z",
+    "kodeResmi": [
+      "35klikes",
+      "25klikes",
+      "premium",
+      "10klikes",
+      "5klikes",
+      "1klikes"
+    ],
+    "allCodes": [
+      "35klikes",
+      "premium",
+      "15klikes",
+      "7.5klikes",
+      "4klikes",
+      "3klikes",
+      "2klikes",
+      "shinycube",
+      "nooby1850yt",
+      "ITT",
+      "MONEY",
+      "DRPPRS",
+      "PATH",
+      "CODEFLOOR",
+      "INSANE"
+    ],
+    "displayCodes": [
+      {
+        "code": "35klikes",
+        "reward": "Free Cash",
+        "isNew": true
+      },
+      {
+        "code": "premium",
+        "reward": "Exclusive Reward",
+        "isNew": false
+      },
+      {
+        "code": "ITT",
+        "reward": "Cash",
+        "isNew": false
+      },
+      {
+        "code": "MONEY",
+        "reward": "Cash",
+        "isNew": false
+      },
+      {
+        "code": "DRPPRS",
+        "reward": "Cash",
+        "isNew": false
+      },
+      {
+        "code": "PATH",
+        "reward": "Cash",
+        "isNew": false
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "35klikes",
+        "reward": "Free Cash",
+        "isNew": true
+      },
+      {
+        "code": "premium",
+        "reward": "Exclusive Reward",
+        "isNew": false
+      },
+      {
+        "code": "ITT",
+        "reward": "Cash",
+        "isNew": false
+      },
+      {
+        "code": "MONEY",
+        "reward": "Cash",
+        "isNew": false
+      }
+    ]
+  },
+  {
+    "platform": "ROBLOX",
     "id": "hunty-zombies",
     "name": "Hunty Zombies",
     "displayName": "[NOW!] Hunty Zombie",
