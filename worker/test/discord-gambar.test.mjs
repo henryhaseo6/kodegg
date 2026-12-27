@@ -5,7 +5,7 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import { tanggalBerlaku, kodeTunggal, kodeDariPengumuman, wilayahTeks, SEGERA_MATI, tingkatKuota } from "../src/discord-kode.mjs";
 import { modeKanal, modeLabel, gameKodeTeks } from "../src/discord-mode.mjs";
-import { VERSI_OCR, bentukKode, rapikanKata, kodeVarian, kodeDariGambar, cocokDikenal, saringSalahBaca, hadiahVarian, hadiahDariGambar, jumlahSaja } from "../src/discord-ocr.mjs";
+import { VERSI_OCR, bentukKode, rapikanKata, kodeVarian, kodeDariGambar, cocokDikenal, saringSalahBaca, kodeBedaGambar, hadiahVarian, hadiahDariGambar, jumlahSaja } from "../src/discord-ocr.mjs";
 import { keluargaGame } from "../src/discord-sumber.mjs";
 import { gambarPesan } from "../src/sources/discord.mjs";
 import { kodeDiscord, petaPindahGame, petaPindahLabel, lepasLabelMode, pindahkanGame, pindahkanKunci, lepasWilayahBilaUmum } from "../src/sources/discord-resmi.mjs";
@@ -268,6 +268,41 @@ test("hadiah dari gambar: varian tak sepakat atau tak ada butir ×N → tak ada 
   const lain = NIKKE.map((b) => (b.teks === "×50" ? { ...b, teks: "×5O" } : b));
   assert.equal(hadiahDariGambar([{ varian: [{ baris: NIKKE }, { baris: lain }] }]), null);
   assert.equal(hadiahDariGambar([{ varian: [{ baris: THANKSGIVING }] }]), null);
+});
+
+// Bacaan nyata banner NIKKE MATIS2027GIFT, 27 Des 2026: bingkai pita terbaca "-" dan "^".
+const matis = (kiri = "- Advanced Recruit Voucher x2^", kode = "MATIS2027GIFT") => ({ baris: [
+  B("NEW YEAR SPECIAL LIVESTREAM", 0.14, 0.13, 0.72, 0.07), B("EXCLUSIVE REWARD II", 0.25, 0.22, 0.5, 0.07), B(kode, 0.38, 0.34, 0.24, 0.04),
+  B(kiri, 0.26, 0.82, 0.21, 0.02), B("Skill Manual Box x2", 0.58, 0.82, 0.12, 0.02),
+  B("* This CD-Key is valid until Wednesday, January 27, 2027, at 23:59 (UTC+9).", 0.27, 0.88, 0.46, 0.02), B("Mwahaha!", 0.45, 0.92, 0.1, 0.03),
+] });
+
+test("hadiah dari gambar: hiasan di ujung label tak membuang hadiahnya", () => {
+  const dua = "Advanced Recruit Voucher ×2 · Skill Manual Box ×2";
+  assert.equal(hadiahDariGambar([{ varian: [matis(), matis("Advanced Recruit Voucher x2")] }]), dua);
+  // Satu varian tak membaca butir pertama → jangan tampilkan separuh.
+  assert.equal(hadiahDariGambar([{ varian: [matis(), matis("Advanced Recruit Voucher")] }]), null);
+});
+
+test("kode di gambar beda ejaan dari teksnya → dilaporkan", () => {
+  const g = (...k) => [{ varian: k.map((x) => matis(undefined, x)) }];
+  assert.equal(kodeBedaGambar(g("COUNTERS2027GIFT", "COUNTERS2027GIFT"), "COUNTER2027GIFT"), "COUNTERS2027GIFT");
+  assert.equal(kodeBedaGambar(g("COUNTER2027GIFT", "COUNTERS2027GIFT"), "COUNTER2027GIFT"), null);
+  assert.equal(kodeBedaGambar(g("C0UNTER2027GIFT", "C0UNTER2027GIFT"), "COUNTER2027GIFT"), null);
+  assert.equal(kodeBedaGambar(g("MATIS2027GIFT", "MATIS2027GIFT"), "DOROTHY2027GIFT"), null);
+});
+
+test("forward yang isinya cuma kode: gambarnya selalu dibaca, sepanjang apa pun kodenya", () => {
+  for (const kanal of ["NIKKE #cd-keys", "NIKKE"]) for (const code of ["EDEN2027GIFT", "DOROTHY2027GIFT", "COUNTERS2027GIFT"]) {
+    const p = catatPesan({
+      id: "1", channel_id: "15", timestamp: "2026-12-27T10:12:00Z", content: "", embeds: [], author: { username: kanal },
+      message_reference: { type: 1, guild_id: "946719263866101821", channel_id: "1037895627494916167", message_id: "2" },
+      message_snapshots: [{ message: { content: code, embeds: [], attachments: [{ filename: "a.png", content_type: "image/png", url: "https://cdn/a.png" }] } }],
+      masuk: { cara: "forward", asal: { game: "gov", platform: "mobile", server: "NIKKE" } },
+    }, new Map());
+    assert.equal(p.gambar, 1, `${kanal} ${code}`);
+    if (kanal.includes("#")) assert.deepEqual(p.kode.map((k) => k.code), [code]);
+  }
 });
 
 test("pasang hadiah: hanya untuk SATU kode tanpa hadiah", () => {

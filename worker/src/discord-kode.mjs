@@ -46,11 +46,11 @@ const BUKAN_KODE = new Set(
 const HADIAH = /\b(koin|permata|berlian|tiket|kunci|emas|poin|hadiah|gems?|coins?|cash|spins?|rolls?|rerolls?|tokens?|crystals?|diamonds?|rewards?|potions?|boosts?|chests?|keys?|tickets?|gold|exp|xp|luck|stamina|points?|wisps?|cubes?|remnants?)\b|×|\bx\d|\d\s*[km]\b/i;
 // Kata biasa yang bisa muncul sesudah "use the code …" tapi bukan kode.
 const KATA_BIASA = new Set("provided listed attached tomorrow ingame itself instead before after during within inside above below again shown given whenever anytime quickly".split(" "));
-const KONTEKS = /\bcodes?\b|\bredeem|gift ?code|kode|\bcoupons?\b|\bcdk(?:ey)?\b|兑换|コード|리딤코드|\bRC\s*[:：]/i;
+const KONTEKS = /\bcodes?\b|\bredeem|gift ?code|kode|\bcoupons?\b|\bcd-?k(?:eys?)?\b|兑换|コード|리딤코드|\bRC\s*[:：]/i;
 // Nama menu & kata antarmuka yang sering ditebalkan/di-backtick di petunjuk tukar
 // ("go to `Settings` > `Account` > `Redeem Code`") — tak pernah kode.
-// Channel yang isinya memang kode: "#🎁giftcodes", "#redeem-codes", "#redemption-code".
-export const KANAL_KODE = /#.*(?:code|gift|redeem|coupon|cdk|โค้ด|コード|クーポン|코드|쿠폰|兑换|兌換|礼包|禮包|序號)/i;
+// Channel yang isinya memang kode: "#🎁giftcodes", "#redeem-codes", "#redemption-code", "#cd-keys".
+export const KANAL_KODE = /#.*(?:code|gift|redeem|coupon|cdk|cd-key|โค้ด|コード|クーポン|코드|쿠폰|兑换|兌換|礼包|禮包|序號)/i;
 const MENU = new Set("settings setting account accounts profile redeem exchange confirm submit enter claim copy paste menu mailbox mail inbox store shop more options option promo coupon coupons avatar home notice support twitter youtube facebook instagram tiktok website lobby character system others other basic general button okay cancel next play start login logout gift gifts giftcode benefits benefit activity activities codes redemption user information info preferences security privacy language version social community official quests mission missions inventory backpack bag friends guild chat world".split(" "));
 // Kata umum yang ditulis KAPITAL di pengumuman; hanya diterima sebagai kode bila
 // berlabel/bertanda, bukan sebagai tebakan ("CHRISTMAS UPDATE IS HERE").
