@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T04:12:06.979Z",
+ "updatedAt": "2026-12-27T04:22:03.511Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -5811,6 +5811,37 @@
    }
   ],
   "mechanic-legends-wffi": [
+   {
+    "id": "1586597917584527462",
+    "waktu": "2026-12-27T04:11:24.001Z",
+    "url": "https://discord.com/channels/1491314257126756352/1502177517770117251/1586597342482534461",
+    "jenis": "update",
+    "kode": [
+     "XMAS50K"
+    ],
+    "judul": {
+     "id": "Hudson LM-R dan Pei Widebody",
+     "en": "Hudson LM-R and Hoshin Pei Widebody"
+    },
+    "isi": {
+     "id": "Hudson LM-R, mobil balap 2005 dengan 5.7L V8, sejauh ini hanya ada di Christmas Auction. Hoshin Pei mendapat Kogata Works Body Kit.",
+     "en": "The Hudson LM-R, a 2005 race car with a 5.7L V8, has so far only appeared in the Christmas Auction. The Hoshin Pei gets a Kogata Works Body Kit."
+    },
+    "rincian": {
+     "id": [
+      "Hudson LM-R: mobil baru, mobil balap 2005 dengan 5.7L V8 dan transmisi sequential, sangat langka",
+      "Special Auction Paints: auction menghadirkan warna Rare yang tidak bisa didapat di tempat lain pada beberapa mobil",
+      "Hoshin Pei Widebody: Kogata Works Body Kit berisi wide fenders, bumpers, side skirts, spoiler, dan roof aero, ada di Christmas Auction atau di bawah pohon Natal",
+      "Christmas Present: bisa diklaim di bawah pohon, dan event Natal akan segera berakhir"
+     ],
+     "en": [
+      "Hudson LM-R: a new car, a 2005 race car with a 5.7L V8 and a sequential transmission, super rare",
+      "Special Auction Paints: the auction introduced unobtainable Rare colors on some of the cars",
+      "Hoshin Pei Widebody: the Kogata Works Body Kit has wide fenders, bumpers, side skirts, a spoiler and a roof aero, found in the Christmas Auction or under the Christmas tree",
+      "Christmas Present: can be claimed under the tree, and the Christmas event is departing soon"
+     ]
+    }
+   },
    {
     "id": "1586575390548164688",
     "waktu": "2026-12-27T02:43:14.052Z",
@@ -13290,7 +13321,8 @@
   "1586458590922384338": "4b3ba91ffd90",
   "1586596410478960641": "3fd7e32c0199",
   "1586596512367120387": "e471b52b92a1",
-  "1586596323250151529": "5d4cd84e0315"
+  "1586596323250151529": "5d4cd84e0315",
+  "1586597917584527462": "0727b794666a"
  },
  "ditahan": []
 }
