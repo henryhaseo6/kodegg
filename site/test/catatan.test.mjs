@@ -907,18 +907,20 @@ test("CHAOS TANKS: kodenya pernah ada di deskripsi resmi, gambarnya ada, dan ang
   for (const x of [...c.lain, ...c.update]) assert.equal(n(x.id[1]), n(x.en[1]), x.en[0]);
 });
 
-test("Kizuna: 34 kode resmi, cuma dua yang aktif, gambarnya ada, dan angkanya sama di dua bahasa", async () => {
+test("Kizuna: 35 kode resmi, LATECHRISTMAS menggantikan dua kode lama, gambarnya ada, dan angkanya sama di dua bahasa", async () => {
   const { existsSync } = await import("node:fs");
   const { pesanManual } = await import("../../worker/src/pengumuman-manual.mjs");
   const { kodeDiscord } = await import("../../worker/src/sources/discord-resmi.mjs");
   const c = catatanGame("kizuna"), manual = pesanManual().filter((p) => p.game === "kizuna"), resmi = manual.flatMap((p) => p.kode.map((k) => k.code));
-  assert.equal(resmi.length, 34);
-  assert.equal(new Set(resmi).size, 34);
+  assert.equal(resmi.length, 37); // MERRYCHRISTMAS dan RIPMYWIFI diumumkan dua kali
+  assert.equal(new Set(resmi).size, 35);
   assert.ok(!resmi.includes("CONTENTCREATOR")); // khusus content creator
   for (const k of c.update.flatMap((u) => u.kode)) assert.ok(resmi.includes(k), k);
-  const aktif = (now) => (kodeDiscord({ pesan: [] }, { platform: "roblox", now: Date.parse(now), manual }).aktif.get("kizuna") ?? []).map((k) => k.code).sort();
+  const aktif = (now) => (kodeDiscord({ pesan: [] }, { platform: "roblox", now: Date.parse(now), manual: manual.filter((p) => Date.parse(p.waktu) <= Date.parse(now)) }).aktif.get("kizuna") ?? []).map((k) => k.code).sort();
   assert.deepEqual(aktif("2026-12-22T09:00:00Z"), ["MERRYCHRISTMAS", "RIPMYWIFI"]);
-  assert.deepEqual(aktif("2026-12-27T00:00:00Z"), []);
+  assert.deepEqual(aktif("2026-12-26T22:59:00Z"), ["LATECHRISTMAS", "MERRYCHRISTMAS", "RIPMYWIFI"]);
+  assert.deepEqual(aktif("2026-12-26T23:00:00Z"), ["LATECHRISTMAS"]);
+  assert.deepEqual(aktif("2027-01-02T22:00:00Z"), []);
   for (const u of c.update) if (u.gambar) assert.ok(existsSync(new URL(`../public${u.gambar.src}`, import.meta.url)), u.gambar.src);
   const n = (s) => (s.match(/\d[\d.,]*\d|\d/g) ?? []).map((x) => x.replace(/[.,]/g, "")).sort().join(" ");
   // Jam WIB dan UTC memang beda angka: dibuang dulu.

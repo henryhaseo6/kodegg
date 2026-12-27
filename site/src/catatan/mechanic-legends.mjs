@@ -28,7 +28,7 @@ export default {
   },
   gambarMilik: "Wrench Work",
   gambarAsal: t("dari Discord dan halaman resminya di Roblox", "comes from its Discord and official Roblox page"),
-  diperbarui: "2026-12-25T15:23:00Z",
+  diperbarui: "2026-12-27T03:29:00Z",
   ringkas: t(
     "Mechanic Legends adalah game bengkel mobil di Roblox dari Wrench Work. Kamu membeli mobil rusak di junkyard, memperbaikinya, lalu memodifikasi atau menjualnya. Kamu juga bisa mengerjakan mobil pelanggan. Map-nya bernama Los Archilis dan satu server berisi paling banyak 12 pemain. Kodenya biasanya memberi uang game, dan muncul saat ada update baru.",
     "Mechanic Legends is a Roblox car workshop game by Wrench Work. You buy wrecks from the junkyard, fix them, then modify or sell them. You can also work on customer cars. The map is called Los Archilis, and a server holds up to 12 players. Its codes usually give in-game cash and arrive with a new update.",
@@ -38,11 +38,6 @@ export default {
       sampai: "2026-12-27T00:00:00Z",
       id: ["Avelin Vektor Speedster keluar dari Store, 27 Desember pukul 07.00 WIB", "Developer menyebutnya kesempatan terakhir."],
       en: ["The Avelin Vektor Speedster leaves the Store, 27 December 00:00 UTC", "The developer calls it the last chance."],
-    },
-    {
-      sampai: "2027-01-01T04:00:00Z",
-      id: ["Christmas Auction, 27 Desember pukul 08.00 WIB", "Jamnya dari halaman event Roblox-nya, sampai 1 Januari pukul 11.00 WIB. Developer menjanjikan mobil eksklusif, dan mungkin satu kendaraan one-off, tanpa menyebut nama mobilnya."],
-      en: ["Christmas Auction, 27 December 01:00 UTC", "The time is from its Roblox event page, until 1 January 04:00 UTC. The developer promises exclusive cars, and maybe a one-off vehicle, without naming them."],
     },
     {
       sampai: "2026-12-31T17:00:00Z",
@@ -60,7 +55,7 @@ export default {
   angka: [
     {
       judul: t("Event Natal: Candy Canes dan Holiday Pass", "Christmas Event: Candy Canes and the Holiday Pass"),
-      ket: t("Dari pengumuman update 22 dan 23 Desember. Candy Canes adalah mata uang event ini.", "From the 22 and 23 December update announcements. Candy Canes are the event currency."),
+      ket: t("Dari pengumuman 22, 23, dan 27 Desember. Candy Canes adalah mata uang event ini.", "From the announcements of 22, 23 and 27 December. Candy Canes are the event currency."),
       baris: [
         { nama: "Christmas Tree Run", id: "Ambil Roof Rack gratis dari Tree Clerk, cari pohon di map, lalu bawa pulang di atap mobil. Pohon di sekitar kota 60 Candy Canes, pohon berlampu di perbukitan 350, dan pohon emas di pegunungan 900.", en: "Grab a free Roof Rack from the Tree Clerk, find a tree on your map and drive it back on your roof. Trees around town pay 60 Candy Canes, lit trees in the hills 350, and golden trees in the mountains 900." },
         { nama: "Elf Customer Jobs", id: "Elf milik Santa membawa mobil Natal mereka ke bengkelmu dan membayar dengan Candy Canes. Sejak 23 Desember bayarannya hampir 40% lebih banyak, dan elf jauh lebih sering muncul di job board.", en: "Santa's elves bring their Christmas cars to your shop and pay in Candy Canes. Since 23 December they pay almost 40% more, and elves show up on your job board a lot more often." },
@@ -70,6 +65,7 @@ export default {
         { nama: "Christmas modifications", id: "Hanya muncul di mobil Christmas Junkyard, dan semuanya menaikkan nilai mobil. Yang paling langka adalah Christmas Lights.", en: "They only spawn on cars in the Christmas Junkyard, and all of them raise the car's value. Christmas Lights are the rarest." },
         { nama: "Candy Cane Buyer", id: "Pembeli mobil Natalmu. Mobil dari Christmas Junkyard hanya bisa dijual di sini.", en: "Buys your Christmas cars. Cars from a Christmas lot can only be sold here." },
         { nama: "Candy Cane Leaderboard", id: "250 teratas saat event berakhir mendapat Christmas Go-Kart. Skornya direset 22 Desember, dan hasil Christmas Auction Garage tidak dihitung lagi.", en: "The top 250 when the event ends win the Christmas Go-Kart. Scores were reset on 22 December, and the Christmas Auction Garage no longer counts." },
+        { nama: "Christmas Present", id: "Selesaikan 10 customer job, lalu buka present di bawah pohon. Setiap pemain dapat satu, dengan peluang kecil berisi Kogata Works Body Kit untuk Hoshin Pei.", en: "Finish 10 customer jobs, then open the present under the tree. Everyone gets one, with a small chance of the Kogata Works Body Kit for the Hoshin Pei." },
         { nama: "2026 Christmas Light Kit", id: "Lampu hias yang dipasang seperti body kit dan menaikkan nilai mobil. Sekali terpasang, hanya cocok di mobil itu.", en: "String lights that work like a body kit and raise your car's value. Once they are on a car, they only fit that car." },
       ],
     },
@@ -101,11 +97,12 @@ export default {
       judul: t("Mobil langka dan tempat mencarinya", "Rare cars and where to find them"),
       ket: t("Mobil yang ditambahkan sejak November, dari pengumuman update.", "Cars added since November, from the update announcements."),
       baris: [
+        { nama: "LM-R", id: "Mobil eksklusif yang diperlihatkan di Christmas Auction, 27 Desember. Sesudah itu developer menulis akan ada lagi di beberapa server, tanpa menyebut mobil apa.", en: "The exclusive car unveiled at the Christmas Auction on 27 December. The developer then wrote that more was coming up in some servers, without naming any cars." },
         { nama: "Avelin Vektor GT", id: "Hanya di Christmas Junkyard, sejak 22 Desember. Supercar 2007 dengan mesin 5.4L V8. Developer menyebutnya Epic, dengan perkiraan nilai sekitar $400k.", en: "Only in the Christmas Junkyard, since 22 December. A 2007 supercar with a 5.4L V8. The developer calls it an Epic, with an estimated value of about $400k." },
         { nama: "Avelin Vektor GT Aero", id: "SUPER RARE sejak 22 Desember. Ada di junkyard biasa, dengan peluang lebih besar di Christmas Junkyard, dan menjadi hadiah paling langka di Christmas Auction Garage. Mesinnya 5.4L V8.", en: "SUPER RARE, added on 22 December. It appears in the normal junkyard, with better odds in the Christmas Junkyard, and is the rarest prize in the Christmas Auction Garage. It has a 5.4L V8." },
         { nama: "Takumi Tenrai", id: "Super rare sejak 22 Desember. Supercar 2012 dengan mesin 4.8L V10 yang berputar sampai 9,000 RPM. Ada di junkyard biasa, dengan peluang lebih besar di Christmas Junkyard, dan bisa muncul dalam 2 warna Natal.", en: "Super rare, added on 22 December. A 2012 supercar with a 4.8L V10 that revs to 9,000 RPM. It appears in the normal junkyard, with better odds in the Christmas Junkyard, and can come in 2 Christmas colors." },
         { nama: "Takumi Tenrai Circuit", id: "Ada di exclusive shop untuk waktu terbatas, diumumkan 25 Desember. Developer tidak menyebut kapan mobil ini keluar dari sana.", en: "In the exclusive shop for a limited time, announced on 25 December. The developer has not said when it leaves." },
-        { nama: "Avelin Vektor Speedster", id: "Hanya di Store, dan keluar dari sana 27 Desember (WIB). Supercar 2009 tanpa atap, dengan 4 pilihan warna dan helm yang bisa dicat warna sendiri.", en: "Only in the Store, and it leaves on 27 December (UTC). A 2009 supercar with no roof, in 4 colorways, with a helmet you can paint its own color." },
+        { nama: "Avelin Vektor Speedster", id: "Dijual di Store sampai 27 Desember (WIB). Supercar 2009 tanpa atap, dengan 4 pilihan warna dan helm yang bisa dicat warna sendiri.", en: "Sold in the Store until 27 December (UTC). A 2009 supercar with no roof, in 4 colorways, with a helmet you can paint its own color." },
         { nama: "Tahara Tracer", id: "Junkyard. Sedan turbo 1996 dengan mesin 2.6L Inline 6 dan transmisi manual 5 percepatan. Punya warna pabrik yang lebih langka.", en: "Junkyard. A 1996 turbo sedan with a 2.6L Inline 6 and a 5-speed manual. It has rarer factory colors." },
         { nama: "Nisho Zenith Apex-R", id: "Junkyard dan Auction Garage. Versi Apex-R NSM SUPER RARE.", en: "Junkyard and Auction Garages. The Apex-R NSM version is SUPER RARE." },
         { nama: "Hoshin Pei", id: "Junkyard dan Auction Garage. Truk kei mungil berlabel RARE.", en: "Junkyard and Auction Garage. A tiny kei truck labelled RARE." },

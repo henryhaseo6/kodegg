@@ -23,7 +23,7 @@ export default {
   },
   gambarMilik: "Kizuna High",
   gambarAsal: t("dari halaman resminya di Roblox dan trailer resmi di Discord-nya", "comes from its official Roblox page and the official trailers on its Discord"),
-  diperbarui: "2026-12-22T08:40:00Z",
+  diperbarui: "2026-12-27T03:29:00Z",
   ringkas: t(
     "Kizuna adalah game sekolah Jepang di Roblox dari grup Kizuna High. Kamu masuk kelas, bekerja, ikut klub, lalu berkelahi sepulang sekolah, di server sampai 50 pemain. Penampilan dan fighting style didapat lewat reroll, dan itulah hadiah hampir semua kodenya. Rilis 14 November 2026, gamenya sudah dikunjungi lebih dari 4,9 juta kali.",
     "Kizuna is a Japanese high school game on Roblox by the group Kizuna High. You go to class, get a job, join a club and fight after school, in servers of up to 50 players. Looks and fighting styles come from rerolls, which is what almost every code gives. Released on 14 November 2026, it has already passed 4.9 million visits.",
@@ -41,8 +41,7 @@ export default {
     },
   ],
   ejaan: [
-    { kode: "MERRYCHRISTMAS", id: "semua huruf besar, tanpa spasi", en: "all capitals, no spaces" },
-    { kode: "RIPMYWIFI", id: "RIP, MY, lalu WIFI, tanpa spasi", en: "RIP, MY, then WIFI, no spaces" },
+    { kode: "LATECHRISTMAS", id: "LATE lalu CHRISTMAS, huruf besar semua, tanpa spasi", en: "LATE then CHRISTMAS, all capitals, no spaces" },
   ],
   ditolak: t(
     "Tulis dengan huruf besar persis seperti di sini, dan ingat tiap kode hanya sekali per akun. CONTENTCREATOR juga ada di daftar resminya, tapi khusus content creator, jadi akan ditolak untuk pemain biasa.",
@@ -55,6 +54,7 @@ export default {
       kolom: { id: ["Style", "Rarity", "Ciri khasnya", "Sejak"], en: ["Style", "Rarity", "What it does", "Since"] },
       data: {
         id: [
+          ["Peek-a-boo", "Mythic", "Kenai crit untuk menaikkan tahapnya, dari pukulan melompat, lalu hook, sampai dempsey roll", "Class of '26"],
           ["Swagger", "Mythic", "Hindari serangan dan kenai crit tanpa terpukul untuk mengisi 3 bintang. 2 bintang memberi barrage satu tangan, 3 bintang flurry dua tangan", "Update 4"],
           ["Sambo", "Legendary", "Crit-nya grab yang membanting, lalu swing untuk melempar. Pukul penggunanya untuk melepaskan korban", "Update 3"],
           ["Krav Maga", "Legendary", "Crit-nya menjatuhkan siapa pun yang HP-nya 30% atau kurang", "Update 2"],
@@ -63,8 +63,11 @@ export default {
           ["Silat", "Epic", "Crit-nya berputar rendah ke double palm, lalu dua pukulan dan satu tendangan putar", "Update 4"],
           ["Kune Do", "Epic", "Crit-nya melompat dan menendang lawan jauh ke seberang", "Update 3"],
           ["Taekkyeon", "Epic", "Guard menyapu dan crit dua tendangan", "Update 2"],
+          ["Savate", "Rare", "Satu jab diikuti tiga tendangan, dan crit berupa tendangan tinggi", "Class of '26"],
+          ["Brawler", "Common", "Pukulan berat yang lambat, dan crit berupa ayunan besar", "Class of '26"],
         ],
         en: [
+          ["Peek-a-boo", "Mythic", "Land its crit to move it up a stage, from a leaping punch to hooks to the dempsey roll", "Class of '26"],
           ["Swagger", "Mythic", "Dodge and land crits without getting hit to fill 3 stars. 2 stars give a one hand barrage, 3 stars a two hand flurry", "Update 4"],
           ["Sambo", "Legendary", "Its crit is a grab that slams, and a swing throws them. Hit the grappler to break it", "Update 3"],
           ["Krav Maga", "Legendary", "Its crit drops anyone at 30% HP or less", "Update 2"],
@@ -73,6 +76,8 @@ export default {
           ["Silat", "Epic", "Its crit spins in low to a double palm, then two strikes and a spinning kick", "Update 4"],
           ["Kune Do", "Epic", "Its crit leaves the ground and kicks them across the street", "Update 3"],
           ["Taekkyeon", "Epic", "A sweeping guard and a two kick crit", "Update 2"],
+          ["Savate", "Rare", "A jab into three kicks, and a high kick for the crit", "Class of '26"],
+          ["Brawler", "Common", "Slow heavy punches and a big swing for the crit", "Class of '26"],
         ],
       },
     },
@@ -109,8 +114,9 @@ export default {
   angka: [
     {
       judul: t("Dasar berkelahi", "Fighting basics"),
-      ket: t("Aturan terbaru sampai Update 5, 20 Desember.", "The latest rules up to Update 5, 20 December."),
+      ket: t("Aturan terbaru sampai update Class of '26.", "The latest rules up to the Class of '26 update."),
       baris: [
+        { nama: t("Parry dan block", "Parry and block"), id: "Sejak Class of '26, parry kembali seperti sebelum update 19 Desember, dan hitbox juga kembali seperti dulu. Kalau kamu menahan block saat stun, block-nya langsung naik begitu stun selesai.", en: "Since Class of '26, parrying is back to how it was before the 19 December update, and hitboxes are back to how they used to be. Hold block while you are stunned and it goes up as soon as the stun ends." },
         { nama: "Grab", id: "Angkat tangan, lalu grab orang di depanmu. Grab menembus block yang ditahan, dan parry yang pas menghentikannya. Kalau kamu yang kena, 2 pukulan yang pas waktunya melepaskanmu.", en: "Put your fists up and grab someone in front of you. A grab beats a held block, and a timed parry stops it. If you are the one caught, 2 timed hits break you out." },
         { nama: "Dropkick", id: "Sprint maju sedetik dengan tangan terangkat, lompat, lalu serang di udara. Memakai stamina. Lawan bisa menangkapnya dengan block tepat saat kamu melompat.", en: "Sprint forward for a second with your fists up, jump, then attack in the air. It costs stamina. Others can catch it by blocking as you leap." },
         { nama: "Takedown", id: "Tombolnya kembali ke X sejak Update 5, dan tidak lagi bentrok dengan grab.", en: "Back on X since Update 5, and it no longer clashes with grabs." },
@@ -175,7 +181,7 @@ export default {
     },
     {
       judul: t("Apartemen dan pet", "Apartments and pets"),
-      ket: t("Apartemenmu ada di kota. Naik bus kuning dari gerbang sekolah.", "Your apartment is in the town. Take the yellow bus from the school gate."),
+      ket: t("Apartemenmu ada di kota. Sejak Class of '26, sekolahnya pindah tepat di sebelah kota.", "Your apartment is in the town. Since Class of '26, the school sits right next to it."),
       baris: [
         { nama: "Build mode", id: "Tekan BUILD di decorate mode untuk menggambar ruangan, dinding, dan lantai atas sendiri.", en: "Hit BUILD in decorate mode to draw your own rooms, walls and an upstairs." },
         { nama: "Roommate", id: "Teman bisa pindah masuk setelah bond kalian rank 10. Paling banyak 6 roommate.", en: "A friend can move in once your bond hits rank 10. Up to 6 roommates." },
