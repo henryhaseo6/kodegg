@@ -91,7 +91,7 @@ export default {
     },
     {
       judul: t("Mobil langka dan tempat mencarinya", "Rare cars and where to find them"),
-      ket: t("Mobil yang ditambahkan sejak November, dari pengumuman update.", "Cars added since November, from the update announcements."),
+      ket: t("Mobil dan warna langka yang ditambahkan sejak November, dari pengumuman update.", "Cars and rare paints added since November, from the update announcements."),
       baris: [
         { nama: "Hudson LM-R", id: "Super rare sejak 27 Desember. Mobil balap 2005 dengan mesin 5.7L V8 dan transmisi sequential. Sejauh ini hanya ada di Christmas Auction, dan developer menulis akan mengembangkannya lagi.", en: "Super rare, added on 27 December. A 2005 race car with a 5.7L V8 and a sequential transmission. So far it was only in the Christmas Auction, and the developer says they will be expanding on it." },
         { nama: "Special Auction Paints", id: "Sebagian mobil dari Christmas Auction punya warna unobtainable. Mobil yang tampak biasa pun bisa saja memakai cat Rare.", en: "Some cars from the Christmas Auction came in unobtainable colors. Even a car that looks regular could have a Rare paint." },

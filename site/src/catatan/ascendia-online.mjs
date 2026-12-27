@@ -349,8 +349,8 @@ export default {
   lain: [
     {
       soal: "kode",
-      id: ["Simpan kode drop rate untuk saat grinding", "FADE memberi drop rate 3x selama 1 jam dan tidak punya batas waktu. Akhir pekan ada luck 2x untuk semua pemain, jadi waktu terbaik memakainya adalah Sabtu atau Minggu. FLOOR3NEW (20 menit) jangan ditunda, karena berakhir sekitar 26 Desember."],
-      en: ["Save drop rate codes for a grind", "FADE gives a 3x drop rate for 1 hour and has no end date. Weekends have 2x luck for everyone, so Saturday or Sunday is the best time to use it. Don't wait with FLOOR3NEW (20 minutes), as it ends around 26 December."],
+      id: ["Simpan kode drop rate untuk saat grinding", "FADE memberi drop rate 3x selama 1 jam dan tidak punya batas waktu. Akhir pekan ada luck 2x untuk semua pemain, jadi waktu terbaik memakainya adalah Sabtu atau Minggu. FLOOR3NEW (20 menit) mungkin sudah habis, karena batasnya sekitar 26 Desember."],
+      en: ["Save drop rate codes for a grind", "FADE gives a 3x drop rate for 1 hour and has no end date. Weekends have 2x luck for everyone, so Saturday or Sunday is the best time to use it. FLOOR3NEW (20 minutes) may have expired, as it was due to end around 26 December."],
     },
     {
       soal: "update",
