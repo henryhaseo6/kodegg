@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T17:07:08.454Z",
+ "updatedAt": "2026-12-27T17:18:08.264Z",
  "v": 1,
  "versi": 1,
  "temuan": [
@@ -36,18 +36,42 @@
    ]
   },
   {
-   "id": "1586760726989577158",
-   "game": "roll-for-cars",
-   "waktu": "2026-12-27T15:00:37.903Z",
-   "url": "https://www.roblox.com/events/4979015862328623789",
+   "id": "1586792982215004392",
+   "game": "volleyballlegends",
+   "waktu": "2026-12-27T16:30:10.003Z",
+   "url": "https://discord.com/channels/1328110081136398427/1328110082226913470/1586783259210162320",
+   "poin": [
+    {
+     "no": "angka3.16",
+     "bagian": "Kapan tiap style terakhir kembali",
+     "teks": "HAKKA: 5 September 2026, selama 2 minggu. Sebelumnya 25 Desember 2025.",
+     "jenis": "berubah",
+     "kutipan": "HAKKA and YOGAN have returned for 24 hours only!",
+     "alasan": "Catatan bilang HAKKA terakhir kembali 5 September 2026 selama 2 minggu, sekarang kembali 27 Desember selama 24 jam."
+    },
+    {
+     "no": "angka3.10",
+     "bagian": "Kapan tiap style terakhir kembali",
+     "teks": "YOGAN: 21 November sampai 5 Desember 2026. Sebelumnya 17 Januari 2026.",
+     "jenis": "berubah",
+     "kutipan": "HAKKA and YOGAN have returned for 24 hours only!",
+     "alasan": "Catatan bilang YOGAN terakhir kembali 21 November sampai 5 Desember 2026, sekarang kembali lagi 27 Desember selama 24 jam."
+    }
+   ]
+  },
+  {
+   "id": "1586793390358536312",
+   "game": "shinobi-origins",
+   "waktu": "2026-12-27T16:31:23.695Z",
+   "url": "https://discord.com/channels/1572328438461890660/1572407869205385388/1586783568296808459",
    "poin": [
     {
      "no": "mendatang1",
      "bagian": "Yang akan datang",
-     "teks": "Update 2.9 dan Admin Abuse 4, 27 Desember 22.00 WIB — Lebih dari 100 mobil baru, 22 container, 5 keluarga mobil (3 di antaranya Police), 10 level rebirth, 10 lantai track, dan mutation Celestial. Admin Abuse 4 dijadwalkan satu jam.",
+     "teks": "Update besar Tahun Baru, 9 Januari 2027 pukul 04.00 WIB — Jadwalnya mundur dari 28 Desember. Halaman event resminya sekarang mencantumkan BIG UPDATE sampai 11 Januari pukul 06.00 WIB. Isinya belum diumumkan.",
      "jenis": "berubah",
-     "kutipan": "23 new containers",
-     "alasan": "Catatan menulis Update 2.9 membawa 22 container, tapi pengumuman ini menyebut 23 new containers."
+     "kutipan": "we've decided to postpone our New Year Update",
+     "alasan": "Catatan menulis update Tahun Baru tanggal 9 Januari 2027, tapi pengumuman ini menyebut update itu ditunda, jadi jadwal 9 Januari tidak berlaku lagi."
     }
    ]
   }
@@ -806,6 +830,17 @@
   "1586760726989577158": "5f0a4d719e10",
   "1586772097148002408": "0051075f2875",
   "1586774338634260602": "d303d6817fe1",
-  "1586783347450250080": "e834d0f61c25"
+  "1586783347450250080": "e834d0f61c25",
+  "1586793454044713043": "14e49449b3c8",
+  "1586793390358536312": "540584607635",
+  "1586793273807216671": "b98d8c90b001",
+  "1586792982215004392": "6662fa552567",
+  "1586793029706977322": "82238629fffb",
+  "1586793059641856148": "e9295316f12b",
+  "1586793148598718676": "3800a4feb71a",
+  "1586793085067595857": "3ce646d3743d",
+  "1586793349627650280": "61b367387492",
+  "1586793677139869878": "b3a601ce8693",
+  "1584954834916737229": "bf6fae425ab9"
  }
 }
