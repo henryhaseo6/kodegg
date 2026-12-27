@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T08:29:08.945Z",
+ "updatedAt": "2026-12-27T09:11:03.152Z",
  "v": 1,
  "jadwal": {
   "1-anime-speed": [
@@ -306,6 +306,14 @@
     "judul": "[ NEW YEARS EVENT! ]",
     "mulai": "2026-12-30T20:00:48.819Z",
     "akhir": "2026-12-30T21:00:48.819Z"
+   }
+  ],
+  "anime-incursions": [
+   {
+    "id": "8789433983363580578",
+    "judul": null,
+    "mulai": "2027-01-02T17:00:09.010Z",
+    "akhir": "2027-01-04T20:00:09.010Z"
    }
   ],
   "anime-nexus-rng-x": [
@@ -2017,9 +2025,15 @@
   "shoot-to-steal-an-egg": [
    {
     "id": "2260491187035177534",
-    "judul": "NEW YEARS + AA",
+    "judul": "NEW CONTENT + AA",
     "mulai": "2026-12-27T15:00:25.869Z",
     "akhir": "2026-12-27T17:00:25.869Z"
+   },
+   {
+    "id": "7329764590552744588",
+    "judul": "MEGA ADMIN ABUSE",
+    "mulai": "2027-01-03T15:00:21.125Z",
+    "akhir": "2027-01-03T17:00:21.125Z"
    }
   ],
   "simple-drift": [
@@ -2058,6 +2072,12 @@
     "judul": "QoL Update",
     "mulai": "2027-01-02T21:00:58.413Z",
     "akhir": "2027-01-09T22:52:58.413Z"
+   },
+   {
+    "id": "4408335060485407498",
+    "judul": "Master of the Skies",
+    "mulai": "2027-01-09T21:54:22.940Z",
+    "akhir": "2027-01-16T22:54:22.940Z"
    }
   ],
   "slap-battles": [
@@ -2384,6 +2404,14 @@
     "akhir": "2027-01-02T04:00:54.290Z"
    }
   ],
+  "tukang-parkir-simulator": [
+   {
+    "id": "4885455557305172633",
+    "judul": "NEW UPDATE + ADMIN ABUSE",
+    "mulai": "2026-12-27T13:00:40.008Z",
+    "akhir": "2026-12-27T14:00:40.008Z"
+   }
+  ],
   "ultimate-home-tycoon": [
    {
     "id": "1543404223224480511",
@@ -2406,6 +2434,14 @@
     "judul": "HAPPY NEW YEARS!!",
     "mulai": "2027-01-01T20:00:11.389Z",
     "akhir": "2027-01-02T10:00:11.389Z"
+   }
+  ],
+  "untitled-wheelie-game": [
+   {
+    "id": "7375728475856044595",
+    "judul": "NEW GIANT SAN DIEGO MAP",
+    "mulai": "2027-01-01T22:00:47.146Z",
+    "akhir": "2027-01-02T22:00:47.146Z"
    }
   ],
   "venture-aot": [

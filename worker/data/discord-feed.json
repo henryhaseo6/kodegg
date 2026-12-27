@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T08:23:40.745Z",
+ "updatedAt": "2026-12-27T09:01:22.173Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -32,7 +32,7 @@
   "1583710403215630387": "1586660167343153217",
   "1583839939781599292": "1586636845876256868",
   "1584088213268594859": "1586645833766535288",
-  "1584114733475438642": "1586658854375137351",
+  "1584114733475438642": "1586669365309349930",
   "1584467313623699549": "1586294402022641778",
   "1584487925129805874": "1586596512367120387",
   "1584636479571886150": "1586434184677695650",
@@ -42,21 +42,6 @@
   "1586003492919709857": "1586626966075867340"
  },
  "pesan": [
-  {
-   "id": "1584843088189460480",
-   "waktu": "2026-12-22T07:55:01.734Z",
-   "game": "mechanic-legends-wffi",
-   "platform": "roblox",
-   "server": "Mechanic Legends",
-   "url": "https://discord.com/channels/1491314257126756352/1502177517770117251/1584841681205985300",
-   "channelAsal": "Mechanic Legends #announcements",
-   "kode": [],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "Update is releasing shortly",
-   "ai": true
-  },
   {
    "id": "1584843233467441255",
    "waktu": "2026-12-22T08:00:15.757Z",
@@ -16284,11 +16269,11 @@
   {
    "id": "1586658854375137351",
    "waktu": "2026-12-27T08:14:24.173Z",
-   "game": null,
+   "game": "project-delta",
    "platform": "roblox",
    "server": "Vikings Community",
    "url": "https://discord.com/channels/445330765891371040/937339700610474014/1586658496156532797",
-   "channelAsal": null,
+   "channelAsal": "Vikings Community #project-delta-updates",
    "kode": [],
    "kanal": "1584114733475438642",
    "masuk": "forward",
@@ -16306,7 +16291,22 @@
    "channelAsal": "Vikings Community #📝╎project-delta-updates",
    "kode": [],
    "kandidat": [],
-   "cuplikan": "``` 0.66c **Improvements/Fixes/Optimizations** -- * Boss can now buy equipment, keys, keycards * Added vote kick to gun game * Added gun randomization to gun game * Added metro map to gun game * Fixed taking damage by running into a stasionary vehicle * Attempted to fix UAZ wheel"
+   "cuplikan": "``` 0.66c **Improvements/Fixes/Optimizations** --Major * Boss can now buy equipment, keys, keycards * Added vote kick to gun game * Added gun randomization to gun game * Added metro map to gun game * Fixed taking damage by running into a stasionary vehicle * Attempted to fix UAZ "
+  },
+  {
+   "id": "1586669365309349930",
+   "waktu": "2026-12-27T08:37:50.720Z",
+   "game": "project-delta",
+   "platform": "roblox",
+   "server": "Vikings Community",
+   "url": "https://discord.com/channels/445330765891371040/937339700610474014/1586664395642249239",
+   "channelAsal": "Vikings Community #project-delta-updates",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "``` 0.66d **Improvements/Fixes/Optimizations** --Minor * Fixed grenade trap ```",
+   "ai": true
   }
  ]
 }

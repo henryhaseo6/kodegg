@@ -6686,3 +6686,25 @@ Kode:
 
 **Tanpa kode & tanpa catatan (1):** The Mimic (berubah +1/−2 baris)
 
+## 2026-12-27 09:10 UTC — API (claude-haiku-5-5)
+Dibaca 2 deskripsi · 1 kode · 1 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **WORLD2** · Drag An Egg — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### Anime Incursions · 9813 pemain · [deskripsi](https://www.roblox.com/games/98761131900777/)
+Versi 2026-12-27 09:02 UTC · berubah +2/−2 baris
+  + `💫  NEW CODE at 7.5K Likes 💫`
+  + `⭐ NEW CODE at 30k Favorites ⭐`
+  − `💫  NEW CODE at 5K Likes 💫`
+  − `⭐ NEW CODE at 5k Favorites ⭐`
+Kode: tidak ada
+Catatan AI: Baris 'NEW CODE at 7.5K Likes' dan 'NEW CODE at 30k Favorites' adalah target like dan favorit, bukan kode, sehingga tidak diambil.
+
+### Drag An Egg · 6230 pemain · [deskripsi](https://www.roblox.com/games/129522611302751/)
+Versi 2026-12-27 09:02 UTC · berubah +1/−1 baris
+  + `⭐ Use code: WORLD2 to claim 3 FREE Instant Hatches and 2x Luck for 15 minutes! ⭐`
+  − `⭐ Use code: JINGLEJAW to claim 3 FREE Instant Hatches and 2x Luck for 15 minutes! ⭐`
+Kode:
+- BARU · **WORLD2** — hadiah: 3 FREE Instant Hatches and 2x Luck for 15 minutes — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
