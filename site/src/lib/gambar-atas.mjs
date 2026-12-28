@@ -5,7 +5,7 @@ import { resolve } from "node:path";
 import { gambarGaleri, gambarKode } from "./banner-event.mjs";
 
 let pilihan;
-/** Pilihan tangan per game: { update?, panduan?, event?, hero?, karakter?: {src, besar?, lebar, tinggi, posisi?}, lewati?: [src], posisi?: {src: % dari atas} }. */
+/** Pilihan tangan per game: { update?, panduan?, event?, hero?, karakter?: {src, besar?, lebar, tinggi, posisi?, ket?: {id,en} untuk gambar yang bukan artwork resmi}, lewati?: [src], posisi?: {src: % dari atas} }. */
 export const pilihanAtas = (game) => (pilihan ??= JSON.parse(readFileSync(resolve(process.cwd(), "src/data/gambar-atas.json"), "utf8")))[game] ?? {};
 
 /** Gambar sebuah entri update kalau cukup lebar untuk bagian atas, atau null. Banner event Roblox selalu 768×432. Murni. */

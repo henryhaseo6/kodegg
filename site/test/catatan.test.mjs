@@ -1207,7 +1207,7 @@ test("Road to Area 51: 9 kode resmi aktif, 3 kode pertama mati, XMASSNOW bukan k
   for (const t of c.tabel) t.data.en.forEach((r, i) => r.forEach((x, k) => assert.equal(n(t.data.id[i][k]), n(x), x)));
 });
 
-test("Doomsday Defense: sepuluh kode resmi aktif dengan hadiah dari sumber lain, tanpa halaman sendiri, dan angkanya sama di dua bahasa", async () => {
+test("Doomsday Defense: sepuluh kode resmi aktif, tiga halaman topik, tiap gambar dipakai dan ukurannya benar, angkanya sama di dua bahasa", async () => {
   const { pesanManual } = await import("../../worker/src/pengumuman-manual.mjs");
   const { kodeDiscord } = await import("../../worker/src/sources/discord-resmi.mjs");
   const id = "doomsday-defense", c = catatanGame(id), manual = pesanManual().filter((p) => p.game === id), resmi = manual.flatMap((p) => p.kode.map((k) => k.code));
@@ -1216,10 +1216,21 @@ test("Doomsday Defense: sepuluh kode resmi aktif dengan hadiah dari sumber lain,
   for (const e of c.ejaan) assert.ok(resmi.includes(e.kode), e.kode);
   const aktif = kodeDiscord({ pesan: [] }, { platform: "roblox", now: Date.parse("2026-12-25T11:00:00Z"), manual }).aktif.get(id).map((k) => k.code);
   assert.deepEqual([...aktif].sort(), [...resmi].sort());
-  assert.equal(c.halaman, undefined, "update-nya belum cukup untuk halaman sendiri");
+  const { gambarTopik } = await import("../src/catatan/doomsday-topik.mjs"), sharp = (await import("sharp")).default;
+  assert.deepEqual(c.angka.filter((a) => a.soal === "kelas").map((a) => a.kelas.slug), ["evolutions", "traits-teams", "raids-farming"]);
+  const foto = c.angka.flatMap((a) => a.baris).flatMap((b) => b.foto ?? []);
+  assert.deepEqual([...new Set(foto.map((f) => f.src.split("/").at(-1).slice(0, -5)))].sort(), [...gambarTopik].sort());
+  for (const f of foto) {
+    const m = await sharp(new URL(`../public${f.src}`, import.meta.url).pathname).metadata();
+    assert.deepEqual([m.width, m.height], [f.lebar, f.tinggi], f.src);
+  }
   const n = (s) => (s.match(/\d[\d.,]*\d|\d/g) ?? []).map((x) => x.replace(/[.,]/g, "")).sort().join(" ");
-  for (const t of c.angka) for (const b of t.baris) assert.equal(n(b.id), n(b.en), b.nama.en ?? b.nama);
-  for (const u of c.update) assert.equal(n(u.id[1]), n(u.en[1]), u.id[0]);
+  for (const f of foto) assert.equal(n(f.id), n(f.en), f.en);
+  for (const t of c.angka) for (const b of t.baris) {
+    assert.equal(n(b.id), n(b.en), b.nama.en ?? b.nama);
+    for (const l of [b.butir, b.langkah]) { assert.equal(l?.id.length, l?.en.length); (l?.id ?? []).forEach((x, i) => assert.equal(n(x), n(l.en[i]), x)); }
+  }
+  for (const u of c.update) { assert.equal(n(u.id[1]), n(u.en[1]), u.id[0]); if (u.rincian) u.rincian.id.forEach((r, i) => assert.equal(n(r), n(u.rincian.en[i]), r)); }
 });
 
 test("STAY ALIVE: lima kode resmi, POOL diragukan, titik di kodenya utuh, dan angkanya sama di dua bahasa", async () => {
