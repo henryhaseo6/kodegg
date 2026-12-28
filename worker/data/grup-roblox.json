@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T14:05:11.768Z",
+ "updatedAt": "2026-12-28T14:36:39.522Z",
  "v": 1,
  "grup": {
   "25": {
@@ -15,6 +15,10 @@
   },
   "2613928": {
    "baca": "2026-12-28T11:01:26.632Z",
+   "tertutup": true
+  },
+  "2649054": {
+   "baca": "2026-12-28T14:32:47.834Z",
    "tertutup": true
   },
   "2650756": {
@@ -198,6 +202,17 @@
    "baca": "2026-12-28T11:32:25.392Z",
    "akhir": "2026-12-19T00:15:01.608Z"
   },
+  "5018665": {
+   "baca": "2026-12-28T14:32:47.834Z",
+   "lain": [],
+   "nama": [
+    "RT DEV",
+    "Luigi's Cafe & Restaurant",
+    "RT3 DEV"
+   ],
+   "daftarPada": "2026-12-28T14:32:47.834Z",
+   "akhir": "2026-12-26T12:55:12.498Z"
+  },
   "5192826": {
    "baca": "2026-12-28T14:01:21.564Z"
   },
@@ -215,6 +230,10 @@
   "5288558": {
    "baca": "2026-12-28T11:01:26.632Z",
    "akhir": "2026-02-22T13:10:22.225Z"
+  },
+  "5292947": {
+   "baca": "2026-12-28T14:32:47.834Z",
+   "akhir": "2026-10-18T05:03:21.252Z"
   },
   "5307876": {
    "baca": "2026-12-28T10:01:30.531Z"
@@ -321,6 +340,20 @@
    "baca": "2026-12-28T12:01:33.208Z",
    "akhir": "2026-11-02T03:25:26.468Z"
   },
+  "6443924": {
+   "baca": "2026-12-28T14:32:47.834Z",
+   "lain": [
+    "👿Don't Press The Piggy Head",
+    "😤Don't Make The Rock Angry"
+   ],
+   "nama": [
+    "👿Don't Press The Piggy Head",
+    "😤Don't Make The Rock Angry",
+    "Don’t Press Squid Game 😱"
+   ],
+   "daftarPada": "2026-12-28T14:32:47.834Z",
+   "akhir": "2026-12-24T23:47:33.557Z"
+  },
   "6617290": {
    "baca": "2026-12-28T11:01:26.632Z"
   },
@@ -330,6 +363,10 @@
   },
   "6769949": {
    "baca": "2026-12-28T13:01:24.549Z"
+  },
+  "7045847": {
+   "baca": "2026-12-28T14:32:47.834Z",
+   "akhir": "2026-02-13T06:03:57.438Z"
   },
   "7450839": {
    "baca": "2026-12-28T09:01:36.791Z"
@@ -351,6 +388,10 @@
    ],
    "daftarPada": "2026-12-28T14:01:21.564Z",
    "akhir": "2026-12-24T02:28:37.782Z"
+  },
+  "9109016": {
+   "baca": "2026-12-28T14:32:47.834Z",
+   "akhir": "2026-12-19T00:34:22.236Z"
   },
   "9482918": {
    "baca": "2026-12-28T11:32:25.392Z",
@@ -467,6 +508,13 @@
   "13809262": {
    "baca": "2026-12-28T11:01:26.632Z",
    "akhir": "2026-11-02T09:34:30.985Z"
+  },
+  "13920667": {
+   "baca": "2026-12-28T14:32:47.834Z"
+  },
+  "14080716": {
+   "baca": "2026-12-28T14:32:47.834Z",
+   "akhir": "2026-11-30T21:12:44.004Z"
   },
   "14246738": {
    "baca": "2026-12-28T11:32:25.392Z",
@@ -591,6 +639,13 @@
    "baca": "2026-12-28T09:01:36.791Z",
    "akhir": "2026-12-20T06:45:18.895Z"
   },
+  "32500444": {
+   "baca": "2026-12-28T14:32:47.834Z",
+   "lain": [],
+   "nama": [],
+   "daftarPada": "2026-12-28T14:32:47.834Z",
+   "akhir": "2026-12-24T16:00:28.055Z"
+  },
   "32936654": {
    "baca": "2026-12-28T14:01:21.564Z"
   },
@@ -606,6 +661,9 @@
   },
   "32966202": {
    "baca": "2026-12-28T14:01:21.564Z"
+  },
+  "32966386": {
+   "baca": "2026-12-28T14:32:47.834Z"
   },
   "32993770": {
    "baca": "2026-12-28T14:01:21.564Z",
@@ -636,6 +694,10 @@
    "daftarPada": "2026-12-28T09:01:36.791Z",
    "akhir": "2026-12-25T00:34:42.743Z"
   },
+  "33641680": {
+   "baca": "2026-12-28T14:32:47.834Z",
+   "akhir": "2026-12-18T17:03:34.427Z"
+  },
   "33645148": {
    "baca": "2026-12-28T12:16:08.722Z"
   },
@@ -659,9 +721,28 @@
    "daftarPada": "2026-12-28T13:42:32.915Z",
    "akhir": "2026-12-24T15:09:07.822Z"
   },
+  "33910482": {
+   "baca": "2026-12-28T14:32:47.834Z",
+   "akhir": "2026-10-06T19:24:24.904Z"
+  },
   "33933873": {
    "baca": "2026-12-28T13:42:32.915Z",
    "akhir": "2026-12-12T20:07:51.182Z"
+  },
+  "33970134": {
+   "baca": "2026-12-28T14:32:47.834Z",
+   "lain": [
+    "Escape From Scary Ghost ( Scary Obby )"
+   ],
+   "nama": [
+    "Escape From Scary Ghost ( Scary Obby )",
+    "Escape The Cursed Village ( SCARY OBBY )"
+   ],
+   "daftarPada": "2026-12-28T14:32:47.834Z",
+   "akhir": "2026-12-24T04:05:58.707Z"
+  },
+  "34160477": {
+   "baca": "2026-12-28T14:32:47.834Z"
   },
   "34181675": {
    "baca": "2026-12-28T12:16:08.722Z",
@@ -780,6 +861,9 @@
    "baca": "2026-12-28T11:01:26.632Z",
    "akhir": "2026-12-04T17:11:04.429Z"
   },
+  "34948132": {
+   "baca": "2026-12-28T14:32:47.834Z"
+  },
   "34970628": {
    "baca": "2026-12-28T13:42:32.915Z",
    "akhir": "2026-12-19T19:17:41.326Z"
@@ -815,6 +899,9 @@
    "baca": "2026-12-28T09:01:36.791Z",
    "akhir": "2026-02-07T13:39:29.715Z"
   },
+  "35538693": {
+   "baca": "2026-12-28T14:32:47.834Z"
+  },
   "35558055": {
    "baca": "2026-12-28T10:01:30.531Z"
   },
@@ -843,6 +930,9 @@
   },
   "35706237": {
    "baca": "2026-12-28T13:01:24.549Z"
+  },
+  "35783867": {
+   "baca": "2026-12-28T14:32:47.834Z"
   },
   "35791831": {
    "baca": "2026-12-28T11:32:25.392Z"
@@ -893,7 +983,7 @@
    "akhir": "2026-12-19T22:29:15.337Z"
   },
   "55095392": {
-   "baca": "2026-12-28T11:01:26.632Z",
+   "baca": "2026-12-28T14:32:47.834Z",
    "akhir": "2026-12-14T19:01:19.181Z"
   },
   "64968621": {
@@ -918,6 +1008,10 @@
   "75550158": {
    "baca": "2026-12-28T12:16:08.722Z",
    "akhir": "2026-11-14T19:45:00.416Z"
+  },
+  "75978301": {
+   "baca": "2026-12-28T14:32:47.834Z",
+   "akhir": "2026-11-26T13:49:15.046Z"
   },
   "77395541": {
    "baca": "2026-12-28T13:42:32.915Z",
@@ -992,6 +1086,10 @@
    "baca": "2026-12-28T10:01:30.531Z",
    "akhir": "2026-11-07T21:19:26.468Z"
   },
+  "133371363": {
+   "baca": "2026-12-28T14:32:47.834Z",
+   "akhir": "2026-12-20T00:49:42.307Z"
+  },
   "137845267": {
    "baca": "2026-12-28T14:01:21.564Z",
    "akhir": "2026-12-15T06:02:43.595Z"
@@ -1018,6 +1116,17 @@
    ],
    "daftarPada": "2026-12-28T11:32:25.392Z",
    "akhir": "2026-12-26T12:03:00.589Z"
+  },
+  "169690820": {
+   "baca": "2026-12-28T14:32:47.834Z",
+   "akhir": "2026-10-15T21:14:23.238Z"
+  },
+  "172195401": {
+   "baca": "2026-12-28T14:32:47.834Z",
+   "lain": [],
+   "nama": [],
+   "daftarPada": "2026-12-28T14:32:47.834Z",
+   "akhir": "2026-12-22T15:28:50.268Z"
   },
   "177149320": {
    "baca": "2026-12-28T09:01:36.791Z",
@@ -1100,7 +1209,7 @@
    "baca": "2026-12-28T12:16:08.722Z"
   },
   "242451192": {
-   "baca": "2026-12-28T08:23:05.219Z",
+   "baca": "2026-12-28T14:32:47.834Z",
    "akhir": "2026-12-07T09:31:47.415Z"
   },
   "252738393": {
@@ -1138,9 +1247,27 @@
    "baca": "2026-12-28T13:01:24.549Z",
    "akhir": "2026-11-20T03:05:38.975Z"
   },
+  "288706470": {
+   "baca": "2026-12-28T14:32:47.834Z",
+   "lain": [],
+   "nama": [
+    "WORLD TOWER DEFENSE: ALTERNATE"
+   ],
+   "daftarPada": "2026-12-28T14:32:47.834Z",
+   "akhir": "2026-12-28T02:15:03.915Z"
+  },
   "295243602": {
    "baca": "2026-12-28T11:01:26.632Z",
    "akhir": "2026-12-18T21:31:29.594Z"
+  },
+  "297623182": {
+   "baca": "2026-12-28T14:32:47.834Z",
+   "lain": [],
+   "nama": [
+    "Destroy Robots for Powers!"
+   ],
+   "daftarPada": "2026-12-28T14:32:47.834Z",
+   "akhir": "2026-12-25T21:21:52.507Z"
   },
   "321320844": {
    "baca": "2026-12-28T13:01:24.549Z"
@@ -1200,7 +1327,7 @@
    "akhir": "2026-12-03T23:36:20.725Z"
   },
   "384199583": {
-   "baca": "2026-12-28T13:01:24.549Z",
+   "baca": "2026-12-28T14:32:47.834Z",
    "lain": [],
    "nama": [
     "[W2🔥] +1 Firepower Per Click"
@@ -1290,9 +1417,16 @@
    "daftarPada": "2026-12-28T13:01:24.549Z",
    "akhir": "2026-12-25T17:08:01.756Z"
   },
+  "486735005": {
+   "baca": "2026-12-28T14:32:47.834Z"
+  },
   "488270457": {
    "baca": "2026-12-28T10:01:30.531Z",
    "akhir": "2026-12-02T07:52:28.972Z"
+  },
+  "498402413": {
+   "baca": "2026-12-28T14:32:47.834Z",
+   "akhir": "2026-11-15T09:09:41.463Z"
   },
   "502476408": {
    "baca": "2026-12-28T11:01:26.632Z",
@@ -1334,6 +1468,9 @@
   "548503233": {
    "baca": "2026-12-28T11:01:26.632Z",
    "akhir": "2026-11-29T16:00:12.449Z"
+  },
+  "566360801": {
+   "baca": "2026-12-28T14:32:47.834Z"
   },
   "574542910": {
    "baca": "2026-12-28T12:16:08.722Z",
@@ -1415,6 +1552,10 @@
    "daftarPada": "2026-12-28T10:01:30.531Z",
    "akhir": "2026-12-25T15:39:13.637Z"
   },
+  "665060893": {
+   "baca": "2026-12-28T14:32:47.834Z",
+   "akhir": "2026-06-18T03:52:12.149Z"
+  },
   "665836232": {
    "baca": "2026-12-28T12:01:33.208Z",
    "lain": [],
@@ -1454,11 +1595,23 @@
    "daftarPada": "2026-12-28T12:01:33.208Z",
    "akhir": "2026-12-25T23:44:05.685Z"
   },
+  "684944341": {
+   "baca": "2026-12-28T14:32:47.834Z",
+   "lain": [],
+   "nama": [
+    "[TEST] CSD"
+   ],
+   "daftarPada": "2026-12-28T14:32:47.834Z",
+   "akhir": "2026-12-25T22:05:48.573Z"
+  },
   "689789157": {
    "baca": "2026-12-28T14:01:21.564Z"
   },
   "708463589": {
    "baca": "2026-12-28T10:01:30.531Z"
+  },
+  "714218228": {
+   "baca": "2026-12-28T14:32:47.834Z"
   },
   "722890828": {
    "baca": "2026-12-28T12:16:08.722Z"
@@ -1547,6 +1700,13 @@
    "baca": "2026-12-28T11:32:25.392Z",
    "akhir": "2026-07-25T22:30:34.366Z"
   },
+  "882350685": {
+   "baca": "2026-12-28T14:32:47.834Z",
+   "lain": [],
+   "nama": [],
+   "daftarPada": "2026-12-28T14:32:47.834Z",
+   "akhir": "2026-12-25T20:38:56.718Z"
+  },
   "886777899": {
    "baca": "2026-12-28T10:01:30.531Z",
    "lain": [],
@@ -1574,6 +1734,10 @@
    "nama": [],
    "daftarPada": "2026-12-28T09:01:36.791Z",
    "akhir": "2026-12-25T14:53:20.174Z"
+  },
+  "920347981": {
+   "baca": "2026-12-28T14:32:47.834Z",
+   "akhir": "2026-12-14T18:25:00.210Z"
   },
   "925282865": {
    "baca": "2026-12-28T12:01:33.208Z"
@@ -1663,6 +1827,13 @@
    "baca": "2026-12-28T10:01:30.531Z",
    "akhir": "2026-12-20T02:30:36.009Z"
   },
+  "1028968958": {
+   "baca": "2026-12-28T14:32:47.834Z",
+   "lain": [],
+   "nama": [],
+   "daftarPada": "2026-12-28T14:32:47.834Z",
+   "akhir": "2026-12-24T22:10:03.045Z"
+  },
   "1046524169": {
    "baca": "2026-12-28T10:01:30.531Z",
    "akhir": "2026-11-18T13:51:36.726Z"
@@ -1726,7 +1897,7 @@
     "waktu": "2026-12-25T20:01:12.297Z",
     "game": "1-huss-per-click",
     "platform": "roblox",
-    "server": "+1 Huss Per Click (grup Roblox)",
+    "server": "[UPD] +1 Huss Per Click (grup Roblox)",
     "situs": true,
     "grup": true,
     "url": "https://www.roblox.com/communities/384199583/x#!/announcements/4d753fca-4b9e-47ae-a41f-33d848fbc47f",
@@ -2124,6 +2295,21 @@
   },
   {
    "p": {
+    "id": "1586142950764008278",
+    "waktu": "2026-12-25T22:05:48.573Z",
+    "game": "car-soccer",
+    "platform": "roblox",
+    "server": "[2X!] Car Soccer Duels (grup Roblox)",
+    "situs": true,
+    "grup": true,
+    "url": "https://www.roblox.com/communities/684944341/x#!/announcements/2addbce2-8551-4400-a921-eeaf749dda6c",
+    "cuplikan": "UPDATE 9: CHRISTMAS + LEVELS UPDATE 🎄 NEW LEVELS: 50 levels in TRAINING Christmas Bundle: SLEIGHER car, MERRY BLASTMAS goal explosion, STUCK SANTA, JOLLY SANTA FLAG BOOMBOX: play your own songs from your car Christmas Weekend: 2X XP, 2X Credits, 2X candy canes Free Christmas gift for everyone Santa",
+    "kode": []
+   },
+   "teks": "UPDATE 9:  CHRISTMAS + LEVELS UPDATE 🎄\nNEW\nLEVELS: 50 levels in TRAINING\nChristmas Bundle: SLEIGHER car, MERRY BLASTMAS goal explosion, STUCK SANTA, JOLLY SANTA FLAG\nBOOMBOX: play your own songs from your car\nChristmas Weekend: 2X XP, 2X Credits, 2X candy canes\nFree Christmas gift for everyone\nSanta's sleigh over the lobby\nChristmas Cups\nTitle Forge\n100 STREAK and TRIPLE TOP 1 titles\nDaily mode vote\nLOW GRAVITY daily mode\nPRO SERVERS\nSeason rewards\nHosts can join their tournaments early\nChristmas Credits sale\nCHANGES\nReal 3D goal explosions\nStronger gold shots\nCheaper SNOWMAN\nHosted tournaments count as cup wins\nTop 100 candy canes board with rewards\nRoomier lobby\nReplay card after your best games\nFIXES\nDouble chat messages\nCups that lose their server still pay out\nGoal effect previews in the garage\nTournament announcements\nSmall fixes\n\nSign up for New Year's Eve update: https://www.roblox.com/events/7917811984041640515"
+  },
+  {
+   "p": {
     "id": "1586213578078900665",
     "waktu": "2026-12-26T02:46:27.437Z",
     "game": "carolina-leaners",
@@ -2234,6 +2420,30 @@
     ]
    },
    "teks": "🎆 UPDATE 21 IS HERE! 🎆\n💎 New World: Prismreach\n🎣 2 new rods and new fish to catch\n🐋 Merge two fish with a friend for a secret one\n🎉 New Year Season with 2 new bosses: Old Father Time and The Firework Dragon\n🔑 Find the Prism Key for next update...\n🎁 Codes: Update21 and Prismreach\nJump in and happy New Year! 🎣"
+  },
+  {
+   "p": {
+    "id": "1584627874865135576",
+    "waktu": "2026-12-21T17:45:26.330Z",
+    "game": "defeat-ragdolls-for-powers",
+    "platform": "roblox",
+    "server": "[DOOM] Defeat Ragdolls for Powers! (grup Roblox)",
+    "situs": true,
+    "grup": true,
+    "url": "https://www.roblox.com/communities/297623182/x#!/announcements/f696e753-4626-4e6a-b39c-7c7013c4660c",
+    "cuplikan": "NEW CODES AVENGERS DOOM",
+    "kode": [
+     {
+      "code": "AVENGERS",
+      "reward": null,
+      "endsAt": null
+     },
+     {
+      "code": "DOOM"
+     }
+    ]
+   },
+   "teks": "NEW CODES\nAVENGERS\nDOOM"
   },
   {
    "p": {
@@ -3001,6 +3211,21 @@
   },
   {
    "p": {
+    "id": "1585781630231625361",
+    "waktu": "2026-12-24T22:10:03.045Z",
+    "game": "pixel-z",
+    "platform": "roblox",
+    "server": "Pixel Z [SUKUNA] (grup Roblox)",
+    "situs": true,
+    "grup": true,
+    "url": "https://www.roblox.com/communities/1028968958/x#!/announcements/6023ae2c-e3fe-4825-bf56-ba283993c40b",
+    "cuplikan": "SUKUNA IS HERE Protect shibuya in our brand new update, sukuna is here as a raid boss and playable character https://www.roblox.com/games/88379863274840/Pixel-Z",
+    "kode": []
+   },
+   "teks": "SUKUNA IS HERE\nProtect shibuya in our brand new update, sukuna is here as a raid boss and playable character\n\nhttps://www.roblox.com/games/88379863274840/Pixel-Z"
+  },
+  {
+   "p": {
     "id": "1586519340302856112",
     "waktu": "2026-12-26T23:01:26.832Z",
     "game": "plants-vs-brainrots",
@@ -3137,6 +3362,27 @@
   },
   {
    "p": {
+    "id": "1586366775288082459",
+    "waktu": "2026-12-26T12:55:12.498Z",
+    "game": "restaurant-tycoon-2",
+    "platform": "roblox",
+    "server": "[🎅] Restaurant Tycoon 2 (grup Roblox)",
+    "situs": true,
+    "grup": true,
+    "url": "https://www.roblox.com/communities/5018665/x#!/announcements/d1d2674c-a5f2-45a0-b041-13eddef74193",
+    "cuplikan": "DJ Update - RT3 🎧ULTRAW DJ UPDATE Book the Ultraw DJ for your stage from the Music menu for $17,500! 4 brand new tracks: Wavetable, Galaxy, Stardust and Astro The DJ dances behind his own deck with speakers on either side 🎉BAND SHOWS Once a day, start a 5 minute show on the Ultraw DJ for a 1.25x c",
+    "kode": [
+     {
+      "code": "ultrawdj",
+      "reward": "10 free Diamonds",
+      "endsAt": null
+     }
+    ]
+   },
+   "teks": "DJ Update - RT3\n🎧ULTRAW DJ UPDATE\nBook the Ultraw DJ for your stage from the Music menu for $17,500!\n4 brand new tracks: Wavetable, Galaxy, Stardust and Astro\nThe DJ dances behind his own deck with speakers on either side\n\n🎉BAND SHOWS\nOnce a day, start a 5 minute show on the Ultraw DJ for a 1.25x cash bonus!\nPress F on keyboard, Y on gamepad, or tap Start Show on mobile\nConfetti, party lights, and your customers clap, cheer and watch the stage\nNew badge: Showtime\n\n⚒️IMPROVEMENTS / BUG FIXES\nThe Badge Rewards page in your milestones menu has a brand new look!\nGold and Rock statues now keep the avatar's 3D clothing, in the statue's colour\nNew players meet a VIP customer during the tutorial, with fewer popups until it's done\nFixed lights and weather staying off for players who had never changed a setting\n\n💎Use code 'ultrawdj' for 10 free Diamonds!"
+  },
+  {
+   "p": {
     "id": "1586423335783439121",
     "waktu": "2026-12-26T16:39:57.571Z",
     "game": "roanoke-va",
@@ -3179,6 +3425,27 @@
     "kode": []
    },
    "teks": "SHOPPING CARTS + ARMORED TRUCKS 💰\nMERRY CHRISTMAS CRIMINALS!! 🎅\nTime to go steal some more 😎\n\n🚚 ARMORED TRUCK: Break it open to steal its valuable cargo!\n🪢 ROPE: Tie things together! Hook an ATM to your car and rip it out of the wall for a LOT more cash.\n🛒 SHOPPING CART: Find it in the map and fill it with loot. You can ride it too!\n📦 2 NEW CASES: Rogue Case and Vandal Case!\n🎒 BACKPACK + ARMOR SKINS: your equipment can finally look as good as your guns. Yes, there's a duck backpack.\n🌑 ECLIPSE BUNDLE: Harness the fury of the sun (minigun + mace).\n🏎️ ENDURA: Half engine, half battery, all noise. Comes with the ML24 bundle (skin + camo).\n🏍️ QUADZILLA: A big tough quad. Press Space to wheelie!\n🚁 APACHE BUFF: The 5 star helicopter is way more dangerous now. Good luck!\n🪲 20+ bug fixes!\n\n🤑 SPECIAL CODE: XMAS for 10,000 Credz\n\nDON'T FORGET ADMIN PARTY ON SUNDAY 1PM EST!!\nThanks for playing RUNAWAYS and Merry Christmas to all of you!! 🎁"
+  },
+  {
+   "p": {
+    "id": "1585688621581829909",
+    "waktu": "2026-12-24T16:00:28.055Z",
+    "game": "sail-and-sink-simulator",
+    "platform": "roblox",
+    "server": "[UPD] Sail and Sink Simulator! (grup Roblox)",
+    "situs": true,
+    "grup": true,
+    "url": "https://www.roblox.com/communities/32500444/x#!/announcements/46317de1-991a-4c78-abad-e1804849f516",
+    "cuplikan": "🎄 MERRY CHRISTMAS Whether you're celebrating today or tomorrow, I wish you all a Merry Christmas and a wonderful time with your family and friends! Of course, as promised, I couldn't let you leave empty-handed 🎁 Use code MERRYCHRISTMAS to receive 200 ANCHORS Available until December 31st Enjoy the",
+    "kode": [
+     {
+      "code": "MERRYCHRISTMAS",
+      "reward": "200 ANCHORS",
+      "endsAt": "2026-12-31T23:59:59.000Z"
+     }
+    ]
+   },
+   "teks": "🎄 MERRY CHRISTMAS\nWhether you're celebrating today or tomorrow, I wish you all a Merry Christmas and a wonderful time with your family and friends!\nOf course, as promised, I couldn't let you leave empty-handed 🎁\n\nUse code MERRYCHRISTMAS to receive 200 ANCHORS\nAvailable until December 31st\n\nEnjoy the holidays 🎊"
   },
   {
    "p": {
@@ -3305,6 +3572,21 @@
     "kode": []
    },
    "teks": "CHRISTMAS UPDATE!\nMerry Christmas from the team! Hope you all have an amazing holidays and a happy new year!\n\nNEW LIMITED TACKLES AND GOLD PACKS EVERYDAY! MAKE SURE TO CHECK IN! :)\nNEW YEARS QUEST AT 12/31 WITH UNIQUE REWARDS!"
+  },
+  {
+   "p": {
+    "id": "1586121090659597312",
+    "waktu": "2026-12-25T20:38:56.718Z",
+    "game": "survive-a-million-monkeys",
+    "platform": "roblox",
+    "server": "[🎄] Survive a Million Monkeys (grup Roblox)",
+    "situs": true,
+    "grup": true,
+    "url": "https://www.roblox.com/communities/882350685/x#!/announcements/4eebf02a-6e87-40d8-a0a0-1d06d25cd925",
+    "cuplikan": "🎄 MERRY CHRISTMAS!!! 🎁 A PRESENT FROM SANTA there's a present waiting for you in the lobby. enclosed is a little note & gift from us at high command 🐵 2 NEW MONKEYS ⛏️ Digger: tunnels underground, where you can't hurt him, then bursts out right beneath you. watch for the red circle! 🥁 Drummer: c",
+    "kode": []
+   },
+   "teks": "🎄 MERRY CHRISTMAS!!!\n🎁 A PRESENT FROM SANTA\nthere's a present waiting for you in the lobby. enclosed is a little note & gift from us at high command\n\n🐵 2 NEW MONKEYS\n⛏️ Digger: tunnels underground, where you can't hurt him, then bursts out right beneath you. watch for the red circle!\n🥁 Drummer: clashes his cymbals to send out three shockwaves in a row\n\n🔔 DOUBLE THE RAID BELLS: earn up to 600 bells per raid window (was 300)\n& more!\n\n❤️ THANK YOU\nthank you for playing, for all your feedback and suggestions, and for surviving a million delays and bugs with us. you've made this year one we'll never forget"
   },
   {
    "p": {
@@ -3517,6 +3799,51 @@
   },
   {
    "p": {
+    "id": "1584955885955747504",
+    "waktu": "2026-12-22T15:28:50.268Z",
+    "game": "ultra-toilet-fight-2",
+    "platform": "roblox",
+    "server": "[📺UTTVM] Alliance Uprising (UTF2) (grup Roblox)",
+    "situs": true,
+    "grup": true,
+    "url": "https://www.roblox.com/communities/172195401/x#!/announcements/e33de829-f4bf-423c-acdd-f3e05a43e460",
+    "cuplikan": "Thanks for your support! Make sure to check our community. And if you didn't, check out UTTVM! We'd be really satisfied if you guys checked out our community and supported us further, it will help us and you might find something new too! (Scroll down below the game description and check it out) UPDA",
+    "kode": []
+   },
+   "teks": "Thanks for your support! Make sure to check our community. And if you didn't, check out UTTVM!\nWe'd be really satisfied if you guys checked out our community and supported us further, it will help us and you might find something new too!\n\n(Scroll down below the game description and check it out)\n\nUPDATE LOG:\n\nUTTV FINALLY ARRIVES \nTSM Rework \nTCM Rework \nTCLM Rework \nUTSM Rework (Heavily unfinished, will be fixed next week, sorry)\nLarge Cameraman Rework\n NEW GAME CHANGING KEYBINDS UI \nMission Modes\nDaily Spin Wheel \nNew UTTV Quest items!\nScientist TV material drop"
+  },
+  {
+   "p": {
+    "id": "1584744485928256058",
+    "waktu": "2026-12-22T01:28:48.574Z",
+    "game": "ultra-toilet-fight-2",
+    "platform": "roblox",
+    "server": "[📺UTTVM] Alliance Uprising (UTF2) (grup Roblox)",
+    "situs": true,
+    "grup": true,
+    "url": "https://www.roblox.com/communities/172195401/x#!/announcements/95fdf53a-ac06-4e63-825a-0df43ddc0ab1",
+    "cuplikan": "📺UTTVM IS OUT GO PLAY, GRIND, AND HAVE FUN!! (Repost sorry) UTTV FINALLY ARRIVES TSM Rework TCM Rework TCLM Rework UTSM Rework (Heavily unfinished, will be fixed next week, sorry) Large Cameraman Rework NEW GAME CHANGING KEYBINDS UI Mission Modes Daily Spin Wheel New UTTV Quest items! Scientist TV ",
+    "kode": []
+   },
+   "teks": "📺UTTVM IS OUT\nGO PLAY, GRIND, AND HAVE FUN!!\n\n(Repost sorry)\n\nUTTV FINALLY ARRIVES \nTSM Rework \nTCM Rework \nTCLM Rework \nUTSM Rework (Heavily unfinished, will be fixed next week, sorry)\nLarge Cameraman Rework\n NEW GAME CHANGING KEYBINDS UI \nMission Modes\nDaily Spin Wheel \nNew UTTV Quest items!\nScientist TV material drop"
+  },
+  {
+   "p": {
+    "id": "1584742303888357042",
+    "waktu": "2026-12-22T01:20:08.335Z",
+    "game": "ultra-toilet-fight-2",
+    "platform": "roblox",
+    "server": "[📺UTTVM] Alliance Uprising (UTF2) (grup Roblox)",
+    "situs": true,
+    "grup": true,
+    "url": "https://www.roblox.com/communities/172195401/x#!/announcements/e7c56f2a-97eb-401b-a267-bbce82497eaf",
+    "cuplikan": "UTTVM IS OUT! 📺 GO PLAY, GRIND, AND HAVE FUN!! UTTV FINALLY ARRIVES TSM Rework TCM Rework TCLM Rework UTSM Rework (Heavily unfinished, will be fixed next week, sorry) Large Cameraman Rework NEW GAME CHANGING KEYBINDS UI Mission Modes Daily Spin Wheel New UTTV Quest items! Scientist TV material drop",
+    "kode": []
+   },
+   "teks": "UTTVM IS OUT! 📺\nGO PLAY, GRIND, AND HAVE FUN!!\n\nUTTV FINALLY ARRIVES \nTSM Rework \nTCM Rework \nTCLM Rework \nUTSM Rework (Heavily unfinished, will be fixed next week, sorry)\nLarge Cameraman Rework\n NEW GAME CHANGING KEYBINDS UI \nMission Modes\nDaily Spin Wheel \nNew UTTV Quest items!\nScientist TV material drop"
+  },
+  {
+   "p": {
     "id": "1585780886551591756",
     "waktu": "2026-12-24T22:07:05.738Z",
     "game": "unread",
@@ -3619,6 +3946,36 @@
     "kode": []
    },
    "teks": "🏝️ WHEELIE LIFE — BIG UPDATE (30+ BIKES, ESCOOTERS)\n🏍️ NEW VEHICLES\nSports bikes with custom engine sounds\n13 new electric scooters\nPedal bikes, including BMX and mountain bikes\nMopeds, including the Aerox\nNew electric dirt bikes\n🌴 NEW MIAMI MAP\nCompletely redesigned city and dealership\nNew roads, mountain routes and riding spots\nRoadside ditches and jumps\nMore detailed buildings and scenery\n🔧 NEW FEATURES & IMPROVEMENTS\nWorking digital dashboards\nImproved wheelie animations and tricks\nNew customization options and parts\nImproved suspension and fender scraping visuals\nMore realistic engine sounds\n⚡ PERFORMANCE & BUG FIXES\nReduced lag, especially on mobile\nFixed road and grass rendering issues\nFixed overlapping parts and visual glitches\nImproved overall performance and stability\nThere's a lot more we haven't mentioned that you'll be able to discover yourself.\nThank you everyone for supporting Wheelie Life and being patient with us. ❤️\nWhich bike are you riding first? 👀"
+  },
+  {
+   "p": {
+    "id": "1586930453745849232",
+    "waktu": "2026-12-28T02:15:03.915Z",
+    "game": "world-tower-defense",
+    "platform": "roblox",
+    "server": "WORLD TOWER DEFENSE [2.0.0] (grup Roblox)",
+    "situs": true,
+    "grup": true,
+    "url": "https://www.roblox.com/communities/288706470/x#!/announcements/13bf0b93-2520-4cfb-8916-8fafbcb947d7",
+    "cuplikan": "UPDATE IS OUT!!! Go play! (Sorry if any issues arise)",
+    "kode": []
+   },
+   "teks": "UPDATE IS OUT!!!\nGo play! (Sorry if any issues arise)"
+  },
+  {
+   "p": {
+    "id": "1585764580922044728",
+    "waktu": "2026-12-24T21:02:18.173Z",
+    "game": "world-tower-defense",
+    "platform": "roblox",
+    "server": "WORLD TOWER DEFENSE [2.0.0] (grup Roblox)",
+    "situs": true,
+    "grup": true,
+    "url": "https://www.roblox.com/communities/288706470/x#!/announcements/e5793bb0-c185-4743-b1a7-7a8f01958539",
+    "cuplikan": "WTD - Release Date!! Hello! Again! The full 2.0.0 Update is set to release somewhere between December 26th and 27th. When it's about to release, an announcement will be made in-game, just to let you know that it's arriving. Prepare yourselves! And to those who celebrate it, have a Merry Christmas!",
+    "kode": []
+   },
+   "teks": "WTD - Release Date!!\nHello! Again!\nThe full 2.0.0 Update is set to release somewhere between December 26th and 27th. When it's about to release, an announcement will be made in-game, just to let you know that it's arriving.\n\nPrepare yourselves! And to those who celebrate it, have a Merry Christmas!"
   },
   {
    "p": {

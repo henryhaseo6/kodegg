@@ -1,57 +1,61 @@
 {
  "v": 1,
  "game": {
-  "roblox:dont-get-kicked": {
-   "nama": "Don't Get Kicked!",
-   "slug": "dont-get-kicked",
-   "pemain": 4824,
-   "jenis": "susulan",
-   "sejak": "2026-12-28T13:47:57.757Z",
+  "roblox:1-stand-evolution": {
+   "nama": "+1 Stand Evolution",
+   "slug": "1-stand-evolution",
+   "pemain": 3149,
+   "jenis": "baru",
+   "sejak": "2026-12-28T14:38:56.163Z",
    "kode": [
     {
-     "code": "WELCOME",
-     "reward": "free money",
-     "resmi": true,
-     "s": "1cd0f5de5c",
-     "putusan": "ok"
-    },
-    {
-     "code": "CHRISTMAS",
-     "reward": "$300",
-     "resmi": true,
-     "s": "d19fe60084",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "Don't Get Kicked! (grup Roblox) (dimasukkan manual)",
-        "waktu": "2026-12-25T21:27:58Z",
-        "url": "https://www.roblox.com/communities/574542910/x#!/announcements/23da461e-3891-4f90-a290-7a5dce79eadf",
-        "teks": "New code to use: CHRISTMAS\nTo claim $300 on the game !"
-       }
-      ]
-     }
-    }
-   ]
-  },
-  "roblox:enter-brainrot": {
-   "nama": "Enter Brainrot",
-   "slug": "enter-brainrot",
-   "pemain": 2447,
-   "jenis": "susulan",
-   "sejak": "2026-12-28T13:47:57.757Z",
-   "kode": [
-    {
-     "code": "Steak",
-     "reward": "1 Mystery Box",
-     "s": "6fdc3dd8e4",
+     "code": "WORLD4",
+     "reward": null,
+     "baru": true,
+     "s": "125e48ad0b",
      "bukti": {
       "sumber": [
        "Roblox Den"
       ],
-      "hadiahSumber": "1 Mystery Box",
       "resmi": []
      }
+    },
+    {
+     "code": "QOL",
+     "reward": "Likely rewards: DIO Coins",
+     "baru": true,
+     "s": "6a05183894",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "Likely rewards: DIO Coins",
+      "resmi": []
+     }
+    },
+    {
+     "code": "WORLD3",
+     "reward": null,
+     "s": "35449a18c5",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "code": "WORLD4",
+     "reward": "",
+     "denSejak": "2026-12-28T14:25:19.655Z",
+     "firstSeenAt": "2026-12-28T14:33:01.553Z",
+     "lemah": true,
+     "date": "2026-12-28T14:25:19.655Z"
+    },
+    {
+     "code": "QOL",
+     "reward": "Likely rewards: DIO Coins",
+     "denSejak": "2026-12-28T01:22:17.175Z",
+     "firstSeenAt": "2026-12-28T02:02:01.281Z",
+     "lemah": true,
+     "date": "2026-12-28T01:22:17.175Z"
     }
    ]
   }
