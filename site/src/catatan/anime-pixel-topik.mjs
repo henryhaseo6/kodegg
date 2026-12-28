@@ -178,8 +178,8 @@ const raidBoss = {
     { nama: "Krampus", id: "Raid Natal sampai 2 Januari. Memberi gems, Ore, XP Scrolls, dan Frost Shards, dengan peluang mendapat Glacier Leash dan fighter Krampus. Tim kuat menyelesaikan Blizzard dalam sekitar 15 detik.", en: "The Christmas raid, until 2 January. It gives gems, Ore, XP Scrolls and Frost Shards, with a chance at the Glacier Leash and the Krampus fighter. Strong teams clear Blizzard in about 15 seconds." },
     { nama: n("Auto atau manual?", "Auto or manual?"),
       butir: {
-        id: ["AUTO RAID mengulang raid sendiri. Cocok untuk farm gems.", "Di mode manual, ketuk kartu unit untuk ultimate dan ketuk kotak di atasnya untuk ability gear.", "Beberapa ultimate bisa ditembakkan bersamaan."],
-        en: ["AUTO RAID repeats the raid by itself. Good for farming gems.", "In manual mode, tap a unit's card for its ultimate and the squares above it for gear abilities.", "You can fire several ultimates at once."],
+        id: ["AUTO RAID mengulang raid sendiri. Cocok untuk farm gems.", "Di mode manual, ketuk kartu unit untuk ultimate dan ketuk kotak di atasnya untuk ability gear.", "Beberapa ultimate bisa ditembakkan bersamaan.", "Main berempat: satu tim memakai 4 Crimson Lioness dengan gear yang sama, dan semuanya main manual. Waktu yang mereka laporkan: Siege Golem sekitar 9,5 sampai 13 detik dan Krampus 15 sampai 18 detik."],
+        en: ["AUTO RAID repeats the raid by itself. Good for farming gems.", "In manual mode, tap a unit's card for its ultimate and the squares above it for gear abilities.", "You can fire several ultimates at once.", "With four players: one team used 4 Crimson Lioness units with the same gear, and everyone played manually. The times they reported: Siege Golem in about 9.5 to 13 seconds and Krampus in 15 to 18 seconds."],
       },
       id: "Panduan pemain memakai manual untuk tim terkuatnya, dan auto untuk tim yang lebih murah.", en: "The player guide uses manual for its strongest team and auto for the cheaper ones." },
     { nama: n("Elemental Rush: elemen timnya", "Elemental Rush: team element"),

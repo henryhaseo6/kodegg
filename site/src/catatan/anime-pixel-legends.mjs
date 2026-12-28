@@ -21,7 +21,12 @@ export default {
       en: "Anime Pixel Legends tier list, a team for every boss, gear, crest and pet order, Awakening Stones and pity.",
     },
   },
-  diperbarui: "2026-12-27T15:33:00Z",
+  diperbarui: "2026-12-28T05:58:00Z",
+  // Penjelasan di "Riwayat perubahan" (lib/log-panduan.mjs); waktu = diperbarui editannya.
+  revisi: [
+    { waktu: "2026-12-28T05:58:00Z", di: ["panduan"], id: "Tim untuk Story World 2, World Boss, dan Guanyin mengikuti versi terbaru panduan pemain Sh1ron3 dan Sascha, 27 Desember.", en: "The teams for World 2 story, World Boss and Guanyin now follow the newest version of the player guide by Sh1ron3 and Sascha, 27 December." },
+    { waktu: "2026-12-28T05:58:00Z", di: ["raids-bosses"], id: "Ditambah: susunan 4 Crimson Lioness untuk main raid berempat.", en: "Added: a line-up of 4 Crimson Lioness units for raids with four players." },
+  ],
   ringkas: {
     id: "Anime Pixel Legends adalah RPG turn-based di Roblox: kumpulkan hero piksel bergaya anime, susun tim, lalu mainkan story, raid, dan wave tanpa akhir. Gamenya dirilis 15 November 2026, dan sebulan kemudian sudah dimainkan lebih dari 1 juta orang sekaligus. Timnya semula hanya dua orang. Pada 10 Desember developer mengumumkan tim yang lebih besar karena gamenya tumbuh terlalu cepat.",
     en: "Anime Pixel Legends is a turn-based RPG on Roblox: collect anime-inspired pixel heroes, build a team, then play story, raids, and endless waves. It launched on 15 November 2026, and a month later more than 1 million people were playing at once. The team started as just two people. On 10 December the developer announced a bigger one, because the game grew too fast for them to keep up.",
