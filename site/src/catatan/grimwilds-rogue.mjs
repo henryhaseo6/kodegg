@@ -33,7 +33,7 @@ export const rogue = {
       en: "Almost all Rogue damage runs through this, so learn this part first.",
       butir: {
         id: [
-          "Bleed bertumpuk sampai 5. Kalau musuh sudah punya 5, Bleed berikutnya memicu Hemorrhage: damage Bleed-nya keluar saat itu juga.",
+          "Bleed bertumpuk sampai 7, atau 5 kalau kamu memakai Floodgate (tooltip-nya menulis batasnya turun 2). Kalau tumpukannya sudah penuh, Bleed berikutnya memicu Hemorrhage: damage Bleed-nya keluar saat itu juga.",
           "Hemorrhage ketiga adalah Major Hemorrhage. Damage-nya paling besar, lalu Bleed di musuh itu habis dan kamu mulai lagi dari nol.",
           "Pisau yang dilempar dari Stealth punya peluang 60% memantul ke satu musuh lain di dekatnya.",
           "Pisau terisi dari awal giliranmu, dodge, Focus, membunuh musuh, dan Hemorrhage kalau kamu punya Surgeon's Roll.",
@@ -41,7 +41,7 @@ export const rogue = {
           "Stack Bleed dihitung bersama satu tim. Teman yang memberi Bleed membantu, tapi bisa juga memicu Hemorrhage sebelum bonusmu siap.",
         ],
         en: [
-          "Bleed stacks up to 5. Once an enemy has 5, the next Bleed sets off a Hemorrhage: the Bleed damage lands right away.",
+          "Bleed stacks up to 7, or 5 with Floodgate (its tooltip lowers the limit by 2). Once the stack is full, the next Bleed sets off a Hemorrhage: the Bleed damage lands right away.",
           "The third Hemorrhage is a Major Hemorrhage. It hits hardest, then the Bleed on that enemy is used up and you start from zero.",
           "Knives thrown from Stealth have a 60% chance to bounce to one other enemy nearby.",
           "Knives come back at the start of your turn, from dodging, Focus and kills, and from Hemorrhages if you own Surgeon's Roll.",
@@ -119,6 +119,7 @@ export const rogue = {
       },
       foto: [
         g("rogue-tree-floodgate", "Urutan skill tree Floodgate dari zutokaka. Dua oath yang dilingkari adalah yang terpenting", "zutokaka's Floodgate skill tree order. The two circled oaths matter most", true),
+        g("rogue-floodgate", "Tooltip Floodgate: Hemorrhage kecil memberi dua tick, tapi batas Bleed turun 2", "The Floodgate tooltip: smaller Hemorrhages tick twice, but the Bleed limit drops by 2", true),
         g("find-the-flow", "Find the Flow: cara mengisi bar Flow", "Find the Flow: how to fill the Flow bar"),
         g("rogue-blade-dance", "Blade Dance: tiap Peak memasukkanmu ke Stealth", "Blade Dance: each Peak slips you into Stealth"),
       ],

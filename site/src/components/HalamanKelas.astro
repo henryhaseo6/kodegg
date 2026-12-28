@@ -15,6 +15,7 @@ import GambarAtas from "./GambarAtas.astro";
 import GameTutup from "./GameTutup.astro";
 import IsiBaris from "./IsiBaris.astro";
 import KartuKelas from "./KartuKelas.astro";
+import RiwayatUbah from "./RiwayatUbah.astro";
 import TanggalBagian from "./TanggalBagian.astro";
 import TabGame from "./TabGame.astro";
 import "../styles/gamepage.css";
@@ -78,8 +79,7 @@ const jsonLd = [
       <div class="gp-main">
         <div class="hk-isi">
           <p class="hk-awal">{bagian.ket[lang]}</p>
-          {cap.bagian(bagian)?.baru && <TanggalBagian lang={lang} cap={cap.bagian(bagian)} />}
-          {bagian.baris.some((b) => cap.baris(bagian, b)) && <p class="hk-sumber">{id ? "Bagian yang ditambah atau diubah belakangan punya tanggalnya sendiri." : "Parts added or changed later have their own date."}</p>}
+          <RiwayatUbah lang={lang} id={game.id} dasar={game.dasar} hal={slug} />
           <dl class="hk-fakta">
             {fakta.map(([nama, x]) => <div><dt>{nama}</dt><dd>{x[lang]}</dd></div>)}
           </dl>

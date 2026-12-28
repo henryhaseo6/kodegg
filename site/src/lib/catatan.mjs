@@ -96,6 +96,8 @@ export const tanggalGame = (id) => {
   if (!cap.has(id)) cap.set(id, tanggalBagian(semuaJejak()[id], CATATAN[id]));
   return cap.get(id);
 };
+/** Tulisan tangan satu game, tanpa perubahan bot. */
+export const catatanAsli = (id) => CATATAN[id] ?? null;
 export const catatanTulis = () => Object.entries(CATATAN);
 export const semuaCatatan = () => Object.keys(CATATAN).map((id) => [id, catatanGame(id)]);
 

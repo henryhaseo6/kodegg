@@ -13,6 +13,7 @@ import HeroGame from "./HeroGame.astro";
 import IsiBaris from "./IsiBaris.astro";
 import KartuKelas from "./KartuKelas.astro";
 import TanggalBagian from "./TanggalBagian.astro";
+import RiwayatUbah from "./RiwayatUbah.astro";
 import TabelAngka from "./TabelAngka.astro";
 import TabGame from "./TabGame.astro";
 import VideoResmi from "./VideoResmi.astro";
@@ -109,7 +110,7 @@ const JENIS = { update: "UPDATE", jadwal: id ? "JADWAL" : "SCHEDULE", event: "EV
       <div class="gp-main">
         <div class="hg-isi">
           <p class="hg-awal">{awal}</p>
-          {["panduan", "event", "karakter"].includes(sub) && cap.ada && <p class="hg-sumber">{id ? "Bagian yang ditambah atau diubah sesudah halaman ini terbit punya tanggalnya sendiri." : "Parts added or changed after this page went up have their own date."}</p>}
+          <RiwayatUbah lang={lang} id={game.id} dasar={game.dasar} hal={sub} />
 
           {sub === "hero" && <HeroGame lang={lang} hero={c.hero} angka={menurutSoal(c.angka, "hero")} milik={c.gambarMilik} />}
 

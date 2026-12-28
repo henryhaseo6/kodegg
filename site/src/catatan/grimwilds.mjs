@@ -14,9 +14,12 @@
 // di 41 utas, sampai 26 Des), termasuk panduan solo Dread 84 milik SecLiQ. Satu modul per class.
 // 26 Des 2026 (sore UTC): tiap class dapat halaman sendiri (grimwilds-kelas.mjs). Halaman Panduan tinggal kartu
 // ke-13 class dan bagian yang berlaku untuk semuanya.
+// 28 Des 2026: jawaban pertanyaan umum dari 20.478 pesan #questions (grimwilds-umum.mjs), koreksi 11 class dari #builds,
+// dan polling gaya monster + Zone 3 dari channel resmi. Gambar polling dari stok gambar, sisanya potongan kartu di dalam game.
 import { g } from "./grimwilds-gambar.mjs";
 import { kelas } from "./grimwilds-kelas.mjs";
 import { wyrmkin } from "./grimwilds-ras.mjs";
+import { berikutnya, istilah, rasPerClass, reroll, ujian } from "./grimwilds-umum.mjs";
 import { party, seal, vow } from "./grimwilds-vow.mjs";
 import { belanja, boss, subclass } from "./grimwilds-wizard.mjs";
 
@@ -33,7 +36,17 @@ export default {
       en: "Full builds for 13 classes with skill tree screenshots, boons, gear and skill orders, plus boss tips and subclass unlocks.",
     },
   },
-  diperbarui: "2026-12-27T19:24:00Z",
+  diperbarui: "2026-12-28T05:16:00Z",
+  // Penjelasan singkat untuk "Riwayat perubahan" di halamannya. `waktu` sama dengan `diperbarui` waktu editannya.
+  revisi: [
+    { waktu: "2026-12-28T05:16:00Z", di: ["panduan"], id: "Lima bagian baru dari pertanyaan yang paling sering muncul di Discord. Dibetulkan: Paladin butuh Warrior level 15 juga, Berserker cuma butuh sekitar 300 damage, dan subclass terbuka begitu boss ujiannya kalah.", en: "Five new parts based on the questions players ask most on Discord. Corrected: Paladin also needs Warrior level 15, Berserker only needs about 300 damage, and a subclass unlocks as soon as you beat its trial boss." },
+    { waktu: "2026-12-28T05:16:00Z", di: ["update"], id: "Catatan The Christmas Update ditulis lengkap, dan polling gaya monster serta gambar Zone 3 ditambahkan.", en: "The Christmas Update notes are now complete, and the mob style poll and Zone 3 pictures were added." },
+    { waktu: "2026-12-28T05:16:00Z", di: ["paladin"], id: "Dibetulkan: Paladin butuh Priest level 25 dan Warrior level 15. Ditambah: Ser Halvard harus tetap hidup di ujiannya.", en: "Corrected: Paladin needs Priest level 25 and Warrior level 15. Added: Ser Halvard has to survive the trial." },
+    { waktu: "2026-12-28T05:16:00Z", di: ["berserker"], id: "Dibetulkan: ujiannya butuh sekitar 300 damage, bukan 500, dan cuma dua dari tiga minigame yang menambah waktu.", en: "Corrected: the trial needs about 300 damage, not 500, and only two of the three minigames add time." },
+    { waktu: "2026-12-28T05:16:00Z", di: ["rogue"], id: "Dibetulkan: Bleed menumpuk sampai 7, atau 5 kalau pakai Floodgate.", en: "Corrected: Bleed stacks up to 7, or 5 with Floodgate." },
+  ],
+  gambarMilik: "Goated Industries",
+  gambarAsal: { id: "dari pengumuman resminya di Discord", en: "comes from its official Discord announcements" },
   kreditGambar: {
     id: "Screenshot di halaman ini diambil pemain dan dibagikan di Discord resmi Grimwilds. Gambar gamenya milik Goated Industries. Ketuk gambar untuk ukuran penuh.",
     en: "The screenshots on this page were taken by players and shared on the official Grimwilds Discord. The game art belongs to Goated Industries. Tap a picture to see it at full size.",
@@ -105,6 +118,7 @@ export default {
       ],
     },
     ...kelas,
+    rasPerClass(kelas),
     {
       judul: { id: "Ras yang paling sering disarankan", en: "Most recommended races" },
       ket: { id: "Dihitung dari 22 build yang ditulis sebelum Christmas Update, ditambah saran dari utas yang lebih baru. Beberapa penulis bilang ras tidak terlalu berpengaruh sampai Dread tinggi.", en: "Counted across 22 builds written before the Christmas Update, plus advice from newer threads. Several authors say race matters little until high Dread." },
@@ -118,6 +132,7 @@ export default {
         ...wyrmkin,
       ],
     },
+    reroll,
     {
       judul: { id: "Gear yang paling sering disarankan", en: "Most recommended gear" },
       ket: { id: "Angkanya jumlah build yang menyebut item itu, dari 22 build yang ditulis sebelum Christmas Update.", en: "The number is how many of the 22 builds name the item. All were written before the Christmas Update." },
@@ -148,6 +163,8 @@ export default {
     vow,
     boss,
     party,
+    istilah,
+    ujian,
     subclass,
     {
       judul: { id: "Perubahan angka di Christmas Update", en: "Balance changes in the Christmas Update" },
@@ -176,6 +193,7 @@ export default {
         { nama: { id: "HP di atas 250", en: "HP above 250" }, id: "Tambahannya dikurangi. 300 HP jadi 293, 350 jadi 327, dan 400 jadi 354.", en: "Gains are reduced. 300 HP becomes 293, 350 becomes 327 and 400 becomes 354." },
       ],
     },
+    berikutnya,
   ],
   lain: [
     {
@@ -264,6 +282,52 @@ export default {
     en: ["Summarised from the announcements on the", "official Grimwilds Discord"],
   },
   update: [
+    { waktu: "2026-12-27T21:04:30Z", diumumkan: "2026-12-27T21:51:39Z", kode: [], url: "https://discord.com/channels/1487106852025270385/1586843144534757611/1586852299064737802",
+      id: ["Polling gaya monster baru dan bocoran Zone 3", "Developer bertanya apakah monsternya boleh ganti gaya, dari kotak-kotak ke model yang lebih halus. Zone 3 mulai dikerjakan beberapa minggu sebelumnya dengan gaya baru itu, dan modelnya belum final."],
+      en: ["New mob style poll and a first look at Zone 3", "The developer asked players whether mobs can move from the blocky look to smoother models. Work on Zone 3 started a couple of weeks earlier in that new style, and none of the models are final."],
+      gambar: { src: "/assets/catatan/grimwilds/zone-3-enemy-768.webp", besar: "/assets/catatan/grimwilds/zone-3-enemy.webp", lebar: 768, tinggi: 432, id: "Bocoran resmi musuh Zone 3 Grimwilds: makhluk hitam berkepala seperti bunga bergigi di reruntuhan merah", en: "Official sneak peek of a Grimwilds Zone 3 enemy: a dark creature with a toothed, flower-like head in red ruins" } },
+    { waktu: "2026-12-27T18:46:58Z", kode: ["50KLIKES"], url: "https://discord.com/channels/1487106852025270385/1487107095747629077/1586817688133701906",
+      id: ["Kode 50K like", "Kode 50KLIKES berlaku 7 hari, sampai 4 Januari pukul 01.46 WIB. Berikutnya keluar di 65 ribu like."],
+      en: ["50K likes code", "The code 50KLIKES lasts 7 days, until 3 January at 18:46 UTC. The next one comes at 65K likes."] },
+    { waktu: "2026-12-25T23:00:38Z", kode: ["20kccubonus"], url: "https://discord.com/channels/1487106852025270385/1581342366084767794/1586156748736176209",
+      id: ["Tampilan shop dan bundle seminggu", "Tampilan shop dirapikan, dan ada bundle baru berisi satu vanity item yang cuma dijual 1 minggu. Kode 20kccubonus dibagikan beberapa menit sesudahnya."],
+      en: ["Shop layout and a one-week bundle", "The shop UI was overhauled a bit, and a new bundle with a vanity item is out for only 1 week. The code 20kccubonus followed a few minutes later."] },
+    { waktu: "2026-12-25T16:01:05Z", kode: ["Christmas"], url: "https://discord.com/channels/1487106852025270385/1487107095747629077/1586053209238151393",
+      id: ["Live event Natal di lobby", "Diadakan 3 kali supaya semua zona waktu kebagian, terakhir pada 26 Desember. Tiap kali ikut dapat hadiah gratis. Kode Christmas dibagikan di hari yang sama."],
+      en: ["Christmas live event in the lobby", "It ran 3 times so every time zone could join, the last one on 26 December. Each visit gave free rewards. The code Christmas was shared the same day."] },
+    { waktu: "2026-12-25T02:24:24Z", kode: [], url: "https://discord.com/channels/1487106852025270385/1581342366084767794/1585845642943533269",
+      id: ["Krampus dilemahkan", "Lonceng di fase Bell sekarang sedikit menyembuhkanmu, dan peluang skull hat dinaikkan. Pemain yang sudah menang di Dread 84 sebelum perubahan ini mendapat skull hat gratis."],
+      en: ["Krampus nerfed", "Bells in the Bell phase now heal you slightly, and the skull hat drops more often. Anyone who beat Dread 84 before this change gets the skull hat for free."] },
+    { waktu: "2026-12-23T09:26:03Z", kode: [], url: "https://discord.com/channels/1487106852025270385/1581342366084767794/1585226979047637064",
+      rincian: {
+        id: ["Lobby: seluruh area luarnya dibuat ulang, dan kamu bisa memancing di sana", "Mercenary: jumlah trait jadi tiga kali lipat, termasuk trait mythic", "Senjata boss: cukup 1 trophy, jadi bisa dibuat saat solo", "Krampus: punya halaman bestiary", "Outfit: Stormslinger dirombak dan Ranger dapat yang baru, yang lama diganti uangnya", "Lanternkeeper: dihapus sementara, pemiliknya dapat refund"],
+        en: ["Lobby: the whole outside area was remade, and you can fish there", "Mercenaries: three times as many traits, including mythic ones", "Boss weapons: 1 trophy is enough, so you can craft them solo", "Krampus: now has a bestiary page", "Outfits: Stormslinger revamped and new ones for Ranger, old ones refunded", "Lanternkeeper: removed for now, owners were refunded"],
+      },
+      id: ["Lobby baru dan trait mercenary", "Lobby bagian luar dibuat ulang, dan mercenary punya jauh lebih banyak trait."],
+      en: ["New lobby and mercenary traits", "The outside of the lobby was remade, and mercenaries have many more traits."] },
+    { waktu: "2026-12-22T20:24:02Z", kode: [], url: "https://discord.com/channels/1487106852025270385/1581342366084767794/1585030176402702351",
+      rincian: {
+        id: ["Serangan beruntun: tidak lagi berhenti kalau musuh mati di tengah jalan", "Great Kindling: ayunan, pukulan, dan tick Witchburn selalu selesai", "Reckless Slashes: tebasan sisanya sekarang benar-benar kena", "Smiting Blow dan Final Judgement: tetap meledakkan Holy Flame saat pukulannya membunuh", "Krampus: arena fase 3 lebih terang"],
+        en: ["Multi-hit moves: no longer stop when the enemy dies partway through", "Great Kindling: always finishes its swings, punch and Witchburn tick", "Reckless Slashes: the leftover slashes are now real hits", "Smiting Blow and Final Judgement: still detonate Holy Flame when the hit kills", "Krampus: the phase 3 arena is brighter"],
+      },
+      id: ["Perbaikan bug", "Serangan beruntun dan beberapa skill class dibetulkan, dan tampilan di HP dirapikan lagi."],
+      en: ["Bug fixes", "Multi-hit moves and several class skills were fixed, and the mobile UI got another round of improvements."] },
+    { waktu: "2026-12-22T15:06:35Z", kode: ["35KLIKES"], url: "https://discord.com/channels/1487106852025270385/1487107095747629077/1584950288647721011",
+      id: ["Kode 35K like", "Kode 35KLIKES berlaku 7 hari, sampai 29 Desember pukul 22.06 WIB. Berikutnya keluar di 50 ribu like."],
+      en: ["35K likes code", "The code 35KLIKES lasts 7 days, until 29 December at 15:06 UTC. The next one comes at 50K likes."] },
+    { waktu: "2026-12-22T03:14:56Z", kode: [], url: "https://discord.com/channels/1487106852025270385/1581342366084767794/1584771196698755083",
+      id: ["Perbaikan di HP", "Poin atribut, kartu boon, dan chat tidak lagi menutupi tombol di camp. Tombol lompat dan tampilan lobby dibuat lebih kecil."],
+      en: ["Mobile fixes", "Attribute points, boon cards and chat no longer cover the controls at camp. The jump button and the lobby UI are smaller."] },
+    { waktu: "2026-12-22T00:23:00Z", kode: [], url: "https://discord.com/channels/1487106852025270385/1581342366084767794/1584727960227676234",
+      id: ["Devourer diperkuat", "Serangan dasarnya memberi 2 Witchburn, dulu 1. Great Kindling punya cooldown 2 turn, dan damage tiap ayunannya naik dari 2,5 ke 3."],
+      en: ["Devourer buffs", "Its basic attack now applies 2 Witchburn instead of 1. Great Kindling has a 2-turn cooldown, and each swing went from 2.5 to 3 damage."] },
+    { waktu: "2026-12-21T22:18:00Z", besar: true, kode: ["GRIMSMAS"], url: "https://discord.com/channels/1487106852025270385/1581342366084767794/1584696516864516168",
+      rincian: {
+        id: ["The Stolen Yule: quest 11 chapter, mulai dari Lucien di lobby", "The Yuletide Terror: super boss dan ending kedua Hollow Below, butuh chapter 11 dan Dread 20", "Quest: quest log baru dan 8 side quest yang memberi Rune dan XP class", "Ironsnout's Mine: gua Rootmaw jadi map penuh dengan boss baru", "Blood Moon Wolf: menggantikan Dire Wolf, dengan fase kedua dan 6 loot baru", "Rootwarren: sekarang 3 jalan dengan camp di dalamnya", "Ras: Wyrmkin dirombak, ditambah Stormscale. Jadescale dan Yulestag cuma sampai 11 Januari", "Devourer: dirombak total, sekarang memakai hammer", "Pity: Mythic dan Legendary diturunkan", "Tampilan: shop, Runekeeper, dan layar ras dibuat ulang, dan HP dapat tata letak baru"],
+        en: ["The Stolen Yule: an 11-chapter quest that starts with Lucien in the lobby", "The Yuletide Terror: a super boss and second ending for the Hollow Below, needs chapter 11 and Dread 20", "Quests: a new quest log and 8 side quests that pay Runes and class XP", "Ironsnout's Mine: Rootmaw's cave became a full map with a new boss", "Blood Moon Wolf: replaces the Dire Wolf, with a second phase and 6 new pieces of loot", "Rootwarren: now 3 roads with camps inside", "Races: Wyrmkin reworked, plus Stormscale. Jadescale and Yulestag only until 11 January", "Devourer: fully reworked, now fights with a hammer", "Pity: lowered for Mythic and Legendary", "Menus: the shop, Runekeeper and race screens were redone, and phones got new layouts"],
+      },
+      id: ["The Christmas Update", "Event Natal, dua boss yang dirombak, sistem quest, dan perubahan angka di banyak class."],
+      en: ["The Christmas Update", "A Christmas event, two rebuilt bosses, a quest system and balance changes for many classes."] },
     { waktu: "2026-12-20T19:35:00Z", kode: ["25KLIKES"],
       id: ["Kode 25K like", "Kode 25KLIKES berlaku 4 hari, sampai 25 Desember pukul 02.35 WIB. Berikutnya keluar di 35 ribu like."],
       en: ["25K likes code", "The code 25KLIKES lasts 4 days, until 24 December at 19:35 UTC. The next one comes at 35K likes."] },

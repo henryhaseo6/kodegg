@@ -167,7 +167,7 @@ export const warrior = {
           "Wide Swing di kiri atas: Tempest, Bladestorm, dan Reaping Spin. Ini tiga node Whirlwind.",
           "Bladework di atas: dua node yang memperkuat Retribution.",
           "Reprisal di kanan bawah: node Grit, batas Grit naik 10%.",
-          "Bear the Brunt, keystone di dekat tengah. Butuh 15 poin di sisi Guardian.",
+          "Bear the Brunt, keystone di dekat tengah. Butuh 15 poin di sisi Guardian. Lewati kalau kamu mengisi cabang Tempo sampai Peak: poinnya tidak cukup untuk keduanya.",
         ],
         en: [
           "Shieldwall at the upper right, the lower node: Guard also shakes off a harmful effect.",
@@ -175,7 +175,7 @@ export const warrior = {
           "Wide Swing at the upper left: Tempest, Bladestorm and Reaping Spin. These are the three Whirlwind nodes.",
           "Bladework at the top: the two nodes that improve Retribution.",
           "Reprisal at the lower right: the Grit node, which raises the Grit limit by 10%.",
-          "Bear the Brunt, the keystone near the centre. It needs 15 points on the Guardian side.",
+          "Bear the Brunt, the keystone near the centre. It needs 15 points on the Guardian side. Skip it if you fill the Tempo branch up to Peak: there are not enough points for both.",
         ],
       },
       butir: {
@@ -214,7 +214,8 @@ export const warrior = {
         ],
       },
       foto: [
-        g("warrior-tree-whirlwind", "Tree Whirlwind dengan catatan mewtwo1690, 19 Desember", "The Whirlwind tree with notes by mewtwo1690, 19 December", true),
+        g("warrior-tree-whirlwind", "Tree Whirlwind mewtwo1690, 19 Desember. Kata pembuatnya sekarang: jangan ambil Bear the Brunt di tree ini, karena totalnya melebihi 35 poin", "mewtwo1690's Whirlwind tree, 19 December. The author now says to leave out Bear the Brunt here, because the total goes over 35 points", true),
+        g("warrior-tree-krampus", "Tree dari pemain yang menamatkan Dread 84 dengan Krampus, 26 Desember: Bear the Brunt, tanpa Tempo", "The tree of a player who cleared Dread 84 with Krampus, 26 December: Bear the Brunt, no Tempo", true),
         g("warrior-reaping-spin", "Tooltip Reaping Spin", "The Reaping Spin tooltip"),
         g("warrior-bladestorm", "Tooltip Bladestorm", "The Bladestorm tooltip"),
       ],
