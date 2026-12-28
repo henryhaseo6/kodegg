@@ -4,7 +4,7 @@
   "roblox:1-stand-evolution": {
    "nama": "+1 Stand Evolution",
    "slug": "1-stand-evolution",
-   "pemain": 3149,
+   "pemain": 3086,
    "jenis": "baru",
    "sejak": "2026-12-28T14:38:56.163Z",
    "kode": [
@@ -56,6 +56,89 @@
      "firstSeenAt": "2026-12-28T02:02:01.281Z",
      "lemah": true,
      "date": "2026-12-28T01:22:17.175Z"
+    }
+   ]
+  },
+  "roblox:the-woods": {
+   "nama": "The Woods",
+   "slug": "the-woods",
+   "pemain": 3136,
+   "jenis": "susulan",
+   "sejak": "2026-12-28T15:15:09.023Z",
+   "kode": [
+    {
+     "code": "3k",
+     "reward": null,
+     "resmi": true,
+     "s": "fbc0040bd5",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "The Woods #announcements (dimasukkan manual)",
+        "waktu": "2026-12-24T17:45:31Z",
+        "url": "https://discord.com/channels/1563026875016544287/1563044810145931364/1585715058447614268",
+        "teks": "New Code: 3k and this is the final one"
+       }
+      ]
+     }
+    },
+    {
+     "code": "2K6K",
+     "reward": "2,000 Credits + Color Crate + Gun Skin Crate",
+     "resmi": true,
+     "s": "9282a3184c",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "The Woods #codes (dimasukkan manual)",
+        "waktu": "2026-12-24T17:00:43Z",
+        "url": "https://discord.com/channels/1563026875016544287/1579264971148234752/1585703785747980360",
+        "teks": "NEW CODES\n2K6K - 2,000 Credits + Color Crate + Gun Skin Crate\nXMAS - 1,500 Credits + Color Crate + Gun Skin Crate\nTELEKINESIS - 1,000 Credits + Gun Skin Crate\nRedeem in Menu > Codes"
+       }
+      ]
+     }
+    },
+    {
+     "code": "XMAS",
+     "reward": "1,500 Credits + Color Crate + Gun Skin Crate",
+     "resmi": true,
+     "s": "3ff38c55f9",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "The Woods #codes (dimasukkan manual)",
+        "waktu": "2026-12-24T17:00:43Z",
+        "url": "https://discord.com/channels/1563026875016544287/1579264971148234752/1585703785747980360",
+        "teks": "NEW CODES\n2K6K - 2,000 Credits + Color Crate + Gun Skin Crate\nXMAS - 1,500 Credits + Color Crate + Gun Skin Crate\nTELEKINESIS - 1,000 Credits + Gun Skin Crate\nRedeem in Menu > Codes"
+       }
+      ]
+     }
+    },
+    {
+     "code": "TELEKINESIS",
+     "reward": "1,000 Credits + Gun Skin Crate",
+     "resmi": true,
+     "s": "9a67b9844d",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "The Woods #codes (dimasukkan manual)",
+        "waktu": "2026-12-24T17:00:43Z",
+        "url": "https://discord.com/channels/1563026875016544287/1579264971148234752/1585703785747980360",
+        "teks": "NEW CODES\n2K6K - 2,000 Credits + Color Crate + Gun Skin Crate\nXMAS - 1,500 Credits + Color Crate + Gun Skin Crate\nTELEKINESIS - 1,000 Credits + Gun Skin Crate\nRedeem in Menu > Codes"
+       }
+      ]
+     }
+    },
+    {
+     "code": "WHOA2KLIKES!",
+     "reward": "Likely rewards: 1 Color Crate, 7,500 Credits and 1 Gun Skin Crate",
+     "s": "3a9f657f9c",
+     "putusan": "ok"
     }
    ]
   }
