@@ -1503,6 +1503,8 @@ export const PENGUMUMAN_MANUAL = [
     // Jamnya tak disebut: dianggap sampai akhir 31 Des UTC.
     { game: "sail-and-sink-simulator", nama: "Sail and Sink Simulator", grup: "32500444", post: "46317de1-991a-4c78-abad-e1804849f516", waktu: "2026-12-24T16:00:28Z", berlaku: "2026-12-31T23:59:59Z", teks: "Use code MERRYCHRISTMAS to receive 200 ANCHORS\nAvailable until December 31st", kode: [{ code: "MERRYCHRISTMAS", reward: "200 ANCHORS" }] },
     { game: "sail-and-sink-simulator", nama: "Sail and Sink Simulator", grup: "32500444", post: "8188869a-1276-4ffb-9eca-c2a45a762072", waktu: "2026-12-19T15:00:09Z", teks: "Redeem code FOURFUNNELS for 150 Anchors!", kode: [{ code: "FOURFUNNELS", reward: "150 Anchors" }] },
+    // Den menulisnya "100million"; ejaan resminya huruf besar.
+    { game: "sail-and-sink-simulator", nama: "Sail and Sink Simulator", grup: "32500444", post: "88a3cd99-2c04-4435-917a-e0e5231e119e", waktu: "2026-11-23T20:18:24Z", teks: "As a little thank you, I added a new code: 100MILLION\nFeel free to redeem it for a bonus reward!", kode: [{ code: "100MILLION" }] },
   ].map(({ nama, grup, post, ...e }) => ({ platform: "roblox", server: `${nama} (grup Roblox)`, url: `https://www.roblox.com/communities/${grup}/x#!/announcements/${post}`, dariTeks: true, ...e })),
   // Deskripsi resmi game di Roblox, dicocokkan dengan teks utuhnya 26 Des 2026. Tanpa url, supaya di situs tetap disebut "deskripsi resmi".
   ...[
