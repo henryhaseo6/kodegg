@@ -4,7 +4,7 @@ import { test } from "node:test";
 import { catatanAsli, catatanTulis } from "../src/lib/catatan.mjs";
 import { gabungRiwayat, kelasGame, riwayatGame } from "../src/lib/halaman-game.mjs";
 import { jejakBaru } from "../src/lib/jejak-panduan.mjs";
-import { MAKS_ACARA, logBaru, logGame, logHalaman, susunAcara, tambahAcara } from "../src/lib/log-panduan.mjs";
+import { MAKS_ACARA, logBaru, logGame, logHalaman, susunAcara, tambahAcara, ubahBesar } from "../src/lib/log-panduan.mjs";
 
 const T0 = "2026-12-20T00:00:00Z", T1 = "2026-12-21T10:00:00Z", T2 = "2026-12-22T11:30:00Z";
 const b = (nama, en) => ({ nama, id: en, en });
@@ -69,4 +69,15 @@ test("log tampil di halaman Panduan, Update, dan per topik, tertutup, dan dicata
   assert.match(baca("HalamanKelas"), /<RiwayatUbah [^>]*hal=\{slug\}/);
   assert.match(baca("RiwayatUbah"), /<details class="ru">/);
   assert.match(readFileSync(new URL("../../worker/jejak-panduan.mjs", import.meta.url), "utf8"), /log-panduan\.json/);
+});
+
+test("perubahan besar: halaman topik baru atau sedikitnya 10 bagian panduan; tambahan kecil dan entri Update tidak", () => {
+  const baris = (n) => Array.from({ length: n }, (_, i) => ["~", `B${i}`, `B${i}`]);
+  const a = (w, h) => ({ w, h }), kecil = a("2026-12-27T00:00Z", { panduan: [["~", "S", "S", baris(9)]], update: Array.from({ length: 12 }, (_, i) => ["+", `U${i}`, `U${i}`]) });
+  const log = (...acara) => ({ terbit: "2026-12-20T00:00Z", acara });
+  assert.equal(ubahBesar(log()), "2026-12-20T00:00Z");
+  assert.equal(ubahBesar(log(kecil)), "2026-12-20T00:00Z");
+  assert.equal(ubahBesar(log(kecil, a("2026-12-26T00:00Z", { panduan: [["~", "S", "S", baris(8)], ["+", "T", "T"]], raids: [["~", "R", "R", baris(1)]] }))), "2026-12-26T00:00Z");
+  assert.equal(ubahBesar(log(a("2026-12-25T00:00Z", { raids: [["+", "Raids", "Raids"]] }))), "2026-12-25T00:00Z", "halaman topik baru");
+  assert.equal(ubahBesar(log(a("2026-12-25T00:00Z", { event: [["+", "E", "E"]], panduan: [["+", "P", "P"]] }))), "2026-12-20T00:00Z", "satu bagian baru saja belum besar");
 });

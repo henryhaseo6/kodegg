@@ -4,7 +4,7 @@
 const { lang, g, lengkap = false, tanggal = false, tingkat = "h3" } = Astro.props;
 const id = lang === "id", Judul = tingkat;
 const LAIN = { event: id ? "Event" : "Events", hero: id ? "Hero" : "Heroes", karakter: id ? "Karakter" : "Characters" };
-const tgl = new Date(g.ubah).toLocaleDateString(id ? "id-ID" : "en-GB", { timeZone: "Asia/Jakarta", day: "numeric", month: "short" });
+const tgl = new Date(tanggal ? g.besar : g.ubah).toLocaleDateString(id ? "id-ID" : "en-GB", { timeZone: "Asia/Jakarta", day: "numeric", month: "short" });
 const TAMPIL = 3, JENIS = g.platform === "roblox" ? "Roblox" : "Mobile";
 ---
 

@@ -24,11 +24,11 @@ test("halaman semua panduan: yang terakhir diperbarui di atas, Roblox dan mobile
 });
 
 test("beranda: enam panduan terpopuler menurut pengunjung, lalu enam terbaru di luar itu", () => {
-  const x = (id, hari, platform = "roblox") => ({ id, platform, dasar: `${platform === "roblox" ? "roblox" : "game"}/${id}`, ubah: `2026-12-${hari}T00:00:00Z` });
+  const x = (id, hari, platform = "roblox") => ({ id, platform, dasar: `${platform === "roblox" ? "roblox" : "game"}/${id}`, ubah: "2026-12-28T00:00:00Z", besar: `2026-12-${hari}T00:00:00Z` });
   const d = [x("a", 10), x("b", 11), x("c", 28), x("d", 13), x("e", 14), x("f", 27), x("g", 16), x("m", 26, "mobile"), x("h", 9)];
   const { terpopuler, terbaru } = panduanBeranda(d, ["roblox/tanpa-panduan", "roblox/g", "game/m", "roblox/c", "roblox/g"]);
   assert.deepEqual(ids(terpopuler), ["g", "m", "c", "a", "b", "d"], "urutan pengunjung dulu, kekurangannya yang teramai, tak ada dobel");
-  assert.deepEqual(ids(terbaru), ["f", "e", "h"], "yang terakhir diperbarui, tanpa yang sudah tampil di atasnya");
+  assert.deepEqual(ids(terbaru), ["f", "e", "h"], "yang terakhir berubah besar, tanpa yang sudah tampil di atasnya");
   assert.deepEqual(panduanBeranda([]), { terpopuler: [], terbaru: [] });
 });
 
