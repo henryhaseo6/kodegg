@@ -7310,3 +7310,14 @@ Kode:
 - **LAUNCH** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
 Catatan AI: Kode LAUNCH tidak menyebut hadiah, jadi hadiah dikosongkan.
 
+## 2026-12-28 11:06 UTC — API (claude-haiku-5-5)
+Dibaca 1 deskripsi · 3 kode · 0 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+### Speed Boat Tsunami · 32 pemain · [deskripsi](https://www.roblox.com/games/75654987823652/)
+Versi 2026-12-28 11:01 UTC · berubah +1/−0 baris
+  + `🚢 Hatch boats to build your fleet`
+Kode:
+- **bitporters** — TERKONFIRMASI — sumber lain menulisnya BITPORTERS → Kode resmi, BITPORTERS jadi ejaan lain
+- **oof** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **eggsplease** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+

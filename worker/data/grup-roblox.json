@@ -1,7 +1,11 @@
 {
- "updatedAt": "2026-12-28T10:05:24.002Z",
+ "updatedAt": "2026-12-28T11:05:21.783Z",
  "v": 1,
  "grup": {
+  "2613928": {
+   "baca": "2026-12-28T11:01:26.632Z",
+   "tertutup": true
+  },
   "2650756": {
    "baca": "2026-12-28T08:23:05.219Z"
   },
@@ -25,6 +29,13 @@
   "3229308": {
    "baca": "2026-12-28T08:23:05.219Z"
   },
+  "3955051": {
+   "baca": "2026-12-28T11:01:26.632Z",
+   "lain": [],
+   "nama": [],
+   "daftarPada": "2026-12-28T11:01:26.632Z",
+   "akhir": "2026-12-23T14:04:32.224Z"
+  },
   "4217910": {
    "baca": "2026-12-28T08:23:05.219Z"
   },
@@ -38,6 +49,17 @@
   "4430841": {
    "baca": "2026-12-28T09:01:36.791Z",
    "akhir": "2026-11-29T01:20:18.087Z"
+  },
+  "4451448": {
+   "baca": "2026-12-28T11:01:26.632Z",
+   "lain": [],
+   "nama": [
+    "Roanoke Testing Grounds",
+    "Roanoke, VA V5 Development",
+    "Roanoke Future Updates"
+   ],
+   "daftarPada": "2026-12-28T11:01:26.632Z",
+   "akhir": "2026-12-26T16:39:57.571Z"
   },
   "4467593": {
    "baca": "2026-12-28T09:01:36.791Z",
@@ -86,8 +108,25 @@
    "baca": "2026-12-28T08:23:05.219Z",
    "akhir": "2026-09-13T04:17:36.461Z"
   },
+  "5288558": {
+   "baca": "2026-12-28T11:01:26.632Z",
+   "akhir": "2026-02-22T13:10:22.225Z"
+  },
   "5307876": {
    "baca": "2026-12-28T10:01:30.531Z"
+  },
+  "5310294": {
+   "baca": "2026-12-28T11:01:26.632Z",
+   "lain": [
+    "[❄️WINTER!] Drive a Longboat"
+   ],
+   "nama": [
+    "[😈] INSANE Troll Tower",
+    "[❄️WINTER!] Drive a Longboat",
+    "Height RNG Test Build"
+   ],
+   "daftarPada": "2026-12-28T11:01:26.632Z",
+   "akhir": "2026-12-27T14:55:57.757Z"
   },
   "5499489": {
    "baca": "2026-12-28T09:01:36.791Z",
@@ -148,6 +187,13 @@
    "daftarPada": "2026-12-28T09:01:36.791Z",
    "akhir": "2026-12-26T23:01:08.668Z"
   },
+  "6617290": {
+   "baca": "2026-12-28T11:01:26.632Z"
+  },
+  "6639766": {
+   "baca": "2026-12-28T11:01:26.632Z",
+   "akhir": "2025-10-31T02:54:08.851Z"
+  },
   "7450839": {
    "baca": "2026-12-28T09:01:36.791Z"
   },
@@ -158,6 +204,10 @@
   "10884667": {
    "baca": "2026-12-28T08:23:05.219Z",
    "tertutup": true
+  },
+  "11214735": {
+   "baca": "2026-12-28T11:01:26.632Z",
+   "akhir": "2026-11-27T18:12:03.102Z"
   },
   "12851171": {
    "baca": "2026-12-28T10:01:30.531Z",
@@ -174,9 +224,20 @@
    "baca": "2026-12-28T08:23:05.219Z",
    "akhir": "2026-10-07T14:05:02.180Z"
   },
+  "13809262": {
+   "baca": "2026-12-28T11:01:26.632Z",
+   "akhir": "2026-11-02T09:34:30.985Z"
+  },
   "14733518": {
    "baca": "2026-12-28T08:23:05.219Z",
    "akhir": "2026-12-12T19:04:58.181Z"
+  },
+  "14765325": {
+   "baca": "2026-12-28T11:01:26.632Z"
+  },
+  "15109848": {
+   "baca": "2026-12-28T11:01:26.632Z",
+   "akhir": "2026-12-05T05:27:25.870Z"
   },
   "15128542": {
    "baca": "2026-12-28T10:01:30.531Z",
@@ -197,12 +258,20 @@
   "15557357": {
    "baca": "2026-12-28T09:01:36.791Z"
   },
+  "16475373": {
+   "baca": "2026-12-28T11:01:26.632Z",
+   "akhir": "2026-10-31T15:45:42.040Z"
+  },
   "16591153": {
    "baca": "2026-12-28T09:01:36.791Z",
    "lain": [],
    "nama": [],
    "daftarPada": "2026-12-28T09:01:36.791Z",
    "akhir": "2026-12-24T00:13:49.415Z"
+  },
+  "16727292": {
+   "baca": "2026-12-28T11:01:26.632Z",
+   "akhir": "2026-12-05T20:28:36.078Z"
   },
   "16790592": {
    "baca": "2026-12-28T09:01:36.791Z",
@@ -213,6 +282,10 @@
   },
   "17140361": {
    "baca": "2026-12-28T10:01:30.531Z"
+  },
+  "17395026": {
+   "baca": "2026-12-28T11:01:26.632Z",
+   "akhir": "2026-08-29T23:14:49.820Z"
   },
   "32004490": {
    "baca": "2026-12-28T09:01:36.791Z",
@@ -287,6 +360,10 @@
    "daftarPada": "2026-12-28T08:23:05.219Z",
    "akhir": "2026-12-26T23:01:26.832Z"
   },
+  "34929966": {
+   "baca": "2026-12-28T11:01:26.632Z",
+   "akhir": "2026-12-04T17:11:04.429Z"
+  },
   "35066405": {
    "baca": "2026-12-28T09:01:36.791Z",
    "akhir": "2026-11-28T01:59:07.286Z"
@@ -301,8 +378,27 @@
   "35562865": {
    "baca": "2026-12-28T10:01:30.531Z"
   },
+  "35639298": {
+   "baca": "2026-12-28T11:01:26.632Z",
+   "lain": [
+    "🔍Mindlock: Escape Room",
+    " 👁️Anomaly: Escape Room",
+    "🌧️ Bring Back The Sun!"
+   ],
+   "nama": [
+    "🔍Mindlock: Escape Room",
+    " 👁️Anomaly: Escape Room",
+    "[🦝] Robber Raccoon",
+    "🌧️ Bring Back The Sun!"
+   ],
+   "daftarPada": "2026-12-28T11:01:26.632Z",
+   "akhir": "2026-12-24T13:13:13.520Z"
+  },
   "35826879": {
    "baca": "2026-12-28T08:23:05.219Z"
+  },
+  "35930951": {
+   "baca": "2026-12-28T11:01:26.632Z"
   },
   "36061010": {
    "baca": "2026-12-28T09:01:36.791Z"
@@ -317,6 +413,10 @@
   "50866685": {
    "baca": "2026-12-28T08:23:05.219Z",
    "akhir": "2026-12-19T22:29:15.337Z"
+  },
+  "55095392": {
+   "baca": "2026-12-28T11:01:26.632Z",
+   "akhir": "2026-12-14T19:01:19.181Z"
   },
   "84540135": {
    "baca": "2026-12-28T10:01:30.531Z",
@@ -336,6 +436,13 @@
   "103629467": {
    "baca": "2026-12-28T10:01:30.531Z"
   },
+  "104428019": {
+   "baca": "2026-12-28T11:01:26.632Z",
+   "lain": [],
+   "nama": [],
+   "daftarPada": "2026-12-28T11:01:26.632Z",
+   "akhir": "2026-12-26T13:50:54.497Z"
+  },
   "131765466": {
    "baca": "2026-12-28T10:01:30.531Z",
    "akhir": "2026-11-07T21:19:26.468Z"
@@ -345,7 +452,7 @@
    "akhir": "2026-12-20T00:34:06.549Z"
   },
   "150958400": {
-   "baca": "2026-12-28T10:01:30.531Z",
+   "baca": "2026-12-28T11:01:26.632Z",
    "lain": [],
    "nama": [],
    "daftarPada": "2026-12-28T10:01:30.531Z",
@@ -358,12 +465,28 @@
    "daftarPada": "2026-12-28T09:01:36.791Z",
    "akhir": "2026-12-24T17:04:34.577Z"
   },
+  "177262775": {
+   "baca": "2026-12-28T11:01:26.632Z"
+  },
   "181417342": {
    "baca": "2026-12-28T10:01:30.531Z",
    "lain": [],
    "nama": [],
    "daftarPada": "2026-12-28T10:01:30.531Z",
    "akhir": "2026-12-26T16:37:41.788Z"
+  },
+  "191691968": {
+   "baca": "2026-12-28T11:01:26.632Z",
+   "lain": [
+    "[ Content Deleted ]"
+   ],
+   "nama": [
+    "[🎉 UPD 2] Steal a Planet",
+    "[ Content Deleted ]",
+    "[🎣]  Fish Eggs from Sea Monsters"
+   ],
+   "daftarPada": "2026-12-28T11:01:26.632Z",
+   "akhir": "2026-12-23T20:31:31.181Z"
   },
   "202809692": {
    "baca": "2026-12-28T09:01:36.791Z",
@@ -387,6 +510,10 @@
   "257996659": {
    "baca": "2026-12-28T09:01:36.791Z",
    "akhir": "2026-11-16T12:07:31.970Z"
+  },
+  "295243602": {
+   "baca": "2026-12-28T11:01:26.632Z",
+   "akhir": "2026-12-18T21:31:29.594Z"
   },
   "328149518": {
    "baca": "2026-12-28T09:01:36.791Z"
@@ -414,8 +541,12 @@
    "daftarPada": "2026-12-28T10:01:30.531Z",
    "akhir": "2026-12-25T09:22:12.733Z"
   },
+  "380415714": {
+   "baca": "2026-12-28T11:01:26.632Z",
+   "akhir": "2026-09-20T15:57:10.455Z"
+  },
   "384199583": {
-   "baca": "2026-12-28T10:01:30.531Z",
+   "baca": "2026-12-28T11:01:26.632Z",
    "lain": [],
    "nama": [
     "[W2🔥] +1 Firepower Per Click"
@@ -423,8 +554,12 @@
    "daftarPada": "2026-12-28T10:01:30.531Z",
    "akhir": "2026-12-25T20:01:12.297Z"
   },
+  "401773929": {
+   "baca": "2026-12-28T11:01:26.632Z",
+   "akhir": "2026-11-22T15:29:25.685Z"
+  },
   "416091513": {
-   "baca": "2026-12-28T09:01:36.791Z",
+   "baca": "2026-12-28T11:01:26.632Z",
    "lain": [],
    "nama": [],
    "daftarPada": "2026-12-28T09:01:36.791Z",
@@ -450,7 +585,7 @@
    "akhir": "2026-12-02T07:52:28.972Z"
   },
   "502476408": {
-   "baca": "2026-12-28T08:23:05.219Z",
+   "baca": "2026-12-28T11:01:26.632Z",
    "lain": [],
    "nama": [
     "Ragdoll Prison Test"
@@ -472,6 +607,17 @@
    "daftarPada": "2026-12-28T08:23:05.219Z",
    "akhir": "2026-12-21T20:58:23.074Z"
   },
+  "548503233": {
+   "baca": "2026-12-28T11:01:26.632Z",
+   "akhir": "2026-11-29T16:00:12.449Z"
+  },
+  "585080988": {
+   "baca": "2026-12-28T11:01:26.632Z",
+   "lain": [],
+   "nama": [],
+   "daftarPada": "2026-12-28T11:01:26.632Z",
+   "akhir": "2026-12-28T00:17:30.742Z"
+  },
   "592761496": {
    "baca": "2026-12-28T09:01:36.791Z",
    "lain": [],
@@ -485,12 +631,30 @@
   "652039724": {
    "baca": "2026-12-28T09:01:36.791Z"
   },
+  "652086025": {
+   "baca": "2026-12-28T11:01:26.632Z",
+   "lain": [],
+   "nama": [],
+   "daftarPada": "2026-12-28T11:01:26.632Z",
+   "akhir": "2026-12-26T00:12:55.176Z"
+  },
   "664494600": {
    "baca": "2026-12-28T10:01:30.531Z",
    "lain": [],
    "nama": [],
    "daftarPada": "2026-12-28T10:01:30.531Z",
    "akhir": "2026-12-25T15:39:13.637Z"
+  },
+  "672339572": {
+   "baca": "2026-12-28T11:01:26.632Z",
+   "lain": [
+    "[❄️] Facecard: Makeup Showdown (Junior)"
+   ],
+   "nama": [
+    "[❄️] Facecard: Makeup Showdown (Junior)"
+   ],
+   "daftarPada": "2026-12-28T11:01:26.632Z",
+   "akhir": "2026-12-25T16:21:16.943Z"
   },
   "675425213": {
    "baca": "2026-12-28T10:01:30.531Z",
@@ -502,6 +666,9 @@
   "723016792": {
    "baca": "2026-12-28T10:01:30.531Z",
    "akhir": "2026-09-30T03:24:10.050Z"
+  },
+  "736421479": {
+   "baca": "2026-12-28T11:01:26.632Z"
   },
   "787941224": {
    "baca": "2026-12-28T10:01:30.531Z",
@@ -539,12 +706,23 @@
    "daftarPada": "2026-12-28T09:01:36.791Z",
    "akhir": "2026-12-25T14:53:20.174Z"
   },
+  "926008949": {
+   "baca": "2026-12-28T11:01:26.632Z",
+   "akhir": "2026-11-14T18:05:38.120Z"
+  },
   "928258378": {
    "baca": "2026-12-28T08:23:05.219Z",
    "akhir": "2026-12-19T19:46:24.434Z"
   },
   "967343167": {
    "baca": "2026-12-28T10:01:30.531Z"
+  },
+  "973045631": {
+   "baca": "2026-12-28T11:01:26.632Z",
+   "lain": [],
+   "nama": [],
+   "daftarPada": "2026-12-28T11:01:26.632Z",
+   "akhir": "2026-12-26T17:48:32.630Z"
   },
   "982021085": {
    "baca": "2026-12-28T09:01:36.791Z",
@@ -613,7 +791,7 @@
     "waktu": "2026-12-25T20:01:12.297Z",
     "game": "1-huss-per-click",
     "platform": "roblox",
-    "server": "[W3🎄] +1 Huss Per Click (grup Roblox)",
+    "server": "+1 Huss Per Click (grup Roblox)",
     "situs": true,
     "grup": true,
     "url": "https://www.roblox.com/communities/384199583/x#!/announcements/4d753fca-4b9e-47ae-a41f-33d848fbc47f",
@@ -632,6 +810,66 @@
     ]
    },
    "teks": "WORLD 3 IS OUT!!!\n🎄UPDATE 5!!!\n\nWORLD 3 IS OUT!\n\nWhat's new:\n\n❄️WORLD 3!\nA whole new winter world with new stages, new balls and new AFK courts!\nFight your way to the final boss... GRANDPA HUSS!\n\n🐾NEW PETS AND EGGS!\nHatch winter pets from the new Present Egg!\nGet Huss Lion, Huss Gorilla and BUFF HUSS from the Golden Huss Egg!\n\n👾LIMITED ITEMS!\nThe Glitch Ball skin and the Glitch Dragon pet are here! Only 500 of each, so be quick!\n\n🎁NEW CODES!\nXMAS = limited Merry Hussmas title!\n3MIL = 2x Wins Potion\n4MIL = 2x Huss Potion\nRedeem them in the Settings menu!\n\nLESS LAG!\nIs your game lagging? Turn on Low Performance Mode in Settings!\n\n❤️Thanks for playing and Merry Hussmas everyone! See you in World 3!"
+  },
+  {
+   "p": {
+    "id": "1586440595592530654",
+    "waktu": "2026-12-26T17:48:32.630Z",
+    "game": "anime-card-farm",
+    "platform": "roblox",
+    "server": "[UPD🎉] Anime Card Farm (grup Roblox)",
+    "situs": true,
+    "grup": true,
+    "url": "https://www.roblox.com/communities/973045631/x#!/announcements/8764a408-5087-4979-a5c0-5959fa387478",
+    "cuplikan": "🎆 UPDATE 28.0 — NEW YEAR UPDATE 📦 NEW CONTENT • 3 new packs: Crusader, Elder & Calamity • 12 new cards + 2 new crafts (with Majestic versions) • Conveyor Level 36: Chainsaw Conveyor • 3 new Limited cards 🎇 NEW YEAR NIGHT • Every hour at :00, for 10 minutes, until January 2 • New Firework Mutation",
+    "kode": []
+   },
+   "teks": "🎆 UPDATE 28.0 — NEW YEAR UPDATE\n📦 NEW CONTENT\n• 3 new packs: Crusader, Elder & Calamity\n• 12 new cards + 2 new crafts (with Majestic versions)\n• Conveyor Level 36: Chainsaw Conveyor\n• 3 new Limited cards\n\n🎇 NEW YEAR NIGHT\n• Every hour at :00, for 10 minutes, until January 2\n• New Firework Mutation: x115 revenue\n• x2 Candy Canes in the Christmas Tower\n• Join 7 nights to unlock the New Year's Party base\n\n🎄 CHRISTMAS EXTENDED\n• Island, Tower, Shop & Pass stay open until January 2\n\n🛠️ QUALITY OF LIFE\n• Lock your Artifacts so you never sell them by mistake\n• MAX button in Card Ascension\n• Bigger Album: up to 40 pages with the Guild Shop\n• USE ALL button for potions\n• Pity follows the card in trades and gifts\n• Server Craft Skip in the Shop\n• Bug fixes"
+  },
+  {
+   "p": {
+    "id": "1586900870593941543",
+    "waktu": "2026-12-28T00:17:30.742Z",
+    "game": "animon",
+    "platform": "roblox",
+    "server": "[UPD] Anímon (grup Roblox)",
+    "situs": true,
+    "grup": true,
+    "url": "https://www.roblox.com/communities/585080988/x#!/announcements/a21fda0f-9356-41d5-8fa5-f76936dd35ae",
+    "cuplikan": "DRAGON BALL + TRADE UPDATE IS OUT!!! Take the train to the new Region!",
+    "kode": []
+   },
+   "teks": "DRAGON BALL + TRADE UPDATE IS OUT!!!\nTake the train to the new Region!"
+  },
+  {
+   "p": {
+    "id": "1586052711210872487",
+    "waktu": "2026-12-25T16:07:13.787Z",
+    "game": "animon",
+    "platform": "roblox",
+    "server": "[UPD] Anímon (grup Roblox)",
+    "situs": true,
+    "grup": true,
+    "url": "https://www.roblox.com/communities/585080988/x#!/announcements/bf1d5411-5601-4129-ab20-823543a13039",
+    "cuplikan": "MARINEFORD + CHRISTMASS BOSS UPDATE IS OUT NOW!!! Things are about to take a turn! Join now!!!",
+    "kode": []
+   },
+   "teks": "MARINEFORD + CHRISTMASS BOSS UPDATE IS OUT NOW!!!\nThings are about to take a turn! Join now!!!"
+  },
+  {
+   "p": {
+    "id": "1585795985668794993",
+    "waktu": "2026-12-24T23:07:05.648Z",
+    "game": "animon",
+    "platform": "roblox",
+    "server": "[UPD] Anímon (grup Roblox)",
+    "situs": true,
+    "grup": true,
+    "url": "https://www.roblox.com/communities/585080988/x#!/announcements/5ec7bab8-37e9-408f-8932-3ca9b5c39500",
+    "cuplikan": "ANIMON UPDATES TOMORROW! Massive story update + A exclusive christmas boss will be dropping tomorrow! Join the event",
+    "kode": []
+   },
+   "teks": "ANIMON UPDATES TOMORROW!\nMassive story update + A exclusive christmas boss will be dropping tomorrow! \nJoin the event"
   },
   {
    "p": {
@@ -656,6 +894,28 @@
   },
   {
    "p": {
+    "id": "1585394446210615650",
+    "waktu": "2026-12-23T20:31:31.181Z",
+    "game": "arrow-a-dragon",
+    "platform": "roblox",
+    "server": "[🐉] Arrow a Dragon (grup Roblox)",
+    "situs": true,
+    "grup": true,
+    "url": "https://www.roblox.com/communities/191691968/x#!/announcements/b56e0474-3568-416d-9628-ee445aa53080",
+    "cuplikan": "🌌 RIFT UPDATE IS LIVE! 5 NEW DRAGONS The biggest event in Arrow a Dragon is here! Every hour at :30 the sky rips open and two rift dragons break out. Shoot one, get pulled through the rifts and fight up to 5 other players for it. Only one player wins the dragon! 🐉 5 new ANOMALY dragons: Centiscyth",
+    "kode": [
+     {
+      "code": "UPDATE"
+     },
+     {
+      "code": "XMAS"
+     }
+    ]
+   },
+   "teks": "🌌 RIFT UPDATE IS LIVE! 5 NEW DRAGONS\nThe biggest event in Arrow a Dragon is here!\n\nEvery hour at :30 the sky rips open and two rift dragons break out. Shoot one, get pulled through the rifts and fight up to 5 other players for it. Only one player wins the dragon!\n\n🐉 5 new ANOMALY dragons: Centiscythe, Checkmate, Palindrome Wyrm, Marionette and the ultra rare Seamripper\n💰 New Rift Slot: up to +400% money\n✨ New shop, new profile and better looking dragons\n🎈 Smoother flying, landing and catching\n📶 Faster loading on phones and slow internet\n\n🎁 CODES: UPDATE, XMAS, 750K\n\nOpen the Events tab and join us at the next rift!"
+  },
+  {
+   "p": {
     "id": "1585427596400494900",
     "waktu": "2026-12-23T22:43:14.802Z",
     "game": "asylum-life",
@@ -668,6 +928,27 @@
     "kode": []
    },
    "teks": "[UPD] ANOMALOUS SANTA BOSS FIGHT, EXCLUSIVE REWARDS, CHRISTMAS QUESTS & MORE\nBOSS FIGHT: ANOMALOUS SANTA\nAnomalous Santa and his elves are rising up, and the asylum needs YOU to stop them!\nStaff teams earn a unique Ignotus morph for the duration of the event!\nTeam up for our first-ever co-op event\nPhase 1: Santa is invincible and floods the asylum with elves – take down his minibosses to break through\nPhase 2: Santa stops hiding behind his elves and starts fighting back\nHas a chance to occur randomly!\n\nEXCLUSIVE REWARDS\nEveryone who takes part receives exclusive limited-time rewards, including boosters, new skins, and titles\nDealing more damage gives you a higher chance of obtaining rare skins!\nThe player who deals the most damage earns a special title and a skin!\n\nFIXES & IMPROVEMENTS\nFixed an issue where having your limbs removed could falsely kick you from the game\nFixed an issue where limbs weren't properly removed\nFixed an issue where voltbolt could heal anomalies\nConsole/mobile lock-on now works on NPCs\nPlus many more!"
+  },
+  {
+   "p": {
+    "id": "1585297058846345229",
+    "waktu": "2026-12-23T14:04:32.224Z",
+    "game": "car-dealership-tycoon",
+    "platform": "roblox",
+    "server": "Car Dealership Tycoon  (grup Roblox)",
+    "situs": true,
+    "grup": true,
+    "url": "https://www.roblox.com/communities/3955051/x#!/announcements/4a2104a3-c16b-47db-837e-cceeee1b5bab",
+    "cuplikan": "Earn Foxzie's Sleigh in NEW Story Mode! 🛷 Story Mode, 5 Limiteds & a NEW Code! 🎄 Santa's Breakdown + 5 Returning Limiteds! 🏎️ Christmas Part 3: Story Mode Is HERE! 🎁 NEW Story Mode, Limiteds & More! ❄️ Save Christmas! Code: HAPPYHOLIDAYS 🛷",
+    "kode": [
+     {
+      "code": "HAPPYHOLIDAYS",
+      "reward": null,
+      "endsAt": null
+     }
+    ]
+   },
+   "teks": "Earn Foxzie's Sleigh in NEW Story Mode! 🛷\nStory Mode, 5 Limiteds & a NEW Code! 🎄\n\nSanta's Breakdown + 5 Returning Limiteds! 🏎️\n\nChristmas Part 3: Story Mode Is HERE! 🎁\n\nNEW Story Mode, Limiteds & More! ❄️\n\nSave Christmas! Code: HAPPYHOLIDAYS 🛷"
   },
   {
    "p": {
@@ -806,6 +1087,21 @@
     ]
    },
    "teks": "CODES\nCurrent codes are:\nMINIUPDATE - 1 hour of 2x Power and 2x Ore and 100 trait rerolls and 100 star shards\nSORRYFORDELAY - 696 Candy\nTYFOR15KCCU - 30 min x2 Power and 30 min x2 Ore\nTRAITS - 500 Trait Rerolls"
+  },
+  {
+   "p": {
+    "id": "1585646533692041525",
+    "waktu": "2026-12-24T13:13:13.520Z",
+    "game": "detective-duck",
+    "platform": "roblox",
+    "server": "[❄️🦆] Detective Duck (grup Roblox)",
+    "situs": true,
+    "grup": true,
+    "url": "https://www.roblox.com/communities/35639298/x#!/announcements/297eee1a-a771-4b25-905b-e2727d15f367",
+    "cuplikan": "🎁 HAPPY HOLIDAYS! 🎁I wish everyone happy holidays, make sure to join detective duck today and tomorrow to collect the last two gifts of the advent calendar, also use the code \" MerryQuackMas \" for a little gift!",
+    "kode": []
+   },
+   "teks": "🎁 HAPPY HOLIDAYS!\n🎁I wish everyone happy holidays,\nmake sure to join detective duck today and tomorrow to collect the last two gifts of the advent calendar,\nalso use the code \" MerryQuackMas \" for a little gift!"
   },
   {
    "p": {
@@ -967,6 +1263,36 @@
     "kode": []
    },
    "teks": "The Dealership Robbery and LIMITED Stardust are here!\nThe Winter Update is out now.\n❄️ New Dealership robbery!\n❄️ LIMITED Stardust Vehicle!\n❄️ Winter Map with new visuals!\n❄️ DRIVE Radio with Kreekcraft!\n❄️ Map weapon pickups! and much more!"
+  },
+  {
+   "p": {
+    "id": "1586174939055712059",
+    "waktu": "2026-12-26T00:12:55.176Z",
+    "game": "jujutsu-civilization",
+    "platform": "roblox",
+    "server": "Jujutsu Civilization [DOMAINS + XMAS]  (grup Roblox)",
+    "situs": true,
+    "grup": true,
+    "url": "https://www.roblox.com/communities/652086025/x#!/announcements/671965de-3518-492d-8637-2881e478271c",
+    "cuplikan": "DOMAINS EXPANSION + XMAS UPDATE OUT NOW! 🤞 DOMAIN EXPANSIONS ARE OUT NOW 🤞 The wait is over. The barrier has dropped. ━━━━━━━━━━━━━━ 👑 Which domain will you master? ▶️ PLAY NOW: https://www.roblox.com/games/140358251544069 💬 Leave us feedback, we read it all!",
+    "kode": []
+   },
+   "teks": "DOMAINS EXPANSION + XMAS UPDATE OUT NOW!\n🤞 DOMAIN EXPANSIONS ARE OUT NOW 🤞\nThe wait is over. The barrier has dropped.\n━━━━━━━━━━━━━━\n👑 Which domain will you master?\n▶️ PLAY NOW:\nhttps://www.roblox.com/games/140358251544069\n💬 Leave us feedback, we read it all!"
+  },
+  {
+   "p": {
+    "id": "1584784674360863778",
+    "waktu": "2026-12-22T04:08:30.243Z",
+    "game": "jujutsu-civilization",
+    "platform": "roblox",
+    "server": "Jujutsu Civilization [DOMAINS + XMAS]  (grup Roblox)",
+    "situs": true,
+    "grup": true,
+    "url": "https://www.roblox.com/communities/652086025/x#!/announcements/ffe77767-9780-426f-98eb-142175bce45e",
+    "cuplikan": "🧠 KENJAKU UPDATE! 🧠\" ''This body will do.\" The greatest body snatcher has arrived in Jujutsu Civilization, and he's got his eyes on the strongest... 👁️ ⚔️ Jump in and check out the new Kenjaku update! 🔗 https://www.roblox.com/games/140358251544069 Thank you all for playing! Leave us feedback, we",
+    "kode": []
+   },
+   "teks": "🧠 KENJAKU UPDATE! 🧠\"\n''This body will do.\"\n\nThe greatest body snatcher has arrived in Jujutsu Civilization, and he's got his eyes on the strongest... 👁️\n⚔️ Jump in and check out the new Kenjaku update!\n🔗 https://www.roblox.com/games/140358251544069\nThank you all for playing! Leave us feedback, we read it all! 🩷"
   },
   {
    "p": {
@@ -1222,6 +1548,21 @@
   },
   {
    "p": {
+    "id": "1586423335783439121",
+    "waktu": "2026-12-26T16:39:57.571Z",
+    "game": "roanoke-va",
+    "platform": "roblox",
+    "server": "[EXHAUST TUNING] Roanoke, VA Driving RP (grup Roblox)",
+    "situs": true,
+    "grup": true,
+    "url": "https://www.roblox.com/communities/4451448/x#!/announcements/26e8b5c5-fff6-4072-91d3-2fee177b6043",
+    "cuplikan": "🚨 EXHAUST TUNING, DRAG TREE TRAILER, LOWRIDERS, REVAMPED AIR SUSPENSION 🏆 LIMITED 915 FLACHBAU RS 🚗 8 NEW CARS 🎶 4 NEW LOWRIDERS 🔥 NEW EXHAUST CUSTOMIZATION 💨 REVAMPED AIR SUSPENSION 🏎️ NEW FERIN 493 GTB & GALOR SR6 AVANT 🔧 MIX & MATCH 3D CAR PARTS 🚦 DRAG TREE TRAILER 🎄 BUY MISSED ADVENT D",
+    "kode": []
+   },
+   "teks": "🚨 EXHAUST TUNING, DRAG TREE TRAILER, LOWRIDERS, REVAMPED AIR SUSPENSION\n🏆 LIMITED 915 FLACHBAU RS\n🚗 8 NEW CARS\n🎶 4 NEW LOWRIDERS\n🔥 NEW EXHAUST CUSTOMIZATION\n💨 REVAMPED AIR SUSPENSION\n🏎️ NEW FERIN 493 GTB & GALOR SR6 AVANT\n🔧 MIX & MATCH 3D CAR PARTS\n🚦 DRAG TREE TRAILER\n🎄 BUY MISSED ADVENT DOORS UNTIL JAN 2\n⚡ TRAILER, STICKER & MANY OTHER FIXES"
+  },
+  {
+   "p": {
     "id": "1586064533297718025",
     "waktu": "2026-12-25T16:54:12.392Z",
     "game": "runaways",
@@ -1270,6 +1611,36 @@
     "kode": []
    },
    "teks": "❗ GIANT SIM EGGMAN + HOLIDAY MEGA SALE 🎄\n❗ CRISIS IN GREEN HILL: Help Sonic and friends gather the Chaos Emeralds, turn Super, and take down Giant Sim Eggman! Complete the event and defeat the boss to earn a SUPER reward!\n🎄 HOLIDAY MEGA SALE: Check out brand-new bundles, including the Big Holiday Bundle and Super Hedgehog Bundle, plus Classic Super Sonic is back on sale!\n◉ COLLECTOR & RUBY EGGS: Both eggs are available now! Hatch them for a chance to unlock Nutcracker Metal Sonic, Ruby Super Sonic, Winter Amy, Ruby Style Tails, and more!\n◉ SUPER HOLIDAY FASTPASS: Collect Tickets to earn Holiday Super Sonic! Holiday Super Shadow is also available to unlock now!"
+  },
+  {
+   "p": {
+    "id": "1586380792647540403",
+    "waktu": "2026-12-26T13:50:54.497Z",
+    "game": "spear-and-hatch",
+    "platform": "roblox",
+    "server": "Spear and Hatch (grup Roblox)",
+    "situs": true,
+    "grup": true,
+    "url": "https://www.roblox.com/communities/104428019/x#!/announcements/8ce10ec9-6500-4d20-a429-7861df0362e1",
+    "cuplikan": "🌌 THE CORRUPTION UPDATE — PART II IS LIVE! 🌌 🌀 WELCOME TO REALM II! 🌍 16 NEW Corrupted Worlds! 🐉 96 NEW Corrupted Creatures! 👁️ NEW ETERNAL Rarity! ⚔️ NEW Storyline & Epic Boss Fights! 🎬 NEW Cinematic Cutscenes & Voice Acting! 🧬 NEW Fusion System & Eclipse Creatures! 🔱 NEW Hunter Guild Spea",
+    "kode": []
+   },
+   "teks": "🌌 THE CORRUPTION UPDATE — PART II IS LIVE! 🌌\n🌀 WELCOME TO REALM II!\n🌍 16 NEW Corrupted Worlds!\n🐉 96 NEW Corrupted Creatures!\n👁️ NEW ETERNAL Rarity!\n⚔️ NEW Storyline & Epic Boss Fights!\n🎬 NEW Cinematic Cutscenes & Voice Acting!\n🧬 NEW Fusion System & Eclipse Creatures!\n🔱 NEW Hunter Guild Spears & Quests!\n💎 NEW Essence Currency!\n🏋️ 18 NEW Training Machines!\n👑 NEW Titles, Auras & Exclusive Rewards!\n🏆 NEW Endgame Challenges & Rare Rewards!\n🎮 CONSOLE SUPPORT IS HERE!\n✨ Tons of Realm I Improvements!\n🚀 Performance Optimizations!\n🛠️ Bug Fixes & QoL Changes!\nOUR BIGGEST UPDATE EVER IS HERE!\nThe portal has opened. Your journey has only just begun... 👁️\nThank you for the incredible support! 💜"
+  },
+  {
+   "p": {
+    "id": "1585063605790822358",
+    "waktu": "2026-12-22T22:36:52.678Z",
+    "game": "spear-and-hatch",
+    "platform": "roblox",
+    "server": "Spear and Hatch (grup Roblox)",
+    "situs": true,
+    "grup": true,
+    "url": "https://www.roblox.com/communities/104428019/x#!/announcements/b08d8e2e-ea6d-4084-ac45-900f3e220d69",
+    "cuplikan": "🌌 THE CORRUPTION UPDATE — PART I IS LIVE! 🌌 ⚔️ COMPLETELY Revamped Throwing Animations! 🥚 NEW Hatching Cinematics & Rarity Reveals! 🔮 NEW Fate Convergence Luck System! 🔥 Revamped Title Auras & Idle Animations! 🏆 NEW Titles Interface & Previews! 🌈 Improved Creature Mutation Effects! 🎵 NEW Sou",
+    "kode": []
+   },
+   "teks": "🌌 THE CORRUPTION UPDATE — PART I IS LIVE! 🌌\n⚔️ COMPLETELY Revamped Throwing Animations!\n🥚 NEW Hatching Cinematics & Rarity Reveals!\n🔮 NEW Fate Convergence Luck System!\n🔥 Revamped Title Auras & Idle Animations!\n🏆 NEW Titles Interface & Previews!\n🌈 Improved Creature Mutation Effects!\n🎵 NEW Sound Effects & Visual Effects!\n📈 20% Faster World Progression!\n🎯 Improved Egg Targeting!\n⚡ NEW Quick Void Throw Button!\n✨ Improved UI Animations!\n📱 MASSIVE Mobile Improvements!\n🚀 MAJOR Performance Optimizations!\n🛠️ Tons of Bug Fixes & QoL Changes!\n🚪 A Mysterious Portal Has Appeared...\nTHIS IS ONLY PART I!\nOur BIGGEST update yet arrives Saturday, December 26!\nThe portal awaits... 👀"
   },
   {
    "p": {

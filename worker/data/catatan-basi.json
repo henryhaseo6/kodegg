@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T10:06:59.216Z",
+ "updatedAt": "2026-12-28T11:06:54.489Z",
  "v": 1,
  "versi": 1,
  "temuan": [
@@ -36,22 +36,18 @@
    ]
   },
   {
-   "id": "1587049082558664689",
-   "game": "wos",
-   "waktu": "2026-12-28T10:06:27.228Z",
-   "url": "https://whiteoutsurvival.wiki",
-   "situs": "whiteoutsurvival.wiki",
+   "id": "1587056885343981721",
+   "game": "steal-an-anime-pack",
+   "waktu": "2026-12-28T10:11:28.423Z",
+   "url": "https://discord.com/channels/1563463451089571970/1581936539355713651/1587050345861742623",
    "poin": [
     {
-     "no": "halaman:baru",
-     "bagian": "Halaman baru",
-     "jenis": "tambahan",
-     "rincian": [
-      "Hero Aurora",
-      "Hero Balor",
-      "Hero Luca"
-     ],
-     "catatan": []
+     "no": "angka6.5",
+     "bagian": "Update 6.5: Krampus Raid, AWAKENINGS, dan event Natal",
+     "teks": "SHENRAN: Dapat 2 bentuk baru: saat dipanggil, peluangnya 10% Crimson dan 1% Eclipse. Dragon Bolls juga jatuh lebih sering, naik x8.",
+     "jenis": "berubah",
+     "kutipan": "BUFFED Dragon Ball drop rates by 4x",
+     "alasan": "Catatan bilang Dragon Bolls naik x8 sejak Update 6.5, tapi pengumuman ini menyebut buff 4x pada peluang drop-nya."
     }
    ]
   }
@@ -877,6 +873,9 @@
   "1587041531100008531": "d194246d44ce",
   "1587047096287236220": "3cd2b7a4d0d3",
   "1587041093986549831": "8d9574fa6f9d",
-  "1587047146761486381": "fabf0a74a209"
+  "1587047146761486381": "fabf0a74a209",
+  "1587052064641523805": "d7b46b668172",
+  "1587056885343981721": "372fba294d61",
+  "1587056942935838782": "9b6fab5cac2b"
  }
 }

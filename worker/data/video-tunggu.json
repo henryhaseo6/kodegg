@@ -1,279 +1,74 @@
 {
  "v": 1,
  "game": {
-  "roblox:arm-wrestle-simulator": {
-   "nama": "Arm Wrestle Simulator",
-   "slug": "arm-wrestle-simulator",
-   "pemain": 2411,
-   "jenis": "baru",
-   "sejak": "2026-12-28T10:07:22.250Z",
+  "roblox:musket-defender": {
+   "nama": "Musket Defender",
+   "slug": "musket-defender",
+   "pemain": 6419,
+   "jenis": "susulan",
+   "sejak": "2026-12-28T11:07:20.594Z",
    "kode": [
     {
-     "code": "xmaseventrip",
-     "reward": "3x Stat Boost for 3 days",
-     "baru": true,
+     "code": "UPDATE4",
+     "reward": "$25,000 and 100 gold",
      "resmi": true,
-     "s": "b3b74cdbfd",
+     "s": "8b67c88511",
+     "bukti": {
+      "sumber": [
+       "Beebom"
+      ],
+      "hadiahSumber": "$25,000 and 100 gold",
+      "resmi": [
+       {
+        "asal": "Musket Defender (grup Roblox) (dimasukkan manual)",
+        "waktu": "2026-12-23T05:50:06Z",
+        "url": "https://www.roblox.com/communities/15128542/x#!/announcements/daf203c1-c693-4d0b-95c5-08fee445392b",
+        "teks": "New codes (Settings > Codes):\nUPDATE4: $25,000 and 100 gold"
+       }
+      ]
+     }
+    },
+    {
+     "code": "SANTAHATS",
+     "reward": "1,000 Santa Hats",
+     "endsAt": "2027-01-07T23:59:59Z",
+     "resmi": true,
+     "s": "0d48116a02",
+     "bukti": {
+      "sumber": [
+       "Beebom"
+      ],
+      "hadiahSumber": "1,000 Santa Hats",
+      "resmi": [
+       {
+        "asal": "Musket Defender (grup Roblox) (dimasukkan manual)",
+        "waktu": "2026-12-23T05:50:06Z",
+        "url": "https://www.roblox.com/communities/15128542/x#!/announcements/daf203c1-c693-4d0b-95c5-08fee445392b",
+        "teks": "New codes (Settings > Codes):\nSANTAHATS: 1,000 Santa Hats, until January 7"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "roblox:dont-get-kicked": {
+   "nama": "Don't Get Kicked!",
+   "slug": "dont-get-kicked",
+   "pemain": 3554,
+   "jenis": "susulan",
+   "sejak": "2026-12-28T11:07:20.594Z",
+   "kode": [
+    {
+     "code": "WELCOME",
+     "reward": "free money",
+     "resmi": true,
+     "s": "1cd0f5de5c",
      "bukti": {
       "sumber": [],
       "resmi": [
        {
-        "asal": "Arm Wrestle Simulator (grup Roblox) (dimasukkan manual)",
-        "waktu": "2026-12-26T16:39:00Z",
-        "url": "https://www.roblox.com/communities/32004490/x#!/announcements/dc547854-67c3-43cb-91a8-a038547f3e51",
-        "teks": "Use code \"xmaseventrip\" for a 3x Stat Boost for 3 days!"
-       }
-      ]
-     }
-    },
-    {
-     "code": "winterwilderness",
-     "reward": "Use for 3x stat boost for 72 hours",
-     "s": "eefc59ea78",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg"
-      ],
-      "hadiahSumber": "Use for 3x stat boost for 72 hours",
-      "resmi": []
-     }
-    },
-    {
-     "code": "elvesunlimited",
-     "reward": "Use for 3x stat boost for 72 hours",
-     "s": "08390ef77e",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg"
-      ],
-      "hadiahSumber": "Use for 3x stat boost for 72 hours",
-      "resmi": []
-     }
-    },
-    {
-     "code": "christmasexpress",
-     "reward": "Use for 3x stat boost for 72 hours",
-     "s": "17d4d0ccd3",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg"
-      ],
-      "hadiahSumber": "Use for 3x stat boost for 72 hours",
-      "resmi": []
-     }
-    },
-    {
-     "code": "turkeykitchen",
-     "reward": "3x Stats (24hours)",
-     "s": "4a2a1f216a",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg",
-       "Roblox Den"
-      ],
-      "hadiahSumber": "3x Stats (24hours)",
-      "resmi": []
-     }
-    },
-    {
-     "code": "turkeyfeast",
-     "reward": "Free Boosts",
-     "s": "be38e2e14e",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg",
-       "Roblox Den"
-      ],
-      "hadiahSumber": "Free Boosts",
-      "resmi": []
-     }
-    },
-    {
-     "code": "iloveturkeys",
-     "reward": "All Stat Boost (3 days)",
-     "s": "df10cfecb1",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg",
-       "Roblox Den"
-      ],
-      "hadiahSumber": "All Stat Boost (3 days)",
-      "resmi": []
-     }
-    },
-    {
-     "code": "goodbyehorseman",
-     "reward": "3x Boost for 1 Week",
-     "s": "91efe23ed7",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg",
-       "Roblox Den"
-      ],
-      "hadiahSumber": "3x Boost for 1 Week",
-      "resmi": []
-     }
-    },
-    {
-     "code": "lespookster",
-     "reward": "3x All Stat Boost (7 days)",
-     "s": "ceaf457289",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg",
-       "Roblox Den"
-      ],
-      "hadiahSumber": "3x All Stat Boost (7 days)",
-      "resmi": []
-     }
-    },
-    {
-     "code": "patientzero",
-     "reward": "Use for 3x stat boost for 72 hours",
-     "s": "c593d0fd2d",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg",
-       "Roblox Den"
-      ],
-      "hadiahSumber": "Use for 3x stat boost for 72 hours",
-      "resmi": []
-     }
-    }
-   ],
-   "titip": [
-    {
-     "code": "xmaseventrip",
-     "reward": "3x Stat Boost for 3 days",
-     "sejak": "2026-12-26T16:39:00.000Z",
-     "resmi": true,
-     "date": "2026-12-26T16:39:00.000Z"
-    }
-   ]
-  },
-  "roblox:destroy-planets-for-powers": {
-   "nama": "Destroy Planets for Powers!",
-   "slug": "destroy-planets-for-powers",
-   "pemain": 12446,
-   "jenis": "susulan",
-   "sejak": "2026-12-28T10:07:22.250Z",
-   "kode": [
-    {
-     "code": "MERRYCHRISTMAS",
-     "reward": "3k snowflakes",
-     "resmi": true,
-     "s": "ea3b3a07db",
-     "bukti": {
-      "sumber": [
-       "Beebom"
-      ],
-      "hadiahSumber": "3k Snowflakes",
-      "resmi": [
-       {
-        "asal": "Destroy Planets for Powers! (grup Roblox) (dimasukkan manual)",
-        "waktu": "2026-12-25T16:28:22Z",
-        "url": "https://www.roblox.com/communities/252738393/x#!/announcements/7c1540eb-6d22-4cca-8307-794219edccbd",
-        "teks": "NEW CODES\nMERRYCHRISTMAS - 3k snowflakes\nMIHUPD - 300 trait rerolls"
-       }
-      ]
-     }
-    },
-    {
-     "code": "MIHUPD",
-     "reward": "300 trait rerolls",
-     "resmi": true,
-     "s": "eb523727b7",
-     "bukti": {
-      "sumber": [
-       "Beebom"
-      ],
-      "hadiahSumber": "300 Trait Rerolls",
-      "resmi": [
-       {
-        "asal": "Destroy Planets for Powers! (grup Roblox) (dimasukkan manual)",
-        "waktu": "2026-12-25T16:28:22Z",
-        "url": "https://www.roblox.com/communities/252738393/x#!/announcements/7c1540eb-6d22-4cca-8307-794219edccbd",
-        "teks": "NEW CODES\nMERRYCHRISTMAS - 3k snowflakes\nMIHUPD - 300 trait rerolls"
-       }
-      ]
-     }
-    },
-    {
-     "code": "MINIUPDATE",
-     "reward": "1 hour of 2x Power and 2x Ore and 100 trait rerolls and 100 star shards",
-     "resmi": true,
-     "s": "aa120455fc",
-     "bukti": {
-      "sumber": [
-       "Beebom"
-      ],
-      "hadiahSumber": "100 Trait Rerolls, 100 Star Shards, x2 Power and x2 Ore for 60 min",
-      "resmi": [
-       {
-        "asal": "Destroy Planets for Powers! (grup Roblox) (dimasukkan manual)",
-        "waktu": "2026-12-22T06:45:15Z",
-        "url": "https://www.roblox.com/communities/252738393/x#!/announcements/b1d9cc9e-3473-4c3b-b9e4-f5da93bf79ee",
-        "teks": "CODES\nCurrent codes are:\nMINIUPDATE - 1 hour of 2x Power and 2x Ore and 100 trait rerolls and 100 star shards\nSORRYFORDELAY - 696 Candy\nTYFOR15KCCU - 30 min x2 Power and 30 min x2 Ore\nTRAITS - 500 Trait Rerolls"
-       }
-      ]
-     }
-    },
-    {
-     "code": "SORRYFORDELAY",
-     "reward": "696 Candy",
-     "resmi": true,
-     "s": "1a83edea76",
-     "bukti": {
-      "sumber": [
-       "Beebom"
-      ],
-      "hadiahSumber": "696 Candy",
-      "resmi": [
-       {
-        "asal": "Destroy Planets for Powers! (grup Roblox) (dimasukkan manual)",
-        "waktu": "2026-12-22T06:45:15Z",
-        "url": "https://www.roblox.com/communities/252738393/x#!/announcements/b1d9cc9e-3473-4c3b-b9e4-f5da93bf79ee",
-        "teks": "CODES\nCurrent codes are:\nMINIUPDATE - 1 hour of 2x Power and 2x Ore and 100 trait rerolls and 100 star shards\nSORRYFORDELAY - 696 Candy\nTYFOR15KCCU - 30 min x2 Power and 30 min x2 Ore\nTRAITS - 500 Trait Rerolls"
-       }
-      ]
-     }
-    },
-    {
-     "code": "TYFOR15KCCU",
-     "reward": "30 min x2 Power and 30 min x2 Ore",
-     "resmi": true,
-     "s": "85df68002a",
-     "bukti": {
-      "sumber": [
-       "Beebom"
-      ],
-      "hadiahSumber": "x2 Power and x2 Ore for 30 min",
-      "resmi": [
-       {
-        "asal": "Destroy Planets for Powers! (grup Roblox) (dimasukkan manual)",
-        "waktu": "2026-12-22T06:45:15Z",
-        "url": "https://www.roblox.com/communities/252738393/x#!/announcements/b1d9cc9e-3473-4c3b-b9e4-f5da93bf79ee",
-        "teks": "CODES\nCurrent codes are:\nMINIUPDATE - 1 hour of 2x Power and 2x Ore and 100 trait rerolls and 100 star shards\nSORRYFORDELAY - 696 Candy\nTYFOR15KCCU - 30 min x2 Power and 30 min x2 Ore\nTRAITS - 500 Trait Rerolls"
-       }
-      ]
-     }
-    },
-    {
-     "code": "TRAITS",
-     "reward": "500 Trait Rerolls",
-     "resmi": true,
-     "s": "5cd336af95",
-     "bukti": {
-      "sumber": [
-       "Beebom"
-      ],
-      "hadiahSumber": "500 Trait Rerolls",
-      "resmi": [
-       {
-        "asal": "Destroy Planets for Powers! (grup Roblox) (dimasukkan manual)",
-        "waktu": "2026-12-22T06:45:15Z",
-        "url": "https://www.roblox.com/communities/252738393/x#!/announcements/b1d9cc9e-3473-4c3b-b9e4-f5da93bf79ee",
-        "teks": "CODES\nCurrent codes are:\nMINIUPDATE - 1 hour of 2x Power and 2x Ore and 100 trait rerolls and 100 star shards\nSORRYFORDELAY - 696 Candy\nTYFOR15KCCU - 30 min x2 Power and 30 min x2 Ore\nTRAITS - 500 Trait Rerolls"
+        "asal": "deskripsi game di Roblox",
+        "teks": "…hrow paper planes, order a pizza or let a chicken loose\n👀 Stop when the teacher turns around\n🔥 Earn chaos and turn it into money\n😈 Unlock 30+ pranks\n🏆 Climb the MOST WANTED leaderboard\n\nSit closer to the teacher for more chaos... if you dare!\n\n🎁 Use code WELCOME for free money!"
        }
       ]
      }
