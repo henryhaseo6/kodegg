@@ -1,5 +1,5 @@
 // Catatan KodeGG untuk Survive Dr Doom (Roblox, grup Highlands St 41864646). Bahan: #announcements, #updates, #codes, dan
-// #common-questions Discord resminya (8 sampai 27 Des 2026: ekspor pemilik situs 25 Des 2026, lalu pengumuman yang dibaca bot; kodenya di
+// #common-questions Discord resminya (8 sampai 28 Des 2026: ekspor pemilik situs 25 Des 2026, lalu pengumuman yang dibaca bot; kodenya di
 // worker/src/pengumuman-manual.mjs), serta deskripsi dan event resminya di Roblox (API publik, 26 Des 2026).
 //
 // Peluang spin, pity, dan level Solstice dibaca dari screenshot layar CLASSES yang dipasang developer di #common-questions 20 Des;
@@ -28,17 +28,12 @@ export default {
   },
   gambarMilik: "Highlands St",
   gambarAsal: t("dari halaman dan event resminya di Roblox", "comes from its official Roblox page and events"),
-  diperbarui: "2026-12-27T12:21:00Z",
+  diperbarui: "2026-12-28T04:22:00Z",
   ringkas: t(
-    "Survive Dr Doom adalah game bertahan hidup di Roblox dari Highlands St. Tiap ronde satu pemain menjadi Dr. Doom, dan yang lain harus bertahan sampai waktunya habis dengan class pahlawan dari spin. Gamenya dibuat 6 November 2026 dan sudah dikunjungi lebih dari 2,7 juta kali. Kodenya memberi Lucky Spin.",
-    "Survive Dr Doom is a Roblox survival game by Highlands St. Each round one player becomes Dr. Doom and everyone else has to last until the timer runs out, using hero classes from spins. It was created on 6 November 2026 and has passed 2.7 million visits. Its codes give Lucky Spins.",
+    "Survive Dr Doom adalah game bertahan hidup di Roblox dari Highlands St. Tiap ronde satu pemain menjadi Dr. Doom, dan yang lain harus bertahan sampai waktunya habis dengan class pahlawan dari spin. Gamenya dibuat 6 November 2026 dan sudah dikunjungi lebih dari 3,1 juta kali. Kodenya memberi Lucky Spin.",
+    "Survive Dr Doom is a Roblox survival game by Highlands St. Each round one player becomes Dr. Doom and everyone else has to last until the timer runs out, using hero classes from spins. It was created on 6 November 2026 and has passed 3.1 million visits. Its codes give Lucky Spins.",
   ),
   mendatang: [
-    {
-      sampai: "2026-12-27T19:00:00Z",
-      id: ["Kode YUKON100 hanya sampai 28 Desember, 02.00 WIB", "Kode ini memberi 5 Lucky Spin dan berlaku sehari saja."],
-      en: ["The YUKON100 code ends on 27 December, 19:00 UTC", "It gives 5 Lucky Spins and lasts for one day only."],
-    },
     {
       sampai: "2027-01-02T19:00:00Z",
       id: ["God of Stories dan Allfather sampai 3 Januari, 02.00 WIB", "Setelah itu kedua class terbatas ini tidak lagi keluar dari spin. Kode ODINBROTHERS dan UPDATE6-15MIN berakhir di jam yang sama."],
@@ -53,9 +48,8 @@ export default {
   ejaan: [
     { kode: "ODINBROTHERS", id: "ODIN dan BROTHERS disambung tanpa spasi", en: "ODIN and BROTHERS joined with no space" },
     { kode: "UPDATE6-15MIN", id: "UPDATE6, tanda hubung, lalu 15MIN, tanpa spasi", en: "UPDATE6, a hyphen, then 15MIN, with no spaces" },
-    { kode: "YUKON100", id: "YUKON lalu angka 100, tanpa spasi", en: "YUKON then the number 100, with no space" },
+    { kode: "15KLIKES", id: "angka 15, huruf K, lalu LIKES tanpa spasi", en: "the number 15, the letter K, then LIKES with no space" },
     { kode: "14KLIKES", id: "angka 14, huruf K, lalu LIKES tanpa spasi", en: "the number 14, the letter K, then LIKES with no space" },
-    { kode: "13KLIKES", id: "angka 13, huruf K, lalu LIKES tanpa spasi", en: "the number 13, the letter K, then LIKES with no space" },
   ],
   ditolak: t(
     "Kode like di game ini cepat mati: tiap kode berakhir begitu like-nya bertambah 2.000 dari angka di namanya. Sejak Update 6 kamu harus player level 5 dulu untuk menukar kode. UPDATE6-15MIN juga meminta kamu bertahan 15 menit di satu server, dan sebagian kode mengharuskan kamu bergabung dengan grup Roblox-nya.",
@@ -115,7 +109,7 @@ export default {
         { nama: "Lucky Spin", id: "Selalu memberi Epic atau lebih tinggi, dengan peluang Mythical 10x.", en: "Always gives Epic or better, with 10x Mythical luck." },
         { nama: t("Pity Mythic", "Mythic pity"), id: "Hitungannya sampai 400.", en: "The counter goes up to 400." },
         { nama: t("Pity Cosmic", "Cosmic pity"), id: "Hitungannya sampai 600.", en: "The counter goes up to 600." },
-        { nama: t("God of Stories dan Allfather", "God of Stories and Allfather"), id: "0,1% di spin biasa dan 2% di Lucky Spin, sampai 2 Januari siang waktu EST.", en: "0.1% on a normal spin and 2% on a Lucky Spin, until the afternoon of 2 January EST." },
+        { nama: t("God of Stories dan Allfather", "God of Stories and Allfather"), id: "0,1% di spin biasa dan 2% di Lucky Spin, sampai event God of Stories berakhir.", en: "0.1% on a normal spin and 2% on a Lucky Spin, until the God of Stories event ends." },
         { nama: t("Class terbatas", "Limited classes"), id: "Tidak bisa dobel: class terbatas yang sudah kamu punya tidak akan keluar lagi.", en: "No duplicates: you can't roll a limited class you already own." },
         { nama: t("Spin gratis", "Free spins"), id: "1 spin tiap 10 menit, ditambah 1 spin kalau kamu memberi like dan bergabung dengan grupnya.", en: "1 spin every 10 minutes, plus 1 spin for liking the game and joining the group." },
       ],
@@ -193,8 +187,8 @@ export default {
   lain: [
     {
       soal: "kode",
-      id: ["Kapan kode like berikutnya keluar?", "Developer mengeluarkan kode baru tiap target like tercapai, dan target berikutnya per 27 Desember adalah 15.000 like. Papan kode resminya menulis batas tiap kode: 13KLIKES berakhir di 15.000 like dan 14KLIKES di 16.000 like. Kami membaca jumlah like-nya tiap jam dan mengarsipkan kode yang sudah lewat batas."],
-      en: ["When does the next like code arrive?", "The developer releases a new code at every like goal, and as of 27 December the next goal is 15,000 likes. The official code board lists when each one ends: 13KLIKES at 15,000 likes and 14KLIKES at 16,000 likes. We read the like count every hour and archive codes that are past their limit."],
+      id: ["Kapan kode like berikutnya keluar?", "Developer mengeluarkan kode baru tiap target like tercapai, dan target berikutnya per 28 Desember adalah 16.000 like. Papan kode resminya menulis batas tiap kode: 14KLIKES berakhir di 16.000 like dan 15KLIKES di 17.000 like. Kami membaca jumlah like-nya tiap jam dan mengarsipkan kode yang sudah lewat batas."],
+      en: ["When does the next like code arrive?", "The developer releases a new code at every like goal, and as of 28 December the next goal is 16,000 likes. The official code board lists when each one ends: 14KLIKES at 16,000 likes and 15KLIKES at 17,000 likes. We read the like count every hour and archive codes that are past their limit."],
     },
     {
       id: ["Solstice hilang? Cek inventory class terbatas", "Developer menulis bahwa Solstice masuk ke Limited Classes, bukan ke daftar class biasa. Buka CLASSES di lobby, lalu tekan Limited Classes. Class terbatas tidak memakan slot biasa dan menjadi milikmu selamanya."],
@@ -219,8 +213,8 @@ export default {
       id: ["Update 6: God of Stories", "Dua class terbatas baru, mode Incursion tanpa Doom, map Asgard, dan rework untuk Arch Sorcerer serta Overmind."],
       en: ["Update 6: God of Stories", "Two new limited classes, the Incursion mode without a Doom, the Asgard map, and reworks for Arch Sorcerer and Overmind."],
       rincian: {
-        id: ["God of Stories dan Allfather: 0,1% di spin biasa dan 2% di Lucky Spin, sampai 2 Januari waktu EST", "Skin crate: Mischief Crate dan Thunder Crate, masing-masing 15 skin dan hanya 5.000 yang tersedia", "Incursion: dua tim bertarung sementara Earth kedua jatuh ke map", "Arch Sorcerer: Mandala Discs dan Sling Ring, lalu Infinite Selves dan Portal Storm di level 3", "Overmind: Legion Strike di tombol X, dan drone bertahan dua kali lebih lama", "Dr Doom: pukulan ketiganya tidak lagi menghentikan jurusmu, kill tidak menambah waktu, dan kill memulihkan setengah dari sebelumnya", "Emote: Walk of Fate di Premium Bundle, dan Call the Thunder di Standard Bundle", "Survivor Only: setting baru supaya kamu tidak pernah terpilih jadi Doom", "Kode: sekarang butuh player level 5", "North Pole Village: tidak lagi muncul di setiap voting map"],
-        en: ["God of Stories and Allfather: 0.1% on a normal spin and 2% on a Lucky Spin, until 2 January EST", "Skin crates: Mischief Crate and Thunder Crate, 15 skins each and only 5,000 of each available", "Incursion: two teams fight while a second Earth falls on the map", "Arch Sorcerer: Mandala Discs and Sling Ring, then Infinite Selves and Portal Storm at level 3", "Overmind: Legion Strike on X, and drones last twice as long", "Dr Doom: his third punch no longer knocks you out of a move, kills give no extra time, and kills heal him half as much", "Emotes: Walk of Fate in the Premium Bundle and Call the Thunder in the Standard Bundle", "Survivor Only: a new setting so you are never picked as Doom", "Codes: now need player level 5", "North Pole Village: no longer in every map vote"],
+        id: ["God of Stories dan Allfather: 0,1% di spin biasa dan 2% di Lucky Spin, sampai event God of Stories berakhir", "Skin crate: Mischief Crate dan Thunder Crate, masing-masing 15 skin dan hanya 5.000 yang tersedia", "Incursion: dua tim bertarung sementara Earth kedua jatuh ke map", "Arch Sorcerer: Mandala Discs dan Sling Ring, lalu Infinite Selves dan Portal Storm di level 3", "Overmind: Legion Strike di tombol X, dan drone bertahan dua kali lebih lama", "Dr Doom: pukulan ketiganya tidak lagi menghentikan jurusmu, kill tidak menambah waktu, dan kill memulihkan setengah dari sebelumnya", "Emote: Walk of Fate di Premium Bundle, dan Call the Thunder di Standard Bundle", "Survivor Only: setting baru supaya kamu tidak pernah terpilih jadi Doom", "Kode: sekarang butuh player level 5", "North Pole Village: tidak lagi muncul di setiap voting map"],
+        en: ["God of Stories and Allfather: 0.1% on a normal spin and 2% on a Lucky Spin, until the God of Stories event ends", "Skin crates: Mischief Crate and Thunder Crate, 15 skins each and only 5,000 of each available", "Incursion: two teams fight while a second Earth falls on the map", "Arch Sorcerer: Mandala Discs and Sling Ring, then Infinite Selves and Portal Storm at level 3", "Overmind: Legion Strike on X, and drones last twice as long", "Dr Doom: his third punch no longer knocks you out of a move, kills give no extra time, and kills heal him half as much", "Emotes: Walk of Fate in the Premium Bundle and Call the Thunder in the Standard Bundle", "Survivor Only: a new setting so you are never picked as Doom", "Codes: now need player level 5", "North Pole Village: no longer in every map vote"],
       } },
     { waktu: "2026-12-26T02:30:00Z", kode: ["12KLIKES"], url: "https://discord.com/channels/1579728667465224235/1579749191628882000/1586209475721826486",
       id: ["12.000 like tercapai", "Kode baru memberi 3 Lucky Spin dan berlaku sampai gamenya mencapai 14.000 like."],
