@@ -86,6 +86,141 @@
     ]
   },
   {
+    "platform": "MOBILE",
+    "id": "gi",
+    "name": "Genshin Impact",
+    "slug": "genshin-impact",
+    "players": 0,
+    "rank": 1000000000,
+    "newCodes": [
+      {
+        "code": "HAPPYNEWYEAR",
+        "reward": "",
+        "firstSeenAt": "2026-12-28T03:32:38.555Z"
+      }
+    ],
+    "activeCount": 21,
+    "fetchedAt": "2026-12-28T04:01:48.233Z",
+    "kodeResmi": [],
+    "allCodes": [
+      "HAPPYNEWYEAR",
+      "AmongSnezhnaya",
+      "TsaritsasCallToArms",
+      "ULBBS93Q1I7R",
+      "IVYY41SS212I",
+      "BDDXLL2RKD9S",
+      "PJ2KEBRAYSRM",
+      "Anastasya",
+      "QYJWFB784MFL",
+      "GS73XIABBB",
+      "QYJWQVRI39BE",
+      "QYJW21ZVV5Z8",
+      "QYJW92K1DS3X",
+      "KHTQ9H12ZRJO",
+      "YSUQJBOHAYII",
+      "QIZSPTZEZGVG",
+      "IVYY6F3FI6ZM",
+      "GS73XOQOTQ",
+      "GS73XANLRT",
+      "GS73XANALH",
+      "GS73XDGELU"
+    ],
+    "displayCodes": [
+      {
+        "code": "HAPPYNEWYEAR",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "IVYY41SS212I",
+        "reward": "Primogem ×60 · Adventurer's Experience ×5",
+        "isNew": false
+      },
+      {
+        "code": "QIZSPTZEZGVG",
+        "reward": "Primogem ×60 · Adventurer's Experience ×5",
+        "isNew": false
+      },
+      {
+        "code": "IVYY6F3FI6ZM",
+        "reward": "Primogem ×60 · Adventurer's Experience ×5",
+        "isNew": false
+      },
+      {
+        "code": "ULBBS93Q1I7R",
+        "reward": "Mora ×10000 · Adventurer's Experience ×10 · Fine Enhancement Ore ×5 · Jueyun Chili Chicken ×5 · Stir-Fried Fish Noodles ×5",
+        "isNew": false
+      },
+      {
+        "code": "AmongSnezhnaya",
+        "reward": "Mora ×20000 · Hero's Wit ×3 · Rimecurrant Ice Cream ×1 · Mint Jelly ×1",
+        "isNew": false
+      },
+      {
+        "code": "TsaritsasCallToArms",
+        "reward": "Primogem ×40 · Mora ×20000 · Hero's Wit ×3",
+        "isNew": false
+      },
+      {
+        "code": "GS73XOQOTQ",
+        "reward": "Mora ×30000 · Hero's Wit ×3 · Mystic Enhancement Ore ×5",
+        "isNew": false
+      },
+      {
+        "code": "GS73XIABBB",
+        "reward": "Mora ×30000 · Hero's Wit ×3 · Mystic Enhancement Ore ×5",
+        "isNew": false
+      },
+      {
+        "code": "GS73XANLRT",
+        "reward": "Mora ×30000 · Hero's Wit ×3 · Mystic Enhancement Ore ×5",
+        "isNew": false
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "HAPPYNEWYEAR",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "IVYY41SS212I",
+        "reward": "Primogem ×60 · Adventurer's Experience ×5",
+        "isNew": false
+      },
+      {
+        "code": "QIZSPTZEZGVG",
+        "reward": "Primogem ×60 · Adventurer's Experience ×5",
+        "isNew": false
+      },
+      {
+        "code": "IVYY6F3FI6ZM",
+        "reward": "Primogem ×60 · Adventurer's Experience ×5",
+        "isNew": false
+      },
+      {
+        "code": "ULBBS93Q1I7R",
+        "reward": "Mora ×10000 · Adventurer's Experience ×10 · Fine Enhancement Ore ×5 · Jueyun Chili Chicken ×5 · Stir-Fried Fish Noodles ×5",
+        "isNew": false
+      },
+      {
+        "code": "AmongSnezhnaya",
+        "reward": "Mora ×20000 · Hero's Wit ×3 · Rimecurrant Ice Cream ×1 · Mint Jelly ×1",
+        "isNew": false
+      },
+      {
+        "code": "TsaritsasCallToArms",
+        "reward": "Primogem ×40 · Mora ×20000 · Hero's Wit ×3",
+        "isNew": false
+      },
+      {
+        "code": "GS73XOQOTQ",
+        "reward": "Mora ×30000 · Hero's Wit ×3 · Mystic Enhancement Ore ×5",
+        "isNew": false
+      }
+    ]
+  },
+  {
     "platform": "ROBLOX",
     "id": "volleyballlegends",
     "name": "Volleyball Legends",
@@ -2127,6 +2262,127 @@
   },
   {
     "platform": "ROBLOX",
+    "id": "survive-dr-doom",
+    "name": "Survive Dr Doom",
+    "displayName": "[UPD‼️] Survive Dr Doom",
+    "slug": "survive-dr-doom",
+    "players": 3803,
+    "redeemNote": {
+      "en": "Press CODES in the lobby and type a code in. You must be level 5 to redeem codes. Some codes need you to be in our Roblox group.",
+      "id": "Tekan CODES di lobby, lalu ketik kodenya. Kamu harus level 5 dulu untuk menukar kode. Sebagian kode mengharuskan kamu bergabung dengan grup Roblox-nya.",
+      "links": [
+        {
+          "label": "Highlands St",
+          "url": "https://www.roblox.com/communities/41864646"
+        }
+      ]
+    },
+    "alias": null,
+    "rank": 3803,
+    "newCodes": [
+      {
+        "code": "14KLIKES",
+        "reward": "3 Lucky Spins",
+        "denSejak": "2026-12-27T15:51:51.102Z",
+        "firstSeenAt": "2026-12-27T16:02:03.608Z",
+        "resmi": true,
+        "date": "2026-12-27T11:13:08.096Z"
+      },
+      {
+        "code": "UPDATE6-15MIN",
+        "reward": "$5,000 Cash + 3 Lucky Spins + 15 Class Spins + 2 Daily Spins",
+        "denSejak": "2026-12-27T02:51:18.701Z",
+        "firstSeenAt": "2026-12-27T03:02:03.516Z",
+        "endsAt": "2027-01-02T19:00:00.000Z",
+        "resmi": true,
+        "date": "2026-12-26T19:00:39.186Z"
+      },
+      {
+        "code": "ODINBROTHERS",
+        "reward": "$5,000 Cash + 2 Lucky Spins + 10 Class Spins + 1 Daily Spin",
+        "denSejak": "2026-12-27T02:51:18.701Z",
+        "firstSeenAt": "2026-12-27T03:02:03.516Z",
+        "endsAt": "2027-01-02T19:00:00.000Z",
+        "resmi": true,
+        "date": "2026-12-26T19:00:39.186Z"
+      },
+      {
+        "code": "15KLIKES",
+        "reward": "3 Lucky Spins",
+        "sejak": "2026-12-28T02:57:54.457Z",
+        "resmi": true,
+        "date": "2026-12-28T02:57:54.457Z"
+      }
+    ],
+    "activeCount": 4,
+    "fetchedAt": "2026-12-28T04:01:59.677Z",
+    "kodeResmi": [
+      "15KLIKES",
+      "14KLIKES",
+      "ODINBROTHERS",
+      "UPDATE6-15MIN"
+    ],
+    "allCodes": [
+      "13KLIKES",
+      "14KLIKES",
+      "UPDATE6-15MIN",
+      "YUKON100",
+      "ODINBROTHERS",
+      "12KLIKES",
+      "11KLIKES",
+      "15KLIKES"
+    ],
+    "displayCodes": [
+      {
+        "code": "15KLIKES",
+        "reward": "3 Lucky Spins",
+        "isNew": true
+      },
+      {
+        "code": "14KLIKES",
+        "reward": "3 Lucky Spins",
+        "isNew": true
+      },
+      {
+        "code": "UPDATE6-15MIN",
+        "reward": "$5,000 Cash + 3 Lucky Spins + 15 Class Spins + 2 Daily Spins",
+        "isNew": true,
+        "endsAt": "2027-01-02T19:00:00.000Z"
+      },
+      {
+        "code": "ODINBROTHERS",
+        "reward": "$5,000 Cash + 2 Lucky Spins + 10 Class Spins + 1 Daily Spin",
+        "isNew": true,
+        "endsAt": "2027-01-02T19:00:00.000Z"
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "15KLIKES",
+        "reward": "3 Lucky Spins",
+        "isNew": true
+      },
+      {
+        "code": "14KLIKES",
+        "reward": "3 Lucky Spins",
+        "isNew": true
+      },
+      {
+        "code": "UPDATE6-15MIN",
+        "reward": "$5,000 Cash + 3 Lucky Spins + 15 Class Spins + 2 Daily Spins",
+        "isNew": true,
+        "endsAt": "2027-01-02T19:00:00.000Z"
+      },
+      {
+        "code": "ODINBROTHERS",
+        "reward": "$5,000 Cash + 2 Lucky Spins + 10 Class Spins + 1 Daily Spin",
+        "isNew": true,
+        "endsAt": "2027-01-02T19:00:00.000Z"
+      }
+    ]
+  },
+  {
+    "platform": "ROBLOX",
     "id": "night-rider",
     "name": "Night Rider",
     "displayName": "[🎁GIFT] Night Rider 🏍️",
@@ -2927,6 +3183,147 @@
       {
         "code": "2000CCU",
         "reward": "50 Clan Spins",
+        "isNew": false
+      }
+    ]
+  },
+  {
+    "platform": "ROBLOX",
+    "id": "hunty-zombies",
+    "name": "Hunty Zombies",
+    "displayName": "[CHRISTMAS!] Hunty Zombie",
+    "slug": "hunty-zombies",
+    "players": 1846,
+    "redeemNote": {
+      "en": "To use codes in Hunty Zombie, you must first have reached at least level 5 in-game.",
+      "links": [],
+      "kind": "syarat"
+    },
+    "alias": null,
+    "rank": 1846,
+    "newCodes": [
+      {
+        "code": "MerryChristmas",
+        "reward": "200 Lucky Spins of each, 100 Traits",
+        "date": "2026-12-27T16:53:32.818Z",
+        "firstSeenAt": "2026-12-27T17:02:03.742Z"
+      },
+      {
+        "code": "KCEvo",
+        "reward": "200 Lucky Spins of each, 100 Traits",
+        "date": "2026-12-27T16:53:32.652Z",
+        "denSejak": "2026-12-27T04:57:02.903Z",
+        "firstSeenAt": "2026-12-27T07:07:32.062Z"
+      },
+      {
+        "code": "GambitXPERSONA",
+        "reward": "200 Lucky Spins of each, 100 Traits",
+        "date": "2026-12-27T16:53:32.484Z",
+        "denSejak": "2026-12-27T04:57:02.903Z",
+        "firstSeenAt": "2026-12-27T07:07:32.062Z"
+      },
+      {
+        "code": "ChristmasSwordRework",
+        "reward": "200 Lucky Spins of each, 100 Traits",
+        "date": "2026-12-27T16:53:32.321Z",
+        "denSejak": "2026-12-27T04:57:02.903Z",
+        "firstSeenAt": "2026-12-27T07:07:32.062Z"
+      }
+    ],
+    "activeCount": 8,
+    "fetchedAt": "2026-12-28T04:01:59.677Z",
+    "kodeResmi": [],
+    "allCodes": [
+      "MerryChristmas",
+      "KCEvo",
+      "GambitXPERSONA",
+      "ChristmasSwordRework",
+      "HappyChristmasHuntyZombies!",
+      "WinterStar!",
+      "NewCampaign!",
+      "NewEndless!"
+    ],
+    "displayCodes": [
+      {
+        "code": "MerryChristmas",
+        "reward": "200 Lucky Spins of each, 100 Traits",
+        "isNew": true
+      },
+      {
+        "code": "KCEvo",
+        "reward": "200 Lucky Spins of each, 100 Traits",
+        "isNew": true
+      },
+      {
+        "code": "GambitXPERSONA",
+        "reward": "200 Lucky Spins of each, 100 Traits",
+        "isNew": true
+      },
+      {
+        "code": "ChristmasSwordRework",
+        "reward": "200 Lucky Spins of each, 100 Traits",
+        "isNew": true
+      },
+      {
+        "code": "HappyChristmasHuntyZombies!",
+        "reward": "200 Spins, 200 Traits",
+        "isNew": false
+      },
+      {
+        "code": "WinterStar!",
+        "reward": "30 Weapon Spins, 20 Lucky Perk Spins, 20 Traits",
+        "isNew": false
+      },
+      {
+        "code": "NewCampaign!",
+        "reward": "30 Weapon Spins, 20 Lucky Perk Spins, 20 Traits",
+        "isNew": false
+      },
+      {
+        "code": "NewEndless!",
+        "reward": "30 Weapon Spins, 20 Lucky Perk Spins, 20 Traits",
+        "isNew": false
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "MerryChristmas",
+        "reward": "200 Lucky Spins of each, 100 Traits",
+        "isNew": true
+      },
+      {
+        "code": "KCEvo",
+        "reward": "200 Lucky Spins of each, 100 Traits",
+        "isNew": true
+      },
+      {
+        "code": "GambitXPERSONA",
+        "reward": "200 Lucky Spins of each, 100 Traits",
+        "isNew": true
+      },
+      {
+        "code": "ChristmasSwordRework",
+        "reward": "200 Lucky Spins of each, 100 Traits",
+        "isNew": true
+      },
+      {
+        "code": "HappyChristmasHuntyZombies!",
+        "reward": "200 Spins, 200 Traits",
+        "isNew": false
+      },
+      {
+        "code": "WinterStar!",
+        "reward": "30 Weapon Spins, 20 Lucky Perk Spins, 20 Traits",
+        "isNew": false
+      },
+      {
+        "code": "NewCampaign!",
+        "reward": "30 Weapon Spins, 20 Lucky Perk Spins, 20 Traits",
+        "isNew": false
+      },
+      {
+        "code": "NewEndless!",
+        "reward": "30 Weapon Spins, 20 Lucky Perk Spins, 20 Traits",
         "isNew": false
       }
     ]
