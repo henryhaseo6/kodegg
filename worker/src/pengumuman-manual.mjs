@@ -1451,7 +1451,7 @@ export const PENGUMUMAN_MANUAL = [
     // Dicocokkan dengan teks utuh event-nya 26 Des 2026: event-nya sampai 2 Jan 20:00 UTC, tanggal berakhir kodenya tak disebut.
     { game: "ragdoll-craft-sandbox", nama: "Ragdoll Craft Sandbox", event: "6317705502920933971", waktu: "2026-12-26T20:00:14Z", teks: "Use code UPDATE6 for 1,000 coins.", kode: [{ code: "UPDATE6", reward: "1,000 coins" }] },
   ].map(({ nama, event, ...e }) => ({ platform: "roblox", server: `${nama} (event Roblox)`, url: `https://www.roblox.com/events/${event}`, dariTeks: true, ...e })),
-  // Pengumuman resmi di grup Roblox developernya, dibaca 28 Des 2026 (src/grup-roblox.mjs). Tanggal berakhir kodenya tak disebut.
+  // Pengumuman resmi di grup Roblox developernya, dibaca 28 Des 2026 (src/grup-roblox.mjs). Tanggal berakhir kodenya tak disebut, kecuali yang diberi `berlaku`.
   ...[
     { game: "deep-fishing", nama: "Deep Fishing", grup: "34744238", post: "1d9bf49d-9931-4b9f-a625-f5ba01f27afd", waktu: "2026-12-27T16:02:39Z", teks: "UPDATE 21 IS HERE!\nCodes: Update21 and Prismreach", kode: [{ code: "Update21" }, { code: "Prismreach" }] },
     { game: "defeat-ragdolls-for-powers", nama: "Defeat Ragdolls for Powers", grup: "297623182", post: "f696e753-4626-4e6a-b39c-7c7013c4660c", waktu: "2026-12-21T17:45:26Z", teks: "NEW CODES\nAVENGERS\nDOOM", kode: [{ code: "AVENGERS" }, { code: "DOOM" }] },

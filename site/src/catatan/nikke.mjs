@@ -42,8 +42,8 @@ const UPDATE = [
     id: ["PC Launcher diperbarui karena masalah domain", "Salah satu domain yang dipakai PC Launcher ternyata tidak dikelola tim NIKKE, jadi diganti dengan domain resmi. Tutup PC Launcher lalu buka lagi supaya update-nya terpasang."],
     en: ["PC Launcher updated over a domain issue", "One of the domains used by the PC Launcher was not managed by the NIKKE team, so it was replaced with an official one. Close the PC Launcher and open it again to apply the update."],
     rincian: {
-      id: ["Menurut pemeriksaan resminya, tidak ada tanda PC Launcher diubah pihak lain atau ancaman keamanan nyata dari domain ini"],
-      en: ["The official investigation found no signs of PC Launcher tampering or any actual security threat from this domain"],
+      id: ["Untuk masalah domain ini, pemeriksaan resminya tidak menemukan tanda PC Launcher diubah pihak lain atau ancaman keamanan nyata"],
+      en: ["For this domain issue, the official investigation found no signs of PC Launcher tampering or any actual security threat"],
     },
   },
   {
@@ -309,14 +309,14 @@ export default {
       en: ["A.C.P.U.! HO HO HOLD IT! ends on 31 December", "The story event, MECHA PATROL DRIFT and the Christmas Village Map login event close at 04:59 (UTC+9)."],
     },
     {
-      sampai: "2026-12-31T02:00:00Z",
-      id: ["New Year Countdown Gift, 28 sampai 31 Desember", "Login untuk mengambil hadiah dari New Year Greeting Mails. Mail dikirim tiap hari pukul 09.00 WIB dan bisa terlambat."],
-      en: ["New Year Countdown Gift, 28 to 31 December", "Log in to claim gifts from New Year Greeting Mails. Mail goes out daily at 11:00 (UTC+9) and may arrive late."],
-    },
-    {
       sampai: "2026-12-31T09:00:00Z",
       id: ["Maintenance 31 Desember, 09.00 sampai 16.00 WIB", "Untuk update versi berikutnya. Siapkan ruang kosong 18 GB di HP, atau 25 GB untuk pemain baru. Lamanya masih bisa berubah."],
       en: ["Maintenance on 31 December, 11:00 to 18:00 (UTC+9)", "For the next version update. Keep 18 GB free on your phone, or 25 GB for new players. The actual length may vary."],
+    },
+    {
+      sampai: "2026-12-31T14:59:00Z",
+      id: ["New Year Countdown Gift, 28 sampai 31 Desember", "Login untuk mengambil hadiah dari New Year Greeting Mails. Mail dikirim tiap hari pukul 09.00 WIB dan bisa terlambat."],
+      en: ["New Year Countdown Gift, 28 to 31 December", "Log in to claim gifts from New Year Greeting Mails. Mail goes out daily at 11:00 (UTC+9) and may arrive late."],
     },
     {
       sampai: "2026-12-31T14:59:00Z",
