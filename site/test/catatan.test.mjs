@@ -299,6 +299,13 @@ test("Half Punch: 2 kode resmi ada di riwayat update, dan angkanya sama di dua b
   for (const t of c.angka) for (const b of t.baris) assert.equal(n(b.id), n(b.en), b.nama.en ?? b.nama);
 });
 
+test("Pull a Seed: angkanya sama di dua bahasa, dan LUCKY tak ditulis sebagai kode aktif", () => {
+  const c = Object.fromEntries(semuaCatatan())["pull-a-seed"], n = (s) => (s.match(/\d[\d.,]*\d|\d/g) ?? []).map((x) => x.replace(/[.,]/g, "")).sort().join(" ");
+  for (const t of c.angka) for (const b of t.baris) assert.equal(n(b.id), n(b.en), b.nama.en ?? b.nama);
+  for (const x of [...c.lain, ...c.update]) assert.equal(n(x.id[1]), n(x.en[1]), x.en[0]);
+  assert.deepEqual(c.update.flatMap((u) => u.kode), ["PULL"]);
+});
+
 test("My Avatar: dua kode resminya sudah habis, ada di riwayat update, dan angkanya sama di dua bahasa", async () => {
   const { pesanManual } = await import("../../worker/src/pengumuman-manual.mjs");
   const id = "my-avatar", c = Object.fromEntries(semuaCatatan())[id], resmi = pesanManual().filter((p) => p.game === id);
