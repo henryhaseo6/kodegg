@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T05:31:49.145Z",
+ "updatedAt": "2026-12-28T06:11:43.762Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -4811,6 +4811,21 @@
    }
   ],
   "gov": [
+   {
+    "id": "1586988317373898875",
+    "waktu": "2026-12-28T06:02:58.882Z",
+    "url": "https://discord.com/channels/946719263866101821/946719766758973460/1586987810714554420",
+    "jenis": "event",
+    "sampai": "2026-12-31",
+    "judul": {
+     "id": "New Year Countdown Gift",
+     "en": "New Year Countdown Gift"
+    },
+    "isi": {
+     "id": "Hadiah hitung mundur Tahun Baru dikirim lewat mail di dalam game setiap hari pukul 11:00 (UTC+9), dari 28 Desember sampai 31 Desember. Cukup login untuk menerima New Year Greeting Mails.",
+     "en": "New Year countdown gifts are sent by in-game mail every day at 11:00 (UTC+9), from 28 December to 31 December. Just log in to receive the New Year Greeting Mails."
+    }
+   },
    {
     "id": "1586678115936116863",
     "waktu": "2026-12-27T09:13:50.339Z",
@@ -14202,7 +14217,8 @@
   "1586965589568528549": "74c8f03124f5",
   "1586969261677613099": "7ca0d3020602",
   "1586975256571289731": "57d97a560d1d",
-  "1586978906596970601": "024bc092ee65"
+  "1586978906596970601": "024bc092ee65",
+  "1586988317373898875": "5a20ed2467e0"
  },
  "ditahan": []
 }
