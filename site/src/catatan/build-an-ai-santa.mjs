@@ -6,8 +6,8 @@ import { g, t } from "./build-an-ai-gambar.mjs";
 export const santa = {
   judul: t("Panduan Santa's Workshop", "Santa's Workshop guide"),
   ket: t(
-    "Data center kedua di North Pole untuk event Natal: urutan upgrade, jawaban lost letters, syarat tiap bell, dan isi Santa's shop. Angkanya dari layar game di screenshot pemain, 24 sampai 26 Desember 2026.",
-    "A second data center at the North Pole for the Christmas event: upgrade order, lost letter answers, what each bell needs, and what Santa's shop sells. The numbers come from game screens in player screenshots, 24 to 26 December 2026.",
+    "Data center kedua di North Pole untuk event Natal: urutan upgrade, jawaban lost letters, syarat tiap bell, dan isi Santa's shop. Angkanya dari layar game di screenshot pemain, 24 sampai 28 Desember 2026.",
+    "A second data center at the North Pole for the Christmas event: upgrade order, lost letter answers, what each bell needs, and what Santa's shop sells. The numbers come from game screens in player screenshots, 24 to 28 December 2026.",
   ),
   baris: [
     {
@@ -17,19 +17,20 @@ export const santa = {
       butir: {
         id: [
           "27 Desember, 00:00 UTC: server Corbel E8 Candy Cane hilang dari Santa's shop.",
-          "29 Desember, 00:00 UTC: EXTRA ELVES datang. Sejak itu hall 1 sampai 3 bekerja dua kali lebih cepat.",
           "2 Januari, 00:00 UTC: Santa's Sack hilang dari Santa's shop.",
+          "5 Januari, 00:00 UTC: LAST PUSH mulai. Isinya belum diketahui. Di layar seorang pemain, baris ini menggantikan EXTRA ELVES, yang tadinya tertulis untuk 29 Desember dan mempercepat hall 1 sampai 3.",
           "8 Januari, 00:00 UTC: workshop tutup.",
           "Bell masih bisa dibunyikan selama 7 hari sesudahnya, jadi sampai 15 Januari.",
         ],
         en: [
           "27 December, 00:00 UTC: the Corbel E8 Candy Cane server leaves Santa's shop.",
-          "29 December, 00:00 UTC: EXTRA ELVES arrive. From then on halls 1 to 3 work twice as fast.",
           "2 January, 00:00 UTC: Santa's Sack leaves Santa's shop.",
+          "5 January, 00:00 UTC: LAST PUSH starts. What it does is not known yet. On one player's screen this line has replaced EXTRA ELVES, which was listed for 29 December and sped up halls 1 to 3.",
           "8 January, 00:00 UTC: the workshop closes.",
           "Bells can still be rung for 7 days after that, so until 15 January.",
         ],
       },
+      foto: [g("last-push", "Papan acara pada 27 Desember: LAST PUSH mulai 8 hari 2 jam lagi", "The event board on 27 December: LAST PUSH starts in 8 days 2 hours")],
     },
     {
       nama: t("Cara masuk dan keluar", "Getting in and out"),
@@ -84,14 +85,14 @@ export const santa = {
           "List Room: terbuka di 32K gift. Mesinnya List Checker, dengan 4 bay. Bell di 8M gift.",
           "Sorting Floor: terbuka di 8M gift. Mesinnya Gift Matcher, dengan 6 bay. Bell di 290M gift.",
           "Sleigh Hall: terbuka di 290M gift. Bell di 2.2B gift.",
-          "Pemain tercepat yang kami lihat sampai di Sorting Floor sekitar 6 jam sesudah event dibuka. Jumlah tertinggi yang kami lihat 159M gift, pada 26 Desember.",
+          "Pemain tercepat yang kami lihat sampai di Sorting Floor sekitar 6 jam sesudah event dibuka. Jumlah tertinggi yang disebut pemain: sekitar 900M dan 1B gift, pada 28 Desember.",
         ],
         en: [
           "Mailroom: open from the start. Its machine is the Letter Reader. Bell at 32K gifts.",
           "List Room: opens at 32K gifts. Its machine is the List Checker, with 4 bays. Bell at 8M gifts.",
           "Sorting Floor: opens at 8M gifts. Its machine is the Gift Matcher, with 6 bays. Bell at 290M gifts.",
           "Sleigh Hall: opens at 290M gifts. Bell at 2.2B gifts.",
-          "The fastest player we saw reached the Sorting Floor about 6 hours after the event opened. The highest total we saw was 159M gifts, on 26 December.",
+          "The fastest player we saw reached the Sorting Floor about 6 hours after the event opened. The highest totals players mention are about 900M and 1B gifts, on 28 December.",
         ],
       },
       foto: [
@@ -374,9 +375,26 @@ export const santa = {
       foto: [g("santa-roundabout", "Bundaran tempat Santa berhenti", "The roundabout where Santa stops")],
     },
     {
+      nama: "Corbel E8 Gingerbread",
+      id: "Pengganti Candy Cane di Santa's shop sejak 27 Desember. Batasnya dihitung terpisah.",
+      en: "It took the place of the Candy Cane in Santa's shop on 27 December, and its limit is counted separately.",
+      butir: {
+        id: [
+          "Paling banyak 32, dan Candy Cane yang sudah kamu punya tidak ikut dihitung.",
+          "Harganya ikut pendapatanmu. Seorang pemain dengan pendapatan $18.6B per menit melihat harga hampir $100B.",
+          "Pendapatannya naik sedikit sesudah membeli satu, kata pemain yang sama.",
+        ],
+        en: [
+          "32 at most, and the Candy Cane servers you already own do not count towards it.",
+          "The price follows your income. One player who earns $18.6B a minute saw a price of almost $100B.",
+          "Their income went up a little after buying one, the same player says.",
+        ],
+      },
+    },
+    {
       nama: "Corbel E8 Candy Cane",
-      id: "Server siap pakai dengan 8 kartu Varro Candy Cane 8800. Compute-nya 70.400 TF, sedangkan E8 dengan 8 Varro Ember 6400 punya 51.200 TF. Dijual sampai 27 Desember pukul 00:00 UTC (jam tujuh pagi WIB).",
-      en: "A ready-built server with 8 Varro Candy Cane 8800 cards. It has 70,400 TF of compute, against 51,200 TF for an E8 with 8 Varro Ember 6400 cards. On sale until 27 December at 00:00 UTC.",
+      id: "Server siap pakai dengan 8 kartu Varro Candy Cane 8800. Compute-nya 70.400 TF, sedangkan E8 dengan 8 Varro Ember 6400 punya 51.200 TF. Penjualannya berakhir 27 Desember pukul 00:00 UTC (jam tujuh pagi WIB).",
+      en: "A ready-built server with 8 Varro Candy Cane 8800 cards. It has 70,400 TF of compute, against 51,200 TF for an E8 with 8 Varro Ember 6400 cards. Its sale ended on 27 December at 00:00 UTC.",
       butir: {
         id: [
           "Harganya 5 menit pendapatanmu, jadi berbeda untuk tiap pemain.",
@@ -477,8 +495,8 @@ export const santa = {
     },
     {
       nama: t("Yang belum kami ketahui", "What we do not know yet"),
-      id: "Sampai 26 Desember, tidak ada pemain di bahan kami yang sudah masuk Sleigh Hall.",
-      en: "As of 26 December, no player in our material had reached the Sleigh Hall.",
+      id: "Dua pemain sudah jauh melewati 290M gift, jadi Sleigh Hall mestinya terbuka untuk mereka. Tapi belum ada yang membagikan layarnya.",
+      en: "Two players are well past 290M gifts, so the Sleigh Hall should be open for them. But nobody has shared a screen of it yet.",
       butir: {
         id: [
           "Nama dan harga mesin di Sleigh Hall.",

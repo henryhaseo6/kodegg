@@ -45,17 +45,19 @@ export const luncur = {
         id: [
           "Angka RATED adalah batas amannya: 8 dengan desain standar dan 5 dengan Glider.",
           "Dua kotak bergaris sesudahnya boleh diisi, tapi tiap kerusakan jadi lebih mungkin terjadi: x1.5 untuk kotak pertama dan x2 untuk yang kedua.",
+          "Muatan berlebih juga menambah bahan bakar. Satu layar dengan rated 8 menunjukkan $110B untuk 10 pallet, sedangkan layar lain $70B untuk 8.",
           "\"Take one off\" mengeluarkan pallet. Tombol ini mati selama kru masih memuat atau roketnya di pad.",
           "Tulisan OVER THE RATING selalu tampil, jadi belum tentu muatanmu berlebih.",
         ],
         en: [
           "The RATED number is the safe limit: 8 with the standard designs and 5 with the Glider.",
           "The two striped squares after it can be filled, but every fault is then more likely to go off: x1.5 for the first one and x2 for the second.",
+          "Extra pallets burn more fuel too. One screen rated for 8 shows $110B with 10 aboard, while another shows $70B with 8.",
           "\"Take one off\" removes a pallet. The button is off while the crew is still loading or the rocket is on the pad.",
           "The words OVER THE RATING are always there, so they do not mean you loaded too much.",
         ],
       },
-      foto: [g("cargo-bay", "Core kit yang sudah dimuat penuh: 8 aboard, rated 8", "A fully loaded core kit: 8 aboard, rated 8")],
+      foto: [g("cargo-bay", "Core kit yang sudah dimuat penuh: 8 aboard, rated 8", "A fully loaded core kit: 8 aboard, rated 8"), g("over-rating", "Rated 8 dengan 10 pallet: bahan bakarnya $110B", "Rated for 8 with 10 pallets aboard: the fuel is $110B")],
     },
     {
       nama: t("Kalau muatannya macet", "If loading gets stuck"),
@@ -105,19 +107,19 @@ export const luncur = {
     },
     {
       nama: t("Kapan aman meluncur", "When it is safe to launch"),
-      id: "Banyak pemain menunggu sampai 100 untuk cargo dan 98 untuk booster. Itu angka tertinggi yang terlihat di layar mereka.",
-      en: "Many players wait for 100 on cargo and 98 on the booster. Those are the highest numbers seen on their screens.",
+      id: "Banyak pemain menunggu sampai 100 untuk cargo dan 98 untuk booster. Angka booster tertinggi yang kami lihat di layar adalah 99.",
+      en: "Many players wait for 100 on cargo and 98 on the booster. The highest booster number we have seen on a screen is 99.",
       butir: {
         id: [
           "Angka cargo naik lewat inspeksi, perbaikan, dan static fire.",
           "Angka booster naik lewat landing practice, dan ikut turun kalau roketnya masih berisiko.",
-          "Peluang tinggi tetap bukan jaminan. Booster pernah meleset di 92, 94, dan 98, dan satu cargo hilang di 91.",
+          "Peluang tinggi tetap bukan jaminan. Booster pernah meleset di 92, 94, 98, dan bahkan 99, dan satu cargo hilang di 91.",
           "Cara meluncur: tekan \"Lift the cover\", lalu tahan tombolnya sampai penuh. Hitungannya 30 detik dan tidak bisa dihentikan lagi.",
         ],
         en: [
           "The cargo number goes up with inspections, repairs and static fires.",
           "The booster number goes up with landing practice, and drops when the rocket itself still carries risk.",
-          "High odds are still no guarantee. Boosters have missed at 92, 94 and 98, and one cargo was lost at 91.",
+          "High odds are still no guarantee. Boosters have missed at 92, 94, 98 and even 99, and one cargo was lost at 91.",
           "To launch, press \"Lift the cover\", then hold the button until it fills. The count is 30 seconds and cannot be stopped after that.",
         ],
       },
@@ -169,6 +171,21 @@ export const luncur = {
       foto: [g("empty-flight", "Penerbangan kosong tanpa landing pad: booster hilang dan bayarannya nol", "An empty flight without a landing pad: the booster is spent and it pays nothing", true)],
     },
     {
+      nama: t("Launch pad rusak", "Repairing the launch pad"),
+      id: "Ini pad tempat roketmu berangkat, jadi bukan landing pad. Selama rusak, roketnya tidak bisa diluncurkan.",
+      en: "This is the pad your rocket leaves from, not the landing pad. While it is broken you cannot launch.",
+      butir: {
+        id: [
+          "Perbaiki di launch control, gedung kecil tempat kamu menjalankan static fire. Pakai komputer yang sama.",
+          "Arlo hanya mengurus landing pad. Karena itu banyak pemain mencarinya di tempat yang salah.",
+        ],
+        en: [
+          "Repair it at launch control, the small building where you run static fires. Use the same computer.",
+          "Arlo only handles the landing pad, which is why many players look in the wrong place.",
+        ],
+      },
+    },
+    {
       nama: t("Membangun landing pad", "Building the landing pad"),
       id: "Tanpa landing pad, booster-mu tidak akan kembali. Bangun ini sebelum penerbangan pertama.",
       en: "Without a landing pad your booster will not come back. Build it before your first flight.",
@@ -176,12 +193,12 @@ export const luncur = {
         id: [
           "Pesan dari Arlo Quill di lantai 1 Desert Hall, tab Landing pad. Harganya $50B menurut seorang pemain.",
           "Kru 4 orang butuh kira-kira 60 menit, 8 orang 34 menit, 16 orang 20 menit, dan 32 orang 11 menit, menurut hitungan kami dari layarnya. Kru besar totalnya lebih mahal.",
-          "Pad rusak? Perbaikannya juga dipesan dari Arlo, meski tugas di layar mengarahkanmu ke tempat lain. Biayanya $10B dan 120 engineer-minutes. Sampai diperbaiki, booster tidak bisa mendarat.",
+          "Landing pad rusak? Perbaikannya juga dipesan dari Arlo, meski tugas di layar mengarahkanmu ke tempat lain. Biayanya $10B dan 120 engineer-minutes. Sampai diperbaiki, booster tidak bisa mendarat.",
         ],
         en: [
           "Order it from Arlo Quill on floor 1 of the Desert Hall, on the Landing pad tab. It costs $50B according to one player.",
           "A crew of 4 needs about 60 minutes, 8 about 34, 16 about 20 and 32 about 11, by our count from the screen. Bigger crews cost more in total.",
-          "Pad damaged? You order the repair from Arlo as well, even though the task on screen points elsewhere. It costs $10B and 120 engineer-minutes. Until then the booster cannot land.",
+          "Landing pad damaged? You order the repair from Arlo as well, even though the task on screen points elsewhere. It costs $10B and 120 engineer-minutes. Until then the booster cannot land.",
         ],
       },
       foto: [g("landing-pad", "Tab Landing pad di meja Arlo. Pad ini sudah 7% jadi, jadi waktunya sisa waktu", "The Landing pad tab at Arlo's table. This pad is already 7% done, so the times are what is left", true), g("pad-repair", "Landing pad rusak: perbaikannya $10B", "A damaged landing pad: the repair costs $10B")],
@@ -193,18 +210,20 @@ export const luncur = {
       butir: {
         id: [
           "Peluangnya mulai dari 60, lalu 80, 90, 95, dan 98 dari 100. Angka 98 adalah batasnya.",
+          "Mau 99? Latih sampai 98, lalu pakai Radar ears dan Spider legs, kata seorang pemain. Layarnya memang menunjukkan 99.",
           "Tiap latihan 20 menit dan memakai compute, jadi pendapatanmu turun sementara.",
           "Menurut dua pemain, latihannya berhenti waktu kamu keluar dari game.",
           "Latihan bisa memunculkan masalah baru di roket menurut seorang pemain, jadi lakukan ini sebelum inspeksi terakhir.",
         ],
         en: [
           "The odds start at 60, then go to 80, 90, 95 and 98 in 100. 98 is the limit.",
+          "Want 99? Train to 98, then fit Radar ears and Spider legs, one player says. Their screen does show 99.",
           "Each practice takes 20 minutes and uses compute, so your income dips for a while.",
           "Two players say practice stops when you leave the game.",
           "Practice can turn up new problems in the rocket according to one player, so do it before your last inspections.",
         ],
       },
-      foto: [g("landing-practice", "Sesudah dua kali latihan: 90 dari 100", "After two practices: 90 in 100")],
+      foto: [g("landing-practice", "Sesudah dua kali latihan: 90 dari 100", "After two practices: 90 in 100"), g("odds-99", "Cargo 100 dan booster 99, dengan 8 pallet", "Cargo at 100 and booster at 99, with 8 pallets")],
     },
     {
       nama: t("Memakai booster lagi", "Using the booster again"),
@@ -251,6 +270,7 @@ export const luncur = {
           "Penerbangan dengan kurang dari 4 pallet tidak dihitung untuk kenaikan itu.",
           "Tenggatnya kira-kira 24 jam sejak ditandatangani, jadi kirim core kit dulu dan sisipkan pesanan klien sesudahnya.",
           "Banyak pemain mengisi penerbangan pertama dengan pallet klien, lalu bingung karena station-nya tidak muncul.",
+          "Tidak mau mengirimnya? Biarkan waktunya habis. Palletnya hilang sendiri sesudah kira-kira 1 hari, kata dua pemain.",
         ],
         en: [
           "Offers arrive in Mail, on any computer. A new one comes every 10 minutes, and you can have 3 signed at most.",
@@ -258,6 +278,7 @@ export const luncur = {
           "Flights with under 4 pallets do not count towards that rise.",
           "They are due about 24 hours after you sign, so send the core kit first and fit client orders in later.",
           "Many players filled their first flight with client pallets, then wondered why no station appeared.",
+          "Do not want to fly it? Let the time run out. The pallets go away by themselves after about 1 day, two players say.",
         ],
       },
       foto: [g("launch-letters", "Dua letter yang sudah ditandatangani, $12B per pallet", "Two signed letters at $12B a pallet")],

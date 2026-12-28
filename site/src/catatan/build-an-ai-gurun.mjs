@@ -93,12 +93,14 @@ export const gurun = {
       butir: {
         id: [
           "Layar training menulis batasnya: \"Demand pays at most $192M/min now\". Itu untuk grade B.",
+          "Batas ini bukan syarat untuk Gen 8. Yang kamu butuhkan adalah Desert Hall, karena Gen 8 dilatih di sana.",
           "Mengisi slot RAM dan sled yang kosong tidak menambah apa pun. Node tambahan di BENCH hanya memberi kurang dari 1M per menit menurut hitungan kami.",
           "Sisanya datang dari Desert Hall. Lima Corbel A8 sudah cukup menurut hitungan kami, jadi rack kedua di sana langsung membuatnya \"demand full\".",
           "Sesudah itu rack baru hanya mempercepat training. Bagian Big Warehouse bisa turun karena kedua gedung berbagi batas yang sama. Gen 8 menaikkan batasnya ke $1B.",
         ],
         en: [
           "The training screen shows the limit: \"Demand pays at most $192M/min now\". That is for a B grade.",
+          "The limit is not a requirement for Gen 8. What you need is the Desert Hall, because Gen 8 trains there.",
           "Filling the empty RAM and sled slots adds nothing. Extra nodes on BENCH give less than 1M a minute by our count.",
           "The rest comes from the Desert Hall. Five Corbel A8s are enough by our count, so your second rack there takes you to \"demand full\".",
           "After that, new racks only speed up training. The Big Warehouse's share can drop, because both buildings share one limit. Gen 8 raises it to $1B.",
