@@ -27,6 +27,11 @@ export const { tulisSkill, tulisSenjata } = buatTulis(KELAS, SIAPA);
 const G = (gen, hari, ...hero) => ({ gen, hari, hero: hero.map(([nama, kelas, asal, skill, senjata, bakat]) => ({ nama, kelas, asal: ASAL[asal] ?? asal, skill, senjata, bakat })) });
 
 export const GENERASI = [
+  // Gen 19 dibaca dari wiki resminya 28 Des 2026.
+  G(19, null,
+    ["Balor", "I", "Hall of Chiefs, Daily Deals", [["Shattering Roar", [["e", LT, "-20%"]]], ["Jagged Edge", [["", DT, "-50%"]], { p: 40 }], ["Earthshaker", [["I", AT, "-20%"], ["eLM", AT, "-35%"]]]], ["Shackling Stone", "D", HP]],
+    ["Luca", "L", "H", [["Deep Strike", [["e", DF, "-25%"]]], ["Harassment", [["L", DD, "+125%"], ["M", AT, "+30%", 1]], { h: 2, oleh: "L" }], ["Agile Steps", [x("Skill Damage Dealt Marksman musuh -50%", "Enemy Marksman Skill Damage Dealt -50%")]]], ["Ironthorn", "D", AT]],
+    ["Aurora", "M", "W", [["Frosting Smoke", [["e", AT, "-25%"]]], ["Boom Dominance", [["M", DD, "+125%"], ["L", LT, "+30%", 1]], { h: 2, oleh: "M" }], ["Rearward Rumble", [x("Marksman memberi 40% damage tambahan ke target dan 40% damage tambahan ke Marksman musuh", "Marksmen deal 40% extra damage to the target and 40% extra damage to enemy Marksmen")], { h: 2, oleh: "M" }]], ["Reliquary Key", "R", AT]]),
   G(18, null,
     ["Jordan", "I", "H", [["Blessings of the Deep", [["", HP, "+25%"]]], ["Tsunami Strike", [["LM", LT, "+30%"], ["e", DF, "-30%", 1]], { k: 2 }], ["Unbreakable Dam", [x("Infantry menerima 25% lebih sedikit damage dari serangan biasa dan 30% dari skill", "Infantry take 25% less damage from normal attacks and 30% less from skills")]]], ["Wavebreaker", "D", DF]],
     ["Nikola", "L", "W", [["Static Frailty", [["e", AT, "-25%"]]], ["Static Tips", [["L", DD, "+60%"], ["t", DF, "-25%", 1]]], ["Resonance Upgrade", [["IM", DT, "-15%"], ["IM", DD, "+15%"]]]], ["Stormbolt", "R", DF]],
@@ -131,16 +136,16 @@ export default {
   topik: { id: "Semua Generasi, Skill & Cara Dapat", en: "All Generations, Skills & Sources" },
   sumber: {
     url: "https://www.whiteoutsurvival.wiki/",
-    id: ["Skill dicocokkan dengan", "wiki resmi Whiteout Survival", "pada 21 Desember 2026, termasuk hero lama yang skill-nya dirombak pada Desember 2025. Cara mendapatkannya dari wiki itu dan panduan pemain di forum Discord resminya."],
-    en: ["Skills were checked against the", "official Whiteout Survival wiki", "on 21 December 2026, including the older heroes whose skills were reworked in December 2025. How to get them comes from that wiki and from player guides on the official Discord forum."],
+    id: ["Skill dicocokkan dengan", "wiki resmi Whiteout Survival", "pada 21 Desember 2026 (Gen 19 pada 28 Desember), termasuk hero lama yang skill-nya dirombak pada Desember 2025. Cara mendapatkannya dari wiki itu dan panduan pemain di forum Discord resminya."],
+    en: ["Skills were checked against the", "official Whiteout Survival wiki", "on 21 December 2026 (Gen 19 on 28 December), including the older heroes whose skills were reworked in December 2025. How to get them comes from that wiki and from player guides on the official Discord forum."],
   },
   baca: {
     id: "Kalau tidak disebut tipenya, efeknya berlaku untuk semua pasukanmu. Skill Expedition dipakai saat kamu membawa 3 hero, misalnya untuk rally, berburu, dan menyerang kota.",
     en: "If no troop type is named, the effect applies to all your troops. Expedition skills are used when you bring 3 heroes, for example in rallies, hunts and city attacks.",
   },
   hari: {
-    id: "Harinya dihitung sejak state dibuka, dari Server Timeline di wiki resminya (Mei 2026). Itu perkiraan kasar, dan Gen 17 serta 18 belum tercantum di sana.",
-    en: "Days are counted from when the state opened, taken from the Server Timeline on the official wiki (May 2026). It is a rough outline, and Gen 17 and 18 are not listed there yet.",
+    id: "Harinya dihitung sejak state dibuka, dari Server Timeline di wiki resminya (Mei 2026). Itu perkiraan kasar, dan Gen 17, 18, serta 19 belum tercantum di sana.",
+    en: "Days are counted from when the state opened, taken from the Server Timeline on the official wiki (May 2026). It is a rough outline, and Gen 17, 18 and 19 are not listed there yet.",
   },
   generasi: GENERASI, epic: EPIC, rare: RARE,
 };
