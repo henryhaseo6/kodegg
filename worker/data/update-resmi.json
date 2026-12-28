@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T23:06:52.628Z",
+ "updatedAt": "2026-12-28T00:11:55.189Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -3591,6 +3591,22 @@
     "isi": {
      "id": "Part pertama event Natal ini menghadirkan mobil terbatas, Event Shop, banyak hadiah presents, dan CARSMAS Admin Abuse.",
      "en": "Part 1 of the Christmas event adds limited cars, an Event Shop, many presents, and CARSMAS Admin Abuse."
+    }
+   }
+  ],
+  "dresstoimpress": [
+   {
+    "id": "1586897753898881140",
+    "waktu": "2026-12-27T20:17:03.609Z",
+    "url": "https://discord.com/channels/1151211652256112650/1320073645648777357/1586840358812262421",
+    "jenis": "update",
+    "judul": {
+     "id": "Mata uang season lalu dikonversi ke pink cash",
+     "en": "Last season's currency converted to pink cash"
+    },
+    "isi": {
+     "id": "Konversinya 500:1, maksimal 5.000 pink cash. Developer juga sedang mengatur ulang agar seasonal currency didapat terutama dari bermain round, dengan minigames sebagai bonus. Special rounds akan segera ditambahkan.",
+     "en": "The conversion was 500:1, up to 5,000 pink cash. The developers are also reworking seasonal currency to come mainly from playing rounds, with minigames as a bonus way to earn. Special rounds will be added soon."
     }
    }
   ],
@@ -13978,7 +13994,8 @@
   "1586836459665760491": "24837382a6a2",
   "1586854760211021879": "75f9a6852795",
   "1586881604906615784": "5d5c5e515049",
-  "1586798054580082916": "a645a793676b"
+  "1586798054580082916": "a645a793676b",
+  "1586897753898881140": "e4351993ded4"
  },
  "ditahan": []
 }
