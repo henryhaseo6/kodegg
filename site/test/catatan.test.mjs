@@ -307,6 +307,18 @@ test("Pull a Seed: angkanya sama di dua bahasa, dan LUCKY tak ditulis sebagai ko
   assert.deepEqual(c.update.flatMap((u) => u.kode), ["PULL"]);
 });
 
+test("Paper To Plane: 8 kode resmi ada di riwayat update dengan ejaan yang benar, dan angkanya sama di dua bahasa", async () => {
+  const { pesanManual } = await import("../../worker/src/pengumuman-manual.mjs");
+  const id = "paper-to-plane", c = Object.fromEntries(semuaCatatan())[id], ditulis = c.update.flatMap((u) => u.kode);
+  assert.deepEqual([...ditulis].sort(), ["1M5VISIT", "20KCCU", "26KCCU", "BIDAITHAN", "DELAY", "P2W", "RELEASE", "UPDATE1"]);
+  // Developer menulis REALEASE, tapi game hanya menerima RELEASE.
+  assert.deepEqual(pesanManual().filter((p) => p.game === id).flatMap((p) => p.kode.map((k) => k.code)).sort(), [...ditulis].sort());
+  for (const e of c.ejaan) assert.ok(ditulis.includes(e.kode), e.kode);
+  const n = (s) => (s.match(/\d[\d.,]*\d|\d/g) ?? []).map((x) => x.replace(/[.,]/g, "")).sort().join(" ");
+  for (const t of c.angka) for (const b of t.baris) assert.equal(n(b.id), n(b.en), b.nama.en ?? b.nama);
+  for (const x of [...c.lain, ...c.update]) assert.equal(n(x.id[1]), n(x.en[1]), x.en[0]);
+});
+
 test("My Avatar: dua kode resminya sudah habis, ada di riwayat update, dan angkanya sama di dua bahasa", async () => {
   const { pesanManual } = await import("../../worker/src/pengumuman-manual.mjs");
   const id = "my-avatar", c = Object.fromEntries(semuaCatatan())[id], resmi = pesanManual().filter((p) => p.game === id);

@@ -208,6 +208,12 @@ export const PENGUMUMAN_MANUAL = [
     teks: "NEW REDEEM CODE:\n100MVISITS", kode: [{ code: "100MVISITS" }] },
   { game: "half-punch", platform: "roblox", waktu: "2026-12-19T21:08:01Z", server: "Half Punch #codes", url: "https://discord.com/channels/1579919080624754788/1580907452281397258/1583954083197493459", dariTeks: true,
     teks: "NEW REDEEM CODE:\nGWENISTHEGOAT\nRewards : 1x Ultra Token", kode: [{ code: "GWENISTHEGOAT", reward: "1x Ultra Token" }] },
+  // Paper To Plane — #code-game (ekspor pemilik situs 28 Des 2026), cuma dua pesan. Pesan pertama menulis REALEASE, salah ketik:
+  // di chat servernya ejaan itu ditolak dan yang diterima RELEASE, jadi RELEASE yang dicatat. Hadiahnya tidak ditulis developer.
+  { game: "paper-to-plane", platform: "roblox", waktu: "2026-11-14T14:14:29Z", server: "Paper To Plane #code-game", url: "https://discord.com/channels/1497954774279258184/1498913748772192410/1571166436926169201", dariTeks: true,
+    teks: "code:\nREALEASE\nBIDAITHAN\n20KCCU\n26KCCU", kode: [{ code: "RELEASE" }, { code: "BIDAITHAN" }, { code: "20KCCU" }, { code: "26KCCU" }] },
+  { game: "paper-to-plane", platform: "roblox", waktu: "2026-11-21T15:09:31Z", server: "Paper To Plane #code-game", url: "https://discord.com/channels/1497954774279258184/1498913748772192410/1573717001765916805", dariTeks: true,
+    teks: "UPDATE1\nDELAY\nP2W\n1M5VISIT", kode: [{ code: "UPDATE1" }, { code: "DELAY" }, { code: "P2W" }, { code: "1M5VISIT" }] },
   // Roll for Cars — "Code Master List" di #codes (ekspor pemilik situs 21 Des 2026). Satu pesan, dua masa berlaku: empat kode
   // tanpa batas waktu, dan delapan kode Admin Abuse 24 jam (acaranya 20 Des 15.00 UTC, daftarnya ditulis 15.47).
   // `cek: true` pada empat kode tanpa batas waktu: 21 Des sekitar 19.10 UTC daftar itu ditulis ulang dan
