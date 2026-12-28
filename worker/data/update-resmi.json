@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T17:57:30.536Z",
+ "updatedAt": "2026-12-28T18:12:01.278Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -11771,6 +11771,23 @@
   ],
   "trench-decay": [
    {
+    "id": "1587168995088539821",
+    "waktu": "2026-12-28T18:01:26.162Z",
+    "url": "https://discord.com/channels/1435354354533273663/1435356607021191370/1587168615751483533",
+    "jenis": "event",
+    "kode": [
+     "THEFIRSTWAR"
+    ],
+    "judul": {
+     "id": "Playtest War Table",
+     "en": "War Table Playtest"
+    },
+    "isi": {
+     "id": "Playtest dibuka untuk 400 slot lewat kode redeem. Buka War Table dari tombol menu bergaris tiga putus-putus, lalu bermain seperti biasa.",
+     "en": "A playtest is open with 400 Playtest slots through a code. Open War Table from the three dashed menu button, then play as you wish."
+    }
+   },
+   {
     "id": "1585876922842357920",
     "waktu": "2026-12-25T03:43:22.727Z",
     "url": "https://discord.com/channels/1435354354533273663/1435356607021191370/1585865514977337355",
@@ -14678,7 +14695,8 @@
   "1587160497789214872": "35152a5c430b",
   "1587159848167014473": "1388f36e68ae",
   "1587162610585964726": "a18aa4629202",
-  "1587165785841991782": "d128edff7c16"
+  "1587165785841991782": "d128edff7c16",
+  "1587168995088539821": "7a104fd0f39a"
  },
  "grupPada": [
   "2026-12-28T08:28:39.491Z",
