@@ -313,11 +313,11 @@ export function kodeNyasar(catatan, kita, { feed = [], now = Date.now() } = {}) 
     // diarsipkan, atau pernyataan mati sesudah event-nya mulai.
     const hidupLagi = (k) => {
       const g = k.game ?? p.game, c = String(k.code).toLowerCase(), pada = kita?.arsipPada?.get(`${g}:${c}`), mulai = Date.parse(p.waktu ?? "");
-      return !!p.event && kita?.get(g)?.get?.(c) === "arsip" && pada > 0 && pada < mulai && !(dikenal.get(`${g}:${c}`) ?? []).some((s) => (s.mati ? s.waktu >= mulai : s.waktu > pada));
+      return !!(p.event || p.grup) && kita?.get(g)?.get?.(c) === "arsip" && pada > 0 && pada < mulai && !(dikenal.get(`${g}:${c}`) ?? []).some((s) => (s.mati ? s.waktu >= mulai : s.waktu > pada));
     };
     const baru = (p.kode ?? []).filter((k) => hidupLagi(k) || (!dikenal.has(`${k.game ?? p.game}:${String(k.code).toLowerCase()}`) && !kita?.get(k.game ?? p.game)?.has(String(k.code).toLowerCase())));
     if (!baru.length) return [];
-    return [{ id: p.id, waktu: p.waktu, game: p.game, platform: p.platform, server: p.server, url: p.url, channelAsal: p.channelAsal, ...(p.situs ? { situs: true } : {}), ...(p.event ? { event: true } : {}), cuplikan: p.cuplikan, kode: [], kandidat: [],
-      ragu: baru.map((k) => ({ code: k.code, ...(hidupLagi(k) ? { hidupLagi: true } : {}), alasan: hidupLagi(k) ? "tercatat MATI di arsip kita, tapi developernya menulisnya lagi di event resmi yang lebih baru" : p.event ? "tertulis di event resmi gamenya di Roblox, belum ada di daftar kode kita" : p.situs ? "tertulis di artikel situs resmi, belum ada di daftar kode kita" : "muncul di channel update-resmi, yang tak dibaca sebagai sumber kode; pindahkan Follow channel ini ke kode-resmi" })) }];
+    return [{ id: p.id, waktu: p.waktu, game: p.game, platform: p.platform, server: p.server, url: p.url, channelAsal: p.channelAsal, ...(p.situs ? { situs: true } : {}), ...(p.event ? { event: true } : {}), ...(p.grup ? { grup: true } : {}), cuplikan: p.cuplikan, kode: [], kandidat: [],
+      ragu: baru.map((k) => ({ code: k.code, ...(hidupLagi(k) ? { hidupLagi: true } : {}), alasan: hidupLagi(k) ? `tercatat MATI di arsip kita, tapi developernya menulisnya lagi di ${p.grup ? "pengumuman grup Roblox" : "event resmi"} yang lebih baru` : p.event ? "tertulis di event resmi gamenya di Roblox, belum ada di daftar kode kita" : p.grup ? "tertulis di pengumuman grup Roblox resmi developernya, belum ada di daftar kode kita" : p.situs ? "tertulis di artikel situs resmi, belum ada di daftar kode kita" : "muncul di channel update-resmi, yang tak dibaca sebagai sumber kode; pindahkan Follow channel ini ke kode-resmi" })) }];
   });
 }

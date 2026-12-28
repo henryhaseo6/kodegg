@@ -6,7 +6,8 @@
 // Bahan: channel kode-resmi* (feed yang sudah dibaca) + channel update-resmi* (dibaca di sini,
 // perlu DISCORD_BOT_TOKEN & DISCORD_FEED_CHANNEL; belum ada channelnya → cukup dari feed) +
 // situs resmi game (src/situs-resmi.mjs, keadaannya di data/situs-resmi.json) + event resmi game
-// Roblox (src/event-roblox.mjs; jadwal yang akan datang di data/event-roblox.json).
+// Roblox (src/event-roblox.mjs; jadwal yang akan datang di data/event-roblox.json) + pengumuman grup
+// Roblox developernya (data/grup-roblox.json dari baca-grup.mjs, untuk game yang Discord-nya tak kita baca).
 // JALUR CEPAT (`--cepat`, 20 Des 2026): dijalankan discord-cepat.yml tiap 10 menit. Cuma pengumuman
 // Discord; situs resmi, event Roblox, kode nyasar, dan cek catatan tetap urusan run tiap jam.
 //   --cepat --hitung   cuma menghitung pengumuman yang belum diringkas (tanpa API, tanpa menulis)
@@ -59,6 +60,7 @@ export const MODEL_ENTRI = "claude-sonnet-5-5";
 export const MODEL_PERIKSA = "claude-sonnet-5-6";
 const MAKS = 60; // pengumuman per run; sisanya jam berikutnya
 const MAKS_EVENT = 36; // di antaranya dari event Roblox, supaya Discord & situs resmi tak tersisih
+const MAKS_GRUP_HARI = 12; // ringkasan pengumuman grup per 24 jam: paling banyak ±$0.12 sehari (±$0.01 per pengumuman)
 const PER_PANGGILAN = 12;
 const MAKS_CEPAT = 12; // jalur cepat: satu panggilan saja, sisanya 10 menit lagi
 
@@ -209,18 +211,24 @@ async function main() {
     cepat ? { log: [], pesan: [], jadwal: eventLama.jadwal, jalan: eventLama.jalan } : bacaEvent(roblox, eventLama.jadwal, { jalanLama: eventLama.jalan, catatan }),
     cepat ? { log: [], pesan: [], temuan: [], sumber: pantauLama.sumber } : bacaHalaman(pantauLama, { sumber: { ...PANTAU, ...dokumenCatatan(catatan, (g) => (GAMES[g] ? "mobile" : "roblox")) } }),
   ]);
+  // Jalur cepat tak ikut: pengumuman grup cuma dibaca sekali per jam.
+  const dariGrup = cepat ? [] : ((await bacaJson("grup-roblox.json", { pesan: [] })).pesan ?? []);
   for (const l of [...dariSitus.log, ...dariEvent.log, ...dariHalaman.log]) console.log(l);
-  const semua = [...feed.pesan.map((p) => ({ p, teks: teks[p.id] ?? p.cuplikan ?? "" })), ...dariUpdate, ...dariSitus.pesan, ...dariEvent.pesan];
+  const semua = [...feed.pesan.map((p) => ({ p, teks: teks[p.id] ?? p.cuplikan ?? "" })), ...dariUpdate, ...dariSitus.pesan, ...dariEvent.pesan, ...dariGrup];
   const dihapus = new Set(semua.filter(({ p }) => p.dihapus).map(({ p }) => p.id));
   // Artikel situs dibuka sekali saja, jadi kode yang ditemukan di sana diingat sampai kita punya kodenya.
-  const situsDulu = (lama.kodeNyasar ?? []).filter((x) => x.situs && Date.now() - Date.parse(x.waktu) <= UMUR_BACA_HARI * 864e5 && ![...dariSitus.pesan, ...dariEvent.pesan].some(({ p }) => p.id === x.id)).map((x) => ({ ...x, kode: x.ragu.map(({ code }) => ({ code })) }));
+  const situsDulu = (lama.kodeNyasar ?? []).filter((x) => x.situs && Date.now() - Date.parse(x.waktu) <= UMUR_BACA_HARI * 864e5 && ![...dariSitus.pesan, ...dariEvent.pesan, ...dariGrup].some(({ p }) => p.id === x.id)).map((x) => ({ ...x, kode: x.ragu.map(({ code }) => ({ code })) }));
   // Kode yang sudah tayang dari deskripsi gamenya (kode-ai.json) tak tercatat di `kita`.
   const deskripsi = Object.entries((await bacaJson(resolve(DIR_DESKRIPSI(DATA), "kode-ai.json"), {})).hasil ?? {}).map(([game, h]) => ({ game, kode: [...(h.kode ?? []).map((k) => ({ code: k.kode })), ...(h.hapus ?? []).map((k) => ({ code: k.kode, mati: true, waktu: k.dihapus ?? h.versi }))] }));
-  const nyasar = kodeNyasar([...dariUpdate, ...dariSitus.pesan, ...dariEvent.pesan].map((x) => x.p).concat(situsDulu), kita, { feed: [...feed.pesan, ...pesanManual(), ...deskripsi] });
+  const nyasar = kodeNyasar([...dariUpdate, ...dariSitus.pesan, ...dariEvent.pesan, ...dariGrup].map((x) => x.p).concat(situsDulu), kita, { feed: [...feed.pesan, ...pesanManual(), ...deskripsi] });
   // Event Roblox sesudah yang lain, dari game yang paling ramai (urutan bacaEvent).
   const urutan = new Map(dariEvent.pesan.map(({ p }, i) => [p.id, i]));
   const semuaCalon = pilihCalon(semua, lama.dibaca), calonEvent = semuaCalon.filter((x) => urutan.has(x.id)).sort((a, b) => urutan.get(a.id) - urutan.get(b.id));
-  const calon = [...semuaCalon.filter((x) => !urutan.has(x.id)), ...calonEvent.slice(0, MAKS_EVENT)];
+  // Pengumuman grup: game teramai dulu, dengan jatah per 24 jam. Yang belum kebagian menunggu selama umurnya ≤7 hari.
+  const idGrup = new Set(dariGrup.map(({ p }) => p.id)), ramai = (x) => roblox[x.game]?.peak7 ?? 0;
+  const calonGrup = semuaCalon.filter((x) => idGrup.has(x.id)).sort((a, b) => ramai(b) - ramai(a)), grupKini = (lama.grupPada ?? []).filter((w) => Date.now() - Date.parse(w) < 864e5);
+  const jatahGrup = calonGrup.slice(0, Math.max(0, MAKS_GRUP_HARI - grupKini.length));
+  const calon = [...semuaCalon.filter((x) => !urutan.has(x.id) && !idGrup.has(x.id)), ...calonEvent.slice(0, MAKS_EVENT), ...jatahGrup];
   if (cepat) {
     console.log(`Jalur cepat update: ${calon.length} pengumuman belum diringkas${calon.length ? `: ${calon.map((x) => x.game).join(", ")}` : ""}`);
     if (hitung) return keluar({ calon: calon.length });
@@ -268,9 +276,11 @@ async function main() {
   }
   if (cepat && !Object.keys(r.dibaca).length) return keluar({ tayang: 0 }); // API tak menjawab: jangan menyimpan apa pun
   const isi = { v: 1, versi: calon.length && !Object.keys(r.dibaca).length ? lama.versi ?? 1 : VERSI_RINGKAS, update: gabungUpdate(lama.update, r.update, { dihapus, permanen }), kodeNyasar: cepat ? lama.kodeNyasar ?? [] : nyasar, dibaca: pangkasDibaca({ ...lama.dibaca, ...r.dibaca }) };
+  const grupDibaca = jatahGrup.filter((x) => r.dibaca[x.id]).map((_, i) => new Date(Date.now() + i).toISOString()); // berbeda 1 ms: digabung sebagai himpunan
+  if (cepat ? lama.grupPada?.length : grupKini.length + grupDibaca.length) isi.grupPada = cepat ? lama.grupPada : [...grupKini, ...grupDibaca];
   isi.ditahan = ditahanBerlaku([...(lama.ditahan ?? []), ...r.tahan].filter((t) => !dihapus.has(t.id)), isi);
   const tayang = r.update.filter((u) => u.judul);
-  console.log(`Update resmi: ${Object.keys(r.dibaca).length} dari ${calon.length} pengumuman di antrean dibaca${calonEvent.length > MAKS_EVENT ? ` (+${calonEvent.length - MAKS_EVENT} event menunggu)` : ""}, ${tayang.length} masuk halaman game, ${r.ditahan.length} ditahan · ${r.masuk} token masuk, ${r.keluar} keluar ≈ $${(r.biaya ?? 0).toFixed(4)}`);
+  console.log(`Update resmi: ${Object.keys(r.dibaca).length} dari ${calon.length} pengumuman di antrean dibaca${calonEvent.length > MAKS_EVENT ? ` (+${calonEvent.length - MAKS_EVENT} event menunggu)` : ""}${calonGrup.length > jatahGrup.length ? ` (+${calonGrup.length - jatahGrup.length} pengumuman grup menunggu)` : ""}, ${tayang.length} masuk halaman game, ${r.ditahan.length} ditahan · ${r.masuk} token masuk, ${r.keluar} keluar ≈ $${(r.biaya ?? 0).toFixed(4)}`);
   if (r.lengkap?.masuk) console.log(`Entri halaman Update: ${r.lengkap.update.length} entri, ${r.lengkap.gagal.length} pesan diserahkan ke ringkasan singkat · ${Math.round(r.lengkap.masuk)} token masuk (setara), ${r.lengkap.keluar} keluar ≈ $${r.lengkap.biaya.toFixed(4)}`);
   for (const u of tayang) console.log(`  + ${u.game} [${u.jenis}]${u.rincian ? ` ${u.rincian.id.length} poin` : ""} ${u.judul.id}`);
   const { updatedAt: _, ...dulu } = lama;

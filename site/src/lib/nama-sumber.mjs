@@ -21,8 +21,12 @@ export const dariEvent = (url) => EVENT.test(url ?? "");
 // Papan pengumuman developer sendiri di luar Discord (Epic Seven di STOVE, 23 Des 2026): jalurnya sama juga.
 const SITUS = /^https:\/\/page\.onstove\.com\//;
 export const dariSitus = (url) => SITUS.test(url ?? "");
+// Pengumuman di grup Roblox developernya (28 Des 2026, worker/src/grup-roblox.mjs).
+const GRUP = /^https:\/\/www\.roblox\.com\/communities\/\d+/;
+export const dariGrup = (url) => GRUP.test(url ?? "");
 export const namaPengumuman = (url, lang) =>
   dariEvent(url) ? (lang === "id" ? "event resmi di Roblox" : "official Roblox event")
+  : dariGrup(url) ? (lang === "id" ? "grup Roblox resmi" : "official Roblox group")
   : dariSitus(url) ? (lang === "id" ? "situs resmi" : "official site")
   : namaSumber("Discord resmi", lang);
 

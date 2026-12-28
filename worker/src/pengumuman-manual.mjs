@@ -1451,6 +1451,13 @@ export const PENGUMUMAN_MANUAL = [
     // Dicocokkan dengan teks utuh event-nya 26 Des 2026: event-nya sampai 2 Jan 20:00 UTC, tanggal berakhir kodenya tak disebut.
     { game: "ragdoll-craft-sandbox", nama: "Ragdoll Craft Sandbox", event: "6317705502920933971", waktu: "2026-12-26T20:00:14Z", teks: "Use code UPDATE6 for 1,000 coins.", kode: [{ code: "UPDATE6", reward: "1,000 coins" }] },
   ].map(({ nama, event, ...e }) => ({ platform: "roblox", server: `${nama} (event Roblox)`, url: `https://www.roblox.com/events/${event}`, dariTeks: true, ...e })),
+  // Pengumuman resmi di grup Roblox developernya, dibaca 28 Des 2026 (src/grup-roblox.mjs). Tanggal berakhir kodenya tak disebut.
+  ...[
+    { game: "deep-fishing", nama: "Deep Fishing", grup: "34744238", post: "1d9bf49d-9931-4b9f-a625-f5ba01f27afd", waktu: "2026-12-27T16:02:39Z", teks: "UPDATE 21 IS HERE!\nCodes: Update21 and Prismreach", kode: [{ code: "Update21" }, { code: "Prismreach" }] },
+    { game: "defeat-ragdolls-for-powers", nama: "Defeat Ragdolls for Powers", grup: "297623182", post: "f696e753-4626-4e6a-b39c-7c7013c4660c", waktu: "2026-12-21T17:45:26Z", teks: "NEW CODES\nAVENGERS\nDOOM", kode: [{ code: "AVENGERS" }, { code: "DOOM" }] },
+    { game: "truckng", nama: "TruckNg", grup: "335473741", post: "825285c0-ca7a-4a97-8099-34466154f49c", waktu: "2026-12-22T01:55:26Z", teks: "CODES\n100LIKES = $10,000", kode: [{ code: "100LIKES", reward: "$10,000" }] },
+    { game: "world-zero", nama: "World // Zero", grup: "4484634", post: "76da9449-67a5-4dc0-b19e-9eae87a41833", waktu: "2026-12-24T22:27:53Z", teks: 'Claim code "HAPPYHOLIDAYS" for 100 CRYSTALS!', kode: [{ code: "HAPPYHOLIDAYS", reward: "100 CRYSTALS" }] },
+  ].map(({ nama, grup, post, ...e }) => ({ platform: "roblox", server: `${nama} (grup Roblox)`, url: `https://www.roblox.com/communities/${grup}/x#!/announcements/${post}`, dariTeks: true, ...e })),
   // Deskripsi resmi game di Roblox, dicocokkan dengan teks utuhnya 26 Des 2026. Tanpa url, supaya di situs tetap disebut "deskripsi resmi".
   ...[
     // Situs pencatat menebak "300 Coins".

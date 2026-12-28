@@ -1879,6 +1879,7 @@ async function main() {
     // berarti bagi pembaca — riwayat git menggelembung tanpa alasan.
     if (pd?.visits != null) g.visits = Math.round(pd.visits / 1000) * 1000;
     if (pd?.favorit != null) g.favorit = Math.round(pd.favorit / 100) * 100;
+    if (pd?.grup) g.grup = pd.grup; // grup pemilik gamenya: pengumumannya dibaca baca-grup.mjs
     if (pd?.dibuat) g.dibuat = pd.dibuat;
     if (pd?.diperbarui) g.diperbarui = pd.diperbarui;
     if (pd?.l1) {

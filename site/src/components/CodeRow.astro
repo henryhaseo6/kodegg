@@ -9,7 +9,7 @@
 // Atribut data-* dibaca skrip halaman (filter, urut, panel detail, salin).
 import { syaratKode } from "../lib/syarat-kode.mjs";
 import { t } from "../lib/i18n.mjs";
-import { dariEvent, dariSitus, namaPengumuman, namaSumber } from "../lib/nama-sumber.mjs";
+import { dariEvent, dariGrup, dariSitus, namaPengumuman, namaSumber } from "../lib/nama-sumber.mjs";
 import { DISCORD_PATH, DISCORD_WARNA, ROBLOX_PATH, SITUS_PATH, LOGO_SUMBER } from "../lib/logo.mjs";
 import { hadiahBerikon } from "../lib/ikon-hadiah.mjs";
 import Lencana from "./Lencana.astro";
@@ -39,7 +39,8 @@ const primarySource = card.source ?? allSources[0] ?? null;
 const srcUrl = (s) => card.sourceUrls?.[s] ?? (s === primarySource ? card.sourceUrl : null);
 
 // Diumumkan lewat event Roblox gamenya, bukan Discord (lib/nama-sumber.mjs).
-const event = card.dariDiscord && dariEvent(card.urlDiscord);
+const grup = card.dariDiscord && dariGrup(card.urlDiscord);
+const event = card.dariDiscord && (grup || dariEvent(card.urlDiscord)); // dua-duanya halaman Roblox: ikon Roblox
 const situs = card.dariDiscord && dariSitus(card.urlDiscord);
 const namaSumberKartu = (s) => (s === "Discord resmi" ? namaPengumuman(srcUrl(s), lang) : namaSumber(s, lang));
 
@@ -100,7 +101,7 @@ const artiVerified = card.verifiedResmi
   : id ? `Verified: dikonfirmasi aktif oleh ${konfirmasi.length ? konfirmasi.map((k) => k.nama).join(", ") : "situs editorial"} (cross-check).` : `Verified: confirmed active by ${konfirmasi.length ? konfirmasi.map((k) => k.nama).join(", ") : "an editorial site"} (cross-check).`;
 const artiDiscord = (id ? "Discord resmi: diumumkan developer di server Discord resminya" : "Official Discord: announced by the developer on their official server") + juga;
 const artiSitus = (id ? "Situs resmi: diumumkan developer di papan pengumuman resminya" : "Official site: announced by the developer on its official notice board") + juga;
-const artiEvent = (id ? "Event resmi: diumumkan developer di event resmi gamenya di Roblox" : "Official event: announced by the developer in the game's official Roblox event") + juga;
+const artiEvent = (grup ? id ? "Grup resmi: diumumkan developer di grup Roblox resminya" : "Official group: announced by the developer in its official Roblox group" : id ? "Event resmi: diumumkan developer di event resmi gamenya di Roblox" : "Official event: announced by the developer in the game's official Roblox event") + juga;
 const artiDeskripsi = (id ? "Deskripsi resmi: ditulis developer di deskripsi resmi game di Roblox" : "Official description: written by the developer in the game's official Roblox description") + juga;
 ---
 
