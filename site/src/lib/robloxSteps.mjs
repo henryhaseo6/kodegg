@@ -370,6 +370,21 @@ export const LANGKAH_STANDAR = {
 };
 
 export const LANGKAH_MANUAL = {
+  // Letak tombolnya dicocokkan dari dua situs lain, 28 Des 2026 (RoCodes dan Den belum punya halamannya).
+  "pull-a-seed": {
+    id: [
+      "Jalankan Pull a Seed di Roblox dan selesaikan tutorialnya dulu",
+      "Tekan tombol Shop (ikon keranjang) di sisi kiri layar",
+      "Tekan tombol CODES di kanan atas jendela Shop",
+      "Ketik kodenya persis seperti tertulis, lalu tekan REDEEM",
+    ],
+    en: [
+      "Launch Pull a Seed on Roblox and finish the tutorial first",
+      "Press the Shop button (the cart icon) on the left side of the screen",
+      "Press CODES at the top right of the Shop window",
+      "Type the code exactly as written, then press REDEEM",
+    ],
+  },
   // "Codes in the WIKI UI > Check the top of your screen in the lobby!" (#announcements, 24 Des 2026); pemain: "go to index and go to codes"
   // (#general, 26 Des 2026). Beebom masih menunjuk tombol tiket di kiri atas.
   "meme-defense": {

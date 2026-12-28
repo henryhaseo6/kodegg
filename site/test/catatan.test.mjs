@@ -28,7 +28,7 @@ test("catatan game lengkap di dua bahasa, update terbaru di atas, tautan ke peng
     const w = c.update.map((u) => Date.parse(u.waktu));
     assert.ok(w.every(Number.isFinite) && w.every((t, i) => !i || t <= w[i - 1]), `${game}: urutan update`);
     // Tiap update menaut pengumumannya, atau halamannya menyebut Discord/situs resmi/halaman Roblox-nya sekali.
-    assert.ok(c.sumberUpdate ? /^https:\/\/(?:discord\.gg|voxelwars\.gg|genshin\.hoyoverse\.com|page\.onstove\.com|www\.biggames\.io|apps\.apple\.com|www\.roblox\.com\/games)\//.test(c.sumberUpdate.url) : c.update.every((u) => /^https:\/\/discord\.com\/channels\//.test(u.url)));
+    assert.ok(c.sumberUpdate ? /^https:\/\/(?:discord\.gg|voxelwars\.gg|genshin\.hoyoverse\.com|page\.onstove\.com|www\.biggames\.io|apps\.apple\.com|www\.roblox\.com\/(?:games|communities))\//.test(c.sumberUpdate.url) : c.update.every((u) => /^https:\/\/discord\.com\/channels\//.test(u.url)));
     // [kalimat pembuka, teks tautan]: string biasa tampil sebagai dua huruf pertamanya (Driving Empire, 24 Des 2026).
     if (c.sumberUpdate) for (const l of ["id", "en"]) assert.ok(Array.isArray(c.sumberUpdate[l]) && c.sumberUpdate[l].length === 2 && c.sumberUpdate[l].every((x) => x.length > 3), `${game} sumberUpdate.${l}`);
     for (const l of ["id", "en"]) {
@@ -297,6 +297,14 @@ test("Half Punch: 2 kode resmi ada di riwayat update, dan angkanya sama di dua b
   for (const e of c.ejaan) assert.ok(ditulis.includes(e.kode), e.kode);
   const n = (s) => (s.match(/\d[\d.,]*\d|\d/g) ?? []).map((x) => x.replace(/[.,]/g, "")).sort().join(" ");
   for (const t of c.angka) for (const b of t.baris) assert.equal(n(b.id), n(b.en), b.nama.en ?? b.nama);
+});
+
+test("Pull a Seed: angkanya sama di dua bahasa, dan LUCKY tak ditulis sebagai kode aktif", () => {
+  const c = Object.fromEntries(semuaCatatan())["pull-a-seed"], n = (s) => (s.match(/\d[\d.,]*\d|\d/g) ?? []).map((x) => x.replace(/[.,]/g, "")).sort().join(" ");
+  for (const t of c.angka) for (const b of t.baris) assert.equal(n(b.id), n(b.en), b.nama.en ?? b.nama);
+  for (const x of [...c.lain, ...c.update]) assert.equal(n(x.id[1]), n(x.en[1]), x.en[0]);
+  for (const u of c.update) if (u.rincian) u.rincian.id.forEach((r, i) => assert.equal(n(r), n(u.rincian.en[i]), r));
+  assert.deepEqual(c.update.flatMap((u) => u.kode), ["PULL"]);
 });
 
 test("My Avatar: dua kode resminya sudah habis, ada di riwayat update, dan angkanya sama di dua bahasa", async () => {
