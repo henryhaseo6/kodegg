@@ -1,13 +1,13 @@
 // Halaman "Powers" di panduan SUPES. Bahan: kartu power di Trello resminya (file ekspor dari pemilik situs, terakhir diubah 25 Des 2026
-// 01.09 UTC), patch #updates 25 sampai 27 Des 2026 yang lebih baru, dan jawaban pemain di #questions. Kalau berbeda, patch yang dipakai.
+// 01.09 UTC), patch #updates 25 sampai 27 Des 2026, #sub-announcements 28 Des 2026 yang lebih baru, dan jawaban pemain di #questions. Kalau berbeda, patch yang dipakai.
 // The Train ditulis Rare di Trello, tapi Epic di layar affinity dalam game. Tak ada yang diuji di dalam game.
 import { g, t } from "./supes-gambar.mjs";
 
 export const power = {
   judul: t("Panduan semua power", "Guide to every power"),
   ket: t(
-    "Tombol, cooldown, overboost, dan bonus mastery sembilan power. Dari Trello resmi, 25 Desember 2026, ditambah patch sampai 27 Desember.",
-    "Buttons, cooldowns, overboosts and mastery bonuses of all nine powers. From the official Trello, 25 December 2026, plus the patches up to 27 December.",
+    "Tombol, cooldown, overboost, dan bonus mastery sembilan power. Dari Trello resmi, 25 Desember 2026, ditambah patch sampai 28 Desember.",
+    "Buttons, cooldowns, overboosts and mastery bonuses of all nine powers. From the official Trello, 25 December 2026, plus the patches up to 28 December.",
   ),
   baris: [
     {
@@ -115,6 +115,7 @@ export const power = {
           "T Payload: tahan untuk mengisi pukulan, cooldown 12 sampai 28 detik tergantung lama mengisi.",
           "Y Howitzer: tangkap lawan lalu ledakkan, cooldown 14 detik, atau 5 detik kalau meleset.",
           "Overboost: badannya terbakar saat boost, dan ledakan Payload jauh lebih besar.",
+          "Tahan E di dekat pemain lain untuk membawanya.",
           "Terbangnya melambat saat HP rendah. Sejak 26 Desember menukik jauh lebih sedikit memotong HP-nya sendiri.",
         ],
         en: [
@@ -123,6 +124,7 @@ export const power = {
           "T Payload: hold to charge a punch, 12 to 28 seconds of cooldown depending on the charge.",
           "Y Howitzer: grab someone and explode, 14 seconds of cooldown, or 5 seconds if you miss.",
           "Overboost: he catches fire while boosting, and the Payload explosion is much bigger.",
+          "Hold E near another player to carry them.",
           "He flies slower on low health. Since 26 December diving costs him far less of his own health.",
         ],
       },
