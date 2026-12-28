@@ -135,19 +135,24 @@ test("email catatan: perubahan wiki ditulis per bagian, sekali saja, dan hilang 
 });
 
 test("Native Southerner: harga rakit & data benih; benih di luar catatan diam, artikel baru memicu baca wiki", async () => {
-  const rakit = (h) => hal(`<a><b>Rakit Lv1</b><span class="num">Rakit awal, gratis · Keramba 1 · Petak kebun 2</span></a><a><b>Rakit Lv2</b><span class="num">${h} · Keramba 2 · Petak kebun 4</span></a>`);
-  const benih = (a, b) => hal(`<table><thead><tr><th>Sayur &amp; benih</th><th>Harga benih</th><th>Panen</th></tr></thead><tbody><tr><td><a>Pennywort</a></td><td>฿1,000</td><td>${a}</td></tr><tr><td><a>Galangal</a></td><td>${b}</td><td>Sekali panen</td></tr></tbody></table>`);
+  const T = (kolom, baris) => hal(`<table><thead><tr>${kolom.map((k) => `<th class="r"><button type="button">${k}</button></th>`).join("")}</tr></thead><tbody data-ln-rows>${baris.map((b) => `<tr>${b.map((x, i) => (i ? `<td class="r num">${x}</td>` : `<th scope="row"><a href="#"><img src="x">${x}</a></th>`)).join("")}</tr>`).join("")}</tbody></table>`);
+  const rakit = (h) => T(["Rafts", "Price <small>฿</small>", "Rebirth", "Veg plots"], [["Lv1", "Free", "—", "2"], ["Lv2", h, "—", "4"]]);
+  const benih = (a, b) => T(["Plants &amp; seeds", "Seed price", "First harvest"], [["Pennywort", "฿1,000", a], ["Galangal", b, "25 min"]]);
   const poin = [{ no: "a", bagian: "Rakit", teks: "Lv2: ฿25,000. 2 keramba dan 4 petak kebun." }, { no: "b", bagian: "Benih", teks: "Pennywort: Benih ฿1,000, hasil ฿720 per jam." }];
-  const f = faktaHagame({ a: rakit("฿25,000"), b: benih("12 mnt", "฿180") });
-  assert.deepEqual(f.Rakit, { Lv1: { Harga: "Rakit awal, gratis", Keramba: "1", "Petak kebun": "2" }, Lv2: { Harga: "฿25,000", Keramba: "2", "Petak kebun": "4" } });
-  assert.deepEqual(bedaWiki(f, faktaHagame({ a: rakit("฿30,000"), b: benih("10 mnt", "฿200") }), poin).map((x) => [x.bagian, x.rincian]), [["Rakit", ["Lv2, Harga: ฿25,000 jadi ฿30,000"]], ["Benih", ["Pennywort, Panen: 12 mnt jadi 10 mnt"]]]);
+  const f = faktaHagame({ a: rakit("25,000"), b: benih("12 min", "฿180") });
+  assert.deepEqual(f.Rakit, { Lv1: { "Price ฿": "Free", Rebirth: "—", "Veg plots": "2" }, Lv2: { "Price ฿": "25,000", Rebirth: "—", "Veg plots": "4" } });
+  assert.deepEqual(bedaWiki(f, faktaHagame({ a: rakit("30,000"), b: benih("10 min", "฿200") }), poin).map((x) => [x.bagian, x.rincian]), [["Rakit", ["Lv2, Price ฿: 25,000 jadi 30,000"]], ["Benih", ["Pennywort, First harvest: 12 min jadi 10 min"]]]);
   const s = { situs: { "native-southerner": SITUS["native-southerner"] }, catatan: { "native-southerner": { diperbarui: "2026-12-18T00:00:00Z", update: [] } }, poinCatatan: () => poin, jeda: 0 };
-  const H = (daftar, h) => ({ "/id/updates/": daftar.map((d) => `<a href="/id/updates/${d}/">x</a>`).join(""), "/id/updates/2026-12-20-baru/": '<h1>Update 20 Des</h1><div class="prose"><h2>Rakit</h2><ul><li>Harga Lv2 naik</li></ul></div>', "/id/wiki/rafts/": rakit(h), "/id/wiki/plants/": benih("12 mnt", "฿180") });
-  const satu = await bacaSitus(null, { ...s, now: NOW, ambil: palsu(H(["2026-11-26-update"], "฿25,000")) });
+  const H = (daftar, h) => ({ "/id/updates/": daftar.map((d) => `<a href="/id/updates/${d}/">x</a>`).join(""), "/id/updates/2026-12-20-baru/": '<h1>Update 20 Des</h1><div class="prose"><h2>Rakit</h2><ul><li>Harga Lv2 naik</li></ul></div>', "/en/wiki/rafts/": rakit(h), "/en/wiki/plants/": benih("12 min", "฿180") });
+  const satu = await bacaSitus(null, { ...s, now: NOW, ambil: palsu(H(["2026-11-26-update"], "25,000")) });
   assert.deepEqual([satu.pesan.length, satu.temuan.length], [0, 0]);
-  const dua = await bacaSitus(satu.keadaan, { ...s, now: NOW + 3 * JAM, ambil: palsu(H(["2026-12-20-baru", "2026-11-26-update"], "฿30,000")) });
+  const dua = await bacaSitus(satu.keadaan, { ...s, now: NOW + 3 * JAM, ambil: palsu(H(["2026-12-20-baru", "2026-11-26-update"], "30,000")) });
   assert.equal(dua.pesan[0].teks, "Update 20 Des\nRakit\n- Harga Lv2 naik");
-  assert.deepEqual(dua.temuan.map((t) => [t.url, t.poin[0].rincian]), [["https://ns.hagame.gg/id/wiki/rafts/", ["Lv2, Harga: ฿25,000 jadi ฿30,000"]]]);
+  assert.deepEqual(dua.temuan.map((t) => [t.url, t.poin[0].rincian]), [["https://ns.hagame.gg/en/wiki/rafts/", ["Lv2, Price ฿: 25,000 jadi 30,000"]]]);
+  // Bacaan dari bentuk halaman yang lama diganti tanpa dilaporkan sebagai perubahan.
+  const lama = structuredClone(satu.keadaan); delete lama["native-southerner"].bentuk; lama["native-southerner"].faktaPada = "2026-12-01T00:00:00Z";
+  const tiga = await bacaSitus(lama, { ...s, now: NOW + 3 * JAM, ambil: palsu(H(["2026-11-26-update"], "30,000")) });
+  assert.deepEqual([tiga.temuan.length, tiga.keadaan["native-southerner"].bentuk, tiga.keadaan["native-southerner"].fakta.Rakit.Lv2["Price ฿"]], [0, 2, "30,000"]);
 });
 
 test("Wuthering Waves: waktu UTC+8, lomba & cerita dilewati, artikel sebelum catatan ditulis tak dibuka, tautannya ke halaman resmi", async () => {

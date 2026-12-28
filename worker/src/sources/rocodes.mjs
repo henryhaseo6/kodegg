@@ -51,11 +51,16 @@ function parseHowTo(html, name) {
   return steps;
 }
 
-function shapeCode(c) {
+// "WINTERCUSTOM -5 Customization Tickets" (Slayers 2, 27 Des 2026) = kode yang hadiahnya ikut terketik di
+// kolom kode. Cirinya spasi SEBELUM strip dan tidak sesudahnya; "CaSe - SeNSiTive" (RetroStudio) kode asli.
+const MENEMPEL = /^(\S{3,}) +-(?=\S)(.+)$/;
+export function shapeCode(c) {
   if (!c || typeof c !== "object") return null;
-  const code = (c.key ?? "").trim();
+  const mentah = (c.key ?? "").trim(), [, kodeSaja, ekor] = MENEMPEL.exec(mentah) ?? [];
+  const code = kodeSaja ?? mentah;
   if (!code || !CODE_OK.test(code)) return null;
-  const reward = typeof c.reward === "string" && c.reward.trim() ? c.reward.trim() : null;
+  const tertulis = typeof c.reward === "string" && c.reward.trim() ? c.reward.trim() : null;
+  const reward = ekor && (!tertulis || /\brewards$/i.test(tertulis)) ? ekor.trim() : tertulis; // "Slayers 2 rewards" = isian umum
   const date = typeof c.published === "string" ? c.published : null; // ISO rilis
   const endsAt = typeof c.expiration === "string" ? c.expiration : null; // ISO / false
   return { code, reward, date, endsAt };

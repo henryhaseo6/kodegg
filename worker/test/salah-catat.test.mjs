@@ -1,6 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { buangSalahCatat } from "../src/salah-catat.mjs";
+import { shapeCode } from "../src/sources/rocodes.mjs";
 import { mergeWithPrevious } from "../src/archive.mjs";
 import { RIWAYAT_ULTRAW } from "../src/riwayat-ultraw.mjs";
 import { pesanManual } from "../src/pengumuman-manual.mjs";
@@ -84,4 +85,14 @@ test("Huss Valley: kode dari halaman Escape Huss Valley dan halaman Den lama dib
 test("KINGLOUIE (kode Jungle Life) dibuang dari Ocean Life, tetap ada di Jungle Life", () => {
   const d = [{ game: "ocean-life", code: "KINGLOUIE" }, { game: "ocean-life", code: "KingLouie" }, { game: "ocean-life", code: "RELEASE" }, { game: "jungle-life", code: "KINGLOUIE" }];
   assert.deepEqual(buangSalahCatat(d).map((c) => `${c.game}:${c.code}`), ["ocean-life:RELEASE", "jungle-life:KINGLOUIE"]);
+});
+
+test("RoCodes: hadiah yang ikut terketik di kolom kode dipisah, kode bertanda strip dibiarkan", () => {
+  const b = (key, reward = "Slayers 2 rewards") => { const { code, reward: h } = shapeCode({ key, reward }); return [code, h]; };
+  assert.deepEqual(b("WINTERCUSTOM -5 Customization Tickets"), ["WINTERCUSTOM", "5 Customization Tickets"]);
+  assert.deepEqual(b("WINTERBREATHING -Breathing reset", null), ["WINTERBREATHING", "Breathing reset"]);
+  assert.deepEqual(b("WINTERSPINS -100 Spins", "100 Spins"), ["WINTERSPINS", "100 Spins"]);
+  for (const k of ["CaSe - SeNSiTive", "fe5a9e17-4c3f-4e3d-b86f-a63f224b1965", "update is NOW", "HAPPY-NEW-YEAR"]) assert.deepEqual(b(k, "X"), [k, "X"]);
+  const kartu = (code) => ({ game: "slayers-2", code });
+  assert.deepEqual(buangSalahCatat([kartu("WINTERCUSTOM -5 Customization Tickets"), kartu("WINTERCUSTOM")]).map((c) => c.code), ["WINTERCUSTOM"]);
 });
