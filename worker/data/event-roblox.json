@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T02:07:01.718Z",
+ "updatedAt": "2026-12-28T03:14:32.574Z",
  "v": 1,
  "jadwal": {
   "1-anime-speed": [
@@ -848,6 +848,14 @@
     "judul": "Rework",
     "mulai": "2026-12-31T19:00:41.058Z",
     "akhir": "2026-12-31T23:45:41.058Z"
+   }
+  ],
+  "depth-incremental": [
+   {
+    "id": "1194415128005706377",
+    "judul": "Update 13",
+    "mulai": "2027-01-03T18:00:15.762Z",
+    "akhir": "2027-01-10T18:00:15.762Z"
    }
   ],
   "destroy-planets-for-powers": [
@@ -1810,6 +1818,12 @@
     "judul": null,
     "mulai": "2026-12-31T19:00:17.282Z",
     "akhir": "2027-01-01T19:00:17.282Z"
+   },
+   {
+    "id": "4148798328838161007",
+    "judul": "2x COINS + Weekend League",
+    "mulai": "2027-01-02T15:00:21.762Z",
+    "akhir": "2027-01-04T03:00:21.762Z"
    }
   ],
   "raise-the-biggest-family": [
@@ -1818,6 +1832,14 @@
     "judul": "New Update!",
     "mulai": "2027-01-02T15:00:15.047Z",
     "akhir": "2027-01-09T17:00:15.047Z"
+   }
+  ],
+  "rally-panic": [
+   {
+    "id": "408057307459617379",
+    "judul": "New Map: ???",
+    "mulai": "2027-01-02T20:00:00.000Z",
+    "akhir": "2027-01-09T20:00:00.000Z"
    }
   ],
   "rebirth-champions-ultimate": [
@@ -2478,6 +2500,14 @@
     "judul": "Magical Forest Pt. 2",
     "mulai": "2027-01-08T18:00:24.501Z",
     "akhir": "2027-01-29T18:00:24.501Z"
+   }
+  ],
+  "winch-log-simulator": [
+   {
+    "id": "4734491893954642545",
+    "judul": "Secret Update",
+    "mulai": "2026-12-30T19:00:40.623Z",
+    "akhir": "2026-12-31T19:00:40.623Z"
    }
   ],
   "world-zero": [
@@ -5884,12 +5914,6 @@
   ],
   "ragdoll-soccer": [
    {
-    "id": "1796267530636100210",
-    "judul": "Ragdoll Weekend League #1",
-    "mulai": "2026-12-26T15:00:14.108Z",
-    "akhir": "2026-12-28T03:00:14.108Z"
-   },
-   {
     "id": "8164351945639854641",
     "judul": "WINTER EVENT",
     "mulai": "2026-12-18T19:00:55.919Z",
@@ -6945,7 +6969,7 @@
   "trading-tycoon": [
    {
     "id": "8189258890620305970",
-    "judul": "Next Update????",
+    "judul": "Yachts + new marina",
     "mulai": "2026-12-27T18:00:50.307Z",
     "akhir": "2026-12-30T22:18:50.307Z"
    },
@@ -7128,14 +7152,6 @@
     "judul": "CHRISTMAS EVENT!",
     "mulai": "2026-12-25T11:39:15.120Z",
     "akhir": "2027-01-10T12:39:15.120Z"
-   }
-  ],
-  "winch-log-simulator": [
-   {
-    "id": "7654018681820807817",
-    "judul": "SNOW EVENT!",
-    "mulai": "2026-11-28T17:00:41.894Z",
-    "akhir": "2027-01-15T11:00:41.894Z"
    }
   ],
   "world-of-nukes": [
