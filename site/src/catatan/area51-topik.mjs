@@ -1,4 +1,4 @@
-// Halaman topik Road to Area 51: ending, boss, serta Stamps & crate.
+// Halaman topik Road to Area 51: ending, boss, Stamps & crate, serta badge.
 // Bahan: layar di dalam game dari screenshot pemain dan jawaban pemain di channel game-discussion Discord resminya (5 sampai 28 Des 2026),
 // ditambah panduan pemain yang ditautkan di `panduan` (road-to-area-51.mjs). Developer tak menjawab di channel itu, jadi angka selain dari
 // layar adalah hitungan atau pendapat pemain dan ditulis begitu. Yang jawabannya bertentangan ditulis dua-duanya.
@@ -10,6 +10,9 @@ const UKURAN = {
   "glass-tank": [520, 423], whistle: [520, 183], "end-mountain": [640, 244], "end-grey-matter": [560, 178], "end-overseer": [420, 375], "end-mothership": [420, 287],
   "index-giants": [960, 339], "grinning-man": [460, 443], giants: [960, 318], "rare-enemies": [960, 373], krampus: [520, 457], "polar-vault": [960, 368],
   "top-secret": [960, 322], covert: [960, 323], "general-store": [472, 338], advent: [960, 482],
+  "badge-menu": [960, 539], "badge-rarity": [960, 526], "badge-scratch": [360, 580], "badge-mint": [360, 574], "badge-obstacles": [960, 360], "badge-road": [404, 190],
+  "badge-speed": [360, 547], "badge-nonstop": [360, 566], "badge-running": [360, 566], "badge-brawler": [249, 400], "badge-up-close": [360, 585],
+  "badge-legend": [640, 480], "badge-toast": [455, 370], "badge-christmas": [960, 529],
 };
 const g = (nama, id, en) => ({ src: `${G}/${nama}.webp`, lebar: UKURAN[nama][0], tinggi: UKURAN[nama][1], id, en, ...(UKURAN[nama][0] > 700 ? { penuh: true } : {}) });
 export const gambarTopik = Object.keys(UKURAN);
@@ -279,8 +282,8 @@ const stamps = {
       id: "Beberapa hadiah kecil menumpuk cepat untuk pemain baru.",
       en: "Several small rewards add up quickly for new players.",
       butir: {
-        id: ["Index: sampai 285 Stamps dari tiap boss raksasa dan 150 dari tiap musuh langka, kalau kamu mengalahkannya 25 kali.", "Badge di dalam game: di layar yang kami lihat, +2 atau +4 Stamps per badge.", "Crate gratis tiap jam hanya ada selama akhir pekan Natal, sampai 28 Desember.", "Kode redeem: lihat daftar kode aktif di halaman kode kami."],
-        en: ["Index: up to 285 Stamps from each giant and 150 from each rare enemy, once you beat it 25 times.", "Badges inside the game: +2 or +4 Stamps per badge on the screens we saw.", "The hourly free crate only ran over the Christmas weekend, until 28 December.", "Codes: see the active list on our code page."],
+        id: ["Index: sampai 285 Stamps dari tiap boss raksasa dan 150 dari tiap musuh langka, kalau kamu mengalahkannya 25 kali.", "Badge di dalam game: di layar yang kami lihat, +1, +2, atau +4 Stamps per badge. Ambil dengan tombol CLAIM.", "Crate gratis tiap jam hanya ada selama akhir pekan Natal, sampai 28 Desember.", "Kode redeem: lihat daftar kode aktif di halaman kode kami."],
+        en: ["Index: up to 285 Stamps from each giant and 150 from each rare enemy, once you beat it 25 times.", "Badges inside the game: +1, +2 or +4 Stamps per badge on the screens we saw. Collect them with the CLAIM button.", "The hourly free crate only ran over the Christmas weekend, until 28 December.", "Codes: see the active list on our code page."],
       } },
     { nama: n("Apa yang dibeli lebih dulu", "What to buy first"),
       id: "Beli class sebelum crate. Class langsung membantu tiap run, sedangkan isi crate kebanyakan hiasan.",
@@ -349,6 +352,152 @@ const stamps = {
   ],
 };
 
+const badges = {
+  judul: n("Cara mendapat badge yang sulit", "How to get the hard badges"),
+  ket: n(
+    "Syarat dalam tanda kutip disalin dari kartu badge di dalam game. Caranya dari jawaban pemain di Discord resminya, 11 sampai 28 Desember 2026. Jumlah pemiliknya terus naik.",
+    "Requirements in quotation marks are copied from the badge cards in the game. The methods come from player answers on the official Discord, 11 to 28 December 2026. Owner counts keep rising.",
+  ),
+  baris: [
+    { nama: n("Cara membaca menu Badges", "How to read the Badges menu"),
+      id: "Buka menu Badges di lobby dan tekan satu badge untuk membaca syaratnya. Baca SEBELUM kamu mendapatkannya, karena sesudah terbuka syarat itu diganti slogan pendek. Kartu Clean Hands, misalnya, lalu cuma bertuliskan \"NOT ONE TAKEDOWN.\"",
+      en: "Open the Badges menu in the lobby and press a badge to read its requirement. Read it BEFORE you earn the badge, because afterwards a short slogan replaces it. The Clean Hands card, for example, then only says \"NOT ONE TAKEDOWN.\"",
+      butir: {
+        id: ["Pada 25 Desember menunya berisi 71 badge, termasuk 5 badge Natal. Badge North Pole tampaknya belum termasuk.", "Badge yang kami lihat memberi +1, +2, atau +4 Stamps. Tekan CLAIM di menu ini untuk mengambilnya.", "Tekan WEAR untuk memakai satu badge. Yang sedang dipakai bertanda ON.", "Badge di menu ini lebih banyak daripada badge di halaman Roblox-nya."],
+        en: ["On 25 December the menu held 71 badges, including 5 Christmas badges. The North Pole badges don't seem to be included.", "The badges we saw pay +1, +2 or +4 Stamps. Press CLAIM in this menu to collect them.", "Press WEAR to wear one badge. The one you are wearing is marked ON.", "This menu holds more badges than the game's Roblox page does."],
+      },
+      foto: [g("badge-menu", "Menu Badges di dalam game, 14 Desember, dengan Clean Hands sedang dipakai", "The Badges menu in the game on 14 December, with Clean Hands being worn")] },
+    { nama: n("Mana yang mudah, mana yang langka", "Which are easy and which are rare"),
+      id: "Persentase di tiap kartu menunjukkan berapa banyak pemain yang punya badge itu. Mulai dari yang angkanya besar. Angka di bawah dari layar 14 sampai 24 Desember.",
+      en: "The percentage on each card shows how many players own that badge. Start with the high numbers. The figures below come from screens of 14 to 24 December.",
+      butir: {
+        id: ["Mudah: First Mile (78%), Keep It Burning (42%), dan Fixer-Upper (38%).", "Sedang: Monster Truck (19%), Fireworks (16%), Last Round (6,1%), dan Perfect Crew (5,2%).", "Langka: Clocked Out (2,5%), Lone Wolf dan Full Roster (1,8%), One and Only (1,4%), dan Turret Duty (0,46%).", "Di bawah 0,1%: Not a Scratch, Mint Condition, Speed Bumps, Unstoppable, Nonstop, Clean Hands, Brawler, Up Close, Running on Empty, Pedal to the Metal, dan Road Legend."],
+        en: ["Easy: First Mile (78%), Keep It Burning (42%) and Fixer-Upper (38%).", "Medium: Monster Truck (19%), Fireworks (16%), Last Round (6.1%) and Perfect Crew (5.2%).", "Rare: Clocked Out (2.5%), Lone Wolf and Full Roster (1.8%), One and Only (1.4%) and Turret Duty (0.46%).", "Under 0.1%: Not a Scratch, Mint Condition, Speed Bumps, Unstoppable, Nonstop, Clean Hands, Brawler, Up Close, Running on Empty, Pedal to the Metal and Road Legend."],
+      },
+      foto: [g("badge-rarity", "Persentase pemilik di kartu badge, 23 Desember", "Owner percentages on the badge cards, 23 December")] },
+    { nama: "Not a Scratch",
+      id: "Syaratnya \"DRIVE THE TRUCK TO AREA 51 WITHOUT CRASHING INTO ANYTHING.\" Hanya sopirnya yang mendapat badge ini, kata seorang pemain.",
+      en: "The card says \"DRIVE THE TRUCK TO AREA 51 WITHOUT CRASHING INTO ANYTHING.\" Only the driver earns it, says one player.",
+      butir: {
+        id: ["Badge ini sekarang lebih mudah. Dulu tiap serangan boss raksasa ikut dihitung. Sesudah diubah, kata seorang pemain, tinggal satu yang berpengaruh: rintangan yang dimunculkan boss di jalan.", "Kalau gagal, game langsung memberi tahu beserta alasannya. Jadi kamu tahu kapan harus mengulang.", "Pelan lebih aman daripada cepat. Hadiahnya +4 Stamps."],
+        en: ["It is easier now. Every giant attack used to count. Since a change, one player says, only one thing matters: the obstacles that giants drop on the road.", "If you fail, the game tells you at once and gives the reason, so you know when to restart.", "Slow is safer than fast. It pays +4 Stamps."],
+      },
+      foto: [g("badge-scratch", "Kartu Not a Scratch", "The Not a Scratch card")] },
+    { nama: "Mint Condition (MNT)",
+      id: "Ini Not a Scratch versi berat: \"DRIVE THE TRUCK TO AREA 51 WITHOUT A CRASH, AND WITHOUT ONE MISSILE OR SHELL BLAST REACHING IT.\" Bedanya ada di jalan terakhir, tempat roket dan tank menembaki trukmu.",
+      en: "This is the hard version of Not a Scratch: \"DRIVE THE TRUCK TO AREA 51 WITHOUT A CRASH, AND WITHOUT ONE MISSILE OR SHELL BLAST REACHING IT.\" The difference is the last road, where rockets and a tank shoot at your truck.",
+      butir: {
+        id: ["Satu pemain butuh 8 jam sampai berhasil. Pemain lain berkali-kali gagal di area tank.", "Punya Mint Condition berarti kamu juga memenuhi syarat Not a Scratch, jadi satu run yang bersih bisa memberi dua-duanya.", "Seorang pemain menyelesaikannya sendirian dengan Top Dog, yang lain bersama tim."],
+        en: ["One player needed 8 hours to get it. Another kept failing in the tank area.", "A Mint Condition run also meets the Not a Scratch rule, so one clean run can give you both.", "One player did it solo with the Top Dog, others did it with a crew."],
+      },
+      foto: [g("badge-mint", "Kartu Mint Condition", "The Mint Condition card")] },
+    { nama: n("Apa yang dihitung sebagai tabrakan", "What counts as a crash"),
+      id: "Daftar ini dari pemain yang mengejar Not a Scratch dan Mint Condition.",
+      en: "This list comes from players who chased Not a Scratch and Mint Condition.",
+      butir: {
+        id: ["Menggagalkan: lubang dan aspal pecah, barikade, batu, batang kayu, mobil, dan sapi.", "Aman: menabrak zombie.", "Khusus Mint Condition, seorang pemain bilang pukulan boss dan bom dari kereta tidak menggagalkannya. Ia dihantam Grinning Man dan Stiltwalker, dan badge-nya tetap jalan.", "Di rute Mothership, sinar listrik di kota juga menggagalkan Mint Condition, kata satu pemain.", "Kendaraan terbang menghindari hampir semuanya, tapi tetap bisa menabrak mobil dan sapi."],
+        en: ["These fail you: holes and broken asphalt, barricades, rocks, logs, cars and cows.", "Safe: running over zombies.", "For Mint Condition, one player says giant hits and bombs from the train don't fail you. They were hit by the Grinning Man and the Stiltwalker and still kept the badge.", "On the Mothership route, the electric beams in the city fail Mint Condition too, says one player.", "A flying vehicle avoids almost everything, but it can still hit cars and cows."],
+      },
+      foto: [g("badge-obstacles", "Aspal pecah dan batu besar di jalan", "Broken asphalt and a boulder on the road"), g("badge-road", "Mobil dan aspal pecah berdampingan", "A parked car next to broken asphalt")] },
+    { nama: n("Melewati tank tanpa kena", "Getting past the tank untouched"),
+      id: "Di sinilah kebanyakan run Mint Condition gagal. Pemain menyarankan empat cara.",
+      en: "This is where most Mint Condition runs fail. Players suggest four ways.",
+      butir: {
+        id: ["Habisi tank dari jauh sebelum sempat menembak, dengan sekitar 10 tembakan heavy sniper.", "Menghindar: tank selalu membidik ke depan truk. Tetap di sudut kanan, belok ke kiri begitu lingkaran merah muncul, lalu ulangi.", "Bersama teman: berhenti total begitu tank muncul, lalu temanmu cepat-cepat menembaknya dengan Bed Gun. Satu pemain berhasil begini.", "Jalan sangat pelan, supaya tembakannya jatuh di depanmu. Pemain yang sudah punya badge ini juga menyarankan pelan.", "Awasi juga kendaraan lapis baja. Satu pemain ditabrak saat bertahan di tengah jalan."],
+        en: ["Kill the tank from far away before it can fire, with about 10 heavy sniper shots.", "Dodge: the tank always aims in front of the truck. Stay in the right corner, swerve left as soon as the red circle appears, then repeat.", "With a friend: stop completely when the tank appears, while they quickly shoot it with the Bed Gun. One player got the badge this way.", "Drive very slowly, so the shells land ahead of you. A player who has the badge also advises going slowly.", "Watch the armored vehicles too. One player was rammed while staying in the middle of the road."],
+      } },
+    { nama: n("Supaya seluruh tim dapat badge sopir", "Sharing the driver badges with your crew"),
+      id: "Not a Scratch dan Mint Condition hanya untuk sopir. Seorang pemain menyarankan bergantian: tiap teman menyetir sebentar di perjalanan yang sama, supaya semuanya mendapat badge di akhir. Cuma satu pemain yang menulis ini, jadi coba dulu di run yang tidak penting.",
+      en: "Not a Scratch and Mint Condition are for drivers only. One player suggests taking turns: each friend drives for a bit on the same trip, so everyone gets the badge at the end. Only one player wrote this, so try it first on a run that doesn't matter." },
+    { nama: n("Unstoppable: 750 kill dalam satu run", "Unstoppable: 750 kills in one run"),
+      id: "Perjalanan biasa sampai Area 51 cuma menghasilkan sekitar 300 kill, hitungan seorang pemain. Jadi kamu harus bertahan di tempat yang musuhnya terus datang.",
+      en: "A normal trip to Area 51 only gives about 300 kills, by one player's count. So you have to stay somewhere that keeps spawning enemies.",
+      butir: {
+        id: ["Lab gunung berapi: ruang Siphon dan ruang Roller. Pemain menyebut 30 menit sampai sejam. Siphon dipilih karena musuhnya kebanyakan lalat yang tidak terlalu berbahaya.", "Tarik 2 dari 3 tuas saja, supaya boss belum mulai dan alien terus muncul.", "Mothership: alien muncul tanpa henti. Satu pemain menyebut 15 sampai 30 menit.", "Satu pemain menyarankan grenade launcher, karena pelurunya tidak habis di sana. Pemain lain menduga kill temanmu tidak dihitung."],
+        en: ["The volcano lab: the Siphon room and the Roller room. Players mention 30 minutes to an hour. The Siphon is the favorite because most enemies there are flies, which are less dangerous.", "Pull only 2 of the 3 levers, so the boss doesn't start and aliens keep coming.", "The Mothership: aliens never stop spawning. One player mentions 15 to 30 minutes.", "One player suggests a grenade launcher, because you get infinite ammo there. Another guesses that kills by your teammates don't count."],
+      } },
+    { nama: n("Speed Bumps: 150 zombie dengan truk", "Speed Bumps: 150 zombies with the truck"),
+      id: "Syaratnya \"RUN DOWN 150 ZOMBIES WITH THE TRUCK IN ONE RUN.\" Dua pemain menghabiskan sekitar 50 sampai 70 menit, dan beberapa menyebutnya badge paling lama.",
+      en: "The card says \"RUN DOWN 150 ZOMBIES WITH THE TRUCK IN ONE RUN.\" Two players spent about 50 to 70 minutes, and some call it the longest badge.",
+      butir: {
+        id: ["Pom bensin yang tertutup telur merah: jangan hancurkan sarangnya, karena zombienya akan terus muncul.", "Berdua: temanmu mengumpulkan zombie jadi satu gerombolan, lalu kamu melindasnya bolak-balik.", "Sendirian: pancing zombie sampai berbaris di jalan, cepat naik ke kursi sopir, lalu lindas. Jangan selamatkan crew NPC, saran satu pemain.", "Tempat boss pertama di gunung berapi juga dipakai, tapi areanya sempit dan butuh teman untuk memancing."],
+        en: ["The gas station covered in red eggs: don't destroy the nest, because it keeps sending zombies.", "With a friend: they gather the zombies into one big group while you drive back and forth over them.", "Solo: lure the zombies into a line on the road, jump into the driver's seat and run them over. One player advises not rescuing the NPC crew.", "The first boss area at the volcano works too, but it is small and you need a friend to lure them."],
+      },
+      foto: [g("badge-speed", "Kartu Speed Bumps, 23 Desember", "The Speed Bumps card, 23 December")] },
+    { nama: "Nonstop",
+      id: "Syaratnya \"DRIVE TO AREA 51 WITHOUT THE TRUCK EVER STOPPING.\" Kuncinya teman yang mengambil bensin selagi kamu terus menyetir.",
+      en: "The card says \"DRIVE TO AREA 51 WITHOUT THE TRUCK EVER STOPPING.\" The key is a friend who fetches fuel while you keep driving.",
+      butir: {
+        id: ["Isi bensin di titik awal masih boleh, kata seorang pemain.", "Teman melompat turun untuk membeli bensin, atau mengambil piano dan jukebox untuk dijadikan bahan bakar.", "Class Trucker menghemat bensin, jadi cocok untuk sopirnya."],
+        en: ["Filling up at the very start is still allowed, says one player.", "Friends jump out to buy fuel, or to grab pianos and jukeboxes to use as fuel.", "The Trucker class saves fuel, which makes it a good pick for the driver."],
+      },
+      foto: [g("badge-nonstop", "Kartu Nonstop, 26 Desember", "The Nonstop card, 26 December")] },
+    { nama: "Running on Empty",
+      id: "Syaratnya \"REACH AREA 51 WITH AN EMPTY TANK.\" Tangkinya harus benar-benar 0%. Sisa 2 atau 3% belum cukup, kata pemain. Truk tetap menggelinding pelan tanpa bensin, jadi biarkan tangkinya habis menjelang garis akhir dan lanjutkan pelan-pelan.",
+      en: "The card says \"REACH AREA 51 WITH AN EMPTY TANK.\" The tank must be at exactly 0%. Players say 2 or 3% left is not enough. The truck still rolls slowly without fuel, so let the tank run dry near the end and keep creeping forward.",
+      foto: [g("badge-running", "Kartu Running on Empty", "The Running on Empty card")] },
+    { nama: "Clean Hands",
+      id: "Syaratnya \"BEAT THE GAME WITHOUT TAKING DOWN A SINGLE ENEMY (RUN-OVERS COUNT).\" Artinya menabrak musuh juga dihitung sebagai kill, jadi jangan menyetir.",
+      en: "The card says \"BEAT THE GAME WITHOUT TAKING DOWN A SINGLE ENEMY (RUN-OVERS COUNT).\" That means hitting enemies with the truck counts as a kill, so don't drive.",
+      langkah: {
+        id: ["Main bersama teman, dan biarkan mereka menyetir, menembak, dan melawan boss.", "Jangan memukul dan jangan menembak. Kill milik temanmu tidak menggagalkanmu.", "Jangan selamatkan crew NPC. Satu pemain curiga kill mereka, juga kill dari turret yang kamu isi pelurunya, dihitung sebagai milikmu. Dua pemain lain tidak membawa crew atau menyarankan begitu."],
+        en: ["Play with friends, and let them drive, shoot and fight the boss.", "Don't hit and don't shoot. Kills by your friends don't fail you.", "Don't rescue the NPC crew. One player suspects that their kills, and kills from a turret you loaded, count as yours. Two others skipped the crew or advise it."],
+      } },
+    { nama: n("Brawler dan Up Close", "Brawler and Up Close"),
+      id: "Dua badge ini untuk senjata jarak dekat. Brawler berbunyi \"BEAT THE GAME USING ONLY MELEE WEAPONS. TAKE DOWN AT LEAST 50.\" dan Up Close \"TAKE DOWN 100 ENEMIES WITH MELEE WEAPONS IN ONE RUN.\"",
+      en: "These two are for melee weapons. Brawler reads \"BEAT THE GAME USING ONLY MELEE WEAPONS. TAKE DOWN AT LEAST 50.\" and Up Close reads \"TAKE DOWN 100 ENEMIES WITH MELEE WEAPONS IN ONE RUN.\"",
+      butir: {
+        id: ["Satu run yang tamat dengan 100 kill jarak dekat dan tanpa senjata api memenuhi syarat keduanya.", "Temanmu boleh memakai senjata api. Kamu sendiri yang harus mencapai 50 kill jarak dekat, kata satu pemain.", "Bisa dilakukan sendirian, tapi menurut satu pemain lama dan menyebalkan.", "Belum jelas: apakah turret boleh dipakai, dan apakah kill crew NPC menggagalkannya. Untuk boss Overseer, biarkan temanmu yang menembak. Lewati juga Ruth, karena menyelamatkannya perlu menembak."],
+        en: ["One winning run with 100 melee kills and no guns meets both requirements.", "Your friends may use guns. You are the one who needs the 50 melee kills, according to one player.", "It can be done solo, but one player calls it long and annoying.", "Still unclear: whether turrets are allowed, and whether kills by the NPC crew fail you. Let your friends shoot the Overseer. Skip Ruth too, because rescuing her takes shooting."],
+      },
+      foto: [g("badge-brawler", "Kartu Brawler", "The Brawler card"), g("badge-up-close", "Kartu Up Close", "The Up Close card")] },
+    { nama: n("Dream Team, Stock Truck & Pedal to the Metal", "Dream Team, Stock Truck & Pedal to the Metal"),
+      id: "Syarat di ketiga kartu ini belum kami lihat, jadi isinya penjelasan pemain.",
+      en: "We have not seen the requirements on these three cards, so this is what players say.",
+      butir: {
+        id: ["Dream Team: menang bertiga dengan 3 class yang berbeda, kata satu pemain.", "Stock Truck: satu pemain mengira artinya menang dengan Bed Gun sebagai satu-satunya upgrade. Belum ada yang memastikan.", "Pedal to the Metal: selesaikan run di bawah 40 menit, kata dua pemain. Berhenti sebentar masih boleh."],
+        en: ["Dream Team: win with three players using 3 different classes, according to one player.", "Stock Truck: one player thinks it means winning with the Bed Gun as your only upgrade. Nobody has confirmed it.", "Pedal to the Metal: finish a run in under 40 minutes, say two players. Short stops are still fine."],
+      } },
+    { nama: n("Badge boss dan ending", "Boss and ending badges"),
+      id: "Caranya sudah kami tulis di halaman lain, jadi di sini ringkasannya saja.",
+      en: "We cover these on our other pages, so here is the short version.",
+      butir: {
+        id: ["Big Game Hunter: kalahkan 5 boss raksasa dalam satu run, termasuk Patient Zero dan Grinning Man. Lihat halaman Bosses.", "So Close: jatuh di jembatan putus menuju kota. Lihat halaman Endings.", "Grey Matter: \"WENT TO THE MOON. CAME BACK.\" Kamu mendapatkannya di ending bulan."],
+        en: ["Big Game Hunter: beat 5 giants in one run, including Patient Zero and the Grinning Man. See the Bosses page.", "So Close: fall at the broken bridge on the way to the city. See the Endings page.", "Grey Matter: \"WENT TO THE MOON. CAME BACK.\" You earn it in the moon ending."],
+      } },
+    { nama: n("Badge Natal yang terbatas waktu", "Limited time Christmas badges"),
+      id: "Bagian CHRISTMAS 2026 berisi 5 badge. Layar tanggal 25 Desember menulis sisa 15 hari, jadi batasnya sekitar 9 Januari 2027.",
+      en: "The CHRISTMAS 2026 section holds 5 badges. A screen from 25 December showed 15 days left, so they end around 9 January 2027.",
+      butir: {
+        id: ["Secret Santa: \"SAVE ST. NICK FROM THE STOLEN SLEIGH.\" Langkahnya ada di halaman Endings.", "Krampus: kalahkan Krampus. Dimiliki 2,0% pemain pada 25 Desember.", "Christmas Morning: kartunya cuma bertuliskan \"YOU WERE THERE.\", dan pemain menunjukkannya pada 25 Desember.", "Snowed In: syaratnya belum kami temukan.", "Badge kelima: namanya terpotong di layar yang kami lihat. Satu panduan pemain menyebut ada badge Krampus yang meminta menang tanpa ada anggota tim yang mati. Mungkin itu badge ini."],
+        en: ["Secret Santa: \"SAVE ST. NICK FROM THE STOLEN SLEIGH.\" The steps are on the Endings page.", "Krampus: beat Krampus. 2.0% of players had it on 25 December.", "Christmas Morning: the card only says \"YOU WERE THERE.\", and a player showed it on 25 December.", "Snowed In: we have not found the requirement.", "The fifth badge: its name is cut off on the screen we saw. One player guide mentions a Krampus badge that asks for a win without anyone in the team dying. It may be this one."],
+      },
+      foto: [g("badge-christmas", "Kelima badge Natal di menu Badges", "The five Christmas badges in the Badges menu")] },
+    { nama: n("Badge mode North Pole", "North Pole mode badges"),
+      id: "Mode ini terbatas dan berakhir di pergantian tahun, jadi kejar badge-nya lebih dulu. Jamnya ada di panduan umum. Kapan tiap badge muncul dicatat di satu panduan pemain.",
+      en: "This limited mode ends around New Year, so go for its badges first. The exact time is in the general guide. One player guide noted when each badge appears.",
+      butir: {
+        id: ["True North: saat tiba di Kutub Utara.", "Silent Night: sesudah mengalahkan Krampus.", "All Is Calm: sesudah mengalahkan Mecha Santa.", "Home for Christmas, The Nice List, dan Fresh Powder: muncul bersama di akhir run."],
+        en: ["True North: when you reach the North Pole.", "Silent Night: after you beat Krampus.", "All Is Calm: after you beat Mecha Santa.", "Home for Christmas, The Nice List and Fresh Powder: together at the end of the run."],
+      } },
+    { nama: "The Nice List",
+      id: "Kartunya belum kami lihat. Pemain mengutip kata \"clean ride\" dan \"never going down past the door\", dan masih menebak artinya. Seorang pemain tidak menabrak, tidak mati, dan menyelamatkan elf, tapi tetap tidak mendapatkannya.",
+      en: "We have not seen the card. Players quote the words \"clean ride\" and \"never going down past the door\", and are still guessing what they mean. One player didn't crash, didn't die and saved an elf, and still didn't get it.",
+      butir: {
+        id: ["Tafsiran pertama: jangan mati sebelum bertemu boss Santa, dan jangan membunuh siapa pun di perjalanan. Jadi jangan menyetir, karena truk melindas zombie.", "Tafsiran kedua: jangan mati sesudah masuk Kutub Utara, jangan menabrak saat naik snowmobile di akhir, dan selamatkan 7 elf. Padahal menurut panduan pemain satu run cuma muat 4 elf.", "Kalau mau mencoba, ikuti dua-duanya sekaligus dan bawa elf sebanyak mungkin."],
+        en: ["First reading: don't die before you meet the Santa boss, and don't kill anything on the ride. So don't drive, because the truck runs over zombies.", "Second reading: don't die once you enter the North Pole, don't crash the snowmobile at the end, and save 7 elves. A player guide says one run only fits 4, though.", "If you want to try, follow both at once and bring as many elves as you can."],
+      } },
+    { nama: n("Road Legend: badge terakhir", "Road Legend: the last badge"),
+      id: "Syaratnya \"EARN EVERY OTHER BADGE. EVENT BADGES DON'T COUNT.\" Jadi badge Natal boleh dilewatkan. Pada 24 Desember baru 70 pemain yang memilikinya.",
+      en: "The card says \"EARN EVERY OTHER BADGE. EVENT BADGES DON'T COUNT.\" So you can skip the Christmas badges. On 24 December only 70 players had it.",
+      butir: {
+        id: ["Sekali didapat, badge ini tidak hilang. Pemilik lama tetap memilikinya walaupun badge baru terus ditambahkan.", "Karena itu mengejarnya lebih awal menguntungkan: tiap badge baru membuatnya makin berat.", "Paling memakan waktu menurut pemain: Speed Bumps, Unstoppable, dan Mint Condition. Mereka tidak sepakat mana yang tersulit."],
+        en: ["Once earned, it never goes away. Early owners keep it even though new badges keep being added.", "So it pays to go for it early: every new badge makes it harder.", "The most time consuming, say players: Speed Bumps, Unstoppable and Mint Condition. They don't agree on which one is hardest."],
+      },
+      foto: [g("badge-legend", "Kartu Road Legend saat dimiliki 70 pemain", "The Road Legend card when 70 players had it"), g("badge-toast", "Notifikasi saat Road Legend terbuka", "The notification when Road Legend unlocks")] },
+  ],
+};
+
 export const topik = [
   halaman("endings", "Endings", endings, {
     judul: n("Semua ending Road to Area 51", "All Road to Area 51 endings"),
@@ -373,5 +522,13 @@ export const topik = [
     ringkas: n("Cara tercepat mengumpulkan Stamps di Road to Area 51, urutan belanja, peluang 3 crate, dan Snowflake Tokens.", "The fastest ways to earn Stamps in Road to Area 51, what to buy first, the odds of 3 crates and Snowflake Tokens."),
     utama: { posisi: 0, id: "Menembaki zombie dari atap truk. Gambar: Road to Area 51", en: "Shooting zombies from the roof. Art: Road to Area 51" },
     fakta: [[n("Stamps terbanyak", "Most Stamps"), n("The Mountain, sampai 431 (map biasa)", "The Mountain, up to 431 (normal map)")], [n("Tercepat", "Fastest"), n("Mothership, 8 sampai 18 menit", "Mothership, 8 to 18 minutes")], [n("Beli dulu", "Buy first"), n("Class Trucker, 250 Stamps", "Trucker class, 250 Stamps")]],
+  }),
+  halaman("badges", "Badges", badges, {
+    judul: n("Badge Road to Area 51 dan cara mendapatnya", "Road to Area 51 badges and how to get them"),
+    topik: n("Mint Condition, Unstoppable & Lainnya", "Mint Condition, Unstoppable & More"),
+    kartu: n("Not a Scratch, Mint Condition, dan badge langka lain", "Not a Scratch, Mint Condition and other rare badges"),
+    ringkas: n("Cara mendapat badge tersulit Road to Area 51: Not a Scratch, Mint Condition, Unstoppable, dan Speed Bumps.", "How to get the hardest Road to Area 51 badges: Not a Scratch, Mint Condition, Unstoppable and Speed Bumps."),
+    utama: { posisi: 0, id: "Sand Worm di depan truk. Gambar: Road to Area 51", en: "A Sand Worm ahead of the truck. Art: Road to Area 51" },
+    fakta: [[n("Jumlah", "Total"), n("71 badge (25 Desember)", "71 badges (25 December)")], [n("Paling langka", "Rarest"), n("Mint Condition (22 Desember)", "Mint Condition (22 December)")], [n("Hadiah", "Reward"), n("+1 sampai +4 Stamps", "+1 to +4 Stamps")]],
   }),
 ];
