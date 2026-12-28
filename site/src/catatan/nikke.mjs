@@ -11,12 +11,39 @@ const seni = (berkas, versi) => gambar(berkas, `Gambar resmi NIKKE untuk versi $
 
 const UPDATE = [
   {
+    waktu: "2026-12-28T08:05:00Z", kode: [], url: A + "1587018514756141161",
+    id: ["Maintenance 31 Desember, siapkan ruang kosong 18 GB", "Maintenance dan update versinya berjalan 31 Desember, dijadwalkan 7 jam. Lamanya masih bisa berubah."],
+    en: ["Maintenance on 31 December, with 18 GB of space needed", "Maintenance and the version update run on 31 December and are scheduled to take 7 hours. The actual length may vary."],
+    rincian: {
+      id: ["HP butuh ruang kosong minimal 18 GB untuk update ini, atau 25 GB untuk pemain baru", "Kompensasi maintenance diumumkan belakangan"],
+      en: ["Your phone needs at least 18 GB of free space for this update, or 25 GB for new players", "Maintenance compensation will be announced later"],
+    },
+  },
+  {
+    waktu: "2026-12-28T06:03:00Z", kode: [], url: A + "1586987810714554420",
+    id: ["New Year Countdown Gift: hadiah lewat mail tiap hari", "Dari 28 sampai 31 Desember, login ke game untuk menerima New Year Greeting Mails dan mengambil hadiahnya."],
+    en: ["New Year Countdown Gift: a gift by mail every day", "From 28 to 31 December, log in to receive New Year Greeting Mails and claim your gifts."],
+    rincian: {
+      id: ["Mail dikirim sekali sehari di dalam game, dan bisa terlambat"],
+      en: ["Mail goes out once a day in the game, and may arrive late"],
+    },
+  },
+  {
     waktu: "2026-12-27T10:53:00Z", kode: ["DOROTHY2027GIFT", "MATIS2027GIFT", "EDEN2027GIFT", "COUNTERS2027GIFT", "GODDESS2027GIFT"], url: A + "1586691321500794901", gambar: seni("fairytale", "FAIRY TALE'S END"),
     id: ["Livestream Tahun Baru: lima kode dan Dorothy: Goddess", "Livestream-nya memperkenalkan Dorothy: Goddess dan event FAIRY TALE'S END yang rilis 31 Desember. Tiap kodenya berisi Advanced Recruit Voucher ×2 plus hadiah lain, dan berlaku sampai 27 Januari."],
     en: ["New Year livestream: five codes and Dorothy: Goddess", "The stream introduced Dorothy: Goddess and the FAIRY TALE'S END event, out on 31 December. Each code holds Advanced Recruit Voucher ×2 plus other rewards, and works until 27 January."],
     rincian: {
       id: ["Kode keempat yang benar COUNTERS2027GIFT, pakai S. Channel kode Discord resminya salah ketik COUNTER2027GIFT", "SSR baru: Dorothy: Goddess (Pilgrim, SMG), dengan Pick Up Recruitment sendiri", "Story event FAIRY TALE'S END, ber-voice penuh: 31 Desember sesudah maintenance sampai 21 Januari", "Kostum terbatas Goddess of Victory untuk Dorothy: Goddess lewat Costume Gacha: 1 sampai 22 Januari (UTC+9)", "Hadiah Tahun Baru setara lebih dari 115 recruit, dari event komunitas, mail Tahun Baru, dan event di dalam game", "Teaser kolaborasi baru berbentuk Event Quest. Nama game-nya belum dibuka"],
       en: ["The fourth code is COUNTERS2027GIFT, with an S. The official Discord code channel mistyped it as COUNTER2027GIFT", "New SSR: Dorothy: Goddess (Pilgrim, SMG), with her own Pick Up Recruitment", "Fully voiced story event FAIRY TALE'S END: 31 December after maintenance until 21 January", "Limited costume Goddess of Victory for Dorothy: Goddess through the Costume Gacha: 1 to 22 January (UTC+9)", "New Year rewards worth over 115 recruits, from community events, New Year mail and in-game events", "Teaser for a new collaboration in the form of an Event Quest. The partner has not been named"],
+    },
+  },
+  {
+    waktu: "2026-12-27T09:13:00Z", kode: [], url: A + "1586673453740724390",
+    id: ["PC Launcher diperbarui karena masalah domain", "Salah satu domain yang dipakai PC Launcher ternyata tidak dikelola tim NIKKE, jadi diganti dengan domain resmi. Tutup PC Launcher lalu buka lagi supaya update-nya terpasang."],
+    en: ["PC Launcher updated over a domain issue", "One of the domains used by the PC Launcher was not managed by the NIKKE team, so it was replaced with an official one. Close the PC Launcher and open it again to apply the update."],
+    rincian: {
+      id: ["Untuk masalah domain ini, pemeriksaan resminya tidak menemukan tanda PC Launcher diubah pihak lain atau ancaman keamanan nyata"],
+      en: ["For this domain issue, the official investigation found no signs of PC Launcher tampering or any actual security threat"],
     },
   },
   {
@@ -265,7 +292,10 @@ export default {
       "The NIKKE event schedule, when new codes appear, Recruit and Mileage rules, the level 160 wall, and Anomaly Interception.",
     ),
   },
-  diperbarui: "2026-12-27T11:25:00Z",
+  diperbarui: "2026-12-28T09:24:00Z",
+  revisi: [
+    { waktu: "2026-12-28T09:24:00Z", di: ["update"], id: "Ditambah: jam maintenance 31 Desember, hadiah mail Tahun Baru tiap hari, dan update PC Launcher.", en: "Added: the 31 December maintenance hours, the daily New Year mail gifts, and the PC Launcher update." },
+  ],
   gambarAtas: { src: "/assets/catatan/nikke-atas.webp", besar: "/assets/catatan/nikke-atas-1200.webp", lebar: 768, tinggi: 432 },
   gambarMilik: "SHIFT UP",
   ringkas: t(
@@ -274,19 +304,19 @@ export default {
   ),
   mendatang: [
     {
-      sampai: "2026-12-23T19:59:00Z",
-      id: ["Bready: Santa Stollen, Diesel, dan Brid berakhir 24 Desember", "Banner Bready: Santa Stollen, Diesel: Winter Sweets, dan Brid: Silent Track selesai pukul 02.59 WIB. Sesudah itu mereka tidak ada di Ordinary Recruit atau Mileage Shop."],
-      en: ["Bready: Santa Stollen, Diesel and Brid end on 24 December", "The Bready: Santa Stollen, Diesel: Winter Sweets and Brid: Silent Track banners close at 04:59 (UTC+9). After that they are not in Ordinary Recruit or the Mileage Shop."],
-    },
-    {
-      sampai: "2026-12-27T19:59:00Z",
-      id: ["Full Burst Day terakhir, 26 sampai 28 Desember", "Mulai 26 Desember pukul 03.00 WIB, selesai 28 Desember pukul 02.59 WIB."],
-      en: ["The last Full Burst Day, 26 to 28 December", "From 26 December at 05:00 to 28 December at 04:59 (UTC+9)."],
-    },
-    {
       sampai: "2026-12-30T19:59:00Z",
       id: ["A.C.P.U.! HO HO HOLD IT! berakhir 31 Desember", "Cerita, MECHA PATROL DRIFT, dan login Christmas Village Map selesai pukul 02.59 WIB."],
       en: ["A.C.P.U.! HO HO HOLD IT! ends on 31 December", "The story event, MECHA PATROL DRIFT and the Christmas Village Map login event close at 04:59 (UTC+9)."],
+    },
+    {
+      sampai: "2026-12-31T09:00:00Z",
+      id: ["Maintenance 31 Desember, 09.00 sampai 16.00 WIB", "Untuk update versi berikutnya. Siapkan ruang kosong 18 GB di HP, atau 25 GB untuk pemain baru. Lamanya masih bisa berubah."],
+      en: ["Maintenance on 31 December, 11:00 to 18:00 (UTC+9)", "For the next version update. Keep 18 GB free on your phone, or 25 GB for new players. The actual length may vary."],
+    },
+    {
+      sampai: "2026-12-31T14:59:00Z",
+      id: ["New Year Countdown Gift, 28 sampai 31 Desember", "Login untuk mengambil hadiah dari New Year Greeting Mails. Mail dikirim tiap hari pukul 09.00 WIB dan bisa terlambat."],
+      en: ["New Year Countdown Gift, 28 to 31 December", "Log in to claim gifts from New Year Greeting Mails. Mail goes out daily at 11:00 (UTC+9) and may arrive late."],
     },
     {
       sampai: "2026-12-31T14:59:00Z",
@@ -476,8 +506,8 @@ export default {
       en: ["NIKKE's official time", "Announcements use UTC+9. Most events start and end at 05:00 (UTC+9), when the game's day changes."],
     },
     {
-      id: ["Siapkan ruang kosong", "Update 3 Desember butuh ruang kosong 19 GB, atau 25 GB untuk pemain baru. iPhone dan iPad minimal iOS 15."],
-      en: ["Free up some space", "The 3 December update needs 19 GB of free space, or 25 GB for new players. iPhone and iPad need iOS 15 or later."],
+      id: ["Siapkan ruang kosong", "Update 31 Desember butuh ruang kosong 18 GB, atau 25 GB untuk pemain baru. iPhone dan iPad minimal iOS 15."],
+      en: ["Free up some space", "The 31 December update needs 18 GB of free space, or 25 GB for new players. iPhone and iPad need iOS 15 or later."],
     },
     {
       id: ["Pernah main di PC sejak 27 September?", "Jalankan cek keamanan ACE di klien PC resminya, karena launcher Windows sempat disusupi. Detailnya ada di riwayat update, 4 November."],
