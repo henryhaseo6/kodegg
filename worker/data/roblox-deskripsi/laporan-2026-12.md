@@ -7230,3 +7230,19 @@ Versi 2026-12-28 01:12 UTC · berubah +1/−1 baris
 Kode: tidak ada
 Catatan AI: Deskripsi hanya mengarahkan ke server komunitas untuk kode, tidak ada kode yang ditulis.
 
+## 2026-12-28 02:06 UTC — API (claude-haiku-5-5)
+Dibaca 3 deskripsi · 2 kode · 0 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+### Pentolan · 5427 pemain · [deskripsi](https://www.roblox.com/games/115968176356639/)
+Versi 2026-12-28 02:02 UTC · berubah +0/−4 baris
+  − `⚠️ BETA TEST: EXPECT BUGS ⚠️`
+  − `Pentolan is still in development. You may run into bugs, missing features, or progress resets during testing. Thank you for helping us build`
+  − `🏆 BETA TESTER REWARD`
+  − `Play for 3 hours and serve 100 customers to claim Rp100.000 and the exclusive Beta Tester badge!`
+Kode:
+- **SORRY** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **BETA** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+Catatan AI: Dua kode dari kalimat 'REDEEM CODE: SORRY and BETA'. Tidak ada hadiah yang disebut.
+
+**Tanpa kode & tanpa catatan (2):** Pixel Blade (berubah +0/−1 baris) · World Tower Defense (berubah +3/−2 baris)
+

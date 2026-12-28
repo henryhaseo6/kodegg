@@ -1211,6 +1211,38 @@
     }
    ]
   },
+  "roblox:do-not-swerve": {
+   "nama": "Do Not Swerve!",
+   "slug": "do-not-swerve",
+   "pemain": 4061,
+   "jenis": "baru",
+   "sejak": "2026-12-28T01:17:23.613Z",
+   "kode": [
+    {
+     "code": "LUCKYPAWS",
+     "reward": "free GAMEPASS",
+     "baru": true,
+     "resmi": true,
+     "s": "4eb1af75c0",
+     "putusan": "ok"
+    },
+    {
+     "code": "release",
+     "reward": null,
+     "s": "6c3bbe6270",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "code": "LUCKYPAWS",
+     "reward": "free GAMEPASS",
+     "firstSeenAt": "2026-12-28T01:12:09.021Z",
+     "resmi": true,
+     "date": "2026-12-28T01:12:09.021Z"
+    }
+   ]
+  },
   "roblox:superhero-doomsday-survival": {
    "nama": "Superhero Doomsday Survival",
    "slug": "superhero-doomsday-survival",
@@ -3605,43 +3637,276 @@
     }
    ]
   },
-  "roblox:do-not-swerve": {
-   "nama": "Do Not Swerve!",
-   "slug": "do-not-swerve",
-   "pemain": 4061,
+  "roblox:universal-tower-defense-z": {
+   "nama": "Universal Tower Defense Z",
+   "slug": "universal-tower-defense-z",
+   "pemain": 24006,
    "jenis": "baru",
-   "sejak": "2026-12-28T01:17:23.613Z",
+   "sejak": "2026-12-28T02:07:09.229Z",
    "kode": [
     {
-     "code": "LUCKYPAWS",
-     "reward": "free GAMEPASS",
+     "code": "SummerweenIsHere!",
+     "reward": null,
      "baru": true,
+     "s": "c0f4598fe6",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "resmi": []
+     }
+    },
+    {
+     "code": "Universal4.5",
+     "reward": null,
+     "baru": true,
+     "s": "1339d22d6a",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "resmi": []
+     }
+    },
+    {
+     "code": "ApologiesForTheExtendedWait!",
+     "reward": null,
+     "baru": true,
+     "s": "9fba434752",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "resmi": []
+     }
+    },
+    {
+     "code": "NewLooks!",
+     "reward": "100 Trait Rerolls",
+     "s": "583917ce66",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "100 Trait Rerolls",
+      "resmi": []
+     }
+    },
+    {
+     "code": "LastChanceUniversalBanner!",
+     "reward": "100K Universal Gems Part 1, 100K Universal Gems Part 2",
+     "s": "ba2a4ee5b4",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "100K Universal Gems Part 1, 100K Universal Gems Part 2",
+      "resmi": []
+     }
+    },
+    {
+     "code": "UPDATESOON",
+     "reward": "20k Gems, 25 Trait Rerolls",
+     "s": "07d2b56db7",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "20k Gems, 25 Trait Rerolls",
+      "resmi": []
+     }
+    },
+    {
+     "code": "UniversalComeback!!",
+     "reward": "200 Trait Rerolls",
+     "s": "870f98929e",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "200 Trait Rerolls",
+      "resmi": []
+     }
+    },
+    {
+     "code": "THANKYOUFORWAITING",
+     "reward": "50 Stat Locks, 25 Trait Rerolls, 50 Stat Rerolls",
+     "s": "9845feccec",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "50 Stat Locks, 25 Trait Rerolls, 50 Stat Rerolls",
+      "resmi": []
+     }
+    },
+    {
+     "code": "DemonicCyborgEvolved",
+     "reward": "5K Gems and 25 Trait Rerolls",
+     "s": "501073b256",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "5K Gems and 25 Trait Rerolls",
+      "resmi": []
+     }
+    },
+    {
+     "code": "WeLoveUTDZ!",
+     "reward": "Fern & Evo Items, 12 Mythic Etherealization Shards, Kenpachi Evo",
+     "s": "d8c4b48ea2",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg",
+       "Roblox Den"
+      ],
+      "hadiahSumber": "Fern & Evo Items, 12 Mythic Etherealization Shards, Kenpachi Evo",
+      "resmi": []
+     }
+    }
+   ],
+   "titip": [
+    {
+     "code": "SummerweenIsHere!",
+     "reward": "",
+     "denSejak": "2026-12-26T23:08:44.892Z",
+     "firstSeenAt": "2026-12-28T02:02:01.281Z",
+     "lemah": true,
+     "date": "2026-12-26T23:08:44.892Z"
+    },
+    {
+     "code": "Universal4.5",
+     "reward": "",
+     "denSejak": "2026-12-26T23:08:44.892Z",
+     "firstSeenAt": "2026-12-28T02:02:01.281Z",
+     "lemah": true,
+     "date": "2026-12-26T23:08:44.892Z"
+    },
+    {
+     "code": "ApologiesForTheExtendedWait!",
+     "reward": "",
+     "denSejak": "2026-12-26T23:08:44.892Z",
+     "firstSeenAt": "2026-12-27T01:02:15.582Z",
+     "lemah": true,
+     "date": "2026-12-26T23:08:44.892Z"
+    }
+   ]
+  },
+  "roblox:1-stand-evolution": {
+   "nama": "+1 Stand Evolution",
+   "slug": "1-stand-evolution",
+   "pemain": 3008,
+   "jenis": "baru",
+   "sejak": "2026-12-28T02:07:09.229Z",
+   "kode": [
+    {
+     "code": "QOL",
+     "reward": null,
+     "baru": true,
+     "s": "d53454f3e8",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "resmi": []
+     }
+    },
+    {
+     "code": "WORLD3",
+     "reward": null,
+     "s": "35449a18c5",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "resmi": []
+     }
+    }
+   ],
+   "titip": [
+    {
+     "code": "QOL",
+     "reward": "",
+     "denSejak": "2026-12-28T01:22:17.175Z",
+     "firstSeenAt": "2026-12-28T02:02:01.281Z",
+     "lemah": true,
+     "date": "2026-12-28T01:22:17.175Z"
+    }
+   ]
+  },
+  "roblox:ishin": {
+   "nama": "Ishin",
+   "slug": "ishin",
+   "pemain": 1793,
+   "jenis": "baru",
+   "sejak": "2026-12-28T02:07:09.229Z",
+   "kode": [
+    {
+     "code": "ARCADE",
+     "reward": null,
+     "baru": true,
+     "s": "1782df8063",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "resmi": []
+     }
+    },
+    {
+     "code": "FIGHTFIGHT",
+     "reward": null,
+     "baru": true,
+     "s": "1f046c499a",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "resmi": []
+     }
+    }
+   ],
+   "titip": [
+    {
+     "code": "ARCADE",
+     "reward": "",
+     "denSejak": "2026-12-27T16:58:20.705Z",
+     "firstSeenAt": "2026-12-28T02:02:01.281Z",
+     "lemah": true,
+     "date": "2026-12-27T16:58:20.705Z"
+    },
+    {
+     "code": "FIGHTFIGHT",
+     "reward": "",
+     "denSejak": "2026-12-27T16:58:20.705Z",
+     "firstSeenAt": "2026-12-28T02:02:01.281Z",
+     "lemah": true,
+     "date": "2026-12-27T16:58:20.705Z"
+    }
+   ]
+  },
+  "roblox:build-a-boat-to-explore": {
+   "nama": "Build a Boat to Explore",
+   "slug": "build-a-boat-to-explore",
+   "pemain": 2054,
+   "jenis": "susulan",
+   "sejak": "2026-12-28T02:07:09.229Z",
+   "kode": [
+    {
+     "code": "CASH",
+     "reward": null,
      "resmi": true,
-     "s": "4eb1af75c0",
+     "s": "73241b3e09",
      "bukti": {
       "sumber": [],
       "resmi": [
        {
         "asal": "deskripsi game di Roblox",
-        "teks": "🤫 Code for free GAMEPASS: LUCKYPAWS\n\n🚑 DO NOT SWERVE! 🚑\nYour patient needs surgery NOW... and the hospital is miles away!\n\nOne player DRIVES the ambulance. The others OPERATE in the back. Every pothole, sharp turn and hard brake sends the tools sliding and the patient's heart racing. Drive sm…"
+        "teks": "🚤 Welcome to Build a Boat to Explore!\n\n🔨 Build your own boat!\n🌊 Explore the ocean and travel as far as you can!\n💰 Earn money and unlock new parts!\n⚙️ Upgrade your boat to reach even further!\n\n🏆 How far can you go?\n\nCode: CASH\n\n👍 Like and favorite the game if you enjoy playing!"
        }
       ]
      }
-    },
-    {
-     "code": "release",
-     "reward": null,
-     "s": "6c3bbe6270",
-     "putusan": "ok"
-    }
-   ],
-   "titip": [
-    {
-     "code": "LUCKYPAWS",
-     "reward": "free GAMEPASS",
-     "firstSeenAt": "2026-12-28T01:12:09.021Z",
-     "resmi": true,
-     "date": "2026-12-28T01:12:09.021Z"
     }
    ]
   }
