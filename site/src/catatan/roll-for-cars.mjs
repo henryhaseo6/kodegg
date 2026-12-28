@@ -29,7 +29,7 @@ export default {
   },
   diperbarui: "2026-12-28T16:39:00Z",
   revisi: [
-    { waktu: "2026-12-28T16:39:00Z", di: ["panduan"], id: "Ditambah: enam Limited Car, Daily Rewards 20 hari, dan cara memberi booster dari Update 2.9.1.", en: "Added: the six Limited Cars, the 20-day Daily Rewards and booster gifting from Update 2.9.1." },
+    { waktu: "2026-12-28T16:39:00Z", di: ["panduan"], id: "Ditambah: enam Limited Car, Daily Rewards 20 hari, dan pemberian booster ke teman dari Update 2.9.1.", en: "Added: the six Limited Cars, the 20-day Daily Rewards and gifting boosters to friends from Update 2.9.1." },
   ],
   ringkas: t(
     "Roll for Cars adalah simulator di Roblox dari Triple Fox Games. Kamu roll untuk mendapat container, membuka mobil dari dalamnya, lalu menaruhnya di track supaya menghasilkan Cash. Gamenya dibuat 9 Oktober 2026 dan sudah dikunjungi 22 juta kali. Banyak kodenya keluar saat Admin Abuse dan hanya berlaku 24 jam.",
@@ -74,7 +74,7 @@ export default {
         { nama: "Formula Star & Formula Fuse", id: "Pendapatan 10x. Masing-masing 250.", en: "Earn 10x. 250 of each." },
         { nama: "Nissin GTR & BWM CSL M3", id: "Pendapatan 7x. Masing-masing 500.", en: "Earn 7x. 500 of each." },
         { nama: "Saudi Hyper Cop & Roma Ultra Cop", id: "Pendapatan 3x. Masing-masing 1.000.", en: "Earn 3x. 1,000 of each." },
-        { nama: "Limited Boutique", id: "Tiap kunjungan menampilkan Limited Cars baru, termasuk mobil yang belum kamu punya.", en: "Every visit shows new Limited Cars, featuring cars you do not own yet." },
+        { nama: "Limited Boutique", id: "Tiap kunjungan menampilkan Limited Cars baru yang belum kamu punya.", en: "Every visit shows new Limited Cars that you do not own yet." },
         { nama: "Daily Rewards", id: "Berjalan 20 hari, dengan mobil di hari ke-3, 7, 10, 15, dan 20. Melewatkan satu hari tidak mengulang progress-mu.", en: "Lasts 20 days, with cars on days 3, 7, 10, 15 and 20. Missing a day does not reset your progress." },
       ],
     },
