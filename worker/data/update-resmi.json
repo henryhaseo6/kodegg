@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T14:38:36.403Z",
+ "updatedAt": "2026-12-28T15:11:34.476Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -12015,6 +12015,37 @@
   ],
   "volleyballlegends": [
    {
+    "id": "1587122719768445029",
+    "waktu": "2026-12-28T14:56:27.994Z",
+    "url": "https://discord.com/channels/1328110081136398427/1358889836098093180/1587122066661048446",
+    "jenis": "event",
+    "sampai": "2026-12-29",
+    "judul": {
+     "id": "Christmas Gifts Boosted",
+     "en": "Christmas Gifts Boosted"
+    },
+    "isi": {
+     "id": "Peluang Elves dan Santa muncul di akhir match naik sampai 29 Desember 2026 pukul 15:00 UTC, dan semua pemain di match itu mendapat hadiahnya.",
+     "en": "The chance of Elves and Santa showing up at the end of a match is boosted until 29 December 2026 15:00 UTC, and everyone in the match gets the gift."
+    },
+    "rincian": {
+     "id": [
+      "Match: berlaku untuk match ranked atau Ice Fishing, dan kalau mereka muncul, semua pemain di match itu mendapat hadiah",
+      "Small Elf Sack: 1 Lucky Style Spin, peluang 2x",
+      "Large Elf Sack: 5 Lucky Style Spins, peluang 5x",
+      "Santa's Gift: 100 Lucky Style Spins, peluang 2x",
+      "Hadiah: dibuka lewat halaman Misc di inventory"
+     ],
+     "en": [
+      "Match: applies to ranked or Ice Fishing matches, and if they show up, everyone in the match gets the gift",
+      "Small Elf Sack: 1 Lucky Style Spin, 2x chance",
+      "Large Elf Sack: 5 Lucky Style Spins, 5x chance",
+      "Santa's Gift: 100 Lucky Style Spins, 2x chance",
+      "Gifts: open them from the Misc page in your inventory"
+     ]
+    }
+   },
+   {
     "id": "1586783347450250080",
     "waktu": "2026-12-27T16:30:31.041Z",
     "url": "https://discord.com/channels/1328110081136398427/1328110082226913470/1586783259210162320",
@@ -14631,7 +14662,13 @@
   "1587102449250869401": "ca9f201a6e1f",
   "1587112338056814735": "0eaeca5ae1bd",
   "1587113656053796941": "ca9f201a6e1f",
-  "1587113742699597967": "6cf810c0d114"
+  "1587113742699597967": "6cf810c0d114",
+  "1587125468640055411": "d0ecd2f51595",
+  "1587122719768445029": "6c67a7a5b383",
+  "1587125451782881333": "aa3378564005",
+  "1587125492736069693": "dfe8b38e6b8b",
+  "1587125231502233811": "34c95cdd78ab",
+  "1587122819400081410": "66e8b4ee326b"
  },
  "grupPada": [
   "2026-12-28T08:28:39.491Z",
