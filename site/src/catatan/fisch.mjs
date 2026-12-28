@@ -2,46 +2,49 @@
 // (sampai 24 Des 2026, diekspor pemilik situs 24 Des 2026, ditambah #updates 26 Des 2026; kodenya di worker/src/riwayat-fisch.mjs), serta event dan galeri resminya di
 // Roblox (API publik, 24 Des 2026).
 //
-// Wiki resminya (fischipedia.org) melarang bot dan berlisensi CC BY-NC-SA: cuma ditaut, tidak disalin. Tidak ada tier list atau angka
-// peluang di sini karena keduanya tidak pernah ditulis developer di channel-channel itu.
-// Harga dan stat yang ditulis berasal dari catatan patch resminya. Batas waktu Santa's Wish cuma ditulis "before December 27th" tanpa
+// Chat #fisch dan #general (sampai 28 Des 2026, ekspor 28 Des 2026) dan wiki resminya jadi bahan lima halaman topik di fisch-topik.mjs.
+// Wiki resminya (fischipedia.org, dibaca 28 Des 2026): robots.txt-nya melarang /w/, Special:, dan parameter ?action= dan sejenisnya, sedangkan halaman /wiki/ biasa
+// boleh dibaca. Lisensinya CC BY-NC-SA, jadi cuma faktanya yang dipakai, ditulis ulang dan ditaut; teks, tabel, dan gambarnya tidak disalin.
+// Harga dan stat di file ini berasal dari catatan patch resminya. Batas waktu Santa's Wish cuma ditulis "before December 27th" tanpa
 // zona waktu. Waktu mulai Bounty Showdown sejak 1 Des 2026 juga tidak disebut, cuma jaraknya (4 jam).
 // Sengaja TIDAK ditulis: harga Robux dan pre-order boneka, giveaway Nitro, nama pemenang dan staf, soal jual beli kode, foto artis
 // (2hollis, Ken Carson), dan art kontes buatan pemain. Kode rod Miku's Melody belum pernah ditulis developer di Discord.
 // Tak ada yang diuji di dalam game.
+import { topik } from "./fisch-topik.mjs";
+
 const t = (id, en) => ({ id, en });
 const gambar = (nama, id, en) => ({ src: `/assets/catatan/fisch/${nama}.webp`, lebar: 768, tinggi: 432, id, en });
 
 export default {
   halaman: {
-    topik: t("Fischmas 3, Santa's Wish & Rod Baru", "Fischmas 3, Santa's Wish & New Rods"),
+    topik: t("Fischmas 3, Nevermoor & Enchant", "Fischmas 3, Nevermoor & Enchants"),
     update: t(
       "Semua update besar Fisch 2026: Fischmas 3, FischFright 3, Skycrest, The Deep, Harpoon Guns, Companions, dan Tidefall.",
       "Every big 2026 Fisch update: Fischmas 3, FischFright 3, Skycrest, The Deep, Harpoon Guns, Companions and Tidefall.",
     ),
     panduan: t(
-      "Jadwal Fischmas 3, cara membuka Merrylight Meadow, Santa's Wish, lokasi Harpoon Gun, Companion, dan rod dari quest.",
-      "The Fischmas 3 schedule, how to unlock Merrylight Meadow, Santa's Wish, Harpoon Gun spots, Companions and quest rods.",
+      "Fischmas 3, Merrylight Meadow, jawaban quest Nevermoor, enchant terbaik, rute level, Companion, dan lokasi Harpoon Gun.",
+      "Fischmas 3, Merrylight Meadow, Nevermoor quest answers, the best enchants, a leveling route, Companions and Harpoon Guns.",
     ),
   },
   gambarMilik: "Fisching",
   gambarAsal: t("dari event dan galeri resminya di Roblox", "comes from its official Roblox events and gallery"),
-  diperbarui: "2026-12-26T17:47:00Z",
+  diperbarui: "2026-12-28T14:00:00Z",
+  revisi: [
+    { waktu: "2026-12-28T14:00:00Z", di: ["panduan"],
+      id: "Bagian Fischmas 3 disesuaikan: Santa's Wish dan Santa's Stocking sudah lewat, dan Halibut Harpoon ditandai tidak bisa didapat lagi. Rod penahan dingin dari update 26 Desember ditambahkan, dan nomor versi balancing 24 Desember dibetulkan.",
+      en: "The Fischmas 3 sections are up to date: Santa's Wish and Santa's Stocking are over, and Halibut Harpoon is marked as no longer obtainable. We added the warm rods from the 26 December update and corrected the version number of the 24 December balancing." },
+  ],
+  kelas: {
+    topik: true,
+    judul: t("Panduan per topik", "Guides by topic"),
+    ket: t("Halaman yang lebih rinci, dengan langkah quest dan gambar dari dalam game.", "More detailed pages, with quest steps and pictures from the game."),
+  },
   ringkas: t(
     "Fisch adalah game memancing dan petualangan di Roblox dari Fisching. Kamu menangkap ikan langka, mengumpulkan rod, dan menjelajahi pulau sampai dasar laut. Game ini genap berusia dua tahun pada Oktober 2026, sudah melewati 5,3 miliar kunjungan, dan mendapat update hampir setiap Sabtu. Event yang sedang berjalan adalah Fischmas 3.",
     "Fisch is a fishing and adventure game on Roblox by Fisching. You catch rare fish, collect rods and explore everything from islands to the sea floor. It turned two in October 2026, has passed 5.3 billion visits and gets an update almost every Saturday. The current event is Fischmas 3.",
   ),
   mendatang: [
-    {
-      sampai: "2026-12-25T17:00:00Z",
-      id: ["Santa's Relic Exchange mulai 26 Desember 00.00 WIB", "Bawa Merrylight Whale atau Twinkling Shark ke Santa untuk ditukar dengan Yuletide Relic. Jumlah penukarannya tidak dibatasi."],
-      en: ["Santa's Relic Exchange starts 25 December, 17:00 UTC", "Bring Santa your Merrylight Whales or Twinkling Sharks to trade for Yuletide Relics. There is no limit on trades."],
-    },
-    {
-      sampai: "2026-12-27T00:00:00Z",
-      id: ["Santa's Wish: kirim sebelum 27 Desember", "Minta hampir semua rod di level berapa pun, lengkap dengan 2 enchant. Santa's Stocking di Personal Aquarium juga hanya bisa dibuka 25 sampai 26 Desember."],
-      en: ["Santa's Wish: send it before 27 December", "Wish for almost any rod at any level, plus 2 enchants. Santa's Stocking in your Personal Aquarium can also only be opened from 25 to 26 December."],
-    },
     {
       sampai: "2027-01-09T17:00:00Z",
       id: ["Fischmas 3 berakhir 10 Januari 00.00 WIB", "Itu batas di event resminya di Roblox. Habiskan Peppermint dan selesaikan limited bestiary sebelum itu."],
@@ -57,19 +60,17 @@ export default {
       data: {
         id: [
           ["Advent Calendar", "1 sampai 31 Desember, login tiap hari"],
-          ["Santa's Wish", "24 sampai 26 Desember"],
-          ["Santa's Stocking", "25 sampai 26 Desember"],
-          ["Santa terbang di atas laut", "25 Desember, hadiahnya Golden Present kedua"],
-          ["Santa's Relic Exchange", "Mulai 25 Desember pukul 12 siang EST"],
+          ["Santa's Relic Exchange", "Sudah buka, tanpa batas penukaran"],
+          ["Santa's Wish", "Sudah lewat, 24 sampai 26 Desember"],
+          ["Santa's Stocking", "Sudah lewat, 25 sampai 26 Desember"],
           ["Winter Weekend", "Setiap akhir pekan selama Fischmas"],
           ["Akhir Fischmas 3", "9 Januari pukul 12 siang EST"],
         ],
         en: [
           ["Advent Calendar", "1 to 31 December, log in every day"],
-          ["Santa's Wish", "24 to 26 December"],
-          ["Santa's Stocking", "25 to 26 December"],
-          ["Santa flies over the sea", "25 December, for a second Golden Present"],
-          ["Santa's Relic Exchange", "From 25 December, 12 PM EST"],
+          ["Santa's Relic Exchange", "Open now, no limit on trades"],
+          ["Santa's Wish", "Over, ran 24 to 26 December"],
+          ["Santa's Stocking", "Over, ran 25 to 26 December"],
           ["Winter Weekend", "Every weekend during Fischmas"],
           ["End of Fischmas 3", "9 January, 12 PM EST"],
         ],
@@ -102,17 +103,18 @@ export default {
     },
   ],
   angka: [
+    ...topik,
     {
       judul: t("Yang perlu dilakukan di Fischmas 3", "What to do in Fischmas 3"),
       ket: t("Urutan dari pengumuman 12, 19, dan 24 Desember 2026.", "In order, from the 12, 19 and 24 December 2026 posts."),
       baris: [
         { nama: "Northstar Express", id: "Naik kereta ini ke North Pole. Buka semua tujuannya untuk mendapat Magical Snowglobe, yang membawamu ke mana saja tanpa kereta.", en: "Board the train to the North Pole. Unlock every destination to get the Magical Snowglobe, which takes you anywhere without the train." },
         { nama: "Santa's Factory", id: "Bantu Carbon membangkitkan lagi semangat Santa dan hadapi Krampus Kraken.", en: "Team up with Carbon to reignite Santa's spirit and face the Krampus Kraken." },
-        { nama: "Merrylight Meadow", id: "Temui Lamplighter Elf di dekat stasiun North Pole, cari Lantern Pieces yang hilang, lalu nyalakan lagi sumbunya. Kamu mendapat Lamplighter's Lantern dan akses ke Meadow.", en: "Meet the Lamplighter Elf by the North Pole station, recover the missing Lantern Pieces and relight the wick. You get the Lamplighter's Lantern and access to the Meadow." },
+        { nama: "Merrylight Meadow", kelas: "merrylight-meadow", id: "Temui Lamplighter Elf di dekat stasiun North Pole, cari Lantern Pieces yang hilang, lalu nyalakan lagi sumbunya. Kamu mendapat Lamplighter's Lantern dan akses ke Meadow.", en: "Meet the Lamplighter Elf by the North Pole station, recover the missing Lantern Pieces and relight the wick. You get the Lamplighter's Lantern and access to the Meadow." },
         { nama: "Fairylight Line", id: "Tangkap semua ikan di Merrylight Meadow, lalu beli rod ini di Lamplighter's Cottage seharga 6.000 Peppermint.", en: "Catch every fish in Merrylight Meadow, then buy this rod at the Lamplighter's Cottage for 6,000 Peppermints." },
         { nama: "Merrylight Whale", id: "Paling sering terlihat di sekitar Ornament Pond.", en: "Most commonly seen around the Ornament Pond." },
         { nama: "Twinkling Shark", id: "Peluangnya lebih baik kalau kamu memakai rod Fischmas apa pun. Northstar Shark juga dua kali lebih sering muncul di Meadow.", en: "Your chances are better with any Fischmas rod. Northstar Sharks are also twice as common in the Meadow." },
-        { nama: "Santa's Stocking", id: "Ada di pohon Natal di Personal Aquarium. Isinya Yuletide Relic, Mrs. Claws, Golden Present, dan title terbatas.", en: "It hangs on the Christmas tree in your Personal Aquarium and holds the Yuletide Relic, Mrs. Claws, a Golden Present and a limited title." },
+        { nama: "Santa's Relic Exchange", id: "Tukar Merrylight Whale atau Twinkling Shark dengan Yuletide Relic. Relic ini dipakai untuk enchant Keeperbound.", en: "Trade Merrylight Whales or Twinkling Sharks for Yuletide Relics. You use these relics for Keeperbound enchants." },
         { nama: "Ornament Rush", id: "Santa sesekali menjatuhkan ornamen di laut. Kumpulkan bersama satu server sebelum waktunya habis.", en: "Santa sometimes drops ornaments across the sea. Track them down with your server before time runs out." },
       ],
     },
@@ -120,9 +122,9 @@ export default {
       judul: t("Santa's Wish dan Peppermint", "Santa's Wish and Peppermints"),
       ket: t("Aturan dari pengumuman resmi 12 sampai 24 Desember 2026.", "Rules from the official posts of 12 to 24 December 2026."),
       baris: [
-        { nama: t("Isi permintaan", "What you can wish for"), id: "Hampir semua fishing rod, di level berapa pun, ditambah 2 enchant pilihanmu.", en: "Almost any fishing rod, at any level, plus 2 enchants of your choice." },
-        { nama: "Wish Ticket", id: "Tiket dari Winter Village ini memberi permintaan kedua.", en: "This ticket from the Winter Village lets you make a second wish." },
-        { nama: "Lullaby", id: "Kalau kamu meminta Lullaby, buka Quest Book. Quest untuk mode lainnya seharusnya sudah masuk otomatis.", en: "If you wished for Lullaby, open your Quest Book. The quests for its other modes should already be there." },
+        { nama: "Santa's Wish", id: "Permintaan ditutup sebelum 27 Desember. Isinya hampir semua fishing rod ditambah 2 enchant.", en: "Wishes closed before 27 December. You could ask for almost any fishing rod plus 2 enchants." },
+        { nama: "Wish Ticket", id: "Tiket ini memberi permintaan kedua. Karena masa Santa's Wish sudah lewat, tiket yang tersisa sekarang tidak bisa dipakai.", en: "This ticket gave you a second wish. Now that Santa's Wish is over, a leftover ticket has no use." },
+        { nama: "Lullaby", kelas: "quest-rods", id: "Kalau kamu meminta Lullaby, buka Quest Book. Quest untuk mode lainnya seharusnya sudah masuk otomatis.", en: "If you wished for Lullaby, open your Quest Book. The quests for its other modes should already be there." },
         { nama: t("Cari Peppermint", "Earning Peppermints"), id: "Jual ikan Fischmas, buka present, dan selesaikan quest.", en: "Sell Fischmas catches, open presents and complete quests." },
         { nama: "Winter Weekend", id: "Harga dalam Peppermint turun 10%, dan Peppermint dari quest serta jual ikan naik 10%.", en: "Peppermint prices drop by 10%, and you get 10% more Peppermints from quests and selling fish." },
         { nama: "Northstar Borealis Totem", id: "15.000 Peppermint sejak patch 14 Desember. Cuacanya menambah luck, peluang Shiny dan Sparkling, serta mutasi Northstarry.", en: "15,000 Peppermints since the 14 December patch. The weather adds luck, better Shiny and Sparkling odds, and the Northstarry mutation." },
@@ -134,7 +136,7 @@ export default {
       baris: [
         { nama: "Dr. Isbert", id: "Temui di pintu gua baru di sisi gunung, lalu kumpulkan bahan untuk mengebor Packed Ice.", en: "Meet him at the new cave entrance on the side of the mountain and gather supplies to drill through the Packed Ice." },
         { nama: "Inferno Gloves", id: "Didapat dari Dr. Isbert. Bawa juga Oxygen Tank supaya bisa bertahan di dalam.", en: "Earned from Dr. Isbert. Bring an Oxygen Tank too, or you won't survive inside." },
-        { nama: t("Menahan dingin", "Staying warm"), id: "Pakai lantern hangat, rod yang menghasilkan panas, atau Glimmersuit tingkat tinggi. Efeknya bisa ditumpuk.", en: "Use a warm lantern, a warmth-producing rod or a high-tier Glimmersuit. They stack." },
+        { nama: t("Menahan dingin", "Staying warm"), id: "Pakai lantern hangat, rod yang menghasilkan panas, atau Glimmersuit tingkat tinggi. Efeknya bisa ditumpuk. Sejak 26 Desember, Masterline Rod, Fallen Divinity, Nevermoor, Scalding Hook, Dusekkar, Doomsekkar, Sword of Light, Frostfire, dan Wind Elemental (Fire dan Omni) juga dihitung hangat.", en: "Use a warm lantern, a warmth-producing rod or a high-tier Glimmersuit. They stack. Since 26 December, the Masterline Rod, Fallen Divinity, Nevermoor, Scalding Hook, Dusekkar, Doomsekkar, Sword of Light, Frostfire and Wind Elemental (Fire and Omni) count as warm too." },
         { nama: "Drill", id: "Pecahkan es dulu sebelum memancing. Alat ini juga bekerja di beberapa titik beku lain di laut.", en: "Break the ice before you fish. It works on some other frozen spots across the sea too." },
         { nama: "Multi-Explorer Suit", id: "Dibuat setelah riset Dr. Isbert di Scoria Reach atau Drylands selesai. Tahan panas dan dingin ekstrem.", en: "Crafted after you finish Dr. Isbert's research on Scoria Reach or the Drylands. Handles extreme heat and cold." },
       ],
@@ -143,12 +145,12 @@ export default {
       judul: t("Rod yang didapat dari quest", "Rods you earn from quests"),
       ket: t("Dari pengumuman update Agustus sampai Desember 2026.", "From the August to December 2026 update posts."),
       baris: [
-        { nama: "Fallen Divinity", id: "Selesaikan rangkaian ujian dari Sno. Rod ini berganti antara mode Angel dan Devil.", en: "Complete Sno's series of trials. The rod switches between Angel and Devil modes." },
+        { nama: "Fallen Divinity", kelas: "quest-rods", id: "Selesaikan rangkaian ujian dari Sno. Rod ini berganti antara mode Angel dan Devil, dan hanya bisa didapat selama Fischmas 3.", en: "Complete Sno's series of trials. The rod switches between Angel and Devil modes and is only obtainable during Fischmas 3." },
         { nama: "Gemstone Rod", id: "Bantu Frost-Born Smith di Frozen Furnace, lalu kumpulkan batu permata dari seluruh laut untuk membuatnya.", en: "Help the Frost-Born Smith in the Frozen Furnace, then gather gemstones from across the sea to craft it." },
-        { nama: "Rod of The Nevermoor", id: "Ikuti teka-teki Yorick di seluruh laut. Developer menyebut ujiannya untuk pemain paling berpengalaman.", en: "Follow Yorick's riddles across the sea. The developers say his trials are for the most seasoned players." },
+        { nama: "Rod of The Nevermoor", kelas: "nevermoor", id: "Ikuti teka-teki Yorick di seluruh laut. Developer menyebut ujiannya untuk pemain paling berpengalaman.", en: "Follow Yorick's riddles across the sea. The developers say his trials are for the most seasoned players." },
         { nama: "Nate's Blade", id: "Mulai di Nate's Cave di Sunstone, lalu cari pecahannya di Crimson Cavern dan Depths Maze.", en: "Start at Nate's Cave in Sunstone, then find its fragments in the Crimson Cavern and the Depths Maze." },
         { nama: "Chasm-Stalker", id: "Bisa dibeli setelah kamu menaklukkan Obsidian Trench dan Skolopendra.", en: "Purchasable once you conquer the Obsidian Trench and Skolopendra." },
-        { nama: "Halibut Harpoon", id: "Gabungan fishing rod dan harpoon gun dari quest Dr. Monty di The Deep.", en: "A fishing rod and harpoon gun hybrid from Dr. Monty's questline in The Deep." },
+        { nama: "Halibut Harpoon", id: "Gabungan fishing rod dan harpoon gun. Sejak update 12 Desember rod ini tidak bisa didapat lagi.", en: "A fishing rod and harpoon gun hybrid. It has been unobtainable since the 12 December update." },
       ],
     },
     {
@@ -187,7 +189,7 @@ export default {
       baris: [
         { nama: "Hunt", id: "Makin banyak orang memancing di satu area, makin sering hunt muncul. Stat Disturbance di rod mempercepatnya.", en: "The more people fish in an area, the more often hunts appear. The Disturbance stat on rods speeds this up." },
         { nama: "Riskometer 9000", id: "Alat dari Shark Shop yang menunjukkan tingkat disturbance di sekitarmu.", en: "A Shark Shop item that shows disturbance levels near you." },
-        { nama: "Keeperbound", id: "Pakai Sovereign Relic di Keepers Altar untuk memperkuat rod. Dayanya berkurang saat dipakai dan harus diisi lagi. Keeper Level kini sampai 10.", en: "Use Sovereign Relics at the Keepers Altar to empower a rod. Its power drains with use and must be refilled. Keeper Levels now go up to 10." },
+        { nama: "Keeperbound", kelas: "enchants-relics", id: "Pakai Sovereign Relic di Keepers Altar untuk memperkuat rod. Dayanya berkurang saat dipakai dan harus diisi lagi. Keeper Level kini sampai 10.", en: "Use Sovereign Relics at the Keepers Altar to empower a rod. Its power drains with use and must be refilled. Keeper Levels now go up to 10." },
         { nama: "Bounty Showdown", id: "Satu ikan Exotic atau Secret jadi target Crew tiap hari. Sejak 1 Desember ada 6 slot, dengan jarak 4 jam.", en: "One Exotic or Secret fish is the daily Crew target. Since 1 December there are 6 slots, 4 hours apart." },
         { nama: "Alpha", id: "Atribut langka sejak 21 November, mirip Shiny dan Sparkling. Beberapa pedagang mencarinya.", en: "A rare attribute since 21 November, similar to Shiny and Sparkling. Some merchants look for it." },
         { nama: "Trade Plaza", id: "Semua transaksi memakai C$ sejak 10 Januari. Item selain ikan menampilkan Recent Average Price.", en: "All trades use C$ since 10 January. Items other than fish show a Recent Average Price." },
@@ -195,7 +197,7 @@ export default {
     },
     {
       judul: t("Perubahan rod 24 Desember", "Rod changes on 24 December"),
-      ket: t("Balancing versi 2.16.0 dari channel resmi #qa-alerts.", "Version 2.16.0 balancing from the official #qa-alerts channel."),
+      ket: t("Balancing versi 2.15.3 dari channel resmi #qa-alerts.", "Version 2.15.3 balancing from the official #qa-alerts channel."),
       baris: [
         { nama: "Remembrance", id: "Naik. Fluttering Mode: Shiny dan Sparkling 7% menjadi 14%. Departed Mode: +20% Fish Weight.", en: "Buffed. Fluttering Mode: Shiny and Sparkling go from 7% to 14%. Departed Mode: +20% Fish Weight." },
         { nama: "Astralhook", id: "Naik. +200 Durability, peluang 30% Astral dan 20% Stardust, Stars Progress 20% menjadi 25%.", en: "Buffed. +200 Durability, 30% chance for Astral and 20% for Stardust, Stars Progress from 20% to 25%." },
@@ -238,6 +240,21 @@ export default {
       en: ["Where is the Fisch Server Browser?", "At the bottom of the Menu since the 14 December 2026 patch. You can also add it to your Quick Access."],
     },
   ],
+  panduan: {
+    judul: t("Wiki resmi dan panduan lain", "The official wiki and other guides"),
+    ket: t(
+      "Angka di halaman topik kami cocokkan dengan wiki resminya. Langkah quest dicocokkan dengan panduan berikut. Semuanya berbahasa Inggris.",
+      "We checked the numbers on the topic pages against the official wiki, and the quest steps against these guides.",
+    ),
+    daftar: [
+      { nama: "Fischipedia, the official Fisch wiki", url: "https://fischipedia.org/wiki/Fisch_Wiki", oleh: "Fischipedia", waktu: "2026-12", kelas: ["merrylight-meadow", "nevermoor", "quest-rods", "enchants-relics", "money-levels"], id: "stat tiap rod, ikan, relic, dan enchant", en: "stats for every rod, fish, relic and enchant" },
+      { nama: "Merrylight Meadow guide", url: "https://bloxodes.com/articles/fisch-merrylight-meadow-guide", oleh: "Bloxodes", waktu: "2026-12", kelas: ["merrylight-meadow"], id: "pecahan lentera dan quest sampingan di Meadow", en: "Lantern Pieces and the Meadow's side quests" },
+      { nama: "How to get the Fairylight Line", url: "https://www.ofzenandcomputing.com/how-to-get-the-fairylight-line-rod-in-fisch", oleh: "ofzenandcomputing", waktu: "2026-12", kelas: ["merrylight-meadow"], id: "bestiary Meadow dan rod-nya", en: "the Meadow bestiary and its rod" },
+      { nama: "How to get Rod of the Nevermoor", url: "https://beebom.com/how-to-get-rod-of-the-nevermoor-in-fisch/", oleh: "Beebom", waktu: "2026-12", kelas: ["nevermoor"], id: "semua teka-teki Yorick dengan screenshot", en: "all of Yorick's riddles with screenshots" },
+      { nama: "Rod of the Nevermoor walkthrough", url: "https://bloxodes.com/articles/fisch-rod-of-the-nevermoor", oleh: "Bloxodes", waktu: "2026-12", kelas: ["nevermoor"], id: "koordinat dan rod untuk tiap mutasi", en: "coordinates and a rod for each mutation" },
+      { nama: "How to get Fallen Divinity Rod", url: "https://beebom.com/how-to-get-fallen-divinity-rod-in-fisch/", oleh: "Beebom", waktu: "2026-12", kelas: ["quest-rods"], id: "ketiga trial Sno", en: "all three of Sno's trials" },
+    ],
+  },
   gambar: [],
   sumberUpdate: { url: "https://discord.gg/fisch", id: ["Sumber: channel update di", "Discord resmi Fisch"], en: ["Source: the update channels on", "the official Fisch Discord"] },
   update: [
