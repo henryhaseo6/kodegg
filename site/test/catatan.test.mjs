@@ -1207,6 +1207,24 @@ test("Road to Area 51: 9 kode resmi aktif, 3 kode pertama mati, XMASSNOW bukan k
   for (const t of c.tabel) t.data.en.forEach((r, i) => r.forEach((x, k) => assert.equal(n(t.data.id[i][k]), n(x), x)));
 });
 
+test("Fisch: lima halaman topik, tiap gambar dipakai dan ukurannya benar, angkanya sama di dua bahasa", async () => {
+  const c = catatanGame("fisch"), { gambarTopik } = await import("../src/catatan/fisch-topik.mjs"), sharp = (await import("sharp")).default;
+  const topik = c.angka.filter((a) => a.soal === "kelas");
+  assert.deepEqual(topik.map((a) => a.kelas.slug), ["merrylight-meadow", "nevermoor", "quest-rods", "enchants-relics", "money-levels"]);
+  const foto = topik.flatMap((a) => a.baris).flatMap((b) => b.foto ?? []);
+  assert.deepEqual([...new Set(foto.map((f) => f.src.split("/").at(-1).slice(0, -5)))].sort(), [...gambarTopik].sort());
+  for (const f of [...foto, ...topik.map((a) => a.kelas.utama)]) {
+    const m = await sharp(new URL(`../public${f.src}`, import.meta.url).pathname).metadata();
+    assert.deepEqual([m.width, m.height], [f.lebar, f.tinggi], f.src);
+  }
+  const n = (s) => (s.match(/\d[\d.,]*\d|\d/g) ?? []).map((x) => x.replace(/[.,]/g, "")).sort().join(" ");
+  for (const f of foto) assert.equal(n(f.id), n(f.en), f.en);
+  for (const t of c.angka) for (const b of t.baris) {
+    assert.equal(n(b.id), n(b.en), b.nama.en ?? b.nama);
+    for (const l of [b.butir, b.langkah]) { assert.equal(l?.id.length, l?.en.length); (l?.id ?? []).forEach((x, i) => assert.equal(n(x), n(l.en[i]), x)); }
+  }
+});
+
 test("Doomsday Defense: sepuluh kode resmi aktif, tiga halaman topik, tiap gambar dipakai dan ukurannya benar, angkanya sama di dua bahasa", async () => {
   const { pesanManual } = await import("../../worker/src/pengumuman-manual.mjs");
   const { kodeDiscord } = await import("../../worker/src/sources/discord-resmi.mjs");
