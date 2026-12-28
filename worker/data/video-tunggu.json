@@ -1,95 +1,6 @@
 {
  "v": 1,
  "game": {
-  "roblox:jujutsu-civilization": {
-   "nama": "Jujutsu Civilization",
-   "slug": "jujutsu-civilization",
-   "pemain": 4625,
-   "jenis": "baru",
-   "sejak": "2026-12-28T20:07:15.331Z",
-   "kode": [
-    {
-     "code": "GETTHEMILESTONES!!!",
-     "reward": null,
-     "baru": true,
-     "s": "8e04fd3045",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "resmi": []
-     }
-    },
-    {
-     "code": "1MVISITS!",
-     "reward": null,
-     "baru": true,
-     "s": "a177c5b0e8",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "resmi": []
-     }
-    },
-    {
-     "code": "6KCCU!",
-     "reward": null,
-     "baru": true,
-     "s": "c6ce5202b3",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "resmi": []
-     }
-    },
-    {
-     "code": "LITTLEDELAY!",
-     "reward": "Likely rewards: 15 Gene Rerolls and 5 Pick Rerolls",
-     "s": "9ad500af51",
-     "putusan": "ok"
-    },
-    {
-     "code": "BALANCING",
-     "reward": "Likely rewards: 10 Gene Rerolls and 5 Pick Rerolls",
-     "s": "2a64b14416",
-     "putusan": "ok"
-    },
-    {
-     "code": "MERRYCHRISTMAS",
-     "reward": "Likely rewards: 75 Gene Rerolls",
-     "s": "70fdeb8dc9",
-     "putusan": "ok"
-    }
-   ],
-   "titip": [
-    {
-     "code": "1MVISITS!",
-     "reward": "",
-     "denSejak": "2026-12-28T06:12:26.736Z",
-     "firstSeenAt": "2026-12-28T20:01:44.080Z",
-     "lemah": true,
-     "date": "2026-12-28T06:12:26.736Z"
-    },
-    {
-     "code": "6KCCU!",
-     "reward": "",
-     "denSejak": "2026-12-28T06:12:26.736Z",
-     "firstSeenAt": "2026-12-28T20:01:44.080Z",
-     "lemah": true,
-     "date": "2026-12-28T06:12:26.736Z"
-    },
-    {
-     "code": "GETTHEMILESTONES!!!",
-     "reward": "",
-     "denSejak": "2026-12-28T19:20:32.440Z",
-     "firstSeenAt": "2026-12-28T20:01:44.080Z",
-     "lemah": true,
-     "date": "2026-12-28T19:20:32.440Z"
-    }
-   ]
-  },
   "roblox:survive-dr-doom": {
    "nama": "Survive Dr Doom",
    "slug": "survive-dr-doom",
@@ -103,17 +14,7 @@
      "baru": true,
      "resmi": true,
      "s": "a2e283361d",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "Survive Dr. Doom #codes",
-        "waktu": "2026-12-28T19:59:31.166Z",
-        "url": "https://discord.com/channels/1579728667465224235/1579749191628882000/1587198332411969567",
-        "teks": "<@&1579747315252592731> 🎉 We hit **16,000 likes**! New code: **`16KLIKES`** — 3 Lucky Spins\n🔑 ACTIVE CODES\n**`ODINBROTHERS`** — $5,000 Cash • 2 Lucky Spins • 10 Class Spins • 1 Daily Spin\n*ends <t:1798916400:R>*\n\n**`UPDATE6-15MIN`** — $5,000 Cash • 3 Lucky Spins • 15 Class Spins • 2 Daily Spins\n*stay 15 min in one server, ends <t…"
-       }
-      ]
-     }
+     "putusan": "ok"
     },
     {
      "code": "15KLIKES",
@@ -170,24 +71,13 @@
      "reward": null,
      "baru": true,
      "s": "990c544abd",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "resmi": []
-     }
+     "putusan": "ok"
     },
     {
      "code": "HUSS",
      "reward": "100K Strength and 1 Ice Crown Egg",
      "s": "c4e031622c",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "100K Strength and 1 Ice Crown Egg",
-      "resmi": []
-     }
+     "putusan": "ok"
     }
    ],
    "titip": [
@@ -197,144 +87,6 @@
      "denSejak": "2026-12-28T16:55:28.990Z",
      "firstSeenAt": "2026-12-28T20:01:44.080Z",
      "date": "2026-12-28T16:55:28.990Z"
-    }
-   ]
-  },
-  "roblox:hunty-zombies": {
-   "nama": "Hunty Zombies",
-   "slug": "hunty-zombies",
-   "pemain": 1343,
-   "jenis": "baru",
-   "sejak": "2026-12-28T20:07:15.331Z",
-   "kode": [
-    {
-     "code": "DormeoGotFired",
-     "reward": "100 Lucky Spins of each, 50 Traits",
-     "baru": true,
-     "s": "8e60c5c227",
-     "putusan": "tahan"
-    },
-    {
-     "code": "NewRates!",
-     "reward": "100 Christmas Tokens + extras",
-     "baru": true,
-     "s": "2637d19859",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "100 Christmas Tokens + extras",
-      "resmi": []
-     }
-    },
-    {
-     "code": "Patch74!",
-     "reward": "100 Christmas Tokens + extras",
-     "baru": true,
-     "s": "29c41ebac9",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "100 Christmas Tokens + extras",
-      "resmi": []
-     }
-    },
-    {
-     "code": "MerryChristmas",
-     "reward": "200 Lucky Spins of each, 100 Traits",
-     "baru": true,
-     "s": "edef561848",
-     "putusan": "ok"
-    },
-    {
-     "code": "KCEvo",
-     "reward": "200 Lucky Spins of each, 100 Traits",
-     "baru": true,
-     "s": "d528da89ad",
-     "putusan": "ok"
-    },
-    {
-     "code": "GambitXPERSONA",
-     "reward": "200 Lucky Spins of each, 100 Traits",
-     "baru": true,
-     "s": "f5c9bf49bf",
-     "putusan": "ok"
-    },
-    {
-     "code": "ChristmasSwordRework",
-     "reward": "200 Lucky Spins of each, 100 Traits",
-     "baru": true,
-     "s": "234477f01a",
-     "putusan": "ok"
-    },
-    {
-     "code": "HappyChristmasHuntyZombies!",
-     "reward": "200 Spins, 200 Traits",
-     "s": "3de5229af9",
-     "putusan": "ok"
-    },
-    {
-     "code": "WinterStar!",
-     "reward": "30 Weapon Spins, 20 Lucky Perk Spins, 20 Traits",
-     "s": "0062e82ddf",
-     "putusan": "ok"
-    },
-    {
-     "code": "NewCampaign!",
-     "reward": "30 Weapon Spins, 20 Lucky Perk Spins, 20 Traits",
-     "s": "bb9b086a72",
-     "putusan": "ok"
-    }
-   ],
-   "titip": [
-    {
-     "code": "MerryChristmas",
-     "reward": "200 Lucky Spins of each, 100 Traits",
-     "date": "2026-12-27T16:53:32.818Z",
-     "firstSeenAt": "2026-12-27T17:02:03.742Z"
-    },
-    {
-     "code": "KCEvo",
-     "reward": "200 Lucky Spins of each, 100 Traits",
-     "date": "2026-12-27T16:53:32.652Z",
-     "denSejak": "2026-12-27T04:57:02.903Z",
-     "firstSeenAt": "2026-12-27T07:07:32.062Z"
-    },
-    {
-     "code": "GambitXPERSONA",
-     "reward": "200 Lucky Spins of each, 100 Traits",
-     "date": "2026-12-27T16:53:32.484Z",
-     "denSejak": "2026-12-27T04:57:02.903Z",
-     "firstSeenAt": "2026-12-27T07:07:32.062Z"
-    },
-    {
-     "code": "ChristmasSwordRework",
-     "reward": "200 Lucky Spins of each, 100 Traits",
-     "date": "2026-12-27T16:53:32.321Z",
-     "denSejak": "2026-12-27T04:57:02.903Z",
-     "firstSeenAt": "2026-12-27T07:07:32.062Z"
-    },
-    {
-     "code": "NewRates!",
-     "reward": "100 Christmas Tokens + extras",
-     "denSejak": "2026-12-28T16:58:48.199Z",
-     "firstSeenAt": "2026-12-28T18:01:50.896Z",
-     "date": "2026-12-28T16:58:48.199Z"
-    },
-    {
-     "code": "DormeoGotFired",
-     "reward": "100 Lucky Spins of each, 50 Traits",
-     "denSejak": "2026-12-28T16:58:48.199Z",
-     "firstSeenAt": "2026-12-28T18:01:50.896Z",
-     "date": "2026-12-28T16:58:48.199Z"
-    },
-    {
-     "code": "Patch74!",
-     "reward": "100 Christmas Tokens + extras",
-     "denSejak": "2026-12-28T16:58:48.199Z",
-     "firstSeenAt": "2026-12-28T18:01:50.896Z",
-     "date": "2026-12-28T16:58:48.199Z"
     }
    ]
   },
@@ -350,26 +102,13 @@
      "reward": "Christmas Gift Box & Frostfall Case",
      "baru": true,
      "s": "992d9e0bff",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg"
-      ],
-      "hadiahSumber": "Christmas Gift Box & Frostfall Case",
-      "resmi": []
-     }
+     "putusan": "ok"
     },
     {
      "code": "JUSTFORFUN",
      "reward": "Primordial Crate",
      "s": "c6f967fa09",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg",
-       "Roblox Den"
-      ],
-      "hadiahSumber": "Primordial Crate",
-      "resmi": []
-     }
+     "putusan": "ok"
     }
    ],
    "titip": [
@@ -404,115 +143,62 @@
      "reward": null,
      "baru": true,
      "s": "2cce56e018",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg"
-      ],
-      "resmi": []
-     }
+     "putusan": "ok"
     },
     {
      "code": "1.6825mlikes",
      "reward": null,
      "baru": true,
      "s": "62a5c25513",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg"
-      ],
-      "resmi": []
-     }
+     "putusan": "ok"
     },
     {
      "code": "yayysojolly",
      "reward": null,
      "s": "82d3038944",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg"
-      ],
-      "resmi": []
-     }
+     "putusan": "ok"
     },
     {
      "code": "1.685MLIKES",
      "reward": "50K XP, 10K Cash",
      "s": "f572cde24a",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg"
-      ],
-      "hadiahSumber": "50K XP, 10K Cash",
-      "resmi": []
-     }
+     "putusan": "ok"
     },
     {
      "code": "winterupdateishereyayyyyy",
      "reward": null,
      "s": "98a07a1001",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg"
-      ],
-      "resmi": []
-     }
+     "putusan": "ok"
     },
     {
      "code": "weallwant12tokens",
      "reward": "3 Rebirth Tokens",
      "s": "4153f24494",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg"
-      ],
-      "hadiahSumber": "3 Rebirth Tokens",
-      "resmi": []
-     }
+     "putusan": "ok"
     },
     {
      "code": "therealaser",
      "reward": "50K XP",
      "s": "6dd7cd36f0",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg"
-      ],
-      "hadiahSumber": "50K XP",
-      "resmi": []
-     }
+     "putusan": "ok"
     },
     {
      "code": "afterimagetrailisout",
      "reward": null,
      "s": "1c032af20d",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg"
-      ],
-      "resmi": []
-     }
+     "putusan": "ok"
     },
     {
      "code": "coolwinterupdateoutondecember11th",
      "reward": null,
      "s": "0f85c9b1c6",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg"
-      ],
-      "resmi": []
-     }
+     "putusan": "ok"
     },
     {
      "code": "miniupdateisoutwoah",
      "reward": null,
      "s": "6a0dc48056",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg"
-      ],
-      "resmi": []
-     }
+     "putusan": "ok"
     }
    ],
    "titip": [
@@ -566,24 +252,7 @@
      "baru": true,
      "resmi": true,
      "s": "d5698d99dd",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "TRENCH: DECAY #📢・announcements",
-        "waktu": "2026-12-28T18:02:56.603000+00:00",
-        "url": "https://discord.com/channels/1435354354533273663/1435356607021191370/1587168615751483533",
-        "teks": "@Update Ping \n\nHere is the code: THEFIRSTWAR (400 Playtest slots)\n\nYou will simply need to navigate to the three dashed menu button and click on War Table. From there, you can play as you wish!\n\nTesting Stage\nhttps://discord.gg/trenchdecay?event=1587159850373087302\n\nAll bugs and feedback can be submitte…"
-       }
-      ]
-     }
-    },
-    {
-     "code": "MERRYCHRISTMAS",
-     "reward": "2500 medals + 1000 snowflakes",
-     "resmi": true,
-     "s": "0f49bb618d",
-     "putusan": "tahan"
+     "putusan": "ok"
     },
     {
      "code": "VERFALLAGAIN",
@@ -650,6 +319,120 @@
      "kuota": 1,
      "resmi": true,
      "date": "2026-12-28T18:02:56.603Z"
+    }
+   ]
+  },
+  "roblox:reel-for-soccer-cards": {
+   "nama": "Reel for Soccer Cards!",
+   "slug": "reel-for-soccer-cards",
+   "pemain": 5812,
+   "jenis": "baru",
+   "sejak": "2026-12-28T21:14:50.371Z",
+   "kode": [
+    {
+     "code": "FROZEN",
+     "reward": "Legendary Card (from January 3, 4 PM UTC)",
+     "baru": true,
+     "resmi": true,
+     "s": "0e35b752e6",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "Reel for Soccer Cards! (deskripsi game di Roblox) (dimasukkan manual)",
+        "waktu": "2026-12-28T20:01:44.080Z",
+        "teks": "CODES THAT START JANUARY 3, 4 PM UTC:\nFROZEN – Legendary Card\nOG2027 – OG Card (only 48 hours, Rebirth 1+)"
+       },
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "⚽🎣 Cast your line and reel in SOCCER STARS! 🌟\n\n🎁 CODES (open Daily → Codes):\nWINTER – free Cash\nNEWYEAR – 2x Cash for 30 min\nSANTA – Soccer Player for 1 day\n\n❄️ CODES THAT START JANUARY 3, 4 PM UTC:\nFROZEN – Legendary Card\nOG2027 – OG Card (only 48 hours, Rebirth 1+)\n\nForget fish: every catch is an exclusive soccer player card! 🃏\n\n🎣 Fish up cards of legendary players and rising stars\n⭐ Collect every rarity, from Common to ultra-rare Legendary\n🔁 Trade cards w…"
+       }
+      ]
+     }
+    },
+    {
+     "code": "OG2027",
+     "reward": "OG Card (from January 3, 4 PM UTC, only 48 hours, Rebirth 1+)",
+     "endsAt": "2027-01-05T16:00:00Z",
+     "baru": true,
+     "resmi": true,
+     "s": "71a893a87d",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "Reel for Soccer Cards! (deskripsi game di Roblox) (dimasukkan manual)",
+        "waktu": "2026-12-28T20:01:44.080Z",
+        "teks": "CODES THAT START JANUARY 3, 4 PM UTC:\nFROZEN – Legendary Card\nOG2027 – OG Card (only 48 hours, Rebirth 1+)"
+       },
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "⚽🎣 Cast your line and reel in SOCCER STARS! 🌟\n\n🎁 CODES (open Daily → Codes):\nWINTER – free Cash\nNEWYEAR – 2x Cash for 30 min\nSANTA – Soccer Player for 1 day\n\n❄️ CODES THAT START JANUARY 3, 4 PM UTC:\nFROZEN – Legendary Card\nOG2027 – OG Card (only 48 hours, Rebirth 1+)\n\nForget fish: every catch is an exclusive soccer player card! 🃏\n\n🎣 Fish up cards of legendary players and rising stars\n⭐ Collect every rarity, from Common to ultra-rare Legendary\n🔁 Trade cards with other players and co…"
+       }
+      ]
+     }
+    },
+    {
+     "code": "WINTER",
+     "reward": "free Cash",
+     "baru": true,
+     "resmi": true,
+     "s": "86031ffb14",
+     "putusan": "ok"
+    },
+    {
+     "code": "NEWYEAR",
+     "reward": "2x Cash for 30 min",
+     "baru": true,
+     "resmi": true,
+     "s": "963bc96345",
+     "putusan": "ok"
+    },
+    {
+     "code": "SANTA",
+     "reward": "Soccer Player for 1 day",
+     "baru": true,
+     "resmi": true,
+     "s": "dd5188ef87",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "code": "FROZEN",
+     "reward": "Legendary Card (from January 3, 4 PM UTC)",
+     "sejak": "2026-12-28T20:01:44.080Z",
+     "resmi": true,
+     "date": "2026-12-28T20:01:44.080Z"
+    },
+    {
+     "code": "OG2027",
+     "reward": "OG Card (from January 3, 4 PM UTC, only 48 hours, Rebirth 1+)",
+     "sejak": "2026-12-28T20:01:44.080Z",
+     "endsAt": "2027-01-05T16:00:00Z",
+     "resmi": true,
+     "date": "2026-12-28T20:01:44.080Z"
+    },
+    {
+     "code": "WINTER",
+     "reward": "free Cash",
+     "firstSeenAt": "2026-12-28T18:01:50.896Z",
+     "resmi": true,
+     "date": "2026-12-28T18:01:50.896Z"
+    },
+    {
+     "code": "NEWYEAR",
+     "reward": "2x Cash for 30 min",
+     "firstSeenAt": "2026-12-28T18:01:50.896Z",
+     "resmi": true,
+     "date": "2026-12-28T18:01:50.896Z"
+    },
+    {
+     "code": "SANTA",
+     "reward": "Soccer Player for 1 day",
+     "firstSeenAt": "2026-12-28T18:01:50.896Z",
+     "resmi": true,
+     "date": "2026-12-28T18:01:50.896Z"
     }
    ]
   }
