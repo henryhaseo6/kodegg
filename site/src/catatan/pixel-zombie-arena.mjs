@@ -137,7 +137,7 @@ export default {
         { nama: t("Kartu merah dan hitam", "Red and black cards"), id: "Kamu melempar dan memanggil kartu sihir. Kartu merah meledak dari dekat, kartu hitam menembus dari jauh, dan kamu bisa membaliknya kapan saja.", en: "You throw and summon magic cards. Red ones burst up close, black ones pierce from far away, and you can flip them any time." },
         { nama: "Showtime", id: "Ultimate-nya. Joker naik ke panggung.", en: "Its Ultimate. The Joker takes the stage." },
         { nama: "Odd Eyes", id: "Terbuka kalau kamu punya Wildcard. Warna tiap matanya berbeda.", en: "Unlocks when you own Wildcard. Each eye has a different color." },
-        { nama: t("Isi dagangannya", "What he carries"), id: "Sekarang 5 item tiap kunjungan. Yang baru antara lain rambut Split Dye, Joker Hat, dan Joker Coat panjang.", en: "He now carries 5 items each visit. New ones include the Split Dye hair, the Joker Hat and the long Joker Coat." },
+        { nama: t("Isi dagangannya", "What he carries"), id: "Sekarang 5 item tiap kunjungan. Isinya bisa berupa rambut Split Dye, Joker Hat, atau Joker Coat panjang.", en: "He now carries 5 items each visit. They can include the Split Dye hair, the Joker Hat or the long Joker Coat." },
         { nama: t("Belum muncul?", "Not there yet?"), id: "Rejoin supaya kamu masuk ke server baru.", en: "Rejoin to get a new server." },
       ],
     },
