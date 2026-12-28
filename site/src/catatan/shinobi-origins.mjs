@@ -48,8 +48,8 @@ export default {
     },
     {
       sampai: "2027-01-10T20:00:00Z",
-      id: ["Isi Update 2 yang sudah diumumkan", "13 Bloodline baru dari Common sampai Mythic, elemen baru, serangan baru, dan kemampuan lama yang dirombak, termasuk Akuma. Mode barunya antara lain Sage Ascension, Eight Seals, dan Lightning Chakra Mode. Ada juga Two-Tailed Beast bernama Matatari dan 4 lokasi baru: Hidden HighCloud Village, Hidden water Village, Mount Myoboko, dan Akoutsuki Hideout. Halaman event-nya juga menyebut quest dan level baru."],
-      en: ["What is announced for Update 2", "13 new Bloodlines from Common to Mythic, new elements, new attacks and reworked abilities, Akuma among them. New modes include Sage Ascension, Eight Seals and Lightning Chakra Mode. There is also a Two-Tailed Beast called Matatari and 4 new locations: Hidden HighCloud Village, Hidden water Village, Mount Myoboko and Akoutsuki Hideout. The event page also lists new quests and levels."],
+      id: ["Isi Update 2 yang sudah diumumkan", "13 Bloodline baru dari Common sampai Mythic, elemen baru, serangan baru, dan kemampuan lama yang dirombak, termasuk dua Akuma. Mode barunya antara lain Sage Ascension, Eight Seals, dan Lightning Chakra Mode. Ada juga Two-Tailed Beast bernama Matatari dan 4 lokasi baru: Hidden HighCloud Village, Hidden water Village, Mount Myoboko, dan Akoutsuki Hideout. Halaman event-nya juga menyebut quest dan level baru."],
+      en: ["What is announced for Update 2", "13 new Bloodlines from Common to Mythic, new elements, new attacks and reworked abilities, including two of the Akumas. New modes include Sage Ascension, Eight Seals and Lightning Chakra Mode. There is also a Two-Tailed Beast called Matatari and 4 new locations: Hidden HighCloud Village, Hidden water Village, Mount Myoboko and Akoutsuki Hideout. The event page also lists new quests and levels."],
     },
   ],
   ejaan: [
