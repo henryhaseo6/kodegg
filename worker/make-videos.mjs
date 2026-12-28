@@ -28,7 +28,7 @@ import { petaVote } from "./src/vote-kuota.mjs";
 import { kodeDiscordUntukVideo, infoKodeDiscord, infoDariAktif, perkayaKeterangan } from "./video/kode-discord.mjs";
 import { kodeDeskripsiUntukVideo, kodeSusulan } from "./video/kode-deskripsi.mjs";
 import { norm, umurKode, recency, terbaruDulu, pilihTampil } from "./video/urutan-kode.mjs";
-import { rapikanCatatan } from "./video/catatan-unggah.mjs";
+import { rapikanCatatan, bacaRiwayat, tulisRiwayat, RiwayatRusak } from "./video/catatan-unggah.mjs";
 import { pembacaHalaman, samakanKode, benarBaru, jumlahAktif } from "./video/halaman-game.mjs";
 import { ROBLOX_BAHASA_ID } from "./src/roblox-games.mjs";
 
@@ -1231,7 +1231,7 @@ async function main() {
   // sebaiknya tak mundur sehari hanya karena zona kuota.
   const hariKuota = new Intl.DateTimeFormat("en-CA", { timeZone: "America/Los_Angeles", year: "numeric", month: "2-digit", day: "2-digit" }).format(now);
   const today = now.toISOString().slice(0, 10);
-  const state = readJSON(STATE_PATH, { date: hariKuota, todayCount: 0, posted: {}, log: [] });
+  const state = bacaRiwayat(STATE_PATH); // rusak → berhenti: riwayat kosong berarti semua video dibuat ulang
   // Reset HANYA saat hari maju. Saat pindah dari penanggalan UTC ke PT, tanggal
   // tersimpan bisa lebih DEPAN dari hari PT — kalau direset juga, counter jadi
   // 0 persis di jendela yang kuotanya justru sedang habis. Lebih aman kurang
@@ -1681,7 +1681,7 @@ async function main() {
         for (const pc of c.promoActive ?? []) state.posted[`promo:${pc.code}`] = true;
       }
       sudahRender += 1;
-      writeFileSync(STATE_PATH, JSON.stringify(state, null, 2)); // simpan tiap video → aman bila run dibatalkan
+      tulisRiwayat(STATE_PATH, state); // simpan tiap video → aman bila run dibatalkan
     } catch (e) {
       console.log(`  ✗ gagal ${c.name}: ${e.message}`);
     }
@@ -1741,7 +1741,7 @@ async function main() {
     // prune state biar tak membengkak
     const keys = Object.keys(state.posted); if (keys.length > 4000) for (const k of keys.slice(0, keys.length - 4000)) delete state.posted[k];
     state.log = rapikanCatatan(state.log);
-    writeFileSync(STATE_PATH, JSON.stringify(state, null, 2));
+    tulisRiwayat(STATE_PATH, state);
   }
   try { rmSync(TMP, { recursive: true, force: true }); } catch {}
   // Hitung dari BERKAS yang benar-benar ada, bukan dari catatan log. Entri
@@ -1772,4 +1772,7 @@ async function main() {
   }
 }
 
-main().catch((e) => { console.error("make-videos error:", e.message); process.exit(0); });
+main().catch((e) => {
+  if (e instanceof RiwayatRusak) { console.log(`::error title=Video dihentikan::${e.message}`); process.exit(3); }
+  console.error("make-videos error:", e.message); process.exit(0);
+});

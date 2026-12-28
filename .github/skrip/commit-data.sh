@@ -110,6 +110,7 @@ for i in 1 2 3 4 5; do
     exit 0
   fi
   echo "push ditolak — integrasikan remote lalu ulang ($i)"
+  SENDIRI=$(git rev-parse HEAD) # commit run ini sebelum rebase, lihat gabung-state.mjs
   git pull --rebase -X theirs --autostash origin main || { git rebase --abort 2>/dev/null || true; }
   # `-X theirs` memenangkan versi LOKAL, dan untuk roblox-codes.json itu memang yang diinginkan
   # (potret tarikan tersegar menang). Tapi video-state.json & video-harian.json bukan potret
@@ -118,7 +119,7 @@ for i in 1 2 3 4 5; do
   # 8 Agu 2026: run A mengunggah 39 video & menulis todayCount 65, run B menimpanya dengan 43 dari
   # state basi. B tak melihat jejak A, lalu mengulang 9 game yang sama; batas 65/hari jebol jadi 82
   # unggahan dan kuota harian YouTube tembus 100%.
-  node worker/gabung-state.mjs origin/main || echo "  (gabung state dilewati)"
+  node worker/gabung-state.mjs origin/main "$SENDIRI" || echo "  (gabung state dilewati)"
   # kuota-yt.json ikut: sama-sama catatan kumulatif, jadi hasil penggabungannya harus masuk commit.
   # discord-feed.json: hasil baca gambar yang di-push baca-gambar.yml selama run ini.
   # update-resmi, kode-ai-discord, biaya-ai: hasil AI yang di-push discord-cepat.yml selama run ini.
