@@ -1,7 +1,7 @@
 // Catatan KodeGG untuk Pixel Zombie Arena (Roblox, OMG - One More Games). Bahan: patch notes v7.8.5 (22 Des 2026) dan 70 pengumuman di #announcements Discord
 // resminya (26 Nov sampai 21 Des 2026, diekspor pemilik situs 21 Des 2026; kodenya di worker/src/pengumuman-manual.mjs)
 // ditambah pengumuman Discord 24 sampai 26 Des 2026 (v7.8.6, pohon Natal, Clan Boss Nyx, dan akhir pekan terakhir Season 3),
-// dan Auto Skills (28 Des 2026, 00.51 UTC), beserta screenshot clan, quest, dan Settings di dalamnya, serta deskripsi dan event resminya di Roblox (API publik).
+// Auto Skills (28 Des 2026, 00.51 UTC), dan class Wildcard (28 Des, 11.30 UTC), beserta screenshot clan, quest, dan Settings di dalamnya, serta deskripsi dan event resminya di Roblox (API publik).
 //
 // Angka yang berubah di update berikutnya memakai yang terbaru: Saved Runs (v7.1 lalu 15 Des), Dragon Slayer +50% (v6.7),
 // checkpoint tiap 50 step (6.4). Sengaja TIDAK ditulis: harga Robux, clan yang dihukum, dan nama pemain.
@@ -21,17 +21,15 @@ export default {
       "Clan rules and rewards, the Clan Boss, all three raids, Weapon Reforge, the Gift Tower, crate guarantees and wave 100+.",
     ),
   },
-  diperbarui: "2026-12-28T05:23:00Z",
+  diperbarui: "2026-12-28T16:39:00Z",
+  revisi: [
+    { waktu: "2026-12-28T16:39:00Z", di: ["panduan"], id: "Ditambah: class Epic Wildcard dari Mystery Merchant, harganya, dan cara kerja kartunya.", en: "Added: the Epic class Wildcard from the Mystery Merchant, its price, and how its cards work." },
+  ],
   ringkas: t(
     "Pixel Zombie Arena adalah game bertahan dari gelombang zombie di Roblox, dibuat OMG - One More Games. Kamu bisa main sendiri atau berempat, memilih class, lalu menahan zombie di tiga map: Rooftops, Cargo Ship, dan Subway. Gamenya dibuat 29 September 2026 dan sudah dikunjungi lebih dari 29 juta kali.",
     "Pixel Zombie Arena is a zombie wave defense game on Roblox by OMG - One More Games. Play solo or in a squad of four, pick a class, then hold the line on three maps: Rooftops, Cargo Ship and Subway. The game was created on 29 September 2026 and has passed 29 million visits.",
   ),
   mendatang: [
-    {
-      sampai: "2026-12-28T08:00:00Z",
-      id: ["2x Season XP sampai Senin, 28 Desember pukul 15.00 WIB", "Berlaku untuk tiap run dan quest di akhir pekan terakhir Season 3. Lihat tab Weekend di Events, di camp."],
-      en: ["2x Season XP until Monday, 28 December at 08:00 UTC", "It applies to every run and to quests on the final weekend of Season 3. See the Weekend tab in Events at camp."],
-    },
     {
       sampai: "2027-01-01T00:00:00Z",
       id: ["20 kado pohon Natal, sampai 1 Januari pukul 07.00 WIB", "Bintang di puncaknya sudah menyala. Kunjungi camp selama pohonnya masih berdiri untuk mendapat semuanya: crate, egg, boost, dan 7 tampilan khusus Natal."],
@@ -41,6 +39,11 @@ export default {
       sampai: "2027-01-01T00:00:00Z",
       id: ["Enam kode dan Season 3 habis 1 Januari, 07.00 WIB", "Gift Tower dan event Natal berakhir di waktu yang sama. Tukarkan kodenya dan buka crate-mu sebelum itu."],
       en: ["Six codes and Season 3 end on 1 January, 00:00 UTC", "The Gift Tower and the Christmas event end at the same time. Redeem your codes and open your crates before then."],
+    },
+    {
+      sampai: "2027-01-04T00:00:00Z",
+      id: ["Season 4: Wolf Moon mulai 1 Januari, 07.00 WIB", "Itu jadwal event resminya di Roblox, sampai 29 Januari pukul 07.00 WIB."],
+      en: ["Season 4: Wolf Moon starts on 1 January, 00:00 UTC", "That is the schedule of its official Roblox event, which runs until 29 January at 00:00 UTC."],
     },
   ],
   ejaan: [
@@ -127,6 +130,18 @@ export default {
       ],
     },
     {
+      judul: t("Class Wildcard dan Mystery Merchant", "The Wildcard class and the Mystery Merchant"),
+      ket: t("Diumumkan 28 Desember 2026. Mystery Merchant sesekali datang ke camp, dan waktunya tidak diberitahukan.", "Announced on 28 December 2026. The Mystery Merchant visits camp now and then, and nobody is told when."),
+      baris: [
+        { nama: "Wildcard", id: "Class Epic seharga 180.000 Money. Mystery Merchant selalu membawanya.", en: "An Epic class for 180,000 Money. The Mystery Merchant always brings it." },
+        { nama: t("Kartu merah dan hitam", "Red and black cards"), id: "Kamu melempar dan memanggil kartu sihir. Kartu merah meledak dari dekat, kartu hitam menembus dari jauh, dan kamu bisa membaliknya kapan saja.", en: "You throw and summon magic cards. Red ones burst up close, black ones pierce from far away, and you can flip them any time." },
+        { nama: "Showtime", id: "Ultimate-nya. Joker naik ke panggung.", en: "Its Ultimate. The Joker takes the stage." },
+        { nama: "Odd Eyes", id: "Terbuka kalau kamu punya Wildcard. Warna tiap matanya berbeda.", en: "Unlocks when you own Wildcard. Each eye has a different color." },
+        { nama: t("Isi dagangannya", "What he carries"), id: "Sekarang 5 item tiap kunjungan. Yang baru antara lain rambut Split Dye, Joker Hat, dan Joker Coat panjang.", en: "He now carries 5 items each visit. New ones include the Split Dye hair, the Joker Hat and the long Joker Coat." },
+        { nama: t("Belum muncul?", "Not there yet?"), id: "Rejoin supaya kamu masuk ke server baru.", en: "Rejoin to get a new server." },
+      ],
+    },
+    {
       judul: t("Gift Tower", "Gift Tower"),
       ket: t("Temui Event Host di camp. Berakhir 1 Januari 2027 pukul 07.00 WIB.", "Talk to the Event Host at camp. Ends on 1 January 2027 at 00:00 UTC."),
       baris: [
@@ -140,12 +155,11 @@ export default {
     },
     {
       judul: t("Season 3: Deep Freeze", "Season 3: Deep Freeze"),
-      ket: t("4 Desember 2026 sampai 1 Januari 2027. Bonus 2x Season XP berhenti Senin, 28 Desember pukul 15.00 WIB.", "4 December 2026 to 1 January 2027. The 2x Season XP bonus ends on Monday, 28 December at 08:00 UTC."),
+      ket: t("4 Desember 2026 sampai 1 Januari 2027. Bonus 2x Season XP di akhir pekan terakhirnya selesai 28 Desember.", "4 December 2026 to 1 January 2027. The 2x Season XP bonus on its final weekend ended on 28 December."),
       baris: [
         { nama: "Season Pass", id: "40 tier, lalu 60 hadiah bonus gratis untuk semua pemain.", en: "40 tiers, then 60 bonus rewards that are free for everyone." },
         { nama: "Frostbreaker", id: "Class Legendary dengan Frozen Orb dan Frost Wyrm. Ultimate-nya membekukan semua zombie di map.", en: "A Legendary class with a Frozen Orb and a Frost Wyrm. Its Ultimate freezes every zombie on the map." },
         { nama: "Frost Star Egg", id: "5 pet musim dingin: Snowman, Penguin, Husky Pup, Yeti Cub, dan Glacier Drake.", en: "5 winter pets: Snowman, Penguin, Husky Pup, Yeti Cub and Glacier Drake." },
-        { nama: t("Akhir pekan terakhir", "The final weekend"), id: "2x Season XP dari tiap run dan quest, sampai Senin, 28 Desember 2026.", en: "2x Season XP from every run and from quests, until Monday, 28 December 2026." },
       ],
     },
     {
