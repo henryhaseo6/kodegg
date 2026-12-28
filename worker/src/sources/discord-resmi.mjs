@@ -144,6 +144,7 @@ export function kodeDiscord(feed, { platform, now = Date.now(), umurMaksMs = UMU
         game: g, code: k.code, reward: tangan ?? hadiahBerlevel({ ...k, reward: hadiahKode(k, p) }, p.cuplikan), endsAt: k.endsAt ?? null, date: new Date(t).toISOString(), url: p.url ?? null, server: p.server ?? null,
         ...(k.dariGambar ? { dariGambar: true } : {}),
         ...(k.permanen ? { permanen: true } : {}),
+        ...(k.namaLama ? { namaLama: true } : {}),
         ...(keluarga.length > 1 ? { keluarga } : {}),
         ...(p.komunitas ? { komunitas: true } : {}),
         ...(usia <= TUNGGU_RESTART_MS && tungguRestart(p.cuplikan) ? { tungguRestart: tungguRestart(p.cuplikan) } : {}),

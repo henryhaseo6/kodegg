@@ -43,3 +43,11 @@ test("data asli: hampir semua kode VERIFIED menunjukkan dua sumber atau lebih", 
   const satu = top.filter((c) => c.verified && !c.verifiedResmi && !c.dariDiscord && !c.dariDeskripsi && (c.sources?.length ?? 0) + (c.konfirmasi?.length ?? 0) < 2);
   assert.ok(satu.length <= 10, satu.slice(0, 5).map((c) => `${c.gameSlug} ${c.code}`).join(", "));
 });
+
+test("kode baru yang memakai lagi nama kode mati tampil aktif, tanpa hadiah kode lamanya", async () => {
+  const g = await loadRobloxGame("car-dealership-tycoon");
+  const baru = g.resmi.find((k) => k.code === "HAPPYHOLIDAYS"), lama = g.archive.find((k) => k.code === "HappyHolidays");
+  assert.ok(baru, "HAPPYHOLIDAYS (23 Des 2026) tertutup arsip HappyHolidays (2022)");
+  assert.equal(baru.reward ?? null, null);
+  assert.equal(lama?.reward, "$25,000");
+});
