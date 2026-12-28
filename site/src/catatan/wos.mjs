@@ -29,7 +29,7 @@ export default {
       en: "Furnace and Chief Gear costs, the server timeline, troop ratios, a daily routine and State Transfer.",
     },
   },
-  diperbarui: "2026-12-22T05:28:00Z",
+  diperbarui: "2026-12-28T10:24:00Z",
   // Gambar utama dari App Store (21 Des 2026).
   gambarAtas: { src: "/assets/catatan/wos-atas.webp", lebar: 768, tinggi: 432 },
   gambarMilik: "Century Games",
