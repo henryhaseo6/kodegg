@@ -852,6 +852,9 @@ export const PENGUMUMAN_MANUAL = [
     kode: [{ code: "SORRY", reward: "3 free ammo tickets, 10 bail cards" }] },
   ...[
     // Bot melewatkan masa berlaku 14 harinya. Jamnya sama dengan pesan di feed, supaya entri ini yang menang.
+    { waktu: "2026-12-28T07:14:49.136Z", id: "1587005889230020689", dariTeks: true,
+      teks: "🐟 Salt Smash Event! Code `KAPONG` for the first 200,000 players!\n🎁 2 meal coupons, 2 drink coupons, 2 Sea ×2 cards, 2 Land ×2 cards and 18 auto-fishing tickets (1h each), a 1-day Lv.2 Hua Thong boat rental and 5 bail cards.\n⏳ Redeem in-game • 14 days • Once per account",
+      kode: [{ code: "KAPONG", reward: "2 meal coupons, 2 drink coupons, 2 Sea ×2 cards, 2 Land ×2 cards and 18 auto-fishing tickets (1h each), a 1-day Lv.2 Hua Thong boat rental and 5 bail cards", endsAt: "2027-01-11T07:14:49.136Z", batas: 200000 }] },
     { waktu: "2026-12-27T14:57:40.582Z", id: "1586759983251324929", dariTeks: true,
       teks: "🎉 Thanks for 60 MILLION visits! `THX60M` • First 200,000 players!\n🎁 2 meal coupons, 2 drink coupons, 2 Sea ×2 cards, 2 Land ×2 cards and 12 auto-fishing tickets (1h each), 1-day party speaker and Angkot rentals, 10 bail cards.\n⏳ Redeem in-game • 14 days • Once per account",
       kode: [{ code: "THX60M", reward: "2 meal coupons, 2 drink coupons, 2 Sea ×2 cards, 2 Land ×2 cards and 12 auto-fishing tickets (1h each), 1-day party speaker and Angkot rentals, 10 bail cards", endsAt: "2027-01-10T14:57:40.582Z", batas: 200000 }] },
