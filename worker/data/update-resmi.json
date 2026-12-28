@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T14:06:27.680Z",
+ "updatedAt": "2026-12-28T14:21:41.046Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -9012,6 +9012,43 @@
   ],
   "roll-for-cars": [
    {
+    "id": "1587112338056814735",
+    "waktu": "2026-12-28T14:16:39.847Z",
+    "url": "https://discord.com/channels/1561382357146144938/1561382360916688908/1587112050046541948",
+    "jenis": "update",
+    "judul": {
+     "id": "Update 2.9.1: Limited Cars & More",
+     "en": "Update 2.9.1: Limited Cars & More"
+    },
+    "isi": {
+     "id": "6 Limited Car baru dengan pendapatan sampai 10x dan stok terbatas, ditambah Limited Boutique dan Daily Rewards 20 hari.",
+     "en": "6 new Limited Cars with limited stock and up to 10x earnings, plus a Limited Boutique and 20-day Daily Rewards."
+    },
+    "rincian": {
+     "id": [
+      "Limited Car: Saudi Hyper Cop dan Roma Ultra Cop 3x pendapatan, masing-masing 1.000. Nissin GTR dan BWM CSL M3 7x, masing-masing 500. Formula Star dan Formula Fuse 10x, masing-masing 250",
+      "Limited Boutique: setiap kunjungan menampilkan Limited Car baru, termasuk mobil yang belum kamu punya",
+      "Daily Rewards: 20 hari, mobil didapat di hari ke-3, 7, 10, 15, dan 20. Melewatkan satu hari tidak mengatur ulang progress",
+      "Gifting: kini bisa mengirim booster Cash, Luck, dan Garage Speed, serta Christmas Container",
+      "Parking: 10 warna parkir baru dengan Cash, tampilan atas dan podium yang menyala sesuai warna mobil dirombak",
+      "Car Inspection: mobil bisa dilihat lebih dekat, dengan pencahayaan yang bisa disesuaikan dengan warna atau rarity",
+      "Keseimbangan: waktu buka container tier tinggi dinaikkan dan harga Finish Now disesuaikan",
+      "UI dan perbaikan: loading screen baru, container preview, tampilan MERGE baru, performa mobile, controller support, gifting, dan UI scaling di layar resolusi tinggi"
+     ],
+     "en": [
+      "Limited Cars: Saudi Hyper Cop and Roma Ultra Cop earn 3x, 1,000 each. Nissin GTR and BWM CSL M3 earn 7x, 500 each. Formula Star and Formula Fuse earn 10x, 250 each",
+      "Limited Boutique: every visit shows new Limited Cars, featuring cars you don't own yet",
+      "Daily Rewards: 20 days, with cars on days 3, 7, 10, 15 and 20. Missing a day won't reset your progress",
+      "Gifting: you can now gift Cash, Luck and Garage Speed boosters, as well as Christmas Containers",
+      "Parking: 10 new parking colors bought with Cash, plus a redesigned overhead view and podiums that glow in your car's color",
+      "Car Inspection: take a closer look at cars and customize the lighting to match their color or rarity",
+      "Balance: opening times for high-tier containers increased and Finish Now prices adjusted",
+      "UI and fixes: new loading screen, container previews, updated MERGE display, mobile performance, controller support, gifting reliability and UI scaling on high-resolution displays"
+     ]
+    },
+    "besar": true
+   },
+   {
     "id": "1586760726989577158",
     "waktu": "2026-12-27T15:00:37.903Z",
     "url": "https://www.roblox.com/events/4979015862328623789",
@@ -14554,7 +14591,8 @@
   "1587085299694819090": "827c7b7db42e",
   "1587094950162468918": "8f642b655e2e",
   "1587093163108081746": "e5c215b96cd3",
-  "1587102449250869401": "ca9f201a6e1f"
+  "1587102449250869401": "ca9f201a6e1f",
+  "1587112338056814735": "0eaeca5ae1bd"
  },
  "grupPada": [
   "2026-12-28T08:28:39.491Z",
