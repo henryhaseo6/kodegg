@@ -4,7 +4,7 @@
 // statistik di situs resminya vbl.gg (dibaca 19 Des 2026, filter bawaan). Nama style, ability, dan mode
 // verbatim. Update 67 (25 Apr 2026) tak ada di salinan Discord, jadi isinya dari event Roblox-nya.
 // TSO = TIMESKIP OKAZU, TSK = TIMESKIP KYAMO, TSH = TIMESKIP HINTO. Harga Robux, nama staf, dan pemenang
-// tak ditulis. Tak ada yang kami uji di dalam game. Ditambah #announcements, #sub-announcements, dan #codes 23 sampai 26 Des 2026, serta event Roblox "AKARI AND JINKO!!!" dan "ENCHO AND HIDARI RETURN". Pengumuman IKASAMA (27 Des 2026) dan event Roblox "HAKKA AND YOGAN" menyusul.
+// tak ditulis. Tak ada yang kami uji di dalam game. Ditambah #announcements, #sub-announcements, dan #codes 23 sampai 26 Des 2026, serta event Roblox "AKARI AND JINKO!!!" dan "ENCHO AND HIDARI RETURN". Pengumuman IKASAMA (27 Des 2026) dan event Roblox "HAKKA AND YOGAN" menyusul, lalu Santa dan Elves yang lebih sering datang (#sub-announcements, 28 Des 2026).
 export default {
   // Halaman /update/ dan /panduan/ (lib/halaman-game.mjs).
   halaman: {
@@ -18,16 +18,24 @@ export default {
       en: "Win rates for every style, the Christmas schedule, when each style was last back, pity, Masteries and controls.",
     },
   },
-  diperbarui: "2026-12-27T18:23:00Z",
+  diperbarui: "2026-12-28T16:39:00Z",
+  revisi: [
+    { waktu: "2026-12-28T16:39:00Z", di: ["panduan"], id: "Ditambah: peluang Santa dan Elves datang di akhir match dinaikkan sampai 29 Desember, 22.00 WIB.", en: "Added: the chance of Santa and the Elves turning up after a match is boosted until 29 December, 15:00 UTC." },
+  ],
   ringkas: {
     id: "Volleyball Legends adalah game voli di Roblox dari Volleyball Game Group. Kamu memutar spin untuk mendapat style dan ability, lalu bertanding biasa atau di Ranked. Gamenya rilis Januari 2025 dengan nama Haikyuu Legends, dan sudah dikunjungi 4,3 miliar kali. Kodenya memberi lucky spin, dan baru bisa dipakai mulai level 15.",
     en: "Volleyball Legends is a volleyball game on Roblox by Volleyball Game Group. You use spins to get styles and abilities, then play casual matches or Ranked. It launched in January 2025 as Haikyuu Legends and has passed 4.3 billion visits. Its codes give lucky spins, and you need level 15 to use them.",
   },
   mendatang: [
     {
-      sampai: "2026-12-28T16:30:00Z",
-      id: ["HAKKA dan YOGAN sampai 28 Desember, 23.30 WIB", "Keduanya kembali selama 24 jam saja. Sesudah itu style-nya masih berganti tiap hari sampai 30 Desember, dan namanya masih dirahasiakan."],
-      en: ["HAKKA and YOGAN until 28 December, 16:30 UTC", "Both are back for 24 hours only. After that the style still changes every day until 30 December, and the names are still a secret."],
+      sampai: "2026-12-29T15:00:00Z",
+      id: ["Santa dan Elves lebih sering datang sampai 29 Desember, 22.00 WIB", "Selesaikan match Ranked atau Ice Fishing. Peluang Large Elf Sack naik 5x, sedangkan Small Elf Sack dan Santa's Gift naik 2x."],
+      en: ["Santa and the Elves turn up more often until 29 December, 15:00 UTC", "Finish a Ranked or Ice Fishing match. The Large Elf Sack chance is 5x, and the Small Elf Sack and Santa's Gift are 2x."],
+    },
+    {
+      sampai: "2026-12-30T16:30:00Z",
+      id: ["Style masih berganti sampai 30 Desember", "Gantinya pukul 23.30 WIB, dan namanya dirahasiakan sampai saat itu."],
+      en: ["Styles keep changing until 30 December", "They change at 16:30 UTC, and the names stay secret until then."],
     },
     {
       sampai: "2026-12-31T23:59:00Z",
@@ -68,7 +76,8 @@ export default {
         { nama: "ENCHO & HIDARI", id: "26 sampai 27 Desember, 23.30 WIB. Cuma 24 jam.", en: "26 to 27 December, 16:30 UTC. For 24 hours only." },
         { nama: "HAKKA & YOGAN", id: "27 sampai 28 Desember, 23.30 WIB. Cuma 24 jam.", en: "27 to 28 December, 16:30 UTC. For 24 hours only." },
         { nama: "IKASAMA", id: "Style EVO baru, 27 Desember sampai 1 Januari, 23.30 WIB.", en: "A brand new EVO style, 27 December to 1 January, 16:30 UTC." },
-        { nama: { id: "Hadiah Santa", en: "Santa's gifts" }, id: "Sampai 1 Januari, 12.00 WIB. Ada peluang kecil Santa atau Elves datang di akhir pertandingan Ranked atau Ice Fishing, dan semua pemain di pertandingan itu mendapat hadiah. Santa memberi 100 Lucky Style Spins plus kenang-kenangan, dan Elves sampai 5 Lucky Style Spins.", en: "Until 1 January, 05:00 UTC. There is a small chance that Santa or the Elves turn up at the end of a Ranked or Ice Fishing match, with gifts for every player in it. Santa gives 100 Lucky Style Spins plus a keepsake, and the Elves up to 5 Lucky Style Spins." },
+        { nama: { id: "Hadiah Santa", en: "Santa's gifts" }, id: "Sampai 1 Januari, 12.00 WIB. Ada peluang kecil Santa atau Elves datang di akhir pertandingan Ranked atau Ice Fishing, dan semua pemain di pertandingan itu mendapat hadiah. Santa memberi 100 Lucky Style Spins plus kenang-kenangan, dan Elves sampai 5 Lucky Style Spins. Kadonya dibuka di halaman Misc di inventory.", en: "Until 1 January, 05:00 UTC. There is a small chance that Santa or the Elves turn up at the end of a Ranked or Ice Fishing match, with gifts for every player in it. Santa gives 100 Lucky Style Spins plus a keepsake, and the Elves up to 5 Lucky Style Spins. Open the gifts from the Misc page in your inventory." },
+        { nama: { id: "Santa & Elves lebih sering", en: "Santa & Elves boost" }, id: "28 sampai 29 Desember, 22.00 WIB. Peluang Small Elf Sack (1 Lucky Style Spin) dan Santa's Gift naik 2x, dan Large Elf Sack (5 Lucky Style Spins) naik 5x.", en: "28 to 29 December, 15:00 UTC. The chance is 2x for the Small Elf Sack (1 Lucky Style Spin) and Santa's Gift, and 5x for the Large Elf Sack (5 Lucky Style Spins)." },
         { nama: "Update 102", id: "26 Desember, 23.30 WIB. Membawa ENCHO, HIDARI, 3 bundle baru, dan kode baru.", en: "26 December, 16:30 UTC. It brought ENCHO, HIDARI, 3 new bundles and new codes." },
         { nama: { id: "Hadiah harian", en: "Daily gifts" }, id: "Satu hadiah gratis dan satu hadiah quest tiap hari, 25 sampai 31 Desember.", en: "One free gift and one quest gift every day, 25 to 31 December." },
         { nama: { id: "Style rahasia berikutnya", en: "The next secret styles" }, id: "Ganti tiap hari pada 28, 29, dan 30 Desember, pukul 23.30 WIB.", en: "A new one on 28, 29 and 30 December, at 16:30 UTC." },
