@@ -6,6 +6,9 @@
 // dicocokkan satu sama lain dan dengan badge resmi (tautannya di `panduan`). Yang cuma ada di satu sumber ditandai di `ket`-nya.
 // Sengaja TIDAK ditulis: harga Robux, peluang crate berbayar, lowongan moderator dan content creator, kode pintu lab (berubah tiap run),
 // peluang muncul Krampus (tak ada sumber yang pasti). Tak ada yang diuji di dalam game.
+//
+// 28 Des 2026: halaman topik (ending, boss, Stamps & crate) ada di area51-topik.mjs, dari export channel game-discussion.
+import { topik } from "./area51-topik.mjs";
 const t = (id, en) => ({ id, en });
 const gambar = (nama, id, en) => ({ src: `/assets/catatan/road-to-area-51/${nama}.webp`, lebar: 768, tinggi: 432, id, en });
 
@@ -21,13 +24,18 @@ export default {
       "The latest Road to Area 51 updates: the Road to the North Pole mode, the Christmas event, new classes and past patches.",
     ),
     panduan: t(
-      "Panduan Road to Area 51: cara ke tiap ending, 22 class, upgrade truk, titik lemah boss, dan mode North Pole.",
-      "Road to Area 51 guide: how to reach every ending, all 22 classes, truck upgrades, boss weak spots and North Pole mode.",
+      "Panduan Road to Area 51: rute tiap ending, 22 class, semua boss, farming Stamps, peluang crate, dan mode North Pole.",
+      "Road to Area 51 guide: routes to every ending, all 22 classes, every boss, Stamps farming, crate odds and North Pole mode.",
     ),
   },
   gambarMilik: "Road to Area 51",
-  gambarAsal: t("dari halaman, badge, dan event resminya di Roblox", "comes from its official Roblox page, badges and events"),
-  diperbarui: "2026-12-25T13:08:00Z",
+  gambarAsal: t("dari halaman, badge, dan event resminya di Roblox, serta screenshot pemain di Discord resminya", "comes from its official Roblox page, badges and events, plus player screenshots on its official Discord"),
+  diperbarui: "2026-12-28T11:36:00Z",
+  revisi: [
+    { waktu: "2026-12-28T11:36:00Z", di: ["panduan", "endings", "bosses", "stamps"],
+      id: "Tiga halaman topik baru: ending, boss, dan Stamps & crate, dengan 22 gambar dari dalam game. Kemampuan Cowboy, Swordsman, dan Foreman dilengkapi, begitu juga harga kendaraan Natal dan badge So Close.",
+      en: "Three new topic pages on endings, bosses and Stamps & crates, with 22 in-game pictures. Cowboy, Swordsman and Foreman perks were filled in, along with Christmas vehicle prices and the So Close badge." },
+  ],
   ringkas: t(
     "Road to Area 51 adalah game bertahan hidup di Roblox untuk 1 sampai 4 pemain. Kalian naik truk bak terbuka sejauh 51 mil, dari kota pertanian sampai gurun alien, sambil mencari loot, menjaga bensin, dan melawan monster raksasa. Stamps dari kode dipakai untuk membeli class dan kendaraan.",
     "Road to Area 51 is a survival game on Roblox for 1 to 4 players. You ride an old flatbed truck for 51 miles, from farm towns to the alien desert, while you search for loot, keep the tank full and fight giant monsters. Stamps from codes buy classes and vehicles.",
@@ -67,38 +75,61 @@ export default {
       { nama: t("Semua peran", "All roles"), S: "Medic, Trucker, Sharpshooter, Rocket Scientist, Speedster", A: "Grey, Tinfoil, Juggernaut, Scavenger" },
     ],
     bawah: t(
-      "Medic paling murah di antara class S, jadi cocok untuk pembelian pertama. Lazarus dan Hustler terbelah, masing-masing 2 daftar di atas dan 2 di bawah. Rocket Scientist dan Speedster baru dinilai 2 daftar. Class dari update 24 Desember belum dinilai sama sekali.",
-      "Medic is the cheapest of the S classes, which makes it a good first buy. Lazarus and Hustler split the lists, with 2 rating them high and 2 rating them lower. Rocket Scientist and Speedster are only rated by 2 lists. The classes from the 24 December update are not rated yet.",
+      "Medic paling murah di antara class S. Lazarus dan Hustler terbelah, masing-masing 2 daftar di atas dan 2 di bawah. Rocket Scientist dan Speedster baru dinilai 2 daftar. Class dari update 24 Desember belum dinilai. Di Discord resminya, Vampire dan Rocket Scientist paling sering disebut sesudah update itu.",
+      "Medic is the cheapest of the S classes. Lazarus and Hustler split the lists, with 2 rating them high and 2 rating them lower. Rocket Scientist and Speedster are only rated by 2 lists. The classes from the 24 December update are not rated yet. On the official Discord, Vampire and Rocket Scientist come up most often since that update.",
     ),
   },
   tabel: [
     {
       judul: t("Semua ending dan badge-nya", "Every ending and its badge"),
       ket: t(
-        "Ikon dan jumlahnya dari badge resmi di Roblox, 25 Desember 2026. Badge The Mountain dan North Pole baru dibuat 24 Desember, jadi angkanya masih kecil.",
-        "Icons and counts come from the official Roblox badges on 25 December 2026. The Mountain and North Pole badges were only created on 24 December, so their counts are still low.",
+        "Ikon dan jumlahnya dari badge resmi di Roblox, 28 Desember 2026. Badge The Mountain dan North Pole baru dibuat 24 Desember.",
+        "Icons and counts come from the official Roblox badges on 28 December 2026. The Mountain and North Pole badges were only created on 24 December.",
       ),
       kolom: { id: ["Ending", "Syarat dan badge"], en: ["Ending", "Requirement and badge"] },
       ikon: { url: badge, kolom: [0] },
       data: {
         id: [
-          ["Overseer", "Tanpa syarat. Didapat 6,7 juta kali."],
-          ["Mothership", "Peledak dan 90 mph. Didapat 274 ribu kali."],
-          ["Grey Matter", "Class Rocket Scientist. Didapat 1,2 juta kali."],
-          ["The Mountain", "Class Grey. Didapat 136 ribu kali."],
-          ["North Pole", "Mode North Pole. Didapat 239 ribu kali."],
+          ["Overseer", "Tanpa syarat. Didapat 6,9 juta kali."],
+          ["Mothership", "Peledak dan 90 mph. Didapat 304 ribu kali."],
+          ["Grey Matter", "Class Rocket Scientist. Didapat 1,3 juta kali."],
+          ["The Mountain", "Class Grey. Didapat 306 ribu kali."],
+          ["North Pole", "Mode North Pole. Didapat 1,1 juta kali."],
         ],
         en: [
-          ["Overseer", "Nothing special. Earned 6.7 million times."],
-          ["Mothership", "Explosive and 90 mph. Earned 274 thousand times."],
-          ["Grey Matter", "Rocket Scientist class. Earned 1.2 million times."],
-          ["The Mountain", "Grey class. Earned 136 thousand times."],
-          ["North Pole", "North Pole mode. Earned 239 thousand times."],
+          ["Overseer", "Nothing special. Earned 6.9 million times."],
+          ["Mothership", "Explosive and 90 mph. Earned 304 thousand times."],
+          ["Grey Matter", "Rocket Scientist class. Earned 1.3 million times."],
+          ["The Mountain", "Grey class. Earned 306 thousand times."],
+          ["North Pole", "North Pole mode. Earned 1.1 million times."],
         ],
       },
     },
   ],
+  // Halaman topik di /panduan/<slug>/ (area51-topik.mjs).
+  kelas: {
+    topik: true,
+    judul: t("Panduan per topik", "Guides by topic"),
+    ket: t("Halaman yang lebih rinci, dengan gambar dari dalam game.", "More detailed pages, with pictures from the game."),
+  },
   angka: [
+    ...topik,
+    {
+      judul: t("Mulai dari mana", "Where to start"),
+      ket: t(
+        "Rangkuman saran pemain di Discord resminya, 5 sampai 28 Desember 2026.",
+        "A summary of player advice on the official Discord, 5 to 28 December 2026.",
+      ),
+      baris: [
+        { nama: t("Tamatkan Overseer dulu", "Beat the Overseer first"), kelas: "endings", id: "Tetap di jalan raya sampai Area 51. Truk gratis tanpa class pun cukup, dan ending ini membuka class Grey.", en: "Stay on the highway all the way to Area 51. The free truck without a class is enough, and this ending unlocks the Grey class." },
+        { nama: t("Beli Trucker, lalu Rocket Scientist", "Buy Trucker, then Rocket Scientist"), kelas: "stamps", id: "Trucker menghemat bensin di setiap run. Rocket Scientist membuka jalan ke dua ending lain.", en: "Trucker saves fuel in every run. Rocket Scientist opens the way to two more endings." },
+        { nama: t("Belanja bekal sebelum senjata", "Buy supplies before guns"), id: "Dahulukan bensin, medkit, dan bandage di safe zone. Jukebox dan piano yang kamu temukan laku $90 per buah, kata satu pemain.", en: "Get gas, medkits and bandages first in the safe zones. A jukebox or piano you find sells for $90 each, according to one player." },
+        { nama: t("Tanya semua NPC di saloon", "Ask every NPC in the saloon"), id: "Di setiap safe zone, salah satu dari mereka bisa memberi tahu kode brankas. Orangnya acak, dan di sebagian run tidak ada yang tahu.", en: "In each safe zone, one of them may tell you the safe code. It is a different person each time, and in some runs nobody knows it." },
+        { nama: t("Pilih senjata yang tepat", "Pick the right guns"), id: "Heavy Sniper untuk boss, rifle otomatis untuk gerombolan. Tiga pemain menghindari shotgun, terutama saat melawan boss.", en: "A Heavy Sniper for bosses and an automatic rifle for crowds. Three players avoid shotguns, mostly in boss fights." },
+        { nama: t("Bermain sendirian", "Playing solo"), kelas: "bosses", id: "Bisa, asalkan kamu menyelamatkan crew NPC sejak awal. Satu pemain butuh sekitar 45 menit dengan truk gratis.", en: "It works, as long as you rescue NPC crew early. One player needs about 45 minutes with the free truck." },
+        { nama: t("Level cuma untuk papan peringkat", "Levels only matter for the leaderboard"), id: "Menurut dua pemain, naik level tidak menambah kekuatan. Game ini juga belum punya mode Hard atau Nightmare.", en: "Two players say levels don't make you stronger. The game has no Hard or Nightmare mode yet either." },
+      ],
+    },
     {
       judul: t("Cara mencapai tiap ending", "How to reach each ending"),
       ket: t(
@@ -106,9 +137,9 @@ export default {
         "Summarised from player guides up to 24 December 2026. Start with the Overseer, because that ending unlocks the Grey class you need for The Mountain.",
       ),
       baris: [
-        { nama: "Overseer", id: "Ikuti jalan raya sampai Area 51 tanpa berbelok. Tembak 3 power relay di halaman depan, turun dengan lift S4, dan tahan serangan di lab. Overseer baru bisa dilukai setelah core di sekeliling ruangan hancur, dan ia bangkit sekali lagi setelah tampak kalah.", en: "Follow the highway to Area 51 and ignore every turn. Shoot the 3 power relays in the front yard, take the S4 lift down and hold the lab. The Overseer can only be hurt once the cores around the room are broken, and it gets up once more after it seems beaten." },
-        { nama: "Mothership", id: "Belok kiri di papan \"City Road closed\" sesudah Timber Ridge. Barikadenya harus diledakkan, misalnya dengan roket Rocket Scientist. Sesudah itu lompati jembatan putus dengan kecepatan minimal 90 mph sambil menahan boost.", en: "Turn left at the \"City Road closed\" sign after Timber Ridge. The barricade has to be blown up, for example with a Rocket Scientist's rocket. Then jump the broken bridge at 90 mph or more while holding boost." },
-        { nama: t("Crash (gagal)", "Crash (failure)"), id: "Jalurnya sama dengan Mothership, tapi truknya jatuh di jembatan putus karena terlalu pelan. Ending ini tidak punya badge, dan ada pemain yang tidak menganggapnya ending.", en: "Same route as the Mothership, but the truck is too slow and falls at the broken bridge. This one has no badge, and some players don't count it as an ending." },
+        { nama: "Overseer", kelas: "endings", id: "Ikuti jalan raya sampai Area 51 tanpa berbelok. Tembak 3 power relay di halaman depan, turun dengan lift S4, dan tahan serangan di lab. Overseer baru bisa dilukai setelah core di sekeliling ruangan hancur, dan ia bangkit sekali lagi setelah tampak kalah.", en: "Follow the highway to Area 51 and ignore every turn. Shoot the 3 power relays in the front yard, take the S4 lift down and hold the lab. The Overseer can only be hurt once the cores around the room are broken, and it gets up once more after it seems beaten." },
+        { nama: "Mothership", id: "Belok kiri di papan \"City Road closed\" sesudah Timber Ridge. Barikadenya harus diledakkan, misalnya dengan roket Rocket Scientist, grenade launcher, atau dinamit. Sesudah itu lompati jembatan putus dengan kecepatan minimal 90 mph sambil menahan boost.", en: "Turn left at the \"City Road closed\" sign after Timber Ridge. The barricade has to be blown up, for example with a Rocket Scientist's rocket, a grenade launcher or dynamite. Then jump the broken bridge at 90 mph or more while holding boost." },
+        { nama: t("Crash (gagal)", "Crash (failure)"), id: "Jalurnya sama dengan Mothership, tapi truknya jatuh di jembatan putus karena terlalu pelan. Kamu mendapat badge So Close di dalam game, tapi tidak ada badge Roblox-nya. Truk muncul lagi dan run berlanjut, jadi ada pemain yang tidak menganggapnya ending.", en: "Same route as the Mothership, but the truck is too slow and falls at the broken bridge. You get the So Close badge inside the game, but there is no Roblox badge for it. The truck respawns and the run goes on, so some players don't count it as an ending." },
         { nama: "Grey Matter", id: "Belok di roket raksasa dekat safe zone terakhir, lalu minta Rocket Scientist di timmu menyalakan panel peluncuran. Di bulan, belanja dulu di Halfmoon, kalahkan Thaw, dan hancurkan 4 pilar sebelum menembak otaknya.", en: "Turn off at the giant rocket near the last safe zone and have your Rocket Scientist start the launch panel. On the moon, shop at Halfmoon, beat the Thaw and break the 4 pillars before you shoot the brain." },
         { nama: "The Mountain", id: "Belok di gunung berapi dekat safe zone terakhir. Satu pemain ber-class Grey harus memindai wajahnya di gerbang. Sesudah melewati Roller dan Siphon, tembak lengan dan kaki boss All Hands, bukan badannya.", en: "Turn off at the volcano near the last safe zone. One player with the Grey class has to scan their face at the gate. After the Roller and the Siphon, shoot the arms and legs of the All Hands boss, not its body." },
       ],
@@ -135,13 +166,13 @@ export default {
         { nama: "Lazarus (500 Stamps)", id: "Bangkit sendiri sekali tiap run dengan gelombang kejut.", en: "Gets back up on its own once per run, with a shockwave." },
         { nama: "Rocket Scientist (750 Stamps)", id: "RPG-7 dengan 4 roket tiap run dan ledakan 50% lebih luas. Satu-satunya class yang bisa meluncurkan roket ke bulan.", en: "An RPG-7 with 4 rockets every run and a 50% bigger blast. The only class that can launch the rocket to the moon." },
         { nama: "Hotshot (750 Stamps)", id: "Damage pistol +25% dan pelurunya memantul ke zombie kedua, tapi darah maksimalnya 20% lebih kecil.", en: "Pistol damage +25% and shots bounce to a second zombie, but 20% less maximum health." },
-        { nama: t("Foreman (1.000 Stamps)", "Foreman (1,000 Stamps)"), id: "Damage +15% sesudah mil ke-26, dan tiap pukulan ke-3 menghantam lebih keras.", en: "Damage +15% after mile 26, and every 3rd hit slams." },
-        { nama: t("Cowboy (1.000 Stamps)", "Cowboy (1,000 Stamps)"), id: "Dari update 24 Desember. Kami belum punya data kemampuannya.", en: "From the 24 December update. We don't have its perks yet." },
+        { nama: t("Foreman (1.000 Stamps)", "Foreman (1,000 Stamps)"), id: "Damage +15% sesudah mil ke-26, dan tiap pukulan ke-3 menghantam lebih keras. Satu daily quest pilihanmu dibayar 2x.", en: "Damage +15% after mile 26, and every 3rd hit slams. One daily quest of your choice pays 2x." },
+        { nama: t("Cowboy (1.000 Stamps)", "Cowboy (1,000 Stamps)"), id: "Dari update 24 Desember. Mulai dengan laso dan sebuah revolver. Kartu lengkapnya belum kami lihat.", en: "From the 24 December update. Starts with a lasso and a revolver. We haven't seen its full card yet." },
         { nama: t("Yeti (1.500 Stamps)", "Yeti (1,500 Stamps)"), id: "Dari update 24 Desember. Lemparan bola saljunya mengubah musuh jadi manusia salju.", en: "From the 24 December update. Its snowballs turn enemies into snowmen." },
         { nama: "Grey", id: "Terbuka setelah menamatkan ending Overseer. Alien mengabaikanmu sampai kamu menyerang, dan kamu bisa melihat dalam gelap.", en: "Unlocks after you beat the Overseer ending. Aliens ignore you until you attack, and you can see in the dark." },
         { nama: "Astronaut", id: "Terbuka setelah menamatkan ending Grey Matter di bulan. Punya Jetpack dan Moon Hammer.", en: "Unlocks after you beat the Grey Matter ending on the moon. Comes with a Jetpack and a Moon Hammer." },
         { nama: "Santa", id: "Terbuka setelah menamatkan mode North Pole. Snowflake Tokens 1,5x, darah +15%, dan damage +10%.", en: "Unlocks after you beat North Pole mode. 1.5x Snowflake Tokens, +15% health and +10% damage." },
-        { nama: "Swordsman", id: "Dari update 24 Desember. Didapat dari crate Natal, bukan dibeli dengan Stamps.", en: "From the 24 December update. It comes from a Christmas crate and can't be bought with Stamps." },
+        { nama: "Swordsman", kelas: "stamps", id: "Dari Polar Vault, crate Natal seharga 600 Stamps, dengan peluang 5,01%. Lari +15% tapi damage senjata api -35%. Tahan tombol block untuk menangkis, tekan singkat untuk melempar pedangnya (klik kanan di PC).", en: "From the Polar Vault, a Christmas crate that costs 600 Stamps, at 5.01% odds. Sprint +15% but gun damage -35%. Hold the block button to deflect, tap it to throw the swords (right click on PC)." },
       ],
     },
     {
@@ -167,15 +198,18 @@ export default {
     {
       judul: t("Kendaraan di Garage yang dibeli dengan Stamps", "Garage vehicles you buy with Stamps"),
       ket: t(
-        "Dibandingkan dengan Old Faithful, truk awal yang gratis. Dicatat pemain 10 Desember 2026, jadi kendaraan dari Update 1 dan update Natal belum ada. Bensin plus berarti lebih irit.",
-        "Compared with Old Faithful, the free starter truck. Players noted these on 10 December 2026, so vehicles from Update 1 and the Christmas updates are missing. A plus for fuel means better economy.",
+        "Dibandingkan dengan Old Faithful, truk awal yang gratis. Dicatat pemain 10 sampai 25 Desember 2026. Bensin plus berarti lebih irit. Stat Night Runner dan High Command belum kami temukan.",
+        "Compared with Old Faithful, the free starter truck. Players noted these between 10 and 25 December 2026. A plus for fuel means better economy. We have not found stats for Night Runner and High Command.",
       ),
       baris: [
         { nama: "Skoolie (200 Stamps)", id: "Kecepatan -5%, akselerasi -5%, bensin +28%.", en: "Speed -5%, acceleration -5%, fuel +28%." },
         { nama: "Tractor (250 Stamps)", id: "Kecepatan -14%, akselerasi +30%, bensin +11%.", en: "Speed -14%, acceleration +30%, fuel +11%." },
         { nama: "Engine 51 (300 Stamps)", id: "Kecepatan +6%, akselerasi +10%, bensin +5%.", en: "Speed +6%, acceleration +10%, fuel +5%." },
         { nama: "Bulwark (400 Stamps)", id: "Kecepatan +12%, akselerasi -16%, bensin +16%.", en: "Speed +12%, acceleration -16%, fuel +16%." },
-        { nama: "Dune Runner (500 Stamps)", id: "Kecepatan +16%, akselerasi +22%, bensin -23%.", en: "Speed +16%, acceleration +22%, fuel -23%." },
+        { nama: "Dune Runner (500 Stamps)", id: "Kecepatan +16%, akselerasi +22%, bensin -23%. Dua pemain memadukannya dengan Trucker supaya tidak boros.", en: "Speed +16%, acceleration +22%, fuel -23%. Two players pair it with Trucker to cancel the extra fuel use." },
+        { nama: t("Frostline 51 (3.000 Stamps)", "Frostline 51 (3,000 Stamps)"), id: "Kecepatan +13%, akselerasi +16%, bensin +27%. Kereta Natal ini paling sering dipuji, dan crew NPC bisa memakai Bed Gun dan Roof Gun-nya. Kekurangannya: atapnya menutupi pandangan orang pertama.", en: "Speed +13%, acceleration +16%, fuel +27%. This Christmas train gets the most praise, and the NPC crew can use both its Bed Gun and Roof Gun. The downside: its roof blocks the first-person view." },
+        { nama: t("Toy Truck (1.000 Stamps) dan Candy Cruiser (2.000 Stamps)", "Toy Truck (1,000 Stamps) and Candy Cruiser (2,000 Stamps)"), id: "Kendaraan Natal. Harganya dari layar Garage, stat-nya belum kami lihat.", en: "Christmas vehicles. Prices come from the Garage screen. We have not seen their stats." },
+        { nama: "Arctic Crawler", kelas: "stamps", id: "Tidak dijual dengan Stamps, tapi dengan 10.000 Snowflake Tokens.", en: "Not sold for Stamps, but for 10,000 Snowflake Tokens." },
       ],
     },
     {
@@ -185,11 +219,11 @@ export default {
         "From player guides and the in-game Index cards, December 2026. The bosses you meet change from run to run. Red marks on the road show where the next attack lands.",
       ),
       baris: [
-        { nama: "Lamplighter", id: "Hollow Pines, saat berkabut. Jauhi lingkaran cahayanya dan tembak lampunya.", en: "Hollow Pines, in fog. Stay out of its circle of light and shoot the lamp." },
+        { nama: "Lamplighter", kelas: "bosses", id: "Hollow Pines, saat berkabut. Jauhi lingkaran cahayanya dan tembak lampunya.", en: "Hollow Pines, in fog. Stay out of its circle of light and shoot the lamp." },
         { nama: "Ironback", id: "Hollow Pines, saat udara cerah. Hindari terjangannya, lalu tembak bagian oranye yang menyala di perut. Isi bensin dulu supaya truk tidak mogok di sampingnya.", en: "Hollow Pines, in clear weather. Dodge the charge, then shoot the glowing orange belly. Fill up first so the truck doesn't stall next to it." },
         { nama: "Nest", id: "Pom bensin penuh telur merah sesudah Timber Ridge. Tembak pompanya, bukan telurnya.", en: "A gas station covered in red eggs after Timber Ridge. Shoot the pumps, not the eggs." },
         { nama: "Stiltwalker", id: "Sagebrush Flats. Jalan lurus, hindari kakinya, dan tembak tengkoraknya. Tembakan di sana juga membuatnya melepas teman yang ditangkap.", en: "Sagebrush Flats. Drive straight, avoid its legs and shoot the skull. Hits there also make it drop a captured teammate." },
-        { nama: "Krampus", id: "Sagebrush Flats, terbatas sejak update 19 Desember. Siapkan medkit dan peluru minigun, dan jangan pernah diam di tempat.", en: "Sagebrush Flats, for a limited time since the 19 December update. Bring medkits and minigun ammo, and never stand still." },
+        { nama: "Krampus", id: "Sagebrush Flats, terbatas sejak update 19 Desember. Siapkan medkit dan peluru minigun. Ia mengincar truk, jadi terus melaju atau turun dan menjauh.", en: "Sagebrush Flats, for a limited time since the 19 December update. Bring medkits and minigun ammo. He goes for the truck, so keep driving or get out and move away from it." },
         { nama: "Patient Zero", id: "Jalan tanah sesudah Copper Junction. Tembak lubang di wajahnya dan hindari mobil yang dilemparnya.", en: "The dirt road after Copper Junction. Shoot the holes in its face and dodge the cars it throws." },
         { nama: "Grinning Man", id: "Jalan raya sesudah Copper Junction. Ia hanya bergerak saat tidak dilihat, jadi minta satu orang terus mengawasinya.", en: "The highway after Copper Junction. It only moves when nobody is looking, so have one player keep watching it." },
         { nama: "Sand Worm", id: "Antara Rachel dan Last Chance. Pindah jalur saat muncul tulisan \"THE GROUND IS MOVING\", lalu tembak mulutnya.", en: "Between Rachel and Last Chance. Change lanes when \"THE GROUND IS MOVING\" appears, then shoot its mouth." },
@@ -200,16 +234,22 @@ export default {
     {
       judul: t("Mode Road to the North Pole", "Road to the North Pole mode"),
       ket: t(
-        "Dari catatan update resmi dan satu panduan pemain, 24 Desember 2026. Mode ini terbatas selama event Natal.",
-        "From the official update notes and one player guide, 24 December 2026. This mode is limited to the Christmas event.",
+        "Dari catatan update resmi, satu panduan pemain, dan jawaban di Discord, 24 sampai 28 Desember 2026. Event resminya berakhir 1 Januari pukul 05.00 WIB.",
+        "From the official update notes, one player guide and Discord answers, 24 to 28 December 2026. The official event ends on 31 December at 22:00 UTC.",
       ),
       baris: [
         { nama: t("Cara masuk", "How to start"), id: "Dekati truk di lobby, lalu pilih North Pole di bagian Modes. Catatan update-nya tidak menyebut syarat class atau level.", en: "Walk up to a truck in the lobby and pick North Pole under Modes. The update notes don't ask for a class or level." },
         { nama: t("Kota yang dilewati", "Towns on the way"), id: "Snowbell, Tinselwood, Icicle Harbor, lalu Mistletoe Market. Isi bensin di semuanya dan bawa beberapa gas can sebagai cadangan.", en: "Snowbell, Tinselwood, Icicle Harbor and then Mistletoe Market. Fill up in all of them and carry a few gas cans as a reserve." },
-        { nama: t("Elf Crewmates", "Elf Crewmates"), id: "Cari papan hijau bertuliskan Help atau Free. Satu run muat 4 elf, dan mereka ikut menembak sampai boss terakhir.", en: "Look for green signs that say Help or Free. A run fits 4 elves, and they shoot alongside you up to the final boss." },
-        { nama: t("Boss di jalan", "Bosses on the road"), id: "Krampus: tembak mulutnya. Frostbitten: tembak wajahnya. Snow Serpent: terus melaju sampai ia menyerah.", en: "Krampus: shoot the mouth. Frostbitten: shoot the face. Snow Serpent: keep driving until it gives up." },
+        { nama: t("Elf Crewmates", "Elf Crewmates"), id: "Cari papan hijau bertuliskan Help atau Free. Satu run muat 4 elf, dan mereka ikut menembak sampai boss terakhir. Tiap elf baru di Index memberi 50 Stamps.", en: "Look for green signs that say Help or Free. A run fits 4 elves, and they shoot alongside you up to the final boss. Each new elf in the Index pays 50 Stamps." },
+        { nama: t("Cara membebaskan elf", "How to free the elves"), id: "Perhentiannya berganti tiap run. Ini tugas yang sudah tercatat di panduan pemain.", en: "The stops change from run to run. These are the tasks recorded in the player guide.",
+          butir: {
+            id: ["Ruth: gali salju di roda, pasang kabel ke winch di tepi danau, lalu tahan E.", "Walt: naik tangga di pohon raksasa sambil menembak laba-laba hiasan.", "Earl: habisi alien yang menjaga 4 rusa kutub.", "Dusty: tarik tuas tungku supaya kereta batu bara melelehkan es pertama, isi lagi untuk es berikutnya, lalu tembak mesin di langit-langit.", "Lulu: tembak 5 lonceng dengan senjata api, bukan pedang."],
+            en: ["Ruth: dig the snow away from the wheels, hook the cable to the winch by the lake, then hold E.", "Walt: climb the stairs around the giant tree while you shoot the ornament spiders.", "Earl: clear the aliens that guard the 4 reindeer.", "Dusty: pull the furnace lever so the coal cart melts the first ice, refill it for the next one, then shoot the machine on the ceiling.", "Lulu: shoot the 5 bells with a gun, not a blade."],
+          } },
+        { nama: t("Boss di jalan", "Bosses on the road"), kelas: "bosses", id: "Krampus: tembak mulutnya. Frostbitten: tembak wajahnya. Snow Serpent: terus melaju sampai ia menyerah.", en: "Krampus: shoot the mouth. Frostbitten: shoot the face. Snow Serpent: keep driving until it gives up." },
         { nama: "Mecha Santa", id: "Boss terakhir di bengkel Santa. Tembak bola emas di mulutnya saat rahangnya terbuka dan bar darahnya kuning. Saat bar-nya merah, tembakan hampir tidak terasa.", en: "The final boss in Santa's workshop. Shoot the golden ball in its mouth while the jaw is open and the health bar is yellow. While the bar is red, shots barely hurt it." },
-        { nama: t("Hadiah", "Rewards"), id: "Kemenangan pertama membuka class Santa. Snowflake Tokens dari sini bisa ditabung untuk Arctic Crawler, yang harganya 10.000.", en: "Your first win unlocks the Santa class. Save the Snowflake Tokens you earn here for the Arctic Crawler, which costs 10,000." },
+        { nama: t("Badge The Nice List", "The Nice List badge"), id: "Syaratnya belum jelas. Pemain mengutip kata \"clean ride\" dan \"never going down past the door\", dan menafsirkannya sebagai jangan menabrak dan jangan tumbang sesudah masuk pintu. Satu pemain sudah melakukannya dan menyelamatkan elf, tapi tetap tidak mendapatkannya.", en: "Nobody is sure how it works. Players quote the words \"clean ride\" and \"never going down past the door\", and read them as no crashing and not going down after the door. One player did that and saved an elf, and still didn't get it." },
+        { nama: t("Hadiah", "Rewards"), id: "Satu run memberi sekitar 430 sampai 440 Stamps, menurut dua pemain. Kemenangan pertama membuka class Santa. Snowflake Tokens dari sini bisa ditabung untuk Arctic Crawler, yang harganya 10.000.", en: "One run pays about 430 to 440 Stamps, according to two players. Your first win unlocks the Santa class. Save the Snowflake Tokens you earn here for the Arctic Crawler, which costs 10,000." },
       ],
     },
     {
@@ -222,8 +262,8 @@ export default {
         { nama: t("Bensin", "Fuel"), id: "Ambil gas can di sepanjang jalan dan sedot mobil kosong dengan truk parkir di dekatnya. Keduanya gratis. Pompa di Elder Creek menjual $1,04 per unit.", en: "Pick up gas cans along the road and siphon abandoned cars with the truck parked close by. Both are free. The pump in Elder Creek charges $1.04 per unit." },
         { nama: "Cash", id: "Dari menjual loot di Trading Post. Di Last Chance, safe zone terakhir, pakai untuk peluru dan medkit, bukan bensin.", en: "From selling loot at the Trading Post. At Last Chance, the last safe zone, spend it on ammo and medkits, not fuel." },
         { nama: "Scrap", id: "Dari rongsokan mobil dan monster raksasa. Dipakai di workbench truk.", en: "From wrecked cars and giant monsters. You spend it at the truck's workbench." },
-        { nama: "Stamps", id: "Tersimpan antar run. Didapat dari bermain, daily quests dekat Garage, kartu Index untuk monster yang pernah kamu temui, dan kode.", en: "Kept between runs. You earn them by playing, from the daily quests near the Garage, from Index cards for monsters you have met, and from codes." },
-        { nama: t("Crew NPC", "NPC crew"), id: "Selamatkan minimal 1 NPC di awal perjalanan. Ia menembakkan senjata truk selagi kamu menyetir.", en: "Rescue at least 1 NPC early in the run. They fire the truck's gun while you drive." },
+        { nama: "Stamps", kelas: "stamps", id: "Tersimpan antar run. Didapat dari bermain, daily quests dekat Garage, kartu Index untuk monster yang pernah kamu temui, dan kode.", en: "Kept between runs. You earn them by playing, from the daily quests near the Garage, from Index cards for monsters you have met, and from codes." },
+        { nama: t("Crew NPC", "NPC crew"), id: "Selamatkan minimal 1 NPC di awal perjalanan. Ia menembakkan Bed Gun selagi kamu menyetir, tapi tidak memakai Trailer Gun.", en: "Rescue at least 1 NPC early in the run. They fire the Bed Gun while you drive, but they don't use the Trailer Gun." },
       ],
     },
   ],
@@ -254,8 +294,8 @@ export default {
       "We checked the facts on this page against these guides. They come with screenshots of the steps.",
     ),
     daftar: [
-      { nama: "How to get all five endings", url: "https://cixgaming.com/articles/road-to-area-51-endings/", oleh: "cixgaming", waktu: "2026-12", id: "tiap belokan dan langkah boss terakhirnya", en: "every turn-off and the final boss steps" },
-      { nama: "Every boss and monster", url: "https://cixgaming.com/articles/road-to-area-51-all-bosses/", oleh: "cixgaming", waktu: "2026-12", id: "semua monster raksasa ditambah 14 musuh kecil", en: "every giant plus 14 smaller enemies" },
+      { nama: "How to get all five endings", url: "https://cixgaming.com/articles/road-to-area-51-endings/", oleh: "cixgaming", waktu: "2026-12", kelas: ["endings"], id: "tiap belokan dan langkah boss terakhirnya", en: "every turn-off and the final boss steps" },
+      { nama: "Every boss and monster", url: "https://cixgaming.com/articles/road-to-area-51-all-bosses/", oleh: "cixgaming", waktu: "2026-12", kelas: ["bosses", "endings"], id: "semua monster raksasa ditambah 14 musuh kecil", en: "every giant plus 14 smaller enemies" },
       { nama: "Road to the North Pole", url: "https://cixgaming.com/articles/road-to-area-51-north-pole/", oleh: "cixgaming", waktu: "2026-12", id: "cara membebaskan tiap elf dan fase Mecha Santa", en: "how to free each elf and the Mecha Santa phases" },
       { nama: "Classes and Vehicles", url: "https://allthings.how/road-to-area-51-classes-and-vehicles-every-stamp-price-and-truck-stat/", oleh: "All Things How", waktu: "2026-12", id: "kartu class dan panel Specs tiap truk", en: "class cards and the Specs panel of each truck" },
     ],
