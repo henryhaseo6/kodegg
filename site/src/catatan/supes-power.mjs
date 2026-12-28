@@ -1,13 +1,13 @@
 // Halaman "Powers" di panduan SUPES. Bahan: kartu power di Trello resminya (file ekspor dari pemilik situs, terakhir diubah 25 Des 2026
-// 01.09 UTC), patch #updates 25 sampai 27 Des 2026 yang lebih baru, dan jawaban pemain di #questions. Kalau berbeda, patch yang dipakai.
+// 01.09 UTC), patch #updates 25 sampai 27 Des 2026, #sub-announcements 28 Des 2026 yang lebih baru, dan jawaban pemain di #questions. Kalau berbeda, patch yang dipakai.
 // The Train ditulis Rare di Trello, tapi Epic di layar affinity dalam game. Tak ada yang diuji di dalam game.
 import { g, t } from "./supes-gambar.mjs";
 
 export const power = {
   judul: t("Panduan semua power", "Guide to every power"),
   ket: t(
-    "Tombol, cooldown, overboost, dan bonus mastery sembilan power. Dari Trello resmi, 25 Desember 2026, ditambah patch sampai 27 Desember.",
-    "Buttons, cooldowns, overboosts and mastery bonuses of all nine powers. From the official Trello, 25 December 2026, plus the patches up to 27 December.",
+    "Tombol, cooldown, overboost, dan bonus mastery sembilan power. Dari Trello resmi, 25 Desember 2026, ditambah patch sampai 28 Desember.",
+    "Buttons, cooldowns, overboosts and mastery bonuses of all nine powers. From the official Trello, 25 December 2026, plus the patches up to 28 December.",
   ),
   baris: [
     {
