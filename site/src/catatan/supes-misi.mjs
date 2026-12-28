@@ -1,5 +1,5 @@
 // Halaman "Misi & Heist" di panduan SUPES. Bahan: kartu Missions, Events, Servers and PvP di Trello resminya (file ekspor dari pemilik situs, diubah
-// 24 dan 25 Des 2026), patch #updates sampai 27 Des 2026, dan kartu misi di screenshot pemain dari #questions (25 sampai 27 Des). Angka cash dan XP
+// 24 dan 25 Des 2026), patch #updates sampai 27 Des 2026, #sub-announcements 28 Des, dan kartu misi di screenshot pemain dari #questions (25 sampai 27 Des). Angka cash dan XP
 // = bayaran dasar di Trello. XP Raid Sub-Level 4 dari layar: 9,000 di kartu 2x dan 12,150 di kartu 2.7x = 4,500, sedangkan Trello menulis 2,250.
 // Hadiah Vigil Express dari layar (cash dan XP-nya tepat 1.1x kartu Trello). Harga token dalam Robux tidak ditulis. Tak ada yang diuji di game.
 import { g, t } from "./supes-gambar.mjs";
@@ -7,8 +7,8 @@ import { g, t } from "./supes-gambar.mjs";
 export const misi = {
   judul: t("Semua misi dan heist SUPES", "Every SUPES mission and heist"),
   ket: t(
-    "Bayaran, drop, dan yang perlu dibawa. Angkanya bayaran dasar dari Trello resmi, 24 Desember 2026, ditambah patch dan layar game sampai 27 Desember.",
-    "Pay, drops and what to bring. The numbers are the base pay from the official Trello, 24 December 2026, plus patches and game screens up to 27 December.",
+    "Bayaran, drop, dan yang perlu dibawa. Angkanya bayaran dasar dari Trello resmi, 24 Desember 2026, ditambah patch dan layar game sampai 28 Desember.",
+    "Pay, drops and what to bring. The numbers are the base pay from the official Trello, 24 December 2026, plus patches and game screens up to 28 December.",
   ),
   baris: [
     {
@@ -88,8 +88,8 @@ export const misi = {
       id: "$11,000 dan 3,250 XP. Rampok kereta lapis baja yang dijaga helikopter, atau buat keretanya keluar rel.",
       en: "$11,000 and 3,250 XP. Rob an armoured train guarded by helicopters, or derail it.",
       butir: {
-        id: ["Bisa diambil lagi tiap 30 menit sejak 27 Desember.", "Hadiah di layar seorang pemain: 3 Gems, 1 sampai 2 Pure V sample, 2 sampai 3 titanium alloy, 1 sampai 2 neural chip, dan peluang 1 banding 4 untuk epic blueprint.", "Heist ini juga bisa memberi V-1 Catalyst. Peluangnya sekitar 3% dan naik dengan prestige."],
-        en: ["You can take it again every 30 minutes since 27 December.", "Rewards on one player's screen: 3 Gems, 1 to 2 Pure V samples, 2 to 3 titanium alloy, 1 to 2 neural chips and a 1 in 4 chance of an epic blueprint.", "It can also give a V-1 Catalyst. The chance is about 3% and rises with prestige."],
+        id: ["Bisa diambil lagi tiap 30 menit sejak 27 Desember.", "Spider level maksimal bisa menghentikan keretanya kalau tim butuh waktu lebih.", "Hadiah di layar seorang pemain: 3 Gems, 1 sampai 2 Pure V sample, 2 sampai 3 titanium alloy, 1 sampai 2 neural chip, dan peluang 1 banding 4 untuk epic blueprint.", "Heist ini juga bisa memberi V-1 Catalyst. Peluangnya sekitar 3% dan naik dengan prestige."],
+        en: ["You can take it again every 30 minutes since 27 December.", "A max level Spider can stop the train if the team needs more time.", "Rewards on one player's screen: 3 Gems, 1 to 2 Pure V samples, 2 to 3 titanium alloy, 1 to 2 neural chips and a 1 in 4 chance of an epic blueprint.", "It can also give a V-1 Catalyst. The chance is about 3% and rises with prestige."],
       },
     },
     {

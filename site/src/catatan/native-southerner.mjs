@@ -3,6 +3,7 @@
 // ns.hagame.gg (punya halaman Indonesia & Inggris: istilahnya dipakai apa adanya).
 // 22 Des 2026: update 21 dan 22 Des dari Discord resminya, angka Rebirth dari halaman /wiki/rebirth/ (dibaca hari itu).
 // 25 Des 2026 (jam Thailand): update Natal; jeda Rebirth 7 sampai 10 dan syarat hari mainnya mengikuti pengumuman 00.49, bukan wiki yang masih 22 Des.
+// 28 Des 2026: event Pecah Garam, Mesin Emas, Jaring Pelangi, dan hotfix-nya dari #update-pembaruan; cara mainnya (balut garam, panggang) dari bagian Thailand di pengumuman kode KAPONG.
 // Jam Thailand = WIB (UTC+7). Gambar & peta milik developer tak diunggah.
 
 export default {
@@ -18,31 +19,24 @@ export default {
       en: "Which seeds pay off fastest, what each raft level gives you, and how to chase the legendary fish.",
     },
   },
-  diperbarui: "2026-12-27T16:59:00Z",
+  diperbarui: "2026-12-28T16:39:00Z",
+  revisi: [
+    { waktu: "2026-12-28T16:39:00Z", di: ["panduan"], id: "Ditambah: cara main event Pecah Garam, Mesin Emas, Jaring Pelangi, dan timbangan ikan dari update 28 Desember.", en: "Added: how the Salt Smash event, the Gold Machine, the Rainbow Net and the fish scale from the 28 December update work." },
+  ],
   ringkas: {
     id: "Native Southerner (คนใต้เนทีฟ) adalah game Roblox buatan Thailand tentang hidup di desa laut: memancing, berkebun durian, berjualan, dan menaikkan level rakit. Setelah beta 22–27 November, gamenya resmi dibuka 29 November 2026. Developernya rajin memberi kode saat jumlah kunjungan atau pemain mencapai target baru, dan pengumuman terbarunya juga ditulis dalam bahasa Indonesia.",
     en: "Native Southerner (คนใต้เนทีฟ) is a Thai-made Roblox game about life in a sea village: fishing, growing durians, trading, and upgrading your raft. After a beta on 22–27 November, it officially opened on 29 November 2026. The developer often gives out codes when visits or player counts hit a new milestone, and recent announcements also come in English.",
   },
   mendatang: [
     {
-      sampai: "2026-12-26T16:59:00Z",
-      id: ["Golden Durian putaran baru sampai 26 Desember", "Petik durian sendiri, belah di Aula Jati, dan coba dapatkan Sky Gold. Kamu harus sudah main total 30 menit dulu."],
-      en: ["A new Golden Durian round until 26 December", "Pick your own durians, cut them at the Teak Hall, and aim for Sky Gold. You need 30 minutes of total play time first."],
-    },
-    {
-      sampai: "2026-12-25T17:00:00Z",
-      id: ["Hoki x3 sepanjang 25 Desember", "Dengan pass hoki jadi x5. Kotak segel es dan Kotak merah Santa, yang gratis 1 per pemain, baru bisa dibuka mulai 06:00 WIB. Rencananya tengah malam, tapi developer menemukan bug."],
-      en: ["x3 luck all day on 25 December", "It is x5 with the luck pass. The Ice-seal box and Santa's red box, free once per player, only open from 06:00 Thai time. They were planned for midnight, but the developer found a bug."],
-    },
-    {
-      sampai: "2026-12-26T13:00:00Z",
-      id: ["Buka Kotak Santa lama sebelum 26 Desember, 20:00 WIB", "Ini Kotak Santa yang berhenti dibagikan sejak 19 Desember, bukan Kotak merah Santa yang baru. Kalau masih punya, buka di area pohon Natal sebelum waktunya habis."],
-      en: ["Open your old Santa Boxes before 26 December, 20:00 Thai time", "These are the Santa Boxes that stopped being given out on 19 December, not the new Santa's red box. Open any you still have at the Christmas tree plaza before the time runs out."],
-    },
-    {
       sampai: "2026-12-31T13:00:00Z",
       id: ["Southern Christmas sampai 31 Desember, 20:00 WIB", "Selesaikan 3 misi harian, lalu tukar kepingan saljunya dengan 2 Kotak Natal gratis di tab Tukar. Saat pertama kali masuk mulai 25 Desember, kamu juga dapat 500 kepingan salju, cukup untuk 5 kotak. Kotak lama bisa ditukar dengan kotak baru pada 25 Desember, dan tetap bisa dibuka setelah event-nya selesai."],
       en: ["Southern Christmas runs until 31 December, 20:00 Thai time", "Finish 3 daily quests, then trade the snowflakes for 2 free Christmas Boxes in the Exchange tab. The first time you join from 25 December, you also get 500 snowflakes, enough for 5 boxes. Old boxes can be swapped for new ones on 25 December, and you can still open them after the event ends."],
+    },
+    {
+      sampai: "2027-01-04T17:00:00Z",
+      id: ["Event Pecah Garam sampai akhir 4 Januari", "Pancing ikan di laut, pecahkan garamnya, dan semoga dapat ikan emas. Tempatnya terlihat di peta."],
+      en: ["Salt Smash runs until the end of 4 January, Thai time", "Catch fish at sea, smash the salt, and hope for a golden one. The map shows where to go."],
     },
   ],
   ejaan: [],
@@ -62,6 +56,19 @@ export default {
         { nama: { id: "Kartu Darat & Laut", en: "Land & Sea cards" }, id: "Kartu Darat ×2 menggandakan harga jual durian, buah, getah karet, dan sayur. Kartu Laut ×2 untuk semua ikan dan kepiting.", en: "The Land ×2 card doubles what you earn from durians, fruit, rubber, and vegetables. The Sea ×2 card does the same for all fish and crabs." },
         { nama: { id: "Misi isi bensin", en: "Fuel quest" }, id: "Isi minimal 1 liter di pom bensin. Kalau tangki hampir penuh, jalan dulu sebentar. Botol bensin belum terhitung.", en: "Put in at least 1 liter at a pump. If your tank is almost full, drive around first. Fuel bottles don't count yet." },
         { nama: { id: "Perahu cumi", en: "Squid boat" }, id: "Perahu Lv4 untuk menangkap cumi pada malam hari. Petinya muat 65 ekor, dan bisa mengikat 12 ikan besar. Syaratnya Lahir Kembali 1 kali dan rakit Lv5.", en: "A Lv4 boat for catching squid at night. Its crate holds 65, and it can tie up 12 big fish. You need 1 rebirth and a Lv5 raft." },
+      ],
+    },
+    {
+      judul: { id: "Pecah Garam, Mesin Emas, dan Jaring Pelangi", en: "Salt Smash, the Gold Machine and the Rainbow Net" },
+      ket: { id: "Dari update dan hotfix 28 Desember 2026. Event Pecah Garam berjalan sampai akhir 4 Januari.", en: "From the update and hotfix of 28 December 2026. The Salt Smash event runs until the end of 4 January, Thai time." },
+      baris: [
+        { nama: { id: "Cara main Pecah Garam", en: "How Salt Smash works" }, id: "Pancing ikan kapong di laut, balut dengan garam, panggang, lalu pecahkan garamnya. Kalau beruntung, isinya kapong emas.", en: "Catch kapong at sea, coat the fish in salt, bake it, then smash the salt. With luck there is a golden one inside." },
+        { nama: { id: "Ke mana perginya", en: "Where to go" }, id: "Buka peta. Di sana terlihat tempat memancing serta tempat membakar dan memecahkan garam.", en: "Open the map. It shows where to fish and where to bake and smash." },
+        { nama: { id: "Pancing auto di event", en: "Auto fishing at the event" }, id: "Ikut mendapat ikan event. Di beberapa negara kamu harus memancing sendiri.", en: "It brings up event fish too. In some countries you have to catch them yourself." },
+        { nama: { id: "Mesin Emas", en: "The Gold Machine" }, id: "Ada di arkade dekat dermaga. Main sebentar, lalu putar gratis sekali sehari. Putaran berikutnya memakai uang di dalam game, dan harganya terlihat lebih dulu. Hadiahnya papan nama rakit, gelar, skin, atau kotak hiasan.", en: "It is in the arcade by the pier. Play for a while, then spin free once a day. More spins cost in-game money, and the price shows first. It gives a raft sign, a title, skins or a decor box." },
+        { nama: { id: "Jaring Pelangi", en: "The Rainbow Net" }, id: "Ada di sebelah Mesin Emas. Beri ikan, kepiting, atau buah pelangi untuk mendapat koin undian, dan percobaan pertamanya gratis. Hadiahnya Kereta Poni, joran pelangi, skin, dan hiasan rakit. Beberapa negara tidak bisa ikut undiannya.", en: "It is next to the Gold Machine. Feed it a rainbow fish, crab or fruit to get coins for a draw, and the first try is free. Prizes are the Pony cart, rainbow rods, skins and raft decor. Some countries cannot draw." },
+        { nama: { id: "Yang diterima Jaring Pelangi", en: "What the Rainbow Net takes" }, id: "Sejak hotfix, ikan pelangi dari pancing auto dan durian pelangi dari pohon di samping kantor polisi juga bisa. Kalau barangnya di kendaraan, parkir di depan mesin dan masukkan semuanya sekaligus.", en: "Since the hotfix, rainbow fish from auto fishing and rainbow durians from the trees by the police station count too. If the items are on your vehicle, park in front and put them all in at once." },
+        { nama: { id: "Timbangan ikan", en: "Fish scale" }, id: "Parkir di timbangan, atau hentikan perahu di dermaga, lalu jual seluruh muatan sekaligus.", en: "Park on the scale, or stop your boat at the pier, and sell the whole load at once." },
       ],
     },
     {
@@ -146,6 +153,19 @@ export default {
     en: ["Summarised from the news and update channels on the", "official Native Southerner Discord"],
   },
   update: [
+    { waktu: "2026-12-28T15:43:35Z", kode: [], url: "https://discord.com/channels/1570993525959565333/1574132486311645345/1587133928173477972", rincian: {
+        id: ["Jaring Pelangi: ikan pelangi yang tadinya dibilang tidak ada sekarang bisa dimasukkan, begitu juga ikan pelangi dari pancing auto dan durian pelangi dari pohon di samping kantor polisi", "Barang pelangi di kendaraan: parkir di depan mesin, lalu masukkan semuanya", "Punya bintang: mesinnya tetap bisa dipakai, tapi kalau sedang dikejar polisi, kabur dulu", "Pecah Garam: memancing saat ember penuh lalu menang tapi tidak dapat ikan sudah diperbaiki", "Pancing auto: memang dapat ikan event, dan tulisan yang salah di game sudah diperbaiki. Di beberapa negara harus memancing sendiri", "Peta: menunjukkan tempat memancing serta tempat membakar dan memecahkan garam", "Mesin Emas: harga terlihat sebelum putar, dan selalu bertanya sebelum uang dipotong"],
+        en: ["Rainbow Net: it now takes rainbow fish it used to say you did not have, as well as rainbow fish from auto fishing and rainbow durians from the trees by the police station", "Rainbow items on a vehicle: park in front of the machine and put them all in", "Stars on you: you can still use the machine, but if the police are chasing you, get away first", "Salt Smash: fishing with a full bucket, winning the fight and getting no fish is fixed", "Auto fishing: it does bring up event fish, and the wrong text in the game was corrected. In some countries you have to catch them yourself", "Map: it shows where to fish and where to bake and smash", "Gold Machine: it shows the price before you spin and always asks before taking your money"] },
+      id: ["Hotfix 28 Desember: Jaring Pelangi dan Pecah Garam", "Cuma perbaikan bug event yang dilaporkan pemain. Belum ada konten baru."],
+      en: ["28 December hotfix: Rainbow Net and Salt Smash", "It only fixes event bugs that players reported. There is nothing new yet."] },
+    { waktu: "2026-12-28T07:14:49Z", kode: ["KAPONG"], url: "https://discord.com/channels/1570993525959565333/1576843229330935899/1587005889230020689",
+      id: ["Kode KAPONG untuk event Pecah Garam", "Untuk 200.000 pemain pertama, dan berlaku 14 hari kalau kuotanya belum habis. Isinya antara lain 18 tiket mancing otomatis 1 jam dan sewa perahu Hua Thong Lv.2 selama 1 hari."],
+      en: ["The KAPONG code for the Salt Smash event", "For the first 200,000 players, and valid for 14 days unless it runs out first. It includes 18 auto-fishing tickets of 1 hour each and a 1-day Lv.2 Hua Thong boat rental."] },
+    { waktu: "2026-12-28T07:02:51Z", besar: true, kode: [], url: "https://discord.com/channels/1570993525959565333/1574132486311645345/1587002877174349945", rincian: {
+        id: ["Mesin Emas: di arkade dekat dermaga. Main sebentar, lalu putar gratis sekali sehari. Setiap putaran memberi sesuatu", "Jaring Pelangi: di sebelahnya. Beri ikan, kepiting, atau buah pelangi untuk mendapat koin undian. Beberapa negara tidak bisa ikut", "Peluang: di kedua mesin terlihat sebelum menekan", "Timbangan ikan: parkir di timbangan atau di dermaga, lalu jual semua sekaligus", "Kotak: bisa membuka banyak sekaligus, dengan semua hasil di satu halaman", "Toko baju: banyak baju baru", "Lebih baik: 5 gaya lemparan baru, pancing auto lanjut sendiri setelah terputus, rakit bisa dihias sampai ke tepinya, dan air jernih di tepi pantai", "Perbaikan: ikan di tangan tidak hilang saat server ditutup, dan pesan tidak menutupi peta"],
+        en: ["Gold Machine: in the arcade by the pier. Play for a while, then spin free once a day. Every spin gives something", "Rainbow Net: right next to it. Feed it a rainbow fish, crab or fruit to get coins for a draw. Some countries cannot take part", "Odds: both machines show every chance before you press", "Fish scale: park on the scale or stop your boat at the pier, then sell the whole load at once", "Boxes: open many at once and see everything you got on one page", "Clothes shop: lots of new outfits", "Better: 5 new casting moves, auto fishing that carries on after a disconnect, raft decor up to the edge, and clear water by the beach", "Fixed: a server closing no longer takes the fish in your hands, and messages no longer cover the map"] },
+      id: ["Update 28 Desember: event Pecah Garam", "Event Pecah Garam berjalan sampai akhir 4 Januari, dan ada dua mesin hadiah baru di dekat dermaga."],
+      en: ["28 December update: the Salt Smash event", "Salt Smash runs until the end of 4 January, Thai time, and there are two new prize machines near the pier."] },
     { waktu: "2026-12-27T14:57:40Z", kode: ["THX60M"], url: "https://discord.com/channels/1570993525959565333/1576843229330935899/1586759983251324929",
       id: ["Kode THX60M untuk 60 juta kunjungan", "Untuk 200.000 pemain pertama, dan berlaku 14 hari kalau kuotanya belum habis. Kali ini tiket mancing otomatis 1 jamnya jadi 12, dari 10 di kode THX50M."],
       en: ["The THX60M code for 60 million visits", "For the first 200,000 players, and valid for 14 days unless it runs out first. This time it gives 12 auto-fishing tickets of 1 hour each, up from 10 in the THX50M code."] },

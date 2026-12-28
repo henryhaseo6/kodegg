@@ -31,7 +31,7 @@ export default {
       "Golden Chest and Goblin Gold Mine times, Goblin Shop, Gold Eggs, Daily Quests, mutations, stages and the Christmas archive.",
     ),
   },
-  diperbarui: "2026-12-27T15:23:00Z",
+  diperbarui: "2026-12-28T16:39:00Z",
   ringkas: t(
     "Snipe For Animals adalah simulator di Roblox dari Marde Studios. Kamu menembak hewan dari sejauh mungkin, menaruhnya di pen untuk menghasilkan uang, lalu membeli senjata yang lebih bagus. Gamenya dibuat 14 November 2026 dan sudah dikunjungi 335 juta kali. Kodenya memberi boost singkat atau Lucky Snipe, dan kebanyakan cepat mati.",
     "Snipe For Animals is a Roblox simulator by Marde Studios. You snipe animals from as far away as you can, keep them in your pen to earn money, then buy better guns. The game was created on 14 November 2026 and has passed 335 million visits. Its codes give a short boost or a Lucky Snipe, and most of them expire quickly.",
@@ -39,8 +39,8 @@ export default {
   mendatang: [
     {
       sampai: "2027-01-02T13:00:00Z",
-      id: ["Golden Chest pergi pada 2 Januari", "Developer tidak menulis jamnya, jadi ambil Gold Eggs sebelum tanggal itu. Event berikutnya di halaman Roblox-nya, Old Year Event + AA!, dijadwalkan mulai 2 Januari pukul 20.00 WIB."],
-      en: ["The Golden Chest leaves on 2 January", "The developer did not give a time, so get your Gold Eggs before that date. The next event on its Roblox page, Old Year Event + AA!, is scheduled to start on 2 January at 13:00 UTC."],
+      id: ["Golden Chest pergi pada 2 Januari", "Developer tidak menulis jamnya, jadi ambil Gold Eggs sebelum tanggal itu. Event berikutnya di halaman Roblox-nya, Old Year + New Zone!, dijadwalkan mulai 2 Januari pukul 20.00 WIB."],
+      en: ["The Golden Chest leaves on 2 January", "The developer did not give a time, so get your Gold Eggs before that date. The next event on its Roblox page, Old Year + New Zone!, is scheduled to start on 2 January at 13:00 UTC."],
     },
   ],
   ejaan: [

@@ -2,7 +2,7 @@
 // Discord studionya (29 Nov sampai 20 Des 2026, diekspor pemilik situs 21 Des 2026; kodenya di
 // worker/src/pengumuman-manual.mjs); panduan tim studio di forum Discord-nya beserta dua rekaman layar (ditempel pemilik
 // situs hari yang sama); serta deskripsi, event, dan badge resminya di Roblox (API publik, 21 Des 2026). Update 2.7 dari
-// #announcements (22 Des), Update 2.9 dari event resminya di Roblox (dibaca 27 Des 2026).
+// #announcements (22 Des), Update 2.9 dari event resminya di Roblox (dibaca 27 Des 2026), Update 2.9.1 dari #announcements (28 Des).
 //
 // Panduan forum menulis 5 mobil untuk tiap merge. Rekaman layarnya memperlihatkan pilihan 3 dan 4 mobil dengan peluang 60%
 // dan 80%, jadi ketiganya ditulis. Perkiraan mobil yang hilang juga dari layar itu (17 merge x 4 x 20% = 14; 31 x 3 x 40% = 37). Undangan Discord-nya tidak tetap, jadi sumbernya menaut halaman gamenya di Roblox.
@@ -19,15 +19,18 @@ export default {
   halaman: {
     topik: t("Merge, Truck Luck & Drag Race", "Merging, Truck Luck & Drag Racing"),
     update: t(
-      "Semua update Roll for Cars sejak Merge Update: Update 1 sampai 2.9, tiga Admin Abuse pertama, dan jadwal Update 3, beserta kodenya.",
-      "Every Roll for Cars update since the Merge Update: Update 1 to 2.9, the first three Admin Abuse events, and the date of Update 3, with codes.",
+      "Semua update Roll for Cars sejak Merge Update: Update 1 sampai 2.9.1, tiga Admin Abuse pertama, dan jadwal Update 3, beserta kodenya.",
+      "Every Roll for Cars update since the Merge Update: Update 1 to 2.9.1, the first three Admin Abuse events, and the date of Update 3, with codes.",
     ),
     panduan: t(
       "Peluang merge, cara mengatur Truck Luck, aturan Drag Race, Cash gratis tiap 10 menit, dan semua keluarga mobil.",
       "Merge odds, how to set your Truck Luck, Drag Race rules, free Cash every 10 minutes, and every car family.",
     ),
   },
-  diperbarui: "2026-12-27T16:59:00Z",
+  diperbarui: "2026-12-28T16:39:00Z",
+  revisi: [
+    { waktu: "2026-12-28T16:39:00Z", di: ["panduan"], id: "Ditambah: enam Limited Car, Daily Rewards 20 hari, dan pemberian booster ke teman dari Update 2.9.1.", en: "Added: the six Limited Cars, the 20-day Daily Rewards and gifting boosters to friends from Update 2.9.1." },
+  ],
   ringkas: t(
     "Roll for Cars adalah simulator di Roblox dari Triple Fox Games. Kamu roll untuk mendapat container, membuka mobil dari dalamnya, lalu menaruhnya di track supaya menghasilkan Cash. Gamenya dibuat 9 Oktober 2026 dan sudah dikunjungi 22 juta kali. Banyak kodenya keluar saat Admin Abuse dan hanya berlaku 24 jam.",
     "Roll for Cars is a Roblox simulator by Triple Fox Games. You roll for containers, unbox the cars inside, then put them on your track to earn Cash. The game was created on 9 October 2026 and has passed 22 million visits. Many of its codes come out during Admin Abuse and last only 24 hours.",
@@ -62,6 +65,17 @@ export default {
         { nama: "Void", id: "Pendapatan 30x. Dibuat dari mobil Diamond.", en: "Earns 30x. Made from Diamond cars." },
         { nama: "Celestial", id: "Pendapatan 100x. Hadir sejak Update 2.9, 27 Desember. Developer belum menulis cara mendapatkannya.", en: "Earns 100x. Added in Update 2.9 on 27 December. The developer has not said how to get it yet." },
         { nama: "Auto-Merge", id: "Terbuka di Rebirth 1. Pilih targetnya, dan tentukan apakah mobil di track ikut dipakai.", en: "Unlocks at Rebirth 1. Pick your targets and choose whether cars on your track are used." },
+      ],
+    },
+    {
+      judul: t("Limited Cars dan Daily Rewards", "Limited Cars and Daily Rewards"),
+      ket: t("Dari Update 2.9.1, 28 Desember 2026. Stok Limited Cars terbatas.", "From Update 2.9.1, 28 December 2026. Limited Cars have limited stock."),
+      baris: [
+        { nama: "Formula Star & Formula Fuse", id: "Pendapatan 10x. Masing-masing 250.", en: "Earn 10x. 250 of each." },
+        { nama: "Nissin GTR & BWM CSL M3", id: "Pendapatan 7x. Masing-masing 500.", en: "Earn 7x. 500 of each." },
+        { nama: "Saudi Hyper Cop & Roma Ultra Cop", id: "Pendapatan 3x. Masing-masing 1.000.", en: "Earn 3x. 1,000 of each." },
+        { nama: "Limited Boutique", id: "Tiap kunjungan menampilkan Limited Cars baru yang belum kamu punya.", en: "Every visit shows new Limited Cars that you do not own yet." },
+        { nama: "Daily Rewards", id: "Berjalan 20 hari, dengan mobil di hari ke-3, 7, 10, 15, dan 20. Melewatkan satu hari tidak mengulang progress-mu.", en: "Lasts 20 days, with cars on days 3, 7, 10, 15 and 20. Missing a day does not reset your progress." },
       ],
     },
     {
@@ -109,21 +123,23 @@ export default {
     },
     {
       judul: t("Track, parkir, dan garasi", "Track, parking and garage"),
-      ket: t("Dari catatan Update 1 sampai 2.9.", "From the notes of Update 1 to 2.9."),
+      ket: t("Dari catatan Update 1 sampai 2.9.1.", "From the notes of Update 1 to 2.9.1."),
       baris: [
         { nama: "Track", id: "Dulu sampai 20 lantai, lalu Update 2.9 menambah 10 lantai pada 27 Desember. Batas mobilnya naik lewat upgrade, dan sebagian upgrade meminta rebirth, misalnya 120 ke 140 mobil di Rebirth 5.", en: "It went up to 20 floors, then Update 2.9 added 10 more on 27 December. Upgrades raise the car limit, and some need rebirths, such as 120 to 140 cars at Rebirth 5." },
         { nama: "Parking", id: "9 lantai gratis dengan 572 tempat.", en: "9 free floors with 572 spaces." },
-        { nama: "Container Storage", id: "Simpan container sekarang, buka kapan saja.", en: "Save containers now and open them whenever you like." },
+        { nama: "Container Storage", id: "Simpan container sekarang, buka kapan saja. Sejak Update 2.9.1, container tier tinggi butuh waktu lebih lama untuk dibuka.", en: "Save containers now and open them whenever you like. Since Update 2.9.1, high-tier containers take longer to open." },
+        { nama: t("Warna parkir", "Parking colors"), id: "Ada 10 warna baru, dibeli dengan Cash.", en: "There are 10 new colors, bought with Cash." },
         { nama: t("Awas dicuri", "Watch for thieves"), id: "Sejak Update 2.5, mobil di Parking dan Showroom Podium juga bisa dicuri.", en: "Since Update 2.5, cars in Parking and on Showroom Podiums can be stolen too." },
       ],
     },
     {
       judul: t("Memberi mobil ke teman", "Giving a car to a friend"),
-      ket: t("Dari panduan studio, 8 Desember 2026.", "From the studio's guide, 8 December 2026."),
+      ket: t("Dari panduan studio, 8 Desember 2026, dan Update 2.9.1.", "From the studio's guide, 8 December 2026, and Update 2.9.1."),
       baris: [
         { nama: t("Langkah 1", "Step 1"), id: "Pegang mobil yang mau kamu berikan.", en: "Hold the car you want to give away." },
         { nama: t("Langkah 2", "Step 2"), id: "Dekati temanmu, dan dua pilihan akan muncul.", en: "Walk up to your friend and two options appear." },
         { nama: t("Langkah 3", "Step 3"), id: "Pilih Gift car. Jangan salah ketuk Drag race, karena di sana mobilmu bisa hilang.", en: "Choose Gift car. Do not tap Drag race by mistake, because you can lose your car there." },
+        { nama: t("Selain mobil", "Besides cars"), id: "Sejak Update 2.9.1 kamu juga bisa memberi booster Cash, Luck, dan Garage Speed, serta Christmas Container.", en: "Since Update 2.9.1 you can also gift Cash, Luck and Garage Speed boosters, as well as Christmas Containers." },
       ],
     },
     {
