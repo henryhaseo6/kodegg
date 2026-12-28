@@ -3318,6 +3318,31 @@
     }
    ]
   },
+  "roblox:diesel-n-steel": {
+   "nama": "Diesel n' Steel",
+   "slug": "diesel-n-steel",
+   "pemain": 555,
+   "jenis": "baru",
+   "sejak": "2026-12-27T23:07:00.099Z",
+   "kode": [
+    {
+     "code": "XMAS26!",
+     "reward": null,
+     "baru": true,
+     "s": "f04edaa75f",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "code": "XMAS26!",
+     "reward": "",
+     "denSejak": "2026-12-27T15:08:17.750Z",
+     "firstSeenAt": "2026-12-27T23:01:53.220Z",
+     "date": "2026-12-27T15:08:17.750Z"
+    }
+   ]
+  },
   "roblox:trench-decay": {
    "nama": "Trench Decay",
    "slug": "trench-decay",
@@ -3517,33 +3542,105 @@
     }
    ]
   },
-  "roblox:diesel-n-steel": {
-   "nama": "Diesel n' Steel",
-   "slug": "diesel-n-steel",
-   "pemain": 555,
+  "roblox:sorcerer-tower-defense": {
+   "nama": "Sorcerer Tower Defense",
+   "slug": "sorcerer-tower-defense",
+   "pemain": 2550,
    "jenis": "baru",
-   "sejak": "2026-12-27T23:07:00.099Z",
+   "sejak": "2026-12-28T00:14:23.401Z",
    "kode": [
     {
-     "code": "XMAS26!",
-     "reward": null,
+     "code": "EvilSanta",
+     "reward": "2,000 Snowflakes",
      "baru": true,
-     "s": "f04edaa75f",
+     "s": "c9a3bbfd3f",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "2,000 Snowflakes",
+      "resmi": []
+     }
+    },
+    {
+     "code": "Christmas26",
+     "reward": "5,000 Gems",
+     "baru": true,
+     "s": "1a4f498a46",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "5,000 Gems",
+      "resmi": []
+     }
+    },
+    {
+     "code": "The2ndAnniversary",
+     "reward": "1,000 Anniversary Coins",
+     "s": "c3f78310ca",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg",
+       "Roblox Den"
+      ],
+      "hadiahSumber": "1,000 Anniversary Coins",
+      "resmi": []
+     }
+    },
+    {
+     "code": "SpinTheWheel",
+     "reward": "20 Anniversary Crystals",
+     "s": "3e6849c987",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg",
+       "Roblox Den"
+      ],
+      "hadiahSumber": "20 Anniversary Crystals",
+      "resmi": []
+     }
+    },
+    {
+     "code": "PinataTowerDefence",
+     "reward": "2,000 Gems",
+     "s": "b64b5e7944",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg",
+       "Roblox Den"
+      ],
+      "hadiahSumber": "2,000 Gems",
+      "resmi": []
+     }
+    },
+    {
+     "code": "200MVisits",
+     "reward": "5,000 Coins",
+     "s": "761dc6f867",
      "bukti": {
       "sumber": [
        "Roblox Den"
       ],
+      "hadiahSumber": "5,000 Coins",
       "resmi": []
      }
     }
    ],
    "titip": [
     {
-     "code": "XMAS26!",
-     "reward": "",
-     "denSejak": "2026-12-27T15:08:17.750Z",
-     "firstSeenAt": "2026-12-27T23:01:53.220Z",
-     "date": "2026-12-27T15:08:17.750Z"
+     "code": "EvilSanta",
+     "reward": "2,000 Snowflakes",
+     "date": "2026-12-27T18:53:42.072Z",
+     "denSejak": "2026-12-23T18:23:39.244Z",
+     "firstSeenAt": "2026-12-24T07:01:58.847Z"
+    },
+    {
+     "code": "Christmas26",
+     "reward": "5,000 Gems",
+     "date": "2026-12-27T18:53:41.276Z",
+     "denSejak": "2026-12-23T18:23:39.244Z",
+     "firstSeenAt": "2026-12-24T07:01:58.847Z"
     }
    ]
   }

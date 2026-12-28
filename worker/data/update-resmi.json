@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T00:11:55.189Z",
+ "updatedAt": "2026-12-28T00:14:16.709Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -1054,6 +1054,22 @@
     "isi": {
      "id": "Masuk Lobby untuk hadiah harian sampai 2 Januari. Klaim 7 dari 10 untuk Title Year's End 2026; paling lambat mulai 27 Desember. 2X Coins dan 2X Drops di run sampai 28 Desember.",
      "en": "Join the Lobby for daily gifts until 2 January. Claim 7 of 10 for the Year's End 2026 Title; 27 December is the last day to start. 2X Coins and 2X Drops in runs until 28 December."
+    }
+   }
+  ],
+  "animon": [
+   {
+    "id": "1586896648599284697",
+    "waktu": "2026-12-28T00:00:44.140Z",
+    "url": "https://www.roblox.com/events/8786419615059280540",
+    "jenis": "update",
+    "judul": {
+     "id": "Trade Resort Rework dan DBZ Story di Anímon",
+     "en": "Trade Resort Rework and DBZ Story in Anímon"
+    },
+    "isi": {
+     "id": "Trade Update membawa Trade Resort Rework, yang menghadirkan trade resort baru ke Anímon, bersama DBZ Story.",
+     "en": "The Trade Update comes with a Trade Resort Rework, bringing a new trade resort to Anímon, along with DBZ Story."
     }
    }
   ],
@@ -3255,12 +3271,12 @@
     "url": "https://www.roblox.com/events/2648129222377341712",
     "jenis": "update",
     "judul": {
-     "id": "Level pembersihan baru: fish tank dan hairbrush",
-     "en": "New cleaning levels: fish tank and hairbrush"
+     "id": "Level baru: membersihkan fish tank dan hairbrush",
+     "en": "New levels: clean a fish tank and a hairbrush"
     },
     "isi": {
-     "id": "Update berikutnya membawa 2+ level pembersihan baru, termasuk membersihkan fish tank yang sangat kotor dan memulihkan hairbrush yang penuh rambut.",
-     "en": "The next update brings 2+ new cleaning levels, including cleaning a filthy fish tank and restoring a gross, hair-filled hairbrush."
+     "id": "Level pembersihan baru mengajak pemain membersihkan fish tank yang sangat kotor dan memulihkan hairbrush yang penuh rambut, lengkap dengan ASMR.",
+     "en": "New cleaning levels have players clean a filthy fish tank and restore a gross, hair-filled hairbrush, complete with ASMR."
     }
    }
   ],
@@ -13958,7 +13974,7 @@
   "1586760781210238367": "8bfaf68b66af",
   "1586775911217824444": "65491d64a156",
   "1586698408428137704": "ff0661a1c926",
-  "1586775738412279522": "87ec40ffbe15",
+  "1586775738412279522": "4edb940503bd",
   "1586775667507214076": "42a843f381ff",
   "1586774338634260602": "d303d6817fe1",
   "1586778409592606304": "07b4256acdef",
@@ -13995,7 +14011,9 @@
   "1586854760211021879": "75f9a6852795",
   "1586881604906615784": "5d5c5e515049",
   "1586798054580082916": "a645a793676b",
-  "1586897753898881140": "e4351993ded4"
+  "1586897753898881140": "e4351993ded4",
+  "1586896648599284697": "3af2b618e1a5",
+  "1585703812613517658": "f37033de205e"
  },
  "ditahan": []
 }

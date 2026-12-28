@@ -1,5 +1,60 @@
 {
-  "generatedAt": "2026-12-27T23:01:53.220Z",
-  "codes": [],
+  "generatedAt": "2026-12-28T00:02:08.740Z",
+  "codes": [
+    {
+      "game": "hots-rng",
+      "gameName": "Hot's RNG",
+      "source": "RoCodes.gg",
+      "sources": [
+        "RoCodes.gg"
+      ],
+      "sourceUrls": {
+        "RoCodes.gg": "https://rocodes.gg/codes/hots-rng"
+      },
+      "code": "Eclipse",
+      "reward": null,
+      "date": "2026-12-27T18:53:52.930Z",
+      "endsAt": null,
+      "verified": false,
+      "firstSeenAt": "2026-12-28T00:02:08.740Z",
+      "fetchedAt": "2026-12-28T00:02:08.740Z"
+    },
+    {
+      "game": "hots-rng",
+      "gameName": "Hot's RNG",
+      "source": "RoCodes.gg",
+      "sources": [
+        "RoCodes.gg"
+      ],
+      "sourceUrls": {
+        "RoCodes.gg": "https://rocodes.gg/codes/hots-rng"
+      },
+      "code": "hohoho",
+      "reward": null,
+      "date": "2026-12-27T18:53:51.501Z",
+      "endsAt": null,
+      "verified": false,
+      "firstSeenAt": "2026-12-28T00:02:08.740Z",
+      "fetchedAt": "2026-12-28T00:02:08.740Z"
+    },
+    {
+      "game": "mount-rng",
+      "gameName": "Mount RNG",
+      "source": "RoCodes.gg",
+      "sources": [
+        "RoCodes.gg"
+      ],
+      "sourceUrls": {
+        "RoCodes.gg": "https://rocodes.gg/codes/mount-rng"
+      },
+      "code": "LEOPARD26",
+      "reward": null,
+      "date": "2026-12-27T18:52:59.064Z",
+      "endsAt": null,
+      "verified": true,
+      "firstSeenAt": "2026-12-28T00:02:08.740Z",
+      "fetchedAt": "2026-12-28T00:02:08.740Z"
+    }
+  ],
   "bulkGames": []
 }
