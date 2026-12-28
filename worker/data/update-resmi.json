@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T16:07:27.956Z",
+ "updatedAt": "2026-12-28T16:51:45.865Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -6436,6 +6436,37 @@
   ],
   "mlbb": [
    {
+    "id": "1587149347877949440",
+    "waktu": "2026-12-28T16:00:33.712Z",
+    "url": "https://discord.com/channels/342452785658331137/499431303482179584/1587138196771442811",
+    "jenis": "event",
+    "sampai": "2027-02-07",
+    "judul": {
+     "id": "M8 Pass",
+     "en": "M8 Pass"
+    },
+    "isi": {
+     "id": "M8 Pass berlangsung 1 Januari sampai 7 Februari. Di Level 45 kamu mendapat Alpha \"Nazar Sentinel\" gratis, dan membeli pass langsung memberi Freya \"Ardent Blaze\".",
+     "en": "The M8 Pass runs from 1 January to 7 February. At Level 45 you get Alpha \"Nazar Sentinel\" for free, and buying the pass gives you Freya \"Ardent Blaze\" right away."
+    },
+    "rincian": {
+     "id": [
+      "Alpha \"Nazar Sentinel\": skin baru, gratis di Level 45",
+      "Freya \"Blaze of Dawn\": terbuka di Pass Level 75",
+      "Tukar skin: dengan harga lebih tinggi, skin Epic dan Prime M8 Freya bisa ditukar dengan set skin Epic dan Prime dari M4 atau M5 pilihanmu",
+      "Freya Figurine: hadiah eksklusif M8, didapat di Level 150",
+      "Hadiah lain: ada hadiah eksklusif M8 lainnya dengan total nilai lebih dari 20.000 Diamonds"
+     ],
+     "en": [
+      "Alpha \"Nazar Sentinel\": a new skin, free at Level 45",
+      "Freya \"Blaze of Dawn\": unlocked at Pass Level 75",
+      "Skin swap: for a higher price, Freya's M8 Epic and Prime skin rewards can be swapped for the Epic and Prime skin set from your choice of M4 or M5",
+      "Freya Figurine: an M8-exclusive physical reward, earned at Level 150",
+      "Other rewards: more M8-exclusive rewards, with a total value of over 20,000 Diamonds"
+     ]
+    }
+   },
+   {
     "id": "1587044819010592819",
     "waktu": "2026-12-28T08:15:13.092Z",
     "url": "https://discord.com/channels/342452785658331137/499431303482179584/1587021089203167344",
@@ -12049,6 +12080,33 @@
   ],
   "volleyballlegends": [
    {
+    "id": "1587149265363275950",
+    "waktu": "2026-12-28T16:30:56.223Z",
+    "url": "https://discord.com/channels/1328110081136398427/1328110082226913470/1587145840936353866",
+    "jenis": "event",
+    "sampai": "2026-12-29",
+    "judul": {
+     "id": "MIKAGE + MAMORI Return",
+     "en": "MIKAGE + MAMORI Return"
+    },
+    "isi": {
+     "id": "MAMORI dan MIKAGE kembali selama 24 jam, sebelum 29 Desember 2026 pukul 16:30 UTC, dengan hadiah 600 Gems dan 15 Lucky Style Spins.",
+     "en": "MAMORI and MIKAGE are back for 24 hours only, before 29 December 2026 16:30 UTC, with 600 Gems and 15 Lucky Style Spins up for grabs."
+    },
+    "rincian": {
+     "id": [
+      "MAMORI dan MIKAGE: kembali hanya selama 24 jam, ambil sebelum 29 Desember 2026 pukul 16:30 UTC",
+      "FREE: 600 Gems gratis, klaim di dalam game",
+      "QUEST: menang 10 game ranked 1v1 untuk 15 Lucky Style Spins"
+     ],
+     "en": [
+      "MAMORI and MIKAGE: back for 24 hours only, get them before 29 December 2026 16:30 UTC",
+      "FREE: 600 Gems, claim it in game",
+      "QUEST: win 10 ranked 1v1 games for 15 Lucky Style Spins"
+     ]
+    }
+   },
+   {
     "id": "1587122719768445029",
     "waktu": "2026-12-28T14:56:27.994Z",
     "url": "https://discord.com/channels/1328110081136398427/1358889836098093180/1587122066661048446",
@@ -14684,7 +14742,9 @@
   "1587125492736069693": "dfe8b38e6b8b",
   "1587125231502233811": "34c95cdd78ab",
   "1587122819400081410": "66e8b4ee326b",
-  "1587134088056152165": "e1fa668933cf"
+  "1587134088056152165": "e1fa668933cf",
+  "1587149265363275950": "697ff274b667",
+  "1587149347877949440": "ffccb2a9b34c"
  },
  "grupPada": [
   "2026-12-28T08:28:39.491Z",
