@@ -8,6 +8,7 @@
 // Strength Level, dan batas level 10 + 3 x rebirth (di layar: Rebirth 1, batas 13).
 // Holiday Update Part 2 (The North Pole, Astral Operators, SECRET SANTA, The Descent): #announcements, 24 Des 2026 01.11 UTC.
 // The Descent, skin Mythic, dan perubahan PARADOX: #announcements, 26 Des 2026 00.29 UTC. Hotfix-nya: 26 Des 18.30 UTC.
+// Bonus bells 3x: #announcements, 27 Des 2026 23.57 UTC ("for a few days", tanpa tanggal; `sampai`-nya di bawah perkiraan kita, cuma untuk menyembunyikan barisnya).
 // Isi update 2 Desember diambil dari daftar yang dijanjikan developer sehari sebelumnya; pengumuman rilisnya tidak ada di ekspor.
 // Sengaja TIDAK ditulis: harga gamepass, nama guild dan pemain yang dihukum, lowongan moderator, dan syarat kreator. Tak ada yang diuji di dalam game.
 const t = (id, en) => ({ id, en });
@@ -40,12 +41,17 @@ export default {
       "Weapon, operator and Implant tier lists, builds for each mode, Mythic farming, skill tree, Guild Rush and the event.",
     ),
   },
-  diperbarui: "2026-12-26T20:26:00Z",
+  diperbarui: "2026-12-28T05:23:00Z",
   ringkas: t(
     "Operation Z-Day adalah game tembak zombie co-op di Roblox dari jCaffie. Kamu memilih satu dari 30 lebih operator, masing-masing dengan gadget dan kemampuan sendiri, lalu bertahan bersama regu dengan 80 lebih senjata. Gamenya dibuat 31 Oktober 2026 dan sudah dikunjungi 31 juta kali.",
     "Operation Z-Day is a co-op zombie shooter on Roblox by jCaffie. You pick one of 30+ operators, each with their own gadget and ability, then hold out with your squad using 80+ guns. The game was created on 31 October 2026 and has passed 31 million visits.",
   ),
   mendatang: [
+    {
+      sampai: "2026-12-31T00:00:00Z",
+      id: ["Bonus bells 3x selama beberapa hari", "Developer memperpanjang bonus bells dan menaikkannya jadi 3x, tanpa menyebut kapan berakhirnya."],
+      en: ["3x bells for a few days", "The developer extended the bells bonus and raised it to 3x, without saying when it ends."],
+    },
     {
       sampai: "2027-01-03T00:00:00Z",
       id: ["Senjata gratis SECRET SANTA sebelum 3 Januari", "Untuk semua orang yang bermain sebelum tanggal itu."],
