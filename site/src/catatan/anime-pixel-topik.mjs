@@ -23,8 +23,8 @@ const a = (nama, id, en) => ({ nama, id, en });
 const statGear = {
   judul: n("Stat gear terbaik dan passive-nya", "Best gear: stats and passives"),
   ket: n(
-    "Dibaca dari kartu gear di dalam game, 24 sampai 27 Desember 2026. Rentangnya dari roll terendah sampai sempurna di +0. Nama passive, ability, dan efek dibiarkan seperti di game.",
-    "Read from the gear cards in the game, 24 to 27 December 2026. Ranges run from the lowest to a perfect roll at +0. Passive, ability and effect names are kept as in the game.",
+    "Dibaca dari kartu gear di dalam game, 24 sampai 28 Desember 2026. Rentangnya dari roll terendah sampai sempurna di +0. Nama passive, ability, dan efek dibiarkan seperti di game.",
+    "Read from the gear cards in the game, 24 to 28 December 2026. Ranges run from the lowest to a perfect roll at +0. Passive, ability and effect names are kept as in the game.",
   ),
   baris: [
     { nama: n("Cara membaca kartunya", "How to read a card"),
@@ -80,6 +80,13 @@ const statGear = {
       a("FALL OF THE OWL", "450% ATK ke semua musuh dan STUN (2s).", "450% ATK to every enemy and STUN (2s)."),
       "Dari raid Owl Empress: 0,01%, 0,02%, atau 0,03% sesuai tingkat kesulitan.", "From the Owl Empress raid: 0.01%, 0.02% or 0.03% by difficulty.",
       g("card-owl-mask", "Kartu Mask of the Owl Empress di dalam game.", "The Mask of the Owl Empress card in the game.")),
+    { nama: "Ribcage Arm Cannon",
+      butir: {
+        id: ["Stat di +0: ATK 27-44, CRIT DMG 26,7-48%, SPECIAL DMG 16-26%.", "Passive BONE CANNON: tiap pukulan ke-4 memberi +220% ATK dan ARMOR BREAK (25%, 4s)."],
+        en: ["Stats at +0: ATK 27-44, CRIT DMG 26.7-48%, SPECIAL DMG 16-26%.", "Passive BONE CANNON: every 4th hit deals +220% ATK and inflicts ARMOR BREAK (25%, 4s)."],
+      },
+      foto: [g("card-ribcage", "Kartu +10, jadi angkanya 2 kali stat +0.", "A +10 card, so its numbers are 2 times the +0 stats.")],
+      id: "Gear Legendary dari raid boss. Statnya kecil, tapi pemain memakainya di Crimson Lioness bersama Fused Devil Scythe untuk raid manual yang sangat cepat.", en: "Legendary gear from a raid boss. Its stats are low, but players put it on Crimson Lioness with the Fused Devil Scythe for very fast manual raids." },
     { nama: "Glacier Leash", id: "Roll sempurna di +0: ATK 76, CRIT DMG 88,7%, CRIT 30,5%, SPECIAL DMG 52,8%, ATK SPEED 26,4%. Passive-nya bernama FROZEN CHAIN. Dari Krampus Raid, dan pemain memakainya di unit support.", en: "A perfect roll at +0: ATK 76, CRIT DMG 88.7%, CRIT 30.5%, SPECIAL DMG 52.8%, ATK SPEED 26.4%. Its passive is called FROZEN CHAIN. From the Krampus Raid, and players put it on supports." },
     gear("Heavenly Dragon Mantle", "HP 1092-1729, DEFENSE 15.3-25.5%, DODGE 13.5-22.5%, HEALING 33.6-50.4%, ATK 34-54",
       a("DRAGON'S SCALES", "mengembalikan 30% damage yang diterima ke penyerang. Di awal wave, seluruh tim mendapat shield 25% max HP.", "sends 30% of damage taken back at the attacker. At wave start, the whole team gets a shield worth 25% max HP."),
@@ -115,6 +122,14 @@ const unitSecret = {
         en: ["Number One Hero, Final Moon Fang and Crimson Lioness. All three are on the Standard Banner.", "Stitched Scythemaster.", "Soul King.", "Contract Queen, a single copy without +5 is enough."],
       },
       id: "Urutan dari panduan pemain Sh1ron3 dan Sascha. Tier list resmi 26 Desember menaruh keenam unit ini di tier S, bersama Masked Sovereign.", en: "The order from the player guide by Sh1ron3 and Sascha. The official tier list of 26 December has these six units in tier S, together with Masked Sovereign." },
+    { nama: n("Beli atau summon?", "Buy or summon?"), id: "Kalau mengincar satu unit Secret tertentu, pemain menyarankan membelinya di Exchange. Dua pemain menghabiskan 35 juta dan hampir 60 juta gems di banner untuk satu Secret, padahal Stitched Scythemaster dijual sekitar 10 juta.", en: "If you want one specific Secret unit, players advise buying it on the Exchange. Two players spent 35 million and nearly 60 million gems on summons for a single Secret, while Stitched Scythemaster sold for about 10 million." },
+    { nama: n("Banner Masks and Reapers", "Masks and Reapers banner"),
+      butir: {
+        id: ["Divine: Masked Sovereign.", "Secret: Stitched Scythemaster.", "Mythic: Twilight Wing dan Mask Maker."],
+        en: ["Divine: Masked Sovereign.", "Secret: Stitched Scythemaster.", "Mythic: Twilight Wing and Mask Maker."],
+      },
+      foto: [g("banner-masks", "Banner pada 28 Desember, dengan sisa waktu 11 hari 9 jam.", "The banner on 28 December, with 11 days 9 hours left.", true)],
+      id: "Banner limited ini berakhir sekitar 8 Januari 2027, menurut hitungan mundur di layarnya. Harganya 1.000 gems untuk x1 dan 50.000 gems untuk x50.", en: "This limited banner ends around 8 January 2027, going by the countdown on its screen. It costs 1,000 gems for x1 and 50,000 gems for x50." },
     { nama: n("Batas stat", "Stat caps"),
       butir: {
         id: ["CRIT: 60%.", "DEFENSE: 75%.", "DODGE: 40%.", "LIFESTEAL: 15%.", "ENERGY: 40."],
@@ -134,7 +149,7 @@ const unitSecret = {
     unit("Soul King", g("unit-sk", "Soul King, Divine, elemen Light.", "Soul King, Divine, Light element."), "Divine, Light, Ranged DPS. Pemain menilainya juga sebagai buffer: damage-nya sendiri kalah dari sebagian Secret, tapi seluruh tim jadi lebih kuat.", "Divine, Light, Ranged DPS. Players also rate him as a buffer: some Secrets beat his own damage, but he makes the whole team stronger.",
       ["Passive THE EMPEROR OF TIME: +35% ATK, +25% crit chance, +60% crit damage. +35% damage ke boss dan elite.", "Saat memukul, 20% peluang SLOW (40%, 4s). Serangan biasanya bisa membuat musuh WEAKEN.", "Special HEAVENLY PURIFICATION mengenai semua musuh dan memberi TIME STOP."],
       ["Passive THE EMPEROR OF TIME: +35% ATK, +25% crit chance, +60% crit damage. +35% damage to bosses and elites.", "On hit, 20% chance of SLOW (40%, 4s). His normal attack can WEAKEN the enemy.", "The special HEAVENLY PURIFICATION hits every enemy and causes TIME STOP."]),
-    unit("Stitched Scythemaster", g("unit-ss", "Stitched Scythemaster, Secret, elemen Nature.", "Stitched Scythemaster, Secret, Nature element."), "Secret, Nature, Fighter DPS dari banner Masks and Reapers. ARMOR BREAK-nya membuat seluruh tim memukul lebih keras. Elemennya juga cocok untuk Rime Beast di Elemental Rush.", "Secret, Nature, Fighter DPS from the Masks and Reapers banner. His ARMOR BREAK makes the whole team hit harder. His element also fits Rime Beast in Elemental Rush.",
+    unit("Stitched Scythemaster", g("unit-ss", "Stitched Scythemaster, Secret, elemen Nature.", "Stitched Scythemaster, Secret, Nature element."), "Secret, Nature, Fighter DPS dari banner Masks and Reapers. ARMOR BREAK-nya membuat seluruh tim memukul lebih keras. Di dua layar hasil satu pemain, ia di +0 memberi damage lebih besar daripada Soul King +5 dan Number One Hero +5. Elemennya juga cocok untuk Rime Beast di Elemental Rush.", "Secret, Nature, Fighter DPS from the Masks and Reapers banner. His ARMOR BREAK makes the whole team hit harder. On two result screens from one player, he dealt more damage at +0 than a +5 Soul King and a +5 Number One Hero. His element also fits Rime Beast in Elemental Rush.",
       ["Passive GRINNING SCYTHE: +25% ATK, +15% max HP, +20% crit chance, +50% crit damage. Menghindari 20% serangan.", "50% peluang ARMOR BREAK saat memukul. Tiap kali terkena serangan, ATK naik 4% sampai 20%, lalu mulai lagi di wave berikutnya.", "Kebal FREEZE dan STUN. Special SCYTHE CAROUSEL mengenai semua musuh dan memberi ARMOR BREAK."],
       ["Passive GRINNING SCYTHE: +25% ATK, +15% max HP, +20% crit chance, +50% crit damage. Dodges 20% of attacks.", "50% chance of ARMOR BREAK on hit. Every hit taken adds 4% ATK up to 20%, and it resets each wave.", "Immune to FREEZE and STUN. The special SCYTHE CAROUSEL hits every enemy and causes ARMOR BREAK."]),
     unit("Number One Hero", g("unit-n1h", "Number One Hero, Secret, elemen Light.", "Number One Hero, Secret, Light element."), "Secret, Light, Fighter DPS dari Standard Banner. Masuk ke hampir semua susunan di panduan pemain.", "Secret, Light, Fighter DPS from the Standard Banner. He appears in almost every line-up in the player guide.",
@@ -158,7 +173,7 @@ const unitSecret = {
 
 const raidBoss = {
   judul: n("Raid, Elemental Rush, dan boss lain", "Raids, Elemental Rush and other bosses"),
-  ket: n("Dari layar boss di dalam game dan update log resmi, sampai 27 Desember 2026. Susunan tim untuk tiap boss ada di panduan utama.", "From the boss screens in the game and the official update log, up to 27 December 2026. Team line-ups for each boss are in the main guide."),
+  ket: n("Dari layar boss di dalam game dan update log resmi, sampai 28 Desember 2026. Susunan tim untuk tiap boss ada di panduan utama.", "From the boss screens in the game and the official update log, up to 28 December 2026. Team line-ups for each boss are in the main guide."),
   baris: [
     { nama: n("Aturan semua raid", "How every raid works"),
       butir: {
@@ -167,7 +182,7 @@ const raidBoss = {
       },
       id: "Main sendiri memakai keempat unitmu. Lewat CREATE PARTY atau FIND PARTY kamu bermain dengan orang di server yang sama.", en: "Solo uses your four units. With CREATE PARTY or FIND PARTY you play with people in the same server." },
     { nama: "Arsenal Horror", id: "Raid boss pertama, dan pemain memanggilnya Gun Devil. Menjatuhkan Arsenal Horror Rifle, Arsenal Horror Heart, dan Secret Arsenal Horror's Maw. Cocok sebagai raid pertama untuk mencari gear DPS.", en: "The first raid boss, which players call Gun Devil. It drops the Arsenal Horror Rifle, the Arsenal Horror Heart and the Secret Arsenal Horror's Maw. A good first raid for DPS gear." },
-    { nama: "Siege Golem", id: "Trait STONE BODY: menerima 25% lebih sedikit damage, serta kebal BLEED dan POISON, jadi jangan andalkan dua efek itu di sini. Menjatuhkan tiga gear Legendary, satu katana Mythic, dan Secret Staff of Seven Jewels.", en: "Trait STONE BODY: takes 25% less damage and is immune to BLEED and POISON, so don't count on those two effects here. It drops three Legendary pieces, a Mythic katana and the Secret Staff of Seven Jewels." },
+    { nama: "Siege Golem", id: "Trait STONE BODY: menerima 25% lebih sedikit damage, serta kebal BLEED dan POISON, jadi jangan andalkan dua efek itu di sini. Menurut pemain, unit Fire memberi damage 2 kali lipat. Menjatuhkan tiga gear Legendary, satu katana Mythic, dan Secret Staff of Seven Jewels.", en: "Trait STONE BODY: takes 25% less damage and is immune to BLEED and POISON, so don't count on those two effects here. Players say Fire units deal double damage to it. It drops three Legendary pieces, a Mythic katana and the Secret Staff of Seven Jewels." },
     { nama: "Owl Empress",
       butir: {
         id: ["Raid dua fase dengan elemen Dark.", "Abyss: boss level 107, power yang disarankan 258.000.", "Hadiah Abyss: 1.500 gems, 4 XP Scrolls besar, dan 3 Awakening Stones."],
@@ -178,10 +193,17 @@ const raidBoss = {
     { nama: "Krampus", id: "Raid Natal sampai 2 Januari. Memberi gems, Ore, XP Scrolls, dan Frost Shards, dengan peluang mendapat Glacier Leash dan fighter Krampus. Tim kuat menyelesaikan Blizzard dalam sekitar 15 detik.", en: "The Christmas raid, until 2 January. It gives gems, Ore, XP Scrolls and Frost Shards, with a chance at the Glacier Leash and the Krampus fighter. Strong teams clear Blizzard in about 15 seconds." },
     { nama: n("Auto atau manual?", "Auto or manual?"),
       butir: {
-        id: ["AUTO RAID mengulang raid sendiri. Cocok untuk farm gems.", "Di mode manual, ketuk kartu unit untuk ultimate dan ketuk kotak di atasnya untuk ability gear.", "Beberapa ultimate bisa ditembakkan bersamaan."],
-        en: ["AUTO RAID repeats the raid by itself. Good for farming gems.", "In manual mode, tap a unit's card for its ultimate and the squares above it for gear abilities.", "You can fire several ultimates at once."],
+        id: ["AUTO RAID mengulang raid sendiri. Cocok untuk farm gems.", "Di mode manual, ketuk kartu unit untuk ultimate dan ketuk kotak di atasnya untuk ability gear.", "Beberapa ultimate bisa ditembakkan bersamaan.", "Main berempat: satu tim memakai 4 Crimson Lioness dengan gear yang sama, dan semuanya main manual. Waktu yang mereka laporkan pada 20 Desember: Siege Golem sekitar 9,5 sampai 13 detik dan Krampus 15 sampai 18 detik.", "Cara itu cepat karena tidak ada yang memakai ultimate atau ability gear, yang animasinya memakan waktu. Serangan biasa terus memicu Ribcage Arm Cannon.", "Menurut pemain, efek yang sama tidak menumpuk: game memakai yang paling tinggi. Jadi satu sumber ARMOR BREAK sudah cukup."],
+        en: ["AUTO RAID repeats the raid by itself. Good for farming gems.", "In manual mode, tap a unit's card for its ultimate and the squares above it for gear abilities.", "You can fire several ultimates at once.", "With four players: one team used 4 Crimson Lioness units with the same gear, and everyone played manually. The times they reported on 20 December: Siege Golem in about 9.5 to 13 seconds and Krampus in 15 to 18 seconds.", "It is fast because nobody uses ultimates or gear abilities, whose animations take time. Normal attacks keep triggering the Ribcage Arm Cannon.", "Players say the same effect doesn't stack: the game uses the highest one. So one source of ARMOR BREAK is enough."],
       },
+      foto: [g("team-lioness", "Tim 4 Crimson Lioness: tiap unit memakai Fused Devil Scythe dan Ribcage Arm Cannon, keduanya +10.", "The team of 4 Crimson Lioness units: each wears a Fused Devil Scythe and a Ribcage Arm Cannon, both at +10.", true)],
       id: "Panduan pemain memakai manual untuk tim terkuatnya, dan auto untuk tim yang lebih murah.", en: "The player guide uses manual for its strongest team and auto for the cheaper ones." },
+    { nama: n("Farm gems lewat raid", "Farming gems in raids"),
+      butir: {
+        id: ["Siege Golem Abyss: 2.557 gems sekali menang, kata dua pemain.", "Krampus Blizzard di layar satu pemain: 2.325 gems.", "Yang menaikkannya: Friend Boost sampai 20%, VIP, dan makanan Taiyaki.", "Sesudah menang sangat cepat, ada jeda sekitar 3 sampai 5 detik sebelum raid berikutnya. Kata seorang pemain, menang di atas 25 detik tidak kena jeda."],
+        en: ["Siege Golem on Abyss: 2,557 gems per win, two players say.", "Krampus on Blizzard, on one player's screen: 2,325 gems.", "What raises it: Friend Boost up to 20%, VIP and Taiyaki food.", "After a very fast win there is a delay of about 3 to 5 seconds before the next raid. One player says wins slower than 25 seconds have no delay."],
+      },
+      id: "Pemain menyebut Siege Golem Abyss tempat farm gems terbaik.", en: "Players call Siege Golem on Abyss the best gem farm." },
     { nama: n("Elemental Rush: elemen timnya", "Elemental Rush: team element"),
       butir: {
         id: ["Rime Beast (Water): unit Nature.", "Ifrit (Fire): unit Water.", "Adam (Light): unit Dark.", "Guanyin (Nature): unit Fire.", "Statue of God (Dark): unit Light."],
@@ -201,11 +223,11 @@ const raidBoss = {
     { nama: "Sky Dungeon", id: "Chapter 10, awal World 2. Boss di chapter ini menjatuhkan Blazing Bat dengan peluang 0,01% sampai 0,04% sesuai tingkat kesulitan. Pemain mengulang stage 10-5, karena menurut mereka cuma stage boss yang menjatuhkan gear Secret di story.", en: "Chapter 10, the start of World 2. Bosses in this chapter drop the Blazing Bat at 0.01% to 0.04% depending on the difficulty. Players repeat stage 10-5, because they say only boss stages drop Secret gear in the story." },
     { nama: n("Boss guild mingguan", "Weekly guild boss"),
       butir: {
-        id: ["Bossnya naik level tiap kali dikalahkan. Guild teratas sudah di level 11 beberapa jam setelah rework, dan peringkat guild mengikuti level itu.", "Hadiah harian mengikuti pukulan terbaikmu hari itu dan diambil besoknya. Pukulan 50 juta memberi 50.000 gems dan 180 Awakening Stones.", "Kamu cuma bisa melawannya bersama satu guild tiap minggu."],
-        en: ["The boss gains a level each time it is beaten. The top guilds were at level 11 within hours of the rework, and guild ranks follow that level.", "The daily reward follows your best hit of the day and is claimed the next day. A 50 million hit gives 50,000 gems and 180 Awakening Stones.", "You can only fight it with one guild per week."],
+        id: ["Bossnya naik level tiap kali dikalahkan. Pada 28 Desember satu guild sudah di level 13, dengan HP 7,78 miliar. Peringkat guild mengikuti level itu.", "Satu pertarungan berlangsung 1 menit. Pemain menyebut jatahnya 3 kali sehari, tapi pada 28 Desember banyak yang melapor jatahnya tidak kembali sesudah reset.", "Hadiah harian mengikuti pukulan terbaikmu hari itu dan diambil besoknya. Pukulan 50 juta memberi 50.000 gems dan 180 Awakening Stones.", "Kamu cuma bisa melawannya bersama satu guild tiap minggu."],
+        en: ["The boss gains a level each time it is beaten. On 28 December one guild was already at level 13, with 7.78 billion HP. Guild ranks follow that level.", "One fight lasts 1 minute. Players say you get 3 a day, but on 28 December many reported that their fights didn't come back after the reset.", "The daily reward follows your best hit of the day and is claimed the next day. A 50 million hit gives 50,000 gems and 180 Awakening Stones.", "You can only fight it with one guild per week."],
       },
-      foto: [g("guild-best-hit", "Pukulan 49,1 juta memberi hadiah di bawahnya: 40.000 gems dan 150 Awakening Stones.", "A 49.1 million hit pays the tier below: 40,000 gems and 150 Awakening Stones.")],
-      id: "Aturannya berubah total di guild rework 26 Desember, menggantikan Spiral Nemesis dan tingkat NORMAL, HARD, NIGHTMARE. Pemain memanggil boss yang sekarang the butcher. Bawa unit damage dan buff, karena yang dihitung cuma damage-mu.", en: "The rules changed completely in the 26 December guild rework, replacing Spiral Nemesis and the NORMAL, HARD and NIGHTMARE tiers. Players call the current boss the butcher. Bring damage and buffs, because only your damage counts." },
+      foto: [g("guild-butcher", "The Butcher di level 13, 28 Desember.", "The Butcher at level 13, 28 December."), g("guild-best-hit", "Pukulan 49,1 juta memberi hadiah di bawahnya: 40.000 gems dan 150 Awakening Stones.", "A 49.1 million hit pays the tier below: 40,000 gems and 150 Awakening Stones.")],
+      id: "Aturannya berubah total di guild rework 26 Desember, menggantikan Spiral Nemesis dan tingkat NORMAL, HARD, NIGHTMARE. Bossnya sekarang The Butcher. Bawa unit damage dan buff, karena yang dihitung cuma damage-mu.", en: "The rules changed completely in the 26 December guild rework, replacing Spiral Nemesis and the NORMAL, HARD and NIGHTMARE tiers. The boss is now The Butcher. Bring damage and buffs, because only your damage counts." },
     { nama: "World Boss", id: "Muncul tiap 6 jam dan bertahan 1 jam, dengan satu HP bersama untuk semua server. Pada 27 Desember sisa HP-nya masih terlihat 8,96 miliar. Isi loot bag mengikuti damage-mu, dan kamu boleh menyerang lagi setelah timmu kalah, jadi ikut walau belum kuat.", en: "Shows up every 6 hours for 1 hour, with one HP bar shared by every server. On 27 December it was still seen with 8.96 billion HP left. The loot bag follows your damage, and you can attack again after your team falls, so join even if you aren't strong yet." },
     { nama: n("Farm gems saat offline", "Gems while you're offline"), id: "Timmu tetap bertarung sampai 48 jam setelah kamu keluar. Hasilnya mengikuti wave terbaikmu di Infinite. Contohnya, wave 104 memberi 3.600 gems per jam, ditambah ore dan Crest Tokens. Naikkan rekor Infinite dulu sebelum tidur.",
       en: "Your team keeps fighting for up to 48 hours after you leave. The payout follows your best Infinite wave. Wave 104, for example, gives 3,600 gems per hour, plus ore and Crest Tokens. Push your Infinite record before you go to sleep.",
@@ -217,7 +239,7 @@ export const topik = [
   halaman("gear-stats", "Gear", statGear, {
     judul: n("Stat gear terbaik Anime Pixel Legends", "Anime Pixel Legends best gear stats"),
     topik: n("Stat Gear Secret, Passive & Drop", "Secret Gear Stats, Passives & Drops"),
-    kartu: n("Stat, passive, ability, dan asal 14 gear pilihan.", "Stats, passives, abilities and sources of 14 sought-after pieces."),
+    kartu: n("Stat, passive, ability, dan asal 15 gear pilihan.", "Stats, passives, abilities and sources of 15 sought-after pieces."),
     ringkas: n("Rentang stat, passive, ability, dan tempat drop gear Divine, Secret, dan Mythic, plus biaya reforge.", "Stat ranges, passives, abilities and drop sources for Divine, Secret and Mythic gear, plus reforge costs."),
     utama: { posisi: 50, id: "Gambar gear: FairsGames", en: "Gear art: FairsGames" },
     fakta: [[n("Tertinggi", "Top gear"), n("Golden Dragon Cannon", "Golden Dragon Cannon")], [n("Reforge Secret", "Secret reforge"), n("450 ore", "450 ore")], [n("Level +10", "At +10"), n("2x stat dasar", "2x base stats")]],

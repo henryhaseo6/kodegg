@@ -1,7 +1,7 @@
 // Panduan Anime Pixel Legends: jalur berkembang, gear, crest, pet, tim per boss, dan Awakening Stones. Bahan: panduan
 // buatan pemain yang dibagikan di #questions-help Discord resminya (26 Des 2026), screenshot layar game dari channel yang sama
 // (25 sampai 27 Des 2026, dipotong tanpa chat dan nama pemain), serta #tier-list resmi 26 Des 2026.
-export const UKURAN = {"awakening-stones":[720,513],"frost-crystal":[440,553],"arena-ranks":[720,246],"crest-secret":[720,270],"crest-twin-dragon":[360,295],"siege-golem-drops":[720,264],"story-abyss":[720,191],"unit-s":[760,168],"unit-a":[760,166],"gear-dps":[760,133],"gear-tank":[600,281],"card-cannon":[440,466],"card-mantle":[440,464],"card-owl-mask":[520,395],"card-scythe":[440,499],"guild-best-hit":[560,214],"idle-gems":[560,202],"raid-owl":[560,373],"reforge-perfect":[560,333],"rush-adam":[640,246],"unit-cq":[440,288],"unit-krampus":[400,241],"unit-ms":[440,296],"unit-n1h":[440,273],"unit-sk":[440,284],"unit-ss":[440,305]};
+export const UKURAN = {"awakening-stones":[720,513],"frost-crystal":[440,553],"arena-ranks":[720,246],"crest-secret":[720,270],"crest-twin-dragon":[360,295],"siege-golem-drops":[720,264],"story-abyss":[720,191],"unit-s":[760,168],"unit-a":[760,166],"gear-dps":[760,133],"gear-tank":[600,281],"pets-best":[760,163],"team-lioness":[760,470],"banner-masks":[760,333],"guild-skills":[570,312],"guild-butcher":[440,399],"card-ribcage":[440,359],"exchange-price":[440,353],"pet-tenfold":[760,97],"card-cannon":[440,466],"card-mantle":[440,464],"card-owl-mask":[520,395],"card-scythe":[440,499],"guild-best-hit":[560,214],"idle-gems":[560,202],"raid-owl":[560,373],"reforge-perfect":[560,333],"rush-adam":[640,246],"unit-cq":[440,288],"unit-krampus":[400,241],"unit-ms":[440,296],"unit-n1h":[440,273],"unit-sk":[440,284],"unit-ss":[440,305]};
 export const g = (nama, id, en, penuh = false) => {
   const u = UKURAN[nama];
   if (!u) throw new Error("gambar Anime Pixel Legends tidak dikenal: " + nama);
@@ -29,8 +29,8 @@ export const awal = [
         id: "Gear Secret dijatuhkan raid dengan peluang kecil, jadi tingkat Abyss paling menguntungkan kalau timmu kuat.", en: "Raids drop Secret gear at low odds, so Abyss pays off best if your team can handle it." },
       { kelas: "secret-units", nama: n("Menuju tim terkuat", "Building the strongest team"),
         langkah: {
-          id: ["Naikkan unit Secret ke +5. Contract Queen cukup +0.", "Naikkan semua gear Secret ke +10.", "Beli pet Ten-Tails atau Aurora Wolf.", "Beli Stitched Scythemaster, lalu Soul King, lalu Contract Queen."],
-          en: ["Take your Secret units to +5. Contract Queen is fine at +0.", "Take every Secret gear piece to +10.", "Buy a Ten-Tails or Aurora Wolf pet.", "Buy Stitched Scythemaster, then Soul King, then Contract Queen."],
+          id: ["Naikkan unit Secret ke +5. Contract Queen cukup +0.", "Naikkan semua gear Secret ke +10.", "Beli pet Tenfold Beast (dulu Ten-Tails) atau Aurora Wolf.", "Beli Stitched Scythemaster, lalu Soul King, lalu Contract Queen."],
+          en: ["Take your Secret units to +5. Contract Queen is fine at +0.", "Take every Secret gear piece to +10.", "Buy a Tenfold Beast (formerly Ten-Tails) or Aurora Wolf pet.", "Buy Stitched Scythemaster, then Soul King, then Contract Queen."],
         },
         id: "Banner Contract Queen sudah berakhir, jadi sekarang carilah di Exchange atau lewat trade. Setelah tim ini jadi, World 2, Infinite, dan Elemental Rush menjadi tempat mencari gear terakhir.", en: "The Contract Queen banner is over, so look for her on the Exchange or in trades. Once this team is done, World 2, Infinite and Elemental Rush are where you look for the final gear." },
     ],
@@ -63,7 +63,7 @@ export const gear = [
           en: ["Legendary gear from the story.", "Swap one piece for the Arsenal Horror Rifle.", "Staff of Seven Jewels plus the Fused Devil Scythe. For Number One Hero, pair it with Arsenal Horror's Maw."],
         },
         foto: [g("gear-dps", "Gear DPS tier S di tier list resmi. Staff of Seven Jewels juga tier S.", "S-tier DPS gear on the official tier list. The Staff of Seven Jewels is S tier too.", true)],
-        id: "Maw dipasang di Number One Hero karena tiap tim butuh armor break, dan ia masuk ke hampir semua tim. Kamu jadi tidak perlu memindah-mindah gear.", en: "The Maw goes on Number One Hero because every team needs armor break and he fits almost every team. That way you don't have to keep moving gear around." },
+        id: "Maw dipasang di Number One Hero karena tiap tim butuh armor break, dan ia masuk ke hampir semua tim. Kamu jadi tidak perlu memindah-mindah gear. Kalau timmu memakai Stitched Scythemaster, menurut pemain Maw tidak wajib karena ia sudah memberi ARMOR BREAK.", en: "The Maw goes on Number One Hero because every team needs armor break and he fits almost every team. That way you don't have to keep moving gear around. Players say you can skip the Maw if your team has Stitched Scythemaster, because he already applies ARMOR BREAK." },
       { kelas: "gear-stats", nama: n("DPS, tahap terakhir", "DPS, final stage"),
         butir: {
           id: ["Number One Hero: Arsenal Horror's Maw dan Mad Clown Scythe.", "Soul King, Masked Sovereign, Stitched Scythemaster, dan Final Moon Fang: One-Eyed Mask dan Lance of the First.", "Crimson Lioness: Blazing Bat dan Fused Devil Scythe, lalu Scythe diganti Hellfire Fang."],
@@ -110,11 +110,19 @@ export const gear = [
     baris: [
       { nama: n("Urutannya", "The order"),
         langkah: {
-          id: ["Monkey King (Legendary).", "Six-Tail Slug atau Five-Tail Horse (Mythic).", "Ten-Tails atau Aurora Wolf (Secret).", "Wish Dragon atau Frost Chimera (Divine)."],
-          en: ["Monkey King (Legendary).", "Six-Tail Slug or Five-Tail Horse (Mythic).", "Ten-Tails or Aurora Wolf (Secret).", "Wish Dragon or Frost Chimera (Divine)."],
+          id: ["Monkey King (Legendary).", "Six-Tail Slug atau Five-Tail Horse (Mythic).", "Tenfold Beast atau Aurora Wolf (Secret).", "Wish Dragon atau Frost Chimera (Divine)."],
+          en: ["Monkey King (Legendary).", "Six-Tail Slug or Five-Tail Horse (Mythic).", "Tenfold Beast or Aurora Wolf (Secret).", "Wish Dragon or Frost Chimera (Divine)."],
         },
         id: "Dua pet di langkah yang sama setara menurut panduan itu, jadi pakai yang kamu dapat lebih dulu.", en: "The guide treats two pets in the same step as equals, so use whichever you get first." },
-      { nama: n("Ten-Tails atau Aurora Wolf?", "Ten-Tails or Aurora Wolf?"), id: "Menurut pemain, Aurora Wolf untuk raid dan boss karena serangannya ke satu musuh, sedangkan Ten-Tails untuk story karena mengenai semua musuh.", en: "Players use Aurora Wolf for raids and bosses because it hits a single enemy, and Ten-Tails for the story because it hits everyone." },
+      { nama: n("Tier list pet resmi", "Official pet tier list"), foto: [g("pets-best", "Dari kiri: Frost Chimera dan Wish Dragon di tier S, lalu lima pet tier A. Reaper Raven tidak ada di gambar ini.", "From the left: Frost Chimera and Wish Dragon in tier S, then five A-tier pets. Reaper Raven is not in this picture.", true)],
+        id: "Versi 27 Desember. Tier S: Frost Chimera dan Wish Dragon, keduanya Divine. Tier A berisi pet Secret: Destroyer Cat, Tenfold Beast, Star Attendant, Aurora Wolf, Cursed Queen, dan Reaper Raven. Mythic terbaik ada di tier B: Nine-Tail Ember Fox, King of Everything, Sleigh Deer, Five-Tail Horse, Six-Tail Slug, Glacier Serpent, dan Eight-Tail Ox.", en: "Version of 27 December. Tier S: Frost Chimera and Wish Dragon, both Divine. Tier A holds the Secret pets: Destroyer Cat, Tenfold Beast, Star Attendant, Aurora Wolf, Cursed Queen and Reaper Raven. The best Mythics are in tier B: Nine-Tail Ember Fox, King of Everything, Sleigh Deer, Five-Tail Horse, Six-Tail Slug, Glacier Serpent and Eight-Tail Ox." },
+      { nama: n("Tenfold Beast atau Aurora Wolf?", "Tenfold Beast or Aurora Wolf?"), id: "Menurut pemain, Aurora Wolf untuk raid dan boss karena serangannya ke satu musuh, sedangkan Tenfold Beast untuk story karena mengenai semua musuh. Bedanya tipis di raid, padahal Tenfold Beast roll B ke bawah jauh lebih murah di Exchange.", en: "Players use Aurora Wolf for raids and bosses because it hits a single enemy, and the Tenfold Beast for the story because it hits everyone. The gap in raids is small, while a Tenfold Beast with a B roll or lower is much cheaper on the Exchange." },
+      { nama: "Tenfold Beast", foto: [g("pet-tenfold", "Bonus untuk seluruh tim di bintang 1, roll B.", "The bonus for the whole team at 1 star, B roll.", true)],
+        butir: {
+          id: ["Ability TENFOLD BOMB, tiap 10 detik: 300% ATK tim ke semua musuh, MIGHT (30%, 5s) untuk tim, dan 15 energy untuk tiap fighter.", "Bintang 1, roll B: +21,6% ATK dan +26,4% max HP.", "Bintang 5, roll B: +30,6% sampai 35,1% ATK dan sekitar +30% max HP."],
+          en: ["Ability TENFOLD BOMB, every 10 seconds: 300% of the team's ATK to every enemy, MIGHT (30%, 5s) for the team and 15 energy for each fighter.", "1 star, B roll: +21.6% ATK and +26.4% max HP.", "5 stars, B roll: +30.6% to 35.1% ATK and about +30% max HP."],
+        },
+        id: "Pet Secret bertipe Attack Pet. Angkanya contoh dari layar beberapa pemain. Pet dengan bintang dan roll yang sama bisa sedikit berbeda.", en: "A Secret pet of the Attack Pet type. The numbers are examples from a few players' screens. Pets with the same stars and roll can differ a little." },
     ],
   },
 ];
@@ -150,10 +158,10 @@ const tim = (nama, isi, id, en) => ({ nama, id: `${isi}.${id ? " " + id : ""}`, 
 export const susunan = [
   {
     judul: n("Tim untuk story dan raid", "Teams for story and raids"),
-    ket: n("Susunan dari panduan Sh1ron3 dan Sascha, 26 Desember 2026. Ini saran pemain, dan unit lain yang sekelas juga bisa. Tim untuk Arena diatur terpisah di slot PVP pada menu HEROES.", "Line-ups from the guide by Sh1ron3 and Sascha, 26 December 2026. These are player suggestions, and similar units work too. Your Arena team is set separately, in the PVP slot of the HEROES menu."),
+    ket: n("Susunan dari panduan Sh1ron3 dan Sascha, versi 27 Desember 2026. Ini saran pemain, dan unit lain yang sekelas juga bisa. Tim untuk Arena diatur terpisah di slot PVP pada menu HEROES.", "Line-ups from the guide by Sh1ron3 and Sascha, version of 27 December 2026. These are player suggestions, and similar units work too. Your Arena team is set separately, in the PVP slot of the HEROES menu."),
     baris: [
       { ...tim(n("Story World 1", "World 1 story"), "Requiem Gangstar, Demon Lord of the Tempest, Conqueror of Flames, Thousand Blades Knight"), foto: [g("unit-s", "Tier S untuk DPS, dari kiri: Masked Sovereign, Stitched Scythemaster, Soul King, Crimson Lioness, Number One Hero, Final Moon Fang.", "Tier S for DPS, from the left: Masked Sovereign, Stitched Scythemaster, Soul King, Crimson Lioness, Number One Hero, Final Moon Fang.", true), g("unit-a", "Tier A, dari kiri: Absolute Despair, Dragonfire Brawler, Twilight Wing, Demon Lord of the Tempest, Conqueror of Flames, Mask Maker.", "Tier A, from the left: Absolute Despair, Dragonfire Brawler, Twilight Wing, Demon Lord of the Tempest, Conqueror of Flames, Mask Maker.", true)] },
-      { ...tim(n("Story World 2", "World 2 story"), "Contract Queen, Stitched Scythemaster, Crimson Lioness, Thousand Blades Knight", "Stage terakhir di Abyss, 13-5, menyarankan 950.000 power. Ada pemain yang lolos dengan 550.000.", "The last Abyss stage, 13-5, recommends 950,000 power. One player clears it with 550,000."), foto: [g("story-abyss", "Chapter 13 di Abyss: musuh level 143-152, dengan gems dan ore 4x lipat.", "Chapter 13 on Abyss: level 143-152 enemies, with x4 gems and ore.", true)] },
+      { ...tim(n("Story World 2", "World 2 story"), "Contract Queen, Number One Hero, Soul King, Thousand Blades Knight", "Stage terakhir di Abyss, 13-5, menyarankan 950.000 power. Ada pemain yang lolos dengan 550.000.", "The last Abyss stage, 13-5, recommends 950,000 power. One player clears it with 550,000."), foto: [g("story-abyss", "Chapter 13 di Abyss: musuh level 143-152, dengan gems dan ore 4x lipat.", "Chapter 13 on Abyss: level 143-152 enemies, with x4 gems and ore.", true)] },
       tim("Arsenal Horror", "Demon Lord of the Tempest, Conqueror of Flames, Unbound Captain, Goddess of the Sacred Flood", "Tim tanpa unit Secret.", "A team without any Secret units."),
       tim("Siege Golem", "Requiem Gangstar, Chief of the Kingdom of Science, Conqueror of Flames, The One", "Boss ini menerima 25% lebih sedikit damage, serta kebal BLEED dan POISON.", "This boss takes 25% less damage and is immune to BLEED and POISON."),
       tim("Owl Empress", "Requiem Gangstar, Chief of the Kingdom of Science, Number One Hero, Guardian Overseer"),
@@ -168,9 +176,9 @@ export const susunan = [
       tim("Rime Beast", "Requiem Gangstar, Chief of the Kingdom of Science, Child of Thorns, Stitched Scythemaster"),
       tim("Ifrit", "Unbound Captain, Goddess of the Sacred Flood, Sawtooth Warhound, Libra Gold Saint"),
       tim("Adam", "Overlord of Death, Final Moon Fang, Room Surgeon, Guardian Overseer"),
-      tim("Guanyin", "Crimson Lioness, Blood Blossom Demon, Sun Dance Swordsman", "Cuma tiga unit di susunan ini.", "This line-up uses only three units."),
+      { nama: "Guanyin", id: "Versi terbaru panduan itu menulis SKIP, jadi mereka menyarankan melewatkan boss ini. Di versi sebelumnya timnya Crimson Lioness, Blood Blossom Demon, dan Sun Dance Swordsman.", en: "The newest version of that guide says SKIP, so they suggest leaving this boss alone. The version before it used Crimson Lioness, Blood Blossom Demon and Sun Dance Swordsman." },
       tim("Statue of God (SOG)", "Goddess of Light, Number One Hero, Soul King, Thousand Blades Knight"),
-      tim("World Boss", "Soul King, Contract Queen, Number One Hero, Crimson Lioness"),
+      tim("World Boss", "Contract Queen, Soul King, Number One Hero, Stitched Scythemaster"),
       tim("Guild Boss", "Soul King, Number One Hero, Stitched Scythemaster, Crimson Lioness"),
     ],
   },
