@@ -1,7 +1,12 @@
 {
- "dicoba": "2026-12-28T06:01:38.445Z",
+ "dicoba": "2026-12-28T07:22:40.760Z",
  "gagal": null,
  "kartu": [
+  {
+   "code": "SAUL1228",
+   "status": "active",
+   "terakhir": "2026-12-28T06:30:00.000Z"
+  },
   {
    "code": "SANTAHEARD",
    "status": "active",
@@ -118,5 +123,5 @@
    "terakhir": "2026-10-12T12:01:00.000Z"
   }
  ],
- "dibaca": "2026-12-28T06:01:38.445Z"
+ "dibaca": "2026-12-28T07:22:40.760Z"
 }
