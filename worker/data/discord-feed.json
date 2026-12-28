@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T06:01:23.832Z",
+ "updatedAt": "2026-12-28T07:01:21.602Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -24,7 +24,7 @@
  "lastIds": {
   "1582806347139907654": "1586739648674275534",
   "1582830229150499087": "1586975256571289731",
-  "1583047144301006979": "1586969261677613099",
+  "1583047144301006979": "1586991299439890646",
   "1583056298260439101": "1586611602621333596",
   "1583072703068373043": "1586931131826045123",
   "1583100724567609525": "1584285119391338707",
@@ -32,89 +32,16 @@
   "1583710403215630387": "1586944028006551698",
   "1583839939781599292": "1586636845876256868",
   "1584088213268594859": "1586766450658378032",
-  "1584114733475438642": "1586978906596970601",
+  "1584114733475438642": "1586988317373898875",
   "1584467313623699549": "1586294402022641778",
   "1584487925129805874": "1586909465905467433",
-  "1584636479571886150": "1586854760211021879",
-  "1584951581517021235": "1586725082926022709",
+  "1584636479571886150": "1586996728693788673",
+  "1584951581517021235": "1586992575649415189",
   "1585613661584494734": "1586243970198016052",
   "1585708586577952921": "1586003308101894236",
   "1586003492919709857": "1586626966075867340"
  },
  "pesan": [
-  {
-   "id": "1585129614492045423",
-   "waktu": "2026-12-22T21:25:41.919Z",
-   "game": "ascendia-online",
-   "platform": "roblox",
-   "server": "Ascendia Online",
-   "url": "https://discord.com/channels/1571014994550849537/1571795957987934249/1585045692928368714",
-   "channelAsal": "Ascendia Online #announcements",
-   "kode": [],
-   "gambar": 1,
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "",
-   "gambarSejak": "2026-12-23T03:01:17.548Z",
-   "ocr": {
-    "selesai": true,
-    "versi": 2,
-    "tanpaKode": true,
-    "waktu": "2026-12-23T03:40:12.217Z",
-    "gambar": 1,
-    "jejak": [
-     "* Publish Experience",
-     "Upload in progress...",
-     "Please Wait"
-    ]
-   }
-  },
-  {
-   "id": "1585129653801062532",
-   "waktu": "2026-12-22T21:31:43.394Z",
-   "game": "ascendia-online",
-   "platform": "roblox",
-   "server": "Ascendia Online",
-   "url": "https://discord.com/channels/1571014994550849537/1571795957987934249/1585047209064275991",
-   "channelAsal": "Ascendia Online #announcements",
-   "kode": [],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "@everyonefixes are out but i cant restart servers 🙁",
-   "ai": true
-  },
-  {
-   "id": "1585129684725665977",
-   "waktu": "2026-12-22T21:31:57.330Z",
-   "game": "ascendia-online",
-   "platform": "roblox",
-   "server": "Ascendia Online",
-   "url": "https://discord.com/channels/1571014994550849537/1571795957987934249/1585047267516358839",
-   "channelAsal": "Ascendia Online #announcements",
-   "kode": [],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "once plats out update will be out for all for now best bet is try join a new server",
-   "ai": true
-  },
-  {
-   "id": "1585129720767451249",
-   "waktu": "2026-12-22T21:33:08.039Z",
-   "game": "ascendia-online",
-   "platform": "roblox",
-   "server": "Ascendia Online",
-   "url": "https://discord.com/channels/1571014994550849537/1571795957987934249/1585047564091396107",
-   "channelAsal": "Ascendia Online #announcements",
-   "kode": [],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "@everyone nvm",
-   "ai": true
-  },
   {
    "id": "1585129752719523985",
    "waktu": "2026-12-22T21:33:13.985Z",
@@ -16669,7 +16596,60 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "Hello Rovers! **Wuthering_Waves** just posted a new Tweet! <a:ChixiaWave:1092659079207473234> <https://twitter.com/Wuthering_Waves/status/2137383059292860713> \"The beginning is ▋▋.\" #WutheringWaves https://t.co/Es1rfg9CIh",
-   "ai": true
+   "ai": true,
+   "dihapus": true
+  },
+  {
+   "id": "1586988317373898875",
+   "waktu": "2026-12-28T06:02:58.882Z",
+   "game": "gov",
+   "platform": "mobile",
+   "server": "NIKKE",
+   "url": "https://discord.com/channels/946719263866101821/946719766758973460/1586987810714554420",
+   "channelAsal": "NIKKE #game-news",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "https://twitter.com/NIKKE_en/status/2137428903530762438 <:neort:875080101035917332>https://twitter.com/NIKKE_en/status/2137134220212584908 【New Year Countdown Gift】 The New Year of 2027 is just around the corner! To thank all Commanders for standing by us, we'll be sending out sp",
+   "ai": true,
+   "dihapus": true
+  },
+  {
+   "id": "1586991299439890646",
+   "waktu": "2026-12-28T06:16:50.659000+00:00",
+   "game": "zzz",
+   "platform": "mobile",
+   "server": "Zenless Zone Zero Official",
+   "url": "https://discord.com/channels/951972846152859699/972767979752275988/1586965257551609916",
+   "channelAsal": "Zenless Zone Zero Official #twitter-feed",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "https://vxtwitter.com/ZZZ_EN/status/2137405681393156157 Agent Mechanics Intro | Kafka The update is almost complete... Combat-related information for Agent Kafka has been recorded in the database. Key content analysis complete. Please take a look. \"Ready? It's time for the hunt t"
+  },
+  {
+   "id": "1586992575649415189",
+   "waktu": "2026-12-28T06:21:54.931000+00:00",
+   "game": "gov",
+   "platform": "mobile",
+   "server": "NIKKE",
+   "url": "https://discord.com/channels/946719263866101821/946719766758973460/1586987810714554420",
+   "channelAsal": "NIKKE #game-news",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "https://twitter.com/NIKKE_en/status/2137428903530762438 <:neort:875080101035917332>https://twitter.com/NIKKE_en/status/2137134220212584908 【New Year Countdown Gift】 The New Year of 2027 is just around the corner! To thank all Commanders for standing by us, we'll be sending out sp"
+  },
+  {
+   "id": "1586996728693788673",
+   "waktu": "2026-12-28T06:38:25.094000+00:00",
+   "game": "wuwa",
+   "platform": "mobile",
+   "server": "Wuthering Waves Official",
+   "url": "https://discord.com/channels/963760374543450182/996616891802075146/1586977927986421872",
+   "channelAsal": "Wuthering Waves Official #twitter-feed",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "Hello Rovers! **Wuthering_Waves** just posted a new Tweet! <a:ChixiaWave:1092659079207473234> <https://twitter.com/Wuthering_Waves/status/2137383059292860713> \"The beginning is ▋▋.\" #WutheringWaves https://t.co/Es1rfg9CIh"
   }
  ]
 }

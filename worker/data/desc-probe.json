@@ -119606,5 +119606,107 @@
    "pertama": 1798429520396,
    "terakhir": "2026-12-28"
   }
+ },
+ "ragdoll-prison": {
+  "wobbly": {
+   "tulis": "wobbly",
+   "pertama": 1798441559982,
+   "terakhir": "2026-12-28"
+  },
+  "inmates": {
+   "tulis": "inmates",
+   "pertama": 1798441559982,
+   "terakhir": "2026-12-28"
+  },
+  "stagger": {
+   "tulis": "stagger",
+   "pertama": 1798441559982,
+   "terakhir": "2026-12-28"
+  },
+  "limp": {
+   "tulis": "limp",
+   "pertama": 1798441559982,
+   "terakhir": "2026-12-28"
+  },
+  "infirmary": {
+   "tulis": "infirmary",
+   "pertama": 1798441559982,
+   "terakhir": "2026-12-28"
+  },
+  "irongate": {
+   "tulis": "Irongate",
+   "pertama": 1798441559982,
+   "terakhir": "2026-12-28"
+  },
+  "shifts": {
+   "tulis": "shifts",
+   "pertama": 1798441559982,
+   "terakhir": "2026-12-28"
+  },
+  "lights-out": {
+   "tulis": "lights-out",
+   "pertama": 1798441559982,
+   "terakhir": "2026-12-28"
+  },
+  "gang": {
+   "tulis": "gang",
+   "pertama": 1798441559982,
+   "terakhir": "2026-12-28"
+  },
+  "contraband": {
+   "tulis": "contraband",
+   "pertama": 1798441559982,
+   "terakhir": "2026-12-28"
+  },
+  "riot": {
+   "tulis": "riot",
+   "pertama": 1798441559982,
+   "terakhir": "2026-12-28"
+  },
+  "swat": {
+   "tulis": "SWAT",
+   "pertama": 1798441559982,
+   "terakhir": "2026-12-28"
+  },
+  "sentence": {
+   "tulis": "sentence",
+   "pertama": 1798441559982,
+   "terakhir": "2026-12-28"
+  },
+  "bayport": {
+   "tulis": "Bayport",
+   "pertama": 1798441559982,
+   "terakhir": "2026-12-28"
+  },
+  "museum": {
+   "tulis": "museum",
+   "pertama": 1798441559982,
+   "terakhir": "2026-12-28"
+  },
+  "armored": {
+   "tulis": "armored",
+   "pertama": 1798441559982,
+   "terakhir": "2026-12-28"
+  },
+  "conviction": {
+   "tulis": "conviction",
+   "pertama": 1798441559982,
+   "terakhir": "2026-12-28"
+  },
+  "solitary": {
+   "tulis": "solitary",
+   "pertama": 1798441559982,
+   "terakhir": "2026-12-28"
+  },
+  "riots": {
+   "tulis": "riots",
+   "pertama": 1798441559982,
+   "terakhir": "2026-12-28"
+  },
+  "heists": {
+   "tulis": "heists",
+   "pertama": 1798441559982,
+   "terakhir": "2026-12-28"
+  }
  }
 }
