@@ -1476,6 +1476,7 @@ export const PENGUMUMAN_MANUAL = [
     // Developer menyebutnya "a NEW Code"; hadiahnya tak disebut. $25,000 di arsip milik HappyHolidays, kode 2022 yang namanya sama.
     { game: "car-dealership-tycoon", nama: "Car Dealership Tycoon", grup: "3955051", post: "4a2104a3-c16b-47db-837e-cceeee1b5bab", waktu: "2026-12-23T14:04:32Z", teks: "Story Mode, 5 Limiteds & a NEW Code!\nSave Christmas! Code: HAPPYHOLIDAYS", kode: [{ code: "HAPPYHOLIDAYS", namaLama: true }] },
     { game: "world-zero", nama: "World // Zero", grup: "4484634", post: "76da9449-67a5-4dc0-b19e-9eae87a41833", waktu: "2026-12-24T22:27:53Z", teks: 'Claim code "HAPPYHOLIDAYS" for 100 CRYSTALS!', kode: [{ code: "HAPPYHOLIDAYS", reward: "100 CRYSTALS" }] },
+    { game: "junk-mechanics", nama: "Junk Mechanics", grup: "461748520", post: "be0c7d64-a64f-460d-a52c-c8274a07e422", waktu: "2026-12-26T19:17:30Z", teks: "NEW CODES\nHOLIDAYS\nHAPPYXMAS", kode: [{ code: "HOLIDAYS" }, { code: "HAPPYXMAS" }] },
   ].map(({ nama, grup, post, ...e }) => ({ platform: "roblox", server: `${nama} (grup Roblox)`, url: `https://www.roblox.com/communities/${grup}/x#!/announcements/${post}`, dariTeks: true, ...e })),
   // Deskripsi resmi game di Roblox, dicocokkan dengan teks utuhnya 26 Des 2026. Tanpa url, supaya di situs tetap disebut "deskripsi resmi".
   ...[
