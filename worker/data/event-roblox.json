@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T12:28:22.489Z",
+ "updatedAt": "2026-12-28T13:06:44.605Z",
  "v": 1,
  "jadwal": {
   "1-anime-speed": [
@@ -924,6 +924,14 @@
     "akhir": "2027-01-10T16:30:45.453Z"
    }
   ],
+  "drag-drive-simulator": [
+   {
+    "id": "6710460391507493464",
+    "judul": "XMAS NEW YEAR EVENT!",
+    "mulai": "2026-12-29T03:00:23.972Z",
+    "akhir": "2027-01-31T05:00:23.972Z"
+   }
+  ],
   "dragon-adventures": [
    {
     "id": "6468389892331274837",
@@ -1532,14 +1540,6 @@
     "judul": "Winter update pt 2",
     "mulai": "2026-12-28T23:00:58.625Z",
     "akhir": "2027-01-02T04:00:58.625Z"
-   }
-  ],
-  "moodeng-fruit": [
-   {
-    "id": "1083052892377711241",
-    "judul": "Christmas Update",
-    "mulai": "2026-12-28T12:30:22.066Z",
-    "akhir": "2027-01-02T16:10:22.066Z"
    }
   ],
   "motorcycle-racing": [
@@ -2216,14 +2216,6 @@
     "judul": "Barcelona 2015 MSN",
     "mulai": "2027-01-02T20:00:59.050Z",
     "akhir": "2027-01-02T21:00:59.050Z"
-   }
-  ],
-  "solve-the-cube": [
-   {
-    "id": "4739266303651611320",
-    "judul": "NEW EVENT!",
-    "mulai": "2026-12-28T12:49:49.370Z",
-    "akhir": "2026-12-30T13:49:49.370Z"
    }
   ],
   "sonic-speed-simulator": [
@@ -5230,6 +5222,14 @@
     "akhir": "2027-02-01T11:45:05.904Z"
    }
   ],
+  "moodeng-fruit": [
+   {
+    "id": "1083052892377711241",
+    "judul": "Christmas Update",
+    "mulai": "2026-12-28T12:30:22.066Z",
+    "akhir": "2027-01-02T16:10:22.066Z"
+   }
+  ],
   "mugen": [
    {
     "id": "7872045379773137532",
@@ -6516,6 +6516,14 @@
     "judul": "「Ado’s TAKEOVER」",
     "mulai": "2026-11-28T08:00:10.358Z",
     "akhir": "2027-01-23T07:59:10.358Z"
+   }
+  ],
+  "solve-the-cube": [
+   {
+    "id": "4739266303651611320",
+    "judul": "NEW EVENT!",
+    "mulai": "2026-12-28T12:49:49.370Z",
+    "akhir": "2026-12-30T13:49:49.370Z"
    }
   ],
   "sonic-speed-simulator": [

@@ -1,13 +1,21 @@
 {
- "updatedAt": "2026-12-28T12:20:03.608Z",
+ "updatedAt": "2026-12-28T13:05:17.290Z",
  "v": 1,
  "grup": {
+  "25": {
+   "baca": "2026-12-28T13:01:24.549Z",
+   "tertutup": true
+  },
   "2613928": {
    "baca": "2026-12-28T11:01:26.632Z",
    "tertutup": true
   },
   "2650756": {
    "baca": "2026-12-28T08:23:05.219Z"
+  },
+  "2684297": {
+   "baca": "2026-12-28T13:01:24.549Z",
+   "tertutup": true
   },
   "2726951": {
    "baca": "2026-12-28T12:01:33.208Z",
@@ -43,6 +51,19 @@
   "3250407": {
    "baca": "2026-12-28T11:32:25.392Z",
    "akhir": "2026-02-27T17:59:51.791Z"
+  },
+  "3519819": {
+   "baca": "2026-12-28T13:01:24.549Z",
+   "tertutup": true
+  },
+  "3755133": {
+   "baca": "2026-12-28T13:01:24.549Z",
+   "lain": [],
+   "nama": [
+    "Dave's Vision(2020 RDC GameJam)"
+   ],
+   "daftarPada": "2026-12-28T13:01:24.549Z",
+   "akhir": "2026-12-28T04:57:00.458Z"
   },
   "3955051": {
    "baca": "2026-12-28T11:01:26.632Z",
@@ -85,6 +106,9 @@
    ],
    "daftarPada": "2026-12-28T11:01:26.632Z",
    "akhir": "2026-12-26T16:39:57.571Z"
+  },
+  "4457057": {
+   "baca": "2026-12-28T13:01:24.549Z"
   },
   "4467593": {
    "baca": "2026-12-28T09:01:36.791Z",
@@ -129,6 +153,10 @@
    "daftarPada": "2026-12-28T08:23:05.219Z",
    "akhir": "2026-12-23T21:59:54.237Z"
   },
+  "4500740": {
+   "baca": "2026-12-28T13:01:24.549Z",
+   "akhir": "2026-12-19T20:48:15.923Z"
+  },
   "4516149": {
    "baca": "2026-12-28T12:01:33.208Z"
   },
@@ -151,6 +179,9 @@
   "4698921": {
    "baca": "2026-12-28T08:23:05.219Z",
    "akhir": "2026-09-13T04:17:36.461Z"
+  },
+  "4800422": {
+   "baca": "2026-12-28T13:01:24.549Z"
   },
   "4909558": {
    "baca": "2026-12-28T11:32:25.392Z",
@@ -265,6 +296,9 @@
    "baca": "2026-12-28T11:01:26.632Z",
    "akhir": "2025-10-31T02:54:08.851Z"
   },
+  "6769949": {
+   "baca": "2026-12-28T13:01:24.549Z"
+  },
   "7450839": {
    "baca": "2026-12-28T09:01:36.791Z"
   },
@@ -279,6 +313,13 @@
   "9482918": {
    "baca": "2026-12-28T11:32:25.392Z",
    "akhir": "2026-10-26T22:11:55.468Z"
+  },
+  "9683893": {
+   "baca": "2026-12-28T13:01:24.549Z",
+   "lain": [],
+   "nama": [],
+   "daftarPada": "2026-12-28T13:01:24.549Z",
+   "akhir": "2026-12-24T00:11:45.454Z"
   },
   "9950771": {
    "baca": "2026-12-28T08:23:05.219Z",
@@ -307,6 +348,10 @@
    ],
    "daftarPada": "2026-12-28T12:16:08.722Z",
    "akhir": "2026-12-26T06:23:53.929Z"
+  },
+  "10627495": {
+   "baca": "2026-12-28T13:01:24.549Z",
+   "akhir": "2026-07-26T15:43:04.623Z"
   },
   "10884667": {
    "baca": "2026-12-28T08:23:05.219Z",
@@ -438,6 +483,10 @@
   "17140361": {
    "baca": "2026-12-28T10:01:30.531Z"
   },
+  "17315020": {
+   "baca": "2026-12-28T13:01:24.549Z",
+   "akhir": "2026-12-19T18:06:34.417Z"
+  },
   "17376821": {
    "baca": "2026-12-28T11:32:25.392Z",
    "lain": [],
@@ -470,6 +519,9 @@
   "33138186": {
    "baca": "2026-12-28T12:01:33.208Z",
    "akhir": "2026-12-06T00:02:11.531Z"
+  },
+  "33304671": {
+   "baca": "2026-12-28T13:01:24.549Z"
   },
   "33449091": {
    "baca": "2026-12-28T11:32:25.392Z",
@@ -506,12 +558,18 @@
    "daftarPada": "2026-12-28T12:16:08.722Z",
    "akhir": "2026-12-23T14:31:28.486Z"
   },
+  "34208109": {
+   "baca": "2026-12-28T13:01:24.549Z"
+  },
   "34258454": {
    "baca": "2026-12-28T11:32:25.392Z",
    "lain": [],
    "nama": [],
    "daftarPada": "2026-12-28T11:32:25.392Z",
    "akhir": "2026-12-26T19:45:17.333Z"
+  },
+  "34323581": {
+   "baca": "2026-12-28T13:01:24.549Z"
   },
   "34341414": {
    "baca": "2026-12-28T12:01:33.208Z"
@@ -555,6 +613,9 @@
   "34736529": {
    "baca": "2026-12-28T10:01:30.531Z",
    "akhir": "2026-07-09T17:49:35.019Z"
+  },
+  "34761390": {
+   "baca": "2026-12-28T13:01:24.549Z"
   },
   "34791999": {
    "baca": "2026-12-28T08:23:05.219Z"
@@ -614,6 +675,9 @@
    "daftarPada": "2026-12-28T11:01:26.632Z",
    "akhir": "2026-12-24T13:13:13.520Z"
   },
+  "35706237": {
+   "baca": "2026-12-28T13:01:24.549Z"
+  },
   "35791831": {
    "baca": "2026-12-28T11:32:25.392Z"
   },
@@ -626,12 +690,22 @@
   "35930951": {
    "baca": "2026-12-28T11:01:26.632Z"
   },
+  "36015593": {
+   "baca": "2026-12-28T13:01:24.549Z"
+  },
   "36061010": {
    "baca": "2026-12-28T09:01:36.791Z"
+  },
+  "36067545": {
+   "baca": "2026-12-28T13:01:24.549Z"
   },
   "36075047": {
    "baca": "2026-12-28T09:01:36.791Z",
    "akhir": "2026-05-17T02:25:02.804Z"
+  },
+  "36088992": {
+   "baca": "2026-12-28T13:01:24.549Z",
+   "akhir": "2026-11-15T21:41:21.126Z"
   },
   "43749958": {
    "baca": "2026-12-28T11:32:25.392Z",
@@ -651,6 +725,13 @@
   "55095392": {
    "baca": "2026-12-28T11:01:26.632Z",
    "akhir": "2026-12-14T19:01:19.181Z"
+  },
+  "68667455": {
+   "baca": "2026-12-28T13:01:24.549Z",
+   "lain": [],
+   "nama": [],
+   "daftarPada": "2026-12-28T13:01:24.549Z",
+   "akhir": "2026-12-27T07:52:12.309Z"
   },
   "73856425": {
    "baca": "2026-12-28T12:16:08.722Z",
@@ -694,6 +775,9 @@
   "93320823": {
    "baca": "2026-12-28T09:01:36.791Z",
    "akhir": "2026-08-07T21:52:30.210Z"
+  },
+  "100297545": {
+   "baca": "2026-12-28T13:01:24.549Z"
   },
   "103629467": {
    "baca": "2026-12-28T10:01:30.531Z"
@@ -793,6 +877,10 @@
    "daftarPada": "2026-12-28T12:01:33.208Z",
    "akhir": "2026-12-26T15:18:14.933Z"
   },
+  "200588528": {
+   "baca": "2026-12-28T13:01:24.549Z",
+   "akhir": "2026-09-26T19:41:38.173Z"
+  },
   "202809692": {
    "baca": "2026-12-28T09:01:36.791Z",
    "akhir": "2026-10-02T22:36:17.481Z"
@@ -841,9 +929,16 @@
   "280410213": {
    "baca": "2026-12-28T12:16:08.722Z"
   },
+  "283525855": {
+   "baca": "2026-12-28T13:01:24.549Z",
+   "akhir": "2026-11-20T03:05:38.975Z"
+  },
   "295243602": {
    "baca": "2026-12-28T11:01:26.632Z",
    "akhir": "2026-12-18T21:31:29.594Z"
+  },
+  "321320844": {
+   "baca": "2026-12-28T13:01:24.549Z"
   },
   "328149518": {
    "baca": "2026-12-28T09:01:36.791Z"
@@ -900,7 +995,7 @@
    "akhir": "2026-12-03T23:36:20.725Z"
   },
   "384199583": {
-   "baca": "2026-12-28T12:16:08.722Z",
+   "baca": "2026-12-28T13:01:24.549Z",
    "lain": [],
    "nama": [
     "[W2🔥] +1 Firepower Per Click"
@@ -919,12 +1014,22 @@
    "baca": "2026-12-28T11:01:26.632Z",
    "akhir": "2026-11-22T15:29:25.685Z"
   },
+  "415288814": {
+   "baca": "2026-12-28T13:01:24.549Z",
+   "lain": [],
+   "nama": [],
+   "daftarPada": "2026-12-28T13:01:24.549Z",
+   "akhir": "2026-12-27T11:15:40.830Z"
+  },
   "416091513": {
    "baca": "2026-12-28T11:01:26.632Z",
    "lain": [],
    "nama": [],
    "daftarPada": "2026-12-28T09:01:36.791Z",
    "akhir": "2026-12-26T21:14:45.471Z"
+  },
+  "422827217": {
+   "baca": "2026-12-28T13:01:24.549Z"
   },
   "425964032": {
    "baca": "2026-12-28T08:23:05.219Z",
@@ -953,6 +1058,17 @@
    "baca": "2026-12-28T09:01:36.791Z",
    "akhir": "2026-12-08T02:17:25.095Z"
   },
+  "481869461": {
+   "baca": "2026-12-28T13:01:24.549Z",
+   "lain": [
+    "Patrol Sim"
+   ],
+   "nama": [
+    "Patrol Sim"
+   ],
+   "daftarPada": "2026-12-28T13:01:24.549Z",
+   "akhir": "2026-12-25T17:08:01.756Z"
+  },
   "488270457": {
    "baca": "2026-12-28T10:01:30.531Z",
    "akhir": "2026-12-02T07:52:28.972Z"
@@ -972,6 +1088,9 @@
    "nama": [],
    "daftarPada": "2026-12-28T12:01:33.208Z",
    "akhir": "2026-12-26T15:02:46.736Z"
+  },
+  "511997276": {
+   "baca": "2026-12-28T13:01:24.549Z"
   },
   "517830125": {
    "baca": "2026-12-28T12:16:08.722Z",
@@ -1020,8 +1139,16 @@
    "daftarPada": "2026-12-28T09:01:36.791Z",
    "akhir": "2026-12-23T18:45:59.264Z"
   },
+  "594010146": {
+   "baca": "2026-12-28T13:01:24.549Z",
+   "akhir": "2026-10-16T10:58:21.886Z"
+  },
   "611551889": {
    "baca": "2026-12-28T10:01:30.531Z"
+  },
+  "641107200": {
+   "baca": "2026-12-28T13:01:24.549Z",
+   "akhir": "2026-11-28T12:17:21.517Z"
   },
   "652039724": {
    "baca": "2026-12-28T09:01:36.791Z"
@@ -1132,9 +1259,17 @@
   "856296418": {
    "baca": "2026-12-28T12:01:33.208Z"
   },
+  "861815326": {
+   "baca": "2026-12-28T13:01:24.549Z",
+   "akhir": "2026-12-21T00:48:44.048Z"
+  },
   "874427664": {
    "baca": "2026-12-28T11:32:25.392Z",
    "akhir": "2026-08-07T19:58:09.615Z"
+  },
+  "881522730": {
+   "baca": "2026-12-28T13:01:24.549Z",
+   "akhir": "2026-11-29T03:26:25.585Z"
   },
   "882255454": {
    "baca": "2026-12-28T11:32:25.392Z",
@@ -1179,6 +1314,10 @@
    "baca": "2026-12-28T08:23:05.219Z",
    "akhir": "2026-12-19T19:46:24.434Z"
   },
+  "942260693": {
+   "baca": "2026-12-28T13:01:24.549Z",
+   "akhir": "2026-10-27T00:28:46.631Z"
+  },
   "967343167": {
    "baca": "2026-12-28T10:01:30.531Z"
   },
@@ -1198,6 +1337,13 @@
   },
   "985559810": {
    "baca": "2026-12-28T09:01:36.791Z"
+  },
+  "997943525": {
+   "baca": "2026-12-28T13:01:24.549Z",
+   "lain": [],
+   "nama": [],
+   "daftarPada": "2026-12-28T13:01:24.549Z",
+   "akhir": "2026-12-26T16:24:37.394Z"
   },
   "1003191484": {
    "baca": "2026-12-28T08:23:05.219Z"
@@ -1522,6 +1668,57 @@
   },
   {
    "p": {
+    "id": "1586652909914212886",
+    "waktu": "2026-12-27T07:52:12.309Z",
+    "game": "build-a-mosque",
+    "platform": "roblox",
+    "server": "[EVENT🛠️] Build a Mosque 🕌 (grup Roblox)",
+    "situs": true,
+    "grup": true,
+    "url": "https://www.roblox.com/communities/68667455/x#!/announcements/d19c5de8-a24c-4d32-8226-12f1e73152ac",
+    "cuplikan": "GRAND MOSQUE EVENT IS HERE! 🕌 THE GRAND MOSQUE EVENT IS LIVE! Build a giant mosque together with other players in Build A Mosque! 🔥 🎮 PLAY NOW: https://www.roblox.com/games/124633116186246 🧱 BUILD TOGETHER Pick up bricks, drive them across the bridge, and build! A new mosque starts every hour at",
+    "kode": []
+   },
+   "teks": "GRAND MOSQUE EVENT IS HERE!\n🕌 THE GRAND MOSQUE EVENT IS LIVE!\nBuild a giant mosque together with other players in Build A Mosque! 🔥\n🎮 PLAY NOW:\nhttps://www.roblox.com/games/124633116186246\n🧱 BUILD TOGETHER\nPick up bricks, drive them across the bridge, and build!\nA new mosque starts every hour at minute 30.\n🤲 PRAY TOGETHER\nFinish the mosque, make wudhu, call the adhan, and join the prayer!\n🏆 WHAT'S NEW\nNew Grand Mosque Island\nBuilder levels and daily missions\nCash and Nur rewards\nTop 10 builders leaderboard\n🔓 Unlocks at Rebirth 2\n⏰ 7 days only! Ends January 2, 17:22 UTC\n🚗 Bring your friends and start building!\nThank you for playing Build A Mosque! 💚"
+  },
+  {
+   "p": {
+    "id": "1585824157558664317",
+    "waktu": "2026-12-25T00:59:02.350Z",
+    "game": "build-a-mosque",
+    "platform": "roblox",
+    "server": "[EVENT🛠️] Build a Mosque 🕌 (grup Roblox)",
+    "situs": true,
+    "grup": true,
+    "url": "https://www.roblox.com/communities/68667455/x#!/announcements/d10cb832-e4b4-486e-b3ae-ead9c0ac6673",
+    "cuplikan": "GOLDEN REBIRTH + MORE REBIRTHS! ✨ GOLDEN REBIRTH + MORE REBIRTHS ARE HERE! A brand new progression update has arrived in Build A Mosque! 🔥 🎮 PLAY NOW: https://www.roblox.com/games/124633116186246 🟡 GOLDEN REBIRTH Discover the brand new Golden Rebirth! Reach a new milestone in your rebirth journey",
+    "kode": []
+   },
+   "teks": "GOLDEN REBIRTH + MORE REBIRTHS!\n✨ GOLDEN REBIRTH + MORE REBIRTHS ARE HERE!\nA brand new progression update has arrived in Build A Mosque! 🔥\n🎮 PLAY NOW:\nhttps://www.roblox.com/games/124633116186246\n🟡 GOLDEN REBIRTH\nDiscover the brand new Golden Rebirth!\nReach a new milestone in your rebirth journey.\nKeep progressing and unlock greater achievements!\n🔁 MORE REBIRTHS\nMore Rebirth levels are now available!\nPush your progress further than ever before.\nKeep rebirthing and become one of the top players!\n🏆 WHAT'S NEW\nNew Golden Rebirth progression\nAdditional Rebirth levels\nMore goals to achieve and rewards to unlock!\n🏠 Jump into Build A Mosque, upgrade your mosque, and start your next rebirth journey!\nThank you for playing Build A Mosque! 💚"
+  },
+  {
+   "p": {
+    "id": "1584761968148564030",
+    "waktu": "2026-12-22T02:38:16.660Z",
+    "game": "build-a-mosque",
+    "platform": "roblox",
+    "server": "[EVENT🛠️] Build a Mosque 🕌 (grup Roblox)",
+    "situs": true,
+    "grup": true,
+    "url": "https://www.roblox.com/communities/68667455/x#!/announcements/56c964fb-d073-45d0-bfd2-3ba64fd55683",
+    "cuplikan": "🛡️ SECURITY UPDATE is here! New code: SECURITY 🚨 Thieves are after your donations... time to hire a Security Guard! 🎮 PLAY NOW: https://www.roblox.com/games/124633116186246 🛡️ NEW • Build your own Security Post (Rebirth 2, after the Vehicle Store) • Hire a Security Guard who stops thieves before",
+    "kode": [
+     {
+      "code": "SECURITY",
+      "reward": "25 Nur + 1 Legendary Wall + 1 Legendary Lamp + 1 Cash Boost",
+      "endsAt": null
+     }
+    ]
+   },
+   "teks": "🛡️ SECURITY UPDATE is here! New code: SECURITY\n🚨 Thieves are after your donations... time to hire a Security Guard!\n🎮 PLAY NOW: https://www.roblox.com/games/124633116186246\n🛡️ NEW\n• Build your own Security Post (Rebirth 2, after the Vehicle Store)\n• Hire a Security Guard who stops thieves before they take your cash\n• New uniforms for every worker\n• Customize the colors of your Security Post and Worker House\n• Bigger daily rewards, with a Cat Box on Day 7\n💸 LOWER PRICES\n• VIP, 2X Cash, 2X Nur, 2X Speed and Night Keeper\n• All permanent workers, and the Full Team now includes the Security Guard\n• Vehicles\n• Free Build items\n🎁 NEW CODE: SECURITY\n25 Nur + 1 Legendary Wall + 1 Legendary Lamp + 1 Cash Boost\n(Open the Shop and scroll down to Codes)\n🕌 Jump in and protect your mosque!\nThank you for playing Build A Mosque 💚"
+  },
+  {
+   "p": {
     "id": "1585362256177517580",
     "waktu": "2026-12-23T18:23:36.479Z",
     "game": "car-crushers-2",
@@ -1612,6 +1809,21 @@
     ]
    },
    "teks": "🎅 MERRY CHRISTMAS! New Code Inside 🎄\nMerry Christmas everyone! 🍪❤️\n☕ FREE CODE: HOTCOCOA for 2 spins\n🎅 Santa's Night is still on: catch Santa's presents all day today!\n🎁 Open your free present every day until Jan 1\n🔥 50 NEW TOYS drop on Jan 2, follow the event so you don't miss it 👀"
+  },
+  {
+   "p": {
+    "id": "1586419476281265765",
+    "waktu": "2026-12-26T16:24:37.394Z",
+    "game": "cowboy-duels",
+    "platform": "roblox",
+    "server": "[🎄] Cowboys VS Sheriffs DUELS (grup Roblox)",
+    "situs": true,
+    "grup": true,
+    "url": "https://www.roblox.com/communities/997943525/x#!/announcements/a94a997e-12db-4cb1-93fe-7f499a2f728f",
+    "cuplikan": "NEW UPDATE # 💀 BATTLE PASS SEASON 3 & MUSEUM UPDATE! ## ✨ New Content Battle Pass Season 3 is here with 40 tiers! Unlock the Cactus set on the Free track and the Dynamite set on the Plus track. Each set includes a gun, knife, lasso, kill effect and title. Ends February 6. Unlock eight new Battle Pa",
+    "kode": []
+   },
+   "teks": "NEW UPDATE\n# 💀 BATTLE PASS SEASON 3 & MUSEUM UPDATE!\n## ✨ New Content\nBattle Pass Season 3 is here with 40 tiers! Unlock the Cactus set on the Free track and the Dynamite set on the Plus track. Each set includes a gun, knife, lasso, kill effect and title. Ends February 6.\nUnlock eight new Battle Pass emotes: Too Easy, Facepalm, Where You At?, Talk to the Hand, Dab, Take the L, Go to Sleep and Meditate.\nNew limited Blood Skeleton set includes a gun, knife, lasso and kill effect, with a 10% chance to get the Soulfire Skeleton variant. Ends January 2.\nNew limited Hood set includes a gun, knife, lasso and kill effect, with a 10% chance to get Blue Hood and a 1% chance to get Obsidian Hood. Ends January 2.\nBoth full sets also give 100 Diamonds and an exclusive title: Soul Reaper or Block Boss.\nNew indoor map: Museum!"
   },
   {
    "p": {
@@ -1748,6 +1960,78 @@
     ]
    },
    "teks": "New code\nNew code to use: CHRISTMAS\nTo claim $300 on the game !"
+  },
+  {
+   "p": {
+    "id": "1586704116162789143",
+    "waktu": "2026-12-27T11:15:40.830Z",
+    "game": "dream-car-collection",
+    "platform": "roblox",
+    "server": "[💎X2] 💭Dream Car Collection (grup Roblox)",
+    "situs": true,
+    "grup": true,
+    "url": "https://www.roblox.com/communities/415288814/x#!/announcements/f6adb503-6658-4005-9f57-7bbe01f25cfd",
+    "cuplikan": "🔥🏎️ NEW CARS AND CRATE ON WEDNESDAY 🔥 Sorry for the delay, my boi cookie is still super sick rip 😭🙏 🎁Use Code CODE15 for a codespin! Hope you guys are enjoying the holidays!",
+    "kode": [
+     {
+      "code": "CODE15",
+      "reward": "codespin",
+      "endsAt": null
+     }
+    ]
+   },
+   "teks": "🔥🏎️ NEW CARS AND CRATE ON WEDNESDAY 🔥\nSorry for the delay, my boi cookie is still super sick rip 😭🙏\n\n 🎁Use Code CODE15 for a codespin! \n\nHope you guys are enjoying the holidays!"
+  },
+  {
+   "p": {
+    "id": "1586006970597477474",
+    "waktu": "2026-12-25T13:05:28.375Z",
+    "game": "dream-car-collection",
+    "platform": "roblox",
+    "server": "[💎X2] 💭Dream Car Collection (grup Roblox)",
+    "situs": true,
+    "grup": true,
+    "url": "https://www.roblox.com/communities/415288814/x#!/announcements/c975e937-c8e6-4dc4-9eb4-aafd0a96fbaa",
+    "cuplikan": "🚨🎄 USE CODE CHRISTMAS FOR A FREE GAMEPASS!🚨 🍀 Enjoy all the multipliers and luck for today! I hope you all have a great Christmas and happy holidays! Have fun 👋👋",
+    "kode": [
+     {
+      "code": "CHRISTMAS",
+      "reward": "FREE GAMEPASS",
+      "endsAt": null
+     }
+    ]
+   },
+   "teks": "🚨🎄 USE CODE CHRISTMAS FOR A FREE GAMEPASS!🚨\n🍀 Enjoy all the multipliers and luck for today! \n\nI hope you all have a great Christmas and happy holidays! \nHave fun 👋👋"
+  },
+  {
+   "p": {
+    "id": "1585641619401831492",
+    "waktu": "2026-12-24T12:53:41.862Z",
+    "game": "dream-car-collection",
+    "platform": "roblox",
+    "server": "[💎X2] 💭Dream Car Collection (grup Roblox)",
+    "situs": true,
+    "grup": true,
+    "url": "https://www.roblox.com/communities/415288814/x#!/announcements/08014ee4-01f9-438c-b8b5-2ad6226dbfbb",
+    "cuplikan": "🚨 WSP👋, ADMIN ABUSE + UPDATE FOR CHRISTMAS EVE TODAY! 🔥🔥 🍀INSANE LUCK MULTIPLIERS 🔁NEW REBIRTHS / UPGRADES 🏎️NEW CARS + ??? CONTAINER 🎄Merry Christmas y'all! I will give you guys a gift tomorrow! 🎁💖",
+    "kode": []
+   },
+   "teks": "🚨 WSP👋, ADMIN ABUSE + UPDATE FOR CHRISTMAS EVE TODAY! 🔥🔥\n🍀INSANE LUCK MULTIPLIERS\n🔁NEW REBIRTHS / UPGRADES \n🏎️NEW CARS + ??? CONTAINER \n \n🎄Merry Christmas y'all!\nI will give you guys a gift tomorrow! 🎁💖"
+  },
+  {
+   "p": {
+    "id": "1584800025920877610",
+    "waktu": "2026-12-22T05:09:30.340Z",
+    "game": "dream-car-collection",
+    "platform": "roblox",
+    "server": "[💎X2] 💭Dream Car Collection (grup Roblox)",
+    "situs": true,
+    "grup": true,
+    "url": "https://www.roblox.com/communities/415288814/x#!/announcements/b1117013-0ecc-4f2f-bc1c-160ce0299383",
+    "cuplikan": "🚨🍀 X5 SECRET LUCK + MORE OUT ONLY FOR 24 HOURS Sorry for delaying the last update, I was sick :( CHRISTMAS EVE EVENT + UPDATE IS SOON! (promise its happening lol) MERRY CHRISTMAS 🎄💝",
+    "kode": []
+   },
+   "teks": "🚨🍀 X5 SECRET LUCK + MORE OUT ONLY FOR 24 HOURS\nSorry for delaying the last update, I was sick :( \n\nCHRISTMAS EVE EVENT + UPDATE IS SOON!\n(promise its happening lol)\n\nMERRY CHRISTMAS 🎄💝"
   },
   {
    "p": {
@@ -2144,6 +2428,21 @@
   },
   {
    "p": {
+    "id": "1585449870889285073",
+    "waktu": "2026-12-24T00:11:45.454Z",
+    "game": "pressure",
+    "platform": "roblox",
+    "server": "[❄️UPDATE] Pressure (grup Roblox)",
+    "situs": true,
+    "grup": true,
+    "url": "https://www.roblox.com/communities/9683893/x#!/announcements/ca5a1d89-5b0b-4447-91b3-2eaa79bc2399",
+    "cuplikan": "📋 🎁🎄 FROZEN ECHOES: PRESENT & FUTURE The Blacksite has frozen over! Echoes Present & Yet to come are here. They call, they scream, they yell for your attention. Will you heed their call?",
+    "kode": []
+   },
+   "teks": "📋 🎁🎄 FROZEN ECHOES: PRESENT & FUTURE\nThe Blacksite has frozen over! Echoes Present & Yet to come are here. They call, they scream, they yell for your attention. Will you heed their call?"
+  },
+  {
+   "p": {
     "id": "1586419001738411114",
     "waktu": "2026-12-26T16:22:44.254Z",
     "game": "pull-a-seed",
@@ -2388,6 +2687,21 @@
     "kode": []
    },
    "teks": "CHRISTMAS UPDATE!\nMerry Christmas from the team! Hope you all have an amazing holidays and a happy new year!\n\nNEW LIMITED TACKLES AND GOLD PACKS EVERYDAY! MAKE SURE TO CHECK IN! :)\nNEW YEARS QUEST AT 12/31 WITH UNIQUE REWARDS!"
+  },
+  {
+   "p": {
+    "id": "1586971207881354938",
+    "waktu": "2026-12-28T04:57:00.458Z",
+    "game": "the-wild-west",
+    "platform": "roblox",
+    "server": "The Wild West (grup Roblox)",
+    "situs": true,
+    "grup": true,
+    "url": "https://www.roblox.com/communities/3755133/x#!/announcements/9487075e-8e84-41dc-92af-fdda6dca7661",
+    "cuplikan": "Update 4.6: Frozen Knights is live! MERRY CHRISTMAS! The day has come, The Horned Judge has broken free from his frozen imprisonment and reclaimed his castle of terror! Worst of all, Santa is missing! The valiant cowboys of Bronze City must venture forth and siege the gates of Krampus's castle and d",
+    "kode": []
+   },
+   "teks": "Update 4.6: Frozen Knights is live!\nMERRY CHRISTMAS! The day has come, The Horned Judge has broken free from his frozen imprisonment and reclaimed his castle of terror!\n\nWorst of all, Santa is missing! The valiant cowboys of Bronze City must venture forth and siege the gates of Krampus's castle and discover the truth behind what happened to Santa. Be warned, Krampus is not alone, his castle is guarded by an army of Goblins and evil-doers!\n\nThere's plenty of gifts to rescue and rewards to be given, happy hunting!"
   },
   {
    "p": {
