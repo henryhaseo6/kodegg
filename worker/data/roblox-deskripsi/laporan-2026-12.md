@@ -7398,3 +7398,35 @@ Versi 2026-12-28 14:33 UTC · berubah +1/−1 baris
 Kode: tidak ada
 Catatan AI: Deskripsi hanya menyebut nama event (XMAS 26) dan ajakan join grup tanpa kode yang bisa diketik, jadi tidak ada kode yang diambil.
 
+## 2026-12-28 16:07 UTC — API (claude-haiku-5-5)
+Dibaca 3 deskripsi · 2 kode · 1 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **260KLIKES** · CRAZY 8 Ball — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### CRAZY 8 Ball · 6471 pemain · [deskripsi](https://www.roblox.com/games/107430170196919/)
+Versi 2026-12-28 16:01 UTC · berubah +4/−4 baris
+  + `THANK YOU FOR 260K LIKES!`
+  + `🎟️ USE CODE “260KLIKES” FOR 5 FREE SPINS + A MYSTERY BLOCK!`
+  + `🔓 NEXT CODE AT 280K LIKES!`
+  + `Still working code: 240KLIKES`
+  − `THANK YOU FOR 240K LIKES!`
+  − `🎟️ USE CODE “240KLIKES” FOR 5 FREE SPINS + $5,000!`
+  − `🔓 NEXT CODE AT 260K LIKES!`
+  − `Still working code: 220KLIKES`
+Kode:
+- BARU · **260KLIKES** — hadiah: 5 FREE SPINS + A MYSTERY BLOCK — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **240KLIKES** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+Catatan AI: 240KLIKES disebut sebagai kode yang masih berlaku (Still working code) tanpa keterangan hadiah. NEXT CODE AT 280K LIKES adalah target like, bukan kode.
+
+### Link Start · 2840 pemain · [deskripsi](https://www.roblox.com/games/126607615038559/)
+Versi 2026-12-28 16:01 UTC · berubah +1/−0 baris
+  + `NEXT CODE AT 50K LIKES!`
+Kode: tidak ada
+Catatan AI: NEXT CODE AT 50K LIKES adalah target like, bukan kode yang bisa diketik. Tidak ada kode lain dalam deskripsi.
+
+### Murder Mittens · 136 pemain · [deskripsi](https://www.roblox.com/games/130142044100438/)
+Versi 2026-12-28 16:01 UTC · game baru dipantau / potret pertama
+Kode: tidak ada
+Catatan AI: New code at 30K likes adalah target like, bukan kode. Tombol NOTIFY tidak diambil karena merupakan tombol UI, bukan kode redeem.
+

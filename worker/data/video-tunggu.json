@@ -1,144 +1,67 @@
 {
  "v": 1,
  "game": {
-  "roblox:1-stand-evolution": {
-   "nama": "+1 Stand Evolution",
-   "slug": "1-stand-evolution",
-   "pemain": 3086,
+  "roblox:crazy-8-ball": {
+   "nama": "CRAZY 8 Ball",
+   "slug": "crazy-8-ball",
+   "pemain": 6471,
    "jenis": "baru",
-   "sejak": "2026-12-28T14:38:56.163Z",
+   "sejak": "2026-12-28T16:07:48.207Z",
    "kode": [
     {
-     "code": "WORLD4",
-     "reward": null,
+     "code": "260KLIKES",
+     "reward": "5 FREE SPINS + A MYSTERY BLOCK",
      "baru": true,
-     "s": "125e48ad0b",
+     "resmi": true,
+     "s": "3ac27d07c2",
      "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "resmi": []
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "🎱 Not your average game of billiards... use CRAZY abilities to beat your opponents! 🎱\n\nTHANK YOU FOR 260K LIKES!\n🎟️ USE CODE “260KLIKES” FOR 5 FREE SPINS + A MYSTERY BLOCK!\n🔓 NEXT CODE AT 280K LIKES!\n\nStill working code: 240KLIKES\n\n❄️ SEASON 2: WINTER IS HERE! 17 LIMITED CUES until JANUARY 12!\n🎄 CHRISTMAS CALENDAR: a door every day! Open all 14 for the Christmas Tree Cue!\n📋 NEW DAILY + WEE…"
+       }
+      ]
      }
     },
     {
-     "code": "QOL",
-     "reward": "Likely rewards: DIO Coins",
-     "baru": true,
-     "s": "6a05183894",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "Likely rewards: DIO Coins",
-      "resmi": []
-     }
+     "code": "ROOFTOP",
+     "reward": "2,500 Cash",
+     "s": "bda405e2b7",
+     "putusan": "ok"
     },
     {
-     "code": "WORLD3",
-     "reward": null,
-     "s": "35449a18c5",
+     "code": "8BALL",
+     "reward": "2,500 Cash",
+     "s": "85d748fbc5",
+     "putusan": "ok"
+    },
+    {
+     "code": "FREESPINS",
+     "reward": "5 Ability Spins",
+     "s": "a445b927f8",
+     "putusan": "ok"
+    },
+    {
+     "code": "RELEASE",
+     "reward": "3 Ability Spins",
+     "s": "0a0a7490cf",
+     "putusan": "ok"
+    },
+    {
+     "code": "WELCOME",
+     "reward": "5,000 Cash",
+     "s": "8c76b94fc2",
      "putusan": "ok"
     }
    ],
    "titip": [
     {
-     "code": "WORLD4",
-     "reward": "",
-     "denSejak": "2026-12-28T14:25:19.655Z",
-     "firstSeenAt": "2026-12-28T14:33:01.553Z",
-     "lemah": true,
-     "date": "2026-12-28T14:25:19.655Z"
-    },
-    {
-     "code": "QOL",
-     "reward": "Likely rewards: DIO Coins",
-     "denSejak": "2026-12-28T01:22:17.175Z",
-     "firstSeenAt": "2026-12-28T02:02:01.281Z",
-     "lemah": true,
-     "date": "2026-12-28T01:22:17.175Z"
-    }
-   ]
-  },
-  "roblox:the-woods": {
-   "nama": "The Woods",
-   "slug": "the-woods",
-   "pemain": 3136,
-   "jenis": "susulan",
-   "sejak": "2026-12-28T15:15:09.023Z",
-   "kode": [
-    {
-     "code": "3k",
-     "reward": null,
+     "code": "260KLIKES",
+     "reward": "5 FREE SPINS + A MYSTERY BLOCK",
+     "firstSeenAt": "2026-12-28T16:01:58.755Z",
      "resmi": true,
-     "s": "fbc0040bd5",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "The Woods #announcements (dimasukkan manual)",
-        "waktu": "2026-12-24T17:45:31Z",
-        "url": "https://discord.com/channels/1563026875016544287/1563044810145931364/1585715058447614268",
-        "teks": "New Code: 3k and this is the final one"
-       }
-      ]
-     }
-    },
-    {
-     "code": "2K6K",
-     "reward": "2,000 Credits + Color Crate + Gun Skin Crate",
-     "resmi": true,
-     "s": "9282a3184c",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "The Woods #codes (dimasukkan manual)",
-        "waktu": "2026-12-24T17:00:43Z",
-        "url": "https://discord.com/channels/1563026875016544287/1579264971148234752/1585703785747980360",
-        "teks": "NEW CODES\n2K6K - 2,000 Credits + Color Crate + Gun Skin Crate\nXMAS - 1,500 Credits + Color Crate + Gun Skin Crate\nTELEKINESIS - 1,000 Credits + Gun Skin Crate\nRedeem in Menu > Codes"
-       }
-      ]
-     }
-    },
-    {
-     "code": "XMAS",
-     "reward": "1,500 Credits + Color Crate + Gun Skin Crate",
-     "resmi": true,
-     "s": "3ff38c55f9",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "The Woods #codes (dimasukkan manual)",
-        "waktu": "2026-12-24T17:00:43Z",
-        "url": "https://discord.com/channels/1563026875016544287/1579264971148234752/1585703785747980360",
-        "teks": "NEW CODES\n2K6K - 2,000 Credits + Color Crate + Gun Skin Crate\nXMAS - 1,500 Credits + Color Crate + Gun Skin Crate\nTELEKINESIS - 1,000 Credits + Gun Skin Crate\nRedeem in Menu > Codes"
-       }
-      ]
-     }
-    },
-    {
-     "code": "TELEKINESIS",
-     "reward": "1,000 Credits + Gun Skin Crate",
-     "resmi": true,
-     "s": "9a67b9844d",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "The Woods #codes (dimasukkan manual)",
-        "waktu": "2026-12-24T17:00:43Z",
-        "url": "https://discord.com/channels/1563026875016544287/1579264971148234752/1585703785747980360",
-        "teks": "NEW CODES\n2K6K - 2,000 Credits + Color Crate + Gun Skin Crate\nXMAS - 1,500 Credits + Color Crate + Gun Skin Crate\nTELEKINESIS - 1,000 Credits + Gun Skin Crate\nRedeem in Menu > Codes"
-       }
-      ]
-     }
-    },
-    {
-     "code": "WHOA2KLIKES!",
-     "reward": "Likely rewards: 1 Color Crate, 7,500 Credits and 1 Gun Skin Crate",
-     "s": "3a9f657f9c",
-     "putusan": "ok"
+     "date": "2026-12-28T16:01:58.755Z"
     }
    ]
   }

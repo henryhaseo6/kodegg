@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T15:14:53.969Z",
+ "updatedAt": "2026-12-28T16:07:27.972Z",
  "v": 1,
  "jadwal": {
   "1-anime-speed": [
@@ -646,14 +646,6 @@
     "judul": "ADMIN ABUSE",
     "mulai": "2027-01-09T00:00:02.697Z",
     "akhir": "2027-01-10T08:00:02.697Z"
-   }
-  ],
-  "cast-for-fish": [
-   {
-    "id": "6729265248817251000",
-    "judul": "NEW YEAR’S EVENT",
-    "mulai": "2027-01-02T14:00:38.147Z",
-    "akhir": "2027-01-03T14:00:38.147Z"
    }
   ],
   "catch-and-tame": [
@@ -1518,6 +1510,14 @@
     "akhir": "2027-01-10T04:00:53.923Z"
    }
   ],
+  "meme-defense": [
+   {
+    "id": "8837200245115978361",
+    "judul": "UPDATE 1",
+    "mulai": "2027-01-07T22:30:01.239Z",
+    "akhir": "2027-01-10T22:30:01.239Z"
+   }
+  ],
   "midnight-chasers-highway-racing": [
    {
     "id": "9105275644914303760",
@@ -1908,6 +1908,14 @@
     "judul": "New Map: ???",
     "mulai": "2027-01-02T20:00:00.000Z",
     "akhir": "2027-01-09T20:00:00.000Z"
+   }
+  ],
+  "realistic-ragdoll-mma": [
+   {
+    "id": "8111366221089342063",
+    "judul": "UPDATE 7",
+    "mulai": "2027-01-01T13:27:26.611Z",
+    "akhir": "2027-01-08T12:55:26.611Z"
    }
   ],
   "rebirth-champions-ultimate": [
@@ -2334,6 +2342,14 @@
     "judul": "NEXT UPDATE",
     "mulai": "2027-01-09T17:00:17.186Z",
     "akhir": "2027-01-11T16:00:17.186Z"
+   }
+  ],
+  "strongman-simulator": [
+   {
+    "id": "6073944260944724559",
+    "judul": "ADMIN ABUSE",
+    "mulai": "2027-01-01T17:00:48.381Z",
+    "akhir": "2027-01-01T18:00:48.381Z"
    }
   ],
   "super-tag": [
@@ -2930,14 +2946,6 @@
     "judul": "CHRISTMAS UPDATE PART 2",
     "mulai": "2026-12-17T21:00:40.793Z",
     "akhir": "2027-01-19T08:00:40.793Z"
-   }
-  ],
-  "anime-fighters-simulator": [
-   {
-    "id": "8766376715206394541",
-    "judul": "CLAN SHOP UPDATE",
-    "mulai": "2026-12-25T16:00:39.990Z",
-    "akhir": "2026-12-28T16:00:39.990Z"
    }
   ],
   "anime-final-quest": [
@@ -3918,20 +3926,6 @@
     "judul": "WINTER UPDATE #4",
     "mulai": "2026-12-26T14:00:00.069Z",
     "akhir": "2027-01-02T14:00:00.069Z"
-   }
-  ],
-  "death-order-simon-says": [
-   {
-    "id": "3028583636996850450",
-    "judul": "2X CASH WEEKEND",
-    "mulai": "2026-12-26T16:00:05.212Z",
-    "akhir": "2026-12-28T16:00:05.212Z"
-   },
-   {
-    "id": "1734849520375824983",
-    "judul": "CHAPTER 2",
-    "mulai": "2026-12-26T16:00:17.009Z",
-    "akhir": "2026-12-28T16:00:17.009Z"
    }
   ],
   "debt-hunt": [
@@ -5938,14 +5932,6 @@
     "akhir": "2027-01-03T16:00:34.000Z"
    }
   ],
-  "realistic-ragdoll-mma": [
-   {
-    "id": "7712784191995380490",
-    "judul": "UPDATE 5",
-    "mulai": "2026-12-18T13:43:04.290Z",
-    "akhir": "2027-01-22T13:43:04.290Z"
-   }
-  ],
   "realistic-street-soccer": [
    {
     "id": "7831938082313208481",
@@ -6890,12 +6876,6 @@
   ],
   "tiny-snipers": [
    {
-    "id": "8885105625690931980",
-    "judul": "CHRISTMAS GIFTS",
-    "mulai": "2026-12-25T16:00:44.891Z",
-    "akhir": "2026-12-28T16:00:44.891Z"
-   },
-   {
     "id": "2579544289753301652",
     "judul": "PRESENT HUNT",
     "mulai": "2026-12-11T16:00:17.752Z",
@@ -7053,12 +7033,6 @@
    }
   ],
   "volleyballlegends": [
-   {
-    "id": "4767472364376162954",
-    "judul": "HAKKA AND YOGAN",
-    "mulai": "2026-12-27T16:30:42.899Z",
-    "akhir": "2026-12-28T16:00:42.899Z"
-   },
    {
     "id": "6930759726122795587",
     "judul": "NEW EVO: IKASAMA",

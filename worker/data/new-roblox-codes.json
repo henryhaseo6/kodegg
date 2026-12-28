@@ -1,5 +1,161 @@
 {
-  "generatedAt": "2026-12-28T15:01:53.085Z",
-  "codes": [],
-  "bulkGames": []
+  "generatedAt": "2026-12-28T16:01:58.755Z",
+  "codes": [
+    {
+      "game": "survive-the-night",
+      "gameName": "Survive The Night",
+      "source": "RoCodes.gg",
+      "sources": [
+        "RoCodes.gg"
+      ],
+      "sourceUrls": {
+        "RoCodes.gg": "https://rocodes.gg/codes/survive-the-night"
+      },
+      "code": "YETI",
+      "reward": null,
+      "date": "2026-12-28T15:58:39.641Z",
+      "endsAt": null,
+      "verified": false,
+      "firstSeenAt": "2026-12-28T16:01:58.755Z",
+      "fetchedAt": "2026-12-28T16:01:58.755Z"
+    },
+    {
+      "game": "survive-the-night",
+      "gameName": "Survive The Night",
+      "source": "RoCodes.gg",
+      "sources": [
+        "RoCodes.gg"
+      ],
+      "sourceUrls": {
+        "RoCodes.gg": "https://rocodes.gg/codes/survive-the-night"
+      },
+      "code": "WINTER3",
+      "reward": null,
+      "date": "2026-12-28T15:58:39.170Z",
+      "endsAt": null,
+      "verified": false,
+      "firstSeenAt": "2026-12-28T16:01:58.755Z",
+      "fetchedAt": "2026-12-28T16:01:58.755Z"
+    },
+    {
+      "game": "survive-the-night",
+      "gameName": "Survive The Night",
+      "source": "RoCodes.gg",
+      "sources": [
+        "RoCodes.gg"
+      ],
+      "sourceUrls": {
+        "RoCodes.gg": "https://rocodes.gg/codes/survive-the-night"
+      },
+      "code": "Christmas",
+      "reward": null,
+      "date": "2026-12-28T15:58:38.801Z",
+      "endsAt": null,
+      "verified": false,
+      "firstSeenAt": "2026-12-28T16:01:58.755Z",
+      "fetchedAt": "2026-12-28T16:01:58.755Z"
+    },
+    {
+      "game": "survive-the-night",
+      "gameName": "Survive The Night",
+      "source": "RoCodes.gg",
+      "sources": [
+        "RoCodes.gg"
+      ],
+      "sourceUrls": {
+        "RoCodes.gg": "https://rocodes.gg/codes/survive-the-night"
+      },
+      "code": "ABYSS",
+      "reward": null,
+      "date": "2026-12-28T15:58:38.476Z",
+      "endsAt": null,
+      "verified": false,
+      "firstSeenAt": "2026-12-28T16:01:58.755Z",
+      "fetchedAt": "2026-12-28T16:01:58.755Z"
+    },
+    {
+      "game": "fish-for-secret-animals",
+      "gameName": "Fish for Secret Animals",
+      "source": "RoCodes.gg",
+      "sources": [
+        "RoCodes.gg"
+      ],
+      "sourceUrls": {
+        "RoCodes.gg": "https://rocodes.gg/codes/fish-for-secret-animals"
+      },
+      "code": "SPARKLER",
+      "reward": null,
+      "date": "2026-12-28T15:58:27.129Z",
+      "endsAt": null,
+      "verified": true,
+      "firstSeenAt": "2026-12-28T16:01:58.755Z",
+      "fetchedAt": "2026-12-28T16:01:58.755Z"
+    },
+    {
+      "game": "fish-for-secret-animals",
+      "gameName": "Fish for Secret Animals",
+      "source": "RoCodes.gg",
+      "sources": [
+        "RoCodes.gg"
+      ],
+      "sourceUrls": {
+        "RoCodes.gg": "https://rocodes.gg/codes/fish-for-secret-animals"
+      },
+      "code": "ROCKET",
+      "reward": null,
+      "date": "2026-12-28T15:58:26.707Z",
+      "endsAt": null,
+      "verified": true,
+      "firstSeenAt": "2026-12-28T16:01:58.755Z",
+      "fetchedAt": "2026-12-28T16:01:58.755Z"
+    },
+    {
+      "game": "fish-for-secret-animals",
+      "gameName": "Fish for Secret Animals",
+      "source": "RoCodes.gg",
+      "sources": [
+        "RoCodes.gg"
+      ],
+      "sourceUrls": {
+        "RoCodes.gg": "https://rocodes.gg/codes/fish-for-secret-animals"
+      },
+      "code": "FIREWORKS",
+      "reward": "3 Rainbow Worms",
+      "date": "2026-12-28T15:58:26.340Z",
+      "endsAt": null,
+      "verified": true,
+      "firstSeenAt": "2026-12-28T16:01:58.755Z",
+      "fetchedAt": "2026-12-28T16:01:58.755Z"
+    },
+    {
+      "game": "fish-for-secret-animals",
+      "gameName": "Fish for Secret Animals",
+      "source": "RoCodes.gg",
+      "sources": [
+        "RoCodes.gg"
+      ],
+      "sourceUrls": {
+        "RoCodes.gg": "https://rocodes.gg/codes/fish-for-secret-animals"
+      },
+      "code": "BOOM",
+      "reward": null,
+      "date": "2026-12-28T15:58:25.914Z",
+      "endsAt": null,
+      "verified": true,
+      "firstSeenAt": "2026-12-28T16:01:58.755Z",
+      "fetchedAt": "2026-12-28T16:01:58.755Z"
+    }
+  ],
+  "bulkGames": [
+    {
+      "game": "murder-mittens",
+      "count": 6,
+      "fresh": [
+        {
+          "code": "XMAS2026",
+          "reward": "Murder Mittens Rewards"
+        }
+      ]
+    }
+  ]
 }
