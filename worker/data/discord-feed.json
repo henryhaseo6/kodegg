@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T03:32:25.710Z",
+ "updatedAt": "2026-12-28T04:01:32.911Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -32,7 +32,7 @@
   "1583710403215630387": "1586944028006551698",
   "1583839939781599292": "1586636845876256868",
   "1584088213268594859": "1586766450658378032",
-  "1584114733475438642": "1586948374886883380",
+  "1584114733475438642": "1586951666660282460",
   "1584467313623699549": "1586294402022641778",
   "1584487925129805874": "1586909465905467433",
   "1584636479571886150": "1586854760211021879",
@@ -42,18 +42,6 @@
   "1586003492919709857": "1586626966075867340"
  },
  "pesan": [
-  {
-   "id": "1585083039409504310",
-   "waktu": "2026-12-22T23:54:06.014000+00:00",
-   "game": "pixel-zombie-arena",
-   "platform": "roblox",
-   "server": "Pixel Zombie Arena",
-   "url": "https://discord.com/channels/1575633135474057227/1575638168730992710/1585082974246805676",
-   "channelAsal": "Pixel Zombie Arena #announcements",
-   "kode": [],
-   "kandidat": [],
-   "cuplikan": "**Update v7.8.5** 🛠️ **Clans** • The Clan Boss window has a new look, with big boss art and the time left this week • Clan Boss: Ult Batteries drop 50 seconds into the fight, one for each player with an Ultimate. Each one fills 25% of it! • Clan Boss: if your Clan defeats the we"
-  },
   {
    "id": "1585117837650034830",
    "waktu": "2026-12-23T02:12:22.561000+00:00",
@@ -16717,6 +16705,21 @@
    "kandidat": [],
    "cuplikan": "**[Weekly Patch Note 29/12]** - Fixed the issue where the Team chat channel was unavailable in Wilds Sweep. - Fixed some minor bugs and localization issues.",
    "dihapus": true
+  },
+  {
+   "id": "1586951666660282460",
+   "waktu": "2026-12-28T03:31:30.738Z",
+   "game": "ragdoll-soccer",
+   "platform": "roblox",
+   "server": "Ragdoll Soccer",
+   "url": "https://discord.com/channels/1567118206815051927/1567261147118440499/1586949692275556420",
+   "channelAsal": "Ragdoll Soccer #sub-announcements",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "Table is being finalized and prizes will be distributed shortly",
+   "ai": true
   }
  ]
 }

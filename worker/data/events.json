@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-28T03:32:42.182Z",
+  "updatedAt": "2026-12-28T04:01:50.958Z",
   "counts": {
-    "active": 44,
+    "active": 58,
     "archived": 200
   },
   "events": [
@@ -57,6 +57,54 @@
       "game": "gi",
       "gameName": "Genshin Impact",
       "type": "event",
+      "typeName": null,
+      "title": {
+        "en": "The new limited-time web event \"Winter Nears Its End\" is now available",
+        "id": "Event Web \"Musim Dingin Akan Berlalu\" telah hadir untuk waktu terbatas"
+      },
+      "subtitle": "",
+      "desc": {
+        "en": ">> Click to Take Part in Event << 〓Event Duration〓 December 16, 2026 – December 29, 2026 23:59:59 (UTC+8) *Rewards cannot be claimed after the event ends. Please claim them in time. 〓Eligibility〓 Travelers who have reached Adventure Rank 1 ",
+        "id": ">> Ikuti Event << 〓 Waktu Event 〓 16 Desember 2026 - 29 Desember 2026 23:59:59 (UTC+8) *Hadiah tidak dapat diambil setelah event berakhir. Harap Traveler segera mengambilnya ya* 〓 Syarat Partisipasi 〓"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/15/0/affb5a7111ae89667fff949729529749_2571537284499974613.jpeg",
+      "startsAt": "2026-12-16T04:00:00.000Z",
+      "endsAt": "2026-12-29T15:59:59.000Z",
+      "postedAt": "2026-12-16T04:00:05.000Z",
+      "characters": [],
+      "weapons": [],
+      "rewards": [],
+      "source": "HoYoLAB",
+      "url": "https://www.hoyolab.com/article/47811352"
+    },
+    {
+      "game": "hsr",
+      "gameName": "Honkai: Star Rail",
+      "type": "event",
+      "typeName": null,
+      "title": {
+        "en": "My Recommended Cosmic Tour \udfa1",
+        "id": "Tur Kosmis Rekomendasiku\udfa1"
+      },
+      "subtitle": "",
+      "desc": {
+        "en": "Ellen & Astra Yao both on rate-up! Honkai: Star Rail × Zenless Zone Zero Collaboration in Progress✨ You're hosting the two of them in Planarcadia. What would you recommend they check out? Experience the Bullet Wyrm Express, check out Star R",
+        "id": "Ambil Ellen & Astra Yao Bersamaan! Kolaborasi Honkai: Star Rail × Zenless Zone Zero Sedang Berlangsung✨ Saat menyambut mereka berdua di Planarcadia, apa yang akan kamu rekomendasikan untuk mereka coba? Mencoba naik Bullet Wyrm Express, jala"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/22/1b730e4031c35a97cc9d52b565ab69eb_3539830678455078753.png",
+      "startsAt": "2026-12-23T03:15:00.000Z",
+      "endsAt": "2026-12-30T14:59:59.000Z",
+      "postedAt": "2026-12-23T03:15:07.000Z",
+      "characters": [],
+      "weapons": [],
+      "rewards": [],
+      "source": "HoYoLAB",
+      "url": "https://www.hoyolab.com/article/47913275"
+    },
+    {
+      "game": "gi",
+      "gameName": "Genshin Impact",
+      "type": "event",
       "typeName": "Event",
       "title": {
         "en": "\"Adventurer's Booster Bundles\" - Round 54 Available for a Limited Time",
@@ -72,7 +120,7 @@
       },
       "image": "https://sdk.hoyoverse.com/upload/ann/2026/12/03/3e07db07365ed33c172f3dd505f6b92a_589675550910185674_transformed.jpg",
       "startsAt": "2026-12-14T04:00:00.000Z",
-      "endsAt": "2026-12-30T22:59:59.000Z",
+      "endsAt": "2026-12-30T15:59:59.000Z",
       "postedAt": "2026-12-14T04:00:00.000Z",
       "characters": [],
       "weapons": [],
@@ -98,14 +146,38 @@
         "id": "Halo, Trailblazer: Album musik event baru \"Astral Theater Vol. 4\" dari \"Honkai: Star Rail\" sudah resmi dirilis! Di dalam album ini terdapat 31 soundtrack asli yang dibuat oleh tim musik HOYO-MiX untuk \"Honkai: Star Rail\". Kami mengundang semua Trailblazer untuk mendengar dan menikmatinya~ Dengarkan Lagu"
       },
       "image": "https://sdk.hoyoverse.com/upload/ann/2026/12/17/762dbfde3e7320815fe42ef885c37050_2259805432673322282_transformed.jpg",
-      "startsAt": "2026-12-23T17:00:00.000Z",
-      "endsAt": "2026-12-31T02:59:00.000Z",
-      "postedAt": "2026-12-23T17:00:00.000Z",
+      "startsAt": "2026-12-24T06:00:00.000Z",
+      "endsAt": "2026-12-31T15:59:00.000Z",
+      "postedAt": "2026-12-24T06:00:00.000Z",
       "characters": [],
       "weapons": [],
       "rewards": [],
       "source": "HoYoverse",
       "url": "https://hsr.hoyoverse.com/en/news"
+    },
+    {
+      "game": "zzz",
+      "gameName": "Zenless Zone Zero",
+      "type": "event",
+      "typeName": null,
+      "title": {
+        "en": "[Polychrome Rewards] Version 3.4 HoYoverse Top-Up Center Share Event — Phase 1",
+        "id": "[Hadiah Polychrome] Event Sharing Pusat Topup HoYoverse Versi 3.4 - Tahap 1"
+      },
+      "subtitle": "",
+      "desc": {
+        "en": "✧و The new HoYoverse Zenless Zone Zero official top-up center is now live, ehn-nu! (๑•̀ㅂ•́) Head to the Top-Up Center and snag 300 Polychromes on your first top-up! Don't forget to share the word and spread the love, Proxies! Type II has pr",
+        "id": "✧و Pusat topup resmi Zenless Zone Zero HoYoverse versi baru telah hadir, ehn-ne~ (๑•̀ㅂ•́) Kunjungi Pusat Topup dan dapatkan 300 Polychrome untuk top up pertama! Jangan lupa sebarkan informasi ini ya, Proxy! Type II juga sudah siapkan hadiah"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/01/841bd76e58450e3081156a27071453d9_6855305101141398634.jpg",
+      "startsAt": "2026-12-02T04:00:00.000Z",
+      "endsAt": "2026-12-31T15:59:59.000Z",
+      "postedAt": "2026-12-02T04:00:05.000Z",
+      "characters": [],
+      "weapons": [],
+      "rewards": [],
+      "source": "HoYoLAB",
+      "url": "https://www.hoyolab.com/article/47629509"
     },
     {
       "game": "tot",
@@ -130,6 +202,30 @@
       "rewards": [],
       "source": "HoYoLAB",
       "url": "https://www.hoyolab.com/article/47892347"
+    },
+    {
+      "game": "hsr",
+      "gameName": "Honkai: Star Rail",
+      "type": "event",
+      "typeName": null,
+      "title": {
+        "en": "Holiday Blessing Relay: Share Warmth in the Comments and Win Prizes with Greeting Cards",
+        "id": "Estafet Ucapan Perayaan: Sampaikan Kehangatan Melalui Komentar, Menangkan Hadiah Menarik Melalui Kartu Ucapan"
+      },
+      "subtitle": "",
+      "desc": {
+        "en": "The holiday bells are about to ring. Who do you want to send a blessing to this winter, and what kind of wish do you want to make? Ellen has prepared the first holiday blessing. Receive it, then pass your blessing on to the next Trailblazer",
+        "id": "Lonceng perayaan akan segera berbunyi. Di musim dingin ini, kepada siapa kamu ingin menyampaikan ucapan, dan harapan apa yang ingin kamu panjatkan? Ellen sudah menyiapkan ucapan perayaan yang pertama. Terimalah ketulusan ini, lalu sampaikan"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/23/0394b04be5747a0b300a1f98da40a25d_1845744579954696078.png",
+      "startsAt": "2026-12-24T04:00:00.000Z",
+      "endsAt": "2027-01-03T15:59:59.000Z",
+      "postedAt": "2026-12-24T04:00:09.000Z",
+      "characters": [],
+      "weapons": [],
+      "rewards": [],
+      "source": "HoYoLAB",
+      "url": "https://www.hoyolab.com/article/47927320"
     },
     {
       "game": "hi3",
@@ -179,8 +275,8 @@
       "characters": [],
       "weapons": [],
       "rewards": [],
-      "source": "HoYoverse",
-      "url": "https://zenless.hoyoverse.com/en/news"
+      "source": "HoYoLAB",
+      "url": "https://www.hoyolab.com/article/47710159"
     },
     {
       "game": "zzz",
@@ -206,8 +302,56 @@
       "characters": [],
       "weapons": [],
       "rewards": [],
-      "source": "HoYoverse",
-      "url": "https://zenless.hoyoverse.com/en/news"
+      "source": "HoYoLAB",
+      "url": "https://www.hoyolab.com/article/47788146"
+    },
+    {
+      "game": "zzz",
+      "gameName": "Zenless Zone Zero",
+      "type": "event",
+      "typeName": null,
+      "title": {
+        "en": "[Polychrome Rewards] Zenless Zone Zero × Honkai: Star Rail Crossover Is Now Live Join the Discussion to Win a Comment Decoration",
+        "id": "[Hadiah Polychrome] Kolaborasi Zenless Zone Zero × Honkai: Star Rail Dimulai Ikuti Diskusi dan Menangkan Dekorasi Komentar"
+      },
+      "subtitle": "",
+      "desc": {
+        "en": "The Zenless Zone Zero × Honkai: Star Rail crossover is officially live! Log in to claim the limited S-Rank Agent Robin! The collab event \"Lost in a Theatrical Dream\" is now underway. Join Kafka and Robin to finish shooting the series \"Ere P",
+        "id": "Kolaborasi Zenless Zone Zero × Honkai: Star Rail resmi dimulai! Login untuk mendapatkan Agen Tier-S terbatas \"Robin\"! Event kolaborasi \"Tidak Ada Tempat untuk Mimpi\" telah dimulai. Proxy akan bekerja sama dengan Kafka dan Robin untuk menyel"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/01/f1819d879292170c666565a83f52856a_57460301821510716.png",
+      "startsAt": "2026-12-02T02:00:00.000Z",
+      "endsAt": "2027-01-04T15:59:59.000Z",
+      "postedAt": "2026-12-02T02:00:08.000Z",
+      "characters": [],
+      "weapons": [],
+      "rewards": [],
+      "source": "HoYoLAB",
+      "url": "https://www.hoyolab.com/article/47628511"
+    },
+    {
+      "game": "gi",
+      "gameName": "Genshin Impact",
+      "type": "event",
+      "typeName": null,
+      "title": {
+        "en": "Version 7.3 Share HoYoverse Top-Up Center Event: Win Primogems, Phase 1",
+        "id": "Event Berbagi Top-Up Center HoYoverse Versi 7.3 untuk Memenangkan Primogem — Tahap 1"
+      },
+      "subtitle": "",
+      "desc": {
+        "en": "Olah! Hello, Traveler~ The official HoYoverse Top-Up Center for Genshin Impact is now live in Version 7.3! Make a top-up at the Top-Up Center and you'll receive Primogems ×300 if this is your first purchase since the release of Version \"Lun",
+        "id": "Olah! Apa kabar, Traveler? Top-Up Center resmi HoYoverse untuk Genshin Impact Versi 7.3 telah hadir! Kunjungi Top-Up Center dan dapatkan Primogem ×300 untuk top-up pertamamu sejak Versi \"Candra VI\" dirilis! Kamu juga bisa menikmati"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/15/309c7e8c3cb8b2827012ad45a3dccdd3_3796222597680130316.jpg",
+      "startsAt": "2026-12-16T02:00:00.000Z",
+      "endsAt": "2027-01-04T15:59:59.000Z",
+      "postedAt": "2026-12-16T02:00:11.000Z",
+      "characters": [],
+      "weapons": [],
+      "rewards": [],
+      "source": "HoYoLAB",
+      "url": "https://www.hoyolab.com/article/47808675"
     },
     {
       "game": "gi",
@@ -228,7 +372,7 @@
       },
       "image": "https://sdk.hoyoverse.com/upload/ann/2026/12/03/b6853f032fb09cb2b643964c18e80467_3774562794291537879_transformed.jpg",
       "startsAt": "2026-12-14T04:00:00.000Z",
-      "endsAt": "2027-01-05T16:59:00.000Z",
+      "endsAt": "2027-01-05T09:59:00.000Z",
       "postedAt": "2026-12-14T04:00:00.000Z",
       "characters": [],
       "weapons": [],
@@ -255,7 +399,7 @@
       },
       "image": "https://sdk.hoyoverse.com/upload/ann/2026/12/03/21950242dbca340cba011181ad3c433a_272234883063065089_transformed.jpg",
       "startsAt": "2026-12-14T04:00:00.000Z",
-      "endsAt": "2027-01-05T16:59:00.000Z",
+      "endsAt": "2027-01-05T09:59:00.000Z",
       "postedAt": "2026-12-14T04:00:00.000Z",
       "characters": [],
       "weapons": [],
@@ -282,13 +426,37 @@
       },
       "image": "https://sdk.hoyoverse.com/upload/ann/2026/12/09/6a4b2f5dda237ccec23fa888d4057c94_3102694493107309613_transformed.jpg",
       "startsAt": "2026-12-14T04:00:00.000Z",
-      "endsAt": "2027-01-05T16:59:00.000Z",
+      "endsAt": "2027-01-05T09:59:00.000Z",
       "postedAt": "2026-12-14T04:00:00.000Z",
       "characters": [],
       "weapons": [],
       "rewards": [],
       "source": "HoYoverse",
       "url": "https://genshin.hoyoverse.com/en/news"
+    },
+    {
+      "game": "zzz",
+      "gameName": "Zenless Zone Zero",
+      "type": "event",
+      "typeName": null,
+      "title": {
+        "en": "[Zenless Zone Zero × Honkai: Star Rail Crossover] Special Discord Event Now Live!",
+        "id": "Event Spesial Discord \"Kolaborasi Zenless Zone Zero × Honkai: Star Rail\" Telah Dimulai!"
+      },
+      "subtitle": "",
+      "desc": {
+        "en": "Head to the official Zenless Zone Zero Discord and link your account to enter the giveaway for a chance to win Polychromes and merch! Join Now: https://hoyo.link/cFdjxhzIC [Account Link Reward] Link your account to receive Polychrome ×30 an",
+        "id": "Kunjungi Discord resmi Zenless Zone Zero dan hubungkan akunmu untuk mengikuti undian dengan kesempatan memenangkan hadiah Polychrome dan merchandise! Ikuti Sekarang: https://hoyo.link/cFdjxhzIC [Hadiah Penghubungan Akun]"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/23/4955aa035ee5bb82d0368368e02e7504_6901558561793704721.jpg",
+      "startsAt": "2026-12-23T11:00:00.000Z",
+      "endsAt": "2027-01-06T15:59:59.000Z",
+      "postedAt": "2026-12-23T11:00:07.000Z",
+      "characters": [],
+      "weapons": [],
+      "rewards": [],
+      "source": "HoYoLAB",
+      "url": "https://www.hoyolab.com/article/47918093"
     },
     {
       "game": "tot",
@@ -342,6 +510,30 @@
       "game": "zzz",
       "gameName": "Zenless Zone Zero",
       "type": "event",
+      "typeName": null,
+      "title": {
+        "en": "[ Prize Event] My 2026 Zenless Zone Zero Best 4",
+        "id": "[ Event Berhadiah] 4 Gambar Terbaikku di Zenless Zone Zero 2026"
+      },
+      "subtitle": "",
+      "desc": {
+        "en": "Dear Proxies, grab your camera or paintbrush and capture all the great memories you've made in Zenless Zone Zero this year! [How to Participate] Share your work along with the hashtag#2026ZZZBest4through any of the following methods to coun",
+        "id": "Dear Proxy, ambil kamera atau kuasmu dan abadikan momen indahmu di Zenless Zone Zero tahun ini! [Cara Partisipasi] Posting karyamu dengan menyertakan tagar#2026ZZZBest4melalui salah satu cara berikut untuk dianggap berhasil berpartisipasi: "
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/23/719c8b6c1fd4172ff7e3a21e36dae8e5_7321223671281687511.jpg",
+      "startsAt": "2026-12-24T04:00:00.000Z",
+      "endsAt": "2027-01-09T15:59:59.000Z",
+      "postedAt": "2026-12-24T04:00:05.000Z",
+      "characters": [],
+      "weapons": [],
+      "rewards": [],
+      "source": "HoYoLAB",
+      "url": "https://www.hoyolab.com/article/47927319"
+    },
+    {
+      "game": "zzz",
+      "gameName": "Zenless Zone Zero",
+      "type": "event",
       "typeName": "Announcements",
       "title": {
         "en": "Version 3.4 New Eridu City Fund Details",
@@ -389,8 +581,8 @@
       "characters": [],
       "weapons": [],
       "rewards": [],
-      "source": "HoYoverse",
-      "url": "https://zenless.hoyoverse.com/en/news"
+      "source": "HoYoLAB",
+      "url": "https://www.hoyolab.com/article/47893246"
     },
     {
       "game": "zzz",
@@ -416,8 +608,8 @@
       "characters": [],
       "weapons": [],
       "rewards": [],
-      "source": "HoYoverse",
-      "url": "https://zenless.hoyoverse.com/en/news"
+      "source": "HoYoLAB",
+      "url": "https://www.hoyolab.com/article/47893134"
     },
     {
       "game": "zzz",
@@ -443,8 +635,8 @@
       "characters": [],
       "weapons": [],
       "rewards": [],
-      "source": "HoYoverse",
-      "url": "https://zenless.hoyoverse.com/en/news"
+      "source": "HoYoLAB",
+      "url": "https://www.hoyolab.com/article/47893013"
     },
     {
       "game": "zzz",
@@ -585,6 +777,30 @@
       "game": "zzz",
       "gameName": "Zenless Zone Zero",
       "type": "event",
+      "typeName": null,
+      "title": {
+        "en": "\"Return to Ridu: Dreams Reborn\" Web Event",
+        "id": "Event Web \"Kembali ke Ridu, Mimpi Terlahir Kembali\""
+      },
+      "subtitle": "",
+      "desc": {
+        "en": "Dear Proxies, the Version 3.4 \"Return to Ridu: Dreams Reborn\" web event is still underway! Invite friends to return or register for the game and receive up to Polychrome ×340! New, Returning, or To-Be Returning Proxies can link friend invit",
+        "id": "Dear Proxy, event web V3.4 \"Kembali ke Ridu, Mimpi Terlahir Kembali\" sedang berlangsung! Undang teman untuk kembali bermain atau mendaftar game, dan dapatkan hingga 340 Polychrome! Proxy Pemula, Proxy yang Kembali dan Proxy yang akan kembal"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/01/0/deeb23018de24f7da6ca3a56d8fe28c2_8660236084131737602.jpeg",
+      "startsAt": "2026-12-02T03:45:00.000Z",
+      "endsAt": "2027-01-12T21:59:59.000Z",
+      "postedAt": "2026-12-02T03:45:05.000Z",
+      "characters": [],
+      "weapons": [],
+      "rewards": [],
+      "source": "HoYoLAB",
+      "url": "https://www.hoyolab.com/article/47629345"
+    },
+    {
+      "game": "zzz",
+      "gameName": "Zenless Zone Zero",
+      "type": "event",
       "typeName": "Announcements",
       "title": {
         "en": "Version 3.4 \"The Finality of the Day\" Update Announcement",
@@ -668,6 +884,57 @@
       "type": "event",
       "typeName": "Miliastra Wonderland",
       "title": {
+        "en": "Winter Funfair Frolic: Complete Missions to Unlock Exclusive Winter Rewards",
+        "id": "Keceriaan Taman Bermain Musim Dingin: Selesaikan Misi untuk Membuka Hadiah Eksklusif Musim Dingin"
+      },
+      "subtitle": {
+        "en": "Winter Funfair Frolic",
+        "id": "Keceriaan Taman Bermain Musim Dingin"
+      },
+      "desc": {
+        "en": "〓Event Duration〓 Overall Event Period: 2026/12/28 12:00 – 2027/01/15 03:59 Quest Completion Period: 2026/12/28 12:00 – 2027/01/11 03:59 〓Event Rewards〓 Geodes of Replication, Prismatic Crystals, Actions, and Expressions 〓Eligibility〓 After awakening your Miliastra Wonderland Manekin 〓Event Details〓 ● During the event, Travelers can obtain corresponding \"Expedition Insights\" by completing missions. Rewards from these missions are subject to a weekly limit. ● During the event, accumulate enough \"Expedition Insights\" to obtain rewards such as Geodes of Replication, Prismatic Crystals, actions, and expressions.",
+        "id": "〓 Waktu Event 〓 Waktu Keseluruhan Event: 2026/12/28 12:00 - 2027/01/15 03:59 Waktu Penyelesaian Misi: 2026/12/28 12:00 - 2027/01/11 03:59 〓 Hadiah Event 〓 Geode of Replication, Prismatic Crystal, Aksi, dan Emoji 〓 Syarat Partisipasi 〓 Setelah membangunkan Manekin Miliastra Wonderland 〓 Penjelasan Event 〓 ● Selama event berlangsung, Traveler bisa mendapatkan Expedition Insights yang sesuai dengan cara menyelesaikan misi. Jumlah hadiah yang bisa didapatkan melalui misi setiap minggunya memiliki batas maksimum. ● Selama event berlangsung, setelah total nilai \"Expedition Insights\" mencapai nilai tertentu, Traveler dapat memperoleh Geode of Replication, Prismatic Crystal, aksi, emoji, dan hadiah lainnya."
+      },
+      "image": "https://sdk.hoyoverse.com/upload/ann/2026/12/04/96a11531293a9bd4890d91b4ef3d61cd_7789267191538152771_transformed.jpg",
+      "startsAt": "2026-12-28T04:00:00.000Z",
+      "endsAt": "2027-01-14T19:59:59.000Z",
+      "postedAt": "2026-12-28T04:00:00.000Z",
+      "characters": [],
+      "weapons": [],
+      "rewards": [],
+      "source": "HoYoLAB",
+      "url": "https://www.hoyolab.com/article/47959592"
+    },
+    {
+      "game": "zzz",
+      "gameName": "Zenless Zone Zero",
+      "type": "event",
+      "typeName": null,
+      "title": {
+        "en": "The Zenless Zone Zero Version 3.4 Creator Event Is Now Live",
+        "id": "Event Kreator Zenless Zone Zero Versi 3.4 Telah Dimulai!"
+      },
+      "subtitle": "",
+      "desc": {
+        "en": "Post content related to Zenless Zone Zero Version 3.4 and complete creation missions to earn Polychrome rewards according to the event rules! 📌 Event Rules & Reward Details: https://hoyo.link/kadnRvNeA",
+        "id": "Posting karya terkait Zenless Zone Zero versi 3.4 dan selesaikan misi kreatif untuk mendapatkan hadiah Polychrome sesuai ketentuan event! 📌 Ketentuan Event & Detail Hadiah: https://hoyo.link/FDfp1Mhor"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/11/19/d2aa98988421b0cde5fc2ea333376948_8885941332900099768.png",
+      "startsAt": "2026-11-20T04:00:00.000Z",
+      "endsAt": "2027-01-15T04:00:00.000Z",
+      "postedAt": "2026-11-20T13:30:06.000Z",
+      "characters": [],
+      "weapons": [],
+      "rewards": [],
+      "source": "HoYoLAB",
+      "url": "https://www.hoyolab.com/article/47509083"
+    },
+    {
+      "game": "gi",
+      "gameName": "Genshin Impact",
+      "type": "event",
+      "typeName": "Miliastra Wonderland",
+      "title": {
         "en": "\"Miliastra Wonderland Creator Contest: Where Stars Meet\" Is Now Open!",
         "id": "Event \"Kontes Kreasi Ribuan Bintang: Pertemuan Gemintang\" Resmi Dimulai!"
       },
@@ -688,6 +955,30 @@
       "rewards": [],
       "source": "HoYoverse",
       "url": "https://genshin.hoyoverse.com/en/news"
+    },
+    {
+      "game": "hsr",
+      "gameName": "Honkai: Star Rail",
+      "type": "event",
+      "typeName": null,
+      "title": {
+        "en": "[Stellar Jade Rewards] Take Part in the Discussions for the Honkai: Star Rail × Zenless Zone Zero Collaboration and Win Stellar Jades",
+        "id": "[Berhadiah Stellar Jade] Ikuti Diskusi untuk Kolaborasi \"Honkai: Star Rail\" × \"Zenless Zone Zero\" dan Menangkan Stellar Jade"
+      },
+      "subtitle": "",
+      "desc": {
+        "en": "Greetings, Trailblazers! The Honkai: Star Rail × Zenless Zone Zero collaboration has officially begun! Log in to the game to claim the limited 5-star character Astra Yao! The collaboration event, \"En-nah\" Arcadia Symphony!, is now live! Com",
+        "id": "Mi~ Hai, Trailblazer! Kolaborasi \"Honkai: Star Rail\" × \"Zenless Zone Zero\" resmi dimulai! Log in ke dalam game untuk mengambil karakter 5★ eksklusif \"Astra Yao\"! Event Kolaborasi, Simfoni Utopia \"En-nah\"! telah dimulai! Ayo bergabung bersam"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/22/a6dd1ddca19cade46905fd92424e7cbc_5807780045386802351.png",
+      "startsAt": "2026-12-23T02:00:00.000Z",
+      "endsAt": "2027-01-20T15:59:59.000Z",
+      "postedAt": "2026-12-23T02:00:06.000Z",
+      "characters": [],
+      "weapons": [],
+      "rewards": [],
+      "source": "HoYoLAB",
+      "url": "https://www.hoyolab.com/article/47912836"
     },
     {
       "game": "tot",
@@ -845,8 +1136,8 @@
       "characters": [],
       "weapons": [],
       "rewards": [],
-      "source": "HoYoverse",
-      "url": "https://genshin.hoyoverse.com/en/news"
+      "source": "HoYoLAB",
+      "url": "https://www.hoyolab.com/article/47893012"
     },
     {
       "game": "gi",
@@ -867,7 +1158,7 @@
       },
       "image": "https://sdk.hoyoverse.com/upload/ann/2026/12/03/e56eefd79d6dfb55a4899aac18d37c31_2798811161843866994_transformed.jpg",
       "startsAt": "2026-12-14T04:00:00.000Z",
-      "endsAt": "2027-01-26T13:59:59.000Z",
+      "endsAt": "2027-01-26T06:59:59.000Z",
       "postedAt": "2026-12-14T04:00:00.000Z",
       "characters": [],
       "weapons": [],
@@ -894,13 +1185,37 @@
       },
       "image": "https://sdk.hoyoverse.com/upload/ann/2026/10/22/1848aa6ab1abbbfd8d5635f931dd8076_3177586817696557418_transformed.png",
       "startsAt": "2026-11-02T04:00:00.000Z",
-      "endsAt": "2027-01-26T13:59:59.000Z",
+      "endsAt": "2027-01-26T06:59:59.000Z",
       "postedAt": "2026-11-02T04:00:00.000Z",
       "characters": [],
       "weapons": [],
       "rewards": [],
       "source": "HoYoverse",
       "url": "https://genshin.hoyoverse.com/en/news"
+    },
+    {
+      "game": "gi",
+      "gameName": "Genshin Impact",
+      "type": "event",
+      "typeName": null,
+      "title": {
+        "en": "The Version 7.3 Genius Column Submission Event Begins! Share Your Stage Insights to Win Handsome Rewards!",
+        "id": "Event Kontes Kolom Bakat Versi 7.3 dimulai! Bagikan wawasanmu dan menangkan hadiah!"
+      },
+      "subtitle": "",
+      "desc": {
+        "en": "Hello, Traveler! Version 7.3 is now live! Share your stage insights for a chance to win Primogems and Arcane Keystones! Event Duration December 18, 2026 – January 26, 2027 23:59 (UTC+8) Results: The list of winners will be updated in this e",
+        "id": "Halo, Traveler! Versi 7.3 sudah hadir! Ayo bagikan pendapatmu tentang stage-nya untuk mendapatkan Primogem dan Arcane Keystone~ [Waktu Event] 18 Desember 2026 - 26 Januari 2027 23:59 (UTC+8) Pengumuman Pemenang: Daftar pemenang akan diperba"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/18/f353e17ef6de39216c47d4498fb6e7ab_3579895875495724753.png",
+      "startsAt": "2026-12-18T09:00:00.000Z",
+      "endsAt": "2027-01-26T15:59:00.000Z",
+      "postedAt": "2026-12-18T09:00:07.000Z",
+      "characters": [],
+      "weapons": [],
+      "rewards": [],
+      "source": "HoYoLAB",
+      "url": "https://www.hoyolab.com/article/47857299"
     },
     {
       "game": "gi",
@@ -1014,6 +1329,30 @@
       "game": "hsr",
       "gameName": "Honkai: Star Rail",
       "type": "event",
+      "typeName": null,
+      "title": {
+        "en": "Honkai: Star Rail HoYoFair 2026 Special Fan Art Program \"Red Velvet Friday\"",
+        "id": "Program Khusus Penggemar HoYoFair \"Honkai: Star Rail\" 2026 \"Red Velvet Friday\""
+      },
+      "subtitle": "",
+      "desc": {
+        "en": "Remember that indescribable feeling you get when the lights begin to dim? Somehow, you feel good in a place like this. Red Velvet Market, we see the goods in you. Don't forget to redeem your HoYoFair special code before 2026/12/17!",
+        "id": "Masih ingat perasaan yang tak terlukiskan saat lampu mulai meredup? Entah kenapa, berada di tempat ini selalu terasa luar biasa indah. Di Red Velvet Market, siapa pun adalah barang yang bagus. Jangan lupa tukarkan kode penukaran spesial HoY"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/11/26/b5195b58fc9920a3efa7e05b49702b15_6883063414625219161.jpg",
+      "startsAt": "2026-11-27T11:00:00.000Z",
+      "endsAt": "2027-01-27T15:59:59.000Z",
+      "postedAt": "2026-11-27T11:00:06.000Z",
+      "characters": [],
+      "weapons": [],
+      "rewards": [],
+      "source": "HoYoLAB",
+      "url": "https://www.hoyolab.com/article/47580005"
+    },
+    {
+      "game": "hsr",
+      "gameName": "Honkai: Star Rail",
+      "type": "event",
       "typeName": "Notices",
       "title": {
         "en": "Version 4.8 \"Nameless Honor\" Update",
@@ -1028,9 +1367,9 @@
         "id": "Dear Trailblazer, Selama event berlangsung, Trailblazer dapat meningkatkan level \"Kehormatan Tanpa Nama\" untuk memperoleh Star Rail Pass, Self-Modeling Resin, Tracks of Destiny dan hadiah lainnya. Setelah membuka \"Nameless Glory\", kamu akan langsung mendapatkan Stellar Jade ×680. Tingkatkan level \"Kehormatan Tanpa Nama\" untuk memperoleh tambahan Light Cone Memory Shard ×1, Star Rail Special Pass ×4, Light Cone 4★ yang diinginkan, Variable Dice ×1, Self-Modeling Resin ×2, Relic Remains, Material Path Umum \"Tears of Dreams\", dan hadiah lainnya! Jika Trailblazer membuka \"Nameless Medal\", maka selain hadiah yang di atas, Trailblazer dapat langsung menaikkan 10 level Kehormatan Tanpa Nama, juga memperoleh hadiah avatar \"Ellen: Jelajah Seru\", avatar \"Astra Yao: Jelajah Seru\", Light Cone Memory Shard ×1, Stellar Jade ×200, dan Fuel! Waktu Dibuka Setelah update Versi 4.8 - 2027/02/01 03:59:00 Syarat Partisipasi Level Trailblaze ≥ Lv. 12 dan telah menyelesaikan Misi Trailblaze \"Jarilo-Ⅵ\" - \"Penantian Lama Menunggu Ujung Pisau\" Penjelasan \"Kehormatan Tanpa Nama\" Setelah membuka \"Kehormatan Tanpa Nama\", \"Nameless Gift\" akan terbuka secara otomatis. Trailblazer dapat memperoleh EXP untuk meningkatkan Level Kehormatan Tanpa Nama dengan cara menyelesaikan Misi Minggu Ini dan Misi Periode Ini. Maksimum level Kehormatan Tanpa Nama adalah Lv. 70. Setelah mencapai Level Kehormatan Tanpa Nama yang ditentukan, Trailblazer akan mendapatkan Star Rail Pass, Self-Modeling Resin, Tracks of Destiny, dan hadiah lainnya. Misi Minggu Ini akan reset setiap hari Senin pukul 04:00 (waktu server). Jika perlu, Trailblazer yang telah membuka \"Nameless Glory\" dapat meng-upgrade ke \"Nameless Medal\" dengan membeli \"Honor Badge\". Perhatian Selama event ini berlangsung, Trailblazer tidak akan bisa mendapatkan EXP melalui misi jika sudah mencapai level maksimum. Jika kondisi khusus menyebabkan Trailblazer melakukan pembelian \"Nameless Glory\" atau \"Nameless Medal\" secara berulang, \"The Nameless EXP\" tidak akan bertambah dan Trailblazer akan mendapatkan pengembalian Oneiric Shard sebesar nilai pembelian Oneiric Shard ×750 atau nilai pembelian Oneiric Shard ×1.410. Jika kondisi khusus menyebabkan Trailblazer melakukan pembelian \"Honor Badge\" secara berulang, Trailblazer akan mendapatkan pengembalian Oneiric Shard sebesar nilai pembelian Oneiric Shard ×860. Pada 2027/02/01 02:59:00 , pembelian \"Nameless Glory\", \"Nameless Medal\", dan \"Honor Badge\" untuk periode event kali ini akan ditutup. Setelah pembelian ditutup, Trailblazer masih bisa menyelesaikan misi Kehormatan Tanpa Nama dan mengambil hadiah. Harap Trailblazer perhatikan waktu pembelian dan durasi event. Waktu pembelian item \"Nameless Glory\", \"Nameless Medal\" dan \"Honor Badge\" di pusat top-up web akan berakhir pada 2027/01/31 03:59:00 . Harap Trailblazer yang menggunakan top-up web perhatikan waktu pembelian."
       },
       "image": "https://sdk.hoyoverse.com/upload/ann/2026/11/20/74a32fd10ead777afbd3727ef0925874_3008578633211389964_transformed.png",
-      "startsAt": "2026-12-18T16:00:00.000Z",
-      "endsAt": "2027-01-31T06:59:00.000Z",
-      "postedAt": "2026-12-18T16:00:00.000Z",
+      "startsAt": "2026-12-19T05:00:00.000Z",
+      "endsAt": "2027-01-31T19:59:00.000Z",
+      "postedAt": "2026-12-19T05:00:00.000Z",
       "characters": [],
       "weapons": [],
       "rewards": [],
@@ -1055,9 +1394,9 @@
         "id": "Bayangan Finality muncul kembali, ancaman takdir terus membayangi. Jauh di dalam anomali tersebut, seorang pengembara dari alam semesta lain menantikan kedatanganmu .... Waktu Dibuka Dibuka secara permanen setelah update Versi 4.8 Syarat Dibuka Level Trailblaze ≥ Lv. 21 ※ Selama periode Versi 4.8, konten ini dapat dimainkan lebih awal melalui fitur \"Pandangan Finality\". ※ Trailblazer disarankan untuk memainkan konten ini setelah menyelesaikan Misi Trailblaze \"Planarcadia\" - \"Kini, Sematkan Tawa pada Seluruh Bintang\". Hadiah Misi"
       },
       "image": "https://sdk.hoyoverse.com/upload/ann/2026/11/24/e1966e2128662f1b97f49bcce0421ede_3586525299830796835_transformed.png",
-      "startsAt": "2026-12-20T14:00:00.000Z",
-      "endsAt": "2027-01-31T09:00:00.000Z",
-      "postedAt": "2026-12-20T14:00:00.000Z",
+      "startsAt": "2026-12-21T03:00:00.000Z",
+      "endsAt": "2027-01-31T22:00:00.000Z",
+      "postedAt": "2026-12-21T03:00:00.000Z",
       "characters": [],
       "weapons": [],
       "rewards": [],
@@ -1082,9 +1421,9 @@
         "id": "Bayangan Finality muncul kembali, ancaman takdir terus membayangi. Jauh di dalam anomali tersebut, seorang pengembara dari alam semesta lain menantikan kedatanganmu .... Dear Trailblazer, Selamat datang di Versi 4.8 \"Pengembara dari Rol Film\"! Penjelasan Update dan Kompensasi Durasi Versi 4.8: Setelah update Versi 4.8 - 2027/02/01 06:00:00 . ■ Waktu Update Dimulai pada 2026/12/23 06:00:00 , diperkirakan selesai dalam waktu 5 jam. ■ Penjelasan Kompensasi Kompensasi Update dan Penghentian Server Detail Kompensasi: Stellar Jade ×300 Target Kompensasi: Trailblazer dengan Level Trailblaze ≥ Lv. 4, sebelum 2026/12/23 06:00:00 ※ Batas waktu pengambilan kompensasi: Sebelum Versi 4.8 berakhir. Kompensasi Perbaikan Masalah Detail Kompensasi: Stellar Jade ×300 Target Kompensasi: Trailblazer dengan Level Trailblaze ≥ Lv. 4, sebelum 2026/12/23 06:00:00 ※ Harap Trailblazer log in ke dalam game dan ambil hadiah di kotak pesan sebelum 2027/01/22 23:59:00 . Kru Express akan mengirimkan kompensasi tersebut kepada para Trailblazer melalui pesan dalam game, dalam waktu 5 jam setelah update selesai. Harap mengambil kompensasi tepat waktu ya. ■ Metode Update PC: Setelah menutup game, buka ulang launcher dan tekan update Android: Setelah masuk ke dalam game, ikuti pemberitahuan pop-up dalam game untuk menyelesaikan update iOS: Masuk ke App Store dan tekan update PS5®: Setelah masuk ke dalam game, game akan otomatis mengunduh dan menginstal update Konten Baru Versi 1. Alur Cerita Baru ■ Misi Trailblaze \"Planarcadia\" - \"Pengembara dari Rol Film\" Bayangan Finality muncul kembali, ancaman takdir terus membayangi. Jauh di dalam anomali tersebut, seorang pengembara dari alam semesta lain menantikan kedatanganmu .... Waktu Dibuka: Dibuka secara permanen setelah update Versi 4.8 Syarat Partisipasi: Level Trailblaze ≥ Lv. 21 ※ Selama periode Versi 4.8, konten ini dapat dimainkan lebih awal melalui fitur \"Pandangan Finality\". ※ Trailblazer disarankan untuk memainkan konten ini setelah menyelesaikan Misi Trailblaze \"Planarcadia\" - \"Kini, Sematkan Tawa pada Seluruh Bintang\". ■ Misi Trailblaze Lanjutan \"Planarcadia\" - \"Mimpi di Planarcadia\" Liburan yang seharusnya santai malah berubah menjadi kekacauan total. Selain wispae yang merajalela di utopia, para pendatang asing dan rekan \"en-nah\" mereka pun ikut tergulung ke dalam panggung yang tak terkendali. Akibatnya, simfoni lintas dunia akan segera berdentang. Waktu Dibuka: Dibuka secara permanen setelah update Versi 4.8 Syarat Partisipasi: Level Trailblaze ≥ Lv. 3 ※ Selama bermain, Trailblazer mungkin akan menjumpai beberapa latar tempat dan konten lebih awal. Selesaikan Misi Trailblaze \"Planarcadia\" - \"Pengembara dari Rol Film\" terlebih dahulu untuk pengalaman bermain yang lebih baik. 2. Karakter Baru ■ Karakter 5★ \"Ellen (Destruction: Ice)\" Ellen adalah karakter tipe DPS yang mengakibatkan DMG dalam jumlah besar dengan memanfaatkan Enhanced Basic Attack. Dia dapat membuat Basic Attack DMG yang diterima musuh meningkat, dan memperoleh poin untuk melancarkan Enhanced Basic Attack melalui berbagai cara. Selain itu, Ellen tidak hanya dapat memanggil \"Sharkboo\" untuk membantu dalam pertempuran, tapi dia juga dapat memicu Chain Attack saat satu tim dengan Astra Yao. ■ Karakter 5★ \"Astra Yao (Harmony: Quantum)\" Astra Yao adalah karakter tipe support yang memberikan buff Basic Attack untuk rekan tim. Dia dapat meningkatkan ATK dan Basic Attack DMG seluruh rekan tim, membuat Basic Attack memicu DMG Tambahan, serta meningkatkan DMG yang diterima seluruh musuh. Selain itu, saat satu tim dengan Ellen, Chain Attack mereka berdua juga dapat terpicu setelah Astra Yao melancarkan Ultimate. 3. Light Cone Baru ■ Light Cone 5★ \"No Shifts on Rainy Days (Destruction)\" Dapat diperoleh melalui Event Warp Light Cone \"Fiksasi Brilian: No Shifts on Rainy Days\". ■ Light Cone 5★ \"Shine Bright Like Her (Harmony)\" Dapat diperoleh melalui Event Warp Light Cone \"Fiksasi Brilian: Shine Bright Like Her\". 4. Kostum Baru ■ Kostum \"Fleeting Glow\" Kostum \"Yao Guang (Elation: Physical)\". Setelah update Versi 4.8, kostum \"Fleeting Glow\" akan tersedia di \"Etalase Kostum\" dan dijual senilai Oneiric Shard ×1.350 untuk waktu terbatas. Setelah waktu diskon berakhir, kostum akan kembali ke harga normal Oneiric Shard ×1.680. Waktu Diskon: Setelah update Versi 4.8 - 2027/02/01 03:59:00 ■ Gaya Perintis - Punggung \"Energi Idola\" Dapat dibeli di Toko menggunakan Stellar Jade. ■ Gaya Perintis - Aksesori Kepala \"Hawa Ganas Hiu\" Dapat diperoleh melalui event \"Simfoni Utopia 'En-nah'!\". 5. Latar Tempat Baru ■ Fasilitas Penahanan Anomali Dengan membaca pemberitahuan ini, Anda mengakui keberadaan fisik Fasilitas Penahanan Anomali. Mohon untuk tidak mendiskusikan isi dokumen ini di tempat yang tidak sah. [Kode]: Fasilitas Penahanan Anomali [Nama Lengkap]: Fasilitas Manajemen dan Penampungan Anomali [Afiliasi]: Departemen Pengembangan Teknologi IPC (saat ini dikelola oleh Departemen Investasi Strategis) Semoga Anda menjalani hari yang aman di Fasilitas Penahanan Anomali. 6. Event Baru ■ Melodi yang Bertautan Selama event berlangsung, Trailblazer dapat log in ke dalam game dan langsung mengambil karakter 5★ eksklusif kolaborasi \"Astra Yao (Harmony: Quantum)\" ×1 beserta material upgrade untuk meningkatkannya ke Lv. 60 secara gratis! Waktu Event: Setelah update Versi 4.8 - Sebelum Versi 5.0 berakhir Syarat Partisipasi: Level Trailblaze ≥ Lv. 3 ■ Karunia Pengembaraan Selama event berlangsung, log in ke dalam game setiap hari untuk mendapatkan hadiah check-in. Check in selama 7 hari dan dapatkan Star Rail Special Pass ×10 serta piaraan kolaborasi \"Eous\"! Waktu Event: Setelah update Versi 4.8 - 2027/01/31 03:59:00 ■ Simfoni Utopia \"En-nah\"! Terimalah misi dari Astra Yao untuk memimpin para Bangboo melawan wispae yang lepas kendali dan menemukan kembali teman-teman yang hilang. Waktu Event: Setelah update Versi 4.8 - 2027/02/01 03:59:00 ※ Event kolaborasi kali ini, \"Simfoni Utopia 'En-nah'!\", akan berlangsung seiring dengan progres Misi Trailblaze Lanjutan \"Mimpi di Planarcadia\". ■ Penahanan, Dimulai dari Dadu Banyak objek di Fasilitas Penahanan Anomali raib begitu saja. Ternyata, pelakunya adalah sebuah kardus biasa? Selesaikan tugas penahanan ini dengan keahlian dadumu yang luar biasa itu! Waktu Event: 2027/01/13 12:00:00 - 2027/02/01 03:59:00 Syarat Partisipasi: Level Trailblaze ≥ Lv. 21 ※ Selama bermain, Trailblazer mungkin akan menjumpai beberapa latar tempat dan konten lebih awal. Selesaikan Misi Trailblaze \"Planarcadia\" - \"Pengembara dari Rol Film\" terlebih dahulu untuk pengalaman bermain yang lebih baik. ■ Persiapan Tempur Gerbang menuju dunia yang baru terbuka perlahan ... selesaikan stage yang ditargetkan dalam tantangan waktu terbatas untuk mendapatkan sejumlah Relic dan Material Upgrade Karakter Versi 5.0 lebih awal. Bersiaplah untuk menghadapi tantangan yang menanti. Kamu juga dapat mengambil ekstra Trailblaze Power ×120 setiap harinya! Waktu Event: 2027/01/20 20:30:00 - 2027/02/01 03:59:00 Syarat partisipasi: Level Trailblaze ≥ Lv. 21 dan telah menyelesaikan Misi Trailblaze \"Jarilo-Ⅵ\" - \"Tidak Ada Waktu Untukku, Temanku\" ※ Harap pantau pengumuman resmi untuk informasi event lainnya. 7. Lainnya ■ Gameplay Gameplay tantangan dengan tingkat kesulitan tinggi, \"Arbitrase Anomali\", akan diperbarui seiring dengan update versi. Kamu dapat memperoleh hadiah Lone Stardust, Interference Key, Self-Modeling Resin, dan bingkai avatar untuk waktu terbatas. Tema Periode Ini: \"Arbitrase Anomali: Gelak Tawa dan Ratapan Nestapa\" \"Harta Menuju Cahaya\": Mode Game Permanen \"Apocalyptic Shadow\", \"Pure Fiction\", dan \"Forgotten Hall: Memory of Chaos\" akan diperbarui secara bergantian. Untuk informasi lebih lanjut, silakan lihat penjelasan berikut. Apocalyptic Shadow: Tamu Surgawi Militan 2026/12/28 04:00:00 - 2027/02/08 03:59:00 Saat target musuh yang memiliki \"Steadfast Safeguard\" terkena Weakness Break, akan membuat seluruh rekan tim menghapus Crowd Control Debuff dan beraksi lebih awal. Basic Attack DMG yang diterima seluruh target musuh meningkat 25%, dan Elation DMG meningkat 15%. Pure Fiction: Melukis Alam Fana 2027/01/11 04:00:00 - 2027/02/22 03:59:00 Setelah rekan tim melancarkan Basic Attack atau Ultimate untuk menyerang target musuh, setiap 1 target musuh yang terserang akan membuat rekan tim mengakumulasi ekstra 3 poin \"Nilai Ketangguhan\". Memory of Chaos: Teratai Reinkarnasi 2027/01/25 04:00:00 - 2027/03/08 03:59:00 Saat target musuh terkena Weakness Break, akan menambahkan 1 Hits Per Action bagi \"Memory Turbulence\". Jika target musuh adalah tingkatan elite atau lebih tinggi, maka akan menambahkan ekstra 1 Hits Per Action, maksimal dapat ditumpuk hingga 15 Hit. Saat setiap Putaran dimulai, setiap Hit \"Memory Turbulence\" akan mengakibatkan 1 kali DMG Dalam Jumlah Tetap pada target musuh acak. Kekuatan Voracity akan segera memudar. Tapi sebelum itu, Aha tidak akan meninggalkan atau menipumu. Sebaliknya, \"Dia\" akan terus membantumu. Level Kontaminasi yang bervariasi dari Korosi Voracity masih akan memengaruhi beberapa stage dan gameplay di Versi 4.8. Saat menghadapi musuh yang terkorosi oleh Voracity, kamu tetap bisa mendapatkan buff \"Aha's Big Help\" Lv. 3. ■ Lainnya Menambahkan piaraan baru \"Eous\", yang dapat diperoleh melalui akumulasi check-in di event versi 4.8 \"Karunia Pengembaraan\". Menambahkan Bundle Giftbox \"Bangboo Menyerang!\", berisi Kartu Nama \"Ada Bangboo di Galaksi\", Bingkai Pesan \"Awas Ada Hiu\", Avatar \"Eous\", \"Sharkboo\", dan \"Snap\". Trailblazer dapat membelinya di Toko menggunakan Stellar Jade. Avatar baru \"Pemenang Terakhir\" telah ditambahkan di \"Toko Herta\" dan dapat ditukar dengan Herta Bond. Menambahkan beberapa konten item bacaan, pesan singkat, disk, dekorasi rumah, Achievement, entri Arsip, teks pengenalan di layar pemuatan, dan konten lainnya. Semua itu akan dibuka secara bertahap seiring dengan majunya progres perintisan. Penyesuaian dan Optimalisasi ■ Karakter dan Musuh Menyesuaikan deskripsi sebagian kemampuan musuh \"Divine Skull of Indulgence\". Penyesuaian ini tidak memengaruhi efek kemampuan sebenarnya. Menyesuaikan logika tampilan Nilai Aksi setelah karakter terbebas dari \"Giant Hand of Destiny (Clenched)\" saat bertempur melawan musuh \"Divine Skull of Indulgence\". Penyesuaian ini tidak memengaruhi efek yang sebenarnya. ■ Pertempuran Menyesuaikan dan mengoptimalkan waktu kemunculan rekan tim lainnya di antarmuka setelah karakter \"Himeko • Nova (Erudition: Fire)\" melancarkan Ultimate dalam pertempuran. Mengoptimalkan tampilan efek visual Ultimate karakter Boothill (Hunt: Physical) pada kondisi tertentu saat bertempur melawan sebagian target musuh. Sebagian tampilan akan berubah seiring target musuh memasuki fase berikutnya. ■ Misi Menyesuaikan persyaratan item yang perlu diserahkan dalam alur Misi Petualangan \"'Interstellar', Berangkat!\" untuk menghindari masalah misi tidak dapat diselesaikan dalam kondisi tertentu. Trailblazer yang sudah menyelesaikan misi ini tidak akan terpengaruh. ■ Gameplay Dalam \"Perang Mata Uang\", setelah melacak Ikatan atau menerapkan panduan strategi, karakter yang dapat dibeli di \"Toko Trailblaze\" milik Ikatan Faksi \"Merintis Jalur Perak\" akan mendapatkan ikon rekomendasi yang sesuai. Menyesuaikan sebagian deskripsi efek Eidolon 1 karakter \"Pearl (Elation: Ice)\" dalam \"Perang Mata Uang\". Penyesuaian ini tidak memengaruhi efek yang sebenarnya. Menyesuaikan sebagian deskripsi efek \"Certified Banger\" yang dimiliki karakter \"Trailblazer (Elation: Lightning)\" saat berada di posisi Off-Field dalam \"Perang Mata Uang\". Penyesuaian ini tidak memengaruhi efek yang sebenarnya. Menyesuaikan dan mengoptimalkan logika pelancaran kemampuan saat Auto-Battle ketika Karakter \"Tribbie (Harmony: Quantum)\" berada di On-Field pada \"Perang Mata Uang\". ■ Latar Tempat Mengoptimalkan sebagian tampilan suasana pada latar tempat \"Starfroster\" saat memainkan game di perangkat mobile. ■ Sistem Mengoptimalkan pengalaman interaksi saat menggunakan fitur \"Pandangan Finality\" untuk membuka sebagian event lebih awal. Mulai Versi 4.8, sebagian Konten Event di \"Catatan Perjalanan\" yang alur ceritanya relatif independen dari Misi Prasyarat akan ditandai dengan \"Mainkan Sekarang\". Trailblazer dapat membukanya dan langsung menjelajahinya dengan tenang tanpa perlu konfirmasi kedua, dan cutscene peluncuran \"Pandangan Finality\" juga tidak akan diputar. ■ Audio Mengoptimalkan sebagian suara dialog dalam progres Misi Trailblaze \"Planarcadia\" - \"Kini, Sematkan Tawa pada Seluruh Bintang\" saat menggunakan suara Bahasa Jepang. Mengoptimalkan sebagian suara dialog dalam progres Misi Trailblaze \"Penacony\" - \"Di Zaman Kami\", \"Planarcadia\" - \"Maka, Semua Makhluk Tertawa Tiada Henti\", \"Terbenam di Sungai Kelupaan Milik Kehidupan\", \"Kini, Sematkan Tawa pada Seluruh Bintang\", dan \"Astropolis\" - \"Pertaruhan di Astropolis\" saat menggunakan suara Bahasa Korea. Mengoptimalkan sebagian suara percakapan dalam progres Misi Bersama \"Surat dari Wanita Misterius\" saat menggunakan suara Bahasa Korea. Mengoptimalkan sebagian suara interaksi karakter \"Luocha (Abundance: Imaginary)\" saat menggunakan suara Bahasa Korea. Menyesuaikan sebagian suara \"Siaran Interastral Peace\" pada latar tempat \"Parlor Car\" saat menggunakan suara Bahasa Korea. ■ Lainnya Setelah update Versi 4.8, spesifikasi minimum untuk perangkat iOS akan disesuaikan menjadi iOS 15.0 atau lebih tinggi, dan menambahkan dukungan kompatibilitas untuk model iPhone Duo. Menyesuaikan dan mengoptimalkan tampilan beberapa UI di dalam game. Menyesuaikan dan mengoptimalkan pengalaman interaksi saat keluar dari beberapa gameplay dan stage, petunjuk tombol terkait dapat dilihat di dalam game. Menyesuaikan sebagian teks deskripsi pada entri \"Puzzle Mimpi I\" di \"Tutorial\". Perbaikan Masalah ■ Karakter dan Musuh Memperbaiki masalah Serangan Lanjutan yang terpicu secara tidak normal pada kondisi tertentu setelah karakter \"Acheron (Nihility: Lightning)\" yang mengaktifkan Eidolon Tali Takdir terbebas dari status kontrol. Memperbaiki masalah pada karakter \"Black Swan (Nihility: Wind)\" yang diperkuat, di mana pada kondisi tertentu, efek \"mengabaikan DEF target\" dari \"Arcana\" berfungsi secara tidak normal. Memperbaiki masalah di mana pada kondisi tertentu, Elation Skill yang langsung dilancarkan oleh karakter \"Yao Guang (Elation: Physical)\" melalui Ultimate karakter \"Trailblazer (Elation: Lightning)\" berfungsi secara tidak normal. Memperbaiki masalah ketidaknormalan tampilan efek khusus kemampuan saat karakter \"Trailblazer (Elation: Lightning)\" melancarkan Ultimate pada Memosprite \"Summer Songbird\". Memperbaiki masalah di mana pada kondisi tertentu, saat efek Serangan Kejutan yang diberikan oleh karakter \"Cerydra (Harmony: Wind)\" terpicu, pelancaran Enhanced Skill oleh karakter \"Rin Tohsaka (Erudition: Quantum)\" menjadi abnormal. Memperbaiki masalah karakter \"Archer (Hunt: Quantum)\" yang tidak dapat menyerang target setelah melancarkan Technique pada sebagian target musuh dalam kondisi tertentu. Memperbaiki masalah ketidaknormalan model kaki pada kondisi tertentu saat sebagian karakter menggunakan kostum selama eksplorasi. Memperbaiki masalah ketidaknormalan sebagian model, efek visual, dan tampilan gerakan tubuh sebagian karakter, NPC, dan musuh. Memperbaiki masalah ketidaknormalan progres game yang berpeluang terjadi dalam kondisi tertentu setelah melakukan Weakness Break pada musuh \"Divine Skull of Indulgence\" saat bertempur melawannya. Memperbaiki masalah saat bertarung melawan musuh \"Divine Skull of Indulgence\" dalam status \"Ravenous Primal Desire\", di mana saat sebagian rekan tim gagal terus mengurangi nilai HP-nya, kemampuan tidak langsung berakhir, dan memicu efek pemulihan HP musuh \"Ravenous Primal Desire\". Memperbaiki masalah ketidaknormalan tampilan gerakan karakter pada antarmuka Kondisi Pertempuran saat bertempur melawan musuh \"Divine Skull of Indulgence\", ketika sebagian karakter tim disembunyikan dalam \"Giant Hand of Destiny (Clenched)\" pada kondisi tertentu. Memperbaiki masalah ketidaknormalan waktu berlakunya status \"Master of Phantasia's Blessing\" pada kondisi tertentu saat bertempur melawan musuh \"'Embryo of Philosophy' Madness\". Memperbaiki masalah ketidaknormalan progres game saat memilih karakter tim untuk memasuki status \"Nemesis\" pada kondisi tertentu saat bertempur melawan musuh \"Harbinger of Death: Swarm Nightmare\". ■ Pertempuran Memperbaiki masalah ketidaknormalan tampilan Susunan Aksi pada kondisi tertentu saat rekan tim memperoleh giliran tambahan dalam pertempuran. Masalah ini tidak memengaruhi urutan aksi yang sebenarnya. Memperbaiki masalah dalam pertempuran manual, di mana pada kondisi tertentu, Ultimate karakter \"Robin • Summeretto (Remembrance: Wind)\" berpeluang tidak dapat dilancarkan secara normal. Memperbaiki masalah \"Aha Instant\" yang berpeluang tidak normal dalam pertempuran pada kondisi tertentu. Memperbaiki masalah ketidaknormalan interaksi pada kondisi tertentu saat melihat unit terkait target melalui Susunan Aksi dalam pertempuran ketika memainkan game menggunakan controller. ■ Misi Memperbaiki masalah ketidaknormalan tampilan pertunjukan sebagian alur cerita dalam progres Misi Trailblaze \"Planarcadia\" - \"Kini, Sematkan Tawa pada Seluruh Bintang\". Memperbaiki masalah ketidaknormalan tampilan kamera pada sebagian dialog cerita di alur \"Berita Rakun\" - \"Urusan Redaksi\" - \"Perebutan Legitimasi Kantor Pusat Surat Kabar\". Memperbaiki masalah ketidaknormalan sebagian suasana di latar tempat \"Menara Penunjuk\" setelah menyelesaikan \"Berita Rakun\" - \"Urusan Redaksi\" - \"Lahirnya Presdir Baru Anjing Rakun\" pada kondisi tertentu. ■ Gameplay Memperbaiki masalah ketidaknormalan pada stats SPD saat sebagian karakter berada di Off-Field dalam \"Perang Mata Uang\". Memperbaiki masalah ketidaknormalan efektivitas beberapa efek Eidolon 1 dan 2 saat karakter \"Hyacine (Remembrance: Wind)\" berada di Off-Field di \"Perang Mata Uang\". Memperbaiki masalah ketidaknormalan stats SPD milik \"Lightning-Lord\" karakter \"Jing Yuan (Erudition: Lightning)\" pada kondisi tertentu saat bertempur melawan sebagian target musuh di \"Perang Mata Uang\". Memperbaiki masalah ketidaknormalan DMG yang diakibatkan \"Lightning-Lord\" milik karakter \"Jing Yuan (Erudition: Lightning)\" pada kondisi tertentu di \"Perang Mata Uang\". Memperbaiki masalah ketidaknormalan durasi status \"The Beatified\" pada kondisi tertentu saat karakter \"Sunday (Harmony: Imaginary)\" berada di On-Field di \"Perang Mata Uang\". Memperbaiki masalah kesalahan hitungan \"Flying Aureus\" milik karakter \"Feixiao (Hunt: Wind)\" di \"Perang Mata Uang\" pada kondisi tertentu saat rekan tim di Off-Field menyerang. Memperbaiki masalah ketidaknormalan efek perolehan giliran tambahan di \"Perang Mata Uang\", saat target terbebas dari status kontrol setelah karakter \"Trailblazer (Elation: Lightning)\" membuat rekan tim menjadi \"Popular Streamer\". Memperbaiki masalah terdapat peluang munculnya tampilan layar tersendat secara tidak normal di \"Perang Mata Uang\" saat karakter \"March 7th (Hunt: Imaginary)\" mengenakan equipment tertentu. Memperbaiki masalah ketidaknormalan sebagian efek equipment di \"Perang Mata Uang\", saat karakter \"Robin • Summeretto (Remembrance: Wind)\" mengaktifkan Eidolon 6 dan mengenakan equipment \"Mesin Gerak Abadi\". Memperbaiki masalah ketidaknormalan progres game pada kondisi tertentu saat bertempur melawan sebagian target musuh di \"Perang Mata Uang\". Memperbaiki masalah pada \"Perang Mata Uang\", di mana setelah karakter \"Aeon ★ Aha (Elation: Quantum)\" memilih sebagian Plot Armor dan meningkatkan biaya, Plot Armor berfungsi secara tidak normal dalam kondisi tertentu. Memperbaiki masalah di \"Perang Mata Uang\" di mana dalam kondisi tertentu, karakter tidak dapat melakukan Synthesis ke level bintang yang lebih tinggi setelah tidak lagi memiliki Plot Armor \"Menyendiri\". Memperbaiki masalah ketidaknormalan progres game yang terjadi dalam kondisi tertentu saat memilih Plot Armor \"Raksasa Angkuh\" dan Strategi Investasi \"Pekerjaan Seumur Hidup\" secara bersamaan di \"Perang Mata Uang\". Memperbaiki masalah karakter yang berpeluang hilang pada kondisi tertentu di \"Perang Mata Uang\" saat Plot Armor \"Warisan Tekad\" aktif. Memperbaiki masalah sebagian target \"Ekspektasi Profit\" yang tidak dapat dicapai atau dihitung pada kondisi tertentu di \"Perang Mata Uang\" setelah memilih ulang Plot Armor. Memperbaiki masalah pada \"Perang Mata Uang\", di mana saat Rekan Peristiwa \"Sunpati\" memajukan tahap suplai, sebagian Strategi Investasi berfungsi secara tidak normal dalam kondisi tertentu. Memperbaiki masalah kesalahan pada beberapa pilihan dan ketidaknormalan interaksi pada kondisi tertentu di \"Perang Mata Uang\" saat Rekan Peristiwa \"Ikan Mutiara\" meniru rekan. Memperbaiki masalah pada \"Perang Mata Uang\", di mana efek \"Imagenesis: Plot Armor\" yang diberikan Ikatan Faksi \"Permainan Bulan Imajinasi: Penamaan\" berfungsi secara tidak normal dalam kondisi tertentu. Memperbaiki masalah ketidaknormalan efek pemulihan HP rekan on-field setelah melancarkan Ultimate saat anggota tim Ikatan berada di Off-Field setelah mengaktifkan Ikatan Aliran \"Perlindungan\" di \"Perang Mata Uang\". Memperbaiki masalah ketidaknormalan progres game pada kondisi tertentu saat mengaktifkan Ikatan Faksi \"Jalinan Dunia Mimpi\" dan memilih karakter untuk melakukan Dance of Two di \"Perang Mata Uang\". Memperbaiki masalah Lucky Strike Rate dan Lucky Strike DMG yang tidak memperoleh buff di \"Perang Mata Uang\" saat mengaktifkan Ikatan Faksi \"Serikat Dagang Astropolis\" dan anggota tim Ikatan melebihi 8 orang. Memperbaiki masalah ketidaknormalan progres game pada kondisi tertentu saat memilih sebagian karakter sebagai Shifu melalui Ikatan khusus \"Berguru\" di \"Perang Mata Uang\". Memperbaiki masalah berkurangnya jumlah Plot Armor dalam kondisi tertentu saat Plot Armor yang dipilih ulang melalui Strategi Investasi \"Syuting Selesai\" duplikat dengan \"Imagenesis: Plot Armor\" yang sudah ada di \"Perang Mata Uang\". Memperbaiki masalah efek equipment tertentu yang tidak ditingkatkan dengan benar setelah sebagian equipment ditingkatkan sementara menjadi equipment keistimewaan pada kondisi tertentu di \"Perang Mata Uang\". Memperbaiki masalah ketidaknormalan efek Pengurangan DMG equipment \"Topeng Tak Bernama\" pada kondisi tertentu di \"Perang Mata Uang\". Memperbaiki masalah kesalahan pada sebagian deskripsi efek equipment \"Injektor Kepercayaan Diri\" milik \"Aha\" di \"Perang Mata Uang\". Setelah perbaikan, deskripsi akan sama dengan efek yang sebenarnya. Memperbaiki masalah ketidaknormalan tampilan bijih kristal yang berpeluang terjadi pada kondisi tertentu di \"Perang Mata Uang\". Memperbaiki masalah ketidaknormalan tampilan ikon status sebagian karakter saat bertempur di \"Perang Mata Uang\". Masalah ini tidak memengaruhi efek yang sebenarnya. Memperbaiki masalah di mana pada kondisi tertentu, hadiah \"Tes Awal\" dan \"Tes Lanjutan\" di \"Perang Mata Uang\" tidak dapat diambil secara normal. Setelah perbaikan, Trailblazer yang sebelumnya memenuhi syarat hadiah tetapi mengalami masalah ini, dapat ke antarmuka \"Perang Mata Uang\" untuk memperoleh hadiahnya secara otomatis. Memperbaiki masalah ketidaknormalan penampilan beberapa Affix yang tidak ada di musim saat ini di \"Perang Mata Uang\" - \"Bank Data\" - \"Indeks Affix\". Memperbaiki masalah mekanisme tambahan \"Pilih Ulang Tokoh Utama\" yang tidak efektif di Mode Overclock pada \"Perang Mata Uang\" - \"Susunan Keunggulan\". Memperbaiki masalah pada latar tempat \"Starfroster\" di sebagian gameplay \"Jump 2D!\", di mana aksi terhalang secara tidak normal dalam kondisi tertentu. ■ Latar Tempat Memperbaiki masalah ketidaknormalan beberapa tampilan dialog dalam kondisi tertentu setelah berinteraksi dengan \"Pistol Penilai\" di latar tempat \"Bar 'Ujung Dunia'\". Memperbaiki masalah ketidaknormalan tampilan model karakter saat menaiki kincir air di latar tempat Grove of Epiphany \"Hutan Bisikan\". ■ Sistem Memperbaiki masalah ketidaknormalan sebagian efek tampilan teks deskripsi singkat Trace Bawaan \"Faces of Elation\" di antarmuka Trace. ■ Audio Memperbaiki masalah ketidaknormalan sebagian musik dan efek suara dalam kondisi tertentu. Memperbaiki masalah kesalahan urutan beberapa entri suara pertempuran milik karakter \"Himeko • Nova (Erudition: Fire)\", \"Silver Wolf (Nihility: Quantum)\", dan \"Blade (Destruction: Wind)\". Memperbaiki masalah tidak sinkronnya dialog suara dan teks (subtitle) pada beberapa animasi cerita dalam Misi Trailblaze \"Planarcadia — Kini, Sematkan Tawa pada Seluruh Bintang\" saat bahasa pengisi suara diatur ke Bahasa Inggris atau Bahasa Korea. Memperbaiki masalah kesalahan sebagian suara dialog pada progres Misi Trailblaze \"Xianzhou 'Luofu'\" - \"Terbang dengan Angin\" saat menggunakan suara Bahasa Korea. Memperbaiki masalah kesalahan sebagian suara dialog pada progres Misi Trailblaze \"Planarcadia\" - \"Terbenam di Sungai Kelupaan Milik Kehidupan\" saat menggunakan suara Bahasa Korea. Memperbaiki masalah kesalahan sebagian suara dialog pada progres Misi Bersama \"Kehidupan Tanpa Akhir\" saat menggunakan suara Bahasa Korea. Memperbaiki kesalahan sebagian suara dialog dari NPC \"Robin • Summeretto\" saat berkunjung ke Express, saat menggunakan suara Bahasa Korea. Memperbaiki masalah sebagian suara \"siaran Interastral Peace\" yang salah pada latar tempat \"Parlor Car\" saat menggunakan suara Bahasa Korea. ■ Lainnya Memperbaiki masalah ketidaknormalan sebagian tampilan UI dalam game. Memperbaiki masalah ketidaknormalan tampilan nilai tertentu di beberapa antarmuka pada kondisi tertentu. Perbaikan ini tidak memengaruhi efek aktual di dalam game. Memperbaiki masalah ketidaknormalan Achievement \"Bukti Keotentikan Senyuman\" yang tidak dapat dicapai dalam kondisi tertentu. Memperbaiki masalah ketidaknormalan tampilan sebagian model pada kondisi tertentu saat Chimera dimasukkan ke dalam tim Piaraan Fantasi. Memperbaiki masalah ketidaknormalan progres game saat membuka \"Kotak Ciptaan Meong\" pada kondisi tertentu. Menyesuaikan, mengoptimalkan, dan memperbaiki teks pada 13 bahasa dalam game. Penyesuaian ini tidak akan memengaruhi efek yang sebenarnya. Trailblazer dapat mengganti bahasa melalui \"Halaman Ponsel - Pengaturan - Bahasa\", dan melihat perubahan yang termasuk dalam pengumuman. Perbaikan dan penyempurnaan untuk bahasa Indonesia termasuk (tidak memengaruhi efek sebenarnya): Menyesuaikan dan mengoptimalkan beberapa deskripsi teks seperti teks dialog alur cerita, item bacaan, ringkasan alur cerita, deskripsi misi, nama misi, pesan, deskripsi item, asal-usul item, nama NPC, pengenalan musuh, deskripsi kemampuan musuh, petunjuk sistem, panduan tutorial, deskripsi stage, penjelasan peraturan, teks dalam \"Perang Mata Uang\", teks dalam \"Simulated Universe\", teks dalam \"Berita Rakun\", penjelasan event, nama latar tempat, deskripsi Data Bank, teks dalam gameplay, deskripsi item, dll. Mengoptimalkan sebagian teks pada Kisah Karakter \"Silver Wolf LV.999 (Elation: Imaginary)\". Memperbaiki masalah kesalahan teks pada sebagian Kisah Karakter \"Ruan Mei (Harmony: Ice)\" dan \"Aventurine (Preservation: Imaginary)\". Memperbaiki masalah kesalahan teks pada deskripsi syarat penyelesaian Achievement \"Perwakilan SoulGlad\"."
       },
       "image": "https://sdk.hoyoverse.com/upload/ann/2026/11/20/01f92cfe9ae63dd44a70f3e976a2ed89_1696511995974826985_transformed.png",
-      "startsAt": "2026-12-22T10:00:00.000Z",
-      "endsAt": "2027-01-31T10:00:00.000Z",
-      "postedAt": "2026-12-22T10:00:00.000Z",
+      "startsAt": "2026-12-22T23:00:00.000Z",
+      "endsAt": "2027-01-31T23:00:00.000Z",
+      "postedAt": "2026-12-22T23:00:00.000Z",
       "characters": [],
       "weapons": [],
       "rewards": [],

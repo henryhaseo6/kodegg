@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T03:45:56.187Z",
+ "updatedAt": "2026-12-28T04:06:30.084Z",
  "v": 1,
  "jadwal": {
   "1-anime-speed": [
@@ -38,6 +38,14 @@
     "judul": "AA: Last One of 2026",
     "mulai": "2026-12-30T13:00:09.986Z",
     "akhir": "2026-12-30T14:00:09.986Z"
+   }
+  ],
+  "1-corrupted-scythe-evolution": [
+   {
+    "id": "4002317246216143449",
+    "judul": "PvP + AA",
+    "mulai": "2026-12-30T20:00:01.941Z",
+    "akhir": "2026-12-31T23:59:01.941Z"
    }
   ],
   "1-drain-water-for-treasure": [
