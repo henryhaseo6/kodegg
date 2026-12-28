@@ -1,7 +1,7 @@
 // Catatan KodeGG untuk Pixel Zombie Arena (Roblox, OMG - One More Games). Bahan: patch notes v7.8.5 (22 Des 2026) dan 70 pengumuman di #announcements Discord
 // resminya (26 Nov sampai 21 Des 2026, diekspor pemilik situs 21 Des 2026; kodenya di worker/src/pengumuman-manual.mjs)
 // ditambah pengumuman Discord 24 sampai 26 Des 2026 (v7.8.6, pohon Natal, Clan Boss Nyx, dan akhir pekan terakhir Season 3),
-// beserta screenshot clan, quest, dan Settings di dalamnya, serta deskripsi dan event resminya di Roblox (API publik).
+// dan Auto Skills (28 Des 2026, 00.51 UTC), beserta screenshot clan, quest, dan Settings di dalamnya, serta deskripsi dan event resminya di Roblox (API publik).
 //
 // Angka yang berubah di update berikutnya memakai yang terbaru: Saved Runs (v7.1 lalu 15 Des), Dragon Slayer +50% (v6.7),
 // checkpoint tiap 50 step (6.4). Sengaja TIDAK ditulis: harga Robux, clan yang dihukum, dan nama pemain.
@@ -21,7 +21,7 @@ export default {
       "Clan rules and rewards, the Clan Boss, all three raids, Weapon Reforge, the Gift Tower, crate guarantees and wave 100+.",
     ),
   },
-  diperbarui: "2026-12-26T05:23:00Z",
+  diperbarui: "2026-12-28T05:23:00Z",
   ringkas: t(
     "Pixel Zombie Arena adalah game bertahan dari gelombang zombie di Roblox, dibuat OMG - One More Games. Kamu bisa main sendiri atau berempat, memilih class, lalu menahan zombie di tiga map: Rooftops, Cargo Ship, dan Subway. Gamenya dibuat 29 September 2026 dan sudah dikunjungi lebih dari 29 juta kali.",
     "Pixel Zombie Arena is a zombie wave defense game on Roblox by OMG - One More Games. Play solo or in a squad of four, pick a class, then hold the line on three maps: Rooftops, Cargo Ship and Subway. The game was created on 29 September 2026 and has passed 29 million visits.",
@@ -161,11 +161,12 @@ export default {
     },
     {
       judul: t("Supaya run panjangmu tidak sia-sia", "How to protect a long run"),
-      ket: t("Fitur yang sering terlewat, dari patch notes v4.5 sampai v7.2.", "Easy-to-miss features from the v4.5 to v7.2 patch notes."),
+      ket: t("Fitur yang sering terlewat, dari patch notes v4.5 sampai v7.2, ditambah Auto Skills dari pengumuman 28 Desember 2026.", "Easy-to-miss features from the v4.5 to v7.2 patch notes, plus Auto Skills from the 28 December 2026 announcement."),
       baris: [
         { nama: "Saved Runs", id: "Money dan rekor wave disimpan tiap 5 wave mulai wave 10, lalu tiap 10 wave mulai wave 30.", en: "Your Money and wave record are saved every 5 waves from wave 10, then every 10 waves from wave 30." },
         { nama: "Rejoin", id: "Terputus saat main bareng? Kembali dalam 5 menit dan tekan Rejoin di camp.", en: "Disconnected from a squad match? Come back within 5 minutes and press Rejoin at camp." },
         { nama: "Auto Fire", id: "Senjatamu menembak sendiri saat zombie masuk jangkauan.", en: "Your gun fires by itself when zombies are in range." },
+        { nama: "Auto Skills (beta)", id: "Tahan sebuah skill sampai frame-nya penuh, lalu skill itu jalan sendiri. Tap lagi untuk mematikannya. Bangunan seperti walls dan turrets, Ultimate, dan beberapa special move tetap harus kamu tekan sendiri. Kalau belum muncul, rejoin.", en: "Hold a skill until its frame fills up, and it keeps going by itself. Tap it to turn it off. Things you build, like walls and turrets, Ultimates and a few special moves are still up to you. Rejoin if you don't see it yet." },
         { nama: t("Pause", "Pause"), id: "Bisa saat main sendiri. Tekan P atau tombol di kanan atas.", en: "Works when you play solo. Press P or the button at the top right." },
         { nama: t("Membongkar bangunan", "Removing builds"), id: "Berdiri di atasnya dan tahan tombol skill-nya untuk mendapat kembali 20% diamond.", en: "Stand on it and hold its skill button to get 20% of the diamonds back." },
         { nama: "Wave Skip", id: "Berjalan kalau semua kecuali satu pemain menyalakannya, dan semua mendapat bonusnya.", en: "Starts when all but one player turn it on, and everyone gets the bonus." },
