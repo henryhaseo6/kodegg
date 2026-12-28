@@ -1273,6 +1273,20 @@ test("Anime Pixel Legends: tiga halaman topik, tiap gambar dipakai dan ukurannya
   for (const b of baris) for (const l of [b.butir, b.langkah]) (l?.id ?? []).forEach((x, i) => assert.equal(n(x), n(l.en[i]), x));
 });
 
+test("Steal an Anime Pack: empat halaman topik, tiap gambar dipakai dan ukurannya benar, angkanya sama sampai ke butirnya", async () => {
+  const c = catatanGame("steal-an-anime-pack"), { gambarTopik } = await import("../src/catatan/saap-topik.mjs"), sharp = (await import("sharp")).default;
+  assert.deepEqual(c.angka.filter((a) => a.soal === "kelas").map((a) => a.kelas.slug), ["shenran", "dungeon-teams", "infinite-train", "traits-mutations"]);
+  const n = (s) => (s.match(/\d[\d.,]*\d|\d/g) ?? []).map((x) => x.replace(/[.,]/g, "")).sort().join(" ");
+  const baris = c.angka.flatMap((a) => a.baris), foto = baris.flatMap((b) => b.foto ?? []);
+  assert.deepEqual([...new Set(foto.map((f) => f.src.split("/").at(-1).slice(0, -5)))].sort(), [...gambarTopik].sort());
+  for (const f of foto) {
+    const m = await sharp(new URL(`../public${f.src}`, import.meta.url).pathname).metadata();
+    assert.deepEqual([m.width, m.height], [f.lebar, f.tinggi], f.src);
+    assert.equal(n(f.id), n(f.en), f.en);
+  }
+  for (const b of baris) for (const l of [b.butir, b.langkah]) { assert.equal(l?.id.length, l?.en.length); (l?.id ?? []).forEach((x, i) => assert.equal(n(x), n(l.en[i]), x)); }
+});
+
 test("Ascendia Online: empat halaman topik, tiap gambar dipakai dan ukurannya benar, angkanya sama sampai ke butirnya", async () => {
   const c = catatanGame("ascendia-online"), { UKURAN } = await import("../src/catatan/ascendia-panduan.mjs"), sharp = (await import("sharp")).default;
   assert.deepEqual(c.angka.filter((a) => a.soal === "kelas").map((a) => a.kelas.slug), ["builds", "gear", "bosses", "leveling"]);
