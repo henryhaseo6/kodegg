@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T08:28:39.498Z",
+ "updatedAt": "2026-12-28T08:41:54.206Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -4785,31 +4785,6 @@
    }
   ],
   "gov": [
-   {
-    "id": "1587018836304072816",
-    "waktu": "2026-12-28T08:04:59.296Z",
-    "url": "https://discord.com/channels/946719263866101821/946719766758973460/1587018514756141161",
-    "jenis": "jadwal",
-    "sampai": "2026-12-31",
-    "judul": {
-     "id": "Maintenance dan update versi 31 Desember",
-     "en": "Maintenance and version update on 31 December"
-    },
-    "isi": {
-     "id": "Maintenance dan update versi berlangsung 31 Desember pukul 11:00 sampai 18:00 (UTC+9). Durasi sebenarnya bisa berbeda.",
-     "en": "Maintenance and a version update run on 31 December from 11:00 to 18:00 (UTC+9). The actual duration may vary."
-    },
-    "rincian": {
-     "id": [
-      "Ruang penyimpanan: HP perlu punya sedikitnya 18GB ruang kosong untuk update, dan 25GB untuk Commander baru yang main NIKKE pertama kali",
-      "Kompensasi: kompensasi maintenance akan diumumkan kemudian"
-     ],
-     "en": [
-      "Storage: your phone needs at least 18GB of free space for the update, and 25GB for new Commanders playing NIKKE for the first time",
-      "Compensation: maintenance compensation will be announced at a later stage"
-     ]
-    }
-   },
    {
     "id": "1586678115936116863",
     "waktu": "2026-12-27T09:13:50.339Z",
@@ -10334,15 +10309,27 @@
    {
     "id": "1586959117292142734",
     "waktu": "2026-12-28T03:54:22.759Z",
-    "url": "https://discord.com/channels/1571873730735382548/1574084819233677433/1586955446948864183",
+    "url": "https://discord.com/channels/1571873730735382548/1574084819233677433/1587026246934601770",
     "jenis": "update",
     "judul": {
      "id": "Bombsight bisa membawa pemain lain",
      "en": "Bombsight can carry other players"
     },
     "isi": {
-     "id": "Bombsight sekarang bisa membawa pemain lain dengan menahan E di dekat mereka.",
-     "en": "Bombsight can now carry other players by holding E near them."
+     "id": "Bombsight bisa membawa pemain lain dengan menahan E di dekat mereka. Karakter terbang mana pun juga bisa mengangkat anggota crew yang sama, dan Spider bisa berayun ke karakter terbang.",
+     "en": "Bombsight can carry other players by holding E near them. Any flying character can also pick up people in the same crew, and Spider can swing onto flying characters."
+    },
+    "rincian": {
+     "id": [
+      "Bombsight: bisa membawa pemain lain dengan menahan E di dekat mereka",
+      "Karakter terbang: bisa mengangkat pemain yang berada di crew yang sama",
+      "Spider: bisa berayun ke karakter terbang tanpa perlu crew, dan senjata tetap bisa dipakai saat melakukannya"
+     ],
+     "en": [
+      "Bombsight: can carry other players by holding E near them",
+      "Flying characters: can pick up players in the same crew",
+      "Spider: can swing onto flying characters without needing a crew, and guns can still be used while doing it"
+     ]
     }
    },
    {
@@ -14437,7 +14424,10 @@
   "1585722941239829309": "3657d703858e",
   "1585341232162224436": "b6328b0e150f",
   "1584751189273251375": "f68df990c934",
-  "1585503180518307555": "1fa58642be16"
+  "1585503180518307555": "1fa58642be16",
+  "1587026461259206787": "cfb65ff8d06c",
+  "1587026489533145252": "0a20284860e4",
+  "1587026519786524723": "59266ff631b6"
  },
  "grupPada": [
   "2026-12-28T08:28:39.491Z",
