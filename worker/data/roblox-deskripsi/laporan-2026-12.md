@@ -7251,3 +7251,28 @@ Dibaca 1 deskripsi · 0 kode · 0 kode baru · 0 ragu · ditolak pagar 0 · dile
 
 **Tanpa kode & tanpa catatan (1):** Realistic Basketball (game baru dipantau / potret pertama)
 
+## 2026-12-28 05:07 UTC — API (claude-haiku-5-5)
+Dibaca 1 deskripsi · 4 kode · 2 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **2027** · DON'T BRAKE — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **SHOOTER** · DON'T BRAKE — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+
+### DON'T BRAKE · 4080 pemain · [deskripsi](https://www.roblox.com/games/139648921332261/)
+Versi 2026-12-28 05:02 UTC · berubah +5/−5 baris
+  + `🚨 The FREERIDE update is here!`
+  + `🏍️ New mode: FREERIDE. A huge open map with a city, highways, tunnels and giant ramps.`
+  + `No race, no monster on your tail.`
+  + `🎄 XMAS PASS: last days! It ends December 30, then it's gone forever.`
+  + `🎁 Codes: 2027, WELCOME, SHOOTER and XMAS`
+  − `🚨 The CITY update is here!`
+  − `🏙️ New map, 4-player mode, new monsters and 3 new vehicles.`
+  − `🎄 The XMAS event is still going!`
+  − `One race a day to open a box, until December 25.`
+  − `🎁 Codes: WELCOME and XMAS`
+Kode:
+- BARU · **2027** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **WELCOME** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- BARU · **SHOOTER** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **XMAS** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+

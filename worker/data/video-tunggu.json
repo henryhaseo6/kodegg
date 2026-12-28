@@ -52,6 +52,83 @@
     }
    ]
   },
+  "mobile:gi": {
+   "nama": "Genshin Impact",
+   "slug": "genshin-impact",
+   "pemain": 0,
+   "jenis": "baru",
+   "sejak": "2026-12-28T03:46:31.106Z",
+   "kode": [
+    {
+     "code": "HAPPYNEWYEAR",
+     "reward": null,
+     "baru": true,
+     "s": "81b2134dcf",
+     "putusan": "ok"
+    },
+    {
+     "code": "IVYY41SS212I",
+     "reward": "Primogem ×60 · Adventurer's Experience ×5",
+     "s": "2e4773231c",
+     "putusan": "ok"
+    },
+    {
+     "code": "QIZSPTZEZGVG",
+     "reward": "Primogem ×60 · Adventurer's Experience ×5",
+     "s": "77c29e13f1",
+     "putusan": "ok"
+    },
+    {
+     "code": "IVYY6F3FI6ZM",
+     "reward": "Primogem ×60 · Adventurer's Experience ×5",
+     "s": "7dbc14b25c",
+     "putusan": "ok"
+    },
+    {
+     "code": "ULBBS93Q1I7R",
+     "reward": "Mora ×10000 · Adventurer's Experience ×10 · Fine Enhancement Ore ×5 · Jueyun Chili Chicken ×5 · Stir-Fried Fish Noodles ×5",
+     "s": "2b7bfae98f",
+     "putusan": "ok"
+    },
+    {
+     "code": "AmongSnezhnaya",
+     "reward": "Mora ×20000 · Hero's Wit ×3 · Rimecurrant Ice Cream ×1 · Mint Jelly ×1",
+     "s": "a4efd8a4d8",
+     "putusan": "ok"
+    },
+    {
+     "code": "TsaritsasCallToArms",
+     "reward": "Primogem ×40 · Mora ×20000 · Hero's Wit ×3",
+     "s": "08028a4f8d",
+     "putusan": "ok"
+    },
+    {
+     "code": "GS73XOQOTQ",
+     "reward": "Mora ×30000 · Hero's Wit ×3 · Mystic Enhancement Ore ×5",
+     "s": "5eeaf5e6f4",
+     "putusan": "ok"
+    },
+    {
+     "code": "GS73XIABBB",
+     "reward": "Mora ×30000 · Hero's Wit ×3 · Mystic Enhancement Ore ×5",
+     "s": "e8d27c6e62",
+     "putusan": "ok"
+    },
+    {
+     "code": "GS73XANLRT",
+     "reward": "Mora ×30000 · Hero's Wit ×3 · Mystic Enhancement Ore ×5",
+     "s": "fed7f520f6",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "code": "HAPPYNEWYEAR",
+     "reward": "",
+     "firstSeenAt": "2026-12-28T03:32:38.555Z"
+    }
+   ]
+  },
   "roblox:volleyballlegends": {
    "nama": "Volleyball Legends",
    "slug": "volleyball-legends",
@@ -1348,6 +1425,84 @@
     }
    ]
   },
+  "roblox:survive-dr-doom": {
+   "nama": "Survive Dr Doom",
+   "slug": "survive-dr-doom",
+   "pemain": 3803,
+   "jenis": "baru",
+   "sejak": "2026-12-28T03:46:31.106Z",
+   "kode": [
+    {
+     "code": "15KLIKES",
+     "reward": "3 Lucky Spins",
+     "baru": true,
+     "resmi": true,
+     "s": "a516ff325d",
+     "putusan": "ok"
+    },
+    {
+     "code": "14KLIKES",
+     "reward": "3 Lucky Spins",
+     "baru": true,
+     "resmi": true,
+     "s": "f3a7fc57ac",
+     "putusan": "ok"
+    },
+    {
+     "code": "UPDATE6-15MIN",
+     "reward": "$5,000 Cash + 3 Lucky Spins + 15 Class Spins + 2 Daily Spins",
+     "endsAt": "2027-01-02T19:00:00.000Z",
+     "baru": true,
+     "resmi": true,
+     "s": "71b8926dc9",
+     "putusan": "ok"
+    },
+    {
+     "code": "ODINBROTHERS",
+     "reward": "$5,000 Cash + 2 Lucky Spins + 10 Class Spins + 1 Daily Spin",
+     "endsAt": "2027-01-02T19:00:00.000Z",
+     "baru": true,
+     "resmi": true,
+     "s": "ccd3b56193",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "code": "14KLIKES",
+     "reward": "3 Lucky Spins",
+     "denSejak": "2026-12-27T15:51:51.102Z",
+     "firstSeenAt": "2026-12-27T16:02:03.608Z",
+     "resmi": true,
+     "date": "2026-12-27T11:13:08.096Z"
+    },
+    {
+     "code": "UPDATE6-15MIN",
+     "reward": "$5,000 Cash + 3 Lucky Spins + 15 Class Spins + 2 Daily Spins",
+     "denSejak": "2026-12-27T02:51:18.701Z",
+     "firstSeenAt": "2026-12-27T03:02:03.516Z",
+     "endsAt": "2027-01-02T19:00:00.000Z",
+     "resmi": true,
+     "date": "2026-12-26T19:00:39.186Z"
+    },
+    {
+     "code": "ODINBROTHERS",
+     "reward": "$5,000 Cash + 2 Lucky Spins + 10 Class Spins + 1 Daily Spin",
+     "denSejak": "2026-12-27T02:51:18.701Z",
+     "firstSeenAt": "2026-12-27T03:02:03.516Z",
+     "endsAt": "2027-01-02T19:00:00.000Z",
+     "resmi": true,
+     "date": "2026-12-26T19:00:39.186Z"
+    },
+    {
+     "code": "15KLIKES",
+     "reward": "3 Lucky Spins",
+     "sejak": "2026-12-28T02:57:54.457Z",
+     "resmi": true,
+     "date": "2026-12-28T02:57:54.457Z"
+    }
+   ]
+  },
   "roblox:night-rider": {
    "nama": "Night Rider",
    "slug": "night-rider",
@@ -1843,6 +1998,96 @@
      "firstSeenAt": "2026-12-27T18:02:04.270Z",
      "lemah": true,
      "date": "2026-12-27T17:02:13.428Z"
+    }
+   ]
+  },
+  "roblox:hunty-zombies": {
+   "nama": "Hunty Zombies",
+   "slug": "hunty-zombies",
+   "pemain": 1846,
+   "jenis": "baru",
+   "sejak": "2026-12-28T03:46:31.106Z",
+   "kode": [
+    {
+     "code": "MerryChristmas",
+     "reward": "200 Lucky Spins of each, 100 Traits",
+     "baru": true,
+     "s": "edef561848",
+     "putusan": "ok"
+    },
+    {
+     "code": "KCEvo",
+     "reward": "200 Lucky Spins of each, 100 Traits",
+     "baru": true,
+     "s": "d528da89ad",
+     "putusan": "ok"
+    },
+    {
+     "code": "GambitXPERSONA",
+     "reward": "200 Lucky Spins of each, 100 Traits",
+     "baru": true,
+     "s": "f5c9bf49bf",
+     "putusan": "ok"
+    },
+    {
+     "code": "ChristmasSwordRework",
+     "reward": "200 Lucky Spins of each, 100 Traits",
+     "baru": true,
+     "s": "234477f01a",
+     "putusan": "ok"
+    },
+    {
+     "code": "HappyChristmasHuntyZombies!",
+     "reward": "200 Spins, 200 Traits",
+     "s": "3de5229af9",
+     "putusan": "ok"
+    },
+    {
+     "code": "WinterStar!",
+     "reward": "30 Weapon Spins, 20 Lucky Perk Spins, 20 Traits",
+     "s": "0062e82ddf",
+     "putusan": "ok"
+    },
+    {
+     "code": "NewCampaign!",
+     "reward": "30 Weapon Spins, 20 Lucky Perk Spins, 20 Traits",
+     "s": "bb9b086a72",
+     "putusan": "ok"
+    },
+    {
+     "code": "NewEndless!",
+     "reward": "30 Weapon Spins, 20 Lucky Perk Spins, 20 Traits",
+     "s": "e61f806911",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "code": "MerryChristmas",
+     "reward": "200 Lucky Spins of each, 100 Traits",
+     "date": "2026-12-27T16:53:32.818Z",
+     "firstSeenAt": "2026-12-27T17:02:03.742Z"
+    },
+    {
+     "code": "KCEvo",
+     "reward": "200 Lucky Spins of each, 100 Traits",
+     "date": "2026-12-27T16:53:32.652Z",
+     "denSejak": "2026-12-27T04:57:02.903Z",
+     "firstSeenAt": "2026-12-27T07:07:32.062Z"
+    },
+    {
+     "code": "GambitXPERSONA",
+     "reward": "200 Lucky Spins of each, 100 Traits",
+     "date": "2026-12-27T16:53:32.484Z",
+     "denSejak": "2026-12-27T04:57:02.903Z",
+     "firstSeenAt": "2026-12-27T07:07:32.062Z"
+    },
+    {
+     "code": "ChristmasSwordRework",
+     "reward": "200 Lucky Spins of each, 100 Traits",
+     "date": "2026-12-27T16:53:32.321Z",
+     "denSejak": "2026-12-27T04:57:02.903Z",
+     "firstSeenAt": "2026-12-27T07:07:32.062Z"
     }
    ]
   },
@@ -2806,352 +3051,91 @@
     }
    ]
   },
-  "mobile:gi": {
-   "nama": "Genshin Impact",
-   "slug": "genshin-impact",
-   "pemain": 0,
+  "roblox:dont-brake": {
+   "nama": "DON'T BRAKE",
+   "slug": "dont-brake",
+   "pemain": 4080,
    "jenis": "baru",
-   "sejak": "2026-12-28T03:46:31.106Z",
+   "sejak": "2026-12-28T05:07:39.643Z",
    "kode": [
     {
-     "code": "HAPPYNEWYEAR",
+     "code": "2027",
      "reward": null,
      "baru": true,
-     "s": "81b2134dcf",
-     "bukti": {
-      "sumber": [
-       "hoyo-codes"
-      ],
-      "resmi": []
-     }
-    },
-    {
-     "code": "IVYY41SS212I",
-     "reward": "Primogem ×60 · Adventurer's Experience ×5",
-     "s": "2e4773231c",
-     "bukti": {
-      "sumber": [
-       "hoyo-codes"
-      ],
-      "hadiahSumber": "Primogem ×60 · Adventurer's Experience ×5",
-      "resmi": []
-     }
-    },
-    {
-     "code": "QIZSPTZEZGVG",
-     "reward": "Primogem ×60 · Adventurer's Experience ×5",
-     "s": "77c29e13f1",
-     "bukti": {
-      "sumber": [
-       "ennead.cc"
-      ],
-      "hadiahSumber": "Primogem ×60 · Adventurer's Experience ×5",
-      "resmi": []
-     }
-    },
-    {
-     "code": "IVYY6F3FI6ZM",
-     "reward": "Primogem ×60 · Adventurer's Experience ×5",
-     "s": "7dbc14b25c",
-     "bukti": {
-      "sumber": [
-       "ennead.cc"
-      ],
-      "hadiahSumber": "Primogem ×60 · Adventurer's Experience ×5",
-      "resmi": []
-     }
-    },
-    {
-     "code": "ULBBS93Q1I7R",
-     "reward": "Mora ×10000 · Adventurer's Experience ×10 · Fine Enhancement Ore ×5 · Jueyun Chili Chicken ×5 · Stir-Fried Fish Noodles ×5",
-     "s": "2b7bfae98f",
-     "bukti": {
-      "sumber": [
-       "hoyo-codes",
-       "crimsonwitch",
-       "wiki"
-      ],
-      "hadiahSumber": "Mora ×10000 · Adventurer's Experience ×10 · Fine Enhancement Ore ×5 · Jueyun Chili Chicken ×5 · Stir-Fried Fish Noodles ×5",
-      "resmi": []
-     }
-    },
-    {
-     "code": "AmongSnezhnaya",
-     "reward": "Mora ×20000 · Hero's Wit ×3 · Rimecurrant Ice Cream ×1 · Mint Jelly ×1",
-     "s": "a4efd8a4d8",
-     "bukti": {
-      "sumber": [
-       "hoyo-codes",
-       "crimsonwitch",
-       "wiki"
-      ],
-      "hadiahSumber": "Mora ×20000 · Hero's Wit ×3 · Rimecurrant Ice Cream ×1 · Mint Jelly ×1",
-      "resmi": []
-     }
-    },
-    {
-     "code": "TsaritsasCallToArms",
-     "reward": "Primogem ×40 · Mora ×20000 · Hero's Wit ×3",
-     "s": "08028a4f8d",
-     "bukti": {
-      "sumber": [
-       "hoyo-codes",
-       "crimsonwitch",
-       "game8",
-       "wiki"
-      ],
-      "hadiahSumber": "Primogem ×40 · Mora ×20000 · Hero's Wit ×3",
-      "resmi": []
-     }
-    },
-    {
-     "code": "GS73XOQOTQ",
-     "reward": "Mora ×30000 · Hero's Wit ×3 · Mystic Enhancement Ore ×5",
-     "s": "5eeaf5e6f4",
-     "bukti": {
-      "sumber": [
-       "ennead.cc",
-       "crimsonwitch",
-       "wiki"
-      ],
-      "hadiahSumber": "Mora ×30000 · Hero's Wit ×3 · Mystic Enhancement Ore ×5",
-      "resmi": []
-     }
-    },
-    {
-     "code": "GS73XIABBB",
-     "reward": "Mora ×30000 · Hero's Wit ×3 · Mystic Enhancement Ore ×5",
-     "s": "e8d27c6e62",
-     "bukti": {
-      "sumber": [
-       "hoyo-codes",
-       "wiki"
-      ],
-      "hadiahSumber": "Mora ×30000 · Hero's Wit ×3 · Mystic Enhancement Ore ×5",
-      "resmi": []
-     }
-    },
-    {
-     "code": "GS73XANLRT",
-     "reward": "Mora ×30000 · Hero's Wit ×3 · Mystic Enhancement Ore ×5",
-     "s": "fed7f520f6",
-     "bukti": {
-      "sumber": [
-       "ennead.cc",
-       "wiki"
-      ],
-      "hadiahSumber": "Mora ×30000 · Hero's Wit ×3 · Mystic Enhancement Ore ×5",
-      "resmi": []
-     }
-    }
-   ],
-   "titip": [
-    {
-     "code": "HAPPYNEWYEAR",
-     "reward": "",
-     "firstSeenAt": "2026-12-28T03:32:38.555Z"
-    }
-   ]
-  },
-  "roblox:survive-dr-doom": {
-   "nama": "Survive Dr Doom",
-   "slug": "survive-dr-doom",
-   "pemain": 3803,
-   "jenis": "baru",
-   "sejak": "2026-12-28T03:46:31.106Z",
-   "kode": [
-    {
-     "code": "15KLIKES",
-     "reward": "3 Lucky Spins",
-     "baru": true,
      "resmi": true,
-     "s": "a516ff325d",
+     "s": "4db1c84cc6",
      "bukti": {
       "sumber": [],
       "resmi": [
        {
-        "asal": "Survive Dr. Doom #codes",
-        "waktu": "2026-12-28T02:57:54.457Z",
-        "url": "https://discord.com/channels/1579728667465224235/1579749191628882000/1586941235380359249",
-        "teks": "<@&1579747315252592731> 🎉 We hit **15,000 likes**! New code: **`15KLIKES`** — 3 Lucky Spins\n🔑 ACTIVE CODES\n**`ODINBROTHERS`** — $5,000 Cash • 2 Lucky Spins • 10 Class Spins • 1 Daily Spin\n*ends <t:1798916400:R>*\n\n**`UPDATE6-15MIN`** — $5,000 Cash • 3 Lucky Spins • 15 Class Spins • 2 Daily Spins\n*stay 15 min in one server, ends <t…"
+        "asal": "deskripsi game di Roblox",
+        "teks": "…EERIDE update is here!\n\nSolo, duo, trio or 4 players!\n\n🏍️ New mode: FREERIDE. A huge open map with a city, highways, tunnels and giant ramps. \nNo race, no monster on your tail.\n\n🎄 XMAS PASS: last days! It ends December 30, then it's gone forever.\n\n🎁 Codes: 2027, WELCOME, SHOOTER and XMAS\n\n💀 You stop? They catch you.\n🤝 Choose your teammate wisely.\n\nSpeed up. Make your shots count. And whatever you do... DON'T BRAKE."
        }
       ]
      }
     },
     {
-     "code": "14KLIKES",
-     "reward": "3 Lucky Spins",
-     "baru": true,
+     "code": "SHOOTER",
+     "reward": "Likely rewards: 5,000 Coins",
      "resmi": true,
-     "s": "f3a7fc57ac",
-     "putusan": "ok"
+     "s": "51818092cd",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "Likely rewards: 5,000 Coins",
+      "resmi": [
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "…s here!\n\nSolo, duo, trio or 4 players!\n\n🏍️ New mode: FREERIDE. A huge open map with a city, highways, tunnels and giant ramps. \nNo race, no monster on your tail.\n\n🎄 XMAS PASS: last days! It ends December 30, then it's gone forever.\n\n🎁 Codes: 2027, WELCOME, SHOOTER and XMAS\n\n💀 You stop? They catch you.\n🤝 Choose your teammate wisely.\n\nSpeed up. Make your shots count. And whatever you do... DON'T BRAKE."
+       }
+      ]
+     }
     },
     {
-     "code": "UPDATE6-15MIN",
-     "reward": "$5,000 Cash + 3 Lucky Spins + 15 Class Spins + 2 Daily Spins",
-     "endsAt": "2027-01-02T19:00:00.000Z",
-     "baru": true,
+     "code": "WELCOME",
+     "reward": "Likely rewards: 2,500 Coins",
      "resmi": true,
-     "s": "71b8926dc9",
-     "putusan": "ok"
+     "s": "80fb09d119",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "Likely rewards: 2,500 Coins",
+      "resmi": [
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "…update is here!\n\nSolo, duo, trio or 4 players!\n\n🏍️ New mode: FREERIDE. A huge open map with a city, highways, tunnels and giant ramps. \nNo race, no monster on your tail.\n\n🎄 XMAS PASS: last days! It ends December 30, then it's gone forever.\n\n🎁 Codes: 2027, WELCOME, SHOOTER and XMAS\n\n💀 You stop? They catch you.\n🤝 Choose your teammate wisely.\n\nSpeed up. Make your shots count. And whatever you do... DON'T BRAKE."
+       }
+      ]
+     }
     },
     {
-     "code": "ODINBROTHERS",
-     "reward": "$5,000 Cash + 2 Lucky Spins + 10 Class Spins + 1 Daily Spin",
-     "endsAt": "2027-01-02T19:00:00.000Z",
-     "baru": true,
+     "code": "XMAS",
+     "reward": "Likely rewards: 5,000 Coins",
      "resmi": true,
-     "s": "ccd3b56193",
-     "putusan": "ok"
+     "s": "abc064be29",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "Likely rewards: 5,000 Coins",
+      "resmi": [
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "🚨 The FREERIDE update is here!\n\nSolo, duo, trio or 4 players!\n\n🏍️ New mode: FREERIDE. A huge open map with a city, highways, tunnels and giant ramps. \nNo race, no monster on your tail.\n\n🎄 XMAS PASS: last days! It ends December 30, then it's gone forever.\n\n🎁 Codes: 2027, WELCOME, SHOOTER and XMAS\n\n💀 You stop? They catch you.\n🤝 Choose your teammate wisely.\n\nSpeed up. Make your shots count. And whatever you do... DON'T BRAKE."
+       }
+      ]
+     }
     }
    ],
    "titip": [
     {
-     "code": "14KLIKES",
-     "reward": "3 Lucky Spins",
-     "denSejak": "2026-12-27T15:51:51.102Z",
-     "firstSeenAt": "2026-12-27T16:02:03.608Z",
+     "code": "2027",
+     "reward": "",
+     "firstSeenAt": "2026-12-28T05:02:09.754Z",
      "resmi": true,
-     "date": "2026-12-27T11:13:08.096Z"
-    },
-    {
-     "code": "UPDATE6-15MIN",
-     "reward": "$5,000 Cash + 3 Lucky Spins + 15 Class Spins + 2 Daily Spins",
-     "denSejak": "2026-12-27T02:51:18.701Z",
-     "firstSeenAt": "2026-12-27T03:02:03.516Z",
-     "endsAt": "2027-01-02T19:00:00.000Z",
-     "resmi": true,
-     "date": "2026-12-26T19:00:39.186Z"
-    },
-    {
-     "code": "ODINBROTHERS",
-     "reward": "$5,000 Cash + 2 Lucky Spins + 10 Class Spins + 1 Daily Spin",
-     "denSejak": "2026-12-27T02:51:18.701Z",
-     "firstSeenAt": "2026-12-27T03:02:03.516Z",
-     "endsAt": "2027-01-02T19:00:00.000Z",
-     "resmi": true,
-     "date": "2026-12-26T19:00:39.186Z"
-    },
-    {
-     "code": "15KLIKES",
-     "reward": "3 Lucky Spins",
-     "sejak": "2026-12-28T02:57:54.457Z",
-     "resmi": true,
-     "date": "2026-12-28T02:57:54.457Z"
-    }
-   ]
-  },
-  "roblox:hunty-zombies": {
-   "nama": "Hunty Zombies",
-   "slug": "hunty-zombies",
-   "pemain": 1846,
-   "jenis": "baru",
-   "sejak": "2026-12-28T03:46:31.106Z",
-   "kode": [
-    {
-     "code": "MerryChristmas",
-     "reward": "200 Lucky Spins of each, 100 Traits",
-     "baru": true,
-     "s": "edef561848",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg"
-      ],
-      "hadiahSumber": "200 Lucky Spins of each, 100 Traits",
-      "resmi": []
-     }
-    },
-    {
-     "code": "KCEvo",
-     "reward": "200 Lucky Spins of each, 100 Traits",
-     "baru": true,
-     "s": "d528da89ad",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg"
-      ],
-      "hadiahSumber": "200 Lucky Spins of each, 100 Traits",
-      "resmi": []
-     }
-    },
-    {
-     "code": "GambitXPERSONA",
-     "reward": "200 Lucky Spins of each, 100 Traits",
-     "baru": true,
-     "s": "f5c9bf49bf",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg"
-      ],
-      "hadiahSumber": "200 Lucky Spins of each, 100 Traits",
-      "resmi": []
-     }
-    },
-    {
-     "code": "ChristmasSwordRework",
-     "reward": "200 Lucky Spins of each, 100 Traits",
-     "baru": true,
-     "s": "234477f01a",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg"
-      ],
-      "hadiahSumber": "200 Lucky Spins of each, 100 Traits",
-      "resmi": []
-     }
-    },
-    {
-     "code": "HappyChristmasHuntyZombies!",
-     "reward": "200 Spins, 200 Traits",
-     "s": "3de5229af9",
-     "putusan": "ok"
-    },
-    {
-     "code": "WinterStar!",
-     "reward": "30 Weapon Spins, 20 Lucky Perk Spins, 20 Traits",
-     "s": "0062e82ddf",
-     "putusan": "ok"
-    },
-    {
-     "code": "NewCampaign!",
-     "reward": "30 Weapon Spins, 20 Lucky Perk Spins, 20 Traits",
-     "s": "bb9b086a72",
-     "putusan": "ok"
-    },
-    {
-     "code": "NewEndless!",
-     "reward": "30 Weapon Spins, 20 Lucky Perk Spins, 20 Traits",
-     "s": "e61f806911",
-     "putusan": "ok"
-    }
-   ],
-   "titip": [
-    {
-     "code": "MerryChristmas",
-     "reward": "200 Lucky Spins of each, 100 Traits",
-     "date": "2026-12-27T16:53:32.818Z",
-     "firstSeenAt": "2026-12-27T17:02:03.742Z"
-    },
-    {
-     "code": "KCEvo",
-     "reward": "200 Lucky Spins of each, 100 Traits",
-     "date": "2026-12-27T16:53:32.652Z",
-     "denSejak": "2026-12-27T04:57:02.903Z",
-     "firstSeenAt": "2026-12-27T07:07:32.062Z"
-    },
-    {
-     "code": "GambitXPERSONA",
-     "reward": "200 Lucky Spins of each, 100 Traits",
-     "date": "2026-12-27T16:53:32.484Z",
-     "denSejak": "2026-12-27T04:57:02.903Z",
-     "firstSeenAt": "2026-12-27T07:07:32.062Z"
-    },
-    {
-     "code": "ChristmasSwordRework",
-     "reward": "200 Lucky Spins of each, 100 Traits",
-     "date": "2026-12-27T16:53:32.321Z",
-     "denSejak": "2026-12-27T04:57:02.903Z",
-     "firstSeenAt": "2026-12-27T07:07:32.062Z"
+     "date": "2026-12-28T05:02:09.754Z"
     }
    ]
   }
