@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T15:14:53.950Z",
+ "updatedAt": "2026-12-28T15:51:42.239Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -6844,6 +6844,40 @@
    }
   ],
   "native-southerner": [
+   {
+    "id": "1587134088056152165",
+    "waktu": "2026-12-28T15:43:35.999Z",
+    "url": "https://discord.com/channels/1570993525959565333/1574132486311645345/1587133928173477972",
+    "jenis": "update",
+    "judul": {
+     "id": "Hotfix 28/12/2026",
+     "en": "Hotfix 28/12/2026"
+    },
+    "isi": {
+     "id": "Perbaikan bug event Rainbow Net, Salt Smash, dan Gold Machine yang dilaporkan pemain. Belum ada konten baru.",
+     "en": "Fixes for the Rainbow Net, Salt Smash and Gold Machine event bugs that players reported. Nothing new is added yet."
+    },
+    "rincian": {
+     "id": [
+      "Rainbow Net: ikan pelangi yang sebelumnya dibilang tidak ada sekarang bisa dimasukkan, termasuk ikan pelangi dari auto fishing dan durian pelangi dari pohon di samping kantor polisi",
+      "Kendaraan: kalau ada barang pelangi di kendaraan, parkir di depan mesin lalu masukkan semuanya sekaligus",
+      "Bintang: Rainbow Net tetap bisa dipakai saat punya bintang, tapi kalau sedang dikejar polisi, kabur dulu",
+      "Salt Smash: memancing di event saat ember penuh lalu menang tapi tidak dapat ikan sudah diperbaiki",
+      "Auto fishing: bisa mendapat ikan event. Tulisan di game yang bilang tidak bisa itu salah dan sudah diperbaiki (di beberapa negara harus memancing sendiri)",
+      "Peta: menunjukkan tempat memancing serta tempat membakar dan memecahkan garam",
+      "Gold Machine: harga tampil sebelum memutar dan selalu ada pertanyaan sebelum uang dipotong"
+     ],
+     "en": [
+      "Rainbow Net: rainbow fish that the machine said you did not have can now be put in, including rainbow fish from auto fishing and rainbow durians from the trees by the police station",
+      "Vehicles: if you have rainbow items on your vehicle, park in front of the machine and put them all in at once",
+      "Stars: you can still use the Rainbow Net with stars on you, but if the police are chasing you, get away first",
+      "Salt Smash: fishing at the event with a full bucket, winning the fight and getting no fish is fixed",
+      "Auto fishing: it does bring up event fish. The game text saying it did not was a mistake and is fixed (in some countries you have to catch them yourself)",
+      "Map: it shows where to fish and where to bake and smash salt",
+      "Gold Machine: the price shows before you spin and the game always asks before taking your money"
+     ]
+    }
+   },
    {
     "id": "1587003142770266253",
     "waktu": "2026-12-28T07:02:51.006Z",
@@ -14668,7 +14702,8 @@
   "1587125451782881333": "aa3378564005",
   "1587125492736069693": "dfe8b38e6b8b",
   "1587125231502233811": "34c95cdd78ab",
-  "1587122819400081410": "66e8b4ee326b"
+  "1587122819400081410": "66e8b4ee326b",
+  "1587134088056152165": "e1fa668933cf"
  },
  "grupPada": [
   "2026-12-28T08:28:39.491Z",
