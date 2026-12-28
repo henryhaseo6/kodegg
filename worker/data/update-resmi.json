@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T10:21:25.489Z",
+ "updatedAt": "2026-12-28T10:41:38.741Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -10084,15 +10084,27 @@
    {
     "id": "1586457391392890884",
     "waktu": "2026-12-26T18:54:26.633Z",
-    "url": "https://discord.com/channels/1563463451089571970/1563855255832367184/1586820978728632391",
+    "url": "https://discord.com/channels/1563463451089571970/1581936539355713651/1587050345861742623",
     "jenis": "update",
     "judul": {
      "id": "Quick Buff: Dragon Balls",
      "en": "Quick Buff: Dragon Balls"
     },
     "isi": {
-     "id": "Drop rate Dragon Balls dinaikkan. Kamu perlu masuk ulang ke raid atau dungeon supaya perubahannya berlaku.",
-     "en": "Dragon Balls drop rates were increased. You need to rejoin the raid or dungeon for the change to take effect."
+     "id": "Drop rate Dragon Ball dinaikkan 4x, dan kamu perlu masuk ulang ke raid supaya perubahannya berlaku. Luck multiplier untuk Rare Chests di raid juga dinaikkan.",
+     "en": "Dragon Ball drop rates were buffed by 4x, and you need to rejoin raids for the change to apply. The luck multiplier for Rare Chests in raids was buffed too."
+    },
+    "rincian": {
+     "id": [
+      "Dragon Ball: drop rate naik 4x",
+      "Rejoin: masuk ulang ke raid atau dungeon supaya perubahannya berlaku",
+      "Rare Chests: luck multiplier di raid juga dinaikkan"
+     ],
+     "en": [
+      "Dragon Ball: drop rates up by 4x",
+      "Rejoin: rejoin raids or dungeons for the change to apply",
+      "Rare Chests: the luck multiplier in raids was buffed too"
+     ]
     }
    },
    {
@@ -14497,7 +14509,10 @@
   "1587047096287236220": "3cd2b7a4d0d3",
   "1587045698858393612": "5a9798b58209",
   "1587047146761486381": "fabf0a74a209",
-  "1587052064641523805": "d7b46b668172"
+  "1587052064641523805": "d7b46b668172",
+  "1587053398480519301": "fabf0a74a209",
+  "1587056885343981721": "372fba294d61",
+  "1587056942935838782": "9b6fab5cac2b"
  },
  "grupPada": [
   "2026-12-28T08:28:39.491Z",
