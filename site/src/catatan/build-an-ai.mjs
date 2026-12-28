@@ -36,13 +36,13 @@ export default {
       "From your first PC to the Desert Hall, how to get an A grade, build the rocket and set up your Space Data Center.",
     ),
   },
-  diperbarui: "2026-12-28T05:50:00Z",
+  diperbarui: "2026-12-28T05:54:00Z",
   // Penjelasan di "Riwayat perubahan" (lib/log-panduan.mjs); waktu = diperbarui editannya.
   revisi: [
-    { waktu: "2026-12-28T05:50:00Z", di: ["launch"], id: "Ditambah: cara memperbaiki launch pad yang rusak, dan cara mendapat angka booster 99.", en: "Added: how to repair a broken launch pad, and how to get the booster number to 99." },
-    { waktu: "2026-12-28T05:50:00Z", di: ["space-station"], id: "Ditambah: hasil Galaxy Brain (Gen 11) dan tanda di station penuh yang tidak perlu dikhawatirkan. Dibetulkan: pendapatan station penuh tanpa boost.", en: "Added: the Galaxy Brain (Gen 11) result and the signs on a full station you can ignore. Corrected: what a full station earns without a boost." },
-    { waktu: "2026-12-28T05:50:00Z", di: ["santas-workshop"], id: "Dibetulkan: papan acaranya sekarang menulis LAST PUSH mulai 5 Januari, bukan EXTRA ELVES. Ditambah: Corbel E8 Gingerbread.", en: "Corrected: the event board now lists LAST PUSH from 5 January instead of EXTRA ELVES. Added: the Corbel E8 Gingerbread." },
-    { waktu: "2026-12-28T05:50:00Z", di: ["rocket"], id: "Ditambah: racikan roket yang sering dibagikan pemain, yang membuat Glider memuat 8 pallet.", en: "Added: the rocket build many players share, which lets the Glider carry 8 pallets." },
+    { waktu: "2026-12-28T05:54:00Z", di: ["launch"], id: "Ditambah: cara memperbaiki launch pad yang rusak, dan cara mendapat angka booster 99.", en: "Added: how to repair a broken launch pad, and how to get the booster number to 99." },
+    { waktu: "2026-12-28T05:54:00Z", di: ["space-station"], id: "Ditambah: hasil Galaxy Brain (Gen 11) dan tanda di station penuh yang tidak perlu dikhawatirkan. Ditambah juga: pendapatan station penuh.", en: "Added: the Galaxy Brain (Gen 11) result and the signs on a full station you can ignore. Also added: what a full station earns." },
+    { waktu: "2026-12-28T05:54:00Z", di: ["santas-workshop"], id: "Dibetulkan: papan acaranya sekarang menulis LAST PUSH mulai 5 Januari, bukan EXTRA ELVES. Ditambah: Corbel E8 Gingerbread.", en: "Corrected: the event board now lists LAST PUSH from 5 January instead of EXTRA ELVES. Added: the Corbel E8 Gingerbread." },
+    { waktu: "2026-12-28T05:54:00Z", di: ["rocket"], id: "Ditambah: racikan roket yang sering dibagikan pemain, yang membuat Glider memuat 8 pallet, dan arti Proven 50 %.", en: "Added: the rocket build many players share, which lets the Glider carry 8 pallets, and what Proven 50 % means." },
   ],
   ringkas: t(
     "Build an AI adalah tycoon di Roblox tentang merakit komputer di garasi, melatih AI, lalu membesarkannya sampai jadi data center. Gamenya dibuat 14 November 2026 dan sudah dikunjungi 58 juta kali. Kodenya memberi GPU Crate, boost Cash atau training, dan patung avatarmu sendiri.",

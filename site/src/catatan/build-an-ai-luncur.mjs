@@ -43,14 +43,14 @@ export const luncur = {
       en: "One square is one pallet. A pale square is only planned, and a solid one is loaded.",
       butir: {
         id: [
-          "Angka RATED adalah batas amannya: 8 dengan desain standar dan 5 dengan Glider.",
+          "Angka RATED adalah batas amannya: 8 dengan desain standar dan 5 dengan Glider. Cargo pods menambah 2, dan Spike engine menambah 1.",
           "Dua kotak bergaris sesudahnya boleh diisi, tapi tiap kerusakan jadi lebih mungkin terjadi: x1.5 untuk kotak pertama dan x2 untuk yang kedua.",
           "Muatan berlebih juga menambah bahan bakar. Satu layar dengan rated 8 menunjukkan $110B untuk 10 pallet, sedangkan layar lain $70B untuk 8.",
           "\"Take one off\" mengeluarkan pallet. Tombol ini mati selama kru masih memuat atau roketnya di pad.",
           "Tulisan OVER THE RATING selalu tampil, jadi belum tentu muatanmu berlebih.",
         ],
         en: [
-          "The RATED number is the safe limit: 8 with the standard designs and 5 with the Glider.",
+          "The RATED number is the safe limit: 8 with the standard designs and 5 with the Glider. Cargo pods add 2 and the Spike engine adds 1.",
           "The two striped squares after it can be filled, but every fault is then more likely to go off: x1.5 for the first one and x2 for the second.",
           "Extra pallets burn more fuel too. One screen rated for 8 shows $110B with 10 aboard, while another shows $70B with 8.",
           "\"Take one off\" removes a pallet. The button is off while the crew is still loading or the rocket is on the pad.",
@@ -107,8 +107,8 @@ export const luncur = {
     },
     {
       nama: t("Kapan aman meluncur", "When it is safe to launch"),
-      id: "Banyak pemain menunggu sampai 100 untuk cargo dan 98 untuk booster. Angka booster tertinggi yang kami lihat di layar adalah 99.",
-      en: "Many players wait for 100 on cargo and 98 on the booster. The highest booster number we have seen on a screen is 99.",
+      id: "Banyak pemain menunggu sampai 100 untuk cargo dan 98 untuk booster. Angka booster tertinggi yang kami lihat di tab Readiness adalah 99.",
+      en: "Many players wait for 100 on cargo and 98 on the booster. The highest booster number we have seen on the Readiness tab is 99.",
       butir: {
         id: [
           "Angka cargo naik lewat inspeksi, perbaikan, dan static fire.",
@@ -177,11 +177,11 @@ export const luncur = {
       butir: {
         id: [
           "Perbaiki di launch control, gedung kecil tempat kamu menjalankan static fire. Pakai komputer yang sama.",
-          "Arlo hanya mengurus landing pad. Karena itu banyak pemain mencarinya di tempat yang salah.",
+          "Di meja Arlo hanya ada perbaikan landing pad. Karena itu banyak pemain mencari di tempat yang salah.",
         ],
         en: [
           "Repair it at launch control, the small building where you run static fires. Use the same computer.",
-          "Arlo only handles the landing pad, which is why many players look in the wrong place.",
+          "Arlo's table only offers the landing pad repair, which is why many players look in the wrong place.",
         ],
       },
     },
@@ -209,14 +209,14 @@ export const luncur = {
       en: "Your AI model learns to land the booster. The button is on the Flights tab, and you can start before the landing pad is finished.",
       butir: {
         id: [
-          "Peluangnya mulai dari 60, lalu 80, 90, 95, dan 98 dari 100. Angka 98 adalah batasnya.",
+          "Peluangnya mulai dari 60, lalu 80, 90, 95, dan 98 dari 100. Angka 98 adalah batas latihannya, dan desain roket bisa menaikkannya lagi.",
           "Mau 99? Latih sampai 98, lalu pakai Radar ears dan Spider legs, kata seorang pemain. Layarnya memang menunjukkan 99.",
           "Tiap latihan 20 menit dan memakai compute, jadi pendapatanmu turun sementara.",
           "Menurut dua pemain, latihannya berhenti waktu kamu keluar dari game.",
           "Latihan bisa memunculkan masalah baru di roket menurut seorang pemain, jadi lakukan ini sebelum inspeksi terakhir.",
         ],
         en: [
-          "The odds start at 60, then go to 80, 90, 95 and 98 in 100. 98 is the limit.",
+          "The odds start at 60, then go to 80, 90, 95 and 98 in 100. 98 is as far as practice goes, and your rocket's designs can raise it further.",
           "Want 99? Train to 98, then fit Radar ears and Spider legs, one player says. Their screen does show 99.",
           "Each practice takes 20 minutes and uses compute, so your income dips for a while.",
           "Two players say practice stops when you leave the game.",
@@ -270,7 +270,7 @@ export const luncur = {
           "Penerbangan dengan kurang dari 4 pallet tidak dihitung untuk kenaikan itu.",
           "Tenggatnya kira-kira 24 jam sejak ditandatangani, jadi kirim core kit dulu dan sisipkan pesanan klien sesudahnya.",
           "Banyak pemain mengisi penerbangan pertama dengan pallet klien, lalu bingung karena station-nya tidak muncul.",
-          "Tidak mau mengirimnya? Biarkan waktunya habis. Palletnya hilang sendiri sesudah kira-kira 1 hari, kata dua pemain.",
+          "Tidak mau mengirimnya? Contract-nya bisa dibatalkan, kata dua pemain, atau dibiarkan sampai habis. Palletnya hilang sesudah kira-kira 1 hari, kata seorang pemain. Apakah ada denda, kami belum tahu.",
         ],
         en: [
           "Offers arrive in Mail, on any computer. A new one comes every 10 minutes, and you can have 3 signed at most.",
@@ -278,7 +278,7 @@ export const luncur = {
           "Flights with under 4 pallets do not count towards that rise.",
           "They are due about 24 hours after you sign, so send the core kit first and fit client orders in later.",
           "Many players filled their first flight with client pallets, then wondered why no station appeared.",
-          "Do not want to fly it? Let the time run out. The pallets go away by themselves after about 1 day, two players say.",
+          "Do not want to fly it? You can cancel the contract, two players say, or let it run out. The pallets go away after about 1 day, one player says. We do not know whether there is a fee.",
         ],
       },
       foto: [g("launch-letters", "Dua letter yang sudah ditandatangani, $12B per pallet", "Two signed letters at $12B a pallet")],
