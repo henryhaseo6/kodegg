@@ -1,7 +1,7 @@
 // Catatan KodeGG untuk Steal an Anime Pack. Bahan: channel codes, update-log, announcement,
 // sub-announcement & faq di Discord resminya (disalin pemilik situs 18 Des 2026, channel biasa yang
 // tak bisa di-Follow), gambar channel dungeon-index (13 Des) & tier-list (27 Nov) yang dikirim 19 Des
-// 2026, rincian Update 6 (23 Des) dan 6.5 (27 Des) di update-log, event resminya di Roblox (dibaca 27 Des), deskripsi resmi di Roblox, dan data kode kita. FAQ, kartu unit, dan daftar gear dibuat tim
+// 2026, rincian Update 6 (23 Des) dan 6.5 (27 Des) di update-log, buff & jadwal Shenran dari developer (28 Des), event resminya di Roblox (dibaca 27 Des), deskripsi resmi di Roblox, dan data kode kita. FAQ, kartu unit, dan daftar gear dibuat tim
 // servernya; gambarnya ditulis ulang sebagai teks, tak diunggah. Nama unit, item, dan angka verbatim;
 // developer menulis "Dugeon" untuk dungeon. Tak ada yang diuji di dalam game. Harga Robux dan jual
 // beli lewat perantara sengaja tak dimuat.
@@ -133,7 +133,12 @@ export default {
       en: "All 7 Dragon Bolls, dungeon and raid teams, 19 traits, the Krampus Raid, plus 33 banner units and 27 gear items.",
     },
   },
-  diperbarui: "2026-12-27T20:40:00Z",
+  diperbarui: "2026-12-28T11:23:00Z",
+  revisi: [
+    { waktu: "2026-12-28T11:23:00Z", di: ["shenran"], id: "Dibetulkan: Shenran tersedia sampai sekitar 11 Januari, bukan 13 Januari. Ditambah: peluang drop Dragon Bolls naik lagi 4x pada 28 Desember.", en: "Corrected: Shenran is available until about 11 January, not 13 January. Added: Dragon Bolls drop rates went up by another 4x on 28 December." },
+    { waktu: "2026-12-28T11:23:00Z", di: ["panduan"], id: "Ditambah: peluang drop Dragon Bolls naik lagi 4x pada 28 Desember.", en: "Added: Dragon Bolls drop rates went up by another 4x on 28 December." },
+    { waktu: "2026-12-28T11:23:00Z", di: ["infinite-train"], id: "Ditambah: pengali luck untuk Rare Chest di raid naik pada 28 Desember.", en: "Added: the luck multiplier for Rare Chests in raids went up on 28 December." },
+  ],
   ringkas: {
     id: "Steal an Anime Pack adalah game Roblox tentang mencuri pack anime, mengumpulkan unitnya, lalu memakai unit itu untuk mencari uang dan melawan dungeon. Kodenya memberi boost singkat, seperti 3x Speed atau 2x Dungeon Drop Chances, dan hampir selalu keluar bersama update atau Admin Abuse.",
     en: "Steal an Anime Pack is a Roblox game about stealing anime packs, collecting their units, and using those units to earn cash and fight dungeons. Its codes give short boosts, such as 3x Speed or 2x Dungeon Drop Chances, and almost always arrive with an update or an Admin Abuse.",
@@ -193,7 +198,7 @@ export default {
         { nama: { id: "Bareng teman", en: "With friends" }, id: "Di Krampus Raid, tiap teman yang ikut memberi +40% luck, bukan 20%.", en: "In the Krampus Raid, each friend with you gives +40% luck instead of 20%." },
         { nama: "Christmas Aura", id: "Aura BOUNDLESS dengan x500 speed, tercantum di bagian Krampus Raid.", en: "A BOUNDLESS aura with x500 speed, listed under the Krampus Raid." },
         { nama: "Krampus", id: "Unit IMPOSSIBLE dengan 3 bentuk. Temukan 6 bagian tubuhnya untuk memanggilnya.", en: "An IMPOSSIBLE unit with 3 forms. Find the 6 parts of his body to summon him." },
-        { nama: "SHENRAN", kelas: "shenran", id: "Dapat 2 bentuk baru: saat dipanggil, peluangnya 10% Crimson dan 1% Eclipse. Dragon Bolls juga jatuh lebih sering, naik x8.", en: "Gains 2 new forms: when you summon him, the chance is 10% for Crimson and 1% for Eclipse. Dragon Bolls also drop more often, an x8 increase." },
+        { nama: "SHENRAN", kelas: "shenran", id: "Dapat 2 bentuk baru: saat dipanggil, peluangnya 10% Crimson dan 1% Eclipse. Dragon Bolls juga jatuh lebih sering, naik x8, lalu peluangnya dinaikkan lagi 4x pada 28 Desember.", en: "Gains 2 new forms: when you summon him, the chance is 10% for Crimson and 1% for Eclipse. Dragon Bolls also drop more often, an x8 increase, and the drop rates went up by another 4x on 28 December." },
         { nama: "AWAKENINGS", kelas: "traits-mutations", id: "Unit DIVINITY ke atas bisa awaken, dengan peluang 5%. Tampilannya baru dan stat-nya naik besar. Awakening Core dari raid dan dungeon menaikkan peluangnya.", en: "Units from DIVINITY up can awaken, with a 5% chance. They get a new look and a huge stat increase. The Awakening Core, found in raids and dungeons, improves the odds." },
         { nama: "Christmas Grades & Traits", id: "Spin Christmas Grades memakai Magic Gems, dan Christmas Traits memakai Snowflakes. Dua-duanya ada di Christmas gifts dan Krampus Raid.", en: "Christmas Grades are spun with Magic Gems, and Christmas Traits with Snowflakes. Both come from Christmas gifts and the Krampus Raid." },
         { nama: "XMAS Syringe", id: "Memberi mutasi terbatas CHRISTMAS. Cuma ada di Krampus Raid.", en: "Gives the limited CHRISTMAS mutation. Only found in the Krampus Raid." },
