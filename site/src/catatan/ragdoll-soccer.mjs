@@ -50,12 +50,12 @@ export default {
       judul: { id: "Ragdoll Weekend League", en: "Ragdoll Weekend League" },
       ket: { id: "Kompetisi klub tiap akhir pekan, mulai 26 Desember 2026.", en: "A club competition every weekend, starting on 26 December 2026." },
       baris: [
-        { nama: "Format", id: "Tiap klub main 15 pertandingan, atau berhenti begitu kalah. Sesudah liga pertama, klub yang menang 15-0 boleh lanjut, paling banyak sampai 30 pertandingan.", en: "Each club plays 15 matches, or stops as soon as it loses. After the first league, a club that is 15-0 can keep playing, up to a cap of 30 matches." },
+        { nama: "Format", id: "Tiap klub main 15 pertandingan, atau berhenti begitu kalah. Klub yang menang 15-0 boleh lanjut. Sesudah liga pertama, batasnya 30 pertandingan per klub.", en: "Each club plays 15 matches, or stops as soon as it loses. A club that is 15-0 can keep playing. After the first league, the cap is 30 matches per club." },
         { nama: { id: "Poin", en: "Points" }, id: "Menang 3 poin, seri 1 poin, kalah -3 poin.", en: "3 points for a win, 1 for a draw, -3 for a loss." },
         { nama: { id: "Nilai dari 15 kemenangan", en: "Score for 15 wins" }, id: "45 poin. Klub yang lanjut sesudah 15-0 masih bisa menambah poin.", en: "45 points. A club that plays on after going 15-0 can still add to its score." },
         { nama: { id: "Kalau nilainya sama", en: "Ties" }, id: "Urutannya ditentukan oleh point differential.", en: "Ties come down to point differential." },
         { nama: { id: "Hadiah 50 besar", en: "Top 50 prizes" }, id: "Coins untuk bank klub dan semua anggotanya.", en: "Coins for the club bank and every member." },
-        { nama: { id: "Hadiah juara", en: "Champions' prizes" }, id: "Player card beranimasi, kit juara, dan emote eksklusif. Menurut event resmi putaran pertama, juara 1 juga mendapat 20.000 coins untuk bank klub dan 10.000 coins untuk tiap anggota.", en: "An animated player card, a champions kit, and an exclusive emote. The official event for the first round also lists 20,000 bank coins and 10,000 coins for every member for 1st place." },
+        { nama: { id: "Hadiah juara", en: "Champions' prizes" }, id: "Player card beranimasi, kit juara, dan emote eksklusif. Menurut event resminya, juara 1 juga mendapat 20.000 coins untuk bank klub dan 10.000 coins untuk tiap anggota.", en: "An animated player card, a champions kit, and an exclusive emote. The official event also lists 20,000 bank coins and 10,000 coins for every member for 1st place." },
       ],
     },
     {
