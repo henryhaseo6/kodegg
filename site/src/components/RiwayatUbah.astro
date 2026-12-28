@@ -23,6 +23,7 @@ else if (hal === "update") for (const u of riwayat) { if (!di.has(u.en[0])) di.s
 else {
   const judul = [...[c.angka ?? []].flat().filter((a) => (a.soal ?? "panduan") === hal), ...(hal === "panduan" ? [...(c.tabel ?? []), c.tier].filter(Boolean) : hal === "event" ? [c.event.jadwal] : hal === "karakter" ? c.karakter.tabel : [])].map((a) => a.judul.en);
   for (const j of [...judul, ...(hal === "panduan" ? [c.lain ?? []].flat().filter((l) => (l.soal ?? "panduan") === hal).map((l) => l.en[0]) : [])]) di.set(j, `#${jangkar(j)}`);
+  if (hal === "hero" && c.hero?.generasi) for (const [j, x] of [...c.hero.generasi.map((g) => [`Generation ${g.gen}`, `gen-${g.gen}`]), ["Epic heroes", "epic"], ["Rare heroes", "rare"]]) di.set(j, `#${x}`);
   if (hal === "panduan" && c.panduan) di.set(c.panduan.judul?.en ?? "Guides by players", "#player-guides");
 }
 

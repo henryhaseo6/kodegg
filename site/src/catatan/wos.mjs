@@ -29,7 +29,12 @@ export default {
       en: "Furnace and Chief Gear costs, the server timeline, troop ratios, a daily routine and State Transfer.",
     },
   },
-  diperbarui: "2026-12-22T05:28:00Z",
+  diperbarui: "2026-12-28T10:44:00Z",
+  revisi: [{
+    waktu: "2026-12-28T10:44:00Z", di: ["hero"],
+    id: "Hero Gen 19 ditambahkan: Balor (Infantry), Luca (Lancer), dan Aurora (Marksman), lengkap dengan skill dan cara mendapatkannya.",
+    en: "Gen 19 heroes added: Balor (Infantry), Luca (Lancer) and Aurora (Marksman), with their skills and how to get them.",
+  }],
   // Gambar utama dari App Store (21 Des 2026).
   gambarAtas: { src: "/assets/catatan/wos-atas.webp", lebar: 768, tinggi: 432 },
   gambarMilik: "Century Games",

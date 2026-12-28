@@ -3,6 +3,7 @@ import { readFileSync } from "node:fs";
 import { test } from "node:test";
 import { catatanTulis, semuaCatatan, tanggalGame } from "../src/lib/catatan.mjs";
 import { bagianCatatan, jejakBaru, tanggalBagian } from "../src/lib/jejak-panduan.mjs";
+import { perubahanCatatan } from "../src/lib/log-panduan.mjs";
 
 const T0 = "2026-12-20T00:00:00Z", T1 = "2026-12-21T10:00:00Z", T2 = "2026-12-22T11:30:00Z";
 const b = (nama, en, lain = {}) => ({ nama, id: en, en, ...lain });
@@ -38,6 +39,15 @@ test("bagian baru: satu tanggal di judulnya, barisnya cuma bertanggal kalau beru
   assert.deepEqual(lihat(j0, c1)[1], [`+${T1}`, null, null]);
   const c2 = buat(T2, dasar, "Intro.", baru("Changed text."));
   assert.deepEqual(lihat(jejakBaru(j0, c1), c2)[1], [`+${T1}`, `~${T2}`, null]);
+});
+
+test("daftar hero: hero baru dan yang diubah tercatat per generasi, dan jejak lama tak membuat semuanya jadi baru", () => {
+  const h = (nama, nilai) => ({ nama, kelas: "I", skill: [["S", [["", "Attack", nilai]]]] }), gen = (n, ...hero) => ({ gen: n, hari: null, hero });
+  const c = (diperbarui, ...generasi) => ({ diperbarui, halaman: {}, angka: [], hero: { generasi, epic: [h("E", "+5%")], rare: [] } });
+  const lihatHero = (j, x) => perubahanCatatan(j, x).map((y) => `${y.j} ${y.hal} ${y.bagian[1]}: ${y.baris[1]}`);
+  const j0 = jejakBaru(null, c(T0, gen(1, h("A", "+10%"), h("B", "+20%"))));
+  assert.deepEqual(lihatHero(j0, c(T1, gen(2, h("C", "+30%")), gen(1, h("A", "+15%"), h("B", "+20%")))), ["+ hero Generation 2: C", "~ hero Generation 1: A"]);
+  assert.deepEqual(lihatHero({ d: T0, b: {} }, c(T1, gen(1, h("A", "+10%")))), []);
 });
 
 test("perubahan bot memakai tanggal pengumumannya, kecuali tulisan tangannya lebih baru", () => {
