@@ -279,6 +279,18 @@
    "/assets/galeri/practical-basketball.webp": 0
   }
  },
+ "doomsday-defense": {
+  "update": {
+   "src": "/assets/atas/doomsday-defense-update.webp",
+   "lebar": 768,
+   "tinggi": 432,
+   "asal": "discord:questions (gerbang PLAY di lobby)",
+   "ket": { "id": "Lobby di dalam game", "en": "The lobby in the game" }
+  },
+  "posisi": {
+   "/assets/galeri/doomsday-defense.webp": 0
+  }
+ },
  "road-to-area-51": {
   "posisi": {
    "/assets/galeri/road-to-area-51.webp": 0
