@@ -4,7 +4,7 @@
   "roblox:jujutsu-civilization": {
    "nama": "Jujutsu Civilization",
    "slug": "jujutsu-civilization",
-   "pemain": 4552,
+   "pemain": 4625,
    "jenis": "baru",
    "sejak": "2026-12-28T20:07:15.331Z",
    "kode": [
@@ -90,10 +90,78 @@
     }
    ]
   },
+  "roblox:survive-dr-doom": {
+   "nama": "Survive Dr Doom",
+   "slug": "survive-dr-doom",
+   "pemain": 2953,
+   "jenis": "baru",
+   "sejak": "2026-12-28T20:17:42.758Z",
+   "kode": [
+    {
+     "code": "16KLIKES",
+     "reward": "3 Lucky Spins",
+     "baru": true,
+     "resmi": true,
+     "s": "a2e283361d",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "Survive Dr. Doom #codes",
+        "waktu": "2026-12-28T19:59:31.166Z",
+        "url": "https://discord.com/channels/1579728667465224235/1579749191628882000/1587198332411969567",
+        "teks": "<@&1579747315252592731> 🎉 We hit **16,000 likes**! New code: **`16KLIKES`** — 3 Lucky Spins\n🔑 ACTIVE CODES\n**`ODINBROTHERS`** — $5,000 Cash • 2 Lucky Spins • 10 Class Spins • 1 Daily Spin\n*ends <t:1798916400:R>*\n\n**`UPDATE6-15MIN`** — $5,000 Cash • 3 Lucky Spins • 15 Class Spins • 2 Daily Spins\n*stay 15 min in one server, ends <t…"
+       }
+      ]
+     }
+    },
+    {
+     "code": "15KLIKES",
+     "reward": "3 Lucky Spins",
+     "baru": true,
+     "resmi": true,
+     "s": "a516ff325d",
+     "putusan": "ok"
+    },
+    {
+     "code": "ODINBROTHERS",
+     "reward": "$5,000 Cash + 2 Lucky Spins + 10 Class Spins + 1 Daily Spin",
+     "endsAt": "2027-01-02T19:00:00.000Z",
+     "resmi": true,
+     "s": "ccd3b56193",
+     "putusan": "ok"
+    },
+    {
+     "code": "UPDATE6-15MIN",
+     "reward": "$5,000 Cash + 3 Lucky Spins + 15 Class Spins + 2 Daily Spins",
+     "endsAt": "2027-01-02T19:00:00.000Z",
+     "resmi": true,
+     "s": "71b8926dc9",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "code": "15KLIKES",
+     "reward": "3 Lucky Spins",
+     "denSejak": "2026-12-28T17:55:43.255Z",
+     "firstSeenAt": "2026-12-28T19:01:55.527Z",
+     "resmi": true,
+     "date": "2026-12-28T02:57:54.457Z"
+    },
+    {
+     "code": "16KLIKES",
+     "reward": "3 Lucky Spins",
+     "sejak": "2026-12-28T19:59:31.166Z",
+     "resmi": true,
+     "date": "2026-12-28T19:59:31.166Z"
+    }
+   ]
+  },
   "roblox:steal-with-spider-arms": {
    "nama": "Steal with Spider Arms",
    "slug": "steal-with-spider-arms",
-   "pemain": 2343,
+   "pemain": 2195,
    "jenis": "baru",
    "sejak": "2026-12-28T20:07:15.331Z",
    "kode": [
@@ -135,7 +203,7 @@
   "roblox:hunty-zombies": {
    "nama": "Hunty Zombies",
    "slug": "hunty-zombies",
-   "pemain": 1393,
+   "pemain": 1343,
    "jenis": "baru",
    "sejak": "2026-12-28T20:07:15.331Z",
    "kode": [
@@ -273,7 +341,7 @@
   "roblox:combat-arena": {
    "nama": "Combat Arena",
    "slug": "combat-arena",
-   "pemain": 1167,
+   "pemain": 1131,
    "jenis": "baru",
    "sejak": "2026-12-28T20:07:15.331Z",
    "kode": [
@@ -316,19 +384,18 @@
       "RoCodes.gg": "https://rocodes.gg/codes/combat-arena"
      },
      "code": "MERRYXMAS",
-     "reward": "Christmas Gift Box & Frostfall Case",
      "date": "2026-12-28T16:02:02.031Z",
-     "endsAt": null,
      "verified": false,
      "firstSeenAt": "2026-12-28T20:01:44.080Z",
-     "fetchedAt": "2026-12-28T20:01:44.080Z"
+     "fetchedAt": "2026-12-28T20:01:44.080Z",
+     "reward": "Christmas Gift Box & Frostfall Case"
     }
    ]
   },
   "roblox:flashpoint-worlds-collide": {
    "nama": "Flashpoint Worlds Collide",
    "slug": "flashpoint-worlds-collide",
-   "pemain": 647,
+   "pemain": 628,
    "jenis": "baru",
    "sejak": "2026-12-28T20:07:15.331Z",
    "kode": [
@@ -460,12 +527,11 @@
       "RoCodes.gg": "https://rocodes.gg/codes/flashpoint-worlds-collide"
      },
      "code": "thesecodesaregettingwaytoolongbro_YOUARESORIGHT",
-     "reward": "",
      "date": "2026-12-28T16:01:34.904Z",
-     "endsAt": null,
      "verified": false,
      "firstSeenAt": "2026-12-28T20:01:44.080Z",
-     "fetchedAt": "2026-12-28T20:01:44.080Z"
+     "fetchedAt": "2026-12-28T20:01:44.080Z",
+     "reward": ""
     },
     {
      "game": "flashpoint-worlds-collide",
@@ -478,19 +544,18 @@
       "RoCodes.gg": "https://rocodes.gg/codes/flashpoint-worlds-collide"
      },
      "code": "1.6825mlikes",
-     "reward": "",
      "date": "2026-12-28T16:01:21.290Z",
-     "endsAt": null,
      "verified": false,
      "firstSeenAt": "2026-12-28T20:01:44.080Z",
-     "fetchedAt": "2026-12-28T20:01:44.080Z"
+     "fetchedAt": "2026-12-28T20:01:44.080Z",
+     "reward": ""
     }
    ]
   },
   "roblox:trench-decay": {
    "nama": "Trench Decay",
    "slug": "trench-decay",
-   "pemain": 534,
+   "pemain": 517,
    "jenis": "baru",
    "sejak": "2026-12-28T18:36:21.484Z",
    "kode": [

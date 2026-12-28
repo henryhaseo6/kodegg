@@ -1570,6 +1570,32 @@
    "pada": "2026-12-28T08:28:54.188Z",
    "sebab": "ditulis",
    "diputus": "2026-12-28T10:07:21.309Z"
+  },
+  {
+   "id": "904d81a3e4",
+   "kunci": [
+    "lain",
+    "When does the next like code arrive?"
+   ],
+   "bagian": "When does the next like code arrive?",
+   "jenis": "berubah",
+   "lama": {
+    "id": "Developer mengeluarkan kode baru tiap target like tercapai, dan target berikutnya per 28 Desember adalah 16.000 like. Papan kode resminya menulis batas tiap kode: 14KLIKES berakhir di 16.000 like dan 15KLIKES di 17.000 like. Kami membaca jumlah like-nya tiap jam dan mengarsipkan kode yang sudah lewat batas.",
+    "en": "The developer releases a new code at every like goal, and as of 28 December the next goal is 16,000 likes. The official code board lists when each one ends: 14KLIKES at 16,000 likes and 15KLIKES at 17,000 likes. We read the like count every hour and archive codes that are past their limit."
+   },
+   "kutipan": "17,000 likes unlocks a new code.",
+   "alasan": "Target like berikutnya naik dari 16.000 ke 17.000, dan batas kode jadi 15KLIKES di 17.000 serta 16KLIKES di 18.000.",
+   "baru": {
+    "id": "Developer mengeluarkan kode baru tiap target like tercapai, dan target berikutnya per 28 Desember adalah 17.000 like. Papan kode resminya menulis batas tiap kode: 15KLIKES berakhir di 17.000 like dan 16KLIKES di 18.000 like. Kami membaca jumlah like-nya tiap jam dan mengarsipkan kode yang sudah lewat batas.",
+    "en": "The developer releases a new code at every like goal, and as of 28 December the next goal is 17,000 likes. The official code board lists when each one ends: 15KLIKES at 17,000 likes and 16KLIKES at 18,000 likes. We read the like count every hour and archive codes that are past their limit."
+   },
+   "game": "survive-dr-doom",
+   "pesan": "1587199046454485053",
+   "waktu": "2026-12-28T19:59:31.166Z",
+   "url": "https://discord.com/channels/1579728667465224235/1579749191628882000/1587198332411969567",
+   "status": "menunggu",
+   "kurang": "bukan perubahan angka di satu baris tabel",
+   "pada": "2026-12-28T20:17:28.716Z"
   }
  ],
  "dibaca": {
@@ -2420,6 +2446,7 @@
   "1587165785841991782": "d128edff7c16",
   "1587168995088539821": "7a104fd0f39a",
   "1587180705723711754": "9dc39fd37a15",
-  "1587193836927665929": "8bf53d3a2da7"
+  "1587193836927665929": "8bf53d3a2da7",
+  "1587199046454485053": "bca84d88f0ba"
  }
 }
