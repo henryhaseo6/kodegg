@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T02:22:06.433Z",
+ "updatedAt": "2026-12-28T02:41:57.588Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -7303,6 +7303,20 @@
   ],
   "operation-z-day": [
    {
+    "id": "1586936643078848573",
+    "waktu": "2026-12-27T23:57:47.284Z",
+    "url": "https://discord.com/channels/741281919135907991/741281919320195127/1586895906811412653",
+    "jenis": "event",
+    "judul": {
+     "id": "Bonus Bells 3x diperpanjang",
+     "en": "Bells bonus extended to 3x"
+    },
+    "isi": {
+     "id": "Bonus mata uang Bells diperpanjang, dan pengalinya naik menjadi 3x.",
+     "en": "The Bells currency bonus has been extended, and the multiplier is now 3x."
+    }
+   },
+   {
     "id": "1586211580490809345",
     "waktu": "2026-12-26T00:29:50.786Z",
     "url": "https://discord.com/channels/741281919135907991/741281919320195127/1586451072883490819",
@@ -14096,7 +14110,13 @@
   "1585287288202880296": "883a6d154d36",
   "1586760930447505497": "25344eda5ec5",
   "1586821068071740528": "d8b09ece26d7",
-  "1586931131826045123": "94e18b140809"
+  "1586931131826045123": "94e18b140809",
+  "1586936911044419595": "5798bf4f3c28",
+  "1586936964278390876": "1c81aebfaf96",
+  "1586936993688846447": "b367989bcec2",
+  "1586936643078848573": "14258d6c63c1",
+  "1586936274797863045": "cc26fa05a440",
+  "1585019567049277442": "f280178d21d5"
  },
  "ditahan": []
 }
