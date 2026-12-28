@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T08:06:43.525Z",
+ "updatedAt": "2026-12-28T09:12:48.229Z",
  "v": 1,
  "jadwal": {
   "1-anime-speed": [
@@ -574,6 +574,20 @@
     "judul": "NEXT UPDATE?!",
     "mulai": "2027-01-02T14:00:00.000Z",
     "akhir": "2027-01-03T16:00:00.000Z"
+   }
+  ],
+  "capybaras-vs-plants": [
+   {
+    "id": "5226428533833859635",
+    "judul": "Midweek Admin Abuse",
+    "mulai": "2026-12-30T15:00:00.150Z",
+    "akhir": "2026-12-30T15:45:00.150Z"
+   },
+   {
+    "id": "8164490350822023",
+    "judul": "Dr Carrot Returns",
+    "mulai": "2027-01-02T15:00:00.150Z",
+    "akhir": "2027-01-09T15:00:00.150Z"
    }
   ],
   "car-dealership-tycoon": [
@@ -6918,6 +6932,14 @@
     "judul": "SNOWBALL FIGHT",
     "mulai": "2026-12-18T16:00:53.603Z",
     "akhir": "2027-01-08T16:00:53.603Z"
+   }
+  ],
+  "titans-ultra-boss-rush": [
+   {
+    "id": "2840767792932848252",
+    "judul": "BIG event",
+    "mulai": "2026-12-28T07:50:24.141Z",
+    "akhir": "2026-12-29T06:05:24.141Z"
    }
   ],
   "toilet-masters-tower-defense": [

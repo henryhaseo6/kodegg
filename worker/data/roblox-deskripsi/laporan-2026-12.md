@@ -7281,3 +7281,14 @@ Dibaca 1 deskripsi · 0 kode · 0 kode baru · 0 ragu · ditolak pagar 0 · dile
 
 **Tanpa kode & tanpa catatan (1):** Ragdoll Prison (game baru dipantau / potret pertama)
 
+## 2026-12-28 09:12 UTC — API (claude-haiku-5-5)
+Dibaca 1 deskripsi · 1 kode · 0 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+### +1 Worm Evolution · 971 pemain · [deskripsi](https://www.roblox.com/games/124917616810851/)
+Versi 2026-12-28 09:01 UTC · berubah +1/−1 baris
+  + `🐛 Walk to SHRINK! 🕳️ Squeeze through holes! 🏆 Escape all 11 stages & unlock 6 worlds!`
+  − `🐛 Walk to SHRINK! 🕳️ Squeeze through holes! 🏆 Escape 15 worlds!`
+Kode:
+- **WORM** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+Catatan AI: Kode WORM disebut setelah label 'Code:'. Hadiah tidak disebut spesifik, hanya 'FREE reward' untuk like dan join group.
+
