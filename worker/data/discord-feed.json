@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T18:21:58.920Z",
+ "updatedAt": "2026-12-28T19:01:18.415Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -33,7 +33,7 @@
   "1583710403215630387": "1586944028006551698",
   "1583839939781599292": "1587168995088539821",
   "1584088213268594859": "1587113656053796941",
-  "1584114733475438642": "1587171043301400678",
+  "1584114733475438642": "1587180705723711754",
   "1584467313623699549": "1586294402022641778",
   "1584487925129805874": "1587070129219305533",
   "1584636479571886150": "1587044819010592819",
@@ -44,21 +44,6 @@
   "1587042077743775836": "1587042139823669250"
  },
  "pesan": [
-  {
-   "id": "1585251016293744804",
-   "waktu": "2026-12-23T11:00:43.352Z",
-   "game": "roll-for-cars",
-   "platform": "roblox",
-   "server": "Roll for Cars",
-   "url": "https://discord.com/channels/1561382357146144938/1561382360916688908/1585250800404529212",
-   "channelAsal": "Roll for Cars #announcements",
-   "kode": [],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "***Update 2.9 | New Cars and More*** 🚗 - **100+ New Cars** – Expand your collection with brand-new vehicles! - **22 New Containers** – Discover new cars and complete your collection. - **5 New Car Families** – Including 3 families dedicated to Police Cars! 🚓 - **10 New Rebirth ",
-   "ai": true
-  },
   {
    "id": "1585251062128975873",
    "waktu": "2026-12-23T11:01:34.415Z",
@@ -16616,6 +16601,21 @@
    "kandidat": [],
    "cuplikan": "<@&1524173087031951451> Here is the code: THEFIRSTWAR (400 Playtest slots) You will simply need to navigate to the three dashed menu button and click on War Table. From there, you can play as you wish! Testing Stage https://discord.gg/trenchdecay?event=1587159850373087302 All bug",
    "dihapus": true
+  },
+  {
+   "id": "1587180705723711754",
+   "waktu": "2026-12-28T18:43:08.066Z",
+   "game": "operation-z-day",
+   "platform": "roblox",
+   "server": "jCaffie's Games",
+   "url": "https://discord.com/channels/741281919135907991/741281919320195127/1587179109497180351",
+   "channelAsal": "jCaffie's Games #announcements",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "@everyone looking into the failures when loading into a round.",
+   "ai": true
   }
  ]
 }
