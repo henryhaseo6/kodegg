@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T08:22:10.632Z",
+ "updatedAt": "2026-12-28T08:28:39.498Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -3817,6 +3817,21 @@
     "isi": {
      "id": "Jatuhkan egg untuk menyerang boss; makin dalam jatuhnya, makin besar damage. Semua pemain dapat hadiah jika boss kalah, dan setiap drop mendapat 5X LUCK selama 1 jam.",
      "en": "Drop eggs to hit the boss; a deeper drop means more damage. Everyone gets a prize if the boss is beaten, and every drop has 5X LUCK for 1 hour."
+    }
+   },
+   {
+    "id": "1585722941239829309",
+    "waktu": "2026-12-24T18:16:50.499Z",
+    "url": "https://www.roblox.com/communities/787941224/x#!/announcements/2f9e0789-e6e3-428f-8db5-39b4f72ae7b1",
+    "jenis": "event",
+    "sampai": "2026-12-25",
+    "judul": {
+     "id": "Kereta Santa jatuh di yard, ada Christmas Egg gratis",
+     "en": "Santa's sleigh crashes into the yard with a free Christmas Egg"
+    },
+    "isi": {
+     "id": "Pada 25 Desember pukul 3 PM UK / 10 AM EST, masuk ke crater bekas jatuhnya Santa untuk mengambil Christmas Egg gratis. Setelah itu ada CHRISTMAS ADMIN ABUSE selama satu jam dengan x5 Luck dan x3 Cash.",
+     "en": "On 25 December at 3 PM UK / 10 AM EST, walk into the crater from Santa's crash to grab a free Christmas Egg. CHRISTMAS ADMIN ABUSE follows for a whole hour with x5 Luck and x3 Cash."
     }
    },
    {
@@ -8477,6 +8492,23 @@
     }
    }
   ],
+  "ragdoll-prison": [
+   {
+    "id": "1586224842741437198",
+    "waktu": "2026-12-26T03:31:13.142Z",
+    "url": "https://www.roblox.com/communities/502476408/x#!/announcements/571c9453-2c2b-4ec7-8764-f8ced728a116",
+    "jenis": "update",
+    "sampai": "2027-01-06",
+    "judul": {
+     "id": "Update 3: seluruh kota Bayport kini terbuka",
+     "en": "Update 3: the whole city of Bayport is open"
+    },
+    "isi": {
+     "id": "Ada Police career, Fight League, 13 job baru, heists baru, gang turf wars, dan 7 mobil tambahan. Santa membawa hadiah sampai 6 Januari.",
+     "en": "It adds a Police career, the Fight League, 13 new jobs, new heists, gang turf wars and 7 more cars. Santa brings presents until January 6."
+    }
+   }
+  ],
   "ragdoll-soccer": [
    {
     "id": "1586398239320957636",
@@ -9690,6 +9722,20 @@
    }
   ],
   "sonic-speed-simulator": [
+   {
+    "id": "1585341232162224436",
+    "waktu": "2026-12-23T17:00:03.963Z",
+    "url": "https://www.roblox.com/communities/13632331/x#!/announcements/623c5fea-f421-4f4a-aead-726a19694f60",
+    "jenis": "event",
+    "judul": {
+     "id": "CRISIS IN GREEN HILL: lawan Giant Sim Eggman",
+     "en": "CRISIS IN GREEN HILL: take down Giant Sim Eggman"
+    },
+    "isi": {
+     "id": "Kumpulkan Chaos Emeralds, berubah Super, dan kalahkan Giant Sim Eggman untuk meraih SUPER reward. Di SUPER HOLIDAY FASTPASS, kumpulkan Tickets untuk mendapatkan Holiday Super Sonic.",
+     "en": "Gather the Chaos Emeralds, turn Super and defeat Giant Sim Eggman to earn a SUPER reward. In the SUPER HOLIDAY FASTPASS, collect Tickets to earn Holiday Super Sonic."
+    }
+   },
    {
     "id": "1583635165988383476",
     "waktu": "2026-12-19T00:00:46.090Z",
@@ -11743,6 +11789,37 @@
     "besar": true
    }
   ],
+  "truckng": [
+   {
+    "id": "1585503180518307555",
+    "waktu": "2026-12-24T03:43:35.460Z",
+    "url": "https://www.roblox.com/communities/335473741/x#!/announcements/303c2f93-381c-408b-893d-7c234d58bafe",
+    "jenis": "event",
+    "sampai": "2027-01-12",
+    "judul": {
+     "id": "Event Natal: map salju baru, hadiah gratis, dan SNOW PLOWS",
+     "en": "Holiday event: new snow map, free gifts and SNOW PLOWS"
+    },
+    "isi": {
+     "id": "Berlangsung sampai 12 Januari di map lembah bersalju baru. Ada 14 hadiah gratis yang dibuka satu per hari, 12 tugas berhadiah golden star dan $50.000, serta 29 mesin musim dingin baru untuk membersihkan salju demi bayaran.",
+     "en": "Runs until 12 January on a new snowy valley map. It has 14 free gifts opened one per day, 12 tasks that award a golden star and $50,000, and 29 new winter machines for clearing snow to get paid."
+    }
+   },
+   {
+    "id": "1584751189273251375",
+    "waktu": "2026-12-22T01:55:26.776Z",
+    "url": "https://www.roblox.com/communities/335473741/x#!/announcements/825285c0-ca7a-4a97-8099-34466154f49c",
+    "jenis": "update",
+    "judul": {
+     "id": "Jual truk, spawn protection, dan steering wheel di ponsel",
+     "en": "Truck selling, spawn protection and a steering wheel on phones"
+    },
+    "isi": {
+     "id": "Truk yang dibeli dengan Cash bisa dijual seharga setengahnya. Ada steering wheel untuk ponsel dan tablet, Space kini untuk handbrake, Shift untuk nitro, dan tutorial bisa dilewati.",
+     "en": "Trucks bought with Cash can be sold for half the price. Phones and tablets get a steering wheel, Space is now the handbrake, Shift is nitro, and the tutorial can be skipped."
+    }
+   }
+  ],
   "twilight-daycare": [
    {
     "id": "1585250711984296216",
@@ -12618,7 +12695,77 @@
    }
   ]
  },
- "kodeNyasar": [],
+ "kodeNyasar": [
+  {
+   "id": "1586058031635643925",
+   "waktu": "2026-12-25T16:28:22.275Z",
+   "game": "destroy-planets-for-powers",
+   "platform": "roblox",
+   "server": "Destroy Planets for Powers! (grup Roblox)",
+   "url": "https://www.roblox.com/communities/252738393/x#!/announcements/7c1540eb-6d22-4cca-8307-794219edccbd",
+   "situs": true,
+   "grup": true,
+   "cuplikan": "NEW CODES ❄️MERRYCHRISTMAS - 3k snowflakes ❄️MIHUPD - 300 trait rerolls",
+   "kode": [],
+   "kandidat": [],
+   "ragu": [
+    {
+     "code": "MERRYCHRISTMAS",
+     "alasan": "tertulis di pengumuman grup Roblox resmi developernya, belum ada di daftar kode kita"
+    }
+   ]
+  },
+  {
+   "id": "1584824123896127635",
+   "waktu": "2026-12-22T06:45:15.745Z",
+   "game": "destroy-planets-for-powers",
+   "platform": "roblox",
+   "server": "Destroy Planets for Powers! (grup Roblox)",
+   "url": "https://www.roblox.com/communities/252738393/x#!/announcements/b1d9cc9e-3473-4c3b-b9e4-f5da93bf79ee",
+   "situs": true,
+   "grup": true,
+   "cuplikan": "CODES Current codes are: MINIUPDATE - 1 hour of 2x Power and 2x Ore and 100 trait rerolls and 100 star shards SORRYFORDELAY - 696 Candy TYFOR15KCCU - 30 min x2 Power and 30 min x2 Ore TRAITS - 500 Trait Rerolls",
+   "kode": [],
+   "kandidat": [],
+   "ragu": [
+    {
+     "code": "MINIUPDATE",
+     "alasan": "tertulis di pengumuman grup Roblox resmi developernya, belum ada di daftar kode kita"
+    },
+    {
+     "code": "SORRYFORDELAY",
+     "alasan": "tertulis di pengumuman grup Roblox resmi developernya, belum ada di daftar kode kita"
+    },
+    {
+     "code": "TYFOR15KCCU",
+     "alasan": "tertulis di pengumuman grup Roblox resmi developernya, belum ada di daftar kode kita"
+    },
+    {
+     "code": "TRAITS",
+     "alasan": "tertulis di pengumuman grup Roblox resmi developernya, belum ada di daftar kode kita"
+    }
+   ]
+  },
+  {
+   "id": "1586089678946892725",
+   "waktu": "2026-12-25T18:34:07.582Z",
+   "game": "truckng",
+   "platform": "roblox",
+   "server": "⚠️TruckNg [Realistic Crash Physics] (grup Roblox)",
+   "url": "https://www.roblox.com/communities/335473741/x#!/announcements/7eccdc38-75cc-457c-8c3f-b971b1cd393c",
+   "situs": true,
+   "grup": true,
+   "cuplikan": "🎁 Our Christmas update is here EARLY! Merry Christmas! We couldn't wait until tomorrow, so the big update is out now. 🔑 NEW CODE: SNOWDAY for $25,000 Haven't used CHRISTMAS yet? That's another $25,000. Both end January 1! WHAT'S NEW 🐉 3 BEASTS: Firedrake breathes fire, Buzzsaw cuts through traffi",
+   "kode": [],
+   "kandidat": [],
+   "ragu": [
+    {
+     "code": "FROSTDRAKE",
+     "alasan": "tertulis di pengumuman grup Roblox resmi developernya, belum ada di daftar kode kita"
+    }
+   ]
+  }
+ ],
  "dibaca": {
   "1583773989707186310": "d4ae042d4afb",
   "1583795766970032209": "2d9cb662f9f1",
@@ -14278,7 +14425,33 @@
   "1587020387517071402": "33409aa62ed4",
   "1587020476079669250": "939a9caeba3f",
   "1587022392503439421": "1fa1e41dcf31",
-  "1585136953974587433": "03c9de7c2bb8"
+  "1585136953974587433": "03c9de7c2bb8",
+  "1584982161072137212": "b8f7fa4b17f5",
+  "1584676431249174670": "611512e9675e",
+  "1584824123896127635": "cea6e8c3a2bd",
+  "1585787743840877970": "689f8af33d65",
+  "1586058031635643925": "9e69e84c7ecb",
+  "1586519340302856112": "4d71176c255b",
+  "1585367976105038326": "366cb99b78b5",
+  "1586224842741437198": "61676afa99b4",
+  "1585722941239829309": "3657d703858e",
+  "1585341232162224436": "b6328b0e150f",
+  "1584751189273251375": "f68df990c934",
+  "1585503180518307555": "1fa58642be16"
  },
+ "grupPada": [
+  "2026-12-28T08:28:39.491Z",
+  "2026-12-28T08:28:39.492Z",
+  "2026-12-28T08:28:39.493Z",
+  "2026-12-28T08:28:39.494Z",
+  "2026-12-28T08:28:39.495Z",
+  "2026-12-28T08:28:39.496Z",
+  "2026-12-28T08:28:39.497Z",
+  "2026-12-28T08:28:39.498Z",
+  "2026-12-28T08:28:39.499Z",
+  "2026-12-28T08:28:39.500Z",
+  "2026-12-28T08:28:39.501Z",
+  "2026-12-28T08:28:39.502Z"
+ ],
  "ditahan": []
 }

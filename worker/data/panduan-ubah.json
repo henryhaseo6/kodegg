@@ -1542,6 +1542,32 @@
    "pada": "2026-12-27T17:18:29.702Z",
    "sebab": "ditulis",
    "diputus": "2026-12-27T19:07:25.172Z"
+  },
+  {
+   "id": "00d5d3bd67",
+   "kunci": [
+    "lain",
+    "Free up some space"
+   ],
+   "bagian": "Free up some space",
+   "jenis": "berubah",
+   "lama": {
+    "id": "Update 3 Desember butuh ruang kosong 19 GB, atau 25 GB untuk pemain baru. iPhone dan iPad minimal iOS 15.",
+    "en": "The 3 December update needs 19 GB of free space, or 25 GB for new players. iPhone and iPad need iOS 15 or later."
+   },
+   "kutipan": "*Please make sure your phone has at least 18GB of available space for the update. For new Commanders playing NIKKE for the first time, 25GB of available space is required.",
+   "alasan": "Update berikutnya (31 Desember) butuh ruang 18 GB, bukan 19 GB di update 3 Desember; pemain baru tetap 25 GB.",
+   "baru": {
+    "id": "Update 31 Desember butuh ruang kosong 18 GB, atau 25 GB untuk pemain baru. iPhone dan iPad minimal iOS 15.",
+    "en": "The 31 December update needs 18 GB of free space, or 25 GB for new players. iPhone and iPad need iOS 15 or later."
+   },
+   "game": "gov",
+   "pesan": "1587018836304072816",
+   "waktu": "2026-12-28T08:04:59.296Z",
+   "url": "https://discord.com/channels/946719263866101821/946719766758973460/1587018514756141161",
+   "status": "menunggu",
+   "kurang": "bukan perubahan angka di satu baris tabel",
+   "pada": "2026-12-28T08:28:54.188Z"
   }
  ],
  "dibaca": {
@@ -2344,6 +2370,13 @@
   "1586991299439890646": "472759b13c5d",
   "1587004320296214539": "0e5c9ccf9e5c",
   "1587003142770266253": "83aab4770ba5",
-  "1587018905803678323": "185d797b16b2"
+  "1587018905803678323": "185d797b16b2",
+  "1587018654610890865": "ecffa9764025",
+  "1587018781249634418": "9b9cb3fcb389",
+  "1587018781455286436": "dcb0faf6ef50",
+  "1587018836304072816": "e3dc658038d4",
+  "1587018725385834508": "d41c6ae51084",
+  "1587022392503439421": "1fa1e41dcf31",
+  "1587019049718780035": "57ecce0930f1"
  }
 }
