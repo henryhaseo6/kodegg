@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T00:14:16.709Z",
+ "updatedAt": "2026-12-28T01:11:46.216Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -7522,6 +7522,33 @@
   ],
   "pixel-zombie-arena": [
    {
+    "id": "1586909465905467433",
+    "waktu": "2026-12-28T00:50:59.994Z",
+    "url": "https://discord.com/channels/1575633135474057227/1575638168730992710/1586909298007482439",
+    "jenis": "update",
+    "judul": {
+     "id": "Auto Skills (beta)",
+     "en": "Auto Skills (beta)"
+    },
+    "isi": {
+     "id": "Tahan sebuah skill sampai frame-nya penuh, lalu skill itu jalan sendiri. Tap lagi untuk mematikannya.",
+     "en": "Hold a skill until its frame fills up, and it keeps going by itself. Tap it to turn it off."
+    },
+    "rincian": {
+     "id": [
+      "Manual: hal yang kamu bangun (seperti walls dan turrets), Ultimates, dan beberapa special move tetap kamu atur sendiri",
+      "Beta: fitur ini masih beta",
+      "Server: server baru sudah memilikinya, rejoin jika belum muncul"
+     ],
+     "en": [
+      "Still manual: things you build (like walls and turrets), Ultimates and a few special moves are still up to you",
+      "Beta: the feature is still in beta",
+      "Servers: new servers have it now, rejoin if you don't see it yet"
+     ]
+    },
+    "besar": true
+   },
+   {
     "id": "1586545088421695651",
     "waktu": "2026-12-27T00:43:26.777Z",
     "url": "https://discord.com/channels/1575633135474057227/1575638168730992710/1586545009212268675",
@@ -14013,7 +14040,8 @@
   "1586798054580082916": "a645a793676b",
   "1586897753898881140": "e4351993ded4",
   "1586896648599284697": "3af2b618e1a5",
-  "1585703812613517658": "f37033de205e"
+  "1585703812613517658": "f37033de205e",
+  "1586909465905467433": "96617c9a2fa3"
  },
  "ditahan": []
 }
