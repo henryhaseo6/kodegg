@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T22:06:39.572Z",
+ "updatedAt": "2026-12-28T23:06:47.013Z",
  "v": 1,
  "jadwal": {
   "1-anime-speed": [
@@ -439,7 +439,7 @@
   "beatball": [
    {
     "id": "3516602710023602750",
-    "judul": null,
+    "judul": "Season 8: Early Launch",
     "mulai": "2027-01-01T17:00:10.348Z",
     "akhir": "2027-01-08T17:00:10.348Z"
    }
@@ -520,6 +520,20 @@
     "judul": "THE SECRET OF BALLS",
     "mulai": "2027-01-01T08:00:54.787Z",
     "akhir": "2027-01-08T08:00:54.787Z"
+   }
+  ],
+  "build-a-base-and-steal": [
+   {
+    "id": "8423953577967485559",
+    "judul": "SEASON 3 + ADMIN ABUSE",
+    "mulai": "2027-01-02T19:00:24.350Z",
+    "akhir": "2027-01-03T19:00:24.350Z"
+   },
+   {
+    "id": "2401969349446468162",
+    "judul": "1 HOUR ADMIN TOWER",
+    "mulai": "2027-01-02T19:15:24.350Z",
+    "akhir": "2027-01-02T20:15:24.350Z"
    }
   ],
   "build-a-mosque": [
@@ -714,14 +728,6 @@
     "judul": "New STORYLINE mode",
     "mulai": "2027-01-07T15:30:24.363Z",
     "akhir": "2027-01-09T17:48:24.363Z"
-   }
-  ],
-  "chaos-tanks": [
-   {
-    "id": "6000044840511996478",
-    "judul": "ADMIN ABUSE",
-    "mulai": "2026-12-28T23:00:16.670Z",
-    "akhir": "2026-12-29T00:00:16.670Z"
    }
   ],
   "chop-a-tree-and-grow-an-egg": [
@@ -2690,6 +2696,12 @@
     "judul": "NEW YEAR'S UPDATE!",
     "mulai": "2027-01-01T20:00:09.410Z",
     "akhir": "2027-01-08T20:00:09.410Z"
+   },
+   {
+    "id": "5596677403450671886",
+    "judul": "Next Week's Update!",
+    "mulai": "2027-01-08T20:00:32.220Z",
+    "akhir": "2027-01-15T20:00:32.220Z"
    }
   ]
  },
@@ -3690,6 +3702,14 @@
     "judul": "WINTER SEASON UPD!",
     "mulai": "2026-12-23T14:30:49.363Z",
     "akhir": "2027-01-07T12:52:49.363Z"
+   }
+  ],
+  "chaos-tanks": [
+   {
+    "id": "6000044840511996478",
+    "judul": "ADMIN ABUSE",
+    "mulai": "2026-12-28T23:00:16.670Z",
+    "akhir": "2026-12-29T00:00:16.670Z"
    }
   ],
   "chop-a-forest": [
@@ -4912,12 +4932,6 @@
   ],
   "jujutsu-ragdoll": [
    {
-    "id": "6756209483113956002",
-    "judul": "Winter Update!",
-    "mulai": "2026-12-24T00:45:57.767Z",
-    "akhir": "2026-12-28T22:28:57.767Z"
-   },
-   {
     "id": "1008752201069363779",
     "judul": "New Characters",
     "mulai": "2026-12-27T14:00:51.070Z",
@@ -5124,14 +5138,6 @@
     "judul": "Christmas Quest",
     "mulai": "2026-12-26T19:00:03.051Z",
     "akhir": "2027-01-04T23:55:03.051Z"
-   }
-  ],
-  "meme-defense": [
-   {
-    "id": "4099550831381185155",
-    "judul": "Meme Defense Release",
-    "mulai": "2026-12-24T23:00:24.779Z",
-    "akhir": "2026-12-28T22:24:24.779Z"
    }
   ],
   "mermaid-isle": [
@@ -6082,14 +6088,6 @@
     "judul": "17.5 & Festive Event!",
     "mulai": "2026-12-18T22:45:53.203Z",
     "akhir": "2027-01-01T02:55:53.203Z"
-   }
-  ],
-  "roblox-go-fishing": [
-   {
-    "id": "3996375374012482194",
-    "judul": "Xmas Extension",
-    "mulai": "2026-12-26T14:00:32.227Z",
-    "akhir": "2026-12-28T22:28:32.227Z"
    }
   ],
   "roblox-ohio": [

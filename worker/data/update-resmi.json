@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T22:06:39.558Z",
+ "updatedAt": "2026-12-28T23:06:47.003Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -2536,6 +2536,23 @@
     "isi": {
      "id": "Ada 3 biome baru (Molten nether, Infected fungus lands, Frozen tundras), 4+ senjata baru termasuk Tactical Pistol, trait LEGENDARY HEAVY, buff untuk Paramedic dan Swordmaster, serta hadiah Advent Calendar waktu terbatas.",
      "en": "It has 3 new biomes (Molten nether, Infected fungus lands, Frozen tundras), 4+ new weapons including the Tactical Pistol, the LEGENDARY trait HEAVY, buffs for Paramedic and Swordmaster, and limited-time Advent Calendar rewards."
+    }
+   }
+  ],
+  "chaos-tanks": [
+   {
+    "id": "1587243821752975909",
+    "waktu": "2026-12-28T23:00:16.670Z",
+    "url": "https://www.roblox.com/events/6000044840511996478",
+    "jenis": "event",
+    "sampai": "2026-12-29",
+    "judul": {
+     "id": "ADMIN ABUSE satu jam sebelum SAMURAI UPDATE",
+     "en": "One-hour ADMIN ABUSE before the SAMURAI UPDATE"
+    },
+    "isi": {
+     "id": "Main selama satu jam berisi storms, bosses, gold rushes, dan GOD TANK untuk mendapat trail dan pop effect gratis. Hadir saat SAMURAI UPDATE rilis sesudahnya untuk FIRST LIGHT skin yang tak bisa didapat lagi.",
+     "en": "Play during the hour of storms, bosses, gold rushes and GOD TANK for a free trail and pop effect. Be there when the SAMURAI UPDATE drops afterward for the FIRST LIGHT skin, which can never be obtained again."
     }
    }
   ],
@@ -13031,22 +13048,13 @@
   }
  ],
  "dibaca": {
-  "1583976901087592539": "28e1ea07bb55",
-  "1583976808464916595": "e1d60d5f2ab3",
-  "1583982382762648123": "70cb189ef2a2",
-  "1583982418502448805": "950002a22c54",
-  "1583974739825801270": "ae076ff7fcf4",
-  "1583982261043472828": "2c14af534099",
-  "1583982305394497721": "1a99d0d5adad",
   "1583990015909544343": "79d6d02f6be5",
   "1583989968928932975": "40a39454f7ff",
-  "1583982291821900642": "83d0cfb18247",
   "1584006218790338633": "128ae670cf3c",
   "1583997394130225306": "fd9f986ff2a0",
   "1583997445065574632": "244ed767f4a2",
   "1584026267811053589": "83a23ce93733",
   "1584030238881429843": "3a7a561cc6ed",
-  "1583982494192828312": "7e3e305fccf0",
   "1584045444063952907": "656a60f80813",
   "1584044436520702083": "2c778dbe258f",
   "1583997370222893949": "1f873c514ecc",
@@ -13107,7 +13115,6 @@
   "1584223852954329752": "29fc5d5152df",
   "1584228754648203367": "7401cb730aad",
   "1584238956760214485": "5bb86a721438",
-  "1583982318040634059": "b620a7cef85d",
   "1584239060636789089": "a19d09985034",
   "1584193789336161006": "4b6f9ea3e45c",
   "1584239037014291498": "4ed5e665ab22",
@@ -14694,7 +14701,8 @@
   "1585447006405535681": "a784401f8bfa",
   "1587193836927665929": "8bf53d3a2da7",
   "1587199046454485053": "bca84d88f0ba",
-  "1587210016530632920": "8272d5dd98ea"
+  "1587210016530632920": "8272d5dd98ea",
+  "1587243821752975909": "75b9ab561591"
  },
  "grupPada": [
   "2026-12-28T08:28:39.491Z",

@@ -7555,3 +7555,20 @@ Versi 2026-12-28 22:01 UTC · berubah +7/−2 baris
 Kode: tidak ada
 Catatan AI: Ada judul Promo Codes, tetapi tidak ada kode yang tercantum di bawahnya, jadi tidak ada yang diambil.
 
+## 2026-12-28 23:06 UTC — API (claude-haiku-5-5)
+Dibaca 1 deskripsi · 7 kode · 0 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+### Fish For Space Animals · 1892 pemain · [deskripsi](https://www.roblox.com/games/98084707306045/)
+Versi 2026-12-28 23:01 UTC · berubah +1/−1 baris
+  + `Hunt TITANS, UFOS, and team up to fight the Megalodon every hour!`
+  − `Hunt Titans, and team up to fight the Megalodon every hour!`
+Kode:
+- **UFO** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **WORLDCAST** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **NOVA** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **MEGALODON** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **HUNT** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **RAINBOW** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **RELEASE** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+Catatan AI: Hadiah tidak disebut spesifik, hanya 'free items', sehingga kolom hadiah dikosongkan.
+
