@@ -7,6 +7,8 @@ const SALAH_CATAT = {
   tlon: ["Launch", "Open", "Type", "Enjoy", "CourageAndFriendship", "HALLOWEEN2026"],
   // Salah ketik di #cd-keys resminya; yang benar COUNTERS2027GIFT (rangkuman resmi 27 Des 2026).
   gov: ["COUNTER2027GIFT"],
+  // Hadiahnya ikut terketik di kolom kode RoCodes; kini dipisah saat dibaca (sources/rocodes.mjs).
+  "slayers-2": ["WINTERCUSTOM -5 Customization Tickets", "WINTERBREATHING -Breathing reset"],
   isekai: ["Open", "Select", "Paste", "Enjoy"],
   // Kode afiliasi di tautan toko resminya (store.centurygames.com/wos?code=…), bukan kode hadiah (25 Des 2026).
   wos: ["636b53121e"],

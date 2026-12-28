@@ -52,7 +52,7 @@ export function bacaPatch(html) {
 
 const baris = (tabel) => {
   const kolom = [...(/<thead>([\s\S]*?)<\/thead>/.exec(tabel)?.[1] ?? "").matchAll(/<th\b[^>]*>([\s\S]*?)<\/th>/g)].map((m) => polos(m[1]));
-  return [...(/<tbody>([\s\S]*?)<\/tbody>/.exec(tabel)?.[1] ?? "").matchAll(/<tr\b[^>]*>([\s\S]*?)<\/tr>/g)].map((m) => ({ kolom, sel: [...m[1].matchAll(/<t[hd]\b[^>]*>([\s\S]*?)<\/t[hd]>/g)].map((x) => x[1]) }));
+  return [...(/<tbody\b[^>]*>([\s\S]*?)<\/tbody>/.exec(tabel)?.[1] ?? "").matchAll(/<tr\b[^>]*>([\s\S]*?)<\/tr>/g)].map((m) => ({ kolom, sel: [...m[1].matchAll(/<t[hd]\b[^>]*>([\s\S]*?)<\/t[hd]>/g)].map((x) => x[1]) }));
 };
 const tabel = (h) => [...h.matchAll(/<table\b[\s\S]*?<\/table>/g)].flatMap((m) => baris(m[0]));
 const istilah = (h) => [...h.matchAll(/<dt>([\s\S]*?)<\/dt>\s*<dd>([\s\S]*?)<\/dd>/g)].map((m) => [polos(m[1]), polos(m[2])]);
@@ -103,17 +103,18 @@ export function faktaWiki(halaman) {
   return f;
 }
 
-/** Rakit & benih di ns.hagame.gg, versi Indonesia (datanya bahasa Inggris, labelnya Indonesia). */
+/**
+ * Rakit & benih di ns.hagame.gg, halaman bahasa Inggris: sejak 26 Des 2026 versi Indonesianya menerjemahkan
+ * nama benih, sedangkan catatan kita memakai nama di gamenya.
+ */
 export function faktaHagame(halaman) {
   const f = {}, catat = (bagian, nama, kolom, nilai) => { if (nama && nilai) (((f[bagian] ??= {})[nama]) ??= {})[kolom] = nilai; };
   for (const html of Object.values(halaman)) {
     const h = utama(html);
-    for (const m of h.matchAll(/<b>Rakit (Lv\d+)<\/b><span class="num">([\s\S]*?)<\/span>/g)) {
-      const [harga, ...isi] = polos(m[2]).split(" · ");
-      catat("Rakit", m[1], "Harga", harga);
-      for (const x of isi) { const [, k, v] = /^(.*\D)\s(\d[\d,.]*)$/.exec(x) ?? []; catat("Rakit", m[1], k, v); }
+    for (const { kolom, sel } of tabel(h)) {
+      const bagian = kolom[0] === "Rafts" ? "Rakit" : /seeds$/.test(kolom[0] ?? "") ? "Benih" : null;
+      if (bagian) kolom.forEach((k, i) => i && catat(bagian, polos(sel[0]), k, polos(sel[i])));
     }
-    for (const { kolom, sel } of tabel(h)) if (/benih/.test(kolom[0] ?? "")) kolom.forEach((k, i) => i && catat("Benih", polos(sel[0]), k, polos(sel[i])));
   }
   return f;
 }
@@ -210,7 +211,8 @@ export const SITUS = {
     berita: ["/id/updates/"],
     daftar: (html) => [...html.matchAll(/href="(\/id\/updates\/((\d{4}-\d{2}-\d{2})[a-z0-9-]*)\/)"/g)].map((m) => ({ kunci: m[2], path: m[1], tanggal: m[3] })),
     isi: (html) => artikel(/<h1\b[^>]*>([\s\S]*?)<\/h1>/.exec(html)?.[1], isiElemen(html, /<div\b[^>]*class="prose"[^>]*>/)),
-    wiki: ["/id/wiki/rafts/", "/id/wiki/plants/"],
+    wiki: ["/en/wiki/rafts/", "/en/wiki/plants/"],
+    bentuk: 2, // naikkan bila kolom yang dibaca berubah: bacaan lama tak bisa dibandingkan
     fakta: faktaHagame,
   },
   adoptme: {
@@ -369,10 +371,10 @@ export async function bacaSitus(lama, { catatan = {}, poinCatatan = () => [], su
         for (const p of path) halaman[p] = await buka(p);
         const fakta = s.fakta(halaman);
         if (!faktaUtuh(fakta, kini.fakta)) throw new Error(`wiki terbaca tak lengkap (${hitung(fakta)} dari ${hitung(kini.fakta)} entri), bentuk halamannya mungkin berubah`);
-        const beda = kini.fakta && catatan[game] ? bedaWiki(kini.fakta, fakta, poinCatatan(catatan[game], now)) : [];
+        const beda = kini.fakta && (kini.bentuk ?? 1) === (s.bentuk ?? 1) && catatan[game] ? bedaWiki(kini.fakta, fakta, poinCatatan(catatan[game], now)) : [];
         if (beda.length) temuan.push({ id: idSitus(`${game}:wiki:${JSON.stringify(beda)}`, iso), game, waktu: iso, url: s.asal + (Array.isArray(s.wiki) ? s.wiki[0] : "/wiki"), situs: s.nama, poin: beda });
         log.push(`${s.nama}: wiki dibaca, ${hitung(fakta)} entri dari ${path.length} halaman${beda.length ? `, ${beda.reduce((a, b) => a + b.rincian.length, 0)} perubahan` : ""}`);
-        Object.assign(kini, { fakta, faktaPada: iso });
+        Object.assign(kini, { fakta, faktaPada: iso, ...(s.bentuk && { bentuk: s.bentuk }) });
       }
       kini.dibaca = iso;
       delete kini.gagalSejak;
