@@ -2513,6 +2513,112 @@
   },
   {
     "platform": "ROBLOX",
+    "id": "sorcerer-tower-defense",
+    "name": "Sorcerer Tower Defense",
+    "displayName": "Sorcerer Tower Defense [Christmas 🎅]",
+    "slug": "sorcerer-tower-defense",
+    "players": 2550,
+    "redeemNote": {
+      "en": "You need to complete the quest to claim codes.",
+      "links": [],
+      "kind": "syarat"
+    },
+    "alias": null,
+    "rank": 2550,
+    "newCodes": [
+      {
+        "code": "EvilSanta",
+        "reward": "2,000 Snowflakes",
+        "date": "2026-12-27T18:53:42.072Z",
+        "denSejak": "2026-12-23T18:23:39.244Z",
+        "firstSeenAt": "2026-12-24T07:01:58.847Z"
+      },
+      {
+        "code": "Christmas26",
+        "reward": "5,000 Gems",
+        "date": "2026-12-27T18:53:41.276Z",
+        "denSejak": "2026-12-23T18:23:39.244Z",
+        "firstSeenAt": "2026-12-24T07:01:58.847Z"
+      }
+    ],
+    "activeCount": 6,
+    "fetchedAt": "2026-12-28T00:02:08.740Z",
+    "kodeResmi": [],
+    "allCodes": [
+      "EvilSanta",
+      "Christmas26",
+      "The2ndAnniversary",
+      "SpinTheWheel",
+      "PinataTowerDefence",
+      "200MVisits"
+    ],
+    "displayCodes": [
+      {
+        "code": "EvilSanta",
+        "reward": "2,000 Snowflakes",
+        "isNew": true
+      },
+      {
+        "code": "Christmas26",
+        "reward": "5,000 Gems",
+        "isNew": true
+      },
+      {
+        "code": "The2ndAnniversary",
+        "reward": "1,000 Anniversary Coins",
+        "isNew": false
+      },
+      {
+        "code": "SpinTheWheel",
+        "reward": "20 Anniversary Crystals",
+        "isNew": false
+      },
+      {
+        "code": "PinataTowerDefence",
+        "reward": "2,000 Gems",
+        "isNew": false
+      },
+      {
+        "code": "200MVisits",
+        "reward": "5,000 Coins",
+        "isNew": false
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "EvilSanta",
+        "reward": "2,000 Snowflakes",
+        "isNew": true
+      },
+      {
+        "code": "Christmas26",
+        "reward": "5,000 Gems",
+        "isNew": true
+      },
+      {
+        "code": "The2ndAnniversary",
+        "reward": "1,000 Anniversary Coins",
+        "isNew": false
+      },
+      {
+        "code": "SpinTheWheel",
+        "reward": "20 Anniversary Crystals",
+        "isNew": false
+      },
+      {
+        "code": "PinataTowerDefence",
+        "reward": "2,000 Gems",
+        "isNew": false
+      },
+      {
+        "code": "200MVisits",
+        "reward": "5,000 Coins",
+        "isNew": false
+      }
+    ]
+  },
+  {
+    "platform": "ROBLOX",
     "id": "drop-an-egg-to-the-core",
     "name": "Drop An Egg To The Core",
     "displayName": "Drop An Egg To The Core",
