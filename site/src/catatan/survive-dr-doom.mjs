@@ -28,7 +28,7 @@ export default {
   },
   gambarMilik: "Highlands St",
   gambarAsal: t("dari halaman dan event resminya di Roblox", "comes from its official Roblox page and events"),
-  diperbarui: "2026-12-28T04:22:00Z",
+  diperbarui: "2026-12-28T20:23:00Z",
   ringkas: t(
     "Survive Dr Doom adalah game bertahan hidup di Roblox dari Highlands St. Tiap ronde satu pemain menjadi Dr. Doom, dan yang lain harus bertahan sampai waktunya habis dengan class pahlawan dari spin. Gamenya dibuat 6 November 2026 dan sudah dikunjungi lebih dari 3,1 juta kali. Kodenya memberi Lucky Spin.",
     "Survive Dr Doom is a Roblox survival game by Highlands St. Each round one player becomes Dr. Doom and everyone else has to last until the timer runs out, using hero classes from spins. It was created on 6 November 2026 and has passed 3.1 million visits. Its codes give Lucky Spins.",
@@ -48,8 +48,8 @@ export default {
   ejaan: [
     { kode: "ODINBROTHERS", id: "ODIN dan BROTHERS disambung tanpa spasi", en: "ODIN and BROTHERS joined with no space" },
     { kode: "UPDATE6-15MIN", id: "UPDATE6, tanda hubung, lalu 15MIN, tanpa spasi", en: "UPDATE6, a hyphen, then 15MIN, with no spaces" },
+    { kode: "16KLIKES", id: "angka 16, huruf K, lalu LIKES tanpa spasi", en: "the number 16, the letter K, then LIKES with no space" },
     { kode: "15KLIKES", id: "angka 15, huruf K, lalu LIKES tanpa spasi", en: "the number 15, the letter K, then LIKES with no space" },
-    { kode: "14KLIKES", id: "angka 14, huruf K, lalu LIKES tanpa spasi", en: "the number 14, the letter K, then LIKES with no space" },
   ],
   ditolak: t(
     "Kode like di game ini cepat mati: tiap kode berakhir begitu like-nya bertambah 2.000 dari angka di namanya. Sejak Update 6 kamu harus player level 5 dulu untuk menukar kode. UPDATE6-15MIN juga meminta kamu bertahan 15 menit di satu server, dan sebagian kode mengharuskan kamu bergabung dengan grup Roblox-nya.",
@@ -187,8 +187,8 @@ export default {
   lain: [
     {
       soal: "kode",
-      id: ["Kapan kode like berikutnya keluar?", "Developer mengeluarkan kode baru tiap target like tercapai, dan target berikutnya per 28 Desember adalah 16.000 like. Papan kode resminya menulis batas tiap kode: 14KLIKES berakhir di 16.000 like dan 15KLIKES di 17.000 like. Kami membaca jumlah like-nya tiap jam dan mengarsipkan kode yang sudah lewat batas."],
-      en: ["When does the next like code arrive?", "The developer releases a new code at every like goal, and as of 28 December the next goal is 16,000 likes. The official code board lists when each one ends: 14KLIKES at 16,000 likes and 15KLIKES at 17,000 likes. We read the like count every hour and archive codes that are past their limit."],
+      id: ["Kapan kode like berikutnya keluar?", "Developer mengeluarkan kode baru tiap target like tercapai, dan target berikutnya sesudah 16KLIKES adalah 17.000 like. Papan kode resminya menulis batas tiap kode: 15KLIKES berakhir di 17.000 like dan 16KLIKES di 18.000 like. Kami membaca jumlah like-nya tiap jam dan mengarsipkan kode yang sudah lewat batas."],
+      en: ["When does the next like code arrive?", "The developer releases a new code at every like goal, and the next goal after 16KLIKES is 17,000 likes. The official code board lists when each one ends: 15KLIKES at 17,000 likes and 16KLIKES at 18,000 likes. We read the like count every hour and archive codes that are past their limit."],
     },
     {
       id: ["Solstice hilang? Cek inventory class terbatas", "Developer menulis bahwa Solstice masuk ke Limited Classes, bukan ke daftar class biasa. Buka CLASSES di lobby, lalu tekan Limited Classes. Class terbatas tidak memakan slot biasa dan menjadi milikmu selamanya."],
