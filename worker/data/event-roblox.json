@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T18:16:04.148Z",
+ "updatedAt": "2026-12-28T18:36:11.861Z",
  "v": 1,
  "jadwal": {
   "1-anime-speed": [
@@ -2289,12 +2289,6 @@
    }
   ],
   "speed-boat-tsunami": [
-   {
-    "id": "463972462873412204",
-    "judul": "PIRATE UPDATE!",
-    "mulai": "2026-12-28T18:17:19.269Z",
-    "akhir": "2027-01-01T02:17:19.269Z"
-   },
    {
     "id": "2021769062482313997",
     "judul": "2x Weekend!",
@@ -6470,6 +6464,12 @@
     "judul": "BIG UPDATE!",
     "mulai": "2026-12-27T13:20:04.219Z",
     "akhir": "2026-12-31T14:20:04.219Z"
+   },
+   {
+    "id": "463972462873412204",
+    "judul": "PIRATE UPDATE!",
+    "mulai": "2026-12-28T18:17:19.269Z",
+    "akhir": "2027-01-01T02:17:19.269Z"
    }
   ],
   "spider-rising-spider-man": [
