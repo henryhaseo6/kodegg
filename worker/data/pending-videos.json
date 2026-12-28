@@ -1877,6 +1877,59 @@
   },
   {
     "platform": "ROBLOX",
+    "id": "do-not-swerve",
+    "name": "Do Not Swerve!",
+    "displayName": "[1-4 PLAYER] Do Not Swerve!",
+    "slug": "do-not-swerve",
+    "players": 4061,
+    "redeemNote": null,
+    "alias": null,
+    "rank": 4061,
+    "newCodes": [
+      {
+        "code": "LUCKYPAWS",
+        "reward": "free GAMEPASS",
+        "firstSeenAt": "2026-12-28T01:12:09.021Z",
+        "resmi": true,
+        "date": "2026-12-28T01:12:09.021Z"
+      }
+    ],
+    "activeCount": 2,
+    "fetchedAt": "2026-12-28T01:12:09.021Z",
+    "kodeResmi": [
+      "LUCKYPAWS"
+    ],
+    "allCodes": [
+      "release",
+      "LUCKYPAWS"
+    ],
+    "displayCodes": [
+      {
+        "code": "LUCKYPAWS",
+        "reward": "free GAMEPASS",
+        "isNew": true
+      },
+      {
+        "code": "release",
+        "reward": "",
+        "isNew": false
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "LUCKYPAWS",
+        "reward": "free GAMEPASS",
+        "isNew": true
+      },
+      {
+        "code": "release",
+        "reward": "",
+        "isNew": false
+      }
+    ]
+  },
+  {
+    "platform": "ROBLOX",
     "id": "superhero-doomsday-survival",
     "name": "Superhero Doomsday Survival",
     "displayName": "🌎 Superhero Doomsday Survival",
