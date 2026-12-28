@@ -14,6 +14,7 @@ import { resolve } from "node:path";
 const daftar = (x) => [x ?? []].flat();
 export const sidik = (s) => createHash("sha256").update(s).digest("hex").slice(0, 8);
 const nama = (b) => b.nama?.en ?? b.nama;
+const HERO = "hero|";
 // Yang dibandingkan cuma huruf dan angkanya. Titik dan koma di dalam angka tetap ikut (1.5 bukan 15).
 export const polos = (x) => JSON.stringify(x, (k, v) => (typeof v === "string" ? v.toLowerCase().replace(/(?<!\d)[.,]|[.,](?!\d)|[^\p{L}\p{N}.,]+/gu, " ").replace(/ +/g, " ").trim() : v));
 
@@ -32,6 +33,9 @@ export function bagianCatatan(c) {
   }
   for (const l of daftar(c?.lain)) tambah(`lain|${l.en[0]}`, [l.id, l.en], l.soal ?? "panduan", [l.id[0], l.en[0]]);
   for (const [hal, isi] of [["panduan", c?.tabel], ["event", c?.event?.jadwal], ["karakter", c?.karakter?.tabel]]) for (const t of daftar(isi)) tambah(`tabel|${t.judul.en}`, [t.ket, t.kolom, t.data], hal, dua(t.judul));
+  // Daftar hero (28 Des 2026): tiap hero satu bagian, dikelompokkan menurut generasinya seperti di halaman /hero/.
+  if (c?.hero?.generasi) for (const [judul, isi, hari] of [...c.hero.generasi.map((g) => [dua(`Generation ${g.gen}`), g.hero, g.hari]), [["Hero Epic", "Epic heroes"], c.hero.epic], [["Hero Rare", "Rare heroes"], c.hero.rare]])
+    for (const h of daftar(isi)) tambah(`${HERO}${h.nama}`, [h, hari ?? null], "hero", judul, dua(h.nama));
   if (c?.tier) tambah(`tier|${c.tier.judul.en}`, [c.tier.ket, c.tier.daftar, c.tier.bawah], "panduan", dua(c.tier.judul));
   if (c?.panduan) tambah("panduan", [c.panduan.ket, c.panduan.daftar], "panduan", c.panduan.judul ? dua(c.panduan.judul) : ["Panduan dari pemain", "Guides by players"]);
   return out;
@@ -43,14 +47,15 @@ export function bagianCatatan(c) {
  * @returns jejak dengan bentuk yang sama
  */
 export function jejakBaru(lama, c, waktu = c.diperbarui) {
-  const kini = bagianCatatan(c).map((x) => [sidik(x.kunci), sidik(polos(x.isi))]);
+  const kini = bagianCatatan(c).map((x) => [sidik(x.kunci), sidik(polos(x.isi)), x.kunci.startsWith(HERO)]);
   const b = {}, dicatat = !lama || Date.parse(waktu) > Date.parse(lama.d); // tanpa `diperbarui` baru = cuma dirapikan
   const ada = new Set(kini.map(([k]) => k)), pindah = new Map(Object.entries(lama?.b ?? {}).filter(([k]) => !ada.has(k)).map(([, v]) => [v[0], v]));
-  for (const [k, s] of kini) {
+  const heroAsli = Boolean(lama) && !kini.some(([k, , h]) => h && lama.b[k]); // jejaknya dari sebelum daftar hero dicatat: semuanya tulisan asli
+  for (const [k, s, h] of kini) {
     const l = lama?.b[k] ?? pindah.get(s); // judulnya saja yang diganti: bagiannya tetap sama
     if (!lama) b[k] = [s];
     else if (l && (l[0] === s || !dicatat)) b[k] = [s, ...l.slice(1)];
-    else b[k] = dicatat ? [s, waktu, l ? "ubah" : "baru"] : [s];
+    else b[k] = dicatat && !(h && heroAsli) ? [s, waktu, l ? "ubah" : "baru"] : [s];
   }
   return { d: dicatat ? waktu : lama.d, b };
 }
