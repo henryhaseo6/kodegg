@@ -1,8 +1,7 @@
 {
  "date": "2026-12-28",
- "todayCount": 43,
+ "todayCount": 44,
  "posted": {
-  "highway-legends:140mvisits": true,
   "highway-legends:230klikes": true,
   "highway-legends:9mfavorites": true,
   "highway-legends:130mvisits": true,
@@ -4001,9 +4000,18 @@
   "junk-mechanics:MARKET": true,
   "junk-mechanics:HOLIDAYS": true,
   "junk-mechanics:HAPPYXMAS": true,
-  "1-stand-evolution:WORLD4": true
+  "1-stand-evolution:WORLD4": true,
+  "crazy-8-ball:260KLIKES": true
  },
  "log": [
+  {
+   "at": "2026-12-28T16:36:38.988Z",
+   "game": "crazy-8-ball",
+   "name": "CRAZY 8 Ball",
+   "videoId": "B5AkfwAjTYc",
+   "title": "CRAZY 8 Ball Codes (December 2026) 🎁 Kode Terbaru Update 28 Desember 2026 — KodeGG",
+   "mode": "upload"
+  },
   {
    "at": "2026-12-28T15:22:39.062Z",
    "game": "1-stand-evolution",
@@ -6395,14 +6403,6 @@
    "name": "Football Legends",
    "videoId": "nRk5bg7Nj78",
    "title": "Football Legends Codes (December 2026) 🎁 Kode Terbaru Update 24 Desember 2026 — KodeGG",
-   "mode": "upload"
-  },
-  {
-   "at": "2026-12-24T14:08:29.632Z",
-   "game": "car-duels",
-   "name": "Car DUELS",
-   "videoId": "y4LXhJCD-Is",
-   "title": "Car DUELS Codes (December 2026) 🎁 Kode Terbaru Update 24 Desember 2026 — KodeGG",
    "mode": "upload"
   }
  ],
