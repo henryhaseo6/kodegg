@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T11:41:22.243Z",
+ "updatedAt": "2026-12-28T12:14:31.871Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -6581,6 +6581,20 @@
   ],
   "murder-infinite": [
    {
+    "id": "1586924468008336254",
+    "waktu": "2026-12-28T01:51:16.804Z",
+    "url": "https://www.roblox.com/events/6742428117096333993",
+    "jenis": "update",
+    "judul": {
+     "id": "3 map baru: Military, House, dan Mansion",
+     "en": "3 new maps: Military, House and Mansion"
+    },
+    "isi": {
+     "id": "Di Military kamu bisa menghindar di antara container, di House menyelinap melewati perapian, dan di Mansion kabur ke garasi. Map bisa dipilih lewat vote di lobby.",
+     "en": "Dodge between the containers in Military, slip past the fireplace in House, or make a break for the garage in Mansion. You can vote for a map in the lobby."
+    }
+   },
+   {
     "id": "1586413279641910576",
     "waktu": "2026-12-26T16:00:00.000Z",
     "url": "https://www.roblox.com/events/7110266365048652371",
@@ -7646,22 +7660,22 @@
      "en": "Wildcard"
     },
     "isi": {
-     "id": "Class Epic baru, Wildcard, dibuka pada 28 Desember 2026 pukul 12:00 UTC. Mystery Merchant menjualnya seharga 180.000 Money.",
-     "en": "A new Epic class, Wildcard, opens on 28 December 2026 at 12:00 UTC. The Mystery Merchant sells it for 180,000 Money."
+     "id": "Class Epic baru, Wildcard, dijual Mystery Merchant seharga 180.000 Money. Mystery Merchant kini membawa 5 item tiap kunjungan.",
+     "en": "The new Epic class, Wildcard, is sold by the Mystery Merchant for 180,000 Money. He now carries 5 items each visit."
     },
     "rincian": {
      "id": [
       "Kartu: lempar dan panggil kartu sihir; kartu merah meledak dari dekat, kartu hitam menembus dari jauh, dan bisa dibalik kapan saja",
       "Ultimate: Showtime, saat Joker naik ke panggung",
       "Odd Eyes: terbuka kalau kamu punya Wildcard, warna berbeda untuk tiap mata",
-      "Mystery Merchant: kini membawa 5 item tiap kunjungan, termasuk Split Dye hair, Joker Hat, dan Joker Coat panjang",
+      "Mystery Merchant: membawa 5 item tiap kunjungan, termasuk Split Dye hair, Joker Hat, dan Joker Coat panjang",
       "Server: kalau belum muncul, rejoin untuk server baru"
      ],
      "en": [
       "Cards: throw and summon magic cards; red ones burst up close, black ones pierce from far away, and you can flip them any time",
-      "Ultimate: Showtime, where the Joker takes the stage",
-      "Odd Eyes: unlocked when you own Wildcard, a different color for each eye",
-      "Mystery Merchant: now carries 5 items each visit, including the Split Dye hair, the Joker Hat and the long Joker Coat",
+      "Ultimate: Showtime, when the Joker takes the stage",
+      "Odd Eyes: unlocked if you own Wildcard, a different color for each eye",
+      "Mystery Merchant: carries 5 items each visit, including the Split Dye hair, the Joker Hat and the long Joker Coat",
       "Servers: if you don't see it yet, rejoin for a new server"
      ]
     },
@@ -12759,22 +12773,25 @@
  },
  "kodeNyasar": [
   {
-   "id": "1585297058846345229",
-   "waktu": "2026-12-23T14:04:32.224Z",
-   "game": "car-dealership-tycoon",
+   "id": "1586462983230452241",
+   "waktu": "2026-12-26T19:17:30.259Z",
+   "game": "junk-mechanics",
    "platform": "roblox",
-   "server": "Car Dealership Tycoon  (grup Roblox)",
-   "url": "https://www.roblox.com/communities/3955051/x#!/announcements/4a2104a3-c16b-47db-837e-cceeee1b5bab",
+   "server": "[🎄XMAS] Junk Mechanics (grup Roblox)",
+   "url": "https://www.roblox.com/communities/461748520/x#!/announcements/be0c7d64-a64f-460d-a52c-c8274a07e422",
    "situs": true,
    "grup": true,
-   "cuplikan": "Earn Foxzie's Sleigh in NEW Story Mode! 🛷 Story Mode, 5 Limiteds & a NEW Code! 🎄 Santa's Breakdown + 5 Returning Limiteds! 🏎️ Christmas Part 3: Story Mode Is HERE! 🎁 NEW Story Mode, Limiteds & More! ❄️ Save Christmas! Code: HAPPYHOLIDAYS 🛷",
+   "cuplikan": "NEGOTIATIONS UPDATE Time to negotiate! Inspect parts to find faults and get better prices when you buy and sell cars. Watch out for broken parts that need replacing, carry parts in your arms, and use the new quick routes around the minimap. Plus, new cars have arrived, including the Nitson Skyliner ",
    "kode": [],
    "kandidat": [],
    "ragu": [
     {
-     "code": "HAPPYHOLIDAYS",
-     "hidupLagi": true,
-     "alasan": "tercatat MATI di arsip kita, tapi developernya menulisnya lagi di pengumuman grup Roblox yang lebih baru"
+     "code": "HOLIDAYS",
+     "alasan": "tertulis di pengumuman grup Roblox resmi developernya, belum ada di daftar kode kita"
+    },
+    {
+     "code": "HAPPYXMAS",
+     "alasan": "tertulis di pengumuman grup Roblox resmi developernya, belum ada di daftar kode kita"
     }
    ]
   }
@@ -14556,9 +14573,11 @@
   "1587056942935838782": "9b6fab5cac2b",
   "1587064024636330198": "7b0ce97a22a9",
   "1587065906683707473": "972e069bc347",
-  "1587070129219305533": "0be4ecbfd55f",
+  "1587070129219305533": "e0ea38e41055",
   "1587068136027463795": "2943208e2a29",
-  "1587072458916237332": "617611ae2ae9"
+  "1587072458916237332": "617611ae2ae9",
+  "1587078399170584709": "bad417b195cb",
+  "1586924468008336254": "24ae0dc6e413"
  },
  "grupPada": [
   "2026-12-28T08:28:39.491Z",

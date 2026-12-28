@@ -3144,6 +3144,46 @@
    "tulis": "Offroad",
    "pertama": 1797879958763,
    "terakhir": "2026-12-21"
+  },
+  "dragdrivesimulatordecember2026": {
+   "tulis": "DRAGDRIVESIMULATORDECEMBER2026",
+   "pertama": 1798460025101,
+   "terakhir": "2026-12-28"
+  },
+  "jenderal": {
+   "tulis": "Jenderal",
+   "pertama": 1798460025101,
+   "terakhir": "2026-12-28"
+  },
+  "sudirman": {
+   "tulis": "Sudirman",
+   "pertama": 1798460025101,
+   "terakhir": "2026-12-28"
+  },
+  "delete": {
+   "tulis": "Delete",
+   "pertama": 1798460025101,
+   "terakhir": "2026-12-28"
+  },
+  "fender": {
+   "tulis": "Fender",
+   "pertama": 1798460025101,
+   "terakhir": "2026-12-28"
+  },
+  "woman": {
+   "tulis": "Woman",
+   "pertama": 1798460025101,
+   "terakhir": "2026-12-28"
+  },
+  "blocky": {
+   "tulis": "Blocky",
+   "pertama": 1798460025101,
+   "terakhir": "2026-12-28"
+  },
+  "stoppie": {
+   "tulis": "Stoppie",
+   "pertama": 1798460025101,
+   "terakhir": "2026-12-28"
   }
  },
  "hypershot": {
@@ -6961,6 +7001,11 @@
   "winter26": {
    "tulis": "winter26",
    "pertama": 1797959171187,
+   "terakhir": "2026-12-28"
+  },
+  "radio": {
+   "tulis": "Radio",
+   "pertama": 1798460025101,
    "terakhir": "2026-12-28"
   }
  },
@@ -18479,7 +18524,7 @@
   "radio": {
    "tulis": "radio",
    "pertama": 1785997647571,
-   "terakhir": "2026-12-20",
+   "terakhir": "2026-12-28",
    "awal": true
   },
   "stations": {
@@ -30843,7 +30888,7 @@
   "customizable": {
    "tulis": "customizable",
    "pertama": 1787965465254,
-   "terakhir": "2026-11-14"
+   "terakhir": "2026-12-28"
   },
   "tweak": {
    "tulis": "Tweak",
@@ -39631,7 +39676,7 @@
   "customizable": {
    "tulis": "customizable",
    "pertama": 1785997647571,
-   "terakhir": "2026-11-14",
+   "terakhir": "2026-12-28",
    "awal": true
   },
   "depends": {
@@ -67255,7 +67300,7 @@
   "radio": {
    "tulis": "Radio",
    "pertama": 1786695454025,
-   "terakhir": "2026-12-20"
+   "terakhir": "2026-12-28"
   },
   "lobbies": {
    "tulis": "lobbies",
@@ -70110,7 +70155,7 @@
   "customizable": {
    "tulis": "customizable",
    "pertama": 1786695454025,
-   "terakhir": "2026-11-14"
+   "terakhir": "2026-12-28"
   },
   "soundfonts": {
    "tulis": "soundfonts",
@@ -78652,7 +78697,7 @@
   "offroad": {
    "tulis": "Offroad",
    "pertama": 1788347145053,
-   "terakhir": "2026-11-14"
+   "terakhir": "2026-12-28"
   },
   "dirt": {
    "tulis": "Dirt",
@@ -87280,7 +87325,7 @@
   "offroad": {
    "tulis": "Offroad",
    "pertama": 1791019547430,
-   "terakhir": "2026-12-21"
+   "terakhir": "2026-12-28"
   },
   "sport": {
    "tulis": "Sport",
@@ -91784,7 +91829,7 @@
   "offroad": {
    "tulis": "Offroad",
    "pertama": 1792717488655,
-   "terakhir": "2026-12-21"
+   "terakhir": "2026-12-28"
   },
   "funny": {
    "tulis": "Funny",
@@ -115944,6 +115989,16 @@
   "voidweaver": {
    "tulis": "Voidweaver",
    "pertama": 1798157568612,
+   "terakhir": "2026-12-28"
+  },
+  "wildcard": {
+   "tulis": "Wildcard",
+   "pertama": 1798460025101,
+   "terakhir": "2026-12-28"
+  },
+  "joker": {
+   "tulis": "Joker",
+   "pertama": 1798460025101,
    "terakhir": "2026-12-28"
   }
  },

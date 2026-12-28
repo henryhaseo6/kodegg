@@ -7321,3 +7321,45 @@ Kode:
 - **oof** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
 - **eggsplease** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
 
+## 2026-12-28 12:14 UTC — API (claude-haiku-5-5)
+Dibaca 2 deskripsi · 1 kode · 1 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **DRAGDRIVESIMULATORDECEMBER2026** · Drag Drive Simulator — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### Drag Drive Simulator · 64731 pemain · [deskripsi](https://www.roblox.com/games/131378148336503/)
+Versi 2026-12-28 12:01 UTC · berubah +12/−12 baris
+  + `❤️ NEW CODE : DRAGDRIVESIMULATORDECEMBER2026 +4 MORE CODES`
+  + `⭐️ BETA V1.2.1 [EVENT x BIG UPDATE] :`
+  + `- New Xmas & New Year Event 2026! 🎄🎆 (Complete it! Start on 29/12/26)`
+  + `- Map Expansion Surakarta: Jenderal Sudirman Street 🗺️`
+  + `- Added 7 new Limited Special Vehicles + Event Prize`
+  + `- Added 2 new Standard Motorcycles`
+  + `- Added new Police Vehicle`
+  + `- New Modification System: Delete Front Fender, Rims Type, & Wheelie Style Mode 🔧`
+  + `- New Rider Body: Man, Woman, & Woman Blocky`
+  + `- New Motorcycle Feature: Stoppie`
+  + `- Added Xmas & New Year Decorations 🎄`
+  + `- Bug Fixes`
+  − `❤️ NEW CODE : DRAGDRIVESIMULATORV1.2.0 +4 MORE CODES`
+  − `⭐️ BETA V1.2.0 [TOWING x LIMITED UPDATE] :`
+  − `- Halloween Special Limited Drop 2026! 🎃🏍️`
+  − `- Map Expansion Surakarta: Motocross Offroad Track 🗺️`
+  − `- Added 8 new Limited Special Vehicles`
+  − `- Added many new Standard Cars & Motorcycles`
+  − `- New Modification System: Backfire, Car Rims, Body Material, & Accessories 🔧`
+  − `- Customizable Backfire: Color, Flame Kit, Map, Mode & More 🔥`
+  − `- New Feature: Working Motorcycle Towing Hitch`
+  − `- Radio System Rework 📻`
+  − `- New Phone Apps: Stats & Music Radio`
+  − `- Bug Fixes & More!`
+Kode:
+- BARU · **DRAGDRIVESIMULATORDECEMBER2026** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+Catatan AI: Hanya satu kode yang tertulis. '+4 MORE CODES' dan 'Added 5 new Redeem Codes' tidak menyebut kodenya, sehingga tidak bisa diambil. Hadiah tidak disebut. 'Next Code at 225000 Likes' adalah target like, bukan kode.
+
+### Pixel Zombie Arena · 6409 pemain · [deskripsi](https://www.roblox.com/games/133429828096108/)
+Versi 2026-12-28 12:01 UTC · berubah +1/−0 baris
+  + `🃏 NEW CLASS: Wildcard! Throw magic cards, call the Joker and unlock Odd Eyes!`
+Kode: tidak ada
+Catatan AI: Tidak ada kode redeem yang diumumkan. 'Deep Freeze', 'Nyx, the Void Witch' dan nama class/boss adalah nama konten, bukan kode.
+
