@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T07:06:45.854Z",
+ "updatedAt": "2026-12-28T07:12:10.843Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -6793,6 +6793,21 @@
    }
   ],
   "native-southerner": [
+   {
+    "id": "1587003142770266253",
+    "waktu": "2026-12-28T07:02:51.006Z",
+    "url": "https://discord.com/channels/1570993525959565333/1574132486311645345/1587002877174349945",
+    "jenis": "update",
+    "sampai": "2027-01-04",
+    "judul": {
+     "id": "Event Salt Smash, Gold Machine, dan Rainbow Net",
+     "en": "Salt Smash event, Gold Machine and Rainbow Net"
+    },
+    "isi": {
+     "id": "Salt Smash berlangsung sampai akhir 4 Januari (waktu Thailand): pancing ikan di laut lalu pecahkan garamnya. Gold Machine bisa diputar gratis sekali sehari setelah main sebentar, dan auto fishing kini lanjut setelah disconnect.",
+     "en": "Salt Smash runs until the end of 4 January (Thai time): catch fish at sea, then smash the salt. The Gold Machine gives one free spin a day after some playtime, and auto fishing now carries on after a disconnect."
+    }
+   },
    {
     "id": "1585715567904428092",
     "waktu": "2026-12-24T17:47:22.588Z",
@@ -14213,7 +14228,9 @@
   "1586978906596970601": "024bc092ee65",
   "1586988317373898875": "5a20ed2467e0",
   "1586987061931139422": "6e23d77fe20c",
-  "1586991299439890646": "472759b13c5d"
+  "1586991299439890646": "472759b13c5d",
+  "1587003142770266253": "83aab4770ba5",
+  "1587004320296214539": "0e5c9ccf9e5c"
  },
  "ditahan": []
 }
