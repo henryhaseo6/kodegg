@@ -8,7 +8,7 @@
 // Sengaja TIDAK ditulis: harga Robux, Cash Pack, dan obrolan pribadi pemain. Tak ada yang diuji di dalam game.
 //
 // 26 Des 2026 (malam UTC): halaman per topik (build-an-ai-{santa,awal,gurun,latih,roket,luncur,station}.mjs) dari screenshot dan klip pemain di
-// #community-help, ekspor pemilik situs. Mekanismenya sama dengan halaman per class Grimwilds, dengan `kelas.topik`.
+// #community-help, ekspor pemilik situs (28 Des 2026: 9.962 pesan lagi, 27-28 Des). Mekanismenya sama dengan halaman per class Grimwilds, dengan `kelas.topik`.
 import { t } from "./build-an-ai-gambar.mjs";
 import { awal } from "./build-an-ai-awal.mjs";
 import { gurun } from "./build-an-ai-gurun.mjs";
@@ -36,16 +36,23 @@ export default {
       "From your first PC to the Desert Hall, how to get an A grade, build the rocket and set up your Space Data Center.",
     ),
   },
-  diperbarui: "2026-12-27T04:55:00Z",
+  diperbarui: "2026-12-28T05:54:00Z",
+  // Penjelasan di "Riwayat perubahan" (lib/log-panduan.mjs); waktu = diperbarui editannya.
+  revisi: [
+    { waktu: "2026-12-28T05:54:00Z", di: ["launch"], id: "Ditambah: cara memperbaiki launch pad yang rusak, dan cara mendapat angka booster 99.", en: "Added: how to repair a broken launch pad, and how to get the booster number to 99." },
+    { waktu: "2026-12-28T05:54:00Z", di: ["space-station"], id: "Ditambah: hasil Galaxy Brain (Gen 11) dan tanda di station penuh yang tidak perlu dikhawatirkan. Ditambah juga: pendapatan station penuh.", en: "Added: the Galaxy Brain (Gen 11) result and the signs on a full station you can ignore. Also added: what a full station earns." },
+    { waktu: "2026-12-28T05:54:00Z", di: ["santas-workshop"], id: "Dibetulkan: papan acaranya sekarang menulis LAST PUSH mulai 5 Januari, bukan EXTRA ELVES. Ditambah: Corbel E8 Gingerbread.", en: "Corrected: the event board now lists LAST PUSH from 5 January instead of EXTRA ELVES. Added: the Corbel E8 Gingerbread." },
+    { waktu: "2026-12-28T05:54:00Z", di: ["rocket"], id: "Ditambah: racikan roket yang sering dibagikan pemain, yang membuat Glider memuat 8 pallet, dan arti Proven 50 %.", en: "Added: the rocket build many players share, which lets the Glider carry 8 pallets, and what Proven 50 % means." },
+  ],
   ringkas: t(
-    "Build an AI adalah tycoon di Roblox tentang merakit komputer di garasi, melatih AI, lalu membesarkannya sampai jadi data center. Gamenya dibuat 14 November 2026 dan sudah dikunjungi 51 juta kali. Kodenya memberi GPU Crate, boost Cash atau training, dan patung avatarmu sendiri.",
-    "Build an AI is a Roblox tycoon where you put together a computer in your garage, train an AI, then grow it into a data center. The game was created on 14 November 2026 and has passed 51 million visits. Its codes give GPU Crates, Cash or training boosts, and a statue of your own avatar.",
+    "Build an AI adalah tycoon di Roblox tentang merakit komputer di garasi, melatih AI, lalu membesarkannya sampai jadi data center. Gamenya dibuat 14 November 2026 dan sudah dikunjungi 58 juta kali. Kodenya memberi GPU Crate, boost Cash atau training, dan patung avatarmu sendiri.",
+    "Build an AI is a Roblox tycoon where you put together a computer in your garage, train an AI, then grow it into a data center. The game was created on 14 November 2026 and has passed 58 million visits. Its codes give GPU Crates, Cash or training boosts, and a statue of your own avatar.",
   ),
   mendatang: [
     {
       sampai: "2027-01-02T00:00:00Z",
-      id: ["Santa's shop sampai 1 Januari", "Santa berhenti di bundaran baru di jalan selama 5 menit dari tiap 10 menit, dengan part eksklusif bernomor. Sejak 26 Desember dia juga berhenti di gurun. Server Corbel E8 Candy Cane hilang lebih dulu, 27 Desember pukul 07.00 WIB."],
-      en: ["Santa's shop until 1 January", "Santa stops at the new roundabout on the street for 5 minutes out of every 10, with exclusive numbered parts. Since 26 December he stops in the desert too. The Corbel E8 Candy Cane server goes first, on 27 December at 00:00 UTC."],
+      id: ["Santa's shop sampai 1 Januari", "Santa berhenti di bundaran baru di jalan selama 5 menit dari tiap 10 menit, dengan part eksklusif bernomor. Sejak 26 Desember dia juga berhenti di gurun. Sejak 27 Desember dia menjual server Corbel E8 Gingerbread, pengganti Candy Cane."],
+      en: ["Santa's shop until 1 January", "Santa stops at the new roundabout on the street for 5 minutes out of every 10, with exclusive numbered parts. Since 26 December he stops in the desert too. Since 27 December he sells the Corbel E8 Gingerbread server in place of the Candy Cane."],
     },
     {
       sampai: "2027-01-04T23:59:00Z",
@@ -54,8 +61,8 @@ export default {
     },
     {
       sampai: "2027-01-08T00:00:00Z",
-      id: ["Santa's Workshop sampai 7 Januari", "Data center terpisah di North Pole, terbuka sesudah AI model pertamamu selesai. Mulai 29 Desember hall 1 sampai 3 bekerja dua kali lebih cepat, dan bell masih bisa dibunyikan 7 hari sesudah tutup."],
-      en: ["Santa's Workshop until 7 January", "A separate data center at the North Pole that opens once you finish your first AI model. From 29 December halls 1 to 3 work twice as fast, and bells can still be rung for 7 days after it closes."],
+      id: ["Santa's Workshop sampai 7 Januari", "Data center terpisah di North Pole, terbuka sesudah AI model pertamamu selesai. Papan acaranya menulis LAST PUSH mulai 5 Januari, dan bell masih bisa dibunyikan 7 hari sesudah tutup."],
+      en: ["Santa's Workshop until 7 January", "A separate data center at the North Pole that opens once you finish your first AI model. The event board lists LAST PUSH from 5 January, and bells can still be rung for 7 days after it closes."],
     },
   ],
   ejaan: [

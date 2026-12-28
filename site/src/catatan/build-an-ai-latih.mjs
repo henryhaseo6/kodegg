@@ -44,8 +44,8 @@ export const latih = {
           "Gen 7 Frontier: Smarts 5,500, demand cap $192M per menit. Big Warehouse yang penuh belum mencapainya.",
           "Gen 8 Hivemind: Smarts 5,880, bayaran $66 per TF, demand cap sekitar $1.06B per menit (A sekitar $1.16B). Dilatih di desert site.",
           "Gen 9 Omnimind: Smarts 5,980 (A 6,000), bayaran $72 per TF, demand cap $2.1B per menit (A $2.3B).",
-          "Gen 10 Starmind: Smarts 6,600 (A kira-kira 6,620, hitungan kami), bayaran $78 per TF. Hanya bisa dilatih di orbit, lihat halaman Space Data Center.",
-          "Gen 11 Galaxy Brain: kira-kira 6,900 Smarts menurut hitungan kami. Bayarannya belum kami lihat.",
+          "Gen 10 Starmind: Smarts 6,600 (6,620 di satu layar, kemungkinan A), bayaran $78 per TF. Hanya bisa dilatih di orbit, lihat halaman Space Data Center.",
+          "Gen 11 Galaxy Brain: Smarts 6,900, bayaran kira-kira $156 per TF menurut hitungan kami.",
         ],
         en: [
           "Gen 1 Chatterbox, Gen 2 Study Buddy (an A ends at 1,390), Gen 3 Coder (demand cap $18,000 a minute, A $19,800).",
@@ -55,8 +55,8 @@ export const latih = {
           "Gen 7 Frontier: 5,500 Smarts, demand cap $192M a minute. A full Big Warehouse does not reach it.",
           "Gen 8 Hivemind: 5,880 Smarts, pays $66 per TF, demand cap about $1.06B a minute (A about $1.16B). Trains at the desert site.",
           "Gen 9 Omnimind: 5,980 Smarts (A 6,000), pays $72 per TF, demand cap $2.1B a minute (A $2.3B).",
-          "Gen 10 Starmind: 6,600 Smarts (A about 6,620, by our count), pays $78 per TF. Trains only in orbit, see the Space Data Center page.",
-          "Gen 11 Galaxy Brain: about 6,900 Smarts by our count. We have not seen its pay yet.",
+          "Gen 10 Starmind: 6,600 Smarts (6,620 on one screen, most likely an A), pays $78 per TF. Trains only in orbit, see the Space Data Center page.",
+          "Gen 11 Galaxy Brain: 6,900 Smarts, pays about $156 per TF by our count.",
         ],
       },
       foto: [g("top-models", "Tangga Top models, sebelum update 26 Desember", "The Top models ladder, before the 26 December update")],
@@ -381,12 +381,12 @@ export const latih = {
       en: "Neither the game screens nor the chat we read had an answer.",
       butir: {
         id: [
-          "Demand cap untuk Gen 1, 2, dan 10, dan bayaran Gen 11 Galaxy Brain.",
+          "Demand cap untuk Gen 1, 2, 10, dan 11.",
           "Cara memakai waktu \"Banked\" di jendela Skip ahead.",
           "Apakah boost 2x harus aktif saat contract ditandatangani atau saat bayarannya diambil.",
         ],
         en: [
-          "The demand caps of Gen 1, 2 and 10, and what Gen 11 Galaxy Brain pays.",
+          "The demand caps of Gen 1, 2, 10 and 11.",
           "How to spend \"Banked\" time in the Skip ahead window.",
           "Whether a 2x boost has to be active when you sign a contract or when you collect it.",
         ],

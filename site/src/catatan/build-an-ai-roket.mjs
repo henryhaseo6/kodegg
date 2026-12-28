@@ -6,8 +6,8 @@ import { g, t } from "./build-an-ai-gambar.mjs";
 export const roket = {
   judul: t("Panduan Rocket Program", "Rocket Program guide"),
   ket: t(
-    "Dari lahan kosong sampai roket yang siap terbang: desain tiap section, engineer, supplier, flight computer, dan cara menurunkan Risk. Angkanya dari layar game di screenshot pemain, 25 dan 26 Desember 2026.",
-    "From an empty lot to a rocket that is ready to fly: the design of every section, engineers, suppliers, flight computers and how to lower Risk. The numbers come from game screens in player screenshots from 25 and 26 December 2026.",
+    "Dari lahan kosong sampai roket yang siap terbang: desain tiap section, engineer, supplier, flight computer, dan cara menurunkan Risk. Angkanya dari layar game di screenshot pemain, 25 sampai 28 Desember 2026.",
+    "From an empty lot to a rocket that is ready to fly: the design of every section, engineers, suppliers, flight computers and how to lower Risk. The numbers come from game screens in player screenshots from 25 to 28 December 2026.",
   ),
   baris: [
     {
@@ -47,12 +47,14 @@ export const roket = {
           "Yang paling sering diganti pemain adalah upper stage. Standard stage harus dibuat lagi untuk tiap penerbangan, sedangkan Glider pulang sendiri. Kebanyakan pemain memilih Glider untuk penerbangan rutin.",
           "Cara menggantinya: buka work order section itu, lihat baris VERSION, lalu tekan Change. Tombolnya hilang begitu pengerjaan dimulai.",
           "Kalau section-nya sudah jadi, pakai dulu atau ganti yang lama. Pilihan desain muncul lagi di work order berikutnya.",
+          "Tombol gantinya di tab Readiness: buka work order section itu, tekan Replace, lalu Scrap. Tombol Change muncul sesudahnya. Payload bay harus kosong dulu.",
           "Desain yang pernah kamu buat jadi lebih murah: 8% di pembuatan kedua dan 15% di pembuatan ketiga.",
         ],
         en: [
           "The part players swap most is the upper stage. The Standard stage has to be built again for every flight, while the Glider comes home. Most players choose the Glider for regular flights.",
           "To change it, open the work order for that section, find the VERSION line and press Change. The button goes away once work starts.",
           "If the section is already built, use it or replace it first. The design choice comes back on the next work order.",
+          "The swap button is on the Readiness tab: open that section's work order, press Replace, then Scrap. The Change button shows up after that. The payload bay has to be empty first.",
           "Designs you have built before get cheaper: 8% off the second build and 15% off the third.",
         ],
       },
@@ -78,18 +80,37 @@ export const roket = {
       foto: [g("design-upper-stage", "Tiga desain upper stage", "The three upper stage designs", true)],
     },
     {
+      nama: t("Racikan yang sering dibagikan", "A build many players share"),
+      id: "Racikan ini membuat Glider tetap memuat 8 pallet. Bahan bakarnya $70B sekali terbang, sedangkan desain standar $10B.",
+      en: "This build lets the Glider carry 8 pallets again. Fuel is $70B a flight, against $10B with the standard designs.",
+      butir: {
+        id: [
+          "Upper stage: Glider. Payload bay: Cargo pods.",
+          "Engine bay: Spike engine. Avionics ring: Radar ears.",
+          "Booster tanks: Ribbed tanks, untuk mengimbangi risiko pecah dari Cargo pods.",
+          "Landing legs: Air cushions supaya refurbish lebih murah, atau Spider legs supaya booster lebih jarang meleset.",
+        ],
+        en: [
+          "Upper stage: Glider. Payload bay: Cargo pods.",
+          "Engine bay: Spike engine. Avionics ring: Radar ears.",
+          "Booster tanks: Ribbed tanks, to make up for the extra risk of the Cargo pods.",
+          "Landing legs: Air cushions for cheaper refurbishing, or Spider legs so the booster misses less often.",
+        ],
+      },
+    },
+    {
       nama: t("Desain payload bay and nose", "Payload bay and nose designs"),
       id: "Ini tempat cargo-mu. Cargo pods menambah muatan dengan bahan bakar dan risiko lebih besar.",
       en: "This is where your cargo goes. Cargo pods carry more, at the price of fuel and risk.",
       butir: {
         id: [
           "Round nose: serba bisa, pilihan Rhea.",
-          "Cargo pods: menambah 2 pallet, tapi memakai bahan bakar $40B lebih banyak tiap peluncuran dan menaikkan satu risiko 50%. Teks lengkap risikonya terpotong di layar yang kami lihat.",
+          "Cargo pods: menambah 2 pallet, tapi memakai bahan bakar $40B lebih banyak tiap peluncuran dan membuat roketmu 50% lebih mungkin pecah.",
           "Needle nose: 40% lebih kecil kemungkinannya pecah dan hemat bahan bakar $5B, dengan muatan 1 pallet lebih sedikit.",
         ],
         en: [
           "Round nose: the all-rounder and Rhea's pick.",
-          "Cargo pods: carry 2 more pallets, but burn $40B more fuel a launch and raise one risk by 50%. The full wording of that risk is cut off on the screen we saw.",
+          "Cargo pods: carry 2 more pallets, but burn $40B more fuel a launch and make your rocket 50% more likely to break up.",
           "Needle nose: 40% less likely to break up and saves $5B of fuel, with 1 fewer pallet.",
         ],
       },
@@ -194,6 +215,7 @@ export const roket = {
       butir: {
         id: [
           "Principal lebih baik dari Senior, dan Senior lebih baik dari Junior.",
+          "Harga rekrut menurut panduan seorang pemain: Careful Principal $5B (kesalahan x0.42) dan Pro Principal $7.5B (x0.56, tapi lebih cepat).",
           "Tim 12 Careful Principal mencapai Mistakes x0.42, angka terendah yang kami lihat. Bayarannya $960M per menit selama mereka bekerja.",
           "Kalau itu terasa lambat, campur dengan Pro Principal. Satu pemain memakai 10 Pro dan 2 Careful.",
           "Pendapatan yang tiba-tiba minus itu normal: upah dibayar per menit selagi ada pekerjaan, dan gratis saat mereka menganggur.",
@@ -201,6 +223,7 @@ export const roket = {
         ],
         en: [
           "Principal beats Senior, and Senior beats Junior.",
+          "Hiring prices from one player's guide: a Careful Principal costs $5B (mistakes x0.42) and a Pro Principal $7.5B (x0.56, but faster).",
           "A team of 12 Careful Principals reaches Mistakes x0.42, the lowest we have seen. It costs $960M a minute while they work.",
           "If that feels slow, mix in Pro Principals. One player runs 10 Pro and 2 Careful.",
           "Income that suddenly turns negative is normal: wages are paid by the minute while there is work, and cost nothing when the team is idle.",
@@ -271,14 +294,14 @@ export const roket = {
       butir: {
         id: [
           "Built: selesai dibuat. Inspected: sudah diperiksa engineer.",
-          "By hand: kamu memeriksa sendiri titik bertanda ? kuning dengan menahan E. Payload bay punya 3 titik, dan avionics ring punya 4.",
+          "By hand: kamu memeriksa sendiri titik bertanda ? kuning dengan menahan E. Payload bay punya 3 titik, dan avionics ring punya 3 atau 4 di layar yang kami lihat.",
           "Titik ketiga payload bay sering terlewat: ada di pojok kiri belakang, di garis hitam pertemuan payload bay dan nose.",
           "Fired: sudah diuji nyala. Payload bay dan upper stage bertuliskan Inspection only, jadi keduanya tidak bisa diuji.",
           "Cargo reaches orbit dan Booster comes home dihitung terpisah. Semua section bisa Low sementara roket utuhnya masih berisiko.",
         ],
         en: [
           "Built: finished. Inspected: checked by your engineers.",
-          "By hand: you checked the spots with a yellow ? yourself by holding E. The payload bay has 3 and the avionics ring has 4.",
+          "By hand: you checked the spots with a yellow ? yourself by holding E. The payload bay has 3, and the avionics ring has 3 or 4 on the screens we saw.",
           "The third payload bay spot is easy to miss: it is at the back left corner, on the black line where the bay meets the nose.",
           "Fired: it has been test fired. The payload bay and upper stage say Inspection only, so they cannot be fired.",
           "Cargo reaches orbit and Booster comes home are counted separately. Every section can be Low while the whole rocket still carries risk.",
@@ -296,16 +319,20 @@ export const roket = {
           "Avionics ring, booster tanks, dan landing legs: hanya lewat static fire roket utuh di pad.",
           "Payload bay dan upper stage: hanya lewat inspeksi. Menurut seorang pemain, tiap inspeksi berikutnya makin kecil efeknya.",
           "Satu uji bisa memunculkan masalah baru, jadi perbaiki dan periksa lagi sesudahnya.",
+          "Contoh dari dua pemain yang semua section-nya Low: 6 sampai 10 inspeksi, semua titik dicek dengan tangan, dan 7 sampai 20 uji api untuk section yang bisa diuji.",
           "Macet di 99? Cari section bertuliskan 1 in 100, bukan under 1 in 100. Kalau ada pallet ke-9 atau ke-10, lepaskan.",
           "\"Unproven design\" bukan kerusakan, kata seorang pemain. Tulisan ini juga tampil di section yang Risk-nya sudah Low.",
+          "Tulisan seperti \"Proven 50 %\" berarti desain itu sudah pernah kamu terbangkan. Section berikutnya dengan desain yang sama jadi lebih sedikit cacatnya.",
         ],
         en: [
           "Engine bay: fire it on the test stand, or in a static fire.",
           "Avionics ring, booster tanks and landing legs: only through a static fire of the whole rocket on the pad.",
           "Payload bay and upper stage: only through inspections. One player says each extra inspection helps a little less.",
           "A test can turn up a new problem, so repair and inspect again afterwards.",
+          "An example from two players with every section at Low: 6 to 10 inspections, every spot checked by hand, and 7 to 20 fire tests on the sections you can fire.",
           "Stuck at 99? Look for a section that says 1 in 100 instead of under 1 in 100. If you carry a 9th or 10th pallet, take it off.",
           "\"Unproven design\" is not damage, one player says. It also shows on a section whose Risk is already Low.",
+          "A line such as \"Proven 50 %\" means you have flown that design before. The next section you build with it comes out with fewer defects.",
         ],
       },
     },
