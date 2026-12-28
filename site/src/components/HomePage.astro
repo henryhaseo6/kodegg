@@ -48,8 +48,9 @@ function fmtPlayers(n) {
 }
 const slugOf = Object.fromEntries(catalog.games.map((g) => [g.id, g.slug]));
 
-// Berakhir segera: event Roblox dan mobile yang masih berjalan, satu per game (lib/kalender.mjs).
-const ending = await loadBerakhirSegera(lang, feed.items, semuaRoblox);
+// Berakhir segera: semua event Roblox dan mobile yang selesai dalam 24 jam (lib/kalender.mjs).
+const ending = await loadBerakhirSegera(lang, { feed: feed.items, mobile: catalog.games, roblox: semuaRoblox });
+const sampaiTanggal = (iso) => `${id ? "s.d." : "until"} ${new Date(iso).toLocaleDateString(id ? "id-ID" : "en-GB", { day: "numeric", month: "short", timeZone: "UTC" })}`; // jam selesainya tak diumumkan
 
 // Game kamu: daftar kecil semua game (mobile + Roblox teramai) untuk dicocokkan
 // dengan favorit di localStorage oleh skrip — HTML statis tak tahu favoritmu.
@@ -128,14 +129,14 @@ const nMobileMore = Math.max(0, codes.counts.active - 8);
             const Kartu = e.href ? "a" : "button";
             const isi = e.href ? { href: e.href } : { type: "button", "data-feed": true, "data-game": e.id, "data-kind": "event", "data-payload": feedPayload(e.feed, lang) };
             return (
-              <li>
+              <li data-berakhir={e.akhir}>
                 <Kartu class="hp-row" {...isi}>
                   <span class="hp-ic sm"><img src={e.ikon} alt={e.game} aria-hidden="true" width="26" height="26" loading="lazy" onerror="this.style.display='none'" /></span>
                   <span class="hp-tx">
                     <span class="hp-t">{e.judul}</span>
                     <small>{e.game} · {e.feed?.type === "banner" ? "BANNER" : "EVENT"}</small>
                   </span>
-                  <b class="hp-left" data-deadline={e.akhir} data-ended={tr("ev.ended")}>—</b>
+                  {e.hari ? <b class="hp-left">{sampaiTanggal(e.akhir)}</b> : <b class="hp-left" data-deadline={e.akhir} data-ended={tr("ev.ended")}>—</b>}
                 </Kartu>
               </li>
             );

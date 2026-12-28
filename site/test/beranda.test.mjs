@@ -35,3 +35,12 @@ test("Roblox teramai 12 game di komputer, 8 di HP; game populer menaut ke daftar
   assert.match(beranda, /#\$\{JANGKAR_POPULER\}/);
   assert.match(baca("CatalogPage"), /id=\{JANGKAR_POPULER\}/);
 });
+
+test("halaman Update & Event memakai baris \"Berakhir segera\" yang sama dengan beranda", () => {
+  const feed = baca("FeedPage"), halaman = readFileSync(new URL("../src/pages/[lang]/[page].astro", import.meta.url), "utf8");
+  assert.match(feed, /<div class="fp-jalan" data-jalan>\s*\{data\.ending\.map/);
+  assert.match(feed, /<BarisJalan \/>/);
+  assert.match(feed, /<Kartu class="fp-end" data-berakhir=/); // dibuang skrip barisnya begitu event-nya lewat
+  assert.match(beranda, /<li data-berakhir=/);
+  assert.match(halaman, /loadBerakhirSegera\(lang, \{ feed: feed\.items, mobile: cat\.games, roblox \}\)/);
+});
