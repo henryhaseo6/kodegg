@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T01:17:13.798Z",
+ "updatedAt": "2026-12-28T02:57:51.708Z",
  "v": 1,
  "versi": 1,
  "temuan": [
@@ -32,6 +32,46 @@
      "jenis": "berubah",
      "kutipan": "NTE V1.6 \"Crimson Vows and Final Bows\" launches December 23 with new Limited S-Class Characters #Nitsa & #Ellie",
      "alasan": "Catatan bilang board Ellie mulai 13 Januari, tapi pengumuman bilang Ellie rilis bareng v1.6 pada 23 Desember."
+    }
+   ]
+  },
+  {
+   "id": "1586937384115634277",
+   "game": "shinobi-origins",
+   "waktu": "2026-12-27T21:41:37.336Z",
+   "url": "https://discord.com/channels/1572328438461890660/1572407869205385388/1586861639565574205",
+   "poin": [
+    {
+     "no": "mendatang1",
+     "bagian": "Yang akan datang",
+     "teks": "Update besar Tahun Baru, 9 Januari 2027 pukul 04.00 WIB — Jadwalnya mundur dari 28 Desember. Developer bilang mereka menundanya supaya update-nya lebih besar dan lebih matang, tanpa menyebut tanggal di pengumuman itu. Tanggal di sini dari halaman event resminya, yang mencantumkan BIG UPDATE sampai 11 Januari pukul 06.00 WIB. Isinya belum diumumkan.",
+     "jenis": "berubah",
+     "kutipan": "13 NEW BLOODLINES across different rarities, from Common to Mythic!",
+     "alasan": "Catatan bilang isi update besar belum diumumkan, tapi sekarang sudah ada 13 Bloodline baru, elemen baru, mode baru, dan 4 lokasi."
+    }
+   ]
+  },
+  {
+   "id": "1586937331720658955",
+   "game": "ragdoll-soccer",
+   "waktu": "2026-12-28T02:38:17.614Z",
+   "url": "https://discord.com/channels/1567118206815051927/1567261147118440499/1586936299343061064",
+   "poin": [
+    {
+     "no": "angka2.1",
+     "bagian": "Ragdoll Weekend League",
+     "teks": "Format: Tiap klub main 15 pertandingan, atau berhenti begitu kalah.",
+     "jenis": "berubah",
+     "kutipan": "Moving forward, there will be a cap at 30 matches per club, where you will still need to be 15-0 to play beyond 15 matches.",
+     "alasan": "Catatan sekarang bilang klub main 15 pertandingan atau berhenti begitu kalah, tapi pengumuman ini membatasi 30 pertandingan dan boleh lewat 15 kalau 15-0."
+    },
+    {
+     "no": "angka2.3",
+     "bagian": "Ragdoll Weekend League",
+     "teks": "Nilai maksimal: 45 poin, kalau ke-15 pertandingannya menang.",
+     "jenis": "berubah",
+     "kutipan": "Moving forward, there will be a cap at 30 matches per club, where you will still need to be 15-0 to play beyond 15 matches.",
+     "alasan": "Catatan menulis nilai maksimal 45 poin, padahal dengan batas 30 pertandingan dan syarat 15-0, klub bisa dapat poin lebih dari 45."
     }
    ]
   }
@@ -815,6 +855,17 @@
   "1586836391810048222": "d09ade2c0cb9",
   "1586836459665760491": "24837382a6a2",
   "1586854760211021879": "75f9a6852795",
-  "1586909465905467433": "96617c9a2fa3"
+  "1586909465905467433": "96617c9a2fa3",
+  "1586937241278881945": "4da0ebb6e96d",
+  "1586936274797863045": "cc26fa05a440",
+  "1586936911044419595": "5798bf4f3c28",
+  "1586936964278390876": "1c81aebfaf96",
+  "1586936993688846447": "b367989bcec2",
+  "1586937730082934815": "3e297ea2bea5",
+  "1586937692459896995": "bf708e55a6ea",
+  "1586936643078848573": "14258d6c63c1",
+  "1586937331720658955": "40c11eec226e",
+  "1586937384115634277": "e0808f3ee2c9",
+  "1586937419738124289": "9bcf18bcef96"
  }
 }
