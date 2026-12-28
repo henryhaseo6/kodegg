@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T06:11:43.762Z",
+ "updatedAt": "2026-12-28T06:14:32.036Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -10906,6 +10906,22 @@
     }
    }
   ],
+  "the-wild-west": [
+   {
+    "id": "1586987061931139422",
+    "waktu": "2026-12-28T06:00:00.358Z",
+    "url": "https://www.roblox.com/events/6725873281618018968",
+    "jenis": "update",
+    "judul": {
+     "id": "Versi 4.6 Frozen Knights!: serbu kastil Krampus",
+     "en": "Version 4.6 Frozen Knights!: siege Krampus's castle"
+    },
+    "isi": {
+     "id": "The Horned Judge lolos dari penjara bekunya dan Santa hilang. Para cowboy Bronze City harus menyerbu gerbang kastil Krampus, yang dijaga pasukan Goblins, untuk mencari tahu nasib Santa.",
+     "en": "The Horned Judge has escaped his frozen prison and Santa is missing. The cowboys of Bronze City must siege the gates of Krampus's castle, guarded by an army of Goblins, to learn what happened to Santa."
+    }
+   }
+  ],
   "throw-a-coin": [
    {
     "id": "1586096288746427429",
@@ -14218,7 +14234,8 @@
   "1586969261677613099": "7ca0d3020602",
   "1586975256571289731": "57d97a560d1d",
   "1586978906596970601": "024bc092ee65",
-  "1586988317373898875": "5a20ed2467e0"
+  "1586988317373898875": "5a20ed2467e0",
+  "1586987061931139422": "6e23d77fe20c"
  },
  "ditahan": []
 }

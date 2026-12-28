@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T05:01:27.419Z",
+ "updatedAt": "2026-12-28T06:01:23.832Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -23,7 +23,7 @@
  ],
  "lastIds": {
   "1582806347139907654": "1586739648674275534",
-  "1582830229150499087": "1586897753898881140",
+  "1582830229150499087": "1586975256571289731",
   "1583047144301006979": "1586969261677613099",
   "1583056298260439101": "1586611602621333596",
   "1583072703068373043": "1586931131826045123",
@@ -32,7 +32,7 @@
   "1583710403215630387": "1586944028006551698",
   "1583839939781599292": "1586636845876256868",
   "1584088213268594859": "1586766450658378032",
-  "1584114733475438642": "1586965589568528549",
+  "1584114733475438642": "1586978906596970601",
   "1584467313623699549": "1586294402022641778",
   "1584487925129805874": "1586909465905467433",
   "1584636479571886150": "1586854760211021879",
@@ -42,36 +42,6 @@
   "1586003492919709857": "1586626966075867340"
  },
  "pesan": [
-  {
-   "id": "1585129547958067211",
-   "waktu": "2026-12-22T21:16:06.384Z",
-   "game": "ascendia-online",
-   "platform": "roblox",
-   "server": "Ascendia Online",
-   "url": "https://discord.com/channels/1571014994550849537/1571795957987934249/1585043278959476767",
-   "channelAsal": "Ascendia Online #announcements",
-   "kode": [],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "compensation code will be given",
-   "ai": true
-  },
-  {
-   "id": "1585129582661468241",
-   "waktu": "2026-12-22T21:18:47.365Z",
-   "game": "ascendia-online",
-   "platform": "roblox",
-   "server": "Ascendia Online",
-   "url": "https://discord.com/channels/1571014994550849537/1571795957987934249/1585043954162860226",
-   "channelAsal": "Ascendia Online #announcements",
-   "kode": [],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "hp going down xp going up",
-   "ai": true
-  },
   {
    "id": "1585129614492045423",
    "waktu": "2026-12-22T21:25:41.919Z",
@@ -16673,6 +16643,33 @@
    "kode": [],
    "kandidat": [],
    "cuplikan": "https://vxtwitter.com/ZZZ_EN/status/2137398138256212315 🎁Kafka Character Demo - \"Spy the Spider\" | Zenless Zone Zero Follow @ZZZ_EN and repost this with #Kafka and #ZZZxHSR for a chance to win exclusive merch! \"An opening that stands apart from any other, a plot twist that's gor"
+  },
+  {
+   "id": "1586975256571289731",
+   "waktu": "2026-12-28T05:13:05.741000+00:00",
+   "game": "dresstoimpress",
+   "platform": "roblox",
+   "server": "Dress To Impress ❄️",
+   "url": "https://discord.com/channels/1151211652256112650/1320073645648777357/1586946881324318790",
+   "channelAsal": "Dress To Impress ❄ #📣・announcements",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "## DTI is Hiring a Project Manager! <:d_manager:961195507085103125> <:000041a_NewHeart:1223274687606558851> @· announcements ping · If you have experience managing live service games, we'd love for you to apply to join our team! We're looking for a highly driven project manager t"
+  },
+  {
+   "id": "1586978906596970601",
+   "waktu": "2026-12-28T05:23:42.656Z",
+   "game": "wuwa",
+   "platform": "mobile",
+   "server": "Wuthering Waves Official",
+   "url": "https://discord.com/channels/963760374543450182/996616891802075146/1586977927986421872",
+   "channelAsal": "Wuthering Waves Official #twitter-feed",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "Hello Rovers! **Wuthering_Waves** just posted a new Tweet! <a:ChixiaWave:1092659079207473234> <https://twitter.com/Wuthering_Waves/status/2137383059292860713> \"The beginning is ▋▋.\" #WutheringWaves https://t.co/Es1rfg9CIh",
+   "ai": true
   }
  ]
 }

@@ -1339,6 +1339,53 @@
     }
    ]
   },
+  "roblox:dont-brake": {
+   "nama": "DON'T BRAKE",
+   "slug": "dont-brake",
+   "pemain": 4080,
+   "jenis": "baru",
+   "sejak": "2026-12-28T05:07:39.643Z",
+   "kode": [
+    {
+     "code": "2027",
+     "reward": null,
+     "baru": true,
+     "resmi": true,
+     "s": "4db1c84cc6",
+     "putusan": "ok"
+    },
+    {
+     "code": "SHOOTER",
+     "reward": "Likely rewards: 5,000 Coins",
+     "resmi": true,
+     "s": "51818092cd",
+     "putusan": "ok"
+    },
+    {
+     "code": "WELCOME",
+     "reward": "Likely rewards: 2,500 Coins",
+     "resmi": true,
+     "s": "80fb09d119",
+     "putusan": "ok"
+    },
+    {
+     "code": "XMAS",
+     "reward": "Likely rewards: 5,000 Coins",
+     "resmi": true,
+     "s": "abc064be29",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "code": "2027",
+     "reward": "",
+     "firstSeenAt": "2026-12-28T05:02:09.754Z",
+     "resmi": true,
+     "date": "2026-12-28T05:02:09.754Z"
+    }
+   ]
+  },
   "roblox:do-not-swerve": {
    "nama": "Do Not Swerve!",
    "slug": "do-not-swerve",
@@ -3048,94 +3095,6 @@
      "denSejak": "2026-12-27T15:08:17.750Z",
      "firstSeenAt": "2026-12-27T23:01:53.220Z",
      "date": "2026-12-27T15:08:17.750Z"
-    }
-   ]
-  },
-  "roblox:dont-brake": {
-   "nama": "DON'T BRAKE",
-   "slug": "dont-brake",
-   "pemain": 4080,
-   "jenis": "baru",
-   "sejak": "2026-12-28T05:07:39.643Z",
-   "kode": [
-    {
-     "code": "2027",
-     "reward": null,
-     "baru": true,
-     "resmi": true,
-     "s": "4db1c84cc6",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "deskripsi game di Roblox",
-        "teks": "…EERIDE update is here!\n\nSolo, duo, trio or 4 players!\n\n🏍️ New mode: FREERIDE. A huge open map with a city, highways, tunnels and giant ramps. \nNo race, no monster on your tail.\n\n🎄 XMAS PASS: last days! It ends December 30, then it's gone forever.\n\n🎁 Codes: 2027, WELCOME, SHOOTER and XMAS\n\n💀 You stop? They catch you.\n🤝 Choose your teammate wisely.\n\nSpeed up. Make your shots count. And whatever you do... DON'T BRAKE."
-       }
-      ]
-     }
-    },
-    {
-     "code": "SHOOTER",
-     "reward": "Likely rewards: 5,000 Coins",
-     "resmi": true,
-     "s": "51818092cd",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "Likely rewards: 5,000 Coins",
-      "resmi": [
-       {
-        "asal": "deskripsi game di Roblox",
-        "teks": "…s here!\n\nSolo, duo, trio or 4 players!\n\n🏍️ New mode: FREERIDE. A huge open map with a city, highways, tunnels and giant ramps. \nNo race, no monster on your tail.\n\n🎄 XMAS PASS: last days! It ends December 30, then it's gone forever.\n\n🎁 Codes: 2027, WELCOME, SHOOTER and XMAS\n\n💀 You stop? They catch you.\n🤝 Choose your teammate wisely.\n\nSpeed up. Make your shots count. And whatever you do... DON'T BRAKE."
-       }
-      ]
-     }
-    },
-    {
-     "code": "WELCOME",
-     "reward": "Likely rewards: 2,500 Coins",
-     "resmi": true,
-     "s": "80fb09d119",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "Likely rewards: 2,500 Coins",
-      "resmi": [
-       {
-        "asal": "deskripsi game di Roblox",
-        "teks": "…update is here!\n\nSolo, duo, trio or 4 players!\n\n🏍️ New mode: FREERIDE. A huge open map with a city, highways, tunnels and giant ramps. \nNo race, no monster on your tail.\n\n🎄 XMAS PASS: last days! It ends December 30, then it's gone forever.\n\n🎁 Codes: 2027, WELCOME, SHOOTER and XMAS\n\n💀 You stop? They catch you.\n🤝 Choose your teammate wisely.\n\nSpeed up. Make your shots count. And whatever you do... DON'T BRAKE."
-       }
-      ]
-     }
-    },
-    {
-     "code": "XMAS",
-     "reward": "Likely rewards: 5,000 Coins",
-     "resmi": true,
-     "s": "abc064be29",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "Likely rewards: 5,000 Coins",
-      "resmi": [
-       {
-        "asal": "deskripsi game di Roblox",
-        "teks": "🚨 The FREERIDE update is here!\n\nSolo, duo, trio or 4 players!\n\n🏍️ New mode: FREERIDE. A huge open map with a city, highways, tunnels and giant ramps. \nNo race, no monster on your tail.\n\n🎄 XMAS PASS: last days! It ends December 30, then it's gone forever.\n\n🎁 Codes: 2027, WELCOME, SHOOTER and XMAS\n\n💀 You stop? They catch you.\n🤝 Choose your teammate wisely.\n\nSpeed up. Make your shots count. And whatever you do... DON'T BRAKE."
-       }
-      ]
-     }
-    }
-   ],
-   "titip": [
-    {
-     "code": "2027",
-     "reward": "",
-     "firstSeenAt": "2026-12-28T05:02:09.754Z",
-     "resmi": true,
-     "date": "2026-12-28T05:02:09.754Z"
     }
    ]
   }
