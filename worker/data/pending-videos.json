@@ -2119,6 +2119,84 @@
   },
   {
     "platform": "ROBLOX",
+    "id": "dont-brake",
+    "name": "DON'T BRAKE",
+    "displayName": "DON'T BRAKE",
+    "slug": "dont-brake",
+    "players": 4080,
+    "redeemNote": null,
+    "alias": null,
+    "rank": 4080,
+    "newCodes": [
+      {
+        "code": "2027",
+        "reward": "",
+        "firstSeenAt": "2026-12-28T05:02:09.754Z",
+        "resmi": true,
+        "date": "2026-12-28T05:02:09.754Z"
+      }
+    ],
+    "activeCount": 4,
+    "fetchedAt": "2026-12-28T05:02:09.754Z",
+    "kodeResmi": [
+      "2027",
+      "SHOOTER",
+      "WELCOME",
+      "XMAS"
+    ],
+    "allCodes": [
+      "SHOOTER",
+      "XMAS",
+      "WELCOME",
+      "2027"
+    ],
+    "displayCodes": [
+      {
+        "code": "2027",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "SHOOTER",
+        "reward": "Likely rewards: 5,000 Coins",
+        "isNew": false
+      },
+      {
+        "code": "WELCOME",
+        "reward": "Likely rewards: 2,500 Coins",
+        "isNew": false
+      },
+      {
+        "code": "XMAS",
+        "reward": "Likely rewards: 5,000 Coins",
+        "isNew": false
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "2027",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "SHOOTER",
+        "reward": "Likely rewards: 5,000 Coins",
+        "isNew": false
+      },
+      {
+        "code": "WELCOME",
+        "reward": "Likely rewards: 2,500 Coins",
+        "isNew": false
+      },
+      {
+        "code": "XMAS",
+        "reward": "Likely rewards: 5,000 Coins",
+        "isNew": false
+      }
+    ]
+  },
+  {
+    "platform": "ROBLOX",
     "id": "do-not-swerve",
     "name": "Do Not Swerve!",
     "displayName": "[1-4 PLAYER] Do Not Swerve!",
