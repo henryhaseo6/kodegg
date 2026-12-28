@@ -7500,3 +7500,19 @@ Kode:
 - BARU · **SANTA** — hadiah: Soccer Player for 1 day — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
 Catatan AI: '2 new codes on January 3' belum menyebut kodenya, jadi tidak diambil.
 
+## 2026-12-28 20:06 UTC — API (claude-haiku-5-5)
+Dibaca 1 deskripsi · 3 kode · 0 kode baru · 2 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+### Reel for Soccer Cards! · 6541 pemain · [deskripsi](https://www.roblox.com/games/70812234257318/)
+Versi 2026-12-28 20:01 UTC · berubah +3/−1 baris
+  + `❄️ CODES THAT START JANUARY 3, 4 PM UTC:`
+  + `FROZEN – Legendary Card`
+  + `OG2027 – OG Card (only 48 hours, Rebirth 1+)`
+  − `❄️ 2 new codes on January 3!`
+Kode:
+- **WINTER** — hadiah: free Cash — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **NEWYEAR** — hadiah: 2x Cash for 30 min — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **SANTA** — hadiah: Soccer Player for 1 day — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+Ragu: FROZEN, OG2027
+Catatan AI: FROZEN dan OG2027 diumumkan untuk aktif mulai 3 Januari 2027 pukul 16.00 UTC, jadi belum bisa diketik pada 28 Desember 2026 dan tidak dimasukkan ke kode. Hadiah OG2027 hanya 'OG Card' karena 'only 48 hours, Rebirth 1+' adalah syarat, bukan hadiah.
+

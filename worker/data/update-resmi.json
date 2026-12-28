@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T19:06:33.109Z",
+ "updatedAt": "2026-12-28T20:07:01.871Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -12142,7 +12142,7 @@
    {
     "id": "1587122719768445029",
     "waktu": "2026-12-28T14:56:27.994Z",
-    "url": "https://discord.com/channels/1328110081136398427/1358889836098093180/1587122066661048446",
+    "url": "https://www.roblox.com/events/4828452230453658383",
     "jenis": "event",
     "sampai": "2026-12-29",
     "judul": {
@@ -12150,23 +12150,23 @@
      "en": "Christmas Gifts Boosted"
     },
     "isi": {
-     "id": "Peluang Elves dan Santa muncul di akhir match naik sampai 29 Desember 2026 pukul 15:00 UTC, dan semua pemain di match itu mendapat hadiahnya.",
-     "en": "The chance of Elves and Santa showing up at the end of a match is boosted until 29 December 2026 15:00 UTC, and everyone in the match gets the gift."
+     "id": "Peluang Elves dan Santa muncul di akhir match Ranked atau Ice Fishing masih naik sampai 29 Desember 2026 pukul 10 AM ET, dan semua pemain di match itu mendapat hadiahnya.",
+     "en": "The chances of Elves and Santa showing up at the end of Ranked or Ice Fishing matches are still boosted until 29 December 2026 at 10 AM ET, and everyone in the match gets the gift."
     },
     "rincian": {
      "id": [
-      "Match: berlaku untuk match ranked atau Ice Fishing, dan kalau mereka muncul, semua pemain di match itu mendapat hadiah",
+      "Match: berlaku untuk match Ranked atau Ice Fishing, dan kalau mereka muncul, semua pemain di match itu mendapat hadiah, menang atau kalah",
       "Small Elf Sack: 1 Lucky Style Spin, peluang 2x",
       "Large Elf Sack: 5 Lucky Style Spins, peluang 5x",
       "Santa's Gift: 100 Lucky Style Spins, peluang 2x",
-      "Hadiah: dibuka lewat halaman Misc di inventory"
+      "Hadiah: dibuka lewat Inventory → Misc"
      ],
      "en": [
-      "Match: applies to ranked or Ice Fishing matches, and if they show up, everyone in the match gets the gift",
+      "Match: applies to Ranked or Ice Fishing matches, and if they show up, everyone in the match gets the gift, win or lose",
       "Small Elf Sack: 1 Lucky Style Spin, 2x chance",
       "Large Elf Sack: 5 Lucky Style Spins, 5x chance",
       "Santa's Gift: 100 Lucky Style Spins, 2x chance",
-      "Gifts: open them from the Misc page in your inventory"
+      "Gifts: open them in Inventory → Misc"
      ]
     }
    },
@@ -13031,20 +13031,6 @@
   }
  ],
  "dibaca": {
-  "1583936217597214841": "80cbc246518c",
-  "1583931967009853062": "eb1251c64c6c",
-  "1583937152021489972": "232cd16a3128",
-  "1583937112666338327": "89ccb9215d89",
-  "1583937176348869706": "6df1c9619cba",
-  "1583937003136307106": "a2f21657ec44",
-  "1583925814809231346": "11b6934d8525",
-  "1583937093427061395": "a24fcffdbc82",
-  "1583936972572338702": "ecf6c83201e7",
-  "1583937050896977271": "f9a5455edf9d",
-  "1583937067606446485": "56693bd331e7",
-  "1583937002691657132": "7f5207396613",
-  "1583937095901467291": "2bfef549723d",
-  "1583937203627818407": "7b22897e5045",
   "1583952133240181003": "c20cfefe8e51",
   "1583946392064762164": "8735851c69ea",
   "1583952171690163335": "583608f770e6",
@@ -13061,7 +13047,6 @@
   "1583974739825801270": "ae076ff7fcf4",
   "1583982261043472828": "2c14af534099",
   "1583967343556758441": "645c3d726c3e",
-  "1583937187236634046": "8b070aa2ae79",
   "1583982305394497721": "1a99d0d5adad",
   "1583967317292630378": "795c68d9a7cc",
   "1583990015909544343": "79d6d02f6be5",
@@ -13414,7 +13399,6 @@
   "1585009191347839440": "e813a9811f53",
   "1585013451854585939": "b82a8d167b7b",
   "1585025579630982155": "03271203bad1",
-  "1583937089609813056": "48e63f14a656",
   "1585024160609491241": "a84b3cc5195f",
   "1585030281403043871": "9665784ec52a",
   "1584999181578198300": "fde8a35df1a6",
@@ -13474,7 +13458,6 @@
   "1585215208341766176": "939669504980",
   "1585215241271382169": "df0eb45033ea",
   "1585215278642626571": "2ba12fbc16c1",
-  "1583936962560380867": "826bae7b5b57",
   "1585221660175237143": "233791fef4e5",
   "1585225147651068027": "cd89f2d19e84",
   "1585224770088341505": "d81848b511c4",
@@ -14724,7 +14707,10 @@
   "1587168452748342457": "d5d1a3dd7dd5",
   "1587172613372597302": "f8ac73383858",
   "1587180705723711754": "9dc39fd37a15",
-  "1587183506923449798": "aa5902e34103"
+  "1587183506923449798": "aa5902e34103",
+  "1586189231410178864": "3871f8aaba5f",
+  "1585447006405535681": "a784401f8bfa",
+  "1587193836927665929": "8bf53d3a2da7"
  },
  "grupPada": [
   "2026-12-28T08:28:39.491Z",
