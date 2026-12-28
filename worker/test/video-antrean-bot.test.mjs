@@ -34,7 +34,9 @@ function siapkan(t) {
   tulis("discord-feed.json", { pesan: [] });
   tulis("roblox-deskripsi/kode-ai.json", { hasil: {} });
   tulis("roblox-deskripsi/terkini.json", { game: {} });
-  const state = (posted) => tulis("video-state.json", { date: "2099-01-01", todayCount: 0, posted, log: [], promoMonth: "2099-12" });
+  // Riwayat asli selalu penuh; yang kecil ditolak make-videos (bacaRiwayat).
+  const penuh = Object.fromEntries(Array.from({ length: 1000 }, (_, i) => [`lama-${i}:KODE`, true]));
+  const state = (posted) => tulis("video-state.json", { date: "2099-01-01", todayCount: 0, posted: { ...penuh, ...posted }, log: [], promoMonth: "2099-12" });
   state({});
   const antre = async () => {
     const r = await promisify(execFile)(process.execPath, ["make-videos.mjs", "--antre"], { cwd: join(dir, "worker"), env: { PATH: process.env.PATH, TZ: "UTC", VIDEO_TUNGGU_EDITOR: "1", KODEGG_ROBLOX: join(data, "roblox-codes.json") } });

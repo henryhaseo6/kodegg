@@ -155,9 +155,10 @@ jobs:
           for i in 1 2 3 4 5; do
             if git push -q; then echo "push berhasil (percobaan $i)"; exit 0; fi
             echo "push ditolak - integrasikan remote lalu ulang ($i)"
+            SENDIRI=$(git rev-parse HEAD) # commit run ini sebelum rebase, lihat gabung-state.mjs
             git pull --rebase -X theirs --autostash -q origin main \
               || { git rebase --abort 2>/dev/null || true; }
-            node worker/gabung-state.mjs origin/main || echo "  (gabung state dilewati)"
+            node worker/gabung-state.mjs origin/main "$SENDIRI" || echo "  (gabung state dilewati)"
             if ! git diff --quiet -- worker/data/pending-thumbs.json worker/data/video-harian.json worker/data/kuota-yt.json; then
               # pending-thumbs (DIREKTORI) hanya ada saat antrean tak kosong - ia dibuat
               # saat thumbnail gagal dipasang, lalu dihapus saat antrean terkuras. Digabung

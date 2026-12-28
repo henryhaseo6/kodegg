@@ -164,7 +164,10 @@ jobs:
           # Cek dulu ADA kerja video (pakai fs saja, TANPA deps berat). Sebagian
           # besar run tak punya video baru → lewati install (~15-30 dtk) & render,
           # hemat menit Actions. make-videos --check exit 1 bila tak ada kerja.
-          if ! node worker/make-videos.mjs --check; then
+          ADA=0; node worker/make-videos.mjs --check || ADA=$?
+          # 3 = riwayat video rusak atau hilang: berhenti dengan run merah, jangan membuat video apa pun.
+          if [ "$ADA" = "3" ]; then exit 1; fi
+          if [ "$ADA" != "0" ]; then
             echo "tak ada kerja video — lewati install deps & render."
             exit 0
           fi

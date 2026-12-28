@@ -24,7 +24,12 @@
 //   video-harian    → gabungan per jenis+tanggal; entri yang sudah ada menang
 //                     (yang lebih dulu tercatat adalah yang benar-benar terbit)
 //
-//   node worker/gabung-state.mjs <ref-remote>     (mis. origin/main)
+//   node worker/gabung-state.mjs <ref-remote> [commit-sendiri]     (mis. origin/main)
+//
+// commit-sendiri = commit run ini SEBELUM rebase. Rebase menggabungkan berkas per BARIS, dan pada JSON
+// hasilnya bisa rusak atau tercampur (27 Des 2026: video-state.json tersambung dua, riwayat 4.000 video
+// hilang). Jadi catatan kumulatif yang disentuh run ini dibaca dari commit-nya sendiri, bukan dari hasil
+// sambungan git, dan tak ada JSON rusak yang boleh ikut ter-push.
 
 import { execFileSync } from "node:child_process";
 import fs from "node:fs";
@@ -32,19 +37,23 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { tempelOcr } from "./src/gabung-ocr.mjs";
 import { GABUNG, susun } from "./src/gabung-berkas.mjs";
-import { rapikanCatatan } from "./video/catatan-unggah.mjs";
+import { rapikanCatatan, susunRiwayat } from "./video/catatan-unggah.mjs";
 
 const DIR = path.dirname(fileURLToPath(import.meta.url));
 const ref = process.argv[2] || "origin/main";
 
-const bacaRemote = (rel) => {
-  try {
-    return JSON.parse(execFileSync("git", ["show", `${ref}:${rel}`], {
-      cwd: path.join(DIR, ".."), encoding: "utf8", maxBuffer: 1024 * 1024 * 256,
-    }));
-  } catch { return null; } // belum ada di remote → tak ada yang perlu digabung
-};
+const milik = process.argv[3] || null;
+
+const git = (...a) => execFileSync("git", a, { cwd: path.join(DIR, ".."), encoding: "utf8", maxBuffer: 1024 * 1024 * 256, stdio: ["ignore", "pipe", "ignore"] });
+const bacaRef = (r, rel) => { try { return JSON.parse(git("show", `${r}:${rel}`)); } catch { return null; } };
+const bacaRemote = (rel) => bacaRef(ref, rel); // belum ada di remote → tak ada yang perlu digabung
+// Berkas yang diubah commit run ini.
+const disentuh = new Set((() => { try { return milik ? git("diff", "--name-only", `${milik}~1`, milik, "--", "worker/data").split("\n").filter(Boolean) : []; } catch { return []; } })());
 const bacaLokal = (abs) => { try { return JSON.parse(fs.readFileSync(abs, "utf8")); } catch { return null; } };
+/** Catatan kumulatif versi run ini. */
+const bacaMilik = (rel, abs) => (disentuh.has(rel) ? bacaRef(milik, rel) : null) ?? bacaLokal(abs);
+/** Tulis hanya bila isinya berbeda dari yang ada di berkas (berkas rusak selalu ditulis). */
+const simpan = (abs, obj, teks = JSON.stringify(obj, null, 1) + "\n") => { if (JSON.stringify(bacaLokal(abs)) === JSON.stringify(obj)) return false; fs.writeFileSync(abs, teks); return true; };
 
 let berubah = [];
 
@@ -52,7 +61,7 @@ let berubah = [];
 {
   const rel = "worker/data/video-state.json";
   const abs = path.join(DIR, "data", "video-state.json");
-  const a = bacaLokal(abs), b = bacaRemote(rel);
+  const a = bacaMilik(rel, abs), b = bacaRemote(rel);
   if (a && b) {
     const sebelum = { d: a.date, c: a.todayCount, p: Object.keys(a.posted ?? {}).length };
     // Hari yang lebih baru menang. Hari SAMA → hitungan tertinggi, karena dua
@@ -71,7 +80,7 @@ let berubah = [];
     const kunci = Object.keys(a.posted);
     if (kunci.length > 4000) { const buang = kunci.slice(0, kunci.length - 4000); for (const k of buang) delete a.posted[k]; }
     a.log = rapikanCatatan(b.log, a.log);
-    fs.writeFileSync(abs, JSON.stringify(a, null, 1) + "\n");
+    fs.writeFileSync(abs, susunRiwayat(a));
     berubah.push(`video-state: ${sebelum.d}/${sebelum.c} + remote ${b.date}/${b.todayCount} → ${a.date}/${a.todayCount} · posted ${sebelum.p}→${Object.keys(a.posted).length} · log ${a.log.length}`);
   }
 }
@@ -80,7 +89,7 @@ let berubah = [];
 {
   const rel = "worker/data/video-harian.json";
   const abs = path.join(DIR, "data", "video-harian.json");
-  const a = bacaLokal(abs), b = bacaRemote(rel);
+  const a = bacaMilik(rel, abs), b = bacaRemote(rel);
   if (a && b) {
     let tambah = 0;
     for (const jenis of new Set([...Object.keys(a), ...Object.keys(b)])) {
@@ -88,7 +97,7 @@ let berubah = [];
       a[jenis] = a[jenis] ?? {};
       for (const [tgl, v] of Object.entries(b[jenis])) if (!a[jenis][tgl]) { a[jenis][tgl] = v; tambah += 1; }
     }
-    if (tambah) { fs.writeFileSync(abs, JSON.stringify(a, null, 1) + "\n"); berubah.push(`video-harian: +${tambah} entri dari remote`); }
+    if (simpan(abs, a)) { berubah.push(`video-harian: +${tambah} entri dari remote`); }
   }
 }
 
@@ -105,19 +114,18 @@ let berubah = [];
 {
   const rel = "worker/data/kuota-yt.json";
   const abs = path.join(DIR, "data", "kuota-yt.json");
-  const a = bacaLokal(abs), b = bacaRemote(rel);
+  const a = bacaMilik(rel, abs), b = bacaRemote(rel);
   if (a && b && a.hari === b.hari) {
     let naik = 0;
     a.panggilan = a.panggilan ?? {};
     for (const [m, n] of Object.entries(b.panggilan ?? {})) {
       if ((a.panggilan[m] ?? 0) < n) { a.panggilan[m] = n; naik += 1; }
     }
-    if (naik) { fs.writeFileSync(abs, JSON.stringify(a, null, 1) + "\n"); berubah.push(`kuota-yt: ${naik} metode diambil dari remote (lebih tinggi)`); }
+    if (simpan(abs, a)) { berubah.push(`kuota-yt: ${naik} metode diambil dari remote (lebih tinggi)`); }
   } else if (a && b && String(b.hari) > String(a.hari)) {
     // Remote sudah menyeberang ke hari PT baru: catatan lokal milik hari kemarin
     // dan tak boleh menimpanya (kalau ditimpa, kuota hari baru terlihat terpakai).
-    fs.writeFileSync(abs, JSON.stringify(b, null, 1) + "\n");
-    berubah.push(`kuota-yt: hari remote ${b.hari} lebih baru → pakai catatan remote`);
+    if (simpan(abs, b)) berubah.push(`kuota-yt: hari remote ${b.hari} lebih baru → pakai catatan remote`);
   }
 }
 
@@ -141,7 +149,7 @@ let berubah = [];
 {
   const rel = "worker/data/pending-thumbs.json";
   const abs = path.join(DIR, "data", "pending-thumbs.json");
-  const a = bacaLokal(abs), b = bacaRemote(rel);
+  const a = bacaMilik(rel, abs), b = bacaRemote(rel);
   if (Array.isArray(a) && Array.isArray(b)) {
     const peta = new Map();
     // Lokal dimasukkan belakangan supaya menang saat videoId-nya sama: dialah
@@ -150,7 +158,7 @@ let berubah = [];
     const gab = [...peta.values()]
       .sort((x, y) => String(y.gagalPada ?? "").localeCompare(String(x.gagalPada ?? "")))
       .slice(0, 50); // batas sama dengan simpanPending()
-    if (gab.length !== a.length) {
+    if (gab.length !== a.length || !bacaLokal(abs)) {
       fs.writeFileSync(abs, JSON.stringify(gab, null, 1) + "\n");
       berubah.push(`pending-thumbs: ${a.length} lokal + ${b.length} remote → ${gab.length}`);
     }
@@ -179,6 +187,22 @@ for (const [nama, gabung] of Object.entries(GABUNG)) {
   if (JSON.stringify(hasil) === JSON.stringify(a)) continue;
   fs.writeFileSync(abs, susun(hasil));
   berubah.push(a ? `${nama}: digabung dengan versi remote` : `${nama}: berkas lokal rusak → versi remote`);
+}
+
+// ── PENJAGA: JSON rusak tak pernah ikut ter-push ────────────────────────────
+// Berlaku untuk SEMUA berkas data yang berbeda dari remote, bukan cuma yang digabung di atas.
+if (milik) {
+  const rusak = [];
+  for (const rel of git("diff", "--name-only", "--diff-filter=d", ref, "--", "worker/data").split("\n").filter((f) => f.endsWith(".json"))) {
+    const abs = path.join(DIR, "..", rel);
+    if (!fs.existsSync(abs) || bacaLokal(abs) !== null || fs.readFileSync(abs, "utf8").trim() === "null") continue;
+    const sumber = [milik, ref].find((r) => bacaRef(r, rel) !== null);
+    if (!sumber) continue;
+    fs.writeFileSync(abs, git("show", `${sumber}:${rel}`));
+    rusak.push(rel);
+    berubah.push(`${rel}: hasil rebase rusak → versi ${sumber === milik ? "run ini" : "remote"}`);
+  }
+  if (rusak.length) { git("add", "--", ...rusak); git("commit", "--amend", "--no-edit", "--quiet", "--", ...rusak); }
 }
 
 if (berubah.length) { console.log("  gabung state:"); for (const b of berubah) console.log(`    ${b}`); }
