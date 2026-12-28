@@ -21,8 +21,8 @@ const halaman = (slug, nama, bagian, kelas) => ({
 const shenran = {
   judul: n("Dragon Bolls dan Shenran", "Dragon Bolls and Shenran"),
   ket: n(
-    "Aturan dan angkanya dari update log resmi dan layar di dalam game. Cara mencari dan lamanya dari jawaban pemain di Discord resminya, 27 dan 28 Desember 2026.",
-    "Rules and numbers come from the official update logs and in-game screens. Search tips and times come from player answers on the official Discord, 26 and 27 December 2026.",
+    "Aturan dan angkanya dari update log resmi, tulisan developer 28 Desember, dan layar di dalam game. Cara mencari dan lamanya dari jawaban pemain di Discord resminya, 27 dan 28 Desember 2026.",
+    "Rules and numbers come from the official update logs, developer posts from 28 December and in-game screens. Search tips and times come from player answers on the official Discord, 26 and 27 December 2026.",
   ),
   baris: [
     { nama: n("Apa itu Shenran", "What Shenran is"),
@@ -34,11 +34,11 @@ const shenran = {
       },
       foto: [g("shenran", "Kartu Shenran di Index", "Shenran's card in the Index")] },
     { nama: n("Sampai kapan Shenran tersedia", "How long Shenran is available"),
-      id: "Saat Update 6 rilis, developer memberi waktu 14 hari. Sesudah Update 6.5 hitung mundurnya bertambah.",
-      en: "When Update 6 came out, the developer gave him 14 days. After Update 6.5 the countdown got longer.",
+      id: "Saat Update 6 rilis, developer memberi waktu 14 hari. Sesudah Update 6.5 hitung mundurnya bertambah, dan pada 28 Desember developer menulis event-nya berakhir dalam 14 hari.",
+      en: "When Update 6 came out, the developer gave him 14 days. After Update 6.5 the countdown got longer, and on 28 December the developer wrote that the event ends in 14 days.",
       butir: {
-        id: ["Layar Shenran pada 27 Desember malam menulis \"LEAVES IN 16D 11H\". Hitungannya jatuh sekitar 13 Januari.", "Di baris yang sama tertulis \"1 EVERY 3 DAYS\". Kami membacanya sebagai satu panggilan tiap 3 hari.", "Cek layar itu di game kamu, karena developer sudah sekali mengubahnya."],
-        en: ["The Shenran screen on 27 December read \"LEAVES IN 16D 11H\". That points to about 13 January.", "The same line says \"1 EVERY 3 DAYS\". We read that as one summon every 3 days.", "Check the screen in your own game, because the developer has already changed it once."],
+        id: ["Menurut tulisan terbaru itu, batasnya sekitar 11 Januari.", "Layar Shenran pada 27 Desember malam menulis \"LEAVES IN 16D 11H\". Hitungannya jatuh sekitar 13 Januari, jadi lebih aman mengejar tanggal yang lebih awal.", "Di baris yang sama tertulis \"1 EVERY 3 DAYS\". Kami membacanya sebagai satu panggilan tiap 3 hari.", "Cek layar itu di game kamu, karena batasnya bisa berubah lagi."],
+        en: ["By that latest message, the limit is about 11 January.", "The Shenran screen on 27 December read \"LEAVES IN 16D 11H\". That points to about 13 January, so it is safer to aim for the earlier date.", "The same line says \"1 EVERY 3 DAYS\". We read that as one summon every 3 days.", "Check the screen in your own game, because the date may change again."],
       } },
     { nama: n("Lokasi ketujuh Dragon Bolls", "Where all seven Dragon Bolls are"),
       id: "Tiap nomor punya tempatnya sendiri, dan layar Shenran menampilkan yang sudah kamu punya.",
@@ -74,12 +74,12 @@ const shenran = {
     { nama: n("#6 dan #7 dari Ghoul's Playground", "#6 and #7 from Ghoul's Playground"), kelas: "dungeon-teams",
       id: "Pemain menyebut dua bola ini jauh lebih mudah daripada yang di raid. Ada yang mendapat keduanya dalam 3.000 wave, ada juga yang butuh 50.000.",
       en: "Players find these two much easier than the raid ones. Some got both within 3,000 waves, others needed 50,000." },
-    { nama: n("Peluangnya sudah naik dua kali", "The odds have gone up twice"),
+    { nama: n("Peluangnya sudah dinaikkan dalam tiga tahap", "The odds have been raised on three occasions"),
       id: "Semua laporan lama di atas berasal dari sebelum kenaikan yang kedua, jadi sekarang seharusnya lebih cepat.",
       en: "All the older reports above are from before the second increase, so it should be faster now.",
       butir: {
-        id: ["Sehari sebelum Update 6.5: peluangnya dinaikkan lewat Quick Buff. Kamu harus keluar dan masuk lagi ke raid atau dungeon.", "Update 6.5: Dragon Bolls jatuh lebih sering, naik x8."],
-        en: ["The day before Update 6.5: the odds went up with a Quick Buff. You had to leave and rejoin the raid or dungeon.", "Update 6.5: Dragon Bolls drop more often, an x8 increase."],
+        id: ["Kurang dari sehari sebelum Update 6.5: peluangnya dinaikkan lewat Quick Buff. Kamu harus keluar dan masuk lagi ke raid atau dungeon.", "Update 6.5: Dragon Bolls jatuh lebih sering, naik x8.", "28 Desember: peluang drop-nya dinaikkan lagi 4x. Developer meminta pemain masuk ulang ke raid."],
+        en: ["Less than a day before Update 6.5: the odds went up with a Quick Buff. You had to leave and rejoin the raid or dungeon.", "Update 6.5: Dragon Bolls drop more often, an x8 increase.", "28 December: the drop rates went up by another 4x. The developer asked players to rejoin raids."],
       } },
     { nama: n("Luck mana yang berpengaruh", "Which luck counts"),
       id: "Bola di raid mengikuti luck raid. Menurut staf servernya, x2 Dugeon Luck tidak menaikkannya.",
@@ -218,8 +218,8 @@ const dungeon = {
 const raid = {
   judul: n("Raid INFINITE TRAIN", "The INFINITE TRAIN raid"),
   ket: n(
-    "Angkanya dari layar raid di dalam game dan update log resmi. Tim, waktu, dan cara melewati wave pertama dari pemain di Discord resminya, 27 dan 28 Desember 2026.",
-    "Numbers come from the raid's in-game screens and the official update logs. Teams, times and tips for the first waves come from players on the official Discord, 26 and 27 December 2026.",
+    "Angkanya dari layar raid di dalam game, update log resmi, dan tulisan developer 28 Desember. Tim, waktu, dan cara melewati wave pertama dari pemain di Discord resminya, 27 dan 28 Desember 2026.",
+    "Numbers come from the raid's in-game screens, the official update logs and developer posts from 28 December. Teams, times and tips for the first waves come from players on the official Discord, 26 and 27 December 2026.",
   ),
   baris: [
     { nama: n("Dasar raid", "Raid basics"),
@@ -238,8 +238,8 @@ const raid = {
         en: ["Normal: open from the start.", "Hard: x10 luck, unlocked after 3 Normal clears.", "Nightmare: x100 luck, unlocked after 10 clears, most likely on Hard."],
       } },
     { nama: n("Empat jenis chest", "The four chests"),
-      id: "Makin langka chest-nya, makin besar luck-nya. Wave yang selesai lebih cepat juga menambah luck chest.",
-      en: "The rarer the chest, the more luck it has. Clearing a wave faster also adds chest luck.",
+      id: "Makin langka chest-nya, makin besar luck-nya. Wave yang selesai lebih cepat juga menambah luck chest. Pada 28 Desember developer menaikkan pengali luck untuk Rare Chest di raid, tanpa menulis angkanya atau chest mana yang dimaksud. Angka di bawah dicatat sebelum itu.",
+      en: "The rarer the chest, the more luck it has. Clearing a wave faster also adds chest luck. On 28 December the developer raised the luck multiplier for Rare Chests in raids, without giving a number or saying which chests count. The figures below were recorded before that.",
       butir: {
         id: ["SCRAP WOOD CHEST: x10 luck.", "JADE GROVE CHEST: x2K luck.", "TIDE SHRINE CHEST: x750K luck.", "ONI SOVEREIGN CHEST: x400M luck, dari bos wave 10."],
         en: ["SCRAP WOOD CHEST: x10 luck.", "JADE GROVE CHEST: x2K luck.", "TIDE SHRINE CHEST: x750K luck.", "ONI SOVEREIGN CHEST: x400M luck, from the wave 10 boss."],
@@ -434,7 +434,7 @@ export const topik = [
     kartu: n("Lokasi ketujuh bola, jam muncul di map, dan stat Shenran.", "All seven ball locations, map spawn times and Shenran's stats."),
     ringkas: n("Lokasi ketujuh Dragon Bolls, jam bola muncul di map, peluang Crimson dan Eclipse, serta stat Shenran.", "Where all seven Dragon Bolls are, map spawn times, the Crimson and Eclipse odds, and Shenran's stats."),
     utama: { posisi: 6, id: "Shenran di dalam game. Gambar: Steal an Anime Pack", en: "Shenran in the game. Art: Steal an Anime Pack" },
-    fakta: [[n("Rarity", "Rarity"), n("IMPOSSIBLE", "IMPOSSIBLE")], [n("Bola di map", "Map balls"), n("Tiap 2 jam, zone acak", "Every 2 hours, random zone")], [n("Tersedia sampai", "Available until"), n("Sekitar 13 Januari", "About 13 January")]],
+    fakta: [[n("Rarity", "Rarity"), n("IMPOSSIBLE", "IMPOSSIBLE")], [n("Bola di map", "Map balls"), n("Tiap 2 jam, zone acak", "Every 2 hours, random zone")], [n("Tersedia sampai", "Available until"), n("Sekitar 11 Januari", "About 11 January")]],
   }),
   halaman("dungeon-teams", "Dungeon Teams", dungeon, {
     judul: n("Tim dungeon terbaik di Steal an Anime Pack", "Best dungeon teams in Steal an Anime Pack"),
