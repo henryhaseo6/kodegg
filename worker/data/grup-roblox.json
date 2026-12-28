@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T11:05:21.783Z",
+ "updatedAt": "2026-12-28T11:36:20.440Z",
  "v": 1,
  "grup": {
   "2613928": {
@@ -29,12 +29,20 @@
   "3229308": {
    "baca": "2026-12-28T08:23:05.219Z"
   },
+  "3250407": {
+   "baca": "2026-12-28T11:32:25.392Z",
+   "akhir": "2026-02-27T17:59:51.791Z"
+  },
   "3955051": {
    "baca": "2026-12-28T11:01:26.632Z",
    "lain": [],
    "nama": [],
    "daftarPada": "2026-12-28T11:01:26.632Z",
    "akhir": "2026-12-23T14:04:32.224Z"
+  },
+  "4127076": {
+   "baca": "2026-12-28T11:32:25.392Z",
+   "tertutup": true
   },
   "4217910": {
    "baca": "2026-12-28T08:23:05.219Z"
@@ -104,9 +112,16 @@
    "daftarPada": "2026-12-28T08:23:05.219Z",
    "akhir": "2026-12-23T21:59:54.237Z"
   },
+  "4594072": {
+   "baca": "2026-12-28T11:32:25.392Z"
+  },
   "4698921": {
    "baca": "2026-12-28T08:23:05.219Z",
    "akhir": "2026-09-13T04:17:36.461Z"
+  },
+  "4909558": {
+   "baca": "2026-12-28T11:32:25.392Z",
+   "akhir": "2026-12-19T00:15:01.608Z"
   },
   "5288558": {
    "baca": "2026-12-28T11:01:26.632Z",
@@ -128,12 +143,19 @@
    "daftarPada": "2026-12-28T11:01:26.632Z",
    "akhir": "2026-12-27T14:55:57.757Z"
   },
+  "5449496": {
+   "baca": "2026-12-28T11:32:25.392Z",
+   "akhir": "2026-10-30T21:00:53.336Z"
+  },
   "5499489": {
    "baca": "2026-12-28T09:01:36.791Z",
    "lain": [],
    "nama": [],
    "daftarPada": "2026-12-28T09:01:36.791Z",
    "akhir": "2026-12-23T23:34:19.010Z"
+  },
+  "5522949": {
+   "baca": "2026-12-28T11:32:25.392Z"
   },
   "5630835": {
    "baca": "2026-12-28T08:23:05.219Z",
@@ -197,6 +219,14 @@
   "7450839": {
    "baca": "2026-12-28T09:01:36.791Z"
   },
+  "8648619": {
+   "baca": "2026-12-28T11:32:25.392Z",
+   "akhir": "2026-10-16T20:15:22.952Z"
+  },
+  "9482918": {
+   "baca": "2026-12-28T11:32:25.392Z",
+   "akhir": "2026-10-26T22:11:55.468Z"
+  },
   "9950771": {
    "baca": "2026-12-28T08:23:05.219Z",
    "akhir": "2026-10-08T19:05:04.078Z"
@@ -208,6 +238,13 @@
   "11214735": {
    "baca": "2026-12-28T11:01:26.632Z",
    "akhir": "2026-11-27T18:12:03.102Z"
+  },
+  "11987919": {
+   "baca": "2026-12-28T11:32:25.392Z",
+   "akhir": "2026-12-13T12:35:41.960Z"
+  },
+  "12564376": {
+   "baca": "2026-12-28T11:32:25.392Z"
   },
   "12851171": {
    "baca": "2026-12-28T10:01:30.531Z",
@@ -227,6 +264,10 @@
   "13809262": {
    "baca": "2026-12-28T11:01:26.632Z",
    "akhir": "2026-11-02T09:34:30.985Z"
+  },
+  "14246738": {
+   "baca": "2026-12-28T11:32:25.392Z",
+   "akhir": "2024-12-20T14:43:28.125Z"
   },
   "14733518": {
    "baca": "2026-12-28T08:23:05.219Z",
@@ -258,6 +299,10 @@
   "15557357": {
    "baca": "2026-12-28T09:01:36.791Z"
   },
+  "15933961": {
+   "baca": "2026-12-28T11:32:25.392Z",
+   "akhir": "2026-07-17T16:30:25.647Z"
+  },
   "16475373": {
    "baca": "2026-12-28T11:01:26.632Z",
    "akhir": "2026-10-31T15:45:42.040Z"
@@ -280,8 +325,19 @@
    "daftarPada": "2026-12-28T09:01:36.791Z",
    "akhir": "2026-12-24T18:28:03.362Z"
   },
+  "17087539": {
+   "baca": "2026-12-28T11:32:25.392Z",
+   "akhir": "2026-10-04T05:46:34.242Z"
+  },
   "17140361": {
    "baca": "2026-12-28T10:01:30.531Z"
+  },
+  "17376821": {
+   "baca": "2026-12-28T11:32:25.392Z",
+   "lain": [],
+   "nama": [],
+   "daftarPada": "2026-12-28T11:32:25.392Z",
+   "akhir": "2026-12-26T23:29:31.810Z"
   },
   "17395026": {
    "baca": "2026-12-28T11:01:26.632Z",
@@ -305,6 +361,10 @@
    "daftarPada": "2026-12-28T10:01:30.531Z",
    "akhir": "2026-12-25T16:54:12.392Z"
   },
+  "33449091": {
+   "baca": "2026-12-28T11:32:25.392Z",
+   "akhir": "2025-12-11T18:02:02.772Z"
+  },
   "33493300": {
    "baca": "2026-12-28T09:01:36.791Z",
    "lain": [],
@@ -314,6 +374,13 @@
   },
   "33861560": {
    "baca": "2026-12-28T08:23:05.219Z"
+  },
+  "34258454": {
+   "baca": "2026-12-28T11:32:25.392Z",
+   "lain": [],
+   "nama": [],
+   "daftarPada": "2026-12-28T11:32:25.392Z",
+   "akhir": "2026-12-26T19:45:17.333Z"
   },
   "34401723": {
    "baca": "2026-12-28T09:01:36.791Z"
@@ -350,6 +417,10 @@
   "34791999": {
    "baca": "2026-12-28T08:23:05.219Z"
   },
+  "34825438": {
+   "baca": "2026-12-28T11:32:25.392Z",
+   "akhir": "2026-12-10T15:55:31.193Z"
+  },
   "34852864": {
    "baca": "2026-12-28T08:23:05.219Z"
   },
@@ -378,6 +449,10 @@
   "35562865": {
    "baca": "2026-12-28T10:01:30.531Z"
   },
+  "35566755": {
+   "baca": "2026-12-28T11:32:25.392Z",
+   "akhir": "2026-12-04T21:26:03.006Z"
+  },
   "35639298": {
    "baca": "2026-12-28T11:01:26.632Z",
    "lain": [
@@ -394,6 +469,9 @@
    "daftarPada": "2026-12-28T11:01:26.632Z",
    "akhir": "2026-12-24T13:13:13.520Z"
   },
+  "35791831": {
+   "baca": "2026-12-28T11:32:25.392Z"
+  },
   "35826879": {
    "baca": "2026-12-28T08:23:05.219Z"
   },
@@ -406,6 +484,14 @@
   "36075047": {
    "baca": "2026-12-28T09:01:36.791Z",
    "akhir": "2026-05-17T02:25:02.804Z"
+  },
+  "43749958": {
+   "baca": "2026-12-28T11:32:25.392Z",
+   "akhir": "2026-12-13T16:59:49.185Z"
+  },
+  "46059827": {
+   "baca": "2026-12-28T11:32:25.392Z",
+   "akhir": "2026-12-17T11:06:57.823Z"
   },
   "49793097": {
    "baca": "2026-12-28T09:01:36.791Z"
@@ -429,6 +515,17 @@
    "baca": "2026-12-28T09:01:36.791Z",
    "akhir": "2026-10-27T14:29:44.486Z"
   },
+  "92032235": {
+   "baca": "2026-12-28T11:32:25.392Z",
+   "lain": [],
+   "nama": [
+    "[FPS] Gun RNG",
+    "Lucky Block Showdown",
+    "Dodgeball Arena"
+   ],
+   "daftarPada": "2026-12-28T11:32:25.392Z",
+   "akhir": "2026-12-23T19:00:58.153Z"
+  },
   "93320823": {
    "baca": "2026-12-28T09:01:36.791Z",
    "akhir": "2026-08-07T21:52:30.210Z"
@@ -442,6 +539,10 @@
    "nama": [],
    "daftarPada": "2026-12-28T11:01:26.632Z",
    "akhir": "2026-12-26T13:50:54.497Z"
+  },
+  "111185671": {
+   "baca": "2026-12-28T11:32:25.392Z",
+   "akhir": "2026-12-19T05:36:22.251Z"
   },
   "131765466": {
    "baca": "2026-12-28T10:01:30.531Z",
@@ -458,6 +559,18 @@
    "daftarPada": "2026-12-28T10:01:30.531Z",
    "akhir": "2026-12-26T12:00:55.508Z"
   },
+  "159493385": {
+   "baca": "2026-12-28T11:32:25.392Z",
+   "lain": [
+    "[❄️Winter] Egg Mountain"
+   ],
+   "nama": [
+    "[🧬] +1 Animal Evolution",
+    "[❄️Winter] Egg Mountain"
+   ],
+   "daftarPada": "2026-12-28T11:32:25.392Z",
+   "akhir": "2026-12-26T12:03:00.589Z"
+  },
   "177149320": {
    "baca": "2026-12-28T09:01:36.791Z",
    "lain": [],
@@ -467,6 +580,13 @@
   },
   "177262775": {
    "baca": "2026-12-28T11:01:26.632Z"
+  },
+  "177864145": {
+   "baca": "2026-12-28T11:32:25.392Z",
+   "lain": [],
+   "nama": [],
+   "daftarPada": "2026-12-28T11:32:25.392Z",
+   "akhir": "2026-12-26T22:16:01.106Z"
   },
   "181417342": {
    "baca": "2026-12-28T10:01:30.531Z",
@@ -491,6 +611,10 @@
   "202809692": {
    "baca": "2026-12-28T09:01:36.791Z",
    "akhir": "2026-10-02T22:36:17.481Z"
+  },
+  "211423315": {
+   "baca": "2026-12-28T11:32:25.392Z",
+   "akhir": "2026-12-18T16:13:26.141Z"
   },
   "242451192": {
    "baca": "2026-12-28T08:23:05.219Z",
@@ -518,6 +642,9 @@
   "328149518": {
    "baca": "2026-12-28T09:01:36.791Z"
   },
+  "330009491": {
+   "baca": "2026-12-28T11:32:25.392Z"
+  },
   "332522710": {
    "baca": "2026-12-28T09:01:36.791Z"
   },
@@ -531,6 +658,14 @@
    "nama": [],
    "daftarPada": "2026-12-28T08:23:05.219Z",
    "akhir": "2026-12-25T18:34:07.582Z"
+  },
+  "356937272": {
+   "baca": "2026-12-28T11:32:25.392Z",
+   "akhir": "2026-12-13T21:55:55.718Z"
+  },
+  "367329007": {
+   "baca": "2026-12-28T11:32:25.392Z",
+   "akhir": "2026-12-19T20:10:33.070Z"
   },
   "373173523": {
    "baca": "2026-12-28T10:01:30.531Z",
@@ -546,7 +681,7 @@
    "akhir": "2026-09-20T15:57:10.455Z"
   },
   "384199583": {
-   "baca": "2026-12-28T11:01:26.632Z",
+   "baca": "2026-12-28T11:32:25.392Z",
    "lain": [],
    "nama": [
     "[W2🔥] +1 Firepower Per Click"
@@ -660,6 +795,10 @@
    "baca": "2026-12-28T10:01:30.531Z",
    "akhir": "2026-11-11T09:32:53.367Z"
   },
+  "683115741": {
+   "baca": "2026-12-28T11:32:25.392Z",
+   "akhir": "2026-09-08T21:57:49.295Z"
+  },
   "708463589": {
    "baca": "2026-12-28T10:01:30.531Z"
   },
@@ -671,7 +810,7 @@
    "baca": "2026-12-28T11:01:26.632Z"
   },
   "787941224": {
-   "baca": "2026-12-28T10:01:30.531Z",
+   "baca": "2026-12-28T11:32:25.392Z",
    "lain": [],
    "nama": [
     "Steal & Collect Dragons"
@@ -684,6 +823,14 @@
   },
   "829542496": {
    "baca": "2026-12-28T08:23:05.219Z"
+  },
+  "874427664": {
+   "baca": "2026-12-28T11:32:25.392Z",
+   "akhir": "2026-08-07T19:58:09.615Z"
+  },
+  "882255454": {
+   "baca": "2026-12-28T11:32:25.392Z",
+   "akhir": "2026-07-25T22:30:34.366Z"
   },
   "886777899": {
    "baca": "2026-12-28T10:01:30.531Z",
@@ -738,7 +885,7 @@
    "baca": "2026-12-28T08:23:05.219Z"
   },
   "1003345830": {
-   "baca": "2026-12-28T09:01:36.791Z",
+   "baca": "2026-12-28T11:32:25.392Z",
    "lain": [],
    "nama": [
     "Guess The Most Common Answer!",
@@ -749,6 +896,13 @@
    ],
    "daftarPada": "2026-12-28T09:01:36.791Z",
    "akhir": "2026-12-25T04:02:52.815Z"
+  },
+  "1008902725": {
+   "baca": "2026-12-28T11:32:25.392Z",
+   "lain": [],
+   "nama": [],
+   "daftarPada": "2026-12-28T11:32:25.392Z",
+   "akhir": "2026-12-27T13:02:56.102Z"
   },
   "1026301506": {
    "baca": "2026-12-28T10:01:30.531Z",
@@ -825,6 +979,21 @@
     "kode": []
    },
    "teks": "🎆 UPDATE 28.0 — NEW YEAR UPDATE\n📦 NEW CONTENT\n• 3 new packs: Crusader, Elder & Calamity\n• 12 new cards + 2 new crafts (with Majestic versions)\n• Conveyor Level 36: Chainsaw Conveyor\n• 3 new Limited cards\n\n🎇 NEW YEAR NIGHT\n• Every hour at :00, for 10 minutes, until January 2\n• New Firework Mutation: x115 revenue\n• x2 Candy Canes in the Christmas Tower\n• Join 7 nights to unlock the New Year's Party base\n\n🎄 CHRISTMAS EXTENDED\n• Island, Tower, Shop & Pass stay open until January 2\n\n🛠️ QUALITY OF LIFE\n• Lock your Artifacts so you never sell them by mistake\n• MAX button in Card Ascension\n• Bigger Album: up to 40 pages with the Guild Shop\n• USE ALL button for potions\n• Pity follows the card in trades and gifts\n• Server Craft Skip in the Shop\n• Bug fixes"
+  },
+  {
+   "p": {
+    "id": "1586469975446005733",
+    "waktu": "2026-12-26T19:45:17.333Z",
+    "game": "anime-final-quest",
+    "platform": "roblox",
+    "server": "[FREE 🎁] Anime Final Quest (grup Roblox)",
+    "situs": true,
+    "grup": true,
+    "url": "https://www.roblox.com/communities/34258454/x#!/announcements/a6a52a3b-8bee-47de-a00b-ebeebff5fbb0",
+    "cuplikan": "THE CHRISTMAS UPDATE IS OUT GUYS!!! https://www.roblox.com/games/100744519298647/Anime-Final-Quest",
+    "kode": []
+   },
+   "teks": "THE CHRISTMAS UPDATE IS OUT GUYS!!!\nhttps://www.roblox.com/games/100744519298647/Anime-Final-Quest"
   },
   {
    "p": {
@@ -1793,6 +1962,66 @@
   },
   {
    "p": {
+    "id": "1586353639110117752",
+    "waktu": "2026-12-26T12:03:00.589Z",
+    "game": "wake-up-an-animal",
+    "platform": "roblox",
+    "server": "[x100,000] Wake Up An Animal (grup Roblox)",
+    "situs": true,
+    "grup": true,
+    "url": "https://www.roblox.com/communities/159493385/x#!/announcements/136486ae-df16-4d5f-8761-2163d350f2fb",
+    "cuplikan": "X4 LUCK FOR 5 HOURS Join the game right now! Withing 5 hours x4 luck for everybody, and also in 5 hours is new XMAS UPDATE! https://www.roblox.com/games/122281262593872/Wake-Up-An-Animal",
+    "kode": []
+   },
+   "teks": "X4 LUCK FOR 5 HOURS\nJoin the game right now! Withing 5 hours x4 luck for everybody, and also in 5 hours is new XMAS UPDATE! https://www.roblox.com/games/122281262593872/Wake-Up-An-Animal"
+  },
+  {
+   "p": {
+    "id": "1586507907779523074",
+    "waktu": "2026-12-26T22:16:01.106Z",
+    "game": "wheelie-life",
+    "platform": "roblox",
+    "server": "Wheelie Life [BIG UPD] (grup Roblox)",
+    "situs": true,
+    "grup": true,
+    "url": "https://www.roblox.com/communities/177864145/x#!/announcements/2b5d3944-b2d2-456b-88c3-d82330442f84",
+    "cuplikan": "🚨 ADMIN ABUSE LIVE NOW! 🚨 JOIN NOW",
+    "kode": []
+   },
+   "teks": "🚨 ADMIN ABUSE LIVE NOW! 🚨\nJOIN NOW"
+  },
+  {
+   "p": {
+    "id": "1586504791709261178",
+    "waktu": "2026-12-26T22:03:38.177Z",
+    "game": "wheelie-life",
+    "platform": "roblox",
+    "server": "Wheelie Life [BIG UPD] (grup Roblox)",
+    "situs": true,
+    "grup": true,
+    "url": "https://www.roblox.com/communities/177864145/x#!/announcements/915702da-a77a-4932-a037-a4cb83c0c563",
+    "cuplikan": "🚨 ADMIN ABUSE LIVE NOW! 🚨 Admin Abuse is LIVE alongside a small update! 🔥 Don't miss out on the chaos and FREE rewards! 🎁 JOIN NOW! 🏍️💨",
+    "kode": []
+   },
+   "teks": "🚨 ADMIN ABUSE LIVE NOW! 🚨\nAdmin Abuse is LIVE alongside a small update! 🔥\nDon't miss out on the chaos and FREE rewards! 🎁\nJOIN NOW! 🏍️💨"
+  },
+  {
+   "p": {
+    "id": "1585440332126986330",
+    "waktu": "2026-12-23T23:33:51.236Z",
+    "game": "wheelie-life",
+    "platform": "roblox",
+    "server": "Wheelie Life [BIG UPD] (grup Roblox)",
+    "situs": true,
+    "grup": true,
+    "url": "https://www.roblox.com/communities/177864145/x#!/announcements/37edd396-d4ef-4637-b371-fad16f0214da",
+    "cuplikan": "🏝️ WHEELIE LIFE — BIG UPDATE (30+ BIKES, ESCOOTERS) 🏍️ NEW VEHICLES Sports bikes with custom engine sounds 13 new electric scooters Pedal bikes, including BMX and mountain bikes Mopeds, including the Aerox New electric dirt bikes 🌴 NEW MIAMI MAP Completely redesigned city and dealership New roads",
+    "kode": []
+   },
+   "teks": "🏝️ WHEELIE LIFE — BIG UPDATE (30+ BIKES, ESCOOTERS)\n🏍️ NEW VEHICLES\nSports bikes with custom engine sounds\n13 new electric scooters\nPedal bikes, including BMX and mountain bikes\nMopeds, including the Aerox\nNew electric dirt bikes\n🌴 NEW MIAMI MAP\nCompletely redesigned city and dealership\nNew roads, mountain routes and riding spots\nRoadside ditches and jumps\nMore detailed buildings and scenery\n🔧 NEW FEATURES & IMPROVEMENTS\nWorking digital dashboards\nImproved wheelie animations and tricks\nNew customization options and parts\nImproved suspension and fender scraping visuals\nMore realistic engine sounds\n⚡ PERFORMANCE & BUG FIXES\nReduced lag, especially on mobile\nFixed road and grass rendering issues\nFixed overlapping parts and visual glitches\nImproved overall performance and stability\nThere's a lot more we haven't mentioned that you'll be able to discover yourself.\nThank you everyone for supporting Wheelie Life and being patient with us. ❤️\nWhich bike are you riding first? 👀"
+  },
+  {
+   "p": {
     "id": "1585786120132634429",
     "waktu": "2026-12-24T22:27:53.521Z",
     "game": "world-zero",
@@ -1816,6 +2045,21 @@
     ]
    },
    "teks": "KORRUPTED KLAUS CHALLENGE MODE IS BACK!\nKorrupted Klaus CHALLENGE MODE is here! Defeat a harder version of the boss for better rewards! Get NEW skins and mounts from Challenge Mode only!\n\nChangelog 12/24:\n🐉 12 DAYS OF MOUNTS STARTS FRIDAY! Starting Friday the 25th of December! Keep your eyes on it! 👀\n💎 CHRISTMAS ADMIN ABUSE! We'll be hosting an Admin Abuse starting on Friday the 25th at 1PM EST!\n⛏️ NEW COAL BUNDLE!\n⚙️ QUALITY OF LIFE CHANGES!\n🐛 BUG FIXES\n\nClaim code \"CHRISTMASDAY\" for a NEW Santa Ducky Mount!\nClaim code \"HAPPYHOLIDAYS\" for 100 CRYSTALS!\n\n👇 JOIN A SERVER BELOW 👇"
+  },
+  {
+   "p": {
+    "id": "1585371658439563347",
+    "waktu": "2026-12-23T19:00:58.153Z",
+    "game": "zombie-castle-defense",
+    "platform": "roblox",
+    "server": "🧟 [🌍W10] Zombie Castle Defense (grup Roblox)",
+    "situs": true,
+    "grup": true,
+    "url": "https://www.roblox.com/communities/92032235/x#!/announcements/028592af-d647-48f5-84e8-7d20086f183b",
+    "cuplikan": "🔥DUNGEONS + WORLD 10 ARE LIVE! 🍀 2x LUCK The mystery is finally revealed… 👀 ⚔️ DUNGEONS – How deep can you go? 🌍 WORLD 10 – A whole new world to explore! 🍀 2x LUCK – Active RIGHT NOW! Think you can make it further than your friends? 😈 Grab your friends, jump in and prove it! PLAY NOW! 🚀",
+    "kode": []
+   },
+   "teks": "🔥DUNGEONS + WORLD 10 ARE LIVE! 🍀 2x LUCK\nThe mystery is finally revealed… 👀\n⚔️ DUNGEONS – How deep can you go?\n🌍 WORLD 10 – A whole new world to explore!\n🍀 2x LUCK – Active RIGHT NOW!\nThink you can make it further than your friends? 😈\nGrab your friends, jump in and prove it!\nPLAY NOW! 🚀"
   }
  ]
 }
