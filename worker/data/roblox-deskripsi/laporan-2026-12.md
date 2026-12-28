@@ -7430,3 +7430,14 @@ Versi 2026-12-28 16:01 UTC · game baru dipantau / potret pertama
 Kode: tidak ada
 Catatan AI: New code at 30K likes adalah target like, bukan kode. Tombol NOTIFY tidak diambil karena merupakan tombol UI, bukan kode redeem.
 
+## 2026-12-28 17:06 UTC — API (claude-haiku-5-5)
+Dibaca 1 deskripsi · 0 kode · 0 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+### Pixel Blade · 4489 pemain · [deskripsi](https://www.roblox.com/games/18172550962/)
+Versi 2026-12-28 17:01 UTC · berubah +0/−3 baris
+  − `🎄2X-MAS`
+  − `Active through the Weekend!`
+  − `Earn double Wishes & Candy Cane rewards!`
+Kode: tidak ada
+Catatan AI: Tidak ada kode redeem yang diumumkan dalam deskripsi; daftar wishes, kontrol, dan kredit bukan kode.
+
