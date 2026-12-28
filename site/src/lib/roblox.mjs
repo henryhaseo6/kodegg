@@ -375,7 +375,9 @@ const olahDeskripsi = memoOnFiles(DESK, async () => {
         Object.assign(sama, { urlDiscord: k.url, rewardResmi: k.reward ?? null, endsAt: k.endsAt ?? sama.endsAt ?? null, sejakDiscord: sama.sejakDiscord ?? k.date, ...(k.tungguRestart ? { tungguRestart: k.tungguRestart } : {}) });
         continue;
       }
-      const { jenis, cocok } = golongkanKode(k.code, aktifPer[g], arsipPer[g]);
+      // `namaLama`: kode baru yang memakai lagi nama kode mati (Car Dealership Tycoon HAPPYHOLIDAYS, 23 Des 2026; HappyHolidays
+      // mati sejak 2022). Ditandai per kode, bukan dari tanggal: pesan lama yang di-Forward tercatat dengan tanggal hari ini.
+      const { jenis, cocok } = golongkanKode(k.code, aktifPer[g], k.namaLama ? [] : arsipPer[g]);
       if (jenis === "arsip") continue;
       // Beda dengan deskripsi (yang menggambarkan keadaan SEKARANG), pengumuman
       // Discord cuma keadaan SAAT DIUMUMKAN. Kode yang kemudian hilang dari
