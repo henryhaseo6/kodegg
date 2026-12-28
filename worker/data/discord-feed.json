@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T00:01:26.305Z",
+ "updatedAt": "2026-12-28T01:11:33.585Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -23,7 +23,7 @@
  ],
  "lastIds": {
   "1582806347139907654": "1586739648674275534",
-  "1582830229150499087": "1586737147606470742",
+  "1582830229150499087": "1586897753898881140",
   "1583047144301006979": "1586707018629124140",
   "1583056298260439101": "1586611602621333596",
   "1583072703068373043": "1586579414710354013",
@@ -34,7 +34,7 @@
   "1584088213268594859": "1586766450658378032",
   "1584114733475438642": "1586836459665760491",
   "1584467313623699549": "1586294402022641778",
-  "1584487925129805874": "1586596512367120387",
+  "1584487925129805874": "1586909465905467433",
   "1584636479571886150": "1586854760211021879",
   "1584951581517021235": "1586725082926022709",
   "1585613661584494734": "1586243970198016052",
@@ -42,33 +42,6 @@
   "1586003492919709857": "1586626966075867340"
  },
  "pesan": [
-  {
-   "id": "1584970017957478603",
-   "waktu": "2026-12-22T16:24:59.600000+00:00",
-   "game": "tlon",
-   "platform": "mobile",
-   "server": "The Legend of Neverland Global",
-   "url": "https://discord.com/channels/961211379472293908/961501958223577178/1584963766272004155",
-   "channelAsal": "The Legend of Neverland Global #🔝▸official-news",
-   "kode": [],
-   "kandidat": [],
-   "cuplikan": "🐃 Bull Market Investment 🐃 Event Time: 22/12/2026 05:00 - 28/12/2026 23:59 (server time) Charge ahead with smart capital. #investing #investment #BullMarket #tlon 📌Notes: 1. The event does not apply to all servers 2. Please check the in-game event page for more details"
-  },
-  {
-   "id": "1584976998735020084",
-   "waktu": "2026-12-22T16:03:35.988Z",
-   "game": "shinobi-origins",
-   "platform": "roblox",
-   "server": "Shinobi Origins",
-   "url": "https://discord.com/channels/1572328438461890660/1572407869205385388/1584964634098667575",
-   "channelAsal": "Shinobi Origins #announcements",
-   "kode": [],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "Regarding the nerfs and buffs, the only buffs we made were because Kuromu was heavily underpowered, and now it's much stronger, as it should be. Shikaku was actually dealing more damage than Kuromu, so we decided to balance things out. We also decided to nerf these forms because ",
-   "ai": true
-  },
   {
    "id": "1584977103462473799",
    "waktu": "2026-12-22T16:05:54.585Z",
@@ -16714,6 +16687,30 @@
    "kode": [],
    "kandidat": [],
    "cuplikan": "|| @everyone || **<:emoji_11:1407340833203683348> STAY ALIVE Needs Your Help!** As many of you know, one of the issues currently affecting STAY ALIVE is repetitive gameplay. After playing a few rounds, the experience can start to feel repetitive, making it difficult to stay engag"
+  },
+  {
+   "id": "1586897753898881140",
+   "waktu": "2026-12-28T00:05:07.664000+00:00",
+   "game": "dresstoimpress",
+   "platform": "roblox",
+   "server": "Dress To Impress ❄️",
+   "url": "https://discord.com/channels/1151211652256112650/1320073645648777357/1586840358812262421",
+   "channelAsal": "Dress To Impress ❄ #📣・announcements",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "## Check your inventory! We just converted last season's currency to cash <:000041a_dti_pink_cash:1307361616614129784> @· updates ping · As a reminder, it was a 500:1 conversion with a maximum of 5,000 pink cash! We are also working on readjusting the seasonal currency to be earn"
+  },
+  {
+   "id": "1586909465905467433",
+   "waktu": "2026-12-28T00:51:40.024000+00:00",
+   "game": "pixel-zombie-arena",
+   "platform": "roblox",
+   "server": "Pixel Zombie Arena",
+   "url": "https://discord.com/channels/1575633135474057227/1575638168730992710/1586909298007482439",
+   "channelAsal": "Pixel Zombie Arena #announcements",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "**Auto Skills are here (beta)!** ⚡ • Hold a skill until its frame fills up, and it keeps going by itself • Tap it to turn it off • Things you build (like walls and turrets), Ultimates and a few special moves are still up to you It's still in beta, so tell us what you think in <#1"
   }
  ]
 }

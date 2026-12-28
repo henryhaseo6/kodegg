@@ -1591,6 +1591,69 @@
     }
    ]
   },
+  "roblox:sorcerer-tower-defense": {
+   "nama": "Sorcerer Tower Defense",
+   "slug": "sorcerer-tower-defense",
+   "pemain": 2550,
+   "jenis": "baru",
+   "sejak": "2026-12-28T00:14:23.401Z",
+   "kode": [
+    {
+     "code": "EvilSanta",
+     "reward": "2,000 Snowflakes",
+     "baru": true,
+     "s": "c9a3bbfd3f",
+     "putusan": "ok"
+    },
+    {
+     "code": "Christmas26",
+     "reward": "5,000 Gems",
+     "baru": true,
+     "s": "1a4f498a46",
+     "putusan": "ok"
+    },
+    {
+     "code": "The2ndAnniversary",
+     "reward": "1,000 Anniversary Coins",
+     "s": "c3f78310ca",
+     "putusan": "ok"
+    },
+    {
+     "code": "SpinTheWheel",
+     "reward": "20 Anniversary Crystals",
+     "s": "3e6849c987",
+     "putusan": "ok"
+    },
+    {
+     "code": "PinataTowerDefence",
+     "reward": "2,000 Gems",
+     "s": "b64b5e7944",
+     "putusan": "ok"
+    },
+    {
+     "code": "200MVisits",
+     "reward": "5,000 Coins",
+     "s": "761dc6f867",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "code": "EvilSanta",
+     "reward": "2,000 Snowflakes",
+     "date": "2026-12-27T18:53:42.072Z",
+     "denSejak": "2026-12-23T18:23:39.244Z",
+     "firstSeenAt": "2026-12-24T07:01:58.847Z"
+    },
+    {
+     "code": "Christmas26",
+     "reward": "5,000 Gems",
+     "date": "2026-12-27T18:53:41.276Z",
+     "denSejak": "2026-12-23T18:23:39.244Z",
+     "firstSeenAt": "2026-12-24T07:01:58.847Z"
+    }
+   ]
+  },
   "roblox:drop-an-egg-to-the-core": {
    "nama": "Drop An Egg To The Core",
    "slug": "drop-an-egg-to-the-core",
@@ -3542,105 +3605,43 @@
     }
    ]
   },
-  "roblox:sorcerer-tower-defense": {
-   "nama": "Sorcerer Tower Defense",
-   "slug": "sorcerer-tower-defense",
-   "pemain": 2550,
+  "roblox:do-not-swerve": {
+   "nama": "Do Not Swerve!",
+   "slug": "do-not-swerve",
+   "pemain": 4061,
    "jenis": "baru",
-   "sejak": "2026-12-28T00:14:23.401Z",
+   "sejak": "2026-12-28T01:17:23.613Z",
    "kode": [
     {
-     "code": "EvilSanta",
-     "reward": "2,000 Snowflakes",
+     "code": "LUCKYPAWS",
+     "reward": "free GAMEPASS",
      "baru": true,
-     "s": "c9a3bbfd3f",
+     "resmi": true,
+     "s": "4eb1af75c0",
      "bukti": {
-      "sumber": [
-       "RoCodes.gg"
-      ],
-      "hadiahSumber": "2,000 Snowflakes",
-      "resmi": []
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "🤫 Code for free GAMEPASS: LUCKYPAWS\n\n🚑 DO NOT SWERVE! 🚑\nYour patient needs surgery NOW... and the hospital is miles away!\n\nOne player DRIVES the ambulance. The others OPERATE in the back. Every pothole, sharp turn and hard brake sends the tools sliding and the patient's heart racing. Drive sm…"
+       }
+      ]
      }
     },
     {
-     "code": "Christmas26",
-     "reward": "5,000 Gems",
-     "baru": true,
-     "s": "1a4f498a46",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg"
-      ],
-      "hadiahSumber": "5,000 Gems",
-      "resmi": []
-     }
-    },
-    {
-     "code": "The2ndAnniversary",
-     "reward": "1,000 Anniversary Coins",
-     "s": "c3f78310ca",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg",
-       "Roblox Den"
-      ],
-      "hadiahSumber": "1,000 Anniversary Coins",
-      "resmi": []
-     }
-    },
-    {
-     "code": "SpinTheWheel",
-     "reward": "20 Anniversary Crystals",
-     "s": "3e6849c987",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg",
-       "Roblox Den"
-      ],
-      "hadiahSumber": "20 Anniversary Crystals",
-      "resmi": []
-     }
-    },
-    {
-     "code": "PinataTowerDefence",
-     "reward": "2,000 Gems",
-     "s": "b64b5e7944",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg",
-       "Roblox Den"
-      ],
-      "hadiahSumber": "2,000 Gems",
-      "resmi": []
-     }
-    },
-    {
-     "code": "200MVisits",
-     "reward": "5,000 Coins",
-     "s": "761dc6f867",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "5,000 Coins",
-      "resmi": []
-     }
+     "code": "release",
+     "reward": null,
+     "s": "6c3bbe6270",
+     "putusan": "ok"
     }
    ],
    "titip": [
     {
-     "code": "EvilSanta",
-     "reward": "2,000 Snowflakes",
-     "date": "2026-12-27T18:53:42.072Z",
-     "denSejak": "2026-12-23T18:23:39.244Z",
-     "firstSeenAt": "2026-12-24T07:01:58.847Z"
-    },
-    {
-     "code": "Christmas26",
-     "reward": "5,000 Gems",
-     "date": "2026-12-27T18:53:41.276Z",
-     "denSejak": "2026-12-23T18:23:39.244Z",
-     "firstSeenAt": "2026-12-24T07:01:58.847Z"
+     "code": "LUCKYPAWS",
+     "reward": "free GAMEPASS",
+     "firstSeenAt": "2026-12-28T01:12:09.021Z",
+     "resmi": true,
+     "date": "2026-12-28T01:12:09.021Z"
     }
    ]
   }

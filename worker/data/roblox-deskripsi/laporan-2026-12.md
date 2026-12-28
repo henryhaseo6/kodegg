@@ -7211,3 +7211,22 @@ Versi 2026-12-27 23:01 UTC · berubah +1/−1 baris
 Kode: tidak ada
 Catatan AI: Hanya target like 'Next code at 47,000 likes' yang disebut, tidak ada kode yang bisa diketik, jadi tidak diambil.
 
+## 2026-12-28 01:16 UTC — API (claude-haiku-5-5)
+Dibaca 2 deskripsi · 1 kode · 1 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **LUCKYPAWS** · Do Not Swerve! — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### Do Not Swerve! · 4061 pemain · [deskripsi](https://www.roblox.com/games/135369384333679/)
+Versi 2026-12-28 01:12 UTC · berubah +1/−0 baris
+  + `🤫 Code for free GAMEPASS: LUCKYPAWS`
+Kode:
+- BARU · **LUCKYPAWS** — hadiah: free GAMEPASS — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### Jujutsu Legacy · 711 pemain · [deskripsi](https://www.roblox.com/games/15694107053/)
+Versi 2026-12-28 01:12 UTC · berubah +1/−1 baris
+  + `Current Level Cap: 3000`
+  − `Current Level Cap: 2000`
+Kode: tidak ada
+Catatan AI: Deskripsi hanya mengarahkan ke server komunitas untuk kode, tidak ada kode yang ditulis.
+

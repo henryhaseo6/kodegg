@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T01:11:46.216Z",
+ "updatedAt": "2026-12-28T01:17:13.789Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -3451,6 +3451,23 @@
     }
    }
   ],
+  "dodge-or-die": [
+   {
+    "id": "1586760930447505497",
+    "waktu": "2026-12-27T15:01:26.411Z",
+    "url": "https://www.roblox.com/events/2309398426277773967",
+    "jenis": "event",
+    "sampai": "2027-02-16",
+    "judul": {
+     "id": "Battle Pass Season 4 hadir dengan hadiah terbatas",
+     "en": "Battle Pass Season 4 arrives with limited rewards"
+    },
+    "isi": {
+     "id": "Selesaikan daily and weekly quests untuk mendapat XP dan membuka tools, death effects, cosmetics, serta crates. Premium Pass memberi item eksklusif tambahan, dan hadiah Season 4 hanya tersedia sampai season berakhir.",
+     "en": "Complete daily and weekly quests to earn XP and unlock tools, death effects, cosmetics, and crates. The Premium Pass adds more exclusives, and Season 4 rewards are only available until the season ends."
+    }
+   }
+  ],
   "dont-brake": [
    {
     "id": "1581339963302394538",
@@ -6398,6 +6415,22 @@
     "isi": {
      "id": "Update 24 Desember 2026 juga menambahkan wild event chickens acak yang menjatuhkan wood, gold items, diamonds, race fragments, dan lainnya.",
      "en": "The 24 December 2026 update also adds random wild event chickens that drop wood, gold items, diamonds, race fragments, and more."
+    }
+   }
+  ],
+  "moodeng-fruit": [
+   {
+    "id": "1585287288202880296",
+    "waktu": "2026-12-23T13:25:42.721Z",
+    "url": "https://www.roblox.com/events/7547714856324039218",
+    "jenis": "update",
+    "judul": {
+     "id": "Jaeger Update: 2 Jaeger baru dan QOL",
+     "en": "Jaeger Update: 2 new Jaeger and QOL"
+    },
+    "isi": {
+     "id": "Update kecil ini menambahkan 2 Jaeger baru, QOL baru, serta perbaikan sejumlah bug.",
+     "en": "This small update adds 2 new Jaeger, new QOL changes and fixes for some bugs."
     }
    }
   ],
@@ -14041,7 +14074,10 @@
   "1586897753898881140": "e4351993ded4",
   "1586896648599284697": "3af2b618e1a5",
   "1585703812613517658": "f37033de205e",
-  "1586909465905467433": "96617c9a2fa3"
+  "1586909465905467433": "96617c9a2fa3",
+  "1586911600580000102": "d230b9af882e",
+  "1585287288202880296": "883a6d154d36",
+  "1586760930447505497": "25344eda5ec5"
  },
  "ditahan": []
 }
