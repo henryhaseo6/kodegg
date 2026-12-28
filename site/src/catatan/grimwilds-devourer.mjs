@@ -90,19 +90,23 @@ export const devourer = {
     },
     {
       nama: t("Skill tree untuk ditiru", "Skill trees to copy"),
-      id: "Belum ada pemain yang menulis urutan node satu per satu, walau sudah beberapa kali ditanyakan. Dua tree ini bisa kamu tiru, dari pemula sampai Dread 50.",
-      en: "Nobody has written a node-by-node order yet, although it has been asked several times. You can copy these two trees, from beginner to Dread 50.",
+      id: "Belum ada pemain yang menulis urutan node satu per satu, walau sudah beberapa kali ditanyakan. Tree ini bisa kamu tiru, dari pemula sampai endgame.",
+      en: "Nobody has written a node-by-node order yet, although it has been asked several times. You can copy these trees, from beginner to endgame.",
       butir: {
         id: [
           "Pemula (gambar pertama): 25 poin node dan 6 oath di Dread 30. Ambil Forge, Anvil, dan Cinder di kanan, lalu Burn Bright di atas. Pemain lain menyarankan tree ini untuk yang baru membuka class-nya.",
           "Lanjutan (gambar kedua): 33 poin node dan 7 oath, total 40 poin. Isinya sama, ditambah Hammerfall, satu lengan Sweep di kiri, dan awal Wayfarer di bawah. Pembuatnya menamatkan Dread 50 dengan sekitar 60 ribu damage, hampir tanpa melawan boss.",
           "Hemat 1 poin (gambar ketiga): lepas tiga node yang dicoret, lalu ambil dua yang dilingkari. Kamu sampai di tempat yang sama, dan sisa poinnya cukup untuk Hammerfall.",
+          "Endgame tanpa keystone (gambar keempat, 27 Desember): dua poin terakhir ke node yang ditandai merah di Wayfarer, supaya boon Rare yang kamu butuhkan lebih sering muncul. Cabang bawah itu diambil paling akhir.",
+          "Build bakar murni (gambar kelima, 27 Desember): urutannya cabang kiri, kiri atas, atas, lalu bawah.",
           "Kalau poinmu masih sedikit, R_ooya1 menyarankan sisi bakar atau campuran, karena sudah jalan dengan poin lebih sedikit. Fokus penuh ke Great Kindling baru terasa di akhir level 30-an. Seorang pemain lain tetap memulai dari Great Kindling di party. Tiap kali batas level naik, reset dan susun ulang menuju node besar berikutnya.",
         ],
         en: [
           "Beginner (first picture): 25 node points and 6 oaths at Dread 30. Take Forge, Anvil and Cinder on the right, then Burn Bright at the top. Other players recommend this tree if you have just unlocked the class.",
           "Later (second picture): 33 node points and 7 oaths, 40 points in total. The same nodes, plus Hammerfall, one arm of Sweep on the left and the start of Wayfarer at the bottom. Its builder cleared Dread 50 with about 60 thousand damage, with almost no boss fights.",
           "Save 1 point (third picture): drop the three crossed-out nodes and take the two circled ones. You reach the same place, and the spare point is enough for Hammerfall.",
+          "Endgame without a keystone (fourth picture, 27 December): the last two points go to the Wayfarer nodes marked in red, so the Rare boons you need show up more often. Take that bottom branch last.",
+          "Pure burn build (fifth picture, 27 December): take the left branch, then upper left, top, and finally the bottom.",
           "While you have few points, R_ooya1 says to take the burn side or a mix, because it works with fewer points. Building only around Great Kindling pays off from the late level 30s. One other player does start with Great Kindling in a party. Whenever your level cap goes up, reset and rebuild towards the next big node.",
         ],
       },
@@ -110,6 +114,8 @@ export const devourer = {
         g("devourer-tree-beginner", "Tree pemula: node yang menyala diambil, enam oath sudah terisi", "The beginner tree: lit nodes are taken, six oaths are sworn", true),
         g("devourer-tree-kindling", "Tree Great Kindling tanpa keystone. Nama Oath of the Ember di kiri terpotong", "The Great Kindling tree without a keystone. The label of Oath of the Ember on the left is cut off", true),
         g("devourer-tree-save-point", "Lepas yang dicoret, ambil yang dilingkari, hemat 1 poin", "Drop the crossed-out nodes, take the circled ones, save 1 point", true),
+        g("devourer-tree-final", "Tree endgame tanpa keystone, 9 oath. Dua node bertanda merah diambil terakhir", "An endgame tree without a keystone, 9 oaths. The two nodes marked in red come last", true),
+        g("devourer-tree-plague", "Tree build bakar dengan 9 oath", "The burn build tree with 9 oaths", true),
       ],
     },
     {
@@ -494,6 +500,7 @@ export const brawler = {
       foto: [
         g("brawler-tree", "Urutan cabang 1 sampai 4 dari ashergaming11. Coretan hitam dibuat penulisnya", "Branch order 1 to 4 by ashergaming11. The black marks were made by the author", true),
         g("brawler-tree-full", "Skill tree 44 poin di Dread 70 dengan 9 oath terisi", "A 44-point skill tree at Dread 70 with all 9 oaths sworn", true),
+        g("brawler-tree-tempo", "Tree lain dari utasnya, 28 Desember. Urutannya Combo, Heavy, Tempo, Slip, lalu Last Round", "Another tree from the thread, 28 December. The order is Combo, Heavy, Tempo, Slip, then Last Round", true),
       ],
     },
     {
@@ -608,7 +615,7 @@ export const brawler = {
           "Siapkan Deck of Fortune dan ras Revenant, yang bisa bangkit sekali per zona. Lifesteal membantu, tapi tidak wajib.",
           "Cari Stubborn: peluang 8% menepis efek buruk. Api Ember Eater termasuk efek buruk, dan heal-nya datang dari situ.",
           "Jangan pilih vow yang menambah damage musuh. Kalau mau membawa potion, ganti Spoiled Supplies dengan Troll's Toll.",
-          "Sesudah menang, jangan langsung keluar. Masuk ke satu fight dan Focus sampai kalah, atau akhiri run dari api unggun. Kalau keluar begitu saja, run-nya bisa tidak dihitung.",
+          "Sesudah menang, tekan V dan pastikan Devourer sudah terbuka. Banyak pemain bilang run-nya tidak perlu ditamatkan. ashergaming11 lebih hati-hati dan mengakhiri run dari api unggun.",
           "Run-nya sendiri harus Dread 25. ashergaming11 menyarankan sudah menamatkan Dread 30. Pemain lain berhasil waktu baru menamatkan Dread 20, tanpa Deck of Fortune, dan ada juga yang menang dengan bantuan merc.",
         ],
         en: [
@@ -617,7 +624,7 @@ export const brawler = {
           "Bring the Deck of Fortune and the Revenant race, which can revive once per zone. Lifesteal helps, but you don't need it.",
           "Look for Stubborn: an 8% chance to shrug off a harmful effect. The Ember Eater's flames are one, and it heals from them.",
           "Don't take vows that raise enemy damage. If you want to carry potions, swap Spoiled Supplies for Troll's Toll.",
-          "After you win, don't just leave. Enter a fight and Focus until you lose, or end the run from the campfire. If you simply leave, the run may not count.",
+          "After you win, press V and check that the Devourer is unlocked. Many players say you don't have to finish the run. ashergaming11 plays it safe and ends the run from the campfire.",
           "The run itself has to be Dread 25. ashergaming11 suggests having cleared Dread 30. Another player did it with only Dread 20 cleared and no Deck of Fortune, and someone else won with the help of a merc.",
         ],
       },
@@ -627,6 +634,6 @@ export const brawler = {
         g("brawler-ember-stats", "Stat di level 7. HP-nya 0 karena run-nya sudah selesai", "Stats at level 7. Health is 0 because the run was over"),
       ],
     },
-    { nama: t("Sejak Christmas Update", "Since the Christmas Update"), id: "Brawler tidak lagi berbagi gear dengan Devourer. Sejak 16 Desember, Momentum juga terkumpul dari pukulan yang ditahan efek seperti Ward, misalnya Decoy dan Wayside Ward. Angka Loaded Glove di panduan lama sudah tidak cocok, jadi baca dulu kartunya di dalam game.", en: "The Brawler no longer shares gear with the Devourer. Since 16 December, Momentum also builds from hits stopped by Ward-style effects, such as Decoy and Wayside Ward. Loaded Glove numbers in older guides no longer match, so read the card in the game first." },
+    { nama: t("Sejak Christmas Update", "Since the Christmas Update"), id: "Brawler tidak lagi berbagi gear dengan Devourer. Sejak 16 Desember, Momentum juga terkumpul dari pukulan yang ditahan efek seperti Ward, misalnya Decoy dan Wayside Ward. Loaded Glove sekarang memberi mana, bukan damage Haymaker seperti di panduan lama, kata seorang pemain.", en: "The Brawler no longer shares gear with the Devourer. Since 16 December, Momentum also builds from hits stopped by Ward-style effects, such as Decoy and Wayside Ward. Loaded Glove now gives mana, not Haymaker damage as in older guides, one player says." },
   ],
 };

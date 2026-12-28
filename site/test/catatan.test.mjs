@@ -200,7 +200,14 @@ test("Grimwilds: angka di Panduan sama di dua bahasa, termasuk perubahan Christm
   const baris = (judul, nama) => c.angka.find((t) => t.judul.en === judul).baris.find((b) => (b.nama.en ?? b.nama) === nama);
   assert.match(baris("Boons worth taking", "Font of Life").en, /30% of overhealing/);
   assert.match(baris("Boons worth taking", "Oath of Blood").en, /restore 15%/);
-  assert.equal(c.update[0].kode[0], "25KLIKES", "entri tulisan terakhir sebelum Christmas Update, yang diringkas otomatis");
+  // Christmas Update dan sesudahnya ditulis tangan sejak 28 Des 2026. Tulisan tangan menyembunyikan entri bot yang lebih tua,
+  // jadi semua kode sejak GRIMSMAS harus ada di sini, dan pengumuman yang datang sesudahnya tetap muncul otomatis.
+  const natal = c.update.findIndex((u) => u.en[0] === "The Christmas Update");
+  assert.deepEqual(c.update.slice(0, natal + 1).flatMap((u) => u.kode), ["50KLIKES", "20kccubonus", "Christmas", "35KLIKES", "GRIMSMAS"]);
+  for (const u of c.update.slice(0, natal + 1)) {
+    if (!u.kode.some((k) => /KLIKES/.test(k))) assert.equal(n(u.id.join(" ")), n(u.en.join(" ")), u.en[0]);
+    u.rincian?.id.forEach((x, i) => assert.equal(n(x), n(u.rincian.en[i]), x));
+  }
   // Satu bagian build per class, dan tiap build bilang apa yang berubah sesudah ditulis.
   const build = c.angka.filter((t) => t.soal === "kelas");
   assert.deepEqual(build.map((t) => t.judul.en.split(" build")[0]), ["Warrior", "Rogue", "Mistwalker", "Berserker", "Paladin", "Ranger", "Stormslinger", "Wizard", "Soulwarden", "Priest", "Bard", "Brawler", "Devourer"]);

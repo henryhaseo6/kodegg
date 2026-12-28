@@ -182,7 +182,7 @@ export const stormslinger = {
       en: "Of the boon cards in the Rune shop, buy Twin Fates and Taproot first. Boons for hybrid have their own section.",
       butir: {
         id: [
-          "Legendary: Twin Fates seawal mungkin. Encore kalau muncul. Relentless memberi 6% damage lebih tiap turn berturut-turut ke target yang sama, sampai 30%.",
+          "Legendary: Twin Fates seawal mungkin. Encore kalau muncul (baru terbuka lewat Oath VI). Relentless memberi 6% damage lebih tiap turn berturut-turut ke target yang sama, sampai 30%.",
           "Endless Volley diperdebatkan. Fan the Hammer mengisi ulang dan menembak sampai jatah penuh, tapi tembakan sesudah reload 20% lebih lemah. Seorang pemain merasa damage-nya kurang tanpa boon ini, ire7687 menganggapnya lemah.",
           "Relic: Bottomless Cylinder (+2 peluru). Butuh Stormslinger level 25 dan cuma muncul di Hollow.",
           "Rare: Sweeping Blow, Drain Touch, Bounty Hunter, Opportunist, Fracture. Chain Arc juga layak sejak Arc Round diperkuat: lompatannya mengenai 1 musuh lagi.",
@@ -192,7 +192,7 @@ export const stormslinger = {
           "Gathering Clouds kuat kalau Discharge-mu terjaga, kata ire7687. Peringatan dari 27 November: petirnya, juga petir Riven Sky, tetap keluar waktu Undercoil menatap pemain, dan itu mematikan. Belum ada yang bilang apakah ini sudah diperbaiki, jadi hati-hati kalau kamu mau sampai boss terakhir.",
         ],
         en: [
-          "Legendary: Twin Fates as early as possible. Encore if it shows up. Relentless gives 6% more damage for each turn in a row on the same target, up to 30%.",
+          "Legendary: Twin Fates as early as possible. Encore if it shows up (it only unlocks with Oath VI). Relentless gives 6% more damage for each turn in a row on the same target, up to 30%.",
           "Endless Volley is disputed. Fan the Hammer reloads and fires a full load, but shots after the reload are 20% weaker. One player finds their damage too low without it, ire7687 calls it weak.",
           "Relic: Bottomless Cylinder (+2 rounds). It needs Stormslinger level 25 and only appears in the Hollow.",
           "Rare: Sweeping Blow, Drain Touch, Bounty Hunter, Opportunist, Fracture. Chain Arc is worth it too since Arc Round was buffed: it arcs to 1 more enemy.",
@@ -307,7 +307,7 @@ export const stormslinger = {
         ],
       },
       foto: [
-        g("stormslinger-tree-strength", "Tree build Strength penuh. Nomornya urutan dari penulisnya, dan angka 12 sampai 18 memang muncul dua kali di gambar aslinya", "The all-Strength tree. The numbers are the author's order, and 12 to 18 do appear twice in the original picture", true),
+        g("stormslinger-tree-strength", "Tree build Strength penuh. Nomor 12 sampai 18 muncul dua kali karena salah ketik. Yang sudah dipastikan penulisnya: cabang Arc di kanan (18 sampai 23) diambil paling akhir", "The all-Strength tree. Numbers 12 to 18 appear twice by mistake. The author has only confirmed that the Arc branch on the right (18 to 23) comes last", true),
         g("unworthy-crown", "The Unworthy Crown", "The Unworthy Crown"),
       ],
     },
@@ -550,8 +550,8 @@ export const stormslinger = {
     },
     {
       nama: "Party",
-      id: "Class ini paling terasa sendirian atau berdua. Di party empat orang di Dread 84, beberapa pemain menyebutnya masih kurang kuat.",
-      en: "The class shines alone or in a duo. In a party of four at Dread 84, some players still call it underwhelming.",
+      id: "Class ini paling terasa sendirian atau berdua. Di party empat orang di Dread 84, dua pemain yang sudah mencobanya bilang damage-nya terlalu kecil. Salah satunya menyarankan Ranger atau class lain.",
+      en: "The class shines alone or in a duo. In a party of four at Dread 84, two players who tried it say it deals too little damage. One of them suggests a Ranger or another class instead.",
       butir: {
         id: [
           "Mistwalker: pasangan yang paling sering dipuji. Riposte dan Live Wire sama-sama membalas tiap serangan musuh, dan Mistwalker menambah crit damage.",

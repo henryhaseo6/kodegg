@@ -306,6 +306,21 @@ const UKURAN = {
   "mistwalker-stats": [492, 376],
   "paladin-tree-numbered": [1000, 802],
   "devourer-ashveil-wraps": [340, 634],
+  "mob-style-wolf": [1200, 675],
+  "mob-style-undercoil": [1200, 675],
+  "secret-boss": [1200, 756],
+  "paladin-summons": [425, 345],
+  "reroll-shop": [795, 510],
+  "xp-banked": [570, 390],
+  "devourer-tree-final": [1200, 1025],
+  "devourer-tree-plague": [899, 709],
+  "warrior-tree-krampus": [958, 695],
+  "brawler-tree-tempo": [922, 746],
+  "priest-tree-tanky": [835, 721],
+  "mistwalker-tree-hearth": [793, 663],
+  "rogue-floodgate": [903, 177],
+  "encore-unlock": [690, 531],
+  "paladin-oath-sun": [409, 734],
 };
 
 export const t = (id, en) => ({ id, en });

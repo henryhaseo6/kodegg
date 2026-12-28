@@ -23,13 +23,15 @@ export const paladin = {
       en: "You do the quest as a Priest, in a single run at Dread 25 or higher. How to buy the quest is in the main guide, under \"How to unlock the subclasses\".",
       langkah: {
         id: [
-          "Beri total 500 heal.",
-          "Kumpulkan 10 kill dengan Condemn. Kamu tidak harus memukul terakhir: kill tetap dihitung selama rantai Condemn masih ada di musuh waktu dia mati. Legendary Unbound Chains, yang merantai semua musuh, membuat bagian ini mudah.",
+          "Pastikan Warrior-mu sudah level 15. Kartu quest-nya meminta Priest level 25 dan Warrior level 15.",
+          "Beri total 500 heal. Hitungannya kemungkinan mulai dari nol di tiap run, kata SecLiQ.",
+          "Kumpulkan 10 kill dengan Condemn. Kamu tidak harus memukul terakhir: kill tetap dihitung selama rantai Condemn masih ada di musuh waktu dia mati. Legendary Unbound Chains, yang merantai semua musuh, membuat bagian ini mudah. Kalau hitungannya tidak naik, biarkan serangan lain yang membunuh, bukan pukulan Condemn-nya sendiri.",
           "Kapel yang tersegel di Hollow sekarang terbuka. Masuk, lalu pertahankan dari Knell sampai selesai.",
         ],
         en: [
-          "Give 500 healing in total.",
-          "Get 10 Condemn kills. You don't need the last hit: a kill counts as long as the Condemn chains are still on the enemy when it dies. The Legendary Unbound Chains, which chains every enemy, makes this part easy.",
+          "Make sure your Warrior is level 15. The quest card asks for Priest level 25 and Warrior level 15.",
+          "Give 500 healing in total. The count probably starts from zero in every run, says SecLiQ.",
+          "Get 10 Condemn kills. You don't need the last hit: a kill counts as long as the Condemn chains are still on the enemy when it dies. The Legendary Unbound Chains, which chains every enemy, makes this part easy. If the count does not go up, let another attack land the kill instead of the Condemn hit itself.",
           "The sealed chapel in the Hollow is now open. Go in and defend it from the Knell until the fight is over.",
         ],
       },
@@ -137,12 +139,12 @@ export const paladin = {
       },
       butir: {
         id: [
-          "Main sendirian? SecLiQ, penulis build solo Dread 84, menyarankan mulai dari Sigil. Pilihan keduanya Fervor.",
+          "Main sendirian? SecLiQ, penulis build solo Dread 84, sekarang menyarankan Fervor dulu, lalu Sigil. Dia menambahkan bahwa dia sendiri belum yakin.",
           "Tank murni boleh melewati Blazing Sigil. Heal Consecrate turun jadi 60% dengan node itu, dan tree tank dari 25 Desember tidak mengambilnya.",
           "Shieldbearer kurang berguna di Dread tinggi, kata seorang pemain, karena satu crit bisa langsung menjatuhkan teman. Kyluvia, penulis panduan taunt, tetap memakainya karena heal dan ward-nya besar.",
         ],
         en: [
-          "Playing alone? SecLiQ, author of the solo Dread 84 build, advises starting with Sigil. Their second choice is Fervor.",
+          "Playing alone? SecLiQ, author of the solo Dread 84 build, now suggests Fervor first, then Sigil. They add that they are not sure about it.",
           "A pure tank can skip Blazing Sigil. It lowers the Consecrate heal to 60%, and the tank tree of 25 December doesn't take it.",
           "One player finds Shieldbearer less useful at high Dread, because a single crit can down an ally outright. Kyluvia, author of a taunt guide, still takes it for its big heal and ward.",
         ],
@@ -468,7 +470,8 @@ export const paladin = {
           "Final necklace: Hollowheart Charm first, Deepvein Pendant second. Boots: whichever have the most health.",
         ],
       },
-      foto: [g("paladin-tree-solo-84", "Skill tree solo Dread 84 dari SecLiQ. Jalur atas memuat node Guard, jalur kiri adalah Fervor, jalur kiri atas adalah Sigil", "SecLiQ's solo Dread 84 tree. The top route holds the Guard node, the left one is Fervor, the upper left one is Sigil", true)],
+      foto: [
+        g("paladin-oath-sun", "Oath of the Sun, kartu 28 Desember: ward 15% dari tiap heal, 30% di siang hari. Harganya heal 19% lebih lemah di fight malam", "Oath of the Sun, card from 28 December: a ward for 15% of each heal, 30% by day. The price is 19% weaker healing in night fights"),g("paladin-tree-solo-84", "Skill tree solo Dread 84 dari SecLiQ. Jalur atas memuat node Guard, jalur kiri adalah Fervor, jalur kiri atas adalah Sigil", "SecLiQ's solo Dread 84 tree. The top route holds the Guard node, the left one is Fervor, the upper left one is Sigil", true)],
     },
     {
       nama: t("Cara main solo Dread 84", "How to play solo Dread 84"),

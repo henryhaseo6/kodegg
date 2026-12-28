@@ -108,6 +108,7 @@ export const priest = {
       foto: [
         g("priest-tree-order", "Urutan jalur 1 sampai 4 dari pemain lain di utasnya, 20 Desember", "The order of the routes, 1 to 4, from another player in the thread, 20 December"),
         g("priest-tree", "Skill tree healer penuh dengan 9 oath. Oath VIII di gambar masih Stillness, sekarang kebanyakan memakai Penance", "The full healer tree with all 9 oaths. Oath VIII in the picture is still Stillness, most now use Penance", true),
+        g("priest-tree-tanky", "Healer yang lebih tahan pukul, 27 Desember: 9 oath dengan Penance dan keystone Ceaseless Prayer", "A tankier healer, 27 December: 9 oaths with Penance and the Ceaseless Prayer keystone", true),
         g("priest-vigil", "Tooltip Vigil, node di cabang Blessing", "The Vigil tooltip, a node in the Blessing branch"),
       ],
     },

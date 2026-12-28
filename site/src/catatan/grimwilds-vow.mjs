@@ -1,6 +1,7 @@
 // Isi tiap vow, seal, dan tips party untuk halaman panduan umum Grimwilds. Bahan: layar "Swear Vows" di screenshot
 // pemain (#builds, 26 dan 27 Desember 2026) dan layar Eclipse yang lebih lama dari channel yang sama.
 import { g, t } from "./grimwilds-gambar.mjs";
+import { mercenary } from "./grimwilds-umum.mjs";
 
 export const vow = {
   judul: t("Isi tiap vow", "What each vow does"),
@@ -158,24 +159,24 @@ export const seal = [
         "Sekali tamat memecahkan paling banyak 2 seal. Dari seal 5, tamat di Dread 30 cuma membawamu ke seal 15.",
         "Seal 15: batas level 28. Seal 20, 25, dan 30 masing-masing menambah 1 level.",
         "Seal 40, 50, dan 60 masing-masing menambah 3 level. Sesudah seal 60 pecah, batas levelnya hilang.",
-        "XP yang didapat waktu level mentok tidak hangus. XP itu disimpan sampai seal berikutnya terbuka, kata seorang pemain.",
+        "XP yang didapat waktu level mentok tidak hangus. Layar class menulisnya sebagai XP BANKED, dan disimpan sampai seal berikutnya terbuka.",
         "Skill point tetap berhenti di 44, walaupun level-mu terus naik.",
       ],
       en: [
         "One clear breaks 2 seals at most. From seal 5, a Dread 30 clear only takes you to seal 15.",
         "Seal 15: level cap 28. Seals 20, 25 and 30 each add 1 level.",
         "Seals 40, 50 and 60 each add 3 levels. Once seal 60 is broken, there is no level cap.",
-        "XP you earn at the cap is not lost. It is banked until the next seal opens, one player says.",
+        "XP you earn at the cap is not lost. The class screen lists it as XP BANKED, and it is kept until the next seal opens.",
         "Skill points still stop at 44, even though your level keeps going up.",
       ],
     },
-    foto: [g("dread-seal-levels", "Hadiah tiap seal: CAP menaikkan batas level, VOWS membuka vow baru", "What each seal gives: CAP raises the level cap, VOWS opens new vows", true)],
+    foto: [g("dread-seal-levels", "Hadiah tiap seal: CAP menaikkan batas level, VOWS membuka vow baru", "What each seal gives: CAP raises the level cap, VOWS opens new vows", true), g("xp-banked", "Level 28 mentok: pecahkan seal Dread 20 untuk menaikkannya", "Stuck at level 28: break the Dread 20 seal to raise the cap")],
   },
 ];
 
 export const party = {
   judul: t("Party dan mercenary", "Party and mercenaries"),
-  ket: t("Dua hal kecil di lobby dan di pertarungan yang sering belum diketahui pemain baru.", "Two small things in the lobby and in fights that newer players often miss."),
+  ket: t("Hal yang sering belum diketahui pemain baru, terutama soal mercenary.", "Things newer players often miss, mostly about mercenaries."),
   baris: [
     {
       nama: "Leader mode",
@@ -188,5 +189,6 @@ export const party = {
       id: "Klik tengah pada musuh menandai targetnya. Klik tengah juga berlaku untuk pihakmu: klik tengah dirimu sendiri lalu pilih heal, dan mercenary akan mengutamakan menyembuhkanmu. Kamu juga bisa memintanya menjaga.",
       en: "A middle click on an enemy marks it as the target. It works on your own side too: middle click yourself and choose heal, and the mercenary will put healing you first. You can also ask it to guard.",
     },
+    ...mercenary,
   ],
 };
