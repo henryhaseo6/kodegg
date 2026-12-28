@@ -279,6 +279,18 @@
    "/assets/galeri/practical-basketball.webp": 0
   }
  },
+ "the-woods": {
+  "update": {
+   "src": "/assets/atas/the-woods-update.webp",
+   "lebar": 768,
+   "tinggi": 432,
+   "asal": "roblox:110611619037111 (event UPDATE 1)"
+  },
+  "posisi": {
+   "/assets/galeri/the-woods.webp": 0,
+   "/assets/atas/the-woods-update.webp": 0
+  }
+ },
  "doomsday-defense": {
   "update": {
    "src": "/assets/atas/doomsday-defense-update.webp",
