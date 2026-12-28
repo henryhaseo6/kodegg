@@ -1,64 +1,6 @@
 {
  "v": 1,
  "game": {
-  "roblox:survive-dr-doom": {
-   "nama": "Survive Dr Doom",
-   "slug": "survive-dr-doom",
-   "pemain": 2953,
-   "jenis": "baru",
-   "sejak": "2026-12-28T20:17:42.758Z",
-   "kode": [
-    {
-     "code": "16KLIKES",
-     "reward": "3 Lucky Spins",
-     "baru": true,
-     "resmi": true,
-     "s": "a2e283361d",
-     "putusan": "ok"
-    },
-    {
-     "code": "15KLIKES",
-     "reward": "3 Lucky Spins",
-     "baru": true,
-     "resmi": true,
-     "s": "a516ff325d",
-     "putusan": "ok"
-    },
-    {
-     "code": "ODINBROTHERS",
-     "reward": "$5,000 Cash + 2 Lucky Spins + 10 Class Spins + 1 Daily Spin",
-     "endsAt": "2027-01-02T19:00:00.000Z",
-     "resmi": true,
-     "s": "ccd3b56193",
-     "putusan": "ok"
-    },
-    {
-     "code": "UPDATE6-15MIN",
-     "reward": "$5,000 Cash + 3 Lucky Spins + 15 Class Spins + 2 Daily Spins",
-     "endsAt": "2027-01-02T19:00:00.000Z",
-     "resmi": true,
-     "s": "71b8926dc9",
-     "putusan": "ok"
-    }
-   ],
-   "titip": [
-    {
-     "code": "15KLIKES",
-     "reward": "3 Lucky Spins",
-     "denSejak": "2026-12-28T17:55:43.255Z",
-     "firstSeenAt": "2026-12-28T19:01:55.527Z",
-     "resmi": true,
-     "date": "2026-12-28T02:57:54.457Z"
-    },
-    {
-     "code": "16KLIKES",
-     "reward": "3 Lucky Spins",
-     "sejak": "2026-12-28T19:59:31.166Z",
-     "resmi": true,
-     "date": "2026-12-28T19:59:31.166Z"
-    }
-   ]
-  },
   "roblox:steal-with-spider-arms": {
    "nama": "Steal with Spider Arms",
    "slug": "steal-with-spider-arms",
@@ -322,117 +264,261 @@
     }
    ]
   },
-  "roblox:reel-for-soccer-cards": {
-   "nama": "Reel for Soccer Cards!",
-   "slug": "reel-for-soccer-cards",
-   "pemain": 5812,
+  "roblox:build-a-moto-garage": {
+   "nama": "Build a Moto Garage",
+   "slug": "build-a-moto-garage",
+   "pemain": 1759,
    "jenis": "baru",
-   "sejak": "2026-12-28T21:14:50.371Z",
+   "sejak": "2026-12-28T22:06:47.095Z",
    "kode": [
     {
-     "code": "FROZEN",
-     "reward": "Legendary Card (from January 3, 4 PM UTC)",
+     "code": "150KMOTEROS",
+     "reward": null,
      "baru": true,
      "resmi": true,
-     "s": "0e35b752e6",
+     "s": "91f07e2193",
      "bukti": {
       "sumber": [],
       "resmi": [
        {
-        "asal": "Reel for Soccer Cards! (deskripsi game di Roblox) (dimasukkan manual)",
-        "waktu": "2026-12-28T20:01:44.080Z",
-        "teks": "CODES THAT START JANUARY 3, 4 PM UTC:\nFROZEN – Legendary Card\nOG2027 – OG Card (only 48 hours, Rebirth 1+)"
-       },
-       {
         "asal": "deskripsi game di Roblox",
-        "teks": "⚽🎣 Cast your line and reel in SOCCER STARS! 🌟\n\n🎁 CODES (open Daily → Codes):\nWINTER – free Cash\nNEWYEAR – 2x Cash for 30 min\nSANTA – Soccer Player for 1 day\n\n❄️ CODES THAT START JANUARY 3, 4 PM UTC:\nFROZEN – Legendary Card\nOG2027 – OG Card (only 48 hours, Rebirth 1+)\n\nForget fish: every catch is an exclusive soccer player card! 🃏\n\n🎣 Fish up cards of legendary players and rising stars\n⭐ Collect every rarity, from Common to ultra-rare Legendary\n🔁 Trade cards w…"
+        "teks": "…6 towns, a city, mountains and passes, and watch out for the police\n💼 Earn money from jobs, customer orders and races\n🌍 Available in 13 languages\n\n🎁 Codes (phone › Shop): TALLERDEMOTOS · 250KVISITAS · NAVIDAD49. \n👥 Kryg Studio members only — KRYGSTUDIO · 150KMOTEROS.\n\n🆕 v1.39 · Make your own helmet, port cylinders with a friend and show off finishes that really shine.\n\n⭐ Add it to your Favorites so you can find your garage again."
        }
       ]
      }
     },
     {
-     "code": "OG2027",
-     "reward": "OG Card (from January 3, 4 PM UTC, only 48 hours, Rebirth 1+)",
-     "endsAt": "2027-01-05T16:00:00Z",
+     "code": "KRYGSTUDIO",
+     "reward": "Likely rewards: XP",
      "baru": true,
      "resmi": true,
-     "s": "71a893a87d",
+     "s": "a0e29e5ee8",
      "bukti": {
-      "sumber": [],
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "Likely rewards: XP",
       "resmi": [
        {
-        "asal": "Reel for Soccer Cards! (deskripsi game di Roblox) (dimasukkan manual)",
-        "waktu": "2026-12-28T20:01:44.080Z",
-        "teks": "CODES THAT START JANUARY 3, 4 PM UTC:\nFROZEN – Legendary Card\nOG2027 – OG Card (only 48 hours, Rebirth 1+)"
-       },
-       {
         "asal": "deskripsi game di Roblox",
-        "teks": "⚽🎣 Cast your line and reel in SOCCER STARS! 🌟\n\n🎁 CODES (open Daily → Codes):\nWINTER – free Cash\nNEWYEAR – 2x Cash for 30 min\nSANTA – Soccer Player for 1 day\n\n❄️ CODES THAT START JANUARY 3, 4 PM UTC:\nFROZEN – Legendary Card\nOG2027 – OG Card (only 48 hours, Rebirth 1+)\n\nForget fish: every catch is an exclusive soccer player card! 🃏\n\n🎣 Fish up cards of legendary players and rising stars\n⭐ Collect every rarity, from Common to ultra-rare Legendary\n🔁 Trade cards with other players and co…"
+        "teks": "…e a huge map: 6 towns, a city, mountains and passes, and watch out for the police\n💼 Earn money from jobs, customer orders and races\n🌍 Available in 13 languages\n\n🎁 Codes (phone › Shop): TALLERDEMOTOS · 250KVISITAS · NAVIDAD49. \n👥 Kryg Studio members only — KRYGSTUDIO · 150KMOTEROS.\n\n🆕 v1.39 · Make your own helmet, port cylinders with a friend and show off finishes that really shine.\n\n⭐ Add it to your Favorites so you can find your garage again."
        }
       ]
      }
     },
     {
-     "code": "WINTER",
-     "reward": "free Cash",
+     "code": "100KMOTEROS",
+     "reward": "Likely rewards: 5 XP",
      "baru": true,
-     "resmi": true,
-     "s": "86031ffb14",
-     "putusan": "ok"
+     "s": "13da7a5193",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "Likely rewards: 5 XP",
+      "resmi": []
+     }
     },
     {
-     "code": "NEWYEAR",
-     "reward": "2x Cash for 30 min",
-     "baru": true,
+     "code": "TALLERDEMOTOS",
+     "reward": "Likely rewards: XP",
      "resmi": true,
-     "s": "963bc96345",
-     "putusan": "ok"
+     "s": "5233c26572",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "Likely rewards: XP",
+      "resmi": [
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "…ends\n🏆 Start a club and climb the rankings with weekly missions\n🗺️ Ride a huge map: 6 towns, a city, mountains and passes, and watch out for the police\n💼 Earn money from jobs, customer orders and races\n🌍 Available in 13 languages\n\n🎁 Codes (phone › Shop): TALLERDEMOTOS · 250KVISITAS · NAVIDAD49. \n👥 Kryg Studio members only — KRYGSTUDIO · 150KMOTEROS.\n\n🆕 v1.39 · Make your own helmet, port cylinders with a friend and show off finishes that really shine.\n\n⭐ Add it to your Favorites so you can find your garage again."
+       }
+      ]
+     }
     },
     {
-     "code": "SANTA",
-     "reward": "Soccer Player for 1 day",
-     "baru": true,
+     "code": "250KVISITAS",
+     "reward": "Likely rewards: XP",
      "resmi": true,
-     "s": "dd5188ef87",
+     "s": "413fb48067",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "Likely rewards: XP",
+      "resmi": [
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "…club and climb the rankings with weekly missions\n🗺️ Ride a huge map: 6 towns, a city, mountains and passes, and watch out for the police\n💼 Earn money from jobs, customer orders and races\n🌍 Available in 13 languages\n\n🎁 Codes (phone › Shop): TALLERDEMOTOS · 250KVISITAS · NAVIDAD49. \n👥 Kryg Studio members only — KRYGSTUDIO · 150KMOTEROS.\n\n🆕 v1.39 · Make your own helmet, port cylinders with a friend and show off finishes that really shine.\n\n⭐ Add it to your Favorites so you can find your garage again."
+       }
+      ]
+     }
+    },
+    {
+     "code": "NAVIDAD49",
+     "reward": null,
+     "resmi": true,
+     "s": "9f9126ea38",
      "putusan": "ok"
     }
    ],
    "titip": [
     {
-     "code": "FROZEN",
-     "reward": "Legendary Card (from January 3, 4 PM UTC)",
-     "sejak": "2026-12-28T20:01:44.080Z",
-     "resmi": true,
-     "date": "2026-12-28T20:01:44.080Z"
+     "code": "100KMOTEROS",
+     "reward": "Likely rewards: 5 XP",
+     "denSejak": "2026-12-27T16:30:17.377Z",
+     "firstSeenAt": "2026-12-27T17:02:03.742Z",
+     "bulk": true,
+     "lemah": true,
+     "date": "2026-12-27T16:30:17.377Z"
     },
     {
-     "code": "OG2027",
-     "reward": "OG Card (from January 3, 4 PM UTC, only 48 hours, Rebirth 1+)",
-     "sejak": "2026-12-28T20:01:44.080Z",
-     "endsAt": "2027-01-05T16:00:00Z",
+     "code": "KRYGSTUDIO",
+     "reward": "Likely rewards: XP",
+     "denSejak": "2026-12-27T03:30:37.578Z",
+     "firstSeenAt": "2026-12-27T17:02:03.742Z",
+     "bulk": true,
      "resmi": true,
-     "date": "2026-12-28T20:01:44.080Z"
+     "date": "2026-12-27T03:30:37.578Z"
     },
     {
-     "code": "WINTER",
-     "reward": "free Cash",
+     "code": "150KMOTEROS",
+     "reward": "",
+     "firstSeenAt": "2026-12-28T22:01:44.458Z",
+     "resmi": true,
+     "date": "2026-12-28T22:01:44.458Z"
+    }
+   ]
+  },
+  "roblox:hunty-zombies": {
+   "nama": "Hunty Zombies",
+   "slug": "hunty-zombies",
+   "pemain": 1366,
+   "jenis": "baru",
+   "sejak": "2026-12-28T22:06:47.095Z",
+   "kode": [
+    {
+     "code": "DormeoGotFired",
+     "reward": null,
+     "baru": true,
+     "s": "5d494d9601",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "resmi": []
+     }
+    },
+    {
+     "code": "Patch74!",
+     "reward": "100 Christmas Tokens + extras",
+     "baru": true,
+     "s": "29c41ebac9",
+     "putusan": "ok"
+    },
+    {
+     "code": "NewRates!",
+     "reward": "100 Christmas Tokens + extras",
+     "baru": true,
+     "s": "2637d19859",
+     "putusan": "ok"
+    },
+    {
+     "code": "MerryChristmas",
+     "reward": "200 Lucky Spins of each, 100 Traits",
+     "baru": true,
+     "s": "edef561848",
+     "putusan": "ok"
+    },
+    {
+     "code": "KCEvo",
+     "reward": "200 Lucky Spins of each, 100 Traits",
+     "baru": true,
+     "s": "d528da89ad",
+     "putusan": "ok"
+    },
+    {
+     "code": "GambitXPERSONA",
+     "reward": "200 Lucky Spins of each, 100 Traits",
+     "baru": true,
+     "s": "f5c9bf49bf",
+     "putusan": "ok"
+    },
+    {
+     "code": "ChristmasSwordRework",
+     "reward": "200 Lucky Spins of each, 100 Traits",
+     "baru": true,
+     "s": "234477f01a",
+     "putusan": "ok"
+    },
+    {
+     "code": "HappyChristmasHuntyZombies!",
+     "reward": "200 Spins, 200 Traits",
+     "s": "3de5229af9",
+     "putusan": "ok"
+    },
+    {
+     "code": "WinterStar!",
+     "reward": "30 Weapon Spins, 20 Lucky Perk Spins, 20 Traits",
+     "s": "0062e82ddf",
+     "putusan": "ok"
+    },
+    {
+     "code": "NewCampaign!",
+     "reward": "30 Weapon Spins, 20 Lucky Perk Spins, 20 Traits",
+     "s": "bb9b086a72",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "code": "MerryChristmas",
+     "reward": "200 Lucky Spins of each, 100 Traits",
+     "date": "2026-12-27T16:53:32.818Z",
+     "firstSeenAt": "2026-12-27T17:02:03.742Z"
+    },
+    {
+     "code": "KCEvo",
+     "reward": "200 Lucky Spins of each, 100 Traits",
+     "date": "2026-12-27T16:53:32.652Z",
+     "denSejak": "2026-12-27T04:57:02.903Z",
+     "firstSeenAt": "2026-12-27T07:07:32.062Z"
+    },
+    {
+     "code": "GambitXPERSONA",
+     "reward": "200 Lucky Spins of each, 100 Traits",
+     "date": "2026-12-27T16:53:32.484Z",
+     "denSejak": "2026-12-27T04:57:02.903Z",
+     "firstSeenAt": "2026-12-27T07:07:32.062Z"
+    },
+    {
+     "code": "ChristmasSwordRework",
+     "reward": "200 Lucky Spins of each, 100 Traits",
+     "date": "2026-12-27T16:53:32.321Z",
+     "denSejak": "2026-12-27T04:57:02.903Z",
+     "firstSeenAt": "2026-12-27T07:07:32.062Z"
+    },
+    {
+     "code": "DormeoGotFired",
+     "reward": "",
+     "denSejak": "2026-12-28T16:58:48.199Z",
      "firstSeenAt": "2026-12-28T18:01:50.896Z",
-     "resmi": true,
-     "date": "2026-12-28T18:01:50.896Z"
+     "date": "2026-12-28T16:58:48.199Z"
     },
     {
-     "code": "NEWYEAR",
-     "reward": "2x Cash for 30 min",
+     "code": "Patch74!",
+     "reward": "100 Christmas Tokens + extras",
+     "denSejak": "2026-12-28T16:58:48.199Z",
      "firstSeenAt": "2026-12-28T18:01:50.896Z",
-     "resmi": true,
-     "date": "2026-12-28T18:01:50.896Z"
+     "date": "2026-12-28T16:58:48.199Z"
     },
     {
-     "code": "SANTA",
-     "reward": "Soccer Player for 1 day",
+     "code": "NewRates!",
+     "reward": "100 Christmas Tokens + extras",
+     "denSejak": "2026-12-28T16:58:48.199Z",
      "firstSeenAt": "2026-12-28T18:01:50.896Z",
-     "resmi": true,
-     "date": "2026-12-28T18:01:50.896Z"
+     "date": "2026-12-28T16:58:48.199Z"
     }
    ]
   }

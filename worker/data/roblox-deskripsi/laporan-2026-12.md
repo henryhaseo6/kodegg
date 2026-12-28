@@ -7521,3 +7521,37 @@ Dibaca 1 deskripsi · 0 kode · 0 kode baru · 0 ragu · ditolak pagar 0 · dile
 
 **Tanpa kode & tanpa catatan (1):** PORTALS (berubah +8/−2 baris)
 
+## 2026-12-28 22:06 UTC — API (claude-haiku-5-5)
+Dibaca 2 deskripsi · 5 kode · 1 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **150KMOTEROS** · Build a Moto Garage — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### Build a Moto Garage · 1759 pemain · [deskripsi](https://www.roblox.com/games/116163212249425/)
+Versi 2026-12-28 22:01 UTC · berubah +2/−2 baris
+  + `👥 Kryg Studio members only — KRYGSTUDIO · 150KMOTEROS.`
+  + `🆕 v1.39 · Make your own helmet, port cylinders with a friend and show off finishes that really shine.`
+  − `👥 Kryg Studio members only — KRYGSTUDIO · 100KMOTEROS.`
+  − `🆕 v1.38 · Faster loading, redesigned menus and more realistic falls. Try the improved clutches and scooter variators, and check out the new`
+Kode:
+- **TALLERDEMOTOS** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **250KVISITAS** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **NAVIDAD49** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **KRYGSTUDIO** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- BARU · **150KMOTEROS** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+Catatan AI: Ketiga kode pertama dan dua kode member Kryg Studio diambil dari baris Codes. 250KVISITAS dan 150KMOTEROS terdengar seperti target kunjungan, tetapi tercantum sebagai kode yang diketik. KRYGSTUDIO dan 150KMOTEROS hanya untuk anggota grup, dan hadiahnya tidak disebutkan.
+
+### CASER · 2528 pemain · [deskripsi](https://www.roblox.com/games/136751105840706/)
+Versi 2026-12-28 22:01 UTC · berubah +7/−2 baris
+  + `[📜] Rules`
+  + `Earn coins on only one account.`
+  + `Play fair, no cheating.`
+  + `Trade honestly, do not trick other players.`
+  + `Breaking the rules will lead to a ban and loss of coins.`
+  + `Purchases do not cancel a ban.`
+  + `Banned by mistake? Visit our group.`
+  − `Welcome to Caser - Open Cases & Upgrade Skins!`
+  − `🏷️ Tags: Caser, Case Simulator, Upgrader, Skins, Cases, Knives, Gloves, RNG, CS2 Inspired`
+Kode: tidak ada
+Catatan AI: Ada judul Promo Codes, tetapi tidak ada kode yang tercantum di bawahnya, jadi tidak ada yang diambil.
+
