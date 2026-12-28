@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T08:11:58.152Z",
+ "updatedAt": "2026-12-28T08:22:10.632Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -4365,64 +4365,6 @@
     }
    }
   ],
-  "fisch": [
-   {
-    "id": "1586432728725717195",
-    "waktu": "2026-12-26T17:05:40.083Z",
-    "url": "https://discord.com/channels/1254502244926361620/1254504632114352239/1586440451630833765",
-    "jenis": "update",
-    "judul": {
-     "id": "Version 2.16.0",
-     "en": "Version 2.16.0"
-    },
-    "isi": {
-     "id": "Companion Him bisa dibuka dengan menyerahkan ikan \"Him\" ke Divine Hunter, dan cooldown quest \"Keepers Guidance: Sovereign Supply\" turun dari 60 ke 30 menit.",
-     "en": "The Him companion can be unlocked by offering the \"Him\" fish to the Divine Hunter, and the \"Keepers Guidance: Sovereign Supply\" quest cooldown dropped from 60 to 30 minutes."
-    },
-    "rincian": {
-     "id": [
-      "Keeperbound Affixes: ditambahkan untuk relic FischFright 3 dan Fischmas 3",
-      "Hades' Soul-Scythe: peluang Soultouched naik dari 40% ke 50%, dan 75% saat malam",
-      "Warmth-producing: Masterline Rod, Fallen Divinity, Nevermoor, Scalding Hook, Dusekkar Rod, Doomsekkar Rod, Sword of Light, Frostfire Rod, dan Wind Elemental (Fire & Omni Modes)",
-      "Fallen Divinity: sekarang memakai custom UI"
-     ],
-     "en": [
-      "Keeperbound Affixes: added for FischFright 3 and Fischmas 3 relics",
-      "Hades' Soul-Scythe: Soultouched chance went up from 40% to 50%, and 75% at night",
-      "Warmth-producing: Masterline Rod, Fallen Divinity, Nevermoor, Scalding Hook, Dusekkar Rod, Doomsekkar Rod, Sword of Light, Frostfire Rod, and Wind Elemental (Fire & Omni Modes)",
-      "Fallen Divinity: now has a custom UI"
-     ]
-    }
-   },
-   {
-    "id": "1585749937155739689",
-    "waktu": "2026-12-24T19:57:14.379Z",
-    "url": "https://discord.com/channels/1254502244926361620/1254504632114352239/1585748207223181386",
-    "jenis": "update",
-    "judul": {
-     "id": "Patch 2.15.3.1",
-     "en": "Patch 2.15.3.1"
-    },
-    "isi": {
-     "id": "Miku's Melody dan Fabulous Rod mendapat penyesuaian mutasi, dan Halibut Harpoon kini bisa dipakai dalam bentuk Rod atau Harpoon Gun secara terpisah.",
-     "en": "Miku's Melody and Fabulous Rod get mutation changes, and the Halibut Harpoon's Rod and Harpoon Gun forms can now be equipped separately."
-    },
-    "rincian": {
-     "id": [
-      "Miku's Melody: peluang mutasi Idol 20% dan batas Control 0.6",
-      "Fabulous Rod: peluang mutasi Refracted 16%",
-      "Halibut Harpoon: bentuk Rod dan Harpoon Gun tidak lagi terhubung paksa, jadi bisa dipakai tanpa satu sama lain",
-      "Perbaikan bug: Nevermoor tidak muncul di crafting menu, skin \"XMAS Halibut Harpoon\" tidak berlaku di Harpoon Gun, dan Miku's Melody memicu Crew Rating nullification"
-     ],
-     "en": [
-      "Miku's Melody: 20% chance for the Idol mutation and a Control cap of 0.6",
-      "Fabulous Rod: 16% chance for the Refracted mutation",
-      "Halibut Harpoon: the Rod and Harpoon Gun forms are no longer forcibly linked, so either can be equipped without the other",
-      "Bug fixes: Nevermoor missing from the crafting menu, the \"XMAS Halibut Harpoon\" skin not applying to the Harpoon Gun, and Miku's Melody triggering Crew Rating nullification"
-     ]
-    }
-   }
-  ],
   "fish-for-secret-animals": [
    {
     "id": "1586392948411465820",
@@ -6470,6 +6412,40 @@
     "isi": {
      "id": "Event roleplay server-wide ini memberi token dan badge bagi pemain yang ikut serta.",
      "en": "This server-wide roleplay event lets players collect tokens and earn a badge by taking part."
+    }
+   }
+  ],
+  "mlbb": [
+   {
+    "id": "1587022392503439421",
+    "waktu": "2026-12-28T08:15:13.092Z",
+    "url": "https://discord.com/channels/342452785658331137/499431303482179584/1587021089203167344",
+    "jenis": "event",
+    "judul": {
+     "id": "M8 World Championship: hadiah M8 Pass",
+     "en": "M8 World Championship: M8 Pass rewards"
+    },
+    "isi": {
+     "id": "Event M8 World Championship mulai 1 Januari dan hanya tersedia untuk waktu terbatas. Lewat event M8 Pass kamu bisa mendapat beberapa skin dan item baru.",
+     "en": "The M8 World Championship event starts on 1 January and is available for a limited time. The M8 Pass event offers several new skins and items."
+    },
+    "rincian": {
+     "id": [
+      "Freya \"Blaze of Dawn\": skin PRIME eksklusif M8 dari event M8 Pass",
+      "Freya \"Ardent Blaze\": skin EPIC dari event M8 Pass, bersama Freya Figurine",
+      "Alpha \"Nazar Sentinel\": skin SPECIAL baru yang bisa diklaim gratis",
+      "Freya's Painted Skin \"Ethereal Blaze\": ikut tersedia untuk di-unlock",
+      "Skin eksklusif M6: kembali untuk waktu terbatas",
+      "Eudora \"Lightning's Advent\": skin ELITE baru"
+     ],
+     "en": [
+      "Freya \"Blaze of Dawn\": M8-exclusive PRIME skin from the M8 Pass event",
+      "Freya \"Ardent Blaze\": EPIC skin from the M8 Pass event, along with a Freya Figurine",
+      "Alpha \"Nazar Sentinel\": new SPECIAL skin that can be claimed for free",
+      "Freya's Painted Skin \"Ethereal Blaze\": also available to unlock",
+      "M6-exclusive skin: returning for a limited time",
+      "Eudora \"Lightning's Advent\": new ELITE skin"
+     ]
     }
    }
   ],
@@ -14294,7 +14270,15 @@
   "1587019049718780035": "57ecce0930f1",
   "1587018781249634418": "9b9cb3fcb389",
   "1587018781455286436": "dcb0faf6ef50",
-  "1587018836304072816": "e3dc658038d4"
+  "1587018836304072816": "e3dc658038d4",
+  "1587020385461739524": "c1d2a9ddc781",
+  "1587020385021591577": "c046416cfe43",
+  "1587020359020839013": "6efc735cfe56",
+  "1587020385461739522": "ad6ff296d3c4",
+  "1587020387517071402": "33409aa62ed4",
+  "1587020476079669250": "939a9caeba3f",
+  "1587022392503439421": "1fa1e41dcf31",
+  "1585136953974587433": "03c9de7c2bb8"
  },
  "ditahan": []
 }
