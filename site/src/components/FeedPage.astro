@@ -3,7 +3,7 @@
 // Wuthering Waves): SATU daftar untuk semua game, terbaru dulu.
 //   UpdateRow : update, patch & event resmi semua game Roblox & mobile → halaman gamenya di situs ini
 //   FeedRow   : event, banner & berita HoYoLAB dan Wuthering Waves → modal detail (FeedModal)
-// Atas: strip "berakhir segera" + tautan Kalender. Saringan: platform, jenis, nama game.
+// Atas: baris berjalan "berakhir segera" (Roblox & mobile, daftar yang sama dengan beranda) + tautan Kalender. Saringan: platform, jenis, nama game.
 import AdSlot from "./AdSlot.astro";
 import Header from "./Header.astro";
 import Breadcrumb from "./Breadcrumb.astro";
@@ -15,10 +15,10 @@ import FeedRow from "./FeedRow.astro";
 import UpdateRow from "./UpdateRow.astro";
 import FeedModal from "./FeedModal.astro";
 import CountdownScript from "./CountdownScript.astro";
+import BarisJalan from "./BarisJalan.astro";
 import { t } from "../lib/i18n.mjs";
 import { langPaths, route } from "../lib/routes.mjs";
 import { feedPayload } from "../lib/feedPayload.mjs";
-import { iconUrl } from "../../../worker/src/games.mjs";
 
 const { lang, data } = Astro.props;
 const tr = t(lang);
@@ -26,13 +26,7 @@ const id = lang === "id";
 const PAGE = 20; // baris per halaman (dua lajur di layar lebar)
 const ARSIP_TAMPIL = 40; // kartu arsip (event/berita yang sudah lewat) yang ikut di halaman
 const fmtNum = (n) => new Intl.NumberFormat(id ? "id-ID" : "en-GB").format(n);
-const nowMs = Date.now();
-
-// Event yang masih berjalan, paling cepat berakhir dulu (strip atas).
-const ending = data.items
-  .filter((it) => it.kind === "event" && Date.parse(it.endsAt ?? "") > nowMs && Date.parse(it.startsAt ?? "") <= nowMs)
-  .sort((a, b) => Date.parse(a.endsAt) - Date.parse(b.endsAt))
-  .slice(0, 4);
+const sampaiTanggal = (iso) => `${id ? "s.d." : "until"} ${new Date(iso).toLocaleDateString(id ? "id-ID" : "en-GB", { day: "numeric", month: "short", timeZone: "UTC" })}`; // jam selesainya tak diumumkan
 
 const baris = [...data.updates.map((u) => ({ u, ms: Date.parse(u.waktu) })), ...data.items.map((it) => ({ it, ms: it.sortMs }))].sort((a, b) => b.ms - a.ms);
 ---
@@ -45,17 +39,23 @@ const baris = [...data.updates.map((u) => ({ u, ms: Date.parse(u.waktu) })), ...
       { n: fmtNum(data.jumlahGame), label: id ? "game" : "games", ikon: "game" },
     ]} tombol={{ label: id ? "Kalender event" : "Event calendar", href: route("calendar", lang), ikon: "event" }} />
 
-  {ending.length > 0 && (
-    <section class="fp-strip" aria-label={id ? "Berakhir segera" : "Ending soon"}>
-      <span class="fp-strip-lb">{id ? "BERAKHIR SEGERA" : "ENDING SOON"}</span>
-      {ending.map((it) => (
-        <button type="button" class="fp-end" data-feed data-game={it.game} data-kind="event" data-payload={feedPayload(it, lang)}>
-          <img src={iconUrl(it.game)} alt={it.gameName} aria-hidden="true" width="28" height="28" loading="lazy" onerror="this.style.visibility='hidden'" />
-          <span><b>{it.title}</b><small>{it.gameName}</small></span>
-          <i data-deadline={it.endsAt} data-ended={tr("ev.ended")}>—</i>
-        </button>
-      ))}
-      <a class="fp-cal" href={route("calendar", lang)}>{id ? "KALENDER" : "CALENDAR"}<small>{id ? "semua game" : "all games"} →</small></a>
+  {data.ending.length > 0 && (
+    <section class="fp-strip" aria-labelledby="fp-end">
+      <h2 class="fp-strip-lb" id="fp-end">{id ? "Berakhir segera" : "Ending soon"}</h2>
+      <div class="fp-jalan" data-jalan>
+        {data.ending.map((e) => {
+          const Kartu = e.href ? "a" : "button";
+          const isi = e.href ? { href: e.href } : { type: "button", "data-feed": true, "data-game": e.id, "data-kind": "event", "data-payload": feedPayload(e.feed, lang) };
+          return (
+            <Kartu class="fp-end" data-berakhir={e.akhir} {...isi}>
+              <img src={e.ikon} alt={e.game} aria-hidden="true" width="28" height="28" loading="lazy" onerror="this.style.visibility='hidden'" />
+              <span><b>{e.judul}</b><small>{e.game}</small></span>
+              {e.hari ? <i>{sampaiTanggal(e.akhir)}</i> : <i data-deadline={e.akhir} data-ended={tr("ev.ended")}>—</i>}
+            </Kartu>
+          );
+        })}
+      </div>
+      <a class="fp-cal" href={route("calendar", lang)}>{id ? "Kalender" : "Calendar"}<small>{id ? "semua game" : "all games"} →</small></a>
     </section>
   )}
 
@@ -91,30 +91,34 @@ const baris = [...data.updates.map((u) => ({ u, ms: Date.parse(u.waktu) })), ...
 <FeedModal lang={lang} kode={data.halamanKode} />
 <Footer lang={lang} updatedAt={data.updatedAt} />
 <CountdownScript lang={lang} />
+<BarisJalan />
 
 <style is:global>
   .fp { font-family: var(--mono); }
   .fp-kick { display: flex; align-items: center; gap: 8px; font-size: 11px; letter-spacing: 0.14em; color: var(--acc); }
-  .fp-strip { max-width: 1440px; margin: 0 auto; box-sizing: border-box; display: flex; align-items: stretch; gap: 8px; padding: 12px 20px; border-bottom: 1px solid var(--line); overflow-x: auto; scrollbar-width: none; }
-  .fp-strip-lb { flex: none; display: flex; align-items: center; padding-right: 6px; font-size: 10.5px; line-height: 1.3; letter-spacing: 0.12em; color: var(--warn); width: 76px; }
-  .fp-end { flex: 1 1 250px; min-width: 230px; display: flex; align-items: center; gap: 10px; padding: 10px 12px; background: none; border: 1px solid rgba(255, 177, 60, 0.4); cursor: pointer; text-align: left; color: var(--txt); font-family: var(--mono); }
+  .fp-strip { max-width: 1440px; margin: 0 auto; box-sizing: border-box; display: flex; align-items: stretch; gap: 8px; padding: 12px 20px; border-bottom: 1px solid var(--line); }
+  .fp-jalan { flex: 1; min-width: 0; gap: 8px; }
+  .fp-strip-lb { flex: none; box-sizing: border-box; margin: 0; display: flex; align-items: center; padding-right: 6px; font-family: var(--mono); font-weight: 400; text-transform: uppercase; font-size: 10.5px; line-height: 1.3; letter-spacing: 0.12em; color: var(--warn); width: 76px; }
+  .fp-end { flex: 1 0 min(80%, 300px); min-width: 0; box-sizing: border-box; display: flex; text-decoration: none; align-items: center; gap: 10px; padding: 10px 12px; background: none; border: 1px solid rgba(255, 177, 60, 0.4); cursor: pointer; text-align: left; color: var(--txt); font-family: var(--mono); }
   .fp-end:hover { border-color: var(--warn); }
   .fp-end img { width: 28px; height: 28px; border-radius: 6px; flex: none; }
   .fp-end span { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; }
   .fp-end b { font-family: "Satoshi", system-ui, sans-serif; font-size: 13px; color: #fff; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-  .fp-end small { font-size: 10.5px; color: var(--faint); }
+  .fp-end small { font-size: 10.5px; color: var(--faint); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
   .fp-end i { font-style: normal; font-size: 12px; font-weight: 700; color: var(--warn); white-space: nowrap; }
-  .fp-cal { flex: none; display: flex; flex-direction: column; justify-content: center; gap: 3px; padding: 0 16px; border: 1px solid var(--line2); font-size: 11.5px; font-weight: 700; color: var(--acc); text-decoration: none; }
-  .fp-cal small { font-weight: 400; color: var(--muted); }
+  .fp-cal { flex: none; display: flex; flex-direction: column; justify-content: center; gap: 3px; padding: 0 16px; border: 1px solid var(--line2); font-size: 11.5px; font-weight: 700; text-transform: uppercase; color: var(--acc); text-decoration: none; }
+  .fp-cal small { font-weight: 400; text-transform: none; color: var(--muted); }
   .fp-cal:hover { border-color: var(--acc); }
   .fp-body { max-width: 1440px; margin: 0 auto; }
   .fp-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .fp-empty { text-align: center; color: var(--muted); font-size: 13px; padding: 34px 20px; }
   @media (max-width: 1000px) { .fp-grid { grid-template-columns: minmax(0, 1fr); } }
   @media (max-width: 760px) {
-    .fp-strip { padding: 10px 14px; }
-    .fp-strip-lb { display: none; }
-    .fp-end { min-width: 240px; }
+    /* HP: judul dan tautan kalender sebaris, kartunya selebar layar di bawahnya. */
+    .fp-strip { flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px 12px; padding: 10px 14px; }
+    .fp-strip-lb { width: auto; padding: 0; }
+    .fp-jalan { order: 3; flex: 1 0 100%; margin: 0 -14px; padding: 0 14px; }
+    .fp-cal { flex-direction: row; align-items: baseline; gap: 6px; padding: 4px 0; border: 0; }
   }
 </style>
 

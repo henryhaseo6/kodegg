@@ -15,6 +15,14 @@
 </style>
 
 <script>
+  // Halamannya dibangun tiap jam: kartu yang event-nya sudah selesai sejak itu dibuang sebelum barisnya berjalan.
+  for (const el of document.querySelectorAll<HTMLElement>("[data-jalan] > [data-berakhir]")) {
+    if (Date.parse(el.dataset.berakhir!) > Date.now()) continue;
+    const baris = el.parentElement!;
+    el.remove();
+    if (!baris.children.length) baris.closest<HTMLElement>("section")!.style.display = "none";
+  }
+
   const LAJU = 32; // piksel per detik
   const JEDA = 2500; // diam sesudah disentuh atau digeser
   if (!matchMedia("(prefers-reduced-motion: reduce)").matches && "IntersectionObserver" in window) {

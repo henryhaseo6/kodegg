@@ -75,16 +75,25 @@ test("daftar game populer: game tanpa kode ikut, game tutup tidak, panduan ditau
 });
 
 test("berakhir segera: judul yang cuma mengumumkan update dilewati", () => {
-  for (const x of ["Free Fruit Every 2 Hours", "CHRISTMAS WEEK 2", "Free Crates + 2X Stamps", "2X BUX WEEKEND", "Christmas Gift Hunt", "New Year Outfit Contest".replace("New Year ", "")]) assert.ok(eventBerbatas(x), x);
-  for (const x of ["GUILD REWORK!", "XMAS UPDATE!", "Meme Defense Release", "UPD + Space Data Center", "SECRET LAB", "Update + Free Gifts", "RIFT EVENT: New Dragons", "Christmas Event?", "", null]) assert.ok(!eventBerbatas(x), String(x));
+  for (const x of ["Free Fruit Every 2 Hours", "CHRISTMAS WEEK 2", "THE MUSEUM HEIST", "New Year's Event!", "2X BUX WEEKEND", "Winter Voyage", "RIFT EVENT: New Dragons"]) assert.ok(eventBerbatas(x), x);
+  for (const x of ["GUILD REWORK!", "XMAS UPDATE!", "Meme Defense Release", "UPD + Space Data Center", "Update + Free Gifts", "NEW SANTA STYLE + MORE", "TRAIL 13 + AA", "", null]) assert.ok(!eventBerbatas(x), String(x));
 });
 
-test("berakhir segera: selang-seling Roblox dan mobile, satu per game, yang jauh dan game tutup tidak ikut", () => {
-  const feed = [["gi", 28], ["gi", 27], ["zzz", 27.5]].map(([game, h]) => ({ kind: "event", game, gameName: game, title: `\uFFFD ${game}${h} \uD83C`, startsAt: "2026-12-20T00:00:00Z", endsAt: new Date(Date.parse("2026-12-01T00:00:00Z") + (h - 1) * 86400e3).toISOString() }));
-  const g = (id, players, x = {}) => ({ id, slug: id, name: id, icon: `/${id}.png`, players, indexable: true, ...x });
-  const jalan = Object.fromEntries(["ramai", "sepi", "tutup", "jauh"].map((id) => [id, [ev(id, "2026-12-20T00:00:00Z", id === "jauh" ? "2027-01-20T00:00:00Z" : "2026-12-28T00:00:00Z", "2X Weekend")]]));
-  const r = berakhirSegera({ feed, jalan, roblox: [g("sepi", 1), g("ramai", 9), g("tutup", 99, { hilang: true }), g("jauh", 50)] }, "en", NOW);
-  assert.deepEqual(r.map((e) => e.id), ["ramai", "gi", "sepi", "zzz"]);
-  assert.equal(r[1].judul, "gi27");
-  assert.equal(r[0].href, "/en/roblox/ramai/");
+test("berakhir segera: semua event yang selesai dalam 24 jam, tanpa batas jumlah, paling cepat selesai dulu", () => {
+  const jam = (n) => new Date(NOW + n * 3600e3).toISOString(), lama = jam(-90);
+  const feed = [["gi", 20], ["gi", 5], ["zzz", 25], ["hsr", -1]].map(([game, h]) => ({ kind: "event", game, gameName: game, title: `\uFFFD ${game}${h} \uD83C`, startsAt: lama, endsAt: jam(h) }));
+  const g = (id, x = {}) => ({ id, slug: id, name: id, icon: `/${id}.png`, players: 1, indexable: true, ...x });
+  const jalan = Object.fromEntries([["a", 3], ["b", 23], ["tutup", 4], ["sepi", 4], ["jauh", 30]].map(([id, h]) => [id, [ev(id, lama, jam(h), "2X Weekend")]]));
+  jalan.a.push(ev("a2", lama, jam(6), "Winter Voyage"), ev("a3", lama, jam(6), "UPDATE 10"), ev("a4", jam(1), jam(6), "Gift Hunt"));
+  for (let i = 0; i < 12; i++) jalan[`r${i}`] = [ev(`r${i}`, lama, jam(10), "Gift Hunt")];
+  const besok = jam(0).slice(0, 10);
+  const update = { tlon: [{ jenis: "event", waktu: lama, sampai: besok, judul: { id: "Pasar", en: "Market" } }], gi: [{ jenis: "event", waktu: lama, sampai: besok, judul: { id: "x", en: "x" } }] };
+  const roblox = [...Object.keys(jalan).map((id) => g(id, id === "tutup" ? { hilang: true } : id === "sepi" ? { indexable: false } : {}))];
+  const r = berakhirSegera({ feed, jalan, update, roblox, mobile: [g("tlon", { hasCodes: true }), g("gi", { hasCodes: true })] }, "en", NOW);
+  assert.deepEqual(r.map((e) => e.judul).filter((x) => x !== "Gift Hunt" && x !== "Market"), ["2X Weekend", "gi5", "Winter Voyage", "gi20", "2X Weekend"]);
+  assert.equal(r.filter((e) => e.judul === "Gift Hunt").length, 12);
+  assert.ok(r.every((e, i) => !i || Date.parse(e.akhir) >= Date.parse(r[i - 1].akhir)));
+  assert.equal(r[0].href, "/en/roblox/a/");
+  const pasar = r.find((e) => e.id === "tlon");
+  assert.ok(pasar.hari && pasar.href === "/en/game/tlon/");
 });

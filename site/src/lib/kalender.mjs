@@ -46,39 +46,41 @@ export const urutEvent = (daftar, now = Date.now()) => {
 /** Selang-seling satu mobile, satu Roblox, masing-masing dari yang teramai. Murni. */
 export const selangSeling = (a, b) => Array.from({ length: Math.max(a.length, b.length) }, (_, i) => [a[i], b[i]]).flat().filter(Boolean);
 
-// Baris "Berakhir segera" di beranda. Jam selesai event Roblox sering cuma jadwal pengumuman updatenya: isi
-// updatenya tetap ada di game sesudah itu. Jadi yang dipakai hanya judul yang jelas berbatas waktu.
-const BERBATAS = /\b(?:free|gifts?|giftsplosion|bonus|[2-9]\s?x|x\s?[2-9]|double|triple|weekend|week \d+|day \d+|events?|season \d+|contest|tournament|league|hunt|rush|raid|festival|party|limited|returns?|hours?)\b/i;
-const CUMA_UPDATE = /\b(?:up|upd|updates?|patch|release[ds]?|out now|new|rework|chapter|admin abuse|aa|v?\d+\.\d+)\b|\?/i;
-export const eventBerbatas = (judul) => BERBATAS.test(judul ?? "") && !CUMA_UPDATE.test(judul ?? "");
+// Baris "Berakhir segera" di beranda dan halaman Update & Event: SEMUA event yang selesai dalam 24 jam, tanpa batas
+// jumlah (keputusan 28 Des 2026; barisnya berjalan sendiri). Jam selesai event Roblox sering cuma jadwal pengumuman
+// updatenya, dan isi updatenya tetap ada di game sesudah itu. Jadi judul yang cuma mengumumkan update dilewati.
+const JELAS_EVENT = /\b(?:events?|weekend)\b/i;
+const CUMA_UPDATE = /\b(?:up|upd|updates?|patch|release[ds]?|out now|new(?! year)|rework|chapter|admin abuse|aa|v?\d+\.\d+)\b|\?/i;
+export const eventBerbatas = (judul) => !!judul?.trim() && (JELAS_EVENT.test(judul) || !CUMA_UPDATE.test(judul));
 
-const HARI = 86400e3, SEGERA_HARI = 4, SEGERA_HARI_MOBILE = 7, SEGERA_ROBLOX = 7;
+const SEGERA = 24 * 3600e3;
 const tanpaEmojiRusak = (s) => (s ?? "").toWellFormed().replace(/\uFFFD/g, "").replace(/\s+/g, " ").trim(); // separuh emoji (surrogate tunggal) dari judul HoYoLAB baru menjadi U+FFFD saat halamannya ditulis
 
 /**
- * Selang-seling Roblox (game teramai dulu) dan mobile (paling cepat selesai dulu), satu event per game. Murni.
- * @param {{feed:object[], roblox:object[], jalan:object}} data  butir feed beranda · loadRobloxCatalog() · event-roblox.json `jalan`
- * @returns {{feed?:object, id,game,ikon,judul,akhir,href?}[]}
+ * Semua event yang sedang berjalan dan selesai dalam 24 jam, paling cepat selesai dulu. Murni.
+ * @param {{feed:object[], mobile:object[], roblox:object[], jalan:object, jadwal:object, update:object}} data  butir feed beranda ·
+ *   loadCatalog().games · loadRobloxCatalog() · event-roblox.json `jalan` & `jadwal` (yang sudah mulai sejak data dibaca) · update-resmi.json `update`
+ * @returns {{feed?:object, id,game,ikon,judul,akhir,hari?,href?}[]}  `hari` = cuma tanggal selesainya yang diketahui
  */
-export function berakhirSegera({ feed = [], roblox = [], jalan = {} }, lang, now = Date.now()) {
-  const mobile = [], ada = new Set();
-  const berjalan = (a, b) => ms(a) > 0 && ms(a) <= now && ms(b) > now;
-  for (const it of feed.filter((x) => x.kind === "event" && berjalan(x.startsAt, x.endsAt) && ms(x.endsAt) <= now + SEGERA_HARI_MOBILE * HARI).sort((a, b) => ms(a.endsAt) - ms(b.endsAt))) {
-    if (ada.has(it.game)) continue;
-    ada.add(it.game);
-    mobile.push({ feed: it, id: it.game, game: it.gameName, ikon: iconUrl(it.game), judul: tanpaEmojiRusak(it.title), akhir: it.endsAt });
-  }
-  const rb = [];
-  for (const g of [...roblox].sort((a, b) => b.players - a.players)) {
-    if (rb.length >= SEGERA_ROBLOX) break;
-    if (g.hilang || !g.indexable) continue;
-    const e = (jalan[g.id] ?? []).filter((x) => berjalan(x.mulai, x.akhir) && ms(x.akhir) <= now + SEGERA_HARI * HARI && eventBerbatas(x.judul)).sort((a, b) => ms(a.akhir) - ms(b.akhir))[0];
-    if (e) rb.push({ id: g.id, game: g.name, ikon: g.icon, judul: e.judul, akhir: e.akhir, href: `/${lang}/roblox/${g.slug}/` });
-  }
-  return selangSeling(rb, mobile);
+export function berakhirSegera({ feed = [], mobile = [], roblox = [], jalan = {}, jadwal = {}, update = {} }, lang, now = Date.now()) {
+  const segera = (e) => ms(e.startsAt) > 0 && ms(e.startsAt) <= now && ms(e.endsAt) > now && ms(e.endsAt) <= now + SEGERA;
+  const resmi = feed.filter((x) => x.kind === "event");
+  const adaResmi = new Set(resmi.map((x) => x.game));
+  const out = resmi.filter(segera).map((it) => ({ feed: it, id: it.game, game: it.gameName, ikon: iconUrl(it.game), judul: tanpaEmojiRusak(it.title), akhir: it.endsAt }));
+  const tambah = (g, ikon, href) => {
+    for (const e of eventGame({ jalan: jalan[g.id], jadwal: jadwal[g.id]?.filter((e) => e.judul), update: update[g.id], adaResmi: adaResmi.has(g.id) }, lang, now)) {
+      if (segera(e) && (e.hari || eventBerbatas(e.title))) out.push({ id: g.id, game: g.name, ikon, judul: tanpaEmojiRusak(e.title), akhir: e.endsAt, hari: e.hari, href });
+    }
+  };
+  for (const g of mobile) if (g.hasCodes && !g.pensiun) tambah(g, iconUrl(g.id), `/${lang}/game/${g.slug}/`);
+  for (const g of roblox) if (g.indexable && !g.hilang) tambah(g, g.icon, `/${lang}/roblox/${g.slug}/`);
+  return out.sort((a, b) => ms(a.akhir) - ms(b.akhir));
 }
 
-export const loadBerakhirSegera = async (lang, feed, roblox) => berakhirSegera({ feed, roblox, jalan: (await bacaAman(EVENT)).jalan ?? {} }, lang);
+export async function loadBerakhirSegera(lang, { feed, mobile, roblox }) {
+  const [ev, up] = await Promise.all([bacaAman(EVENT), bacaAman(UPDATE)]);
+  return berakhirSegera({ feed, mobile, roblox, jalan: ev.jalan, jadwal: ev.jadwal, update: up.update }, lang);
+}
 
 /**
  * @param {{mobile:object[], roblox:object[]}} data  game mobile berhalaman kode (loadCatalog) · loadRobloxCatalog()
