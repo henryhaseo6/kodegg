@@ -11,8 +11,8 @@ export const natal = {
   baris: [
     {
       nama: t("Kapan event-nya berakhir?", "When does the event end?"),
-      id: "Belum ada tanggal resmi. Update besar berikutnya sudah ditunda, dan halaman event resminya sekarang mencantumkan awal Januari 2027. Selesaikan yang kamu incar sebelum itu.",
-      en: "There is no official date. The next big update has been postponed, and the official event page now lists early January 2027. Finish what you want before then.",
+      id: "Belum ada tanggal resmi. Update 2 sudah ditunda ke Januari 2027, dan jadwal terbarunya ada di halaman Update. Selesaikan yang kamu incar sebelum itu.",
+      en: "There is no official date. Update 2 has been postponed to January 2027, and its latest schedule is on the Updates page. Finish what you want before then.",
     },
     {
       nama: t("Letak tiga bossnya", "Where the three bosses are"),

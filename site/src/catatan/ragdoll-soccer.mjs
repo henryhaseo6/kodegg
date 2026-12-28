@@ -1,6 +1,6 @@
 // Catatan KodeGG untuk Ragdoll Soccer. Bahan: channel announcements, sub-announcements, update-log,
 // official-links & codes di Discord resminya (disalin pemilik situs 18 Des 2026), deskripsi resmi di
-// Roblox, dan data kode kita. Ditambah #codes dan #sub-announcements serta event Roblox-nya, 25 Des 2026. Nama mode, item, dan angka verbatim. Tak ada yang diuji di dalam game.
+// Roblox, dan data kode kita. Ditambah #codes dan #sub-announcements serta event Roblox-nya, 25 Des 2026, dan aturan baru Weekend League dari #sub-announcements, 28 Des 2026. Nama mode, item, dan angka verbatim. Tak ada yang diuji di dalam game.
 export default {
   // Halaman /update/ dan /panduan/ (lib/halaman-game.mjs).
   halaman: {
@@ -14,16 +14,16 @@ export default {
       en: "Every mode, club rules, how goalkeeping works, useful settings, and Ragdoll Weekend League points.",
     },
   },
-  diperbarui: "2026-12-26T12:32:00Z",
+  diperbarui: "2026-12-28T03:22:00Z",
   ringkas: {
     id: "Ragdoll Soccer adalah game sepak bola berbasis fisika di Roblox dari Ragdoll Athletics. Ada quickplay 4v4, pertandingan 8v8 dengan wasit, kartu, offside, dan VAR, lalu Clubs dan Ranked. Kodenya memberi coins yang bisa dipakai sendiri atau disetor ke bank klub.",
     en: "Ragdoll Soccer is a physics-based soccer game on Roblox by Ragdoll Athletics. It has 4v4 quickplay, 8v8 matches with referees, cards, offsides and VAR, plus Clubs and Ranked. Its codes give coins that you can spend yourself or deposit into your club bank.",
   },
   mendatang: [
     {
-      sampai: "2026-12-28T03:00:00Z",
-      id: ["Ragdoll Weekend League pertama, 26 Desember 22.00 WIB sampai 28 Desember 10.00 WIB", "Tiap klub main paling banyak 15 pertandingan atau sampai kalah, dan 50 klub teratas mendapat hadiah. Juara 1 mendapat 20.000 coins untuk bank klub, 10.000 coins untuk tiap anggota, dan player card eksklusif."],
-      en: ["The first Ragdoll Weekend League, 26 December 15:00 UTC to 28 December 03:00 UTC", "Each club plays up to 15 matches or until it loses, and the top 50 clubs win prizes. 1st place earns 20,000 bank coins, 10,000 coins for every member and an exclusive player card."],
+      sampai: "2027-01-04T03:00:00Z",
+      id: ["Ragdoll Weekend League berikutnya dan 2x coins, 2 Januari 22.00 WIB sampai 4 Januari 10.00 WIB", "Coins dari pertandingan dan quest jadi dua kali lipat. Di Weekend League, tiap klub main 15 pertandingan atau sampai kalah, dan klub yang menang 15-0 boleh lanjut sampai 30 pertandingan. 50 klub teratas mendapat hadiah. Juara 1 mendapat 20.000 coins untuk bank klub, 10.000 coins untuk tiap anggota, dan player card eksklusif."],
+      en: ["The next Ragdoll Weekend League and 2x coins, 2 January 15:00 UTC to 4 January 03:00 UTC", "Matches and quests give double coins. In the Weekend League, each club plays 15 matches or until it loses, and a club that is 15-0 can play on up to 30 matches. The top 50 clubs win prizes. 1st place earns 20,000 bank coins, 10,000 coins for every member and an exclusive player card."],
     },
   ],
   ejaan: [
@@ -50,11 +50,12 @@ export default {
       judul: { id: "Ragdoll Weekend League", en: "Ragdoll Weekend League" },
       ket: { id: "Kompetisi klub tiap akhir pekan, mulai 26 Desember 2026.", en: "A club competition every weekend, starting on 26 December 2026." },
       baris: [
-        { nama: "Format", id: "Tiap klub main 15 pertandingan, atau berhenti begitu kalah.", en: "Each club plays 15 matches, or stops as soon as it loses." },
+        { nama: "Format", id: "Tiap klub main 15 pertandingan, atau berhenti begitu kalah. Klub yang menang 15-0 boleh lanjut. Sesudah liga pertama, batasnya 30 pertandingan per klub.", en: "Each club plays 15 matches, or stops as soon as it loses. A club that is 15-0 can keep playing. After the first league, the cap is 30 matches per club." },
         { nama: { id: "Poin", en: "Points" }, id: "Menang 3 poin, seri 1 poin, kalah -3 poin.", en: "3 points for a win, 1 for a draw, -3 for a loss." },
-        { nama: { id: "Nilai maksimal", en: "Maximum score" }, id: "45 poin, kalau ke-15 pertandingannya menang.", en: "45 points, by winning all 15 matches." },
+        { nama: { id: "Nilai dari 15 kemenangan", en: "Score for 15 wins" }, id: "45 poin. Klub yang lanjut sesudah 15-0 masih bisa menambah poin.", en: "45 points. A club that plays on after going 15-0 can still add to its score." },
+        { nama: { id: "Kalau nilainya sama", en: "Ties" }, id: "Urutannya ditentukan oleh point differential.", en: "Ties come down to point differential." },
         { nama: { id: "Hadiah 50 besar", en: "Top 50 prizes" }, id: "Coins untuk bank klub dan semua anggotanya.", en: "Coins for the club bank and every member." },
-        { nama: { id: "Hadiah juara", en: "Champions' prizes" }, id: "Player card beranimasi, kit juara, dan emote eksklusif. Menurut event resmi putaran pertama, juara 1 juga mendapat 20.000 coins untuk bank klub dan 10.000 coins untuk tiap anggota.", en: "An animated player card, a champions kit, and an exclusive emote. The official event for the first round also lists 20,000 bank coins and 10,000 coins for every member for 1st place." },
+        { nama: { id: "Hadiah juara", en: "Champions' prizes" }, id: "Player card beranimasi, kit juara, dan emote eksklusif. Menurut event resminya, juara 1 juga mendapat 20.000 coins untuk bank klub dan 10.000 coins untuk tiap anggota.", en: "An animated player card, a champions kit, and an exclusive emote. The official event also lists 20,000 bank coins and 10,000 coins for every member for 1st place." },
       ],
     },
     {
