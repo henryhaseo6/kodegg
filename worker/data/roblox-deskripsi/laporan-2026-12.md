@@ -7467,3 +7467,36 @@ Kode:
 - BARU · **ahoy** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
 Catatan AI: Empat kode diambil dari baris 'Code:'. Target '[New code at 25K Likes]' tidak diambil karena merupakan target like, bukan kode.
 
+## 2026-12-28 18:15 UTC — API (claude-haiku-5-5)
+Dibaca 2 deskripsi · 5 kode · 4 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **5KLIKES** · Draw to Score! — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **WINTER** · reel-for-soccer-cards — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **NEWYEAR** · reel-for-soccer-cards — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **SANTA** · reel-for-soccer-cards — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### Draw to Score! · 2108 pemain · [deskripsi](https://www.roblox.com/games/79977242861563/)
+Versi 2026-12-28 18:01 UTC · berubah +2/−2 baris
+  + `NEW CODE AT 6000 LIKES! 💥`
+  + `USE CODE ”5KLIKES” & ”2V2” FOR FREE LUCKY SPINS!`
+  − `NEW CODE AT 5000 LIKES! 💥`
+  − `USE CODE ”4KLIKES” & ”2V2” FOR FREE LUCKY SPINS!`
+Kode:
+- BARU · **5KLIKES** — hadiah: FREE LUCKY SPINS — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **2V2** — hadiah: FREE LUCKY SPINS — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+Catatan AI: NEW CODE AT 6000 LIKES adalah target like, bukan kode. Kedua kode berbagi hadiah yang sama dalam satu kalimat.
+
+### reel-for-soccer-cards · 0 pemain
+Versi 2026-12-28 18:01 UTC · berubah +5/−0 baris
+  + `🎁 CODES (open Daily → Codes):`
+  + `WINTER – free Cash`
+  + `NEWYEAR – 2x Cash for 30 min`
+  + `SANTA – Soccer Player for 1 day`
+  + `❄️ 2 new codes on January 3!`
+Kode:
+- BARU · **WINTER** — hadiah: free Cash — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **NEWYEAR** — hadiah: 2x Cash for 30 min — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **SANTA** — hadiah: Soccer Player for 1 day — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+Catatan AI: '2 new codes on January 3' belum menyebut kodenya, jadi tidak diambil.
+

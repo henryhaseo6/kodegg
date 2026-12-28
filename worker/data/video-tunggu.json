@@ -1,75 +1,10 @@
 {
  "v": 1,
  "game": {
-  "roblox:anime-expeditions": {
-   "nama": "Anime Expeditions",
-   "slug": "anime-expeditions",
-   "pemain": 738,
-   "jenis": "baru",
-   "sejak": "2026-12-28T17:07:05.689Z",
-   "kode": [
-    {
-     "code": "animeexpectations",
-     "reward": "150 Trait RRs",
-     "baru": true,
-     "s": "ecd9009fd3",
-     "putusan": "ok"
-    },
-    {
-     "code": "Winterbreak",
-     "reward": "150 Trait RRs",
-     "s": "741c20be86",
-     "putusan": "ok"
-    },
-    {
-     "code": "sorryforrestarting",
-     "reward": "200 Trait Crystals",
-     "s": "31163b8cf6",
-     "putusan": "ok"
-    },
-    {
-     "code": "sevengardens",
-     "reward": "50 Trait Crystals",
-     "s": "54d6e400ca",
-     "putusan": "ok"
-    },
-    {
-     "code": "levelzero",
-     "reward": "100 Trait Crystals and 2,500 Gems",
-     "s": "05e60dafd8",
-     "putusan": "ok"
-    },
-    {
-     "code": "happyhalloween",
-     "reward": "750 Candy Corns, 150 Trait Crystals, 20 Equipment Rerolls, 10 Equipment Locks, and 10 Stat Locks",
-     "s": "f348b3bfc2",
-     "putusan": "ok"
-    }
-   ],
-   "titip": [
-    {
-     "game": "anime-expeditions",
-     "gameName": "Anime Expeditions",
-     "source": "RoCodes.gg",
-     "sources": [
-      "RoCodes.gg"
-     ],
-     "sourceUrls": {
-      "RoCodes.gg": "https://rocodes.gg/codes/anime-expeditions"
-     },
-     "code": "animeexpectations",
-     "date": "2026-12-28T16:03:38.436Z",
-     "verified": true,
-     "firstSeenAt": "2026-12-28T17:01:50.909Z",
-     "fetchedAt": "2026-12-28T17:01:50.909Z",
-     "reward": "150 Trait RRs"
-    }
-   ]
-  },
   "roblox:volleyballlegends": {
    "nama": "Volleyball Legends",
    "slug": "volleyball-legends",
-   "pemain": 162949,
+   "pemain": 166328,
    "jenis": "baru",
    "sejak": "2026-12-28T17:07:05.689Z",
    "kode": [
@@ -185,10 +120,213 @@
     }
    ]
   },
+  "roblox:draw-to-score": {
+   "nama": "Draw to Score!",
+   "slug": "draw-to-score",
+   "pemain": 2108,
+   "jenis": "baru",
+   "sejak": "2026-12-28T18:16:11.765Z",
+   "kode": [
+    {
+     "code": "5KLIKES",
+     "reward": "FREE LUCKY SPINS",
+     "baru": true,
+     "resmi": true,
+     "s": "8b8d90e97e",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "NEW CODE AT 6000 LIKES! 💥\nUSE CODE ”5KLIKES” & ”2V2” FOR FREE LUCKY SPINS!\nFREE GIFT FOR LIKING, FAVOURITING AND JOINING OUR GROUP!\n\nNewly released! 🎉 Draw your shots and score against other players!\n\n🎉 GRAND RELEASE 🎉\n\n- Online 1v1 matches!\n- Unique footballer styles!\n- Ball skins & goal explosions…"
+       }
+      ]
+     }
+    },
+    {
+     "code": "2V2",
+     "reward": "Likely rewards: 4 Lucky Spins",
+     "resmi": true,
+     "s": "1f82bcc209",
+     "putusan": "ok"
+    },
+    {
+     "code": "4KLIKES",
+     "reward": "Likely rewards: 5 Lucky Spins and 5,000 Cash",
+     "s": "ea35284d2f",
+     "putusan": "ok"
+    },
+    {
+     "code": "UPDATE2",
+     "reward": "Likely rewards: 4 Lucky Spins and 3,000 Cash",
+     "s": "b30fa69f9a",
+     "putusan": "ok"
+    },
+    {
+     "code": "APOLOGY",
+     "reward": "Likely rewards: 10 Lucky Spins",
+     "s": "e158e2ccd3",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "code": "5KLIKES",
+     "reward": "FREE LUCKY SPINS",
+     "firstSeenAt": "2026-12-28T18:01:50.896Z",
+     "resmi": true,
+     "date": "2026-12-28T18:01:50.896Z"
+    }
+   ]
+  },
+  "roblox:hunty-zombies": {
+   "nama": "Hunty Zombies",
+   "slug": "hunty-zombies",
+   "pemain": 1475,
+   "jenis": "baru",
+   "sejak": "2026-12-28T18:16:11.765Z",
+   "kode": [
+    {
+     "code": "DormeoGotFired",
+     "reward": "100 Lucky Spins of each, 50 Traits",
+     "baru": true,
+     "s": "8e60c5c227",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "100 Lucky Spins of each, 50 Traits",
+      "resmi": []
+     }
+    },
+    {
+     "code": "NewRates!",
+     "reward": null,
+     "baru": true,
+     "s": "e73f207ea8",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "resmi": []
+     }
+    },
+    {
+     "code": "Patch74!",
+     "reward": null,
+     "baru": true,
+     "s": "179eef2c45",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "resmi": []
+     }
+    },
+    {
+     "code": "MerryChristmas",
+     "reward": "200 Lucky Spins of each, 100 Traits",
+     "baru": true,
+     "s": "edef561848",
+     "putusan": "ok"
+    },
+    {
+     "code": "KCEvo",
+     "reward": "200 Lucky Spins of each, 100 Traits",
+     "baru": true,
+     "s": "d528da89ad",
+     "putusan": "ok"
+    },
+    {
+     "code": "GambitXPERSONA",
+     "reward": "200 Lucky Spins of each, 100 Traits",
+     "baru": true,
+     "s": "f5c9bf49bf",
+     "putusan": "ok"
+    },
+    {
+     "code": "ChristmasSwordRework",
+     "reward": "200 Lucky Spins of each, 100 Traits",
+     "baru": true,
+     "s": "234477f01a",
+     "putusan": "ok"
+    },
+    {
+     "code": "HappyChristmasHuntyZombies!",
+     "reward": "200 Spins, 200 Traits",
+     "s": "3de5229af9",
+     "putusan": "ok"
+    },
+    {
+     "code": "WinterStar!",
+     "reward": "30 Weapon Spins, 20 Lucky Perk Spins, 20 Traits",
+     "s": "0062e82ddf",
+     "putusan": "ok"
+    },
+    {
+     "code": "NewCampaign!",
+     "reward": "30 Weapon Spins, 20 Lucky Perk Spins, 20 Traits",
+     "s": "bb9b086a72",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "code": "MerryChristmas",
+     "reward": "200 Lucky Spins of each, 100 Traits",
+     "date": "2026-12-27T16:53:32.818Z",
+     "firstSeenAt": "2026-12-27T17:02:03.742Z"
+    },
+    {
+     "code": "KCEvo",
+     "reward": "200 Lucky Spins of each, 100 Traits",
+     "date": "2026-12-27T16:53:32.652Z",
+     "denSejak": "2026-12-27T04:57:02.903Z",
+     "firstSeenAt": "2026-12-27T07:07:32.062Z"
+    },
+    {
+     "code": "GambitXPERSONA",
+     "reward": "200 Lucky Spins of each, 100 Traits",
+     "date": "2026-12-27T16:53:32.484Z",
+     "denSejak": "2026-12-27T04:57:02.903Z",
+     "firstSeenAt": "2026-12-27T07:07:32.062Z"
+    },
+    {
+     "code": "ChristmasSwordRework",
+     "reward": "200 Lucky Spins of each, 100 Traits",
+     "date": "2026-12-27T16:53:32.321Z",
+     "denSejak": "2026-12-27T04:57:02.903Z",
+     "firstSeenAt": "2026-12-27T07:07:32.062Z"
+    },
+    {
+     "code": "NewRates!",
+     "reward": "",
+     "denSejak": "2026-12-28T16:58:48.199Z",
+     "firstSeenAt": "2026-12-28T18:01:50.896Z",
+     "lemah": true,
+     "date": "2026-12-28T16:58:48.199Z"
+    },
+    {
+     "code": "DormeoGotFired",
+     "reward": "100 Lucky Spins of each, 50 Traits",
+     "denSejak": "2026-12-28T16:58:48.199Z",
+     "firstSeenAt": "2026-12-28T18:01:50.896Z",
+     "date": "2026-12-28T16:58:48.199Z"
+    },
+    {
+     "code": "Patch74!",
+     "reward": "",
+     "denSejak": "2026-12-28T16:58:48.199Z",
+     "firstSeenAt": "2026-12-28T18:01:50.896Z",
+     "lemah": true,
+     "date": "2026-12-28T16:58:48.199Z"
+    }
+   ]
+  },
   "roblox:teddy": {
    "nama": "Teddy",
    "slug": "teddy",
-   "pemain": 2077,
+   "pemain": 2006,
    "jenis": "susulan",
    "sejak": "2026-12-28T17:57:44.562Z",
    "kode": [
