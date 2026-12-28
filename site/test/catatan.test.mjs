@@ -1314,9 +1314,9 @@ test("Steal an Anime Pack: empat halaman topik, tiap gambar dipakai dan ukuranny
   for (const b of baris) for (const l of [b.butir, b.langkah]) { assert.equal(l?.id.length, l?.en.length); (l?.id ?? []).forEach((x, i) => assert.equal(n(x), n(l.en[i]), x)); }
 });
 
-test("Road to Area 51: tiga halaman topik, tiap gambar dipakai dan ukurannya benar, angkanya sama sampai ke butirnya", async () => {
+test("Road to Area 51: empat halaman topik, tiap gambar dipakai dan ukurannya benar, angkanya sama sampai ke butirnya", async () => {
   const c = catatanGame("road-to-area-51"), { gambarTopik } = await import("../src/catatan/area51-topik.mjs"), sharp = (await import("sharp")).default;
-  assert.deepEqual(c.angka.filter((a) => a.soal === "kelas").map((a) => a.kelas.slug), ["endings", "bosses", "stamps"]);
+  assert.deepEqual(c.angka.filter((a) => a.soal === "kelas").map((a) => a.kelas.slug), ["endings", "bosses", "stamps", "badges"]);
   const n = (s) => (s.match(/\d[\d.,]*\d|\d/g) ?? []).map((x) => x.replace(/[.,]/g, "")).sort().join(" ");
   const baris = c.angka.flatMap((a) => a.baris), foto = baris.flatMap((b) => b.foto ?? []);
   assert.deepEqual([...new Set(foto.map((f) => f.src.split("/").at(-1).slice(0, -5)))].sort(), [...gambarTopik].sort());
