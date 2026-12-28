@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T11:06:54.467Z",
+ "updatedAt": "2026-12-28T11:11:27.668Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -12680,6 +12680,21 @@
   ],
   "zzz": [
    {
+    "id": "1587064024636330198",
+    "waktu": "2026-12-28T10:08:15.278Z",
+    "url": "https://discord.com/channels/951972846152859699/972767979752275988/1587049535752904797",
+    "jenis": "event",
+    "sampai": "2027-01-21",
+    "judul": {
+     "id": "Signal Search Requiem Araneae",
+     "en": "Requiem Araneae Signal Search"
+    },
+    "isi": {
+     "id": "Reception rate W-Engine S-Rank limited Requiem Araneae (Anomaly) naik selama Signal Search, dari 1 Januari 2027 pukul 12:00 sampai 21 Januari 2027 pukul 14:59 (waktu server).",
+     "en": "The reception rate for the limited S-Rank W-Engine Requiem Araneae (Anomaly) is boosted during the Signal Search, from 1 January 2027 12:00 until 21 January 2027 14:59 (server time)."
+    }
+   },
+   {
     "id": "1584443263794810943",
     "waktu": "2026-12-21T04:33:28.047Z",
     "url": "https://discord.com/channels/951972846152859699/972767979752275988/1584428568740499613",
@@ -14507,7 +14522,8 @@
   "1587052064641523805": "d7b46b668172",
   "1587053398480519301": "fabf0a74a209",
   "1587056885343981721": "372fba294d61",
-  "1587056942935838782": "9b6fab5cac2b"
+  "1587056942935838782": "9b6fab5cac2b",
+  "1587064024636330198": "7b0ce97a22a9"
  },
  "grupPada": [
   "2026-12-28T08:28:39.491Z",
