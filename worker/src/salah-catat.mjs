@@ -20,6 +20,8 @@ const SALAH_CATAT = {
   // Salah ketik di Roblox Den: resminya SmallDelay (tanpa spasi, habis 24 Des) dan LOVEUGUYS / LOVEYAGUYS. Dicocokkan dengan seluruh
   // #announcements dan #updates resminya, 27 Nov sampai 27 Des 2026.
   "ascendia-online": ["Small Delay", "LOVEYOUGUYS"],
+  // Potongan $10 untuk tiket LVL UP Expo di tixr.com, bukan kode di dalam game (pengumuman resmi 25 Des 2026).
+  "dandy-s-world": ["DANDY"],
 };
 // Kode yang diumumkan developer untuk game LAIN, jadi ejaan huruf besar/kecilnya tak penting (19 Des 2026).
 // Ultraw Games mengumumkan semua gamenya di satu channel #updates, dan situs lain salah menaruhnya:

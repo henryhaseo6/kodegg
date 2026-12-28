@@ -27,6 +27,11 @@ test("salinan kode NTE yang angka depannya hilang dibuang, kode aslinya tetap", 
   assert.deepEqual(buangSalahCatat(d).map((c) => c.code), ["504980102FKGOVNS"]);
 });
 
+test("kode diskon tiket expo dibuang dari Dandy's World, kode gamenya tetap", () => {
+  const d = [{ game: "dandy-s-world", code: "DANDY", reward: "$10 Off 3-Day Badge" }, { game: "dandy-s-world", code: "QoM" }, { game: "lain", code: "DANDY" }];
+  assert.deepEqual(buangSalahCatat(d).map((c) => `${c.game}:${c.code}`), ["dandy-s-world:QoM", "lain:DANDY"]);
+});
+
 test("arsip tanpa tanggal mati mendapat masa berlaku dari pengumuman developer; tanggal yang disaksikan tak ditimpa", () => {
   const now = "2026-12-18T20:00:00.000Z";
   const resmi = (code) => ({ game: "tlon", code, endsAt: "2022-12-31T23:59:59Z", expiredAt: "2022-12-31T23:59:59Z", expiredBy: "sumber", reward: "X ×1" });
