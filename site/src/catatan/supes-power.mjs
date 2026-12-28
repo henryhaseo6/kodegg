@@ -35,11 +35,13 @@ export const power = {
         id: [
           "Level 5 disebut overboost dan ditandai kotak kuning. Beberapa jurus berubah di level ini.",
           "Serum V menambah level. Mati di tangan pemain lain bisa menguranginya.",
+          "Semua power yang bisa terbang boleh membawa pemain lain, asalkan kalian satu crew.",
           "Tombol tiap power bisa diganti di Settings. Tombol yang bentrok ditandai di sana.",
         ],
         en: [
           "Level 5 is called overboost and shows as a yellow box. Several moves change at this level.",
           "Serum V adds a level. Dying to other players can take levels away.",
+          "Any power that can fly can pick up other players, as long as you are in the same crew.",
           "You can change the keys of each power in Settings, which also marks keys that clash.",
         ],
       },
@@ -179,11 +181,15 @@ export const power = {
         id: [
           "Space memanjat tembok atau langit-langit, E web shot, V web bomb, F web pull, T angkat.",
           "Tahan R untuk membangun jaring.",
+          "Bisa berayun ke pemain yang sedang terbang, tanpa harus satu crew, sambil tetap memakai senjata.",
+          "Di level maksimal, Spider bisa menghentikan kereta.",
           "Diperkuat 26 Desember: lebih tahan, pukulan lebih keras, swing jauh lebih murah, dan web bomb lebih besar.",
         ],
         en: [
           "Space climbs walls or ceilings, E web shot, V web bomb, F web pull, T lift.",
           "Hold R to build a web.",
+          "Can swing onto players who are flying, no crew needed, and still use guns while doing it.",
+          "At max level, Spider can stop trains.",
           "Buffed on 26 December: tankier, harder punches, far cheaper swinging and a bigger web bomb.",
         ],
       },

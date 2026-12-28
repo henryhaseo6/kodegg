@@ -4,7 +4,7 @@
 // badge Prestige, dan event Roblox yang dibaca 25 Des 2026, lalu patch susulan 24 Des 23.52 UTC (#updates) dan 25 Des (diteruskan pemilik
 // situs sekitar 03.03 UTC), patch 25 Des 04.50, 15.51, serta susulannya 16.33 UTC, dan patch 26 Des 03.53 UTC (#updates).
 // Patch 26 Des 06.48 dan 27 Des 06.49 UTC, serta jawaban pemain di #questions, dari ekspor pemilik situs 27 Des 2026. Bomb Site juga ditulis "bombsight", Storm juga "stormfront".
-// Anti-team dan Howitzer: #updates, 27 Des 2026 16.45 dan 18.00 UTC. Bomb Site membawa pemain lain: #sub-announcements, 28 Des 2026 03.54 UTC.
+// Anti-team dan Howitzer: #updates, 27 Des 2026 16.45 dan 18.00 UTC. Bomb Site membawa pemain lain: #sub-announcements, 28 Des 2026 03.54 UTC. Membawa anggota crew, serta Spider yang berayun ke pemain terbang dan menghentikan kereta: #sub-announcements, 28 Des 08.29 sampai 09.17 UTC.
 //
 // Balance-nya berubah hampir tiap hari, jadi hanya angka TERAKHIR yang dipakai, dan yang sudah ditarik lagi ditinggalkan (resep Serum V
 // 10 Des, syarat pity 15 serum yang dinaikkan beberapa jam kemudian, perlindungan level 15 dan 20 sebelum menjadi 8).
@@ -45,7 +45,11 @@ export default {
   },
   gambarMilik: "bird game okey",
   gambarAsal: t("dari halaman resminya di Roblox", "comes from its official Roblox page"),
-  diperbarui: "2026-12-28T05:23:00Z",
+  diperbarui: "2026-12-28T16:39:00Z",
+  revisi: [
+    { waktu: "2026-12-28T16:39:00Z", di: ["powers"], id: "Ditambah: semua power terbang bisa membawa anggota crew, dan Spider bisa berayun ke pemain yang terbang atau menghentikan kereta di level maksimal.", en: "Added: every flying power can carry crewmates, and Spider can swing onto flying players or stop trains at max level." },
+    { waktu: "2026-12-28T16:39:00Z", di: ["missions"], id: "Ditambah: Spider level maksimal bisa menghentikan kereta Vigil Express.", en: "Added: a max level Spider can stop the Vigil Express train." },
+  ],
   ringkas: t(
     "SUPES adalah game pertarungan open world di Roblox dari grup bird game okey. Kamu mulai sebagai penjahat biasa, membeli senjata dan mobil, merampok bank bersama crew, lalu melawan para supe atau menjadi salah satunya lewat Serum V. Mati berarti kehilangan sebagian besar barang yang tidak diasuransikan. Rilis 4 Desember 2026, gamenya sudah dikunjungi lebih dari 3 juta kali.",
     "SUPES is an open world fighting game on Roblox by the group bird game okey. You start as an ordinary criminal, buy guns and cars, rob banks with your crew, and then fight the supes or become one with Serum V. Dying costs you most of the loot you have not insured. Released on 4 December 2026, it has already passed 3 million visits.",
