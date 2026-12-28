@@ -123,7 +123,7 @@ const SITES = [
 
 /**
  * Kode AKTIF & EXPIRED menurut situs editorial untuk 1 game.
- * @returns {Promise<{set:Set<string>, bySite:{name:string,set:Set<string>}[], expiredSet:Set<string>, ketat:{name:string,url:string,aktif:{code:string,reward:string|null}[],mati:string[]}[]}>}
+ * @returns {Promise<{set:Set<string>, bySite:{name:string,set:Set<string>,url:string}[], expiredSet:Set<string>, ketat:{name:string,url:string,aktif:{code:string,reward:string|null}[],mati:string[]}[]}>}
  *   set = gabungan kode aktif (lowercase); bySite = per-situs (atribusi Verified);
  *   expiredSet = gabungan kode yg dilisting kadaluarsa (suara expiry);
  *   ketat = hasil baca ketat per situs, bahan kode yang hanya ada di situs editorial.
@@ -146,7 +146,7 @@ export async function crossCheckActive(slug) {
         const codes = (site.extract ?? activeCodes)(html);
         if (codes.size) {
           for (const c of codes) set.add(c);
-          bySite.push({ name: site.name, set: codes });
+          bySite.push({ name: site.name, set: codes, url });
         }
         for (const c of expiredCodes(html)) expiredSet.add(c);
       } catch {

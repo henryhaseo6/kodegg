@@ -3,7 +3,7 @@
 // Memakai data bot yang ada di repo, jadi yang diuji hubungannya, bukan kode tertentu.
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { loadRobloxHome, loadRobloxGame } from "../src/lib/roblox.mjs";
+import { loadRobloxHome, loadRobloxGame, situsKonfirmasi } from "../src/lib/roblox.mjs";
 
 test("kartu beranda = kartu halaman game", async () => {
   const { top } = await loadRobloxHome(0);
@@ -27,4 +27,19 @@ test("beranda tak memajang kode yang diragukan, dan maksimal 2 per game", async 
     per[c.game] = (per[c.game] ?? 0) + 1;
   }
   assert.ok(Math.max(...Object.values(per)) <= 2);
+});
+
+test("kode VERIFIED menulis situs editorial yang ikut mencatatnya di kolom sumber", () => {
+  const g = { xHasil: { s: [["Beebom", ["abc", "xyz"], "https://beebom.com/roblox-a-codes/"], ["Techwiser", ["abc"]], ["Pocket Tactics", ["lain"]]] } };
+  const item = { code: "ABC", sources: ["Roblox Den"], verified: true };
+  assert.deepEqual(situsKonfirmasi(item, g), [{ nama: "Beebom", url: "https://beebom.com/roblox-a-codes/" }, { nama: "Techwiser", url: null }]);
+  assert.deepEqual(situsKonfirmasi({ ...item, verified: false }, g), [], "bukan VERIFIED");
+  assert.deepEqual(situsKonfirmasi({ ...item, code: "xyz", sources: ["Beebom"] }, g), [], "tak ditulis dua kali");
+  assert.deepEqual(situsKonfirmasi(item, {}), []);
+});
+
+test("data asli: hampir semua kode VERIFIED menunjukkan dua sumber atau lebih", async () => {
+  const { top } = await loadRobloxHome(0);
+  const satu = top.filter((c) => c.verified && !c.verifiedResmi && !c.dariDiscord && !c.dariDeskripsi && (c.sources?.length ?? 0) + (c.konfirmasi?.length ?? 0) < 2);
+  assert.ok(satu.length <= 10, satu.slice(0, 5).map((c) => `${c.gameSlug} ${c.code}`).join(", "));
 });
