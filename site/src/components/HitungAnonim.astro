@@ -94,7 +94,10 @@
   const GAME = /^(game|roblox)\/[a-z0-9-]+/.exec(tujuan(location.href))?.[0];
   const NAV = performance.getEntriesByType("navigation")[0] as PerformanceNavigationTiming | undefined;
   if (GAME && !navigator.webdriver && NAV?.type !== "reload" && NAV?.type !== "back_forward") {
-    const buka = () => hitung("buka", GAME);
+    const buka = () => {
+      hitung("buka", GAME);
+      if (/^(game|roblox)\/[a-z0-9-]+\/(panduan|guide)(\/|$)/.test(tujuan(location.href))) hitung("panduan", GAME); // "Panduan terpopuler"
+    };
     if ((document as any).prerendering) document.addEventListener("prerenderingchange", buka, { once: true });
     else buka();
   }

@@ -12,23 +12,15 @@ export const urutPanduan = (daftar) => [...daftar].sort((a, b) => b.ramai - a.ra
 /** Urutan halaman semua panduan: yang terakhir ditulis atau diperbarui di atas, Roblox dan mobile digabung. Murni. */
 export const urutTerbaru = (daftar) => [...daftar].sort((a, b) => Date.parse(b.ubah) - Date.parse(a.ubah));
 
-/** `n` panduan: `nRamai` teramai, lalu `nBaru` yang terakhir diperbarui di antara `calonBaru`; sisa tempat diisi yang teramai berikutnya. */
-function pilihPanduan(grup, n, nRamai, nBaru, calonBaru) {
-  const urut = urutPanduan(grup), ramai = urut.slice(0, Math.min(n, nRamai));
-  const baru = urutTerbaru(calonBaru.filter((g) => !ramai.includes(g))).slice(0, Math.min(nBaru, n - ramai.length));
-  return [...ramai, ...baru, ...urut.filter((g) => !ramai.includes(g) && !baru.includes(g))].slice(0, n);
-}
-
 /**
- * Delapan panduan untuk beranda (27 Des 2026), supaya kartunya ikut berganti:
- * Roblox = dua teramai + empat panduan BERTOPIK yang terakhir diperbarui, mobile = satu teramai + satu yang terakhir diperbarui.
- * Kekurangan satu pihak diisi pihak lain. Murni.
+ * Dua baris panduan di beranda (28 Des 2026), tanpa yang dikunci dan tanpa jatah per platform:
+ * `terpopuler` = yang panduannya paling banyak dibuka pengunjung (`urutan`: path game dari lib/populer.mjs;
+ * kekurangannya diisi yang teramai), `terbaru` = yang terakhir diperbarui di luar itu. Murni.
  */
-export function panduanBeranda(daftar, { maks = 8, jatahMobile = 2 } = {}) {
-  const roblox = daftar.filter((g) => g.platform === "roblox"), mobile = daftar.filter((g) => g.platform === "mobile");
-  const nMobile = Math.min(mobile.length, Math.max(jatahMobile, maks - roblox.length));
-  // Cuma yang punya halaman per topik: editan kecil di panduan biasa tak menggeser kartunya.
-  return [...pilihPanduan(roblox, maks - nMobile, 2, 4, roblox.filter((g) => g.kelas?.length)), ...pilihPanduan(mobile, nMobile, 1, 1, mobile)];
+export function panduanBeranda(daftar, urutan = [], maks = 6) {
+  const per = new Map(daftar.map((g) => [g.dasar, g]));
+  const terpopuler = [...new Set([...urutan.map((p) => per.get(p)).filter(Boolean), ...daftar])].slice(0, maks);
+  return { terpopuler, terbaru: urutTerbaru(daftar.filter((g) => !terpopuler.includes(g))).slice(0, maks) };
 }
 
 /** Panduan sesudah game ini di platform yang sama, memutar: tautannya terbagi rata, bukan ke game teramai terus. Murni. */
