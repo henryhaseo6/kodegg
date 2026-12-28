@@ -809,8 +809,9 @@ export const PENGUMUMAN_MANUAL = [
     kode: [{ code: "VERFALLOPENTEST", reward: "story mode unlocked", batas: 300, cek: true }],
   },
   // Trench Decay — playtest War Table. Bot membaca kodenya tanpa kuota ("400 Playtest slots").
+  // Jamnya sama dengan salinan pesan ini di feed (terbit aslinya 18.01.26 UTC), supaya entri ini yang menang.
   {
-    game: "trench-decay", platform: "roblox", waktu: "2026-12-28T18:01:26Z", server: "TRENCH: DECAY #announcements", dariTeks: true, kuota: 1,
+    game: "trench-decay", platform: "roblox", waktu: "2026-12-28T18:02:56.603Z", server: "TRENCH: DECAY #announcements", dariTeks: true, kuota: 1,
     url: "https://discord.com/channels/1435354354533273663/1435356607021191370/1587168615751483533",
     teks: "Here is the code: THEFIRSTWAR (400 Playtest slots)\n\nYou will simply need to navigate to the three dashed menu button and click on War Table. From there, you can play as you wish!",
     kode: [{ code: "THEFIRSTWAR", batas: 400 }],
