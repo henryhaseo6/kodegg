@@ -1,67 +1,1798 @@
 {
  "v": 1,
  "game": {
-  "roblox:crazy-8-ball": {
-   "nama": "CRAZY 8 Ball",
-   "slug": "crazy-8-ball",
-   "pemain": 6471,
+  "roblox:volleyballlegends": {
+   "nama": "Volleyball Legends",
+   "slug": "volleyball-legends",
+   "pemain": 151592,
    "jenis": "baru",
-   "sejak": "2026-12-28T16:07:48.207Z",
+   "sejak": "2026-12-28T17:07:05.689Z",
    "kode": [
     {
-     "code": "260KLIKES",
-     "reward": "5 FREE SPINS + A MYSTERY BLOCK",
+     "code": "ITSCAT_70K",
+     "reward": "5 Lucky Style Spins",
      "baru": true,
      "resmi": true,
-     "s": "3ac27d07c2",
+     "s": "4943049181",
+     "putusan": "ok"
+    },
+    {
+     "code": "ITSCAT_70K_AGAIN",
+     "reward": "5 Lucky Style Spins",
+     "baru": true,
+     "resmi": true,
+     "s": "07fb79c3a0",
+     "putusan": "ok"
+    },
+    {
+     "code": "KRAZY_130K",
+     "reward": "5 Lucky Style Spins",
+     "baru": true,
+     "resmi": true,
+     "s": "d82306976b",
+     "putusan": "ok"
+    },
+    {
+     "code": "SORRY_WE_GAVE_TOO_MANY_SPINS",
+     "reward": null,
+     "baru": true,
+     "s": "1c3dd5e473",
      "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "deskripsi game di Roblox",
-        "teks": "🎱 Not your average game of billiards... use CRAZY abilities to beat your opponents! 🎱\n\nTHANK YOU FOR 260K LIKES!\n🎟️ USE CODE “260KLIKES” FOR 5 FREE SPINS + A MYSTERY BLOCK!\n🔓 NEXT CODE AT 280K LIKES!\n\nStill working code: 240KLIKES\n\n❄️ SEASON 2: WINTER IS HERE! 17 LIMITED CUES until JANUARY 12!\n🎄 CHRISTMAS CALENDAR: a door every day! Open all 14 for the Christmas Tree Cue!\n📋 NEW DAILY + WEE…"
-       }
-      ]
+      "sumber": [
+       "Roblox Den"
+      ],
+      "resmi": []
      }
     },
     {
-     "code": "ROOFTOP",
-     "reward": "2,500 Cash",
-     "s": "bda405e2b7",
+     "code": "DAILY_RETURNS",
+     "reward": "5 Lucky Style Spins",
+     "resmi": true,
+     "s": "e2cfb3f747",
      "putusan": "ok"
     },
     {
-     "code": "8BALL",
-     "reward": "2,500 Cash",
-     "s": "85d748fbc5",
+     "code": "ENCHO_IS_BACK",
+     "reward": "5 Lucky Style Spins",
+     "resmi": true,
+     "s": "26d191d375",
      "putusan": "ok"
     },
     {
-     "code": "FREESPINS",
-     "reward": "5 Ability Spins",
-     "s": "a445b927f8",
-     "putusan": "ok"
-    },
-    {
-     "code": "RELEASE",
-     "reward": "3 Ability Spins",
-     "s": "0a0a7490cf",
-     "putusan": "ok"
-    },
-    {
-     "code": "WELCOME",
-     "reward": "5,000 Cash",
-     "s": "8c76b94fc2",
+     "code": "BYE_2026",
+     "reward": "5 Lucky Ability Spins",
+     "resmi": true,
+     "s": "326bb7724e",
      "putusan": "ok"
     }
    ],
    "titip": [
     {
-     "code": "260KLIKES",
-     "reward": "5 FREE SPINS + A MYSTERY BLOCK",
-     "firstSeenAt": "2026-12-28T16:01:58.755Z",
+     "code": "SORRY_WE_GAVE_TOO_MANY_SPINS",
+     "reward": "",
+     "denSejak": "2026-12-28T16:51:10.234Z",
+     "firstSeenAt": "2026-12-28T17:01:50.909Z",
+     "lemah": true,
+     "date": "2026-12-28T16:51:10.234Z"
+    },
+    {
+     "code": "ITSCAT_70K",
+     "reward": "5 Lucky Style Spins",
+     "sejak": "2026-12-27T17:15:09.621Z",
      "resmi": true,
-     "date": "2026-12-28T16:01:58.755Z"
+     "date": "2026-12-27T17:15:09.621Z"
+    },
+    {
+     "code": "ITSCAT_70K_AGAIN",
+     "reward": "5 Lucky Style Spins",
+     "sejak": "2026-12-27T17:15:09.621Z",
+     "resmi": true,
+     "date": "2026-12-27T17:15:09.621Z"
+    },
+    {
+     "code": "KRAZY_130K",
+     "reward": "5 Lucky Style Spins",
+     "sejak": "2026-12-27T17:15:09.621Z",
+     "resmi": true,
+     "date": "2026-12-27T17:15:09.621Z"
+    }
+   ]
+  },
+  "roblox:dandy-s-world": {
+   "nama": "Dandy's World",
+   "slug": "dandy-s-world",
+   "pemain": 136233,
+   "jenis": "baru",
+   "sejak": "2026-12-28T17:07:05.689Z",
+   "kode": [
+    {
+     "code": "DANDY",
+     "reward": "$10 Off 3-Day Badge",
+     "baru": true,
+     "s": "2572adad1d",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "$10 Off 3-Day Badge",
+      "resmi": [
+       {
+        "asal": "BlushCrunch Studio #📢-announcement",
+        "waktu": "2026-12-25T09:39:25.307000+00:00",
+        "url": "https://discord.com/channels/969934252844138496/969959236085899284/1585763839092334654",
+        "teks": "Dandy's World is returning to LVL UP Expo in Las Vegas, April 23-25!! 🌈\n\n🎟️ Use code DANDY for $10 off your 3-day badge: https://tixr.com/e/194467\n\nWe had such a blast with you last time (thank you to everyone who waited in line for the Ichor machine!!) so we're…"
+       },
+       {
+        "asal": "BlushCrunch Studio #📢-announcement",
+        "waktu": "2026-12-24T08:08:28.686000+00:00",
+        "url": "https://discord.com/channels/969934252844138496/969959236085899284/1585388161423511662",
+        "teks": "…ew stickers will also arrive in the holiday shop!**\n\nWe hope you all have a wonderful Christmas!!\n\nChangelog: https://discord.com/channels/969934252844138496/969959279626960926/1585386460012482571\n\n[Play the update here!](https://www.roblox.com/join/9q5ok)\n🎁 Dandy's World [Christmas]\nCheck out 🎁 Dandy's World [Christmas]. It’s one of the millions of unique, user-generated 3D experiences created on Roblox. Dandy's World is a Mascot Horror Survival Multiplayer game where you must team up with fellow Toons to complete ma…"
+       },
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "Dandy's World is a Mascot Horror Survival Multiplayer game where you must team up with fellow Toons to complete machines and descend deeper into Gardenview Center.\n\n✧---✧\nAre you ready to 'See A Very Exciting and Unforgettable Show'? Look no further as Dandy and th…"
+       }
+      ]
+     }
+    },
+    {
+     "code": "ad2026",
+     "reward": "\"American Dream 2026\" Profile Print",
+     "s": "8d5849754e",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "\"American Dream 2026\" Profile Print",
+      "resmi": []
+     }
+    },
+    {
+     "code": "QoM",
+     "reward": "\"Queens of Mischief\" Sticker",
+     "s": "f423a2d1e7",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "\"Queens of Mischief\" Sticker",
+      "resmi": []
+     }
+    }
+   ],
+   "titip": [
+    {
+     "game": "dandy-s-world",
+     "gameName": "Dandy's World",
+     "source": "RoCodes.gg",
+     "sources": [
+      "RoCodes.gg"
+     ],
+     "sourceUrls": {
+      "RoCodes.gg": "https://rocodes.gg/codes/dandys-world"
+     },
+     "code": "DANDY",
+     "reward": "$10 Off 3-Day Badge",
+     "date": "2026-12-28T16:01:50.365Z",
+     "endsAt": null,
+     "verified": false,
+     "firstSeenAt": "2026-12-28T17:01:50.909Z",
+     "fetchedAt": "2026-12-28T17:01:50.909Z"
+    }
+   ]
+  },
+  "roblox:road-to-area-51": {
+   "nama": "Road to Area 51",
+   "slug": "road-to-area-51",
+   "pemain": 65918,
+   "jenis": "baru",
+   "sejak": "2026-12-28T17:07:05.689Z",
+   "kode": [
+    {
+     "code": "XMASSNOW",
+     "reward": "Snowfall Exhaust",
+     "baru": true,
+     "s": "f28f78048e",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "Snowfall Exhaust",
+      "resmi": [
+       {
+        "asal": "Road to Area 51 #announcements (dimasukkan manual)",
+        "waktu": "2026-12-19T22:01:58Z",
+        "url": "https://discord.com/channels/1575963981313474720/1575966903778672691/1583967658033025116",
+        "teks": "We have some codes for you guys to say thank you for all of the support so far!\n\nXMASPT1\nXMASFLAG\nXMASSNOW\nHAPPYXMAS\n100M"
+       }
+      ]
+     }
+    },
+    {
+     "code": "MERRYXMAS",
+     "reward": "Stamps",
+     "resmi": true,
+     "s": "36b70605ef",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "Stamps",
+      "resmi": [
+       {
+        "asal": "Road to Area 51 #announcements (dimasukkan manual)",
+        "waktu": "2026-12-24T22:01:41Z",
+        "url": "https://discord.com/channels/1575963981313474720/1575966903778672691/1585779525005082755",
+        "teks": "We have some codes for you guys to say thank you for all of the support so far!\n\nMERRYXMAS\nNORTHPOLE\nXMASFLAG"
+       }
+      ]
+     }
+    },
+    {
+     "code": "NORTHPOLE",
+     "reward": "Stamps",
+     "resmi": true,
+     "s": "22900f310e",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "Stamps",
+      "resmi": [
+       {
+        "asal": "Road to Area 51 #announcements (dimasukkan manual)",
+        "waktu": "2026-12-24T22:01:41Z",
+        "url": "https://discord.com/channels/1575963981313474720/1575966903778672691/1585779525005082755",
+        "teks": "We have some codes for you guys to say thank you for all of the support so far!\n\nMERRYXMAS\nNORTHPOLE\nXMASFLAG"
+       }
+      ]
+     }
+    },
+    {
+     "code": "XMASFLAG",
+     "reward": "Flag",
+     "resmi": true,
+     "s": "b2a777d685",
+     "putusan": "ok"
+    },
+    {
+     "code": "XMASPT1",
+     "reward": "50 Stamps",
+     "resmi": true,
+     "s": "84061e94f3",
+     "putusan": "ok"
+    },
+    {
+     "code": "HAPPYXMAS",
+     "reward": "25 Stamps",
+     "resmi": true,
+     "s": "13ec7d5501",
+     "putusan": "ok"
+    },
+    {
+     "code": "100M",
+     "reward": "25 Stamps",
+     "resmi": true,
+     "s": "837efe1987",
+     "putusan": "ok"
+    },
+    {
+     "code": "100KLAUNCH",
+     "reward": "50 Stamps",
+     "resmi": true,
+     "s": "d7d9595945",
+     "putusan": "ok"
+    },
+    {
+     "code": "THANKYOU",
+     "reward": "50 Stamps",
+     "resmi": true,
+     "s": "7f7e581d77",
+     "putusan": "ok"
+    },
+    {
+     "code": "UPD51",
+     "reward": "25 Stamps",
+     "resmi": true,
+     "s": "e54acf57ad",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "game": "road-to-area-51",
+     "gameName": "Road to Area 51",
+     "source": "RoCodes.gg",
+     "sources": [
+      "RoCodes.gg"
+     ],
+     "sourceUrls": {
+      "RoCodes.gg": "https://rocodes.gg/codes/road-to-area-51"
+     },
+     "code": "XMASSNOW",
+     "reward": "Snowfall Exhaust",
+     "date": "2026-12-28T15:58:55.151Z",
+     "endsAt": null,
+     "verified": false,
+     "firstSeenAt": "2026-12-28T17:01:50.909Z",
+     "fetchedAt": "2026-12-28T17:01:50.909Z"
+    }
+   ]
+  },
+  "roblox:nfl-universe-football": {
+   "nama": "NFL Universe Football",
+   "slug": "nfl-universe-football",
+   "pemain": 10927,
+   "jenis": "baru",
+   "sejak": "2026-12-28T17:07:05.689Z",
+   "kode": [
+    {
+     "code": "MERRYCHRISTMAS26",
+     "reward": null,
+     "baru": true,
+     "s": "3af3ef274a",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "resmi": []
+     }
+    },
+    {
+     "code": "COLDSNAP",
+     "reward": "Snowflakes",
+     "s": "0381870791",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "Snowflakes",
+      "resmi": [
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "…e NFL items\n🏆 Compete in thrilling football games with friends\n🎉 Celebrate big plays with solo & team touchdown celebrations\n🏅 Show off your skills by increasing your OVR\n👬 Connect with a passionate community of football fans\n\n❗Latest Update❗\n• SEASON 3 - COLDSNAP ❄️\n• CHRISTMAS EVENT!\n• NIKE ENTERS NFL UNIVERSE\n• 2026 NFL KICK OFF\n• NEW NFL Team Merch & Items\n• All 32 NFL teams\n• All 32 NFL stadiums\n\n❗ Stay updated by clicking FOLLOW! On phone or tablet? Tap the 🔔!\n🔔 Join our community server for updates on the game…"
+       }
+      ]
+     }
+    },
+    {
+     "code": "SNOWFLAKES",
+     "reward": null,
+     "s": "caa8b522b6",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "resmi": []
+     }
+    },
+    {
+     "code": "WEEK13",
+     "reward": "1x Play Maker Pack",
+     "s": "3572f550e6",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "1x Play Maker Pack",
+      "resmi": []
+     }
+    }
+   ],
+   "titip": [
+    {
+     "game": "nfl-universe-football",
+     "gameName": "NFL Universe Football",
+     "source": "RoCodes.gg",
+     "sources": [
+      "RoCodes.gg"
+     ],
+     "sourceUrls": {
+      "RoCodes.gg": "https://rocodes.gg/codes/nfl-universe-football"
+     },
+     "code": "MERRYCHRISTMAS26",
+     "reward": "",
+     "date": "2026-12-28T16:01:53.174Z",
+     "endsAt": null,
+     "verified": false,
+     "firstSeenAt": "2026-12-28T17:01:50.909Z",
+     "fetchedAt": "2026-12-28T17:01:50.909Z"
+    }
+   ]
+  },
+  "roblox:untitled-boxing-game": {
+   "nama": "Untitled Boxing Game",
+   "slug": "untitled-boxing-game",
+   "pemain": 10679,
+   "jenis": "baru",
+   "sejak": "2026-12-28T17:07:05.689Z",
+   "kode": [
+    {
+     "code": "Eagle",
+     "reward": "5 Lucky Spins",
+     "baru": true,
+     "s": "efafa97f22",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "5 Lucky Spins",
+      "resmi": []
+     }
+    },
+    {
+     "code": "firsthero",
+     "reward": "5 Lucky Spins",
+     "s": "f18378b6c9",
+     "putusan": "ok"
+    },
+    {
+     "code": "jollysome",
+     "reward": "5 Lucky Spins",
+     "s": "7171abd173",
+     "putusan": "ok"
+    },
+    {
+     "code": "ubgmas",
+     "reward": "5 Lucky Spins",
+     "s": "8a70470478",
+     "putusan": "ok"
+    },
+    {
+     "code": "100KCASH",
+     "reward": "1 Spin",
+     "s": "15ef411317",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "game": "untitled-boxing-game",
+     "gameName": "Untitled Boxing Game",
+     "source": "RoCodes.gg",
+     "sources": [
+      "RoCodes.gg"
+     ],
+     "sourceUrls": {
+      "RoCodes.gg": "https://rocodes.gg/codes/untitled-boxing-game"
+     },
+     "code": "Eagle",
+     "reward": "5 Lucky Spins",
+     "date": "2026-12-28T16:01:09.289Z",
+     "endsAt": null,
+     "verified": true,
+     "firstSeenAt": "2026-12-28T17:01:50.909Z",
+     "fetchedAt": "2026-12-28T17:01:50.909Z"
+    }
+   ]
+  },
+  "roblox:arm-wrestle-simulator": {
+   "nama": "Arm Wrestle Simulator",
+   "slug": "arm-wrestle-simulator",
+   "pemain": 2679,
+   "jenis": "baru",
+   "sejak": "2026-12-28T17:07:05.689Z",
+   "kode": [
+    {
+     "code": "krampusthegoat",
+     "reward": "Use for 3x stat boost for 72 hours",
+     "baru": true,
+     "s": "68654d4d43",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "Use for 3x stat boost for 72 hours",
+      "resmi": []
+     }
+    },
+    {
+     "code": "xmaseventrip",
+     "reward": "3x Stat Boost for 3 days",
+     "resmi": true,
+     "s": "b3b74cdbfd",
+     "putusan": "ok"
+    },
+    {
+     "code": "winterwilderness",
+     "reward": null,
+     "s": "7ba5612496",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "resmi": []
+     }
+    },
+    {
+     "code": "elvesunlimited",
+     "reward": null,
+     "s": "9ab2c4d21e",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "resmi": []
+     }
+    },
+    {
+     "code": "christmasexpress",
+     "reward": null,
+     "s": "312af49ee5",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "resmi": []
+     }
+    },
+    {
+     "code": "turkeykitchen",
+     "reward": "3x Stats (24hours)",
+     "s": "4a2a1f216a",
+     "putusan": "ok"
+    },
+    {
+     "code": "turkeyfeast",
+     "reward": "Free Boosts",
+     "s": "be38e2e14e",
+     "putusan": "ok"
+    },
+    {
+     "code": "iloveturkeys",
+     "reward": "All Stat Boost (3 days)",
+     "s": "df10cfecb1",
+     "putusan": "ok"
+    },
+    {
+     "code": "goodbyehorseman",
+     "reward": "3x Boost for 1 Week",
+     "s": "91efe23ed7",
+     "putusan": "ok"
+    },
+    {
+     "code": "lespookster",
+     "reward": "3x All Stat Boost (7 days)",
+     "s": "ceaf457289",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "game": "arm-wrestle-simulator",
+     "gameName": "Arm Wrestle Simulator",
+     "source": "RoCodes.gg",
+     "sources": [
+      "RoCodes.gg"
+     ],
+     "sourceUrls": {
+      "RoCodes.gg": "https://rocodes.gg/codes/arm-wrestle-simulator"
+     },
+     "code": "krampusthegoat",
+     "reward": "Use for 3x stat boost for 72 hours",
+     "date": "2026-12-28T15:59:25.235Z",
+     "endsAt": null,
+     "verified": true,
+     "firstSeenAt": "2026-12-28T17:01:50.909Z",
+     "fetchedAt": "2026-12-28T17:01:50.909Z"
+    }
+   ]
+  },
+  "roblox:noob-incremental": {
+   "nama": "Noob Incremental",
+   "slug": "noob-incremental",
+   "pemain": 2558,
+   "jenis": "baru",
+   "sejak": "2026-12-28T17:07:05.689Z",
+   "kode": [
+    {
+     "code": "XMASPART2ISHERE",
+     "reward": null,
+     "baru": true,
+     "s": "ecbba59af1",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "resmi": []
+     }
+    },
+    {
+     "code": "MERRYCHRISTMASGUYS",
+     "reward": null,
+     "s": "3241cc23e6",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "resmi": []
+     }
+    },
+    {
+     "code": "XMASPART1ISHERE",
+     "reward": null,
+     "s": "ad00db4c6d",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "resmi": []
+     }
+    },
+    {
+     "code": "MINIONSAREBACK",
+     "reward": null,
+     "s": "a5ef893fc2",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "resmi": []
+     }
+    },
+    {
+     "code": "BLESSINGSTONES",
+     "reward": null,
+     "s": "b5df7fb5c8",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "resmi": []
+     }
+    },
+    {
+     "code": "WINTERISCOMING",
+     "reward": null,
+     "s": "cd38ba1433",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "resmi": []
+     }
+    },
+    {
+     "code": "ARIGATOGOZAIMASU",
+     "reward": null,
+     "s": "0ef4012b9f",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "resmi": []
+     }
+    },
+    {
+     "code": "JAPANWORLD",
+     "reward": null,
+     "s": "42ec19554e",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "resmi": []
+     }
+    },
+    {
+     "code": "REALM7ISHERE",
+     "reward": null,
+     "s": "2914fe1fba",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "resmi": []
+     }
+    },
+    {
+     "code": "HAPPYSHUTDOWN",
+     "reward": "100 Nectar, 100 Roast Shards, 100 Ancient Fragments, 50 Rune Speed Potions, 50 Rune Luck Potions, 50 Rune Bulk Potions, 50 Expedition Luck Potions, 50 Mastery XP Potions, and 1 Aura Luck Potion",
+     "s": "d3c82bbc7e",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg",
+       "Roblox Den"
+      ],
+      "hadiahSumber": "100 Nectar, 100 Roast Shards, 100 Ancient Fragments, 50 Rune Speed Potions, 50 Rune Luck Potions, 50 Rune Bulk Potions, 50 Expedition Luck Potions, 50 Mastery XP Potions, and 1 Aura Luck Potion",
+      "resmi": []
+     }
+    }
+   ],
+   "titip": [
+    {
+     "code": "XMASPART2ISHERE",
+     "reward": "",
+     "date": "2026-12-28T16:04:02.305Z",
+     "denSejak": "2026-12-18T20:34:20.208Z",
+     "firstSeenAt": "2026-12-21T23:01:49.776Z"
+    }
+   ]
+  },
+  "roblox:anime-card-collection": {
+   "nama": "Anime Card Collection",
+   "slug": "anime-card-collection",
+   "pemain": 2353,
+   "jenis": "baru",
+   "sejak": "2026-12-28T17:07:05.689Z",
+   "kode": [
+    {
+     "code": "SeventyNineCode",
+     "reward": null,
+     "baru": true,
+     "s": "d5b5be52bd",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "resmi": []
+     }
+    },
+    {
+     "code": "Raids",
+     "reward": null,
+     "baru": true,
+     "s": "6fb394d860",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "resmi": []
+     }
+    },
+    {
+     "code": "EightyCode",
+     "reward": null,
+     "baru": true,
+     "s": "42659ceb4e",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "resmi": []
+     }
+    },
+    {
+     "code": "Christmas",
+     "reward": null,
+     "baru": true,
+     "s": "54a7e169d2",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "resmi": []
+     }
+    },
+    {
+     "code": "SeventyEightCode",
+     "reward": "200 Pet Tokens, 200 Trait Tokens, and 200 Grade Tokens",
+     "s": "39f41eb662",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "200 Pet Tokens, 200 Trait Tokens, and 200 Grade Tokens",
+      "resmi": []
+     }
+    },
+    {
+     "code": "SeventySevenCode",
+     "reward": "200 Pet Tokens, 200 Trait Tokens, and 200 Grade Tokens",
+     "s": "168f20e4a3",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "200 Pet Tokens, 200 Trait Tokens, and 200 Grade Tokens",
+      "resmi": []
+     }
+    },
+    {
+     "code": "SeventySixCode",
+     "reward": "200 Pet Tokens, 200 Trait Tokens, and 200 Grade Tokens",
+     "s": "81b0a8cbb5",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "200 Pet Tokens, 200 Trait Tokens, and 200 Grade Tokens",
+      "resmi": []
+     }
+    },
+    {
+     "code": "SeventyFiveCode",
+     "reward": "200 Pet Tokens, 200 Trait Tokens, and 200 Grade Tokens",
+     "s": "190ff96254",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg",
+       "Roblox Den"
+      ],
+      "hadiahSumber": "200 Pet Tokens, 200 Trait Tokens, and 200 Grade Tokens",
+      "resmi": []
+     }
+    },
+    {
+     "code": "SeventyFourCode",
+     "reward": "200 Pet Tokens, 200 Trait Tokens, and 200 Grade Tokens",
+     "s": "e0f87e07e7",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg",
+       "Roblox Den"
+      ],
+      "hadiahSumber": "200 Pet Tokens, 200 Trait Tokens, and 200 Grade Tokens",
+      "resmi": []
+     }
+    },
+    {
+     "code": "SeventyThreeCode",
+     "reward": "200 Pet Tokens, 200 Trait Tokens, and 200 Grade Tokens",
+     "s": "7595544f89",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg",
+       "Roblox Den"
+      ],
+      "hadiahSumber": "200 Pet Tokens, 200 Trait Tokens, and 200 Grade Tokens",
+      "resmi": []
+     }
+    }
+   ],
+   "titip": [
+    {
+     "game": "anime-card-collection",
+     "gameName": "Anime Card Collection",
+     "source": "RoCodes.gg",
+     "sources": [
+      "RoCodes.gg"
+     ],
+     "sourceUrls": {
+      "RoCodes.gg": "https://rocodes.gg/codes/anime-card-collection"
+     },
+     "code": "SeventyNineCode",
+     "reward": "",
+     "date": "2026-12-28T16:04:01.765Z",
+     "endsAt": null,
+     "verified": false,
+     "firstSeenAt": "2026-12-28T17:01:50.909Z",
+     "fetchedAt": "2026-12-28T17:01:50.909Z"
+    },
+    {
+     "game": "anime-card-collection",
+     "gameName": "Anime Card Collection",
+     "source": "RoCodes.gg",
+     "sources": [
+      "RoCodes.gg"
+     ],
+     "sourceUrls": {
+      "RoCodes.gg": "https://rocodes.gg/codes/anime-card-collection"
+     },
+     "code": "Raids",
+     "reward": "",
+     "date": "2026-12-28T16:04:01.600Z",
+     "endsAt": null,
+     "verified": false,
+     "firstSeenAt": "2026-12-28T17:01:50.909Z",
+     "fetchedAt": "2026-12-28T17:01:50.909Z"
+    },
+    {
+     "game": "anime-card-collection",
+     "gameName": "Anime Card Collection",
+     "source": "RoCodes.gg",
+     "sources": [
+      "RoCodes.gg"
+     ],
+     "sourceUrls": {
+      "RoCodes.gg": "https://rocodes.gg/codes/anime-card-collection"
+     },
+     "code": "EightyCode",
+     "reward": "",
+     "date": "2026-12-28T16:04:01.429Z",
+     "endsAt": null,
+     "verified": false,
+     "firstSeenAt": "2026-12-28T17:01:50.909Z",
+     "fetchedAt": "2026-12-28T17:01:50.909Z"
+    },
+    {
+     "game": "anime-card-collection",
+     "gameName": "Anime Card Collection",
+     "source": "RoCodes.gg",
+     "sources": [
+      "RoCodes.gg"
+     ],
+     "sourceUrls": {
+      "RoCodes.gg": "https://rocodes.gg/codes/anime-card-collection"
+     },
+     "code": "Christmas",
+     "reward": "",
+     "date": "2026-12-28T16:04:01.267Z",
+     "endsAt": null,
+     "verified": false,
+     "firstSeenAt": "2026-12-28T17:01:50.909Z",
+     "fetchedAt": "2026-12-28T17:01:50.909Z"
+    }
+   ]
+  },
+  "roblox:fbi-raid-defense": {
+   "nama": "FBI Raid Defense",
+   "slug": "fbi-raid-defense",
+   "pemain": 2031,
+   "jenis": "baru",
+   "sejak": "2026-12-28T17:07:05.689Z",
+   "kode": [
+    {
+     "code": "UPDATE5",
+     "reward": null,
+     "baru": true,
+     "s": "d9ae1a5cb0",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "resmi": []
+     }
+    },
+    {
+     "code": "SRYFORDELAY",
+     "reward": "2 Operator Rolls",
+     "baru": true,
+     "s": "4467e36397",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "2 Operator Rolls",
+      "resmi": []
+     }
+    },
+    {
+     "code": "RELEASE!",
+     "reward": "2 Operator Rolls",
+     "baru": true,
+     "s": "cd80799627",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "2 Operator Rolls",
+      "resmi": []
+     }
+    },
+    {
+     "code": "MERRYCHRISTMAS",
+     "reward": null,
+     "baru": true,
+     "s": "86b9348cdf",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "resmi": []
+     }
+    },
+    {
+     "code": "FBIDELAYDEFENSE!",
+     "reward": "5 Operator Rolls",
+     "baru": true,
+     "s": "13fa61d22d",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "5 Operator Rolls",
+      "resmi": []
+     }
+    },
+    {
+     "code": "DRONEDEFENSE!",
+     "reward": "Double Money (10 minutes)",
+     "baru": true,
+     "s": "993d08dd09",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "Double Money (10 minutes)",
+      "resmi": []
+     }
+    },
+    {
+     "code": "SRYFORDELAY3",
+     "reward": "Operator Rolls x3",
+     "s": "0313ff9af5",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "Operator Rolls x3",
+      "resmi": []
+     }
+    },
+    {
+     "code": "NEWPERKS!",
+     "reward": "10 Diamonds",
+     "s": "86e5aaef20",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "10 Diamonds",
+      "resmi": []
+     }
+    },
+    {
+     "code": "5STARPLUS!",
+     "reward": "$2k",
+     "s": "73180907be",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "$2k",
+      "resmi": []
+     }
+    },
+    {
+     "code": "CHRISTMASEVENT!",
+     "reward": "Operator Rolls x3",
+     "s": "4ad17bab93",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "Operator Rolls x3",
+      "resmi": []
+     }
+    }
+   ],
+   "titip": [
+    {
+     "game": "fbi-raid-defense",
+     "gameName": "FBI Raid Defense",
+     "source": "RoCodes.gg",
+     "sources": [
+      "RoCodes.gg"
+     ],
+     "sourceUrls": {
+      "RoCodes.gg": "https://rocodes.gg/codes/fbi-raid-defense"
+     },
+     "code": "UPDATE5",
+     "reward": "",
+     "date": "2026-12-28T16:03:00.410Z",
+     "endsAt": null,
+     "verified": false,
+     "firstSeenAt": "2026-12-28T17:01:50.909Z",
+     "fetchedAt": "2026-12-28T17:01:50.909Z"
+    },
+    {
+     "game": "fbi-raid-defense",
+     "gameName": "FBI Raid Defense",
+     "source": "RoCodes.gg",
+     "sources": [
+      "RoCodes.gg"
+     ],
+     "sourceUrls": {
+      "RoCodes.gg": "https://rocodes.gg/codes/fbi-raid-defense"
+     },
+     "code": "SRYFORDELAY",
+     "reward": "2 Operator Rolls",
+     "date": "2026-12-28T16:02:58.980Z",
+     "endsAt": null,
+     "verified": false,
+     "firstSeenAt": "2026-12-28T17:01:50.909Z",
+     "fetchedAt": "2026-12-28T17:01:50.909Z"
+    },
+    {
+     "game": "fbi-raid-defense",
+     "gameName": "FBI Raid Defense",
+     "source": "RoCodes.gg",
+     "sources": [
+      "RoCodes.gg"
+     ],
+     "sourceUrls": {
+      "RoCodes.gg": "https://rocodes.gg/codes/fbi-raid-defense"
+     },
+     "code": "RELEASE!",
+     "reward": "2 Operator Rolls",
+     "date": "2026-12-28T16:02:58.159Z",
+     "endsAt": null,
+     "verified": false,
+     "firstSeenAt": "2026-12-28T17:01:50.909Z",
+     "fetchedAt": "2026-12-28T17:01:50.909Z"
+    },
+    {
+     "game": "fbi-raid-defense",
+     "gameName": "FBI Raid Defense",
+     "source": "RoCodes.gg",
+     "sources": [
+      "RoCodes.gg"
+     ],
+     "sourceUrls": {
+      "RoCodes.gg": "https://rocodes.gg/codes/fbi-raid-defense"
+     },
+     "code": "MERRYCHRISTMAS",
+     "reward": "",
+     "date": "2026-12-28T16:02:55.115Z",
+     "endsAt": null,
+     "verified": false,
+     "firstSeenAt": "2026-12-28T17:01:50.909Z",
+     "fetchedAt": "2026-12-28T17:01:50.909Z"
+    },
+    {
+     "game": "fbi-raid-defense",
+     "gameName": "FBI Raid Defense",
+     "source": "RoCodes.gg",
+     "sources": [
+      "RoCodes.gg"
+     ],
+     "sourceUrls": {
+      "RoCodes.gg": "https://rocodes.gg/codes/fbi-raid-defense"
+     },
+     "code": "FBIDELAYDEFENSE!",
+     "reward": "5 Operator Rolls",
+     "date": "2026-12-28T16:02:54.188Z",
+     "endsAt": null,
+     "verified": true,
+     "firstSeenAt": "2026-12-28T17:01:50.909Z",
+     "fetchedAt": "2026-12-28T17:01:50.909Z"
+    },
+    {
+     "game": "fbi-raid-defense",
+     "gameName": "FBI Raid Defense",
+     "source": "RoCodes.gg",
+     "sources": [
+      "RoCodes.gg"
+     ],
+     "sourceUrls": {
+      "RoCodes.gg": "https://rocodes.gg/codes/fbi-raid-defense"
+     },
+     "code": "DRONEDEFENSE!",
+     "reward": "Double Money (10 minutes)",
+     "date": "2026-12-28T16:02:52.313Z",
+     "endsAt": null,
+     "verified": false,
+     "firstSeenAt": "2026-12-28T17:01:50.909Z",
+     "fetchedAt": "2026-12-28T17:01:50.909Z"
+    }
+   ]
+  },
+  "roblox:clover-retribution": {
+   "nama": "Clover Retribution",
+   "slug": "clover-retribution",
+   "pemain": 1454,
+   "jenis": "baru",
+   "sejak": "2026-12-28T17:07:05.689Z",
+   "kode": [
+    {
+     "code": "!xmas2026",
+     "reward": "250 Spins",
+     "baru": true,
+     "s": "e4f409399e",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "250 Spins",
+      "resmi": []
+     }
+    },
+    {
+     "code": "!witcherstuff",
+     "reward": "125 Spins",
+     "baru": true,
+     "s": "5d4909054a",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "125 Spins",
+      "resmi": []
+     }
+    },
+    {
+     "code": "!tradingishere",
+     "reward": null,
+     "s": "05e9d54ac7",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "resmi": []
+     }
+    },
+    {
+     "code": "!blessedbymana",
+     "reward": null,
+     "s": "a878863869",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "resmi": []
+     }
+    },
+    {
+     "code": "!infinitemaze",
+     "reward": null,
+     "s": "d56478a8dc",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "resmi": []
+     }
+    },
+    {
+     "code": "!sixthrones",
+     "reward": null,
+     "s": "5ec2fb628b",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "resmi": []
+     }
+    },
+    {
+     "code": "!sixversusone",
+     "reward": "300 Spins",
+     "s": "d9ab1dbeb3",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "300 Spins",
+      "resmi": []
+     }
+    },
+    {
+     "code": "!infinitedungeonweekend",
+     "reward": "150 Spins",
+     "s": "b14bb21563",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "150 Spins",
+      "resmi": []
+     }
+    },
+    {
+     "code": "!treereset",
+     "reward": "1 Elixir of Reflection",
+     "s": "3e066a4f0f",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg",
+       "Roblox Den"
+      ],
+      "hadiahSumber": "1 Elixir of Reflection",
+      "resmi": []
+     }
+    },
+    {
+     "code": "!spins200surelythiswasntused",
+     "reward": "200 Spins",
+     "s": "0e0ba8acc5",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg",
+       "Roblox Den"
+      ],
+      "hadiahSumber": "200 Spins",
+      "resmi": []
+     }
+    }
+   ],
+   "titip": [
+    {
+     "game": "clover-retribution",
+     "gameName": "Clover Retribution",
+     "source": "RoCodes.gg",
+     "sources": [
+      "RoCodes.gg"
+     ],
+     "sourceUrls": {
+      "RoCodes.gg": "https://rocodes.gg/codes/clover-retribution"
+     },
+     "code": "!xmas2026",
+     "reward": "250 Spins",
+     "date": "2026-12-28T15:58:38.051Z",
+     "endsAt": null,
+     "verified": false,
+     "firstSeenAt": "2026-12-28T17:01:50.909Z",
+     "fetchedAt": "2026-12-28T17:01:50.909Z"
+    },
+    {
+     "game": "clover-retribution",
+     "gameName": "Clover Retribution",
+     "source": "RoCodes.gg",
+     "sources": [
+      "RoCodes.gg"
+     ],
+     "sourceUrls": {
+      "RoCodes.gg": "https://rocodes.gg/codes/clover-retribution"
+     },
+     "code": "!witcherstuff",
+     "reward": "125 Spins",
+     "date": "2026-12-28T15:58:37.697Z",
+     "endsAt": null,
+     "verified": true,
+     "firstSeenAt": "2026-12-28T17:01:50.909Z",
+     "fetchedAt": "2026-12-28T17:01:50.909Z"
+    }
+   ]
+  },
+  "roblox:corsa-legends": {
+   "nama": "Corsa Legends",
+   "slug": "corsa-legends",
+   "pemain": 1146,
+   "jenis": "baru",
+   "sejak": "2026-12-28T17:07:05.689Z",
+   "kode": [
+    {
+     "code": "CHRISTMAS2026",
+     "reward": null,
+     "baru": true,
+     "s": "e882b134ec",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "resmi": []
+     }
+    },
+    {
+     "code": "150K",
+     "reward": null,
+     "resmi": true,
+     "s": "5da5184734",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "resmi": [
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "⭐ Join group to get bonus cash when driving. \n⭐ Favorite and Like the game for in-game rewards.\n✨Thank you for 150,000 likes! Code \"150K\". New code at 160,000 likes.\n\n🚗 Collect over 80 different detailed cars and trims.\n🔧 Customize paint, interior, rims, tint, and extensive performance upgrades. \n🌎 Explore detailed cities, scenic highways, twisty roads, and breathtaking landscapes.\n🏁 Push…"
+       }
+      ]
+     }
+    },
+    {
+     "code": "PHONES",
+     "reward": null,
+     "s": "c11dd3ac87",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "resmi": []
+     }
+    },
+    {
+     "code": "WINTER2026",
+     "reward": null,
+     "s": "377cfbb110",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "resmi": []
+     }
+    },
+    {
+     "code": "ROLLING",
+     "reward": null,
+     "s": "c52c1e5b39",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "resmi": []
+     }
+    }
+   ],
+   "titip": [
+    {
+     "game": "corsa-legends",
+     "gameName": "Corsa Legends",
+     "source": "RoCodes.gg",
+     "sources": [
+      "RoCodes.gg"
+     ],
+     "sourceUrls": {
+      "RoCodes.gg": "https://rocodes.gg/codes/corsa-legends"
+     },
+     "code": "CHRISTMAS2026",
+     "reward": "",
+     "date": "2026-12-28T15:59:06.663Z",
+     "endsAt": null,
+     "verified": false,
+     "firstSeenAt": "2026-12-28T17:01:50.909Z",
+     "fetchedAt": "2026-12-28T17:01:50.909Z"
+    }
+   ]
+  },
+  "roblox:rogue-demon": {
+   "nama": "Rogue Demon",
+   "slug": "rogue-demon",
+   "pemain": 837,
+   "jenis": "baru",
+   "sejak": "2026-12-28T17:07:05.689Z",
+   "kode": [
+    {
+     "code": "SERPENTISOUT",
+     "reward": "150 Rogue Coins",
+     "baru": true,
+     "s": "e01ba9ee5d",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "150 Rogue Coins",
+      "resmi": []
+     }
+    },
+    {
+     "code": "TWENTY27",
+     "reward": "Rogue Coins",
+     "baru": true,
+     "resmi": true,
+     "s": "7b93caf520",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "Rogue Coins",
+      "resmi": [
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "🚨360K LIKES FOR NEXT CODE! 🚨\nRECENT CODES (PRESS P IN GAME):\nFREEMOVESETS\n350KLIKES\nTWENTY27\n\nInspired by the show, \"Demon Slayer\".\n\nKeybinds for keyboard users can be found on the bottom right corner of the screen.\n\nNote: Some skills are required to be held, aimed, or used with M2.\n\nCONTROLLER BINDS:\nLeft Thumbstick - Navigate interface (when cursor…"
+       }
+      ]
+     }
+    },
+    {
+     "code": "350KLIKES",
+     "reward": "Rogue Coins",
+     "resmi": true,
+     "s": "f8bdb1b214",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg",
+       "Roblox Den"
+      ],
+      "hadiahSumber": "Rogue Coins",
+      "resmi": [
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "🚨360K LIKES FOR NEXT CODE! 🚨\nRECENT CODES (PRESS P IN GAME):\nFREEMOVESETS\n350KLIKES\nTWENTY27\n\nInspired by the show, \"Demon Slayer\".\n\nKeybinds for keyboard users can be found on the bottom right corner of the screen.\n\nNote: Some skills are required to be held, aimed, or used with M2.\n\nCONTROLLER BINDS:\nLeft Thumbstick - Navigate interface (wh…"
+       }
+      ]
+     }
+    }
+   ],
+   "titip": [
+    {
+     "game": "rogue-demon",
+     "gameName": "Rogue Demon",
+     "source": "RoCodes.gg",
+     "sources": [
+      "RoCodes.gg"
+     ],
+     "sourceUrls": {
+      "RoCodes.gg": "https://rocodes.gg/codes/rogue-demon"
+     },
+     "code": "SERPENTISOUT",
+     "reward": "150 Rogue Coins",
+     "date": "2026-12-28T16:02:44.092Z",
+     "endsAt": null,
+     "verified": false,
+     "firstSeenAt": "2026-12-28T17:01:50.909Z",
+     "fetchedAt": "2026-12-28T17:01:50.909Z"
+    },
+    {
+     "code": "TWENTY27",
+     "reward": "Rogue Coins",
+     "firstSeenAt": "2026-12-27T23:01:53.220Z",
+     "resmi": true,
+     "date": "2026-12-27T22:01:59.619Z"
+    }
+   ]
+  },
+  "roblox:anime-expeditions": {
+   "nama": "Anime Expeditions",
+   "slug": "anime-expeditions",
+   "pemain": 719,
+   "jenis": "baru",
+   "sejak": "2026-12-28T17:07:05.689Z",
+   "kode": [
+    {
+     "code": "animeexpectations",
+     "reward": "150 Trait RRs",
+     "baru": true,
+     "s": "ecd9009fd3",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "150 Trait RRs",
+      "resmi": []
+     }
+    },
+    {
+     "code": "Winterbreak",
+     "reward": "150 Trait RRs",
+     "s": "741c20be86",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "150 Trait RRs",
+      "resmi": []
+     }
+    },
+    {
+     "code": "sorryforrestarting",
+     "reward": "200 Trait Crystals",
+     "s": "31163b8cf6",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg",
+       "Roblox Den"
+      ],
+      "hadiahSumber": "200 Trait Crystals",
+      "resmi": []
+     }
+    },
+    {
+     "code": "sevengardens",
+     "reward": "50 Trait Crystals",
+     "s": "54d6e400ca",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg",
+       "Roblox Den"
+      ],
+      "hadiahSumber": "50 Trait Crystals",
+      "resmi": []
+     }
+    },
+    {
+     "code": "levelzero",
+     "reward": "100 Trait Crystals and 2,500 Gems",
+     "s": "05e60dafd8",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg",
+       "Roblox Den"
+      ],
+      "hadiahSumber": "100 Trait Crystals and 2,500 Gems",
+      "resmi": []
+     }
+    },
+    {
+     "code": "happyhalloween",
+     "reward": "750 Candy Corns, 150 Trait Crystals, 20 Equipment Rerolls, 10 Equipment Locks, and 10 Stat Locks",
+     "s": "f348b3bfc2",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg",
+       "Roblox Den"
+      ],
+      "hadiahSumber": "750 Candy Corns, 150 Trait Crystals, 20 Equipment Rerolls, 10 Equipment Locks, and 10 Stat Locks",
+      "resmi": []
+     }
+    }
+   ],
+   "titip": [
+    {
+     "game": "anime-expeditions",
+     "gameName": "Anime Expeditions",
+     "source": "RoCodes.gg",
+     "sources": [
+      "RoCodes.gg"
+     ],
+     "sourceUrls": {
+      "RoCodes.gg": "https://rocodes.gg/codes/anime-expeditions"
+     },
+     "code": "animeexpectations",
+     "reward": "150 Trait RRs",
+     "date": "2026-12-28T16:03:38.436Z",
+     "endsAt": null,
+     "verified": true,
+     "firstSeenAt": "2026-12-28T17:01:50.909Z",
+     "fetchedAt": "2026-12-28T17:01:50.909Z"
+    }
+   ]
+  },
+  "roblox:fish-an-anime-rng": {
+   "nama": "Fish an Anime RNG",
+   "slug": "fish-an-anime-rng",
+   "pemain": 680,
+   "jenis": "baru",
+   "sejak": "2026-12-28T17:07:05.689Z",
+   "kode": [
+    {
+     "code": "Thank you so much",
+     "reward": null,
+     "baru": true,
+     "s": "b6e3586994",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "resmi": []
+     }
+    },
+    {
+     "code": "SACRIFICETREE",
+     "reward": null,
+     "baru": true,
+     "s": "ad70ffbf89",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "resmi": []
+     }
+    },
+    {
+     "code": "Mango",
+     "reward": null,
+     "baru": true,
+     "s": "e7902e4140",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "resmi": []
+     }
+    },
+    {
+     "code": "FLAPPYFROZA",
+     "reward": null,
+     "baru": true,
+     "s": "f28f1a34a7",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "resmi": []
+     }
+    },
+    {
+     "code": "DUSKRA",
+     "reward": null,
+     "baru": true,
+     "s": "dba047b74f",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "resmi": []
+     }
+    },
+    {
+     "code": "Amnesia",
+     "reward": "Amnetic Pack I and 10 Amnetic Coins",
+     "s": "f6adf03599",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg",
+       "Roblox Den"
+      ],
+      "hadiahSumber": "Amnetic Pack I and 10 Amnetic Coins",
+      "resmi": []
+     }
+    },
+    {
+     "code": "20MVISITS",
+     "reward": "5,000 Gems, an Amnetic Pack I, and a Mythical Box",
+     "s": "2f6266976c",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg",
+       "Roblox Den"
+      ],
+      "hadiahSumber": "5,000 Gems, an Amnetic Pack I, and a Mythical Box",
+      "resmi": []
+     }
+    }
+   ],
+   "titip": [
+    {
+     "game": "fish-an-anime-rng",
+     "gameName": "Fish an Anime RNG",
+     "source": "RoCodes.gg",
+     "sources": [
+      "RoCodes.gg"
+     ],
+     "sourceUrls": {
+      "RoCodes.gg": "https://rocodes.gg/codes/fish-an-anime-rng"
+     },
+     "code": "Thank you so much",
+     "reward": "",
+     "date": "2026-12-28T16:04:01.136Z",
+     "endsAt": null,
+     "verified": false,
+     "firstSeenAt": "2026-12-28T17:01:50.909Z",
+     "fetchedAt": "2026-12-28T17:01:50.909Z"
+    },
+    {
+     "game": "fish-an-anime-rng",
+     "gameName": "Fish an Anime RNG",
+     "source": "RoCodes.gg",
+     "sources": [
+      "RoCodes.gg"
+     ],
+     "sourceUrls": {
+      "RoCodes.gg": "https://rocodes.gg/codes/fish-an-anime-rng"
+     },
+     "code": "SACRIFICETREE",
+     "reward": "",
+     "date": "2026-12-28T16:04:00.925Z",
+     "endsAt": null,
+     "verified": false,
+     "firstSeenAt": "2026-12-28T17:01:50.909Z",
+     "fetchedAt": "2026-12-28T17:01:50.909Z"
+    },
+    {
+     "game": "fish-an-anime-rng",
+     "gameName": "Fish an Anime RNG",
+     "source": "RoCodes.gg",
+     "sources": [
+      "RoCodes.gg"
+     ],
+     "sourceUrls": {
+      "RoCodes.gg": "https://rocodes.gg/codes/fish-an-anime-rng"
+     },
+     "code": "Mango",
+     "reward": "",
+     "date": "2026-12-28T16:04:00.766Z",
+     "endsAt": null,
+     "verified": false,
+     "firstSeenAt": "2026-12-28T17:01:50.909Z",
+     "fetchedAt": "2026-12-28T17:01:50.909Z"
+    },
+    {
+     "game": "fish-an-anime-rng",
+     "gameName": "Fish an Anime RNG",
+     "source": "RoCodes.gg",
+     "sources": [
+      "RoCodes.gg"
+     ],
+     "sourceUrls": {
+      "RoCodes.gg": "https://rocodes.gg/codes/fish-an-anime-rng"
+     },
+     "code": "FLAPPYFROZA",
+     "reward": "",
+     "date": "2026-12-28T16:04:00.614Z",
+     "endsAt": null,
+     "verified": false,
+     "firstSeenAt": "2026-12-28T17:01:50.909Z",
+     "fetchedAt": "2026-12-28T17:01:50.909Z"
+    },
+    {
+     "game": "fish-an-anime-rng",
+     "gameName": "Fish an Anime RNG",
+     "source": "RoCodes.gg",
+     "sources": [
+      "RoCodes.gg"
+     ],
+     "sourceUrls": {
+      "RoCodes.gg": "https://rocodes.gg/codes/fish-an-anime-rng"
+     },
+     "code": "DUSKRA",
+     "reward": "",
+     "date": "2026-12-28T16:04:00.388Z",
+     "endsAt": null,
+     "verified": false,
+     "firstSeenAt": "2026-12-28T17:01:50.909Z",
+     "fetchedAt": "2026-12-28T17:01:50.909Z"
     }
    ]
   }
