@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T03:01:25.379Z",
+ "updatedAt": "2026-12-28T03:32:25.710Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -28,11 +28,11 @@
   "1583056298260439101": "1586611602621333596",
   "1583072703068373043": "1586931131826045123",
   "1583100724567609525": "1584285119391338707",
-  "1583708059933614231": "1586417674823536712",
-  "1583710403215630387": "1586705142177210583",
+  "1583708059933614231": "1586945957411692577",
+  "1583710403215630387": "1586944028006551698",
   "1583839939781599292": "1586636845876256868",
   "1584088213268594859": "1586766450658378032",
-  "1584114733475438642": "1586937730082934815",
+  "1584114733475438642": "1586948374886883380",
   "1584467313623699549": "1586294402022641778",
   "1584487925129805874": "1586909465905467433",
   "1584636479571886150": "1586854760211021879",
@@ -42,158 +42,6 @@
   "1586003492919709857": "1586626966075867340"
  },
  "pesan": [
-  {
-   "id": "1584993161439355093",
-   "waktu": "2026-12-22T17:56:38.499Z",
-   "game": "supes",
-   "platform": "roblox",
-   "server": "SUPES",
-   "url": "https://discord.com/channels/1571873730735382548/1574083738915315712/1584993082011689040",
-   "channelAsal": "SUPES #announcements",
-   "kode": [],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "Staff applications are here for those who are interested. Ideally we’ll be looking for around 4-6 new additions to the team. Good luck to all those who are applying Minimum age requirement is 16 though please don’t bother applying if you’re younger than 16. If you do your applica",
-   "ai": true
-  },
-  {
-   "id": "1585002055460978850",
-   "waktu": "2026-12-22T18:31:59.494Z",
-   "game": "supes",
-   "platform": "roblox",
-   "server": "SUPES",
-   "url": "https://discord.com/channels/1571873730735382548/1574083738915315712/1585001978109370612",
-   "channelAsal": "SUPES #announcements",
-   "kode": [],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "@everyone",
-   "ai": true
-  },
-  {
-   "id": "1585006013701038193",
-   "waktu": "2026-12-22T18:36:30.827Z",
-   "game": "adoptme",
-   "platform": "roblox",
-   "server": "Adopt Me!",
-   "url": "https://discord.com/channels/602275027802652673/602277125105385475/1585003116162584739",
-   "channelAsal": "Adopt Me! #announcements",
-   "kode": [],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "## Uplift with a Gift! Spread some joy this Christmas by sending your friends gifts from the Shop! Simply pick a friend, choose an eligible item and include a pre-set personal message with your gift. You can even send gifts to friends who are offline, and they'll be waiting for t",
-   "ai": true
-  },
-  {
-   "id": "1585006123818422325",
-   "waktu": "2026-12-22T18:47:47.219Z",
-   "game": "shinobi-origins",
-   "platform": "roblox",
-   "server": "Shinobi Origins",
-   "url": "https://discord.com/channels/1572328438461890660/1572445218983383040/1585005953156124724",
-   "channelAsal": "Shinobi Origins #codes",
-   "kode": [
-    {
-     "code": "SHUTDOWNAGAIN",
-     "reward": "30 Spins",
-     "endsAt": null
-    }
-   ],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "<@&1573915974573232249> **SHUTDOWNAGAIN - 30 Spins**",
-   "ai": true
-  },
-  {
-   "id": "1585006167149772954",
-   "waktu": "2026-12-22T18:47:40.587Z",
-   "game": "shinobi-origins",
-   "platform": "roblox",
-   "server": "Shinobi Origins",
-   "url": "https://discord.com/channels/1572328438461890660/1572434300400304138/1585005925339766827",
-   "channelAsal": "Shinobi Origins #change-logs",
-   "kode": [],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "# 🩹 SHINOBI ORIGINS ・ UPDATE 1 PATCH 2 -# Mode mastery on your HUD, forms unlock sooner, a stronger Itochi Mangekyou and a tankier Shikaku! ## 🐛 BUG FIXES - 🌀 **Kamui Dimension** takes your **party** again, even inside a safe zone. Players outside your party still stay behind ",
-   "ai": true
-  },
-  {
-   "id": "1585013451854585939",
-   "waktu": "2026-12-22T19:17:35.048000+00:00",
-   "game": "native-southerner",
-   "platform": "roblox",
-   "server": "คนใต้เนทีฟ",
-   "url": "https://discord.com/channels/1570993525959565333/1571175711040077875/1585012616739160086",
-   "channelAsal": "คนใต้เนทีฟ #📢ประกาศ-news-berita",
-   "kode": [],
-   "bahasa": "th",
-   "kandidat": [],
-   "cuplikan": "🚨 **เมื่อสักครู่เราเพิ่งแบนเวฟไปครับ** วันนี้แบนไปแล้ว **กว่า 1,000 ไอดี** ส่วนใหญ่เป็นโปรออโต้ผ่าทุเรียน 📢 แจ้งโปร / ขอตรวจซ้ำ • Reports & appeals 24/7 👉 <#1574424834002395228> ⚠️ **ใครซื้อไอดีต่อหรือจ้างร้านฟาร์ม อ่านตรงนี้นิดนึงครับ** เรื่องจ้างฟาร์ม ทางเกมไม่ได้แบนใครเพราะ"
-  },
-  {
-   "id": "1585019567049277442",
-   "waktu": "2026-12-22T19:41:53.024000+00:00",
-   "game": "wuwa",
-   "platform": "mobile",
-   "server": "Wuthering Waves Official",
-   "url": "https://discord.com/channels/963760374543450182/966212301747261452/1584975334728802497",
-   "channelAsal": "Wuthering Waves Official #server-updates",
-   "kode": [],
-   "gambar": 1,
-   "kanal": "1584636479571886150",
-   "kandidat": [],
-   "cuplikan": "Hello Rovers! We have added the <#1584969522216177885> channel. We encourage sending your returnee codes and/or links in the specified channel. <:NamiponHappy:1446065446993268858>",
-   "ai": true,
-   "gambarSejak": "2026-12-22T19:52:00.482Z",
-   "ocr": {
-    "selesai": true,
-    "versi": 2,
-    "tanpaKode": true,
-    "waktu": "2026-12-22T20:33:49.424Z",
-    "gambar": 1,
-    "jejak": [
-     "Web Event",
-     "Back to Solaris"
-    ]
-   }
-  },
-  {
-   "id": "1585022888921010297",
-   "waktu": "2026-12-22T19:14:15.941Z",
-   "game": "native-southerner",
-   "platform": "roblox",
-   "server": "คนใต้เนทีฟ",
-   "url": "https://discord.com/channels/1570993525959565333/1571175711040077875/1585012616739160086",
-   "channelAsal": "คนใต้เนทีฟ #📢ประกาศ-news-berita",
-   "kode": [],
-   "bahasa": "th",
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "🚨 **เมื่อสักครู่เราเพิ่งแบนเวฟไปครับ** วันนี้แบนไปแล้ว **กว่า 1,000 ไอดี** ส่วนใหญ่เป็นโปรออโต้ผ่าทุเรียน 📢 แจ้งโปร / ขอตรวจซ้ำ • Reports & appeals 24/7 👉 <#1574424834002395228> ⚠️ **ใครซื้อไอดีต่อหรือจ้างร้านฟาร์ม อ่านตรงนี้นิดนึงครับ** เรื่องจ้างฟาร์ม ทางเกมไม่ได้แบนใครเพราะ",
-   "dihapus": true
-  },
-  {
-   "id": "1585030281403043871",
-   "waktu": "2026-12-22T20:24:02.491Z",
-   "game": "grimwilds",
-   "platform": "roblox",
-   "server": "Grimwilds",
-   "url": "https://discord.com/channels/1487106852025270385/1581342366084767794/1585030176402702351",
-   "channelAsal": "Grimwilds #updates",
-   "kode": [],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "## **Bugs/Fixes:** - Multi-hit moves no longer stop when the enemy dies partway through; every hit lands and can still proc - Great Kindling now always finishes its swings, punch and Witchburn tick - Reckless Slashes' leftover slashes are now real hits - Smiting Blow and Final Ju",
-   "ai": true
-  },
   {
    "id": "1585083039409504310",
    "waktu": "2026-12-22T23:54:06.014000+00:00",
@@ -16708,6 +16556,167 @@
    "kandidat": [],
    "cuplikan": "Small QOL: **Elf jobs** now have their own tab and dont interrupt your normal jobs",
    "ai": true
+  },
+  {
+   "id": "1586943788776161314",
+   "waktu": "2026-12-28T03:08:03.234000+00:00",
+   "game": "r1999",
+   "platform": "mobile",
+   "server": "Reverse: 1999",
+   "url": "https://discord.com/channels/928141101846650890/1130791835606982686/1586942021736734952",
+   "channelAsal": "Reverse: 1999 #twitter-feed",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "@Radio News Hey Timekeeper! New tweet has been posted on the Pirate Radio board. Please check it out! [Tweeted](https://twitter.com/Reverse1999_GL/status/2137383038141026570) Beryl's Secret Show Where's Mama? A secret mission, perhaps? Great Matilda must follow, no time for a nap"
+  },
+  {
+   "id": "1586944028006551698",
+   "waktu": "2026-12-28T03:09:00.271000+00:00",
+   "game": "r1999",
+   "platform": "mobile",
+   "server": "Reverse: 1999",
+   "url": "https://discord.com/channels/928141101846650890/1130791835606982686/1586942026463842415",
+   "channelAsal": "Reverse: 1999 #twitter-feed",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "[▻](https://video.twimg.com/amplify_video/2136400966203412480/vid/avc1/720x1280/oTHJVU7JLMLiEAyy.mp4)"
+  },
+  {
+   "id": "1586944541057884266",
+   "waktu": "2026-12-28T03:11:02.592000+00:00",
+   "game": "tlon",
+   "platform": "mobile",
+   "server": "The Legend of Neverland Global",
+   "url": "https://discord.com/channels/961211379472293908/961502735050629120/1586941529333960735",
+   "channelAsal": "The Legend of Neverland Global #🆕▸update-patch-note",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "**[Weekly Patch Note 29/12]** - Fixed the issue where the Team chat channel was unavailable in Wilds Sweep. - Fixed some minor bugs and localization issues."
+  },
+  {
+   "id": "1586945957411692577",
+   "waktu": "2026-12-28T03:16:40.277000+00:00",
+   "game": "tlon",
+   "platform": "mobile",
+   "server": "The Legend of Neverland Global",
+   "url": "https://discord.com/channels/961211379472293908/961501958223577178/1586941069352763512",
+   "channelAsal": "The Legend of Neverland Global #🔝▸official-news",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "🃏 Delphinium is back! 🃏 Event Time: 29/12/2026 05:00 - 1/1/2027 23:59 (server time) To fate and to the world: The Master Thief Delphinium has arrived on the scene. Tonight, what’s being stolen is your future.. ..Huh? Wait, did I just sound way too cool? #delphinium #windy #tlon"
+  },
+  {
+   "id": "1586948155512201217",
+   "waktu": "2026-12-28T02:57:54.457Z",
+   "game": "survive-dr-doom",
+   "platform": "roblox",
+   "server": "Survive Dr. Doom",
+   "url": "https://discord.com/channels/1579728667465224235/1579749191628882000/1586941235380359249",
+   "channelAsal": "Survive Dr. Doom #codes",
+   "kode": [
+    {
+     "code": "15KLIKES",
+     "reward": "3 Lucky Spins",
+     "endsAt": null
+    },
+    {
+     "code": "ODINBROTHERS",
+     "reward": "$5,000 Cash + 2 Lucky Spins + 10 Class Spins + 1 Daily Spin",
+     "endsAt": "2027-01-02T19:00:00.000Z"
+    },
+    {
+     "code": "UPDATE6-15MIN",
+     "reward": "$5,000 Cash + 3 Lucky Spins + 15 Class Spins + 2 Daily Spins",
+     "endsAt": null
+    },
+    {
+     "code": "14KLIKES",
+     "reward": "3 Lucky Spins",
+     "endsAt": null
+    }
+   ],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [
+    {
+     "kode": "15KLIKES",
+     "status": "baru"
+    },
+    {
+     "kode": "ODINBROTHERS",
+     "status": "aktif"
+    },
+    {
+     "kode": "UPDATE6-15MIN",
+     "status": "aktif"
+    },
+    {
+     "kode": "14KLIKES",
+     "status": "aktif"
+    }
+   ],
+   "cuplikan": "<@&1579747315252592731> 🎉 We hit **15,000 likes**! New code: **`15KLIKES`** — 3 Lucky Spins 🔑 ACTIVE CODES **`ODINBROTHERS`** — $5,000 Cash • 2 Lucky Spins • 10 Class Spins • 1 Daily Spin *ends <t:1798916400:R>* **`UPDATE6-15MIN`** — $5,000 Cash • 3 Lucky Spins • 15 Class Spins",
+   "ai": true
+  },
+  {
+   "id": "1586948240564166708",
+   "waktu": "2026-12-28T03:01:01.939Z",
+   "game": "r1999",
+   "platform": "mobile",
+   "server": "Reverse: 1999",
+   "url": "https://discord.com/channels/928141101846650890/1130791835606982686/1586942021736734952",
+   "channelAsal": "Reverse: 1999 #twitter-feed",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "<@&1132507262020227103> Hey Timekeeper! New tweet has been posted on the Pirate Radio board. Please check it out! [Tweeted](https://twitter.com/Reverse1999_GL/status/2137383038141026570) Beryl's Secret Show Where's Mama? A secret mission, perhaps? Great Matilda must follow, no ti",
+   "dihapus": true
+  },
+  {
+   "id": "1586948280741404713",
+   "waktu": "2026-12-28T03:01:03.066Z",
+   "game": "r1999",
+   "platform": "mobile",
+   "server": "Reverse: 1999",
+   "url": "https://discord.com/channels/928141101846650890/1130791835606982686/1586942026463842415",
+   "channelAsal": "Reverse: 1999 #twitter-feed",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "[▻](https://video.twimg.com/amplify_video/2136400966203412480/vid/avc1/720x1280/oTHJVU7JLMLiEAyy.mp4)",
+   "dihapus": true
+  },
+  {
+   "id": "1586948332205645896",
+   "waktu": "2026-12-28T02:57:14.873Z",
+   "game": "tlon",
+   "platform": "mobile",
+   "server": "The Legend of Neverland Global",
+   "url": "https://discord.com/channels/961211379472293908/961501958223577178/1586941069352763512",
+   "channelAsal": "The Legend of Neverland Global #🔝▸official-news",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "🃏 Delphinium is back! 🃏 Event Time: 29/12/2026 05:00 - 1/1/2027 23:59 (server time) To fate and to the world: The Master Thief Delphinium has arrived on the scene. Tonight, what’s being stolen is your future.. ..Huh? Wait, did I just sound way too cool? #delphinium #windy #tlon",
+   "dihapus": true
+  },
+  {
+   "id": "1586948374886883380",
+   "waktu": "2026-12-28T02:59:04.541Z",
+   "game": "tlon",
+   "platform": "mobile",
+   "server": "The Legend of Neverland Global",
+   "url": "https://discord.com/channels/961211379472293908/961502735050629120/1586941529333960735",
+   "channelAsal": "The Legend of Neverland Global #update-patch-note",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "**[Weekly Patch Note 29/12]** - Fixed the issue where the Team chat channel was unavailable in Wilds Sweep. - Fixed some minor bugs and localization issues.",
+   "dihapus": true
   }
  ]
 }

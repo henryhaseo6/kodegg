@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T02:57:51.708Z",
+ "updatedAt": "2026-12-28T03:45:56.188Z",
  "v": 1,
  "versi": 1,
  "temuan": [
@@ -36,42 +36,18 @@
    ]
   },
   {
-   "id": "1586937384115634277",
-   "game": "shinobi-origins",
-   "waktu": "2026-12-27T21:41:37.336Z",
-   "url": "https://discord.com/channels/1572328438461890660/1572407869205385388/1586861639565574205",
+   "id": "1586948155512201217",
+   "game": "survive-dr-doom",
+   "waktu": "2026-12-28T02:57:54.457Z",
+   "url": "https://discord.com/channels/1579728667465224235/1579749191628882000/1586941235380359249",
    "poin": [
     {
-     "no": "mendatang1",
-     "bagian": "Yang akan datang",
-     "teks": "Update besar Tahun Baru, 9 Januari 2027 pukul 04.00 WIB — Jadwalnya mundur dari 28 Desember. Developer bilang mereka menundanya supaya update-nya lebih besar dan lebih matang, tanpa menyebut tanggal di pengumuman itu. Tanggal di sini dari halaman event resminya, yang mencantumkan BIG UPDATE sampai 11 Januari pukul 06.00 WIB. Isinya belum diumumkan.",
+     "no": "lain1",
+     "bagian": "Kapan kode like berikutnya keluar?",
+     "teks": "Developer mengeluarkan kode baru tiap target like tercapai, dan target berikutnya per 27 Desember adalah 15.000 like. Papan kode resminya menulis batas tiap kode: 13KLIKES berakhir di 15.000 like dan 14KLIKES di 16.000 like. Kami membaca jumlah like-nya tiap jam dan mengarsipkan kode yang sudah lewat batas.",
      "jenis": "berubah",
-     "kutipan": "13 NEW BLOODLINES across different rarities, from Common to Mythic!",
-     "alasan": "Catatan bilang isi update besar belum diumumkan, tapi sekarang sudah ada 13 Bloodline baru, elemen baru, mode baru, dan 4 lokasi."
-    }
-   ]
-  },
-  {
-   "id": "1586937331720658955",
-   "game": "ragdoll-soccer",
-   "waktu": "2026-12-28T02:38:17.614Z",
-   "url": "https://discord.com/channels/1567118206815051927/1567261147118440499/1586936299343061064",
-   "poin": [
-    {
-     "no": "angka2.1",
-     "bagian": "Ragdoll Weekend League",
-     "teks": "Format: Tiap klub main 15 pertandingan, atau berhenti begitu kalah.",
-     "jenis": "berubah",
-     "kutipan": "Moving forward, there will be a cap at 30 matches per club, where you will still need to be 15-0 to play beyond 15 matches.",
-     "alasan": "Catatan sekarang bilang klub main 15 pertandingan atau berhenti begitu kalah, tapi pengumuman ini membatasi 30 pertandingan dan boleh lewat 15 kalau 15-0."
-    },
-    {
-     "no": "angka2.3",
-     "bagian": "Ragdoll Weekend League",
-     "teks": "Nilai maksimal: 45 poin, kalau ke-15 pertandingannya menang.",
-     "jenis": "berubah",
-     "kutipan": "Moving forward, there will be a cap at 30 matches per club, where you will still need to be 15-0 to play beyond 15 matches.",
-     "alasan": "Catatan menulis nilai maksimal 45 poin, padahal dengan batas 30 pertandingan dan syarat 15-0, klub bisa dapat poin lebih dari 45."
+     "kutipan": "16,000 likes unlocks a new code.",
+     "alasan": "Catatan menulis target berikutnya 15.000 like, tapi pesan ini bilang 15.000 sudah tercapai dan target berikutnya 16.000 like."
     }
    ]
   }
@@ -866,6 +842,10 @@
   "1586936643078848573": "14258d6c63c1",
   "1586937331720658955": "40c11eec226e",
   "1586937384115634277": "e0808f3ee2c9",
-  "1586937419738124289": "9bcf18bcef96"
+  "1586937419738124289": "9bcf18bcef96",
+  "1586943788776161314": "9239ef24f5f6",
+  "1586948155512201217": "23dfb8c16d2d",
+  "1586945957411692577": "0fb7d137fd06",
+  "1586944541057884266": "2ce747278e88"
  }
 }

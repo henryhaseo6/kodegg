@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T02:58:25.598Z",
+ "updatedAt": "2026-12-28T03:46:24.795Z",
  "v": 1,
  "situs": {
   "voxel-wars": {
@@ -899,7 +899,7 @@
     }
    },
    "faktaPada": "2026-12-27T11:17:53.998Z",
-   "dibaca": "2026-12-28T02:57:45.800Z"
+   "dibaca": "2026-12-28T03:45:52.568Z"
   },
   "native-southerner": {
    "terbit": {
@@ -909,191 +909,283 @@
    "fakta": {
     "Rakit": {
      "Lv1": {
-      "Harga": "Rakit awal, gratis",
-      "Keramba": "1",
-      "Petak kebun": "2"
+      "Price ฿": "Free",
+      "Rebirth": "—",
+      "Cages × fish": "1×10",
+      "Fat fish sell for": "×1.25",
+      "Crab traps": "2",
+      "Veg plots": "2",
+      "Fish feed bag ฿": "150"
      },
      "Lv2": {
-      "Harga": "฿25,000",
-      "Keramba": "2",
-      "Petak kebun": "4"
+      "Price ฿": "25,000",
+      "Rebirth": "—",
+      "Cages × fish": "2×10",
+      "Fat fish sell for": "×1.3",
+      "Crab traps": "3",
+      "Veg plots": "4",
+      "Fish feed bag ฿": "250"
      },
      "Lv3": {
-      "Harga": "฿80,000",
-      "Keramba": "3",
-      "Petak kebun": "6"
+      "Price ฿": "80,000",
+      "Rebirth": "—",
+      "Cages × fish": "3×10",
+      "Fat fish sell for": "×1.4",
+      "Crab traps": "4",
+      "Veg plots": "6",
+      "Fish feed bag ฿": "400"
      },
      "Lv4": {
-      "Harga": "฿500,000",
-      "Keramba": "4",
-      "Petak kebun": "8"
+      "Price ฿": "500,000",
+      "Rebirth": "—",
+      "Cages × fish": "4×10",
+      "Fat fish sell for": "×1.5",
+      "Crab traps": "5",
+      "Veg plots": "8",
+      "Fish feed bag ฿": "700"
      },
      "Lv5": {
-      "Harga": "฿2,000,000",
-      "Keramba": "6",
-      "Petak kebun": "10"
+      "Price ฿": "2M",
+      "Rebirth": "—",
+      "Cages × fish": "6×10",
+      "Fat fish sell for": "×1.6",
+      "Crab traps": "6",
+      "Veg plots": "10",
+      "Fish feed bag ฿": "1,500"
+     },
+     "Lv6": {
+      "Price ฿": "1.35M",
+      "Rebirth": "1",
+      "Cages × fish": "6×12",
+      "Fat fish sell for": "×1.65",
+      "Crab traps": "7",
+      "Veg plots": "11",
+      "Fish feed bag ฿": "2,200"
+     },
+     "Lv7": {
+      "Price ฿": "1.8M",
+      "Rebirth": "2",
+      "Cages × fish": "8×10",
+      "Fat fish sell for": "×1.7",
+      "Crab traps": "8",
+      "Veg plots": "12",
+      "Fish feed bag ฿": "3,000"
+     },
+     "Lv8": {
+      "Price ฿": "2.25M",
+      "Rebirth": "3",
+      "Cages × fish": "8×11",
+      "Fat fish sell for": "×1.75",
+      "Crab traps": "8",
+      "Veg plots": "13",
+      "Fish feed bag ฿": "4,000"
+     },
+     "Lv9": {
+      "Price ฿": "2.9M",
+      "Rebirth": "4",
+      "Cages × fish": "10×10",
+      "Fat fish sell for": "×1.8",
+      "Crab traps": "9",
+      "Veg plots": "14",
+      "Fish feed bag ฿": "5,200"
+     },
+     "Lv10": {
+      "Price ฿": "3.6M",
+      "Rebirth": "5",
+      "Cages × fish": "10×12",
+      "Fat fish sell for": "×1.85",
+      "Crab traps": "10",
+      "Veg plots": "15",
+      "Fish feed bag ฿": "6,500"
+     },
+     "Lv11": {
+      "Price ฿": "5M",
+      "Rebirth": "6",
+      "Cages × fish": "10×12",
+      "Fat fish sell for": "×1.85",
+      "Crab traps": "10",
+      "Veg plots": "15",
+      "Fish feed bag ฿": "6,500"
+     },
+     "Lv12": {
+      "Price ฿": "6.5M",
+      "Rebirth": "7",
+      "Cages × fish": "10×12",
+      "Fat fish sell for": "×1.85",
+      "Crab traps": "10",
+      "Veg plots": "15",
+      "Fish feed bag ฿": "6,500"
+     },
+     "Lv13": {
+      "Price ฿": "8.5M",
+      "Rebirth": "8",
+      "Cages × fish": "10×12",
+      "Fat fish sell for": "×1.85",
+      "Crab traps": "10",
+      "Veg plots": "15",
+      "Fish feed bag ฿": "6,500"
+     },
+     "Lv14": {
+      "Price ฿": "11M",
+      "Rebirth": "9",
+      "Cages × fish": "10×12",
+      "Fat fish sell for": "×1.85",
+      "Crab traps": "10",
+      "Veg plots": "15",
+      "Fish feed bag ฿": "6,500"
+     },
+     "Lv15": {
+      "Price ฿": "14M",
+      "Rebirth": "10",
+      "Cages × fish": "10×12",
+      "Fat fish sell for": "×1.85",
+      "Crab traps": "10",
+      "Veg plots": "15",
+      "Fish feed bag ฿": "6,500"
      }
     },
     "Benih": {
      "Spring onion": {
-      "Tingkat": "Biasa",
-      "Peluang di toko": "100%",
-      "Harga benih": "฿50",
-      "Panen pertama": "12 mnt",
-      "Panen": "Sekali panen",
-      "Hasil per panen": "1.5 kg",
-      "Harga jual": "฿95"
+      "Seed price": "฿50",
+      "First harvest": "12 min",
+      "Harvests": "Single harvest",
+      "Each harvest": "฿143",
+      "Profit an hour": "฿463",
+      "Pays back in": "12 min"
      },
      "Morning glory": {
-      "Tingkat": "Biasa",
-      "Peluang di toko": "100%",
-      "Harga benih": "฿45",
-      "Panen pertama": "10 mnt",
-      "Panen": "Sekali panen",
-      "Hasil per panen": "3.8 kg",
-      "Harga jual": "฿35"
+      "Seed price": "฿45",
+      "First harvest": "10 min",
+      "Harvests": "Single harvest",
+      "Each harvest": "฿133",
+      "Profit an hour": "฿528",
+      "Pays back in": "10 min"
      },
      "Bird's eye chili": {
-      "Tingkat": "Biasa",
-      "Peluang di toko": "100%",
-      "Harga benih": "฿150",
-      "Panen pertama": "15 mnt",
-      "Panen": "8 kali panen · 10 mnt",
-      "Hasil per panen": "0.8 kg",
-      "Harga jual": "฿120"
+      "Seed price": "฿150",
+      "First harvest": "15 min",
+      "Harvests": "8 harvests · 10 min",
+      "Each harvest": "฿96",
+      "Profit an hour": "฿436",
+      "Pays back in": "25 min"
      },
      "Holy basil": {
-      "Tingkat": "Biasa",
-      "Peluang di toko": "100%",
-      "Harga benih": "฿90",
-      "Panen pertama": "12 mnt",
-      "Panen": "6 kali panen · 8 mnt",
-      "Hasil per panen": "1 kg",
-      "Harga jual": "฿70"
+      "Seed price": "฿90",
+      "First harvest": "12 min",
+      "Harvests": "6 harvests · 8 min",
+      "Each harvest": "฿70",
+      "Profit an hour": "฿381",
+      "Pays back in": "20 min"
      },
      "Galangal": {
-      "Tingkat": "Tidak biasa",
-      "Peluang di toko": "60%",
-      "Harga benih": "฿180",
-      "Panen pertama": "25 mnt",
-      "Panen": "Sekali panen",
-      "Hasil per panen": "7 kg",
-      "Harga jual": "฿70"
+      "Seed price": "฿180",
+      "First harvest": "25 min",
+      "Harvests": "Single harvest",
+      "Each harvest": "฿490",
+      "Profit an hour": "฿744",
+      "Pays back in": "25 min"
      },
      "Lemongrass": {
-      "Tingkat": "Tidak biasa",
-      "Peluang di toko": "60%",
-      "Harga benih": "฿1,500",
-      "Panen pertama": "20 mnt",
-      "Panen": "Tanaman permanen · 12 mnt",
-      "Hasil per panen": "2.4 kg",
-      "Harga jual": "฿60"
+      "Seed price": "฿1,500",
+      "First harvest": "20 min",
+      "Harvests": "Permanent plant · 12 min",
+      "Each harvest": "฿144",
+      "Profit an hour": "฿720",
+      "Pays back in": "2 h 13 min"
      },
      "Thai eggplant": {
-      "Tingkat": "Tidak biasa",
-      "Peluang di toko": "60%",
-      "Harga benih": "฿300",
-      "Panen pertama": "18 mnt",
-      "Panen": "6 kali panen · 10 mnt",
-      "Hasil per panen": "3 kg",
-      "Harga jual": "฿55"
+      "Seed price": "฿300",
+      "First harvest": "18 min",
+      "Harvests": "6 harvests · 10 min",
+      "Each harvest": "฿165",
+      "Profit an hour": "฿609",
+      "Pays back in": "28 min"
      },
      "Pennywort": {
-      "Tingkat": "Tidak biasa",
-      "Peluang di toko": "60%",
-      "Harga benih": "฿1,000",
-      "Panen pertama": "10 mnt",
-      "Panen": "Tanaman permanen · 8 mnt",
-      "Hasil per panen": "0.96 kg",
-      "Harga jual": "฿100"
+      "Seed price": "฿1,000",
+      "First harvest": "10 min",
+      "Harvests": "Permanent plant · 8 min",
+      "Each harvest": "฿96",
+      "Profit an hour": "฿720",
+      "Pays back in": "1 h 25 min"
      },
      "Turmeric": {
-      "Tingkat": "Langka",
-      "Peluang di toko": "25%",
-      "Harga benih": "฿320",
-      "Panen pertama": "30 mnt",
-      "Panen": "Sekali panen",
-      "Hasil per panen": "7.5 kg",
-      "Harga jual": "฿130"
+      "Seed price": "฿320",
+      "First harvest": "30 min",
+      "Harvests": "Single harvest",
+      "Each harvest": "฿975",
+      "Profit an hour": "฿1,310",
+      "Pays back in": "30 min"
      },
      "Pea eggplant": {
-      "Tingkat": "Langka",
-      "Peluang di toko": "25%",
-      "Harga benih": "฿600",
-      "Panen pertama": "20 mnt",
-      "Panen": "10 kali panen · 10 mnt",
-      "Hasil per panen": "3 kg",
-      "Harga jual": "฿85"
+      "Seed price": "฿600",
+      "First harvest": "20 min",
+      "Harvests": "10 harvests · 10 min",
+      "Each harvest": "฿255",
+      "Profit an hour": "฿1,064",
+      "Pays back in": "40 min"
      },
      "Wild betel leaf": {
-      "Tingkat": "Langka",
-      "Peluang di toko": "25%",
-      "Harga benih": "฿3,000",
-      "Panen pertama": "15 mnt",
-      "Panen": "Tanaman permanen · 8 mnt",
-      "Hasil per panen": "1.2 kg",
-      "Harga jual": "฿130"
+      "Seed price": "฿3,000",
+      "First harvest": "15 min",
+      "Harvests": "Permanent plant · 8 min",
+      "Each harvest": "฿156",
+      "Profit an hour": "฿1,170",
+      "Pays back in": "2 h 41 min"
      },
      "Vegetable fern": {
-      "Tingkat": "Langka",
-      "Peluang di toko": "25%",
-      "Harga benih": "฿3,000",
-      "Panen pertama": "15 mnt",
-      "Panen": "Tanaman permanen · 8 mnt",
-      "Hasil per panen": "1.6 kg",
-      "Harga jual": "฿110"
+      "Seed price": "฿3,000",
+      "First harvest": "15 min",
+      "Harvests": "Permanent plant · 8 min",
+      "Each harvest": "฿176",
+      "Profit an hour": "฿1,320",
+      "Pays back in": "2 h 23 min"
      },
      "Liang leaves": {
-      "Tingkat": "Epik",
-      "Peluang di toko": "8%",
-      "Harga benih": "฿9,000",
-      "Panen pertama": "30 mnt",
-      "Panen": "Tanaman permanen · 12 mnt",
-      "Hasil per panen": "1.6 kg",
-      "Harga jual": "฿250"
+      "Seed price": "฿9,000",
+      "First harvest": "30 min",
+      "Harvests": "Permanent plant · 12 min",
+      "Each harvest": "฿400",
+      "Profit an hour": "฿2,000",
+      "Pays back in": "4 h 48 min"
      },
      "Kaffir lime": {
-      "Tingkat": "Epik",
-      "Peluang di toko": "8%",
-      "Harga benih": "฿9,500",
-      "Panen pertama": "35 mnt",
-      "Panen": "Tanaman permanen · 15 mnt",
-      "Hasil per panen": "2 kg",
-      "Harga jual": "฿240"
+      "Seed price": "฿9,500",
+      "First harvest": "35 min",
+      "Harvests": "Permanent plant · 15 min",
+      "Each harvest": "฿480",
+      "Profit an hour": "฿1,920",
+      "Pays back in": "5 h 17 min"
      },
      "Pahom leaves": {
-      "Tingkat": "Epik",
-      "Peluang di toko": "8%",
-      "Harga benih": "฿8,000",
-      "Panen pertama": "25 mnt",
-      "Panen": "Tanaman permanen · 10 mnt",
-      "Hasil per panen": "0.96 kg",
-      "Harga jual": "฿350"
+      "Seed price": "฿8,000",
+      "First harvest": "25 min",
+      "Harvests": "Permanent plant · 10 min",
+      "Each harvest": "฿336",
+      "Profit an hour": "฿2,016",
+      "Pays back in": "4 h 13 min"
      },
      "Torch ginger": {
-      "Tingkat": "Legendaris",
-      "Peluang di toko": "2%",
-      "Harga benih": "฿25,000",
-      "Panen pertama": "45 mnt",
-      "Panen": "Tanaman permanen · 15 mnt",
-      "Hasil per panen": "18 bunga",
-      "Harga jual": "฿40"
+      "Seed price": "฿25,000",
+      "First harvest": "45 min",
+      "Harvests": "Permanent plant · 15 min",
+      "Each harvest": "฿720",
+      "Profit an hour": "฿2,640",
+      "Pays back in": "9 h 58 min"
      },
      "Fresh peppercorn": {
-      "Tingkat": "Legendaris",
-      "Peluang di toko": "2%",
-      "Harga benih": "฿26,000",
-      "Panen pertama": "50 mnt",
-      "Panen": "Tanaman permanen · 15 mnt",
-      "Hasil per panen": "2.4 kg",
-      "Harga jual": "฿300"
+      "Seed price": "฿26,000",
+      "First harvest": "50 min",
+      "Harvests": "Permanent plant · 15 min",
+      "Each harvest": "฿720",
+      "Profit an hour": "฿2,640",
+      "Pays back in": "10 h 26 min"
      }
     }
    },
-   "faktaPada": "2026-12-24T15:16:11.299Z",
-   "dibaca": "2026-12-25T15:10:51.072Z",
-   "gagalSejak": "2026-12-25T17:47:30.896Z",
-   "galat": "wiki terbaca tak lengkap (0 dari 22 entri), bentuk halamannya mungkin berubah"
+   "faktaPada": "2026-12-28T03:45:52.568Z",
+   "dibaca": "2026-12-28T03:45:52.568Z",
+   "bentuk": 2
   },
   "adoptme": {
    "terbit": {
