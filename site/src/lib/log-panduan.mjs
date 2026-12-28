@@ -99,6 +99,25 @@ export function logGame(id, c, riwayat, { log = semuaLog()[id] ?? null, jejak = 
   return { terbit: log?.t ?? null, acara: a, revisi: daftar(c.revisi) };
 }
 
+/** Halaman yang bagian barunya bukan halaman topik/class baru. */
+const HAL_TETAP = ["update", "panduan", "event", "hero", "karakter"];
+export const BATAS_BESAR = 10;
+
+/**
+ * Kapan panduannya terakhir berubah BESAR (28 Des 2026, untuk "Panduan terbaru" di beranda): halaman topik atau class
+ * baru, atau sedikitnya BATAS_BESAR baris/bagian ditambah atau diubah sekali jalan. Entri halaman Update tak dihitung.
+ * Belum pernah: waktu catatannya mulai dicatat. Murni.
+ * @param {{ terbit: string|null, acara: object[] }} log  hasil logGame
+ */
+export function ubahBesar({ terbit, acara }) {
+  const besar = ({ h }) => {
+    const isi = Object.entries(h).filter(([k]) => k !== "update");
+    return isi.some(([k, b]) => !HAL_TETAP.includes(k) && b.some((x) => x[0] === "+"))
+      || isi.flatMap(([, b]) => b).reduce((n, x) => n + (x[3]?.length ?? 1), 0) >= BATAS_BESAR;
+  };
+  return acara.find(besar)?.w ?? terbit;
+}
+
 /** Yang ditampilkan di satu halaman, terbaru dulu: [{ w, ket: string|null, isi: [[hal, bagian[]]] }]. Panduan utama memuat halaman topiknya juga. Murni. */
 export function logHalaman({ acara, revisi }, hal, lang, topik = []) {
   const punya = hal === "panduan" ? [hal, ...topik] : [hal], out = new Map();

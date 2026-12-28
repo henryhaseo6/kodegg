@@ -11,6 +11,11 @@ export async function loadUrutanPopuler() {
   try { return (await readJson(CACHE)).game ?? []; } catch { return []; }
 }
 
+/** Urutan game yang panduannya paling banyak dibuka. Selama hitungannya belum ada: urutan game populer. */
+export async function loadUrutanPanduan() {
+  try { const d = await readJson(CACHE); return d.panduan ?? d.game ?? []; } catch { return []; }
+}
+
 /**
  * @param {string[]} urutan  ["roblox/fisch", "game/genshin-impact", …] dari pengunjung
  * @param {Map<string, object>} game  path → kartu game yang layak tampil (punya kode aktif)

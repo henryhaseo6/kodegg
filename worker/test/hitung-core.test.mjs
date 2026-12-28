@@ -3,7 +3,7 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import { DatabaseSync } from "node:sqlite";
 import { readFileSync } from "node:fs";
-import { saring, catat, pastikanSkema, rapikanCari, MAKS_EVENT, MAKS_KUNCI, JENIS_GAME, urutanPopuler } from "../src/hitung-core.mjs";
+import { saring, catat, pastikanSkema, rapikanCari, MAKS_EVENT, MAKS_KUNCI, JENIS_GAME, urutanPopuler, urutanPanduan } from "../src/hitung-core.mjs";
 import { namaSumber, kodeNegara } from "../src/sumber-kunjungan.mjs";
 import { onRequestGet, onRequestPost } from "../../functions/api/hitung.js";
 import { bacaUrutan } from "../src/populer.mjs";
@@ -232,6 +232,20 @@ test("game populer: dibuka + diklik dari pencarian 7 hari terakhir; salin cuma p
   assert.deepEqual(await urutanPopuler(db, NOW, { maks: 1 }), ["roblox/fisch"]);
 });
 
+test("panduan terpopuler: panduan yang dibuka 7 hari terakhir; 'buka' cuma pengisi sebelum 'panduan' dicatat", async () => {
+  const db = d1();
+  await pastikanSkema(db);
+  const isiBaris = db.raw.prepare("INSERT INTO hitung (hari, jenis, kunci, n) VALUES (?, ?, ?, ?)");
+  const h = (n) => new Date(NOW - n * 864e5 + 7 * 36e5).toISOString().slice(0, 10);
+  isiBaris.run(h(3), "buka", "roblox/fisch", 9);
+  assert.deepEqual(await urutanPanduan(db, NOW), ["roblox/fisch"], "belum ada hitungan panduan: dari halaman gamenya");
+  isiBaris.run(h(2), "panduan", "roblox/grimwilds", 10);
+  isiBaris.run(h(1), "panduan", "roblox/fisch", 2);
+  isiBaris.run(h(1), "buka", "roblox/rivals", 99); // sesudah "panduan" ada, halaman lain tak dihitung lagi
+  isiBaris.run(h(20), "buka", "roblox/evade", 500); // terlalu lama
+  assert.deepEqual(await urutanPanduan(db, NOW), ["roblox/fisch", "roblox/grimwilds"]);
+});
+
 test("saring: 'buka' hanya path halaman game", () => {
   assert.deepEqual([...(saring([["buka", "roblox/fisch"], ["buka", "semua:roblox/fisch"], ["buka", "roblox/fisch/panduan"]]) ?? [])].length, 1);
 });
@@ -248,7 +262,7 @@ test("GET /api/hitung?populer=1: hanya urutannya, tanpa angka; selain itu ditola
     await pastikanSkema(env.DB);
     env.DB.raw.prepare("INSERT INTO hitung (hari, jenis, kunci, n) VALUES (?, 'buka', 'roblox/fisch', 7)").run(new Date(Date.now() + 7 * 36e5).toISOString().slice(0, 10));
     const r = await minta("?populer=1");
-    assert.deepEqual(await r.json(), { ok: true, game: ["roblox/fisch"] });
+    assert.deepEqual(await r.json(), { ok: true, game: ["roblox/fisch"], panduan: ["roblox/fisch"] });
     assert.equal(simpan.size, 1);
   } finally {
     globalThis.caches = lama;
@@ -259,6 +273,8 @@ test("bacaUrutan: path tak sah & kembar dibuang; terlalu sedikit → tak dipakai
   const game = ["roblox/a", "roblox/b", "roblox/a", "../x", 5, "game/c", "game/d", "roblox/e"];
   assert.deepEqual(bacaUrutan({ ok: true, game }), ["roblox/a", "roblox/b", "game/c", "game/d", "roblox/e"]);
   assert.equal(bacaUrutan({ ok: true, game: ["roblox/a"] }), null);
+  assert.equal(bacaUrutan({ ok: true, game }, 5, "panduan"), null, "jawaban lama tanpa urutan panduan");
+  assert.equal(bacaUrutan({ ok: true, game, panduan: game }, 5, "panduan").length, 5);
   assert.equal(bacaUrutan({ ok: false, game }), null);
   assert.equal(bacaUrutan(null), null);
 });

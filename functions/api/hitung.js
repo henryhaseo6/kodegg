@@ -10,9 +10,10 @@
 //   sini dari Cloudflare, jadi yang tersimpan "google>US" (sumber-kunjungan.mjs).
 //   → { ok, n } (n = kejadian yang tercatat; kejadian tak sah dibuang diam-diam)
 //   GET /api/hitung?populer=1 → { ok, game: ["roblox/fisch", …] } urutan game yang paling banyak
-//   dibuka & dicari 7 hari terakhir, TANPA angkanya (dibaca bot: worker/baca-populer.mjs)
+//   dibuka & dicari 7 hari terakhir, dan `panduan`: urutan game yang panduannya paling banyak
+//   dibuka. TANPA angkanya (dibaca bot: worker/baca-populer.mjs)
 
-import { pastikanSkema, catat, saring, urutanPopuler, JENIS_GAME } from "../../worker/src/hitung-core.mjs";
+import { pastikanSkema, catat, saring, urutanPopuler, urutanPanduan, JENIS_GAME } from "../../worker/src/hitung-core.mjs";
 import { gameSah } from "../../worker/src/laporan-core.mjs";
 import { muatIndeks, tolakLintasSitus } from "../../worker/src/cf-bersama.mjs";
 
@@ -26,7 +27,8 @@ export async function onRequestGet({ request, env }) {
   const ada = await caches.default.match(kunci);
   if (ada) return ada;
   await pastikanSkema(env.DB);
-  const res = jawab({ ok: true, game: await urutanPopuler(env.DB) });
+  const [game, panduan] = await Promise.all([urutanPopuler(env.DB), urutanPanduan(env.DB)]);
+  const res = jawab({ ok: true, game, panduan });
   res.headers.set("cache-control", "public, max-age=1800");
   await caches.default.put(kunci, res.clone());
   return res;
