@@ -7292,3 +7292,21 @@ Kode:
 - **WORM** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
 Catatan AI: Kode WORM disebut setelah label 'Code:'. Hadiah tidak disebut spesifik, hanya 'FREE reward' untuk like dan join group.
 
+## 2026-12-28 10:06 UTC — API (claude-haiku-5-5)
+Dibaca 2 deskripsi · 2 kode · 1 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **WELCOME** · dont-get-kicked — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### dont-get-kicked · 0 pemain
+Versi 2026-12-28 10:01 UTC · game baru dipantau / potret pertama
+Kode:
+- BARU · **WELCOME** — hadiah: free money — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### Penny to Billionaire · 1403 pemain · [deskripsi](https://www.roblox.com/games/119574272971260/)
+Versi 2026-12-28 10:01 UTC · berubah +1/−0 baris
+  + `Fair play: auto-clickers get a warning, then a 24-hour ban, then a permanent ban.`
+Kode:
+- **LAUNCH** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+Catatan AI: Kode LAUNCH tidak menyebut hadiah, jadi hadiah dikosongkan.
+

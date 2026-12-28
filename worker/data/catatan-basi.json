@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T09:12:48.242Z",
+ "updatedAt": "2026-12-28T10:06:59.216Z",
  "v": 1,
  "versi": 1,
  "temuan": [
@@ -32,6 +32,26 @@
      "jenis": "berubah",
      "kutipan": "NTE V1.6 \"Crimson Vows and Final Bows\" launches December 23 with new Limited S-Class Characters #Nitsa & #Ellie",
      "alasan": "Catatan bilang board Ellie mulai 13 Januari, tapi pengumuman bilang Ellie rilis bareng v1.6 pada 23 Desember."
+    }
+   ]
+  },
+  {
+   "id": "1587049082558664689",
+   "game": "wos",
+   "waktu": "2026-12-28T10:06:27.228Z",
+   "url": "https://whiteoutsurvival.wiki",
+   "situs": "whiteoutsurvival.wiki",
+   "poin": [
+    {
+     "no": "halaman:baru",
+     "bagian": "Halaman baru",
+     "jenis": "tambahan",
+     "rincian": [
+      "Hero Aurora",
+      "Hero Balor",
+      "Hero Luca"
+     ],
+     "catatan": []
     }
    ]
   }
@@ -851,6 +871,12 @@
   "1587019049718780035": "57ecce0930f1",
   "1587026461259206787": "cfb65ff8d06c",
   "1587026489533145252": "0a20284860e4",
-  "1587026519786524723": "59266ff631b6"
+  "1587026519786524723": "59266ff631b6",
+  "1587047253602869399": "43d988199676",
+  "1587045698858393612": "5a9798b58209",
+  "1587041531100008531": "d194246d44ce",
+  "1587047096287236220": "3cd2b7a4d0d3",
+  "1587041093986549831": "8d9574fa6f9d",
+  "1587047146761486381": "fabf0a74a209"
  }
 }

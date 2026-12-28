@@ -1,9 +1,13 @@
 {
- "updatedAt": "2026-12-28T09:05:28.197Z",
+ "updatedAt": "2026-12-28T10:05:24.002Z",
  "v": 1,
  "grup": {
   "2650756": {
    "baca": "2026-12-28T08:23:05.219Z"
+  },
+  "2764998": {
+   "baca": "2026-12-28T10:01:30.531Z",
+   "akhir": "2026-10-26T16:02:25.101Z"
   },
   "3059674": {
    "baca": "2026-12-28T08:23:05.219Z",
@@ -24,6 +28,13 @@
   "4217910": {
    "baca": "2026-12-28T08:23:05.219Z"
   },
+  "4328109": {
+   "baca": "2026-12-28T10:01:30.531Z",
+   "lain": [],
+   "nama": [],
+   "daftarPada": "2026-12-28T10:01:30.531Z",
+   "akhir": "2026-12-23T20:43:33.872Z"
+  },
   "4430841": {
    "baca": "2026-12-28T09:01:36.791Z",
    "akhir": "2026-11-29T01:20:18.087Z"
@@ -31,6 +42,13 @@
   "4467593": {
    "baca": "2026-12-28T09:01:36.791Z",
    "akhir": "2026-11-16T10:08:29.657Z"
+  },
+  "4484634": {
+   "baca": "2026-12-28T10:01:30.531Z",
+   "lain": [],
+   "nama": [],
+   "daftarPada": "2026-12-28T10:01:30.531Z",
+   "akhir": "2026-12-24T22:27:53.521Z"
   },
   "4491593": {
    "baca": "2026-12-28T08:23:05.219Z",
@@ -67,6 +85,9 @@
   "4698921": {
    "baca": "2026-12-28T08:23:05.219Z",
    "akhir": "2026-09-13T04:17:36.461Z"
+  },
+  "5307876": {
+   "baca": "2026-12-28T10:01:30.531Z"
   },
   "5499489": {
    "baca": "2026-12-28T09:01:36.791Z",
@@ -106,6 +127,15 @@
    "daftarPada": "2026-12-28T08:23:05.219Z",
    "akhir": "2026-12-24T16:49:24.449Z"
   },
+  "5819563": {
+   "baca": "2026-12-28T10:01:30.531Z",
+   "lain": [],
+   "nama": [
+    "Asylum Life Quality Assurance"
+   ],
+   "daftarPada": "2026-12-28T10:01:30.531Z",
+   "akhir": "2026-12-23T22:43:14.802Z"
+  },
   "5986638": {
    "baca": "2026-12-28T09:01:36.791Z",
    "lain": [
@@ -129,6 +159,10 @@
    "baca": "2026-12-28T08:23:05.219Z",
    "tertutup": true
   },
+  "12851171": {
+   "baca": "2026-12-28T10:01:30.531Z",
+   "akhir": "2026-12-18T22:00:49.978Z"
+  },
   "13632331": {
    "baca": "2026-12-28T08:23:05.219Z",
    "lain": [],
@@ -143,6 +177,22 @@
   "14733518": {
    "baca": "2026-12-28T08:23:05.219Z",
    "akhir": "2026-12-12T19:04:58.181Z"
+  },
+  "15128542": {
+   "baca": "2026-12-28T10:01:30.531Z",
+   "lain": [],
+   "nama": [],
+   "daftarPada": "2026-12-28T10:01:30.531Z",
+   "akhir": "2026-12-23T05:50:06.784Z"
+  },
+  "15286501": {
+   "baca": "2026-12-28T10:01:30.531Z",
+   "lain": [],
+   "nama": [
+    "Carolina Leaners Testing Environment"
+   ],
+   "daftarPada": "2026-12-28T10:01:30.531Z",
+   "akhir": "2026-12-26T02:46:27.437Z"
   },
   "15557357": {
    "baca": "2026-12-28T09:01:36.791Z"
@@ -161,6 +211,9 @@
    "daftarPada": "2026-12-28T09:01:36.791Z",
    "akhir": "2026-12-24T18:28:03.362Z"
   },
+  "17140361": {
+   "baca": "2026-12-28T10:01:30.531Z"
+  },
   "32004490": {
    "baca": "2026-12-28T09:01:36.791Z",
    "lain": [],
@@ -171,6 +224,13 @@
   "32333865": {
    "baca": "2026-12-28T09:01:36.791Z",
    "akhir": "2026-12-20T06:45:18.895Z"
+  },
+  "32943081": {
+   "baca": "2026-12-28T10:01:30.531Z",
+   "lain": [],
+   "nama": [],
+   "daftarPada": "2026-12-28T10:01:30.531Z",
+   "akhir": "2026-12-25T16:54:12.392Z"
   },
   "33493300": {
    "baca": "2026-12-28T09:01:36.791Z",
@@ -193,9 +253,26 @@
    "baca": "2026-12-28T08:23:05.219Z",
    "akhir": "2026-03-06T09:45:57.893Z"
   },
+  "34481840": {
+   "baca": "2026-12-28T10:01:30.531Z",
+   "lain": [
+    "Dinosaur Life",
+    "[🦧] Jungle Life"
+   ],
+   "nama": [
+    "Dinosaur Life",
+    "[🦧] Jungle Life"
+   ],
+   "daftarPada": "2026-12-28T10:01:30.531Z",
+   "akhir": "2026-12-25T15:55:15.354Z"
+  },
   "34492682": {
    "baca": "2026-12-28T09:01:36.791Z",
    "akhir": "2026-12-05T12:03:34.834Z"
+  },
+  "34736529": {
+   "baca": "2026-12-28T10:01:30.531Z",
+   "akhir": "2026-07-09T17:49:35.019Z"
   },
   "34791999": {
    "baca": "2026-12-28T08:23:05.219Z"
@@ -218,6 +295,12 @@
    "baca": "2026-12-28T09:01:36.791Z",
    "akhir": "2026-02-07T13:39:29.715Z"
   },
+  "35558055": {
+   "baca": "2026-12-28T10:01:30.531Z"
+  },
+  "35562865": {
+   "baca": "2026-12-28T10:01:30.531Z"
+  },
   "35826879": {
    "baca": "2026-12-28T08:23:05.219Z"
   },
@@ -235,6 +318,13 @@
    "baca": "2026-12-28T08:23:05.219Z",
    "akhir": "2026-12-19T22:29:15.337Z"
   },
+  "84540135": {
+   "baca": "2026-12-28T10:01:30.531Z",
+   "lain": [],
+   "nama": [],
+   "daftarPada": "2026-12-28T10:01:30.531Z",
+   "akhir": "2026-12-22T06:21:32.578Z"
+  },
   "91978004": {
    "baca": "2026-12-28T09:01:36.791Z",
    "akhir": "2026-10-27T14:29:44.486Z"
@@ -243,12 +333,37 @@
    "baca": "2026-12-28T09:01:36.791Z",
    "akhir": "2026-08-07T21:52:30.210Z"
   },
+  "103629467": {
+   "baca": "2026-12-28T10:01:30.531Z"
+  },
+  "131765466": {
+   "baca": "2026-12-28T10:01:30.531Z",
+   "akhir": "2026-11-07T21:19:26.468Z"
+  },
+  "138882555": {
+   "baca": "2026-12-28T10:01:30.531Z",
+   "akhir": "2026-12-20T00:34:06.549Z"
+  },
+  "150958400": {
+   "baca": "2026-12-28T10:01:30.531Z",
+   "lain": [],
+   "nama": [],
+   "daftarPada": "2026-12-28T10:01:30.531Z",
+   "akhir": "2026-12-26T12:00:55.508Z"
+  },
   "177149320": {
    "baca": "2026-12-28T09:01:36.791Z",
    "lain": [],
    "nama": [],
    "daftarPada": "2026-12-28T09:01:36.791Z",
    "akhir": "2026-12-24T17:04:34.577Z"
+  },
+  "181417342": {
+   "baca": "2026-12-28T10:01:30.531Z",
+   "lain": [],
+   "nama": [],
+   "daftarPada": "2026-12-28T10:01:30.531Z",
+   "akhir": "2026-12-26T16:37:41.788Z"
   },
   "202809692": {
    "baca": "2026-12-28T09:01:36.791Z",
@@ -290,6 +405,24 @@
    "daftarPada": "2026-12-28T08:23:05.219Z",
    "akhir": "2026-12-25T18:34:07.582Z"
   },
+  "373173523": {
+   "baca": "2026-12-28T10:01:30.531Z",
+   "lain": [],
+   "nama": [
+    "[BETA] Jujutsu Battles"
+   ],
+   "daftarPada": "2026-12-28T10:01:30.531Z",
+   "akhir": "2026-12-25T09:22:12.733Z"
+  },
+  "384199583": {
+   "baca": "2026-12-28T10:01:30.531Z",
+   "lain": [],
+   "nama": [
+    "[W2🔥] +1 Firepower Per Click"
+   ],
+   "daftarPada": "2026-12-28T10:01:30.531Z",
+   "akhir": "2026-12-25T20:01:12.297Z"
+  },
   "416091513": {
    "baca": "2026-12-28T09:01:36.791Z",
    "lain": [],
@@ -301,9 +434,20 @@
    "baca": "2026-12-28T08:23:05.219Z",
    "akhir": "2026-11-14T18:30:40.329Z"
   },
+  "446405201": {
+   "baca": "2026-12-28T10:01:30.531Z",
+   "lain": [],
+   "nama": [],
+   "daftarPada": "2026-12-28T10:01:30.531Z",
+   "akhir": "2026-12-24T14:41:07.054Z"
+  },
   "467584410": {
    "baca": "2026-12-28T09:01:36.791Z",
    "akhir": "2026-12-08T02:17:25.095Z"
+  },
+  "488270457": {
+   "baca": "2026-12-28T10:01:30.531Z",
+   "akhir": "2026-12-02T07:52:28.972Z"
   },
   "502476408": {
    "baca": "2026-12-28T08:23:05.219Z",
@@ -335,11 +479,32 @@
    "daftarPada": "2026-12-28T09:01:36.791Z",
    "akhir": "2026-12-23T18:45:59.264Z"
   },
+  "611551889": {
+   "baca": "2026-12-28T10:01:30.531Z"
+  },
   "652039724": {
    "baca": "2026-12-28T09:01:36.791Z"
   },
+  "664494600": {
+   "baca": "2026-12-28T10:01:30.531Z",
+   "lain": [],
+   "nama": [],
+   "daftarPada": "2026-12-28T10:01:30.531Z",
+   "akhir": "2026-12-25T15:39:13.637Z"
+  },
+  "675425213": {
+   "baca": "2026-12-28T10:01:30.531Z",
+   "akhir": "2026-11-11T09:32:53.367Z"
+  },
+  "708463589": {
+   "baca": "2026-12-28T10:01:30.531Z"
+  },
+  "723016792": {
+   "baca": "2026-12-28T10:01:30.531Z",
+   "akhir": "2026-09-30T03:24:10.050Z"
+  },
   "787941224": {
-   "baca": "2026-12-28T08:23:05.219Z",
+   "baca": "2026-12-28T10:01:30.531Z",
    "lain": [],
    "nama": [
     "Steal & Collect Dragons"
@@ -352,6 +517,13 @@
   },
   "829542496": {
    "baca": "2026-12-28T08:23:05.219Z"
+  },
+  "886777899": {
+   "baca": "2026-12-28T10:01:30.531Z",
+   "lain": [],
+   "nama": [],
+   "daftarPada": "2026-12-28T10:01:30.531Z",
+   "akhir": "2026-12-25T20:19:29.868Z"
   },
   "900029013": {
    "baca": "2026-12-28T08:23:05.219Z",
@@ -370,6 +542,9 @@
   "928258378": {
    "baca": "2026-12-28T08:23:05.219Z",
    "akhir": "2026-12-19T19:46:24.434Z"
+  },
+  "967343167": {
+   "baca": "2026-12-28T10:01:30.531Z"
   },
   "982021085": {
    "baca": "2026-12-28T09:01:36.791Z",
@@ -397,12 +572,23 @@
    "daftarPada": "2026-12-28T09:01:36.791Z",
    "akhir": "2026-12-25T04:02:52.815Z"
   },
+  "1026301506": {
+   "baca": "2026-12-28T10:01:30.531Z",
+   "akhir": "2026-12-20T02:30:36.009Z"
+  },
+  "1046524169": {
+   "baca": "2026-12-28T10:01:30.531Z",
+   "akhir": "2026-11-18T13:51:36.726Z"
+  },
   "1102401090": {
    "baca": "2026-12-28T08:23:05.219Z",
    "akhir": "2026-12-13T10:47:57.360Z"
   },
   "1110932852": {
    "baca": "2026-12-28T09:01:36.791Z"
+  },
+  "1111201510": {
+   "baca": "2026-12-28T10:01:30.531Z"
   }
  },
  "pesan": [
@@ -420,6 +606,32 @@
     "kode": []
    },
    "teks": "MORE PET SLOTS!\nYou may now purchase extra slots to equip pets!\nPLAY NOW: https://www.roblox.com/games/91619100760084/1-Heat-a-Knife"
+  },
+  {
+   "p": {
+    "id": "1586111592989368068",
+    "waktu": "2026-12-25T20:01:12.297Z",
+    "game": "1-huss-per-click",
+    "platform": "roblox",
+    "server": "[W3🎄] +1 Huss Per Click (grup Roblox)",
+    "situs": true,
+    "grup": true,
+    "url": "https://www.roblox.com/communities/384199583/x#!/announcements/4d753fca-4b9e-47ae-a41f-33d848fbc47f",
+    "cuplikan": "WORLD 3 IS OUT!!! 🎄UPDATE 5!!! WORLD 3 IS OUT! What's new: ❄️WORLD 3! A whole new winter world with new stages, new balls and new AFK courts! Fight your way to the final boss... GRANDPA HUSS! 🐾NEW PETS AND EGGS! Hatch winter pets from the new Present Egg! Get Huss Lion, Huss Gorilla and BUFF HUSS ",
+    "kode": [
+     {
+      "code": "3MIL",
+      "reward": "2x Wins Potion",
+      "endsAt": null
+     },
+     {
+      "code": "4MIL",
+      "reward": "2x Huss Potion",
+      "endsAt": null
+     }
+    ]
+   },
+   "teks": "WORLD 3 IS OUT!!!\n🎄UPDATE 5!!!\n\nWORLD 3 IS OUT!\n\nWhat's new:\n\n❄️WORLD 3!\nA whole new winter world with new stages, new balls and new AFK courts!\nFight your way to the final boss... GRANDPA HUSS!\n\n🐾NEW PETS AND EGGS!\nHatch winter pets from the new Present Egg!\nGet Huss Lion, Huss Gorilla and BUFF HUSS from the Golden Huss Egg!\n\n👾LIMITED ITEMS!\nThe Glitch Ball skin and the Glitch Dragon pet are here! Only 500 of each, so be quick!\n\n🎁NEW CODES!\nXMAS = limited Merry Hussmas title!\n3MIL = 2x Wins Potion\n4MIL = 2x Huss Potion\nRedeem them in the Settings menu!\n\nLESS LAG!\nIs your game lagging? Turn on Low Performance Mode in Settings!\n\n❤️Thanks for playing and Merry Hussmas everyone! See you in World 3!"
   },
   {
    "p": {
@@ -441,6 +653,36 @@
     ]
    },
    "teks": "CHRISTMAS EVENT PART 5 IS OUT!\n🎁 CHRISTMAS EVENT PART FIVE IS OUT! 🎁\n\n🏔️ New Festive Heights Map!\n🥚 New Festive Map Egg!\n🐶 New Festive Heights Pets!\n🦄 New Ultra Surprise Dominus!\n🪢 New Tug of War!\n👹 New Festive Heights Bosses!\n🎡 Festive Fortune Wheel!\n🔑 Gingerbread Chest!\n🃏 New Hourly Playtime Cards!\n🏆 New Leaderboards!\n\n🔥 New Festive Heights Endless Pack!\n🎁 New Festive Bundle!\n💰 BIG SALE in Store!\n\n⚔️ Easier Christmas Bosses!\n🍀 More Players Online = More Luck!\n🐛 And MANY Bug Fixes!\n\n🔓 Beat Noel Guard in Krampus Castle to unlock Festive Heights!\n\n💪 Use code \"xmaseventrip\" for a 3x Stat Boost for 3 days!"
+  },
+  {
+   "p": {
+    "id": "1585427596400494900",
+    "waktu": "2026-12-23T22:43:14.802Z",
+    "game": "asylum-life",
+    "platform": "roblox",
+    "server": "[2X EXP] Asylum Life 🔊 (grup Roblox)",
+    "situs": true,
+    "grup": true,
+    "url": "https://www.roblox.com/communities/5819563/x#!/announcements/8370c3f8-e9d8-4b19-9293-82477afbfcb0",
+    "cuplikan": "[UPD] ANOMALOUS SANTA BOSS FIGHT, EXCLUSIVE REWARDS, CHRISTMAS QUESTS & MORE BOSS FIGHT: ANOMALOUS SANTA Anomalous Santa and his elves are rising up, and the asylum needs YOU to stop them! Staff teams earn a unique Ignotus morph for the duration of the event! Team up for our first-ever co-op event P",
+    "kode": []
+   },
+   "teks": "[UPD] ANOMALOUS SANTA BOSS FIGHT, EXCLUSIVE REWARDS, CHRISTMAS QUESTS & MORE\nBOSS FIGHT: ANOMALOUS SANTA\nAnomalous Santa and his elves are rising up, and the asylum needs YOU to stop them!\nStaff teams earn a unique Ignotus morph for the duration of the event!\nTeam up for our first-ever co-op event\nPhase 1: Santa is invincible and floods the asylum with elves – take down his minibosses to break through\nPhase 2: Santa stops hiding behind his elves and starts fighting back\nHas a chance to occur randomly!\n\nEXCLUSIVE REWARDS\nEveryone who takes part receives exclusive limited-time rewards, including boosters, new skins, and titles\nDealing more damage gives you a higher chance of obtaining rare skins!\nThe player who deals the most damage earns a special title and a skin!\n\nFIXES & IMPROVEMENTS\nFixed an issue where having your limbs removed could falsely kick you from the game\nFixed an issue where limbs weren't properly removed\nFixed an issue where voltbolt could heal anomalies\nConsole/mobile lock-on now works on NPCs\nPlus many more!"
+  },
+  {
+   "p": {
+    "id": "1586213578078900665",
+    "waktu": "2026-12-26T02:46:27.437Z",
+    "game": "carolina-leaners",
+    "platform": "roblox",
+    "server": "🎁MAP UPD | Carolina Leaners (grup Roblox)",
+    "situs": true,
+    "grup": true,
+    "url": "https://www.roblox.com/communities/15286501/x#!/announcements/79181033-7010-46f5-817c-49853940ff3f",
+    "cuplikan": "NEW UPDATE IS LIVE! NEW CAROLINA LEANERS UPDATE IS LIVE GO PLAY TODAY https://www.roblox.com/games/118580801709155/5-MINS-Carolina-Leaners?tab=game-instances",
+    "kode": []
+   },
+   "teks": "NEW UPDATE IS LIVE!\nNEW CAROLINA LEANERS UPDATE IS LIVE\n\nGO PLAY TODAY\n\nhttps://www.roblox.com/games/118580801709155/5-MINS-Carolina-Leaners?tab=game-instances"
   },
   {
    "p": {
@@ -623,6 +865,21 @@
   },
   {
    "p": {
+    "id": "1585397477396231245",
+    "waktu": "2026-12-23T20:43:33.872Z",
+    "game": "emergency-response-liberty-county",
+    "platform": "roblox",
+    "server": "[🎄] Emergency Response: Liberty County (grup Roblox)",
+    "situs": true,
+    "grup": true,
+    "url": "https://www.roblox.com/communities/4328109/x#!/announcements/30df1785-5231-43ce-a11c-2e574bc113cf",
+    "cuplikan": "🎄 HOLIDAY UPDATE is out! 🎄 HOLIDAY UPDATE! 🎅 Santa is in Liberty County dropping presents around the map! 🛷 Go sledding at the new resort in High Rock Park! 🎄 Get a job at Mills Family Tree Farm! Chop trees, deliver them, and earn money! 🚨 Check out the drive-thru holiday light show at Maple V",
+    "kode": []
+   },
+   "teks": "🎄 HOLIDAY UPDATE is out!\n🎄 HOLIDAY UPDATE!\n\n🎅 Santa is in Liberty County dropping presents around the map!\n🛷 Go sledding at the new resort in High Rock Park!\n🎄 Get a job at Mills Family Tree Farm! Chop trees, deliver them, and earn money!\n🚨 Check out the drive-thru holiday light show at Maple Valley farm!\n🛻 Drive the 1956 Falcon Advance 100 Holiday Edition. It's BACK until New Year's!\n🚓 Just like years prior, wreaths can be equipped on emergency vehicles!\n\n🛠️ Other Changes\nQuick radio will show PURSUIT button during pursuits. Use it to radio your location and show the pursuit on the map.\nLoads of bug fixes!"
+  },
+  {
+   "p": {
     "id": "1586492491049101501",
     "waktu": "2026-12-26T21:14:45.471Z",
     "game": "gakuran",
@@ -635,6 +892,36 @@
     "kode": []
    },
    "teks": "GAKUMAS PART 2 IS OUT\nthe second half of the christmas update is out now\nGAKURAN WRAPPED: ur whole year at gakuran as a film, starring u\nultra rare accessories. one of them are one in a million\n2 limited styles: SANTA & GRINCH. be nice or be naughty, he's writing it down\n3 limited christmas uniforms\npresent heist, present swap, snow huts & snowstorms\nnew year at the shrine: ring the bell, light sparklers, play hanetsuki\ndorms: second floor, roommates, pillow fights & be a fish\nbasketball: 13 new traits, 3 shot meters & 16 score effects\n9 new songs\nbalance changes on most fighting styles\nsanta, grinch & the christmas uniforms are gone after january 9th. if u get one u keep it\nfull update log is in the game. see u at school"
+  },
+  {
+   "p": {
+    "id": "1586045664151165811",
+    "waktu": "2026-12-25T15:39:13.637Z",
+    "game": "hyper-goal",
+    "platform": "roblox",
+    "server": "Hyper Goal (grup Roblox)",
+    "situs": true,
+    "grup": true,
+    "url": "https://www.roblox.com/communities/664494600/x#!/announcements/42af4c27-8715-4db1-828f-fc94eaac8b92",
+    "cuplikan": "MASSIVE UPDATE TODAY 8PM This one will be huge, implemented all community feedback, added a ton of QOL and improved the entire game MASSIVELY… Don’t miss it! Also tomorrow an admin abuse to celebrate!",
+    "kode": []
+   },
+   "teks": "MASSIVE UPDATE TODAY 8PM\nThis one will be huge, implemented all community feedback, added a ton of QOL and improved the entire game MASSIVELY… Don’t miss it! \n\nAlso tomorrow an admin abuse to celebrate!"
+  },
+  {
+   "p": {
+    "id": "1584937681598356501",
+    "waktu": "2026-12-22T14:16:30.011Z",
+    "game": "hyper-goal",
+    "platform": "roblox",
+    "server": "Hyper Goal (grup Roblox)",
+    "situs": true,
+    "grup": true,
+    "url": "https://www.roblox.com/communities/664494600/x#!/announcements/f94a4a66-5b3a-4b9d-b835-45b742d57464",
+    "cuplikan": "NEW ANTI CHEAT I implemented a new anti cheat and already banned over 20 cheaters since yesterday! Massive update coming on dec 25th, wish you all great holidays!",
+    "kode": []
+   },
+   "teks": "NEW ANTI CHEAT\nI implemented a new anti cheat and already banned over 20 cheaters since yesterday! \n\nMassive update coming on dec 25th, wish you all great holidays!"
   },
   {
    "p": {
@@ -683,6 +970,36 @@
   },
   {
    "p": {
+    "id": "1585950785203483649",
+    "waktu": "2026-12-25T09:22:12.733Z",
+    "game": "jujutsu-ragdoll",
+    "platform": "roblox",
+    "server": "[UPD] Jujutsu Ragdoll 🩸 (grup Roblox)",
+    "situs": true,
+    "grup": true,
+    "url": "https://www.roblox.com/communities/373173523/x#!/announcements/9272404f-5bc9-440a-9bef-cd135310d84c",
+    "cuplikan": "Strongest Fighter! 🔥 Also 3 other new fighter’s out!",
+    "kode": []
+   },
+   "teks": "Strongest Fighter! 🔥\nAlso 3 other new fighter’s out!"
+  },
+  {
+   "p": {
+    "id": "1585458858220909146",
+    "waktu": "2026-12-24T00:47:28.201Z",
+    "game": "jujutsu-ragdoll",
+    "platform": "roblox",
+    "server": "[UPD] Jujutsu Ragdoll 🩸 (grup Roblox)",
+    "situs": true,
+    "grup": true,
+    "url": "https://www.roblox.com/communities/373173523/x#!/announcements/fd8a0fef-1d71-4e3e-91c9-b66f06904828",
+    "cuplikan": "STRONGEST FIGHTER IS OUT NOW! Let us know your thoughts! 😆",
+    "kode": []
+   },
+   "teks": "STRONGEST FIGHTER IS OUT NOW!\nLet us know your thoughts! 😆"
+  },
+  {
+   "p": {
     "id": "1585450390819552015",
     "waktu": "2026-12-24T00:13:49.415Z",
     "game": "killstreak",
@@ -695,6 +1012,77 @@
     "kode": []
    },
    "teks": "🔥 KILLSTREAK x TanqR\nWe're teaming up with the one and only TanqR to bring you an EXCLUSIVE quest!\n\n🎯 Get 1,000 kills to unlock:\n• Exclusive Rebel TanqR Skin\n• TanqR Chibi Charm\n• Extra goodies! 💰\nThis might just be the beginning of our partnership... 👀\n\n📊 NEW STATS SYSTEM\n• View career stats and match history.\n• Track weapon performance and badges.\n• Explore ranked stats and RP progression.\n\n🏆 PRO MODE OVERHAUL\n• Mercenary ranks now have protected matchmaking.\n• Individual performance matters more for RP gains.\n• Improved skill-based matchmaking.\n• Reduced mobile and console aim assist by 25%.\n• Removed enemy reveals on spawn.\n• Experimental spawn improvements.\n• Added end-of-match RP progression.\n\n⚖️ BALANCING\n• Nerfed the Spitter's range, accuracy and aim assist.\n\n⚙️ QUALITY OF LIFE\n• Reduced teammate collision.\n• Favorited skins appear first.\n• Improved scoreboard sorting.\n• Added key unbinding.\n• Adjusted video settings for fairness.\n\n🐛 Various bug fixes and improvements."
+  },
+  {
+   "p": {
+    "id": "1585668652496622424",
+    "waktu": "2026-12-24T14:41:07.054Z",
+    "game": "merge-a-nuke",
+    "platform": "roblox",
+    "server": "[🎄X2] Merge a Nuke! (grup Roblox)",
+    "situs": true,
+    "grup": true,
+    "url": "https://www.roblox.com/communities/446405201/x#!/announcements/5d37621f-315e-43f4-8018-c7676465b3b1",
+    "cuplikan": "🎄❄️ CHRISTMAS UPDATE ❄️🎄 3 Christmas Bosses! ☃️🎅 Santa's Island & Shop! 🍬 New Season Pass! 🎁 AND SOOO MUCH MORE",
+    "kode": []
+   },
+   "teks": "🎄❄️ CHRISTMAS UPDATE ❄️🎄\n3 Christmas Bosses! ☃️🎅\nSanta's Island & Shop! 🍬\nNew Season Pass! 🎁\nAND SOOO MUCH MORE"
+  },
+  {
+   "p": {
+    "id": "1585172632973327897",
+    "waktu": "2026-12-23T05:50:06.784Z",
+    "game": "musket-defender",
+    "platform": "roblox",
+    "server": "[UPD] Musket Defender (grup Roblox)",
+    "situs": true,
+    "grup": true,
+    "url": "https://www.roblox.com/communities/15128542/x#!/announcements/daf203c1-c693-4d0b-95c5-08fee445392b",
+    "cuplikan": "UPDATE 4 UPDATE 4 IS OUT! 10 new soldiers and a new rarity: Transcendent 4 army buildings: Field Hospital (idea by Cvmpound1080), Barracks, Armoury and Gun Tower Every big boss has its own attack and pays a bounty New walls, windows, roofs, roof corners and furniture, plus an undo button Up to 150 s",
+    "kode": [
+     {
+      "code": "SANTAHATS",
+      "reward": "1,000 Santa Hats",
+      "endsAt": "2027-01-07T23:59:59.000Z"
+     },
+     {
+      "code": "UPDATE4",
+      "reward": "$25,000 and 100 gold",
+      "endsAt": null
+     }
+    ]
+   },
+   "teks": "UPDATE 4\nUPDATE 4 IS OUT! \n\n10 new soldiers and a new rarity: Transcendent\n4 army buildings: Field Hospital (idea by Cvmpound1080), Barracks, Armoury and Gun Tower\nEvery big boss has its own attack and pays a bounty\nNew walls, windows, roofs, roof corners and furniture, plus an undo button\nUp to 150 soldiers and 15,000 building pieces\nMore money from waves and better daily rewards\nMastery stars give twice as much, including the ones you already have\nOpen 3 or 5 crates at once\nChristmas only: General Winter's Sleigh Gun, for 5,000 Santa Hats\nLess lag and lots of bug fixes\n\nNew codes (Settings > Codes):\nUPDATE4: $25,000 and 100 gold\nSANTAHATS: 1,000 Santa Hats, until January 7\n\nThank you for all your ideas!"
+  },
+  {
+   "p": {
+    "id": "1586116196536562637",
+    "waktu": "2026-12-25T20:19:29.868Z",
+    "game": "my-kpop-shop",
+    "platform": "roblox",
+    "server": "[❄️UPD] My KPOP Shop! (grup Roblox)",
+    "situs": true,
+    "grup": true,
+    "url": "https://www.roblox.com/communities/886777899/x#!/announcements/1c731417-1c9a-418f-88d7-07568a6ee878",
+    "cuplikan": "NEW UPDATE! 🏢 Second floor Available from Rebirth 4 for $1,000,000 Ride the elevator up and fill it with shelves Comes with a free self-checkout, and you can buy another Hire a restocker for Floor 2 Move the elevator wherever you like 🎰 Floor 2 machines Lucky Draw, Gachapon and Plush Claw Your cus",
+    "kode": []
+   },
+   "teks": "NEW UPDATE!\n🏢 Second floor\nAvailable from Rebirth 4 for $1,000,000\nRide the elevator up and fill it with shelves\nComes with a free self-checkout, and you can buy another\nHire a restocker for Floor 2\nMove the elevator wherever you like\n🎰 Floor 2 machines\nLucky Draw, Gachapon and Plush Claw\nYour customers pay to play!\nThey come in several colors\n🏠 Your store\nThemes now grow with your store\nClimb the ladder up to the roof!\n2 new ground floor expansions\nYour room is now reached by elevator\n🎨 Deco Shop\n26 decorations for your store\n14 for your room\n14 new walls and 5 new floors\nDark colors\n🏆 Missions and achievements\n28 new achievements\nNew daily missions, with rewards that grow\nNew Index titles: THE COMPLETIONIST (every group) and SNOW STAR (Festive set)\n✨ Also\n16 animal stickers for your binder and photocards\nHistory of your last 20 trades\nRedesigned windows: Customize, Deco Shop, Inventory, Index, Stardust, Missions and Premium\n\"What's New\" app on the phone\nBug fixes\n\nMerry Christmas!"
+  },
+  {
+   "p": {
+    "id": "1584962041842753395",
+    "waktu": "2026-12-22T15:53:17.946Z",
+    "game": "ocean-life",
+    "platform": "roblox",
+    "server": "[NEW] Ocean Life (grup Roblox)",
+    "situs": true,
+    "grup": true,
+    "url": "https://www.roblox.com/communities/34481840/x#!/announcements/5f166878-10ff-4be4-9bb5-0783d347854b",
+    "cuplikan": "Looks Update! Give your animal new patterns, scars, manes, horns, collars and more! ✨ Out now in Savannah, Dinosaur, Jungle and Ocean Life. Which look are you making first?",
+    "kode": []
+   },
+   "teks": "Looks Update!\nGive your animal new patterns, scars, manes, horns, collars and more! ✨ Out now in Savannah, Dinosaur, Jungle and Ocean Life. Which look are you making first?"
   },
   {
    "p": {
@@ -792,6 +1180,27 @@
   },
   {
    "p": {
+    "id": "1586353114481531972",
+    "waktu": "2026-12-26T12:00:55.508Z",
+    "game": "raise-an-ant-colony",
+    "platform": "roblox",
+    "server": "[JUNGLE] Raise an Ant Colony 🐜 (grup Roblox)",
+    "situs": true,
+    "grup": true,
+    "url": "https://www.roblox.com/communities/150958400/x#!/announcements/6479611f-1361-4bda-b8c2-b13433c4e22e",
+    "cuplikan": "NEW UPDATE Hello Everybody! The new update has just released and is available in all servers! 🔥 With this new update we bring: -New Jungle Map! 🦜 -Secret Dungeon! 🙈 -New Species! 👀 -Limited Cosmetics! 👒 -2 New Secret Quests! 🕵️ -2 New secret titles! 📌 Improvements: -Quality of life additions ",
+    "kode": [
+     {
+      "code": "JUNGLE",
+      "reward": "400 DNA",
+      "endsAt": null
+     }
+    ]
+   },
+   "teks": "NEW UPDATE\nHello Everybody!\n\nThe new update has just released and is available in all servers! 🔥\n\nWith this new update we bring:\n-New Jungle Map! 🦜\n-Secret Dungeon! 🙈\n-New Species! 👀\n-Limited Cosmetics! 👒\n-2 New Secret Quests! 🕵️\n-2 New secret titles! 📌\n\nImprovements:\n-Quality of life additions\n-Bug fixes 🐛\n-Improved pathfinding\n\nThank you all so much for the support!\n\nUse code: \"JUNGLE\" for 400 DNA 🧬"
+  },
+  {
+   "p": {
     "id": "1585440448619903866",
     "waktu": "2026-12-23T23:34:19.010Z",
     "game": "rensselaer-county",
@@ -810,6 +1219,21 @@
     ]
    },
    "teks": "CHRISTMAS EVENT\n❄️Enjoy a brand-new Christmas Event, new cars, winter weather, more realistic snow accumulation, the return of the Snow Plow, and more!\n\n🎁NEW CHRISTMAS ADVENTURE WITH GIFTS! Allows up to 4 party members!\n\n🚗CARS:\n(Limited) 2014 Comrader Bellicose EGPD w/ Holiday Livery, \n1999 Koritsu Windsor\n2022 Comrader Competitor\n2024 Revolt Class 4\n2027 Altstadt Steffen\n2027 Revolt Class 4\n(Refreshed) 2008 Nesumi Oltura \n(Refreshed) 2015 Nesumi Oltura\n🛠️Applicable cars can now have their engines and transmissions swapped in the car customization.\n🍝New Cooking Recipes: Spaghetti and Meatballs, Christmas Dinner (Roast Beef, Veggie Casserole), Eggnog, and Cookies.\n🚚🌨️ Snow Plow job is back in season!\n🚙 Far more realistic snow accumulation on the vehicles and tires.\n🪪 35 new license plate designs!\n🔧Various driving stability improvements.\n\nCODE: CHRISTMAS26\n\nMerry Christmas!"
+  },
+  {
+   "p": {
+    "id": "1586064533297718025",
+    "waktu": "2026-12-25T16:54:12.392Z",
+    "game": "runaways",
+    "platform": "roblox",
+    "server": "[🎁] RUNAWAYS [beta] (grup Roblox)",
+    "situs": true,
+    "grup": true,
+    "url": "https://www.roblox.com/communities/32943081/x#!/announcements/74027a52-92e6-4226-a0de-e0dfb8bbbe7d",
+    "cuplikan": "SHOPPING CARTS + ARMORED TRUCKS 💰 MERRY CHRISTMAS CRIMINALS!! 🎅 Time to go steal some more 😎 🚚 ARMORED TRUCK: Break it open to steal its valuable cargo! 🪢 ROPE: Tie things together! Hook an ATM to your car and rip it out of the wall for a LOT more cash. 🛒 SHOPPING CART: Find it in the map and ",
+    "kode": []
+   },
+   "teks": "SHOPPING CARTS + ARMORED TRUCKS 💰\nMERRY CHRISTMAS CRIMINALS!! 🎅\nTime to go steal some more 😎\n\n🚚 ARMORED TRUCK: Break it open to steal its valuable cargo!\n🪢 ROPE: Tie things together! Hook an ATM to your car and rip it out of the wall for a LOT more cash.\n🛒 SHOPPING CART: Find it in the map and fill it with loot. You can ride it too!\n📦 2 NEW CASES: Rogue Case and Vandal Case!\n🎒 BACKPACK + ARMOR SKINS: your equipment can finally look as good as your guns. Yes, there's a duck backpack.\n🌑 ECLIPSE BUNDLE: Harness the fury of the sun (minigun + mace).\n🏎️ ENDURA: Half engine, half battery, all noise. Comes with the ML24 bundle (skin + camo).\n🏍️ QUADZILLA: A big tough quad. Press Space to wheelie!\n🚁 APACHE BUFF: The 5 star helicopter is way more dangerous now. Good luck!\n🪲 20+ bug fixes!\n\n🤑 SPECIAL CODE: XMAS for 10,000 Credz\n\nDON'T FORGET ADMIN PARTY ON SUNDAY 1PM EST!!\nThanks for playing RUNAWAYS and Merry Christmas to all of you!! 🎁"
   },
   {
    "p": {
@@ -861,6 +1285,21 @@
     "kode": []
    },
    "teks": "CHRISTMAS UPDATE!\nMerry Christmas from the team! Hope you all have an amazing holidays and a happy new year!\n\nNEW LIMITED TACKLES AND GOLD PACKS EVERYDAY! MAKE SURE TO CHECK IN! :)\nNEW YEARS QUEST AT 12/31 WITH UNIQUE REWARDS!"
+  },
+  {
+   "p": {
+    "id": "1586422766268827081",
+    "waktu": "2026-12-26T16:37:41.788Z",
+    "game": "throw-a-friend-for-monsters",
+    "platform": "roblox",
+    "server": "[🦖W3] Throw a Friend for Monsters (grup Roblox)",
+    "situs": true,
+    "grup": true,
+    "url": "https://www.roblox.com/communities/181417342/x#!/announcements/e1f7f078-6179-4560-8383-acbe6a242fcf",
+    "cuplikan": "🦖 WORLD 3: DINO WORLD 🦖 🌋 8 new zones 🦕 72 new dinosaurs to catch 🪢 new ropes and training pads ✨ NEW: PET EVOLUTION ✨ 🐾 3 of the same pet = 1 GOLDEN pet (x1.5 POWER) 🌈 3 GOLDEN = 1 RAINBOW pet (x2.25 POWER) Open your PETS and press EVOLVE.",
+    "kode": []
+   },
+   "teks": "🦖 WORLD 3: DINO WORLD 🦖\n🌋 8 new zones\n🦕 72 new dinosaurs to catch\n🪢 new ropes and training pads\n✨ NEW: PET EVOLUTION ✨\n🐾 3 of the same pet = 1 GOLDEN pet (x1.5 POWER)\n🌈 3 GOLDEN = 1 RAINBOW pet (x2.25 POWER)\nOpen your PETS and press EVOLVE."
   },
   {
    "p": {
@@ -965,6 +1404,47 @@
     ]
    },
    "teks": "Some fixes + Stay Tuned For Christmas!\n🚚 TRUCKNG UPDATE 🚚\n💰 SELL YOUR TRUCKS\nSell trucks you bought with Cash and get half the price back.\n🛡️ SPAWN PROTECTION\nNobody can ram you until you've driven off.\n📱 STEERING WHEEL ON PHONES AND TABLETS\nTurn it on in Settings > Driving. The arrows are still there if you like them better.\n⌨️ NEW KEYS\nSpace is now the handbrake. Shift is nitro.\n⏭️ SKIP THE TUTORIAL\nAlready know how to crash? Press SKIP.\n🔧 FIXED\nCargo no longer comes through trailer walls and roofs\nTrailers no longer stay leaning after a turn\nThe steering wheel moves smoothly in the inside view\nThe pass offer no longer covers the road on phones\n🎁 CODES\n100LIKES = $10,000\n👀 COMING SOON\nA Christmas update is on its way... and watch your screen for ADMIN ABUSE!\nThanks for all your feedback. A lot of this came from you! 💛"
+  },
+  {
+   "p": {
+    "id": "1584818154701263304",
+    "waktu": "2026-12-22T06:21:32.578Z",
+    "game": "untitled-wheelie-game",
+    "platform": "roblox",
+    "server": "Untitled Wheelie Game (UPDATE) (grup Roblox)",
+    "situs": true,
+    "grup": true,
+    "url": "https://www.roblox.com/communities/84540135/x#!/announcements/e40dba61-cc9b-4a1f-b7b1-2188d005cff5",
+    "cuplikan": "Mini Big Update on friday! Read the description of the update below and follow it! This will be at the end of the christmas update, look at the time for your time zone.",
+    "kode": []
+   },
+   "teks": "Mini Big Update on friday!\nRead the description of the update below and follow it!\nThis will be at the end of the christmas update, look at the time for your time zone."
+  },
+  {
+   "p": {
+    "id": "1585786120132634429",
+    "waktu": "2026-12-24T22:27:53.521Z",
+    "game": "world-zero",
+    "platform": "roblox",
+    "server": "World // Zero ❄️ Anime RPG  (grup Roblox)",
+    "situs": true,
+    "grup": true,
+    "url": "https://www.roblox.com/communities/4484634/x#!/announcements/76da9449-67a5-4dc0-b19e-9eae87a41833",
+    "cuplikan": "KORRUPTED KLAUS CHALLENGE MODE IS BACK! Korrupted Klaus CHALLENGE MODE is here! Defeat a harder version of the boss for better rewards! Get NEW skins and mounts from Challenge Mode only! Changelog 12/24: 🐉 12 DAYS OF MOUNTS STARTS FRIDAY! Starting Friday the 25th of December! Keep your eyes on it! ",
+    "kode": [
+     {
+      "code": "CHRISTMASDAY",
+      "reward": "NEW Santa Ducky Mount",
+      "endsAt": null
+     },
+     {
+      "code": "HAPPYHOLIDAYS",
+      "reward": "100 CRYSTALS",
+      "endsAt": null
+     }
+    ]
+   },
+   "teks": "KORRUPTED KLAUS CHALLENGE MODE IS BACK!\nKorrupted Klaus CHALLENGE MODE is here! Defeat a harder version of the boss for better rewards! Get NEW skins and mounts from Challenge Mode only!\n\nChangelog 12/24:\n🐉 12 DAYS OF MOUNTS STARTS FRIDAY! Starting Friday the 25th of December! Keep your eyes on it! 👀\n💎 CHRISTMAS ADMIN ABUSE! We'll be hosting an Admin Abuse starting on Friday the 25th at 1PM EST!\n⛏️ NEW COAL BUNDLE!\n⚙️ QUALITY OF LIFE CHANGES!\n🐛 BUG FIXES\n\nClaim code \"CHRISTMASDAY\" for a NEW Santa Ducky Mount!\nClaim code \"HAPPYHOLIDAYS\" for 100 CRYSTALS!\n\n👇 JOIN A SERVER BELOW 👇"
   }
  ]
 }

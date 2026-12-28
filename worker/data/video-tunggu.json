@@ -1,994 +1,282 @@
 {
  "v": 1,
  "game": {
-  "roblox:rogue-demon": {
-   "nama": "Rogue Demon",
-   "slug": "rogue-demon",
-   "pemain": 1248,
+  "roblox:arm-wrestle-simulator": {
+   "nama": "Arm Wrestle Simulator",
+   "slug": "arm-wrestle-simulator",
+   "pemain": 2411,
    "jenis": "baru",
-   "sejak": "2026-12-27T22:06:57.692Z",
+   "sejak": "2026-12-28T10:07:22.250Z",
    "kode": [
     {
-     "code": "TWENTY27",
-     "reward": null,
+     "code": "xmaseventrip",
+     "reward": "3x Stat Boost for 3 days",
      "baru": true,
      "resmi": true,
-     "s": "167eab3169",
-     "putusan": "ok"
+     "s": "b3b74cdbfd",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "Arm Wrestle Simulator (grup Roblox) (dimasukkan manual)",
+        "waktu": "2026-12-26T16:39:00Z",
+        "url": "https://www.roblox.com/communities/32004490/x#!/announcements/dc547854-67c3-43cb-91a8-a038547f3e51",
+        "teks": "Use code \"xmaseventrip\" for a 3x Stat Boost for 3 days!"
+       }
+      ]
+     }
     },
     {
-     "code": "350KLIKES",
-     "reward": "213 Rogue Coins",
+     "code": "winterwilderness",
+     "reward": "Use for 3x stat boost for 72 hours",
+     "s": "eefc59ea78",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "Use for 3x stat boost for 72 hours",
+      "resmi": []
+     }
+    },
+    {
+     "code": "elvesunlimited",
+     "reward": "Use for 3x stat boost for 72 hours",
+     "s": "08390ef77e",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "Use for 3x stat boost for 72 hours",
+      "resmi": []
+     }
+    },
+    {
+     "code": "christmasexpress",
+     "reward": "Use for 3x stat boost for 72 hours",
+     "s": "17d4d0ccd3",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "Use for 3x stat boost for 72 hours",
+      "resmi": []
+     }
+    },
+    {
+     "code": "turkeykitchen",
+     "reward": "3x Stats (24hours)",
+     "s": "4a2a1f216a",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg",
+       "Roblox Den"
+      ],
+      "hadiahSumber": "3x Stats (24hours)",
+      "resmi": []
+     }
+    },
+    {
+     "code": "turkeyfeast",
+     "reward": "Free Boosts",
+     "s": "be38e2e14e",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg",
+       "Roblox Den"
+      ],
+      "hadiahSumber": "Free Boosts",
+      "resmi": []
+     }
+    },
+    {
+     "code": "iloveturkeys",
+     "reward": "All Stat Boost (3 days)",
+     "s": "df10cfecb1",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg",
+       "Roblox Den"
+      ],
+      "hadiahSumber": "All Stat Boost (3 days)",
+      "resmi": []
+     }
+    },
+    {
+     "code": "goodbyehorseman",
+     "reward": "3x Boost for 1 Week",
+     "s": "91efe23ed7",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg",
+       "Roblox Den"
+      ],
+      "hadiahSumber": "3x Boost for 1 Week",
+      "resmi": []
+     }
+    },
+    {
+     "code": "lespookster",
+     "reward": "3x All Stat Boost (7 days)",
+     "s": "ceaf457289",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg",
+       "Roblox Den"
+      ],
+      "hadiahSumber": "3x All Stat Boost (7 days)",
+      "resmi": []
+     }
+    },
+    {
+     "code": "patientzero",
+     "reward": "Use for 3x stat boost for 72 hours",
+     "s": "c593d0fd2d",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg",
+       "Roblox Den"
+      ],
+      "hadiahSumber": "Use for 3x stat boost for 72 hours",
+      "resmi": []
+     }
+    }
+   ],
+   "titip": [
+    {
+     "code": "xmaseventrip",
+     "reward": "3x Stat Boost for 3 days",
+     "sejak": "2026-12-26T16:39:00.000Z",
      "resmi": true,
-     "s": "81e464658d",
-     "putusan": "ok"
+     "date": "2026-12-26T16:39:00.000Z"
     }
-   ],
-   "titip": [
+   ]
+  },
+  "roblox:destroy-planets-for-powers": {
+   "nama": "Destroy Planets for Powers!",
+   "slug": "destroy-planets-for-powers",
+   "pemain": 12446,
+   "jenis": "susulan",
+   "sejak": "2026-12-28T10:07:22.250Z",
+   "kode": [
     {
-     "code": "TWENTY27",
-     "reward": "",
-     "firstSeenAt": "2026-12-27T22:01:59.619Z",
+     "code": "MERRYCHRISTMAS",
+     "reward": "3k snowflakes",
      "resmi": true,
-     "date": "2026-12-27T22:01:59.619Z"
-    }
-   ]
-  },
-  "roblox:ninja-time": {
-   "nama": "Ninja Time",
-   "slug": "ninja-time",
-   "pemain": 1217,
-   "jenis": "baru",
-   "sejak": "2026-12-27T17:07:28.910Z",
-   "kode": [
-    {
-     "code": "HappyHolidays!",
-     "reward": "25 Spins",
-     "baru": true,
-     "s": "c372109422",
-     "putusan": "ok"
-    },
-    {
-     "code": "Onto2027!",
-     "reward": "25 Spins",
-     "baru": true,
-     "s": "d672a85936",
-     "putusan": "ok"
-    }
-   ],
-   "titip": [
-    {
-     "game": "ninja-time",
-     "gameName": "Ninja Time",
-     "source": "RoCodes.gg",
-     "sources": [
-      "RoCodes.gg"
-     ],
-     "sourceUrls": {
-      "RoCodes.gg": "https://rocodes.gg/codes/ninja-time"
-     },
-     "code": "HappyHolidays!",
-     "date": "2026-12-27T16:55:43.857Z",
-     "verified": false,
-     "firstSeenAt": "2026-12-27T17:02:03.742Z",
-     "fetchedAt": "2026-12-27T17:02:03.742Z",
-     "reward": "25 Spins"
-    },
-    {
-     "game": "ninja-time",
-     "gameName": "Ninja Time",
-     "source": "RoCodes.gg",
-     "sources": [
-      "RoCodes.gg"
-     ],
-     "sourceUrls": {
-      "RoCodes.gg": "https://rocodes.gg/codes/ninja-time"
-     },
-     "code": "Onto2027!",
-     "date": "2026-12-27T16:55:43.686Z",
-     "verified": false,
-     "firstSeenAt": "2026-12-27T17:02:03.742Z",
-     "fetchedAt": "2026-12-27T17:02:03.742Z",
-     "reward": "25 Spins"
-    }
-   ]
-  },
-  "roblox:start-your-blue-lock-career": {
-   "nama": "Start Your Blue Lock Career",
-   "slug": "start-your-blue-lock-career",
-   "pemain": 814,
-   "jenis": "baru",
-   "sejak": "2026-12-27T19:14:08.889Z",
-   "kode": [
-    {
-     "code": "SUPERSPEEDYSORRYFIXES",
-     "reward": "12 Weapon Spins, 12 Flow Spins, 4 Lucky Weapon Spins, and 4 Lucky Flow Spins",
-     "baru": true,
-     "s": "738b0eb55f",
-     "putusan": "ok"
-    },
-    {
-     "code": "SNOWDAY",
-     "reward": "5 Weapon Spins, 5 Flow Spins, 2 Lucky Weapon Spins, and 2 Lucky Flow Spins, 100 EgoCoins",
-     "baru": true,
-     "s": "baa6bee9e2",
-     "putusan": "ok"
-    },
-    {
-     "code": "CODE4DAYS",
-     "reward": "10 Weapon Spins, 10 Flow Spins, 7 Lucky Weapon Spins, and 7 Lucky Flow Spins, 150 Gingerbreads",
-     "baru": true,
-     "s": "ae7894b3da",
-     "putusan": "ok"
-    },
-    {
-     "code": "AVERAGEFIXCODE",
-     "reward": "12 Weapon Spins, 12 Flow Spins, 4 Lucky Weapon Spins, and 4 Lucky Flow Spins, 400 EgoCoins",
-     "baru": true,
-     "s": "a8ad2591d7",
-     "putusan": "ok"
-    },
-    {
-     "code": "FRESHBUILD",
-     "reward": "750 EgoCoins",
-     "baru": true,
-     "s": "f7ba999d6d",
-     "putusan": "ok"
-    },
-    {
-     "code": "CHALLENGECOMPLETE",
-     "reward": "12 Weapon Spins, 12 Flow Spins, 12 Lucky Weapon Spins, and 12 Lucky Flow Spins",
-     "baru": true,
-     "s": "442f1e0d95",
-     "putusan": "ok"
-    },
-    {
-     "code": "CALMFIXES",
-     "reward": "12 Weapon Spins, 12 Flow Spins, 4 Lucky Weapon Spins, and 4 Lucky Flow Spins, 400 EgoCoins",
-     "baru": true,
-     "s": "139ccb0ecd",
-     "putusan": "ok"
-    },
-    {
-     "code": "QUICKPOLISHING",
-     "reward": "6 Weapon Spins, 6 Flow Spins, 3 Lucky Weapon Spins, and 3 Lucky Flow Spins",
-     "baru": true,
-     "s": "1f364afaa9",
-     "putusan": "ok"
-    },
-    {
-     "code": "ADVENT",
-     "reward": "6 Weapon Spins, 6 Flow Spins, 4 Lucky Weapon Spins, and 4 Lucky Flow Spins, 100 Gingerbreads",
-     "baru": true,
-     "s": "561b64ffa6",
-     "putusan": "ok"
-    },
-    {
-     "code": "WINTER",
-     "reward": "8 Weapon Spins, 8 Flow Spins, 3 Lucky Weapon Spins, and 3 Lucky Flow Spins, 150 EgoCoins, 150 Gingerbreads",
-     "baru": true,
-     "s": "f289aefaac",
-     "putusan": "ok"
-    }
-   ],
-   "titip": [
-    {
-     "game": "start-your-blue-lock-career",
-     "gameName": "Start Your Blue Lock Career",
-     "source": "RoCodes.gg",
-     "sources": [
-      "RoCodes.gg"
-     ],
-     "sourceUrls": {
-      "RoCodes.gg": "https://rocodes.gg/codes/start-your-blue-lock-career"
-     },
-     "code": "SUPERSPEEDYSORRYFIXES",
-     "reward": "12 Weapon Spins, 12 Flow Spins, 4 Lucky Weapon Spins, and 4 Lucky Flow Spins",
-     "date": "2026-12-27T18:57:44.444Z",
-     "endsAt": null,
-     "verified": true,
-     "firstSeenAt": "2026-12-27T19:08:59.429Z",
-     "fetchedAt": "2026-12-27T19:08:59.429Z"
-    },
-    {
-     "game": "start-your-blue-lock-career",
-     "gameName": "Start Your Blue Lock Career",
-     "source": "RoCodes.gg",
-     "sources": [
-      "RoCodes.gg"
-     ],
-     "sourceUrls": {
-      "RoCodes.gg": "https://rocodes.gg/codes/start-your-blue-lock-career"
-     },
-     "code": "SNOWDAY",
-     "reward": "5 Weapon Spins, 5 Flow Spins, 2 Lucky Weapon Spins, and 2 Lucky Flow Spins, 100 EgoCoins",
-     "date": "2026-12-27T18:57:44.268Z",
-     "endsAt": null,
-     "verified": true,
-     "firstSeenAt": "2026-12-27T19:08:59.429Z",
-     "fetchedAt": "2026-12-27T19:08:59.429Z"
-    },
-    {
-     "game": "start-your-blue-lock-career",
-     "gameName": "Start Your Blue Lock Career",
-     "source": "RoCodes.gg",
-     "sources": [
-      "RoCodes.gg"
-     ],
-     "sourceUrls": {
-      "RoCodes.gg": "https://rocodes.gg/codes/start-your-blue-lock-career"
-     },
-     "code": "CODE4DAYS",
-     "reward": "10 Weapon Spins, 10 Flow Spins, 7 Lucky Weapon Spins, and 7 Lucky Flow Spins, 150 Gingerbreads",
-     "date": "2026-12-27T18:57:44.112Z",
-     "endsAt": null,
-     "verified": true,
-     "firstSeenAt": "2026-12-27T19:08:59.429Z",
-     "fetchedAt": "2026-12-27T19:08:59.429Z"
-    },
-    {
-     "game": "start-your-blue-lock-career",
-     "gameName": "Start Your Blue Lock Career",
-     "source": "RoCodes.gg",
-     "sources": [
-      "RoCodes.gg"
-     ],
-     "sourceUrls": {
-      "RoCodes.gg": "https://rocodes.gg/codes/start-your-blue-lock-career"
-     },
-     "code": "AVERAGEFIXCODE",
-     "reward": "12 Weapon Spins, 12 Flow Spins, 4 Lucky Weapon Spins, and 4 Lucky Flow Spins, 400 EgoCoins",
-     "date": "2026-12-27T18:57:43.944Z",
-     "endsAt": null,
-     "verified": true,
-     "firstSeenAt": "2026-12-27T19:08:59.429Z",
-     "fetchedAt": "2026-12-27T19:08:59.429Z"
-    },
-    {
-     "game": "start-your-blue-lock-career",
-     "gameName": "Start Your Blue Lock Career",
-     "source": "RoCodes.gg",
-     "sources": [
-      "RoCodes.gg"
-     ],
-     "sourceUrls": {
-      "RoCodes.gg": "https://rocodes.gg/codes/start-your-blue-lock-career"
-     },
-     "code": "FRESHBUILD",
-     "reward": "750 EgoCoins",
-     "date": "2026-12-27T18:57:43.792Z",
-     "endsAt": null,
-     "verified": true,
-     "firstSeenAt": "2026-12-27T19:08:59.429Z",
-     "fetchedAt": "2026-12-27T19:08:59.429Z"
-    },
-    {
-     "game": "start-your-blue-lock-career",
-     "gameName": "Start Your Blue Lock Career",
-     "source": "RoCodes.gg",
-     "sources": [
-      "RoCodes.gg"
-     ],
-     "sourceUrls": {
-      "RoCodes.gg": "https://rocodes.gg/codes/start-your-blue-lock-career"
-     },
-     "code": "CHALLENGECOMPLETE",
-     "reward": "12 Weapon Spins, 12 Flow Spins, 12 Lucky Weapon Spins, and 12 Lucky Flow Spins",
-     "date": "2026-12-27T18:57:43.641Z",
-     "endsAt": null,
-     "verified": true,
-     "firstSeenAt": "2026-12-27T19:08:59.429Z",
-     "fetchedAt": "2026-12-27T19:08:59.429Z"
-    },
-    {
-     "game": "start-your-blue-lock-career",
-     "gameName": "Start Your Blue Lock Career",
-     "source": "RoCodes.gg",
-     "sources": [
-      "RoCodes.gg"
-     ],
-     "sourceUrls": {
-      "RoCodes.gg": "https://rocodes.gg/codes/start-your-blue-lock-career"
-     },
-     "code": "CALMFIXES",
-     "reward": "12 Weapon Spins, 12 Flow Spins, 4 Lucky Weapon Spins, and 4 Lucky Flow Spins, 400 EgoCoins",
-     "date": "2026-12-27T18:57:43.498Z",
-     "endsAt": null,
-     "verified": true,
-     "firstSeenAt": "2026-12-27T19:08:59.429Z",
-     "fetchedAt": "2026-12-27T19:08:59.429Z"
-    },
-    {
-     "game": "start-your-blue-lock-career",
-     "gameName": "Start Your Blue Lock Career",
-     "source": "RoCodes.gg",
-     "sources": [
-      "RoCodes.gg"
-     ],
-     "sourceUrls": {
-      "RoCodes.gg": "https://rocodes.gg/codes/start-your-blue-lock-career"
-     },
-     "code": "QUICKPOLISHING",
-     "reward": "6 Weapon Spins, 6 Flow Spins, 3 Lucky Weapon Spins, and 3 Lucky Flow Spins",
-     "date": "2026-12-27T18:57:43.349Z",
-     "endsAt": null,
-     "verified": true,
-     "firstSeenAt": "2026-12-27T19:08:59.429Z",
-     "fetchedAt": "2026-12-27T19:08:59.429Z"
-    },
-    {
-     "game": "start-your-blue-lock-career",
-     "gameName": "Start Your Blue Lock Career",
-     "source": "RoCodes.gg",
-     "sources": [
-      "RoCodes.gg"
-     ],
-     "sourceUrls": {
-      "RoCodes.gg": "https://rocodes.gg/codes/start-your-blue-lock-career"
-     },
-     "code": "ADVENT",
-     "reward": "6 Weapon Spins, 6 Flow Spins, 4 Lucky Weapon Spins, and 4 Lucky Flow Spins, 100 Gingerbreads",
-     "date": "2026-12-27T18:57:43.210Z",
-     "endsAt": null,
-     "verified": true,
-     "firstSeenAt": "2026-12-27T19:08:59.429Z",
-     "fetchedAt": "2026-12-27T19:08:59.429Z"
-    },
-    {
-     "game": "start-your-blue-lock-career",
-     "gameName": "Start Your Blue Lock Career",
-     "source": "RoCodes.gg",
-     "sources": [
-      "RoCodes.gg"
-     ],
-     "sourceUrls": {
-      "RoCodes.gg": "https://rocodes.gg/codes/start-your-blue-lock-career"
-     },
-     "code": "WINTER",
-     "reward": "8 Weapon Spins, 8 Flow Spins, 3 Lucky Weapon Spins, and 3 Lucky Flow Spins, 150 EgoCoins, 150 Gingerbreads",
-     "date": "2026-12-27T18:57:43.074Z",
-     "endsAt": null,
-     "verified": true,
-     "firstSeenAt": "2026-12-27T19:08:59.429Z",
-     "fetchedAt": "2026-12-27T19:08:59.429Z"
-    },
-    {
-     "game": "start-your-blue-lock-career",
-     "gameName": "Start Your Blue Lock Career",
-     "source": "RoCodes.gg",
-     "sources": [
-      "RoCodes.gg"
-     ],
-     "sourceUrls": {
-      "RoCodes.gg": "https://rocodes.gg/codes/start-your-blue-lock-career"
-     },
-     "code": "TOKSGIFT",
-     "reward": "10 Weapon Spins, 10 Flow Spins, 7 Lucky Weapon Spins, and 7 Lucky Flow Spins, 150 EgoCoins, 150 Gingerbreads",
-     "date": "2026-12-27T18:57:42.924Z",
-     "endsAt": null,
-     "verified": true,
-     "firstSeenAt": "2026-12-27T19:08:59.429Z",
-     "fetchedAt": "2026-12-27T19:08:59.429Z"
-    },
-    {
-     "game": "start-your-blue-lock-career",
-     "gameName": "Start Your Blue Lock Career",
-     "source": "RoCodes.gg",
-     "sources": [
-      "RoCodes.gg"
-     ],
-     "sourceUrls": {
-      "RoCodes.gg": "https://rocodes.gg/codes/start-your-blue-lock-career"
-     },
-     "code": "CHRISTMASUPDATE",
-     "reward": "15 Weapon Spins, 15 Flow Spins, 5 Lucky Weapon Spins, and 5 Lucky Flow Spins, 300 EgoCoins, 300 Gingerbreads",
-     "date": "2026-12-27T18:57:42.778Z",
-     "endsAt": null,
-     "verified": true,
-     "firstSeenAt": "2026-12-27T19:08:59.429Z",
-     "fetchedAt": "2026-12-27T19:08:59.429Z"
-    },
-    {
-     "game": "start-your-blue-lock-career",
-     "gameName": "Start Your Blue Lock Career",
-     "source": "RoCodes.gg",
-     "sources": [
-      "RoCodes.gg"
-     ],
-     "sourceUrls": {
-      "RoCodes.gg": "https://rocodes.gg/codes/start-your-blue-lock-career"
-     },
-     "code": "UNSCHEDULEDUPDATE",
-     "reward": "20 Weapon Spins, 20 Flow Spins, 5 Lucky Weapon Spins, and 5 Lucky Flow Spins, 100 Gingerbreads",
-     "date": "2026-12-27T18:57:42.632Z",
-     "endsAt": null,
-     "verified": true,
-     "firstSeenAt": "2026-12-27T19:08:59.429Z",
-     "fetchedAt": "2026-12-27T19:08:59.429Z"
-    },
-    {
-     "game": "start-your-blue-lock-career",
-     "gameName": "Start Your Blue Lock Career",
-     "source": "RoCodes.gg",
-     "sources": [
-      "RoCodes.gg"
-     ],
-     "sourceUrls": {
-      "RoCodes.gg": "https://rocodes.gg/codes/start-your-blue-lock-career"
-     },
-     "code": "THANKYOUCOMMUNITYSOMUCH",
-     "reward": "5 Weapon Spins, 5 Flow Spins, 3 Lucky Weapon Spins, and 3 Lucky Flow Spins, 500 Ego Coins",
-     "date": "2026-12-27T18:57:42.483Z",
-     "endsAt": null,
-     "verified": true,
-     "firstSeenAt": "2026-12-27T19:08:59.429Z",
-     "fetchedAt": "2026-12-27T19:08:59.429Z"
-    }
-   ]
-  },
-  "roblox:poly-loot": {
-   "nama": "Poly Loot",
-   "slug": "poly-loot",
-   "pemain": 732,
-   "jenis": "baru",
-   "sejak": "2026-12-27T17:18:48.838Z",
-   "kode": [
-    {
-     "code": "ARCTIC",
-     "reward": null,
-     "endsAt": "2027-01-03T00:00:00.000-05:00",
-     "baru": true,
-     "s": "8267aa1602",
-     "putusan": "ok"
-    },
-    {
-     "code": "SHIPBREAKER",
-     "reward": null,
-     "endsAt": "2027-01-03T00:00:00.000-05:00",
-     "baru": true,
-     "s": "32235ef187",
-     "putusan": "ok"
-    },
-    {
-     "code": "PENGUIN",
-     "reward": null,
-     "endsAt": "2027-01-03T00:00:00.000-05:00",
-     "baru": true,
-     "s": "c8a540c46c",
-     "putusan": "ok"
-    }
-   ],
-   "titip": [
-    {
-     "game": "poly-loot",
-     "gameName": "Poly Loot",
-     "source": "RoCodes.gg",
-     "sources": [
-      "RoCodes.gg"
-     ],
-     "sourceUrls": {
-      "RoCodes.gg": "https://rocodes.gg/codes/poly-loot"
-     },
-     "code": "ARCTIC",
-     "date": "2026-12-27T16:59:54.788Z",
-     "verified": false,
-     "firstSeenAt": "2026-12-27T17:13:36.514Z",
-     "fetchedAt": "2026-12-27T17:13:36.514Z",
-     "reward": "",
-     "endsAt": "2027-01-03T00:00:00.000-05:00"
-    },
-    {
-     "game": "poly-loot",
-     "gameName": "Poly Loot",
-     "source": "RoCodes.gg",
-     "sources": [
-      "RoCodes.gg"
-     ],
-     "sourceUrls": {
-      "RoCodes.gg": "https://rocodes.gg/codes/poly-loot"
-     },
-     "code": "SHIPBREAKER",
-     "date": "2026-12-27T16:59:54.634Z",
-     "verified": false,
-     "firstSeenAt": "2026-12-27T17:13:36.514Z",
-     "fetchedAt": "2026-12-27T17:13:36.514Z",
-     "reward": "",
-     "endsAt": "2027-01-03T00:00:00.000-05:00"
-    },
-    {
-     "game": "poly-loot",
-     "gameName": "Poly Loot",
-     "source": "RoCodes.gg",
-     "sources": [
-      "RoCodes.gg"
-     ],
-     "sourceUrls": {
-      "RoCodes.gg": "https://rocodes.gg/codes/poly-loot"
-     },
-     "code": "PENGUIN",
-     "date": "2026-12-27T16:59:54.476Z",
-     "verified": false,
-     "firstSeenAt": "2026-12-27T17:13:36.514Z",
-     "fetchedAt": "2026-12-27T17:13:36.514Z",
-     "reward": "",
-     "endsAt": "2027-01-03T00:00:00.000-05:00"
-    }
-   ]
-  },
-  "roblox:nba-champions-basketball": {
-   "nama": "NBA Champions Basketball",
-   "slug": "nba-champions-basketball",
-   "pemain": 714,
-   "jenis": "baru",
-   "sejak": "2026-12-27T19:07:25.836Z",
-   "kode": [
-    {
-     "code": "XMASVIBES",
-     "reward": null,
-     "baru": true,
-     "s": "a39e6b65af",
-     "putusan": "ok"
-    },
-    {
-     "code": "XMASGIFT",
-     "reward": null,
-     "baru": true,
-     "s": "f0f5ed5bea",
-     "putusan": "ok"
-    },
-    {
-     "code": "WINTERSNOW",
-     "reward": null,
-     "baru": true,
-     "s": "f999ab581d",
-     "putusan": "ok"
-    },
-    {
-     "code": "TOUGHSANTA",
-     "reward": null,
-     "baru": true,
-     "s": "ab9b06255f",
-     "putusan": "ok"
-    },
-    {
-     "code": "HAPPY2027",
-     "reward": null,
-     "baru": true,
-     "s": "58ee899037",
-     "putusan": "ok"
-    },
-    {
-     "code": "RANKED",
-     "reward": null,
-     "s": "36b395d870",
-     "putusan": "ok"
-    }
-   ],
-   "titip": [
-    {
-     "game": "nba-champions-basketball",
-     "gameName": "NBA Champions Basketball",
-     "source": "RoCodes.gg",
-     "sources": [
-      "RoCodes.gg"
-     ],
-     "sourceUrls": {
-      "RoCodes.gg": "https://rocodes.gg/codes/nba-champions-basketball"
-     },
-     "code": "XMASVIBES",
-     "date": "2026-12-27T18:49:10.656Z",
-     "verified": false,
-     "firstSeenAt": "2026-12-27T18:53:08.673Z",
-     "fetchedAt": "2026-12-27T18:53:08.673Z",
-     "reward": ""
-    },
-    {
-     "game": "nba-champions-basketball",
-     "gameName": "NBA Champions Basketball",
-     "source": "RoCodes.gg",
-     "sources": [
-      "RoCodes.gg"
-     ],
-     "sourceUrls": {
-      "RoCodes.gg": "https://rocodes.gg/codes/nba-champions-basketball"
-     },
-     "code": "XMASGIFT",
-     "date": "2026-12-27T18:49:10.320Z",
-     "verified": false,
-     "firstSeenAt": "2026-12-27T18:53:08.673Z",
-     "fetchedAt": "2026-12-27T18:53:08.673Z",
-     "reward": ""
-    },
-    {
-     "game": "nba-champions-basketball",
-     "gameName": "NBA Champions Basketball",
-     "source": "RoCodes.gg",
-     "sources": [
-      "RoCodes.gg"
-     ],
-     "sourceUrls": {
-      "RoCodes.gg": "https://rocodes.gg/codes/nba-champions-basketball"
-     },
-     "code": "WINTERSNOW",
-     "date": "2026-12-27T18:49:09.865Z",
-     "verified": false,
-     "firstSeenAt": "2026-12-27T18:53:08.673Z",
-     "fetchedAt": "2026-12-27T18:53:08.673Z",
-     "reward": ""
-    },
-    {
-     "game": "nba-champions-basketball",
-     "gameName": "NBA Champions Basketball",
-     "source": "RoCodes.gg",
-     "sources": [
-      "RoCodes.gg"
-     ],
-     "sourceUrls": {
-      "RoCodes.gg": "https://rocodes.gg/codes/nba-champions-basketball"
-     },
-     "code": "TOUGHSANTA",
-     "date": "2026-12-27T18:49:09.507Z",
-     "verified": false,
-     "firstSeenAt": "2026-12-27T18:53:08.673Z",
-     "fetchedAt": "2026-12-27T18:53:08.673Z",
-     "reward": ""
-    },
-    {
-     "game": "nba-champions-basketball",
-     "gameName": "NBA Champions Basketball",
-     "source": "RoCodes.gg",
-     "sources": [
-      "RoCodes.gg"
-     ],
-     "sourceUrls": {
-      "RoCodes.gg": "https://rocodes.gg/codes/nba-champions-basketball"
-     },
-     "code": "HAPPY2027",
-     "date": "2026-12-27T18:49:09.083Z",
-     "verified": false,
-     "firstSeenAt": "2026-12-27T18:53:08.673Z",
-     "fetchedAt": "2026-12-27T18:53:08.673Z",
-     "reward": ""
-    }
-   ]
-  },
-  "roblox:arcade-basketball": {
-   "nama": "Arcade Basketball",
-   "slug": "arcade-basketball",
-   "pemain": 639,
-   "jenis": "baru",
-   "sejak": "2026-12-27T19:14:08.889Z",
-   "kode": [
-    {
-     "code": "XMASVIBES",
-     "reward": null,
-     "baru": true,
-     "s": "a39e6b65af",
-     "putusan": "ok"
-    },
-    {
-     "code": "SNOWMAN",
-     "reward": null,
-     "baru": true,
-     "s": "9064a41456",
-     "putusan": "ok"
-    },
-    {
-     "code": "PASTRY",
-     "reward": null,
-     "baru": true,
-     "s": "5ff8db4e8c",
-     "putusan": "ok"
-    },
-    {
-     "code": "HAPPY2027",
-     "reward": null,
-     "baru": true,
-     "s": "58ee899037",
-     "putusan": "ok"
-    },
-    {
-     "code": "CANDYLAND",
-     "reward": null,
-     "baru": true,
-     "s": "dc5da055d3",
-     "putusan": "ok"
-    },
-    {
-     "code": "BURRR",
-     "reward": null,
-     "baru": true,
-     "s": "55ed965ad5",
-     "putusan": "ok"
-    },
-    {
-     "code": "TISTHESEASON",
-     "reward": null,
-     "s": "a7b8678873",
-     "putusan": "ok"
-    },
-    {
-     "code": "FLANNELS",
-     "reward": null,
-     "s": "ac4487b65c",
-     "putusan": "ok"
-    },
-    {
-     "code": "VILLAIN",
-     "reward": "Premium Meters Crate 2",
-     "s": "7ac2a0c068",
-     "putusan": "ok"
-    },
-    {
-     "code": "HERO",
-     "reward": null,
-     "s": "78936906a7",
-     "putusan": "ok"
-    }
-   ],
-   "titip": [
-    {
-     "game": "arcade-basketball",
-     "gameName": "Arcade Basketball",
-     "source": "RoCodes.gg",
-     "sources": [
-      "RoCodes.gg"
-     ],
-     "sourceUrls": {
-      "RoCodes.gg": "https://rocodes.gg/codes/arcade-basketball"
-     },
-     "code": "XMASVIBES",
-     "reward": "",
-     "date": "2026-12-27T18:53:02.103Z",
-     "endsAt": null,
-     "verified": false,
-     "firstSeenAt": "2026-12-27T19:08:59.429Z",
-     "fetchedAt": "2026-12-27T19:08:59.429Z"
-    },
-    {
-     "game": "arcade-basketball",
-     "gameName": "Arcade Basketball",
-     "source": "RoCodes.gg",
-     "sources": [
-      "RoCodes.gg"
-     ],
-     "sourceUrls": {
-      "RoCodes.gg": "https://rocodes.gg/codes/arcade-basketball"
-     },
-     "code": "SNOWMAN",
-     "reward": "",
-     "date": "2026-12-27T18:53:01.311Z",
-     "endsAt": null,
-     "verified": false,
-     "firstSeenAt": "2026-12-27T19:08:59.429Z",
-     "fetchedAt": "2026-12-27T19:08:59.429Z"
-    },
-    {
-     "game": "arcade-basketball",
-     "gameName": "Arcade Basketball",
-     "source": "RoCodes.gg",
-     "sources": [
-      "RoCodes.gg"
-     ],
-     "sourceUrls": {
-      "RoCodes.gg": "https://rocodes.gg/codes/arcade-basketball"
-     },
-     "code": "PASTRY",
-     "reward": "",
-     "date": "2026-12-27T18:53:00.857Z",
-     "endsAt": null,
-     "verified": false,
-     "firstSeenAt": "2026-12-27T19:08:59.429Z",
-     "fetchedAt": "2026-12-27T19:08:59.429Z"
-    },
-    {
-     "game": "arcade-basketball",
-     "gameName": "Arcade Basketball",
-     "source": "RoCodes.gg",
-     "sources": [
-      "RoCodes.gg"
-     ],
-     "sourceUrls": {
-      "RoCodes.gg": "https://rocodes.gg/codes/arcade-basketball"
-     },
-     "code": "HAPPY2027",
-     "reward": "",
-     "date": "2026-12-27T18:53:00.488Z",
-     "endsAt": null,
-     "verified": false,
-     "firstSeenAt": "2026-12-27T19:08:59.429Z",
-     "fetchedAt": "2026-12-27T19:08:59.429Z"
-    },
-    {
-     "game": "arcade-basketball",
-     "gameName": "Arcade Basketball",
-     "source": "RoCodes.gg",
-     "sources": [
-      "RoCodes.gg"
-     ],
-     "sourceUrls": {
-      "RoCodes.gg": "https://rocodes.gg/codes/arcade-basketball"
-     },
-     "code": "CANDYLAND",
-     "reward": "",
-     "date": "2026-12-27T18:53:00.036Z",
-     "endsAt": null,
-     "verified": false,
-     "firstSeenAt": "2026-12-27T19:08:59.429Z",
-     "fetchedAt": "2026-12-27T19:08:59.429Z"
-    },
-    {
-     "game": "arcade-basketball",
-     "gameName": "Arcade Basketball",
-     "source": "RoCodes.gg",
-     "sources": [
-      "RoCodes.gg"
-     ],
-     "sourceUrls": {
-      "RoCodes.gg": "https://rocodes.gg/codes/arcade-basketball"
-     },
-     "code": "BURRR",
-     "reward": "",
-     "date": "2026-12-27T18:52:59.683Z",
-     "endsAt": null,
-     "verified": false,
-     "firstSeenAt": "2026-12-27T19:08:59.429Z",
-     "fetchedAt": "2026-12-27T19:08:59.429Z"
-    }
-   ]
-  },
-  "roblox:diesel-n-steel": {
-   "nama": "Diesel n' Steel",
-   "slug": "diesel-n-steel",
-   "pemain": 555,
-   "jenis": "baru",
-   "sejak": "2026-12-27T23:07:00.099Z",
-   "kode": [
-    {
-     "code": "XMAS26!",
-     "reward": null,
-     "baru": true,
-     "s": "f04edaa75f",
-     "putusan": "ok"
-    }
-   ],
-   "titip": [
-    {
-     "code": "XMAS26!",
-     "reward": "",
-     "denSejak": "2026-12-27T15:08:17.750Z",
-     "firstSeenAt": "2026-12-27T23:01:53.220Z",
-     "date": "2026-12-27T15:08:17.750Z"
-    }
-   ]
-  },
-  "roblox:universal-tower-defense-z": {
-   "nama": "Universal Tower Defense Z",
-   "slug": "universal-tower-defense-z",
-   "pemain": 16205,
-   "jenis": "baru",
-   "sejak": "2026-12-28T02:07:09.229Z",
-   "kode": [
-    {
-     "code": "UTDXComeback!",
-     "reward": "Likely rewards: Trait Rerolls",
-     "baru": true,
-     "s": "ce24c88271",
+     "s": "ea3b3a07db",
      "bukti": {
       "sumber": [
-       "Roblox Den"
+       "Beebom"
       ],
-      "hadiahSumber": "Likely rewards: Trait Rerolls",
-      "resmi": []
+      "hadiahSumber": "3k Snowflakes",
+      "resmi": [
+       {
+        "asal": "Destroy Planets for Powers! (grup Roblox) (dimasukkan manual)",
+        "waktu": "2026-12-25T16:28:22Z",
+        "url": "https://www.roblox.com/communities/252738393/x#!/announcements/7c1540eb-6d22-4cca-8307-794219edccbd",
+        "teks": "NEW CODES\nMERRYCHRISTMAS - 3k snowflakes\nMIHUPD - 300 trait rerolls"
+       }
+      ]
      }
     },
     {
-     "code": "Update4.5!",
-     "reward": null,
-     "baru": true,
-     "s": "dd06ed6e05",
+     "code": "MIHUPD",
+     "reward": "300 trait rerolls",
+     "resmi": true,
+     "s": "eb523727b7",
      "bukti": {
       "sumber": [
-       "Roblox Den"
+       "Beebom"
       ],
-      "resmi": []
+      "hadiahSumber": "300 Trait Rerolls",
+      "resmi": [
+       {
+        "asal": "Destroy Planets for Powers! (grup Roblox) (dimasukkan manual)",
+        "waktu": "2026-12-25T16:28:22Z",
+        "url": "https://www.roblox.com/communities/252738393/x#!/announcements/7c1540eb-6d22-4cca-8307-794219edccbd",
+        "teks": "NEW CODES\nMERRYCHRISTMAS - 3k snowflakes\nMIHUPD - 300 trait rerolls"
+       }
+      ]
      }
     },
     {
-     "code": "Universal4.5",
-     "reward": "Likely rewards: Trait Rerolls",
-     "baru": true,
-     "s": "9105cf674f",
+     "code": "MINIUPDATE",
+     "reward": "1 hour of 2x Power and 2x Ore and 100 trait rerolls and 100 star shards",
+     "resmi": true,
+     "s": "aa120455fc",
      "bukti": {
       "sumber": [
-       "Roblox Den"
+       "Beebom"
       ],
-      "hadiahSumber": "Likely rewards: Trait Rerolls",
-      "resmi": []
+      "hadiahSumber": "100 Trait Rerolls, 100 Star Shards, x2 Power and x2 Ore for 60 min",
+      "resmi": [
+       {
+        "asal": "Destroy Planets for Powers! (grup Roblox) (dimasukkan manual)",
+        "waktu": "2026-12-22T06:45:15Z",
+        "url": "https://www.roblox.com/communities/252738393/x#!/announcements/b1d9cc9e-3473-4c3b-b9e4-f5da93bf79ee",
+        "teks": "CODES\nCurrent codes are:\nMINIUPDATE - 1 hour of 2x Power and 2x Ore and 100 trait rerolls and 100 star shards\nSORRYFORDELAY - 696 Candy\nTYFOR15KCCU - 30 min x2 Power and 30 min x2 Ore\nTRAITS - 500 Trait Rerolls"
+       }
+      ]
      }
     },
     {
-     "code": "ApologiesForTheExtendedWait!",
-     "reward": "Likely rewards: Trait Rerolls",
-     "baru": true,
-     "s": "a0194c6410",
+     "code": "SORRYFORDELAY",
+     "reward": "696 Candy",
+     "resmi": true,
+     "s": "1a83edea76",
      "bukti": {
       "sumber": [
-       "Roblox Den"
+       "Beebom"
       ],
-      "hadiahSumber": "Likely rewards: Trait Rerolls",
-      "resmi": []
+      "hadiahSumber": "696 Candy",
+      "resmi": [
+       {
+        "asal": "Destroy Planets for Powers! (grup Roblox) (dimasukkan manual)",
+        "waktu": "2026-12-22T06:45:15Z",
+        "url": "https://www.roblox.com/communities/252738393/x#!/announcements/b1d9cc9e-3473-4c3b-b9e4-f5da93bf79ee",
+        "teks": "CODES\nCurrent codes are:\nMINIUPDATE - 1 hour of 2x Power and 2x Ore and 100 trait rerolls and 100 star shards\nSORRYFORDELAY - 696 Candy\nTYFOR15KCCU - 30 min x2 Power and 30 min x2 Ore\nTRAITS - 500 Trait Rerolls"
+       }
+      ]
      }
     },
     {
-     "code": "NewLooks!",
-     "reward": "100 Trait Rerolls",
-     "s": "583917ce66",
-     "putusan": "ok"
+     "code": "TYFOR15KCCU",
+     "reward": "30 min x2 Power and 30 min x2 Ore",
+     "resmi": true,
+     "s": "85df68002a",
+     "bukti": {
+      "sumber": [
+       "Beebom"
+      ],
+      "hadiahSumber": "x2 Power and x2 Ore for 30 min",
+      "resmi": [
+       {
+        "asal": "Destroy Planets for Powers! (grup Roblox) (dimasukkan manual)",
+        "waktu": "2026-12-22T06:45:15Z",
+        "url": "https://www.roblox.com/communities/252738393/x#!/announcements/b1d9cc9e-3473-4c3b-b9e4-f5da93bf79ee",
+        "teks": "CODES\nCurrent codes are:\nMINIUPDATE - 1 hour of 2x Power and 2x Ore and 100 trait rerolls and 100 star shards\nSORRYFORDELAY - 696 Candy\nTYFOR15KCCU - 30 min x2 Power and 30 min x2 Ore\nTRAITS - 500 Trait Rerolls"
+       }
+      ]
+     }
     },
     {
-     "code": "LastChanceUniversalBanner!",
-     "reward": "100K Universal Gems Part 1, 100K Universal Gems Part 2",
-     "s": "ba2a4ee5b4",
-     "putusan": "ok"
-    },
-    {
-     "code": "UPDATESOON",
-     "reward": "20k Gems, 25 Trait Rerolls",
-     "s": "07d2b56db7",
-     "putusan": "ok"
-    },
-    {
-     "code": "UniversalComeback!!",
-     "reward": "200 Trait Rerolls",
-     "s": "870f98929e",
-     "putusan": "ok"
-    },
-    {
-     "code": "THANKYOUFORWAITING",
-     "reward": "50 Stat Locks, 25 Trait Rerolls, 50 Stat Rerolls",
-     "s": "9845feccec",
-     "putusan": "ok"
-    },
-    {
-     "code": "DemonicCyborgEvolved",
-     "reward": "5K Gems and 25 Trait Rerolls",
-     "s": "501073b256",
-     "putusan": "ok"
-    }
-   ],
-   "titip": [
-    {
-     "code": "UTDXComeback!",
-     "reward": "Likely rewards: Trait Rerolls",
-     "denSejak": "2026-12-26T23:08:44.892Z",
-     "firstSeenAt": "2026-12-28T04:01:59.677Z",
-     "lemah": true,
-     "date": "2026-12-26T23:08:44.892Z"
-    },
-    {
-     "code": "Update4.5!",
-     "reward": "",
-     "denSejak": "2026-12-26T23:08:44.892Z",
-     "firstSeenAt": "2026-12-28T03:32:59.369Z",
-     "lemah": true,
-     "date": "2026-12-26T23:08:44.892Z"
-    },
-    {
-     "code": "Universal4.5",
-     "reward": "Likely rewards: Trait Rerolls",
-     "denSejak": "2026-12-26T23:08:44.892Z",
-     "firstSeenAt": "2026-12-28T02:02:01.281Z",
-     "lemah": true,
-     "date": "2026-12-26T23:08:44.892Z"
-    },
-    {
-     "code": "ApologiesForTheExtendedWait!",
-     "reward": "Likely rewards: Trait Rerolls",
-     "denSejak": "2026-12-26T23:08:44.892Z",
-     "firstSeenAt": "2026-12-27T01:02:15.582Z",
-     "lemah": true,
-     "date": "2026-12-26T23:08:44.892Z"
+     "code": "TRAITS",
+     "reward": "500 Trait Rerolls",
+     "resmi": true,
+     "s": "5cd336af95",
+     "bukti": {
+      "sumber": [
+       "Beebom"
+      ],
+      "hadiahSumber": "500 Trait Rerolls",
+      "resmi": [
+       {
+        "asal": "Destroy Planets for Powers! (grup Roblox) (dimasukkan manual)",
+        "waktu": "2026-12-22T06:45:15Z",
+        "url": "https://www.roblox.com/communities/252738393/x#!/announcements/b1d9cc9e-3473-4c3b-b9e4-f5da93bf79ee",
+        "teks": "CODES\nCurrent codes are:\nMINIUPDATE - 1 hour of 2x Power and 2x Ore and 100 trait rerolls and 100 star shards\nSORRYFORDELAY - 696 Candy\nTYFOR15KCCU - 30 min x2 Power and 30 min x2 Ore\nTRAITS - 500 Trait Rerolls"
+       }
+      ]
+     }
     }
    ]
   }
