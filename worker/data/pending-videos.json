@@ -1,67 +1,6 @@
 [
   {
     "platform": "ROBLOX",
-    "id": "combat-arena",
-    "name": "Combat Arena",
-    "displayName": "[UPD] Combat Arena",
-    "slug": "combat-arena",
-    "players": 1131,
-    "redeemNote": null,
-    "alias": null,
-    "rank": 1131,
-    "newCodes": [
-      {
-        "game": "combat-arena",
-        "gameName": "Combat Arena",
-        "source": "RoCodes.gg",
-        "sources": [
-          "RoCodes.gg"
-        ],
-        "sourceUrls": {
-          "RoCodes.gg": "https://rocodes.gg/codes/combat-arena"
-        },
-        "code": "MERRYXMAS",
-        "date": "2026-12-28T16:02:02.031Z",
-        "verified": false,
-        "firstSeenAt": "2026-12-28T20:01:44.080Z",
-        "fetchedAt": "2026-12-28T20:01:44.080Z",
-        "reward": "Christmas Gift Box & Frostfall Case"
-      }
-    ],
-    "activeCount": 2,
-    "fetchedAt": "2026-12-28T20:12:33.736Z",
-    "kodeResmi": [],
-    "allCodes": [
-      "MERRYXMAS",
-      "JUSTFORFUN"
-    ],
-    "displayCodes": [
-      {
-        "code": "MERRYXMAS",
-        "reward": "Christmas Gift Box & Frostfall Case",
-        "isNew": true
-      },
-      {
-        "code": "JUSTFORFUN",
-        "reward": "Primordial Crate",
-        "isNew": false
-      }
-    ],
-    "descCodes": [
-      {
-        "code": "MERRYXMAS",
-        "reward": "Christmas Gift Box & Frostfall Case",
-        "isNew": true
-      },
-      {
-        "code": "JUSTFORFUN",
-        "reward": "Primordial Crate",
-        "isNew": false
-      }
-    ]
-  },
-  {
-    "platform": "ROBLOX",
     "id": "flashpoint-worlds-collide",
     "name": "Flashpoint Worlds Collide",
     "displayName": "[❄️] FLASHPOINT⚡",
