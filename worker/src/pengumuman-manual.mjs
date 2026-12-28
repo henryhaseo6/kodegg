@@ -808,6 +808,13 @@ export const PENGUMUMAN_MANUAL = [
     teks: "Hello! Here is the code:\n\nVERFALLOPENTEST\n\nAll you need to do is redeem it s you would normally, then in the War Table menu, click the Three stacked lines button top open up more for gameplay options, and you will have story mode unlocked again, where you can then create lobbies!",
     kode: [{ code: "VERFALLOPENTEST", reward: "story mode unlocked", batas: 300, cek: true }],
   },
+  // Trench Decay — playtest War Table. Bot membaca kodenya tanpa kuota ("400 Playtest slots").
+  {
+    game: "trench-decay", platform: "roblox", waktu: "2026-12-28T18:01:26Z", server: "TRENCH: DECAY #announcements", dariTeks: true, kuota: 1,
+    url: "https://discord.com/channels/1435354354533273663/1435356607021191370/1587168615751483533",
+    teks: "Here is the code: THEFIRSTWAR (400 Playtest slots)\n\nYou will simply need to navigate to the three dashed menu button and click on War Table. From there, you can play as you wish!",
+    kode: [{ code: "THEFIRSTWAR", batas: 400 }],
+  },
   // Blue Archive — #game-news (screenshot pemilik situs 17 Des 2026). Kodenya
   // HANYA di banner, di bawah label "COUPON CODE". Awal teks pesan terpotong
   // di screenshot; bagian yang terlihat disalin. 5YEARSWITHSENSEI masih tampil
