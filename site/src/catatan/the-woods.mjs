@@ -1,0 +1,316 @@
+// Catatan KodeGG untuk The Woods (Roblox, grup The Woods Community [V] 33699224). Bahan: #announcements, #codes, #updates, #faq, dan
+// #questions Discord resminya (12 Nov sampai 28 Des 2026, diekspor pemilik situs 28 Des 2026; kodenya di
+// worker/src/pengumuman-manual.mjs), layar di dalam game dari screenshot pemain, serta halaman dan event resminya di Roblox (API publik).
+// Halaman topiknya di woods-topik.mjs.
+//
+// Syarat V1 untuk Nuke baru berlaku sejak 19 Des 2026, borgol dan Conditioning sejak 27 Des 2026, jadi jawaban pemain sebelum itu dibuang.
+// Harga Medical Specialist, Riot Captain, Engineer, dan Administrator tak ada di bahan: jangan ditebak.
+// Harga Robux dan bundle berbayar dilewati. Tak ada yang diuji di dalam game.
+import { topik } from "./woods-topik.mjs";
+const t = (id, en) => ({ id, en });
+
+export default {
+  halaman: {
+    topik: t("Power, Nuke & Role", "Powers, Nuke & Roles"),
+    update: t(
+      "Update The Woods terbaru: Christmas Skins, Job Board, Telekinesis, Shapeshift, dan riwayat patch sejak November.",
+      "The latest The Woods updates: Christmas Skins, the Job Board, Telekinesis, Shapeshift and past patches.",
+    ),
+    panduan: t(
+      "Panduan The Woods: cara mendapat tiap power, menjadi Nuke, training, role terbaik, dan credit cepat.",
+      "The Woods guide: how to get every power, become the Nuke, train your stats, pick a role and earn credits.",
+    ),
+  },
+  gambarMilik: "The Woods",
+  gambarAsal: t("dari halaman resminya di Roblox, serta screenshot pemain di Discord resminya", "comes from its official Roblox page and player screenshots on its official Discord"),
+  diperbarui: "2026-12-28T15:13:00Z",
+  ringkas: t(
+    "The Woods adalah game roleplay dan aksi di Roblox tentang fasilitas rahasia yang menguji serum V pada tahanan. Kamu bermain sebagai Prisoner, Scientist, Security, atau Administrator. Prisoner bisa mendapat 21 power, dari Flight sampai Nuke. Gamenya dibuat 3 Oktober 2026, dan kodenya memberi Credits serta crate skin.",
+    "The Woods is a Roblox roleplay and action game about a secret facility that tests V serums on prisoners. You play as a Prisoner, Scientist, Security or the Administrator. Prisoners can get 21 powers, from Flight to the Nuke. The game was created on 3 October 2026, and its codes give Credits and skin crates.",
+  ),
+  mendatang: [
+    {
+      sampai: "2027-01-01T17:57:00Z",
+      id: ["Update 2.0 dan Admin Abuse, 2 Januari, 00.57 WIB", "Jadwalnya dari event resmi di halaman Roblox-nya. Developer sering memberi kode baru saat update besar, jadi cek halaman kodenya sesudah itu."],
+      en: ["Update 2.0 and Admin Abuse, 1 January, 17:57 UTC", "The time comes from the official event on its Roblox page. The developer often gives out new codes with a big update, so check the codes page afterwards."],
+    },
+  ],
+  ejaan: [
+    { kode: "3k", id: "k kecil", en: "lowercase k" },
+    { kode: "2K6K", id: "kedua K besar", en: "both Ks are capitals" },
+  ],
+  tabel: [
+    {
+      judul: t("Semua power dan cara mendapatnya", "Every power and how to get it"),
+      ket: t(
+        "Dari kartu Index di dalam game, catatan update resmi, dan panduan pemain di Discord resminya. \"Acak\" berarti bisa keluar dari serum V mana pun.",
+        "From the in-game Index, the official update notes and the player guide on the official Discord. \"Random\" means it can come from any V serum.",
+      ),
+      kolom: { id: ["Power", "Cara mendapat"], en: ["Power", "How to get it"] },
+      data: {
+        id: [
+          ["Nuke", "V1, Resistance 15, Radiation Chamber"], ["Rampager", "Size Manipulation, lalu V1 (50%)"], ["Blood", "RH-Null, lalu V1"], ["Wings", "RH-Null, lalu V1"],
+          ["Tendrils", "Decay, lalu V1"], ["Overheat", "Pyrokinesis, lalu V1"], ["Rock Hard", "Hanya V1"], ["Gravity", "Hanya V1"],
+          ["Shapeshift", "Acak, langka"], ["Telekinesis", "Acak"], ["Warp Speed", "Biasanya Speed 10 ke atas"],
+          ["Laser Vision", "Acak"], ["Pyrokinesis", "Acak"], ["Stormfront", "Acak"], ["Light", "Acak"], ["Frost", "Acak"], ["Sonic Scream", "Acak"], ["Size Manipulation", "Acak"],
+          ["Flight", "Power kedua, acak"], ["Invisibility", "Power kedua, acak"], ["Regeneration", "Power kedua, acak"],
+        ],
+        en: [
+          ["Nuke", "V1, 15 Resistance, Radiation Chamber"], ["Rampager", "Size Manipulation, then V1 (50%)"], ["Blood", "RH-Null, then V1"], ["Wings", "RH-Null, then V1"],
+          ["Tendrils", "Decay, then V1"], ["Overheat", "Pyrokinesis, then V1"], ["Rock Hard", "V1 only"], ["Gravity", "V1 only"],
+          ["Shapeshift", "Random, rare"], ["Telekinesis", "Random"], ["Warp Speed", "Usually 10 Speed or more"],
+          ["Laser Vision", "Random"], ["Pyrokinesis", "Random"], ["Stormfront", "Random"], ["Light", "Random"], ["Frost", "Random"], ["Sonic Scream", "Random"], ["Size Manipulation", "Random"],
+          ["Flight", "Secondary, random"], ["Invisibility", "Secondary, random"], ["Regeneration", "Secondary, random"],
+        ],
+      },
+    },
+    {
+      judul: t("Harga class dan barang", "Class and item prices"),
+      ket: t(
+        "Dalam credit. Harga Containment Warden, Subject Handler, crate biasa, Rebreather, dan Crowbar dari pemain, sisanya dari layar toko dan catatan update. Harga class lain belum kami temukan.",
+        "In credits. The Containment Warden, Subject Handler, normal crate, Rebreather and Crowbar prices come from players, the rest from shop screens and update notes. We haven't found the other class prices.",
+      ),
+      kolom: { id: ["Nama", "Credit"], en: ["Name", "Credits"] },
+      data: {
+        id: [
+          ["Nu-7", "57.000"], ["Skin Yeti", "50.000"], ["Containment Warden", "37.000"], ["Geneticist", "22.500"], ["Subject Handler", "15.000"], ["Christmas Crate", "8.000"], ["Color Crate", "5.000"], ["Gun Skin Crate", "5.000"],
+          ["Sonic Disruptor", "5.000"], ["Cryo Projector", "3.000"], ["Senjata berat", "3.000, satu nyawa"], ["Rebreather", "300"], ["Crowbar", "100"], ["Suppressor Shot", "100"],
+        ],
+        en: [
+          ["Nu-7", "57,000"], ["Yeti skin", "50,000"], ["Containment Warden", "37,000"], ["Geneticist", "22,500"], ["Subject Handler", "15,000"], ["Christmas Crate", "8,000"], ["Color Crate", "5,000"], ["Gun Skin Crate", "5,000"],
+          ["Sonic Disruptor", "5,000"], ["Cryo Projector", "3,000"], ["Heavy weapon", "3,000, one life"], ["Rebreather", "300"], ["Crowbar", "100"], ["Suppressor Shot", "100"],
+        ],
+      },
+    },
+  ],
+  // Halaman topik di /panduan/<slug>/ (woods-topik.mjs).
+  kelas: {
+    topik: true,
+    judul: t("Panduan per topik", "Guides by topic"),
+    ket: t("Halaman yang lebih rinci, dengan gambar dari dalam game.", "More detailed pages, with pictures from the game."),
+  },
+  angka: [
+    ...topik,
+    {
+      judul: t("Mulai dari mana", "Where to start"),
+      ket: t(
+        "Urutan untuk pemain baru, dari saran pemain di Discord resminya dan aturan sampai update 27 Desember 2026.",
+        "An order for new players, based on advice from the official Discord and the rules up to the 27 December 2026 update.",
+      ),
+      baris: [
+        { nama: t("Tukar kode dulu", "Redeem the codes first"), id: "Buka Menu > Codes. Kode Natalnya memberi Credits dan crate, cukup untuk gadget pertamamu.", en: "Open Menu > Codes. The Christmas codes give Credits and crates, enough for your first gadgets." },
+        { nama: t("Main tiap tim sekali", "Play every team once"), kelas: "roles", id: "Quest pertama di tiap tim memberi 100 credit dan menunjukkan jalannya dengan jejak emas. Itu juga cara termudah mengenal peta.", en: "Your first quest on each team pays 100 credits and shows the way with a gold trail. It is also the easiest way to learn the map." },
+        { nama: t("Jadi Prisoner dan ikut scientist", "Be a Prisoner and follow a scientist"), kelas: "powers", id: "Tunggu di antrean dan jangan menyerang siapa pun. Scientist akan mengotorisasimu dan menyuntikmu dengan V, tanpa kamu perlu mencuri apa pun.", en: "Wait in line and don't attack anyone. A scientist will authorize you and inject you with V, so you don't have to steal anything." },
+        { nama: t("Latih stat sesudah disuntik", "Train after your injection"), kelas: "training", id: "Bench press sampai 3 kali dan treadmill sekali. Latihan sebelum V pertama hilang.", en: "Use the bench press up to 3 times and the treadmill once. Training before your first V is lost." },
+        { nama: t("Kumpulkan credit sebagai Scientist", "Earn credits as a Scientist"), kelas: "credits-escape", id: "Quest-nya membayar sampai 350 credit. Targetkan Geneticist kalau kamu ingin power, atau Nu-7 kalau kamu suka menjaga.", en: "Its quests pay up to 350 credits. Save for the Geneticist if you want powers, or Nu-7 if you like guarding." },
+        { nama: t("Baru kejar Nuke", "Then go for the Nuke"), kelas: "nuke", id: "Butuh V1, Resistance 15, dan scientist yang sabar. Siapkan beberapa kali coba.", en: "You need V1, 15 Resistance and a patient scientist. Expect several attempts." },
+      ],
+    },
+    {
+      judul: t("Tombol penting", "Controls to remember"),
+      ket: t("Tombol PC dari layar di dalam game, serta tombol controller dan HP dari catatan update 24 dan 27 Desember 2026.", "PC keys come from in-game screens, controller and phone buttons from the 24 and 27 December 2026 update notes."),
+      baris: [
+        { nama: "PC", id: "Tab untuk status, M untuk menu pengaturan, E untuk berinteraksi dan menyuntik, serta ~ untuk inventory tambahan.", en: "Tab for your status, M for settings, E to interact and inject, and ~ for the extra inventory." },
+        { nama: "Controller", id: "Tombol View menyalakan kursor. LB dan RB membuka inventory tambahan, dan D-pad bawah memakai power kedua saat kamu punya Wings, Blood, atau Rock Hard.", en: "The View button turns on the cursor. LB and RB reach the extra inventory, and D-pad down uses your secondary ability with Wings, Blood and Rock Hard." },
+        { nama: t("HP", "Phone"), id: "Tombol khusus muncul saat dibutuhkan: HOLD SURRENDER, BREAK FREE, dan BEAM untuk Nuke.", en: "Special buttons appear when you need them: HOLD SURRENDER, BREAK FREE and BEAM for the Nuke." },
+        { nama: t("Power sambil memegang senjata", "Powers with a gun in hand"), id: "Kalau senjatamu punya beberapa mode tembak, power kedua Rock Hard, Wings, dan Blood pindah ke N. B hanya mengganti mode tembak.", en: "If your gun has fire modes, the secondary ability of Rock Hard, Wings and Blood moves to N. B only switches the fire mode." },
+      ],
+    },
+    {
+      judul: t("Peluang isi crate", "Crate odds"),
+      ket: t("Dari toko crate di dalam game, 25 Desember 2026. Skin ganda menjadi 250 credit, atau 2.000 credit dari Christmas Crate.", "From the in-game crate shop, 25 December 2026. A duplicate turns into 250 credits, or 2,000 from the Christmas Crate."),
+      baris: [
+        { nama: "Color Crate", id: "Red, Green, Black, White, Blue, dan Yellow masing-masing 15%. Permafrost untuk Rock Hard dan Frozen Vein untuk Blood masing-masing 5%.", en: "Red, Green, Black, White, Blue and Yellow at 15% each. Permafrost for Rock Hard and Frozen Vein for Blood at 5% each." },
+        { nama: "Gun Skin Crate", id: "Containment Orange dan Arctic 13,2%, Olive Drab dan Desert Tan 13,1%, Compound V dan Hazard 10,5%, Vought Gold dan Blood Moon 7,9%, serta Woods Camo dan Carbon Fibre 5,3%.", en: "Containment Orange and Arctic 13.2%, Olive Drab and Desert Tan 13.1%, Compound V and Hazard 10.5%, Vought Gold and Blood Moon 7.9%, Woods Camo and Carbon Fibre 5.3%." },
+        { nama: "Christmas Crate", id: "Satu dari enam skin class Natal secara acak, 8.000 credit. Membeli skin yang kamu mau langsung harganya mulai 25.000 credit.", en: "One of six Christmas class skins at random, 8,000 credits. Buying the skin you want directly starts at 25,000 credits." },
+      ],
+    },
+    {
+      judul: t("Yang sering ditanyakan", "Questions players keep asking"),
+      ket: t("Dari channel dan forum #questions di Discord resminya, 12 sampai 28 Desember 2026.", "From the #questions channel and forum on the official Discord, 12 to 28 December 2026."),
+      baris: [
+        { nama: t("Bisakah scientist punya power?", "Can a scientist have powers?"), kelas: "roles", id: "Tidak, kecuali Geneticist. Guard dan Administrator juga tidak bisa.", en: "No, except for the Geneticist. Guards and the Administrator can't either." },
+        { nama: t("Kenapa stat-ku berhenti di 6?", "Why are my stats stuck at 6?"), kelas: "training", id: "Itu batas tanpa serum. Kamu harus disuntik V untuk melewatinya.", en: "That is the limit without a serum. You need a V injection to go past it." },
+        { nama: t("Ada power Homelander?", "Is there a Homelander power?"), kelas: "powers", id: "Tidak ada. Pemain menirunya dengan Laser Vision ditambah Flight.", en: "No. Players copy him with Laser Vision plus Flight." },
+        { nama: t("Untuk apa Research Points?", "What are Research Points for?"), kelas: "roles", id: "Untuk drone: senjata dan tampilannya. Class, gadget, dan crate memakai credit.", en: "For drones: their weapons and looks. Classes, gadgets and crates use credits." },
+        { nama: t("Di mana membuka crate?", "Where do I open crates?"), kelas: "credits-escape", id: "Di Menu > Customize > Crates.", en: "In Menu > Customize > Crates." },
+        { nama: t("Game-nya berat di perangkatku", "The game is slow on my device"), id: "Nyalakan Potato Mode di Settings > Display. Mode ini juga menyala sendiri kalau perangkatmu kesulitan.", en: "Turn on Potato Mode in Settings > Display. It also turns on by itself if your device is struggling." },
+        { nama: t("Bisa main tanpa darah?", "Can I turn off blood?"), id: "Bisa. Ada pilihannya di Settings sejak 24 Desember.", en: "Yes. There has been a toggle in Settings since 24 December." },
+        { nama: t("Ada wiki atau Trello resmi?", "Is there an official wiki or Trello?"), id: "Belum ada sampai 28 Desember 2026. Tautan resminya hanya halaman game dan grup Roblox-nya.", en: "Not as of 28 December 2026. The only official links are the game page and its Roblox group." },
+      ],
+    },
+  ],
+  panduan: {
+    judul: t("Panduan pemain di Discord", "The player guide on Discord"),
+    ket: t(
+      "Thread ini ada di forum #questions. Kamu harus masuk ke Discord resminya dulu untuk membukanya.",
+      "This thread is in the #questions forum. You need to join the official Discord first to open it.",
+    ),
+    daftar: [
+      { nama: "The Answers Guide", url: "https://discord.com/channels/1563026875016544287/1585441041446608936", oleh: "Joniye89", waktu: "2026-12", kelas: ["powers", "nuke", "roles", "training", "credits-escape"], id: "jawaban untuk 14 pertanyaan yang paling sering muncul", en: "answers to the 14 most common questions" },
+    ],
+  },
+  lain: [
+    {
+      id: ["Isi game-nya", "Game ini berisi kekerasan dan darah. Darahnya bisa dimatikan di Settings."],
+      en: ["What's in the game", "The game contains violence and blood. You can turn the blood off in Settings."],
+    },
+  ],
+  gambar: [],
+  sumberUpdate: {
+    url: "https://discord.gg/8p7JSSsvQW",
+    id: ["Dirangkum dari pengumuman di", "Discord resmi The Woods"],
+    en: ["Summarised from the announcements on the", "official The Woods Discord"],
+  },
+  update: [
+    { waktu: "2026-12-27T14:06:00Z", besar: true, kode: [],
+      id: ["Christmas Skins dan aturan subject baru", "Enam skin class Natal, Yeti untuk Rampager, Job Board, hadiah rank, dan Conditioning. Borgol jadi jauh lebih sulit dilepas."],
+      en: ["Christmas Skins and fairer subjects", "Six Christmas class skins, a Yeti for the Rampager, the Job Board, rank rewards and Conditioning. Handcuffs are much harder to break."],
+      rincian: {
+        id: [
+          "Class Skins: Bad Santa, Mad Elf, Christmas Security, Christmas Geneticist, Nutcracker, dan Krampus",
+          "Christmas Crate: 8.000 credit di Receptionist, dan 2.000 credit kembali kalau skinnya sudah kamu punya",
+          "Yeti: skin terbatas untuk Rampager, 50.000 credit",
+          "Global Events: hadiah credit, crate, dan 2x Credit untuk semua server sekaligus",
+          "Job Board: 20 credit per tugas untuk prisoner, ditambah 50 untuk satu shift penuh berisi 5 tugas",
+          "Rank Rewards: tiap rank membayar credit dan crate sekali, termasuk rank yang sudah lewat",
+          "Conditioning: tiap dosis tambahan V yang sama membuka 1 poin latihan, sampai 3 poin dan berhenti di 15",
+          "Bench Spotting: berdiri di belakang orang yang bench press supaya repetisinya lebih cepat",
+          "Power Failures: nyalakan lagi listrik di titik yang ditandai untuk mendapat credit",
+          "Borgol: 10 detik di Strength 10, 6 detik di Strength 15, dan dua kali lebih lama kalau dipegang guard",
+          "Menembak target yang terjaring atau diborgol kini memberi tahu bahwa damage-nya 70% lebih sedikit",
+          "Otorisasi: satu pukulan nyasar tidak lagi menghapusnya, tetapi memukul gate dua kali iya",
+          "Rekrutan Administrator yang menyerang staf menjadi traitor dan tidak bisa direkrut selama 10 menit",
+          "Tranq Pistol: tidak bisa lagi membuat orang tidur terus-menerus",
+          "Net Launcher dan Gas Mask yang dibeli tidak lagi hilang sesudah masuk ulang",
+        ],
+        en: [
+          "Class Skins: Bad Santa, Mad Elf, Christmas Security, Christmas Geneticist, Nutcracker and Krampus",
+          "Christmas Crate: 8,000 credits at the Receptionist, with 2,000 credits back for a skin you already own",
+          "Yeti: a limited Rampager skin, 50,000 credits",
+          "Global Events: credit gifts, crate drops and 2x Credit boosts for every server at once",
+          "Job Board: 20 credits per task for prisoners, plus 50 for a full shift of 5 tasks",
+          "Rank Rewards: every rank pays credits and crates once, including ranks you already passed",
+          "Conditioning: each extra dose of the same V opens 1 training point, up to 3 points and stopping at 15",
+          "Bench Spotting: stand behind someone on the bench press to speed up their reps",
+          "Power Failures: bring the lights back at a marked power point to earn credits",
+          "Handcuffs: 10 seconds at 10 Strength, 6 seconds at 15 Strength, and twice as long while a guard holds you",
+          "Shooting a netted or cuffed target now tells you they take 70% less damage",
+          "Authorization: one stray punch no longer ends it, but hitting a gate twice does",
+          "Administrator recruits who attack staff become traitors and can't be recruited for 10 minutes",
+          "Tranq Pistol: it can no longer keep someone asleep forever",
+          "Bought Net Launchers and Gas Masks no longer vanish after a rejoin",
+        ],
+      } },
+    { waktu: "2026-12-25T07:03:00Z", kode: [],
+      id: ["AFK Place", "Tempat AFK ditambahkan. Developer juga menyembunyikan satu hadiah khusus di dalam game, tanpa memberi tahu tempatnya."],
+      en: ["AFK Place", "An AFK place was added. The developer also hid a special gift in the game without saying where."] },
+    { waktu: "2026-12-24T17:43:00Z", kode: ["3k"],
+      id: ["Perbaikan railgun", "Railgun dan beberapa senjata lain diperbaiki, disusul satu kode terakhir."],
+      en: ["Railgun fix", "The railgun and several other guns were fixed, followed by one last code."] },
+    { waktu: "2026-12-24T17:00:00Z", besar: true, kode: ["2K6K", "XMAS", "TELEKINESIS"],
+      id: ["Telekinesis, Shapeshift, dan Regeneration", "Tiga power baru, cara menyerah untuk prisoner, dua quest Security, dan banyak perbaikan untuk HP dan console."],
+      en: ["Telekinesis, Shapeshift and Regeneration", "Three new powers, a way for prisoners to surrender, two Security quests and many fixes for phones and consoles."],
+      rincian: {
+        id: [
+          "Telekinesis: angkat, gerakkan, lempar, dan dorong orang",
+          "Shapeshift: tiru penampilan seseorang selama 60 detik, lalu serang tiba-tiba",
+          "Regeneration: power kedua yang langka. Second Wind mengembalikan 40% darah, dengan jeda 60 detik",
+          "Surrender: tahan J di dekat guard. Kalian berdua mendapat credit begitu kamu dikurung",
+          "Quest Security baru: Priority transfer dan Peaceful arrest",
+          "Permafrost dan Frozen Vein: skin power musim dingin, masing-masing 5% dari Color Crate",
+          "Quest pertama di tiap tim: 100 credit dengan jejak emas",
+          "Toko crate menampilkan peluang tiap skin",
+          "Potato Mode dan pilihan mematikan darah di Settings",
+          "Borgol, shiv, dan beberapa power tidak lagi menembus dinding",
+          "Suppression mematikan Warp Speed dan menghentikan Heatwave milik Overheat",
+          "Dosis tambahan tidak lagi menghapus stat hasil latihan",
+        ],
+        en: [
+          "Telekinesis: lift, move, throw and shove people",
+          "Shapeshift: copy someone's look for 60 seconds, then ambush",
+          "Regeneration: a rare secondary. Second Wind restores 40% health, with a 60 second cooldown",
+          "Surrender: hold J near a guard. You both earn credits once you are locked up",
+          "New Security quests: Priority transfer and Peaceful arrest",
+          "Permafrost and Frozen Vein: winter ability skins, 5% each from the Color Crate",
+          "Your first quest on each team: 100 credits with a gold trail",
+          "The crate shop shows the chance of every skin",
+          "Potato Mode and a blood toggle in Settings",
+          "Handcuffs, shivs and several powers no longer work through walls",
+          "Suppression switches off Warp Speed and stops Overheat's Heatwave",
+          "Extra doses no longer wipe trained stats",
+        ],
+      } },
+    { waktu: "2026-12-19T03:48:00Z", besar: true, kode: [],
+      id: ["Blood dan Rock Hard", "Dua power baru dari V1. Sejak update ini, hanya supe V1 yang bisa menjadi Nuke."],
+      en: ["Blood and Rock Hard", "Two new powers from V1. Since this update, only V1 supes can become the Nuke."] },
+    { waktu: "2026-12-12T18:08:00Z", besar: true, kode: ["UPD2WOOO!", "SORRY4_2SHUTDOWNS!"],
+      id: ["Update 2: peta lebih luas", "Aula injeksi, blok sel supe, Administrative Department, klasifikasi supe, serta XP dan rank."],
+      en: ["Update 2: a bigger map", "The injection hall, supe cell block, Administrative Department, supe classification, plus XP and ranks."],
+      rincian: {
+        id: [
+          "Aula injeksi dengan ruangan yang bisa diklaim",
+          "Supe Cell Block dengan sel uranium, serta area penjara dan Security yang lebih luas",
+          "Scientist hanya bisa menyuntik subject yang mereka otorisasi, di area yang ditentukan",
+          "Klasifikasi supe, serta 2 quest baru untuk scientist dan 2 untuk Security",
+          "Medical Specialist bisa berganti antara mode Heal dan Prosthetics",
+          "Administrator pindah ke departemennya sendiri dan bisa merekrut sampai 2 supe",
+          "Supe virus milik Security tidak lagi langsung membunuh",
+          "Ledakan Nuke tidak bisa dihentikan, tetapi jedanya lebih lama",
+          "Bonus headshot railgun turun dari 2x menjadi 1,4x",
+          "Warp Speed memakai lebih banyak stamina",
+        ],
+        en: [
+          "An injection hall with rooms you can claim",
+          "A Supe Cell Block with uranium cells, and larger prison and Security areas",
+          "Scientists can only inject subjects they authorized, in the designated area",
+          "Supe classification, plus 2 new quests for scientists and 2 for Security",
+          "The Medical Specialist can switch between Heal and Prosthetics",
+          "The Administrator moved to its own department and can recruit up to 2 supes",
+          "Security's supe virus no longer kills outright",
+          "A Nuke detonation can't be interrupted, but its cooldown is longer",
+          "The railgun's headshot bonus dropped from 2x to 1.4x",
+          "Warp Speed uses more stamina",
+        ],
+      } },
+    { waktu: "2026-12-02T20:00:00Z", besar: true, kode: [],
+      id: ["Update 1: Nu-7 dan tiga power baru", "Nu-7 dengan senjata berat, Medical Specialist, drone yang bisa diubah, serta Overheat, Tendrils, dan Wings."],
+      en: ["Update 1: Nu-7 and three new powers", "Nu-7 with heavy weapons, the Medical Specialist, customizable drones, plus Overheat, Tendrils and Wings."],
+      rincian: {
+        id: [
+          "Nu-7: class Security dengan railgun, BFG 50, TS12, dan Breacher, paling banyak 2 pemain",
+          "Senjata berat untuk satu nyawa, 3.000 credit, untuk semua pemain",
+          "Medical Specialist: prosthetic, peluang selamat dari V1 lebih tinggi, dan lebih cepat",
+          "Overheat, Tendrils, dan Wings, serta Serum Processor untuk membukanya",
+          "Drone dengan skin dan senjata berbeda, dibeli dengan Research Points",
+          "Skin dan attachment senjata di menu Customize",
+          "Resistance tinggi memberi peluang memantulkan peluru",
+          "Stormfront menyambar sampai 5 pemain",
+          "Flight memakai stamina, dan Warp Speed dilemahkan lagi",
+          "Geneticist: batas tim naik dari 1 menjadi 2, dan membawa sampai 6 vial",
+          "Kulkas Compound V sekarang butuh keycard",
+          "Alarm fasilitas saat terlalu banyak prisoner lepas, dengan credit tambahan untuk Security",
+        ],
+        en: [
+          "Nu-7: a Security class with the railgun, BFG 50, TS12 and Breacher, for at most 2 players",
+          "Heavy weapons for one life, 3,000 credits, for every player",
+          "Medical Specialist: prosthetics, better odds of surviving V1, and faster movement",
+          "Overheat, Tendrils and Wings, plus the Serum Processor that unlocks them",
+          "Drones with different skins and weapons, bought with Research Points",
+          "Weapon skins and attachments in the Customize menu",
+          "High Resistance gives a chance to deflect bullets",
+          "Stormfront chains to up to 5 players",
+          "Flight uses stamina, and Warp Speed was weakened again",
+          "Geneticist: the team cap rose from 1 to 2, carrying up to 6 vials",
+          "The Compound V fridge now needs a keycard",
+          "Facility alerts when too many prisoners are loose, with extra credits for Security",
+        ],
+      } },
+    { waktu: "2026-11-13T18:49:00Z", kode: [],
+      id: ["Update mobile", "Kontrol senjata dan power untuk HP, dan toko yang bisa dipakai lagi di layar kecil. Compound V dan V1 bisa diambil 3 kali sebelum jeda."],
+      en: ["Mobile update", "Gun and ability controls for phones, and shops that work on small screens again. Compound V and V1 can be collected 3 times before the cooldown."] },
+    { waktu: "2026-11-12T20:59:00Z", kode: [],
+      id: ["Warp Speed dilemahkan", "Pelemahan pertama Warp Speed yang tercatat di channel update resminya."],
+      en: ["Warp Speed weakened", "The first Warp Speed nerf recorded in the official updates channel."] },
+  ],
+};
