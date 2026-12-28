@@ -1,61 +1,6 @@
 [
   {
     "platform": "ROBLOX",
-    "id": "steal-with-spider-arms",
-    "name": "Steal with Spider Arms",
-    "displayName": "Steal with Spider Arms🕷️",
-    "slug": "steal-with-spider-arms",
-    "players": 2195,
-    "redeemNote": {
-      "en": "To use codes in Steal with Spider Arms, you must first finish the tutorial.",
-      "links": [],
-      "kind": "syarat"
-    },
-    "alias": null,
-    "rank": 2195,
-    "newCodes": [
-      {
-        "code": "SANTA",
-        "reward": "",
-        "denSejak": "2026-12-28T16:55:28.990Z",
-        "firstSeenAt": "2026-12-28T20:01:44.080Z",
-        "date": "2026-12-28T16:55:28.990Z"
-      }
-    ],
-    "activeCount": 2,
-    "fetchedAt": "2026-12-28T20:12:33.736Z",
-    "kodeResmi": [],
-    "allCodes": [
-      "SANTA",
-      "HUSS"
-    ],
-    "displayCodes": [
-      {
-        "code": "SANTA",
-        "reward": "",
-        "isNew": true
-      },
-      {
-        "code": "HUSS",
-        "reward": "100K Strength and 1 Ice Crown Egg",
-        "isNew": false
-      }
-    ],
-    "descCodes": [
-      {
-        "code": "SANTA",
-        "reward": "",
-        "isNew": true
-      },
-      {
-        "code": "HUSS",
-        "reward": "100K Strength and 1 Ice Crown Egg",
-        "isNew": false
-      }
-    ]
-  },
-  {
-    "platform": "ROBLOX",
     "id": "combat-arena",
     "name": "Combat Arena",
     "displayName": "[UPD] Combat Arena",
