@@ -190,6 +190,9 @@ jobs:
           # Kosong = 7. Kode tanpa tanggal rilis tak terpengaruh.
           NEW_MAX_AGE_DAYS: ${{ vars.NEW_MAX_AGE_DAYS }}
         run: |
+          # Pengumuman grup Roblox (src/grup-roblox.mjs): dibatasi 10 permintaan per menit, jadi dibaca pelan di
+          # latar bersama yang lain dan ditunggu di akhir langkah ini.
+          node worker/baca-grup.mjs > "$RUNNER_TEMP/grup.log" 2>&1 & GRUP=$!
           # Satu-satunya tempat yang boleh membuka whiteoutredeem.com dan kingshotredeem.com (masing-masing paling banyak sekali sejam, syarat izinnya).
           BACA_WHITEOUTREDEEM=1 node worker/fetch-codes.mjs || echo "codes gagal, lanjut"
           node worker/fetch-events.mjs || echo "events gagal, lanjut"
@@ -198,6 +201,8 @@ jobs:
           node worker/fetch-roblox-icons.mjs || echo "roblox icons gagal, lanjut"
           node worker/fetch-like.mjs || echo "jumlah like gagal, lanjut"
           node worker/fetch-nama-id.mjs || echo "judul Indonesia gagal, lanjut"
+          wait "$GRUP" || true
+          cat "$RUNNER_TEMP/grup.log" || true
 
       # KODE DARI DESKRIPSI GAME ROBLOX lewat Claude API (18 Des 2026), menggantikan jadwal
       # Claude Code di Mac pemilik situs. Hanya deskripsi yang BERUBAH sejak dibaca terakhir;

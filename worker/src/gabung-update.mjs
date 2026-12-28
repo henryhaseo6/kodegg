@@ -27,5 +27,7 @@ export function gabungUpdateResmi(a, b) {
     if (d.length) per[g] = d.sort((x, y) => String(y.waktu).localeCompare(String(x.waktu)));
   }
   const h = { ...a, update: Object.fromEntries(Object.entries(per).sort(([x], [y]) => x.localeCompare(y))), dibaca: { ...b.dibaca, ...a.dibaca } };
+  // Jatah harian ringkasan pengumuman grup (baca-update.mjs): catatan keduanya digabung.
+  if (a.grupPada || b.grupPada) h.grupPada = [...new Set([...(b.grupPada ?? []), ...(a.grupPada ?? [])])].sort();
   return a.ditahan || b.ditahan ? { ...h, ditahan: ditahanBerlaku([...(b.ditahan ?? []), ...(a.ditahan ?? [])], h) } : h;
 }

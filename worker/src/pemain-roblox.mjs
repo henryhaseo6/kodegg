@@ -85,7 +85,7 @@ export async function fetchPlayers(universeIds, { coba: COBA = 4 } = {}) {
       // `description` ikut dipungut untuk probe hulu (src/desc-probe.mjs). Sama
       // seperti rootPlaceId: datanya sudah ada di respons ini, jadi mencatatnya
       // tak menambah satu pun permintaan.
-      for (const g of (await res.json()).data ?? []) out[g.id] = { playing: g.playing ?? 0, name: g.name || null, rootPlaceId: g.rootPlaceId ?? null, description: g.description || "", l1: g.genre_l1 || null, l2: g.genre_l2 || null, visits: g.visits ?? null, favorit: g.favoritedCount ?? null, dibuat: g.created || null, diperbarui: g.updated || null };
+      for (const g of (await res.json()).data ?? []) out[g.id] = { playing: g.playing ?? 0, name: g.name || null, rootPlaceId: g.rootPlaceId ?? null, description: g.description || "", l1: g.genre_l1 || null, l2: g.genre_l2 || null, visits: g.visits ?? null, favorit: g.favoritedCount ?? null, dibuat: g.created || null, diperbarui: g.updated || null, grup: g.creator?.type === "Group" ? g.creator.id : null };
     } catch (e) {
       // Jaringan putus: setara 5xx — layak dicoba lagi, dan bila habis
       // percobaannya tetap DICATAT, bukan didiamkan seperti dulu.
@@ -102,7 +102,7 @@ export async function fetchPlayers(universeIds, { coba: COBA = 4 } = {}) {
 }
 
 /** Semua yang datang dari fetchPlayers (rumusnya di fetch-roblox.mjs). */
-const DARI_API = ["players", "peakHari", "peak7", "rawName", "rootPlaceId", "visits", "favorit", "dibuat", "diperbarui"];
+const DARI_API = ["players", "peakHari", "peak7", "rawName", "rootPlaceId", "visits", "favorit", "dibuat", "diperbarui", "grup"];
 
 /**
  * Batch yang GAGAL: pakai angka run sebelumnya (mutasi `g`).

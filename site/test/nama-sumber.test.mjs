@@ -1,7 +1,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
-import { dariSitus, namaPengumuman, namaSumber } from "../src/lib/nama-sumber.mjs";
+import { dariGrup, dariSitus, namaPengumuman, namaSumber } from "../src/lib/nama-sumber.mjs";
 import { SUMBER, SUMBER_KOMUNITAS } from "../../worker/src/sources/discord-resmi.mjs";
 
 test("nama sumber Discord diterjemahkan di EN, apa adanya di ID; nama diri tak berubah", () => {
@@ -22,6 +22,13 @@ test("baris kode & halaman Sumber memakai namaSumber, bukan nama mentah", () => 
   const baca = (f) => readFileSync(new URL(`../src/components/${f}`, import.meta.url), "utf8");
   assert.match(baca("CodeRow.astro"), /namaSumber\(s, lang\)/);
   assert.match(baca("SumberPage.astro"), /namaSumber\(s\.name, lang/);
+});
+
+test("pengumuman di grup Roblox disebut grup Roblox resmi, bukan Discord", () => {
+  const u = "https://www.roblox.com/communities/34744238/x#!/announcements/1d9bf49d-9931-4b9f-a625-f5ba01f27afd";
+  assert.equal(namaPengumuman(u, "id"), "grup Roblox resmi");
+  assert.equal(namaPengumuman(u, "en"), "official Roblox group");
+  for (const x of [null, "https://www.roblox.com/games/1/x", "https://www.roblox.com.palsu.id/communities/1"]) assert.equal(dariGrup(x), false);
 });
 
 test("pengumuman di papan STOVE disebut situs resmi, bukan Discord", () => {
