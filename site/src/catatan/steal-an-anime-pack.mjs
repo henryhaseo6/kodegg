@@ -133,11 +133,11 @@ export default {
       en: "All 7 Dragon Bolls, dungeon and raid teams, 19 traits, the Krampus Raid, plus 33 banner units and 27 gear items.",
     },
   },
-  diperbarui: "2026-12-28T11:23:00Z",
+  diperbarui: "2026-12-28T11:26:00Z",
   revisi: [
-    { waktu: "2026-12-28T11:23:00Z", di: ["shenran"], id: "Dibetulkan: Shenran tersedia sampai sekitar 11 Januari, bukan 13 Januari. Ditambah: peluang drop Dragon Bolls naik lagi 4x pada 28 Desember.", en: "Corrected: Shenran is available until about 11 January, not 13 January. Added: Dragon Bolls drop rates went up by another 4x on 28 December." },
-    { waktu: "2026-12-28T11:23:00Z", di: ["panduan"], id: "Ditambah: peluang drop Dragon Bolls naik lagi 4x pada 28 Desember.", en: "Added: Dragon Bolls drop rates went up by another 4x on 28 December." },
-    { waktu: "2026-12-28T11:23:00Z", di: ["infinite-train"], id: "Ditambah: pengali luck untuk Rare Chest di raid naik pada 28 Desember.", en: "Added: the luck multiplier for Rare Chests in raids went up on 28 December." },
+    { waktu: "2026-12-28T11:26:00Z", di: ["shenran"], id: "Dibetulkan: batas Shenran sekarang ditulis sekitar 11 Januari, menurut developer pada 28 Desember, sedangkan layar game sempat menunjuk sekitar 13 Januari. Ditambah: peluang drop Dragon Bolls naik lagi 4x pada 28 Desember.", en: "Corrected: Shenran's end date now reads about 11 January, based on the developer's 28 December message, while the in-game screen had pointed to about 13 January. Added: Dragon Bolls drop rates went up by another 4x on 28 December." },
+    { waktu: "2026-12-28T11:26:00Z", di: ["panduan"], id: "Ditambah: peluang drop Dragon Bolls naik lagi 4x pada 28 Desember.", en: "Added: Dragon Bolls drop rates went up by another 4x on 28 December." },
+    { waktu: "2026-12-28T11:26:00Z", di: ["infinite-train"], id: "Ditambah: pengali luck untuk Rare Chest di raid naik pada 28 Desember.", en: "Added: the luck multiplier for Rare Chests in raids went up on 28 December." },
   ],
   ringkas: {
     id: "Steal an Anime Pack adalah game Roblox tentang mencuri pack anime, mengumpulkan unitnya, lalu memakai unit itu untuk mencari uang dan melawan dungeon. Kodenya memberi boost singkat, seperti 3x Speed atau 2x Dungeon Drop Chances, dan hampir selalu keluar bersama update atau Admin Abuse.",
