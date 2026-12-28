@@ -1,5 +1,6 @@
 // The Legend of Neverland: riwayat banner Flower Fairy, Flower Fairy Season, dan Selection Pool, dihitung dari 940 pengumuman di
 // #official-news Discord resminya (Global), Apr 2022 – 20 Des 2026; diekspor pemilik situs 21 Des 2026.
+// Ditambah Refreshed Wind Selection Pool (diumumkan 25 Des 2026) dan Delphinium kembali (28 Des 2026).
 // Yang dihitung: pengumuman bertanggal yang memajang Flower Fairy itu sendiri, termasuk Simulated Link Pool; bukan Selection Pool,
 // Stage Card Pool, atau event lain. Banner yang selesai 04:59 ditulis selesai hari sebelumnya. Dua salah ketik developer dibetulkan:
 // Lycoris "2/11/2022" di posting 2 Des 2022, dan Bird of Paradise "28/2/2025" di posting 24 Jan 2025.
@@ -11,10 +12,10 @@ export const potret = (nama) => (TANPA_POTRET.has(nama) ? null : `/assets/catata
 
 /** [Flower Fairy, elemen, banner sendiri terakhir, berapa kali, hari terakhir di Selection Pool, tercatat sejak]. Terbaru dulu. */
 export const FAIRY = [
+  ["Delphinium", "Wind", "2026-12-29 – 2027-01-01", "2", "–", "2026-10-01"],
   ["Borage", "Water", "2026-12-21 – 2026-12-24", "2", "–", "2026-08-01"],
   ["Cactus", "Wind", "2026-12-17 – 2026-12-20", "3", "–", "2026-09-20"],
   ["Poinsettia", "Holy", "2026-12-01 – 2026-12-14", "1", "2026-12-24", "2026-12-01"],
-  ["Delphinium", "Wind", "2026-11-27 – 2026-11-30", "1", "–", "2026-10-01"],
   ["Melodic Marigold", "Fire", "2026-11-23 – 2026-11-26", "5", "2026-12-02", "2025-10-01"],
   ["Peony", "Holy", "2026-11-19 – 2026-11-22", "1", "2026-12-24", "2026-11-19"],
   ["Winterholly", "Water", "2026-11-11 – 2026-11-14", "3", "2026-12-17", "2025-12-17"],
@@ -29,10 +30,10 @@ export const FAIRY = [
   ["Royal Jasmine", "Water", "2026-08-15 – 2026-08-18", "1", "2026-12-17", "2026-06-01"],
   ["Scarlet Bloom", "Holy", "2026-08-11 – 2026-08-14", "3", "2026-12-24", "2026-02-01"],
   ["Kerria", "Earth", "2026-07-30 – 2026-08-01", "2", "–", "2026-04-01"],
-  ["Soapberry", "Wind", "2026-07-18 – 2026-07-21", "6", "–", "2025-08-20"],
+  ["Soapberry", "Wind", "2026-07-18 – 2026-07-21", "6", "2026-12-31", "2025-08-20"],
   ["Snapdragon", "Earth", "2026-01-14 – 2026-01-18", "4", "2026-07-02", "2025-04-09"],
   ["Bird of Paradise", "Earth", "2025-10-10 – 2025-10-14", "5", "2026-07-02", "2024-12-18"],
-  ["Spring Radiance - Camellia", "Wind", "2025-09-27 – 2025-09-30", "5", "2026-11-19", "2024-12-04"],
+  ["Spring Radiance - Camellia", "Wind", "2025-09-27 – 2025-09-30", "5", "2026-12-31", "2024-12-04"],
   ["Frangipani", "Water", "2025-09-19 – 2025-09-23", "1", "2026-12-17", "2025-07-02"],
   ["Calamus", "Water", "2025-09-06 – 2025-09-09", "3", "2026-12-17", "2025-03-19"],
   ["Scarlet Wish Chestnut Rose", "Fire", "2025-07-11 – 2025-07-15", "2", "2026-12-02", "2025-02-12"],
@@ -42,7 +43,7 @@ export const FAIRY = [
   ["Gypsophila", "Holy", "2024-12-07 – 2024-12-10", "2", "2026-12-10", "2024-03-06"],
   ["Winter Cherry", "Fire", "2024-10-12 – 2024-10-14", "2", "2026-09-23", "2023-11-22"],
   ["Hydrangea of Flames", "Fire", "2024-09-25 – 2024-10-01", "2", "2026-09-23", "2024-04-03"],
-  ["Tranquil Balloon Flower", "Wind", "2024-09-04 – 2024-09-09", "1", "2026-11-19", "2024-09-04"],
+  ["Tranquil Balloon Flower", "Wind", "2024-09-04 – 2024-09-09", "1", "2026-12-31", "2024-09-04"],
   ["Sakura", "Holy", "2024-08-31 – 2024-09-03", "3", "2026-08-27", "2023-03-15"],
   ["Mistletoe", "Holy", "2024-08-17 – 2024-08-20", "3", "2026-12-10", "2022-12-20"],
   ["Tulip", "Earth", "2024-08-13 – 2024-08-16", "2", "2026-07-02", "2024-05-01"],
@@ -50,11 +51,11 @@ export const FAIRY = [
   ["Ixora", "Fire", "2024-07-19 – 2024-07-23", "3", "2025-10-28", "2023-06-21"],
   ["Gardenia", "Water", "2024-06-12 – 2024-06-18", "1", "2026-12-17", "2024-06-12"],
   ["Blue Rose", "Water", "2024-05-25 – 2024-05-28", "2", "2026-09-16", "2024-02-07"],
-  ["Almond Blossom", "Wind", "2024-05-15 – 2024-05-21", "2", "2026-11-19", "2024-03-20"],
+  ["Almond Blossom", "Wind", "2024-05-15 – 2024-05-21", "2", "2026-12-31", "2024-03-20"],
   ["Twin Lotus", "Holy", "2024-02-21 – 2024-02-27", "5", "2026-12-10", "2023-01-13"],
   ["Foxglove", "Earth", "2024-01-31 – 2024-02-06", "2", "2025-10-21", "2023-09-27"],
   ["Lavender", "Water", "2024-01-24 – 2024-01-30", "2", "2025-11-03", "2023-07-19"],
-  ["Edelweiss", "Wind", "2023-12-20 – 2023-12-26", "1", "2026-11-19", "2023-12-20"],
+  ["Edelweiss", "Wind", "2023-12-20 – 2023-12-26", "1", "2026-12-31", "2023-12-20"],
   ["Laurel", "Holy", "2023-10-04 – 2023-10-10", "2", "2026-12-10", "2023-05-30"],
   ["Eichhornia", "Water", "2023-08-23 – 2023-08-29", "1", "2025-11-03", "2023-08-23"],
   ["Hyacinth", "Wind", "2023-08-07 – 2023-08-12", "1", "2024-10-29", "2023-08-07"],
@@ -94,6 +95,6 @@ export const POOL = [
   ["Holy", "Twin Lotus, Mistletoe, Laurel, Gypsophila", "2026-12-04 – 2026-12-10"],
   ["Water", "Gardenia, Calamus, Frangipani, Winterholly, Royal Jasmine", "2026-12-11 – 2026-12-17"],
   ["Fire", "Scarlet Wish Chestnut Rose, Melodic Marigold, Myrsine, Erythrina Primeval", "2026-11-27 – 2026-12-02"],
-  ["Wind", "Edelweiss, Almond Blossom, Spring Radiance - Camellia, Tranquil Balloon Flower", "2026-11-13 – 2026-11-19"],
+  ["Wind", "Edelweiss, Almond Blossom, Soapberry, Spring Radiance - Camellia, Tranquil Balloon Flower", "2026-12-25 – 2026-12-31"],
   ["Earth", "Tulip, Disciplinary Officer Erythrina, Bird of Paradise, Snapdragon", "2026-06-26 – 2026-07-02"],
 ];

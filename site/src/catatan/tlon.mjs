@@ -19,7 +19,7 @@ export default {
       en: "Which features open at which level, how the classes differ, and which Flower Fairies are in the Link Pools.",
     },
   },
-  diperbarui: "2026-12-24T10:53:00Z",
+  diperbarui: "2026-12-28T05:23:00Z",
   // Gambar utama dari App Store (21 Des 2026).
   gambarAtas: { src: "/assets/catatan/tlon-atas.webp", besar: "/assets/catatan/tlon-atas-1200.webp", lebar: 768, tinggi: 355 },
   gambarMilik: "ArkGames",
@@ -28,6 +28,17 @@ export default {
     en: "The Legend of Neverland is an anime-style MMORPG by ArkGames where Flower Fairies fight alongside you. The developer shares codes on the official Discord of the Global version, mostly around holidays, and they usually give dyes, Sapphires or link cards. This page has 107 official codes on record since September 2022.",
   },
   mendatang: [
+    {
+      // "server time" berbeda tiap region; batasnya dilonggarkan sampai region paling barat selesai.
+      sampai: "2027-01-02T08:00:00Z",
+      id: ["Banner Delphinium kembali, 29 Desember sampai 1 Januari", "Flower Fairy elemen Wind ini terakhir muncul akhir November. Mulai pukul 05.00 dan selesai pukul 23.59 waktu server. Event-nya tidak ada di semua server, jadi cek halaman event di dalam game."],
+      en: ["Delphinium's banner is back, 29 December to 1 January", "This Wind Flower Fairy last appeared in late November. It starts at 05:00 and ends at 23:59 server time. The event is not on every server, so check the event page in the game."],
+    },
+    {
+      sampai: "2027-01-01T08:00:00Z",
+      id: ["Wind Flower Fairy Selection Pool sampai 31 Desember", "Pilih Almond Blossom, Tranquil Balloon Flower, Edelweiss, Soapberry, atau Spring Radiance - Camellia. Event ini juga tidak ada di semua server."],
+      en: ["The Wind Flower Fairy Selection Pool runs until 31 December", "Choose Almond Blossom, Tranquil Balloon Flower, Edelweiss, Soapberry or Spring Radiance - Camellia. This event is not on every server either."],
+    },
     {
       sampai: "2026-12-25T08:00:00Z",
       gambar: { src: "/assets/catatan/tlon-borage.webp", lebar: 768, tinggi: 459, milik: "ArkGames", id: "Banner resmi Flower Fairy Borage di The Legend of Neverland", en: "Official banner for the Flower Fairy Borage in The Legend of Neverland" },
