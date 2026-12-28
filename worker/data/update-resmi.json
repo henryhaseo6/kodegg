@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T02:41:57.588Z",
+ "updatedAt": "2026-12-28T02:52:00.087Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -6121,6 +6121,20 @@
   ],
   "mechanic-legends-wffi": [
    {
+    "id": "1586937730082934815",
+    "waktu": "2026-12-27T22:33:32.263Z",
+    "url": "https://discord.com/channels/1491314257126756352/1555382928861696113/1586874704516485153",
+    "jenis": "update",
+    "judul": {
+     "id": "Tab Elf job",
+     "en": "Elf jobs tab"
+    },
+    "isi": {
+     "id": "Elf job sekarang punya tab sendiri dan tidak mengganggu job biasa.",
+     "en": "Elf jobs now have their own tab and no longer interrupt your normal jobs."
+    }
+   },
+   {
     "id": "1586597917584527462",
     "waktu": "2026-12-27T04:11:24.001Z",
     "url": "https://discord.com/channels/1491314257126756352/1502177517770117251/1586597342482534461",
@@ -8434,7 +8448,7 @@
    {
     "id": "1586398239320957636",
     "waktu": "2026-12-26T15:00:14.108Z",
-    "url": "https://www.roblox.com/events/1796267530636100210",
+    "url": "https://discord.com/channels/1567118206815051927/1567261147118440499/1586936299343061064",
     "jenis": "event",
     "sampai": "2026-12-28",
     "judul": {
@@ -8443,7 +8457,7 @@
     },
     "isi": {
      "id": "Klub bermain sampai 15 pertandingan dalam satu akhir pekan, dan 50 klub teratas mendapat hadiah. Juara 1 mendapat 20.000 bank coin, 10.000 coin untuk tiap anggota, dan player card eksklusif.",
-     "en": "Clubs play up to 15 matches over one weekend, and the top 50 clubs win prizes. 1st place earns 20,000 bank coins, 10,000 coins for every member, and an exclusive player card."
+     "en": "Clubs play up to 15 matches over one weekend, and the top 50 clubs get prizes. The winner gets 20,000 bank coins, 10,000 coins for each member, and an exclusive player card."
     }
    },
    {
@@ -14116,7 +14130,13 @@
   "1586936993688846447": "b367989bcec2",
   "1586936643078848573": "14258d6c63c1",
   "1586936274797863045": "cc26fa05a440",
-  "1585019567049277442": "f280178d21d5"
+  "1585019567049277442": "f280178d21d5",
+  "1586937241278881945": "4da0ebb6e96d",
+  "1586937384115634277": "e0808f3ee2c9",
+  "1586937730082934815": "3e297ea2bea5",
+  "1586937331720658955": "40c11eec226e",
+  "1586937692459896995": "bf708e55a6ea",
+  "1586937419738124289": "9bcf18bcef96"
  },
  "ditahan": []
 }
