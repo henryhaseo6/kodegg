@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T03:14:32.559Z",
+ "updatedAt": "2026-12-28T03:21:48.687Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -11061,6 +11061,21 @@
     }
    },
    {
+    "id": "1586945957411692577",
+    "waktu": "2026-12-28T02:57:14.873Z",
+    "url": "https://discord.com/channels/961211379472293908/961501958223577178/1586941069352763512",
+    "jenis": "event",
+    "sampai": "2027-01-01",
+    "judul": {
+     "id": "Delphinium kembali",
+     "en": "Delphinium is back"
+    },
+    "isi": {
+     "id": "Event Delphinium berlangsung dari 29 Desember 2026 pukul 05:00 sampai 1 Januari 2027 pukul 23:59 (waktu server). Event tidak berlaku untuk semua server.",
+     "en": "The Delphinium event runs from 29 December 2026 at 05:00 until 1 January 2027 at 23:59 (server time). The event does not apply to all servers."
+    }
+   },
+   {
     "id": "1585840092788957185",
     "waktu": "2026-12-25T01:55:37.306Z",
     "url": "https://discord.com/channels/961211379472293908/961501958223577178/1585838397036040252",
@@ -14151,7 +14166,8 @@
   "1586937692459896995": "bf708e55a6ea",
   "1586937419738124289": "9bcf18bcef96",
   "1586943788776161314": "9239ef24f5f6",
-  "1586944541057884266": "2ce747278e88"
+  "1586944541057884266": "2ce747278e88",
+  "1586945957411692577": "0fb7d137fd06"
  },
  "ditahan": []
 }
