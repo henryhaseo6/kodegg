@@ -42,6 +42,35 @@ export function siapTeks(teks, maks = TEKS_MAKS) {
     .trim().slice(0, maks);
 }
 
+// Satu pesan berisi beberapa bahasa (Native Southerner: Thai, lalu Inggris & Indonesia): pakai bagian
+// Inggris/Indonesianya. Dipilih sebelum siapTeks, yang memotong teks panjang.
+const isiSiap = (p, teks) => siapTeks(p.bahasa && !BAHASA_SITUS.has(p.bahasa) ? bagianSitus(teks) : teks, p.teksMaks);
+
+/**
+ * Salinan yang ditarik (forward yang digantikan salinan Follow atau forward yang lebih baru) mewariskan
+ * catatannya ke salinan yang masih ada: tautan aslinya sama. Tanpa ini entrinya ikut dibuang, sedangkan
+ * salinan barunya dilewati pilihCalon karena teksnya "sudah dibaca" (28 Des 2026: NIKKE, MLBB, Fisch).
+ * Teksnya sama → entri dan tanda dibaca pindah ke ID salinannya, tanpa AI (`pindah`: ID lama → ID baru).
+ * Teksnya beda (developer mengedit) → tak dipindah: salinannya dibaca seperti biasa, dan ID-nya masuk
+ * `pengganti` supaya tak disisihkan sebagai obrolan.
+ * Pengumuman yang semua salinannya ditarik tetap dibuang (gabungUpdate). Murni.
+ * @param {{p:object, teks:string}[]} daftar
+ */
+export function wariskanSalinan(daftar, { update = {}, dibaca = {} } = {}) {
+  const hidup = new Map(), pindah = new Map(), tanda = {}, pengganti = new Set(), berentri = new Set(Object.values(update).flat().map((u) => u.id));
+  for (const x of daftar ?? []) if (x.p.url && x.p.game && x.p.jenis !== "follow" && !x.p.komunitas && !x.p.dihapus) hidup.set(`${x.p.game}|${x.p.url}`, x);
+  for (const { p } of daftar ?? []) {
+    const x = p.dihapus && p.url && dibaca[p.id] ? hidup.get(`${p.game}|${p.url}`) : null;
+    if (!x || x.p.id === p.id) continue;
+    if (sidik(isiSiap(x.p, x.teks)) !== dibaca[p.id]) { if (berentri.has(p.id) && !dibaca[x.p.id]) pengganti.add(x.p.id); continue; }
+    tanda[x.p.id] = dibaca[p.id];
+    if (berentri.has(x.p.id)) continue; // salinannya sudah punya entri sendiri: yang lama dibuang saja
+    pindah.set(p.id, x.p.id);
+    if (berentri.has(p.id)) berentri.add(x.p.id);
+  }
+  return { update: Object.fromEntries(Object.entries(update).map(([g, d]) => [g, d.map((u) => (pindah.has(u.id) ? { ...u, id: pindah.get(u.id) } : u))])), dibaca: { ...dibaca, ...tanda }, pengganti, pindah };
+}
+
 /**
  * Pengumuman yang perlu dibaca AI: punya game, dari server resmi, memuat teks Inggris/Indonesia
  * (tweet yang sama sering terbit dalam 7 bahasa), cukup panjang, masih baru, belum pernah dibaca.
@@ -50,7 +79,6 @@ export function siapTeks(teks, maks = TEKS_MAKS) {
  */
 export function pilihCalon(daftar, dibaca, now = Date.now()) {
   const out = new Map();
-  const isiSiap = (p, teks) => siapTeks(p.bahasa && !BAHASA_SITUS.has(p.bahasa) ? bagianSitus(teks) : teks, p.teksMaks);
   // Pesan asli yang salinannya sudah dibaca (di-Follow di dua channel, atau di-Follow lalu di-forward):
   // ID salinannya berbeda, tautan aslinya sama. Tanpa ini salinan kedua dibaca & dibayar lagi.
   const sudah = new Set((daftar ?? []).filter(({ p }) => p.url && dibaca?.[p.id]).map(({ p, teks }) => [p, sidik(isiSiap(p, teks))]).filter(([p, s]) => dibaca[p.id] === s).map(([p, s]) => `${p.url}|${s}`));
@@ -58,8 +86,6 @@ export function pilihCalon(daftar, dibaca, now = Date.now()) {
     if (p.jenis === "follow" || !p.game || p.komunitas || p.dihapus) continue;
     const t = Date.parse(p.waktu ?? "") || 0;
     if (!t || now - t > UMUR_BACA_HARI * 864e5) continue;
-    // Satu pesan berisi beberapa bahasa (Native Southerner: Thai, lalu Inggris & Indonesia): pakai
-    // bagian Inggris/Indonesianya. Dipilih sebelum siapTeks, yang memotong teks panjang.
     const isi = isiSiap(p, teks);
     if (isi.length < (p.masuk ? 20 : 60)) continue; // kotak-masuk dipilih sendiri oleh pemilik situs: pendek pun dibaca
     const s = sidik(isi);

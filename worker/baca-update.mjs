@@ -43,7 +43,7 @@ import { konteksArsip } from "./src/arsip.mjs";
 import { SERVER_RESMI } from "./src/discord-sumber.mjs";
 import { DIR_DESKRIPSI } from "./src/deskripsi-db.mjs";
 import { hanyaKode, takaranKonteks, tulisEntri } from "./src/entri-update.mjs";
-import { NAMA_UPDATE, PETUNJUK, VERSI_RINGKAS, SKEMA, UMUR_BACA_HARI, gabungUpdate, kodeNyasar, pangkasDibaca, periksa, perluDibaca, pilihCalon, sampaiKapan, sudahLewat } from "./src/update-resmi.mjs";
+import { NAMA_UPDATE, PETUNJUK, VERSI_RINGKAS, SKEMA, UMUR_BACA_HARI, gabungUpdate, kodeNyasar, pangkasDibaca, periksa, perluDibaca, pilihCalon, sampaiKapan, sudahLewat, wariskanSalinan } from "./src/update-resmi.mjs";
 
 const DATA = process.env.KODEGG_DATA ?? resolve(dirname(fileURLToPath(import.meta.url)), "data");
 const OUT = resolve(DATA, "update-resmi.json");
@@ -216,6 +216,10 @@ async function main() {
   for (const l of [...dariSitus.log, ...dariEvent.log, ...dariHalaman.log]) console.log(l);
   const semua = [...feed.pesan.map((p) => ({ p, teks: teks[p.id] ?? p.cuplikan ?? "" })), ...dariUpdate, ...dariSitus.pesan, ...dariEvent.pesan, ...dariGrup];
   const dihapus = new Set(semua.filter(({ p }) => p.dihapus).map(({ p }) => p.id));
+  // Sebelum yang ditarik dibuang: entrinya pindah ke salinan yang masih ada (forward → Follow).
+  const waris = wariskanSalinan(semua, lama), dipindah = Object.values(lama.update).flat().filter((u) => u.judul && waris.pindah.has(u.id));
+  Object.assign(lama, { update: waris.update, dibaca: waris.dibaca });
+  if (dipindah.length) console.log(`Kabar dipindah ke salinan barunya: ${dipindah.map((u) => `${u.id} → ${waris.pindah.get(u.id)}`).join(", ")}`);
   // Artikel situs dibuka sekali saja, jadi kode yang ditemukan di sana diingat sampai kita punya kodenya.
   const situsDulu = (lama.kodeNyasar ?? []).filter((x) => x.situs && Date.now() - Date.parse(x.waktu) <= UMUR_BACA_HARI * 864e5 && ![...dariSitus.pesan, ...dariEvent.pesan, ...dariGrup].some(({ p }) => p.id === x.id)).map((x) => ({ ...x, kode: x.ragu.map(({ code }) => ({ code })) }));
   // Kode yang sudah tayang dari deskripsi gamenya (kode-ai.json) tak tercatat di `kita`.
@@ -255,7 +259,7 @@ async function main() {
     });
     // Obrolan di channel pengumuman disisihkan Haiku dulu. Yang sudah punya entri (pesannya diedit), event Roblox,
     // dan artikel situs resmi selalu ke penulisnya.
-    const dariDiscord = new Set([...feed.pesan.map((p) => p.id), ...dariUpdate.map(({ p }) => p.id)]), berentri = new Set(Object.values(lama.update).flat().filter((u) => u.judul).map((u) => u.id));
+    const dariDiscord = new Set([...feed.pesan.map((p) => p.id), ...dariUpdate.map(({ p }) => p.id)]), berentri = new Set([...Object.values(lama.update).flat().filter((u) => u.judul).map((u) => u.id), ...waris.pengganti]);
     const { sisih, biaya: biayaSaring } = modelEntri === MURAH ? { sisih: [], biaya: 0 } : await sisihkan(client, bahan, { dariDiscord, berentri, nama });
     catatBiaya(DATA, "saring", biayaSaring);
     // Kalimat yang angkanya benar tapi maksudnya keliru, atau bertentangan dengan catatan redaksi.
@@ -278,7 +282,7 @@ async function main() {
   const isi = { v: 1, versi: calon.length && !Object.keys(r.dibaca).length ? lama.versi ?? 1 : VERSI_RINGKAS, update: gabungUpdate(lama.update, r.update, { dihapus, permanen }), kodeNyasar: cepat ? lama.kodeNyasar ?? [] : nyasar, dibaca: pangkasDibaca({ ...lama.dibaca, ...r.dibaca }) };
   const grupDibaca = jatahGrup.filter((x) => r.dibaca[x.id]).map((_, i) => new Date(Date.now() + i).toISOString()); // berbeda 1 ms: digabung sebagai himpunan
   if (cepat ? lama.grupPada?.length : grupKini.length + grupDibaca.length) isi.grupPada = cepat ? lama.grupPada : [...grupKini, ...grupDibaca];
-  isi.ditahan = ditahanBerlaku([...(lama.ditahan ?? []), ...r.tahan].filter((t) => !dihapus.has(t.id)), isi);
+  isi.ditahan = ditahanBerlaku([...(lama.ditahan ?? []), ...r.tahan].filter((t) => !dihapus.has(t.id) || waris.pindah.has(t.id)), isi); // salinannya masih ada: ID tetap, supaya emailnya tak dikirim dua kali
   const tayang = r.update.filter((u) => u.judul);
   console.log(`Update resmi: ${Object.keys(r.dibaca).length} dari ${calon.length} pengumuman di antrean dibaca${calonEvent.length > MAKS_EVENT ? ` (+${calonEvent.length - MAKS_EVENT} event menunggu)` : ""}${calonGrup.length > jatahGrup.length ? ` (+${calonGrup.length - jatahGrup.length} pengumuman grup menunggu)` : ""}, ${tayang.length} masuk halaman game, ${r.ditahan.length} ditahan · ${r.masuk} token masuk, ${r.keluar} keluar ≈ $${(r.biaya ?? 0).toFixed(4)}`);
   if (r.lengkap?.masuk) console.log(`Entri halaman Update: ${r.lengkap.update.length} entri, ${r.lengkap.gagal.length} pesan diserahkan ke ringkasan singkat · ${Math.round(r.lengkap.masuk)} token masuk (setara), ${r.lengkap.keluar} keluar ≈ $${r.lengkap.biaya.toFixed(4)}`);
