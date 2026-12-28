@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T08:06:43.519Z",
+ "updatedAt": "2026-12-28T08:11:58.152Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -4794,6 +4794,23 @@
     }
    }
   ],
+  "gi": [
+   {
+    "id": "1587018781249634418",
+    "waktu": "2026-12-28T02:01:31.280Z",
+    "url": "https://discord.com/channels/522681957373575168/587911855448653825/1586927045307408535",
+    "jenis": "event",
+    "sampai": "2026-12-30",
+    "judul": {
+     "id": "Discord Quest",
+     "en": "Discord Quest"
+    },
+    "isi": {
+     "id": "Ikuti Discord Quest dari 16 Desember sampai 30 Desember 2026 untuk mendapat paket hadiah dalam game berisi Primogem.",
+     "en": "Take part in the Discord Quest from 16 December to 30 December 2026 to earn an in-game reward bundle containing Primogems."
+    }
+   }
+  ],
   "glorybound": [
    {
     "id": "1583846508053996410",
@@ -4811,6 +4828,31 @@
    }
   ],
   "gov": [
+   {
+    "id": "1587018836304072816",
+    "waktu": "2026-12-28T08:04:59.296Z",
+    "url": "https://discord.com/channels/946719263866101821/946719766758973460/1587018514756141161",
+    "jenis": "jadwal",
+    "sampai": "2026-12-31",
+    "judul": {
+     "id": "Maintenance dan update versi 31 Desember",
+     "en": "Maintenance and version update on 31 December"
+    },
+    "isi": {
+     "id": "Maintenance dan update versi berlangsung 31 Desember pukul 11:00 sampai 18:00 (UTC+9). Durasi sebenarnya bisa berbeda.",
+     "en": "Maintenance and a version update run on 31 December from 11:00 to 18:00 (UTC+9). The actual duration may vary."
+    },
+    "rincian": {
+     "id": [
+      "Ruang penyimpanan: HP perlu punya sedikitnya 18GB ruang kosong untuk update, dan 25GB untuk Commander baru yang main NIKKE pertama kali",
+      "Kompensasi: kompensasi maintenance akan diumumkan kemudian"
+     ],
+     "en": [
+      "Storage: your phone needs at least 18GB of free space for the update, and 25GB for new Commanders playing NIKKE for the first time",
+      "Compensation: maintenance compensation will be announced at a later stage"
+     ]
+    }
+   },
    {
     "id": "1586678115936116863",
     "waktu": "2026-12-27T09:13:50.339Z",
@@ -14246,7 +14288,13 @@
   "1587003142770266253": "83aab4770ba5",
   "1587004320296214539": "0e5c9ccf9e5c",
   "1586866488223237623": "03cb173986cb",
-  "1587018905803678323": "185d797b16b2"
+  "1587018905803678323": "185d797b16b2",
+  "1587018654610890865": "ecffa9764025",
+  "1587018725385834508": "d41c6ae51084",
+  "1587019049718780035": "57ecce0930f1",
+  "1587018781249634418": "9b9cb3fcb389",
+  "1587018781455286436": "dcb0faf6ef50",
+  "1587018836304072816": "e3dc658038d4"
  },
  "ditahan": []
 }
