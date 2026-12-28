@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T02:07:01.708Z",
+ "updatedAt": "2026-12-28T02:22:06.433Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -11266,6 +11266,21 @@
   ],
   "tot": [
    {
+    "id": "1586931131826045123",
+    "waktu": "2026-12-28T02:01:25.932Z",
+    "url": "https://discord.com/channels/836849831413547019/836849832236154973/1586927022876401714",
+    "jenis": "event",
+    "sampai": "2027-01-23",
+    "judul": {
+     "id": "Event terbatas Chimes of Yesteryear berhadiah MR card",
+     "en": "Chimes of Yesteryear limited-time event offers MR cards"
+    },
+    "isi": {
+     "id": "Berlangsung 29 Desember 2026 11:00 sampai 23 Januari 2027 04:00 (UTC+9). Kumpulkan training EXP lewat training plan harian untuk mendapat Sports Series atau Art Series MR card dan hadiah lain.",
+     "en": "Runs from 29 December 2026 11:00 to 23 January 2027 04:00 (UTC+9). Earn training EXP through daily training plans to get Sports Series or Art Series MR cards and other rewards."
+    }
+   },
+   {
     "id": "1585513328212443161",
     "waktu": "2026-12-24T04:11:16.675Z",
     "url": "https://discord.com/channels/836849831413547019/836849832236154973/1585510148158521494",
@@ -14080,7 +14095,8 @@
   "1586911600580000102": "d230b9af882e",
   "1585287288202880296": "883a6d154d36",
   "1586760930447505497": "25344eda5ec5",
-  "1586821068071740528": "d8b09ece26d7"
+  "1586821068071740528": "d8b09ece26d7",
+  "1586931131826045123": "94e18b140809"
  },
  "ditahan": []
 }
