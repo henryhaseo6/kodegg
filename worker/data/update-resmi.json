@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T11:41:22.243Z",
+ "updatedAt": "2026-12-28T12:11:41.401Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -7646,22 +7646,22 @@
      "en": "Wildcard"
     },
     "isi": {
-     "id": "Class Epic baru, Wildcard, dibuka pada 28 Desember 2026 pukul 12:00 UTC. Mystery Merchant menjualnya seharga 180.000 Money.",
-     "en": "A new Epic class, Wildcard, opens on 28 December 2026 at 12:00 UTC. The Mystery Merchant sells it for 180,000 Money."
+     "id": "Class Epic baru, Wildcard, dijual Mystery Merchant seharga 180.000 Money. Mystery Merchant kini membawa 5 item tiap kunjungan.",
+     "en": "The new Epic class, Wildcard, is sold by the Mystery Merchant for 180,000 Money. He now carries 5 items each visit."
     },
     "rincian": {
      "id": [
       "Kartu: lempar dan panggil kartu sihir; kartu merah meledak dari dekat, kartu hitam menembus dari jauh, dan bisa dibalik kapan saja",
       "Ultimate: Showtime, saat Joker naik ke panggung",
       "Odd Eyes: terbuka kalau kamu punya Wildcard, warna berbeda untuk tiap mata",
-      "Mystery Merchant: kini membawa 5 item tiap kunjungan, termasuk Split Dye hair, Joker Hat, dan Joker Coat panjang",
+      "Mystery Merchant: membawa 5 item tiap kunjungan, termasuk Split Dye hair, Joker Hat, dan Joker Coat panjang",
       "Server: kalau belum muncul, rejoin untuk server baru"
      ],
      "en": [
       "Cards: throw and summon magic cards; red ones burst up close, black ones pierce from far away, and you can flip them any time",
-      "Ultimate: Showtime, where the Joker takes the stage",
-      "Odd Eyes: unlocked when you own Wildcard, a different color for each eye",
-      "Mystery Merchant: now carries 5 items each visit, including the Split Dye hair, the Joker Hat and the long Joker Coat",
+      "Ultimate: Showtime, when the Joker takes the stage",
+      "Odd Eyes: unlocked if you own Wildcard, a different color for each eye",
+      "Mystery Merchant: carries 5 items each visit, including the Split Dye hair, the Joker Hat and the long Joker Coat",
       "Servers: if you don't see it yet, rejoin for a new server"
      ]
     },
@@ -14556,9 +14556,10 @@
   "1587056942935838782": "9b6fab5cac2b",
   "1587064024636330198": "7b0ce97a22a9",
   "1587065906683707473": "972e069bc347",
-  "1587070129219305533": "0be4ecbfd55f",
+  "1587070129219305533": "e0ea38e41055",
   "1587068136027463795": "2943208e2a29",
-  "1587072458916237332": "617611ae2ae9"
+  "1587072458916237332": "617611ae2ae9",
+  "1587078399170584709": "bad417b195cb"
  },
  "grupPada": [
   "2026-12-28T08:28:39.491Z",
