@@ -4,6 +4,7 @@
 // badge Prestige, dan event Roblox yang dibaca 25 Des 2026, lalu patch susulan 24 Des 23.52 UTC (#updates) dan 25 Des (diteruskan pemilik
 // situs sekitar 03.03 UTC), patch 25 Des 04.50, 15.51, serta susulannya 16.33 UTC, dan patch 26 Des 03.53 UTC (#updates).
 // Patch 26 Des 06.48 dan 27 Des 06.49 UTC, serta jawaban pemain di #questions, dari ekspor pemilik situs 27 Des 2026. Bomb Site juga ditulis "bombsight", Storm juga "stormfront".
+// Anti-team dan Howitzer: #updates, 27 Des 2026 16.45 dan 18.00 UTC. Bomb Site membawa pemain lain: #sub-announcements, 28 Des 2026 03.54 UTC.
 //
 // Balance-nya berubah hampir tiap hari, jadi hanya angka TERAKHIR yang dipakai, dan yang sudah ditarik lagi ditinggalkan (resep Serum V
 // 10 Des, syarat pity 15 serum yang dinaikkan beberapa jam kemudian, perlindungan level 15 dan 20 sebelum menjadi 8).
@@ -44,7 +45,7 @@ export default {
   },
   gambarMilik: "bird game okey",
   gambarAsal: t("dari halaman resminya di Roblox", "comes from its official Roblox page"),
-  diperbarui: "2026-12-27T12:13:00Z",
+  diperbarui: "2026-12-28T05:23:00Z",
   ringkas: t(
     "SUPES adalah game pertarungan open world di Roblox dari grup bird game okey. Kamu mulai sebagai penjahat biasa, membeli senjata dan mobil, merampok bank bersama crew, lalu melawan para supe atau menjadi salah satunya lewat Serum V. Mati berarti kehilangan sebagian besar barang yang tidak diasuransikan. Rilis 4 Desember 2026, gamenya sudah dikunjungi lebih dari 3 juta kali.",
     "SUPES is an open world fighting game on Roblox by the group bird game okey. You start as an ordinary criminal, buy guns and cars, rob banks with your crew, and then fight the supes or become one with Serum V. Dying costs you most of the loot you have not insured. Released on 4 December 2026, it has already passed 3 million visits.",
@@ -245,7 +246,7 @@ export default {
     },
     {
       judul: t("Level, PvP, dan server", "Levels, PvP and servers"),
-      ket: t("Dari catatan 10 sampai 27 Desember.", "From the notes of 10 to 27 December."),
+      ket: t("Dari catatan 10 sampai 28 Desember.", "From the notes of 10 to 27 December."),
       baris: [
         { nama: t("Di bawah level 8", "Below level 8"), id: "Pemula dilindungi dari PvP. Tapi crate dan heist otomatis menyalakan PvP-mu.", en: "Rookies are protected from PvP. Crates and heists switch your PvP on automatically, though." },
         { nama: t("Loot misi", "Mission loot"), id: "Sejak 27 Desember mengambil loot misi menyalakan PvP-mu, dan loot tidak bisa diambil saat spawn protection masih aktif. Kalau mission case ditahan atau dibawa terbang menjauh, drop timer berjalan dan anggota crew boleh mengambilnya.", en: "Since 27 December, picking up mission loot turns your PvP on, and you cannot take loot while you have spawn protection. Stalling with a mission case or flying off with it starts a drop timer and lets crewmates take it." },
@@ -254,6 +255,7 @@ export default {
         { nama: "Pro Server", kelas: "missions", id: "PvP selalu menyala. Bayaran misi dan bounty lebih besar, dan world event 25% lebih sering.", en: "PvP is always on. Missions and bounties pay more, and there are 25% more world events." },
         { nama: "Bank heist", kelas: "missions", id: "Misi pengintaian cukup diselesaikan sekali, lalu bank heist terbuka seterusnya.", en: "Do the scouting mission once and the bank heist stays unlocked." },
         { nama: t("Main bareng teman", "Playing with friends"), kelas: "money-leveling", id: "Bonus 15% cash dan XP bersama teman atau anggota crew.", en: "15% more cash and XP with friends or crewmates." },
+        { nama: t("Saat dikeroyok", "When you get jumped"), id: "Perlindungan anti-team jauh lebih kuat sejak patch terakhir: damage yang masuk berkurang banyak, terutama dari luar saat kamu kena grab, dan perlindungannya berlaku dalam jendela 10 detik. Stun dan ragdoll juga lebih singkat. Mengalahkan salah satu penyerang memberi health pack dan memulihkan stamina.", en: "Anti-team protection is far stronger since the latest patch: you take much less damage, especially from outside while you are grabbed, within a 10-second window. Stuns and ragdolls are shorter too. Killing one of the attackers gives you a health pack and restores your stamina." },
         { nama: t("Isi server", "Server size"), id: "Paling banyak 30 pemain.", en: "Up to 30 players." },
       ],
     },
@@ -307,6 +309,13 @@ export default {
     en: ["Summarised from the announcements on the", "official SUPES Discord"],
   },
   update: [
+    { waktu: "2026-12-27T18:01:03Z", kode: [],
+      id: ["Perlindungan saat dikeroyok diperkuat", "Damage saat kamu dikeroyok jauh berkurang, dan tim lawan tidak bisa lagi stunlock. Waktu diumumkan, sebagian perubahannya baru ada di server baru."],
+      en: ["Stronger protection when you get jumped", "You take far less damage when a team jumps you, and they can no longer stunlock you. When it was announced, some of the changes were only on new servers."],
+      rincian: {
+        id: ["Anti-team protection: damage reduction jauh lebih kuat, jendelanya lebih panjang (10 detik), dan damage dari luar jauh berkurang saat kamu kena grab", "Mengalahkan penyerang saat dikeroyok: memberi health pack dan memulihkan stamina", "Stun dan ragdoll: lebih singkat saat dikeroyok, dan get-up protection lebih lama", "Storm: lightning beam-nya sekarang dihitung untuk team beam protection", "Cybernetics dan Supe Slayer: pemakainya sekarang dihitung dengan benar untuk anti-team protection melawan supe", "Legendary supe: kelompok besar non-supe tidak bisa lagi menembus perlindungannya", "Bomb Site: Howitzer yang kadang tidak berfungsi sudah diperbaiki"],
+        en: ["Anti-team protection: much stronger damage reduction, a longer window (10 seconds), and much less outside damage while you are grabbed", "Killing an attacker while teamed on: gives you a health pack and restores stamina", "Stuns and ragdolls: shorter when you get jumped, with longer get-up protection", "Storm: her lightning beams now count for team beam protection", "Cybernetics and Supe Slayer: their users now count properly toward anti-team protection against supes", "Legendary supes: big groups of non-supes can no longer bypass their protection", "Bomb Site: Howitzer sometimes not working was fixed"],
+      } },
     { waktu: "2026-12-27T06:49:55Z", kode: [],
       id: ["Homelander lebih mudah ditembak jatuh", "EMP sekarang mematikan implan untuk sementara, dan mission case tidak bisa lagi ditahan atau dibawa kabur terbang. Banyak tombol yang bentrok juga dibereskan."],
       en: ["Homelander is easier to shoot down", "EMPs now turn implants off for a while, and mission cases can no longer be stalled or flown away with. Many clashing keys were sorted out too."],
