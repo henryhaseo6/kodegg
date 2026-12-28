@@ -1,4 +1,170 @@
 {
  "v": 1,
- "game": {}
+ "game": {
+  "roblox:1-huss-per-click": {
+   "nama": "+1 Huss Per Click",
+   "slug": "1-huss-per-click",
+   "pemain": 2797,
+   "jenis": "baru",
+   "sejak": "2026-12-28T13:06:54.016Z",
+   "kode": [
+    {
+     "code": "5MIL",
+     "reward": null,
+     "baru": true,
+     "resmi": true,
+     "s": "b4bd13f6e7",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "🏀 Welcome to +1 Huss Per Click!\n\n🎁 NEW CODES: 5MIL\n\n👆 Every Click gives you +1 Huss\n🔥 Beat the opponents on every court to earn Wins\n🏀 Buy better Basketballs for more Huss per click\n⚔️ Battle other players in 1v1 Huss Battles\n🔁 Rebirth to unlock new AFK Courts\n🏷️ Unlock Titles that boost your Huss and Wi…"
+       }
+      ]
+     }
+    }
+   ],
+   "titip": [
+    {
+     "code": "5MIL",
+     "reward": "",
+     "firstSeenAt": "2026-12-28T13:01:43.492Z",
+     "resmi": true,
+     "date": "2026-12-28T13:01:43.492Z"
+    }
+   ]
+  },
+  "roblox:junk-mechanics": {
+   "nama": "Junk Mechanics",
+   "slug": "junk-mechanics",
+   "pemain": 1253,
+   "jenis": "baru",
+   "sejak": "2026-12-28T13:06:54.016Z",
+   "kode": [
+    {
+     "code": "HOLIDAYS",
+     "reward": null,
+     "baru": true,
+     "resmi": true,
+     "s": "d130e91254",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "Junk Mechanics (grup Roblox) (dimasukkan manual)",
+        "waktu": "2026-12-26T19:17:30Z",
+        "url": "https://www.roblox.com/communities/461748520/x#!/announcements/be0c7d64-a64f-460d-a52c-c8274a07e422",
+        "teks": "NEW CODES\nHOLIDAYS\nHAPPYXMAS"
+       }
+      ]
+     }
+    },
+    {
+     "code": "HAPPYXMAS",
+     "reward": null,
+     "baru": true,
+     "resmi": true,
+     "s": "b60e816c1c",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "Junk Mechanics (grup Roblox) (dimasukkan manual)",
+        "waktu": "2026-12-26T19:17:30Z",
+        "url": "https://www.roblox.com/communities/461748520/x#!/announcements/be0c7d64-a64f-460d-a52c-c8274a07e422",
+        "teks": "NEW CODES\nHOLIDAYS\nHAPPYXMAS"
+       }
+      ]
+     }
+    },
+    {
+     "code": "SANTASHELPER",
+     "reward": "2 Premium Keys",
+     "s": "d7ed740cd2",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "2 Premium Keys",
+      "resmi": []
+     }
+    },
+    {
+     "code": "CARMEETS",
+     "reward": "Cash",
+     "s": "152ac60a03",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "Cash",
+      "resmi": []
+     }
+    },
+    {
+     "code": "CIRCUITS",
+     "reward": "Cash",
+     "s": "b16ea66609",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "Cash",
+      "resmi": []
+     }
+    },
+    {
+     "code": "ALMOSTXMAS",
+     "reward": "2 Keys",
+     "s": "b4bf8023f5",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "2 Keys",
+      "resmi": []
+     }
+    },
+    {
+     "code": "CHRISTMASCOMING",
+     "reward": null,
+     "s": "7ae3b01053",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "resmi": []
+     }
+    },
+    {
+     "code": "MARKET",
+     "reward": null,
+     "s": "bfef6b08e9",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "resmi": []
+     }
+    }
+   ],
+   "titip": [
+    {
+     "code": "HOLIDAYS",
+     "reward": "",
+     "sejak": "2026-12-26T19:17:30.000Z",
+     "resmi": true,
+     "date": "2026-12-26T19:17:30.000Z"
+    },
+    {
+     "code": "HAPPYXMAS",
+     "reward": "",
+     "sejak": "2026-12-26T19:17:30.000Z",
+     "resmi": true,
+     "date": "2026-12-26T19:17:30.000Z"
+    }
+   ]
+  }
+ }
 }

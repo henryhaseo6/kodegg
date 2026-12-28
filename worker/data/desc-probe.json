@@ -81631,6 +81631,11 @@
    "tulis": "Terraria",
    "pertama": 1792616727711,
    "terakhir": "2026-12-19"
+  },
+  "necromancer": {
+   "tulis": "Necromancer",
+   "pertama": 1798463154897,
+   "terakhir": "2026-12-28"
   }
  },
  "raise-an-anomaly-scp": {
@@ -108230,7 +108235,7 @@
   "planets": {
    "tulis": "planets",
    "pertama": 1795190739954,
-   "terakhir": "2026-12-27"
+   "terakhir": "2026-12-28"
   },
   "planet": {
    "tulis": "planet",
@@ -112202,7 +112207,7 @@
   "planets": {
    "tulis": "planets",
    "pertama": 1797419371443,
-   "terakhir": "2026-12-23"
+   "terakhir": "2026-12-28"
   },
   "alien": {
    "tulis": "Alien",
@@ -114439,6 +114444,21 @@
    "tulis": "themes",
    "pertama": 1797845504466,
    "terakhir": "2026-12-25"
+  },
+  "omega": {
+   "tulis": "OMEGA",
+   "pertama": 1798463154897,
+   "terakhir": "2026-12-28"
+  },
+  "endgame": {
+   "tulis": "endgame",
+   "pertama": 1798463154897,
+   "terakhir": "2026-12-28"
+  },
+  "auto-claim": {
+   "tulis": "auto-claim",
+   "pertama": 1798463154897,
+   "terakhir": "2026-12-28"
   }
  },
  "1-luffy-evolution": {
@@ -117590,7 +117610,7 @@
   "planets": {
    "tulis": "Planets",
    "pertama": 1798359392361,
-   "terakhir": "2026-12-27"
+   "terakhir": "2026-12-28"
   }
  },
  "sneaky-thief": {
@@ -118428,6 +118448,11 @@
   "4mil": {
    "tulis": "4MIL",
    "pertama": 1798229166050,
+   "terakhir": "2026-12-28"
+  },
+  "5mil": {
+   "tulis": "5MIL",
+   "pertama": 1798463154897,
    "terakhir": "2026-12-28"
   }
  },
@@ -119788,6 +119813,28 @@
   "pranks": {
    "tulis": "pranks",
    "pertama": 1798455969113,
+   "terakhir": "2026-12-28"
+  }
+ },
+ "strafe-fps": {
+  "strafe": {
+   "tulis": "STRAFE",
+   "pertama": 1798463154897,
+   "terakhir": "2026-12-28"
+  },
+  "bhop": {
+   "tulis": "Bhop",
+   "pertama": 1798463154897,
+   "terakhir": "2026-12-28"
+  },
+  "bunny": {
+   "tulis": "bunny",
+   "pertama": 1798463154897,
+   "terakhir": "2026-12-28"
+  },
+  "immediate": {
+   "tulis": "immediate",
+   "pertama": 1798463154897,
    "terakhir": "2026-12-28"
   }
  }
