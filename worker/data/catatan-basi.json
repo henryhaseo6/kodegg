@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T04:06:30.085Z",
+ "updatedAt": "2026-12-28T05:07:23.009Z",
  "v": 1,
  "versi": 1,
  "temuan": [
@@ -32,22 +32,6 @@
      "jenis": "berubah",
      "kutipan": "NTE V1.6 \"Crimson Vows and Final Bows\" launches December 23 with new Limited S-Class Characters #Nitsa & #Ellie",
      "alasan": "Catatan bilang board Ellie mulai 13 Januari, tapi pengumuman bilang Ellie rilis bareng v1.6 pada 23 Desember."
-    }
-   ]
-  },
-  {
-   "id": "1586948155512201217",
-   "game": "survive-dr-doom",
-   "waktu": "2026-12-28T02:57:54.457Z",
-   "url": "https://discord.com/channels/1579728667465224235/1579749191628882000/1586941235380359249",
-   "poin": [
-    {
-     "no": "lain1",
-     "bagian": "Kapan kode like berikutnya keluar?",
-     "teks": "Developer mengeluarkan kode baru tiap target like tercapai, dan target berikutnya per 27 Desember adalah 15.000 like. Papan kode resminya menulis batas tiap kode: 13KLIKES berakhir di 15.000 like dan 14KLIKES di 16.000 like. Kami membaca jumlah like-nya tiap jam dan mengarsipkan kode yang sudah lewat batas.",
-     "jenis": "berubah",
-     "kutipan": "16,000 likes unlocks a new code.",
-     "alasan": "Catatan menulis target berikutnya 15.000 like, tapi pesan ini bilang 15.000 sudah tercapai dan target berikutnya 16.000 like."
     }
    ]
   }
@@ -847,6 +831,10 @@
   "1586948155512201217": "23dfb8c16d2d",
   "1586945957411692577": "0fb7d137fd06",
   "1586944541057884266": "2ce747278e88",
-  "1586951666660282460": "b32a232cccc9"
+  "1586951666660282460": "b32a232cccc9",
+  "1586959025658921013": "3e634439ebe1",
+  "1586965589568528549": "74c8f03124f5",
+  "1586959117292142734": "a24f870ca51f",
+  "1586969261677613099": "7ca0d3020602"
  }
 }
