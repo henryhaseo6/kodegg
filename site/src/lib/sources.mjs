@@ -101,7 +101,7 @@ export function susunSumber({ codes, news, events, roblox, arsipRoblox } = {}) {
   for (const d of [news?.articles, news?.archive]) isi(d, (e) => { e.berita = true; });
   for (const d of [events?.events, events?.archive]) isi(d, (e) => { e.event = true; });
   for (const d of [roblox?.active, roblox?.archive ?? arsipRoblox]) isi(d, (e, x) => e.roblox.add(x.game));
-  // Cek silang editorial: hasil terakhirnya disimpan worker per game (xHasil.s = [[situs, kode[]], …]).
+  // Cek silang editorial: hasil terakhirnya disimpan worker per game (xHasil.s = [[situs, kode[], alamat], …]).
   for (const g of Object.values(roblox?.games ?? {}))
     for (const [situs] of g.xHasil?.s ?? []) { const e = ambil(situs, null); if (e) e.cek += 1; }
 

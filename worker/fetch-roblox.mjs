@@ -1183,7 +1183,7 @@ async function main() {
       const e = kodeEditorialAktif({ calon: (edSaja ? calonEditorial(ketat, [], { utama: "Beebom" }) : calonEditorial(ketat, [...primer, ...(arsipKode[id] ?? [])])), primer: [...primer, ...(tercatat[id] ?? [])], arsip: arsipKode[id] })
         .map(({ code, reward, sources, sourceUrls }) => ({ code, reward, sources, sourceUrls }));
       const h = hadiahEditorial(ketat, primer, [...active, ...archive].filter((c) => !isGeneric(c.reward)).map((c) => c.code));
-      xHasil = { at: Date.now(), s: bySite.map((b) => [b.name, [...b.set]]), x: [...xExpired], ...(e.length ? { e } : {}), ...(Object.keys(h).length ? { h } : {}) };
+      xHasil = { at: Date.now(), s: bySite.map((b) => [b.name, [...b.set], b.url]), x: [...xExpired], ...(e.length ? { e } : {}), ...(Object.keys(h).length ? { h } : {}) };
     } else {
       // Tak dicek run ini → pakai hasil terakhir selama masih berlaku.
       const lama = prevGamesMap[id]?.xHasil;

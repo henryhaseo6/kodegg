@@ -46,6 +46,17 @@ const BASI_HARI = 14;
 // pemain: `bbtd`) tak pernah diliput situs editorial, jadi tanpa aturan ini
 // kodenya tak akan pernah VERIFIED. Kode yang diragukan (check/srcCheck, atau
 // sumber basi) tidak dinaikkan: badge-nya tetap CEK DULU.
+/**
+ * Situs editorial yang ikut mencatat kode VERIFIED (28 Des 2026): ditulis di kolom sumbernya, supaya kode yang
+ * sumber utamanya cuma satu tak terlihat bercentang tanpa alasan. Alamatnya disimpan worker sejak hari yang sama,
+ * hasil cek yang lebih lama belum punya. Murni.
+ */
+export function situsKonfirmasi(item, g) {
+  if (item.verified !== true) return [];
+  const kode = String(item.code ?? "").toLowerCase(), punya = item.sources ?? [item.source];
+  return (g?.xHasil?.s ?? []).filter(([nama, daftar]) => !punya.includes(nama) && daftar.includes(kode)).map(([nama, , url]) => ({ nama, url: url ?? null }));
+}
+
 function shape(item, games, resmi = null) {
   const g = games[item.game] || {};
   const basi = !!item.stale && NOW_MS - (Date.parse(item.fetchedAt ?? "") || NOW_MS) >= BASI_HARI * 864e5;
@@ -97,6 +108,7 @@ function shape(item, games, resmi = null) {
     firstSeenMs,
     isNew: newMs > 0 && NOW_MS - newMs <= NEW_MS,
     verified: item.verified === true || dariResmi,
+    konfirmasi: situsKonfirmasi(item, g),
     verifiedResmi: dariResmi, // VERIFIED karena deskripsi resmi, bukan situs editorial
     // Sumbernya gagal ditarik ≥ BASI_HARI hari (`stale`, fetchedAt = tarikan
     // sukses terakhir) → CEK DULU, sama seperti game mobile (audit masalah 14,
@@ -592,6 +604,7 @@ function kartuResmi(id, g, active, daftar) {
         kartu.sourceUrls = { ...(b.sourceUrls ?? {}), ...(kartu.sourceUrls ?? {}) };
         if (!kartu.altCode) Object.assign(kartu, { altCode: b.code, altDariSumber: true });
         kartu.verified = kartu.verified || b.verified;
+        kartu.konfirmasi = [...new Map([...(b.konfirmasi ?? []), ...(kartu.konfirmasi ?? [])].map((x) => [x.nama, x])).values()];
         kartu.check = !!(kartu.check && b.check);
         kartu.srcCheck = !!(kartu.srcCheck || b.srcCheck);
         kartu.reward ||= b.reward;
