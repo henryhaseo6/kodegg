@@ -117,7 +117,7 @@ export const power = {
           "T Payload: tahan untuk mengisi pukulan, cooldown 12 sampai 28 detik tergantung lama mengisi.",
           "Y Howitzer: tangkap lawan lalu ledakkan, cooldown 14 detik, atau 5 detik kalau meleset.",
           "Overboost: badannya terbakar saat boost, dan ledakan Payload jauh lebih besar.",
-          "Tahan E di dekat pemain lain untuk membawanya.",
+          "Tahan E di dekat anggota crew untuk membawanya.",
           "Terbangnya melambat saat HP rendah. Sejak 26 Desember menukik jauh lebih sedikit memotong HP-nya sendiri.",
         ],
         en: [
@@ -126,7 +126,7 @@ export const power = {
           "T Payload: hold to charge a punch, 12 to 28 seconds of cooldown depending on the charge.",
           "Y Howitzer: grab someone and explode, 14 seconds of cooldown, or 5 seconds if you miss.",
           "Overboost: he catches fire while boosting, and the Payload explosion is much bigger.",
-          "Hold E near another player to carry them.",
+          "Hold E near a crewmate to carry them.",
           "He flies slower on low health. Since 26 December diving costs him far less of his own health.",
         ],
       },

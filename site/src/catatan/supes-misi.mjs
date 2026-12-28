@@ -7,8 +7,8 @@ import { g, t } from "./supes-gambar.mjs";
 export const misi = {
   judul: t("Semua misi dan heist SUPES", "Every SUPES mission and heist"),
   ket: t(
-    "Bayaran, drop, dan yang perlu dibawa. Angkanya bayaran dasar dari Trello resmi, 24 Desember 2026, ditambah patch dan layar game sampai 27 Desember.",
-    "Pay, drops and what to bring. The numbers are the base pay from the official Trello, 24 December 2026, plus patches and game screens up to 27 December.",
+    "Bayaran, drop, dan yang perlu dibawa. Angkanya bayaran dasar dari Trello resmi, 24 Desember 2026, ditambah patch dan layar game sampai 28 Desember.",
+    "Pay, drops and what to bring. The numbers are the base pay from the official Trello, 24 December 2026, plus patches and game screens up to 28 December.",
   ),
   baris: [
     {
