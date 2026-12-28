@@ -280,6 +280,7 @@ export const SERVER_RESMI = [
   { guildId: "1491314257126756352", game: "mechanic-legends-wffi", platform: "roblox", server: "Mechanic Legends", invite: "https://discord.gg/mechanic" },
   // Paper To Plane (28 Des 2026): server studionya, BH STUDIO GAME, sama dengan nama grup Roblox 469587624 yang memiliki gamenya.
   // Pengumumannya (14 Nov 2026) menaut place 132583639194663. Undangannya permanen, dicek lewat API undangan Discord.
+  { guildId: "1563026875016544287", game: "the-woods", platform: "roblox", server: "The Woods", invite: "https://discord.gg/8p7JSSsvQW" },
   { guildId: "1497954774279258184", game: "paper-to-plane", platform: "roblox", server: "BH STUDIO GAME", invite: "https://discord.gg/7szYB8yzgc" },
 ];
 
@@ -293,6 +294,9 @@ export const PETA_SERVER = new Map(SERVER_RESMI.map((s) => [s.guildId, s]));
  */
 const SHINOBI = "1572328438461890660", CHOP = "1576877261209206834", SNIPE = "1573670144268574863", BAI = "1578094177370243194", HALF = "1579919080624754788", ROLL = "1561382357146144938", WINGS = "1577257228296003614", GUFF = "1569721273779753062", JCAFFIE = "741281919135907991", PZA = "1575633135474057227", NEXUS = "1562633089761415239", PBL = "1515766175471112323", ZYNAPSE = "1531160030081191958", MEKANIK = "1491314257126756352"; // ID channel dari ekspor chat pemilik situs, 21 Des 2026
 export const KANAL_ASAL = {
+  "1579264971148234752": { guildId: "1563026875016544287", nama: "codes" }, // The Woods
+  "1563044810145931364": { guildId: "1563026875016544287", nama: "announcements" },
+  "1563044836703998003": { guildId: "1563026875016544287", nama: "updates" },
   "1498913748772192410": { guildId: "1497954774279258184", nama: "code-game" }, // Paper To Plane
   "1498580333879230618": { guildId: "1497954774279258184", nama: "announcements" },
   "1498914137953275914": { guildId: "1497954774279258184", nama: "update-game" },

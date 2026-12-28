@@ -215,6 +215,24 @@ export const PENGUMUMAN_MANUAL = [
     teks: "code:\nREALEASE\nBIDAITHAN\n20KCCU\n26KCCU", kode: [{ code: "RELEASE" }, { code: "BIDAITHAN" }, { code: "20KCCU" }, { code: "26KCCU" }] },
   { game: "paper-to-plane", platform: "roblox", waktu: "2026-11-21T15:09:31Z", server: "Paper To Plane #code-game", url: "https://discord.com/channels/1497954774279258184/1498913748772192410/1573717001765916805", dariTeks: true,
     teks: "UPDATE1\nDELAY\nP2W\n1M5VISIT", kode: [{ code: "UPDATE1" }, { code: "DELAY" }, { code: "P2W" }, { code: "1M5VISIT" }] },
+  // The Woods (ekspor pemilik situs 28 Des 2026). Aturan developer di #codes: kode yang habis dihapus dari channel itu. Tujuh kode
+  // lama dari #announcements sudah tak ada di sana → `mati`. 500CCU! dan SORRYFORRAID! ditulis "Both Expire in 3 days".
+  // `3k` cuma diumumkan di #announcements, dan 27 Des pemain masih menyebutnya sebagai kode yang dipakai.
+  { game: "the-woods", platform: "roblox", waktu: "2026-12-05T17:42:07Z", server: "The Woods #announcements", url: "https://discord.com/channels/1563026875016544287/1563044810145931364/1578828834659369143", dariTeks: true, mati: true,
+    teks: "code\n100LIKESTHANKS! : 5k credits, 1 gun skin create, 1 ability skin crate", kode: [{ code: "100LIKESTHANKS!", reward: "5k credits, 1 gun skin crate, 1 ability skin crate" }] },
+  { game: "the-woods", platform: "roblox", waktu: "2026-12-07T05:51:56Z", server: "The Woods #announcements", url: "https://discord.com/channels/1563026875016544287/1563044810145931364/1579374885556195350", dariTeks: true, mati: true,
+    teks: "Code: THANKSFORSUPPORT!", kode: [{ code: "THANKSFORSUPPORT!" }] },
+  { game: "the-woods", platform: "roblox", waktu: "2026-12-10T20:05:24Z", server: "The Woods #announcements", url: "https://discord.com/channels/1563026875016544287/1563044810145931364/1580676832343236791", dariTeks: true, berlaku: "2026-12-13T20:05:24Z",
+    teks: "CODES:\n500CCU!\nSORRYFORRAID!\n\nBoth Expire in 3 days", kode: [{ code: "500CCU!" }, { code: "SORRYFORRAID!" }] },
+  { game: "the-woods", platform: "roblox", waktu: "2026-12-11T23:42:40Z", server: "The Woods #announcements", url: "https://discord.com/channels/1563026875016544287/1563044810145931364/1581093895893160039", dariTeks: true, mati: true,
+    teks: "CODE:\nWOW500LIKES!", kode: [{ code: "WOW500LIKES!" }] },
+  { game: "the-woods", platform: "roblox", waktu: "2026-12-12T18:39:29Z", server: "The Woods #announcements", url: "https://discord.com/channels/1563026875016544287/1563044810145931364/1581379988836323450", dariTeks: true, mati: true,
+    teks: "UPD CODES:\n\nUPD2WOOO!\nSORRY4_2SHUTDOWNS!", kode: [{ code: "UPD2WOOO!" }, { code: "SORRY4_2SHUTDOWNS!" }] },
+  { game: "the-woods", platform: "roblox", waktu: "2026-12-24T17:00:43Z", server: "The Woods #codes", url: "https://discord.com/channels/1563026875016544287/1579264971148234752/1585703785747980360", dariTeks: true,
+    teks: "NEW CODES\n2K6K - 2,000 Credits + Color Crate + Gun Skin Crate\nXMAS - 1,500 Credits + Color Crate + Gun Skin Crate\nTELEKINESIS - 1,000 Credits + Gun Skin Crate\nRedeem in Menu > Codes",
+    kode: [{ code: "2K6K", reward: "2,000 Credits + Color Crate + Gun Skin Crate" }, { code: "XMAS", reward: "1,500 Credits + Color Crate + Gun Skin Crate" }, { code: "TELEKINESIS", reward: "1,000 Credits + Gun Skin Crate" }] },
+  { game: "the-woods", platform: "roblox", waktu: "2026-12-24T17:45:31Z", server: "The Woods #announcements", url: "https://discord.com/channels/1563026875016544287/1563044810145931364/1585715058447614268", dariTeks: true,
+    teks: "New Code: 3k and this is the final one", kode: [{ code: "3k" }] },
   // Roll for Cars — "Code Master List" di #codes (ekspor pemilik situs 21 Des 2026). Satu pesan, dua masa berlaku: empat kode
   // tanpa batas waktu, dan delapan kode Admin Abuse 24 jam (acaranya 20 Des 15.00 UTC, daftarnya ditulis 15.47).
   // `cek: true` pada empat kode tanpa batas waktu: 21 Des sekitar 19.10 UTC daftar itu ditulis ulang dan
