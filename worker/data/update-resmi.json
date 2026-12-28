@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T07:27:52.279Z",
+ "updatedAt": "2026-12-28T08:06:43.519Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -8895,6 +8895,22 @@
     }
    }
   ],
+  "rogue-demon": [
+   {
+    "id": "1586866488223237623",
+    "waktu": "2026-12-27T22:00:53.346Z",
+    "url": "https://www.roblox.com/events/7060647669674410576",
+    "jenis": "update",
+    "judul": {
+     "id": "Stone Breathing hadir, Cryokinesis Art lepas dari Early Access",
+     "en": "Stone Breathing arrives, Cryokinesis Art leaves Early Access"
+    },
+    "isi": {
+     "id": "Moveset baru Stone Breathing memakai chained axe dan flail untuk bertarung. Cryokinesis Art kini sudah tidak lagi berstatus Early Access.",
+     "en": "The new Stone Breathing moveset lets you fight with a chained axe and flail. Cryokinesis Art is now out of Early Access."
+    }
+   }
+  ],
   "roll-for-cars": [
    {
     "id": "1586760726989577158",
@@ -14228,7 +14244,9 @@
   "1586987061931139422": "6e23d77fe20c",
   "1586991299439890646": "472759b13c5d",
   "1587003142770266253": "83aab4770ba5",
-  "1587004320296214539": "0e5c9ccf9e5c"
+  "1587004320296214539": "0e5c9ccf9e5c",
+  "1586866488223237623": "03cb173986cb",
+  "1587018905803678323": "185d797b16b2"
  },
  "ditahan": []
 }

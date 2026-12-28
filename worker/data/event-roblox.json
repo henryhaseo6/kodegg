@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T07:27:52.287Z",
+ "updatedAt": "2026-12-28T08:06:43.525Z",
  "v": 1,
  "jadwal": {
   "1-anime-speed": [
@@ -3426,12 +3426,6 @@
   ],
   "build-an-ai": [
    {
-    "id": "1653444644264084238",
-    "judul": "UPD + Space Data Center",
-    "mulai": "2026-12-26T17:00:31.668Z",
-    "akhir": "2026-12-28T08:00:31.668Z"
-   },
-   {
     "id": "5413664042912973473",
     "judul": "UPD + Santa's Workshop",
     "mulai": "2026-12-24T22:33:59.057Z",
@@ -6156,6 +6150,14 @@
     "judul": "Winter Update",
     "mulai": "2026-12-19T17:45:53.121Z",
     "akhir": "2027-01-04T08:00:53.121Z"
+   }
+  ],
+  "rogue-demon": [
+   {
+    "id": "7060647669674410576",
+    "judul": "Stone Breathing",
+    "mulai": "2026-12-27T22:00:53.346Z",
+    "akhir": "2027-01-06T22:18:53.346Z"
    }
   ],
   "roll-a-stickman": [

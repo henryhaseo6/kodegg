@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T07:22:26.902Z",
+ "updatedAt": "2026-12-28T08:01:20.582Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -36,38 +36,12 @@
   "1584467313623699549": "1586294402022641778",
   "1584487925129805874": "1586909465905467433",
   "1584636479571886150": "1586996728693788673",
-  "1584951581517021235": "1586992575649415189",
+  "1584951581517021235": "1587008246219284545",
   "1585613661584494734": "1586243970198016052",
   "1585708586577952921": "1586003308101894236",
   "1586003492919709857": "1586626966075867340"
  },
  "pesan": [
-  {
-   "id": "1585129862337794109",
-   "waktu": "2026-12-22T21:38:07.207Z",
-   "game": "ascendia-online",
-   "platform": "roblox",
-   "server": "Ascendia Online",
-   "url": "https://discord.com/channels/1571014994550849537/1571795957987934249/1585048818892673098",
-   "channelAsal": "Ascendia Online #announcements",
-   "kode": [
-    {
-     "code": "IBYISGOATED",
-     "reward": "5 RACE + 5 LINEAGE + 2 BLESSINGS",
-     "endsAt": null
-    }
-   ],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [
-    {
-     "kode": "IBYISGOATED",
-     "status": "baru"
-    }
-   ],
-   "cuplikan": "CODE : IBYISGOATED - 5 RACE 5 LINEAGE 2 BLESSINGS",
-   "ai": true
-  },
   {
    "id": "1585129895502151801",
    "waktu": "2026-12-22T21:38:56.870Z",
@@ -16635,7 +16609,8 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "https://twitter.com/NIKKE_en/status/2137444937335775697 【A Gift of Gratitude for Dorothy, Who Fights for Humanity!】 After a long journey, Dorothy has finally returned to the Ark. Commanders, prepare a special New Year gift filled with heartfelt gratitude for Dorothy, who has cont",
-   "ai": true
+   "ai": true,
+   "dihapus": true
   },
   {
    "id": "1587006338230394921",
@@ -16665,6 +16640,18 @@
    ],
    "cuplikan": "## 🐟 ใครทุบเกลือแล้วยังไม่ได้ทอง เอาโค้ดไปก่อนนน! 🔨 🎣 กิจกรรม **ทุบเกลือลุ้นทอง** มาแล้ววว! ชวนเพื่อนลงเรือไปตกปลากะพง พอกเกลือ เข้าเตา แล้วมาลุ้นกันว่าใครจะทุบเจอ **กะพงทองทั้งตัว** ✨ 🎁 รอบนี้แจกโค้ดตามชื่อปลาเลย จำง่าย ๆ `KAPONG` 🔥 **เฉพาะ 200,000 คนแรกเท่านั้น!** 🍚 คูปอง",
    "ai": true
+  },
+  {
+   "id": "1587008246219284545",
+   "waktu": "2026-12-28T07:24:11.086000+00:00",
+   "game": "gov",
+   "platform": "mobile",
+   "server": "NIKKE",
+   "url": "https://discord.com/channels/946719263866101821/946719766758973460/1587003916443189374",
+   "channelAsal": "NIKKE #game-news",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "https://twitter.com/NIKKE_en/status/2137444937335775697 【A Gift of Gratitude for Dorothy, Who Fights for Humanity!】 After a long journey, Dorothy has finally returned to the Ark. Commanders, prepare a special New Year gift filled with heartfelt gratitude for Dorothy, who has cont"
   }
  ]
 }
