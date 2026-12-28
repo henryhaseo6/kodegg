@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T09:12:48.215Z",
+ "updatedAt": "2026-12-28T09:41:43.849Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -10309,7 +10309,7 @@
    {
     "id": "1586959117292142734",
     "waktu": "2026-12-28T03:54:22.759Z",
-    "url": "https://discord.com/channels/1571873730735382548/1574084819233677433/1587026246934601770",
+    "url": "https://discord.com/channels/1571873730735382548/1574084819233677433/1587036700041805895",
     "jenis": "update",
     "judul": {
      "id": "Bombsight bisa membawa pemain lain",
@@ -10317,18 +10317,20 @@
     },
     "isi": {
      "id": "Bombsight bisa membawa pemain lain dengan menahan E di dekat mereka. Karakter terbang mana pun juga bisa mengangkat anggota crew yang sama, dan Spider bisa berayun ke karakter terbang.",
-     "en": "Bombsight can carry other players by holding E near them. Any flying character can also pick up people in the same crew, and Spider can swing onto flying characters."
+     "en": "Bombsight can carry other players by holding E near them. Any flying character can also pick up members of the same crew, and Spider can swing onto flying characters."
     },
     "rincian": {
      "id": [
       "Bombsight: bisa membawa pemain lain dengan menahan E di dekat mereka",
       "Karakter terbang: bisa mengangkat pemain yang berada di crew yang sama",
-      "Spider: bisa berayun ke karakter terbang tanpa perlu crew, dan senjata tetap bisa dipakai saat melakukannya"
+      "Spider: bisa berayun ke karakter terbang tanpa perlu crew, dan senjata tetap bisa dipakai saat melakukannya",
+      "Spider level maksimal: bisa menghentikan kereta, yang juga membantu heist kereta kalau tim butuh waktu lebih"
      ],
      "en": [
       "Bombsight: can carry other players by holding E near them",
       "Flying characters: can pick up players in the same crew",
-      "Spider: can swing onto flying characters without needing a crew, and guns can still be used while doing it"
+      "Spider: can swing onto flying characters without needing a crew, and guns can still be used while doing it",
+      "Max level Spider: can stop trains, which also helps the train heist if a team needs more time"
      ]
     }
    },
@@ -14466,7 +14468,9 @@
   "1587026461259206787": "cfb65ff8d06c",
   "1587026489533145252": "0a20284860e4",
   "1587026519786524723": "59266ff631b6",
-  "1587032716921151509": "4f1597b9bc32"
+  "1587032716921151509": "4f1597b9bc32",
+  "1587041531100008531": "d194246d44ce",
+  "1587041093986549831": "8d9574fa6f9d"
  },
  "grupPada": [
   "2026-12-28T08:28:39.491Z",
