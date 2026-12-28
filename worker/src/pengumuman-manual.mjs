@@ -1527,6 +1527,8 @@ export const PENGUMUMAN_MANUAL = [
     { game: "toilet-masters-tower-defense", nama: "Toilet Masters Tower Defense", waktu: "2026-12-26T12:02:00.856Z", teks: "Code UPDATE10 in the Shop: 150 Coins and x2 Coins for 30 minutes!", kode: [{ code: "UPDATE10", reward: "150 Coins and x2 Coins for 30 minutes" }] },
     // Jam dan zona waktunya tak disebut: dianggap sampai akhir 26 Des UTC. Hadiah rincinya dari situs pencatat.
     { game: "block-tower", nama: "Block Tower", waktu: "2026-12-25T19:42:55Z", berlaku: "2026-12-26T23:59:59Z", teks: "Use code MERRYCHRISTMAS for an exclusive skin and coins.\nValid until the 26th.", kode: [{ code: "MERRYCHRISTMAS", reward: "Gingerbread Skin and 500 Coins" }] },
+    // Baru bisa ditukar mulai 3 Jan 16:00 UTC, jadi syaratnya ikut ditulis di hadiahnya. "only 48 hours" dihitung dari jam mulai itu.
+    { game: "reel-for-soccer-cards", nama: "Reel for Soccer Cards!", waktu: "2026-12-28T20:01:44.080Z", teks: "CODES THAT START JANUARY 3, 4 PM UTC:\nFROZEN – Legendary Card\nOG2027 – OG Card (only 48 hours, Rebirth 1+)", kode: [{ code: "FROZEN", reward: "Legendary Card (from January 3, 4 PM UTC)", permanen: true }, { code: "OG2027", reward: "OG Card (from January 3, 4 PM UTC, only 48 hours, Rebirth 1+)", endsAt: "2027-01-05T16:00:00Z" }] },
   ].map(({ nama, ...e }) => ({ platform: "roblox", server: `${nama} (deskripsi game di Roblox)`, dariTeks: true, ...e })),
 ];
 
