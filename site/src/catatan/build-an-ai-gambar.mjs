@@ -1,7 +1,12 @@
-// Gambar panduan Build an AI: potongan screenshot dan klip pemain dari Discord resminya, 24 sampai 26 Desember 2026
+// Gambar panduan Build an AI: potongan screenshot dan klip pemain dari Discord resminya, 24 sampai 28 Desember 2026
 // (tanpa chat, nama, atau User ID). Lebar dan tinggi ditulis di sini supaya halaman tidak bergeser waktu gambarnya dimuat.
 const UKURAN = {
   "access": [900, 575],
+  "galaxy-brain-result": [512, 295],
+  "odds-99": [722, 105],
+  "over-rating": [900, 134],
+  "last-push": [450, 92],
+  "servers-card": [528, 115],
   "atas-desert-hall": [768, 432],
   "atas-early-game": [768, 432],
   "atas-launch": [768, 432],

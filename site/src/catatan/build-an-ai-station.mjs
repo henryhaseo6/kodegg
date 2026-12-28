@@ -6,8 +6,8 @@ import { g, t } from "./build-an-ai-gambar.mjs";
 export const station = {
   judul: t("Panduan Space Data Center", "Space Data Center guide"),
   ket: t(
-    "Membangun data center di orbit untuk melatih Starmind (Gen 10): apa yang dikirim lebih dulu, kebutuhan tiap can, dan cara naik ke sana. Angkanya dari layar game di screenshot pemain, 26 dan 27 Desember 2026.",
-    "Building a data center in orbit to train Starmind (Gen 10): what to send first, what each can needs, and how to get up there. The numbers come from game screens in player screenshots, 26 and 27 December 2026.",
+    "Membangun data center di orbit untuk melatih Starmind (Gen 10): apa yang dikirim lebih dulu, kebutuhan tiap can, dan cara naik ke sana. Angkanya dari layar game di screenshot pemain, 26 sampai 28 Desember 2026.",
+    "Building a data center in orbit to train Starmind (Gen 10): what to send first, what each can needs, and how to get up there. The numbers come from game screens in player screenshots, 26 to 28 December 2026.",
   ),
   baris: [
     {
@@ -19,13 +19,13 @@ export const station = {
           "Isinya 2 truss, 2 solar wing, 1 radiator, dan 3 server module.",
           "Yang kamu dapat: hub, airlock, satu can berisi rack, dan 4 server.",
           "Station-nya berdiri kira-kira satu menit sesudah cargo dilepas. Ke-4 server menunggu di cargo lock dan kamu pasang sendiri.",
-          "Glider hanya membawa 5 pallet, jadi pakai Standard stage untuk penerbangan ini kalau mau selesai sekali jalan.",
+          "Glider hanya membawa 5 pallet, atau 8 dengan Cargo pods dan Spike engine. Tanpa keduanya, pakai Standard stage untuk penerbangan ini kalau mau selesai sekali jalan.",
         ],
         en: [
           "It holds 2 trusses, 2 solar wings, 1 radiator and 3 server modules.",
           "You get the hub, the airlock, one can of racks and 4 servers.",
           "The station stands about a minute after the cargo is released. The 4 servers wait in the cargo lock and you rack them yourself.",
-          "The Glider carries only 5 pallets, so use the Standard stage for this flight if you want it done in one go.",
+          "The Glider carries only 5 pallets, or 8 with Cargo pods and the Spike engine. Without those two, use the Standard stage for this flight if you want it done in one go.",
         ],
       },
       foto: [g("core-kit", "Core kit di tab Flights", "The core kit on the Flights tab")],
@@ -233,7 +233,9 @@ export const station = {
           "Compute-nya kira-kira 98.3M TF, kata seorang pemain. Itu cocok dengan angka di layar pemain lain.",
           "Menurut hitungan kami, itu 7 truss dan 79 pallet. Dengan 8 pallet sekali terbang, kira-kira 10 penerbangan. Dengan Glider kira-kira 16.",
           "Part station-nya kira-kira $569B menurut hitungan yang sama, belum termasuk server, bahan bakar, dan refurbish.",
-          "Pendapatan: layar seorang pemain dengan station penuh menunjukkan 126M TF, sudah termasuk gedung di bumi, dan $42.6B per menit. Itu lebih dari 4 kali lipat $78 per TF, jadi kemungkinan ada boost yang aktif.",
+          "Pendapatan: layar seorang pemain dengan station penuh menunjukkan 126M TF, sudah termasuk gedung di bumi, dan $42.6B per menit. Itu jauh di atas angka di bawah, jadi kemungkinan ada boost yang aktif.",
+          "Sesudah Galaxy Brain selesai, dua pemain mendapat $18.6B dan $19.8B per menit. Salah satunya merinci: station $15.3B, Desert Hall $3.8B, dan Big Warehouse $479M.",
+          "Menurut beberapa pemain trussnya 6, bukan 7. Truss yang berlebih cuma tertulis WAITING dan tidak dipakai.",
         ],
         en: [
           "6 cans, 48 racks and 192 servers.",
@@ -241,7 +243,9 @@ export const station = {
           "Compute is about 98.3M TF, one player says. That matches the numbers on other players' screens.",
           "By our count that is 7 trusses and 79 pallets. At 8 pallets a flight that is about 10 flights. With the Glider it is about 16.",
           "The station parts come to about $569B by the same count, before servers, fuel and refurbishing.",
-          "Income: the screen of one player with a full station shows 126M TF, buildings on Earth included, and $42.6B a minute. That is more than 4 times what $78 per TF gives, so a boost was probably running.",
+          "Income: the screen of one player with a full station shows 126M TF, buildings on Earth included, and $42.6B a minute. That is far above the numbers below, so a boost was probably running.",
+          "With Galaxy Brain finished, two players earn $18.6B and $19.8B a minute. One of them lists the parts: station $15.3B, Desert Hall $3.8B and Big Warehouse $479M.",
+          "Several players say it takes 6 trusses, not 7. Extra trusses just say WAITING and are not used.",
         ],
       },
       foto: [
@@ -271,21 +275,39 @@ export const station = {
       foto: [g("starmind-result", "Layar hasil Starmind: 6,600 Smarts, grade B, $78 per TF", "The Starmind result screen: 6,600 Smarts, grade B, $78 per TF")],
     },
     {
-      nama: t("Grade A untuk Starmind", "An A grade for Starmind"),
-      id: "Kelihatannya bisa. Layar hasilnya belum kami lihat, tapi dua pemain memulai Galaxy Brain dari kira-kira 6,620 Smarts, bukan 6,600.",
-      en: "It looks possible. We have not seen the result screen, but two players started Galaxy Brain from about 6,620 Smarts instead of 6,600.",
+      nama: t("Tanda yang membingungkan di station penuh", "Confusing signs on a full station"),
+      id: "Tiga hal ini sering ditanyakan, dan menurut jawaban di chat ketiganya tidak perlu dikhawatirkan.",
+      en: "Three things players often ask about. Going by the answers in the chat, none of them is a problem.",
       butir: {
         id: [
-          "Angka 6,620 itu hitungan kami dari progress di layar mereka. Selisih 20 juga berlaku di Omnimind: 5,980 untuk B dan 6,000 untuk A.",
-          "Salah satu dari dua pemain itu bilang gangguannya memang muncul. Tidak jelas ia sedang di station atau di desert.",
-          "Lima pemain lain bilang tidak ada gangguan yang muncul. Dua dari mereka sedang di station, dan hasilnya tetap B.",
+          "Kartunya masih meminta 24 pallet server dan menulis 48 rack kosong. Pemain yang station-nya sudah penuh juga melihatnya. Kalau 192 server-mu sudah menyala, abaikan saja, saran seorang pemain.",
+          "Listrik dan panas berwarna merah di 95%. Itu normal kalau semua can penuh. Kalau belum penuh, cek apakah masih ada wing atau radiator yang terlipat.",
+          "Hitung mundur di spanduk Space Data Center. Itu hanya untuk acaranya di Roblox, kata moderator. Station-mu tidak hilang.",
+        ],
+        en: [
+          "The card still asks for 24 pallets of servers and says 48 racks are empty. Players with a full station see it too. If all 192 servers are running, just ignore it, one player advises.",
+          "Power and heat turn red at 95%. That is normal once every can is full. If yours is not full yet, check for a wing or radiator that is still folded.",
+          "The countdown on the Space Data Center banner. It is only for the event on Roblox, a moderator says. Your station stays.",
+        ],
+      },
+      foto: [g("servers-card", "Kartu yang tetap meminta 24 pallet server", "The card that keeps asking for 24 pallets of servers")],
+    },
+    {
+      nama: t("Grade A untuk Starmind", "An A grade for Starmind"),
+      id: "Kelihatannya bisa, tapi jarang. Satu layar menunjukkan 6,620 Smarts sesudah Starmind selesai, sedangkan grade B berakhir di 6,600. Huruf A-nya sendiri belum kami lihat.",
+      en: "It looks possible, but rare. One screen shows 6,620 Smarts after Starmind finished, while a grade B ends at 6,600. We have not seen the letter A itself.",
+      butir: {
+        id: [
+          "Selisih 20 itu sama seperti di Omnimind: 5,980 untuk B dan 6,000 untuk A.",
+          "Pemain dengan 6,620 bilang gangguannya kadang tidak ditulis di layar. Jadi berkelilinglah dan cari sendiri.",
+          "Banyak pemain lain online sampai selesai, tidak melihat gangguan apa pun, dan tetap mendapat B, juga yang sedang di station.",
           "Saran dari dua pemain: tunggu 2 menit terakhir, lalu cari kabel yang lepas atau breaker yang turun. Waktunya 30 detik. Yang satu menyarankan menunggu di station, tapi itu tebakannya.",
           "Yang pasti, training-nya punya \"FINAL STRETCH\" dengan hitungan mundur seperti Gen lain. Jadi masuklah ke game sebelum itu mulai.",
         ],
         en: [
-          "The 6,620 is our count from the progress on their screens. Omnimind has the same gap of 20: 5,980 for a B and 6,000 for an A.",
-          "One of those two players says the fault did show up. It is not clear whether they were on the station or in the desert.",
-          "Five other players say no fault showed up. Two of them were on the station and still got a B.",
+          "Omnimind has the same gap of 20: 5,980 for a B and 6,000 for an A.",
+          "The player with 6,620 says the screen does not always announce the fault. So walk around and look for it yourself.",
+          "Many other players stayed online to the end, saw no fault at all and still got a B, including some who were on the station.",
           "Advice from two players: wait for the last 2 minutes, then look for a loose cable or a tripped breaker. You have 30 seconds. One of them says to wait on the station, but that is a guess.",
           "What is certain is that the run has a \"FINAL STRETCH\" with a countdown, like the other gens. So be in the game before it starts.",
         ],
@@ -299,15 +321,20 @@ export const station = {
         id: [
           "Training-nya lebih lama. Tiga layar pemain: 15.8% dengan sisa 18 jam 4 menit, 18.2% dengan sisa 10 jam 35 menit, dan 38.5% dengan sisa 22 jam 21 menit.",
           "Sisa waktunya berbeda-beda, kemungkinan karena jumlah server tiap pemain juga berbeda.",
-          "Smarts akhirnya kira-kira 6,900 menurut hitungan kami dari layar yang sama. Layar hasilnya belum kami lihat, jadi bayaran per TF-nya belum diketahui, per 27 Desember 2026.",
+          "Hasil grade B: 6,900 Smarts. Bayarannya kira-kira $156 per TF menurut hitungan kami, 2 kali lipat Starmind.",
+          "Selama training, pendapatanmu turun kira-kira separuh. Seorang pemain turun dari $9.82B ke $4.9B per menit.",
+          "Grade A belum pernah kami lihat di Gen 11, sampai 28 Desember.",
         ],
         en: [
           "It trains longer. Three players' screens: 15.8% with 18 hours 4 minutes left, 18.2% with 10 hours 35 minutes left, and 38.5% with 22 hours 21 minutes left.",
           "The time left varies, most likely because each player has a different number of servers.",
-          "It should end at about 6,900 Smarts, by our count from the same screens. We have not seen a result screen yet, so its pay per TF is unknown as of 27 December 2026.",
+          "A grade B result: 6,900 Smarts. It pays about $156 per TF by our count, 2 times as much as Starmind.",
+          "While it trains, your income drops by about half. One player went from $9.82B to $4.9B a minute.",
+          "We have not seen an A grade for Gen 11, as of 28 December.",
         ],
       },
       foto: [
+        g("galaxy-brain-result", "Hasil Galaxy Brain grade B: 6,900 Smarts", "A grade B Galaxy Brain: 6,900 Smarts"),
         g("galaxy-brain-run", "Galaxy Brain di 38.5% di layar seorang pemain", "Galaxy Brain at 38.5% on a player's screen"),
       ],
     },
