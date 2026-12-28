@@ -310,6 +310,7 @@ const UKURAN = {
   "mob-style-undercoil": [1200, 675],
   "secret-boss": [1200, 756],
   "paladin-summons": [425, 345],
+  "trial-roads": [958, 412], "mercenary-gear": [485, 468],
   "reroll-shop": [795, 510],
   "xp-banked": [570, 390],
   "devourer-tree-final": [1200, 1025],

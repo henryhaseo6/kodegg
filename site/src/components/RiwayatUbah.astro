@@ -1,0 +1,89 @@
+---
+// Riwayat perubahan satu halaman, tertutup sampai ditekan (lib/log-panduan.mjs). Sama di semua game: datanya dari
+// perbandingan isi catatan, penjelasannya (kalau ada) dari `revisi` di src/catatan/<game>.mjs.
+import { isiKelas, jangkar, kelasGame, kelasPaths, riwayatGame, tandaUpdate } from "../lib/halaman-game.mjs";
+import { catatanAsli, catatanGame } from "../lib/catatan.mjs";
+import { logGame, logHalaman } from "../lib/log-panduan.mjs";
+
+interface Props { lang: "id" | "en"; id: string; dasar: string; /** "panduan", "update", "event", "karakter", "hero", atau slug halaman per topik */ hal: string }
+const { lang, id: gameId, dasar, hal } = Astro.props;
+const id = lang === "id", TAMPIL = 20, MAKS = 12;
+const c = catatanGame(gameId), riwayat = await riwayatGame(gameId), topik = kelasGame(c), kelas = topik.find((a) => a.kelas.slug === hal);
+const log = logGame(gameId, catatanAsli(gameId), riwayat);
+const semua = logHalaman(log, hal, lang, hal === "panduan" ? topik.map((a) => a.kelas.slug) : []);
+
+const zona = { timeZone: id ? "Asia/Jakarta" : "UTC" }, lokal = id ? "id-ID" : "en-GB";
+const hari = (iso) => new Date(iso).toLocaleDateString(lokal, { ...zona, day: "numeric", month: "short", year: "numeric" });
+const jam = (iso) => `${hari(iso)}, ${new Date(iso).toLocaleTimeString(lokal, { ...zona, hour: "2-digit", minute: "2-digit", hour12: false })} ${id ? "WIB" : "UTC"}`;
+
+// Tautan ke bagiannya, selama judulnya masih ada di halaman ini.
+const di = new Map<string, string>();
+if (kelas) for (const x of isiKelas(kelas, lang)) di.set(x.b.nama.en ?? x.b.nama, `#${x.j}`);
+else if (hal === "update") for (const u of riwayat) { if (!di.has(u.en[0])) di.set(u.en[0], `#${tandaUpdate(u, riwayat)}`); }
+else {
+  const judul = [...[c.angka ?? []].flat().filter((a) => (a.soal ?? "panduan") === hal), ...(hal === "panduan" ? [...(c.tabel ?? []), c.tier].filter(Boolean) : hal === "event" ? [c.event.jadwal] : hal === "karakter" ? c.karakter.tabel : [])].map((a) => a.judul.en);
+  for (const j of [...judul, ...(hal === "panduan" ? [c.lain ?? []].flat().filter((l) => (l.soal ?? "panduan") === hal).map((l) => l.en[0]) : [])]) di.set(j, `#${jangkar(j)}`);
+  if (hal === "panduan" && c.panduan) di.set(c.panduan.judul?.en ?? "Guides by players", "#player-guides");
+}
+
+const no = id ? 1 : 2;
+/** [{ label, isi: [{ nama, href?, rinci? }], sisa }] untuk satu waktu. */
+const baris = (x) => {
+  const milik = x.isi.find(([k]) => k === hal)?.[1] ?? [], lain = x.isi.filter(([k]) => k !== hal), out = { "+": [], "~": [] };
+  for (const b of milik) {
+    if (kelas) {
+      if (b[0] === "+") out["+"].push({ nama: id ? "Seluruh halaman ini" : "This whole page" });
+      else if (!b[3]) out["~"].push({ nama: id ? "Pengantarnya" : "The introduction" });
+      for (const r of b[3] ?? []) out[r[0]].push({ nama: r[no], href: di.get(r[2]) });
+    } else {
+      const r = b[3] ?? [], baru = r.length > 0 && r.every((y) => y[0] === "+");
+      out[b[0]].push({ nama: b[no], href: di.get(b[2]), ...(r.length && { rinci: `${baru ? (id ? "tambahan " : "added ") : ""}${r.slice(0, 5).map((y) => y[no]).join(", ")}${r.length > 5 ? (id ? `, dan ${r.length - 5} lainnya` : ` and ${r.length - 5} more`) : ""}` }) });
+    }
+  }
+  const potong = (label, isi, maks = MAKS) => isi.length > 0 && { label, isi: isi.slice(0, maks), sisa: Math.max(0, isi.length - maks) };
+  return [
+    potong(id ? "Ditambah" : "Added", out["+"]), potong(id ? "Diperbarui" : "Updated", out["~"]),
+    potong(id ? (c.kelas?.topik ? "Halaman topik" : "Halaman class") : c.kelas?.topik ? "Topic pages" : "Class pages", lain.map(([k, [b]]) => ({ nama: b[no], href: topik.some((a) => a.kelas.slug === k) ? kelasPaths(dasar, k)[lang] : undefined })), 30),
+  ].filter(Boolean);
+};
+---
+
+{semua.length > 0 && (
+  <details class="ru">
+    <summary><b>{id ? "Riwayat perubahan" : "Change log"}</b><span>{id ? "terakhir" : "last on"}{" "}<time datetime={semua[0].w}>{hari(semua[0].w)}</time></span></summary>
+    <ol>
+      {semua.slice(0, TAMPIL).map((x) => (
+        <li>
+          <time datetime={x.w}>{jam(x.w)}</time>
+          {x.ket && <p>{x.ket}</p>}
+          {baris(x).length > 0 && (
+            <ul>{baris(x).map((b) => (
+              <li><b>{b.label}:</b>{" "}{b.isi.map((y, i) => <>{i > 0 && ", "}{y.href ? <a href={y.href}>{y.nama}</a> : y.nama}{y.rinci && ` (${y.rinci})`}</>)}{b.sisa > 0 && (id ? `, dan ${b.sisa} lainnya` : ` and ${b.sisa} more`)}</li>
+            ))}</ul>
+          )}
+        </li>
+      ))}
+    </ol>
+    {log.terbit && <p class="ru-awal">{id ? "Panduan game ini terbit" : "This game's guide went up on"}{" "}<time datetime={log.terbit}>{hari(log.terbit)}</time>.</p>}
+  </details>
+)}
+
+<style>
+  .ru { margin: 0 0 16px; border: 1px solid var(--line3); background: var(--surface); font-family: "Satoshi", system-ui, sans-serif; font-size: 14px; line-height: 1.55; color: var(--txt); }
+  .ru summary { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 10px; padding: 9px 14px; cursor: pointer; list-style: none; }
+  .ru summary::-webkit-details-marker { display: none; }
+  .ru summary::after { content: "+"; margin-left: auto; font-family: var(--mono); font-weight: 700; color: var(--tautan, var(--acc2)); }
+  .ru[open] summary::after { content: "\2212"; }
+  .ru summary b { color: #fff; }
+  .ru summary span { color: var(--muted); }
+  .ru summary:hover b { color: var(--tautan, var(--acc2)); }
+  .ru ol { max-height: 460px; margin: 0; padding: 0; overflow-y: auto; border-top: 1px solid var(--line3); list-style: none; }
+  .ru ol > li { padding: 10px 14px; }
+  .ru ol > li + li { border-top: 1px solid var(--line3); }
+  .ru ol time { font-weight: 700; color: #fff; }
+  .ru ol p { margin: 3px 0 0; }
+  .ru ul { margin: 3px 0 0; padding: 0; list-style: none; color: #b7c1cd; }
+  .ru a { color: var(--tautan, var(--acc2)); }
+  .ru ul b { color: var(--txt); }
+  .ru .ru-awal { margin: 0; padding: 9px 14px; border-top: 1px solid var(--line3); color: var(--muted); }
+</style>

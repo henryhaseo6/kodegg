@@ -12,23 +12,28 @@ import { existsSync, readFileSync } from "node:fs";
 import { resolve } from "node:path";
 
 const daftar = (x) => [x ?? []].flat();
-const sidik = (s) => createHash("sha256").update(s).digest("hex").slice(0, 8);
+export const sidik = (s) => createHash("sha256").update(s).digest("hex").slice(0, 8);
 const nama = (b) => b.nama?.en ?? b.nama;
 // Yang dibandingkan cuma huruf dan angkanya. Titik dan koma di dalam angka tetap ikut (1.5 bukan 15).
-const polos = (x) => JSON.stringify(x, (k, v) => (typeof v === "string" ? v.toLowerCase().replace(/(?<!\d)[.,]|[.,](?!\d)|[^\p{L}\p{N}.,]+/gu, " ").replace(/ +/g, " ").trim() : v));
+export const polos = (x) => JSON.stringify(x, (k, v) => (typeof v === "string" ? v.toLowerCase().replace(/(?<!\d)[.,]|[.,](?!\d)|[^\p{L}\p{N}.,]+/gu, " ").replace(/ +/g, " ").trim() : v));
 
-/** Semua bagian satu catatan yang punya tanggal sendiri: [{ kunci, isi }]. `kunci` unik dalam satu game. Murni. */
+/**
+ * Semua bagian satu catatan yang punya tanggal sendiri: [{ kunci, isi, hal, bagian, baris }]. `kunci` unik dalam satu game.
+ * `hal` = halaman tempatnya tampil ("panduan", "event", "karakter", "hero", "update", "kode", atau slug halaman class/topik);
+ * `bagian` & `baris` = [judul ID, judul EN] untuk riwayat perubahan (lib/log-panduan.mjs). Murni.
+ */
 export function bagianCatatan(c) {
-  const out = [], pakai = new Map();
-  const tambah = (kunci, isi) => { const n = (pakai.get(kunci) ?? 0) + 1; pakai.set(kunci, n); out.push({ kunci: n > 1 ? `${kunci}|${n}` : kunci, isi }); };
+  const out = [], pakai = new Map(), dua = (x) => [x?.id ?? x, x?.en ?? x];
+  const tambah = (kunci, isi, hal, bagian, baris = null) => { const n = (pakai.get(kunci) ?? 0) + 1; pakai.set(kunci, n); out.push({ kunci: n > 1 ? `${kunci}|${n}` : kunci, isi, hal, bagian, baris }); };
   for (const a of daftar(c?.angka)) {
-    tambah(`ket|${a.judul.en}`, a.ket);
-    for (const { nama: _, kelas: __, ...b } of daftar(a.baris).map((b) => ({ ...b }))) tambah(`baris|${a.judul.en}|${nama({ nama: _ })}`, b);
+    const hal = a.kelas?.slug ?? a.soal ?? "panduan", judul = a.kelas?.nama ? dua(a.kelas.nama) : dua(a.judul);
+    tambah(`ket|${a.judul.en}`, a.ket, hal, judul);
+    for (const { nama: _, kelas: __, ...b } of daftar(a.baris).map((b) => ({ ...b }))) tambah(`baris|${a.judul.en}|${nama({ nama: _ })}`, b, hal, judul, dua(_));
   }
-  for (const l of daftar(c?.lain)) tambah(`lain|${l.en[0]}`, [l.id, l.en]);
-  for (const t of [...daftar(c?.tabel), ...daftar(c?.event?.jadwal), ...daftar(c?.karakter?.tabel)]) tambah(`tabel|${t.judul.en}`, [t.ket, t.kolom, t.data]);
-  if (c?.tier) tambah(`tier|${c.tier.judul.en}`, [c.tier.ket, c.tier.daftar, c.tier.bawah]);
-  if (c?.panduan) tambah("panduan", [c.panduan.ket, c.panduan.daftar]);
+  for (const l of daftar(c?.lain)) tambah(`lain|${l.en[0]}`, [l.id, l.en], l.soal ?? "panduan", [l.id[0], l.en[0]]);
+  for (const [hal, isi] of [["panduan", c?.tabel], ["event", c?.event?.jadwal], ["karakter", c?.karakter?.tabel]]) for (const t of daftar(isi)) tambah(`tabel|${t.judul.en}`, [t.ket, t.kolom, t.data], hal, dua(t.judul));
+  if (c?.tier) tambah(`tier|${c.tier.judul.en}`, [c.tier.ket, c.tier.daftar, c.tier.bawah], "panduan", dua(c.tier.judul));
+  if (c?.panduan) tambah("panduan", [c.panduan.ket, c.panduan.daftar], "panduan", c.panduan.judul ? dua(c.panduan.judul) : ["Panduan dari pemain", "Guides by players"]);
   return out;
 }
 

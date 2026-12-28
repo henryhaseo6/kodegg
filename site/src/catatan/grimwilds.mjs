@@ -14,7 +14,7 @@
 // di 41 utas, sampai 26 Des), termasuk panduan solo Dread 84 milik SecLiQ. Satu modul per class.
 // 26 Des 2026 (sore UTC): tiap class dapat halaman sendiri (grimwilds-kelas.mjs). Halaman Panduan tinggal kartu
 // ke-13 class dan bagian yang berlaku untuk semuanya.
-// 28 Des 2026: jawaban pertanyaan umum dari 10.216 pesan #questions (grimwilds-umum.mjs), koreksi 11 class dari #builds,
+// 28 Des 2026: jawaban pertanyaan umum dari 20.478 pesan #questions (grimwilds-umum.mjs), koreksi 11 class dari #builds,
 // dan polling gaya monster + Zone 3 dari channel resmi. Gambar polling dari stok gambar, sisanya potongan kartu di dalam game.
 import { g } from "./grimwilds-gambar.mjs";
 import { kelas } from "./grimwilds-kelas.mjs";
@@ -36,7 +36,15 @@ export default {
       en: "Full builds for 13 classes with skill tree screenshots, boons, gear and skill orders, plus boss tips and subclass unlocks.",
     },
   },
-  diperbarui: "2026-12-28T05:00:00Z",
+  diperbarui: "2026-12-28T05:16:00Z",
+  // Penjelasan singkat untuk "Riwayat perubahan" di halamannya. `waktu` sama dengan `diperbarui` waktu editannya.
+  revisi: [
+    { waktu: "2026-12-28T05:16:00Z", di: ["panduan"], id: "Lima bagian baru dari pertanyaan yang paling sering muncul di Discord. Dibetulkan: Paladin butuh Warrior level 15 juga, Berserker cuma butuh sekitar 300 damage, dan subclass terbuka begitu boss ujiannya kalah.", en: "Five new parts based on the questions players ask most on Discord. Corrected: Paladin also needs Warrior level 15, Berserker only needs about 300 damage, and a subclass unlocks as soon as you beat its trial boss." },
+    { waktu: "2026-12-28T05:16:00Z", di: ["update"], id: "Catatan The Christmas Update ditulis lengkap, dan polling gaya monster serta gambar Zone 3 ditambahkan.", en: "The Christmas Update notes are now complete, and the mob style poll and Zone 3 pictures were added." },
+    { waktu: "2026-12-28T05:16:00Z", di: ["paladin"], id: "Dibetulkan: Paladin butuh Priest level 25 dan Warrior level 15. Ditambah: Ser Halvard harus tetap hidup di ujiannya.", en: "Corrected: Paladin needs Priest level 25 and Warrior level 15. Added: Ser Halvard has to survive the trial." },
+    { waktu: "2026-12-28T05:16:00Z", di: ["berserker"], id: "Dibetulkan: ujiannya butuh sekitar 300 damage, bukan 500, dan cuma dua dari tiga minigame yang menambah waktu.", en: "Corrected: the trial needs about 300 damage, not 500, and only two of the three minigames add time." },
+    { waktu: "2026-12-28T05:16:00Z", di: ["rogue"], id: "Dibetulkan: Bleed menumpuk sampai 7, atau 5 kalau pakai Floodgate.", en: "Corrected: Bleed stacks up to 7, or 5 with Floodgate." },
+  ],
   gambarMilik: "Goated Industries",
   gambarAsal: { id: "dari pengumuman resminya di Discord", en: "comes from its official Discord announcements" },
   kreditGambar: {

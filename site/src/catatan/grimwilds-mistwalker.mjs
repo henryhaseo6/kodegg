@@ -683,14 +683,14 @@ export const mistwalker = {
       butir: {
         id: [
           "Tiga pemain bilang dodge dan crit dihitung bersama, satu pemain bilang masing-masing 15. Kalau Pale Hedge belum muncul, teruskan sampai keduanya 15.",
-          "Gerbang besinya butuh 2 tuas yang tersebar di labirin. Seorang pemain menyebut 3.",
+          "Gerbang besinya butuh 2 tuas yang tersebar di labirin. Seorang pemain menyebut 3. Di pagar terakhir, tunggu sampai semua pemain berkumpul.",
           "Kalau ada beberapa jalan di pintu masuk, jangan ikuti yang terang dulu. Tuasnya biasanya ada di jalan lain.",
           "Kalau dikejar, bersembunyi di balik shrouded fountain. Kata seorang pemain, wendigo tidak bisa mendekat ke sana, dan cara ini berhasil di sekitar 90% percobaannya.",
           "Sesudah menang, tekan V dan pastikan Mistwalker sudah terbuka sebelum keluar.",
         ],
         en: [
           "Three players say dodges and crits count together, one says 15 of each. If the Pale Hedge has not shown up, keep going until you have 15 of both.",
-          "The iron gate needs 2 levers, which are spread around the maze. One player says 3.",
+          "The iron gate needs 2 levers, which are spread around the maze. One player says 3. At the last hedge, wait until every player is there.",
           "If there are several paths at the entrance, do not follow the lit one first. The levers are usually on another path.",
           "If you are being chased, hide behind a shrouded fountain. One player says the wendigo can't come near it, and that this worked about 90% of the time.",
           "After the win, press V and check that the Mistwalker is unlocked before you leave.",

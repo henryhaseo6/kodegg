@@ -623,16 +623,16 @@ export const berserker = {
       langkah: {
         id: [
           "Naikkan Warrior ke level 25, lalu beli The Red Summons seharga 1.000 Rune di Runekeeper.",
-          "Masuk run Dread 25 atau lebih sebagai Warrior. Pukul sekeras mungkin: menurut pemain, kamu butuh sekitar 10 kill dan 500 damage sebelum ujiannya terbuka.",
-          "Red Cairn muncul sesudah camp kedua. Targetnya 20 musuh kalau sendirian dan 26 kalau berdua. Bertiga 33, dan berempat 36 atau 39 menurut pemain. Selesaikan tiga minigame-nya kalau bisa, karena setiap satu menambah waktu sekitar 45 detik. Adu panco juga memberi buff.",
+          "Masuk run Dread 25 atau lebih sebagai Warrior. Pukul sekeras mungkin: menurut pemain, kamu butuh sekitar 10 kill dan 300 damage sebelum ujiannya terbuka. Kalau Hrolf menolakmu dan baru 3 dari 4 batu yang menyala, masih ada syarat yang kurang.",
+          "Red Cairn muncul sesudah camp kedua. Targetnya 20 musuh kalau sendirian dan 26 kalau berdua. Bertiga 33, dan berempat 36 atau 39 menurut pemain. Selesaikan tiga minigame-nya kalau bisa: dua menambah waktu (pemain menyebut 20 sampai 45 detik), dan satu memberimu giliran pertama.",
           "Bicara dengan pemimpinnya dan lawan gelombang musuhnya. Selalu pukul yang HP-nya paling sedikit, dan pakai serangan area seperti Whirlwind atau boon Sweeping Blow.",
           "Kalahkan Hrolf. Sesudah menang, run-nya boleh kamu tinggalkan.",
           "Supaya lebih mudah: datang berdua atau bertiga, dan jangan ambil vow yang menambah HP musuh. HP mereka bisa naik dari sekitar 6 jadi sekitar 20.",
         ],
         en: [
           "Raise the Warrior to level 25, then buy The Red Summons for 1,000 Runes from the Runekeeper.",
-          "Enter a run at Dread 25 or higher as a Warrior. Hit as hard as you can: players say you need about 10 kills and 500 damage before the trial opens.",
-          "The Red Cairn appears after your second camp. The target is 20 enemies alone and 26 in a duo. With three it is 33, and with four 36 or 39, according to players. Win its three minigames if you can, because each one adds about 45 seconds. Arm wrestling also gives a buff.",
+          "Enter a run at Dread 25 or higher as a Warrior. Hit as hard as you can: players say you need about 10 kills and 300 damage before the trial opens. If Hrolf turns you away and only 3 of the 4 stones burn, a requirement is still missing.",
+          "The Red Cairn appears after your second camp. The target is 20 enemies alone and 26 in a duo. With three it is 33, and with four 36 or 39, according to players. Win its three minigames if you can: two of them add time (players say 20 to 45 seconds) and one gives you the first turn.",
           "Talk to the leader and fight the waves. Always hit the enemy with the least health, and use area attacks such as Whirlwind or the Sweeping Blow boon.",
           "Beat Hrolf. After the win you may leave the run.",
           "To make it easier: come as two or three players, and don't take a vow that adds enemy health. Their health can go from about 6 to about 20.",

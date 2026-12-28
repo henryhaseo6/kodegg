@@ -178,6 +178,15 @@ export const boss = {
   ket: t("Dikumpulkan dari obrolan 12 utas build, 19 sampai 27 Desember. Ini pengalaman pemain, bukan catatan developer.", "Collected from the chat in 12 build threads, 19 to 27 December. These are players' experiences, not developer notes."),
   baris: [
     {
+      nama: t("Heart Tree, sebelum Oriel", "The Heart Tree, before Oriel"),
+      id: "Tempat singgah tiga lantai sebelum boss pertama. Yang paling berguna adalah ramuan yang menambah max HP:",
+      en: "A three-floor stop before the first boss. The most useful thing here is a potion that raises your max health:",
+      butir: {
+        id: ["Ambil api dari bara di depan pintu kedai di lantai bawah, lalu nyalakan lilin di lantai atasnya.", "Menurut seorang pemain, kantong ungu di lantai atas memberi waktu tambahan, dan menyalakan lampu di ketiga lantai membuka ruang rahasia berisi kalung."],
+        en: ["Take a flame from the embers outside the tavern door on the bottom floor, then light the candle one floor up.", "One player says the purple sacks on the top floor give you more time, and lighting the lamps on all three floors opens a secret room with a necklace."],
+      },
+    },
+    {
       nama: "Oriel",
       id: "Boss pertama di akhir zona pertama. Sable, saudaranya, menyusul di fight yang sama. Serangan areanya sering menghabisi summon Soulwarden dan pemain dengan HP kecil. Paladin paling mudah mengalahkannya.",
       en: "The first boss at the end of the first zone. Sable, his brother, follows in the same fight. Oriel's area attacks often wipe out a Soulwarden's summons and anyone with little health. A Paladin has the easiest time here.",
@@ -228,7 +237,8 @@ export const boss = {
         g("sable-reads-2", "Outwitted: berhasil, skill-mu jalan seperti biasa", "Outwitted: you made it, and the skill works as usual"),
       ],
     },
-    { nama: t("Gua tambang (Ironsnout's Mine)", "The mine cave (Ironsnout's Mine)"), id: "Sejak 21 Desember gua ini punya peta dan boss baru, Ironsnout, menggantikan Rootmaw. Dari sini datang Orehide Girdle, sabuk dengan lifesteal, dan bahan Emerald Ring. Banyak run solo berakhir di sini karena pemain datang terlalu cepat, jadi tunggu sampai setengah gear-mu jadi. Waktu lift mau berangkat, kamu punya 45 detik untuk kembali.", en: "Since 21 December this cave has a new map and a new boss, Ironsnout, in place of Rootmaw. It gives the Orehide Girdle, a belt with lifesteal, and the material for Emerald Rings. Many solo runs end here because players come too early, so wait until half your gear is done. When the lift is about to leave, you have 45 seconds to get back." },
+    { nama: t("Gua tambang (Ironsnout's Mine)", "The mine cave (Ironsnout's Mine)"), id: "Sejak 21 Desember gua ini punya peta dan boss baru, Ironsnout, menggantikan Rootmaw. Dari sini datang Orehide Girdle, sabuk dengan lifesteal, dan bahan Emerald Ring. Banyak run solo berakhir di sini karena pemain datang terlalu cepat, jadi tunggu sampai setengah gear-mu jadi. Taruh powder keg di dekat Ironsnout dan ledakkan waktu bertarung: serangan besarnya batal tanpa memakai giliranmu. Waktu lift mau berangkat, kamu punya 45 detik untuk kembali.", en: "Since 21 December this cave has a new map and a new boss, Ironsnout, in place of Rootmaw. It gives the Orehide Girdle, a belt with lifesteal, and the material for Emerald Rings. Many solo runs end here because players come too early, so wait until half your gear is done. Place a powder keg near Ironsnout and set it off during the fight: it cancels his big attack without using your turn. When the lift is about to leave, you have 45 seconds to get back." },
+    { nama: t("Den Mother dan Bridge Troll", "Den Mother and the Bridge Troll"), id: "Sisakan satu anak serigala tetap hidup di pertarungan Den Mother supaya dia ikut denganmu, kata seorang pemain. Bridge Troll yang terus menyembuhkan diri bisa dihentikan dengan Bleed.", en: "Leave one pup alive in the Den Mother fight and it joins you, one player says. A Bridge Troll that keeps healing can be stopped with Bleed." },
     { nama: "Murkwyrm, Thorn Garden, Hexmaw", id: "Tiga yang paling sering disarankan untuk dilewati kalau kamu tidak butuh drop-nya. Pertarungan Hexmaw sangat lama tanpa serangan area.", en: "The three that players most often tell you to skip unless you need the drop. The Hexmaw fight drags on if you have no area attacks." },
     {
       nama: "The Rootwarren",
@@ -295,14 +305,14 @@ export const boss = {
           "Tahan E di dekat lonceng itu sampai berbunyi. Tulisan Keep holding muncul selama kamu menahannya.",
           "Tetap lompat dan menunduk sambil menahan E. Lantai hijau berarti lompat (Space), lantai biru berarti menunduk (C). Keduanya bisa datang berurutan, jadi jangan lepas fokus sesudah yang pertama.",
           "The bells shift! berarti loncengnya pindah. Lari ke garis kuning yang baru. Waktunya bertambah sedikit.",
-          "The bells toll! berarti satu lonceng selesai. Ulangi sampai semua selesai dan muncul The bells toll as one!, tanda kamu menang.",
+          "The bells toll! berarti satu lonceng selesai. Kebanyakan pemain menghitung sekitar 12 lonceng, tapi ada yang butuh lebih. Ulangi sampai semua selesai dan muncul The bells toll as one!, tanda kamu menang.",
         ],
         en: [
           "In phase 3, look for the bell with yellow marks on the floor around it. The number in the ring of chains is the time left.",
           "Hold E near that bell until it rings. The words Keep holding stay up while you hold it.",
           "Keep jumping and ducking while you hold E. A green floor means jump (Space), a blue floor means duck (C). Both can come one right after the other, so stay alert after the first one.",
           "The bells shift! means the bell has moved. Run to the new yellow marks. You get a little extra time.",
-          "The bells toll! means one bell is done. Repeat until all are done and The bells toll as one! appears, which means you have won.",
+          "The bells toll! means one bell is done. Most players count about 12 bells, but some needed more. Repeat until all are done and The bells toll as one! appears, which means you have won.",
         ],
       },
       foto: [
@@ -315,7 +325,7 @@ export const boss = {
         g("krampus-bell-5", "Satu lonceng selesai", "One bell done"),
       ],
     },
-    { nama: "Dread Ward", id: "Mulai sekitar Dread 50, boss memasang ward di kisaran 66% dan 33% HP. Ward itu menghapus semua debuff, termasuk Witchburn, Soul Chain, dan Haunt. Habiskan stack-mu tepat sebelum batas itu, dan simpan Piercing Strikes, boon yang membuat pukulan fisikmu mengabaikan 25% ward dan block.", en: "From about Dread 50, bosses raise a ward at around 66% and 33% health. It wipes every debuff, including Witchburn, Soul Chains and Haunt. Spend your stacks just before that point, and keep Piercing Strikes, a boon that makes your physical hits ignore 25% of wards and block." },
+    { nama: "Dread Ward", id: "Mulai sekitar Dread 50, boss memasang ward di kisaran 66% dan 33% HP. Dua pemain lain menyebut tiap 25%. Ward itu menghapus semua debuff, termasuk Witchburn, Soul Chain, dan Haunt. Habiskan stack-mu tepat sebelum batas itu, dan simpan Piercing Strikes, boon yang membuat pukulan fisikmu mengabaikan 25% ward dan block.", en: "From about Dread 50, bosses raise a ward at around 66% and 33% health. Two other players say every 25%. It wipes every debuff, including Witchburn, Soul Chains and Haunt. Spend your stacks just before that point, and keep Piercing Strikes, a boon that makes your physical hits ignore 25% of wards and block." },
   ],
 };
 
@@ -356,7 +366,7 @@ export const belanja = {
       },
       foto: [g("oath-hollow-crown", "Oath of the Hollow Crown", "Oath of the Hollow Crown"), g("oath-blood", "Oath of Blood sesudah Christmas Update", "Oath of Blood after the Christmas Update")],
     },
-    { nama: t("Batas crit", "Crit caps"), id: "Di atas 100%, tambahan crit damage makin sedikit nilainya dan tidak pernah mencapai 175%. Crit chance juga punya batas, dan dari Emerald Ring serta boon saja biasanya sudah cukup, jadi 10 Dex sudah banyak untuk hampir semua class.", en: "Past 100%, extra crit damage counts for less and never reaches 175%. Crit chance has a cap too, and Emerald Rings and boons usually get you there, so 10 Dex is plenty for almost every class." },
+    { nama: t("Batas crit", "Crit caps"), id: "Di atas 100%, tambahan crit damage makin sedikit nilainya dan tidak pernah mencapai 175%. Crit chance juga menyusut nilainya di atas sekitar 35%, dan pemain menyebut batas akhirnya 55%. Dari Emerald Ring serta boon saja biasanya sudah cukup, jadi 10 Dex sudah banyak untuk hampir semua class.", en: "Past 100%, extra crit damage counts for less and never reaches 175%. Crit chance also counts for less above about 35%, and players put the final limit at 55%. Emerald Rings and boons usually get you there, so 10 Dex is plenty for almost every class." },
     {
       nama: "Vow",
       id: "Vow menaikkan Dread. Isi tiap vow ada di panduan umum. Pilihan ini dari seorang pemain Stormslinger, 22 Desember, dan dia menyebutnya pendapat pribadi.",
@@ -436,7 +446,7 @@ export const subclass = {
       },
     },
     { nama: "Mistwalker (Rogue)", kelas: "mistwalker", id: "Butuh Rogue level 25. Dalam satu run Dread 25, kumpulkan 15 dodge dan critical hit dulu, baru labirin Pale Hedge bisa muncul. Tiga pemain bilang keduanya dihitung bersama, satu bilang masing-masing 15. Tips dari pemain dan video langkah demi langkahnya ada di akhir halaman Mistwalker.", en: "You need a level 25 Rogue. In a single Dread 25 run, land 15 dodges and critical hits first, and then the Pale Hedge maze can appear. Three players say they count together, one says 15 of each. Players' tips and a step-by-step video are at the end of the Mistwalker page." },
-    { nama: "Paladin (Priest)", kelas: "paladin", id: "Butuh Priest level 25 dan Warrior level 15. Main sebagai Priest di Dread 25 atau lebih, beri total 500 heal, dan bunuh 10 musuh yang terkena Condemn. Sesudah itu pertahankan kapel tersegel di Hollow dari Knell. Rinciannya ada di halaman Paladin.", foto: [g("paladin-summons", "Kartu quest The Paladin Summons dengan syaratnya", "The Paladin Summons quest card with its requirements")], en: "You need Priest level 25 and Warrior level 15. Play as a Priest on Dread 25 or higher, give 500 healing in total and kill 10 Condemned enemies. Then defend the sealed chapel in the Hollow from the Knell. The details are on the Paladin page." },
+    { nama: "Paladin (Priest)", kelas: "paladin", id: "Butuh Priest level 25 dan Warrior level 15. Main sebagai Priest di Dread 25 atau lebih, beri total 500 heal, dan bunuh 10 musuh yang terkena Condemn. Sesudah itu jaga Ser Halvard tetap hidup melawan Knell di kapel tersegel di Hollow. Rinciannya ada di halaman Paladin.", foto: [g("paladin-summons", "Kartu quest The Paladin Summons dengan syaratnya", "The Paladin Summons quest card with its requirements")], en: "You need Priest level 25 and Warrior level 15. Play as a Priest on Dread 25 or higher, give 500 healing in total and kill 10 Condemned enemies. Then keep Ser Halvard alive against the Knell in the sealed chapel in the Hollow. The details are on the Paladin page." },
     { nama: "Berserker (Warrior)", kelas: "berserker", id: "Butuh Warrior level 25, quest The Red Summons seharga 1.000 Rune, dan run di Dread 25 atau lebih. Ujiannya di Red Cairn, yang muncul sesudah camp kedua. Langkah lengkapnya di akhir halaman Berserker.", en: "You need a level 25 Warrior, The Red Summons quest for 1,000 Runes, and a run on Dread 25 or higher. The trial is at the Red Cairn, which appears after the second camp. The full steps are at the end of the Berserker page." },
   ],
 };

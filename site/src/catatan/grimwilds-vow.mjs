@@ -186,8 +186,8 @@ export const party = {
     },
     {
       nama: t("Memberi perintah ke mercenary", "Giving a mercenary orders"),
-      id: "Klik tengah pada musuh menandai targetnya. Klik tengah juga berlaku untuk pihakmu: klik tengah dirimu sendiri lalu pilih heal, dan mercenary akan mengutamakan menyembuhkanmu. Kamu juga bisa memintanya menjaga.",
-      en: "A middle click on an enemy marks it as the target. It works on your own side too: middle click yourself and choose heal, and the mercenary will put healing you first. You can also ask it to guard.",
+      id: "Klik tengah pada musuh menandai targetnya. Klik tengah juga berlaku untuk pihakmu: klik tengah dirimu sendiri lalu pilih heal, dan mercenary akan mengutamakan menyembuhkanmu. Kamu juga bisa memintanya menjaga. Di HP, ketuk 2 kali potretnya di bar urutan giliran.",
+      en: "A middle click on an enemy marks it as the target. It works on your own side too: middle click yourself and choose heal, and the mercenary will put healing you first. You can also ask it to guard. On a phone, tap a portrait in the turn order bar 2 times.",
     },
     ...mercenary,
   ],

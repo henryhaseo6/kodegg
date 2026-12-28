@@ -1,4 +1,4 @@
-// Jawaban untuk pertanyaan tersering di #questions Discord resmi Grimwilds (10.216 pesan, 27-28 Des 2026), dicocokkan
+// Jawaban untuk pertanyaan tersering di #questions Discord resmi Grimwilds (20.478 pesan, 26-28 Des 2026), dicocokkan
 // dengan #builds dan screenshot di dalam game. Pengirimnya pemain, jadi yang diperdebatkan ditulis dua sisinya.
 import { g, t } from "./grimwilds-gambar.mjs";
 
@@ -36,6 +36,7 @@ export const ujian = {
         id: ["Berserker: Red Cairn, Grimwood, sesudah camp kedua", "Mistwalker: Pale Hedge, Grimwood", "Devourer: Hedgewood, Grimwood", "Paladin: Saintsmire, Hollow", "Stormslinger: The Stormbreak, Hollow", "Soulwarden: Sunken Barrow, Hollow. Paling sering disebut termudah"],
         en: ["Berserker: Red Cairn, Grimwood, after the second camp", "Mistwalker: Pale Hedge, Grimwood", "Devourer: Hedgewood, Grimwood", "Paladin: Saintsmire, Hollow", "Stormslinger: The Stormbreak, Hollow", "Soulwarden: Sunken Barrow, Hollow. Most often called the easiest"],
       },
+      foto: [g("trial-roads", "Kartu jalan bertanda TRIAL: The Saintsmire dan The Stormbreak", "Road cards marked TRIAL: The Saintsmire and The Stormbreak", true)],
     },
     {
       nama: t("Syarat Dread 25", "The Dread 25 rule"),
@@ -47,10 +48,11 @@ export const ujian = {
       id: "Begitu boss ujiannya kalah. Banyak pemain bilang run-nya tidak perlu ditamatkan, juga kalau kamu mati sesudahnya. Tekan V dan pastikan subclass-nya sudah ada sebelum keluar.",
       en: "As soon as the trial boss falls. Many players say you don't have to finish the run, and dying afterwards is fine too. Press V and check that the subclass is there before you leave.",
     },
+    { nama: t("Membuka beberapa subclass sekaligus", "Several subclasses in one run"), id: "Bisa, kalau pemainnya berbeda. Dalam satu run tiap pemain bisa membuka subclass-nya sendiri, tapi satu pemain cuma bisa satu.", en: "Possible, as long as they are for different players. In one run each player can unlock their own subclass, but one player only gets one." },
     {
       nama: t("Kalau ujiannya tidak muncul", "If the trial does not show up"),
-      id: "Tidak ada jaminan muncul di setiap run. Penuhi dulu syaratnya, baru masuk, karena ujian yang sudah dimasuki tidak datang lagi di run itu. Kalau cuma dilewati, pemain berbeda pendapat: sebagian pernah melihatnya lagi, sebagian bilang hilang.",
-      en: "It is not guaranteed in every run. Meet its requirements first, then enter, because a trial you have entered does not come back in that run. If you only skip it, players disagree: some have seen it again, others say it is gone.",
+      id: "Tidak ada jaminan muncul di setiap run. Penuhi dulu syaratnya, baru masuk, karena ujian yang sudah dimasuki tidak datang lagi di run itu. Kalau cuma dilewati, ujiannya masih bisa muncul lagi di run yang sama, tapi jarang, kata banyak pemain.",
+      en: "It is not guaranteed in every run. Meet its requirements first, then enter, because a trial you have entered does not come back in that run. If you only skip it, it can still come up again in the same run, but rarely, many players say.",
     },
   ],
 };
@@ -63,13 +65,14 @@ export const mercenary = [
   },
   {
     nama: t("Skill point mercenary", "A mercenary's skill points"),
-    id: "Poinnya terpakai otomatis sampai kamu me-refund satu poin. Sesudah itu semua poinnya bisa kamu atur sendiri, juga yang datang dari level berikutnya. Paling enak dilakukan begitu dia dibeli. Biayanya sekitar 230 Rune, dan oath-nya tetap dipilih otomatis, kata seorang pemain.",
-    en: "The points are spent automatically until you refund one. After that you choose where every point goes, including the ones from later levels. It is easiest to do this right after buying it. It costs about 230 Runes, and the oaths are still picked automatically, one player says.",
+    id: "Poinnya terpakai otomatis sampai kamu me-refund satu poin. Sesudah itu semua poinnya bisa kamu atur sendiri, juga yang datang dari level berikutnya. Paling enak dilakukan begitu dia dibeli. Refund satu poin 230 Rune. Oath-nya tetap dipilih otomatis, kata seorang pemain, dan menggantinya 575 Rune per oath.",
+    en: "The points are spent automatically until you refund one. After that you choose where every point goes, including the ones from later levels. It is easiest to do this right after buying it. Refunding one point costs 230 Runes. The oaths are still picked automatically, one player says, and swapping one costs 575 Runes.",
   },
   {
     nama: t("Gear untuk mercenary", "Gear for a mercenary"),
-    id: "Didapat secara acak dari run yang kamu menangkan bersamanya. Seorang pemain bilang menamatkan Grimwood sudah cukup, pemain lain bilang harus mengalahkan boss Hollow. Kalau lanjut ke Hollow lalu mati, gear-nya hilang. Pasang di lobby.",
-    en: "It drops at random from runs you win with it. One player says clearing the Grimwood is enough, another says you have to beat the Hollow boss. If you go on into the Hollow and die, the drop is lost. Equip it in the lobby.",
+    id: "Satu gear acak per run yang kamu menangkan bersamanya. Menamatkan Grimwood sudah cukup, kata kebanyakan pemain, dan lanjut ke Hollow tidak menambah jumlahnya. Kalau mati di Hollow, gear-nya hilang. Pasang di lobby.",
+    en: "One random piece per run you win with it. Clearing the Grimwood is enough, most players say, and going on into the Hollow does not add another. If you die in the Hollow, the piece is lost. Equip it in the lobby.",
+    foto: [g("mercenary-gear", "Layar gear mercenary: 4 slot dan Armoury berisi 40 tempat", "The mercenary's gear screen: 4 slots and an Armoury with 40 places")],
   },
   {
     nama: t("Mercenary subclass dan Priest", "Subclass and Priest mercenaries"),
@@ -91,7 +94,9 @@ export const istilah = {
     { nama: "Reliquary", id: "Tekan N di lobby. Isinya semua boon dan cara membukanya. Lihat di sini kalau ada boon yang tidak pernah muncul.", en: "Press N in the lobby. It lists every boon and how to unlock it. Look here when a boon never shows up." },
     { nama: "Flow", id: "Bar kuning di bawah skill. Terisi waktu kamu memakai skill yang berbeda-beda, menghindar, atau kena serangan. Tanpa node Flow di skill tree, efeknya hampir tidak ada.", en: "The yellow bar under your skills. It fills when you use different skills in a row, dodge or get hit. Without the Flow nodes in the skill tree it does almost nothing." },
     { nama: "Ward", id: "Perisai sementara yang habis dulu sebelum HP-mu berkurang.", en: "A temporary shield that is used up before you lose health." },
-    { nama: "Marks", id: "Mata uang untuk skin class. Ini beda dari Mark di kartu boon.", en: "The currency for class skins. It is not the same as a Mark on a boon card." },
+    { nama: "Marks", id: "Mata uang untuk skin class. Lihat jumlahnya dengan M, tab Looks, lalu The Vault. Ini beda dari Mark di kartu boon.", en: "The currency for class skins. See how many you have with M, the Looks tab, then The Vault. It is not the same as a Mark on a boon card." },
+    { nama: "Gloom, Glow", id: "Malam dan siang di Hollow. Gloom malamnya, Glow siangnya.", en: "Night and day in the Hollow. Gloom is its night, Glow is its day." },
+    { nama: t("Cooldown yang berhenti turun", "A cooldown that stops moving"), id: "Kamu terkena Poison. Mulai 3 tumpukan, skill dengan cooldown terpanjang berhenti menghitung sampai Poison-nya dibersihkan.", en: "You are Poisoned. From 3 stacks, the skill with your longest cooldown stops counting down until the Poison is cleansed." },
     { nama: "Rune Charm, Hearth Feast", id: "Dipakai di layar persiapan sebelum run. Rune Charm memberi 50% Rune lebih banyak untukmu, dan Hearth Feast 25% untuk seluruh party.", en: "Used on the ready screen before a run. A Rune Charm gives you 50% more Runes, and a Hearth Feast gives the whole party 25% more." },
   ],
 };
