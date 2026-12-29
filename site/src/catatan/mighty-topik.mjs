@@ -117,8 +117,8 @@ const latihan = {
 const clan = {
   judul: n("Clan", "Clans"),
   ket: n(
-    "Peluang, bonus, dan skill dari Trello yang ditautkan staf di Discord resmi. Penilaian clan mana yang bagus adalah pendapat pemain, 28 dan 29 Desember 2026.",
-    "Odds, bonuses and skills come from the Trello board staff link on the official Discord. Which clans are good is player opinion, 28 and 29 December 2026.",
+    "Peluang, bonus, dan skill dari Trello yang ditautkan staf di Discord resmi. Penilaian clan mana yang bagus adalah pendapat pemain, 28 dan 29 Desember 2026. Kebanyakan angkanya dari 2025, jadi bisa berubah saat update besarnya keluar.",
+    "Odds, bonuses and skills come from the Trello board staff link on the official Discord. Which clans are good is player opinion, 28 and 29 December 2026. Most numbers date from 2025 and may change with the big update.",
   ),
   baris: [
     { nama: n("Cara roll dan pity", "How rolling and pity work"),
