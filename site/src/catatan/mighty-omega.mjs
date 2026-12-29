@@ -5,18 +5,15 @@
 // Game berhenti diupdate sesudah 25 Okt 2025 dan kembali 20 Des 2026, jadi angka di Trello kebanyakan dari 2025 dan ditulis begitu.
 // Sengaja TIDAK ditulis: harga Robux, bug yang membuat pemain diban, nama pemain dan staf, transaksi antar pemain, dan rincian bukti untuk
 // pemindahan stat. Tak ada yang diuji di dalam game.
+import { topik, UKURAN_TOPIK } from "./mighty-topik.mjs";
 const t = (id, en) => ({ id, en });
 const A = "/assets/catatan/mighty-omega";
 export const UKURAN = {
   bar: [700, 133], slider: [480, 582], stat: [450, 546], kasur: [455, 440], traveler: [412, 290], gaya: [414, 436],
-  infobook: [538, 260], aptitude: [700, 248], trial: [700, 378], mode: [700, 431],
+  infobook: [538, 260], aptitude: [700, 248], trial: [700, 378], mode: [700, 431], ...UKURAN_TOPIK,
 };
 const g = (nama, id, en) => ({ src: `${A}/${nama}.webp`, lebar: UKURAN[nama][0], tinggi: UKURAN[nama][1], id, en });
 const besar = (nama, id, en) => ({ src: `${A}/${nama}.webp`, lebar: 768, tinggi: 432, id, en });
-const TRELLO = t(
-  "Angkanya dari Trello yang ditautkan staf di Discord resmi dan dari catatan patch 2025. Game baru kembali 20 Desember 2026, jadi bisa berubah saat update besarnya keluar.",
-  "The numbers come from the Trello board staff link on the official Discord and from the 2025 patch notes. The game only came back on 20 December 2026, so they may change with the big update.",
-);
 
 export default {
   halaman: {
@@ -32,7 +29,7 @@ export default {
   },
   gambarMilik: "Kengun Omega",
   gambarAsal: t("dari halaman resminya di Roblox", "comes from its official Roblox page"),
-  diperbarui: "2026-12-29T05:30:00Z",
+  diperbarui: "2026-12-29T06:06:00Z",
   ringkas: t(
     "Mighty Omega adalah game bertarung dan latihan fisik di Roblox buatan Kengun Omega, dan aksesnya berbayar. Kamu melatih stat di gym, memilih clan dan gaya bertarung, lalu melawan pemain lain. Game ini kembali pada 20 Desember 2026 sesudah sekitar setahun tanpa update, tanpa reset stat massal. Update pertamanya dijanjikan membawa map baru, tapi tanggalnya belum diumumkan.",
     "Mighty Omega is a Roblox fighting and training game by Kengun Omega with paid access. You train your stats at the gym, pick a clan and a fighting style, then fight other players. It came back on 20 December 2026 after about a year without updates, with no global stat wipe. The first update is meant to bring a new map, but it has no date yet.",
@@ -51,7 +48,14 @@ export default {
     "Cek Total Power kamu dulu. Kode biasa butuh minimal 30 TP, sedangkan 100tp, 250tp, dan 500tp hanya untuk pemain di atas angka itu. Kotak kodenya menampilkan syarat TP yang tepat.",
     "Check your Total Power first. Normal codes need at least 30 TP, while 100tp, 250tp and 500tp only work above those numbers. The code box shows the exact TP requirement.",
   ),
+  // Halaman topik di /panduan/training-stats/, clans/, dan fighting-styles/ (mighty-topik.mjs).
+  kelas: {
+    topik: true,
+    judul: t("Panduan per topik", "Guides by topic"),
+    ket: t("Halaman yang lebih rinci untuk latihan, clan, dan gaya bertarung.", "More detailed pages for training, clans and fighting styles."),
+  },
   angka: [
+    ...topik,
     {
       judul: t("Langkah pertama untuk pemain baru", "First steps for new players"),
       ket: t(
@@ -123,20 +127,21 @@ export default {
     },
     {
       judul: t("Cara melatih tiap stat", "How to train each stat"),
-      ket: TRELLO,
+      ket: t(
+        "Versi singkatnya. Softcap, boost, dan cara menurunkan stat ada di halaman Training & Stats. Angkanya dari Trello dan patch 2025, jadi bisa berubah saat update besarnya keluar.",
+        "The short version. Softcaps, boosts and how to lower a stat are on the Training & Stats page. The numbers come from the Trello board and the 2025 patches, so they may change with the big update.",
+      ),
       baris: [
         {
-          nama: "Durability", id: "HP kamu: 1 Durability sama dengan 1 HP, maksimal 2.850. Pakai Solo Durability Training dan berhenti sebelum kamu pingsan. Kalau KO saat latihan, stat tidak naik dan fatigue naik 10 kali lipat.",
-          en: "Your HP: 1 Durability equals 1 HP, up to 2,850. Use Solo Durability Training and stop before you knock yourself out. If you are KOed while training, you gain no stats and 10 times the fatigue.",
+          nama: "Durability", kelas: "training-stats", id: "Solo Durability Training. 1 Durability sama dengan 1 HP, maksimal 2.850. Berhenti sebelum kamu pingsan, karena KO saat latihan memberi 0 stat.",
+          en: "Solo Durability Training. 1 Durability equals 1 HP, up to 2,850. Stop before you pass out, since a KO while training gives 0 stats.",
           foto: [g("stat", "Papan stat seorang pemain di sekitar 200 Total Power, sebagai bayangan target", "One player's stat board at about 200 Total Power, to give you an idea of the target")],
         },
-        { nama: "Stamina", id: "Treadmill paling cepat, lalu roadwork. Jogging memberi stamina lebih banyak daripada sprint. Kenaikannya mulai melambat di 1.100, dan batasnya 4.300.", en: "The treadmill is fastest, then roadwork. Jogging gives more stamina than sprinting. Gains slow down at 1,100, and the cap is 4,300." },
-        { nama: "Running Speed", id: "Treadmill, sprint, atau squat cepat. Efeknya berkurang 70% sesudah 800. Batasnya 2.666,66, kecuali Sasagawa (3.000) dan Mikazuchi (3.333,33).", en: "Treadmill, sprinting or fast squats. It loses 70% of its effect past 800. The cap is 2,666.66, except for Sasagawa (3,000) and Mikazuchi (3,333.33)." },
-        { nama: "Striking Power", id: "Pukul punching bag saat karaktermu berkeringat, atau push up cepat. Menambah damage dan hitstun, tapi juga membuat serangan lebih boros stamina.", en: "Hit a punching bag while your character is sweating, or do fast push-ups. It adds damage and hitstun, but your attacks cost more stamina." },
-        { nama: "Striking Speed", id: "Beli Strike Speed Training, lalu pukul punching bag tepat waktu. Efeknya mulai melambat di sekitar 1.550.", en: "Buy Strike Speed Training, then hit a punching bag with the right timing. Its effect slows down at around 1,550." },
-        { nama: "Upper Body Muscle", id: "Bench press, lebih baik daripada push up pelan.", en: "Bench press, which beats slow push-ups." },
-        { nama: "Lower Body Muscle", id: "Squat rack, lebih baik daripada squat pelan. Juga membantu jarak dash.", en: "Squat rack, which beats slow squats. It also helps your dash distance." },
-        { nama: "Fat", id: "Makan saat kalori di atas 70%. Menambah HP dan damage Sumo serta Wrestling, tapi menurunkan kecepatan. Batasnya 650, atau 750 untuk clan Jigoro.", en: "Eat while your calories are above 70%. It adds HP and damage for Sumo and Wrestling, but slows you down. The cap is 650, or 750 for the Jigoro clan." },
+        { nama: "Stamina, Running Speed", kelas: "training-stats", id: "Treadmill, lalu roadwork. Jogging lebih baik untuk Stamina, sprint untuk Running Speed.", en: "Treadmills, then roadwork. Jogging is better for Stamina, sprinting for Running Speed." },
+        { nama: "Striking Power", kelas: "training-stats", id: "Punching bag saat karaktermu berkeringat, atau push up cepat.", en: "A punching bag while your character is sweating, or fast push-ups." },
+        { nama: "Striking Speed", kelas: "training-stats", id: "Beli Strike Speed Training di gym, lalu pukul punching bag tepat waktu.", en: "Buy Strike Speed Training in a gym, then hit a punching bag with the right timing." },
+        { nama: "Upper, Lower Body Muscle", kelas: "training-stats", id: "Bench press untuk Upper, squat rack untuk Lower.", en: "The bench press for Upper, the squat rack for Lower." },
+        { nama: "Fat", kelas: "training-stats", id: "Makan saat kalori di atas 70%. Berguna untuk Sumo dan Wrestling, tapi memperlambatmu.", en: "Eat while your calories are above 70%. Useful for Sumo and Wrestling, but it slows you down." },
         { nama: t("Hasil lebih besar di akhir pekan", "Bigger gains at the weekend"), id: "Jumat sampai Minggu: bayaran kerja 1,5x, Durability 1,5x, dan hadiah Contract 2x.", en: "Friday to Sunday: 1.5x job pay, 1.5x Durability gains and 2x Contract rewards." },
       ],
     },
@@ -216,63 +221,54 @@ export default {
             en: ["Reinhold: 307.2", "Yolotall: 300", "Ohn: 295.2", "Hatsumi: 265.68", "Other clans: 240 is the standard. Wu is higher too, but its number was never published"],
           },
         },
-        { nama: t("Saran pemain untuk pemula", "Player advice for beginners"), id: "Pilih satu dan bertahan di situ. Satu pemain yang sering berganti bercerita statnya selalu tertinggal. Untuk muscle, beberapa pemain menyarankan sekitar 800 Total Muscle dulu, baru stamina, karena Muscle ikut menaikkan titik saat latihan stamina mulai melambat.", en: "Pick one and stick with it. One player who kept switching says their stats always lagged behind. For muscle, some players suggest about 800 Total Muscle first and stamina after that, because Muscle also raises the point where stamina gains slow down." },
+        { nama: t("Saran pemain untuk pemula", "Player advice for beginners"), id: "Pilih satu dan bertahan di situ. Satu pemain yang sering berganti bercerita statnya selalu tertinggal. Untuk muscle, beberapa pemain menyarankan sekitar 800 Total Muscle dulu, baru stamina, karena Muscle ikut menaikkan softcap Stamina (titik saat tiap poin mulai kurang berefek).", en: "Pick one and stick with it. One player who kept switching says their stats always lagged behind. For muscle, some players suggest about 800 Total Muscle first and stamina after that, because Muscle also raises the Stamina softcap (the point where each extra point starts to do less)." },
         { nama: t("Kalau terlanjur kebanyakan Muscle", "If you gained too much Muscle"), id: "Muscle Loss Task dari Joji menurunkan Total Muscle tepat ke lean cap clan kamu. Fat Loss Task dari Masuyo mengembalikan Fat ke 0.", en: "Joji's Muscle Loss Task brings your Total Muscle down to exactly your clan's lean cap. Masuyo's Fat Loss Task sets Fat back to 0." },
         { nama: t("Mencegah Muscle dari hadiah", "Stop Muscle rewards"), id: "Matikan Muscle Rewards di Settings. Hadiah Encounter dan gamemode tidak akan menambah Muscle lagi.", en: "Turn off Muscle Rewards in Settings. Encounter and gamemode rewards will no longer add Muscle." },
         { nama: t("Tinggi badan", "Height"), id: "Karakter tinggi punya jangkauan lebih jauh, karakter pendek lebih cepat menyerang dan berlari.", en: "Tall characters reach further, short ones attack and run faster." },
       ],
     },
     {
-      judul: t("Semua clan dan peluangnya", "Every clan and its odds"),
+      judul: t("Clan dan peluangnya", "Clans and their odds"),
       ket: t(
-        "Peluang dan bonus dari Trello. Sesudah 250 roll kamu dijamin mendapat salah satu clan langka (pity). Sekitar 66,43% roll tidak memberi clan khusus.",
-        "Odds and bonuses from the Trello board. After 250 rolls the pity system gives you one of the rare clans. About 66.43% of rolls give no special clan.",
-      ),
-      baris: [
-        { nama: "Wu", id: "0,0355%. Mode Guihun, versi Removal yang bisa lewat 100%, plus skill Sky Crash dan Eightfold Demolition. Tidak termasuk pity.", en: "0.0355%. Guihun, a version of Removal that can pass 100%, plus the skills Sky Crash and Eightfold Demolition. Not part of the pity pool." },
-        { nama: "Ohn", id: "0,35%. Flow State 22% lebih kuat, skill Raging Blow dan Hatsudou, serta stat latihan terbaik secara keseluruhan.", en: "0.35%. Flow State is 22% stronger, you can use Raging Blow and Hatsudou, and it has the best training bonuses overall." },
-        { nama: "Kure", id: "0,71%. Mode Removal sampai 70%, skill Kure seperti Lion Bite dan Eye Slice, dan Supreme Fang.", en: "0.71%. The Removal mode up to 70%, Kure skills such as Lion Bite and Eye Slice, and Supreme Fang." },
-        { nama: "Kiryu", id: "0,71%. Mode Fallen Demon lebih kuat dan damage skill Kiryu naik 12%.", en: "0.71%. A stronger Fallen Demon mode and 12% more damage on Kiryu skills." },
-        { nama: "Mikazuchi", id: "1,06%. Batas Running Speed tertinggi (3.333,33) dan skill petir seperti Lightning Flash.", en: "1.06%. The highest Running Speed cap (3,333.33) and lightning skills such as Lightning Flash." },
-        { nama: "Hatsumi", id: "1,06%. Gaya Aikido dan skill lemparannya, plus lean cap sedikit lebih tinggi.", en: "1.06%. The Aikido style and its throws, plus a slightly higher lean cap." },
-        { nama: "Gaoh", id: "1,06%. 4 skill khusus, termasuk Twin Dragon, yang bisa dipakai di udara.", en: "1.06%. 4 clan skills, including Twin Dragon, that also work in the air." },
-        { nama: "Reinhold", id: "1,41%. Lean cap tertinggi, hasil Muscle terbaik, dan mode Muscle Control. Pilihan utama untuk muscle.", en: "1.41%. The highest lean cap, the best Muscle gains and the Muscle Control mode. The top pick for a muscle build." },
-        { nama: "Jigoro", id: "1,41%. Batas Fat 750 dan gerakan tidak terlalu melambat karena berat badan. Cocok untuk Sumo.", en: "1.41%. A Fat cap of 750 and less slowdown from your weight. A good fit for Sumo.", foto: [g("infobook", "Infobook di Misc UI menjelaskan clan, gaya, dan skill tanpa keluar dari game", "The Infobook in the Misc UI explains clans, styles and skills without leaving the game")] },
-        { nama: "Yolotall", id: "2,83%. Badan lebih tinggi 0,15 selama di clan ini dan lean cap 300.", en: "2.83%. You are 0.15 taller while in this clan, and the lean cap is 300." },
-        { nama: "Sasagawa", id: "4,59%. Batas Running Speed 3.000 dan aptitude Windfury lebih sering aktif.", en: "4.59%. A Running Speed cap of 3,000, and the Windfury aptitude triggers more often." },
-        { nama: "Prime", id: "4,59%. Advanced Brawl lebih sakit, trait Sadist dan Masochist lebih kuat.", en: "4.59%. More Advanced Brawl damage and stronger Sadist and Masochist traits." },
-        { nama: "Sen", id: "4,59%. Muay Thai lebih sakit dan trait Adrenaline lebih kuat.", en: "4.59%. More Muay Thai damage and a stronger Adrenaline trait." },
-        { nama: "Hura", id: "4,59%. Karate lebih sakit dan trait Foresight lebih kuat.", en: "4.59%. More Karate damage and a stronger Foresight trait." },
-        { nama: "Yamaguchi", id: "4,59%. Hanya bonus latihan biasa.", en: "4.59%. Only ordinary training bonuses." },
-        { nama: "Pity", id: "Isinya Ohn, Kure, Mikazuchi, Gaoh, Hatsumi, Kiryu, Reinhold, dan Yolotall. Mendapat Ohn, Kure, atau Mikazuchi mengulang hitungan dari 250.", en: "The pool is Ohn, Kure, Mikazuchi, Gaoh, Hatsumi, Kiryu, Reinhold and Yolotall. Rolling Ohn, Kure or Mikazuchi resets the count to 250." },
-      ],
-    },
-    {
-      judul: t("Syarat dan ciri gaya bertarung", "Fighting styles: requirements and strengths"),
-      ket: t(
-        "Tiap gaya dipelajari dari pelatihnya sendiri di kota. Upper dan Lower di sini berarti Upper dan Lower Body Muscle. Syaratnya dari Trello.",
-        "You learn each style from its own trainer in the city. Upper and Lower here mean Upper and Lower Body Muscle. Requirements come from the Trello board.",
+        "Peluangnya dari Trello. Skill, bonus, dan clan yang dipertahankan pemain ada di halaman Clans.",
+        "Odds from the Trello board. Skills, bonuses and the clans players keep are on the Clans page.",
       ),
       baris: [
         {
-          nama: "Boxing", id: "Pukulan cepat, jangkauan pendek. Butuh 80 Upper, 80 Lower, 50 Striking Speed, dan 120 Style EXP.", en: "Fast punches, short range. Needs 80 Upper, 80 Lower, 50 Striking Speed and 120 Style EXP.",
+          nama: t("Peluang per roll", "Odds per roll"), kelas: "clans", id: "Sekitar 66,43% roll tidak memberi clan khusus.", en: "About 66.43% of rolls give no special clan.",
+          butir: {
+            id: ["Wu: 0,0355%", "Ohn: 0,35%", "Kure, Kiryu: 0,71%", "Mikazuchi, Hatsumi, Gaoh: 1,06%", "Reinhold, Jigoro: 1,41%", "Yolotall: 2,83%", "Sasagawa, Prime, Sen, Hura, Yamaguchi: 4,59%"],
+            en: ["Wu: 0.0355%", "Ohn: 0.35%", "Kure, Kiryu: 0.71%", "Mikazuchi, Hatsumi, Gaoh: 1.06%", "Reinhold, Jigoro: 1.41%", "Yolotall: 2.83%", "Sasagawa, Prime, Sen, Hura, Yamaguchi: 4.59%"],
+          },
+          foto: [g("infobook", "Infobook di Misc UI menjelaskan clan, gaya, dan skill tanpa keluar dari game", "The Infobook in the Misc UI explains clans, styles and skills without leaving the game")],
+        },
+        { nama: "Pity", id: "Sesudah 250 roll kamu dijamin mendapat salah satu dari Ohn, Kure, Mikazuchi, Gaoh, Hatsumi, Kiryu, Reinhold, dan Yolotall. Wu tidak termasuk.", en: "After 250 rolls you are guaranteed one of Ohn, Kure, Mikazuchi, Gaoh, Hatsumi, Kiryu, Reinhold and Yolotall. Wu is not included." },
+        {
+          nama: t("Clan menurut tujuanmu", "Clans by goal"), kelas: "clans", id: "Dilihat dari bonus tiap clan di Trello.", en: "Based on each clan's bonuses on the Trello board.",
+          butir: {
+            id: ["Latihan stat: Ohn", "Muscle: Reinhold", "Kecepatan: Mikazuchi", "Bertarung dengan Removal: Kure, atau Wu dengan Guihun", "Berat badan dan Sumo: Jigoro"],
+            en: ["Stat training: Ohn", "Muscle: Reinhold", "Speed: Mikazuchi", "Fighting with Removal: Kure, or Wu with Guihun", "Weight and Sumo: Jigoro"],
+          },
+        },
+      ],
+    },
+    {
+      judul: t("Memilih gaya bertarung", "Picking a fighting style"),
+      ket: t(
+        "Syarat tiap gaya dan rute ke pelatihnya ada di halaman Fighting Styles.",
+        "The requirements for each style and the way to its trainer are on the Fighting Styles page.",
+      ),
+      baris: [
+        {
+          nama: t("Ciri tiap gaya", "What each style is like"), kelas: "fighting-styles", id: "Ringkasan dari Trello, untuk gaya yang bisa dipelajari semua clan.", en: "A summary from the Trello board, for styles every clan can learn.",
+          butir: {
+            id: ["Cepat: Razor's Edge, Taekwondo, Boxing", "Damage dan stun: Advanced Brawl, Muay Thai, Kali Arnis", "Hemat stamina: Karate", "Jangkauan M1 jauh: Capoeira, Taekwondo, Judo", "Muscle dan Fat: Sumo, Wrestling, Judo"],
+            en: ["Fast: Razor's Edge, Taekwondo, Boxing", "Damage and stun: Advanced Brawl, Muay Thai, Kali Arnis", "Easy on stamina: Karate", "Long M1 range: Capoeira, Taekwondo, Judo", "Muscle and Fat: Sumo, Wrestling, Judo"],
+          },
           foto: [g("gaya", "Daftar gaya di menu Primary Style Switch", "The styles listed in the Primary Style Switch menu")],
         },
-        { nama: "Advanced Brawl", id: "Pelan tapi sakit dan menahan lawan lama. Butuh 80 Upper, 80 Lower, 50 Striking Power, dan 120 Style EXP.", en: "Slow, but it hits hard and stuns for long. Needs 80 Upper, 80 Lower, 50 Striking Power and 120 Style EXP." },
-        { nama: "Karate", id: "Hemat stamina, damage di atas rata-rata, serangan pelan. Butuh 70 Upper, 70 Lower, dan 120 Style EXP.", en: "Easy on stamina, above average damage, slow attacks. Needs 70 Upper, 70 Lower and 120 Style EXP." },
-        { nama: "Muay Thai", id: "Tendangannya berjangkauan lebih jauh, stun tinggi, M2 cepat dan kuat. Butuh 70 Upper, 75 Lower, 15 Striking Power, dan 120 Style EXP.", en: "Longer reach on its kicks, high stun and a quick, strong M2. Needs 70 Upper, 75 Lower, 15 Striking Power and 120 Style EXP." },
-        { nama: "Taekwondo", id: "Jangkauan jauh dan cepat, tapi stun rendah. Butuh 70 Upper, 75 Lower, 15 Striking Power, dan 120 Style EXP.", en: "Long range and speed, but low stun. Needs 70 Upper, 75 Lower, 15 Striking Power and 120 Style EXP." },
-        { nama: "Kung Fu", id: "Stun tinggi, tapi M2 lama. Butuh 75 Upper, 70 Lower, 10 Striking Power, dan 120 Style EXP.", en: "High stun, but a slow M2. Needs 75 Upper, 70 Lower, 10 Striking Power and 120 Style EXP." },
-        { nama: "Capoeira", id: "Jangkauan M1 jauh. Butuh 60 Upper, 90 Lower, dan 120 Style EXP.", en: "Long M1 range. Needs 60 Upper, 90 Lower and 120 Style EXP." },
-        { nama: "Wrestling", id: "Damage lebih banyak datang dari Muscle dan Fat daripada Striking Power. Butuh 80 Upper, 80 Lower, dan 100 Style EXP.", en: "Damage comes from Muscle and Fat more than Striking Power. Needs 80 Upper, 80 Lower and 100 Style EXP." },
-        { nama: "Sumo", id: "Juga memakai Muscle dan Fat. Butuh 45 Upper, 45 Lower, 35 Fat, dan 100 Durability.", en: "Also built on Muscle and Fat. Needs 45 Upper, 45 Lower, 35 Fat and 100 Durability." },
-        { nama: "Judo", id: "Jangkauan jauh, stun tinggi, sangat terbantu Muscle dan Fat. Syarat pastinya tidak ditulis di Trello.", en: "Long range and high stun, and it gains a lot from Muscle and Fat. The Trello board does not list exact requirements." },
-        { nama: "Kali Arnis", id: "Damage tinggi dengan jangkauan pendek. Syarat pastinya tidak ditulis di Trello.", en: "High damage at short range. The Trello board does not list exact requirements." },
-        { nama: "Razor's Edge", id: "Sangat cepat, stun kecil. Kalahkan pelatihnya sampai bintang 3 di tingkat kesulitan 3. Skill-nya butuh bintang 3 di tingkat 5.", en: "Very fast with little stun. Beat its trainer until you have 3 stars on difficulty 3. Its skills need 3 stars on difficulty 5." },
-        { nama: "Yohei", id: "Bisa menahan serangan dari segala arah. Selesaikan tugas Bando Yohei di Police Station, minimal 100 TP.", en: "Blocks attacks from every direction. Finish Bando Yohei's tasks at the Police Station, from 100 TP." },
-        { nama: "Densetsu-ryu", id: "Punya double front dash dan M2 cepat. Tugasnya dari Juno di Café, butuh 15.000 AC atau Juno's Gym Equipment.", en: "Has a double front dash and a fast M2. Juno at the Café gives the tasks, and you need 15,000 AC or Juno's Gym Equipment." },
-        { nama: "Garra del Jaguar", id: "Kuat untuk lean maupun muscle. Tugasnya dari Ixbalanqué di depan Boxing Gym, minimal 100 TP. Kamu butuh Hunahpú's Mark dari Encounter NPC dan KO di gamemode.", en: "Works for lean and muscle. Ixbalanqué in front of the Boxing Gym gives the tasks, from 100 TP. You need Hunahpú's Mark from Encounter NPCs and knockouts in gamemodes." },
         { nama: t("Mengumpulkan Style EXP", "Collecting Style EXP"), id: "Lawan pelatih gaya itu (butuh 70 Style EXP dulu, atau 0 kalau sudah jadi gaya utama), spar dengan pemain lain, atau selesaikan tugas stat dari Joji dan Masuyo.", en: "Fight that style's trainer (you need 70 Style EXP first, or 0 if it is already your primary style), spar other players, or finish the stat tasks from Joji and Masuyo." },
+        { nama: t("Gaya untuk pemain lanjutan", "Styles for later"), kelas: "fighting-styles", id: "Yohei dan Garra del Jaguar datang dari rangkaian tugas NPC mulai 100 TP. Contract dan Kengan Points membuka gaya langka lainnya.", en: "Yohei and Garra del Jaguar come from NPC task lines starting at 100 TP. Contracts and Kengan Points open up other rare styles." },
       ],
     },
     {
@@ -353,7 +349,12 @@ export default {
       "Staff shared this Trello board on the official Discord on 27 December 2026. It has the full lists of skills, aptitudes and traits.",
     ),
     daftar: [
-      { nama: "Mighty Omega Trello", url: "https://trello.com/b/LXm4Takt/mighty-omega", oleh: "Mighty Omega", waktu: "2026-12", id: "daftar skill, clan, gaya bertarung, dan lokasi", en: "lists of skills, clans, fighting styles and locations" },
+      { nama: "Mighty Omega Trello", url: "https://trello.com/b/LXm4Takt/mighty-omega", oleh: "Mighty Omega", waktu: "2026-12", kelas: ["training-stats", "clans", "fighting-styles"], id: "daftar skill, clan, gaya bertarung, dan lokasi", en: "lists of skills, clans, fighting styles and locations" },
+      { nama: "Kung Fu: video", url: "https://www.youtube.com/watch?v=MFCoZRh5HRA", oleh: "Deprarious", waktu: "2026-12", kelas: ["fighting-styles"], id: "rute ke pelatih Kung Fu, ditautkan dari Trello", en: "the way to the Kung Fu trainer, linked from the Trello board" },
+      { nama: "Muay Thai: video", url: "https://www.youtube.com/watch?v=J_V42ffNveA", oleh: "Deprarious", waktu: "2026-12", kelas: ["fighting-styles"], id: "rute ke pelatih Muay Thai, ditautkan dari Trello", en: "the way to the Muay Thai trainer, linked from the Trello board" },
+      { nama: "Judo: video", url: "https://www.youtube.com/watch?v=S_wA-FOflIk", oleh: "Deprarious", waktu: "2026-12", kelas: ["fighting-styles"], id: "rute ke pelatih Judo, ditautkan dari Trello", en: "the way to the Judo trainer, linked from the Trello board" },
+      { nama: "Kali Arnis: video", url: "https://www.youtube.com/watch?v=6EY46Bg_0mw", oleh: "Deprarious", waktu: "2026-12", kelas: ["fighting-styles"], id: "rute ke pelatih Kali Arnis, ditautkan dari Trello", en: "the way to the Kali Arnis trainer, linked from the Trello board" },
+      { nama: "Sumo: video", url: "https://www.youtube.com/watch?v=OFxJLMTgvBA", oleh: "Deprarious", waktu: "2026-12", kelas: ["fighting-styles"], id: "rute ke pelatih Sumo, ditautkan dari Trello", en: "the way to the Sumo trainer, linked from the Trello board" },
     ],
   },
   lain: [
