@@ -1,130 +1,10 @@
 {
  "v": 1,
  "game": {
-  "mobile:gi": {
-   "nama": "Genshin Impact",
-   "slug": "genshin-impact",
-   "pemain": 0,
-   "jenis": "baru",
-   "sejak": "2026-12-29T17:28:44.470Z",
-   "kode": [
-    {
-     "code": "IVYYO2VAPJW4",
-     "reward": "Primogem ×60 · Adventurer's Experience ×5",
-     "baru": true,
-     "s": "7d28bd61b3",
-     "bukti": {
-      "sumber": [
-       "ennead.cc"
-      ],
-      "hadiahSumber": "Primogem ×60 · Adventurer's Experience ×5",
-      "resmi": []
-     }
-    },
-    {
-     "code": "Tsaritsa",
-     "reward": "Primogem ×30 · Mora ×20000 · Hero's Wit ×2",
-     "baru": true,
-     "s": "f45de756bb",
-     "bukti": {
-      "sumber": [
-       "hoyo-codes",
-       "crimsonwitch",
-       "wiki"
-      ],
-      "hadiahSumber": "Primogem ×30 · Mora ×20000 · Hero's Wit ×2",
-      "resmi": [
-       {
-        "asal": "Genshin Impact Official #genshin-twitter",
-        "waktu": "2026-12-29T11:39:27.788000+00:00",
-        "url": "https://discord.com/channels/522681957373575168/587911855448653825/1587395129839456287",
-        "teks": "https://vxtwitter.com/GenshinImpact/status/2137836047296000036\nResults Announcement\nThe \"Tsaritsa's Call to Arms\" event has ended. Thank you for your enthusiastic participation, Traveler!\n\n▼Let's take a look at the list of Travelers who received Intertwined Fates~\n\n> **QRT: [GenshinImpact](https://twitter.com/i/status/2133019294565077400)**\n> Event Now Av…"
-       },
-       {
-        "asal": "Genshin Impact Official #genshin-twitter",
-        "waktu": "2026-12-28T09:53:00.491000+00:00",
-        "url": "https://discord.com/channels/522681957373575168/587911855448653825/1587006266708983989",
-        "teks": "https://vxtwitter.com/GenshinImpact/status/2137447206047088800\n\"Only our Tsaritsa, Anastasya, shall usher in the perfect dawn.\"\n\n#GenshinImpact #Genshinfanart #Anastasya #TeyvatVSPhanes #TeamCryoArchon https://x.com/Paimon2theMoon/status/2137443431240659102\n\n> **QRT: [Paimon2theMoon](https://twitter.com/i/status/2137443431240659102)**\n> \"R…"
-       }
-      ]
-     }
-    },
-    {
-     "code": "HappyNewYear",
-     "reward": "Mora ×20000 · Grace of Everwinter ×1 · Hero's Wit ×3 · Order of the Morning ×1 · Hoarfrost Soup ×1 · Iridescent Aria ×1 · \"Energy-Replenishing Meal\" ×1",
-     "endsAt": "2027-01-09T16:00:00.000Z",
-     "baru": true,
-     "s": "b6570c1c90",
-     "putusan": "ok"
-    },
-    {
-     "code": "IVYY41SS212I",
-     "reward": "Primogem ×60 · Adventurer's Experience ×5",
-     "s": "2e4773231c",
-     "putusan": "ok"
-    },
-    {
-     "code": "QIZSPTZEZGVG",
-     "reward": "Primogem ×60 · Adventurer's Experience ×5",
-     "s": "77c29e13f1",
-     "putusan": "ok"
-    },
-    {
-     "code": "IVYY6F3FI6ZM",
-     "reward": "Primogem ×60 · Adventurer's Experience ×5",
-     "s": "7dbc14b25c",
-     "putusan": "ok"
-    },
-    {
-     "code": "ULBBS93Q1I7R",
-     "reward": "Mora ×10000 · Adventurer's Experience ×10 · Fine Enhancement Ore ×5 · Jueyun Chili Chicken ×5 · Stir-Fried Fish Noodles ×5",
-     "s": "2b7bfae98f",
-     "putusan": "ok"
-    },
-    {
-     "code": "AmongSnezhnaya",
-     "reward": "Mora ×20000 · Hero's Wit ×3 · Rimecurrant Ice Cream ×1 · Mint Jelly ×1",
-     "s": "a4efd8a4d8",
-     "putusan": "ok"
-    },
-    {
-     "code": "TsaritsasCallToArms",
-     "reward": "Primogem ×40 · Mora ×20000 · Hero's Wit ×3",
-     "s": "08028a4f8d",
-     "putusan": "ok"
-    },
-    {
-     "code": "GS73XOQOTQ",
-     "reward": "Mora ×30000 · Hero's Wit ×3 · Mystic Enhancement Ore ×5",
-     "s": "5eeaf5e6f4",
-     "putusan": "ok"
-    }
-   ],
-   "titip": [
-    {
-     "code": "HappyNewYear",
-     "reward": "Mora ×20000 · Grace of Everwinter ×1 · Hero's Wit ×3 · Order of the Morning ×1 · Hoarfrost Soup ×1 · Iridescent Aria ×1 · \"Energy-Replenishing Meal\" ×1",
-     "date": "2026-12-28T04:53:51.585Z",
-     "firstSeenAt": "2026-12-28T03:32:38.555Z",
-     "endsAt": "2027-01-09T16:00:00.000Z"
-    },
-    {
-     "code": "Tsaritsa",
-     "reward": "Primogem ×30 · Mora ×20000 · Hero's Wit ×2",
-     "date": "2026-12-29T08:20:30.624Z",
-     "firstSeenAt": "2026-12-29T08:01:39.667Z"
-    },
-    {
-     "code": "IVYYO2VAPJW4",
-     "reward": "Primogem ×60 · Adventurer's Experience ×5",
-     "firstSeenAt": "2026-12-29T17:23:03.477Z"
-    }
-   ]
-  },
   "roblox:volleyballlegends": {
    "nama": "Volleyball Legends",
    "slug": "volleyball-legends",
-   "pemain": 203049,
+   "pemain": 187397,
    "jenis": "baru",
    "sejak": "2026-12-29T17:28:44.470Z",
    "kode": [
@@ -140,14 +20,14 @@
       "resmi": [
        {
         "asal": "Volleyball Legends #codes",
-        "waktu": "2026-12-29T17:47:03.177Z",
-        "url": "https://discord.com/channels/1328110081136398427/1330373891402764338/1587527383995650170",
+        "waktu": "2026-12-29T18:04:10.422Z",
+        "url": "https://discord.com/channels/1328110081136398427/1330373891402764338/1587531692573200456",
         "teks": "# TEMPORARY CODES\n\n/CLAIM = Coal (Expires <t:1798650000:R>)\nLIFE_CHANGING_MONEY = 1 Yen (Expires <t:1798650720:R>)\nOK_FINE_REAL_SPINS = 25 Style Spins (Expires <t:1798607580:R>)\n1_YEN = 1 Lucky Style Spin (Expires <t:1798609980:R>)\nPLEASE_DONT_BE_MAD = 1 Lucky Style Spin (Expires <t:1798608660:R>)\nHURRY_BEFORE_ITS_GONE = 67 Yen (Expires…"
        },
        {
         "asal": "Volleyball Legends #codes",
-        "waktu": "2026-12-29T17:39:01.173Z",
-        "url": "https://discord.com/channels/1328110081136398427/1330373891402764338/1587525362324082811",
+        "waktu": "2026-12-29T17:47:03.177Z",
+        "url": "https://discord.com/channels/1328110081136398427/1330373891402764338/1587527383995650170",
         "teks": "# TEMPORARY CODES\n\n/CLAIM = Coal (Expires <t:1798650000:R>)\nLIFE_CHANGING_MONEY = 1 Yen (Expires <t:1798650720:R>)\nOK_FINE_REAL_SPINS = 25 Style Spins (Expires <t:1798607580:R>)\n1_YEN = 1 Lucky Style Spin (Expires <t:1798609980:R>)\nPLEASE_DONT_BE_MAD = 1 Lucky Style Spin (Expires <t:1798608660:R>)\nHURRY_BEFORE_ITS_GONE = 67 Yen (Expires…"
        }
       ]
@@ -165,15 +45,15 @@
       "resmi": [
        {
         "asal": "Volleyball Legends #codes",
-        "waktu": "2026-12-29T17:47:03.177Z",
-        "url": "https://discord.com/channels/1328110081136398427/1330373891402764338/1587527383995650170",
+        "waktu": "2026-12-29T18:04:10.422Z",
+        "url": "https://discord.com/channels/1328110081136398427/1330373891402764338/1587531692573200456",
         "teks": "# TEMPORARY CODES\n\n/CLAIM = Coal (Expires <t:1798650000:R>)\nLIFE_CHANGING_MONEY = 1 Yen (Expires <t:1798650720:R>)\nOK_FINE_REAL_SPINS = 25 Style Spins (Expires <t:1798607580:R>)\n1_YEN = 1 Lucky Style Spin (Expires <t:1798609980:R>)\nPLEASE_DONT_BE_MAD = 1 Lucky Style Spin (Expires <t:1798608660:R>)\nHURRY_BEFORE_ITS_GONE = 67 Yen (Expires <t:1861724220:R> ???)\nLAST_ONE_I_SWEAR = 1 Lucky Style…"
        },
        {
         "asal": "Volleyball Legends #codes",
-        "waktu": "2026-12-29T17:39:01.173Z",
-        "url": "https://discord.com/channels/1328110081136398427/1330373891402764338/1587525362324082811",
-        "teks": "# TEMPORARY CODES\n\n/CLAIM = Coal (Expires <t:1798650000:R>)\nLIFE_CHANGING_MONEY = 1 Yen (Expires <t:1798650720:R>)\nOK_FINE_REAL_SPINS = 25 Style Spins (Expires <t:1798607580:R>)\n1_YEN = 1 Lucky Style Spin (Expires <t:1798609980:R>)\nPLEASE_DONT_BE_MAD = 1 Lucky Style Spin (Expires <t:1798608660:R>)\nHURRY_BEFORE_ITS_GONE = 67 Yen (Expires <t:1861724220:R> ???)"
+        "waktu": "2026-12-29T17:47:03.177Z",
+        "url": "https://discord.com/channels/1328110081136398427/1330373891402764338/1587527383995650170",
+        "teks": "# TEMPORARY CODES\n\n/CLAIM = Coal (Expires <t:1798650000:R>)\nLIFE_CHANGING_MONEY = 1 Yen (Expires <t:1798650720:R>)\nOK_FINE_REAL_SPINS = 25 Style Spins (Expires <t:1798607580:R>)\n1_YEN = 1 Lucky Style Spin (Expires <t:1798609980:R>)\nPLEASE_DONT_BE_MAD = 1 Lucky Style Spin (Expires <t:1798608660:R>)\nHURRY_BEFORE_ITS_GONE = 67 Yen (Expires <t:1861724220:R> ???)\nLAST_ONE_I_SWEAR = 1 Lucky Style…"
        }
       ]
      }
@@ -190,15 +70,15 @@
       "resmi": [
        {
         "asal": "Volleyball Legends #codes",
-        "waktu": "2026-12-29T17:47:03.177Z",
-        "url": "https://discord.com/channels/1328110081136398427/1330373891402764338/1587527383995650170",
-        "teks": "# TEMPORARY CODES\n\n/CLAIM = Coal (Expires <t:1798650000:R>)\nLIFE_CHANGING_MONEY = 1 Yen (Expires <t:1798650720:R>)\nOK_FINE_REAL_SPINS = 25 Style Spins (Expires <t:1798607580:R>)\n1_YEN = 1 Lucky Style Spin (Expires <t:1798609980:R>)\nPLEASE_DONT_BE_MAD = 1 Lucky Style Spin (Expires <t:1798608660:R>)\nHURRY_BEFORE_ITS_GONE = 67 Yen (Expires <t:1861724220:R> ???)\nLAST_ONE_I_SWEAR = 1 Lucky Style Spin (Expires <t:1798611000:R>)"
+        "waktu": "2026-12-29T18:04:10.422Z",
+        "url": "https://discord.com/channels/1328110081136398427/1330373891402764338/1587531692573200456",
+        "teks": "# TEMPORARY CODES\n\n/CLAIM = Coal (Expires <t:1798650000:R>)\nLIFE_CHANGING_MONEY = 1 Yen (Expires <t:1798650720:R>)\nOK_FINE_REAL_SPINS = 25 Style Spins (Expires <t:1798607580:R>)\n1_YEN = 1 Lucky Style Spin (Expires <t:1798609980:R>)\nPLEASE_DONT_BE_MAD = 1 Lucky Style Spin (Expires <t:1798608660:R>)\nHURRY_BEFORE_ITS_GONE = 67 Yen (Expires <t:1861724220:R> ???)\nLAST_ONE_I_SWEAR = 1 Lucky Style Spin (Expires <t:1798611000:R>)\nFREE_POWER_UP = M…"
        },
        {
         "asal": "Volleyball Legends #codes",
-        "waktu": "2026-12-29T17:39:01.173Z",
-        "url": "https://discord.com/channels/1328110081136398427/1330373891402764338/1587525362324082811",
-        "teks": "# TEMPORARY CODES\n\n/CLAIM = Coal (Expires <t:1798650000:R>)\nLIFE_CHANGING_MONEY = 1 Yen (Expires <t:1798650720:R>)\nOK_FINE_REAL_SPINS = 25 Style Spins (Expires <t:1798607580:R>)\n1_YEN = 1 Lucky Style Spin (Expires <t:1798609980:R>)\nPLEASE_DONT_BE_MAD = 1 Lucky Style Spin (Expires <t:1798608660:R>)\nHURRY_BEFORE_ITS_GONE = 67 Yen (Expires <t:1861724220:R> ???)"
+        "waktu": "2026-12-29T17:47:03.177Z",
+        "url": "https://discord.com/channels/1328110081136398427/1330373891402764338/1587527383995650170",
+        "teks": "# TEMPORARY CODES\n\n/CLAIM = Coal (Expires <t:1798650000:R>)\nLIFE_CHANGING_MONEY = 1 Yen (Expires <t:1798650720:R>)\nOK_FINE_REAL_SPINS = 25 Style Spins (Expires <t:1798607580:R>)\n1_YEN = 1 Lucky Style Spin (Expires <t:1798609980:R>)\nPLEASE_DONT_BE_MAD = 1 Lucky Style Spin (Expires <t:1798608660:R>)\nHURRY_BEFORE_ITS_GONE = 67 Yen (Expires <t:1861724220:R> ???)\nLAST_ONE_I_SWEAR = 1 Lucky Style Spin (Expires <t:1798611000:R>)"
        }
       ]
      }
@@ -215,15 +95,15 @@
       "resmi": [
        {
         "asal": "Volleyball Legends #codes",
-        "waktu": "2026-12-29T17:47:03.177Z",
-        "url": "https://discord.com/channels/1328110081136398427/1330373891402764338/1587527383995650170",
-        "teks": "# TEMPORARY CODES\n\n/CLAIM = Coal (Expires <t:1798650000:R>)\nLIFE_CHANGING_MONEY = 1 Yen (Expires <t:1798650720:R>)\nOK_FINE_REAL_SPINS = 25 Style Spins (Expires <t:1798607580:R>)\n1_YEN = 1 Lucky Style Spin (Expires <t:1798609980:R>)\nPLEASE_DONT_BE_MAD = 1 Lucky Style Spin (Expires <t:1798608660:R>)\nHURRY_BEFORE_ITS_GONE = 67 Yen (Expires <t:1861724220:R> ???)\nLAST_ONE_I_SWEAR = 1 Lucky Style Spin (Expires <t:1798611000:R>)"
+        "waktu": "2026-12-29T18:04:10.422Z",
+        "url": "https://discord.com/channels/1328110081136398427/1330373891402764338/1587531692573200456",
+        "teks": "# TEMPORARY CODES\n\n/CLAIM = Coal (Expires <t:1798650000:R>)\nLIFE_CHANGING_MONEY = 1 Yen (Expires <t:1798650720:R>)\nOK_FINE_REAL_SPINS = 25 Style Spins (Expires <t:1798607580:R>)\n1_YEN = 1 Lucky Style Spin (Expires <t:1798609980:R>)\nPLEASE_DONT_BE_MAD = 1 Lucky Style Spin (Expires <t:1798608660:R>)\nHURRY_BEFORE_ITS_GONE = 67 Yen (Expires <t:1861724220:R> ???)\nLAST_ONE_I_SWEAR = 1 Lucky Style Spin (Expires <t:1798611000:R>)\nFREE_POWER_UP = Mushroom (Expires <t:1798610520:R>)"
        },
        {
         "asal": "Volleyball Legends #codes",
-        "waktu": "2026-12-29T17:39:01.173Z",
-        "url": "https://discord.com/channels/1328110081136398427/1330373891402764338/1587525362324082811",
-        "teks": "# TEMPORARY CODES\n\n/CLAIM = Coal (Expires <t:1798650000:R>)\nLIFE_CHANGING_MONEY = 1 Yen (Expires <t:1798650720:R>)\nOK_FINE_REAL_SPINS = 25 Style Spins (Expires <t:1798607580:R>)\n1_YEN = 1 Lucky Style Spin (Expires <t:1798609980:R>)\nPLEASE_DONT_BE_MAD = 1 Lucky Style Spin (Expires <t:1798608660:R>)\nHURRY_BEFORE_ITS_GONE = 67 Yen (Expires <t:1861724220:R> ???)"
+        "waktu": "2026-12-29T17:47:03.177Z",
+        "url": "https://discord.com/channels/1328110081136398427/1330373891402764338/1587527383995650170",
+        "teks": "# TEMPORARY CODES\n\n/CLAIM = Coal (Expires <t:1798650000:R>)\nLIFE_CHANGING_MONEY = 1 Yen (Expires <t:1798650720:R>)\nOK_FINE_REAL_SPINS = 25 Style Spins (Expires <t:1798607580:R>)\n1_YEN = 1 Lucky Style Spin (Expires <t:1798609980:R>)\nPLEASE_DONT_BE_MAD = 1 Lucky Style Spin (Expires <t:1798608660:R>)\nHURRY_BEFORE_ITS_GONE = 67 Yen (Expires <t:1861724220:R> ???)\nLAST_ONE_I_SWEAR = 1 Lucky Style Spin (Expires <t:1798611000:R>)"
        }
       ]
      }
@@ -240,15 +120,15 @@
       "resmi": [
        {
         "asal": "Volleyball Legends #codes",
-        "waktu": "2026-12-29T17:47:03.177Z",
-        "url": "https://discord.com/channels/1328110081136398427/1330373891402764338/1587527383995650170",
-        "teks": "…es <t:1798650000:R>)\nLIFE_CHANGING_MONEY = 1 Yen (Expires <t:1798650720:R>)\nOK_FINE_REAL_SPINS = 25 Style Spins (Expires <t:1798607580:R>)\n1_YEN = 1 Lucky Style Spin (Expires <t:1798609980:R>)\nPLEASE_DONT_BE_MAD = 1 Lucky Style Spin (Expires <t:1798608660:R>)\nHURRY_BEFORE_ITS_GONE = 67 Yen (Expires <t:1861724220:R> ???)\nLAST_ONE_I_SWEAR = 1 Lucky Style Spin (Expires <t:1798611000:R>)"
+        "waktu": "2026-12-29T18:04:10.422Z",
+        "url": "https://discord.com/channels/1328110081136398427/1330373891402764338/1587531692573200456",
+        "teks": "…es <t:1798650000:R>)\nLIFE_CHANGING_MONEY = 1 Yen (Expires <t:1798650720:R>)\nOK_FINE_REAL_SPINS = 25 Style Spins (Expires <t:1798607580:R>)\n1_YEN = 1 Lucky Style Spin (Expires <t:1798609980:R>)\nPLEASE_DONT_BE_MAD = 1 Lucky Style Spin (Expires <t:1798608660:R>)\nHURRY_BEFORE_ITS_GONE = 67 Yen (Expires <t:1861724220:R> ???)\nLAST_ONE_I_SWEAR = 1 Lucky Style Spin (Expires <t:1798611000:R>)\nFREE_POWER_UP = Mushroom (Expires <t:1798610520:R>)"
        },
        {
         "asal": "Volleyball Legends #codes",
-        "waktu": "2026-12-29T17:39:01.173Z",
-        "url": "https://discord.com/channels/1328110081136398427/1330373891402764338/1587525362324082811",
-        "teks": "…es <t:1798650000:R>)\nLIFE_CHANGING_MONEY = 1 Yen (Expires <t:1798650720:R>)\nOK_FINE_REAL_SPINS = 25 Style Spins (Expires <t:1798607580:R>)\n1_YEN = 1 Lucky Style Spin (Expires <t:1798609980:R>)\nPLEASE_DONT_BE_MAD = 1 Lucky Style Spin (Expires <t:1798608660:R>)\nHURRY_BEFORE_ITS_GONE = 67 Yen (Expires <t:1861724220:R> ???)"
+        "waktu": "2026-12-29T17:47:03.177Z",
+        "url": "https://discord.com/channels/1328110081136398427/1330373891402764338/1587527383995650170",
+        "teks": "…es <t:1798650000:R>)\nLIFE_CHANGING_MONEY = 1 Yen (Expires <t:1798650720:R>)\nOK_FINE_REAL_SPINS = 25 Style Spins (Expires <t:1798607580:R>)\n1_YEN = 1 Lucky Style Spin (Expires <t:1798609980:R>)\nPLEASE_DONT_BE_MAD = 1 Lucky Style Spin (Expires <t:1798608660:R>)\nHURRY_BEFORE_ITS_GONE = 67 Yen (Expires <t:1861724220:R> ???)\nLAST_ONE_I_SWEAR = 1 Lucky Style Spin (Expires <t:1798611000:R>)"
        }
       ]
      }
@@ -265,15 +145,15 @@
       "resmi": [
        {
         "asal": "Volleyball Legends #codes",
+        "waktu": "2026-12-29T18:04:10.422Z",
+        "url": "https://discord.com/channels/1328110081136398427/1330373891402764338/1587531692573200456",
+        "teks": "…798650720:R>)\nOK_FINE_REAL_SPINS = 25 Style Spins (Expires <t:1798607580:R>)\n1_YEN = 1 Lucky Style Spin (Expires <t:1798609980:R>)\nPLEASE_DONT_BE_MAD = 1 Lucky Style Spin (Expires <t:1798608660:R>)\nHURRY_BEFORE_ITS_GONE = 67 Yen (Expires <t:1861724220:R> ???)\nLAST_ONE_I_SWEAR = 1 Lucky Style Spin (Expires <t:1798611000:R>)\nFREE_POWER_UP = Mushroom (Expires <t:1798610520:R>)"
+       },
+       {
+        "asal": "Volleyball Legends #codes",
         "waktu": "2026-12-29T17:47:03.177Z",
         "url": "https://discord.com/channels/1328110081136398427/1330373891402764338/1587527383995650170",
         "teks": "…798650720:R>)\nOK_FINE_REAL_SPINS = 25 Style Spins (Expires <t:1798607580:R>)\n1_YEN = 1 Lucky Style Spin (Expires <t:1798609980:R>)\nPLEASE_DONT_BE_MAD = 1 Lucky Style Spin (Expires <t:1798608660:R>)\nHURRY_BEFORE_ITS_GONE = 67 Yen (Expires <t:1861724220:R> ???)\nLAST_ONE_I_SWEAR = 1 Lucky Style Spin (Expires <t:1798611000:R>)"
-       },
-       {
-        "asal": "Volleyball Legends #sub-announcements",
-        "waktu": "2026-12-29T17:42:28.834Z",
-        "url": "https://discord.com/channels/1328110081136398427/1358889836098093180/1587526233317580823",
-        "teks": "last one\n```\nLAST_ONE_I_SWEAR\n```\n1 lucky style spin, EXPIRES <t:1798611000:R>"
        }
       ]
      }
@@ -290,15 +170,40 @@
       "resmi": [
        {
         "asal": "Volleyball Legends #codes",
-        "waktu": "2026-12-29T17:47:03.177Z",
-        "url": "https://discord.com/channels/1328110081136398427/1330373891402764338/1587527383995650170",
+        "waktu": "2026-12-29T18:04:10.422Z",
+        "url": "https://discord.com/channels/1328110081136398427/1330373891402764338/1587531692573200456",
         "teks": "# TEMPORARY CODES\n\n/CLAIM = Coal (Expires <t:1798650000:R>)\nLIFE_CHANGING_MONEY = 1 Yen (Expires <t:1798650720:R>)\nOK_FINE_REAL_SPINS = 25 Style Spins (Expires <t:1798607580:R>)\n1_YEN = 1 Lucky Style Spin (Expires <t:1798609980:R>)\nPLEASE_DONT_BE_MAD = 1 Lucky Style Spin (Expires <t:1…"
        },
        {
         "asal": "Volleyball Legends #codes",
-        "waktu": "2026-12-29T17:39:01.173Z",
-        "url": "https://discord.com/channels/1328110081136398427/1330373891402764338/1587525362324082811",
+        "waktu": "2026-12-29T17:47:03.177Z",
+        "url": "https://discord.com/channels/1328110081136398427/1330373891402764338/1587527383995650170",
         "teks": "# TEMPORARY CODES\n\n/CLAIM = Coal (Expires <t:1798650000:R>)\nLIFE_CHANGING_MONEY = 1 Yen (Expires <t:1798650720:R>)\nOK_FINE_REAL_SPINS = 25 Style Spins (Expires <t:1798607580:R>)\n1_YEN = 1 Lucky Style Spin (Expires <t:1798609980:R>)\nPLEASE_DONT_BE_MAD = 1 Lucky Style Spin (Expires <t:1…"
+       }
+      ]
+     }
+    },
+    {
+     "code": "FREE_POWER_UP",
+     "reward": "Mushroom",
+     "endsAt": "2026-12-30T06:02:00.000Z",
+     "baru": true,
+     "resmi": true,
+     "s": "d7d26c62cc",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "Volleyball Legends #codes",
+        "waktu": "2026-12-29T18:04:10.422Z",
+        "url": "https://discord.com/channels/1328110081136398427/1330373891402764338/1587531692573200456",
+        "teks": "…8607580:R>)\n1_YEN = 1 Lucky Style Spin (Expires <t:1798609980:R>)\nPLEASE_DONT_BE_MAD = 1 Lucky Style Spin (Expires <t:1798608660:R>)\nHURRY_BEFORE_ITS_GONE = 67 Yen (Expires <t:1861724220:R> ???)\nLAST_ONE_I_SWEAR = 1 Lucky Style Spin (Expires <t:1798611000:R>)\nFREE_POWER_UP = Mushroom (Expires <t:1798610520:R>)"
+       },
+       {
+        "asal": "Volleyball Legends #sub-announcements",
+        "waktu": "2026-12-29T18:03:27.060Z",
+        "url": "https://discord.com/channels/1328110081136398427/1358889836098093180/1587531510699794606",
+        "teks": "ok fine heres a power up\n```\nFREE_POWER_UP\n```\nEXPIRES <t:1798610520:R>"
        }
       ]
      }
@@ -347,33 +252,6 @@
        }
       ]
      }
-    },
-    {
-     "code": "ENCHO_IS_BACK",
-     "reward": "5 Lucky Style Spins",
-     "endsAt": "2027-01-02T16:30:00Z",
-     "resmi": true,
-     "s": "6723c874ad",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg"
-      ],
-      "hadiahSumber": "5 Lucky Style Spins",
-      "resmi": [
-       {
-        "asal": "Volleyball Legends #codes",
-        "waktu": "2026-12-26T16:29:37.776Z",
-        "url": "https://discord.com/channels/1328110081136398427/1330373891402764338/1586420736174858383",
-        "teks": "# NEW CODES\nDAILY_RETURNS = 5 Lucky Style Spins\nENCHO_IS_BACK = 5 Lucky Style Spins\nBYE_2026 = 5 Lucky Ability Spins\n-# (Lasts until <t:1798907400:F>)"
-       },
-       {
-        "asal": "Volleyball Legends #announcements",
-        "waktu": "2026-12-26T16:29:06.142Z",
-        "url": "https://discord.com/channels/1328110081136398427/1328110082226913470/1586420603492237463",
-        "teks": "…ucky event** is still running non-stop until <t:1798779600:F>\n\n## ANOTHER XMAS PRESENT FOR YOU GUYS!!! 🎁\n**FREE:** 500 Gems -- claim it in game today!\n**QUEST:** Win 10 Ranked Games = **10 Lucky Style Spins**\n\n## NEW CODES\nDAILY_RETURNS = 5 Lucky Style Spins\nENCHO_IS_BACK = 5 Lucky Style Spins\nBYE_2026 = 5 Lucky Ability Spins\n\nThe servers are suffering and so are the Spin Handouts - We're trying to resolve! \nIn the meantime here's a code to make up for it!\n\nSERVERS_ARE_SUFFERING = 5 Lucky spins\n\nExpires <t:1798303500:R>!"
-       }
-      ]
-     }
     }
    ],
    "titip": [
@@ -387,65 +265,73 @@
     {
      "code": "LIFE_CHANGING_MONEY",
      "reward": "1 Yen",
-     "sejak": "2026-12-29T17:47:03.177Z",
+     "sejak": "2026-12-29T18:04:10.422Z",
      "endsAt": "2026-12-30T17:12:00.000Z",
      "resmi": true,
-     "date": "2026-12-29T17:47:03.177Z"
+     "date": "2026-12-29T18:04:10.422Z"
     },
     {
      "code": "OK_FINE_REAL_SPINS",
      "reward": "25 Style Spins",
-     "sejak": "2026-12-29T17:47:03.177Z",
+     "sejak": "2026-12-29T18:04:10.422Z",
      "endsAt": "2026-12-30T05:13:00.000Z",
      "resmi": true,
-     "date": "2026-12-29T17:47:03.177Z"
+     "date": "2026-12-29T18:04:10.422Z"
     },
     {
      "code": "1_YEN",
      "reward": "1 Lucky Style Spin",
-     "sejak": "2026-12-29T17:47:03.177Z",
+     "sejak": "2026-12-29T18:04:10.422Z",
      "endsAt": "2026-12-30T05:53:00.000Z",
      "resmi": true,
-     "date": "2026-12-29T17:47:03.177Z"
+     "date": "2026-12-29T18:04:10.422Z"
     },
     {
      "code": "PLEASE_DONT_BE_MAD",
      "reward": "1 Lucky Style Spin",
-     "sejak": "2026-12-29T17:47:03.177Z",
+     "sejak": "2026-12-29T18:04:10.422Z",
      "endsAt": "2026-12-30T05:31:00.000Z",
      "resmi": true,
-     "date": "2026-12-29T17:47:03.177Z"
+     "date": "2026-12-29T18:04:10.422Z"
     },
     {
      "code": "HURRY_BEFORE_ITS_GONE",
      "reward": "67 Yen",
-     "sejak": "2026-12-29T17:47:03.177Z",
+     "sejak": "2026-12-29T18:04:10.422Z",
      "endsAt": "2028-12-29T17:37:00.000Z",
      "resmi": true,
-     "date": "2026-12-29T17:47:03.177Z"
+     "date": "2026-12-29T18:04:10.422Z"
     },
     {
      "code": "LAST_ONE_I_SWEAR",
      "reward": "1 Lucky Style Spin",
-     "sejak": "2026-12-29T17:47:03.177Z",
+     "sejak": "2026-12-29T18:04:10.422Z",
      "endsAt": "2026-12-30T06:10:00.000Z",
      "resmi": true,
-     "date": "2026-12-29T17:47:03.177Z"
+     "date": "2026-12-29T18:04:10.422Z"
     },
     {
      "code": "/CLAIM",
      "reward": "Coal",
-     "sejak": "2026-12-29T17:47:03.177Z",
+     "sejak": "2026-12-29T18:04:10.422Z",
      "endsAt": "2026-12-30T17:00:00.000Z",
      "resmi": true,
-     "date": "2026-12-29T17:47:03.177Z"
+     "date": "2026-12-29T18:04:10.422Z"
+    },
+    {
+     "code": "FREE_POWER_UP",
+     "reward": "Mushroom",
+     "sejak": "2026-12-29T18:04:10.422Z",
+     "endsAt": "2026-12-30T06:02:00.000Z",
+     "resmi": true,
+     "date": "2026-12-29T18:04:10.422Z"
     }
    ]
   },
   "roblox:roll-for-cars": {
    "nama": "Roll for Cars",
    "slug": "roll-for-cars",
-   "pemain": 12134,
+   "pemain": 11364,
    "jenis": "baru",
    "sejak": "2026-12-29T17:38:08.806Z",
    "kode": [

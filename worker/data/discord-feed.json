@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T18:01:07.003Z",
+ "updatedAt": "2026-12-29T18:22:16.437Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -33,7 +33,7 @@
   "1583710403215630387": "1587492762545295524",
   "1583839939781599292": "1587168995088539821",
   "1584088213268594859": "1587488791525072899",
-  "1584114733475438642": "1587527895746879671",
+  "1584114733475438642": "1587534186376601822",
   "1584467313623699549": "1586294402022641778",
   "1584487925129805874": "1587444818408243291",
   "1584636479571886150": "1587511571288952979",
@@ -44,40 +44,6 @@
   "1587042077743775836": "1587310284719136879"
  },
  "pesan": [
-  {
-   "id": "1585613280481910825",
-   "waktu": "2026-12-24T11:00:34.208Z",
-   "game": "r1999",
-   "platform": "mobile",
-   "server": "Reverse: 1999",
-   "url": "https://discord.com/channels/928141101846650890/1130791835606982686/1585613149917155380",
-   "channelAsal": "Reverse: 1999 #twitter-feed",
-   "kode": [],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "<@&1132507262020227103> Hey Timekeeper! New tweet has been posted on the Pirate Radio board. Please check it out! [Tweeted](https://twitter.com/Reverse1999_GL/status/2136054285959897360) Ver. 3.9 Mane's Bulletin | Discord Community Leaderboard Results Thank you to Timekeepers for",
-   "ai": true,
-   "dihapus": true
-  },
-  {
-   "id": "1585613746406039565",
-   "waktu": "2026-12-24T11:02:56.422000+00:00",
-   "jenis": "follow",
-   "game": "toilet-tower-defense",
-   "platform": "roblox",
-   "server": "Toilet Tower Defense #〔🔔〕update-logs",
-   "kandidat": []
-  },
-  {
-   "id": "1585613760473858182",
-   "waktu": "2026-12-24T11:02:59.776000+00:00",
-   "jenis": "follow",
-   "game": "toilet-tower-defense",
-   "platform": "roblox",
-   "server": "Toilet Tower Defense #〔🎉〕announcements",
-   "kandidat": []
-  },
   {
    "id": "1585614656817602803",
    "waktu": "2026-12-24T11:06:33.481000+00:00",
@@ -16764,6 +16730,98 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "# TEMPORARY CODES /CLAIM = Coal (Expires <t:1798650000:R>) LIFE_CHANGING_MONEY = 1 Yen (Expires <t:1798650720:R>) OK_FINE_REAL_SPINS = 25 Style Spins (Expires <t:1798607580:R>) 1_YEN = 1 Lucky Style Spin (Expires <t:1798609980:R>) PLEASE_DONT_BE_MAD = 1 Lucky Style Spin (Expires ",
+   "ai": true
+  },
+  {
+   "id": "1587531661107667198",
+   "waktu": "2026-12-29T18:03:27.060Z",
+   "game": "volleyballlegends",
+   "platform": "roblox",
+   "server": "Volleyball Legends",
+   "url": "https://discord.com/channels/1328110081136398427/1358889836098093180/1587531510699794606",
+   "channelAsal": "Volleyball Legends #sub-announcements",
+   "kode": [
+    {
+     "code": "FREE_POWER_UP",
+     "reward": "power up",
+     "endsAt": "2026-12-30T06:02:00.000Z"
+    }
+   ],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "ok fine heres a power up ``` FREE_POWER_UP ``` EXPIRES <t:1798610520:R>",
+   "ai": true
+  },
+  {
+   "id": "1587531722390638634",
+   "waktu": "2026-12-29T18:04:10.422Z",
+   "game": "volleyballlegends",
+   "platform": "roblox",
+   "server": "Volleyball Legends",
+   "url": "https://discord.com/channels/1328110081136398427/1330373891402764338/1587531692573200456",
+   "channelAsal": "Volleyball Legends #codes",
+   "kode": [
+    {
+     "code": "LIFE_CHANGING_MONEY",
+     "reward": null,
+     "endsAt": "2026-12-30T17:12:00.000Z"
+    },
+    {
+     "code": "OK_FINE_REAL_SPINS",
+     "reward": "25 Style Spins",
+     "endsAt": "2026-12-30T05:13:00.000Z"
+    },
+    {
+     "code": "1_YEN",
+     "reward": "1 Lucky Style Spin",
+     "endsAt": "2026-12-30T05:53:00.000Z"
+    },
+    {
+     "code": "PLEASE_DONT_BE_MAD",
+     "reward": "1 Lucky Style Spin",
+     "endsAt": "2026-12-30T05:31:00.000Z"
+    },
+    {
+     "code": "HURRY_BEFORE_ITS_GONE",
+     "reward": "67 Yen",
+     "endsAt": "2028-12-29T17:37:00.000Z"
+    },
+    {
+     "code": "LAST_ONE_I_SWEAR",
+     "reward": "1 Lucky Style Spin",
+     "endsAt": "2026-12-30T06:10:00.000Z"
+    },
+    {
+     "code": "/CLAIM",
+     "reward": "Coal",
+     "endsAt": "2026-12-30T17:00:00.000Z"
+    },
+    {
+     "code": "FREE_POWER_UP",
+     "reward": "Mushroom",
+     "endsAt": "2026-12-30T06:02:00.000Z"
+    }
+   ],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "# TEMPORARY CODES /CLAIM = Coal (Expires <t:1798650000:R>) LIFE_CHANGING_MONEY = 1 Yen (Expires <t:1798650720:R>) OK_FINE_REAL_SPINS = 25 Style Spins (Expires <t:1798607580:R>) 1_YEN = 1 Lucky Style Spin (Expires <t:1798609980:R>) PLEASE_DONT_BE_MAD = 1 Lucky Style Spin (Expires ",
+   "ai": true
+  },
+  {
+   "id": "1587534186376601822",
+   "waktu": "2026-12-29T18:09:10.154Z",
+   "game": "grimwilds",
+   "platform": "roblox",
+   "server": "Grimwilds",
+   "url": "https://discord.com/channels/1487106852025270385/1487107095747629077/1587532949740458056",
+   "channelAsal": "Grimwilds #announcement",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "Been working on a really large update to polish some of the older content. Once we finish with a lot of this polish, we're aiming to get into a consistent update schedule. Some of the big content you can expect in the next update is: - New/Updated bosses - 3 New classes - Fishing",
    "ai": true
   }
  ]
