@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T18:11:43.956Z",
+ "updatedAt": "2026-12-29T18:15:54.167Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -3011,6 +3011,20 @@
   ],
   "cook-and-sell": [
    {
+    "id": "1586775667507214076",
+    "waktu": "2026-12-27T16:00:00.000Z",
+    "url": "https://www.roblox.com/events/405712517174788732",
+    "jenis": "update",
+    "judul": {
+     "id": "Layout toko kedua Three Rooms dengan 3 ruangan",
+     "en": "Second shop layout Three Rooms has 3 rooms"
+    },
+    "isi": {
+     "id": "Ada dapur besar, ruang display, dan tempat meja lebih luas. Harganya $30.000 uang dalam game sekali saja dan butuh expanded shop; ganti ke Classic atau sebaliknya gratis.",
+     "en": "It has a big kitchen, a display room and more table space. It costs $30,000 in-game cash once and needs the expanded shop; switching to or from Classic is free."
+    }
+   },
+   {
     "id": "1586368182104085803",
     "waktu": "2026-12-26T13:00:47.909Z",
     "url": "https://www.roblox.com/events/1864128635575861903",
@@ -5607,6 +5621,24 @@
     "isi": {
      "id": "Update berikutnya dijadwalkan hadir pada 26 December 2026 pukul 19:00 UTC dengan map yang benar-benar baru serta sebuah secret event.",
      "en": "The next update is scheduled to arrive on 26 December 2026 at 19:00 UTC with a brand-new map and a secret event."
+    }
+   }
+  ],
+  "harbor-havoc": [
+   {
+    "id": "1587530642227205165",
+    "waktu": "2026-12-29T18:00:00.000Z",
+    "url": "https://www.roblox.com/events/3928873838701576856",
+    "jenis": "event",
+    "sampai": "2027-01-02",
+    "selesai": "2027-01-02T05:59:59.000Z",
+    "judul": {
+     "id": "Harbor New Years: kumpulkan Confetti Poppers",
+     "en": "Harbor New Years: collect Confetti Poppers"
+    },
+    "isi": {
+     "id": "Confetti Poppers dikumpulkan untuk membuka hadiah event, termasuk Ball Drop, pesawat terbang yang menjatuhkan countdown spheres berkekuatan besar.",
+     "en": "Confetti Poppers are collected to unlock event rewards, including Ball Drop, a flying aircraft that drops powerful countdown spheres."
     }
    }
   ],
@@ -8210,6 +8242,20 @@
    }
   ],
   "pentolan": [
+   {
+    "id": "1586911600580000102",
+    "waktu": "2026-12-28T01:00:08.970Z",
+    "url": "https://www.roblox.com/events/1405759757664518817",
+    "jenis": "update",
+    "judul": {
+     "id": "Update rilis membawa Es Cekek dan konten lain",
+     "en": "Release update brings Es Cekek and more content"
+    },
+    "isi": {
+     "id": "Versi update yang sudah dirilis ini menghadirkan Es Cekek beserta konten tambahan lainnya.",
+     "en": "The released update version adds Es Cekek along with other additional content."
+    }
+   },
    {
     "id": "1585507635434817061",
     "waktu": "2026-12-24T04:01:17.595Z",
@@ -15668,7 +15714,12 @@
   "1587527826305843291": "a12748ff1ef7",
   "1587527895746879671": "1f57ea31a4d3",
   "1587531661107667198": "78b32fd1f16d",
-  "1587531722390638634": "ea4487b5d886"
+  "1587531722390638634": "ea4487b5d886",
+  "1587530869902636284": "82f472df2db1",
+  "1585054503743828594": "83d5330cc3dc",
+  "1586911600580000102": "d230b9af882e",
+  "1587530642227205165": "979e95634827",
+  "1586775667507214076": "42a843f381ff"
  },
  "grupPada": [
   "2026-12-29T09:13:43.760Z",

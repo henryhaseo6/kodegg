@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T17:37:49.976Z",
+ "updatedAt": "2026-12-29T18:15:54.172Z",
  "v": 1,
  "jadwal": {
   "1-anime-speed": [
@@ -46,6 +46,14 @@
     "judul": "PvP + AA",
     "mulai": "2026-12-30T20:00:01.941Z",
     "akhir": "2026-12-31T23:59:01.941Z"
+   }
+  ],
+  "1-crush-the-floor": [
+   {
+    "id": "6414983682899182228",
+    "judul": "NEW WEEKLY EVENT+AA",
+    "mulai": "2027-01-02T13:00:29.985Z",
+    "akhir": "2027-01-09T11:00:29.985Z"
    }
   ],
   "1-drain-water-for-treasure": [
@@ -958,12 +966,6 @@
   ],
   "death-order-simon-says": [
    {
-    "id": "2807742070886892083",
-    "judul": "SOLO CASH CUP",
-    "mulai": "2026-12-29T18:00:54.282Z",
-    "akhir": "2026-12-29T21:00:54.282Z"
-   },
-   {
     "id": "3028583636996850450",
     "judul": "2X CASH WEEKEND",
     "mulai": "2027-01-02T16:00:05.212Z",
@@ -974,6 +976,12 @@
     "judul": "CHAPTER 2",
     "mulai": "2027-01-02T16:00:17.009Z",
     "akhir": "2027-01-04T16:00:17.009Z"
+   },
+   {
+    "id": "822885551368700467",
+    "judul": "GRAND CASH CUP",
+    "mulai": "2027-01-02T20:00:09.674Z",
+    "akhir": "2027-01-02T23:30:09.674Z"
    }
   ],
   "decorate-a-cake": [
@@ -1434,14 +1442,6 @@
     "judul": null,
     "mulai": "2027-01-02T19:00:42.650Z",
     "akhir": "2027-01-09T19:00:42.650Z"
-   }
-  ],
-  "harbor-havoc": [
-   {
-    "id": "3928873838701576856",
-    "judul": "Harbor New Years",
-    "mulai": "2026-12-29T18:00:00.000Z",
-    "akhir": "2027-01-02T05:59:59.000Z"
    }
   ],
   "harpoon-a-fish": [
@@ -4062,12 +4062,6 @@
   ],
   "cook-and-sell": [
    {
-    "id": "1864128635575861903",
-    "judul": "Cooking Ranks!",
-    "mulai": "2026-12-26T13:00:47.909Z",
-    "akhir": "2026-12-29T18:00:47.909Z"
-   },
-   {
     "id": "405712517174788732",
     "judul": "New Shop Layout!",
     "mulai": "2026-12-27T16:00:00.000Z",
@@ -4206,6 +4200,14 @@
     "judul": "WINTER UPDATE #4",
     "mulai": "2026-12-26T14:00:00.069Z",
     "akhir": "2027-01-02T14:00:00.069Z"
+   }
+  ],
+  "death-order-simon-says": [
+   {
+    "id": "2807742070886892083",
+    "judul": "SOLO CASH CUP",
+    "mulai": "2026-12-29T18:00:54.282Z",
+    "akhir": "2026-12-29T21:00:54.282Z"
    }
   ],
   "debt-hunt": [
@@ -4944,6 +4946,12 @@
     "judul": "Holiday Havoc",
     "mulai": "2026-12-11T18:00:00.000Z",
     "akhir": "2026-12-30T05:59:59.000Z"
+   },
+   {
+    "id": "3928873838701576856",
+    "judul": "Harbor New Years",
+    "mulai": "2026-12-29T18:00:00.000Z",
+    "akhir": "2027-01-02T05:59:59.000Z"
    }
   ],
   "harpoon-a-fish": [
@@ -5852,14 +5860,6 @@
     "judul": "Christmas Tree Rush",
     "mulai": "2026-12-25T00:00:00.000Z",
     "akhir": "2027-01-01T00:00:00.000Z"
-   }
-  ],
-  "plane-crash-simulator": [
-   {
-    "id": "6102603225735758382",
-    "judul": "HUGE UPDATE",
-    "mulai": "2026-12-26T14:30:20.650Z",
-    "akhir": "2026-12-29T18:00:20.650Z"
    }
   ],
   "plants-vs-brainrots": [
@@ -7100,14 +7100,6 @@
     "judul": "UPDATE 10",
     "mulai": "2026-12-26T12:00:23.826Z",
     "akhir": "2027-01-09T21:00:23.826Z"
-   }
-  ],
-  "toilet-tower-defense": [
-   {
-    "id": "8170823481833947804",
-    "judul": "TTD REWIND!!",
-    "mulai": "2026-12-26T18:00:55.525Z",
-    "akhir": "2026-12-29T18:00:55.525Z"
    }
   ],
   "tower-defense-simulator": [
