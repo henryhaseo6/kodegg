@@ -1,10 +1,232 @@
 {
  "v": 1,
  "game": {
+  "mobile:sxs": {
+   "nama": "Sword x Staff",
+   "slug": "sword-x-staff",
+   "pemain": 0,
+   "jenis": "baru",
+   "sejak": "2026-12-29T12:35:17.392Z",
+   "kode": [
+    {
+     "code": "CHRISTMAS",
+     "reward": null,
+     "endsAt": "2027-01-05T05:00:00.000Z",
+     "baru": true,
+     "s": "68bbb46f48",
+     "bukti": {
+      "sumber": [
+       "Discord resmi"
+      ],
+      "resmi": [
+       {
+        "asal": "Sword x Staff #gift-code",
+        "waktu": "2026-12-29T12:16:49.474Z",
+        "url": "https://discord.com/channels/1410146553573802088/1427172717718929458/1587444279301636177",
+        "teks": "# Gift Code Rewards <@&1441446572935352442> \nDear Adventurers,\n\nWe have prepared a special gift code for all players! Claim your rewards before the expiration time.\n\nGift Code:  CHRISTMAS\nValid Period: Until January 5, 00:00 (UTC-5)\n iOS users redeem codes [click here](https://webcp01.boltray.com/zjcs/act/202607/exch/)"
+       },
+       {
+        "asal": "Sword x Staff #🔔｜announcements",
+        "waktu": "2026-12-25T07:14:58.127000+00:00",
+        "url": "https://discord.com/channels/1410146553573802088/1427172679521407056/1585916989916971019",
+        "teks": "# Sword x Staff Christmas Fan Art Contest Now Live!\nTrees aglow, presents tucked away, reindeer and snowmen ready... Kanstein's Christmas Eve awaits your magic! 🎄\nDraw your favorite characters in their Christmas best, capture a heartwarming moment at the party, or bring a sweet gift…"
+       }
+      ]
+     }
+    },
+    {
+     "code": "SXSSEEYOUONPC",
+     "reward": "Rare Auroral Badge ×20 · Epic Auroral Badge ×10 · Dawnium ×90",
+     "s": "65c52567e4",
+     "bukti": {
+      "sumber": [
+       "Discord resmi"
+      ],
+      "hadiahSumber": "Rare Auroral Badge ×20 · Epic Auroral Badge ×10 · Dawnium ×90",
+      "resmi": [
+       {
+        "asal": "Sword x Staff #🔔 | announcements (dimasukkan manual)",
+        "waktu": "2026-12-20T17:17:00Z",
+        "url": "https://discord.com/channels/1410146553573802088/1427172679521407056/1584258335346000025",
+        "teks": "Gift Code: SXSSEEYOUONPC"
+       }
+      ]
+     }
+    },
+    {
+     "code": "SXSTENSURA",
+     "reward": "1 Destiny Fruit, 20 Rare Auroral Badge, 200 Dawnium",
+     "s": "908df3db06",
+     "bukti": {
+      "sumber": [
+       "Discord resmi",
+       "gameguide"
+      ],
+      "hadiahSumber": "1 Destiny Fruit, 20 Rare Auroral Badge, 200 Dawnium",
+      "resmi": [
+       {
+        "asal": "Sword x Staff #🎁 | gift-code (dimasukkan manual)",
+        "waktu": "2026-12-01T10:26:52Z",
+        "url": "https://discord.com/channels/1410146553573802088/1427172717718929458/1577269749593669672",
+        "teks": "Gift Code: SXSTENSURA"
+       }
+      ]
+     }
+    },
+    {
+     "code": "ZJ999",
+     "reward": "2 Jelly Bean Pals, 3 Honeyed Roast, 50 Green Riceball",
+     "s": "35f3e1041e",
+     "bukti": {
+      "sumber": [
+       "gameguide",
+       "pocketgamer",
+       "Discord resmi"
+      ],
+      "hadiahSumber": "2 Jelly Bean Pals, 3 Honeyed Roast, 50 Green Riceball",
+      "resmi": [
+       {
+        "asal": "Sword x Staff #🎁 | gift-code (dimasukkan manual)",
+        "waktu": "2026-05-19T18:07:00Z",
+        "url": "https://discord.com/channels/1410146553573802088/1427172717718929458/1506357643403591771",
+        "teks": "Gift Code: SS000\nGift Code: SS888\nGift Code: ZJ888\nGift Code: ZJ999\nGift Code: SS999\nGift Code: ZJ777\nGift Code: SS777"
+       }
+      ]
+     }
+    },
+    {
+     "code": "ZJ777",
+     "reward": "200 Dawnium, 2 Stellatie",
+     "s": "a256519743",
+     "bukti": {
+      "sumber": [
+       "gameguide",
+       "pocketgamer",
+       "Discord resmi"
+      ],
+      "hadiahSumber": "200 Dawnium, 2 Stellatie",
+      "resmi": [
+       {
+        "asal": "Sword x Staff #🎁 | gift-code (dimasukkan manual)",
+        "waktu": "2026-05-19T18:07:00Z",
+        "url": "https://discord.com/channels/1410146553573802088/1427172717718929458/1506357643403591771",
+        "teks": "Gift Code: SS000\nGift Code: SS888\nGift Code: ZJ888\nGift Code: ZJ999\nGift Code: SS999\nGift Code: ZJ777\nGift Code: SS777"
+       }
+      ]
+     }
+    },
+    {
+     "code": "SS999",
+     "reward": "3 Brown Eggs, 5 Basic Treats, 2 Bond Trinkets",
+     "s": "8f7d4f4777",
+     "bukti": {
+      "sumber": [
+       "gameguide",
+       "pocketgamer",
+       "Discord resmi"
+      ],
+      "hadiahSumber": "3 Brown Eggs, 5 Basic Treats, 2 Bond Trinkets",
+      "resmi": [
+       {
+        "asal": "Sword x Staff #🎁 | gift-code (dimasukkan manual)",
+        "waktu": "2026-05-19T18:07:00Z",
+        "url": "https://discord.com/channels/1410146553573802088/1427172717718929458/1506357643403591771",
+        "teks": "Gift Code: SS000\nGift Code: SS888\nGift Code: ZJ888\nGift Code: ZJ999\nGift Code: SS999\nGift Code: ZJ777\nGift Code: SS777"
+       }
+      ]
+     }
+    },
+    {
+     "code": "SXSREDDIT",
+     "reward": "180 Dawnium",
+     "s": "57cd556ab1",
+     "bukti": {
+      "sumber": [
+       "gameguide",
+       "pocketgamer"
+      ],
+      "hadiahSumber": "180 Dawnium",
+      "resmi": []
+     }
+    },
+    {
+     "code": "SS000",
+     "reward": "100 Stone, 300 Raw Ore, 300 Chrono Sand, 1,000 Battle Essence",
+     "s": "f7aee1bc6c",
+     "bukti": {
+      "sumber": [
+       "gameguide",
+       "pocketgamer",
+       "Discord resmi"
+      ],
+      "hadiahSumber": "100 Stone, 300 Raw Ore, 300 Chrono Sand, 1,000 Battle Essence",
+      "resmi": [
+       {
+        "asal": "Sword x Staff #🎁 | gift-code (dimasukkan manual)",
+        "waktu": "2026-05-19T18:07:00Z",
+        "url": "https://discord.com/channels/1410146553573802088/1427172717718929458/1506357643403591771",
+        "teks": "Gift Code: SS000\nGift Code: SS888\nGift Code: ZJ888\nGift Code: ZJ999\nGift Code: SS999\nGift Code: ZJ777\nGift Code: SS777"
+       }
+      ]
+     }
+    },
+    {
+     "code": "ZJ888",
+     "reward": "2 Legendary Auroral Badges, 10 Epic Auroral Badges, 20 Rare Auroral Badges",
+     "s": "09a81fd51b",
+     "bukti": {
+      "sumber": [
+       "gameguide",
+       "pocketgamer",
+       "Discord resmi"
+      ],
+      "hadiahSumber": "2 Legendary Auroral Badges, 10 Epic Auroral Badges, 20 Rare Auroral Badges",
+      "resmi": [
+       {
+        "asal": "Sword x Staff #🎁 | gift-code (dimasukkan manual)",
+        "waktu": "2026-05-19T18:07:00Z",
+        "url": "https://discord.com/channels/1410146553573802088/1427172717718929458/1506357643403591771",
+        "teks": "Gift Code: SS000\nGift Code: SS888\nGift Code: ZJ888\nGift Code: ZJ999\nGift Code: SS999\nGift Code: ZJ777\nGift Code: SS777"
+       }
+      ]
+     }
+    },
+    {
+     "code": "SS888",
+     "reward": "100 Abundance Leaves, 1 Destiny Fruit, 25 Stamina",
+     "s": "25e3975ae8",
+     "bukti": {
+      "sumber": [
+       "gameguide",
+       "pocketgamer",
+       "Discord resmi"
+      ],
+      "hadiahSumber": "100 Abundance Leaves, 1 Destiny Fruit, 25 Stamina",
+      "resmi": [
+       {
+        "asal": "Sword x Staff #🎁 | gift-code (dimasukkan manual)",
+        "waktu": "2026-05-19T18:07:00Z",
+        "url": "https://discord.com/channels/1410146553573802088/1427172717718929458/1506357643403591771",
+        "teks": "Gift Code: SS000\nGift Code: SS888\nGift Code: ZJ888\nGift Code: ZJ999\nGift Code: SS999\nGift Code: ZJ777\nGift Code: SS777"
+       }
+      ]
+     }
+    }
+   ],
+   "titip": [
+    {
+     "code": "CHRISTMAS",
+     "game": "sxs",
+     "gameName": "Sword x Staff",
+     "reward": "",
+     "endsAt": "2027-01-05T05:00:00.000Z"
+    }
+   ]
+  },
   "roblox:survive-dr-doom": {
    "nama": "Survive Dr Doom",
    "slug": "survive-dr-doom",
-   "pemain": 2521,
+   "pemain": 2712,
    "jenis": "baru",
    "sejak": "2026-12-29T11:35:27.847Z",
    "kode": [
