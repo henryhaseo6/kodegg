@@ -29,6 +29,15 @@ test("ringkasan pengumuman: cuma dipakai bila belum ada event resmi yang berjala
   assert.deepEqual(eventGame({ update, jalan: [ev("1", "2026-12-20T00:00:00Z", "2026-12-28T00:00:00Z")] }, "id", NOW).map((e) => e.title), ["X"]);
 });
 
+test("ringkasan event Roblox dengan jam selesai: hilang begitu selesai, tak menunggu akhir hari", () => {
+  const u = (selesai) => ({ jenis: "event", waktu: new Date(NOW - 3600e3 * 5).toISOString(), sampai: selesai.slice(0, 10), selesai, judul: { id: "ADMIN ABUSE satu jam", en: "One-hour ADMIN ABUSE" } });
+  const lewat = new Date(NOW - 60e3).toISOString(), nanti = new Date(NOW + 60e3).toISOString();
+  assert.deepEqual(eventGame({ update: [u(lewat)] }, "en", NOW), []);
+  assert.deepEqual(eventGame({ update: [u(nanti)] }, "en", NOW).map((e) => [e.endsAt, e.hari]), [[nanti, undefined]]);
+  const game = { id: "a", slug: "a", name: "a", icon: "/a.png", indexable: true };
+  assert.deepEqual(berakhirSegera({ roblox: [game], update: { a: [u(nanti), u(lewat)] } }, "en", NOW).map((e) => [e.akhir, e.hari]), [[nanti, undefined]]);
+});
+
 test("urutan: yang berjalan dulu (paling cepat selesai), lalu yang belum mulai; game selang-seling", () => {
   const d = [["nanti2", 30, 31], ["lama", 20, 29], ["nanti1", 27, 31], ["segera", 25, 27]].map(([title, a, b]) => ({ title, startsAt: `2026-12-${a}T00:00:00Z`, endsAt: `2026-12-${b}T00:00:00Z` }));
   assert.deepEqual(urutEvent(d, NOW).map((e) => e.title), ["segera", "lama", "nanti1", "nanti2"]);
