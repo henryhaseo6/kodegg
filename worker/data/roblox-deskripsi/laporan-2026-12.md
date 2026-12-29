@@ -7875,3 +7875,18 @@ Kode:
 - BARU · **1MVISITAS!** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
 Catatan AI: Kode 1MVISITAS muncul dua kali: di daftar kode dan di pengumuman 'redeem 1MVISITAS!', tempat tanda seru menempel langsung pada kode sehingga disalin sebagai 1MVISITAS!. Versi tanpa tanda seru dicatat di ragu. KRYGSTUDIO dan 150KMOTEROS disebut khusus anggota Kryg Studio, tetapi tetap diambil sebagai kode yang diketik. Tidak ada hadiah yang disebut untuk kode-kode ini.
 
+## 2026-12-29 22:06 UTC — API (claude-haiku-5-5)
+Dibaca 1 deskripsi · 2 kode · 2 kode baru · 1 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **MerryChristmas** · poem-panic — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **5klikes!** · poem-panic — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### poem-panic · 0 pemain
+Versi 2026-12-29 22:01 UTC · game baru dipantau / potret pertama
+Kode:
+- BARU · **MerryChristmas** — hadiah: $200 — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **5klikes!** — hadiah: $100 — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+Ragu: 5klikes
+Catatan AI: Tanda seru pada 5klikes! menempel langsung pada kode di tempat kode diumumkan, jadi disalin bersama tanda serunya; versi tanpa tanda seru dicatat di ragu. 'Next code at 15k Likes!' adalah target like, bukan kode, sehingga tidak diambil.
+
