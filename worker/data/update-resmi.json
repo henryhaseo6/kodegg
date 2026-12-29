@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T06:14:05.691Z",
+ "updatedAt": "2026-12-29T06:31:41.214Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -4288,6 +4288,36 @@
    }
   ],
   "evade": [
+   {
+    "id": "1587354848360267877",
+    "waktu": "2026-12-29T05:57:02.629Z",
+    "url": "https://discord.com/channels/796246474589470761/1352060296583184525/1587348704346513469",
+    "jenis": "update",
+    "judul": {
+     "id": "Perbaikan menu item dan Snow FX",
+     "en": "Item menu and Snow FX fixes"
+    },
+    "isi": {
+     "id": "Menu item baru dipakai di shop, events, missions, dan inventory, dan Snow FX dirombak. Berlaku hanya di server baru.",
+     "en": "A new item menu is used across the shop, events, missions and inventory, and Snow FX got a rework. This applies to new servers only."
+    },
+    "rincian": {
+     "id": [
+      "Menu item: ada di shop, events, missions, dan inventory, frame tidak lagi menutupi preview",
+      "Gifting: reward kini bisa diperiksa, dan daftar gifting diperbarui setelah kamu memberi hadiah ke seseorang",
+      "Tier 9: skip yang tidak tampil bagi sebagian pemain diperbaiki",
+      "Mobile: perubahan kecil pada UI",
+      "Snow FX: dirombak"
+     ],
+     "en": [
+      "Item menu: now in the shop, events, missions and inventory, and the frame no longer covers your previews",
+      "Gifting: rewards can now be inspected, and the gifting list updates after you gift someone",
+      "Tier 9: the skip not showing for some players is fixed",
+      "Mobile: minor UI alterations",
+      "Snow FX: reworked"
+     ]
+    }
+   },
    {
     "id": "1586019471787823148",
     "waktu": "2026-12-25T00:27:54.201Z",
@@ -14873,7 +14903,9 @@
   "1587329461488066685": "4269fcfea127",
   "1587331939042459658": "57acfa8aa10f",
   "1587336767781216356": "908f15d23375",
-  "1587336114379686120": "333387da0e3d"
+  "1587336114379686120": "333387da0e3d",
+  "1587354848360267877": "8dcfd0bec81c",
+  "1587354900289949729": "cd53247aee94"
  },
  "grupPada": [
   "2026-12-28T08:28:39.491Z",
