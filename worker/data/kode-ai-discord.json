@@ -8697,6 +8697,45 @@
    "tinjau": {
     "please_dont_be_mad": "kode"
    }
+  },
+  "1587525935119212698": {
+   "sidik": "5fc4438d95c0",
+   "versi": 2,
+   "waktu": "2026-12-29T17:42:28.337Z",
+   "kode": [
+    "HURRY_BEFORE_ITS_GONE"
+   ],
+   "hadiah": {},
+   "mati": [],
+   "ragu": [],
+   "tinjau": {
+    "hurry_before_its_gone": "kode"
+   }
+  },
+  "1587525974315245700": {
+   "sidik": "247a015a11e5",
+   "versi": 2,
+   "waktu": "2026-12-29T17:42:28.337Z",
+   "kode": [
+    "/CLAIM",
+    "LIFE_CHANGING_MONEY",
+    "OK_FINE_REAL_SPINS",
+    "1_YEN",
+    "PLEASE_DONT_BE_MAD",
+    "HURRY_BEFORE_ITS_GONE"
+   ],
+   "hadiah": {
+    "/claim": "Coal",
+    "ok_fine_real_spins": "25 Style Spins",
+    "1_yen": "1 Lucky Style Spin",
+    "please_dont_be_mad": "1 Lucky Style Spin",
+    "hurry_before_its_gone": "67 Yen"
+   },
+   "mati": [],
+   "ragu": [],
+   "tinjau": {
+    "/claim": "kode"
+   }
   }
  }
 }
