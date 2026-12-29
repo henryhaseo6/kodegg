@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T00:01:05.128Z",
+ "updatedAt": "2026-12-29T01:01:12.835Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -32,7 +32,7 @@
   "1583708059933614231": "1586945957411692577",
   "1583710403215630387": "1586944028006551698",
   "1583839939781599292": "1587168995088539821",
-  "1584088213268594859": "1587253333654118571",
+  "1584088213268594859": "1587267774734925869",
   "1584114733475438642": "1587199046454485053",
   "1584467313623699549": "1586294402022641778",
   "1584487925129805874": "1587070129219305533",
@@ -44,15 +44,6 @@
   "1587042077743775836": "1587042139823669250"
  },
  "pesan": [
-  {
-   "id": "1585263431085326399",
-   "waktu": "2026-12-23T11:50:54.741000+00:00",
-   "jenis": "follow",
-   "game": "kingshot",
-   "platform": "mobile",
-   "server": "Kingshot #📣▏announcement",
-   "kandidat": []
-  },
   {
    "id": "1585263457542869035",
    "waktu": "2026-12-23T11:51:01.049000+00:00",
@@ -16654,6 +16645,18 @@
    "kode": [],
    "kandidat": [],
    "cuplikan": "Roblox broke the follow rewards again so we're looking into fixing it 🫡"
+  },
+  {
+   "id": "1587267774734925869",
+   "waktu": "2026-12-29T00:35:27.506000+00:00",
+   "game": "attack-on-titan-revolution",
+   "platform": "roblox",
+   "server": "Attack on Titan Revolution [AoTR]",
+   "url": "https://discord.com/channels/1035306790222561414/1156739290374619157/1587248083933339739",
+   "channelAsal": "Attack on Titan Revolution [AoTR] #🔔︱updates",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "Follow rewards should now be working again, big thanks to @ZINS <:yay:1266155792055271484>"
   }
  ]
 }
