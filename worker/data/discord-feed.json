@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T04:12:17.787Z",
+ "updatedAt": "2026-12-29T05:01:06.978Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -25,18 +25,18 @@
  "lastIds": {
   "1582806347139907654": "1586739648674275534",
   "1582830229150499087": "1587210016530632920",
-  "1583047144301006979": "1587068136027463795",
+  "1583047144301006979": "1587331939042459658",
   "1583056298260439101": "1586611602621333596",
-  "1583072703068373043": "1586931131826045123",
+  "1583072703068373043": "1587323329390579764",
   "1583100724567609525": "1584285119391338707",
   "1583708059933614231": "1587303977819701511",
   "1583710403215630387": "1587295398425403520",
   "1583839939781599292": "1587168995088539821",
   "1584088213268594859": "1587267774734925869",
-  "1584114733475438642": "1587321613127389327",
+  "1584114733475438642": "1587328297271034008",
   "1584467313623699549": "1586294402022641778",
-  "1584487925129805874": "1587310148995518596",
-  "1584636479571886150": "1587044819010592819",
+  "1584487925129805874": "1587323239187751003",
+  "1584636479571886150": "1587324707382763633",
   "1584951581517021235": "1587293787665862878",
   "1585613661584494734": "1586243970198016052",
   "1585708586577952921": "1587020476079669250",
@@ -44,155 +44,6 @@
   "1587042077743775836": "1587310284719136879"
  },
  "pesan": [
-  {
-   "id": "1585322466660585485",
-   "waktu": "2026-12-23T15:32:22.588Z",
-   "game": "throw-an-egg-into-space",
-   "platform": "roblox",
-   "server": "Throw An Egg Into Space",
-   "url": "https://discord.com/channels/1576959632059138091/1576959633636196359/1585319164355018793",
-   "channelAsal": "Throw An Egg Into Space #announcements",
-   "kode": [],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "🎄🎅<a:z_question:1213134641423454259> <a:z_question:1213134641423454259> <a:z_question:1213134641423454259> 🎅🎄 ❄️ <t:1798120800:F> 🎁 <t:1798120800:R> ☃️ Don’t miss out! ❤️",
-   "ai": true
-  },
-  {
-   "id": "1585327654964564121",
-   "waktu": "2026-12-23T16:06:06.907000+00:00",
-   "game": "trench-decay",
-   "platform": "roblox",
-   "server": "TRENCH: DECAY",
-   "url": "https://discord.com/channels/1435354354533273663/1435356607021191370/1585327160820895957",
-   "channelAsal": "TRENCH: DECAY #📢・announcements",
-   "kode": [
-    {
-     "code": "ATRIBUTETOTHEWEST",
-     "reward": "free war bond to get his iconic outfit from The Good, The Bad, and The Ugly",
-     "endsAt": null
-    }
-   ],
-   "gambar": 1,
-   "kanal": "1583839939781599292",
-   "kandidat": [
-    {
-     "kode": "ATRIBUTETOTHEWEST",
-     "status": "aktif"
-    }
-   ],
-   "cuplikan": "@Enlisted Great news! I have seen your polls and have decided to release this update early, today <t:1798070400:f> ! This is so we can all enjoy Christmas and the holidays *(I need a break)*! I hope you join in! It is story rich and super fun! I have codes for the livestream, as ",
-   "ai": true,
-   "gambarSejak": "2026-12-23T16:12:21.647Z",
-   "ocr": {
-    "selesai": true,
-    "versi": 2,
-    "waktu": "2026-12-23T17:25:49.720Z",
-    "gambar": 1,
-    "jejak": [
-     "TRENCH:",
-     "DECAY",
-     "A TRIBUTE TO A LEGEND",
-     "RIP CLINT EASTWOOD",
-     "USE CODE:",
-     "ATRIBUTETOTHEWEST",
-     "GOOD",
-     "BAD",
-     "UGLY"
-    ]
-   }
-  },
-  {
-   "id": "1585337483338588301",
-   "waktu": "2026-12-23T15:58:04.669Z",
-   "game": "steal-an-anime-pack",
-   "platform": "roblox",
-   "server": "Steal an Anime Pack",
-   "url": "https://discord.com/channels/1563463451089571970/1563855180477374484/1585325632311525417",
-   "channelAsal": null,
-   "kode": [],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "Fixing last Zone units damage...",
-   "ai": true
-  },
-  {
-   "id": "1585337537164214423",
-   "waktu": "2026-12-23T16:31:02.689Z",
-   "game": "throw-an-egg-into-space",
-   "platform": "roblox",
-   "server": "Throw An Egg Into Space",
-   "url": "https://discord.com/channels/1576959632059138091/1578367836739477544/1585333928728727693",
-   "channelAsal": null,
-   "kode": [],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "🎄🎅<a:z_question:1213134641423454259> <a:z_question:1213134641423454259> <a:z_question:1213134641423454259> 🎅🎄 ❄️ <t:1798120800:F> 🎁 <t:1798120800:R> ☃️ Don’t miss out! ❤️",
-   "ai": true
-  },
-  {
-   "id": "1585337595276296374",
-   "waktu": "2026-12-23T16:04:09.094Z",
-   "game": "trench-decay",
-   "platform": "roblox",
-   "server": "TRENCH: DECAY",
-   "url": "https://discord.com/channels/1435354354533273663/1435356607021191370/1585327160820895957",
-   "channelAsal": "TRENCH: DECAY #📢・announcements",
-   "kode": [],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "<@&1511906922201350186> Great news! I have seen your polls and have decided to release this update early, today <t:1798070400:f> ! This is so we can all enjoy Christmas and the holidays *(I need a break)*! I hope you join in! It is story rich and super fun! I have codes for the l",
-   "dihapus": true
-  },
-  {
-   "id": "1585341482787807243",
-   "waktu": "2026-12-23T16:57:26.849Z",
-   "game": "roll-for-cars",
-   "platform": "roblox",
-   "server": "Roll for Cars",
-   "url": "https://discord.com/channels/1561382357146144938/1578862621753479369/1585340573177348360",
-   "channelAsal": "Roll for Cars #codes",
-   "kode": [
-    {
-     "code": "ADVENT24",
-     "reward": "2O Mins cash",
-     "endsAt": "2026-12-29T18:30:00.000Z"
-    }
-   ],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "New code **ADVENT24** - 2O Mins cash | expire on: <t:1798569000:s> @everyone",
-   "ai": true
-  },
-  {
-   "id": "1585353363095035976",
-   "waktu": "2026-12-23T17:48:16.203000+00:00",
-   "game": "wuwa",
-   "platform": "mobile",
-   "server": "Wuthering Waves Official",
-   "url": "https://discord.com/channels/963760374543450182/996616891802075146/1585272071129137213",
-   "channelAsal": "Wuthering Waves Official #twitter-feed",
-   "kode": [],
-   "kandidat": [],
-   "cuplikan": "Hello Rovers! **Wuthering_Waves** just posted a new Tweet! <a:ChixiaWave:1092659079207473234> <https://twitter.com/Wuthering_Waves/status/2135661704407036112> Wuthering Waves EP—Anna - \"APPETITE\" is now available on Spotify, Apple Music, and other platforms. A taste of desire. A "
-  },
-  {
-   "id": "1585354183056564285",
-   "waktu": "2026-12-23T17:51:31.697000+00:00",
-   "game": "wuwa",
-   "platform": "mobile",
-   "server": "Wuthering Waves Official",
-   "url": "https://discord.com/channels/963760374543450182/996616891802075146/1585272072643543123",
-   "channelAsal": "Wuthering Waves Official #twitter-feed",
-   "kode": [],
-   "kandidat": [],
-   "cuplikan": "Hello Rovers! **Wuthering_Waves** just posted a new Tweet! <a:ChixiaWave:1092659079207473234> <https://twitter.com/Wuthering_Waves/status/2135676803280728144> Post-Lament Anthropocene: Enemies—Ceto A large Tacet Discord resembling a Glaucoros, but actually a Bioform made up of Re"
-  },
   {
    "id": "1585363589097726207",
    "waktu": "2026-12-23T17:52:54.657Z",
@@ -16557,7 +16408,8 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "Hello Rovers! **Wuthering_Waves** just posted a new Tweet! <a:ChixiaWave:1092659079207473234> <https://twitter.com/Wuthering_Waves/status/2137745428397384088> █ █: █ █ \"I watched the wilderness become a civilization... and myself become who I am.\" — Amethyst Archive&gt;&gt; Movin",
-   "ai": true
+   "ai": true,
+   "dihapus": true
   },
   {
    "id": "1587321513403617465",
@@ -16572,7 +16424,8 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "Hello Rovers! **Wuthering_Waves** just posted a new Tweet! <a:ChixiaWave:1092659079207473234> <https://twitter.com/Wuthering_Waves/status/2137746680133083606> █ █: █ █ — Amethyst Through cords, she unbinds the limits of all things. Through crystals, she inverts and reshapes their",
-   "ai": true
+   "ai": true,
+   "dihapus": true
   },
   {
    "id": "1587321613127389327",
@@ -16583,29 +16436,113 @@
    "url": "https://discord.com/channels/1224197061889757204/1224241003209429084/1587318565604823081",
    "channelAsal": "NTE Global Official #community-events",
    "kode": [],
-   "gambar": 1,
    "kanal": "1584114733475438642",
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "",
-   "gambarSejak": "2026-12-29T04:12:17.725Z",
-   "ocr": {
-    "selesai": true,
-    "versi": 2,
-    "tanpaKode": true,
-    "waktu": "2026-12-29T04:19:08.915Z",
-    "gambar": 1,
-    "jejak": [
-     "NTE",
-     "NEVERNESS T0 EVERNESS",
-     "NITSA",
-     "OUTFIT POPULARITY EVENT",
-     "TELL US YOUR FAVORITE OUTFIT!",
-     "NTER",
-     "NEVERNESS TO EVERNESS",
-     "© Hotta Studio, a Perfect World Company."
-    ]
-   }
+   "dihapus": true
+  },
+  {
+   "id": "1587323239187751003",
+   "waktu": "2026-12-29T04:15:51.262000+00:00",
+   "game": "nte",
+   "platform": "mobile",
+   "server": "NTE Global Official",
+   "url": "https://discord.com/channels/1224197061889757204/1224241003209429084/1587318565604823081",
+   "channelAsal": "NTE Global Official #📰┆community-events",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": ""
+  },
+  {
+   "id": "1587323329390579764",
+   "waktu": "2026-12-29T04:16:12.768000+00:00",
+   "game": "tot",
+   "platform": "mobile",
+   "server": "Tears of Themis Official Server",
+   "url": "https://discord.com/channels/836849831413547019/836849832236154973/1587319630634950747",
+   "channelAsal": "Tears of Themis Official Server #twitter-announcements",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "https://vxtwitter.com/TearsofThemisEN/status/2137760522887991486 Anhui Travel × #TearsOfThemis | \"A Day of Carefree Travel\" Collaboration Special Video Discover a thousand years of Anhui's beauty and heritage by his side! Watch now : https://youtu.be/kD3nmHoJY2A Japanese dubbed v"
+  },
+  {
+   "id": "1587324517162942637",
+   "waktu": "2026-12-29T04:20:55.955000+00:00",
+   "game": "wuwa",
+   "platform": "mobile",
+   "server": "Wuthering Waves Official",
+   "url": "https://discord.com/channels/963760374543450182/996616891802075146/1587316585021055067",
+   "channelAsal": "Wuthering Waves Official #twitter-feed",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "Hello Rovers! **Wuthering_Waves** just posted a new Tweet! <a:ChixiaWave:1092659079207473234> <https://twitter.com/Wuthering_Waves/status/2137746680133083606> █ █: █ █ — Amethyst Through cords, she unbinds the limits of all things. Through crystals, she inverts and reshapes their"
+  },
+  {
+   "id": "1587324707382763633",
+   "waktu": "2026-12-29T04:21:41.307000+00:00",
+   "game": "wuwa",
+   "platform": "mobile",
+   "server": "Wuthering Waves Official",
+   "url": "https://discord.com/channels/963760374543450182/996616891802075146/1587316583431405629",
+   "channelAsal": "Wuthering Waves Official #twitter-feed",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "Hello Rovers! **Wuthering_Waves** just posted a new Tweet! <a:ChixiaWave:1092659079207473234> <https://twitter.com/Wuthering_Waves/status/2137745428397384088> █ █: █ █ \"I watched the wilderness become a civilization... and myself become who I am.\" — Amethyst Archive&gt;&gt; Movin"
+  },
+  {
+   "id": "1587328028080472086",
+   "waktu": "2026-12-29T04:34:30.809Z",
+   "game": "ability-craft",
+   "platform": "roblox",
+   "server": "Ability Craft",
+   "url": "https://discord.com/channels/1574625832016678944/1578182766548492461/1587327934908338197",
+   "channelAsal": "Ability Craft #game-announcements",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "<@&1579718541110935583> added pro servers",
+   "ai": true
+  },
+  {
+   "id": "1587328297271034008",
+   "waktu": "2026-12-29T04:35:43.971Z",
+   "game": "ability-craft",
+   "platform": "roblox",
+   "server": "Ability Craft",
+   "url": "https://discord.com/channels/1574625832016678944/1578182766548492461/1587328241771741245",
+   "channelAsal": "Ability Craft #game-announcements",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "its out btw",
+   "ai": true
+  },
+  {
+   "id": "1587329461488066685",
+   "waktu": "2026-12-29T04:40:34.774000+00:00",
+   "game": "zzz",
+   "platform": "mobile",
+   "server": "Zenless Zone Zero Official",
+   "url": "https://discord.com/channels/951972846152859699/972767979752275988/1587320131409682626",
+   "channelAsal": "Zenless Zone Zero Official #twitter-feed",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "https://vxtwitter.com/ZZZ_EN/status/2137760522804101622 Zenless Zone Zero Lore Teaser Release Announcement The Zenless Zone Zero lore teaser, \"Old Capital Reconstruction Plan,\" will premiere during the Version 3.5 Special Program on December 30. Come tune in to the official lives"
+  },
+  {
+   "id": "1587331939042459658",
+   "waktu": "2026-12-29T04:50:25.469000+00:00",
+   "game": "zzz",
+   "platform": "mobile",
+   "server": "Zenless Zone Zero Official",
+   "url": "https://discord.com/channels/951972846152859699/972767979752275988/1587323850734043257",
+   "channelAsal": "Zenless Zone Zero Official #twitter-feed",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "https://vxtwitter.com/ZZZ_EN/status/2137764295089750207 Happy Birthday Roxy | Clocking Out \"Lady Claret gave me the day off today. I was supposed to deep-clean the annex, but doing absolutely nothing... does feel pretty good.\" \"Lady Claret also said someone would handle all that "
   }
  ]
 }
