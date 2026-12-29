@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T15:14:17.866Z",
+ "updatedAt": "2026-12-29T15:32:02.091Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -7707,6 +7707,41 @@
    }
   ],
   "nikki": [
+   {
+    "id": "1587492762545295524",
+    "waktu": "2026-12-29T15:07:52.447Z",
+    "url": "https://discord.com/channels/1245702850340978751/1248178802643832863/1587487325330342052",
+    "jenis": "jadwal",
+    "sampai": "2027-01-05",
+    "judul": {
+     "id": "Events Ending",
+     "en": "Events Ending"
+    },
+    "isi": {
+     "id": "Beberapa Limited Time Resonance, event, dan shop berakhir pada 5 Januari 2027 pukul 19:49 UTC. Klaim outfit, hadiah, item, dan quest-nya sebelum itu.",
+     "en": "Several Limited Time Resonance outfits, events and shops end on 5 January 2027 at 19:49 UTC. Claim the outfits, rewards, items and quests before then."
+    },
+    "rincian": {
+     "id": [
+      "Resonance: Stars, Once More; A Knock at Her Dawn; Finale of Dreams",
+      "Resonance: A Wind from Within; Night Hidden in the Coffer",
+      "Event: Time to Collect; Ode to Time; Rainbow-Colored Gift; Dreamwoven New Year",
+      "Event: Alison's Travel Shop; Mira Crown Merit Arena Bonus Rewards",
+      "Hadiah: Fun to Play - Limited-time Rewards; Cicia: New Story - Limited-time Rewards",
+      "Shop: Cumulative Rewards; Seasonal Picks; Treasured Gifts; Collector's Letter",
+      "Shop: Pear-Pal Selected; Starlit Shop; Recycle Shop"
+     ],
+     "en": [
+      "Resonance: Stars, Once More; A Knock at Her Dawn; Finale of Dreams",
+      "Resonance: A Wind from Within; Night Hidden in the Coffer",
+      "Events: Time to Collect; Ode to Time; Rainbow-Colored Gift; Dreamwoven New Year",
+      "Events: Alison's Travel Shop; Mira Crown Merit Arena Bonus Rewards",
+      "Rewards: Fun to Play - Limited-time Rewards; Cicia: New Story - Limited-time Rewards",
+      "Shops: Cumulative Rewards; Seasonal Picks; Treasured Gifts; Collector's Letter",
+      "Shops: Pear-Pal Selected; Starlit Shop; Recycle Shop"
+     ]
+    }
+   },
    {
     "id": "1581898769892271479",
     "waktu": "2026-12-14T05:00:57.000Z",
@@ -15558,7 +15593,9 @@
   "1587473957743890493": "49e8d61121a5",
   "1587480210339668009": "8305b82082ef",
   "1587480240673001556": "ac213cfcf65c",
-  "1587486685011120151": "de5f541028e4"
+  "1587486685011120151": "de5f541028e4",
+  "1587488791525072899": "8efbe3b7e91a",
+  "1587492762545295524": "4c83504477bf"
  },
  "grupPada": [
   "2026-12-29T09:13:43.760Z",
