@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T20:07:03.561Z",
+ "updatedAt": "2026-12-29T20:11:59.960Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -4461,6 +4461,44 @@
    }
   ],
   "escape-huss-valley": [
+   {
+    "id": "1587562870072148079",
+    "waktu": "2026-12-29T20:07:04.846Z",
+    "url": "https://discord.com/channels/1551684901907210300/1551691084508307609/1587562623149412615",
+    "jenis": "update",
+    "sampai": "2027-01-05",
+    "judul": {
+     "id": "Limitless and the Iron Blasters",
+     "en": "Limitless and the Iron Blasters"
+    },
+    "isi": {
+     "id": "Dua bundle Mythical baru dengan ability Hollow Purple, Blaster Shot, dan Flight, tersedia sampai 5 Januari. Last Chance Shop membawa kembali bundle dan emote populer selama 3 hari.",
+     "en": "Two new Mythical bundles with the Hollow Purple, Blaster Shot and Flight abilities are available until 5 January. The Last Chance Shop brings back popular bundles and emotes for 3 days."
+    },
+    "rincian": {
+     "id": [
+      "Limitless Bundle: Limitless Hands (Mythical), emote The Chosen One, cutscene hero dan crossing eksklusif, dan 500 gems. Sampai 5 Januari",
+      "Hollow Purple: ability knife untuk Runner dan Chaser. Tahan untuk mengisi, lalu lepas untuk menembak",
+      "Blue dan Red: sebagai Chaser, lepas lebih awal untuk menarik Runner ke arahmu (Blue). Sebagai Runner, lepas lebih awal untuk mendorong Chaser mundur dan jatuh (Red)",
+      "Hollow Purple penuh: isi sampai penuh untuk menembak orb besar. Chaser menarik Runner dan menangkap sampai 2 orang, Runner menarik Chaser dan menjatuhkan mereka",
+      "Iron Blasters Bundle: Iron Blasters (Mythical), emote Suit Up, cutscene hero dan crossing eksklusif, dan 500 gems. Sampai 5 Januari",
+      "Blaster Shot dan Flight: Blaster Shot (Chaser) menembak bolt yang menangkap Runner pertama yang kena, mulai 1 tembakan, tambah 1 tiap 25 detik, maksimal 6. Flight (Runner) terbang selama 3 detik",
+      "Last Chance Shop: bundle Bonker, HUSS HUSS HUSS, Vowbreaker, Soulbinder, Mocking Bow, Basketball, dan Volleyball, serta emote DaBaby Dance, 67, Floss, Ya Ya Ying, dan E Dance Supreme kembali selama 3 hari",
+      "Balance: cooldown Wall Crawl naik dari 30 detik menjadi 40 detik"
+     ],
+     "en": [
+      "Limitless Bundle: Limitless Hands (Mythical), The Chosen One emote, exclusive hero and crossing cutscenes and 500 gems. Until 5 January",
+      "Hollow Purple: a knife ability for both Runners and Chasers. Hold to charge, then let go to fire",
+      "Blue and Red: as a Chaser, let go early to pull Runners toward you (Blue). As a Runner, let go early to knock Chasers back and down (Red)",
+      "Full Hollow Purple: charge all the way to fire a giant orb. As a Chaser it pulls Runners in and catches up to 2 of them, as a Runner it pulls Chasers in and knocks them down",
+      "Iron Blasters Bundle: Iron Blasters (Mythical), Suit Up emote, exclusive hero and crossing cutscenes and 500 gems. Until 5 January",
+      "Blaster Shot and Flight: Blaster Shot (Chaser) fires a bolt that catches the first Runner it hits, starting with 1 shot and gaining another every 25 seconds, up to 6. Flight (Runner) lets you fly for 3 seconds",
+      "Last Chance Shop: the Bonker, HUSS HUSS HUSS, Vowbreaker, Soulbinder, Mocking Bow, Basketball and Volleyball bundles and the DaBaby Dance, 67, Floss, Ya Ya Ying and E Dance Supreme emotes return for 3 days",
+      "Balance: Wall Crawl cooldown increased from 30 seconds to 40 seconds"
+     ]
+    },
+    "besar": true
+   },
    {
     "id": "1586445653217906691",
     "waktu": "2026-12-26T18:07:43.681Z",
@@ -15824,7 +15862,10 @@
   "1587561090999569633": "1316c0f3f7f5",
   "1587560975815784076": "712ccfa105be",
   "1587478054421641140": "00961ca67662",
-  "1587560887991896675": "39f4c5e4681e"
+  "1587560887991896675": "39f4c5e4681e",
+  "1587562870072148079": "56ddb1b49f7c",
+  "1587561926886428876": "ba9f4e098eb1",
+  "1587563505312071824": "b365bfbf41c4"
  },
  "grupPada": [
   "2026-12-29T09:13:43.760Z",
