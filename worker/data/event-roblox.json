@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T02:48:33.473Z",
+ "updatedAt": "2026-12-29T03:14:46.311Z",
  "v": 1,
  "jadwal": {
   "1-anime-speed": [
@@ -568,6 +568,14 @@
     "akhir": "2027-01-02T20:15:24.350Z"
    }
   ],
+  "build-a-mech": [
+   {
+    "id": "9063046111771624074",
+    "judul": "SECRET BUNKER",
+    "mulai": "2026-12-31T23:30:12.514Z",
+    "akhir": "2027-01-09T00:17:12.514Z"
+   }
+  ],
   "build-a-mosque": [
    {
     "id": "4410497733151031921",
@@ -1028,14 +1036,6 @@
     "judul": "UPDATE 10 + ADMIN ABUSE",
     "mulai": "2027-01-03T12:30:45.453Z",
     "akhir": "2027-01-10T16:30:45.453Z"
-   }
-  ],
-  "drag-drive-simulator": [
-   {
-    "id": "6710460391507493464",
-    "judul": "XMAS NEW YEAR EVENT!",
-    "mulai": "2026-12-29T03:00:23.972Z",
-    "akhir": "2027-01-31T05:00:23.972Z"
    }
   ],
   "dragon-adventures": [
@@ -1668,6 +1668,14 @@
     "judul": "Winter update pt 2",
     "mulai": "2026-12-29T23:00:58.625Z",
     "akhir": "2027-01-02T04:00:58.625Z"
+   }
+  ],
+  "mud-fishing": [
+   {
+    "id": "8262811642868400915",
+    "judul": "UPDATE 2",
+    "mulai": "2027-01-02T17:00:14.356Z",
+    "akhir": "2027-01-02T18:00:14.356Z"
    }
   ],
   "mugen": [
@@ -2404,6 +2412,14 @@
     "judul": "Barcelona 2015 MSN",
     "mulai": "2027-01-02T20:00:59.050Z",
     "akhir": "2027-01-02T21:00:59.050Z"
+   }
+  ],
+  "something-evil-will-happen": [
+   {
+    "id": "3510371597106151989",
+    "judul": "THE BITTER WINTER",
+    "mulai": "2026-12-31T17:03:50.530Z",
+    "akhir": "2027-01-31T17:03:50.530Z"
    }
   ],
   "sonic-speed-simulator": [
@@ -4163,6 +4179,12 @@
    }
   ],
   "drag-drive-simulator": [
+   {
+    "id": "6710460391507493464",
+    "judul": "XMAS NEW YEAR EVENT!",
+    "mulai": "2026-12-29T03:00:23.972Z",
+    "akhir": "2027-01-31T05:00:23.972Z"
+   },
    {
     "id": "5047671472062071377",
     "judul": "BIG UPDATE V1.2.1!",

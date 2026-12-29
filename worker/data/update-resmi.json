@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T03:11:49.380Z",
+ "updatedAt": "2026-12-29T03:14:46.299Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -6627,6 +6627,22 @@
     "isi": {
      "id": "Update kecil ini menambahkan 2 Jaeger baru, QOL baru, serta perbaikan sejumlah bug.",
      "en": "This small update adds 2 new Jaeger, new QOL changes and fixes for some bugs."
+    }
+   }
+  ],
+  "mud-fishing": [
+   {
+    "id": "1586447448405617764",
+    "waktu": "2026-12-26T18:15:46.468Z",
+    "url": "https://www.roblox.com/events/5609353199722037876",
+    "jenis": "update",
+    "judul": {
+     "id": "Update 1: New Islands, New Drink, dan 5 New Fishes",
+     "en": "Update 1: New Islands, a New Drink and 5 New Fishes"
+    },
+    "isi": {
+     "id": "Update pertama Mud Fishing membawa New Islands dan New Drink, ditambah 5 New Fishes serta 3 Exclusive Event.",
+     "en": "The first Mud Fishing update brings New Islands and a New Drink, plus 5 New Fishes and 3 Exclusive Events."
     }
    }
   ],
@@ -14813,7 +14829,8 @@
   "1587303977819701511": "8f3afb75e6ce",
   "1587303513669632021": "45f1a7abd059",
   "1587303571827990543": "ba76d2025bb9",
-  "1587303451535212688": "e9aa18b0da27"
+  "1587303451535212688": "e9aa18b0da27",
+  "1586447448405617764": "a0bd03cd9151"
  },
  "grupPada": [
   "2026-12-28T08:28:39.491Z",

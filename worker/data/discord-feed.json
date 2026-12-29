@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T02:42:32.780Z",
+ "updatedAt": "2026-12-29T03:01:05.923Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -29,11 +29,11 @@
   "1583056298260439101": "1586611602621333596",
   "1583072703068373043": "1586931131826045123",
   "1583100724567609525": "1584285119391338707",
-  "1583708059933614231": "1586945957411692577",
+  "1583708059933614231": "1587303977819701511",
   "1583710403215630387": "1587295398425403520",
   "1583839939781599292": "1587168995088539821",
   "1584088213268594859": "1587267774734925869",
-  "1584114733475438642": "1587298816732962856",
+  "1584114733475438642": "1587303571827990543",
   "1584467313623699549": "1586294402022641778",
   "1584487925129805874": "1587070129219305533",
   "1584636479571886150": "1587044819010592819",
@@ -44,77 +44,6 @@
   "1587042077743775836": "1587042139823669250"
  },
  "pesan": [
-  {
-   "id": "1585294299589902346",
-   "waktu": "2026-12-23T13:48:27.295Z",
-   "game": "native-southerner",
-   "platform": "roblox",
-   "server": "คนใต้เนทีฟ",
-   "url": "https://discord.com/channels/1570993525959565333/1576843229330935899/1585293011640918076",
-   "channelAsal": "คนใต้เนทีฟ #codes-kode",
-   "kode": [
-    {
-     "code": "THX50M",
-     "reward": "2 food coupons + 2 drink coupons + 2 Sea & 2 Land ×2 cards (1h each) + 10 auto-fishing tickets (1h each) + 1-day party speaker and Angkot rentals + 10 bail cards",
-     "endsAt": "2027-01-06T13:48:27.295Z"
-    }
-   ],
-   "kuota": 3,
-   "kuotaJumlah": 200000,
-   "bahasa": "th",
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [
-    {
-     "kode": "THX50M",
-     "status": "aktif"
-    }
-   ],
-   "cuplikan": "## 🎉 50 ล้านครั้งแล้ว เล่นกันโหดเกิ๊นนนนน ❤️ 🌴 จากเกมเล็ก ๆ ที่พวกเราตั้งใจทำ จนวันนี้ **คนใต้เนทีฟ** มียอดเข้าเล่นทะลุ **50,000,000 ครั้ง** แล้ว! ขอบคุณทุกคนที่อยู่ด้วยกันมาตั้งแต่วันแรก ทั้งคนที่เพิ่งเข้ามาเล่นและคนที่อยู่ด้วยกันมาตั้งแต่เบต้า ถ้าไม่มีทุกคนก็คงมาไม่ถึงวันนี้ ",
-   "ai": true
-  },
-  {
-   "id": "1585297650612174958",
-   "waktu": "2026-12-23T14:03:10.155Z",
-   "game": "wuwa",
-   "platform": "mobile",
-   "server": "Wuthering Waves Official",
-   "url": "https://discord.com/channels/963760374543450182/966212301747261452/1585296714624139274",
-   "channelAsal": "Wuthering Waves Official #server-updates",
-   "kode": [],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "**Version 3.8 [Lilies in a Dying Dream] Strategy Guide Creation Event Concludes** Greetings, Rovers! The Version 3.8 [Lilies in a Dying Dream] Strategy Guide Creation Event has officially come to a close. Don't forget to head over to our <#1288814778139017237> channel - [ 3.8 [Li",
-   "ai": true
-  },
-  {
-   "id": "1585304124927254719",
-   "waktu": "2026-12-23T14:32:36.909000+00:00",
-   "game": "wos",
-   "platform": "mobile",
-   "server": "Whiteout Survival",
-   "url": "https://discord.com/channels/973157270554804264/973163367118282802/1585290369334255638",
-   "channelAsal": "Whiteout Survival #📱social_media_feed",
-   "kode": [],
-   "kandidat": [],
-   "cuplikan": "@here There is a new post on Facebook: https://www.facebook.com/photo.php?fbid=1168130042497793&set=a.244977714813035&type=3 Wish upon a star and let ‘Starlight Dreamer’ light up your Christmas! 🌟🎄✨ ======================= Wish upon a star and let ‘Starlight Dreamer’ light up y"
-  },
-  {
-   "id": "1585310583366877235",
-   "waktu": "2026-12-23T14:48:29.480Z",
-   "game": "snipe-for-animals",
-   "platform": "roblox",
-   "server": "Snipe For Animals",
-   "url": "https://discord.com/channels/1573670144268574863/1573674630286151742/1585308120299737203",
-   "channelAsal": "Snipe For Animals #sub-announcements",
-   "kode": [],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "The Frost Giant King Mystery in Subzero is now around 3× as rare and earns more than a Frost Hydra! All previously caught ones will become exclusive Legacy Frost Kings with their original earnings!",
-   "ai": true
-  },
   {
    "id": "1585310744101257248",
    "waktu": "2026-12-23T14:44:09.289Z",
@@ -16608,7 +16537,65 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "Greetings adventurers, We will be carrying out regular maintenance from 5:00 AM to 5:15 AM (Server Time) 29th December. During this time you will not be able to access the game. Apologies for any inconvenience. To keep your account safe, please log out in advance to avoid unneces",
+   "ai": true,
+   "dihapus": true
+  },
+  {
+   "id": "1587303451535212688",
+   "waktu": "2026-12-29T02:42:56.968Z",
+   "game": "bloxfruits",
+   "platform": "roblox",
+   "server": "Blox Fruits",
+   "url": "https://discord.com/channels/586704051148816385/586709988978851841/1587299858903990406",
+   "channelAsal": "Blox Fruits #game-updates",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "**NEW SERVERS** 🔁 **Trading & Joining** * Fixed players being locked out of trading with \"Your data is still saving\" * Fruits the other player has no room for are now refused when you add them, instead of failing the trade at the end * The team menu opens sooner, and you no long",
    "ai": true
+  },
+  {
+   "id": "1587303513669632021",
+   "waktu": "2026-12-29T02:44:27.303Z",
+   "game": "half-punch",
+   "platform": "roblox",
+   "server": "Half Punch",
+   "url": "https://discord.com/channels/1579919080624754788/1585784820246782042/1587300237796577395",
+   "channelAsal": null,
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "Noob To Max With NO ROBUX In HALF PUNCH https://youtu.be/SkGEE2u1Ea4 Noob To Max With NO ROBUX In HALF PUNCH I went from a noob account to a max level pro in half punch by spending no robux, you can use this as a half punch guide if you want to. I show how to max your upgrades in",
+   "ai": true
+  },
+  {
+   "id": "1587303571827990543",
+   "waktu": "2026-12-29T02:56:59.864Z",
+   "game": "the-phone",
+   "platform": "roblox",
+   "server": "Zynapse Studio",
+   "url": "https://discord.com/channels/1531160030081191958/1569594057108226089/1587303394266325053",
+   "channelAsal": "Zynapse Studio #announcements",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "@everyone THE PHONE Season 2 Trailer dropping at Tonight <t:1798524000:s>",
+   "ai": true
+  },
+  {
+   "id": "1587303977819701511",
+   "waktu": "2026-12-29T02:59:18.994000+00:00",
+   "game": "tlon",
+   "platform": "mobile",
+   "server": "The Legend of Neverland Global",
+   "url": "https://discord.com/channels/961211379472293908/961485134010408980/1587289073091874837",
+   "channelAsal": "The Legend of Neverland Global #🔔important",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "Greetings adventurers, We will be carrying out regular maintenance from 5:00 AM to 5:15 AM (Server Time) 29th December. During this time you will not be able to access the game. Apologies for any inconvenience. To keep your account safe, please log out in advance to avoid unneces"
   }
  ]
 }
