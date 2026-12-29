@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T18:57:14.736Z",
+ "updatedAt": "2026-12-29T19:06:39.714Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -9848,6 +9848,22 @@
     }
    }
   ],
+  "roburbia": [
+   {
+    "id": "1587545914107924879",
+    "waktu": "2026-12-29T19:00:41.100Z",
+    "url": "https://www.roblox.com/events/5423072317085451007",
+    "jenis": "update",
+    "judul": {
+     "id": "The Hospital Update: Hospital dibuka, karakter bisa sakit",
+     "en": "The Hospital Update: the Hospital opens and characters can get sick"
+    },
+    "isi": {
+     "id": "Kamu bisa bekerja dari Intern hingga Chief of Medicine. Kamu, babies, dan toddlers bisa sakit, dengan frekuensi yang bisa diatur atau dimatikan di Settings. Ada juga butik baru, Rosamora.",
+     "en": "You can work your way from Intern to Chief of Medicine. You, your babies and toddlers can get sick; change how often or turn it off in Settings. There's also a new boutique, Rosamora."
+    }
+   }
+  ],
   "rocitizens": [
    {
     "id": "1583903211503478064",
@@ -15718,7 +15734,9 @@
   "1586775667507214076": "42a843f381ff",
   "1587534186376601822": "4021c7802581",
   "1587536291673800775": "408717378a33",
-  "1587536503855120426": "af01caac7e39"
+  "1587536503855120426": "af01caac7e39",
+  "1587545758600198502": "692ced52532c",
+  "1587545914107924879": "6f429ae15eb9"
  },
  "grupPada": [
   "2026-12-29T09:13:43.760Z",
