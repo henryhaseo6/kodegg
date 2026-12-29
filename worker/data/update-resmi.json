@@ -4329,6 +4329,21 @@
     "besar": true
    },
    {
+    "id": "1585794320886996319",
+    "waktu": "2026-12-24T23:00:28.733Z",
+    "url": "https://www.roblox.com/events/838533241855148631",
+    "jenis": "event",
+    "sampai": "2026-12-31",
+    "judul": {
+     "id": "Gifting Season",
+     "en": "Gifting Season"
+    },
+    "isi": {
+     "id": "Semua gamepass kembali tersedia sementara selama satu minggu. Gamepass bisa dibeli sendiri atau dihadiahkan ke pemain lain.",
+     "en": "All gamepasses are back temporarily for one week. You can buy any gamepass for yourself or gift it to other players."
+    }
+   },
+   {
     "id": "1585149766306631721",
     "waktu": "2026-12-23T03:46:47.983Z",
     "url": "https://discord.com/channels/796246474589470761/1352060296583184525/1585141600151928958",
@@ -4354,21 +4369,6 @@
     "isi": {
      "id": "Lebih dari 60 kosmetik bertema musim dingin, 7+ map Winter, dan quest baru untuk item eksotis. Gamepass kembali ke Evade pada 25 Desember.",
      "en": "More than 60 winter-themed cosmetics, 7+ Winter maps, and new quests for exotic items. Gamepasses return to Evade on 25 December."
-    }
-   },
-   {
-    "id": "1585794320886996319",
-    "waktu": "2021-05-02T21:51:44.052Z",
-    "url": "https://www.roblox.com/events/838533241855148631",
-    "jenis": "event",
-    "sampai": "2026-12-31",
-    "judul": {
-     "id": "Gifting Season",
-     "en": "Gifting Season"
-    },
-    "isi": {
-     "id": "Semua gamepass kembali tersedia sementara selama satu minggu. Gamepass bisa dibeli sendiri atau dihadiahkan ke pemain lain.",
-     "en": "All gamepasses are back temporarily for one week. You can buy any gamepass for yourself or gift it to other players."
     }
    }
   ],
@@ -6850,6 +6850,31 @@
   ],
   "murderers-vs-sheriffs": [
    {
+    "id": "1586488854717354782",
+    "waktu": "2026-12-26T21:00:18.502Z",
+    "url": "https://www.roblox.com/events/1565478778285720171",
+    "jenis": "event",
+    "sampai": "2027-01-02",
+    "judul": {
+     "id": "Aurora Bundle",
+     "en": "Aurora Bundle"
+    },
+    "isi": {
+     "id": "Aurora Bundle tersedia untuk waktu terbatas, dan pemain yang masuk game 26 Desember sampai 2 Januari 2027 mendapat Free Gift.",
+     "en": "The Aurora Bundle is available for a limited time, and players who join the game from 26 December to 2 January 2027 get a Free Gift."
+    },
+    "rincian": {
+     "id": [
+      "Isi bundle: Aurora's Wish Knife, Aurora's Whisper Gun, dan Aurora Effect",
+      "Free Gift: masuk ke game antara 26 Desember dan 2 Januari 2027 untuk mengklaimnya"
+     ],
+     "en": [
+      "Bundle contents: Aurora's Wish Knife, Aurora's Whisper Gun and Aurora Effect",
+      "Free Gift: join the game between 26 December and 2 January 2027 to claim it"
+     ]
+    }
+   },
+   {
     "id": "1586474005693730959",
     "waktu": "2026-12-26T19:37:05.783Z",
     "url": "https://discord.com/channels/1292354248213925918/1292508108316217467/1586467913735610389",
@@ -6903,34 +6928,25 @@
      "id": "Mode Elfection, versi Natal dari Infection, berjalan selama 3 minggu dengan 10 tingkat hadiah quest. Paket Squishies terbatas berisi Squishot Gun, Squishsplitter Axe, dan Squishy Death Effect.",
      "en": "Elfection, a festive twist on Infection, runs for 3 weeks with 10 tiers of quest rewards. The limited Squishy bundle includes the Squishot Gun, Squishsplitter Axe, and Squishy Death Effect."
     }
-   },
-   {
-    "id": "1586488854717354782",
-    "waktu": "2026-10-29T21:33:45.932Z",
-    "url": "https://www.roblox.com/events/1565478778285720171",
-    "jenis": "event",
-    "sampai": "2027-01-02",
-    "judul": {
-     "id": "Aurora Bundle",
-     "en": "Aurora Bundle"
-    },
-    "isi": {
-     "id": "Aurora Bundle tersedia untuk waktu terbatas, dan pemain yang masuk game 26 Desember sampai 2 Januari 2027 mendapat Free Gift.",
-     "en": "The Aurora Bundle is available for a limited time, and players who join the game from 26 December to 2 January 2027 get a Free Gift."
-    },
-    "rincian": {
-     "id": [
-      "Isi bundle: Aurora's Wish Knife, Aurora's Whisper Gun, dan Aurora Effect",
-      "Free Gift: masuk ke game antara 26 Desember dan 2 Januari 2027 untuk mengklaimnya"
-     ],
-     "en": [
-      "Bundle contents: Aurora's Wish Knife, Aurora's Whisper Gun and Aurora Effect",
-      "Free Gift: join the game between 26 December and 2 January 2027 to claim it"
-     ]
-    }
    }
   ],
   "my-avatar": [
+   {
+    "id": "1585809319876738115",
+    "waktu": "2026-12-25T00:00:04.771Z",
+    "url": "https://www.roblox.com/events/923648386473787971",
+    "jenis": "event",
+    "sampai": "2027-01-01",
+    "judul": {
+     "id": "New Year Outfit Contest",
+     "en": "New Year Outfit Contest"
+    },
+    "isi": {
+     "id": "Ikutkan outfit musim dingin terbaikmu ke lomba. 2.500 outfit dengan favorit terbanyak di akhir event mendapat Points untuk menukar satu UGC gratis di point store.",
+     "en": "Enter your best winter outfits into the contest. The 2,500 most favourited outfits at the end of the event earn Points to claim a free UGC of their choice from the point store."
+    },
+    "besar": true
+   },
    {
     "id": "1585706631856005270",
     "waktu": "2026-12-24T16:23:02.955Z",
@@ -6956,22 +6972,6 @@
       "Replaces: this perk replaces the mystery christmas gift"
      ]
     }
-   },
-   {
-    "id": "1585809319876738115",
-    "waktu": "2021-12-23T18:48:55.892Z",
-    "url": "https://www.roblox.com/events/923648386473787971",
-    "jenis": "event",
-    "sampai": "2027-01-01",
-    "judul": {
-     "id": "New Year Outfit Contest",
-     "en": "New Year Outfit Contest"
-    },
-    "isi": {
-     "id": "Ikutkan outfit musim dingin terbaikmu ke lomba. 2.500 outfit dengan favorit terbanyak di akhir event mendapat Points untuk menukar satu UGC gratis di point store.",
-     "en": "Enter your best winter outfits into the contest. The 2,500 most favourited outfits at the end of the event earn Points to claim a free UGC of their choice from the point store."
-    },
-    "besar": true
    }
   ],
   "my-jail-cell": [
@@ -7771,6 +7771,35 @@
     "besar": true
    },
    {
+    "id": "1586428379136378635",
+    "waktu": "2026-12-26T17:00:00.000Z",
+    "url": "https://www.roblox.com/events/1339389460804141716",
+    "jenis": "update",
+    "judul": {
+     "id": "PSX Classic: Christmas Part 2",
+     "en": "PSX Classic: Christmas Part 2"
+    },
+    "isi": {
+     "id": "Christmas Part 2 hadir di PSX Classic, dengan CANDY CANES di Spawn, QUESTS, SLEIGH, dan GINGERBREAD CHEST.",
+     "en": "Christmas Part 2 is in PSX Classic, with CANDY CANES at Spawn, QUESTS, a SLEIGH and a GINGERBREAD CHEST."
+    },
+    "rincian": {
+     "id": [
+      "Spawn: CANDY CANES ada di seluruh area Spawn",
+      "Quest: selesaikan QUESTS untuk naik SLEIGH",
+      "GINGERBREAD CHEST: ada isinya yang belum diumumkan",
+      "Papan peringkat: juara teratas mendapat TITANIC"
+     ],
+     "en": [
+      "Spawn: CANDY CANES are all over Spawn",
+      "Quests: finish the QUESTS to ride the SLEIGH",
+      "GINGERBREAD CHEST: its contents were not announced",
+      "Leaderboard: the top player gets a TITANIC"
+     ]
+    },
+    "besar": true
+   },
+   {
     "id": "1585899896832758866",
     "waktu": "2026-12-25T06:00:00.000Z",
     "url": "https://www.roblox.com/events/3164742402407793314",
@@ -7812,35 +7841,6 @@
      "id": "Event Natal memberi hadiah gratis dari SANTA, akses ke SANTA'S WORKSHOP, luck RAINBOW, MEGA PRESENT untuk seluruh server, dan dekorasi pohon. Login pada CHRISTMAS DAY juga memberi hadiah gratis.",
      "en": "The Christmas event offers free gifts from SANTA, access to SANTA'S WORKSHOP, RAINBOW luck, a MEGA PRESENT for the whole server, and tree decorating. Logging in on CHRISTMAS DAY also gives a free gift."
     }
-   },
-   {
-    "id": "1586428379136378635",
-    "waktu": "2025-02-13T00:15:32.108Z",
-    "url": "https://www.roblox.com/events/1339389460804141716",
-    "jenis": "update",
-    "judul": {
-     "id": "PSX Classic: Christmas Part 2",
-     "en": "PSX Classic: Christmas Part 2"
-    },
-    "isi": {
-     "id": "Christmas Part 2 hadir di PSX Classic, dengan CANDY CANES di Spawn, QUESTS, SLEIGH, dan GINGERBREAD CHEST.",
-     "en": "Christmas Part 2 is in PSX Classic, with CANDY CANES at Spawn, QUESTS, a SLEIGH and a GINGERBREAD CHEST."
-    },
-    "rincian": {
-     "id": [
-      "Spawn: CANDY CANES ada di seluruh area Spawn",
-      "Quest: selesaikan QUESTS untuk naik SLEIGH",
-      "GINGERBREAD CHEST: ada isinya yang belum diumumkan",
-      "Papan peringkat: juara teratas mendapat TITANIC"
-     ],
-     "en": [
-      "Spawn: CANDY CANES are all over Spawn",
-      "Quests: finish the QUESTS to ride the SLEIGH",
-      "GINGERBREAD CHEST: its contents were not announced",
-      "Leaderboard: the top player gets a TITANIC"
-     ]
-    },
-    "besar": true
    }
   ],
   "phonk-slap": [
@@ -12563,37 +12563,6 @@
      "id": "TIMESKIP KYAMO dan TIMESKIP HINTO kembali dan bisa didapat sebelum 23 Desember. Luck diperpanjang selama Natal.",
      "en": "TIMESKIP KYAMO and TIMESKIP HINTO are back and can be obtained before December 23rd. Luck is extended all Christmas long."
     }
-   },
-   {
-    "id": "1587168452748342457",
-    "waktu": "2018-07-25T04:33:58.956Z",
-    "url": "https://www.roblox.com/events/471535563126735406",
-    "jenis": "event",
-    "sampai": "2026-12-28",
-    "judul": {
-     "id": "Christmas Gift Chances Boosted",
-     "en": "Christmas Gift Chances Boosted"
-    },
-    "isi": {
-     "id": "Peluang hadiah Christmas di match Ranked dan Ice Fishing naik, dengan hadiah sampai 100 Lucky Style Spins.",
-     "en": "Christmas Gift chances in Ranked and Ice Fishing matches are boosted, with rewards of up to 100 Lucky Style Spins."
-    },
-    "rincian": {
-     "id": [
-      "Match: selesaikan match Ranked atau Ice Fishing, dan kalau elf atau Santa muncul, semua pemain di match itu mendapat hadiahnya, menang atau kalah",
-      "Small Elf Sack: 1 Lucky Style Spin",
-      "Large Elf Sack: 5 Lucky Style Spins",
-      "Santa's Gift: 100 Lucky Style Spins",
-      "Hadiah: dibuka lewat Inventory, halaman Misc"
-     ],
-     "en": [
-      "Match: finish a Ranked or Ice Fishing match, and if the elves or Santa show up, everyone in the match gets the gift, win or lose",
-      "Small Elf Sack: 1 Lucky Style Spin",
-      "Large Elf Sack: 5 Lucky Style Spins",
-      "Santa's Gift: 100 Lucky Style Spins",
-      "Gifts: open them in Inventory, on the Misc page"
-     ]
-    }
    }
   ],
   "vox-seas": [
@@ -13579,7 +13548,6 @@
   "1585169639082692631": "214dcc238006",
   "1585168081397874901": "dac288a54f6a",
   "1585167947532476429": "c3cd92b33f7b",
-  "1585054503743828594": "83d5330cc3dc",
   "1585181647211601976": "dcfb8bfbe55d",
   "1585185481644179487": "f8fc6101100e",
   "1585188157727711364": "09cac1cf10d8",
@@ -13597,7 +13565,6 @@
   "1585224770088341505": "d81848b511c4",
   "1585227067086209025": "3415d98575fe",
   "1585229672923398147": "021d47f16cb8",
-  "1585212942365114834": "249a6b042bbf",
   "1585233858532745217": "0c2d2b6ac40c",
   "1585242177745723473": "f02c3abeb4ad",
   "1585242208783696026": "5d5f41412ded",
@@ -13644,7 +13611,6 @@
   "1585335080686562119": "3d49285d51ab",
   "1585333721148481049": "78082bbfe7aa",
   "1585341365330742184": "8f049dfacb0d",
-  "1585341255435941594": "891fa135dfcc",
   "1585341215540173050": "4d38e981dc50",
   "1585341482787807243": "a7acf4c62598",
   "1585346631585331407": "6612a94f47ff",
@@ -13654,7 +13620,6 @@
   "1585363864781788850": "9e40ea144c00",
   "1585371483654760295": "391d0020e046",
   "1585386568645458834": "042f7d5aff67",
-  "1585386573044828417": "760502d13dc1",
   "1585386579022112983": "9db935357d8b",
   "1585386756055144716": "f5b8d5c0d865",
   "1585386542854907024": "796890ee6f4f",
@@ -13670,15 +13635,12 @@
   "1585401629552345421": "456e4638fdf7",
   "1585404224735332356": "cea1931933fb",
   "1585399276740548934": "c633c1ee3292",
-  "1585397695828010823": "3b7dfd3b6b59",
   "1585326194067835459": "a936eb084cfb",
   "1585326116045588492": "f451b15e6a96",
   "1585083434870476187": "c438dc2066be",
   "1584358526234057112": "b546864cacb3",
-  "1585416713011611334": "39ec4c7ae75d",
   "1585416948215723685": "0f110aa5ccd0",
   "1584721028569908610": "520bb69e4099",
-  "1585416803445058900": "f5d166a4b0e1",
   "1585416898555031025": "5b066b6cb1a5",
   "1585416758465710625": "4c673b0712b7",
   "1585431812506060572": "299b0e5ae712",
@@ -13728,13 +13690,11 @@
   "1585552099301654609": "277f183d18a2",
   "1585553174138191993": "3e7ca7529315",
   "1585567847689305170": "5d1301d3eeb4",
-  "1585463369589164938": "93eb67a83a0c",
   "1585462078696295547": "b47a813aba5f",
   "1585569841538932872": "bdb06c049789",
   "1585583422703800422": "bc2333c4b5a5",
   "1585584531400822866": "aeb32445523c",
   "1585585315681275994": "eee435d8dcfd",
-  "1585341342497534920": "b145e64e3021",
   "1585582837796112086": "62598926dc9f",
   "1585587607809826917": "f4dd1e5ce035",
   "1585592602500145155": "baafccdd0323",
@@ -13777,7 +13737,6 @@
   "1585642778870808647": "0b67fa5bcee1",
   "1585643432045576371": "ce43ff773419",
   "1585648413708390513": "16b221195c1d",
-  "1585647075847062161": "f219fc2ad7fe",
   "1585648544805691617": "5fe1c9d3ee0b",
   "1585648577022271630": "d37964b4dadf",
   "1585648607753797643": "4fa9433a30b2",
@@ -13807,7 +13766,6 @@
   "1585547677369074583": "51bbfa4c45d7",
   "1585673463895729619": "d22dc55bb06e",
   "1585595415125089744": "05edb14fb37a",
-  "1585672306075619914": "92712a758710",
   "1585665854669255431": "05e4a9305fbe",
   "1585682304607719425": "daf8c768135c",
   "1585682334009786399": "4f0808e9ff7f",
@@ -13903,7 +13861,6 @@
   "1585756509168990440": "3327234fcfc3",
   "1585756605197932994": "4fb656f76e29",
   "1585764247185569015": "59411a88f941",
-  "1585779128567908508": "1431be610187",
   "1585767881114503423": "2e9d5c704562",
   "1585703710687116340": "08d9ee498080",
   "1585789835866669057": "4c88d0b50667",
@@ -13929,7 +13886,6 @@
   "1585816901261795615": "4de4f034ee44",
   "1585830148438098071": "952d2bc74df2",
   "1585837882508054639": "f27f226e444c",
-  "1585798552809077543": "7202245c5470",
   "1585811993100284945": "7c31ae92e3b6",
   "1585839646326723135": "f573d64672ee",
   "1585838853615517766": "69b16d9f477a",
@@ -14128,7 +14084,6 @@
   "1586035931918523743": "23318e39b212",
   "1586035904382972035": "2b863ab1abc2",
   "1586041386044498011": "3db7ea9fb857",
-  "1586051075079729416": "a8ff5bd6c407",
   "1586051080063373662": "1136fec5ad83",
   "1586050891776526014": "d497e2dd3fa0",
   "1586050891776875123": "3c9d423f80d6",
@@ -14159,8 +14114,6 @@
   "1586058679680140914": "b4eabf0aad5c",
   "1586066065568585701": "687cbc07859e",
   "1586066032660671258": "5b3046816bad",
-  "1586066070300064520": "21e346c18424",
-  "1586066187471726270": "68903de12cae",
   "1586066210855505439": "0339a64a2df7",
   "1586066188659123584": "6ec805f55410",
   "1586066116353367191": "45d2f5f2a43d",
@@ -14204,7 +14157,6 @@
   "1586105710327103630": "55b712185a57",
   "1586111342639758782": "c1c743dfe49d",
   "1586111526895751181": "d2a8453dc3b6",
-  "1586111313527390035": "abc59140f310",
   "1586111527152178501": "35e32550129e",
   "1586111521003140787": "f2ad4b90f6e1",
   "1586111394510655148": "12696c536964",
@@ -14364,7 +14316,6 @@
   "1586398356283645809": "5dc8c271b6c9",
   "1586398239320957636": "104d06613858",
   "1586413279641938685": "0322ba9c316f",
-  "1586050988757558299": "e11d1c4cefac",
   "1586413309530386670": "cb4b4c858658",
   "1586413359988308531": "b2b62c2c6586",
   "1586413451499931663": "1cfb4f6b1900",
@@ -14417,7 +14368,6 @@
   "1586444299229470790": "a783df47b2bd",
   "1586444992195469343": "913751ef78f5",
   "1586445052551364670": "0bdbc9ada26c",
-  "1586443478631329740": "31d129a13f36",
   "1586443645194857484": "9f7ddcbd554d",
   "1586443568275748486": "9f5fbf82bdd4",
   "1586443597350823471": "36666116c7ae",
@@ -14446,7 +14396,6 @@
   "1586473782376255148": "12696c536964",
   "1586473737820662998": "2bfef549723d",
   "1586473862370168986": "23ea3e58f723",
-  "1586473813100249573": "c4defec391cf",
   "1586473773673808703": "6cc5a6733591",
   "1586428437488122885": "71e7cb1a6848",
   "1586473718195507106": "861311ae515d",
@@ -14477,7 +14426,6 @@
   "1586504058615958441": "645c3d726c3e",
   "1586504065725421870": "1d9d8efd75db",
   "1586496452896356044": "d02a857f8cd3",
-  "1586066001769582980": "b4ef59811cc6",
   "1586496326861760847": "768af8d23ec2",
   "1586519217786749088": "eb66581a0b19",
   "1586066029040269254": "3fea160f867a",
@@ -14517,7 +14465,6 @@
   "1586579446658508062": "c10edf30ca1e",
   "1586582905902071951": "84a4805f8c46",
   "1586584021507375127": "11f42ba88da4",
-  "1586458590922384338": "4b3ba91ffd90",
   "1586596410478960641": "3fd7e32c0199",
   "1586596512367120387": "e471b52b92a1",
   "1586596323250151529": "5d4cd84e0315",
@@ -14570,7 +14517,6 @@
   "1586715497205036284": "82f472df2db1",
   "1586715499721442520": "d838c5e8825a",
   "1586715320335251169": "1990d3d12d1b",
-  "1586715275380822308": "6ddf18582154",
   "1586714740892110992": "5732b8d8ec70",
   "1586716547894870124": "8479f43849c7",
   "1586718184713625631": "b888760eef95",
@@ -14596,7 +14542,6 @@
   "1586775911217824444": "65491d64a156",
   "1586698408428137704": "ff0661a1c926",
   "1586775738412279522": "4edb940503bd",
-  "1586775667507214076": "42a843f381ff",
   "1586774338634260602": "d303d6817fe1",
   "1586778409592606304": "07b4256acdef",
   "1586735419885081097": "82b138bd5419",
@@ -14634,9 +14579,7 @@
   "1586798054580082916": "a645a793676b",
   "1586897753898881140": "e4351993ded4",
   "1586896648599284697": "3af2b618e1a5",
-  "1585703812613517658": "f37033de205e",
   "1586909465905467433": "96617c9a2fa3",
-  "1586911600580000102": "d230b9af882e",
   "1585287288202880296": "883a6d154d36",
   "1586760930447505497": "25344eda5ec5",
   "1586821068071740528": "d8b09ece26d7",
@@ -14814,7 +14757,6 @@
   "1587082015780372571": "9bf65f790dbb",
   "1587083219612733594": "bad417b195cb",
   "1587085144739553291": "009f777d43fb",
-  "1587085299694819090": "827c7b7db42e",
   "1587094950162468918": "8f642b655e2e",
   "1587093163108081746": "e5c215b96cd3",
   "1587102449250869401": "ca9f201a6e1f",
@@ -14838,11 +14780,9 @@
   "1587165785841991782": "d128edff7c16",
   "1587168995088539821": "7a104fd0f39a",
   "1587168452748342457": "d5d1a3dd7dd5",
-  "1587172613372597302": "f8ac73383858",
   "1587180705723711754": "9dc39fd37a15",
   "1587183506923449798": "aa5902e34103",
   "1586189231410178864": "3871f8aaba5f",
-  "1585447006405535681": "a784401f8bfa",
   "1587193836927665929": "8bf53d3a2da7",
   "1587199046454485053": "bca84d88f0ba",
   "1587210016530632920": "8272d5dd98ea",
