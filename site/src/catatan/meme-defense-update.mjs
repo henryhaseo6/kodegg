@@ -1,8 +1,14 @@
-// Riwayat update Meme Defense, dirangkum dari #announcements, #dev-updates, dan #codes Discord resminya (ekspor pemilik situs 27 Des 2026).
+// Riwayat update Meme Defense, dirangkum dari #announcements, #dev-updates, event Roblox-nya (UPDATE 0.5), laporan pemain (skill check), dan #codes Discord resminya (ekspor pemilik situs 27 Des 2026).
 // Janji tanggal rilis yang meleset dirangkum seperlunya; nama staf dan urusan internal tim tidak ditulis.
 const g = (nama, lebar, tinggi, id, en) => ({ src: `/assets/catatan/meme-defense/${nama}.webp`, lebar, tinggi, id, en });
 
 export const update = [
+  { waktu: "2026-12-28T15:34:00Z", kode: [],
+    id: ["UPDATE 0.5 dijadwalkan", "Developer membuat event Roblox untuk update berikutnya, 7 Januari pukul 22:30 UTC atau Jumat pagi WIB. Satu-satunya petunjuk adalah kalimat \"Perfectly Balanced...\""],
+    en: ["UPDATE 0.5 gets a date", "The developers created a Roblox event for the next update, on 7 January at 22:30 UTC. The only hint is the line \"Perfectly Balanced...\""] },
+  { waktu: "2026-12-27T11:11:00Z", kode: [],
+    id: ["Skill check di raid Cursed Beach", "Pemain mulai melihat lingkaran yang harus ditekan tepat waktu dengan Space untuk menghindari stun. Stun-nya juga menjadi lebih pendek, kata mereka."],
+    en: ["Skill check in the Cursed Beach raid", "Players started to see a circle that has to be hit in time with Space to avoid the stun. They say the stun became shorter as well."] },
   { waktu: "2026-12-26T20:18:00Z", kode: ["100KFAVOURITES", "10KLIKES", "3MVISITS"],
     id: ["Tiga kode baru", "Hadiah untuk 100 ribu favorit, 10 ribu like, dan 3 juta kunjungan. Ketiganya berlaku 2 hari, dan dua di antaranya meminta level 15."],
     en: ["Three new codes", "Rewards for 100 thousand favourites, 10 thousand likes and 3 million visits. All of them last 2 days, and two need level 15."] },

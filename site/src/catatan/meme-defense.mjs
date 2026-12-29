@@ -3,7 +3,8 @@
 // screenshot di sana. Angka di kartu trait, evolusi, Stat Potential, hadiah, dan pity dibaca dari screenshot; sisanya kata pemain dan
 // ditulis begitu. Hitungan per jam dan jumlah kemenangan di raid shop adalah hitungan kami.
 // Sengaja TIDAK ditulis: harga Robux, nama staf dan pemain, trik memanfaatkan bug Baller di turnamen, dan rumor pity Meme God 50 roll.
-// Belum diketahui sampai 27 Des: akhir event Jupiter, akhir season Meme Rift dan battle pass, arti Mana Skin, tempat mengambil hadiah
+// Diperbarui 30 Des dari #questions dan #raids sampai 29 Des 21.15 UTC (sekitar 30 ribu pesan sesudah versi pertama) dan 71 screenshot.
+// Belum diketahui sampai 29 Des: akhir event Jupiter, akhir season Meme Rift dan battle pass, arti Mana Skin, tempat mengambil hadiah
 // turnamen, harga disk Pop King. Tak ada yang diuji di dalam game.
 import { g, t } from "./meme-defense-gambar.mjs";
 import { raid } from "./meme-defense-raid.mjs";
@@ -30,7 +31,14 @@ export default {
   },
   gambarMilik: "Wunderkind Studio",
   gambarAsal: t("dari halaman game dan Discord resminya", "comes from its official page and Discord"),
-  diperbarui: "2026-12-27T08:46:00Z",
+  diperbarui: "2026-12-29T21:25:00Z",
+  revisi: [
+    { waktu: "2026-12-29T21:25:00Z", di: ["panduan"], id: "Tier list tester terbaru, tanggal UPDATE 0.5, hadiah turnamen, dan skill check di raid Cursed Beach. Ditambah juga bug pass Butcher. Dibetulkan: raid shop diisi ulang tiap minggu.", en: "The newest tester tier list, the date of UPDATE 0.5, tournament rewards and the skill check in the Cursed Beach raid. The Butcher pass bug is covered too. Corrected: the raid shop restocks every week." },
+    { waktu: "2026-12-29T21:25:00Z", di: ["raids"], id: "Baru: skill check di Cursed Beach, daftar tugas event Jupiter, hadiah turnamen, dan aturan turnamen Solo yang sekarang. Dibetulkan: raid shop diisi ulang tiap minggu.", en: "New: the Cursed Beach skill check, the Jupiter task list, tournament rewards and the current Solo tournament. Corrected: the raid shop restocks every week." },
+    { waktu: "2026-12-29T21:25:00Z", di: ["units"], id: "Ditambah: passive Houselander, cara mendapatkan Houselander dan Conqueror, serta batas waktu dan bug pass Butcher.", en: "Added: the Houselander passive, how to get Houselander and Conqueror, and the time limit and bug of the Butcher pass." },
+    { waktu: "2026-12-29T21:25:00Z", di: ["traits-stats"], id: "Ditambah: tiga sumber Cursed Finger menurut Wiki di dalam game.", en: "Added: the three sources of Cursed Fingers listed in the in-game Wiki." },
+    { waktu: "2026-12-29T21:25:00Z", di: ["update"], id: "Ditambah: jadwal UPDATE 0.5 dan skill check baru di raid Cursed Beach.", en: "Added: the date of UPDATE 0.5 and the new skill check in the Cursed Beach raid." },
+  ],
   ringkas: t(
     "Meme Defense adalah game tower defense di Roblox dengan unit dari karakter meme. Kamu summon unit, mengembangkannya lewat evolusi dan trait, lalu membawanya ke story, raid, event 2011 Jupiter Incident, dan menara Meme Rift. Gamenya dirilis 25 Desember 2026 pagi WIB.",
     "Meme Defense is a Roblox tower defense game whose units are meme characters. You summon units, improve them with evolutions and traits, and take them into the story, raids, the 2011 Jupiter Incident event and the Meme Rift tower. It was released on 24 December 2026.",
@@ -41,40 +49,45 @@ export default {
       id: ["Turnamen global terbuka untuk semua, 31 Desember", "Sampai tanggal itu, pemain Early Access belum bisa ikut turnamen global."],
       en: ["Global tournaments open to everyone, 31 December", "Until then, Early Access players cannot join the global tournaments."],
     },
+    {
+      sampai: "2027-01-07T22:30:00Z",
+      id: ["UPDATE 0.5 pada 8 Januari, 05.30 WIB", "Developer memasang jadwalnya di event Roblox, dengan satu petunjuk: \"Perfectly Balanced...\""],
+      en: ["UPDATE 0.5 on 7 January, 22:30 UTC", "The developers set the date in a Roblox event, with one hint: \"Perfectly Balanced...\""],
+    },
   ],
   ejaan: [
     { kode: "100KFAVOURITES", id: "ejaan Inggris dengan huruf U: FAVOURITES", en: "British spelling with a U: FAVOURITES" },
     { kode: "3MVISITS", id: "angka 3 lalu huruf M, artinya 3 juta kunjungan", en: "the number 3 and the letter M, for 3 million visits" },
   ],
   ditolak: t(
-    "Cek level akunmu dulu: 100KFAVOURITES dan 10KLIKES butuh level 15. Kode di game ini juga cepat mati. Kode rilisnya cuma bertahan 24 jam, dan tiga kode terbaru berlaku 2 hari.",
-    "Check your player level first: 100KFAVOURITES and 10KLIKES need level 15. Codes in this game also die quickly. The release codes lasted only 24 hours, and the three newest ones last 2 days.",
+    "Kode di game ini cepat mati. Kode rilisnya cuma bertahan 24 jam, dan tiga kode sesudahnya habis pada 28 Desember setelah 2 hari. Kode baru muncul di menu Wiki, halaman Codes. Baca juga syaratnya: 100KFAVOURITES dan 10KLIKES dulu butuh level 15.",
+    "Codes in this game die quickly. The release codes lasted only 24 hours, and the three after them ended on 28 December after 2 days. New codes show up in the Wiki menu, on the Codes page. Read the requirement too: 100KFAVOURITES and 10KLIKES needed level 15.",
   ),
   tabel: [
     {
       judul: t("Tier list unit", "Unit tier list"),
       ket: t(
-        "Dari tier list tester di Wiki dalam game pada akhir Desember 2026. Nama dalam kurung adalah bentuk evolusinya. Tier C khusus untuk peran support, jadi beberapa unit muncul dua kali. Di tier A, testernya kemudian memindahkan Jogu ke urutan pertama.",
-        "From the tester tier list in the in-game Wiki in late December 2026. Names in brackets are evolved forms. Tier C ranks support roles, so some units appear twice. In tier A, the testers later moved Jogu to first place.",
+        "Dari tier list tester di Wiki dalam game. SS sampai C kami baca ulang pada 29 Desember 2026: Jogu, Doom, dan Itaduro naik ke S, sedangkan Pop King dan Ultra Knight turun ke A. D sampai F dari beberapa hari sebelumnya. Nama dalam kurung adalah bentuk evolusinya. Tier C khusus peran support, jadi beberapa unit muncul dua kali.",
+        "From the tester tier list in the in-game Wiki. We read SS to C again on 29 December 2026: Jogu, Doom and Itaduro moved up to S, while Pop King and Ultra Knight dropped to A. D to F are from a few days earlier. Names in brackets are evolved forms. Tier C ranks support roles, so some units appear twice.",
       ),
       kolom: { id: ["Tier", "Unit"], en: ["Tier", "Units"] },
       data: {
         id: [
           ["SS, Meta", "Gowjo (Limitless), Raga (Adapted), c00lkid, Toju (awakened), CaseOh (Supermassive), Speed (SUIIIIIIII)"],
-          ["S, sangat bagus", "67 Kid (siiix seeven), Lazybones (Megalovania), Ultra Knight (Titan), Zapper (Overcharged), Sorceress (Hex), Pop King (Thriller)"],
-          ["A, bagus", "Doom (Supreme), Homelander (Evo), Conqueror (Evo), Jogu (Awakened), Itaduro (Brother), Butcher (Cold Killer)"],
+          ["S, sangat bagus", "67 Kid (siiix seeven), Lazybones (Megalovania), Zapper (Overcharged), Sorceress (Hex), Jogu (Awakened), Doom (Supreme), Itaduro (Brother)"],
+          ["A, bagus", "Houselander (Evo), Butcher (Cold Killer), Conqueror (Evo), Pop King (Thriller), Ultra Knight (Titan)"],
           ["B, lumayan", "Chad, Golden Feddy (EXE)"],
-          ["C, support", "Dancing Girl, Doom (Supreme), Chad, Golden Feddy (EXE), Ultra Knight (Titan), Zapper (Overcharged), Pop King (Thriller)"],
+          ["C, support", "Dancing Girl, Doom (Supreme), Chad, Golden Feddy (EXE), Ultra Knight (Titan), Zapper (Overcharged), Pop King (Thriller), Hakuro, Itaduro (Brother), Mr. B.E.S.T"],
           ["D, lemah", "Feddy, Honeybun Bandit, Superstar, CEO, serta Sorceress dan Zapper yang belum evolusi"],
           ["E, buruk", "Fozzy, Bunny, Bonni, Baller, Neighbor (sedang kena bug)"],
           ["F, lewati", "Baldy, Peace Keeper, Variety, Spooderman, Round Haruto, Sam, Sanik"],
         ],
         en: [
           ["SS, meta", "Gowjo (Limitless), Raga (Adapted), c00lkid, Toju (awakened), CaseOh (Supermassive), Speed (SUIIIIIIII)"],
-          ["S, great", "67 Kid (siiix seeven), Lazybones (Megalovania), Ultra Knight (Titan), Zapper (Overcharged), Sorceress (Hex), Pop King (Thriller)"],
-          ["A, good", "Doom (Supreme), Homelander (Evo), Conqueror (Evo), Jogu (Awakened), Itaduro (Brother), Butcher (Cold Killer)"],
+          ["S, great", "67 Kid (siiix seeven), Lazybones (Megalovania), Zapper (Overcharged), Sorceress (Hex), Jogu (Awakened), Doom (Supreme), Itaduro (Brother)"],
+          ["A, good", "Houselander (Evo), Butcher (Cold Killer), Conqueror (Evo), Pop King (Thriller), Ultra Knight (Titan)"],
           ["B, decent", "Chad, Golden Feddy (EXE)"],
-          ["C, support", "Dancing Girl, Doom (Supreme), Chad, Golden Feddy (EXE), Ultra Knight (Titan), Zapper (Overcharged), Pop King (Thriller)"],
+          ["C, support", "Dancing Girl, Doom (Supreme), Chad, Golden Feddy (EXE), Ultra Knight (Titan), Zapper (Overcharged), Pop King (Thriller), Hakuro, Itaduro (Brother), Mr. B.E.S.T"],
           ["D, weak", "Feddy, Honeybun Bandit, Superstar, CEO, plus Sorceress and Zapper before evolving"],
           ["E, bad", "Fozzy, Bunny, Bonni, Baller, Neighbor (currently bugged)"],
           ["F, skip", "Baldy, Peace Keeper, Variety, Spooderman, Round Haruto, Sam, Sanik"],
@@ -96,8 +109,9 @@ export default {
           ["CaseOh", "Event 2011 Jupiter Incident. 2%, pity 300 kemenangan"],
           ["Dancing Girl", "Battle pass tier 25"],
           ["Chad", "Akhir battle pass"],
-          ["Butcher", "Minipass di menu Events, diisi dengan membunuh musuh. Developer menulis unit ini tersedia sampai 30 hari sesudah rilis"],
-          ["Homelander", "Peringkat turnamen"],
+          ["Butcher", "Minipass di menu Events, diisi dengan membunuh musuh. Menurut layar Events, minipass ini berakhir sekitar 12 Januari"],
+          ["Houselander", "Lima besar bracket di turnamen Solo. Juara bracket dan sepuluh besar Global mendapat versi Shiny"],
+          ["Conqueror", "Top 500 di Meme Rift, atau Top 50 untuk versi Shiny. Dibagikan saat season berakhir, kata pemain"],
           ["c00lkid", "Pilihan hadiah Meme Token. Sebelum rilis juga ada di Time Chamber"],
         ],
         en: [
@@ -107,8 +121,9 @@ export default {
           ["CaseOh", "2011 Jupiter Incident event. 2%, pity at 300 wins"],
           ["Dancing Girl", "Battle pass tier 25"],
           ["Chad", "End of the battle pass"],
-          ["Butcher", "The minipass in the Events menu, filled by killing enemies. The developers wrote that the unit is available for 30 days after release"],
-          ["Homelander", "Tournament placement"],
+          ["Butcher", "The minipass in the Events menu, filled by killing enemies. The Events screen puts its end at about 12 January"],
+          ["Houselander", "Top five of your bracket in the Solo tournament. Bracket winners and the Global top ten get the Shiny version"],
+          ["Conqueror", "Top 500 in the Meme Rift, or Top 50 for the Shiny version. Handed out when the season ends, according to players"],
           ["c00lkid", "One of the Meme Token rewards. Before release it was also in the Time Chamber"],
         ],
       },
@@ -281,7 +296,7 @@ export default {
           en: "Each step builds the team you need for the next one, so follow them in order.",
           langkah: {
             id: [
-              "Tukar kode yang masih aktif dan pakai Gems-nya untuk summon. Sebagian kode baru bisa ditukar di level 15.",
+              "Cek dulu apakah ada kode aktif, lalu pakai Gems-nya untuk summon. Sebagian kode baru bisa ditukar di level 15.",
               "Selesaikan story. Kemenangan pertama di sebuah stage memberi 400 Gems, kata seorang pemain.",
               "Dapatkan dan evolusikan 67 Kid. Kalau mythical-nya belum keluar, evolusikan Zapper atau Sorceress dulu.",
               "Naik ke lantai 50 Meme Rift. Kata pemain, totalnya sekitar 10,000-12,000 Gems dan lantainya mudah.",
@@ -289,7 +304,7 @@ export default {
               "Sesudah itu simpan Gems untuk Toju, Speed, atau Gowjo.",
             ],
             en: [
-              "Redeem the active codes and spend the Gems on summons. Some codes only work from level 15.",
+              "Check first whether any code is active, then spend the Gems on summons. Some codes only work from level 15.",
               "Finish the story. One player says the first win on a stage pays 400 Gems.",
               "Get and evolve 67 Kid. If the mythical does not show up, evolve Zapper or Sorceress first.",
               "Climb to floor 50 of the Meme Rift. Players put it at about 10,000-12,000 Gems in total, and the floors are easy.",
@@ -391,7 +406,7 @@ export default {
         },
         { nama: t("Unit farm", "Farm units"), id: "Mr. B.E.S.T (550 yen) cocok untuk stage pendek sekitar 15 wave. Hakuro (750 yen) lebih bagus untuk 20 wave ke atas. Kebanyakan pemain cukup membawa satu unit farm.", en: "Mr. B.E.S.T (550 yen) suits short stages of about 15 waves. Hakuro (750 yen) is better from 20 waves up. Most players bring only one farm unit." },
         { nama: "Itaduro", id: "Damage-nya sendiri lemah, tapi unit bertema JJK di range-nya mendapat +15% damage dan -5% SPA. Bonusnya tidak bertumpuk, jadi satu Itaduro cukup. Pasang dia bersama Gowjo, Raga, Toju, dan Hakuro.", en: "His own damage is weak, but JJK units in his range get +15% damage and -5% SPA. The bonus does not stack, so one Itaduro is enough. Place him with Gowjo, Raga, Toju and Hakuro." },
-        { nama: "Pop King", id: "Tester menaruhnya di tier S, tapi banyak pemain aktif tidak setuju. Mereka bilang ia cuma menyerang tiap 16-20 detik. Jangan habiskan Trait Shards untuknya dulu.", en: "Testers put him in tier S, but many active players disagree. They say he attacks only every 16-20 seconds. Do not spend your Trait Shards on him yet." },
+        { nama: "Pop King", id: "Tester menurunkannya dari tier S ke A. Banyak pemain aktif juga kurang puas. Mereka bilang ia cuma menyerang tiap 16-20 detik. Jangan habiskan Trait Shards untuknya dulu.", en: "Testers moved him down from tier S to A. Many active players are not impressed either. They say he attacks only every 16-20 seconds. Do not spend your Trait Shards on him yet." },
         { nama: t("Dua salinan unit yang sama", "Two copies of the same unit"), id: "Kamu tidak bisa membawa dua salinan yang sudah evolusi. Satu yang sudah dan satu yang belum evolusi bisa dibawa bersama.", en: "You cannot equip two evolved copies. One evolved and one unevolved copy can go in the same team." },
       ],
     },
@@ -556,14 +571,14 @@ export default {
           en: "Each win pays 125 Gems. You get 100-125 raid coins on Normal and 200-250 on Hard. The Raga chance also doubles on Hard, from 1% to 2%, while the pity stays the same.",
           foto: [g("map-cursed-beach", "Map pantai dari developer, September 2025. Tampilannya sekarang bisa berbeda", "The beach map, shown by the developers in September 2025. It may look different now", true)],
         },
-        { nama: t("Stun ke seluruh map", "The map-wide stun"), id: "Semua unit bisa terkena stun beberapa detik tanpa ada musuh yang mati. Doom tidak menahannya. Sebar unit damage utamamu supaya tidak semuanya berhenti di tempat yang sama, dan taruh satu di belakang untuk musuh yang lolos.", en: "All your units can be stunned for several seconds without any enemy dying. Doom does not stop it. Spread out your main damage units so the defence does not stop in one spot, and keep one further back for leaks.", foto: [g("cursed-beach-wide", "Map pantai dari atas, gambar developer dari September 2025", "The beach map from above, a developer picture from September 2025", true)] },
+        { nama: t("Stun ke seluruh map", "The map-wide stun"), kelas: "raids", id: "Sejak 27 Desember muncul skill check: tekan Space saat penandanya melewati bagian hijau. Kata beberapa pemain, semua unit baru terkena stun setelah 4 kali gagal. Stun-nya juga lebih pendek dari sebelumnya, jadi raid ini tetap bisa dijalankan dengan macro. Doom tidak menahan stun ini.", en: "Since 27 December a skill check pops up: press Space when the marker crosses the green part. Several players say all units are only stunned after 4 misses. The stun is also shorter than before, so you can still run this raid with a macro. Doom does not stop this stun.", foto: [g("cursed-beach-wide", "Map pantai dari atas, gambar developer dari September 2025", "The beach map from above, a developer picture from September 2025", true)] },
         {
           nama: t("Tim yang berhasil", "Teams that worked"),
           id: "Minimal dua unit damage yang sudah evolusi. Yang paling sering dipakai adalah 67 Kid dan Lazybones, ditambah Zapper atau Sorceress dan satu unit farm. Satu putaran Hard biasanya 5-8 menit.",
           en: "At least two evolved damage units. The most common pair is 67 Kid and Lazybones, plus Zapper or Sorceress and one farm unit. A Hard run usually takes 5-8 minutes.",
           foto: [g("raid-cursed-beach", "Unit dipasang di dekat belokan jalur Cursed Beach", "Units placed near a corner of the Cursed Beach path")],
         },
-        { nama: "Raid shop", id: "Satu Trait Shard seharga 50 koin raid. Membeli 50 shard butuh 2,500 koin, atau sekitar 11 kemenangan Hard. Item evolusi Toju sekitar 1,500 koin, atau sekitar 7 kemenangan Hard. Dua pemain bilang tokonya diisi ulang tiap 3 hari.", en: "One Trait Shard costs 50 raid coins. Buying 50 shards takes 2,500 coins, or about 11 wins on Hard. The Toju evolution item is about 1,500 coins, or about 7 wins on Hard. Two players say the shop restocks every 3 days." },
+        { nama: "Raid shop", id: "Satu Trait Shard seharga 50 koin raid. Membeli 50 shard butuh 2,500 koin, atau sekitar 11 kemenangan Hard. Item evolusi Toju sekitar 1,500 koin, atau sekitar 7 kemenangan Hard. Tokonya diisi ulang tiap minggu, kata pemain.", en: "One Trait Shard costs 50 raid coins. Buying 50 shards takes 2,500 coins, or about 11 wins on Hard. The Toju evolution item is about 1,500 coins, or about 7 wins on Hard. Players say the shop restocks every week." },
         { nama: t("Belum membuka Act 3", "Act 3 still locked"), id: "Pemain bilang teman yang kamu undang tetap bisa mendapat drop meski belum membuka act itu. Yang memulai stage-nya harus sudah membukanya.", en: "Players say a friend you invite can still get drops without having unlocked the act. The person who starts the stage must have it unlocked." },
       ],
     },
@@ -571,7 +586,7 @@ export default {
       judul: t("Event 2011 Jupiter Incident", "2011 Jupiter Incident event"),
       ket: t("Tempat farm CaseOh dan Burrito. Stage-nya punya 20 wave.", "Where you farm CaseOh and the Burrito. The stage has 20 waves."),
       baris: [
-        { nama: t("Tipe damage", "Damage type"), id: "Musuhnya kebal 100% terhadap damage Physical. Bawa unit Magical atau True. Itaduro, Butcher, dan Ultra Knight hampir tidak berguna di sini.", en: "Enemies resist 100% of Physical damage. Bring Magical or True damage units. Itaduro, Butcher and Ultra Knight are close to useless here." },
+        { nama: t("Tipe damage", "Damage type"), id: "Musuhnya kebal 100% terhadap damage Physical. Bawa unit Magical atau True. Itaduro, Butcher, Ultra Knight, dan Speed hampir tidak berguna di sini.", en: "Enemies resist 100% of Physical damage. Bring Magical or True damage units. Itaduro, Butcher, Ultra Knight and Speed are close to useless here." },
         { nama: t("Empat jalur", "Four paths"), kelas: "raids", id: "Pasang satu unit kuat di tiap jalur. 67 Kid, Raga, Lazybones, Sorceress, dan CaseOh yang sudah evolusi disebut mampu menjaga satu jalur sendirian. Tidak semua jalur langsung aktif, jadi kamu punya waktu mengumpulkan yen. Boss datang dari jalur pertama, kata dua pemain.", en: "Put one strong unit on each path. Evolved 67 Kid, Raga, Lazybones, Sorceress and CaseOh are named as able to hold a path alone. The paths do not all open at once, so you have time to build up yen. Two players say the boss comes down the first path." },
         {
           nama: "The Ringing",
@@ -585,6 +600,7 @@ export default {
           en: "50 Gems and 300 gold per win, plus a chance at the Burrito and CaseOh. One player says everyone in a group gets their own drops.",
           foto: [g("jupiter-rewards", "Kemenangan yang beruntung: 50 Gems, 300 gold, dan 1 Burrito", "A lucky win: 50 Gems, 300 gold and 1 Burrito")],
         },
+        { nama: t("Tugas sekali selesai", "One-time tasks"), kelas: "raids", id: "Layar event punya daftar tugas dengan hadiah besar, termasuk 10,000 Gems kalau semuanya selesai. Daftar lengkapnya ada di halaman raid.", en: "The event screen has a task list with big rewards, including 10,000 Gems for finishing all of them. The raid page has the full list." },
       ],
     },
     {
@@ -616,13 +632,21 @@ export default {
     },
     {
       judul: t("Turnamen", "Tournaments"),
-      ket: t("Hadiahnya mengikuti peringkat. Turnamen Solo diulang setiap Senin. Duo dan turnamen global punya hitungan waktunya sendiri di kartunya.", "Rewards depend on your rank. The Solo tournament resets every Monday. Duo and the global tournaments have their own timers on their cards."),
+      ket: t("Hadiahnya mengikuti peringkat akhir. Turnamen Solo diulang setiap Senin. Duo dan turnamen global punya hitungan waktunya sendiri di kartunya.", "Rewards depend on your final rank. The Solo tournament resets every Monday. Duo and the global tournaments have their own timers on their cards."),
       baris: [
         {
-          nama: t("Aturan Solo minggu rilis", "Solo rules in release week"),
-          id: "Turnamen yang berakhir sekitar 28 Desember memakai map Royal Clash selama 20 menit, dan skornya total damage. Physical dan Blitz x1.25, sedangkan Magic x0.7, jadi Raga, Toju, dan Itaduro lebih cocok daripada 67 Kid. Aturannya bisa berganti, jadi baca kartunya sebelum menyusun tim. Kamu bisa mencoba berkali-kali.",
-          en: "The tournament that ends around 28 December gives you 20 minutes on the Royal Clash map and scores total damage. Physical and Blitz deal x1.25, while Magic deals x0.7, which suits Raga, Toju and Itaduro better than 67 Kid. The rules can change, so read the card before you build a team. You can try as often as you like.",
-          foto: [g("map-royal-clash", "Map Royal Clash, screenshot resmi dari developer", "The Royal Clash map, official screenshot from the developers", true)],
+          nama: t("Turnamen Solo sejak 28 Desember", "The Solo tournament since 28 December"),
+          kelas: "raids",
+          id: "Map-nya sekarang Pizza Place Act 3, 20 menit, dan skornya total damage. Banyak pemain dengan tim kuat mentok di sekitar 300 juta, karena musuhnya langsung mati dan yang baru datang terlambat. Aturannya berganti tiap minggu, jadi baca kartunya sebelum menyusun tim. Kamu bisa mencoba berkali-kali.",
+          en: "The map is now Pizza Place Act 3, with 20 minutes and total damage as the score. Many players with strong teams get stuck around 300 million, because enemies die at once and new ones arrive too slowly. The rules change every week, so read the card before you build a team. You can try as often as you like.",
+          foto: [g("tourney-stats", "Satu percobaan: 296,486,401 damage dalam 20 menit", "One attempt: 296,486,401 damage in 20 minutes", true)],
+        },
+        {
+          nama: t("Hadiah turnamen Solo", "Solo tournament rewards"),
+          kelas: "raids",
+          id: "Lima besar di bracket-mu mendapat unit Houselander, dan juaranya mendapat versi Shiny. Bracket adalah kelompok pemain yang bersaing denganmu, jadi kamu tidak harus mengalahkan semua orang.",
+          en: "The top five of your bracket get the Houselander unit, and the winner gets the Shiny version. A bracket is the group of players you compete with, so you do not have to beat everyone.",
+          foto: [g("tourney-rewards", "Hadiah turnamen Solo: Gems, Trait Shards, dan unit Houselander", "Solo tournament rewards: Gems, Trait Shards and the Houselander unit", true)],
         },
         { nama: t("Pesan \"You're too strong\"", "The \"You're too strong\" message"), id: "Pesan ini dibuat untuk pemain Early Access, yang baru boleh ikut turnamen global mulai 31 Desember. Kalau akunmu biasa, itu bug. Staf bilang perbaikannya ada di patch berikutnya.", en: "This message is meant for Early Access players, who can join the global tournaments from 31 December. On a normal account it is a bug. Staff said the fix comes in the next patch." },
       ],
@@ -662,13 +686,17 @@ export default {
           ],
         },
         { nama: t("Macro berhenti di layar hadiah", "Macro stuck on the reward screen"), id: "Cek pengaturan \"When a match ends\". Kalau isinya Wait, ganti ke Retry.", en: "Check the \"When a match ends\" setting. If it says Wait, change it to Retry." },
+        { nama: t("Terlempar ke AFK Chamber", "Sent to the AFK Chamber"), id: "Nyalakan opsi untuk menghindari kick 20 menit di pengaturan auto play. Beberapa pemain tetap terlempar ke AFK Chamber meski opsinya menyala, dan belum ada solusi pasti. Seorang pemain menyarankan memastikan Retry juga menyala.", en: "Switch on the option that avoids the 20 minute kick in the auto play settings. Some players still end up in the AFK Chamber with it on, and there is no sure fix yet. One player suggests checking that Retry is on as well." },
         { nama: t("Unit tidak di-upgrade", "Units do not get upgraded"), id: "Bug yang sering dilaporkan. Rekam ulang dengan auto upgrade menyala, lalu cek tombol auto upgrade tiap unit di tab Units.", en: "A bug many players report. Record the run again with auto upgrade on, then check the auto upgrade switch of each unit in the Units tab." },
       ],
     },
     {
       judul: t("Bug dan pertanyaan yang sering muncul", "Known bugs and common questions"),
-      ket: t("Keadaan sampai 27 Desember.", "As of 27 December."),
+      ket: t("Keadaan sampai 29 Desember.", "As of 29 December."),
       baris: [
+        { nama: t("Kill Butcher tidak bertambah", "Butcher kills stopped counting"), kelas: "units", id: "Pada 29 Desember puluhan pemain melaporkan hitungan di minipass The Bay Butcher macet. Beberapa di antaranya melihat kill di profil mereka tetap naik. Tidak semua pemain terkena. Kami belum melihat pengumuman perbaikannya. Cek angkanya dulu sebelum kamu farm semalaman untuk unit ini.", en: "On 29 December dozens of players reported that the count on The Bay Butcher minipass was stuck. Some of them saw the kills on their profile still going up. Not everyone is affected. We have not seen a fix announced yet. Check the number before you farm overnight for this unit." },
+        { nama: t("Gelar The King tidak masuk", "The King title does not arrive"), id: "Gelar ini untuk 100 wave di mode Infinite map Clash. Beberapa pemain sudah melewatinya, tapi gelarnya tidak didapat. Belum ada solusi yang mereka temukan.", en: "This title is for 100 waves in Infinite mode on the Clash map. Several players passed that but never got the title. They have not found a solution yet.", foto: [g("infinite-clash", "Mode Infinite di map Clash, dengan rekor 104 wave", "Infinite mode on the Clash map, with a best run of 104 waves", true)] },
+        { nama: t("Quest VIP hilang sesudah diambil", "VIP quests disappear after claiming"), id: "Quest VIP hilang sesudah semua hadiahnya diambil. Beberapa pemain bilang quest itu kembali tiap minggu. Pada 29 Desember, layar Quests menunjukkan reset sekitar 31 Desember pukul 00:00 UTC, jadi cek lagi sesudah itu. Kami belum melihat bukti bahwa quest-nya benar-benar kembali.", en: "The VIP quests disappear once you have claimed all their rewards. Several players say they come back every week. On 29 December the Quests screen showed a reset at about 31 December, 00:00 UTC, so check again after that. We have not seen proof yet that they do come back." },
         { nama: t("Nuke 67 Kid tertulis \"queued\"", "67 Kid's nuke says \"queued\""), id: "Banyak pemain melaporkan nuke-nya tidak keluar. Ada yang menyebutnya bug, ada yang bilang ia cuma menunggu serangannya selesai. Kalau tetap macet, jual lalu pasang ulang unitnya.", en: "Many players report that the nuke never fires. Some call it a bug, others say it only waits for the current attack to end. If it stays stuck, sell the unit and place it again." },
         { nama: t("Hard dan Nightmare", "Hard and Nightmare"), id: "Keduanya sama. Layar Story menulis Normal dan Hard, sedangkan Macro dan beberapa quest menulis Easy dan Nightmare.", en: "They are the same. The Story screen says Normal and Hard, while the Macro window and some quests say Easy and Nightmare." },
         {
@@ -676,13 +704,13 @@ export default {
           id: "Pemain sering memakai nama aslinya:",
           en: "Players often use the original names:",
           butir: {
-            id: ["Sans adalah Lazybones, dan mahoraga atau maho adalah Raga.", "Toji adalah Toju, gojo adalah Gowjo, dan hakari adalah Hakuro.", "E-wiz adalah Zapper, witch adalah Sorceress, dan mega knight adalah Ultra Knight.", "Dexter adalah Butcher, dan MJ adalah Pop King."],
-            en: ["Sans is Lazybones, and mahoraga or maho is Raga.", "Toji is Toju, gojo is Gowjo and hakari is Hakuro.", "E-wiz is Zapper, witch is Sorceress and mega knight is Ultra Knight.", "Dexter is Butcher, and MJ is Pop King."],
+            id: ["Sans adalah Lazybones, dan mahoraga atau maho adalah Raga.", "Toji adalah Toju, gojo adalah Gowjo, dan hakari adalah Hakuro.", "E-wiz adalah Zapper, witch adalah Sorceress, dan mega knight adalah Ultra Knight.", "Dexter adalah Butcher, dan MJ adalah Pop King.", "Homelander adalah Houselander, dan omniman adalah Conqueror."],
+            en: ["Sans is Lazybones, and mahoraga or maho is Raga.", "Toji is Toju, gojo is Gowjo and hakari is Hakuro.", "E-wiz is Zapper, witch is Sorceress and mega knight is Ultra Knight.", "Dexter is Butcher, and MJ is Pop King.", "Homelander is Houselander, and omniman is Conqueror."],
           },
         },
         { nama: t("Trading", "Trading"), id: "Belum ada. Unit dobel juga tidak bisa digabung, jadi jual saja.", en: "Not in the game. Duplicate units cannot be merged either, so just sell them." },
         { nama: t("Kecepatan 2x", "2x speed"), id: "Developer menulis bahwa fitur ini tidak akan ditambahkan, karena menurutnya permainannya sudah cukup cepat.", en: "A developer wrote that it will not be added, because the game is already fast enough in their view." },
-        { nama: t("Update berikutnya", "Next update"), id: "Belum ada tanggalnya. Pada Oktober 2025 developer menulis bahwa update direncanakan tiap dua minggu sesudah rilis.", en: "There is no date yet. In October 2025 the developers wrote that they planned an update every two weeks after release." },
+        { nama: t("Update berikutnya", "Next update"), id: "UPDATE 0.5 dijadwalkan di event Roblox gamenya pada 7 Januari pukul 22:30 UTC, atau Jumat pagi WIB. Isinya belum diumumkan, cuma ada kalimat \"Perfectly Balanced...\". Tanggalnya masih bisa bergeser.", en: "UPDATE 0.5 is scheduled in the game's Roblox event for 7 January at 22:30 UTC. Its contents are not announced yet, there is only the line \"Perfectly Balanced...\". The date can still move." },
       ],
     },
   ],
@@ -692,8 +720,8 @@ export default {
       en: ["Why can I only place one of my unit?", "The number next to the skull icon on a unit card is its placement limit. Raga, CaseOh, 67 Kid and Lazybones can only be placed once. The Meme God and Emperor traits also lower the limit of other units to one."],
     },
     {
-      id: ["Bagaimana cara naik level battle pass?", "Kata pemain, battle pass cuma naik lewat quest. Quest harian diperbarui tiap hari, jadi ambil dulu sebelum mulai farm."],
-      en: ["How do I level up the battle pass?", "Players say the battle pass only levels through quests. Daily quests refresh every day, so check them before you start farming."],
+      id: ["Bagaimana cara naik level battle pass?", "Kata pemain, battle pass cuma naik lewat quest harian dan mingguan, meski layarnya menulis bahwa mengalahkan musuh juga memberi EXP. Jadi ambil quest dulu sebelum mulai farm."],
+      en: ["How do I level up the battle pass?", "Players say the battle pass only levels through daily and weekly quests, although its screen says that defeating enemies gives EXP too. So pick up your quests before you start farming."],
     },
     {
       soal: "kode",
