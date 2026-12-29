@@ -6,6 +6,12 @@
 // "2% ... instead of 1%". Ekonominya diseimbangkan ulang di Patch 3.0 tanpa angka baru. Tanggal di tabel ditulis per bulan karena
 // banyak update terbit malam UTC (tanggalnya beda di WIB). Sengaja TIDAK ditulis: harga Robux dan dolar, giveaway, lomba, nama
 // staf, lowongan staf. Tak ada yang diuji di dalam game.
+//
+// 29 Des 2026: ditambah chat #general (25 sampai 29 Des) dan halaman topik di project-bikelife-topik.mjs. Update Tahun Baru = jawaban
+// developer 26 Des ("We updated the game name to 1/1/27"), tanpa jam. Isi update-nya cuma dari pemain dan satu staf, jadi ditulis sebagai
+// kabar. Motor Natal susulan yang dijanjikan 20 Des batal menurut staf (28 Des). Candy Cane dan Peppermint keluar dari toko sekitar
+// 27 Des 05.00 UTC menurut pemain. Daftar kode aktif resminya terakhir terlihat 29 Des 10.25 UTC, isinya tetap tiga kode.
+import { topik, g } from "./project-bikelife-topik.mjs";
 const t = (id, en) => ({ id, en });
 const gbr = (nama, tinggi, id, en) => ({ src: `/assets/catatan/project-bikelife/${nama}.webp`, lebar: 768, tinggi, id, en });
 
@@ -18,16 +24,21 @@ export default {
       "Every Project Bikelife update from Patch 1.1 to 3.1: the Christmas event, New York map, Halloween, new bikes and codes.",
     ),
     panduan: t(
-      "Cara mendapat uang, hadiah crew mingguan, semua map, app di ponsel, polisi dan penjara, serta motor Limited.",
-      "How to earn cash, weekly crew rewards, every map, the phone apps, police and jail, and the Limited bikes.",
+      "Panduan Project Bikelife: harga trade, cara naik level, command, semua map, polisi, PBL Realism, dan motor Limited.",
+      "Project Bikelife guide: trade values, levelling, chat commands, every map, police, PBL Realism and the Limited bikes.",
     ),
   },
   gambarMilik: "Project Bikelife",
-  gambarAsal: t("dari pengumuman resminya di Discord", "comes from its official Discord announcements"),
-  diperbarui: "2026-12-22T12:41:00Z",
+  gambarAsal: t("dari pengumuman resmi dan screenshot pemain di Discord resminya", "comes from official announcements and player screenshots on its official Discord"),
+  diperbarui: "2026-12-29T13:30:00Z",
+  revisi: [
+    { waktu: "2026-12-29T13:30:00Z", di: ["panduan", "update"],
+      id: "Tiga halaman topik baru: trading, leveling, dan controls. Ditambah jadwal update Tahun Baru, cara jadi polisi, dan gamepass dompet. Candy Cane dan Peppermint sudah keluar dari toko.",
+      en: "Three new topic pages: trading, leveling and controls. Added the New Year update, how to join the police and the wallet gamepass. The Candy Cane and Peppermint have left the shop." },
+  ],
   ringkas: t(
-    "Project Bikelife adalah game motor di Roblox yang mengandalkan wheelie, combo, dan kontrol motor. Kamu mulai dengan satu Yamaha YZ250F, mencari uang di jalan, lalu membeli motor lain di Dealership. Full release-nya awal September 2026, dan gamenya sudah dikunjungi lebih dari 18 juta kali. Kodenya memberi uang game atau level gratis.",
-    "Project Bikelife is a Roblox bike game built around wheelies, combos and bike control. You start with one Yamaha YZ250F, earn cash on the streets, then buy more bikes at the Dealership. The full release came in early September 2026, and the game has passed 18 million visits. Its codes give in-game cash or free levels.",
+    "Project Bikelife adalah game motor di Roblox yang mengandalkan wheelie, combo, dan kontrol motor. Kamu mulai dengan satu Yamaha YZ250F, mencari uang di jalan, lalu membeli motor lain di Dealership. Full release-nya awal September 2026, dan gamenya sudah dikunjungi lebih dari 19 juta kali. Kodenya memberi uang game atau level gratis.",
+    "Project Bikelife is a Roblox bike game built around wheelies, combos and bike control. You start with one Yamaha YZ250F, earn cash on the streets, then buy more bikes at the Dealership. The full release came in early September 2026, and the game has passed 19 million visits. Its codes give in-game cash or free levels.",
   ),
   mendatang: [
     {
@@ -36,14 +47,9 @@ export default {
       en: ["Advent Calendar until 31 December", "Open one free gift a day on the official site, apply.projectbikelife.com/advent. It resets at 05:00 UTC, and missed days cannot be claimed later."],
     },
     {
-      sampai: "2026-12-28T05:00:00Z",
-      id: ["Motor Natal berikutnya, minggu ini", "Developer menyebut masih ada motor Natal lain setelah update 20 Desember. Simpan Candy Canes kamu."],
-      en: ["More Christmas bikes this week", "The developer said more Christmas bikes will follow the 20 December update. Save your Candy Canes."],
-    },
-    {
-      sampai: "2027-01-10T00:00:00Z",
-      id: ["PBL Realism segera rilis", "Pilihan fisika motor yang lebih realistis dan jauh lebih sulit. Belum ada tanggalnya, dan fisika yang sekarang tetap ada."],
-      en: ["PBL Realism is coming soon", "An optional, more realistic and much harder set of bike physics. There is no date yet, and the current physics will stay."],
+      sampai: "2027-01-02T05:00:00Z",
+      id: ["Update Tahun Baru, 1 Januari 2027", "Developer memasang tanggalnya di nama game, tanpa jam. Belanjakan Candy Canes sebelum itu, karena pemain memperkirakan event Natal ikut berakhir."],
+      en: ["New Year update, 1 January 2027", "The developer put the date in the game's name, without a time. Spend your Candy Canes before then, because players expect the Christmas event to end with it."],
     },
   ],
   ejaan: [
@@ -52,38 +58,80 @@ export default {
     { kode: "Mr2MuchMotion", id: "huruf M besar tiga kali, sisanya kecil, dengan angka 2", en: "three capital Ms, the rest lowercase, with the number 2" },
   ],
   ditolak: t(
-    "Developer bisa mematikan kode kapan saja, dan beberapa kode lama hanya untuk 200 sampai 500 orang pertama. Pada 21 Desember, daftar kode aktif resminya cuma berisi 17MVISITS, MERRYCHRISTMAS, dan Mr2MuchMotion.",
-    "The developer can switch codes off at any time, and some older ones were only for the first 200 to 500 people. On 21 December the official list of active codes only had 17MVISITS, MERRYCHRISTMAS and Mr2MuchMotion.",
+    "Developer bisa mematikan kode kapan saja, dan beberapa kode lama hanya untuk 200 sampai 500 orang pertama. Pada 29 Desember, daftar kode aktif resminya cuma berisi 17MVISITS, MERRYCHRISTMAS, dan Mr2MuchMotion.",
+    "The developer can switch codes off at any time, and some older ones were only for the first 200 to 500 people. On 29 December the official list of active codes only had 17MVISITS, MERRYCHRISTMAS and Mr2MuchMotion.",
   ),
+  // Halaman topik di /panduan/<slug>/ (project-bikelife-topik.mjs).
+  kelas: {
+    topik: true,
+    judul: t("Panduan per topik", "Guides by topic"),
+    ket: t("Halaman yang lebih rinci, dengan gambar dari dalam game.", "More detailed pages, with pictures from the game."),
+  },
   angka: [
+    ...topik,
+    {
+      judul: t("Yang paling sering ditanyakan pemain", "What players ask most"),
+      ket: t("Jawaban singkat. Halaman topiknya berisi penjelasan lengkap.", "Short answers. The topic pages have the full explanation."),
+      baris: [
+        { nama: t("Harga motor", "Bike values"), kelas: "trading", id: "Tidak ada daftar resminya. Menurut pemain, Orange Monster sekitar $3 juta dan YZ250F Horror $2 sampai 3 juta per 29 Desember.", en: "There is no official list. Players put the Orange Monster at around $3 million and the YZ250F Horror at $2 to 3 million as of 29 December." },
+        { nama: t("Motor yang tidak laku di lelang", "A bike that did not sell at auction"), kelas: "trading", id: "Motornya kembali ke Garage sesudah 24 jam.", en: "It comes back to your Garage after 24 hours." },
+        { nama: t("XP dan uang berhenti masuk", "XP and cash stopped"), kelas: "leveling", id: "Keluar lalu masuk lagi. Kalau belum berhasil, tutup Roblox, nyalakan ulang perangkatmu, dan tunggu sekitar 10 menit.", en: "Leave and rejoin. If that does not help, close Roblox, restart your device and wait about 10 minutes." },
+        { nama: t("Sarung tangan dan tato", "Gloves and tattoos"), kelas: "controls", id: "Dipasang lewat chat, misalnya /redgloves atau /armtat 1.", en: "You put them on through chat, for example /redgloves or /armtat 1." },
+        { nama: "Freecam", kelas: "controls", id: "Ketik /freecam atau /fc di chat. Bisa di PS5, Xbox, dan HP, tetapi kamu perlu gamepass-nya.", en: "Type /freecam or /fc in chat. It works on PS5, Xbox and phones, but you need its gamepass." },
+        { nama: "PBL Realism", id: "Belum bisa dinyalakan, dan belum ada tanggal rilisnya.", en: "You cannot turn it on yet, and there is no release date." },
+      ],
+    },
+    {
+      judul: t("Mulai dari mana", "Where to start"),
+      ket: t("Urutan yang masuk akal untuk pemain baru, dari pengumuman resmi dan saran pemain per 29 Desember 2026.", "A sensible order for new players, from official posts and player advice as of 29 December 2026."),
+      baris: [
+        { nama: t("Tukar kode dulu", "Redeem the codes first"), kelas: "leveling", id: "Tiga kode aktif memberi 15 level dan $20.000. Itu lebih cepat daripada berjam-jam berkendara di awal.", en: "The three active codes give 15 levels and $20,000. That beats hours of riding at the start." },
+        { nama: t("Pelajari tombolnya", "Learn the keys"), kelas: "controls", id: "Buka app Controls di ponsel. Latih gas, rem, dan keseimbangan dengan YZ250F gratismu sebelum membeli motor lain.", en: "Open the Controls app on your phone. Practise throttle, brake and balance on your free YZ250F before you buy another bike." },
+        { nama: t("Kumpulkan uang sambil berkendara", "Earn cash while you ride"), kelas: "leveling", id: "Uang dan XP masuk selama kamu berkendara. Tambahkan pesanan DoorDash supaya perjalananmu dibayar dua kali.", en: "Cash and XP come in while you ride. Add DoorDash orders so that you get paid twice for the same trip." },
+        { nama: t("Jangan terburu-buru trade", "Do not rush into trades"), kelas: "trading", id: "Cek nilai motormu dulu dan jangan pernah mengklik tautan untuk join. Motor yang hilang karena penipuan tidak diganti.", en: "Check what your bike is worth and never click a link to join someone. Bikes lost to a scam are not replaced." },
+      ],
+    },
+    {
+      judul: t("Update berikutnya", "The next update"),
+      ket: t("Jadwalnya dari developer pada 26 Desember. Isinya baru kabar dari pemain dan staf di chat, jadi bisa berubah.", "The date comes from the developer on 26 December. The contents are only what players and staff said in chat, so they may change."),
+      baris: [
+        { nama: t("Tanggal", "Date"), id: "1 Januari 2027. Developer mengubah nama game di Roblox untuk menunjukkannya, tapi tidak menyebut jam. Beberapa update sebelumnya pernah mundur, jadi siapkan diri untuk itu.", en: "1 January 2027. The developer changed the game's name on Roblox to show it, but gave no time. Earlier updates have been delayed, so be ready for that." },
+        { nama: t("Yang diperkirakan ada", "What to expect"), id: "Developer belum menerbitkan daftar isinya. Ini yang disebut di chat:", en: "The developer has not published a list yet. This is what came up in chat:",
+          butir: { id: ["Quad baru, dan kemungkinan tidak ada dirt bike baru, kata beberapa pemain.", "Rumah yang bisa kamu isi perabot, kata seorang staf.", "Kamera di ponsel, cuci motor, motor yang bisa kotor dan rusak, serta cara baru mengisi bensin. Ini dari cuplikan yang dilihat pemain."], en: ["New quads, and probably no new dirt bikes, according to several players.", "Houses you can furnish, according to a staff member.", "A phone camera, a bike wash, bikes that get dirty and damaged, and a new way to refuel. These come from previews players saw."] } },
+        { nama: t("Motor Natal susulan", "More Christmas bikes"), id: "Jangan ditunggu. Pada 20 Desember developer masih menjanjikannya, tapi pada 28 Desember seorang staf menulis bahwa sekitar dua motor yang direncanakan tidak jadi keluar.", en: "Do not wait for them. On 20 December the developer still promised more, but on 28 December a staff member wrote that the two or so planned bikes are not coming." },
+        { nama: t("Candy Canes kamu", "Your Candy Canes"), id: "Belanjakan sebelum 1 Januari untuk GasGas MC 250 Elf Racing atau Suzuki RM-Z 450 Gingerbread. Keduanya ada di Dealership selama event berjalan.", en: "Spend them before 1 January on the GasGas MC 250 Elf Racing or the Suzuki RM-Z 450 Gingerbread. Both are at the Dealership while the event runs." },
+      ],
+    },
     {
       judul: t("Cara mendapat uang", "How to earn cash"),
       ket: t("Dari pengumuman rilis dan update log. Ekonominya diseimbangkan ulang di Patch 3.0, jadi angka lama bisa berubah.", "From the release announcement and update logs. Patch 3.0 rebalanced the economy, so older numbers may have changed."),
       baris: [
-        { nama: t("Naik motor", "Riding"), id: "Uang dan XP terus masuk selama kamu berkendara.", en: "Cash and XP keep coming in while you ride." },
+        { nama: t("Naik motor", "Riding"), kelas: "leveling", id: "Uang dan XP terus masuk selama kamu berkendara.", en: "Cash and XP keep coming in while you ride." },
         { nama: "DoorDash", id: "Antar pesanan lewat app di ponsel. Ada bonus, dan pesanannya bisa kehilangan panas.", en: "Deliver orders through the phone app. There is a bonus, and orders can lose heat." },
         { nama: t("Pom bensin", "Gas station"), id: "Paycheck turun tiap 60 detik. Tiap pembayaran menaikkan progres kerjamu 1%.", en: "A paycheck every 60 seconds. Each payment raises your job progress by 1%." },
-        { nama: "Stock Market", id: "Beli dan jual saham. Hasilnya tidak lagi dibatasi $30,000.", en: "Buy and sell stocks. Payouts are no longer capped at $30,000." },
+        { nama: "Stock Market", id: "Beli dan jual saham. Hasilnya tidak lagi dibatasi $30.000.", en: "Buy and sell stocks. Payouts are no longer capped at $30,000." },
         { nama: "Stunt, basket & Wheelie Battle", id: "Ketiganya dihitung sebagai penghasilan bermain, jadi ikut naik saat event 2x Cash.", en: "All three count as gameplay earnings, so a 2x Cash event raises them too." },
         { nama: t("Event global", "Global events"), id: "2x Cash, 2x XP, dan 2x Crew Points bisa aktif bersamaan. Sisa waktunya terlihat di sebelah jam. Kode dan trade tidak ikut dikalikan.", en: "2x Cash, 2x XP and 2x Crew Points can run at the same time. The timer is next to the clock. Codes and trades are not multiplied." },
-        { nama: "Group Claim", id: "$1,000 untuk anggota grup Roblox Project Bikelife.", en: "$1,000 for members of the Project Bikelife Roblox group." },
-        { nama: t("Batas uang", "Cash cap"), id: "Dompet biasa menampung paling banyak $7.5 juta.", en: "A normal wallet holds up to $7.5 million." },
+        { nama: "Group Claim", id: "$1.000 untuk anggota grup Roblox Project Bikelife.", en: "$1,000 for members of the Project Bikelife Roblox group." },
+        { nama: t("Batas uang", "Cash cap"), kelas: "leveling", id: "Dompet biasa menampung paling banyak $7,5 juta. Dengan gamepass 2X Wallet Capacity batasnya $15 juta.", en: "A normal wallet holds up to $7.5 million. With the 2X Wallet Capacity gamepass it is $15 million." },
       ],
     },
     {
       judul: t("Hadiah crew tiap minggu", "Weekly crew rewards"),
       ket: t("Klasemennya direset tiap Senin pukul 07.00 WIB, dan hadiahnya diklaim di dalam game. Angkanya dari Patch 1.6, September 2026.", "The leaderboard resets every Monday at 00:00 UTC, and you claim the reward in game. Numbers from Patch 1.6, September 2026."),
       baris: [
-        { nama: t("Peringkat 1", "1st place"), id: "$15,000 dan 2,500 XP", en: "$15,000 and 2,500 XP" },
-        { nama: t("Peringkat 2", "2nd place"), id: "$10,000 dan 1,500 XP", en: "$10,000 and 1,500 XP" },
-        { nama: t("Peringkat 3", "3rd place"), id: "$7,500 dan 1,000 XP", en: "$7,500 and 1,000 XP" },
+        { nama: t("Peringkat 1", "1st place"), id: "$15.000 dan 2.500 XP", en: "$15,000 and 2,500 XP" },
+        { nama: t("Peringkat 2", "2nd place"), id: "$10.000 dan 1.500 XP", en: "$10,000 and 1,500 XP" },
+        { nama: t("Peringkat 3", "3rd place"), id: "$7.500 dan 1.000 XP", en: "$7,500 and 1,000 XP" },
         { nama: t("Syarat anggota", "To qualify"), id: "Main minimal 2 jam dan menempuh 25 mil dalam minggu itu.", en: "Play for 2 hours and ride 25 miles that week." },
         { nama: "Crew Score", id: "Dihitung dari jarak, waktu main, jumlah anggota yang aktif, dan streak.", en: "Based on miles, playtime, active riders and active streaks." },
+        { nama: t("Membuat crew", "Starting a crew"), id: "Lewat Crew Store di channel tickets Discord resminya, dan berbayar.", en: "Through the Crew Store in the tickets channel on the official Discord, and it costs money." },
+        { nama: t("Bergabung ke crew", "Joining a crew"), id: "Pilih crew di channel #certified-crews di Discord resminya, lalu ikut tryout, yaitu tes sebelum kamu diterima. Ini saran pemain.", en: "Pick a crew in the #certified-crews channel on the official Discord, then do a tryout, which is a test before they accept you. This is advice from players." },
       ],
     },
     {
       judul: t("Map", "Maps"),
-      ket: t("Map yang bisa dipilih per 21 Desember, dari update log.", "Maps you can ride as of 21 December, from the update logs."),
+      ket: t("Map yang bisa dipilih per 29 Desember, dari update log.", "Maps you can ride as of 29 December, from the update logs."),
       baris: [
         { nama: "Baltimore", id: "Ada sejak full release. Basket hanya bisa dimainkan di sini.", en: "Here since the full release. Basketball is only available on this map." },
         { nama: "Trail MX Bikes", id: "Map trail untuk motor MX, dibuka Oktober. Update log juga menyebutnya Country Trail.", en: "An off-road map for MX bikes, opened in October. The update log also calls it Country Trail." },
@@ -94,12 +142,15 @@ export default {
     },
     {
       judul: t("App di ponsel", "Phone apps"),
-      ket: t("App yang fungsinya dijelaskan developer di update log.", "Apps whose purpose the developer explained in the update logs."),
+      ket: t("App di ponsel dalam game, dari update log dan keterangan pemain.", "Apps on the in-game phone, from the update logs and what players say."),
       baris: [
-        { nama: "Trick Format", id: "Pasang trik pilihanmu dan atur tombolnya. 3 trik gratis, sisanya harus dibeli.", en: "Equip the tricks you want and set their keys. 3 tricks are free, the rest have to be bought." },
+        { nama: "Trick Format", kelas: "controls", id: "Pasang trik pilihanmu dan atur tombolnya. 3 trik gratis, sisanya harus dibeli.", en: "Equip the tricks you want and set their keys. 3 tricks are free, the rest have to be bought." },
         { nama: "Event Tracker", id: "Melihat event yang sedang dan akan berjalan.", en: "Shows the events that are running and coming up." },
-        { nama: "Wheelie Battle", id: "Adu wheelie dengan pemain lain, lengkap dengan leaderboard. Sepeda juga boleh ikut.", en: "Wheelie duels against other players, with a leaderboard. Pedal bikes can join too." },
+        { nama: "Wheelie Battle", kelas: "controls", id: "Adu wheelie dengan pemain lain, lengkap dengan leaderboard. Sepeda juga boleh ikut.", en: "Wheelie duels against other players, with a leaderboard. Pedal bikes can join too." },
         { nama: "Citizens", id: "Melihat catatan kriminal dan tuntutan pemain.", en: "Look up criminal records and charges." },
+        { nama: "Rankd", kelas: "leveling", id: "Klasemen 100 teratas dari semua server, misalnya untuk jarak, wheelie, dan level.", en: "The top 100 across all servers, for example by miles, wheelies and level." },
+        { nama: "StuntQuest", kelas: "controls", id: "Tantangan trik. Hasilnya dihitung sebagai penghasilan bermain.", en: "Trick challenges. What you earn counts as gameplay earnings." },
+        { nama: "Passoff", kelas: "trading", id: "Untuk meminjamkan motor ke pemain lain, sejak Patch 2.7. Pinjamkan hanya ke orang yang kamu percaya.", en: "For lending a bike to another player, since Patch 2.7. Only lend to people you trust." },
         { nama: "Crew, Trading & Weather", id: "Tiga app baru dari Patch 3.0.", en: "Three new apps from Patch 3.0." },
         { nama: "Controls", id: "Daftar tombol untuk keyboard dan controller, dibagi menjadi Riding, Engine, dan Tricks.", en: "The full list of keys for keyboard and controller, split into Riding, Engine and Tricks." },
       ],
@@ -108,22 +159,25 @@ export default {
       judul: t("Kontrol dan perawatan motor", "Controls and bike care"),
       ket: t("Dari Patch 1.9 sampai 3.1.", "From Patch 1.9 to 3.1."),
       baris: [
-        { nama: "Wheelie", id: "Tombolnya Shift di keyboard.", en: "The key is Shift on a keyboard." },
+        { nama: "Wheelie", kelas: "controls", id: "Tombolnya Shift di keyboard.", en: "The key is Shift on a keyboard." },
         { nama: t("Menyalakan motor", "Starting the bike"), id: "Ada kickstart dan electric start, tergantung motornya.", en: "Some bikes use a kickstart, others an electric start." },
         { nama: t("Mesin panas", "Overheating"), id: "Motor bisa overheat dan perlu dirawat. Bawa ke Bike Mechanic Shop.", en: "Bikes can overheat and need maintenance. Take them to the Bike Mechanic Shop." },
-        { nama: "2-stroke", id: "Bensinnya harus dicampur oli. Pakai 2-Stroke Oil Tool.", en: "The fuel needs oil mixed in. Use the 2-Stroke Oil Tool." },
+        { nama: "2-stroke", kelas: "controls", id: "Bensinnya harus dicampur oli. Pakai 2-Stroke Oil Tool.", en: "The fuel needs oil mixed in. Use the 2-Stroke Oil Tool." },
         { nama: t("Motor jatuh", "Fallen bike"), id: "Bisa diangkat lagi, dan motor juga bisa dituntun.", en: "You can pick it up again, and you can walk your bike too." },
+        { nama: t("Jam pakai", "Bike hours"), kelas: "trading", id: "Makin lama dipakai, makin besar damage yang diterima motormu. Kondisinya bisa diperbaiki, jam pakainya tidak.", en: "The more hours a bike has, the more damage it takes. You can repair its health, but not its hours." },
         { nama: "Impound", id: "Motor yang disita ada di sebelah pom bensin.", en: "Impounded bikes are next to the gas station." },
         { nama: "Ragdoll", id: "Bisa dimatikan di pengaturan.", en: "You can turn it off in the settings." },
-        { nama: "Freecam", id: "Di konsol dan HP, ketik /freecam atau /fc.", en: "On console and mobile, type /freecam or /fc." },
+        { nama: "Freecam", kelas: "controls", id: "Di konsol dan HP, ketik /freecam atau /fc di chat. Kamu butuh gamepass-nya dulu, kata seorang pemain.", en: "On console and mobile, type /freecam or /fc in chat. You need the gamepass first, one player says." },
         { nama: "PvP", id: "Bisa dinyalakan atau dimatikan. Di dalam penjara PvP selalu aktif.", en: "You can switch it on or off. In jail it is always on." },
       ],
     },
     {
       judul: t("Polisi dan penjara", "Police and jail"),
-      ket: t("Sistem dari update New York, November 2026.", "The system that came with the New York update, November 2026."),
+      ket: t("Sistem dari update New York, November 2026, dan keterangan pemain soal lamaran polisi sampai 29 Desember.", "The system that came with the New York update, November 2026, and what players say about police applications up to 29 December."),
       baris: [
-        { nama: "Bounty", id: "Kabur dari kejaran polisi membuat kepalamu dihargai.", en: "Escaping a police chase puts a bounty on you." },
+        { nama: t("Menjadi polisi", "Becoming a police officer"), id: "Kamu tidak bisa langsung memilih pekerjaan ini. Polisi harus melamar dan diterima dulu, dan lamarannya sedang ditutup per 29 Desember.", en: "You cannot simply pick this job. Police officers have to apply and be accepted, and applications are closed as of 29 December.",
+          butir: { id: ["Lamarannya lewat situs resminya. Tanggal pembukaan berikutnya belum diumumkan.", "Kamu juga perlu rank 4 atau lebih di grup Roblox-nya, kata seorang pemain yang tidak sepenuhnya yakin.", "Siap menunggu lama. Seorang pelamar belum mendapat jawaban setelah dua bulan."], en: ["You apply on the official site. There is no date for the next round yet.", "You also need rank 4 or higher in the Roblox group, says one player who was not completely sure.", "Expect a long wait. One applicant still had no answer after two months."] } },
+        { nama: "Bounty", id: "Kalau kabur dari kejaran polisi, kamu mendapat bounty.", en: "Escape a police chase and you get a bounty on your head." },
         { nama: t("Tuntutan", "Charges"), id: "Setelah ditangkap, tuntutanmu tercatat dan bisa dilihat pemain lain.", en: "Once arrested, your charges go on a record that other players can see." },
         { nama: t("Pengacara", "Lawyers"), id: "Hubungi lewat Jail Phone. Peluang menangnya berbeda di tiap tingkat. Kamu bisa bebas lebih cepat, atau malah dihukum lebih lama.", en: "Call one from the Jail Phone. Each tier has a different success rate. You can get out early or end up with more time." },
         { nama: "Ankle Monitor", id: "Dipasang setelah bebas, sehingga polisi bisa melacakmu lewat tablet.", en: "You wear one after release, so the police can track you on their tablet." },
@@ -131,16 +185,16 @@ export default {
     },
     {
       judul: t("Motor Limited dan event", "Limited and event bikes"),
-      ket: t("Yang sudah berhenti dijual bisa dicari lewat trade antar pemain. Daftarnya dari update log sampai 20 Desember.", "Bikes that left the shop can still come from player trades. The list comes from the update logs up to 20 December."),
+      ket: t("Yang sudah berhenti dijual bisa dicari lewat trade antar pemain. Daftarnya dari update log sampai 20 Desember dan chat pemain sampai 29 Desember.", "Bikes that left the shop can still come from player trades. The list comes from the update logs up to 20 December and player chat up to 29 December."),
       baris: [
-        { nama: "2020 Honda CRF250R Candy Cane", id: "Limited Natal, masih dijual.", en: "Christmas Limited, still on sale." },
-        { nama: "Suzuki LTR450R Peppermint", id: "Limited Natal, masih dijual.", en: "Christmas Limited, still on sale." },
-        { nama: "GasGas MC 250 Elf Racing", id: "Dibeli dengan Candy Canes.", en: "Bought with Candy Canes." },
-        { nama: "Suzuki RM-Z 450 Gingerbread", id: "Dibeli dengan Candy Canes.", en: "Bought with Candy Canes." },
+        { nama: "2020 Honda CRF250R Candy Cane", kelas: "trading", id: "Limited Natal. Keluar dari toko sekitar 27 Desember, kata pemain.", en: "Christmas Limited. It left the shop around 27 December, players say." },
+        { nama: "Suzuki LTR450R Peppermint", kelas: "trading", id: "Quad Limited Natal. Keluar dari toko di hari yang sama.", en: "Christmas Limited quad. It left the shop on the same day." },
+        { nama: "GasGas MC 250 Elf Racing", id: "Dibeli dengan Candy Canes selama event Natal.", en: "Bought with Candy Canes during the Christmas event." },
+        { nama: "Suzuki RM-Z 450 Gingerbread", id: "Dibeli dengan Candy Canes selama event Natal.", en: "Bought with Candy Canes during the Christmas event." },
         { nama: "Honda CRF450R Supreme", id: "Dijual satu minggu pada Desember.", en: "On sale for one week in December." },
         { nama: "Yamaha 50th Anniversary", id: "YZ125, YZ250F, dan YZ450F, masing-masing 250 unit dengan uang game. Dihapus Desember.", en: "YZ125, YZ250F and YZ450F, 250 copies each for in-game cash. Removed in December." },
-        { nama: "Yamaha Banshee 350 Orange Monster", id: "Dijual hampir satu minggu pada November.", en: "On sale for almost a week in November." },
-        { nama: "Yamaha 70th Anniversary", id: "YZ125, YZ250F, dan YZ450F, masing-masing 250 unit dengan uang game. Dihapus November.", en: "YZ125, YZ250F and YZ450F, 250 copies each for in-game cash. Removed in November." },
+        { nama: "Yamaha Banshee 350 Orange Monster", kelas: "trading", id: "Dijual hampir satu minggu pada November.", en: "On sale for almost a week in November." },
+        { nama: "Yamaha 70th Anniversary", kelas: "trading", id: "YZ125, YZ250F, dan YZ450F, masing-masing 250 unit dengan uang game. Dihapus November.", en: "YZ125, YZ250F and YZ450F, 250 copies each for in-game cash. Removed in November." },
         { nama: t("Motor Halloween", "Halloween bikes"), id: "KTM 450 SX-F Ghost Face, Honda CR85 Chucky, Yamaha YZ250F Horror, Honda TRX-450R Graveyard, Kawasaki KFX450R Frankenstein, dan 2020 Yamaha YZ450F Reaper. Dihapus November.", en: "KTM 450 SX-F Ghost Face, Honda CR85 Chucky, Yamaha YZ250F Horror, Honda TRX-450R Graveyard, Kawasaki KFX450R Frankenstein and 2020 Yamaha YZ450F Reaper. Removed in November." },
         { nama: "Stolen Yamaha YZ125", id: "Limited bulan Oktober.", en: "The October Limited." },
         { nama: t("Limited September", "September Limiteds"), id: "Yamaha YZ450F 60th Anniversary, Yamaha YZ250 Clapped, Kawasaki KX450F Black Factory, dan Yamaha Banshee 350 Fox No Fear.", en: "Yamaha YZ450F 60th Anniversary, Yamaha YZ250 Clapped, Kawasaki KX450F Black Factory and Yamaha Banshee 350 Fox No Fear." },
@@ -148,13 +202,16 @@ export default {
     },
     {
       judul: t("PBL Realism", "PBL Realism"),
-      ket: t("Belum rilis per 21 Desember. Ini penjelasan developer. Pilihan ini mati secara default, jadi fisika yang sekarang tidak berubah.", "Not out as of 21 December. This is how the developer describes it. It is off by default, so the current physics stay the same."),
+      ket: t("Belum rilis per 29 Desember. Ini penjelasan developer. Pilihan ini mati secara default, jadi fisika yang sekarang tidak berubah.", "Not out as of 29 December. This is how the developer describes it. It is off by default, so the current physics stay the same."),
       baris: [
+        { nama: t("Cara menyalakannya", "How to turn it on"), id: "Belum bisa. Pengaturannya belum ada di game, dan motor Realism tidak dijual.", en: "You can't yet. The setting is not in the game, and Realism bikes are not for sale.",
+          butir: { id: ["Motor Realism yang kamu lihat di server dibagikan developer ke sebagian pemain untuk uji coba. Pemain bilang pembagian itu sudah selesai.", "Mau mencobanya? Minta pemiliknya meminjamkan motornya sebentar. Developer sendiri menyarankan cara ini.", "Tanggal rilisnya belum ada. Developer menulis pada 17 Desember bahwa Realism hampir selesai, sedangkan seorang pemain di chat memperkirakan beberapa bulan lagi."], en: ["The Realism bikes you see on servers were handed out to some players for testing. Players say that is over.", "Want to try it? Ask an owner to let you ride theirs for a moment. The developer suggests this too.", "There is no release date. On 17 December the developer wrote that Realism was almost finished, while a player in chat expects a few more months."] } },
         { nama: t("Motor yang didukung", "Supported bikes"), id: "Dirt bike dan e-bike dulu. Kategori lain menyusul.", en: "Dirt bikes and e-bikes first. Other categories will follow." },
         { nama: "2-stroke", id: "Punya powerband dan tidak punya engine braking.", en: "Has a real powerband and no engine braking." },
         { nama: "4-stroke", id: "Punya engine braking, dengan tenaga dan handling yang berbeda.", en: "Has engine braking, with different power and handling." },
         { nama: t("Rem", "Brakes"), id: "Gas dan rem tidak bisa ditahan bersamaan untuk melambat. Rem juga bisa melemah kalau ditahan terus.", en: "You cannot hold gas and brakes together to slow down. Brakes also fade if you hold them." },
-        { nama: t("Jatuh", "Falling"), id: "Terlalu miring, terlalu banyak gas, atau belok terlalu tajam membuatmu tergelincir.", en: "Leaning too far, too much throttle or turning too hard makes you slide out." },
+        { nama: t("Jatuh", "Falling"), id: "Terlalu miring, terlalu banyak gas, atau belok terlalu tajam membuatmu tergelincir.", en: "Leaning too far, too much throttle or turning too hard makes you slide out.",
+          foto: [g("miring-rendah", "Wheelie miring rendah, dari pengumuman resmi PBL Realism", "A low leaning wheelie, from the official PBL Realism announcement")] },
         { nama: t("Suara", "Sound"), id: "Motor Realism punya suara sendiri, jadi pemain lain bisa mengenalinya.", en: "Realism bikes have their own sounds, so others can tell you are using it." },
       ],
     },
@@ -162,8 +219,8 @@ export default {
   lain: [
     {
       soal: "kode",
-      id: ["Kenapa OBLOXKZ dan NEWYORK masuk arsip?", "Developer punya daftar kode aktif di Discord yang terus diedit. Pada 21 Desember isinya tinggal 17MVISITS, MERRYCHRISTMAS, dan Mr2MuchMotion. Kode lain sudah tidak tercantum, jadi kami pindahkan ke arsip."],
-      en: ["Why are OBLOXKZ and NEWYORK in the archive?", "The developer keeps an edited list of active codes on Discord. On 21 December it only had 17MVISITS, MERRYCHRISTMAS and Mr2MuchMotion. The other codes are no longer on it, so we moved them to the archive."],
+      id: ["Kenapa OBLOXKZ dan NEWYORK masuk arsip?", "Developer punya daftar kode aktif di Discord yang terus diedit. Pada 29 Desember isinya tetap 17MVISITS, MERRYCHRISTMAS, dan Mr2MuchMotion. Kode lain sudah tidak tercantum, jadi kami pindahkan ke arsip."],
+      en: ["Why are OBLOXKZ and NEWYORK in the archive?", "The developer keeps an edited list of active codes on Discord. On 29 December it still only had 17MVISITS, MERRYCHRISTMAS and Mr2MuchMotion. The other codes are no longer on it, so we moved them to the archive."],
     },
     {
       id: ["Ada Project Bikelife yang minta bayar Robux. Itu asli?", "Bukan. Game resminya gratis dan dibuat oleh grup Project Bikelife yang punya centang di Roblox. Pada November developer memperingatkan ada tiruan yang memasang harga masuk 25 Robux."],
@@ -174,12 +231,12 @@ export default {
       en: ["Why did the game disappear in November?", "Roblox took it down for about four days in mid-November. The developer said the cause was a Statue of Liberty asset on the New York map and one system that did not follow the latest Roblox policies. Bikes, cash and progress were still there when it came back."],
     },
     {
-      id: ["Bagaimana cara trade motor yang aman?", "Pakai sistem trade di dalam game saja, dan jangan pernah memberikan password akunmu. Menjual motor, uang game, atau akun dengan uang asli dilarang, begitu juga menukarnya dengan barang di luar game. Pelanggarnya bisa kena ban permanen."],
-      en: ["How do I trade bikes safely?", "Only use the in-game trade system, and never hand over your account password. Selling bikes, in-game cash or accounts for real money is banned, and so is swapping them for things outside the game. Offenders can be banned for good."],
+      id: ["Bagaimana cara trade motor yang aman?", "Pakai sistem trade di dalam game saja. Jangan mengklik tautan untuk join, dan jangan pernah memberikan password akunmu. Menjual motor, uang game, atau akun dengan uang asli dilarang, begitu juga menukarnya dengan barang di luar game. Pelanggarnya bisa kena ban permanen."],
+      en: ["How do I trade bikes safely?", "Only use the in-game trade system. Do not click links to join someone, and never hand over your account password. Selling bikes, in-game cash or accounts for real money is banned, and so is swapping them for things outside the game. Offenders can be banned for good."],
     },
     {
-      id: ["Untuk apa Candy Canes?", "Itu mata uang event Natal. Kumpulkan lewat Christmas Event, lalu tukarkan dengan motor Natal. Saat Halloween sistemnya sama, dengan Soul Coins."],
-      en: ["What are Candy Canes for?", "They are the currency of the Christmas event. Collect them in the event, then spend them on Christmas bikes. Halloween worked the same way with Soul Coins."],
+      id: ["Untuk apa Candy Canes?", "Itu mata uang event Natal. Kumpulkan lewat Christmas Event, lalu tukarkan dengan Elf Racing atau Gingerbread. Jangan disimpan terlalu lama, karena seorang staf bilang motor Natal lain tidak jadi datang. Saat Halloween sistemnya sama, dengan Soul Coins."],
+      en: ["What are Candy Canes for?", "They are the currency of the Christmas event. Collect them in the event, then spend them on the Elf Racing or the Gingerbread. Do not save them for long, because a staff member says no other Christmas bikes are coming. Halloween worked the same way with Soul Coins."],
     },
   ],
   gambar: [],
@@ -223,7 +280,7 @@ export default {
         en: ["Tricks: left hand throttle, right hand brake, left foot brake and criss cross hands", "Trick Jump Movements: your character jumps into the trick, and you can turn it off", "New York: day and night, street lights and an option to remove traffic", "Input Display: shows the keys you press on screen", "Limiteds: YZ125, YZ250F and YZ450F 50th Anniversary, 250 copies each"],
       } },
     { waktu: "2026-11-26T16:53:00Z", kode: ["THANKSGIVING2026"],
-      id: ["Hadiah Thanksgiving", "Kode $25,000 yang berlaku satu hari, ditambah 2x XP, Cash, dan Crew Points selama 3 jam."],
+      id: ["Hadiah Thanksgiving", "Kode $25.000 yang berlaku satu hari, ditambah 2x XP, Cash, dan Crew Points selama 3 jam."],
       en: ["Thanksgiving rewards", "A $25,000 code for one day, plus 2x XP, Cash and Crew Points for 3 hours."] },
     { waktu: "2026-11-22T20:45:00Z", besar: true, kode: [],
       id: ["Patch 2.8: Orange Monster", "Enam motor baru dan perbaikan suara. Motor 70th Anniversary berhenti dijual."],
@@ -277,7 +334,7 @@ export default {
       id: ["Patch 2.0: Halloween", "Event Halloween tiap jam, Soul Coins, dan sistem trade."],
       en: ["Patch 2.0: Halloween", "Halloween events every hour, Soul Coins and the trading system."],
       rincian: {
-        id: ["Trade: pemain sekarang bisa bertukar motor", "Halloween: event tiap jam dan boss langka", "Impound: motor bisa disita", "Event Tracker: app baru di ponsel", "Batas uang: naik menjadi $7.5 juta", "Motor baru: Yamaha RD135, Yamaha DT175, dan 2008 Suzuki DRZ400 SM"],
+        id: ["Trade: pemain sekarang bisa bertukar motor", "Halloween: event tiap jam dan boss langka", "Impound: motor bisa disita", "Event Tracker: app baru di ponsel", "Batas uang: naik menjadi $7,5 juta", "Motor baru: Yamaha RD135, Yamaha DT175, dan 2008 Suzuki DRZ400 SM"],
         en: ["Trading: players can now swap bikes", "Halloween: events every hour and rare bosses", "Impound: bikes can be impounded", "Event Tracker: a new phone app", "Cash cap: raised to $7.5 million", "New bikes: Yamaha RD135, Yamaha DT175 and 2008 Suzuki DRZ400 SM"],
       } },
     { waktu: "2026-10-06T04:01:00Z", besar: true, kode: ["PBL4L", "TRAILMAP"],
@@ -298,7 +355,7 @@ export default {
       id: ["Patch 1.7: anti-cheat dan menu baru", "Celah uang tanpa batas ditutup, dan data pemain disimpan otomatis."],
       en: ["Patch 1.7: anti-cheat and a new menu", "An infinite money exploit was closed, and player data now saves automatically."],
       rincian: {
-        id: ["Main Menu: tampilan baru", "Penyimpanan: otomatis tiap 120 detik", "Wheelie dan stoppie: dihitung lebih akurat", "Group Claim: hadiah $1,000 sekarang masuk", "Limited: Kawasaki KX450F Black Factory"],
+        id: ["Main Menu: tampilan baru", "Penyimpanan: otomatis tiap 120 detik", "Wheelie dan stoppie: dihitung lebih akurat", "Group Claim: hadiah $1.000 sekarang masuk", "Limited: Kawasaki KX450F Black Factory"],
         en: ["Main Menu: a new design", "Saving: automatic every 120 seconds", "Wheelies and stoppies: tracked more accurately", "Group Claim: the $1,000 reward now arrives", "Limited: Kawasaki KX450F Black Factory"],
       } },
     { waktu: "2026-09-11T15:51:00Z", kode: ["NEVERFORGET", "911"],

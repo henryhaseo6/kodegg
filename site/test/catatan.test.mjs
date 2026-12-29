@@ -448,12 +448,30 @@ test("Project Bikelife: 26 kode resmi, 25 di antaranya ada di riwayat update, cu
   assert.deepEqual([...c.update.flatMap((u) => u.kode), "Mr2MuchMotion"].sort(), [...resmi].sort());
   const { aktif, mati } = kodeDiscord({ pesan: [] }, { platform: "roblox", now: Date.parse("2026-12-22T00:00:00Z"), manual });
   assert.deepEqual(aktif.get(id).map((k) => k.code).sort(), ["17MVISITS", "MERRYCHRISTMAS", "Mr2MuchMotion"]);
+  assert.equal(aktif.get(id).find((k) => k.code === "Mr2MuchMotion").reward, "10 Free Levels");
   assert.equal(mati.length, 23);
   for (const e of c.ejaan) assert.ok(resmi.includes(e.kode), e.kode);
   for (const u of c.update) if (u.gambar) assert.ok(existsSync(new URL(`../public${u.gambar.src}`, import.meta.url)), u.gambar.src);
   const n = (s) => (s.match(/\d[\d.,]*\d|\d/g) ?? []).map((x) => x.replace(/[.,]/g, "")).sort().join(" ");
   for (const t of c.angka) for (const b of t.baris) assert.equal(n(b.id), n(b.en), b.nama.en ?? b.nama);
   for (const u of c.update) if (u.rincian) u.rincian.id.forEach((r, i) => assert.equal(n(r), n(u.rincian.en[i]), r));
+});
+
+test("Project Bikelife: tiga halaman topik, tiap gambar dipakai dan ukurannya benar, tautan barisnya ada, angkanya sama di dua bahasa", async () => {
+  const c = catatanGame("project-bikelife"), topik = c.angka.filter((a) => a.soal === "kelas"), slug = topik.map((a) => a.kelas.slug);
+  const { gambarTopik } = await import("../src/catatan/project-bikelife-topik.mjs"), sharp = (await import("sharp")).default;
+  assert.deepEqual(slug, ["trading", "leveling", "controls"]);
+  for (const a of topik) assert.ok(a.baris.length >= 10, a.kelas.slug);
+  const baris = c.angka.flatMap((a) => a.baris), foto = baris.flatMap((b) => b.foto ?? []);
+  for (const b of baris) if (b.kelas) assert.ok(slug.includes(b.kelas), b.nama.en ?? b.nama);
+  assert.deepEqual([...new Set(foto.map((f) => f.src.split("/").at(-1).slice(0, -5)))].sort(), [...gambarTopik].sort());
+  const ukuran = async (src) => { const m = await sharp(new URL(`../public${src}`, import.meta.url).pathname).metadata(); return [m.width, m.height]; };
+  for (const f of foto) assert.deepEqual(await ukuran(f.src), [f.lebar, f.tinggi], f.src);
+  for (const a of topik) { assert.deepEqual(await ukuran(a.kelas.utama.src), [768, 432]); assert.deepEqual(await ukuran(a.kelas.gambar), [480, 270]); }
+  const n = (s) => (s.match(/\d[\d.,]*\d|\d/g) ?? []).map((x) => x.replace(/[.,]/g, "")).sort().join(" ");
+  for (const f of foto) assert.equal(n(f.id), n(f.en), f.en);
+  for (const b of baris) for (const l of [b.butir, b.langkah]) { assert.equal(l?.id.length, l?.en.length); (l?.id ?? []).forEach((x, i) => assert.equal(n(x), n(l.en[i]), x)); }
+  for (const u of c.update) assert.equal(n(u.id[1]), n(u.en[1]), u.id[0]);
 });
 
 test("Mechanic Legends: 2 kode update Natal aktif, 7 kode lama mati menurut daftar developer, yang pernah diumumkan ada di riwayat update, dan angkanya sama di dua bahasa", async () => {
