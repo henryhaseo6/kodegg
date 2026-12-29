@@ -1,6 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { loadUpdateBeranda, loadUpdateBerita, pilihBeranda, updateBerita, wakilUpdate } from "../src/lib/update-beranda.mjs";
+import { existsSync } from "node:fs";
+import { gambarBaris, loadUpdateBeranda, loadUpdateBerita, pilihBeranda, updateBerita, wakilUpdate } from "../src/lib/update-beranda.mjs";
 import { loadCatalog } from "../src/lib/catalog.mjs";
 import { loadRobloxCatalog } from "../src/lib/roblox.mjs";
 
@@ -29,6 +30,16 @@ test("beranda: yang teramai dulu, dua tempat untuk game mobile, urut dari update
   assert.deepEqual(nama([...rbx, ...mob]), ["r1", "m1", "r2", "m2", "r3", "r4"]);
   assert.deepEqual(nama(rbx), ["r1", "r2", "r3", "r4", "r5", "r6"], "tanpa game mobile tempatnya diisi Roblox");
   assert.deepEqual(nama([rbx[0], ...mob]), ["r1", "m1", "m2", "m3"]);
+});
+
+test("gambar baris: milik update-nya dulu, lalu galeri, artwork panduan, dan gambar halaman kode; ikon cuma kalau tak ada semuanya", () => {
+  const x = u(1, "New map");
+  assert.equal(gambarBaris("gov", { ...x, gambar: { src: "/a.webp" } }), "/a.webp");
+  assert.equal(gambarBaris("fish-it", x), "/assets/galeri/fish-it.webp");
+  assert.equal(gambarBaris("gov", x), "/assets/catatan/nikke-atas.webp");
+  assert.equal(gambarBaris("bee-swarm-simulator", x), "/assets/kode/bee-swarm-simulator.webp");
+  for (const g of ["gov", "mlbb", "wuwa", "gi", "bee-swarm-simulator"]) assert.ok(existsSync(`public${gambarBaris(g, x)}`), g);
+  assert.equal(gambarBaris("game-tanpa-gambar", x), null);
 });
 
 test("data asli: tiap game sekali, judul & tautan lengkap di kedua bahasa", async () => {

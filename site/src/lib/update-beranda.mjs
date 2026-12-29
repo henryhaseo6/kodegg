@@ -2,7 +2,9 @@
 // HoYoLAB dan Wuthering Waves. Sumbernya sama dengan halaman Update tiap game: tulisan tangan di
 // src/catatan/ + ringkasan otomatis pengumuman resmi (lib/update-resmi.mjs). Halaman Berita memakai
 // data yang sama untuk SEMUA game (loadUpdateBerita, 25 Des 2026).
-import { gambarGaleri, bannerUpdate } from "./banner-event.mjs";
+import { gambarGaleri, gambarKode, bannerUpdate } from "./banner-event.mjs";
+import { catatanGame } from "./catatan.mjs";
+import { gambarAtas } from "./gambar-atas.mjs";
 import { punyaHalaman, riwayatGame, subPaths, tandaUpdate } from "./halaman-game.mjs";
 import { semuaUpdateGame } from "./update-resmi.mjs";
 
@@ -50,6 +52,17 @@ export function pilihBeranda(calon, { maks = 6, jatahMobile = 2 } = {}) {
 /** Bentuk entri otomatis disamakan dengan tulisan tangan: `id`/`en` = [judul, isi]. */
 const samakan = (u) => (u.judul ? { ...u, id: [u.judul.id, u.isi?.id], en: [u.judul.en, u.isi?.en] } : u);
 
+const gambarPanduan = (game) => { const c = catatanGame(game); return c?.halaman ? gambarAtas(game, "panduan", c, [])?.src : null; };
+
+/**
+ * Gambar sebuah baris update: gambar update-nya, banner event Roblox-nya, lalu gambar resmi gamenya. Galeri cuma ada
+ * untuk Roblox; game mobile memakai artwork halaman Panduannya, game tanpa panduan gambar halaman kodenya (user 29 Des
+ * 2026: NIKKE dan Mobile Legends di beranda cuma menampilkan ikon). Artwork panduan didahulukan karena gambar halaman
+ * kode sebagian bertuliskan versi lama. null = pakai ikon.
+ */
+export const gambarBaris = (game, u) =>
+  u.gambar?.src ?? bannerUpdate(game, u.waktu)?.src ?? gambarGaleri(game)?.src ?? gambarPanduan(game) ?? gambarKode(game)?.src ?? null;
+
 /** Baris update dari semua game yang halamannya terindeks. `pilih(riwayat)` → update yang dipakai dari satu game. */
 async function barisUpdate({ mobile, roblox, kodeMobile = [] }, pilih, now) {
   const jumlah = {};
@@ -68,7 +81,7 @@ async function barisUpdate({ mobile, roblox, kodeMobile = [] }, pilih, now) {
       const tanda = berhalaman ? `#${tandaUpdate(u, riwayat)}` : "";
       calon.push({
         ...g, waktu: u.waktu, event: u.jenis === "event", judul: { id: u.id[0], en: u.en[0] }, isi: { id: u.id[1] ?? "", en: u.en[1] ?? "" },
-        gambar: u.gambar?.src ?? bannerUpdate(g.id, u.waktu)?.src ?? gambarGaleri(g.id)?.src ?? null,
+        gambar: gambarBaris(g.id, u),
         tautan: { id: dasar.id + tanda, en: dasar.en + tanda },
       });
     }
