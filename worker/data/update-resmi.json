@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T19:06:39.714Z",
+ "updatedAt": "2026-12-29T20:07:03.561Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -2820,6 +2820,23 @@
     }
    }
   ],
+  "clean-the-graveyard": [
+   {
+    "id": "1587478054421641140",
+    "waktu": "2026-12-29T14:31:02.090Z",
+    "url": "https://www.roblox.com/events/2822314708208583324",
+    "jenis": "event",
+    "sampai": "2027-01-12",
+    "judul": {
+     "id": "Ancient Egypt Map: cari pharaoh yang hilang",
+     "en": "Ancient Egypt Map: find the lost pharaoh"
+    },
+    "isi": {
+     "id": "Cuci 5.000 sandy graves dan temukan makam tersembunyi. Ada 12 legends baru untuk Logbook, 5 pets baru di Egypt Coffin, dan Sandstorms dengan 2x coins. Berakhir 12 Januari.",
+     "en": "Wash 5,000 sandy graves and uncover hidden tombs. There are 12 new legends for your Logbook, 5 new pets in the Egypt Coffin, and Sandstorms with 2x coins. Ends 12 January."
+    }
+   }
+  ],
   "climb-and-jump-tower": [
    {
     "id": "1585673482254761927",
@@ -3504,6 +3521,22 @@
    }
   ],
   "decorate-a-cake": [
+   {
+    "id": "1587561090999569633",
+    "waktu": "2026-12-29T20:00:59.553Z",
+    "url": "https://www.roblox.com/events/3647139256316592737",
+    "jenis": "event",
+    "sampai": "2026-12-31",
+    "selesai": "2026-12-31T20:00:59.553Z",
+    "judul": {
+     "id": "Perpisahan Natal: hadiah dari Santa Claus dan kejutan Rudolph",
+     "en": "Christmas farewell: a gift from Santa Claus and a Rudolph surprise"
+    },
+    "isi": {
+     "id": "Pemain bisa berpamitan dengan Santa Claus dan reindeer, membuka hadiah yang ditinggalkan Santa, serta memberi makan Rudolph untuk mendapat kejutan.",
+     "en": "Players can say goodbye to Santa Claus and the reindeer, open a gift that Santa left behind, and feed Rudolph for a surprise."
+    }
+   },
    {
     "id": "1583514208904562194",
     "waktu": "2026-12-18T16:00:07.674Z",
@@ -6517,6 +6550,22 @@
    }
   ],
   "mafia": [
+   {
+    "id": "1587560975815784076",
+    "waktu": "2026-12-29T20:00:32.091Z",
+    "url": "https://www.roblox.com/events/47975301487133298",
+    "jenis": "event",
+    "sampai": "2027-01-04",
+    "selesai": "2027-01-04T20:00:32.091Z",
+    "judul": {
+     "id": "Empat disguise LIMITED New Year: Aurelia, Hana, Fergus, dan Dorian",
+     "en": "Four LIMITED New Year disguises: Aurelia, Hana, Fergus and Dorian"
+    },
+    "isi": {
+     "id": "Tersedia di disguise shop mulai 29 Desember pukul 8PM GMT dan hilang pada 4 Januari pukul 8PM GMT. Menurut pengumuman resminya, disguise ini tidak akan kembali.",
+     "en": "Available in the disguise shop from 29 December at 8PM GMT, leaving on 4 January at 8PM GMT. According to the official announcement, these disguises will never return."
+    }
+   },
    {
     "id": "1583574764428094903",
     "waktu": "2026-12-18T20:00:45.236Z",
@@ -14020,6 +14069,44 @@
  },
  "kodeNyasar": [
   {
+   "id": "1587561090999569633",
+   "waktu": "2026-12-29T20:00:59.553Z",
+   "game": "decorate-a-cake",
+   "platform": "roblox",
+   "server": "Decorate a Cake (event Roblox)",
+   "url": "https://www.roblox.com/events/3647139256316592737",
+   "situs": true,
+   "event": true,
+   "cuplikan": "GOODBYE CHRISTMAS! Say bye to Santa Claus 🎁 Open a gift that Santa left for you 🦌 Say goodbye to the reindeer 🥕 Feed Rudolph for a surprise 🎟️ Code RUDOLPH",
+   "kode": [],
+   "kandidat": [],
+   "ragu": [
+    {
+     "code": "RUDOLPH",
+     "alasan": "tertulis di event resmi gamenya di Roblox, belum ada di daftar kode kita"
+    }
+   ]
+  },
+  {
+   "id": "1587383494261266686",
+   "waktu": "2026-12-29T08:15:17.191Z",
+   "game": "build-a-muay-thai-gym",
+   "platform": "roblox",
+   "server": "Build a Muay Thai Gym (event Roblox)",
+   "url": "https://www.roblox.com/events/4376836102525420085",
+   "situs": true,
+   "event": true,
+   "cuplikan": "New Year UPDATE! ฟรี ของขวัญ 3 ชิ้น! ⚡ มาแล้ววันนี้ • ประตูฟ้าแรงก์ S 5 ด่านใหม่ ปิดท้ายด้วยรามสูร เจ้าแห่งสายฟ้า • ต้นกล้วยเมขลา ปลดล็อกเมื่อโค่นมัจจุราช • นักชกใหม่ 3 คน: พิรุณ, อรชุน และเมขลา 🎆 เตะส่งปีเก่า 31 ธ.ค. – 3 ม.ค. (เวลาไทย) • พลุทุกชั่วโมง พร้อมโชค x2 ฟรี 10 นาที • นับถอยหลังข้ามปีด้วย",
+   "kode": [],
+   "kandidat": [],
+   "ragu": [
+    {
+     "code": "NEWYEARMUAY2027",
+     "alasan": "tertulis di event resmi gamenya di Roblox, belum ada di daftar kode kita"
+    }
+   ]
+  },
+  {
    "id": "1586366775288082459",
    "waktu": "2026-12-26T12:55:12.498Z",
    "game": "restaurant-tycoon-2",
@@ -14040,10 +14127,6 @@
   }
  ],
  "dibaca": {
-  "1584284284486421730": "18ac3ec03541",
-  "1584285119391338707": "c905879738ac",
-  "1584290353215709215": "d2794cd77b5f",
-  "1584293245838426224": "07c3a801074f",
   "1584337228032205948": "f28edf482b34",
   "1584360662883238051": "3b8d54ceac60",
   "1584369828998129004": "922848cb797c",
@@ -15736,7 +15819,12 @@
   "1587536291673800775": "408717378a33",
   "1587536503855120426": "af01caac7e39",
   "1587545758600198502": "692ced52532c",
-  "1587545914107924879": "6f429ae15eb9"
+  "1587545914107924879": "6f429ae15eb9",
+  "1587383494261266686": "357e9c242e89",
+  "1587561090999569633": "1316c0f3f7f5",
+  "1587560975815784076": "712ccfa105be",
+  "1587478054421641140": "00961ca67662",
+  "1587560887991896675": "39f4c5e4681e"
  },
  "grupPada": [
   "2026-12-29T09:13:43.760Z",
