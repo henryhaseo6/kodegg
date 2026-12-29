@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T13:06:46.395Z",
+ "updatedAt": "2026-12-29T13:21:28.888Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -8688,6 +8688,20 @@
   ],
   "project-delta": [
    {
+    "id": "1587458714984521821",
+    "waktu": "2026-12-29T13:07:53.566Z",
+    "url": "https://discord.com/channels/445330765891371040/937339700610474014/1587457131034968126",
+    "jenis": "update",
+    "judul": {
+     "id": "Patch 0.66g",
+     "en": "Patch 0.66g"
+    },
+    "isi": {
+     "id": "Patch 0.66g memperbaiki offset item yang dijatuhkan dan mengurangi peluang kamera tembus dinding saat leaning. Christmas truce pada bandit sudah berakhir.",
+     "en": "Patch 0.66g fixes the dropped item offset and reduces the chance of the camera clipping through walls when leaning. The Christmas truce on bandits has ended."
+    }
+   },
+   {
     "id": "1586718184713625631",
     "waktu": "2026-12-27T12:09:19.431Z",
     "url": "https://discord.com/channels/445330765891371040/937339700610474014/1586717615953281055",
@@ -15418,7 +15432,9 @@
   "1587453631806832863": "3bb76e6df876",
   "1585647075847062161": "f219fc2ad7fe",
   "1587085299694819090": "827c7b7db42e",
-  "1587454385665867859": "35cca648651e"
+  "1587454385665867859": "35cca648651e",
+  "1587459093394890972": "35cca648651e",
+  "1587458714984521821": "cf2e7dbc4be3"
  },
  "grupPada": [
   "2026-12-29T09:13:43.760Z",
