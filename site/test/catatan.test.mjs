@@ -1498,3 +1498,28 @@ test("Guardian Tales: kode ada di riwayat resminya, tiap hero disebut di update 
   const yatim = (d, set) => readdirSync(new URL(`../public/assets/catatan/${d}/`, import.meta.url)).filter((f) => !set.has(`/assets/catatan/${d}/${f}`));
   assert.deepEqual([...yatim("guardian-tales", berkas), ...yatim("guardian-tales-hero", new Set(H.map((h) => potret(h[0]))))], []);
 });
+test("Mighty Omega: kodenya resmi, tiap gambar dipakai dan ukurannya benar, angkanya sama di dua bahasa", async () => {
+  const { pesanManual } = await import("../../worker/src/pengumuman-manual.mjs");
+  const id = "mighty-omega", c = catatanGame(id), resmi = pesanManual().filter((p) => p.game === id).flatMap((p) => p.kode.map((k) => k.code));
+  for (const k of [...c.update.flatMap((u) => u.kode ?? []), ...c.ejaan.map((e) => e.kode)]) assert.ok(resmi.includes(k), k);
+  const { readdirSync } = await import("node:fs"), { UKURAN } = await import("../src/catatan/mighty-omega.mjs"), sharp = (await import("sharp")).default;
+  const foto = c.angka.flatMap((a) => a.baris).flatMap((b) => b.foto ?? []), semua = [...foto, ...c.update.flatMap((u) => u.gambar ?? [])];
+  assert.deepEqual([...new Set(foto.map((f) => f.src.split("/").at(-1).slice(0, -5)))].sort(), Object.keys(UKURAN).sort());
+  for (const f of semua) {
+    const m = await sharp(new URL(`../public${f.src}`, import.meta.url).pathname).metadata();
+    assert.deepEqual([m.width, m.height], [f.lebar, f.tinggi], f.src);
+  }
+  assert.deepEqual(readdirSync(new URL("../public/assets/catatan/mighty-omega/", import.meta.url)).filter((f) => !semua.some((g) => g.src.endsWith(`/${f}`))), []);
+  const n = (s) => (s.match(/\d[\d.,]*\d|\d/g) ?? []).map((x) => x.replace(/[.,]/g, "")).sort().join(" ");
+  for (const f of foto) assert.equal(n(f.id), n(f.en), f.en);
+
+  for (const t of c.angka) for (const b of t.baris) {
+    assert.equal(n(b.id), n(b.en), b.nama.en ?? b.nama);
+    for (const l of [b.butir, b.langkah]) { assert.equal(l?.id.length, l?.en.length); (l?.id ?? []).forEach((x, i) => assert.equal(n(x), n(l.en[i]), x)); }
+  }
+  for (const u of c.update) { assert.equal(n(u.id[1]), n(u.en[1]), u.id[0]); if (u.rincian) u.rincian.id.forEach((r, i) => assert.equal(n(r), n(u.rincian.en[i]), r)); }
+});
+test("tiap entri update tulisan sendiri punya daftar kode, walau kosong (halaman Update membacanya)", async () => {
+  const { catatanTulis } = await import("../src/lib/catatan.mjs");
+  for (const [id, c] of catatanTulis()) for (const u of c.update ?? []) assert.ok(Array.isArray(u.kode), `${id}: ${u.waktu}`);
+});
