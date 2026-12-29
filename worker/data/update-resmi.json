@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T09:13:43.766Z",
+ "updatedAt": "2026-12-29T09:21:48.661Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -7175,6 +7175,21 @@
    }
   ],
   "native-southerner": [
+   {
+    "id": "1587400024533377065",
+    "waktu": "2026-12-29T08:59:32.512Z",
+    "url": "https://discord.com/channels/1570993525959565333/1574132486311645345/1587394631484833838",
+    "jenis": "update",
+    "sampai": "2026-12-29",
+    "judul": {
+     "id": "Batas harian Rainbow Net naik jadi 100 draw",
+     "en": "Rainbow Net daily limit raised to 100 draws"
+    },
+    "isi": {
+     "id": "Per 29/12/2026, Rainbow Net bisa dipakai 100 draw sehari dari sebelumnya 40, dan batas koin di coin bag naik dari 40.000 ke 75.000. Peluang tiap hadiah tetap sama.",
+     "en": "As of 29/12/2026, the Rainbow Net allows 100 draws a day, up from 40, and the coin bag holds 75,000, up from 40,000. The chance for each prize is unchanged."
+    }
+   },
    {
     "id": "1587134088056152165",
     "waktu": "2026-12-28T15:43:35.999Z",
@@ -15109,7 +15124,9 @@
   "1585725763431190516": "f206910c159a",
   "1586423096398433109": "8d2ab2157c84",
   "1586089678946892725": "c422eb0f4cb8",
-  "1585367888226406660": "04eeddb7b8d2"
+  "1585367888226406660": "04eeddb7b8d2",
+  "1587400024533377065": "8eb8c4679dec",
+  "1587399868010201169": "22174d066c91"
  },
  "grupPada": [
   "2026-12-29T09:13:43.760Z",
