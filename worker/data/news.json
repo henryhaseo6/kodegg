@@ -1,10 +1,26 @@
 {
-  "updatedAt": "2026-12-29T10:01:45.301Z",
+  "updatedAt": "2026-12-29T11:02:07.414Z",
   "counts": {
     "active": 107,
     "archived": 200
   },
   "articles": [
+    {
+      "game": "zzz",
+      "gameName": "Zenless Zone Zero",
+      "title": {
+        "en": "Let's keep chatting here until closing time~",
+        "id": "Mari ngobrol di sini sampai tutup~"
+      },
+      "excerpt": {
+        "en": "Let's keep chatting here until closing time~ Thank you @ArtsJeze for the amazing artwork! Redeem Code: SEASUNBRINGER",
+        "id": "Mari ngobrol di sini sampai tutup~ Terima kasih @ArtsJeze untuk karyanya yang luar biasa! Redeem Code: SEASUNBRINGER"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/28/60c989682842b39a6b4e468363a2651c_1082548834797225393.png",
+      "url": "https://www.hoyolab.com/article/47982496",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-29T10:30:03.000Z"
+    },
     {
       "game": "gi",
       "gameName": "Genshin Impact",
@@ -388,22 +404,6 @@
       "url": "https://www.hoyolab.com/article/47942054",
       "source": "HoYoLAB",
       "publishedAt": "2026-12-25T10:00:08.000Z"
-    },
-    {
-      "game": "zzz",
-      "gameName": "Zenless Zone Zero",
-      "title": {
-        "en": "Zenless Zone Zero Version 3.5 \"In Our Times\" Special Program Announcement",
-        "id": "Pengumuman Acara Khusus Pra-Rilis V3.5 \"Pada Masa Kita\" | Zenless Zone Zero"
-      },
-      "excerpt": {
-        "en": "Dear Proxies, The Zenless Zone Zero Version 3.5 \"In Our Times\" Special Program will begin on December 30 at 19:30 (UTC+8)! Dawn breaks over Roscaelifer once again, and to commemora",
-        "id": "Dear Proxy: Acara Khusus Pra-Rilis Zenless Zone Zero V3.5 \"Pada Masa Kita\" akan resmi dimulai pada 30 Desember 19:30 (UTC+8)! Fajar kembali menyingsing di Roscaelifer! Untuk meraya"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/23/0/15ffa4325c9b7d21ba068fe2969c8284_6690210109530344023.png",
-      "url": "https://www.hoyolab.com/article/47938925",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-25T04:00:06.000Z"
     },
     {
       "game": "hsr",

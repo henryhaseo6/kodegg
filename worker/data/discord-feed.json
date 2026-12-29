@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T10:01:12.232Z",
+ "updatedAt": "2026-12-29T11:01:34.580Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -30,10 +30,10 @@
   "1583072703068373043": "1587323329390579764",
   "1583100724567609525": "1584285119391338707",
   "1583708059933614231": "1587303977819701511",
-  "1583710403215630387": "1587295398425403520",
+  "1583710403215630387": "1587412028904185949",
   "1583839939781599292": "1587168995088539821",
   "1584088213268594859": "1587267774734925869",
-  "1584114733475438642": "1587410019257810946",
+  "1584114733475438642": "1587410287445680140",
   "1584467313623699549": "1586294402022641778",
   "1584487925129805874": "1587323239187751003",
   "1584636479571886150": "1587374374573310023",
@@ -44,52 +44,6 @@
   "1587042077743775836": "1587310284719136879"
  },
  "pesan": [
-  {
-   "id": "1585486975312466042",
-   "waktu": "2026-12-23T23:38:08.176Z",
-   "game": "snipe-for-animals",
-   "platform": "roblox",
-   "server": "Snipe For Animals",
-   "url": "https://discord.com/channels/1573670144268574863/1573674630286151742/1585441409811615907",
-   "channelAsal": "Snipe For Animals #sub-announcements",
-   "kode": [],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "<@&1573674550351237261> Thank you all for helping us reach 50k members! 🎉 We appreciate all of the support we've gotten from you all ❤️ You're all amazing ❤️",
-   "ai": true
-  },
-  {
-   "id": "1585487029242957845",
-   "waktu": "2026-12-23T21:20:05.998Z",
-   "game": "shinobi-origins",
-   "platform": "roblox",
-   "server": "Shinobi Origins",
-   "url": "https://discord.com/channels/1572328438461890660/1572445218983383040/1585406671839170712",
-   "channelAsal": "Shinobi Origins #codes",
-   "kode": [
-    {
-     "code": "500KVISITS",
-     "reward": null,
-     "endsAt": "2026-12-24T21:20:05.998Z"
-    },
-    {
-     "code": "60KLIKES",
-     "reward": "Reset status and skill tree",
-     "endsAt": "2026-12-24T21:20:05.998Z"
-    },
-    {
-     "code": "80KDC",
-     "reward": null,
-     "endsAt": "2026-12-24T21:20:05.998Z"
-    }
-   ],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "<@&1573915974573232249> **80KDC** **500KVISITS** **60KLIKES - Reset status and skill tree** 1 Day only.",
-   "ai": true
-  },
   {
    "id": "1585487109274206381",
    "waktu": "2026-12-23T23:44:57.338Z",
@@ -16518,7 +16472,8 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "<@&1132507262020227103> Hey Timekeeper! New tweet has been posted on the Pirate Radio board. Please check it out! [Quoted](https://twitter.com/Reverse1999_GL/status/2137851130407158231) [@Reverse1999_GL](https://twitter.com/Reverse1999_GL/status/2118335021954023645) Announcement ",
-   "ai": true
+   "ai": true,
+   "dihapus": true
   },
   {
    "id": "1587410019257810946",
@@ -16534,6 +16489,33 @@
    "kandidat": [],
    "cuplikan": "# The First Chiming New Year Fan Creation Special Program | Reverse: 1999 <:youtube:1133024223338713382> Youtube Link: <https://www.youtube.com/live/HZX3BbSLM3E> 🕒 Time: <t:1798797600:f> | <t:1798797600:f>",
    "ai": true
+  },
+  {
+   "id": "1587410287445680140",
+   "waktu": "2026-12-29T09:52:39.140Z",
+   "game": "fisch",
+   "platform": "roblox",
+   "server": "Fisch",
+   "url": "https://discord.com/channels/1254502244926361620/1292973659341983848/1587407997171400774",
+   "channelAsal": "Fisch #sub-announcements",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "## Security Notice > **Don't panic**, but be careful when joining random Roblox games **at the moment**! Currently there's two vulnerabilities that can be abused by **simply just joining a Roblox game**: 1. Steals your authentication cookie. 2. The other one is able to execute co",
+   "ai": true
+  },
+  {
+   "id": "1587412028904185949",
+   "waktu": "2026-12-29T10:08:40.380000+00:00",
+   "game": "r1999",
+   "platform": "mobile",
+   "server": "Reverse: 1999",
+   "url": "https://discord.com/channels/928141101846650890/1130791835606982686/1587409905474605161",
+   "channelAsal": "Reverse: 1999 #twitter-feed",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "@Radio News Hey Timekeeper! New tweet has been posted on the Pirate Radio board. Please check it out! [Quoted](https://twitter.com/Reverse1999_GL/status/2137851130407158231) [@Reverse1999_GL](https://twitter.com/Reverse1999_GL/status/2118335021954023645) Announcement of Results T"
   }
  ]
 }

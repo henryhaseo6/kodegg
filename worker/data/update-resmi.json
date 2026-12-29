@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T10:16:18.442Z",
+ "updatedAt": "2026-12-29T11:07:41.305Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -2499,7 +2499,8 @@
     "isi": {
      "id": "Dibuka pada Christmas Day, dengan hingga 5 gift baru untuk dibuka dan 12 mobil eksklusif dari Christmas Shop. Gift bisa mulai dikumpulkan di event Week 1 dan Week 2.",
      "en": "Unlocks on Christmas Day with up to 5 new gifts to open and 12 exclusive cars from the Christmas Shop. Gifts can be collected in the Week 1 and Week 2 events."
-    }
+    },
+    "selesai": "2026-12-31T12:00:45.721Z"
    },
    {
     "id": "1585335080686562119",
@@ -2852,7 +2853,8 @@
     "isi": {
      "id": "Buka hadiah di panggung Town plaza untuk mendapat Christmas teddy, satu untuk setiap pemain. Showcase berlangsung sampai 4 Januari pukul 08:00 UTC.",
      "en": "Unwrap the present on the Town plaza stage to get a Christmas teddy, one for everyone. The showcase runs until 4 January at 08:00 UTC."
-    }
+    },
+    "selesai": "2027-01-04T08:00:00.000Z"
    },
    {
     "id": "1583861465088991031",
@@ -6748,7 +6750,8 @@
     "isi": {
      "id": "Kumpulkan Candy Canes lalu tukarkan dengan kendaraan festive, skin jet, dan senjata. Hanya tersedia dalam waktu terbatas.",
      "en": "Earn Candy Canes and spend them on festive vehicles, jet skins, and weapons. Available for a limited time only."
-    }
+    },
+    "selesai": "2026-12-31T16:00:50.347Z"
    }
   ],
   "mini-war": [
@@ -7601,6 +7604,22 @@
     }
    }
   ],
+  "noob-experiment-warzone": [
+   {
+    "id": "1585397695828010823",
+    "waktu": "2026-12-23T20:44:25.950Z",
+    "url": "https://www.roblox.com/events/1430581520608920117",
+    "jenis": "update",
+    "judul": {
+     "id": "Update besar: Siege Gamemode, Horde Gamemode, dan Skins",
+     "en": "Big update: Siege Gamemode, Horde Gamemode, and Skins"
+    },
+    "isi": {
+     "id": "Isinya Siege Gamemode, Horde Gamemode, dan Skins Update. Ini disebut update terakhir sebelum Bacon Mode.",
+     "en": "It includes the Siege Gamemode, Horde Gamemode, and a Skins Update. It is described as the final update before Bacon Mode."
+    }
+   }
+  ],
   "notoriety": [
    {
     "id": "1585477353214981002",
@@ -7787,7 +7806,8 @@
     "isi": {
      "id": "Pemain Oaklands kini dapat membuka Christmas gifts 2026 mereka.",
      "en": "Oaklands players are now able to open their 2026 Christmas gifts."
-    }
+    },
+    "selesai": "2027-01-11T04:55:20.617Z"
    }
   ],
   "ocean-life": [
@@ -10413,7 +10433,8 @@
     "isi": {
      "id": "HOLIDAY COLLECTOR EGGS berisi FT Nutcracker Metal Sonic, Winter Amy, Holiday Cheer Jet, dan Holiday Cheer Espio. SUPER RUBY EGG diperpanjang untuk waktu terbatas, dan tombol Swap Eggs yang baru memungkinkan pemain beralih antara Ruby Eggs dan Collector Eggs.",
      "en": "HOLIDAY COLLECTOR EGGS include FT Nutcracker Metal Sonic, Winter Amy, Holiday Cheer Jet, and Holiday Cheer Espio. SUPER RUBY EGG is extended for a limited time, and the new Swap Eggs button lets players switch between Ruby Eggs and Collector Eggs."
-    }
+    },
+    "selesai": "2027-01-01T22:00:46.090Z"
    }
   ],
   "sorcerer-tower-defense": [
@@ -10946,7 +10967,8 @@
     "isi": {
      "id": "Fase 2 Christmas 2026 menambahkan Krampus Wheel baru, 7 pet Christmas baru, dan peningkatan Santa menjadi Gold, Shadow, dan RAINBOW.",
      "en": "Christmas 2026 Phase 2 adds the new Krampus Wheel, 7 new Christmas pets, and Santa upgrades to Gold, Shadow, and RAINBOW."
-    }
+    },
+    "selesai": "2027-01-04T10:41:56.234Z"
    }
   ],
   "subterra": [
@@ -12321,7 +12343,8 @@
     "isi": {
      "id": "Hadir 25 Desember dengan holiday battlepass, crate, musik, serta musuh baru dan lama. Pemain akan melawan Gingerbread men, nutcrackers, dan musuh robot di desa Christmas.",
      "en": "Arriving December 25 with a holiday battlepass, crate, music, and new and returning enemies. Players will battle Gingerbread men, nutcrackers and a robotic foe in a Christmas village."
-    }
+    },
+    "selesai": "2027-01-01T17:00:18.842Z"
    },
    {
     "id": "1583529355241250742",
@@ -12784,7 +12807,8 @@
       "Santa's Gift: 100 Lucky Style Spins, 2x chance",
       "Gifts: open them in Inventory → Misc"
      ]
-    }
+    },
+    "selesai": "2026-12-29T15:00:39.359Z"
    },
    {
     "id": "1586783347450250080",
@@ -13165,7 +13189,8 @@
     "isi": {
      "id": "Pemain bisa mengumpulkan item, aksesori, dan kuda bertema liburan yang terbatas waktu di Holiday Village.",
      "en": "Players can collect limited-time holiday-themed items, accessories, and horses at the Holiday Village."
-    }
+    },
+    "selesai": "2027-01-08T17:00:31.451Z"
    }
   ],
   "win-a-world-championship": [
@@ -15265,7 +15290,8 @@
   "1587410019257810946": "661cf49d1fb0",
   "1587409964127887441": "1ed071b673e7",
   "1587410287445680140": "ed5655cd26c8",
-  "1587412028904185949": "53d8a57d5aa3"
+  "1587412028904185949": "53d8a57d5aa3",
+  "1585397695828010823": "3b7dfd3b6b59"
  },
  "grupPada": [
   "2026-12-29T09:13:43.760Z",

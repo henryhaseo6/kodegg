@@ -7666,3 +7666,13 @@ Kode:
 
 **Tanpa kode & tanpa catatan (1):** Heaven Incremental (game baru dipantau / potret pertama)
 
+## 2026-12-29 11:07 UTC — API (claude-haiku-5-5)
+Dibaca 1 deskripsi · 0 kode · 0 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+### Titan Tower Defense · 1151 pemain · [deskripsi](https://www.roblox.com/games/14641667067/)
+Versi 2026-12-29 11:02 UTC · berubah +1/−1 baris
+  + `⚔️ The enemy has arrived and their numbers grow larger with every wave! The Titans have united for one final stand, but they need a commande`
+  − `🚽 The toilets have arrived and their numbers grow larger with every wave! The Titans have united for one final stand, but they need a comma`
+Kode: tidak ada
+Catatan AI: Deskripsi tidak memuat kode redeem; hanya promosi fitur dan cara bermain.
+
