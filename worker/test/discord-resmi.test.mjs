@@ -293,3 +293,14 @@ test("diumumkan lagi tanpa masa berlaku: batas lama tetap dipakai, juga sesudah 
   assert.equal(baca([pertama, p("2026-12-25T18:00:00Z", {})], "2026-12-25T19:00:00Z").aktif.get("volleyballlegends")?.length, 1);
   assert.equal(baca([pertama, p("2026-12-25T16:43:08Z", { permanen: true })], "2026-12-25T19:00:00Z").aktif.get("volleyballlegends")?.length, 1);
 });
+
+// Volleyball Legends, 27 Des 2026: kode acara malam tanpa jam selesai, pesannya dihapus developer sesudah acaranya.
+test("kode di bawah TEMPORARY CODES tanpa jam selesai habis malam itu juga", async () => {
+  const { kodeDiscord, kodeSementara } = await import("../src/sources/discord-resmi.mjs");
+  const p = { platform: "roblox", game: "volleyballlegends", waktu: "2026-12-27T17:15:09Z", cuplikan: "# TEMPORARY CODES AAA_70K = 5 Lucky Style Spins BBB_130K = 5 Lucky Style Spins", kode: [{ code: "AAA_70K", reward: null, endsAt: null }, { code: "BBB_130K", reward: null, endsAt: "2026-12-29T17:00:00Z" }] };
+  const baca = (now) => kodeDiscord({ pesan: [p] }, { platform: "roblox", manual: [], now: Date.parse(now) });
+  assert.deepEqual(baca("2026-12-27T18:00:00Z").aktif.get("volleyballlegends").map((k) => k.code), ["AAA_70K", "BBB_130K"]);
+  assert.deepEqual(baca("2026-12-28T06:00:00Z").aktif.get("volleyballlegends").map((k) => k.code), ["BBB_130K"], "yang jam selesainya tertulis mengikuti jamnya");
+  const campur = "# NEW CODES CCC_IS_BACK = 5 Spins # TEMPORARY CODE DDD_NOW = 5 Spins";
+  assert.deepEqual([kodeSementara(campur, "CCC_IS_BACK"), kodeSementara(campur, "DDD_NOW"), kodeSementara("Get this temporary code: EEE", "EEE"), kodeSementara(null, "X")], [false, true, false, false]);
+});

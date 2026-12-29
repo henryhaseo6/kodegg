@@ -1526,3 +1526,14 @@ test("tiap entri update tulisan sendiri punya daftar kode, walau kosong (halaman
   const { catatanTulis } = await import("../src/lib/catatan.mjs");
   for (const [id, c] of catatanTulis()) for (const u of c.update ?? []) assert.ok(Array.isArray(u.kode), `${id}: ${u.waktu}`);
 });
+test("Volleyball Legends: halaman IKASAMA lengkap, gambarnya benar, dan angkanya sama di dua bahasa", async () => {
+  const { UKURAN } = await import("../src/catatan/voli-topik.mjs"), sharp = (await import("sharp")).default, c = catatanGame("volleyballlegends");
+  const topik = c.angka.filter((x) => x.kelas), foto = c.angka.flatMap((a) => a.baris).flatMap((b) => b.foto ?? []);
+  assert.deepEqual(topik.map((x) => x.kelas.slug), ["ikasama"]);
+  assert.deepEqual([...new Set(foto.map((f) => f.src.split("/").at(-1).slice(0, -5)))].sort(), Object.keys(UKURAN).sort());
+  for (const f of foto) { const m = await sharp(new URL(`../public${f.src}`, import.meta.url).pathname).metadata(); assert.deepEqual([m.width, m.height], [f.lebar, f.tinggi], f.src); }
+  const jenis = (j) => topik[0].baris.filter((b) => typeof b.nama === "string" && b.nama.includes(`(${j},`)).length;
+  assert.deepEqual([jenis("Trick"), jenis("Joker")], [5, 4]);
+  const n = (s) => (s.replace(/\d\d[.:]\d\d (?:WIB|UTC)/g, "").match(/\d[\d.,]*\d|\d/g) ?? []).map((x) => x.replace(/[.,]/g, "")).sort().join(" ");
+  for (const b of topik[0].baris) for (const [id, en] of [[b.id, b.en], ...["butir", "langkah"].flatMap((k) => (b[k]?.id ?? []).map((x, i) => [x, b[k].en[i]]))]) assert.equal(n(id), n(en), id);
+});

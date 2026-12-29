@@ -33,6 +33,14 @@ export const SUMBER = "Discord resmi";
 export const SUMBER_KOMUNITAS = "Discord komunitas";
 const namaSumber = (k) => (k?.komunitas ? SUMBER_KOMUNITAS : SUMBER);
 export const UMUR_MAKS_HARI = 30;
+// Kode di bawah judul "TEMPORARY CODES" tanpa jam selesai: cuma berlaku 10 menit sampai sekitar 1 jam selama acara bagi-bagi
+// kode, lalu pesannya dihapus developer (Volleyball Legends, tiap malam; dijelaskan pemilik situs 29 Des 2026).
+const SEMENTARA_MS = 3 * 36e5;
+export function kodeSementara(teks, kode) {
+  const t = teks ?? "", i = t.toLowerCase().indexOf(String(kode).toLowerCase());
+  const judul = i < 0 ? null : t.slice(0, i).match(/#{1,3} [^#]*$/)?.[0];
+  return /^#+ (?:new )?temporary codes?\b/i.test(judul ?? "");
+}
 const YAKIN_AKTIF_MS = 14 * 864e5; // `masihAktif` pengumuman manual: lihat pengumuman-manual.mjs
 // Kode berkuota / "expires soon": umurnya menurut TINGKAT_KUOTA (discord-kode.mjs)
 // — aktif, lalu CEK DULU, lalu arsip. Tingkat 1 = 2 hari aktif (dipertahankan
@@ -171,7 +179,8 @@ export function kodeDiscord(feed, { platform, now = Date.now(), umurMaksMs = UMU
       // yang diumumkan dua kali). Diumumkan sesudah batas itu lewat = memang dihidupkan lagi oleh developernya.
       const dulu = !k.endsAt && !k.permanen ? mati.find((x) => x.game === g && x.code.toLowerCase() === k.code.toLowerCase() && !x.divote && Date.parse(x.endsAt ?? "") > t) : null;
       if (dulu) { item.endsAt = dulu.endsAt; item.reward ??= dulu.reward; }
-      const lewat = (item.endsAt && Date.parse(item.endsAt) <= now) || t < (batasMati.get(g) ?? 0) || !!p.mati || olehVote;
+      const lewat = (item.endsAt && Date.parse(item.endsAt) <= now) || t < (batasMati.get(g) ?? 0) || !!p.mati || olehVote
+        || (!item.endsAt && !k.permanen && usia > SEMENTARA_MS && kodeSementara(p.cuplikan, k.code));
       // Pengumuman yang lebih baru menang: buang entri lama kode yang sama —
       // tapi hadiah & masa berlaku resminya dipakai bila yang baru tak menyebutnya
       // (Infinity Nikki: tweet menyebut "Reward: Diamond 126", pesan Pear-Pal

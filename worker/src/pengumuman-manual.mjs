@@ -142,14 +142,21 @@ export const PENGUMUMAN_MANUAL = [
   // Tiga kode Update 102, 26 Des: #announcements 16.29.06 UTC juga memuat batas The Classics Revisited Bundle (9 Jan 2027 16.30 UTC), dan bot
   // menempelkannya ke kodenya. Daftar #codes 16.29.37 UTC cuma memberi tanggal pada SERVERS_ARE_SUFFERING (16.45 UTC, sudah masuk arsip).
   { game: "volleyballlegends", platform: "roblox", waktu: "2026-12-26T16:29:38Z", server: "Volleyball Legends #codes", url: "https://discord.com/channels/1328110081136398427/1330373891402764338/1586420736174858383", dariTeks: true,
-    teks: "# NEW CODES\nDAILY_RETURNS = 5 Lucky Style Spins\nENCHO_IS_BACK = 5 Lucky Style Spins\nBYE_2026 = 5 Lucky Ability Spins", kode: [{ code: "DAILY_RETURNS", reward: "5 Lucky Style Spins", permanen: true }, { code: "ENCHO_IS_BACK", reward: "5 Lucky Style Spins", permanen: true }, { code: "BYE_2026", reward: "5 Lucky Ability Spins", permanen: true }] },
+    teks: "# NEW CODES\nDAILY_RETURNS = 5 Lucky Style Spins\nENCHO_IS_BACK = 5 Lucky Style Spins\nBYE_2026 = 5 Lucky Ability Spins", kode: [{ code: "DAILY_RETURNS", reward: "5 Lucky Style Spins", endsAt: "2027-01-02T16:30:00Z" }, { code: "ENCHO_IS_BACK", reward: "5 Lucky Style Spins", endsAt: "2027-01-02T16:30:00Z" }, { code: "BYE_2026", reward: "5 Lucky Ability Spins", endsAt: "2027-01-02T16:30:00Z" }] },
+  // Batas 2 Jan ditambahkan developer lewat edit ("Lasts until <t:1798907400:f>", ekspor 29 Des). Kode di bawah ini habis malam itu juga, tapi
+  // batas bundle (9 Jan) dari pengumuman yang sama menempel ke kodenya, jadi tampil aktif.
+  { game: "volleyballlegends", platform: "roblox", waktu: "2026-12-26T16:29:39Z", server: "Volleyball Legends #codes", url: "https://discord.com/channels/1328110081136398427/1358889836098093180/1586417800078041129", dariTeks: true,
+    teks: "SERVERS_ARE_SUFFERING = 5 Lucky spins\n\nExpires <t:1798303500:f>!", kode: [{ code: "SERVERS_ARE_SUFFERING", reward: "5 Lucky spins", endsAt: "2026-12-26T16:45:00Z" }] },
+  // 28 Des: pesannya sudah dihapus developer. Isinya dari salinan pemain di #questions pukul 17.35 UTC (1798479300 = 17.35 UTC).
+  { game: "volleyballlegends", platform: "roblox", waktu: "2026-12-28T17:20:00Z", server: "Volleyball Legends #codes", url: null, dariTeks: true,
+    teks: "SORRY GUYS WE GAVE OUT TOO MANY LUCKY SPINS, HERE'S 20 NORMAL ONES\nSORRY_WE_GAVE_TOO_MANY_SPINS\nEXPIRES <t:1798479300:f>", kode: [{ code: "SORRY_WE_GAVE_TOO_MANY_SPINS", reward: "20 Normal Style Spins", endsAt: "2026-12-28T17:35:00Z" }] },
   // Dua update sebelumnya, dari #announcements (copasan yang sama). Kode Update 1–98: riwayat-volleyball.mjs.
   // Dua kode 25 Des yang cuma sekali tertulis di #codes: KEEP_ON_SPINNING (17.28 UTC) sudah tak ada di daftar 18.02 dan sesudahnya,
-  // PLEASE_GIMME_AKARI (18.02 UTC) tak ada di daftar 18.34 sampai 19.46. Developer tak menulisnya mati, jadi MUNGKIN HABIS.
+  // PLEASE_GIMME_AKARI (18.02 UTC) tak ada di daftar 18.34 sampai 19.46. Per 29 Des pesannya sudah dihapus dari #codes, jadi mati.
   { game: "volleyballlegends", platform: "roblox", waktu: "2026-12-25T17:28:50Z", server: "Volleyball Legends #codes", url: "https://discord.com/channels/1328110081136398427/1330373891402764338/1586073243561754705", dariTeks: true,
-    teks: "KEEP_ON_SPINNING = 2 Lucky Style Spins", kode: [{ code: "KEEP_ON_SPINNING", reward: "2 Lucky Style Spins", cek: true }] },
+    teks: "KEEP_ON_SPINNING = 2 Lucky Style Spins", mati: true, kode: [{ code: "KEEP_ON_SPINNING", reward: "2 Lucky Style Spins" }] },
   { game: "volleyballlegends", platform: "roblox", waktu: "2026-12-25T18:02:07Z", server: "Volleyball Legends #codes", url: "https://discord.com/channels/1328110081136398427/1330373891402764338/1586081620622839819", dariTeks: true,
-    teks: "PLEASE_GIMME_AKARI  = 3 Lucky Style Spins", kode: [{ code: "PLEASE_GIMME_AKARI", reward: "3 Lucky Style Spins", cek: true }] },
+    teks: "PLEASE_GIMME_AKARI  = 3 Lucky Style Spins", mati: true, kode: [{ code: "PLEASE_GIMME_AKARI", reward: "3 Lucky Style Spins" }] },
   { game: "volleyballlegends", platform: "roblox", waktu: "2026-12-12T16:31:00Z", server: "Volleyball Legends #「📢」announcements", url: null, masihAktif: "2026-12-19T17:28:00Z", teks: "UPDATE 100 IS NOW!\nNEW CODES\nUPDATE_100 = 5 Lucky Style Spins\nTSH_IS_BACK = 5 Lucky Style Spins\nCLANS = 5 Lucky Ability Spins" },
   { game: "volleyballlegends", platform: "roblox", waktu: "2026-12-05T16:30:00Z", server: "Volleyball Legends #「📢」announcements", url: null, masihAktif: "2026-12-19T17:28:00Z", teks: "UPDATE 99 IS NOW!\nNEW CODES\nUPDATE_99 = 5 Lucky Style Spins\nSEASON_21 = 5 Lucky Style Spins\nLET_IT_SNOW = 5 Lucky Ability Spins" },
   ...RIWAYAT_VOLI,
