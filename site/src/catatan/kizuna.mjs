@@ -23,10 +23,10 @@ export default {
   },
   gambarMilik: "Kizuna High",
   gambarAsal: t("dari halaman resminya di Roblox dan trailer resmi di Discord-nya", "comes from its official Roblox page and the official trailers on its Discord"),
-  diperbarui: "2026-12-29T14:22:00Z",
+  diperbarui: "2026-12-29T14:24:00Z",
   revisi: [
     {
-      waktu: "2026-12-29T14:22:00Z", di: ["update"],
+      waktu: "2026-12-29T14:24:00Z", di: ["update"],
       id: "Dibetulkan: graduation night berjalan 3 kali, dengan hitung mundur 1 Januari pukul 06.00, 10.00, dan 12.00 WIB. Tadinya cuma tertulis satu jadwal, pukul 11.54 WIB.",
       en: "Corrected: graduation night runs 3 times, with countdowns on 31 December at 23:00 UTC and 1 January at 03:00 and 05:00 UTC. We had listed a single one, at 04:54 UTC.",
     },
@@ -38,8 +38,8 @@ export default {
   mendatang: [
     {
       sampai: "2026-12-31T20:00:00Z",
-      id: ["Update Year of the Goat, 1 Januari pukul 03.00 WIB", "Update terakhir untuk 2026, keluar 3 jam sebelum graduation night yang pertama. Isinya belum diumumkan."],
-      en: ["Year of the Goat update, 31 December at 20:00 UTC", "The last update of 2026, out 3 hours before the first graduation night. Its contents have not been announced."],
+      id: ["Update Year of the Goat, 1 Januari pukul 03.00 WIB", "Update terakhir untuk 2026, keluar 3 jam sebelum hitung mundur graduation night yang pertama. Isinya belum diumumkan."],
+      en: ["Year of the Goat update, 31 December at 20:00 UTC", "The last update of 2026, out 3 hours before the first graduation night countdown. Its contents have not been announced."],
     },
     {
       sampai: "2027-01-01T05:00:00Z",
@@ -252,6 +252,12 @@ export default {
     en: ["Summarised from the announcements on the", "official Kizuna Discord"],
   },
   update: [
+    { waktu: "2026-12-29T13:35:49Z", kode: [], url: "https://discord.com/channels/1534551286375120979/1534697065165361194/1587464159501754370",
+      id: ["Jadwal Year of the Goat dan graduation night", "Year of the Goat adalah update terakhir untuk 2026. Sesudah itu graduation night berjalan 3 kali, mengikuti pergantian tahun di Paris, Rio, dan New York. Masuk game 10 menit sebelumnya, dan kamu butuh 10 class untuk dipanggil ke panggung."],
+      en: ["Year of the Goat and graduation night schedule", "Year of the Goat is the last update of 2026. After it, graduation night runs 3 times, following midnight in Paris, Rio and New York. Be in the game 10 minutes before, and you need 10 classes to get called up on stage."] },
+    { waktu: "2026-12-27T14:35:39Z", kode: [], url: "https://discord.com/channels/1534551286375120979/1534697209566728252/1586754443230191838",
+      id: ["Perbaikan false ban", "Masalah yang membuat sekitar 60 pemain kena ban keliru sudah diperbaiki, dan ban mereka dibuka tanpa perlu appeal. Server sempat di-restart, jadi developer membagikan kode berisi 20 reroll yang berlaku 24 jam."],
+      en: ["False ban fix", "The issue that wrongly banned around 60 players has been fixed, and they get unbanned without having to appeal. The servers were restarted, so the developer gave out a code for 20 rerolls that lasted 24 hours."] },
     { waktu: "2026-12-26T21:33:41Z", diumumkan: "2026-12-26T21:47:01Z", besar: true, kode: ["LATECHRISTMAS"], url: "https://discord.com/channels/1534551286375120979/1534551290552516690/1586497253902782625",
       id: ["Class of '26", "Sekolah pindah tepat ke sebelah kota menjelang kelulusan Tahun Baru, bersama 3 fighting style, game Last bus, tennis, dan gardening."],
       en: ["Class of '26", "The school moved right next to the town ahead of the New Year's graduation, along with 3 fighting styles, the Last bus game, tennis and gardening."],
