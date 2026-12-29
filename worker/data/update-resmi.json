@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T13:51:46.627Z",
+ "updatedAt": "2026-12-29T14:07:11.683Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -3600,6 +3600,22 @@
   ],
   "destroy-planets-for-powers": [
    {
+    "id": "1587470276831972469",
+    "waktu": "2026-12-29T14:00:07.768Z",
+    "url": "https://www.roblox.com/events/8684927738934592273",
+    "jenis": "event",
+    "sampai": "2026-12-30",
+    "selesai": "2026-12-30T14:00:07.768Z",
+    "judul": {
+     "id": "Event Doom vs Thor: pilih Team Doom atau Team Thor",
+     "en": "Doom vs Thor event: choose Team Doom or Team Thor"
+    },
+    "isi": {
+     "id": "Pemain memilih satu pihak dan memimpin timnya menuju kemenangan. Jika tim yang dipilih menang, pemain mendapat reward.",
+     "en": "Players pick a side and lead their team to victory. If the chosen team wins, players earn rewards."
+    }
+   },
+   {
     "id": "1586051030372766247",
     "waktu": "2026-12-25T16:00:33.044Z",
     "url": "https://www.roblox.com/events/6911111420618867348",
@@ -4303,6 +4319,37 @@
    }
   ],
   "endfield": [
+   {
+    "id": "1587455144755525298",
+    "waktu": "2026-12-29T13:00:00.000Z",
+    "url": "https://endfield.gryphline.com/en-us/news/8984",
+    "jenis": "event",
+    "sampai": "2027-01-07",
+    "judul": {
+     "id": "Panduan Versi Baru The Pallid's End",
+     "en": "The Pallid's End New Version Guide"
+    },
+    "isi": {
+     "id": "Pra-registrasi dan telusuri halaman panduan versi baru untuk mendapat Oroberyl ×2000, T-Creds ×10000, Elementary Cognitive Carrier ×8, dan Arms INSP Set ×4.",
+     "en": "Pre-register and browse the new version guide page to get Oroberyl ×2000, T-Creds ×10000, Elementary Cognitive Carrier ×8, and Arms INSP Set ×4."
+    },
+    "rincian": {
+     "id": [
+      "Periode: 29 Desember 2026 sampai 7 Januari 2027 pukul 04:00 (UTC+8)",
+      "Syarat: login lewat halaman panduan dan selesaikan pembuatan karakter di Arknights: Endfield",
+      "Hadiah pra-registrasi: Oroberyl ×500 setelah berhasil mendaftar, lalu Oroberyl ×500 lagi setelah update versi The Pallid's End",
+      "Hadiah menelusuri: klik Claim Rewards di halaman selama periode pra-registrasi",
+      "Pengiriman: hadiah masuk ke mail dalam game, dan tiap akun hanya bisa mendapat tiap hadiah satu kali"
+     ],
+     "en": [
+      "Period: 29 December 2026 to 7 January 2027 at 04:00 (UTC+8)",
+      "Requirement: log in from the guide page and finish character creation in Arknights: Endfield",
+      "Pre-registration reward: Oroberyl ×500 after registering, then another Oroberyl ×500 after the The Pallid's End version update",
+      "Browsing reward: click Claim Rewards on the page during the pre-registration period",
+      "Delivery: rewards are sent to in-game mail, and each account can get each reward only once"
+     ]
+    }
+   },
    {
     "id": "1584782534246543210",
     "waktu": "2026-12-22T04:00:00.000Z",
@@ -6762,6 +6809,22 @@
     "isi": {
      "id": "Tersedia 70+ Items, 2 Raid Maps, Competitive Gamemodes, dan Limited time Gamemodes. Characters bisa di-upgrade untuk mendapat Passives dan Abilities baru.",
      "en": "There are 70+ Items, 2 Raid Maps, Competitive Gamemodes, and Limited time Gamemodes. Characters can be upgraded to gain new Passives and Abilities."
+    }
+   }
+  ],
+  "midnight-racing-tokyo": [
+   {
+    "id": "1585798552809077543",
+    "waktu": "2026-12-24T23:17:17.702Z",
+    "url": "https://www.roblox.com/events/884237866658562648",
+    "jenis": "update",
+    "judul": {
+     "id": "Remodel Shuriken Exodus Revolution 3 dan Nikuna Stella SW34",
+     "en": "Shuriken Exodus Revolution 3 remodel and Nikuna Stella SW34"
+    },
+    "isi": {
+     "id": "Daftar kendaraan yang diperbarui mencakup 1995 Shuriken Exodus Revolution 3 yang di-remodel, serta Nikuna Stella SW34, wagon baru dengan 2 trim.",
+     "en": "The updated vehicle list includes a remodeled 1995 Shuriken Exodus Revolution 3, plus the Nikuna Stella SW34, a new wagon with 2 trims."
     }
    }
   ],
@@ -13796,10 +13859,6 @@
   }
  ],
  "dibaca": {
-  "1584200493545299994": "81853c9942a2",
-  "1584207020855136335": "d8e762763a80",
-  "1584207107081638103": "d790ef9c66b4",
-  "1584207207451463821": "63c6434afe98",
   "1584210895431663768": "1f0b42108ab5",
   "1584212798324346902": "31ce911a28c3",
   "1584215207050223818": "20551cae138c",
@@ -15467,7 +15526,10 @@
   "1587467777696862270": "5daa44a89a54",
   "1587466797362184224": "926eaed4b4a0",
   "1587466853536764018": "e01f776a4714",
-  "1587466729569788097": "8efbe3b7e91a"
+  "1587466729569788097": "8efbe3b7e91a",
+  "1587470276831972469": "942e15555f33",
+  "1585798552809077543": "7202245c5470",
+  "1587455144755525298": "df9e993ef6e1"
  },
  "grupPada": [
   "2026-12-29T09:13:43.760Z",
