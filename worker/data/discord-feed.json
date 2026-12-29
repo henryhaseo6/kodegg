@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T18:22:16.437Z",
+ "updatedAt": "2026-12-29T18:42:16.381Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -33,7 +33,7 @@
   "1583710403215630387": "1587492762545295524",
   "1583839939781599292": "1587168995088539821",
   "1584088213268594859": "1587488791525072899",
-  "1584114733475438642": "1587534186376601822",
+  "1584114733475438642": "1587536503855120426",
   "1584467313623699549": "1586294402022641778",
   "1584487925129805874": "1587444818408243291",
   "1584636479571886150": "1587511571288952979",
@@ -44,30 +44,6 @@
   "1587042077743775836": "1587310284719136879"
  },
  "pesan": [
-  {
-   "id": "1585614656817602803",
-   "waktu": "2026-12-24T11:06:33.481000+00:00",
-   "game": "r1999",
-   "platform": "mobile",
-   "server": "Reverse: 1999",
-   "url": "https://discord.com/channels/928141101846650890/1130791835606982686/1585613149917155380",
-   "channelAsal": "Reverse: 1999 #twitter-feed",
-   "kode": [],
-   "kandidat": [],
-   "cuplikan": "@Radio News Hey Timekeeper! New tweet has been posted on the Pirate Radio board. Please check it out! [Tweeted](https://twitter.com/Reverse1999_GL/status/2136054285959897360) Ver. 3.9 Mane's Bulletin | Discord Community Leaderboard Results Thank you to Timekeepers for your enthus"
-  },
-  {
-   "id": "1585615428485644388",
-   "waktu": "2026-12-24T11:09:37.461000+00:00",
-   "game": "hi3",
-   "platform": "mobile",
-   "server": "Honkai Impact Official",
-   "url": "https://discord.com/channels/418652140454674432/438184521603743745/1585599026211061791",
-   "channelAsal": "Honkai Impact Official #hi3-twitter-feed",
-   "kode": [],
-   "kandidat": [],
-   "cuplikan": "https://vxtwitter.com/HonkaiImpact3rd/status/2136039179133866422 🎁Limited-time Twitch Drops available! Watch Honkai Impact 3rd live streams and claim up to 120 Crystals!🎁 Tune in to Twitch live streams with drops and watch for a specific amount of time to claim fabulous in-game"
-  },
   {
    "id": "1585615892325077186",
    "waktu": "2026-12-24T10:50:23.926Z",
@@ -16668,13 +16644,7 @@
    "server": "Volleyball Legends",
    "url": "https://discord.com/channels/1328110081136398427/1358889836098093180/1587527163903475804",
    "channelAsal": "Volleyball Legends #sub-announcements",
-   "kode": [
-    {
-     "code": "TAKE_YOUR_TIME",
-     "reward": "1 lucky style spin",
-     "endsAt": null
-    }
-   ],
+   "kode": [],
    "kanal": "1584114733475438642",
    "masuk": "forward",
    "kandidat": [],
@@ -16822,6 +16792,88 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "Been working on a really large update to polish some of the older content. Once we finish with a lot of this polish, we're aiming to get into a consistent update schedule. Some of the big content you can expect in the next update is: - New/Updated bosses - 3 New classes - Fishing",
+   "ai": true
+  },
+  {
+   "id": "1587536291673800775",
+   "waktu": "2026-12-29T18:22:08.579Z",
+   "game": "volleyballlegends",
+   "platform": "roblox",
+   "server": "Volleyball Legends",
+   "url": "https://discord.com/channels/1328110081136398427/1358889836098093180/1587536214691549334",
+   "channelAsal": "Volleyball Legends #sub-announcements",
+   "kode": [
+    {
+     "code": "OK_I_LIED",
+     "reward": "1 LUCKY STYLE SPIN",
+     "endsAt": null
+    }
+   ],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "ok i lied, one more ``` OK_I_LIED ``` 1 LUCKY STYLE SPIN, EXPIRES <t:1798611780:R>",
+   "ai": true
+  },
+  {
+   "id": "1587536503855120426",
+   "waktu": "2026-12-29T18:23:09.756Z",
+   "game": "volleyballlegends",
+   "platform": "roblox",
+   "server": "Volleyball Legends",
+   "url": "https://discord.com/channels/1328110081136398427/1330373891402764338/1587536471286350008",
+   "channelAsal": "Volleyball Legends #codes",
+   "kode": [
+    {
+     "code": "LIFE_CHANGING_MONEY",
+     "reward": null,
+     "endsAt": "2026-12-30T17:12:00.000Z"
+    },
+    {
+     "code": "OK_FINE_REAL_SPINS",
+     "reward": "25 Style Spins",
+     "endsAt": "2026-12-30T05:13:00.000Z"
+    },
+    {
+     "code": "1_YEN",
+     "reward": "1 Lucky Style Spin",
+     "endsAt": "2026-12-30T05:53:00.000Z"
+    },
+    {
+     "code": "PLEASE_DONT_BE_MAD",
+     "reward": "1 Lucky Style Spin",
+     "endsAt": "2026-12-30T05:31:00.000Z"
+    },
+    {
+     "code": "HURRY_BEFORE_ITS_GONE",
+     "reward": "67 Yen",
+     "endsAt": "2028-12-29T17:37:00.000Z"
+    },
+    {
+     "code": "LAST_ONE_I_SWEAR",
+     "reward": "1 Lucky Style Spin",
+     "endsAt": "2026-12-30T06:10:00.000Z"
+    },
+    {
+     "code": "OK_I_LIED",
+     "reward": "1 Lucky Style Spin",
+     "endsAt": "2026-12-30T06:23:00.000Z"
+    },
+    {
+     "code": "/CLAIM",
+     "reward": "Coal",
+     "endsAt": "2026-12-30T17:00:00.000Z"
+    },
+    {
+     "code": "FREE_POWER_UP",
+     "reward": "Mushroom",
+     "endsAt": "2026-12-30T06:02:00.000Z"
+    }
+   ],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "# TEMPORARY CODES /CLAIM = Coal (Expires <t:1798650000:R>) LIFE_CHANGING_MONEY = 1 Yen (Expires <t:1798650720:R>) OK_FINE_REAL_SPINS = 25 Style Spins (Expires <t:1798607580:R>) 1_YEN = 1 Lucky Style Spin (Expires <t:1798609980:R>) PLEASE_DONT_BE_MAD = 1 Lucky Style Spin (Expires ",
    "ai": true
   }
  ]
