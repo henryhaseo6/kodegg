@@ -4,7 +4,7 @@
   "roblox:destroy-planets-for-powers": {
    "nama": "Destroy Planets for Powers!",
    "slug": "destroy-planets-for-powers",
-   "pemain": 21025,
+   "pemain": 20986,
    "jenis": "baru",
    "sejak": "2026-12-29T16:07:18.939Z",
    "kode": [
@@ -104,10 +104,104 @@
     }
    ]
   },
+  "roblox:restaurant-tycoon-3": {
+   "nama": "Restaurant Tycoon 3",
+   "slug": "restaurant-tycoon-3",
+   "pemain": 8000,
+   "jenis": "baru",
+   "sejak": "2026-12-29T17:07:14.978Z",
+   "kode": [
+    {
+     "code": "presents2026",
+     "reward": "250 Snowflakes",
+     "baru": true,
+     "s": "da6a727ba2",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "250 Snowflakes",
+      "resmi": []
+     }
+    },
+    {
+     "code": "ultrawdj",
+     "reward": "10 free Diamonds",
+     "resmi": true,
+     "s": "f317ea2fec",
+     "putusan": "ok"
+    },
+    {
+     "code": "strikeapose",
+     "reward": "free 1-hour Custom Statues trial",
+     "resmi": true,
+     "s": "d9aa0243a6",
+     "putusan": "ok"
+    },
+    {
+     "code": "moneymoneymoney",
+     "reward": "auto collect gamepass free trial",
+     "resmi": true,
+     "s": "adb4adaebc",
+     "putusan": "ok"
+    },
+    {
+     "code": "UltrawEats",
+     "reward": "1 Ultraw Poster, 1 Ultraw Statue and 1 Ultraw Trophy",
+     "resmi": true,
+     "s": "1fe7b8c01f",
+     "putusan": "ok"
+    },
+    {
+     "code": "Seniac",
+     "reward": "Seniac Trophy, the Seniac Poster, and the Seniac Statue",
+     "s": "27d54924b6",
+     "putusan": "ok"
+    },
+    {
+     "code": "WeirdBlox",
+     "reward": "Weirdblox Trophy, the Weirdblox Poster, and the Weirdblox Statue",
+     "s": "33e576a191",
+     "putusan": "ok"
+    },
+    {
+     "code": "SANTY22",
+     "reward": "Santy22 Trophy, the Santy22 Poster, and the Santy22 Statue",
+     "s": "22f1b998fb",
+     "putusan": "ok"
+    },
+    {
+     "code": "01",
+     "reward": "janisjanis01 Trophy, the janisjanis01 Poster, and the janisjanis01 Statue",
+     "s": "1835229495",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "game": "restaurant-tycoon-3",
+     "gameName": "Restaurant Tycoon 3",
+     "source": "RoCodes.gg",
+     "sources": [
+      "RoCodes.gg"
+     ],
+     "sourceUrls": {
+      "RoCodes.gg": "https://rocodes.gg/codes/restaurant-tycoon-3"
+     },
+     "code": "presents2026",
+     "reward": "250 Snowflakes",
+     "date": "2026-12-29T16:05:49.836Z",
+     "endsAt": null,
+     "verified": false,
+     "firstSeenAt": "2026-12-29T17:01:53.578Z",
+     "fetchedAt": "2026-12-29T17:01:53.578Z"
+    }
+   ]
+  },
   "roblox:ocean-life": {
    "nama": "Ocean Life",
    "slug": "ocean-life",
-   "pemain": 2265,
+   "pemain": 2335,
    "jenis": "baru",
    "sejak": "2026-12-29T16:07:18.939Z",
    "kode": [
@@ -145,10 +239,1052 @@
     }
    ]
   },
+  "roblox:elemental-magic-arena": {
+   "nama": "Elemental Magic Arena",
+   "slug": "elemental-magic-arena",
+   "pemain": 1830,
+   "jenis": "baru",
+   "sejak": "2026-12-29T17:07:14.978Z",
+   "kode": [
+    {
+     "code": "MERRYXMAS",
+     "reward": "500 Snowflakes",
+     "baru": true,
+     "s": "e179404a4f",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "500 Snowflakes",
+      "resmi": []
+     }
+    },
+    {
+     "code": "170KLIKES",
+     "reward": "3 Souls",
+     "s": "d51d64dc69",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg",
+       "Roblox Den"
+      ],
+      "hadiahSumber": "3 Souls",
+      "resmi": []
+     }
+    },
+    {
+     "code": "100MVISITS",
+     "reward": "100 Diamonds",
+     "s": "8969d16970",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg",
+       "Roblox Den"
+      ],
+      "hadiahSumber": "100 Diamonds",
+      "resmi": []
+     }
+    }
+   ],
+   "titip": [
+    {
+     "game": "elemental-magic-arena",
+     "gameName": "Elemental Magic Arena",
+     "source": "RoCodes.gg",
+     "sources": [
+      "RoCodes.gg"
+     ],
+     "sourceUrls": {
+      "RoCodes.gg": "https://rocodes.gg/codes/elemental-magic-arena"
+     },
+     "code": "MERRYXMAS",
+     "reward": "500 Snowflakes",
+     "date": "2026-12-29T16:04:24.076Z",
+     "endsAt": null,
+     "verified": true,
+     "firstSeenAt": "2026-12-29T17:01:53.578Z",
+     "fetchedAt": "2026-12-29T17:01:53.578Z"
+    }
+   ]
+  },
+  "roblox:junk-mechanics": {
+   "nama": "Junk Mechanics",
+   "slug": "junk-mechanics",
+   "pemain": 1577,
+   "jenis": "baru",
+   "sejak": "2026-12-29T17:07:14.978Z",
+   "kode": [
+    {
+     "code": "SUPROMK4",
+     "reward": "Cash",
+     "baru": true,
+     "s": "aa49aac64b",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "Cash",
+      "resmi": []
+     }
+    },
+    {
+     "code": "SANTASWORKSHOP",
+     "reward": "2 Premium Keys",
+     "baru": true,
+     "s": "96a2ce66a9",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "2 Premium Keys",
+      "resmi": []
+     }
+    },
+    {
+     "code": "HOLIDAYS",
+     "reward": "2 Premium Keys",
+     "resmi": true,
+     "s": "d46bb4d77f",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "2 Premium Keys",
+      "resmi": [
+       {
+        "asal": "Junk Mechanics (grup Roblox) (dimasukkan manual)",
+        "waktu": "2026-12-26T19:17:30Z",
+        "url": "https://www.roblox.com/communities/461748520/x#!/announcements/be0c7d64-a64f-460d-a52c-c8274a07e422",
+        "teks": "NEW CODES\nHOLIDAYS\nHAPPYXMAS"
+       }
+      ]
+     }
+    },
+    {
+     "code": "HAPPYXMAS",
+     "reward": "Cash",
+     "resmi": true,
+     "s": "9a045e87ec",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "Cash",
+      "resmi": [
+       {
+        "asal": "Junk Mechanics (grup Roblox) (dimasukkan manual)",
+        "waktu": "2026-12-26T19:17:30Z",
+        "url": "https://www.roblox.com/communities/461748520/x#!/announcements/be0c7d64-a64f-460d-a52c-c8274a07e422",
+        "teks": "NEW CODES\nHOLIDAYS\nHAPPYXMAS"
+       }
+      ]
+     }
+    },
+    {
+     "code": "SANTASHELPER",
+     "reward": "2 Premium Keys",
+     "s": "d7ed740cd2",
+     "putusan": "ok"
+    },
+    {
+     "code": "CARMEETS",
+     "reward": "Cash",
+     "s": "152ac60a03",
+     "putusan": "ok"
+    },
+    {
+     "code": "CIRCUITS",
+     "reward": "Cash",
+     "s": "b16ea66609",
+     "putusan": "ok"
+    },
+    {
+     "code": "ALMOSTXMAS",
+     "reward": "2 Keys",
+     "s": "b4bf8023f5",
+     "putusan": "ok"
+    },
+    {
+     "code": "CHRISTMASCOMING",
+     "reward": null,
+     "s": "7ae3b01053",
+     "putusan": "ok"
+    },
+    {
+     "code": "MARKET",
+     "reward": null,
+     "s": "bfef6b08e9",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "game": "junk-mechanics",
+     "gameName": "Junk Mechanics",
+     "source": "RoCodes.gg",
+     "sources": [
+      "RoCodes.gg"
+     ],
+     "sourceUrls": {
+      "RoCodes.gg": "https://rocodes.gg/codes/junk-mechanics"
+     },
+     "code": "SUPROMK4",
+     "reward": "Cash",
+     "date": "2026-12-29T16:04:20.428Z",
+     "endsAt": null,
+     "verified": false,
+     "firstSeenAt": "2026-12-29T17:01:53.578Z",
+     "fetchedAt": "2026-12-29T17:01:53.578Z"
+    },
+    {
+     "game": "junk-mechanics",
+     "gameName": "Junk Mechanics",
+     "source": "RoCodes.gg",
+     "sources": [
+      "RoCodes.gg"
+     ],
+     "sourceUrls": {
+      "RoCodes.gg": "https://rocodes.gg/codes/junk-mechanics"
+     },
+     "code": "SANTASWORKSHOP",
+     "reward": "2 Premium Keys",
+     "date": "2026-12-29T16:04:16.205Z",
+     "endsAt": null,
+     "verified": false,
+     "firstSeenAt": "2026-12-29T17:01:53.578Z",
+     "fetchedAt": "2026-12-29T17:01:53.578Z"
+    }
+   ]
+  },
+  "roblox:anime-card-battle-x": {
+   "nama": "Anime Card Battle Rebirth",
+   "slug": "anime-card-battle-x",
+   "pemain": 898,
+   "jenis": "baru",
+   "sejak": "2026-12-29T17:07:14.978Z",
+   "kode": [
+    {
+     "code": "NARUTOEVO!",
+     "reward": "50 Grade Rerolls, 50 Pet Cases, 25 Instant Tickets, 200 Weather Rerolls",
+     "baru": true,
+     "s": "a5d202a616",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "50 Grade Rerolls, 50 Pet Cases, 25 Instant Tickets, 200 Weather Rerolls",
+      "resmi": []
+     }
+    },
+    {
+     "code": "GATES!",
+     "reward": "50 Grade Rerolls, 50 Pet Cases, 10 Instant Tickets, 100 Weather Rerolls",
+     "baru": true,
+     "s": "707e8ab840",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "50 Grade Rerolls, 50 Pet Cases, 10 Instant Tickets, 100 Weather Rerolls",
+      "resmi": []
+     }
+    },
+    {
+     "code": "POTIONFIX!",
+     "reward": "300 10K Floor Tickets, 25 Instants Tickets",
+     "s": "3b61db7f37",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "300 10K Floor Tickets, 25 Instants Tickets",
+      "resmi": []
+     }
+    },
+    {
+     "code": "HEAVENTOWER!",
+     "reward": null,
+     "s": "7ac0f1a464",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "resmi": []
+     }
+    },
+    {
+     "code": "SNOWYWB!",
+     "reward": null,
+     "s": "c02b169719",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "resmi": []
+     }
+    },
+    {
+     "code": "Sorry4AA",
+     "reward": "5 Instants, 250K  Floor Tickets, 200 WRR",
+     "s": "eedb8adfc4",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "5 Instants, 250K  Floor Tickets, 200 WRR",
+      "resmi": []
+     }
+    },
+    {
+     "code": "CHRISTMAS!",
+     "reward": null,
+     "s": "5181c26df5",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "resmi": []
+     }
+    },
+    {
+     "code": "SNOWYDAYS!",
+     "reward": null,
+     "s": "29479092a3",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "resmi": []
+     }
+    },
+    {
+     "code": "SECRET!",
+     "reward": null,
+     "s": "5c183fab53",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "resmi": []
+     }
+    },
+    {
+     "code": "MELIODAS!",
+     "reward": null,
+     "s": "dd21fdcfca",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "resmi": []
+     }
+    }
+   ],
+   "titip": [
+    {
+     "game": "anime-card-battle-x",
+     "gameName": "Anime Card Battle Rebirth",
+     "source": "RoCodes.gg",
+     "sources": [
+      "RoCodes.gg"
+     ],
+     "sourceUrls": {
+      "RoCodes.gg": "https://rocodes.gg/codes/anime-card-battle-rebirth"
+     },
+     "code": "NARUTOEVO!",
+     "reward": "50 Grade Rerolls, 50 Pet Cases, 25 Instant Tickets, 200 Weather Rerolls",
+     "date": "2026-12-29T16:03:23.027Z",
+     "endsAt": null,
+     "verified": false,
+     "firstSeenAt": "2026-12-29T17:01:53.578Z",
+     "fetchedAt": "2026-12-29T17:01:53.578Z"
+    },
+    {
+     "game": "anime-card-battle-x",
+     "gameName": "Anime Card Battle Rebirth",
+     "source": "RoCodes.gg",
+     "sources": [
+      "RoCodes.gg"
+     ],
+     "sourceUrls": {
+      "RoCodes.gg": "https://rocodes.gg/codes/anime-card-battle-rebirth"
+     },
+     "code": "GATES!",
+     "reward": "50 Grade Rerolls, 50 Pet Cases, 10 Instant Tickets, 100 Weather Rerolls",
+     "date": "2026-12-29T16:03:19.979Z",
+     "endsAt": null,
+     "verified": false,
+     "firstSeenAt": "2026-12-29T17:01:53.578Z",
+     "fetchedAt": "2026-12-29T17:01:53.578Z"
+    }
+   ]
+  },
+  "roblox:death-order-simon-says": {
+   "nama": "Death Order Simon Says",
+   "slug": "death-order-simon-says",
+   "pemain": 872,
+   "jenis": "baru",
+   "sejak": "2026-12-29T17:07:14.978Z",
+   "kode": [
+    {
+     "code": "LIGHTSOUT",
+     "reward": "5,000 Cash",
+     "baru": true,
+     "s": "861e5a37b4",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "5,000 Cash",
+      "resmi": []
+     }
+    },
+    {
+     "code": "JACKPOT",
+     "reward": "5,000 Cash",
+     "baru": true,
+     "s": "f02b8fd5a9",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "5,000 Cash",
+      "resmi": []
+     }
+    },
+    {
+     "code": "RELEASE",
+     "reward": "1,000 Cash",
+     "resmi": true,
+     "s": "d871aa59b2",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg",
+       "Roblox Den"
+      ],
+      "hadiahSumber": "1,000 Cash",
+      "resmi": [
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "…e others do. The last one alive walks out.\n\nNobody has ever seen who Simon is.\n\n- 15+ deadly games, a different mix every match\n- Play solo, as a duo or as a squad\n- Ranked seasons and five cash cups a week\n- Host your own match and build your own obby\n- Code RELEASE: 1,000 Cash\n\n93% never make it out. Good luck."
+       }
+      ]
+     }
+    },
+    {
+     "code": "FREEZE",
+     "reward": "5,000 Cash",
+     "s": "0008a7332c",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "5,000 Cash",
+      "resmi": []
+     }
+    },
+    {
+     "code": "CELLBLOCK",
+     "reward": "5,000 Cash",
+     "s": "c8f13218b0",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "5,000 Cash",
+      "resmi": []
+     }
+    },
+    {
+     "code": "PAYDAY",
+     "reward": "5,000 Cash",
+     "s": "57f7deb60a",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "5,000 Cash",
+      "resmi": []
+     }
+    },
+    {
+     "code": "HEART",
+     "reward": "5,000 Cash",
+     "s": "d7f6e2000c",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg",
+       "Roblox Den"
+      ],
+      "hadiahSumber": "5,000 Cash",
+      "resmi": []
+     }
+    },
+    {
+     "code": "WARSHIP",
+     "reward": "5,000 Cash",
+     "s": "9e61dde0e9",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg",
+       "Roblox Den"
+      ],
+      "hadiahSumber": "5,000 Cash",
+      "resmi": []
+     }
+    },
+    {
+     "code": "MARLOWISHERE",
+     "reward": "5,000 Cash",
+     "s": "ca8c1d45ce",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg",
+       "Roblox Den"
+      ],
+      "hadiahSumber": "5,000 Cash",
+      "resmi": []
+     }
+    },
+    {
+     "code": "CHACHING",
+     "reward": "5,000 Cash",
+     "s": "c92f8cafb4",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg",
+       "Roblox Den"
+      ],
+      "hadiahSumber": "5,000 Cash",
+      "resmi": []
+     }
+    }
+   ],
+   "titip": [
+    {
+     "game": "death-order-simon-says",
+     "gameName": "Death Order Simon Says",
+     "source": "RoCodes.gg",
+     "sources": [
+      "RoCodes.gg"
+     ],
+     "sourceUrls": {
+      "RoCodes.gg": "https://rocodes.gg/codes/death-order-simon-says"
+     },
+     "code": "LIGHTSOUT",
+     "reward": "5,000 Cash",
+     "date": "2026-12-29T16:03:55.341Z",
+     "endsAt": null,
+     "verified": false,
+     "firstSeenAt": "2026-12-29T17:01:53.578Z",
+     "fetchedAt": "2026-12-29T17:01:53.578Z"
+    },
+    {
+     "game": "death-order-simon-says",
+     "gameName": "Death Order Simon Says",
+     "source": "RoCodes.gg",
+     "sources": [
+      "RoCodes.gg"
+     ],
+     "sourceUrls": {
+      "RoCodes.gg": "https://rocodes.gg/codes/death-order-simon-says"
+     },
+     "code": "JACKPOT",
+     "reward": "5,000 Cash",
+     "date": "2026-12-29T16:03:54.816Z",
+     "endsAt": null,
+     "verified": false,
+     "firstSeenAt": "2026-12-29T17:01:53.578Z",
+     "fetchedAt": "2026-12-29T17:01:53.578Z"
+    }
+   ]
+  },
+  "roblox:1-speed-evolve": {
+   "nama": "+1 Speed Evolve",
+   "slug": "1-speed-evolve",
+   "pemain": 850,
+   "jenis": "baru",
+   "sejak": "2026-12-29T17:07:14.978Z",
+   "kode": [
+    {
+     "code": "VerdantDragon",
+     "reward": "Double Wins (10 minutes)",
+     "baru": true,
+     "s": "dd32dbf085",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "Double Wins (10 minutes)",
+      "resmi": []
+     }
+    },
+    {
+     "code": "CelestialStag",
+     "reward": "Admin Spin",
+     "baru": true,
+     "s": "6523f4f522",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "Admin Spin",
+      "resmi": []
+     }
+    },
+    {
+     "code": "CandyCanes",
+     "reward": "100 Candy Canes",
+     "s": "42645e41f7",
+     "putusan": "ok"
+    },
+    {
+     "code": "5MFavourites",
+     "reward": "Admin Spin",
+     "s": "0122fc1a3e",
+     "putusan": "ok"
+    },
+    {
+     "code": "Werewolf",
+     "reward": "Admin Spin",
+     "s": "ee00a429b4",
+     "putusan": "ok"
+    },
+    {
+     "code": "World7",
+     "reward": "Double Wins (10 minutes)",
+     "s": "5548a81280",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "game": "1-speed-evolve",
+     "gameName": "+1 Speed Evolve",
+     "source": "RoCodes.gg",
+     "sources": [
+      "RoCodes.gg"
+     ],
+     "sourceUrls": {
+      "RoCodes.gg": "https://rocodes.gg/codes/1-speed-evolve"
+     },
+     "code": "VerdantDragon",
+     "reward": "Double Wins (10 minutes)",
+     "date": "2026-12-29T16:04:33.404Z",
+     "endsAt": null,
+     "verified": false,
+     "firstSeenAt": "2026-12-29T17:01:53.578Z",
+     "fetchedAt": "2026-12-29T17:01:53.578Z"
+    },
+    {
+     "game": "1-speed-evolve",
+     "gameName": "+1 Speed Evolve",
+     "source": "RoCodes.gg",
+     "sources": [
+      "RoCodes.gg"
+     ],
+     "sourceUrls": {
+      "RoCodes.gg": "https://rocodes.gg/codes/1-speed-evolve"
+     },
+     "code": "CelestialStag",
+     "reward": "Admin Spin",
+     "date": "2026-12-29T16:04:26.913Z",
+     "endsAt": null,
+     "verified": false,
+     "firstSeenAt": "2026-12-29T17:01:53.578Z",
+     "fetchedAt": "2026-12-29T17:01:53.578Z"
+    }
+   ]
+  },
+  "roblox:cursed-tank-simulator": {
+   "nama": "Cursed Tank Simulator",
+   "slug": "cursed-tank-simulator",
+   "pemain": 669,
+   "jenis": "baru",
+   "sejak": "2026-12-29T17:07:14.978Z",
+   "kode": [
+    {
+     "code": "Merry Floopmass",
+     "reward": null,
+     "baru": true,
+     "s": "1a75266f95",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "resmi": []
+     }
+    },
+    {
+     "code": "T95 Tuff",
+     "reward": null,
+     "s": "253e40a9f2",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "resmi": []
+     }
+    },
+    {
+     "code": "update is NOW",
+     "reward": "250 Quids, 50K Yen, 2 Epic Crates, 2 Legendary Crates and 1K Coals",
+     "s": "5f821aa37d",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "250 Quids, 50K Yen, 2 Epic Crates, 2 Legendary Crates and 1K Coals",
+      "resmi": []
+     }
+    },
+    {
+     "code": "pleach",
+     "reward": "Pleach Message",
+     "s": "e59ead5abe",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "Pleach Message",
+      "resmi": []
+     }
+    },
+    {
+     "code": "yoyo",
+     "reward": "Annoying Stuff",
+     "s": "985fa752fd",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg",
+       "Roblox Den"
+      ],
+      "hadiahSumber": "Annoying Stuff",
+      "resmi": []
+     }
+    },
+    {
+     "code": "Battle Rating 5.0",
+     "reward": "250 Money, 35,000 Currency, 2,000 Coal",
+     "s": "4ead059a62",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg",
+       "Roblox Den"
+      ],
+      "hadiahSumber": "250 Money, 35,000 Currency, 2,000 Coal",
+      "resmi": []
+     }
+    },
+    {
+     "code": "boing",
+     "reward": "Boing Boing Boing",
+     "s": "b84189604c",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg",
+       "Roblox Den"
+      ],
+      "hadiahSumber": "Boing Boing Boing",
+      "resmi": []
+     }
+    },
+    {
+     "code": "boinggg",
+     "reward": "Yippee Yippee Yippee",
+     "s": "ba6e4b836b",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg",
+       "Roblox Den"
+      ],
+      "hadiahSumber": "Yippee Yippee Yippee",
+      "resmi": []
+     }
+    },
+    {
+     "code": "catIoaf",
+     "reward": "Dev",
+     "s": "ccb8f73d04",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg",
+       "Roblox Den"
+      ],
+      "hadiahSumber": "Dev",
+      "resmi": []
+     }
+    },
+    {
+     "code": "gullible",
+     "reward": "Look Up",
+     "s": "a858124eaf",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg",
+       "Roblox Den"
+      ],
+      "hadiahSumber": "Look Up",
+      "resmi": []
+     }
+    }
+   ],
+   "titip": [
+    {
+     "game": "cursed-tank-simulator",
+     "gameName": "Cursed Tank Simulator",
+     "source": "RoCodes.gg",
+     "sources": [
+      "RoCodes.gg"
+     ],
+     "sourceUrls": {
+      "RoCodes.gg": "https://rocodes.gg/codes/cursed-tank-simulator"
+     },
+     "code": "Merry Floopmass",
+     "reward": "",
+     "date": "2026-12-29T16:05:28.304Z",
+     "endsAt": null,
+     "verified": false,
+     "firstSeenAt": "2026-12-29T17:01:53.578Z",
+     "fetchedAt": "2026-12-29T17:01:53.578Z"
+    }
+   ]
+  },
+  "roblox:ghoul-re": {
+   "nama": "GHOUL://RE",
+   "slug": "ghoul-re",
+   "pemain": 663,
+   "jenis": "baru",
+   "sejak": "2026-12-29T17:07:14.978Z",
+   "kode": [
+    {
+     "code": "killallthebugs",
+     "reward": null,
+     "baru": true,
+     "s": "3e8b9a7673",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "resmi": []
+     }
+    },
+    {
+     "code": "HowManyQuinxReworks",
+     "reward": "1000 GP",
+     "s": "1a60c309a6",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "1000 GP",
+      "resmi": []
+     }
+    },
+    {
+     "code": "RinaQuinx",
+     "reward": "500 GP",
+     "s": "cf9e666f13",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "500 GP",
+      "resmi": []
+     }
+    },
+    {
+     "code": "yonsiupdatesoon",
+     "reward": "250 Ghoul Points",
+     "s": "d015421469",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg",
+       "Roblox Den"
+      ],
+      "hadiahSumber": "250 Ghoul Points",
+      "resmi": []
+     }
+    }
+   ],
+   "titip": [
+    {
+     "game": "ghoul-re",
+     "gameName": "GHOUL://RE",
+     "source": "RoCodes.gg",
+     "sources": [
+      "RoCodes.gg"
+     ],
+     "sourceUrls": {
+      "RoCodes.gg": "https://rocodes.gg/codes/ghoul-re"
+     },
+     "code": "killallthebugs",
+     "reward": "",
+     "date": "2026-12-29T16:04:22.066Z",
+     "endsAt": null,
+     "verified": false,
+     "firstSeenAt": "2026-12-29T17:01:53.578Z",
+     "fetchedAt": "2026-12-29T17:01:53.578Z"
+    }
+   ]
+  },
+  "roblox:catch-and-tame": {
+   "nama": "Catch And Tame",
+   "slug": "catch-and-tame",
+   "pemain": 446,
+   "jenis": "baru",
+   "sejak": "2026-12-29T17:07:14.978Z",
+   "kode": [
+    {
+     "code": "CHRISTMASFINALPART",
+     "reward": "25 Popsicles, 25 Ice Cubes, and 25 Gingerbread Cookies",
+     "baru": true,
+     "s": "005fa33084",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "25 Popsicles, 25 Ice Cubes, and 25 Gingerbread Cookies",
+      "resmi": []
+     }
+    },
+    {
+     "code": "GINGERBREAD",
+     "reward": null,
+     "s": "557ca984b1",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "resmi": []
+     }
+    },
+    {
+     "code": "FESTIVESEASON",
+     "reward": null,
+     "s": "c5bbeb8109",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "resmi": []
+     }
+    },
+    {
+     "code": "CHRISTMASUPDATE",
+     "reward": null,
+     "s": "4016d93efe",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "resmi": []
+     }
+    },
+    {
+     "code": "ARCADEISLAND",
+     "reward": "25 Arcade Apples",
+     "s": "a11b347c27",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg",
+       "Roblox Den"
+      ],
+      "hadiahSumber": "25 Arcade Apples",
+      "resmi": []
+     }
+    },
+    {
+     "code": "LOSTISLANDS",
+     "reward": "25 Rainbow Apples",
+     "s": "f5f851442d",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg",
+       "Roblox Den"
+      ],
+      "hadiahSumber": "25 Rainbow Apples",
+      "resmi": []
+     }
+    },
+    {
+     "code": "UPSIDEDOWN",
+     "reward": "25 Corrupted Berry",
+     "s": "87c6b555aa",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg",
+       "Roblox Den"
+      ],
+      "hadiahSumber": "25 Corrupted Berry",
+      "resmi": []
+     }
+    },
+    {
+     "code": "Halloween",
+     "reward": "25 Spooky Pumpkins",
+     "s": "3f18a001a4",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg",
+       "Roblox Den"
+      ],
+      "hadiahSumber": "25 Spooky Pumpkins",
+      "resmi": []
+     }
+    },
+    {
+     "code": "SPOOKY",
+     "reward": "10 Spooky Pumpkins",
+     "s": "12272f57e5",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg",
+       "Roblox Den"
+      ],
+      "hadiahSumber": "10 Spooky Pumpkins",
+      "resmi": []
+     }
+    },
+    {
+     "code": "COVEUPDATE",
+     "reward": "10 Spooky Pumpkins",
+     "s": "79535b9843",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg",
+       "Roblox Den"
+      ],
+      "hadiahSumber": "10 Spooky Pumpkins",
+      "resmi": []
+     }
+    }
+   ],
+   "titip": [
+    {
+     "game": "catch-and-tame",
+     "gameName": "Catch And Tame",
+     "source": "RoCodes.gg",
+     "sources": [
+      "RoCodes.gg"
+     ],
+     "sourceUrls": {
+      "RoCodes.gg": "https://rocodes.gg/codes/catch-and-tame"
+     },
+     "code": "CHRISTMASFINALPART",
+     "reward": "25 Popsicles, 25 Ice Cubes, and 25 Gingerbread Cookies",
+     "date": "2026-12-29T16:05:36.116Z",
+     "endsAt": null,
+     "verified": true,
+     "firstSeenAt": "2026-12-29T17:01:53.578Z",
+     "fetchedAt": "2026-12-29T17:01:53.578Z"
+    }
+   ]
+  },
   "roblox:thrift-off": {
    "nama": "Thrift Off!",
    "slug": "thrift-off",
-   "pemain": 138644,
+   "pemain": 149429,
    "jenis": "susulan",
    "sejak": "2026-12-29T16:07:18.939Z",
    "kode": [

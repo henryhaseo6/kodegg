@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T16:11:39.123Z",
+ "updatedAt": "2026-12-29T17:06:52.508Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -346,6 +346,22 @@
     "isi": {
      "id": "Krampus menunggu di arena bersalju sebagai boss Tahun Baru. Ada item drop dan crafting recipe baru yang bisa diburu.",
      "en": "Krampus waits in the snowy arena as the New Year's boss. There are new item drops and crafting recipes to hunt for."
+    }
+   }
+  ],
+  "1-stand-evolution": [
+   {
+    "id": "1586473813100249573",
+    "waktu": "2026-12-26T20:00:32.301Z",
+    "url": "https://www.roblox.com/events/754896150236103307",
+    "jenis": "update",
+    "judul": {
+     "id": "World 4 dan Boss raids dengan stands baru",
+     "en": "World 4 and Boss raids with new stands"
+    },
+    "isi": {
+     "id": "World 4 membawa stands baru. Ada juga Boss raids yang bisa dimainkan bersama teman, dengan hadiah eksklusif.",
+     "en": "World 4 brings new stands. There are also Boss raids to play with your friends, with exclusive rewards."
     }
    }
   ],
@@ -10699,6 +10715,20 @@
   ],
   "speed-boat-tsunami": [
    {
+    "id": "1587172613372597302",
+    "waktu": "2026-12-28T18:17:19.269Z",
+    "url": "https://www.roblox.com/events/463972462873412204",
+    "jenis": "update",
+    "judul": {
+     "id": "Pirate Update: Buried Treasure dan Daily Missions",
+     "en": "Pirate Update: Buried Treasure and Daily Missions"
+    },
+    "isi": {
+     "id": "Selesaikan Daily Missions dari Captain Flint untuk membuka boat eksklusif, termasuk 5 Mission Boats baru. Ada 10 Shovel Upgrades, Fleet Eggs gratis, dan treasure yang refresh tiap 5 menit.",
+     "en": "Complete Captain Flint's Daily Missions to unlock exclusive boats, including 5 new Mission Boats. There are 10 Shovel Upgrades, free Fleet Eggs, and treasure that refreshes every 5 minutes."
+    }
+   },
+   {
     "id": "1586735419885081097",
     "waktu": "2026-12-27T13:20:04.219Z",
     "url": "https://www.roblox.com/events/3331848316309865027",
@@ -12238,7 +12268,7 @@
   ],
   "tlon": [
    {
-    "id": "1587501306019582024",
+    "id": "1587506021583290421",
     "waktu": "2026-12-29T16:00:17.257Z",
     "url": "https://discord.com/channels/961211379472293908/961501958223577178/1587500515619770459",
     "jenis": "event",
@@ -13026,6 +13056,34 @@
    }
   ],
   "volleyballlegends": [
+   {
+    "id": "1587508154961304084",
+    "waktu": "2026-12-29T16:30:38.618Z",
+    "url": "https://www.roblox.com/events/6804406835397919487",
+    "jenis": "event",
+    "sampai": "2026-12-30",
+    "selesai": "2026-12-30T15:57:38.618Z",
+    "judul": {
+     "id": "RONIN AND TWINS",
+     "en": "RONIN AND TWINS"
+    },
+    "isi": {
+     "id": "Ronin, Akuto dan Okuro kembali hanya selama 24 jam, dengan 5 Lucky Style Spins gratis dan quest untuk 10 Lucky Style Spins.",
+     "en": "Ronin, Akuto and Okuro are back for 24 hours only, with 5 free Lucky Style Spins and a quest for 10 Lucky Style Spins."
+    },
+    "rincian": {
+     "id": [
+      "Style: Ronin + Akuto & Okuro kembali hanya selama 24 jam",
+      "FREE: 5 Lucky Style Spins gratis, klaim di dalam game",
+      "QUEST: bermain 120 menit (AFK termasuk) untuk 10 Lucky Style Spins"
+     ],
+     "en": [
+      "Styles: Ronin + Akuto & Okuro are back for 24 hours only",
+      "FREE: 5 Lucky Style Spins, claim it in game",
+      "QUEST: play for 120 mins (AFK included) for 10 Lucky Style Spins"
+     ]
+    }
+   },
    {
     "id": "1587149265363275950",
     "waktu": "2026-12-28T16:30:56.223Z",
@@ -13920,13 +13978,6 @@
   }
  ],
  "dibaca": {
-  "1584254263960430004": "62c1c233220a",
-  "1584254145991903301": "f0f7f2e878e3",
-  "1584253350193405953": "43006383d81f",
-  "1584253399514357792": "7eabfcf438b4",
-  "1584253841459781642": "69942f13a1e9",
-  "1584255368157069354": "1985bbf5763b",
-  "1584255172887191846": "c70e1bcb2014",
   "1584262798064750603": "2a0204772c94",
   "1584257935230550992": "8659f5e2b1da",
   "1584271746390563082": "049ecc492e92",
@@ -13940,7 +13991,6 @@
   "1584337228032205948": "f28edf482b34",
   "1584360662883238051": "3b8d54ceac60",
   "1584369828998129004": "922848cb797c",
-  "1584246710967516491": "d358adbcd8ef",
   "1584394255844114507": "76e13e7bda80",
   "1584402820302381077": "5fc3ea0cec43",
   "1584405998729175104": "49a078f40af0",
@@ -15595,7 +15645,12 @@
   "1587500443239065916": "70c2d999a015",
   "1586458590922384338": "4b3ba91ffd90",
   "1587501252848123905": "085417a1d806",
-  "1587501306019582024": "ddeff5ae63af"
+  "1587501306019582024": "ddeff5ae63af",
+  "1587511571288952979": "085417a1d806",
+  "1587506021583290421": "ddeff5ae63af",
+  "1586473813100249573": "c4defec391cf",
+  "1587172613372597302": "f8ac73383858",
+  "1587508154961304084": "6597182655ff"
  },
  "grupPada": [
   "2026-12-29T09:13:43.760Z",

@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T16:06:51.548Z",
+ "updatedAt": "2026-12-29T17:06:52.518Z",
  "v": 1,
  "versi": 1,
  "temuan": [
@@ -34,14 +34,26 @@
      "alasan": "Catatan bilang board Ellie mulai 13 Januari, tapi pengumuman bilang Ellie rilis bareng v1.6 pada 23 Desember."
     }
    ]
+  },
+  {
+   "id": "1587508154961304084",
+   "game": "volleyballlegends",
+   "waktu": "2026-12-29T16:30:38.618Z",
+   "url": "https://www.roblox.com/events/6804406835397919487",
+   "poin": [
+    {
+     "no": "angka1.18",
+     "bagian": "Cara mendapatkan IKASAMA dan isi kartunya",
+     "teks": "Apakah layak dikejar?: Layak kalau pity EVO-mu sudah dekat 200 dan kamu suka bermain tipuan. Kalau masih jauh, beberapa penjawab dan pemain menyarankan menyimpan spin untuk RONIN. Kembalinya RONIN belum diumumkan.",
+     "jenis": "berubah",
+     "kutipan": "Ronin + Akuto & Okuro are back for 24 HOURS ONLY.",
+     "alasan": "Catatan bilang kembalinya RONIN belum diumumkan, tapi pesan ini sudah mengumumkan RONIN kembali selama 24 jam."
+    }
+   ]
   }
  ],
  "dibaca": {
-  "1584253350193405953": "43006383d81f",
-  "1584253399514357792": "7eabfcf438b4",
-  "1584255368157069354": "1985bbf5763b",
   "1584262798064750603": "2a0204772c94",
-  "1584255172887191846": "c70e1bcb2014",
   "1584279355423592488": "2aea91f0b054",
   "1584290353215709215": "d2794cd77b5f",
   "1584293245838426224": "07c3a801074f",
@@ -938,6 +950,9 @@
   "1587480240673001556": "ac213cfcf65c",
   "1587486685011120151": "de5f541028e4",
   "1587492762545295524": "4c83504477bf",
-  "1587498127978537122": "7ffc68ac9b4e"
+  "1587498127978537122": "7ffc68ac9b4e",
+  "1587511571288952979": "085417a1d806",
+  "1587506021583290421": "ddeff5ae63af",
+  "1587508154961304084": "6597182655ff"
  }
 }

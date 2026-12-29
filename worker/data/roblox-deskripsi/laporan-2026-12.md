@@ -7742,3 +7742,15 @@ Kode:
 - BARU · **ENGARDE** — hadiah: 350 coins — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
 Catatan AI: NOYO hanya nama grup dan 'Join the NOYO group' bukan kode yang diketik, jadi tidak diambil.
 
+## 2026-12-29 17:06 UTC — API (claude-haiku-5-5)
+Dibaca 1 deskripsi · 1 kode · 1 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **everythingfactory** · The Everything Factory — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+
+### The Everything Factory · 0 pemain · [deskripsi](https://www.roblox.com/games/96033111684913/)
+Versi 2026-12-29 17:01 UTC · game baru dipantau / potret pertama
+Kode:
+- BARU · **everythingfactory** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+Catatan AI: Kode 'everythingfactory' diambil dari kalimat ajakan 'Use code'. Kalimat 'New code at 25K likes' berisi target like, bukan kode, sehingga diabaikan.
+
