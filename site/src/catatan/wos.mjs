@@ -29,8 +29,12 @@ export default {
       en: "Furnace and Chief Gear costs, the server timeline, troop ratios, a daily routine and State Transfer.",
     },
   },
-  diperbarui: "2026-12-28T10:44:00Z",
+  diperbarui: "2026-12-29T10:22:00Z",
   revisi: [{
+    waktu: "2026-12-29T10:22:00Z", di: ["event"],
+    id: "Dibetulkan: di Frostdragon Tyrant, Capital diperebutkan selama 5 jam, bukan 6 jam.",
+    en: "Corrected: in Frostdragon Tyrant, the Capital is contested for 5 hours, not 6.",
+  }, {
     waktu: "2026-12-28T10:44:00Z", di: ["hero"],
     id: "Hero Gen 19 ditambahkan: Balor (Infantry), Luca (Lancer), dan Aurora (Marksman), lengkap dengan skill dan cara mendapatkannya.",
     en: "Gen 19 heroes added: Balor (Infantry), Luca (Lancer) and Aurora (Marksman), with their skills and how to get them.",
