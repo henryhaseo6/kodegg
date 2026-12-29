@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T21:15:23.481Z",
+ "updatedAt": "2026-12-29T22:21:56.252Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -11926,6 +11926,42 @@
   ],
   "survive-dr-doom": [
    {
+    "id": "1587595375580287157",
+    "waktu": "2026-12-29T22:16:35.757Z",
+    "url": "https://discord.com/channels/1579728667465224235/1579749134636810310/1587595216712376341",
+    "jenis": "update",
+    "sampai": "2027-01-02",
+    "judul": {
+     "id": "UPDATE 6.5",
+     "en": "UPDATE 6.5"
+    },
+    "isi": {
+     "id": "Dr Doom mendapat 7 jurus baru dan jurusnya tidak bisa dibatalkan lagi, God of Stories di-nerf, dan Gamma Titan di-buff.",
+     "en": "Dr Doom gets 7 new moves and his moves can no longer be cancelled, God of Stories is nerfed, and Gamma Titan is buffed."
+    },
+    "rincian": {
+     "id": [
+      "Jurus Doom baru: Range Stomp, Black Hole, Dark Shadows, Doom's Verdict, Doom's Judgment, Doom's Bulwark, dan Insolence",
+      "Dr Doom: jurusnya tidak bisa dibatalkan oleh stun, grab, atau ragdoll, tapi tetap bisa diberi damage. Damage Gravity Well naik dari 50 jadi 60",
+      "God of Stories: tidak ada second life lagi, Unwrite memulihkan sampai 60 (sebelumnya 200), World Tree hanya menyelamatkan timmu, dan tidak bisa memukul menembus dinding",
+      "Gamma Titan: Rampage mendapat 25% damage lebih besar dan 30% max health lebih banyak",
+      "Supply Chests: animasi buka dan putaran item baru, putaran lebih cepat, membuka satu chest memulihkan 15% health, dan tidak ada chest kosong lagi",
+      "Class Slots: slot 7 sampai 10 sekarang masing-masing $30.000 (sebelumnya sampai $50.000)",
+      "Console: kursor tidak lagi menghalangi gerakan dan nama tombol PlayStation yang salah sudah diperbaiki"
+     ],
+     "en": [
+      "New Doom moves: Range Stomp, Black Hole, Dark Shadows, Doom's Verdict, Doom's Judgment, Doom's Bulwark, and Insolence",
+      "Dr Doom: his moves can't be stopped by stuns, grabs, or ragdolls, but you can still damage him. Gravity Well damage goes from 50 to 60",
+      "God of Stories: no more second life, Unwrite heals up to 60 (was 200), World Tree saves only your team, and no more hitting through walls",
+      "Gamma Titan: Rampage gets 25% more damage and 30% more max health",
+      "Supply Chests: new opening animation and item spin, faster spins, opening one heals 15% of your health, and no more empty chests",
+      "Class Slots: slots 7 to 10 now cost $30,000 each (were up to $50,000)",
+      "Console: fixed the cursor stopping movement and wrong PlayStation button names"
+     ]
+    },
+    "besar": true
+   },
+   {
     "id": "1586948155512201217",
     "waktu": "2026-12-28T02:57:54.457Z",
     "url": "https://discord.com/channels/1579728667465224235/1579749191628882000/1586941235380359249",
@@ -15860,7 +15896,8 @@
   "1587563505312071824": "b365bfbf41c4",
   "1587569556375871531": "fd132edb06fa",
   "1587470349753604470": "eee77e1cecad",
-  "1587564674953403531": "87b12599077c"
+  "1587564674953403531": "87b12599077c",
+  "1587595375580287157": "9754590bf981"
  },
  "grupPada": [
   "2026-12-29T09:13:43.760Z",
