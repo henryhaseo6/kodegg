@@ -19,8 +19,9 @@ export default {
       en: "Which seeds pay off fastest, what each raft level gives you, and how to chase the legendary fish.",
     },
   },
-  diperbarui: "2026-12-28T16:39:00Z",
+  diperbarui: "2026-12-29T15:23:00Z",
   revisi: [
+    { waktu: "2026-12-29T15:23:00Z", di: ["panduan"], id: "Ditambah: Jaring Pelangi sekarang bisa dipakai 100 kali sehari dan koinnya bisa disimpan sampai 75.000.", en: "Added: the Rainbow Net now allows 100 draws a day and the coin bag holds up to 75,000." },
     { waktu: "2026-12-28T16:39:00Z", di: ["panduan"], id: "Ditambah: cara main event Pecah Garam, Mesin Emas, Jaring Pelangi, dan timbangan ikan dari update 28 Desember.", en: "Added: how the Salt Smash event, the Gold Machine, the Rainbow Net and the fish scale from the 28 December update work." },
   ],
   ringkas: {
@@ -60,7 +61,7 @@ export default {
     },
     {
       judul: { id: "Pecah Garam, Mesin Emas, dan Jaring Pelangi", en: "Salt Smash, the Gold Machine and the Rainbow Net" },
-      ket: { id: "Dari update dan hotfix 28 Desember 2026. Event Pecah Garam berjalan sampai akhir 4 Januari.", en: "From the update and hotfix of 28 December 2026. The Salt Smash event runs until the end of 4 January, Thai time." },
+      ket: { id: "Dari update dan hotfix 28 Desember 2026, serta perubahan 29 Desember. Event Pecah Garam berjalan sampai akhir 4 Januari.", en: "From the update and hotfix of 28 December 2026, plus a change on 29 December. The Salt Smash event runs until the end of 4 January, Thai time." },
       baris: [
         { nama: { id: "Cara main Pecah Garam", en: "How Salt Smash works" }, id: "Pancing ikan kapong di laut, balut dengan garam, panggang, lalu pecahkan garamnya. Kalau beruntung, isinya kapong emas.", en: "Catch kapong at sea, coat the fish in salt, bake it, then smash the salt. With luck there is a golden one inside." },
         { nama: { id: "Ke mana perginya", en: "Where to go" }, id: "Buka peta. Di sana terlihat tempat memancing serta tempat membakar dan memecahkan garam.", en: "Open the map. It shows where to fish and where to bake and smash." },
@@ -68,6 +69,7 @@ export default {
         { nama: { id: "Mesin Emas", en: "The Gold Machine" }, id: "Ada di arkade dekat dermaga. Main sebentar, lalu putar gratis sekali sehari. Putaran berikutnya memakai uang di dalam game, dan harganya terlihat lebih dulu. Hadiahnya papan nama rakit, gelar, skin, atau kotak hiasan.", en: "It is in the arcade by the pier. Play for a while, then spin free once a day. More spins cost in-game money, and the price shows first. It gives a raft sign, a title, skins or a decor box." },
         { nama: { id: "Jaring Pelangi", en: "The Rainbow Net" }, id: "Ada di sebelah Mesin Emas. Beri ikan, kepiting, atau buah pelangi untuk mendapat koin undian, dan percobaan pertamanya gratis. Hadiahnya Kereta Poni, joran pelangi, skin, dan hiasan rakit. Beberapa negara tidak bisa ikut undiannya.", en: "It is next to the Gold Machine. Feed it a rainbow fish, crab or fruit to get coins for a draw, and the first try is free. Prizes are the Pony cart, rainbow rods, skins and raft decor. Some countries cannot draw." },
         { nama: { id: "Yang diterima Jaring Pelangi", en: "What the Rainbow Net takes" }, id: "Sejak hotfix, ikan pelangi dari pancing auto dan durian pelangi dari pohon di samping kantor polisi juga bisa. Kalau barangnya di kendaraan, parkir di depan mesin dan masukkan semuanya sekaligus.", en: "Since the hotfix, rainbow fish from auto fishing and rainbow durians from the trees by the police station count too. If the items are on your vehicle, park in front and put them all in at once." },
+        { nama: { id: "Batas harian Jaring Pelangi", en: "Rainbow Net daily limit" }, id: "100 kali sehari, sebelumnya 40. Koin bisa disimpan sampai 75.000, sebelumnya 40.000. Peluang tiap hadiah tetap sama.", en: "100 draws a day, up from 40. Your coin bag holds 75,000, up from 40,000. The chance for each prize is the same as before." },
         { nama: { id: "Timbangan ikan", en: "Fish scale" }, id: "Parkir di timbangan, atau hentikan perahu di dermaga, lalu jual seluruh muatan sekaligus.", en: "Park on the scale, or stop your boat at the pier, and sell the whole load at once." },
       ],
     },
