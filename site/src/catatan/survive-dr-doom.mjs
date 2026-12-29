@@ -74,7 +74,7 @@ export default {
       kolom: { id: ["Class", "Jurus"], en: ["Class", "Moves"] },
       data: {
         id: [
-          ["God of Stories", "Terbatas. Plot Twist, Unwrite, Full Stop, World Tree. Di level 3: Timeline Crash. Sejak Update 6.5 tidak ada second life lagi, Unwrite memulihkan paling banyak 60, World Tree menyelamatkan tim tapi bukan dirinya, dan pukulannya tidak lagi menembus dinding"],
+          ["God of Stories", "Terbatas. Plot Twist, Unwrite, Full Stop, World Tree. Di level 3: Timeline Crash. Sejak Update 6.5 tidak ada second life lagi, Unwrite memulihkan paling banyak 60, World Tree menyelamatkan tim tapi bukan dirinya, dan serangannya tidak lagi menembus dinding"],
           ["Allfather", "Terbatas. Storm Cleave, Lightning Rush, Godbolt, Thunder Rift. Di level 3: Storm King"],
           ["Arch Sorcerer", "Mandala Discs, dan Sling Ring yang membuat Doom jatuh lewat trapdoor. Di level 3: Infinite Selves dan Portal Storm"],
           ["Overmind", "Legion Strike di tombol X, tanpa pukulan klik kiri lagi. Drone bertahan dua kali lebih lama sejak Update 6"],
