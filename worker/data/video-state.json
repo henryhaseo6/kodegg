@@ -1,17 +1,7 @@
 {
  "date": "2026-12-29",
- "todayCount": 17,
+ "todayCount": 18,
  "posted": {
-  "saber-simulator:EASTER26": true,
-  "saber-simulator:CURSED20": true,
-  "saber-simulator:STPATTY": true,
-  "saber-simulator:LUCKYLUCKY": true,
-  "saber-simulator:SABERFEB": true,
-  "saber-simulator:Saber": true,
-  "saber-simulator:HEART26": true,
-  "saber-simulator:ASLEEP": true,
-  "saber-simulator:AWARE": true,
-  "saber-simulator:SEASHORE": true,
   "saber-simulator:update100": true,
   "saber-simulator:prez": true,
   "saber-simulator:voidgg": true,
@@ -4001,9 +3991,27 @@
   "ghoul-re:killallthebugs": true,
   "ghoul-re:HowManyQuinxReworks": true,
   "ghoul-re:RinaQuinx": true,
-  "ghoul-re:yonsiupdatesoon": true
+  "ghoul-re:yonsiupdatesoon": true,
+  "catch-and-tame:CHRISTMASFINALPART": true,
+  "catch-and-tame:CHRISTMASUPDATE": true,
+  "catch-and-tame:ARCADEISLAND": true,
+  "catch-and-tame:LOSTISLANDS": true,
+  "catch-and-tame:UPSIDEDOWN": true,
+  "catch-and-tame:Halloween": true,
+  "catch-and-tame:SPOOKY": true,
+  "catch-and-tame:COVEUPDATE": true,
+  "catch-and-tame:KAIJUEVENT": true,
+  "catch-and-tame:HALLOWEEN": true
  },
  "log": [
+  {
+   "at": "2026-12-29T17:34:17.584Z",
+   "game": "catch-and-tame",
+   "name": "Catch And Tame",
+   "videoId": "ZkVHkFk3JWQ",
+   "title": "Catch And Tame Codes (December 2026) 🎁 New Codes — Updated December 30, 2026 | KodeGG",
+   "mode": "upload"
+  },
   {
    "at": "2026-12-29T17:13:32.820Z",
    "game": "ghoul-re",
@@ -6395,14 +6403,6 @@
    "name": "Run a Paris Café",
    "videoId": "IK6aOKoJ1qc",
    "title": "Run a Paris Café Codes (December 2026) 🎁 New Codes — Updated December 25, 2026 | KodeGG",
-   "mode": "upload"
-  },
-  {
-   "at": "2026-12-25T08:19:31.487Z",
-   "game": "ascendia-online",
-   "name": "Ascendia Online",
-   "videoId": "e5gfVpHoCoQ",
-   "title": "Ascendia Online Codes (December 2026) 🎁 Kode Terbaru Update 25 Desember 2026 — KodeGG",
    "mode": "upload"
   }
  ],
