@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T23:01:09.771Z",
+ "updatedAt": "2026-12-29T00:01:05.128Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -32,7 +32,7 @@
   "1583708059933614231": "1586945957411692577",
   "1583710403215630387": "1586944028006551698",
   "1583839939781599292": "1587168995088539821",
-  "1584088213268594859": "1587113656053796941",
+  "1584088213268594859": "1587253333654118571",
   "1584114733475438642": "1587199046454485053",
   "1584467313623699549": "1586294402022641778",
   "1584487925129805874": "1587070129219305533",
@@ -44,15 +44,6 @@
   "1587042077743775836": "1587042139823669250"
  },
  "pesan": [
-  {
-   "id": "1585263407945228342",
-   "waktu": "2026-12-23T11:50:49.224000+00:00",
-   "jenis": "follow",
-   "game": "kingshot",
-   "platform": "mobile",
-   "server": "Kingshot #📱▏social_media_feed",
-   "kandidat": []
-  },
   {
    "id": "1585263431085326399",
    "waktu": "2026-12-23T11:50:54.741000+00:00",
@@ -16651,6 +16642,18 @@
    "kode": [],
    "kandidat": [],
    "cuplikan": "## no matter the theme of your profile, it's 5 stars with this decoration! <:0068_stars:1553452222027800716> <a:000028_bow:1553451940786995330> @· announcements ping · we're honored to be featured in the **Discord x DTI collab**. earn this deco by watching our trailer in the Ques"
+  },
+  {
+   "id": "1587253333654118571",
+   "waktu": "2026-12-28T23:38:04.484000+00:00",
+   "game": "attack-on-titan-revolution",
+   "platform": "roblox",
+   "server": "Attack on Titan Revolution [AoTR]",
+   "url": "https://discord.com/channels/1035306790222561414/1156736066934558740/1587239025381605447",
+   "channelAsal": "Attack on Titan Revolution [AoTR] #📢︱sub-announcements",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "Roblox broke the follow rewards again so we're looking into fixing it 🫡"
   }
  ]
 }

@@ -1,47 +1,6 @@
 {
  "v": 1,
  "game": {
-  "roblox:combat-arena": {
-   "nama": "Combat Arena",
-   "slug": "combat-arena",
-   "pemain": 1131,
-   "jenis": "baru",
-   "sejak": "2026-12-28T20:07:15.331Z",
-   "kode": [
-    {
-     "code": "MERRYXMAS",
-     "reward": "Christmas Gift Box & Frostfall Case",
-     "baru": true,
-     "s": "992d9e0bff",
-     "putusan": "ok"
-    },
-    {
-     "code": "JUSTFORFUN",
-     "reward": "Primordial Crate",
-     "s": "c6f967fa09",
-     "putusan": "ok"
-    }
-   ],
-   "titip": [
-    {
-     "game": "combat-arena",
-     "gameName": "Combat Arena",
-     "source": "RoCodes.gg",
-     "sources": [
-      "RoCodes.gg"
-     ],
-     "sourceUrls": {
-      "RoCodes.gg": "https://rocodes.gg/codes/combat-arena"
-     },
-     "code": "MERRYXMAS",
-     "date": "2026-12-28T16:02:02.031Z",
-     "verified": false,
-     "firstSeenAt": "2026-12-28T20:01:44.080Z",
-     "fetchedAt": "2026-12-28T20:01:44.080Z",
-     "reward": "Christmas Gift Box & Frostfall Case"
-    }
-   ]
-  },
   "roblox:flashpoint-worlds-collide": {
    "nama": "Flashpoint Worlds Collide",
    "slug": "flashpoint-worlds-collide",

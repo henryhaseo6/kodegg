@@ -7572,3 +7572,13 @@ Kode:
 - **RELEASE** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
 Catatan AI: Hadiah tidak disebut spesifik, hanya 'free items', sehingga kolom hadiah dikosongkan.
 
+## 2026-12-29 00:13 UTC — API (claude-haiku-5-5)
+Dibaca 1 deskripsi · 0 kode · 0 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+### Throw An Egg Into Space · 50366 pemain · [deskripsi](https://www.roblox.com/games/128516664027669/)
+Versi 2026-12-29 00:01 UTC · berubah +1/−1 baris
+  + `🎁 Join our community server for exclusive codes & giveaways`
+  − `🎁 Join our community server for exclusive codes!`
+Kode: tidak ada
+Catatan AI: Tidak ada kode yang ditulis dalam deskripsi. Ajakan join server dan like game hanya menyebut kode tanpa menuliskannya, jadi tidak ada yang diambil.
+
