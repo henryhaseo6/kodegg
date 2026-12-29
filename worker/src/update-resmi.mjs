@@ -94,7 +94,9 @@ export function pilihCalon(daftar, dibaca, now = Date.now()) {
     if (dibaca?.[p.id] === s || kembar || (p.url && sudah.has(`${p.url}|${s}`))) continue;
     // Pesan yang di-Follow tiba saat DITERUSKAN (Anime Crusaders X 13 menit sesudah aslinya); waktu
     // terbit aslinya ada di ID pesan pada tautannya.
-    const asli = /\/(\d{17,20})$/.exec(p.url ?? "")?.[1];
+    // Cuma tautan Discord: nomor event Roblox sama panjangnya tapi tidak memuat waktu (Volleyball Legends, 28 Des 2026
+    // tercatat 25 Juli 2018).
+    const asli = /discord\.com\/channels\/.*\/(\d{17,20})$/.exec(p.url ?? "")?.[1];
     out.set(p.id, { id: p.id, waktu: new Date(asli ? Math.min(t, waktuId(asli)) : t).toISOString(), game: p.game, platform: p.platform, url: p.url ?? null, teks: isi, sidik: s, ...(p.halaman ? { halaman: p.halaman } : {}), ...(p.akhir ? { akhir: p.akhir } : {}) });
   }
   return [...out.values()].sort((a, b) => a.game.localeCompare(b.game) || a.waktu.localeCompare(b.waktu));
