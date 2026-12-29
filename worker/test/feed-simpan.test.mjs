@@ -25,11 +25,45 @@ test("pesan berkode tak terdesak pesan biasa sebelum 30 hari", () => {
   assert.equal(pangkasFeed([...biasa.slice(0, 5), lama], { now: NOW, maks: 5 }).length, 6);
 });
 
-test("lewat 30 hari tetap terbuang, berkode atau tidak; tanpa waktu dibiarkan", () => {
+test("lewat 30 hari terbuang bila kodenya tanpa batas waktu; tanpa waktu dibiarkan", () => {
   const tua = pesan(31, { kode: [kode("TUA31")] }), muda = pesan(29, { kode: [kode("MUDA29")] }), tanpa = pesan(1, { waktu: null });
   assert.deepEqual(pangkasFeed([tua, muda, tanpa], { now: NOW }), [muda, tanpa]);
   assert.deepEqual(pangkasFeed(null), []);
   assert.ok(!berkode(pesan(1)) && !berkode({ jenis: "follow", kandidat: [] }) && berkode(pesan(1, { ocr: { ragu: [{ calon: "X1" }] } })));
+});
+
+test("lewat 30 hari tetap disimpan selama kodenya berlaku, plus seminggu", () => {
+  const pada = (h) => new Date(NOW + h * HARI).toISOString();
+  const berlaku = pesan(40, { kode: [kode("PANJANG1", pada(3))] }), baruMati = pesan(39, { kode: [kode("BARUMATI1", pada(-6))] });
+  const lamaMati = pesan(38, { kode: [kode("LAMAMATI1", pada(-8))] }), bercanda = pesan(37, { kode: [kode("DUATAHUN1", pada(700))] }), tanpaBatas = pesan(36, { kode: [kode("TANPABATAS1")] });
+  const h = pangkasFeed([berlaku, baruMati, lamaMati, bercanda, tanpaBatas], { now: NOW });
+  assert.deepEqual(h, [berlaku, baruMati]);
+  const r = kodeDiscord({ pesan: h }, opsi);
+  assert.deepEqual([...r.aktif.values()].flat().map((k) => k.code), ["PANJANG1"]);
+  assert.deepEqual(r.mati.map((k) => k.code), ["BARUMATI1"]);
+});
+
+test("kode berumur panjang yang dinyatakan mati tak hidup lagi saat pesan matinya lewat 30 hari", () => {
+  const akhir = new Date(NOW + 20 * HARI).toISOString(), panjang = (h, g, c) => pesan(h, { game: g, kode: [kode(c, akhir)] });
+  const semua = [
+    panjang(50, "a", "DICABUT1"), pesan(45, { game: "a", kodeMati: ["dicabut1"] }),
+    panjang(50, "b", "MASSAL1"), pesan(44, { game: "b", semuaLamaMati: true }),
+    panjang(50, "c", "DIPERPENDEK1"), pesan(43, { game: "c", kode: [kode("DIPERPENDEK1", new Date(NOW - 41 * HARI).toISOString())] }),
+    // Tak ada hubungannya: game lain, kode lain, atau "semua mati" sebelum kodenya diumumkan.
+    pesan(42, { game: "z", kodeMati: ["DICABUT1"] }), pesan(41, { game: "a", kodeMati: ["LAINNYA1"] }), pesan(60, { game: "a", semuaLamaMati: true }),
+  ];
+  const h = pangkasFeed(semua, { now: NOW });
+  assert.deepEqual(h, semua.slice(0, 6));
+  const r = kodeDiscord({ pesan: h }, opsi);
+  assert.deepEqual([...r.aktif.values()].flat(), []);
+  assert.deepEqual(r.mati.map((k) => k.code).sort(), ["DICABUT1", "DIPERPENDEK1", "MASSAL1"]);
+});
+
+test("batas waktu kode yang diumumkan ulang tanpa batas ikut disimpan selama ulangannya ada", () => {
+  const asli = pesan(31, { kode: [kode("LIMABELAS1", new Date(NOW - 30.9 * HARI).toISOString())] }), ulang = pesan(30.95, { kode: [kode("LIMABELAS1")] });
+  const semua = [asli, { ...ulang, waktu: new Date(NOW - 29.9 * HARI).toISOString() }];
+  assert.deepEqual(pangkasFeed(semua, { now: NOW }), semua);
+  assert.deepEqual(pangkasFeed(semua, { now: NOW + HARI }), []);
 });
 
 test("teks lengkap pesan berkode ikut bertahan", () => {
