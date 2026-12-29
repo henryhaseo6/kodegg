@@ -25,6 +25,7 @@ import { BAHASA_SITUS } from "./src/discord-bahasa.mjs";
 import { modeKanal, gameKodeTeks } from "./src/discord-mode.mjs";
 import { bacaRoblox } from "./src/roblox-store.mjs";
 import { gabungTeks, susunTeks } from "./src/discord-teks.mjs";
+import { pangkasFeed } from "./src/feed-simpan.mjs";
 import { bandingkan } from "./src/kode-ai.mjs";
 import { pesanManual } from "./src/pengumuman-manual.mjs";
 import { sidik } from "./src/update-resmi.mjs";
@@ -34,7 +35,6 @@ const HERE = dirname(fileURLToPath(import.meta.url));
 const DATA = resolve(HERE, "data");
 const OUT = resolve(DATA, "discord-feed.json");
 const TEKS = resolve(DATA, "discord-teks.json"); // teks LENGKAP tiap pengumuman, untuk pemeriksaan
-const SIMPAN_HARI = 30;
 // Naikkan bila cara membaca TEKS berubah: run lengkap berikutnya membaca ulang semua
 // pengumuman BACA_ULANG_VERSI_HARI terakhir dari Discord (cuplikan di feed cuma 280 huruf).
 export const VERSI_BACA = 2;
@@ -42,7 +42,6 @@ const BACA_ULANG_VERSI_HARI = 14;
 // Tiap run lengkap juga membaca ulang yang terakhir N hari: developer mengedit kode yang
 // salah ketik atau menghapus pengumuman yang keliru, dan Discord ikut mengubah salinannya.
 const BACA_ULANG_HARI = 3;
-const MAKS_PESAN = 1000;
 
 const baca = async (p, awal) => {
   try {
@@ -376,8 +375,7 @@ async function main() {
   }
   // Kapan OCR-nya diminta — alarm "belum dibaca OCR" menghitung dari sini.
   for (const p of [...baru, ...berubah]) if (p.gambar && !p.ocr?.selesai) p.gambarSejak ??= new Date().toISOString();
-  const batas = Date.now() - SIMPAN_HARI * 864e5;
-  const pesan = gantikanForward([...pesanLama, ...baru]).filter((p) => (Date.parse(p.waktu ?? "") || Date.now()) >= batas).slice(-MAKS_PESAN);
+  const pesan = pangkasFeed(gantikanForward([...pesanLama, ...baru]));
   // Teks lengkap: ditulis walau tak ada pengumuman baru (mis. teksnya baru diedit).
   const teksLama = (await baca(TEKS, {})).teks ?? {};
   const teksKini = gabungTeks(teksLama, mentah.filter((m) => m.type !== 12 && !asalDihapus(m)).map((m) => [m.id, teksPesan(m)]), pesan);

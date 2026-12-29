@@ -136,8 +136,18 @@ function kalimat(s, i, j) {
   return { awal, akhir: p < 0 ? b : j + p, baris: s.slice(a, b), luar: buka };
 }
 
+// "```TAKE_YOUR_TIME```" lalu "1 lucky style spin, EXPIRES <t:…:R>" (Volleyball Legends, 29 Des 2026): baris tepat di
+// bawah kode yang sendirian di barisnya, isinya cuma jumlah hadiah lalu kapan berakhirnya.
+const BARIS_HADIAH = /^[^\p{L}\p{N}\n]*\d[\p{L}\p{N} \t,.+&'’*_-]*$/u;
+/** Kode (huruf kecil) yang sendirian di baris tepat di atas posisi `awal`, atau null. Pagar ``` dilewati, baris kosong tidak. */
+function kodeDiAtas(s, awal, kecil) {
+  const atas = s.slice(0, s.lastIndexOf("\n", awal - 1) + 1).split("\n").slice(0, -1).reverse().find((l) => !/^\s*```\s*$/.test(l));
+  const isi = (atas ?? "").replace(/[`*_\s]*$/, "").replace(/^[`*_\s]*/, "").toLowerCase();
+  return kecil.find((k) => k === isi) ?? null;
+}
+
 /**
- * SEMUA masa berlaku KODE dalam teks, urut posisi: [{ i, iso }].
+ * SEMUA masa berlaku KODE dalam teks, urut posisi: [{ i, iso }]. `kode` = tanggalnya cuma milik kode itu.
  * @param {string} teks  teks siap baca (siapkanTeks)
  * @param {string|null} waktuPesan  waktu terbit (untuk tahun & durasi relatif)
  * @param {{ zona?: number, kode?: string[], asing?: boolean }} o  zona bawaan bahasa itu; kode
@@ -194,7 +204,8 @@ export function semuaBerlaku(teks, waktuPesan, { zona = 0, kode = [], asing = fa
     if (!tanda) continue;
     if (!rentang && AWAL.test(depan)) continue;
     // 2. Apakah KODE yang berakhir?
-    const adaKode = KATA_KODE.test(isi) || kecil.some((k) => isi.toLowerCase().includes(k));
+    const milikAtas = /\bexpir/i.test(tanda[0]) && BARIS_HADIAH.test(depan.slice(0, tanda.index)) && !BUKAN_KODE.test(depan) && !KATA_KODE.test(isi) ? kodeDiAtas(s, mulai, kecil) : null;
+    const adaKode = !!milikAtas || KATA_KODE.test(isi) || kecil.some((k) => isi.toLowerCase().includes(k));
     const subjek = depan.slice(0, tanda.index).replace(/<[^>]+>|https?:\S+|\bfirst\s+[\d,.]+\s+players\b/g, " ");
     const kata = subjek.toLowerCase().match(/[\p{L}\d][\p{L}\d.'’-]*/gu) ?? [];
     // Kata benda terdekat di depan penanda ("the event ends on …" walau kalimatnya menyebut code).
@@ -222,7 +233,7 @@ export function semuaBerlaku(teks, waktuPesan, { zona = 0, kode = [], asing = fa
     // Tanggal bertahun yang sudah lewat saat diumumkan = salah ketik tahun; jangan
     // mematikan kode yang baru saja diumumkan.
     if (tahuWaktu && d.ms < pesan - 2 * 864e5) continue;
-    hasil.push({ i: d.i, j: d.j, iso: new Date(d.ms).toISOString(), baris });
+    hasil.push({ i: d.i, j: d.j, iso: new Date(d.ms).toISOString(), baris, ...(milikAtas ? { kode: milikAtas } : {}) });
   }
   return hasil;
 }

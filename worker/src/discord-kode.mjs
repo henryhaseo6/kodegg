@@ -956,6 +956,7 @@ export function kodeDariPengumuman(teks, { asal = "", waktu = null } = {}) {
   // "X si potrà usare fino al 21/12, mentre Y non scade": kalimat yang menyebut sebagian
   // kode saja → tanggalnya milik kode yang disebut SEBELUM tanggal itu.
   for (const p of bersama) {
+    if (p.kode) { p.milik = new Set(hasil.filter((h) => h.code.toLowerCase() === p.kode)); continue; }
     const depan = kecil.slice(s.lastIndexOf("\n", p.i - 1) + 1, p.i), sebut = hasil.filter((h) => depan.includes(h.code.toLowerCase()));
     if (sebut.length && sebut.length < hasil.length) p.milik = new Set(sebut);
   }

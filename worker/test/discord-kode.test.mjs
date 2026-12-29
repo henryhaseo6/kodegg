@@ -564,3 +564,21 @@ test("masa berlaku: stempel Discord sesudah \"expires in\" terbaca, milik event 
   assert.deepEqual(akhir("FINE!\n\nUSE CODE\nYOU_ALREADY_GOT_25_LUCKY_SPINS\n\n\nEXPIRES in <t:1798217670:R>"), [["YOU_ALREADY_GOT_25_LUCKY_SPINS", "2026-12-25T16:54:30.000Z"]]);
   assert.deepEqual(akhir("Use code SNOWFALL26 for 2 spins!\nThe Christmas event ends in <t:1798779600:R>"), [["SNOWFALL26", null]]);
 });
+
+// Volleyball Legends, 29 Des 2026: hadiah dan batas waktunya sebaris, tepat di bawah kode dalam blok ```.
+test("masa berlaku: '1 lucky style spin, EXPIRES <t:…>' tepat di bawah kodenya milik kode itu saja", async () => {
+  const { kodeDariPengumuman, tanggalBerlaku } = await import("../src/discord-kode.mjs");
+  const { bandingkan } = await import("../src/kode-ai.mjs");
+  const waktu = "2026-12-29T17:42:28.834Z", asal = "Volleyball Legends #codes", T = "last one\n```\nLAST_ONE_I_SWEAR\n```\n1 lucky style spin, EXPIRES <t:1798611000:R>";
+  const akhir = (teks) => kodeDariPengumuman(teks, { asal, waktu }).kode.map((k) => [k.code, k.endsAt]);
+  assert.deepEqual(akhir(T), [["LAST_ONE_I_SWEAR", "2026-12-30T06:10:00.000Z"]]);
+  // Dari channel tanpa kata "code" kodenya cuma terbaca AI: batas waktunya tetap ikut.
+  const p = { id: "1", waktu, game: "volleyballlegends", platform: "roblox", channelAsal: "Volleyball Legends #sub-announcements", kode: [] };
+  assert.deepEqual(bandingkan(p, { kode: ["LAST_ONE_I_SWEAR"], hadiah: { last_one_i_swear: "1 lucky style spin" }, mati: [], ragu: [], tinjau: { last_one_i_swear: "kode" } }, null, T).kode, [{ code: "LAST_ONE_I_SWEAR", reward: "1 lucky style spin", endsAt: "2026-12-30T06:10:00.000Z" }]);
+  // Dua blok: kode yang tak menulis batas tak ikut mendapat batas tetangganya.
+  const dua = "New codes!\n```\nPERTAMA_SPIN\n```\n1 lucky style spin, EXPIRES <t:1798611000:R>\n\n```\nKEDUA_SPIN\n```\n25 style spins";
+  assert.deepEqual(akhir(dua), [["PERTAMA_SPIN", "2026-12-30T06:10:00.000Z"], ["KEDUA_SPIN", null]]);
+  assert.equal(tanggalBerlaku(dua, waktu, asal, ["KEDUA_SPIN"]), null);
+  // Yang berakhir bukan kodenya: hal lain di baris itu, atau terpisah baris kosong.
+  for (const x of ["\n2 skins in the shop, expires <t:1798611000:R>", "\n\n2 days left, expires <t:1798611000:R>", "\nThe Santa hat expires <t:1798611000:R>"]) assert.deepEqual(akhir(`New code\n\`PERTAMA_SPIN\`${x}`), [["PERTAMA_SPIN", null]], x);
+});
