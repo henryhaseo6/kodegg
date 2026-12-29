@@ -6,8 +6,10 @@ export const lokal = (s) => s.replace(/(\d),(?=\d{3})/g, "$1#").replace(/(\d)\.(
 const dua = (data) => ({ id: data.map((r) => r.map((x) => lokal(x.id ?? x))), en: data.map((r) => r.map((x) => x.en ?? x)) });
 const slug = (n) => n.toLowerCase().replace(/['’]/g, "").replace(/[^a-z0-9]+/g, "-");
 const ikon = { url: (n) => `/assets/catatan/blade-odyssey/${slug(n)}.webp`, kolom: [0] };
-// Boss dari Update 3 sampai 6 belum punya potret di wiki resmi (dan "Berserker Armor" juga nama aksesori).
-const TANPA_POTRET = new Set(["Mimic", "Berserker Armor", "Abyss Dragon", "Rize", "Leopard Lucci"]);
+// Boss dari Update 3 sampai 6.5 belum punya potret di wiki resmi (dan "Berserker Armor" juga nama aksesori).
+const TANPA_POTRET = new Set(["Mimic", "Berserker Armor", "Abyss Dragon", "Rize", "Leopard Lucci", "King of Beasts"]);
+const FRUIT_TANPA_IKON = new Set(["Dragon Fruit", "Soul Fruit"]); // baru dari v6.5
+const ikonFruit = { url: (n) => (FRUIT_TANPA_IKON.has(n) ? null : ikon.url(n)), kolom: [0] };
 const potret = { url: (n) => (TANPA_POTRET.has(n) ? null : ikon.url(n)), kolom: [0] };
 
 const beli = (toko) => t(`Beli di ${toko}`, `Sold by the ${toko}`);
@@ -28,7 +30,7 @@ export const PULAU = {
     ["Skull Island", "230", "Caveman", "Magma Demon", t("Spellsmith, Fruit Merchant, Bizarre Merchant, Alchemist", "Spellsmith, Fruit Merchant, Bizarre Merchant, Alchemist")],
     ["Red Valley", "430", "Desert Statue", "Giant Statue", t("Blacksmith, Trait Altar, Bizarre Cowboy, Alchemist", "Blacksmith, Trait Altar, Bizarre Cowboy, Alchemist")],
     ["Snow Peaks", "620", "Ice Knight", "Ice General, Bero", t("Races (roll race), Snow Witch, Alchemist", "Races (race rolls), Snow Witch, Alchemist")],
-    ["Sky Island", "750", "Fallen Angel", "Thunder God", "Hunter, Alchemist"],
+    ["Sky Island", "750", "Fallen Angel", "Thunder God", t("Arber (dulu Hunter), Charlotte, Alchemist", "Arber (formerly the Hunter), Charlotte, Alchemist")],
     ["Shiganshina District", "850", "Titan", "Colossal Titan", "Weird Girl"],
     ["Rush Altar", "1,000", t("Gelombang di Dungeon Tower", "Dungeon Tower waves"), "Boss Rush, Mimic", "Rush Merchant, Dungeon Merchant"],
     ["Ancient Tree", "1,000", "Redmane", "Starscourge Demigod", "Goddess"],
@@ -57,6 +59,7 @@ export const BOSS = {
     ["Mimic", "Rush Altar", t("Gilgamesh 5%, Essence of Rebirth ~15%, Demon Horn 60% (lantai 8+), Dungeon Shard ~64%, Mimic Fang ~65% (lantai 3+), Grimoire Page ~66%, Undead Dust ~85%", "Gilgamesh 5%, Essence of Rebirth ~15%, Demon Horn 60% (floor 8+), Dungeon Shard ~64%, Mimic Fang ~65% (floor 3+), Grimoire Page ~66%, Undead Dust ~85%")],
     ["Berserker Armor", "Shadow Realm", "Abyss Soul Fragment 3%, Berserker Armor Shoulder 8%, Essence of Rebirth 14%, Heavy Armor 15%, Hatred Bathed Cloth 25%, Berserker Chains 35%"],
     ["Abyss Dragon", "Shadow Realm", "Shadow Monarch 5%, Monarch Crown 10%, Abyss Soul Fragment 25%, Trait Crystal 100%, Essence of Rebirth 100%"],
+    ["King of Beasts", belum, t("Boss Essence, Essence of Rebirth, dan Trait Crystal di setiap kill. King of Beasts Eye dan Nihil Relic langka, dan peluangnya belum ditulis developer", "Boss Essence, Essence of Rebirth and a Trait Crystal on every kill. King of Beasts Eye and Nihil Relic are rare, and the developer has not listed the odds")],
     ["Rize", "Neon Oasis", t("Dusk, Ash, Murk, Gloom, dan Shade Relic masing-masing 2%, Essence of Rebirth 14%", "Dusk, Ash, Murk, Gloom and Shade Relic 2% each, Essence of Rebirth 14%")],
     ["Leopard Lucci", "Elbaf", t("Drop-nya ditukar di Elbaf Merchant. Peluangnya belum ditulis developer", "Its drops are traded at the Elbaf Merchant. The developer has not listed the odds")],
   ]),
@@ -144,16 +147,18 @@ export const POWER = {
 
 export const FRUIT = {
   judul: t("Semua fruit dan cara mendapatkannya", "Every fruit and how to get it"),
-  ket: t("Ada enam fruit, dan semuanya tidak bisa di-trade.", "There are six fruits, and none of them can be traded."),
+  ket: t("Ada delapan fruit sejak v6.5. Enam yang pertama tidak bisa di-trade, menurut daftar resmi 13 Desember.", "There are eight fruits since v6.5. The first six cannot be traded, according to the official list of 13 December."),
   kolom: { id: ["Fruit", "Stat", "Cara mendapatkan"], en: ["Fruit", "Stat", "How to get it"] },
-  ikon,
+  ikon: ikonFruit,
   data: dua([
     ["Soap Fruit", M, "Pirate Captain (12%)"],
     ["Light Fruit", M, beli("Fruit Merchant")],
     ["Flame Fruit", P, beli("Fruit Merchant")],
     ["Ice Fruit", M, beli("Fruit Merchant")],
-    ["Lightning Fruit", M, beli("Hunter")],
+    ["Lightning Fruit", M, beli("Arber")],
     ["Titan Fruit", "Vitality", beli("Weird Girl")],
+    ["Dragon Fruit", belum, t("Craft di Arber, Sky Island, dengan King of Beasts Eye", "Crafted by Arber on Sky Island with the King of Beasts Eye")],
+    ["Soul Fruit", belum, t("Selesaikan questline Charlotte's Tea Party", "Finish the Charlotte's Tea Party questline")],
   ]),
 };
 
@@ -176,7 +181,7 @@ export const RESEP = {
     ["Snow Witch Hat", "Snow Witch", "30,000", "10 Boss Essence, 1 Ice Essence, 20 Ancient Ice, 15 Snow Tome"],
     ["Mage Staff", "Snow Witch", "40,000", "20 Boss Essence, 30 Snow Tome, 1 Essence of Rebirth"],
     ["Moonlight Sword", "Snow Witch", "55,000", "30 Boss Essence, 1 Ice Essence, 30 Ancient Ice, 30 Snow Tome"],
-    ["Lightning Fruit", "Hunter", "180,000", "30 Boss Essence, 3 Eletric Essence, 15 Angelic Earring, 30 Angelic Feather"],
+    ["Lightning Fruit", "Arber", "180,000", "30 Boss Essence, 3 Eletric Essence, 15 Angelic Earring, 30 Angelic Feather"],
     ["Maneuver Gear", "Weird Girl", "70,000", t("15 Boss Essence, 20 Maneuver Gear Part, 12 Gas Canister, 1 High Quality Ore, 1 Maneuver Gear Blueprint (40,000 Gold di toko yang sama)", "15 Boss Essence, 20 Maneuver Gear Part, 12 Gas Canister, 1 High Quality Ore, 1 Maneuver Gear Blueprint (40,000 Gold at the same shop)")],
     ["Titan Fruit", "Weird Girl", "120,000", "30 Boss Essence, 1 Hardened Titan Shard, 10 Gas Canister"],
     ["Starscourge Swords", "Goddess", "450,000", "30 Boss Essence, 1 Gravity Essence, 20 Meteorite Ore, 40 Redmane Plate, 2 High Quality Ore"],
@@ -273,10 +278,11 @@ export const RACE = {
 
 export const TITLE = {
   judul: t("Semua title dan syaratnya", "Every title and how to unlock it"),
-  ket: t("Dari daftar resmi 13 Desember. The Mountain memberi bonus Health terbesar dan tidak butuh pass.", "From the official list of 13 December. The Mountain has the biggest Health bonus and needs no pass."),
+  ket: t("Dari daftar resmi 13 Desember, ditambah Lord of Creatures dari v6.5. The Mountain memberi bonus Health terbesar dan tidak butuh pass.", "From the official list of 13 December, plus Lord of Creatures from v6.5. The Mountain has the biggest Health bonus and needs no pass."),
   kolom: { id: ["Title", "Bonus", "Syarat"], en: ["Title", "Bonus", "How to unlock"] },
   data: dua([
     ["The Mountain", "+50% Health", t("Terima total 180,000 damage", "Take 180,000 damage in total")],
+    ["Lord of Creatures", "+25% Boss Damage, +10% All Damage, +20% Vitality", t("Kalahkan King of Beasts untuk pertama kali", "Defeat the King of Beasts for the first time")],
     ["The Strongest", "+5% Health, Magic, Physical, Weapon Damage", t("Hasilkan 1.2 juta damage", "Deal 1.2 million damage")],
     ["Rich", "+10% Gold", t("Kumpulkan 1,000,000 Gold", "Accumulate 1,000,000 Gold")],
     ["Winged", "+100% Fly Ability", t("Terbang sangat tinggi", "Fly really high in the sky")],
