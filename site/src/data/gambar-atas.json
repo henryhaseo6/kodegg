@@ -363,5 +363,21 @@
   "posisi": {
    "/assets/event/native-southerner/5024427732531020426.webp": 0
   }
+ },
+ "zombie-castle-defense": {
+  "update": {
+   "src": "/assets/atas/zombie-castle-defense-update.webp",
+   "lebar": 768,
+   "tinggi": 432,
+   "asal": "roblox:136110851988496"
+  },
+  "lewati": [
+   "/assets/catatan/zombie-castle-defense/dungeon-update.webp",
+   "/assets/catatan/zombie-castle-defense/world-8-update.webp",
+   "/assets/catatan/zombie-castle-defense/christmas.webp"
+  ],
+  "posisi": {
+   "/assets/galeri/zombie-castle-defense.webp": 100
+  }
  }
 }
