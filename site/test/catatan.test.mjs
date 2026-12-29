@@ -1024,7 +1024,7 @@ test("Blox Fruits: kode resmi lama hanya mengonfirmasi, kode mati tetap mati, ga
   assert.deepEqual(h.lama.get("bloxfruits").map((k) => k.code).sort(), ["EASTEREXP", "fudd10"]);
   assert.equal(h.mati.filter((k) => k.game === "bloxfruits").length, 6);
   const topik = c.angka.filter((x) => x.kelas);
-  assert.deepEqual(topik.map((x) => x.kelas.slug), ["lairs"]);
+  assert.deepEqual(topik.map((x) => x.kelas.slug), ["lairs", "krampus", "relics", "skill-trees", "chef"]);
   const angka = (s) => (s.match(/\d[\d.,]*\d|\d/g) ?? []).map((x) => x.replace(/[.,]/g, "")).sort().join(" ");
   for (const b of c.angka.flatMap((x) => x.baris)) for (const d of [b.butir, b.langkah].filter(Boolean)) {
     assert.equal(d.id.length, d.en.length, b.nama.en ?? b.nama);
