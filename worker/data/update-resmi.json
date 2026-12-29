@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T02:31:33.119Z",
+ "updatedAt": "2026-12-29T02:41:54.100Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -10221,6 +10221,35 @@
   ],
   "steal-an-anime-pack": [
    {
+    "id": "1587298392269127884",
+    "waktu": "2026-12-28T21:20:45.786Z",
+    "url": "https://discord.com/channels/1563463451089571970/1563859607842193428/1587218778050265089",
+    "jenis": "update",
+    "sampai": "2027-01-28",
+    "judul": {
+     "id": "Quick GUILD UPDATE",
+     "en": "Quick GUILD UPDATE"
+    },
+    "isi": {
+     "id": "Guild mendapat 3 board baru dan batas anggota naik jadi 15 orang. Tema hadiah baru untuk TOP 10 guild berlaku sampai 28 Januari.",
+     "en": "Guilds get 3 new boards and the member limit goes up to 15. A new rewards theme for the TOP 10 guilds runs until 28 January."
+    },
+    "rincian": {
+     "id": [
+      "Rewards: tema hadiah baru untuk TOP 10 guild sampai 28 Januari",
+      "Board: 3 board baru, yaitu Raids, Playtime, dan Gifts (gift yang lebih langka memberi lebih banyak point)",
+      "Anggota: sampai 15 anggota per guild",
+      "Icon: icon guild sekarang bisa diganti gratis"
+     ],
+     "en": [
+      "Rewards: a new rewards theme for the TOP 10 guilds until 28 January",
+      "Boards: 3 new boards, Raids, Playtime and Gifts (rarer gifts give more points)",
+      "Members: up to 15 members per guild",
+      "Icon: you can now change your guild icon for free"
+     ]
+    }
+   },
+   {
     "id": "1586836391810048222",
     "waktu": "2026-12-27T19:49:24.124Z",
     "url": "https://discord.com/channels/1563463451089571970/1563855255832367184/1586833398427689122",
@@ -11430,6 +11459,21 @@
    }
   ],
   "tlon": [
+   {
+    "id": "1587298816732962856",
+    "waktu": "2026-12-29T02:00:05.430Z",
+    "url": "https://discord.com/channels/961211379472293908/961485134010408980/1587289073091874837",
+    "jenis": "jadwal",
+    "sampai": "2026-12-29",
+    "judul": {
+     "id": "Maintenance rutin 29 Desember",
+     "en": "Regular maintenance 29 December"
+    },
+    "isi": {
+     "id": "Maintenance rutin berlangsung pada 29 Desember pukul 5:00 AM sampai 5:15 AM (Server Time). Game tidak bisa diakses selama waktu itu.",
+     "en": "Regular maintenance runs on 29 December from 5:00 AM to 5:15 AM (Server Time). The game cannot be accessed during this time."
+    }
+   },
    {
     "id": "1586944541057884266",
     "waktu": "2026-12-28T02:59:04.541Z",
@@ -14726,7 +14770,11 @@
   "1587267774734925869": "4c8f875fa3d2",
   "1587293580295278796": "a9b8ba21b571",
   "1587294912603361407": "f1b047a9bcc8",
-  "1587295398425403520": "f6a4f192d65d"
+  "1587295398425403520": "f6a4f192d65d",
+  "1587298816732962856": "8f3afb75e6ce",
+  "1587298392269127884": "775d7d5ceb89",
+  "1587298333188431946": "28b259a93eff",
+  "1587298475140325508": "527bc47de0e5"
  },
  "grupPada": [
   "2026-12-28T08:28:39.491Z",
