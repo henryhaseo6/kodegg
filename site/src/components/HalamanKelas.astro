@@ -97,7 +97,7 @@ const jsonLd = [
 
           {dariPemain.length > 0 && (
             <section id="player-guides">
-              <h2>{id ? `Panduan ${k.nama} dari pemain` : `${k.nama} guides by players`}</h2>
+              <h2>{topik ? (id ? "Sumber dan panduan lain" : "Sources and other guides") : id ? `Panduan ${k.nama} dari pemain` : `${k.nama} guides by players`}</h2>
               {dariPemain.some((p) => p.url.includes("discord")) && <p>{id ? "Tautan Discord baru terbuka kalau kamu sudah bergabung di server resminya." : "The Discord links only open once you have joined the official server."}</p>}
               <ul class="hk-daftar">
                 {dariPemain.map((p) => <li><a href={p.url} target="_blank" rel="noopener nofollow">{p.nama}</a>{id ? " oleh " : " by "}{p.oleh[lang] ?? p.oleh}, {p[lang]}.</li>)}
@@ -108,10 +108,10 @@ const jsonLd = [
             <h2>{topik ? (id ? `Bagian lain di panduan ${N}` : `More in the ${N} guide`) : id ? "Berlaku untuk semua class" : "For every class"}</h2>
             <ul class="hk-daftar">{umum.map((x) => <li><a href={x.href}>{x.h}</a></li>)}</ul>
           </section>
-          <section>
+          {semua.length > 1 && <section>
             <h2>{topik ? (id ? "Topik lain" : "Other topics") : id ? "Build class lain" : "Other class builds"}</h2>
             <KartuKelas lang={lang} dasar={game.dasar} kelas={semua.filter((a) => a !== bagian)} />
-          </section>
+          </section>}
           <BolehSalin lang={lang} />
           <a class="hk-naik" href="#isi-halaman">{id ? "Daftar isi" : "Contents"}</a>
           </div>
