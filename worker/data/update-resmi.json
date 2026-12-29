@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T03:14:46.299Z",
+ "updatedAt": "2026-12-29T03:21:46.301Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -2197,6 +2197,40 @@
    }
   ],
   "build-an-ai": [
+   {
+    "id": "1587307776827326608",
+    "waktu": "2026-12-29T03:13:30.574Z",
+    "url": "https://discord.com/channels/1578094177370243194/1578097667895197848/1587307549604974736",
+    "jenis": "update",
+    "judul": {
+     "id": "Bug Fix Update",
+     "en": "Bug Fix Update"
+    },
+    "isi": {
+     "id": "Peluncuran roket tidak lagi macet di loading, dan progress kini tersimpan setiap 2 menit, bukan 5 menit.",
+     "en": "Rocket launches no longer get stuck on loading, and progress now saves every 2 minutes instead of 5."
+    },
+    "rincian": {
+     "id": [
+      "Rocket: roket baru keluar kalau pallet-nya sudah masuk, dan roket yang macet di pad bisa dibawa masuk lagi untuk menyelesaikan loading",
+      "Engineer: daftar engineer menampilkan tiap pekerjaan, bukan \"nil\"",
+      "Repair: repair launch pad, test stand, dan landing pad bisa dipesan di program board, dan pallet yang menunggu tidak menahan repair",
+      "Crew capsule: kamu tetap di dalam sampai tiba, tidak dijatuhkan ke gurun di server yang ramai",
+      "Server dan kru: server kembali dari save kalau perjalanan antar site terputus, dan technician, cabler, serta applicant baru tidak lagi freeze untuk semua orang",
+      "Save: progress tersimpan setiap 2 menit, bukan 5 menit, dan game memberi tahu kalau penyimpanan berhenti",
+      "Perbaikan lain: error 267 setelah masuk shared company diperbaiki, dan item dari Santa's shop dan Santa's Workshop menunggu base selesai dimuat"
+     ],
+     "en": [
+      "Rocket: the rocket can't roll out until its pallets are in, and a rocket stuck on the pad can be brought back in to finish loading",
+      "Engineers: the list shows what each job is instead of \"nil\"",
+      "Repairs: launch pad, test stand and landing pad repairs can be ordered on the program board, and waiting pallets no longer hold them up",
+      "Crew capsule: it keeps you on board until you arrive instead of dropping you in the desert on busy servers",
+      "Servers and crew: servers come back from your save if a trip between sites is cut off, and technicians, cablers and new applicants no longer freeze for everyone",
+      "Saving: progress saves every 2 minutes instead of 5, and the game tells you if saving stops working",
+      "Other fixes: error 267 after joining a shared company is fixed, and items from Santa's shop and Santa's Workshop wait for your base to load"
+     ]
+    }
+   },
    {
     "id": "1586294402022641778",
     "waktu": "2026-12-26T08:06:51.479Z",
@@ -14830,7 +14864,10 @@
   "1587303513669632021": "45f1a7abd059",
   "1587303571827990543": "ba76d2025bb9",
   "1587303451535212688": "e9aa18b0da27",
-  "1586447448405617764": "a0bd03cd9151"
+  "1586447448405617764": "a0bd03cd9151",
+  "1587307478616641649": "3639f2eaca00",
+  "1587307709177401519": "ba493f1de320",
+  "1587307776827326608": "a04b9c11fc61"
  },
  "grupPada": [
   "2026-12-28T08:28:39.491Z",
