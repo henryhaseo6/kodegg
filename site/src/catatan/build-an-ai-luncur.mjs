@@ -178,7 +178,7 @@ export const luncur = {
       en: "This is the pad your rocket leaves from, not the landing pad. While it is broken you cannot launch.",
       butir: {
         id: [
-          "Sejak Bug Fix Update (29 Desember), perbaikannya bisa dipesan langsung di papan Rocket Program. Panahnya juga menunjuk ke tempat yang bisa memesannya. Test stand yang rusak diperbaiki dengan cara yang sama.",
+          "Sejak Bug Fix Update (29 Desember), perbaikannya bisa dipesan langsung di papan Rocket Program. Panahnya juga menunjuk ke tempat untuk memesannya. Test stand yang rusak diperbaiki dengan cara yang sama.",
           "Sebelum update itu, pemain memperbaikinya di launch control, gedung kecil tempat kamu menjalankan static fire, lewat komputer yang sama.",
         ],
         en: [

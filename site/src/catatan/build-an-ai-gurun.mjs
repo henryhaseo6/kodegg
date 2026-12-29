@@ -330,8 +330,8 @@ export const gurun = {
     },
     {
       nama: t("Technician diam saja", "Technicians standing still"),
-      id: "Periksa berurutan dari atas.",
-      en: "Check these from the top down.",
+      id: "Bug Fix Update (29 Desember) memperbaiki technician, cabler, dan pelamar baru yang freeze untuk semua orang di satu server. Kalau punyamu masih diam, periksa berurutan dari atas.",
+      en: "The Bug Fix Update (29 December) fixed technicians, cablers and new applicants freezing for everyone on a server. If yours still stand still, check these from the top down.",
       butir: {
         id: [
           "Belum ada pesanan di WORK ORDERS.",
