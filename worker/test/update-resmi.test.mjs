@@ -1,7 +1,7 @@
 // Pengumuman update game dari Discord resmi (src/update-resmi.mjs, baca-update.mjs).
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { gabungUpdate, kodeNyasar, pangkasDibaca, periksa, perluDibaca, pilihCalon, sampaiKapan, sidik, siapTeks, waktuId, waktuRelatif } from "../src/update-resmi.mjs";
+import { gabungUpdate, kodeNyasar, masaBerlaku, pangkasDibaca, periksa, perluDibaca, pilihCalon, sampaiKapan, sidik, siapTeks, waktuId, waktuRelatif } from "../src/update-resmi.mjs";
 import { channelFeed, idWaktu } from "../src/sources/discord.mjs";
 import { ringkas } from "../baca-update.mjs";
 
@@ -114,6 +114,19 @@ test("tanggal berakhir: harus tertulis di pengumuman dan masuk akal", () => {
   assert.equal(sampaiKapan("2026-11-17", t, w), null, "sebelum terbit");
   assert.equal(sampaiKapan("2027-12-17", t, w), null, "terlalu jauh");
   assert.equal(sampaiKapan("", t, w), null);
+});
+
+test("event Roblox: tanggal mulai yang tertulis bukan tanggal selesai", () => {
+  const t = "The Christmas Incident\nArriving December 25! Gifts until December 30.", w = "2026-12-25T17:00:18.842Z", akhir = "2027-01-01T17:00:18.842Z";
+  assert.deepEqual(masaBerlaku({ jenis: "event", sampai: "2026-12-25" }, t, w, { akhir }), { jenis: "event", sampai: "2027-01-01" });
+  assert.deepEqual(masaBerlaku({ jenis: "event", sampai: "2026-12-30" }, t, w, { akhir }), { jenis: "event", sampai: "2026-12-30" }, "tenggat yang lebih awal tetap dipakai");
+  assert.deepEqual(masaBerlaku({ jenis: "event", sampai: "" }, t, w, { akhir }), { jenis: "event", sampai: "2027-01-01" });
+  assert.deepEqual(masaBerlaku({ jenis: "jadwal", sampai: "2026-12-25" }, t, w, { akhir }), { jenis: "event", sampai: "2027-01-01" }, "sudah berjalan, bukan jadwal");
+  assert.deepEqual(masaBerlaku({ jenis: "update", sampai: "2026-12-25" }, t, w, { akhir }), { jenis: "update", sampai: null });
+  assert.deepEqual(masaBerlaku({ jenis: "event", sampai: "2026-12-25" }, t, w, { akhir: "2026-12-25T23:00:00Z" }), { jenis: "event", sampai: "2026-12-25" }, "event sehari");
+  // Pengumuman Discord tak punya jam selesai: hasilnya sama seperti sebelumnya.
+  assert.deepEqual(masaBerlaku({ jenis: "event", sampai: "2026-12-25" }, t, w), { jenis: "event", sampai: "2026-12-25" });
+  assert.deepEqual(masaBerlaku({ jenis: "event", sampai: "" }, t, w, { akhir, tersimpan: "2026-12-31" }), { jenis: "event", sampai: "2026-12-31" });
 });
 
 test("gabung: terbaru dulu, yang dihapus & tua keluar, edit jadi 'lain' menarik ringkasannya", () => {

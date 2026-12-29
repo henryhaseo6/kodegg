@@ -9,7 +9,7 @@
 // Fakta dijaga `periksaEntri`: semua angka, istilah, dan nama berhuruf besar harus ada di teks aslinya.
 import { masukSetara, petunjukTersimpan } from "./biaya-ai.mjs";
 import { alasanTemuan, indeksPoin } from "./periksa-ai.mjs";
-import { ATURAN_BACA, JENIS, periksa, rata, ribuanId, sampaiKapan, sudahLewat } from "./update-resmi.mjs";
+import { ATURAN_BACA, JENIS, periksa, rata, ribuanId, masaBerlaku, sudahLewat } from "./update-resmi.mjs";
 
 export const BUTIR_MAKS = 8;
 const TERCATAT = 10, CONTOH = 2;
@@ -215,9 +215,9 @@ export async function tulisEntri(client, { model, effort = "medium", game, nama,
         if (!c.ok) { for (const p of dari) r.dibaca[p.id] = p.sidik; continue; }
       }
       const utama = [...dari].sort((a, b) => b.teks.length - a.teks.length)[0];
-      const sampai = sampaiKapan(e.sampai, teks, target?.waktu ?? dari[0].waktu) ?? target?.sampai ?? (e.jenis === "event" ? dari.map((p) => p.akhir?.slice(0, 10)).find(Boolean) : null) ?? null;
+      const { jenis, sampai } = masaBerlaku(e, teks, target?.waktu ?? dari[0].waktu, { akhir: dari.map((p) => p.akhir).find(Boolean), tersimpan: target?.sampai });
       const k = [...new Set([...(target?.kode ?? []), ...dari.flatMap((p) => kode[p.id] ?? [])])];
-      const u = { id: target?.id ?? dari[0].id, game, waktu: target?.waktu ?? dari[0].waktu, url: utama.url ?? target?.url ?? null, jenis: e.jenis, ...(sampai ? { sampai } : {}), ...(k.length ? { kode: k } : {}), ...c.isi, ...(target?.besar ? { besar: true } : {}) };
+      const u = { id: target?.id ?? dari[0].id, game, waktu: target?.waktu ?? dari[0].waktu, url: utama.url ?? target?.url ?? null, jenis, ...(sampai ? { sampai } : {}), ...(k.length ? { kode: k } : {}), ...c.isi, ...(target?.besar ? { besar: true } : {}) };
       const i = r.update.findIndex((x) => x.id === u.id);
       if (i >= 0) r.update[i] = u; else r.update.push(u);
       for (const p of dari) r.dibaca[p.id] = p.sidik;
