@@ -112,17 +112,12 @@ export default {
       "Current banners, the version 4.0 schedule and rewards, over 200 free summons for new players, and when new codes appear.",
     ),
   },
-  diperbarui: "2026-12-27T05:24:00Z",
+  diperbarui: "2026-12-29T15:23:00Z",
   ringkas: t(
     "Reverse: 1999 adalah RPG strategi giliran dari Bluepoch tentang Vertin, yang menyelamatkan orang dari \"Storm\", badai yang memutar balik waktu. Server globalnya dibuka 26 Oktober 2023 untuk iOS, Android, dan PC, dan versi baru datang kira-kira tiap enam minggu.",
     "Reverse: 1999 is a turn-based strategy RPG by Bluepoch about Vertin, who saves people from the \"Storm\" that turns back time. Its global server opened on 26 October 2023 for iOS, Android and PC, and a new version arrives roughly every six weeks.",
   ),
   mendatang: [
-    {
-      sampai: "2026-12-29T09:59:00Z",
-      id: ["Banner Flutterpage sampai 29 Desember, 16.59 WIB", "The Book of Whys. Setelah itu banner regulernya ganti ke Kiperina."],
-      en: ["Flutterpage's banner runs until 29 December, 09:59 UTC", "The Book of Whys. The regular banner then changes to Kiperina."],
-    },
     {
       sampai: "2027-01-07T09:59:00Z",
       id: ["Banner ulang Beryl sampai 7 Januari, 16.59 WIB", "On Fate's Cue. Beryl karakter Carnival Limited, jadi tidak ada di banner biasa."],
@@ -132,6 +127,11 @@ export default {
       sampai: "2027-01-04T04:59:00Z",
       id: ["Event Discord The Sky Will Witness sampai 4 Januari, 11.59 WIB", "Ikuti di Discord resminya untuk sampai 120 Clear Drop."],
       en: ["The Sky Will Witness Discord event runs until 4 January, 04:59 UTC", "Take part on the official Discord for up to 120 Clear Drops."],
+    },
+    {
+      sampai: "2027-01-12T09:59:00Z",
+      id: ["Banner Kiperina sampai 12 Januari, 16.59 WIB", "Wirewalking in Zero Gravity, banner reguler yang menggantikan banner Flutterpage."],
+      en: ["Kiperina's banner runs until 12 January, 09:59 UTC", "Wirewalking in Zero Gravity, the regular banner that replaced Flutterpage's."],
     },
     {
       sampai: "2027-01-22T09:59:00Z",
@@ -216,12 +216,11 @@ export default {
   angka: [
     {
       judul: t("Banner sekarang dan berikutnya", "Current and upcoming banners"),
-      ket: t("Per 27 Desember 2026. Semuanya berganti pukul 17.00 WIB.", "As of 27 December 2026. All of them change at 10:00 UTC."),
+      ket: t("Per 29 Desember 2026. Semuanya berganti pukul 17.00 WIB.", "As of 29 December 2026. All of them change at 10:00 UTC."),
       baris: [
         { nama: "The Unswerving Navigator", id: "Huntsworn Lilya (Star), sampai 28 Januari. Ini Carnival Limited, dan hitungan guarantee-nya tidak dibagi dengan banner lain.", en: "Huntsworn Lilya (Star), until 28 January. This is Carnival Limited, and its guarantee is not shared with other banners." },
         { nama: "On Fate's Cue", id: "Beryl (Intellect), sampai 7 Januari. Banner ulang Carnival Limited dengan hitungan guarantee sendiri.", en: "Beryl (Intellect), until 7 January. A Carnival Limited rerun with its own guarantee count." },
-        { nama: "The Book of Whys", id: "Flutterpage (Star), sampai 29 Desember. Ini banner reguler yang ganti tiap 14 hari.", en: "Flutterpage (Star), until 29 December. This is the regular banner that changes every 14 days." },
-        { nama: "Wirewalking in Zero Gravity", id: "Kiperina (Star), 29 Desember sampai 12 Januari. Ini banner reguler berikutnya, dengan Barbara (Spirit) dan Tennant (Beast) sebagai 5★ rate-up.", en: "Kiperina (Star), 29 December to 12 January. This is the next regular banner, with Barbara (Spirit) and Tennant (Beast) as the 5★ rate-ups." },
+        { nama: "Wirewalking in Zero Gravity", id: "Kiperina (Star), sampai 12 Januari. Ini banner reguler yang ganti tiap 14 hari, dengan Barbara (Spirit) dan Tennant (Beast) sebagai 5★ rate-up.", en: "Kiperina (Star), until 12 January. This is the regular banner that changes every 14 days, with Barbara (Spirit) and Tennant (Beast) as the 5★ rate-ups." },
         { nama: "Ripples on the Water", id: "Pilih satu dari 37, Centurion, Voyager, Isolde, J, atau Regulus, sampai 28 Januari. Pilihannya bisa diganti kapan saja.", en: "Pick one of 37, Centurion, Voyager, Isolde, J or Regulus, until 28 January. You can change your pick at any time." },
         { nama: "From the Lake's Heart", id: "Pilih satu karakter limited lama, 1 sampai 22 Januari: Nautika, Lucy, Anjo Nala, Liang Yue, atau Jiu Niangzi.", en: "Pick one past limited character, 1 to 22 January: Nautika, Lucy, Anjo Nala, Liang Yue or Jiu Niangzi." },
         { nama: "To Be and to Burn", id: "Drake (Beast), karakter 6★ baru, 7 sampai 28 Januari.", en: "Drake (Beast), a new 6★ character, 7 to 28 January." },
