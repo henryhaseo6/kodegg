@@ -1,0 +1,387 @@
+// Halaman topik Project Bikelife: trading, leveling, dan controls.
+// Bahan: chat #general Discord resminya (25 sampai 29 Des 2026), update log dan pengumuman resminya, serta screenshot dan klip dari dua
+// sumber itu. Nilai motor semuanya pendapat pemain, jadi selalu bertanggal dan ditulis sebagai rentang. Harga awal 70th Anniversary dibaca
+// dari screenshot toko developer (10 Nov); harga YZ125-nya tidak terlihat, jadi tidak ditulis. Yang tidak terjawab di bahan ditulis apa adanya
+// (membatalkan lelang) atau dilewati (hadiah Wheelie Battle, level maksimum). Jumlah pemilik motor = hitungan satu pemain.
+// Sengaja tidak ditulis: harga Robux dan dolar, giveaway, nama pemain dan staf, jual beli kode trik. Tak ada yang diuji di dalam game.
+const n = (id, en) => ({ id, en });
+const G = "/assets/catatan/project-bikelife";
+const UKURAN = {
+  "harga-70th-yz450f": [684, 424], "harga-70th-yz250f": [684, 424], "jam-kondisi": [462, 302],
+  "motor-60th": [480, 480], "motor-clapped": [480, 480], "motor-fox": [480, 480],
+  "pass-2x-xp": [540, 356], "pass-2x-level": [540, 356], "level-627": [528, 212], rankd: [650, 588],
+  "wheelie-fp": [752, 428], "sarung-tato": [752, 428], "miring-rendah": [800, 450],
+};
+export const g = (nama, id, en) => ({ src: `${G}/${nama}.webp`, lebar: UKURAN[nama][0], tinggi: UKURAN[nama][1], id, en, ...(UKURAN[nama][0] > 700 ? { penuh: true } : {}) });
+export const gambarTopik = Object.keys(UKURAN);
+const halaman = (slug, nama, bagian, kelas) => ({
+  ...bagian, soal: "kelas",
+  kelas: { slug, nama, gambar: `${G}/kartu-${slug}.webp`, ...kelas, utama: { src: `${G}/atas-${slug}.webp`, lebar: 768, tinggi: 432, ...kelas.utama } },
+});
+
+const trading = {
+  judul: n("Trade, lelang, dan nilai motor", "Trades, auctions and bike values"),
+  ket: n(
+    "Tidak ada daftar harga resmi. Semua nilai di sini berasal dari chat pemain di Discord resminya, 25 sampai 29 Desember 2026, dan bisa berubah cepat.",
+    "There is no official price list. Every value here comes from player chat on the official Discord, 25 to 29 December 2026, and can change fast.",
+  ),
+  baris: [
+    { nama: n("Trade atau Auction House", "Trade or Auction House"),
+      id: "Ada dua cara resmi memindahkan motor ke pemain lain. Pakai trade kalau kamu sudah punya calon penukar. Pakai Auction House kalau kamu cuma ingin uang dan belum punya pembeli.",
+      en: "There are two official ways to pass a bike to another player. Use a trade when you already have a partner. Use the Auction House when you just want cash and have no buyer yet.",
+      butir: {
+        id: ["Trade: tawarkan motor dan uang langsung ke satu pemain. Ponselmu punya app Trading sejak Patch 3.0.", "Auction House: pasang motormu dan tunggu pembeli. Ada filter untuk mencari motor tertentu.", "Motor gamepass tidak bisa masuk Auction House sejak Patch 1.2. Sebagian motor mahal, misalnya Ghost Face, juga dijual sebagai gamepass, jadi mungkin hanya bisa di-trade.", "Cari penukar di channel #trading di Discord resminya. Menawarkan trade di channel lain bisa membuatmu kena timeout."],
+        en: ["Trade: offer bikes and cash straight to one player. Your phone has a Trading app since Patch 3.0.", "Auction House: list your bike and wait for a buyer. A filter helps you find a certain bike.", "Gamepass bikes cannot go on the Auction House since Patch 1.2. Some valuable bikes, such as the Ghost Face, were sold as gamepasses too, so a trade may be the only way.", "Look for partners in the #trading channel on the official Discord. Posting trades in other channels can earn you a timeout."],
+      } },
+    { nama: n("Kapan motor lelang kembali", "When an auctioned bike comes back"),
+      id: "Motor yang kamu lelang langsung hilang dari Garage. Itu normal. Kalau tidak ada yang membeli, motornya kembali setelah 24 jam, kata beberapa pemain. Kalau laku, uangnya masuk ke saldomu.",
+      en: "A bike you list disappears from your Garage right away. That is normal. If nobody buys it, it comes back after 24 hours, according to several players. If it sells, the money goes to your balance.",
+      butir: {
+        id: ["Kamu tidak bisa memakai motor itu selama dilelang, jadi jangan memasang motor hanya untuk mencoba tombolnya.", "Belum ada pemain yang bisa menjelaskan cara membatalkan lelang lebih cepat. Anggap saja tidak bisa.", "Siapkan ruang di dompetmu. Batasnya $7,5 juta."],
+        en: ["You cannot ride the bike while it is listed, so do not list one just to try the button.", "No player could explain how to cancel a listing early. Assume that you can't.", "Leave room in your wallet. It holds $7.5 million."],
+      } },
+    { nama: n("Cek nilainya sebelum setuju", "Check the value before you agree"),
+      id: "Banyak pemain menukar motor tanpa tahu nilainya. Pada 25 Desember, seorang pemain menukar Orange Monster dengan Candy Cane, padahal Orange Monster dinilai lebih dari dua kali lipatnya.",
+      en: "Many players trade a bike without knowing its value. On 25 December one player swapped an Orange Monster for a Candy Cane, although the Orange Monster was valued at more than twice as much.",
+      langkah: {
+        id: ["Cari nama motornya di #trading dan lihat apa yang ditawarkan orang.", "Tanya pemilik motor yang sama, dulu ia menukarnya dengan apa.", "Bandingkan dua atau tiga jawaban. Harga dari satu orang sering meleset jauh.", "Baru setelah itu buka trade. Kalau lawanmu mendesak, tinggalkan saja."],
+        en: ["Search for the bike's name in #trading and see what people offer.", "Ask someone who owned the same bike what they traded it for.", "Compare two or three answers. A price from one person is often far off.", "Only then open the trade. If the other player rushes you, walk away."],
+      } },
+    { nama: n("Orange Monster dan Horror", "Orange Monster and Horror"),
+      id: "Nilai dua motor ini sering ditanyakan. Keduanya sudah tidak dijual di toko, jadi hanya bisa didapat dari pemain lain. Perkiraannya jauh berbeda antar pemain.",
+      en: "Players often ask what these two are worth. Neither is sold in the shop any more, so you can only get them from other players. Estimates vary a lot.",
+      butir: {
+        id: ["Yamaha Banshee 350 Orange Monster: sekitar $4 sampai 5 juta pada 25 dan 26 Desember, lalu sekitar $3 juta pada 29 Desember.", "Seorang pemain mengaku membelinya seharga $2 juta. Pemain lain menilai itu harga yang bagus.", "Yamaha YZ250F Horror: kebanyakan menyebut $2 sampai 3 juta, tapi ada yang menyebut $1,3 juta.", "Horror dengan jam pakai rendah mungkin mencapai $3,3 juta, kata seorang pemain. Ia sendiri pernah membelinya seharga $900.000."],
+        en: ["Yamaha Banshee 350 Orange Monster: about $4 to 5 million on 25 and 26 December, then around $3 million on 29 December.", "One player says they bought it for $2 million. Another called that a good price.", "Yamaha YZ250F Horror: most answers are $2 to 3 million, but one player said $1.3 million.", "A Horror with low hours might reach $3.3 million, one player says. The same player once bought one for $900,000."],
+      } },
+    { nama: n("70th Anniversary: harga dulu dan sekarang", "70th Anniversary: price then and now"),
+      id: "Tiga Yamaha 70th Anniversary dijual mulai 10 November. Hanya 250 unit pertama tiap motor yang bisa dibeli dengan uang game. Setelah itu harus dengan Robux, kata developer, sampai penjualannya berhenti pada 22 November. Jadi jumlah yang beredar bisa lebih dari 250. Sekarang hanya bisa didapat dari pemain lain.",
+      en: "The three 70th Anniversary Yamahas went on sale on 10 November. Only the first 250 of each could be bought with in-game cash. After that they cost Robux, the developer said, until sales ended on 22 November. So more than 250 of each may exist. Today they only come from other players.",
+      butir: {
+        id: ["YZ450F: harga barunya $60.000. Pada 27 Desember seorang pemain menilainya sekitar $2 juta dan menyebutnya Limited yang murah.", "YZ250F: harga barunya $45.000. Belum ada harga jual yang disebut pemain.", "YZ125: harga barunya tidak terlihat di gambar developer, dan harga jualnya juga belum ada.", "Seorang pemain mendapat YZ450F itu dengan Gingerbread, Slayco, dan $150.000."],
+        en: ["YZ450F: it cost $60,000 new. On 27 December one player valued it at about $2 million and called it a cheap Limited.", "YZ250F: it cost $45,000 new. No player has named a resale price yet.", "YZ125: its original price is not visible in the developer's picture, and there is no resale price either.", "One player got that YZ450F for a Gingerbread, a Slayco and $150,000."],
+      },
+      foto: [g("harga-70th-yz450f", "YZ450F di toko pada 10 November, sisa 99 dari 250", "The YZ450F in the shop on 10 November, 99 of 250 left"), g("harga-70th-yz250f", "YZ250F di toko pada hari yang sama, sisa 158 dari 250", "The YZ250F in the shop that same day, 158 of 250 left")] },
+    { nama: n("Motor Natal", "Christmas bikes"),
+      id: "Jumlahnya banyak, jadi jangan membayar terlalu mahal. Candy Cane dan Peppermint sudah keluar dari toko sekitar 27 Desember. Elf Racing dan Gingerbread dibeli dengan Candy Canes selama event masih berjalan.",
+      en: "There are many of them around, so do not overpay. The Candy Cane and the Peppermint left the shop around 27 December. The Elf Racing and the Gingerbread are bought with Candy Canes while the event is on.",
+      butir: {
+        id: ["2020 Honda CRF250R Candy Cane: sekitar $1,5 juta pada 25 Desember. Seorang penjual mengaku membeli di $1,3 juta lalu menjualnya hampir dua kali lipat.", "GasGas MC 250 Elf Racing: ditawar dan ditawarkan sekitar $1 juta.", "Suzuki LTR450R Peppermint: menukarnya dengan Orange Monster disebut trade yang sangat bagus untuk pemilik Peppermint."],
+        en: ["2020 Honda CRF250R Candy Cane: about $1.5 million on 25 December. One reseller says they buy at $1.3 million and sell for almost double.", "GasGas MC 250 Elf Racing: both bids and asking prices are around $1 million.", "Suzuki LTR450R Peppermint: getting an Orange Monster for it was called a very good trade for the Peppermint owner."],
+      } },
+    { nama: n("Motor Halloween dan Ghost Face", "Halloween bikes and the Ghost Face"),
+      id: "KTM 450 SX-F Ghost Face banyak dicari, dan seorang pemain bilang hampir tidak ada yang mau melepasnya. Tapi motor ini tidak langka: menurut pemain lain, pemiliknya lebih dari 1.000 orang. Kalau ada yang menawarkannya dengan harga murah, curigai itu penipuan.",
+      en: "Many players want the KTM 450 SX-F Ghost Face, and one player says hardly anyone gives theirs up. It is not rare, though: another player says more than 1,000 people own one. If someone offers one cheaply, suspect a scam.",
+      butir: {
+        id: ["Seorang pemain menawarkan tujuh motor sekaligus untuk satu Ghost Face, termasuk Reaper, Chucky, dan Supreme.", "Pemain lain menilai itu terlalu banyak. Menurutnya, Orange Monster ditambah satu 50th Anniversary sudah cukup.", "Honda CR85 Chucky dan 2020 Yamaha YZ450F Reaper: seorang pemain menyebut sekitar $3 sampai 3,5 juta, tanpa menjelaskan apakah itu untuk satu atau keduanya.", "Orange Monster ditambah $2 juta untuk Chucky dianggap kemahalan."],
+        en: ["One player offered seven bikes at once for a single Ghost Face, including a Reaper, a Chucky and a Supreme.", "Another player called that too much and thinks an Orange Monster plus one 50th Anniversary is enough.", "Honda CR85 Chucky and 2020 Yamaha YZ450F Reaper: one player said about $3 to 3.5 million, without saying if that was for one or for both.", "An Orange Monster plus $2 million for a Chucky was seen as paying too much."],
+      } },
+    { nama: n("Motor paling langka", "The rarest bikes"),
+      id: "Di pengumuman resminya kami tidak menemukan jumlah pemilik tiap motor. Angka di bawah hanya hitungan seorang pemain pada 28 Desember, jadi pakai untuk membandingkan saja.",
+      en: "We found no owner counts in the official announcements. The numbers below are one player's count from 28 December, so only use them to compare.",
+      butir: {
+        id: ["Yamaha YZ450F 60th Anniversary: sekitar 160 pemilik. Seorang pemain lain menyebutnya motor yang paling dicari.", "Yamaha YZ250 Clapped: sekitar 260 pemilik.", "Yamaha Banshee 350 Fox No Fear: sekitar 270 pemilik.", "Motor yang disebut pemain Harley: sekitar 320 pemilik. Pemain lain malah menyebutnya yang paling langka saat ini.", "Kawasaki KX450F Black Factory: lebih dari 400 pemilik, tapi tetap sulit dicari. Pembelinya sampai menulis \"name your price\"."],
+        en: ["Yamaha YZ450F 60th Anniversary: about 160 owners. Another player calls it the bike in highest demand.", "Yamaha YZ250 Clapped: about 260 owners.", "Yamaha Banshee 350 Fox No Fear: about 270 owners.", "The bike players call the Harley: about 320 owners. Another player even calls it the rarest right now.", "Kawasaki KX450F Black Factory: more than 400 owners, yet still hard to find. One buyer wrote \"name your price\"."],
+      },
+      foto: [g("motor-60th", "Yamaha YZ450F 60th Anniversary", "Yamaha YZ450F 60th Anniversary"), g("motor-clapped", "Yamaha YZ250 Clapped", "Yamaha YZ250 Clapped"), g("motor-fox", "Yamaha Banshee 350 Fox No Fear", "Yamaha Banshee 350 Fox No Fear")] },
+    { nama: n("Jam pakai dan kondisi motor", "Bike hours and health"),
+      id: "Kartu motor di Garage menunjukkan jam pakai (HRS) dan kondisinya (HEALTH). Lihat keduanya sebelum membeli, karena keduanya memengaruhi motor saat dipakai dan harganya.",
+      en: "The bike card in your Garage shows its hours (HRS) and its health. Check both before you buy, because they matter for riding and for the price.",
+      butir: {
+        id: ["Jam pakai tinggi membuat motor lebih mudah rusak: tiap benturan memberi damage lebih besar, kata developer.", "Kondisi rendah terasa saat berkendara. Motor seorang pemain di 48% tidak lagi cepat menyala.", "Kondisi bisa diperbaiki di Bike Mechanic Shop. Jam pakai belum bisa dikembalikan ke nol.", "Jam pakai rendah bisa menaikkan harga. Untuk Horror, seorang pemain menyebut paling banyak $3 juta, tapi mungkin $3,3 juta kalau jam pakainya rendah."],
+        en: ["High hours make a bike easier to wreck: each hit does more damage, the developer says.", "You feel low health while riding. One player's bike at 48% no longer starts quickly.", "Health can be repaired at the Bike Mechanic Shop. Hours cannot be set back to zero so far.", "Low hours can raise the price. For the Horror, one player says $3 million at most, but maybe $3.3 million with low hours."],
+      },
+      foto: [g("jam-kondisi", "Motor ini sudah dipakai 22,3 jam dan kondisinya 94%", "This bike has 22.3 hours on it and 94% health")] },
+    { nama: n("Yang belum tentu mahal", "What is not automatically valuable"),
+      id: "Label Limited atau gamepass saja tidak membuat motor mahal. Yang menentukan adalah berapa banyak orang yang sedang mencarinya.",
+      en: "A Limited or gamepass label alone does not make a bike expensive. What counts is how many people want it right now.",
+      butir: {
+        id: ["Yamaha YZ250F 50th Anniversary nomor 43 dari 250 hanya ditawar $100.000 oleh seorang pembeli, jadi unit bernomor pun bisa murah.", "Yamaha PW80 Zinger dan PW80 Retro adalah motor gamepass. Sebagian penjual meminta lebih dari $1 juta, dan pemain lain menganggapnya tidak masuk akal.", "Minat pada Stolen Yamaha YZ125 sedang turun, kata seorang pemain."],
+        en: ["A Yamaha YZ250F 50th Anniversary numbered 43 of 250 only got a bid of $100,000 from one buyer, so even a numbered copy can be cheap.", "The Yamaha PW80 Zinger and PW80 Retro are gamepass bikes. Some sellers ask more than $1 million, which another player finds absurd.", "Interest in the Stolen Yamaha YZ125 is falling, one player says."],
+      } },
+    { nama: n("Motor yang tidak bisa di-trade", "Bikes you cannot trade"),
+      id: "Kalau seseorang menawarkan salah satu motor ini lewat trade, tolak saja. Menurut pemain, motor ini terkunci di akun pemiliknya.",
+      en: "If someone offers you one of these in a trade, say no. Players report that they are locked to the owner's account.",
+      butir: {
+        id: ["Yamaha YZ250F yang kamu dapat di awal permainan.", "Motor hadiah level 500, yang oleh pemain disebut Chrome Hearts.", "Motor PBL Realism yang dibagikan developer untuk uji coba."],
+        en: ["The Yamaha YZ250F you get at the start of the game.", "The level 500 reward bike, which players call the Chrome Hearts bike.", "The PBL Realism bikes the developer handed out for testing."],
+      } },
+    { nama: n("Transaksi di atas batas uang", "Deals above the cash limit"),
+      id: "Dompet biasa berhenti di $7,5 juta, atau $15 juta dengan gamepass 2X Wallet Capacity. Transaksi yang lebih besar dari itu harus dibayar sebagian dengan motor.",
+      en: "A normal wallet stops at $7.5 million, or $15 million with the 2X Wallet Capacity gamepass. A bigger deal has to be paid partly in bikes.",
+      butir: {
+        id: ["Hitung saldo setelah trade. Jangan menerima uang yang tidak muat di dompetmu.", "Event 2x Cash tidak menggandakan uang dari trade."],
+        en: ["Work out your balance after the trade. Do not accept cash that won't fit in your wallet.", "A 2x Cash event does not double money from trades."],
+      } },
+    { nama: n("Jangan klik tautan untuk join", "Never click a link to join"),
+      id: "Penipuan yang sedang sering terjadi: seseorang mengajak trade lalu mengirim tautan untuk bergabung ke server-nya. Tautan itu bisa meminta login dan mengambil akun Roblox-mu. Trade asli tidak pernah butuh tautan.",
+      en: "A common scam right now: someone offers a trade, then sends a link to join their server. The link can ask you to sign in and take your Roblox account. A real trade never needs a link.",
+      butir: {
+        id: ["Tambahkan orang itu sebagai teman di Roblox, lalu bergabung lewat profilnya.", "Kalau ia bilang tidak bisa menambahkanmu, batalkan trade-nya.", "Motor yang hilang karena penipuan tidak diganti, kata moderator chat pada 26 Desember.", "Sudah terlanjur login di tautan seperti itu? Ganti password Roblox-mu sekarang juga dan keluarkan akunmu dari semua perangkat."],
+        en: ["Add the person as a friend on Roblox, then join through their profile.", "If they say they cannot add you, call off the trade.", "Bikes lost to a scam are not replaced, a chat moderator said on 26 December.", "Already signed in through a link like that? Change your Roblox password right now and log out of all devices."],
+      } },
+    { nama: n("Tipuan lain yang sering muncul", "Other tricks to watch for"),
+      id: "Semua tipuan ini punya pola yang sama: kamu diminta memberi dulu, dan imbalannya baru datang nanti. Motor dan bayarannya harus ada di satu trade yang sama.",
+      en: "These scams all work the same way: you give first, and your side comes later. The bike and the payment must be in the same trade.",
+      butir: {
+        id: ["\"Kirim motormu dulu\", kadang dari akun yang memakai kata admin di namanya.", "Motor yang dijanjikan menyusul. Seorang pemain kehilangan Ghost Face dengan cara ini.", "\"Custom bike\" seharga $800.000. Motor seperti itu tidak bisa dibeli dari pemain lain.", "Meminjam motor langka dengan jaminan seluruh isi Garage-mu. Pemain menyebut meminjamkan motor sebagai passoff.", "Tawaran bantuan membuat gamepass atau experience di akunmu."],
+        en: ["\"Send me your bikes first\", sometimes from an account with the word admin in its name.", "A bike promised for later. One player lost a Ghost Face this way.", "A \"custom bike\" for $800,000. You cannot buy a bike like that from another player.", "Lending you a rare bike if you hand over your whole Garage as security. Players call lending a bike a passoff.", "Offers to help you make a gamepass or an experience on your account."],
+      } },
+    { nama: n("Kalau motormu hilang", "If your bikes are gone"),
+      id: "Penipuan dan bug diperlakukan berbeda. Trade yang sudah kamu setujui tidak dikembalikan. Kalau motor hilang sendiri, kamu masih bisa meminta bantuan.",
+      en: "Scams and bugs are treated differently. A trade you accepted is not reversed. If bikes vanish on their own, you can still ask for help.",
+      langkah: {
+        id: ["Keluar dan masuk lagi dulu, karena Garage bisa saja belum selesai dimuat.", "Ingat lagi apakah motornya sedang dilelang.", "Buka tiket di Discord resminya dan lampirkan gambar Garage sebelum dan sesudahnya.", "Karena itu, ambil screenshot Garage secara rutin. Data pemain dicadangkan tiap hari sejak Patch 2.6."],
+        en: ["Leave and rejoin first, because your Garage may not have finished loading.", "Think back whether the bike is up for auction.", "Open a ticket on the official Discord and attach pictures of your Garage before and after.", "That is why it pays to take screenshots of your Garage now and then. Player data is backed up daily since Patch 2.6."],
+      } },
+    { nama: n("Aturan: jangan memakai uang asli", "The rules: no real money"),
+      id: "Menjual atau membeli motor, uang game, atau isi Garage dengan uang asli, Robux, atau gift card dilarang. Menawarkannya saja sudah bisa dihukum, meski transaksinya tidak pernah selesai.",
+      en: "Selling or buying bikes, in-game cash or inventory for real money, Robux or gift cards is banned. Just offering it can be punished, even if the deal never happens.",
+      butir: {
+        id: ["Pelanggarnya bisa kena ban permanen dari Project Bikelife.", "Crew yang membantu transaksi seperti itu bisa dibekukan atau dibubarkan.", "Pengingat resminya terbit 5 Desember 2026."],
+        en: ["Offenders can be banned from Project Bikelife for good.", "Crews that help with such deals can be suspended or disbanded.", "The official reminder came out on 5 December 2026."],
+      } },
+    { nama: n("Modal kecil jadi motor bagus", "From a small budget to a good bike"),
+      id: "Ada dua cara yang disebut pemain. Yang satu membeli Limited saat baru keluar, lalu menjual atau menukarnya saat banyak yang mencari. Yang lain membeli motor dari pemain dengan harga murah, lalu menjualnya lagi.",
+      en: "Players describe two ways. One buys a Limited when it drops, then sells or trades it while many people want it. Another buys bikes cheaply from players and resells them.",
+      butir: {
+        id: ["Sisakan uang sebelum hari update. Motor 250 unit habis dengan cepat.", "Pakai motor investasimu seperlunya supaya jam pakainya tetap rendah.", "Jual saat banyak yang mencari. Perkiraan harga Orange Monster turun dalam beberapa hari."],
+        en: ["Keep cash ready before update day. Bikes with 250 copies sell out fast.", "Ride the bike you want to resell as little as possible, so its hours stay low.", "Sell while many people want it. Estimates for the Orange Monster dropped within days."],
+      } },
+  ],
+};
+
+const leveling = {
+  judul: n("Level, XP, dan uang", "Levels, XP and cash"),
+  ket: n(
+    "Angka hadiah dari update log resminya. Kecepatan naik level dari cerita pemain di Discord resminya, 25 sampai 29 Desember 2026.",
+    "Reward numbers come from the official update logs. Levelling speeds are what players reported on the official Discord, 25 to 29 December 2026.",
+  ),
+  baris: [
+    { nama: n("Cara tercepat naik level", "The fastest way to level up"),
+      id: "Terus berkendara. XP masuk selama kamu naik motor, dan trik tidak menambah XP menurut seorang pemain level 479. Jadi jarak dan waktu lebih penting daripada gaya.",
+      en: "Keep riding. XP comes in while you are on a bike, and tricks add nothing according to a player at level 479. So distance and time matter more than style.",
+      langkah: {
+        id: ["Tukar dulu kode yang memberi level gratis.", "Main saat event 2x XP aktif. Hitung mundurnya ada di sebelah jam.", "Berkendara dalam sesi panjang. Sebagian pemain memilih memutari pinggiran map, tapi belum ada bukti itu lebih cepat.", "Selipkan quest di StuntQuest, yang menurut pemain tadi ikut membantu.", "Kalau crew-mu masuk tiga besar, klaim hadiah XP-nya tiap minggu."],
+        en: ["Redeem the codes that give free levels first.", "Play while a 2x XP event is on. The countdown is next to the clock.", "Ride in long sessions. Some players circle the edge of the map, but nothing shows that this is faster.", "Fit in quests from StuntQuest, which the same player says do help.", "If your crew finishes in the top three, claim its XP reward every week."],
+      } },
+    { nama: n("Kode yang memberi level", "Codes that give levels"),
+      id: "Dua kode aktif memberi total 15 level. Keduanya masih ada di daftar resmi per 29 Desember.",
+      en: "Two active codes give 15 levels in total. Both were still on the official list as of 29 December.",
+      butir: {
+        id: ["Mr2MuchMotion: 10 level. Perhatikan huruf besarnya.", "MERRYCHRISTMAS: 5 level.", "Kode ketiga, 17MVISITS, memberi uang: $20.000.", "Beberapa pemain naik 20 level atau lebih sekitar 26 Desember. Developer bilang ia juga membagikan sekitar 50 level, jadi jangan berharap sebanyak itu dari kode."],
+        en: ["Mr2MuchMotion: 10 levels. Mind the capital letters.", "MERRYCHRISTMAS: 5 levels.", "The third code, 17MVISITS, gives cash: $20,000.", "Some players gained 20 levels or more around 26 December. The developer said they had also given out about 50 levels, so do not expect that many from a code."],
+      } },
+    { nama: n("Gamepass 2X XP dan 2X Level", "The 2X XP and 2X Level gamepasses"),
+      id: "Keduanya gamepass terpisah. 2X XP menggandakan XP yang masuk. 2X Level menggandakan level yang kamu dapat saat naik level.",
+      en: "These are two separate gamepasses. 2X XP doubles the XP you earn. 2X Level doubles the levels you gain when you level up.",
+      butir: {
+        id: ["Seorang pemain level 479 bilang bedanya baru terasa kalau punya dua-duanya.", "Tidak semua setuju. Dua pemain yang punya keduanya tetap merasa levelnya naik lambat, salah satunya di level 113.", "Kamu tidak wajib membelinya. Coba dulu beberapa hari, lalu putuskan."],
+        en: ["A player at level 479 says you only notice a difference when you own both.", "Not everyone agrees. Two players with both passes still find it slow, one of them at level 113.", "You do not have to buy them. Play for a few days first, then decide."],
+      },
+      foto: [g("pass-2x-xp", "2X XP di toko", "2X XP in the shop"), g("pass-2x-level", "2X Level di toko", "2X Level in the shop")] },
+    { nama: n("Berapa lama sampai level tinggi", "How long high levels take"),
+      id: "Pakai angka ini sebagai gambaran saja. Kalau kamu main lebih sebentar, waktunya lebih lama.",
+      en: "Treat these numbers as a rough idea. If you play less, it takes longer.",
+      butir: {
+        id: ["Level 80 ke 200: satu minggu, dengan kedua gamepass dan minimal 10 jam per hari.", "Level 199: sekitar satu setengah minggu, kata pemain lain.", "Level 500: sekitar 2,5 sampai 3 bulan, kata seorang pemain yang hampir mencapainya."],
+        en: ["Level 80 to 200: one week, with both gamepasses and at least 10 hours a day.", "Level 199: about a week and a half, according to another player.", "Level 500: about 2.5 to 3 months, says a player who is almost there."],
+      } },
+    { nama: n("Hadiah level 500", "The level 500 reward"),
+      id: "Di level 500 kamu mendapat motor khusus yang oleh pemain disebut Chrome Hearts. Motor ini tidak bisa di-trade, jadi satu-satunya cara memilikinya adalah mencapai level itu sendiri.",
+      en: "At level 500 you get a special bike that players call the Chrome Hearts bike. It cannot be traded, so the only way to own one is to reach that level yourself.",
+      butir: {
+        id: ["Level 500 bukan batas akhir. Sebuah screenshot dari 26 Desember menunjukkan level 627.", "Kami tidak menemukan daftar hadiah untuk level lain di pengumuman resminya.", "Levelmu juga terlihat di atas kepala karaktermu dan di klasemen."],
+        en: ["Level 500 is not the end. A screenshot from 26 December shows level 627.", "We found no list of rewards for other levels in the official announcements.", "Your level also shows above your character's head and on the leaderboard."],
+      },
+      foto: [g("level-627", "Bar biru menunjukkan level, bar hijau menunjukkan uang", "The blue bar shows your level, the green bar your cash")] },
+    { nama: n("XP dan uang berhenti masuk", "When XP and cash stop"),
+      id: "Ini bug yang dikenal pemain: kamu berkendara, tapi XP dan uang diam. Berhenti dulu, karena jarak yang kamu tempuh saat itu tidak dibayar.",
+      en: "Players know this bug: you ride, but XP and cash stand still. Stop riding first, because those miles are not being paid.",
+      langkah: {
+        id: ["Keluar lalu masuk lagi ke game. Untuk seorang pemain itu selalu cukup.", "Belum berhasil? Tutup Roblox sepenuhnya dan cek apakah ada update.", "Mulai ulang konsol atau perangkatmu.", "Tunggu sekitar 10 menit, lalu buka gamenya lagi. Cara ini berhasil untuk seorang pemain PS5 pada 28 Desember."],
+        en: ["Leave the game and rejoin. For one player that is always enough.", "Still stuck? Close Roblox completely and check for an update.", "Restart your console or device.", "Wait about 10 minutes, then open the game again. This worked for a PS5 player on 28 December."],
+      } },
+    { nama: n("Tertahan di level 0", "Stuck at level 0"),
+      id: "Sebagian pemain tetap di level 0 meski XP-nya sudah puluhan ribu. Seorang pemain yang membantu di chat bilang bug ini akan diperbaiki di update perbaikan berikutnya. Belum ada solusi lain, jadi laporkan di channel bug-reports di Discord resminya.",
+      en: "Some players stay at level 0 even with tens of thousands of XP. A player who helps out in chat says this bug will be fixed in the next bug-fix update. There is no other fix yet, so report it in the bug-reports channel on the official Discord." },
+    { nama: n("Yang ikut naik saat event 2x", "What a 2x event doubles"),
+      id: "Event 2x XP, 2x Cash, dan 2x Crew Points bisa aktif bersamaan. Event-nya bisa singkat: pada 27 Desember seorang pemain melewatkan 2x XP karena sedang tidak online.",
+      en: "2x XP, 2x Cash and 2x Crew Points can run at the same time. Events can be short: on 27 December one player missed 2x XP because they were not online.",
+      butir: {
+        id: ["Ikut dikalikan: berkendara, kerja, antar pesanan, Stunt Contracts, basket, Wheelie Battle, dan event.", "Tidak ikut: kode, trade, dan transfer antar pemain.", "Jadi tukar kodemu kapan saja. Menunggu event tidak menambah hadiahnya."],
+        en: ["Doubled: riding, jobs, deliveries, Stunt Contracts, basketball, Wheelie Battles and events.", "Not doubled: codes, trades and transfers between players.", "So redeem codes whenever you like. Waiting for an event does not add anything."],
+      } },
+    { nama: n("Uang untuk pemain baru", "Cash for new players"),
+      id: "Kamu mulai dengan Yamaha YZ250F. Mulai dari yang gratis, lalu cukup berkendara.",
+      en: "You start with a Yamaha YZ250F. Take the free things first, then simply ride.",
+      langkah: {
+        id: ["Tukar 17MVISITS untuk $20.000.", "Bergabung ke grup Roblox Project Bikelife dan ambil $1.000 di Group Claim.", "Berkendara sambil mengantar pesanan DoorDash dari ponselmu.", "Hubungkan akun Roblox terverifikasi ke Discord, lalu buka hadiah harian Advent Calendar di situs resminya sampai 31 Desember. Isinya bisa sampai 50.000 uang game atau 10 level, tapi bisa juga cuma coal."],
+        en: ["Redeem 17MVISITS for $20,000.", "Join the Project Bikelife Roblox group and collect $1,000 from Group Claim.", "Ride around while you deliver DoorDash orders from your phone.", "Link a verified Roblox account to Discord, then open the daily Advent Calendar gift on the official site until 31 December. It can hold up to 50,000 in-game cash or 10 levels, but also just coal."],
+      } },
+    { nama: n("Kerja di pom bensin", "The gas station job"),
+      id: "Ini satu-satunya sumber uang yang oleh developer disebut cocok untuk AFK. Paycheck turun tiap 60 detik, dan tiap pembayaran menaikkan progres kerjamu 1%.",
+      en: "This is the only income the developer calls AFK-friendly. A paycheck arrives every 60 seconds, and each payment raises your job progress by 1%.",
+      butir: {
+        id: ["Gamepass Fast Paychecks: paycheck turun tiap 45 detik.", "Gamepass 2X Job Progress: progres naik 2% tiap pembayaran.", "Gamepass 2X Job Pay: semua paycheck kerja digandakan."],
+        en: ["Fast Paychecks gamepass: a paycheck every 45 seconds.", "2X Job Progress gamepass: progress goes up 2% per payment.", "2X Job Pay gamepass: doubles every job paycheck."],
+      } },
+    { nama: n("Batas uang dan cara menaikkannya", "The cash limit and how to raise it"),
+      id: "Dompet biasa menampung paling banyak $7,5 juta. Untuk menaikkannya ada gamepass 2X Wallet Capacity, yang menjadikannya $15 juta. Developer memastikan kedua angka ini pada 25 Desember. Kalau hampir penuh, ubah uangmu menjadi motor yang mudah dijual lagi.",
+      en: "A normal wallet holds up to $7.5 million. To raise it, there is the 2X Wallet Capacity gamepass, which makes it $15 million. The developer confirmed both numbers on 25 December. If you are close to the limit, turn cash into bikes that are easy to sell again." },
+    { nama: n("XP dan uang dari crew", "XP and cash from your crew"),
+      id: "Tiga crew teratas mendapat hadiah tiap minggu, dan yang mengklaim adalah tiap anggota yang memenuhi syarat. Main minimal 2 jam dan tempuh 25 mil dalam minggu itu.",
+      en: "The top three crews get a reward every week, and each member who qualifies claims their own. Play for 2 hours and ride 25 miles in that week.",
+      butir: {
+        id: ["Peringkat 1: $15.000 dan 2.500 XP.", "Peringkat 2: $10.000 dan 1.500 XP.", "Peringkat 3: $7.500 dan 1.000 XP."],
+        en: ["1st place: $15,000 and 2,500 XP.", "2nd place: $10,000 and 1,500 XP.", "3rd place: $7,500 and 1,000 XP."],
+      } },
+    { nama: n("Rankd: cek peringkatmu", "Rankd: check your rank"),
+      id: "App klasemen di ponselmu bernama Rankd dan menampilkan 100 teratas dari semua server. Kamu bisa berganti antara Miles, Speed, Wheelie, Stoppie, Burnout, Level, dan Play Time.",
+      en: "The leaderboard app on your phone is called Rankd and shows the top 100 across all servers. You can switch between Miles, Speed, Wheelie, Stoppie, Burnout, Level and Play Time.",
+      foto: [g("rankd", "Rankd pada 27 Desember, dibuka di tab Play Time", "Rankd on 27 December, opened on the Play Time tab")] },
+  ],
+};
+
+const controls = {
+  judul: n("Kontrol, command, dan trik", "Controls, commands and tricks"),
+  ket: n(
+    "Tombol dan pengaturan dari update log resminya sampai Patch 3.1. Tips berkendara dari pemain di Discord resminya, 25 sampai 29 Desember 2026.",
+    "Keys and settings come from the official update logs up to Patch 3.1. Riding tips come from players on the official Discord, 25 to 29 December 2026.",
+  ),
+  baris: [
+    { nama: n("Lihat semua tombol di app Controls", "See every key in the Controls app"),
+      id: "Buka ponsel di dalam game, lalu app Controls. Semua tombol untuk keyboard dan controller ada di sana, dibagi menjadi Riding, Engine, dan Tricks.",
+      en: "Open the phone in the game, then the Controls app. It lists every key for keyboard and controller, split into Riding, Engine and Tricks.",
+      butir: {
+        id: ["Wheelie di keyboard: Shift.", "Shift Lock: Ctrl, sejak Patch 2.2.", "Input Display di layar menunjukkan tombol yang sedang kamu tekan. Bisa dimatikan di pengaturan."],
+        en: ["Wheelie on a keyboard: Shift.", "Shift Lock: Ctrl, since Patch 2.2.", "The Input Display on screen shows what you are pressing. You can turn it off in the settings."],
+      } },
+    { nama: n("Semua command chat", "All chat commands"),
+      id: "Ketik command di chat Roblox di dalam game, bukan di Discord. Hampir semuanya butuh gamepass-nya dulu.",
+      en: "Type commands in the Roblox chat inside the game, not on Discord. Almost all of them need their gamepass first.",
+      butir: {
+        id: ["/freecam atau /fc: kamera bebas di konsol dan HP.", "/redgloves, /bluegloves, /blackgloves: sarung tangan berwarna.", "/armtat dan /handtat: tato lengan dan tangan.", "Chat tidak bisa dipakai? Pesan tentang chat settings datang dari pengaturan akun Roblox-mu, bukan dari gamenya."],
+        en: ["/freecam or /fc: free camera on console and phone.", "/redgloves, /bluegloves, /blackgloves: coloured gloves.", "/armtat and /handtat: arm and hand tattoos.", "Chat not working? A message about chat settings comes from your Roblox account settings, not from the game."],
+      } },
+    { nama: n("Memakai sarung tangan berwarna", "Putting on coloured gloves"),
+      id: "Gamepass-nya tidak memasang sarung tangan secara otomatis. Tulis warnanya ditambah kata gloves di chat, misalnya /redgloves. Kalau pemain menjawab \"/colorgloves\", itu cuma polanya: ganti kata color dengan nama warnanya.",
+      en: "The gamepass does not put the gloves on for you. Type the colour plus the word gloves in chat, for example /redgloves. When players answer \"/colorgloves\", that is only the pattern: replace color with the name of the colour.",
+      butir: {
+        id: ["Yang dipakai pemain: /redgloves, /bluegloves, dan /blackgloves.", "Orange, Pink, dan Purple ditambahkan di Patch 2.2, jadi pola yang sama seharusnya berlaku."],
+        en: ["Used by players: /redgloves, /bluegloves and /blackgloves.", "Orange, Pink and Purple were added in Patch 2.2, so the same pattern should work."],
+      },
+      foto: [g("sarung-tato", "Sarung tangan biru dan tato lengan, dari klip resmi developer", "Blue gloves and arm tattoos, from an official developer clip")] },
+    { nama: n("Memakai gamepass tato", "Using the tattoo gamepass"),
+      id: "Tato juga dipasang lewat chat. Daftar command lengkapnya ada di app di ponselmu, jadi lihat di sana dulu untuk ejaan yang tepat.",
+      en: "Tattoos are also put on through chat. The full list of commands is in an app on your phone, so look there first for the exact spelling.",
+      butir: {
+        id: ["Tato lengan: /armtat ditambah angka 1 sampai 10.", "Tato tangan: /handtat ditambah angka, lalu left atau right, misalnya /handtat6 left.", "Tato kaki juga ada, dengan pola yang mirip.", "Pemain menulis spasinya dengan cara berbeda. Kalau satu cara tidak jalan, coba dengan atau tanpa spasi sebelum angkanya."],
+        en: ["Arm tattoo: /armtat plus a number from 1 to 10.", "Hand tattoo: /handtat plus a number, then left or right, for example /handtat6 left.", "There are leg tattoos too, with a similar pattern.", "Players write the space differently. If one way fails, try it with or without a space before the number."],
+      } },
+    { nama: n("Freecam di PS5, Xbox, dan HP", "Freecam on PS5, Xbox and phone"),
+      id: "Freecam butuh gamepass, kata seorang pemain. Setelah membelinya, buka chat dan ketik /freecam atau /fc. Command ini dibuat untuk konsol dan HP sejak Patch 1.9.",
+      en: "Freecam needs its gamepass, one player says. Once you have it, open the chat and type /freecam or /fc. The command was added for console and phone in Patch 1.9.",
+      butir: {
+        id: ["Follow Mode: kamera ikut bergerak bersama targetnya.", "Look At Mode: kamera terus menghadap targetnya.", "Pilih targetnya lewat Select Mode, yang menutup sendiri setelah kamu memilih."],
+        en: ["Follow Mode: the camera moves along with its target.", "Look At Mode: the camera keeps facing its target.", "Pick the target in Select Mode, which closes by itself once you choose."],
+      } },
+    { nama: n("Belajar wheelie", "Learning to wheelie"),
+      id: "Pemain menyebutnya bip atau bipping. Gamenya memang sulit di awal, jadi latih gas, rem, dan keseimbangan pelan-pelan sebelum mencoba trik.",
+      en: "Players call it bipping. The game is meant to be hard at first, so practise throttle, brake and balance slowly before you try tricks.",
+      butir: {
+        id: ["Seorang pemain bilang controller lebih mudah daripada keyboard, dan kebanyakan orang di server memakainya.", "Untuk motor yang mudah dikendalikan, seorang pemain menyarankan motor 450 4-stroke.", "Pemain lain menyukai handling Kawasaki KX450F Slayco dari Dealership. Tapi untuk wheelie, seorang pemiliknya bilang roda depannya tidak mau naik saat ia condong ke belakang.", "Di klip resmi PBL Realism, pengendaranya tetap di gigi 1 dengan kecepatan sekitar 15 sampai 40 MPH."],
+        en: ["One player says a controller is easier than a keyboard, and that most people on a server use one.", "For a bike that handles well, one player suggests the 450 4-strokes.", "Another player likes how the Dealership's Kawasaki KX450F Slayco handles. For wheelies, though, one owner says the front does not come up when they lean back.", "In the official PBL Realism clips, the rider stays in gear 1 at roughly 15 to 40 MPH."],
+      },
+      foto: [g("wheelie-fp", "Wheelie di gigi 1 dari sudut pandang pengendara, dari klip resmi PBL Realism", "A wheelie in gear 1 from the rider's view, from an official PBL Realism clip")] },
+    { nama: n("Chopping: suara gas putus-putus", "Chopping: the throttle sound"),
+      id: "Suara itu disebut chopping atau tuning. Caranya mengetuk gas cepat berulang-ulang, bukan menahannya. Paling dikenal di motor 2-stroke.",
+      en: "That sound is called chopping or tuning. You make it by tapping the throttle quickly over and over instead of holding it. It is best known on 2-stroke bikes.",
+      butir: {
+        id: ["Ketuk gas secepat mungkin dengan ritme yang rata. Mulai tanpa wheelie supaya kamu cuma perlu memikirkan satu hal.", "Untuk chopping sambil wheelie, ketuk rem belakang sangat ringan saat motor mencapai sudut tertentu. Tips ini dari seorang pemain yang temannya bertahan 43 detik.", "Beri waktu. Seorang pemain yang sudah bisa bilang ini butuh latihan lama, sulit diajarkan, dan lama-lama terasa sendiri."],
+        en: ["Tap the throttle as fast as you can in an even rhythm. Start without a wheelie, so you only have one thing to think about.", "To chop during a wheelie, tap the rear brake very lightly when the bike reaches a certain angle. The tip comes from a player whose friend kept it up for 43 seconds.", "Give it time. A player who can do it says it takes long practice, is hard to teach, and comes to you by itself after a while."],
+      } },
+    { nama: n("Motor untuk latihan chopping", "Bikes to practise chopping on"),
+      id: "Pemain tidak sepakat motor mana yang terbaik, jadi coba yang kamu punya dulu.",
+      en: "Players do not agree on the best bike, so start with one you own.",
+      butir: {
+        id: ["Seorang pemain bilang 4-stroke jauh lebih mudah, misalnya YZ450F Reaper.", "Ia sendiri berlatih dengan KX100 dan Husqvarna 125.", "Untuk YZ125 50th Anniversary, seorang pemain lain selalu memakai campuran bensin dan oli 50:1."],
+        en: ["One player says 4-strokes are much easier, for example the YZ450F Reaper.", "They practise on a KX100 and a Husqvarna 125 themselves.", "For the YZ125 50th Anniversary, another player always uses a 50:1 fuel and oil mix."],
+      } },
+    { nama: n("Bensin 2-stroke", "Fuel for 2-strokes"),
+      id: "Motor 2-stroke butuh oli di dalam bensinnya sejak Patch 2.4. Campur dulu dengan 2-Stroke Oil Tool sebelum mengisi tangki. Motor 4-stroke cukup diisi bensin biasa.",
+      en: "Since Patch 2.4, 2-stroke bikes need oil in their fuel. Mix it with the 2-Stroke Oil Tool before you fill the tank. A 4-stroke just takes normal fuel." },
+    { nama: n("Trick Format: pasang trik sendiri", "Trick Format: set up your own tricks"),
+      id: "Buka app Trick Format di ponselmu untuk memilih trik dan tombolnya. Tiga trik gratis, sisanya harus dibeli.",
+      en: "Open the Trick Format app on your phone to pick tricks and their keys. Three tricks are free, the rest have to be bought.",
+      butir: {
+        id: ["Sejak Patch 2.9 kamu bisa mengatur tangan dan kaki sendiri: gas tangan kiri, rem tangan kanan, rem kaki kiri, atau tangan bersilang.", "Trick Jump Movements membuat karaktermu melompat ke posisi trik. Bisa dimatikan di pengaturan.", "Pemain saling berbagi trik lewat kode trik. Jangan membayar orang asing untuk itu, karena kamu tidak bisa mengeceknya dulu."],
+        en: ["Since Patch 2.9 you can place hands and feet yourself: left hand throttle, right hand brake, left foot brake or criss cross hands.", "Trick Jump Movements make your character jump into a trick. You can turn them off in the settings.", "Players share tricks as trick codes. Do not pay strangers for one, because you cannot check it first."],
+      } },
+    { nama: n("StuntQuest dan quest burnout", "StuntQuest and the burnout quest"),
+      id: "App StuntQuest di ponsel memberi tantangan trik. Quest burnout tidak terhitung untuk seorang pemain. Pemain lain menyarankan menunggu hujan, menahan gas (R2 di controller), lalu berputar di tempat.",
+      en: "The StuntQuest app on your phone gives you trick challenges. The burnout quest did not count for one player. Another suggests waiting for rain, holding the throttle (R2 on a controller) and turning in a circle." },
+    { nama: n("Cara kerja Wheelie Battle", "How a Wheelie Battle works"),
+      id: "Aturannya satu: yang rodanya lebih dulu turun, kalah. Kedua pemain mulai bersamaan, dan waktu masing-masing berjalan di atas layar.",
+      en: "There is one rule: whoever drops the front wheel first loses. Both riders start together, and each rider's time runs at the top of the screen.",
+      langkah: {
+        id: ["Buka app Wheelie Battle di ponsel dan kirim tantangan ke pemain di server-mu.", "Mulai wheelie dan tahan selama mungkin. Di sebuah klip dari 29 Desember, kedua pemain bertahan lebih dari 100 detik.", "Pemenangnya mendapat uang dan XP, dan layar Victory punya tombol Rematch.", "Lihat posisimu di Wheelie Battle Leaderboard. Sepeda juga boleh ikut."],
+        en: ["Open the Wheelie Battle app on your phone and send a request to a player on your server.", "Start your wheelie and hold it as long as you can. In a clip from 29 December both riders lasted more than 100 seconds.", "The winner gets cash and XP, and the Victory screen has a Rematch button.", "Check your place on the Wheelie Battle Leaderboard. Pedal bikes can join too."],
+      } },
+    { nama: n("Taruhan motor di Wheelie Battle", "Betting a bike on a Wheelie Battle"),
+      id: "Sebaiknya jangan. Game tidak mengunci taruhan, jadi yang kalah bisa pergi begitu saja. Pada 29 Desember seorang pemain menang 3-0 dan tetap tidak dibayar.",
+      en: "Better not. The game does not lock a bet, so the loser can simply leave. On 29 December one player won 3-0 and still was not paid.",
+      butir: {
+        id: ["Main untuk hadiah dari game saja, yang dibayar oleh sistemnya.", "Sepakati aturan dan jumlah ronde sebelum mulai. Banyak pertengkaran soal aturan yang berubah di tengah jalan.", "Jangan pernah mempertaruhkan akunmu, saran seorang staf di chat."],
+        en: ["Play for the game's own reward only, which the system pays out.", "Agree on the rules and the number of rounds first. Many arguments are about rules that changed halfway.", "Never bet your account, a staff member advised in chat."],
+      } },
+    { nama: n("Pengaturan kalau game terasa berat", "Settings when the game feels heavy"),
+      id: "Mulai dari pengaturan yang paling banyak menghapus gerakan di layar. Semua pilihan tersimpan otomatis.",
+      en: "Start with the settings that remove the most movement from the screen. All choices are saved automatically.",
+      butir: {
+        id: ["Turunkan Rider Render Distance. Bawaannya Medium.", "Matikan animasi pemain lain dan kurangi efek visual.", "Di New York, nyalakan Remove Traffic.", "Turunkan Engine Sound Quality dan suara motor pemain lain."],
+        en: ["Lower Rider Render Distance. The default is Medium.", "Turn off other players' animations and reduce visual effects.", "In New York, turn on Remove Traffic.", "Lower Engine Sound Quality and the sound of other players' bikes."],
+      } },
+    { nama: n("Kamera dan kenyamanan", "Camera and comfort"),
+      id: "Patch 3.1 menambah pengaturan terpisah untuk kamera First-Person dan Third-Person, juga untuk penumpang dan pengendara. Coba beberapa sudut sebelum mulai berlatih.",
+      en: "Patch 3.1 added separate settings for the First-Person and Third-Person camera, and for passengers and riders. Try a few angles before you start practising.",
+      butir: {
+        id: ["Disable Day/Night Cycle dan Time Set: pilih sendiri waktu di New York.", "Disable Ragdoll: karaktermu tidak terlempar saat jatuh.", "Pedal Bike Swerve Style: gaya meliuk khusus untuk sepeda."],
+        en: ["Disable Day/Night Cycle and Time Set: choose the time of day in New York yourself.", "Disable Ragdoll: your character is not thrown around when you fall.", "Pedal Bike Swerve Style: a swerve style just for pedal bikes."],
+      } },
+    { nama: n("Bug quad dan motor yang aneh", "Quad bugs and odd bikes"),
+      id: "Kalau quad-mu tiba-tiba terbalik, itu bukan salahmu. Banyak pemain melaporkannya, dan perbaikannya dijanjikan di update perbaikan berikutnya, kata seorang pemain yang membantu di chat.",
+      en: "If your quad suddenly flips, it is not your fault. Many players report it, and a fix is promised for the next bug-fix update, according to a player who helps out in chat.",
+      butir: {
+        id: ["Seorang pemain bilang E Ride miliknya berhenti di tengah wheelie saat hampir tegak lurus.", "Kalau motormu berperilaku aneh, coba motor lain dulu, lalu laporkan di channel bug-reports di Discord resminya."],
+        en: ["One player says their E Ride stops mid-wheelie when it is almost vertical.", "If a bike behaves strangely, try another one first, then report it in the bug-reports channel on the official Discord."],
+      } },
+  ],
+};
+
+export const topik = [
+  halaman("trading", "Trading", trading, {
+    judul: n("Trade dan harga motor Project Bikelife", "Project Bikelife trading and bike values"),
+    topik: n("Lelang, Limited & Penipuan", "Auctions, Limiteds & Scams"),
+    kartu: n("Harga motor Limited, lelang, dan cara menghindari penipuan", "Limited bike values, auctions and how to avoid scams"),
+    ringkas: n("Harga motor Project Bikelife menurut pemain, cara kerja Auction House, dan penipuan yang harus dihindari.", "What Project Bikelife bikes trade for, how the Auction House works and which scams to avoid."),
+    utama: { posisi: 50, id: "Dirt bike di map New York, screenshot pemain", en: "A dirt bike on the New York map, player screenshot" },
+    fakta: [[n("Lelang tak laku", "Unsold auction"), n("Kembali setelah 24 jam", "Back after 24 hours")], [n("Batas uang", "Cash limit"), n("$7,5 juta, atau $15 juta dengan gamepass", "$7.5 million, or $15 million with a gamepass")], [n("Korban penipuan", "Scammed"), n("Motor tidak diganti", "Bikes are not replaced")]],
+  }),
+  halaman("leveling", "Leveling", leveling, {
+    judul: n("Cara cepat naik level di Project Bikelife", "How to level up fast in Project Bikelife"),
+    topik: n("XP, Uang & Level 500", "XP, Cash & Level 500"),
+    kartu: n("XP, kode level, gamepass, uang, dan hadiah level 500", "XP, level codes, gamepasses, cash and level 500"),
+    ringkas: n("Cara cepat naik level di Project Bikelife, kode level gratis, batas uang, dan solusi saat XP berhenti.", "The fastest way to level up in Project Bikelife, free level codes, the cash limit and what to do when XP stops."),
+    utama: { posisi: 50, id: "Lencana gamepass 2X XP dan 2X Level", en: "The 2X XP and 2X Level gamepass badges" },
+    fakta: [[n("Level gratis", "Free levels"), n("15, dari dua kode", "15, from two codes")], [n("Sumber XP utama", "Main XP source"), n("Berkendara", "Riding")], [n("Hadiah besar", "Big reward"), n("Motor khusus di level 500", "A special bike at level 500")]],
+  }),
+  halaman("controls", "Controls", controls, {
+    judul: n("Kontrol dan command Project Bikelife", "Project Bikelife controls and commands"),
+    topik: n("Freecam, Trik & Battle", "Freecam, Tricks & Battles"),
+    kartu: n("Command chat, freecam, chopping, trik, dan battle", "Chat commands, freecam, chopping, tricks and battles"),
+    ringkas: n("Command sarung tangan, tato, dan freecam di Project Bikelife, plus cara wheelie, chopping, dan Wheelie Battle.", "Project Bikelife commands for gloves, tattoos and freecam, plus wheelies, chopping and Wheelie Battles."),
+    utama: { posisi: 40, id: "Pemain naik quad di jalan, screenshot pemain", en: "Riders on quads in the street, player screenshot" },
+    fakta: [[n("Freecam", "Freecam"), n("/freecam atau /fc", "/freecam or /fc")], [n("Tombol wheelie", "Wheelie key"), n("Shift di keyboard", "Shift on a keyboard")], [n("Trik gratis", "Free tricks"), n("3 di Trick Format", "3 in Trick Format")]],
+  }),
+];
