@@ -1,13 +1,13 @@
 // Halaman "Traits, Stats & Curses" di panduan Meme Defense. Teks trait, peluang, nilai grade, dan aturan curse dibaca dari screenshot
-// pemain di Discord resminya (24 sampai 27 Desember 2026). Hitungan kami sendiri disebut di teksnya.
+// pemain di Discord resminya (24 sampai 29 Desember 2026). Hitungan kami sendiri disebut di teksnya.
 // Tidak ditulis: teks trait farm Midas (tidak pernah terlihat), rumor pity Meme God di 50 roll, dan trait Bullseye (screenshot-nya buram).
 import { g, t } from "./meme-defense-gambar.mjs";
 
 export const trait = {
   judul: t("Panduan trait, stat, dan curse", "Trait, stat and curse guide"),
   ket: t(
-    "Teks trait yang paling dicari, kartu Meme God, nilai grade stat, dan peluang curse. Dibaca dari layar game di screenshot pemain, 24 sampai 27 Desember 2026.",
-    "The text of the most wanted traits, the Meme God cards, what stat grades are worth and the curse odds. Read from game screens in player screenshots, 24 to 27 December 2026.",
+    "Teks trait yang paling dicari, kartu Meme God, nilai grade stat, dan peluang curse. Dibaca dari layar game di screenshot pemain, 24 sampai 29 Desember 2026.",
+    "The text of the most wanted traits, the Meme God cards, what stat grades are worth and the curse odds. Read from game screens in player screenshots, 24 to 29 December 2026.",
   ),
   baris: [
     {
@@ -319,8 +319,8 @@ export const trait = {
     },
     {
       nama: "Cursed Finger",
-      id: "Dijual di raid shop seharga 150 koin raid, paling banyak 15 per restock. Layar curse juga menyebut raid, battle pass, dan quest sebagai sumbernya. Raid Cursed Beach Act 3 di Hard memberi sekitar 245 koin, jadi 15 Finger butuh kira-kira 10 kemenangan.",
-      en: "Sold in the raid shop for 150 raid coins, up to 15 per restock. The curse screen also names raids, the battle pass and quests as sources. Cursed Beach Act 3 on Hard pays about 245 coins, so 15 Fingers take roughly 10 wins.",
+      id: "Dijual di raid shop seharga 150 koin raid, paling banyak 15 per restock mingguan. Wiki di dalam game menulis dua sumber lain: 1 dari quest VIP, dan 20 dari 8 tier battle pass Season 1. Raid Cursed Beach Act 3 di Hard memberi sekitar 245 koin, jadi 15 Finger butuh kira-kira 10 kemenangan.",
+      en: "Sold in the raid shop for 150 raid coins, up to 15 per weekly restock. The in-game Wiki lists two other sources: 1 from a VIP quest, and 20 across 8 tiers of the Season 1 battle pass. Cursed Beach Act 3 on Hard pays about 245 coins, so 15 Fingers take roughly 10 wins.",
     },
     {
       nama: t("Menaikkan level unit", "Levelling your units"),

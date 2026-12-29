@@ -1,4 +1,4 @@
-// Gambar panduan Meme Defense: potongan screenshot pemain dari Discord resminya (26 dan 27 Desember 2026, tanpa chat, nama, atau
+// Gambar panduan Meme Defense: potongan screenshot pemain dari Discord resminya (26 sampai 29 Desember 2026, tanpa chat, nama, atau
 // User ID) dan gambar resmi developer. Lebar dan tinggi ditulis di sini supaya halaman tidak bergeser waktu gambarnya dimuat.
 // Unit yang memakai wajah orang asli tidak ditampilkan.
 const UKURAN = {
@@ -71,6 +71,13 @@ const UKURAN = {
   "duo-tournament": [618, 655],
   "stage-elements": [335, 122],
   "jupiter-team": [597, 159],
+  // Perbaruan 30 Desember, dari screenshot pemain 28 dan 29 Desember.
+  "tourney-rewards": [908, 632],
+  "tourney-stats": [912, 372],
+  "tourney-global": [909, 397],
+  "jupiter-orders": [652, 262],
+  "infinite-clash": [1078, 704],
+  "houselander-passive": [1027, 130],
 };
 export const t = (id, en) => ({ id, en });
 /** `penuh` = selebar kolom, untuk panel yang teksnya perlu terbaca. */

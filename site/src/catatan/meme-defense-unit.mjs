@@ -1,13 +1,13 @@
 // Halaman "Units & Evolutions" di panduan Meme Defense: satu bagian per unit. Teks passive, harga, dan angka di jendela unit dibaca dari
-// screenshot pemain di Discord resminya (24 sampai 27 Desember 2026); saran trait dan peran adalah kata pemain dan disebut begitu.
+// screenshot pemain di Discord resminya (24 sampai 29 Desember 2026); saran trait dan peran adalah kata pemain dan disebut begitu.
 // Tidak ditulis karena sumbernya bertentangan: harga pasang Butcher, arti persis bar tidur Lazybones ke boss (2x atau 4x).
 import { g, t } from "./meme-defense-gambar.mjs";
 
 export const unit = {
   judul: t("Panduan tiap unit", "Guide to every unit"),
   ket: t(
-    "Isi passive yang sudah terlihat, angka di dalam pertandingan, bahan evolusi, dan trait yang cocok untuk tiap unit. Angkanya dari screenshot pemain, 24 sampai 27 Desember 2026, jadi stat dan trait-nya milik mereka.",
-    "The passives seen so far, numbers from real matches, evolution materials and the traits that fit each unit. The numbers come from player screenshots, 24 to 27 December 2026, so the stats and traits are theirs.",
+    "Isi passive yang sudah terlihat, angka di dalam pertandingan, bahan evolusi, dan trait yang cocok untuk tiap unit. Angkanya dari screenshot pemain, 24 sampai 29 Desember 2026, jadi stat dan trait-nya milik mereka.",
+    "The passives seen so far, numbers from real matches, evolution materials and the traits that fit each unit. The numbers come from player screenshots, 24 to 29 December 2026, so the stats and traits are theirs.",
   ),
   baris: [
     {
@@ -289,7 +289,7 @@ export const unit = {
           "Level 50 without a trait at 7/7: 30.8K damage, 7.6 seconds SPA, 22 range. The total cost is 32.8K yen.",
         ],
       },
-      foto: [g("ultra-knight-passives", "Empat passive Ultra Knight (Titan)", "The four Ultra Knight (Titan) passives", true)],
+      foto: [g("ultra-knight-passives", "Empat passive Ultra Knight (Titan)", "The four Ultra Knight (Titan) passives", true), g("map-royal-clash", "Map Royal Clash, tempat Ultra Knight didapat. Screenshot resmi developer", "The Royal Clash map, where Ultra Knight drops. Official developer screenshot", true)],
     },
     {
       nama: "Doom (Supreme)",
@@ -300,14 +300,14 @@ export const unit = {
           "Forcefield: ledakan musuh Explosive dan NUKE yang mati di range-nya ditahan. Pasang dia di tempat musuh mati, bukan di dekat unitmu.",
           "Sorcery Arts: Green Flames membakar 50% damage-nya tiap 1 detik selama 5 detik, total 250%, dan musuh yang terbakar cuma memberi x0.25 damage ke base.",
           "Magical Essence: musuh di range-nya yang menerima damage Magical punya peluang 15% terkena Mana Fissure. Unit bertumpuk seperti Gowjo, CaseOh, Raga, dan Itaduro yang membunuh musuh itu mendapat +1 stack.",
-          "Ia tidak menahan stun di Cursed Beach. Sebagian pemain menyebutnya bug, sebagian bilang stun itu efek stage. Cuma Raga yang melewatinya.",
+          "Ia tidak menahan stun di Cursed Beach. Sebagian pemain menyebutnya bug, sebagian bilang stun itu efek stage. Raga kebal sesudah terkena sekali, dan sejak 27 Desember ada skill check untuk menghindarinya.",
           "Trait: Knight untuk support, atau Ether kalau kamu mengejar damage bakarnya. Pemain menyarankan tidak menghabiskan banyak Trait Shards di sini.",
         ],
         en: [
           "Forcefield: Explosive and NUKE enemies that die in his range do not explode. Place him where enemies die, not next to your units.",
           "Sorcery Arts: Green Flames burn for 50% of his damage every 1 second for 5 seconds, 250% in total, and burning enemies deal only x0.25 damage to the base.",
           "Magical Essence: enemies in his range that take Magical damage have a 15% chance to get Mana Fissure. A stacking unit such as Gowjo, CaseOh, Raga or Itaduro that kills one gets +1 stack.",
-          "He does not stop the Cursed Beach stun. Some players call that a bug, others say the stun is a stage effect. Only Raga gets past it.",
+          "He does not stop the Cursed Beach stun. Some players call that a bug, others say the stun is a stage effect. Raga is immune after the first one, and since 27 December there is a skill check to avoid it.",
           "Traits: Knight as a support, or Ether if you want the burn damage. Players advise against spending many Trait Shards here.",
         ],
       },
@@ -354,6 +354,8 @@ export const unit = {
       butir: {
         id: [
           "Butcher ada di 50,000 kill dan Shiny Butcher di 100,000. Tier sebelumnya memberi Gems, gold, dan Trait Shards.",
+          "Minipass-nya berakhir sekitar 12 Januari, menurut hitungan mundur di layar Events.",
+          "Bug: pada 29 Desember hitungan kill banyak pemain macet. Seorang pemain punya 55K kill di profil, tapi minipass-nya berhenti di 16K. Cek dulu angkanya naik sebelum farm lama.",
           "Sesudah evolusi, musuh kehilangan 35% damage-nya tiap detik selama 5 detik, kata pemain. Kebanyakan menyarankan Ether, tapi seorang pemilik tidak melihat perubahan pada bleed-nya.",
           "Seorang pemain mengira bleed juga menahan musuh yang memulihkan diri. Di Jupiter ia tidak berguna.",
           "Ia bagus di awal, tapi pemain menyarankan tidak menghabiskan banyak Trait Shards untuknya.",
@@ -361,6 +363,8 @@ export const unit = {
         ],
         en: [
           "Butcher sits at 50,000 kills and Shiny Butcher at 100,000. The tiers before them give Gems, gold and Trait Shards.",
+          "The minipass ends around 12 January, going by the timer on the Events screen.",
+          "Bug: on 29 December the kill count was stuck for many players. One had 55K kills on the profile while the minipass stopped at 16K. Check that the number goes up before a long farm.",
           "Players say that once he is evolved, enemies lose 35% of his damage every second for 5 seconds. Most recommend Ether, but one owner saw no change to the bleed.",
           "One player thinks bleed also counters enemies that regenerate. He is useless in Jupiter.",
           "He is good early on, but players advise against spending many Trait Shards on him.",
@@ -411,8 +415,8 @@ export const unit = {
     },
     {
       nama: "Pop King (Thriller)",
-      id: "Tester menaruhnya di tier S, tapi banyak pemain kecewa karena serangannya cuma keluar tiap 16-20 detik. Nilainya ada di buff dan yen:",
-      en: "Testers put him in tier S, but many players are let down because he attacks only every 16-20 seconds. His value is in buffs and yen:",
+      id: "Tester sekarang menaruhnya di tier A, dan banyak pemain kecewa karena serangannya cuma keluar tiap 16-20 detik. Nilainya ada di buff dan yen:",
+      en: "Testers now put him in tier A, and many players are let down because he attacks only every 16-20 seconds. His value is in buffs and yen:",
       butir: {
         id: [
           "Pop King: unit yang menyerang musuh yang baru ia serang mendapat Tempo selama 10 detik, yaitu -10% SPA dan +30% damage.",
@@ -478,17 +482,17 @@ export const unit = {
         id: [
           "c00lkid: Universal dari Meme Token, cuma 100 salinan. Di 9/9 milik seorang pemain: 368K damage, SPA 5.1 detik. Ia bilang unit ini tidak bisa dipakai di Meme Rift.",
           "Speed: Secret yang bergantian dengan Toju di banner. Tester menaruhnya di SS, sedangkan banyak pemain lebih memilih Toju, karena Toju punya True damage.",
-          "Homelander: hadiah peringkat turnamen, kata pemain.",
-          "Conqueror: hadiah leaderboard Meme Rift yang dibagikan di akhir season, kata pemain.",
+          "Houselander (pemain menyebutnya Homelander): untuk lima besar bracket di turnamen Solo. Passive-nya mengabaikan 50% resistance musuh, jadi ia tetap memberi damage ke musuh yang kebal Physical. Tester menaruhnya di tier A, tapi dua pemain menilainya lemah.",
+          "Conqueror: untuk Top 500 di Meme Rift, atau Top 50 untuk versi Shiny. Kata pemain, baru dibagikan di akhir season.",
         ],
         en: [
           "c00lkid: a Universal from the Meme Token, only 100 copies. One player's at 9/9: 368K damage, 5.1 seconds SPA. That player says he cannot be used in the Meme Rift.",
           "Speed: a Secret that takes turns with Toju on the banner. Testers put him in SS, while many players prefer Toju, who has True damage.",
-          "Homelander: a reward for tournament rank, according to players.",
-          "Conqueror: a Meme Rift leaderboard reward handed out at the end of the season, according to players.",
+          "Houselander (players call him Homelander): for the top five of a bracket in the Solo tournament. His passive ignores 50% of enemy resistance, so he still damages enemies that are immune to Physical. Testers put him in tier A, but two players call him weak.",
+          "Conqueror: for the Top 500 in the Meme Rift, or the Top 50 for the Shiny version. Players say it is only handed out when the season ends.",
         ],
       },
-      foto: [g("coolkid-window", "c00lkid di upgrade 9/9", "c00lkid at upgrade 9/9")],
+      foto: [g("houselander-passive", "Passive Houselander di Wiki: mengabaikan 50% resistance musuh", "The Houselander passive in the Wiki: ignores 50% of enemy resistance", true), g("coolkid-window", "c00lkid di upgrade 9/9", "c00lkid at upgrade 9/9")],
     },
     {
       nama: t("Sebelum menekan Evolve", "Before you press Evolve"),
