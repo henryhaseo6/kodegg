@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T12:51:38.425Z",
+ "updatedAt": "2026-12-29T13:06:46.395Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -6816,7 +6816,7 @@
   ],
   "mlbb": [
    {
-    "id": "1587436958991384629",
+    "id": "1587453632440176825",
     "waktu": "2026-12-29T11:35:18.687Z",
     "url": "https://discord.com/channels/342452785658331137/499431303482179584/1587433832184029336",
     "jenis": "update",
@@ -6911,6 +6911,20 @@
    }
   ],
   "moodeng-fruit": [
+   {
+    "id": "1587085299694819090",
+    "waktu": "2026-12-28T12:30:22.066Z",
+    "url": "https://www.roblox.com/events/1083052892377711241",
+    "jenis": "update",
+    "judul": {
+     "id": "Christmas Update: Power Wukong, Nightmare Dungeon, Weapon Forge",
+     "en": "Christmas Update: Wukong Power, Nightmare Dungeon, Weapon Forge"
+    },
+    "isi": {
+     "id": "Ada Wukong Island beserta boss-nya, Nightmare Dungeon (HP musuh 4x, drop 2x), Open Ocean, upgrade weapon hingga +10 di Weapon Forge, serta ganti nama dan gambar Clan.",
+     "en": "Adds Wukong Island and its boss, Nightmare Dungeon (4x enemy HP, 2x drops), Open Ocean, weapon upgrades up to +10 in Weapon Forge, and Clan renaming and pictures."
+    }
+   },
    {
     "id": "1585287288202880296",
     "waktu": "2026-12-23T13:25:42.721Z",
@@ -10543,6 +10557,22 @@
     }
    }
   ],
+  "spider-rising-spider-man": [
+   {
+    "id": "1585647075847062161",
+    "waktu": "2026-12-24T13:15:22.780Z",
+    "url": "https://www.roblox.com/events/1301141416898069133",
+    "jenis": "update",
+    "judul": {
+     "id": "Doomsday Update: Incursion Event, misi cerita dan suit baru",
+     "en": "Doomsday Update: Incursion Event, new story mission and suits"
+    },
+    "isi": {
+     "id": "Ada juga Suit Powers baru, Time Trials, Crimes yang dirombak, perombakan traversal, reward baru, New York bersalju, cuaca baru, peningkatan performa, dan perbaikan bug.",
+     "en": "Also includes new Suit Powers, Time Trials, reworked Crimes, a traversal overhaul, new rewards, a snow-covered New York, new weather, performance improvements and bug fixes."
+    }
+   }
+  ],
   "star-catchers-rng": [
    {
     "id": "1585084671669989652",
@@ -13723,7 +13753,6 @@
   }
  ],
  "dibaca": {
-  "1584193767857713298": "7626eea7974b",
   "1584200493545299994": "81853c9942a2",
   "1584207020855136335": "d8e762763a80",
   "1584207107081638103": "d790ef9c66b4",
@@ -13735,7 +13764,6 @@
   "1584228754648203367": "7401cb730aad",
   "1584238956760214485": "5bb86a721438",
   "1584239060636789089": "a19d09985034",
-  "1584193789336161006": "4b6f9ea3e45c",
   "1584239037014291498": "4ed5e665ab22",
   "1584254263960430004": "62c1c233220a",
   "1584254145991903301": "f0f7f2e878e3",
@@ -13756,7 +13784,6 @@
   "1584293245838426224": "07c3a801074f",
   "1584337228032205948": "f28edf482b34",
   "1584360662883238051": "3b8d54ceac60",
-  "1584193802716400682": "7fb8d97ecb33",
   "1584369828998129004": "922848cb797c",
   "1584246710967516491": "d358adbcd8ef",
   "1584394255844114507": "76e13e7bda80",
@@ -15385,7 +15412,13 @@
   "1587449948549681288": "99bd710973e0",
   "1587450388066467892": "295d1a113d1d",
   "1587450681479008377": "3c44e5839357",
-  "1587451198183706679": "a1feefaad3e2"
+  "1587451198183706679": "a1feefaad3e2",
+  "1587453632440176825": "f16536aa34ec",
+  "1587453632599556098": "5b4f5659b910",
+  "1587453631806832863": "3bb76e6df876",
+  "1585647075847062161": "f219fc2ad7fe",
+  "1587085299694819090": "827c7b7db42e",
+  "1587454385665867859": "35cca648651e"
  },
  "grupPada": [
   "2026-12-29T09:13:43.760Z",
