@@ -239,6 +239,10 @@ export const SERVER_RESMI = [
   // Skibidi Tower Defense (25 Des 2026): deskripsi server "The official discord server", 64 ribu anggota, #announcements menaut place
   // 15444929588 dan event resminya, jadwal Doomsday-nya cocok. Undangannya permanen (API undangan).
   { guildId: "1178626048821313586", game: "skibidi-tower-defense", platform: "roblox", server: "Skibidi Tower Defense", invite: "https://discord.gg/YaCnRPvBzH" },
+  // Mighty Omega (29 Des 2026): deskripsi server "The official discord server for the roleplaying fighting game Mighty Omega on Roblox",
+  // hampir 49 ribu anggota, dan kode di #codes sama dengan yang jalan di gamenya menurut situs pembanding sejak 2024. Undangannya nama
+  // tetap server itu (API undangan).
+  { guildId: "717443910598656121", game: "mighty-omega", platform: "roblox", server: "Mighty Omega", invite: "https://discord.gg/mightyomega" },
   // Doomsday Defense (25 Des 2026): kode, waktu update, dan nama event di #annoucements cocok dengan event resminya di Roblox (grup
   // Average Anime Tower Defense, 639876171), dan semua kode #codes jalan di gamenya menurut Den. Undangannya permanen (API undangan).
   { guildId: "1580292175906869372", game: "doomsday-defense", platform: "roblox", server: "Doomsday Defense", invite: "https://discord.gg/rKG6DBgQ8b" },
@@ -294,6 +298,10 @@ export const PETA_SERVER = new Map(SERVER_RESMI.map((s) => [s.guildId, s]));
  */
 const SHINOBI = "1572328438461890660", CHOP = "1576877261209206834", SNIPE = "1573670144268574863", BAI = "1578094177370243194", HALF = "1579919080624754788", ROLL = "1561382357146144938", WINGS = "1577257228296003614", GUFF = "1569721273779753062", JCAFFIE = "741281919135907991", PZA = "1575633135474057227", NEXUS = "1562633089761415239", PBL = "1515766175471112323", ZYNAPSE = "1531160030081191958", MEKANIK = "1491314257126756352"; // ID channel dari ekspor chat pemilik situs, 21 Des 2026
 export const KANAL_ASAL = {
+  "1194719452986617906": { guildId: "717443910598656121", nama: "codes" }, // Mighty Omega
+  "718627132175024171": { guildId: "717443910598656121", nama: "announcements" },
+  "828041876766195742": { guildId: "717443910598656121", nama: "sub-announcements" },
+  "718627654756204565": { guildId: "717443910598656121", nama: "updates" },
   "1579264971148234752": { guildId: "1563026875016544287", nama: "codes" }, // The Woods
   "1563044810145931364": { guildId: "1563026875016544287", nama: "announcements" },
   "1563044836703998003": { guildId: "1563026875016544287", nama: "updates" },
