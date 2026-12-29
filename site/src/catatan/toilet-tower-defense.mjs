@@ -3,7 +3,7 @@
 // daftar badge dan event resminya di Roblox (API publik, 24 sampai 26 Des 2026), serta potret unit dari situs resminya, toilettowerdefense.com.
 //
 // Nilai trading diisi "Value List Contributors" di server resmi, bukan developer: selalu tulis tanggalnya. Tabelnya memuat unit bernilai
-// tertinggi yang diperbarui 19–26 Des 2026; perbarui sekaligus dari #value-list-updates, jangan satu-satu. Pesan 26 Des 10.33 UTC sudah masuk.
+// tertinggi yang diperbarui 19–29 Des 2026; perbarui sekaligus dari #value-list-updates, jangan satu-satu. Pesan 29 Des 14.37 UTC sudah masuk.
 // Sengaja TIDAK ditulis: harga Robux, jumlah akun yang diblokir, nama staf, dan "New code: Rimzula. Use to feel sadness" (7 Des 2026,
 // ditulis seorang anggota tim, tanpa hadiah). Angka DPS dari situs resminya juga tidak dipakai: dari sebelum Rebalance Update.
 // Tak ada yang diuji di dalam game.
@@ -35,7 +35,7 @@ export default {
   },
   gambarMilik: "Telanthric Development",
   gambarAsal: t("dari event resminya di Roblox dan situs resminya", "comes from its official Roblox events and website"),
-  diperbarui: "2026-12-26T19:25:00Z",
+  diperbarui: "2026-12-29T15:23:00Z",
   ringkas: t(
     "Toilet Tower Defense adalah tower defense dari Telanthric di Roblox: pasang Cameraman, Speakerman, dan TV Man untuk menahan gelombang toilet. Update dan kode rutin kembali sejak November 2026, setelah sekitar 3 tahun tanpa kode. Kodenya memberi boost, biasanya 2x luck untuk summon.",
     "Toilet Tower Defense is a Roblox tower defense game by Telanthric: place Cameramen, Speakermen and TV Men to hold back waves of toilets. Regular updates and codes returned in November 2026 after about 3 years without codes. Codes give boosts, usually 2x luck for summons.",
@@ -101,8 +101,9 @@ export default {
         ["Titan Krampus", "400k–425k", tgl(26)],
         ["Titan Mafia Toilet", "350k", tgl(21)],
         ["Angelic Guardian", "300k–350k", tgl(21)],
-        ["Owner Cameraman", "250k–300k", tgl(26)],
-        ["Titan Clockmaker", "270k", tgl(23)],
+        ["Titan Clockmaker", "225k–235k", tgl(29)],
+        ["Large Forcefield Cameraman", "200k–215k", tgl(29)],
+        ["Owner Cameraman", "185k–200k", tgl(29)],
       ]),
       ikon,
     },
