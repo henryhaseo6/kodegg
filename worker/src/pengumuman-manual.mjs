@@ -70,6 +70,9 @@ export const PENGUMUMAN_MANUAL = [
   // Shinobi Origins — #codes 23 Des 2026. Pembaca otomatis mengambil dua kode lainnya, tapi melewatkan 80KDC di baris pertama.
   { game: "shinobi-origins", platform: "roblox", waktu: "2026-12-23T21:20:05Z", server: "Shinobi Origins #codes", url: "https://discord.com/channels/1572328438461890660/1572445218983383040/1585406671839170712", dariTeks: true,
     teks: "80KDC\n500KVISITS\n60KLIKES - Reset status and skill tree\n\n1 Day only.", kode: [{ code: "80KDC", endsAt: "2026-12-24T21:20:05Z" }] },
+  // #codes 28 Des 2026: "2 DAYS TO CLAIM" tak terbaca otomatis, jadi kodenya tayang tanpa tanggal berakhir. Jamnya sama persis dengan pesannya supaya entri ini yang dipakai.
+  { game: "shinobi-origins", platform: "roblox", waktu: "2026-12-28T23:10:25.143Z", server: "Shinobi Origins #codes", url: "https://discord.com/channels/1572328438461890660/1572445218983383040/1587246373873520652", dariTeks: true,
+    teks: "WE REACHED 20M VISITS! THANK YOU GUYS ❤️\n\n20MVISITS\n\n3 HOUR 2X DROP:\n\n2 DAYS TO CLAIM.\n\nNext Meta: 30MVISITS / 1MFAVORITES / 90KLIKES", kode: [{ code: "20MVISITS", reward: "3 HOUR 2X DROP", endsAt: "2026-12-30T23:10:25.143Z" }] },
   // Adopt Me! — #announcements, semua kode yang pernah diumumkan di sana (ekspor pemilik situs 20 Des 2026).
   // Batas waktunya ditulis "8PDT/11EDT/16BST" = 15:00 UTC. PROUDFROG: "until the Summer Event starts".
   { game: "adoptme", platform: "roblox", waktu: "2024-05-24T15:00:42Z", server: "Adopt Me! #announcements", url: "https://discord.com/channels/602275027802652673/602277125105385475/1243579437539393636", dariTeks: true,
