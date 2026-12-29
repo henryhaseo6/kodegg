@@ -4,16 +4,17 @@
   "roblox:shinobi-origins": {
    "nama": "Shinobi Origins",
    "slug": "shinobi-origins",
-   "pemain": 18804,
+   "pemain": 16738,
    "jenis": "baru",
    "sejak": "2026-12-29T02:48:56.301Z",
    "kode": [
     {
      "code": "20MVISITS",
      "reward": "3 HOUR 2X DROP",
+     "endsAt": "2026-12-30T23:10:25.143Z",
      "baru": true,
      "resmi": true,
-     "s": "40dae6717f",
+     "s": "7825eadcfe",
      "bukti": {
       "sumber": [],
       "resmi": [
@@ -105,80 +106,9 @@
      "code": "20MVISITS",
      "reward": "3 HOUR 2X DROP",
      "sejak": "2026-12-28T23:10:25.143Z",
+     "endsAt": "2026-12-30T23:10:25.143Z",
      "resmi": true,
      "date": "2026-12-28T23:10:25.143Z"
-    }
-   ]
-  },
-  "roblox:be-a-basketball-manager": {
-   "nama": "Be a Basketball Manager",
-   "slug": "be-a-basketball-manager",
-   "pemain": 2390,
-   "jenis": "susulan",
-   "sejak": "2026-12-29T02:48:56.301Z",
-   "kode": [
-    {
-     "code": "TIPOFF",
-     "reward": "Likely rewards: 1 Basic Pack",
-     "resmi": true,
-     "s": "35956ff44f",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "Likely rewards: 1 Basic Pack",
-      "resmi": [
-       {
-        "asal": "deskripsi game di Roblox",
-        "teks": "…the Blacktop Court to the Legends Pavilion.\n💰 TRADE - Buy and sell on the market, make offers for other coaches' players and hunt Icons in the Black Market.\n🏆 COMPETE - Daily quests, cups, leaderboards and exhibition games against your friends.\n\n🎁 Use code TIPOFF for a free reward!\n👍 Like and favorite the game for more updates!"
-       }
-      ]
-     }
-    },
-    {
-     "code": "BUZZERBEATER",
-     "reward": "Likely rewards: 1 Basic Pack",
-     "s": "fb65edc795",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "Likely rewards: 1 Basic Pack",
-      "resmi": []
-     }
-    },
-    {
-     "code": "MERRYXMAS",
-     "reward": null,
-     "s": "4046582f9a",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "resmi": []
-     }
-    },
-    {
-     "code": "WELCOME",
-     "reward": null,
-     "s": "405184efb6",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "resmi": []
-     }
-    },
-    {
-     "code": "HOOPS",
-     "reward": null,
-     "s": "09a012c24a",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "resmi": []
-     }
     }
    ]
   }
