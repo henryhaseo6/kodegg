@@ -49761,6 +49761,31 @@
    "pertama": 1785997647571,
    "terakhir": "2026-12-29",
    "awal": true
+  },
+  "small-town": {
+   "tulis": "small-town",
+   "pertama": 1798512462780,
+   "terakhir": "2026-12-29"
+  },
+  "upstate": {
+   "tulis": "upstate",
+   "pertama": 1798512462780,
+   "terakhir": "2026-12-29"
+  },
+  "custom-built": {
+   "tulis": "custom-built",
+   "pertama": 1798512462780,
+   "terakhir": "2026-12-29"
+  },
+  "furnish": {
+   "tulis": "furnish",
+   "pertama": 1798512462780,
+   "terakhir": "2026-12-29"
+  },
+  "dedicated": {
+   "tulis": "dedicated",
+   "pertama": 1798512462780,
+   "terakhir": "2026-12-29"
   }
  },
  "anime-final-quest": {
@@ -120022,6 +120047,84 @@
    "tulis": "CORAL",
    "pertama": 1798509974601,
    "terakhir": "2026-12-29"
+  }
+ },
+ "be-a-basketball-manager": {
+  "coach": {
+   "tulis": "coach",
+   "pertama": 1798512462780,
+   "terakhir": "2026-12-29"
+  },
+  "streetball": {
+   "tulis": "Streetball",
+   "pertama": 1798512462780,
+   "terakhir": "2026-12-29"
+  },
+  "courts": {
+   "tulis": "courts",
+   "pertama": 1798512462780,
+   "terakhir": "2026-12-29"
+  },
+  "forwards": {
+   "tulis": "forwards",
+   "pertama": 1798512462780,
+   "terakhir": "2026-12-29"
+  },
+  "centers": {
+   "tulis": "centers",
+   "pertama": 1798512462780,
+   "terakhir": "2026-12-29"
+  },
+  "formation": {
+   "tulis": "formation",
+   "pertama": 1798512462780,
+   "terakhir": "2026-12-29"
+  },
+  "synergy": {
+   "tulis": "synergy",
+   "pertama": 1798512462780,
+   "terakhir": "2026-12-29"
+  },
+  "finishing": {
+   "tulis": "finishing",
+   "pertama": 1798512462780,
+   "terakhir": "2026-12-29"
+  },
+  "defending": {
+   "tulis": "defending",
+   "pertama": 1798512462780,
+   "terakhir": "2026-12-29"
+  },
+  "tactics": {
+   "tulis": "tactics",
+   "pertama": 1798512462780,
+   "terakhir": "2026-12-29"
+  },
+  "blacktop": {
+   "tulis": "Blacktop",
+   "pertama": 1798512462780,
+   "terakhir": "2026-12-29"
+  },
+  "pavilion": {
+   "tulis": "Pavilion",
+   "pertama": 1798512462780,
+   "terakhir": "2026-12-29"
+  },
+  "coaches": {
+   "tulis": "coaches",
+   "pertama": 1798512462780,
+   "terakhir": "2026-12-29"
+  },
+  "exhibition": {
+   "tulis": "exhibition",
+   "pertama": 1798512462780,
+   "terakhir": "2026-12-29"
+  },
+  "tipoff": {
+   "tulis": "TIPOFF",
+   "pertama": 1798512462780,
+   "terakhir": "2026-12-29",
+   "sudahPunya": true
   }
  }
 }
