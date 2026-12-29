@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T11:41:29.468Z",
+ "updatedAt": "2026-12-29T11:51:52.568Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -6787,6 +6787,21 @@
    }
   ],
   "mlbb": [
+   {
+    "id": "1587436958991384629",
+    "waktu": "2026-12-29T11:35:18.687Z",
+    "url": "https://discord.com/channels/342452785658331137/499431303482179584/1587433832184029336",
+    "jenis": "update",
+    "judul": {
+     "id": "Skill Draft di Bang Bang Mode",
+     "en": "Skill Draft in Bang Bang Mode"
+    },
+    "isi": {
+     "id": "Skill Draft hadir di Bang Bang Mode pada 24 Desember, sehingga hero utamamu bisa memakai skill pilihanmu dan kamu bisa menyusun combo sendiri.",
+     "en": "Skill Draft comes to Bang Bang Mode on 24 December, letting your main hero use skills you pick so you can build your own combos."
+    },
+    "besar": true
+   },
    {
     "id": "1587149347877949440",
     "waktu": "2026-12-28T16:00:33.712Z",
@@ -15296,7 +15311,9 @@
   "1587430405018091613": "f9d11845d201",
   "1587432165027872820": "8b4a48a0d2b6",
   "1587433087543935092": "e9aa18b0da27",
-  "1587434876989210787": "a2f85ffe4d27"
+  "1587434876989210787": "a2f85ffe4d27",
+  "1587436958991384629": "f16536aa34ec",
+  "1587436990318641163": "5b4f5659b910"
  },
  "grupPada": [
   "2026-12-29T09:13:43.760Z",
