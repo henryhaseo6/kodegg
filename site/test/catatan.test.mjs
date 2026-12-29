@@ -1526,14 +1526,22 @@ test("tiap entri update tulisan sendiri punya daftar kode, walau kosong (halaman
   const { catatanTulis } = await import("../src/lib/catatan.mjs");
   for (const [id, c] of catatanTulis()) for (const u of c.update ?? []) assert.ok(Array.isArray(u.kode), `${id}: ${u.waktu}`);
 });
-test("Volleyball Legends: halaman IKASAMA lengkap, gambarnya benar, dan angkanya sama di dua bahasa", async () => {
+test("Volleyball Legends: 5 halaman topik lengkap, gambarnya benar, dan angkanya sama di dua bahasa", async () => {
   const { UKURAN } = await import("../src/catatan/voli-topik.mjs"), sharp = (await import("sharp")).default, c = catatanGame("volleyballlegends");
   const topik = c.angka.filter((x) => x.kelas), foto = c.angka.flatMap((a) => a.baris).flatMap((b) => b.foto ?? []);
-  assert.deepEqual(topik.map((x) => x.kelas.slug), ["ikasama"]);
+  assert.deepEqual(topik.map((x) => x.kelas.slug), ["ikasama", "spikers", "setters-blockers", "masteries", "spins-pity"]);
+  assert.deepEqual(topik.map((x) => x.baris.length >= 10), [true, true, true, true, true]);
+  // Tiap style di "Kemampuan khas" punya baris di halaman cara mainnya.
+  const khas = c.angka.find((a) => a.judul.en === "What each style can do").baris.filter((b) => b.kelas && b.kelas !== "ikasama");
+  for (const b of khas) assert.ok(topik.find((t) => t.kelas.slug === b.kelas).baris.some((x) => x.nama.startsWith?.(b.nama)), b.nama);
+  // Mastery: 13 style, masing-masing 5 level dengan 5 tantangan.
+  const mastery = topik[3].baris.filter((b) => b.langkah);
+  assert.equal(mastery.length, 13);
+  for (const b of mastery) for (const l of ["id", "en"]) { assert.equal(b.langkah[l].length, 5, b.nama); for (const x of b.langkah[l]) assert.equal(x.split(/(?:Tantangan|Challenges): /)[1].split(", ").length, 5, x); }
   assert.deepEqual([...new Set(foto.map((f) => f.src.split("/").at(-1).slice(0, -5)))].sort(), Object.keys(UKURAN).sort());
   for (const f of foto) { const m = await sharp(new URL(`../public${f.src}`, import.meta.url).pathname).metadata(); assert.deepEqual([m.width, m.height], [f.lebar, f.tinggi], f.src); }
   const jenis = (j) => topik[0].baris.filter((b) => typeof b.nama === "string" && b.nama.includes(`(${j},`)).length;
   assert.deepEqual([jenis("Trick"), jenis("Joker")], [5, 4]);
   const n = (s) => (s.replace(/\d\d[.:]\d\d (?:WIB|UTC)/g, "").match(/\d[\d.,]*\d|\d/g) ?? []).map((x) => x.replace(/[.,]/g, "")).sort().join(" ");
-  for (const b of topik[0].baris) for (const [id, en] of [[b.id, b.en], ...["butir", "langkah"].flatMap((k) => (b[k]?.id ?? []).map((x, i) => [x, b[k].en[i]]))]) assert.equal(n(id), n(en), id);
+  for (const b of topik.flatMap((t) => t.baris)) for (const [id, en] of [[b.id, b.en], ...["butir", "langkah"].flatMap((k) => (b[k]?.id ?? []).map((x, i) => [x, b[k].en[i]]))]) assert.equal(n(id), n(en), id);
 });
