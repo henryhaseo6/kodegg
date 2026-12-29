@@ -8512,6 +8512,120 @@
    "kode": [],
    "mati": [],
    "ragu": []
+  },
+  "1587518554024976568": {
+   "sidik": "f1bbd4eb52bf",
+   "versi": 2,
+   "waktu": "2026-12-29T17:21:43.385Z",
+   "kode": [],
+   "mati": [],
+   "ragu": []
+  },
+  "1587518597880610858": {
+   "sidik": "2a86739d019a",
+   "versi": 2,
+   "waktu": "2026-12-29T17:21:39.691Z",
+   "kode": [
+    "/CLAIM"
+   ],
+   "hadiah": {},
+   "mati": [],
+   "ragu": [],
+   "tinjau": {
+    "/claim": "kode"
+   }
+  },
+  "1587518636656955464": {
+   "sidik": "82ac628ec784",
+   "versi": 2,
+   "waktu": "2026-12-29T17:21:39.691Z",
+   "kode": [
+    "/CLAIM"
+   ],
+   "hadiah": {
+    "/claim": "Coal"
+   },
+   "mati": [],
+   "ragu": [],
+   "tinjau": {
+    "/claim": "kode"
+   }
+  },
+  "1587519665465458769": {
+   "sidik": "a67999d15f86",
+   "versi": 2,
+   "waktu": "2026-12-29T17:21:39.691Z",
+   "kode": [
+    "LIFE_CHANGING_MONEY"
+   ],
+   "hadiah": {},
+   "mati": [],
+   "ragu": [],
+   "tinjau": {
+    "life_changing_money": "kode"
+   }
+  },
+  "1587519705252368509": {
+   "sidik": "4f7ce8fa0949",
+   "versi": 2,
+   "waktu": "2026-12-29T17:21:39.691Z",
+   "kode": [
+    "/CLAIM",
+    "LIFE_CHANGING_MONEY"
+   ],
+   "hadiah": {
+    "/claim": "Coal",
+    "life_changing_money": "1 Yen"
+   },
+   "mati": [],
+   "ragu": [],
+   "tinjau": {
+    "/claim": "kode"
+   }
+  },
+  "1587519871590342721": {
+   "sidik": "febab4856f25",
+   "versi": 2,
+   "waktu": "2026-12-29T17:21:39.691Z",
+   "kode": [
+    "OK_FINE_REAL_SPINS"
+   ],
+   "hadiah": {
+    "ok_fine_real_spins": "25 style spins"
+   },
+   "mati": [],
+   "ragu": [],
+   "tinjau": {
+    "ok_fine_real_spins": "kode"
+   }
+  },
+  "1587520224914051208": {
+   "sidik": "034019d45946",
+   "versi": 2,
+   "waktu": "2026-12-29T17:21:39.691Z",
+   "kode": [
+    "/CLAIM",
+    "LIFE_CHANGING_MONEY",
+    "OK_FINE_REAL_SPINS"
+   ],
+   "hadiah": {
+    "/claim": "Coal",
+    "life_changing_money": "1 Yen",
+    "ok_fine_real_spins": "25 Style Spins"
+   },
+   "mati": [],
+   "ragu": [],
+   "tinjau": {
+    "/claim": "kode"
+   }
+  },
+  "1587520731544158383": {
+   "sidik": "6c26d5ac4af3",
+   "versi": 2,
+   "waktu": "2026-12-29T17:21:43.385Z",
+   "kode": [],
+   "mati": [],
+   "ragu": []
   }
  }
 }
