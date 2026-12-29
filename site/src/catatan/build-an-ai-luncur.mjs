@@ -1,6 +1,6 @@
 // Halaman "Launch & Landing" di panduan Build an AI: memuat cargo, papan LAUNCH, urutan terbang, landing pad, latihan
 // mendarat, booster, dan launch letters. Bahan: layar game di screenshot dan klip pemain dari #community-help Discord
-// resminya, 26 Desember 2026 (sesudah update Space Data Center). Yang cuma dari obrolan pemain disebut begitu.
+// resminya, 26 Desember 2026 (sesudah update Space Data Center), dan Bug Fix Update di #announcements, 29 Desember 2026. Yang cuma dari obrolan pemain disebut begitu.
 import { g, t } from "./build-an-ai-gambar.mjs";
 
 export const luncur = {
@@ -61,19 +61,21 @@ export const luncur = {
     },
     {
       nama: t("Kalau muatannya macet", "If loading gets stuck"),
-      id: "Biasanya roketnya sudah di pad padahal masih ada pallet yang direncanakan.",
-      en: "Usually the rocket is already on the pad while some pallets are still only planned.",
+      id: "Sejak Bug Fix Update (29 Desember), roket baru bisa keluar kalau pallet-nya sudah masuk.",
+      en: "Since the Bug Fix Update (29 December), the rocket can't roll out until its pallets are in.",
       butir: {
         id: [
-          "\"Loading finished\" merah: bawa roketnya masuk, lalu tunggu muatannya selesai atau tekan \"Take one off\" untuk pallet yang tidak perlu.",
-          "Tugas bertuliskan \"nil\" di daftar engineer adalah tugas memuat cargo. Itu hanya salah tulis, dan muatannya tetap jalan.",
+          "Roketmu sudah macet di pad? Bawa masuk lagi, dan muatannya akan selesai. Pallet yang tidak perlu bisa dilepas dengan \"Take one off\".",
+          "Daftar engineer sekarang menulis nama tiap tugas. Sebelumnya, tugas memuat cargo tertulis \"nil\".",
+          "Pallet yang menunggu dimuat tidak lagi menahan perbaikan dan tugas lain di belakangnya.",
           "Panah oranye di puncak roket yang berdiri di pad menyesatkan. Kamu tidak bisa memuat dari sana.",
           "Engineer diam saja? Masuk ulang atau coba private server. Ini membantu beberapa pemain, tapi tidak semuanya.",
           "Di HP, tombol ke pad bisa tidak terlihat. Seorang pemain menemukannya lewat bagian Static fire.",
         ],
         en: [
-          "\"Loading finished\" is red: bring the rocket in, then wait for loading to end or press \"Take one off\" for pallets you do not need.",
-          "A job called \"nil\" in the engineers' list is the cargo loading. It is only a wrong label, and loading carries on.",
+          "Is your rocket stuck on the pad? Bring it back in and it will finish loading. Press \"Take one off\" for pallets you do not need.",
+          "The engineers' list now shows what each job is. Before, the cargo loading was called \"nil\".",
+          "Pallets waiting to load no longer hold up repairs and other jobs behind them.",
           "The orange arrow at the top of a rocket on the pad is misleading. You cannot load from there.",
           "Engineers doing nothing? Rejoin or try a private server. It helped some players, but not everyone.",
           "On a phone the button to the pad may be missing. One player found it through the Static fire part.",
@@ -176,12 +178,12 @@ export const luncur = {
       en: "This is the pad your rocket leaves from, not the landing pad. While it is broken you cannot launch.",
       butir: {
         id: [
-          "Perbaiki di launch control, gedung kecil tempat kamu menjalankan static fire. Pakai komputer yang sama.",
-          "Di meja Arlo hanya ada perbaikan landing pad. Karena itu banyak pemain mencari di tempat yang salah.",
+          "Sejak Bug Fix Update (29 Desember), perbaikannya bisa dipesan langsung di papan Rocket Program. Panahnya juga menunjuk ke tempat untuk memesannya. Test stand yang rusak diperbaiki dengan cara yang sama.",
+          "Sebelum update itu, pemain memperbaikinya di launch control, gedung kecil tempat kamu menjalankan static fire, lewat komputer yang sama.",
         ],
         en: [
-          "Repair it at launch control, the small building where you run static fires. Use the same computer.",
-          "Arlo's table only offers the landing pad repair, which is why many players look in the wrong place.",
+          "Since the Bug Fix Update (29 December), you can order the repair right on the Rocket Program board. The arrow also points to a place where you can order it. A broken test stand is repaired the same way.",
+          "Before that update, players repaired it at launch control, the small building where you run static fires, on the same computer.",
         ],
       },
     },
@@ -193,12 +195,12 @@ export const luncur = {
         id: [
           "Pesan dari Arlo Quill di lantai 1 Desert Hall, tab Landing pad. Harganya $50B menurut seorang pemain.",
           "Kru 4 orang butuh kira-kira 60 menit, 8 orang 34 menit, 16 orang 20 menit, dan 32 orang 11 menit, menurut hitungan kami dari layarnya. Kru besar totalnya lebih mahal.",
-          "Landing pad rusak? Perbaikannya juga dipesan dari Arlo, meski tugas di layar mengarahkanmu ke tempat lain. Biayanya $10B dan 120 engineer-minutes. Sampai diperbaiki, booster tidak bisa mendarat.",
+          "Landing pad rusak? Pesan perbaikannya dari Arlo, atau di papan Rocket Program sejak Bug Fix Update. Biayanya $10B dan 120 engineer-minutes. Sampai diperbaiki, booster tidak bisa mendarat.",
         ],
         en: [
           "Order it from Arlo Quill on floor 1 of the Desert Hall, on the Landing pad tab. It costs $50B according to one player.",
           "A crew of 4 needs about 60 minutes, 8 about 34, 16 about 20 and 32 about 11, by our count from the screen. Bigger crews cost more in total.",
-          "Landing pad damaged? You order the repair from Arlo as well, even though the task on screen points elsewhere. It costs $10B and 120 engineer-minutes. Until then the booster cannot land.",
+          "Landing pad damaged? Order the repair from Arlo, or on the Rocket Program board since the Bug Fix Update. It costs $10B and 120 engineer-minutes. Until then the booster cannot land.",
         ],
       },
       foto: [g("landing-pad", "Tab Landing pad di meja Arlo. Pad ini sudah 7% jadi, jadi waktunya sisa waktu", "The Landing pad tab at Arlo's table. This pad is already 7% done, so the times are what is left", true), g("pad-repair", "Landing pad rusak: perbaikannya $10B", "A damaged landing pad: the repair costs $10B")],

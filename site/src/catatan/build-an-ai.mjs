@@ -8,7 +8,7 @@
 // Sengaja TIDAK ditulis: harga Robux, Cash Pack, dan obrolan pribadi pemain. Tak ada yang diuji di dalam game.
 //
 // 26 Des 2026 (malam UTC): halaman per topik (build-an-ai-{santa,awal,gurun,latih,roket,luncur,station}.mjs) dari screenshot dan klip pemain di
-// #community-help, ekspor pemilik situs (28 Des 2026: 9.962 pesan lagi, 27-28 Des). Mekanismenya sama dengan halaman per class Grimwilds, dengan `kelas.topik`.
+// #community-help, ekspor pemilik situs (28 Des 2026: 9.962 pesan lagi, 27-28 Des). Bug Fix Update = #announcements, 29 Des 2026 03.13 UTC. Mekanismenya sama dengan halaman per class Grimwilds, dengan `kelas.topik`.
 import { t } from "./build-an-ai-gambar.mjs";
 import { awal } from "./build-an-ai-awal.mjs";
 import { gurun } from "./build-an-ai-gurun.mjs";
@@ -36,9 +36,12 @@ export default {
       "From your first PC to the Desert Hall, how to get an A grade, build the rocket and set up your Space Data Center.",
     ),
   },
-  diperbarui: "2026-12-28T05:54:00Z",
+  diperbarui: "2026-12-29T05:22:00Z",
   // Penjelasan di "Riwayat perubahan" (lib/log-panduan.mjs); waktu = diperbarui editannya.
   revisi: [
+    { waktu: "2026-12-29T05:22:00Z", di: ["launch"], id: "Dibetulkan: sejak Bug Fix Update, perbaikan launch pad dan landing pad bisa dipesan di papan Rocket Program, dan daftar engineer tidak lagi menulis \"nil\".", en: "Corrected: since the Bug Fix Update you can order launch pad and landing pad repairs on the Rocket Program board, and the engineers' list no longer says \"nil\"." },
+    { waktu: "2026-12-29T05:22:00Z", di: ["desert-hall"], id: "Ditambah: Bug Fix Update memperbaiki technician, cabler, dan pelamar baru yang freeze.", en: "Added: the Bug Fix Update fixed technicians, cablers and new applicants freezing." },
+    { waktu: "2026-12-29T05:22:00Z", di: ["space-station"], id: "Dibetulkan: menurut developer, crew capsule sekarang menahanmu di dalam sampai tiba, juga di server yang ramai.", en: "Corrected: the developers say the crew capsule now keeps you on board until you arrive, even on busy servers." },
     { waktu: "2026-12-28T05:54:00Z", di: ["launch"], id: "Ditambah: cara memperbaiki launch pad yang rusak, dan cara mendapat angka booster 99.", en: "Added: how to repair a broken launch pad, and how to get the booster number to 99." },
     { waktu: "2026-12-28T05:54:00Z", di: ["space-station"], id: "Ditambah: hasil Galaxy Brain (Gen 11) dan tanda di station penuh yang tidak perlu dikhawatirkan. Ditambah juga: pendapatan station penuh.", en: "Added: the Galaxy Brain (Gen 11) result and the signs on a full station you can ignore. Also added: what a full station earns." },
     { waktu: "2026-12-28T05:54:00Z", di: ["santas-workshop"], id: "Dibetulkan: papan acaranya sekarang menulis LAST PUSH mulai 5 Januari, bukan EXTRA ELVES. Ditambah: Corbel E8 Gingerbread.", en: "Corrected: the event board now lists LAST PUSH from 5 January instead of EXTRA ELVES. Added: the Corbel E8 Gingerbread." },
