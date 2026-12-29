@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T20:41:33.124Z",
+ "updatedAt": "2026-12-29T21:15:23.481Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -1735,6 +1735,20 @@
    }
   ],
   "beyond-nen": [
+   {
+    "id": "1587564674953403531",
+    "waktu": "2026-12-29T20:15:14.034Z",
+    "url": "https://www.roblox.com/events/1199828369728995956",
+    "jenis": "update",
+    "judul": {
+     "id": "BUNGEE GUM dan konten musim dingin",
+     "en": "BUNGEE GUM and new winter content"
+    },
+    "isi": {
+     "id": "WINTER EVENT hadir bersama BUNGEE GUM, senjata baru, serta lokasi, NPC, boss, raid, outfit, dan aksesori bertema musim dingin yang baru.",
+     "en": "WINTER EVENT arrives with BUNGEE GUM, new weapons, and new winter locations, NPCs, bosses, raids, outfits, and accessories."
+    }
+   },
    {
     "id": "1581828138622042313",
     "waktu": "2026-12-14T00:20:17.193Z",
@@ -13123,6 +13137,22 @@
     }
    }
   ],
+  "tukang-parkir-simulator": [
+   {
+    "id": "1587470349753604470",
+    "waktu": "2026-12-29T14:00:25.154Z",
+    "url": "https://www.roblox.com/events/4633245363139117708",
+    "jenis": "update",
+    "judul": {
+     "id": "Race World, modifikasi tambahan, dan perbaikan bug",
+     "en": "Race World, more modifications, and bug fixes"
+    },
+    "isi": {
+     "id": "Update Admin Abuse + Race World membawa Race World, lebih banyak modifikasi, serta perbaikan bug.",
+     "en": "The Admin Abuse + Race World update brings Race World, more modifications, and bug fixing."
+    }
+   }
+  ],
   "twilight-daycare": [
    {
     "id": "1585250711984296216",
@@ -14106,44 +14136,6 @@
   ]
  },
  "kodeNyasar": [
-  {
-   "id": "1587561090999569633",
-   "waktu": "2026-12-29T20:00:59.553Z",
-   "game": "decorate-a-cake",
-   "platform": "roblox",
-   "server": "Decorate a Cake (event Roblox)",
-   "url": "https://www.roblox.com/events/3647139256316592737",
-   "situs": true,
-   "event": true,
-   "cuplikan": "GOODBYE CHRISTMAS! Say bye to Santa Claus 🎁 Open a gift that Santa left for you 🦌 Say goodbye to the reindeer 🥕 Feed Rudolph for a surprise 🎟️ Code RUDOLPH",
-   "kode": [],
-   "kandidat": [],
-   "ragu": [
-    {
-     "code": "RUDOLPH",
-     "alasan": "tertulis di event resmi gamenya di Roblox, belum ada di daftar kode kita"
-    }
-   ]
-  },
-  {
-   "id": "1587383494261266686",
-   "waktu": "2026-12-29T08:15:17.191Z",
-   "game": "build-a-muay-thai-gym",
-   "platform": "roblox",
-   "server": "Build a Muay Thai Gym (event Roblox)",
-   "url": "https://www.roblox.com/events/4376836102525420085",
-   "situs": true,
-   "event": true,
-   "cuplikan": "New Year UPDATE! ฟรี ของขวัญ 3 ชิ้น! ⚡ มาแล้ววันนี้ • ประตูฟ้าแรงก์ S 5 ด่านใหม่ ปิดท้ายด้วยรามสูร เจ้าแห่งสายฟ้า • ต้นกล้วยเมขลา ปลดล็อกเมื่อโค่นมัจจุราช • นักชกใหม่ 3 คน: พิรุณ, อรชุน และเมขลา 🎆 เตะส่งปีเก่า 31 ธ.ค. – 3 ม.ค. (เวลาไทย) • พลุทุกชั่วโมง พร้อมโชค x2 ฟรี 10 นาที • นับถอยหลังข้ามปีด้วย",
-   "kode": [],
-   "kandidat": [],
-   "ragu": [
-    {
-     "code": "NEWYEARMUAY2027",
-     "alasan": "tertulis di event resmi gamenya di Roblox, belum ada di daftar kode kita"
-    }
-   ]
-  },
   {
    "id": "1586366775288082459",
    "waktu": "2026-12-26T12:55:12.498Z",
@@ -15866,7 +15858,9 @@
   "1587562870072148079": "56ddb1b49f7c",
   "1587561926886428876": "ba9f4e098eb1",
   "1587563505312071824": "b365bfbf41c4",
-  "1587569556375871531": "fd132edb06fa"
+  "1587569556375871531": "fd132edb06fa",
+  "1587470349753604470": "eee77e1cecad",
+  "1587564674953403531": "87b12599077c"
  },
  "grupPada": [
   "2026-12-29T09:13:43.760Z",
