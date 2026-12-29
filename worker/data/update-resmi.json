@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T16:06:51.540Z",
+ "updatedAt": "2026-12-29T16:11:39.123Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -12238,6 +12238,21 @@
   ],
   "tlon": [
    {
+    "id": "1587501306019582024",
+    "waktu": "2026-12-29T16:00:17.257Z",
+    "url": "https://discord.com/channels/961211379472293908/961501958223577178/1587500515619770459",
+    "jenis": "event",
+    "sampai": "2027-01-04",
+    "judul": {
+     "id": "Mount: Black Tortoise",
+     "en": "Mount: Black Tortoise"
+    },
+    "isi": {
+     "id": "Event Mount: Black Tortoise kembali dari 26 Desember 2026 pukul 00:00 sampai 4 Januari 2027 pukul 23:59 (waktu server). Event tidak berlaku untuk semua server.",
+     "en": "The Mount: Black Tortoise event is back from 26 December 2026 at 00:00 until 4 January 2027 at 23:59 (server time). The event does not apply to all servers."
+    }
+   },
+   {
     "id": "1587303977819701511",
     "waktu": "2026-12-29T02:00:05.430Z",
     "url": "https://discord.com/channels/961211379472293908/961485134010408980/1587289073091874837",
@@ -15578,7 +15593,9 @@
   "1587492762545295524": "4c83504477bf",
   "1587498127978537122": "7ffc68ac9b4e",
   "1587500443239065916": "70c2d999a015",
-  "1586458590922384338": "4b3ba91ffd90"
+  "1586458590922384338": "4b3ba91ffd90",
+  "1587501252848123905": "085417a1d806",
+  "1587501306019582024": "ddeff5ae63af"
  },
  "grupPada": [
   "2026-12-29T09:13:43.760Z",
