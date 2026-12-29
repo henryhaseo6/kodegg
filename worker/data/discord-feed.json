@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T06:01:19.830Z",
+ "updatedAt": "2026-12-29T07:01:11.223Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -33,56 +33,17 @@
   "1583710403215630387": "1587295398425403520",
   "1583839939781599292": "1587168995088539821",
   "1584088213268594859": "1587267774734925869",
-  "1584114733475438642": "1587336767781216356",
+  "1584114733475438642": "1587354900289949729",
   "1584467313623699549": "1586294402022641778",
   "1584487925129805874": "1587323239187751003",
   "1584636479571886150": "1587324707382763633",
-  "1584951581517021235": "1587293787665862878",
+  "1584951581517021235": "1587361064100692120",
   "1585613661584494734": "1586243970198016052",
   "1585708586577952921": "1587020476079669250",
   "1586003492919709857": "1587041806720311400",
   "1587042077743775836": "1587310284719136879"
  },
  "pesan": [
-  {
-   "id": "1585365511183663315",
-   "waktu": "2026-12-23T18:36:32.533000+00:00",
-   "game": "ragdoll-soccer",
-   "platform": "roblox",
-   "server": "Ragdoll Soccer",
-   "url": "https://discord.com/channels/1567118206815051927/1567261147118440499/1585354531015753830",
-   "channelAsal": "Ragdoll Soccer #📣〡sub-announcements",
-   "kode": [],
-   "kandidat": [],
-   "cuplikan": "just published a mini update making slide tackles have slightly smaller and fairer hitboxes, if you have any clips of you still getting tripped from a different continent pls make a post in <#1568335494939414589> and @ me"
-  },
-  {
-   "id": "1585388649946554451",
-   "waktu": "2026-12-23T20:08:29.244000+00:00",
-   "game": "afka",
-   "platform": "mobile",
-   "server": "AFK Arena",
-   "url": "https://discord.com/channels/441477431501783060/551555695305293868/1585383352813355119",
-   "channelAsal": "AFK Arena #classic-updates",
-   "kode": [],
-   "kandidat": [],
-   "cuplikan": "## \"Born of his own will, not the gods' command.\" Meet our newest Celestial hero: Singnis – Fatebender! ✨ A Support who bends possibility itself, Singnis reshapes the battlefield by splitting outcomes apart and turning them against enemies, while protecting allies from the fallou"
-  },
-  {
-   "id": "1585391818957262952",
-   "waktu": "2026-12-23T19:00:55.251Z",
-   "game": "ability-craft",
-   "platform": "roblox",
-   "server": "Ability Craft",
-   "url": "https://discord.com/channels/1574625832016678944/1579629444715515935/1585371646267760803",
-   "channelAsal": "Ability Craft #server-announcements",
-   "kode": [],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "Basically, please submit your evidence as an MP4 file so we can more easily review footage and take appropriate actions <:happiness:1582679719298736138>",
-   "ai": true
-  },
   {
    "id": "1585391900544729220",
    "waktu": "2026-12-23T20:07:26.359Z",
@@ -16539,6 +16500,49 @@
    "kandidat": [],
    "cuplikan": "<@&1579072161619116207> More sneak peaks soon :D",
    "ai": true
+  },
+  {
+   "id": "1587354848360267877",
+   "waktu": "2026-12-29T05:57:02.629Z",
+   "game": "evade",
+   "platform": "roblox",
+   "server": "Evade",
+   "url": "https://discord.com/channels/796246474589470761/1352060296583184525/1587348704346513469",
+   "channelAsal": "Evade #change-log",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "(New servers only) - New item menu across the shop, events, missions and inventory (frame no longer covering your previews) - Fixed not being able to inspect gifting rewards - Minor UI alterations for mobile devices - Fixed the gifting list not updating after you gift someone - F",
+   "ai": true
+  },
+  {
+   "id": "1587354900289949729",
+   "waktu": "2026-12-29T06:04:08.932Z",
+   "game": "gov",
+   "platform": "mobile",
+   "server": "NIKKE",
+   "url": "https://discord.com/channels/946719263866101821/946719766758973460/1587350492390891717",
+   "channelAsal": "NIKKE #game-news",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "https://twitter.com/NIKKE_en/status/2137791689574261091 【NIKKE Bunny-Themed Creator Contest Results】 The winners of the NIKKE Bunny-Themed Creator Contest have been announced 📣 Thank you to all Commanders for your amazing submissions! Come check out the winning entries from our ",
+   "ai": true,
+   "dihapus": true
+  },
+  {
+   "id": "1587361064100692120",
+   "waktu": "2026-12-29T06:46:09.424000+00:00",
+   "game": "gov",
+   "platform": "mobile",
+   "server": "NIKKE",
+   "url": "https://discord.com/channels/946719263866101821/946719766758973460/1587350492390891717",
+   "channelAsal": "NIKKE #game-news",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "https://twitter.com/NIKKE_en/status/2137791689574261091 【NIKKE Bunny-Themed Creator Contest Results】 The winners of the NIKKE Bunny-Themed Creator Contest have been announced 📣 Thank you to all Commanders for your amazing submissions! Come check out the winning entries from our "
   }
  ]
 }

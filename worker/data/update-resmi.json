@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T06:31:41.214Z",
+ "updatedAt": "2026-12-29T07:07:13.210Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -4058,6 +4058,23 @@
     "isi": {
      "id": "Eagle Nation mendapat tampilan baru, termasuk dealership, customization shop, quest menu, clan screens, dan riding screen yang baru.",
      "en": "Eagle Nation is getting a new look, including a new dealership, customization shop, quest menu, clan screens and riding screen."
+    }
+   }
+  ],
+  "eat-1-million-cookies": [
+   {
+    "id": "1586050988757558299",
+    "waktu": "2026-12-25T16:00:23.122Z",
+    "url": "https://www.roblox.com/events/1237325409656373841",
+    "jenis": "event",
+    "sampai": "2027-01-02",
+    "judul": {
+     "id": "Christmas Events: Santa hilang dan ada Void Class baru",
+     "en": "Christmas Events: Santa is missing and a new Void Class"
+    },
+    "isi": {
+     "id": "Christmas Events berakhir 2 Januari, dan Chapter 2 hadir pada 2 Januari. Cari Santa dengan bicara kepada elves di spawn. Ada juga Void Class baru dan 3X Admin Hours dengan hitung mundur di dalam game.",
+     "en": "Christmas Events end on 2 January, and Chapter 2 arrives on 2 January. Find Santa by talking to the elves in spawn. There is also a new Void Class and 3X Admin Hours with a live countdown in-game."
     }
    }
   ],
@@ -8801,6 +8818,22 @@
     }
    }
   ],
+  "ragdoll-restaurant": [
+   {
+    "id": "1585416713011611334",
+    "waktu": "2026-12-23T22:00:00.000Z",
+    "url": "https://www.roblox.com/events/1535678858217521761",
+    "jenis": "update",
+    "judul": {
+     "id": "UPDATE #4 tambahkan item medis dan CPR",
+     "en": "UPDATE #4 adds medical items and CPR"
+    },
+    "isi": {
+     "id": "Pemain bisa mengobati ragdolls yang terluka, memakai bandages dan defibrillator, serta menyadarkan NPCs yang pingsan.",
+     "en": "Players can patch up hurt ragdolls, use bandages and a defibrillator, and bring knocked out NPCs back to life."
+    }
+   }
+  ],
   "ragdoll-soccer": [
    {
     "id": "1586398239320957636",
@@ -11511,6 +11544,22 @@
     }
    }
   ],
+  "throw-powers-for-superheroes": [
+   {
+    "id": "1586066001769582980",
+    "waktu": "2026-12-25T17:00:02.503Z",
+    "url": "https://www.roblox.com/events/1289485887664685708",
+    "jenis": "update",
+    "judul": {
+     "id": "Event DOOMSDAY hadir bersama area dan karakter baru",
+     "en": "DOOMSDAY event arrives with a new area and new characters"
+    },
+    "isi": {
+     "id": "Update ini juga membawa perbaikan bug dan perubahan QOL.",
+     "en": "The update also includes bug fixes and QOL changes."
+    }
+   }
+  ],
   "tiny-skies": [
    {
     "id": "1584578713789095028",
@@ -11928,6 +11977,21 @@
    }
   ],
   "tower-defense-simulator": [
+   {
+    "id": "1586066070300064520",
+    "waktu": "2026-12-25T17:00:18.842Z",
+    "url": "https://www.roblox.com/events/457034238334730898",
+    "jenis": "event",
+    "sampai": "2026-12-25",
+    "judul": {
+     "id": "Bagian kedua event Christmas bawa battlepass dan crate baru",
+     "en": "Christmas event part two brings a new battlepass and crate"
+    },
+    "isi": {
+     "id": "Hadir 25 Desember dengan holiday battlepass, crate, musik, serta musuh baru dan lama. Pemain akan melawan Gingerbread men, nutcrackers, dan musuh robot di desa Christmas.",
+     "en": "Arriving December 25 with a holiday battlepass, crate, music, and new and returning enemies. Players will battle Gingerbread men, nutcrackers and a robotic foe in a Christmas village."
+    }
+   },
    {
     "id": "1583529355241250742",
     "waktu": "2026-12-18T17:00:18.842Z",
@@ -13206,15 +13270,6 @@
   }
  ],
  "dibaca": {
-  "1584086046633893933": "fc7f05334cb3",
-  "1584083402863280240": "e8ea5f34e54b",
-  "1584083404268240906": "4fea6d9eee95",
-  "1584083403861397577": "a6515b955eff",
-  "1584093692879183914": "d7d685633a49",
-  "1584101302240026647": "6537cce99a4e",
-  "1584092955977978012": "e4ffa7d4cef6",
-  "1584092957857030194": "c0fe865db2bf",
-  "1584103277430198656": "ccc3a6329743",
   "1584115472972910622": "8147aa82f63f",
   "1584116247854055445": "fa54da1e9b22",
   "1584115360360038531": "7ceac4fa523c",
@@ -14845,7 +14900,16 @@
   "1587336767781216356": "908f15d23375",
   "1587336114379686120": "333387da0e3d",
   "1587354848360267877": "8dcfd0bec81c",
-  "1587354900289949729": "cd53247aee94"
+  "1587354900289949729": "cd53247aee94",
+  "1587361064100692120": "cd53247aee94",
+  "1586443478631329740": "31d129a13f36",
+  "1585341255435941594": "891fa135dfcc",
+  "1586066070300064520": "21e346c18424",
+  "1586066001769582980": "b4ef59811cc6",
+  "1585416713011611334": "39ec4c7ae75d",
+  "1586050988757558299": "e11d1c4cefac",
+  "1585779128567908508": "1431be610187",
+  "1585341342497534920": "b145e64e3021"
  },
  "grupPada": [
   "2026-12-28T08:28:39.491Z",
