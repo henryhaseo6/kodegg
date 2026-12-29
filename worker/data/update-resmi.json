@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T09:21:48.661Z",
+ "updatedAt": "2026-12-29T09:31:31.350Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -5038,6 +5038,21 @@
    }
   ],
   "gov": [
+   {
+    "id": "1587400706862620843",
+    "waktu": "2026-12-29T09:01:09.360Z",
+    "url": "https://discord.com/channels/946719263866101821/946719766758973460/1587395037694664838",
+    "jenis": "event",
+    "sampai": "2027-01-22",
+    "judul": {
+     "id": "Kostum Goddess of Victory untuk Dorothy: Goddess",
+     "en": "Goddess of Victory costume for Dorothy: Goddess"
+    },
+    "isi": {
+     "id": "Kostum limited baru Dorothy: Goddess, Goddess of Victory, bisa didapat dari Costume Gacha. Periodenya 1 Januari 2027 pukul 00:00 sampai 22 Januari 2027 pukul 04:59 (UTC+9).",
+     "en": "Dorothy: Goddess's new limited costume, Goddess of Victory, can be obtained from the Costume Gacha. The period runs from 1 January 2027 at 00:00 to 22 January 2027 at 04:59 (UTC+9)."
+    }
+   },
    {
     "id": "1587293580295278796",
     "waktu": "2026-12-29T02:00:08.572Z",
@@ -15126,7 +15141,11 @@
   "1586089678946892725": "c422eb0f4cb8",
   "1585367888226406660": "04eeddb7b8d2",
   "1587400024533377065": "8eb8c4679dec",
-  "1587399868010201169": "22174d066c91"
+  "1587399868010201169": "22174d066c91",
+  "1587400525358432389": "1eddb643c015",
+  "1587400706862620843": "f536d49cb59e",
+  "1587400498527469724": "1686f321ce53",
+  "1587400497747460119": "d95b733a9128"
  },
  "grupPada": [
   "2026-12-29T09:13:43.760Z",
