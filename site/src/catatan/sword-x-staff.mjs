@@ -129,7 +129,7 @@ export default {
       "PC rewards, how to prepare for a new season, set bonuses, dungeon drop rates, class builds and the weekly schedule.",
     ),
   },
-  diperbarui: "2026-12-24T19:09:00Z",
+  diperbarui: "2026-12-29T15:23:00Z",
   gambarAtas: { src: "/assets/catatan/sword-x-staff-atas.webp", besar: "/assets/catatan/sword-x-staff-atas-1200.webp", lebar: 768, tinggi: 432 },
   gambarMilik: "Boltray",
   gambarAsal: t("dari pengumuman di Discord resminya", "comes from announcements on its official Discord"),
@@ -139,14 +139,9 @@ export default {
   ),
   mendatang: [
     {
-      sampai: "2026-12-29T05:00:00Z",
-      id: ["Pakai OPHELIA sebelum 29 Desember", "Kode minggu ini berakhir pukul 12.00 WIB. Kalau polanya tetap, kode berikutnya datang di hari yang sama."],
-      en: ["Use OPHELIA before 29 December", "This week's code ends at 05:00 UTC. If the pattern holds, the next one arrives on the same day."],
-    },
-    {
-      sampai: "2026-12-29T12:59:00Z",
-      id: ["Login di PC sebelum 29 Desember", "Hadiahnya Stellatie ×5, Bond Trinket ×2, dan Dawnium ×200 per karakter, sampai pukul 19.59 WIB. Kirimannya sekali sehari, jadi tidak langsung masuk."],
-      en: ["Log in on PC before 29 December", "You get Stellatie ×5, Bond Trinket ×2 and Dawnium ×200 per character, until 12:59 UTC. Rewards go out once a day, so they don't arrive right away."],
+      sampai: "2027-01-05T05:00:00Z",
+      id: ["Pakai kode CHRISTMAS sebelum 5 Januari", "Kode minggu ini berakhir pukul 12.00 WIB. Pengumumannya tidak menyebut isi hadiahnya. Kalau polanya tetap, kode berikutnya datang di hari yang sama."],
+      en: ["Use the CHRISTMAS code before 5 January", "This week's code ends at 05:00 UTC. The announcement doesn't say what it gives. If the pattern holds, the next one arrives on the same day."],
     },
   ],
   ejaan: [],
@@ -206,9 +201,9 @@ export default {
   angka: [
     {
       judul: t("Hadiah versi PC", "PC client rewards"),
-      ket: t("Dari FAQ resmi. Totalnya 490 Dawnium kalau semuanya diambil.", "From the official FAQ. It adds up to 490 Dawnium if you claim everything."),
+      ket: t("Dari FAQ resmi. Hadiah login pertama sudah berakhir 29 Desember.", "From the official FAQ. The first login reward ended on 29 December."),
       baris: [
-        b(["Login pertama di PC", "First login on PC"], "Stellatie ×5, Bond Trinket ×2, dan Dawnium ×200. Berlaku 23 Desember sampai 29 Desember, sekali per karakter.", "Stellatie ×5, Bond Trinket ×2 and Dawnium ×200. Runs from 23 December to 29 December, once per character."),
+        b(["Login pertama di PC", "First login on PC"], "Stellatie ×5, Bond Trinket ×2, dan Dawnium ×200. Sudah berakhir. Berlaku 23 Desember sampai 29 Desember, sekali per karakter.", "Stellatie ×5, Bond Trinket ×2 and Dawnium ×200. This has ended. It ran from 23 December to 29 December, once per character."),
         b(["Mail di hari rilis", "Launch day mail"], "Dawnium ×200, diambil dari mailbox di dalam game.", "Dawnium ×200, claimed from the in-game mailbox."),
         b(["Kode SXSSEEYOUONPC", "Code SXSSEEYOUONPC"], "Rare Auroral Badge ×20, Epic Auroral Badge ×10, dan Dawnium ×90. Bisa dipakai pemain HP juga, dan pengumumannya tidak menyebut kapan berakhir.", "Rare Auroral Badge ×20, Epic Auroral Badge ×10 and Dawnium ×90. Phone players can use it too, and the announcement gives no end date."),
         b(["Survei versi PC", "PC client survey"], "Stellatie ×2 setelah mengisi surveinya.", "Stellatie ×2 for filling in the survey."),
@@ -339,10 +334,10 @@ export default {
     {
       soal: "kode",
       judul: t("Kapan kode baru biasanya keluar", "When new codes usually come out"),
-      ket: t("Dari 45 kode resmi yang kami catat sejak Oktober 2025. Ini pola yang sudah lewat, bukan janji developer.", "Based on the 45 official codes we have on record since October 2025. This is a past pattern, not a promise from the developer."),
+      ket: t("Dari 46 kode resmi yang kami catat sejak Oktober 2025. Ini pola yang sudah lewat, bukan janji developer.", "Based on the 46 official codes we have on record since October 2025. This is a past pattern, not a promise from the developer."),
       baris: [
         b(["Hampir tiap Selasa", "Most Tuesdays"], "Sejak 30 Juni, kode mingguan datang antara pukul 14.00 dan 23.00 WIB, dan mati hari Selasa berikutnya pukul 12.00 WIB.", "Since 30 June, a weekly code has come out between 07:00 and 16:00 UTC, and it dies the next Tuesday at 05:00 UTC."),
-        b(["Nama kodenya", "Code names"], "Belakangan memakai nama Companion atau event, seperti FREYA, GERALD, dan OPHELIA.", "Lately they use Companion or event names, such as FREYA, GERALD and OPHELIA."),
+        b(["Nama kodenya", "Code names"], "Belakangan memakai nama Companion atau event, seperti FREYA, OPHELIA, dan CHRISTMAS.", "Lately they use Companion or event names, such as FREYA, OPHELIA and CHRISTMAS."),
         b(["Kode tanpa batas", "Codes with no end date"], "Kode rilis Mei, SXSDCTHANKS, SXSFBTHANKS, SXSTENSURA, dan SXSSEEYOUONPC diumumkan tanpa tanggal berakhir.", "The May launch codes, SXSDCTHANKS, SXSFBTHANKS, SXSTENSURA and SXSSEEYOUONPC were announced without an end date."),
       ],
     },

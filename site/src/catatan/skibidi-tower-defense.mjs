@@ -44,7 +44,10 @@ export default {
   },
   gambarMilik: "SuperSkibidi Games",
   gambarAsal: t("dari halaman, event, dan Discord resminya", "comes from its official page, events and Discord"),
-  diperbarui: "2026-12-25T11:51:00Z",
+  diperbarui: "2026-12-29T15:23:00Z",
+  revisi: [
+    { waktu: "2026-12-29T15:23:00Z", di: ["panduan"], id: "Ditambah: rencana penyeimbangan ulang unit dan tingkat kesulitan sesudah update Tahun Baru.", en: "Added: the plan to rebalance units and difficulties after the New Year's update." },
+  ],
   ringkas: t(
     "Skibidi Tower Defense adalah game tower defense di Roblox. Kamu memasang Cameraman, Speakerman, TV Man, dan unit lain untuk menahan serbuan Skibidi Toilet. Gamenya dibuat 24 November 2023, lama tidak di-update, lalu kembali lewat update Doomsday pada 20 Desember 2026.",
     "Skibidi Tower Defense is a tower defense game on Roblox. You place Cameramen, Speakermen, TV Men and other units to hold off waves of Skibidi Toilets. It was created on 24 November 2023, went a long time without updates, and came back with the Doomsday update on 20 December 2026.",
@@ -172,6 +175,10 @@ export default {
       soal: "kode",
       id: ["Snowflakes lama sudah direset", "Saat Christmas Update keluar pada 24 Desember 2026, developer menulis bahwa Snowflakes direset karena eventnya baru. Kode Snowflakes dari Natal tahun lalu belum tentu masih memberi hadiah."],
       en: ["Old Snowflakes were reset", "When the Christmas Update came out on 24 December 2026, the developer wrote that Snowflakes had been reset because this is a new event. Snowflake codes from last Christmas may no longer pay out."],
+    },
+    {
+      id: ["Unit akan diseimbangkan ulang sesudah update Tahun Baru", "Pengumuman 29 Desember menyebut unit dan tingkat kesulitannya sekarang belum seimbang. Perombakannya kemungkinan bertahap, supaya masukan pemain bisa dipakai untuk tahap berikutnya. Untuk unit, yang diubah yang sudah ada, bukan unit baru. Tanggalnya belum disebut."],
+      en: ["Units will be rebalanced after the New Year's update", "The 29 December announcement says units and difficulties are currently unbalanced. The rework will likely come in phases, so that player feedback can shape the next ones. For units, it covers the existing ones, not new ones. No date was given."],
     },
     {
       id: ["Event Doomsday masih berjalan", "Staf Discord-nya menulis pada 23 Desember bahwa Doomsday tidak berakhir saat event Natal mulai. Tanggal berakhirnya kemungkinan diumumkan lebih dulu."],
