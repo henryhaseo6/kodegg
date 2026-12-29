@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T08:07:05.340Z",
+ "updatedAt": "2026-12-29T09:13:43.766Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -1182,6 +1182,22 @@
     "isi": {
      "id": "Christmas Event menambahkan 2 fruit baru, 3 hero baru, 2 mount baru, dan 2 weapon baru. Holiday Multiplier menaikkan ATK, Gold, dan Accessory Luck sebesar 50%. Semua Raids memiliki peluang memunculkan Red Door (100x HP, 10x rewards).",
      "en": "Christmas Event adds 2 new fruits, 3 new heroes, 2 new mounts, and 2 new weapons. Holiday Multiplier raises ATK, Gold, and Accessory Luck by 50%. All Raids have a chance to spawn a Red Door (100x HP, 10x rewards)."
+    }
+   }
+  ],
+  "arm-wrestle-simulator": [
+   {
+    "id": "1586423096398433109",
+    "waktu": "2026-12-26T16:39:00.497Z",
+    "url": "https://www.roblox.com/communities/32004490/x#!/announcements/dc547854-67c3-43cb-91a8-a038547f3e51",
+    "jenis": "update",
+    "judul": {
+     "id": "Christmas Event Part 5 membawa map Festive Heights",
+     "en": "Christmas Event Part 5 brings the Festive Heights map"
+    },
+    "isi": {
+     "id": "Kalahkan Noel Guard di Krampus Castle untuk membuka Festive Heights, lengkap dengan egg, pet, boss, dan Tug of War baru. Christmas Bosses juga dibuat lebih mudah, dan makin banyak pemain online berarti Luck makin besar.",
+     "en": "Beat Noel Guard in Krampus Castle to unlock Festive Heights, with a new egg, pets, bosses and Tug of War. Christmas Bosses are also easier now, and more players online means more Luck."
     }
    }
   ],
@@ -3003,6 +3019,21 @@
    }
   ],
   "cookie-playground": [
+   {
+    "id": "1585870422682342153",
+    "waktu": "2026-12-25T04:02:52.815Z",
+    "url": "https://www.roblox.com/communities/1003345830/x#!/announcements/3b0ddb76-7ee1-4cda-b3f6-e3ad3bad3c94",
+    "jenis": "jadwal",
+    "sampai": "2027-01-02",
+    "judul": {
+     "id": "50 NEW TOYS hadir di Cookie Playground pada 2 Januari",
+     "en": "50 NEW TOYS come to Cookie Playground on January 2"
+    },
+    "isi": {
+     "id": "Sebanyak 50 mainan baru dirilis pada 2 Januari. Sebelum itu, hadiah gratis bisa dibuka setiap hari sampai 1 Januari.",
+     "en": "A batch of 50 new toys drops on January 2. Before then, a free present can be opened every day until January 1."
+    }
+   },
    {
     "id": "1583891677876248314",
     "waktu": "2026-12-19T17:00:03.290Z",
@@ -4878,6 +4909,23 @@
     }
    }
   ],
+  "gakuran": [
+   {
+    "id": "1586492491049101501",
+    "waktu": "2026-12-26T21:14:45.471Z",
+    "url": "https://www.roblox.com/communities/416091513/x#!/announcements/618e41c5-6b2a-45a3-a68e-018f472fb076",
+    "jenis": "update",
+    "sampai": "2027-01-09",
+    "judul": {
+     "id": "Christmas update bagian kedua Gakuran sudah rilis",
+     "en": "Second half of Gakuran's Christmas update is out"
+    },
+    "isi": {
+     "id": "Ada present heist, present swap, lantai dua dorms, 13 trait basketball baru, 9 lagu, dan perubahan balance di sebagian besar fighting style. Style SANTA, GRINCH, dan seragam Christmas hilang setelah 9 Januari.",
+     "en": "It adds present heist, present swap, a second dorm floor, 13 new basketball traits, 9 songs and balance changes to most fighting styles. The SANTA and GRINCH styles and Christmas uniforms are gone after January 9."
+    }
+   }
+  ],
   "garden-tower-defense": [
    {
     "id": "1586005631205219866",
@@ -5903,6 +5951,20 @@
     "isi": {
      "id": "Presents tersebar di operation sites. Hancurkan untuk mengumpulkan Candy Canes, yang bisa ditukar dengan item dan charm eksklusif.",
      "en": "Presents have been placed across the operation sites. Break them to collect Candy Canes, which can be exchanged for items and an exclusive charm."
+    }
+   },
+   {
+    "id": "1585450390819552015",
+    "waktu": "2026-12-24T00:13:49.415Z",
+    "url": "https://www.roblox.com/communities/16591153/x#!/announcements/182e5465-2c49-479f-883f-8aedf3799d61",
+    "jenis": "update",
+    "judul": {
+     "id": "KILLSTREAK: sistem stats baru, rombakan PRO MODE, nerf Spitter",
+     "en": "KILLSTREAK: new stats system, PRO MODE overhaul, Spitter nerf"
+    },
+    "isi": {
+     "id": "Kini ada career stats dan match history. Aim assist mobile dan console dikurangi 25%, performa individu lebih berpengaruh pada RP, dan range, accuracy, serta aim assist Spitter diturunkan.",
+     "en": "Career stats and match history are now available. Mobile and console aim assist is reduced by 25%, individual performance matters more for RP, and the Spitter's range, accuracy and aim assist are nerfed."
     }
    },
    {
@@ -8626,6 +8688,36 @@
     }
    }
   ],
+  "pull-a-seed": [
+   {
+    "id": "1586419001738411114",
+    "waktu": "2026-12-26T16:22:44.254Z",
+    "url": "https://www.roblox.com/communities/528251375/x#!/announcements/be0e4b90-5eb6-4963-a79d-dc9cd6d29e4b",
+    "jenis": "update",
+    "judul": {
+     "id": "Update 2 Pull a Seed: 16 weather events, Zeph, dan SKY EGG",
+     "en": "Pull a Seed Update 2: 16 weather events, Zeph and SKY EGG"
+    },
+    "isi": {
+     "id": "Menangkan weather event untuk mendapat Mutation Fruit bagi tanamanmu. Zeph mendarat tiap 15 menit membawa quest, dan SKY EGG berisi 3 pet baru. Zeph serta weather events terbuka setelah event Beanstalk berakhir.",
+     "en": "Win a weather event to earn a Mutation Fruit for your plants. Zeph lands every 15 minutes with quests, and the SKY EGG has 3 new pets. Zeph and the weather events unlock once the Beanstalk event ends."
+    }
+   },
+   {
+    "id": "1585740381504242581",
+    "waktu": "2026-12-24T19:26:08.582Z",
+    "url": "https://www.roblox.com/communities/528251375/x#!/announcements/9c5c9f19-aaf4-4980-aecc-2a085a6041ec",
+    "jenis": "update",
+    "judul": {
+     "id": "Water Bucket di Pull a Seed mendapat buff besar",
+     "en": "Water Buckets get a big buff in Pull a Seed"
+    },
+    "isi": {
+     "id": "Growth kini: Free-to-play 5x hingga 25x lewat upgrade, Gold 40x, Diamond 70x, Rainbow 100x. Potato Mode ditambahkan untuk mengurangi lag, dan Christmas Presents terbuka 25 Desember pukul 12:00 PM WIB.",
+     "en": "Growth is now 5x up to 25x with upgrades for Free-to-play, 40x for Gold, 70x for Diamond and 100x for Rainbow. Potato Mode helps reduce lag, and Christmas Presents unlock December 25 at 12:00 PM WIB."
+    }
+   }
+  ],
   "r1999": [
    {
     "id": "1586566487307456644",
@@ -9496,6 +9588,20 @@
    }
   ],
   "runaways": [
+   {
+    "id": "1586066187471726270",
+    "waktu": "2026-12-25T17:00:46.778Z",
+    "url": "https://www.roblox.com/events/20154625596457738",
+    "jenis": "update",
+    "judul": {
+     "id": "ARMORED TRUCK, ROPE, dan SHOPPING CART hadir di RUNAWAYS",
+     "en": "ARMORED TRUCK, ROPE and SHOPPING CART arrive in RUNAWAYS"
+    },
+    "isi": {
+     "id": "ARMORED TRUCK bisa dibobol untuk diambil muatannya, dan ROPE bisa menarik ATM dengan mobil demi Cash lebih banyak. Ada juga Rogue Case, Vandal Case, QUADZILLA, buff APACHE, dan lebih dari 20 perbaikan bug.",
+     "en": "Break open the ARMORED TRUCK for its cargo, or use ROPE to rip out an ATM with your car for more Cash. Also added are the Rogue Case, Vandal Case, QUADZILLA, an APACHE buff and 20+ bug fixes."
+    }
+   },
    {
     "id": "1583607309220458627",
     "waktu": "2026-12-18T22:10:04.519Z",
@@ -10711,6 +10817,23 @@
     "isi": {
      "id": "Frosty kembali, dan event berhadiah dua lantern cosmetics serta hadiah lain. Parties system memungkinkan teleport ke teman, Server Events mengadu semua pemain demi medals, plus perbaikan bug.",
      "en": "Frosty returns, and the event rewards two lantern cosmetics and more. The Parties system lets you teleport to friends, Server Events pit all players against each other for medals, and bugs are fixed."
+    }
+   }
+  ],
+  "super-league-soccer": [
+   {
+    "id": "1585725763431190516",
+    "waktu": "2026-12-24T18:28:03.362Z",
+    "url": "https://www.roblox.com/communities/16790592/x#!/announcements/df0ad727-bd47-404d-9b93-c3a9e92888a8",
+    "jenis": "update",
+    "sampai": "2026-12-31",
+    "judul": {
+     "id": "Christmas Update: limited tackles baru dan New Years Quest",
+     "en": "Christmas Update: new limited tackles and New Years Quest"
+    },
+    "isi": {
+     "id": "Ada limited tackles dan Gold Packs baru setiap hari. New Years Quest dengan hadiah unik hadir pada 31 Desember.",
+     "en": "There are new limited tackles and Gold Packs every day. A New Years Quest with unique rewards arrives on December 31."
     }
    }
   ],
@@ -12329,6 +12452,21 @@
   ],
   "truckng": [
    {
+    "id": "1586089678946892725",
+    "waktu": "2026-12-25T18:34:07.582Z",
+    "url": "https://www.roblox.com/communities/335473741/x#!/announcements/7eccdc38-75cc-457c-8c3f-b971b1cd393c",
+    "jenis": "update",
+    "sampai": "2027-01-12",
+    "judul": {
+     "id": "Christmas update: 3 Beasts, Mesa GT, Mesa S6, dan car fires",
+     "en": "Christmas update: 3 Beasts, Mesa GT, Mesa S6 and car fires"
+    },
+    "isi": {
+     "id": "Firedrake, Buzzsaw, dan Bullhorn hadir, dan near misses, jumps, serta drifts kini menghasilkan Cash. Main sebelum 12 Januari untuk FREE GIFT berisi $25.000 dan 30 menit 2x Cash, satu per pemain.",
+     "en": "Firedrake, Buzzsaw and Bullhorn arrive, and near misses, jumps and drifts now pay Cash. Play before January 12 for a FREE GIFT of $25,000 and 30 minutes of 2x Cash, one per player."
+    }
+   },
+   {
     "id": "1585503180518307555",
     "waktu": "2026-12-24T03:43:35.460Z",
     "url": "https://www.roblox.com/communities/335473741/x#!/announcements/303c2f93-381c-408b-893d-7c234d58bafe",
@@ -13329,9 +13467,6 @@
   }
  ],
  "dibaca": {
-  "1584121153868533771": "4d7eb1d1e5b6",
-  "1584123251272192074": "7ea23a0335cb",
-  "1584124185762988169": "93cfe19a6b55",
   "1584136979413602416": "26d3915b5ec8",
   "1584137948885028887": "18c91e8cdf69",
   "1584136903521738834": "ebe878c2a382",
@@ -13367,7 +13502,6 @@
   "1584193789336161006": "4b6f9ea3e45c",
   "1584239037014291498": "4ed5e665ab22",
   "1584254263960430004": "62c1c233220a",
-  "1584129656964375370": "4bcded5cccde",
   "1584254145991903301": "f0f7f2e878e3",
   "1584253350193405953": "43006383d81f",
   "1584253399514357792": "7eabfcf438b4",
@@ -14962,21 +15096,34 @@
   "1587374374573310023": "3639f2eaca00",
   "1585416803445058900": "f5d166a4b0e1",
   "1585463369589164938": "93eb67a83a0c",
-  "1585447006405535681": "a784401f8bfa"
+  "1585447006405535681": "a784401f8bfa",
+  "1585729334323934009": "2f238d77e00a",
+  "1586050891663693651": "3682404b1d25",
+  "1586034115290404692": "2bf5fa31a8cd",
+  "1586066187471726270": "68903de12cae",
+  "1586492491049101501": "81dfba2e6cd1",
+  "1585740381504242581": "5319875840c9",
+  "1586419001738411114": "75b449e8323c",
+  "1585870422682342153": "5710ea4d245d",
+  "1585450390819552015": "f5114d11a1c8",
+  "1585725763431190516": "f206910c159a",
+  "1586423096398433109": "8d2ab2157c84",
+  "1586089678946892725": "c422eb0f4cb8",
+  "1585367888226406660": "04eeddb7b8d2"
  },
  "grupPada": [
-  "2026-12-28T08:28:39.491Z",
-  "2026-12-28T08:28:39.492Z",
-  "2026-12-28T08:28:39.493Z",
-  "2026-12-28T08:28:39.494Z",
-  "2026-12-28T08:28:39.495Z",
-  "2026-12-28T08:28:39.496Z",
-  "2026-12-28T08:28:39.497Z",
-  "2026-12-28T08:28:39.498Z",
-  "2026-12-28T08:28:39.499Z",
-  "2026-12-28T08:28:39.500Z",
-  "2026-12-28T08:28:39.501Z",
-  "2026-12-28T08:28:39.502Z"
+  "2026-12-29T09:13:43.760Z",
+  "2026-12-29T09:13:43.761Z",
+  "2026-12-29T09:13:43.762Z",
+  "2026-12-29T09:13:43.763Z",
+  "2026-12-29T09:13:43.764Z",
+  "2026-12-29T09:13:43.765Z",
+  "2026-12-29T09:13:43.766Z",
+  "2026-12-29T09:13:43.767Z",
+  "2026-12-29T09:13:43.768Z",
+  "2026-12-29T09:13:43.769Z",
+  "2026-12-29T09:13:43.770Z",
+  "2026-12-29T09:13:43.771Z"
  ],
  "ditahan": []
 }
