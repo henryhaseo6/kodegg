@@ -924,8 +924,7 @@ test("Blade Odyssey: tiga kode resmi, dua masih aktif, gambarnya ada, dan angkan
   const ada = (src) => assert.ok(existsSync(new URL(`../public${src}`, import.meta.url)), src);
   const resmi = manual.flatMap((p) => p.kode.map((k) => k.code));
   assert.deepEqual([...resmi].sort(), ["ANTIMAGIC", "BLADEODYSSEYTEST", "JOURNEY"]);
-  // Christmas 2026 dibaca bot langsung dari Discord (Update 6), jadi tak ada di pengumuman-manual.mjs.
-  assert.deepEqual(c.update.flatMap((u) => u.kode).sort(), [...resmi, "Christmas 2026"].sort());
+  assert.deepEqual(c.update.flatMap((u) => u.kode).sort(), [...resmi].sort());
   const { aktif } = kodeDiscord({ pesan: [] }, { platform: "roblox", now: Date.parse("2026-12-22T08:00:00Z"), manual });
   assert.ok(!(aktif.get(id) ?? []).some((k) => k.code === "BLADEODYSSEYTEST"));
   for (const u of [...c.update, ...c.mendatang]) if (u.gambar) ada(u.gambar.src);
