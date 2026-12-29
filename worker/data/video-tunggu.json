@@ -1,748 +1,10 @@
 {
  "v": 1,
  "game": {
-  "roblox:destroy-planets-for-powers": {
-   "nama": "Destroy Planets for Powers!",
-   "slug": "destroy-planets-for-powers",
-   "pemain": 21256,
-   "jenis": "baru",
-   "sejak": "2026-12-29T16:07:18.939Z",
-   "kode": [
-    {
-     "code": "DOOMSDAY",
-     "reward": null,
-     "baru": true,
-     "resmi": true,
-     "s": "42bb3b9385",
-     "putusan": "ok"
-    },
-    {
-     "code": "NEWBUGFIXES",
-     "reward": null,
-     "baru": true,
-     "resmi": true,
-     "s": "1f233ff9de",
-     "putusan": "ok"
-    },
-    {
-     "code": "MERRYCHRISTMAS",
-     "reward": "3k snowflakes",
-     "resmi": true,
-     "s": "ea3b3a07db",
-     "putusan": "ok"
-    },
-    {
-     "code": "MIHUPD",
-     "reward": "300 trait rerolls",
-     "resmi": true,
-     "s": "eb523727b7",
-     "putusan": "ok"
-    },
-    {
-     "code": "MINIUPDATE",
-     "reward": "1 hour of 2x Power and 2x Ore and 100 trait rerolls and 100 star shards",
-     "resmi": true,
-     "s": "aa120455fc",
-     "putusan": "ok"
-    },
-    {
-     "code": "SORRYFORDELAY",
-     "reward": "696 Candy",
-     "resmi": true,
-     "s": "1a83edea76",
-     "putusan": "ok"
-    },
-    {
-     "code": "TYFOR15KCCU",
-     "reward": "30 min x2 Power and 30 min x2 Ore",
-     "resmi": true,
-     "s": "85df68002a",
-     "putusan": "ok"
-    },
-    {
-     "code": "TRAITS",
-     "reward": "500 Trait Rerolls",
-     "resmi": true,
-     "s": "5cd336af95",
-     "putusan": "ok"
-    }
-   ],
-   "titip": [
-    {
-     "code": "DOOMSDAY",
-     "reward": "",
-     "sejak": "2026-12-29T14:49:34.000Z",
-     "resmi": true,
-     "date": "2026-12-29T14:49:34.000Z"
-    },
-    {
-     "code": "NEWBUGFIXES",
-     "reward": "",
-     "sejak": "2026-12-29T14:49:34.000Z",
-     "resmi": true,
-     "date": "2026-12-29T14:49:34.000Z"
-    }
-   ]
-  },
-  "roblox:restaurant-tycoon-3": {
-   "nama": "Restaurant Tycoon 3",
-   "slug": "restaurant-tycoon-3",
-   "pemain": 8008,
-   "jenis": "baru",
-   "sejak": "2026-12-29T17:07:14.978Z",
-   "kode": [
-    {
-     "code": "presents2026",
-     "reward": "250 Snowflakes",
-     "baru": true,
-     "s": "da6a727ba2",
-     "putusan": "ok"
-    },
-    {
-     "code": "ultrawdj",
-     "reward": "10 free Diamonds",
-     "resmi": true,
-     "s": "f317ea2fec",
-     "putusan": "ok"
-    },
-    {
-     "code": "strikeapose",
-     "reward": "free 1-hour Custom Statues trial",
-     "resmi": true,
-     "s": "d9aa0243a6",
-     "putusan": "ok"
-    },
-    {
-     "code": "moneymoneymoney",
-     "reward": "auto collect gamepass free trial",
-     "resmi": true,
-     "s": "adb4adaebc",
-     "putusan": "ok"
-    },
-    {
-     "code": "UltrawEats",
-     "reward": "1 Ultraw Poster, 1 Ultraw Statue and 1 Ultraw Trophy",
-     "resmi": true,
-     "s": "1fe7b8c01f",
-     "putusan": "ok"
-    },
-    {
-     "code": "Seniac",
-     "reward": "Seniac Trophy, the Seniac Poster, and the Seniac Statue",
-     "s": "27d54924b6",
-     "putusan": "ok"
-    },
-    {
-     "code": "WeirdBlox",
-     "reward": "Weirdblox Trophy, the Weirdblox Poster, and the Weirdblox Statue",
-     "s": "33e576a191",
-     "putusan": "ok"
-    },
-    {
-     "code": "SANTY22",
-     "reward": "Santy22 Trophy, the Santy22 Poster, and the Santy22 Statue",
-     "s": "22f1b998fb",
-     "putusan": "ok"
-    },
-    {
-     "code": "01",
-     "reward": "janisjanis01 Trophy, the janisjanis01 Poster, and the janisjanis01 Statue",
-     "s": "1835229495",
-     "putusan": "ok"
-    }
-   ],
-   "titip": [
-    {
-     "code": "presents2026",
-     "reward": "250 Snowflakes",
-     "date": "2026-12-29T16:05:49.836Z",
-     "firstSeenAt": "2026-12-29T17:01:53.578Z"
-    }
-   ]
-  },
-  "roblox:ocean-life": {
-   "nama": "Ocean Life",
-   "slug": "ocean-life",
-   "pemain": 2182,
-   "jenis": "baru",
-   "sejak": "2026-12-29T16:07:18.939Z",
-   "kode": [
-    {
-     "code": "ENGARDE",
-     "reward": "350 coins",
-     "baru": true,
-     "resmi": true,
-     "s": "5ca1bf7d65",
-     "putusan": "ok"
-    },
-    {
-     "code": "RELEASE",
-     "reward": "350 coins",
-     "resmi": true,
-     "s": "f2dcd013c2",
-     "putusan": "ok"
-    }
-   ],
-   "titip": [
-    {
-     "code": "ENGARDE",
-     "reward": "350 coins",
-     "firstSeenAt": "2026-12-29T16:01:54.566Z",
-     "resmi": true,
-     "date": "2026-12-29T16:01:54.566Z"
-    }
-   ]
-  },
-  "roblox:elemental-magic-arena": {
-   "nama": "Elemental Magic Arena",
-   "slug": "elemental-magic-arena",
-   "pemain": 1756,
-   "jenis": "baru",
-   "sejak": "2026-12-29T17:07:14.978Z",
-   "kode": [
-    {
-     "code": "MERRYXMAS",
-     "reward": "500 Snowflakes",
-     "baru": true,
-     "s": "e179404a4f",
-     "putusan": "ok"
-    },
-    {
-     "code": "170KLIKES",
-     "reward": "3 Souls",
-     "s": "d51d64dc69",
-     "putusan": "ok"
-    },
-    {
-     "code": "100MVISITS",
-     "reward": "100 Diamonds",
-     "s": "8969d16970",
-     "putusan": "ok"
-    }
-   ],
-   "titip": [
-    {
-     "code": "MERRYXMAS",
-     "reward": "500 Snowflakes",
-     "date": "2026-12-29T16:04:24.076Z",
-     "firstSeenAt": "2026-12-29T17:01:53.578Z"
-    }
-   ]
-  },
-  "roblox:junk-mechanics": {
-   "nama": "Junk Mechanics",
-   "slug": "junk-mechanics",
-   "pemain": 1608,
-   "jenis": "baru",
-   "sejak": "2026-12-29T17:07:14.978Z",
-   "kode": [
-    {
-     "code": "SUPROMK4",
-     "reward": "Cash",
-     "baru": true,
-     "s": "aa49aac64b",
-     "putusan": "ok"
-    },
-    {
-     "code": "SANTASWORKSHOP",
-     "reward": "2 Premium Keys",
-     "baru": true,
-     "s": "96a2ce66a9",
-     "putusan": "ok"
-    },
-    {
-     "code": "HOLIDAYS",
-     "reward": "2 Premium Keys",
-     "resmi": true,
-     "s": "d46bb4d77f",
-     "putusan": "ok"
-    },
-    {
-     "code": "HAPPYXMAS",
-     "reward": "Cash",
-     "resmi": true,
-     "s": "9a045e87ec",
-     "putusan": "ok"
-    },
-    {
-     "code": "SANTASHELPER",
-     "reward": "2 Premium Keys",
-     "s": "d7ed740cd2",
-     "putusan": "ok"
-    },
-    {
-     "code": "CARMEETS",
-     "reward": "Cash",
-     "s": "152ac60a03",
-     "putusan": "ok"
-    },
-    {
-     "code": "CIRCUITS",
-     "reward": "Cash",
-     "s": "b16ea66609",
-     "putusan": "ok"
-    },
-    {
-     "code": "ALMOSTXMAS",
-     "reward": "2 Keys",
-     "s": "b4bf8023f5",
-     "putusan": "ok"
-    },
-    {
-     "code": "CHRISTMASCOMING",
-     "reward": null,
-     "s": "7ae3b01053",
-     "putusan": "ok"
-    },
-    {
-     "code": "MARKET",
-     "reward": null,
-     "s": "bfef6b08e9",
-     "putusan": "ok"
-    }
-   ],
-   "titip": [
-    {
-     "code": "SUPROMK4",
-     "reward": "Cash",
-     "date": "2026-12-29T16:04:20.428Z",
-     "firstSeenAt": "2026-12-29T17:01:53.578Z"
-    },
-    {
-     "code": "SANTASWORKSHOP",
-     "reward": "2 Premium Keys",
-     "date": "2026-12-29T16:04:16.205Z",
-     "firstSeenAt": "2026-12-29T17:01:53.578Z"
-    }
-   ]
-  },
-  "roblox:death-order-simon-says": {
-   "nama": "Death Order Simon Says",
-   "slug": "death-order-simon-says",
-   "pemain": 970,
-   "jenis": "baru",
-   "sejak": "2026-12-29T17:07:14.978Z",
-   "kode": [
-    {
-     "code": "LIGHTSOUT",
-     "reward": "5,000 Cash",
-     "baru": true,
-     "s": "861e5a37b4",
-     "putusan": "ok"
-    },
-    {
-     "code": "JACKPOT",
-     "reward": "5,000 Cash",
-     "baru": true,
-     "s": "f02b8fd5a9",
-     "putusan": "ok"
-    },
-    {
-     "code": "RELEASE",
-     "reward": "1,000 Cash",
-     "resmi": true,
-     "s": "d871aa59b2",
-     "putusan": "ok"
-    },
-    {
-     "code": "FREEZE",
-     "reward": "5,000 Cash",
-     "s": "0008a7332c",
-     "putusan": "ok"
-    },
-    {
-     "code": "CELLBLOCK",
-     "reward": "5,000 Cash",
-     "s": "c8f13218b0",
-     "putusan": "ok"
-    },
-    {
-     "code": "PAYDAY",
-     "reward": "5,000 Cash",
-     "s": "57f7deb60a",
-     "putusan": "ok"
-    },
-    {
-     "code": "HEART",
-     "reward": "5,000 Cash",
-     "s": "d7f6e2000c",
-     "putusan": "ok"
-    },
-    {
-     "code": "WARSHIP",
-     "reward": "5,000 Cash",
-     "s": "9e61dde0e9",
-     "putusan": "ok"
-    },
-    {
-     "code": "MARLOWISHERE",
-     "reward": "5,000 Cash",
-     "s": "ca8c1d45ce",
-     "putusan": "ok"
-    },
-    {
-     "code": "CHACHING",
-     "reward": "5,000 Cash",
-     "s": "c92f8cafb4",
-     "putusan": "ok"
-    }
-   ],
-   "titip": [
-    {
-     "game": "death-order-simon-says",
-     "gameName": "Death Order Simon Says",
-     "source": "RoCodes.gg",
-     "sources": [
-      "RoCodes.gg"
-     ],
-     "sourceUrls": {
-      "RoCodes.gg": "https://rocodes.gg/codes/death-order-simon-says"
-     },
-     "code": "LIGHTSOUT",
-     "date": "2026-12-29T16:03:55.341Z",
-     "verified": false,
-     "firstSeenAt": "2026-12-29T17:01:53.578Z",
-     "fetchedAt": "2026-12-29T17:01:53.578Z",
-     "reward": "5,000 Cash"
-    },
-    {
-     "game": "death-order-simon-says",
-     "gameName": "Death Order Simon Says",
-     "source": "RoCodes.gg",
-     "sources": [
-      "RoCodes.gg"
-     ],
-     "sourceUrls": {
-      "RoCodes.gg": "https://rocodes.gg/codes/death-order-simon-says"
-     },
-     "code": "JACKPOT",
-     "date": "2026-12-29T16:03:54.816Z",
-     "verified": false,
-     "firstSeenAt": "2026-12-29T17:01:53.578Z",
-     "fetchedAt": "2026-12-29T17:01:53.578Z",
-     "reward": "5,000 Cash"
-    }
-   ]
-  },
-  "roblox:anime-card-battle-x": {
-   "nama": "Anime Card Battle Rebirth",
-   "slug": "anime-card-battle-x",
-   "pemain": 911,
-   "jenis": "baru",
-   "sejak": "2026-12-29T17:07:14.978Z",
-   "kode": [
-    {
-     "code": "NARUTOEVO!",
-     "reward": "50 Grade Rerolls, 50 Pet Cases, 25 Instant Tickets, 200 Weather Rerolls",
-     "baru": true,
-     "s": "a5d202a616",
-     "putusan": "ok"
-    },
-    {
-     "code": "GATES!",
-     "reward": "50 Grade Rerolls, 50 Pet Cases, 10 Instant Tickets, 100 Weather Rerolls",
-     "baru": true,
-     "s": "707e8ab840",
-     "putusan": "ok"
-    },
-    {
-     "code": "POTIONFIX!",
-     "reward": "300 10K Floor Tickets, 25 Instants Tickets",
-     "s": "3b61db7f37",
-     "putusan": "ok"
-    },
-    {
-     "code": "HEAVENTOWER!",
-     "reward": null,
-     "s": "7ac0f1a464",
-     "putusan": "ok"
-    },
-    {
-     "code": "SNOWYWB!",
-     "reward": null,
-     "s": "c02b169719",
-     "putusan": "ok"
-    },
-    {
-     "code": "Sorry4AA",
-     "reward": "5 Instants, 250K  Floor Tickets, 200 WRR",
-     "s": "eedb8adfc4",
-     "putusan": "ok"
-    },
-    {
-     "code": "CHRISTMAS!",
-     "reward": null,
-     "s": "5181c26df5",
-     "putusan": "ok"
-    },
-    {
-     "code": "SNOWYDAYS!",
-     "reward": null,
-     "s": "29479092a3",
-     "putusan": "ok"
-    },
-    {
-     "code": "SECRET!",
-     "reward": null,
-     "s": "5c183fab53",
-     "putusan": "ok"
-    },
-    {
-     "code": "MELIODAS!",
-     "reward": null,
-     "s": "dd21fdcfca",
-     "putusan": "ok"
-    }
-   ],
-   "titip": [
-    {
-     "game": "anime-card-battle-x",
-     "gameName": "Anime Card Battle Rebirth",
-     "source": "RoCodes.gg",
-     "sources": [
-      "RoCodes.gg"
-     ],
-     "sourceUrls": {
-      "RoCodes.gg": "https://rocodes.gg/codes/anime-card-battle-rebirth"
-     },
-     "code": "NARUTOEVO!",
-     "date": "2026-12-29T16:03:23.027Z",
-     "verified": false,
-     "firstSeenAt": "2026-12-29T17:01:53.578Z",
-     "fetchedAt": "2026-12-29T17:01:53.578Z",
-     "reward": "50 Grade Rerolls, 50 Pet Cases, 25 Instant Tickets, 200 Weather Rerolls"
-    },
-    {
-     "game": "anime-card-battle-x",
-     "gameName": "Anime Card Battle Rebirth",
-     "source": "RoCodes.gg",
-     "sources": [
-      "RoCodes.gg"
-     ],
-     "sourceUrls": {
-      "RoCodes.gg": "https://rocodes.gg/codes/anime-card-battle-rebirth"
-     },
-     "code": "GATES!",
-     "date": "2026-12-29T16:03:19.979Z",
-     "verified": false,
-     "firstSeenAt": "2026-12-29T17:01:53.578Z",
-     "fetchedAt": "2026-12-29T17:01:53.578Z",
-     "reward": "50 Grade Rerolls, 50 Pet Cases, 10 Instant Tickets, 100 Weather Rerolls"
-    }
-   ]
-  },
-  "roblox:1-speed-evolve": {
-   "nama": "+1 Speed Evolve",
-   "slug": "1-speed-evolve",
-   "pemain": 821,
-   "jenis": "baru",
-   "sejak": "2026-12-29T17:07:14.978Z",
-   "kode": [
-    {
-     "code": "VerdantDragon",
-     "reward": "Double Wins (10 minutes)",
-     "baru": true,
-     "s": "dd32dbf085",
-     "putusan": "ok"
-    },
-    {
-     "code": "CelestialStag",
-     "reward": "Admin Spin",
-     "baru": true,
-     "s": "6523f4f522",
-     "putusan": "ok"
-    },
-    {
-     "code": "CandyCanes",
-     "reward": "100 Candy Canes",
-     "s": "42645e41f7",
-     "putusan": "ok"
-    },
-    {
-     "code": "5MFavourites",
-     "reward": "Admin Spin",
-     "s": "0122fc1a3e",
-     "putusan": "ok"
-    },
-    {
-     "code": "Werewolf",
-     "reward": "Admin Spin",
-     "s": "ee00a429b4",
-     "putusan": "ok"
-    },
-    {
-     "code": "World7",
-     "reward": "Double Wins (10 minutes)",
-     "s": "5548a81280",
-     "putusan": "ok"
-    }
-   ],
-   "titip": [
-    {
-     "game": "1-speed-evolve",
-     "gameName": "+1 Speed Evolve",
-     "source": "RoCodes.gg",
-     "sources": [
-      "RoCodes.gg"
-     ],
-     "sourceUrls": {
-      "RoCodes.gg": "https://rocodes.gg/codes/1-speed-evolve"
-     },
-     "code": "VerdantDragon",
-     "date": "2026-12-29T16:04:33.404Z",
-     "verified": false,
-     "firstSeenAt": "2026-12-29T17:01:53.578Z",
-     "fetchedAt": "2026-12-29T17:01:53.578Z",
-     "reward": "Double Wins (10 minutes)"
-    },
-    {
-     "game": "1-speed-evolve",
-     "gameName": "+1 Speed Evolve",
-     "source": "RoCodes.gg",
-     "sources": [
-      "RoCodes.gg"
-     ],
-     "sourceUrls": {
-      "RoCodes.gg": "https://rocodes.gg/codes/1-speed-evolve"
-     },
-     "code": "CelestialStag",
-     "date": "2026-12-29T16:04:26.913Z",
-     "verified": false,
-     "firstSeenAt": "2026-12-29T17:01:53.578Z",
-     "fetchedAt": "2026-12-29T17:01:53.578Z",
-     "reward": "Admin Spin"
-    }
-   ]
-  },
-  "roblox:ghoul-re": {
-   "nama": "GHOUL://RE",
-   "slug": "ghoul-re",
-   "pemain": 700,
-   "jenis": "baru",
-   "sejak": "2026-12-29T17:07:14.978Z",
-   "kode": [
-    {
-     "code": "killallthebugs",
-     "reward": null,
-     "baru": true,
-     "s": "3e8b9a7673",
-     "putusan": "ok"
-    },
-    {
-     "code": "HowManyQuinxReworks",
-     "reward": "1000 GP",
-     "s": "1a60c309a6",
-     "putusan": "ok"
-    },
-    {
-     "code": "RinaQuinx",
-     "reward": "500 GP",
-     "s": "cf9e666f13",
-     "putusan": "ok"
-    },
-    {
-     "code": "yonsiupdatesoon",
-     "reward": "250 Ghoul Points",
-     "s": "d015421469",
-     "putusan": "ok"
-    }
-   ],
-   "titip": [
-    {
-     "code": "killallthebugs",
-     "reward": "",
-     "date": "2026-12-29T16:04:22.066Z",
-     "firstSeenAt": "2026-12-29T17:01:53.578Z"
-    }
-   ]
-  },
-  "roblox:cursed-tank-simulator": {
-   "nama": "Cursed Tank Simulator",
-   "slug": "cursed-tank-simulator",
-   "pemain": 653,
-   "jenis": "baru",
-   "sejak": "2026-12-29T17:07:14.978Z",
-   "kode": [
-    {
-     "code": "Merry Floopmass",
-     "reward": null,
-     "baru": true,
-     "s": "1a75266f95",
-     "putusan": "ok"
-    },
-    {
-     "code": "T95 Tuff",
-     "reward": null,
-     "s": "253e40a9f2",
-     "putusan": "ok"
-    },
-    {
-     "code": "update is NOW",
-     "reward": "250 Quids, 50K Yen, 2 Epic Crates, 2 Legendary Crates and 1K Coals",
-     "s": "5f821aa37d",
-     "putusan": "ok"
-    },
-    {
-     "code": "pleach",
-     "reward": "Pleach Message",
-     "s": "e59ead5abe",
-     "putusan": "ok"
-    },
-    {
-     "code": "yoyo",
-     "reward": "Annoying Stuff",
-     "s": "985fa752fd",
-     "putusan": "ok"
-    },
-    {
-     "code": "Battle Rating 5.0",
-     "reward": "250 Money, 35,000 Currency, 2,000 Coal",
-     "s": "4ead059a62",
-     "putusan": "ok"
-    },
-    {
-     "code": "boing",
-     "reward": "Boing Boing Boing",
-     "s": "b84189604c",
-     "putusan": "ok"
-    },
-    {
-     "code": "boinggg",
-     "reward": "Yippee Yippee Yippee",
-     "s": "ba6e4b836b",
-     "putusan": "ok"
-    },
-    {
-     "code": "gullible",
-     "reward": "Look Up",
-     "s": "a858124eaf",
-     "putusan": "ok"
-    }
-   ],
-   "titip": [
-    {
-     "game": "cursed-tank-simulator",
-     "gameName": "Cursed Tank Simulator",
-     "source": "RoCodes.gg",
-     "sources": [
-      "RoCodes.gg"
-     ],
-     "sourceUrls": {
-      "RoCodes.gg": "https://rocodes.gg/codes/cursed-tank-simulator"
-     },
-     "code": "Merry Floopmass",
-     "date": "2026-12-29T16:05:28.304Z",
-     "verified": false,
-     "firstSeenAt": "2026-12-29T17:01:53.578Z",
-     "fetchedAt": "2026-12-29T17:01:53.578Z",
-     "reward": ""
-    }
-   ]
-  },
   "roblox:catch-and-tame": {
    "nama": "Catch And Tame",
    "slug": "catch-and-tame",
-   "pemain": 505,
+   "pemain": 486,
    "jenis": "baru",
    "sejak": "2026-12-29T17:07:14.978Z",
    "kode": [
@@ -840,6 +102,7 @@
     {
      "code": "Tsaritsa",
      "reward": "Primogem ×30 · Mora ×20000 · Hero's Wit ×2",
+     "baru": true,
      "s": "f45de756bb",
      "bukti": {
       "sumber": [
@@ -868,6 +131,7 @@
      "code": "HappyNewYear",
      "reward": "Mora ×20000 · Grace of Everwinter ×1 · Hero's Wit ×3 · Order of the Morning ×1 · Hoarfrost Soup ×1 · Iridescent Aria ×1 · \"Energy-Replenishing Meal\" ×1",
      "endsAt": "2027-01-09T16:00:00.000Z",
+     "baru": true,
      "s": "b6570c1c90",
      "putusan": "ok"
     },
@@ -916,17 +180,29 @@
    ],
    "titip": [
     {
+     "code": "HappyNewYear",
+     "reward": "Mora ×20000 · Grace of Everwinter ×1 · Hero's Wit ×3 · Order of the Morning ×1 · Hoarfrost Soup ×1 · Iridescent Aria ×1 · \"Energy-Replenishing Meal\" ×1",
+     "date": "2026-12-28T04:53:51.585Z",
+     "firstSeenAt": "2026-12-28T03:32:38.555Z",
+     "endsAt": "2027-01-09T16:00:00.000Z"
+    },
+    {
+     "code": "Tsaritsa",
+     "reward": "Primogem ×30 · Mora ×20000 · Hero's Wit ×2",
+     "date": "2026-12-29T08:20:30.624Z",
+     "firstSeenAt": "2026-12-29T08:01:39.667Z"
+    },
+    {
      "code": "IVYYO2VAPJW4",
-     "game": "gi",
-     "gameName": "Genshin Impact",
-     "reward": "Primogem ×60 · Adventurer's Experience ×5"
+     "reward": "Primogem ×60 · Adventurer's Experience ×5",
+     "firstSeenAt": "2026-12-29T17:23:03.477Z"
     }
    ]
   },
   "roblox:volleyballlegends": {
    "nama": "Volleyball Legends",
    "slug": "volleyball-legends",
-   "pemain": 215689,
+   "pemain": 208671,
    "jenis": "baru",
    "sejak": "2026-12-29T17:28:44.470Z",
    "kode": [
@@ -942,15 +218,15 @@
       "resmi": [
        {
         "asal": "Volleyball Legends #codes",
-        "waktu": "2026-12-29T17:18:25.830Z",
-        "url": "https://discord.com/channels/1328110081136398427/1330373891402764338/1587520180920254607",
-        "teks": "# TEMPORARY CODES\n\n/CLAIM = Coal (Expires <t:1798650000:R>)\nLIFE_CHANGING_MONEY = 1 Yen (Expires <t:1798650720:R>)\nOK_FINE_REAL_SPINS = 25 Style Spins (Expires <t:1798607580:R>)"
+        "waktu": "2026-12-29T17:26:32.490Z",
+        "url": "https://discord.com/channels/1328110081136398427/1330373891402764338/1587522222119976962",
+        "teks": "# TEMPORARY CODES\n\n/CLAIM = Coal (Expires <t:1798650000:R>)\nLIFE_CHANGING_MONEY = 1 Yen (Expires <t:1798650720:R>)\nOK_FINE_REAL_SPINS = 25 Style Spins (Expires <t:1798607580:R>)\n1_YEN = 1 Lucky Style Spin (Expires <t:1798609980:R>)"
        },
        {
         "asal": "Volleyball Legends #codes",
-        "waktu": "2026-12-29T17:14:45.462Z",
-        "url": "https://discord.com/channels/1328110081136398427/1330373891402764338/1587519256629612545",
-        "teks": "# TEMPORARY CODES\n\n/CLAIM = Coal (Expires <t:1798650000:R>)\nLIFE_CHANGING_MONEY = 1 Yen (Expires <t:1798650720:R>)"
+        "waktu": "2026-12-29T17:18:25.830Z",
+        "url": "https://discord.com/channels/1328110081136398427/1330373891402764338/1587520180920254607",
+        "teks": "# TEMPORARY CODES\n\n/CLAIM = Coal (Expires <t:1798650000:R>)\nLIFE_CHANGING_MONEY = 1 Yen (Expires <t:1798650720:R>)\nOK_FINE_REAL_SPINS = 25 Style Spins (Expires <t:1798607580:R>)"
        }
       ]
      }
@@ -967,15 +243,40 @@
       "resmi": [
        {
         "asal": "Volleyball Legends #codes",
+        "waktu": "2026-12-29T17:26:32.490Z",
+        "url": "https://discord.com/channels/1328110081136398427/1330373891402764338/1587522222119976962",
+        "teks": "# TEMPORARY CODES\n\n/CLAIM = Coal (Expires <t:1798650000:R>)\nLIFE_CHANGING_MONEY = 1 Yen (Expires <t:1798650720:R>)\nOK_FINE_REAL_SPINS = 25 Style Spins (Expires <t:1798607580:R>)\n1_YEN = 1 Lucky Style Spin (Expires <t:1798609980:R>)"
+       },
+       {
+        "asal": "Volleyball Legends #codes",
         "waktu": "2026-12-29T17:18:25.830Z",
         "url": "https://discord.com/channels/1328110081136398427/1330373891402764338/1587520180920254607",
         "teks": "# TEMPORARY CODES\n\n/CLAIM = Coal (Expires <t:1798650000:R>)\nLIFE_CHANGING_MONEY = 1 Yen (Expires <t:1798650720:R>)\nOK_FINE_REAL_SPINS = 25 Style Spins (Expires <t:1798607580:R>)"
+       }
+      ]
+     }
+    },
+    {
+     "code": "1_YEN",
+     "reward": "1 Lucky Style Spin",
+     "endsAt": "2026-12-30T05:53:00.000Z",
+     "baru": true,
+     "resmi": true,
+     "s": "fa66afed1e",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "Volleyball Legends #codes",
+        "waktu": "2026-12-29T17:26:32.490Z",
+        "url": "https://discord.com/channels/1328110081136398427/1330373891402764338/1587522222119976962",
+        "teks": "# TEMPORARY CODES\n\n/CLAIM = Coal (Expires <t:1798650000:R>)\nLIFE_CHANGING_MONEY = 1 Yen (Expires <t:1798650720:R>)\nOK_FINE_REAL_SPINS = 25 Style Spins (Expires <t:1798607580:R>)\n1_YEN = 1 Lucky Style Spin (Expires <t:1798609980:R>)"
        },
        {
         "asal": "Volleyball Legends #sub-announcements",
-        "waktu": "2026-12-29T17:16:59.006Z",
-        "url": "https://discord.com/channels/1328110081136398427/1358889836098093180/1587519816754012413",
-        "teks": "ok ok heres an actual one, 25 style spins\n```\nOK_FINE_REAL_SPINS\n```\nnow pls stop typing /claim, EXPIRES <t:1798607580:R>"
+        "waktu": "2026-12-29T17:25:46.066Z",
+        "url": "https://discord.com/channels/1328110081136398427/1358889836098093180/1587522027403878451",
+        "teks": "new code, gives exactly what it says\n```\n1_YEN\n```\nEXPIRES <t:1798609980:R>"
        }
       ]
      }
@@ -992,15 +293,15 @@
       "resmi": [
        {
         "asal": "Volleyball Legends #codes",
-        "waktu": "2026-12-29T17:18:25.830Z",
-        "url": "https://discord.com/channels/1328110081136398427/1330373891402764338/1587520180920254607",
-        "teks": "# TEMPORARY CODES\n\n/CLAIM = Coal (Expires <t:1798650000:R>)\nLIFE_CHANGING_MONEY = 1 Yen (Expires <t:1798650720:R>)\nOK_FINE_REAL_SPINS = 25 Style Spins (Expires <t:1798607580:R>)"
+        "waktu": "2026-12-29T17:26:32.490Z",
+        "url": "https://discord.com/channels/1328110081136398427/1330373891402764338/1587522222119976962",
+        "teks": "# TEMPORARY CODES\n\n/CLAIM = Coal (Expires <t:1798650000:R>)\nLIFE_CHANGING_MONEY = 1 Yen (Expires <t:1798650720:R>)\nOK_FINE_REAL_SPINS = 25 Style Spins (Expires <t:1798607580:R>)\n1_YEN = 1 Lucky Style Spin (Expires <t:1798609980:R>)"
        },
        {
         "asal": "Volleyball Legends #codes",
-        "waktu": "2026-12-29T17:14:45.462Z",
-        "url": "https://discord.com/channels/1328110081136398427/1330373891402764338/1587519256629612545",
-        "teks": "# TEMPORARY CODES\n\n/CLAIM = Coal (Expires <t:1798650000:R>)\nLIFE_CHANGING_MONEY = 1 Yen (Expires <t:1798650720:R>)"
+        "waktu": "2026-12-29T17:18:25.830Z",
+        "url": "https://discord.com/channels/1328110081136398427/1330373891402764338/1587520180920254607",
+        "teks": "# TEMPORARY CODES\n\n/CLAIM = Coal (Expires <t:1798650000:R>)\nLIFE_CHANGING_MONEY = 1 Yen (Expires <t:1798650720:R>)\nOK_FINE_REAL_SPINS = 25 Style Spins (Expires <t:1798607580:R>)"
        }
       ]
      }
@@ -1091,26 +392,205 @@
     {
      "code": "LIFE_CHANGING_MONEY",
      "reward": "1 Yen",
-     "sejak": "2026-12-29T17:18:25.830Z",
+     "sejak": "2026-12-29T17:26:32.490Z",
      "endsAt": "2026-12-30T17:12:00.000Z",
      "resmi": true,
-     "date": "2026-12-29T17:18:25.830Z"
+     "date": "2026-12-29T17:26:32.490Z"
     },
     {
      "code": "OK_FINE_REAL_SPINS",
      "reward": "25 Style Spins",
-     "sejak": "2026-12-29T17:18:25.830Z",
+     "sejak": "2026-12-29T17:26:32.490Z",
      "endsAt": "2026-12-30T05:13:00.000Z",
      "resmi": true,
-     "date": "2026-12-29T17:18:25.830Z"
+     "date": "2026-12-29T17:26:32.490Z"
+    },
+    {
+     "code": "1_YEN",
+     "reward": "1 Lucky Style Spin",
+     "sejak": "2026-12-29T17:26:32.490Z",
+     "endsAt": "2026-12-30T05:53:00.000Z",
+     "resmi": true,
+     "date": "2026-12-29T17:26:32.490Z"
     },
     {
      "code": "/CLAIM",
      "reward": "Coal",
-     "sejak": "2026-12-29T17:18:25.830Z",
+     "sejak": "2026-12-29T17:26:32.490Z",
      "endsAt": "2026-12-30T17:00:00.000Z",
      "resmi": true,
-     "date": "2026-12-29T17:18:25.830Z"
+     "date": "2026-12-29T17:26:32.490Z"
+    }
+   ]
+  },
+  "roblox:roll-for-cars": {
+   "nama": "Roll for Cars",
+   "slug": "roll-for-cars",
+   "pemain": 12570,
+   "jenis": "baru",
+   "sejak": "2026-12-29T17:38:08.806Z",
+   "kode": [
+    {
+     "code": "UPDATE291",
+     "reward": "20 min cash",
+     "endsAt": "2027-01-01T17:30:00.000Z",
+     "baru": true,
+     "resmi": true,
+     "s": "bbb8f4ba66",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "Roll for Cars #codes",
+        "waktu": "2026-12-29T17:31:39.990Z",
+        "url": "https://discord.com/channels/1561382357146144938/1578862621753479369/1587523511868465366",
+        "teks": "**New Codes:**\n\n**UPDATE291** - 20 min cash\n**REALCODEUPDATE291** - 1x Christmas Container\n**250KMEMBERS** - 20 mins x3 cash boost\n\nExpires on: <t:1798824600:s> \n\n@everyone"
+       }
+      ]
+     }
+    },
+    {
+     "code": "REALCODEUPDATE291",
+     "reward": "1x Christmas Container",
+     "endsAt": "2027-01-01T17:30:00.000Z",
+     "baru": true,
+     "resmi": true,
+     "s": "7b0df3c6cd",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "Roll for Cars #codes",
+        "waktu": "2026-12-29T17:31:39.990Z",
+        "url": "https://discord.com/channels/1561382357146144938/1578862621753479369/1587523511868465366",
+        "teks": "**New Codes:**\n\n**UPDATE291** - 20 min cash\n**REALCODEUPDATE291** - 1x Christmas Container\n**250KMEMBERS** - 20 mins x3 cash boost\n\nExpires on: <t:1798824600:s> \n\n@everyone"
+       }
+      ]
+     }
+    },
+    {
+     "code": "250KMEMBERS",
+     "reward": "20 mins x3 cash boost",
+     "endsAt": "2027-01-01T17:30:00.000Z",
+     "baru": true,
+     "resmi": true,
+     "s": "845ecd0524",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "Roll for Cars #codes",
+        "waktu": "2026-12-29T17:31:39.990Z",
+        "url": "https://discord.com/channels/1561382357146144938/1578862621753479369/1587523511868465366",
+        "teks": "**New Codes:**\n\n**UPDATE291** - 20 min cash\n**REALCODEUPDATE291** - 1x Christmas Container\n**250KMEMBERS** - 20 mins x3 cash boost\n\nExpires on: <t:1798824600:s> \n\n@everyone"
+       }
+      ]
+     }
+    },
+    {
+     "code": "200KCOMMUNITY",
+     "reward": "Luck Boost (20 minutes)",
+     "baru": true,
+     "s": "e468a26ccd",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "Luck Boost (20 minutes)",
+      "resmi": []
+     }
+    },
+    {
+     "code": "ADVENT24",
+     "reward": "Cash (20 minutes)",
+     "baru": true,
+     "s": "65ea436316",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "Cash (20 minutes)",
+      "resmi": []
+     }
+    },
+    {
+     "code": "ADVENT23",
+     "reward": "Cash (10 minutes)",
+     "baru": true,
+     "s": "464cb70b33",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "Cash (10 minutes)",
+      "resmi": []
+     }
+    },
+    {
+     "code": "22MVISITS",
+     "reward": "5X cash for 10 mins",
+     "endsAt": "2027-01-02T18:30:00.000Z",
+     "resmi": true,
+     "s": "82e75ca34e",
+     "putusan": "ok"
+    },
+    {
+     "code": "ADVENT25",
+     "reward": "30 Mins cash",
+     "endsAt": "2026-12-30T18:30:00.000Z",
+     "resmi": true,
+     "s": "a527a72cb9",
+     "putusan": "ok"
+    },
+    {
+     "code": "AUTOMERGE",
+     "reward": "2x Garage 20 Min",
+     "s": "c0b66cbc81",
+     "putusan": "tahan"
+    }
+   ],
+   "titip": [
+    {
+     "code": "200KCOMMUNITY",
+     "reward": "Luck Boost (20 minutes)",
+     "date": "2026-12-27T18:55:09.326Z",
+     "firstSeenAt": "2026-12-27T18:53:08.673Z"
+    },
+    {
+     "code": "ADVENT24",
+     "reward": "Cash (20 minutes)",
+     "date": "2026-12-27T18:54:40.992Z",
+     "firstSeenAt": "2026-12-27T18:53:08.673Z"
+    },
+    {
+     "code": "ADVENT23",
+     "reward": "Cash (10 minutes)",
+     "date": "2026-12-27T18:54:39.585Z",
+     "firstSeenAt": "2026-12-27T18:53:08.673Z"
+    },
+    {
+     "code": "UPDATE291",
+     "reward": "20 min cash",
+     "sejak": "2026-12-29T17:31:39.990Z",
+     "endsAt": "2027-01-01T17:30:00.000Z",
+     "resmi": true,
+     "date": "2026-12-29T17:31:39.990Z"
+    },
+    {
+     "code": "REALCODEUPDATE291",
+     "reward": "1x Christmas Container",
+     "sejak": "2026-12-29T17:31:39.990Z",
+     "endsAt": "2027-01-01T17:30:00.000Z",
+     "resmi": true,
+     "date": "2026-12-29T17:31:39.990Z"
+    },
+    {
+     "code": "250KMEMBERS",
+     "reward": "20 mins x3 cash boost",
+     "sejak": "2026-12-29T17:31:39.990Z",
+     "endsAt": "2027-01-01T17:30:00.000Z",
+     "resmi": true,
+     "date": "2026-12-29T17:31:39.990Z"
     }
    ]
   }

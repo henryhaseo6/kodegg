@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T17:22:50.241Z",
+ "updatedAt": "2026-12-29T17:32:27.714Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -33,7 +33,7 @@
   "1583710403215630387": "1587492762545295524",
   "1583839939781599292": "1587168995088539821",
   "1584088213268594859": "1587488791525072899",
-  "1584114733475438642": "1587520731544158383",
+  "1584114733475438642": "1587523600372727913",
   "1584467313623699549": "1586294402022641778",
   "1584487925129805874": "1587444818408243291",
   "1584636479571886150": "1587511571288952979",
@@ -44,90 +44,6 @@
   "1587042077743775836": "1587310284719136879"
  },
  "pesan": [
-  {
-   "id": "1585601302619103315",
-   "waktu": "2026-12-24T10:10:33.990Z",
-   "game": "r1999",
-   "platform": "mobile",
-   "server": "Reverse: 1999",
-   "url": "https://discord.com/channels/928141101846650890/1130791835606982686/1585600566090801321",
-   "channelAsal": "Reverse: 1999 #twitter-feed",
-   "kode": [],
-   "kuota": 1,
-   "bahasa": "ko",
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "<@&1132507262020227103> Hey Timekeeper! New tweet has been posted on the Pirate Radio board. Please check it out! [Quoted](https://twitter.com/Reverse1999_GL/status/2136041693925220396) [@Reverse1999Shop](https://twitter.com/Reverse1999Shop/status/2136039225422500232) Sewing Box ",
-   "dihapus": true
-  },
-  {
-   "id": "1585601371967856642",
-   "waktu": "2026-12-24T10:00:27.511Z",
-   "game": "tlon",
-   "platform": "mobile",
-   "server": "The Legend of Neverland Global",
-   "url": "https://discord.com/channels/961211379472293908/962952537378521109/1585598022333497494",
-   "channelAsal": "The Legend of Neverland Global #random-giveaway",
-   "kode": [
-    {
-     "code": "XMAS2026",
-     "reward": null,
-     "endsAt": "2026-12-31T23:59:59.000Z"
-    }
-   ],
-   "gambar": 1,
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [
-    {
-     "kode": "XMAS2026",
-     "status": "aktif"
-    }
-   ],
-   "cuplikan": "🎄 **Merry Christmas 2026, Adventurers! **🎅 @everyone As the festive holiday season begins, we’ve prepared a little Christmas gift for you! Use the gift code below to claim your present in The Legend of Neverland! 💎 🎁 Gift Code: **XMAS2026** Thank you for being part of our jou",
-   "ai": true,
-   "gambarSejak": "2026-12-24T10:22:17.766Z",
-   "ocr": {
-    "selesai": true,
-    "versi": 2,
-    "waktu": "2026-12-24T10:35:14.626Z",
-    "gambar": 1,
-    "jejak": [
-     "Rondlan",
-     "THE LECEND OF",
-     "NEVERLAND",
-     "XMAS2026",
-     "Expiry Date: Jan 31, 2027"
-    ]
-   }
-  },
-  {
-   "id": "1585602791211139144",
-   "waktu": "2026-12-24T10:19:24.500000+00:00",
-   "game": "r1999",
-   "platform": "mobile",
-   "server": "Reverse: 1999",
-   "url": "https://discord.com/channels/928141101846650890/1130791835606982686/1585600566090801321",
-   "channelAsal": "Reverse: 1999 #twitter-feed",
-   "kode": [],
-   "kuota": 1,
-   "bahasa": "ko",
-   "kandidat": [],
-   "cuplikan": "@Radio News Hey Timekeeper! New tweet has been posted on the Pirate Radio board. Please check it out! [Quoted](https://twitter.com/Reverse1999_GL/status/2136041693925220396) [@Reverse1999Shop](https://twitter.com/Reverse1999Shop/status/2136039225422500232) Sewing Box Merchandise "
-  },
-  {
-   "id": "1585602933670551664",
-   "waktu": "2026-12-24T10:19:58.465000+00:00",
-   "game": "nte",
-   "platform": "mobile",
-   "server": "NTE Global Official",
-   "url": "https://discord.com/channels/1224197061889757204/1224240546734673922/1585598010791034890",
-   "channelAsal": "NTE Global Official #🌍┆social-feed",
-   "kode": [],
-   "kandidat": [],
-   "cuplikan": "@Official Media https://www.youtube.com/shorts/pz4dUQ693bg Slices of Life | Nitsa \"That's everything on the shopping list.\" \"Hmm... this shop might be worth investigating too.\" #NTE #NevernesstoEverness #Nitsa #shorts"
-  },
   {
    "id": "1585604797766307923",
    "waktu": "2026-12-24T10:27:22.900000+00:00",
@@ -16654,6 +16570,109 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "we got 55k subs ill give y'all 1 lucky spin per 10k more subs https://www.youtube.com/@Volleyball-Legends-Official Volleyball Legends The OFFICIAL YouTube Channel of Volleyball Legends on Roblox. Play our game rn!",
+   "ai": true
+  },
+  {
+   "id": "1587522158970802197",
+   "waktu": "2026-12-29T17:25:39.916Z",
+   "game": "volleyballlegends",
+   "platform": "roblox",
+   "server": "Volleyball Legends",
+   "url": "https://discord.com/channels/1328110081136398427/1358889836098093180/1587522001608908841",
+   "channelAsal": "Volleyball Legends #sub-announcements",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "alr whatever 4.7k seems like enough for a lucky spin",
+   "ai": true
+  },
+  {
+   "id": "1587522192705327106",
+   "waktu": "2026-12-29T17:25:46.066Z",
+   "game": "volleyballlegends",
+   "platform": "roblox",
+   "server": "Volleyball Legends",
+   "url": "https://discord.com/channels/1328110081136398427/1358889836098093180/1587522027403878451",
+   "channelAsal": "Volleyball Legends #sub-announcements",
+   "kode": [
+    {
+     "code": "1_YEN",
+     "reward": null,
+     "endsAt": "2026-12-30T05:53:00.000Z"
+    }
+   ],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "new code, gives exactly what it says ``` 1_YEN ``` EXPIRES <t:1798609980:R>",
+   "ai": true
+  },
+  {
+   "id": "1587522249060131049",
+   "waktu": "2026-12-29T17:26:32.490Z",
+   "game": "volleyballlegends",
+   "platform": "roblox",
+   "server": "Volleyball Legends",
+   "url": "https://discord.com/channels/1328110081136398427/1330373891402764338/1587522222119976962",
+   "channelAsal": "Volleyball Legends #codes",
+   "kode": [
+    {
+     "code": "LIFE_CHANGING_MONEY",
+     "reward": null,
+     "endsAt": "2026-12-30T17:12:00.000Z"
+    },
+    {
+     "code": "OK_FINE_REAL_SPINS",
+     "reward": "25 Style Spins",
+     "endsAt": "2026-12-30T05:13:00.000Z"
+    },
+    {
+     "code": "1_YEN",
+     "reward": "1 Lucky Style Spin",
+     "endsAt": "2026-12-30T05:53:00.000Z"
+    },
+    {
+     "code": "/CLAIM",
+     "reward": "Coal",
+     "endsAt": "2026-12-30T17:00:00.000Z"
+    }
+   ],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "# TEMPORARY CODES /CLAIM = Coal (Expires <t:1798650000:R>) LIFE_CHANGING_MONEY = 1 Yen (Expires <t:1798650720:R>) OK_FINE_REAL_SPINS = 25 Style Spins (Expires <t:1798607580:R>) 1_YEN = 1 Lucky Style Spin (Expires <t:1798609980:R>)",
+   "ai": true
+  },
+  {
+   "id": "1587523600372727913",
+   "waktu": "2026-12-29T17:31:39.990Z",
+   "game": "roll-for-cars",
+   "platform": "roblox",
+   "server": "Roll for Cars",
+   "url": "https://discord.com/channels/1561382357146144938/1578862621753479369/1587523511868465366",
+   "channelAsal": "Roll for Cars #codes",
+   "kode": [
+    {
+     "code": "UPDATE291",
+     "reward": "20 min cash",
+     "endsAt": "2027-01-01T17:30:00.000Z"
+    },
+    {
+     "code": "REALCODEUPDATE291",
+     "reward": "1x Christmas Container",
+     "endsAt": "2027-01-01T17:30:00.000Z"
+    },
+    {
+     "code": "250KMEMBERS",
+     "reward": "20 mins x3 cash boost",
+     "endsAt": "2027-01-01T17:30:00.000Z"
+    }
+   ],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "**New Codes:** **UPDATE291** - 20 min cash **REALCODEUPDATE291** - 1x Christmas Container **250KMEMBERS** - 20 mins x3 cash boost Expires on: <t:1798824600:s> @everyone",
    "ai": true
   }
  ]

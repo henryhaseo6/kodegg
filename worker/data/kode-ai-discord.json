@@ -8666,6 +8666,23 @@
    "tinjau": {
     "/claim": "kode"
    }
+  },
+  "1587523600372727913": {
+   "sidik": "54e6602f7980",
+   "versi": 2,
+   "waktu": "2026-12-29T17:32:36.851Z",
+   "kode": [
+    "UPDATE291",
+    "REALCODEUPDATE291",
+    "250KMEMBERS"
+   ],
+   "hadiah": {
+    "update291": "20 min cash",
+    "realcodeupdate291": "1x Christmas Container",
+    "250kmembers": "20 mins x3 cash boost"
+   },
+   "mati": [],
+   "ragu": []
   }
  }
 }
