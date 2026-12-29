@@ -1,5 +1,5 @@
 // Catatan KodeGG untuk Survive Dr Doom (Roblox, grup Highlands St 41864646). Bahan: #announcements, #updates, #codes, dan
-// #common-questions Discord resminya (8 sampai 28 Des 2026: ekspor pemilik situs 25 Des 2026, lalu pengumuman yang dibaca bot; kodenya di
+// #common-questions Discord resminya (8 sampai 30 Des 2026: ekspor pemilik situs 25 Des 2026, lalu pengumuman yang dibaca bot; kodenya di
 // worker/src/pengumuman-manual.mjs), serta deskripsi dan event resminya di Roblox (API publik, 26 Des 2026).
 //
 // Peluang spin, pity, dan level Solstice dibaca dari screenshot layar CLASSES yang dipasang developer di #common-questions 20 Des;
@@ -18,8 +18,8 @@ export default {
   halaman: {
     topik: t("Class, Peluang Spin & Mode", "Classes, Spin Odds & Modes"),
     update: t(
-      "Update Survive Dr Doom terbaru: Update 6 dengan God of Stories dan Allfather, mode Incursion, map Asgard, dan rework class.",
-      "The latest Survive Dr Doom updates: Update 6 with God of Stories and Allfather, the Incursion mode, the Asgard map and class reworks.",
+      "Update Survive Dr Doom terbaru: Update 6.5 dengan tujuh jurus baru Doom, lalu Update 6 dengan God of Stories, Allfather, mode Incursion, dan map Asgard.",
+      "The latest Survive Dr Doom updates: Update 6.5 with seven new Doom moves, then Update 6 with God of Stories, Allfather, the Incursion mode and the Asgard map.",
     ),
     panduan: t(
       "Peluang spin dan pity Survive Dr Doom, jurus tiap class, bonus level, mode spesial, map, dan cara menghadapi Doom.",
@@ -28,7 +28,10 @@ export default {
   },
   gambarMilik: "Highlands St",
   gambarAsal: t("dari halaman dan event resminya di Roblox", "comes from its official Roblox page and events"),
-  diperbarui: "2026-12-29T14:22:00Z",
+  diperbarui: "2026-12-29T23:22:00Z",
+  revisi: [
+    { waktu: "2026-12-29T23:22:00Z", di: ["panduan"], id: "Dibetulkan: sejak Update 6.5, stun, cengkeraman, dan ragdoll tidak lagi menghentikan jurus Doom. Ditambah: tujuh jurus baru Doom, perubahan God of Stories dan Gamma Titan, serta harga slot class.", en: "Corrected: since Update 6.5, stuns, grabs and ragdolls no longer stop Doom's moves. Added: seven new Doom moves, the God of Stories and Gamma Titan changes, and class slot prices." },
+  ],
   ringkas: t(
     "Survive Dr Doom adalah game bertahan hidup di Roblox dari Highlands St. Tiap ronde satu pemain menjadi Dr. Doom, dan yang lain harus bertahan sampai waktunya habis dengan class pahlawan dari spin. Gamenya dibuat 6 November 2026 dan sudah dikunjungi lebih dari 3,1 juta kali. Kodenya memberi Lucky Spin.",
     "Survive Dr Doom is a Roblox survival game by Highlands St. Each round one player becomes Dr. Doom and everyone else has to last until the timer runs out, using hero classes from spins. It was created on 6 November 2026 and has passed 3.1 million visits. Its codes give Lucky Spins.",
@@ -36,8 +39,8 @@ export default {
   mendatang: [
     {
       sampai: "2027-01-02T19:00:00Z",
-      id: ["God of Stories dan Allfather sampai 3 Januari, 02.00 WIB", "Setelah itu kedua class terbatas ini tidak lagi keluar dari spin. Kode ODINBROTHERS dan UPDATE6-15MIN berakhir di jam yang sama."],
-      en: ["God of Stories and Allfather until 2 January, 19:00 UTC", "After that these two limited classes leave the spins. The codes ODINBROTHERS and UPDATE6-15MIN end at the same time."],
+      id: ["God of Stories dan Allfather sampai 3 Januari, 02.00 WIB", "Setelah itu kedua class terbatas ini tidak lagi keluar dari spin, dan Mischief Crate serta Thunder Crate ikut hilang. Yang sudah kamu punya tetap milikmu. Kode ODINBROTHERS dan UPDATE6-15MIN berakhir di jam yang sama."],
+      en: ["God of Stories and Allfather until 2 January, 19:00 UTC", "After that these two limited classes leave the spins, and the Mischief Crate and Thunder Crate go too. Anything you already have is yours to keep. The codes ODINBROTHERS and UPDATE6-15MIN end at the same time."],
     },
     {
       sampai: "2027-01-02T19:00:00Z",
@@ -58,7 +61,7 @@ export default {
   tabel: [
     {
       judul: t("Peluang spin biasa", "Normal spin odds"),
-      ket: t("Dari layar CLASSES yang dibagikan developer 21 Desember 2026. Dua class terbatasnya dari catatan Update 6, 27 Desember. Peluangnya bisa berubah sesudah update.", "From the CLASSES screen the developer shared on 20 December 2026. The two limited classes are from the Update 6 notes of 26 December. Odds can change after an update."),
+      ket: t("Dari layar CLASSES yang dibagikan developer 21 Desember 2026. Dua class terbatasnya dari catatan Update 6, 27 Desember. Peluangnya bisa berubah sesudah update. Sejak Update 6.5 gamenya menampilkan peluang pastinya.", "From the CLASSES screen the developer shared on 20 December 2026. The two limited classes are from the Update 6 notes of 26 December. Odds can change after an update. Since Update 6.5 the game shows the exact odds."),
       kolom: { id: ["Rarity", "Peluang"], en: ["Rarity", "Chance"] },
       data: {
         id: [["Common", "45%"], ["Uncommon", "35%"], ["Rare", "14%"], ["Epic", "4%"], ["Legendary", "1,3%"], ["Mythical", "0,5%"], ["Cosmic", "0,1%"], ["God of Stories", "0,1%, terbatas"], ["Allfather", "0,1%, terbatas"]],
@@ -67,14 +70,15 @@ export default {
     },
     {
       judul: t("Jurus tiap class", "What each class does"),
-      ket: t("Hanya class yang dijelaskan di catatan update resmi, 13 sampai 27 Desember 2026.", "Only the classes explained in the official update notes, 12 to 26 December 2026."),
+      ket: t("Hanya class yang dijelaskan di catatan update resmi, 13 sampai 30 Desember 2026.", "Only the classes explained in the official update notes, 12 to 29 December 2026."),
       kolom: { id: ["Class", "Jurus"], en: ["Class", "Moves"] },
       data: {
         id: [
-          ["God of Stories", "Terbatas. Plot Twist, Unwrite, Full Stop, World Tree. Di level 3: Timeline Crash"],
+          ["God of Stories", "Terbatas. Plot Twist, Unwrite, Full Stop, World Tree. Di level 3: Timeline Crash. Sejak Update 6.5 tidak ada second life lagi, Unwrite memulihkan paling banyak 60, World Tree menyelamatkan tim tapi bukan dirinya, dan pukulannya tidak lagi menembus dinding"],
           ["Allfather", "Terbatas. Storm Cleave, Lightning Rush, Godbolt, Thunder Rift. Di level 3: Storm King"],
           ["Arch Sorcerer", "Mandala Discs, dan Sling Ring yang membuat Doom jatuh lewat trapdoor. Di level 3: Infinite Selves dan Portal Storm"],
           ["Overmind", "Legion Strike di tombol X, tanpa pukulan klik kiri lagi. Drone bertahan dua kali lebih lama sejak Update 6"],
+          ["Gamma Titan", "Rampage: damage 25% lebih besar dan max health 30% lebih banyak, sejak Update 6.5"],
           ["Solstice", "Terbatas, sudah keluar dari spin sejak Update 6. Sun Fists, Comet, Sun Lance, Supernova. Isi meter dengan damage, lalu tekan Z sekali per ronde untuk The Void"],
           ["Chaos Witch", "Mythical. M1 Hex Bolts, tahan Q untuk Chaos Grip, tahan R untuk Scarlet Nova"],
           ["Wildcard", "Rare. Q Grand Finale, R Vanishing Act, F Full Deck"],
@@ -85,10 +89,11 @@ export default {
           ["Ring Master", "Tahan Ring Shield untuk menangkis dari semua sisi sampai pecah"],
         ],
         en: [
-          ["God of Stories", "Limited. Plot Twist, Unwrite, Full Stop, World Tree. At level 3: Timeline Crash"],
+          ["God of Stories", "Limited. Plot Twist, Unwrite, Full Stop, World Tree. At level 3: Timeline Crash. Since Update 6.5 there is no second life, Unwrite heals up to 60, World Tree saves the team but not him, and he can no longer hit through walls"],
           ["Allfather", "Limited. Storm Cleave, Lightning Rush, Godbolt, Thunder Rift. At level 3: Storm King"],
           ["Arch Sorcerer", "Mandala Discs, and a Sling Ring that drops Doom through a trapdoor. At level 3: Infinite Selves and Portal Storm"],
           ["Overmind", "Legion Strike on X, with no more left click punch. Drones last twice as long since Update 6"],
+          ["Gamma Titan", "Rampage: 25% more damage and 30% more max health, since Update 6.5"],
           ["Solstice", "Limited, left the spins with Update 6. Sun Fists, Comet, Sun Lance, Supernova. Fill the meter with damage, then press Z once a round for The Void"],
           ["Chaos Witch", "Mythical. M1 Hex Bolts, hold Q for Chaos Grip, hold R for Scarlet Nova"],
           ["Wildcard", "Rare. Q Grand Finale, R Vanishing Act, F Full Deck"],
@@ -104,7 +109,7 @@ export default {
   angka: [
     {
       judul: t("Lucky Spin, pity, dan spin gratis", "Lucky Spins, pity and free spins"),
-      ket: t("Dari layar CLASSES 21 Desember, update 24 dan 27 Desember, dan deskripsi resmi gamenya.", "From the CLASSES screen on 20 December, the 24 and 26 December updates and the official game description."),
+      ket: t("Dari layar CLASSES 21 Desember, update 24, 27, dan 30 Desember, serta deskripsi resmi gamenya.", "From the CLASSES screen on 20 December, the 24, 26 and 29 December updates and the official game description."),
       baris: [
         { nama: "Lucky Spin", id: "Selalu memberi Epic atau lebih tinggi, dengan peluang Mythical 10x.", en: "Always gives Epic or better, with 10x Mythical luck." },
         { nama: t("Pity Mythic", "Mythic pity"), id: "Hitungannya sampai 400.", en: "The counter goes up to 400." },
@@ -112,6 +117,7 @@ export default {
         { nama: t("God of Stories dan Allfather", "God of Stories and Allfather"), id: "0,1% di spin biasa dan 2% di Lucky Spin, sampai event God of Stories berakhir.", en: "0.1% on a normal spin and 2% on a Lucky Spin, until the God of Stories event ends." },
         { nama: t("Class terbatas", "Limited classes"), id: "Tidak bisa dobel: class terbatas yang sudah kamu punya tidak akan keluar lagi.", en: "No duplicates: you can't roll a limited class you already own." },
         { nama: t("Spin gratis", "Free spins"), id: "1 spin tiap 10 menit, ditambah 1 spin kalau kamu memberi like dan bergabung dengan grupnya.", en: "1 spin every 10 minutes, plus 1 spin for liking the game and joining the group." },
+        { nama: t("Slot class", "Class slots"), id: "Slot 7 sampai 10 kini masing-masing $30.000, sejak Update 6.5. Sebelumnya sampai $50.000.", en: "Slots 7 to 10 are now $30,000 each, since Update 6.5. They were up to $50,000." },
       ],
     },
     {
@@ -132,7 +138,7 @@ export default {
     },
     {
       judul: t("Menghadapi Dr. Doom", "Facing Dr. Doom"),
-      ket: t("Kekuatannya menurut catatan update resmi sampai 27 Desember 2026.", "His abilities according to the official update notes up to 26 December 2026."),
+      ket: t("Kekuatannya menurut catatan update resmi sampai 30 Desember 2026.", "His abilities according to the official update notes up to 29 December 2026."),
       baris: [
         { nama: "Health", id: "Maksimal 3.000, dan disesuaikan otomatis supaya peluang menang kedua pihak mendekati 50/50.", en: "3,000 at most, and auto-balanced to aim for a 50/50 win rate." },
         { nama: "Lifesteal", id: "Makin kuat class yang ia kalahkan, makin banyak health yang ia dapat. Sejak Update 6 jumlahnya tinggal setengah.", en: "The stronger the class he defeats, the more he heals. Since Update 6 he heals half as much." },
@@ -140,10 +146,24 @@ export default {
         { nama: t("Waktu ronde", "Round time"), id: "Kill tidak lagi menambah waktu, sejak Update 6.", en: "Kills no longer add extra time, since Update 6." },
         { nama: "Scrying Eye", id: "Mata hidup yang ia lempar. Mata ini menampakkan survivor di balik tembok dan mengejar dengan sinar.", en: "A living eye he throws. It reveals survivors through walls and chases them with a beam." },
         { nama: "Sentinel", id: "Pengganti Doombot. Lebih mudah dihindari, tapi pukulannya lebih sakit dan bisa mencengkeram.", en: "They replaced the Doombots. Easier to dodge, but they hit harder and can grab." },
-        { nama: "Stun", id: "Doom tidak bisa lagi mengabaikan stun.", en: "Doom can no longer shrug off stuns." },
+        { nama: "Stun", id: "Sejak Update 6.5 jurusnya tidak bisa dibatalkan lagi. Stun, cengkeraman, dan ragdoll tidak menghentikannya di tengah jurus, tapi kamu masih bisa melukainya.", en: "Since Update 6.5 his moves can't be cancelled. Stuns, grabs and ragdolls won't stop him mid-move, but you can still damage him." },
+        { nama: "Gravity Well", id: "Damage-nya 60 sejak Update 6.5, sebelumnya 50.", en: "Its damage is 60 since Update 6.5, up from 50." },
         { nama: t("Ancang-ancang", "Wind-ups"), id: "Sebagian jurusnya kini punya jeda lebih lama sebelum mengenai, jadi perhatikan gerakannya.", en: "Some of his moves now take longer to wind up, so watch for them." },
-        { nama: t("Peti", "Chests"), id: "Buka peti untuk perlengkapan dan lemparan: frag, stun, dan smoke.", en: "Open chests for gear and throwables: frag, stun and smoke." },
+        { nama: t("Peti", "Chests"), id: "Buka peti untuk perlengkapan dan lemparan: frag, stun, dan smoke. Sejak Update 6.5 tiap peti yang kamu buka memulihkan 15% health, dan tidak ada lagi yang kosong.", en: "Open chests for gear and throwables: frag, stun and smoke. Since Update 6.5 each one you open heals 15% of your health, and none are empty." },
         { nama: t("Giliran jadi Doom", "Your turn as Doom"), id: "Peluangmu naik tiap ronde selama belum terpilih, dan persentase di layar adalah peluang aslinya. Tidak mau jadi Doom? Nyalakan setting Survivor Only.", en: "Your chance goes up every round you are not picked, and the % on screen is the real one. Don't want to be Doom? Turn on the Survivor Only setting." },
+      ],
+    },
+    {
+      judul: t("Tujuh jurus baru Doom", "Doom's seven new moves"),
+      ket: t("Dari catatan Update 6.5, 30 Desember 2026.", "From the Update 6.5 notes of 29 December 2026."),
+      baris: [
+        { nama: "Range Stomp", id: "Gelombang kejut yang menghancurkan dinding. Lompat untuk menghindarinya.", en: "A shockwave that breaks walls. Jump to dodge it." },
+        { nama: "Black Hole", id: "Menarik semua orang ke dalam, lalu meledak.", en: "Drags everyone in, then blows up." },
+        { nama: "Dark Shadows", id: "Mencengkeram semua orang di dekatnya, lalu melempar mereka.", en: "Grabs everyone nearby and hurls them." },
+        { nama: "Doom's Verdict", id: "Menarikmu ke satu pukulan yang sangat besar.", en: "Pulls you into one enormous punch." },
+        { nama: "Doom's Judgment", id: "Sinar yang menembus dan merobek dinding.", en: "A beam that tears through walls." },
+        { nama: "Doom's Bulwark", id: "Dinding sihir yang meledak saat pecah.", en: "A magic wall that explodes when it breaks." },
+        { nama: "Insolence", id: "Kalau kamu memukulnya dari depan, ia menghentikanmu dengan dua jari.", en: "Hit him from the front and he stops you with two fingers." },
       ],
     },
     {
@@ -167,7 +187,7 @@ export default {
     },
     {
       judul: t("Skin crate Update 6", "Update 6 skin crates"),
-      ket: t("Dari catatan update 27 Desember 2026. Tiap crate hanya ada 5.000 dan hilang begitu habis.", "From the 26 December 2026 update notes. There are only 5,000 of each crate, and sold out means gone."),
+      ket: t("Dari catatan update 27 Desember 2026. Tiap crate hanya ada 5.000 dan hilang begitu habis. Keduanya hanya bisa didapat sampai 3 Januari, 02.00 WIB.", "From the 26 December 2026 update notes. There are only 5,000 of each crate, and sold out means gone. Both are only available until 2 January, 19:00 UTC."),
       baris: [
         { nama: "Mischief Crate", id: "15 skin, yang tertinggi Midnight King.", en: "15 skins, with Midnight King as the top one." },
         { nama: "Thunder Crate", id: "15 skin, sebagian dengan jurus baru. Yang tertinggi God Slayer.", en: "15 skins, some with new moves. The top one is God Slayer." },
