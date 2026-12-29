@@ -1,87 +1,27 @@
 {
  "v": 1,
  "game": {
-  "roblox:trench-decay": {
-   "nama": "Trench Decay",
-   "slug": "trench-decay",
-   "pemain": 517,
-   "jenis": "baru",
-   "sejak": "2026-12-28T18:36:21.484Z",
+  "roblox:mud-fishing": {
+   "nama": "Mud Fishing",
+   "slug": "mud-fishing",
+   "pemain": 2927,
+   "jenis": "susulan",
+   "sejak": "2026-12-29T02:07:05.501Z",
    "kode": [
     {
-     "code": "THEFIRSTWAR",
-     "reward": null,
-     "kuota": 1,
-     "baru": true,
-     "resmi": true,
-     "s": "d5698d99dd",
-     "putusan": "ok"
-    },
-    {
-     "code": "VERFALLAGAIN",
+     "code": "RELEASE",
      "reward": null,
      "resmi": true,
-     "s": "a1a08043f8",
-     "putusan": "ok"
-    },
-    {
-     "code": "ATRIBUTETOTHEWEST",
-     "reward": "free war bond to get his iconic outfit from The Good, The Bad, and The Ugly",
-     "resmi": true,
-     "s": "eae50f7a32",
-     "putusan": "ok"
-    },
-    {
-     "code": "SANTASNICELIST",
-     "reward": "+1 gift open",
-     "resmi": true,
-     "s": "ae1db887db",
-     "putusan": "ok"
-    },
-    {
-     "code": "DONTOPENTOOSOON",
-     "reward": "+1 gift open",
-     "resmi": true,
-     "s": "8a979bfffe",
-     "putusan": "ok"
-    },
-    {
-     "code": "MEDALSFORCHRISTMAS",
-     "reward": "2,000 medals",
-     "resmi": true,
-     "s": "1265cf960c",
-     "putusan": "ok"
-    },
-    {
-     "code": "NOTREALLYAWRAPPEDGIFT",
-     "reward": "one Cosmetics, one Charms and one Regalia crate",
-     "resmi": true,
-     "s": "0bca472b9f",
-     "putusan": "ok"
-    },
-    {
-     "code": "DEADWESTISINTRENCHDECAYSUNIVERSE",
-     "reward": "Warbond",
-     "resmi": true,
-     "s": "c77121cc7f",
-     "putusan": "ok"
-    },
-    {
-     "code": "BUGFIXER",
-     "reward": "1,000 Medals",
-     "resmi": true,
-     "s": "be7cbdad9a",
-     "putusan": "ok"
-    }
-   ],
-   "titip": [
-    {
-     "code": "THEFIRSTWAR",
-     "reward": "",
-     "sejak": "2026-12-28T18:02:56.603Z",
-     "kuota": 1,
-     "resmi": true,
-     "date": "2026-12-28T18:02:56.603Z"
+     "s": "be100323b2",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "…Unlock 10 zones, from Summer Forest to Sakura Gardens\n✨ Hunt SHINY fish & 13 mutations like Neon, Radioactive & GLITCHED\n⛈️ Blood Moon, Aurora, Gold Rush & the Golden Spot boost your Luck & cash\n🐉 Pull out the ECLIPSE DRAGON & the CORAL TITAN! 🌸\n\n🎁 CODES: RELEASE\n\n👍 Like & ⭐ Favorite for more updates!\n👥 Join the group for a FREE Epic fish!\n💬 Join the community server for updates & new codes!\n❤️ Thanks for playing!"
+       }
+      ]
+     }
     }
    ]
   }
