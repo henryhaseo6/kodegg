@@ -150,6 +150,9 @@ export const PENGUMUMAN_MANUAL = [
   // 28 Des: pesannya sudah dihapus developer. Isinya dari salinan pemain di #questions pukul 17.35 UTC (1798479300 = 17.35 UTC).
   { game: "volleyballlegends", platform: "roblox", waktu: "2026-12-28T17:20:00Z", server: "Volleyball Legends #codes", url: null, dariTeks: true,
     teks: "SORRY GUYS WE GAVE OUT TOO MANY LUCKY SPINS, HERE'S 20 NORMAL ONES\nSORRY_WE_GAVE_TOO_MANY_SPINS\nEXPIRES <t:1798479300:f>", kode: [{ code: "SORRY_WE_GAVE_TOO_MANY_SPINS", reward: "20 Normal Style Spins", endsAt: "2026-12-28T17:35:00Z" }] },
+  // 29 Des: kode dua menit (1798566487 = 17.48.07 UTC). Bot membaca hadiahnya tanpa batas waktunya, jadi tampil aktif sesudah habis.
+  { game: "volleyballlegends", platform: "roblox", waktu: "2026-12-29T17:46:11Z", server: "Volleyball Legends #sub-announcements", url: "https://discord.com/channels/1328110081136398427/1358889836098093180/1587527163903475804", dariTeks: true,
+    teks: "no rush with this one\nTAKE_YOUR_TIME\n1 lucky style spin, EXPIRES <t:1798566487:R>", kode: [{ code: "TAKE_YOUR_TIME", reward: "1 lucky style spin", endsAt: "2026-12-29T17:48:07Z" }] },
   // Dua update sebelumnya, dari #announcements (copasan yang sama). Kode Update 1–98: riwayat-volleyball.mjs.
   // Dua kode 25 Des yang cuma sekali tertulis di #codes: KEEP_ON_SPINNING (17.28 UTC) sudah tak ada di daftar 18.02 dan sesudahnya,
   // PLEASE_GIMME_AKARI (18.02 UTC) tak ada di daftar 18.34 sampai 19.46. Per 29 Des pesannya sudah dihapus dari #codes, jadi mati.
