@@ -1483,7 +1483,8 @@ export const PENGUMUMAN_MANUAL = [
     { game: "rensselaer-county", nama: "Rensselaer County", event: "5730040511794905753", waktu: "2026-12-23T23:30:01Z", teks: "CODE: CHRISTMAS26", kode: [{ code: "CHRISTMAS26" }] },
     { game: "monster-forest", nama: "Monster Forest", event: "8191226136871699092", waktu: "2026-12-24T09:50:05Z", teks: "December 24, 2026 Update (CODE: 2026Christmas)", kode: [{ code: "2026Christmas" }] },
     // Dicocokkan dengan teks utuh event-nya 25 Des 2026: hadiah dan tanggal berakhir kodenya tak disebut.
-    { game: "decorate-a-cake", nama: "Decorate a Cake", event: "979208251690320473", waktu: "2026-12-24T20:00:49Z", teks: "LIMITED Christmas Party\nCode: XMAS", kode: [{ code: "XMAS" }] },
+    // Hadiahnya dari pengumuman grup resminya 25 Des 2026: "special code XMAS for a FREE boost!"; di event-nya tak disebut.
+    { game: "decorate-a-cake", nama: "Decorate a Cake", event: "979208251690320473", waktu: "2026-12-24T20:00:49Z", teks: "LIMITED Christmas Party\nCode: XMAS", kode: [{ code: "XMAS", reward: "FREE boost" }] },
     // Dicocokkan dengan teks utuh event-nya 25 Des 2026. Bot cuma menemukan "holiday"; "2027" di kalimat yang sama juga kode.
     { game: "build-your-own-idol-group", nama: "Build Your Own Idol Group", event: "6877297021496197731", waktu: "2026-12-25T04:15:06Z", teks: "Use Codes: 'holiday' & '2027' for Coins & Gems!", kode: [{ code: "holiday", reward: "Coins & Gems" }, { code: "2027", reward: "Coins & Gems" }] },
     // 750K mirip target like, tapi developer menulisnya sebagai kode di event ini dan di deskripsi gamenya. Dua kode lainnya dibaca bot dari deskripsi.
