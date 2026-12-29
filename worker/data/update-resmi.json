@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T02:48:33.459Z",
+ "updatedAt": "2026-12-29T03:11:49.380Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -1867,6 +1867,42 @@
    }
   ],
   "bloxfruits": [
+   {
+    "id": "1587303451535212688",
+    "waktu": "2026-12-29T02:42:56.968Z",
+    "url": "https://discord.com/channels/586704051148816385/586709988978851841/1587299858903990406",
+    "jenis": "update",
+    "judul": {
+     "id": "Perbaikan trading, relic, dan combat",
+     "en": "Trading, relic and combat fixes"
+    },
+    "isi": {
+     "id": "Masalah trading yang mengunci pemain dibetulkan, dan stats Relics kini naik sesuai rarity. Hidden substat muncul di level 25, lalu banyak bug combat, sea, dan visual diperbaiki.",
+     "en": "The trading lockout is fixed and Relics stats now scale properly with rarity. Hidden substats appear at level 25, and many combat, sea and visual bugs are fixed."
+    },
+    "rincian": {
+     "id": [
+      "Trading: terkunci dengan \"Your data is still saving\" dibetulkan, buah yang tidak muat di pemain lain ditolak saat ditambahkan, dan team menu terbuka lebih cepat",
+      "Relics: main stat sedikit lebih rendah di Common sampai Rare dan lebih tinggi di Mythical, substat upgrade lebih kecil di bawah Mythical",
+      "Hidden substat: muncul di level 25, sebelumnya level 50",
+      "Trinkets: Trinket lama yang sudah graded memberi lebih banyak Dust dan ada di halaman Relics bagian Other",
+      "Combat: Bounty/Honor, Draco's Primordial Reign, Godhuman C, Dark Blade X, Awakened Flame V, Venom C, North Dragon, dan Dragon X diperbaiki. Rabbit V4 bisa di-charge di controller",
+      "Pain Ghosts dan Eagle: Pain Ghosts kini cukup cepat untuk mengejar pemain yang berlari, dan Whirlwind Release milik Eagle membuat stun lebih lama",
+      "Sea: kapal di bawah rock arches Sea 3, lava volcano Prehistoric Island, dan scroll trial terakhir Yama dan Tushita untuk Cursed Dual Katana diperbaiki. Sea enemies tidak lagi spawn di balik batu dan pulau",
+      "Visual: transformasi North Dragon, es Frostbound, warna buah Snow Leopard Tiger, warna Aura, dan tanda Evil Eye diperbaiki"
+     ],
+     "en": [
+      "Trading: the \"Your data is still saving\" lockout is fixed, fruits the other player has no room for are refused when added, and the team menu opens sooner",
+      "Relics: main stats are slightly lower on Common to Rare and higher on Mythical, and substat upgrades are smaller below Mythical",
+      "Hidden substats: now appear at level 25 instead of 50",
+      "Trinkets: old graded Trinkets give more Dust and are on the Relics page under Other",
+      "Combat: fixes for Bounty/Honor, Draco's Primordial Reign, Godhuman C, Dark Blade X, Awakened Flame V, Venom C, North Dragon and Dragon X. Rabbit V4 can be charged on controller",
+      "Pain Ghosts and Eagle: Pain Ghosts are now fast enough to catch running players, and Eagle's Whirlwind Release stuns for longer",
+      "Sea: ships under the Sea 3 rock arches, Prehistoric Island's volcano lava and the last Yama and Tushita scroll trials for Cursed Dual Katana are fixed. Sea enemies no longer spawn behind rocks and islands",
+      "Visuals: fixes for North Dragon's transformation, Frostbound's ice swords, the Snow Leopard Tiger fruit, Aura colors and Evil Eye's mark"
+     ]
+    }
+   },
    {
     "id": "1585884936786483665",
     "waktu": "2026-12-25T05:00:33.247Z",
@@ -11460,7 +11496,7 @@
   ],
   "tlon": [
    {
-    "id": "1587298816732962856",
+    "id": "1587303977819701511",
     "waktu": "2026-12-29T02:00:05.430Z",
     "url": "https://discord.com/channels/961211379472293908/961485134010408980/1587289073091874837",
     "jenis": "jadwal",
@@ -14773,7 +14809,11 @@
   "1587298816732962856": "8f3afb75e6ce",
   "1587298392269127884": "775d7d5ceb89",
   "1587298333188431946": "28b259a93eff",
-  "1587298475140325508": "527bc47de0e5"
+  "1587298475140325508": "527bc47de0e5",
+  "1587303977819701511": "8f3afb75e6ce",
+  "1587303513669632021": "45f1a7abd059",
+  "1587303571827990543": "ba76d2025bb9",
+  "1587303451535212688": "e9aa18b0da27"
  },
  "grupPada": [
   "2026-12-28T08:28:39.491Z",
