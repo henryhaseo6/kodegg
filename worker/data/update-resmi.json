@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T02:06:57.890Z",
+ "updatedAt": "2026-12-29T02:21:59.289Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -4847,6 +4847,21 @@
    }
   ],
   "gov": [
+   {
+    "id": "1587293580295278796",
+    "waktu": "2026-12-29T02:00:08.572Z",
+    "url": "https://discord.com/channels/946719263866101821/946719766758973460/1587289086270509399",
+    "jenis": "event",
+    "sampai": "2027-01-22",
+    "judul": {
+     "id": "Kostum White Moment untuk Snow Crane",
+     "en": "White Moment costume for Snow Crane"
+    },
+    "isi": {
+     "id": "Kostum baru Snow Crane, White Moment, bisa didapat dari WHITE MOMENT PASS dan sudah ber-voice penuh. Periodenya 1 Januari 2027 pukul 00:00 sampai 22 Januari 2027 pukul 04:59 (UTC+9).",
+     "en": "Snow Crane's new costume, White Moment, can be obtained from the WHITE MOMENT PASS and comes with full VO. It runs from 1 January 2027, 00:00 to 22 January 2027, 04:59 (UTC+9)."
+    }
+   },
    {
     "id": "1586678115936116863",
     "waktu": "2026-12-27T09:13:50.339Z",
@@ -14708,7 +14723,8 @@
   "1587210016530632920": "8272d5dd98ea",
   "1587243821752975909": "75b9ab561591",
   "1587253333654118571": "17065f5160d9",
-  "1587267774734925869": "4c8f875fa3d2"
+  "1587267774734925869": "4c8f875fa3d2",
+  "1587293580295278796": "a9b8ba21b571"
  },
  "grupPada": [
   "2026-12-28T08:28:39.491Z",
