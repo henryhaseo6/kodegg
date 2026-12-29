@@ -65,6 +65,7 @@ import { RIWAYAT_RIVALS } from "./riwayat-rivals.mjs";
 import { RIWAYAT_DRIVING_EMPIRE } from "./riwayat-driving-empire.mjs";
 import { RIWAYAT_FISCH } from "./riwayat-fisch.mjs";
 
+const AKHIRAN_DESKRIPSI = "(deskripsi game di Roblox)";
 export const PENGUMUMAN_MANUAL = [
   // Shinobi Origins — #codes 23 Des 2026. Pembaca otomatis mengambil dua kode lainnya, tapi melewatkan 80KDC di baris pertama.
   { game: "shinobi-origins", platform: "roblox", waktu: "2026-12-23T21:20:05Z", server: "Shinobi Origins #codes", url: "https://discord.com/channels/1572328438461890660/1572445218983383040/1585406671839170712", dariTeks: true,
@@ -1529,8 +1530,11 @@ export const PENGUMUMAN_MANUAL = [
     { game: "block-tower", nama: "Block Tower", waktu: "2026-12-25T19:42:55Z", berlaku: "2026-12-26T23:59:59Z", teks: "Use code MERRYCHRISTMAS for an exclusive skin and coins.\nValid until the 26th.", kode: [{ code: "MERRYCHRISTMAS", reward: "Gingerbread Skin and 500 Coins" }] },
     // Baru bisa ditukar mulai 3 Jan 16:00 UTC, jadi syaratnya ikut ditulis di hadiahnya. "only 48 hours" dihitung dari jam mulai itu.
     { game: "reel-for-soccer-cards", nama: "Reel for Soccer Cards!", waktu: "2026-12-28T20:01:44.080Z", teks: "CODES THAT START JANUARY 3, 4 PM UTC:\nFROZEN – Legendary Card\nOG2027 – OG Card (only 48 hours, Rebirth 1+)", kode: [{ code: "FROZEN", reward: "Legendary Card (from January 3, 4 PM UTC)", permanen: true }, { code: "OG2027", reward: "OG Card (from January 3, 4 PM UTC, only 48 hours, Rebirth 1+)", endsAt: "2027-01-05T16:00:00Z" }] },
-  ].map(({ nama, ...e }) => ({ platform: "roblox", server: `${nama} (deskripsi game di Roblox)`, dariTeks: true, ...e })),
+  ].map(({ nama, ...e }) => ({ platform: "roblox", server: `${nama} ${AKHIRAN_DESKRIPSI}`, dariTeks: true, ...e })),
 ];
+
+/** Entri yang disalin tangan dari deskripsi resmi game di Roblox, bukan dari Discord (`server` = asal kodenya). */
+export const dariDeskripsiGame = (server) => String(server ?? "").endsWith(AKHIRAN_DESKRIPSI);
 
 /** Entri manual → bentuk yang sama dengan pesan di data/discord-feed.json. */
 export function pesanManual(daftar = PENGUMUMAN_MANUAL) {
@@ -1547,7 +1551,7 @@ export function pesanManual(daftar = PENGUMUMAN_MANUAL) {
       game: p.game,
       platform: p.platform,
       server: p.server,
-      url: p.url ?? undangan,
+      url: p.url ?? (dariDeskripsiGame(p.server) ? null : undangan),
       manual: true,
       kode: r.kode,
       ...(r.semuaLamaMati || p.matikanSumber ? { semuaLamaMati: true } : {}),

@@ -15,6 +15,7 @@ import { petaVote, matiOlehVote } from "../../../worker/src/vote-kuota.mjs";
 import { kodeLikeHabis } from "../../../worker/src/kode-like.mjs";
 import { mungkinHabis } from "./mungkin-habis.mjs";
 import { kodeDiscord, pengumumanPertama, batasSemuaMati, matiBersama, SUMBER as DISCORD_RESMI, SUMBER_KOMUNITAS as DISCORD_KOMUNITAS } from "../../../worker/src/sources/discord-resmi.mjs";
+import { dariDeskripsiGame } from "../../../worker/src/pengumuman-manual.mjs";
 import { hadiahSamar } from "../../../worker/src/discord-kode.mjs";
 import { hadiahTanpaCatatan, pisahSyarat } from "../../../worker/src/hadiah-den.mjs";
 import { ROBLOX_REDEEM_NOTE } from "../../../worker/src/roblox-games.mjs";
@@ -370,9 +371,12 @@ const olahDeskripsi = memoOnFiles(DESK, async () => {
     // Server "komunitas" (tak terbukti resmi) tak masuk kelompok kode resmi.
     if (!raw.games?.[g] || k.komunitas) continue;
     {
+      // Disalin tangan dari deskripsi gamenya: jalurnya sama dengan pengumuman Discord, tapi sumbernya
+      // deskripsi (Reel for Soccer Cards FROZEN, 29 Des 2026: sempat tertulis "via Discord resmi").
+      const diDeskripsi = dariDeskripsiGame(k.server);
       const sama = (per[g] ?? []).find((x) => x.code.toLowerCase() === k.code.toLowerCase());
       if (sama) {
-        Object.assign(sama, { urlDiscord: k.url, rewardResmi: k.reward ?? null, endsAt: k.endsAt ?? sama.endsAt ?? null, sejakDiscord: sama.sejakDiscord ?? k.date, ...(k.tungguRestart ? { tungguRestart: k.tungguRestart } : {}) });
+        Object.assign(sama, { urlDiscord: diDeskripsi ? null : k.url, rewardResmi: k.reward ?? null, endsAt: k.endsAt ?? sama.endsAt ?? null, sejakDiscord: sama.sejakDiscord ?? k.date, ...(k.tungguRestart ? { tungguRestart: k.tungguRestart } : {}) });
         continue;
       }
       // `namaLama`: kode baru yang memakai lagi nama kode mati (Car Dealership Tycoon HAPPYHOLIDAYS, 23 Des 2026; HappyHolidays
@@ -396,7 +400,7 @@ const olahDeskripsi = memoOnFiles(DESK, async () => {
       const aktif = jenis === "aktif" || jenis === "ejaan-aktif" ? cocok : mirip;
       const kembar = aktif ? (aktifPer[g] ?? []).filter((x) => x !== aktif && (kunciKode(x) === kunciKode(k.code) || kodeMirip(k.code, [x]))) : [];
       // Pengumumannya tak menyebut hadiah → yang pernah dicatat sumbernya sebelum kodenya lenyap.
-      (per[g] ??= []).push({ code: k.code, reward: k.reward ?? lenyapnya?.reward ?? null, rewardResmi: hadiahSamar(k.reward) ? null : k.reward ?? null, sejak: k.date, sebelum: false, aktif: aktif ?? null, kembar, dari: "discord", ...(k.masihAktif ? { masihAktif: true } : {}), ...(k.tungguRestart ? { tungguRestart: k.tungguRestart } : {}), urlDiscord: k.url, endsAt: k.endsAt ?? null, cekKuota: !!k.cekKuota, ...(nasib === "ragu" ? { ragu: true } : {}), batas: k.batas ?? null });
+      (per[g] ??= []).push({ code: k.code, reward: k.reward ?? lenyapnya?.reward ?? null, rewardResmi: hadiahSamar(k.reward) ? null : k.reward ?? null, sejak: k.date, sebelum: false, aktif: aktif ?? null, kembar, dari: "discord", ...(diDeskripsi ? { diDeskripsi: true } : {}), ...(k.masihAktif ? { masihAktif: true } : {}), ...(k.tungguRestart ? { tungguRestart: k.tungguRestart } : {}), urlDiscord: k.url, endsAt: k.endsAt ?? null, cekKuota: !!k.cekKuota, ...(nasib === "ragu" ? { ragu: true } : {}), batas: k.batas ?? null });
     }
   }
   return { per, hapus };
@@ -448,7 +452,7 @@ const kodeDiscordSaja = memoOnFiles(DESK, async () => {
         date: k.sejak, firstSeenAt: k.sejak, endsAt: k.endsAt ?? null,
         // Sumbernya ditandai lewat dariDiscord/urlDiscord saja (CodeRow menulis
         // "via Discord resmi" sekali) — sama dengan kartu kelompok resmi di halaman game.
-        dariDiscord: true, urlDiscord: k.urlDiscord ?? null,
+        dariDeskripsi: !!k.diDeskripsi, dariDiscord: !k.diDeskripsi, urlDiscord: k.urlDiscord ?? null,
         ...(k.cekKuota ? { cekKuota: true } : {}),
         ...(k.tungguRestart ? { tungguRestart: k.tungguRestart } : {}),
         ...(k.ragu ? { srcCheck: true } : {}),
@@ -574,8 +578,8 @@ function kartuResmi(id, g, active, daftar) {
     if (a && terpakai.has(a.code)) continue;
     const reward = hadiahKartu(k, a);
     const dasar = {
-      dariDeskripsi: k.dari !== "discord",
-      dariDiscord: k.dari === "discord" || !!k.urlDiscord,
+      dariDeskripsi: k.dari !== "discord" || !!k.diDeskripsi,
+      dariDiscord: (k.dari === "discord" && !k.diDeskripsi) || !!k.urlDiscord,
       urlDiscord: k.urlDiscord ?? null,
       // Kode berkuota lewat masa aktifnya (TINGKAT_KUOTA) → CEK DULU.
       cekKuota: !!k.cekKuota || mungkinHabis(id, k.code, k.sejak),
