@@ -7634,7 +7634,7 @@
   "patient": {
    "tulis": "Patient",
    "pertama": 1785997647571,
-   "terakhir": "2026-12-20",
+   "terakhir": "2026-12-29",
    "awal": true
   },
   "cause": {
@@ -12551,7 +12551,7 @@
   "curse": {
    "tulis": "curse",
    "pertama": 1785997647571,
-   "terakhir": "2026-12-15",
+   "terakhir": "2026-12-29",
    "awal": true
   },
   "robuyasu": {
@@ -34149,7 +34149,7 @@
   "patient": {
    "tulis": "patient",
    "pertama": 1785997647571,
-   "terakhir": "2026-12-20",
+   "terakhir": "2026-12-29",
    "awal": true
   },
   "patriot": {
@@ -51907,7 +51907,7 @@
   "curse": {
    "tulis": "Curse",
    "pertama": 1785997647571,
-   "terakhir": "2026-12-15",
+   "terakhir": "2026-12-29",
    "awal": true
   },
   "refreshes": {
@@ -60372,6 +60372,16 @@
   "north": {
    "tulis": "North",
    "pertama": 1798401973668,
+   "terakhir": "2026-12-29"
+  },
+  "domain": {
+   "tulis": "Domain",
+   "pertama": 1798546406993,
+   "terakhir": "2026-12-29"
+  },
+  "expansions": {
+   "tulis": "Expansions",
+   "pertama": 1798546406993,
    "terakhir": "2026-12-29"
   }
  },
@@ -84377,7 +84387,7 @@
   "curse": {
    "tulis": "Curse",
    "pertama": 1795863984225,
-   "terakhir": "2026-12-15"
+   "terakhir": "2026-12-29"
   }
  },
  "strikeborn": {
@@ -115091,6 +115101,11 @@
    "tulis": "LUCKYPAWS",
    "pertama": 1798420583542,
    "terakhir": "2026-12-29"
+  },
+  "patient": {
+   "tulis": "patient",
+   "pertama": 1798546406993,
+   "terakhir": "2026-12-29"
   }
  },
  "ragdoll-fight-club": {
@@ -120146,6 +120161,13 @@
   "angel": {
    "tulis": "Angel",
    "pertama": 1798538784614,
+   "terakhir": "2026-12-29"
+  }
+ },
+ "thrift-off": {
+  "thrift": {
+   "tulis": "Thrift",
+   "pertama": 1798546406993,
    "terakhir": "2026-12-29"
   }
  }

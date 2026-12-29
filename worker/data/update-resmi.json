@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T12:11:50.262Z",
+ "updatedAt": "2026-12-29T12:14:25.898Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -1096,6 +1096,20 @@
     "isi": {
      "id": "Trade Update membawa Trade Resort Rework, yang menghadirkan trade resort baru ke Anímon, bersama DBZ Story.",
      "en": "The Trade Update comes with a Trade Resort Rework, bringing a new trade resort to Anímon, along with DBZ Story."
+    }
+   },
+   {
+    "id": "1586051075079729416",
+    "waktu": "2026-12-25T16:00:43.703Z",
+    "url": "https://www.roblox.com/events/755695663095874123",
+    "jenis": "update",
+    "judul": {
+     "id": "Update Christmas dan Marineford membawa Boss serta Story",
+     "en": "Christmas and Marineford update brings Boss and Story content"
+    },
+    "isi": {
+     "id": "Update ini menambahkan konten event eksklusif dan kelanjutan cerita utama game.",
+     "en": "The update adds exclusive event content and more of the main game story."
     }
    }
   ],
@@ -5734,6 +5748,20 @@
    }
   ],
   "ice-fishing-simulator": [
+   {
+    "id": "1586715275380822308",
+    "waktu": "2026-12-27T12:00:01.395Z",
+    "url": "https://www.roblox.com/events/918592821137638048",
+    "jenis": "update",
+    "judul": {
+     "id": "The New Year's Update hadirkan pertunjukan kembang api di danau",
+     "en": "The New Year's Update brings fireworks shows to the lake"
+    },
+    "isi": {
+     "id": "Mulai New Year's Eve, kembang api menyala tiap jam di danau, total 26 pertunjukan. Ada juga New Year's Shop berisi furnishing waktu terbatas, lagu toko baru, dan hadiah yang bisa ditangkap.",
+     "en": "Starting New Year's Eve, fireworks light up the lake every hour, with 26 shows in all. There is also a New Year's Shop with limited-time furnishings, new shop music and gifts to catch."
+    }
+   },
    {
     "id": "1582189243466362094",
     "waktu": "2026-12-15T00:15:11.297Z",
@@ -11035,6 +11063,22 @@
     }
    }
   ],
+  "superhero-doomsday-survival": [
+   {
+    "id": "1585703812613517658",
+    "waktu": "2026-12-24T17:00:49.879Z",
+    "url": "https://www.roblox.com/events/726163409248322150",
+    "jenis": "update",
+    "judul": {
+     "id": "Update 1.0: Incursions, map, dan Heroes baru",
+     "en": "Update 1.0: new Incursions, map and Heroes"
+    },
+    "isi": {
+     "id": "Ada juga banyak peningkatan pada berbagai sistem, balance changes, serta reworks untuk sebagian abilities yang sudah ada.",
+     "en": "It also brings many improvements to different systems, balance changes, and some reworks to existing abilities."
+    }
+   }
+  ],
   "supernations": [
    {
     "id": "1586428439005666147",
@@ -15318,7 +15362,10 @@
   "1587440799602319531": "014d5492a02c",
   "1587440212139704462": "3bb76e6df876",
   "1587438909665714187": "6736350ba0d9",
-  "1587440745214648363": "3c44e5839357"
+  "1587440745214648363": "3c44e5839357",
+  "1586051075079729416": "a8ff5bd6c407",
+  "1586715275380822308": "6ddf18582154",
+  "1585703812613517658": "f37033de205e"
  },
  "grupPada": [
   "2026-12-29T09:13:43.760Z",
