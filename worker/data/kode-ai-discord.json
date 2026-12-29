@@ -8849,6 +8849,54 @@
    "kode": [],
    "mati": [],
    "ragu": []
+  },
+  "1587536291673800775": {
+   "sidik": "2811de9fb41d",
+   "versi": 2,
+   "waktu": "2026-12-29T18:31:47.253Z",
+   "kode": [
+    "OK_I_LIED"
+   ],
+   "hadiah": {
+    "ok_i_lied": "1 LUCKY STYLE SPIN"
+   },
+   "mati": [],
+   "ragu": [],
+   "tinjau": {
+    "ok_i_lied": "kode"
+   }
+  },
+  "1587536503855120426": {
+   "sidik": "ad93619aab3f",
+   "versi": 2,
+   "waktu": "2026-12-29T18:31:47.253Z",
+   "kode": [
+    "/CLAIM",
+    "LIFE_CHANGING_MONEY",
+    "OK_FINE_REAL_SPINS",
+    "1_YEN",
+    "PLEASE_DONT_BE_MAD",
+    "HURRY_BEFORE_ITS_GONE",
+    "LAST_ONE_I_SWEAR",
+    "FREE_POWER_UP",
+    "OK_I_LIED"
+   ],
+   "hadiah": {
+    "/claim": "Coal",
+    "ok_fine_real_spins": "25 Style Spins",
+    "1_yen": "1 Lucky Style Spin",
+    "please_dont_be_mad": "1 Lucky Style Spin",
+    "hurry_before_its_gone": "67 Yen",
+    "last_one_i_swear": "1 Lucky Style Spin",
+    "free_power_up": "Mushroom",
+    "ok_i_lied": "1 Lucky Style Spin"
+   },
+   "mati": [],
+   "ragu": [],
+   "tinjau": {
+    "/claim": "kode",
+    "free_power_up": "kode"
+   }
   }
  }
 }
