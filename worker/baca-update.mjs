@@ -43,7 +43,7 @@ import { konteksArsip } from "./src/arsip.mjs";
 import { SERVER_RESMI } from "./src/discord-sumber.mjs";
 import { DIR_DESKRIPSI } from "./src/deskripsi-db.mjs";
 import { hanyaKode, takaranKonteks, tulisEntri } from "./src/entri-update.mjs";
-import { NAMA_UPDATE, PETUNJUK, VERSI_RINGKAS, SKEMA, UMUR_BACA_HARI, gabungUpdate, kodeNyasar, pangkasDibaca, periksa, perluDibaca, pilihCalon, masaBerlaku, sudahLewat, wariskanSalinan } from "./src/update-resmi.mjs";
+import { NAMA_UPDATE, PETUNJUK, VERSI_RINGKAS, SKEMA, UMUR_BACA_HARI, gabungUpdate, kodeNyasar, pangkasDibaca, periksa, perluDibaca, pilihCalon, masaBerlaku, jamSelesai, sudahLewat, wariskanSalinan } from "./src/update-resmi.mjs";
 
 const DATA = process.env.KODEGG_DATA ?? resolve(dirname(fileURLToPath(import.meta.url)), "data");
 const OUT = resolve(DATA, "update-resmi.json");
@@ -136,8 +136,8 @@ export async function ringkas(client, calon, { tercatat = {}, nama = {}, kode = 
       const t = temuan.get(x.id);
       if (t) { if (perbaiki) { lewati(x, `ditahan pemeriksa (${alasanTemuan(t)})`); r.tahan.push(catatDitahan(x, h, alasanTemuan(t))); } else ulang.push([x, alasanTemuan(t)]); continue; }
       r.dibaca[x.id] = x.sidik;
-      const { jenis, sampai } = masaBerlaku(h, x.teks, x.waktu, { akhir: x.akhir });
-      r.update.push({ id: x.id, game: x.game, waktu: x.waktu, url: x.url, jenis, ...(sampai ? { sampai } : {}), ...c.isi });
+      const { jenis, sampai, selesai } = masaBerlaku(h, x.teks, x.waktu, { akhir: x.akhir });
+      r.update.push({ id: x.id, game: x.game, waktu: x.waktu, url: x.url, jenis, ...(sampai ? { sampai } : {}), ...(selesai ? { selesai } : {}), ...c.isi });
       (judul[x.game] ??= []).push(c.isi.judul.id);
     }
     for (const [x, alasan] of ulang) await tanya([x], alasan);
@@ -279,7 +279,7 @@ async function main() {
     if (r.galat) console.log(`::warning title=Update resmi::${String(r.galat.message ?? r.galat).slice(0, 200)} — dicoba lagi jam berikutnya`);
   }
   if (cepat && !Object.keys(r.dibaca).length) return keluar({ tayang: 0 }); // API tak menjawab: jangan menyimpan apa pun
-  const isi = { v: 1, versi: calon.length && !Object.keys(r.dibaca).length ? lama.versi ?? 1 : VERSI_RINGKAS, update: gabungUpdate(lama.update, r.update, { dihapus, permanen }), kodeNyasar: cepat ? lama.kodeNyasar ?? [] : nyasar, dibaca: pangkasDibaca({ ...lama.dibaca, ...r.dibaca }) };
+  const isi = { v: 1, versi: calon.length && !Object.keys(r.dibaca).length ? lama.versi ?? 1 : VERSI_RINGKAS, update: jamSelesai(gabungUpdate(lama.update, r.update, { dihapus, permanen }), dariEvent.jalan), kodeNyasar: cepat ? lama.kodeNyasar ?? [] : nyasar, dibaca: pangkasDibaca({ ...lama.dibaca, ...r.dibaca }) };
   const grupDibaca = jatahGrup.filter((x) => r.dibaca[x.id]).map((_, i) => new Date(Date.now() + i).toISOString()); // berbeda 1 ms: digabung sebagai himpunan
   if (cepat ? lama.grupPada?.length : grupKini.length + grupDibaca.length) isi.grupPada = cepat ? lama.grupPada : [...grupKini, ...grupDibaca];
   isi.ditahan = ditahanBerlaku([...(lama.ditahan ?? []), ...r.tahan].filter((t) => !dihapus.has(t.id) || waris.pindah.has(t.id)), isi); // salinannya masih ada: ID tetap, supaya emailnya tak dikirim dua kali

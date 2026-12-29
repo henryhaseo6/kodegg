@@ -1,8 +1,9 @@
 // Isi Kalender Event untuk semua game (26 Des 2026; sebelumnya cuma lima game HoYoverse). Sumbernya:
 //   - events.json          event & banner HoYoverse, lengkap dengan jam mulai & selesai
 //   - event-roblox.json    event resmi tiap game Roblox: `jadwal` (akan mulai) + `jalan` (sedang berjalan)
-//   - update-resmi.json    event dari pengumuman developer yang tanggal akhirnya disebut. Cuma tanggal,
-//                          tanpa jam (`hari: true`), jadi dipakai hanya bila dua sumber di atas kosong
+//   - update-resmi.json    event dari pengumuman developer yang tanggal akhirnya disebut, dipakai hanya bila dua
+//                          sumber di atas kosong. Event Roblox membawa jam selesainya (`selesai`), yang lain cuma
+//                          tanggal (`hari: true`)
 //   - `mendatang` di catatan game → `penting`: tanggal penting, ditulis apa adanya
 import { resolve } from "node:path";
 import { iconUrl } from "../../../worker/src/games.mjs";
@@ -29,9 +30,9 @@ export function eventGame({ jadwal = [], jalan = [], update = [], adaResmi = fal
   const berjalan = out.some((e) => ms(e.startsAt) <= now);
   if (!adaResmi && !berjalan) {
     for (const u of update) {
-      const akhir = u.sampai ? `${u.sampai}T23:59:59Z` : null;
+      const akhir = u.selesai ?? (u.sampai ? `${u.sampai}T23:59:59Z` : null);
       if (u.jenis !== "event" || ms(akhir) <= now || !u.judul?.[lang]) continue;
-      out.push({ title: u.judul[lang], type: "event", startsAt: u.waktu, endsAt: akhir, hari: true });
+      out.push({ title: u.judul[lang], type: "event", startsAt: u.waktu, endsAt: akhir, ...(u.selesai ? { pasti: true } : { hari: true }) });
     }
   }
   return out;
@@ -69,7 +70,7 @@ export function berakhirSegera({ feed = [], mobile = [], roblox = [], jalan = {}
   const out = resmi.filter(segera).map((it) => ({ feed: it, id: it.game, game: it.gameName, ikon: iconUrl(it.game), judul: tanpaEmojiRusak(it.title), akhir: it.endsAt }));
   const tambah = (g, ikon, href) => {
     for (const e of eventGame({ jalan: jalan[g.id], jadwal: jadwal[g.id]?.filter((e) => e.judul), update: update[g.id], adaResmi: adaResmi.has(g.id) }, lang, now)) {
-      if (segera(e) && (e.hari || eventBerbatas(e.title))) out.push({ id: g.id, game: g.name, ikon, judul: tanpaEmojiRusak(e.title), akhir: e.endsAt, hari: e.hari, href });
+      if (segera(e) && (e.hari || e.pasti || eventBerbatas(e.title))) out.push({ id: g.id, game: g.name, ikon, judul: tanpaEmojiRusak(e.title), akhir: e.endsAt, hari: e.hari, href });
     }
   };
   for (const g of mobile) if (g.hasCodes && !g.pensiun) tambah(g, iconUrl(g.id), `/${lang}/game/${g.slug}/`);

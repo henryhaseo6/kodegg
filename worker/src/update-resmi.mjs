@@ -283,13 +283,30 @@ export function sampaiKapan(sampai, teks, waktu) {
  * Tanggal yang sama dengan (atau sebelum) hari mulainya hampir selalu tanggal MULAI yang tertulis di teksnya
  * ("Arriving December 25"), jadi yang dipakai jam selesainya (Tower Defense Simulator, 29 Des 2026: event sampai
  * 1 Januari hilang dari halaman sejak 26 Desember). Event yang sudah berjalan juga bukan "jadwal" lagi.
- * `tersimpan` = tanggal di entri yang sedang dilanjutkan. Murni.
+ * `tersimpan` = tanggal di entri yang sedang dilanjutkan. `selesai` ikut kalau tanggalnya memang hari selesai event itu:
+ * tanpa jamnya, event satu jam (Chaos Tanks, 29 Des 2026) masih tampil "segera berakhir" hampir sehari sesudah selesai. Murni.
  */
 export function masaBerlaku({ jenis, sampai }, teks, waktu, { akhir = null, tersimpan = null } = {}) {
   const j = akhir && jenis === "jadwal" ? "event" : jenis, selesai = akhir?.slice(0, 10) ?? null;
   const tertulis = sampaiKapan(sampai, teks, waktu);
   const mulai = selesai && tertulis && tertulis < selesai && tertulis <= new Date(waktu).toISOString().slice(0, 10);
-  return { jenis: j, sampai: (mulai ? null : tertulis) ?? tersimpan ?? (j === "event" ? selesai : null) };
+  const hari = (mulai ? null : tertulis) ?? tersimpan ?? (j === "event" ? selesai : null);
+  return { jenis: j, sampai: hari, ...(j === "event" && hari && hari === selesai ? { selesai: akhir } : {}) };
+}
+
+/**
+ * Pasang jam selesai resmi (`selesai`) ke entri event Roblox yang sedang berjalan, dan ikuti kalau developernya memundurkannya.
+ * Entri yang tanggalnya berasal dari teks dan berbeda dengan jadwal Roblox dibiarkan. Murni.
+ * @param {Record<string,object[]>} update  isi update-resmi.json
+ * @param {Record<string,{id:string, akhir:string}[]>} jalan  event yang sedang berjalan (event-roblox.json)
+ */
+export function jamSelesai(update, jalan) {
+  const akhir = new Map(Object.values(jalan ?? {}).flat().filter((e) => e.akhir).map((e) => [String(e.id), e.akhir]));
+  const pasang = (u) => {
+    const a = u.jenis === "event" && u.sampai ? akhir.get(/roblox\.com\/events\/(\d+)/.exec(u.url ?? "")?.[1]) : null;
+    return a && a !== u.selesai && (u.selesai || u.sampai === a.slice(0, 10)) ? { ...u, sampai: a.slice(0, 10), selesai: a } : u;
+  };
+  return Object.fromEntries(Object.entries(update ?? {}).map(([g, d]) => [g, d.map(pasang)]));
 }
 
 /**

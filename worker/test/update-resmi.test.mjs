@@ -1,7 +1,7 @@
 // Pengumuman update game dari Discord resmi (src/update-resmi.mjs, baca-update.mjs).
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { gabungUpdate, kodeNyasar, masaBerlaku, pangkasDibaca, periksa, perluDibaca, pilihCalon, sampaiKapan, sidik, siapTeks, waktuId, waktuRelatif } from "../src/update-resmi.mjs";
+import { gabungUpdate, kodeNyasar, masaBerlaku, jamSelesai, pangkasDibaca, periksa, perluDibaca, pilihCalon, sampaiKapan, sidik, siapTeks, waktuId, waktuRelatif } from "../src/update-resmi.mjs";
 import { channelFeed, idWaktu } from "../src/sources/discord.mjs";
 import { ringkas } from "../baca-update.mjs";
 
@@ -118,15 +118,30 @@ test("tanggal berakhir: harus tertulis di pengumuman dan masuk akal", () => {
 
 test("event Roblox: tanggal mulai yang tertulis bukan tanggal selesai", () => {
   const t = "The Christmas Incident\nArriving December 25! Gifts until December 30.", w = "2026-12-25T17:00:18.842Z", akhir = "2027-01-01T17:00:18.842Z";
-  assert.deepEqual(masaBerlaku({ jenis: "event", sampai: "2026-12-25" }, t, w, { akhir }), { jenis: "event", sampai: "2027-01-01" });
+  assert.deepEqual(masaBerlaku({ jenis: "event", sampai: "2026-12-25" }, t, w, { akhir }), { jenis: "event", sampai: "2027-01-01", selesai: akhir });
   assert.deepEqual(masaBerlaku({ jenis: "event", sampai: "2026-12-30" }, t, w, { akhir }), { jenis: "event", sampai: "2026-12-30" }, "tenggat yang lebih awal tetap dipakai");
-  assert.deepEqual(masaBerlaku({ jenis: "event", sampai: "" }, t, w, { akhir }), { jenis: "event", sampai: "2027-01-01" });
-  assert.deepEqual(masaBerlaku({ jenis: "jadwal", sampai: "2026-12-25" }, t, w, { akhir }), { jenis: "event", sampai: "2027-01-01" }, "sudah berjalan, bukan jadwal");
+  assert.deepEqual(masaBerlaku({ jenis: "event", sampai: "" }, t, w, { akhir }), { jenis: "event", sampai: "2027-01-01", selesai: akhir });
+  assert.deepEqual(masaBerlaku({ jenis: "jadwal", sampai: "2026-12-25" }, t, w, { akhir }), { jenis: "event", sampai: "2027-01-01", selesai: akhir }, "sudah berjalan, bukan jadwal");
   assert.deepEqual(masaBerlaku({ jenis: "update", sampai: "2026-12-25" }, t, w, { akhir }), { jenis: "update", sampai: null });
-  assert.deepEqual(masaBerlaku({ jenis: "event", sampai: "2026-12-25" }, t, w, { akhir: "2026-12-25T23:00:00Z" }), { jenis: "event", sampai: "2026-12-25" }, "event sehari");
+  assert.deepEqual(masaBerlaku({ jenis: "event", sampai: "2026-12-25" }, t, w, { akhir: "2026-12-25T23:00:00Z" }), { jenis: "event", sampai: "2026-12-25", selesai: "2026-12-25T23:00:00Z" }, "event sehari");
   // Pengumuman Discord tak punya jam selesai: hasilnya sama seperti sebelumnya.
   assert.deepEqual(masaBerlaku({ jenis: "event", sampai: "2026-12-25" }, t, w), { jenis: "event", sampai: "2026-12-25" });
   assert.deepEqual(masaBerlaku({ jenis: "event", sampai: "" }, t, w, { akhir, tersimpan: "2026-12-31" }), { jenis: "event", sampai: "2026-12-31" });
+});
+
+test("jam selesai event Roblox dipasang dari jadwal resminya, dan ikut mundur", () => {
+  const u = (id, sampai, x = {}) => ({ id, jenis: "event", waktu: "2026-12-28T23:00:16Z", sampai, url: `https://www.roblox.com/events/${id}`, ...x }), akhir = "2026-12-29T00:00:16.670Z", mundur = "2026-12-30T02:00:00.000Z";
+  const jalan = { a: [{ id: "1", akhir }, { id: "2", akhir }, { id: "3", akhir: mundur }, { id: "5", akhir }] };
+  const r = jamSelesai({ a: [u("1", "2026-12-29"), u("2", "2027-01-04"), u("3", "2026-12-29", { selesai: akhir }), u("4", "2026-12-29", { selesai: akhir }), u("5", "2026-12-29", { jenis: "update" })], b: [u("9", "2026-12-29", { url: null })] }, jalan);
+  assert.deepEqual(r.a.map((x) => [x.sampai, x.selesai]), [
+    ["2026-12-29", akhir],
+    ["2027-01-04", undefined], // tanggalnya dari teks pengumuman, beda dengan jadwal Roblox
+    ["2026-12-30", mundur],
+    ["2026-12-29", akhir], // sudah tak berjalan: jamnya tetap diingat
+    ["2026-12-29", undefined],
+  ]);
+  assert.equal(r.b[0].selesai, undefined);
+  assert.deepEqual(jamSelesai({ a: [u("1", "2026-12-29")] }, undefined).a, [u("1", "2026-12-29")]);
 });
 
 test("gabung: terbaru dulu, yang dihapus & tua keluar, edit jadi 'lain' menarik ringkasannya", () => {
