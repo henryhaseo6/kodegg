@@ -177,8 +177,8 @@ export default {
       en: ["Old Snowflakes were reset", "When the Christmas Update came out on 24 December 2026, the developer wrote that Snowflakes had been reset because this is a new event. Snowflake codes from last Christmas may no longer pay out."],
     },
     {
-      id: ["Unit akan diseimbangkan ulang sesudah update Tahun Baru", "Pengumuman 29 Desember menyebut unit dan tingkat kesulitannya sekarang belum seimbang. Perombakannya kemungkinan bertahap, supaya masukan pemain bisa dipakai untuk tahap berikutnya. Yang diubah unit yang sudah ada, dan tanggalnya belum disebut."],
-      en: ["Units will be rebalanced after the New Year's update", "The 29 December announcement says units and difficulties are currently unbalanced. The rework will likely come in phases, so that player feedback can shape the next ones. It covers existing units, and no date was given."],
+      id: ["Unit akan diseimbangkan ulang sesudah update Tahun Baru", "Pengumuman 29 Desember menyebut unit dan tingkat kesulitannya sekarang belum seimbang. Perombakannya kemungkinan bertahap, supaya masukan pemain bisa dipakai untuk tahap berikutnya. Untuk unit, yang diubah yang sudah ada, bukan unit baru. Tanggalnya belum disebut."],
+      en: ["Units will be rebalanced after the New Year's update", "The 29 December announcement says units and difficulties are currently unbalanced. The rework will likely come in phases, so that player feedback can shape the next ones. For units, it covers the existing ones, not new ones. No date was given."],
     },
     {
       id: ["Event Doomsday masih berjalan", "Staf Discord-nya menulis pada 23 Desember bahwa Doomsday tidak berakhir saat event Natal mulai. Tanggal berakhirnya kemungkinan diumumkan lebih dulu."],
