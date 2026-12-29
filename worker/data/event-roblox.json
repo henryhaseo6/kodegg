@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T05:06:20.552Z",
+ "updatedAt": "2026-12-29T06:14:05.700Z",
  "v": 1,
  "jadwal": {
   "1-anime-speed": [
@@ -94,6 +94,14 @@
     "judul": "ADMIN ABUSE + UPDATE",
     "mulai": "2027-01-02T13:00:36.970Z",
     "akhir": "2027-01-07T17:00:36.970Z"
+   }
+  ],
+  "1-karate-evolution": [
+   {
+    "id": "5106503650077967117",
+    "judul": "NEW WORLD",
+    "mulai": "2027-01-02T13:00:53.123Z",
+    "akhir": "2027-01-04T23:48:53.123Z"
    }
   ],
   "1-kitten-keyboard-escape": [
@@ -6966,14 +6974,6 @@
     "judul": "SNOWBALL FIGHT",
     "mulai": "2026-12-18T16:00:53.603Z",
     "akhir": "2027-01-08T16:00:53.603Z"
-   }
-  ],
-  "titans-ultra-boss-rush": [
-   {
-    "id": "2840767792932848252",
-    "judul": "BIG event",
-    "mulai": "2026-12-28T07:50:24.141Z",
-    "akhir": "2026-12-29T06:05:24.141Z"
    }
   ],
   "toilet-masters-tower-defense": [

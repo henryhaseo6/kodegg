@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T05:01:06.978Z",
+ "updatedAt": "2026-12-29T06:01:19.830Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -24,7 +24,7 @@
  ],
  "lastIds": {
   "1582806347139907654": "1586739648674275534",
-  "1582830229150499087": "1587210016530632920",
+  "1582830229150499087": "1587336114379686120",
   "1583047144301006979": "1587331939042459658",
   "1583056298260439101": "1586611602621333596",
   "1583072703068373043": "1587323329390579764",
@@ -33,7 +33,7 @@
   "1583710403215630387": "1587295398425403520",
   "1583839939781599292": "1587168995088539821",
   "1584088213268594859": "1587267774734925869",
-  "1584114733475438642": "1587328297271034008",
+  "1584114733475438642": "1587336767781216356",
   "1584467313623699549": "1586294402022641778",
   "1584487925129805874": "1587323239187751003",
   "1584636479571886150": "1587324707382763633",
@@ -44,37 +44,6 @@
   "1587042077743775836": "1587310284719136879"
  },
  "pesan": [
-  {
-   "id": "1585363589097726207",
-   "waktu": "2026-12-23T17:52:54.657Z",
-   "game": "ragdoll-soccer",
-   "platform": "roblox",
-   "server": "Ragdoll Soccer",
-   "url": "https://discord.com/channels/1567118206815051927/1567261147118440499/1585354531015753830",
-   "channelAsal": "Ragdoll Soccer #sub-announcements",
-   "kode": [],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "just published a mini update making slide tackles have slightly smaller and fairer hitboxes, if you have any clips of you still getting tripped from a different continent pls make a post in <#1568335494939414589> and @ me",
-   "ai": true,
-   "dihapus": true
-  },
-  {
-   "id": "1585363668747550896",
-   "waktu": "2026-12-23T17:26:05.838Z",
-   "game": "volleyballlegends",
-   "platform": "roblox",
-   "server": "Volleyball Legends",
-   "url": "https://discord.com/channels/1328110081136398427/1328110082226913470/1585347783139921950",
-   "channelAsal": "Volleyball Legends #announcements",
-   "kode": [],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "🪽 KAZANA TAKES FLIGHT! <:CharKazanaFly:1445252545168543817> KAZANA has spread his wings and returned for 48 hours only! Nobody gets higher above the net. Get him before <t:1798216200:F> (<t:1798216200:R>) 2X LUCKY IS LIVE Secret pity is halved and secret chances are doubled all ",
-   "ai": true
-  },
   {
    "id": "1585365511183663315",
    "waktu": "2026-12-23T18:36:32.533000+00:00",
@@ -16543,6 +16512,33 @@
    "kode": [],
    "kandidat": [],
    "cuplikan": "https://vxtwitter.com/ZZZ_EN/status/2137764295089750207 Happy Birthday Roxy | Clocking Out \"Lady Claret gave me the day off today. I was supposed to deep-clean the annex, but doing absolutely nothing... does feel pretty good.\" \"Lady Claret also said someone would handle all that "
+  },
+  {
+   "id": "1587336114379686120",
+   "waktu": "2026-12-29T05:07:00.947000+00:00",
+   "game": "hsr",
+   "platform": "mobile",
+   "server": "Honkai: Star Rail Official",
+   "url": "https://discord.com/channels/884849473329692723/894451265323552808/1587320115450482708",
+   "channelAsal": "Honkai: Star Rail Official #twitter-feed",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "https://vxtwitter.com/honkaistarrail/status/2137760521394757955 Pom-Pom Gallery: Phone Wallpapers After such a long adventure, maybe you've felt the urge to stop and look back. In the projections of time, what wonderful moments did you once share with them... ``💖66 🔁8``"
+  },
+  {
+   "id": "1587336767781216356",
+   "waktu": "2026-12-29T05:07:47.336Z",
+   "game": "grow-wings",
+   "platform": "roblox",
+   "server": "Grow Wings!",
+   "url": "https://discord.com/channels/1577257228296003614/1579072736557408336/1587336308949393543",
+   "channelAsal": "Grow Wings! #patch-notes",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "<@&1579072161619116207> More sneak peaks soon :D",
+   "ai": true
   }
  ]
 }
