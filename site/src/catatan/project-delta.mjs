@@ -1,5 +1,5 @@
 // Catatan KodeGG untuk Project Delta (Roblox, Vikings Studio). Bahan: channel project-delta-updates
-// (166 catatan patch, 0.02 pada 30 Jan 2022 sampai 0.66b pada 16 Des 2026; 0.66c dari feed, 27 Des) dan project-delta-rules di
+// (166 catatan patch, 0.02 pada 30 Jan 2022 sampai 0.66b pada 16 Des 2026; 0.66c dari feed, 27 Des; 0.66g, 29 Des) dan project-delta-rules di
 // Discord resmi Vikings Community, ditambah channel announcements (Januari 2024 sampai Desember 2026), semuanya disalin pemilik situs 19 Des 2026, serta deskripsi resmi
 // di Roblox.
 // Angka = yang TERAKHIR ditulis di patch log; developer mengakui tidak semua perubahan dicatat (0.28:
@@ -18,17 +18,19 @@ export default {
       en: "Maps, bosses, keys, ammo damage, revive rules, and the things that can get your account banned.",
     },
   },
-  diperbarui: "2026-12-27T16:59:00Z",
+  diperbarui: "2026-12-29T14:22:00Z",
+  revisi: [
+    {
+      waktu: "2026-12-29T14:22:00Z", di: ["update"],
+      id: "Dibetulkan: Christmas truce dengan bandit sudah diakhiri di patch 0.66g, jadi tidak berlaku sampai tahun baru.",
+      en: "Corrected: patch 0.66g already ended the Christmas truce with bandits, so it does not last until new year.",
+    },
+  ],
   ringkas: {
     id: "Project Delta adalah game tembak-menembak dan bertahan hidup di Roblox dari Vikings Studio, dengan latar dunia sesudah bencana pembangkit nuklir. Kamu mencari loot, melawan pemain lain dan boss, lalu keluar lewat titik exit. Kodenya memberi Delta Bux, mata uang untuk skin.",
     en: "Project Delta is a survival shooter on Roblox by Vikings Studio, set after a nuclear power plant disaster. You scavenge for loot, fight other players and bosses, then leave through an exit. Its codes give Delta Bux, the currency for skins.",
   },
   mendatang: [
-    {
-      sampai: "2027-01-01T00:00:00Z",
-      id: ["Christmas truce sampai tahun baru", "Bandit bersikap ramah selama event Natal. Airdrop juga bertema XMAS, dengan peluang EDF gkit dua kali lipat."],
-      en: ["Christmas truce until new year", "Bandits are friendly during the Christmas event. Airdrops have an XMAS theme too, with double the chance of an EDF gkit."],
-    },
     {
       sampai: "2027-01-03T00:00:00Z",
       id: ["Winter Art Contest sebelum 3 Januari", "Kirim gambar buatanmu sendiri bertema musim dingin ke channel winter-art-contest di Discord resminya. Hadiahnya 170.000 Delta Bux untuk 10 pemenang, dan karya AI tidak diterima."],
@@ -234,8 +236,8 @@ export default {
       en: ["Fixes after the Christmas update", "Patches 0.66a and 0.66b fixed missing gun sounds, a Groza skin that made the gun unshootable, and a sitting animation that stayed after death."] },
     { waktu: "2026-12-16T00:04:00Z", kode: [], besar: true,
       rincian: {
-        id: ["Christmas truce: bandit ramah sampai tahun baru", "Hadiah: Gift Tiers dengan isi yang dirombak dari tahun lalu", "Airdrop: bertema XMAS, peluang EDF gkit dua kali lipat", "Kendaraan: Snowmobile baru, dan semua mobil dikerjakan ulang", "Quest: tujuan quest harian dan mingguan sekarang lebih bervariasi", "Skin: XMAS Case 2026, dan isi skin pass bisa dilihat dulu"],
-        en: ["Christmas truce: bandits are friendly until new year", "Gifts: Gift Tiers with revamped loot compared to last year", "Airdrops: an XMAS theme with double the EDF gkit chance", "Vehicles: a new Snowmobile, and all cars were reworked", "Quests: objectives now differ from one quest to the next", "Skins: XMAS Case 2026, and skin passes can be previewed"],
+        id: ["Christmas truce: bandit sempat ramah, lalu diakhiri di patch 0.66g", "Hadiah: Gift Tiers dengan isi yang dirombak dari tahun lalu", "Airdrop: bertema XMAS, peluang EDF gkit dua kali lipat", "Kendaraan: Snowmobile baru, dan semua mobil dikerjakan ulang", "Quest: tujuan quest harian dan mingguan sekarang lebih bervariasi", "Skin: XMAS Case 2026, dan isi skin pass bisa dilihat dulu"],
+        en: ["Christmas truce: bandits were friendly until patch 0.66g ended it", "Gifts: Gift Tiers with revamped loot compared to last year", "Airdrops: an XMAS theme with double the EDF gkit chance", "Vehicles: a new Snowmobile, and all cars were reworked", "Quests: objectives now differ from one quest to the next", "Skins: XMAS Case 2026, and skin passes can be previewed"],
       },
       id: ["Natal 0.66", "Event Natal dimulai, empat hari sesudah patch musim dinginnya."],
       en: ["Christmas 0.66", "The Christmas event began, four days after the winter patch."] },
