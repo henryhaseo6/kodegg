@@ -279,6 +279,20 @@ export function sampaiKapan(sampai, teks, waktu) {
 }
 
 /**
+ * Jenis dan hari terakhir satu tulisan. `akhir` cuma ada pada event Roblox: jam selesai yang diisi developer.
+ * Tanggal yang sama dengan (atau sebelum) hari mulainya hampir selalu tanggal MULAI yang tertulis di teksnya
+ * ("Arriving December 25"), jadi yang dipakai jam selesainya (Tower Defense Simulator, 29 Des 2026: event sampai
+ * 1 Januari hilang dari halaman sejak 26 Desember). Event yang sudah berjalan juga bukan "jadwal" lagi.
+ * `tersimpan` = tanggal di entri yang sedang dilanjutkan. Murni.
+ */
+export function masaBerlaku({ jenis, sampai }, teks, waktu, { akhir = null, tersimpan = null } = {}) {
+  const j = akhir && jenis === "jadwal" ? "event" : jenis, selesai = akhir?.slice(0, 10) ?? null;
+  const tertulis = sampaiKapan(sampai, teks, waktu);
+  const mulai = selesai && tertulis && tertulis < selesai && tertulis <= new Date(waktu).toISOString().slice(0, 10);
+  return { jenis: j, sampai: (mulai ? null : tertulis) ?? tersimpan ?? (j === "event" ? selesai : null) };
+}
+
+/**
  * Event atau jadwal yang sudah habis saat pengumumannya terbit? NIKKE meneruskan tweet beberapa hari
  * sesudahnya: "The Co-Op battle has started … Until 20 Dec, 23:59 (UTC+9)" tiba 21 Des 2026. Jam dan
  * zona yang tertulis sesudah tanggalnya dipakai; tanpa itu, akhir harinya ditambah kelonggaran zona. Murni.

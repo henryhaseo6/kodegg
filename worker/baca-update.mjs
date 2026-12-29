@@ -43,7 +43,7 @@ import { konteksArsip } from "./src/arsip.mjs";
 import { SERVER_RESMI } from "./src/discord-sumber.mjs";
 import { DIR_DESKRIPSI } from "./src/deskripsi-db.mjs";
 import { hanyaKode, takaranKonteks, tulisEntri } from "./src/entri-update.mjs";
-import { NAMA_UPDATE, PETUNJUK, VERSI_RINGKAS, SKEMA, UMUR_BACA_HARI, gabungUpdate, kodeNyasar, pangkasDibaca, periksa, perluDibaca, pilihCalon, sampaiKapan, sudahLewat, wariskanSalinan } from "./src/update-resmi.mjs";
+import { NAMA_UPDATE, PETUNJUK, VERSI_RINGKAS, SKEMA, UMUR_BACA_HARI, gabungUpdate, kodeNyasar, pangkasDibaca, periksa, perluDibaca, pilihCalon, masaBerlaku, sudahLewat, wariskanSalinan } from "./src/update-resmi.mjs";
 
 const DATA = process.env.KODEGG_DATA ?? resolve(dirname(fileURLToPath(import.meta.url)), "data");
 const OUT = resolve(DATA, "update-resmi.json");
@@ -136,8 +136,8 @@ export async function ringkas(client, calon, { tercatat = {}, nama = {}, kode = 
       const t = temuan.get(x.id);
       if (t) { if (perbaiki) { lewati(x, `ditahan pemeriksa (${alasanTemuan(t)})`); r.tahan.push(catatDitahan(x, h, alasanTemuan(t))); } else ulang.push([x, alasanTemuan(t)]); continue; }
       r.dibaca[x.id] = x.sidik;
-      const sampai = sampaiKapan(h.sampai, x.teks, x.waktu) ?? (h.jenis === "event" ? x.akhir?.slice(0, 10) : null) ?? null;
-      r.update.push({ id: x.id, game: x.game, waktu: x.waktu, url: x.url, jenis: h.jenis, ...(sampai ? { sampai } : {}), ...c.isi });
+      const { jenis, sampai } = masaBerlaku(h, x.teks, x.waktu, { akhir: x.akhir });
+      r.update.push({ id: x.id, game: x.game, waktu: x.waktu, url: x.url, jenis, ...(sampai ? { sampai } : {}), ...c.isi });
       (judul[x.game] ??= []).push(c.isi.judul.id);
     }
     for (const [x, alasan] of ulang) await tanya([x], alasan);
