@@ -9331,6 +9331,17 @@
    "tulis": "SHRINEV2",
    "pertama": 1797790384218,
    "terakhir": "2026-12-29"
+  },
+  "mini-bosses": {
+   "tulis": "Mini-Bosses",
+   "pertama": 1798585575781,
+   "terakhir": "2026-12-29"
+  },
+  "xmas_lowklatetho": {
+   "tulis": "XMAS_lowklatetho",
+   "pertama": 1798585575781,
+   "terakhir": "2026-12-29",
+   "sudahPunya": true
   }
  },
  "midnight-chasers-highway-racing": {
@@ -60266,7 +60277,7 @@
   "sukuna": {
    "tulis": "sukuna",
    "pertama": 1786025067739,
-   "terakhir": "2026-12-20"
+   "terakhir": "2026-12-29"
   },
   "gojo": {
    "tulis": "gojo",
@@ -84376,7 +84387,7 @@
   "sukuna": {
    "tulis": "Sukuna",
    "pertama": 1790262304818,
-   "terakhir": "2026-12-20"
+   "terakhir": "2026-12-29"
   },
   "ishigori": {
    "tulis": "Ishigori",
@@ -103068,7 +103079,7 @@
   "sukuna": {
    "tulis": "Sukuna",
    "pertama": 1794582322854,
-   "terakhir": "2026-12-20",
+   "terakhir": "2026-12-29",
    "sudahPunya": true
   },
   "fingers": {
@@ -120353,6 +120364,23 @@
   "causes": {
    "tulis": "causes",
    "pertama": 1798570598035,
+   "terakhir": "2026-12-29"
+  }
+ },
+ "poem-panic": {
+  "literature": {
+   "tulis": "literature",
+   "pertama": 1798585575781,
+   "terakhir": "2026-12-29"
+  },
+  "ddlc": {
+   "tulis": "DDLC",
+   "pertama": 1798585575781,
+   "terakhir": "2026-12-29"
+  },
+  "doki": {
+   "tulis": "Doki",
+   "pertama": 1798585575781,
    "terakhir": "2026-12-29"
   }
  }

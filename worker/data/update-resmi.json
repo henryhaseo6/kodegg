@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T22:21:56.252Z",
+ "updatedAt": "2026-12-29T23:07:15.015Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -9116,6 +9116,22 @@
   ],
   "project-mirror-labyrinth": [
    {
+    "id": "1587606387192841628",
+    "waktu": "2026-12-29T23:00:59.007Z",
+    "url": "https://www.roblox.com/events/7589676714823910057",
+    "jenis": "event",
+    "sampai": "2027-01-12",
+    "selesai": "2027-01-12T23:00:59.007Z",
+    "judul": {
+     "id": "Miracle at District 20: Cinq Banner dan event 2 minggu",
+     "en": "Miracle at District 20: Cinq Banner and a 2-week event"
+    },
+    "isi": {
+     "id": "Berisi event berdurasi 2 minggu dengan hadiah, Permanent Detour Rewards gratis, E.G.O. Gifts bertema liburan, serta Library Boss dan Aspect baru. Ada juga Wave based Combat untuk event/encounter mendatang.",
+     "en": "Includes a timed 2-week event with rewards, free Permanent Detour Rewards, holiday-themed E.G.O. Gifts, and a new Library Boss and Aspect. Also brings Wave based Combat for future events/encounters."
+    }
+   },
+   {
     "id": "1582532843341917282",
     "waktu": "2026-12-15T23:00:31.891Z",
     "url": "https://www.roblox.com/events/6458694684228321878",
@@ -14193,7 +14209,6 @@
   }
  ],
  "dibaca": {
-  "1584337228032205948": "f28edf482b34",
   "1584360662883238051": "3b8d54ceac60",
   "1584369828998129004": "922848cb797c",
   "1584394255844114507": "76e13e7bda80",
@@ -15897,7 +15912,8 @@
   "1587569556375871531": "fd132edb06fa",
   "1587470349753604470": "eee77e1cecad",
   "1587564674953403531": "87b12599077c",
-  "1587595375580287157": "9754590bf981"
+  "1587595375580287157": "9754590bf981",
+  "1587606387192841628": "9bbae1a665b9"
  },
  "grupPada": [
   "2026-12-29T09:13:43.760Z",

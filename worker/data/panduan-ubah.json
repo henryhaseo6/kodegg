@@ -1690,6 +1690,34 @@
    "pada": "2026-12-29T16:07:00.838Z",
    "sebab": "ditulis",
    "diputus": "2026-12-29T17:38:08.169Z"
+  },
+  {
+   "id": "4004beeca1",
+   "kunci": [
+    "baris",
+    "Facing Dr. Doom",
+    "Stun"
+   ],
+   "bagian": "Facing Dr. Doom",
+   "nama": "Stun",
+   "jenis": "berubah",
+   "lama": {
+    "id": "Doom tidak bisa lagi mengabaikan stun.",
+    "en": "Doom can no longer shrug off stuns."
+   },
+   "kutipan": "His moves can't be cancelled anymore. Stuns, grabs and ragdolls won't stop him mid-move, but you can still damage him",
+   "alasan": "Stun yang tadinya diabaikan Doom, sekarang semua jurusnya tidak bisa dibatalkan oleh stun, cengkeraman, atau ragdoll.",
+   "baru": {
+    "id": "Jurus Doom tidak bisa lagi dibatalkan. Stun, cengkeraman, dan ragdoll tidak menghentikannya di tengah jurus, tapi kamu masih bisa melukainya.",
+    "en": "His moves can't be cancelled anymore. Stuns, grabs and ragdolls won't stop him mid-move, but you can still damage him."
+   },
+   "game": "survive-dr-doom",
+   "pesan": "1587595375580287157",
+   "waktu": "2026-12-29T22:16:35.757Z",
+   "url": "https://discord.com/channels/1579728667465224235/1579749134636810310/1587595216712376341",
+   "status": "menunggu",
+   "kurang": "kalimatnya ikut berubah",
+   "pada": "2026-12-29T23:07:22.341Z"
   }
  ],
  "dibaca": {
@@ -2617,6 +2645,7 @@
   "1587562870072148079": "56ddb1b49f7c",
   "1587569556375871531": "fd132edb06fa",
   "1587561926886428876": "ba9f4e098eb1",
-  "1587563505312071824": "b365bfbf41c4"
+  "1587563505312071824": "b365bfbf41c4",
+  "1587595375580287157": "9754590bf981"
  }
 }

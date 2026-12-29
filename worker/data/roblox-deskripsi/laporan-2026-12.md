@@ -7890,3 +7890,30 @@ Kode:
 Ragu: 5klikes
 Catatan AI: Tanda seru pada 5klikes! menempel langsung pada kode di tempat kode diumumkan, jadi disalin bersama tanda serunya; versi tanpa tanda seru dicatat di ragu. 'Next code at 15k Likes!' adalah target like, bukan kode, sehingga tidak diambil.
 
+## 2026-12-29 23:06 UTC — API (claude-haiku-5-5)
+Dibaca 1 deskripsi · 1 kode · 1 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **XMAS_lowklatetho** · Jujutsu Zero — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+
+### Jujutsu Zero · 3249 pemain · [deskripsi](https://www.roblox.com/games/128451689942376/)
+Versi 2026-12-29 23:01 UTC · berubah +8/−7 baris
+  + `🎄XMAS Bonus: +50% XP +15% Crate Luck`
+  + `🎄 [BETA UPDATE - XMAS]`
+  + `- 50% OFF Gamepasses, 25% OFF Bundles`
+  + `- NEW Overworld Raid: Xmas Boss Rush`
+  + `- NEW Questline + 3 Mini-Bosses`
+  + `- NEW LIMITED Skins, Accessories and Gear Set`
+  + `- NEW FEATURES: Gift Share, Xmas Shop, Xmas Global Shop`
+  + `XMAS_lowklatetho | 1.5K Crystals and 500 Snowflakes`
+  − `⛩️ [BETA UPDATE - AWAKENED SHRINE]`
+  − `- NEW Awakened Shrine TECHIQUE + Questline`
+  − `- NEW Overworld Raid: Awakened Sukuna`
+  − `- NEW DISASTER Heian Clan`
+  − `- NEW FEATURES: Gear Tier Up, Engravings, Resonance`
+  − `- REVAMP Investigation Gamemode, HUGE Reward BUFFS`
+  − `SHRINEV2 | 1.5K Crystals, 5K Lumens`
+Kode:
+- BARU · **XMAS_lowklatetho** — hadiah: 1.5K Crystals and 500 Snowflakes — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+Catatan AI: Kode diambil dari baris tabel 'KODE | hadiah' tanpa kata 'code'. Bonus XP dan judul update tidak dihitung sebagai kode.
+

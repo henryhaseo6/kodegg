@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T22:01:11.691Z",
+ "updatedAt": "2026-12-29T23:01:14.713Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -33,7 +33,7 @@
   "1583710403215630387": "1587492762545295524",
   "1583839939781599292": "1587168995088539821",
   "1584088213268594859": "1587488791525072899",
-  "1584114733475438642": "1587569556375871531",
+  "1584114733475438642": "1587595375580287157",
   "1584467313623699549": "1586294402022641778",
   "1584487925129805874": "1587444818408243291",
   "1584636479571886150": "1587511571288952979",
@@ -18795,6 +18795,36 @@
    "platform": "mobile",
    "server": "AFK Arena #hero-profile",
    "kandidat": []
+  },
+  {
+   "id": "1587595333444304927",
+   "waktu": "2026-12-29T22:16:24.129Z",
+   "game": "survive-dr-doom",
+   "platform": "roblox",
+   "server": "Survive Dr. Doom",
+   "url": "https://discord.com/channels/1579728667465224235/1579749106127998977/1587595167941263431",
+   "channelAsal": "Survive Dr. Doom #announcements",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "@everyone New upd! https://www.roblox.com/games/96834120797459/Survive-Dr-Doom",
+   "ai": true
+  },
+  {
+   "id": "1587595375580287157",
+   "waktu": "2026-12-29T22:16:35.757Z",
+   "game": "survive-dr-doom",
+   "platform": "roblox",
+   "server": "Survive Dr. Doom",
+   "url": "https://discord.com/channels/1579728667465224235/1579749134636810310/1587595216712376341",
+   "channelAsal": "Survive Dr. Doom #updates",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "# ⚡ UPDATE 6.5 ⚡ ## 🔥 1. 7 NEW DOOM MOVES - **Range Stomp:** a shockwave that breaks walls. Jump to dodge it! - **Black Hole:** drags everyone in, then blows up - **Dark Shadows:** grabs everyone nearby and hurls them - **Doom's Verdict:** pulls you into one enormous punch - **D",
+   "ai": true
   }
  ]
 }
