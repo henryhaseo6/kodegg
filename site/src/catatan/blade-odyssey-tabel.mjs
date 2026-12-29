@@ -22,7 +22,7 @@ const vip = t("Gamepass VIP", "VIP gamepass");
 
 export const PULAU = {
   judul: t("Urutan pulau dan level minimalnya", "Every island in order, with its level"),
-  ket: t("Dari daftar pulau resmi, 13 Desember, ditambah Elbaf dan Shura Island dari Update 6. Alchemist di lima pulau menjual potion yang memulihkan 20%, 50%, atau semua darahmu.", "From the official island list, 13 December, plus Elbaf and Shura Island from Update 6. The Alchemist on five of them sells potions that restore 20%, 50% or all of your health."),
+  ket: t("Dari daftar pulau resmi, 13 Desember, ditambah Elbaf dan Shura Island dari Update 6, serta Arber dan Charlotte dari v6.5. Alchemist di lima pulau menjual potion yang memulihkan 20%, 50%, atau semua darahmu.", "From the official island list, 13 December, plus Elbaf and Shura Island from Update 6, and Arber and Charlotte from v6.5. The Alchemist on five of them sells potions that restore 20%, 50% or all of your health."),
   kolom: { id: ["Pulau", "Level", "Musuh", "Boss", "Toko dan NPC penting"], en: ["Island", "Level", "Mobs", "Boss", "Shops and key NPCs"] },
   data: dua([
     ["Mushroom Village", "1", "Bandit", "Bandit Chief", t("Redeem Codes, Group Reward, Merchant", "Redeem Codes, Group Reward, Merchant")],
@@ -43,7 +43,7 @@ export const PULAU = {
 
 export const BOSS = {
   judul: t("Drop langka dari tiap boss", "Rare drops from every boss"),
-  ket: t("Peluang resmi per 13 Desember, dari yang paling langka. Hampir semua boss juga memberi Boss Essence, biasanya 60%.", "Official odds as of 13 December, rarest first. Nearly every boss also drops Boss Essence, usually at 60%."),
+  ket: t("Peluang resmi per 13 Desember, dari yang paling langka. King of Beasts dari catatan v6.5. Hampir semua boss juga memberi Boss Essence, biasanya 60%.", "Official odds as of 13 December, rarest first. King of Beasts is from the v6.5 notes. Nearly every boss also drops Boss Essence, usually at 60%."),
   kolom: { id: ["Boss", "Pulau", "Drop dan peluangnya"], en: ["Boss", "Island", "Drops and odds"] },
   ikon: potret,
   data: dua([
