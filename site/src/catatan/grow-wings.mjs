@@ -1,40 +1,47 @@
 // Catatan KodeGG untuk Grow Wings! (Roblox, Scute Studios). Bahan: #announcements, #patch-notes, dan #codes Discord resminya
-// (7 sampai 20 Des 2026, diekspor pemilik situs 21 Des 2026; kodenya di worker/src/pengumuman-manual.mjs); sepuluh panduan
-// pemain di forum #guides server itu beserta screenshot-nya (ditempel pemilik situs hari yang sama); serta deskripsi, event,
-// dan badge resminya di Roblox (API publik, 21 Des 2026).
+// (7 sampai 29 Des 2026; kodenya di worker/src/pengumuman-manual.mjs); sepuluh panduan pemain di forum #guides dan 1.199 pesan di
+// channel tanya jawab server itu beserta gambar dan klipnya (diekspor pemilik situs 21 dan 29 Des); serta deskripsi, event, dan
+// badge resminya di Roblox (API publik). Halaman topiknya di grow-wings-topik.mjs.
 //
 // Yang dicocokkan: biaya dan peluang Ascension Lv. 11 dan 12 sama dengan layar gamenya, luck Sparrow Exalted +2% dan Parrot
-// Primordial +5% sama dengan tabelnya, dan jumlah feathers semua sayap 254.51M sama dengan totalnya. Pengali ukuran berasal
-// dari pemilik gamenya menurut panduannya. Molten ditulis x4, dan bantahan satu pemain (x5) ikut disebut.
+// Primordial +5% sama dengan tabelnya, jumlah feathers semua sayap 254.51M sama dengan totalnya, dan income Seraph Hydra (1.28T)
+// serta Emberjaw Rex (8T) sama dengan Index. Patch notes menulis "Ember T-Rex", di game namanya Emberjaw Rex.
+// Pengali ukuran berasal dari pemilik gamenya menurut panduannya. Molten ditulis x4, dan bantahan satu pemain (x5) ikut disebut.
 // Nama skill tidak diterjemahkan. Penjelasannya terjemahan dari panduan berbahasa Inggris.
 // Sengaja TIDAK ditulis: harga Robux, giveaway, nama pemain dan staf. Tak ada yang diuji di dalam game.
+import { g, topik } from "./grow-wings-topik.mjs";
 const t = (id, en) => ({ id, en });
 const p = (nama, id, en) => ({ nama, id, en });
-const KET_SKILL = t("Nama pet dan zonanya, lalu nama skill dan efeknya. Dari panduan pemain di Discord resminya, 20 Desember 2026.", "The pet and its zone, then the ability and what it does. From a player guide on the official Discord, 20 December 2026.");
+const KET_SKILL = t("Nama pet dan zonanya, lalu nama skill dan efeknya. Dari panduan pemain di Discord resminya, dicek lagi 29 Desember 2026.", "The pet and its zone, then the ability and what it does. From a player guide on the official Discord, checked again on 29 December 2026.");
 
 export default {
   // Halaman /update/ dan /panduan/ (lib/halaman-game.mjs).
   halaman: {
-    topik: t("Zona, Skill Pet & Ascension", "Zones, Pet Abilities & Ascension"),
+    topik: t("Skill Pet, Zona & Luck", "Pet Abilities, Zones & Luck"),
     update: t(
-      "Semua update Grow Wings! dari The Gates, Frost Update, sampai Christmas Update, beserta 15 kode resminya.",
-      "Every Grow Wings! update from The Gates and the Frost Update to the Christmas Update, with all 15 official codes.",
+      "Semua update Grow Wings!, dari The Gates sampai Christmas Update, bocoran Huge Content Update, dan 15 kode resminya.",
+      "Every Grow Wings! update from The Gates to the Christmas Update, the Huge Content Update preview, and all 15 codes.",
     ),
     panduan: t(
-      "Stamina untuk 20 zona, skill semua pet, biaya Ascension, pengali mutation dan ukuran, serta cara menumpuk luck.",
-      "Stamina for all 20 zones, every pet ability, Ascension costs, mutation and size multipliers, and luck stacking.",
+      "Skill semua pet, stamina 20 zona, luck sampai 11x, Christmas Wish, farming Exalted, dan pengali income.",
+      "Every pet ability, stamina for 20 zones, up to 11x luck, the Christmas Wish, Exalted farming and income multipliers.",
     ),
   },
-  diperbarui: "2026-12-23T05:17:00Z",
+  gambarMilik: "Scute Studios",
+  gambarAsal: t("dari halaman Roblox dan Discord resminya", "comes from its Roblox page and official Discord"),
+  diperbarui: "2026-12-29T19:51:00Z",
+  revisi: [
+    { waktu: "2026-12-29T19:51:00Z", di: ["panduan", "update"], id: "Ditambah: lima halaman topik (luck, Christmas Wish, pet terbaik, Ascension, stamina), skill Emberjaw Rex dan pet Natal, tabel income dasar, dan bocoran Huge Content Update. Urutan luck mengikuti panduan 23 Desember.", en: "Added: five topic pages (luck, Christmas Wish, best pets, Ascension, stamina), the Emberjaw Rex and Christmas pet abilities, a base income table and the Huge Content Update preview. The luck order follows the 23 December guide." },
+  ],
   ringkas: t(
-    "Grow Wings! adalah game Roblox dari Scute Studios. Kamu terbang dari satu zona ke zona berikutnya, menangkap pet, lalu memakai sayap dan skill mereka. Feathers membuat sayapmu makin besar. Gamenya dibuat 7 November 2026 dan sudah dikunjungi lebih dari 37 juta kali.",
-    "Grow Wings! is a Roblox game by Scute Studios. You fly from zone to zone, catch pets, then use their wings and abilities. Feathers make your wings bigger. The game was created on 7 November 2026 and has passed 37 million visits.",
+    "Grow Wings! adalah game Roblox dari Scute Studios. Kamu terbang dari satu zona ke zona berikutnya, menangkap pet, lalu memakai sayap dan skill mereka. Feathers membuat sayapmu makin besar. Gamenya dibuat 7 November 2026 dan sudah dikunjungi lebih dari 45 juta kali.",
+    "Grow Wings! is a Roblox game by Scute Studios. You fly from zone to zone, catch pets, then use their wings and abilities. Feathers make your wings bigger. The game was created on 7 November 2026 and has passed 45 million visits.",
   ),
   mendatang: [
     {
-      sampai: "2026-12-26T15:00:00Z",
-      id: ["Event Natal sampai 26 Desember, 22.00 WIB", "Tangkap pet untuk mengumpulkan Ornaments, lalu tukarkan dengan pet eksklusif di Christmas Island."],
-      en: ["The Christmas event runs until 26 December, 15:00 UTC", "Catch pets to collect Ornaments, then trade them for exclusive pets on Christmas Island."],
+      sampai: "2027-01-02T15:00:00Z",
+      id: ["Huge Content Update pada 2 Januari, 22.00 WIB", "Halaman event Roblox-nya menampilkan siluet tiga pulau baru dan menyebut Admin Abuse (AA)."],
+      en: ["The Huge Content Update arrives on 2 January, 15:00 UTC", "Its Roblox event page shows the outlines of three new islands and mentions an Admin Abuse (AA)."],
     },
   ],
   ejaan: [
@@ -46,6 +53,12 @@ export default {
     "Kotak kodenya ada di menu Shop, bagian bawah. Kalau kode baru ditolak, keluar lalu masuk lagi ke gamenya: developer sendiri menyarankan itu saat membagikan DISCORD31.",
     "The code box is at the bottom of the Shop menu. If a new code is rejected, leave the game and join again: the developer suggested exactly that when sharing DISCORD31.",
   ),
+  // Halaman topik di /panduan/<slug>/ (grow-wings-topik.mjs).
+  kelas: {
+    topik: true,
+    judul: t("Panduan per topik", "Guides by topic"),
+    ket: t("Halaman yang lebih rinci, dengan gambar dari dalam game.", "More detailed pages, with pictures from the game."),
+  },
   tabel: [
     {
       judul: t("Semua 20 zona dan stamina yang dibutuhkan", "All 20 zones and the stamina you need"),
@@ -64,6 +77,12 @@ export default {
       ket: t("Petnya cukup ada di inventory, tidak perlu di pen. Batasnya +100% dari Exalted dan +50% dari Primordial. Kalau petnya dijual, luck-nya ikut hilang.", "The pet only has to be in your inventory, not in your pen. The cap is +100% from Exalted and +50% from Primordial pets. Sell the pet and its luck goes too."),
       kolom: { id: ["Rarity pet", "Exalted", "Primordial"], en: ["Pet rarity", "Exalted", "Primordial"] },
       data: [["Common", "2%", "4%"], ["Uncommon", "2.5%", "5%"], ["Rare", "3%", "6%"], ["Epic", "4%", "8%"], ["Legendary", "5%", "10%"], ["Mythic", "6%", "12%"], ["Cosmic", "7%", "14%"], ["Secret", "8%", "16%"], ["Eternal", "9%", "18%"], ["Divine", "10%", "20%"], ["Ethereal", "12%", "24%"]],
+    },
+    {
+      judul: t("Pet dengan income dasar tertinggi", "Pets with the highest base income"),
+      ket: t("Sebelum dikali ukuran dan mutation, per 24 Desember 2026. Pet eksklusif tidak masuk, karena income-nya mengikuti pen tiap pemain.", "Before size and mutation, as of 24 December 2026. Exclusive pets are left out, because their income depends on each player's pen."),
+      kolom: { id: ["Pet", "Zona", "Per detik"], en: ["Pet", "Zone", "Per second"] },
+      data: [["Emberjaw Rex", "Pangaea", "$8T"], ["Winterfang", "Polaris", "$3.2T"], ["Relic Spinosaur", "Fossil Falls", "$1.8T"], ["Seraph Hydra", "Elysium", "$1.28T"], ["Narwhal", "Polaris", "$800B"]],
     },
     {
       judul: t("Pengali pendapatan tiap mutation", "Income multiplier of every mutation"),
@@ -85,73 +104,53 @@ export default {
     },
   ],
   angka: [
+    ...topik,
     {
-      judul: t("Cara menumpuk luck untuk pet langka", "How to stack luck on a rare pet"),
-      ket: t("Dari panduan pemain di Discord resminya, 14 Desember 2026. Hasil akhirnya tetap acak.", "From a player guide on the official Discord, 14 December 2026. The final result is still random."),
+      judul: t("Yang paling sering ditanyakan pemain", "What players ask most"),
+      ket: t("Jawaban singkat per 29 Desember 2026. Halaman topiknya berisi penjelasan lengkap.", "Short answers as of 29 December 2026. The topic pages have the full explanation."),
       baris: [
-        { nama: t("Sebelum mulai", "Before you start"), id: "Isi penuh Super Luck Bar. Setelah 10 tangkapan, tangkapan berikutnya pasti dapat luck tambahan.", en: "Fill your Super Luck Bar. After 10 catches, the next one is guaranteed extra luck." },
-        { nama: t("Langkah 1", "Step 1"), id: "Pakai skill Glacier Bear supaya semua cooldown 50% lebih singkat.", en: "Use Glacier Bear's ability to make every cooldown 50% shorter." },
-        { nama: t("Langkah 2", "Step 2"), id: "Pakai Singularity Scorpion untuk pindah ke pulau tertinggimu. Lewati kalau incaranmu ada di The Cosmos atau di bawahnya.", en: "Use Singularity Scorpion to warp to your highest island. Skip this if your target is in The Cosmos or below." },
-        { nama: t("Langkah 3", "Step 3"), id: "Dekati petnya tanpa menyentuhnya, lalu pakai Celestial Lóng. Pet itu membesar dan mengikutimu selama 20 detik.", en: "Get close without touching the pet, then use Celestial Lóng. The pet grows and follows you for 20 seconds." },
-        { nama: t("Langkah 4", "Step 4"), id: "Turun ke dekat pen, tapi jangan sampai petnya masuk. Tangkap di sana.", en: "Fly down near your pen, but do not let the pet go in yet. Catch it there." },
-        { nama: t("Langkah 5", "Step 5"), id: "Pakai Galaxy Dragon untuk luck 3x, lalu Seraph Hydra untuk 2x lagi.", en: "Use Galaxy Dragon for 3x luck, then Seraph Hydra for another 2x." },
-        { nama: t("Langkah 6", "Step 6"), id: "Ganti ke Dragon untuk 2x terakhir, lalu bawa petnya masuk ke pen. Ikon Hydra memang hilang, tapi luck-nya tetap dihitung.", en: "Switch to Dragon for the last 2x and carry the pet into your pen. The Hydra icon disappears, but its luck still counts." },
-        { nama: t("Tidak sempat turun?", "Not enough time?"), id: "Pakai Moon Wyrm untuk mengirim petnya pulang. Cara ini juga lebih aman dari pemain yang mau merebutnya.", en: "Use Moon Wyrm to send the pet home. This also keeps it safer from players who want to take it." },
+        { nama: t("Pet apa yang dipilih di Christmas Wish?", "Which pet should I pick with my Christmas Wish?"), kelas: "christmas-wish", id: "Patokan kami: Christmas Star kalau rata-rata income pet di pen-mu di atas 8T. Di bawah itu, Emberjaw Rex.", en: "Our rule of thumb: Christmas Star if the pets in your pen average above 8T. Below that, Emberjaw Rex." },
+        { nama: t("Bagaimana mendapat luck terbesar?", "How do I get the most luck?"), kelas: "luck-stacking", id: "Tumpuk Galaxy Dragon, Mimic, Christmas Star, dan Emberjaw Rex. Totalnya sampai 11x.", en: "Stack Galaxy Dragon, Mimic, Christmas Star and Emberjaw Rex. That adds up to 11x." },
+        { nama: t("Apa gunanya Celestial Lóng?", "What does Celestial Lóng do?"), kelas: "luck-stacking", id: "Membuat 5 pet membesar dan mengikutimu selama 20 detik. Ukuran barunya tetap ada.", en: "It makes 5 pets grow and follow you for 20 seconds. They keep their new size." },
+        { nama: t("Apakah pet Exalted harus ada di pen?", "Do Exalted pets have to be in the pen?"), kelas: "ascension", id: "Tidak. Luck-nya dihitung selama petnya ada di inventory.", en: "No. Their luck counts as long as they are in your inventory." },
+        { nama: t("Kapan mulai Ascension?", "When should I start to ascend?"), kelas: "ascension", id: "Saat staminamu sekitar 2B, walaupun level 1 hanya meminta 1B.", en: "At around 2B stamina, even though level 1 only asks for 1B." },
+        { nama: t("Bagaimana menambah stamina?", "How do I get more stamina?"), kelas: "stamina-zones", id: "Isi cabang stamina di skill tree, lalu AFK di Current. Autoclicker tidak diperlukan.", en: "Fill the stamina branches of the skill tree, then go AFK in the Current. You do not need an autoclicker." },
+        { nama: t("Kapan pet langka muncul?", "When do rare pets spawn?"), kelas: "best-pets", id: "Langitnya reset tiap 5 menit. Pet Eternal ke atas muncul di semua server bersamaan.", en: "The sky resets every 5 minutes. Eternal pets and above appear on all servers at once." },
       ],
     },
     {
-      judul: t("Cara farming Exalted dan Primordial", "How to farm Exalted and Primordial"),
-      ket: t("Dari panduan pemain di Discord resminya, 12 Desember 2026.", "From a player guide on the official Discord, 12 December 2026."),
-      baris: [
-        { nama: t("Syarat", "Before you start"), id: "Ascension level 8, karena di situ peluang Exalted sudah maksimal, 1 banding 133. Primordial baru terbuka di level 9.", en: "Ascension level 8, because Exalted odds are already maxed there at 1 in 133. Primordial only opens at level 9." },
-        { nama: t("Tempat", "Where"), id: "Di sekitar pen, Home Island. Rarity pet tidak mengubah peluangnya, jadi tangkap apa saja.", en: "Around your pen on Home Island. A pet's rarity does not change the odds, so catch anything." },
-        { nama: t("Caranya", "What to do"), id: "Terbang sedikit dari pen, pakai Nebula Leviathan untuk membawa 3 pet sekaligus, lalu kembali. Ulangi terus.", en: "Fly a short way from your pen, use Nebula Leviathan to grab 3 pets at once, then go back. Repeat." },
-        { nama: "Glacier Bear", id: "Pakai skill-nya lebih dulu. Cooldown Leviathan jadi 50% lebih singkat.", en: "Use its ability first. Leviathan's cooldown becomes 50% shorter." },
-        { nama: "Favorite", id: "Tandai pet Exalted sebagai favorit supaya tidak ikut terjual lewat Bulk Sell.", en: "Mark Exalted pets as favorites so Bulk Sell skips them." },
-        { nama: "Lucky Wings", id: "Gamepass ini tidak menaikkan peluang Exalted dan Primordial. Penulis panduannya sudah menanyakannya ke developer.", en: "This pass does not raise Exalted or Primordial odds. The guide's author asked the developer." },
-        { nama: t("Cek luck-mu", "Check your luck"), id: "Totalnya terlihat di Ascension Altar, sebagai Ascended Pet Luck.", en: "The total is shown at the Ascension Altar as Ascended Pet Luck." },
-      ],
-    },
-    {
-      judul: t("Mutation Potion gratis", "Free Mutation Potions"),
-      ket: t("Dari patch notes dan daftar kode resminya.", "From the official patch notes and code list."),
+      judul: t("Mutation dan Mutation Potion", "Mutations and Mutation Potions"),
+      ket: t("Dari patch notes, daftar kode resminya, dan jawaban pemain di Discord.", "From the official patch notes and code list, and player answers on Discord."),
       baris: [
         { nama: t("Kode", "Codes"), id: "MIRACLE5 memberi 2. ENCHANT71 dan SHIMMER22 masing-masing 1.", en: "MIRACLE5 gives 2. ENCHANT71 and SHIMMER22 give 1 each." },
         { nama: t("Lengkapi satu zona", "Complete a zone"), id: "Temukan semua pet di satu zona, dan kamu dapat 1.", en: "Find every pet in a zone and you get 1." },
         { nama: "Time Trial", id: "Pemain tercepat di 20 ring The Gates mendapat 1. Lintasannya ganti tiap 3 hari.", en: "The fastest player through the 20 rings at The Gates wins 1. The course changes every 3 days." },
-      ],
-    },
-    {
-      judul: t("Menghemat stamina sebelum Ascension", "Saving stamina before you ascend"),
-      ket: t("Dari panduan pemain di Discord resminya, 10 Desember 2026.", "From a player guide on the official Discord, 10 December 2026."),
-      baris: [
-        { nama: t("Aturan 2x", "The 2x rule"), id: "Kumpulkan 2x stamina yang diminta. Setelah Ascension, kamu masih bisa sampai ke zona tertinggimu.", en: "Save up 2x the stamina it asks for. After ascending you can still reach your highest zone." },
-        { nama: "Wing Training", id: "Menambah stamina dari latihan.", en: "More stamina from training." },
-        { nama: "Efficient Flaps", id: "Terbang maju 8% lebih hemat.", en: "Flying forward costs 8% less." },
-        { nama: "Thermal Rider", id: "Naik 10% lebih hemat.", en: "Climbing costs 10% less." },
-        { nama: "Glide Master", id: "Melayang 25% lebih hemat.", en: "Gliding costs 25% less." },
-        { nama: "Second Wind", id: "Mengisi 30% stamina, sekali tiap terbang.", en: "Restores 30% stamina, once per flight." },
-        { nama: "Soft Landing", id: "Stamina pulih 20% lebih banyak di pulau.", en: "Islands restore 20% more stamina." },
+        { nama: t("Kapan memakainya", "When to use one"), id: "Potion mengganti mutation yang sudah ada dengan mutation acak, jadi pakai di pet yang belum punya mutation bagus. Skill petnya tidak berubah.", en: "The potion replaces the current mutation with a random one, so use it on a pet without a good mutation. The pet keeps its ability.",
+          foto: [g("menu-mutation-potion", "Pilih petnya, lalu tekan Use Potion.", "Pick a pet, then press Use Potion.")] },
+        { nama: t("Peluang tiap mutation", "The odds of each mutation"), id: "Daftar di dalam game ini diposting pemain pada 16 Desember. Golden dan Shiny paling sering, 16%, sedangkan Celestial hanya 1%. Jumlahnya sekitar 100%, jadi ini tampaknya pembagian saat petmu mendapat mutation, bukan peluang tiap tangkapan. Exalted dan Primordial butuh Ascension.", en: "A player posted this in-game list on 16 December. Golden and Shiny are the most common at 16%, and Celestial is only 1%. They add up to about 100%, so this looks like the split when a pet gets a mutation, not the chance per catch. Exalted and Primordial need Ascension.",
+          foto: [g("peluang-mutation", "Dari kiri: Golden, Shiny, Candy, Frost, Rainbow, Aurora, Molten, Storm, Prism, Void, Celestial, Exalted, Primordial.", "From the left: Golden, Shiny, Candy, Frost, Rainbow, Aurora, Molten, Storm, Prism, Void, Celestial, Exalted, Primordial.")] },
+        { nama: t("Dua mutation sekaligus", "Two mutations at once"), id: "Bisa, tetapi hanya kalau petnya sudah punya mutation saat masih liar, misalnya Golden atau Rainbow, lalu mendapat satu lagi di pen. Potion tidak bisa menambah mutation kedua.", en: "It can happen, but only when the wild pet already has a mutation, such as Golden or Rainbow, and gains another in your pen. A potion cannot add a second one." },
       ],
     },
     {
       judul: t("Skill pet: Pangaea sampai The Cosmos", "Pet abilities: Pangaea to The Cosmos"),
       ket: KET_SKILL,
       baris: [
+        p("Emberjaw Rex (Pangaea)", "Apex Hunt: tiap pet yang kamu tangkap menambah speed dan luck, sampai 4x luck.", "Apex Hunt: every pet you catch adds speed and luck, up to 4x luck."),
         p("Obsidian Ankylosaur (Pangaea)", "Fault Line: kamu dan pemain di dekatmu naik 50% lebih cepat selama 12 detik.", "Fault Line: you and nearby players climb 50% faster for 12 seconds."),
         p("Meganeura (Pangaea)", "Snap Turn: belok seketika selama 8 detik, dengan rem 2x lebih kuat.", "Snap Turn: instant turns for 8 seconds, with 2x braking."),
         p("Relic Spinosaur (Fossil Falls)", "Fossil Echo: tandai satu tempat, lalu kembali ke sana dalam 20 detik.", "Fossil Echo: mark a spot, then snap back to it within 20 seconds."),
         p("Amber Raptor (Fossil Falls)", "Amber Trap: membekukan pet liar terbaik selama 5 detik.", "Amber Trap: freezes the best wild pet for 5 seconds."),
-        p("Void Glyptodon (Fossil Falls)", "Shell Lock: menahan satu serangan yang bisa menjatuhkan petmu (90 detik).", "Shell Lock: blocks the next hit that would knock your pet loose (90 seconds)."),
-        p("Winterfang (Polaris)", "Hunter's Vision: kecepatan 3x selama 60 detik, dan pet di zona itu terlihat.", "Hunter's Vision: 3x speed for 60 seconds, and you see the pets in the zone."),
+        p("Glyptodon (Fossil Falls)", "Shell Lock: menahan satu serangan yang bisa menjatuhkan petmu (90 detik).", "Shell Lock: blocks the next hit that would knock your pet loose (90 seconds)."),
+        p("Winterfang (Polaris)", "Hunter's Vision: kecepatan 3x selama 60 detik dengan setengah stamina, dan semua pet di zona itu terlihat.", "Hunter's Vision: 3x speed for 60 seconds at half stamina, and you see every pet in the zone."),
         p("Narwhal (Polaris)", "Deep Dive: menukik 2x lebih cepat selama 30 detik tanpa memakai stamina.", "Deep Dive: dive 2x faster for 30 seconds without using stamina."),
         p("Glacier Bear (Polaris)", "Chill Out: cooldown semua skill 50% lebih singkat selama 5 menit.", "Chill Out: all ability cooldowns are 50% shorter for 5 minutes."),
         p("Frost Owl (Polaris)", "Frost Touch: peluang 10% mutation Frost untuk pet yang kamu bawa pulang.", "Frost Touch: a 10% chance of the Frost mutation on pets you bring home."),
         p("Seraph Hydra (Elysium)", "Spirit Form: melayang 20 detik dengan setengah stamina, plus luck 2x.", "Spirit Form: float for 20 seconds at half stamina, plus 2x luck."),
         p("Angel Bunny (Elysium)", "Cloud Hop: membuat awan untuk tempat istirahat.", "Cloud Hop: makes a cloud to rest on."),
-        p("Aurora Peryton (Elysium)", "Guardian's Wake: pemain di belakangmu memakai stamina 30% lebih sedikit.", "Guardian's Wake: players behind you use 30% less stamina."),
+        p("Peryton (Elysium)", "Guardian's Wake: pemain di belakangmu memakai stamina 30% lebih sedikit.", "Guardian's Wake: players behind you use 30% less stamina."),
         p("Singularity Scorpion (Event Horizon)", "Wormhole: pindah langsung ke pulau tertinggimu.", "Wormhole: warp to your highest island."),
-        p("Mimic (Event Horizon)", "Mystery Chest: satu buff 2x acak selama 5 menit.", "Mystery Chest: a random 2x buff for 5 minutes."),
+        p("Mimic (Event Horizon)", "Mystery Chest: satu buff 2x acak (luck, cash, feathers, atau training) selama 5 menit.", "Mystery Chest: a random 2x buff (luck, cash, feathers or training) for 5 minutes."),
         p("Nebula Leviathan (Nebula Drift)", "Leviathan's Maw: menelan 3 pet di dekatmu.", "Leviathan's Maw: swallows 3 nearby pets."),
         p("Galaxy Dragon (The Cosmos)", "Supernova: luck 3x selama 10 menit.", "Supernova: 3x luck for 10 minutes."),
         p("Starfall Kitsune (The Cosmos)", "Wishing Star: sebuah bintang berubah jadi pet yang hanya bisa kamu tangkap.", "Wishing Star: a star becomes a pet only you can catch."),
@@ -165,8 +164,8 @@ export default {
         p("Fenrir (Moon Gate)", "Long Claws: jangkauan tangkap +8 studs selama 12 detik.", "Long Claws: +8 studs of catch reach for 12 seconds."),
         p("Borealis Stag (Aurora Veil)", "Aurora Surge: mengisi 40% stamina untuk semua.", "Aurora Surge: refills 40% stamina for everyone."),
         p("Prism Peacock (Aurora Veil)", "Prism Sight: melihat ukuran dan mutation pet di dekatmu.", "Prism Sight: see the size and mutation of nearby pets."),
-        p("Celestial Lóng (Summit Crown)", "Celestial Bond: 5 pet membesar dan mengikutimu.", "Celestial Bond: 5 pets grow and follow you."),
-        p("Solar Roc (Summit Crown)", "SunBurst: kecepatan 2x selama 15 detik, hampir tanpa stamina.", "SunBurst: 2x speed for 15 seconds, using almost no stamina."),
+        p("Celestial Lóng (Summit Crown)", "Celestial Bond: 5 pet membesar dan mengikutimu selama 20 detik.", "Celestial Bond: 5 pets grow and follow you for 20 seconds."),
+        p("Solar Roc (Summit Crown)", "Sunburst: kecepatan 2x selama 15 detik, tanpa memakai stamina sampai pulau tertinggimu.", "Sunburst: 2x speed for 15 seconds, with no stamina cost up to your highest island."),
         p("Phoenix (Sunspire)", "Blaze: melesat sangat kencang selama 1 detik, tapi tidak bisa belok.", "Blaze: a huge 1-second speed burst, but you cannot steer."),
         p("Sun Drake (Sunspire)", "Solar Flare: membakar 1% feathers untuk kecepatan mendekati Omega selama 20 detik.", "Solar Flare: burns 1% of your feathers for near-Omega speed for 20 seconds."),
         p("Dragon (Tempest)", "Dragon Luck: luck 2x untuk pet yang kamu bawa pulang.", "Dragon Luck: 2x luck on pets you bring home."),
@@ -197,23 +196,29 @@ export default {
       judul: t("Skill pet: event Natal dan pet rahasia", "Pet abilities: Christmas event and secret pets"),
       ket: KET_SKILL,
       baris: [
-        p("Candy Christmas Star", "Wish Upon a Star: +1 luck selama 4 menit.", "Wish Upon a Star: +1 luck for 4 minutes."),
-        p("Frost Ornament Drake", "Fairy Lights: pet di dekatmu menyala, lengkap dengan ukuran dan mutation-nya.", "Fairy Lights: nearby pets light up with their size and mutation."),
+        p("Christmas Star", "Wish Upon a Star: +1 luck selama 4 menit, jadi 2x kalau tanpa buff lain.", "Wish Upon a Star: +1 luck for 4 minutes, which is 2x with no other buff."),
+        p("Ornament Drake", "Fairy Lights: pet di dekatmu menyala, lengkap dengan ukuran dan mutation-nya.", "Fairy Lights: nearby pets light up with their size and mutation."),
         p("Nutcracker Gryphon", "Toy Soldier March: pulang tanpa memakai stamina.", "Toy Soldier March: a free march home."),
         p("Thunderhawk", "Thunderbolt: menyambar ke pet terdekat dan langsung menangkapnya.", "Thunderbolt: zaps to the nearest pet and grabs it."),
-        p("Storm Candy Cyclone Wyvern", "Eye of the Storm: perisai 8 detik yang meniup mundur penyerang.", "Eye of the Storm: an 8-second shield that blows attackers back."),
-        p("Baby Penguin", "Feather Finder: feathers yang jatuh 20% lebih banyak.", "Feather Finder: 20% more feathers drop."),
-        p("Ember T-Rex", "Ethereal terbaru, jadi skill-nya belum ada di panduan itu. Pemain menulis luck-nya bisa 4x setelah menangkap 4 pet.", "The newest Ethereal, so its ability is not in that guide yet. Players say its luck can reach 4x after you catch 4 pets."),
+        p("Cyclone Wyvern", "Eye of the Storm: perisai 8 detik yang meniup mundur penyerang.", "Eye of the Storm: an 8-second shield that blows attackers back."),
+        p("Baby Penguin", "Feather Finder: Call Feathers 20% lebih sering jatuh.", "Feather Finder: Call Feathers drop 20% more often."),
+        p("Yule Elk", "Yuletide Gift: mengisi 50% stamina untuk semua di dekatmu, lalu terbang 30% lebih hemat selama 20 detik.", "Yuletide Gift: refills 50% stamina for everyone near you, then flying is 30% cheaper for 20 seconds."),
+        p("Northstar Owl", "Frost Touch: peluang 10% mutation Frost untuk tiap pet yang kamu bawa pulang.", "Frost Touch: a 10% chance of the Frost mutation on every pet you bring home."),
+        p("Holly Fox", "Snack Time: mengisi 20% sampai 100% stamina, acak.", "Snack Time: refills 20% to 100% stamina, at random."),
+        p("Chimera", "Serpent Strike: mengambil sampai 3 pet di dekatmu.", "Serpent Strike: snatches up to 3 nearby pets."),
+        p("Muskox", "Polar Pulse: mengisi 35% stamina untuk semua di dekatmu.", "Polar Pulse: refills 35% stamina for everyone near you."),
+        p("Otter", "Pearl Dive: menukik 2x lebih cepat selama 25 detik tanpa memakai stamina.", "Pearl Dive: dive 2x faster for 25 seconds without using stamina."),
+        p("Sphinx", "Pharaoh's Fortune: satu buff 2x acak selama 4 menit.", "Pharaoh's Fortune: a random 2x buff for 4 minutes."),
       ],
     },
   ],
   lain: [
     {
-      id: ["Latihan stamina tanpa autoclicker", "Sejak patch 23 Desember, latihan Stamina punya pencegah AFK kick sendiri. Developer menulis autoclicker tidak diperlukan lagi."],
-      en: ["Train stamina without an autoclicker", "Since the 22 December patch, Stamina has its own AFK kick prevention. The developer says there is no need for autoclickers now."],
+      id: ["Latihan stamina tanpa autoclicker", "Sejak patch 22 Desember, kamu tidak dikeluarkan karena AFK saat berlatih di Current. Developer menulis autoclicker tidak diperlukan lagi."],
+      en: ["Train stamina without an autoclicker", "Since the 22 December patch, you are not kicked for being AFK while you train in the Current. The developer says there is no need for autoclickers now."],
     },
     {
-      id: ["Growth stage memberi boost training permanen", "Berlaku sejak patch 23 Desember. Tujuannya membantu midgame dan meringankan grind Ascension. Developer tidak menyebut besar boost-nya."],
+      id: ["Growth stage memberi boost training permanen", "Berlaku sejak patch 22 Desember. Tujuannya membantu midgame dan meringankan grind Ascension. Developer tidak menyebut besar boost-nya."],
       en: ["Growth stages give permanent training boosts", "New in the 22 December patch, to help with the midgame and lessen the Ascension grind. The developer does not say how big the boosts are."],
     },
     {
@@ -232,12 +237,16 @@ export default {
     en: ["Summarised from the patch notes and announcements on the", "official Grow Wings! Discord"],
   },
   update: [
+    { waktu: "2026-12-29T05:07:00Z", kode: [], url: "https://discord.com/channels/1577257228296003614/1579072736557408336/1587336440063201370",
+      gambar: { src: "/assets/catatan/grow-wings/huge-content-update.webp", lebar: 768, tinggi: 432, id: "Gambar resmi Huge Content Update: siluet tiga pulau, seekor naga, burung bangau, dan kupu-kupu", en: "Official Huge Content Update artwork: the outlines of three islands, a dragon, a crane and a butterfly" },
+      id: ["Bocoran Huge Content Update", "Developer membagikan dua gambar, salah satunya zona baru dengan gunung berkabut. Halaman event Roblox-nya menjadwalkan update ini pada 2 Januari."],
+      en: ["Huge Content Update preview", "The developer shared two pictures, one of them a new zone with misty mountains. The Roblox event page lists the update for 2 January."] },
     { waktu: "2026-12-22T22:26:00Z", kode: ["SKYHIGH59"], url: "https://discord.com/channels/1577257228296003614/1579072736557408336/1585060859670167564",
-      id: ["Patch 10 ribu anggota Discord", "Growth stage memberi boost training permanen, dan latihan Stamina tidak butuh autoclicker lagi."],
-      en: ["The 10K Discord members patch", "Growth stages give permanent training boosts, and Stamina no longer needs an autoclicker."],
+      id: ["Patch 10 ribu anggota Discord", "Growth stage memberi boost training permanen, dan latihan di Current tidak butuh autoclicker lagi."],
+      en: ["The 10K Discord members patch", "Growth stages give permanent training boosts, and training in the Current no longer needs an autoclicker."],
       rincian: {
-        id: ["Growth stage: boost training permanen, untuk membantu midgame dan meringankan grind Ascension", "Stamina: ada pencegah AFK kick", "Feathers: fitur baru \"Call feather merging\", tanpa penjelasan lebih lanjut dari developer", "Pet eksklusif: skala kekuatannya dirombak lagi"],
-        en: ["Growth stages: permanent training boosts, to help with the midgame and lessen the Ascension grind", "Stamina: AFK kick prevention", "Feathers: a new \"Call feather merging\" feature, which the developer does not explain further", "Exclusives: their scaling was reworked again"],
+        id: ["Growth stage: boost training permanen, untuk membantu midgame dan meringankan grind Ascension", "Current: tidak ada AFK kick lagi", "Feathers: fitur baru \"Call feather merging\", tanpa penjelasan lebih lanjut dari developer", "Pet eksklusif: skala kekuatannya dirombak lagi"],
+        en: ["Growth stages: permanent training boosts, to help with the midgame and lessen the Ascension grind", "The Current: no more AFK kicks", "Feathers: a new \"Call feather merging\" feature, which the developer does not explain further", "Exclusives: their scaling was reworked again"],
       } },
     { waktu: "2026-12-20T14:35:00Z", kode: ["5MVISITS8", "25KLIKES27", "SNOWFALL55", "1MVISITS87", "SCUTE71"],
       id: ["Daftar 14 kode diperbarui", "Developer merapikan daftar kodenya di Discord. Lima di antaranya tidak punya pengumuman sendiri."],
@@ -249,8 +258,8 @@ export default {
       id: ["Christmas Update", "Dua zona baru, Christmas Island, dan tahap sayap ke-19, dibuka dengan Admin Abuse."],
       en: ["Christmas Update", "Two new zones, Christmas Island and a 19th wing stage, opening with an Admin Abuse."],
       rincian: {
-        id: ["Zona: Fossil Falls dan Pangaea", "Pet: Ember T-Rex, Ethereal baru", "Christmas Island: tukar Ornaments dengan pet eksklusif, atau kumpulkan 3000 untuk satu Wish", "Sayap: tahap baru, Aether", "Trampolin: pilih tujuanmu sebelum melompat", "Pet yang dibawa: pilih mana yang mau dilepas", "Menu: tab Items untuk potion, serta pencarian dan favorit untuk sayap"],
-        en: ["Zones: Fossil Falls and Pangaea", "Pet: Ember T-Rex, a new Ethereal", "Christmas Island: trade Ornaments for exclusive pets, or save 3000 for a Wish", "Wings: a new stage, Aether", "Trampoline: choose where to go before you jump", "Carried pets: pick which one to drop", "Menus: an Items tab for potions, plus search and favorites for wings"],
+        id: ["Zona: Fossil Falls dan Pangaea", "Pet: Emberjaw Rex, Ethereal baru (Ember T-Rex di patch notes)", "Christmas Island: tukar Ornaments dengan pet eksklusif, atau kumpulkan 3000 untuk satu Wish", "Sayap: tahap baru, Aether", "Trampolin: pilih tujuanmu sebelum melompat", "Pet yang dibawa: pilih mana yang mau dilepas", "Menu: tab Items untuk potion, serta pencarian dan favorit untuk sayap"],
+        en: ["Zones: Fossil Falls and Pangaea", "Pet: Emberjaw Rex, a new Ethereal (Ember T-Rex in the patch notes)", "Christmas Island: trade Ornaments for exclusive pets, or save 3000 for a Wish", "Wings: a new stage, Aether", "Trampoline: choose where to go before you jump", "Carried pets: pick which one to drop", "Menus: an Items tab for potions, plus search and favorites for wings"],
       } },
     { waktu: "2026-12-16T04:54:00Z", kode: ["MIRACLE5"],
       id: ["Ethereal pertama di Polaris", "Penyimpanan pet bisa diperbesar dengan Cash, dan item di Shop bisa dihadiahkan ke pemain lain."],
