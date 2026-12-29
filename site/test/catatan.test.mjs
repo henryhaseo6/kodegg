@@ -1509,7 +1509,10 @@ test("Mighty Omega: kodenya resmi, tiap gambar dipakai dan ukurannya benar, angk
     const m = await sharp(new URL(`../public${f.src}`, import.meta.url).pathname).metadata();
     assert.deepEqual([m.width, m.height], [f.lebar, f.tinggi], f.src);
   }
-  assert.deepEqual(readdirSync(new URL("../public/assets/catatan/mighty-omega/", import.meta.url)).filter((f) => !semua.some((g) => g.src.endsWith(`/${f}`))), []);
+  assert.deepEqual(readdirSync(new URL("../public/assets/catatan/mighty-omega/", import.meta.url)).filter((f) => !/^(atas|kartu)-/.test(f) && !semua.some((g) => g.src.endsWith(`/${f}`))), []);
+  const topik = c.angka.filter((x) => x.kelas);
+  assert.deepEqual(topik.map((x) => x.kelas.slug), ["training-stats", "clans", "fighting-styles"]);
+  for (const x of topik) assert.ok(x.baris.length >= 10, x.kelas.slug);
   const n = (s) => (s.match(/\d[\d.,]*\d|\d/g) ?? []).map((x) => x.replace(/[.,]/g, "")).sort().join(" ");
   for (const f of foto) assert.equal(n(f.id), n(f.en), f.en);
 
