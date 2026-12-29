@@ -134,9 +134,10 @@
    "update-codes:deskripsi": 0.001486,
    "update-codes:catatan": 0.003088,
    "update-codes:saring": 0.002352,
-   "discord-cepat:saring": 0.000556,
+   "discord-cepat:saring": 0.000801,
    "discord-cepat:entri": 0.039982,
-   "discord-cepat:periksa": 0.01315
+   "discord-cepat:periksa": 0.01315,
+   "discord-cepat:kode": 0.006962
   }
  }
 }
