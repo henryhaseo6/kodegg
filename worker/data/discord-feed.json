@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T17:42:17.736Z",
+ "updatedAt": "2026-12-29T17:52:16.306Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -33,7 +33,7 @@
   "1583710403215630387": "1587492762545295524",
   "1583839939781599292": "1587168995088539821",
   "1584088213268594859": "1587488791525072899",
-  "1584114733475438642": "1587525974315245700",
+  "1584114733475438642": "1587527895746879671",
   "1584467313623699549": "1586294402022641778",
   "1584487925129805874": "1587444818408243291",
   "1584636479571886150": "1587511571288952979",
@@ -44,54 +44,6 @@
   "1587042077743775836": "1587310284719136879"
  },
  "pesan": [
-  {
-   "id": "1585606978099486864",
-   "waktu": "2026-12-24T10:36:02.732000+00:00",
-   "game": "r1999",
-   "platform": "mobile",
-   "server": "Reverse: 1999",
-   "url": "https://discord.com/channels/928141101846650890/1130791835606982686/1585605600769998914",
-   "channelAsal": "Reverse: 1999 #twitter-feed",
-   "kode": [],
-   "kandidat": [],
-   "cuplikan": "@Radio News Hey Timekeeper! New tweet has been posted on the Pirate Radio board. Please check it out! [Tweeted](https://twitter.com/Reverse1999_GL/status/2136046731930554465)"
-  },
-  {
-   "id": "1585607465217695925",
-   "waktu": "2026-12-24T10:37:58.870000+00:00",
-   "game": "r1999",
-   "platform": "mobile",
-   "server": "Reverse: 1999",
-   "url": "https://discord.com/channels/928141101846650890/1130791835606982686/1585605855166988383",
-   "channelAsal": "Reverse: 1999 #twitter-feed",
-   "kode": [],
-   "kandidat": [],
-   "cuplikan": "@Radio News Hey Timekeeper! New tweet has been posted on the Pirate Radio board. Please check it out! [Quoted](https://twitter.com/Reverse1999_GL/status/2136046964085240120) [@Reverse1999_GL](https://twitter.com/Reverse1999_GL/status/2136046731930554465) Christmas Makeover in the"
-  },
-  {
-   "id": "1585607853132218472",
-   "waktu": "2026-12-24T10:39:31.356000+00:00",
-   "game": "nte",
-   "platform": "mobile",
-   "server": "NTE Global Official",
-   "url": "https://discord.com/channels/1224197061889757204/1224241271481040936/1585600632931356833",
-   "channelAsal": "NTE Global Official #🏷┆gift-code",
-   "kode": [
-    {
-     "code": "WINTERGIFTNTE",
-     "reward": null,
-     "endsAt": "2027-01-31T15:59:00.000Z"
-    }
-   ],
-   "kandidat": [
-    {
-     "kode": "WINTERGIFTNTE",
-     "status": "aktif"
-    }
-   ],
-   "cuplikan": "`WINTERGIFTNTE` - <:Annulith:1496424845146193950> x30, <:SeniorHunterGuide:1496425899321589811> x3, <:Fons:1499352073073070200> x50000 Available until <t:1801411140:f> -# How to Redeem: > In-game Menu (ESC) -> (...) -> Redeem Code -# @Gift Code",
-   "ai": true
-  },
   {
    "id": "1585613280481910825",
    "waktu": "2026-12-24T11:00:34.208Z",
@@ -16708,6 +16660,99 @@
      "code": "HURRY_BEFORE_ITS_GONE",
      "reward": "67 Yen",
      "endsAt": "2028-12-29T17:37:00.000Z"
+    },
+    {
+     "code": "/CLAIM",
+     "reward": "Coal",
+     "endsAt": "2026-12-30T17:00:00.000Z"
+    }
+   ],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "# TEMPORARY CODES /CLAIM = Coal (Expires <t:1798650000:R>) LIFE_CHANGING_MONEY = 1 Yen (Expires <t:1798650720:R>) OK_FINE_REAL_SPINS = 25 Style Spins (Expires <t:1798607580:R>) 1_YEN = 1 Lucky Style Spin (Expires <t:1798609980:R>) PLEASE_DONT_BE_MAD = 1 Lucky Style Spin (Expires ",
+   "ai": true
+  },
+  {
+   "id": "1587527801555390485",
+   "waktu": "2026-12-29T17:42:28.834Z",
+   "game": "volleyballlegends",
+   "platform": "roblox",
+   "server": "Volleyball Legends",
+   "url": "https://discord.com/channels/1328110081136398427/1358889836098093180/1587526233317580823",
+   "channelAsal": "Volleyball Legends #sub-announcements",
+   "kode": [
+    {
+     "code": "LAST_ONE_I_SWEAR",
+     "reward": "1 lucky style spin",
+     "endsAt": null
+    }
+   ],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "last one ``` LAST_ONE_I_SWEAR ``` 1 lucky style spin, EXPIRES <t:1798611000:R>",
+   "ai": true
+  },
+  {
+   "id": "1587527826305843291",
+   "waktu": "2026-12-29T17:46:10.703Z",
+   "game": "volleyballlegends",
+   "platform": "roblox",
+   "server": "Volleyball Legends",
+   "url": "https://discord.com/channels/1328110081136398427/1358889836098093180/1587527163903475804",
+   "channelAsal": "Volleyball Legends #sub-announcements",
+   "kode": [
+    {
+     "code": "TAKE_YOUR_TIME",
+     "reward": "1 lucky style spin",
+     "endsAt": null
+    }
+   ],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "no rush with this one ``` TAKE_YOUR_TIME ``` 1 lucky style spin, EXPIRES <t:1798566487:R>",
+   "ai": true
+  },
+  {
+   "id": "1587527895746879671",
+   "waktu": "2026-12-29T17:47:03.177Z",
+   "game": "volleyballlegends",
+   "platform": "roblox",
+   "server": "Volleyball Legends",
+   "url": "https://discord.com/channels/1328110081136398427/1330373891402764338/1587527383995650170",
+   "channelAsal": "Volleyball Legends #codes",
+   "kode": [
+    {
+     "code": "LIFE_CHANGING_MONEY",
+     "reward": null,
+     "endsAt": "2026-12-30T17:12:00.000Z"
+    },
+    {
+     "code": "OK_FINE_REAL_SPINS",
+     "reward": "25 Style Spins",
+     "endsAt": "2026-12-30T05:13:00.000Z"
+    },
+    {
+     "code": "1_YEN",
+     "reward": "1 Lucky Style Spin",
+     "endsAt": "2026-12-30T05:53:00.000Z"
+    },
+    {
+     "code": "PLEASE_DONT_BE_MAD",
+     "reward": "1 Lucky Style Spin",
+     "endsAt": "2026-12-30T05:31:00.000Z"
+    },
+    {
+     "code": "HURRY_BEFORE_ITS_GONE",
+     "reward": "67 Yen",
+     "endsAt": "2028-12-29T17:37:00.000Z"
+    },
+    {
+     "code": "LAST_ONE_I_SWEAR",
+     "reward": "1 Lucky Style Spin",
+     "endsAt": "2026-12-30T06:10:00.000Z"
     },
     {
      "code": "/CLAIM",

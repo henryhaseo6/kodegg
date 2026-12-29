@@ -7794,3 +7794,36 @@ Versi 2026-12-29 17:33 UTC · berubah +1/−0 baris
 Kode: tidak ada
 Catatan AI: Deskripsi hanya mengajak bergabung ke server komunitas dan menyukai game untuk mendapat kode, tanpa menulis kode yang bisa disalin.
 
+## 2026-12-29 17:57 UTC — API (claude-haiku-5-5)
+Dibaca 1 deskripsi · 7 kode · 0 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+### Fish For Space Animals · 1417 pemain · [deskripsi](https://www.roblox.com/games/98084707306045/)
+Versi 2026-12-29 17:52 UTC · berubah +9/−9 baris
+  + `🚀 Launch your rod into deep space and reel in 244 cosmic beasts!`
+  + `🎁 LIMITED CODES:`
+  + `UFO • WORLDCAST • NOVA • MEGALODON • HUNT • RAINBOW • RELEASE`
+  + `💪 Train Strength to cast through 28 cosmic zones`
+  + `🐋 Catch animals from Common to Transcendent`
+  + `✨ Hunt Gold, Rainbow, Void & Water mutations — up to INFINITE size`
+  + `💰 Fill your Pond to earn passive cash while you fish`
+  + `🦈 Hunt TITANS & UFOs and team up to fight the MEGALODON every hour!`
+  + `🎮 Mobile, Tablet, PC & Console`
+  − `🎣 Welcome to Fish for Space Animals!`
+  − `How to play:`
+  − `Cast your rod into space and time your tap for a perfect cast.`
+  − `Fly through 28 cosmic zones and catch 244 space animals, from Common to Transcendent.`
+  − `Find rare mutations like Gold, Rainbow, Void and Water, in sizes up to Infinite.`
+  − `Place your animals in your Pond to earn cash, and train your Strength to cast farther.`
+  − `Hunt TITANS, UFOS, and team up to fight the Megalodon every hour!`
+  − `🎮 Supports Desktop, Console, Mobile, and Tablet players`
+  − `🎁 Use codes UFO, WORLDCAST, NOVA, MEGALODON, HUNT, RAINBOW and RELEASE for free items!`
+Kode:
+- **UFO** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **WORLDCAST** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **NOVA** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **MEGALODON** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **HUNT** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **RAINBOW** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **RELEASE** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+Catatan AI: Tujuh kata di bawah judul LIMITED CODES dicatat sebagai kode. Deskripsi tidak menyebut hadiah untuk kode-kode ini, sehingga hadiah dikosongkan.
+
