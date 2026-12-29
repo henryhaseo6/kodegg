@@ -379,5 +379,20 @@
   "posisi": {
    "/assets/galeri/zombie-castle-defense.webp": 100
   }
+ },
+ "paper-to-plane": {
+  "panduan": {
+   "src": "/assets/atas/paper-to-plane-panduan.webp",
+   "lebar": 768,
+   "tinggi": 432,
+   "posisi": 0,
+   "asal": "discord:pengumuman/2026-11-09"
+  },
+  "lewati": [
+   "/assets/catatan/paper-to-plane/christmas-window.webp"
+  ],
+  "posisi": {
+   "/assets/catatan/paper-to-plane/update-1.webp": 0
+  }
  }
 }
