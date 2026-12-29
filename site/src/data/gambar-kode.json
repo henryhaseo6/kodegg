@@ -119,6 +119,11 @@
  "adventure-time-rpg": {
   "asal": "roblox:122714113597646"
  },
+ "afka": {
+  "asal": "stok:afka/2026-12-23-1585388649946554451-1",
+  "besar": true,
+  "posisi": 20
+ },
  "airdrop-arena": {
   "asal": "roblox:117385957745430"
  },
@@ -246,6 +251,11 @@
  },
  "azure-latch": {
   "asal": "roblox:71556816727648"
+ },
+ "ba": {
+  "asal": "stok:ba/2026-12-18-1583426678070448193-1",
+  "besar": true,
+  "posisi": 55
  },
  "backpacking": {
   "asal": "roblox:2582736414"
@@ -960,8 +970,9 @@
   "asal": "roblox:71813704732501"
  },
  "gi": {
-  "asal": "catatan:genshin/2.1-1080",
-  "posisi": 8
+  "asal": "stok:gi/2026-12-21-1584455028398227558-1",
+  "besar": true,
+  "posisi": 5
  },
  "glorybound": {
   "asal": "roblox:76425192553250"
@@ -1025,6 +1036,10 @@
  },
  "heroes-battlegrounds": {
   "asal": "roblox:121410917564384"
+ },
+ "hi3": {
+  "asal": "stok:hi3/2026-12-18-1583412687076073513-1 (dipotong)",
+  "posisi": 25
  },
  "hide-and-seek-extreme": {
   "asal": "roblox:13163871026"
@@ -1292,8 +1307,9 @@
   "asal": "roblox:101975843550008"
  },
  "mlbb": {
-  "asal": "appstore:5",
-  "besar": true
+  "asal": "stok:mlbb/2026-12-26-1586432383551414429-3",
+  "besar": true,
+  "posisi": 0
  },
  "mm2-aim-trainer-2": {
   "asal": "roblox:75150496592425"
@@ -1403,9 +1419,9 @@
   "asal": "roblox:138062379340045"
  },
  "nte": {
-  "asal": "appstore:3",
+  "asal": "stok:nte/2026-12-19-1583727126652391455-1 (dipotong)",
   "besar": true,
-  "posisi": 60
+  "posisi": 8
  },
  "ocean-life": {
   "asal": "roblox:74963520416926"
@@ -1554,7 +1570,9 @@
   "asal": "roblox:135928264221368"
  },
  "r1999": {
-  "asal": "catatan:r1999/3.6 (bagian kanan)"
+  "asal": "stok:r1999/2026-12-29-1587294912603361407-1",
+  "besar": true,
+  "posisi": 22
  },
  "race-clicker": {
   "asal": "roblox:100002392772399"
@@ -1663,8 +1681,9 @@
   "posisi": 0
  },
  "roll-for-cars": {
-  "asal": "roblox:138152705847721",
-  "posisi": 60
+  "asal": "stok:roll-for-cars/2026-12-26-1586322686081110027-1",
+  "besar": true,
+  "posisi": 10
  },
  "roll-knights-to-fight": {
   "asal": "roblox:81023932955437"
@@ -2053,6 +2072,11 @@
   "asal": "roblox:105731606736286",
   "posisi": 5
  },
+ "tot": {
+  "asal": "stok:tot/2026-12-23-1585132515985981452-1",
+  "besar": true,
+  "posisi": 0
+ },
  "tower-defense-simulator": {
   "asal": "roblox:84817927087789"
  },
@@ -2204,8 +2228,8 @@
   "asal": "roblox:85382251807600"
  },
  "wos": {
-  "asal": "appstore:10",
-  "posisi": 10
+  "asal": "stok:wos/2026-12-26-1586218524584583323-1 (dipotong)",
+  "posisi": 90
  },
  "wuwa": {
   "asal": "catatan:wuwa/1.2-1200",
@@ -2222,7 +2246,8 @@
   "asal": "roblox:77008177589016"
  },
  "zzz": {
-  "asal": "catatan:zzz/1.0-1200",
-  "besar": true
+  "asal": "stok:zzz/2026-12-28-1587065906683707473-5",
+  "besar": true,
+  "posisi": 10
  }
 }
