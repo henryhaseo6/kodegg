@@ -941,6 +941,23 @@ test("Blade Odyssey: tiga kode resmi, dua masih aktif, gambarnya ada, dan angkan
   for (const u of c.update) if (u.rincian) u.rincian.id.forEach((r, i) => assert.equal(n(r), n(u.rincian.en[i]), r));
 });
 
+test("Blade Odyssey: empat halaman topik, tiap gambar dipakai dan ukurannya benar, tautan barisnya ada, angkanya sama di dua bahasa", async () => {
+  const c = catatanGame("blade-odyssey"), topik = c.angka.filter((a) => a.soal === "kelas"), slug = topik.map((a) => a.kelas.slug);
+  const { gambarTopik } = await import("../src/catatan/blade-odyssey-topik.mjs"), sharp = (await import("sharp")).default;
+  assert.deepEqual(slug, ["builds", "leveling", "boss-rush", "races-traits"]);
+  for (const a of topik) assert.ok(a.baris.length >= 10, a.kelas.slug);
+  const baris = c.angka.flatMap((a) => a.baris), foto = baris.flatMap((b) => b.foto ?? []);
+  for (const b of baris) if (b.kelas) assert.ok(slug.includes(b.kelas), b.nama.en ?? b.nama);
+  assert.deepEqual([...new Set(foto.map((f) => f.src.split("/").at(-1).slice(0, -5)))].sort(), [...gambarTopik].sort());
+  const ukuran = async (src) => { const m = await sharp(new URL(`../public${src}`, import.meta.url).pathname).metadata(); return [m.width, m.height]; };
+  for (const f of foto) assert.deepEqual(await ukuran(f.src), [f.lebar, f.tinggi], f.src);
+  for (const a of topik) { assert.deepEqual(await ukuran(a.kelas.utama.src), [768, 432]); assert.deepEqual(await ukuran(a.kelas.gambar), [480, 270]); }
+  const n = (s) => (s.match(/\d[\d.,]*\d|\d/g) ?? []).map((x) => x.replace(/[.,]/g, "")).sort().join(" ");
+  for (const f of foto) assert.equal(n(f.id), n(f.en), f.en);
+  for (const b of baris) for (const l of [b.butir, b.langkah]) { assert.equal(l?.id.length, l?.en.length); (l?.id ?? []).forEach((x, i) => assert.equal(n(x), n(l.en[i]), x)); }
+  for (const u of c.update) assert.equal(n(u.id[1]), n(u.en[1]), u.id[0]);
+});
+
 test("CHAOS TANKS: kodenya pernah ada di deskripsi resmi, gambarnya ada, dan angkanya sama di dua bahasa", async () => {
   const { existsSync, readFileSync } = await import("node:fs");
   const c = catatanGame("chaos-tanks"), teks = readFileSync(new URL("../../worker/data/roblox-deskripsi/riwayat-2026-12.jsonl", import.meta.url), "utf8")

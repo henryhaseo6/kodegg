@@ -1,4 +1,5 @@
-// Tabel Panduan Blade Odyssey. Sumbernya ditulis di blade-odyssey.mjs. Nama item, stat, dan ejaannya persis seperti di dalam
+// Tabel Panduan Blade Odyssey. Level, toko, peluang drop, bonus, dan title dari sepuluh infografis resmi di #faq, 29 Des 2026.
+// Ikon weapon, fruit, dan aksesori dari Update 6 dan v6.5 dipotong dari infografis itu. Sumbernya ditulis di blade-odyssey.mjs. Nama item, stat, dan ejaannya persis seperti di dalam
 // game ("Eletric Essence", "Vulcanic Rune"). Kalimat ditulis dua kali, angkanya sekali: versi Indonesia dibuat oleh lokal().
 const t = (id, en) => ({ id, en });
 // 15,000 → 15.000 dan 0.5% → 0,5%
@@ -6,68 +7,67 @@ export const lokal = (s) => s.replace(/(\d),(?=\d{3})/g, "$1#").replace(/(\d)\.(
 const dua = (data) => ({ id: data.map((r) => r.map((x) => lokal(x.id ?? x))), en: data.map((r) => r.map((x) => x.en ?? x)) });
 const slug = (n) => n.toLowerCase().replace(/['’]/g, "").replace(/[^a-z0-9]+/g, "-");
 const ikon = { url: (n) => `/assets/catatan/blade-odyssey/${slug(n)}.webp`, kolom: [0] };
-// Boss dari Update 3 sampai 6.5 belum punya potret di wiki resmi (dan "Berserker Armor" juga nama aksesori).
-const TANPA_POTRET = new Set(["Mimic", "Berserker Armor", "Abyss Dragon", "Rize", "Leopard Lucci", "King of Beasts"]);
-const FRUIT_TANPA_IKON = new Set(["Dragon Fruit", "Soul Fruit"]); // baru dari v6.5
-const ikonFruit = { url: (n) => (FRUIT_TANPA_IKON.has(n) ? null : ikon.url(n)), kolom: [0] };
+// Boss ini belum punya potret di wiki resmi atau gambar dari Discord-nya (dan "Berserker Armor" juga nama aksesori).
+const TANPA_POTRET = new Set(["Mimic", "Berserker Armor", "Abyss Dragon", "Leopard Lucci"]);
 const potret = { url: (n) => (TANPA_POTRET.has(n) ? null : ikon.url(n)), kolom: [0] };
 
 const beli = (toko) => t(`Beli di ${toko}`, `Sold by the ${toko}`);
 const craft = t("Craft di Void Artisan, atau di Store", "Crafted at the Void Artisan, or in the Store");
 const belum = t("Belum ditulis developer", "Not stated by the developer");
 const kode = (k) => t(`Kode ${k}`, `Code ${k}`);
-const pass = (jalur, tier) => t(`Pass The Honored One, jalur ${jalur.id}, tier ${tier}`, `The Honored One pass, ${jalur.en} track, tier ${tier}`);
+const pass = (jalur, tier) => t(`Pass The Honored One, jalur ${jalur.id}, tier ${tier}, sudah selesai`, `The Honored One pass, ${jalur.en} track, tier ${tier}, ended`);
 const gratis = t("gratis", "free"), premium = t("premium", "premium");
+const passLama = t("Dari pass yang sudah selesai, menurut pemain", "From an ended pass, players say");
 const vip = t("Gamepass VIP", "VIP gamepass");
 
 export const PULAU = {
   judul: t("Urutan pulau dan level minimalnya", "Every island in order, with its level"),
-  ket: t("Dari daftar pulau resmi, 13 Desember, ditambah Elbaf dan Shura Island dari Update 6, serta Arber dan Charlotte dari v6.5. Alchemist di lima pulau menjual potion yang memulihkan 20%, 50%, atau semua darahmu.", "From the official island list, 13 December, plus Elbaf and Shura Island from Update 6, and Arber and Charlotte from v6.5. The Alchemist on five of them sells potions that restore 20%, 50% or all of your health."),
+  ket: t("Dari daftar pulau resmi, 29 Desember. Alchemist di lima pulau menjual potion yang memulihkan 20%, 50%, atau semua darahmu.", "From the official island list, 29 December. The Alchemist on five of them sells potions that restore 20%, 50% or all of your health."),
   kolom: { id: ["Pulau", "Level", "Musuh", "Boss", "Toko dan NPC penting"], en: ["Island", "Level", "Mobs", "Boss", "Shops and key NPCs"] },
   data: dua([
-    ["Mushroom Village", "1", "Bandit", "Bandit Chief", t("Redeem Codes, Group Reward, Merchant", "Redeem Codes, Group Reward, Merchant")],
+    ["Mushroom Village", "1", "Bandit", "Bandit Chief", "Redeem Codes, Group Reward, Librarian, Merchant"],
     ["Floating Village", "85", "Pirate", "Pirate Captain", t("Fisherman, Chef, Pirate Merchant, Alchemist", "Fisherman, Chef, Pirate Merchant, Alchemist")],
     ["Skull Island", "230", "Caveman", "Magma Demon", t("Spellsmith, Fruit Merchant, Bizarre Merchant, Alchemist", "Spellsmith, Fruit Merchant, Bizarre Merchant, Alchemist")],
     ["Red Valley", "430", "Desert Statue", "Giant Statue", t("Blacksmith, Trait Altar, Bizarre Cowboy, Alchemist", "Blacksmith, Trait Altar, Bizarre Cowboy, Alchemist")],
     ["Snow Peaks", "620", "Ice Knight", "Ice General, Bero", t("Races (roll race), Snow Witch, Alchemist", "Races (race rolls), Snow Witch, Alchemist")],
+    ["Shura Island", "620", t("Pemain lain (PvP)", "Other players (PvP)"), "–", "PvP Merchant"],
     ["Sky Island", "750", "Fallen Angel", "Thunder God", t("Arber (dulu Hunter), Charlotte, Alchemist", "Arber (formerly the Hunter), Charlotte, Alchemist")],
     ["Shiganshina District", "850", "Titan", "Colossal Titan", "Weird Girl"],
-    ["Rush Altar", "1,000", t("Gelombang di Dungeon Tower", "Dungeon Tower waves"), "Boss Rush, Mimic", "Rush Merchant, Dungeon Merchant"],
     ["Ancient Tree", "1,000", "Redmane", "Starscourge Demigod", "Goddess"],
-    ["Shadow Realm", "1,500", "Skull Knight, Abyssal Beast", "Berserker Armor, Abyss Dragon", "Slot Keeper, Abyss Merchant"],
+    ["Rush Altar", "1,000", t("Gelombang di Dungeon Tower", "Dungeon Tower waves"), "Boss Rush, Mimic", "Rush Merchant, Dungeon Merchant"],
+    ["Shadow Realm", "1,500", "Skull Knight, Abyssal Beast", "Berserker Armor, Abyss Dragon, King of Beasts", "Slot Keeper, Abyss Merchant"],
     ["Neon Oasis", "1,800", "Ghoul", "Rize", "Void Dealer, Void Artisan, Kaneki, The Gambler"],
-    ["Elbaf", belum, "Gunko", "Leopard Lucci", "Elbaf Merchant"],
-    ["Shura Island", belum, t("Pemain lain (PvP)", "Other players (PvP)"), "–", "PvP Merchant"],
+    ["Elbaf", "2,000", "Gunko", "Leopard Lucci", "Elbaf Merchant"],
   ]),
 };
 
 export const BOSS = {
   judul: t("Drop langka dari tiap boss", "Rare drops from every boss"),
-  ket: t("Peluang resmi per 13 Desember, dari yang paling langka. King of Beasts dari catatan v6.5. Hampir semua boss juga memberi Boss Essence, biasanya 60%.", "Official odds as of 13 December, rarest first. King of Beasts is from the v6.5 notes. Nearly every boss also drops Boss Essence, usually at 60%."),
+  ket: t("Peluang resmi per 29 Desember, dari yang paling langka. Semua boss juga memberi Boss Essence: 100% dari world boss dan biasanya 60% dari yang lain.", "Official odds as of 29 December, rarest first. Every boss also drops Boss Essence: 100% from world bosses and usually 60% from the rest."),
   kolom: { id: ["Boss", "Pulau", "Drop dan peluangnya"], en: ["Boss", "Island", "Drops and odds"] },
   ikon: potret,
   data: dua([
     ["Bandit Chief", "Mushroom Village", "Tornado of Terror 1%, Cursed Energy 10%, Leather Glove 30%, Adventurer Belt 45%"],
-    ["Pirate Captain", "Floating Village", "Projection Sorcery 1%, Essence of Rebirth 2%, Elucidator and Dark Repulser 5%, Captain Cloak 10%, Soap Fruit 12%, Ocean Essence 12%, Pirate Belt 20%"],
+    ["Pirate Captain", "Floating Village", "Projection Sorcery 1%, Essence of Rebirth 2%, Elucidator and Dark Repulser 5%, Captain Cloak 10%, Soap Fruit 12%, Ocean Essence 12%, Pirate Coins 20%, Weapon Parts 20%, Pirate Belt 20%"],
     ["Magma Demon", "Skull Island", "Magma Essence 1%, Essence of Rebirth 4%, Magma Sword 7%, Bizarre Arrow 8%, Acey Hat 12%"],
-    ["Giant Statue", "Red Valley", "Thermal Fusion 0.5%, Control Devil 1%, Trait Crystal 1%, Haki 8%, Essence of Rebirth 8%, Giant Statue Core 50%"],
-    ["Ice General", "Snow Peaks", "Samurai Triad 0.4%, Admiral Cape 0.5%, Compass 3%, Ice Essence 5%, Essence of Rebirth 8%"],
+    ["Giant Statue", "Red Valley", "Thermal Fusion 0.5%, Control Devil 1%, Trait Crystal 1%, Haki 8%, Essence of Rebirth 8%, Giant Statue Core 50%, Desert Statue Piece 70%"],
+    ["Ice General", "Snow Peaks", "Samurai Triad 0.4%, Admiral Cape 0.5%, Compass 3%, Ice Essence 5%, Essence of Rebirth 8%, Ancient Ice 20%, Snow Tome 20%"],
     ["Bero", "Snow Peaks", "Shadow Monarch Cloak 0.1%, Shadow Monarch Greatsword 0.5%, High Quality Ore 10%, Essence of Rebirth 10%"],
     ["Thunder God", "Sky Island", "Ruination 5%, Thunder God Drums 5%, Eletric Essence 8%, Essence of Rebirth 10%"],
     ["Colossal Titan", "Shiganshina District", "Hardened Titan Shard 8%, Essence of Rebirth 11%, Gas Canister 30%, Maneuver Gear Part 30%"],
     ["Starscourge Demigod", "Ancient Tree", "Gravity Essence 3%, Essence of Rebirth 12%, Meteorite Ore 30%"],
     ["Mimic", "Rush Altar", t("Gilgamesh 5%, Essence of Rebirth ~15%, Demon Horn 60% (lantai 8+), Dungeon Shard ~64%, Mimic Fang ~65% (lantai 3+), Grimoire Page ~66%, Undead Dust ~85%", "Gilgamesh 5%, Essence of Rebirth ~15%, Demon Horn 60% (floor 8+), Dungeon Shard ~64%, Mimic Fang ~65% (floor 3+), Grimoire Page ~66%, Undead Dust ~85%")],
     ["Berserker Armor", "Shadow Realm", "Abyss Soul Fragment 3%, Berserker Armor Shoulder 8%, Essence of Rebirth 14%, Heavy Armor 15%, Hatred Bathed Cloth 25%, Berserker Chains 35%"],
-    ["Abyss Dragon", "Shadow Realm", "Shadow Monarch 5%, Monarch Crown 10%, Abyss Soul Fragment 25%, Trait Crystal 100%, Essence of Rebirth 100%"],
-    ["King of Beasts", belum, t("Boss Essence, Essence of Rebirth, dan Trait Crystal di setiap kill. King of Beasts Eye dan Nihil Relic langka, dan peluangnya belum ditulis developer", "Boss Essence, Essence of Rebirth and a Trait Crystal on every kill. King of Beasts Eye and Nihil Relic are rare, and the developer has not listed the odds")],
+    ["Abyss Dragon", "Shadow Realm", "Shadow Monarch 5%, Monarch Crown 10%, Abyss Soul Fragment 25%, Berserker Armor Shoulder 25%, Abyssal Knowledge 30%, Skull Knight Ring 30%, Trait Crystal 100%, Essence of Rebirth 100%"],
+    ["King of Beasts", "Shadow Realm", "King of Beasts Eye 3%, Anti Matter Gem 5%, Nihil Relic 10%, High Quality Ore 40%, Trait Crystal 100%, Essence of Rebirth 100%"],
     ["Rize", "Neon Oasis", t("Dusk, Ash, Murk, Gloom, dan Shade Relic masing-masing 2%, Essence of Rebirth 14%", "Dusk, Ash, Murk, Gloom and Shade Relic 2% each, Essence of Rebirth 14%")],
-    ["Leopard Lucci", "Elbaf", t("Drop-nya ditukar di Elbaf Merchant. Peluangnya belum ditulis developer", "Its drops are traded at the Elbaf Merchant. The developer has not listed the odds")],
+    ["Leopard Lucci", "Elbaf", "Trait Crystal 1%, Entropy Relic 1%, Pride Mustache 3%, Elbaf History Book 4%, Essence of Rebirth 14%, Secret Service Sigil 20%"],
   ]),
 };
 
 export const BAHAN = {
   judul: t("Bahan dari musuh biasa", "Materials from regular mobs"),
-  ket: t("Peluang tiap kill, dari daftar resmi 13 Desember. Kamu butuh bahan ini untuk toko di setiap pulau.", "Odds per kill, from the official list of 13 December. The shops on each island ask for these."),
+  ket: t("Peluang tiap kill, dari daftar resmi 29 Desember. Kamu butuh bahan ini untuk toko di setiap pulau.", "Odds per kill, from the official list of 29 December. The shops on each island ask for these."),
   kolom: { id: ["Musuh", "Pulau", "Bahan dan peluangnya"], en: ["Mob", "Island", "Materials and odds"] },
   data: dua([
     ["Bandit", "Mushroom Village", "Mushroom 20%, Cheese 15%"],
@@ -81,13 +81,15 @@ export const BAHAN = {
     ["Skull Knight", "Shadow Realm", "Haunted Skull 30%, Skull Knight Shield 15%, Skull Knight Ring 5%"],
     ["Abyssal Beast", "Shadow Realm", "Abyssal Beast Horn 30%, Abyssal Wings 15%, Abyssal Knowledge 5%"],
     ["Ghoul", "Neon Oasis", "Meteorite Ore 16%, Essence of Rebirth 1%"],
+    ["Gunko", "Elbaf", "Elbaf Shard 30%, Divine Warrior Patch 15%, Deep Sea Gem 3%, Essence of Rebirth 1%"],
   ]),
 };
 
 const W = "Weapon", M = "Magic", P = "Physical";
+
 export const WEAPON = {
   judul: t("Semua weapon dan cara mendapatkannya", "Every weapon and how to get it"),
-  ket: t("Stat adalah yang menaikkan damage-nya. Angka damage tidak kami tulis karena semuanya disetel ulang di v3.5, dan angka barunya belum terbit.", "The stat is what raises its damage. We leave damage numbers out because v3.5 rebalanced all of them and the new values were never published."),
+  ket: t("Stat adalah yang menaikkan damage-nya. Base damage tiap weapon bisa kamu lihat di Librarian's Index, Mushroom Village. Tanda – berarti stat-nya belum kami temukan.", "The stat is what raises its damage. You can look up the base damage of each weapon in the Librarian's Index in Mushroom Village. A – means we have not found the stat."),
   kolom: { id: ["Weapon", "Stat", "Cara mendapatkan"], en: ["Weapon", "Stat", "How to get it"] },
   ikon,
   data: dua([
@@ -106,13 +108,22 @@ export const WEAPON = {
     ["Shadow Monarch Greatsword", W, "Bero (0.5%)"],
     ["Starscourge Swords", W, beli("Goddess")],
     ["Divine Reaper", W, vip],
-    ["Anti Magic", "–", t("Boss Rush (0.25% sampai 2%)", "Boss Rush (0.25% to 2%)")],
+    ["Anti Magic", W, t("Boss Rush (0.25% sampai 2%)", "Boss Rush (0.25% to 2%)")],
     ["Elven Mage", "–", beli("Dungeon Merchant")],
     ["Heroic Warrior", "–", beli("Dungeon Merchant")],
     ["Gilgamesh", "–", t("Mimic di Dungeon Tower (5%)", "Mimic in the Dungeon Tower (5%)")],
     ["Dragonslayer", "–", beli("Abyss Merchant")],
-    ["Alter Saber", "–", belum],
-    ["Great Sage", "–", belum],
+    ["Lightsaber", W, t("Di atas batu di belakang Floating Village, 25 Boss Essence", "On a rock behind Floating Village, 25 Boss Essence")],
+    ["Alter Saber", W, passLama],
+    ["Great Sage", W, t("Aura Chest, sudah tidak tersedia", "Aura Chest, no longer available")],
+    ["Void Hunter", W, craft],
+    ["Severed Fate", "–", craft],
+    ["Deep Sea Visitor", "–", craft],
+    ["Eternal Verse", "–", craft],
+    ["Rytha", W, beli("Elbaf Merchant")],
+    ["Ragnir", W, beli("Elbaf Merchant")],
+    ["Starsong Phantom", W, t("Netherwing Pass, jalur premium, level 50", "Netherwing Pass, premium track, level 50")],
+    ["Goddess of Death", W, t("Netherwing Chest (1.5%), pasti dalam 300 key", "Netherwing Chest (1.5%), guaranteed within 300 keys")],
   ]),
 };
 
@@ -134,22 +145,19 @@ export const POWER = {
     ["King of Curses", P, pass(gratis, 50)],
     ["The Honored One", M, pass(premium, 50)],
     ["Star Rage", M, "Infinity Chest (0.05%)"],
-    ["Stellar Grace", "–", beli("Rush Merchant")],
-    ["Shadow Monarch", "–", "Abyss Dragon (5%)"],
+    ["Stellar Grace", M, t("Rush Merchant, 1,000 Rush Coin", "Rush Merchant, 1,000 Rush Coins")],
+    ["Shadow Monarch", M, "Abyss Dragon (5%)"],
     ["Flame Alchemist", "–", beli("Abyss Merchant")],
     ["Bomb Devil", "–", belum],
-    ["Void Hunter", "–", craft],
-    ["Severed Fate", "–", craft],
-    ["Deep Sea Visitor", "–", craft],
-    ["Eternal Verse", "–", craft],
+    ["Moon Fox", P, t("Netherwing Pass, jalur gratis, level 50", "Netherwing Pass, free track, level 50")],
   ]),
 };
 
 export const FRUIT = {
   judul: t("Semua fruit dan cara mendapatkannya", "Every fruit and how to get it"),
-  ket: t("Ada delapan fruit sejak v6.5. Enam yang pertama tidak bisa di-trade, menurut daftar resmi 13 Desember.", "There are eight fruits since v6.5. The first six cannot be traded, according to the official list of 13 December."),
+  ket: t("Ada delapan fruit sejak v6.5, dan semuanya tidak bisa di-trade. Makan fruit lain akan mengganti fruit yang kamu pakai.", "There are eight fruits since v6.5, and none of them can be traded. Eating another fruit replaces the one you have."),
   kolom: { id: ["Fruit", "Stat", "Cara mendapatkan"], en: ["Fruit", "Stat", "How to get it"] },
-  ikon: ikonFruit,
+  ikon,
   data: dua([
     ["Soap Fruit", M, "Pirate Captain (12%)"],
     ["Light Fruit", M, beli("Fruit Merchant")],
@@ -157,7 +165,7 @@ export const FRUIT = {
     ["Ice Fruit", M, beli("Fruit Merchant")],
     ["Lightning Fruit", M, beli("Arber")],
     ["Titan Fruit", "Vitality", beli("Weird Girl")],
-    ["Dragon Fruit", belum, t("Craft di Arber, Sky Island, dengan King of Beasts Eye", "Crafted by Arber on Sky Island with the King of Beasts Eye")],
+    ["Dragon Fruit", "–", t("Craft di Arber, Sky Island: King of Beasts Eye dan 2,000,000 Gold", "Crafted by Arber on Sky Island: King of Beasts Eye and 2,000,000 Gold")],
     ["Soul Fruit", belum, t("Selesaikan questline Charlotte's Tea Party", "Finish the Charlotte's Tea Party questline")],
   ]),
 };
@@ -192,10 +200,10 @@ export const RESEP = {
   ]),
 };
 
-const dm = beli("Dungeon Merchant");
+const dm = beli("Dungeon Merchant"), em = beli("Elbaf Merchant"), pvp = t("PvP Merchant, dengan Adventure Tag", "PvP Merchant, for Adventure Tags");
 export const AKSESORI = {
   judul: t("Semua aksesori, bonus, dan cara mendapatkannya", "Every accessory, its bonus and how to get it"),
-  ket: t("Bonus dari daftar resmi 13 Desember. Slot Keeper di Shadow Realm bisa membuka sampai 3 aksesori sekaligus.", "Bonuses from the official list of 13 December. The Slot Keeper in the Shadow Realm lets you wear up to 3 accessories at once."),
+  ket: t("Bonus dari daftar resmi 29 Desember. Slot Keeper di Shadow Realm bisa membuka sampai 3 aksesori sekaligus.", "Bonuses from the official list of 29 December. The Slot Keeper in the Shadow Realm lets you wear up to 3 accessories at once."),
   kolom: { id: ["Aksesori", "Bonus", "Cara mendapatkan"], en: ["Accessory", "Bonus", "How to get it"] },
   ikon,
   data: dua([
@@ -227,6 +235,17 @@ export const AKSESORI = {
     ["Elvish Plushie", "+50% Elven Mage Damage", dm],
     ["Dwarf Helmet", "+50% Damage at Low Health", dm],
     ["High IQ Glasses", "+40% Damage at Full Health", dm],
+    ["Sun God Helmet", "+15% Weapon Damage, +10% Health", em],
+    ["Sun God Cape", "+20% Movement Speed, +15% Fruit Damage", em],
+    ["Giant Cape", "+40% Ragnir Damage, +10% Health, -5% Movement Speed", em],
+    ["Pride Mustache", "+40% Rytha Damage, +10% Fire Damage", "Leopard Lucci (3%)"],
+    ["Elbaf Waist", "+10% Weapon Damage, +5% Health", pvp],
+    ["Pirate Shirt", "+5% Physical Damage, +8% Gold", pvp],
+    ["Yellow Stripe", "+20% Movement Speed", pvp],
+    ["Netherwing Butterfly", "+40% Goddess of Death Damage, +15% Health", "Netherwing Chest (2%)"],
+    ["Moonlit Fox Coat", "+40% Moon Fox Damage, +10% Physical Damage", t("Netherwing Pass, jalur premium, level 30", "Netherwing Pass, premium track, level 30")],
+    ["Starsong Skirt", "+40% Starsong Phantom Damage, +8% Weapon Damage", "Netherwing Pass"],
+    ["Christmas Hat", "+15% Ice Damage, +15% Movement Speed, +8% Gold", kode("Christmas 2026")],
     ["Kaneki Mask", t("+8% Physical Damage, +5% Health, dan Hunger: life steal yang menjadi tiga kali lipat saat darahmu sedikit", "+8% Physical Damage, +5% Health, plus Hunger: life steal that triples at low HP"), "Rift Relic, Wraith Relic"],
     ["Centipede Kagune", t("+8% Weapon Damage, +5% Movement Speed, dan Kagune Lash yang menyerang musuh di dekatmu", "+8% Weapon Damage, +5% Movement Speed, plus Kagune Lash, which strikes nearby enemies"), "Eclipse Relic, Abyss Relic"],
   ]),
@@ -243,7 +262,7 @@ export const EFEK = {
     ["Monarch Crown", t("Boss yang kamu kalahkan memunculkan prajurit bayangan selama 20 detik, paling banyak 3 sekaligus.", "Slaying a boss raises a shadow soldier that fights beside you for 20s, up to 3 at once."), "Abyss Dragon (10%)"],
     ["Rimuru's Sheath", t("Selama bertarung, bilah air menebas semua musuh dalam jarak 14 stud tiap 1.5 detik.", "While you fight, water blades cut every enemy within 14 studs of you every 1.5s."), belum],
     ["Rimuru Mask", t("Tiap kill menambah damage 1%, sampai 20 kali, dan hilang saat kamu mati. Boss dihitung 5 kill.", "Every kill gives +1% damage, stacking up to 20 times until you die. Bosses count as 5 kills."), belum],
-    ["Saber Mask", t("Serangan biasa ke-5 mengeluarkan gelombang pedang, dan tiap kill memotong cooldown semua skill 1 detik.", "Every 5th basic attack sends out a free sword wave, and every kill takes 1s off all your skill cooldowns."), belum],
+    ["Saber Mask", t("Serangan biasa ke-5 mengeluarkan gelombang pedang, dan tiap kill memotong cooldown semua skill 1 detik.", "Every 5th basic attack sends out a free sword wave, and every kill takes 1s off all your skill cooldowns."), passLama],
     ["Bomb Head", t("Musuh yang mati bisa meledak, melukai musuh di dekatnya, lalu menular. Pukulan berat juga meledakkanmu.", "Slain enemies may explode and hurt the ones nearby, and those can explode too. A heavy hit sets you off as well."), belum],
   ]),
 };
@@ -252,7 +271,7 @@ const terbang = t("bisa terbang", "can fly");
 const bonus = (s, x) => t(`${s}, ${x.id}`, `${s}, ${x.en}`);
 export const RACE = {
   judul: t("Semua race, peluang roll, dan bonusnya", "Every race, its roll chance and bonuses"),
-  ket: t("Roll memakai 1 Essence of Rebirth di Snow Peaks. Bonus dari daftar resmi 13 Desember, peluang dari wiki resmi saat rilis.", "A roll costs 1 Essence of Rebirth on Snow Peaks. Bonuses come from the official list of 13 December, odds from the official wiki at release."),
+  ket: t("Roll memakai 1 Essence of Rebirth di Snow Peaks. Bonus dari daftar resmi 29 Desember, peluang dari wiki resmi saat rilis.", "A roll costs 1 Essence of Rebirth on Snow Peaks. Bonuses come from the official list of 29 December, odds from the official wiki at release."),
   kolom: { id: ["Race", "Peluang", "Bonus"], en: ["Race", "Chance", "Bonuses"] },
   data: dua([
     ["Ghoul", t("Lewat quest", "From a quest"), t("+15% Physical Damage, +10% Life Steal, -10% Health, bangkit dengan 10% HP sekali tiap 10 menit", "+15% Physical Damage, +10% Life Steal, -10% Health, revive at 10% HP once every 10 minutes")],
@@ -278,11 +297,11 @@ export const RACE = {
 
 export const TITLE = {
   judul: t("Semua title dan syaratnya", "Every title and how to unlock it"),
-  ket: t("Dari daftar resmi 13 Desember, ditambah Lord of Creatures dari v6.5. The Mountain memberi bonus Health terbesar dan tidak butuh pass.", "From the official list of 13 December, plus Lord of Creatures from v6.5. The Mountain has the biggest Health bonus and needs no pass."),
+  ket: t("Dari daftar resmi 29 Desember. The Mountain memberi bonus Health terbesar dan tidak butuh pass.", "From the official list of 29 December. The Mountain has the biggest Health bonus and needs no pass."),
   kolom: { id: ["Title", "Bonus", "Syarat"], en: ["Title", "Bonus", "How to unlock"] },
   data: dua([
     ["The Mountain", "+50% Health", t("Terima total 180,000 damage", "Take 180,000 damage in total")],
-    ["Lord of Creatures", "+25% Boss Damage, +10% All Damage, +20% Vitality", t("Kalahkan King of Beasts untuk pertama kali", "Defeat the King of Beasts for the first time")],
+    ["Lord of Creatures", "+25% Boss Damage, +10% All Damage, +20% Health", t("Kalahkan King of Beasts untuk pertama kali", "Defeat the King of Beasts for the first time")],
     ["The Strongest", "+5% Health, Magic, Physical, Weapon Damage", t("Hasilkan 1.2 juta damage", "Deal 1.2 million damage")],
     ["Rich", "+10% Gold", t("Kumpulkan 1,000,000 Gold", "Accumulate 1,000,000 Gold")],
     ["Winged", "+100% Fly Ability", t("Terbang sangat tinggi", "Fly really high in the sky")],
@@ -293,6 +312,10 @@ export const TITLE = {
     ["Pirate", "+15% Weapon Damage, +15% Fruit Damage", t("Dapatkan Straw Hat", "Get the Straw Hat")],
     ["Cute", "+40% Movement Speed, +25% Health", t("Terima Rose dari pemain lain lewat trade", "Receive a Rose from another player in a trade")],
     ["Group Member", "+5% Health", t("Masuk grup TaleSun Studios, lalu ambil hadiahnya", "Join the TaleSun Studios group and claim the reward")],
+    ["The Reaper", "+10% Damage vs Players, +15% Heal on Player Defeat", t("Kalahkan 100 pemain di Shura Island. Hanya kemenangan yang memberi Adventure Tag yang dihitung", "Defeat 100 players on Shura Island. Only defeats that earn an Adventure Tag count")],
+    ["Final Encore", "+35% Starsong Phantom Damage, +5% Crit Chance", t("Netherwing Pass, jalur gratis, level 40", "Netherwing Pass, free track, level 40")],
+    ["Thousand Lanterns", "+35% Moon Fox Damage, +3% Damage Reduction", t("Netherwing Pass, jalur premium, level 20", "Netherwing Pass, premium track, level 20")],
+    ["Last Butterfly", "+40% Goddess of Death Damage, +4% Life Steal", "Netherwing Chest (2.5%)"],
     ["VIP", "+10% Gold, +8% XP", vip],
     ["Tester", "+10% Health", t("Untuk penguji beta", "For beta testers")],
     ["King of Knights", "+35% Alter Saber Damage", t("Aura Pass, jalur gratis (berakhir 24 Desember)", "Aura Pass, free track (ended 24 December)")],
@@ -309,7 +332,7 @@ export const TITLE = {
 
 export const RELIC = {
   judul: t("Isi tiap Void Relic dan penaltinya", "What each Void Relic holds, and its penalty"),
-  ket: t("Peluang untuk relic Tier I, dari daftar resmi 13 Desember. Harganya 8 Void Trace untuk Common, 20 untuk Uncommon, dan 45 untuk Rare.", "Odds are for Tier I relics, from the official list of 13 December. They cost 8 Void Traces for Common, 20 for Uncommon and 45 for Rare."),
+  ket: t("Peluang untuk relic Tier I, dari daftar resmi 29 Desember. Harganya 8 Void Trace untuk Common, 20 untuk Uncommon, dan 45 untuk Rare.", "Odds are for Tier I relics, from the official list of 29 December. They cost 8 Void Traces for Common, 20 for Uncommon and 45 for Rare."),
   kolom: { id: ["Relic", "Rarity", "Penalti", "Paling langka (2%)", "Isi lain yang layak dikejar"], en: ["Relic", "Rarity", "Penalty", "Rarest item (2%)", "Other drops worth having"] },
   data: dua([
     ["Dusk", "Common", "-5% Health", "Luck Token", "Blue Gem, Boss Essence 11%"],
@@ -346,4 +369,23 @@ export const HERO = {
     ["Shiganshina District", jalur(kalah("15 Titan", "Colossal Titan", "200 Titan"), sampai("1,000"))],
     ["Ancient Tree", jalur(["kalahkan 10 Bero, Starscourge Demigod, lalu 200 Redmane", "defeat 10 Bero, the Starscourge Demigod, then 200 Redmane"], sampai("1,300"), sampai("1,500"))],
   ]),
+};
+
+// Tier list staf (26 Des, sebelum v6.5). Kolom terakhir diambil dari tabel WEAPON, POWER, dan FRUIT di atas.
+const TIER_ISI = [
+  ["S", [["Goddess of Death", "16.6M+"], ["Great Sage", "16.56M"], ["Anti Magic", "13.97M"], ["Starsong Phantom", "11.95M"], ["Rytha", "10.27M"], ["Stellar Grace", "10.25M"], ["Eternal Verse", "10.14M"]]],
+  ["A", [["Moon Fox", "9.88M"], ["Ragnir", "9.22M"], ["Elven Mage", "9.08M"], ["King of Curses", "9.04M"], ["Void Hunter", "8.50M"], ["Severed Fate", "8.25M"], ["Deep Sea Visitor", "8.18M"], ["The Honored One", "8.15M"]]],
+  ["B", [["Alter Saber", "7.16M"], ["Star Rage", "6.90M"], ["Soul Scythe", "6.61M"], ["Bomb Devil", "6.58M"], ["Flame Alchemist", "6.44M"], ["Shadow Monarch", "5.89M"], ["Gilgamesh", "5.75M"], ["Lightning Fruit", "5.69M"], ["Atomic", "5.52M"], ["Magma Sword", "5.38M"]]],
+  ["C", [["Divine Reaper", "4.89M"], ["Dragonslayer", "4.83M"], ["Lightsaber", "4.65M"], ["Shadow Monarch Greatsword", "4.37M"], ["Starscourge Swords", "4.27M"], ["Moonlight Sword", "3.83M"], ["Rukia", "3.82M"], ["Flame Fruit", "3.80M"], ["Ruination", "3.78M"], ["Heroic Warrior", "3.67M"], ["Steel Balls", "3.46M"], ["Titan Fruit", "3.40M"], ["Haki", "3.10M"], ["Ice Fruit", "3.05M"]]],
+  ["D", [["Za Warudo", "2.80M"], ["Tornado of Terror", "2.66M"], ["Maneuver Gear", "2.61M"], ["Light Fruit", "2.41M"], ["Control Devil", "2.14M"], ["Elucidator and Dark Repulser", "2.02M"], ["Projection Sorcery", "2.01M"], ["Compass", "1.96M"], ["Soap Fruit", "1.91M"], ["Cursed Energy", "1.54M"]]],
+  ["F", [["Wooden Bow", "1.46M"], ["Dull Blade", "1.43M"], ["Thermal Fusion", "1.42M"], ["Katana", "1.03M"], ["Shadow Daggers", "0.85M"]]],
+];
+const caraDapat = (nama, l) => [WEAPON, POWER, FRUIT].flatMap((x) => x.data[l]).find((r) => r[0] === nama)?.[2] ?? "–";
+const barisTier = (l) => TIER_ISI.flatMap(([huruf, isi]) => isi.map(([nama, damage]) => [nama, huruf, l === "id" ? lokal(damage) : damage, caraDapat(nama, l)]));
+export const TIER = {
+  judul: t("Tier list weapon, power, dan fruit dari staf", "The staff tier list of weapons, powers and fruits"),
+  ket: t("Total damage ke dummy dalam 30 detik, dibulatkan. Diukur staf pada 26 Desember, sebelum v6.5, dengan build maksimal, 5 bintang, dan tanpa trait. Sesudah v6.5, Goddess of Death mencapai 19,34M menurut seorang admin.", "Total damage to the dummy in 30 seconds, rounded. Measured by the staff on 26 December, before v6.5, with max builds, 5 stars and no traits. After v6.5, Goddess of Death reached 19.34M according to an admin."),
+  kolom: { id: ["Nama", "Tier", "Damage", "Cara mendapat"], en: ["Name", "Tier", "Damage", "How to get it"] },
+  ikon,
+  data: { id: barisTier("id"), en: barisTier("en") },
 };
