@@ -204,7 +204,7 @@
   "players": 43
  },
  "build-your-army": {
-  "at": 1794495746050,
+  "at": 1798560152249,
   "players": 0
  },
  "scoped": {
@@ -5756,8 +5756,8 @@
   "players": 14
  },
  "strafe": {
-  "at": 1793797394978,
-  "players": 229
+  "at": 1798560152249,
+  "players": 70
  },
  "you-vs-homer": {
   "at": 1798370023551,
@@ -6960,8 +6960,8 @@
   "players": 188
  },
  "firework-testground": {
-  "at": 1793876608761,
-  "players": 215
+  "at": 1798560152249,
+  "players": 869
  },
  "shoes-shop": {
   "at": 1793876608761,
@@ -17460,8 +17460,8 @@
   "players": 259
  },
  "life-in-olympus": {
-  "at": 1793282591256,
-  "players": 218
+  "at": 1798560152249,
+  "players": 74
  },
  "orbiter": {
   "at": 1793282591256,
@@ -20234,5 +20234,9 @@
  "roll-your-teto": {
   "at": 1798457609966,
   "players": null
+ },
+ "merge-anime-simulator": {
+  "at": 1798560152249,
+  "players": 2
  }
 }

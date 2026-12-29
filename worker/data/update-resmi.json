@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T15:51:47.358Z",
+ "updatedAt": "2026-12-29T16:06:51.540Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -6796,6 +6796,22 @@
     }
    }
   ],
+  "medieval-life": [
+   {
+    "id": "1586458590922384338",
+    "waktu": "2026-12-26T19:00:03.051Z",
+    "url": "https://www.roblox.com/events/591220788378600191",
+    "jenis": "update",
+    "judul": {
+     "id": "Winter Update membawa quest dari Pibble Claus dan Christmas outfits",
+     "en": "Winter Update brings Pibble Claus' Quest and Christmas outfits"
+    },
+    "isi": {
+     "id": "Selesaikan Pibble Claus' Quest untuk mendapat 2026 Christmas Lantern, Jolly Title, dan Gold/EXP boosts eksklusif. Login harian juga memberi Christmas outfits spesial untuk berbagai role.",
+     "en": "Complete Pibble Claus' Quest for the exclusive 2026 Christmas Lantern, Jolly Title, and Gold/EXP boosts. Daily logins also earn special Christmas outfits for different roles."
+    }
+   }
+  ],
   "meme-defense": [
    {
     "id": "1585794304302595035",
@@ -7995,6 +8011,20 @@
    }
   ],
   "ocean-life": [
+   {
+    "id": "1587500443239065916",
+    "waktu": "2026-12-29T16:00:00.000Z",
+    "url": "https://www.roblox.com/events/54076159589221017",
+    "jenis": "update",
+    "judul": {
+     "id": "Swordfish hadir di Ocean Life dengan Bill Strike dan Tail Slap",
+     "en": "Swordfish comes to Ocean Life with Bill Strike and Tail Slap"
+    },
+    "isi": {
+     "id": "Hewan baru ini dirilis 29 Desember pukul 16:00 UTC sebagai perenang tercepat di game. Bill Strike bisa mengunci dan menancapkan target di pedangnya, sedangkan Tail Slap membuat ikan terkena stun.",
+     "en": "The new animal launches on 29 December at 16:00 UTC as the fastest swimmer in the game. Bill Strike can lock on and pin a target on its sword, while Tail Slap stuns fish."
+    }
+   },
    {
     "id": "1584963728179836156",
     "waktu": "2026-12-22T16:00:00.000Z",
@@ -13855,29 +13885,6 @@
  },
  "kodeNyasar": [
   {
-   "id": "1587482719666774887",
-   "waktu": "2026-12-29T14:49:34.371Z",
-   "game": "destroy-planets-for-powers",
-   "platform": "roblox",
-   "server": "Destroy Planets for Powers! (grup Roblox)",
-   "url": "https://www.roblox.com/communities/252738393/x#!/announcements/4b8d0996-62c0-4245-9896-6dbf4fce5001",
-   "situs": true,
-   "grup": true,
-   "cuplikan": "NEW CODES DOOMSDAY NEWBUGFIXES",
-   "kode": [],
-   "kandidat": [],
-   "ragu": [
-    {
-     "code": "DOOMSDAY",
-     "alasan": "tertulis di pengumuman grup Roblox resmi developernya, belum ada di daftar kode kita"
-    },
-    {
-     "code": "NEWBUGFIXES",
-     "alasan": "tertulis di pengumuman grup Roblox resmi developernya, belum ada di daftar kode kita"
-    }
-   ]
-  },
-  {
    "id": "1586366775288082459",
    "waktu": "2026-12-26T12:55:12.498Z",
    "game": "restaurant-tycoon-2",
@@ -13895,36 +13902,9 @@
      "alasan": "tertulis di pengumuman grup Roblox resmi developernya, belum ada di daftar kode kita"
     }
    ]
-  },
-  {
-   "id": "1585820527732755638",
-   "waktu": "2026-12-25T00:44:36.932Z",
-   "game": "thrift-off",
-   "platform": "roblox",
-   "server": "Thrift Off! (grup Roblox)",
-   "url": "https://www.roblox.com/communities/783933330/x#!/announcements/d038124b-2203-49f7-92ec-d8ad7eb70e9c",
-   "situs": true,
-   "grup": true,
-   "cuplikan": "New Code! 💵🎄 Merry Christmas everyone! Enter code: MERRYTHRIFT to get 💵 2000 cash and 4 exclusive pieces! ✨ Enter the code in the 'rewards' panel under the 'codes' tab! I hope you're all enjoying the holidays, there will be plenty of large clothing drops over the next couple days. The winner for ",
-   "kode": [],
-   "kandidat": [],
-   "ragu": [
-    {
-     "code": "MERRYTHRIFT",
-     "alasan": "tertulis di pengumuman grup Roblox resmi developernya, belum ada di daftar kode kita"
-    }
-   ]
   }
  ],
  "dibaca": {
-  "1584210895431663768": "1f0b42108ab5",
-  "1584212798324346902": "31ce911a28c3",
-  "1584215207050223818": "20551cae138c",
-  "1584223852954329752": "29fc5d5152df",
-  "1584228754648203367": "7401cb730aad",
-  "1584238956760214485": "5bb86a721438",
-  "1584239060636789089": "a19d09985034",
-  "1584239037014291498": "4ed5e665ab22",
   "1584254263960430004": "62c1c233220a",
   "1584254145991903301": "f0f7f2e878e3",
   "1584253350193405953": "43006383d81f",
@@ -15596,7 +15576,9 @@
   "1587486685011120151": "de5f541028e4",
   "1587488791525072899": "8efbe3b7e91a",
   "1587492762545295524": "4c83504477bf",
-  "1587498127978537122": "7ffc68ac9b4e"
+  "1587498127978537122": "7ffc68ac9b4e",
+  "1587500443239065916": "70c2d999a015",
+  "1586458590922384338": "4b3ba91ffd90"
  },
  "grupPada": [
   "2026-12-29T09:13:43.760Z",

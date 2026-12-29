@@ -1,4 +1,178 @@
 {
  "v": 1,
- "game": {}
+ "game": {
+  "roblox:destroy-planets-for-powers": {
+   "nama": "Destroy Planets for Powers!",
+   "slug": "destroy-planets-for-powers",
+   "pemain": 21025,
+   "jenis": "baru",
+   "sejak": "2026-12-29T16:07:18.939Z",
+   "kode": [
+    {
+     "code": "DOOMSDAY",
+     "reward": null,
+     "baru": true,
+     "resmi": true,
+     "s": "42bb3b9385",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "Destroy Planets for Powers! (grup Roblox) (dimasukkan manual)",
+        "waktu": "2026-12-29T14:49:34Z",
+        "url": "https://www.roblox.com/communities/252738393/x#!/announcements/4b8d0996-62c0-4245-9896-6dbf4fce5001",
+        "teks": "NEW CODES\nDOOMSDAY\nNEWBUGFIXES"
+       }
+      ]
+     }
+    },
+    {
+     "code": "NEWBUGFIXES",
+     "reward": null,
+     "baru": true,
+     "resmi": true,
+     "s": "1f233ff9de",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "Destroy Planets for Powers! (grup Roblox) (dimasukkan manual)",
+        "waktu": "2026-12-29T14:49:34Z",
+        "url": "https://www.roblox.com/communities/252738393/x#!/announcements/4b8d0996-62c0-4245-9896-6dbf4fce5001",
+        "teks": "NEW CODES\nDOOMSDAY\nNEWBUGFIXES"
+       }
+      ]
+     }
+    },
+    {
+     "code": "MERRYCHRISTMAS",
+     "reward": "3k snowflakes",
+     "resmi": true,
+     "s": "ea3b3a07db",
+     "putusan": "ok"
+    },
+    {
+     "code": "MIHUPD",
+     "reward": "300 trait rerolls",
+     "resmi": true,
+     "s": "eb523727b7",
+     "putusan": "ok"
+    },
+    {
+     "code": "MINIUPDATE",
+     "reward": "1 hour of 2x Power and 2x Ore and 100 trait rerolls and 100 star shards",
+     "resmi": true,
+     "s": "aa120455fc",
+     "putusan": "ok"
+    },
+    {
+     "code": "SORRYFORDELAY",
+     "reward": "696 Candy",
+     "resmi": true,
+     "s": "1a83edea76",
+     "putusan": "ok"
+    },
+    {
+     "code": "TYFOR15KCCU",
+     "reward": "30 min x2 Power and 30 min x2 Ore",
+     "resmi": true,
+     "s": "85df68002a",
+     "putusan": "ok"
+    },
+    {
+     "code": "TRAITS",
+     "reward": "500 Trait Rerolls",
+     "resmi": true,
+     "s": "5cd336af95",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "code": "DOOMSDAY",
+     "reward": "",
+     "sejak": "2026-12-29T14:49:34.000Z",
+     "resmi": true,
+     "date": "2026-12-29T14:49:34.000Z"
+    },
+    {
+     "code": "NEWBUGFIXES",
+     "reward": "",
+     "sejak": "2026-12-29T14:49:34.000Z",
+     "resmi": true,
+     "date": "2026-12-29T14:49:34.000Z"
+    }
+   ]
+  },
+  "roblox:ocean-life": {
+   "nama": "Ocean Life",
+   "slug": "ocean-life",
+   "pemain": 2265,
+   "jenis": "baru",
+   "sejak": "2026-12-29T16:07:18.939Z",
+   "kode": [
+    {
+     "code": "ENGARDE",
+     "reward": "350 coins",
+     "baru": true,
+     "resmi": true,
+     "s": "5ca1bf7d65",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "…️ NEW: Swordfish! Race through the reef, ram enemies with your bill and leap over the waves!\n\n🦭 Start as a Harbor Seal or Seagull for free! Dive beneath the waves or fly over the islands in Ocean Life, an ocean animal survival game on Roblox.\n\n🎁 Redeem code ENGARDE for 350 coins!\n\n🐬 Swim with your pod and hunt together\n🦈 Grow from a baby Great White Shark into an apex predator\n🐋 Explore the deep as a Cachalot or hunt as a Killer Whale\n🍼 Raise a family with friends\n🎨 Complete quests, earn coins and unlock skins\n\nPla…"
+       }
+      ]
+     }
+    },
+    {
+     "code": "RELEASE",
+     "reward": "350 coins",
+     "resmi": true,
+     "s": "f2dcd013c2",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "code": "ENGARDE",
+     "reward": "350 coins",
+     "firstSeenAt": "2026-12-29T16:01:54.566Z",
+     "resmi": true,
+     "date": "2026-12-29T16:01:54.566Z"
+    }
+   ]
+  },
+  "roblox:thrift-off": {
+   "nama": "Thrift Off!",
+   "slug": "thrift-off",
+   "pemain": 138644,
+   "jenis": "susulan",
+   "sejak": "2026-12-29T16:07:18.939Z",
+   "kode": [
+    {
+     "code": "MERRYTHRIFT",
+     "reward": "2000 cash and 4 exclusive pieces",
+     "resmi": true,
+     "s": "08b2eaf2b4",
+     "bukti": {
+      "sumber": [
+       "Beebom"
+      ],
+      "hadiahSumber": "2000 Cash and 4 Exclusive Pieces",
+      "resmi": [
+       {
+        "asal": "Thrift Off! (grup Roblox) (dimasukkan manual)",
+        "waktu": "2026-12-25T00:44:36Z",
+        "url": "https://www.roblox.com/communities/783933330/x#!/announcements/d038124b-2203-49f7-92ec-d8ad7eb70e9c",
+        "teks": "New Code!\nEnter code: MERRYTHRIFT to get 2000 cash and 4 exclusive pieces!\nEnter the code in the 'rewards' panel under the 'codes' tab!"
+       }
+      ]
+     }
+    }
+   ]
+  }
+ }
 }
