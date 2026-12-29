@@ -52,8 +52,8 @@ export const station = {
     },
     {
       nama: t("Kalau kapsul mengembalikanmu ke bumi", "If the capsule sends you back to Earth"),
-      id: "Sekitar sepuluh pemain melaporkannya pada hari update. Belum ada cara yang terbukti selalu berhasil.",
-      en: "About ten players reported this on the day of the update. No fix is proven to work every time.",
+      id: "Developer memperbaikinya di Bug Fix Update (29 Desember): kapsulnya menahanmu di dalam sampai tiba, juga di server yang ramai. Kalau masih terjadi, ini yang dicoba pemain sebelum perbaikan itu.",
+      en: "The developers fixed this in the Bug Fix Update (29 December): the capsule keeps you on board until you arrive, even on busy servers. If it still happens, this is what players tried before the fix.",
       butir: {
         id: [
           "Tunggu 2-10 menit di dalam. Pemain lain menduga station-nya masih dimuat.",
