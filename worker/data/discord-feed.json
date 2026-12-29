@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T17:01:17.347Z",
+ "updatedAt": "2026-12-29T17:22:50.241Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -33,7 +33,7 @@
   "1583710403215630387": "1587492762545295524",
   "1583839939781599292": "1587168995088539821",
   "1584088213268594859": "1587488791525072899",
-  "1584114733475438642": "1587501306019582024",
+  "1584114733475438642": "1587520731544158383",
   "1584467313623699549": "1586294402022641778",
   "1584487925129805874": "1587444818408243291",
   "1584636479571886150": "1587511571288952979",
@@ -44,109 +44,6 @@
   "1587042077743775836": "1587310284719136879"
  },
  "pesan": [
-  {
-   "id": "1585588347932250194",
-   "waktu": "2026-12-24T09:22:00.954000+00:00",
-   "jenis": "follow",
-   "game": "get-a-grip",
-   "platform": "roblox",
-   "server": "Intermediate Studios #├・🛠・game-updates",
-   "kandidat": []
-  },
-  {
-   "id": "1585588365133348987",
-   "waktu": "2026-12-24T09:22:05.055000+00:00",
-   "jenis": "follow",
-   "game": "get-a-grip",
-   "platform": "roblox",
-   "server": "Intermediate Studios #├・🛠・server-updates",
-   "kandidat": []
-  },
-  {
-   "id": "1585591613521010869",
-   "waktu": "2026-12-24T09:30:33.872Z",
-   "game": "r1999",
-   "platform": "mobile",
-   "server": "Reverse: 1999",
-   "url": "https://discord.com/channels/928141101846650890/1130791835606982686/1585590499266396208",
-   "channelAsal": "Reverse: 1999 #twitter-feed",
-   "kode": [],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "<@&1132507262020227103> Hey Timekeeper! New tweet has been posted on the Pirate Radio board. Please check it out! [Quoted](https://twitter.com/Reverse1999_GL/status/2136031630057759191) [@Reverse1999_GL](https://twitter.com/Reverse1999_GL/status/2134121551259963742) Reverse: 1999",
-   "dihapus": true
-  },
-  {
-   "id": "1585592602500145155",
-   "waktu": "2026-12-24T09:38:55.322000+00:00",
-   "game": "r1999",
-   "platform": "mobile",
-   "server": "Reverse: 1999",
-   "url": "https://discord.com/channels/928141101846650890/1130791835606982686/1585590499266396208",
-   "channelAsal": "Reverse: 1999 #twitter-feed",
-   "kode": [],
-   "kandidat": [],
-   "cuplikan": "@Radio News Hey Timekeeper! New tweet has been posted on the Pirate Radio board. Please check it out! [Quoted](https://twitter.com/Reverse1999_GL/status/2136031630057759191) [@Reverse1999_GL](https://twitter.com/Reverse1999_GL/status/2134121551259963742) Reverse: 1999× Meet Fresh"
-  },
-  {
-   "id": "1585593068718137438",
-   "waktu": "2026-12-24T09:40:46.477000+00:00",
-   "game": "hsr",
-   "platform": "mobile",
-   "server": "Honkai: Star Rail Official",
-   "url": "https://discord.com/channels/884849473329692723/894451265323552808/1585568528914976790",
-   "channelAsal": "Honkai: Star Rail Official #twitter-feed",
-   "kode": [],
-   "kandidat": [],
-   "cuplikan": "https://vxtwitter.com/honkaistarrail/status/2136008980799324504 [Reward Event] Honkai: Star Rail × Zenless Zone Zero Collaboration Spotlight - Reddit Event! It's time to shine a spotlight on the Honkai: Star Rail × Zenless Zone Zero Collaboration! Create original art, memes, or d"
-  },
-  {
-   "id": "1585600976797044888",
-   "waktu": "2026-12-24T09:56:33.521Z",
-   "game": "throw-an-egg-into-space",
-   "platform": "roblox",
-   "server": "Throw An Egg Into Space",
-   "url": "https://discord.com/channels/1576959632059138091/1578367836739477544/1585597040908439724",
-   "channelAsal": null,
-   "kode": [],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "Helper Applications <:pabuyay:915540178376998922> Glad to announce that we have selected 3 new Helpers! Congratulations to everyone who made it! We appreciate your interest and are happy to have you joining our team. Please keep an eye on your DMs for further information about yo",
-   "ai": true
-  },
-  {
-   "id": "1585601163468865537",
-   "waktu": "2026-12-24T10:00:24.759Z",
-   "game": "nte",
-   "platform": "mobile",
-   "server": "NTE Global Official",
-   "url": "https://discord.com/channels/1224197061889757204/1224240546734673922/1585598010791034890",
-   "channelAsal": "NTE Global Official #🌍┆social-feed",
-   "kode": [],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "<@&1245983337760297002> https://www.youtube.com/shorts/pz4dUQ693bg Slices of Life | Nitsa \"That's everything on the shopping list.\" \"Hmm... this shop might be worth investigating too.\" #NTE #NevernesstoEverness #Nitsa #shorts",
-   "dihapus": true
-  },
-  {
-   "id": "1585601198558421136",
-   "waktu": "2026-12-24T10:10:49.926Z",
-   "game": "nte",
-   "platform": "mobile",
-   "server": "NTE Global Official",
-   "url": "https://discord.com/channels/1224197061889757204/1224241271481040936/1585600632931356833",
-   "channelAsal": "NTE Global Official #gift-code",
-   "kode": [],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "`WINTERGIFTNTE` - <:Annulith:1496424845146193950> x30, <:SeniorHunterGuide:1496425899321589811> x3, <:Fons:1499352073073070200> x50000 Available until <t:1769875140:f> -# How to Redeem: > In-game Menu (ESC) -> (...) -> Redeem Code -# <@&1584822706744860816>",
-   "ai": true,
-   "dihapus": true
-  },
   {
    "id": "1585601302619103315",
    "waktu": "2026-12-24T10:10:33.990Z",
@@ -16587,6 +16484,177 @@
    "kode": [],
    "kandidat": [],
    "cuplikan": "Aldous \"Oni Kabuto\", the 2026 StarLight Fest Skin, is coming soon! On a street thick with steam, a figure in neon-lit iron armor bursts from the ground. Flames flare with every attack, a sign that his fighting spirit will never burn out. Watch the video now to see the in-game eff"
+  },
+  {
+   "id": "1587518554024976568",
+   "waktu": "2026-12-29T16:30:13.417Z",
+   "game": "volleyballlegends",
+   "platform": "roblox",
+   "server": "Volleyball Legends",
+   "url": "https://discord.com/channels/1328110081136398427/1328110082226913470/1587508049260847184",
+   "channelAsal": "Volleyball Legends #announcements",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "# RONIN & THE TWINS ARE BACK! @everyone **RONIN** and the **TWINS** AKUTO & OKURO have returned for **24 hours only**! Get them before <t:1798648200:F> (<t:1798648200:R>) ## 🎁 15 LUCKY SPINS! **FREE:** 5 Lucky Style Spins -- claim it in game today! **QUEST:** Play for 120 mins (",
+   "ai": true
+  },
+  {
+   "id": "1587518597880610858",
+   "waktu": "2026-12-29T17:00:32.923Z",
+   "game": "volleyballlegends",
+   "platform": "roblox",
+   "server": "Volleyball Legends",
+   "url": "https://discord.com/channels/1328110081136398427/1358889836098093180/1587515680821878815",
+   "channelAsal": "Volleyball Legends #sub-announcements",
+   "kode": [
+    {
+     "code": "/CLAIM",
+     "reward": null,
+     "endsAt": null
+    }
+   ],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "ok fine you can stop asking now ``` /CLAIM ``` put it in the CODES box in the shop, EXPIRES <t:1798650000:R>",
+   "ai": true
+  },
+  {
+   "id": "1587518636656955464",
+   "waktu": "2026-12-29T17:05:10.092Z",
+   "game": "volleyballlegends",
+   "platform": "roblox",
+   "server": "Volleyball Legends",
+   "url": "https://discord.com/channels/1328110081136398427/1330373891402764338/1587516843353047051",
+   "channelAsal": "Volleyball Legends #codes",
+   "kode": [
+    {
+     "code": "/CLAIM",
+     "reward": "Coal",
+     "endsAt": "2026-12-30T17:00:00.000Z"
+    }
+   ],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "# TEMPORARY CODE /CLAIM = Coal (Expires <t:1798650000:R>)",
+   "ai": true
+  },
+  {
+   "id": "1587519665465458769",
+   "waktu": "2026-12-29T17:13:42.068Z",
+   "game": "volleyballlegends",
+   "platform": "roblox",
+   "server": "Volleyball Legends",
+   "url": "https://discord.com/channels/1328110081136398427/1358889836098093180/1587518990736036047",
+   "channelAsal": "Volleyball Legends #sub-announcements",
+   "kode": [
+    {
+     "code": "LIFE_CHANGING_MONEY",
+     "reward": null,
+     "endsAt": null
+    }
+   ],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "ok you guys win, this ones actually big ``` LIFE_CHANGING_MONEY ``` dont spend it all at once, EXPIRES <t:1798650720:R>",
+   "ai": true
+  },
+  {
+   "id": "1587519705252368509",
+   "waktu": "2026-12-29T17:14:45.462Z",
+   "game": "volleyballlegends",
+   "platform": "roblox",
+   "server": "Volleyball Legends",
+   "url": "https://discord.com/channels/1328110081136398427/1330373891402764338/1587519256629612545",
+   "channelAsal": "Volleyball Legends #codes",
+   "kode": [
+    {
+     "code": "LIFE_CHANGING_MONEY",
+     "reward": "1 Yen",
+     "endsAt": "2026-12-30T17:12:00.000Z"
+    },
+    {
+     "code": "/CLAIM",
+     "reward": "Coal",
+     "endsAt": "2026-12-30T17:00:00.000Z"
+    }
+   ],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "# TEMPORARY CODES /CLAIM = Coal (Expires <t:1798650000:R>) LIFE_CHANGING_MONEY = 1 Yen (Expires <t:1798650720:R>)",
+   "ai": true
+  },
+  {
+   "id": "1587519871590342721",
+   "waktu": "2026-12-29T17:16:59.006Z",
+   "game": "volleyballlegends",
+   "platform": "roblox",
+   "server": "Volleyball Legends",
+   "url": "https://discord.com/channels/1328110081136398427/1358889836098093180/1587519816754012413",
+   "channelAsal": "Volleyball Legends #sub-announcements",
+   "kode": [
+    {
+     "code": "OK_FINE_REAL_SPINS",
+     "reward": "25 style spins",
+     "endsAt": null
+    }
+   ],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "ok ok heres an actual one, 25 style spins ``` OK_FINE_REAL_SPINS ``` now pls stop typing /claim, EXPIRES <t:1798607580:R>",
+   "ai": true
+  },
+  {
+   "id": "1587520224914051208",
+   "waktu": "2026-12-29T17:18:25.830Z",
+   "game": "volleyballlegends",
+   "platform": "roblox",
+   "server": "Volleyball Legends",
+   "url": "https://discord.com/channels/1328110081136398427/1330373891402764338/1587520180920254607",
+   "channelAsal": "Volleyball Legends #codes",
+   "kode": [
+    {
+     "code": "LIFE_CHANGING_MONEY",
+     "reward": "1 Yen",
+     "endsAt": "2026-12-30T17:12:00.000Z"
+    },
+    {
+     "code": "OK_FINE_REAL_SPINS",
+     "reward": "25 Style Spins",
+     "endsAt": "2026-12-30T05:13:00.000Z"
+    },
+    {
+     "code": "/CLAIM",
+     "reward": "Coal",
+     "endsAt": "2026-12-30T17:00:00.000Z"
+    }
+   ],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "# TEMPORARY CODES /CLAIM = Coal (Expires <t:1798650000:R>) LIFE_CHANGING_MONEY = 1 Yen (Expires <t:1798650720:R>) OK_FINE_REAL_SPINS = 25 Style Spins (Expires <t:1798607580:R>)",
+   "ai": true
+  },
+  {
+   "id": "1587520731544158383",
+   "waktu": "2026-12-29T17:20:14.217Z",
+   "game": "volleyballlegends",
+   "platform": "roblox",
+   "server": "Volleyball Legends",
+   "url": "https://discord.com/channels/1328110081136398427/1358889836098093180/1587520635528151252",
+   "channelAsal": "Volleyball Legends #sub-announcements",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "we got 55k subs ill give y'all 1 lucky spin per 10k more subs https://www.youtube.com/@Volleyball-Legends-Official Volleyball Legends The OFFICIAL YouTube Channel of Volleyball Legends on Roblox. Play our game rn!",
+   "ai": true
   }
  ]
 }

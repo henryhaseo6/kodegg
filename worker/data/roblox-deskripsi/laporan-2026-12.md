@@ -7754,3 +7754,34 @@ Kode:
 - BARU · **everythingfactory** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
 Catatan AI: Kode 'everythingfactory' diambil dari kalimat ajakan 'Use code'. Kalimat 'New code at 25K likes' berisi target like, bukan kode, sehingga diabaikan.
 
+## 2026-12-29 17:28 UTC — API (claude-haiku-5-5)
+Dibaca 2 deskripsi · 1 kode · 0 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+### Build A Wrestling Show · 1146 pemain · [deskripsi](https://www.roblox.com/games/120713677161779/)
+Versi 2026-12-29 17:23 UTC · berubah +0/−1 baris
+  − `https://www.roblox.com/share/g/820884710`
+Kode:
+- **WELCOME26** — hadiah: $500 IN GAME MONEY — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+Catatan AI: Kode WELCOME26 diambil dari kalimat ajakan 'USE CODE'; hadiah dipotong ke frasa yang menyebut hadiahnya.
+
+### PORTALS · 7913 pemain · [deskripsi](https://www.roblox.com/games/75959630651788/)
+Versi 2026-12-29 17:23 UTC · berubah +8/−8 baris
+  + `PORTALS is a fast-paced FPS where you can shoot, move and see through portals.`
+  + `Place two connected portals anywhere on the map. Create unexpected angles, redirect your momentum and outplay your opponents.`
+  + `⚔️ 1v1, 2v2, 3v3 & 1v1v1`
+  + `🌀 Shoot and travel through portals`
+  + `🔫 Unlock weapons, skins and gadgets`
+  + `🔥 Build your winstreak`
+  + `🎮 Available on PC, Mobile, Tablet & Console`
+  + `💙 Like and favorite to support the game!`
+  − `In PORTALS, you've got a gun in one hand and portals in the other. Open one next to you, open another behind your opponent, and take the sho`
+  − `🔵 See through it.`
+  − `🟠 Shoot through it.`
+  − `💨 Slide in fast, fly out faster.`
+  − `Fight in 1v1, 2v2, 3v3 or a chaotic 1v1v1. Win rounds, keep your streak alive and earn coins for new guns, skins and gadgets.`
+  − `Bad aim? Use better portals.`
+  − `🎮 Play on PC, mobile, tablet or console`
+  − `💙 Like and favorite if you got a kill through a portal`
+Kode: tidak ada
+Catatan AI: Deskripsi hanya berisi ajakan like dan favorite tanpa kode redeem yang bisa diketik.
+
