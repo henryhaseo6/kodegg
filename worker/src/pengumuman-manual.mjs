@@ -1556,8 +1556,8 @@ export const PENGUMUMAN_MANUAL = [
     // Hadiahnya tak disebut deskripsinya; syarat keanggotaannya ditulis di tempat hadiah supaya terlihat di baris kodenya.
     { game: "build-a-moto-garage", nama: "Build a Moto Garage", waktu: "2026-12-27T17:02:03.742Z", teks: "Kryg Studio members only — KRYGSTUDIO", kode: [{ code: "KRYGSTUDIO", reward: "Kryg Studio members only" }] },
     { game: "build-a-moto-garage", nama: "Build a Moto Garage", waktu: "2026-12-28T22:01:44.458Z", teks: "Kryg Studio members only — 150KMOTEROS", kode: [{ code: "150KMOTEROS", reward: "Kryg Studio members only" }] },
-    // "Dec 11–25" kemungkinan besar masa berlakunya, tapi bisa juga cuma periode peluncurannya: deskripsinya masih memajang kedua kode 30 Des 2026. Jadi CEK DULU, bukan mati. `waktu` = pertama kali terbaca bot.
-    { game: "build-a-muay-thai-gym", nama: "Build a Muay Thai Gym", waktu: "2026-12-23T14:01:53.287Z", teks: "FREE Launch Codes (Dec 11–25):\nRELEASE2026 — FREE 2x Luck Potion\nMUAYTHAI2026 — Starter Baht, Fame & Training Manual", kode: [{ code: "RELEASE2026", reward: "FREE 2x Luck Potion", cek: true }, { code: "MUAYTHAI2026", reward: "Starter Baht, Fame & Training Manual", cek: true }] },
+    // "Dec 11–25" kemungkinan besar masa berlakunya, tapi bisa juga cuma periode peluncurannya: deskripsinya masih memajang kedua kode 30 Des 2026. Jadi tidak dinyatakan mati; periodenya ditulis di tempat hadiah supaya terlihat di baris kodenya. `waktu` = pertama kali terbaca bot.
+    { game: "build-a-muay-thai-gym", nama: "Build a Muay Thai Gym", waktu: "2026-12-23T14:01:53.287Z", teks: "FREE Launch Codes (Dec 11–25):\nRELEASE2026 — FREE 2x Luck Potion\nMUAYTHAI2026 — Starter Baht, Fame & Training Manual", kode: [{ code: "RELEASE2026", reward: "FREE 2x Luck Potion (Dec 11–25)" }, { code: "MUAYTHAI2026", reward: "Starter Baht, Fame & Training Manual (Dec 11–25)" }] },
   ].map(({ nama, ...e }) => ({ platform: "roblox", server: `${nama} ${AKHIRAN_DESKRIPSI}`, dariTeks: true, ...e })),
 ];
 
