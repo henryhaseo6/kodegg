@@ -394,13 +394,13 @@ const olahDeskripsi = memoOnFiles(DESK, async () => {
       const nasib = dicatatAktif ? "tampil" : nasibHilang(k, lenyapnya, massal);
       if (nasib === "mati") continue;
       // Pengumuman >30 hari hanya mengonfirmasi kode yang sumber masih catat aktif, atau yang belum
-      // lama ini terlihat di daftar aktif resmi.
-      if (k.lama && !dicatatAktif && !k.masihAktif) continue;
+      // lama ini terlihat di daftar aktif resmi. Kecuali yang kata developernya tak pernah habis (Mighty Omega 100tp, 29 Des 2026).
+      if (k.lama && !dicatatAktif && !k.masihAktif && !k.permanen) continue;
       const mirip = jenis === "baru" ? kodeMirip(k.code, aktifPer[g]) : null;
       const aktif = jenis === "aktif" || jenis === "ejaan-aktif" ? cocok : mirip;
       const kembar = aktif ? (aktifPer[g] ?? []).filter((x) => x !== aktif && (kunciKode(x) === kunciKode(k.code) || kodeMirip(k.code, [x]))) : [];
       // Pengumumannya tak menyebut hadiah → yang pernah dicatat sumbernya sebelum kodenya lenyap.
-      (per[g] ??= []).push({ code: k.code, reward: k.reward ?? lenyapnya?.reward ?? null, rewardResmi: hadiahSamar(k.reward) ? null : k.reward ?? null, sejak: k.date, sebelum: false, aktif: aktif ?? null, kembar, dari: "discord", ...(diDeskripsi ? { diDeskripsi: true } : {}), ...(k.masihAktif ? { masihAktif: true } : {}), ...(k.tungguRestart ? { tungguRestart: k.tungguRestart } : {}), urlDiscord: k.url, endsAt: k.endsAt ?? null, cekKuota: !!k.cekKuota, ...(nasib === "ragu" ? { ragu: true } : {}), batas: k.batas ?? null });
+      (per[g] ??= []).push({ code: k.code, reward: k.reward ?? lenyapnya?.reward ?? null, rewardResmi: hadiahSamar(k.reward) ? null : k.reward ?? null, sejak: k.date, sebelum: false, aktif: aktif ?? null, kembar, dari: "discord", ...(diDeskripsi ? { diDeskripsi: true } : {}), ...(k.permanen ? { permanen: true } : {}), ...(k.masihAktif ? { masihAktif: true } : {}), ...(k.tungguRestart ? { tungguRestart: k.tungguRestart } : {}), urlDiscord: k.url, endsAt: k.endsAt ?? null, cekKuota: !!k.cekKuota, ...(nasib === "ragu" ? { ragu: true } : {}), batas: k.batas ?? null });
     }
   }
   return { per, hapus };
@@ -929,14 +929,17 @@ export async function loadRobloxGame(slug) {
   // Kode aktif yang tak (lagi) tertulis di deskripsi tinggal di kelompok
   // "Dari sumber kode lain" (`lain`). `active` tetap daftar lengkap untuk
   // hitungan, indeks & pemakai lain.
-  const { resmi, terpakai, urlDeskripsi } = kartuResmi(id, g, active, (await kodeDeskripsiPerGame())[id]);
+  const tulisanResmi = (await kodeDeskripsiPerGame())[id];
+  const { resmi, terpakai, urlDeskripsi } = kartuResmi(id, g, active, tulisanResmi);
   urutResmi(resmi);
   const lain = active.filter((c) => !terpakai.has(c.code));
   // Kode yang tampil di kelompok resmi tak ikut tampil sebagai "kedaluwarsa"
   // di arsip yang sama. Hanya arsip "hilang" yang bisa bertabrakan begini
-  // (lihat bacaDeskripsi); arsip vonis sumber sudah menyaring kode resmi.
+  // (lihat bacaDeskripsi); arsip vonis sumber sudah menyaring kode resmi, selain kode yang kata developernya
+  // tak pernah habis (Mighty Omega 100tp: dicatat kedaluwarsa di situs lain, padahal cuma butuh TP lebih tinggi).
+  const tetap = new Set((tulisanResmi ?? []).filter((k) => k.permanen).map((k) => String(k.code).toLowerCase()));
   const diResmi = new Set(resmi.flatMap((c) => [c.code, c.altCode]).filter(Boolean).map((k) => String(k).toLowerCase()));
-  const arsipSumber = ((await arsipPerGame())[id] ?? []).filter((c) => !(bukanVonis(c) && diResmi.has(String(c.code).toLowerCase())));
+  const arsipSumber = ((await arsipPerGame())[id] ?? []).filter((c) => { const k = String(c.code).toLowerCase(); return !(diResmi.has(k) && (bukanVonis(c) || tetap.has(k))); });
   // Kode Discord yang sudah mati, yang belum ada di arsip / daftar aktif / kelompok resmi.
   const sudahAda = new Set([...arsipSumber, ...active].map((c) => String(c.code).toLowerCase()));
   for (const c of diResmi) sudahAda.add(c);

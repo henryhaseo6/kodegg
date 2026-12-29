@@ -64,6 +64,7 @@ import { RIWAYAT_ULTRAW } from "./riwayat-ultraw.mjs";
 import { RIWAYAT_RIVALS } from "./riwayat-rivals.mjs";
 import { RIWAYAT_DRIVING_EMPIRE } from "./riwayat-driving-empire.mjs";
 import { RIWAYAT_FISCH } from "./riwayat-fisch.mjs";
+import { RIWAYAT_MIGHTY } from "./riwayat-mighty.mjs";
 
 const AKHIRAN_DESKRIPSI = "(deskripsi game di Roblox)";
 export const PENGUMUMAN_MANUAL = [
@@ -1081,6 +1082,7 @@ export const PENGUMUMAN_MANUAL = [
   // Driving Empire (Roblox): seluruh kode sejak 2021 dari #announcements, #updates, dan #changelog (ekspor pemilik situs 24 Des 2026).
   ...RIWAYAT_DRIVING_EMPIRE,
   ...RIWAYAT_FISCH,
+  ...RIWAYAT_MIGHTY,
   // Ragdoll Soccer (Roblox) — #codes channel teks biasa (tak bisa di-Follow). Admin:
   // "I will be deleting expired codes from this list now, so any code you ever see
   // here will be active". Per 18 Des 2026 19:05 UTC yang tertera hanya tiga kode ini, jadi
