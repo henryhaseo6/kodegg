@@ -1500,7 +1500,8 @@ export const PENGUMUMAN_MANUAL = [
     { game: "rensselaer-county", nama: "Rensselaer County", event: "5730040511794905753", waktu: "2026-12-23T23:30:01Z", teks: "CODE: CHRISTMAS26", kode: [{ code: "CHRISTMAS26" }] },
     { game: "monster-forest", nama: "Monster Forest", event: "8191226136871699092", waktu: "2026-12-24T09:50:05Z", teks: "December 24, 2026 Update (CODE: 2026Christmas)", kode: [{ code: "2026Christmas" }] },
     // Dicocokkan dengan teks utuh event-nya 25 Des 2026: hadiah dan tanggal berakhir kodenya tak disebut.
-    { game: "decorate-a-cake", nama: "Decorate a Cake", event: "979208251690320473", waktu: "2026-12-24T20:00:49Z", teks: "LIMITED Christmas Party\nCode: XMAS", kode: [{ code: "XMAS" }] },
+    // Hadiahnya dari pengumuman grup resminya 25 Des 2026: "special code XMAS for a FREE boost!"; di event-nya tak disebut.
+    { game: "decorate-a-cake", nama: "Decorate a Cake", event: "979208251690320473", waktu: "2026-12-24T20:00:49Z", teks: "LIMITED Christmas Party\nCode: XMAS", kode: [{ code: "XMAS", reward: "FREE boost" }] },
     // Dicocokkan dengan teks utuh event-nya 25 Des 2026. Bot cuma menemukan "holiday"; "2027" di kalimat yang sama juga kode.
     { game: "build-your-own-idol-group", nama: "Build Your Own Idol Group", event: "6877297021496197731", waktu: "2026-12-25T04:15:06Z", teks: "Use Codes: 'holiday' & '2027' for Coins & Gems!", kode: [{ code: "holiday", reward: "Coins & Gems" }, { code: "2027", reward: "Coins & Gems" }] },
     // 750K mirip target like, tapi developer menulisnya sebagai kode di event ini dan di deskripsi gamenya. Dua kode lainnya dibaca bot dari deskripsi.
@@ -1520,6 +1521,10 @@ export const PENGUMUMAN_MANUAL = [
     { game: "eat-1-million-cookies", nama: "Eat 1 Million Cookies", event: "1237325409656373841", waktu: "2026-12-25T16:00:23Z", teks: 'Use code "SANTA" & "10MVISITS" in the Shop for a GIFT!', kode: [{ code: "SANTA" }, { code: "10MVISITS" }] },
     // Dicocokkan dengan teks utuh event-nya 26 Des 2026: event-nya sampai 2 Jan 20:00 UTC, tanggal berakhir kodenya tak disebut.
     { game: "ragdoll-craft-sandbox", nama: "Ragdoll Craft Sandbox", event: "6317705502920933971", waktu: "2026-12-26T20:00:14Z", teks: "Use code UPDATE6 for 1,000 coins.", kode: [{ code: "UPDATE6", reward: "1,000 coins" }] },
+    // Dicocokkan dengan teks utuh event-nya 30 Des 2026: event-nya sampai 31 Des 20:00 UTC, hadiah dan tanggal berakhir kodenya tak disebut.
+    { game: "decorate-a-cake", nama: "Decorate a Cake", event: "3647139256316592737", waktu: "2026-12-29T20:00:59Z", teks: "GOODBYE CHRISTMAS!\nCode RUDOLPH", kode: [{ code: "RUDOLPH" }] },
+    // Teks Thai: "kode NEWYEARMUAY2027, dapat uang Baht gratis, bisa dipakai 29 Des – 3 Jan", waktu Thailand (UTC+7). Jamnya tak disebut: dianggap sampai akhir 3 Januari di sana.
+    { game: "build-a-muay-thai-gym", nama: "Build a Muay Thai Gym", event: "4376836102525420085", waktu: "2026-12-29T08:15:17Z", berlaku: "2027-01-03T16:59:59Z", teks: "เตะส่งปีเก่า 31 ธ.ค. – 3 ม.ค. (เวลาไทย)\nโค้ด NEWYEARMUAY2027 รับเงินบาทฟรี ใช้ได้ 29 ธ.ค. – 3 ม.ค.", kode: [{ code: "NEWYEARMUAY2027", reward: "free Baht" }] },
   ].map(({ nama, event, ...e }) => ({ platform: "roblox", server: `${nama} (event Roblox)`, url: `https://www.roblox.com/events/${event}`, dariTeks: true, ...e })),
   // Pengumuman resmi di grup Roblox developernya, dibaca 28 Des 2026 (src/grup-roblox.mjs). Tanggal berakhir kodenya tak disebut, kecuali yang diberi `berlaku`.
   ...[
@@ -1568,6 +1573,8 @@ export const PENGUMUMAN_MANUAL = [
     // Hadiahnya tak disebut deskripsinya; syarat keanggotaannya ditulis di tempat hadiah supaya terlihat di baris kodenya.
     { game: "build-a-moto-garage", nama: "Build a Moto Garage", waktu: "2026-12-27T17:02:03.742Z", teks: "Kryg Studio members only — KRYGSTUDIO", kode: [{ code: "KRYGSTUDIO", reward: "Kryg Studio members only" }] },
     { game: "build-a-moto-garage", nama: "Build a Moto Garage", waktu: "2026-12-28T22:01:44.458Z", teks: "Kryg Studio members only — 150KMOTEROS", kode: [{ code: "150KMOTEROS", reward: "Kryg Studio members only" }] },
+    // "Dec 11–25" kemungkinan besar masa berlakunya, tapi bisa juga cuma periode peluncurannya: deskripsinya masih memajang kedua kode 30 Des 2026. Jadi tidak dinyatakan mati; periodenya ditulis di tempat hadiah supaya terlihat di baris kodenya. `waktu` = pertama kali terbaca bot.
+    { game: "build-a-muay-thai-gym", nama: "Build a Muay Thai Gym", waktu: "2026-12-23T14:01:53.287Z", teks: "FREE Launch Codes (Dec 11–25):\nRELEASE2026 — FREE 2x Luck Potion\nMUAYTHAI2026 — Starter Baht, Fame & Training Manual", kode: [{ code: "RELEASE2026", reward: "FREE 2x Luck Potion (Dec 11–25)" }, { code: "MUAYTHAI2026", reward: "Starter Baht, Fame & Training Manual (Dec 11–25)" }] },
   ].map(({ nama, ...e }) => ({ platform: "roblox", server: `${nama} ${AKHIRAN_DESKRIPSI}`, dariTeks: true, ...e })),
 ];
 
