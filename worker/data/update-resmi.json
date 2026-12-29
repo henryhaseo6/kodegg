@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T09:31:31.350Z",
+ "updatedAt": "2026-12-29T10:07:49.651Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -2097,6 +2097,20 @@
     "isi": {
      "id": "Progresi Golden Rebirth kini hadir sebagai rebirth milestone baru. Ada juga progresi rebirth tambahan untuk melanjutkan perkembanganmu.",
      "en": "Golden Rebirth progression arrives as a new rebirth milestone. There is also more rebirth progression to keep your progress going."
+    }
+   },
+   {
+    "id": "1585212942365114834",
+    "waktu": "2026-12-23T08:30:17.292Z",
+    "url": "https://www.roblox.com/events/1195032159952437827",
+    "jenis": "update",
+    "judul": {
+     "id": "Boss battle The Whisperer 3 phase kini hadir",
+     "en": "The Whisperer 3-phase boss battle has arrived"
+    },
+    "isi": {
+     "id": "Tim hingga 6 pemain bisa melawan The Whisperer di boss arena baru, dengan battle setiap 2 jam. Butuh Rebirth 2 untuk ikut. Tim yang menang mendapat Nur, dan ada leaderboard TOP WINS.",
+     "en": "Teams of up to 6 players can fight The Whisperer in a new boss arena, with a battle every 2 hours. Rebirth 2 is required to join. Winning teams earn Nur, and there is a new TOP WINS leaderboard."
     }
    },
    {
@@ -5125,6 +5139,21 @@
     "isi": {
      "id": "2x EXP, Skill EXP, dan Life Skill EXP aktif di semua server selama Christmas Sale. Tiga chest rain memberi pemain di dalam game 5 Fruit Chests, 25 Trait Rerolls, dan 5 Race Rerolls; bergabung terlambat hingga satu jam tetap dapat.",
      "en": "2x EXP, Skill EXP and Life Skill EXP run in every server during the Christmas Sale. Three chest rains give players in game 5 Fruit Chests, 25 Trait Rerolls and 5 Race Rerolls; joining up to an hour late still counts."
+    }
+   },
+   {
+    "id": "1585386573044828417",
+    "waktu": "2026-12-23T20:00:14.072Z",
+    "url": "https://www.roblox.com/events/1060780714915660334",
+    "jenis": "update",
+    "sampai": "2026-12-26",
+    "judul": {
+     "id": "Christmas Update: fruit Ice dan Operation serta race Lunari",
+     "en": "Christmas Update: Ice and Operation fruits plus Lunari race"
+    },
+    "isi": {
+     "id": "Update ini juga membawa Event Servers dan Island Builder. Christmas quests dibuka 24 sampai 26 Desember, dan semua saved presents terbuka 25 Desember pukul 10 AM ET.",
+     "en": "The update also adds Event Servers and Island Builder. Christmas quests are open December 24 to 26, and all saved presents open on December 25 at 10 AM ET."
     }
    }
   ],
@@ -9281,6 +9310,22 @@
     "isi": {
      "id": "Update yang dirilis 18 Desember 2026 pukul 16:00 UTC menambahkan lima statue avatar di bagian Art, GamePass Custom Statues, UI upgrade staf baru, ikon Delivery Drivers di menu Staff, serta perbaikan bug Security Guard dan tutorial.",
      "en": "The update released 18 December 2026 at 16:00 UTC adds five avatar statues in the Art section, the Custom Statues game pass, a new staff upgrade UI, a Delivery Drivers icon in the Staff menu, and fixes for Security Guard and tutorial arrow bugs."
+    }
+   }
+  ],
+  "ride-a-dragon": [
+   {
+    "id": "1585672306075619914",
+    "waktu": "2026-12-24T14:55:38.135Z",
+    "url": "https://www.roblox.com/events/133760419564225111",
+    "jenis": "update",
+    "judul": {
+     "id": "Snowman Dragon dan Krampus Dragon hadir di Ride a Dragon",
+     "en": "Snowman Dragon and Krampus Dragon arrive in Ride a Dragon"
+    },
+    "isi": {
+     "id": "Cari Snowman and Krampus Eggs sebelum diambil pemain lain, lalu bawa ke base untuk ditetaskan. Naganya bisa ditunggangi.",
+     "en": "Hunt down the Snowman and Krampus Eggs before other players grab them, then bring them to your base to hatch. The dragons can be ridden."
     }
    }
   ],
@@ -13497,18 +13542,7 @@
   }
  ],
  "dibaca": {
-  "1584136979413602416": "26d3915b5ec8",
-  "1584137948885028887": "18c91e8cdf69",
-  "1584136903521738834": "ebe878c2a382",
   "1584150736605028427": "62fab92ec75e",
-  "1584146692159311913": "33c7f1238b54",
-  "1584146693778051112": "6cde7ac7eea7",
-  "1584148516220047382": "39e3e7ca1bf1",
-  "1584148574491648145": "318120b5b07c",
-  "1584148610021589085": "e3126c31f9bb",
-  "1584149298717663373": "8c6664018186",
-  "1584149430842433579": "8655e7f48804",
-  "1584148654439014421": "39e3e7ca1bf1",
   "1584167379641142184": "003b76d38af9",
   "1584167042926379230": "a89a374f6ffc",
   "1584176097312907336": "8655e7f48804",
@@ -15145,7 +15179,13 @@
   "1587400525358432389": "1eddb643c015",
   "1587400706862620843": "f536d49cb59e",
   "1587400498527469724": "1686f321ce53",
-  "1587400497747460119": "d95b733a9128"
+  "1587400497747460119": "d95b733a9128",
+  "1586111313527390035": "abc59140f310",
+  "1585212942365114834": "249a6b042bbf",
+  "1585386573044828417": "760502d13dc1",
+  "1585672306075619914": "92712a758710",
+  "1587410019257810946": "661cf49d1fb0",
+  "1587409964127887441": "1ed071b673e7"
  },
  "grupPada": [
   "2026-12-29T09:13:43.760Z",

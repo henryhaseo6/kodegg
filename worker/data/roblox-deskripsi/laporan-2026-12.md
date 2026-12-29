@@ -7652,3 +7652,17 @@ Dibaca 1 deskripsi · 0 kode · 0 kode baru · 0 ragu · ditolak pagar 0 · dile
 
 **Tanpa kode & tanpa catatan (1):** BUILD AND HIDE TO SURVIVE (berubah +2/−1 baris)
 
+## 2026-12-29 10:07 UTC — API (claude-haiku-5-5)
+Dibaca 2 deskripsi · 3 kode · 0 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+### SNEAK OUT WITH FRIENDS! · 2830 pemain · [deskripsi](https://www.roblox.com/games/104370151533815/)
+Versi 2026-12-29 10:01 UTC · berubah +1/−1 baris
+  + `🔥 **7+ LEVELS TO CONQUER**`
+  − `🔥 **50+ LEVELS TO CONQUER**`
+Kode:
+- **SNEAKY** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **PARTYTIME** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **LIGHTSOUT** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+**Tanpa kode & tanpa catatan (1):** Heaven Incremental (game baru dipantau / potret pertama)
+

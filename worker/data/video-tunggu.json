@@ -1,4 +1,121 @@
 {
  "v": 1,
- "game": {}
+ "game": {
+  "roblox:pixel-odyssey": {
+   "nama": "Pixel Odyssey",
+   "slug": "pixel-odyssey",
+   "pemain": 773,
+   "jenis": "baru",
+   "sejak": "2026-12-29T10:08:29.906Z",
+   "kode": [
+    {
+     "code": "SORRYFORDELAYS",
+     "reward": null,
+     "baru": true,
+     "s": "b004cd1bd4",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "resmi": []
+     }
+    },
+    {
+     "code": "REBORNPHASE1",
+     "reward": null,
+     "baru": true,
+     "s": "f2ecde89bd",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "resmi": []
+     }
+    },
+    {
+     "code": "TYSMFOR10KLIKES!",
+     "reward": "5 rerolls",
+     "resmi": true,
+     "s": "6267ef53fa",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "Likely rewards: 5 Soulbound Rerolls",
+      "resmi": [
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "…0 Acts, 260+ enemies, and 50+ bosses\n> 700+ items and 60+ gear sets\n> 1,589 stars across Constellation and Umbra\n> 15+ races and 50+ pets\n> The Godspire, an endless tower of escalating difficulty\n> Guilds, duels, and trading\n\nSolo & Co-op | PC & Mobile\n\nCODES\nTYSMFOR10KLIKES! — 5 rerolls\nTYSMFOR25KLIKES! — 5 rerolls\nTHANKSFOR1MVISITS! — 1 Second Wind\n\nIf you enjoy our game, we highly recommend trying both Terraria and the Calamity Mod. Pixel Odyssey wouldn't be possible without them."
+       }
+      ]
+     }
+    },
+    {
+     "code": "TYSMFOR25KLIKES!",
+     "reward": "5 rerolls",
+     "resmi": true,
+     "s": "aea73559ed",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "Likely rewards: 5 Soulbound Rerolls",
+      "resmi": [
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "…bosses\n> 700+ items and 60+ gear sets\n> 1,589 stars across Constellation and Umbra\n> 15+ races and 50+ pets\n> The Godspire, an endless tower of escalating difficulty\n> Guilds, duels, and trading\n\nSolo & Co-op | PC & Mobile\n\nCODES\nTYSMFOR10KLIKES! — 5 rerolls\nTYSMFOR25KLIKES! — 5 rerolls\nTHANKSFOR1MVISITS! — 1 Second Wind\n\nIf you enjoy our game, we highly recommend trying both Terraria and the Calamity Mod. Pixel Odyssey wouldn't be possible without them."
+       }
+      ]
+     }
+    },
+    {
+     "code": "THANKSFOR1MVISITS!",
+     "reward": "1 Second Wind",
+     "resmi": true,
+     "s": "76fbe9a9d7",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "Likely rewards: 1 Wind",
+      "resmi": [
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "…gear sets\n> 1,589 stars across Constellation and Umbra\n> 15+ races and 50+ pets\n> The Godspire, an endless tower of escalating difficulty\n> Guilds, duels, and trading\n\nSolo & Co-op | PC & Mobile\n\nCODES\nTYSMFOR10KLIKES! — 5 rerolls\nTYSMFOR25KLIKES! — 5 rerolls\nTHANKSFOR1MVISITS! — 1 Second Wind\n\nIf you enjoy our game, we highly recommend trying both Terraria and the Calamity Mod. Pixel Odyssey wouldn't be possible without them."
+       }
+      ]
+     }
+    },
+    {
+     "code": "TYSMFOR5KLIKES!",
+     "reward": null,
+     "s": "1cf5077c3b",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "resmi": []
+     }
+    }
+   ],
+   "titip": [
+    {
+     "code": "SORRYFORDELAYS",
+     "reward": "",
+     "denSejak": "2026-12-29T09:25:20.636Z",
+     "firstSeenAt": "2026-12-29T10:01:50.779Z",
+     "lemah": true,
+     "date": "2026-12-29T09:25:20.636Z"
+    },
+    {
+     "code": "REBORNPHASE1",
+     "reward": "",
+     "denSejak": "2026-12-29T09:25:20.636Z",
+     "firstSeenAt": "2026-12-29T10:01:50.779Z",
+     "lemah": true,
+     "date": "2026-12-29T09:25:20.636Z"
+    }
+   ]
+  }
+ }
 }
