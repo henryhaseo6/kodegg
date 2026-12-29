@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T07:01:11.223Z",
+ "updatedAt": "2026-12-29T08:01:24.144Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -36,7 +36,7 @@
   "1584114733475438642": "1587354900289949729",
   "1584467313623699549": "1586294402022641778",
   "1584487925129805874": "1587323239187751003",
-  "1584636479571886150": "1587324707382763633",
+  "1584636479571886150": "1587374374573310023",
   "1584951581517021235": "1587361064100692120",
   "1585613661584494734": "1586243970198016052",
   "1585708586577952921": "1587020476079669250",
@@ -44,36 +44,6 @@
   "1587042077743775836": "1587310284719136879"
  },
  "pesan": [
-  {
-   "id": "1585391900544729220",
-   "waktu": "2026-12-23T20:07:26.359Z",
-   "game": "blade-odyssey",
-   "platform": "roblox",
-   "server": "Blade Odyssey",
-   "url": "https://discord.com/channels/1526292902312022036/1552802378170769550/1585388386187874535",
-   "channelAsal": "Blade Odyssey #announcements",
-   "kode": [],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "# 🎬 WE'RE ON TIKTOK + GODDESS OF DEATH GIVEAWAY! 🦋 @everyone Blade Odyssey now has an official TikTok! We'll be posting showcases of weapons, powers and sneak peeks! 📱 **Follow us here:** https://www.tiktok.com/@thetalesunstudios ## 🎁 Win GODDESS OF DEATH for free! The rarest",
-   "ai": true
-  },
-  {
-   "id": "1585392023202955417",
-   "waktu": "2026-12-23T19:27:02.551Z",
-   "game": "supes",
-   "platform": "roblox",
-   "server": "SUPES",
-   "url": "https://discord.com/channels/1571873730735382548/1574084819233677433/1585378220000280587",
-   "channelAsal": "SUPES #sub-announcements",
-   "kode": [],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "ok doing mostly performance checks n polishing rn",
-   "ai": true
-  },
   {
    "id": "1585392055658741832",
    "waktu": "2026-12-23T19:27:31.377Z",
@@ -15444,7 +15414,8 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "Hello Rovers! **Wuthering Waves** just posted a new video! <:JinhsiHeart:1322342872782999553> https://www.youtube.com/watch?v=MrjnNo8Kexs Wuthering Waves Chapter New Federation OST Vol.1 \"Rustbound Trail, ... Wuthering Waves Chapter New Federation OST Vol.1 \"Rustbound Trail, West",
-   "ai": true
+   "ai": true,
+   "dihapus": true
   },
   {
    "id": "1587083219612733594",
@@ -16271,7 +16242,8 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "Hello Rovers! **Wuthering Waves** just posted a new video! <:JinhsiHeart:1322342872782999553> https://www.youtube.com/shorts/-KBD1yZxCCc █ █: █ █ — Amethyst Through cords, she unbinds the limits of all things. Through crystals, she inverts and reshapes their phases. The very medi",
-   "ai": true
+   "ai": true,
+   "dihapus": true
   },
   {
    "id": "1587307709177401519",
@@ -16543,6 +16515,30 @@
    "kode": [],
    "kandidat": [],
    "cuplikan": "https://twitter.com/NIKKE_en/status/2137791689574261091 【NIKKE Bunny-Themed Creator Contest Results】 The winners of the NIKKE Bunny-Themed Creator Contest have been announced 📣 Thank you to all Commanders for your amazing submissions! Come check out the winning entries from our "
+  },
+  {
+   "id": "1587374373617016916",
+   "waktu": "2026-12-29T07:39:02.660000+00:00",
+   "game": "wuwa",
+   "platform": "mobile",
+   "server": "Wuthering Waves Official",
+   "url": "https://discord.com/channels/963760374543450182/966212676533510175/1587081248394715286",
+   "channelAsal": "Wuthering Waves Official #youtube-feed",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "Hello Rovers! **Wuthering Waves** just posted a new video! <:JinhsiHeart:1322342872782999553> https://www.youtube.com/watch?v=MrjnNo8Kexs Wuthering Waves Chapter New Federation OST Vol.1 \"Rustbound Trail, ... Wuthering Waves Chapter New Federation OST Vol.1 \"Rustbound Trail, West"
+  },
+  {
+   "id": "1587374374573310023",
+   "waktu": "2026-12-29T07:39:02.888000+00:00",
+   "game": "wuwa",
+   "platform": "mobile",
+   "server": "Wuthering Waves Official",
+   "url": "https://discord.com/channels/963760374543450182/966212676533510175/1587305489627091035",
+   "channelAsal": "Wuthering Waves Official #youtube-feed",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "Hello Rovers! **Wuthering Waves** just posted a new video! <:JinhsiHeart:1322342872782999553> https://www.youtube.com/shorts/-KBD1yZxCCc █ █: █ █ — Amethyst Through cords, she unbinds the limits of all things. Through crystals, she inverts and reshapes their phases. The very medi"
   }
  ]
 }

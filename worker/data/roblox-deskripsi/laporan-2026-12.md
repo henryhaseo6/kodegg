@@ -7624,3 +7624,26 @@ Catatan AI: Hadiah hanya disebut secara umum sebagai 'a free reward', sehingga k
 
 **Tanpa kode & tanpa catatan (1):** Rensselaer County (berubah +9/−2 baris)
 
+## 2026-12-29 08:06 UTC — API (claude-haiku-5-5)
+Dibaca 1 deskripsi · 7 kode · 4 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **KOI** · CHAOS TANKS — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **SAMURAI** · CHAOS TANKS — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **SAKURA** · CHAOS TANKS — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **2500LIKES** · CHAOS TANKS — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### CHAOS TANKS · 4084 pemain · [deskripsi](https://www.roblox.com/games/103402983218206/)
+Versi 2026-12-29 08:01 UTC · berubah +1/−1 baris
+  + `🎁 Codes: KOI (new skin!), SAMURAI (free Mythic!), SAKURA (free VIP life!), PULSAR, 2500LIKES, CHAOS, XMAS. Next one at 5000 likes!`
+  − `🎁 Codes: PULSAR (new skin!), 1000LIKES, CHAOS, XMAS. Next one at 2500 likes!`
+Kode:
+- BARU · **KOI** — hadiah: new skin — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **SAMURAI** — hadiah: free Mythic — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **SAKURA** — hadiah: free VIP life — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **PULSAR** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- BARU · **2500LIKES** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **CHAOS** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **XMAS** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+Catatan AI: 5000 likes pada 'Next one at 5000 likes!' adalah target like, bukan kode, sehingga tidak diambil. Hadiah KOI dan SAKURA dipotong dari dalam kurung tanpa tanda seru.
+

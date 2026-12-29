@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T07:07:13.210Z",
+ "updatedAt": "2026-12-29T08:07:05.340Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -2127,6 +2127,20 @@
    }
   ],
   "build-a-muay-thai-gym": [
+   {
+    "id": "1585463369589164938",
+    "waktu": "2026-12-24T01:05:23.795Z",
+    "url": "https://www.roblox.com/events/215511492494230178",
+    "jenis": "update",
+    "judul": {
+     "id": "Shadow Gate Update: Shadow King dan 10 stage Gate baru",
+     "en": "Shadow Gate Update: Shadow King and 10 new Gate stages"
+    },
+    "isi": {
+     "id": "Ada boss Maiyarap dan Matchurat, Lantern dan Shadow King Banana Trees, serta Nopparat Crystal Tree. Shadow King dengan minimal 3 shadow soldiers menghidupkan lagi tiap soldier yang gugur sekali per Gate battle.",
+     "en": "Adds bosses Maiyarap and Matchurat, Lantern and Shadow King Banana Trees, and the Nopparat Crystal Tree. Shadow King deployed with at least 3 shadow soldiers revives each fallen soldier once per Gate battle."
+    }
+   },
    {
     "id": "1585462078696295547",
     "waktu": "2026-12-24T01:00:16.022Z",
@@ -6874,6 +6888,23 @@
     "isi": {
      "id": "Perayaan musiman dengan konten musim dingin baru, berlangsung dari 24 Desember sampai 30 Desember.",
      "en": "A seasonal celebration with new winter content, running from 24 December through 30 December."
+    }
+   }
+  ],
+  "murder-mittens": [
+   {
+    "id": "1585447006405535681",
+    "waktu": "2026-12-24T00:00:22.508Z",
+    "url": "https://www.roblox.com/events/1313559588588618384",
+    "jenis": "event",
+    "sampai": "2027-01-19",
+    "judul": {
+     "id": "Christmas Event dengan map Murder Express, plus map Pirate Ship",
+     "en": "Christmas Event with Murder Express map, plus Pirate Ship map"
+    },
+    "isi": {
+     "id": "Event ini membawa 5 skin, 11 accessories, dan 1 kill effect baru. Murder Express hanya ada selama event, sedangkan Pirate Ship tersedia sepanjang tahun. Harga semua yang bisa dibeli saat event juga diturunkan.",
+     "en": "The event brings 5 new skins, 11 new accessories and 1 new kill effect. Murder Express is only available during the event, while Pirate Ship stays all year round. Costs of everything purchasable during events are lower."
     }
    }
   ],
@@ -13298,17 +13329,6 @@
   }
  ],
  "dibaca": {
-  "1584115472972910622": "8147aa82f63f",
-  "1584116247854055445": "fa54da1e9b22",
-  "1584115360360038531": "7ceac4fa523c",
-  "1584117226368143402": "d16d5b981bb5",
-  "1584117264016343085": "a2a51f2345d7",
-  "1584117087704584193": "ab23eebd37d0",
-  "1584115915480367167": "4cdc85b46bbd",
-  "1584116008631926805": "af1aa762fa03",
-  "1584116145521295473": "fae873ff47a7",
-  "1584115812271263887": "19b1e2b056b8",
-  "1584118301943898116": "0de358d10b15",
   "1584121153868533771": "4d7eb1d1e5b6",
   "1584123251272192074": "7ea23a0335cb",
   "1584124185762988169": "93cfe19a6b55",
@@ -14937,7 +14957,12 @@
   "1585416713011611334": "39ec4c7ae75d",
   "1586050988757558299": "e11d1c4cefac",
   "1585779128567908508": "1431be610187",
-  "1585341342497534920": "b145e64e3021"
+  "1585341342497534920": "b145e64e3021",
+  "1587374373617016916": "9bf65f790dbb",
+  "1587374374573310023": "3639f2eaca00",
+  "1585416803445058900": "f5d166a4b0e1",
+  "1585463369589164938": "93eb67a83a0c",
+  "1585447006405535681": "a784401f8bfa"
  },
  "grupPada": [
   "2026-12-28T08:28:39.491Z",
