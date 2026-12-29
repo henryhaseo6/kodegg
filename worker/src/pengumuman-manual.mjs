@@ -1503,6 +1503,8 @@ export const PENGUMUMAN_MANUAL = [
     { game: "eat-1-million-cookies", nama: "Eat 1 Million Cookies", event: "1237325409656373841", waktu: "2026-12-25T16:00:23Z", teks: 'Use code "SANTA" & "10MVISITS" in the Shop for a GIFT!', kode: [{ code: "SANTA" }, { code: "10MVISITS" }] },
     // Dicocokkan dengan teks utuh event-nya 26 Des 2026: event-nya sampai 2 Jan 20:00 UTC, tanggal berakhir kodenya tak disebut.
     { game: "ragdoll-craft-sandbox", nama: "Ragdoll Craft Sandbox", event: "6317705502920933971", waktu: "2026-12-26T20:00:14Z", teks: "Use code UPDATE6 for 1,000 coins.", kode: [{ code: "UPDATE6", reward: "1,000 coins" }] },
+    // Dicocokkan dengan teks utuh event-nya 30 Des 2026: event-nya sampai 31 Des 20:00 UTC, hadiah dan tanggal berakhir kodenya tak disebut.
+    { game: "decorate-a-cake", nama: "Decorate a Cake", event: "3647139256316592737", waktu: "2026-12-29T20:00:59Z", teks: "GOODBYE CHRISTMAS!\nCode RUDOLPH", kode: [{ code: "RUDOLPH" }] },
   ].map(({ nama, event, ...e }) => ({ platform: "roblox", server: `${nama} (event Roblox)`, url: `https://www.roblox.com/events/${event}`, dariTeks: true, ...e })),
   // Pengumuman resmi di grup Roblox developernya, dibaca 28 Des 2026 (src/grup-roblox.mjs). Tanggal berakhir kodenya tak disebut, kecuali yang diberi `berlaku`.
   ...[
