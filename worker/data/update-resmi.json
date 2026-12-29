@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T13:21:28.888Z",
+ "updatedAt": "2026-12-29T13:51:46.627Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -6109,6 +6109,35 @@
    }
   ],
   "kizuna": [
+   {
+    "id": "1587466797362184224",
+    "waktu": "2026-12-29T13:35:49.283Z",
+    "url": "https://discord.com/channels/1534551286375120979/1534697065165361194/1587464159501754370",
+    "jenis": "jadwal",
+    "sampai": "2027-01-01",
+    "judul": {
+     "id": "Year of the Goat",
+     "en": "Year of the Goat"
+    },
+    "isi": {
+     "id": "Year of the Goat rilis 31 Desember 2026 pukul 20:00 UTC, dan setelah itu seluruh server lulus live lalu menghitung mundur ke 2027 bersama.",
+     "en": "Year of the Goat drops 31 December 2026 at 20:00 UTC, after which the whole server graduates live and counts down to 2027 together."
+    },
+    "rincian": {
+     "id": [
+      "Update: ini update terakhir 2026",
+      "Sesi 1: 31 Desember 2026 pukul 23:00 UTC (Paris)",
+      "Sesi 3: 1 Januari 2027 pukul 05:00 UTC (New York)",
+      "Syarat: masuk game 10 menit sebelumnya karena graduation dimulai lebih dulu, dan butuh 10 class untuk dipanggil ke panggung"
+     ],
+     "en": [
+      "Update: this is the last update of 2026",
+      "Session 1: 31 December 2026 at 23:00 UTC (Paris)",
+      "Session 3: 1 January 2027 at 05:00 UTC (New York)",
+      "Requirement: be in the game 10 minutes before since graduation starts first, and you need 10 classes to get called up on stage"
+     ]
+    }
+   },
    {
     "id": "1586756246084657194",
     "waktu": "2026-12-27T14:35:39.738Z",
@@ -15434,7 +15463,11 @@
   "1587085299694819090": "827c7b7db42e",
   "1587454385665867859": "35cca648651e",
   "1587459093394890972": "35cca648651e",
-  "1587458714984521821": "cf2e7dbc4be3"
+  "1587458714984521821": "cf2e7dbc4be3",
+  "1587467777696862270": "5daa44a89a54",
+  "1587466797362184224": "926eaed4b4a0",
+  "1587466853536764018": "e01f776a4714",
+  "1587466729569788097": "8efbe3b7e91a"
  },
  "grupPada": [
   "2026-12-29T09:13:43.760Z",
