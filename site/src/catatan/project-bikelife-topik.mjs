@@ -58,8 +58,8 @@ const trading = {
       id: "Tiga Yamaha 70th Anniversary dijual mulai 10 November. Hanya 250 unit pertama tiap motor yang bisa dibeli dengan uang game. Setelah itu harus dengan Robux, kata developer, sampai penjualannya berhenti pada 22 November. Jadi jumlah yang beredar bisa lebih dari 250. Sekarang hanya bisa didapat dari pemain lain.",
       en: "The three 70th Anniversary Yamahas went on sale on 10 November. Only the first 250 of each could be bought with in-game cash. After that they cost Robux, the developer said, until sales ended on 22 November. So more than 250 of each may exist. Today they only come from other players.",
       butir: {
-        id: ["YZ450F: harga barunya $60.000. Pada 27 Desember seorang pemain menilainya sekitar $2 juta dan menyebutnya Limited yang murah.", "YZ250F: harga barunya $45.000. Belum ada harga jual yang disebut pemain.", "YZ125: harga barunya tidak terlihat di gambar developer, dan harga jualnya juga belum ada.", "Seorang pemain mendapat YZ450F itu dengan Gingerbread, Slayco, dan $150.000."],
-        en: ["YZ450F: it cost $60,000 new. On 27 December one player valued it at about $2 million and called it a cheap Limited.", "YZ250F: it cost $45,000 new. No player has named a resale price yet.", "YZ125: its original price is not visible in the developer's picture, and there is no resale price either.", "One player got that YZ450F for a Gingerbread, a Slayco and $150,000."],
+        id: ["YZ450F: harga barunya $60.000. Pada 27 Desember seorang pemain menilainya sekitar $2 juta dan menyebutnya Limited yang murah.", "YZ250F: harga barunya $45.000. Belum ada harga jual yang disebut pemain.", "YZ125: harga barunya tidak terlihat di gambar developer, dan harga jualnya juga belum ada.", "Contoh trade: seorang pemain menukar Gingerbread, Slayco, dan $150.000 dengan satu YZ450F 70th Anniversary."],
+        en: ["YZ450F: it cost $60,000 new. On 27 December one player valued it at about $2 million and called it a cheap Limited.", "YZ250F: it cost $45,000 new. No player has named a resale price yet.", "YZ125: its original price is not visible in the developer's picture, and there is no resale price either.", "An example trade: one player gave a Gingerbread, a Slayco and $150,000 for one YZ450F 70th Anniversary."],
       },
       foto: [g("harga-70th-yz450f", "YZ450F di toko pada 10 November, sisa 99 dari 250", "The YZ450F in the shop on 10 November, 99 of 250 left"), g("harga-70th-yz250f", "YZ250F di toko pada hari yang sama, sisa 158 dari 250", "The YZ250F in the shop that same day, 158 of 250 left")] },
     { nama: n("Motor Natal", "Christmas bikes"),
@@ -145,8 +145,8 @@ const trading = {
       id: "Ada dua cara yang disebut pemain. Yang satu membeli Limited saat baru keluar, lalu menjual atau menukarnya saat banyak yang mencari. Yang lain membeli motor dari pemain dengan harga murah, lalu menjualnya lagi.",
       en: "Players describe two ways. One buys a Limited when it drops, then sells or trades it while many people want it. Another buys bikes cheaply from players and resells them.",
       butir: {
-        id: ["Sisakan uang sebelum hari update. Motor 250 unit habis dengan cepat.", "Pakai motor investasimu seperlunya supaya jam pakainya tetap rendah.", "Jual saat banyak yang mencari. Perkiraan harga Orange Monster turun dalam beberapa hari."],
-        en: ["Keep cash ready before update day. Bikes with 250 copies sell out fast.", "Ride the bike you want to resell as little as possible, so its hours stay low.", "Sell while many people want it. Estimates for the Orange Monster dropped within days."],
+        id: ["Sisakan uang sebelum hari update. Motor 250 unit habis dengan cepat.", "Pakai motor investasimu seperlunya supaya jam pakainya tetap rendah.", "Jual saat banyak yang mencari. Perkiraan harga Orange Monster turun dalam beberapa hari.", "Beberapa Limited dijual sebagai gamepass. Jangan membelinya dengan Robux demi untung, karena harganya tidak pasti naik."],
+        en: ["Keep cash ready before update day. Bikes with 250 copies sell out fast.", "Ride the bike you want to resell as little as possible, so its hours stay low.", "Sell while many people want it. Estimates for the Orange Monster dropped within days.", "Some Limiteds are sold as gamepasses. Do not buy them with Robux to make a profit, because their price may never go up."],
       } },
   ],
 };
@@ -184,8 +184,8 @@ const leveling = {
       id: "Pakai angka ini sebagai gambaran saja. Kalau kamu main lebih sebentar, waktunya lebih lama.",
       en: "Treat these numbers as a rough idea. If you play less, it takes longer.",
       butir: {
-        id: ["Level 80 ke 200: satu minggu, dengan kedua gamepass dan minimal 10 jam per hari.", "Level 199: sekitar satu setengah minggu, kata pemain lain.", "Level 500: sekitar 2,5 sampai 3 bulan, kata seorang pemain yang hampir mencapainya."],
-        en: ["Level 80 to 200: one week, with both gamepasses and at least 10 hours a day.", "Level 199: about a week and a half, according to another player.", "Level 500: about 2.5 to 3 months, says a player who is almost there."],
+        id: ["Level 80 ke 200: satu minggu, dengan kedua gamepass dan minimal 10 jam per hari.", "Level 199: sekitar satu setengah minggu, kata pemain lain.", "Level 500: sekitar 2,5 sampai 3 bulan, kata seorang pemain yang hampir mencapainya.", "Patch 2.4 memperbaiki syarat XP di level tinggi, yang sebelumnya bisa mencapai miliaran."],
+        en: ["Level 80 to 200: one week, with both gamepasses and at least 10 hours a day.", "Level 199: about a week and a half, according to another player.", "Level 500: about 2.5 to 3 months, says a player who is almost there.", "Patch 2.4 fixed the XP needed at high levels, which used to reach billions."],
       } },
     { nama: n("Hadiah level 500", "The level 500 reward"),
       id: "Di level 500 kamu mendapat motor khusus yang oleh pemain disebut Chrome Hearts. Motor ini tidak bisa di-trade, jadi satu-satunya cara memilikinya adalah mencapai level itu sendiri.",
@@ -254,8 +254,15 @@ const controls = {
       id: "Buka ponsel di dalam game, lalu app Controls. Semua tombol untuk keyboard dan controller ada di sana, dibagi menjadi Riding, Engine, dan Tricks.",
       en: "Open the phone in the game, then the Controls app. It lists every key for keyboard and controller, split into Riding, Engine and Tricks.",
       butir: {
-        id: ["Wheelie di keyboard: Shift.", "Shift Lock: Ctrl, sejak Patch 2.2.", "Input Display di layar menunjukkan tombol yang sedang kamu tekan. Bisa dimatikan di pengaturan."],
-        en: ["Wheelie on a keyboard: Shift.", "Shift Lock: Ctrl, since Patch 2.2.", "The Input Display on screen shows what you are pressing. You can turn it off in the settings."],
+        id: ["Wheelie di keyboard: Shift.", "Shift Lock: Ctrl, sejak Patch 2.2."],
+        en: ["Wheelie on a keyboard: Shift.", "Shift Lock: Ctrl, since Patch 2.2."],
+      } },
+    { nama: n("Arti panel di kanan bawah layar", "What the panel at the bottom right means"),
+      id: "Panel itu menampilkan kecepatan dalam MPH, gigi, putaran mesin, dan apakah mesin menyala. Di sebelahnya ada Input Display, yang menunjukkan seberapa dalam kamu menekan gas dan rem.",
+      en: "That panel shows your speed in MPH, your gear, the engine revs and whether the engine is on. Next to it is the Input Display, which shows how far you press the throttle and brake.",
+      butir: {
+        id: ["Input Display membantu saat belajar, karena kamu bisa melihat kapan gasmu terlalu banyak.", "Petunjuk tombol Walk Bike ada tepat di atasnya. Fitur ini untuk menuntun motor.", "Kalau mengganggu, matikan lewat Disable Input Display di Settings."],
+        en: ["The Input Display helps while you learn, because you can see when you use too much throttle.", "The key hint for Walk Bike is right above it. That feature lets you push the bike on foot.", "If it gets in the way, turn it off with Disable Input Display in Settings."],
       } },
     { nama: n("Semua command chat", "All chat commands"),
       id: "Ketik command di chat Roblox di dalam game, bukan di Discord. Hampir semuanya butuh gamepass-nya dulu.",
@@ -290,8 +297,8 @@ const controls = {
       id: "Pemain menyebutnya bip atau bipping. Gamenya memang sulit di awal, jadi latih gas, rem, dan keseimbangan pelan-pelan sebelum mencoba trik.",
       en: "Players call it bipping. The game is meant to be hard at first, so practise throttle, brake and balance slowly before you try tricks.",
       butir: {
-        id: ["Seorang pemain bilang controller lebih mudah daripada keyboard, dan kebanyakan orang di server memakainya.", "Untuk motor yang mudah dikendalikan, seorang pemain menyarankan motor 450 4-stroke.", "Pemain lain menyukai handling Kawasaki KX450F Slayco dari Dealership. Tapi untuk wheelie, seorang pemiliknya bilang roda depannya tidak mau naik saat ia condong ke belakang.", "Di klip resmi PBL Realism, pengendaranya tetap di gigi 1 dengan kecepatan sekitar 15 sampai 40 MPH."],
-        en: ["One player says a controller is easier than a keyboard, and that most people on a server use one.", "For a bike that handles well, one player suggests the 450 4-strokes.", "Another player likes how the Dealership's Kawasaki KX450F Slayco handles. For wheelies, though, one owner says the front does not come up when they lean back.", "In the official PBL Realism clips, the rider stays in gear 1 at roughly 15 to 40 MPH."],
+        id: ["Seorang pemain bilang controller lebih mudah daripada keyboard, dan kebanyakan orang di server memakainya.", "Untuk motor yang mudah dikendalikan, seorang pemain menyarankan motor 450 4-stroke.", "Pemain lain menyukai handling Kawasaki KX450F Slayco dari Dealership. Tapi untuk wheelie, seorang pemiliknya bilang roda depannya tidak mau naik saat ia condong ke belakang.", "Di klip resmi PBL Realism, pengendaranya tetap di gigi 1 dengan kecepatan sekitar 15 sampai 40 MPH.", "Goyangan kecil tidak langsung memutus hitungan wheelie. Sejak Patch 1.7 ada jeda 0,35 detik."],
+        en: ["One player says a controller is easier than a keyboard, and that most people on a server use one.", "For a bike that handles well, one player suggests the 450 4-strokes.", "Another player likes how the Dealership's Kawasaki KX450F Slayco handles. For wheelies, though, one owner says the front does not come up when they lean back.", "In the official PBL Realism clips, the rider stays in gear 1 at roughly 15 to 40 MPH.", "A small wobble does not end your wheelie right away. Since Patch 1.7 there is a grace period of 0.35 seconds."],
       },
       foto: [g("wheelie-fp", "Wheelie di gigi 1 dari sudut pandang pengendara, dari klip resmi PBL Realism", "A wheelie in gear 1 from the rider's view, from an official PBL Realism clip")] },
     { nama: n("Chopping: suara gas putus-putus", "Chopping: the throttle sound"),
@@ -332,8 +339,8 @@ const controls = {
       id: "Sebaiknya jangan. Game tidak mengunci taruhan, jadi yang kalah bisa pergi begitu saja. Pada 29 Desember seorang pemain menang 3-0 dan tetap tidak dibayar.",
       en: "Better not. The game does not lock a bet, so the loser can simply leave. On 29 December one player won 3-0 and still was not paid.",
       butir: {
-        id: ["Main untuk hadiah dari game saja, yang dibayar oleh sistemnya.", "Sepakati aturan dan jumlah ronde sebelum mulai. Banyak pertengkaran soal aturan yang berubah di tengah jalan.", "Jangan pernah mempertaruhkan akunmu, saran seorang staf di chat."],
-        en: ["Play for the game's own reward only, which the system pays out.", "Agree on the rules and the number of rounds first. Many arguments are about rules that changed halfway.", "Never bet your account, a staff member advised in chat."],
+        id: ["Main untuk hadiah dari game saja, yang dibayar oleh sistemnya.", "Sepakati aturan dan jumlah ronde sebelum mulai. Seorang pemain mengeluh lawannya sering mengganti aturan di tengah jalan.", "Jangan pernah mempertaruhkan akunmu, saran seorang staf di chat."],
+        en: ["Play for the game's own reward only, which the system pays out.", "Agree on the rules and the number of rounds first. One player complains that opponents keep changing the rules halfway.", "Never bet your account, a staff member advised in chat."],
       } },
     { nama: n("Pengaturan kalau game terasa berat", "Settings when the game feels heavy"),
       id: "Mulai dari pengaturan yang paling banyak menghapus gerakan di layar. Semua pilihan tersimpan otomatis.",
@@ -350,8 +357,8 @@ const controls = {
         en: ["Disable Day/Night Cycle and Time Set: choose the time of day in New York yourself.", "Disable Ragdoll: your character is not thrown around when you fall.", "Pedal Bike Swerve Style: a swerve style just for pedal bikes."],
       } },
     { nama: n("Bug quad dan motor yang aneh", "Quad bugs and odd bikes"),
-      id: "Kalau quad-mu tiba-tiba terbalik, itu bukan salahmu. Banyak pemain melaporkannya, dan perbaikannya dijanjikan di update perbaikan berikutnya, kata seorang pemain yang membantu di chat.",
-      en: "If your quad suddenly flips, it is not your fault. Many players report it, and a fix is promised for the next bug-fix update, according to a player who helps out in chat.",
+      id: "Kalau quad-mu tiba-tiba terbalik, itu bukan salahmu. Seorang pemain sudah berkali-kali mengeluhkannya, dan pemain yang sering membantu di chat bilang perbaikannya ada di update bug berikutnya.",
+      en: "If your quad suddenly flips, it is not your fault. One player has complained about it more than once, and a player who helps out in chat says the fix comes with the next bug-fix update.",
       butir: {
         id: ["Seorang pemain bilang E Ride miliknya berhenti di tengah wheelie saat hampir tegak lurus.", "Kalau motormu berperilaku aneh, coba motor lain dulu, lalu laporkan di channel bug-reports di Discord resminya."],
         en: ["One player says their E Ride stops mid-wheelie when it is almost vertical.", "If a bike behaves strangely, try another one first, then report it in the bug-reports channel on the official Discord."],
@@ -365,7 +372,7 @@ export const topik = [
     topik: n("Lelang, Limited & Penipuan", "Auctions, Limiteds & Scams"),
     kartu: n("Harga motor Limited, lelang, dan cara menghindari penipuan", "Limited bike values, auctions and how to avoid scams"),
     ringkas: n("Harga motor Project Bikelife menurut pemain, cara kerja Auction House, dan penipuan yang harus dihindari.", "What Project Bikelife bikes trade for, how the Auction House works and which scams to avoid."),
-    utama: { posisi: 50, id: "Dirt bike di map New York, screenshot pemain", en: "A dirt bike on the New York map, player screenshot" },
+    utama: { posisi: 50, id: "Gambar resmi Yamaha YZ450F 60th Anniversary", en: "Official art of the Yamaha YZ450F 60th Anniversary" },
     fakta: [[n("Lelang tak laku", "Unsold auction"), n("Kembali setelah 24 jam", "Back after 24 hours")], [n("Batas uang", "Cash limit"), n("$7,5 juta, atau $15 juta dengan gamepass", "$7.5 million, or $15 million with a gamepass")], [n("Korban penipuan", "Scammed"), n("Motor tidak diganti", "Bikes are not replaced")]],
   }),
   halaman("leveling", "Leveling", leveling, {

@@ -30,15 +30,15 @@ export default {
   },
   gambarMilik: "Project Bikelife",
   gambarAsal: t("dari pengumuman resmi dan screenshot pemain di Discord resminya", "comes from official announcements and player screenshots on its official Discord"),
-  diperbarui: "2026-12-29T11:58:00Z",
+  diperbarui: "2026-12-29T13:30:00Z",
   revisi: [
-    { waktu: "2026-12-29T11:58:00Z", di: ["panduan", "update"],
-      id: "Tiga halaman topik baru: trading, leveling, dan controls. Ditambah jadwal update Tahun Baru, cara jadi polisi, dan gamepass dompet. Candy Cane dan Peppermint sudah keluar dari toko, dan motor Natal susulannya batal.",
-      en: "Three new topic pages: trading, leveling and controls. Added the New Year update, how to join the police and the wallet gamepass. The Candy Cane and Peppermint have left the shop, and the extra Christmas bikes are cancelled." },
+    { waktu: "2026-12-29T13:30:00Z", di: ["panduan", "update"],
+      id: "Tiga halaman topik baru: trading, leveling, dan controls. Ditambah jadwal update Tahun Baru, cara jadi polisi, dan gamepass dompet. Candy Cane dan Peppermint sudah keluar dari toko.",
+      en: "Three new topic pages: trading, leveling and controls. Added the New Year update, how to join the police and the wallet gamepass. The Candy Cane and Peppermint have left the shop." },
   ],
   ringkas: t(
-    "Project Bikelife adalah game motor di Roblox yang mengandalkan wheelie, combo, dan kontrol motor. Kamu mulai dengan satu Yamaha YZ250F, mencari uang di jalan, lalu membeli motor lain di Dealership. Full release-nya awal September 2026, dan gamenya sudah dikunjungi lebih dari 18 juta kali. Kodenya memberi uang game atau level gratis.",
-    "Project Bikelife is a Roblox bike game built around wheelies, combos and bike control. You start with one Yamaha YZ250F, earn cash on the streets, then buy more bikes at the Dealership. The full release came in early September 2026, and the game has passed 18 million visits. Its codes give in-game cash or free levels.",
+    "Project Bikelife adalah game motor di Roblox yang mengandalkan wheelie, combo, dan kontrol motor. Kamu mulai dengan satu Yamaha YZ250F, mencari uang di jalan, lalu membeli motor lain di Dealership. Full release-nya awal September 2026, dan gamenya sudah dikunjungi lebih dari 19 juta kali. Kodenya memberi uang game atau level gratis.",
+    "Project Bikelife is a Roblox bike game built around wheelies, combos and bike control. You start with one Yamaha YZ250F, earn cash on the streets, then buy more bikes at the Dealership. The full release came in early September 2026, and the game has passed 19 million visits. Its codes give in-game cash or free levels.",
   ),
   mendatang: [
     {
@@ -70,6 +70,18 @@ export default {
   angka: [
     ...topik,
     {
+      judul: t("Yang paling sering ditanyakan pemain", "What players ask most"),
+      ket: t("Jawaban singkat. Halaman topiknya berisi penjelasan lengkap.", "Short answers. The topic pages have the full explanation."),
+      baris: [
+        { nama: t("Harga motor", "Bike values"), kelas: "trading", id: "Tidak ada daftar resminya. Menurut pemain, Orange Monster sekitar $3 juta dan YZ250F Horror $2 sampai 3 juta per 29 Desember.", en: "There is no official list. Players put the Orange Monster at around $3 million and the YZ250F Horror at $2 to 3 million as of 29 December." },
+        { nama: t("Motor yang tidak laku di lelang", "A bike that did not sell at auction"), kelas: "trading", id: "Motornya kembali ke Garage sesudah 24 jam.", en: "It comes back to your Garage after 24 hours." },
+        { nama: t("XP dan uang berhenti masuk", "XP and cash stopped"), kelas: "leveling", id: "Keluar lalu masuk lagi. Kalau belum berhasil, tutup Roblox, nyalakan ulang perangkatmu, dan tunggu sekitar 10 menit.", en: "Leave and rejoin. If that does not help, close Roblox, restart your device and wait about 10 minutes." },
+        { nama: t("Sarung tangan dan tato", "Gloves and tattoos"), kelas: "controls", id: "Dipasang lewat chat, misalnya /redgloves atau /armtat 1.", en: "You put them on through chat, for example /redgloves or /armtat 1." },
+        { nama: "Freecam", kelas: "controls", id: "Ketik /freecam atau /fc di chat. Bisa di PS5, Xbox, dan HP, tetapi kamu perlu gamepass-nya.", en: "Type /freecam or /fc in chat. It works on PS5, Xbox and phones, but you need its gamepass." },
+        { nama: "PBL Realism", id: "Belum bisa dinyalakan, dan belum ada tanggal rilisnya.", en: "You cannot turn it on yet, and there is no release date." },
+      ],
+    },
+    {
       judul: t("Mulai dari mana", "Where to start"),
       ket: t("Urutan yang masuk akal untuk pemain baru, dari pengumuman resmi dan saran pemain per 29 Desember 2026.", "A sensible order for new players, from official posts and player advice as of 29 December 2026."),
       baris: [
@@ -85,7 +97,7 @@ export default {
       baris: [
         { nama: t("Tanggal", "Date"), id: "1 Januari 2027. Developer mengubah nama game di Roblox untuk menunjukkannya, tapi tidak menyebut jam. Beberapa update sebelumnya pernah mundur, jadi siapkan diri untuk itu.", en: "1 January 2027. The developer changed the game's name on Roblox to show it, but gave no time. Earlier updates have been delayed, so be ready for that." },
         { nama: t("Yang diperkirakan ada", "What to expect"), id: "Developer belum menerbitkan daftar isinya. Ini yang disebut di chat:", en: "The developer has not published a list yet. This is what came up in chat:",
-          butir: { id: ["Quad baru, dan kemungkinan tidak ada dirt bike baru, kata beberapa pemain.", "Rumah untuk nongkrong, kata seorang staf.", "Kamera di ponsel, cuci motor, motor yang bisa kotor dan rusak, serta cara baru mengisi bensin. Ini dari cuplikan yang dilihat pemain."], en: ["New quads, and probably no new dirt bikes, according to several players.", "Houses to hang out in, according to a staff member.", "A phone camera, a bike wash, bikes that get dirty and damaged, and a new way to refuel. These come from previews players saw."] } },
+          butir: { id: ["Quad baru, dan kemungkinan tidak ada dirt bike baru, kata beberapa pemain.", "Rumah yang bisa kamu isi perabot, kata seorang staf.", "Kamera di ponsel, cuci motor, motor yang bisa kotor dan rusak, serta cara baru mengisi bensin. Ini dari cuplikan yang dilihat pemain."], en: ["New quads, and probably no new dirt bikes, according to several players.", "Houses you can furnish, according to a staff member.", "A phone camera, a bike wash, bikes that get dirty and damaged, and a new way to refuel. These come from previews players saw."] } },
         { nama: t("Motor Natal susulan", "More Christmas bikes"), id: "Jangan ditunggu. Pada 20 Desember developer masih menjanjikannya, tapi pada 28 Desember seorang staf menulis bahwa sekitar dua motor yang direncanakan tidak jadi keluar.", en: "Do not wait for them. On 20 December the developer still promised more, but on 28 December a staff member wrote that the two or so planned bikes are not coming." },
         { nama: t("Candy Canes kamu", "Your Candy Canes"), id: "Belanjakan sebelum 1 Januari untuk GasGas MC 250 Elf Racing atau Suzuki RM-Z 450 Gingerbread. Keduanya ada di Dealership selama event berjalan.", en: "Spend them before 1 January on the GasGas MC 250 Elf Racing or the Suzuki RM-Z 450 Gingerbread. Both are at the Dealership while the event runs." },
       ],
@@ -113,7 +125,8 @@ export default {
         { nama: t("Peringkat 3", "3rd place"), id: "$7.500 dan 1.000 XP", en: "$7,500 and 1,000 XP" },
         { nama: t("Syarat anggota", "To qualify"), id: "Main minimal 2 jam dan menempuh 25 mil dalam minggu itu.", en: "Play for 2 hours and ride 25 miles that week." },
         { nama: "Crew Score", id: "Dihitung dari jarak, waktu main, jumlah anggota yang aktif, dan streak.", en: "Based on miles, playtime, active riders and active streaks." },
-        { nama: t("Membuat crew", "Starting a crew"), id: "Lewat Crew Store di channel tickets Discord resminya, dan berbayar. Bergabung ke crew lain biasanya cukup lewat tryout, kata pemain.", en: "Through the Crew Store in the tickets channel on the official Discord, and it costs money. To join an existing crew you usually do a tryout, players say." },
+        { nama: t("Membuat crew", "Starting a crew"), id: "Lewat Crew Store di channel tickets Discord resminya, dan berbayar.", en: "Through the Crew Store in the tickets channel on the official Discord, and it costs money." },
+        { nama: t("Bergabung ke crew", "Joining a crew"), id: "Pilih crew di channel #certified-crews di Discord resminya, lalu ikut tryout, yaitu tes sebelum kamu diterima. Ini saran pemain.", en: "Pick a crew in the #certified-crews channel on the official Discord, then do a tryout, which is a test before they accept you. This is advice from players." },
       ],
     },
     {
@@ -129,7 +142,7 @@ export default {
     },
     {
       judul: t("App di ponsel", "Phone apps"),
-      ket: t("App yang fungsinya dijelaskan developer di update log.", "Apps whose purpose the developer explained in the update logs."),
+      ket: t("App di ponsel dalam game, dari update log dan keterangan pemain.", "Apps on the in-game phone, from the update logs and what players say."),
       baris: [
         { nama: "Trick Format", kelas: "controls", id: "Pasang trik pilihanmu dan atur tombolnya. 3 trik gratis, sisanya harus dibeli.", en: "Equip the tricks you want and set their keys. 3 tricks are free, the rest have to be bought." },
         { nama: "Event Tracker", id: "Melihat event yang sedang dan akan berjalan.", en: "Shows the events that are running and coming up." },
@@ -137,6 +150,7 @@ export default {
         { nama: "Citizens", id: "Melihat catatan kriminal dan tuntutan pemain.", en: "Look up criminal records and charges." },
         { nama: "Rankd", kelas: "leveling", id: "Klasemen 100 teratas dari semua server, misalnya untuk jarak, wheelie, dan level.", en: "The top 100 across all servers, for example by miles, wheelies and level." },
         { nama: "StuntQuest", kelas: "controls", id: "Tantangan trik. Hasilnya dihitung sebagai penghasilan bermain.", en: "Trick challenges. What you earn counts as gameplay earnings." },
+        { nama: "Passoff", kelas: "trading", id: "Untuk meminjamkan motor ke pemain lain, sejak Patch 2.7. Pinjamkan hanya ke orang yang kamu percaya.", en: "For lending a bike to another player, since Patch 2.7. Only lend to people you trust." },
         { nama: "Crew, Trading & Weather", id: "Tiga app baru dari Patch 3.0.", en: "Three new apps from Patch 3.0." },
         { nama: "Controls", id: "Daftar tombol untuk keyboard dan controller, dibagi menjadi Riding, Engine, dan Tricks.", en: "The full list of keys for keyboard and controller, split into Riding, Engine and Tricks." },
       ],
@@ -163,7 +177,7 @@ export default {
       baris: [
         { nama: t("Menjadi polisi", "Becoming a police officer"), id: "Kamu tidak bisa langsung memilih pekerjaan ini. Polisi harus melamar dan diterima dulu, dan lamarannya sedang ditutup per 29 Desember.", en: "You cannot simply pick this job. Police officers have to apply and be accepted, and applications are closed as of 29 December.",
           butir: { id: ["Lamarannya lewat situs resminya. Tanggal pembukaan berikutnya belum diumumkan.", "Kamu juga perlu rank 4 atau lebih di grup Roblox-nya, kata seorang pemain yang tidak sepenuhnya yakin.", "Siap menunggu lama. Seorang pelamar belum mendapat jawaban setelah dua bulan."], en: ["You apply on the official site. There is no date for the next round yet.", "You also need rank 4 or higher in the Roblox group, says one player who was not completely sure.", "Expect a long wait. One applicant still had no answer after two months."] } },
-        { nama: "Bounty", id: "Kabur dari kejaran polisi membuat kepalamu dihargai.", en: "Escaping a police chase puts a bounty on you." },
+        { nama: "Bounty", id: "Kalau kabur dari kejaran polisi, kamu mendapat bounty.", en: "Escape a police chase and you get a bounty on your head." },
         { nama: t("Tuntutan", "Charges"), id: "Setelah ditangkap, tuntutanmu tercatat dan bisa dilihat pemain lain.", en: "Once arrested, your charges go on a record that other players can see." },
         { nama: t("Pengacara", "Lawyers"), id: "Hubungi lewat Jail Phone. Peluang menangnya berbeda di tiap tingkat. Kamu bisa bebas lebih cepat, atau malah dihukum lebih lama.", en: "Call one from the Jail Phone. Each tier has a different success rate. You can get out early or end up with more time." },
         { nama: "Ankle Monitor", id: "Dipasang setelah bebas, sehingga polisi bisa melacakmu lewat tablet.", en: "You wear one after release, so the police can track you on their tablet." },
@@ -221,8 +235,8 @@ export default {
       en: ["How do I trade bikes safely?", "Only use the in-game trade system. Do not click links to join someone, and never hand over your account password. Selling bikes, in-game cash or accounts for real money is banned, and so is swapping them for things outside the game. Offenders can be banned for good."],
     },
     {
-      id: ["Untuk apa Candy Canes?", "Itu mata uang event Natal. Kumpulkan lewat Christmas Event, lalu tukarkan dengan Elf Racing atau Gingerbread. Jangan disimpan terlalu lama, karena motor Natal lain tidak jadi datang. Saat Halloween sistemnya sama, dengan Soul Coins."],
-      en: ["What are Candy Canes for?", "They are the currency of the Christmas event. Collect them in the event, then spend them on the Elf Racing or the Gingerbread. Do not save them for long, because no other Christmas bikes are coming. Halloween worked the same way with Soul Coins."],
+      id: ["Untuk apa Candy Canes?", "Itu mata uang event Natal. Kumpulkan lewat Christmas Event, lalu tukarkan dengan Elf Racing atau Gingerbread. Jangan disimpan terlalu lama, karena seorang staf bilang motor Natal lain tidak jadi datang. Saat Halloween sistemnya sama, dengan Soul Coins."],
+      en: ["What are Candy Canes for?", "They are the currency of the Christmas event. Collect them in the event, then spend them on the Elf Racing or the Gingerbread. Do not save them for long, because a staff member says no other Christmas bikes are coming. Halloween worked the same way with Soul Coins."],
     },
   ],
   gambar: [],
