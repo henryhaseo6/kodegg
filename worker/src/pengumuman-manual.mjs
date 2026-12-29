@@ -532,6 +532,23 @@ export const PENGUMUMAN_MANUAL = [
     game: "doomsday-defense", platform: "roblox", waktu, server: "Doomsday Defense #codes", dariTeks: true,
     url: `https://discord.com/channels/1580292175906869372/1580407034581491712/${id}`, teks: kode.join("\n"), kode: kode.map((code) => ({ code })),
   })),
+  // Zombie Castle Defense — #announcements (ekspor pemilik situs 29 Des 2026). Developernya tak pernah menulis masa berlaku. RELEASE mati:
+  // tim gamenya menulis "Release should not work anymore" di #questions, 28 Nov 19.46 UTC. FRIENDS, 1KLIKES, dan NIGHTMARE hanya disebut
+  // pemain, jadi tidak dicatat di sini. CHRISTMAS2026 diumumkan 30 Nov dan baru berlaku saat event Natalnya mulai, 1 Des 11.00 UTC.
+  ...[
+    { waktu: "2026-12-25T11:51:57Z", id: "1585988469170245713", teks: "Christmas code: `HOLIDAYS`  redeem it in the Shop!", kode: "HOLIDAYS" },
+    { waktu: "2026-12-23T19:00:39Z", id: "1585371581000065227", teks: "New code: `DUNGEONS`  5 Stat Tokens, 3 Removal Tokens & 500 Gold", kode: "DUNGEONS", reward: "5 Stat Tokens, 3 Removal Tokens & 500 Gold" },
+    { waktu: "2026-12-18T19:00:33Z", id: "1583559613729738926", teks: "Code OMEGA  5 Stat Tokens, 3 Removal Tokens & 500 Gold", kode: "OMEGA", reward: "5 Stat Tokens, 3 Removal Tokens & 500 Gold" },
+    { waktu: "2026-12-12T19:01:00Z", id: "1581385403141853195", teks: "THORNBLOOM  5 Stat Tokens, 3 Removal Tokens & 500 Gold", kode: "THORNBLOOM", reward: "5 Stat Tokens, 3 Removal Tokens & 500 Gold" },
+    { waktu: "2026-12-05T23:25:19Z", id: "1578915205444931655", teks: "USE CODE: THANKYOU TO CLAIM THE TOKENS", kode: "THANKYOU", reward: "3 Stat Tokens" },
+    { waktu: "2026-12-05T19:00:35Z", id: "1578848581140488324", teks: "FROSTFANG", kode: "FROSTFANG" },
+    { waktu: "2026-12-01T11:00:00Z", id: "1577058328087892020", teks: "New code CHRISTMAS2026, redeemable once the event is live", kode: "CHRISTMAS2026" },
+    { waktu: "2026-11-27T15:01:23Z", id: "1575889282609192991", teks: "New code   RAID", kode: "RAID" },
+    { waktu: "2026-11-20T14:43:49Z", id: "1573348146233475082", teks: "Redeem code RELEASE for free in-game rewards!", kode: "RELEASE", mati: true },
+  ].map(({ id, kode, reward, ...e }) => ({
+    game: "zombie-castle-defense", platform: "roblox", server: "Grows Offline Studios #announcements", dariTeks: true, ...e,
+    url: `https://discord.com/channels/1411520709942968394/1571231952516944024/${id}`, kode: [{ code: kode, ...(reward ? { reward } : {}) }],
+  })),
   // Survive Dr Doom — #updates dan #codes (ekspor pemilik situs 25 Des 2026). #codes punya papan "ACTIVE CODES" yang diisi sendiri oleh
   // gamenya, dan pada 25 Des isinya hanya tiga kode di bawah → matikanSumber: kode lain yang masih dicatat Den (UPDATE4!, UPDATE4-15MIN,
   // 6KLIKES, 7KLIKES, 8KLIKES) mati. Kode Holiday Update dinyatakan mati 24 Des ("Older update and holiday codes have expired"), walau

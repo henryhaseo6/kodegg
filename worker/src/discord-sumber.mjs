@@ -286,6 +286,9 @@ export const SERVER_RESMI = [
   // Pengumumannya (14 Nov 2026) menaut place 132583639194663. Undangannya permanen, dicek lewat API undangan Discord.
   { guildId: "1563026875016544287", game: "the-woods", platform: "roblox", server: "The Woods", invite: "https://discord.gg/8p7JSSsvQW" },
   { guildId: "1497954774279258184", game: "paper-to-plane", platform: "roblox", server: "BH STUDIO GAME", invite: "https://discord.gg/7szYB8yzgc" },
+  // Zombie Castle Defense (30 Des 2026): server studionya, GROWS OFFLINE STUDIOS, sama dengan nama grup Roblox 92032235 yang memiliki
+  // gamenya, dan #announcements menaut place 139613881315988. Undangannya permanen, dicek lewat API undangan Discord.
+  { guildId: "1411520709942968394", game: "zombie-castle-defense", platform: "roblox", server: "Grows Offline Studios", invite: "https://discord.gg/SBPAcx5XDs" },
 ];
 
 /** guildId → entri server resmi. */
@@ -298,6 +301,7 @@ export const PETA_SERVER = new Map(SERVER_RESMI.map((s) => [s.guildId, s]));
  */
 const SHINOBI = "1572328438461890660", CHOP = "1576877261209206834", SNIPE = "1573670144268574863", BAI = "1578094177370243194", HALF = "1579919080624754788", ROLL = "1561382357146144938", WINGS = "1577257228296003614", GUFF = "1569721273779753062", JCAFFIE = "741281919135907991", PZA = "1575633135474057227", NEXUS = "1562633089761415239", PBL = "1515766175471112323", ZYNAPSE = "1531160030081191958", MEKANIK = "1491314257126756352"; // ID channel dari ekspor chat pemilik situs, 21 Des 2026
 export const KANAL_ASAL = {
+  "1571231952516944024": { guildId: "1411520709942968394", nama: "announcements" }, // Zombie Castle Defense
   "1194719452986617906": { guildId: "717443910598656121", nama: "codes" }, // Mighty Omega
   "718627132175024171": { guildId: "717443910598656121", nama: "announcements" },
   "828041876766195742": { guildId: "717443910598656121", nama: "sub-announcements" },
