@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T14:07:11.692Z",
+ "updatedAt": "2026-12-29T15:14:17.892Z",
  "v": 1,
  "versi": 1,
  "temuan": [
@@ -34,43 +34,9 @@
      "alasan": "Catatan bilang board Ellie mulai 13 Januari, tapi pengumuman bilang Ellie rilis bareng v1.6 pada 23 Desember."
     }
    ]
-  },
-  {
-   "id": "1587458714984521821",
-   "game": "project-delta",
-   "waktu": "2026-12-29T13:07:53.566Z",
-   "url": "https://discord.com/channels/445330765891371040/937339700610474014/1587457131034968126",
-   "poin": [
-    {
-     "no": "mendatang1",
-     "bagian": "Yang akan datang",
-     "teks": "Christmas truce sampai tahun baru — Bandit bersikap ramah selama event Natal. Airdrop juga bertema XMAS, dengan peluang EDF gkit dua kali lipat.",
-     "jenis": "berubah",
-     "kutipan": "Ended Christmas truce on bandits",
-     "alasan": "Catatan bilang gencatan Natal dengan bandit berlaku sampai tahun baru, tapi patch 0.66g sudah mengakhirinya lebih cepat."
-    }
-   ]
-  },
-  {
-   "id": "1587466797362184224",
-   "game": "kizuna",
-   "waktu": "2026-12-29T13:35:49.283Z",
-   "url": "https://discord.com/channels/1534551286375120979/1534697065165361194/1587464159501754370",
-   "poin": [
-    {
-     "no": "mendatang1",
-     "bagian": "Yang akan datang",
-     "teks": "Graduation night, 1 Januari pukul 11.54 WIB — Seluruh server lulus di panggung gym, lalu pindah ke halaman menunggu tengah malam. Ada penghargaan untuk club teratas dan pemegang rekor. Match dan fight berhenti selama acara, dan tidak ada yang kehilangan rating.",
-     "jenis": "berubah",
-     "kutipan": "1 January 2027 05:00 UTC (New York)",
-     "alasan": "Catatan menulis graduation night 1 Januari pukul 11.54 WIB, tapi pengumuman ini menjadwalkannya tiga kali dengan jam UTC yang berbeda."
-    }
-   ]
   }
  ],
  "dibaca": {
-  "1584210895431663768": "1f0b42108ab5",
-  "1584215207050223818": "20551cae138c",
   "1584228754648203367": "7401cb730aad",
   "1584253350193405953": "43006383d81f",
   "1584253399514357792": "7eabfcf438b4",
@@ -966,6 +932,10 @@
   "1587467777696862270": "5daa44a89a54",
   "1587466797362184224": "926eaed4b4a0",
   "1587458714984521821": "cf2e7dbc4be3",
-  "1587466729569788097": "8efbe3b7e91a"
+  "1587466729569788097": "8efbe3b7e91a",
+  "1587470658638585927": "71d300be6b32",
+  "1587473957743890493": "49e8d61121a5",
+  "1587480210339668009": "8305b82082ef",
+  "1587480240673001556": "ac213cfcf65c"
  }
 }
