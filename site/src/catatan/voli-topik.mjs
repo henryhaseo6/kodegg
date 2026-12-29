@@ -132,8 +132,8 @@ const ikasama = {
         en: ["He moves slowly, so you have to stand in the right place from the start.", "Many players feel his serve is slower than other styles with a full serve bar.", "His cards do not work while serving.", "Revenge and Spike Robbery need a successful receive first."],
       } },
     { nama: n("Apakah layak dikejar?", "Is he worth it?"),
-      id: "Layak kalau pity EVO-mu sudah dekat 200 dan kamu suka bermain tipuan. Kalau masih jauh, beberapa penjawab dan pemain menyarankan menyimpan spin untuk RONIN. Kembalinya RONIN belum diumumkan.",
-      en: "Yes, if your EVO pity is close to 200 and you enjoy tricking people. If you are far away, several helpers and players would save their spins for RONIN. His return has not been announced.",
+      id: "Layak kalau pity EVO-mu sudah dekat 200 dan kamu suka bermain tipuan. Kalau masih jauh, beberapa penjawab dan pemain menyarankan menyimpan spin untuk RONIN. RONIN tersedia 24 jam, dari 29 sampai 30 Desember, 23.30 WIB.",
+      en: "Yes, if your EVO pity is close to 200 and you enjoy tricking people. If you are far away, several helpers and players would save their spins for RONIN. RONIN is available for 24 hours, from 29 to 30 December, 16:30 UTC.",
       butir: {
         id: ["Statistik resmi 29 Desember: menang 52,13% dan MVP 40,19%.", "ENCHO, EVO satunya, lebih tinggi: menang 58,68% dan MVP 43,28%.", "IKASAMA baru dipakai 0,04% pemain, jadi angkanya masih gampang berubah."],
         en: ["Official statistics on 29 December: 52.13% wins and 40.19% MVP.", "ENCHO, the other EVO, is higher: 58.68% wins and 43.28% MVP.", "Only 0.04% of players use IKASAMA so far, so his numbers can still move easily."],

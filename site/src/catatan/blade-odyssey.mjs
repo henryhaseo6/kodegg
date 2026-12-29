@@ -1,5 +1,5 @@
 // Catatan KodeGG untuk Blade Odyssey (Roblox, TaleSun Studios). Bahan: #announcements, #updates, #codes, dan #faq Discord resminya
-// (26 Sep sampai 16 Des 2026, diekspor pemilik situs 22 Des 2026; Update 6 dan 6.1 dari #updates, 23 dan 25 Des; kodenya di worker/src/pengumuman-manual.mjs), wiki resmi yang
+// (26 Sep sampai 16 Des 2026, diekspor pemilik situs 22 Des 2026; Update 6, 6.1, dan v6.5 dari #updates, 23, 25, dan 29 Des; kodenya di worker/src/pengumuman-manual.mjs), wiki resmi yang
 // ditautkan developer 25 Okt, dan halaman Roblox gamenya. Sembilan gambar di #faq (13 Des) ditulis ulang jadi tabel di
 // blade-odyssey-tabel.mjs.
 //
@@ -18,8 +18,8 @@ export default {
   halaman: {
     topik: t("Pulau, Race & Relic", "Islands, Races & Relics"),
     update: t(
-      "Semua update Blade Odyssey: Elbaf, Neon Oasis, Shadow Realm, Dungeon Tower, Rush Altar, dan kodenya.",
-      "Every Blade Odyssey update: Elbaf, Neon Oasis, the Shadow Realm, the Dungeon Tower, Rush Altar, and the codes.",
+      "Semua update Blade Odyssey: King of Beasts, Elbaf, Neon Oasis, Shadow Realm, Dungeon Tower, Rush Altar, dan kodenya.",
+      "Every Blade Odyssey update: King of Beasts, Elbaf, Neon Oasis, the Shadow Realm, the Dungeon Tower, Rush Altar, and the codes.",
     ),
     panduan: t(
       "Level tiap pulau, drop boss, cara mendapat semua weapon, power, fruit, dan aksesori, plus race, title, dan relic.",
@@ -28,18 +28,15 @@ export default {
   },
   gambarMilik: "TaleSun Studios",
   gambarAsal: t("dari Discord dan halaman Roblox resminya", "comes from its official Discord and Roblox page"),
-  diperbarui: "2026-12-26T05:23:00Z",
+  diperbarui: "2026-12-29T17:15:00Z",
+  revisi: [
+    { waktu: "2026-12-29T17:15:00Z", di: ["panduan"], id: "Ditambah: world boss baru King of Beasts, Dragon Fruit, Soul Fruit, questline Charlotte's Tea Party, dan title Lord of Creatures.", en: "Added: the new world boss King of Beasts, Dragon Fruit, Soul Fruit, the Charlotte's Tea Party questline and the title Lord of Creatures." },
+  ],
   ringkas: t(
     "Blade Odyssey adalah action RPG bertema anime di Roblox dari TaleSun Studios. Kamu berlayar dari pulau ke pulau, melawan musuh dan boss, lalu mengumpulkan weapon, power, fruit, dan aksesori. Sejak Update 6 ada 13 pulau dan level maksimalnya 2.500. Gamenya sudah dikunjungi lebih dari 2 juta kali. Kodenya memberi aksesori gratis, dan kode Natalnya juga memberi title.",
     "Blade Odyssey is an anime-inspired action RPG on Roblox by TaleSun Studios. You sail from island to island, fight mobs and bosses, and collect weapons, powers, fruits and accessories. Since Update 6 there are 13 islands and the level cap is 2,500. The game has passed 2 million visits. Its codes give free accessories, and the Christmas code adds a title.",
   ),
-  mendatang: [
-    {
-      sampai: "2026-12-24T15:00:00Z",
-      id: ["Aura Pass berakhir 24 Desember, sekitar 22.00 WIB", "Sesudah itu Netherwing Pass menggantikannya, dengan 200 level hadiah. Developer mengumumkan sisa waktunya 24 jam bersama Update 6."],
-      en: ["The Aura Pass ends on 24 December, around 15:00 UTC", "The Netherwing Pass then takes its place, with 200 levels of rewards. The developer gave the 24 hour notice together with Update 6."],
-    },
-  ],
+  mendatang: [],
   ejaan: [
     { kode: "Christmas 2026", id: "dua kata, dengan spasi sebelum 2026", en: "two words, with a space before 2026" },
     { kode: "ANTIMAGIC", id: "satu kata, tanpa spasi", en: "one word, no space" },
@@ -76,13 +73,13 @@ export default {
     },
     {
       judul: t("Star Upgrade dan Trait", "Star Upgrades and Traits"),
-      ket: t("Dari catatan Update v2 dan Update 4.", "From the notes of Update v2 and Update 4."),
+      ket: t("Dari catatan Update v2, Update 4, dan v6.5.", "From the notes of Update v2, Update 4 and v6.5."),
       baris: [
         { nama: "Star Upgrade", id: "Sampai 5 bintang, masing-masing +10% base damage. Tidak pernah gagal.", en: "Up to 5 stars, each worth +10% base damage. Upgrades never fail." },
         { nama: t("Tempatnya", "Where"), id: "Weapon di Blacksmith, Red Valley. Power dan fruit di Spellsmith, Skull Island.", en: "Weapons at the Blacksmith in Red Valley. Powers and fruits at the Spellsmith on Skull Island." },
         { nama: "Trait", id: "Ada 30 trait dalam 6 rarity, dari Common sampai Mythic. Roll di Trait Altar, Red Valley.", en: "30 traits in 6 rarities, from Common to Mythic. Roll them at the Trait Altar in Red Valley." },
         { nama: t("Pity trait", "Trait pity"), id: "Legendary atau lebih baik dalam 150 roll, Mythic dalam 500 roll.", en: "Legendary or better within 150 rolls, Mythic within 500." },
-        { nama: "Trait Crystal", id: "Dipakai untuk roll ulang. Pasti jatuh dari Abyss Dragon, dan 1% dari Giant Statue, Colossal Titan, dan Berserker Armor.", en: "Used for rerolls. Always drops from the Abyss Dragon, and at 1% from Giant Statue, Colossal Titan and Berserker Armor." },
+        { nama: "Trait Crystal", id: "Dipakai untuk roll ulang. Pasti jatuh dari Abyss Dragon dan King of Beasts, dan 1% dari Giant Statue, Colossal Titan, dan Berserker Armor.", en: "Used for rerolls. Always drops from the Abyss Dragon and the King of Beasts, and at 1% from Giant Statue, Colossal Titan and Berserker Armor." },
         { nama: "Filter", id: "Simpan hanya trait yang kamu mau saat roll ulang.", en: "Keeps only the traits you want while rerolling." },
       ],
     },
@@ -125,12 +122,14 @@ export default {
     },
     {
       judul: t("World boss dan race dari quest", "World boss and quest races"),
-      ket: t("Dari catatan Update 4, 5, 6, dan 6.1, serta daftar resmi 13 Desember.", "From the notes of Updates 4, 5, 6 and 6.1 and the official lists of 13 December."),
+      ket: t("Dari catatan Update 4, 5, 6, 6.1, dan v6.5, serta daftar resmi 13 Desember.", "From the notes of Updates 4, 5, 6, 6.1 and v6.5 and the official lists of 13 December."),
       baris: [
-        { nama: "Abyss Dragon", id: "Sejak Update 6 muncul di Shadow Realm tiap 3 jam, di waktu yang sama di semua server. Semua yang membantu mendapat hadiah.", en: "Since Update 6 it spawns in the Shadow Realm every 3 hours, at the same time in every server. Everyone who helps gets rewards." },
+        { nama: "Abyss Dragon", id: "Sejak Update 6 muncul di Shadow Realm, di waktu yang sama di semua server. Sejak v6.5, tiap 3 jam yang muncul adalah Abyss Dragon atau King of Beasts. Semua yang membantu mendapat hadiah.", en: "Since Update 6 it spawns in the Shadow Realm, at the same time in every server. Since v6.5, either the Abyss Dragon or the King of Beasts appears every 3 hours. Everyone who helps gets rewards." },
+        { nama: "King of Beasts", id: "World boss baru dari v6.5. Saat darahnya tinggal 50%, ia masuk fase kedua: serangannya lebih cepat, ditambah cincin api dan hujan meteor. King of Beasts Eye darinya dipakai untuk membuat Dragon Fruit.", en: "The new world boss from v6.5. At 50% health he enters his second phase, with faster attacks, burning rings and a meteor storm. His King of Beasts Eye is used to craft the Dragon Fruit." },
+        { nama: "Charlotte's Tea Party", id: "50 quest dari Charlotte, yang kamu temui dengan memanjat menara di Sky Island. Quest-nya tersebar di berbagai pulau, Dungeon Tower, Boss Rush, Shura Island, dan world boss. Hadiah akhirnya Soul Fruit.", en: "50 quests from Charlotte, whom you meet by climbing the tower on Sky Island. They take you across the islands, the Dungeon Tower, Boss Rush, Shura Island and the world bosses. Finishing it earns you the Soul Fruit." },
         { nama: "The Ghoul's Hunger", id: "100 quest dari Kaneki di Neon Oasis. Hadiah akhirnya race Ghoul.", en: "100 quests with Kaneki on Neon Oasis. Finishing it unlocks the Ghoul race." },
         { nama: "The Gambler's Odyssey", id: "77 quest dari Lucky Lou di Neon Oasis. Hadiah akhirnya race Gambler. Sejak Update 6 tidak ada lagi quest roll trait. Update 6.1 menurunkan target Gold-nya: The Big Pot jadi 1M (tadinya 5M), quest 32 jadi 500K, dan quest 5 jadi 150K. Gold yang sudah terkumpul tetap dihitung.", en: "77 quests with Lucky Lou on Neon Oasis. Finishing it unlocks the Gambler race. Since Update 6 it no longer asks for trait rolls. Update 6.1 lowered its Gold goals: The Big Pot needs 1M (was 5M), quest 32 needs 500K and quest 5 needs 150K. Gold you already earned still counts." },
-        { nama: t("Hadiah lain", "Other rewards"), id: "Tiap rangkaian juga memberi 10 Trait Crystal, Gold, dan Essence of Rebirth.", en: "Each questline also gives 10 Trait Crystals, Gold and Essence of Rebirth." },
+        { nama: t("Hadiah lain", "Other rewards"), id: "The Ghoul's Hunger dan The Gambler's Odyssey masing-masing juga memberi 10 Trait Crystal, ditambah Gold dan Essence of Rebirth.", en: "The Ghoul's Hunger and The Gambler's Odyssey also give 10 Trait Crystals each, plus Gold and Essence of Rebirth." },
       ],
     },
     {
@@ -176,8 +175,8 @@ export default {
       en: ["Where do I redeem codes?", "Talk to the Redeem Codes NPC in Mushroom Village, the first island. The NPC stands near the fountain."],
     },
     {
-      id: ["Apa yang tidak bisa di-trade?", "Semua weapon, power, dan fruit, 38 aksesori, serta 7 item: Golden Ticket, Golden Bar, Honored Key, Aura Key, Rush Key, Dungeon Key, dan Trait Crystal. Bahan biasa bisa di-trade. Daftarnya dari developer, 13 Desember."],
-      en: ["What can't be traded?", "All weapons, powers and fruits, 38 accessories, and 7 items: Golden Ticket, Golden Bar, Honored Key, Aura Key, Rush Key, Dungeon Key and Trait Crystal. Regular materials can be traded. The list is from the developer, 13 December."],
+      id: ["Apa yang tidak bisa di-trade?", "Semua weapon, power, dan fruit, 38 aksesori, serta 7 item: Golden Ticket, Golden Bar, Honored Key, Aura Key, Rush Key, Dungeon Key, dan Trait Crystal. Bahan biasa bisa di-trade. Daftarnya dari developer, 13 Desember, jadi Dragon Fruit dan Soul Fruit belum termasuk."],
+      en: ["What can't be traded?", "All weapons, powers and fruits, 38 accessories, and 7 items: Golden Ticket, Golden Bar, Honored Key, Aura Key, Rush Key, Dungeon Key and Trait Crystal. Regular materials can be traded. The list is from the developer, 13 December, so it does not cover Dragon Fruit and Soul Fruit yet."],
     },
     {
       id: ["Bagaimana mendapat Golden Bar dan Golden Ticket?", "Golden Bar datang dari Golden Quest harian, rata-rata sekitar 3,6 per hari. Golden Ticket hanya 1 per minggu dari quest mingguan. Keduanya dipakai di Golden Store, di menu Golden Quests."],
@@ -195,6 +194,27 @@ export default {
     en: ["Summarised from the announcements on the", "official Blade Odyssey Discord"],
   },
   update: [
+    { waktu: "2026-12-29T15:03:54Z", besar: true, kode: [], url: "https://discord.com/channels/1526292902312022036/1526292903364657220/1587486327153098753",
+      id: ["Update v6.5: King of Beasts", "Update terakhir untuk 2026, dengan world boss baru, dua fruit, satu questline, dan satu title."],
+      en: ["Update v6.5: King of Beasts", "The last update of 2026, with a new world boss, two fruits, a questline and a title."],
+      rincian: {
+        id: ["World boss: tiap 3 jam, yang muncul King of Beasts atau Abyss Dragon", "Fase kedua: mulai di 50% health, dengan serangan lebih cepat, cincin api, dan hujan meteor", "Drop pasti: Boss Essence, Essence of Rebirth, dan Trait Crystal", "Drop langka: King of Beasts Eye, dan Nihil Relic yang bisa berisi emote Brand of Sacrifice", "Dragon Fruit: bawa King of Beasts Eye ke Arber di Sky Island", "Soul Fruit: selesaikan questline Charlotte", "Charlotte's Tea Party: 50 quest, dimulai di menara Sky Island", "Title Lord of Creatures: +25% Boss Damage, +10% All Damage, dan +20% Vitality", "Tampilan: semua ikon fruit dibuat ulang dalam 3D, dan The Hunter di Sky Island kini bernama Arber"],
+        en: ["World boss: every 3 hours, either the King of Beasts or the Abyss Dragon appears", "Second phase: starts at 50% health, with faster attacks, burning rings and a meteor storm", "Guaranteed drops: Boss Essence, Essence of Rebirth and a Trait Crystal", "Rare drops: the King of Beasts Eye, and a Nihil Relic that can hold the Brand of Sacrifice emote", "Dragon Fruit: bring the King of Beasts Eye to Arber on Sky Island", "Soul Fruit: finish Charlotte's questline", "Charlotte's Tea Party: 50 quests, starting at the Sky Island tower", "Title Lord of Creatures: +25% Boss Damage, +10% All Damage and +20% Vitality", "Looks: all fruit icons were remade in 3D, and The Hunter on Sky Island is now Arber"],
+      } },
+    { waktu: "2026-12-25T23:47:55Z", kode: [], url: "https://discord.com/channels/1526292902312022036/1526292903364657220/1586168649985687675",
+      id: ["Update 6.1: hotfix", "Perbaikan untuk Starsong Phantom dan Goddess of Death, dan target Gold di questline Gambler diturunkan."],
+      en: ["Update 6.1: hotfix", "Fixes for Starsong Phantom and Goddess of Death, and lower Gold goals in the Gambler questline."],
+      rincian: {
+        id: ["Starsong Phantom: disesuaikan, dan Exostrider (B) tidak lagi mengunci kamera atau bentrok dengan Shift Lock. Di console dan HP, tekan Aim untuk mematikan lock-nya", "Goddess of Death: cutscene V tidak lagi terpotong atau merusak kamera di controller, dan kill saat cutscene tidak lagi mengurangi cooldown", "Dungeon Tower: panel lantainya lebih kecil dan tidak menutupi tombol skill", "Gambler: The Big Pot butuh 1M Gold (tadinya 5M), quest 32 butuh 500K, dan quest 5 butuh 150K. Gold yang sudah terkumpul tetap dihitung", "Store: Mastery Share, VIP, dan Mastery Boost tampil sebagai sudah dimiliki kalau kamu menerimanya sebagai hadiah", "Console: menu bisa diklik lagi dengan X, bukan R2", "Masih diselidiki: musuh yang tidak terlihat di Dungeon Tower"],
+        en: ["Starsong Phantom: adjusted, and Exostrider (B) no longer locks your camera or conflicts with Shift Lock. On console and mobile, press Aim to turn its lock off", "Goddess of Death: the V cutscene no longer gets cut off or breaks the camera on controllers, and kills during it no longer reduce its cooldown", "Dungeon Tower: the floor panel is smaller and no longer covers your skill buttons", "Gambler: The Big Pot needs 1M Gold (was 5M), quest 32 needs 500K and quest 5 needs 150K. Gold you already earned still counts", "Store: Mastery Share, VIP and Mastery Boost show as owned when you receive them as gifts", "Console: you can click menus with X again instead of R2", "Still being looked into: invisible mobs in the Dungeon Tower"],
+      } },
+    { waktu: "2026-12-23T14:59:28Z", besar: true, kode: [], url: "https://discord.com/channels/1526292902312022036/1526292903364657220/1585310884778221605",
+      id: ["Update 6: Elbaf", "Dua pulau baru, Netherwing Pass, Guild Hall, dan level maksimal naik ke 2.500. Kode Christmas 2026 memberi Christmas Hat dan title eksklusif."],
+      en: ["Update 6: Elbaf", "Two new islands, the Netherwing Pass, Guild Halls and a level cap of 2,500. The code Christmas 2026 gives a Christmas Hat and an exclusive title."],
+      rincian: {
+        id: ["Elbaf: rumah Gunko dan boss Leopard Lucci. Drop mereka ditukar di Elbaf Merchant", "Shura Island: pulau PvP. Kalahkan pemain lain untuk Adventure Tags, lalu tukar di PvP Merchant", "Weapon dan power: Ragnir, Rytha, Lightsaber, Goddess of Death, Moon Fox, dan Starsong Phantom", "Netherwing Pass: menggantikan Aura Pass 24 jam sesudah update, dengan 200 level hadiah. Goddess of Death dijamin dalam 300 key dari Netherwing Chest", "Guild Hall: ruang guild yang bisa dihias, bank bersama, NPC, dan papan peringkat mingguan", "World boss: Abyss Dragon muncul tiap 3 jam, di waktu yang sama di semua server", "Librarian: NPC baru dengan Index semua item", "Aksesori: lebih dari 10 yang baru", "Store: Void Hunter, Severed Fate, Eternal Verse, dan Deep Sea Visitor kini tersedia", "Gambler: quest roll trait dihapus", "Balance: Elven Mage diperkuat, dengan perubahan kecil di Void Hunter, Deep Sea Visitor, dan Eternal Verse"],
+        en: ["Elbaf: home of Gunko and the boss Leopard Lucci. Their drops are traded at the Elbaf Merchant", "Shura Island: a PvP island. Defeat other players for Adventure Tags, then trade them at the PvP Merchant", "Weapons and powers: Ragnir, Rytha, Lightsaber, Goddess of Death, Moon Fox and Starsong Phantom", "Netherwing Pass: replaces the Aura Pass 24 hours after the update, with 200 levels of rewards. Goddess of Death is guaranteed within 300 keys from the Netherwing Chest", "Guild Halls: a hall your guild can decorate, a shared bank, NPCs and weekly leaderboards", "World boss: the Abyss Dragon spawns every 3 hours, at the same time in every server", "Librarian: a new NPC with an Index of every item", "Accessories: over 10 new ones", "Store: Void Hunter, Severed Fate, Eternal Verse and Deep Sea Visitor are now available", "Gambler: no more trait roll quests", "Balance: Elven Mage buffed, with small changes to Void Hunter, Deep Sea Visitor and Eternal Verse"],
+      } },
     { waktu: "2026-12-16T14:49:00Z", kode: [],
       id: ["Cuplikan dua pulau baru", "Developer memamerkan dua pulau untuk update berikutnya saat gamenya melewati 1.700 pemain bersamaan. Battle Pass baru dan Guild Hall yang bisa dihias juga disiapkan."],
       en: ["Preview of two new islands", "The developer showed two islands for the next update as the game passed 1,700 players at once. A new Battle Pass and a customizable Guild Hall are also planned."],

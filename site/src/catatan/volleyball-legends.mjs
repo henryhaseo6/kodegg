@@ -4,7 +4,7 @@
 // statistik di situs resminya vbl.gg (dibaca 19 Des 2026, filter bawaan). Nama style, ability, dan mode
 // verbatim. Update 67 (25 Apr 2026) tak ada di salinan Discord, jadi isinya dari event Roblox-nya.
 // TSO = TIMESKIP OKAZU, TSK = TIMESKIP KYAMO, TSH = TIMESKIP HINTO. Harga Robux, nama staf, dan pemenang
-// tak ditulis. Tak ada yang kami uji di dalam game. Ditambah #announcements, #sub-announcements, dan #codes 23 sampai 26 Des 2026, serta event Roblox "AKARI AND JINKO!!!" dan "ENCHO AND HIDARI RETURN". Pengumuman IKASAMA (27 Des 2026) dan event Roblox "HAKKA AND YOGAN" menyusul, lalu Santa dan Elves yang lebih sering datang (#sub-announcements, 28 Des 2026) dan MIKAGE & MAMORI (#announcements, 28 Des 2026).
+// tak ditulis. Tak ada yang kami uji di dalam game. Ditambah #announcements, #sub-announcements, dan #codes 23 sampai 26 Des 2026, serta event Roblox "AKARI AND JINKO!!!" dan "ENCHO AND HIDARI RETURN". Pengumuman IKASAMA (27 Des 2026) dan event Roblox "HAKKA AND YOGAN" menyusul, lalu Santa dan Elves yang lebih sering datang (#sub-announcements, 28 Des 2026) dan MIKAGE & MAMORI (#announcements, 28 Des 2026). RONIN & THE TWINS dari event Roblox "RONIN AND TWINS" (29 Des 2026).
 import { topik } from "./voli-topik.mjs";
 
 export default {
@@ -22,8 +22,10 @@ export default {
   },
   gambarMilik: "Volleyball Game Group",
   gambarAsal: { id: "dari Discord resminya", en: "comes from its official Discord" },
-  diperbarui: "2026-12-29T09:15:00Z",
+  diperbarui: "2026-12-29T17:15:00Z",
   revisi: [
+    { waktu: "2026-12-29T17:15:00Z", di: ["panduan"], id: "Ditambah: RONIN dan THE TWINS (AKUTO dan OKURO) kembali selama 24 jam, sampai 30 Desember, 23.30 WIB, dengan hadiah harian yang baru.", en: "Added: RONIN and THE TWINS (AKUTO and OKURO) are back for 24 hours, until 30 December, 16:30 UTC, with a new daily gift." },
+    { waktu: "2026-12-29T17:15:00Z", di: ["ikasama"], id: "Dibetulkan: kembalinya RONIN sudah diumumkan. RONIN tersedia sampai 30 Desember, 23.30 WIB.", en: "Corrected: RONIN's return has been announced. RONIN is available until 30 December, 16:30 UTC." },
     { waktu: "2026-12-29T09:15:00Z", di: ["ikasama"], id: "Dibetulkan: tiap roll menawarkan 3 kartu untuk dipilih, dan Mirror ditekan di tanah sebelum lompat. Ditambah peluang dan cara kerja tiap kartu.", en: "Corrected: each roll offers 3 cards to choose from, and Mirror is pressed on the ground before you jump. Added the odds and details of every card." },
     { waktu: "2026-12-29T09:15:00Z", di: ["panduan"], id: "Ditambah halaman Spikers, Setters & Blockers, Masteries, serta Spins & Pity, juga peran, poin, dan kas clan.", en: "Added pages for Spikers, Setters & Blockers, Masteries, and Spins & Pity, plus clan roles, points and treasury." },
     { waktu: "2026-12-29T08:18:00Z", di: ["panduan"], id: "Ditambah: halaman khusus IKASAMA dengan isi semua kartunya, aturan pity ULTRA dan EVO, batas ELO tiap rank, dan tag OG. Win rate semua style dan ability diperbarui ke 29 Desember.", en: "Added: a separate IKASAMA page with what every card does, the ULTRA and EVO pity rules, the ELO for each rank and the OG tag. The win rates of all styles and abilities now date from 29 December." },
@@ -36,19 +38,19 @@ export default {
   },
   mendatang: [
     {
-      sampai: "2026-12-29T15:00:00Z",
-      id: ["Santa dan Elves lebih sering datang sampai 29 Desember, 22.00 WIB", "Selesaikan match Ranked atau Ice Fishing. Peluang Large Elf Sack naik 5x, sedangkan Small Elf Sack dan Santa's Gift naik 2x."],
-      en: ["Santa and the Elves turn up more often until 29 December, 15:00 UTC", "Finish a Ranked or Ice Fishing match. The Large Elf Sack chance is 5x, and the Small Elf Sack and Santa's Gift are 2x."],
+      sampai: "2026-12-30T16:30:00Z",
+      id: ["RONIN dan THE TWINS sampai 30 Desember, 23.30 WIB", "Keduanya kembali cuma 24 jam. THE TWINS adalah AKUTO dan OKURO."],
+      en: ["RONIN and THE TWINS until 30 December, 16:30 UTC", "Both are back for only 24 hours. THE TWINS are AKUTO and OKURO."],
     },
     {
       sampai: "2027-01-05T16:30:00Z",
-      id: ["Style masih berganti sampai 5 Januari", "Berikutnya 29 Desember (satu ULTRA dan satu SECRET) dan 30 Desember (satu SECRET), pukul 23.30 WIB. Sesudah itu 1, 3, dan 5 Januari. Namanya dirahasiakan."],
-      en: ["Styles keep changing until 5 January", "Next are 29 December (one ULTRA and one SECRET) and 30 December (one SECRET), at 16:30 UTC. After that come 1, 3 and 5 January. The names are secret."],
+      id: ["Style masih berganti sampai 5 Januari", "Berikutnya 30 Desember (satu SECRET), pukul 23.30 WIB. Sesudah itu 1, 3, dan 5 Januari. Namanya dirahasiakan."],
+      en: ["Styles keep changing until 5 January", "Next is 30 December (one SECRET), at 16:30 UTC. After that come 1, 3 and 5 January. The names are secret."],
     },
     {
       sampai: "2026-12-31T23:59:00Z",
-      id: ["Hadiah Natal tiap hari sampai 31 Desember", "Satu hadiah gratis dan satu hadiah quest setiap hari. Hadiah 28 Desember berisi 600 Gems gratis, ditambah 15 Lucky Style Spins kalau kamu menang 10 game ranked 1v1."],
-      en: ["Christmas gifts every day until 31 December", "One free gift and one quest gift each day. The 28 December gift is 600 free Gems, plus 15 Lucky Style Spins for winning 10 ranked 1v1 games."],
+      id: ["Hadiah Natal tiap hari sampai 31 Desember", "Satu hadiah gratis dan satu hadiah quest setiap hari. Hadiah 29 Desember berisi 5 Lucky Style Spins gratis, ditambah 10 lagi kalau kamu bermain 120 menit, termasuk waktu AFK."],
+      en: ["Christmas gifts every day until 31 December", "One free gift and one quest gift each day. The 29 December gift is 5 free Lucky Style Spins, plus 10 more for playing 120 minutes, AFK time included."],
     },
     {
       sampai: "2027-01-01T05:00:00Z",
@@ -90,12 +92,13 @@ export default {
         { nama: "ENCHO & HIDARI", id: "26 sampai 27 Desember, 23.30 WIB. Cuma 24 jam.", en: "26 to 27 December, 16:30 UTC. For 24 hours only." },
         { nama: "HAKKA & YOGAN", id: "27 sampai 28 Desember, 23.30 WIB. Cuma 24 jam.", en: "27 to 28 December, 16:30 UTC. For 24 hours only." },
         { nama: "MIKAGE & MAMORI", id: "28 sampai 29 Desember, 23.30 WIB. Cuma 24 jam.", en: "28 to 29 December, 16:30 UTC. For 24 hours only." },
+        { nama: "RONIN & THE TWINS", id: "29 sampai 30 Desember, 23.30 WIB. Cuma 24 jam.", en: "29 to 30 December, 16:30 UTC. For 24 hours only." },
         { nama: "IKASAMA", kelas: "ikasama", id: "Style EVO baru, 27 Desember sampai 1 Januari, 23.30 WIB.", en: "A brand new EVO style, 27 December to 1 January, 16:30 UTC." },
         { nama: { id: "Hadiah Santa", en: "Santa's gifts" }, id: "Sampai 1 Januari, 12.00 WIB. Ada peluang kecil Santa atau Elves datang di akhir pertandingan Ranked atau Ice Fishing, dan semua pemain di pertandingan itu mendapat hadiah. Santa memberi 100 Lucky Style Spins plus kenang-kenangan, dan Elves sampai 5 Lucky Style Spins. Kadonya dibuka di halaman Misc di inventory.", en: "Until 1 January, 05:00 UTC. There is a small chance that Santa or the Elves turn up at the end of a Ranked or Ice Fishing match, with gifts for every player in it. Santa gives 100 Lucky Style Spins plus a keepsake, and the Elves up to 5 Lucky Style Spins. Open the gifts from the Misc page in your inventory." },
         { nama: { id: "Santa & Elves lebih sering", en: "Santa & Elves boost" }, id: "28 sampai 29 Desember, 22.00 WIB. Peluang Small Elf Sack (1 Lucky Style Spin) dan Santa's Gift naik 2x, dan Large Elf Sack (5 Lucky Style Spins) naik 5x.", en: "28 to 29 December, 15:00 UTC. The chance is 2x for the Small Elf Sack (1 Lucky Style Spin) and Santa's Gift, and 5x for the Large Elf Sack (5 Lucky Style Spins)." },
         { nama: "Update 102", id: "26 Desember, 23.30 WIB. Membawa ENCHO, HIDARI, 3 bundle baru, dan kode baru.", en: "26 December, 16:30 UTC. It brought ENCHO, HIDARI, 3 new bundles and new codes." },
         { nama: { id: "Hadiah harian", en: "Daily gifts" }, id: "Satu hadiah gratis dan satu hadiah quest tiap hari, 25 sampai 31 Desember.", en: "One free gift and one quest gift every day, 25 to 31 December." },
-        { nama: { id: "Style rahasia berikutnya", en: "The next secret styles" }, id: "29 Desember: satu ULTRA dan satu SECRET. 30 Desember: satu SECRET. Lalu 1, 3, dan 5 Januari, yang tingkatnya belum diumumkan.", en: "29 December: one ULTRA and one SECRET. 30 December: one SECRET. Then 1, 3 and 5 January, with no rarity announced yet." },
+        { nama: { id: "Style rahasia berikutnya", en: "The next secret styles" }, id: "30 Desember: satu SECRET. Lalu 1, 3, dan 5 Januari, yang tingkatnya belum diumumkan.", en: "30 December: one SECRET. Then 1, 3 and 5 January, with no rarity announced yet." },
         { nama: "2X Lucky", id: "Sampai 1 Januari, 12.00 WIB, tanpa jeda.", en: "Until 1 January, 05:00 UTC, without a break." },
         { nama: "Gingerbread Bundle", id: "Sampai 31 Desember, 23.30 WIB.", en: "Until 31 December, 16:30 UTC." },
         { nama: "Nutcracker Bundle", id: "Stoknya cuma 5k. Tanggal berakhirnya tidak disebut.", en: "Only 5k in stock. No end date was given." },
@@ -122,6 +125,8 @@ export default {
       ket: { id: "Style terbatas kembali bergiliran, biasanya 1 atau 2 minggu. Style yang sudah kamu dapat tetap jadi milikmu.", en: "Limited styles return in turns, usually for 1 or 2 weeks. Once you have a style, you keep it." },
       baris: [
         { nama: "IKASAMA", id: "27 Desember 2026 sampai 1 Januari 2027, rilis pertamanya.", en: "27 December 2026 to 1 January 2027, its first release." },
+        { nama: "RONIN", id: "29 sampai 30 Desember 2026, selama 24 jam. Sebelumnya 12 September 2026, selama 2 minggu.", en: "29 to 30 December 2026, for 24 hours. Before that, 12 September 2026, for 2 weeks." },
+        { nama: "THE TWINS", id: "29 sampai 30 Desember 2026, selama 24 jam. Sebelumnya 7 sampai 21 November 2026.", en: "29 to 30 December 2026, for 24 hours. Before that, 7 to 21 November 2026." },
         { nama: "MIKAGE", id: "28 sampai 29 Desember 2026, selama 24 jam. Sebelumnya 15 Agustus 2026.", en: "28 to 29 December 2026, for 24 hours. Before that, 15 August 2026." },
         { nama: "MAMORI", id: "28 sampai 29 Desember 2026, selama 24 jam. Sebelumnya 17 Oktober 2026, rilis pertamanya.", en: "28 to 29 December 2026, for 24 hours. Before that, 17 October 2026, its first release." },
         { nama: "HAKKA", id: "27 sampai 28 Desember 2026, selama 24 jam. Sebelumnya 5 September 2026, selama 2 minggu.", en: "27 to 28 December 2026, for 24 hours. Before that, 5 September 2026, for 2 weeks." },
@@ -135,10 +140,8 @@ export default {
         { nama: "TIMESKIP HINTO", id: "12 sampai 23 Desember 2026. Sebelumnya 25 April 2026.", en: "12 to 23 December 2026. Before that, 25 April 2026." },
         { nama: "FEIKO", id: "5 sampai 19 Desember 2026. Sebelumnya 30 Mei 2026.", en: "5 to 19 December 2026. Before that, 30 May 2026." },
         { nama: "KORUTO", id: "28 November sampai 12 Desember 2026, rilis pertamanya.", en: "28 November to 12 December 2026, its first release." },
-        { nama: "THE TWINS", id: "7 sampai 21 November 2026. Sebelumnya 4 April 2026.", en: "7 to 21 November 2026. Before that, 4 April 2026." },
         { nama: "TIMESKIP OKAZU", id: "31 Oktober sampai 14 November 2026. Sebelumnya 28 Desember 2025.", en: "31 October to 14 November 2026. Before that, 28 December 2025." },
         { nama: "KIJO", id: "24 Oktober sampai 7 November 2026. Sebelumnya 20 Juni 2026.", en: "24 October to 7 November 2026. Before that, 20 June 2026." },
-        { nama: "RONIN", id: "12 September 2026, selama 2 minggu. Sebelumnya 21 Februari 2026.", en: "12 September 2026, for 2 weeks. Before that, 21 February 2026." },
         { nama: "SHIRO", id: "29 Agustus 2026, rilis pertamanya.", en: "29 August 2026, its first release." },
         { nama: "ROKETTO", id: "8 Agustus 2026, selama 2 minggu, rilis pertamanya.", en: "8 August 2026, for 2 weeks, its first release." },
         { nama: "TAICHOU", id: "11 Juli 2026, selama seminggu. Sebelumnya 28 Februari 2026.", en: "11 July 2026, for 1 week. Before that, 28 February 2026." },
