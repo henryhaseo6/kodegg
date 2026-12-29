@@ -178,6 +178,12 @@ export const ROBLOX_HOWTO_PIN = {
 // kalimat penghubungnya saja; nama akun/developer TIDAK diterjemahkan.
 // Keyed by game id.
 export const ROBLOX_REDEEM_NOTE = {
+  // "Kryg Studio members only — KRYGSTUDIO · 150KMOTEROS" (deskripsi resmi v1.39, 28 Des 2026); v1.38 menulis 100KMOTEROS di tempat 150KMOTEROS.
+  "build-a-moto-garage": {
+    en: "KRYGSTUDIO, 100KMOTEROS and 150KMOTEROS only work for members of the Kryg Studio group on Roblox. Join the group before you redeem them.",
+    id: "KRYGSTUDIO, 100KMOTEROS, dan 150KMOTEROS cuma bisa ditukar anggota grup Roblox Kryg Studio. Bergabung dulu dengan grupnya sebelum menukar kode itu.",
+    links: [{ label: "Kryg Studio", url: "https://www.roblox.com/communities/671761724" }],
+  },
   // "make sure you've joined our Roblox group, liked the game, and entered a new server (or your Private Gym)" (#announcements, 3 Nov 2026).
   "practical-basketball": {
     en: "You must join the Practical's Games group on Roblox and like the game. If a new code fails, enter a new server or your Private Gym.",

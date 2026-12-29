@@ -52,6 +52,9 @@ test("calon: hanya server resmi, Inggris/Indonesia, ≤7 hari, belum dibaca, sal
   // Waktu terbit asli dari ID pesan di tautan, bukan waktu diteruskan.
   const terus = p("11", "acx", { waktu: "2026-12-18T13:40:11.000Z", url: "https://discord.com/channels/1216386578856022066/1399381537983823992/1583475708087509195" });
   assert.match(pilihCalon([{ p: terus, teks: PATCH }], {}, NOW)[0].waktu, /^2026-12-18T13:27:08/);
+  // Nomor event Roblox bukan ID pesan Discord: waktunya tetap jam mulai event-nya.
+  const event = p("12", "volleyballlegends", { waktu: "2026-12-18T13:40:11.000Z", url: "https://www.roblox.com/events/471535563126735406" });
+  assert.equal(pilihCalon([{ p: event, teks: PATCH }], {}, NOW)[0].waktu, "2026-12-18T13:40:11.000Z");
 });
 
 test("pagar: angka & istilah harus ada di pengumuman; tautan, kode, kosong ditolak", () => {
