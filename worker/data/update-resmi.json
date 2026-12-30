@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T16:07:25.116Z",
+ "updatedAt": "2026-12-30T16:41:50.040Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -13991,6 +13991,33 @@
   ],
   "volleyballlegends": [
    {
+    "id": "1587871261457915944",
+    "waktu": "2026-12-30T16:30:24.802Z",
+    "url": "https://discord.com/channels/1328110081136398427/1328110082226913470/1587870484878458992",
+    "jenis": "event",
+    "sampai": "2026-12-31",
+    "judul": {
+     "id": "KIJO Returns",
+     "en": "KIJO Returns"
+    },
+    "isi": {
+     "id": "KIJO kembali selama 24 jam, sebelum 31 Desember 2026 pukul 16:30 UTC, dengan hadiah 750 Gems dan 10 Lucky Style Spins.",
+     "en": "KIJO is back for 24 hours only, before 31 December 2026 16:30 UTC, with 750 Gems and 10 Lucky Style Spins as rewards."
+    },
+    "rincian": {
+     "id": [
+      "KIJO: style yang punya tilt kiri dan kanan sangat kuat, tahan arah tilt untuk mengisi super tilt yang mengirim bola lebih jauh ke kiri atau kanan",
+      "FREE: 750 Gems gratis, klaim di dalam game",
+      "QUEST: Ace 30 kali (mode apa pun) untuk 10 Lucky Style Spins"
+     ],
+     "en": [
+      "KIJO: a style with very strong left and right tilts, hold a tilt direction to charge a super tilt that sends the ball even further left or right",
+      "FREE: 750 Gems, claim it in game",
+      "QUEST: Ace 30 times (any mode) for 10 Lucky Style Spins"
+     ]
+    }
+   },
+   {
     "id": "1587508154961304084",
     "waktu": "2026-12-29T16:30:38.618Z",
     "url": "https://discord.com/channels/1328110081136398427/1328110082226913470/1587508049260847184",
@@ -16847,7 +16874,11 @@
   "1587863042275555694": "458b53095445",
   "1587862986453305620": "fb08b515e507",
   "1587861507310493749": "c68cbd1b484c",
-  "1587861539745177811": "78d51dfca889"
+  "1587861539745177811": "78d51dfca889",
+  "1587871261457915944": "1a127d3852c8",
+  "1587871328394944614": "74eb45df4edc",
+  "1587871177806839940": "e3a87b62f6c9",
+  "1587871601578213468": "aea6f13d714e"
  },
  "grupPada": [
   "2026-12-30T10:07:10.068Z",
