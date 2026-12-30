@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T04:11:29.072Z",
+ "updatedAt": "2026-12-30T04:22:07.276Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -12556,6 +12556,43 @@
   ],
   "tlon": [
    {
+    "id": "1587684656097140741",
+    "waktu": "2026-12-30T04:00:35.602Z",
+    "url": "https://discord.com/channels/961211379472293908/961502735050629120/1587681786497077382",
+    "jenis": "update",
+    "judul": {
+     "id": "v1.61",
+     "en": "v1.61"
+    },
+    "isi": {
+     "id": "Will Generation mendapat Additional Attribute Reconstruction yang mengacak ulang level atribut tambahan Will dengan jenis yang tetap sama. Adventurer yang masuk server setelah server dibuka kini mendapat catch-up reward.",
+     "en": "Will Generation gained Additional Attribute Reconstruction, which rerolls the levels of a Will's additional attributes while keeping their types the same. Adventurers who join a server after it launches now receive catch-up rewards."
+    },
+    "rincian": {
+     "id": [
+      "Additional Attribute Reconstruction: hanya bisa dipakai Flower Fairy Wills yang sudah memenuhi syarat Will Ascension, dan memakai item baru Shifting Starsoil",
+      "Plunder: sekarang juga memulihkan sebagian HP yang hilang, ada cooldown, efek dasar tidak berubah",
+      "Super Strength: sekarang punya cooldown 20 detik, efek lainnya tidak berubah",
+      "Fighting Will: pada full stack memberi Final DMG sebagai pengganti Pierce Rate",
+      "Warrior Spirit: menambah Crit value sekian persen per stack sebagai pengganti Crit Rate",
+      "Fantasy Beast Boss: notifikasi hasil hanya muncul saat kamu berada di Capital",
+      "Madness Raid: ada tombol untuk menantang target berikutnya secara otomatis",
+      "Chat Bubble: item unlock kini menunjukkan apakah Chat Bubble-nya sudah terbuka"
+     ],
+     "en": [
+      "Additional Attribute Reconstruction: only Flower Fairy Wills already eligible for Will Ascension can use it, and it consumes a new item, Shifting Starsoil",
+      "Plunder: now also restores a portion of lost HP, with a cooldown, and the base effect is unchanged",
+      "Super Strength: now has a 20-second cooldown, and its other effects are unchanged",
+      "Fighting Will: now grants Final DMG at full stacks in place of Pierce Rate",
+      "Warrior Spirit: now increases Crit value by a percentage per stack in place of granting Crit Rate",
+      "Fantasy Beast Boss: the results notification only pops up while you are in the Capital",
+      "Madness Raid: added a button to automatically challenge the next target",
+      "Chat Bubble: unlock items now indicate whether the corresponding Chat Bubble is already unlocked"
+     ]
+    },
+    "besar": true
+   },
+   {
     "id": "1587506021583290421",
     "waktu": "2026-12-29T16:00:17.257Z",
     "url": "https://discord.com/channels/961211379472293908/961501958223577178/1587500515619770459",
@@ -13896,6 +13933,39 @@
    }
   ],
   "wos": [
+   {
+    "id": "1587685935837872152",
+    "waktu": "2026-12-30T03:37:58.130Z",
+    "url": "https://discord.com/channels/973157270554804264/973163367118282802/1587676092846571600",
+    "jenis": "event",
+    "sampai": "2027-01-04",
+    "judul": {
+     "id": "Glorious Endeavor",
+     "en": "Glorious Endeavor"
+    },
+    "isi": {
+     "id": "Event New Year's Prelude dan Silverfrost Shop berlangsung di State yang memenuhi syarat dari 31 Desember 2026 00:00:00 sampai 4 Januari 2027 23:59:59 (UTC).",
+     "en": "The New Year's Prelude and Silverfrost Shop event runs in eligible States from 31 December 2026 00:00:00 to 4 January 2027 23:59:59 (UTC)."
+    },
+    "rincian": {
+     "id": [
+      "New Year's Prelude: selesaikan Daily Missions untuk mendapat Harmony Points dan buka hadiah sesuai poin",
+      "Dawn Rhythm: kalau dibeli, membuka Epic Rewards tambahan dan hadiah Daily Mission jadi dua kali lipat sejak pembelian",
+      "Silverfrost Shop: selesaikan commission di New Year's Prelude atau beli pack untuk mendapat Silver Shells dan New Year Points",
+      "Hadiah tukar: Silver Shells bisa ditukar dengan dekorasi Daybreak Island Polar Hothouse, chat skin Snowdrift Dreamland, nameplate Memories of Time, dan hadiah lain",
+      "Progress rewards: kini ada 5 tier, dengan dua chest baru, Silvershell Chest dan Zenithshell Chest, yang berisi Silver Shells dalam jumlah acak",
+      "Setelah event: Silver Shells tetap tersimpan, New Year Points dan progres hadiah Shop direset, dan milestone yang belum diambil dikirim lewat mail"
+     ],
+     "en": [
+      "New Year's Prelude: complete Daily Missions to earn Harmony Points and unlock rewards as you accumulate points",
+      "Dawn Rhythm: when purchased, it unlocks more Epic Rewards and doubles Daily Mission Rewards from the moment of purchase",
+      "Silverfrost Shop: complete commissions in New Year's Prelude or buy packs to earn Silver Shells and New Year Points",
+      "Exchange rewards: Silver Shells can be redeemed for the Daybreak Island decoration Polar Hothouse, chat skin Snowdrift Dreamland, nameplate Memories of Time and other rewards",
+      "Progress rewards: now 5 tiers, with two new chests, the Silvershell Chest and the Zenithshell Chest, which give a random amount of Silver Shells",
+      "After the event: Silver Shells are kept, New Year Points and Shop reward progress are reset, and unclaimed milestone rewards are sent by mail"
+     ]
+    }
+   },
    {
     "id": "1584495326822400002",
     "waktu": "2026-12-21T08:23:26.608Z",
@@ -15996,7 +16066,9 @@
   "1587666881119260824": "fd32f7179452",
   "1587668774851706891": "d028cda61178",
   "1587675154258067516": "874fcd770bc7",
-  "1587683344387154120": "206177619a70"
+  "1587683344387154120": "206177619a70",
+  "1587684656097140741": "f88a22c9552c",
+  "1587685935837872152": "002302c5dbd0"
  },
  "grupPada": [
   "2026-12-29T09:13:43.760Z",
