@@ -1,10 +1,111 @@
 {
-  "generatedAt": "2026-12-30T17:33:13.525Z",
-  "codes": [],
+  "generatedAt": "2026-12-30T18:01:46.136Z",
+  "codes": [
+    {
+      "game": "spear-and-hatch",
+      "gameName": "Spear and Hatch",
+      "source": "RoCodes.gg",
+      "sources": [
+        "RoCodes.gg"
+      ],
+      "sourceUrls": {
+        "RoCodes.gg": "https://rocodes.gg/codes/spear-and-hatch"
+      },
+      "code": "UPDATE6.7",
+      "reward": "Void Throw, Double Luck (15 minutes), Double Cash (15 minutes), Double Power (15 minutes)",
+      "date": "2026-12-30T17:40:06.763Z",
+      "endsAt": null,
+      "verified": true,
+      "firstSeenAt": "2026-12-30T18:01:46.136Z",
+      "fetchedAt": "2026-12-30T18:01:46.136Z"
+    },
+    {
+      "game": "spear-and-hatch",
+      "gameName": "Spear and Hatch",
+      "source": "RoCodes.gg",
+      "sources": [
+        "RoCodes.gg"
+      ],
+      "sourceUrls": {
+        "RoCodes.gg": "https://rocodes.gg/codes/spear-and-hatch"
+      },
+      "code": "UPDATE6.5",
+      "reward": "Void Throw, Double Luck (15 minutes), Double Cash (15 minutes)",
+      "date": "2026-12-30T17:40:06.915Z",
+      "endsAt": null,
+      "verified": true,
+      "firstSeenAt": "2026-12-30T18:01:46.136Z",
+      "fetchedAt": "2026-12-30T18:01:46.136Z"
+    },
+    {
+      "game": "spear-and-hatch",
+      "gameName": "Spear and Hatch",
+      "source": "RoCodes.gg",
+      "sources": [
+        "RoCodes.gg"
+      ],
+      "sourceUrls": {
+        "RoCodes.gg": "https://rocodes.gg/codes/spear-and-hatch"
+      },
+      "code": "UPDATE5",
+      "reward": "Void Throw, Double Luck (15 minutes), Double Cash (15 minutes)",
+      "date": "2026-12-30T17:40:06.354Z",
+      "endsAt": null,
+      "verified": true,
+      "firstSeenAt": "2026-12-30T18:01:46.136Z",
+      "fetchedAt": "2026-12-30T18:01:46.136Z"
+    },
+    {
+      "game": "spear-and-hatch",
+      "gameName": "Spear and Hatch",
+      "source": "RoCodes.gg",
+      "sources": [
+        "RoCodes.gg"
+      ],
+      "sourceUrls": {
+        "RoCodes.gg": "https://rocodes.gg/codes/spear-and-hatch"
+      },
+      "code": "POTIONS",
+      "reward": "Double Luck (15 minutes), Double Cash (15 minutes)",
+      "date": "2026-12-30T17:40:05.880Z",
+      "endsAt": null,
+      "verified": true,
+      "firstSeenAt": "2026-12-30T18:01:46.136Z",
+      "fetchedAt": "2026-12-30T18:01:46.136Z"
+    },
+    {
+      "game": "spear-and-hatch",
+      "gameName": "Spear and Hatch",
+      "source": "RoCodes.gg",
+      "sources": [
+        "RoCodes.gg"
+      ],
+      "sourceUrls": {
+        "RoCodes.gg": "https://rocodes.gg/codes/spear-and-hatch"
+      },
+      "code": "PARTY",
+      "reward": "2 Void Throws, Double Power (30 minutes)",
+      "date": "2026-12-30T17:40:06.201Z",
+      "endsAt": null,
+      "verified": true,
+      "firstSeenAt": "2026-12-30T18:01:46.136Z",
+      "fetchedAt": "2026-12-30T18:01:46.136Z"
+    }
+  ],
   "bulkGames": [
     {
-      "game": "grow-an-apartment",
-      "count": 7,
+      "game": "mud-fishing",
+      "count": 1,
+      "fresh": [
+        {
+          "code": "RELEASE",
+          "reward": "Double Cash Boost (30 minutes)"
+        }
+      ]
+    },
+    {
+      "game": "survive-purge-night",
+      "count": 0,
       "fresh": []
     }
   ]

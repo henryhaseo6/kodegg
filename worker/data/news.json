@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T17:33:08.714Z",
+  "updatedAt": "2026-12-30T18:01:39.215Z",
   "counts": {
     "active": 105,
     "archived": 200
@@ -582,22 +582,6 @@
       "publishedAt": "2026-12-24T03:00:04.000Z"
     },
     {
-      "game": "gi",
-      "gameName": "Genshin Impact",
-      "title": {
-        "en": "\"Team Cryo Archon\" Offline Event Recap! 📸",
-        "id": "Foto-foto Event Offline \"Team Cryo Archon\" Sudah Hadir! 📸"
-      },
-      "excerpt": {
-        "en": "〓\"Team Cryo Archon\" In-Game Photo Taking Event Winners Announcement🏆〓 See the full list of winners here: https://hoyo.link/pKgI8L8nk Winners, please complete the Google Form by Ja",
-        "id": "〓 Pengumuman Pemenang Event Tangkapan Layar Online \"Team Cryo Archon\" 🏆 〓 Berikut adalah para pemenang event online-nya: https://hoyo.link/pKgI8L8nk Mohon para pemenang untuk meng"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/23/3518f714eba106be008fa03fb20ee665_5358629555173737700.jpg",
-      "url": "https://www.hoyolab.com/article/47926823",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-24T03:00:02.000Z"
-    },
-    {
       "game": "hi3",
       "gameName": "Honkai Impact 3rd",
       "title": {
@@ -610,6 +594,22 @@
       },
       "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/22/13c20c92925831b4d0fd66d71cdb37d2_4661872933794491186.png",
       "url": "https://www.hoyolab.com/article/47926822",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-24T03:00:02.000Z"
+    },
+    {
+      "game": "gi",
+      "gameName": "Genshin Impact",
+      "title": {
+        "en": "\"Team Cryo Archon\" Offline Event Recap! 📸",
+        "id": "Foto-foto Event Offline \"Team Cryo Archon\" Sudah Hadir! 📸"
+      },
+      "excerpt": {
+        "en": "〓\"Team Cryo Archon\" In-Game Photo Taking Event Winners Announcement🏆〓 See the full list of winners here: https://hoyo.link/pKgI8L8nk Winners, please complete the Google Form by Ja",
+        "id": "〓 Pengumuman Pemenang Event Tangkapan Layar Online \"Team Cryo Archon\" 🏆 〓 Berikut adalah para pemenang event online-nya: https://hoyo.link/pKgI8L8nk Mohon para pemenang untuk meng"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/23/3518f714eba106be008fa03fb20ee665_5358629555173737700.jpg",
+      "url": "https://www.hoyolab.com/article/47926823",
       "source": "HoYoLAB",
       "publishedAt": "2026-12-24T03:00:02.000Z"
     },

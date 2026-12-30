@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T17:32:06.240Z",
+ "updatedAt": "2026-12-30T18:15:21.481Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -10019,6 +10019,24 @@
     }
    }
   ],
+  "ragdoll-fight-club": [
+   {
+    "id": "1587749683186106509",
+    "waktu": "2026-12-30T08:30:23.434Z",
+    "url": "https://www.roblox.com/events/807680337539891847",
+    "jenis": "event",
+    "sampai": "2027-01-08",
+    "selesai": "2027-01-08T00:00:23.434Z",
+    "judul": {
+     "id": "New Year 2027: 5 quest dan 3 gloves baru",
+     "en": "New Year 2027: 5 quests and 3 new gloves"
+    },
+    "isi": {
+     "id": "Quest berakhir 8 Januari 00:00 UTC, dengan gloves MIRROR GOLD, CONFETTI GLASS, dan GOLD BALLOON di antara hadiahnya. Mulai 31 Desember 10:00 UTC, countdown tiap jam memberi 20 snowflakes. Double cash dan XP tiap Sabtu dan Minggu mulai 2 Januari.",
+     "en": "Quests end January 8, 00:00 UTC, with MIRROR GOLD, CONFETTI GLASS and GOLD BALLOON gloves among the rewards. From December 31, 10:00 UTC, hourly countdowns give 20 snowflakes. Double cash and XP every Saturday and Sunday from January 2."
+    }
+   }
+  ],
   "ragdoll-prison": [
    {
     "id": "1586224842741437198",
@@ -11981,6 +11999,22 @@
      ]
     },
     "besar": true
+   }
+  ],
+  "steal-the-show": [
+   {
+    "id": "1587893184871458655",
+    "waktu": "2026-12-30T18:00:36.902Z",
+    "url": "https://www.roblox.com/events/5212971353323471471",
+    "jenis": "update",
+    "judul": {
+     "id": "Update 2027: filters, stages, effects, dan microphones baru",
+     "en": "2027 update: new filters, stages, effects and microphones"
+    },
+    "isi": {
+     "id": "Filters baru akan memberi tampilan spesial pada stage untuk setiap penampilan. Stages baru tersedia bagi pemain gratis maupun berbayar, disertai effects dan microphones baru.",
+     "en": "New filters will add a special dazzle to your stage for every performance. New stages will be available to free and paying players, along with new effects and microphones."
+    }
    }
   ],
   "strike-warfare": [
@@ -15177,9 +15211,6 @@
   }
  ],
  "dibaca": {
-  "1584628658633445537": "6ce39a00715f",
-  "1584633641718517891": "d2ccd0f8ee37",
-  "1584631621187868596": "45729f3d082d",
   "1584636374240206951": "aa1f0709b3a7",
   "1584639007093170329": "abdc2f6addb7",
   "1584648235149168764": "44896343d01f",
@@ -16945,7 +16976,10 @@
   "1587884940190683218": "700731786478",
   "1587884965272752302": "51808bf88fb8",
   "1587884992430743765": "fa3e95b0b035",
-  "1587885023787360318": "48a454895e18"
+  "1587885023787360318": "48a454895e18",
+  "1587893190609167835": "509ff762bb1b",
+  "1587893184871458655": "972ca7f0171a",
+  "1587749683186106509": "c33213d1e2a1"
  },
  "grupPada": [
   "2026-12-30T10:07:10.068Z",

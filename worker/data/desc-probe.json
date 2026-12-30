@@ -120771,5 +120771,82 @@
    "pertama": 1798652256535,
    "terakhir": "2026-12-30"
   }
+ },
+ "survive-purge-night": {
+  "purge": {
+   "tulis": "PURGE",
+   "pertama": 1798654472855,
+   "terakhir": "2026-12-30"
+  },
+  "legal": {
+   "tulis": "legal",
+   "pertama": 1798654472855,
+   "terakhir": "2026-12-30"
+  },
+  "shops": {
+   "tulis": "shops",
+   "pertama": 1798654472855,
+   "terakhir": "2026-12-30"
+  },
+  "stashes": {
+   "tulis": "stashes",
+   "pertama": 1798654472855,
+   "terakhir": "2026-12-30"
+  },
+  "meds": {
+   "tulis": "meds",
+   "pertama": 1798654472855,
+   "terakhir": "2026-12-30"
+  },
+  "virus": {
+   "tulis": "virus",
+   "pertama": 1798654472855,
+   "terakhir": "2026-12-30"
+  },
+  "closes": {
+   "tulis": "closes",
+   "pertama": 1798654472855,
+   "terakhir": "2026-12-30"
+  },
+  "smgs": {
+   "tulis": "SMGs",
+   "pertama": 1798654472855,
+   "terakhir": "2026-12-30"
+  },
+  "rifles": {
+   "tulis": "rifles",
+   "pertama": 1798654472855,
+   "terakhir": "2026-12-30"
+  },
+  "shotguns": {
+   "tulis": "shotguns",
+   "pertama": 1798654472855,
+   "terakhir": "2026-12-30"
+  },
+  "supply": {
+   "tulis": "supply",
+   "pertama": 1798654472855,
+   "terakhir": "2026-12-30"
+  },
+  "purgenight": {
+   "tulis": "PURGENIGHT",
+   "pertama": 1798654472855,
+   "terakhir": "2026-12-30"
+  },
+  "betray": {
+   "tulis": "BETRAY",
+   "pertama": 1798654472855,
+   "terakhir": "2026-12-30"
+  },
+  "newyear2027": {
+   "tulis": "NEWYEAR2027",
+   "pertama": 1798654472855,
+   "terakhir": "2026-12-30"
+  },
+  "hotbar": {
+   "tulis": "Hotbar",
+   "pertama": 1798654472855,
+   "terakhir": "2026-12-30"
+  }
  }
 }

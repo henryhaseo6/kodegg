@@ -4,7 +4,7 @@
   "roblox:volleyballlegends": {
    "nama": "Volleyball Legends",
    "slug": "volleyball-legends",
-   "pemain": 168037,
+   "pemain": 139812,
    "jenis": "baru",
    "sejak": "2026-12-30T17:38:45.186Z",
    "kode": [
@@ -206,10 +206,296 @@
     }
    ]
   },
+  "roblox:spear-and-hatch": {
+   "nama": "Spear and Hatch",
+   "slug": "spear-and-hatch",
+   "pemain": 12167,
+   "jenis": "baru",
+   "sejak": "2026-12-30T18:15:29.926Z",
+   "kode": [
+    {
+     "code": "UPDATE6.5",
+     "reward": "Void Throw, Double Luck (15 minutes), Double Cash (15 minutes)",
+     "baru": true,
+     "s": "44b26ab48a",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "Void Throw, Double Luck (15 minutes), Double Cash (15 minutes)",
+      "resmi": []
+     }
+    },
+    {
+     "code": "UPDATE6.7",
+     "reward": "Void Throw, Double Luck (15 minutes), Double Cash (15 minutes), Double Power (15 minutes)",
+     "baru": true,
+     "s": "99344a5cf1",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "Void Throw, Double Luck (15 minutes), Double Cash (15 minutes), Double Power (15 minutes)",
+      "resmi": []
+     }
+    },
+    {
+     "code": "UPDATE5",
+     "reward": "Void Throw, Double Luck (15 minutes), Double Cash (15 minutes)",
+     "baru": true,
+     "s": "ba09031a8a",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "Void Throw, Double Luck (15 minutes), Double Cash (15 minutes)",
+      "resmi": []
+     }
+    },
+    {
+     "code": "PARTY",
+     "reward": "2 Void Throws, Double Power (30 minutes)",
+     "baru": true,
+     "s": "71913d01ef",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "2 Void Throws, Double Power (30 minutes)",
+      "resmi": []
+     }
+    },
+    {
+     "code": "POTIONS",
+     "reward": "Double Luck (15 minutes), Double Cash (15 minutes)",
+     "baru": true,
+     "s": "019e3d540e",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "Double Luck (15 minutes), Double Cash (15 minutes)",
+      "resmi": []
+     }
+    },
+    {
+     "code": "REALM",
+     "reward": "2 Void Throws, Double Luck (15 minutes), Double Power (15 minutes), Double Cash (15 minutes)",
+     "resmi": true,
+     "s": "b952b8d404",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "2 Void Throws, Double Luck (15 minutes), Double Power (15 minutes), Double Cash (15 minutes)",
+      "resmi": [
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "🎁 NEW CODES: REALM & UPDATE6\n\n🌌 THE CORRUPTION UPDATE — REALM II IS LIVE!\n\n🥚 Welcome to Spear and Hatch!\n\n🎯 Master your throws and hatch legendary creatures!\n💪 Train to gain Power and unlock new worlds!\n🔱 Collect powerful spears for MORE LUCK!\n💰 Earn money, even while OFF…"
+       }
+      ]
+     }
+    },
+    {
+     "code": "UPDATE6",
+     "reward": "Void Throw, Double Luck (15 minutes), Double Cash (15 minutes)",
+     "resmi": true,
+     "s": "9b6ca57412",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "Void Throw, Double Luck (15 minutes), Double Cash (15 minutes)",
+      "resmi": [
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "🎁 NEW CODES: REALM & UPDATE6\n\n🌌 THE CORRUPTION UPDATE — REALM II IS LIVE!\n\n🥚 Welcome to Spear and Hatch!\n\n🎯 Master your throws and hatch legendary creatures!\n💪 Train to gain Power and unlock new worlds!\n🔱 Collect powerful spears for MORE LUCK!\n💰 Earn money, even while OFFLINE!\n🌍 E…"
+       }
+      ]
+     }
+    },
+    {
+     "code": "ASCEND",
+     "reward": "Double Luck (15 minutes), Double Cash (15 minutes)",
+     "s": "2ef2f0f39a",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "Double Luck (15 minutes), Double Cash (15 minutes)",
+      "resmi": []
+     }
+    }
+   ],
+   "titip": [
+    {
+     "game": "spear-and-hatch",
+     "gameName": "Spear and Hatch",
+     "source": "RoCodes.gg",
+     "sources": [
+      "RoCodes.gg"
+     ],
+     "sourceUrls": {
+      "RoCodes.gg": "https://rocodes.gg/codes/spear-and-hatch"
+     },
+     "code": "UPDATE6.7",
+     "reward": "Void Throw, Double Luck (15 minutes), Double Cash (15 minutes), Double Power (15 minutes)",
+     "date": "2026-12-30T17:40:06.763Z",
+     "endsAt": null,
+     "verified": true,
+     "firstSeenAt": "2026-12-30T18:01:46.136Z",
+     "fetchedAt": "2026-12-30T18:01:46.136Z"
+    },
+    {
+     "game": "spear-and-hatch",
+     "gameName": "Spear and Hatch",
+     "source": "RoCodes.gg",
+     "sources": [
+      "RoCodes.gg"
+     ],
+     "sourceUrls": {
+      "RoCodes.gg": "https://rocodes.gg/codes/spear-and-hatch"
+     },
+     "code": "UPDATE6.5",
+     "reward": "Void Throw, Double Luck (15 minutes), Double Cash (15 minutes)",
+     "date": "2026-12-30T17:40:06.915Z",
+     "endsAt": null,
+     "verified": true,
+     "firstSeenAt": "2026-12-30T18:01:46.136Z",
+     "fetchedAt": "2026-12-30T18:01:46.136Z"
+    },
+    {
+     "game": "spear-and-hatch",
+     "gameName": "Spear and Hatch",
+     "source": "RoCodes.gg",
+     "sources": [
+      "RoCodes.gg"
+     ],
+     "sourceUrls": {
+      "RoCodes.gg": "https://rocodes.gg/codes/spear-and-hatch"
+     },
+     "code": "UPDATE5",
+     "reward": "Void Throw, Double Luck (15 minutes), Double Cash (15 minutes)",
+     "date": "2026-12-30T17:40:06.354Z",
+     "endsAt": null,
+     "verified": true,
+     "firstSeenAt": "2026-12-30T18:01:46.136Z",
+     "fetchedAt": "2026-12-30T18:01:46.136Z"
+    },
+    {
+     "game": "spear-and-hatch",
+     "gameName": "Spear and Hatch",
+     "source": "RoCodes.gg",
+     "sources": [
+      "RoCodes.gg"
+     ],
+     "sourceUrls": {
+      "RoCodes.gg": "https://rocodes.gg/codes/spear-and-hatch"
+     },
+     "code": "POTIONS",
+     "reward": "Double Luck (15 minutes), Double Cash (15 minutes)",
+     "date": "2026-12-30T17:40:05.880Z",
+     "endsAt": null,
+     "verified": true,
+     "firstSeenAt": "2026-12-30T18:01:46.136Z",
+     "fetchedAt": "2026-12-30T18:01:46.136Z"
+    },
+    {
+     "game": "spear-and-hatch",
+     "gameName": "Spear and Hatch",
+     "source": "RoCodes.gg",
+     "sources": [
+      "RoCodes.gg"
+     ],
+     "sourceUrls": {
+      "RoCodes.gg": "https://rocodes.gg/codes/spear-and-hatch"
+     },
+     "code": "PARTY",
+     "reward": "2 Void Throws, Double Power (30 minutes)",
+     "date": "2026-12-30T17:40:06.201Z",
+     "endsAt": null,
+     "verified": true,
+     "firstSeenAt": "2026-12-30T18:01:46.136Z",
+     "fetchedAt": "2026-12-30T18:01:46.136Z"
+    }
+   ]
+  },
+  "roblox:ride-storm": {
+   "nama": "Ride Storm",
+   "slug": "ride-storm",
+   "pemain": 6780,
+   "jenis": "baru",
+   "sejak": "2026-12-30T18:15:29.926Z",
+   "kode": [
+    {
+     "code": "NEWYEAR27",
+     "reward": null,
+     "baru": true,
+     "s": "589dcdeac1",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "resmi": []
+     }
+    },
+    {
+     "code": "CHRISTMAS",
+     "reward": null,
+     "baru": true,
+     "s": "65d9527232",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "resmi": []
+     }
+    },
+    {
+     "code": "MINIUPDATE",
+     "reward": null,
+     "s": "544cbe2ea4",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "resmi": []
+     }
+    },
+    {
+     "code": "110KLIKES",
+     "reward": "10000 Cash",
+     "s": "38ad84b0d1",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "10000 Cash",
+      "resmi": []
+     }
+    }
+   ],
+   "titip": [
+    {
+     "code": "NEWYEAR27",
+     "reward": "",
+     "denSejak": "2026-12-30T13:55:39.243Z",
+     "firstSeenAt": "2026-12-30T18:01:46.136Z",
+     "date": "2026-12-30T13:55:39.243Z"
+    },
+    {
+     "code": "CHRISTMAS",
+     "reward": "",
+     "denSejak": "2026-12-30T13:55:39.243Z",
+     "firstSeenAt": "2026-12-30T18:01:46.136Z",
+     "date": "2026-12-30T13:55:39.243Z"
+    }
+   ]
+  },
   "roblox:doomsday-defense": {
    "nama": "Doomsday Defense",
    "slug": "doomsday-defense",
-   "pemain": 6409,
+   "pemain": 6288,
    "jenis": "baru",
    "sejak": "2026-12-30T17:38:45.186Z",
    "kode": [
@@ -452,6 +738,60 @@
      "sejak": "2026-12-30T17:27:44.287Z",
      "resmi": true,
      "date": "2026-12-30T17:27:44.287Z"
+    }
+   ]
+  },
+  "roblox:survive-purge-night": {
+   "nama": "Survive Purge Night",
+   "slug": "survive-purge-night",
+   "pemain": 2408,
+   "jenis": "susulan",
+   "sejak": "2026-12-30T18:15:29.926Z",
+   "kode": [
+    {
+     "code": "PURGENIGHT",
+     "reward": null,
+     "resmi": true,
+     "s": "5c57288e6b",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "…loses in. Stay inside the safe area!\n\n🎮 FEATURES\n🔫 Pistols, SMGs, rifles, shotguns & snipers\n🗡️ Melee with block & parry\n🤝 Team up, revive downed allies\n📦 Rare cases & supply drops\n🚪 Lock, kick & break doors\n🎨 Gun skin crates + avatar creator\n\n📦 Codes\nPURGENIGHT\t\nBETRAY\t\nNEWYEAR2027\n\n⌨️ CONTROLS\nWASD - Move | Shift - Sprint\nC - Crouch / Slide | Ctrl - Shift Lock\nE - Interact / Search | G - Lock Door\nK - Kick Door | T - Allies\n1-9 - Hotbar\n📱 Full mobile support!\n\n💡 TIPS\n✅ Loot fast during the day\n✅ Lock doors to slo…"
+       }
+      ]
+     }
+    },
+    {
+     "code": "BETRAY",
+     "reward": null,
+     "resmi": true,
+     "s": "e8b44aca46",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "…ay inside the safe area!\n\n🎮 FEATURES\n🔫 Pistols, SMGs, rifles, shotguns & snipers\n🗡️ Melee with block & parry\n🤝 Team up, revive downed allies\n📦 Rare cases & supply drops\n🚪 Lock, kick & break doors\n🎨 Gun skin crates + avatar creator\n\n📦 Codes\nPURGENIGHT\t\nBETRAY\t\nNEWYEAR2027\n\n⌨️ CONTROLS\nWASD - Move | Shift - Sprint\nC - Crouch / Slide | Ctrl - Shift Lock\nE - Interact / Search | G - Lock Door\nK - Kick Door | T - Allies\n1-9 - Hotbar\n📱 Full mobile support!\n\n💡 TIPS\n✅ Loot fast during the day\n✅ Lock doors to slow enemie…"
+       }
+      ]
+     }
+    },
+    {
+     "code": "NEWYEAR2027",
+     "reward": null,
+     "resmi": true,
+     "s": "bf8a4d012e",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "…e the safe area!\n\n🎮 FEATURES\n🔫 Pistols, SMGs, rifles, shotguns & snipers\n🗡️ Melee with block & parry\n🤝 Team up, revive downed allies\n📦 Rare cases & supply drops\n🚪 Lock, kick & break doors\n🎨 Gun skin crates + avatar creator\n\n📦 Codes\nPURGENIGHT\t\nBETRAY\t\nNEWYEAR2027\n\n⌨️ CONTROLS\nWASD - Move | Shift - Sprint\nC - Crouch / Slide | Ctrl - Shift Lock\nE - Interact / Search | G - Lock Door\nK - Kick Door | T - Allies\n1-9 - Hotbar\n📱 Full mobile support!\n\n💡 TIPS\n✅ Loot fast during the day\n✅ Lock doors to slow enemies\n✅ Heal befo…"
+       }
+      ]
+     }
     }
    ]
   }

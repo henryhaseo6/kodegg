@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T17:38:25.976Z",
+ "updatedAt": "2026-12-30T18:15:21.487Z",
  "v": 1,
  "jadwal": {
   "1-avengers-evolution": [
@@ -414,6 +414,20 @@
     "judul": "Cops vs Robbers",
     "mulai": "2027-01-09T16:00:32.871Z",
     "akhir": "2027-01-16T16:00:32.871Z"
+   }
+  ],
+  "army-commander-tycoon": [
+   {
+    "id": "7971141040996483736",
+    "judul": "New Year's Blast",
+    "mulai": "2026-12-31T14:55:12.504Z",
+    "akhir": "2026-12-31T15:15:12.504Z"
+   },
+   {
+    "id": "6763420701495001707",
+    "judul": "INVASION FROM ABOVE II",
+    "mulai": "2027-01-09T14:55:12.504Z",
+    "akhir": "2027-01-09T15:35:12.504Z"
    }
   ],
   "asylum-life": [
@@ -1162,14 +1176,6 @@
     "akhir": "2027-01-02T18:00:50.188Z"
    }
   ],
-  "drop-an-egg-to-the-core": [
-   {
-    "id": "485926245652103766",
-    "judul": "MAJOR UPDATE + NEW ZONES",
-    "mulai": "2026-12-30T18:00:38.270Z",
-    "akhir": "2027-01-03T09:00:38.270Z"
-   }
-  ],
   "dubai-rp": [
    {
     "id": "4402970121541386837",
@@ -1424,6 +1430,14 @@
     "judul": "New Year's Event",
     "mulai": "2027-01-01T13:00:18.799Z",
     "akhir": "2027-01-08T18:00:18.799Z"
+   }
+  ],
+  "get-tall-and-fall": [
+   {
+    "id": "6345382064686236281",
+    "judul": "SECRET UPDATE",
+    "mulai": "2026-12-31T15:00:44.931Z",
+    "akhir": "2027-01-04T12:15:44.931Z"
    }
   ],
   "ghoul-re": [
@@ -2668,14 +2682,6 @@
     "akhir": "2027-01-09T12:17:38.206Z"
    }
   ],
-  "steal-the-show": [
-   {
-    "id": "5212971353323471471",
-    "judul": "Filters, Stages + Effects",
-    "mulai": "2026-12-30T18:00:36.902Z",
-    "akhir": "2027-01-17T18:00:36.902Z"
-   }
-  ],
   "steal-with-spider-arms": [
    {
     "id": "4443737830050628235",
@@ -3103,12 +3109,6 @@
    }
   ],
   "1-gun-forge": [
-   {
-    "id": "2039113398077227789",
-    "judul": "ADMIN ABUSE!",
-    "mulai": "2026-12-30T17:00:00.000Z",
-    "akhir": "2026-12-30T18:00:00.000Z"
-   },
    {
     "id": "5918630225522066007",
     "judul": "HUGE CHRISTMAS UPDATE!",
@@ -4136,12 +4136,6 @@
   ],
   "club-roblox": [
    {
-    "id": "2318451912831271531",
-    "judul": "2x Build Limit",
-    "mulai": "2026-12-16T18:15:45.931Z",
-    "akhir": "2026-12-30T18:00:00.000Z"
-   },
-   {
     "id": "2439427491499213410",
     "judul": "Cosy Christmas Pack",
     "mulai": "2026-12-07T09:00:00.000Z",
@@ -4582,6 +4576,12 @@
     "judul": "UPDATE",
     "mulai": "2026-12-27T18:00:26.694Z",
     "akhir": "2026-12-31T09:00:26.694Z"
+   },
+   {
+    "id": "485926245652103766",
+    "judul": "MAJOR UPDATE + NEW ZONES",
+    "mulai": "2026-12-30T18:00:38.270Z",
+    "akhir": "2027-01-03T09:00:38.270Z"
    }
   ],
   "dubai-rp": [
@@ -4958,14 +4958,6 @@
     "judul": "Christmas Update",
     "mulai": "2026-12-01T16:30:04.448Z",
     "akhir": "2027-01-06T22:59:04.448Z"
-   }
-  ],
-  "get-tall-and-fall": [
-   {
-    "id": "6345382064686236281",
-    "judul": "SECRET UPDATE",
-    "mulai": "2026-12-30T15:00:44.931Z",
-    "akhir": "2027-01-04T12:15:44.931Z"
    }
   ],
   "ghost-driver": [
@@ -6218,14 +6210,6 @@
     "akhir": "2027-01-08T21:55:52.749Z"
    }
   ],
-  "pull-a-lucky-fish": [
-   {
-    "id": "3787077611816092427",
-    "judul": "NEW YEAR'S UPDATE",
-    "mulai": "2026-12-30T17:00:23.818Z",
-    "akhir": "2026-12-30T18:00:23.818Z"
-   }
-  ],
   "pull-a-seed": [
    {
     "id": "6417350496299909778",
@@ -6280,16 +6264,22 @@
   ],
   "ragdoll-fight-club": [
    {
-    "id": "7762543372880970361",
-    "judul": "Season 1: Fight for Gold",
-    "mulai": "2026-12-01T13:19:27.663Z",
-    "akhir": "2027-01-01T00:00:27.663Z"
+    "id": "807680337539891847",
+    "judul": "New Year 2027",
+    "mulai": "2026-12-30T08:30:23.434Z",
+    "akhir": "2027-01-08T00:00:23.434Z"
    },
    {
     "id": "8854771155066815051",
     "judul": "Winter Update",
     "mulai": "2026-12-11T17:00:46.483Z",
     "akhir": "2027-01-10T16:59:46.483Z"
+   },
+   {
+    "id": "7762543372880970361",
+    "judul": "Season 1: Fight for Gold",
+    "mulai": "2026-12-01T13:19:27.663Z",
+    "akhir": "2027-01-11T00:00:27.663Z"
    }
   ],
   "ragdoll-prison": [
@@ -6586,12 +6576,6 @@
   ],
   "roll-knights-to-fight": [
    {
-    "id": "1756365419870028432",
-    "judul": "KNIGHT NIGHT!",
-    "mulai": "2026-12-30T17:00:23.047Z",
-    "akhir": "2026-12-30T18:00:23.047Z"
-   },
-   {
     "id": "7292236964569416308",
     "judul": "CHRISTMAS!",
     "mulai": "2026-12-25T16:45:04.378Z",
@@ -6880,14 +6864,6 @@
     "akhir": "2027-01-08T23:00:19.517Z"
    }
   ],
-  "sorcerer-tower-defense": [
-   {
-    "id": "8163434431774851723",
-    "judul": "Christmas Update!",
-    "mulai": "2026-12-23T16:00:20.316Z",
-    "akhir": "2026-12-30T18:00:20.316Z"
-   }
-  ],
   "southwest-florida": [
    {
     "id": "5574218918310052458",
@@ -6976,6 +6952,14 @@
     "judul": "Giant Tree",
     "mulai": "2026-12-25T17:00:47.061Z",
     "akhir": "2026-12-31T17:00:47.061Z"
+   }
+  ],
+  "steal-the-show": [
+   {
+    "id": "5212971353323471471",
+    "judul": "Filters, Stages + Effects",
+    "mulai": "2026-12-30T18:00:36.902Z",
+    "akhir": "2027-01-17T18:00:36.902Z"
    }
   ],
   "steal-with-spider-arms": [
@@ -7360,14 +7344,6 @@
     "judul": "Merry Christmas!",
     "mulai": "2026-12-19T00:00:27.036Z",
     "akhir": "2027-01-01T21:43:27.036Z"
-   }
-  ],
-  "tukang-parkir-simulator": [
-   {
-    "id": "5999453152663962187",
-    "judul": "RACE WORLD",
-    "mulai": "2026-12-29T16:25:56.719Z",
-    "akhir": "2026-12-30T18:00:56.719Z"
    }
   ],
   "turbo-soccer": [
