@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T17:07:12.095Z",
+ "updatedAt": "2026-12-30T17:38:25.983Z",
  "v": 1,
  "versi": 1,
  "temuan": [
@@ -32,38 +32,6 @@
      "jenis": "berubah",
      "kutipan": "Currently in beta testing.",
      "alasan": "Catatan menulis rilis akhir Oktober 2026, tapi pesan ini bilang masih beta dan rilisnya dalam sebulan ke depan."
-    }
-   ]
-  },
-  {
-   "id": "1587871261457915944",
-   "game": "volleyballlegends",
-   "waktu": "2026-12-30T16:30:24.802Z",
-   "url": "https://discord.com/channels/1328110081136398427/1328110082226913470/1587870484878458992",
-   "poin": [
-    {
-     "no": "angka8.18",
-     "bagian": "Kapan tiap style terakhir kembali",
-     "teks": "KIJO: 24 Oktober sampai 7 November 2026. Sebelumnya 20 Juni 2026.",
-     "jenis": "berubah",
-     "kutipan": "KIJO has returned for 24 hours only!",
-     "alasan": "Catatan menulis KIJO terakhir kembali 24 Oktober sampai 7 November 2026, tapi sekarang KIJO kembali lagi selama 24 jam."
-    }
-   ]
-  },
-  {
-   "id": "1587870591246312988",
-   "game": "volleyballlegends",
-   "waktu": "2026-12-30T16:30:50.162Z",
-   "url": "https://www.roblox.com/events/8976895782726795826",
-   "poin": [
-    {
-     "no": "angka8.18",
-     "bagian": "Kapan tiap style terakhir kembali",
-     "teks": "KIJO: 24 Oktober sampai 7 November 2026. Sebelumnya 20 Juni 2026.",
-     "jenis": "berubah",
-     "kutipan": "KIJO is back for 24 HOURS ONLY.",
-     "alasan": "Catatan menulis KIJO terakhir kembali 24 Oktober sampai 7 November 2026, tapi sekarang KIJO kembali lagi selama 24 jam."
     }
    ]
   }
@@ -1050,6 +1018,10 @@
   "1587871601578213468": "aea6f13d714e",
   "1587871328394944614": "74eb45df4edc",
   "1587871261457915944": "1a127d3852c8",
-  "1587870591246312988": "6d393dd3db40"
+  "1587870591246312988": "6d393dd3db40",
+  "1587884313393889582": "58eced786636",
+  "1587884348986757121": "04febc771c4a",
+  "1587885102095147139": "ddd65108dae5",
+  "1587885023787360318": "48a454895e18"
  }
 }

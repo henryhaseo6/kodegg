@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T17:01:39.969Z",
+  "updatedAt": "2026-12-30T17:33:08.714Z",
   "counts": {
     "active": 105,
     "archived": 200
@@ -214,22 +214,6 @@
       "publishedAt": "2026-12-29T04:05:08.000Z"
     },
     {
-      "game": "gi",
-      "gameName": "Genshin Impact",
-      "title": {
-        "en": "\"The Wind's Refrain, the Flower's Name\" Event: Take Part to Obtain the Event-Exclusive Weapon \"Blazing Lionfang\" (Claymore)",
-        "id": "Event \"Senandung Angin dan Nama Bunga \": Ikuti dan Dapatkan Senjata Eksklusif Event, Blazing Lionfang (Claymore)"
-      },
-      "excerpt": {
-        "en": "〓Event Rewards〓 〓Event Duration〓 〓Eligibility〓 Adventure Rank 20 or above Complete Archon Quest Prologue: Act III \"Song of the Dragon and Freedom\" ※ Complete the Archon Quest Chapt",
-        "id": "〓 Hadiah Event 〓 〓 Waktu Event 〓 〓 Syarat Partisipasi 〓 Rank Adventure Lv. 20 ke atas Telah menyelesaikan Quest Archon Prolog: Bag. III \"Lagu Naga dan Kebebasan\" ※ Selesaikan Quest"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/25/8ade88efb017b5cdf1ed4ec78af4aba7_5416471410696703039.jpg",
-      "url": "https://www.hoyolab.com/article/47979385",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-29T04:00:07.000Z"
-    },
-    {
       "game": "hsr",
       "gameName": "Honkai: Star Rail",
       "title": {
@@ -242,6 +226,22 @@
       },
       "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/28/eec263684f938e3922b5544f2fca5437_4116608337556180415.jpg",
       "url": "https://www.hoyolab.com/article/47979386",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-29T04:00:07.000Z"
+    },
+    {
+      "game": "gi",
+      "gameName": "Genshin Impact",
+      "title": {
+        "en": "\"The Wind's Refrain, the Flower's Name\" Event: Take Part to Obtain the Event-Exclusive Weapon \"Blazing Lionfang\" (Claymore)",
+        "id": "Event \"Senandung Angin dan Nama Bunga \": Ikuti dan Dapatkan Senjata Eksklusif Event, Blazing Lionfang (Claymore)"
+      },
+      "excerpt": {
+        "en": "〓Event Rewards〓 〓Event Duration〓 〓Eligibility〓 Adventure Rank 20 or above Complete Archon Quest Prologue: Act III \"Song of the Dragon and Freedom\" ※ Complete the Archon Quest Chapt",
+        "id": "〓 Hadiah Event 〓 〓 Waktu Event 〓 〓 Syarat Partisipasi 〓 Rank Adventure Lv. 20 ke atas Telah menyelesaikan Quest Archon Prolog: Bag. III \"Lagu Naga dan Kebebasan\" ※ Selesaikan Quest"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/25/8ade88efb017b5cdf1ed4ec78af4aba7_5416471410696703039.jpg",
+      "url": "https://www.hoyolab.com/article/47979385",
       "source": "HoYoLAB",
       "publishedAt": "2026-12-29T04:00:07.000Z"
     },
@@ -390,22 +390,6 @@
       "publishedAt": "2026-12-27T10:30:06.000Z"
     },
     {
-      "game": "gi",
-      "gameName": "Genshin Impact",
-      "title": {
-        "en": "\"Winter Funfair Frolic\" Is Coming Soon!",
-        "id": "\"Winter Funfair Frolic\" Is Coming Soon!"
-      },
-      "excerpt": {
-        "en": "Hello Travelers, the \"Winter Funfair Frolic\" event will be available on December 28~ Complete Warm Winter Missions to obtain the exclusive \"Angry Stomp\" action, winter-themed bubbl",
-        "id": "Hello Travelers, the \"Winter Funfair Frolic\" event will be available on December 28~ Complete Warm Winter Missions to obtain the exclusive \"Angry Stomp\" action, winter-themed bubbl"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/25/ac91d9d6859d1203af780011c8d9d782_4076892111565900621.jpg",
-      "url": "https://www.hoyolab.com/article/47961980",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-27T10:00:04.000Z"
-    },
-    {
       "game": "zzz",
       "gameName": "Zenless Zone Zero",
       "title": {
@@ -418,6 +402,22 @@
       },
       "image": "https://vod-static.hoyolab.com/4/2026-12-27/transcoded/142136412339606638592_captions.0000000.jpg",
       "url": "https://www.hoyolab.com/article/47961979",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-27T10:00:04.000Z"
+    },
+    {
+      "game": "gi",
+      "gameName": "Genshin Impact",
+      "title": {
+        "en": "\"Winter Funfair Frolic\" Is Coming Soon!",
+        "id": "\"Winter Funfair Frolic\" Is Coming Soon!"
+      },
+      "excerpt": {
+        "en": "Hello Travelers, the \"Winter Funfair Frolic\" event will be available on December 28~ Complete Warm Winter Missions to obtain the exclusive \"Angry Stomp\" action, winter-themed bubbl",
+        "id": "Hello Travelers, the \"Winter Funfair Frolic\" event will be available on December 28~ Complete Warm Winter Missions to obtain the exclusive \"Angry Stomp\" action, winter-themed bubbl"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/25/ac91d9d6859d1203af780011c8d9d782_4076892111565900621.jpg",
+      "url": "https://www.hoyolab.com/article/47961980",
       "source": "HoYoLAB",
       "publishedAt": "2026-12-27T10:00:04.000Z"
     },

@@ -120709,5 +120709,67 @@
    "pertama": 1798639571011,
    "terakhir": "2026-12-30"
   }
+ },
+ "grow-an-apartment": {
+  "apartment": {
+   "tulis": "apartment",
+   "pertama": 1798652256535,
+   "terakhir": "2026-12-30"
+  },
+  "shack": {
+   "tulis": "shack",
+   "pertama": 1798652256535,
+   "terakhir": "2026-12-30"
+  },
+  "tenants": {
+   "tulis": "Tenants",
+   "pertama": 1798652256535,
+   "terakhir": "2026-12-30"
+  },
+  "knocking": {
+   "tulis": "knocking",
+   "pertama": 1798652256535,
+   "terakhir": "2026-12-30"
+  },
+  "rent": {
+   "tulis": "rent",
+   "pertama": 1798652256535,
+   "terakhir": "2026-12-30"
+  },
+  "restocks": {
+   "tulis": "restocks",
+   "pertama": 1798652256535,
+   "terakhir": "2026-12-30"
+  },
+  "builders": {
+   "tulis": "builders",
+   "pertama": 1798652256535,
+   "terakhir": "2026-12-30"
+  },
+  "bathrooms": {
+   "tulis": "bathrooms",
+   "pertama": 1798652256535,
+   "terakhir": "2026-12-30"
+  },
+  "raccoon": {
+   "tulis": "raccoon",
+   "pertama": 1798652256535,
+   "terakhir": "2026-12-30"
+  },
+  "steals": {
+   "tulis": "steals",
+   "pertama": 1798652256535,
+   "terakhir": "2026-12-30"
+  },
+  "messes": {
+   "tulis": "messes",
+   "pertama": 1798652256535,
+   "terakhir": "2026-12-30"
+  },
+  "managers": {
+   "tulis": "managers",
+   "pertama": 1798652256535,
+   "terakhir": "2026-12-30"
+  }
  }
 }

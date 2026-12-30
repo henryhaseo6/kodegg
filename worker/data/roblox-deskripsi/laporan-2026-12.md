@@ -8177,3 +8177,27 @@ Versi 2026-12-30 16:01 UTC · berubah +2/−2 baris
 Kode: tidak ada
 Catatan AI: 'New code coming at 150K Likes' adalah target like, bukan kode; tidak ada kode yang diumumkan.
 
+## 2026-12-30 17:38 UTC — API (claude-haiku-5-5)
+Dibaca 3 deskripsi · 4 kode · 3 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **PURGENIGHT** · survive-purge-night — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **BETRAY** · survive-purge-night — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **NEWYEAR2027** · survive-purge-night — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### Dream Car Collection · 2501 pemain · [deskripsi](https://www.roblox.com/games/76841016201110/)
+Versi 2026-12-30 17:33 UTC · berubah +1/−1 baris
+  + `🔥UPDATE 12 -> 10 NEW CARS + CRATE!`
+  − `🔥10 NEW CARS + CRATE!`
+Kode:
+- **LARP** — hadiah: a luck boost — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+
+### survive-purge-night · 0 pemain
+Versi 2026-12-30 17:33 UTC · game baru dipantau / potret pertama
+Kode:
+- BARU · **PURGENIGHT** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **BETRAY** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **NEWYEAR2027** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+**Tanpa kode & tanpa catatan (1):** Grow an Apartment (game baru dipantau / potret pertama)
+

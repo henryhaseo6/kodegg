@@ -1,88 +1,457 @@
 {
  "v": 1,
  "game": {
-  "mobile:gi": {
-   "nama": "Genshin Impact",
-   "slug": "genshin-impact",
-   "pemain": 0,
+  "roblox:volleyballlegends": {
+   "nama": "Volleyball Legends",
+   "slug": "volleyball-legends",
+   "pemain": 168037,
    "jenis": "baru",
-   "sejak": "2026-12-30T17:07:42.061Z",
+   "sejak": "2026-12-30T17:38:45.186Z",
    "kode": [
     {
-     "code": "QDXMSYFHENDJ",
-     "reward": "Primogem ×60 · Adventurer's Experience ×5",
+     "code": "SHINY_ROCKS",
+     "reward": "100 Gems",
+     "endsAt": "2026-12-31T04:55:00.000Z",
      "baru": true,
-     "s": "8f0385664d",
+     "resmi": true,
+     "s": "0a2d3d8fdd",
      "bukti": {
-      "sumber": [
-       "ennead.cc"
-      ],
-      "hadiahSumber": "Primogem ×60 · Adventurer's Experience ×5",
-      "resmi": []
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "Volleyball Legends #codes",
+        "waktu": "2026-12-30T17:22:11.948Z",
+        "url": "https://discord.com/channels/1328110081136398427/1330373891402764338/1587883517193224448",
+        "teks": "# TEMPORARY CODES\n\nHURRY_BEFORE_ITS_GONE = 67 Yen (Expires <t:1861724220:R> ???)\nSHINY_ROCKS = 100 Gems (Expires <t:1798692900:R>)\nEVEN_SHINIER_ROCKS = 200 Gems (Expires <t:1798694460:R>)\nSHINY_SOCKS = Coal (Expires <t:1798694040:R>)\nTHIS_ONE_ISNT_COAL = 100 Gems (Expires <t:1798696140:R>)"
+       },
+       {
+        "asal": "Volleyball Legends #sub-announcements",
+        "waktu": "2026-12-30T16:55:51.965Z",
+        "url": "https://discord.com/channels/1328110081136398427/1358889836098093180/1587876890264477839",
+        "teks": "while its working, have some shiny rocks\n```\nSHINY_ROCKS\n```\nEXPIRES <t:1798692900:R>"
+       }
+      ]
      }
     },
     {
-     "code": "IVYYO2VAPJW4",
-     "reward": "Primogem ×60 · Adventurer's Experience ×5",
-     "s": "7d28bd61b3",
+     "code": "EVEN_SHINIER_ROCKS",
+     "reward": "200 Gems",
+     "endsAt": "2026-12-31T05:21:00.000Z",
+     "baru": true,
+     "resmi": true,
+     "s": "9ecf8e7bd2",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "Volleyball Legends #codes",
+        "waktu": "2026-12-30T17:22:11.948Z",
+        "url": "https://discord.com/channels/1328110081136398427/1330373891402764338/1587883517193224448",
+        "teks": "# TEMPORARY CODES\n\nHURRY_BEFORE_ITS_GONE = 67 Yen (Expires <t:1861724220:R> ???)\nSHINY_ROCKS = 100 Gems (Expires <t:1798692900:R>)\nEVEN_SHINIER_ROCKS = 200 Gems (Expires <t:1798694460:R>)\nSHINY_SOCKS = Coal (Expires <t:1798694040:R>)\nTHIS_ONE_ISNT_COAL = 100 Gems (Expires <t:1798696140:R>)"
+       },
+       {
+        "asal": "Volleyball Legends #sub-announcements",
+        "waktu": "2026-12-30T17:02:48.954Z",
+        "url": "https://discord.com/channels/1328110081136398427/1358889836098093180/1587878639242969129",
+        "teks": "ok those rocks weren't shiny enough\n```\nEVEN_SHINIER_ROCKS\n```\nEXPIRES <t:1798694460:R>"
+       }
+      ]
+     }
+    },
+    {
+     "code": "THIS_ONE_ISNT_COAL",
+     "reward": "100 Gems",
+     "endsAt": "2026-12-31T05:49:00.000Z",
+     "baru": true,
+     "resmi": true,
+     "s": "6a5ecd89bc",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "Volleyball Legends #codes",
+        "waktu": "2026-12-30T17:22:11.948Z",
+        "url": "https://discord.com/channels/1328110081136398427/1330373891402764338/1587883517193224448",
+        "teks": "# TEMPORARY CODES\n\nHURRY_BEFORE_ITS_GONE = 67 Yen (Expires <t:1861724220:R> ???)\nSHINY_ROCKS = 100 Gems (Expires <t:1798692900:R>)\nEVEN_SHINIER_ROCKS = 200 Gems (Expires <t:1798694460:R>)\nSHINY_SOCKS = Coal (Expires <t:1798694040:R>)\nTHIS_ONE_ISNT_COAL = 100 Gems (Expires <t:1798696140:R>)"
+       },
+       {
+        "asal": "Volleyball Legends #sub-announcements",
+        "waktu": "2026-12-30T17:21:17.766Z",
+        "url": "https://discord.com/channels/1328110081136398427/1358889836098093180/1587883289937707091",
+        "teks": "trust me\n```\nTHIS_ONE_ISNT_COAL\n```\nEXPIRES <t:1798696140:R>"
+       }
+      ]
+     }
+    },
+    {
+     "code": "SHINY_SOCKS",
+     "reward": "Coal",
+     "endsAt": "2026-12-31T05:14:00.000Z",
+     "baru": true,
+     "resmi": true,
+     "s": "dffc8bd6f5",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "Volleyball Legends #codes",
+        "waktu": "2026-12-30T17:22:11.948Z",
+        "url": "https://discord.com/channels/1328110081136398427/1330373891402764338/1587883517193224448",
+        "teks": "# TEMPORARY CODES\n\nHURRY_BEFORE_ITS_GONE = 67 Yen (Expires <t:1861724220:R> ???)\nSHINY_ROCKS = 100 Gems (Expires <t:1798692900:R>)\nEVEN_SHINIER_ROCKS = 200 Gems (Expires <t:1798694460:R>)\nSHINY_SOCKS = Coal (Expires <t:1798694040:R>)\nTHIS_ONE_ISNT_COAL = 100 Gems (Expires <t:1798696140:R>)"
+       },
+       {
+        "asal": "Volleyball Legends #sub-announcements",
+        "waktu": "2026-12-30T17:14:17.971Z",
+        "url": "https://discord.com/channels/1328110081136398427/1358889836098093180/1587881529189867541",
+        "teks": "typo in that other code, fixed it \n```\nSHINY_SOCKS\n```\nEXPIRES <t:1798694040:R>"
+       }
+      ]
+     }
+    },
+    {
+     "code": "DAILY_RETURNS",
+     "reward": "5 Lucky Style Spins",
+     "endsAt": "2027-01-02T16:30:00Z",
+     "resmi": true,
+     "s": "b603096ee5",
      "putusan": "ok"
     },
     {
-     "code": "Tsaritsa",
-     "reward": "Primogem ×30 · Mora ×20000 · Hero's Wit ×2",
-     "s": "f45de756bb",
-     "putusan": "ok"
+     "code": "ENCHO_IS_BACK",
+     "reward": "5 Lucky Style Spins",
+     "endsAt": "2027-01-02T16:30:00Z",
+     "resmi": true,
+     "s": "6723c874ad",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "5 Lucky Style Spins",
+      "resmi": [
+       {
+        "asal": "Volleyball Legends #codes",
+        "waktu": "2026-12-26T16:29:37.776Z",
+        "url": "https://discord.com/channels/1328110081136398427/1330373891402764338/1586420736174858383",
+        "teks": "# NEW CODES\nDAILY_RETURNS = 5 Lucky Style Spins\nENCHO_IS_BACK = 5 Lucky Style Spins\nBYE_2026 = 5 Lucky Ability Spins\n-# (Lasts until <t:1798907400:F>)"
+       },
+       {
+        "asal": "Volleyball Legends #announcements",
+        "waktu": "2026-12-26T16:29:06.142Z",
+        "url": "https://discord.com/channels/1328110081136398427/1328110082226913470/1586420603492237463",
+        "teks": "…ucky event** is still running non-stop until <t:1798779600:F>\n\n## ANOTHER XMAS PRESENT FOR YOU GUYS!!! 🎁\n**FREE:** 500 Gems -- claim it in game today!\n**QUEST:** Win 10 Ranked Games = **10 Lucky Style Spins**\n\n## NEW CODES\nDAILY_RETURNS = 5 Lucky Style Spins\nENCHO_IS_BACK = 5 Lucky Style Spins\nBYE_2026 = 5 Lucky Ability Spins\n\nThe servers are suffering and so are the Spin Handouts - We're trying to resolve! \nIn the meantime here's a code to make up for it!\n\nSERVERS_ARE_SUFFERING = 5 Lucky spins\n\nExpires <t:1798303500:R>!"
+       }
+      ]
+     }
     },
     {
-     "code": "HappyNewYear",
-     "reward": "Mora ×20000 · Grace of Everwinter ×1 · Hero's Wit ×3 · Order of the Morning ×1 · Hoarfrost Soup ×1 · Iridescent Aria ×1 · \"Energy-Replenishing Meal\" ×1",
-     "endsAt": "2027-01-09T16:00:00.000Z",
-     "s": "b6570c1c90",
-     "putusan": "ok"
-    },
-    {
-     "code": "IVYY41SS212I",
-     "reward": "Primogem ×60 · Adventurer's Experience ×5",
-     "s": "2e4773231c",
-     "putusan": "ok"
-    },
-    {
-     "code": "QIZSPTZEZGVG",
-     "reward": "Primogem ×60 · Adventurer's Experience ×5",
-     "s": "77c29e13f1",
-     "putusan": "ok"
-    },
-    {
-     "code": "IVYY6F3FI6ZM",
-     "reward": "Primogem ×60 · Adventurer's Experience ×5",
-     "s": "7dbc14b25c",
-     "putusan": "ok"
-    },
-    {
-     "code": "ULBBS93Q1I7R",
-     "reward": "Mora ×10000 · Adventurer's Experience ×10 · Fine Enhancement Ore ×5 · Jueyun Chili Chicken ×5 · Stir-Fried Fish Noodles ×5",
-     "s": "2b7bfae98f",
-     "putusan": "ok"
-    },
-    {
-     "code": "AmongSnezhnaya",
-     "reward": "Mora ×20000 · Hero's Wit ×3 · Rimecurrant Ice Cream ×1 · Mint Jelly ×1",
-     "s": "a4efd8a4d8",
-     "putusan": "ok"
-    },
-    {
-     "code": "TsaritsasCallToArms",
-     "reward": "Primogem ×40 · Mora ×20000 · Hero's Wit ×3",
-     "s": "08028a4f8d",
-     "putusan": "ok"
+     "code": "BYE_2026",
+     "reward": "5 Lucky Ability Spins",
+     "endsAt": "2027-01-02T16:30:00Z",
+     "resmi": true,
+     "s": "cdb98e5739",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "5 Lucky Ability Spins",
+      "resmi": [
+       {
+        "asal": "Volleyball Legends #codes",
+        "waktu": "2026-12-26T16:29:37.776Z",
+        "url": "https://discord.com/channels/1328110081136398427/1330373891402764338/1586420736174858383",
+        "teks": "# NEW CODES\nDAILY_RETURNS = 5 Lucky Style Spins\nENCHO_IS_BACK = 5 Lucky Style Spins\nBYE_2026 = 5 Lucky Ability Spins\n-# (Lasts until <t:1798907400:F>)"
+       },
+       {
+        "asal": "Volleyball Legends #announcements",
+        "waktu": "2026-12-26T16:29:06.142Z",
+        "url": "https://discord.com/channels/1328110081136398427/1328110082226913470/1586420603492237463",
+        "teks": "…op until <t:1798779600:F>\n\n## ANOTHER XMAS PRESENT FOR YOU GUYS!!! 🎁\n**FREE:** 500 Gems -- claim it in game today!\n**QUEST:** Win 10 Ranked Games = **10 Lucky Style Spins**\n\n## NEW CODES\nDAILY_RETURNS = 5 Lucky Style Spins\nENCHO_IS_BACK = 5 Lucky Style Spins\nBYE_2026 = 5 Lucky Ability Spins\n\nThe servers are suffering and so are the Spin Handouts - We're trying to resolve! \nIn the meantime here's a code to make up for it!\n\nSERVERS_ARE_SUFFERING = 5 Lucky spins\n\nExpires <t:1798303500:R>!"
+       }
+      ]
+     }
     }
    ],
    "titip": [
     {
-     "code": "QDXMSYFHENDJ",
-     "game": "gi",
-     "gameName": "Genshin Impact",
-     "reward": "Primogem ×60 · Adventurer's Experience ×5"
+     "code": "SHINY_ROCKS",
+     "reward": "100 Gems",
+     "sejak": "2026-12-30T17:22:11.948Z",
+     "endsAt": "2026-12-31T04:55:00.000Z",
+     "resmi": true,
+     "date": "2026-12-30T17:22:11.948Z"
+    },
+    {
+     "code": "EVEN_SHINIER_ROCKS",
+     "reward": "200 Gems",
+     "sejak": "2026-12-30T17:22:11.948Z",
+     "endsAt": "2026-12-31T05:21:00.000Z",
+     "resmi": true,
+     "date": "2026-12-30T17:22:11.948Z"
+    },
+    {
+     "code": "THIS_ONE_ISNT_COAL",
+     "reward": "100 Gems",
+     "sejak": "2026-12-30T17:22:11.948Z",
+     "endsAt": "2026-12-31T05:49:00.000Z",
+     "resmi": true,
+     "date": "2026-12-30T17:22:11.948Z"
+    },
+    {
+     "code": "SHINY_SOCKS",
+     "reward": "Coal",
+     "sejak": "2026-12-30T17:22:11.948Z",
+     "endsAt": "2026-12-31T05:14:00.000Z",
+     "resmi": true,
+     "date": "2026-12-30T17:22:11.948Z"
+    }
+   ]
+  },
+  "roblox:doomsday-defense": {
+   "nama": "Doomsday Defense",
+   "slug": "doomsday-defense",
+   "pemain": 6409,
+   "jenis": "baru",
+   "sejak": "2026-12-30T17:38:45.186Z",
+   "kode": [
+    {
+     "code": "6KCCU",
+     "reward": null,
+     "baru": true,
+     "resmi": true,
+     "s": "5b01458999",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "Doomsday Defense #codes",
+        "waktu": "2026-12-30T17:27:44.287Z",
+        "url": "https://discord.com/channels/1580292175906869372/1580407034581491712/1587884911124156431",
+        "teks": "6KCCU"
+       }
+      ]
+     }
+    },
+    {
+     "code": "4KCCU",
+     "reward": "10 Trait Rerolls + 2,000 Gems",
+     "baru": true,
+     "resmi": true,
+     "s": "8c5dffb205",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "Doomsday Defense #codes",
+        "waktu": "2026-12-30T17:11:16.632Z",
+        "url": "https://discord.com/channels/1580292175906869372/1580407034581491712/1587880768598843433",
+        "teks": "4KCCU \n5KCCU \nSUPERIOR"
+       },
+       {
+        "asal": "Doomsday Defense #annoucements",
+        "waktu": "2026-12-30T17:02:58.057Z",
+        "url": "https://discord.com/channels/1580292175906869372/1580407051983786115/1587878677423849532",
+        "teks": "@everyone Upd is out! \n4KCCU - 10 Trait Rerolls + 2,000 Gems\n5KCCU - 15 Trait Rerolls + 3,000 New Year Coins + 10 Stat Cubes\nSUPERIOR - 10 Trait Rerolls + 5 Curse Tokens + 50 New Year Stamps"
+       }
+      ]
+     }
+    },
+    {
+     "code": "5KCCU",
+     "reward": "15 Trait Rerolls + 3,000 New Year Coins + 10 Stat Cubes",
+     "baru": true,
+     "resmi": true,
+     "s": "13c21536d3",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "Doomsday Defense #codes",
+        "waktu": "2026-12-30T17:11:16.632Z",
+        "url": "https://discord.com/channels/1580292175906869372/1580407034581491712/1587880768598843433",
+        "teks": "4KCCU \n5KCCU \nSUPERIOR"
+       },
+       {
+        "asal": "Doomsday Defense #annoucements",
+        "waktu": "2026-12-30T17:02:58.057Z",
+        "url": "https://discord.com/channels/1580292175906869372/1580407051983786115/1587878677423849532",
+        "teks": "@everyone Upd is out! \n4KCCU - 10 Trait Rerolls + 2,000 Gems\n5KCCU - 15 Trait Rerolls + 3,000 New Year Coins + 10 Stat Cubes\nSUPERIOR - 10 Trait Rerolls + 5 Curse Tokens + 50 New Year Stamps"
+       }
+      ]
+     }
+    },
+    {
+     "code": "SUPERIOR",
+     "reward": "10 Trait Rerolls + 5 Curse Tokens + 50 New Year Stamps",
+     "baru": true,
+     "resmi": true,
+     "s": "0a4f81bd53",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "Doomsday Defense #codes",
+        "waktu": "2026-12-30T17:11:16.632Z",
+        "url": "https://discord.com/channels/1580292175906869372/1580407034581491712/1587880768598843433",
+        "teks": "4KCCU \n5KCCU \nSUPERIOR"
+       },
+       {
+        "asal": "Doomsday Defense #annoucements",
+        "waktu": "2026-12-30T17:02:58.057Z",
+        "url": "https://discord.com/channels/1580292175906869372/1580407051983786115/1587878677423849532",
+        "teks": "@everyone Upd is out! \n4KCCU - 10 Trait Rerolls + 2,000 Gems\n5KCCU - 15 Trait Rerolls + 3,000 New Year Coins + 10 Stat Cubes\nSUPERIOR - 10 Trait Rerolls + 5 Curse Tokens + 50 New Year Stamps"
+       }
+      ]
+     }
+    },
+    {
+     "code": "2kCCU",
+     "reward": "Likely rewards: 15 Trait Rerolls and 5,000 Winter Coins",
+     "resmi": true,
+     "s": "02a8306115",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "Likely rewards: 15 Trait Rerolls and 5,000 Winter Coins",
+      "resmi": [
+       {
+        "asal": "Doomsday Defense #codes (dimasukkan manual)",
+        "waktu": "2026-12-23T23:38:52Z",
+        "url": "https://discord.com/channels/1580292175906869372/1580407034581491712/1585441597812646110",
+        "teks": "2kCCU"
+       }
+      ]
+     }
+    },
+    {
+     "code": "1kCCU",
+     "reward": "Likely rewards: 10 Trait Rerolls and 1,000 Gems",
+     "resmi": true,
+     "s": "df4a748a22",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "Likely rewards: 10 Trait Rerolls and 1,000 Gems",
+      "resmi": [
+       {
+        "asal": "Doomsday Defense #codes (dimasukkan manual)",
+        "waktu": "2026-12-23T17:06:57Z",
+        "url": "https://discord.com/channels/1580292175906869372/1580407034581491712/1585342964798857289",
+        "teks": "1kCCU"
+       }
+      ]
+     }
+    },
+    {
+     "code": "Christmas!",
+     "reward": "Likely rewards: 15 Trait Rerolls, 1,000 Gems and 10,000 Winter Coins",
+     "resmi": true,
+     "s": "a23f3681e6",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "Likely rewards: 15 Trait Rerolls, 1,000 Gems and 10,000 Winter Coins",
+      "resmi": [
+       {
+        "asal": "Doomsday Defense #codes (dimasukkan manual)",
+        "waktu": "2026-12-23T17:00:53Z",
+        "url": "https://discord.com/channels/1580292175906869372/1580407034581491712/1585341439670227198",
+        "teks": "Christmas!\n2x!"
+       }
+      ]
+     }
+    },
+    {
+     "code": "2x!",
+     "reward": "Likely rewards: 10 Trait Rerolls, 5,000 Winter Coins and 10 Stat Cubes",
+     "resmi": true,
+     "s": "88a1ff0a6d",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "Likely rewards: 10 Trait Rerolls, 5,000 Winter Coins and 10 Stat Cubes",
+      "resmi": [
+       {
+        "asal": "Doomsday Defense #codes (dimasukkan manual)",
+        "waktu": "2026-12-23T17:00:53Z",
+        "url": "https://discord.com/channels/1580292175906869372/1580407034581491712/1585341439670227198",
+        "teks": "Christmas!\n2x!"
+       }
+      ]
+     }
+    },
+    {
+     "code": "ChristmasSoon!",
+     "reward": "Likely rewards: 800 Gems and 8 Trait Rerolls",
+     "resmi": true,
+     "s": "d81b2949ee",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "Likely rewards: 800 Gems and 8 Trait Rerolls",
+      "resmi": [
+       {
+        "asal": "Doomsday Defense #codes (dimasukkan manual)",
+        "waktu": "2026-12-20T17:37:12Z",
+        "url": "https://discord.com/channels/1580292175906869372/1580407034581491712/1584263413755027478",
+        "teks": "ChristmasSoon!\nPATCH"
+       }
+      ]
+     }
+    },
+    {
+     "code": "PATCH",
+     "reward": "Likely rewards: 500 Gems",
+     "resmi": true,
+     "s": "f242c67afd",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "Likely rewards: 500 Gems",
+      "resmi": [
+       {
+        "asal": "Doomsday Defense #codes (dimasukkan manual)",
+        "waktu": "2026-12-20T17:37:12Z",
+        "url": "https://discord.com/channels/1580292175906869372/1580407034581491712/1584263413755027478",
+        "teks": "ChristmasSoon!\nPATCH"
+       }
+      ]
+     }
+    }
+   ],
+   "titip": [
+    {
+     "code": "4KCCU",
+     "reward": "10 Trait Rerolls + 2,000 Gems",
+     "sejak": "2026-12-30T17:11:16.632Z",
+     "resmi": true,
+     "date": "2026-12-30T17:11:16.632Z"
+    },
+    {
+     "code": "5KCCU",
+     "reward": "15 Trait Rerolls + 3,000 New Year Coins + 10 Stat Cubes",
+     "sejak": "2026-12-30T17:11:16.632Z",
+     "resmi": true,
+     "date": "2026-12-30T17:11:16.632Z"
+    },
+    {
+     "code": "SUPERIOR",
+     "reward": "10 Trait Rerolls + 5 Curse Tokens + 50 New Year Stamps",
+     "sejak": "2026-12-30T17:11:16.632Z",
+     "resmi": true,
+     "date": "2026-12-30T17:11:16.632Z"
+    },
+    {
+     "code": "6KCCU",
+     "reward": "",
+     "sejak": "2026-12-30T17:27:44.287Z",
+     "resmi": true,
+     "date": "2026-12-30T17:27:44.287Z"
     }
    ]
   }
