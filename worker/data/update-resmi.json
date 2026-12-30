@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T18:36:07.943Z",
+ "updatedAt": "2026-12-30T19:07:06.863Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -392,6 +392,22 @@
     "isi": {
      "id": "World 4 membawa stands baru. Ada juga Boss raids yang bisa dimainkan bersama teman, dengan hadiah eksklusif.",
      "en": "World 4 brings new stands. There are also Boss raids to play with your friends, with exclusive rewards."
+    }
+   }
+  ],
+  "1-xenomorph-evolution": [
+   {
+    "id": "1587893082463219203",
+    "waktu": "2026-12-30T18:00:12.486Z",
+    "url": "https://www.roblox.com/events/2798970036241433249",
+    "jenis": "update",
+    "judul": {
+     "id": "Update 2: boss Superloader dan 3 mythic xenos baru",
+     "en": "Update 2: Superloader boss and 3 new mythic xenos"
+    },
+    "isi": {
+     "id": "Superloader menyergap di stage acak pada kedua world dan memberi capsule jika dikalahkan. Ada juga True Queen, Breaker, Ballast, dan incubation system baru: sisakan satu incubator kosong agar capsule berikutnya tidak berubah jadi DNA.",
+     "en": "Superloader ambushes you on random stages in both worlds and yields a capsule when taken down. True Queen, Breaker, Ballast and a new incubation system are added: keep an incubator free or your next capsule turns into DNA."
     }
    }
   ],
@@ -14597,6 +14613,22 @@
     "selesai": "2027-01-10T12:39:15.120Z"
    }
   ],
+  "winch-log-simulator": [
+   {
+    "id": "1587908299973148975",
+    "waktu": "2026-12-30T19:00:40.623Z",
+    "url": "https://www.roblox.com/events/4734491893954642545",
+    "jenis": "update",
+    "judul": {
+     "id": "Forest Machines Update: Forest Harvester dan Mud Hauler",
+     "en": "Forest Machines Update: Forest Harvester and Mud Hauler"
+    },
+    "isi": {
+     "id": "Forest Harvester bisa mengambil, menebang, dan membersihkan cabang pohon dalam satu mesin, sedangkan truk off-road Mud Hauler membawa log melewati lumpur dalam. Ada juga cabang pada pohon, model log baru, dan berkendara yang lebih mulus.",
+     "en": "Forest Harvester grabs, cuts and strips the branches off a tree in one machine, while the Mud Hauler off-road truck carries logs through deep mud. Trees also get branches, with new log models and smoother driving."
+    }
+   }
+  ],
   "world-zero": [
    {
     "id": "1586141488742830066",
@@ -15211,13 +15243,9 @@
   }
  ],
  "dibaca": {
-  "1584636374240206951": "aa1f0709b3a7",
-  "1584639007093170329": "abdc2f6addb7",
-  "1584648235149168764": "44896343d01f",
   "1584661931066098415": "b867309170c4",
   "1584661880042027773": "907ba4280a83",
   "1584660892195229811": "6dd0f7311c57",
-  "1584640526479674112": "d229bdd4de98",
   "1584707145315550000": "950fc8bd6bdb",
   "1584707965661741172": "72a94ed8fc0d",
   "1584722271296140692": "5eedc61e5356",
@@ -16272,7 +16300,6 @@
   "1586466336845152719": "15f32acbae6f",
   "1586413279642472343": "aa592af86bf0",
   "1586473782003551839": "6a0136fe583f",
-  "1584646739418419233": "6ce39a00715f",
   "1586474005693730959": "c769a69b4826",
   "1586473811082084454": "936476c1c0b5",
   "1586473747903287419": "af2325ffca71",
@@ -16980,12 +17007,12 @@
   "1587893190609167835": "509ff762bb1b",
   "1587893184871458655": "972ca7f0171a",
   "1587749683186106509": "c33213d1e2a1",
-  "1584628658633445537": "6ce39a00715f",
-  "1584633641718517891": "d2ccd0f8ee37",
-  "1584631621187868596": "45729f3d082d",
   "1587896334105706591": "6f0982ca2dd5",
   "1587893786929926186": "a51815638c99",
-  "1587893818412507249": "b3f53a625771"
+  "1587893818412507249": "b3f53a625771",
+  "1586745513196686133": "abaf0808a629",
+  "1587893082463219203": "5bfc613f3491",
+  "1587908299973148975": "8e9231c7d785"
  },
  "grupPada": [
   "2026-12-30T10:07:10.068Z",

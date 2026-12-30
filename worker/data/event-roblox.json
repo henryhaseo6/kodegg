@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T18:15:21.487Z",
+ "updatedAt": "2026-12-30T19:07:06.873Z",
  "v": 1,
  "jadwal": {
   "1-avengers-evolution": [
@@ -200,6 +200,14 @@
     "judul": "UPDATE + ADMIN ABUSE",
     "mulai": "2027-01-02T17:00:31.441Z",
     "akhir": "2027-01-03T17:00:31.441Z"
+   }
+  ],
+  "1-xenomorph-evolution": [
+   {
+    "id": "1605770778633175822",
+    "judul": "WORLD 3 + ADMIN ABUSE",
+    "mulai": "2027-01-02T18:00:00.625Z",
+    "akhir": "2027-01-02T19:00:00.625Z"
    }
   ],
   "100-days-at-sea": [
@@ -1478,6 +1486,14 @@
     "akhir": "2027-01-16T17:59:00.000Z"
    }
   ],
+  "grow-an-apartment": [
+   {
+    "id": "7744435151431664208",
+    "judul": "THE INCURSION ADMIN ABUSE",
+    "mulai": "2027-01-03T14:00:37.158Z",
+    "akhir": "2027-01-03T14:30:37.158Z"
+   }
+  ],
   "grow-every-bite-2": [
    {
     "id": "236168109015302743",
@@ -2364,6 +2380,12 @@
     "akhir": "2027-01-03T16:20:24.280Z"
    },
    {
+    "id": "3822525234496537139",
+    "judul": "UPDATE 2.9.5",
+    "mulai": "2027-01-03T16:30:23.261Z",
+    "akhir": "2027-01-06T15:00:23.261Z"
+   },
+   {
     "id": "8329753737079947861",
     "judul": "UPDATE 3",
     "mulai": "2027-01-10T15:00:24.928Z",
@@ -3026,14 +3048,6 @@
     "judul": "Magical Forest Pt. 2",
     "mulai": "2027-01-08T18:00:24.501Z",
     "akhir": "2027-01-29T18:00:24.501Z"
-   }
-  ],
-  "winch-log-simulator": [
-   {
-    "id": "4734491893954642545",
-    "judul": "Forest Machines Update",
-    "mulai": "2026-12-30T19:00:40.623Z",
-    "akhir": "2026-12-31T19:00:40.623Z"
    }
   ],
   "world-zero": [
@@ -7496,6 +7510,14 @@
     "judul": "CHRISTMAS EVENT!",
     "mulai": "2026-12-25T11:39:15.120Z",
     "akhir": "2027-01-10T12:39:15.120Z"
+   }
+  ],
+  "winch-log-simulator": [
+   {
+    "id": "4734491893954642545",
+    "judul": "Forest Machines Update",
+    "mulai": "2026-12-30T19:00:40.623Z",
+    "akhir": "2026-12-31T19:00:40.623Z"
    }
   ],
   "world-zero": [

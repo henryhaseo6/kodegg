@@ -1,96 +1,34 @@
 {
-  "generatedAt": "2026-12-30T18:22:34.887Z",
-  "codes": [
+  "generatedAt": "2026-12-30T19:01:52.360Z",
+  "codes": [],
+  "bulkGames": [
     {
-      "game": "build-a-pet-factory",
-      "gameName": "Build A Pet Factory",
-      "source": "RoCodes.gg",
-      "sources": [
-        "RoCodes.gg"
-      ],
-      "sourceUrls": {
-        "RoCodes.gg": "https://rocodes.gg/codes/build-a-pet-factory"
-      },
-      "code": "dwk46",
-      "reward": "+167 Lucky Block",
-      "date": "2026-12-30T18:00:08.987Z",
-      "endsAt": null,
-      "verified": false,
-      "firstSeenAt": "2026-12-30T18:22:34.887Z",
-      "fetchedAt": "2026-12-30T18:22:34.887Z"
+      "game": "dont-get-kicked",
+      "count": 3,
+      "fresh": [
+        {
+          "code": "CHRISTMAS",
+          "reward": "300 Cash"
+        },
+        {
+          "code": "KICKME",
+          "reward": "125 Cash"
+        },
+        {
+          "code": "WELCOME",
+          "reward": "75 Cash"
+        }
+      ]
     },
     {
-      "game": "build-a-pet-factory",
-      "gameName": "Build A Pet Factory",
-      "source": "RoCodes.gg",
-      "sources": [
-        "RoCodes.gg"
-      ],
-      "sourceUrls": {
-        "RoCodes.gg": "https://rocodes.gg/codes/build-a-pet-factory"
-      },
-      "code": "xtv93",
-      "reward": "+167 Lucky Block",
-      "date": "2026-12-30T18:00:08.486Z",
-      "endsAt": null,
-      "verified": false,
-      "firstSeenAt": "2026-12-30T18:22:34.887Z",
-      "fetchedAt": "2026-12-30T18:22:34.887Z"
+      "game": "heist",
+      "count": 10,
+      "fresh": []
     },
     {
-      "game": "build-a-pet-factory",
-      "gameName": "Build A Pet Factory",
-      "source": "RoCodes.gg",
-      "sources": [
-        "RoCodes.gg"
-      ],
-      "sourceUrls": {
-        "RoCodes.gg": "https://rocodes.gg/codes/build-a-pet-factory"
-      },
-      "code": "hmj05",
-      "reward": "+167 Lucky Block",
-      "date": "2026-12-30T17:59:57.558Z",
-      "endsAt": null,
-      "verified": false,
-      "firstSeenAt": "2026-12-30T18:22:34.887Z",
-      "fetchedAt": "2026-12-30T18:22:34.887Z"
-    },
-    {
-      "game": "build-a-pet-factory",
-      "gameName": "Build A Pet Factory",
-      "source": "RoCodes.gg",
-      "sources": [
-        "RoCodes.gg"
-      ],
-      "sourceUrls": {
-        "RoCodes.gg": "https://rocodes.gg/codes/build-a-pet-factory"
-      },
-      "code": "bnf28",
-      "reward": "+167 Lucky Block",
-      "date": "2026-12-30T17:59:43.002Z",
-      "endsAt": null,
-      "verified": false,
-      "firstSeenAt": "2026-12-30T18:22:34.887Z",
-      "fetchedAt": "2026-12-30T18:22:34.887Z"
-    },
-    {
-      "game": "build-a-pet-factory",
-      "gameName": "Build A Pet Factory",
-      "source": "RoCodes.gg",
-      "sources": [
-        "RoCodes.gg"
-      ],
-      "sourceUrls": {
-        "RoCodes.gg": "https://rocodes.gg/codes/build-a-pet-factory"
-      },
-      "code": "rqz71",
-      "reward": "+167 Lucky Block",
-      "date": "2026-12-30T17:59:32.484Z",
-      "endsAt": null,
-      "verified": false,
-      "firstSeenAt": "2026-12-30T18:22:34.887Z",
-      "fetchedAt": "2026-12-30T18:22:34.887Z"
+      "game": "1-xenomorph-evolution",
+      "count": 0,
+      "fresh": []
     }
-  ],
-  "bulkGames": []
+  ]
 }
