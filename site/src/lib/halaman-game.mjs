@@ -71,7 +71,7 @@ export const menurutSoal = (daftar, soal) => [daftar ?? []].flat().filter((x) =>
 export const kelompokEvent = (c) => c.event.kelompok.map((k) => ({ ...k, bagian: menurutSoal(c.angka, "event").filter((a) => a.grup === k.kunci) }));
 
 /**
- * HALAMAN PER CLASS (26 Des 2026, Grimwilds; baru ada rutenya untuk Roblox). Build ke-13 class dulu satu halaman
+ * HALAMAN PER CLASS (26 Des 2026, Grimwilds; rutenya untuk Roblox, dan sejak 30 Des 2026 juga untuk game mobile). Build ke-13 class dulu satu halaman
  * sepanjang 300 layar HP. Bagiannya tetap di `angka` dengan `soal: "kelas"`, jadi ikut dijaga alarm catatan basi
  * dan perubahan panduan dari bot; data halamannya ada di `kelas` bagian itu (src/catatan/grimwilds-kelas.mjs).
  */

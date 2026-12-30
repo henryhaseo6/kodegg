@@ -122,10 +122,13 @@ for (const id of ["wos", "kingshot"]) test(`halaman Event ${id}: semua bagian ma
 test("halaman per class: alamat, judul, ringkasan, kartu, dan tautan antarhalamannya lengkap", async () => {
   const { existsSync } = await import("node:fs"), { loadRobloxCatalog } = await import("../src/lib/roblox.mjs");
   assert.deepEqual(kelasPaths("roblox/x", "warrior"), { id: "/id/roblox/x/panduan/warrior/", en: "/en/roblox/x/guide/warrior/" });
-  const berkelas = semuaCatatan().filter(([, c]) => kelasGame(c).length), roblox = new Set((await loadRobloxCatalog()).map((g) => g.id));
+  const berkelas = semuaCatatan().filter(([, c]) => kelasGame(c).length), { loadCatalog } = await import("../src/lib/catalog.mjs");
+  const adaRute = new Set([...await loadRobloxCatalog(), ...(await loadCatalog()).games.filter((g) => g.hasCodes)].map((g) => g.id));
+  // Dua rute: roblox/[game]/[sub]/[kelas].astro, dan sejak 30 Des 2026 game/[game]/[sub]/[kelas].astro untuk game mobile (Reverse: 1999).
+  for (const x of ["roblox", "game"]) assert.ok(existsSync(new URL(`../src/pages/[lang]/${x}/[game]/[sub]/[kelas].astro`, import.meta.url)), x);
   assert.ok(berkelas.some(([id]) => id === "grimwilds"));
   for (const [id, c] of berkelas) {
-    assert.ok(c.halaman && roblox.has(id), `${id}: rute halaman class baru ada untuk game Roblox yang punya halaman Panduan`);
+    assert.ok(c.halaman && adaRute.has(id), `${id}: tak punya halaman kode atau halaman Panduan`);
     const semua = kelasGame(c), slug = new Set(semua.map((a) => a.kelas.slug)), nama = new Set(semua.map((a) => a.kelas.nama));
     assert.equal(slug.size, semua.length, `${id}: alamat kembar`);
     // Kartu di Panduan memakai penanda lama build-nya, jadi tautan #warrior-build yang sudah beredar tetap sampai.
