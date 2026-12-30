@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T19:07:06.863Z",
+ "updatedAt": "2026-12-30T19:11:51.012Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -10600,6 +10600,37 @@
   ],
   "roll-for-cars": [
    {
+    "id": "1587908594890711194",
+    "waktu": "2026-12-30T18:59:01.938Z",
+    "url": "https://discord.com/channels/1561382357146144938/1561382360916688908/1587907886057525258",
+    "jenis": "jadwal",
+    "sampai": "2027-01-03",
+    "judul": {
+     "id": "Update 2.9.5: Community Requests & QoL",
+     "en": "Update 2.9.5: Community Requests & QoL"
+    },
+    "isi": {
+     "id": "Update 2.9.5 dijadwalkan rilis pada 3 January 2027 pukul 16:30 UTC, dengan Celestial Auto-Merge, filter koleksi baru, dan Auto Open yang lebih cepat.",
+     "en": "Update 2.9.5 is scheduled for release on 3 January 2027 at 16:30 UTC, with Celestial Auto-Merge, new collection filters and a faster Auto Open."
+    },
+    "rincian": {
+     "id": [
+      "Celestial Auto-Merge: mobil kini bisa di-merge otomatis menjadi Celestial",
+      "Filter: koleksi bisa difilter berdasarkan Family, Rarity, dan Mutation di My Cars dan Merge",
+      "Auto Open: membuka container lebih cepat",
+      "Cash Display: total Cash pemain lain terlihat di atas Money Pads mereka",
+      "Perbaikan: bug fix dan QoL di berbagai bagian game"
+     ],
+     "en": [
+      "Celestial Auto-Merge: cars can now be merged into Celestial automatically",
+      "Filters: the collection can be filtered by Family, Rarity and Mutation in My Cars and Merge",
+      "Auto Open: containers open faster",
+      "Cash Display: other players' total Cash is shown above their Money Pads",
+      "Fixes: bug fixes and QoL changes across the game"
+     ]
+    }
+   },
+   {
     "id": "1587112338056814735",
     "waktu": "2026-12-28T14:16:39.847Z",
     "url": "https://discord.com/channels/1561382357146144938/1561382360916688908/1587112050046541948",
@@ -17012,7 +17043,9 @@
   "1587893818412507249": "b3f53a625771",
   "1586745513196686133": "abaf0808a629",
   "1587893082463219203": "5bfc613f3491",
-  "1587908299973148975": "8e9231c7d785"
+  "1587908299973148975": "8e9231c7d785",
+  "1587908594890711194": "91e8b5515a69",
+  "1587909283083854047": "370a14b73559"
  },
  "grupPada": [
   "2026-12-30T10:07:10.068Z",
