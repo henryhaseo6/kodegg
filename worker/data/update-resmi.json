@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T13:11:30.980Z",
+ "updatedAt": "2026-12-30T13:31:37.012Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -8662,6 +8662,34 @@
   ],
   "petsim99": [
    {
+    "id": "1587823032876138549",
+    "waktu": "2026-12-29T20:35:36.276Z",
+    "url": "https://discord.com/channels/349051257702580224/371150675393904640/1587569801406980158",
+    "jenis": "event",
+    "judul": {
+     "id": "Live event malam tahun baru",
+     "en": "New Year's Eve live event"
+    },
+    "isi": {
+     "id": "Live event malam Tahun Baru berlangsung pada 31 December 2026 pukul 17:00 UTC, bukan hari Sabtu, dengan giveaway dari admin dan pet Party Crown baru.",
+     "en": "The New Year's Eve live event runs on 31 December 2026 at 17:00 UTC, not on Saturday, with admin giveaways and new Party Crown pets."
+    },
+    "rincian": {
+     "id": [
+      "Waktu: update dimulai 31 December 2026 pukul 17:00 UTC, bukan hari Sabtu",
+      "Giveaway: ada ADMIN ABUSE giveaways",
+      "Pet baru: Party Crown pets",
+      "Durasi: 3 hari PARTY"
+     ],
+     "en": [
+      "Time: the update is on 31 December 2026 at 17:00 UTC, not on Saturday",
+      "Giveaways: ADMIN ABUSE giveaways",
+      "New pets: Party Crown pets",
+      "Duration: 3 days of PARTY"
+     ]
+    }
+   },
+   {
     "id": "1586566809539186689",
     "waktu": "2026-12-26T17:09:03.704Z",
     "url": "https://discord.com/channels/349051257702580224/371150675393904640/1586430659595866265",
@@ -16584,7 +16612,11 @@
   "1587816150950092814": "a38ac5f05e98",
   "1587815786397962314": "7b1b0cd2c5c5",
   "1587817656642441313": "53e37d64947a",
-  "1587819205460369490": "00e0730e033e"
+  "1587819205460369490": "00e0730e033e",
+  "1587824584416297134": "b8f858f66f9b",
+  "1587824218907746318": "8fc7b2fd301a",
+  "1587824589038293025": "b45628fcece1",
+  "1587823032876138549": "c7305674964e"
  },
  "grupPada": [
   "2026-12-30T10:07:10.068Z",
