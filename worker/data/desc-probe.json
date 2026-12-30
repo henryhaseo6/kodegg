@@ -19015,7 +19015,7 @@
   "wednesday": {
    "tulis": "Wednesday",
    "pertama": 1788534304912,
-   "terakhir": "2026-12-27"
+   "terakhir": "2026-12-30"
   },
   "nova": {
    "tulis": "Nova",
@@ -92641,7 +92641,7 @@
   "wednesday": {
    "tulis": "Wednesday",
    "pertama": 1795072053620,
-   "terakhir": "2026-12-27"
+   "terakhir": "2026-12-30"
   },
   "monday": {
    "tulis": "Monday",
@@ -115187,6 +115187,11 @@
    "tulis": "smoother",
    "pertama": 1798639571011,
    "terakhir": "2026-12-30"
+  },
+  "wednesday": {
+   "tulis": "WEDNESDAY",
+   "pertama": 1798643547053,
+   "terakhir": "2026-12-30"
   }
  },
  "drag-an-egg": {
@@ -117203,6 +117208,11 @@
    "tulis": "4KLIKES",
    "pertama": 1798298078208,
    "terakhir": "2026-12-28"
+  },
+  "6klikes": {
+   "tulis": "6KLIKES",
+   "pertama": 1798643547053,
+   "terakhir": "2026-12-30"
   }
  },
  "firework-ragdoll": {
@@ -120638,6 +120648,11 @@
   "minersquest": {
    "tulis": "MINERSQUEST",
    "pertama": 1798617967185,
+   "terakhir": "2026-12-30"
+  },
+  "2kplayers": {
+   "tulis": "2KPLAYERS",
+   "pertama": 1798643547053,
    "terakhir": "2026-12-30"
   }
  },

@@ -8120,3 +8120,41 @@ Versi 2026-12-30 14:13 UTC · berubah +1/−1 baris
 Kode: tidak ada
 Catatan AI: Tidak ada kode redeem. 'Join Drift and Have Fun!' adalah ajakan bergabung ke grup, bukan kode yang diketik.
 
+## 2026-12-30 15:12 UTC — API (claude-haiku-5-5)
+Dibaca 3 deskripsi · 7 kode · 3 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **6KLIKES** · Draw to Score! — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **1KLIKES** · Underwell — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **2KPLAYERS** · Underwell — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### Draw to Score! · 3011 pemain · [deskripsi](https://www.roblox.com/games/79977242861563/)
+Versi 2026-12-30 15:01 UTC · berubah +2/−2 baris
+  + `NEW CODE AT 7500 LIKES! 💥`
+  + `USE CODE ”6KLIKES” & ”2V2” FOR FREE LUCKY SPINS!`
+  − `NEW CODE AT 6000 LIKES! 💥`
+  − `USE CODE ”5KLIKES” & ”2V2” FOR FREE LUCKY SPINS!`
+Kode:
+- BARU · **6KLIKES** — hadiah: FREE LUCKY SPINS — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **2V2** — hadiah: FREE LUCKY SPINS — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+Catatan AI: NEW CODE AT 7500 LIKES adalah target like, bukan kode. Hadiah FREE LUCKY SPINS berlaku untuk kedua kode dan disalin dari kalimat yang sama.
+
+### Dream Car Collection · 744 pemain · [deskripsi](https://www.roblox.com/games/76841016201110/)
+Versi 2026-12-30 15:01 UTC · berubah +1/−2 baris
+  + `🔥10 NEW CARS + CRATE!`
+  − `🔥NEW CARS ON WEDNESDAY!`
+  − `🎁 Use Code CODE15`
+Kode:
+- **LARP** — hadiah: a luck boost — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+Catatan AI: [ALPHA] dan [BETA] adalah label status, bukan kode.
+
+### Underwell · 3243 pemain · [deskripsi](https://www.roblox.com/games/92696620593560/)
+Versi 2026-12-30 15:01 UTC · berubah +1/−1 baris
+  + `🎁 Codes: UNDERWELL, MINERSQUEST, 1KLIKES, 2KPLAYERS`
+  − `🎁 Codes: RELEASE, UNDERWELL, MINERSQUEST`
+Kode:
+- **UNDERWELL** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **MINERSQUEST** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **1KLIKES** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **2KPLAYERS** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+

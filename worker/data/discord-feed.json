@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T14:12:27.027Z",
+ "updatedAt": "2026-12-30T15:01:07.399Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -33,11 +33,11 @@
   "1583708059933614231": "1587699825338613776",
   "1583710403215630387": "1587794883517620307",
   "1583839939781599292": "1587168995088539821",
-  "1584088213268594859": "1587685935837872152",
+  "1584088213268594859": "1587837271350972599",
   "1584114733475438642": "1587834244644868228",
   "1584467313623699549": "1587613884053725439",
   "1584487925129805874": "1587810788310130691",
-  "1584636479571886150": "1587752223293579337",
+  "1584636479571886150": "1587845073050140835",
   "1584951581517021235": "1587807100288110767",
   "1585613661584494734": "1587433087543935092",
   "1585708586577952921": "1587450388066467892",
@@ -19643,7 +19643,8 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "Hello Rovers! **Wuthering_Waves** just posted a new Tweet! <a:ChixiaWave:1092659079207473234> <https://twitter.com/Wuthering_Waves/status/2138183318990447068> [Traces of the Past] Leisure Event What's it like in the New Federation? A few words could never capture it. Take these o",
-   "ai": true
+   "ai": true,
+   "dihapus": true
   },
   {
    "id": "1587774290202329232",
@@ -20331,7 +20332,8 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "@here There is a new post on Facebook: https://www.facebook.com/photo.php?fbid=1175317748445689&set=a.244977714813035&type=3 Chiefs, TWO new reward events have arrived at the Official Web Store! 🎁✨ 📅 𝐃𝐚𝐢𝐥𝐲 𝐂𝐡𝐞𝐜𝐤- Chiefs, TWO new reward events have arrived at the Offic",
-   "ai": true
+   "ai": true,
+   "dihapus": true
   },
   {
    "id": "1587830093907099831",
@@ -20392,6 +20394,30 @@
    "kandidat": [],
    "cuplikan": "# 🔧 BLADE ODYSSEY HOTFIX 6.5 ## 🍰 New - **Charlotte's Shop**: finish **Charlotte's Tea Party**, then talk to Charlotte again to buy the **Soul Fruit** for **6,000,000 Gold**, as many times as you want ## ⚖️ Balance - **Dragon Fruit**: the fury bar now lasts **1.5x longer** in d",
    "ai": true
+  },
+  {
+   "id": "1587837271350972599",
+   "waktu": "2026-12-30T14:18:26.080000+00:00",
+   "game": "wos",
+   "platform": "mobile",
+   "server": "Whiteout Survival",
+   "url": "https://discord.com/channels/973157270554804264/973163367118282802/1587827084758229012",
+   "channelAsal": "Whiteout Survival #📱social_media_feed",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "@here There is a new post on Facebook: https://www.facebook.com/photo.php?fbid=1175317748445689&set=a.244977714813035&type=3 Chiefs, TWO new reward events have arrived at the Official Web Store! 🎁✨ 📅 𝐃𝐚𝐢𝐥𝐲 𝐂𝐡𝐞𝐜𝐤- Chiefs, TWO new reward events have arrived at the Offic"
+  },
+  {
+   "id": "1587845073050140835",
+   "waktu": "2026-12-30T14:49:26.150000+00:00",
+   "game": "wuwa",
+   "platform": "mobile",
+   "server": "Wuthering Waves Official",
+   "url": "https://discord.com/channels/963760374543450182/996616891802075146/1587766560066637835",
+   "channelAsal": "Wuthering Waves Official #twitter-feed",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "Hello Rovers! **Wuthering_Waves** just posted a new Tweet! <a:ChixiaWave:1092659079207473234> <https://twitter.com/Wuthering_Waves/status/2138183318990447068> [Traces of the Past] Leisure Event What's it like in the New Federation? A few words could never capture it. Take these o"
   }
  ]
 }

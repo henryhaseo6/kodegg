@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T14:11:50.400Z",
+ "updatedAt": "2026-12-30T15:13:12.789Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -5409,6 +5409,22 @@
   ],
   "glorybound": [
    {
+    "id": "1587847812300027725",
+    "waktu": "2026-12-30T15:00:19.238Z",
+    "url": "https://www.roblox.com/events/391520594193154713",
+    "jenis": "event",
+    "sampai": "2027-01-02",
+    "selesai": "2027-01-02T20:00:19.238Z",
+    "judul": {
+     "id": "New Year Event: hadiah gratis, 2x Coins dan 2x XP",
+     "en": "New Year Event: free gifts, 2x Coins and 2x XP"
+    },
+    "isi": {
+     "id": "GloryBound New Year Event membagikan hadiah gratis serta mengaktifkan 2x Coins dan 2x XP untuk waktu terbatas.",
+     "en": "The GloryBound New Year Event is giving out free gifts and has 2x Coins and 2x XP turned on for a limited time."
+    }
+   },
+   {
     "id": "1583846508053996410",
     "waktu": "2026-12-19T14:00:33.965Z",
     "url": "https://www.roblox.com/events/7072227320045634162",
@@ -6061,6 +6077,24 @@
     }
    }
   ],
+  "hots-rng": [
+   {
+    "id": "1587840279997368367",
+    "waktu": "2026-12-30T14:30:23.397Z",
+    "url": "https://www.roblox.com/events/870774946998125131",
+    "jenis": "event",
+    "sampai": "2027-01-25",
+    "selesai": "2027-01-25T14:30:23.397Z",
+    "judul": {
+     "id": "Christmas Event 2026 dengan Event aura dan Event biome",
+     "en": "Christmas Event 2026 with Event auras and an Event biome"
+    },
+    "isi": {
+     "id": "Christmas Event 2026 menghadirkan 16+ Event aura, Event items, Event biome, dan hadiah gratis.",
+     "en": "Christmas Event 2026 brings 16+ Event auras, Event items, an Event biome and free presents."
+    }
+   }
+  ],
   "hsr": [
    {
     "id": "1585148177844281437",
@@ -6123,6 +6157,20 @@
    }
   ],
   "hush": [
+   {
+    "id": "1587840394657095101",
+    "waktu": "2026-12-30T14:30:50.734Z",
+    "url": "https://www.roblox.com/events/1943689399101424225",
+    "jenis": "update",
+    "judul": {
+     "id": "Map baru CALLOWAY PIER dengan dua boss baru",
+     "en": "New map CALLOWAY PIER with two new bosses"
+    },
+    "isi": {
+     "id": "Map taman hiburan tua di tepi laut ini membawa boss THE TICKET TAKER dan THE BRAKEMAN, 30 job baru, serta tujuh jalan keluar. Ada juga reload baru untuk setiap senjata, Stillwater yang dibangun ulang, dan penjualan skin ke pemain lain.",
+     "en": "This old seaside amusement park map brings the bosses THE TICKET TAKER and THE BRAKEMAN, 30 new jobs and seven ways out. There are also new reloads for every gun, a rebuilt Stillwater and skin selling to other players."
+    }
+   },
    {
     "id": "1583861703916630508",
     "waktu": "2026-12-19T15:00:56.941Z",
@@ -14488,7 +14536,7 @@
   ],
   "wuwa": [
    {
-    "id": "1587770750042120348",
+    "id": "1587845073050140835",
     "waktu": "2026-12-30T09:37:27.196Z",
     "url": "https://discord.com/channels/963760374543450182/996616891802075146/1587766560066637835",
     "jenis": "event",
@@ -14937,10 +14985,6 @@
   }
  ],
  "dibaca": {
-  "1584579112876638249": "a50b374a54cd",
-  "1584580188858097715": "61be2c653cb7",
-  "1584579910259970152": "7e246f166726",
-  "1584586240819644867": "5f0aa2295259",
   "1584597441825611857": "10512b2ea39a",
   "1584601506089506178": "f1e09da4c518",
   "1584602048756981862": "f6a2d74e47e0",
@@ -14953,7 +14997,6 @@
   "1584636374240206951": "aa1f0709b3a7",
   "1584639007093170329": "abdc2f6addb7",
   "1584616650979499955": "d3e65bb02113",
-  "1584578713789095028": "ec4a3430be14",
   "1584648235149168764": "44896343d01f",
   "1584661931066098415": "b867309170c4",
   "1584661880042027773": "907ba4280a83",
@@ -16684,7 +16727,12 @@
   "1587832856133168671": "f04a0a4c19c9",
   "1587831733045305407": "3d5960df85d7",
   "1587834244644868228": "c23ce520ddb8",
-  "1587834176185565307": "3f556939a698"
+  "1587834176185565307": "3f556939a698",
+  "1587845073050140835": "aedfd438d4c7",
+  "1587837271350972599": "5cf6f036880b",
+  "1587847812300027725": "e5b416033271",
+  "1587840279997368367": "c875640e567a",
+  "1587840394657095101": "15b9bf056b55"
  },
  "grupPada": [
   "2026-12-30T10:07:10.068Z",

@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T14:07:07.324Z",
+ "updatedAt": "2026-12-30T15:13:12.797Z",
  "v": 1,
  "jadwal": {
   "1-anime-speed": [
@@ -752,12 +752,6 @@
   ],
   "capybaras-vs-plants": [
    {
-    "id": "5226428533833859635",
-    "judul": "Midweek Admin Abuse",
-    "mulai": "2026-12-30T15:00:00.150Z",
-    "akhir": "2026-12-30T15:45:00.150Z"
-   },
-   {
     "id": "8164490350822023",
     "judul": "Dr Carrot Returns",
     "mulai": "2027-01-02T15:00:00.150Z",
@@ -1172,10 +1166,18 @@
     "akhir": "2027-01-08T17:00:11.875Z"
    }
   ],
+  "draw-to-score": [
+   {
+    "id": "1219958355882279475",
+    "judul": "ABILITIES+X2 LUCK WEEKEND",
+    "mulai": "2027-01-02T14:30:47.629Z",
+    "akhir": "2027-01-04T14:30:47.629Z"
+   }
+  ],
   "dream-car-collection": [
    {
     "id": "2974279501592265318",
-    "judul": "NEW CRATES + CARS",
+    "judul": "+10 NEW CARS",
     "mulai": "2026-12-30T17:00:43.948Z",
     "akhir": "2026-12-31T00:00:43.948Z"
    }
@@ -1438,14 +1440,6 @@
     "akhir": "2027-01-08T18:00:18.799Z"
    }
   ],
-  "get-tall-and-fall": [
-   {
-    "id": "6345382064686236281",
-    "judul": "SECRET UPDATE",
-    "mulai": "2026-12-30T15:00:44.931Z",
-    "akhir": "2027-01-04T12:15:44.931Z"
-   }
-  ],
   "ghoul-re": [
    {
     "id": "7347252783493546763",
@@ -1455,12 +1449,6 @@
    }
   ],
   "glorybound": [
-   {
-    "id": "391520594193154713",
-    "judul": "GloryBound New Year Event",
-    "mulai": "2026-12-30T15:00:19.238Z",
-    "akhir": "2027-01-02T20:00:19.238Z"
-   },
    {
     "id": "3721175492966089490",
     "judul": "THE AWAKENING",
@@ -1580,14 +1568,6 @@
     "judul": "Winter Event W4!",
     "mulai": "2027-01-01T21:00:57.000Z",
     "akhir": "2027-01-08T22:00:57.000Z"
-   }
-  ],
-  "hots-rng": [
-   {
-    "id": "870774946998125131",
-    "judul": "Christmas Event 2026",
-    "mulai": "2026-12-30T14:30:23.397Z",
-    "akhir": "2027-01-25T14:30:23.397Z"
    }
   ],
   "how-to-train-your-dragon": [
@@ -1724,8 +1704,8 @@
    {
     "id": "4485645903060927095",
     "judul": "MASSIVE UPDATE",
-    "mulai": "2026-12-30T15:30:51.184Z",
-    "akhir": "2027-01-03T15:30:51.184Z"
+    "mulai": "2027-01-03T15:30:51.184Z",
+    "akhir": "2027-01-10T15:30:51.184Z"
    }
   ],
   "junk-mechanics": [
@@ -2566,7 +2546,7 @@
    {
     "id": "9219515394109342480",
     "judul": "NEW YEARS UPDATE",
-    "mulai": "2026-12-31T18:00:28.105Z",
+    "mulai": "2027-01-01T18:00:28.105Z",
     "akhir": "2027-01-08T18:00:28.105Z"
    }
   ],
@@ -2712,7 +2692,7 @@
    {
     "id": "2247506168486429298",
     "judul": "UPDATE 7 + WELCOME 2027!",
-    "mulai": "2027-01-02T15:30:38.206Z",
+    "mulai": "2027-01-03T15:30:38.206Z",
     "akhir": "2027-01-09T12:17:38.206Z"
    }
   ],
@@ -2898,16 +2878,16 @@
   ],
   "titan-tower-defense": [
    {
-    "id": "8986174799936094859",
-    "judul": "Invasion Update",
-    "mulai": "2026-12-31T15:00:44.063Z",
-    "akhir": "2027-01-31T08:38:44.063Z"
-   },
-   {
     "id": "3102281022740103459",
     "judul": "[ 2X] Weekend",
     "mulai": "2027-01-01T23:00:00.000Z",
     "akhir": "2027-01-03T23:00:00.000Z"
+   },
+   {
+    "id": "8986174799936094859",
+    "judul": "Invasion Update",
+    "mulai": "2027-01-03T15:00:44.063Z",
+    "akhir": "2027-01-31T08:38:44.063Z"
    }
   ],
   "toilet-masters-tower-defense": [
@@ -3081,7 +3061,7 @@
   "winch-log-simulator": [
    {
     "id": "4734491893954642545",
-    "judul": "Secret Update",
+    "judul": "Forest Machines Update",
     "mulai": "2026-12-30T19:00:40.623Z",
     "akhir": "2026-12-31T19:00:40.623Z"
    }
@@ -4030,6 +4010,12 @@
   ],
   "capybaras-vs-plants": [
    {
+    "id": "5226428533833859635",
+    "judul": "Midweek Admin Abuse",
+    "mulai": "2026-12-30T15:00:00.150Z",
+    "akhir": "2026-12-30T15:45:00.150Z"
+   },
+   {
     "id": "6450283968605586104",
     "judul": "Christmas Event",
     "mulai": "2026-12-13T15:00:57.345Z",
@@ -4954,12 +4940,28 @@
     "akhir": "2027-01-06T22:59:04.448Z"
    }
   ],
+  "get-tall-and-fall": [
+   {
+    "id": "6345382064686236281",
+    "judul": "SECRET UPDATE",
+    "mulai": "2026-12-30T15:00:44.931Z",
+    "akhir": "2027-01-04T12:15:44.931Z"
+   }
+  ],
   "ghost-driver": [
    {
     "id": "1048771746173420098",
     "judul": "Holiday Drop 1 of 3",
     "mulai": "2026-12-24T17:10:05.967Z",
     "akhir": "2026-12-31T19:00:05.967Z"
+   }
+  ],
+  "glorybound": [
+   {
+    "id": "391520594193154713",
+    "judul": "GloryBound New Year Event",
+    "mulai": "2026-12-30T15:00:19.238Z",
+    "akhir": "2027-01-02T20:00:19.238Z"
    }
   ],
   "grab-and-decorate": [
@@ -5134,6 +5136,14 @@
     "akhir": "2027-01-01T22:00:53.000Z"
    }
   ],
+  "hots-rng": [
+   {
+    "id": "870774946998125131",
+    "judul": "Christmas Event 2026",
+    "mulai": "2026-12-30T14:30:23.397Z",
+    "akhir": "2027-01-25T14:30:23.397Z"
+   }
+  ],
   "how-to-train-your-dragon": [
    {
     "id": "4530039509280227906",
@@ -5152,6 +5162,14 @@
     "judul": "HTTYD 2 TRAILER",
     "mulai": "2026-12-10T18:00:49.587Z",
     "akhir": "2027-01-08T21:00:49.587Z"
+   }
+  ],
+  "hush": [
+   {
+    "id": "1943689399101424225",
+    "judul": "NEW MAP: CALLOWAY PIER",
+    "mulai": "2026-12-30T14:30:50.734Z",
+    "akhir": "2027-01-01T05:00:50.734Z"
    }
   ],
   "hyper-goal": [
@@ -6989,12 +7007,6 @@
    }
   ],
   "strongman-simulator": [
-   {
-    "id": "1354473727582143242",
-    "judul": "CHRISTMAS 2026",
-    "mulai": "2026-12-08T13:51:34.274Z",
-    "akhir": "2026-12-30T14:51:34.274Z"
-   },
    {
     "id": "7753185042517590668",
     "judul": "Christmas 2026 Phase 2",
