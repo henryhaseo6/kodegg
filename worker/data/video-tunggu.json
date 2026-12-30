@@ -1,797 +1,229 @@
 {
  "v": 1,
  "game": {
-  "roblox:volleyballlegends": {
-   "nama": "Volleyball Legends",
-   "slug": "volleyball-legends",
-   "pemain": 139812,
+  "roblox:build-a-pet-factory": {
+   "nama": "Build A Pet Factory",
+   "slug": "build-a-pet-factory",
+   "pemain": 614,
    "jenis": "baru",
-   "sejak": "2026-12-30T17:38:45.186Z",
+   "sejak": "2026-12-30T18:36:24.376Z",
    "kode": [
     {
-     "code": "SHINY_ROCKS",
-     "reward": "100 Gems",
-     "endsAt": "2026-12-31T04:55:00.000Z",
+     "code": "dwk46",
+     "reward": "+167 Lucky Block",
      "baru": true,
-     "resmi": true,
-     "s": "0a2d3d8fdd",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "Volleyball Legends #codes",
-        "waktu": "2026-12-30T17:22:11.948Z",
-        "url": "https://discord.com/channels/1328110081136398427/1330373891402764338/1587883517193224448",
-        "teks": "# TEMPORARY CODES\n\nHURRY_BEFORE_ITS_GONE = 67 Yen (Expires <t:1861724220:R> ???)\nSHINY_ROCKS = 100 Gems (Expires <t:1798692900:R>)\nEVEN_SHINIER_ROCKS = 200 Gems (Expires <t:1798694460:R>)\nSHINY_SOCKS = Coal (Expires <t:1798694040:R>)\nTHIS_ONE_ISNT_COAL = 100 Gems (Expires <t:1798696140:R>)"
-       },
-       {
-        "asal": "Volleyball Legends #sub-announcements",
-        "waktu": "2026-12-30T16:55:51.965Z",
-        "url": "https://discord.com/channels/1328110081136398427/1358889836098093180/1587876890264477839",
-        "teks": "while its working, have some shiny rocks\n```\nSHINY_ROCKS\n```\nEXPIRES <t:1798692900:R>"
-       }
-      ]
-     }
-    },
-    {
-     "code": "EVEN_SHINIER_ROCKS",
-     "reward": "200 Gems",
-     "endsAt": "2026-12-31T05:21:00.000Z",
-     "baru": true,
-     "resmi": true,
-     "s": "9ecf8e7bd2",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "Volleyball Legends #codes",
-        "waktu": "2026-12-30T17:22:11.948Z",
-        "url": "https://discord.com/channels/1328110081136398427/1330373891402764338/1587883517193224448",
-        "teks": "# TEMPORARY CODES\n\nHURRY_BEFORE_ITS_GONE = 67 Yen (Expires <t:1861724220:R> ???)\nSHINY_ROCKS = 100 Gems (Expires <t:1798692900:R>)\nEVEN_SHINIER_ROCKS = 200 Gems (Expires <t:1798694460:R>)\nSHINY_SOCKS = Coal (Expires <t:1798694040:R>)\nTHIS_ONE_ISNT_COAL = 100 Gems (Expires <t:1798696140:R>)"
-       },
-       {
-        "asal": "Volleyball Legends #sub-announcements",
-        "waktu": "2026-12-30T17:02:48.954Z",
-        "url": "https://discord.com/channels/1328110081136398427/1358889836098093180/1587878639242969129",
-        "teks": "ok those rocks weren't shiny enough\n```\nEVEN_SHINIER_ROCKS\n```\nEXPIRES <t:1798694460:R>"
-       }
-      ]
-     }
-    },
-    {
-     "code": "THIS_ONE_ISNT_COAL",
-     "reward": "100 Gems",
-     "endsAt": "2026-12-31T05:49:00.000Z",
-     "baru": true,
-     "resmi": true,
-     "s": "6a5ecd89bc",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "Volleyball Legends #codes",
-        "waktu": "2026-12-30T17:22:11.948Z",
-        "url": "https://discord.com/channels/1328110081136398427/1330373891402764338/1587883517193224448",
-        "teks": "# TEMPORARY CODES\n\nHURRY_BEFORE_ITS_GONE = 67 Yen (Expires <t:1861724220:R> ???)\nSHINY_ROCKS = 100 Gems (Expires <t:1798692900:R>)\nEVEN_SHINIER_ROCKS = 200 Gems (Expires <t:1798694460:R>)\nSHINY_SOCKS = Coal (Expires <t:1798694040:R>)\nTHIS_ONE_ISNT_COAL = 100 Gems (Expires <t:1798696140:R>)"
-       },
-       {
-        "asal": "Volleyball Legends #sub-announcements",
-        "waktu": "2026-12-30T17:21:17.766Z",
-        "url": "https://discord.com/channels/1328110081136398427/1358889836098093180/1587883289937707091",
-        "teks": "trust me\n```\nTHIS_ONE_ISNT_COAL\n```\nEXPIRES <t:1798696140:R>"
-       }
-      ]
-     }
-    },
-    {
-     "code": "SHINY_SOCKS",
-     "reward": "Coal",
-     "endsAt": "2026-12-31T05:14:00.000Z",
-     "baru": true,
-     "resmi": true,
-     "s": "dffc8bd6f5",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "Volleyball Legends #codes",
-        "waktu": "2026-12-30T17:22:11.948Z",
-        "url": "https://discord.com/channels/1328110081136398427/1330373891402764338/1587883517193224448",
-        "teks": "# TEMPORARY CODES\n\nHURRY_BEFORE_ITS_GONE = 67 Yen (Expires <t:1861724220:R> ???)\nSHINY_ROCKS = 100 Gems (Expires <t:1798692900:R>)\nEVEN_SHINIER_ROCKS = 200 Gems (Expires <t:1798694460:R>)\nSHINY_SOCKS = Coal (Expires <t:1798694040:R>)\nTHIS_ONE_ISNT_COAL = 100 Gems (Expires <t:1798696140:R>)"
-       },
-       {
-        "asal": "Volleyball Legends #sub-announcements",
-        "waktu": "2026-12-30T17:14:17.971Z",
-        "url": "https://discord.com/channels/1328110081136398427/1358889836098093180/1587881529189867541",
-        "teks": "typo in that other code, fixed it \n```\nSHINY_SOCKS\n```\nEXPIRES <t:1798694040:R>"
-       }
-      ]
-     }
-    },
-    {
-     "code": "DAILY_RETURNS",
-     "reward": "5 Lucky Style Spins",
-     "endsAt": "2027-01-02T16:30:00Z",
-     "resmi": true,
-     "s": "b603096ee5",
-     "putusan": "ok"
-    },
-    {
-     "code": "ENCHO_IS_BACK",
-     "reward": "5 Lucky Style Spins",
-     "endsAt": "2027-01-02T16:30:00Z",
-     "resmi": true,
-     "s": "6723c874ad",
+     "s": "d0c630dc7b",
      "bukti": {
       "sumber": [
        "RoCodes.gg"
       ],
-      "hadiahSumber": "5 Lucky Style Spins",
-      "resmi": [
-       {
-        "asal": "Volleyball Legends #codes",
-        "waktu": "2026-12-26T16:29:37.776Z",
-        "url": "https://discord.com/channels/1328110081136398427/1330373891402764338/1586420736174858383",
-        "teks": "# NEW CODES\nDAILY_RETURNS = 5 Lucky Style Spins\nENCHO_IS_BACK = 5 Lucky Style Spins\nBYE_2026 = 5 Lucky Ability Spins\n-# (Lasts until <t:1798907400:F>)"
-       },
-       {
-        "asal": "Volleyball Legends #announcements",
-        "waktu": "2026-12-26T16:29:06.142Z",
-        "url": "https://discord.com/channels/1328110081136398427/1328110082226913470/1586420603492237463",
-        "teks": "…ucky event** is still running non-stop until <t:1798779600:F>\n\n## ANOTHER XMAS PRESENT FOR YOU GUYS!!! 🎁\n**FREE:** 500 Gems -- claim it in game today!\n**QUEST:** Win 10 Ranked Games = **10 Lucky Style Spins**\n\n## NEW CODES\nDAILY_RETURNS = 5 Lucky Style Spins\nENCHO_IS_BACK = 5 Lucky Style Spins\nBYE_2026 = 5 Lucky Ability Spins\n\nThe servers are suffering and so are the Spin Handouts - We're trying to resolve! \nIn the meantime here's a code to make up for it!\n\nSERVERS_ARE_SUFFERING = 5 Lucky spins\n\nExpires <t:1798303500:R>!"
-       }
-      ]
-     }
-    },
-    {
-     "code": "BYE_2026",
-     "reward": "5 Lucky Ability Spins",
-     "endsAt": "2027-01-02T16:30:00Z",
-     "resmi": true,
-     "s": "cdb98e5739",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg"
-      ],
-      "hadiahSumber": "5 Lucky Ability Spins",
-      "resmi": [
-       {
-        "asal": "Volleyball Legends #codes",
-        "waktu": "2026-12-26T16:29:37.776Z",
-        "url": "https://discord.com/channels/1328110081136398427/1330373891402764338/1586420736174858383",
-        "teks": "# NEW CODES\nDAILY_RETURNS = 5 Lucky Style Spins\nENCHO_IS_BACK = 5 Lucky Style Spins\nBYE_2026 = 5 Lucky Ability Spins\n-# (Lasts until <t:1798907400:F>)"
-       },
-       {
-        "asal": "Volleyball Legends #announcements",
-        "waktu": "2026-12-26T16:29:06.142Z",
-        "url": "https://discord.com/channels/1328110081136398427/1328110082226913470/1586420603492237463",
-        "teks": "…op until <t:1798779600:F>\n\n## ANOTHER XMAS PRESENT FOR YOU GUYS!!! 🎁\n**FREE:** 500 Gems -- claim it in game today!\n**QUEST:** Win 10 Ranked Games = **10 Lucky Style Spins**\n\n## NEW CODES\nDAILY_RETURNS = 5 Lucky Style Spins\nENCHO_IS_BACK = 5 Lucky Style Spins\nBYE_2026 = 5 Lucky Ability Spins\n\nThe servers are suffering and so are the Spin Handouts - We're trying to resolve! \nIn the meantime here's a code to make up for it!\n\nSERVERS_ARE_SUFFERING = 5 Lucky spins\n\nExpires <t:1798303500:R>!"
-       }
-      ]
-     }
-    }
-   ],
-   "titip": [
-    {
-     "code": "SHINY_ROCKS",
-     "reward": "100 Gems",
-     "sejak": "2026-12-30T17:22:11.948Z",
-     "endsAt": "2026-12-31T04:55:00.000Z",
-     "resmi": true,
-     "date": "2026-12-30T17:22:11.948Z"
-    },
-    {
-     "code": "EVEN_SHINIER_ROCKS",
-     "reward": "200 Gems",
-     "sejak": "2026-12-30T17:22:11.948Z",
-     "endsAt": "2026-12-31T05:21:00.000Z",
-     "resmi": true,
-     "date": "2026-12-30T17:22:11.948Z"
-    },
-    {
-     "code": "THIS_ONE_ISNT_COAL",
-     "reward": "100 Gems",
-     "sejak": "2026-12-30T17:22:11.948Z",
-     "endsAt": "2026-12-31T05:49:00.000Z",
-     "resmi": true,
-     "date": "2026-12-30T17:22:11.948Z"
-    },
-    {
-     "code": "SHINY_SOCKS",
-     "reward": "Coal",
-     "sejak": "2026-12-30T17:22:11.948Z",
-     "endsAt": "2026-12-31T05:14:00.000Z",
-     "resmi": true,
-     "date": "2026-12-30T17:22:11.948Z"
-    }
-   ]
-  },
-  "roblox:spear-and-hatch": {
-   "nama": "Spear and Hatch",
-   "slug": "spear-and-hatch",
-   "pemain": 12167,
-   "jenis": "baru",
-   "sejak": "2026-12-30T18:15:29.926Z",
-   "kode": [
-    {
-     "code": "UPDATE6.5",
-     "reward": "Void Throw, Double Luck (15 minutes), Double Cash (15 minutes)",
-     "baru": true,
-     "s": "44b26ab48a",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg"
-      ],
-      "hadiahSumber": "Void Throw, Double Luck (15 minutes), Double Cash (15 minutes)",
+      "hadiahSumber": "+167 Lucky Block",
       "resmi": []
      }
     },
     {
-     "code": "UPDATE6.7",
-     "reward": "Void Throw, Double Luck (15 minutes), Double Cash (15 minutes), Double Power (15 minutes)",
+     "code": "xtv93",
+     "reward": "+167 Lucky Block",
      "baru": true,
-     "s": "99344a5cf1",
+     "s": "f2ce304403",
      "bukti": {
       "sumber": [
        "RoCodes.gg"
       ],
-      "hadiahSumber": "Void Throw, Double Luck (15 minutes), Double Cash (15 minutes), Double Power (15 minutes)",
+      "hadiahSumber": "+167 Lucky Block",
       "resmi": []
      }
     },
     {
-     "code": "UPDATE5",
-     "reward": "Void Throw, Double Luck (15 minutes), Double Cash (15 minutes)",
+     "code": "hmj05",
+     "reward": "+167 Lucky Block",
      "baru": true,
-     "s": "ba09031a8a",
+     "s": "e6937c2a0f",
      "bukti": {
       "sumber": [
        "RoCodes.gg"
       ],
-      "hadiahSumber": "Void Throw, Double Luck (15 minutes), Double Cash (15 minutes)",
+      "hadiahSumber": "+167 Lucky Block",
       "resmi": []
      }
     },
     {
-     "code": "PARTY",
-     "reward": "2 Void Throws, Double Power (30 minutes)",
+     "code": "bnf28",
+     "reward": "+167 Lucky Block",
      "baru": true,
-     "s": "71913d01ef",
+     "s": "a042a4172c",
      "bukti": {
       "sumber": [
        "RoCodes.gg"
       ],
-      "hadiahSumber": "2 Void Throws, Double Power (30 minutes)",
+      "hadiahSumber": "+167 Lucky Block",
       "resmi": []
      }
     },
     {
-     "code": "POTIONS",
-     "reward": "Double Luck (15 minutes), Double Cash (15 minutes)",
+     "code": "rqz71",
+     "reward": "+167 Lucky Block",
      "baru": true,
-     "s": "019e3d540e",
+     "s": "33b37ac68d",
      "bukti": {
       "sumber": [
        "RoCodes.gg"
       ],
-      "hadiahSumber": "Double Luck (15 minutes), Double Cash (15 minutes)",
+      "hadiahSumber": "+167 Lucky Block",
       "resmi": []
      }
     },
     {
-     "code": "REALM",
-     "reward": "2 Void Throws, Double Luck (15 minutes), Double Power (15 minutes), Double Cash (15 minutes)",
-     "resmi": true,
-     "s": "b952b8d404",
+     "code": "50mvisits",
+     "reward": "1 Trophy Lucky Block",
+     "s": "02a9ae6a07",
      "bukti": {
       "sumber": [
-       "RoCodes.gg"
+       "Roblox Den"
       ],
-      "hadiahSumber": "2 Void Throws, Double Luck (15 minutes), Double Power (15 minutes), Double Cash (15 minutes)",
-      "resmi": [
-       {
-        "asal": "deskripsi game di Roblox",
-        "teks": "🎁 NEW CODES: REALM & UPDATE6\n\n🌌 THE CORRUPTION UPDATE — REALM II IS LIVE!\n\n🥚 Welcome to Spear and Hatch!\n\n🎯 Master your throws and hatch legendary creatures!\n💪 Train to gain Power and unlock new worlds!\n🔱 Collect powerful spears for MORE LUCK!\n💰 Earn money, even while OFF…"
-       }
-      ]
+      "hadiahSumber": "1 Trophy Lucky Block",
+      "resmi": []
      }
     },
     {
-     "code": "UPDATE6",
-     "reward": "Void Throw, Double Luck (15 minutes), Double Cash (15 minutes)",
-     "resmi": true,
-     "s": "9b6ca57412",
+     "code": "gkp31",
+     "reward": "1x 67 Lucky Block",
+     "s": "a28b0c1791",
      "bukti": {
       "sumber": [
-       "RoCodes.gg"
+       "Roblox Den"
       ],
-      "hadiahSumber": "Void Throw, Double Luck (15 minutes), Double Cash (15 minutes)",
-      "resmi": [
-       {
-        "asal": "deskripsi game di Roblox",
-        "teks": "🎁 NEW CODES: REALM & UPDATE6\n\n🌌 THE CORRUPTION UPDATE — REALM II IS LIVE!\n\n🥚 Welcome to Spear and Hatch!\n\n🎯 Master your throws and hatch legendary creatures!\n💪 Train to gain Power and unlock new worlds!\n🔱 Collect powerful spears for MORE LUCK!\n💰 Earn money, even while OFFLINE!\n🌍 E…"
-       }
-      ]
+      "hadiahSumber": "1x 67 Lucky Block",
+      "resmi": []
      }
     },
     {
-     "code": "ASCEND",
-     "reward": "Double Luck (15 minutes), Double Cash (15 minutes)",
-     "s": "2ef2f0f39a",
+     "code": "qvt83",
+     "reward": "1x 67 Lucky Block",
+     "s": "25181e7321",
      "bukti": {
       "sumber": [
-       "RoCodes.gg"
+       "Roblox Den"
       ],
-      "hadiahSumber": "Double Luck (15 minutes), Double Cash (15 minutes)",
+      "hadiahSumber": "1x 67 Lucky Block",
+      "resmi": []
+     }
+    },
+    {
+     "code": "hzm52",
+     "reward": "1x 67 Lucky Block",
+     "s": "d7af486072",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "1x 67 Lucky Block",
+      "resmi": []
+     }
+    },
+    {
+     "code": "lrw69",
+     "reward": "1x 67 Lucky Block",
+     "s": "639f1f680b",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "1x 67 Lucky Block",
       "resmi": []
      }
     }
    ],
    "titip": [
     {
-     "game": "spear-and-hatch",
-     "gameName": "Spear and Hatch",
+     "game": "build-a-pet-factory",
+     "gameName": "Build A Pet Factory",
      "source": "RoCodes.gg",
      "sources": [
       "RoCodes.gg"
      ],
      "sourceUrls": {
-      "RoCodes.gg": "https://rocodes.gg/codes/spear-and-hatch"
+      "RoCodes.gg": "https://rocodes.gg/codes/build-a-pet-factory"
      },
-     "code": "UPDATE6.7",
-     "reward": "Void Throw, Double Luck (15 minutes), Double Cash (15 minutes), Double Power (15 minutes)",
-     "date": "2026-12-30T17:40:06.763Z",
+     "code": "dwk46",
+     "reward": "+167 Lucky Block",
+     "date": "2026-12-30T18:00:08.987Z",
      "endsAt": null,
-     "verified": true,
-     "firstSeenAt": "2026-12-30T18:01:46.136Z",
-     "fetchedAt": "2026-12-30T18:01:46.136Z"
+     "verified": false,
+     "firstSeenAt": "2026-12-30T18:22:34.887Z",
+     "fetchedAt": "2026-12-30T18:22:34.887Z"
     },
     {
-     "game": "spear-and-hatch",
-     "gameName": "Spear and Hatch",
+     "game": "build-a-pet-factory",
+     "gameName": "Build A Pet Factory",
      "source": "RoCodes.gg",
      "sources": [
       "RoCodes.gg"
      ],
      "sourceUrls": {
-      "RoCodes.gg": "https://rocodes.gg/codes/spear-and-hatch"
+      "RoCodes.gg": "https://rocodes.gg/codes/build-a-pet-factory"
      },
-     "code": "UPDATE6.5",
-     "reward": "Void Throw, Double Luck (15 minutes), Double Cash (15 minutes)",
-     "date": "2026-12-30T17:40:06.915Z",
+     "code": "xtv93",
+     "reward": "+167 Lucky Block",
+     "date": "2026-12-30T18:00:08.486Z",
      "endsAt": null,
-     "verified": true,
-     "firstSeenAt": "2026-12-30T18:01:46.136Z",
-     "fetchedAt": "2026-12-30T18:01:46.136Z"
+     "verified": false,
+     "firstSeenAt": "2026-12-30T18:22:34.887Z",
+     "fetchedAt": "2026-12-30T18:22:34.887Z"
     },
     {
-     "game": "spear-and-hatch",
-     "gameName": "Spear and Hatch",
+     "game": "build-a-pet-factory",
+     "gameName": "Build A Pet Factory",
      "source": "RoCodes.gg",
      "sources": [
       "RoCodes.gg"
      ],
      "sourceUrls": {
-      "RoCodes.gg": "https://rocodes.gg/codes/spear-and-hatch"
+      "RoCodes.gg": "https://rocodes.gg/codes/build-a-pet-factory"
      },
-     "code": "UPDATE5",
-     "reward": "Void Throw, Double Luck (15 minutes), Double Cash (15 minutes)",
-     "date": "2026-12-30T17:40:06.354Z",
+     "code": "hmj05",
+     "reward": "+167 Lucky Block",
+     "date": "2026-12-30T17:59:57.558Z",
      "endsAt": null,
-     "verified": true,
-     "firstSeenAt": "2026-12-30T18:01:46.136Z",
-     "fetchedAt": "2026-12-30T18:01:46.136Z"
+     "verified": false,
+     "firstSeenAt": "2026-12-30T18:22:34.887Z",
+     "fetchedAt": "2026-12-30T18:22:34.887Z"
     },
     {
-     "game": "spear-and-hatch",
-     "gameName": "Spear and Hatch",
+     "game": "build-a-pet-factory",
+     "gameName": "Build A Pet Factory",
      "source": "RoCodes.gg",
      "sources": [
       "RoCodes.gg"
      ],
      "sourceUrls": {
-      "RoCodes.gg": "https://rocodes.gg/codes/spear-and-hatch"
+      "RoCodes.gg": "https://rocodes.gg/codes/build-a-pet-factory"
      },
-     "code": "POTIONS",
-     "reward": "Double Luck (15 minutes), Double Cash (15 minutes)",
-     "date": "2026-12-30T17:40:05.880Z",
+     "code": "bnf28",
+     "reward": "+167 Lucky Block",
+     "date": "2026-12-30T17:59:43.002Z",
      "endsAt": null,
-     "verified": true,
-     "firstSeenAt": "2026-12-30T18:01:46.136Z",
-     "fetchedAt": "2026-12-30T18:01:46.136Z"
+     "verified": false,
+     "firstSeenAt": "2026-12-30T18:22:34.887Z",
+     "fetchedAt": "2026-12-30T18:22:34.887Z"
     },
     {
-     "game": "spear-and-hatch",
-     "gameName": "Spear and Hatch",
+     "game": "build-a-pet-factory",
+     "gameName": "Build A Pet Factory",
      "source": "RoCodes.gg",
      "sources": [
       "RoCodes.gg"
      ],
      "sourceUrls": {
-      "RoCodes.gg": "https://rocodes.gg/codes/spear-and-hatch"
+      "RoCodes.gg": "https://rocodes.gg/codes/build-a-pet-factory"
      },
-     "code": "PARTY",
-     "reward": "2 Void Throws, Double Power (30 minutes)",
-     "date": "2026-12-30T17:40:06.201Z",
+     "code": "rqz71",
+     "reward": "+167 Lucky Block",
+     "date": "2026-12-30T17:59:32.484Z",
      "endsAt": null,
-     "verified": true,
-     "firstSeenAt": "2026-12-30T18:01:46.136Z",
-     "fetchedAt": "2026-12-30T18:01:46.136Z"
-    }
-   ]
-  },
-  "roblox:ride-storm": {
-   "nama": "Ride Storm",
-   "slug": "ride-storm",
-   "pemain": 6780,
-   "jenis": "baru",
-   "sejak": "2026-12-30T18:15:29.926Z",
-   "kode": [
-    {
-     "code": "NEWYEAR27",
-     "reward": null,
-     "baru": true,
-     "s": "589dcdeac1",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "resmi": []
-     }
-    },
-    {
-     "code": "CHRISTMAS",
-     "reward": null,
-     "baru": true,
-     "s": "65d9527232",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "resmi": []
-     }
-    },
-    {
-     "code": "MINIUPDATE",
-     "reward": null,
-     "s": "544cbe2ea4",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg"
-      ],
-      "resmi": []
-     }
-    },
-    {
-     "code": "110KLIKES",
-     "reward": "10000 Cash",
-     "s": "38ad84b0d1",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg"
-      ],
-      "hadiahSumber": "10000 Cash",
-      "resmi": []
-     }
-    }
-   ],
-   "titip": [
-    {
-     "code": "NEWYEAR27",
-     "reward": "",
-     "denSejak": "2026-12-30T13:55:39.243Z",
-     "firstSeenAt": "2026-12-30T18:01:46.136Z",
-     "date": "2026-12-30T13:55:39.243Z"
-    },
-    {
-     "code": "CHRISTMAS",
-     "reward": "",
-     "denSejak": "2026-12-30T13:55:39.243Z",
-     "firstSeenAt": "2026-12-30T18:01:46.136Z",
-     "date": "2026-12-30T13:55:39.243Z"
-    }
-   ]
-  },
-  "roblox:doomsday-defense": {
-   "nama": "Doomsday Defense",
-   "slug": "doomsday-defense",
-   "pemain": 6288,
-   "jenis": "baru",
-   "sejak": "2026-12-30T17:38:45.186Z",
-   "kode": [
-    {
-     "code": "6KCCU",
-     "reward": null,
-     "baru": true,
-     "resmi": true,
-     "s": "5b01458999",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "Doomsday Defense #codes",
-        "waktu": "2026-12-30T17:27:44.287Z",
-        "url": "https://discord.com/channels/1580292175906869372/1580407034581491712/1587884911124156431",
-        "teks": "6KCCU"
-       }
-      ]
-     }
-    },
-    {
-     "code": "4KCCU",
-     "reward": "10 Trait Rerolls + 2,000 Gems",
-     "baru": true,
-     "resmi": true,
-     "s": "8c5dffb205",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "Doomsday Defense #codes",
-        "waktu": "2026-12-30T17:11:16.632Z",
-        "url": "https://discord.com/channels/1580292175906869372/1580407034581491712/1587880768598843433",
-        "teks": "4KCCU \n5KCCU \nSUPERIOR"
-       },
-       {
-        "asal": "Doomsday Defense #annoucements",
-        "waktu": "2026-12-30T17:02:58.057Z",
-        "url": "https://discord.com/channels/1580292175906869372/1580407051983786115/1587878677423849532",
-        "teks": "@everyone Upd is out! \n4KCCU - 10 Trait Rerolls + 2,000 Gems\n5KCCU - 15 Trait Rerolls + 3,000 New Year Coins + 10 Stat Cubes\nSUPERIOR - 10 Trait Rerolls + 5 Curse Tokens + 50 New Year Stamps"
-       }
-      ]
-     }
-    },
-    {
-     "code": "5KCCU",
-     "reward": "15 Trait Rerolls + 3,000 New Year Coins + 10 Stat Cubes",
-     "baru": true,
-     "resmi": true,
-     "s": "13c21536d3",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "Doomsday Defense #codes",
-        "waktu": "2026-12-30T17:11:16.632Z",
-        "url": "https://discord.com/channels/1580292175906869372/1580407034581491712/1587880768598843433",
-        "teks": "4KCCU \n5KCCU \nSUPERIOR"
-       },
-       {
-        "asal": "Doomsday Defense #annoucements",
-        "waktu": "2026-12-30T17:02:58.057Z",
-        "url": "https://discord.com/channels/1580292175906869372/1580407051983786115/1587878677423849532",
-        "teks": "@everyone Upd is out! \n4KCCU - 10 Trait Rerolls + 2,000 Gems\n5KCCU - 15 Trait Rerolls + 3,000 New Year Coins + 10 Stat Cubes\nSUPERIOR - 10 Trait Rerolls + 5 Curse Tokens + 50 New Year Stamps"
-       }
-      ]
-     }
-    },
-    {
-     "code": "SUPERIOR",
-     "reward": "10 Trait Rerolls + 5 Curse Tokens + 50 New Year Stamps",
-     "baru": true,
-     "resmi": true,
-     "s": "0a4f81bd53",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "Doomsday Defense #codes",
-        "waktu": "2026-12-30T17:11:16.632Z",
-        "url": "https://discord.com/channels/1580292175906869372/1580407034581491712/1587880768598843433",
-        "teks": "4KCCU \n5KCCU \nSUPERIOR"
-       },
-       {
-        "asal": "Doomsday Defense #annoucements",
-        "waktu": "2026-12-30T17:02:58.057Z",
-        "url": "https://discord.com/channels/1580292175906869372/1580407051983786115/1587878677423849532",
-        "teks": "@everyone Upd is out! \n4KCCU - 10 Trait Rerolls + 2,000 Gems\n5KCCU - 15 Trait Rerolls + 3,000 New Year Coins + 10 Stat Cubes\nSUPERIOR - 10 Trait Rerolls + 5 Curse Tokens + 50 New Year Stamps"
-       }
-      ]
-     }
-    },
-    {
-     "code": "2kCCU",
-     "reward": "Likely rewards: 15 Trait Rerolls and 5,000 Winter Coins",
-     "resmi": true,
-     "s": "02a8306115",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "Likely rewards: 15 Trait Rerolls and 5,000 Winter Coins",
-      "resmi": [
-       {
-        "asal": "Doomsday Defense #codes (dimasukkan manual)",
-        "waktu": "2026-12-23T23:38:52Z",
-        "url": "https://discord.com/channels/1580292175906869372/1580407034581491712/1585441597812646110",
-        "teks": "2kCCU"
-       }
-      ]
-     }
-    },
-    {
-     "code": "1kCCU",
-     "reward": "Likely rewards: 10 Trait Rerolls and 1,000 Gems",
-     "resmi": true,
-     "s": "df4a748a22",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "Likely rewards: 10 Trait Rerolls and 1,000 Gems",
-      "resmi": [
-       {
-        "asal": "Doomsday Defense #codes (dimasukkan manual)",
-        "waktu": "2026-12-23T17:06:57Z",
-        "url": "https://discord.com/channels/1580292175906869372/1580407034581491712/1585342964798857289",
-        "teks": "1kCCU"
-       }
-      ]
-     }
-    },
-    {
-     "code": "Christmas!",
-     "reward": "Likely rewards: 15 Trait Rerolls, 1,000 Gems and 10,000 Winter Coins",
-     "resmi": true,
-     "s": "a23f3681e6",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "Likely rewards: 15 Trait Rerolls, 1,000 Gems and 10,000 Winter Coins",
-      "resmi": [
-       {
-        "asal": "Doomsday Defense #codes (dimasukkan manual)",
-        "waktu": "2026-12-23T17:00:53Z",
-        "url": "https://discord.com/channels/1580292175906869372/1580407034581491712/1585341439670227198",
-        "teks": "Christmas!\n2x!"
-       }
-      ]
-     }
-    },
-    {
-     "code": "2x!",
-     "reward": "Likely rewards: 10 Trait Rerolls, 5,000 Winter Coins and 10 Stat Cubes",
-     "resmi": true,
-     "s": "88a1ff0a6d",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "Likely rewards: 10 Trait Rerolls, 5,000 Winter Coins and 10 Stat Cubes",
-      "resmi": [
-       {
-        "asal": "Doomsday Defense #codes (dimasukkan manual)",
-        "waktu": "2026-12-23T17:00:53Z",
-        "url": "https://discord.com/channels/1580292175906869372/1580407034581491712/1585341439670227198",
-        "teks": "Christmas!\n2x!"
-       }
-      ]
-     }
-    },
-    {
-     "code": "ChristmasSoon!",
-     "reward": "Likely rewards: 800 Gems and 8 Trait Rerolls",
-     "resmi": true,
-     "s": "d81b2949ee",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "Likely rewards: 800 Gems and 8 Trait Rerolls",
-      "resmi": [
-       {
-        "asal": "Doomsday Defense #codes (dimasukkan manual)",
-        "waktu": "2026-12-20T17:37:12Z",
-        "url": "https://discord.com/channels/1580292175906869372/1580407034581491712/1584263413755027478",
-        "teks": "ChristmasSoon!\nPATCH"
-       }
-      ]
-     }
-    },
-    {
-     "code": "PATCH",
-     "reward": "Likely rewards: 500 Gems",
-     "resmi": true,
-     "s": "f242c67afd",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "Likely rewards: 500 Gems",
-      "resmi": [
-       {
-        "asal": "Doomsday Defense #codes (dimasukkan manual)",
-        "waktu": "2026-12-20T17:37:12Z",
-        "url": "https://discord.com/channels/1580292175906869372/1580407034581491712/1584263413755027478",
-        "teks": "ChristmasSoon!\nPATCH"
-       }
-      ]
-     }
-    }
-   ],
-   "titip": [
-    {
-     "code": "4KCCU",
-     "reward": "10 Trait Rerolls + 2,000 Gems",
-     "sejak": "2026-12-30T17:11:16.632Z",
-     "resmi": true,
-     "date": "2026-12-30T17:11:16.632Z"
-    },
-    {
-     "code": "5KCCU",
-     "reward": "15 Trait Rerolls + 3,000 New Year Coins + 10 Stat Cubes",
-     "sejak": "2026-12-30T17:11:16.632Z",
-     "resmi": true,
-     "date": "2026-12-30T17:11:16.632Z"
-    },
-    {
-     "code": "SUPERIOR",
-     "reward": "10 Trait Rerolls + 5 Curse Tokens + 50 New Year Stamps",
-     "sejak": "2026-12-30T17:11:16.632Z",
-     "resmi": true,
-     "date": "2026-12-30T17:11:16.632Z"
-    },
-    {
-     "code": "6KCCU",
-     "reward": "",
-     "sejak": "2026-12-30T17:27:44.287Z",
-     "resmi": true,
-     "date": "2026-12-30T17:27:44.287Z"
-    }
-   ]
-  },
-  "roblox:survive-purge-night": {
-   "nama": "Survive Purge Night",
-   "slug": "survive-purge-night",
-   "pemain": 2408,
-   "jenis": "susulan",
-   "sejak": "2026-12-30T18:15:29.926Z",
-   "kode": [
-    {
-     "code": "PURGENIGHT",
-     "reward": null,
-     "resmi": true,
-     "s": "5c57288e6b",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "deskripsi game di Roblox",
-        "teks": "…loses in. Stay inside the safe area!\n\n🎮 FEATURES\n🔫 Pistols, SMGs, rifles, shotguns & snipers\n🗡️ Melee with block & parry\n🤝 Team up, revive downed allies\n📦 Rare cases & supply drops\n🚪 Lock, kick & break doors\n🎨 Gun skin crates + avatar creator\n\n📦 Codes\nPURGENIGHT\t\nBETRAY\t\nNEWYEAR2027\n\n⌨️ CONTROLS\nWASD - Move | Shift - Sprint\nC - Crouch / Slide | Ctrl - Shift Lock\nE - Interact / Search | G - Lock Door\nK - Kick Door | T - Allies\n1-9 - Hotbar\n📱 Full mobile support!\n\n💡 TIPS\n✅ Loot fast during the day\n✅ Lock doors to slo…"
-       }
-      ]
-     }
-    },
-    {
-     "code": "BETRAY",
-     "reward": null,
-     "resmi": true,
-     "s": "e8b44aca46",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "deskripsi game di Roblox",
-        "teks": "…ay inside the safe area!\n\n🎮 FEATURES\n🔫 Pistols, SMGs, rifles, shotguns & snipers\n🗡️ Melee with block & parry\n🤝 Team up, revive downed allies\n📦 Rare cases & supply drops\n🚪 Lock, kick & break doors\n🎨 Gun skin crates + avatar creator\n\n📦 Codes\nPURGENIGHT\t\nBETRAY\t\nNEWYEAR2027\n\n⌨️ CONTROLS\nWASD - Move | Shift - Sprint\nC - Crouch / Slide | Ctrl - Shift Lock\nE - Interact / Search | G - Lock Door\nK - Kick Door | T - Allies\n1-9 - Hotbar\n📱 Full mobile support!\n\n💡 TIPS\n✅ Loot fast during the day\n✅ Lock doors to slow enemie…"
-       }
-      ]
-     }
-    },
-    {
-     "code": "NEWYEAR2027",
-     "reward": null,
-     "resmi": true,
-     "s": "bf8a4d012e",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "deskripsi game di Roblox",
-        "teks": "…e the safe area!\n\n🎮 FEATURES\n🔫 Pistols, SMGs, rifles, shotguns & snipers\n🗡️ Melee with block & parry\n🤝 Team up, revive downed allies\n📦 Rare cases & supply drops\n🚪 Lock, kick & break doors\n🎨 Gun skin crates + avatar creator\n\n📦 Codes\nPURGENIGHT\t\nBETRAY\t\nNEWYEAR2027\n\n⌨️ CONTROLS\nWASD - Move | Shift - Sprint\nC - Crouch / Slide | Ctrl - Shift Lock\nE - Interact / Search | G - Lock Door\nK - Kick Door | T - Allies\n1-9 - Hotbar\n📱 Full mobile support!\n\n💡 TIPS\n✅ Loot fast during the day\n✅ Lock doors to slow enemies\n✅ Heal befo…"
-       }
-      ]
-     }
+     "verified": false,
+     "firstSeenAt": "2026-12-30T18:22:34.887Z",
+     "fetchedAt": "2026-12-30T18:22:34.887Z"
     }
    ]
   }

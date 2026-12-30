@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T18:01:13.526Z",
+ "updatedAt": "2026-12-30T18:21:59.921Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -34,7 +34,7 @@
   "1583710403215630387": "1587794883517620307",
   "1583839939781599292": "1587168995088539821",
   "1584088213268594859": "1587837271350972599",
-  "1584114733475438642": "1587885135590850802",
+  "1584114733475438642": "1587896334105706591",
   "1584467313623699549": "1587613884053725439",
   "1584487925129805874": "1587810788310130691",
   "1584636479571886150": "1587845073050140835",
@@ -1842,18 +1842,6 @@
    ],
    "cuplikan": "`WINTERGIFTNTE` - <:Annulith:1496424845146193950> x30, <:SeniorHunterGuide:1496425899321589811> x3, <:Fons:1499352073073070200> x50000 Available until <t:1801411140:f> -# How to Redeem: > In-game Menu (ESC) -> (...) -> Redeem Code -# @Gift Code",
    "ai": true
-  },
-  {
-   "id": "1585625650167943259",
-   "waktu": "2026-12-24T11:50:14.500000+00:00",
-   "game": "zzz",
-   "platform": "mobile",
-   "server": "Zenless Zone Zero Official",
-   "url": "https://discord.com/channels/951972846152859699/972767979752275988/1585598800544927884",
-   "channelAsal": "Zenless Zone Zero Official #twitter-feed",
-   "kode": [],
-   "kandidat": [],
-   "cuplikan": "https://vxtwitter.com/ZZZ_EN/status/2136039179293200411 As the Year Ends | Beyond the Spotlight Getting some much-needed rest on a long-overdue vacation is more important, don't you think? But for today, even the superstars are... \"Eve~ quit workin' for a sec and come here! You h"
   },
   {
    "id": "1585628264234360934",
@@ -20717,6 +20705,88 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "6KCCU",
+   "ai": true
+  },
+  {
+   "id": "1587893786929926186",
+   "waktu": "2026-12-30T18:00:29.734Z",
+   "game": "volleyballlegends",
+   "platform": "roblox",
+   "server": "Volleyball Legends",
+   "url": "https://discord.com/channels/1328110081136398427/1358889836098093180/1587893154806501522",
+   "channelAsal": "Volleyball Legends #sub-announcements",
+   "kode": [
+    {
+     "code": "BIG_DAY_TOMORROW",
+     "reward": null,
+     "endsAt": "2026-12-31T06:10:00.000Z"
+    }
+   ],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "last code for today, save your energy for tomorrow ``` BIG_DAY_TOMORROW ``` EXPIRES <t:1798697400:R> That makes 600 gems from codes today! The daily present has another 750 gems, plus 10 lucky spins if you finish the quest!",
+   "ai": true
+  },
+  {
+   "id": "1587893818412507249",
+   "waktu": "2026-12-30T18:02:28.188Z",
+   "game": "volleyballlegends",
+   "platform": "roblox",
+   "server": "Volleyball Legends",
+   "url": "https://discord.com/channels/1328110081136398427/1330373891402764338/1587893651638452347",
+   "channelAsal": "Volleyball Legends #codes",
+   "kode": [
+    {
+     "code": "HURRY_BEFORE_ITS_GONE",
+     "reward": "67 Yen",
+     "endsAt": "2028-12-29T17:37:00.000Z"
+    },
+    {
+     "code": "SHINY_ROCKS",
+     "reward": "100 Gems",
+     "endsAt": "2026-12-31T04:55:00.000Z"
+    },
+    {
+     "code": "EVEN_SHINIER_ROCKS",
+     "reward": "200 Gems",
+     "endsAt": "2026-12-31T05:21:00.000Z"
+    },
+    {
+     "code": "THIS_ONE_ISNT_COAL",
+     "reward": "100 Gems",
+     "endsAt": "2026-12-31T05:49:00.000Z"
+    },
+    {
+     "code": "BIG_DAY_TOMORROW",
+     "reward": "200 Gems",
+     "endsAt": "2026-12-31T06:10:00.000Z"
+    },
+    {
+     "code": "SHINY_SOCKS",
+     "reward": "Coal",
+     "endsAt": "2026-12-31T05:14:00.000Z"
+    }
+   ],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "# TEMPORARY CODES HURRY_BEFORE_ITS_GONE = 67 Yen (Expires <t:1861724220:R> ???) SHINY_ROCKS = 100 Gems (Expires <t:1798692900:R>) EVEN_SHINIER_ROCKS = 200 Gems (Expires <t:1798694460:R>) SHINY_SOCKS = Coal (Expires <t:1798694040:R>) THIS_ONE_ISNT_COAL = 100 Gems (Expires <t:17986",
+   "ai": true
+  },
+  {
+   "id": "1587896334105706591",
+   "waktu": "2026-12-30T18:12:39.288Z",
+   "game": "anime-crusaders",
+   "platform": "roblox",
+   "server": "Anime Crusaders X",
+   "url": "https://discord.com/channels/1216386578856022066/1399381660977598575/1587896214777503796",
+   "channelAsal": "Anime Crusaders X #sub-anncs",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "ban appeals from the past 48 hours have been buggy aswell, if someone you know sent an appeal in that timeframe and they never got a response at all, that is likely the reason and they will have to submit another one.",
    "ai": true
   }
  ]
