@@ -8105,3 +8105,18 @@ Kode:
 - **3KLIKES** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
 Catatan AI: Kode 3KLIKES disebut dengan 'USE CODE'. Hadiahnya tidak disebutkan, dan 'Every 1,000 likes a new code' bukan kode.
 
+## 2026-12-30 14:17 UTC — API (claude-haiku-5-5)
+Dibaca 2 deskripsi · 0 kode · 0 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+### color-match-asmr · 0 pemain
+Versi 2026-12-30 14:13 UTC · game baru dipantau / potret pertama
+Kode: tidak ada
+Catatan AI: Tidak ada kode redeem. 'hex code' merujuk ke warna, dan 'Join KridDev' adalah ajakan bergabung ke grup.
+
+### Simple Drift · 2469 pemain · [deskripsi](https://www.roblox.com/games/72708474319092/)
+Versi 2026-12-30 14:13 UTC · berubah +1/−1 baris
+  + `🎁 Play 45 min and join Drift and Have Fun! for a FREE Cuneo 800, $5,000 and +15% cash.`
+  − `🎁 Play 45 min, favorite the game and join Drift and Have Fun! for a FREE Cuneo 800, $5,000 and +15% cash.`
+Kode: tidak ada
+Catatan AI: Tidak ada kode redeem. 'Join Drift and Have Fun!' adalah ajakan bergabung ke grup, bukan kode yang diketik.
+

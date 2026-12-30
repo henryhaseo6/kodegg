@@ -65,10 +65,145 @@
     }
    ]
   },
+  "roblox:ascendia-online": {
+   "nama": "Ascendia Online",
+   "slug": "ascendia-online",
+   "pemain": 10393,
+   "jenis": "baru",
+   "sejak": "2026-12-30T14:18:02.115Z",
+   "kode": [
+    {
+     "code": "40KMEMBERS",
+     "reward": "3x Drop for 1 hour",
+     "baru": true,
+     "resmi": true,
+     "s": "52f9efd31e",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "Ascendia Online",
+        "waktu": "2026-12-30T13:56:38.682Z",
+        "url": "https://discord.com/channels/1571014994550849537/1582601493280723045/1587831787726573581",
+        "teks": "40KMEMBERS - 3x Drop for 1 hour <@&1571795803138424892>"
+       }
+      ]
+     }
+    },
+    {
+     "code": "LASTXMASRESTART",
+     "reward": "10 Race Spins, 10 Lineage Spins, 5 Blessing Spins, 3x Drops for 1 Hour",
+     "resmi": true,
+     "s": "edf9177695",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "10 Race Spins, 10 Lineage Spins, 5 Blessing Spins, 3x Drops for 1 Hour",
+      "resmi": [
+       {
+        "asal": "Ascendia Online",
+        "waktu": "2026-12-26T02:35:19.956000+00:00",
+        "teks": "…ssings\nmode codes through out the day\nImage\nthe boss does % based damage and u do a min of 2.5k damage for the under lvl 130\n@everyone restarting servers now health of krampus is halfed required damage is 600k \naccessorys buffed\n@everyone FINal restart code : LASTXMASRESTART\nZEUS MADE A CODE w ZEUS : ZEUSXMAS\nalso the code: xmas doesnt work stop spamming please\n[Zeus] PING ME INSTEAD [ASCN], Role icon, Community Manager — 12:40 AM\nW Iby and Zeus\nalso guys camera fix will happen tomorrow\nand the hats making u bald\nto small fixes\n[…"
+       }
+      ]
+     }
+    },
+    {
+     "code": "ZEUSXMAS",
+     "reward": "5 Race Spins, 5 Lineage Spins, 3 Blessing Spins",
+     "resmi": true,
+     "s": "4ba7dd51d2",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "5 Race Spins, 5 Lineage Spins, 3 Blessing Spins",
+      "resmi": [
+       {
+        "asal": "Ascendia Online",
+        "waktu": "2026-12-26T02:35:19.956000+00:00",
+        "teks": "…e\nthe boss does % based damage and u do a min of 2.5k damage for the under lvl 130\n@everyone restarting servers now health of krampus is halfed required damage is 600k \naccessorys buffed\n@everyone FINal restart code : LASTXMASRESTART\nZEUS MADE A CODE w ZEUS : ZEUSXMAS\nalso the code: xmas doesnt work stop spamming please\n[Zeus] PING ME INSTEAD [ASCN], Role icon, Community Manager — 12:40 AM\nW Iby and Zeus\nalso guys camera fix will happen tomorrow\nand the hats making u bald\nto small fixes\n[Zeus] PING ME INSTEAD [ASCN], Role…"
+       }
+      ]
+     }
+    },
+    {
+     "code": "ZeusFix",
+     "reward": "10 Race Spins, 10 Lineage Spins, 3 Blessing Spins, 3x Drops for 20 Minutes",
+     "resmi": true,
+     "s": "992e1e404a",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "10 Race Spins, 10 Lineage Spins, 3 Blessing Spins, 3x Drops for 20 Minutes",
+      "resmi": [
+       {
+        "asal": "Ascendia Online",
+        "waktu": "2026-12-26T02:35:19.956000+00:00",
+        "teks": "…ing u bald\nto small fixes\n[Zeus] PING ME INSTEAD [ASCN], Role icon, Community Manager — 3:26 AM\n@everyone monarch race giveaway is now up! Sorry for the late fix peeps❤️\n[Zeus] PING ME INSTEAD [ASCN], Role icon, Community Manager — 3:38 AM\n@everyone Use code: ZeusFix\n\nSmall fix made for monarch giveaway bug that we have now fixed so make sure to enter that giveaway"
+       }
+      ]
+     }
+    },
+    {
+     "code": "500CCU",
+     "reward": "10 Race, 10 Lineage & 3 Blessing Spins",
+     "resmi": true,
+     "s": "af1f7d98eb",
+     "putusan": "ok"
+    },
+    {
+     "code": "400CCU",
+     "reward": "5 Race Spins",
+     "resmi": true,
+     "s": "cabee809d7",
+     "putusan": "ok"
+    },
+    {
+     "code": "Wrath",
+     "reward": "3 Blessing Spins",
+     "resmi": true,
+     "s": "067257fd27",
+     "putusan": "ok"
+    },
+    {
+     "code": "FADE",
+     "reward": "3x Drop Rate (1 Hour)",
+     "resmi": true,
+     "s": "44c9d0b78f",
+     "putusan": "ok"
+    },
+    {
+     "code": "WhoDecidedThat",
+     "reward": "2 Blessing Spins",
+     "resmi": true,
+     "s": "bff7316782",
+     "putusan": "ok"
+    },
+    {
+     "code": "Sunshine",
+     "reward": "5 Race & 5 Lineage Spins",
+     "resmi": true,
+     "s": "e68de9e55d",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "code": "40KMEMBERS",
+     "reward": "3x Drop for 1 hour",
+     "sejak": "2026-12-30T13:56:38.682Z",
+     "resmi": true,
+     "date": "2026-12-30T13:56:38.682Z"
+    }
+   ]
+  },
   "roblox:my-anime-mine": {
    "nama": "My Anime Mine",
    "slug": "my-anime-mine",
-   "pemain": 5778,
+   "pemain": 5814,
    "jenis": "baru",
    "sejak": "2026-12-30T14:07:24.337Z",
    "kode": [
@@ -163,7 +298,7 @@
   "roblox:fireworks-playground": {
    "nama": "Fireworks Playground",
    "slug": "fireworks-playground",
-   "pemain": 2177,
+   "pemain": 2100,
    "jenis": "susulan",
    "sejak": "2026-12-30T14:07:24.337Z",
    "kode": [
