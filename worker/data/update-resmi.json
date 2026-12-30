@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T04:27:59.628Z",
+ "updatedAt": "2026-12-30T04:51:38.802Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -8311,15 +8311,29 @@
    {
     "id": "1586936643078848573",
     "waktu": "2026-12-27T23:57:47.284Z",
-    "url": "https://discord.com/channels/741281919135907991/741281919320195127/1586895906811412653",
+    "url": "https://discord.com/channels/741281919135907991/741281919320195127/1587691434214035487",
     "jenis": "event",
     "judul": {
-     "id": "Bonus Bells 3x diperpanjang",
-     "en": "Bells bonus extended to 3x"
+     "id": "Bonus akhir tahun diperpanjang",
+     "en": "Year-end boosts extended"
     },
     "isi": {
-     "id": "Bonus mata uang Bells diperpanjang, dan pengalinya naik menjadi 3x.",
-     "en": "The Bells currency bonus has been extended, and the multiplier is now 3x."
+     "id": "Boost diperpanjang sampai tahun baru: 2x Gym EXP, 2x EXP, 2x Credits, dan 3x Slay Bells.",
+     "en": "The boosts are extended until the new year: 2x Gym EXP, 2x EXP, 2x Credits and 3x Slay Bells."
+    },
+    "rincian": {
+     "id": [
+      "Gym EXP: 2x",
+      "EXP: 2x",
+      "Credits: 2x",
+      "Slay Bells: 3x"
+     ],
+     "en": [
+      "Gym EXP: 2x",
+      "EXP: 2x",
+      "Credits: 2x",
+      "Slay Bells: 3x"
+     ]
     }
    },
    {
@@ -14299,6 +14313,29 @@
   ],
   "zzz": [
    {
+    "id": "1587693517939933217",
+    "waktu": "2026-12-30T04:18:09.348Z",
+    "url": "https://discord.com/channels/951972846152859699/972767979752275988/1587686206228013156",
+    "jenis": "event",
+    "sampai": "2027-01-12",
+    "judul": {
+     "id": "Surprises Are on the Way",
+     "en": "Surprises Are on the Way"
+    },
+    "isi": {
+     "id": "Login total 7 hari selama event untuk mendapat Polychrome ×1.600. Event berlangsung 1 Januari 2027 pukul 10:00 sampai 12 Januari 2027 pukul 03:59 (waktu server).",
+     "en": "Log in for a total of 7 days during the event to get Polychrome ×1,600. The event runs from 1 January 2027 at 10:00 to 12 January 2027 at 03:59 (server time)."
+    },
+    "rincian": {
+     "id": [
+      "Syarat: Inter-Knot Lv. 5 dan membuka fitur Event lewat Main Story Prologue \"The Hare and the Proxy\""
+     ],
+     "en": [
+      "Requirements: Inter-Knot Lv. 5 and unlocking the Event feature in the Main Story Prologue \"The Hare and the Proxy\""
+     ]
+    }
+   },
+   {
     "id": "1587064024636330198",
     "waktu": "2026-12-28T10:08:15.278Z",
     "url": "https://discord.com/channels/951972846152859699/972767979752275988/1587049535752904797",
@@ -16066,7 +16103,13 @@
   "1587675154258067516": "874fcd770bc7",
   "1587683344387154120": "206177619a70",
   "1587684656097140741": "f88a22c9552c",
-  "1587685935837872152": "002302c5dbd0"
+  "1587685935837872152": "002302c5dbd0",
+  "1587693802250838138": "9d052eff9d25",
+  "1587694130644127839": "900c20ee0777",
+  "1587693517939933217": "7caa03e42bc4",
+  "1587692282667073728": "26472062caa5",
+  "1587693928956694580": "e493d1d5d584",
+  "1587694460236464220": "66c7b0f54de2"
  },
  "grupPada": [
   "2026-12-29T09:13:43.760Z",
