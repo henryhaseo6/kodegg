@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T11:32:22.254Z",
+ "updatedAt": "2026-12-30T12:01:26.182Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -20,7 +20,8 @@
   "1585613661584494734",
   "1585708586577952921",
   "1586003492919709857",
-  "1587042077743775836"
+  "1587042077743775836",
+  "1587800388726427859"
  ],
  "lastIds": {
   "1582806347139907654": "1587693802250838138",
@@ -33,7 +34,7 @@
   "1583710403215630387": "1587794883517620307",
   "1583839939781599292": "1587168995088539821",
   "1584088213268594859": "1587685935837872152",
-  "1584114733475438642": "1587794248995176622",
+  "1584114733475438642": "1587800170756710412",
   "1584467313623699549": "1587613884053725439",
   "1584487925129805874": "1587793389976551576",
   "1584636479571886150": "1587752223293579337",
@@ -41,7 +42,8 @@
   "1585613661584494734": "1587433087543935092",
   "1585708586577952921": "1587450388066467892",
   "1586003492919709857": "1587041806720311400",
-  "1587042077743775836": "1587793941506293796"
+  "1587042077743775836": "1587799858826322030",
+  "1587800388726427859": "1587800429004070915"
  },
  "pesan": [
   {
@@ -19774,7 +19776,7 @@
    "platform": "mobile",
    "server": "AFK Arena",
    "url": "https://discord.com/channels/441477431501783060/1319615488132911166/1587793651495473272",
-   "channelAsal": null,
+   "channelAsal": "AFK Arena #events",
    "kode": [],
    "kanal": "1584114733475438642",
    "masuk": "forward",
@@ -19805,6 +19807,105 @@
    "kode": [],
    "kandidat": [],
    "cuplikan": "♾️ INFINITY | Whimsical Treasure |> [Calendar for January 2027] ✨ Morning light filters through the winter mist, while stars quietly shimmer in the dawn of a new year. Every journey is a prologue to the unknown, and every encounter holds a surprise bestowed by fate. ====== Dear s"
+  },
+  {
+   "id": "1587795769459609671",
+   "waktu": "2026-12-30T11:32:45.294Z",
+   "game": "ragdoll-soccer",
+   "platform": "roblox",
+   "server": "Ragdoll Soccer",
+   "url": "https://discord.com/channels/1567118206815051927/1567261147118440499/1587795576672751617",
+   "channelAsal": "Ragdoll Soccer #sub-announcements",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "The server is now on discovery <:shocked:1581783531355643984> https://discord.com/servers/ragdoll-soccer-1567118206815051927 Ragdoll Soccer - Discord Server | Esports, Gaming & Events Welcome to the OFFICAL Discord server for Ragdoll Soccer! ⚽ Join the community, meet other playe",
+   "ai": true
+  },
+  {
+   "id": "1587799692538941634",
+   "waktu": "2026-12-30T11:49:06.593000+00:00",
+   "jenis": "follow",
+   "game": "e7",
+   "platform": "mobile",
+   "server": "Epic 7 Official Discord #high-command-board",
+   "kandidat": []
+  },
+  {
+   "id": "1587799740131840023",
+   "waktu": "2026-12-30T11:49:17.940000+00:00",
+   "jenis": "follow",
+   "game": "e7",
+   "platform": "mobile",
+   "server": "Epic 7 Official Discord #community-announcements",
+   "kandidat": []
+  },
+  {
+   "id": "1587799768971608166",
+   "waktu": "2026-12-30T11:49:24.816000+00:00",
+   "jenis": "follow",
+   "game": "e7",
+   "platform": "mobile",
+   "server": "Epic 7 Official Discord #twitter-feed",
+   "kandidat": []
+  },
+  {
+   "id": "1587799844645245041",
+   "waktu": "2026-12-30T11:49:42.858000+00:00",
+   "jenis": "follow",
+   "game": "e7",
+   "platform": "mobile",
+   "server": "Epic 7 Official Discord #youtube-feed",
+   "kandidat": []
+  },
+  {
+   "id": "1587799858826322030",
+   "waktu": "2026-12-30T11:49:46.239000+00:00",
+   "jenis": "follow",
+   "game": "e7",
+   "platform": "mobile",
+   "server": "Epic 7 Official Discord #smilegate-newsroom",
+   "kandidat": []
+  },
+  {
+   "id": "1587800135939784856",
+   "waktu": "2026-12-29T21:11:20.391Z",
+   "game": "stay-alive",
+   "platform": "roblox",
+   "server": "STAY ALIVE",
+   "url": "https://discord.com/channels/710812797025386516/1587577844245205022/1587578794477101068",
+   "channelAsal": null,
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "● REC | STAY ALIVE ``` ⌜ ⌝ CAM 01 ▪ BETA FOOTAGE ⌞ ⌟ ``` **▣ ABOUT THE GAME** Each round, you and your friends spawn at a random point on the map, where Bon Bon from The Walten Files is roaming around. Your goal is simple: survive for as long as you can. Don't worry, there is no ",
+   "ai": true
+  },
+  {
+   "id": "1587800170756710412",
+   "waktu": "2026-12-29T21:12:35.359Z",
+   "game": "stay-alive",
+   "platform": "roblox",
+   "server": "STAY ALIVE",
+   "url": "https://discord.com/channels/710812797025386516/1587577844245205022/1587579108915683525",
+   "channelAsal": null,
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "▣ CONTENT CREATOR ROLE ``` ⌜ ⌝ CAM 02 ▪ CREATOR PROGRAM ⌞ ⌟ ``` **▣ MAKE VIDEOS, GET THE ROLE** Create content about STAY ALIVE and get the Content Creator role on the server. Meet one of the requirements below. ◉ OPTION 1 | SHORTS **5,000 views** in total across **3 short-form v",
+   "ai": true
+  },
+  {
+   "id": "1587800429004070915",
+   "waktu": "2026-12-30T11:52:02.180000+00:00",
+   "jenis": "follow",
+   "game": "e7",
+   "platform": "mobile",
+   "server": "Epic 7 Official Discord #coupon-codes",
+   "kandidat": []
   }
  ]
 }

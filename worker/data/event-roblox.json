@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T11:06:32.100Z",
+ "updatedAt": "2026-12-30T12:13:54.387Z",
  "v": 1,
  "jadwal": {
   "1-anime-speed": [
@@ -568,6 +568,14 @@
     "judul": "New Years Update",
     "mulai": "2027-01-01T23:55:24.219Z",
     "akhir": "2027-01-08T23:06:24.219Z"
+   }
+  ],
+  "bloxng": [
+   {
+    "id": "4684870028760318588",
+    "judul": "UPDATE 8",
+    "mulai": "2027-01-02T18:00:00.000Z",
+    "akhir": "2027-01-09T18:00:00.000Z"
    }
   ],
   "bloxstrike": [
@@ -3030,6 +3038,14 @@
     "judul": "NEXT UPDATE!",
     "mulai": "2027-01-02T16:00:48.499Z",
     "akhir": "2027-01-09T05:55:48.499Z"
+   }
+  ],
+  "underwell": [
+   {
+    "id": "4096863826826363660",
+    "judul": "Golem Village / Spiders?",
+    "mulai": "2027-01-02T06:30:16.565Z",
+    "akhir": "2027-01-09T18:30:16.566Z"
    }
   ],
   "universal-tower-defense-z": [
@@ -6276,14 +6292,6 @@
     "akhir": "2026-12-31T01:00:17.662Z"
    }
   ],
-  "raise-an-ant-colony": [
-   {
-    "id": "7249103602736824994",
-    "judul": "NEW UPDATE",
-    "mulai": "2026-12-26T12:00:56.409Z",
-    "akhir": "2026-12-30T12:00:56.409Z"
-   }
-  ],
   "raise-the-biggest-family": [
    {
     "id": "4857377062612239103",
@@ -7354,6 +7362,14 @@
     "judul": "Christmas Event",
     "mulai": "2026-12-19T16:00:02.679Z",
     "akhir": "2027-01-16T16:00:02.679Z"
+   }
+  ],
+  "underwell": [
+   {
+    "id": "3790134766517486155",
+    "judul": "Gingerbread Hunt",
+    "mulai": "2026-12-19T19:30:09.935Z",
+    "akhir": "2027-01-01T19:46:09.935Z"
    }
   ],
   "universal-tower-defense-z": [

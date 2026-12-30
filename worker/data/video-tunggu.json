@@ -1,4 +1,113 @@
 {
  "v": 1,
- "game": {}
+ "game": {
+  "mobile:zzz": {
+   "nama": "Zenless Zone Zero",
+   "slug": "zenless-zone-zero",
+   "pemain": 0,
+   "jenis": "baru",
+   "sejak": "2026-12-30T12:14:12.774Z",
+   "kode": [
+    {
+     "code": "WITHCECILIA",
+     "reward": "Polychrome ×300 · Senior Investigator Log ×2 · W-Engine Energy Module ×3 · Denny ×30,000",
+     "endsAt": "2027-01-01T15:59:59.000Z",
+     "baru": true,
+     "s": "486e9e9db9",
+     "bukti": {
+      "sumber": [
+       "hoyo-codes",
+       "crimsonwitch",
+       "zenlesscodes.com",
+       "game8",
+       "wiki"
+      ],
+      "hadiahSumber": "Polychrome ×300 · Senior Investigator Log ×2 · W-Engine Energy Module ×3 · Denny ×30,000",
+      "resmi": []
+     }
+    },
+    {
+     "code": "SEASUNBRINGER",
+     "reward": "W-Engine Energy Module ×1 · Denny ×20,000",
+     "s": "1578c5db76",
+     "bukti": {
+      "sumber": [
+       "Discord resmi",
+       "hoyo-codes",
+       "crimsonwitch",
+       "zenlesscodes.com",
+       "game8",
+       "wiki"
+      ],
+      "hadiahSumber": "W-Engine Energy Module ×1 · Denny ×20,000",
+      "resmi": [
+       {
+        "asal": "Zenless Zone Zero Official #twitter-feed",
+        "waktu": "2026-12-29T12:15:45.942000+00:00",
+        "url": "https://discord.com/channels/951972846152859699/972767979752275988/1587418270993092618",
+        "teks": "https://vxtwitter.com/ZZZ_EN/status/2137858667915432341\nLet's keep chatting here until closing time~\n\nThank you @ArtsJeze for the amazing artwork!\n\n#ZZZSEAYearEnd #Sunbringer #zenlesszonezero\n\nRedeem Code: SEASUNBRINGER\n\n``💖204 🔁39``"
+       },
+       {
+        "asal": "Zenless Zone Zero Official #twitter-feed",
+        "waktu": "2026-12-28T11:22:09.929000+00:00",
+        "url": "https://discord.com/channels/951972846152859699/972767979752275988/1587055906032721980",
+        "teks": "…SEA Year-End Countdown Series Artwork: Vietnam Edition\n\nThis freshly baked banh mi—who would you like to share the first bite with?\n\n4 Days Until New Year!\n\nThank you @vioarry for the amazing artwork!\n\n#ZZZSEAYearEnd #Sunbringer #zenlesszonezero\n\nRedeem Code: SEASUNBRINGER\n\n``💖55 🔁12``"
+       }
+      ]
+     }
+    },
+    {
+     "code": "RETURN2ZZZ",
+     "reward": "Polychrome ×60 · Denny ×6,666",
+     "s": "f101bcbe4e",
+     "putusan": "ok"
+    },
+    {
+     "code": "INKSHIFT34",
+     "reward": "Polychrome ×20 · Denny ×2,222",
+     "s": "ab363fd730",
+     "putusan": "ok"
+    },
+    {
+     "code": "HOLLOWRUN34",
+     "reward": "Polychrome ×20 · Denny ×2,222",
+     "s": "9046059cb7",
+     "putusan": "ok"
+    },
+    {
+     "code": "LEVELUP34",
+     "reward": "Polychrome ×20 · Denny ×2,222",
+     "s": "d280ffd1e5",
+     "putusan": "ok"
+    },
+    {
+     "code": "ZZZ34SUNBRINGER",
+     "reward": "Polychrome ×60 · Denny ×6,666",
+     "s": "10ee961c8c",
+     "putusan": "ok"
+    },
+    {
+     "code": "ZZZHSRCOLLAB",
+     "reward": "Polychrome ×50",
+     "s": "32cc37c7ba",
+     "putusan": "ok"
+    },
+    {
+     "code": "ZENLESSGIFT",
+     "reward": "Polychrome ×50 · Official Investigator Log ×2 · W-Engine Power Supply ×3 · Bangboo Algorithm Module ×1",
+     "s": "0bc07e3220",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "code": "WITHCECILIA",
+     "game": "zzz",
+     "gameName": "Zenless Zone Zero",
+     "reward": "Polychrome ×300 · Senior Investigator Log ×2 · W-Engine Energy Module ×3 · Denny ×30,000",
+     "endsAt": "2027-01-01T15:59:59.000Z"
+    }
+   ]
+  }
+ }
 }
