@@ -335,14 +335,14 @@ export default {
       en: ["The COZY ROZY X-MAS login event ends on 5 January", "It closes at 04:59 (UTC+9). Rewards include the Anchor: Innocent Maid costume Squishy Muffler."],
     },
     {
-      sampai: "2027-01-21T19:59:00Z",
-      id: ["Snow White: Heavy Arms kembali, 31 Desember sampai 22 Januari", "Rerun di New Year's Special Recruit, dibuka 31 Desember pukul 22.00 WIB dan selesai 22 Januari pukul 02.59 WIB. Enam kostum limited kembali di waktu yang sama: Helm - Chandelier, Dolla - Dark Rose, Zwei - First Festa, Ein - Handmade Festa, Quency: Escape Queen - Masquerade Swan, dan Emma: Tactical Upgrade - Secret Therapy."],
-      en: ["Snow White: Heavy Arms returns, 1 to 22 January", "A rerun in the New Year's Special Recruit. It opens on 1 January at 00:00 and closes on 22 January at 04:59 (UTC+9). Six limited costumes return for the same period: Helm - Chandelier, Dolla - Dark Rose, Zwei - First Festa, Ein - Handmade Festa, Quency: Escape Queen - Masquerade Swan and Emma: Tactical Upgrade - Secret Therapy."],
-    },
-    {
       sampai: "2027-01-20T19:59:00Z",
       id: ["FAIRY TALE'S END, 31 Desember sampai 21 Januari", "Event cerita Tahun Baru dengan Dorothy: Goddess, dibuka sesudah maintenance 31 Desember dan selesai pukul 02.59 WIB."],
       en: ["FAIRY TALE'S END, 31 December to 21 January", "The New Year story event with Dorothy: Goddess opens after maintenance on 31 December and closes at 04:59 (UTC+9)."],
+    },
+    {
+      sampai: "2027-01-21T19:59:00Z",
+      id: ["Snow White: Heavy Arms kembali, 31 Desember sampai 22 Januari", "Rerun di New Year's Special Recruit, dibuka 31 Desember pukul 22.00 WIB dan selesai 22 Januari pukul 02.59 WIB. Enam kostum limited kembali di waktu yang sama: Helm - Chandelier, Dolla - Dark Rose, Zwei - First Festa, Ein - Handmade Festa, Quency: Escape Queen - Masquerade Swan, dan Emma: Tactical Upgrade - Secret Therapy."],
+      en: ["Snow White: Heavy Arms returns, 1 to 22 January", "A rerun in the New Year's Special Recruit. It opens on 1 January at 00:00 and closes on 22 January at 04:59 (UTC+9). Six limited costumes return for the same period: Helm - Chandelier, Dolla - Dark Rose, Zwei - First Festa, Ein - Handmade Festa, Quency: Escape Queen - Masquerade Swan and Emma: Tactical Upgrade - Secret Therapy."],
     },
   ],
   ejaan: [],
