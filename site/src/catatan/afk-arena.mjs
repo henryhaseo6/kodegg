@@ -1,4 +1,4 @@
-// Catatan KodeGG untuk AFK Arena versi Classic (id afka). Versi Companions adalah game terpisah di KodeGG (afkac) dan belum punya panduan.
+// Catatan KodeGG untuk AFK Arena versi Classic (id afka). Versi Companions adalah game terpisah di KodeGG (afkac, lihat afk-companions.mjs).
 // Bahan: ekspor Discord resmi 29 Des 2026 (#classic-updates, #hero-profile, #dev-corner Mar sampai Des 2026, dibaca dari gambar resminya; kanal pemain lihat afk-arena-panduan.mjs).
 // Game ini tak punya sumber berbahasa Indonesia: nama hero, skill, item, dan mode tetap bahasa Inggris. Tak ada yang diuji di dalam game. Paket dan harga tidak dimuat.
 // Gambar hero kolaborasi (Ais, Hestia, Kafka, Kikoru) tidak dipakai: hak ciptanya milik pihak lain. Hero: afk-arena-hero.mjs.
