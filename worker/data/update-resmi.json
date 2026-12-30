@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T02:31:56.018Z",
+ "updatedAt": "2026-12-30T02:51:47.455Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -4007,6 +4007,20 @@
    }
   ],
   "dresstoimpress": [
+   {
+    "id": "1587663585318801410",
+    "waktu": "2026-12-29T23:21:18.856Z",
+    "url": "https://discord.com/channels/1151211652256112650/1320073645648777357/1587611503610167306",
+    "jenis": "update",
+    "judul": {
+     "id": "Item masc Moonlight Butterfly dan lobby Tahun Baru",
+     "en": "Moonlight Butterfly masc items and a New Year's lobby"
+    },
+    "isi": {
+     "id": "Mini-update DTI sudah rilis, membawa item masc baru untuk set Moonlight Butterfly serta dekorasi New Years di lobby.",
+     "en": "A DTI mini-update is out, bringing new masc items for the Moonlight Butterfly set and New Years decorations in the lobby."
+    }
+   },
    {
     "id": "1586897753898881140",
     "waktu": "2026-12-27T20:17:03.609Z",
@@ -16007,7 +16021,8 @@
   "1586141559740368231": "4962a0bcea0b",
   "1587651684073490505": "39ad22fdeb86",
   "1587654715863470083": "3358e87e8150",
-  "1587657267095011421": "31d5178baae4"
+  "1587657267095011421": "31d5178baae4",
+  "1587663585318801410": "ec5754ccf672"
  },
  "grupPada": [
   "2026-12-29T09:13:43.760Z",
