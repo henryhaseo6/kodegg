@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T08:21:24.120Z",
+ "updatedAt": "2026-12-30T09:12:20.545Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -5341,7 +5341,7 @@
   ],
   "gov": [
    {
-    "id": "1587742537345671221",
+    "id": "1587748671418794158",
     "waktu": "2026-12-30T08:00:18.248Z",
     "url": "https://discord.com/channels/946719263866101821/946719766758973460/1587742111686467667",
     "jenis": "update",
@@ -9180,6 +9180,22 @@
      "en": "The yearly Yule Event brings many new skins and Yule-themed minigames that give rewards. Daily boosts during the event include 50% faster growth and 2x amber gain."
     },
     "selesai": "2027-01-21T19:00:24.352Z"
+   }
+  ],
+  "prism-runway-show": [
+   {
+    "id": "1587745927161675279",
+    "waktu": "2026-12-30T08:15:27.928Z",
+    "url": "https://www.roblox.com/events/2819996090615595601",
+    "jenis": "update",
+    "judul": {
+     "id": "Version 2.14 The Snow Ball membawa Prism Winter Pass",
+     "en": "Version 2.14 The Snow Ball brings the Prism Winter Pass"
+    },
+    "isi": {
+     "id": "Prism Winter Pass berisi Free Track dengan White Fox Collection dan Exclusive Track dengan Puffy Bunny Collection, disertai Daily Missions dan Weekly Missions. Error UI diperbaiki dan event 'Christmas Starry Night' sudah berakhir.",
+     "en": "The Prism Winter Pass has a Free Track with the White Fox Collection and an Exclusive Track with the Puffy Bunny Collection, plus Daily Missions and Weekly Missions. A UI error was improved and the 'Christmas Starry Night' event has ended."
+    }
    }
   ],
   "project-delta": [
@@ -14542,15 +14558,6 @@
   }
  ],
  "dibaca": {
-  "1584486958972018829": "3f7ea943dbb5",
-  "1584486994631856170": "bb71d01293bb",
-  "1584487032066146355": "d584e626f869",
-  "1584487064840446016": "fb6e6bb19f8c",
-  "1584487094242386042": "e2c4c17a027a",
-  "1584498052159246456": "3172e601af4e",
-  "1584495405687644161": "6aa00acfbf8c",
-  "1584495442719146086": "4c37026d3ee4",
-  "1584495739621869853": "bea907c6677b",
   "1584503700721057395": "f9b2e165a72e",
   "1584505841569239082": "af4791bfe837",
   "1584507918202441791": "9022eb503979",
@@ -15537,7 +15544,6 @@
   "1586368196951181905": "e7525a61e260",
   "1586375293914841149": "48fb85d4824d",
   "1586379769648390316": "e8f7abd32e7e",
-  "1584495277455188021": "3f7ea943dbb5",
   "1586378420596772865": "c6cbcc8e5108",
   "1586383106578432959": "eb70f96017da",
   "1586383247233905569": "964e33d9f704",
@@ -15546,12 +15552,8 @@
   "1586383278041811926": "df24965e2dda",
   "1586383211234557002": "0c9f7662997d",
   "1586383295942309963": "d2c3ffbd97fd",
-  "1584495277459378228": "bb71d01293bb",
   "1586389386671693937": "38d1c84dbd11",
-  "1584495277933596729": "d584e626f869",
-  "1584495278025613347": "fb6e6bb19f8c",
   "1586392948411465820": "f6bd3013d4e6",
-  "1584495326822400002": "e2c4c17a027a",
   "1586400218130288682": "fa1d13cba49a",
   "1586400152422318223": "9411c502ffd9",
   "1586398180147301303": "ce3c6639c389",
@@ -16245,7 +16247,14 @@
   "1587740040333885513": "2b77999c30cb",
   "1587740066065682485": "865de7e5f527",
   "1587742537345671221": "0abeabddf01d",
-  "1587746806228455466": "800deb22a7a5"
+  "1587746806228455466": "800deb22a7a5",
+  "1587749829918851209": "5d24a829375f",
+  "1587752200501858436": "2b77999c30cb",
+  "1587752223293579337": "865de7e5f527",
+  "1587752201366020138": "f981ee5ab468",
+  "1587748671418794158": "0abeabddf01d",
+  "1587706853470023131": "3f5a89d33324",
+  "1587745927161675279": "d17c1ce33c69"
  },
  "grupPada": [
   "2026-12-29T09:13:43.760Z",
