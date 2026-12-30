@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T11:08:23.852Z",
+  "updatedAt": "2026-12-30T11:32:53.379Z",
   "counts": {
     "active": 105,
     "archived": 200
@@ -326,22 +326,6 @@
       "publishedAt": "2026-12-27T10:30:06.000Z"
     },
     {
-      "game": "zzz",
-      "gameName": "Zenless Zone Zero",
-      "title": {
-        "en": "For Display Only | Kafka",
-        "id": "For Display Only | Kafka"
-      },
-      "excerpt": {
-        "en": "\"I wonder how this world's story will play out...\"",
-        "id": "\"I wonder how this world's story will play out...\""
-      },
-      "image": "https://vod-static.hoyolab.com/4/2026-12-27/transcoded/142136412339606638592_captions.0000000.jpg",
-      "url": "https://www.hoyolab.com/article/47961979",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-27T10:00:04.000Z"
-    },
-    {
       "game": "gi",
       "gameName": "Genshin Impact",
       "title": {
@@ -354,6 +338,22 @@
       },
       "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/25/ac91d9d6859d1203af780011c8d9d782_4076892111565900621.jpg",
       "url": "https://www.hoyolab.com/article/47961980",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-27T10:00:04.000Z"
+    },
+    {
+      "game": "zzz",
+      "gameName": "Zenless Zone Zero",
+      "title": {
+        "en": "For Display Only | Kafka",
+        "id": "For Display Only | Kafka"
+      },
+      "excerpt": {
+        "en": "\"I wonder how this world's story will play out...\"",
+        "id": "\"I wonder how this world's story will play out...\""
+      },
+      "image": "https://vod-static.hoyolab.com/4/2026-12-27/transcoded/142136412339606638592_captions.0000000.jpg",
+      "url": "https://www.hoyolab.com/article/47961979",
       "source": "HoYoLAB",
       "publishedAt": "2026-12-27T10:00:04.000Z"
     },
@@ -422,22 +422,6 @@
       "publishedAt": "2026-12-26T04:00:06.000Z"
     },
     {
-      "game": "zzz",
-      "gameName": "Zenless Zone Zero",
-      "title": {
-        "en": "The Ridu Tour: Vlog Edition",
-        "id": "\"Tur Ridu - Edisi Vlog\""
-      },
-      "excerpt": {
-        "en": "\"Give it up for Ridu's rising stars — Madam Kafka and Miss Robin! They're here to bring us a short video of them taking a stroll through the city!\" \"Their journey's still ongoing! ",
-        "id": "\"Mari kita sambut bintang baru Ridu — Nona Kafka dan Nona Robin! Mereka hadir membawakan video pendek menjelajahi kota yang luar biasa untuk kita!\" \"Perjalanan mereka masih berlanj"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/26/cdf94e1ec421273056babd1313055028_4919240892449199835.png",
-      "url": "https://www.hoyolab.com/article/47950054",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-26T04:00:05.000Z"
-    },
-    {
       "game": "gi",
       "gameName": "Genshin Impact",
       "title": {
@@ -450,6 +434,22 @@
       },
       "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/25/0/8178ab396bf7f8aba92f61ab036eeaf3_2245606387858218126.jpeg",
       "url": "https://www.hoyolab.com/article/47950053",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-26T04:00:05.000Z"
+    },
+    {
+      "game": "zzz",
+      "gameName": "Zenless Zone Zero",
+      "title": {
+        "en": "The Ridu Tour: Vlog Edition",
+        "id": "\"Tur Ridu - Edisi Vlog\""
+      },
+      "excerpt": {
+        "en": "\"Give it up for Ridu's rising stars — Madam Kafka and Miss Robin! They're here to bring us a short video of them taking a stroll through the city!\" \"Their journey's still ongoing! ",
+        "id": "\"Mari kita sambut bintang baru Ridu — Nona Kafka dan Nona Robin! Mereka hadir membawakan video pendek menjelajahi kota yang luar biasa untuk kita!\" \"Perjalanan mereka masih berlanj"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/26/cdf94e1ec421273056babd1313055028_4919240892449199835.png",
+      "url": "https://www.hoyolab.com/article/47950054",
       "source": "HoYoLAB",
       "publishedAt": "2026-12-26T04:00:05.000Z"
     },
@@ -582,22 +582,6 @@
       "publishedAt": "2026-12-24T03:00:04.000Z"
     },
     {
-      "game": "hi3",
-      "gameName": "Honkai Impact 3rd",
-      "title": {
-        "en": "v9.2 Alone in the Vast Beyond Update Announcement",
-        "id": "Pengumuman Update v9.2 \"Jelajah Cakrawala dalam Kesendirian\""
-      },
-      "excerpt": {
-        "en": "\"Here's your chance to see Vi again! You wouldn't let it slip away, would you? Would you?\" Welcome to v9.2: Alone in the Vast Beyond (DEC 24, 2026 ~ FEB 25, 2027)! Update Content ★",
-        "id": "\"Kesempatan untuk bertemu kembali dengan Vi sudah di depan mata, kamu pasti tidak ingin melewatkannya begitu saja. Iya, 'kan?\" Selamat datang di v9.2 \"Jelajah Cakrawala dalam Kesen"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/22/13c20c92925831b4d0fd66d71cdb37d2_4661872933794491186.png",
-      "url": "https://www.hoyolab.com/article/47926822",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-24T03:00:02.000Z"
-    },
-    {
       "game": "gi",
       "gameName": "Genshin Impact",
       "title": {
@@ -610,6 +594,22 @@
       },
       "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/23/3518f714eba106be008fa03fb20ee665_5358629555173737700.jpg",
       "url": "https://www.hoyolab.com/article/47926823",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-24T03:00:02.000Z"
+    },
+    {
+      "game": "hi3",
+      "gameName": "Honkai Impact 3rd",
+      "title": {
+        "en": "v9.2 Alone in the Vast Beyond Update Announcement",
+        "id": "Pengumuman Update v9.2 \"Jelajah Cakrawala dalam Kesendirian\""
+      },
+      "excerpt": {
+        "en": "\"Here's your chance to see Vi again! You wouldn't let it slip away, would you? Would you?\" Welcome to v9.2: Alone in the Vast Beyond (DEC 24, 2026 ~ FEB 25, 2027)! Update Content ★",
+        "id": "\"Kesempatan untuk bertemu kembali dengan Vi sudah di depan mata, kamu pasti tidak ingin melewatkannya begitu saja. Iya, 'kan?\" Selamat datang di v9.2 \"Jelajah Cakrawala dalam Kesen"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/22/13c20c92925831b4d0fd66d71cdb37d2_4661872933794491186.png",
+      "url": "https://www.hoyolab.com/article/47926822",
       "source": "HoYoLAB",
       "publishedAt": "2026-12-24T03:00:02.000Z"
     },
@@ -646,22 +646,6 @@
       "publishedAt": "2026-12-23T06:05:04.000Z"
     },
     {
-      "game": "tot",
-      "gameName": "Tears of Themis",
-      "title": {
-        "en": "✦Tears of Themis × Anhui Travel ✦ Collab Special Reward",
-        "id": "✦Tears of Themis × Anhui Travel ✦ Collab Special Reward"
-      },
-      "excerpt": {
-        "en": "Let's wander freely where mountains meet the waters. On 2026/12/31 11:00（UTC+9）, DAVIS will release a redemption code on Tears of Themis Official X account for collab-limited \"Trav",
-        "id": "Let's wander freely where mountains meet the waters. On 2026/12/31 11:00（UTC+9）, DAVIS will release a redemption code on Tears of Themis Official X account for collab-limited \"Trav"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/22/2cb6fede78b342303da55b425e4b2e53_5870879245607031715.jpg",
-      "url": "https://www.hoyolab.com/article/47913649",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-23T04:00:06.000Z"
-    },
-    {
       "game": "hsr",
       "gameName": "Honkai: Star Rail",
       "title": {
@@ -674,6 +658,22 @@
       },
       "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/21/b44ef4354aa7d8e9bbd51b6b561454d2_5322580988937759890.jpg",
       "url": "https://www.hoyolab.com/article/47913650",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-23T04:00:06.000Z"
+    },
+    {
+      "game": "tot",
+      "gameName": "Tears of Themis",
+      "title": {
+        "en": "✦Tears of Themis × Anhui Travel ✦ Collab Special Reward",
+        "id": "✦Tears of Themis × Anhui Travel ✦ Collab Special Reward"
+      },
+      "excerpt": {
+        "en": "Let's wander freely where mountains meet the waters. On 2026/12/31 11:00（UTC+9）, DAVIS will release a redemption code on Tears of Themis Official X account for collab-limited \"Trav",
+        "id": "Let's wander freely where mountains meet the waters. On 2026/12/31 11:00（UTC+9）, DAVIS will release a redemption code on Tears of Themis Official X account for collab-limited \"Trav"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/22/2cb6fede78b342303da55b425e4b2e53_5870879245607031715.jpg",
+      "url": "https://www.hoyolab.com/article/47913649",
       "source": "HoYoLAB",
       "publishedAt": "2026-12-23T04:00:06.000Z"
     },
