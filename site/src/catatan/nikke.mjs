@@ -292,8 +292,9 @@ export default {
       "The NIKKE event schedule, when new codes appear, Recruit and Mileage rules, the level 160 wall, and Anomaly Interception.",
     ),
   },
-  diperbarui: "2026-12-28T09:24:00Z",
+  diperbarui: "2026-12-30T05:25:00Z",
   revisi: [
+    { waktu: "2026-12-30T05:25:00Z", di: ["panduan"], id: "Ditambah: Snow White: Heavy Arms dipastikan kembali di New Year's Special Recruit, bersama enam kostum limited, sampai 22 Januari.", en: "Added: Snow White: Heavy Arms is confirmed to return in the New Year's Special Recruit, along with six limited costumes, until 22 January." },
     { waktu: "2026-12-28T09:24:00Z", di: ["update"], id: "Ditambah: jam maintenance 31 Desember, hadiah mail Tahun Baru tiap hari, dan update PC Launcher.", en: "Added: the 31 December maintenance hours, the daily New Year mail gifts, and the PC Launcher update." },
   ],
   gambarAtas: { src: "/assets/catatan/nikke-atas.webp", besar: "/assets/catatan/nikke-atas-1200.webp", lebar: 768, tinggi: 432 },
@@ -332,6 +333,11 @@ export default {
       sampai: "2027-01-04T19:59:00Z",
       id: ["Login COZY ROZY X-MAS sampai 5 Januari", "Selesai pukul 02.59 WIB. Hadiahnya termasuk kostum Anchor: Innocent Maid, Squishy Muffler."],
       en: ["The COZY ROZY X-MAS login event ends on 5 January", "It closes at 04:59 (UTC+9). Rewards include the Anchor: Innocent Maid costume Squishy Muffler."],
+    },
+    {
+      sampai: "2027-01-21T19:59:00Z",
+      id: ["Snow White: Heavy Arms kembali, 31 Desember sampai 22 Januari", "Rerun di New Year's Special Recruit, dibuka 31 Desember pukul 22.00 WIB dan selesai 22 Januari pukul 02.59 WIB. Enam kostum limited kembali di waktu yang sama: Helm - Chandelier, Dolla - Dark Rose, Zwei - First Festa, Ein - Handmade Festa, Quency: Escape Queen - Masquerade Swan, dan Emma: Tactical Upgrade - Secret Therapy."],
+      en: ["Snow White: Heavy Arms returns, 1 to 22 January", "A rerun in the New Year's Special Recruit. It opens on 1 January at 00:00 and closes on 22 January at 04:59 (UTC+9). Six limited costumes return for the same period: Helm - Chandelier, Dolla - Dark Rose, Zwei - First Festa, Ein - Handmade Festa, Quency: Escape Queen - Masquerade Swan and Emma: Tactical Upgrade - Secret Therapy."],
     },
     {
       sampai: "2027-01-20T19:59:00Z",
@@ -424,7 +430,7 @@ export default {
       baris: [
         { nama: t("Musim dingin", "Winter"), id: "Kembali sekali di musim dingin berikutnya, seperti Diesel: Winter Sweets dan Brid: Silent Track bulan ini.", en: "They return once the following winter, like Diesel: Winter Sweets and Brid: Silent Track this month." },
         { nama: t("Musim panas", "Summer"), id: "Kembali sekali di musim panas berikutnya, seperti Dorothy: Serendipity dan Elegg: Boom and Shock pada Juli 2026.", en: "They return once the following summer, like Dorothy: Serendipity and Elegg: Boom and Shock in July 2026." },
-        { nama: t("Tahun Baru", "New Year"), id: "Kembali di Tahun Baru berikutnya. Rapi: Red Hood kembali 1 sampai 22 Januari 2026. Kalau polanya sama, giliran berikutnya Snow White: Heavy Arms.", en: "They return the following New Year. Rapi: Red Hood came back from 1 to 22 January 2026. If the pattern holds, Snow White: Heavy Arms is next." },
+        { nama: t("Tahun Baru", "New Year"), id: "Kembali di Tahun Baru berikutnya. Rapi: Red Hood kembali 1 sampai 22 Januari 2026, dan Snow White: Heavy Arms 1 sampai 22 Januari 2027 (UTC+9).", en: "They return the following New Year. Rapi: Red Hood came back from 1 to 22 January 2026, and Snow White: Heavy Arms returns from 1 to 22 January 2027 (UTC+9)." },
         { nama: "Limited Select Recruit", id: "Tempat Nikke limited yang lebih lama. Versi musim panas ada pada Juni 2026, dan versi musim dingin pada September 2026.", en: "Where older limited Nikkes come back. The summer ones were in June 2026, and the winter ones in September 2026." },
       ],
     },
