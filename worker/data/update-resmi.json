@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T11:21:41.509Z",
+ "updatedAt": "2026-12-30T11:31:42.940Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -8206,6 +8206,20 @@
   ],
   "nte": [
    {
+    "id": "1587793389976551576",
+    "waktu": "2026-12-30T11:10:58.239Z",
+    "url": "https://discord.com/channels/1224197061889757204/1224240546734673922/1587790094486470838",
+    "jenis": "event",
+    "judul": {
+     "id": "Muted Circle",
+     "en": "Muted Circle"
+    },
+    "isi": {
+     "id": "Special Route Muted Circle di Beyond the Rails segera dibuka di Anomaly Metro \"Ghost Train\" Hethereau, mulai 31 Desember.",
+     "en": "The Special Route Muted Circle in Beyond the Rails opens soon on Hethereau's Anomaly Metro \"Ghost Train\", starting 31 December."
+    }
+   },
+   {
     "id": "1584819180794806475",
     "waktu": "2026-12-22T05:52:48.399Z",
     "url": "https://discord.com/channels/1224197061889757204/1224240546734673922/1584857946708516895",
@@ -16367,7 +16381,11 @@
   "1587790085146017917": "9fd1c662916e",
   "1587792390146625607": "9fd1c662916e",
   "1587790513296380126": "1536d1127611",
-  "1587791841137397861": "7a209d3e37ba"
+  "1587791841137397861": "7a209d3e37ba",
+  "1587794883517620307": "e7f96f46bd23",
+  "1587794740684783799": "81500647bb40",
+  "1587793389976551576": "18c2c830bf60",
+  "1587793941506293796": "1fc1f285aafb"
  },
  "grupPada": [
   "2026-12-30T10:07:10.068Z",
