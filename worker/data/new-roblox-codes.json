@@ -1,10 +1,15 @@
 {
-  "generatedAt": "2026-12-30T21:02:06.103Z",
+  "generatedAt": "2026-12-30T22:01:40.117Z",
   "codes": [],
   "bulkGames": [
     {
-      "game": "blitz-fps",
-      "count": 17,
+      "game": "tame-a-catboy",
+      "count": 2,
+      "fresh": []
+    },
+    {
+      "game": "cat-heist",
+      "count": 0,
       "fresh": []
     }
   ]

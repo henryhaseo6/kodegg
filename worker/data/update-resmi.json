@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T21:15:55.228Z",
+ "updatedAt": "2026-12-30T22:06:50.349Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -2442,6 +2442,20 @@
    }
   ],
   "build-a-steal-an-egg": [
+   {
+    "id": "1587953462963404967",
+    "waktu": "2026-12-30T22:00:08.319Z",
+    "url": "https://www.roblox.com/events/5252597254306529867",
+    "jenis": "update",
+    "judul": {
+     "id": "HEROES UPDATE membawa egg dan pet baru bertema hero",
+     "en": "HEROES UPDATE brings new eggs and hero-themed pets"
+    },
+    "isi": {
+     "id": "Build a Steal an Egg kini punya egg baru serta pet baru bertema hero yang bisa ditetaskan dan dikoleksi.",
+     "en": "Build a Steal an Egg now has new eggs and new hero-themed pets to hatch and add to your collection."
+    }
+   },
    {
     "id": "1582517624363993516",
     "waktu": "2026-12-15T22:00:03.404Z",
@@ -11530,6 +11544,22 @@
     "selesai": "2027-01-07T15:55:35.461Z"
    }
   ],
+  "soccer-squads": [
+   {
+    "id": "1587923229082248483",
+    "waktu": "2026-12-30T20:00:00.000Z",
+    "url": "https://www.roblox.com/events/2223099316344586908",
+    "jenis": "update",
+    "judul": {
+     "id": "Tim baru Al-Hilal hadir bersama Admin Abuse",
+     "en": "New team Al-Hilal arrives alongside Admin Abuse"
+    },
+    "isi": {
+     "id": "Al-Hilal menjadi tim baru, disertai Admin Abuse selama 3:00-3:15 Eastern, lalu Admin Wheel selama 5 jam.",
+     "en": "Al-Hilal is the new team, with Admin Abuse running 3:00-3:15 Eastern, followed by the Admin Wheel for 5 hours."
+    }
+   }
+  ],
   "sols-rng": [
    {
     "id": "1586247272818578086",
@@ -15316,29 +15346,6 @@
  },
  "kodeNyasar": [
   {
-   "id": "1585854819171425737",
-   "waktu": "2026-12-25T03:00:52.648Z",
-   "game": "heist",
-   "platform": "roblox",
-   "server": "CAT HEIST [Horror] [BETA] (grup Roblox)",
-   "url": "https://www.roblox.com/communities/35048455/x#!/announcements/4762b356-0741-4bfa-9ed5-6a0af850b80b",
-   "situs": true,
-   "grup": true,
-   "cuplikan": "CHRISTMAS CODE DROP 🎄 Merry Christmas, everyone!! 🎄🎅 I want to sincerely thank everyone who has been playing and showing so much love for the game. Being able to share CAT HEIST with all of you this Christmas means so much to me, and it's truly a special and unforgettable moment. I've prepared tw",
-   "kode": [],
-   "kandidat": [],
-   "ragu": [
-    {
-     "code": "CHRISTMASCANS",
-     "alasan": "tertulis di pengumuman grup Roblox resmi developernya, belum ada di daftar kode kita"
-    },
-    {
-     "code": "XMASLIVE",
-     "alasan": "tertulis di pengumuman grup Roblox resmi developernya, belum ada di daftar kode kita"
-    }
-   ]
-  },
-  {
    "id": "1586366775288082459",
    "waktu": "2026-12-26T12:55:12.498Z",
    "game": "restaurant-tycoon-2",
@@ -16636,7 +16643,6 @@
   "1587022392503439421": "1fa1e41dcf31",
   "1585136953974587433": "03c9de7c2bb8",
   "1584982161072137212": "b8f7fa4b17f5",
-  "1584676431249174670": "611512e9675e",
   "1584824123896127635": "cea6e8c3a2bd",
   "1585787743840877970": "689f8af33d65",
   "1586058031635643925": "9e69e84c7ecb",
@@ -17130,7 +17136,11 @@
   "1587924636606144675": "b40fe6a5cf0d",
   "1587847921444249002": "b39e2112fe22",
   "1587409877004526301": "6995e4b523e4",
-  "1586337989687320108": "8ca594f226bf"
+  "1586337989687320108": "8ca594f226bf",
+  "1587953554105613688": "fb3345529672",
+  "1585854687935548352": "0db22957ecca",
+  "1587923229082248483": "c5ea042e2b38",
+  "1587953462963404967": "fe04a7b11813"
  },
  "grupPada": [
   "2026-12-30T10:07:10.068Z",
