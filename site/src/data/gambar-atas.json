@@ -131,6 +131,25 @@
    "asal": "catatan:endfield/sketsa-pusaka-1200"
   }
  },
+ "afkac": {
+  "panduan": {
+   "src": "/assets/atas/afkac-panduan.webp",
+   "besar": "/assets/atas/afkac-panduan-1200.webp",
+   "lebar": 768,
+   "tinggi": 432,
+   "posisi": 20
+  },
+  "karakter": {
+   "src": "/assets/atas/afkac-karakter.webp",
+   "besar": "/assets/atas/afkac-karakter-1200.webp",
+   "lebar": 768,
+   "tinggi": 432,
+   "posisi": 15
+  },
+  "posisi": {
+   "/assets/catatan/afk-companions/fidella.webp": 5
+  }
+ },
  "afka": {
   "panduan": {
    "src": "/assets/atas/afka-panduan.webp",
