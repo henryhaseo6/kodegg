@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T15:01:07.399Z",
+ "updatedAt": "2026-12-30T16:01:10.235Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -34,13 +34,13 @@
   "1583710403215630387": "1587794883517620307",
   "1583839939781599292": "1587168995088539821",
   "1584088213268594859": "1587837271350972599",
-  "1584114733475438642": "1587834244644868228",
+  "1584114733475438642": "1587861618669395998",
   "1584467313623699549": "1587613884053725439",
   "1584487925129805874": "1587810788310130691",
   "1584636479571886150": "1587845073050140835",
   "1584951581517021235": "1587807100288110767",
   "1585613661584494734": "1587433087543935092",
-  "1585708586577952921": "1587450388066467892",
+  "1585708586577952921": "1587854878074474630",
   "1586003492919709857": "1587041806720311400",
   "1587042077743775836": "1587799858826322030",
   "1587800388726427859": "1587800429004070915"
@@ -20418,6 +20418,78 @@
    "kode": [],
    "kandidat": [],
    "cuplikan": "Hello Rovers! **Wuthering_Waves** just posted a new Tweet! <a:ChixiaWave:1092659079207473234> <https://twitter.com/Wuthering_Waves/status/2138183318990447068> [Traces of the Past] Leisure Event What's it like in the New Federation? A few words could never capture it. Take these o"
+  },
+  {
+   "id": "1587854878074474630",
+   "waktu": "2026-12-30T15:28:23.850000+00:00",
+   "game": "sxs",
+   "platform": "mobile",
+   "server": "Sword x Staff",
+   "url": "https://discord.com/channels/1410146553573802088/1427172679521407056/1587851274001449134",
+   "channelAsal": "Sword x Staff #🔔｜announcements",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "# DungeonPreview | Sunlight, Warm Sand, Ocean Breeze... Wait, Is That BBQ? New Dungeon Coming Soon! Hello, Adventurers! Naira here! A new dungeon is coming to Harpadia! Here's a sneak peek at... Pirate's Plunder! Sun on your face, sand between your toes, salt in the air... And lo"
+  },
+  {
+   "id": "1587861477744840865",
+   "waktu": "2026-12-30T15:52:35.518Z",
+   "game": "supes",
+   "platform": "roblox",
+   "server": "SUPES",
+   "url": "https://discord.com/channels/1571873730735382548/1574085233471398028/1587860966811369504",
+   "channelAsal": "SUPES #updates",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "forgot to sey",
+   "ai": true
+  },
+  {
+   "id": "1587861507310493749",
+   "waktu": "2026-12-30T15:53:14.614Z",
+   "game": "supes",
+   "platform": "roblox",
+   "server": "SUPES",
+   "url": "https://discord.com/channels/1571873730735382548/1574085233471398028/1587861130792140961",
+   "channelAsal": "SUPES #updates",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "- fixed getting stuck on the loading screen forever - fixed sliding thru shut doors n thru the train walls - fixed soldier mans shield charge, the supe slayer sword leap n knife lunges going thru locked doors - fixed supes being able to fly n punch ppl underwater - fixed not bein",
+   "ai": true
+  },
+  {
+   "id": "1587861539745177811",
+   "waktu": "2026-12-30T15:53:18.805Z",
+   "game": "supes",
+   "platform": "roblox",
+   "server": "SUPES",
+   "url": "https://discord.com/channels/1571873730735382548/1574085233471398028/1587861148370473011",
+   "channelAsal": "SUPES #updates",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "been published for bit",
+   "ai": true
+  },
+  {
+   "id": "1587861618669395998",
+   "waktu": "2026-12-30T15:14:04.572Z",
+   "game": "sxs",
+   "platform": "mobile",
+   "server": "Sword x Staff",
+   "url": "https://discord.com/channels/1410146553573802088/1427172679521407056/1587851274001449134",
+   "channelAsal": "Sword x Staff #🔔｜announcements",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "# DungeonPreview | Sunlight, Warm Sand, Ocean Breeze... Wait, Is That BBQ? New Dungeon Coming Soon! Hello, Adventurers! Naira here! A new dungeon is coming to Harpadia! Here's a sneak peek at... Pirate's Plunder! Sun on your face, sand between your toes, salt in the air... And lo",
+   "dihapus": true
   }
  ]
 }

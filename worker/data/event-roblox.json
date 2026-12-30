@@ -1,15 +1,7 @@
 {
- "updatedAt": "2026-12-30T15:13:12.797Z",
+ "updatedAt": "2026-12-30T16:07:25.123Z",
  "v": 1,
  "jadwal": {
-  "1-anime-speed": [
-   {
-    "id": "8648110271130370700",
-    "judul": "3 FREE REVIVES",
-    "mulai": "2026-12-30T16:00:22.867Z",
-    "akhir": "2027-01-04T17:11:22.867Z"
-   }
-  ],
   "1-avengers-evolution": [
    {
     "id": "2800955301524800273",
@@ -178,12 +170,6 @@
   ],
   "1-solo-hunter-evolution": [
    {
-    "id": "5060593884231500432",
-    "judul": "Death Tower",
-    "mulai": "2026-12-30T16:00:37.038Z",
-    "akhir": "2027-01-04T20:00:37.038Z"
-   },
-   {
     "id": "5626804439384982096",
     "judul": "Wing Crafting",
     "mulai": "2027-01-08T16:00:37.038Z",
@@ -220,14 +206,6 @@
     "judul": "UPDATE + ADMIN ABUSE",
     "mulai": "2027-01-02T17:00:31.441Z",
     "akhir": "2027-01-03T17:00:31.441Z"
-   }
-  ],
-  "1-tongue-escape": [
-   {
-    "id": "5220058241024787031",
-    "judul": "Catch the Flies",
-    "mulai": "2026-12-30T16:00:37.619Z",
-    "akhir": "2027-01-06T16:00:37.619Z"
    }
   ],
   "100-days-at-sea": [
@@ -319,12 +297,6 @@
    }
   ],
   "anime-card-farm": [
-   {
-    "id": "6784557609813934858",
-    "judul": "Admin Abuse !",
-    "mulai": "2026-12-30T16:00:12.872Z",
-    "akhir": "2026-12-30T16:45:12.872Z"
-   },
    {
     "id": "4475396824263426711",
     "judul": "Big Update ?",
@@ -442,6 +414,12 @@
     "judul": "Happy New Years Event",
     "mulai": "2027-01-01T16:00:15.541Z",
     "akhir": "2027-01-09T15:55:15.541Z"
+   },
+   {
+    "id": "2130242022473335427",
+    "judul": "Cops vs Robbers",
+    "mulai": "2027-01-09T16:00:32.871Z",
+    "akhir": "2027-01-16T16:00:32.871Z"
    }
   ],
   "asylum-life": [
@@ -1070,12 +1048,6 @@
   ],
   "detective-duck": [
    {
-    "id": "3067010857358721804",
-    "judul": "TRADER WEDNESDAY",
-    "mulai": "2026-12-30T16:00:00.000Z",
-    "akhir": "2026-12-31T16:00:00.000Z"
-   },
-   {
     "id": "358941670062031448",
     "judul": "X2 QUACKS FRIDAY",
     "mulai": "2027-01-01T16:00:00.000Z",
@@ -1086,6 +1058,12 @@
     "judul": "TRADER WEDNESDAY",
     "mulai": "2027-01-06T16:00:00.000Z",
     "akhir": "2027-01-07T16:00:00.000Z"
+   },
+   {
+    "id": "8247888443990999603",
+    "judul": "[PIZZERIA] WEEKLY CASE",
+    "mulai": "2027-01-09T16:00:01.657Z",
+    "akhir": "2027-01-10T16:00:01.657Z"
    }
   ],
   "diesel-n-steel": [
@@ -1102,14 +1080,6 @@
     "judul": "Racing Update + New Maps",
     "mulai": "2027-01-03T22:55:33.739Z",
     "akhir": "2027-01-10T22:55:33.739Z"
-   }
-  ],
-  "dont-brake": [
-   {
-    "id": "5041269899543052914",
-    "judul": "FREERIDE UPDATE - 2K27",
-    "mulai": "2026-12-30T16:00:58.708Z",
-    "akhir": "2027-01-03T22:59:58.708Z"
    }
   ],
   "dont-steal-my-eggs": [
@@ -1324,6 +1294,20 @@
     "judul": "ADMIN ABUSE",
     "mulai": "2027-01-03T14:00:55.728Z",
     "akhir": "2027-01-03T14:30:55.728Z"
+   }
+  ],
+  "fireworks-playground": [
+   {
+    "id": "8797854741609710211",
+    "judul": "NEW FIREWORKS UPDATE!",
+    "mulai": "2026-12-31T17:00:49.301Z",
+    "akhir": "2027-01-07T16:45:49.301Z"
+   },
+   {
+    "id": "6422963111243940473",
+    "judul": "NEW FIREWORKS UPDATE!",
+    "mulai": "2027-01-07T17:00:30.029Z",
+    "akhir": "2027-01-14T16:45:30.029Z"
    }
   ],
   "fish-for-secret-animals": [
@@ -1810,10 +1794,10 @@
   ],
   "military-tycoon": [
    {
-    "id": "7420983313631937208",
-    "judul": "PROJECT A UPDATE!",
-    "mulai": "2026-12-30T16:00:50.347Z",
-    "akhir": "2027-01-01T16:00:50.347Z"
+    "id": "4306268021667791408",
+    "judul": "FLIGHT UPDATE!",
+    "mulai": "2027-01-02T16:00:00.000Z",
+    "akhir": "2027-01-04T16:00:00.000Z"
    }
   ],
   "mine-a-planet": [
@@ -2602,6 +2586,14 @@
     "akhir": "2027-01-16T23:00:00.000Z"
    }
   ],
+  "snatch-a-seed": [
+   {
+    "id": "3320569271823762055",
+    "judul": "NEW YEARS EVENT",
+    "mulai": "2026-12-31T08:00:36.182Z",
+    "akhir": "2027-01-04T08:00:36.182Z"
+   }
+  ],
   "sneaky-thief": [
    {
     "id": "2355687181967819395",
@@ -2830,14 +2822,6 @@
     "judul": "UPDATE 2.0 + ADMIN ABUSE",
     "mulai": "2027-01-01T17:57:09.775Z",
     "akhir": "2027-01-08T18:57:09.775Z"
-   }
-  ],
-  "thrift-off": [
-   {
-    "id": "8297986218539483787",
-    "judul": "DUO MODE!",
-    "mulai": "2026-12-30T16:00:57.656Z",
-    "akhir": "2027-01-06T01:15:57.656Z"
    }
   ],
   "throw-a-coin": [
@@ -3090,6 +3074,14 @@
   ]
  },
  "jalan": {
+  "1-anime-speed": [
+   {
+    "id": "8648110271130370700",
+    "judul": "3 FREE REVIVES",
+    "mulai": "2026-12-30T16:00:22.867Z",
+    "akhir": "2027-01-04T17:11:22.867Z"
+   }
+  ],
   "1-assassin-leveling": [
    {
     "id": "8754272755880428302",
@@ -3222,6 +3214,14 @@
     "akhir": "2026-12-31T11:37:29.349Z"
    }
   ],
+  "1-solo-hunter-evolution": [
+   {
+    "id": "5060593884231500432",
+    "judul": "Death Tower",
+    "mulai": "2026-12-30T16:00:37.038Z",
+    "akhir": "2027-01-04T20:00:37.038Z"
+   }
+  ],
   "1-spider-arm": [
    {
     "id": "7928391232141787770",
@@ -3271,7 +3271,15 @@
     "id": "7940747656909947531",
     "judul": "SEASON 4 BEGINS",
     "mulai": "2026-12-30T14:00:53.994Z",
-    "akhir": "2027-01-16T14:53:53.994Z"
+    "akhir": "2027-01-30T14:53:53.994Z"
+   }
+  ],
+  "1-tongue-escape": [
+   {
+    "id": "5220058241024787031",
+    "judul": "Catch the Flies",
+    "mulai": "2026-12-30T16:00:37.619Z",
+    "akhir": "2027-01-06T16:00:37.619Z"
    }
   ],
   "1-venom-evolution": [
@@ -3388,6 +3396,14 @@
     "judul": "Admin Abuse + New Packs",
     "mulai": "2026-12-25T17:00:42.243Z",
     "akhir": "2027-01-02T17:00:42.243Z"
+   }
+  ],
+  "anime-card-farm": [
+   {
+    "id": "6784557609813934858",
+    "judul": "Admin Abuse !",
+    "mulai": "2026-12-30T16:00:12.872Z",
+    "akhir": "2026-12-30T16:45:12.872Z"
    }
   ],
   "anime-dimensions": [
@@ -4010,12 +4026,6 @@
   ],
   "capybaras-vs-plants": [
    {
-    "id": "5226428533833859635",
-    "judul": "Midweek Admin Abuse",
-    "mulai": "2026-12-30T15:00:00.150Z",
-    "akhir": "2026-12-30T15:45:00.150Z"
-   },
-   {
     "id": "6450283968605586104",
     "judul": "Christmas Event",
     "mulai": "2026-12-13T15:00:57.345Z",
@@ -4197,12 +4207,6 @@
    }
   ],
   "cook-and-sell": [
-   {
-    "id": "405712517174788732",
-    "judul": "New Shop Layout!",
-    "mulai": "2026-12-27T16:00:00.000Z",
-    "akhir": "2026-12-30T16:00:00.000Z"
-   },
    {
     "id": "786050233193857644",
     "judul": "Holiday + New Recipes!",
@@ -4402,6 +4406,14 @@
     "akhir": "2027-01-02T19:00:54.808Z"
    }
   ],
+  "detective-duck": [
+   {
+    "id": "3067010857358721804",
+    "judul": "TRADER WEDNESDAY",
+    "mulai": "2026-12-30T16:00:00.000Z",
+    "akhir": "2026-12-31T16:00:00.000Z"
+   }
+  ],
   "dinosaur-simulator": [
    {
     "id": "5463296861448307340",
@@ -4452,6 +4464,14 @@
     "judul": "Battle Pass Season 4",
     "mulai": "2026-12-27T15:01:26.411Z",
     "akhir": "2027-02-16T03:15:26.411Z"
+   }
+  ],
+  "dont-brake": [
+   {
+    "id": "5041269899543052914",
+    "judul": "FREERIDE UPDATE - 2K27",
+    "mulai": "2026-12-30T16:00:58.708Z",
+    "akhir": "2027-01-03T22:59:58.708Z"
    }
   ],
   "doodle-world": [
@@ -4804,6 +4824,20 @@
     "judul": "CHRISTMAS UPDATE",
     "mulai": "2026-12-25T17:00:29.822Z",
     "akhir": "2026-12-31T16:00:29.822Z"
+   }
+  ],
+  "fireworks-playground": [
+   {
+    "id": "2001528534943793743",
+    "judul": "NEW FIREWORKS UPDATE!",
+    "mulai": "2026-12-24T17:00:58.263Z",
+    "akhir": "2026-12-31T16:45:58.263Z"
+   },
+   {
+    "id": "5065589527123460879",
+    "judul": "FROSTFIRE FESTIVAL!",
+    "mulai": "2026-12-10T17:00:05.357Z",
+    "akhir": "2027-01-14T16:45:05.357Z"
    }
   ],
   "fisch": [
@@ -5576,6 +5610,12 @@
     "judul": "GUNMAS SHOP",
     "mulai": "2026-12-19T16:00:50.347Z",
     "akhir": "2026-12-31T16:00:50.347Z"
+   },
+   {
+    "id": "7420983313631937208",
+    "judul": "PROJECT A UPDATE!",
+    "mulai": "2026-12-30T16:00:50.347Z",
+    "akhir": "2027-01-01T16:00:50.347Z"
    }
   ],
   "mini-city-tycoon": [
@@ -7012,6 +7052,12 @@
     "judul": "Christmas 2026 Phase 2",
     "mulai": "2026-12-14T09:41:56.234Z",
     "akhir": "2027-01-04T10:41:56.234Z"
+   },
+   {
+    "id": "4242666178853601965",
+    "judul": "LIMITED NINJA PETS",
+    "mulai": "2026-12-30T14:40:36.403Z",
+    "akhir": "2027-01-19T16:35:36.403Z"
    }
   ],
   "subterra": [
@@ -7216,6 +7262,12 @@
     "judul": "WEEKLY CONTESTS!",
     "mulai": "2026-12-19T19:00:57.031Z",
     "akhir": "2026-12-31T19:34:57.031Z"
+   },
+   {
+    "id": "8297986218539483787",
+    "judul": "DUO MODE!",
+    "mulai": "2026-12-30T16:00:57.656Z",
+    "akhir": "2027-01-06T01:15:57.656Z"
    }
   ],
   "throw-an-egg-into-space": [
@@ -7413,12 +7465,6 @@
    }
   ],
   "volleyballlegends": [
-   {
-    "id": "6804406835397919487",
-    "judul": "RONIN AND TWINS",
-    "mulai": "2026-12-29T16:30:38.618Z",
-    "akhir": "2026-12-30T15:57:38.618Z"
-   },
    {
     "id": "6930759726122795587",
     "judul": "NEW EVO: IKASAMA",

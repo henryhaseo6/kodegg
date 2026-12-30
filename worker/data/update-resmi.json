@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T15:31:33.098Z",
+ "updatedAt": "2026-12-30T16:07:25.116Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -349,6 +349,20 @@
    }
   ],
   "1-solo-hunter-evolution": [
+   {
+    "id": "1587862986453305620",
+    "waktu": "2026-12-30T16:00:37.038Z",
+    "url": "https://www.roblox.com/events/5060593884231500432",
+    "jenis": "update",
+    "judul": {
+     "id": "Death Tower sudah dibuka",
+     "en": "Death Tower is now open"
+    },
+    "isi": {
+     "id": "Bertarunglah menuju puncak Death Tower dan lihat seberapa tinggi kamu bisa naik. Ada loot dan crafting recipes baru yang bisa ditemukan sepanjang jalan.",
+     "en": "Fight your way up the Death Tower and see how far you can climb. There are new loot and crafting recipes to discover along the way."
+    }
+   },
    {
     "id": "1583891819426002582",
     "waktu": "2026-12-19T17:00:37.038Z",
@@ -3893,6 +3907,20 @@
   ],
   "dont-brake": [
    {
+    "id": "1587863077343704991",
+    "waktu": "2026-12-30T16:00:58.708Z",
+    "url": "https://www.roblox.com/events/5041269899543052914",
+    "jenis": "update",
+    "judul": {
+     "id": "DON'T BRAKE: mode FREERIDE dengan map terbuka yang luas",
+     "en": "DON'T BRAKE: FREERIDE mode with a huge open map"
+    },
+    "isi": {
+     "id": "FREERIDE tanpa balapan atau kejaran monster, dan stunt berantai memberi coins. Mulai tengah malam 1 Januari sampai event berakhir, 2K27 450 motorcycle dan 2K27 helmet bisa dikoleksi.",
+     "en": "FREERIDE has no race or chasing monsters, and chaining stunts earns coins. From midnight on 1 January until the event ends, the 2K27 450 motorcycle and 2K27 helmet can be collected."
+    }
+   },
+   {
     "id": "1581339963302394538",
     "waktu": "2026-12-12T16:00:27.127Z",
     "url": "https://www.roblox.com/events/3707214216372028041",
@@ -7298,6 +7326,20 @@
    }
   ],
   "military-tycoon": [
+   {
+    "id": "1587863042275555694",
+    "waktu": "2026-12-30T16:00:50.347Z",
+    "url": "https://www.roblox.com/events/7420983313631937208",
+    "jenis": "update",
+    "judul": {
+     "id": "Military Tycoon: bomber WW2 Daimler-Benz Project A",
+     "en": "Military Tycoon: Daimler-Benz Project A WW2 bomber"
+    },
+    "isi": {
+     "id": "Daimler-Benz Project A adalah mothership bomber WW2 berukuran sangat besar yang dikenal sebagai \"The Best or Nothing\".",
+     "en": "Daimler-Benz Project A is a massive WW2 mothership bomber known as \"The Best or Nothing\"."
+    }
+   },
    {
     "id": "1585326327216167053",
     "waktu": "2026-12-23T16:00:50.347Z",
@@ -11901,6 +11943,21 @@
   ],
   "strongman-simulator": [
    {
+    "id": "1587842851130902796",
+    "waktu": "2026-12-30T14:40:36.403Z",
+    "url": "https://www.roblox.com/events/4242666178853601965",
+    "jenis": "update",
+    "sampai": "2027-01-19",
+    "judul": {
+     "id": "3 LIMITED NINJA PETS hadir di Strongman Simulator",
+     "en": "3 LIMITED NINJA PETS arrive in Strongman Simulator"
+    },
+    "isi": {
+     "id": "OP CYBER NINJA melempar ninja star raksasa, BLADE NINJA memakai dua pedang, dan KICK NINJA menyerang dengan tendangan. Ketiganya hilang pada 19 Januari.",
+     "en": "OP CYBER NINJA throws giant ninja stars, BLADE NINJA wields two swords, and KICK NINJA attacks with kicks. All three leave on 19 January."
+    }
+   },
+   {
     "id": "1585284627625555318",
     "waktu": "2026-12-23T13:15:08.390Z",
     "url": "https://www.roblox.com/events/4891932926601724589",
@@ -12058,6 +12115,42 @@
    }
   ],
   "supes": [
+   {
+    "id": "1587861507310493749",
+    "waktu": "2026-12-30T15:53:14.614Z",
+    "url": "https://discord.com/channels/1571873730735382548/1574085233471398028/1587861130792140961",
+    "jenis": "update",
+    "judul": {
+     "id": "Perbaikan bug loading screen dan pintu",
+     "en": "Loading screen and door bug fixes"
+    },
+    "isi": {
+     "id": "Patch perbaikan bug: loading screen yang macet selamanya, menembus pintu dan dinding kereta, serta daftar server yang menyembunyikan server dari beberapa region. Patch ini sudah dipublikasikan di server.",
+     "en": "A bug fix patch covers the endless loading screen, passing through doors and train walls, and the server list hiding servers from some regions. The patch has already been published."
+    },
+    "rincian": {
+     "id": [
+      "Loading dan server: loading screen yang macet selamanya dan daftar server yang menyembunyikan server dari beberapa region sudah diperbaiki",
+      "Pintu dan dinding: slide menembus pintu tertutup dan dinding kereta diperbaiki, begitu juga shield charge Soldier, supe slayer sword leap, dan knife lunge yang menembus pintu terkunci",
+      "Supe: supe tidak bisa lagi terbang dan memukul pemain di bawah air, dan tidak bisa memukul atau menembak setelah memasang move lain di M1 sudah diperbaiki",
+      "Patriot dan neck grab: pemain yang teleport atau meluncur jauh saat dilempar Patriot diperbaiki, neck grab yang kadang langsung melepas pemain diperbaiki, dan kini ada penjelasan saat kamu kehilangan targetnya",
+      "Storm: random lightning yang membuat NPC toko menyerangnya dan meledakkan gas station diperbaiki",
+      "Mobil dan loot: mobil yang gelap atau bergetar saat dibawa, mobil di manhole yang masuk ke sewer, serta serum van cooler dan loot lain yang muncul di dalam tanah diperbaiki",
+      "Rumah dan spar: raid yang menyisakan terlalu sedikit loot, tetangga yang terbaca sebagai scoping out, halaman home move yang salah menyebut cash kurang, dan spar kini memberi tahu kenapa tidak bisa mulai atau berakhir",
+      "Lainnya: Vigil Express yang tidak datang kalau track dipotong terlalu awal, oil rig yang bilang buka saat Baron tidak ada, dan laser eyes yang meleset dari kursor juga diperbaiki"
+     ],
+     "en": [
+      "Loading and servers: getting stuck on the loading screen forever and the server list hiding servers from some regions were fixed",
+      "Doors and walls: sliding through shut doors and train walls was fixed, along with the Soldier shield charge, the supe slayer sword leap and knife lunges going through locked doors",
+      "Supes: supes can no longer fly and punch players underwater, and not being able to punch or shoot after putting another move on M1 was fixed",
+      "Patriot and neck grab: players teleporting or sliding far when the Patriot throws them was fixed, neck grab sometimes letting go right away was fixed, and it now tells you why when you lose someone",
+      "Storm: random lightning making shop NPCs attack her and blowing up gas stations was fixed",
+      "Cars and loot: cars going dark or shaking when carried, cars left on a manhole ending up in the sewer, and the serum van cooler and other loot spawning inside the ground were fixed",
+      "Homes and spars: raids leaving too little loot, neighbors showing up as scoping out, the home move page wrongly saying you need more cash were fixed, and spars now tell you why they cannot start or why they ended",
+      "Other: the Vigil Express never coming if the track is cut too early, the oil rig saying it is open when the Baron is not there, and laser eyes missing the cursor were also fixed"
+     ]
+    }
+   },
    {
     "id": "1586959117292142734",
     "waktu": "2026-12-28T03:54:22.759Z",
@@ -12805,6 +12898,20 @@
    }
   ],
   "thrift-off": [
+   {
+    "id": "1587863072931679809",
+    "waktu": "2026-12-30T16:00:57.656Z",
+    "url": "https://www.roblox.com/events/8297986218539483787",
+    "jenis": "update",
+    "judul": {
+     "id": "Thrift Off! hadirkan duo mode untuk tampilan serasi",
+     "en": "Thrift Off! adds a duo mode for matching looks"
+    },
+    "isi": {
+     "id": "Lewat duo mode baru, pemain bisa bekerja sama dalam tim untuk membuat matching looks.",
+     "en": "With the new duo mode, players can team up to create matching looks."
+    }
+   },
    {
     "id": "1587629553009037255",
     "waktu": "2026-12-30T00:33:02.168Z",
@@ -14985,9 +15092,6 @@
   }
  ],
  "dibaca": {
-  "1584597441825611857": "10512b2ea39a",
-  "1584601506089506178": "f1e09da4c518",
-  "1584602048756981862": "f6a2d74e47e0",
   "1584616682034143055": "1a9d0f8517a4",
   "1584617384763727905": "5fb57624fab3",
   "1584617558810566791": "3f5c4696f5fb",
@@ -16733,7 +16837,17 @@
   "1587847812300027725": "e5b416033271",
   "1587840279997368367": "c875640e567a",
   "1587840394657095101": "15b9bf056b55",
-  "1587854878074474630": "24bfc5da633e"
+  "1587854878074474630": "24bfc5da633e",
+  "1587862831104043123": "f451b15e6a96",
+  "1585703847777926647": "13168081f785",
+  "1587862927015807488": "4de77d7fde48",
+  "1587863072931679809": "08a99cabc9b8",
+  "1587863077343704991": "7a9f74af2da1",
+  "1587842851130902796": "7193fed486ca",
+  "1587863042275555694": "458b53095445",
+  "1587862986453305620": "fb08b515e507",
+  "1587861507310493749": "c68cbd1b484c",
+  "1587861539745177811": "78d51dfca889"
  },
  "grupPada": [
   "2026-12-30T10:07:10.068Z",

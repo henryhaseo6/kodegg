@@ -1,37 +1,10 @@
 {
-  "updatedAt": "2026-12-30T15:01:27.449Z",
+  "updatedAt": "2026-12-30T16:01:34.081Z",
   "counts": {
-    "active": 60,
+    "active": 59,
     "archived": 200
   },
   "events": [
-    {
-      "game": "gi",
-      "gameName": "Genshin Impact",
-      "type": "event",
-      "typeName": "Event",
-      "title": {
-        "en": "\"Adventurer's Booster Bundles\" - Round 54 Available for a Limited Time",
-        "id": "\"Bundle Bertualang\" Hadir Kembali untuk Waktu Terbatas!"
-      },
-      "subtitle": {
-        "en": "Adventurer's Booster Bundles",
-        "id": "Bundle Bertualang"
-      },
-      "desc": {
-        "en": "Round 54 of Adventurer's Booster Bundles is available for a limited time in the Shop! 〓Adventurer's Instructional Bundle〓 Duration: After the Version 7.3 update – 2026/12/30 23:59 Purchase Requirements: Adventure Rank 25 or above Bundle Contents: Virtuous Share Bundle ×25, Mora ×150,000 Bundle Price: Now 10% off for a limited time! The price after discount is 680 Genesis Crystals. Can be purchased up to three times in total. ※ Virtuous Share Bundle: After usage, you can select any one 3-star Talent Level-Up Material from all the options available in the current Version. 〓Adventurer's Jumbo Ore Bundle〓 Duration: After the Version 7.3 update – 2026/12/30 23:59 Purchase Requirements: Adventure Rank 25 or above Bundle Contents: Mystic Enhancement Ore ×100, Mora ×100,000 Bundle Price: Now 10% off for a limited time! The price after discount is 680 Genesis Crystals. Can be purchased up to five times in total.",
-        "id": "Bundle Bertualang kini hadir di Toko untuk waktu terbatas! 〓 Adventurer's Instructional Bundle 〓 Waktu Tersedia: Setelah update Versi 7.3 - 2026/12/30 23:59 Syarat Pembelian: Rank Adventure Lv. 25 ke atas Isi Bundle: Virtuous Share Bundle ×25 dan Mora ×150.000 Harga Bundle: Harga Bundle diskon 10% untuk waktu terbatas, harga setelah diskon menjadi 680 Genesis Crystal. Selama periode diskon, Bundle hanya dapat dibeli 3 kali. ※ Virtuous Share Bundle: Kamu bisa memilih salah satu dari semua jenis Material Penguatan Talenta 3★ yang ada di versi ini. 〓 Adventurer's Jumbo Ore Bundle 〓 Waktu Tersedia: Setelah update Versi 7.3 - 2026/12/30 23:59 Syarat Pembelian: Rank Adventure Lv. 25 ke atas Isi Bundle: Mystic Enhancement Ore ×100 dan Mora ×100.000 Harga Bundle: Harga Bundle diskon 10% untuk waktu terbatas, harga setelah diskon menjadi 680 Genesis Crystal. Selama periode diskon, Bundle hanya dapat dibeli 5 kali."
-      },
-      "image": "https://sdk.hoyoverse.com/upload/ann/2026/12/03/3e07db07365ed33c172f3dd505f6b92a_589675550910185674_transformed.jpg",
-      "startsAt": "2026-12-14T04:00:00.000Z",
-      "endsAt": "2026-12-30T15:59:59.000Z",
-      "postedAt": "2026-12-14T04:00:00.000Z",
-      "characters": [],
-      "weapons": [],
-      "rewards": [],
-      "source": "HoYoverse",
-      "url": "https://genshin.hoyoverse.com/en/news"
-    },
     {
       "game": "hsr",
       "gameName": "Honkai: Star Rail",
