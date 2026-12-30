@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T06:01:10.630Z",
+ "updatedAt": "2026-12-30T06:22:31.463Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -24,7 +24,7 @@
  ],
  "lastIds": {
   "1582806347139907654": "1587693802250838138",
-  "1582830229150499087": "1587663585318801410",
+  "1582830229150499087": "1587716184747540562",
   "1583047144301006979": "1587706765124833346",
   "1583056298260439101": "1586611602621333596",
   "1583072703068373043": "1587654715863470083",
@@ -33,11 +33,11 @@
   "1583710403215630387": "1587683515657621617",
   "1583839939781599292": "1587168995088539821",
   "1584088213268594859": "1587685935837872152",
-  "1584114733475438642": "1587711746351697972",
+  "1584114733475438642": "1587715546907025541",
   "1584467313623699549": "1587613884053725439",
   "1584487925129805874": "1587675154258067516",
   "1584636479571886150": "1587511571288952979",
-  "1584951581517021235": "1587657267095011421",
+  "1584951581517021235": "1587716123930132551",
   "1585613661584494734": "1587433087543935092",
   "1585708586577952921": "1587450388066467892",
   "1586003492919709857": "1587041806720311400",
@@ -19377,6 +19377,73 @@
    "kandidat": [],
    "cuplikan": "@everyone Pushing out a small hotfix! It should help with the fails when trying to load into a mission/raid/lobby/etc. Let me know if you still have very long loading times. Also let me know if it helped at all, TY!",
    "ai": true
+  },
+  {
+   "id": "1587712698882199704",
+   "waktu": "2026-12-30T06:00:18.054Z",
+   "game": "gov",
+   "platform": "mobile",
+   "server": "NIKKE",
+   "url": "https://discord.com/channels/946719263866101821/946719766758973460/1587711911883964486",
+   "channelAsal": "NIKKE #game-news",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "https://twitter.com/NIKKE_en/status/2138153118244237367 【FAIRY TALE’S END Update Optimizations】 Commanders, multiple system features and recruitment updates are coming with NIKKE's New Year update FAIRY TALE'S END! Be sure to log in and experience all the new improvements! For mo",
+   "ai": true,
+   "dihapus": true
+  },
+  {
+   "id": "1587713956464566360",
+   "waktu": "2026-12-30T06:08:25.520000+00:00",
+   "game": "hsr",
+   "platform": "mobile",
+   "server": "Honkai: Star Rail Official",
+   "url": "https://discord.com/channels/884849473329692723/894451265323552808/1587671141420507179",
+   "channelAsal": "Honkai: Star Rail Official #twitter-feed",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "https://vxtwitter.com/honkaistarrail/status/2138111585339986115 Thank you for the awesome fan art, びび! #HonkaiStarRail > **QRT: [PomPom_HonkaiSR](https://twitter.com/i/status/2138107809203949784)** > 🗓️ January 2027 Calendar Wallpaper from Pom-Pom > > Starting the Year Together "
+  },
+  {
+   "id": "1587715546907025541",
+   "waktu": "2026-12-30T06:13:48.219Z",
+   "game": "deceive",
+   "platform": "roblox",
+   "server": "Deceive",
+   "url": "https://discord.com/channels/1575988472617902331/1587699983161753701/1587715309962534913",
+   "channelAsal": null,
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "🗂️ INCIDENT 001 — CASE FILE: SOCIALS -# Official channels only. Anything else claiming to be us is not us. **`LINK 01` TikTok** > [@deceiveonroblox](<https://www.tiktok.com/@deceiveonroblox>) **`LINK 02` YouTube** > [@deceiveog](<https://youtube.com/@deceiveog>) **`LINK 03` Robl",
+   "ai": true
+  },
+  {
+   "id": "1587716123930132551",
+   "waktu": "2026-12-30T06:17:02.284000+00:00",
+   "game": "gov",
+   "platform": "mobile",
+   "server": "NIKKE",
+   "url": "https://discord.com/channels/946719263866101821/946719766758973460/1587711911883964486",
+   "channelAsal": "NIKKE #game-news",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "https://twitter.com/NIKKE_en/status/2138153118244237367 【FAIRY TALE’S END Update Optimizations】 Commanders, multiple system features and recruitment updates are coming with NIKKE's New Year update FAIRY TALE'S END! Be sure to log in and experience all the new improvements! For mo"
+  },
+  {
+   "id": "1587716184747540562",
+   "waktu": "2026-12-30T06:17:16.784000+00:00",
+   "game": "gi",
+   "platform": "mobile",
+   "server": "Genshin Impact Official",
+   "url": "https://discord.com/channels/522681957373575168/587911855448653825/1587681970979086458",
+   "channelAsal": "Genshin Impact Official #genshin-twitter",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "https://vxtwitter.com/GenshinImpact/status/2138123160356601993 Genshin Impact Special EP - \"And the Snow Falls\" MV #GenshinImpact #Anastasya #TeyvatVSPhanes #TeamCryoArchon This special EP, \"And the Snow Falls,\" was produced by the HOYO-MiX music team and features a performance b"
   }
  ]
 }
