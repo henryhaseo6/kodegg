@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T16:41:50.040Z",
+ "updatedAt": "2026-12-30T17:07:12.086Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -4049,6 +4049,20 @@
    }
   ],
   "dream-car-collection": [
+   {
+    "id": "1587878114929830806",
+    "waktu": "2026-12-30T17:00:43.948Z",
+    "url": "https://www.roblox.com/events/2974279501592265318",
+    "jenis": "update",
+    "judul": {
+     "id": "Lebih dari 10 mobil baru dan crate baru",
+     "en": "Over 10 new cars and new crates"
+    },
+    "isi": {
+     "id": "Ada lebih dari 10 mobil baru yang bisa didapat lewat roll, ditambah crate baru untuk dikoleksi.",
+     "en": "More than 10 new rollable cars are available to collect, along with new crates."
+    }
+   },
    {
     "id": "1585688613876793854",
     "waktu": "2026-12-24T16:00:26.218Z",
@@ -9677,6 +9691,20 @@
   ],
   "pull-a-lucky-fish": [
    {
+    "id": "1587878030498438994",
+    "waktu": "2026-12-30T17:00:23.818Z",
+    "url": "https://www.roblox.com/events/3787077611816092427",
+    "jenis": "update",
+    "judul": {
+     "id": "New Year's Update bawa mekanik dan item baru",
+     "en": "New Year's Update adds new mechanics and items"
+    },
+    "isi": {
+     "id": "Update untuk merayakan akhir tahun ini menambahkan mekanik game, item, dan konten baru.",
+     "en": "This end-of-year celebration update adds new game mechanics, items and content."
+    }
+   },
+   {
     "id": "1583891747979845981",
     "waktu": "2026-12-19T17:00:20.004Z",
     "url": "https://www.roblox.com/events/2448406528233964111",
@@ -10860,6 +10888,20 @@
    }
   ],
   "sf-bike": [
+   {
+    "id": "1587877984595894475",
+    "waktu": "2026-12-30T17:00:12.874Z",
+    "url": "https://www.roblox.com/events/690115573612413502",
+    "jenis": "update",
+    "judul": {
+     "id": "QUAD UPDATE bawa quad dan 6 kendaraan baru",
+     "en": "QUAD UPDATE brings quads and 6 new vehicles"
+    },
+    "isi": {
+     "id": "Kendaraan barunya adalah 1987 Yamaha Banshee, 2006 Suzuki LTR 450 CP2, Yamaha Raptor 700, TR500, Surronster's Hyper Quad, dan Dodge Tomahawk.",
+     "en": "The new vehicles are the 1987 Yamaha Banshee, 2006 Suzuki LTR 450 CP2, Yamaha Raptor 700, TR500, Surronster's Hyper Quad and Dodge Tomahawk."
+    }
+   },
    {
     "id": "1583906982787046869",
     "waktu": "2026-12-19T18:00:52.265Z",
@@ -15119,15 +15161,11 @@
   }
  ],
  "dibaca": {
-  "1584616682034143055": "1a9d0f8517a4",
-  "1584617384763727905": "5fb57624fab3",
-  "1584617558810566791": "3f5c4696f5fb",
   "1584628658633445537": "6ce39a00715f",
   "1584633641718517891": "d2ccd0f8ee37",
   "1584631621187868596": "45729f3d082d",
   "1584636374240206951": "aa1f0709b3a7",
   "1584639007093170329": "abdc2f6addb7",
-  "1584616650979499955": "d3e65bb02113",
   "1584648235149168764": "44896343d01f",
   "1584661931066098415": "b867309170c4",
   "1584661880042027773": "907ba4280a83",
@@ -16878,7 +16916,12 @@
   "1587871261457915944": "1a127d3852c8",
   "1587871328394944614": "74eb45df4edc",
   "1587871177806839940": "e3a87b62f6c9",
-  "1587871601578213468": "aea6f13d714e"
+  "1587871601578213468": "aea6f13d714e",
+  "1587877930599186696": "0d0ef4c686a6",
+  "1587878114929830806": "494db20af87d",
+  "1587877984595894475": "9bef670ddaa7",
+  "1587878030498438994": "ba09a777e4d7",
+  "1587870591246312988": "6d393dd3db40"
  },
  "grupPada": [
   "2026-12-30T10:07:10.068Z",

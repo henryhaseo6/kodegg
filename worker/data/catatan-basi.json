@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T16:07:25.125Z",
+ "updatedAt": "2026-12-30T17:07:12.095Z",
  "v": 1,
  "versi": 1,
  "temuan": [
@@ -34,12 +34,42 @@
      "alasan": "Catatan menulis rilis akhir Oktober 2026, tapi pesan ini bilang masih beta dan rilisnya dalam sebulan ke depan."
     }
    ]
+  },
+  {
+   "id": "1587871261457915944",
+   "game": "volleyballlegends",
+   "waktu": "2026-12-30T16:30:24.802Z",
+   "url": "https://discord.com/channels/1328110081136398427/1328110082226913470/1587870484878458992",
+   "poin": [
+    {
+     "no": "angka8.18",
+     "bagian": "Kapan tiap style terakhir kembali",
+     "teks": "KIJO: 24 Oktober sampai 7 November 2026. Sebelumnya 20 Juni 2026.",
+     "jenis": "berubah",
+     "kutipan": "KIJO has returned for 24 hours only!",
+     "alasan": "Catatan menulis KIJO terakhir kembali 24 Oktober sampai 7 November 2026, tapi sekarang KIJO kembali lagi selama 24 jam."
+    }
+   ]
+  },
+  {
+   "id": "1587870591246312988",
+   "game": "volleyballlegends",
+   "waktu": "2026-12-30T16:30:50.162Z",
+   "url": "https://www.roblox.com/events/8976895782726795826",
+   "poin": [
+    {
+     "no": "angka8.18",
+     "bagian": "Kapan tiap style terakhir kembali",
+     "teks": "KIJO: 24 Oktober sampai 7 November 2026. Sebelumnya 20 Juni 2026.",
+     "jenis": "berubah",
+     "kutipan": "KIJO is back for 24 HOURS ONLY.",
+     "alasan": "Catatan menulis KIJO terakhir kembali 24 Oktober sampai 7 November 2026, tapi sekarang KIJO kembali lagi selama 24 jam."
+    }
+   ]
   }
  ],
  "dibaca": {
   "1584628658633445537": "6ce39a00715f",
-  "1584617384763727905": "5fb57624fab3",
-  "1584617558810566791": "3f5c4696f5fb",
   "1584636374240206951": "aa1f0709b3a7",
   "1584639527903821986": "abdc2f6addb7",
   "1584660892195229811": "6dd0f7311c57",
@@ -1015,6 +1045,11 @@
   "1587834244644868228": "c23ce520ddb8",
   "1587861507310493749": "c68cbd1b484c",
   "1587861539745177811": "78d51dfca889",
-  "1587854878074474630": "24bfc5da633e"
+  "1587854878074474630": "24bfc5da633e",
+  "1587871177806839940": "e3a87b62f6c9",
+  "1587871601578213468": "aea6f13d714e",
+  "1587871328394944614": "74eb45df4edc",
+  "1587871261457915944": "1a127d3852c8",
+  "1587870591246312988": "6d393dd3db40"
  }
 }
