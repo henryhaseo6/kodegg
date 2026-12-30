@@ -9440,6 +9440,51 @@
    "hadiah": {},
    "mati": [],
    "ragu": []
+  },
+  "1587893786929926186": {
+   "sidik": "73feaafcbe18",
+   "versi": 2,
+   "waktu": "2026-12-30T18:16:28.532Z",
+   "kode": [
+    "BIG_DAY_TOMORROW"
+   ],
+   "hadiah": {},
+   "mati": [],
+   "ragu": []
+  },
+  "1587893818412507249": {
+   "sidik": "6ba024193015",
+   "versi": 2,
+   "waktu": "2026-12-30T18:16:28.532Z",
+   "kode": [
+    "HURRY_BEFORE_ITS_GONE",
+    "SHINY_ROCKS",
+    "EVEN_SHINIER_ROCKS",
+    "SHINY_SOCKS",
+    "THIS_ONE_ISNT_COAL",
+    "BIG_DAY_TOMORROW"
+   ],
+   "hadiah": {
+    "hurry_before_its_gone": "67 Yen",
+    "shiny_rocks": "100 Gems",
+    "even_shinier_rocks": "200 Gems",
+    "shiny_socks": "Coal",
+    "this_one_isnt_coal": "100 Gems",
+    "big_day_tomorrow": "200 Gems"
+   },
+   "mati": [],
+   "ragu": [],
+   "tinjau": {
+    "shiny_socks": "kode"
+   }
+  },
+  "1587896334105706591": {
+   "sidik": "6f0982ca2dd5",
+   "versi": 2,
+   "waktu": "2026-12-30T18:16:30.529Z",
+   "kode": [],
+   "mati": [],
+   "ragu": []
   }
  }
 }
