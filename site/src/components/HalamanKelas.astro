@@ -4,6 +4,7 @@
 // dari tabel stat di Panduan (baris dengan `kelas` yang sama), jadi angkanya tak ditulis dua kali.
 // Dipakai juga untuk halaman per topik (Build an AI): `kelas.judul` menggantikan "Build X", dan `kelas.fakta` = [[label, isi]]
 // menggantikan Solo/Party/Ras/Heirloom.
+import TombolDiscord from "./TombolDiscord.astro";
 import HapusKredit from "./HapusKredit.astro";
 import BolehSalin from "./BolehSalin.astro";
 import Base from "../layouts/Base.astro";
@@ -72,6 +73,7 @@ const jsonLd = [
         <h1>{h1}</h1>
         <KotakAngka jenis={game.roblox ? "roblox" : "mobile"} isi={[{ n: tgl(ubah, "short"), waktu: ubah, label: id ? "diperbarui" : "updated", ikon: "waktu", teks: true }]} />
       </div>
+      <div class="gp-acts"><TombolDiscord lang={lang} id={game.id} nama={N} /></div>
     </section>
     <TabGame lang={lang} dasar={game.dasar} aktif="panduan" kode={game.jumlahKode ?? kode.length} update={riwayat.length} sub={subGame(game.id)} />
     {game.tutup && <GameTutup lang={lang} nama={N} sejak={game.tutup} />}

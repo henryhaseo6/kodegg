@@ -1,5 +1,6 @@
 ---
 // Halaman Update, Panduan, Event, Hero, atau Karakter satu game (lib/halaman-game.mjs), dipakai rute Roblox & mobile.
+import TombolDiscord from "./TombolDiscord.astro";
 import HapusKredit from "./HapusKredit.astro";
 import Base from "../layouts/Base.astro";
 import Header from "./Header.astro";
@@ -103,6 +104,7 @@ const JENIS = { update: "UPDATE", jadwal: id ? "JADWAL" : "SCHEDULE", event: "EV
         <h1>{h1}</h1>
         <KotakAngka jenis={game.roblox ? "roblox" : "mobile"} isi={[{ n: tglUbah({ day: "numeric", month: "short", year: "numeric" }), waktu: ubah, label: id ? "diperbarui" : "updated", ikon: "waktu", teks: true }]} />
       </div>
+      <div class="gp-acts"><TombolDiscord lang={lang} id={game.id} nama={N} /></div>
     </section>
     <TabGame lang={lang} dasar={game.dasar} aktif={sub} kode={game.jumlahKode ?? kode.length} update={riwayat.length} sub={subGame(game.id)} />
     {game.tutup && <GameTutup lang={lang} nama={N} sejak={game.tutup} />}

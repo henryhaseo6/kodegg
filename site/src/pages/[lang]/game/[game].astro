@@ -2,6 +2,7 @@
 // Halaman per-game — fokus satu game: kode aktif + event berlangsung + tautan
 // karakter. Di-generate untuk tiap game berkode × bahasa. Bagus untuk SEO
 // ("genshin impact kode redeem"). Template untuk semua game.
+import TombolDiscord from "../../../components/TombolDiscord.astro";
 import { ikonDipakai } from "../../../lib/ikon-hadiah.mjs";
 import { judulKodeMobile } from "../../../lib/judul.mjs";
 import AdSlot from "../../../components/AdSlot.astro";
@@ -254,6 +255,7 @@ const sampul = gambarKode(gid);
           text={id ? `Kode redeem ${gameMeta.name} terbaru — KodeGG` : `Latest ${gameMeta.name} redeem codes — KodeGG`}
           lang={lang}
         />
+        <TombolDiscord lang={lang} id={gid} nama={gameMeta.name} />
         {ytPlaylist && (
           <a class="kg-btn gp-yt" href={ytPlaylist} target="_blank" rel="noopener">
             <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></svg>

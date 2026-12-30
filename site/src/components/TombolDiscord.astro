@@ -1,0 +1,15 @@
+---
+// Tombol ke server Discord resmi gamenya, di kepala semua halaman game (30 Des 2026). Undangannya dari
+// worker/src/discord-sumber.mjs; game tanpa undangan resmi yang masih berlaku → tak ada tombol.
+import { DISCORD_PATH, DISCORD_WARNA } from "../lib/logo.mjs";
+import { undanganResmi } from "../../../worker/src/discord-sumber.mjs";
+interface Props { lang: "id" | "en"; id: string; nama: string }
+const { lang, id: game, nama } = Astro.props;
+const href = undanganResmi(game);
+---
+{href && (
+  <a class="kg-btn gp-dc" href={href} target="_blank" rel="noopener nofollow" title={lang === "id" ? `Gabung server Discord resmi ${nama}` : `Join the official ${nama} Discord server`}>
+    <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill={DISCORD_WARNA} d={DISCORD_PATH} /></svg>
+    {lang === "id" ? "Discord resmi" : "Official Discord"}
+  </a>
+)}
