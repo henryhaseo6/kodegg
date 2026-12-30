@@ -1014,6 +1014,27 @@ test("Reverse: 1999: dua halaman topik, tautannya ada, gambarnya pas, angkanya s
   assert.deepEqual(readdirSync(dir).sort(), [...gambarTopik, ...slug.flatMap((x) => [`atas-${x}`, `kartu-${x}`])].map((x) => `${x}.webp`).sort(), "tak ada gambar yatim");
 });
 
+test("Sword x Staff: dua belas halaman topik, tautannya ada, gambarnya pas, angkanya sama di dua bahasa", async () => {
+  const c = catatanGame("sxs"), topik = c.angka.filter((a) => a.soal === "kelas"), slug = topik.map((a) => a.kelas.slug);
+  const { gambarTopik } = await import("../src/catatan/sword-x-staff-alat.mjs"), sharp = (await import("sharp")).default;
+  assert.deepEqual(slug, ["beginner", "classes", "duelist", "sorcerer", "knight", "sage", "gear", "relics", "fantomons", "exploration", "dungeons", "seasons"]);
+  for (const a of topik) assert.ok(a.baris.length >= 10, a.kelas.slug);
+  for (const b of c.angka.flatMap((a) => a.baris)) { const n = (s) => (s.match(/\d[\d.,]*\d|\d/g) ?? []).map((x) => x.replace(/[.,]/g, "")).sort().join(" "); if (!/WIB|\b\d\d\.\d\d\b/.test(b.id)) assert.equal(n(b.id), n(b.en), b.nama.en ?? b.nama); }
+  const baris = c.angka.flatMap((a) => a.baris), foto = baris.flatMap((b) => b.foto ?? []);
+  for (const b of baris) if (b.kelas) assert.ok(slug.includes(b.kelas), b.nama.en ?? b.nama);
+  assert.deepEqual([...new Set(foto.map((f) => f.src.split("/").at(-1).slice(0, -5)))].sort(), [...gambarTopik].sort());
+  const ukuran = async (src) => { const m = await sharp(new URL(`../public${src}`, import.meta.url).pathname).metadata(); return [m.width, m.height]; };
+  for (const f of foto) assert.deepEqual(await ukuran(f.src), [f.lebar, f.tinggi], f.src);
+  for (const a of topik) { assert.deepEqual(await ukuran(a.kelas.utama.src), [768, 432]); assert.deepEqual(await ukuran(a.kelas.gambar), [480, 270]); }
+  const n = (s) => (s.match(/\d[\d.,]*\d|\d/g) ?? []).map((x) => x.replace(/[.,]/g, "")).sort().join(" ");
+  for (const f of foto) assert.equal(n(f.id), n(f.en), f.en);
+  for (const b of baris) for (const l of [b.butir, b.langkah]) { assert.equal(l?.id.length, l?.en.length); (l?.id ?? []).forEach((x, i) => assert.equal(n(x), n(l.en[i]), x)); }
+  // Karakter kolaborasi (KONOSUBA!, Tensura, Luo Tianyi, Vegetables Fairy) tidak disebut di halaman topik.
+  assert.ok(!/Megumin|Kazuma|Aqua|Darkness(?! Descends)|Luo Tianyi|Yan He|Rimuru/.test(JSON.stringify(topik)));
+  const { readdirSync } = await import("node:fs"), dir = new URL("../public/assets/catatan/sxs-topik/", import.meta.url);
+  assert.deepEqual(readdirSync(dir).sort(), [...gambarTopik, ...slug.flatMap((x) => [`atas-${x}`, `kartu-${x}`])].map((x) => `${x}.webp`).sort(), "tak ada gambar yatim");
+});
+
 test("Epic Seven: delapan halaman topik, tautannya ada, gambarnya pas, angkanya sama di dua bahasa", async () => {
   const c = catatanGame("e7"), topik = c.angka.filter((a) => a.soal === "kelas"), slug = topik.map((a) => a.kelas.slug);
   const { gambarTopik } = await import("../src/catatan/epic-seven-alat.mjs"), sharp = (await import("sharp")).default;

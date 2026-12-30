@@ -4,8 +4,11 @@
 // Bagian dari pemain (#guides) selalu ditandai sebagai pendapat pemain. Tak ada yang diuji di dalam game. Kode: worker/src/riwayat-sxs.mjs.
 // Game ini tak punya versi Indonesia: nama kelas, skill, item, mode, dan event tetap bahasa Inggris. Harga pack, undian, dan nama pemenang tidak ditulis.
 // Gambar kolaborasi (KONOSUBA!, Vegetables Fairy, Luo Tianyi, Tensura) tidak dipakai: karakternya milik pihak lain.
+// Halaman topik (/panduan/<slug>/): sword-x-staff-topik.mjs (kelas dan build) dan sword-x-staff-topik-2.mjs, dari ekspor 30 Des 2026.
 //
 // Server dibuka bergantian, jadi tanggal season di sini tanggal untuk rombongan server PERTAMA (7000101 dst.).
+import { topik } from "./sword-x-staff-topik-2.mjs";
+
 const t = (id, en) => ({ id, en });
 const b = (nama, id, en) => ({ nama: Array.isArray(nama) ? t(...nama) : nama, id, en });
 const set = (nama) => `/assets/catatan/sword-x-staff/set-${nama}.webp`;
@@ -119,17 +122,20 @@ const COMPANION = [
 
 export default {
   halaman: {
-    topik: t("Season 4, Kelas & Hadiah PC", "Season 4, Classes & PC Rewards"),
+    topik: t("Build Kelas, Relic & Season 4", "Class Builds, Relics & Season 4"),
     update: t(
       "Isi tiap season dan update besar Sword x Staff sejak rilis Mei 2026: kerajaan, dungeon, kelas, dan event.",
       "Every Sword x Staff season and big update since the May 2026 launch: kingdoms, dungeons, classes and events.",
     ),
     panduan: t(
-      "Hadiah versi PC, persiapan season baru, bonus set dan drop rate dungeon, build kelas, dan jadwal mingguan.",
-      "PC rewards, how to prepare for a new season, set bonuses, dungeon drop rates, class builds and the weekly schedule.",
+      "Build Duelist, Sorcerer, Knight, dan Sage, kapan berhenti menarik Relic, bonus set gear, Fantomon, dan persiapan season.",
+      "Duelist, Sorcerer, Knight and Sage builds, when to stop pulling Relics, gear set bonuses, Fantomons and season prep.",
     ),
   },
-  diperbarui: "2026-12-29T15:23:00Z",
+  diperbarui: "2026-12-30T17:33:00Z",
+  revisi: [
+    { waktu: "2026-12-30T17:33:00Z", di: ["panduan"], id: "Panduannya sekarang punya 12 halaman topik: build tiap jalur kelas, gear, Relic, Fantomon, dungeon, dan season. Nama Charm Radiant Sear juga dibetulkan.", en: "The guide now has 12 topic pages: builds for every class line, gear, Relics, Fantomons, dungeons and seasons. We also corrected the name of the Charm Radiant Sear." },
+  ],
   gambarAtas: { src: "/assets/catatan/sword-x-staff-atas.webp", besar: "/assets/catatan/sword-x-staff-atas-1200.webp", lebar: 768, tinggi: 432 },
   gambarMilik: "Boltray",
   gambarAsal: t("dari pengumuman di Discord resminya", "comes from announcements on its official Discord"),
@@ -198,7 +204,31 @@ export default {
       data: (() => { const d = COMPANION.map(([k, s, n]) => [k, `${n} (${s})`]); return { id: d, en: d }; })(),
     },
   ],
+  kelas: {
+    topik: true,
+    judul: t("Panduan Sword x Staff per topik", "Sword x Staff guides by topic"),
+    ket: t("Build tiap jalur kelas, lalu gear, Relic, Fantomon, dungeon, dan season.", "Builds for every class line, then gear, Relics, Fantomons, dungeons and seasons."),
+  },
   angka: [
+    ...topik,
+    {
+      judul: t("Jawaban cepat", "Quick answers"),
+      ket: t("Pertanyaan yang paling sering muncul di Discord resminya. Penjelasan lengkapnya ada di halaman topiknya.", "The questions that come up most on the official Discord. Each topic page has the full answer."),
+      baris: [
+        { nama: t("Kelas apa yang cocok untuk pemain gratisan?", "Best class for a free player?"), id: "Sorcerer, karena serangan areanya cepat di story. Kamu bisa ganti kelas mulai Lv. 100.", en: "Sorcerer, because its area attacks clear the story fast. You can change class from Lv. 100.", kelas: "classes" },
+        { nama: t("Dawnium dipakai untuk apa?", "What should I spend Dawnium on?"), id: "Dua run dungeon tambahan tiap hari dan kekuatan permanen seperti Relic, bukan bahan level season.", en: "Two extra dungeon runs a day and permanent power such as Relics, not materials for season levels.", kelas: "beginner" },
+        { nama: t("Berhenti menarik Relic di berapa persen?", "When do I stop pulling Relics?"), id: "Sekitar 50-70% per wilayah, lalu simpan untuk wilayah berikutnya.", en: "At about 50-70% per region, then save for the next one.", kelas: "relics" },
+        { nama: t("Nyxarchon, Pandarial, atau Aegiswing?", "Nyxarchon, Pandarial or Aegiswing?"), id: "Nyxarchon dulu untuk damage, Aegiswing untuk Knight dan healer. Pandarial menyusul.", en: "Nyxarchon first for damage, Aegiswing for Knights and healers. Pandarial comes after.", kelas: "fantomons" },
+        { nama: t("Build Ravager dan Marauder?", "Ravager and Marauder builds?"), id: "Piercing Assault di hampir semua set Ravager. Marauder dibangun di sekitar Hellblood Frenzy.", en: "Piercing Assault is in almost every Ravager set. Marauder is built around Hellblood Frenzy.", kelas: "duelist" },
+        { nama: t("Build Magister untuk bos?", "Magister boss build?"), id: "Formation Breaker, Light of Dawn, Thunder of Judgment, dan Divine Wrath.", en: "Formation Breaker, Light of Dawn, Thunder of Judgment and Divine Wrath.", kelas: "sorcerer" },
+        { nama: t("Build Templar untuk dungeon?", "Templar dungeon build?"), id: "Valor Surge, Sanctified Soul, Lunarwater Threads, dan Heart of Challenge dengan Aegiswing.", en: "Valor Surge, Sanctified Soul, Lunarwater Threads and Heart of Challenge with Aegiswing.", kelas: "knight" },
+        { nama: t("Skill Voucher untuk Sage?", "Skill Vouchers as a Sage?"), id: "Soul Pact Resonance dulu, lalu Shadowy Current.", en: "Soul Pact Resonance first, then Shadowy Current.", kelas: "sage" },
+        { nama: t("Affix gear mana yang bagus?", "Which gear affixes are good?"), id: "Reset CD, lalu Crit Rate dengan Crit Damage. Knight mencari Block Rate dengan Block Efficiency.", en: "Reset CD, then Crit Rate with Crit Damage. Knights look for Block Rate with Block Efficiency.", kelas: "gear" },
+        { nama: t("Cart: apa yang dinaikkan dulu?", "What to level first in the Cart?"), id: "Semua resource ke Lv. 10, lalu Wood dan Stone.", en: "Every resource to Lv. 10, then Wood and Stone.", kelas: "exploration" },
+        { nama: t("Bagaimana dapat 6 run di dungeon baru?", "How do I get 6 runs in a new dungeon?"), id: "Beli dua run sehari sebelumnya tanpa memainkannya, lalu beli dua lagi di hari pembukaan.", en: "Buy two runs the day before without playing them, then two more on opening day.", kelas: "dungeons" },
+        { nama: t("Apa yang disimpan sebelum season baru?", "What do I save before a new season?"), id: "Tarikan skill dan Relic, stamina, bahan rank up, dan hasil Bed 36 jam terakhir.", en: "Skill and Relic pulls, stamina, rank-up materials and the last 36 hours of Bed rewards.", kelas: "seasons" },
+      ],
+    },
     {
       judul: t("Hadiah versi PC", "PC client rewards"),
       ket: t("Dari FAQ resmi. Hadiah login pertama sudah berakhir 29 Desember.", "From the official FAQ. The first login reward ended on 29 December."),
@@ -242,48 +272,12 @@ export default {
     },
     {
       judul: t("Empat jalur kelas", "The four class lines"),
-      ket: t("Tingkat dua sampai empat dari pengumuman resmi, tingkat lima dan enam dari panduan pemain. Nama tingkat enam untuk Sorcerer dan Sage belum kami temukan.", "Tiers two to four come from the official announcements, tiers five and six from player guides. We haven't found the sixth-tier names for Sorcerer and Sage yet."),
+      ket: t("Tingkat dua sampai empat dari pengumuman resmi, tingkat lima dan enam dari panduan pemain. Nama Arcanarch mengikuti ejaan pemain, dan nama tingkat enam untuk Sage belum kami temukan.", "Tiers two to four come from the official announcements, tiers five and six from player guides. Arcanarch is how players spell it, and we haven't found the sixth-tier name for Sage yet."),
       baris: [
         b(["Knight (pedang & Shield)", "Knight (sword & Shield)"], "Paladin, Guardian, Templar, Justicar. Tank tim.", "Paladin, Guardian, Templar, Justicar. The team's tank."),
         b(["Duelist (pedang & Gloves)", "Duelist (sword & Gloves)"], "Berserker, Conqueror, Ravager, Marauder. Damage jarak dekat.", "Berserker, Conqueror, Ravager, Marauder. Close-range damage."),
-        b(["Sorcerer (staff & Spellbook)", "Sorcerer (staff & Spellbook)"], "Archmage, Destroyer, Magister. Damage elemen dari jauh.", "Archmage, Destroyer, Magister. Elemental damage from range."),
+        b(["Sorcerer (staff & Spellbook)", "Sorcerer (staff & Spellbook)"], "Archmage, Destroyer, Magister, Arcanarch. Damage elemen dari jauh.", "Archmage, Destroyer, Magister, Arcanarch. Elemental damage from range."),
         b(["Sage (staff & Orb)", "Sage (staff & Orb)"], "Arcanist, Dominator, Prophet. Heal, summon, dan debuff.", "Arcanist, Dominator, Prophet. Healing, summons and debuffs."),
-      ],
-    },
-    {
-      judul: t("Build Ravager (Duelist)", "Ravager builds (Duelist)"),
-      ket: t("Pendapat pemain, dari panduan AdventRIP, 2 Desember 2026. Semuanya memakai Charm Piercing Assault dan Tactical Adaptation.", "Player opinion, from AdventRIP's guide, 2 December 2026. All of them use the Charms Piercing Assault and Tactical Adaptation."),
-      baris: [
-        b("Dungeon", "Glacial Song, Shadow's End, Solaris Storm, Blade Storm. Charm: Scarlet Zeal, Soul Splash.", "Glacial Song, Shadow's End, Solaris Storm, Blade Storm. Charms: Scarlet Zeal, Soul Splash."),
-        b(["Damage tertinggi", "Highest damage"], "Air Break, Flash Fire, Blade Storm, Flickering Blade. Charm: Scarlet Zeal, Dominant Gaze.", "Air Break, Flash Fire, Blade Storm, Flickering Blade. Charms: Scarlet Zeal, Dominant Gaze."),
-        b("PvP", "Flash Fire, Air Break, Blade Storm, Flickering Blade. Charm: Soul Breaker, Indomitable Will.", "Flash Fire, Air Break, Blade Storm, Flickering Blade. Charms: Soul Breaker, Indomitable Will."),
-        b(["Melawan tank", "Against tanks"], "Air Break, Shattering Dance, Blade Storm, Flash Fire. Charm: Scarlet Zeal, Indomitable Will.", "Air Break, Shattering Dance, Blade Storm, Flash Fire. Charms: Scarlet Zeal, Indomitable Will."),
-      ],
-    },
-    {
-      judul: t("Build Magister (Sorcerer)", "Magister builds (Sorcerer)"),
-      ket: t("Pendapat pemain, dari infografik Yuuma, Oktober 2026.", "Player opinion, from Yuuma's infographic, October 2026."),
-      baris: [
-        b(["Gerombolan musuh", "Groups of enemies"], "Fiery Star Trail, Crimson Whirl, Fireball, Meteoric Flames. Charm: Fiery Burst, Explosive Spirit, Ember Flare, Rapid Cast.", "Fiery Star Trail, Crimson Whirl, Fireball, Meteoric Flames. Charms: Fiery Burst, Explosive Spirit, Ember Flare, Rapid Cast."),
-        b(["Bos", "Bosses"], "Formation Breaker, Light of Dawn, Thunder of Judgment, Divine Wrath. Charm: Incarnation of Light, Mana Surge, Thunderbolt Mark, Radiant Scar.", "Formation Breaker, Light of Dawn, Thunder of Judgment, Divine Wrath. Charms: Incarnation of Light, Mana Surge, Thunderbolt Mark, Radiant Scar."),
-        b("PvP 1v1", "Technique sama seperti untuk bos. Charm: Radiant Scar, Radiant Warp, Vital Rhythm, Repelling Wind.", "The same Techniques as for bosses. Charms: Radiant Scar, Radiant Warp, Vital Rhythm, Repelling Wind."),
-      ],
-    },
-    {
-      judul: t("Build Templar (Knight)", "Templar builds (Knight)"),
-      ket: t("Pendapat pemain, dari infografik Yuuma, Oktober 2026. Fantomon yang disarankan Aegiswing.", "Player opinion, from Yuuma's infographic, October 2026. The suggested Fantomon is Aegiswing."),
-      baris: [
-        b(["Tank di dungeon", "Dungeon tank"], "Valor Surge, Sanctified Soul, Lunarwater Threads, Heart of Challenge. Charm: Iron Fortress, Holy Aegis, Oath of Vigil, Iron Will.", "Valor Surge, Sanctified Soul, Lunarwater Threads, Heart of Challenge. Charms: Iron Fortress, Holy Aegis, Oath of Vigil, Iron Will."),
-        b(["Crucible dan bos", "Crucible and bosses"], "Valor Surge, Iron Slashes, Swirling Blade, Star Shattering Slash. Charm: Holy Recuperation, Sacred Rhythm, Insightful Eye, Defensive Assault.", "Valor Surge, Iron Slashes, Swirling Blade, Star Shattering Slash. Charms: Holy Recuperation, Sacred Rhythm, Insightful Eye, Defensive Assault."),
-        b("PvP 1v1", "Valor Surge, Light Sword Array, Swirling Blade, Star Shattering Slash. Charm: Holy Recuperation, Sacred Rhythm, Reflective Armor, Soul Protection.", "Valor Surge, Light Sword Array, Swirling Blade, Star Shattering Slash. Charms: Holy Recuperation, Sacred Rhythm, Reflective Armor, Soul Protection."),
-      ],
-    },
-    {
-      judul: t("Urutan stat untuk kelas damage", "Stat order for damage classes"),
-      ket: t("Pendapat pemain, dari panduan AsuraBlade untuk jalur Duelist, November 2026.", "Player opinion, from AsuraBlade's guides for the Duelist line, November 2026."),
-      baris: [
-        b("Relic", "Exp Book, tambahan resource, Crit Rate sampai 100 sampai 120%, Damage Boost, Crit Damage, Accuracy, lalu Physical Mastery.", "Exp Book, resource increase, Crit Rate up to 100 to 120%, Damage Boost, Crit Damage, Accuracy, then Physical Mastery."),
-        b(["Affix gear", "Gear affixes"], "Paling dicari Reset CD, lalu gabungan Crit Rate dengan Crit Damage atau Accuracy. Affix flat Attack paling rendah.", "Reset CD is the most wanted, then Crit Rate combined with Crit Damage or Accuracy. Flat Attack is the weakest."),
       ],
     },
     {
@@ -356,6 +350,24 @@ export default {
     url: "https://discord.gg/swordxstaff",
     id: ["Isi tiap update dari pengumuman resminya. Kabar terbaru ada di", "Discord resmi Sword x Staff"],
     en: ["Each update comes from the official announcements. The latest news is on the", "official Sword x Staff Discord"],
+  },
+  panduan: {
+    judul: t("Panduan buatan pemain", "Guides made by players"),
+    ket: t("Semuanya ada di forum #guides di Discord resminya, jadi kamu perlu masuk ke server itu untuk membukanya.", "All of them are in the #guides forum on the official Discord, so you need to join that server to open them."),
+    daftar: [
+      { nama: "AsuraBlade's Journal", oleh: "AsuraBlade", waktu: "2026-12", url: "https://discord.com/channels/1410146553573802088/1546672460395446312", id: "catatan jalur Duelist dari Warrior sampai Ravager, plus persiapan season", en: "a Duelist journal from Warrior to Ravager, plus season preparation", kelas: ["duelist", "gear"] },
+      { nama: "Yuuma's InfoGraphics", oleh: "Yuuma", waktu: "2026-12", url: "https://discord.com/channels/1410146553573802088/1509267858784256051", id: "infografik build Magister dan Templar, serta daftar Companion", en: "infographics on Magister and Templar builds and a Companion list", kelas: ["sorcerer", "knight", "fantomons"] },
+      { nama: "BEST Duelist Build", oleh: "StillAliveGG", waktu: "2026-12", url: "https://discord.com/channels/1410146553573802088/1510369937921806546", id: "forum build Duelist yang paling ramai", en: "the busiest thread on Duelist builds", kelas: ["duelist"] },
+      { nama: "Sorcerer (+) Builds", oleh: "Parc1vel", waktu: "2026-12", url: "https://discord.com/channels/1410146553573802088/1507835578220150915", id: "build Sorcerer dan penjelasan tiap skill", en: "Sorcerer builds and notes on each skill", kelas: ["sorcerer"] },
+      { nama: "Mage+ (DPS) Builds", oleh: "Tacocat", waktu: "2026-12", url: "https://discord.com/channels/1410146553573802088/1567232965463773284", id: "potongan layar build dari Sorcerer sampai Magister", en: "build screenshots from Sorcerer to Magister", kelas: ["sorcerer"] },
+      { nama: "Templar builds", oleh: "Lu Cid", waktu: "2026-12", url: "https://discord.com/channels/1410146553573802088/1549981971256451082", id: "build Templar dan uji coba Justicar", en: "Templar builds and Justicar tests", kelas: ["knight"] },
+      { nama: "My Paladin Builds", oleh: "Pettanko", waktu: "2026-12", url: "https://discord.com/channels/1410146553573802088/1516304253101281330", id: "build Paladin, Guardian, dan Justicar", en: "Paladin, Guardian and Justicar builds", kelas: ["knight"] },
+      { nama: "Keripo's Bruiser Knight Guide", oleh: "Keripo", waktu: "2026-11", url: "https://discord.com/channels/1410146553573802088/1548879471954886806", id: "Knight yang menahan sekaligus memukul", en: "a Knight that tanks and hits", kelas: ["knight"] },
+      { nama: "My builds for Sage", oleh: "Russell Puff", waktu: "2026-11", url: "https://discord.com/channels/1410146553573802088/1508506289511338144", id: "build Sage dari Arcanist sampai Prophet", en: "Sage builds from Arcanist to Prophet", kelas: ["sage"] },
+      { nama: "Everything about Class Change", oleh: "Eli Grant", waktu: "2026-12", url: "https://discord.com/channels/1410146553573802088/1464781642710388822", id: "aturan ganti kelas dengan contoh", en: "the class change rules with examples", kelas: ["classes"] },
+      { nama: "A Guide to MASTER Cart", oleh: "Eli Grant", waktu: "2026-10", url: "https://discord.com/channels/1410146553573802088/1464409190167482480", id: "urutan menaikkan Cart", en: "the order for Cart upgrades", kelas: ["exploration"] },
+      { nama: "EPIC/LEGENDARY INGREDIENT LOCATIONS", oleh: "Sprout", waktu: "2026-11", url: "https://discord.com/channels/1410146553573802088/1515105710298501271", id: "lokasi bahan Epic dan Legendary di map", en: "where Epic and Legendary ingredients are on the map", kelas: ["exploration"] },
+    ],
   },
   update: UPDATE,
   terjadwal: [],
