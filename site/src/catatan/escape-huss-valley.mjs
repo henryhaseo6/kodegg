@@ -7,6 +7,7 @@
 // bonusnya yang dipakai), hadiah rank dari 7 Nov. Tanggalnya ditulis di halaman. Update 6 Okt menyebut Shield untuk Chaser dan Bear Trap
 // untuk Runner, FAQ-nya menjelaskan sebaliknya: perannya tak ditulis.
 // Dragon Pole: #announcements, 26 Des 2026 18.07 UTC. Jadwal event Tahun Baru: event resminya di Roblox (Discord cuma menulis "Tuesday").
+// Limitless dan Iron Blasters: #announcements, 29 Des 2026 20.07 UTC.
 // Sengaja TIDAK ditulis: harga Robux, uji ranked berhadiah Robux, saran VPN dari FAQ, bot ekonomi (kasino) Discord-nya, dan nama staf.
 // Gambar event Anime vs Superheroes tak dipakai karena memuat karakter berlisensi. Tak ada yang diuji di dalam game.
 const t = (id, en) => ({ id, en });
@@ -27,7 +28,10 @@ export default {
   },
   gambarMilik: "Huss Valley Official",
   gambarAsal: t("dari halaman, event, dan Discord resminya", "comes from its official page, events and Discord"),
-  diperbarui: "2026-12-27T02:31:00Z",
+  diperbarui: "2026-12-30T05:25:00Z",
+  revisi: [
+    { waktu: "2026-12-30T05:25:00Z", di: ["panduan"], id: "Ditambah: ability Hollow Purple, Blaster Shot, dan Flight dari dua bundle baru, isi Last Chance Shop, dan cooldown Wall Crawl yang naik jadi 40 detik.", en: "Added: the Hollow Purple, Blaster Shot and Flight abilities from two new bundles, what is in the Last Chance Shop, and the Wall Crawl cooldown, now 40 seconds." },
+  ],
   ringkas: t(
     "Huss Valley adalah game kejar-kejaran di Roblox. Satu Chaser menjaga lapangan, dan semua Runner harus menyeberang. Yang tertangkap ikut menjadi Chaser. Gamenya dibuat 31 Agustus 2026, menembus 100 ribu pemain bersamaan pada 4 Oktober, dan sudah dikunjungi lebih dari 429 juta kali. Kodenya memberi gem, coin, dan boost.",
     "Huss Valley is a tag game on Roblox. One Chaser guards the field and every Runner has to make it across. Anyone who gets caught becomes a Chaser too. It was created on 31 August 2026, reached 100 thousand players at once on 4 October and has passed 429 million visits. Its codes give gems, coins and boosts.",
@@ -35,8 +39,8 @@ export default {
   mendatang: [
     {
       sampai: "2027-01-01T18:00:00Z",
-      id: ["Event Tahun Baru, 30 Desember 03.00 WIB sampai 2 Januari 01.00 WIB", "Emote paling populer kembali. Sebagian bisa didapat dengan bermain, sebagian dijual. Menurut event resminya di Roblox, ini kesempatan terakhir."],
-      en: ["New Year's event, 29 December 20:00 UTC to 1 January 18:00 UTC", "The most popular emotes come back, some to earn and some to buy. The official Roblox event says this is the last time."],
+      id: ["Last Chance Shop, sampai 2 Januari 01.00 WIB", "Bundle yang kembali: Bonker, HUSS HUSS HUSS, Vowbreaker, Soulbinder, Mocking Bow, Basketball, dan Volleyball. Emote: DaBaby Dance, 67, Floss, Ya Ya Ying, dan E Dance Supreme. Developer menulis cuma 3 hari, dan jamnya dari event resminya di Roblox."],
+      en: ["Last Chance Shop, until 1 January 18:00 UTC", "Returning bundles: Bonker, HUSS HUSS HUSS, Vowbreaker, Soulbinder, Mocking Bow, Basketball and Volleyball. Emotes: DaBaby Dance, 67, Floss, Ya Ya Ying and E Dance Supreme. The developer says 3 days only, and the end time is from the official Roblox event."],
     },
     {
       sampai: "2027-01-02T18:00:00Z",
@@ -47,6 +51,11 @@ export default {
       sampai: "2027-01-03T08:00:00Z",
       id: ["Heroes vs Anime, sampai 2 Januari", "Pilih tim dan kumpulkan poin dari pertandingan untuk 10 hadiah gratis di Journey timmu. Tim dan Journey bisa dibuka lewat tombol VS di bar atas."],
       en: ["Heroes vs Anime, until 2 January", "Pick a team and earn points from matches for the 10 free rewards in your team's Journey. The VS button in the top bar opens both."],
+    },
+    {
+      sampai: "2027-01-06T08:00:00Z",
+      id: ["Limitless dan Iron Blasters Bundle, sampai 5 Januari", "Dua bundle Mythical, masing-masing dengan ability baru, satu emote, cutscene eksklusif, dan 500 gem. Developer tidak menyebut jam tutupnya."],
+      en: ["Limitless and Iron Blasters Bundles, until 5 January", "Two Mythical bundles, each with new abilities, an emote, exclusive cutscenes and 500 gems. The developer did not give a closing time."],
     },
     {
       sampai: "2027-01-10T08:00:00Z",
@@ -97,7 +106,7 @@ export default {
     },
     {
       judul: t("Ability dari event dan update", "Abilities from events and updates"),
-      ket: t("Dari pengumuman resmi 20 Oktober sampai 27 Desember 2026. Sebagian cuma datang lewat bundle terbatas.", "From the official announcements between 20 October and 26 December 2026. Some only come with limited bundles."),
+      ket: t("Dari pengumuman resmi 20 Oktober sampai 30 Desember 2026. Sebagian cuma datang lewat bundle terbatas.", "From the official announcements between 20 October and 29 December 2026. Some only come with limited bundles."),
       kolom: { id: ["Ability", "Efek"], en: ["Ability", "Effect"] },
       data: {
         id: [
@@ -115,6 +124,10 @@ export default {
           ["Kamehameha", "Chaser menahan tombol untuk mengisi, lalu melepas gelombang yang menangkap semua Runner di jalurnya. Level 5 jauh lebih lebar, level 10 bisa teleport saat mengisi"],
           ["Super Saiyan", "Runner jadi lebih besar dan cepat dengan forcefield, dan cuma dive yang bisa menangkapnya. Level 5 menjatuhkan Chaser di dekatmu saat berubah, level 10 bisa teleport"],
           ["Pole Extension", "Tongkat memanjang dan menahan rival pertama yang kena. Chaser bisa mengaktifkannya lagi untuk menarik diri ke targetnya"],
+          ["Hollow Purple", "Tahan untuk mengisi, lalu lepas. Dilepas lebih awal, Chaser menarik Runner ke arahnya (Blue) dan Runner menjatuhkan Chaser ke belakang (Red). Diisi penuh, orb besarnya menarik dan menangkap sampai 2 Runner, atau menarik dan menjatuhkan Chaser"],
+          ["Blaster Shot", "Chaser menembak, dan Runner pertama yang kena tertangkap. Mulai dengan 1 tembakan, tambah 1 tiap 25 detik, sampai 6"],
+          ["Flight", "Runner terbang selama 3 detik"],
+          ["Wall Crawl", "Memanjat sisi map. Cooldown-nya 40 detik sejak update Limitless, sebelumnya 30 detik"],
         ],
         en: [
           ["Soul Reap", "Pick up the soul of a caught teammate. Each soul is one free life and freezes the Chaser who catches you"],
@@ -131,6 +144,10 @@ export default {
           ["Kamehameha", "A Chaser holds to charge, then releases a wave that catches every Runner in its path. Level 5 is much wider, level 10 can teleport while charging"],
           ["Super Saiyan", "A Runner gets bigger and faster with a forcefield, and only a dive can catch them. Level 5 knocks down nearby Chasers when you transform, level 10 can teleport"],
           ["Pole Extension", "The pole extends and pins the first rival it hits. Chasers can activate it again to pull themselves toward their target"],
+          ["Hollow Purple", "Hold to charge, then let go. Released early, a Chaser pulls Runners in (Blue) and a Runner knocks Chasers back and down (Red). Fully charged, the giant orb pulls in and catches up to 2 Runners, or pulls Chasers in and knocks them down"],
+          ["Blaster Shot", "A Chaser fires a bolt that catches the first Runner it hits. Starts with 1 shot, gains 1 every 25 seconds, up to 6"],
+          ["Flight", "A Runner flies for 3 seconds"],
+          ["Wall Crawl", "Climb the sides of the map. The cooldown is 40 seconds since the Limitless update, up from 30 seconds"],
         ],
       },
     },
