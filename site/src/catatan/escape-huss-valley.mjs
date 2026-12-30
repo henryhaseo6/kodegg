@@ -54,8 +54,8 @@ export default {
     },
     {
       sampai: "2027-01-06T08:00:00Z",
-      id: ["Limitless dan Iron Blasters Bundle, sampai 5 Januari", "Dua bundle Mythical, masing-masing dengan ability baru, satu emote, cutscene eksklusif, dan 500 gem. Developer tidak menyebut jam tutupnya."],
-      en: ["Limitless and Iron Blasters Bundles, until 5 January", "Two Mythical bundles, each with new abilities, an emote, exclusive cutscenes and 500 gems. The developer did not give a closing time."],
+      id: ["Limitless dan Iron Blasters Bundle, sampai 5 Januari", "Limitless Hands dan Iron Blasters, keduanya Mythical. Tiap bundle juga berisi satu emote, cutscene eksklusif, dan 500 gem. Developer tidak menyebut jam tutupnya."],
+      en: ["Limitless and Iron Blasters Bundles, until 5 January", "Limitless Hands and Iron Blasters, both Mythical. Each bundle also has an emote, exclusive cutscenes and 500 gems. The developer did not give a closing time."],
     },
     {
       sampai: "2027-01-10T08:00:00Z",
