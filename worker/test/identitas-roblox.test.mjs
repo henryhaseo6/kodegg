@@ -202,6 +202,6 @@ test("sesudah dipisah, CAT HEIST dapat alamat sendiri dan kode resminya tak masu
   assert.deepEqual(calonRamai(top, { uidAda: new Set([CAT]), idAda: new Set(["heist"]) }).calon, []);
   assert.deepEqual(calonRamai(top, { uidAda: new Set([HEIST]), idAda: new Set(["heist"]) }).calon.map((c) => c.id), ["cat-heist"]);
   const kode = (g) => pesanManual().filter((p) => p.game === g).flatMap((p) => p.kode.map((k) => [k.code, k.reward]));
-  assert.deepEqual(kode("cat-heist"), [["CHRISTMASCANS", null], ["XMASLIVE", null]]);
+  assert.deepEqual(kode("cat-heist"), [["CHRISTMASCANS", null], ["XMASLIVE", null], ["10KCCU", "a total of 500 CANS and 6 LIVES (10KCCU + 1MVISITS)"], ["1MVISITS", "a total of 500 CANS and 6 LIVES (10KCCU + 1MVISITS)"]]);
   assert.deepEqual(kode("heist"), []);
 });
