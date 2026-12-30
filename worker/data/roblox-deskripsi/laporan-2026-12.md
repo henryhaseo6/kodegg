@@ -8311,3 +8311,51 @@ Dibaca 2 deskripsi · 0 kode · 0 kode baru · 0 ragu · ditolak pagar 0 · dile
 
 **Tanpa kode & tanpa catatan (2):** CAT HEIST (game baru dipantau / potret pertama) · Tame A CatBoy! (game baru dipantau / potret pertama)
 
+## 2026-12-30 23:07 UTC — API (claude-haiku-5-5)
+Dibaca 3 deskripsi · 4 kode · 2 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **DreamerDay** · Poem Panic! — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **2027** · Pull a Seed — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### +1 Destruction Battlegrounds · 151 pemain · [deskripsi](https://www.roblox.com/games/137162635710589/)
+Versi 2026-12-30 23:01 UTC · berubah +4/−9 baris
+  + `Coming Soon:`
+  + `- Element Bender (???)`
+  + `UPD: Christmas Event:`
+  + `- Limited Powers`
+  − `UPD: Now!`
+  − `- Christmas Event:`
+  − `- Limited Powers:`
+  − `- Santa (Unique)`
+  − `- Snowman (Common)`
+  − `- Snow Plow (Rare)`
+  − `- Christmas Elf (Epic)`
+  − `- Gingerbread (Legendary)`
+  − `- Gift Wrapper (Mythic)`
+Kode:
+- **CHRISTMAS** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **RELEASE** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+Catatan AI: CHRISTMAS muncul dua kali dan dicatat sekali. Tidak ada hadiah yang disebut untuk kode-kode ini.
+
+### Poem Panic! · 7288 pemain · [deskripsi](https://www.roblox.com/games/70421790868070/)
+Versi 2026-12-30 23:01 UTC · berubah +1/−2 baris
+  + `Use code "DreamerDay" for $150 and 2 hours of 2x Mastery.`
+  − `Use code "MerryChristmas" for $200.`
+  − `Use code "5klikes!" for $100.`
+Kode:
+- BARU · **DreamerDay** — hadiah: $150 and 2 hours of 2x Mastery — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+Catatan AI: 'Next code at 15k Likes' adalah target like sehingga tidak diambil.
+
+### Pull a Seed · 11044 pemain · [deskripsi](https://www.roblox.com/games/102393510184784/)
+Versi 2026-12-30 23:01 UTC · berubah +3/−3 baris
+  + `🎟️ USE CODE “2027” FOR LUCKY EGG`
+  + `🔓 NEXT CODE AT 10k LIKES!`
+  + `Old codes: LUCKY, PULL`
+  − `🎟️ USE CODE “PULL” FOR LUCKY PULL`
+  − `🔓 NEXT CODE AT 5k LIKES!`
+  − `Old code: LUCKY`
+Kode:
+- BARU · **2027** — hadiah: LUCKY EGG — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+Catatan AI: LUCKY dan PULL dilewati karena tercantum di 'Old codes'. 'Next code at 10k Likes' adalah target like sehingga tidak diambil.
+

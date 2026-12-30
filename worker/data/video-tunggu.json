@@ -1,4 +1,170 @@
 {
  "v": 1,
- "game": {}
+ "game": {
+  "roblox:pull-a-seed": {
+   "nama": "Pull a Seed",
+   "slug": "pull-a-seed",
+   "pemain": 11044,
+   "jenis": "baru",
+   "sejak": "2026-12-30T23:07:35.114Z",
+   "kode": [
+    {
+     "code": "2027",
+     "reward": "LUCKY EGG",
+     "baru": true,
+     "resmi": true,
+     "s": "da0feb399e",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "🌱 Plant a mystery seed, let it grow, then PULL it out and see what you got!\n\n🎟️ USE CODE “2027” FOR LUCKY EGG\n🔓 NEXT CODE AT 10k LIKES!\nOld codes: LUCKY, PULL\n\n🍀 The longer it grows, the luckier it gets, up to x10,000 Luck. Water it to grow 5x faster!\n⛏️ 12 soil layers to dig into, from Topsoil down to the Diamond Core, each with its own plants\n✨ 7 r…"
+       }
+      ]
+     }
+    },
+    {
+     "code": "PULL",
+     "reward": "1 Lucky Pull",
+     "s": "4c66ddcbe6",
+     "bukti": {
+      "sumber": [
+       "Beebom"
+      ],
+      "hadiahSumber": "1 Lucky Pull",
+      "resmi": [
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "🌱 Plant a mystery seed, let it grow, then PULL it out and see what you got!\n\n🎟️ USE CODE “2027” FOR LUCKY EGG\n🔓 NEXT CODE AT 10k LIKES!\nOld codes: LUCKY, PULL\n\n🍀 The longer it grows, the luckier it gets, up to x10,000 Luck. Water it to grow 5x faster!\n⛏️ 12 soil layers to dig into, from Topsoil down to…"
+       }
+      ]
+     }
+    }
+   ],
+   "titip": [
+    {
+     "code": "2027",
+     "reward": "LUCKY EGG",
+     "firstSeenAt": "2026-12-30T23:01:53.481Z",
+     "resmi": true,
+     "date": "2026-12-30T23:01:53.481Z"
+    }
+   ]
+  },
+  "roblox:poem-panic": {
+   "nama": "Poem Panic!",
+   "slug": "poem-panic",
+   "pemain": 7288,
+   "jenis": "baru",
+   "sejak": "2026-12-30T23:07:35.114Z",
+   "kode": [
+    {
+     "code": "DreamerDay",
+     "reward": "$150 and 2 hours of 2x Mastery",
+     "baru": true,
+     "resmi": true,
+     "s": "50fe1110d8",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "Use code \"DreamerDay\" for $150 and 2 hours of 2x Mastery.\nNext code at 15k Likes!\n\nWelcome to the literature club!\n\nStudents- Survive and escape the school while trying to delete the killer\n\nKiller- Delete everyone else to obtain your goal of reaching the player\n\nDDLC\nHeavily ins…"
+       }
+      ]
+     }
+    }
+   ],
+   "titip": [
+    {
+     "code": "DreamerDay",
+     "reward": "$150 and 2 hours of 2x Mastery",
+     "firstSeenAt": "2026-12-30T23:01:53.481Z",
+     "resmi": true,
+     "date": "2026-12-30T23:01:53.481Z"
+    }
+   ]
+  },
+  "roblox:anime-final-quest": {
+   "nama": "Anime Final Quest",
+   "slug": "anime-final-quest",
+   "pemain": 2453,
+   "jenis": "baru",
+   "sejak": "2026-12-30T23:07:35.114Z",
+   "kode": [
+    {
+     "code": "NAUGHTYORNICE",
+     "reward": null,
+     "baru": true,
+     "s": "ab7f257217",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "resmi": []
+     }
+    },
+    {
+     "code": "ROAD TO INSTINCT",
+     "reward": null,
+     "s": "49a1c9cab1",
+     "putusan": "ok"
+    },
+    {
+     "code": "EOS",
+     "reward": "30 Runes, 30 Gear Lucky Spins,25 Weapon Lucky Spins, 40 Raid Tickets, and 200K Cash",
+     "s": "6c49991848",
+     "putusan": "ok"
+    },
+    {
+     "code": "QOLQOLUPDATE",
+     "reward": "30 Runes, 30 Gear Lucky Spin ,25 Weapon Lucky Spin, 40 Raid Tickets, 200K Cash",
+     "s": "9fe20389f3",
+     "putusan": "ok"
+    },
+    {
+     "code": "GOKU",
+     "reward": "50 Runes, 100K Cash, 50 Weapon Lucky Spins",
+     "s": "168f6139fa",
+     "putusan": "ok"
+    },
+    {
+     "code": "QOLFEATURES",
+     "reward": "20 Raid Tickets, 30 Gear Lucky Spins",
+     "s": "6b1e36fe5c",
+     "putusan": "ok"
+    },
+    {
+     "code": "SORRYFORTHEDELAY",
+     "reward": "100 Runes, 30 Shiny Crystals",
+     "s": "0590968a03",
+     "putusan": "ok"
+    },
+    {
+     "code": "REAWAKENUPDATECODE",
+     "reward": "80 Raid Tickets, 100 Runes, 100 Lucky Weapon Spins, 5M Gold, 5 Soul Manipulator Hands",
+     "s": "c2d6fd0d06",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg",
+       "Roblox Den"
+      ],
+      "hadiahSumber": "80 Raid Tickets, 100 Runes, 100 Lucky Weapon Spins, 5M Gold, 5 Soul Manipulator Hands",
+      "resmi": []
+     }
+    }
+   ],
+   "titip": [
+    {
+     "code": "NAUGHTYORNICE",
+     "reward": "",
+     "denSejak": "2026-12-30T03:24:06.663Z",
+     "firstSeenAt": "2026-12-30T23:01:53.481Z",
+     "lemah": true,
+     "date": "2026-12-30T03:24:06.663Z"
+    }
+   ]
+  }
+ }
 }
