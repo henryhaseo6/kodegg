@@ -266,14 +266,14 @@ export default {
   gambarAsal: t("dari situs resmi BIG Games", "comes from the official BIG Games website"),
   diperbarui: "2026-12-30T15:23:00Z",
   ringkas: t(
-    "Pet Simulator 99 adalah game koleksi pet di Roblox dari BIG Games. Kamu memecah koin, membuka telur, dan membangun tim dari 3.000 lebih pet. Update baru terbit tiap Sabtu, dan sejak Desember 2023 sudah ada 108. Event Natalnya masih berjalan, sekarang dengan Save Christmas: kejar Evil Santa menuruni gunung dengan sled.",
-    "Pet Simulator 99 is a pet collecting game on Roblox by BIG Games. You break coins, hatch eggs and build a team from more than 3,000 pets. A new update comes out every Saturday, and there have been 108 since December 2023. Its Christmas event is still running, now with Save Christmas: chase Evil Santa down the mountain on a sled.",
+    "Pet Simulator 99 adalah game koleksi pet di Roblox dari BIG Games. Kamu memecah koin, membuka telur, dan membangun tim dari 3.000 lebih pet. Update baru biasanya terbit tiap Sabtu, dan sejak Desember 2023 sudah ada 108. Event Natalnya masih berjalan, sekarang dengan Save Christmas: kejar Evil Santa menuruni gunung dengan sled.",
+    "Pet Simulator 99 is a pet collecting game on Roblox by BIG Games. You break coins, hatch eggs and build a team from more than 3,000 pets. A new update usually comes out every Saturday, and there have been 108 since December 2023. Its Christmas event is still running, now with Save Christmas: chase Evil Santa down the mountain on a sled.",
   ),
   mendatang: [
     {
       sampai: "2026-12-31T17:00:00Z",
-      id: ["Update Tahun Baru, 1 Januari pukul 00.00 WIB", "Kali ini update-nya tidak keluar hari Sabtu. Developer menjanjikan live event, giveaway dari admin, pet Party Crown baru, dan pesta selama 3 hari."],
-      en: ["The New Year's Eve update, 31 December at 17:00 UTC", "This time the update does not come out on Saturday. The developers promise a live event, admin giveaways, new Party Crown pets and 3 days of party."],
+      id: ["Update Tahun Baru, 1 Januari pukul 00.00 WIB", "Kali ini update-nya tidak keluar hari Sabtu. Developer menjanjikan live event, pet Party Crown baru, dan pesta selama 3 hari."],
+      en: ["The New Year's Eve update, 31 December at 17:00 UTC", "This time the update does not come out on Saturday. The developers promise a live event, new Party Crown pets and 3 days of party."],
     },
     {
       sampai: "2027-01-02T17:00:00Z",
@@ -419,8 +419,8 @@ export default {
       en: ["How do I redeem Pet Simulator 99 codes?", "Open the Exclusive Shop. A promo code works once per account after you have played for at least 5 minutes. For a merch code, open Official Merch and press Redeem. Merch codes only work on a computer, not on a phone or tablet."],
     },
     {
-      id: ["Jam berapa update Pet Simulator 99 keluar?", "Tiap Sabtu pukul 11.00 waktu Central. Di musim dingin itu Minggu pukul 00.00 WIB, dan saat musim panas di Amerika Sabtu pukul 23.00 WIB."],
-      en: ["What time do Pet Simulator 99 updates come out?", "Every Saturday at 11:00 AM Central Time. That is 17:00 UTC in winter and 16:00 UTC during daylight saving time in the US."],
+      id: ["Jam berapa update Pet Simulator 99 keluar?", "Biasanya tiap Sabtu pukul 11.00 waktu Central. Di musim dingin itu Minggu pukul 00.00 WIB, dan saat musim panas di Amerika Sabtu pukul 23.00 WIB."],
+      en: ["What time do Pet Simulator 99 updates come out?", "Usually every Saturday at 11:00 AM Central Time. That is 17:00 UTC in winter and 16:00 UTC during daylight saving time in the US."],
     },
     {
       id: ["Hadiah event atau leaderboard belum masuk?", "Staf di Discord tidak bisa melihat atau memberi hadiah. Isi formulir laporan bug di Discord resminya dengan username, nama event, dan hadiah yang seharusnya kamu dapat."],
