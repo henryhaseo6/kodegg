@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T02:07:01.166Z",
+ "updatedAt": "2026-12-30T02:21:50.073Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -12835,6 +12835,21 @@
   ],
   "tot": [
    {
+    "id": "1587654715863470083",
+    "waktu": "2026-12-30T02:01:19.847Z",
+    "url": "https://discord.com/channels/836849831413547019/836849832236154973/1587651773085253864",
+    "jenis": "event",
+    "sampai": "2027-01-03",
+    "judul": {
+     "id": "New Year's Special Messages dari para male lead",
+     "en": "New Year's Special Messages from the male leads"
+    },
+    "isi": {
+     "id": "Login antara 31 Desember pukul 18:00 dan 3 Januari pukul 23:59 (UTC+9) untuk menerima New Year's messages spesial dari para male lead.",
+     "en": "Log in between 31 December at 18:00 and 3 January at 23:59 (UTC+9) to receive special New Year's messages from the male leads."
+    }
+   },
+   {
     "id": "1586931131826045123",
     "waktu": "2026-12-28T02:01:25.932Z",
     "url": "https://discord.com/channels/836849831413547019/836849832236154973/1586927022876401714",
@@ -15961,7 +15976,8 @@
   "1587620215502721857": "1e2becaf3c80",
   "1587621308299871223": "befa7e349a23",
   "1586141559740368231": "4962a0bcea0b",
-  "1587651684073490505": "39ad22fdeb86"
+  "1587651684073490505": "39ad22fdeb86",
+  "1587654715863470083": "3358e87e8150"
  },
  "grupPada": [
   "2026-12-29T09:13:43.760Z",
