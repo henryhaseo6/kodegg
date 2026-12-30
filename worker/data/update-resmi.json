@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T23:31:28.072Z",
+ "updatedAt": "2026-12-30T00:14:08.037Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -473,6 +473,38 @@
    }
   ],
   "adoptme": [
+   {
+    "id": "1587621308299871223",
+    "waktu": "2026-12-30T00:00:16.476Z",
+    "url": "https://www.roblox.com/events/2625947125881635594",
+    "jenis": "event",
+    "sampai": "2026-12-30",
+    "selesai": "2026-12-30T01:00:16.476Z",
+    "judul": {
+     "id": "ADOPT ME 2D TUESDAY",
+     "en": "ADOPT ME 2D TUESDAY"
+    },
+    "isi": {
+     "id": "Semua pemain mendapat 2D Kitty sementara gratis yang memberi 2X Bucks dan XP. Selesaikan 20 Needs di 2D Kitty untuk mendapat 2D Box gratis.",
+     "en": "All players get a free temporary 2D Kitty that gives 2X Bucks and XP. Complete 20 Needs on the 2D Kitty to earn a free 2D Box."
+    },
+    "rincian": {
+     "id": [
+      "Jam: 12:00am Pacific, 8:00am Pacific, dan 4:00pm Pacific",
+      "Cara ikut: event muncul untuk semua pemain yang sedang login pada jam itu, jadi pilih satu jam yang cocok",
+      "2D Kitty: gratis dan sementara, memberi 2X Bucks dan XP",
+      "2D Box: didapat setelah menyelesaikan 20 Needs di 2D Kitty, dan setelah box didapat event tidak muncul lagi untukmu pada hari itu",
+      "Hadiah: isi 2D Box beragam, termasuk 2D Kitty yang bisa kamu simpan"
+     ],
+     "en": [
+      "Times: 12:00am Pacific, 8:00am Pacific and 4:00pm Pacific",
+      "How to join: the event shows up for everyone logged in at those times, so pick the one that suits you",
+      "2D Kitty: free and temporary, gives 2X Bucks and XP",
+      "2D Box: earned after completing 20 Needs on the 2D Kitty, and once you get your box the event will not show up again for you that day",
+      "Rewards: the 2D Box can give a variety of rewards, including a 2D Kitty that is yours to keep"
+     ]
+    }
+   },
    {
     "id": "1586066231747038087",
     "waktu": "2026-12-25T17:00:57.334Z",
@@ -1897,6 +1929,20 @@
    }
   ],
   "blockspin": [
+   {
+    "id": "1587620215502721857",
+    "waktu": "2026-12-29T23:55:55.933Z",
+    "url": "https://www.roblox.com/events/4123882190077559563",
+    "jenis": "update",
+    "judul": {
+     "id": "Patch 1.8.6.8: suara mobil baru, Energy shots bisa stack hingga 30",
+     "en": "Patch 1.8.6.8: new car sounds, Energy shots stack up to 30"
+    },
+    "isi": {
+     "id": "C8, Stang, MK4, BM3, dan Low Rider mendapat suara baru. Deteksi headshot pada Veyorn dan mobil vintage lain diperbaiki, Gifting lebih andal, serta ada banyak perbaikan bug lainnya.",
+     "en": "C8, Stang, MK4, BM3 and Low Rider have new sounds. Headshot detection is better on Veyorn and other vintage cars, Gifting is more reliable, and many other bugs are fixed."
+    }
+   },
    {
     "id": "1585816901261795615",
     "waktu": "2026-12-25T00:30:12.314Z",
@@ -14209,7 +14255,6 @@
   }
  ],
  "dibaca": {
-  "1584360662883238051": "3b8d54ceac60",
   "1584369828998129004": "922848cb797c",
   "1584394255844114507": "76e13e7bda80",
   "1584402820302381077": "5fc3ea0cec43",
@@ -14593,7 +14638,6 @@
   "1585326194067835459": "a936eb084cfb",
   "1585326116045588492": "f451b15e6a96",
   "1585083434870476187": "c438dc2066be",
-  "1584358526234057112": "b546864cacb3",
   "1585416948215723685": "0f110aa5ccd0",
   "1584721028569908610": "520bb69e4099",
   "1585416898555031025": "5b066b6cb1a5",
@@ -15102,7 +15146,6 @@
   "1586096799884771444": "c5a2bd3b8afb",
   "1586096971624485026": "00c5db23e1cc",
   "1586096681915514894": "77d1fe063cd7",
-  "1584359099846369320": "19b1e2b056b8",
   "1586100864186060831": "e9b297e19111",
   "1586100834754891969": "d60fe2a8adb2",
   "1586101054049620069": "26bcd22a4b70",
@@ -15914,7 +15957,10 @@
   "1587564674953403531": "87b12599077c",
   "1587595375580287157": "9754590bf981",
   "1587606387192841628": "9bbae1a665b9",
-  "1587613884053725439": "d67beb030422"
+  "1587613884053725439": "d67beb030422",
+  "1587621386729189652": "7dae047861ef",
+  "1587620215502721857": "1e2becaf3c80",
+  "1587621308299871223": "befa7e349a23"
  },
  "grupPada": [
   "2026-12-29T09:13:43.760Z",

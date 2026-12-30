@@ -1,299 +1,41 @@
 {
  "v": 1,
  "game": {
-  "roblox:grimoires-era-62y4": {
-   "nama": "Grimoires Era",
-   "slug": "grimoires-era-62y4",
-   "pemain": 2762,
+  "roblox:jujutsu-zero": {
+   "nama": "Jujutsu Zero",
+   "slug": "jujutsu-zero",
+   "pemain": 3160,
    "jenis": "baru",
-   "sejak": "2026-12-29T23:07:36.924Z",
+   "sejak": "2026-12-30T00:14:24.815Z",
    "kode": [
     {
-     "code": "TowerFix",
-     "reward": null,
+     "code": "XMAS_lowklatetho",
+     "reward": "1500 Cursed Crystals and 500 Snowflakes",
      "baru": true,
-     "s": "287010dd0e",
+     "resmi": true,
+     "s": "23bd37aff3",
      "bukti": {
       "sumber": [
-       "Roblox Den"
+       "Beebom"
       ],
-      "resmi": []
-     }
-    },
-    {
-     "code": "FROSTFLIGHT",
-     "reward": null,
-     "baru": true,
-     "s": "007f89dad5",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "resmi": []
-     }
-    },
-    {
-     "code": "Update1.2!",
-     "reward": "3 Stats Reset",
-     "s": "479d9b9e66",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "3 Stats Reset",
-      "resmi": []
-     }
-    },
-    {
-     "code": "Update1.1!",
-     "reward": "20 Grimoire Spins",
-     "s": "4d569771c6",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "20 Grimoire Spins",
-      "resmi": []
-     }
-    },
-    {
-     "code": "HotFixUP1",
-     "reward": "10 Grimoire Spins, 10 Race Spins and 10 Lineage Spins",
-     "s": "2c5d2195af",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "10 Grimoire Spins, 10 Race Spins and 10 Lineage Spins",
-      "resmi": []
-     }
-    },
-    {
-     "code": "AntiMagicFix",
-     "reward": "3 Stats Reset",
-     "s": "da8b0545af",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "3 Stats Reset",
-      "resmi": []
-     }
-    },
-    {
-     "code": "5KFavs",
-     "reward": "30 Grimoire Spins and 10 Race Spins",
-     "s": "83c22f1249",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "30 Grimoire Spins and 10 Race Spins",
-      "resmi": []
-     }
-    },
-    {
-     "code": "4KFavs",
-     "reward": "25 Grimoire Spins",
-     "s": "dc905606d7",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "25 Grimoire Spins",
-      "resmi": []
-     }
-    },
-    {
-     "code": "3KLikes",
-     "reward": "1 Stat Reset and 20 Lineage Spins",
-     "s": "c0b462d7e8",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "1 Stat Reset and 20 Lineage Spins",
-      "resmi": []
-     }
-    },
-    {
-     "code": "PATCHFIX",
-     "reward": "40 Grimoire Spins",
-     "s": "16f2911c01",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "40 Grimoire Spins",
-      "resmi": []
+      "hadiahSumber": "1500 Cursed Crystals and 500 Snowflakes",
+      "resmi": [
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "…\udf84 [BETA UPDATE - XMAS]\n- 50% OFF Gamepasses, 25% OFF Bundles\n- NEW Overworld Raid: Xmas Boss Rush\n- NEW Questline + 3 Mini-Bosses\n- NEW LIMITED Skins, Accessories and Gear Set\n- NEW FEATURES: Gift Share, Xmas Shop, Xmas Global Shop\n- QOL, Bug Fixes and More!\n\nXMAS_lowklatetho | 1.5K Crystals and 500 Snowflakes\n\n⚠️This is a BETA of the game, data will not reset.\n❓Available for all devices!"
+       }
+      ]
      }
     }
    ],
    "titip": [
     {
-     "code": "TowerFix",
-     "reward": "",
-     "denSejak": "2026-12-29T19:57:43.036Z",
-     "firstSeenAt": "2026-12-29T23:01:47.666Z",
-     "lemah": true,
-     "date": "2026-12-29T19:57:43.036Z"
-    },
-    {
-     "code": "FROSTFLIGHT",
-     "reward": "",
-     "denSejak": "2026-12-29T19:57:43.036Z",
-     "firstSeenAt": "2026-12-29T23:01:47.666Z",
-     "lemah": true,
-     "date": "2026-12-29T19:57:43.036Z"
-    }
-   ]
-  },
-  "roblox:noob-incremental": {
-   "nama": "Noob Incremental",
-   "slug": "noob-incremental",
-   "pemain": 2710,
-   "jenis": "baru",
-   "sejak": "2026-12-29T23:07:36.924Z",
-   "kode": [
-    {
-     "code": "SORRYWEFIXEDIT",
-     "reward": null,
-     "baru": true,
-     "s": "2821e96c8a",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "resmi": []
-     }
-    },
-    {
-     "code": "XMASPART2ISHERE",
-     "reward": null,
-     "baru": true,
-     "s": "ecbba59af1",
-     "putusan": "ok"
-    },
-    {
-     "code": "MERRYCHRISTMASGUYS",
-     "reward": null,
-     "s": "3241cc23e6",
-     "putusan": "ok"
-    },
-    {
-     "code": "XMASPART1ISHERE",
-     "reward": null,
-     "s": "ad00db4c6d",
-     "putusan": "ok"
-    },
-    {
-     "code": "MINIONSAREBACK",
-     "reward": null,
-     "s": "a5ef893fc2",
-     "putusan": "ok"
-    },
-    {
-     "code": "BLESSINGSTONES",
-     "reward": "1,000 Blessing Stones",
-     "s": "cec93e05a0",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg"
-      ],
-      "hadiahSumber": "1,000 Blessing Stones",
-      "resmi": []
-     }
-    },
-    {
-     "code": "WINTERISCOMING",
-     "reward": "200 Card Tokens, 100 Blessing Stones, 200 Nectars, 500,000 Normal Dice, 250 Golden Dice, and 100 2x Expedition Luck Potions",
-     "s": "e4687b4f8e",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg"
-      ],
-      "hadiahSumber": "200 Card Tokens, 100 Blessing Stones, 200 Nectars, 500,000 Normal Dice, 250 Golden Dice, and 100 2x Expedition Luck Potions",
-      "resmi": []
-     }
-    },
-    {
-     "code": "ARIGATOGOZAIMASU",
-     "reward": "500x Card Tokens, 3k Chi, 300 Nectar, and 100 Roast Shards",
-     "s": "0caf0dc43b",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg"
-      ],
-      "hadiahSumber": "500x Card Tokens, 3k Chi, 300 Nectar, and 100 Roast Shards",
-      "resmi": []
-     }
-    },
-    {
-     "code": "JAPANWORLD",
-     "reward": null,
-     "s": "42ec19554e",
-     "putusan": "ok"
-    },
-    {
-     "code": "REALM7ISHERE",
-     "reward": null,
-     "s": "2914fe1fba",
-     "putusan": "ok"
-    }
-   ],
-   "titip": [
-    {
-     "code": "XMASPART2ISHERE",
-     "reward": "",
-     "date": "2026-12-28T16:04:02.305Z",
-     "denSejak": "2026-12-18T20:34:20.208Z",
-     "firstSeenAt": "2026-12-21T23:01:49.776Z"
-    },
-    {
-     "code": "SORRYWEFIXEDIT",
-     "reward": "",
-     "denSejak": "2026-12-29T19:56:52.764Z",
-     "firstSeenAt": "2026-12-29T23:01:47.666Z",
-     "date": "2026-12-29T19:56:52.764Z"
-    }
-   ]
-  },
-  "roblox:poem-panic": {
-   "nama": "Poem Panic!",
-   "slug": "poem-panic",
-   "pemain": 3069,
-   "jenis": "susulan",
-   "sejak": "2026-12-29T23:07:36.924Z",
-   "kode": [
-    {
-     "code": "MerryChristmas",
-     "reward": "$200",
+     "code": "XMAS_lowklatetho",
+     "reward": "1500 Cursed Crystals and 500 Snowflakes",
+     "firstSeenAt": "2026-12-29T12:22:51.290Z",
      "resmi": true,
-     "s": "4a507c9b17",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "deskripsi game di Roblox",
-        "teks": "Use code \"MerryChristmas\" for $200.\nUse code \"5klikes!\" for $100.\nNext code at 15k Likes!\n\nWelcome to the literature club!\n\nStudents- Survive and escape the school while trying to delete the killer\n\nKiller- Delete everyone else to obtain your goal of reaching the player\n\nDDLC\nHeavily…"
-       }
-      ]
-     }
-    },
-    {
-     "code": "5klikes!",
-     "reward": "$100",
-     "resmi": true,
-     "s": "9c5d7dbc2c",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "deskripsi game di Roblox",
-        "teks": "Use code \"MerryChristmas\" for $200.\nUse code \"5klikes!\" for $100.\nNext code at 15k Likes!\n\nWelcome to the literature club!\n\nStudents- Survive and escape the school while trying to delete the killer\n\nKiller- Delete everyone else to obtain your goal of reaching the player\n\nDDLC\nHeavily inspired by Doki Doki Literat…"
-       }
-      ]
-     }
+     "date": "2026-12-29T23:01:47.666Z",
+     "bulk": true
     }
    ]
   }
