@@ -18,7 +18,7 @@ import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { bacaTerkini, DIR_DESKRIPSI } from "./src/deskripsi-db.mjs";
 import { bacaBiaya, catatBiaya, modelBoleh, usd } from "./src/biaya-ai.mjs";
-import { antrean, munculUtuh, perbaikiRagu, susunKodeAi } from "./src/deskripsi-kode.mjs";
+import { antrean, buangSeruGanda, munculUtuh, perbaikiRagu, susunKodeAi } from "./src/deskripsi-kode.mjs";
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const DATA = process.env.KODEGG_DATA ?? resolve(HERE, "data");
@@ -135,10 +135,13 @@ async function klien() {
 }
 const ringkas = (r) => `${r.masuk} token masuk, ${r.keluar} keluar ≈ $${biaya(r).toFixed(4)}`;
 
-/** Kapan sebuah kode pertama tertulis, dari riwayat versi deskripsi (riwayat-YYYY-MM.jsonl). */
+/** Semua versi deskripsi yang pernah terlihat, terlama dulu (riwayat-YYYY-MM.jsonl). */
+const bacaRiwayat = (dir) => readdirSync(dir).filter((f) => /^riwayat-.*\.jsonl$/.test(f)).sort()
+  .flatMap((f) => readFileSync(join(dir, f), "utf8").split("\n").filter(Boolean).map((l) => JSON.parse(l)));
+
+/** Kapan sebuah kode pertama tertulis, dari riwayat versi deskripsi. */
 export function sejakRiwayat(dir) {
-  const versi = readdirSync(dir).filter((f) => /^riwayat-.*\.jsonl$/.test(f)).sort()
-    .flatMap((f) => readFileSync(join(dir, f), "utf8").split("\n").filter(Boolean).map((l) => JSON.parse(l)));
+  const versi = bacaRiwayat(dir);
   return (game, kode) => versi.find((v) => v.game === game && munculUtuh(v.teks, kode))?.at ?? null;
 }
 
@@ -155,6 +158,17 @@ async function main() {
       kodeAi = p.kodeAi;
       writeFileSync(berkasAi, susunKodeAi(kodeAi));
       console.log(`Kode ragu yang sepola dengan kode lain diterima: ${p.naik.map((x) => `${x.game}:${x.kode}`).join(", ")}`);
+      if (process.env.GITHUB_ENV) appendFileSync(process.env.GITHUB_ENV, "DESKRIPSI_BARU=1\n"); // → commit memicu deploy
+    }
+  }
+  // "X!" yang terlanjur tersimpan di samping X, sebelum deskripsi yang berubah dibaca: tanpa ini ia masuk arsip.
+  if (perintah === "--jalan") {
+    let riwayat;
+    const p = buangSeruGanda(kodeAi, (game) => (riwayat ??= bacaRiwayat(DIR_DESKRIPSI(DATA))).filter((v) => v.game === game));
+    if (p.buang.length) {
+      kodeAi = p.kodeAi;
+      writeFileSync(berkasAi, susunKodeAi(kodeAi));
+      console.log(`Kode ganda bertanda seru dibuang: ${p.buang.map((x) => `${x.game}:${x.kode}`).join(", ")}`);
       if (process.env.GITHUB_ENV) appendFileSync(process.env.GITHUB_ENV, "DESKRIPSI_BARU=1\n"); // → commit memicu deploy
     }
   }

@@ -15,6 +15,9 @@
 // kode palsu jadi sekadar kode yang terlewat. Teks deskripsi ditulis pihak
 // ketiga — diperlakukan sebagai data, tak pernah sebagai perintah.
 
+import { kodeDariPengumuman } from "./discord-kode.mjs";
+import { kembaranTanpaSeru } from "./seru-ganda.mjs";
+
 // TANPA saringan bentuk. Versi pertama hanya menerima huruf/angka/_!.-' (≥2
 // karakter) dan menolak 5 kode ASLI dari baca awal 15 Des 2026: "$1.2M"
 // (Squid Game X), "YBA:NU" (YBA NU), "10,000LIKES"/"15,000LIKES" (Cars
@@ -249,6 +252,36 @@ export function perbaikiRagu(kodeAi, terkini, sejakDari = () => null) {
 }
 
 /**
+ * Buang "X!" yang TERLANJUR tersimpan di samping X (seru-ganda.mjs). Deskripsinya tak berubah, jadi tak akan dibaca
+ * ulang AI; dan kalau nanti berubah, "X!" akan dikira kode yang dicabut pengembang lalu masuk arsip sebagai kode
+ * kedaluwarsa. Yang sudah telanjur ada di `hapus` ikut dibuang. `versi(game)` = semua versi deskripsi gamenya
+ * ({ sidik, teks }), cuma dipanggil untuk game yang punya pasangan X dan X!. Murni.
+ */
+export function buangSeruGanda(kodeAi, versi) {
+  const hasil = { ...(kodeAi?.hasil ?? {}) }, buang = [];
+  for (const [game, h] of Object.entries(hasil)) {
+    const kode = (h.kode ?? []).map((k) => k.kode), semua = [...kode, ...(h.hapus ?? []).map((k) => k.kode)];
+    const ada = new Set(semua.map((k) => k.toLowerCase()));
+    if (!semua.some((k) => /!$/.test(k) && ada.has(k.replace(/!+$/, "").toLowerCase()))) continue;
+    const v = versi(game), kini = v.find((x) => x.sidik === h.sidik)?.teks ?? "";
+    const gandaKode = (k) => kembaranTanpaSeru(k, kode, kini);
+    // Yang di `hapus` dibaca dari versi lama: cukup satu versi yang memuat kedua tulisannya.
+    const gandaHapus = (k) => v.some((x) => munculUtuh(x.teks, k) && kembaranTanpaSeru(k, semua, x.teks));
+    const tinggal = (h.kode ?? []).filter((k) => !gandaKode(k.kode)).map((k) => {
+      const g = k.hadiah ? null : h.kode.find((x) => x.hadiah && gandaKode(x.kode) === k.kode);
+      return g ? { ...k, hadiah: g.hadiah } : k;
+    });
+    const hapus = (h.hapus ?? []).filter((k) => !gandaHapus(k.kode));
+    const sisa = new Set([...tinggal, ...hapus].map((k) => k.kode)), dibuang = semua.filter((k) => !sisa.has(k));
+    if (!dibuang.length) continue;
+    const { hapus: _, ...isi } = h;
+    hasil[game] = { ...isi, kode: tinggal, ...(hapus.length ? { hapus } : {}) };
+    buang.push(...dibuang.map((k) => ({ game, kode: k })));
+  }
+  return { kodeAi: { v: 1, hasil }, buang };
+}
+
+/**
  * Periksa & terapkan hasil baca AI.
  *
  * @param {object} o
@@ -304,6 +337,17 @@ export function terapkanHasil({ masukan, terkini, kodeAi = {}, probe = null, now
       kode.push(x.kode);
       if (x.hadiah) hadiahDari.set(x.kode, x.hadiah);
       ragu = ragu.filter((k) => k !== x.kode);
+    }
+    // Kode yang sama ditulis lagi di ujung kalimat ("redeem 1MVISITAS!"). Aturan baca menyuruh AI menaruh bentuk tanpa
+    // tanda seru di `ragu`; kalau pembaca aturan juga membacanya sebagai kode, bentuk itulah yang dipakai.
+    const pasti = ragu.length && kode.some((k) => /!$/.test(k)) ? kodeDariPengumuman(v.teks, { asal: "Roblox" }).kode.map((k) => k.code) : [];
+    for (const k of [...kode]) {
+      const x = kembaranTanpaSeru(k, [...kode, ...ragu.filter((r) => pasti.includes(r))], v.teks);
+      if (!x) continue;
+      if (kode.includes(x)) kode.splice(kode.indexOf(k), 1);
+      else kode[kode.indexOf(k)] = x;
+      ragu = ragu.filter((r) => r !== x);
+      if (hadiahDari.has(k) && !hadiahDari.has(x)) hadiahDari.set(x, hadiahDari.get(k));
     }
     const catatan = typeof m.catatan === "string" ? m.catatan.trim().slice(0, 400) : "";
     const lama = hasil[g]?.kode;

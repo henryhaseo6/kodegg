@@ -15,6 +15,7 @@ import { katanya, tanpaBoostAcara } from "./boost-acara.mjs";
 import { KANAL_KODE, menyebutKode, tanggalBerlaku } from "./discord-kode.mjs";
 import { gameKodeTeks, modeKanal } from "./discord-mode.mjs";
 import { modeGame } from "./discord-sumber.mjs";
+import { kembaranTanpaSeru } from "./seru-ganda.mjs";
 import { sebelumnya } from "./riwayat-kanal.mjs";
 import { sidik } from "./update-resmi.mjs";
 
@@ -242,6 +243,7 @@ export function bandingkan(p, ai, kenal = null, teks = null) {
   }
   const tolak = new Set([...(p.kodeMati ?? []), ...(p.bukanKode ?? [])].map(kunci));
   for (const k of ai.kode) {
+    if (teks !== null && kembaranTanpaSeru(k, ai.kode, teks)) continue; // kode yang sama di ujung kalimat
     if (ada.has(kunci(k)) || tolak.has(kunci(k)) || status(k) === "manual") continue; // entri tangan sudah memuatnya
     // Sudah dicatat sumber lain: tak ditahan, tapi yang masih aktif tetap dicatat dari pengumumannya. Dulu dilewati, jadi
     // begitu Beebom ikut mencatat 80KDC (Shinobi Origins, 24 Des 2026), tanda resmi dan masa berlakunya hilang.

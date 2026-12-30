@@ -20,6 +20,7 @@ import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { ambilPesan, channelFeed, pemilikServer, teksPesan, kandidatKode, asalPesan, gambarPesan, asalDihapus, idWaktu } from "./src/sources/discord.mjs";
 import { KANAL_ASAL, PETA_SERVER } from "./src/discord-sumber.mjs";
+import { kembaranTanpaSeru } from "./src/seru-ganda.mjs";
 import { kodeDariPengumuman, kodeTunggal, tingkatKuota, infoKuota, wilayahTeks, giftCardRoblox, KODE_MAKS } from "./src/discord-kode.mjs";
 import { BAHASA_SITUS } from "./src/discord-bahasa.mjs";
 import { modeKanal, gameKodeTeks } from "./src/discord-mode.mjs";
@@ -178,7 +179,9 @@ export function catatPesan(m, kita, { sebelumnya = null } = {}) {
     const satu = kode.length ? null : kodeTunggal(teks), sudah = new Set([...resmi.kode.map((k) => k.code), ...kode.map((k) => k.code), ...(resmi.mati ?? []), ...(resmi.bukan ?? [])].map((x) => String(x).toLowerCase()));
     // Baris daftar yang isinya cuma satu kata berbentuk kode, di pesan yang memang memuat kode.
     const daftar = resmi.kode.length ? teks.split("\n").map((b) => kodeTunggal(b.replace(/^[\s・•●▪·*>–—-]+/, ""))).filter(Boolean) : [];
-    for (const x of satu ? [satu] : new Set([...kodeDariPengumuman(teks, { asal: `${asal?.server ?? "Discord"} #codes`, waktu: m.timestamp }).kode.map((k) => k.code), ...daftar])) {
+    const calon = satu ? [satu] : [...new Set([...kodeDariPengumuman(teks, { asal: `${asal?.server ?? "Discord"} #codes`, waktu: m.timestamp }).kode.map((k) => k.code), ...daftar])];
+    const terbaca = [...resmi.kode.map((k) => k.code), ...calon];
+    for (const x of calon.filter((x) => !kembaranTanpaSeru(x, terbaca, teks))) {
       if (!kenal?.has(x.toLowerCase()) && !sudah.has(x.toLowerCase()) && m.masuk.yakin) kode.push({ code: x, reward: null, endsAt: null });
       else if (!kenal?.has(x.toLowerCase()) && !sudah.has(x.toLowerCase())) ragu.push({ code: x, alasan: 'bentuknya kode, tapi tak jelas dari kalimatnya. Kalau memang kode, balas pesan itu di #kotak-masuk dengan kata "kode"', bentuk: true });
     }
