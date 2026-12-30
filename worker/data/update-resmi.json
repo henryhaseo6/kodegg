@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T12:41:43.034Z",
+ "updatedAt": "2026-12-30T12:51:38.817Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -14606,6 +14606,48 @@
   ],
   "zzz": [
    {
+    "id": "1587814003328028692",
+    "waktu": "2026-12-30T12:03:23.206Z",
+    "url": "https://discord.com/channels/951972846152859699/972767979752275988/1587803285434273915",
+    "jenis": "update",
+    "judul": {
+     "id": "Outfit Cecilia: Tidestained Melody",
+     "en": "Cecilia's Outfit: Tidestained Melody"
+    },
+    "isi": {
+     "id": "Outfit Cecilia, Tidestained Melody, bisa dibeli di Store setelah update Version 3.5.",
+     "en": "Cecilia's outfit Tidestained Melody will be available for purchase in the Store after the Version 3.5 update."
+    }
+   },
+   {
+    "id": "1587813214047961091",
+    "waktu": "2026-12-30T11:58:26.282Z",
+    "url": "https://discord.com/channels/951972846152859699/972767979752275988/1587802040044752986",
+    "jenis": "update",
+    "judul": {
+     "id": "V3.5 Limited-Time Channels",
+     "en": "V3.5 Limited-Time Channels"
+    },
+    "isi": {
+     "id": "Signal Search Versi 3.5 untuk S-Rank Agent Cecilia, Vivian, Hugie, dan Remielle sudah diumumkan, dibagi dalam Phase I dan Phase II.",
+     "en": "The V3.5 Signal Search for S-Rank Agents Cecilia, Vivian, Hugie and Remielle has been announced, split into Phase I and Phase II."
+    },
+    "rincian": {
+     "id": [
+      "Phase I: S-Rank Agent Cecilia Signal Search \"Night's Glow on the Shimmering Ocean\"",
+      "Phase I: S-Rank Agent Vivian Signal Search \"Soar Into the Gentle Night\"",
+      "Phase II: S-Rank Agent Hugie Signal Search \"Truth in the Making\"",
+      "Phase II: S-Rank Agent Remielle Signal Search \"Paradise Regained\""
+     ],
+     "en": [
+      "Phase I: S-Rank Agent Cecilia Signal Search \"Night's Glow on the Shimmering Ocean\"",
+      "Phase I: S-Rank Agent Vivian Signal Search \"Soar Into the Gentle Night\"",
+      "Phase II: S-Rank Agent Hugie Signal Search \"Truth in the Making\"",
+      "Phase II: S-Rank Agent Remielle Signal Search \"Paradise Regained\""
+     ]
+    }
+   },
+   {
     "id": "1587697415790665939",
     "waktu": "2026-12-30T04:33:24.583Z",
     "url": "https://discord.com/channels/951972846152859699/972767979752275988/1587690045001830450",
@@ -16453,7 +16495,10 @@
   "1587812110837219479": "8fad6e565ccb",
   "1587810788310130691": "de87707b30b3",
   "1587811835082449077": "71827cc69f10",
-  "1587812706025480275": "a54467935c0a"
+  "1587812706025480275": "a54467935c0a",
+  "1587814003328028692": "fd9564a86bbe",
+  "1587813214047961091": "7297fefd13a7",
+  "1587814010705809493": "dfa47a12343b"
  },
  "grupPada": [
   "2026-12-30T10:07:10.068Z",
