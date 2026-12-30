@@ -15,7 +15,7 @@
 // (Roblox explore-api) yang ada di RoCodes ATAU Roblox Den, maks DISCOVERY_PER_RUN
 // game baru per run.
 
-import { readFile, writeFile } from "node:fs/promises";
+import { readFile, rm, writeFile } from "node:fs/promises";
 import { readFileSync } from "node:fs";
 import { resolve, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -25,7 +25,7 @@ import { ROBLOX_GAMES, DISCOVERY_PER_RUN, robloxSlug, ROBLOX_NAME_OVERRIDE, ROBL
 import { pilihHowTo } from "./src/langkah-sumber.mjs";
 import { fetchRoCodes } from "./src/sources/rocodes.mjs";
 import { fetchRobloxDen, fetchRobloxDenIndex } from "./src/sources/robloxden.mjs";
-import { bawaAngka, fetchPlayers, resolveUniverse, tanpaRating } from "./src/pemain-roblox.mjs";
+import { bawaAngka, fetchPlayers, kenalkanTempat, resolveUniverse, tanpaRating } from "./src/pemain-roblox.mjs";
 import { catatHilang } from "./src/game-hilang.mjs";
 import { lengkapiUid, kandidatPanen, giliranPanen } from "./src/panen.mjs";
 import { scoutDen } from "./src/den-scout.mjs";
@@ -956,6 +956,10 @@ async function main() {
     ...(discordAktif.get(id) ?? []).filter((k) => !k.komunitas).map((k) => k.code),
   ];
 
+  // Yang sudah terbukti tak ditanyakan lagi: jawaban API Roblox run lalu dan peta Den.
+  kenalkanTempat(katalogLama.map(([, g]) => [g.rootPlaceId, g.universeId]));
+  kenalkanTempat(Object.values(uidDen).map((v) => [v?.place, v?.uid]));
+
   const proses = async ([id, entry]) => {
     // Tarik dari tiap primer yang punya slug untuk game ini.
     const perSource = [];
@@ -1618,6 +1622,8 @@ async function main() {
         // Disimpan supaya identitas bisa diperiksa ulang TANPA menarik halaman
         // Den lagi (lihat audit identitas di bawah).
         ...(!denLain && (denMeta?.placeId ?? prevGamesMap[id]?.placeId ?? pasti?.placeId) ? { placeId: denMeta?.placeId ?? prevGamesMap[id]?.placeId ?? pasti.placeId } : {}),
+        // Kapan identitasnya terakhir diaudit; tanpa ini gilirannya selalu mulai dari 15 game yang sama.
+        ...(prevGamesMap[id]?.uidAt && Number(prevGamesMap[id].universeId) === Number(universeId) ? { uidAt: prevGamesMap[id].uidAt } : {}),
         // Belum satu pun kode dari RoCodes/Den. `beebom` = artikel yang terbukti milik game ini & kapan terakhir
         // diubah; `cekAt` = kapan deskripsi & daftar artikelnya terakhir dibaca (tiap run, untuk "Dicek" di halaman).
         ...(edSaja ? { tanpaPrimer: true, ...(beebom ? { beebom: { url: beebom.url, at: beebomDibaca ? beebom.at : prevGamesMap[id]?.beebom?.at ?? 0 } } : {}), cekAt: artikel ? Date.now() : prevGamesMap[id]?.cekAt ?? Date.now() } : {}),
@@ -1843,8 +1849,14 @@ async function main() {
   const hilang = [], menunggu = [];
   for (const [gid, g] of Object.entries(mergedGames)) {
     const pd = g.universeId ? players[g.universeId] : null;
+    // Halamannya kini milik game lain: puncak pemain, riwayat deskripsi, dan ikon game lama tak dibawa.
+    const uidLalu = Number(prev.games?.[gid]?.universeId) || null, pindahGame = !!uidLalu && !!g.universeId && uidLalu !== Number(g.universeId);
+    if (pindahGame) {
+      if (!diganti.includes(gid)) diganti.push(gid);
+      await rm(resolve(HERE, "../site/public/assets/roblox", `${gid}.png`), { force: true }); // diunduh lagi oleh fetch-roblox-icons.mjs, langkah berikutnya
+    }
     if (!pd && g.universeId && !uidDiperiksa.has(String(g.universeId))) bawaAngka(g, prev.games?.[gid]);
-    if (pd) { delete g.pemainLama; if (pd.playing != null) { g.players = pd.playing; catatPuncak(g, pd.playing, prev.games?.[gid]?.peakHari); } if (pd.name) g.rawName = pd.name; if (pd.rootPlaceId) g.rootPlaceId = pd.rootPlaceId; } // rawName = nama asli Roblox (+emoji/tag) utk visual video
+    if (pd) { delete g.pemainLama; if (pd.playing != null) { g.players = pd.playing; catatPuncak(g, pd.playing, pindahGame ? null : prev.games?.[gid]?.peakHari); } if (pd.name) g.rawName = pd.name; if (pd.rootPlaceId) g.rootPlaceId = pd.rootPlaceId; } // rawName = nama asli Roblox (+emoji/tag) utk visual video
     // GAME HILANG DARI ROBLOX (dihapus/di-private). Halaman roblox.com-nya
     // menjawab "Content not accessible", jadi kodenya tak bisa dipakai siapa pun
     // — kita masih menerbitkan halaman berisi kode untuk game yang tak bisa
@@ -2101,12 +2113,15 @@ async function main() {
   try {
     const UID_CEK_MAX = Number(process.env.UID_AUDIT_MAX || 15);
     const kandidat = Object.entries(games)
-      .filter(([, g]) => g.placeId && g.universeId)
+      // placeId Den = tempat utama game ini menurut Roblox: sudah terbukti cocok.
+      .filter(([, g]) => g.placeId && g.universeId && Number(g.placeId) !== Number(g.rootPlaceId))
       .sort((a, b) => (a[1].uidAt ?? 0) - (b[1].uidAt ?? 0))
       .slice(0, UID_CEK_MAX);
     const beda = [];
+    let bisu = 0;
     for (const [id, g] of kandidat) {
       const uid = Number(await resolveUniverse(g.placeId)) || 0;
+      if (!uid) { bisu++; g.uidAt = Date.now(); continue; } // tak terjawab bukan berarti cocok
       g.uidAt = Date.now();
       if (uid && uid !== Number(g.universeId)) {
         beda.push({ game: id, tersimpan: Number(g.universeId), dariPlaceId: uid, placeId: g.placeId, players: g.players ?? 0 });
@@ -2118,7 +2133,8 @@ async function main() {
     const gabung = [...beda, ...lama.filter((x) => !beda.some((b) => b.game === x.game))].slice(0, 200);
     await writeFile(P, JSON.stringify(gabung, null, 1));
     if (beda.length) console.log(`[audit-identitas] ${beda.length} game universeId-nya BEDA dari placeId Den: ${beda.map((b) => b.game).join(", ")}`);
-    else console.log(`[audit-identitas] ${kandidat.length} game diperiksa, identitas cocok semua`);
+    else console.log(`[audit-identitas] ${kandidat.length - bisu} game diperiksa, identitas cocok semua`);
+    if (bisu) console.log(`[audit-identitas] ${bisu} game tak bisa diperiksa (Roblox tak menjawab atau tempatnya hilang)`);
     ukuran = tulisRoblox(dirname(OUT), payload); // uidAt ikut tersimpan
   } catch (e) {
     console.log(`[audit-identitas] dilewati: ${e.message}`);

@@ -4,6 +4,10 @@ import assert from "node:assert/strict";
 import { pilihUniverse, halamanSama, periksaDen, kodeSumberLain } from "../src/identitas-roblox.mjs";
 import { parseDenNotice, saudaraDen } from "../src/sources/robloxden.mjs";
 import { sambungUlang, petaUid } from "../src/uid-map.mjs";
+import { pencariTempat } from "../src/pemain-roblox.mjs";
+import { candidateSlugs, slugUtuh } from "../src/roblox-discover.mjs";
+import { calonRamai } from "../src/calon-ramai.mjs";
+import { pesanManual } from "../src/pengumuman-manual.mjs";
 
 // Data nyata 18 Des 2026: Brainrot Tower Defense.
 const HIDUP = 8343243056, MATI = 7590969790, PLACE = 111199269199811, PLACE_MATI = 126676340177272;
@@ -149,4 +153,55 @@ test("Roblox tak menjawab: putusan lama tentang halaman Den dipertahankan (Build
   assert.equal((await periksaDen({ ...o, lama: { ...lama, universeId: 5 } })).denLain, null);
   // Begitu Roblox menjawab bahwa halamannya memang milik game ini, putusan lamanya gugur.
   assert.equal((await periksaDen({ ...o, resolveUniverse: async () => 10777341527 })).denLain, null);
+});
+
+// Heist, 30 Des 2026: halaman Den milik "[❄️] Heist" (6355103076), identitas tersimpannya CAT HEIST.
+const CAT = 10774770538, HEIST = 6355103076, TEMPAT_HEIST = 18758287008, TEMPAT_CAT = 89701210885295;
+const lamaHeist = { universeId: CAT, rootPlaceId: TEMPAT_CAT, placeId: TEMPAT_HEIST };
+
+test("Heist: begitu Roblox menjawab, halamannya kembali ke game yang kodenya kita pajang", async () => {
+  const { resolve } = pencariTempat({ cari: async () => ({ uid: HEIST, pasti: true, batas: false }) });
+  const r = await periksaDen({ uid: CAT, uidRo: undefined, lama: lamaHeist, placeDen: TEMPAT_HEIST, sama: beda, resolveUniverse: resolve, pemain: pemainDari({ [CAT]: 11164, [HEIST]: 298 }) });
+  assert.deepEqual(r, { uid: HEIST, denLain: null, roLain: null });
+});
+
+test("ditolak karena batas laju: ditunggu lalu ditanyakan lagi, bukan dianggap tak ada masalah", async () => {
+  let jam = 0, n = 0;
+  const tidur = [];
+  const { resolve } = pencariTempat({ kini: () => jam, jeda: async (ms) => { tidur.push(ms); jam += ms; }, cari: async () => (++n === 1 ? { uid: null, pasti: false, batas: true, tunggu: 43000 } : { uid: HEIST, pasti: true, batas: false }) });
+  assert.equal(await resolve(TEMPAT_HEIST), HEIST);
+  assert.deepEqual([n, tidur], [2, [43000]]);
+  assert.equal(await resolve(String(TEMPAT_HEIST)), HEIST);
+  assert.equal(n, 2, "jawabannya diingat");
+});
+
+test("yang sudah terbukti tak ditanyakan; ditolak terus tak menahan run selamanya; tempat hilang tak diulang", async () => {
+  let jam = 0, n = 0;
+  const p = pencariTempat({ kini: () => jam, jeda: async (ms) => { jam += ms; }, cari: async () => { n++; return { uid: null, pasti: false, batas: true, tunggu: 60000 }; } });
+  p.kenalkan([[TEMPAT_HEIST, HEIST], [null, 5], [7, 0]]);
+  assert.equal(await p.resolve(TEMPAT_HEIST), HEIST);
+  assert.equal(n, 0);
+  for (let i = 1; i <= 40; i++) assert.equal(await p.resolve(i), null);
+  assert.ok(jam <= 5 * 60000, `menunggu ${jam / 1000} detik`);
+  let h = 0;
+  const q = pencariTempat({ cari: async () => { h++; return { uid: null, pasti: true, batas: false }; } });
+  assert.equal(await q.resolve(9), null);
+  assert.equal(h, 1);
+});
+
+test("CAT HEIST cocok dengan slug heist cuma sesudah satu kata dibuang → wajib diverifikasi", () => {
+  assert.ok(candidateSlugs("CAT HEIST [Horror] [BETA]").includes("heist"));
+  assert.ok(!slugUtuh("CAT HEIST [Horror] [BETA]").includes("heist"));
+  // Nama utuh, dengan atau tanpa kata hiasan, tetap dianggap pasti.
+  assert.ok(slugUtuh("[UPD] Blox Fruits").includes("blox-fruits"));
+  assert.ok(slugUtuh("The New Heist").includes("heist"));
+});
+
+test("sesudah dipisah, CAT HEIST dapat alamat sendiri dan kode resminya tak masuk ke halaman heist", () => {
+  const top = [{ name: "CAT HEIST [Horror] [BETA]", universeId: CAT, players: 11164 }];
+  assert.deepEqual(calonRamai(top, { uidAda: new Set([CAT]), idAda: new Set(["heist"]) }).calon, []);
+  assert.deepEqual(calonRamai(top, { uidAda: new Set([HEIST]), idAda: new Set(["heist"]) }).calon.map((c) => c.id), ["cat-heist"]);
+  const kode = (g) => pesanManual().filter((p) => p.game === g).flatMap((p) => p.kode.map((k) => [k.code, k.reward]));
+  assert.deepEqual(kode("cat-heist"), [["CHRISTMASCANS", null], ["XMASLIVE", null]]);
+  assert.deepEqual(kode("heist"), []);
 });

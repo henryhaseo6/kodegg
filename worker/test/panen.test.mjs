@@ -63,7 +63,7 @@ test("cariUniverse membedakan tempat yang tak ada dari penolakan", async () => {
   const c = (s, b) => denganFetch(async () => jawab(s, b), () => cariUniverse(1));
   assert.deepEqual(await c(200, { universeId: 5 }), { uid: 5, pasti: true, batas: false });
   assert.deepEqual(await c(200, { universeId: null }), { uid: null, pasti: true, batas: false });
-  assert.deepEqual(await c(429), { uid: null, pasti: false, batas: true });
+  assert.deepEqual(await c(429), { uid: null, pasti: false, batas: true, tunggu: 21000 });
   assert.deepEqual(await denganFetch(async () => { throw new Error("putus"); }, () => cariUniverse(1)), { uid: null, pasti: false, batas: false });
 });
 
