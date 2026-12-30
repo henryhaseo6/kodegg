@@ -1,20 +1,21 @@
-// Catatan KodeGG untuk Pull a Seed (Roblox, Grows Underground). Bahan, dibaca 28 Des 2026: 9 pengumuman resmi di grup Roblox
-// developernya (8 sampai 26 Des 2026), deskripsi game (versi 25 dan 27 Des), dan event resminya. Discord resminya belum ditemukan.
+// Catatan KodeGG untuk Pull a Seed (Roblox, Grows Underground). Bahan, dibaca 28 dan 30 Des 2026: 10 pengumuman resmi di grup Roblox
+// developernya (8 sampai 29 Des 2026), deskripsi game (versi 25, 27, dan 30 Des), dan event resminya. Discord resminya belum ditemukan.
 //
 // Catatannya tampil di halaman kode saja, tanpa halaman Update dan Panduan sendiri. LUCKY disebut "Old code" di deskripsi sejak
-// 27 Des, tapi developer tak menulis bahwa kodenya mati, jadi di sini juga tidak. Tak ada yang diuji di dalam game.
+// 27 Des, dan PULL menyusul 30 Des 22:39 UTC ("Old codes: LUCKY, PULL", bersama kode 2027), tapi developer tak menulis bahwa kodenya
+// mati, jadi di sini juga tidak. Tak ada yang diuji di dalam game.
 const t = (id, en) => ({ id, en });
 
 export default {
-  diperbarui: "2026-12-28T07:10:00Z",
+  diperbarui: "2026-12-30T23:25:00Z",
   ringkas: t(
     "Pull a Seed adalah game simulator di Roblox dari Grows Underground. Tanam benih misterius, biarkan tumbuh, lalu tarik untuk melihat hasilnya. Makin lama tumbuh, makin besar keberuntunganmu, sampai x10.000 Luck. Gamenya dibuat 3 Desember 2026.",
     "Pull a Seed is a simulator game on Roblox by Grows Underground. Plant a mystery seed, let it grow, then pull it out to see what you got. The longer it grows, the luckier you get, up to x10,000 Luck. The game was created on 3 December 2026.",
   ),
-  ejaan: [{ kode: "PULL", id: "empat huruf, semuanya kapital", en: "four letters, all capitals" }],
+  ejaan: [{ kode: "2027", id: "empat angka, tanpa spasi", en: "four digits, no spaces" }],
   ditolak: t(
-    "Pastikan kodenya PULL, bukan LUCKY. Sejak 27 Desember 2026 developer menulis LUCKY sebagai kode lama, jadi LUCKY mungkin sudah ditolak. Kalau tombol kodenya belum muncul, selesaikan dulu tutorial di awal game.",
-    "Make sure you are using PULL, not LUCKY. Since 27 December 2026 the developer has listed LUCKY as the old code, so LUCKY may be rejected. If you cannot see the code button yet, finish the tutorial at the start of the game first.",
+    "Coba 2027 dulu. Developer sekarang menulis LUCKY dan PULL sebagai kode lama, jadi keduanya mungkin sudah ditolak. Kalau tombol kodenya belum muncul, selesaikan dulu tutorial di awal game.",
+    "Try 2027 first. The developer now lists LUCKY and PULL as old codes, so both may be rejected. If you cannot see the code button yet, finish the tutorial at the start of the game first.",
   ),
   angka: [
     {
@@ -43,9 +44,9 @@ export default {
       judul: t("Mutation dan event cuaca", "Mutations and weather events"),
       ket: t("Cara kerjanya sejak Update 2.", "How they work since Update 2."),
       baris: [
-        { nama: "Mutation", id: "Melipatgandakan nilai tanaman. Mutation datang dari cuaca.", en: "Multiplies the value of a plant. Mutations come from the weather." },
+        { nama: "Mutation", id: "Melipatgandakan nilai tanaman. Umumnya datang dari cuaca. Dazzled (x30) terbatas, dari percikan roket kembang api di event Tahun Baru.", en: "Multiplies the value of a plant. Most come from the weather. Dazzled (x30) is limited and comes from the sparks of the firework rocket in the New Year event." },
         { nama: t("Event cuaca", "Weather events"), id: "Ada 16, satu untuk tiap cuaca yang membawa mutation. Contohnya melawan Sand Worm raksasa atau menunggangi lebah.", en: "There are 16, one for each weather that brings a mutation. Examples are fighting a giant Sand Worm and riding a bee." },
-        { nama: "Mutation Fruit", id: "Hadiah kalau menang di event cuaca. Beri ke tanaman yang sedang tumbuh untuk peluang 25% sampai 50% mendapat mutation cuaca itu. Tiap tanaman bisa menerima 2.", en: "The prize for winning a weather event. Feed it to a growing plant for a 25% to 50% chance at that weather's mutation. Each plant can take 2." },
+        { nama: "Mutation Fruit", id: "Hadiah kalau menang di event cuaca. Beri ke tanaman yang sedang tumbuh untuk peluang 25% sampai 50% mendapat mutation cuaca itu. Tiap tanaman bisa menerima 2. Sekarang buahnya juga bisa diberikan ke telur.", en: "The prize for winning a weather event. Feed it to a growing plant for a 25% to 50% chance at that weather's mutation. Each plant can take 2. You can now feed the fruit to your eggs too." },
       ],
     },
     {
@@ -62,8 +63,8 @@ export default {
   ],
   lain: [
     {
-      id: ["Kapan kode berikutnya keluar", "Developer menulis kode berikutnya keluar saat gamenya mencapai 5.000 like. Kode PULL muncul sesudah target sebelumnya, 1.000 like."],
-      en: ["When the next code comes out", "The developer says the next code comes at 5,000 likes. PULL followed the previous target of 1,000 likes."],
+      id: ["Kapan kode berikutnya keluar", "Developer menulis kode berikutnya keluar saat gamenya mencapai 10.000 like. Target sebelumnya 5.000 like."],
+      en: ["When the next code comes out", "The developer says the next code comes at 10,000 likes. The previous target was 5,000 likes."],
     },
     {
       id: ["Kalau gamenya terasa berat", "Nyalakan Potato Mode di Settings. Mode ini dibuat untuk mengurangi lag di perangkat yang kurang kuat. Di Settings juga ada Skip Cutscenes."],
