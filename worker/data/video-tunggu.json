@@ -1,35 +1,4 @@
 {
  "v": 1,
- "game": {
-  "roblox:mojave-valley": {
-   "nama": "Mojave Valley",
-   "slug": "mojave-valley",
-   "pemain": 1359,
-   "jenis": "baru",
-   "sejak": "2026-12-30T01:06:57.109Z",
-   "kode": [
-    {
-     "code": "CHRISTMAS2026",
-     "reward": null,
-     "baru": true,
-     "s": "e882b134ec",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "resmi": []
-     }
-    }
-   ],
-   "titip": [
-    {
-     "code": "CHRISTMAS2026",
-     "reward": "",
-     "denSejak": "2026-12-29T19:10:26.257Z",
-     "firstSeenAt": "2026-12-30T01:01:46.023Z",
-     "date": "2026-12-29T19:10:26.257Z"
-    }
-   ]
-  }
- }
+ "game": {}
 }

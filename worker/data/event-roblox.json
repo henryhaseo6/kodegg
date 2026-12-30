@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T01:06:48.568Z",
+ "updatedAt": "2026-12-30T02:07:01.178Z",
  "v": 1,
  "jadwal": {
   "1-anime-speed": [
@@ -140,6 +140,20 @@
     "judul": "NEW YEARS UPDATE",
     "mulai": "2026-12-30T22:00:54.973Z",
     "akhir": "2027-01-05T22:00:54.973Z"
+   }
+  ],
+  "1-power-fruit-evolution": [
+   {
+    "id": "2185681619780764428",
+    "judul": "ADMIN ABUSE!",
+    "mulai": "2026-12-31T14:30:43.953Z",
+    "akhir": "2026-12-31T15:30:43.953Z"
+   },
+   {
+    "id": "7155205896491106922",
+    "judul": "NEW CONTENT + ADMIN ABUSE",
+    "mulai": "2027-01-02T14:30:45.081Z",
+    "akhir": "2027-01-02T15:30:45.081Z"
    }
   ],
   "1-power-per-click": [
@@ -388,6 +402,14 @@
     "akhir": "2027-01-02T16:30:09.303Z"
    }
   ],
+  "anime-racing-clicker": [
+   {
+    "id": "5415590476271190652",
+    "judul": "World Boss Revamp",
+    "mulai": "2026-12-30T14:00:53.410Z",
+    "akhir": "2027-01-05T23:00:53.410Z"
+   }
+  ],
   "animon": [
    {
     "id": "5253570930803339",
@@ -508,12 +530,28 @@
     "akhir": "2027-01-08T17:00:10.348Z"
    }
   ],
+  "become-a-striker": [
+   {
+    "id": "5260954486540730980",
+    "judul": "TRAITS+ UPDATE!",
+    "mulai": "2027-01-01T18:00:00.000Z",
+    "akhir": "2027-01-04T18:00:00.000Z"
+   }
+  ],
   "blast-through-buildings": [
    {
     "id": "6393997966019002931",
     "judul": "Admin Abuse",
     "mulai": "2027-01-03T17:00:46.986Z",
     "akhir": "2027-01-03T17:30:46.986Z"
+   }
+  ],
+  "blockspin": [
+   {
+    "id": "5735282630327403121",
+    "judul": "New Years Update",
+    "mulai": "2027-01-01T23:55:24.219Z",
+    "akhir": "2027-01-08T23:06:24.219Z"
    }
   ],
   "bloxfruits": [
@@ -538,6 +576,14 @@
     "judul": "ADMIN ABUSE & UPDATE",
     "mulai": "2027-01-02T18:00:03.669Z",
     "akhir": "2027-01-02T20:00:03.669Z"
+   }
+  ],
+  "bluelock": [
+   {
+    "id": "6615534047338824345",
+    "judul": "NEL x FIREWORK BACHIRA",
+    "mulai": "2027-01-02T18:00:50.100Z",
+    "akhir": "2027-01-03T07:55:50.100Z"
    }
   ],
   "brainrot-card-battles": [
@@ -1784,14 +1830,6 @@
     "akhir": "2027-01-09T17:30:33.815Z"
    }
   ],
-  "momo-city": [
-   {
-    "id": "3109993528871223909",
-    "judul": "Winter update pt 2",
-    "mulai": "2026-12-30T02:00:58.625Z",
-    "akhir": "2027-01-02T04:00:58.625Z"
-   }
-  ],
   "mud-fishing": [
    {
     "id": "8262811642868400915",
@@ -1917,9 +1955,15 @@
   "off-roading-epic": [
    {
     "id": "1258920939733779024",
-    "judul": "Future Update",
-    "mulai": "2026-12-31T20:00:02.958Z",
+    "judul": "Next Update",
+    "mulai": "2027-01-01T20:00:02.958Z",
     "akhir": "2027-01-08T20:00:02.958Z"
+   },
+   {
+    "id": "920028383052694100",
+    "judul": "Future Update",
+    "mulai": "2027-01-08T20:00:32.592Z",
+    "akhir": "2027-01-15T20:00:32.592Z"
    }
   ],
   "okishima1336": [
@@ -2052,6 +2096,14 @@
     "judul": "Clan Wars [SEASON 2]",
     "mulai": "2027-01-02T18:00:33.972Z",
     "akhir": "2027-01-09T18:00:33.972Z"
+   }
+  ],
+  "portals": [
+   {
+    "id": "5411460123260486295",
+    "judul": "Update 0.5",
+    "mulai": "2027-01-01T17:00:44.516Z",
+    "akhir": "2027-01-04T17:00:44.516Z"
    }
   ],
   "power-lifters": [
@@ -2536,6 +2588,14 @@
     "judul": "NEXT UPDATE!",
     "mulai": "2027-01-02T18:00:00.000Z",
     "akhir": "2027-01-09T18:00:00.000Z"
+   }
+  ],
+  "slime-card-collection": [
+   {
+    "id": "2700111380272513633",
+    "judul": "Western & Superhero",
+    "mulai": "2027-01-01T15:00:10.256Z",
+    "akhir": "2027-01-08T15:00:10.256Z"
    }
   ],
   "slop-tower-defense": [
@@ -5470,6 +5530,14 @@
     "akhir": "2027-01-12T01:00:18.283Z"
    }
   ],
+  "momo-city": [
+   {
+    "id": "3109993528871223909",
+    "judul": "Winter update pt 2",
+    "mulai": "2026-12-30T02:00:58.625Z",
+    "akhir": "2027-01-02T04:00:58.625Z"
+   }
+  ],
   "monster-forest": [
    {
     "id": "8191226136871699092",
@@ -5745,7 +5813,7 @@
     "id": "7052190548322550428",
     "judul": "Latest Update",
     "mulai": "2026-12-25T00:10:42.117Z",
-    "akhir": "2026-12-31T20:00:42.117Z"
+    "akhir": "2027-01-01T20:00:42.117Z"
    }
   ],
   "one-shot": [

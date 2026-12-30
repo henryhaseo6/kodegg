@@ -7922,3 +7922,16 @@ Dibaca 2 deskripsi · 0 kode · 0 kode baru · 0 ragu · ditolak pagar 0 · dile
 
 **Tanpa kode & tanpa catatan (2):** Anime Guardians (berubah +2/−2 baris) · Cabin Crew Simulator (berubah +2/−2 baris)
 
+## 2026-12-30 02:06 UTC — API (claude-haiku-5-5)
+Dibaca 1 deskripsi · 4 kode · 0 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+### ChessBox · 1138 pemain · [deskripsi](https://www.roblox.com/games/80635699394381/)
+Versi 2026-12-30 02:01 UTC · berubah +1/−0 baris
+  + `📌 OWNERSHIP NOTICE: ChessBox was acquired by The Quiz Company through a signed, verifiable agreement with its previous owner and was transf`
+Kode:
+- **UPDATE3** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **CHESSPASS** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **SPECTATE** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **NOCLIP** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+Catatan AI: Daftar kode di bawah judul CODES tanpa hadiah yang disebut. Bagian pemberitahuan kepemilikan diabaikan karena bukan kode.
+
