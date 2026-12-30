@@ -4,6 +4,7 @@
 // dari tabel stat di Panduan (baris dengan `kelas` yang sama), jadi angkanya tak ditulis dua kali.
 // Dipakai juga untuk halaman per topik (Build an AI): `kelas.judul` menggantikan "Build X", dan `kelas.fakta` = [[label, isi]]
 // menggantikan Solo/Party/Ras/Heirloom.
+import HapusKredit from "./HapusKredit.astro";
 import BolehSalin from "./BolehSalin.astro";
 import Base from "../layouts/Base.astro";
 import Header from "./Header.astro";
@@ -102,6 +103,7 @@ const jsonLd = [
               <ul class="hk-daftar">
                 {dariPemain.map((p) => <li><a href={p.url} target="_blank" rel="noopener nofollow">{p.nama}</a>{id ? " oleh " : " by "}{p.oleh[lang] ?? p.oleh}, {p[lang]}.</li>)}
               </ul>
+              <HapusKredit lang={lang} />
             </section>
           )}
           <section>

@@ -1,0 +1,10 @@
+---
+// Di bawah daftar panduan pemain: penulis yang namanya tercantum bisa meminta kreditnya dihapus.
+const { lang } = Astro.props;
+---
+<p class="hapus-kredit">{lang === "id" ? "Nama kamu tercantum dan ingin dihapus? Email " : "Is your name listed here and you want it removed? Email "}<a href="mailto:support@kodegg.com">support@kodegg.com</a>.</p>
+
+<style>
+  .hapus-kredit { margin: 12px 0 0; font-size: 14px; line-height: 1.6; color: var(--muted); }
+  .hapus-kredit a { color: inherit; text-decoration: underline; text-underline-offset: 3px; overflow-wrap: anywhere; }
+</style>
