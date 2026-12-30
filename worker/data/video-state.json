@@ -1,8 +1,7 @@
 {
  "date": "2026-12-30",
- "todayCount": 14,
+ "todayCount": 15,
  "posted": {
-  "escape-huss-valley:HUSSHUSSHUSS": true,
   "slap-volleyball:Slap": true,
   "doors:8B": true,
   "fish-for-secret-animals:Pirates": true,
@@ -4001,9 +4000,18 @@
   "heist:HEIST1200": true,
   "heist:1100LIKES": true,
   "heist:6STARS": true,
-  "heist:900LIKES": true
+  "heist:900LIKES": true,
+  "supernations:AXIOM": true
  },
  "log": [
+  {
+   "at": "2026-12-30T20:21:43.533Z",
+   "game": "supernations",
+   "name": "SuperNations",
+   "videoId": "IsICJkwIIes",
+   "title": "SuperNations Codes (December 2026) 🎁 New Codes — Updated December 31, 2026 | KodeGG",
+   "mode": "upload"
+  },
   {
    "at": "2026-12-30T19:22:04.192Z",
    "game": "heist",
@@ -6395,14 +6403,6 @@
    "name": "Height RNG",
    "videoId": "P2u_sQn-exU",
    "title": "Height RNG Codes (December 2026) 🎁 All Active Codes — Updated December 26, 2026 | KodeGG",
-   "mode": "upload"
-  },
-  {
-   "at": "2026-12-26T07:07:36.058Z",
-   "game": "pull-a-seed",
-   "name": "Pull a Seed",
-   "videoId": "s9pJgdZbwtc",
-   "title": "Pull a Seed Codes (December 2026) 🎁 All Active Codes — Updated December 26, 2026 | KodeGG",
    "mode": "upload"
   }
  ],
