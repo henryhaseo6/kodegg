@@ -1,5 +1,6 @@
 ---
 // Isi satu baris panduan (`angka[].baris[]` di src/catatan/): teks, warna, butir, langkah bernomor, dan gambar.
+// `foto.penuh`: true = selebar kolom, angka = selebar kolom tapi paling lebar sekian piksel, kosong = kecil (300).
 // Tanggal editnya di TanggalBagian.astro. Dipakai halaman Panduan (HalamanGame) dan halaman per class (HalamanKelas).
 interface Props { lang: "id" | "en"; b: any }
 const { lang, b } = Astro.props;
@@ -15,7 +16,7 @@ const daftar = Object.keys(b).filter((k) => (k === "butir" || k === "langkah") &
 {b.foto && (
   <div class="ib-gal">
     {b.foto.map((g) => (
-      <figure class:list={[{ penuh: g.penuh }]} style={g.penuh ? undefined : `max-width:${Math.min(g.lebar, 300)}px`}>
+      <figure class:list={[{ penuh: g.penuh }]} style={g.penuh === true ? undefined : `max-width:${g.penuh || Math.min(g.lebar, 300)}px`}>
         <a href={g.src} target="_blank" rel="noopener"><img src={g.src} alt={g[lang]} width={g.lebar} height={g.tinggi} loading="lazy" decoding="async" /></a>
         <figcaption>{g[lang]}</figcaption>
       </figure>
