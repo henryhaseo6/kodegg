@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T11:06:32.082Z",
+ "updatedAt": "2026-12-30T11:11:59.619Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -5340,6 +5340,32 @@
    }
   ],
   "gov": [
+   {
+    "id": "1587790085146017917",
+    "waktu": "2026-12-30T11:01:18.854Z",
+    "url": "https://discord.com/channels/946719263866101821/946719766758973460/1587787664369918046",
+    "jenis": "event",
+    "sampai": "2027-01-28",
+    "judul": {
+     "id": "Raid Rush",
+     "en": "Raid Rush"
+    },
+    "isi": {
+     "id": "Raid Rush dibuka sesudah maintenance 31 Desember 2026 sampai 28 Januari 2027 pukul 04:59 (UTC+9), dengan pertarungan mengikuti kesulitan Challenge dari Solo Raid.",
+     "en": "Raid Rush opens after the 31 December 2026 maintenance and runs until 28 January 2027, 04:59 (UTC+9), with battles following the Challenge difficulty of Solo Raid."
+    },
+    "rincian": {
+     "id": [
+      "Hadiah: achievement reward dan Union Rank reward didapat sesuai hasil pertarungan",
+      "Login: Gems dan berbagai development material didapat hanya dengan login selama event"
+     ],
+     "en": [
+      "Rewards: achievement rewards and Union Rank rewards are earned based on your battle results",
+      "Login: Gems and a variety of development materials are given just for logging in during the event"
+     ]
+    },
+    "besar": true
+   },
    {
     "id": "1587748671418794158",
     "waktu": "2026-12-30T08:00:18.248Z",
@@ -16336,7 +16362,9 @@
   "1585704755064976822": "6666d39bddf6",
   "1587770750042120348": "aedfd438d4c7",
   "1587774290202329232": "e7f96f46bd23",
-  "1587774321215017041": "81500647bb40"
+  "1587774321215017041": "81500647bb40",
+  "1587789928081658061": "43f0aa4ced71",
+  "1587790085146017917": "9fd1c662916e"
  },
  "grupPada": [
   "2026-12-30T10:07:10.068Z",
