@@ -32,7 +32,7 @@ export default {
   gambarAsal: t("dari Discord dan halaman Roblox resminya", "comes from its official Discord and Roblox page"),
   diperbarui: "2026-12-30T15:23:00Z",
   revisi: [
-    { waktu: "2026-12-30T15:23:00Z", di: ["panduan", "builds", "races-traits"], id: "Ditambah: sejak hotfix 6.5, Soul Fruit bisa dibeli di Charlotte's Shop seharga 6.000.000 Gold sesudah questline Charlotte selesai.", en: "Added: since hotfix 6.5, the Soul Fruit can be bought at Charlotte's Shop for 6,000,000 Gold once her questline is finished." },
+    { waktu: "2026-12-30T15:23:00Z", di: ["panduan", "builds", "races-traits"], id: "Ditambah: sejak hotfix 6.5, Soul Fruit bisa dibeli di Charlotte's Shop seharga 6.000.000 Gold sesudah questline Charlotte selesai. Fury bar Dragon Fruit juga bertahan 1,5x lebih lama di wujud naga.", en: "Added: since hotfix 6.5, the Soul Fruit can be bought at Charlotte's Shop for 6,000,000 Gold once her questline is finished. The Dragon Fruit fury bar also lasts 1.5x longer in dragon form." },
     { waktu: "2026-12-29T18:55:00Z", di: ["panduan"], id: "Ditambah: empat halaman topik (build, leveling, Boss Rush, race dan trait), tier list staf, 11 aksesori, 4 title, dan drop di Elbaf. Level pulau dan peluang drop mengikuti daftar resmi 29 Desember.", en: "Added: four topic pages (builds, leveling, Boss Rush, races and traits), the staff tier list, 11 accessories, 4 titles and the Elbaf drops. Island levels and drop odds follow the official list of 29 December." },
   ],
   ringkas: t(
