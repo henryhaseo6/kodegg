@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T02:01:15.811Z",
+ "updatedAt": "2026-12-30T02:52:24.854Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -24,10 +24,10 @@
  ],
  "lastIds": {
   "1582806347139907654": "1586739648674275534",
-  "1582830229150499087": "1587467777696862270",
+  "1582830229150499087": "1587663585318801410",
   "1583047144301006979": "1587444012829376563",
   "1583056298260439101": "1586611602621333596",
-  "1583072703068373043": "1587323329390579764",
+  "1583072703068373043": "1587654715863470083",
   "1583100724567609525": "1584285119391338707",
   "1583708059933614231": "1587506021583290421",
   "1583710403215630387": "1587492762545295524",
@@ -37,7 +37,7 @@
   "1584467313623699549": "1587613884053725439",
   "1584487925129805874": "1587444818408243291",
   "1584636479571886150": "1587511571288952979",
-  "1584951581517021235": "1587459093394890972",
+  "1584951581517021235": "1587657267095011421",
   "1585613661584494734": "1587433087543935092",
   "1585708586577952921": "1587450388066467892",
   "1586003492919709857": "1587041806720311400",
@@ -18837,6 +18837,52 @@
    "kode": [],
    "kandidat": [],
    "cuplikan": "@everyone There is a new discord server for build an army! Keep an eye out for giveaways and events there soon 👀 We are working on a new game that is coming out very soon! That game will stay with this server. Thank you for all your support ❤️ https://discord.gg/grZ6MGnSfE"
+  },
+  {
+   "id": "1587654715863470083",
+   "waktu": "2026-12-30T02:13:01.460000+00:00",
+   "game": "tot",
+   "platform": "mobile",
+   "server": "Tears of Themis Official Server",
+   "url": "https://discord.com/channels/836849831413547019/836849832236154973/1587651773085253864",
+   "channelAsal": "Tears of Themis Official Server #twitter-announcements",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "https://vxtwitter.com/TearsofThemisEN/status/2138092710829412538 ✦ New Year's Special Messages Embrace the new year with overflowing love and accept his invitation! Between 12/31 18:00 and 1/3 23:59 (UTC+9), log in to receive the special New Year's messages from the male leads. E"
+  },
+  {
+   "id": "1587657267095011421",
+   "waktu": "2026-12-30T02:23:09.721000+00:00",
+   "game": "gov",
+   "platform": "mobile",
+   "server": "NIKKE",
+   "url": "https://discord.com/channels/946719263866101821/946719766758973460/1587651512694214769",
+   "channelAsal": "NIKKE #game-news",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "https://twitter.com/NIKKE_en/status/2138092715195670720 【New Year Special Rerun & Limited Costume Reruns】 New Year Special Rerun and Limited Costume Reruns are coming soon in the FAIRY TALE’S END update 🎉 Don't miss out, Commanders! ◆ New Year Special Rerun SSR Snow White: Heavy"
+  },
+  {
+   "id": "1587663585318801410",
+   "waktu": "2026-12-30T02:48:16.103000+00:00",
+   "game": "dresstoimpress",
+   "platform": "roblox",
+   "server": "Dress To Impress ❄️",
+   "url": "https://discord.com/channels/1151211652256112650/1320073645648777357/1587611503610167306",
+   "channelAsal": "Dress To Impress ❄ #📣・announcements",
+   "kode": [
+    {
+     "code": "HAPPY2027",
+     "reward": null,
+     "endsAt": "2027-01-15T23:59:59.000Z"
+    }
+   ],
+   "gambar": 1,
+   "kanal": "1582830229150499087",
+   "kandidat": [],
+   "cuplikan": "## Starting DTI 2027 Right <a:0091_bunmusic:1471936086140911668> @· announcements ping · @· updates ping · Our in-game celebration starts early <a:000039_aexclaim:1471935783031144610> Check out our mini-update with a brand new code, out now ~ - <a:000028_pinksparkles:155431295480",
+   "ai": true,
+   "gambarSejak": "2026-12-30T02:52:24.802Z"
   }
  ]
 }

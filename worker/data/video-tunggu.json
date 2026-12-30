@@ -1,4 +1,158 @@
 {
  "v": 1,
- "game": {}
+ "game": {
+  "roblox:dresstoimpress": {
+   "nama": "Dress to Impress",
+   "slug": "dress-to-impress",
+   "pemain": 62228,
+   "jenis": "baru",
+   "sejak": "2026-12-30T02:57:56.752Z",
+   "kode": [
+    {
+     "code": "HAPPY2027",
+     "reward": null,
+     "endsAt": "2027-01-15T23:59:59.000Z",
+     "baru": true,
+     "resmi": true,
+     "s": "e15d52b18b",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "Dress To Impress ❄ #📣・announcements",
+        "waktu": "2026-12-30T02:48:16.103000+00:00",
+        "url": "https://discord.com/channels/1151211652256112650/1320073645648777357/1587611503610167306",
+        "teks": "…936086140911668> \n@· announcements ping · @· updates ping · \n\nOur in-game celebration starts early <a:000039_aexclaim:1471935783031144610>  Check out our mini-update with a brand new code, out now ~ \n\n- <a:000028_pinksparkles:1554312954806018152>  **New code \"HAPPY2027\"** (expires **January 15**)\n- <a:008_bluebutterfly:1504840885588988095> New masc items for the Moonlight Butterfly set\n- <:bBunBalloon:1269572212764049429> Lobby decorated for New Years"
+       }
+      ]
+     }
+    },
+    {
+     "code": "SNOWBALL",
+     "reward": null,
+     "s": "0eed91b89c",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "resmi": []
+     }
+    },
+    {
+     "code": "LANADOLLDRESS",
+     "reward": "Lana's Tutu Rework",
+     "s": "401000f9db",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg",
+       "Roblox Den"
+      ],
+      "hadiahSumber": "Lana's Tutu Rework",
+      "resmi": []
+     }
+    },
+    {
+     "code": "CA11MEHHALEY",
+     "reward": "Bear Items",
+     "s": "f89a32b4e4",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg",
+       "Roblox Den"
+      ],
+      "hadiahSumber": "Bear Items",
+      "resmi": []
+     }
+    },
+    {
+     "code": "VANILLAMACE",
+     "reward": "Vanillamace Item",
+     "s": "aea3f6a67c",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg",
+       "Roblox Den"
+      ],
+      "hadiahSumber": "Vanillamace Item",
+      "resmi": []
+     }
+    },
+    {
+     "code": "1CON1CF4TMA",
+     "reward": "School Uniform",
+     "s": "a1e007c160",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg",
+       "Roblox Den"
+      ],
+      "hadiahSumber": "School Uniform",
+      "resmi": []
+     }
+    },
+    {
+     "code": "3NCHANTEDD1ZZY",
+     "reward": "Magical Wand",
+     "s": "d0d7cb6ce5",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg",
+       "Roblox Den"
+      ],
+      "hadiahSumber": "Magical Wand",
+      "resmi": []
+     }
+    },
+    {
+     "code": "ASHLEYBUNNI",
+     "reward": "Bunny Slippers",
+     "s": "4ee74d3160",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg",
+       "Roblox Den"
+      ],
+      "hadiahSumber": "Bunny Slippers",
+      "resmi": []
+     }
+    },
+    {
+     "code": "ANGELT4NKED",
+     "reward": "Cat-shaped Helmet",
+     "s": "939c00ea44",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg",
+       "Roblox Den"
+      ],
+      "hadiahSumber": "Cat-shaped Helmet",
+      "resmi": []
+     }
+    },
+    {
+     "code": "BELALASLAY",
+     "reward": "Jacket",
+     "s": "0ce09c84b7",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg",
+       "Roblox Den"
+      ],
+      "hadiahSumber": "Jacket",
+      "resmi": []
+     }
+    }
+   ],
+   "titip": [
+    {
+     "code": "HAPPY2027",
+     "reward": "",
+     "sejak": "2026-12-30T02:48:16.103Z",
+     "endsAt": "2027-01-15T23:59:59.000Z",
+     "resmi": true,
+     "date": "2026-12-30T02:48:16.103Z"
+    }
+   ]
+  }
+ }
 }
