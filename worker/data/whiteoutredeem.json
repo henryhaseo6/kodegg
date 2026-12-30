@@ -1,7 +1,12 @@
 {
- "dicoba": "2026-12-30T05:42:29.382Z",
+ "dicoba": "2026-12-30T07:01:42.377Z",
  "gagal": null,
  "kartu": [
+  {
+   "code": "JESSIE1230",
+   "status": "active",
+   "terakhir": "2026-12-30T07:01:00.000Z"
+  },
   {
    "code": "WOS2027",
    "status": "active",
@@ -30,7 +35,7 @@
   {
    "code": "VIP1219",
    "status": "expired",
-   "terakhir": "2026-12-30T05:42:00.000Z"
+   "terakhir": "2026-12-30T07:01:00.000Z"
   },
   {
    "code": "WINTER1219",
@@ -105,7 +110,7 @@
   {
    "code": "VIP1021",
    "status": "expired",
-   "terakhir": "2026-12-30T05:42:00.000Z"
+   "terakhir": "2026-12-30T07:01:00.000Z"
   },
   {
    "code": "WOS1018",
@@ -258,5 +263,5 @@
    "terakhir": "2026-10-11T17:34:00.000Z"
   }
  ],
- "dibaca": "2026-12-30T05:42:29.382Z"
+ "dibaca": "2026-12-30T07:01:42.377Z"
 }

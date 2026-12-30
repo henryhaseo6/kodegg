@@ -7978,3 +7978,18 @@ Versi 2026-12-30 05:42 UTC · berubah +3/−2 baris
 Kode: tidak ada
 Catatan AI: Deskripsi hanya menyebut target like dan favorit (NEW CODE at 500K Likes, NEW CODE at 2M Favorites) tanpa kode yang bisa disalin. Kode untuk komunitas server juga tidak ditulis di teks.
 
+## 2026-12-30 07:07 UTC — API (claude-haiku-5-5)
+Dibaca 1 deskripsi · 3 kode · 3 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **RELEASE** · underwell — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **UNDERWELL** · underwell — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **MINERSQUEST** · underwell — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### underwell · 0 pemain
+Versi 2026-12-30 07:02 UTC · game baru dipantau / potret pertama
+Kode:
+- BARU · **RELEASE** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **UNDERWELL** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **MINERSQUEST** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
