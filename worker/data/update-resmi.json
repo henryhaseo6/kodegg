@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T05:47:41.177Z",
+ "updatedAt": "2026-12-30T06:11:42.455Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -8344,6 +8344,20 @@
   ],
   "operation-z-day": [
    {
+    "id": "1587711746351697972",
+    "waktu": "2026-12-30T05:59:04.866Z",
+    "url": "https://discord.com/channels/741281919135907991/741281919320195127/1587711604911243336",
+    "jenis": "update",
+    "judul": {
+     "id": "Hotfix gagal loading",
+     "en": "Loading failure hotfix"
+    },
+    "isi": {
+     "id": "Hotfix kecil untuk mengurangi kegagalan saat masuk ke mission, raid, atau lobby.",
+     "en": "A small hotfix to reduce failures when loading into a mission, raid, or lobby."
+    }
+   },
+   {
     "id": "1586936643078848573",
     "waktu": "2026-12-27T23:57:47.284Z",
     "url": "https://discord.com/channels/741281919135907991/741281919320195127/1587691434214035487",
@@ -16194,7 +16208,10 @@
   "1587697415790665939": "e850cdb82c21",
   "1587699825338613776": "e0237f02a83d",
   "1587706765124833346": "4f9d4782e62a",
-  "1587706714352783373": "fad797ad13a2"
+  "1587706714352783373": "fad797ad13a2",
+  "1587712698882199704": "e753d1883486",
+  "1587711746351697972": "6579ce2d5126",
+  "1587713956464566360": "907f1dd4e53b"
  },
  "grupPada": [
   "2026-12-29T09:13:43.760Z",
