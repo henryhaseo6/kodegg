@@ -5,7 +5,9 @@
 // Data operator dan banner: endfield-karakter.mjs. Nama cerita, area, event, dan mode memakai nama resmi di tiap bahasa, bukan terjemahan sendiri.
 // Tak ada yang diuji di dalam game. Jadwal resminya "server time" (Asia UTC+8, Americas/Europe UTC-5); versi Indonesia memakai jam server Asia dalam WIB.
 //
-// Tiap versi baru (sekitar 6 minggu): entri update, baris K/BANNER, jadwal, dan art dari catatan pembaruannya. Versinya tidak bernomor, jadi kuncinya nama pendek.
+// Version 2.0 The Pallid's End: DEV Comm /news/3821, 30 Des 2026 02.30 UTC. Versi Indonesianya masih berbahasa Inggris, jadi istilahnya tidak diterjemahkan.
+//
+// Tiap versi baru (sekitar 6 minggu): entri update, baris K/BANNER, jadwal, dan art dari catatan pembaruannya. Sebelum 2.0 versinya tidak bernomor, jadi kuncinya nama pendek.
 import { banner, JENIS_ID, karakter, operator, potret } from "./endfield-karakter.mjs";
 
 const t = (id, en) => ({ id, en });
@@ -103,7 +105,10 @@ export default {
       "Headhunting pity rules, the World o'Shrooms event schedule, free gifts still open, and challenge modes.",
     ),
   },
-  diperbarui: "2026-12-23T09:55:00Z",
+  diperbarui: "2026-12-30T05:25:00Z",
+  revisi: [
+    { waktu: "2026-12-30T05:25:00Z", di: ["panduan"], id: "Ditambah: Version 2.0 rilis 7 Januari, lengkap dengan isinya, hadiah New Version Guide yang harus diambil sebelum itu, dan hadiah ulang tahun pertama.", en: "Added: Version 2.0 launches on 7 January, with what is in it, the New Version Guide rewards to claim before then, and the first anniversary gifts." },
+  ],
   gambarAtas: { src: "/assets/catatan/endfield-atas.webp", besar: "/assets/catatan/endfield-atas-1200.webp", lebar: 768, tinggi: 432 },
   gambarMilik: "GRYPHLINE",
   ringkas: t(
@@ -122,9 +127,15 @@ export default {
       en: ["Sanity Supply runs from 31 December", "Daily missions give Sanity Usage Permits and Emergency Sanity Boosters. It ends on 7 January at 04:00 in Asia, and on 6 January at 17:00 in the Americas and Europe."],
     },
     {
+      // Tutup "before the next version update", tanpa jam: dihilangkan bersama Pasokan Sanity.
+      sampai: "2027-01-06T20:00:00Z",
+      id: ["Oroberyl ×1.500 gratis sebelum Version 2.0", "Di halaman New Version Guide, tekan Claim Rewards untuk Oroberyl ×1.000 dan bahan lain, lalu Pre-Register Now untuk Oroberyl ×500. Login sesudah pembaruan memberi ×500 lagi. Tautannya ada di mail dalam game."],
+      en: ["Free Oroberyl ×1,500 before Version 2.0", "On the New Version Guide page, hit Claim Rewards for Oroberyl ×1,000 and other materials, then Pre-Register Now for Oroberyl ×500. Logging in after the update gives another ×500. The link is in your in-game mail."],
+    },
+    {
       sampai: "2027-01-07T04:00:00Z",
-      id: ["Versi berikutnya kemungkinan 7 Januari", "Ini perkiraan kami, karena Pasokan Sanity selesai hari itu. Tanggal resminya belum diumumkan. Ambil semua hadiah di mail sebelum pemeliharaannya."],
-      en: ["The next version is probably on 7 January", "This is our estimate, because Sanity Supply ends then. There is no official date yet. Claim everything in your mail before the maintenance."],
+      id: ["Version 2.0 The Pallid's End rilis 7 Januari", "Tanggalnya dari pengumuman resmi, yang tidak menyebut jamnya. Versi ini membuka wilayah Gypsosia. Ambil semua hadiah di mail sebelum pemeliharaannya."],
+      en: ["Version 2.0 The Pallid's End launches on 7 January", "The date is from the official notice, which gives no time. This version opens the Gypsosia region. Claim everything in your mail before the maintenance."],
     },
   ],
   ejaan: [],
@@ -186,7 +197,7 @@ export default {
       baris: [
         { nama: "Rossi (6★, Guard - Physical)", id: "Headhunt RE-Faktor #1 Mustika Merah, sampai pembaruan versi berikutnya. Senjatanya Lupine Scarlet di Edisi Cakar Merah.", en: "RE-Factor Headhunting #1 Precious Scarlet, until the next version update. Weapon: Lupine Scarlet in the Scarlet Claws Issue." },
         { nama: "Kay (6★, Vanguard - Nature)", id: "Headhunt Khusus Paron, Ransel, dan Madu selesai 23 Desember, 10.59 WIB di server Asia. Senjatanya, Sweet Deal, masih ada di Edisi Pengembara Santai sampai tiga banner Headhunt Khusus selesai, dihitung dari banner Kay.", en: "Chartered Headhunting Anvil, Backpack, Plus A Pot o'Honey ends on 23 December at 11:59 server time. The weapon, Sweet Deal, stays in the Casual Roamer Issue for three Chartered banners, counting from Kay's." },
-        { nama: t("Banner Headhunt Khusus berikutnya", "Next Chartered banner"), id: "Belum diumumkan. Pengumuman versi ini tidak menyebut Headhunt Khusus lain sesudah Kay. Jeda seperti ini juga terjadi dari 30 September sampai 15 Oktober.", en: "Not announced. This version's notice lists no other Chartered banner after Kay's. There was a similar gap from 30 September to 15 October." },
+        { nama: t("Banner Headhunt Khusus berikutnya", "Next Chartered banner"), id: "Jadwalnya belum diumumkan. Version 2.0 membawa dua operator 6★ baru, Warfarin dan Namtch. Jeda seperti ini juga terjadi dari 30 September sampai 15 Oktober.", en: "No dates yet. Version 2.0 brings two new 6★ operators, Warfarin and Namtch. There was a similar gap from 30 September to 15 October." },
         { nama: t("Belum pernah rerun", "No rerun yet"), id: "Laevatain (selain di Festival Kegemilangan), Zhuang Fangyi, Mi Fu, Camille, Arcane, Liino, Typhoeus, Si, Argent Flow, dan Kay. Empat rerun sejauh ini datang 7 sampai 10 bulan sesudah banner pertamanya.", en: "Laevatain (apart from Fest of Brilliance), Zhuang Fangyi, Mi Fu, Camille, Arcane, Liino, Typhoeus, Si, Argent Flow and Kay. The four reruns so far came 7 to 10 months after the first banner." },
       ],
     },
@@ -218,6 +229,7 @@ export default {
       judul: t("Hadiah gratis yang masih terbuka", "Free gifts still open"),
       ket: t("Dari pengumuman resmi. Fitur mail terbuka sesudah misi Bab I Proses I: Tembus Kepungan.", "From the official notices. The mail feature unlocks after the mission Chapter I Process I: Break the Siege."),
       baris: [
+        { nama: t("Oroberyl ×2.000 dari New Version Guide", "Oroberyl ×2,000 from the New Version Guide"), id: "Claim Rewards di halamannya memberi Oroberyl ×1.000, T-Cred ×10.000, Elementary Cognitive Carrier ×8, dan Arms INSP Set ×4. Pre-Register Now memberi Oroberyl ×500, ditambah ×500 lagi waktu login sesudah pembaruan. Tekan keduanya sebelum Version 2.0, dan hadiahnya masuk lewat mail.", en: "Claim Rewards on the page gives Oroberyl ×1,000, T-Creds ×10,000, Elementary Cognitive Carrier ×8 and Arms INSP Set ×4. Pre-Register Now gives Oroberyl ×500, plus another ×500 when you log in after the update. Hit both before Version 2.0, and the rewards arrive by mail." },
         { nama: t("Oroberyl ×3.000 dari Ucapan Terima Kasih yang Tulus", "Oroberyl ×3,000 from A Heartfelt Thank You"), id: "Tiga mail berisi ×1.000, untuk akun yang membuka fitur mail sebelum pembaruan versi berikutnya. Tiap mail hangus sesudah 30 hari.", en: "Three mails of ×1,000 for accounts that unlock mail before the next version update. Each mail expires after 30 days." },
         { nama: t("Oroberyl ×3.000 dari Terima Kasih Spesial", "Oroberyl ×3,000 from Special Thanks"), id: "Satu mail lagi, dibagikan sejak 19 November sampai versi ini selesai. Mailnya berlaku 30 hari.", en: "One more mail, handed out from 19 November until this version ends. The mail is valid for 30 days." },
         { nama: t("Oroberyl ×1.800 kompensasi", "Oroberyl ×1,800 compensation"), id: "Dua mail ×900 untuk akun yang dibuat sebelum 25 November. Hangus waktu pemeliharaan versi berikutnya.", en: "Two mails of ×900 for accounts created before 25 November. They expire at the next version maintenance." },
@@ -253,16 +265,24 @@ export default {
       baris: [
         { nama: t("Jarang, dan biasanya untuk perayaan", "Rarely, and usually for a celebration"), id: "Kode resmi terakhir, ENDFIELDSTEAM, keluar awal Oktober untuk merayakan 300.000 wishlist di Steam dan habis 25 November.", en: "The last official code, ENDFIELDSTEAM, came out in early October to celebrate 300,000 Steam wishlists and expired on 25 November." },
         { nama: "ENDFIELDGIFT", id: "Berisi Oroberyl ×150 dan tercatat permanen di beberapa situs, tapi belum pernah kami temukan di pengumuman resmi.", en: "Worth Oroberyl ×150 and listed as permanent by several sites, but we have not found it in any official notice." },
-        { nama: t("Halaman panduan versi baru", "New version guide page"), id: "Beberapa hari sebelum dua versi terakhir, situs resminya membagikan Oroberyl ×1.000 untuk yang login di halaman panduan versinya. Hadiah versi ini sudah tutup 25 November.", en: "A few days before the last two versions, the official site gave Oroberyl ×1,000 to players who logged in on the version guide page. This version's gift closed on 25 November." },
+        { nama: t("Halaman panduan versi baru", "New version guide page"), id: "Beberapa hari sebelum dua versi terakhir, situs resminya membagikan Oroberyl ×1.000 untuk yang login di halaman panduan versinya. Halaman untuk Version 2.0 sudah terbuka, sampai pembaruannya.", en: "A few days before the last two versions, the official site gave Oroberyl ×1,000 to players who logged in on the version guide page. The page for Version 2.0 is open now, until the update." },
       ],
     },
     {
-      judul: t("Yang akan datang", "What's coming"),
-      ket: t("Dari DEV Comm resmi 22 November, untuk versi berikutnya.", "From the official DEV Comm of 22 November, about the next version."),
+      judul: t("Yang akan datang di Version 2.0", "What's coming in Version 2.0"),
+      ket: t("The Pallid's End rilis 7 Januari. Dari DEV Comm resmi 22 November dan 30 Desember.", "The Pallid's End launches on 7 January. From the official DEV Comms of 22 November and 30 December."),
       baris: [
         { nama: t("Wilayah baru: Perbatasan Zaman Kapur (Gypsosia)", "New region: The Cretaceous Frontiers (Gypsosia)"), id: "Bisa dibuka lebih awal lewat Buka Lebih Awal Misi Utama: Gypsosia, sesudah misi Bab I Proses I: Tembus Kepungan.", en: "You can open it early through Main Mission Early Unlock: Gypsosia, after the mission Chapter I Process I: Break the Siege." },
-        { nama: t("Sampai 15 tim", "Up to 15 teams"), id: "Jumlah maksimal tim naik, dengan tombol Detail Tim untuk melihat semuanya.", en: "The team limit goes up, with a Team Details button to see them all." },
+        { nama: t("Sampai 15 tim", "Up to 15 teams"), id: "Jumlah maksimal tim naik, dengan layar All Teams untuk melihat semuanya.", en: "The team limit goes up, with an All Teams screen to see them all." },
         { nama: t("Hadiah pemula disesuaikan", "Beginner rewards adjusted"), id: "Persembahan Cakrawala Baru dan Persembahan Khusus Pemula akan diubah supaya cocok dengan Gypsosia.", en: "New Horizons Tribute and Beginner's Chartered Tribute will be changed to fit Gypsosia." },
+        { nama: t("Bahan untuk Warfarin dan Namtch", "Materials for Warfarin and Namtch"), id: "Kedua operator 6★ baru ini dan senjata baru versi ini memakai bahan yang sudah ada, jadi bisa dikumpulkan dari sekarang. Eternoderma, Weeping Ironleaf, dan Kreidenstone baru dipakai operator di versi sesudahnya.", en: "Both new 6★ operators and this version's new weapons use existing materials, so you can farm ahead. Eternoderma, Weeping Ironleaf and Kreidenstone are for new operators in later versions." },
+        { nama: t("Live-Run dan Auto-Run di AIC Factory", "Live-Run and Auto-Run in the AIC Factory"), id: "Sesudah PAC di ketiga wilayah terbuka, pabrik di paling banyak 2 wilayah berjalan dengan Live-Run. Wilayah lain memakai Auto-Run, yang memberi AIC-CC untuk ditukar dengan item.", en: "Once the PACs in all three regions are unlocked, factories in up to 2 regions stay on Live-Run. The others go to Auto-Run, which earns AIC-CC to exchange for items." },
+        { nama: "Shattered Protocol: Template Framework", id: "Event terbatas dengan mode tempur baru. Semua operator bisa dipakai, dan yang belum kamu punya tersedia sebagai Trial Operator Lv. 85.", en: "A limited-time event with a new combat mode. Every operator is usable, and those you don't own come as Trial Operators at Lv. 85." },
+        { nama: "Adornments System", id: "Operator Outfit, Operator Accessory, dan Weapon Shell, yang cuma mengubah tampilan. Kalau kamu sudah mendapat enam salinan satu senjata 6★, Weapon Shell potensi maksnya dikirim lewat mail.", en: "Operator Outfits, Operator Accessories and Weapon Shells, which only change how things look. If you have obtained six copies of a 6★ weapon, its max potential Weapon Shell comes by mail." },
+        { nama: "Story Mode", id: "Kalau kalah dari musuh kuat tertentu di misi utama, kamu bisa mengulangnya dengan tingkat kesulitan lebih rendah.", en: "If certain powerful enemies beat you in the main mission, you can retry at a lower difficulty." },
+        { nama: t("Purrchena masuk Headhunt", "Purrchena joins Headhunting"), id: "Operator 5★ ini masuk Headhunt Khusus dan RE-Faktor, kecuali banner yang dibuka sebelum pembaruan. Senjata 5★ Dessert Moment juga masuk Edisi Senjata.", en: "This 5★ operator joins Chartered and RE-Factor Headhunting, except for banners opened before the update. The 5★ weapon Dessert Moment joins the Arsenal Issues too." },
+        { nama: "Weekly Routine: Weekly Travelogue", id: "11 Januari, 03.00 WIB sampai 22 Februari, 03.00 WIB di server Asia. Capai target mingguan untuk mendapat Carrot Postcards, lalu hadiahnya mengikuti jumlah Wuvvy Stamp di tiap kartu.", en: "11 January, 04:00 to 22 February, 04:00 server time. Reach weekly milestones to earn Carrot Postcards, then get rewards based on the Wuvvy Stamps on each card." },
+        { nama: t("Hadiah ulang tahun pertama", "First anniversary gifts"), id: "Lebih dari Oroberyl ×18.500, 15 Headhunting Permit, satu operator 6★ permanen pilihanmu, satu senjata 6★ permanen pilihanmu, dan outfit Perlica Sunshine's Regression. Sumbernya pra-registrasi, Anniversary Monthly Pass, Anniversary Sign-In, Fortune Connect-and-Win, dan Footprints of Our Journey yang mulai 22 Januari.", en: "Over 18,500 Oroberyl, 15 Headhunting Permits, a permanent 6★ operator of your choice, a permanent 6★ weapon of your choice, and the Perlica outfit Sunshine's Regression. They come from pre-registration, the Anniversary Monthly Pass, Anniversary Sign-In, Fortune Connect-and-Win, and Footprints of Our Journey, which starts on 22 January." },
       ],
     },
   ],
@@ -272,8 +292,8 @@ export default {
       en: ["Server time", "Asia uses UTC+8, while both the Americas and Europe use UTC-5. Banners and events there end later than in Asia, except those that close with the maintenance."],
     },
     {
-      id: ["Versi tanpa nomor", "Arknights: Endfield menamai tiap versi, bukan menomorinya. Sejak rilis, versi baru datang tiap 5 sampai 7 minggu."],
-      en: ["Versions have no numbers", "Arknights: Endfield names its versions instead of numbering them. Since launch, a new one has come every 5 to 7 weeks."],
+      id: ["Nomor versi", "Sampai Dunia Jamur, versi Arknights: Endfield cuma punya nama. The Pallid's End disebut Version 2.0 di pengumuman resminya. Sejak rilis, versi baru datang tiap 5 sampai 7 minggu."],
+      en: ["Version numbers", "Up to World o'Shrooms, Arknights: Endfield versions only had names. The official notice calls The Pallid's End Version 2.0. Since launch, a new version has come every 5 to 7 weeks."],
     },
   ],
   sumberUpdate: {
