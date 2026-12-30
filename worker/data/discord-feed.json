@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T20:01:15.495Z",
+ "updatedAt": "2026-12-30T21:01:29.315Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -34,7 +34,7 @@
   "1583710403215630387": "1587794883517620307",
   "1583839939781599292": "1587168995088539821",
   "1584088213268594859": "1587837271350972599",
-  "1584114733475438642": "1587909283083854047",
+  "1584114733475438642": "1587924636606144675",
   "1584467313623699549": "1587613884053725439",
   "1584487925129805874": "1587810788310130691",
   "1584636479571886150": "1587845073050140835",
@@ -1842,15 +1842,6 @@
    ],
    "cuplikan": "`WINTERGIFTNTE` - <:Annulith:1496424845146193950> x30, <:SeniorHunterGuide:1496425899321589811> x3, <:Fons:1499352073073070200> x50000 Available until <t:1801411140:f> -# How to Redeem: > In-game Menu (ESC) -> (...) -> Redeem Code -# @Gift Code",
    "ai": true
-  },
-  {
-   "id": "1585628652253614188",
-   "waktu": "2026-12-24T12:02:10.253000+00:00",
-   "jenis": "follow",
-   "game": "evade",
-   "platform": "roblox",
-   "server": "Evade #change-log",
-   "kandidat": []
   },
   {
    "id": "1585631782206963848",
@@ -20799,6 +20790,21 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "||@everyone|| ## 🌐 Unit Stats Website is officially live! > Every important stat for 230+ units, all in one place. 🔎 **Search & filter:** rarity, DMG, HP, income and abilities ⚔️ **Compare:** see which unit is better 🧮 **Calculator:** weight, traits, mutations and more *If u l",
+   "ai": true
+  },
+  {
+   "id": "1587924636606144675",
+   "waktu": "2026-12-30T20:00:59.811Z",
+   "game": "anime-crusaders",
+   "platform": "roblox",
+   "server": "Anime Crusaders X",
+   "url": "https://discord.com/channels/1216386578856022066/1399381660977598575/1587923479947255820",
+   "channelAsal": "Anime Crusaders X #sub-anncs",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "all services that were down have been restored now (sorry for any inconveniences)",
    "ai": true
   }
  ]

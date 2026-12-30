@@ -1,34 +1,10 @@
 {
-  "generatedAt": "2026-12-30T20:01:56.711Z",
-  "codes": [
-    {
-      "game": "supernations",
-      "gameName": "SuperNations",
-      "source": "RoCodes.gg",
-      "sources": [
-        "RoCodes.gg"
-      ],
-      "sourceUrls": {
-        "RoCodes.gg": "https://rocodes.gg/codes/supernations"
-      },
-      "code": "AXIOM",
-      "reward": "Gene Pick rerolls x5",
-      "date": "2026-12-30T19:09:51.418Z",
-      "endsAt": null,
-      "verified": false,
-      "firstSeenAt": "2026-12-30T20:01:56.711Z",
-      "fetchedAt": "2026-12-30T20:01:56.711Z"
-    }
-  ],
+  "generatedAt": "2026-12-30T21:02:06.103Z",
+  "codes": [],
   "bulkGames": [
     {
-      "game": "turn-sand-into-glass",
-      "count": 0,
-      "fresh": []
-    },
-    {
-      "game": "bento-off",
-      "count": 0,
+      "game": "blitz-fps",
+      "count": 17,
       "fresh": []
     }
   ]

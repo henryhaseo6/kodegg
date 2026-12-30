@@ -1,104 +1,136 @@
 {
  "v": 1,
  "game": {
-  "roblox:supernations": {
-   "nama": "SuperNations",
-   "slug": "supernations",
-   "pemain": 2261,
-   "jenis": "baru",
-   "sejak": "2026-12-30T20:07:16.240Z",
+  "roblox:blitz-fps": {
+   "nama": "BLITZ FPS",
+   "slug": "blitz-fps",
+   "pemain": 4228,
+   "jenis": "susulan",
+   "sejak": "2026-12-30T21:16:06.957Z",
    "kode": [
     {
-     "code": "AXIOM",
-     "reward": "Gene Pick rerolls x5",
-     "baru": true,
-     "s": "307b24c854",
+     "code": "FRIENDSGIVING",
+     "reward": "2 Oni Crates",
+     "s": "1550b24c9d",
      "bukti": {
       "sumber": [
-       "RoCodes.gg"
+       "Roblox Den"
       ],
-      "hadiahSumber": "Gene Pick rerolls x5",
+      "hadiahSumber": "2 Oni Crates",
       "resmi": []
      }
     },
     {
-     "code": "WATER",
-     "reward": "+10 Gene Rerolls",
-     "s": "4bf1ca07e6",
+     "code": "BLACKHOLE",
+     "reward": "40 Gems",
+     "s": "9cfcb8d789",
      "bukti": {
       "sumber": [
-       "RoCodes.gg"
+       "Roblox Den"
       ],
-      "hadiahSumber": "+10 Gene Rerolls",
+      "hadiahSumber": "40 Gems",
       "resmi": []
      }
-    }
-   ],
-   "titip": [
+    },
     {
-     "game": "supernations",
-     "gameName": "SuperNations",
-     "source": "RoCodes.gg",
-     "sources": [
-      "RoCodes.gg"
-     ],
-     "sourceUrls": {
-      "RoCodes.gg": "https://rocodes.gg/codes/supernations"
-     },
-     "code": "AXIOM",
-     "reward": "Gene Pick rerolls x5",
-     "date": "2026-12-30T19:09:51.418Z",
-     "endsAt": null,
-     "verified": false,
-     "firstSeenAt": "2026-12-30T20:01:56.711Z",
-     "fetchedAt": "2026-12-30T20:01:56.711Z"
-    }
-   ]
-  },
-  "roblox:turn-sand-into-glass": {
-   "nama": "Turn Sand Into GLASS!",
-   "slug": "turn-sand-into-glass",
-   "pemain": 11884,
-   "jenis": "susulan",
-   "sejak": "2026-12-30T20:07:16.240Z",
-   "kode": [
-    {
-     "code": "HEAT175",
-     "reward": null,
-     "resmi": true,
-     "s": "a5bd0c7991",
+     "code": "SPOOKYCRATE",
+     "reward": "Halloween Crate",
+     "s": "5c09c77ff7",
      "bukti": {
-      "sumber": [],
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "Halloween Crate",
+      "resmi": []
+     }
+    },
+    {
+     "code": "XSHOT",
+     "reward": "50 Gems",
+     "s": "dc5cd74d82",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "50 Gems",
       "resmi": [
        {
         "asal": "deskripsi game di Roblox",
-        "teks": "⭐ Welcome to Turn Sand Into GLASS! ⭐\n\n🎁 Use code \"HEAT175\" for FREE rewards!\n👍 New code at 250 LIKES\n\n🏖️ A bottle washes up with a note: the Beach Museum wants PERFECT glass\n🔥 Heat a giant sand pile with magnifying glasses, blowtorches and more\n💵 Turn your Heat into Cash with the Cash Machine\n🏗️ Build heat lamp…"
+        "teks": "🔫 WELCOME TO BLITZ FPS! \n\n🚨 PLAY OUR NEW XSHOT QUEST FOR A LIMITED TIME! \n\nBLITZ is a fast-paced Roblox first-person shooter built for nonstop action, satisfying gunplay, and highlight-worthy moments. Jump into intense multiplayer matches, master powerful weapons, and prove you have the best aim in the lo…"
        }
       ]
      }
-    }
-   ]
-  },
-  "roblox:bento-off": {
-   "nama": "Bento Off!",
-   "slug": "bento-off",
-   "pemain": 7825,
-   "jenis": "susulan",
-   "sejak": "2026-12-30T20:07:16.240Z",
-   "kode": [
+    },
     {
-     "code": "BENTO",
-     "reward": "300 Coins + 1 Theme Ticket",
-     "resmi": true,
-     "s": "48a197dbfb",
+     "code": "HAPPYHALLOWEEN",
+     "reward": "1 Free Halloween Crate",
+     "s": "9896bae5c2",
      "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "deskripsi game di Roblox",
-        "teks": "Pack the cutest bento in the server, then rate everyone's lunch!\n\n🎁 CODE: BENTO = 300 Coins + 1 Theme Ticket (Shop → Codes)\n🎟️ Use your Theme Ticket to pick the next Theme, or write your own!\n\n🍙 Each round gets one of 50+ Themes: Sleepy Cat, Spooky Lunch, Lunch for a Dinosaur a…"
-       }
-      ]
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "1 Free Halloween Crate",
+      "resmi": []
+     }
+    },
+    {
+     "code": "TRICKORTREAT",
+     "reward": "25 Gems",
+     "s": "275b04b518",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "25 Gems",
+      "resmi": []
+     }
+    },
+    {
+     "code": "BUG",
+     "reward": "25 Gems",
+     "s": "88879a9ed5",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "25 Gems",
+      "resmi": []
+     }
+    },
+    {
+     "code": "ATTACHED",
+     "reward": "1 Crate",
+     "s": "a3c55d040d",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "1 Crate",
+      "resmi": []
+     }
+    },
+    {
+     "code": "UFO",
+     "reward": "1 Crate",
+     "s": "d86bcbccfa",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "1 Crate",
+      "resmi": []
+     }
+    },
+    {
+     "code": "BOUNTY",
+     "reward": "20 Gems",
+     "s": "f3f1da911d",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "20 Gems",
+      "resmi": []
      }
     }
    ]

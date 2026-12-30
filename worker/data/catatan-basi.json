@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T20:06:57.252Z",
+ "updatedAt": "2026-12-30T21:15:55.236Z",
  "v": 1,
  "versi": 1,
  "temuan": [
@@ -32,22 +32,6 @@
      "jenis": "berubah",
      "kutipan": "Currently in beta testing.",
      "alasan": "Catatan menulis rilis akhir Oktober 2026, tapi pesan ini bilang masih beta dan rilisnya dalam sebulan ke depan."
-    }
-   ]
-  },
-  {
-   "id": "1587908594890711194",
-   "game": "roll-for-cars",
-   "waktu": "2026-12-30T18:59:01.938Z",
-   "url": "https://discord.com/channels/1561382357146144938/1561382360916688908/1587907886057525258",
-   "poin": [
-    {
-     "no": "angka1.7",
-     "bagian": "Peluang merge dan hasilnya",
-     "teks": "Celestial: Pendapatan 100x. Hadir sejak Update 2.9, 27 Desember. Developer belum menulis cara mendapatkannya.",
-     "jenis": "berubah",
-     "kutipan": "You can now automatically merge your cars into Celestial!",
-     "alasan": "Catatan belum menulis cara dapat Celestial, tapi pengumuman ini menyebut Celestial Auto-Merge untuk merge mobil ke Celestial, rilis 3 Januari 2027."
     }
    ]
   }
@@ -1039,6 +1023,7 @@
   "1587893786929926186": "a51815638c99",
   "1587893818412507249": "b3f53a625771",
   "1587908594890711194": "91e8b5515a69",
-  "1587909283083854047": "370a14b73559"
+  "1587909283083854047": "370a14b73559",
+  "1587924636606144675": "b40fe6a5cf0d"
  }
 }

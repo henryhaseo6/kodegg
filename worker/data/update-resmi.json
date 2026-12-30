@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T20:11:41.273Z",
+ "updatedAt": "2026-12-30T21:15:55.228Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -1823,6 +1823,52 @@
     "isi": {
      "id": "Isinya mencakup catalog dan konten update baru. Bee Bear awalnya hanya punya 3 quest, dengan quest tambahan yang sedang dikerjakan.",
      "en": "It includes the catalog and new update content. Bee Bear has only 3 quests at first, with more being worked on."
+    }
+   }
+  ],
+  "bento-off": [
+   {
+    "id": "1587847921444249002",
+    "waktu": "2026-12-30T15:00:45.260Z",
+    "url": "https://www.roblox.com/events/4234533709818233616",
+    "jenis": "update",
+    "judul": {
+     "id": "Free Server, Pro Server, dan Private Server hadir di Bento Off!",
+     "en": "Free, Pro and Private Servers arrive in Bento Off!"
+    },
+    "isi": {
+     "id": "Free Server tanpa timer dan vote, semua item yang sudah ada bebas dipakai. Pro Server untuk pemilik 300 Stars ke atas: 1.5x Coins, tetapi Stars hilang jika tidak vote setiap bento. Private Server khusus teman undangan.",
+     "en": "Free Server has no timer or votes, and every item that's out is free to use. Pro Server needs 300 Stars or more: 1.5x Coins, but you lose Stars if you don't vote on every bento. Private Server is for invited friends."
+    }
+   },
+   {
+    "id": "1587409877004526301",
+    "waktu": "2026-12-29T10:00:07.327Z",
+    "url": "https://www.roblox.com/events/746136853775778383",
+    "jenis": "update",
+    "judul": {
+     "id": "Custom Tables hadir bersama 12 Themes baru",
+     "en": "Custom Tables arrive with 12 new Themes"
+    },
+    "isi": {
+     "id": "Meja pilihanmu terlihat semua pemain saat bento milikmu di-vote, termasuk 4 meja yang bisa didapat dengan Coins serta 2 royal tables dan box baru untuk VIP. Ada juga 8 item gratis baru.",
+     "en": "Everyone sees your chosen table when your bento is up for voting, with 4 tables you can get with Coins and 2 royal tables and new boxes for VIP. There are also 8 new free items."
+    }
+   },
+   {
+    "id": "1586337989687320108",
+    "waktu": "2026-12-26T11:00:49.476Z",
+    "url": "https://www.roblox.com/events/3601606260788691594",
+    "jenis": "event",
+    "sampai": "2027-01-02",
+    "selesai": "2027-01-02T11:00:49.476Z",
+    "judul": {
+     "id": "Snow Crystal Week dengan 2 Themes gratis baru",
+     "en": "Snow Crystal Week brings 2 new free Themes"
+    },
+    "isi": {
+     "id": "Themes Ice Palace dan Fireworks Night gratis untuk semua, sementara Snow Crystal Bundle (game pass) tersedia terbatas dengan 8 item eksklusif. Christmas Season Card masih berjalan dengan hadiah gratis dari bermain.",
+     "en": "The Ice Palace and Fireworks Night Themes are free for everyone, while the limited Snow Crystal Bundle (game pass) has 8 exclusive pieces. The Christmas Season Card is still on, with free rewards for playing."
     }
    }
   ],
@@ -17081,7 +17127,10 @@
   "1587908594890711194": "91e8b5515a69",
   "1587909283083854047": "370a14b73559",
   "1587923308610088031": "ad052987bb6b",
-  "1587924636606144675": "b40fe6a5cf0d"
+  "1587924636606144675": "b40fe6a5cf0d",
+  "1587847921444249002": "b39e2112fe22",
+  "1587409877004526301": "6995e4b523e4",
+  "1586337989687320108": "8ca594f226bf"
  },
  "grupPada": [
   "2026-12-30T10:07:10.068Z",
