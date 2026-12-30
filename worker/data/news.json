@@ -1,10 +1,26 @@
 {
-  "updatedAt": "2026-12-30T09:01:36.342Z",
+  "updatedAt": "2026-12-30T10:01:41.733Z",
   "counts": {
     "active": 104,
     "archived": 200
   },
   "articles": [
+    {
+      "game": "gi",
+      "gameName": "Genshin Impact",
+      "title": {
+        "en": "Cutscene Animation: \"To a Dawn Unstained\" | Genshin Impact",
+        "id": "Adegan Animasi \"Menuju Fajar Tanpa Cela\" | Genshin Impact"
+      },
+      "excerpt": {
+        "en": "At the cost of all she had, the Tsaritsa brought the Hallowing to a frozen standstill, if only for a moment. And with the scattering snowflakes went her grief, a grief named love.",
+        "id": "Dengan mengorbankan seluruh dirinya, Tsaritsa berhasil membekukan Penyucian Tanah untuk sementara. Bersama bunga edelweiss yang beterbangan, duka yang bernama cinta pun turut tersa"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/29/3036f3d93f5fd94f39698f223af23d97_7619309735419737602.jpg",
+      "url": "https://www.hoyolab.com/article/47991534",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-30T10:00:07.000Z"
+    },
     {
       "game": "gi",
       "gameName": "Genshin Impact",
@@ -932,22 +948,6 @@
       "url": "https://www.hoyolab.com/article/47884935",
       "source": "HoYoLAB",
       "publishedAt": "2026-12-20T11:00:01.000Z"
-    },
-    {
-      "game": "gi",
-      "gameName": "Genshin Impact",
-      "title": {
-        "en": "\"Winter Nears Its End\" Web Event-Exclusive Wallpapers Now Available",
-        "id": "Wallpaper Eksklusif Event Web \"Musim Dingin Akan Berlalu\" Sudah Hadir!"
-      },
-      "excerpt": {
-        "en": "Click to save the wallpaper~ Take part in the event to obtain Primogems >>",
-        "id": "Traveler bisa mengunduh wallpaper-nya~ Ikuti event-nya dan dapatkan Primogem >>"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/18/0/6351361b5d47b78c6a2d944843fa54d8_5682304869103933689.webp",
-      "url": "https://www.hoyolab.com/article/47882741",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-20T07:00:03.000Z"
     },
     {
       "game": "hsr",
