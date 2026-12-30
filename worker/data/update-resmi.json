@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T14:07:07.316Z",
+ "updatedAt": "2026-12-30T14:11:50.400Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -1827,6 +1827,36 @@
    }
   ],
   "blade-odyssey": [
+   {
+    "id": "1587834244644868228",
+    "waktu": "2026-12-30T14:03:55.087Z",
+    "url": "https://discord.com/channels/1526292902312022036/1526292903364657220/1587833618141806663",
+    "jenis": "update",
+    "judul": {
+     "id": "HOTFIX 6.5",
+     "en": "HOTFIX 6.5"
+    },
+    "isi": {
+     "id": "Soul Fruit kini bisa dibeli di Charlotte's Shop setelah Charlotte's Tea Party selesai, dan fury bar Dragon Fruit bertahan lebih lama.",
+     "en": "The Soul Fruit can now be bought at Charlotte's Shop after finishing Charlotte's Tea Party, and the Dragon Fruit fury bar lasts longer."
+    },
+    "rincian": {
+     "id": [
+      "Charlotte's Shop: selesaikan Charlotte's Tea Party, lalu bicara lagi dengan Charlotte untuk membeli Soul Fruit seharga 6.000.000 Gold, bisa berkali-kali",
+      "Dragon Fruit: fury bar bertahan 1.5x lebih lama di dragon form",
+      "Saber Mask: kill kini benar-benar mengurangi cooldown 1 detik",
+      "Sky Island: collision tak terlihat di sekitar roots, vines, ruins, dan rocks dihapus",
+      "Server: tidak di-restart. Untuk mencoba sekarang, masuk ke server baru"
+     ],
+     "en": [
+      "Charlotte's Shop: finish Charlotte's Tea Party, then talk to Charlotte again to buy the Soul Fruit for 6,000,000 Gold, as many times as you want",
+      "Dragon Fruit: the fury bar now lasts 1.5x longer in dragon form",
+      "Saber Mask: kills now correctly take 1 second off your cooldowns",
+      "Sky Island: removed invisible collisions around the roots, vines, ruins and rocks",
+      "Servers: not restarted. To try the changes now, join a new server"
+     ]
+    }
+   },
    {
     "id": "1586210911947853845",
     "waktu": "2026-12-25T23:47:55.745Z",
@@ -16652,7 +16682,9 @@
   "1587829635427606651": "5cf6f036880b",
   "1587832827964142603": "44beef61e859",
   "1587832856133168671": "f04a0a4c19c9",
-  "1587831733045305407": "3d5960df85d7"
+  "1587831733045305407": "3d5960df85d7",
+  "1587834244644868228": "c23ce520ddb8",
+  "1587834176185565307": "3f556939a698"
  },
  "grupPada": [
   "2026-12-30T10:07:10.068Z",
