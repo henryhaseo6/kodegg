@@ -131,6 +131,28 @@
    "asal": "catatan:endfield/sketsa-pusaka-1200"
   }
  },
+ "afka": {
+  "panduan": {
+   "src": "/assets/atas/afka-panduan.webp",
+   "besar": "/assets/atas/afka-panduan-1200.webp",
+   "lebar": 768,
+   "tinggi": 432,
+   "posisi": 0
+  },
+  "karakter": {
+   "src": "/assets/atas/afka-karakter.webp",
+   "besar": "/assets/atas/afka-karakter-1200.webp",
+   "lebar": 768,
+   "tinggi": 432,
+   "posisi": 0
+  },
+  "lewati": [
+   "/assets/catatan/afk-arena/singnis.webp"
+  ],
+  "posisi": {
+   "/assets/catatan/afk-arena/selene.webp": 10
+  }
+ },
  "e7": {
   "karakter": {
    "src": "/assets/catatan/epic-seven/politis.webp",
