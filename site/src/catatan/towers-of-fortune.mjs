@@ -4,7 +4,10 @@
 //
 // Mace diubah dua kali: nerf-nya dibatalkan di 2.1, lalu diubah lagi di 2.2. Yang ditulis di tabel cuma keadaan 2.2.
 // Catatan lengkap Update 4 belum terbit ("Update log soon"), jadi isinya dari pengumuman dan deskripsi event resminya.
+// 30 Des 2026: ditambah channel pertanyaan dan obrolan (ekspor 29 Des) untuk tiga halaman topik di towers-fortune-topik.mjs.
+// Akhir season pass dihitung dari screenshot 1 Des 04.08 UTC ("Season ends in 30d 19h").
 // Sengaja TIDAK ditulis: harga Robux, giveaway, turnamen berhadiah, dan urusan moderator. Tak ada yang diuji di dalam game.
+import { topik } from "./towers-fortune-topik.mjs";
 const t = (id, en) => ({ id, en });
 /** [badge, syarat ID, syarat EN, pemain]. API badge resmi Roblox, 21 Des 2026. */
 const BADGE = [
@@ -23,14 +26,17 @@ export default {
       "Every Towers of Fortune update since November 2026: Spear and Lumberjack, Ranked, Trident and Skin Packs, with the codes.",
     ),
     panduan: t(
-      "Isi class Trident, Mace, dan Engineer, cara kerja Ranked, syarat tiap cape, dan tombol yang berguna.",
-      "What the Trident, Mace and Engineer classes do, how Ranked works, how to get each cape, and handy controls.",
+      "Class terbaik, cara pakai Mace dan wind charge, SR untuk tiap rank di Ranked, dan syarat tiap cape.",
+      "The best classes, how to use the Mace and wind charges, how much SR each rank needs, and how to get each cape.",
     ),
   },
-  diperbarui: "2026-12-21T15:14:00Z",
+  diperbarui: "2026-12-30T11:23:00Z",
+  revisi: [
+    { waktu: "2026-12-30T11:23:00Z", di: ["panduan"], id: "Tiga halaman topik baru membahas class terbaik, cara memakai Mace, wind charge, Trident, dan Spear, serta SR untuk tiap rank di Ranked.", en: "Three new topic pages cover the best classes, how to use the Mace, wind charges, Trident and Spear, and how much SR each Ranked rank needs." },
+  ],
   ringkas: t(
-    "Towers of Fortune adalah game bertahan hidup di Roblox dari 900 Pixels. Tiap pemain mulai di tiangnya sendiri, mendapat item acak tiap beberapa detik, lalu saling menjatuhkan sampai tersisa satu. Gamenya dibuat 25 Oktober 2026 dan sudah dikunjungi lebih dari 35 juta kali. Kodenya memberi coins, Lucky Spins, atau Class Spins.",
-    "Towers of Fortune is a Roblox survival game by 900 Pixels. Everyone starts on their own pillar, gets a random item every few seconds, and fights until one player is left. The game was created on 25 October 2026 and has passed 35 million visits. Its codes give coins, Lucky Spins or Class Spins.",
+    "Towers of Fortune adalah game bertahan hidup di Roblox dari 900 Pixels. Tiap pemain mulai di tiangnya sendiri, mendapat item acak tiap beberapa detik, lalu saling menjatuhkan sampai tersisa satu. Gamenya dibuat 25 Oktober 2026 dan sudah dikunjungi lebih dari 40 juta kali. Kodenya memberi coins, Lucky Spins, atau Class Spins.",
+    "Towers of Fortune is a Roblox survival game by 900 Pixels. Everyone starts on their own pillar, gets a random item every few seconds, and fights until one player is left. The game was created on 25 October 2026 and has passed 40 million visits. Its codes give coins, Lucky Spins or Class Spins.",
   ),
   mendatang: [
     {
@@ -47,14 +53,33 @@ export default {
     "RANKED dan UPDATE3 habis 13 Desember pagi WIB, dan FIXES1 habis 1 Desember, sesuai batas waktu dari developer. MACENERF, Shutdown1, dan Shutdown2 beredar di situs lain, tapi tidak tercantum di channel kode resminya.",
     "RANKED and UPDATE3 ran out on 12 December and FIXES1 on 1 December, as the developer announced. MACENERF, Shutdown1 and Shutdown2 appear on other sites but are not listed in the official codes channel.",
   ),
+  // Halaman topik di /panduan/<slug>/ (towers-fortune-topik.mjs).
+  kelas: {
+    topik: true,
+    judul: t("Panduan per topik", "Guides by topic"),
+    ket: t("Class, senjata, dan Ranked, masing-masing dengan gambar.", "Classes, weapons and Ranked, each with pictures."),
+  },
   angka: [
+    ...topik,
+    {
+      judul: t("Jawaban cepat", "Quick answers"),
+      ket: t("Yang paling sering ditanyakan di Discord resminya.", "The most common questions on the official Discord."),
+      baris: [
+        { nama: t("Class terbaik apa?", "What is the best class?"), id: "Engineer untuk bertahan, Mace Wielder untuk menyerang. Itu dua class yang paling sering disebut pemain.", en: "Engineer for defence, Mace Wielder for attack. Those are the two that players name most.", kelas: "best-classes" },
+        { nama: t("Bagaimana cara memakai wind charge?", "How do I use wind charges?"), id: "Lihat ke bawah sedikit ke depan, lari, lalu lompat dan klik kanan bersamaan.", en: "Look down and slightly forward, run, then jump and right click together.", kelas: "weapons-combat" },
+        { nama: t("Bagaimana cara melawan Mace dan Bouncer?", "How do I beat Mace and Bouncer players?"), id: "Pasang block di belakang dan di sekelilingmu begitu ronde mulai, supaya kamu tidak terdorong jatuh.", en: "Place blocks behind and around you as soon as the round starts, so you can't be knocked off.", kelas: "weapons-combat" },
+        { nama: t("Kenapa SR-ku turun padahal juara 2?", "Why did I lose SR in 2nd place?"), id: "Karena potongan High Rank, yang diambil tiap ronde di rank tinggi.", en: "That is the High Rank deduction, which is taken every round at high ranks.", kelas: "ranked" },
+        { nama: t("Di mana win effect?", "Where are win effects?"), id: "Di inventory, di tempat yang sama dengan cape. Kamu mendapatkannya dengan coins atau dari season pass premium.", en: "In your inventory, in the same place as capes. You get them with coins or from the premium season pass." },
+        { nama: t("Apakah ranknya direset?", "Do ranks reset?"), id: "Ya, sebagian. SR kena soft reset di awal tiap season, dan Season 1 berakhir 1 Januari.", en: "Yes, in part. SR gets a soft reset at the start of each season, and Season 1 ends on 1 January.", kelas: "ranked" },
+      ],
+    },
     {
       judul: t("Class yang pernah dijelaskan developer", "Classes the developer has explained"),
       ket: t("Dari catatan Update 2.1 sampai 4. Class lain tidak dirinci di sana.", "From the notes of Update 2.1 to 4. Other classes are not detailed there."),
       baris: [
         { nama: "Trident", id: "Class SECRET. Mulai dengan Trident dan Water Bucket. Lemparannya menyambar target dengan petir dan membakarnya.", en: "A SECRET class. Starts with a Trident and a Water Bucket. Thrown hits strike the target with lightning and set them on fire." },
-        { nama: "Mace Wielder", id: "Mulai dengan 7 wind charge. Mace pecah setelah 3 smash dan tidak membunuh dalam sekali pukul.", en: "Starts with 7 wind charges. The Mace breaks after 3 smashes and does not one shot." },
-        { nama: "Engineer", id: "Punya Super Item Generator: item rare, legendary, atau mythic tiap 2 detik. Generatornya hancur kalau kamu mati.", en: "Has a Super Item Generator: a rare, legendary or mythic item every 2 seconds. Its generators break when you die." },
+        { nama: "Mace Wielder", id: "Mulai dengan 7 wind charge. Mace pecah setelah 3 smash dan tidak membunuh dalam sekali pukul.", en: "Starts with 7 wind charges. The Mace breaks after 3 smashes and does not one shot.", kelas: "weapons-combat" },
+        { nama: "Engineer", id: "Punya Super Item Generator: item rare, legendary, atau mythic tiap 2 detik. Generatornya hancur kalau kamu mati.", en: "Has a Super Item Generator: a rare, legendary or mythic item every 2 seconds. Its generators break when you die.", kelas: "best-classes" },
         { nama: "Bouncer", id: "Menjadi class SECRET sejak Update 2.1.", en: "A SECRET class since Update 2.1." },
         { nama: "Spear", id: "Baru di Update 4, didapat dari spin.", en: "New in Update 4, rolled with spins." },
         { nama: "Lumberjack", id: "Class kapak, juga baru di Update 4.", en: "The axe class, also new in Update 4." },
@@ -65,7 +90,7 @@ export default {
       ket: t("Dari catatan Update 3 dan 3.1, Desember 2026.", "From the notes of Update 3 and 3.1, December 2026."),
       baris: [
         { nama: t("Melempar", "Throwing"), id: "Tahan untuk mengisi tenaga, lalu lepas.", en: "Hold to charge, then let go." },
-        { nama: "Riptide", id: "Lempar di dalam air untuk melontarkan dirimu terbang.", en: "Throw it in water to send yourself flying." },
+        { nama: "Riptide", id: "Lempar di dalam air untuk melontarkan dirimu terbang.", en: "Throw it in water to send yourself flying.", kelas: "weapons-combat" },
         { nama: t("Isi ulang ember", "Bucket refill"), id: "Tiap kill dengan Trident mengisi lagi Bucket yang kosong.", en: "Every Trident kill refills any available Bucket." },
         { nama: t("Tanpa class-nya", "Without the class"), id: "Trident juga bisa keluar sebagai item Mythic di tengah ronde.", en: "The Trident can also drop as a Mythic item during a round." },
       ],
@@ -75,7 +100,7 @@ export default {
       ket: t("Dari catatan Update 3 dan 3.1, serta pengumuman 14 Desember.", "From the notes of Update 3 and 3.1, plus the 14 December post."),
       baris: [
         { nama: "Mode", id: "Solos, Duos, dan Trios. Teman bisa diundang langsung dari lobby Ranked.", en: "Solos, Duos and Trios. You can invite friends straight from the Ranked lobby." },
-        { nama: "SR", id: "Poin yang menaikkan rank-mu. Turun sebagian di awal tiap season.", en: "The points that raise your rank. They soft reset at the start of each season." },
+        { nama: "SR", id: "Poin yang menaikkan rank-mu. Turun sebagian di awal tiap season.", en: "The points that raise your rank. They soft reset at the start of each season.", kelas: "ranked" },
         { nama: t("Lawan", "Matchmaking"), id: "Duos dan Trios baru mulai kalau timnya penuh, dan lawannya lebih dekat dengan rank-mu.", en: "Duos and Trios only start with full teams, against players closer to your rank." },
         { nama: "Ping", id: "Z, klik tengah mouse, D-pad atas, atau tombol PING di HP.", en: "Z, middle mouse, D-pad up, or the PING button on mobile." },
         { nama: "Top 100", id: "100 pemain teratas mendapat tanda rank di atas kepala dan di chat.", en: "The top 100 players get a rank tag over their head and in chat." },
@@ -113,8 +138,17 @@ export default {
   ],
   lain: [
     {
-      id: ["Apakah Towers of Fortune akan dihapus?", "Pertengahan Desember 2026 developer mengabarkan ada permintaan penurunan dari Mojang, pembuat Minecraft, karena combat-nya mirip. Tiga hari kemudian ia menulis bahwa menurutnya game ini tidak akan diturunkan dan update jalan seperti biasa. Per 21 Desember gamenya masih bisa dimainkan. Kalau nanti turun, ia berencana membuat versi yang tidak terlalu mirip."],
-      en: ["Is Towers of Fortune being taken down?", "On 15 December 2026 the developer said they had received a takedown request from Mojang, the makers of Minecraft, over the similar combat. Three days later they wrote that they do not think the game will be taken down and that updates continue as usual. As of 21 December it is still playable. If it does go, they plan to make a version that is less alike."],
+      id: ["Apakah Towers of Fortune akan dihapus?", "Pertengahan Desember 2026 developer mengabarkan ada permintaan penurunan dari Mojang, pembuat Minecraft, karena combat-nya mirip. Tiga hari kemudian ia menulis bahwa menurutnya game ini tidak akan diturunkan dan update jalan seperti biasa. Per 30 Desember gamenya masih bisa dimainkan. Kalau nanti turun, ia berencana membuat versi yang tidak terlalu mirip."],
+      en: ["Is Towers of Fortune being taken down?", "On 15 December 2026 the developer said they had received a takedown request from Mojang, the makers of Minecraft, over the similar combat. Three days later they wrote that they do not think the game will be taken down and that updates continue as usual. As of 30 December it is still playable. If it does go, they plan to make a version that is less alike."],
+    },
+    {
+      soal: "update",
+      id: ["Kapan update berikutnya?", "Pada 28 Desember developer menulis ingin merilis update hari Sabtu, 2 Januari 2027, tapi belum punya ide dan meminta saran pemain. Belum ada tanggal pasti, dan catatan lengkap Update 4 juga belum terbit."],
+      en: ["When is the next update?", "On 28 December the developer said they want to release an update on Saturday, 2 January 2027, but had no ideas yet and asked players for suggestions. There is no firm date, and the full Update 4 notes are still missing too."],
+    },
+    {
+      id: ["Season pass berakhir bersama tahun 2026", "Season 1 bernama Sky Brawl dan punya 100 hadiah, dengan jalur gratis dan premium. Menurut hitung mundur di dalam game, season ini berakhir sekitar 1 Januari pukul 07.00 WIB, jadi klaim hadiahmu sebelum itu. Premium hanya berlaku untuk 1 season, menurut seorang pemain."],
+      en: ["The season pass ends with 2026", "Season 1 is called Sky Brawl and has 100 rewards, on a free and a premium track. According to the in-game countdown it ends around 1 January at 00:00 UTC, so claim your rewards before then. A premium pass only covers 1 season, according to one player."],
     },
     {
       id: ["Kapan update biasanya keluar?", "Dua update besar terakhir keluar hari Sabtu pukul 17.00 EST, atau Minggu 05.00 WIB. Developer sering membagikan spin gratis di dalam game sekitar jam itu, dan kode barunya diumumkan bersamaan."],

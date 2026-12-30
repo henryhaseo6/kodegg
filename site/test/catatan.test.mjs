@@ -1031,6 +1031,26 @@ test("Anime Crusaders X: lima halaman topik, tautannya ada, gambarnya pas, angka
   for (const b of baris) for (const l of [b.butir, b.langkah]) { assert.equal(l?.id.length, l?.en.length); (l?.id ?? []).forEach((x, i) => assert.equal(n(x), n(l.en[i]), x)); }
 });
 
+test("Towers of Fortune: tiga halaman topik, tautannya ada, gambarnya pas, angkanya sama di dua bahasa", async () => {
+  const c = catatanGame("towers-of-fortune"), topik = c.angka.filter((a) => a.soal === "kelas"), slug = topik.map((a) => a.kelas.slug);
+  const { gambarTopik, RANK } = await import("../src/catatan/towers-fortune-topik.mjs"), sharp = (await import("sharp")).default;
+  assert.deepEqual(slug, ["best-classes", "weapons-combat", "ranked"]);
+  for (const a of topik) assert.ok(a.baris.length >= 10, a.kelas.slug);
+  for (const b of c.angka.flatMap((a) => a.baris)) { const n = (s) => (s.match(/\d[\d.,]*\d|\d/g) ?? []).map((x) => x.replace(/[.,]/g, "")).sort().join(" "); assert.equal(n(b.id), n(b.en), b.nama.en ?? b.nama); }
+  const baris = c.angka.flatMap((a) => a.baris), foto = baris.flatMap((b) => b.foto ?? []);
+  for (const b of baris) if (b.kelas) assert.ok(slug.includes(b.kelas), b.nama.en ?? b.nama);
+  assert.deepEqual([...new Set(foto.map((f) => f.src.split("/").at(-1).slice(0, -5)))].sort(), [...gambarTopik].sort());
+  const ukuran = async (src) => { const m = await sharp(new URL(`../public${src}`, import.meta.url).pathname).metadata(); return [m.width, m.height]; };
+  for (const f of foto) assert.deepEqual(await ukuran(f.src), [f.lebar, f.tinggi], f.src);
+  for (const a of topik) { assert.deepEqual(await ukuran(a.kelas.utama.src), [768, 432]); assert.deepEqual(await ukuran(a.kelas.gambar), [480, 270]); }
+  const n = (s) => (s.match(/\d[\d.,]*\d|\d/g) ?? []).map((x) => x.replace(/[.,]/g, "")).sort().join(" ");
+  // 100 SR per tingkat: 873 dan 763 = Gold, 1186 = Platinum 3, 1930 dan 1958 = Grandmaster 2, 2023 = Grandmaster 3 (layar game dan laporan pemain).
+  const rank = (sr) => { const x = RANK.findLast((q) => sr >= q.dari); return `${x.nama} ${Math.min(3, Math.floor((sr - x.dari) / 100) + 1)}`; };
+  assert.deepEqual([763, 873, 1186, 1930, 1958, 2023].map(rank), ["Gold 2", "Gold 3", "Platinum 3", "Grandmaster 2", "Grandmaster 2", "Grandmaster 3"]);
+  for (const f of foto) assert.equal(n(f.id), n(f.en), f.en);
+  for (const b of baris) for (const l of [b.butir, b.langkah]) { assert.equal(l?.id.length, l?.en.length); (l?.id ?? []).forEach((x, i) => assert.equal(n(x), n(l.en[i]), x)); }
+});
+
 test("Fish for Secret Animals: tiga halaman topik, tautannya ada, gambarnya pas, angkanya sama di dua bahasa", async () => {
   const c = catatanGame("fish-for-secret-animals"), topik = c.angka.filter((a) => a.soal === "kelas"), slug = topik.map((a) => a.kelas.slug);
   const { gambarTopik } = await import("../src/catatan/fish-secret-topik.mjs"), sharp = (await import("sharp")).default;
