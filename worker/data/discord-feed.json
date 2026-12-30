@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T19:01:14.006Z",
+ "updatedAt": "2026-12-30T20:01:15.495Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -34,7 +34,7 @@
   "1583710403215630387": "1587794883517620307",
   "1583839939781599292": "1587168995088539821",
   "1584088213268594859": "1587837271350972599",
-  "1584114733475438642": "1587896334105706591",
+  "1584114733475438642": "1587909283083854047",
   "1584467313623699549": "1587613884053725439",
   "1584487925129805874": "1587810788310130691",
   "1584636479571886150": "1587845073050140835",
@@ -1842,39 +1842,6 @@
    ],
    "cuplikan": "`WINTERGIFTNTE` - <:Annulith:1496424845146193950> x30, <:SeniorHunterGuide:1496425899321589811> x3, <:Fons:1499352073073070200> x50000 Available until <t:1801411140:f> -# How to Redeem: > In-game Menu (ESC) -> (...) -> Redeem Code -# @Gift Code",
    "ai": true
-  },
-  {
-   "id": "1585628264234360934",
-   "waktu": "2026-12-24T12:00:03.644Z",
-   "game": "wuwa",
-   "platform": "mobile",
-   "server": "Wuthering Waves Official",
-   "url": "https://discord.com/channels/963760374543450182/966212301747261452/1585628121216983184",
-   "channelAsal": "Wuthering Waves Official #server-updates",
-   "kode": [],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "**🤠 Buffalo Rock Alliance | Better Together!** Goldrunners, Round 1 is in full swing! Whether you're exploring the New Fed on your own or with an old friend, take on bounties to earn Bounty Points and help unlock exciting community prizes, including Nintendo Switch 2 and PlaySta",
-   "ai": true
-  },
-  {
-   "id": "1585628538911072357",
-   "waktu": "2026-12-24T12:01:43.230000+00:00",
-   "jenis": "follow",
-   "game": "evade",
-   "platform": "roblox",
-   "server": "Evade #announcements",
-   "kandidat": []
-  },
-  {
-   "id": "1585628562348711994",
-   "waktu": "2026-12-24T12:01:48.818000+00:00",
-   "jenis": "follow",
-   "game": "evade",
-   "platform": "roblox",
-   "server": "Evade #news",
-   "kandidat": []
   },
   {
    "id": "1585628652253614188",
@@ -20787,6 +20754,51 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "ban appeals from the past 48 hours have been buggy aswell, if someone you know sent an appeal in that timeframe and they never got a response at all, that is likely the reason and they will have to submit another one.",
+   "ai": true
+  },
+  {
+   "id": "1587908514565857322",
+   "waktu": "2026-12-30T19:01:11.189Z",
+   "game": "steal-an-anime-pack",
+   "platform": "roblox",
+   "server": "Steal an Anime Pack",
+   "url": "https://discord.com/channels/1563463451089571970/1563855255832367184/1587908428175646914",
+   "channelAsal": null,
+   "kode": [],
+   "dihapus": true,
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": ""
+  },
+  {
+   "id": "1587908594890711194",
+   "waktu": "2026-12-30T18:59:01.938Z",
+   "game": "roll-for-cars",
+   "platform": "roblox",
+   "server": "Roll for Cars",
+   "url": "https://discord.com/channels/1561382357146144938/1561382360916688908/1587907886057525258",
+   "channelAsal": "Roll for Cars #announcements",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "🚀 ***UPDATE 2.9.5 | Community Requests & QoL*** 📅 **Release Date** — <t:1798993800:F> ⏳ **Coming <t:1798993800:R>** - **Celestial Auto-Merge** – You can now automatically merge your cars into Celestial! - **New Filters** – Filter your collection by Family, Rarity and Mutation i",
+   "ai": true
+  },
+  {
+   "id": "1587909283083854047",
+   "waktu": "2026-12-30T19:01:11.189Z",
+   "game": "steal-an-anime-pack",
+   "platform": "roblox",
+   "server": "Steal an Anime Pack",
+   "url": "https://discord.com/channels/1563463451089571970/1563855255832367184/1587908428175646914",
+   "channelAsal": null,
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "||@everyone|| ## 🌐 Unit Stats Website is officially live! > Every important stat for 230+ units, all in one place. 🔎 **Search & filter:** rarity, DMG, HP, income and abilities ⚔️ **Compare:** see which unit is better 🧮 **Calculator:** weight, traits, mutations and more *If u l",
    "ai": true
   }
  ]

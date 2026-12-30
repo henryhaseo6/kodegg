@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T19:11:51.012Z",
+ "updatedAt": "2026-12-30T20:06:57.243Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -7042,6 +7042,22 @@
    }
   ],
   "make-soaps": [
+   {
+    "id": "1587923308610088031",
+    "waktu": "2026-12-30T20:00:18.961Z",
+    "url": "https://www.roblox.com/events/7846757918641881873",
+    "jenis": "event",
+    "sampai": "2027-01-04",
+    "selesai": "2027-01-04T20:00:18.961Z",
+    "judul": {
+     "id": "Persinggahan terakhir pedagang Frost Fair",
+     "en": "Frost Fair merchants make one last stop"
+    },
+    "isi": {
+     "id": "Gerobak pedagang ada di dekat jembatan mulai 30 Desember pukul 12:00 PM Pacific sampai 4 Januari pukul 12:00 PM Pacific. Snowflakes yang belum dipakai akan hilang saat Frost Fair berakhir.",
+     "en": "The merchants' wagon is by the bridge from 30 December at 12:00 PM Pacific until 4 January at 12:00 PM Pacific. Any unspent Snowflakes will disappear when the Frost Fair ends."
+    }
+   },
    {
     "id": "1584048099289004771",
     "waktu": "2026-12-20T03:21:37.061Z",
@@ -15254,6 +15270,29 @@
  },
  "kodeNyasar": [
   {
+   "id": "1585854819171425737",
+   "waktu": "2026-12-25T03:00:52.648Z",
+   "game": "heist",
+   "platform": "roblox",
+   "server": "CAT HEIST [Horror] [BETA] (grup Roblox)",
+   "url": "https://www.roblox.com/communities/35048455/x#!/announcements/4762b356-0741-4bfa-9ed5-6a0af850b80b",
+   "situs": true,
+   "grup": true,
+   "cuplikan": "CHRISTMAS CODE DROP 🎄 Merry Christmas, everyone!! 🎄🎅 I want to sincerely thank everyone who has been playing and showing so much love for the game. Being able to share CAT HEIST with all of you this Christmas means so much to me, and it's truly a special and unforgettable moment. I've prepared tw",
+   "kode": [],
+   "kandidat": [],
+   "ragu": [
+    {
+     "code": "CHRISTMASCANS",
+     "alasan": "tertulis di pengumuman grup Roblox resmi developernya, belum ada di daftar kode kita"
+    },
+    {
+     "code": "XMASLIVE",
+     "alasan": "tertulis di pengumuman grup Roblox resmi developernya, belum ada di daftar kode kita"
+    }
+   ]
+  },
+  {
    "id": "1586366775288082459",
    "waktu": "2026-12-26T12:55:12.498Z",
    "game": "restaurant-tycoon-2",
@@ -15274,16 +15313,12 @@
   }
  ],
  "dibaca": {
-  "1584661931066098415": "b867309170c4",
-  "1584661880042027773": "907ba4280a83",
-  "1584660892195229811": "6dd0f7311c57",
   "1584707145315550000": "950fc8bd6bdb",
   "1584707965661741172": "72a94ed8fc0d",
   "1584722271296140692": "5eedc61e5356",
   "1584732213998657608": "fcb0917b7bc6",
   "1584737397307055150": "bbb04999648b",
   "1584740936574050340": "6c3ebbaa33e0",
-  "1584655484122933067": "b12501ecf1f0",
   "1584755529052594246": "981d711e3a10",
   "1584755527747895308": "fd3cd095d796",
   "1584768686969847870": "4683796e7cac",
@@ -15655,7 +15690,6 @@
   "1585622669364039747": "76eceef9ab4b",
   "1585625650167943259": "8e1539f9febf",
   "1585628264234360934": "14718dae722d",
-  "1584661908693952581": "df1df78150e6",
   "1585628113798073233": "85dd9fac02e4",
   "1585620648183893168": "02ce245a7dc3",
   "1585633210539442210": "1c37baa5c8f9",
@@ -17045,7 +17079,8 @@
   "1587893082463219203": "5bfc613f3491",
   "1587908299973148975": "8e9231c7d785",
   "1587908594890711194": "91e8b5515a69",
-  "1587909283083854047": "370a14b73559"
+  "1587909283083854047": "370a14b73559",
+  "1587923308610088031": "ad052987bb6b"
  },
  "grupPada": [
   "2026-12-30T10:07:10.068Z",

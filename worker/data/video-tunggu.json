@@ -1,452 +1,102 @@
 {
  "v": 1,
  "game": {
-  "roblox:dont-get-kicked": {
-   "nama": "Don't Get Kicked",
-   "slug": "dont-get-kicked",
-   "pemain": 47748,
+  "roblox:supernations": {
+   "nama": "SuperNations",
+   "slug": "supernations",
+   "pemain": 2261,
    "jenis": "baru",
-   "sejak": "2026-12-30T19:07:16.010Z",
+   "sejak": "2026-12-30T20:07:16.240Z",
    "kode": [
     {
-     "code": "KICKME",
-     "reward": "125 Cash",
+     "code": "AXIOM",
+     "reward": "Gene Pick rerolls x5",
      "baru": true,
-     "s": "9d8e78b8b9",
+     "s": "307b24c854",
      "bukti": {
       "sumber": [
        "RoCodes.gg"
       ],
-      "hadiahSumber": "125 Cash",
+      "hadiahSumber": "Gene Pick rerolls x5",
       "resmi": []
      }
     },
     {
-     "code": "WELCOME",
-     "reward": "75 Cash",
-     "resmi": true,
-     "s": "bc30db0a51",
+     "code": "WATER",
+     "reward": "+10 Gene Rerolls",
+     "s": "4bf1ca07e6",
      "bukti": {
       "sumber": [
        "RoCodes.gg"
       ],
-      "hadiahSumber": "75 Cash",
-      "resmi": [
-       {
-        "asal": "deskripsi game di Roblox",
-        "teks": "…hrow paper planes, order a pizza or let a chicken loose\n👀 Stop when the teacher turns around\n🔥 Earn chaos and turn it into money\n😈 Unlock 30+ pranks\n🏆 Climb the MOST WANTED leaderboard\n\nSit closer to the teacher for more chaos... if you dare!\n\n🎁 Use code WELCOME for free money!"
-       }
-      ]
-     }
-    },
-    {
-     "code": "CHRISTMAS",
-     "reward": "$300",
-     "resmi": true,
-     "s": "d19fe60084",
-     "putusan": "ok"
-    }
-   ],
-   "titip": [
-    {
-     "code": "KICKME",
-     "reward": "125 Cash",
-     "date": "2026-12-30T18:24:46.563Z",
-     "firstSeenAt": "2026-12-30T19:01:52.360Z",
-     "bulk": true
-    }
-   ]
-  },
-  "roblox:heist": {
-   "nama": "Heist",
-   "slug": "heist",
-   "pemain": 9208,
-   "jenis": "baru",
-   "sejak": "2026-12-30T19:07:16.010Z",
-   "kode": [
-    {
-     "code": "THX1800",
-     "reward": null,
-     "baru": true,
-     "s": "30347e02f3",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "resmi": []
-     }
-    },
-    {
-     "code": "TY1700",
-     "reward": null,
-     "s": "751fe9ebcc",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "resmi": []
-     }
-    },
-    {
-     "code": "THX1600",
-     "reward": null,
-     "s": "6afd2f2209",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "resmi": []
-     }
-    },
-    {
-     "code": "HEIST1500",
-     "reward": null,
-     "s": "c175a76daf",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "resmi": []
-     }
-    },
-    {
-     "code": "THANKU1400",
-     "reward": null,
-     "s": "76e9e58ac5",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "resmi": []
-     }
-    },
-    {
-     "code": "THX1300",
-     "reward": "Likely rewards: 20,000 Cash",
-     "s": "ad36218105",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "Likely rewards: 20,000 Cash",
-      "resmi": []
-     }
-    },
-    {
-     "code": "HEIST1200",
-     "reward": "Likely rewards: 20,000 Cash",
-     "s": "467d371997",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "Likely rewards: 20,000 Cash",
-      "resmi": []
-     }
-    },
-    {
-     "code": "1100LIKES",
-     "reward": "Likely rewards: 13,000 Cash and 1 Bank Boost",
-     "s": "f2fdd18dd1",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "Likely rewards: 13,000 Cash and 1 Bank Boost",
-      "resmi": []
-     }
-    },
-    {
-     "code": "6STARS",
-     "reward": "Likely rewards: 16,666 Cash",
-     "s": "85d5cad52b",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "Likely rewards: 16,666 Cash",
-      "resmi": []
-     }
-    },
-    {
-     "code": "900LIKES",
-     "reward": "Likely rewards: 30,000 Cash",
-     "s": "92e462280b",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "Likely rewards: 30,000 Cash",
+      "hadiahSumber": "+10 Gene Rerolls",
       "resmi": []
      }
     }
    ],
    "titip": [
     {
-     "code": "THX1800",
-     "reward": "",
-     "denSejak": "2026-12-29T18:15:15.961Z",
-     "firstSeenAt": "2026-12-30T19:01:52.360Z",
-     "bulk": true,
-     "lemah": true,
-     "date": "2026-12-29T18:15:15.961Z"
+     "game": "supernations",
+     "gameName": "SuperNations",
+     "source": "RoCodes.gg",
+     "sources": [
+      "RoCodes.gg"
+     ],
+     "sourceUrls": {
+      "RoCodes.gg": "https://rocodes.gg/codes/supernations"
+     },
+     "code": "AXIOM",
+     "reward": "Gene Pick rerolls x5",
+     "date": "2026-12-30T19:09:51.418Z",
+     "endsAt": null,
+     "verified": false,
+     "firstSeenAt": "2026-12-30T20:01:56.711Z",
+     "fetchedAt": "2026-12-30T20:01:56.711Z"
     }
    ]
   },
-  "roblox:build-a-pet-factory": {
-   "nama": "Build A Pet Factory",
-   "slug": "build-a-pet-factory",
-   "pemain": 636,
-   "jenis": "baru",
-   "sejak": "2026-12-30T18:36:24.376Z",
-   "kode": [
-    {
-     "code": "dwk46",
-     "reward": "+167 Lucky Block",
-     "baru": true,
-     "s": "d0c630dc7b",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg"
-      ],
-      "hadiahSumber": "+167 Lucky Block",
-      "resmi": []
-     }
-    },
-    {
-     "code": "xtv93",
-     "reward": "+167 Lucky Block",
-     "baru": true,
-     "s": "f2ce304403",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg"
-      ],
-      "hadiahSumber": "+167 Lucky Block",
-      "resmi": []
-     }
-    },
-    {
-     "code": "hmj05",
-     "reward": "+167 Lucky Block",
-     "baru": true,
-     "s": "e6937c2a0f",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg"
-      ],
-      "hadiahSumber": "+167 Lucky Block",
-      "resmi": []
-     }
-    },
-    {
-     "code": "bnf28",
-     "reward": "+167 Lucky Block",
-     "baru": true,
-     "s": "a042a4172c",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg"
-      ],
-      "hadiahSumber": "+167 Lucky Block",
-      "resmi": []
-     }
-    },
-    {
-     "code": "rqz71",
-     "reward": "+167 Lucky Block",
-     "baru": true,
-     "s": "33b37ac68d",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg"
-      ],
-      "hadiahSumber": "+167 Lucky Block",
-      "resmi": []
-     }
-    },
-    {
-     "code": "50mvisits",
-     "reward": "1 Trophy Lucky Block",
-     "s": "02a9ae6a07",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "1 Trophy Lucky Block",
-      "resmi": []
-     }
-    },
-    {
-     "code": "gkp31",
-     "reward": "1x 67 Lucky Block",
-     "s": "a28b0c1791",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "1x 67 Lucky Block",
-      "resmi": []
-     }
-    },
-    {
-     "code": "qvt83",
-     "reward": "1x 67 Lucky Block",
-     "s": "25181e7321",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "1x 67 Lucky Block",
-      "resmi": []
-     }
-    },
-    {
-     "code": "hzm52",
-     "reward": "1x 67 Lucky Block",
-     "s": "d7af486072",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "1x 67 Lucky Block",
-      "resmi": []
-     }
-    },
-    {
-     "code": "lrw69",
-     "reward": "1x 67 Lucky Block",
-     "s": "639f1f680b",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "1x 67 Lucky Block",
-      "resmi": []
-     }
-    }
-   ],
-   "titip": [
-    {
-     "game": "build-a-pet-factory",
-     "gameName": "Build A Pet Factory",
-     "source": "RoCodes.gg",
-     "sources": [
-      "RoCodes.gg"
-     ],
-     "sourceUrls": {
-      "RoCodes.gg": "https://rocodes.gg/codes/build-a-pet-factory"
-     },
-     "code": "dwk46",
-     "date": "2026-12-30T18:00:08.987Z",
-     "verified": false,
-     "firstSeenAt": "2026-12-30T18:22:34.887Z",
-     "fetchedAt": "2026-12-30T18:22:34.887Z",
-     "reward": "+167 Lucky Block"
-    },
-    {
-     "game": "build-a-pet-factory",
-     "gameName": "Build A Pet Factory",
-     "source": "RoCodes.gg",
-     "sources": [
-      "RoCodes.gg"
-     ],
-     "sourceUrls": {
-      "RoCodes.gg": "https://rocodes.gg/codes/build-a-pet-factory"
-     },
-     "code": "xtv93",
-     "date": "2026-12-30T18:00:08.486Z",
-     "verified": false,
-     "firstSeenAt": "2026-12-30T18:22:34.887Z",
-     "fetchedAt": "2026-12-30T18:22:34.887Z",
-     "reward": "+167 Lucky Block"
-    },
-    {
-     "game": "build-a-pet-factory",
-     "gameName": "Build A Pet Factory",
-     "source": "RoCodes.gg",
-     "sources": [
-      "RoCodes.gg"
-     ],
-     "sourceUrls": {
-      "RoCodes.gg": "https://rocodes.gg/codes/build-a-pet-factory"
-     },
-     "code": "hmj05",
-     "date": "2026-12-30T17:59:57.558Z",
-     "verified": false,
-     "firstSeenAt": "2026-12-30T18:22:34.887Z",
-     "fetchedAt": "2026-12-30T18:22:34.887Z",
-     "reward": "+167 Lucky Block"
-    },
-    {
-     "game": "build-a-pet-factory",
-     "gameName": "Build A Pet Factory",
-     "source": "RoCodes.gg",
-     "sources": [
-      "RoCodes.gg"
-     ],
-     "sourceUrls": {
-      "RoCodes.gg": "https://rocodes.gg/codes/build-a-pet-factory"
-     },
-     "code": "bnf28",
-     "date": "2026-12-30T17:59:43.002Z",
-     "verified": false,
-     "firstSeenAt": "2026-12-30T18:22:34.887Z",
-     "fetchedAt": "2026-12-30T18:22:34.887Z",
-     "reward": "+167 Lucky Block"
-    },
-    {
-     "game": "build-a-pet-factory",
-     "gameName": "Build A Pet Factory",
-     "source": "RoCodes.gg",
-     "sources": [
-      "RoCodes.gg"
-     ],
-     "sourceUrls": {
-      "RoCodes.gg": "https://rocodes.gg/codes/build-a-pet-factory"
-     },
-     "code": "rqz71",
-     "date": "2026-12-30T17:59:32.484Z",
-     "verified": false,
-     "firstSeenAt": "2026-12-30T18:22:34.887Z",
-     "fetchedAt": "2026-12-30T18:22:34.887Z",
-     "reward": "+167 Lucky Block"
-    }
-   ]
-  },
-  "roblox:1-xenomorph-evolution": {
-   "nama": "+1 Xenomorph Evolution",
-   "slug": "1-xenomorph-evolution",
-   "pemain": 13632,
+  "roblox:turn-sand-into-glass": {
+   "nama": "Turn Sand Into GLASS!",
+   "slug": "turn-sand-into-glass",
+   "pemain": 11884,
    "jenis": "susulan",
-   "sejak": "2026-12-30T19:07:16.010Z",
+   "sejak": "2026-12-30T20:07:16.240Z",
    "kode": [
     {
-     "code": "MUTATIONS",
+     "code": "HEAT175",
      "reward": null,
      "resmi": true,
-     "s": "e02d99bd58",
+     "s": "a5bd0c7991",
      "bukti": {
       "sumber": [],
       "resmi": [
        {
         "asal": "deskripsi game di Roblox",
-        "teks": "…rphs!\n\n⚔️ Fight soldiers and defeat powerful bosses!\n       Unlock abilities like Acid Spit and Spin Attack!\n\n🔄 Rebirth for permanent Power boosts!\n      Become the strongest Xenomorph on the server!\n\n👥 Play with friends for a +10% boost per friend!\n\nCodes:\nMUTATIONS\n1000likes\n\n⭐ Favorite and 👍 Like the game to support future updates!"
+        "teks": "⭐ Welcome to Turn Sand Into GLASS! ⭐\n\n🎁 Use code \"HEAT175\" for FREE rewards!\n👍 New code at 250 LIKES\n\n🏖️ A bottle washes up with a note: the Beach Museum wants PERFECT glass\n🔥 Heat a giant sand pile with magnifying glasses, blowtorches and more\n💵 Turn your Heat into Cash with the Cash Machine\n🏗️ Build heat lamp…"
        }
       ]
      }
-    },
+    }
+   ]
+  },
+  "roblox:bento-off": {
+   "nama": "Bento Off!",
+   "slug": "bento-off",
+   "pemain": 7825,
+   "jenis": "susulan",
+   "sejak": "2026-12-30T20:07:16.240Z",
+   "kode": [
     {
-     "code": "1000likes",
-     "reward": null,
+     "code": "BENTO",
+     "reward": "300 Coins + 1 Theme Ticket",
      "resmi": true,
-     "s": "a1ede94692",
+     "s": "48a197dbfb",
      "bukti": {
       "sumber": [],
       "resmi": [
        {
         "asal": "deskripsi game di Roblox",
-        "teks": "…Fight soldiers and defeat powerful bosses!\n       Unlock abilities like Acid Spit and Spin Attack!\n\n🔄 Rebirth for permanent Power boosts!\n      Become the strongest Xenomorph on the server!\n\n👥 Play with friends for a +10% boost per friend!\n\nCodes:\nMUTATIONS\n1000likes\n\n⭐ Favorite and 👍 Like the game to support future updates!"
+        "teks": "Pack the cutest bento in the server, then rate everyone's lunch!\n\n🎁 CODE: BENTO = 300 Coins + 1 Theme Ticket (Shop → Codes)\n🎟️ Use your Theme Ticket to pick the next Theme, or write your own!\n\n🍙 Each round gets one of 50+ Themes: Sleepy Cat, Spooky Lunch, Lunch for a Dinosaur a…"
        }
       ]
      }

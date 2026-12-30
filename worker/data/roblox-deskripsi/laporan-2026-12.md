@@ -8242,3 +8242,11 @@ Kode:
 - BARU · **HEAT175** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
 Catatan AI: 'FREE rewards' bersifat umum sehingga hadiah dikosongkan. '250 LIKES' adalah target like, bukan kode, sehingga tidak diambil.
 
+## 2026-12-30 20:06 UTC — API (claude-haiku-5-5)
+Dibaca 1 deskripsi · 0 kode · 0 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+### type-to-escape · 0 pemain
+Versi 2026-12-30 20:01 UTC · game baru dipantau / potret pertama
+Kode: tidak ada
+Catatan AI: Deskripsi hanya menyebut kode ada di pengumuman grup tanpa menuliskannya, jadi tidak ada kode yang bisa dicatat.
+

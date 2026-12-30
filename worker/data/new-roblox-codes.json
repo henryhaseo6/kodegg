@@ -1,32 +1,33 @@
 {
-  "generatedAt": "2026-12-30T19:01:52.360Z",
-  "codes": [],
+  "generatedAt": "2026-12-30T20:01:56.711Z",
+  "codes": [
+    {
+      "game": "supernations",
+      "gameName": "SuperNations",
+      "source": "RoCodes.gg",
+      "sources": [
+        "RoCodes.gg"
+      ],
+      "sourceUrls": {
+        "RoCodes.gg": "https://rocodes.gg/codes/supernations"
+      },
+      "code": "AXIOM",
+      "reward": "Gene Pick rerolls x5",
+      "date": "2026-12-30T19:09:51.418Z",
+      "endsAt": null,
+      "verified": false,
+      "firstSeenAt": "2026-12-30T20:01:56.711Z",
+      "fetchedAt": "2026-12-30T20:01:56.711Z"
+    }
+  ],
   "bulkGames": [
     {
-      "game": "dont-get-kicked",
-      "count": 3,
-      "fresh": [
-        {
-          "code": "CHRISTMAS",
-          "reward": "300 Cash"
-        },
-        {
-          "code": "KICKME",
-          "reward": "125 Cash"
-        },
-        {
-          "code": "WELCOME",
-          "reward": "75 Cash"
-        }
-      ]
-    },
-    {
-      "game": "heist",
-      "count": 10,
+      "game": "turn-sand-into-glass",
+      "count": 0,
       "fresh": []
     },
     {
-      "game": "1-xenomorph-evolution",
+      "game": "bento-off",
       "count": 0,
       "fresh": []
     }
