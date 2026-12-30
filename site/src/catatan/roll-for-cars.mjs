@@ -3,6 +3,7 @@
 // worker/src/pengumuman-manual.mjs); panduan tim studio di forum Discord-nya beserta dua rekaman layar (ditempel pemilik
 // situs hari yang sama); serta deskripsi, event, dan badge resminya di Roblox (API publik, 21 Des 2026). Update 2.7 dari
 // #announcements (22 Des), Update 2.9 dari event resminya di Roblox (dibaca 27 Des 2026), Update 2.9.1 dari #announcements (28 Des).
+// Update 2.9.5 dan New Year Container dari #announcements (30 Des); soal trading dari #sub-announcements (29 Des); jadwal dari event resminya di Roblox (30 Des 2026).
 //
 // Panduan forum menulis 5 mobil untuk tiap merge. Rekaman layarnya memperlihatkan pilihan 3 dan 4 mobil dengan peluang 60%
 // dan 80%, jadi ketiganya ditulis. Perkiraan mobil yang hilang juga dari layar itu (17 merge x 4 x 20% = 14; 31 x 3 x 40% = 37). Undangan Discord-nya tidak tetap, jadi sumbernya menaut halaman gamenya di Roblox.
@@ -27,20 +28,36 @@ export default {
       "Merge odds, how to set your Truck Luck, Drag Race rules, free Cash every 10 minutes, and every car family.",
     ),
   },
-  diperbarui: "2026-12-28T16:39:00Z",
+  diperbarui: "2026-12-30T20:23:00Z",
   revisi: [
+    { waktu: "2026-12-30T20:23:00Z", di: ["panduan"], id: "Dibetulkan: Update 3 dan perombakan Drag Race diundur developer dari 3 ke 10 Januari. Ditambah: Celestial masuk Auto-Merge di Update 2.9.5, dan gamenya belum punya sistem trading.", en: "Corrected: the developer moved Update 3 and its Drag Race revamp from 3 to 10 January. Added: Celestial joins Auto-Merge in Update 2.9.5, and the game currently has no trading system." },
     { waktu: "2026-12-28T16:39:00Z", di: ["panduan"], id: "Ditambah: enam Limited Car, Daily Rewards 20 hari, dan pemberian booster ke teman dari Update 2.9.1.", en: "Added: the six Limited Cars, the 20-day Daily Rewards and gifting boosters to friends from Update 2.9.1." },
   ],
   ringkas: t(
     "Roll for Cars adalah simulator di Roblox dari Triple Fox Games. Kamu roll untuk mendapat container, membuka mobil dari dalamnya, lalu menaruhnya di track supaya menghasilkan Cash. Gamenya dibuat 9 Oktober 2026 dan sudah dikunjungi 22 juta kali. Banyak kodenya keluar saat Admin Abuse dan hanya berlaku 24 jam.",
     "Roll for Cars is a Roblox simulator by Triple Fox Games. You roll for containers, unbox the cars inside, then put them on your track to earn Cash. The game was created on 9 October 2026 and has passed 22 million visits. Many of its codes come out during Admin Abuse and last only 24 hours.",
   ),
-  // Jadwal dari event resminya di Roblox (dibaca 23 Des 2026). Update 3 semula 27 Des, lalu diundur ke 3 Jan pada 23 Des.
+  // Jadwal dari event resminya di Roblox (dibaca 30 Des 2026) dan #announcements 30 Des. Update 3 semula 27 Des, diundur ke 3 Jan pada 23 Des, lalu ke 10 Jan.
   mendatang: [
     {
+      sampai: "2027-01-03T16:30:00Z",
+      id: ["New Year Container, 1 Januari 07.00 WIB", "Container baru dengan Limited Cars eksklusif. Di jam yang sama Instant Garage berhenti dijual permanen, dan yang sudah punya tetap memilikinya."],
+      en: ["New Year Container, 1 January 00:00 UTC", "A new container with exclusive Limited Cars. Instant Garage goes off sale permanently at the same time, and owners keep it."],
+    },
+    {
+      sampai: "2027-01-03T16:20:00Z",
+      id: ["Admin Abuse 5, 3 Januari 22.00 WIB", "Event resminya menulis gift, kode, dan admin yang hadir langsung, sampai 23.20 WIB."],
+      en: ["Admin Abuse 5, 3 January 15:00 UTC", "The official event lists gifts, codes and a live admin, until 16:20 UTC."],
+    },
+    {
       sampai: "2027-01-06T15:00:00Z",
-      id: ["Update 3, 3 Januari 22.00 WIB", "Diundur dari 27 Desember. Drag Racing dirombak total, ditambah Season berhadiah, Car Mastery, 2 keluarga mobil, 8 container, dan lebih dari 50 mobil baru."],
-      en: ["Update 3, 3 January 15:00 UTC", "Moved from 27 December. A full Drag Racing revamp, Seasons with rewards, Car Mastery, 2 car families, 8 containers and over 50 new cars."],
+      id: ["Update 2.9.5, 3 Januari 23.30 WIB", "Celestial masuk Auto-Merge, filter Family, Rarity, dan Mutation di My Cars dan Merge, serta Auto Open yang lebih cepat."],
+      en: ["Update 2.9.5, 3 January 16:30 UTC", "Celestial joins Auto-Merge, with Family, Rarity and Mutation filters in My Cars and Merge, and a faster Auto Open."],
+    },
+    {
+      sampai: "2027-01-13T15:00:00Z",
+      id: ["Update 3, 10 Januari 22.00 WIB", "Diundur dari 3 Januari. Drag Racing dirombak total, ditambah Season dengan hadiah unik dan Car Mastery."],
+      en: ["Update 3, 10 January 15:00 UTC", "Moved from 3 January. A full Drag Racing revamp, plus Seasons with unique rewards and Car Mastery."],
     },
   ],
   ejaan: [
@@ -63,7 +80,7 @@ export default {
         { nama: "Golden", id: "Pendapatan 3x mobil Normal.", en: "Earns 3x a Normal car." },
         { nama: "Diamond", id: "Pendapatan 10x. Dibuat dari mobil Golden.", en: "Earns 10x. Made from Golden cars." },
         { nama: "Void", id: "Pendapatan 30x. Dibuat dari mobil Diamond.", en: "Earns 30x. Made from Diamond cars." },
-        { nama: "Celestial", id: "Pendapatan 100x. Hadir sejak Update 2.9, 27 Desember. Developer belum menulis cara mendapatkannya.", en: "Earns 100x. Added in Update 2.9 on 27 December. The developer has not said how to get it yet." },
+        { nama: "Celestial", id: "Pendapatan 100x. Hadir sejak Update 2.9, 27 Desember. Mulai Update 2.9.5, 3 Januari, Auto-Merge bisa membuatnya. Developer belum menulis mobil apa yang dibutuhkan.", en: "Earns 100x. Added in Update 2.9 on 27 December. From Update 2.9.5 on 3 January, Auto-Merge can make it. The developer has not said which cars it takes." },
         { nama: "Auto-Merge", id: "Terbuka di Rebirth 1. Pilih targetnya, dan tentukan apakah mobil di track ikut dipakai.", en: "Unlocks at Rebirth 1. Pick your targets and choose whether cars on your track are used." },
       ],
     },
@@ -102,7 +119,7 @@ export default {
     },
     {
       judul: t("Aturan Drag Race", "Drag Race rules"),
-      ket: t("Dari panduan studio dan Update 2.5. Mode ini dirombak total di Update 3, 3 Januari 2027.", "From the studio's guide and Update 2.5. The mode gets a full revamp in Update 3, on 3 January 2027."),
+      ket: t("Dari panduan studio dan Update 2.5. Mode ini dirombak total di Update 3, 10 Januari 2027.", "From the studio's guide and Update 2.5. The mode gets a full revamp in Update 3, on 10 January 2027."),
       baris: [
         { nama: t("Kecepatan", "Speed"), id: "Semua mobil sama cepat, apa pun model, mutation, atau kategorinya.", en: "Every car is equally fast, whatever its model, mutation or category." },
         { nama: t("Lawan pemain", "Racing players"), id: "Tantang siapa saja di server yang sama. Pemenangnya mendapat mobil lawan, jadi jangan pertaruhkan yang terbaik.", en: "Challenge anyone in your server. The winner takes the other player's car, so do not bet your best one." },
@@ -134,12 +151,13 @@ export default {
     },
     {
       judul: t("Memberi mobil ke teman", "Giving a car to a friend"),
-      ket: t("Dari panduan studio, 8 Desember 2026, dan Update 2.9.1.", "From the studio's guide, 8 December 2026, and Update 2.9.1."),
+      ket: t("Dari panduan studio, 8 Desember 2026, Update 2.9.1, dan peringatan di Discord-nya.", "From the studio's guide, 8 December 2026, Update 2.9.1, and a warning on its Discord."),
       baris: [
         { nama: t("Langkah 1", "Step 1"), id: "Pegang mobil yang mau kamu berikan.", en: "Hold the car you want to give away." },
         { nama: t("Langkah 2", "Step 2"), id: "Dekati temanmu, dan dua pilihan akan muncul.", en: "Walk up to your friend and two options appear." },
         { nama: t("Langkah 3", "Step 3"), id: "Pilih Gift car. Jangan salah ketuk Drag race, karena di sana mobilmu bisa hilang.", en: "Choose Gift car. Do not tap Drag race by mistake, because you can lose your car there." },
         { nama: t("Selain mobil", "Besides cars"), id: "Sejak Update 2.9.1 kamu juga bisa memberi booster Cash, Luck, dan Garage Speed, serta Christmas Container.", en: "Since Update 2.9.1 you can also gift Cash, Luck and Garage Speed boosters, as well as Christmas Containers." },
+        { nama: "Trading", id: "Saat ini belum ada sistem trading, hanya gift. Studionya meminta pemain menolak tawaran \"trade\", karena hampir selalu penipuan.", en: "There is currently no trading system, only gifting. The studio asks players not to accept any \"trades\", because they are almost always scams." },
       ],
     },
     {
