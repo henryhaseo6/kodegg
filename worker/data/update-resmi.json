@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T08:06:51.760Z",
+ "updatedAt": "2026-12-30T08:11:40.722Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -5340,6 +5340,30 @@
    }
   ],
   "gov": [
+   {
+    "id": "1587742537345671221",
+    "waktu": "2026-12-30T08:00:18.248Z",
+    "url": "https://discord.com/channels/946719263866101821/946719766758973460/1587742111686467667",
+    "jenis": "update",
+    "judul": {
+     "id": "Dorothy: Goddess, Supporter baru",
+     "en": "Dorothy: Goddess, a new Supporter"
+    },
+    "isi": {
+     "id": "Dorothy: Goddess adalah Supporter yang memakai SMG: Grateful OZ dan memperkuat serangan serta daya tahan timnya.",
+     "en": "Dorothy: Goddess is a Supporter who uses SMG: Grateful OZ and strengthens her allies' offensive capabilities and survivability."
+    },
+    "rincian": {
+     "id": [
+      "Burst Skill: memperkuat serangan dirinya dan sekutu, lalu melontarkan feathers yang memberi damage ke musuh",
+      "Catatan: demo skill memakai skill level 10 dan direkam di test environment, skill bisa berubah di kemudian hari"
+     ],
+     "en": [
+      "Burst Skill: strengthens her own and her allies' offensive capabilities and launches feathers that deal damage to enemies",
+      "Note: the demo uses skill level 10 and was recorded in a test environment, and skills may change in the future"
+     ]
+    }
+   },
    {
     "id": "1587657267095011421",
     "waktu": "2026-12-30T02:00:17.765Z",
@@ -16219,7 +16243,8 @@
   "1587742035149092806": "d0495565653d",
   "1587740092133286059": "f981ee5ab468",
   "1587740040333885513": "2b77999c30cb",
-  "1587740066065682485": "865de7e5f527"
+  "1587740066065682485": "865de7e5f527",
+  "1587742537345671221": "0abeabddf01d"
  },
  "grupPada": [
   "2026-12-29T09:13:43.760Z",
