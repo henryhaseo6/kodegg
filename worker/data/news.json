@@ -1,10 +1,58 @@
 {
-  "updatedAt": "2026-12-30T12:01:53.667Z",
+  "updatedAt": "2026-12-30T13:01:50.233Z",
   "counts": {
     "active": 105,
     "archived": 200
   },
   "articles": [
+    {
+      "game": "zzz",
+      "gameName": "Zenless Zone Zero",
+      "title": {
+        "en": "Zenless Zone Zero Version 3.5 \"In Our Times\" Special Program | Intel Report",
+        "id": "Acara Khusus Pra-Rilis Zenless Zone Zero V3.5 \"Pada Masa Kita\" | Ringkasan Intel"
+      },
+      "excerpt": {
+        "en": "In Our Times The ballads of years past, and the dawn of something new... They meet again at long last, right here. New Agents Cecilia and Hugie are coming soon! Look forward to a n",
+        "id": "Pada Masa Kita Senandung masa silam, fajar yang menyingsing... akhirnya semuanya kembali bertemu di sini. Agen Baru Cecilia dan Hugie Segera Hadir! Selain itu, V3.5 juga akan mengh"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/30/0/59dd5f9c479d6f2d81c0381824ec077c_5524604329720457128.jpeg",
+      "url": "https://www.hoyolab.com/article/47993116",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-30T12:47:52.000Z"
+    },
+    {
+      "game": "zzz",
+      "gameName": "Zenless Zone Zero",
+      "title": {
+        "en": "Lore Teaser - \"Old Capital Reconstruction Plan\" | Zenless Zone Zero",
+        "id": "Trailer Latar Belakang Dunia - \"Rencana Rekonstruksi Ibu Kota Lama\" | Zenless Zone Zero"
+      },
+      "excerpt": {
+        "en": "\"Old Capital Reconstruction Plan_v8194\" Written by: Ghost No more changes, I swear. ...Except for incidents caused by force majeure, including Youkai. Featured Characters Ghost Ash",
+        "id": "\"Rencana Rekonstruksi Ibu Kota Lama_v8194\" Penulis: Ghost Tidak akan diubah lagi, sumpah. ...Kecuali kalau ada kejadian tak terduga akibat hal di luar kendali, termasuk Youkai. [Ka"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/30/e5977c7145d8c226c82b4aaacc75e011_1690335386700336310.jpg",
+      "url": "https://www.hoyolab.com/article/47992943",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-30T12:35:04.000Z"
+    },
+    {
+      "game": "zzz",
+      "gameName": "Zenless Zone Zero",
+      "title": {
+        "en": "Version 3.5 Teaser - \"In Our Times\" | Zenless Zone Zero",
+        "id": "Trailer V3.5 \"Pada Masa Kita\" | Zenless Zone Zero"
+      },
+      "excerpt": {
+        "en": "\"If you want to protect this city...\" \"Then you must...\" And so, the story of Roscaelifer's Completion Anniversary is about to begin. ▼YouTube",
+        "id": "\"Kalau kamu ingin melindungi kota ini...\" \"Kamu harus...\" Dan begitulah, kisah Peringatan Peresmian Roscaelifer akan segera dimulai. ▼YouTube"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/30/743b3fb4f2ca4edfceb1bb6a30e2f4f8_1629726295647621631.jpg",
+      "url": "https://www.hoyolab.com/article/47992805",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-30T12:25:04.000Z"
+    },
     {
       "game": "zzz",
       "gameName": "Zenless Zone Zero",
@@ -390,22 +438,6 @@
       "publishedAt": "2026-12-27T04:00:01.000Z"
     },
     {
-      "game": "zzz",
-      "gameName": "Zenless Zone Zero",
-      "title": {
-        "en": "Unarchived Agent Footage | Kafka",
-        "id": "Video Agen Non-Arsip: Kafka"
-      },
-      "excerpt": {
-        "en": "\"The game we call 'destiny' has only just begun.\"",
-        "id": "\"Permainan yang disebut sebagai 'takdir' baru saja dimulai.\""
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/24/0/bed47fe89908255c17f1434e36ebbb0e_7694854000584093824.jpeg",
-      "url": "https://www.hoyolab.com/article/47950272",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-26T04:30:08.000Z"
-    },
-    {
       "game": "hsr",
       "gameName": "Honkai: Star Rail",
       "title": {
@@ -422,22 +454,6 @@
       "publishedAt": "2026-12-26T04:00:06.000Z"
     },
     {
-      "game": "zzz",
-      "gameName": "Zenless Zone Zero",
-      "title": {
-        "en": "The Ridu Tour: Vlog Edition",
-        "id": "\"Tur Ridu - Edisi Vlog\""
-      },
-      "excerpt": {
-        "en": "\"Give it up for Ridu's rising stars — Madam Kafka and Miss Robin! They're here to bring us a short video of them taking a stroll through the city!\" \"Their journey's still ongoing! ",
-        "id": "\"Mari kita sambut bintang baru Ridu — Nona Kafka dan Nona Robin! Mereka hadir membawakan video pendek menjelajahi kota yang luar biasa untuk kita!\" \"Perjalanan mereka masih berlanj"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/26/cdf94e1ec421273056babd1313055028_4919240892449199835.png",
-      "url": "https://www.hoyolab.com/article/47950054",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-26T04:00:05.000Z"
-    },
-    {
       "game": "gi",
       "gameName": "Genshin Impact",
       "title": {
@@ -452,22 +468,6 @@
       "url": "https://www.hoyolab.com/article/47950053",
       "source": "HoYoLAB",
       "publishedAt": "2026-12-26T04:00:05.000Z"
-    },
-    {
-      "game": "zzz",
-      "gameName": "Zenless Zone Zero",
-      "title": {
-        "en": "Zenless Zone Zero's Official Discord Just Hit One Million Members Worldwide!",
-        "id": "Discord resmi Zenless Zone Zero telah mencapai lebih dari satu juta anggota di seluruh dunia!"
-      },
-      "excerpt": {
-        "en": "Dear Proxies, The official Zenless Zone Zero Discord server has officially surpassed 1,000,000 members worldwide! Thanks to every Proxy for your company and support, and here's hop",
-        "id": "Dear Proxy: Server Discord Resmi Zenless Zone Zero telah mencapai lebih dari 1.000.000 anggota di seluruh dunia! Terima kasih kepada setiap Proxy atas kebersamaan dan dukungannya s"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/25/c009d688a804328ba09528def0bd682b_8998113080399344329.png",
-      "url": "https://www.hoyolab.com/article/47942553",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-25T11:00:04.000Z"
     },
     {
       "game": "hsr",

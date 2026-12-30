@@ -8026,3 +8026,27 @@ Versi 2026-12-30 09:01 UTC · berubah +0/−5 baris
 Kode: tidak ada
 Catatan AI: Tidak ada kode redeem yang diumumkan di deskripsi ini.
 
+## 2026-12-30 13:06 UTC — API (claude-haiku-5-5)
+Dibaca 1 deskripsi · 0 kode · 0 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+### LifeTogether · 37075 pemain · [deskripsi](https://www.roblox.com/games/13967668166/)
+Versi 2026-12-30 13:01 UTC · berubah +13/−4 baris
+  + `🏠 Welcome to LifeTogether!`
+  + `Live your dream life in a city where you can roleplay, make friends, start a family and explore the world together!`
+  + `🐾 NEW! Adopt adorable pets, raise a family and discover 31 new emotes!`
+  + `📱 Get your own phone, text friends, make calls and share your favourite moments on LifeSnap!`
+  + `🏡 Move into your dream house and invite your friends over!`
+  + `👨‍👩‍👧‍👦 Start a family, raise children and adopt pets!`
+  + `👗 Create your perfect avatar with endless outfit combinations!`
+  + `🚗 Drive your favourite cars around the city!`
+  + `✈️ Pack your bags and travel to new destinations!`
+  + `🎉 Throw parties, hang out and create unforgettable memories!`
+  + `Who will you be today?`
+  + `⭐ Like and favourite LifeTogether to support future updates!`
+  − `Welcome to LifeTogether!`
+  − `Dive into an immersive roleplay where life is literally in your hands.`
+  − `👍1M likes + follow + favorite for new APP!`
+  − `Tags: Dream, Life, Club, Metro, Topia, Fun, Happy, Adopt, Raise, Daycare, Family, SCP`
+Kode: tidak ada
+Catatan AI: Deskripsi tidak memuat kode redeem; hanya ajakan like, favorit, dan bergabung ke server komunitas.
+

@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T12:51:38.817Z",
+ "updatedAt": "2026-12-30T13:07:15.095Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -80,6 +80,22 @@
    }
   ],
   "1-bow-forge": [
+   {
+    "id": "1587817574505582297",
+    "waktu": "2026-12-30T13:00:09.986Z",
+    "url": "https://www.roblox.com/events/7715969701391762042",
+    "jenis": "event",
+    "sampai": "2026-12-30",
+    "selesai": "2026-12-30T14:00:09.986Z",
+    "judul": {
+     "id": "Admin Abuse terakhir 2026: Admin Spire dan Admin Boss",
+     "en": "Last Admin Abuse of 2026: Admin Spire and Admin Boss"
+    },
+    "isi": {
+     "id": "Panjat Admin Spire dengan Admin Bow, vote boosts, farm Admin Weather, dan kalahkan Admin Boss, dengan Red Moon finale di akhir. Spire hanya terbuka selama 10 menit, jadi hadirlah sejak awal.",
+     "en": "Climb the Admin Spire with the Admin Bow, vote for boosts, farm the Admin Weather and take down the Admin Boss, with a Red Moon finale. The Spire is only open for 10 minutes, so be there at the start."
+    }
+   },
    {
     "id": "1586005644925140611",
     "waktu": "2026-12-25T13:00:12.310Z",
@@ -6707,6 +6723,20 @@
   ],
   "lifetogether": [
    {
+    "id": "1587817580218458104",
+    "waktu": "2026-12-30T13:00:11.348Z",
+    "url": "https://www.roblox.com/events/903933738824630864",
+    "jenis": "update",
+    "judul": {
+     "id": "31 emotes baru, voice call, dan Servers app",
+     "en": "31 new emotes, voice calls and the Servers app"
+    },
+    "isi": {
+     "id": "Ada juga 54 stickers dan emojis baru, 360 animated faces, tampilan lifePremium baru dengan nama emas dan checkmarks, serta family yang kini tersimpan antarsesi. Voice call bisa dilakukan dengan teman yang punya voice chat.",
+     "en": "Also added are 54 new stickers and emojis, 360 animated faces and a new lifePremium look with gold names and checkmarks, and your family is now saved between sessions. Voice calls work with friends who have voice chat."
+    }
+   },
+   {
     "id": "1586723052543291410",
     "waktu": "2026-12-27T12:30:55.615Z",
     "url": "https://www.roblox.com/events/9213695667520799502",
@@ -10134,6 +10164,20 @@
    }
   ],
   "ride-storm": [
+   {
+    "id": "1587802632020999956",
+    "waktu": "2026-12-30T12:00:47.420Z",
+    "url": "https://www.roblox.com/events/2370005413226742415",
+    "jenis": "update",
+    "judul": {
+     "id": "Pursuit Update akan membawa police chases dan vehicle vinyl",
+     "en": "Pursuit Update will bring police chases and vehicle vinyl"
+    },
+    "isi": {
+     "id": "Update mendatang ini juga merombak total sistem AI traffic dan memperpanjang tunnels di seluruh map.",
+     "en": "The upcoming update also completely overhauls the AI traffic system and adds extended tunnels across the map."
+    }
+   },
    {
     "id": "1583906882412847102",
     "waktu": "2026-12-19T18:00:28.334Z",
@@ -14606,6 +14650,45 @@
   ],
   "zzz": [
    {
+    "id": "1587815786397962314",
+    "waktu": "2026-12-30T12:18:10.273Z",
+    "url": "https://discord.com/channels/951972846152859699/972767979752275988/1587807006062936257",
+    "jenis": "event",
+    "sampai": "2027-02-10",
+    "judul": {
+     "id": "6.6 Billion: Speed Rush",
+     "en": "6.6 Billion: Speed Rush"
+    },
+    "isi": {
+     "id": "Event dimulai 5 Februari 2027. Login setiap hari dari 5 sampai 10 Februari dan ikut prediksi untuk berbagi 6,6 miliar Polychrome.",
+     "en": "The event begins on 5 February 2027. Log in daily from 5 to 10 February and take part in the prediction for a share of 6.6 billion Polychromes."
+    }
+   },
+   {
+    "id": "1587816150950092814",
+    "waktu": "2026-12-30T12:18:09.968Z",
+    "url": "https://discord.com/channels/951972846152859699/972767979752275988/1587807004783677514",
+    "jenis": "event",
+    "judul": {
+     "id": "Ridu Fashion Project",
+     "en": "Ridu Fashion Project"
+    },
+    "isi": {
+     "id": "Event voting outfit gratis ini dimulai 27 Januari 2027. Pemain memilih desain outfit baru untuk Lucia, Dialyn, dan Zhao.",
+     "en": "This free outfit voting event begins on 27 January 2027. Players vote on new outfit designs for Lucia, Dialyn, and Zhao."
+    },
+    "rincian": {
+     "id": [
+      "Hadiah: Agent dengan suara terbanyak mendapat outfit baru",
+      "Rilis: outfit pemenang dirilis gratis di versi mendatang"
+     ],
+     "en": [
+      "Reward: the Agent with the most votes gets an all-new outfit",
+      "Release: the winning outfit will be released for free in a future version"
+     ]
+    }
+   },
+   {
     "id": "1587814003328028692",
     "waktu": "2026-12-30T12:03:23.206Z",
     "url": "https://discord.com/channels/951972846152859699/972767979752275988/1587803285434273915",
@@ -14768,11 +14851,6 @@
   }
  ],
  "dibaca": {
-  "1584537200442482700": "d1965ad8819b",
-  "1584543416451207331": "6724dcacb88a",
-  "1584548785785147487": "5e3e1aefc9e9",
-  "1584548821029883919": "be33d72555ae",
-  "1584548864080347187": "bea6e58d02e0",
   "1584568474842308800": "87e7c044bb22",
   "1584568506899501220": "cadc160dcab6",
   "1584579112876638249": "a50b374a54cd",
@@ -15781,7 +15859,6 @@
   "1586413285748693705": "dad225d76f74",
   "1586413736678264933": "a36ab3fbd829",
   "1586413631795626047": "592a0e708c37",
-  "1584549086948892764": "6aa00acfbf8c",
   "1586426154917691434": "01c26d76f03a",
   "1586426111087083644": "75b1b25dbbfe",
   "1586426031705694281": "f8dfe7b2eb43",
@@ -16498,7 +16575,15 @@
   "1587812706025480275": "a54467935c0a",
   "1587814003328028692": "fd9564a86bbe",
   "1587813214047961091": "7297fefd13a7",
-  "1587814010705809493": "dfa47a12343b"
+  "1587814010705809493": "dfa47a12343b",
+  "1587817623998863720": "d08c04b562fd",
+  "1587817571305194026": "7890c39662c0",
+  "1587817580218458104": "aa106cb67f19",
+  "1587802632020999956": "a0a952f9a661",
+  "1587817574505582297": "d0cdfdc288e2",
+  "1587816150950092814": "a38ac5f05e98",
+  "1587815786397962314": "7b1b0cd2c5c5",
+  "1587817656642441313": "53e37d64947a"
  },
  "grupPada": [
   "2026-12-30T10:07:10.068Z",

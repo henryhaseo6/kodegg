@@ -37798,7 +37798,7 @@
   "daycare": {
    "tulis": "Daycare",
    "pertama": 1785997647571,
-   "terakhir": "2026-11-14",
+   "terakhir": "2026-12-30",
    "awal": true
   },
   "baby": {
@@ -64610,7 +64610,7 @@
   "daycare": {
    "tulis": "Daycare",
    "pertama": 1786215727823,
-   "terakhir": "2026-11-14"
+   "terakhir": "2026-12-30"
   },
   "adopt": {
    "tulis": "Adopt",
@@ -84733,6 +84733,41 @@
    "tulis": "Hammer",
    "pertama": 1793685894862,
    "terakhir": "2026-11-06"
+  },
+  "text": {
+   "tulis": "text",
+   "pertama": 1798635979075,
+   "terakhir": "2026-12-30"
+  },
+  "moments": {
+   "tulis": "moments",
+   "pertama": 1798635979075,
+   "terakhir": "2026-12-30"
+  },
+  "lifesnap": {
+   "tulis": "LifeSnap",
+   "pertama": 1798635979075,
+   "terakhir": "2026-12-30"
+  },
+  "combinations": {
+   "tulis": "combinations",
+   "pertama": 1798635979075,
+   "terakhir": "2026-12-30"
+  },
+  "destinations": {
+   "tulis": "destinations",
+   "pertama": 1798635979075,
+   "terakhir": "2026-12-30"
+  },
+  "unforgettable": {
+   "tulis": "unforgettable",
+   "pertama": 1798635979075,
+   "terakhir": "2026-12-30"
+  },
+  "memories": {
+   "tulis": "memories",
+   "pertama": 1798635979075,
+   "terakhir": "2026-12-30"
   }
  },
  "chinaside-tycoon": {
@@ -111176,6 +111211,11 @@
   "deluxe": {
    "tulis": "Deluxe",
    "pertama": 1795568791629,
+   "terakhir": "2026-12-30"
+  },
+  "daycare": {
+   "tulis": "daycare",
+   "pertama": 1798635979075,
    "terakhir": "2026-12-30"
   }
  },
