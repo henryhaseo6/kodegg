@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T12:31:39.043Z",
+ "updatedAt": "2026-12-30T12:41:43.034Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -5308,6 +5308,30 @@
   ],
   "gi": [
    {
+    "id": "1587811835082449077",
+    "waktu": "2026-12-30T10:11:13.853Z",
+    "url": "https://discord.com/channels/522681957373575168/587911855448653825/1587775060481933322",
+    "jenis": "event",
+    "judul": {
+     "id": "Senandung Angin dan Nama Bunga",
+     "en": "The Wind's Refrain, the Flower's Name"
+    },
+    "isi": {
+     "id": "Event ini mulai 31 Desember 2026 pukul 10:00 (Server Time). Selesaikan tantangannya untuk mendapat senjata event Blazing Lionfang (Claymore).",
+     "en": "This event starts on 31 December 2026 at 10:00 (Server Time). Complete the challenge objectives to obtain the event weapon Blazing Lionfang (Claymore)."
+    },
+    "rincian": {
+     "id": [
+      "Hadiah: Blazing Lionfang (Claymore), Primogem, Crown of Insight, dan hadiah lain",
+      "Mulai: 31 Desember 2026 pukul 10:00 (Server Time)"
+     ],
+     "en": [
+      "Rewards: Blazing Lionfang (Claymore), Primogems, Crown of Insight, and other rewards",
+      "Start: 31 December 2026 at 10:00 (Server Time)"
+     ]
+    }
+   },
+   {
     "id": "1587018781249634418",
     "waktu": "2026-12-28T02:01:31.280Z",
     "url": "https://discord.com/channels/522681957373575168/587911855448653825/1586927045307408535",
@@ -8749,6 +8773,35 @@
    }
   ],
   "pixel-zombie-arena": [
+   {
+    "id": "1587810788310130691",
+    "waktu": "2026-12-30T12:32:44.361Z",
+    "url": "https://discord.com/channels/1575633135474057227/1575638168730992710/1587810672253861889",
+    "jenis": "update",
+    "judul": {
+     "id": "Langit di Clan Shelter",
+     "en": "Clan Shelter skies"
+    },
+    "isi": {
+     "id": "Leader bisa mengganti Clan Shelter antara siang dan malam secara gratis, dan membuka rain dan snow dengan Clan Tokens. Ada juga dekorasi baru dan efek Buddy Sparks lewat invite.",
+     "en": "Leaders can switch the Clan Shelter between day and night for free, and unlock rain and snow with Clan Tokens. There are also new decorations and the Buddy Sparks effect through invites."
+    },
+    "rincian": {
+     "id": [
+      "Langit: leader bisa mengganti antara day dan night secara gratis",
+      "Cuaca: rain dan snow dibuka dengan Clan Tokens",
+      "Dekorasi: pond, puppy fountain, snowy floor, dan ice wall",
+      "Invite: kalau temanmu join lewat invite-mu, kalian berdua mendapat efek Buddy Sparks"
+     ],
+     "en": [
+      "Sky: leaders can switch between day and night for free",
+      "Weather: rain and snow are unlocked with Clan Tokens",
+      "Decorations: a pond, a puppy fountain, a snowy floor and an ice wall",
+      "Invite: when a friend joins with your invite, you both get the Buddy Sparks effect"
+     ]
+    },
+    "besar": true
+   },
    {
     "id": "1587070129219305533",
     "waktu": "2026-12-28T11:29:59.496Z",
@@ -16396,7 +16449,11 @@
   "1587806091666792448": "830fe11c1124",
   "1587808794568827101": "7c790bc41575",
   "1587808215499022378": "ff36b60a60f2",
-  "1587810027354202244": "f13555a3fd48"
+  "1587810027354202244": "f13555a3fd48",
+  "1587812110837219479": "8fad6e565ccb",
+  "1587810788310130691": "de87707b30b3",
+  "1587811835082449077": "71827cc69f10",
+  "1587812706025480275": "a54467935c0a"
  },
  "grupPada": [
   "2026-12-30T10:07:10.068Z",
