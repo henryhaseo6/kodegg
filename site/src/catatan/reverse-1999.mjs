@@ -7,9 +7,10 @@
 // banner From the Lake's Heart Januari 2027 dari #newbie-guide & FAQ (14 Des 2026).
 //
 // Sengaja TIDAK ditulis: harga paket, undian uang tunai, lomba kreator, dan event khusus Discord yang butuh undangan orang lain.
-// Tak ada yang diuji di dalam game.
+// Tak ada yang diuji di dalam game. Dua halaman topiknya di reverse-1999-topik.mjs (30 Des 2026).
 import { BANNER } from "./reverse-1999-banner.mjs";
 import { PLAN, PLAN_LAIN, potret, TIM } from "./reverse-1999-karakter.mjs";
+import { topik } from "./reverse-1999-topik.mjs";
 const t = (id, en) => ({ id, en });
 /** [versi, nama, tanggal rilis, karakter 6★ baru]. Terbaru dulu. */
 export const VERSI = [
@@ -102,22 +103,35 @@ const update = VERSI.map(([v, nama, tgl, karakter]) => {
 export default {
   // Halaman /update/ dan /panduan/ (lib/halaman-game.mjs).
   halaman: {
-    topik: t("Banner 4.0, Pemain Baru & Pola Kode", "4.0 Banners, New Players & Codes"),
+    topik: t("Tim, Banner 4.0 & Pemain Baru", "Teams, 4.0 Banners & New Players"),
     update: t(
       "Semua versi Reverse: 1999 dari rilis global sampai 4.0, lengkap dengan tanggal, nama cerita, dan karakter barunya.",
       "Every Reverse: 1999 version from the global release to 4.0, with dates, story names and new characters.",
     ),
     panduan: t(
-      "Banner yang sedang jalan, jadwal dan hadiah versi 4.0, 200 lebih summon gratis untuk pemain baru, dan kapan kode baru keluar.",
-      "Current banners, the version 4.0 schedule and rewards, over 200 free summons for new players, and when new codes appear.",
+      "Banner versi 4.0, tim untuk tujuh karakter limited, cara main 17 tim, dan 200 lebih summon gratis untuk pemain baru.",
+      "Version 4.0 banners, teams for seven limited characters, how to play 17 teams, and over 200 free summons for new players.",
     ),
   },
-  diperbarui: "2026-12-29T15:23:00Z",
+  diperbarui: "2026-12-30T09:18:00Z",
+  revisi: [
+    { waktu: "2026-12-30T09:18:00Z", di: ["panduan"], id: "Dua halaman topik baru: tim untuk tujuh karakter limited, dan urutan kartu 17 tim. Ditambah event web Natal, hitung mundur tahun baru, dan panduan farming versi 4.0.", en: "Two new topic pages: teams for the seven limited characters, and card orders for 17 teams. Also added: the Christmas web event, the New Year countdown and the version 4.0 farming guide." },
+  ],
+  kelas: {
+    topik: true,
+    judul: t("Panduan per topik", "Guides by topic"),
+    ket: t("Halaman yang lebih rinci, dengan gambar tiap tim.", "More detailed pages, with a picture of every team."),
+  },
   ringkas: t(
     "Reverse: 1999 adalah RPG strategi giliran dari Bluepoch tentang Vertin, yang menyelamatkan orang dari \"Storm\", badai yang memutar balik waktu. Server globalnya dibuka 26 Oktober 2023 untuk iOS, Android, dan PC, dan versi baru datang kira-kira tiap enam minggu.",
     "Reverse: 1999 is a turn-based strategy RPG by Bluepoch about Vertin, who saves people from the \"Storm\" that turns back time. Its global server opened on 26 October 2023 for iOS, Android and PC, and a new version arrives roughly every six weeks.",
   ),
   mendatang: [
+    {
+      sampai: "2027-01-28T09:59:00Z",
+      id: ["Just One More Sip sampai 28 Januari", "Game web Natal di reverse1999.bluepoch.com/event/OneMoreSip. Hadiahnya 60 Clear Drop."],
+      en: ["Just One More Sip runs until 28 January", "A Christmas web game at reverse1999.bluepoch.com/event/OneMoreSip. It gives 60 Clear Drops."],
+    },
     {
       sampai: "2027-01-07T09:59:00Z",
       id: ["Banner ulang Beryl sampai 7 Januari, 16.59 WIB", "On Fate's Cue. Beryl karakter Carnival Limited, jadi tidak ada di banner biasa."],
@@ -214,9 +228,20 @@ export default {
     },
   },
   angka: [
+    ...topik,
+    {
+      judul: t("Jawaban cepat", "Quick answers"),
+      ket: t("Pertanyaan yang paling berguna untuk versi 4.0. Tiap jawaban punya halaman lengkapnya.", "The most useful questions for version 4.0. Each answer has a full page."),
+      baris: [
+        { nama: t("Pemain baru sebaiknya ambil siapa?", "Who should new players get?"), id: "Huntsworn Lilya, sampai 28 Januari. 268 summon gratis di versi ini cukup untuk menjaminnya, dan 37 untuk timnya juga gratis.", en: "Huntsworn Lilya, until 28 January. The 268 free summons in this version are enough to guarantee her, and 37 for her team is free too.", kelas: "limited-teams" },
+        { nama: t("Pilih siapa di From the Lake's Heart?", "Who to pick on From the Lake's Heart?"), id: "Nautika, lalu Lucy, menurut urutan saran resminya. Banner-nya buka 1 sampai 22 Januari.", en: "Nautika, then Lucy, in the official suggested order. The banner is open from 1 to 22 January.", kelas: "limited-teams" },
+        { nama: t("Belum punya karakter di tim itu?", "Missing a character from the team?"), id: "Panduan resminya memberi pengganti untuk banyak slot. J E1, misalnya, bisa diganti Kiperina atau Marsha.", en: "The official guide lists stand-ins for many slots. J E1, for example, can be swapped for Kiperina or Marsha.", kelas: "limited-teams" },
+        { nama: t("Kartu mana yang dimainkan dulu?", "Which cards do I play first?"), id: "Tergantung timnya. Kami menulis urutan kartu ronde awal untuk 17 tim, dari Pursuit sampai Poison.", en: "It depends on the team. We list the opening card order for 17 teams, from Pursuit to Poison.", kelas: "team-rotations" },
+      ],
+    },
     {
       judul: t("Banner sekarang dan berikutnya", "Current and upcoming banners"),
-      ket: t("Per 29 Desember 2026. Semuanya berganti pukul 17.00 WIB.", "As of 29 December 2026. All of them change at 10:00 UTC."),
+      ket: t("Per 30 Desember 2026. Semuanya berganti pukul 17.00 WIB.", "As of 30 December 2026. All of them change at 10:00 UTC."),
       baris: [
         { nama: "The Unswerving Navigator", id: "Huntsworn Lilya (Star), sampai 28 Januari. Ini Carnival Limited, dan hitungan guarantee-nya tidak dibagi dengan banner lain.", en: "Huntsworn Lilya (Star), until 28 January. This is Carnival Limited, and its guarantee is not shared with other banners." },
         { nama: "On Fate's Cue", id: "Beryl (Intellect), sampai 7 Januari. Banner ulang Carnival Limited dengan hitungan guarantee sendiri.", en: "Beryl (Intellect), until 7 January. A Carnival Limited rerun with its own guarantee count." },
@@ -233,7 +258,7 @@ export default {
         { nama: "Mystery Box Carnival", id: "Anjo Nala, Beryl, dan Huntsworn Lilya. Anjo Nala dan Beryl masing-masing kembali di Carnival berikutnya.", en: "Anjo Nala, Beryl and Huntsworn Lilya. Anjo Nala and Beryl each came back in the following Carnival." },
         { nama: "Dushuo Festival", id: "Jiu Niangzi, Liang Yue, dan Paper Heron. Yang dari tahun sebelumnya kembali di awal Mei.", en: "Jiu Niangzi, Liang Yue and Paper Heron. The previous year's character returns in early May." },
         { nama: t("Ulang tahun", "Anniversary"), id: "Lucy, Nautika, dan Rhiannon. Lucy kembali di Oktober 2025, dan Nautika di Agustus 2026.", en: "Lucy, Nautika and Rhiannon. Lucy came back in October 2025, and Nautika in August 2026." },
-        { nama: "From the Lake's Heart", id: "Banner pilihan khusus karakter limited lama, dan sudah dua kali dibuka di 2026. Untuk pemain baru, urutan saran resminya: Nautika, Lucy, Anjo Nala, Liang Yue, lalu Jiu Niangzi.", en: "A selection banner just for past limited characters, opened twice in 2026. For new players, the official suggested order is Nautika, Lucy, Anjo Nala, Liang Yue, then Jiu Niangzi." },
+        { nama: "From the Lake's Heart", id: "Banner pilihan khusus karakter limited lama, dan sudah dua kali dibuka di 2026. Untuk pemain baru, urutan saran resminya: Nautika, Lucy, Anjo Nala, Liang Yue, lalu Jiu Niangzi.", en: "A selection banner just for past limited characters, opened twice in 2026. For new players, the official suggested order is Nautika, Lucy, Anjo Nala, Liang Yue, then Jiu Niangzi.", kelas: "limited-teams" },
         { nama: t("Kolaborasi", "Collabs"), id: "Ezio, Kassandra, dan The Twins belum pernah kembali.", en: "Ezio, Kassandra and The Twins have never come back." },
       ],
     },
@@ -251,10 +276,10 @@ export default {
       judul: t("Jadwal versi 4.0", "Version 4.0 schedule"),
       ket: t("Yang baru mulai pukul 17.00 WIB di tanggalnya.", "New things start at 10:00 UTC on the day."),
       baris: [
-        { nama: t("24 Desember", "24 December"), id: "Garment Regulus The Greatest Chord, event Art of Illumination, The Sun's Thrall di Mane's Bulletin, dan event A Snowflake Like No Other dengan 180 Clear Drop sampai 7 Januari.", en: "Regulus's garment The Greatest Chord, the Art of Illumination event, The Sun's Thrall in Mane's Bulletin, and A Snowflake Like No Other with 180 Clear Drops until 7 January." },
+        { nama: t("24 Desember", "24 December"), id: "Garment Regulus The Greatest Chord, event Art of Illumination, The Sun's Thrall di Mane's Bulletin, Anecdote Beryl dengan Psychube 5★ Greed sampai 7 Januari, dan event A Snowflake Like No Other dengan 180 Clear Drop sampai 7 Januari.", en: "Regulus's garment The Greatest Chord, the Art of Illumination event, The Sun's Thrall in Mane's Bulletin, Beryl's Anecdote with the 5★ Psychube Greed until 7 January, and A Snowflake Like No Other with 180 Clear Drops until 7 January." },
         { nama: t("29 Desember", "29 December"), id: "Banner reguler Wirewalking in Zero Gravity dengan Kiperina, sampai 12 Januari.", en: "The regular banner Wirewalking in Zero Gravity with Kiperina, until 12 January." },
         { nama: t("31 Desember", "31 December"), id: "Distortion of Faith Type II di Mane's Bulletin.", en: "Distortion of Faith Type II in Mane's Bulletin." },
-        { nama: t("1 Januari", "1 January"), id: "Banner pilihan From the Lake's Heart dibuka sampai 22 Januari. Lucidscape diulang, dengan 700 Clear Drop.", en: "The From the Lake's Heart selection banner opens until 22 January. Lucidscape resets, with 700 Clear Drops." },
+        { nama: t("1 Januari", "1 January"), id: "Banner pilihan From the Lake's Heart dibuka sampai 22 Januari. Lucidscape diulang, dengan 700 Clear Drop. The First Chiming, siaran karya penggemar untuk tahun baru, mulai pukul 17.00 WIB.", en: "The From the Lake's Heart selection banner opens until 22 January. Lucidscape resets, with 700 Clear Drops. The First Chiming, the New Year livestream with fan creations, starts at 10:00 UTC." },
         { nama: t("7 Januari", "7 January"), id: "Banner Drake dan putaran kedua login harian dimulai, dan banner Beryl selesai. Event Critter Crash: Roaming in Mor Pankh juga dibuka.", en: "Drake's banner and the second round of daily logins start, and Beryl's banner ends. The Critter Crash: Roaming in Mor Pankh event opens too." },
         { nama: t("16 Januari", "16 January"), id: "Limbo diulang, dengan 700 Clear Drop. Putaran sebelumnya dimulai 16 Desember.", en: "Limbo resets, with 700 Clear Drops. The previous round started on 16 December." },
         { nama: t("21 Januari", "21 January"), id: "Event Silhouettes Along the Thames, dengan 400 Clear Drop. Cuma sampai 28 Januari.", en: "The Silhouettes Along the Thames event, with 400 Clear Drops. It only runs until 28 January." },
@@ -272,6 +297,8 @@ export default {
         { nama: "3310 Clear Drop", id: "Dari cerita utama dan event baru. Chapter 14 dan Special Chapter-nya saja sudah memberi 2.130.", en: "From the new main story and events. Chapter 14 and its Special Chapter alone give 2,130." },
         { nama: t("Garment Voyager", "Voyager's garment"), id: "Gabungkan dua hadiah login, Roar Jukebox dan Cut-to-fit Garment.", en: "Combine two login rewards, the Roar Jukebox and the Cut-to-fit Garment." },
         { nama: t("Garment Regulus", "Regulus's garment"), id: "Login mulai 24 Desember.", en: "Log in from 24 December." },
+        { nama: "Just One More Sip", id: "60 Clear Drop dari game web Natal, bisa diambil sampai 28 Januari.", en: "60 Clear Drops from a Christmas web game, claimable until 28 January." },
+        { nama: "Hello, 2027!", id: "Hitung mundur di Discord resminya. Check-in sekali sehari: 2.000 pemain di hari 1 dan 2 membuka bahan upgrade untuk semua peserta, dan 5.000 pemain membuka 30 Clear Drop.", en: "A countdown on the official Discord. Check in once a day: 2,000 players on days 1 and 2 unlock growth materials for everyone who joins, and 5,000 players unlock 30 Clear Drops." },
         { nama: "37", id: "Bahan upgrade Euphoria dan satu Psychube, juga dari login.", en: "A Euphoria upgrade item and a Psychube, also from logging in." },
       ],
     },
@@ -296,7 +323,8 @@ export default {
         { nama: "Beginning of the Tale", id: "Sekitar 20 summon dari tugas pemula, ditambah 2 Psychube 5★.", en: "Around 20 summons from beginner tasks, plus 2 5★ Psychubes." },
         { nama: "After-Class Exercise", id: "460 Clear Drop dari latihan bertarung.", en: "460 Clear Drops from the combat lessons." },
         { nama: "The First Drop of Rain", id: "30 summon gratis, dan minimal satu karakter 6★ pasti kamu dapat di dalamnya.", en: "30 free summons, with at least one 6★ character guaranteed among them." },
-        { nama: t("Clear Drop lain", "More Clear Drops"), id: "Naikkan Bond karakter, lalu mainkan The Three Doors di Wanderings, Reflections, dan Depths of Myth di Reveries in the Rain.", en: "Raise character Bond, then play The Three Doors in Wanderings, Reflections, and Depths of Myth in Reveries in the Rain." },
+        { nama: t("Clear Drop lain", "More Clear Drops"), id: "Naikkan Bond: pakai karakternya bertarung, ketuk dia di layar utama, dan taruh di Wilderness. Lalu mainkan The Three Doors, Reflections, dan Depths of Myth.", en: "Raise Bond: use the character in battle, tap them on the home screen and place them in the Wilderness. Then play The Three Doors, Reflections and Depths of Myth." },
+        { nama: "Reflections", id: "Satu Reflection dibuka dengan 2 Penumbra Can. Kamu dapat 1 tiap minggu sesudah mengambil semua hadiah Weekly Activeness.", en: "Each Reflection opens with 2 Penumbra Cans. You get 1 a week after claiming all of your Weekly Activeness rewards." },
         { nama: "Unitone", id: "Pakai Unitone khusus The First Drop of Rain sebelum banner-nya selesai. Sisanya otomatis berubah jadi Unilog.", en: "Use the Unitones for The First Drop of Rain before you finish it. Leftovers turn into Unilogs automatically." },
         { nama: t("Ukuran unduhan", "Download size"), id: "Sejak versi 3.2, data gamenya sekitar 13 sampai 15 GB di HP dan 20 sampai 23 GB di PC. Pakai Wi-Fi.", en: "Since version 3.2 the game data takes about 13 to 15 GB on phones and 20 to 23 GB on PC. Use Wi-Fi." },
       ],
@@ -345,11 +373,13 @@ export default {
       { nama: "Kornblume", oleh: "windbow, fran & zero.day", url: "https://windbow27.github.io/kornblume/", id: "perencana bahan upgrade dan pencatat summon", en: "an upgrade material planner and summon tracker" },
       { nama: "Gnomon", oleh: "_remagi_", waktu: "2025-11", url: "https://reverse1999-gnomon.pages.dev/", id: "database karakter dan Psychube, plus panduan Reveries in the Rain", en: "a character and Psychube database, with a guide to Reveries in the Rain" },
       { nama: "Resonance Sheet", oleh: "bluforest, penguin132 & feell", waktu: "2026-12", url: "https://docs.google.com/spreadsheets/d/1iwL7Otp6IG797DIbQKZ632B4zRvIsJfbna7sPXVrtVk/", id: "susunan Resonance untuk hampir semua karakter, lengkap dengan pilihan kedua", en: "Resonance layouts for almost every character, with second options" },
-      { nama: "R1999 Team Rotations", oleh: "yawmoo", waktu: "2026-06", url: "https://docs.google.com/spreadsheets/d/1NoTA0Q-aQmhZemVMxEv6C9INUbjz5pOxb7XLXfGu4pk/", id: "urutan kartu tiap ronde untuk tim populer", en: "round-by-round card orders for popular teams" },
-      { nama: "Milagro Incomprensible", oleh: "hn_ks", waktu: "2026-08", url: "https://sites.google.com/view/milagro-incompresible/home", id: "infografis cara memainkan tiap tim", en: "infographics on how to play each team" },
+      { nama: "R1999 Team Rotations", oleh: "yawmoo", waktu: "2026-06", url: "https://docs.google.com/spreadsheets/d/1NoTA0Q-aQmhZemVMxEv6C9INUbjz5pOxb7XLXfGu4pk/", id: "urutan kartu tiap ronde untuk tim populer", en: "round-by-round card orders for popular teams", kelas: ["team-rotations"] },
+      { nama: "Milagro Incomprensible", oleh: "hn_ks", waktu: "2026-08", url: "https://sites.google.com/view/milagro-incompresible/home", id: "infografis cara memainkan tiap tim", en: "infographics on how to play each team", kelas: ["team-rotations"] },
       { nama: "Apeiron Cave", oleh: "vaevictis", waktu: "2025-06", url: "https://sites.google.com/view/apeironcave/home", id: "infografis karakter, Euphoria, dan cara memilih healer", en: "infographics on characters, Euphoria and choosing a healer" },
       { nama: "Reveries P0 Clears Database", oleh: { id: "banyak pemain", en: "many players" }, waktu: "2025-02", url: "https://docs.google.com/spreadsheets/d/1RW_8QqAyiIzuG0Zv0supj6aralSJsO1L3qVPYYxs_Og/", id: "tim yang menamatkan Reveries in the Rain tanpa Portrait", en: "teams that cleared Reveries in the Rain without Portraits" },
-      { nama: "3.3 Material Farming Guide", oleh: "Kenhel, penguin132 & vaevictis", waktu: "2026-03", url: "https://discord.com/channels/928141101846650890/1482689753764728872", id: "stage terbaik untuk tiap bahan upgrade", en: "the best stage for each upgrade material" },
+      { nama: "4.0 Material Farming Guide", oleh: "Kenhel", waktu: "2026-12", url: "https://discord.com/channels/928141101846650890/1586366313465643109", id: "stage terbaik untuk tiap bahan upgrade, juga untuk pemain yang baru sampai chapter 9", en: "the best stage for each upgrade material, including for players who are only up to chapter 9" },
+      { nama: "New Player Team Building Guide", oleh: "Ms. Radio", waktu: "2026-12", url: "https://discord.com/channels/928141101846650890/1581949316392558663", id: "panduan tim resmi untuk karakter limited versi 4.0", en: "the official team guide for the version 4.0 limited characters", kelas: ["limited-teams"] },
+      { nama: "Guide Index", oleh: "Ms. Radio", waktu: "2026-12", url: "https://discord.com/channels/928141101846650890/1519991692730564701", id: "daftar arketipe resmi, dengan urutan kartu untuk delapan arketipe", en: "the official archetype list, with card orders for eight archetypes", kelas: ["team-rotations"] },
       { nama: "R1999 Roster", oleh: "Underlotus", waktu: "2026-10", url: "https://underlotus.github.io/r1999-roster/", id: "membuat gambar koleksi karaktermu", en: "makes a picture of your character collection" },
     ],
   },
