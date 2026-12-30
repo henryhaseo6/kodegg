@@ -1,41 +1,33 @@
 {
  "v": 1,
  "game": {
-  "roblox:jujutsu-zero": {
-   "nama": "Jujutsu Zero",
-   "slug": "jujutsu-zero",
-   "pemain": 3160,
+  "roblox:mojave-valley": {
+   "nama": "Mojave Valley",
+   "slug": "mojave-valley",
+   "pemain": 1359,
    "jenis": "baru",
-   "sejak": "2026-12-30T00:14:24.815Z",
+   "sejak": "2026-12-30T01:06:57.109Z",
    "kode": [
     {
-     "code": "XMAS_lowklatetho",
-     "reward": "1500 Cursed Crystals and 500 Snowflakes",
+     "code": "CHRISTMAS2026",
+     "reward": null,
      "baru": true,
-     "resmi": true,
-     "s": "23bd37aff3",
+     "s": "e882b134ec",
      "bukti": {
       "sumber": [
-       "Beebom"
+       "Roblox Den"
       ],
-      "hadiahSumber": "1500 Cursed Crystals and 500 Snowflakes",
-      "resmi": [
-       {
-        "asal": "deskripsi game di Roblox",
-        "teks": "…\udf84 [BETA UPDATE - XMAS]\n- 50% OFF Gamepasses, 25% OFF Bundles\n- NEW Overworld Raid: Xmas Boss Rush\n- NEW Questline + 3 Mini-Bosses\n- NEW LIMITED Skins, Accessories and Gear Set\n- NEW FEATURES: Gift Share, Xmas Shop, Xmas Global Shop\n- QOL, Bug Fixes and More!\n\nXMAS_lowklatetho | 1.5K Crystals and 500 Snowflakes\n\n⚠️This is a BETA of the game, data will not reset.\n❓Available for all devices!"
-       }
-      ]
+      "resmi": []
      }
     }
    ],
    "titip": [
     {
-     "code": "XMAS_lowklatetho",
-     "reward": "1500 Cursed Crystals and 500 Snowflakes",
-     "firstSeenAt": "2026-12-29T12:22:51.290Z",
-     "resmi": true,
-     "date": "2026-12-29T23:01:47.666Z",
-     "bulk": true
+     "code": "CHRISTMAS2026",
+     "reward": "",
+     "denSejak": "2026-12-29T19:10:26.257Z",
+     "firstSeenAt": "2026-12-30T01:01:46.023Z",
+     "date": "2026-12-29T19:10:26.257Z"
     }
    ]
   }
