@@ -29,6 +29,7 @@
 // kode Discord game itu dari pengumuman sebelumnya dianggap mati.
 
 import { bahasaTeks, keInggris, hurufBiasa, BAHASA_SITUS, ZONA_BAHASA } from "./discord-bahasa.mjs";
+import { kembaranTanpaSeru } from "./seru-ganda.mjs";
 import { semuaBerlaku as semuaTanggal, tanggalBerlaku as tanggalTeks, selisihZona } from "./discord-tanggal.mjs";
 
 // Panjang kode maksimal (dinaikkan 40 → 60 atas permintaan pemilik situs, 17 Des
@@ -1000,6 +1001,14 @@ export function kodeDariPengumuman(teks, { asal = "", waktu = null } = {}) {
     if (!m || !/\d/.test(m[1]) || !/\d/.test(m[3]) || !jelasKode(rapikan(m[2])) || !layak(rapikan(m[2]))) continue;
     h.reward = rapikan(m[1]);
     tambah(m[2], m[3]);
+  }
+  // Kode yang sama ditulis lagi di ujung kalimat ("redeem 1MVISITAS!"): bukan kode kedua (seru-ganda.mjs).
+  for (const h of [...hasil]) {
+    const x = kembaranTanpaSeru(h.code, hasil.map((y) => y.code), siap.s), asli = x && hasil.find((y) => y.code === x);
+    if (!asli) continue;
+    asli.reward ??= h.reward;
+    asli.endsAt ??= h.endsAt;
+    hasil.splice(hasil.indexOf(h), 1);
   }
   pasangTanggal(hasil);
   // Bentuk kode yang LEBIH PANJANG dari KODE_MAKS (dalam `backtick`/**tebal**/
