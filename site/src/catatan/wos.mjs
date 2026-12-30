@@ -64,8 +64,8 @@ export default {
     },
     {
       sampai: "2027-01-04T23:59:59Z",
-      id: ["Glorious Endeavor, 31 Desember 07.00 WIB sampai 5 Januari 06.59 WIB", "Kerjakan Daily Missions di New Year's Prelude untuk Harmony Points. Commission-nya memberi Silver Shells untuk Silverfrost Shop, yang berisi dekorasi Polar Hothouse, chat skin Snowdrift Dreamland, dan nameplate Memories of Time. Sesudah event, Silver Shells tetap tersimpan, tapi New Year Points direset. Event ini cuma ada di State yang memenuhi syarat."],
-      en: ["Glorious Endeavor, 31 December 00:00 to 4 January 23:59 UTC", "Do the Daily Missions in New Year's Prelude for Harmony Points. Its commissions give Silver Shells for the Silverfrost Shop, which has the Polar Hothouse decoration, the Snowdrift Dreamland chat skin and the Memories of Time nameplate. After the event Silver Shells are kept, but New Year Points are reset. Only eligible States have this event."],
+      id: ["Glorious Endeavor, 31 Desember 07.00 WIB sampai 5 Januari 06.59 WIB", "Kerjakan Daily Missions di New Year's Prelude untuk Harmony Points. Commission-nya memberi Silver Shells untuk Silverfrost Shop, yang berisi dekorasi Polar Hothouse, chat skin Snowdrift Dreamland, dan nameplate Memories of Time. Sesudah event, Silver Shells tetap tersimpan, tapi New Year Points dan progres hadiah toko direset. Event ini cuma ada di State yang memenuhi syarat."],
+      en: ["Glorious Endeavor, 31 December 00:00 to 4 January 23:59 UTC", "Do the Daily Missions in New Year's Prelude for Harmony Points. Its commissions give Silver Shells for the Silverfrost Shop, which has the Polar Hothouse decoration, the Snowdrift Dreamland chat skin and the Memories of Time nameplate. After the event Silver Shells are kept, but New Year Points and the shop's reward progress are reset. Only eligible States have this event."],
     },
     {
       sampai: "2027-01-09T23:59:00Z",
