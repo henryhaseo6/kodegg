@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T05:47:41.186Z",
+ "updatedAt": "2026-12-30T06:14:34.904Z",
  "v": 1,
  "jadwal": {
   "1-anime-speed": [
@@ -938,6 +938,14 @@
     "judul": "NEW YEARS EVENT",
     "mulai": "2027-01-02T17:00:04.994Z",
     "akhir": "2027-01-03T17:00:04.994Z"
+   }
+  ],
+  "cook-and-sell": [
+   {
+    "id": "8347638162463523435",
+    "judul": "NEW YEAR'S EVE UPDATE",
+    "mulai": "2026-12-31T12:00:06.671Z",
+    "akhir": "2027-01-08T18:00:06.671Z"
    }
   ],
   "cookie-playground": [
@@ -2532,7 +2540,7 @@
    {
     "id": "3809190752477643416",
     "judul": "BACKWARDS WEEKEND",
-    "mulai": "2026-12-30T22:00:46.694Z",
+    "mulai": "2026-12-30T14:00:46.694Z",
     "akhir": "2027-01-04T04:59:46.694Z"
    },
    {
@@ -3883,7 +3891,7 @@
   "build-a-striker": [
    {
     "id": "7269073680647455331",
-    "judul": "NEW CONTENT + AA",
+    "judul": "YUKIMIYA + HIORI",
     "mulai": "2026-12-26T14:00:31.133Z",
     "akhir": "2027-01-02T13:55:31.133Z"
    }
@@ -5035,12 +5043,6 @@
    }
   ],
   "harbor-havoc": [
-   {
-    "id": "8867237223169393265",
-    "judul": "Holiday Havoc",
-    "mulai": "2026-12-11T18:00:00.000Z",
-    "akhir": "2026-12-30T05:59:59.000Z"
-   },
    {
     "id": "3928873838701576856",
     "judul": "Harbor New Years",
