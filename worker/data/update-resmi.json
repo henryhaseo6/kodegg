@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T17:07:12.086Z",
+ "updatedAt": "2026-12-30T17:32:06.240Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -3948,6 +3948,22 @@
     "isi": {
      "id": "Ada 12 custom floors baru plus 1 rahasia, dan group voting dihapus. Saat over quota, floors bisa dilewati dengan sisa $ dihitung ke floor berikutnya; bug transformasi skinwalker diperbaiki.",
      "en": "There are 12 new custom floors plus 1 secret one, and group voting is removed. When over quota, you can skip floors, with remaining $ counting towards the next floor; a skinwalker transform bug is fixed."
+    }
+   }
+  ],
+  "doomsday-defense": [
+   {
+    "id": "1587885102095147139",
+    "waktu": "2026-12-30T17:28:16.708Z",
+    "url": "https://discord.com/channels/1580292175906869372/1584247412925538344/1587885047107686521",
+    "jenis": "update",
+    "judul": {
+     "id": "Perbaikan ring dan hadiah event",
+     "en": "Ring visibility and event rewards fix"
+    },
+    "isi": {
+     "id": "Ring dibuat lebih mudah terlihat dan hadiah event diperbaiki.",
+     "en": "Rings are easier to see and event rewards were fixed."
     }
    }
   ],
@@ -16921,7 +16937,15 @@
   "1587878114929830806": "494db20af87d",
   "1587877984595894475": "9bef670ddaa7",
   "1587878030498438994": "ba09a777e4d7",
-  "1587870591246312988": "6d393dd3db40"
+  "1587870591246312988": "6d393dd3db40",
+  "1587884313393889582": "58eced786636",
+  "1587885102095147139": "ddd65108dae5",
+  "1587884348986757121": "04febc771c4a",
+  "1587884911975596273": "c3786ddc1dbd",
+  "1587884940190683218": "700731786478",
+  "1587884965272752302": "51808bf88fb8",
+  "1587884992430743765": "fa3e95b0b035",
+  "1587885023787360318": "48a454895e18"
  },
  "grupPada": [
   "2026-12-30T10:07:10.068Z",
