@@ -45,8 +45,8 @@ export default {
     },
     {
       sampai: "2027-01-05T16:30:00Z",
-      id: ["Style masih berganti sampai 5 Januari", "Berikutnya 1, 3, dan 5 Januari. Namanya dirahasiakan. Developer juga memasang event \"Something comes tomorrow\" di Roblox untuk 31 Desember, 23.30 WIB, tanpa menyebut isinya."],
-      en: ["Styles keep changing until 5 January", "Next are 1, 3 and 5 January. The names are secret. The developer has also scheduled a Roblox event called \"Something comes tomorrow\" for 31 December, 16:30 UTC, without saying what it is."],
+      id: ["Style masih berganti sampai 5 Januari", "Berikutnya 1, 3, dan 5 Januari. Namanya dirahasiakan. Developer juga memasang event \"Something comes tomorrow\" di Roblox dari 31 Desember, 23.30 WIB sampai 1 Januari, 23.00 WIB, tanpa menyebut isinya."],
+      en: ["Styles keep changing until 5 January", "Next are 1, 3 and 5 January. The names are secret. The developer has also scheduled a Roblox event called \"Something comes tomorrow\" from 31 December, 16:30 UTC to 1 January, 16:00 UTC, without saying what it is."],
     },
     {
       sampai: "2026-12-31T23:59:00Z",
@@ -829,8 +829,8 @@ export default {
     },
     {
       soal: "update",
-      id: ["Update keluar setiap Sabtu malam", "Biasanya pukul 23.30 WIB, atau 22.30 WIB saat Amerika memakai jam musim panas. Update 102 keluar 26 Desember."],
-      en: ["Updates arrive every Saturday", "Usually at 16:30 UTC, or 15:30 UTC during US daylight saving time. Update 102 came out on 26 December."],
+      id: ["Update biasanya keluar Sabtu malam", "Jamnya 23.30 WIB, atau 22.30 WIB saat Amerika memakai jam musim panas. Update 102 keluar 26 Desember. Update mingguan berikutnya dijadwalkan Jumat, 1 Januari, 23.30 WIB."],
+      en: ["Updates usually arrive on Saturday", "They come out at 16:30 UTC, or 15:30 UTC during US daylight saving time. Update 102 came out on 26 December. The next weekly update is scheduled for Friday, 1 January, 16:30 UTC."],
     },
     {
       id: ["Pilih targetmu sebelum memutar", "Di menu spin kamu bisa memilih style SECRET yang diincar. Mengganti pilihan tidak menghapus pity yang sudah terkumpul. SECRET yang kamu dapat sebelum pity juga ikut dihitung sebagai Coinflip."],
