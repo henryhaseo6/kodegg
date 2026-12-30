@@ -1,5 +1,5 @@
 // Catatan KodeGG untuk Blade Odyssey (Roblox, TaleSun Studios). Bahan: #announcements, #updates, #codes, dan #faq Discord resminya
-// (26 Sep sampai 16 Des 2026, diekspor pemilik situs 22 Des 2026; Update 6, 6.1, dan v6.5 dari #updates, 23, 25, dan 29 Des; kodenya di worker/src/pengumuman-manual.mjs), wiki resmi yang
+// (26 Sep sampai 16 Des 2026, diekspor pemilik situs 22 Des 2026; Update 6, 6.1, v6.5, dan hotfix 6.5 dari #updates, 23, 25, 29, dan 30 Des; kodenya di worker/src/pengumuman-manual.mjs), wiki resmi yang
 // ditautkan developer 25 Okt, dan halaman Roblox gamenya. Sembilan gambar di #faq (13 Des) ditulis ulang jadi tabel di
 // blade-odyssey-tabel.mjs, lalu diperbarui dari sepuluh gambar #faq tanggal 29 Des. Halaman topiknya di blade-odyssey-topik.mjs,
 // dari tanya jawab pemain dan kartu build staf di #chat, 24 sampai 29 Des.
@@ -30,8 +30,9 @@ export default {
   },
   gambarMilik: "TaleSun Studios",
   gambarAsal: t("dari Discord dan halaman Roblox resminya", "comes from its official Discord and Roblox page"),
-  diperbarui: "2026-12-29T18:55:00Z",
+  diperbarui: "2026-12-30T15:23:00Z",
   revisi: [
+    { waktu: "2026-12-30T15:23:00Z", di: ["panduan", "builds", "races-traits"], id: "Ditambah: sejak hotfix 6.5, Soul Fruit bisa dibeli di Charlotte's Shop seharga 6.000.000 Gold sesudah questline Charlotte selesai.", en: "Added: since hotfix 6.5, the Soul Fruit can be bought at Charlotte's Shop for 6,000,000 Gold once her questline is finished." },
     { waktu: "2026-12-29T18:55:00Z", di: ["panduan"], id: "Ditambah: empat halaman topik (build, leveling, Boss Rush, race dan trait), tier list staf, 11 aksesori, 4 title, dan drop di Elbaf. Level pulau dan peluang drop mengikuti daftar resmi 29 Desember.", en: "Added: four topic pages (builds, leveling, Boss Rush, races and traits), the staff tier list, 11 accessories, 4 titles and the Elbaf drops. Island levels and drop odds follow the official list of 29 December." },
   ],
   ringkas: t(
@@ -144,11 +145,11 @@ export default {
     },
     {
       judul: t("World boss dan race dari quest", "World boss and quest races"),
-      ket: t("Dari catatan Update 4, 5, 6, 6.1, dan v6.5, serta daftar resmi 29 Desember.", "From the notes of Updates 4, 5, 6, 6.1 and v6.5 and the official lists of 29 December."),
+      ket: t("Dari catatan Update 4, 5, 6, 6.1, v6.5, dan hotfix 6.5, serta daftar resmi 29 Desember.", "From the notes of Updates 4, 5, 6, 6.1, v6.5 and hotfix 6.5 and the official lists of 29 December."),
       baris: [
         { nama: "Abyss Dragon", id: "Sejak Update 6 muncul di Shadow Realm, di waktu yang sama di semua server. Sejak v6.5, tiap 3 jam yang muncul adalah Abyss Dragon atau King of Beasts. Semua yang membantu mendapat hadiah.", en: "Since Update 6 it spawns in the Shadow Realm, at the same time in every server. Since v6.5, either the Abyss Dragon or the King of Beasts appears every 3 hours. Everyone who helps gets rewards." },
         { nama: "King of Beasts", kelas: "boss-rush", id: "World boss baru dari v6.5. Saat darahnya tinggal 50%, ia masuk fase kedua: serangannya lebih cepat, ditambah cincin api dan hujan meteor. King of Beasts Eye darinya dipakai untuk membuat Dragon Fruit.", en: "The new world boss from v6.5. At 50% health he enters his second phase, with faster attacks, burning rings and a meteor storm. His King of Beasts Eye is used to craft the Dragon Fruit." },
-        { nama: "Charlotte's Tea Party", kelas: "races-traits", id: "50 quest dari Charlotte, yang kamu temui dengan memanjat menara di Sky Island. Quest-nya tersebar di berbagai pulau, Dungeon Tower, Boss Rush, Shura Island, dan world boss. Hadiah akhirnya Soul Fruit.", en: "50 quests from Charlotte, whom you meet by climbing the tower on Sky Island. They take you across the islands, the Dungeon Tower, Boss Rush, Shura Island and the world bosses. Finishing it earns you the Soul Fruit." },
+        { nama: "Charlotte's Tea Party", kelas: "races-traits", id: "50 quest dari Charlotte, yang kamu temui dengan memanjat menara di Sky Island. Quest-nya tersebar di berbagai pulau, Dungeon Tower, Boss Rush, Shura Island, dan world boss. Hadiah akhirnya Soul Fruit. Sesudah itu Charlotte juga menjualnya seharga 6.000.000 Gold, dan kamu bisa membelinya berkali-kali.", en: "50 quests from Charlotte, whom you meet by climbing the tower on Sky Island. They take you across the islands, the Dungeon Tower, Boss Rush, Shura Island and the world bosses. Finishing it earns you the Soul Fruit. After that Charlotte also sells it for 6,000,000 Gold, as many times as you want." },
         { nama: "The Ghoul's Hunger", kelas: "races-traits", id: "100 quest dari Kaneki di Neon Oasis. Hadiah akhirnya race Ghoul.", en: "100 quests with Kaneki on Neon Oasis. Finishing it unlocks the Ghoul race." },
         { nama: "The Gambler's Odyssey", kelas: "races-traits", id: "77 quest dari Lucky Lou di Neon Oasis. Hadiah akhirnya race Gambler. Sejak Update 6 tidak ada lagi quest roll trait. Update 6.1 menurunkan target Gold-nya: The Big Pot jadi 1M (tadinya 5M), quest 32 jadi 500K, dan quest 5 jadi 150K. Gold yang sudah terkumpul tetap dihitung.", en: "77 quests with Lucky Lou on Neon Oasis. Finishing it unlocks the Gambler race. Since Update 6 it no longer asks for trait rolls. Update 6.1 lowered its Gold goals: The Big Pot needs 1M (was 5M), quest 32 needs 500K and quest 5 needs 150K. Gold you already earned still counts." },
         { nama: t("Hadiah lain", "Other rewards"), id: "The Ghoul's Hunger dan The Gambler's Odyssey masing-masing juga memberi 10 Trait Crystal, ditambah Gold dan Essence of Rebirth.", en: "The Ghoul's Hunger and The Gambler's Odyssey also give 10 Trait Crystals each, plus Gold and Essence of Rebirth." },

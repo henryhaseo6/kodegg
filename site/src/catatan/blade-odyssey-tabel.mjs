@@ -166,7 +166,7 @@ export const FRUIT = {
     ["Lightning Fruit", M, beli("Arber")],
     ["Titan Fruit", "Vitality", beli("Weird Girl")],
     ["Dragon Fruit", "–", t("Craft di Arber, Sky Island: King of Beasts Eye dan 2,000,000 Gold", "Crafted by Arber on Sky Island: King of Beasts Eye and 2,000,000 Gold")],
-    ["Soul Fruit", belum, t("Selesaikan questline Charlotte's Tea Party", "Finish the Charlotte's Tea Party questline")],
+    ["Soul Fruit", belum, t("Selesaikan questline Charlotte's Tea Party. Sesudah itu juga dijual di Charlotte's Shop: 6,000,000 Gold", "Finish the Charlotte's Tea Party questline. After that it is also sold at Charlotte's Shop: 6,000,000 Gold")],
   ]),
 };
 
