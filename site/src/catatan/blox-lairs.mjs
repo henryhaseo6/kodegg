@@ -142,10 +142,10 @@ const lairs = {
 
 export const topik = [
   halaman("lairs", "Lairs & Fruit Shards", lairs, {
-    judul: n("Lairs dan Fruit Shards Blox Fruits", "Blox Fruits Lairs and Fruit Shards"),
-    topik: n("Dragon Lair, Venom Lair & Warna Shard", "Dragon Lair, Venom Lair & Shard Colors"),
+    judul: n("Lairs Blox Fruits", "Blox Fruits Lairs"),
+    topik: n("Dragon Lair, Venom Lair & Shard", "Dragon Lair, Venom Lair & Shards"),
     kartu: n("Pintu dan bos, batas rank, dan sumber tiap shard.", "Entrances and bosses, rank limits and shard sources."),
-    ringkas: n("Pintu lair dan bosnya, ciri Dragon dan Venom lair, sumber tiap warna shard, serta form North dan Crawler.", "Lair entrances and bosses, signs of the Dragon and Venom lairs, where each shard drops, and North and Crawler."),
+    ringkas: n("Cara dapat Dragon lair dan Venom lair, isi Burning, Crystal, Demonic, dan Skyward Entrance, serta sumber tiap warna shard.", "How to get the Dragon and Venom lairs, what the Burning, Crystal, Demonic and Skyward Entrances hold, and shard sources."),
     utama: { posisi: 6, id: "Venom Rework. Gambar: Gamer Robot Inc", en: "Venom Rework. Art: Gamer Robot Inc" },
     fakta: [[n("Lokasi", "Where"), n("Third Sea, disarankan Danger Level 6", "Third Sea, Danger Level 6 suggested")], [n("Dragon lair", "Dragon lair"), n("Dari Burning Entrance", "From a Burning Entrance")], [n("Venom lair", "Venom lair"), n("Dari Demonic Entrance", "From a Demonic Entrance")]],
   }),
