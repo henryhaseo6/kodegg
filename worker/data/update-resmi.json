@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T02:21:50.073Z",
+ "updatedAt": "2026-12-30T02:31:56.018Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -5307,6 +5307,35 @@
    }
   ],
   "gov": [
+   {
+    "id": "1587657267095011421",
+    "waktu": "2026-12-30T02:00:17.765Z",
+    "url": "https://discord.com/channels/946719263866101821/946719766758973460/1587651512694214769",
+    "jenis": "event",
+    "sampai": "2027-01-22",
+    "judul": {
+     "id": "New Year Special Rerun & Limited Costume Reruns",
+     "en": "New Year Special Rerun & Limited Costume Reruns"
+    },
+    "isi": {
+     "id": "SSR Snow White: Heavy Arms tersedia lagi di New Year's Special Recruit, bersama rerun enam limited costume. Periodenya 1 Januari 2027 pukul 00:00 sampai 22 Januari 2027 pukul 04:59 (UTC+9).",
+     "en": "SSR Snow White: Heavy Arms is available again in the New Year's Special Recruit, along with reruns of six limited costumes. The period is 1 January 2027, 00:00 to 22 January 2027, 04:59 (UTC+9)."
+    },
+    "rincian": {
+     "id": [
+      "Special Recruit: SSR Snow White: Heavy Arms, Pilgrim berbaju putih bersenjata baru, kembali di New Year's Special Recruit",
+      "Limited Costume: Helm - Chandelier, Dolla - Dark Rose, Zwei - First Festa, Ein - Handmade Festa",
+      "Limited Costume: Quency: Escape Queen - Masquerade Swan dan Emma: Tactical Upgrade - Secret Therapy",
+      "Periode: 1 Januari 2027 pukul 00:00 sampai 22 Januari 2027 pukul 04:59 (UTC+9), untuk Special Recruit dan costume"
+     ],
+     "en": [
+      "Special Recruit: SSR Snow White: Heavy Arms returns in the New Year's Special Recruit",
+      "Limited Costume: Helm - Chandelier, Dolla - Dark Rose, Zwei - First Festa, Ein - Handmade Festa",
+      "Limited Costume: Quency: Escape Queen - Masquerade Swan and Emma: Tactical Upgrade - Secret Therapy",
+      "Period: 1 January 2027, 00:00 to 22 January 2027, 04:59 (UTC+9), for both the Special Recruit and the costumes"
+     ]
+    }
+   },
    {
     "id": "1587400706862620843",
     "waktu": "2026-12-29T09:01:09.360Z",
@@ -15977,7 +16006,8 @@
   "1587621308299871223": "befa7e349a23",
   "1586141559740368231": "4962a0bcea0b",
   "1587651684073490505": "39ad22fdeb86",
-  "1587654715863470083": "3358e87e8150"
+  "1587654715863470083": "3358e87e8150",
+  "1587657267095011421": "31d5178baae4"
  },
  "grupPada": [
   "2026-12-29T09:13:43.760Z",
