@@ -7935,3 +7935,17 @@ Kode:
 - **NOCLIP** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
 Catatan AI: Daftar kode di bawah judul CODES tanpa hadiah yang disebut. Bagian pemberitahuan kepemilikan diabaikan karena bukan kode.
 
+## 2026-12-30 04:06 UTC — API (claude-haiku-5-5)
+Dibaca 1 deskripsi · 4 kode · 0 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+### Magic School RP · 1310 pemain · [deskripsi](https://www.roblox.com/games/95030242252551/)
+Versi 2026-12-30 04:01 UTC · berubah +1/−1 baris
+  + `📜 Complete requests, earn Gold, and explore the town.`
+  − `📜 Complete requests, earn Coins, and explore the town.`
+Kode:
+- **10KLIKES** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **2MVISITS** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **4KCCU** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **DEMONKINREALM** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+Catatan AI: Empat kode diambil dari daftar setelah label Codes. Kalimat 'New code at 20,000 likes!' adalah target like, bukan kode.
+
