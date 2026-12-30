@@ -9302,6 +9302,144 @@
    "kode": [],
    "mati": [],
    "ragu": []
+  },
+  "1587884313393889582": {
+   "sidik": "7231cb4df542",
+   "versi": 2,
+   "waktu": "2026-12-30T17:31:27.318Z",
+   "kode": [
+    "4KCCU",
+    "5KCCU",
+    "SUPERIOR"
+   ],
+   "hadiah": {
+    "4kccu": "10 Trait Rerolls + 2,000 Gems",
+    "5kccu": "15 Trait Rerolls + 3,000 New Year Coins + 10 Stat Cubes",
+    "superior": "10 Trait Rerolls + 5 Curse Tokens + 50 New Year Stamps"
+   },
+   "mati": [],
+   "ragu": [],
+   "tinjau": {
+    "4kccu": "kode",
+    "5kccu": "kode",
+    "superior": "kode"
+   }
+  },
+  "1587884348986757121": {
+   "sidik": "d60477a9f98b",
+   "versi": 2,
+   "waktu": "2026-12-30T17:31:27.318Z",
+   "kode": [
+    "4KCCU",
+    "5KCCU",
+    "SUPERIOR"
+   ],
+   "hadiah": {},
+   "mati": [],
+   "ragu": [],
+   "tinjau": {
+    "4kccu": "kode",
+    "5kccu": "kode",
+    "superior": "kode"
+   }
+  },
+  "1587884911975596273": {
+   "sidik": "4d5d301f4281",
+   "versi": 2,
+   "waktu": "2026-12-30T17:31:27.318Z",
+   "kode": [
+    "SHINY_ROCKS"
+   ],
+   "hadiah": {
+    "shiny_rocks": "shiny rocks"
+   },
+   "mati": [],
+   "ragu": [],
+   "tinjau": {
+    "shiny_rocks": "kode"
+   }
+  },
+  "1587884940190683218": {
+   "sidik": "34d3b07181f6",
+   "versi": 2,
+   "waktu": "2026-12-30T17:31:27.318Z",
+   "kode": [
+    "EVEN_SHINIER_ROCKS"
+   ],
+   "hadiah": {},
+   "mati": [],
+   "ragu": [],
+   "tinjau": {
+    "even_shinier_rocks": "kode"
+   }
+  },
+  "1587884965272752302": {
+   "sidik": "5632db10c7c6",
+   "versi": 2,
+   "waktu": "2026-12-30T17:31:27.318Z",
+   "kode": [
+    "SHINY_SOCKS"
+   ],
+   "hadiah": {},
+   "mati": [],
+   "ragu": []
+  },
+  "1587884992430743765": {
+   "sidik": "08c7fd1dd51b",
+   "versi": 2,
+   "waktu": "2026-12-30T17:31:27.318Z",
+   "kode": [
+    "THIS_ONE_ISNT_COAL"
+   ],
+   "hadiah": {},
+   "mati": [],
+   "ragu": [],
+   "tinjau": {
+    "this_one_isnt_coal": "kode"
+   }
+  },
+  "1587885023787360318": {
+   "sidik": "76646925a914",
+   "versi": 2,
+   "waktu": "2026-12-30T17:31:27.318Z",
+   "kode": [
+    "HURRY_BEFORE_ITS_GONE",
+    "SHINY_ROCKS",
+    "EVEN_SHINIER_ROCKS",
+    "SHINY_SOCKS",
+    "THIS_ONE_ISNT_COAL"
+   ],
+   "hadiah": {
+    "hurry_before_its_gone": "67 Yen",
+    "shiny_rocks": "100 Gems",
+    "even_shinier_rocks": "200 Gems",
+    "shiny_socks": "Coal",
+    "this_one_isnt_coal": "100 Gems"
+   },
+   "mati": [],
+   "ragu": [],
+   "tinjau": {
+    "shiny_socks": "kode"
+   }
+  },
+  "1587885102095147139": {
+   "sidik": "b6692a927cfc",
+   "versi": 2,
+   "waktu": "2026-12-30T17:31:32.028Z",
+   "kode": [],
+   "mati": [],
+   "ragu": []
+  },
+  "1587885135590850802": {
+   "sidik": "9a7b2951274e",
+   "versi": 2,
+   "waktu": "2026-12-30T17:31:27.318Z",
+   "kode": [
+    "6KCCU"
+   ],
+   "hadiah": {},
+   "mati": [],
+   "ragu": []
   }
  }
 }
