@@ -2,6 +2,9 @@
 // #trading-access & forum panduan di Discord resminya sejak Agustus 2025 (disalin pemilik situs 18–19 Des 2026; kodenya di worker/src/
 // riwayat-acx.mjs & pengumuman-manual.mjs), wiki resmi 32x, deskripsi resmi & API Roblox, dan
 // data kode kita. Nama event, item, dan angka verbatim. Tak ada yang diuji di dalam game.
+// 30 Des 2026: channel pertanyaan 28 sampai 30 Des, FAQ, dan forum macro (diekspor pemilik situs), serta tier list dihitung ulang.
+// Halaman topiknya di anime-crusaders-topik.mjs.
+import { topik, g } from "./anime-crusaders-topik.mjs";
 const kanal = (pesan) => `https://discord.com/channels/1216386578856022066/1399381537983823992/${pesan}`;
 const wiki = (halaman) => `https://wiki.32x.dev/game/anime-crusaders/updates/${halaman}`;
 
@@ -14,35 +17,35 @@ export default {
       en: "The update history of Anime Crusaders X since Early Access, including the months when the game closed and came back under a new name. The codes released with each update are listed too.",
     },
     panduan: {
-      id: "Cara mendapat unit terbaik, relic dan trait yang cocok, sumber Trait Remnants gratis, dan kiat dari developer.",
-      en: "How to get the best units, which relics and traits fit, free Trait Remnants, and tips from the developer.",
+      id: "Tier list, cara mendapat Ruki sampai Yorychi, relic dan trait yang cocok, Trait Remnants gratis, dan kode macro.",
+      en: "Tier list, how to get everyone from Ruki to Yorychi, fitting relics and traits, free Trait Remnants and macro codes.",
     },
   },
-  diperbarui: "2026-12-24T19:19:00Z",
+  gambarMilik: "32x",
+  gambarAsal: { id: "dari halaman Roblox dan Discord resminya", en: "comes from its Roblox page and official Discord" },
+  diperbarui: "2026-12-30T08:48:00Z",
+  revisi: [
+    { waktu: "2026-12-30T08:48:00Z", di: ["panduan", "update"], id: "Lima halaman topik baru: Snowfall Siege, Frozen Sigils, Skill Tree, Macro, dan Builds. Tier list dihitung ulang sesudah Update 12.0, langkah Yorychi dan mode mingguan ditambahkan, dan pity Crusader diperbarui.", en: "Five new topic pages: Snowfall Siege, Frozen Sigils, Skill Tree, Macro and Builds. The tier list was recounted after Update 12.0, the Yorychi steps and weekly modes were added, and the Crusader pity was updated." },
+  ],
   ringkas: {
     id: "Anime Crusaders X adalah game tower defense bertema anime buatan grup 32x: kumpulkan unit, naikkan levelnya, lalu tahan gelombang musuh. Game ini rilis September 2025, ditutup 7 Oktober 2026, dan buka lagi 16 November 2026 tanpa mereset data pemain. Kodenya hampir selalu muncul di sekitar update. Di bulan Desember ini ada kode sebelum update, kode saat jadwalnya mundur, kode saat update masuk, dan kode setelah bug diperbaiki.",
     en: "Anime Crusaders X is an anime tower defense game by the group 32x: collect units, level them up, and hold off waves of enemies. It launched in September 2025, closed on 7 October 2026, and reopened on 16 November 2026 without resetting player data. Its codes almost always arrive around an update. This December brought codes before the update, when it was delayed, when it went live, and after bugs were fixed.",
   },
   mendatang: [
     {
-      sampai: "2026-12-28T12:00:00Z",
-      id: ["Currency boost 250% selama akhir pekan ini", "Diumumkan 24 Desember bersama kode MERRYCHRISTMASEVEAC. Developer menyebutnya boost besar terakhir, dan jam berakhirnya tidak ditulis."],
-      en: ["250% currency boost for this weekend only", "It was announced on 24 December together with the code MERRYCHRISTMASEVEAC. The developer calls it the final major boost and did not give an end time."],
-    },
-    {
-      sampai: "2027-01-01T00:00:00Z",
-      id: ["Event Natal berikutnya segera rilis", "Developer menulisnya pada 24 Desember, tanpa tanggal."],
-      en: ["Another Christmas event is coming really soon", "The developer said so on 24 December, without giving a date."],
-    },
-    {
-      sampai: "2026-12-25T08:37:00Z",
-      id: ["Snowflakes +70% sampai sekitar 25 Desember", "Boost ini diumumkan 21 Desember untuk 4 hari, bersama kode CHRISTMASSPIRITRUKIA. Jam berakhirnya tidak ditulis developer."],
-      en: ["Snowflakes +70% until around 25 December", "The boost was announced on 21 December for 4 days, together with the code CHRISTMASSPIRITRUKIA. The developer did not give an end time."],
-    },
-    {
       sampai: "2026-12-31T17:00:00Z",
       id: ["Christmas Calendar sampai 31 Desember", "Main 1 jam sehari untuk klaim hadiah hari itu, yaitu 30,000 Snowflakes atau 75 Trait Remnants. Hadiah Day 31 berisi 300,000 Snowflakes dan 200 Trait Remnants, dan butuh minimal 15 hari login."],
       en: ["Christmas Calendar until 31 December", "Play for 1 hour a day to claim that day's gift: 30,000 Snowflakes or 75 Trait Remnants. The Day 31 gift holds 300,000 Snowflakes and 200 Trait Remnants, and needs at least 15 days of logins."],
+    },
+    {
+      sampai: "2027-01-01T00:00:00Z",
+      id: ["Abyss Tower reset tanggal 1 Januari", "Ambil dulu bintang yang masih bisa kamu dapat. Hadiahnya sampai 1,020 Trait Remnants per bulan, dan hitungannya mulai lagi tiap tanggal 1."],
+      en: ["The Abyss Tower resets on 1 January", "Collect the stars you can still get first. It pays up to 1,020 Trait Remnants a month, and the count starts over on the 1st."],
+    },
+    {
+      sampai: "2027-01-08T00:00:00Z",
+      id: ["Event Natal berikutnya", "Pada 24 Desember developer menulis bahwa event-nya segera rilis. Sampai 30 Desember kami belum menemukan tanggalnya."],
+      en: ["Another Christmas event", "On 24 December the developer said it is coming really soon. As of 30 December we have not found a date."],
     },
   ],
   // Ejaan yang gampang keliru kalau diketik sendiri; hanya tampil selama kodenya masih aktif.
@@ -59,41 +62,60 @@ export default {
     id: ["Server kodenya juga kadang mati. Cek \"Anime Crusaders codes API\" di", "halaman status resmi 32x", "Kalau tertulis Down, tunggu dulu sebelum menyimpulkan kodenya kedaluwarsa."],
     en: ["The code servers also go down at times. Check \"Anime Crusaders codes API\" on the", "official 32x status page", "If it says Down, wait before deciding that a code has expired."],
   },
-  // Dihitung 18 Des 2026 dari api/tier-lists wiki resmi: 100 daftar dengan dukungan terbanyak →
-  // dibuat/diedit sejak Update 11.5 (7 Des 22:04 UTC) dan ≥30 unit = 11 daftar. Angka = jumlah
-  // daftar yang menaruh unit itu di kategori "Meta"; peran = kategori yang paling sering dipilih.
-  //   Hill: Akuzo, Einz, Barusu, Goju, Dracula 11; Gilgamesh, Puci 10; Brulo 9; Tanjuru 7
-  //   Ground: Gol D., Itashi 11; Tsukishibo, Kameki, Michuro, Arriva 10; Tengin 8; Sanomi, Sun Woo 6
-  //   Buff: Mr. Champion, Useless Goddess 11; Yorychi, Goko, Falcon, Eskanoor 10; Albaddy, Sun God 9;
-  //   Zero, AI 6 · CC: Jootaru 9; Beyond Heaven 8; Jolin, Giomai 7; Lao, Ayzen 6
+  // Dihitung 30 Des 2026 dari halaman tier list wiki resmi: 100 daftar dengan dukungan terbanyak → dibuat/diedit sejak Update 12.0
+  // (18 Des 12:18 UTC), ≥30 unit, dan memuat unit 12.0 = 12 daftar. Angka = jumlah daftar yang menaruh unit itu di kategori "Meta".
+  //   12: Ruki, Einz, Akuzo VS Renkuro, Barusu, Goju VS Sukuno, Kameki, Gol D., Tsukishibo, Itashi, Mr. Champion, Useless Goddess
+  //   11: Gilgamesh, Ulqio, Rainheart, Chopa, Falcon, Jootaru · 10: Ferun, Beyond Heaven, Brulo, Puci, Davido, Michuro, Juzo, Albaddy,
+  //   Yorychi, Dracula, Sun God VS Dragon, Kurimi, Giomai · 9: Goko (God), Lao · 8: Eskanoor, Jolin · 6: Esdead, Arriva
+  // Ruki, Goju VS Sukuno, dan Puci dipilih hampir sama sering di Hill dan Crowd Control; ditulis di Hill saja.
   tier: {
-    judul: { id: "Unit terbaik menurut 11 tier list pemain", en: "Best units according to 11 player tier lists" },
+    judul: { id: "Unit terbaik menurut 12 tier list pemain", en: "Best units according to 12 player tier lists" },
     ket: {
-      id: "Ini pendapat pemain, bukan tier list resmi developer. Dari 100 tier list dengan dukungan terbanyak di Wiki dalam game, kami ambil 11 yang dibuat atau diedit setelah update Demon Slayer dan berisi minimal 30 unit. Yang teratas punya lebih dari 61 ribu dukungan. S berarti unit itu masuk kategori Meta di 9 daftar atau lebih, dan A di 6 sampai 8 daftar. Unit dari CHRISTMAS P1 belum masuk hitungan. Daftar aslinya ada di",
-      en: "This is player opinion, not an official tier list from the developer. From the 100 most upvoted tier lists in the in-game Wiki, we took the 11 that were made or edited after the Demon Slayer update and contain at least 30 units. The top one has more than 61 thousand upvotes. S means the unit is in a Meta category in 9 lists or more, and A means 6 to 8 lists. Units from CHRISTMAS P1 are not counted yet. The original lists are on the",
+      id: "Ini pendapat pemain, bukan tier list resmi developer. Dari 100 tier list dengan dukungan terbanyak di Wiki dalam game, kami ambil 12 yang dibuat atau diedit sejak Update 12.0, memuat unit barunya, dan berisi minimal 30 unit. Yang teratas punya lebih dari 65 ribu dukungan. S berarti unit itu masuk kategori Meta di 10 daftar atau lebih, dan A di 6 sampai 9 daftar. Tiap unit kami tulis sekali, walau sebagian masuk dua kategori. Daftar aslinya ada di",
+      en: "This is player opinion, not an official tier list from the developer. From the 100 most upvoted tier lists in the in-game Wiki, we took the 12 that were made or edited since Update 12.0, include its new units and contain at least 30 units. The top one has more than 65 thousand upvotes. S means the unit is in a Meta category in 10 lists or more, and A means 6 to 9 lists. We list each unit once, even though some fit two categories. The original lists are on the",
     },
     tautan: { url: "https://wiki.32x.dev/game/anime-crusaders/tier-lists", id: "wiki resmi 32x", en: "official 32x wiki" },
     daftar: [
-      { nama: { id: "Hybrid/Hill", en: "Hybrid/Hill" }, S: "Akuzo VS Renkuro, Einz (Sorcerer King), Barusu (From Zero), Goju VS Sukuno, Dracula (Vampire King), Gilgamesh (The Golden King), Puci (Made in Heaven), Brulo (Rage)", A: "Tanjuru (Sunrise)" },
-      { nama: { id: "Ground", en: "Ground" }, S: "Gol D. (Pirate King), Itashi (Mangekyo), Tsukishibo (Nightfall), Kameki (Insanity), Michuro (Mist), Arriva (White Reaper)", A: "Tengin (God of Echoes), Sanomi (Cyclone), Sun Woo (System)" },
-      { nama: { id: "Support (Buff)", en: "Support (Buff)" }, S: "Mr. Champion, Useless Goddess, Yorychi, Goko (God), Falcon (Wings of Light), Eskanoor, Albaddy (Overseer), Sun God VS Dragon", A: "Zero (True Emperor), AI (Idol)" },
-      { nama: { id: "Support (Crowd Control)", en: "Support (Crowd Control)" }, S: "Jootaru (The World)", A: "Beyond Heaven, Jolin (Stone Fate), Giomai (Stone Prayer), Lao (Heart), Ayzen (Perfect)" },
+      { nama: { id: "Hybrid/Hill", en: "Hybrid/Hill" }, S: "Ruki (Ice Queen), Einz (Sorcerer King), Akuzo VS Renkuro, Barusu (From Zero), Goju VS Sukuno, Gilgamesh (The Golden King), Ulqio (Complete Despair), Ferun (Prodigy), Brulo (Rage), Puci (Made in Heaven)", A: "–" },
+      { nama: { id: "Ground", en: "Ground" }, S: "Kameki (Insanity), Gol D. (Pirate King), Tsukishibo (Nightfall), Itashi (Mangekyo), Rainheart (Sword Saint), Davido (Cyber), Michuro (Mist), Juzo (Bloodlust)", A: "Esdead (Ice Empress), Arriva (White Reaper)" },
+      { nama: { id: "Support (Buff)", en: "Support (Buff)" }, S: "Mr. Champion, Useless Goddess, Chopa (Doctor), Falcon (Wings of Light), Yorychi, Dracula (Vampire King), Sun God VS Dragon", A: "Goko (God), Eskanoor" },
+      { nama: { id: "Support (Crowd Control)", en: "Support (Crowd Control)" }, S: "Jootaru (The World), Albaddy (Overseer), Beyond Heaven, Kurimi (Time Queen), Giomai (Stone Prayer)", A: "Lao (Heart), Jolin (Stone Fate)" },
     ],
     bawah: {
-      id: "Untuk pemain baru, incar dulu Mr. Champion dan Useless Goddess. Keduanya ada di semua 11 daftar padahal hanya Legendary, dan menurut wiki resmi bisa didapat dari Special Banner atau Selection Banner. Sebaliknya, developer sudah mengumumkan bahwa Brulo, Gilgamesh, dan Falcon tidak bisa didapat lagi. Dari unit Update 12.0, satu tier list pemain yang baru langsung menaruh Ruki (Ice Queen), Ferun, Ulqio, Rainheart, Davido, dan Chopa di kategori Meta.",
-      en: "New players should aim for Mr. Champion and Useless Goddess first. Both appear in all 11 lists even though they are only Legendary, and the official wiki says they come from the Special Banner or Selection Banner. On the other hand, the developer has announced that Brulo, Gilgamesh and Falcon are no longer obtainable. As for the Update 12.0 units, one new player tier list already puts Ruki (Ice Queen), Ferun, Ulqio, Rainheart, Davido and Chopa in its Meta categories.",
+      id: "Untuk pemain baru, incar dulu Mr. Champion dan Useless Goddess. Keduanya ada di semua 12 daftar padahal hanya Legendary, dan menurut wiki resmi bisa didapat dari Special Banner atau Selection Banner. Sebaliknya, developer sudah mengumumkan bahwa Brulo, Gilgamesh, dan Falcon tidak bisa didapat lagi. Menurut pemain, Lao, Kurimi, Esdead, Puci, dan Dracula sekarang juga cuma lewat trade.",
+      en: "New players should aim for Mr. Champion and Useless Goddess first. Both appear in all 12 lists even though they are only Legendary, and the official wiki says they come from the Special Banner or Selection Banner. On the other hand, the developer has announced that Brulo, Gilgamesh and Falcon are no longer obtainable. Players say that Lao, Kurimi, Esdead, Puci and Dracula now only come from trading too.",
     },
   },
+  // Halaman topik di /panduan/<slug>/ (anime-crusaders-topik.mjs).
+  kelas: {
+    topik: true,
+    judul: { id: "Panduan per topik", en: "Guides by topic" },
+    ket: { id: "Halaman yang lebih rinci, dengan tim, kode macro, dan gambar dari dalam game.", en: "More detailed pages, with teams, macro codes and pictures from the game." },
+  },
   angka: [
+    ...topik,
+    {
+      judul: { id: "Jawaban cepat", en: "Quick answers" },
+      ket: { id: "Pertanyaan yang paling sering muncul di Discord resminya, 28 sampai 30 Desember 2026.", en: "The questions asked most on the official Discord, 28 to 30 December 2026." },
+      baris: [
+        { nama: { id: "Kenapa Snowflakes-ku turun?", en: "Why do I get fewer Snowflakes now?" }, id: "Boost 250% Natal sudah berakhir. Tim yang bagus sekarang mendapat sekitar 4,000-5,000 per run.", en: "The 250% Christmas boost is over. A good team now earns about 4,000-5,000 per run.", kelas: "snowfall-siege" },
+        { nama: { id: "Sigil tier berapa yang di-farm?", en: "Which Sigil tier should I farm?" }, id: "Tier 1 untuk Snowball, tier tertinggi yang masih cepat untuk Rainheart.", en: "Tier 1 for Snowballs, the highest tier you still clear quickly for Rainheart.", kelas: "frozen-sigils" },
+        { nama: { id: "Pohon Skill Tree mana yang bagus?", en: "Which Skill Tree is best?" }, id: "Magic untuk kebanyakan pemain. Satu pohon penuh butuh semua 26 poin.", en: "Magic for most players. One full tree takes all 26 points.", kelas: "skill-tree" },
+        { nama: { id: "Kenapa macro-ku pindah stage sendiri?", en: "Why does my macro switch stages?" }, id: "Biasanya Routine masih menyala. Pilih Loop, lalu ubah \"When a match ends\" menjadi Retry.", en: "Usually a Routine is still on. Choose Loop, then set \"When a match ends\" to Retry.", kelas: "macro" },
+        { nama: { id: "Berapa pity Crusader?", en: "What is the Crusader pity?" }, id: "1,500 roll, atau paling banyak 3,000 Trait Remnants untuk satu unit.", en: "1,500 rolls, or at most 3,000 Trait Remnants for one unit.", kelas: "builds" },
+      ],
+    },
     {
       judul: { id: "Urutan buat pemain baru", en: "Where to start" },
-      ket: { id: "Dirangkum dari jawaban tim bantuan di forum Discord resminya, November 2026. Aslinya ada di", en: "Based on answers by the support team on the official Discord forum, November 2026. The original is in" },
+      ket: { id: "Langkah 1 sampai 4 dirangkum dari jawaban tim bantuan di forum Discord resminya, November 2026, dan langkah 5 dan 6 dari jawaban pemain di sana, 28 sampai 30 Desember. Aslinya ada di", en: "Steps 1 to 4 are based on answers by the support team on the official Discord forum, November 2026, and steps 5 and 6 on player answers there, 28 to 30 December. The original is in" },
       tautan: { url: { id: "https://discord.com/channels/1216386578856022066/1571988268445073510", en: "https://discord.com/channels/1216386578856022066/1571988268445073510" }, id: "forum panduan mereka", en: "their guide forum" },
       baris: [
         { nama: { id: "1. Ambil Eskanoor", en: "1. Get Eskanoor" }, id: "Buka Trials dari NPC Eskanoor di lobby, lalu mainkan The One. Timnya sudah disediakan, jadi unitmu tidak perlu kuat, dan menyelesaikannya pasti memberi Eskanoor.", en: "Open the Trials from the Eskanoor NPC in the lobby and play The One. The team is provided, so your own units do not have to be strong, and clearing it always gives you Eskanoor." },
         { nama: { id: "2. Pilih satu target di banner", en: "2. Pick one banner target" }, id: "Goju bisa berevolusi sampai Goju VS Sukuno. Goko dan Vejita bisa bergabung menjadi Vegeto.", en: "Goju can evolve all the way into Goju VS Sukuno. Goko and Vejita can fuse into Vegeto." },
         { nama: { id: "3. Siapkan unit farm", en: "3. Get your farm units" }, id: "Speedcart (Epic) dan Loid (Legendary) adalah unit farm. Tugasnya menghasilkan uang selama stage, bukan menyerang.", en: "Speedcart (Epic) and Loid (Legendary) are farm units. Their job is to make money during a stage, not to attack." },
-        { nama: { id: "4. Naikkan stat lewat Training", en: "4. Raise stats with Training" }, id: "Setiap jam satu unit mendapat +100% Worthiness (maksimal 400%) dan +25 level (maksimal 100), juga saat kamu offline. Tiga unit bisa latihan sekaligus. Di 100% Worthiness, peluang stat SSS 5% dan SS 15%. Siapkan 12 Stat Cubes tiap 4 jam, yang bisa didapat dari Battlepass, Gold Shop, Challenges, dan hadiah harian atau mingguan.", en: "Every hour a unit gains +100% Worthiness (up to 400%) and +25 levels (up to 100), even while you are offline. Three units can train at once. At 100% Worthiness you have a 5% chance of an SSS stat and 15% of an SS stat. Plan on 12 Stat Cubes every 4 hours, from the Battlepass, Gold Shop, Challenges and daily or weekly rewards." },
+        { nama: { id: "4. Naikkan stat lewat Training", en: "4. Raise stats with Training" }, id: "Setiap jam satu unit mendapat +100% Worthiness (maksimal 400%) dan +25 level (maksimal 100), juga saat kamu offline. Tiga unit bisa latihan sekaligus. Di 100% Worthiness, peluang stat SSS 5% dan SS 15%. Siapkan 12 Stat Cubes tiap 4 jam, yang bisa didapat dari Battlepass, Gold Shop, Challenges, dan hadiah harian atau mingguan.", en: "Every hour a unit gains +100% Worthiness (up to 400%) and +25 levels (up to 100), even while you are offline. Three units can train at once. At 100% Worthiness you have a 5% chance of an SSS stat and 15% of an SS stat. Plan on 12 Stat Cubes every 4 hours, from the Battlepass, Gold Shop, Challenges and daily or weekly rewards.", foto: [g("training", "Tiga unit di Training. Isi dengan unit yang sedang tidak dipakai.", "Three units in Training. Fill it with units you are not using right now.")] },
+        { nama: { id: "5. Pilih target berikutnya", en: "5. Choose the next target" }, id: "Einz, Itashi, dan Ferun lebih dulu, Ruki terakhir. Satu pemain bilang Akuzo VS Renkuro bisa mengantar pemula hampir sampai akhir game.", en: "Einz, Itashi and Ferun first, Ruki last. One player says Akuzo VS Renkuro can carry a beginner almost to the end of the game.", kelas: "builds" },
+        { nama: { id: "6. Simpan Trait Remnants", en: "6. Save your Trait Remnants" }, id: "Jangan mulai dari trait Hero, karena satu roll-nya memakai 50 Trait Remnants. Unit biasa cuma 2.", en: "Do not start with Hero traits, because one roll costs 50 Trait Remnants. Normal units cost only 2." },
       ],
     },
     {
@@ -101,11 +123,12 @@ export default {
       ket: { id: "Peluang dan jumlah pity dari update log resmi dan panduan di forum Discord-nya, sampai Update 12.0. Pity berarti unitnya pasti didapat setelah jumlah itu. Langkah lengkap untuk unit Update 10 ada di", en: "Drop rates and pity from the official update log and the guides on their Discord forum, up to Update 12.0. Pity means the unit is guaranteed after that many tries. Full steps for the Update 10 units are in" },
       tautan: { url: { id: "https://discord.com/channels/1216386578856022066/1577491174128885830", en: "https://discord.com/channels/1216386578856022066/1577491174128885830" }, id: "panduan unit Anniversary", en: "the Anniversary unit guide" },
       baris: [
-        { nama: "Ruki (Ice Queen)", id: "Christmas Banner, 100 Snowflakes per summon. Pity 50,000 summon.", en: "Christmas Banner, 100 Snowflakes a summon. Pity at 50,000 summons." },
-        { nama: "Ulqio", id: "Peluang 5% setiap menang di The Rift, yang terbuka 15 menit setiap jam.", en: "5% chance for each win in The Rift, which opens for 15 minutes every hour." },
-        { nama: "Rainheart", id: "Drop di mode Sigils, dari 0.01% di tier 1 sampai 2% di tier 200.", en: "Drops in Sigils, from 0.01% at tier 1 up to 2% at tier 200." },
+        { nama: "Ruki (Ice Queen)", id: "Christmas Banner, 100 Snowflakes per summon. Pity 50,000 summon, atau 5,000,000 Snowflakes.", en: "Christmas Banner, 100 Snowflakes a summon. Pity at 50,000 summons, or 5,000,000 Snowflakes.", kelas: "snowfall-siege" },
+        { nama: "Ulqio", id: "Peluang 5% setiap menang di The Rift, yang terbuka 15 menit setiap jam. Menurut pemain, pity-nya 15 kemenangan.", en: "5% chance for each win in The Rift, which opens for 15 minutes every hour. Players put the pity at 15 wins.", kelas: "snowfall-siege" },
+        { nama: "Rainheart", id: "Drop di mode Sigils, dari 0.01% di tier 1 sampai 2% di tier 200.", en: "Drops in Sigils, from 0.01% at tier 1 up to 2% at tier 200.", kelas: "frozen-sigils" },
+        { nama: { id: "Ferun, Uraura, dan Chopa", en: "Ferun, Uraura and Chopa" }, id: "Dari Christmas Banner yang sama dengan Ruki, dan jauh lebih mudah didapat. Item evolusinya ada di Christmas Shop.", en: "From the same Christmas Banner as Ruki, and much easier to get. Their evolve items are in the Christmas Shop." },
         { nama: "Davido", id: "Christmas Pass level 50.", en: "Level 50 of the Christmas Pass." },
-        { nama: "Yorychi", id: "Questline Memories of the Sun dari NPC-nya di tengah lobby. Kamu perlu 3 bintang di ketiga Slayer Trials, evolusi Michuro, Sanomi, dan Giomai, lalu wave 100 di Lotus Pond Infinite.", en: "The Memories of the Sun questline from his NPC in the middle of the lobby. You need 3 stars in all three Slayer Trials, the evolutions of Michuro, Sanomi and Giomai, and wave 100 in Lotus Pond Infinite." },
+        { nama: "Yorychi", id: "Questline Memories of the Sun dari NPC-nya di tengah lobby. Langkah lengkapnya ada di bagian berikut.", en: "The Memories of the Sun questline from his NPC in the middle of the lobby. The full steps are in the next section." },
         { nama: "Tsukishibo", id: "Raid Moonlit Castle, peluang 2% dengan pity 75. Item evolusinya 150 Slayer Tokens di raid shop.", en: "The Moonlit Castle raid, 2% chance with a pity of 75. His evolve item costs 150 Slayer Tokens in the raid shop." },
         { nama: "Kameki", id: "Questline The Descent. Pasti didapat saat pertama kali menamatkan stage terakhirnya.", en: "The Descent questline. Guaranteed the first time you finish its last stage." },
         { nama: "Itashi", id: "Raid Clan Hideout, 1% di Normal dan 2% di Hard. Kumpulkan 30 Mangekyo Tokens untuk memanggilnya. Bawa unit Bleed, karena boss-nya kebal sebelum terkena Bleed. Tiap 5 wave ada hitungan Izanami 30 detik yang membatalkan semua damage selama itu, jadi simpan ability besar sampai selesai.", en: "The Clan Hideout raid, 1% on Normal and 2% on Hard. Collect 30 Mangekyo Tokens to summon him. Bring a Bleed unit, because the boss takes no damage until it is bleeding. Every 5 waves a 30-second Izanami countdown undoes all damage dealt during it, so save big abilities until it ends." },
@@ -121,6 +144,41 @@ export default {
       ],
     },
     {
+      judul: { id: "Yorychi: questline langkah demi langkah", en: "Yorychi: the questline step by step" },
+      ket: { id: "Dari panduan tim bantuan dan jawaban pemain di Discord resminya, Desember 2026. Evolusi keempat unitnya butuh 5,000 Sun Shards: 1,000 untuk tiap Mythic dan 2,000 untuk Tanjuru.", en: "From the support team's guide and player answers on the official Discord, December 2026. Evolving the four units takes 5,000 Sun Shards: 1,000 for each Mythic and 2,000 for Tanjuru." },
+      tautan: { url: { id: "https://discord.com/channels/1216386578856022066/1579973644371624018", en: "https://discord.com/channels/1216386578856022066/1579973644371624018" }, id: "Panduan aslinya", en: "The original guide" },
+      baris: [
+        { nama: { id: "1. Tiga Slayer Trials", en: "1. The three Slayer Trials" }, id: "Selesaikan Trial Mist, Wind, dan Stone dengan 3 bintang: semua wave, tanpa musuh lolos, dan di bawah 5 menit.", en: "Clear the Mist, Wind and Stone Trials with 3 stars: all waves, no leaks and under 5 minutes." },
+        { nama: { id: "2. Evolusi empat unit", en: "2. Evolve four units" }, id: "Michuro, Sanomi, dan Giomai, lalu Tanjuru. Jangan mengorbankan tiga yang pertama untuk unit lain sebelum kamu mendapat Yorychi, karena mode terakhirnya mewajibkan ketiganya. Quest Tanjuru juga butuh Giu yang sudah dievolusi.", en: "Michuro, Sanomi and Giomai, then Tanjuru. Do not feed the first three to other units until you have Yorychi, because the last modes require all three. Tanjuru's quest also needs an evolved Giu.", foto: [g("sacred-carrier", "Tanjuru butuh Sacred Carrier. Ini syarat di panel questnya.", "Tanjuru needs the Sacred Carrier. These are the requirements on its quest panel.")] },
+        { nama: "3. Lotus Pond Infinite", id: "Capai wave 100. Tim bantuan menulis 101, jadi lanjutkan satu wave lagi supaya pasti terhitung. Main bareng lewat matchmaking kalau solo terlalu berat.", en: "Reach wave 100. The support team writes 101, so play one more wave to be sure it counts. Use matchmaking if solo is too hard." },
+        { nama: { id: "4. Tiga mode questline", en: "4. The three questline modes" }, id: "Ketiganya tidak ada di menu Play. Tamatkan dulu act 5 Moonlit Castle, lalu masuk lewat NPC Yorychi. Menurut satu pemain, ketiganya lebih mudah daripada act 5, tapi Michuro, Sanomi, dan Giomai wajib ada di tim.", en: "They are not in the Play menu. Clear act 5 of Moonlit Castle first, then enter through the Yorychi NPC. One player says all three are easier than act 5, but Michuro, Sanomi and Giomai must be in your team." },
+        { nama: "5. The Last Straw", id: "Stage terakhir yang memberi Yorychi. Kalau diulang, ada peluang 20% untuk Yorychi shiny (pity 5) dan 25% untuk Hanafuda Earrings (pity 4).", en: "The final stage that gives you Yorychi. Replays have a 20% chance for a shiny Yorychi (pity 5) and 25% for the Hanafuda Earrings (pity 4).", foto: [g("last-straw", "Hadiah The Last Straw di layar Stage Rewards.", "The Last Straw's rewards on the Stage Rewards screen.")] },
+      ],
+    },
+    {
+      judul: { id: "Mode mingguan dan bulanan", en: "Weekly and monthly modes" },
+      ket: { id: "Empat mode pertama baru di Update 12.0, dengan aturan dan hadiah dari update log resmi 18 Desember 2026. Arriva World Boss dan Gauntlet sudah ada sebelumnya, dan keterangannya dari pemain.", en: "The first four modes are new in Update 12.0, with rules and rewards from the official update log of 18 December 2026. The Arriva World Boss and the Gauntlet are older, and those notes come from players." },
+      baris: [
+        { nama: "World Boss Hunt", id: "Solo, 5 menit, dan boss-nya tidak bisa mati. Skormu adalah damage-mu. Kelemahannya berganti tiap minggu. Milestone memberi 100 Trait Remnants per minggu, dan 50 besar sampai 1,000 lagi.", en: "Solo, 5 minutes, and the boss cannot die. Your score is your damage. Its weakness changes every week. Milestones pay 100 Trait Remnants a week, and the top 50 up to 1,000 more." },
+        { nama: "Weekly Race", id: "Solo, 50 wave di story world yang berganti tiap minggu. Finis pertama memberi 100 Trait Remnants, dan peringkat atas sampai 30,000 Gems dan 500 Trait Remnants.", en: "Solo, 50 waves on a story world that changes every week. Your first finish pays 100 Trait Remnants, and top places up to 30,000 Gems and 500 Trait Remnants." },
+        { nama: "Boss Event", id: "100 wave dengan boss tiap 20 wave. Normal untuk party sampai 4 orang dan memberi 5-25 Trait Remnants per tier boss tiap minggu. Elite harus solo melawan HP 3x, dan memberi 10-50.", en: "100 waves with a boss every 20 waves. Normal is for parties of up to 4 and pays 5-25 Trait Remnants per boss tier each week. Elite is solo against 3x health and pays 10-50." },
+        { nama: "Abyss Tower", id: "3 lantai berisi 3 stage, masing-masing 3 bintang. Nilainya sampai 1,020 Trait Remnants per bulan, dan reset tiap tanggal 1.", en: "3 floors of 3 stages, with 3 stars each. Worth up to 1,020 Trait Remnants a month, and it resets on the 1st.", butir: { id: ["Unit yang dipakai di satu stage tidak bisa dipakai di stage lain di lantai itu. Unit farm boleh di ketiganya.", "Satu pemain menyarankan tim lemah di stage pertama, dan unit terbaik untuk dua stage berikutnya."], en: ["A unit used in one stage cannot be used in that floor's other stages. Farm units can be used in all three.", "One player suggests a weak team on the first stage and your best units for the other two."] } },
+        { nama: "Arriva World Boss", id: "Ada di bagian Special sejak Update 12.0. Menurut pemain, pertarungannya mulai kalau sudah ada 6 orang.", en: "Under Special since Update 12.0. Players say the fight starts once 6 people are in." },
+        { nama: "Gauntlet", id: "Cuma menerima unit dari seri tertentu, ditambah Mr. Champion dan Useless Goddess. Kalau unitmu ditolak dengan tulisan \"This unit's slot is locked\", itu sebabnya.", en: "It only accepts units from one series, plus Mr. Champion and Useless Goddess. If a unit is refused with \"This unit's slot is locked\", that is why.", kelas: "macro" },
+      ],
+    },
+    {
+      judul: { id: "Tempat mendapat relic terbaik", en: "Where to get the best relics" },
+      ket: { id: "Dari panduan tim bantuan di Discord resminya.", en: "From the support team's guides on the official Discord." },
+      baris: [
+        { nama: { id: "Arcane Staff dan Inverted Spear", en: "Arcane Staff and Inverted Spear" }, id: "Buat di Ywabah, masing-masing 75,000 Gold dan 50 Air Stones.", en: "Made at Ywabah, 75,000 Gold and 50 Air Stones each." },
+        { nama: "Demon Sickle", id: "Kitchen Madness, peluang 5% dengan pity 20.", en: "Kitchen Madness, 5% chance with a pity of 20." },
+        { nama: "Great Axe Rhitta", id: "Trial Eskanoor, peluang 25% dengan pity 4.", en: "Eskanoor's Trial, 25% chance with a pity of 4." },
+        { nama: "Sacred Chalice of Fate", id: "Boss Lair: The Golden King, peluang 10% dengan pity 15.", en: "Boss Lair: The Golden King, 10% chance with a pity of 15." },
+        { nama: "Takemikazuchi", id: "20,000 Harvest Tokens.", en: "20,000 Harvest Tokens." },
+      ],
+    },
+    {
       judul: { id: "Lokasi NPC di lobby", en: "Where the NPCs are in the lobby" },
       ket: { id: "Kiri dan kanan dihitung dari spawn, menghadap jalan utama. Rutenya kami tulis dari video pemain, 19 dan 27 November 2026, dan dicocokkan dengan update log resmi. Sejak 18 Desember lobby memakai tema Natal, jadi tampilannya bisa berbeda. Videonya", en: "Left and right are as seen from spawn, facing the main road. We wrote the routes from player videos, 19 and 27 November 2026, and checked them against the official update log. The lobby has had a Christmas theme since 18 December, so it may look different. The videos are" },
       tautan: { url: { id: "https://discord.com/channels/1216386578856022066/1572881042115788882", en: "https://discord.com/channels/1216386578856022066/1572881042115788882" }, id: "di forum panduan", en: "in the guide forum" },
@@ -132,6 +190,7 @@ export default {
         { nama: "Eskanoor, Einz, Mely", id: "Dari panggung, ke kiri ke arah tanda Codes sampai plaza berlantai batu. Eskanoor di pintu masuknya, Einz dan Mely di ujung. Flame juga di sini, tapi shop-nya tutup sejak Update 12.0.", en: "From the platform, go left toward the Codes sign until you reach a stone plaza. Eskanoor is at the entrance, Einz and Mely at the far end. Flame is here too, but his shop closed in Update 12.0." },
         { nama: "Navi", id: "Di dalam gedung Guilds yang hijau, di kiri panggung. Setelah masuk, Navi ada di sebelah kiri, di depan papan bounty.", en: "Inside the green Guilds building, to the left of the platform. Once inside, Navi is on the left, in front of the bounty board." },
         { nama: "Dragon", id: "Dari panggung ke arah Summon, lalu segera ke kiri ke jalan berlantai batu. Dragon di sisi kanannya, menempel ke tembok.", en: "From the platform head toward Summon, then take the stone path on the left right away. Dragon is on its right side, against the wall." },
+        { nama: "Ferun", id: "Di tengah lobby. Di sini kamu memakai Skill Points.", en: "In the middle of the lobby. This is where you spend Skill Points.", kelas: "skill-tree" },
         { nama: "Puci", id: "Tepat di sebelah kiri Gold Shop, yang lurus di belakang panggung.", en: "Just to the left of the Gold Shop, which is straight behind the platform." },
         { nama: "Limit Break", id: "Tandanya di sebelah kanan Gold Shop. NPC-nya Goko (Instinct).", en: "The sign is to the right of the Gold Shop. The NPC is Goko (Instinct)." },
         { nama: "Codes", id: "Di kiri belakang panggung, antara Guilds dan AFK Chamber. Penandanya hijau sejak 7 Desember.", en: "Behind the platform on the left, between Guilds and the AFK Chamber. Its marker has been green since 7 December." },
@@ -161,7 +220,7 @@ export default {
         { nama: "Ferun", id: "Arcane Staff + Staff. Perk Limitless. Curse SPA / range. Trait Radiant cocok untuk mode panjang dengan boss, seperti Infinite.", en: "Arcane Staff + Staff. Perk Limitless. Curse SPA / range. The Radiant trait suits long modes with bosses, such as Infinite." },
         { nama: "Akuzo VS Renkuro", id: "Great Axe Rhitta + Rapier. Perk Limitless. Curse SPA / damage.", en: "Great Axe Rhitta + Rapier. Perk Limitless. Curse SPA / damage." },
         { nama: "Einz", id: "Arcane Staff + Staff. Perk Limitless, lalu Keen Edge. Curse SPA / damage.", en: "Arcane Staff + Staff. Perk Limitless, then Keen Edge. Curse SPA / damage." },
-        { nama: "Kurimi", id: "Sacred Chalice of Fate + Slingshot. Perk Limitless, lalu Range. Curse SPA / damage.", en: "Sacred Chalice of Fate + Slingshot. Perk Limitless, then Range. Curse SPA / damage." },
+        { nama: "Kurimi", id: "Great Axe Rhitta + Slingshot. Perk Limitless, lalu Range. Curse SPA / damage.", en: "Great Axe Rhitta + Slingshot. Perk Limitless, then Range. Curse SPA / damage." },
         { nama: "Gol D.", id: "Demon Sickle + Greatsword. Perk Limitless, lalu Quick Hands. Curse SPA / damage. Untuk build stun, curse-nya damage / range.", en: "Demon Sickle + Greatsword. Perk Limitless, then Quick Hands. Curse SPA / damage. For a stun build, use a damage / range curse." },
         { nama: "Tsukishibo", id: "Inverted Spear + Rapier. Perk Limitless, lalu Swift. Curse SPA / damage.", en: "Inverted Spear + Rapier. Perk Limitless, then Swift. Curse SPA / damage." },
         { nama: "Itashi", id: "Great Axe Rhitta atau Arcane Staff, dengan Staff. Perk Limitless, lalu Quick Hands. Curse SPA / damage.", en: "Great Axe Rhitta or Arcane Staff, with Staff. Perk Limitless, then Quick Hands. Curse SPA / damage." },
@@ -199,7 +258,7 @@ export default {
         { nama: { id: "Setiap minggu", en: "Every week" }, id: "Weekly Tower Hard 300, Weekly Challenge 120, Daily Rewards 115, lalu masing-masing 100 dari Daybreak Shop, World Boss Shop, dan Boss Rush: Perfection, serta 75 dari Boss Rush: Control.", en: "Weekly Tower on Hard 300, Weekly Challenge 120, Daily Rewards 115, then 100 each from the Daybreak Shop, World Boss Shop and Boss Rush: Perfection, plus 75 from Boss Rush: Control." },
         { nama: { id: "Sekali saja", en: "One time only" }, id: "Level rewards sampai level 250 memberi 700, battlepass level 50 memberi 400, dan story quests 362. Mely's Shop dan Einz's Shop masing-masing 250.", en: "Level rewards up to level 250 give 700, battlepass level 50 gives 400 and story quests 362. Mely's Shop and Einz's Shop give 250 each." },
         { nama: { id: "Sumber kecil", en: "Small extras" }, id: "Minigames 8 setiap 12 jam. Menjual unit shiny memberi 5 untuk Mythic ke atas dan 1 untuk Legendary. Unit Voting 10 per suara, ditambah 10 kalau pilihanmu menang. Verifikasi Discord 15 dan Twitter 10, lalu NPC Hesia 15, masing-masing sekali. Infinity Castle lantai 10 dan 45 serta Index di NPC King dekat tempat summon juga memberinya.", en: "Minigames give 8 every 12 hours. Selling shiny units gives 5 for Mythic and above and 1 for Legendary. Unit Voting gives 10 a vote, plus 10 if your pick wins. Verifying Discord gives 15 and Twitter 10, and the Hesia NPC 15, once each. Infinity Castle floors 10 and 45 and the Index at the King NPC near the summon area give some too." },
-        { nama: { id: "Baru di Update 12.0", en: "New in Update 12.0" }, id: "World Boss Hunt 100 per minggu, Weekly Race 100 untuk finis pertama tiap minggu, dan Abyss Tower sampai 1,020 per bulan.", en: "World Boss Hunt 100 a week, Weekly Race 100 for your first finish each week, and the Abyss Tower up to 1,020 a month." },
+        { nama: { id: "Baru di Update 12.0", en: "New in Update 12.0" }, id: "World Boss Hunt 100 per minggu, Weekly Race 100 untuk finis pertama tiap minggu, dan Abyss Tower sampai 1,020 per bulan. Lima milestone Snowball Boss memberi total 1,000, sekali saja.", en: "World Boss Hunt 100 a week, Weekly Race 100 for your first finish each week, and the Abyss Tower up to 1,020 a month. The five Snowball Boss milestones pay 1,000 in total, once." },
       ],
     },
     {
@@ -209,8 +268,8 @@ export default {
       baris: [
         { nama: "Puci (MOON)", id: "Ambil disc di Space Facility lewat NPC Puci di sebelah Gold Shop, kumpulkan 7,500 takedown dengan Puci, lalu bicara lagi dengannya untuk membangunkan baby-nya. Di Stage Info, disc Black, Blue, Green, dan Orange masing-masing berpeluang 25%, dan Rainbow 7.5%. Vampire bone hanya didapat dari trading. Kalau Puci-mu hasil trading, minta baby-nya ke NPC itu.", en: "Get the discs in the Space Facility through the Puci NPC next to the Gold Shop, reach 7,500 takedowns with Puci, then talk to him again to awaken the baby. Stage Info lists the Black, Blue, Green and Orange discs at 25% each and Rainbow at 7.5%. The vampire bone only comes from trading. If you traded for your Puci, ask that NPC for the baby." },
         { nama: "Puci (Made in Heaven)", id: "Pilih Reach Heaven di NPC yang sama. Pasang unit farm dan satu unit DPS, lalu taruh Puci di puncak menara dekat roket sebelum wave 10. Masukkan \"Spiral staircase\" 11 kali sampai muncul \"Needs to be night\". Lanjut farm, bicara lagi dengan Puci, lalu bertahan selama 10 menit.", en: "Choose Reach Heaven at the same NPC. Set up your farms and one DPS unit, then place Puci at the very top of the tower near the rocket before wave 10. Enter \"Spiral staircase\" 11 times until it says \"Needs to be night\". Keep farming, talk to Puci again, then survive for 10 minutes." },
-        { nama: "Akuzo VS Renkuro", id: "Evolusi 3 unit apa saja, tamatkan Nightmare Train Legend Stages 25 kali dengan Akuzo terpasang, lalu kumpulkan 25 Eternal Vows dan satu Blazing Heart (4% per clear, pity 25).", en: "Evolve any 3 units, clear the Nightmare Train Legend Stages 25 times with Akuzo equipped, then collect 25 Eternal Vows and one Blazing Heart (4% per clear, pity 25)." },
-        { nama: "Sun God VS Dragon", id: "Korbankan 3 unit yang sudah dievolusi atau 10 yang belum kepada Dragon, tamatkan Samurai Island Legend Stages 25 kali, lalu 15 stage dengan Sun God dan Dragon terpasang. Biayanya 100,000 Gold.", en: "Sacrifice 3 evolved or 10 unevolved units to the Dragon, clear the Samurai Island Legend Stages 25 times, then 15 stages with both Sun God and Dragon equipped. It costs 100,000 Gold." },
+        { nama: "Akuzo VS Renkuro", id: "Evolusi 3 unit apa saja, tamatkan Nightmare Train Legend Stages 25 kali dengan Akuzo terpasang, lalu kumpulkan 5 dari tiap Demon Crystal di stage itu, satu Blazing Heart dari act 3 (4% per clear, pity 25), dan 25 Eternal Vows dari Demon District portal. Terakhir, korbankan 3 unit Mythic ke atas yang sudah dievolusi kepada NPC Renkuro.", en: "Evolve any 3 units, clear the Nightmare Train Legend Stages 25 times with Akuzo equipped, then collect 5 of each Demon Crystal from those stages, one Blazing Heart from act 3 (4% per clear, pity 25) and 25 Eternal Vows from Demon District portals. Last, sacrifice 3 evolved units of Mythic or above to the Renkuro NPC.", foto: [g("flame-sword", "Panel quest Flame Sword untuk Akuzo.", "The Flame Sword quest panel for Akuzo.")] },
+        { nama: "Sun God VS Dragon", id: "Korbankan 3 unit Mythic yang sudah dievolusi dan 10 unit Mythic lain kepada Dragon, tamatkan Samurai Island Legend Stages 25 kali, lalu 15 stage dengan Sun God dan Dragon terpasang. Biayanya 100,000 Gold.", en: "Sacrifice 3 evolved Mythic units and 10 more Mythic units to the Dragon, clear the Samurai Island Legend Stages 25 times, then 15 stages with both Sun God and Dragon equipped. It costs 100,000 Gold.", foto: [g("dragon", "Empat syarat di panel Dragon.", "The four requirements on the Dragon panel.")] },
         { nama: "Ayzen (Perfect)", id: "Kumpulkan Core of Desire (5%, pity 20), 25 Condensed Soul, dan 250 Token of Resonance untuk Ayzen (Fusion), lalu 50 Condensed Soul dan 500 Token of Resonance untuk Ayzen (Perfect).", en: "Collect a Core of Desire (5%, pity 20), 25 Condensed Soul and 250 Token of Resonance for Ayzen (Fusion), then 50 Condensed Soul and 500 Token of Resonance for Ayzen (Perfect)." },
       ],
     },
@@ -219,7 +278,7 @@ export default {
       ket: { id: "Jumlah bahannya dari panduan pemain, 2 Desember 2026. Tempat Red Orb dan pity-nya kami sesuaikan dengan update log resmi. Item yang dibuat sendiri ada di menu Craft, Enhancements Area. Eskanoor tidak punya evolusi. Panduan lengkapnya", en: "The amounts come from a player guide, 2 December 2026. We matched the Red Orb location and the pity to the official update log. Crafted items are made in the Craft menu of the Enhancements Area. Eskanoor has no evolution. The full guide is" },
       tautan: { url: { id: "https://discord.com/channels/1216386578856022066/1577491174128885830", en: "https://discord.com/channels/1216386578856022066/1577491174128885830" }, id: "di forum Discord-nya", en: "on their Discord forum" },
       baris: [
-        { nama: "Einz (Sorcerer King)", id: "Empat item: Staff of the Lord dari questline NPC Einz, Throne dari Boss Lair: The Sorcerer King (pity 15), Ginnungagap dari Tomb of Nazarick, dan Red Orb. Sejak Update 12.0 Red Orb bisa drop di Sword Arena act 6, peluangnya 5%.", en: "Four items: the Staff of the Lord from the Einz NPC's questline, the Throne from Boss Lair: The Sorcerer King (pity 15), Ginnungagap from the Tomb of Nazarick, and the Red Orb. Since Update 12.0 the Red Orb can drop from Sword Arena act 6, at 5%." },
+        { nama: "Einz (Sorcerer King)", id: "Empat item: Staff of the Lord dari questline NPC Einz, Throne dari Boss Lair: The Sorcerer King (pity 15), Ginnungagap dari Tomb of Nazarick, dan Red Orb. Sejak Update 12.0 Red Orb bisa drop di Sword Arena act 6, peluangnya 5% dengan pity 20.", en: "Four items: the Staff of the Lord from the Einz NPC's questline, the Throne from Boss Lair: The Sorcerer King (pity 15), Ginnungagap from the Tomb of Nazarick, and the Red Orb. Since Update 12.0 the Red Orb can drop from Sword Arena act 6, at 5% with a pity of 20.", foto: [g("red-orb", "Red Orb: act 6 Sword Arena, peluang 5%.", "The Red Orb: act 6 of Sword Arena, 5% chance.")] },
         { nama: "Gol D.", id: "Pirate King's Cutlass, dibeli di Shop milik NPC Gol D. di tengah lobby.", en: "The Pirate King's Cutlass, bought in the Gol D. NPC's Shop in the middle of the lobby." },
         { nama: "Itashi", id: "30 Air, 8 Earth, 8 Water, 10 Fear, 10 Fire, dan 2 Divine Stones. Tidak perlu item khusus.", en: "30 Air, 8 Earth, 8 Water, 10 Fear, 10 Fire and 2 Divine Stones. No special item needed." },
         { nama: "Mely", id: "Demon Sword: 25 Air, 8 Water, 8 Fear, 8 Earth, 10 Fire, 3 Divine Stones, dan 400 Wrath Tokens.", en: "Demon Sword: 25 Air, 8 Water, 8 Fear, 8 Earth, 10 Fire, 3 Divine Stones and 400 Wrath Tokens." },
@@ -235,12 +294,12 @@ export default {
       },
       tautan: { url: { id: "https://wiki.32x.dev/game/anime-crusaders/traits", en: "https://wiki.32x.dev/game/anime-crusaders/traits" }, id: "daftar trait di wiki resmi", en: "trait list on the official wiki" },
       baris: [
-        { nama: "Crusader (Mythic)", id: "Peluang 0.1%. Damage +300%, Cooldown -10%, Range +10%, Placement Limit 1, Takedown Buff 2x. Ada pity, tapi jumlahnya dirahasiakan.", en: "0.1% chance. Damage +300%, Cooldown -10%, Range +10%, Placement Limit 1, Takedown Buff 2x. It has pity, but the amount is kept secret." },
+        { nama: "Crusader (Mythic)", id: "Peluang 0.1%. Damage +300%, Cooldown -10%, Range +10%, Placement Limit 1, Takedown Buff 2x. Pity 1,500 roll menurut pemain.", en: "0.1% chance. Damage +300%, Cooldown -10%, Range +10%, Placement Limit 1, Takedown Buff 2x. Pity of 1,500 rolls according to players.", kelas: "builds" },
         { nama: "Biohazard (Mythic)", id: "Peluang 0.15%. Range +10%, dan serangannya memberi +85% Toxic Damage selama 54 detik.", en: "0.15% chance. Range +10%, and attacks apply +85% Toxic Damage over 54 seconds." },
         { nama: "Radiant (Mythic)", id: "Peluang 0.2%. Damage +27.5%, Cooldown -15%, Range +15%.", en: "0.2% chance. Damage +27.5%, Cooldown -15%, Range +15%." },
         { nama: "Aurora (Mythic)", id: "Peluang 0.36%. Damage +10% (+20% True Damage), Range +25%.", en: "0.36% chance. Damage +10% (+20% True Damage), Range +25%." },
         { nama: "Eclipse (Mythic)", id: "Peluang 0.8%. Damage +22.5%, Boss Damage +25%.", en: "0.8% chance. Damage +22.5%, Boss Damage +25%." },
-        { nama: "Overdrive (Legendary)", id: "Peluang 1.5%. Cooldown -20%.", en: "1.5% chance. Cooldown -20%." },
+        { nama: "Overdrive (Legendary)", id: "Peluang 1.5%. Cooldown -25% sejak perbaikan 18 Desember 2026.", en: "1.5% chance. Cooldown -25% since a fix on 18 December 2026." },
         { nama: "Hawkeye (Legendary)", id: "Peluang 2.5%. Range +30%.", en: "2.5% chance. Range +30%." },
         { nama: "Gilded (Legendary)", id: "Peluang 5%. Upgrade Cost -10%, Farm +30%.", en: "5% chance. Upgrade Cost -10%, Farm +30%." },
         { nama: "Tactician (Legendary)", id: "XP gain +50%. Peluangnya tidak ditulis di wiki.", en: "XP gain +50%. The wiki does not list its chance." },
@@ -267,9 +326,15 @@ export default {
     en: ["Summarised from the developer's announcements since August 2025 on the", "official Anime Crusaders X Discord"],
   },
   update: [
+    { waktu: "2026-12-24T12:29:36Z", url: kanal("1585635501908430898"), kode: ["MERRYCHRISTMASEVEAC"],
+      id: ["Boost currency 250% di akhir pekan Natal", "Berlaku untuk semua pemain dan cuma akhir pekan itu, dibagikan bersama satu kode. Developer menyebutnya boost besar terakhir. Di hari yang sama mereka menulis bahwa event Natal lain segera rilis."],
+      en: ["A 250% currency boost for the Christmas weekend", "Active for every player and only that weekend, shared along with one code. The developer called it the final major boost. On the same day they wrote that another Christmas event is coming really soon."] },
     { waktu: "2026-12-21T08:37:48Z", url: kanal("1584490060454174801"), kode: ["CHRISTMASSPIRITRUKIA"],
       id: ["Boost Snowflakes 70%", "Berlaku 4 hari untuk membantu grinding di event Natal, dan dibagikan bersama satu kode baru."],
       en: ["A 70% Snowflakes boost", "Active for 4 days to help with the Christmas event grind, and shared along with one new code."] },
+    { waktu: "2026-12-20T14:22:32Z", kode: [],
+      id: ["Lag dan crash inventory diperbaiki", "Lag spike dan error beruntun di dalam match sudah diperbaiki, begitu juga crash saat membuka inventory. Barang trade yang berstatus On hold juga dicek lebih cepat."],
+      en: ["Lag and inventory crashes fixed", "Lag spikes and repeated errors inside matches are fixed, and so is a crash when opening the inventory. Traded items marked On hold are also checked faster."] },
     { waktu: "2026-12-19T19:01:00Z", kode: [],
       id: ["Perbaikan unit dan Infinite", "Bonus damage Chopa tiap 5 wave dan jurus gratis Rainheart kini direset saat pertandingan diulang. Party tak lagi terpisah saat macro memindahkan kalian ke server baru, dan pemain yang terputus dari Infinite Tournament tetap dihitung sampai wave terakhir run itu."],
       en: ["Unit and Infinite fixes", "Chopa's damage boost every 5 waves and Rainheart's free moves now reset when a match is restarted or replayed. Parties no longer get split up when the macro moves to a new server, and players who disconnect from an Infinite Tournament run still get credit for its final wave."] },
@@ -460,10 +525,6 @@ export default {
       en: ["The code list in the game", "When Update 10.0.0 launched, the developer wrote that all codes are also under Wiki > Scroll Down > Codes, where you just click \"Redeem\" without typing. The location may change in a later update."],
     },
     {
-      id: ["Mengumpulkan Snowflakes lebih cepat", "Tips dari developer, 18 Desember 2026: selesaikan 60 wave Snowfall Siege untuk +50% Snowflakes, pakai unit Update 12.0 dan skin Natal (sampai +100%), kalahkan Avalanche dan Snowball Bosses, dan pasang Snowball dari Sigils (sampai +25%). Unit Full AoE membuatnya jauh lebih mudah. Lewati sebagian Currency cards kalau timmu belum kuat."],
-      en: ["Farming Snowflakes faster", "Tips from the developer, 18 December 2026: clear all 60 waves of Snowfall Siege for +50% Snowflakes, use the Update 12.0 units and Christmas skins (up to +100%), kill the Avalanche and Snowball Bosses, and equip a Snowball from Sigils (up to +25%). Full AoE units make it much easier. Skip some Currency cards if your team is not strong yet."],
-    },
-    {
       soal: "update",
       id: ["Update sekarang dua minggu sekali", "Pada 4 Desember 2026 developer mengumumkan jadwal update berubah dari mingguan menjadi dua mingguan setelah CHRISTMAS P1. Kode baru biasanya ikut jadwal itu."],
       en: ["Updates are now every two weeks", "On 4 December 2026 the developer announced that updates would move from weekly to bi-weekly after CHRISTMAS P1. New codes usually follow that schedule."],
@@ -479,10 +540,6 @@ export default {
     {
       id: ["Crusader Token", "Setiap musuh punya peluang 1 banding 5,000,000 muncul berwarna emas dan membawa Crusader Token. Isinya 5,000 Trait Remnants dan 250,000 Gems, dan tiap pemain hanya bisa mendapatkannya sekali. Tidak ada pity. Selama Weekend Frenzy peluangnya menjadi 1 banding 3,333,333. Token ini tidak muncul di Trial Eskanoor, dan sejak 18 Desember 2026 juga tidak di Sigils."],
       en: ["Crusader Token", "Every enemy has a 1 in 5,000,000 chance to spawn gold and carry a Crusader Token. It is worth 5,000 Trait Remnants and 250,000 Gems, and each player can only get it once. There is no pity. During Weekend Frenzy the chance is 1 in 3,333,333. It does not appear in Eskanoor's Trial, and since 18 December 2026 not in Sigils either."],
-    },
-    {
-      id: ["Skill Points dari Purgatory", "Purgatory adalah act Hard di tiap story world yang sudah kamu tamatkan. Modal awalnya 4,350 yen sejak 19 Desember 2026, sebelumnya cuma 600. Selesaikan dengan 3 modifier untuk 1 Skill Point, dan dengan kelima modifier untuk 1 lagi: Onslaught (wave tanpa jeda), 2x HP, 0.5x Yen, Unbreakable (base hanya 1 nyawa), dan Crusader (satu musuh lolos berarti kalah). Salah memilih pohon? Reset-nya 25,000 Gold."],
-      en: ["Skill Points from Purgatory", "Purgatory is a Hard act in every story world you have already cleared. You start with 4,350 yen since 19 December 2026, up from 600. Clear it with 3 modifiers for 1 Skill Point, and with all five for 1 more: Onslaught (waves without a break), 2x HP, 0.5x Yen, Unbreakable (your base has 1 life) and Crusader (a single leak loses). Picked the wrong tree? A reset costs 25,000 Gold."],
     },
     {
       id: ["Limit Break: perk yang dipilih", "Unit level 100 bisa di-Limit Break dengan mengorbankan 10 unit Mythic, Secret, atau Exclusive yang belum dievolusi, atau 5 yang sudah. Tim bantuan mereka menyarankan Limitless atau Boss Slayer untuk unit DPS, dan SPA atau Range untuk unit support. Limit Break hilang kalau unitnya di-trade."],
@@ -518,8 +575,8 @@ export default {
     },
     {
       soal: "kode",
-      id: ["Kode 500K likes dan 2M favorites", "Deskripsi game menjanjikan kode baru di 500K Likes dan 2M Favorites. Pada 22 Desember 2026 angkanya 467 ribu likes dan hampir 1,8 juta favorit, jadi dua target itu belum tercapai. Target sebelumnya, 450K Likes dan 1.5M Favorites, sudah lewat, tapi pengumuman yang kami pantau tidak menyebut kode mana yang diberikan untuk itu."],
-      en: ["The 500K likes and 2M favorites codes", "The game description promises new codes at 500K Likes and 2M Favorites. On 22 December 2026 the game had 467 thousand likes and almost 1.8 million favorites, so neither goal has been reached yet. The earlier goals, 450K Likes and 1.5M Favorites, have passed, but the announcements we follow did not say which codes were given for them."],
+      id: ["Kode 500K likes dan 2M favorites", "Deskripsi game menjanjikan kode baru di 500K Likes dan 2M Favorites. Pada 30 Desember 2026 angkanya hampir 470 ribu likes dan lebih dari 1,8 juta favorit, jadi dua target itu belum tercapai. Target sebelumnya, 450K Likes dan 1.5M Favorites, sudah lewat, tapi pengumuman yang kami pantau tidak menyebut kode mana yang diberikan untuk itu."],
+      en: ["The 500K likes and 2M favorites codes", "The game description promises new codes at 500K Likes and 2M Favorites. On 30 December 2026 the game had almost 470 thousand likes and more than 1.8 million favorites, so neither goal has been reached yet. The earlier goals, 450K Likes and 1.5M Favorites, have passed, but the announcements we follow did not say which codes were given for them."],
     },
   ],
   // Screenshot dari dalam game (cara menukar). Kosong = bagiannya tak tampil.
