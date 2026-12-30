@@ -812,7 +812,7 @@ test("Epic Seven: kode ada di riwayat resminya, hero dan riwayat banner konsiste
   const { RIWAYAT_E7 } = await import("../../worker/src/riwayat-e7.mjs");
   const c = catatanGame("e7"), punya = new Set(RIWAYAT_E7.flatMap((p) => p.kode.map((k) => k.code)));
   assert.deepEqual(c.update.flatMap((u) => u.kode).filter((k) => !punya.has(k)), []);
-  assert.equal(c.update.length, 24);
+  assert.equal(c.update.length, 25);
   assert.ok(c.update.every((u, i) => !i || Date.parse(c.update[i - 1].waktu) > Date.parse(u.waktu)), "terbaru dulu");
   assert.ok(c.update.every((u) => Date.parse(u.waktu) <= Date.now() && /^https:\/\/page\.onstove\.com\/epicseven\/global\/view\/\d{8}$/.test(u.url)));
   assert.equal(new Set(NAMA).size, 25);
@@ -1011,6 +1011,27 @@ test("Reverse: 1999: dua halaman topik, tautannya ada, gambarnya pas, angkanya s
   assert.equal(tim.length, 17);
   for (const x of tim) { assert.ok(x.langkah.id.length >= 3 && x.foto.length === 1 && x.butir.en[0].startsWith("Psychube: "), x.nama.en ?? x.nama); }
   const { readdirSync } = await import("node:fs"), dir = new URL("../public/assets/catatan/r1999-tim/", import.meta.url);
+  assert.deepEqual(readdirSync(dir).sort(), [...gambarTopik, ...slug.flatMap((x) => [`atas-${x}`, `kartu-${x}`])].map((x) => `${x}.webp`).sort(), "tak ada gambar yatim");
+});
+
+test("Epic Seven: delapan halaman topik, tautannya ada, gambarnya pas, angkanya sama di dua bahasa", async () => {
+  const c = catatanGame("e7"), topik = c.angka.filter((a) => a.soal === "kelas"), slug = topik.map((a) => a.kelas.slug);
+  const { gambarTopik } = await import("../src/catatan/epic-seven-alat.mjs"), sharp = (await import("sharp")).default;
+  assert.deepEqual(slug, ["beginner", "hero-picks", "hunts", "gear", "abyss", "endgame-pve", "pvp", "resources"]);
+  for (const a of topik) assert.ok(a.baris.length >= 10, a.kelas.slug);
+  for (const b of c.angka.flatMap((a) => a.baris)) { const n = (s) => (s.match(/\d[\d.,]*\d|\d/g) ?? []).map((x) => x.replace(/[.,]/g, "")).sort().join(" "); if (!/WIB|\b\d\d\.\d\d\b/.test(b.id)) assert.equal(n(b.id), n(b.en), b.nama.en ?? b.nama); }
+  const baris = c.angka.flatMap((a) => a.baris), foto = baris.flatMap((b) => b.foto ?? []);
+  for (const b of baris) if (b.kelas) assert.ok(slug.includes(b.kelas), b.nama.en ?? b.nama);
+  assert.deepEqual([...new Set(foto.map((f) => f.src.split("/").at(-1).slice(0, -5)))].sort(), [...gambarTopik].sort());
+  const ukuran = async (src) => { const m = await sharp(new URL(`../public${src}`, import.meta.url).pathname).metadata(); return [m.width, m.height]; };
+  for (const f of foto) assert.deepEqual(await ukuran(f.src), [f.lebar, f.tinggi], f.src);
+  for (const a of topik) { assert.deepEqual(await ukuran(a.kelas.utama.src), [768, 432]); assert.deepEqual(await ukuran(a.kelas.gambar), [480, 270]); }
+  const n = (s) => (s.match(/\d[\d.,]*\d|\d/g) ?? []).map((x) => x.replace(/[.,]/g, "")).sort().join(" ");
+  for (const f of foto) assert.equal(n(f.id), n(f.en), f.en);
+  for (const b of baris) for (const l of [b.butir, b.langkah]) { assert.equal(l?.id.length, l?.en.length); (l?.id ?? []).forEach((x, i) => assert.equal(n(x), n(l.en[i]), x)); }
+  // Hero kolaborasi tidak digambar.
+  assert.ok(!foto.some((f) => /Haru|Renoa|Mei Lin|Emilia/.test(f.en)));
+  const { readdirSync } = await import("node:fs"), dir = new URL("../public/assets/catatan/e7-topik/", import.meta.url);
   assert.deepEqual(readdirSync(dir).sort(), [...gambarTopik, ...slug.flatMap((x) => [`atas-${x}`, `kartu-${x}`])].map((x) => `${x}.webp`).sort(), "tak ada gambar yatim");
 });
 

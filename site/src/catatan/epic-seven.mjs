@@ -5,8 +5,11 @@
 // epic7.onstove.com melarang ClaudeBot (robots.txt) dan api.onstove.com memakai cek bot: jangan dibaca skrip, papannya cuma lewat browser biasa.
 // Epic Seven tak punya versi Indonesia: nama hero, mode, item, dan event tetap bahasa Inggris. Tak ada yang diuji di dalam game. Paket dan harga tidak dimuat.
 //
+// Panduan 30 Des 2026: delapan halaman topik di epic-seven-topik.mjs dan epic-seven-topik-2.mjs. Update 30 Desember dari 14699470, event tahun baru dari 14699458.
+//
 // Update biasanya tiap Kamis. Yang besar: tambah entri UPDATE, baris K/DROP/MYSTIC, jadwal, dan art dari video resminya.
 import { arena, drop, hero, karakter, mystic, potret } from "./epic-seven-karakter.mjs";
+import { topik } from "./epic-seven-topik-2.mjs";
 
 const t = (id, en) => ({ id, en });
 const papan = (no) => `https://page.onstove.com/epicseven/global/view/${no}`;
@@ -32,6 +35,11 @@ const versi = (kunci, tgl, no, judul, ket, { kode = [], baru = [], id = [], en =
 };
 
 const UPDATE = [
+  versi(null, "2026-12-30", 14699470, ["Version 8.8, update kedua: Imprint Circuit baru", "Version 8.8, second update: new Imprint Circuit"],
+    ["Imprint Circuit sekarang berlaku untuk semua hero di PvE, dan Azure Blood Dancer Ravi diumumkan untuk 7 Januari.", "The Imprint Circuit now applies to every hero in PvE, and Azure Blood Dancer Ravi is announced for 7 January."], {
+      id: ["Imprint Circuit: papan Onslaught dan Mana dengan 10 node, papan lama direset dan bahannya dikembalikan", "Side Story A Soul Harboring Falsehood dan Drop Rate Up Ravi: 7 sampai 28 Januari", "Dimensional Exploration: tingkat Hard 11 sampai 15, batas Theme Level naik dari 50 ke 100, dan Rest Node memulihkan 100% Health", "Background battling: bisa mulai dengan Energy di bawah 80, dan sekarang ikut menghitung misi, termasuk Specialty Change", "Hall of Trials, God of Battle's Colosseum, dan Expedition: 31 Desember sampai 21 Januari", "Ancient Inheritance Season 19 mulai 4 Januari di Global, Foundry, dan Europe", "Guild War: skor serangan ke bangunan dengan 0 Defense ikut dihitung waktu seri", "Coin Shop, Powder of Knowledge, dan Mystic Summon berganti isi"],
+      en: ["Imprint Circuit: the Onslaught and Mana boards with 10 nodes, old boards reset and refunded", "Side Story A Soul Harboring Falsehood and Ravi's Drop Rate Up: 7 to 28 January", "Dimensional Exploration: Hard difficulties 11 to 15, the Theme Level cap goes from 50 to 100, and Rest Nodes heal 100% Health", "Background battling: can start with less than 80 Energy, and now counts towards missions, including Specialty Change", "Hall of Trials, God of Battle's Colosseum and Expedition: 31 December to 21 January", "Ancient Inheritance Season 19 starts on 4 January on Global, Foundry and Europe", "Guild War: attack score against buildings with 0 Defense now counts in a draw", "New contents for the Coin Shop, Powder of Knowledge and Mystic Summon"],
+    }),
   versi("nil", "2026-12-17", 14670002, ["Nil dan event musim dingin", "Nil and the winter event"],
     ["Nil datang lewat Drop Rate Up, bersama event harian yang selesai 31 Desember.", "Nil arrives through Drop Rate Up, together with a daily event that ends on 31 December."], {
       baru: ["Nil"],
@@ -148,30 +156,33 @@ const UPDATE = [
 
 export default {
   halaman: {
-    topik: t("Event, Aturan Summon & Hadiah Gratis", "Events, Summon Rules & Free Rewards"),
+    topik: t("Tim, Abyss, Hunt & Event", "Teams, Abyss, Hunts & Events"),
     update: t(
       "Isi tiap update besar Epic Seven sepanjang 2026: hero dan Artifact baru, cerita, mode, dan kodenya.",
       "What came with every big Epic Seven update in 2026: new heroes and Artifacts, story, modes and codes.",
     ),
     panduan: t(
-      "Jadwal event Desember, summon gratis per server, aturan jaminan, World Arena, dan bantuan pemain baru.",
-      "The December event schedule, free summons by server, guarantee rules, World Arena and help for new players.",
+      "Pemain baru, tim Wyvern dan Abyss 1-120, equipment, Imprint Circuit baru, World Arena, dan jadwal Januari.",
+      "New players, Wyvern and Abyss 1-120 teams, gear, the new Imprint Circuit, World Arena and the January schedule.",
     ),
   },
-  diperbarui: "2026-12-23T12:30:00Z",
+  diperbarui: "2026-12-30T16:32:00Z",
+  revisi: [
+    { waktu: "2026-12-30T16:32:00Z", di: ["panduan"], id: "Delapan halaman topik baru, dari langkah pertama sampai tim Abyss 120 dan PvP. Jadwal event, banner, dan toko diganti ke Januari 2027.", en: "Eight new topic pages, from the first steps to Abyss 120 teams and PvP. The event, banner and shop schedules now cover January 2027." },
+  ],
+  kelas: {
+    topik: true,
+    judul: t("Panduan per topik", "Guides by topic"),
+    ket: t("Halaman yang lebih rinci, dengan tim, langkah, dan gambar.", "More detailed pages, with teams, steps and pictures."),
+  },
   gambarAtas: { src: "/assets/catatan/epic-seven-atas.webp", besar: "/assets/catatan/epic-seven-atas-1200.webp", lebar: 768, tinggi: 432 },
   gambarMilik: "Smilegate",
-  gambarAsal: t("dari video di channel YouTube resminya", "comes from videos on its official YouTube channel"),
+  gambarAsal: t("dari video di channel YouTube resminya, potret hero resmi, dan Discord resminya", "comes from videos on its official YouTube channel, official hero portraits and the official Discord"),
   ringkas: t(
-    "Epic Seven adalah RPG giliran bergaya anime dari Smilegate yang berulang tahun ke-8 pada Agustus 2026, dan dibuka di Steam sejak 29 Oktober. Version 8.8 berjalan sejak 10 Desember 2026, dengan elemen baru Aether. Update berikutnya datang 30 Desember. Hampir semua kodenya punya batas waktu, jadi tukar secepatnya.",
-    "Epic Seven is an anime-style turn-based RPG by Smilegate that turned 8 in August 2026 and opened on Steam on 29 October. Version 8.8 has been running since 10 December 2026, with the new element Aether. The next update comes on 30 December. Almost every code has an end date, so redeem quickly.",
+    "Epic Seven adalah RPG giliran bergaya anime dari Smilegate yang berulang tahun ke-8 pada Agustus 2026, dan dibuka di Steam sejak 29 Oktober. Version 8.8 berjalan sejak 10 Desember 2026, dengan elemen baru Aether. Update keduanya datang 30 Desember dan merombak Imprint Circuit. Hampir semua kodenya punya batas waktu, jadi tukar secepatnya.",
+    "Epic Seven is an anime-style turn-based RPG by Smilegate that turned 8 in August 2026 and opened on Steam on 29 October. Version 8.8 has been running since 10 December 2026, with the new element Aether. Its second update came on 30 December and reworked the Imprint Circuit. Almost every code has an end date, so redeem quickly.",
   ),
   mendatang: [
-    {
-      sampai: "2026-12-30T06:00:00Z",
-      id: ["Update kedua Version 8.8 datang 30 Desember", "Dimajukan sehari dari 31 Desember. Isinya diumumkan 29 Desember. Dua bug yang sudah dipastikan ikut diperbaiki: pasif Psyche dan pembelian equipment musim 2026-4."],
-      en: ["The second 8.8 update comes on 30 December", "It was moved up a day from 31 December. The details come out on 29 December. Two bugs are confirmed to be fixed: Psyche's passive, and buying equipment from season 2026-4."],
-    },
     {
       sampai: "2026-12-31T02:59:00Z",
       id: ["Habiskan Fluffy Socks sebelum 31 Desember", "Nil's Gift Exchange tutup pukul 09.59 WIB bersama eventnya, tanpa masa tenggang. Bantuan pemain baru di server Foundry juga selesai di jam yang sama."],
@@ -181,6 +192,21 @@ export default {
       sampai: "2027-01-07T02:59:00Z",
       id: ["Psyche, Nil, dan Golden Destiny selesai 7 Januari", "Ketiganya tutup pukul 09.59 WIB. Misi Psyche's Revelation dan Emoji Psyche juga cuma bisa diambil sampai saat itu."],
       en: ["Psyche, Nil and Golden Destiny end on 7 January", "All three close at 02:59 UTC. The Psyche's Revelation missions and the Psyche Emoji can only be claimed until then."],
+    },
+    {
+      sampai: "2027-01-04T10:00:00Z",
+      id: ["Ancient Inheritance Season 19 mulai 4 Januari", "Global dan Foundry pukul 17.00 WIB, Europe pukul 10.00 WIB. Guild-mu butuh 16 anggota."],
+      en: ["Ancient Inheritance Season 19 starts on 4 January", "Global and Foundry at 10:00 UTC, Europe at 03:00 UTC. Your guild needs 16 members."],
+    },
+    {
+      sampai: "2027-01-28T02:59:00Z",
+      id: ["Azure Blood Dancer Ravi, 7 sampai 28 Januari", "Hero Ice Thief baru dengan Artifact Cold Blood That Swallowed the Sun. Side story-nya terbuka sesudah Episode 6 Stage 5-8, dan tombol Go to Story memberi 1 Leif."],
+      en: ["Azure Blood Dancer Ravi, 7 to 28 January", "A new Ice Thief with the Artifact Cold Blood That Swallowed the Sun. The side story opens after Episode 6 Stage 5-8, and the Go to Story button gives 1 Leif."],
+    },
+    {
+      sampai: "2027-01-21T02:59:00Z",
+      id: ["Event tahun baru, 1 sampai 21 Januari", "Record of a Bright Beginning memberi 1.000 skystone di hari ke-14. Mulai paling lambat 7 Januari supaya semuanya terkumpul."],
+      en: ["New Year events, 1 to 21 January", "Record of a Bright Beginning gives 1,000 skystones on day 14. Start by 7 January to collect everything."],
     },
   ],
   ejaan: [],
@@ -240,6 +266,21 @@ export default {
     },
   },
   angka: [
+    ...topik,
+    {
+      judul: t("Jawaban cepat", "Quick answers"),
+      ket: t("Yang paling sering ditanyakan di Discord resminya. Tiap jawaban punya halaman lengkapnya.", "What players ask most on the official Discord. Each answer has a full page."),
+      baris: [
+        { nama: t("Tim pertama untuk akun baru?", "First team for a new account?"), id: "Brieg, Tamarinne, Fenne, dan Arbiter Vildred. Tiga di antaranya gratis. Fenne harus di-summon dengan Covenant Bookmark.", en: "Brieg, Tamarinne, Fenne and Arbiter Vildred. Three of them are free. Fenne has to be summoned with Covenant Bookmarks.", kelas: "beginner" },
+        { nama: t("Pilih siapa di Moonlight Blessing?", "Who to pick in Moonlight Blessing?"), id: "Arbiter Vildred untuk PvE, Dark Corvus untuk Guild War, atau Ruele of Light untuk PvP.", en: "Arbiter Vildred for PvE, Dark Corvus for Guild War, or Ruele of Light for PvP.", kelas: "hero-picks" },
+        { nama: t("Tim gratis untuk Wyvern 13?", "A free team for Wyvern 13?"), id: "Brieg, Furious, Muwi, dan Fenne. Dengan equipment yang layak, satu pertarungan selesai dalam 2-3 menit.", en: "Brieg, Furious, Muwi and Fenne. With decent gear, one fight takes 2-3 minutes.", kelas: "hunts" },
+        { nama: t("Buat apa di Artena's Idle Forge?", "What to make in Artena's Idle Forge?"), id: "Equipment sisi kanan yang bisa dipakai banyak hero, sebaiknya kalung atau sepatu tank dengan set Immunity.", en: "A right-side piece many heroes can use, preferably a tank necklace or boots with the Immunity set.", kelas: "gear" },
+        { nama: t("Buntu di Abyss 92?", "Stuck on Abyss 92?"), id: "Hapus barrier Tywin dengan dua Arky, atau satu Arky dan satu Poison.", en: "Remove Tywin's barrier with two Arkys, or one Arky and one Poison.", kelas: "abyss" },
+        { nama: t("Apa yang berubah di Imprint Circuit?", "What changed in the Imprint Circuit?"), id: "Efeknya berlaku untuk semua hero di PvE, dan tiap papan cukup 10 node. Papan lama sudah direset.", en: "Its effects apply to all heroes in PvE, and each board needs only 10 nodes. Old boards were reset.", kelas: "endgame-pve" },
+        { nama: t("Bagaimana melawan Psyche?", "How do I beat Psyche?"), id: "Blokir dia di World Arena, atau bawa beberapa penyerang Fire, Ice, dan Earth.", en: "Ban her in World Arena, or bring several Fire, Ice and Earth attackers.", kelas: "pvp" },
+        { nama: t("Skystone untuk apa?", "What are skystones for?"), id: "Refresh Secret Shop, bukan Energy. Rata-rata sekitar 70 skystone per Covenant Summon.", en: "Secret Shop refreshes, not Energy. It averages about 70 skystones per Covenant Summon.", kelas: "resources" },
+      ],
+    },
     {
       judul: t("Event yang sedang berjalan", "Events running now"),
       ket: t("Dari pengumuman resmi. Jam dalam WIB.", "From the official notices. All times are in UTC."),
@@ -247,29 +288,29 @@ export default {
         { nama: "Artena's Idle Forge", id: "Sampai 11 Februari, 09.59. Kamu punya 6 minggu sejak login pertama, plus 1 minggu untuk mengambil sisanya. Tempa equipment pesanan dengan blueprint, set, dan stat pilihanmu, langsung +15.", en: "Until 11 February, 02:59. You get 6 weeks from your first login, plus 1 week to collect what is left. Craft special orders with the blueprint, set and stats you choose, already at +15." },
         { nama: "Psyche's Revelation", id: "Sampai 7 Januari, 09.59. Misi untuk pemilik Psyche: 15 Rare dan 10 Epic Catalyst Selection Chest di Lv. 60, MolaGora ×35 di 6★, dan Gold Transmit Stone ×10 di skill +15.", en: "Until 7 January, 02:59. Missions for Psyche owners: 15 Rare and 10 Epic Catalyst Selection Chests at Lv. 60, MolaGora ×35 at 6★ and Gold Transmit Stone ×10 at +15 skills." },
         { nama: "Golden Destiny", id: "Sampai 7 Januari, 09.59. Undian dengan Mystic Medal, yang pertama gratis. Hadiah yang sudah keluar tidak muncul lagi, jadi semuanya habis dalam 25 kali, lalu dapat Mystic Medal ×500.", en: "Until 7 January, 02:59. Draws that cost Mystic Medals, with the first one free. Rewards you already got don't repeat, so everything is yours after 25 draws, plus Mystic Medal ×500." },
-        { nama: "Have a Warm Winter with Nil", id: "Sampai 31 Desember, 09.59. Misi harian memberi Leif dan Fluffy Socks. Satu Fluffy Sock untuk satu undian hadiah.", en: "Until 31 December, 02:59. Daily missions give Leif and Fluffy Socks. One Fluffy Sock buys one gift draw." },
-        { nama: "Seasonal Battle Content", id: "Sampai 31 Desember: Strategic Archive, Automaton Tower, dan Hall of Trials.", en: "Until 31 December: Strategic Archive, Automaton Tower and Hall of Trials." },
+        { nama: "New Year Play", id: "1 Januari, mulai reset harian servermu, sampai 21 Januari, 09.59. Kumpulkan sampai 720 poin per hari untuk Leif dan charm.", en: "1 January, from your server's daily reset, to 21 January, 02:59. Collect up to 720 points a day for Leifs and charms." },
+        { nama: "Record of a Bright Beginning", id: "1 Januari, mulai reset harian servermu, sampai 21 Januari, 09.59. Satu cap per hari sampai 14, dan cap terakhir memberi 1.000 skystone.", en: "1 January, from your server's daily reset, to 21 January, 02:59. One stamp a day up to 14, and the last one gives 1,000 skystones." },
+        { nama: "Seasonal Battle Content", id: "31 Desember, 10.00 sampai 21 Januari, 09.59: Hall of Trials, God of Battle's Colosseum, dan Expedition.", en: "31 December, 03:00 to 21 January, 02:59: Hall of Trials, God of Battle's Colosseum and Expedition." },
+        { nama: "Guild War 2026-3", id: "Musimnya selesai 23 Januari, 09.59.", en: "The season ends on 23 January, 02:59." },
       ],
     },
     {
-      judul: t("Summon gratis dan Full Buffs per server", "Free summons and Full Buffs by server"),
-      ket: t(
-        "Dari pengumuman resmi, dalam WIB. Summon gratisnya 11 Covenant Summon sehari selama 7 hari sejak login pertama, total 77. Kalau tidak dipakai, jatah hari itu hangus. Full Buffs berisi 2x rune, gold +30%, dan bahan craft Hunt +50%.",
-        "From the official notices, in UTC. You get 11 free Covenant Summons a day for 7 days from your first login, 77 in total. Unused summons are lost each day. Full Buffs give 2x runes, +30% gold and +50% Hunt craft materials.",
-      ),
+      judul: t("Full Buffs dan reset per server", "Full Buffs and resets by server"),
+      ket: t("Dari pengumuman resmi, dalam WIB. Full Buffs berisi 2x rune, gold +30%, dan bahan craft Hunt +50%. Event 77 summon gratis selesai 31 Desember.", "From the official notices, in UTC. Full Buffs give 2x runes, +30% gold and +50% Hunt craft materials. The event with 77 free summons ends on 31 December."),
       baris: [
-        { nama: t("Korea, Asia, dan Japan", "Korea, Asia and Japan"), id: "Summon gratis 24 Desember, 01.00 sampai 31 Desember, 00.59. Full Buffs 24 Desember, 01.00 sampai 29 Desember, 00.59, lalu dari update 30 Desember sampai 5 Januari, 00.59.", en: "Free summons from 23 December, 18:00 to 30 December, 17:59. Full Buffs from 23 December, 18:00 to 28 December, 17:59, then from the 30 December update to 4 January, 17:59." },
-        { nama: "Europe", id: "Summon gratis 24 Desember, 10.00 sampai 31 Desember, 09.59. Full Buffs 24 Desember, 10.00 sampai 29 Desember, 09.59, lalu dari update 30 Desember sampai 5 Januari, 09.59.", en: "Free summons from 24 December, 03:00 to 31 December, 02:59. Full Buffs from 24 December, 03:00 to 29 December, 02:59, then from the 30 December update to 5 January, 02:59." },
-        { nama: t("Global dan Foundry", "Global and Foundry"), id: "Summon gratis 24 Desember, 17.00 sampai 31 Desember, 16.59. Full Buffs 24 Desember, 17.00 sampai 29 Desember, 16.59, lalu dari update 30 Desember sampai 5 Januari, 16.59.", en: "Free summons from 24 December, 10:00 to 31 December, 09:59. Full Buffs from 24 December, 10:00 to 29 December, 09:59, then from the 30 December update to 5 January, 09:59." },
-        { nama: t("Reset harian", "Daily reset"), id: "Korea, Asia, dan Japan 01.00, Europe 10.00, Global dan Foundry 17.00. Kalau game sedang terbuka saat reset, tutup dulu sepenuhnya lalu buka lagi supaya summon gratis hari itu masuk.", en: "Korea, Asia and Japan 18:00, Europe 03:00, Global and Foundry 10:00. If the game is open during the reset, close it completely and open it again to get that day's free summons." },
+        { nama: t("Korea, Asia, dan Japan", "Korea, Asia and Japan"), id: "Full Buffs sampai 5 Januari, 00.59 WIB. Reset harian 01.00 WIB.", en: "Full Buffs until 4 January, 17:59 UTC. Daily reset at 18:00 UTC." },
+        { nama: "Europe", id: "Full Buffs sampai 5 Januari, 09.59 WIB. Reset harian 10.00 WIB.", en: "Full Buffs until 5 January, 02:59 UTC. Daily reset at 03:00 UTC." },
+        { nama: t("Global dan Foundry", "Global and Foundry"), id: "Full Buffs sampai 5 Januari, 16.59 WIB. Reset harian 17.00 WIB.", en: "Full Buffs until 5 January, 09:59 UTC. Daily reset at 10:00 UTC." },
       ],
     },
     {
-      judul: t("Banner yang sedang berjalan", "Current banners"),
-      ket: t("Dari catatan update resmi 8.8.", "From the official 8.8 update notes."),
+      judul: t("Banner sekarang dan berikutnya", "Current and upcoming banners"),
+      ket: t("Dari catatan update resmi, per 30 Desember.", "From the official update notes, as of 30 December."),
       baris: [
         { nama: "Psyche (5★, Knight - Aether)", id: "Mystic Summon sampai 7 Januari, 09.59 WIB, bersama Moon Bunny Dominiel (4★). 30 summon pertama lebih murah 30%.", en: "Mystic Summon until 7 January, 02:59 UTC, together with Moon Bunny Dominiel (4★). The first 30 summons cost 30% less." },
         { nama: "Nil (5★, Soul Weaver - Earth)", id: "Drop Rate Up sampai 7 Januari, 09.59 WIB, bersama Artifact Dreamless Sleep.", en: "Drop Rate Up until 7 January, 02:59 UTC, together with the Artifact Dreamless Sleep." },
+        { nama: "Azure Blood Dancer Ravi (5★, Thief - Ice)", id: "Drop Rate Up 7 Januari, 10.00 sampai 28 Januari, 09.59 WIB, bersama Artifact Cold Blood That Swallowed the Sun.", en: "Drop Rate Up from 7 January, 03:00 to 28 January, 02:59 UTC, together with the Artifact Cold Blood That Swallowed the Sun." },
+        { nama: "Mystic Summon", id: "7 Januari, 10.00 sampai 21 Januari, 09.59 WIB: School Nurse Yulha, Lady of the Scales, Arbiter Vildred, dan Silver Blade Aramintha, dengan General Purrgis (4★).", en: "7 January, 03:00 to 21 January, 02:59 UTC: School Nurse Yulha, Lady of the Scales, Arbiter Vildred and Silver Blade Aramintha, with General Purrgis (4★)." },
       ],
     },
     {
@@ -305,15 +346,16 @@ export default {
       ],
     },
     {
-      judul: t("Untuk pemain baru", "For new players"),
-      ket: t("Dari pengumuman resmi.", "From the official notices."),
+      judul: t("Akun, server, dan Steam", "Accounts, servers and Steam"),
+      ket: t("Dari pengumuman resmi dan channel bantuan di Discord resminya.", "From the official notices and the help channel on the official Discord."),
       baris: [
         { nama: t("Pilih server", "Choosing a server"), id: "Foundry adalah server baru yang dibuka 29 Oktober bersama rilis Steam. World Arena di sana cuma mempertemukan sesama pemain Foundry.", en: "Foundry is the new server that opened on 29 October with the Steam launch. World Arena there only matches Foundry players with each other." },
-        { nama: "Starter Support (Foundry)", id: "Sampai 31 Desember, 09.59 WIB: 2x rune, EXP hero, EXP akun, dan gold +30%, bahan craft Hunt +50%, serta 2x Conquest Point.", en: "Until 31 December, 02:59 UTC: 2x runes, +30% hero EXP, account EXP and gold, +50% Hunt craft materials and 2x Conquest Points." },
-        { nama: "Luna Joins (Foundry)", id: "Capai Account Rank 70 sebelum 31 Desember, 09.59 WIB: Luna 5★, skin Glacial Purity, dan 15 Experienced Penguin.", en: "Reach Account Rank 70 before 31 December, 02:59 UTC: 5★ Luna, the skin Glacial Purity and 15 Experienced Penguins." },
         { nama: "Milestone of Radiance", id: "Jalur misi untuk progres akun. Stage 5 dari Dawning Trajectory, untuk akun yang dibuat sesudah 1 Januari 2026, memberi 5★ Moonlight Hero Selector.", en: "A mission path for account progress. Stage 5 of Dawning Trajectory, for accounts created after 1 January 2026, gives a 5★ Moonlight Hero Selector." },
         { nama: "Newbie Mystic Summon", id: "Terbuka di Account Rank 30, dengan diskon 40% untuk 200 summon pertama.", en: "Opens at Account Rank 30, with 40% off the first 200 summons." },
-        { nama: t("Akun STOVE lama di Steam", "Existing STOVE accounts on Steam"), id: "Konversikan dulu akunnya di situs STOVE sebelum membuka game di Steam.", en: "Convert the account on the STOVE site first, before you open the game on Steam." },
+        { nama: t("Memindah akun lama ke Steam", "Moving an old account to Steam"), id: "Pindahkan dulu di situs STOVE lewat My Info, lalu Transfer, sebelum membuka game di Steam. Semua progres ikut.", en: "Transfer it on the STOVE site first, under My Info, then Transfer, before you open the game on Steam. All progress moves with it." },
+        { nama: t("Sudah terlanjur main di Steam?", "Already started on Steam?"), id: "Steam membuat akun sementara yang menghalangi pemindahan. Daftarkan akun itu di STOVE, lalu ganti login-nya atau hapus, baru pindahkan akun lama. Sesudah satu pemindahan kamu harus menunggu 3 bulan untuk yang berikutnya.", en: "Steam creates a temporary account that blocks the transfer. Register it on STOVE, then change its login or withdraw it, and transfer your old account after that. After one transfer you wait 3 months for the next." },
+        { nama: t("Jangan biarkan akun Guest", "Do not stay on a Guest account"), id: "Akun Guest hilang kalau kamu ganti perangkat atau memasang ulang game. Hubungkan ke STOVE di Settings, Account Settings, lalu Account Management.", en: "A Guest account is lost when you change devices or reinstall the game. Link it to STOVE in Settings, Account Settings, then Account Management." },
+        { nama: t("Salah imprint atau salah jual?", "Imprinted or sold something by mistake?"), id: "Hubungi support secepatnya, paling lama sekitar seminggu. Kata seorang pemain, pemulihannya cuma diberikan sekali.", en: "Contact support soon, within about a week. One player says they only restore things once." },
       ],
     },
     {
@@ -340,8 +382,8 @@ export default {
   ],
   lain: [
     {
-      id: ["Hari update", "Update datang tiap Kamis, dan yang tanpa maintenance mulai pukul 10.00 WIB. Update 30 Desember jatuh di hari Rabu."],
-      en: ["Update day", "Updates come on Thursdays, and those without maintenance start at 03:00 UTC. The 30 December update is on a Wednesday."],
+      id: ["Hari update", "Update datang tiap Kamis, dan yang tanpa maintenance mulai pukul 10.00 WIB. Yang terakhir dimajukan ke Rabu, 30 Desember."],
+      en: ["Update day", "Updates come on Thursdays, and those without maintenance start at 03:00 UTC. The last one was moved up to Wednesday, 30 December."],
     },
     {
       id: ["Masuk halaman kupon dari dalam game", "Di Android, buka Lobby, Event, All Event Details, lalu ketuk banner Go to Enter COUPON di paling bawah. Pemain iOS memakai halaman kupon di web."],
@@ -352,6 +394,20 @@ export default {
     url: "https://page.onstove.com/epicseven/global",
     id: ["Isi tiap update dari catatan resminya. Kabar terbaru ada di", "papan resmi Epic Seven di STOVE"],
     en: ["Each update comes from the official notes. The latest news is on the", "official Epic Seven board on STOVE"],
+  },
+  panduan: {
+    judul: t("Panduan dan alat buatan pemain", "Guides and tools made by players"),
+    ket: t("Panduan dan alat buatan pemain yang kami baca atau yang disarankan di Discord resminya.", "Guides and tools by players that we read or that the official Discord recommends."),
+    daftar: [
+      { nama: "New Player Progression Guide", oleh: "Moriyaism", waktu: "2026-10", url: "https://docs.google.com/document/d/1hBnmHjpPB0jGITrT0y3_UsFNRrJ8w7uKV1Gu-Uh_pwc/", id: "panduan lengkap dari akun baru sampai endgame", en: "a complete guide from a new account to the endgame", kelas: ["beginner", "hunts", "gear", "resources"] },
+      { nama: "Epic Seven Abyss Guide", oleh: "Moriyaism", url: "https://docs.google.com/document/d/1WdHzBVntGs6MBY5dPs_vBsO0gr2XkfLcKrG5S7pT8HQ/", id: "tim tiap lantai Abyss, dengan video untuk banyak lantai", en: "teams for each Abyss floor, with videos for many of them", kelas: ["abyss"] },
+      { nama: "New player video playlist", oleh: "Moriyaism", url: "https://youtube.com/playlist?list=PLKMHH_YTeB77zJ2Eg-pt8hQVe-66abP8z", id: "versi video dari panduan pemain barunya", en: "the new player guide in video form", kelas: ["beginner"] },
+      { nama: "Abyss video playlist", oleh: "Moriyaism", url: "https://youtube.com/playlist?list=PLKMHH_YTeB76mcv8Bj2OgyRC5zLswzkgZ", id: "rekaman tiap lantai yang dibahas di panduannya", en: "recordings of the floors covered in the guide", kelas: ["abyss"] },
+      { nama: "Milestone of Radiance ML5 chest & selector tier list", oleh: "Moriyaism", waktu: "2026-11", url: "https://www.youtube.com/watch?v=eGOTdbsxKWk", id: "video tentang hero mana yang diambil dari chest dan selector", en: "a video on which hero to take from chests and selectors", kelas: ["hero-picks"] },
+      { nama: "Hero Journal", oleh: { id: "komunitas Discord", en: "Discord community" }, url: "https://discord.gg/S2cP2jBeMe", id: "contoh build dan tim PvE, disarankan di FAQ bantuan resmi", en: "build and PvE team examples, recommended in the official help FAQ", kelas: ["hero-picks", "endgame-pve"] },
+      { nama: "CeciliaBot", oleh: { id: "buatan pemain", en: "made by players" }, url: "https://ceciliabot.github.io/", id: "database hero dan artifact, plus jadwal banner lama", en: "a hero and artifact database, plus a timeline of past banners", kelas: ["hero-picks"] },
+      { nama: "E7 Speed Solver", oleh: { id: "buatan pemain", en: "made by players" }, url: "https://e7calc.xyz/speed-solver", id: "memperkirakan Speed musuh dari urutan giliran", en: "estimates enemy Speed from the turn order", kelas: ["pvp"] },
+    ],
   },
   update: UPDATE,
   terjadwal: [],
