@@ -1,5 +1,6 @@
 ---
 // Halaman kode Roblox per-game: /{lang}/roblox/{slug}. Sumber: RoCodes.gg.
+import TombolDiscord from "../../../components/TombolDiscord.astro";
 import { judulPas, judulKodeRoblox } from "../../../lib/judul.mjs";
 import AdSlot from "../../../components/AdSlot.astro";
 import { dateTime } from "../../../lib/time.mjs";
@@ -319,6 +320,7 @@ const genre = genreHubs.length
         ) : g.rootPlaceId ? (
           <a class="kg-btn gp-play" href={`https://www.roblox.com/games/${g.rootPlaceId}/`} target="_blank" rel="noopener">▶ {id ? "MAIN DI ROBLOX" : "PLAY ON ROBLOX"}</a>
         ) : null}
+        <TombolDiscord lang={lang} id={g.id} nama={g.name} />
         {ytPlaylist && (
           <a class="kg-btn gp-yt" href={ytPlaylist} target="_blank" rel="noopener">
             <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></svg>

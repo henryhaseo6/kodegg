@@ -229,7 +229,7 @@ export const SERVER_RESMI = [
   { guildId: "1534551286375120979", game: "kizuna", platform: "roblox", server: "Kizuna", invite: "https://discord.gg/kizunahigh" },
   // Survive Dr Doom (25 Des 2026): #announcements menaut place 96834120797459 dan grup Highlands St (41864646), pemilik gamenya di
   // Roblox, dan papan kodenya "Updates by itself from the game". Undangan ini kedaluwarsa 11 Jan 2027: minta yang permanen.
-  { guildId: "1579728667465224235", game: "survive-dr-doom", platform: "roblox", server: "Survive Dr. Doom", invite: "https://discord.gg/fHZJuBbpH" },
+  { guildId: "1579728667465224235", game: "survive-dr-doom", platform: "roblox", server: "Survive Dr. Doom", invite: "https://discord.gg/fHZJuBbpH", undanganHabis: "2027-01-11" },
   // Meme Defense (27 Des 2026): #information menaut place 84239731451245 dan grup Wunderkind Studio (34931713), pemilik gamenya di
   // Roblox, dan rilis 24 Des cocok dengan event resminya. Undangannya permanen (API undangan).
   { guildId: "1290114207462854737", game: "meme-defense", platform: "roblox", server: "Meme Defense", invite: "https://discord.gg/memedefense" },
@@ -437,8 +437,9 @@ export function modeGame(game, daftar = SERVER_RESMI) {
 
 /**
  * Tautan undangan server Discord RESMI sebuah game (termasuk game kedua di server yang
- * sama, mis. AFK Arena: Companions), atau null. Server komunitas tak ikut: tautannya tampil
- * di sebelah judul "Kode resmi dari developer". `undanganMati` = undangannya kedaluwarsa
- * (dicek 18 Des 2026 ke API Discord: 112 dari 113 hidup & menunjuk server yang benar).
+ * sama, mis. AFK Arena: Companions), atau null. Server komunitas tak ikut: tautannya tampil di
+ * sebelah judul "Kode resmi dari developer" dan sebagai tombol "Discord resmi" di kepala halaman
+ * game. `undanganMati` = undangannya kedaluwarsa (dicek 18 Des 2026 ke API Discord: 112 dari 113
+ * hidup & menunjuk server yang benar); `undanganHabis` = tanggal (UTC) undangannya berhenti berlaku.
  */
-export const undanganResmi = (game) => SERVER_RESMI.find((s) => !s.komunitas && !s.undanganMati && (s.game === game || s.mode?.some((m) => m.game === game)))?.invite ?? null;
+export const undanganResmi = (game, now = Date.now()) => SERVER_RESMI.find((s) => !s.komunitas && !s.undanganMati && !(Date.parse(s.undanganHabis) <= now) && (s.game === game || s.mode?.some((m) => m.game === game)))?.invite ?? null;

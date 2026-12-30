@@ -6,6 +6,7 @@
 .gp-ttl { container: judul / inline-size; flex: 1 1 480px; min-width: 0; display: flex; flex-direction: column; gap: 10px; }
 .gp-ttl h1 { margin: 0; font-family: "Space Grotesk", sans-serif; font-weight: 700; font-size: clamp(24px, 3.2vw, 30px); line-height: 1.15; color: #fff; letter-spacing: -0.01em; }
 .gp-acts { display: flex; flex-wrap: wrap; gap: 8px; }
+.gp-acts:not(:has(*)) { display: none; }
 /* Gambar resmi di belakang judul halaman kode, update, panduan, dst. (GambarAtas.astro): kanan di komputer, di atas judul di HP. */
 .gp-hero.ada-gambar { position: relative; isolation: isolate; overflow: hidden; min-height: 260px; padding-bottom: 28px; align-items: flex-end; }
 .gp-gbr { position: absolute; z-index: -1; top: 0; right: 0; bottom: 0; width: min(60%, 768px); margin: 0; }
@@ -24,6 +25,8 @@
 }
 .gp-fav[aria-pressed="true"] { color: var(--acc); border-color: var(--acc); }
 .gp-yt svg { color: #ff3355; }
+.gp-dc { border-color: rgba(88, 101, 242, 0.7); }
+.gp-dc:hover { border-color: #8b95ff; color: #fff; }
 .gp-notice { max-width: 900px; margin: 18px 20px 0; padding: 14px 18px; border: 1px solid rgba(255, 177, 60, 0.45); background: rgba(255, 177, 60, 0.07); }
 .gp-notice b { display: block; font-size: 11.5px; letter-spacing: 0.1em; color: var(--warn); margin-bottom: 6px; }
 .gp-notice p { margin: 0; font-family: "Satoshi", system-ui, sans-serif; font-size: 15px; line-height: 1.6; color: #ffd9a0; }

@@ -2,6 +2,7 @@
 // Catatan KodeGG di halaman game: urutan kode yang layak dicoba, ejaan yang gampang salah, dan
 // riwayat update dari pengumuman resmi. Teksnya di src/catatan/<game>.mjs; jumlah & daftar
 // kodenya dihitung dari kartu halaman ini, jadi ikut berubah saat datanya berubah.
+import HapusKredit from "./HapusKredit.astro";
 import { urutanKode } from "../lib/catatan.mjs";
 import { t } from "../lib/i18n.mjs";
 
@@ -196,6 +197,7 @@ const langkah = [
             </li>
           ))}
         </ul>
+        <HapusKredit lang={lang} />
       </>
     )}
 
