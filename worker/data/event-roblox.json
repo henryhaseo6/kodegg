@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T04:06:38.057Z",
+ "updatedAt": "2026-12-30T05:06:59.312Z",
  "v": 1,
  "jadwal": {
   "1-anime-speed": [
@@ -544,14 +544,6 @@
     "judul": "New Years Update",
     "mulai": "2027-01-01T23:55:24.219Z",
     "akhir": "2027-01-08T23:06:24.219Z"
-   }
-  ],
-  "bloxfruits": [
-   {
-    "id": "4853346041021465234",
-    "judul": "Free Fruit Every 4 Hours",
-    "mulai": "2026-12-30T05:00:55.497Z",
-    "akhir": "2027-01-04T05:00:55.497Z"
    }
   ],
   "bloxstrike": [
@@ -2352,6 +2344,14 @@
     "akhir": "2027-01-03T16:00:00.000Z"
    }
   ],
+  "roblox-knockout": [
+   {
+    "id": "8427133988096836365",
+    "judul": "ADMIN ABUSE & SEASON 6!",
+    "mulai": "2027-01-02T22:00:33.578Z",
+    "akhir": "2027-01-02T23:00:33.578Z"
+   }
+  ],
   "rogue-piece": [
    {
     "id": "3775950485450785328",
@@ -3696,16 +3696,16 @@
   ],
   "bloxfruits": [
    {
-    "id": "8026320726344729137",
-    "judul": "Free Fruit Every 2 Hours",
-    "mulai": "2026-12-27T05:00:28.764Z",
-    "akhir": "2026-12-30T05:00:28.764Z"
-   },
-   {
     "id": "5718913046485795411",
     "judul": "Venom Fruit Rework",
     "mulai": "2026-12-24T14:00:47.299Z",
     "akhir": "2027-01-04T05:00:47.299Z"
+   },
+   {
+    "id": "4853346041021465234",
+    "judul": "Free Fruit Every 4 Hours",
+    "mulai": "2026-12-30T05:00:55.497Z",
+    "akhir": "2027-01-04T05:00:55.497Z"
    }
   ],
   "bloxng": [

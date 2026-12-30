@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T04:51:38.802Z",
+ "updatedAt": "2026-12-30T05:06:59.303Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -2030,16 +2030,16 @@
    {
     "id": "1585884936786483665",
     "waktu": "2026-12-25T05:00:33.247Z",
-    "url": "https://www.roblox.com/events/8026320726344729137",
+    "url": "https://www.roblox.com/events/4853346041021465234",
     "jenis": "event",
     "sampai": "2026-12-27",
     "judul": {
-     "id": "Buah gratis tiap 2 jam saat Natal",
-     "en": "Free fruit every 2 hours at Christmas"
+     "id": "Buah gratis di North Pole",
+     "en": "Free Fruit at the North Pole"
     },
     "isi": {
-     "id": "Ketuk ikon kompas untuk teleport ke North Pole dan ambil buah gratis yang dibagikan tiap 2 jam.",
-     "en": "Tap the compass indicator to teleport to the North Pole and grab a free fruit given out every 2 hours."
+     "id": "Ketuk ikon kompas untuk teleport ke North Pole dan ambil buah gratis. Pembagian kini tiap 4 jam, dan ini yang terakhir.",
+     "en": "Tap the compass indicator to teleport to the North Pole and grab a free fruit. It is now every 4 hours, and this is the final round."
     }
    }
   ],
@@ -4440,6 +4440,41 @@
    }
   ],
   "endfield": [
+   {
+    "id": "1587658987929801256",
+    "waktu": "2026-12-30T02:30:00.000Z",
+    "url": "https://endfield.gryphline.com/en-us/news/3821",
+    "jenis": "jadwal",
+    "sampai": "2027-01-07",
+    "judul": {
+     "id": "Version 2.0 The Pallid's End",
+     "en": "Version 2.0 The Pallid's End"
+    },
+    "isi": {
+     "id": "Version 2.0 The Pallid's End dijadwalkan rilis pada 7 Januari 2027 dan membuka wilayah Cretaceous Frontiers (Gypsosia).",
+     "en": "Version 2.0 The Pallid's End is set to launch on 7 January 2027, opening the Cretaceous Frontiers (Gypsosia) region."
+    },
+    "rincian": {
+     "id": [
+      "AIC Factory: mode manajemen baru berupa Habsite Development di Gypsosia, dan paling banyak 2 wilayah bisa diatur ke Live-Run, sedangkan wilayah lain menjadi Auto-Run",
+      "Shattered Protocol: event terbatas Shattered Protocol: Template Framework, mode tempur baru dengan semua operator bisa dipakai, termasuk Warfarin dan Namtch",
+      "Adornments System: rilis sesudah update, berisi Operator Outfit, Operator Accessory, dan Weapon Shell yang hanya mengubah tampilan",
+      "Main Mission Early Unlock: Gypsosia: aktivitas permanen untuk membuka Gypsosia dan main mission Chapter III lebih awal setelah menyelesaikan Chapter I Process I: Break the Siege",
+      "Story Mode: pilihan mengulang pertempuran main mission dengan kesulitan lebih rendah setelah kalah dari musuh tertentu",
+      "Op Files: fitur di Protosync untuk melihat progres cerita utama, node penting, dan side mission",
+      "Material baru: Eternoderma, Weeping Ironleaf, dan Kreidenstone untuk promosi operator, penguasaan skill, dan weapon tuning"
+     ],
+     "en": [
+      "AIC Factory: a new management mode, Habsite Development, in Gypsosia, and up to 2 regions can be set to Live-Run while all other regions are set to Auto-Run",
+      "Shattered Protocol: the limited-time event Shattered Protocol: Template Framework, a new combat mode where all operators can be used, including Warfarin and Namtch",
+      "Adornments System: launches after the update, with Operator Outfit, Operator Accessory, and Weapon Shell that only change appearance",
+      "Main Mission Early Unlock: Gypsosia: a permanent activity that unlocks Gypsosia and the Chapter III main missions early after completing Chapter I Process I: Break the Siege",
+      "Story Mode: an option to retry main mission battles at lower difficulty after being defeated by certain enemies",
+      "Op Files: a feature in Protosync to view main story progress, key nodes, and side missions",
+      "New materials: Eternoderma, Weeping Ironleaf, and Kreidenstone for operator promotion, battle skill mastery, and weapon tuning"
+     ]
+    }
+   },
    {
     "id": "1587455144755525298",
     "waktu": "2026-12-29T13:00:00.000Z",
@@ -16109,7 +16144,10 @@
   "1587693517939933217": "7caa03e42bc4",
   "1587692282667073728": "26472062caa5",
   "1587693928956694580": "e493d1d5d584",
-  "1587694460236464220": "66c7b0f54de2"
+  "1587694460236464220": "66c7b0f54de2",
+  "1587695291790921942": "5d24a829375f",
+  "1587696969437261010": "300deae56c5d",
+  "1587658987929801256": "022d660ab146"
  },
  "grupPada": [
   "2026-12-29T09:13:43.760Z",

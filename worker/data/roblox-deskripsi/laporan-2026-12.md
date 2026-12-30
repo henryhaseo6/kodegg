@@ -7949,3 +7949,19 @@ Kode:
 - **DEMONKINREALM** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
 Catatan AI: Empat kode diambil dari daftar setelah label Codes. Kalimat 'New code at 20,000 likes!' adalah target like, bukan kode.
 
+## 2026-12-30 05:06 UTC — API (claude-haiku-5-5)
+Dibaca 1 deskripsi · 1 kode · 1 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **3M VISITS** · Magic School RP — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### Magic School RP · 1280 pemain · [deskripsi](https://www.roblox.com/games/95030242252551/)
+Versi 2026-12-30 05:01 UTC · berubah +1/−3 baris
+  + `🎁 Codes: 3M VISITS`
+  − `Inspired by Kurogane / Gakusen.`
+  − `🎁 Codes: 10KLIKES, 2MVISITS, 4KCCU, DEMONKINREALM`
+  − `⚠️ Currently in Beta. Solo-developed.`
+Kode:
+- BARU · **3M VISITS** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+Catatan AI: '3M VISITS' diambil karena tercantum di bawah label 'Codes:', meski berupa target kunjungan. '20,000 likes' tidak diambil karena merupakan target like, bukan kode.
+
