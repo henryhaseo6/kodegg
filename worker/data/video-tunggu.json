@@ -1,4 +1,69 @@
 {
  "v": 1,
- "game": {}
+ "game": {
+  "mobile:hi3": {
+   "nama": "Honkai Impact 3rd",
+   "slug": "honkai-impact-3rd",
+   "pemain": 0,
+   "jenis": "baru",
+   "sejak": "2026-12-30T13:38:03.081Z",
+   "kode": [
+    {
+     "code": "1Y0YZY4IOR",
+     "reward": "Crystals ×30 · HOHO Vacation Tickets ×8 · Phase Shifter ×1",
+     "baru": true,
+     "s": "4f48e40dcb",
+     "bukti": {
+      "sumber": [
+       "crimsonwitch"
+      ],
+      "hadiahSumber": "Crystals ×30 · HOHO Vacation Tickets ×8 · Phase Shifter ×1",
+      "resmi": []
+     }
+    },
+    {
+     "code": "ZYI8UOJY6Z",
+     "reward": "Crystals ×100",
+     "endsAt": "2027-01-24T15:59:59.000Z",
+     "s": "bcf657ed59",
+     "bukti": {
+      "sumber": [
+       "crimsonwitch",
+       "wiki"
+      ],
+      "hadiahSumber": "Crystals ×100",
+      "resmi": []
+     }
+    },
+    {
+     "code": "JQSMMXE5TO",
+     "reward": "Stamina Potion ×1 · Asterite ×500 · HOHO Vacation Tickets ×4",
+     "endsAt": "2027-01-20T15:59:59.000Z",
+     "s": "6cdd09ffc0",
+     "putusan": "ok"
+    },
+    {
+     "code": "SEEYOU2027",
+     "reward": "Crystals ×60",
+     "s": "e737f80d3f",
+     "putusan": "ok"
+    },
+    {
+     "code": "N61QCLK6JK",
+     "reward": "Stamina Potion ×1 · Asterite ×500 · HOHO Vacation Tickets ×4",
+     "endsAt": "2027-01-06T15:59:59.000Z",
+     "s": "8349a0af64",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "code": "1Y0YZY4IOR",
+     "game": "hi3",
+     "gameName": "Honkai Impact 3rd",
+     "reward": "Crystals ×30 · HOHO Vacation Tickets ×8 · Phase Shifter ×1"
+    }
+   ]
+  }
+ }
 }

@@ -1,10 +1,26 @@
 {
-  "updatedAt": "2026-12-30T13:01:50.233Z",
+  "updatedAt": "2026-12-30T13:32:50.248Z",
   "counts": {
     "active": 105,
     "archived": 200
   },
   "articles": [
+    {
+      "game": "zzz",
+      "gameName": "Zenless Zone Zero",
+      "title": {
+        "en": "Zenless Zone Zero Lore PV Character Reveal",
+        "id": "Trailer Latar Belakang Dunia - \"Pengungkapan Karakter\" | Zenless Zone Zero"
+      },
+      "excerpt": {
+        "en": "Episode_01: Cretan Hollow The Day the Morning Star Fell Character Reveal: Ashley Dragnard Episode_02: Lemnian Hollow Sinking into the Sea of Fanatical Illusions Character Reveal: M",
+        "id": "Episode_01: Cretan Hollow Hari Jatuhnya Sang Bintang Fajar Pengungkapan Karakter: Ashley Dragnard Episode_02: Lemnian Hollow Tenggelam dalam Laut Fanatisme Pengungkapan Karakter: M"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/30/0/6c625bdd578333be9707c97ac6729d7e_1190396376202642895.jpeg",
+      "url": "https://www.hoyolab.com/article/47993426",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-30T13:15:06.000Z"
+    },
     {
       "game": "zzz",
       "gameName": "Zenless Zone Zero",
@@ -420,22 +436,6 @@
       "url": "https://www.hoyolab.com/article/47959675",
       "source": "HoYoLAB",
       "publishedAt": "2026-12-27T04:15:04.000Z"
-    },
-    {
-      "game": "zzz",
-      "gameName": "Zenless Zone Zero",
-      "title": {
-        "en": "Random Play | Holographic Trial - Kafka",
-        "id": "Random Play | Holographic Trial - Kafka"
-      },
-      "excerpt": {
-        "en": "\"Caught in the net.\" \"...No escape for you.\"",
-        "id": "\"Caught in the net.\" \"...No escape for you.\""
-      },
-      "image": "https://vod-static.hoyolab.com/4/2026-12-27/transcoded/142136409316170190848_captions.0000000.jpg",
-      "url": "https://www.hoyolab.com/article/47959591",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-27T04:00:01.000Z"
     },
     {
       "game": "hsr",

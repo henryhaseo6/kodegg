@@ -8050,3 +8050,22 @@ Versi 2026-12-30 13:01 UTC · berubah +13/−4 baris
 Kode: tidak ada
 Catatan AI: Deskripsi tidak memuat kode redeem; hanya ajakan like, favorit, dan bergabung ke server komunitas.
 
+## 2026-12-30 13:37 UTC — API (claude-haiku-5-5)
+Dibaca 1 deskripsi · 1 kode · 0 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+### Nightmares · 11 pemain · [deskripsi](https://www.roblox.com/games/5090394706/)
+Versi 2026-12-30 13:32 UTC · berubah +6/−4 baris
+  + `Go to bed.`
+  + `Survive the nightmare.`
+  + `Wake up... if you can.`
+  + `🔍 Who built the mansion? Why can't you remember?`
+  + `👍 Code "LIKES87K" = FREE TOKENS! New code at 88K likes!`
+  + `🎮 Hold C / R1 to cry`
+  − `🔍 Discover the secrets behind the mansion to help make sense of all this...`
+  − `👍 USE CODE "LIKES87K" FOR FREE TOKENS! New code at 88K Likes!`
+  − `CONTROLS:`
+  − `CRY- HOLD C/R1/UI Button`
+Kode:
+- **LIKES87K** — hadiah: FREE TOKENS — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+Catatan AI: 'New code at 88K likes' adalah target like, bukan kode, jadi tidak diambil. Tanda seru pada 'FREE TOKENS!' dianggap tanda baca, bukan bagian hadiah.
+
