@@ -292,7 +292,7 @@ export default {
       "The NIKKE event schedule, when new codes appear, Recruit and Mileage rules, the level 160 wall, and Anomaly Interception.",
     ),
   },
-  diperbarui: "2026-12-30T05:25:00Z",
+  diperbarui: "2026-12-30T15:23:00Z",
   revisi: [
     { waktu: "2026-12-30T05:25:00Z", di: ["panduan"], id: "Ditambah: Snow White: Heavy Arms dipastikan kembali di New Year's Special Recruit, bersama enam kostum limited, sampai 22 Januari.", en: "Added: Snow White: Heavy Arms is confirmed to return in the New Year's Special Recruit, along with six limited costumes, until 22 January." },
     { waktu: "2026-12-28T09:24:00Z", di: ["update"], id: "Ditambah: jam maintenance 31 Desember, hadiah mail Tahun Baru tiap hari, dan update PC Launcher.", en: "Added: the 31 December maintenance hours, the daily New Year mail gifts, and the PC Launcher update." },
@@ -343,6 +343,11 @@ export default {
       sampai: "2027-01-21T19:59:00Z",
       id: ["Snow White: Heavy Arms kembali, 31 Desember sampai 22 Januari", "Rerun di New Year's Special Recruit, dibuka 31 Desember pukul 22.00 WIB dan selesai 22 Januari pukul 02.59 WIB. Enam kostum limited kembali di waktu yang sama: Helm - Chandelier, Dolla - Dark Rose, Zwei - First Festa, Ein - Handmade Festa, Quency: Escape Queen - Masquerade Swan, dan Emma: Tactical Upgrade - Secret Therapy."],
       en: ["Snow White: Heavy Arms returns, 1 to 22 January", "A rerun in the New Year's Special Recruit. It opens on 1 January at 00:00 and closes on 22 January at 04:59 (UTC+9). Six limited costumes return for the same period: Helm - Chandelier, Dolla - Dark Rose, Zwei - First Festa, Ein - Handmade Festa, Quency: Escape Queen - Masquerade Swan and Emma: Tactical Upgrade - Secret Therapy."],
+    },
+    {
+      sampai: "2027-01-27T19:59:00Z",
+      id: ["Raid Rush, 31 Desember sampai 28 Januari", "Mode yang merangkum setahun pertarungan Solo Raid, dengan kesulitan Challenge. Dibuka sesudah maintenance 31 Desember dan selesai pukul 02.59 WIB. Cukup login selama event untuk mendapat Gems dan development material."],
+      en: ["Raid Rush, 31 December to 28 January", "A mode that wraps up a year of Solo Raid battles, on Challenge difficulty. It opens after maintenance on 31 December and closes at 04:59 (UTC+9). Just logging in during the event gives Gems and development materials."],
     },
   ],
   ejaan: [],
