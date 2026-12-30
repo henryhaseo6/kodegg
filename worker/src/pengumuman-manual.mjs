@@ -850,6 +850,15 @@ export const PENGUMUMAN_MANUAL = [
     teks: "Here is the code: THEFIRSTWAR (400 Playtest slots)\n\nYou will simply need to navigate to the three dashed menu button and click on War Table. From there, you can play as you wish!",
     kode: [{ code: "THEFIRSTWAR", batas: 400 }],
   },
+  // Zenless Zone Zero — kode siaran Versi 3.5. Kodenya HANYA di gambar, di bawah "REDEMPTION CODE | VALID UNTIL
+  // JANUARY 1 23:59:59 (UTC+8)"; terbaca OCR (issue 201) dan sama dengan lima situs pencatat. Hadiahnya tak disebut.
+  // Jamnya jam salinan pesan ini di feed (terbit aslinya 12.33.17 UTC).
+  {
+    game: "zzz", platform: "mobile", waktu: "2026-12-30T13:28:01.279Z", berlaku: "2027-01-01T15:59:59Z", server: "Zenless Zone Zero Official #twitter-feed",
+    url: "https://discord.com/channels/951972846152859699/972767979752275988/1587810811076944004",
+    teks: "Zenless Zone Zero Version 3.5 \"In Our Times\" Special Program | Intel Report\n\nIn Our Times\nThe ballads of years past, and the dawn of something new... They meet again at long last, right here.\nNew Agents Cecilia and Hugie are coming soon!\nLook forward to a new outfit, Polychrome rewards, new story content, and new event gameplay in Version 3.5!\n\nThe Special Program redemption code will expire on January 1 at 23:59:59 (UTC+8). Don't forget to redeem it~\nView the image below to see the highlights of this Special Program!",
+    kode: [{ code: "WITHCECILIA" }],
+  },
   // Blue Archive — #game-news (screenshot pemilik situs 17 Des 2026). Kodenya
   // HANYA di banner, di bawah label "COUPON CODE". Awal teks pesan terpotong
   // di screenshot; bagian yang terlihat disalin. 5YEARSWITHSENSEI masih tampil

@@ -2,7 +2,7 @@
 // (zenless.hoyoverse.com/en-us/news/<id> dan /id-id/news/<id>; daftarnya JSON publik di sg-public-api-static.hoyoverse.com/content_v2_user/app/
 // 3e9196a4b9274bd7/getContentList, iChanId 288 = semua berita, 296 = pengumuman), pengumuman FM Waktu Terbatas di dalam game, laporan siaran 3.4
 // (news 167399 dan 167400), dan wiki Fandom gamenya untuk tanggal rerun, bahan, aturan jaminan, dan Battery. Dibaca 23 Des 2026.
-// Jadwal siaran 3.5: #twitter-feed Discord resminya, 25 Des 2026 (30 Des, 19.30 UTC+8).
+// Kode siaran 3.5: gambar laporan siarannya di #twitter-feed Discord resminya, 30 Des 2026 (berlaku sampai 1 Jan, 23.59.59 UTC+8).
 // Data agen: zzz-karakter.mjs. Nama cerita, area, event, dan mode memakai nama resmi di tiap bahasa, bukan terjemahan sendiri.
 // Tak ada yang diuji di dalam game. Jadwal resminya "server time" atau UTC+8; versi Indonesia memakai jam server Asia (UTC+8) dalam WIB.
 //
@@ -183,7 +183,7 @@ export default {
       "Version 3.4 event and banner schedules, pity rules, free Agents, endgame, and when new codes usually appear.",
     ),
   },
-  diperbarui: "2026-12-25T05:18:00Z",
+  diperbarui: "2026-12-30T14:22:00Z",
   gambarAtas: { src: "/assets/catatan/zzz-atas.webp", besar: "/assets/catatan/zzz-atas-1200.webp", lebar: 768, tinggi: 432 },
   gambarMilik: "HoYoverse",
   ringkas: t(
@@ -192,9 +192,9 @@ export default {
   ),
   mendatang: [
     {
-      sampai: "2026-12-31T00:00:00Z",
-      id: ["Siaran Versi 3.5 pada 30 Desember, 18.30 WIB", "Satu kode eksklusif dibagikan di tengah siaran Versi 3.5 \"In Our Times\". Kode siaran sebelumnya cuma berlaku sekitar dua hari, jadi langsung tukarkan."],
-      en: ["Version 3.5 stream on 30 December, 11:30 UTC", "One exclusive code is shared during the Version 3.5 \"In Our Times\" stream. Earlier stream codes only lasted about two days, so redeem it right away."],
+      sampai: "2027-01-01T15:59:59Z",
+      id: ["WITHCECILIA berlaku sampai 1 Januari, 22.59 WIB", "Kode dari siaran Versi 3.5 \"In Our Times\". Batas waktunya ditulis developer di laporan siarannya."],
+      en: ["WITHCECILIA expires on 1 January at 15:59 UTC", "The code from the Version 3.5 \"In Our Times\" stream. The developers gave the deadline in their stream report."],
     },
     {
       sampai: "2027-01-01T04:00:00Z",
@@ -352,7 +352,7 @@ export default {
         { nama: t("Masa berlaku", "How long they last"), id: "Sekitar dua hari. Kode Versi 3.4, SUNCHASER, keluar 20 November dan habis 22 November.", en: "About two days. The Version 3.4 code, SUNCHASER, came out on 20 November and expired on 22 November." },
         { nama: t("Kode kecil tiap versi", "Small codes in each version"), id: "Berisi Polychrome ×20 sampai ×60, seperti INKSHIFT34 dan LEVELUP34. Kode serupa dari Versi 3.3 sudah mati, jadi jangan menunggu sampai Versi 3.4 selesai.", en: "Worth Polychrome ×20 to ×60, such as INKSHIFT34 and LEVELUP34. Similar codes from Version 3.3 are already dead, so don't wait until Version 3.4 ends." },
         { nama: t("Kode tanpa tanggal berakhir", "Code without an end date"), id: "ZENLESSGIFT, berisi Polychrome ×50 dan masih berlaku waktu kami cek 23 Desember. Tiap akun cuma bisa memakainya sekali.", en: "ZENLESSGIFT, worth Polychrome ×50 and still valid when we checked on 23 December. Every account can use it once." },
-        { nama: t("Berikutnya", "Next"), id: "30 Desember 2026 pukul 18.30 WIB, di siaran Versi 3.5. Developer sudah menjanjikan satu kode eksklusif di siaran itu.", en: "30 December 2026 at 11:30 UTC, during the Version 3.5 stream. The developers have promised one exclusive code there." },
+        { nama: t("Kode Versi 3.5", "Version 3.5 code"), id: "WITHCECILIA, dari siaran 30 Desember 2026. Berlaku sampai 1 Januari 2027 pukul 22.59 WIB.", en: "WITHCECILIA, from the stream on 30 December 2026. Valid until 1 January 2027 at 15:59 UTC." },
       ],
     },
     {
