@@ -1148,6 +1148,22 @@
    ],
    "tahan": {}
   },
+  "roblox:doomsday-defense": {
+   "pada": "2026-12-30T18:21:22.939Z",
+   "ok": [
+    "5b01458999",
+    "8c5dffb205",
+    "13c21536d3",
+    "0a4f81bd53",
+    "02a8306115",
+    "df4a748a22",
+    "a23f3681e6",
+    "88a1ff0a6d",
+    "d81b2949ee",
+    "f242c67afd"
+   ],
+   "tahan": {}
+  },
   "roblox:drag-an-egg": {
    "pada": "2026-12-27T09:20:44.862Z",
    "ok": [
@@ -2300,12 +2316,16 @@
    "tahan": {}
   },
   "roblox:ride-storm": {
-   "pada": "2026-12-26T13:24:55.645Z",
+   "pada": "2026-12-30T18:21:22.939Z",
    "ok": [
     "87df5c0906",
     "8b55882c35",
     "675bc8c142",
-    "71a4ee6034"
+    "71a4ee6034",
+    "589dcdeac1",
+    "65d9527232",
+    "544cbe2ea4",
+    "38ad84b0d1"
    ],
    "tahan": {}
   },
@@ -2600,12 +2620,20 @@
    "tahan": {}
   },
   "roblox:spear-and-hatch": {
-   "pada": "2026-12-26T14:22:23.571Z",
+   "pada": "2026-12-30T18:21:22.939Z",
    "ok": [
     "3b13fe95ce",
     "59c8ae953e",
     "17257ef0fe",
-    "d958124f6d"
+    "d958124f6d",
+    "44b26ab48a",
+    "99344a5cf1",
+    "ba09031a8a",
+    "71913d01ef",
+    "019e3d540e",
+    "b952b8d404",
+    "9b6ca57412",
+    "2ef2f0f39a"
    ],
    "tahan": {}
   },
@@ -2750,6 +2778,15 @@
     "75b91324fc": "UPDATE5!",
     "e470c94742": "UPDATE5-15MIN"
    }
+  },
+  "roblox:survive-purge-night": {
+   "pada": "2026-12-30T18:21:22.939Z",
+   "ok": [
+    "5c57288e6b",
+    "e8b44aca46",
+    "bf8a4d012e"
+   ],
+   "tahan": {}
   },
   "roblox:survive-the-apocalypse": {
    "pada": "2026-12-26T13:24:55.645Z",
@@ -3057,7 +3094,7 @@
    "tahan": {}
   },
   "roblox:volleyballlegends": {
-   "pada": "2026-12-29T19:20:57.101Z",
+   "pada": "2026-12-30T18:21:22.939Z",
    "ok": [
     "674b4cc47c",
     "fd34e0631d",
@@ -3085,7 +3122,13 @@
     "7fe7bd3682",
     "edbd6826a2",
     "d7d26c62cc",
-    "b603096ee5"
+    "b603096ee5",
+    "0a2d3d8fdd",
+    "9ecf8e7bd2",
+    "6a5ecd89bc",
+    "dffc8bd6f5",
+    "6723c874ad",
+    "cdb98e5739"
    ],
    "tahan": {}
   },
