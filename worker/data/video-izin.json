@@ -203,6 +203,14 @@
    ],
    "tahan": {}
   },
+  "roblox:1-xenomorph-evolution": {
+   "pada": "2026-12-30T19:21:27.429Z",
+   "ok": [
+    "e02d99bd58",
+    "a1ede94692"
+   ],
+   "tahan": {}
+  },
   "roblox:a-bizarre-run": {
    "pada": "2026-12-26T13:24:55.645Z",
    "ok": [
@@ -748,6 +756,23 @@
     "3b41bcd4e1": "MUAYTHAI2026"
    }
   },
+  "roblox:build-a-pet-factory": {
+   "pada": "2026-12-30T19:21:27.429Z",
+   "ok": [
+    "02a9ae6a07",
+    "a28b0c1791",
+    "25181e7321",
+    "d7af486072",
+    "639f1f680b"
+   ],
+   "tahan": {
+    "d0c630dc7b": "dwk46",
+    "f2ce304403": "xtv93",
+    "e6937c2a0f": "hmj05",
+    "a042a4172c": "bnf28",
+    "33b37ac68d": "rqz71"
+   }
+  },
   "roblox:build-a-plane": {
    "pada": "2026-12-26T13:24:55.645Z",
    "ok": [
@@ -1141,10 +1166,12 @@
    "tahan": {}
   },
   "roblox:dont-get-kicked": {
-   "pada": "2026-12-28T14:20:59.286Z",
+   "pada": "2026-12-30T19:21:27.429Z",
    "ok": [
     "1cd0f5de5c",
-    "d19fe60084"
+    "d19fe60084",
+    "9d8e78b8b9",
+    "bc30db0a51"
    ],
    "tahan": {}
   },
@@ -1571,6 +1598,22 @@
     "01709ecf95",
     "f6a5368fa7",
     "65d9527232"
+   ],
+   "tahan": {}
+  },
+  "roblox:heist": {
+   "pada": "2026-12-30T19:21:27.429Z",
+   "ok": [
+    "30347e02f3",
+    "751fe9ebcc",
+    "6afd2f2209",
+    "c175a76daf",
+    "76e9e58ac5",
+    "ad36218105",
+    "467d371997",
+    "f2fdd18dd1",
+    "85d5cad52b",
+    "92e462280b"
    ],
    "tahan": {}
   },
