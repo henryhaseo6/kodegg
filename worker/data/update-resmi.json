@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T05:06:59.303Z",
+ "updatedAt": "2026-12-30T05:11:44.402Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -14348,6 +14348,35 @@
   ],
   "zzz": [
    {
+    "id": "1587697415790665939",
+    "waktu": "2026-12-30T04:33:24.583Z",
+    "url": "https://discord.com/channels/951972846152859699/972767979752275988/1587690045001830450",
+    "jenis": "event",
+    "sampai": "2027-01-12",
+    "judul": {
+     "id": "Snap Tracking Hot Topics",
+     "en": "Snap Tracking Hot Topics"
+    },
+    "isi": {
+     "id": "Event combat baru dengan 6 stage bertema, dan 1 stage baru terbuka tiap hari. Berlangsung 1 Januari 2027 pukul 10:00 sampai 12 Januari 2027 pukul 03:59 (waktu server).",
+     "en": "A new combat event with 6 themed stages, and 1 new stage unlocks each day. It runs from 1 January 2027 at 10:00 until 12 January 2027 at 03:59 (server time)."
+    },
+    "rincian": {
+     "id": [
+      "Syarat: Inter-Knot Lv. 20 dan menyelesaikan Main Story Chapter 1 - Intermission",
+      "Cara mulai: setelah menyelesaikan commission prasyarat, temui Sheila di Sixth Street",
+      "Flash of Insight: gunakan skill ini di saat yang tepat untuk mendapat filter buff khusus stage; tiap berhasil, durasi buff diperbarui dan nilainya naik permanen",
+      "Hyperfocus Shot: mode ini terbuka setelah menyelesaikan tiap stage dan tidak punya challenge objective"
+     ],
+     "en": [
+      "Requirements: Inter-Knot Lv. 20 and completing Main Story Chapter 1 - Intermission",
+      "How to start: after completing the prerequisite commissions, find Sheila on Sixth Street",
+      "Flash of Insight: use this skill at the right moment to gain stage-exclusive filter buffs; each successful use refreshes the buff duration and permanently increases its value",
+      "Hyperfocus Shot: this mode unlocks after completing each event stage and has no challenge objectives"
+     ]
+    }
+   },
+   {
     "id": "1587693517939933217",
     "waktu": "2026-12-30T04:18:09.348Z",
     "url": "https://discord.com/channels/951972846152859699/972767979752275988/1587686206228013156",
@@ -16147,7 +16176,9 @@
   "1587694460236464220": "66c7b0f54de2",
   "1587695291790921942": "5d24a829375f",
   "1587696969437261010": "300deae56c5d",
-  "1587658987929801256": "022d660ab146"
+  "1587658987929801256": "022d660ab146",
+  "1587698513460994171": "e0237f02a83d",
+  "1587697415790665939": "e850cdb82c21"
  },
  "grupPada": [
   "2026-12-29T09:13:43.760Z",
