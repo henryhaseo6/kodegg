@@ -111,7 +111,8 @@ export async function fetchRoCodesIndex() {
 // Nama Roblox penuh dekorasi ([UPD], (New), emoji, "RP", "Release"). Hasilkan
 // beberapa kandidat slug bersih untuk dicocokkan ke set RoCodes.
 const NOISE = new Set(["upd", "update", "new", "release", "released", "codes", "code", "register", "now", "out", "beta", "free", "the", "a", "2025", "2026"]);
-function candidateSlugs(name) {
+/** Kata-kata nama game: semuanya, dan tanpa kata hiasan (NOISE). */
+function kataNama(name) {
   const n = name
     .toLowerCase()
     .replace(/\[[^\]]*\]/g, " ")
@@ -121,6 +122,12 @@ function candidateSlugs(name) {
     .trim();
   const w = n.split(/\s+/).filter(Boolean);
   const core = w.filter((x) => !NOISE.has(x));
+  return [w, core];
+}
+/** Slug dari nama UTUH, tanpa membuang kata yang bermakna. */
+export const slugUtuh = (name) => kataNama(name).filter((a) => a.length).map((a) => a.join("-"));
+export function candidateSlugs(name) {
+  const [w, core] = kataNama(name);
   const c = new Set();
   for (const arr of [w, core]) {
     if (!arr.length) continue;
@@ -266,6 +273,9 @@ export async function discoverPopularWithCodes(top) {
     let rocodesSlug = cands.find((s) => roset.has(s)) ?? null;
     let denSlug = cands.find((s) => denset.has(s)) ?? null;
     let needsVerify = false;
+    // Slug yang cocok hanya sesudah kata pertama/terakhirnya dibuang bisa milik game lain: "CAT HEIST" → "heist"
+    // (30 Des 2026). Diverifikasi seperti token-match.
+    if ((rocodesSlug ?? denSlug) && !slugUtuh(g.name).includes(rocodesSlug ?? denSlug)) needsVerify = true;
     if (!rocodesSlug && !denSlug) {
       // Belum exact → coba token-match (RoCodes dulu, katalognya jauh lebih besar).
       rocodesSlug = bestTokenMatch(g.name, roIndex);

@@ -146,20 +146,51 @@ export async function tanpaRating(universeIds) {
  * placeId → universeId, dengan kepastiannya.
  * @returns {Promise<{uid:number|null, pasti:boolean, batas:boolean}>}
  *   pasti = Roblox benar-benar menjawab (uid null = tempatnya memang tak ada);
- *   batas = ditolak karena terlalu sering (429), pemanggil sebaiknya berhenti dulu.
+ *   batas = ditolak karena terlalu sering (429), pemanggil sebaiknya berhenti dulu;
+ *   tunggu = berapa ms sampai jatahnya terisi lagi (hanya saat batas).
  */
 export async function cariUniverse(placeId) {
   try {
     const res = await fetch(`https://apis.roblox.com/universes/v1/places/${placeId}/universe`, { signal: AbortSignal.timeout(10000) });
     if (res.ok) return { uid: Number((await res.json())?.universeId) || null, pasti: true, batas: false };
-    return { uid: null, pasti: res.status === 404, batas: res.status === 429 };
+    const batas = res.status === 429;
+    return { uid: null, pasti: res.status === 404, batas, ...(batas ? { tunggu: 1000 * Math.min(65, 1 + (Number(res.headers?.get("x-ratelimit-reset")) || 20)) } : {}) };
   } catch {
     return { uid: null, pasti: false, batas: false };
   }
 }
 
-/** placeId (dari Roblox Den) → universeId (untuk thumbnail & player count), atau null. */
-export const resolveUniverse = async (placeId) => (await cariUniverse(placeId)).uid;
+/**
+ * placeId (dari Roblox Den) → universeId (untuk thumbnail & player count), atau null.
+ *
+ * JATAHNYA 60 PERMINTAAN PER MENIT (header x-ratelimit-limit, 30 Des 2026), dan panen menghabiskan 80 tepat
+ * sebelum game diproses. Penolakannya dulu pulang sebagai null, sama dengan "tempatnya tak ada", jadi semua
+ * pemeriksa identitas diam: halaman Heist memajang kode "Heist" (300 pemain) dengan ikon, tautan, dan jumlah
+ * pemain CAT HEIST (11 ribu). Sekarang yang sudah diketahui tak ditanyakan lagi, dan yang ditolak ditunggu.
+ */
+export function pencariTempat({ cari = cariUniverse, jeda = tidur, coba = 3, maksGelombang = 4, kini = Date.now } = {}) {
+  const kenal = new Map();
+  let buka = 0, gelombang = 0; // gelombang = berapa kali jatahnya habis; dibatasi supaya run tak tertahan lama
+  const resolve = async (placeId) => {
+    const place = Number(placeId);
+    if (kenal.has(place)) return kenal.get(place);
+    for (let i = 1; i <= coba; i++) {
+      if (buka > kini()) await jeda(buka - kini());
+      const r = await cari(place);
+      if (r.uid) kenal.set(place, r.uid);
+      if (r.pasti) return r.uid;
+      if (!r.batas || i === coba) break;
+      if (buka <= kini()) { if (++gelombang > maksGelombang) break; buka = kini() + (r.tunggu ?? 20000); }
+    }
+    console.log(`[identitas] placeId ${place} tak terjawab Roblox, belum bisa diperiksa run ini`);
+    return null;
+  };
+  /** Pasangan [placeId, universeId] yang sudah terbukti: tak perlu ditanyakan. */
+  const kenalkan = (pasangan) => { for (const [p, u] of pasangan) if (Number(p) && Number(u)) kenal.set(Number(p), Number(u)); };
+  return { resolve, kenalkan };
+}
+const { resolve: resolveUniverse, kenalkan: kenalkanTempat } = pencariTempat();
+export { resolveUniverse, kenalkanTempat };
 
 /**
  * Jumlah pemain untuk catatan pencari game: angka bila Roblox menjawab, 0 bila gamenya
