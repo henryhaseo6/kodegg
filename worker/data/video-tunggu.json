@@ -59,9 +59,242 @@
    "titip": [
     {
      "code": "1Y0YZY4IOR",
-     "game": "hi3",
-     "gameName": "Honkai Impact 3rd",
-     "reward": "Crystals ×30 · HOHO Vacation Tickets ×8 · Phase Shifter ×1"
+     "reward": "Crystals ×30 · HOHO Vacation Tickets ×8 · Phase Shifter ×1",
+     "date": "2026-12-30T13:04:27.112Z",
+     "firstSeenAt": "2026-12-30T13:32:31.266Z"
+    }
+   ]
+  },
+  "roblox:my-anime-mine": {
+   "nama": "My Anime Mine",
+   "slug": "my-anime-mine",
+   "pemain": 5778,
+   "jenis": "baru",
+   "sejak": "2026-12-30T14:07:24.337Z",
+   "kode": [
+    {
+     "code": "SeaKingFeast",
+     "reward": null,
+     "baru": true,
+     "s": "248ff6803f",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "resmi": []
+     }
+    },
+    {
+     "code": "PityUpdate",
+     "reward": null,
+     "baru": true,
+     "s": "3cf2c2fd96",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "resmi": []
+     }
+    },
+    {
+     "code": "StarDishServed",
+     "reward": null,
+     "baru": true,
+     "s": "e82fcdcb8a",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "resmi": []
+     }
+    },
+    {
+     "code": "TOADMIRE",
+     "reward": "1 Mutation Potion, 1 Enchanted Dice, and 1 Scroll Summon",
+     "s": "36a9ac2b5e",
+     "putusan": "ok"
+    },
+    {
+     "code": "PICKSTORM",
+     "reward": "1 Mutation Luck Potion, 1 Enchanted Dice, and 1 Summon Scroll",
+     "s": "a82770a22e",
+     "putusan": "ok"
+    },
+    {
+     "code": "ChristmasIsComing",
+     "reward": "1 Character Luck Potion, 1 Enchanted Dice, 1 Mythic Luck Potion and 1 Ore Elixir III",
+     "s": "1ec38d2080",
+     "putusan": "ok"
+    },
+    {
+     "code": "TIDEWRECK",
+     "reward": "Enchanted Dice, a Summon Scroll, and a Mutation Luck Potion I",
+     "s": "62f83cc7da",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "code": "SeaKingFeast",
+     "reward": "",
+     "denSejak": "2026-12-30T13:55:18.043Z",
+     "firstSeenAt": "2026-12-30T14:01:47.879Z",
+     "lemah": true,
+     "date": "2026-12-30T13:55:18.043Z"
+    },
+    {
+     "code": "PityUpdate",
+     "reward": "",
+     "denSejak": "2026-12-30T13:55:18.043Z",
+     "firstSeenAt": "2026-12-30T14:01:47.879Z",
+     "lemah": true,
+     "date": "2026-12-30T13:55:18.043Z"
+    },
+    {
+     "code": "StarDishServed",
+     "reward": "",
+     "denSejak": "2026-12-30T13:55:18.043Z",
+     "firstSeenAt": "2026-12-30T14:01:47.879Z",
+     "lemah": true,
+     "date": "2026-12-30T13:55:18.043Z"
+    }
+   ]
+  },
+  "roblox:fireworks-playground": {
+   "nama": "Fireworks Playground",
+   "slug": "fireworks-playground",
+   "pemain": 2177,
+   "jenis": "susulan",
+   "sejak": "2026-12-30T14:07:24.337Z",
+   "kode": [
+    {
+     "code": "1MMEMBERS",
+     "reward": null,
+     "resmi": true,
+     "s": "f84e2a83e1",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "Welcome to Fireworks Playground!\n\nThe BEST Firework game on Roblox, created by Pseudo Studio!\n\nUpdated weekly!\n\n💰FREE CODES 💰\n1MMEMBERS\n150MVISITS\n145KLIKES\nTHANKSFORPLAYING\n\n💥 Experience the BEST looking fireworks in all of Roblox, with thousands of Fireworks to play with!\n\n💬 Follow our social links to stay up to date with sneak peaks and codes!\n\n⚠️ Please report any issues you encounter t…"
+       }
+      ]
+     }
+    },
+    {
+     "code": "150MVISITS",
+     "reward": null,
+     "resmi": true,
+     "s": "c04b875969",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "Welcome to Fireworks Playground!\n\nThe BEST Firework game on Roblox, created by Pseudo Studio!\n\nUpdated weekly!\n\n💰FREE CODES 💰\n1MMEMBERS\n150MVISITS\n145KLIKES\nTHANKSFORPLAYING\n\n💥 Experience the BEST looking fireworks in all of Roblox, with thousands of Fireworks to play with!\n\n💬 Follow our social links to stay up to date with sneak peaks and codes!\n\n⚠️ Please report any issues you encounter to our group…"
+       }
+      ]
+     }
+    },
+    {
+     "code": "145KLIKES",
+     "reward": null,
+     "resmi": true,
+     "s": "c8ea290a73",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "Welcome to Fireworks Playground!\n\nThe BEST Firework game on Roblox, created by Pseudo Studio!\n\nUpdated weekly!\n\n💰FREE CODES 💰\n1MMEMBERS\n150MVISITS\n145KLIKES\nTHANKSFORPLAYING\n\n💥 Experience the BEST looking fireworks in all of Roblox, with thousands of Fireworks to play with!\n\n💬 Follow our social links to stay up to date with sneak peaks and codes!\n\n⚠️ Please report any issues you encounter to our group wall or s…"
+       }
+      ]
+     }
+    },
+    {
+     "code": "THANKSFORPLAYING",
+     "reward": "1,000,000 Coins",
+     "resmi": true,
+     "s": "2a16e609cc",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg",
+       "Roblox Den"
+      ],
+      "hadiahSumber": "1,000,000 Coins",
+      "resmi": [
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "Welcome to Fireworks Playground!\n\nThe BEST Firework game on Roblox, created by Pseudo Studio!\n\nUpdated weekly!\n\n💰FREE CODES 💰\n1MMEMBERS\n150MVISITS\n145KLIKES\nTHANKSFORPLAYING\n\n💥 Experience the BEST looking fireworks in all of Roblox, with thousands of Fireworks to play with!\n\n💬 Follow our social links to stay up to date with sneak peaks and codes!\n\n⚠️ Please report any issues you encounter to our group wall or server!\n\n💰 Earn c…"
+       }
+      ]
+     }
+    },
+    {
+     "code": "125MVISITS",
+     "reward": "Coins",
+     "s": "d1fd67c123",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg",
+       "Roblox Den"
+      ],
+      "hadiahSumber": "Coins",
+      "resmi": []
+     }
+    },
+    {
+     "code": "600KMEMBERS",
+     "reward": "400,000 Coins",
+     "s": "e451cde483",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg",
+       "Roblox Den"
+      ],
+      "hadiahSumber": "400,000 Coins",
+      "resmi": []
+     }
+    },
+    {
+     "code": "100KLIKES",
+     "reward": "1,000,000 Coins",
+     "s": "445fd84a77",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg",
+       "Roblox Den"
+      ],
+      "hadiahSumber": "1,000,000 Coins",
+      "resmi": []
+     }
+    },
+    {
+     "code": "MINIGAMES",
+     "reward": "100,000 Coins",
+     "s": "ed8397d54b",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg",
+       "Roblox Den"
+      ],
+      "hadiahSumber": "100,000 Coins",
+      "resmi": []
+     }
+    },
+    {
+     "code": "BANANAS",
+     "reward": "25,000 Coins",
+     "s": "e62d2f8f5d",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg",
+       "Roblox Den"
+      ],
+      "hadiahSumber": "25,000 Coins",
+      "resmi": []
+     }
     }
    ]
   }

@@ -107385,7 +107385,7 @@
   "modified": {
    "tulis": "modified",
    "pertama": 1797941555034,
-   "terakhir": "2026-12-24"
+   "terakhir": "2026-12-30"
   },
   "lexus": {
    "tulis": "Lexus",
@@ -107416,6 +107416,61 @@
    "tulis": "eugenio",
    "pertama": 1797966386619,
    "terakhir": "2026-12-24"
+  },
+  "graveyard": {
+   "tulis": "graveyard",
+   "pertama": 1798639571011,
+   "terakhir": "2026-12-30"
+  },
+  "boneyard": {
+   "tulis": "Boneyard",
+   "pertama": 1798639571011,
+   "terakhir": "2026-12-30"
+  },
+  "uses": {
+   "tulis": "uses",
+   "pertama": 1798639571011,
+   "terakhir": "2026-12-30"
+  },
+  "poly": {
+   "tulis": "Poly",
+   "pertama": 1798639571011,
+   "terakhir": "2026-12-30"
+  },
+  "airliner": {
+   "tulis": "Airliner",
+   "pertama": 1798639571011,
+   "terakhir": "2026-12-30"
+  },
+  "maurogsw": {
+   "tulis": "maurogsw",
+   "pertama": 1798639571011,
+   "terakhir": "2026-12-30"
+  },
+  "ghossts": {
+   "tulis": "Ghossts",
+   "pertama": 1798639571011,
+   "terakhir": "2026-12-30"
+  },
+  "construction": {
+   "tulis": "construction",
+   "pertama": 1798639571011,
+   "terakhir": "2026-12-30"
+  },
+  "cfigueroaq": {
+   "tulis": "cfigueroaq",
+   "pertama": 1798639571011,
+   "terakhir": "2026-12-30"
+  },
+  "convertible": {
+   "tulis": "Convertible",
+   "pertama": 1798639571011,
+   "terakhir": "2026-12-30"
+  },
+  "mercedesiarz_2025": {
+   "tulis": "Mercedesiarz_2025",
+   "pertama": 1798639571011,
+   "terakhir": "2026-12-30"
   }
  },
  "swim-for-eggs": {
@@ -115112,6 +115167,26 @@
    "tulis": "3KLIKES",
    "pertama": 1797948360727,
    "terakhir": "2026-12-30"
+  },
+  "harvester": {
+   "tulis": "Harvester",
+   "pertama": 1798639571011,
+   "terakhir": "2026-12-30"
+  },
+  "hauler": {
+   "tulis": "Hauler",
+   "pertama": 1798639571011,
+   "terakhir": "2026-12-30"
+  },
+  "branches": {
+   "tulis": "branches",
+   "pertama": 1798639571011,
+   "terakhir": "2026-12-30"
+  },
+  "smoother": {
+   "tulis": "smoother",
+   "pertama": 1798639571011,
+   "terakhir": "2026-12-30"
   }
  },
  "drag-an-egg": {
@@ -120563,6 +120638,60 @@
   "minersquest": {
    "tulis": "MINERSQUEST",
    "pertama": 1798617967185,
+   "terakhir": "2026-12-30"
+  }
+ },
+ "fireworks-playground": {
+  "firework": {
+   "tulis": "Firework",
+   "pertama": 1798639571011,
+   "terakhir": "2026-12-30"
+  },
+  "pseudo": {
+   "tulis": "Pseudo",
+   "pertama": 1798639571011,
+   "terakhir": "2026-12-30",
+   "sudahPunya": true
+  },
+  "1mmembers": {
+   "tulis": "1MMEMBERS",
+   "pertama": 1798639571011,
+   "terakhir": "2026-12-30"
+  },
+  "150mvisits": {
+   "tulis": "150MVISITS",
+   "pertama": 1798639571011,
+   "terakhir": "2026-12-30"
+  },
+  "145klikes": {
+   "tulis": "145KLIKES",
+   "pertama": 1798639571011,
+   "terakhir": "2026-12-30"
+  },
+  "thanksforplaying": {
+   "tulis": "THANKSFORPLAYING",
+   "pertama": 1798639571011,
+   "terakhir": "2026-12-30",
+   "sudahPunya": true
+  },
+  "firecrackers": {
+   "tulis": "Firecrackers",
+   "pertama": 1798639571011,
+   "terakhir": "2026-12-30"
+  },
+  "celebration": {
+   "tulis": "Celebration",
+   "pertama": 1798639571011,
+   "terakhir": "2026-12-30"
+  },
+  "mortar": {
+   "tulis": "Mortar",
+   "pertama": 1798639571011,
+   "terakhir": "2026-12-30"
+  },
+  "pyro": {
+   "tulis": "Pyro",
+   "pertama": 1798639571011,
    "terakhir": "2026-12-30"
   }
  }

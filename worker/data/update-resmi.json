@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T13:51:38.014Z",
+ "updatedAt": "2026-12-30T14:07:07.316Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -1082,6 +1082,20 @@
    }
   ],
   "anime-racing-clicker": [
+   {
+    "id": "1587832856133168671",
+    "waktu": "2026-12-30T14:00:53.410Z",
+    "url": "https://www.roblox.com/events/5415590476271190652",
+    "jenis": "update",
+    "judul": {
+     "id": "World Boss Revamp: kalahkan villain untuk meraih Mount Egg",
+     "en": "World Boss Revamp: beat the villain to win a Mount Egg"
+    },
+    "isi": {
+     "id": "Villain raksasa muncul di lobby setiap selesai race ke-5, dan ada 6 mount baru untuk ditunggangi, di-fuse, dan di-trade. Raih hingga 3 star di tiap race untuk tambahan Shurikens permanen.",
+     "en": "A giant villain lands in your lobby after every 5th race, and there are 6 new mounts to ride, fuse and trade. Win up to 3 stars in each race for more Shurikens, for good."
+    }
+   },
    {
     "id": "1586821068071740528",
     "waktu": "2026-12-27T19:00:24.338Z",
@@ -10929,6 +10943,20 @@
   ],
   "simple-drift": [
    {
+    "id": "1587832827964142603",
+    "waktu": "2026-12-30T14:00:46.694Z",
+    "url": "https://www.roblox.com/events/3809190752477643416",
+    "jenis": "update",
+    "judul": {
+     "id": "Backwards drifting dan Duo Streak hadir di Simple Drift",
+     "en": "Backwards drifting and Duo Streak come to Simple Drift"
+    },
+    "isi": {
+     "id": "Backwards drifting memberi 10% ekstra untuk bagian drift itu jika mobil kembali tanpa spin. Duo Streak: berkendara tiap hari dengan teman di server sama untuk sticker (3 hari), tire smoke (7), dan wrap Better Together (14).",
+     "en": "Backwards drifting pays 10% extra for that part of a drift if you recover without spinning. Duo Streak: drive daily with a friend on the same server for a sticker (3 days), tire smoke (7) and the Better Together wrap (14)."
+    }
+   },
+   {
     "id": "1584903543725573042",
     "waktu": "2026-12-22T12:00:50.908Z",
     "url": "https://www.roblox.com/events/5420410209952727725",
@@ -14879,8 +14907,6 @@
   }
  ],
  "dibaca": {
-  "1584568474842308800": "87e7c044bb22",
-  "1584568506899501220": "cadc160dcab6",
   "1584579112876638249": "a50b374a54cd",
   "1584580188858097715": "61be2c653cb7",
   "1584579910259970152": "7e246f166726",
@@ -16623,7 +16649,10 @@
   "1587828848249143399": "1efbdabd7283",
   "1587829117062226122": "0cf4dd0971f0",
   "1587830093907099831": "5d1a20ca5d32",
-  "1587829635427606651": "5cf6f036880b"
+  "1587829635427606651": "5cf6f036880b",
+  "1587832827964142603": "44beef61e859",
+  "1587832856133168671": "f04a0a4c19c9",
+  "1587831733045305407": "3d5960df85d7"
  },
  "grupPada": [
   "2026-12-30T10:07:10.068Z",
