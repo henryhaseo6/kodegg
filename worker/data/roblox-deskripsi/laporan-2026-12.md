@@ -7965,3 +7965,16 @@ Kode:
 - BARU · **3M VISITS** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
 Catatan AI: '3M VISITS' diambil karena tercantum di bawah label 'Codes:', meski berupa target kunjungan. '20,000 likes' tidak diambil karena merupakan target like, bukan kode.
 
+## 2026-12-30 05:47 UTC — API (claude-haiku-5-5)
+Dibaca 1 deskripsi · 0 kode · 0 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+### Anime Crusaders X · 13025 pemain · [deskripsi](https://www.roblox.com/games/107573139811370/)
+Versi 2026-12-30 05:42 UTC · berubah +3/−2 baris
+  + `💫 NEW CODE at 500K Likes 💫`
+  + `🎮 Available on PC, Mobile, Tablet and Console!`
+  + `📌 Join our community server for codes, news and sneak peeks!`
+  − `💫  NEW CODE at 500K Likes 💫`
+  − `❤️ Join our communications server to stay updated with exclusive codes, news, and sneak peeks. ❤️`
+Kode: tidak ada
+Catatan AI: Deskripsi hanya menyebut target like dan favorit (NEW CODE at 500K Likes, NEW CODE at 2M Favorites) tanpa kode yang bisa disalin. Kode untuk komunitas server juga tidak ditulis di teks.
+

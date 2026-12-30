@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T05:06:59.312Z",
+ "updatedAt": "2026-12-30T05:47:41.186Z",
  "v": 1,
  "jadwal": {
   "1-anime-speed": [
@@ -301,6 +301,12 @@
    }
   ],
   "anime-card-collection": [
+   {
+    "id": "4615735376326296146",
+    "judul": "Admin Abuse + New Packs",
+    "mulai": "2027-01-02T17:00:01.202Z",
+    "akhir": "2027-01-09T17:00:01.202Z"
+   },
    {
     "id": "7312316449289273937",
     "judul": "Admin Abuse + New Packs",
