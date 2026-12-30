@@ -471,7 +471,7 @@ export const PENGUMUMAN_MANUAL = [
     return { game: "skibidi-tower-defense", platform: "roblox", waktu, server: `Skibidi Tower Defense #${n}`, dariTeks: true, url: `https://discord.com/channels/1178626048821313586/${k}/${id}`, teks,
       kode: kode.map(([code, reward = null]) => ({ code, reward })) };
   }),
-  // Fish for Secret Animals — #〔🏷️〕codes (ekspor pemilik situs 25 Des 2026). Developer tak menulis hadiah maupun masa berlaku. Ejaannya
+  // Fish for Secret Animals — #〔🏷️〕codes (ekspor pemilik situs 25 dan 30 Des 2026; Beebom mencatat ke-20 kodenya aktif pada 30 Des). Developer tak menulis hadiah maupun masa berlaku. Ejaannya
   // persis dari postingan ("Update4", "GhostSea", "Pirates"). `masihAktif`: Beebom (24 Des), TechWiser, dan RoCodes (25 Des) masih mencatat
   // keenam belasnya aktif; hanya satu situs yang menulis TREASURY mati 9 Des (disebut di catatannya). Hadiah FISHFORANIMALS dari empat situs
   // yang sepakat (RoCodes cuma mencatat Jackpot Bait-nya); hadiah lain dibiarkan mengikuti pelacak.
@@ -482,8 +482,9 @@ export const PENGUMUMAN_MANUAL = [
     { waktu: "2026-12-06T15:21:21Z", id: "1579155798657859676", teks: "UPDATE5\nFROZEN\nLEGENDS" },
     { waktu: "2026-12-12T14:05:42Z", id: "1581311088597803131", teks: "UPDATE6\nMEGAFISH\nKRAKEN" },
     { waktu: "2026-12-20T02:35:52Z", id: "1584036589359726654", teks: "SANTA\nCHRISTMAS\nSNOWDAY" },
+    { waktu: "2026-12-26T15:04:47Z", id: "1586399384034091240", teks: "BOOM\nROCKET\nFIREWORKS\nSPARKLER" },
   ].map(({ waktu, id, teks, hadiah = {} }) => ({
-    game: "fish-for-secret-animals", platform: "roblox", server: "Fish for Secret Animals #codes", dariTeks: true, masihAktif: "2026-12-25T13:20:00Z", waktu, teks,
+    game: "fish-for-secret-animals", platform: "roblox", server: "Fish for Secret Animals #codes", dariTeks: true, masihAktif: "2026-12-30T09:06:00Z", waktu, teks,
     url: `https://discord.com/channels/1572449401169772596/1573232393190514728/${id}`,
     kode: teks.split("\n").map((code) => ({ code, ...(hadiah[code] ? { reward: hadiah[code] } : {}) })),
   })),

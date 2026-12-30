@@ -1,12 +1,12 @@
 // Catatan KodeGG untuk Fish for Secret Animals (Roblox, grup Chill Shark 340532193, dulu bernama Catch Rare Fish). Bahan: #codes,
-// #announcement, dan #game-updates Discord resminya (18 Nov sampai 24 Des 2026, diekspor pemilik situs 25 Des 2026; kodenya di
+// #announcement, #game-updates, dan #question Discord resminya (18 Nov sampai 30 Des 2026, diekspor pemilik situs; kodenya di
 // worker/src/pengumuman-manual.mjs), serta deskripsi, badge, dan event resminya di Roblox (API publik, 25 Des 2026).
 //
 // Developer tidak menulis daftar rod, area, mutation, dan umpan, jadi itu dirangkum dari panduan pemain yang dicocokkan satu sama lain
 // (tautannya di `panduan`). Pengali Gold, Ruby, Big, dan Pirate sudah dihitung ulang dari tangkapan yang terekam di satu panduan
 // (Cyber Catfish $144M/s, Ruby Big $360M/s, Pirate Golden $864M/s): cocok. Harga Storm, Kraken, dan Galaxy Rod memakai angka terbaru.
-// Sengaja TIDAK ditulis: harga Robux, peluang telur berbayar, nama pemain dan clan. Cara masuk World 2 tidak ditemukan di sumber mana pun,
-// jadi disebut terus terang. Tak ada yang diuji di dalam game.
+// Sengaja TIDAK ditulis: harga Robux, nama pemain dan clan. Halaman topiknya di fish-secret-topik.mjs. Tak ada yang diuji di dalam game.
+import { topik, g } from "./fish-secret-topik.mjs";
 const t = (id, en) => ({ id, en });
 const gambar = (nama, id, en) => ({ src: `/assets/catatan/fish-for-secret-animals/${nama}.webp`, lebar: 768, tinggi: 432, id, en });
 // "$1,700, x1.61" → "$1.700, x1,61"
@@ -39,28 +39,31 @@ rod.id[0] = ["Wooden Rod", "Gratis, x1"];
 
 export default {
   halaman: {
-    topik: t("Rod, Mutation & Area", "Rods, Mutations & Zones"),
+    topik: t("World 2, Leviathan & Rod", "World 2, Leviathans & Rods"),
     update: t(
-      "Update Fish for Secret Animals terbaru: Dragon Update, Enchanted Sea, Undead Sea, World 2, dan riwayat patch sejak November.",
-      "The latest Fish for Secret Animals updates: the Dragon Update, Enchanted Sea, Undead Sea, World 2 and past patches.",
+      "Update Fish for Secret Animals terbaru: Update 8, Dragon Update, World 2, dan riwayat patch sejak November.",
+      "The latest Fish for Secret Animals updates: Update 8, the Dragon Update, World 2 and every patch since November.",
     ),
     panduan: t(
-      "Panduan Fish for Secret Animals: harga 36 rod, 11 mutation, jarak 18 area, umpan terbaik, Leviathan, dan Clan War.",
-      "Fish for Secret Animals guide: all 36 rod prices, 11 mutations, 18 zone distances, the best bait, Leviathans and Clan War.",
+      "Panduan Fish for Secret Animals: cara masuk World 2, menangkap Leviathan, Prestige, harga 36 rod, dan jarak 18 area.",
+      "Fish for Secret Animals guide: how to enter World 2, catch Leviathans and Prestige, plus 36 rod prices and 18 zones.",
     ),
   },
   gambarMilik: "Chill Shark",
   gambarAsal: t("dari halaman, badge, dan event resminya di Roblox", "comes from its official Roblox page, badges and events"),
-  diperbarui: "2026-12-26T05:23:00Z",
+  diperbarui: "2026-12-30T09:46:00Z",
+  revisi: [
+    { waktu: "2026-12-30T09:46:00Z", di: ["panduan", "update"], id: "Cara masuk World 2 lewat portal sekarang ada. Tiga halaman topik baru membahas Leviathan, World 2, dan Prestige. Update 8, empat kode barunya, dan event Tahun Baru juga ditambahkan.", en: "How to enter World 2 through the portal is now covered. Three new topic pages explain Leviathans, World 2 and Prestige. We also added Update 8, its four codes and the New Year's event." },
+  ],
   ringkas: t(
     "Fish for Secret Animals adalah game memancing di Roblox dari Chill Shark, yang dulu bernama Catch Rare Fish. Latih Power di pull-up bar supaya lemparanmu makin jauh, tangkap Sea Beast, lalu taruh di pen supaya menghasilkan Cash tiap detik. Kode memberi umpan langka seperti Rainbow Worms dan Jackpot Bait.",
     "Fish for Secret Animals is a Roblox fishing game by Chill Shark, formerly called Catch Rare Fish. Train Power on the pull-up bar to cast further, catch Sea Beasts, and keep them in your pen to earn Cash every second. Codes give rare bait such as Rainbow Worms and Jackpot Bait.",
   ),
   mendatang: [
     {
-      sampai: "2026-12-27T15:00:48Z",
-      id: ["CHRISTMAS ADMIN ABUSE, mulai 26 Desember pukul 22.00 WIB", "Itu jadwal event resminya di Roblox, dan berlangsung sehari penuh. Di Discord, developer juga menjanjikan update besar di hari yang sama, tapi isinya belum diumumkan. 4X Weekend sudah berjalan. Developer tidak menulis apa yang dikali 4."],
-      en: ["CHRISTMAS ADMIN ABUSE, from 26 December at 15:00 UTC", "That is the time of the official Roblox event, which runs for a full day. On Discord, the developer also promised a major update for the same day, but has not said what is in it. The 4X Weekend is already live. The developer did not say what is multiplied by 4."],
+      sampai: "2027-01-03T15:00:51Z",
+      id: ["NEW YEARS EVENT, mulai 2 Januari pukul 22.00 WIB", "Itu jadwal event resminya di Roblox, dan berlangsung sehari penuh. Developer belum menulis isinya. Pemain sudah menyebut event Tahun Baru dengan leaderboard di dalam game sejak 27 Desember."],
+      en: ["NEW YEARS EVENT, from 2 January at 15:00 UTC", "That is the time of the official Roblox event, which runs for a full day. The developer has not said what is in it. Players have mentioned a New Year's event with a leaderboard in the game since 27 December."],
     },
   ],
   ejaan: [
@@ -84,8 +87,8 @@ export default {
     {
       judul: t("Jarak dan penghasilan 18 area World 1", "Distance and income of the 18 World 1 zones"),
       ket: t(
-        "Jarak minimal supaya umpanmu jatuh di area itu, dan Cash per detik dari tangkapan paling umum di sana. Dicatat pemain pada akhir November 2026. Enchanted Sea dari Dragon Update ada di ujung paling jauh, tapi jaraknya belum diketahui.",
-        "The minimum distance for your line to land in that zone, and the Cash per second of its most common catch. Players noted these in late November 2026. The Enchanted Sea from the Dragon Update sits at the very end, but its distance is not known yet.",
+        "Jarak minimal supaya umpanmu jatuh di area itu, dan Cash per detik dari tangkapan paling umum di sana. Dicatat pemain pada akhir November 2026. Sesudah Anomaly Sea masih ada 3 area: Pirate Cove (area ke-19), area kartun dari awal Desember, dan Enchanted Sea dari Dragon Update. Jaraknya belum diketahui.",
+        "The minimum distance for your line to land in that zone, and the Cash per second of its most common catch. Players noted these in late November 2026. Another 3 come after the Anomaly Sea: Pirate Cove (zone 19), the cartoon zone from early December and the Enchanted Sea from the Dragon Update. Their distances are not known yet.",
       ),
       kolom: { id: ["Area", "Jarak dan Cash"], en: ["Zone", "Distance and Cash"] },
       data: area,
@@ -113,7 +116,26 @@ export default {
       },
     },
   ],
+  // Halaman topik di /panduan/<slug>/ (fish-secret-topik.mjs).
+  kelas: {
+    topik: true,
+    judul: t("Panduan per topik", "Guides by topic"),
+    ket: t("Tiga hal yang paling sering ditanyakan pemain, masing-masing dengan halaman sendiri.", "The three things players ask about most, each with its own page."),
+  },
   angka: [
+    ...topik,
+    {
+      judul: t("Jawaban cepat", "Quick answers"),
+      ket: t("Pertanyaan yang paling sering muncul di Discord resminya, November dan Desember 2026.", "The questions that come up most on the official Discord, November and December 2026."),
+      baris: [
+        { nama: t("Bagaimana cara masuk World 2?", "How do I get to World 2?"), id: "Lewat portal di ujung kanan daratan. Menurut seorang pemain, syaratnya 20T Power atau 1 kali Prestige.", en: "Through the portal on the far right of the land. One player says you need 20T Power or 1 Prestige.", kelas: "world-2" },
+        { nama: t("Bagaimana cara menangkap Leviathan?", "How do I catch a Leviathan?"), id: "Tunggu kemunculannya tiap jam, lalu lempar terus di area mana pun dengan umpan apa pun.", en: "Wait for the hourly spawn, then keep casting in any zone with any bait.", kelas: "leviathans" },
+        { nama: t("Lane Legends itu area apa?", "Where is Lane Legends?"), id: "Itu bukan area. Lane Legends hanya bagian Index untuk Leviathan dan tangkapan langka lain.", en: "It is not a zone. Lane Legends is only the Index section for Leviathans and other rare catches.", kelas: "leviathans" },
+        { nama: t("Apa yang hilang saat Prestige?", "What do I lose when I Prestige?"), id: "Cash, Power, pull-up bar, upgrade pen, Index, dan Sea Beast di luar 10 pilihanmu. Leviathan, SHINY, dan yang limited aman.", en: "Your Cash, Power, pull-up bar, pen upgrades, Index and any Sea Beast beyond your 10 picks. Leviathans, SHINY ones and limiteds are safe.", kelas: "prestige" },
+        { nama: t("Bagaimana cara membuka trading?", "How do I unlock trading?"), id: "Capai Cosmic Sea, area ke-15 di World 1. Crate juga terbuka di sana.", en: "Reach the Cosmic Sea, zone 15 in World 1. Crates open there too." },
+        { nama: t("Di mana relic-ku?", "Where are my relics?"), id: "Buka tas, lalu tab Relics.", en: "Open your bag, then the Relics tab." },
+      ],
+    },
     {
       judul: t("Semua mutation dan pengalinya", "Every mutation and its multiplier"),
       ket: t(
@@ -121,8 +143,8 @@ export default {
         "A mutation multiplies the Cash per second of a Sea Beast. KING comes from the official update notes, players noted the rest. Size multiplies it again: Big x1.25, Huge x1.5, Colossal x2 and Infinite x3.",
       ),
       baris: [
-        { nama: "KING (x50)", id: "Mutation paling langka, ditambahkan di Update 6. Developer tidak menulis peluangnya.", en: "The rarest mutation, added in Update 6. The developer has not shared its odds." },
-        { nama: "Kaiju (x25)", id: "Dari lemparan biasa saat event Kaiju Storm, yang muncul waktu admin abuse.", en: "From normal casts during the Kaiju Storm event, which appears in admin abuse." },
+        { nama: "KING (x50)", id: "Mutation paling langka, ditambahkan di Update 6. Developer tidak menulis peluangnya. Menurut seorang pemain, Kaiju Potion tidak bisa dipakai di Sea Beast yang sudah KING.", en: "The rarest mutation, added in Update 6. The developer has not shared its odds. One player says a Kaiju Potion can't be used on a Sea Beast that is already KING." },
+        { nama: "Kaiju (x25)", id: "Dari lemparan biasa saat event Kaiju Storm, yang muncul waktu admin abuse, atau dari Kaiju Potion di Pirate Shop.", en: "From normal casts during the Kaiju Storm event, which appears in admin abuse, or from a Kaiju Potion at the Pirate Shop." },
         { nama: "Singularity (x15)", id: "Hanya saat event Singularity, dari lemparan biasa atau Secret Cast.", en: "Only during the Singularity event, from a normal cast or a Secret Cast." },
         { nama: "Omnipotent (x10)", id: "Lemparan biasa dan Secret Cast. Jackpot Bait juga bisa memberikannya.", en: "Normal casts and Secret Casts. Jackpot Bait can give it too." },
         { nama: "Rainbow (x5)", id: "Lemparan biasa dan Secret Cast.", en: "Normal casts and Secret Casts." },
@@ -160,7 +182,7 @@ export default {
         { nama: "Fusion Machine", id: "Ada di lobby, sesudah air mancur. Gabungkan 5 Sea Beast yang sama persis untuk naik satu tingkat mutation, misalnya dari Normal ke Golden.", en: "In the lobby, past the fountain. Combine 5 identical Sea Beasts to go up one mutation step, for example from Normal to Golden." },
         { nama: "Index", id: "Mencatat tiap tangkapan baru per area. Hadiahnya cair sekali saat satu area lengkap, jadi selesaikan area dekat sebelum lemparanmu terlalu jauh.", en: "Logs every new catch by zone. It pays out once when a zone is complete, so finish the near zones before your casts go too far." },
         { nama: "Secret Cast", id: "Muncul acak saat melempar: tiga gulungan untuk rarity, ukuran, dan mutation. Hasilnya dijamin untuk tangkapan berikutnya. Tanda ??? memberi satu putaran gratis yang selalu lebih bagus dari putaran yang digantikannya.", en: "Appears at random when you cast: three reels for rarity, size and mutation. The result is guaranteed on your next catch. A ??? gives one free spin that always lands better than the spin it replaced." },
-        { nama: "Prestige", id: "Butuh Index 80% lengkap, tanpa menghitung Leviathan dan Legends. Kamu menyimpan 10 Sea Beast terbaik dan semua yang limited. Batasnya Prestige 50.", en: "Needs an 80% complete Index, not counting Leviathans and Legends. You keep your 10 best Sea Beasts and all limited ones. The cap is Prestige 50." },
+        { nama: "Prestige", id: "Butuh Index 80% lengkap, tanpa menghitung Leviathan dan Legends. Kamu menyimpan 10 Sea Beast pilihanmu dan semua yang limited. Batasnya Prestige 50.", en: "Needs an 80% complete Index, not counting Leviathans and Legends. You keep 10 Sea Beasts of your choice and all limited ones. The cap is Prestige 50.", kelas: "prestige" },
       ],
     },
     {
@@ -178,41 +200,27 @@ export default {
       ],
     },
     {
-      judul: t("World 2: Sea of Legends", "World 2: Sea of Legends"),
-      ket: t(
-        "Dari catatan update resmi 7, 10, dan 24 Desember 2026.",
-        "From the official update notes of 7, 10 and 24 December 2026.",
-      ),
+      judul: t("World 2 dan event server", "World 2 and server events"),
+      ket: t("Ringkasan dari catatan update resmi dan jawaban pemain, Desember 2026. Hitung mundur event ada di bagian atas layar.", "A summary of the official update notes and player answers, December 2026. The event countdowns are at the top of the screen."),
       baris: [
-        { nama: "Legend Coins", id: "Mata uang World 2. Double Cash, pet, Prestige, teman, grup, dan Premium juga menaikkannya.", en: "The World 2 currency. Double Cash, pets, Prestige, friends, the group and Premium boost it too." },
-        { nama: "Rod Mastery", id: "Tempat menaikkan Luck, Mutation, dan Size di World 2. Dragon Update menambah 2 level di ketiganya.", en: "Where you raise Luck, Mutation and Size in World 2. The Dragon Update added 2 more levels to each." },
-        { nama: t("Pen dan clan", "Pen and clan"), id: "Tiap world punya tempat Sea Beast sendiri. Sea Beast limited bisa dipakai di keduanya, dan tangkapan World 2 memberi poin clan 3x.", en: "Each world has its own Sea Beast space. Limited Sea Beasts work in both, and World 2 catches give 3x clan points." },
-        { nama: t("Area", "Zones"), id: "Update 6 membuka Kraken Deep, Storm Sea, Sky Sea, dan Sea of Gods. Undead Sea dari Dragon Update ada di ujungnya, dengan 12 Sea Beast sampai Undead Dragon.", en: "Update 6 opened Kraken Deep, Storm Sea, Sky Sea and Sea of Gods. The Undead Sea from the Dragon Update is at the very end, with 12 Sea Beasts up to the Undead Dragon." },
-      ],
-    },
-    {
-      judul: t("Leviathan dan event server", "Leviathans and server events"),
-      ket: t(
-        "Dari catatan update resmi dan panduan pemain, Desember 2026. Hitung mundurnya ada di bagian atas layar.",
-        "From the official update notes and player guides, December 2026. The countdowns are at the top of the screen.",
-      ),
-      baris: [
-        { nama: "Leviathan", id: "Muncul tiap jam di World 1. Sejak 7 Desember, semua Leviathan per jam 2x lebih mudah ditangkap.", en: "Rises every hour in World 1. Since 7 December, every hourly Leviathan is 2x easier to catch." },
-        { nama: "Legend Leviathan", id: "Muncul di Sea of Legends pada jam yang sama. Nilainya x8 Sea Beast terbaikmu, atau x5 di pen World 2. Menurut pemain, hanya 500 tangkapan tersedia untuk semua server tiap kemunculan.", en: "Rises in the Sea of Legends at the same time. It is worth x8 your best Sea Beast, or x5 in your World 2 pen. Players say each spawn allows only 500 catches across all servers." },
-        { nama: "Bone Pirate Leviathan", id: "Pakai Bone Pirate Leviathan Incense dari Pirate Shop untuk menaikkan peluangnya.", en: "Use Bone Pirate Leviathan Incense from the Pirate Shop to raise your odds." },
-        { nama: "Singularity", id: "Berlangsung 3 menit di World 2. Naiki pet ke bawah lubang hitamnya dan lempar di sana untuk Sea Beast x15.", en: "Lasts 3 minutes in World 2. Ride a pet under the black hole and cast there for x15 Sea Beasts." },
-        { nama: "Mystery Animals", id: "Muncul di area acak, dan pemain pertama yang mengaitnya menang. Ambil hadiahnya, Cash dan title MYSTERY HUNTER, dari Index.", en: "Appear in random zones, and the first player to hook one wins it. Claim the reward, Cash and the MYSTERY HUNTER title, from the Index." },
+        { nama: "Sea of Legends", id: "World 2 punya mata uang, pen, rod, dan area sendiri. Tangkapan di sana memberi poin clan 3x.", en: "World 2 has its own currency, pen, rods and zones. Catches there give 3x clan points.", kelas: "world-2" },
+        { nama: t("Leviathan tiap jam", "Hourly Leviathans"), id: "Satu di World 1 dan satu di World 2, pada jam yang sama. Sejak 7 Desember peluangnya 2x lebih besar.", en: "One in World 1 and one in World 2, at the same time. Since 7 December they are 2x easier to catch.", kelas: "leviathans" },
+        { nama: "Pirate Invasion", id: "Kapal bajak laut membuka Ghost Sea dan Pirate Shop, tempat kamu membeli Leviathan Incense dan Kaiju Potion dengan Gold.", en: "The pirate ship opens the Ghost Sea and the Pirate Shop, where you buy Leviathan Incense and Kaiju Potions with Gold.", kelas: "leviathans" },
+        { nama: "Mystery Animals", id: "Muncul di area acak, dan pemain pertama yang mengaitnya menang. Ada 5 jenis.", en: "Appear in random zones, and the first player to hook one wins it. There are 5 of them.", kelas: "world-2" },
       ],
     },
     {
       judul: t("Pet, telur, dan memancing dari punggung pet", "Pets, eggs and fishing from a pet's back"),
       ket: t(
-        "Dicatat pemain, 30 November dan 24 Desember 2026. Bonus semua pet yang dipakai dijumlahkan, dan slot awalnya 3.",
-        "Noted by players on 30 November and 24 December 2026. The bonuses of all equipped pets add up, and you start with 3 slots.",
+        "Dari catatan dan screenshot pemain, 30 November sampai 24 Desember 2026. Bonus semua pet yang dipakai dijumlahkan, dan slot awalnya 3.",
+        "From player notes and screenshots, 30 November to 24 December 2026. The bonuses of all equipped pets add up, and you start with 3 slots.",
       ),
       baris: [
         { nama: t("Cara naik pet", "How to ride"), id: "Bicara dengan Fisherman di dermaga, pilih pet, lalu pancing dari tengah jalur air. Dari sana kamu bisa sampai ke area yang lebih jauh dan mendapat telur.", en: "Talk to the Fisherman on the pier, pick a pet and fish from the middle of the lane. You reach further zones that way, and you can hook eggs." },
-        { nama: "Sea Dog", id: "Dari Pirate Egg. Cash +40%, Luck +40%, Mutation +16%. Terbaik dari ketiganya walau rarity-nya Common.", en: "From the Pirate Egg. +40% Cash, +40% Luck, +16% Mutation. The best of the three, even though it is Common." },
+        { nama: "Golden Merlion", id: "Dari Divine Egg, peluang 4%. Cash +500%, Luck +500%, Mutation +200%. Bonus tertinggi yang kami temukan di luar Limited Dragons.", en: "From the Divine Egg, 4% chance. +500% Cash, +500% Luck, +200% Mutation. The highest bonus we have found outside the Limited Dragons." },
+        { nama: "Frost Kraken", id: "Rarity Divine, dari telur event Frozen Depths yang selesai pada 12 Desember. Cash +240%, Luck +240%, Mutation +96%.", en: "Divine rarity, from the egg of the Frozen Depths event, which ended on 12 December. +240% Cash, +240% Luck, +96% Mutation.", foto: [g("pet-divine", "Bonus Treasure Crab dan Frost Kraken di menu Pets.", "The bonuses of the Treasure Crab and Frost Kraken in the Pets menu.")] },
+        { nama: "Treasure Crab", id: "Rarity Rare. Cash +85%, Luck +85%, Mutation +34%.", en: "Rare rarity. +85% Cash, +85% Luck, +34% Mutation." },
+        { nama: "Sea Dog", id: "Dari Pirate Egg. Cash +40%, Luck +40%, Mutation +16%. Lebih bagus dari Narwhal walau rarity-nya Common.", en: "From the Pirate Egg. +40% Cash, +40% Luck, +16% Mutation. Better than the Narwhal, even though it is Common." },
         { nama: "Narwhal", id: "Dari Deep Egg. Cash +18%, Luck +18%, Mutation +7%.", en: "From the Deep Egg. +18% Cash, +18% Luck, +7% Mutation." },
         { nama: "Hammerhead Shark", id: "Dari Deep Egg. Cash +12%, Luck +12%, Mutation +5%.", en: "From the Deep Egg. +12% Cash, +12% Luck, +5% Mutation." },
         { nama: t("Waktu menetas", "Hatch time"), id: "Pirate Egg sekitar 10 menit, Deep Egg sekitar 20 menit.", en: "About 10 minutes for a Pirate Egg, about 20 minutes for a Deep Egg." },
@@ -246,8 +254,8 @@ export default {
     },
     {
       soal: "panduan",
-      id: ["Cara masuk World 2 belum jelas", "Catatan resminya tidak menyebut syarat masuk Sea of Legends, dan kami juga tidak menemukannya di panduan pemain. Kami tambahkan begitu ada sumbernya."],
-      en: ["How to enter World 2 is still unclear", "The official notes don't mention a requirement for the Sea of Legends, and we found none in player guides either. We will add it once there is a source."],
+      id: ["Cara memakai title belum ketemu", "Banyak pemain menanyakannya di Discord, termasuk untuk title event Natal, tapi belum ada yang menjawab. Kami tambahkan begitu ada sumbernya."],
+      en: ["How to equip titles is still unclear", "Many players asked on Discord, also about the Christmas event title, but nobody has answered yet. We will add it once there is a source."],
     },
     {
       id: ["Limited Dragons hanya 1.000 ekor per jenis", "Obsidian Dragon bernilai 2X pet terbaikmu, White Dragon 3X, dan Blazing Bone Dragon 5X. Developer tidak menulis cara mendapatkannya."],
@@ -279,6 +287,12 @@ export default {
     en: ["Summarised from the announcements on the", "official Fish for Secret Animals Discord"],
   },
   update: [
+    { waktu: "2026-12-29T09:03:18Z", kode: [],
+      id: ["Penyesuaian event dan hadiah clan", "Developer menyeimbangkan kemajuan event dan mengatur hadiah Clan War untuk minggu ini. Rinciannya tidak ditulis."],
+      en: ["Event balance and clan rewards", "The developer balanced the event progression and set the Clan War rewards for this week. No details were given."] },
+    { waktu: "2026-12-26T15:00:00Z", besar: true, kode: ["BOOM", "ROCKET", "FIREWORKS", "SPARKLER"],
+      id: ["Update 8", "Dibuka bersama Christmas Admin Abuse saat 4X Weekend sudah berjalan sejak 25 Desember, disusul 4 kode bertema kembang api. Developer tidak menulis catatan isinya, tapi pemain menyebut event Tahun Baru dengan leaderboard."],
+      en: ["Update 8", "It opened with the Christmas Admin Abuse while the 4X Weekend had been running since 25 December, followed by 4 firework-themed codes. The developer posted no patch notes, but players mention a New Year's event with a leaderboard."] },
     { waktu: "2026-12-24T05:41:41Z", besar: true, kode: [],
       gambar: gambar("naga", "Gambar resmi game: siluet naga hitam menyambar umpan daging, ditarik seorang pemancing yang kewalahan", "Official game art: the black silhouette of a dragon biting a piece of meat while a struggling angler pulls the rod"),
       id: ["The Dragon Update", "Dua laut baru di ujung tiap world, naga limited, dan crate yang bisa dibuka dengan Cash."],
