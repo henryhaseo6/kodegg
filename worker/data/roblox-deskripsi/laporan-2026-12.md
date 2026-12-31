@@ -8584,3 +8584,22 @@ Dibaca 1 deskripsi · 0 kode · 0 kode baru · 0 ragu · ditolak pagar 0 · dile
 
 **Tanpa kode & tanpa catatan (1):** Restaurant Tycoon 3 (berubah +1/−1 baris)
 
+## 2026-12-31 13:47 UTC — API (claude-haiku-5-5)
+Dibaca 2 deskripsi · 2 kode · 1 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **BESTBUILDERS** · brick-it-up — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### brick-it-up · 0 pemain
+Versi 2026-12-31 13:42 UTC · game baru dipantau / potret pertama
+Kode:
+- BARU · **BESTBUILDERS** — hadiah: 100 gems — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### Dream Car Collection · 713 pemain · [deskripsi](https://www.roblox.com/games/76841016201110/)
+Versi 2026-12-31 13:42 UTC · berubah +1/−1 baris
+  + `🔥UPDATE 12 -> 10 NEW CARS!`
+  − `🔥UPDATE 12 -> 10 NEW CARS + CRATE!`
+Kode:
+- **LARP** — hadiah: a luck boost — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+Catatan AI: Kata ALPHA di '[ALPHA]' adalah label status game, bukan kode, sehingga tidak dicatat.
+

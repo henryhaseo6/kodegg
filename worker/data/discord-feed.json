@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T13:01:26.412Z",
+ "updatedAt": "2026-12-31T13:42:17.213Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -25,7 +25,7 @@
  ],
  "lastIds": {
   "1582806347139907654": "1588135449535185037",
-  "1582830229150499087": "1588081145197756551",
+  "1582830229150499087": "1588185558423969955",
   "1583047144301006979": "1588156825281368169",
   "1583056298260439101": "1586611602621333596",
   "1583072703068373043": "1588152528510517344",
@@ -34,10 +34,10 @@
   "1583710403215630387": "1588153889574887484",
   "1583839939781599292": "1587972299863363726",
   "1584088213268594859": "1588060693133922429",
-  "1584114733475438642": "1588172664558846108",
+  "1584114733475438642": "1588189747266715801",
   "1584467313623699549": "1588002894907711572",
   "1584487925129805874": "1588169564544303197",
-  "1584636479571886150": "1588177296752115864",
+  "1584636479571886150": "1588180727432749128",
   "1584951581517021235": "1588169325800464416",
   "1585613661584494734": "1588065507716636735",
   "1585708586577952921": "1587854878074474630",
@@ -1928,109 +1928,6 @@
    "ai": true
   },
   {
-   "id": "1585734938987073547",
-   "waktu": "2026-12-24T19:04:08.123Z",
-   "game": "adoptme",
-   "platform": "roblox",
-   "server": "Adopt Me!",
-   "url": "https://discord.com/channels/602275027802652673/602277125105385475/1585734843096899596",
-   "channelAsal": "Adopt Me! #announcements",
-   "kode": [],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "@here We’re seeing your messages about images for new Christmas content in the game not loading, especially the stickers in your profile that makes them currently unusable. This is a Roblox issue, we’ve filed a bug report with them and are in contact with their staff in the hopes",
-   "ai": true
-  },
-  {
-   "id": "1585747026501701674",
-   "waktu": "2026-12-24T19:52:32.873000+00:00",
-   "game": "attack-on-titan-revolution",
-   "platform": "roblox",
-   "server": "Attack on Titan Revolution [AoTR]",
-   "url": "https://discord.com/channels/1035306790222561414/1156736066934558740/1585731518440145161",
-   "channelAsal": "Attack on Titan Revolution [AoTR] #📢︱sub-announcements",
-   "kode": [],
-   "kandidat": [],
-   "cuplikan": "Next 4 waves market rotations will have a mythic cosmetic 👀 .. and yes ALL 3 mythic cosmetics WILL appear!"
-  },
-  {
-   "id": "1585749937155739689",
-   "waktu": "2026-12-24T19:57:14.379Z",
-   "game": "fisch",
-   "platform": "roblox",
-   "server": "Fisch",
-   "url": "https://discord.com/channels/1254502244926361620/1254504632114352239/1585748207223181386",
-   "channelAsal": "Fisch #updates",
-   "kode": [],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "# Patch 2.15.3.1 ## Balancing Changes ### Miku's Melody - Added 20% chance for Idol mutation - Added a Control cap of 0.6 ### Fabulous Rod - Added 16% chance for Refracted mutation ## Bugfixes & Quality of Life - Halibut Harpoon's Rod and Harpoon Gun forms are no longer forcibly ",
-   "ai": true,
-   "dihapus": true
-  },
-  {
-   "id": "1585750119066767531",
-   "waktu": "2026-12-24T19:26:47.198Z",
-   "game": "supes",
-   "platform": "roblox",
-   "server": "SUPES",
-   "url": "https://discord.com/channels/1571873730735382548/1574083738915315712/1585740543470600417",
-   "channelAsal": "SUPES #announcements",
-   "kode": [],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "Publishing rn",
-   "ai": true
-  },
-  {
-   "id": "1585750154818887734",
-   "waktu": "2026-12-24T19:27:33.990Z",
-   "game": "supes",
-   "platform": "roblox",
-   "server": "SUPES",
-   "url": "https://discord.com/channels/1571873730735382548/1574083738915315712/1585740739730739252",
-   "channelAsal": "SUPES #announcements",
-   "kode": [],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "will be done in a few mins",
-   "ai": true
-  },
-  {
-   "id": "1585750191393341514",
-   "waktu": "2026-12-24T19:45:13.683Z",
-   "game": "supes",
-   "platform": "roblox",
-   "server": "SUPES",
-   "url": "https://discord.com/channels/1571873730735382548/1574085233471398028/1585745184405332061",
-   "channelAsal": "SUPES #updates",
-   "kode": [],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "- added two new powers, bomb site (new legendary in serum v and v-1) and storm (new high-tier epic alongside telekinesis) - updated serum v-1 odds (30% patriot / 40% soldier boy / 30% bomb site) and added a 50-roll legendary pity to serum v - added prestige system (prestige ranks",
-   "ai": true
-  },
-  {
-   "id": "1585750280635555922",
-   "waktu": "2026-12-24T19:45:30.764Z",
-   "game": "supes",
-   "platform": "roblox",
-   "server": "SUPES",
-   "url": "https://discord.com/channels/1571873730735382548/1574085233471398028/1585745256048103495",
-   "channelAsal": "SUPES #updates",
-   "kode": [],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "Server restart in 5 mins",
-   "ai": true
-  },
-  {
    "id": "1585750312591954112",
    "waktu": "2026-12-24T19:46:26.255Z",
    "game": "supes",
@@ -2063,61 +1960,6 @@
     }
    ],
    "cuplikan": "USE CODE `BOMBSITE` AND `XMAS`",
-   "ai": true
-  },
-  {
-   "id": "1585750349413621872",
-   "waktu": "2026-12-24T19:46:32.411Z",
-   "game": "supes",
-   "platform": "roblox",
-   "server": "SUPES",
-   "url": "https://discord.com/channels/1571873730735382548/1574085233471398028/1585745514614497321",
-   "channelAsal": "SUPES #updates",
-   "kode": [],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "https://www.roblox.com/games/83200528182906/SUPES",
-   "ai": true,
-   "ocr": {
-    "selesai": true,
-    "versi": 2,
-    "waktu": "2026-12-24T20:25:42.976Z",
-    "gambar": 1,
-    "jejak": [
-     "SPES"
-    ]
-   },
-   "gambar": 1
-  },
-  {
-   "id": "1585750408582791181",
-   "waktu": "2026-12-24T19:54:33.453Z",
-   "game": "supes",
-   "platform": "roblox",
-   "server": "SUPES",
-   "url": "https://discord.com/channels/1571873730735382548/1574085233471398028/1585747532250615819",
-   "channelAsal": "SUPES #updates",
-   "kode": [],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "Bombsight will get 1 more unlockable ability tmrw or so but animator was sick",
-   "ai": true
-  },
-  {
-   "id": "1585750560076992623",
-   "waktu": "2026-12-24T19:18:58.002Z",
-   "game": "the-phone",
-   "platform": "roblox",
-   "server": "Zynapse Studio",
-   "url": "https://discord.com/channels/1531160030081191958/1569594057108226089/1585738575520211067",
-   "channelAsal": "Zynapse Studio #announcements",
-   "kode": [],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "Hey @everyone We just wanted to pop in and wish you guys an early very Merry Christmas from us at Zynapse Studios to you! 🎁🎄Thanks for being here with us this year, we’re truly thankful and greatful for all of your support. Have an amazing holiday! Make sure you guys eat loads ",
    "ai": true
   },
   {
@@ -19742,7 +19584,7 @@
    "kandidat": [
     {
      "kode": "19KLIKES",
-     "status": "baru"
+     "status": "aktif"
     },
     {
      "kode": "ODINBROTHERS",
@@ -19880,7 +19722,8 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "Hello Rovers! **Wuthering_Waves** just posted a new Tweet! <a:ChixiaWave:1092659079207473234> <https://twitter.com/Wuthering_Waves/status/2138470211988623812> Resonator Preview | Amethyst Attribute: Glacio Weapon: Broadblade #WutheringWaves #Amethyst https://t.co/qpNz7j6FOq",
-   "ai": true
+   "ai": true,
+   "dihapus": true
   },
   {
    "id": "1588033589637816622",
@@ -19895,7 +19738,8 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "Hello Rovers! **Wuthering_Waves** just posted a new Tweet! <a:ChixiaWave:1092659079207473234> <https://twitter.com/Wuthering_Waves/status/2138471455507534264> \"Into the unknown, and into a new self.\" #WutheringWaves #Amethyst https://t.co/JnpjRCxj8V",
-   "ai": true
+   "ai": true,
+   "dihapus": true
   },
   {
    "id": "1588033717694111868",
@@ -20194,7 +20038,8 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "Hello Rovers! **Wuthering_Waves** just posted a new Tweet! <a:ChixiaWave:1092659079207473234> <https://twitter.com/Wuthering_Waves/status/2138485301777760298> Resonator Preview | Cairn Attribute: Aero Weapon: Gauntlets #WutheringWaves #Cairn https://t.co/A6ZWAwSs7a",
-   "ai": true
+   "ai": true,
+   "dihapus": true
   },
   {
    "id": "1588053263217987687",
@@ -20209,7 +20054,8 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "Hello Rovers! **Wuthering_Waves** just posted a new Tweet! <a:ChixiaWave:1092659079207473234> <https://twitter.com/Wuthering_Waves/status/2138486554230210648> \"Sharks never turn from the waves.\" #WutheringWaves #Cairn https://t.co/anMBXvtUcI",
-   "ai": true
+   "ai": true,
+   "dihapus": true
   },
   {
    "id": "1588053722804518989",
@@ -20923,6 +20769,169 @@
    "kode": [],
    "kandidat": [],
    "cuplikan": "Hello Rovers! **Wuthering Waves** just posted a new video! <:JinhsiHeart:1322342872782999553> https://www.youtube.com/shorts/3VQvmA2Il4A Resonator Preview | Amethyst \"Into the unknown, and into a new self.\" #WutheringWaves #Amethyst"
+  },
+  {
+   "id": "1588180579763884267",
+   "waktu": "2026-12-31T13:02:37.184000+00:00",
+   "game": "wuwa",
+   "platform": "mobile",
+   "server": "Wuthering Waves Official",
+   "url": "https://discord.com/channels/963760374543450182/996616891802075146/1588030630241771662",
+   "channelAsal": "Wuthering Waves Official #twitter-feed",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "Hello Rovers! **Wuthering_Waves** just posted a new Tweet! <a:ChixiaWave:1092659079207473234> <https://twitter.com/Wuthering_Waves/status/2138471455507534264> \"Into the unknown, and into a new self.\" #WutheringWaves #Amethyst https://t.co/JnpjRCxj8V"
+  },
+  {
+   "id": "1588180617177075766",
+   "waktu": "2026-12-31T13:02:46.104000+00:00",
+   "game": "wuwa",
+   "platform": "mobile",
+   "server": "Wuthering Waves Official",
+   "url": "https://discord.com/channels/963760374543450182/996616891802075146/1588053007461781627",
+   "channelAsal": "Wuthering Waves Official #twitter-feed",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "Hello Rovers! **Wuthering_Waves** just posted a new Tweet! <a:ChixiaWave:1092659079207473234> <https://twitter.com/Wuthering_Waves/status/2138486554230210648> \"Sharks never turn from the waves.\" #WutheringWaves #Cairn https://t.co/anMBXvtUcI"
+  },
+  {
+   "id": "1588180705983205471",
+   "waktu": "2026-12-31T13:03:07.277000+00:00",
+   "game": "wuwa",
+   "platform": "mobile",
+   "server": "Wuthering Waves Official",
+   "url": "https://discord.com/channels/963760374543450182/996616891802075146/1588053006161551525",
+   "channelAsal": "Wuthering Waves Official #twitter-feed",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "Hello Rovers! **Wuthering_Waves** just posted a new Tweet! <a:ChixiaWave:1092659079207473234> <https://twitter.com/Wuthering_Waves/status/2138485301777760298> Resonator Preview | Cairn Attribute: Aero Weapon: Gauntlets #WutheringWaves #Cairn https://t.co/A6ZWAwSs7a"
+  },
+  {
+   "id": "1588180727432749128",
+   "waktu": "2026-12-31T13:03:12.391000+00:00",
+   "game": "wuwa",
+   "platform": "mobile",
+   "server": "Wuthering Waves Official",
+   "url": "https://discord.com/channels/963760374543450182/996616891802075146/1588030628585283665",
+   "channelAsal": "Wuthering Waves Official #twitter-feed",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "Hello Rovers! **Wuthering_Waves** just posted a new Tweet! <a:ChixiaWave:1092659079207473234> <https://twitter.com/Wuthering_Waves/status/2138470211988623812> Resonator Preview | Amethyst Attribute: Glacio Weapon: Broadblade #WutheringWaves #Amethyst https://t.co/qpNz7j6FOq"
+  },
+  {
+   "id": "1588184320109969538",
+   "waktu": "2026-12-31T13:15:38.100Z",
+   "game": "e7",
+   "platform": "mobile",
+   "server": "Epic 7 Official Discord",
+   "url": "https://discord.com/channels/595385354908073984/595728589123747891/1588183855162982533",
+   "channelAsal": null,
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "<@&948993298171826236> ## 📣 What's Your Wish for 2027? ✨ > As 2026 comes to a close, share your New Year's wishes with us and get **2 Leif**! > Entries close <t:1799247540:f> 👇 ## [2027 New Year Celebration! GM Sez's New Year Wishes Mailbox Opens 📮](<https://page.onstove.com/e",
+   "ai": true
+  },
+  {
+   "id": "1588184384241008814",
+   "waktu": "2026-12-31T13:07:34.342Z",
+   "game": "wuwa",
+   "platform": "mobile",
+   "server": "Wuthering Waves Official",
+   "url": "https://discord.com/channels/963760374543450182/996616891802075146/1588181826134872157",
+   "channelAsal": "Wuthering Waves Official #twitter-feed",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "Hello Rovers! **Wuthering_Waves** just posted a new Tweet! <a:ChixiaWave:1092659079207473234> <https://twitter.com/Wuthering_Waves/status/2138575910467256781> Tuck the shining moments into memory, and embrace the hopes of a shared future as the new year dawns. #WutheringWaves htt",
+   "ai": true
+  },
+  {
+   "id": "1588184412871331851",
+   "waktu": "2026-12-31T13:07:34.820Z",
+   "game": "wuwa",
+   "platform": "mobile",
+   "server": "Wuthering Waves Official",
+   "url": "https://discord.com/channels/963760374543450182/996616891802075146/1588181828139884565",
+   "channelAsal": "Wuthering Waves Official #twitter-feed",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "Hello Rovers! **Wuthering_Waves** just posted a new Tweet! <a:ChixiaWave:1092659079207473234> <https://twitter.com/Wuthering_Waves/status/2138591011957768316> ✦ January Show: Campfires &amp; Burnt Apple #WutheringWaves #Anna #Lucielle https://t.co/kYMxSsSwUa",
+   "ai": true
+  },
+  {
+   "id": "1588185558423969955",
+   "waktu": "2026-12-31T13:22:24.189000+00:00",
+   "game": "hsr",
+   "platform": "mobile",
+   "server": "Honkai: Star Rail Official",
+   "url": "https://discord.com/channels/884849473329692723/894451265323552808/1588135470360043561",
+   "channelAsal": "Honkai: Star Rail Official #twitter-feed",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "https://vxtwitter.com/honkaistarrail/status/2138575894021030272 ✨ #BeforeTheNextStop Event With Rewards ✨ 🌟 Aeon, Aeon! Please Hear My Wish~ Today's the day! A day for counting down and making wishes at the top of your lungs! Go on, make a wish to an Aeon. Who knows, you might g"
+  },
+  {
+   "id": "1588186770607181825",
+   "waktu": "2026-12-31T13:24:11.995Z",
+   "game": "toilet-tower-defense",
+   "platform": "roblox",
+   "server": "Toilet Tower Defense",
+   "url": "https://discord.com/channels/1130182472924147854/1470326648351096904/1588186010594967555",
+   "channelAsal": "Toilet Tower Defense #value-list-updates",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "✅ Item updated : Jeffrey Value: 1m -> 750k ✅ Item Updated: Chief Clockman Value: 1m -> 700k ✅ Item Updated: Titan Meat ball Value: 1m -> 750k ✅ Item updated : Titan Cryo Clock Striker Value: 1m -> 800k - 700k ✅ Item Updated: Puppet Master TV Value: 750k -> 600k ✅ Item Updated: Ti",
+   "ai": true
+  },
+  {
+   "id": "1588189691105116273",
+   "waktu": "2026-12-31T13:37:56.824Z",
+   "game": "wos",
+   "platform": "mobile",
+   "server": "Whiteout Survival",
+   "url": "https://discord.com/channels/973157270554804264/973163367118282802/1588189470178680834",
+   "channelAsal": "Whiteout Survival #📱social_media_feed",
+   "kode": [
+    {
+     "code": "Bye2026",
+     "reward": null,
+     "endsAt": "2027-01-06T23:59:59.000Z"
+    }
+   ],
+   "gambar": 1,
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [
+    {
+     "kode": "Bye2026",
+     "status": "aktif"
+    }
+   ],
+   "cuplikan": "@here There is a new post on Facebook: https://www.facebook.com/reel/3367973180055100/ Opening presents is apparently a team event now. 😂🎁 Bye, 2026! Thanks for another year together—l Opening presents is apparently a team event now. 😂🎁 Bye, 2026! Thanks for another year toge",
+   "ai": true,
+   "gambarSejak": "2026-12-31T13:42:17.173Z"
+  },
+  {
+   "id": "1588189747266715801",
+   "waktu": "2026-12-31T13:36:35.851Z",
+   "game": "sxs",
+   "platform": "mobile",
+   "server": "Sword x Staff",
+   "url": "https://discord.com/channels/1410146553573802088/1427172679521407056/1588189130553168134",
+   "channelAsal": "Sword x Staff #🔔｜announcements",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "# NewVisage | The Pinker, the Fiercer! \"Did I hear an Adventurer got hurt? Hang tight! The Pink Savior is on the way!\" Hello, Adventurers! Naira here! Sakura Solace, our newest Visage, is coming soon! Pink-and-white coat? Check. Omni Medkit? Check. IV drips, syringes, pills... al",
+   "ai": true
   }
  ]
 }
