@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T02:07:08.303Z",
+ "updatedAt": "2026-12-31T02:28:10.761Z",
  "v": 1,
  "jadwal": {
   "1-anime-destroy-planet": [
@@ -2536,6 +2536,14 @@
     "akhir": "2027-01-04T04:59:30.202Z"
    }
   ],
+  "skibi-defense": [
+   {
+    "id": "6438332111083668021",
+    "judul": "Prototypes",
+    "mulai": "2027-01-02T18:00:10.254Z",
+    "akhir": "2027-01-03T16:19:10.254Z"
+   }
+  ],
   "skibidi-masters-tower-defense": [
    {
     "id": "2671364479113101970",
@@ -4371,12 +4379,6 @@
    }
   ],
   "daybreak": [
-   {
-    "id": "4937316860441002665",
-    "judul": "Repentant Moon",
-    "mulai": "2026-12-23T13:07:29.722Z",
-    "akhir": "2026-12-31T02:07:29.722Z"
-   },
    {
     "id": "1463352298647454292",
     "judul": "WINTER ADVENT 2026",

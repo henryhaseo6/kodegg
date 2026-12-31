@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T02:01:18.087Z",
+ "updatedAt": "2026-12-31T02:22:37.403Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -28,9 +28,9 @@
   "1582830229150499087": "1587823032876138549",
   "1583047144301006979": "1587831733045305407",
   "1583056298260439101": "1586611602621333596",
-  "1583072703068373043": "1587654715863470083",
+  "1583072703068373043": "1588018335122202628",
   "1583100724567609525": "1584285119391338707",
-  "1583708059933614231": "1587699825338613776",
+  "1583708059933614231": "1588019021113196769",
   "1583710403215630387": "1587794883517620307",
   "1583839939781599292": "1587972299863363726",
   "1584088213268594859": "1587837271350972599",
@@ -38,7 +38,7 @@
   "1584467313623699549": "1588002894907711572",
   "1584487925129805874": "1587810788310130691",
   "1584636479571886150": "1587845073050140835",
-  "1584951581517021235": "1588004720834904138",
+  "1584951581517021235": "1588019499737808960",
   "1585613661584494734": "1588003579749339222",
   "1585708586577952921": "1587854878074474630",
   "1586003492919709857": "1587041806720311400",
@@ -1842,38 +1842,6 @@
    ],
    "cuplikan": "`WINTERGIFTNTE` - <:Annulith:1496424845146193950> x30, <:SeniorHunterGuide:1496425899321589811> x3, <:Fons:1499352073073070200> x50000 Available until <t:1801411140:f> -# How to Redeem: > In-game Menu (ESC) -> (...) -> Redeem Code -# @Gift Code",
    "ai": true
-  },
-  {
-   "id": "1585636955373445185",
-   "waktu": "2026-12-24T12:29:23.338Z",
-   "game": "anime-crusaders",
-   "platform": "roblox",
-   "server": "Anime Crusaders X",
-   "url": "https://discord.com/channels/1216386578856022066/1399381537983823992/1585635501908430898",
-   "channelAsal": "Anime Crusaders X #announcements",
-   "kode": [],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "Merry Christmas to everyone to celebrate it, for this occasion we've activated a **250%** currency boost ONLY for this weekend do NOT miss it ( This will be our final major boost ) Use Code: `MERRYCHRISTMASEVEAC` Game Link: https://www.roblox.com/games/107573139811370/Anime-Crusa",
-   "ai": true,
-   "dihapus": true
-  },
-  {
-   "id": "1585636996200665140",
-   "waktu": "2026-12-24T12:29:36.808Z",
-   "game": "anime-crusaders",
-   "platform": "roblox",
-   "server": "Anime Crusaders X",
-   "url": "https://discord.com/channels/1216386578856022066/1399381537983823992/1585635558405971981",
-   "channelAsal": "Anime Crusaders X #announcements",
-   "kode": [],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "Happy macros be sure to spend time with your family and loved ones",
-   "ai": true,
-   "dihapus": true
   },
   {
    "id": "1585638653382893743",
@@ -20790,6 +20758,57 @@
    "kode": [],
    "kandidat": [],
    "cuplikan": "https://twitter.com/NIKKE_en/status/2138440005005594964 【Maintenance Reminder】 We will be commencing maintenance shortly. Thank you for your cooperation! ⏳ Maintenance Period 31 Dec, 11:00 – 18:00 (UTC+9) Join the special Discord maintenance event below! Discord 🔗: http://bit.ly"
+  },
+  {
+   "id": "1588018335122202628",
+   "waktu": "2026-12-31T02:17:55.047000+00:00",
+   "game": "tot",
+   "platform": "mobile",
+   "server": "Tears of Themis Official Server",
+   "url": "https://discord.com/channels/836849831413547019/836849832236154973/1588014238515990640",
+   "channelAsal": "Tears of Themis Official Server #twitter-announcements",
+   "kode": [
+    {
+     "code": "ANHUITRAVEL",
+     "reward": "\"Travel - Anhui's Charm\" Namecard",
+     "endsAt": "2026-12-31T11:00:00.000Z"
+    }
+   ],
+   "gambar": 1,
+   "kanal": "1583072703068373043",
+   "kandidat": [
+    {
+     "kode": "ANHUITRAVEL",
+     "status": "baru"
+    }
+   ],
+   "cuplikan": "https://vxtwitter.com/TearsofThemisEN/status/2138455100184048084 ✦ #TearsOfThemis × Anhui Travel ✦ Collab Event Bonus The Unfettered Journey event is now available. Don't forget to redeem the limited \"Travel - Anhui's Charm\" Namecard and join the event! Code:ANHUITRAVEL Valid Unt",
+   "ai": true,
+   "gambarSejak": "2026-12-31T02:22:37.357Z"
+  },
+  {
+   "id": "1588019021113196769",
+   "waktu": "2026-12-31T02:20:38.600000+00:00",
+   "game": "tlon",
+   "platform": "mobile",
+   "server": "The Legend of Neverland Global",
+   "url": "https://discord.com/channels/961211379472293908/961485134010408980/1588006526344372264",
+   "channelAsal": "The Legend of Neverland Global #🔔important",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "Greetings adventurers, We will be carrying out a v1.61 update maintenance from **5:00 AM to 8:00 AM (UTC) 5th January**. During this time you will not be able to access the game. Apologies for any inconvenience. To keep your account safe, please log out in advance to avoid unnece"
+  },
+  {
+   "id": "1588019499737808960",
+   "waktu": "2026-12-31T02:22:32.713000+00:00",
+   "game": "gov",
+   "platform": "mobile",
+   "server": "NIKKE",
+   "url": "https://discord.com/channels/946719263866101821/946719766758973460/1588014202314821673",
+   "channelAsal": "NIKKE #game-news",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "https://twitter.com/NIKKE_en/status/2138455295760458002 【Maintenance Starts】 We are currently in the midst of maintenance. Kindly note that you will not be able to enter the game during this period. ⏳ Maintenance Period 31 Dec, 11:00 – 18:00 (UTC+9) *Actual maintenance duration m"
   }
  ]
 }
