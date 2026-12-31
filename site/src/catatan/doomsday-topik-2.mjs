@@ -201,8 +201,8 @@ export const superior = (g) => ({
       id: "Menurut elemennya, Red Comrade paling cocok untuk Billionaire's Trial: ia Light, dan musuh di sana menerima 2x damage dari Light. Itu kesimpulan kami dari layar trial-nya, belum hasil percobaan.",
       en: "Going by elements, Red Comrade fits the Billionaire's Trial best: he is Light, and the enemies there take 2x damage from Light. That is our reading of the trial screen, not a tested result.",
       butir: {
-        id: ["Phase Thief memberi damage dalam persen dari HP musuh, kata satu pemain yang menyukainya. Satu pemain lain menyebutnya buruk.", "Smoke Acrobat disebut buruk oleh satu pemain, walau kenaikan damage evolusinya paling besar.", "Belum ada tier list resmi yang memuat ketiganya."],
-        en: ["Phase Thief deals damage as a percentage of enemy HP, says one player who likes it. Another player calls it bad.", "One player calls Smoke Acrobat bad, although it gains the most damage from evolving.", "No official tier list includes these three yet."],
+        id: ["Phase Thief memberi damage dalam persen dari HP musuh, kata satu pemain yang menyukainya. Satu pemain lain menyebutnya buruk.", "Smoke Acrobat disebut buruk oleh satu pemain, walau kenaikan damage evolusinya paling besar.", "Tier list 31 Desember di Discord resminya menaruh Smoke Acrobat (Riftwalker) di A, lalu Red Comrade (Scarlet Bulwark) dan Phase Thief (Untouchable) di B. Sebelum dievolusi, ketiganya di D."],
+        en: ["Phase Thief deals damage as a percentage of enemy HP, says one player who likes it. Another player calls it bad.", "One player calls Smoke Acrobat bad, although it gains the most damage from evolving.", "The 31 December tier list on the official Discord puts Smoke Acrobat (Riftwalker) in A, then Red Comrade (Scarlet Bulwark) and Phase Thief (Untouchable) in B. Before evolving, all three are in D."],
       } },
     { nama: n("Blind Justice: trial tiga quest", "Blind Justice: a trial of three quests"),
       id: "Crimson Vigilante adalah unit Rare yang mudah didapat, tapi trial-nya termasuk yang tersulit. Hadiahnya Broken Baton untuk evolusi menjadi unit Secret.",

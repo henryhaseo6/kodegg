@@ -116,8 +116,8 @@ const evolutions = {
       },
       foto: [g("trial-metal", "Quest 5 sampai 8", "Quests 5 to 8")] },
     { nama: n("Mech Overlord: Omega Protocol", "Mech Overlord: Omega Protocol"),
-      id: "Pemain menyebutnya Ultron, dan bentuk ini berada di urutan pertama tier list 28 Desember. Trial-nya 9 quest. Realm Walker meminta lantai 50 di Infinite Realms, gerbang tersendiri di lobby, bukan tab Infinite di menu Play.",
-      en: "Players call him Ultron, and this form is listed first on the 28 December tier list. The trial has 9 quests. Realm Walker asks for floor 50 in Infinite Realms, a separate gate in the lobby, not the Infinite tab in the Play menu.",
+      id: "Pemain menyebutnya Ultron, dan bentuk ini masuk Top 3 di tier list 31 Desember. Trial-nya 9 quest. Realm Walker meminta lantai 50 di Infinite Realms, gerbang tersendiri di lobby, bukan tab Infinite di menu Play.",
+      en: "Players call him Ultron, and this form is in the Top 3 of the 31 December tier list. The trial has 9 quests. Realm Walker asks for floor 50 in Infinite Realms, a separate gate in the lobby, not the Infinite tab in the Play menu.",
       butir: {
         id: ["Dapatkan Mech Overlord, Eternal Colossus, Iron Vanguard, dan Quantum Empress.", "Data Purge: jual 3 unit Mythic. Pakai salinan yang tidak kamu butuhkan.", "Menangkan Boss Rush 10 kali dan 100 stage di mode apa pun.", "15.000 kill dengan Mech Overlord.", "Lantai 50 memakan sekitar 90 menit sampai 2 jam. Satu pemain menembus semuanya dengan tiga Phantom Maiden yang di-upgrade otomatis."],
         en: ["Obtain Mech Overlord, Eternal Colossus, Iron Vanguard and Quantum Empress.", "Data Purge: delete 3 Mythic units. Use copies you don't need.", "Beat Boss Rush 10 times and win 100 stages in any mode.", "15,000 kills with Mech Overlord.", "Floor 50 takes about 90 minutes to 2 hours. One player cleared it all with three Phantom Maidens on auto upgrade."],
@@ -312,8 +312,8 @@ const traitsTeams = {
       id: "Unit kuat mahal saat ditaruh, God Emperor bahkan 2.500. Bawa satu starter murah supaya wave pertama tidak bocor, lalu bangun farm.",
       en: "Strong units are expensive to place, God Emperor costs 2,500. Bring one cheap starter so the first waves don't leak, then build your farms.",
       butir: {
-        id: ["Phantom Maiden (Quantum Empress): 600.", "Primal Genius (Apex Predator): 600.", "Storm Bringer yang belum dievolusi: 500.", "Billionaire (Iron Vanguard) juga masuk daftar starter di tier list 28 Desember."],
-        en: ["Phantom Maiden (Quantum Empress): 600.", "Primal Genius (Apex Predator): 600.", "Storm Bringer before evolving: 500.", "Billionaire (Iron Vanguard) is also among the starters on the 28 December tier list."],
+        id: ["Phantom Maiden (Quantum Empress): 600.", "Primal Genius (Apex Predator): 600.", "Storm Bringer yang belum dievolusi: 500.", "Billionaire (Iron Vanguard) juga masuk daftar starter di tier list 31 Desember."],
+        en: ["Phantom Maiden (Quantum Empress): 600.", "Primal Genius (Apex Predator): 600.", "Storm Bringer before evolving: 500.", "Billionaire (Iron Vanguard) is also among the starters on the 31 December tier list."],
       } },
   ],
 };
