@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T16:32:49.236Z",
+ "updatedAt": "2026-12-31T16:42:10.895Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -36,7 +36,7 @@
   "1584088213268594859": "1588201173624819847",
   "1584114733475438642": "1588231623412027596",
   "1584467313623699549": "1588002894907711572",
-  "1584487925129805874": "1588232454496325828",
+  "1584487925129805874": "1588233901581668425",
   "1584636479571886150": "1588197194270380155",
   "1584951581517021235": "1588219554901786799",
   "1585613661584494734": "1588065507716636735",
@@ -2030,21 +2030,6 @@
      "All Richts"
     ]
    }
-  },
-  {
-   "id": "1585853030710911126",
-   "waktu": "2026-12-24T21:09:03.731Z",
-   "game": "blade-odyssey",
-   "platform": "roblox",
-   "server": "Blade Odyssey",
-   "url": "https://discord.com/channels/1526292902312022036/1552802378170769550/1585766281955770428",
-   "channelAsal": "Blade Odyssey #announcements",
-   "kode": [],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "# **THE NEW BATTLEPASS IS OUT!** ## You can already check in-game for new content <a:002_RingingBell:1583366373613248623> @everyone",
-   "ai": true
   },
   {
    "id": "1585853078006013955",
@@ -20892,39 +20877,13 @@
    "server": "NTE Global Official",
    "url": "https://discord.com/channels/1224197061889757204/1224240546734673922/1588226261652606996",
    "channelAsal": "NTE Global Official #🌍┆social-feed",
-   "kode": [
-    {
-     "code": "MIRTH",
-     "reward": "Annulith ×50",
-     "endsAt": null
-    }
-   ],
-   "gambar": 1,
+   "kode": [],
    "kanal": "1584114733475438642",
    "masuk": "forward",
-   "kandidat": [
-    {
-     "kode": "MIRTH",
-     "status": "aktif"
-    }
-   ],
+   "kandidat": [],
    "cuplikan": "<@&1245983337760297002> <https://twitter.com/NTE_GL/status/2138666510285775307> Voice of Hethereau | New Year, New Journey As the bells ring in the new year, Pukaland lights up the sky with its grandest fireworks show for one and all. \"I hope I can do more to help you, Appraiser.",
    "ai": true,
-   "gambarSejak": "2026-12-31T16:12:44.891Z",
-   "ocr": {
-    "selesai": true,
-    "versi": 2,
-    "waktu": "2026-12-31T16:45:20.717Z",
-    "gambar": 1,
-    "jejak": [
-     "NTE",
-     "NEVERNESS TO EVERNESS",
-     "n.Ф.h./",
-     "NEVERNESS",
-     "EVERNESS",
-     "©Hotta Studio, a Perfect World Company. 777 ///I//"
-    ]
-   }
+   "dihapus": true
   },
   {
    "id": "1588226344339116245",
@@ -21092,6 +21051,33 @@
    ],
    "cuplikan": "@Official Media https://www.youtube.com/shorts/zFw7lgUjBF4 Voice of Hethereau | New Year, New Journey As the bells ring in the new year, Pukaland lights up the sky with its grandest fireworks show for one and all. \"I hope I can do more to help you, Appraiser.\" 🎁 Gift for the Roa",
    "ai": true
+  },
+  {
+   "id": "1588233901581668425",
+   "waktu": "2026-12-31T16:34:30.096000+00:00",
+   "game": "nte",
+   "platform": "mobile",
+   "server": "NTE Global Official",
+   "url": "https://discord.com/channels/1224197061889757204/1224240546734673922/1588226261652606996",
+   "channelAsal": "NTE Global Official #🌍┆social-feed",
+   "kode": [
+    {
+     "code": "MIRTH",
+     "reward": "Annulith ×50",
+     "endsAt": null
+    }
+   ],
+   "gambar": 1,
+   "kanal": "1584487925129805874",
+   "kandidat": [
+    {
+     "kode": "MIRTH",
+     "status": "aktif"
+    }
+   ],
+   "cuplikan": "@Official Media <https://twitter.com/NTE_GL/status/2138666510285775307> Voice of Hethereau | New Year, New Journey As the bells ring in the new year, Pukaland lights up the sky with its grandest fireworks show for one and all. \"I hope I can do more to help you, Appraiser.\" 🎁 Gif",
+   "ai": true,
+   "gambarSejak": "2026-12-31T16:42:10.849Z"
   }
  ]
 }

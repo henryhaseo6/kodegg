@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T16:41:33.982Z",
+ "updatedAt": "2026-12-31T16:47:48.989Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -15118,6 +15118,34 @@
   ],
   "volleyballlegends": [
    {
+    "id": "1588232806436495556",
+    "waktu": "2026-12-31T16:30:08.993Z",
+    "url": "https://www.roblox.com/events/1145049891402285729",
+    "jenis": "event",
+    "sampai": "2027-01-01",
+    "selesai": "2027-01-01T16:00:08.993Z",
+    "judul": {
+     "id": "ALL STYLES ARE BACK",
+     "en": "ALL STYLES ARE BACK"
+    },
+    "isi": {
+     "id": "Semua style kembali hanya selama 24 jam, dan sebuah DEV STYLE rahasia kini bisa didapat lewat roll.",
+     "en": "Every style is back for 24 hours only, and a secret DEV STYLE is now rollable."
+    },
+    "rincian": {
+     "id": [
+      "Style: semua style kembali hanya selama 24 jam",
+      "DEV STYLE: style rahasia yang bisa didapat lewat roll",
+      "Xmas Present #7: 5 Lucky Style Spins gratis, klaim di dalam game"
+     ],
+     "en": [
+      "Styles: every style is back for 24 hours only",
+      "DEV STYLE: a secret style that can be rolled for",
+      "Xmas Present #7: 5 free Lucky Style Spins, claimed in game"
+     ]
+    }
+   },
+   {
     "id": "1587871261457915944",
     "waktu": "2026-12-30T16:30:24.802Z",
     "url": "https://discord.com/channels/1328110081136398427/1328110082226913470/1587870484878458992",
@@ -16300,6 +16328,25 @@
   ]
  },
  "kodeNyasar": [
+  {
+   "id": "1588122658036516577",
+   "waktu": "2026-12-31T09:12:27.568Z",
+   "game": "phonk-slap",
+   "platform": "roblox",
+   "server": "[🎉] Phonk Slap 🎵 (grup Roblox)",
+   "url": "https://www.roblox.com/communities/7081325/x#!/announcements/aa1b5992-bc6d-4118-be33-43bffa8d1d9b",
+   "situs": true,
+   "grup": true,
+   "cuplikan": "🎆 MIDNIGHT PARTY IS HERE! New Limited Slap + x2 Aura every hour It's always midnight somewhere! From December 31 (10:00 UTC) to January 3, a party starts EVERY HOUR, on every server. 🎆 x2 Aura for 5 minutes, with fireworks all over the sky 🚀 Fill the giant rocket together to win Aura and Spins 🏷",
+   "kode": [],
+   "kandidat": [],
+   "ragu": [
+    {
+     "code": "TWELVECHIMES",
+     "alasan": "tertulis di pengumuman grup Roblox resmi developernya, belum ada di daftar kode kita"
+    }
+   ]
+  },
   {
    "id": "1586366775288082459",
    "waktu": "2026-12-26T12:55:12.498Z",
@@ -18134,7 +18181,7 @@
   "1588231528339742754": "2e82ba4f3a5b",
   "1588231573071859787": "70cdade6ac8e",
   "1588232944315982092": "91544cb3299e",
-  "1588232806436495556": "66c571534c8e",
+  "1588232806436495556": "3c94b6591d3d",
   "1588233901581668425": "c24d7deedbb8"
  },
  "grupPada": [

@@ -1010,27 +1010,27 @@
    "kode": [
     {
      "code": "MIRTH",
-     "reward": "Annulith ×50 + Fons ×20,000 + Senior Hunter Guide ×3",
+     "reward": "Annulith ×50",
      "endsAt": "2027-01-30T16:00:00.000Z",
      "baru": true,
-     "s": "53255434db",
+     "s": "1ab7edf1cb",
      "bukti": {
       "sumber": [
        "Discord resmi"
       ],
-      "hadiahSumber": "Annulith ×50 + Fons ×20,000 + Senior Hunter Guide ×3",
+      "hadiahSumber": "Annulith ×50",
       "resmi": [
+       {
+        "asal": "NTE Global Official #🌍┆social-feed",
+        "waktu": "2026-12-31T16:34:30.096000+00:00",
+        "url": "https://discord.com/channels/1224197061889757204/1224240546734673922/1588226261652606996",
+        "teks": "…285775307>\nVoice of Hethereau | New Year, New Journey\n\nAs the bells ring in the new year, Pukaland lights up the sky with its grandest fireworks show for one and all.\n\n\"I hope I can do more to help you, Appraiser.\"\n\n🎁 Gift for the Road Ahead 🎁\n▸Redeem Code: MIRTH\n▸Rewards: Annulith ×50, https://t.co/hJaA88ISuL"
+       },
        {
         "asal": "NTE Global Official #🌍┆social-feed",
         "waktu": "2026-12-31T16:28:45.084000+00:00",
         "url": "https://discord.com/channels/1224197061889757204/1224240546734673922/1588225402869121168",
         "teks": "…zFw7lgUjBF4\nVoice of Hethereau | New Year, New Journey\nAs the bells ring in the new year, Pukaland lights up the sky with its grandest fireworks show for one and all.\n\n\"I hope I can do more to help you, Appraiser.\"\n\n🎁 Gift for the Road Ahead 🎁\n▸Redeem Code: MIRTH\n▸Rewards: Annulith ×50, Fons ×20,000, Senior Hunter Guide ×3\n▸Valid Until: Jan 31, 2027, 0:00 (UTC+8)\n\n#NTE #NevernesstoEve..."
-       },
-       {
-        "asal": "NTE Global Official #🌍┆social-feed",
-        "waktu": "2026-12-31T16:04:08.595Z",
-        "url": "https://discord.com/channels/1224197061889757204/1224240546734673922/1588226261652606996",
-        "teks": "…285775307>\nVoice of Hethereau | New Year, New Journey\n\nAs the bells ring in the new year, Pukaland lights up the sky with its grandest fireworks show for one and all.\n\n\"I hope I can do more to help you, Appraiser.\"\n\n🎁 Gift for the Road Ahead 🎁\n▸Redeem Code: MIRTH\n▸Rewards: Annulith ×50, https://t.co/hJaA88ISuL"
        }
       ]
      }
@@ -1073,8 +1073,8 @@
    "titip": [
     {
      "code": "MIRTH",
-     "reward": "Annulith ×50 + Fons ×20,000 + Senior Hunter Guide ×3",
-     "date": "2026-12-31T16:28:45.084Z",
+     "reward": "Annulith ×50",
+     "date": "2026-12-31T16:34:30.096Z",
      "firstSeenAt": "2026-12-31T16:12:58.958Z",
      "endsAt": "2027-01-30T16:00:00.000Z"
     }
@@ -1083,7 +1083,7 @@
   "roblox:snipe-for-animals": {
    "nama": "Snipe For Animals",
    "slug": "snipe-for-animals",
-   "pemain": 100107,
+   "pemain": 105154,
    "jenis": "baru",
    "sejak": "2026-12-31T16:38:56.821Z",
    "kode": [
@@ -1155,10 +1155,109 @@
     }
    ]
   },
+  "roblox:land-or-die": {
+   "nama": "Land or Die",
+   "slug": "land-or-die",
+   "pemain": 1718,
+   "jenis": "baru",
+   "sejak": "2026-12-31T16:48:09.262Z",
+   "kode": [
+    {
+     "code": "3MILLION",
+     "reward": "1000 Miles",
+     "baru": true,
+     "s": "8eddbc1987",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "1000 Miles",
+      "resmi": []
+     }
+    },
+    {
+     "code": "BACONAIRFORCE",
+     "reward": "1000 Miles",
+     "baru": true,
+     "s": "7da92a7c62",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "1000 Miles",
+      "resmi": []
+     }
+    },
+    {
+     "code": "BOO",
+     "reward": "2,300 Miles",
+     "s": "1a07f10e1e",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "2,300 Miles",
+      "resmi": []
+     }
+    },
+    {
+     "code": "CANDY",
+     "reward": "50 Candy",
+     "s": "8e89b441e4",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "50 Candy",
+      "resmi": []
+     }
+    },
+    {
+     "code": "FIRSTOFFICERFAIZ",
+     "reward": "500 Miles",
+     "s": "b89aa0758e",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "500 Miles",
+      "resmi": []
+     }
+    },
+    {
+     "code": "WELCOMEABOARD",
+     "reward": "350 Miles",
+     "s": "f8a81cc7be",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "350 Miles",
+      "resmi": []
+     }
+    }
+   ],
+   "titip": [
+    {
+     "code": "3MILLION",
+     "reward": "1000 Miles",
+     "denSejak": "2026-12-31T14:04:28.390Z",
+     "firstSeenAt": "2026-12-31T16:42:47.888Z",
+     "date": "2026-12-31T14:04:28.390Z"
+    },
+    {
+     "code": "BACONAIRFORCE",
+     "reward": "1000 Miles",
+     "denSejak": "2026-12-31T14:04:28.390Z",
+     "firstSeenAt": "2026-12-31T16:42:47.888Z",
+     "date": "2026-12-31T14:04:28.390Z"
+    }
+   ]
+  },
   "roblox:prism-runway-show": {
    "nama": "Prism Runway Show",
    "slug": "prism-runway-show",
-   "pemain": 1638,
+   "pemain": 1617,
    "jenis": "baru",
    "sejak": "2026-12-31T16:19:02.418Z",
    "kode": [
