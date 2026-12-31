@@ -1,8 +1,7 @@
 {
  "date": "2026-12-31",
- "todayCount": 57,
+ "todayCount": 58,
  "posted": {
-  "anime-astral-simulator:KARMA": true,
   "anime-astral-simulator:CHAKRA": true,
   "anime-astral-simulator:NINJAEXAM": true,
   "anime-astral-simulator:UPDATE17": true,
@@ -4001,9 +4000,18 @@
   "ragdoll-soccer:WELCOMEBACK": true,
   "ragdoll-soccer:GOAT7": true,
   "native-southerner:HNY2027": true,
-  "ragdoll-prison:UPDATE32": true
+  "ragdoll-prison:UPDATE32": true,
+  "toilet-tower-defense:2027NewYear": true
  },
  "log": [
+  {
+   "at": "2026-12-31T20:22:32.316Z",
+   "game": "toilet-tower-defense",
+   "name": "Toilet Tower Defense",
+   "videoId": "A2EVDHdESVw",
+   "title": "Toilet Tower Defense Codes (January 2027) 🎁 New Codes — Updated January 1, 2027 | KodeGG",
+   "mode": "upload"
+  },
   {
    "at": "2026-12-31T20:20:11.182Z",
    "game": "ragdoll-prison",
@@ -6397,14 +6405,6 @@
    "name": "Run a Sari-Sari Store",
    "videoId": "lxi2CkqrnbU",
    "title": "Run a Sari-Sari Store Codes (December 2026) 🎁 New Codes — Updated December 27, 2026 | KodeGG",
-   "mode": "upload"
-  },
-  {
-   "at": "2026-12-27T13:22:02.511Z",
-   "game": "steal-an-anime-pack",
-   "name": "Steal an Anime Pack",
-   "videoId": "mKd_IjmEKBE",
-   "title": "Steal an Anime Pack Codes (December 2026) 🎁 Kode Terbaru Update 27 Desember 2026 — KodeGG",
    "mode": "upload"
   }
  ],

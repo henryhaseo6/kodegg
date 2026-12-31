@@ -1,6 +1,73 @@
 [
   {
     "platform": "ROBLOX",
+    "id": "driving-empire",
+    "name": "Driving Empire",
+    "displayName": "Driving Empire [🎁WINTERFEST EVENT🎄]",
+    "slug": "driving-empire",
+    "players": 31208,
+    "redeemNote": null,
+    "alias": null,
+    "rank": 31208,
+    "newCodes": [
+      {
+        "code": "HAPPYNEWYEAR2027",
+        "reward": "2027 Driving Empire Firework Car",
+        "denSejak": "2026-12-31T03:25:59.805Z",
+        "firstSeenAt": "2026-12-31T20:01:42.318Z",
+        "resmi": true,
+        "date": "2026-12-31T19:32:55.120Z"
+      }
+    ],
+    "activeCount": 4,
+    "fetchedAt": "2026-12-31T20:13:14.337Z",
+    "kodeResmi": [
+      "HAPPYNEWYEAR2027",
+      "SPOILER",
+      "RAMBO"
+    ],
+    "allCodes": [
+      "SPOILER",
+      "RAMBO",
+      "HAPPYNEWYEAR2027"
+    ],
+    "displayCodes": [
+      {
+        "code": "HAPPYNEWYEAR2027",
+        "reward": "2027 Driving Empire Firework Car",
+        "isNew": true
+      },
+      {
+        "code": "SPOILER",
+        "reward": "SECRET DEV PLANE",
+        "isNew": false
+      },
+      {
+        "code": "RAMBO",
+        "reward": "50,000 Cash",
+        "isNew": false
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "HAPPYNEWYEAR2027",
+        "reward": "2027 Driving Empire Firework Car",
+        "isNew": true
+      },
+      {
+        "code": "SPOILER",
+        "reward": "SECRET DEV PLANE",
+        "isNew": false
+      },
+      {
+        "code": "RAMBO",
+        "reward": "50,000 Cash",
+        "isNew": false
+      }
+    ]
+  },
+  {
+    "platform": "ROBLOX",
     "id": "roll-for-cars",
     "name": "Roll for Cars",
     "displayName": "Roll for Cars [🏎️]",
@@ -924,6 +991,120 @@
         "code": "1YearP1",
         "reward": "5000 CC",
         "isNew": true
+      }
+    ]
+  },
+  {
+    "platform": "ROBLOX",
+    "id": "zombie-castle-defense",
+    "name": "Zombie Castle Defense",
+    "displayName": "🧟 [🎆NEW YEAR] Zombie Castle Defense",
+    "slug": "zombie-castle-defense",
+    "players": 2456,
+    "redeemNote": null,
+    "alias": null,
+    "rank": 2456,
+    "newCodes": [
+      {
+        "code": "NEWYEAR",
+        "reward": "",
+        "sejak": "2026-12-31T20:00:52.626Z",
+        "resmi": true,
+        "date": "2026-12-31T20:00:52.626Z"
+      }
+    ],
+    "activeCount": 7,
+    "fetchedAt": "2026-12-31T20:13:14.337Z",
+    "kodeResmi": [
+      "NEWYEAR",
+      "HOLIDAYS",
+      "DUNGEONS",
+      "OMEGA",
+      "THORNBLOOM",
+      "THANKYOU",
+      "FROSTFANG"
+    ],
+    "allCodes": [
+      "DUNGEONS",
+      "OMEGA",
+      "NEWYEAR",
+      "HOLIDAYS",
+      "THORNBLOOM",
+      "THANKYOU",
+      "FROSTFANG"
+    ],
+    "displayCodes": [
+      {
+        "code": "NEWYEAR",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "HOLIDAYS",
+        "reward": "",
+        "isNew": false
+      },
+      {
+        "code": "DUNGEONS",
+        "reward": "5 Stat Tokens, 3 Removal Tokens & 500 Gold",
+        "isNew": false
+      },
+      {
+        "code": "OMEGA",
+        "reward": "5 Stat Tokens, 3 Removal Tokens & 500 Gold",
+        "isNew": false
+      },
+      {
+        "code": "THORNBLOOM",
+        "reward": "5 Stat Tokens, 3 Removal Tokens & 500 Gold",
+        "isNew": false
+      },
+      {
+        "code": "THANKYOU",
+        "reward": "3 Stat Tokens",
+        "isNew": false
+      },
+      {
+        "code": "FROSTFANG",
+        "reward": "",
+        "isNew": false
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "NEWYEAR",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "HOLIDAYS",
+        "reward": "",
+        "isNew": false
+      },
+      {
+        "code": "DUNGEONS",
+        "reward": "5 Stat Tokens, 3 Removal Tokens & 500 Gold",
+        "isNew": false
+      },
+      {
+        "code": "OMEGA",
+        "reward": "5 Stat Tokens, 3 Removal Tokens & 500 Gold",
+        "isNew": false
+      },
+      {
+        "code": "THORNBLOOM",
+        "reward": "5 Stat Tokens, 3 Removal Tokens & 500 Gold",
+        "isNew": false
+      },
+      {
+        "code": "THANKYOU",
+        "reward": "3 Stat Tokens",
+        "isNew": false
+      },
+      {
+        "code": "FROSTFANG",
+        "reward": "",
+        "isNew": false
       }
     ]
   },
