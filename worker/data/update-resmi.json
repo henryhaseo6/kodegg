@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T18:12:34.991Z",
+ "updatedAt": "2026-12-31T18:32:04.740Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -6527,6 +6527,21 @@
   ],
   "half-punch": [
    {
+    "id": "1588262449948131383",
+    "waktu": "2026-12-31T18:26:46.986Z",
+    "url": "https://discord.com/channels/1579919080624754788/1579948113358098512/1588262158146469942",
+    "jenis": "jadwal",
+    "sampai": "2027-01-02",
+    "judul": {
+     "id": "Jadwal update: Grab dirombak, ada map, gear, dan emote baru",
+     "en": "Update date set: Grab rework, new map, gears and emotes"
+    },
+    "isi": {
+     "id": "Rilis pada 2 Januari 2027 pukul 19:00 UTC. Mekanik Grab dirombak dan cooldown-nya ditambah untuk mencegah Grab berlebihan dan spam.",
+     "en": "Release is on 2 January 2027 at 19:00 UTC. Grab mechanics are being reworked, with a longer cooldown to prevent excessive grabbing and spam."
+    }
+   },
+   {
     "id": "1587094950162468918",
     "waktu": "2026-12-28T13:08:24.766Z",
     "url": "https://discord.com/channels/1579919080624754788/1579948113358098512/1587094874031652965",
@@ -7976,6 +7991,33 @@
    }
   ],
   "meme-defense": [
+   {
+    "id": "1588261268316360898",
+    "waktu": "2026-12-31T18:05:44.387Z",
+    "url": "https://discord.com/channels/1290114207462854737/1393714979072643214/1588256862422302730",
+    "jenis": "jadwal",
+    "sampai": "2027-01-07",
+    "judul": {
+     "id": "Update 0.5 dijadwalkan 7 Januari",
+     "en": "Update 0.5 scheduled for 7 January"
+    },
+    "isi": {
+     "id": "Update 0.5 akan rilis pada 7 Januari, dan developer menyebut update ini cukup besar.",
+     "en": "Update 0.5 is set to release on 7 January, and the developers say it is quite big."
+    },
+    "rincian": {
+     "id": [
+      "Patch: developer terus merilis patch sampai update rilis",
+      "Konten kecil: Player Starting Guide akan tersedia tidak lama lagi",
+      "Lainnya: perubahan QOL dan perbaikan bug"
+     ],
+     "en": [
+      "Patches: the developers will keep rolling out patches until the update",
+      "Smaller content: a Player Starting Guide will be available soon",
+      "Other: QOL changes and bug fixes"
+     ]
+    }
+   },
    {
     "id": "1585794304302595035",
     "waktu": "2026-12-24T23:00:24.779Z",
@@ -15343,9 +15385,9 @@
    {
     "id": "1588232806436495556",
     "waktu": "2026-12-31T16:30:08.993Z",
-    "url": "https://discord.com/channels/1328110081136398427/1328110082226913470/1588232977064792085",
+    "url": "https://discord.com/channels/1328110081136398427/1358889836098093180/1588257129503129662",
     "jenis": "event",
-    "sampai": "2027-01-09",
+    "sampai": "2027-01-01",
     "kode": [
      "NEW_YEAR_SLOT",
      "COAL_MAN_OR_BUST"
@@ -15356,26 +15398,28 @@
     },
     "isi": {
      "id": "Semua style kembali bersamaan sampai 1 Januari 2027 pukul 07:00 UTC, dengan stok bersama dan DEV STYLE yang bisa di-roll sampai stoknya habis.",
-     "en": "Every style is back at once until 1 January 2027 07:00 UTC, with shared stock and a DEV STYLE that can be rolled until its stock runs out."
+     "en": "All styles are back at once until 1 January 2027 at 07:00 UTC, with shared stock and a DEV STYLE that can be rolled until the stock runs out."
     },
     "rincian": {
      "id": [
       "Waktu: mulai 31 Desember 2026 pukul 16:30 UTC dan berakhir 1 Januari 2027 pukul 07:00 UTC",
       "Stok: stok dibagi bersama, roll style mengambil 1 dari stoknya, spin off mengembalikan 1, dan style yang habis bisa di-roll lagi setelah restock 1 jam kemudian",
       "Stok awal: Secret (18 style) 10k, Ultra (4 style) 5k, Evo (1 style) 5k, restock menambah 5k, dan Ibara hanya 500 dengan restock +500",
+      "Restock: Akari di-restock jadi 5k",
       "Stok tanpa batas: Ikasama, Sanju, dan Kisuki bisa di-roll selama event, dan setiap style mendapat tag NEW YEARS",
       "DEV STYLE: stok ditambah 2.000, dan COAL MAN kembali dengan stok 4K",
       "NEW YEAR BUNDLE: Firework Sendoff Score Effect, 2027 Animated Playercard, Collaborative Firework Emote, dan 2027 Profile Art, sampai 9 Januari 2027 pukul 16:30 UTC",
       "Hadiah: 5 Lucky Spins gratis, quest MVP 10x di ranked untuk 15 Lucky Style Spins, dan IKASAMA pergi 1 Januari 2027 pukul 16:30 UTC"
      ],
      "en": [
-      "Time: starts 31 December 2026 16:30 UTC and ends 1 January 2027 07:00 UTC",
-      "Stock: stock is shared, rolling a style takes 1 from its stock, spinning off puts 1 back, and a sold out style can be rolled again after it restocks 1 hour later",
-      "Starting stock: Secret (18 styles) 10k, Ultra (4 styles) 5k, Evo (1 style) 5k, restocks add 5k, and Ibara has only 500 with +500 per restock",
-      "Unlimited stock: Ikasama, Sanju and Kisuki can be rolled the whole time, and styles get their own NEW YEARS tag",
-      "DEV STYLE: stock raised by 2,000, and COAL MAN is back in stock with 4K",
-      "NEW YEAR BUNDLE: Firework Sendoff Score Effect, 2027 Animated Playercard, Collaborative Firework Emote, and 2027 Profile Art, until 9 January 2027 16:30 UTC",
-      "Rewards: 5 free Lucky Spins, quest MVP 10x in ranked for 15 Lucky Style Spins, and IKASAMA leaves 1 January 2027 16:30 UTC"
+      "Time: starts 31 December 2026 at 16:30 UTC and ends 1 January 2027 at 07:00 UTC",
+      "Stock: stock is shared, rolling a style takes 1 from its stock, spinning off returns 1, and a sold out style can be rolled again after a restock 1 hour later",
+      "Starting stock: Secret (18 styles) 10k, Ultra (4 styles) 5k, Evo (1 style) 5k, restock adds 5k, and Ibara only 500 with restock +500",
+      "Restock: Akari is restocked to 5k",
+      "Unlimited stock: Ikasama, Sanju, and Kisuki can be rolled during the event, and every style gets a NEW YEARS tag",
+      "DEV STYLE: stock increased by 2,000, and COAL MAN is back with 4K stock",
+      "NEW YEAR BUNDLE: Firework Sendoff Score Effect, 2027 Animated Playercard, Collaborative Firework Emote, and 2027 Profile Art, until 9 January 2027 at 16:30 UTC",
+      "Rewards: 5 free Lucky Spins, an MVP 10x in ranked quest for 15 Lucky Style Spins, and IKASAMA leaves 1 January 2027 at 16:30 UTC"
      ]
     }
    },
@@ -18459,7 +18503,14 @@
   "1588254648584769567": "67b812b06a1f",
   "1588118970437868164": "b7b7fb53dedc",
   "1588252964198788273": "819cee344535",
-  "1588255541506722324": "f6f4bafaf8b3"
+  "1588255541506722324": "f6f4bafaf8b3",
+  "1588262449948131383": "83a30e9be67f",
+  "1588261268316360898": "63bac76df27d",
+  "1588261119817154642": "2dbb03b82a18",
+  "1588261151320440969": "0c920c419792",
+  "1588261188410675345": "9212a90e75a8",
+  "1588261357072031872": "767051e39f92",
+  "1588261555643088997": "9a4b06219df2"
  },
  "grupPada": [
   "2026-12-31T10:18:31.856Z",
