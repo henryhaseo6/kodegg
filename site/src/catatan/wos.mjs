@@ -29,7 +29,7 @@ export default {
       en: "Furnace and Chief Gear costs, the server timeline, troop ratios, a daily routine and State Transfer.",
     },
   },
-  diperbarui: "2026-12-30T05:25:00Z",
+  diperbarui: "2026-12-31T04:22:00Z",
   revisi: [{
     waktu: "2026-12-29T10:22:00Z", di: ["event"],
     id: "Dibetulkan: di Frostdragon Tyrant, Capital diperebutkan selama 5 jam, bukan 6 jam.",
@@ -69,8 +69,8 @@ export default {
     },
     {
       sampai: "2027-01-09T23:59:00Z",
-      id: ["State Transfer berikutnya, 3 sampai 9 Januari", "Grup state-nya belum diumumkan. Untuk transfer bulan November dan Desember, daftar grup baru keluar tiga sampai lima hari sebelum event dibuka."],
-      en: ["Next State Transfer, 3 to 9 January", "The state groups have not been announced yet. For the November and December transfers, the group list came out three to five days before the event opened."],
+      id: ["State Transfer, 3 sampai 9 Januari (UTC)", "Dibuka untuk State 4 sampai 4626, yang dibagi menjadi 21 grup. Kamu hanya bisa pindah ke state di grup yang sama. Daftar lengkap grupnya ada di halaman Update, di pengumuman State Transfer 3 Januari."],
+      en: ["State Transfer, 3 to 9 January (UTC)", "Open to State 4 to 4626, split into 21 groups. You can only move to a state in the same group. The full group list is on the Updates page, under State Transfer on 3 January."],
     },
   ],
   ejaan: [
