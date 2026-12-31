@@ -853,7 +853,7 @@
 "mount-rng":{"sidik":"8367d66b7ba6efe7","versi":"2026-12-25T16:02:02.933Z","kode":[{"kode":"LEOPARD26","sejak":"2026-12-25T16:02:02.933Z"}],"dicek":"2026-12-25T16:06:36.784Z","oleh":"API (claude-haiku-5-5)"},
 "mud-fishing":{"sidik":"6229eef0226e4c0a","versi":"2026-12-29T01:01:50.233Z","kode":[{"kode":"RELEASE","sejak":"2026-12-29T01:01:50.233Z","sebelum":true}],"dicek":"2026-12-29T01:06:19.642Z","oleh":"API (claude-haiku-5-5)"},
 "mugen":{"sidik":"38f8eeeb22881549","versi":"2026-12-15T16:02:52.273Z","kode":[{"kode":"500KLIKES","sejak":"2026-09-06T07:05:17.163Z"}],"dicek":"2026-12-15T17:03:54.380Z","oleh":"claude-opus-5-5 xhigh (baca awal)"},
-"mukbang-students":{"sidik":"e891bd1793c2a945","versi":"2026-12-26T07:01:51.706Z","kode":[{"kode":"XMAS","sejak":"2026-12-26T07:01:51.706Z"}],"dicek":"2026-12-26T07:06:23.697Z","oleh":"API (claude-haiku-5-5)"},
+"mukbang-students":{"sidik":"5694fd332e2ec38c","versi":"2026-12-31T03:23:20.852Z","kode":[],"hapus":[{"kode":"XMAS","sejak":"2026-12-26T07:01:51.706Z","dihapus":"2026-12-31T03:23:20.852Z"}],"dicek":"2026-12-31T03:36:42.322Z","oleh":"API (claude-haiku-5-5)"},
 "multicrew-tank-combat":{"sidik":"e2dc693bb02754d5","versi":"2026-12-15T16:02:52.273Z","kode":[],"dicek":"2026-12-15T17:03:54.380Z","oleh":"claude-opus-5-5 xhigh (baca awal)"},
 "murder":{"sidik":"7b4ea908d55fc64f","versi":"2026-12-15T16:02:52.273Z","kode":[],"dicek":"2026-12-15T17:03:54.380Z","oleh":"claude-opus-5-5 xhigh (baca awal)"},
 "murder-duels":{"sidik":"2524817a1651666c","versi":"2026-12-25T18:01:53.872Z","kode":[],"dicek":"2026-12-25T18:14:52.957Z","oleh":"API (claude-haiku-5-5)"},

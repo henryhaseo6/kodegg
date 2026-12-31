@@ -104,104 +104,71 @@
     }
    ]
   },
-  "roblox:cat-heist": {
-   "nama": "CAT HEIST",
-   "slug": "cat-heist",
-   "pemain": 13268,
+  "roblox:survive-dr-doom": {
+   "nama": "Survive Dr Doom",
+   "slug": "survive-dr-doom",
+   "pemain": 3175,
    "jenis": "baru",
-   "sejak": "2026-12-31T02:38:54.279Z",
+   "sejak": "2026-12-31T03:37:31.498Z",
    "kode": [
     {
-     "code": "10KCCU",
-     "reward": "a total of 500 CANS and 6 LIVES (10KCCU + 1MVISITS)",
-     "endsAt": "2027-01-07T23:59:59Z",
+     "code": "19KLIKES",
+     "reward": "3 Lucky Spins",
      "baru": true,
      "resmi": true,
-     "s": "ac34a279fa",
+     "s": "864ee9523b",
      "bukti": {
       "sumber": [],
       "resmi": [
        {
-        "asal": "CAT HEIST (grup Roblox) (dimasukkan manual)",
-        "waktu": "2026-12-30T20:55:41Z",
-        "url": "https://www.roblox.com/communities/35048455/x#!/announcements/56b1d150-a26e-40ac-9555-ac06e524a93b",
-        "teks": "NEW CODES\n10KCCU\n1MVISITS\nThat's a total of 500 CANS and 6 LIVES!\nThe new codes will remain valid until January 7 (UTC)"
+        "asal": "Survive Dr. Doom #codes",
+        "waktu": "2026-12-31T02:44:32.968Z",
+        "url": "https://discord.com/channels/1579728667465224235/1579749191628882000/1588025037288374403",
+        "teks": "<@&1579747315252592731> 🎉 We hit **19,000 likes**! New code: **`19KLIKES`** — 3 Lucky Spins\n🔑 ACTIVE CODES\n**`ODINBROTHERS`** — $5,000 Cash • 2 Lucky Spins • 10 Class Spins • 1 Daily Spin\n*ends <t:1798916400:R>*\n\n**`UPDATE6-15MIN`** — $5,000 Cash • 3 Lucky Spins • 15 Class Spins • 2 Daily Spins\n*stay 15 min in one server, ends <t…"
        }
       ]
      }
     },
     {
-     "code": "1MVISITS",
-     "reward": "a total of 500 CANS and 6 LIVES (10KCCU + 1MVISITS)",
-     "endsAt": "2027-01-07T23:59:59Z",
+     "code": "18KLIKES",
+     "reward": "3 Lucky Spins",
      "baru": true,
      "resmi": true,
-     "s": "2d0b52cc5a",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "CAT HEIST (grup Roblox) (dimasukkan manual)",
-        "waktu": "2026-12-30T20:55:41Z",
-        "url": "https://www.roblox.com/communities/35048455/x#!/announcements/56b1d150-a26e-40ac-9555-ac06e524a93b",
-        "teks": "NEW CODES\n10KCCU\n1MVISITS\nThat's a total of 500 CANS and 6 LIVES!\nThe new codes will remain valid until January 7 (UTC)"
-       }
-      ]
-     }
+     "s": "bb49c9f974",
+     "putusan": "ok"
     },
     {
-     "code": "CHRISTMASCANS",
-     "reward": null,
-     "endsAt": "2026-12-31T23:59:59Z",
+     "code": "ODINBROTHERS",
+     "reward": "$5,000 Cash + 2 Lucky Spins + 10 Class Spins + 1 Daily Spin",
+     "endsAt": "2027-01-02T19:00:00.000Z",
      "resmi": true,
-     "s": "56e1d4956c",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "CAT HEIST (grup Roblox) (dimasukkan manual)",
-        "waktu": "2026-12-25T03:00:52Z",
-        "url": "https://www.roblox.com/communities/35048455/x#!/announcements/4762b356-0741-4bfa-9ed5-6a0af850b80b",
-        "teks": "CHRISTMAS CODE DROP\n\"CHRISTMASCANS\"\n\"XMASLIVE\"\nYou can redeem these codes by going to Settings → Redeem in the game!"
-       }
-      ]
-     }
+     "s": "ccd3b56193",
+     "putusan": "ok"
     },
     {
-     "code": "XMASLIVE",
-     "reward": null,
-     "endsAt": "2026-12-31T23:59:59Z",
+     "code": "UPDATE6-15MIN",
+     "reward": "$5,000 Cash + 3 Lucky Spins + 15 Class Spins + 2 Daily Spins",
+     "endsAt": "2027-01-02T19:00:00.000Z",
      "resmi": true,
-     "s": "6ce652b0a1",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "CAT HEIST (grup Roblox) (dimasukkan manual)",
-        "waktu": "2026-12-25T03:00:52Z",
-        "url": "https://www.roblox.com/communities/35048455/x#!/announcements/4762b356-0741-4bfa-9ed5-6a0af850b80b",
-        "teks": "CHRISTMAS CODE DROP\n\"CHRISTMASCANS\"\n\"XMASLIVE\"\nYou can redeem these codes by going to Settings → Redeem in the game!"
-       }
-      ]
-     }
+     "s": "71b8926dc9",
+     "putusan": "ok"
     }
    ],
    "titip": [
     {
-     "code": "10KCCU",
-     "reward": "a total of 500 CANS and 6 LIVES (10KCCU + 1MVISITS)",
-     "sejak": "2026-12-30T20:55:41.000Z",
-     "endsAt": "2027-01-07T23:59:59Z",
+     "code": "18KLIKES",
+     "reward": "3 Lucky Spins",
+     "denSejak": "2026-12-30T09:00:33.856Z",
+     "firstSeenAt": "2026-12-30T09:01:43.905Z",
      "resmi": true,
-     "date": "2026-12-30T20:55:41.000Z"
+     "date": "2026-12-30T05:39:08.922Z"
     },
     {
-     "code": "1MVISITS",
-     "reward": "a total of 500 CANS and 6 LIVES (10KCCU + 1MVISITS)",
-     "sejak": "2026-12-30T20:55:41.000Z",
-     "endsAt": "2027-01-07T23:59:59Z",
+     "code": "19KLIKES",
+     "reward": "3 Lucky Spins",
+     "sejak": "2026-12-31T02:44:32.968Z",
      "resmi": true,
-     "date": "2026-12-30T20:55:41.000Z"
+     "date": "2026-12-31T02:44:32.968Z"
     }
    ]
   }

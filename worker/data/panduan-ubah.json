@@ -1809,6 +1809,32 @@
    "pada": "2026-12-31T02:07:19.808Z",
    "sebab": "ditulis",
    "diputus": "2026-12-31T02:38:52.819Z"
+  },
+  {
+   "id": "d33dcabc9d",
+   "kunci": [
+    "lain",
+    "When does the next like code arrive?"
+   ],
+   "bagian": "When does the next like code arrive?",
+   "jenis": "berubah",
+   "lama": {
+    "id": "Developer mengeluarkan kode baru tiap target like tercapai, dan target berikutnya sesudah 18KLIKES adalah 19.000 like. Papan kode resminya menulis batas tiap kode: 17KLIKES berakhir di 19.000 like dan 18KLIKES di 20.000 like. Kami membaca jumlah like-nya tiap jam dan mengarsipkan kode yang sudah lewat batas.",
+    "en": "The developer releases a new code at every like goal, and the next goal after 18KLIKES is 19,000 likes. The official code board lists when each one ends: 17KLIKES at 19,000 likes and 18KLIKES at 20,000 likes. We read the like count every hour and archive codes that are past their limit."
+   },
+   "kutipan": "20,000 likes unlocks a new code.",
+   "alasan": "Kode 19KLIKES sudah keluar, jadi target berikutnya 20.000 like dan batas kodenya bergeser (18KLIKES 20.000, 19KLIKES 21.000).",
+   "baru": {
+    "id": "Developer mengeluarkan kode baru tiap target like tercapai, dan target berikutnya sesudah 19KLIKES adalah 20.000 like. Papan kode resminya menulis batas tiap kode: 18KLIKES berakhir di 20.000 like dan 19KLIKES di 21.000 like. Kami membaca jumlah like-nya tiap jam dan mengarsipkan kode yang sudah lewat batas.",
+    "en": "The developer releases a new code at every like goal, and the next goal after 19KLIKES is 20,000 likes. The official code board lists when each one ends: 18KLIKES at 20,000 likes and 19KLIKES at 21,000 likes. We read the like count every hour and archive codes that are past their limit."
+   },
+   "game": "survive-dr-doom",
+   "pesan": "1588033078008348733",
+   "waktu": "2026-12-31T02:44:32.968Z",
+   "url": "https://discord.com/channels/1579728667465224235/1579749191628882000/1588025037288374403",
+   "status": "menunggu",
+   "kurang": "bukan perubahan angka di satu baris tabel",
+   "pada": "2026-12-31T03:37:10.442Z"
   }
  ],
  "dibaca": {
@@ -2819,6 +2845,19 @@
   "1588023998632038511": "d5e6c08bf864",
   "1588024025618055340": "4197327ca183",
   "1588024133869113477": "da88084c0f95",
-  "1588023591293947936": "36d6bde1a360"
+  "1588023591293947936": "36d6bde1a360",
+  "1588032990863433910": "67a8d1ef326e",
+  "1588032954884558910": "b1ea96b51977",
+  "1588033152738398269": "1ab0add8ef62",
+  "1588029841280868536": "2a08a2616f57",
+  "1588032477103136830": "37f4713b5102",
+  "1588034375742922823": "fbbe292ebc14",
+  "1588033078008348733": "243c8cbf8d77",
+  "1588034045185626135": "9b557cf659e3",
+  "1588034078488141865": "8b9012a786cf",
+  "1588034110650323050": "1983a11f4956",
+  "1588033717694111868": "32e1395fbcba",
+  "1588033521388363848": "551bd518869e",
+  "1588033589637816622": "bf87c8d24bf7"
  }
 }
