@@ -1,8 +1,7 @@
 {
  "date": "2026-12-31",
- "todayCount": 46,
+ "todayCount": 47,
  "posted": {
-  "anime-astral-simulator:UPDATE10FIXES": true,
   "anime-astral-simulator:UPD10PATCH": true,
   "anime-astral-simulator:MINI10.5": true,
   "anime-astral-simulator:AUTOENTERGAMEMODE": true,
@@ -4001,9 +4000,18 @@
   "throw-food-for-baddies:plsegg": true,
   "animeadventures:NIGHTMAREARENA": true,
   "animeadventures:SORRY4SHUTDOWN": true,
-  "animeadventures:DUNGEONREWORK": true
+  "animeadventures:DUNGEONREWORK": true,
+  "promo:SPIDERCOLA": true
  },
  "log": [
+  {
+   "at": "2026-12-31T18:14:31.246Z",
+   "game": "roblox-promo",
+   "name": "Roblox Promo Codes",
+   "videoId": "qD7HUz3Y2r8",
+   "title": "Roblox Promo Codes (January 2027) 🎁 All Active Codes — Updated January 1, 2027 | KodeGG",
+   "mode": "upload"
+  },
   {
    "at": "2026-12-31T15:14:09.686Z",
    "game": "anime-expeditions",
@@ -6398,17 +6406,9 @@
    "videoId": "5FYYGoGaHks",
    "title": "Ultimate Tower Defense Codes (December 2026) 🎁 Kode Terbaru Update 27 Desember 2026 — KodeGG",
    "mode": "upload"
-  },
-  {
-   "at": "2026-12-27T08:48:50.848Z",
-   "game": "anime-final-quest",
-   "name": "Anime Final Quest",
-   "videoId": "2T9KlLOatZQ",
-   "title": "Anime Final Quest Codes (December 2026) 🎁 Kode Terbaru Update 27 Desember 2026 — KodeGG",
-   "mode": "upload"
   }
  ],
- "promoMonth": "2026-12",
+ "promoMonth": "2027-01",
  "plafon": {
   "nilai": 46,
   "pada": "2026-12-31",
