@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T19:18:11.713Z",
+ "updatedAt": "2026-12-31T19:21:54.989Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -14804,6 +14804,43 @@
   ],
   "toilet-tower-defense": [
    {
+    "id": "1588275128582799441",
+    "waktu": "2026-12-31T19:18:09.285Z",
+    "url": "https://discord.com/channels/1130182472924147854/1130183204666626128/1588275086245236878",
+    "jenis": "update",
+    "sampai": "2027-01-03",
+    "kode": [
+     "2027NewYear"
+    ],
+    "judul": {
+     "id": "New Year's Event",
+     "en": "New Year's Event"
+    },
+    "isi": {
+     "id": "New Years (2027) Crate dan Firework Crafting hadir, dan event berakhir Minggu 3 Januari pukul 11:59 PM EST.",
+     "en": "The New Years (2027) Crate and Firework Crafting are in, and the event ends Sunday 3 January at 11:59 PM EST."
+    },
+    "rincian": {
+     "id": [
+      "New Years (2027) Crate: Flintlock Cameraman (Rare) 89,9%, Mortar Speakerman (Mythic) 10%, Gunpowder Titan Cameraman (ULTIMATE) 0,1%",
+      "Gunpowder Titan Cameraman: Crit Rate sampai 25% peluang untuk memberi damage dobel",
+      "Admin Abuse: mulai pukul 11:30 PM EST, crate ini gratis tiap jam, dan saat tengah malam pemain mendapat 10 New Years crate serta admin crate",
+      "Firework Crafting: menangkan match untuk menemukan fireworks, mode yang lebih sulit memberi lebih banyak; kumpulkan 10 lalu craft di meja baru di spawn, di sebelah Summon Units, menjadi Detonator Titan TV Man (Godly)",
+      "2x Coins: berlaku sampai akhir akhir pekan",
+      "Perbaikan: unit dengan knockback tidak lagi kadang mendorong toilet ke base"
+     ],
+     "en": [
+      "New Years (2027) Crate: Flintlock Cameraman (Rare) 89.9%, Mortar Speakerman (Mythic) 10%, Gunpowder Titan Cameraman (ULTIMATE) 0.1%",
+      "Gunpowder Titan Cameraman: Crit Rate up to a 25% chance to deal double damage",
+      "Admin Abuse: starts at 11:30 PM EST, this crate is free every hour, and at midnight players get 10 New Years crates plus admin crates",
+      "Firework Crafting: win matches to find fireworks, harder modes give more; collect all 10 and craft them at the new table at spawn, next to Summon Units, into the Detonator Titan TV Man (Godly)",
+      "2x Coins: runs until the end of the weekend",
+      "Fixes: units with knockback no longer sometimes push toilets into your base"
+     ]
+    },
+    "besar": true
+   },
+   {
     "id": "1586445714525786135",
     "waktu": "2026-12-26T18:07:03.084Z",
     "url": "https://discord.com/channels/1130182472924147854/1130183204666626128/1586445253173583973",
@@ -18503,7 +18540,8 @@
   "1588270752297053159": "cb3647eca1de",
   "1588270689662723955": "8c3fbf24f533",
   "1588269921916166396": "3715181aa065",
-  "1588272397222543442": "882fb304b7d3"
+  "1588272397222543442": "882fb304b7d3",
+  "1588275128582799441": "6058437298ea"
  },
  "grupPada": [
   "2026-12-31T10:18:31.856Z",
