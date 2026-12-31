@@ -1,20 +1,23 @@
 // Catatan KodeGG untuk Ragdoll Soccer. Bahan: channel announcements, sub-announcements, update-log,
 // official-links & codes di Discord resminya (disalin pemilik situs 18 Des 2026), deskripsi resmi di
-// Roblox, dan data kode kita. Ditambah #codes dan #sub-announcements serta event Roblox-nya, 25 Des 2026, dan aturan baru Weekend League dari #sub-announcements, 28 Des 2026. Nama mode, item, dan angka verbatim. Tak ada yang diuji di dalam game.
+// Roblox, dan data kode kita. Ditambah #codes dan #sub-announcements serta event Roblox-nya, 25 Des 2026, dan aturan baru Weekend League dari #sub-announcements, 28 Des 2026. Update stadion klub dari feed Discord, 31 Des 2026 18.57 UTC. Nama mode, item, dan angka verbatim. Tak ada yang diuji di dalam game.
 export default {
   // Halaman /update/ dan /panduan/ (lib/halaman-game.mjs).
   halaman: {
     topik: { id: "Klub, Kiper & Weekend League", en: "Clubs, Goalkeeping & Weekend League" },
     update: {
-      id: "Update Ragdoll Soccer dari awal rilis sampai WINTER UPDATE: Ranked, klub, kiper, dan kodenya. Diringkas dari update log di Discord resminya.",
-      en: "Ragdoll Soccer updates from the early days to the WINTER UPDATE: Ranked, clubs, goalkeeping and codes. Summarised from the official Discord update log.",
+      id: "Update Ragdoll Soccer dari awal rilis sampai stadion klub: Ranked, klub, kiper, dan kodenya. Diringkas dari update log di Discord resminya.",
+      en: "Ragdoll Soccer updates from the early days to club stadiums: Ranked, clubs, goalkeeping and codes. Summarised from the official Discord update log.",
     },
     panduan: {
       id: "Semua mode, aturan klub, cara kerja kiper, setelan yang berguna, dan poin Ragdoll Weekend League.",
       en: "Every mode, club rules, how goalkeeping works, useful settings, and Ragdoll Weekend League points.",
     },
   },
-  diperbarui: "2026-12-28T03:22:00Z",
+  diperbarui: "2026-12-31T19:22:00Z",
+  revisi: [
+    { waktu: "2026-12-31T19:22:00Z", di: ["panduan"], id: "Dibetulkan: nilai yang sama di Weekend League sekarang ditentukan oleh goal differential, lalu siapa yang selesai lebih dulu. Ditambah: stadion klub, subs, ball cam, dan scorpion kick.", en: "Corrected: Weekend League ties are now decided by goal differential, then by who finished first. Added: club stadiums, subs, ball cam and the scorpion kick." },
+  ],
   ringkas: {
     id: "Ragdoll Soccer adalah game sepak bola berbasis fisika di Roblox dari Ragdoll Athletics. Ada quickplay 4v4, pertandingan 8v8 dengan wasit, kartu, offside, dan VAR, lalu Clubs dan Ranked. Kodenya memberi coins yang bisa dipakai sendiri atau disetor ke bank klub.",
     en: "Ragdoll Soccer is a physics-based soccer game on Roblox by Ragdoll Athletics. It has 4v4 quickplay, 8v8 matches with referees, cards, offsides and VAR, plus Clubs and Ranked. Its codes give coins that you can spend yourself or deposit into your club bank.",
@@ -37,7 +40,7 @@ export default {
   angka: [
     {
       judul: { id: "Mode permainan", en: "Game modes" },
-      ket: { id: "Dari deskripsi resmi gamenya dan update log sampai 18 Desember 2026.", en: "From the game's official description and the update log, up to 18 December 2026." },
+      ket: { id: "Dari deskripsi resmi gamenya dan update log sampai WINTER UPDATE.", en: "From the game's official description and the update log, up to the WINTER UPDATE." },
       baris: [
         { nama: "Quickplay 4v4", id: "Pertandingan cepat melawan siapa saja. Kalau jumlah pemain timpang, muncul tawaran pindah tim supaya seimbang.", en: "Quick matches against anyone. When the sides are uneven, a pop-up helps to balance the teams." },
         { nama: "Pro server 8v8", id: "Aturan lengkap: wasit, kartu kuning dan merah, offside, VAR, extra time, dan penalti. Lapangannya lebih besar, dan kotak penaltinya 25% lebih luas.", en: "Full rules: referees, yellow and red cards, offsides, VAR, extra time and penalty kicks. The field is bigger, with 25% larger penalty boxes." },
@@ -50,10 +53,12 @@ export default {
       judul: { id: "Ragdoll Weekend League", en: "Ragdoll Weekend League" },
       ket: { id: "Kompetisi klub tiap akhir pekan, mulai 26 Desember 2026.", en: "A club competition every weekend, starting on 26 December 2026." },
       baris: [
-        { nama: "Format", id: "Tiap klub main 15 pertandingan, atau berhenti begitu kalah. Klub yang menang 15-0 boleh lanjut. Sesudah liga pertama, batasnya 30 pertandingan per klub.", en: "Each club plays 15 matches, or stops as soon as it loses. A club that is 15-0 can keep playing. After the first league, the cap is 30 matches per club." },
+        { nama: "Format", id: "Tiap klub main 15 pertandingan, atau berhenti begitu kalah. Klub yang menang 15-0 boleh lanjut. Batasnya 30 pertandingan per klub.", en: "Each club plays 15 matches, or stops as soon as it loses. A club that is 15-0 can keep playing. The cap is 30 matches per club." },
         { nama: { id: "Poin", en: "Points" }, id: "Menang 3 poin, seri 1 poin, kalah -3 poin.", en: "3 points for a win, 1 for a draw, -3 for a loss." },
         { nama: { id: "Nilai dari 15 kemenangan", en: "Score for 15 wins" }, id: "45 poin. Klub yang lanjut sesudah 15-0 masih bisa menambah poin.", en: "45 points. A club that plays on after going 15-0 can still add to its score." },
-        { nama: { id: "Kalau nilainya sama", en: "Ties" }, id: "Urutannya ditentukan oleh point differential.", en: "Ties come down to point differential." },
+        { nama: { id: "Kalau nilainya sama", en: "Ties" }, id: "Urutannya ditentukan oleh goal differential. Kalau masih sama, ditentukan oleh klub yang lebih dulu menyelesaikan pertandingannya.", en: "Ties are decided by goal differential. If that is also tied, it is decided by who finished their matches first." },
+        { nama: "2x coins", id: "Aktif di setiap Weekend League, untuk pertandingan dan quest.", en: "Active during every Weekend League, for matches and quests." },
+        { nama: { id: "Reset record", en: "Record resets" }, id: "Record Weekend League tidak bisa lagi direset dengan membayar.", en: "You can no longer pay to reset your Weekend League record." },
         { nama: { id: "Hadiah 50 besar", en: "Top 50 prizes" }, id: "Coins untuk bank klub dan semua anggotanya.", en: "Coins for the club bank and every member." },
         { nama: { id: "Hadiah juara", en: "Champions' prizes" }, id: "Player card beranimasi, kit juara, dan emote eksklusif. Menurut event resminya, juara 1 juga mendapat 20.000 coins untuk bank klub dan 10.000 coins untuk tiap anggota.", en: "An animated player card, a champions kit, and an exclusive emote. The official event also lists 20,000 bank coins and 10,000 coins for every member for 1st place." },
       ],
@@ -66,6 +71,8 @@ export default {
         { nama: "Co-manager", id: "Paling banyak 2 orang. Mereka bisa memakai coins bank, mengubah kit, memulai pertandingan, serta mengundang dan mengeluarkan anggota.", en: "Up to 2. They can spend the banked coins, customize kits, start matches, and invite or remove members." },
         { nama: { id: "Bank klub", en: "Club bank" }, id: "Semua anggota bisa menyetor. Coins dari kode baru bisa disetor setelah bermain 30 menit.", en: "Every member can contribute. Coins from codes can only be deposited after 30 minutes of playtime." },
         { nama: { id: "Kit dan lambang", en: "Kit and crest" }, id: "Didesain pemilik klub dan otomatis dipakai semua anggota. Nomor punggung dipilih tiap pemain sendiri.", en: "Designed by the owner and applied to every member automatically. Each player picks their own shirt number." },
+        { nama: { id: "Stadion klub", en: "Club stadium" }, id: "Diubah memakai bank klub lewat tab customization di menu klub. Yang bisa diatur antara lain stands, billboards, signage, flags, serta pola dan warna lapangan.", en: "Customized with the club bank, in the customization tab of the club menu. Options include the stands, billboards, signage, flags, and the pitch pattern and color." },
+        { nama: { id: "Subs dan spectators", en: "Subs and spectators" }, id: "Paling banyak 3 orang di club match. Pemain bisa keluar sendiri lewat tombol SUB OFF di kanan atas, dan tiap sub otomatis masuk mode spectate.", en: "Up to 3 in club matches. Players can sub themselves off with the SUB OFF button in the top right corner, and each sub automatically enters spectate mode." },
         { nama: "Mercy rule", id: "Pertandingan selesai kalau selisihnya 15 gol.", en: "A match ends at a 15-goal difference." },
         { nama: { id: "Menyerah", en: "Conceding" }, id: "Boleh, kalau semua anggota tim yang bermain memilih setuju.", en: "Allowed, but the vote must be unanimous." },
         { nama: { id: "Lawan satu wilayah", en: "Region matchmaking" }, id: "Menyala dari awal. Pemilik klub bisa mematikannya di pengaturan klub.", en: "On by default. The club owner can turn it off in the club settings." },
@@ -73,15 +80,15 @@ export default {
     },
     {
       judul: { id: "Cara kerja kiper", en: "How goalkeeping works" },
-      ket: { id: "Kiper sudah diperkuat berkali-kali sejak November. Ini keadaannya sesudah update 18 Desember.", en: "Goalkeepers have been buffed several times since November. This is how they work after the 18 December update." },
+      ket: { id: "Kiper sudah diperkuat berkali-kali sejak November. Ini keadaannya sesudah update stadion klub.", en: "Goalkeepers have been buffed several times since November. This is how they work after the club stadium update." },
       baris: [
         { nama: { id: "Dive di HP", en: "Diving on mobile" }, id: "Satu tombol. Arah dan tingginya mengikuti gerakan thumbstick. Cara lama masih bisa dinyalakan di settings.", en: "One button. Direction and height follow your thumbstick. The old way can still be enabled in settings." },
         { nama: { id: "Bangun setelah dive", en: "Getting up" }, id: "Dive rendah membuatmu bangun lebih cepat daripada dive tinggi.", en: "Low dives get you back up quicker than high ones." },
-        { nama: { id: "Jangkauan", en: "Reach" }, id: "Jangkauan dive naik 20% pada 27 November.", en: "Dive reach grew by 20% on 27 November." },
+        { nama: { id: "Jangkauan", en: "Reach" }, id: "Jangkauan dive naik 20% di update Ranked Mode.", en: "Dive reach grew by 20% in the Ranked Mode update." },
         { nama: { id: "Lompatan", en: "Jumping" }, id: "Diperkuat pada 4 Desember, jadi crossing dan tembakan lebih konsisten tertangkap.", en: "Buffed on 4 December, so crosses and shots are caught more consistently." },
         { nama: { id: "Arah tembakan", en: "Reading shots" }, id: "Kiper melihat sekilas arah tembakan lawan sebelum bolanya datang.", en: "Keepers see a very brief preview of the attacker's shot." },
         { nama: { id: "Bola pantul", en: "Deflections" }, id: "Bola memantul lebih jauh dan lebih acak, jadi gol dari bola rebound berkurang.", en: "The ball deflects further and more randomly, which means fewer rebound goals." },
-        { nama: { id: "Rating", en: "Rating" }, id: "Saves dan clean sheet dihargai lebih tinggi.", en: "Saves and clean sheets count for more." },
+        { nama: { id: "Rating", en: "Rating" }, id: "Saves dan clean sheet dihargai lebih tinggi. Sejak update stadion klub, gol dari tembakan jauh menurunkan rating lebih banyak daripada gol lainnya.", en: "Saves and clean sheets count for more. Since the club stadium update, conceding from a long shot costs more rating than other goals." },
         { nama: "AI keeper", id: "Lebih baik menjaga tembakan jarak jauh sejak WINTER UPDATE.", en: "Covers long shots better since the WINTER UPDATE." },
       ],
     },
@@ -93,7 +100,9 @@ export default {
         { nama: { id: "Curve di HP", en: "Curve on mobile" }, id: "Mengikuti arah gerakanmu, bukan geseran jari. Cara lama ada di settings.", en: "Based on your movement instead of dragging your finger. The old way is in settings." },
         { nama: { id: "Batal menendang", en: "Cancelling a kick" }, id: "Di HP ada tombol CANCEL.", en: "Mobile players have a CANCEL button." },
         { nama: "Poke tackle", id: "Lebih mudah kena walaupun ping lawan tinggi.", en: "Lands more easily, even when the ping is high." },
-        { nama: { id: "Memblokir bola", en: "Blocking" }, id: "Hitbox badan diperkecil dua kali, pada 4 dan 18 Desember, jadi operan dan tembakan dari dekat lebih sering lolos.", en: "The body hitbox was reduced twice, on 4 and 18 December, so close passes and shots get through more often." },
+        { nama: { id: "Memblokir bola", en: "Blocking" }, id: "Hitbox badan diperkecil dua kali, di update 4 Desember dan WINTER UPDATE, jadi operan dan tembakan dari dekat lebih sering lolos.", en: "The body hitbox was reduced twice, in the 4 December update and the WINTER UPDATE, so close passes and shots get through more often." },
+        { nama: "Scorpion kick", id: "Berdiri di depan titik jatuhnya bola, lalu pakai kick untuk versi rendah atau lob untuk versi melambung. Bisa untuk operan dan tembakan. Latihannya ada di practice mode, di bagian Special Kicks. Kata developer, gerakan ini sangat situasional.", en: "Stand in front of where the ball is landing, then use kick for a low version or lob for a lofted one. It works for passing and shooting. There is a drill in practice mode under Special Kicks. The developer calls it very situational." },
+        { nama: { id: "Rating pemain lapangan", en: "Fielder rating" }, id: "Kehilangan bola sekarang jauh lebih sedikit mengurangi rating.", en: "Giving the ball away now costs much less rating." },
         { nama: { id: "Adu penalti", en: "Penalty shootouts" }, id: "Kamu harus berlari ke arah bola dulu, tidak bisa menendang sambil diam.", en: "You have to run up to the ball and can't shoot from a standstill." },
       ],
     },
@@ -103,13 +112,14 @@ export default {
       baris: [
         { nama: { id: "Kapasitas", en: "Capacity" }, id: "26 orang, cukup untuk 11v11 dan 4 penonton.", en: "26 players, enough for 11v11 with 4 spectators." },
         { nama: { id: "Aturan", en: "Rules" }, id: "Beberapa aturan pertandingan bisa dinyalakan atau dimatikan lewat command.", en: "Several match rules can be toggled with commands." },
-        { nama: { id: "Menonton", en: "Spectating" }, id: "Ada mode spectate sejak 20 November.", en: "A spectate mode has been available since 20 November." },
+        { nama: { id: "Menonton", en: "Spectating" }, id: "Ada mode spectate sejak update Club divisions.", en: "A spectate mode has been available since the Club divisions update." },
       ],
     },
     {
       judul: { id: "Setelan yang berguna", en: "Useful settings" },
       ket: { id: "Semuanya ada di dalam game.", en: "All of these are in the game." },
       baris: [
+        { nama: "Ball cam", id: "Tekan B di keyboard, left DPad di console, atau tombol di kiri atas di HP. Tombolnya bisa diganti.", en: "Press B on keyboard, left DPad on console, or the button in the top left on mobile. You can change the bind." },
         { nama: "Low performance mode", id: "Nyalakan di Settings kalau HP-mu lambat.", en: "Turn it on in Settings if your phone is slow." },
         { nama: "Server browser", id: "Pilih server dengan ping paling rendah.", en: "Pick the server with the lowest ping." },
         { nama: { id: "Cuaca", en: "Weather" }, id: "Lapangan bersalju selama event musim dingin, tapi bisa diganti di settings.", en: "The pitch is snowy during the winter event, but you can change it in settings." },
@@ -190,13 +200,13 @@ export default {
   lain: [
     {
       soal: "kode",
-      id: ["1.500 coins dari tiga kode", "GOAT7, WELCOMEBACK, dan LEAGUESOON masing-masing memberi 500 coins. Kalau mau dipakai untuk kit klub, main dulu 30 menit sebelum menyetornya ke bank klub."],
-      en: ["1,500 coins from three codes", "GOAT7, WELCOMEBACK and LEAGUESOON give 500 coins each. To spend them on club kits, play for 30 minutes first, then deposit them into the club bank."],
+      id: ["2.000 coins dari empat kode", "GOAT7, WELCOMEBACK, LEAGUESOON, dan STADIUM masing-masing memberi 500 coins. Kalau mau dipakai untuk kit atau stadion klub, main dulu 30 menit sebelum menyetornya ke bank klub."],
+      en: ["2,000 coins from four codes", "GOAT7, WELCOMEBACK, LEAGUESOON and STADIUM give 500 coins each. To spend them on club kits or your stadium, play for 30 minutes first, then deposit them into the club bank."],
     },
     {
       soal: "update",
-      id: ["Biasanya update keluar Jumat", "Empat update besar terakhir, pada 20 dan 27 November serta 4 dan 18 Desember, keluar hari Jumat menurut jam UTC. Di Indonesia jatuhnya Jumat pagi sampai Sabtu dini hari."],
-      en: ["Updates usually land on a Friday", "The last four big updates, on 20 and 27 November and 4 and 18 December, all came out on a Friday in UTC."],
+      id: ["Biasanya update keluar Jumat", "Empat update besar dari Club divisions sampai WINTER UPDATE keluar hari Jumat menurut jam UTC. Di Indonesia jatuhnya Jumat pagi sampai Sabtu dini hari. Update stadion klub diumumkan Jumat, 1 Januari, pukul 01.57 WIB."],
+      en: ["Updates usually land on a Friday", "The four big updates from Club divisions to the WINTER UPDATE all came out on a Friday in UTC. The club stadium update was announced on Thursday, 31 December, at 18:57 UTC."],
     },
     {
       id: ["Cari teman untuk Ranked", "Discord resminya punya channel lf-teammates khusus untuk mencari teman satu tim Ranked."],
