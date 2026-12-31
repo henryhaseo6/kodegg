@@ -914,6 +914,10 @@ export const PENGUMUMAN_MANUAL = [
     teks: "โค้ด: SORRY แทนคำขอโทษ\nได้รับ\nตั๋วกระสุนฟรี 3 ใบ\nบัตรประกันตัว 10 ใบ\nมี 10,000 สิทธิ์\nใช้ได้คนละ 1 ครั้ง · หมดเขต 18 ธ.ค. ตี 5",
     kode: [{ code: "SORRY", reward: "3 free ammo tickets, 10 bail cards" }] },
   ...[
+    // Bot melewatkan hadiah dan masa berlaku 14 harinya ("14 วันนับจากเปิดโค้ด"). Jamnya sama dengan pesan di feed, supaya entri ini yang menang.
+    { waktu: "2026-12-31T17:11:36.734Z", id: "1588243240778207346", dariTeks: true,
+      teks: "Happy New Year! Code HNY2027 for the first 200,000 players!\n2 meal coupons, 2 drink coupons, 2 Sea ×2 cards and 2 Land ×2 cards (1h each), 5 auto-fishing tickets (2h each), 2-day rentals of a Lv.2 Hua Thong boat and an Angkot van, 5 Golden Sato seed packs and 5 bail cards.\nRedeem in-game • 14 days • Once per account",
+      kode: [{ code: "HNY2027", reward: "2 meal coupons, 2 drink coupons, 2 Sea ×2 cards and 2 Land ×2 cards (1h each), 5 auto-fishing tickets (2h each), 2-day rentals of a Lv.2 Hua Thong boat and an Angkot van, 5 Golden Sato seed packs and 5 bail cards", endsAt: "2027-01-14T17:11:36.734Z", batas: 200000 }] },
     // Bot melewatkan masa berlaku 14 harinya. Jamnya sama dengan pesan di feed, supaya entri ini yang menang.
     { waktu: "2026-12-28T07:14:49.136Z", id: "1587005889230020689", dariTeks: true,
       teks: "🐟 Salt Smash Event! Code `KAPONG` for the first 200,000 players!\n🎁 2 meal coupons, 2 drink coupons, 2 Sea ×2 cards, 2 Land ×2 cards and 18 auto-fishing tickets (1h each), a 1-day Lv.2 Hua Thong boat rental and 5 bail cards.\n⏳ Redeem in-game • 14 days • Once per account",
@@ -1557,6 +1561,8 @@ export const PENGUMUMAN_MANUAL = [
     { game: "decorate-a-cake", nama: "Decorate a Cake", event: "3647139256316592737", waktu: "2026-12-29T20:00:59Z", teks: "GOODBYE CHRISTMAS!\nCode RUDOLPH", kode: [{ code: "RUDOLPH" }] },
     // Teks Thai: "kode NEWYEARMUAY2027, dapat uang Baht gratis, bisa dipakai 29 Des – 3 Jan", waktu Thailand (UTC+7). Jamnya tak disebut: dianggap sampai akhir 3 Januari di sana.
     { game: "build-a-muay-thai-gym", nama: "Build a Muay Thai Gym", event: "4376836102525420085", waktu: "2026-12-29T08:15:17Z", berlaku: "2027-01-03T16:59:59Z", teks: "เตะส่งปีเก่า 31 ธ.ค. – 3 ม.ค. (เวลาไทย)\nโค้ด NEWYEARMUAY2027 รับเงินบาทฟรี ใช้ได้ 29 ธ.ค. – 3 ม.ค.", kode: [{ code: "NEWYEARMUAY2027", reward: "free Baht" }] },
+    // Dicocokkan dengan teks utuh event-nya 31 Des 2026: event-nya sampai 3 Jan 19:00 UTC. Hadiahnya cuma ditulis "free rewards", tanggal berakhir kodenya tak disebut.
+    { game: "ragdoll-prison", nama: "Ragdoll Prison", event: "2284907914951000643", waktu: "2026-12-31T17:50:14.978Z", teks: "Use code UPDATE32 in Settings for free rewards.", kode: [{ code: "UPDATE32" }] },
   ].map(({ nama, event, ...e }) => ({ platform: "roblox", server: `${nama} (event Roblox)`, url: `https://www.roblox.com/events/${event}`, dariTeks: true, ...e })),
   // Pengumuman resmi di grup Roblox developernya, dibaca 28 Des 2026 (src/grup-roblox.mjs). Tanggal berakhir kodenya tak disebut, kecuali yang diberi `berlaku`.
   ...[
@@ -1596,6 +1602,7 @@ export const PENGUMUMAN_MANUAL = [
     { game: "sail-and-sink-simulator", nama: "Sail and Sink Simulator", grup: "32500444", post: "8188869a-1276-4ffb-9eca-c2a45a762072", waktu: "2026-12-19T15:00:09Z", teks: "Redeem code FOURFUNNELS for 150 Anchors!", kode: [{ code: "FOURFUNNELS", reward: "150 Anchors" }] },
     // Tanpa batas waktu untuk kodenya: "Gone on January 3" di pengumuman yang sama cuma untuk Limited Slap-nya.
     { game: "phonk-slap", nama: "Phonk Slap", grup: "7081325", post: "aa1b5992-bc6d-4118-be33-43bffa8d1d9b", waktu: "2026-12-31T09:12:27.568Z", teks: "Code: TWELVECHIMES (10 Spins + 2 Lucky Spins)\nHappy New Year!", kode: [{ code: "TWELVECHIMES", reward: "10 Spins + 2 Lucky Spins" }] },
+    { game: "ishin", nama: "Ishin", grup: "125172787", post: "7113548c-5261-4498-9094-a78a8be5b593", waktu: "2026-12-31T16:52:19.969Z", teks: "HAPPY NEW YEAR\nCODE: NEWYEARS", kode: [{ code: "NEWYEARS" }] },
     // Den menulisnya "100million"; ejaan resminya huruf besar.
     { game: "sail-and-sink-simulator", nama: "Sail and Sink Simulator", grup: "32500444", post: "88a3cd99-2c04-4435-917a-e0e5231e119e", waktu: "2026-11-23T20:18:24Z", teks: "As a little thank you, I added a new code: 100MILLION\nFeel free to redeem it for a bonus reward!", kode: [{ code: "100MILLION" }] },
   ].map(({ nama, grup, post, ...e }) => ({ platform: "roblox", server: `${nama} (grup Roblox)`, url: `https://www.roblox.com/communities/${grup}/x#!/announcements/${post}`, dariTeks: true, ...e })),
