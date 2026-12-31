@@ -1,257 +1,6 @@
 {
  "v": 1,
  "game": {
-  "roblox:roll-for-cars": {
-   "nama": "Roll for Cars",
-   "slug": "roll-for-cars",
-   "pemain": 11651,
-   "jenis": "baru",
-   "sejak": "2026-12-31T16:08:05.823Z",
-   "kode": [
-    {
-     "code": "HESOYAM",
-     "reward": "Christmas Container",
-     "baru": true,
-     "s": "b8b758b408",
-     "putusan": "ok"
-    },
-    {
-     "code": "ROCKETMAN",
-     "reward": "Christmas Container",
-     "baru": true,
-     "s": "93bfcf822b",
-     "putusan": "ok"
-    },
-    {
-     "code": "250KMEMBERS",
-     "reward": "20 mins x3 cash boost",
-     "endsAt": "2027-01-01T17:30:00.000Z",
-     "baru": true,
-     "resmi": true,
-     "s": "845ecd0524",
-     "putusan": "ok"
-    },
-    {
-     "code": "REALCODEUPDATE291",
-     "reward": "1x Christmas Container",
-     "endsAt": "2027-01-01T17:30:00.000Z",
-     "baru": true,
-     "resmi": true,
-     "s": "7b0df3c6cd",
-     "putusan": "ok"
-    },
-    {
-     "code": "UPDATE291",
-     "reward": "20 min cash",
-     "endsAt": "2027-01-01T17:30:00.000Z",
-     "baru": true,
-     "resmi": true,
-     "s": "bbb8f4ba66",
-     "putusan": "ok"
-    },
-    {
-     "code": "22MVISITS",
-     "reward": "5X cash for 10 mins",
-     "endsAt": "2027-01-02T18:30:00.000Z",
-     "resmi": true,
-     "s": "82e75ca34e",
-     "putusan": "ok"
-    },
-    {
-     "code": "UPDATE2POINT7",
-     "reward": "2x cash 10 Mins",
-     "resmi": true,
-     "s": "04dfc00a2c",
-     "putusan": "ok"
-    }
-   ],
-   "titip": [
-    {
-     "game": "roll-for-cars",
-     "gameName": "Roll for Cars",
-     "source": "RoCodes.gg",
-     "sources": [
-      "RoCodes.gg"
-     ],
-     "sourceUrls": {
-      "RoCodes.gg": "https://rocodes.gg/codes/roll-for-cars"
-     },
-     "code": "250KMEMBERS",
-     "reward": "20 mins x3 cash boost",
-     "date": "2026-12-29T17:31:39.990Z",
-     "endsAt": "2027-01-01T17:30:00.000Z",
-     "verified": true,
-     "firstSeenAt": "2026-12-31T16:01:47.779Z",
-     "fetchedAt": "2026-12-31T16:01:47.779Z",
-     "resmi": true
-    },
-    {
-     "game": "roll-for-cars",
-     "gameName": "Roll for Cars",
-     "source": "RoCodes.gg",
-     "sources": [
-      "RoCodes.gg"
-     ],
-     "sourceUrls": {
-      "RoCodes.gg": "https://rocodes.gg/codes/roll-for-cars"
-     },
-     "code": "HESOYAM",
-     "reward": "Christmas Container",
-     "date": "2026-12-31T15:55:33.722Z",
-     "endsAt": null,
-     "verified": true,
-     "firstSeenAt": "2026-12-31T16:01:47.779Z",
-     "fetchedAt": "2026-12-31T16:01:47.779Z"
-    },
-    {
-     "game": "roll-for-cars",
-     "gameName": "Roll for Cars",
-     "source": "RoCodes.gg",
-     "sources": [
-      "RoCodes.gg"
-     ],
-     "sourceUrls": {
-      "RoCodes.gg": "https://rocodes.gg/codes/roll-for-cars"
-     },
-     "code": "REALCODEUPDATE291",
-     "reward": "1x Christmas Container",
-     "date": "2026-12-29T17:31:39.990Z",
-     "endsAt": "2027-01-01T17:30:00.000Z",
-     "verified": true,
-     "firstSeenAt": "2026-12-31T16:01:47.779Z",
-     "fetchedAt": "2026-12-31T16:01:47.779Z",
-     "resmi": true
-    },
-    {
-     "game": "roll-for-cars",
-     "gameName": "Roll for Cars",
-     "source": "RoCodes.gg",
-     "sources": [
-      "RoCodes.gg"
-     ],
-     "sourceUrls": {
-      "RoCodes.gg": "https://rocodes.gg/codes/roll-for-cars"
-     },
-     "code": "ROCKETMAN",
-     "reward": "Christmas Container",
-     "date": "2026-12-31T15:55:32.702Z",
-     "endsAt": null,
-     "verified": true,
-     "firstSeenAt": "2026-12-31T16:01:47.779Z",
-     "fetchedAt": "2026-12-31T16:01:47.779Z"
-    },
-    {
-     "game": "roll-for-cars",
-     "gameName": "Roll for Cars",
-     "source": "RoCodes.gg",
-     "sources": [
-      "RoCodes.gg"
-     ],
-     "sourceUrls": {
-      "RoCodes.gg": "https://rocodes.gg/codes/roll-for-cars"
-     },
-     "code": "UPDATE291",
-     "reward": "20 min cash",
-     "date": "2026-12-29T17:31:39.990Z",
-     "endsAt": "2027-01-01T17:30:00.000Z",
-     "verified": true,
-     "firstSeenAt": "2026-12-31T16:01:47.779Z",
-     "fetchedAt": "2026-12-31T16:01:47.779Z",
-     "resmi": true
-    }
-   ]
-  },
-  "roblox:ascendia-online": {
-   "nama": "Ascendia Online",
-   "slug": "ascendia-online",
-   "pemain": 10177,
-   "jenis": "baru",
-   "sejak": "2026-12-31T14:07:37.096Z",
-   "kode": [
-    {
-     "code": "NEWYEARS",
-     "reward": "3x droprates 1 hour + 3x marks 1 hour + 3x xpboost 1 hour",
-     "endsAt": "2027-01-03T13:55:40Z",
-     "baru": true,
-     "resmi": true,
-     "s": "a8619eb9d4",
-     "putusan": "ok"
-    },
-    {
-     "code": "LASTXMASRESTART",
-     "reward": "10 Race Spins, 10 Lineage Spins, 5 Blessing Spins, 3x Drops for 1 Hour",
-     "resmi": true,
-     "s": "edf9177695",
-     "putusan": "ok"
-    },
-    {
-     "code": "ZEUSXMAS",
-     "reward": "5 Race Spins, 5 Lineage Spins, 3 Blessing Spins",
-     "resmi": true,
-     "s": "4ba7dd51d2",
-     "putusan": "ok"
-    },
-    {
-     "code": "ZeusFix",
-     "reward": "10 Race Spins, 10 Lineage Spins, 3 Blessing Spins, 3x Drops for 20 Minutes",
-     "resmi": true,
-     "s": "992e1e404a",
-     "putusan": "ok"
-    },
-    {
-     "code": "500CCU",
-     "reward": "10 Race, 10 Lineage & 3 Blessing Spins",
-     "resmi": true,
-     "s": "af1f7d98eb",
-     "putusan": "ok"
-    },
-    {
-     "code": "400CCU",
-     "reward": "5 Race Spins",
-     "resmi": true,
-     "s": "cabee809d7",
-     "putusan": "ok"
-    },
-    {
-     "code": "Wrath",
-     "reward": "3 Blessing Spins",
-     "resmi": true,
-     "s": "067257fd27",
-     "putusan": "ok"
-    },
-    {
-     "code": "FADE",
-     "reward": "3x Drop Rate (1 Hour)",
-     "resmi": true,
-     "s": "44c9d0b78f",
-     "putusan": "ok"
-    },
-    {
-     "code": "WhoDecidedThat",
-     "reward": "2 Blessing Spins",
-     "resmi": true,
-     "s": "bff7316782",
-     "putusan": "ok"
-    },
-    {
-     "code": "Sunshine",
-     "reward": "5 Race & 5 Lineage Spins",
-     "resmi": true,
-     "s": "e68de9e55d",
-     "putusan": "ok"
-    }
-   ],
-   "titip": [
-    {
-     "code": "NEWYEARS",
-     "reward": "3x droprates 1 hour + 3x marks 1 hour + 3x xpboost 1 hour",
-     "sejak": "2026-12-31T13:55:40.796Z",
-     "endsAt": "2027-01-03T13:55:40Z",
-     "resmi": true,
-     "date": "2026-12-31T13:55:40.796Z"
-    }
-   ]
-  },
   "roblox:anime-expeditions": {
    "nama": "Anime Expeditions",
    "slug": "anime-expeditions",
@@ -485,6 +234,53 @@
      "firstSeenAt": "2026-12-31T18:02:01.746Z",
      "lemah": true,
      "date": "2026-12-30T02:12:56.403Z"
+    }
+   ]
+  },
+  "roblox:supes": {
+   "nama": "SUPES",
+   "slug": "supes",
+   "pemain": 4117,
+   "jenis": "baru",
+   "sejak": "2026-12-31T22:07:25.100Z",
+   "kode": [
+    {
+     "code": "NEWYEAR2027",
+     "reward": null,
+     "baru": true,
+     "resmi": true,
+     "s": "bf8a4d012e",
+     "putusan": "ok"
+    },
+    {
+     "code": "XMAS",
+     "reward": "$20,000, 40 Gems, 3 Rokakaka, 3 Pure V samples, 3 Stabilizers, 6 V vials, 1 Lump of Coal",
+     "resmi": true,
+     "s": "dead0024ee",
+     "putusan": "ok"
+    },
+    {
+     "code": "7000LIKES",
+     "reward": "$25,000, 50 Gems, 3 Rokakaka, 4 Pure V samples, 4 Stabilizers, 8 V vials",
+     "resmi": true,
+     "s": "64bfaf5121",
+     "putusan": "ok"
+    },
+    {
+     "code": "2500LIKES",
+     "reward": "$15,000, 30 Gems, 2 Rokakaka, 2 Pure V samples, 2 Stabilizers, 4 V vials",
+     "resmi": true,
+     "s": "01b44e8820",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "code": "NEWYEAR2027",
+     "reward": "",
+     "firstSeenAt": "2026-12-31T22:01:44.865Z",
+     "resmi": true,
+     "date": "2026-12-31T22:01:44.865Z"
     }
    ]
   },
@@ -1581,58 +1377,277 @@
     }
    ]
   },
-  "roblox:supes": {
-   "nama": "SUPES",
-   "slug": "supes",
-   "pemain": 4117,
+  "roblox:anime-reborn": {
+   "nama": "Anime Reborn",
+   "slug": "anime-reborn",
+   "pemain": 6903,
    "jenis": "baru",
-   "sejak": "2026-12-31T22:07:25.100Z",
+   "sejak": "2026-12-31T23:07:02.859Z",
    "kode": [
     {
-     "code": "NEWYEAR2027",
+     "code": "ChristmasUpdate",
      "reward": null,
      "baru": true,
-     "resmi": true,
-     "s": "bf8a4d012e",
+     "s": "826da10ec9",
      "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "deskripsi game di Roblox",
-        "teks": "🎆 NEW CODES: NEWYEAR2027, 15KLIKES\nNew Code @ 25K LIKES (Previous: 15KLIKES)\n\nNEW UPDATE: Bomb Site & Storm powers, Vigil Express Train Heist, Raid Sub-Level 4, Prestige I-V, Gene Lab & Christmas Event!\n\nPowers are obtained by using Serum V\n\n<< WELCOME TO SUPES, This is a open world…"
-       }
-      ]
+      "sumber": [
+       "Roblox Den"
+      ],
+      "resmi": []
      }
     },
     {
-     "code": "XMAS",
-     "reward": "$20,000, 40 Gems, 3 Rokakaka, 3 Pure V samples, 3 Stabilizers, 6 V vials, 1 Lump of Coal",
-     "resmi": true,
-     "s": "dead0024ee",
+     "code": "SoulUpdate",
+     "reward": null,
+     "baru": true,
+     "s": "e8afa080d0",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "resmi": []
+     }
+    },
+    {
+     "code": "BeastTrials",
+     "reward": null,
+     "baru": true,
+     "s": "23fe0ac963",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "resmi": []
+     }
+    },
+    {
+     "code": "Update14.5!",
+     "reward": "50 Trait Rerolls",
+     "baru": true,
+     "s": "99e2e3f5f7",
      "putusan": "ok"
     },
     {
-     "code": "7000LIKES",
-     "reward": "$25,000, 50 Gems, 3 Rokakaka, 4 Pure V samples, 4 Stabilizers, 8 V vials",
-     "resmi": true,
-     "s": "64bfaf5121",
+     "code": "Update14!",
+     "reward": "50 Trait Rerolls, 10 Energy Crystals, 20 Orange Stars",
+     "baru": true,
+     "s": "53e62699d6",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "50 Trait Rerolls, 10 Energy Crystals, 20 Orange Stars",
+      "resmi": []
+     }
+    },
+    {
+     "code": "SoulUpdate!",
+     "reward": "50,000 Reaper Coins, 50 Trait rerolls",
+     "baru": true,
+     "s": "3d9851cbf8",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "50,000 Reaper Coins, 50 Trait rerolls",
+      "resmi": []
+     }
+    },
+    {
+     "code": "SorryDelay",
+     "reward": "100 Trait rerolls, 50,000 Snowflakes, 50 Prismatic Shards",
+     "baru": true,
+     "s": "b2d5460ac5",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "100 Trait rerolls, 50,000 Snowflakes, 50 Prismatic Shards",
+      "resmi": []
+     }
+    },
+    {
+     "code": "ChristmasUpdate!",
+     "reward": "100,000 Snowflakes, 50 Trait rerolls",
+     "baru": true,
+     "s": "31d0ffd70c",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "100,000 Snowflakes, 50 Trait rerolls",
+      "resmi": []
+     }
+    },
+    {
+     "code": "BeastTrials!",
+     "reward": "50 Trait Rerolls, 10 Energy Crystals, 20 Orange Stars",
+     "s": "7ea7063929",
      "putusan": "ok"
     },
     {
-     "code": "2500LIKES",
-     "reward": "$15,000, 30 Gems, 2 Rokakaka, 2 Pure V samples, 2 Stabilizers, 4 V vials",
-     "resmi": true,
-     "s": "01b44e8820",
+     "code": "Update 13.5!",
+     "reward": "50 Beast Packs & Rerolls",
+     "s": "43bf203732",
      "putusan": "ok"
     }
    ],
    "titip": [
     {
-     "code": "NEWYEAR2027",
+     "code": "Update14.5!",
+     "reward": "50 Trait Rerolls",
+     "date": "2026-12-31T15:53:56.827Z",
+     "firstSeenAt": "2026-12-31T10:13:02.946Z"
+    },
+    {
+     "code": "Update14!",
+     "reward": "50 Trait Rerolls, 10 Energy Crystals, 20 Orange Stars",
+     "date": "2026-12-31T15:53:54.957Z",
+     "denSejak": "2026-12-24T10:53:39.883Z",
+     "firstSeenAt": "2026-12-24T14:02:03.434Z"
+    },
+    {
+     "code": "SoulUpdate!",
+     "reward": "50,000 Reaper Coins, 50 Trait rerolls",
+     "date": "2026-12-31T15:53:39.305Z",
+     "denSejak": "2026-12-24T10:53:39.883Z",
+     "firstSeenAt": "2026-12-24T14:02:03.434Z"
+    },
+    {
+     "code": "SorryDelay",
+     "reward": "100 Trait rerolls, 50,000 Snowflakes, 50 Prismatic Shards",
+     "date": "2026-12-31T15:53:35.680Z",
+     "firstSeenAt": "2026-12-31T10:13:02.946Z"
+    },
+    {
+     "code": "ChristmasUpdate!",
+     "reward": "100,000 Snowflakes, 50 Trait rerolls",
+     "date": "2026-12-31T15:53:30.077Z",
+     "firstSeenAt": "2026-12-31T10:13:02.946Z"
+    },
+    {
+     "code": "ChristmasUpdate",
      "reward": "",
-     "firstSeenAt": "2026-12-31T22:01:44.865Z",
+     "denSejak": "2026-12-31T10:56:07.822Z",
+     "firstSeenAt": "2026-12-31T23:01:36.064Z",
+     "lemah": true,
+     "date": "2026-12-31T10:56:07.822Z"
+    },
+    {
+     "code": "SoulUpdate",
+     "reward": "",
+     "denSejak": "2026-12-31T10:56:07.822Z",
+     "firstSeenAt": "2026-12-31T23:01:36.064Z",
+     "lemah": true,
+     "date": "2026-12-31T10:56:07.822Z"
+    },
+    {
+     "code": "BeastTrials",
+     "reward": "",
+     "denSejak": "2026-12-31T10:56:07.822Z",
+     "firstSeenAt": "2026-12-31T23:01:36.064Z",
+     "lemah": true,
+     "date": "2026-12-31T10:56:07.822Z"
+    }
+   ]
+  },
+  "roblox:pixel-odyssey": {
+   "nama": "Pixel Odyssey",
+   "slug": "pixel-odyssey",
+   "pemain": 436,
+   "jenis": "baru",
+   "sejak": "2026-12-31T23:07:02.859Z",
+   "kode": [
+    {
+     "code": "HAPPYNEWYEARS!",
+     "reward": "10 free rerolls and 3 Second Winds",
+     "baru": true,
      "resmi": true,
-     "date": "2026-12-31T22:01:44.865Z"
+     "s": "335b3d6956",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "🎆 UPDATE 16: ACTS 51-100 ARE OUT!\nUse code \"HAPPYNEWYEARS!\" for 10 free rerolls and 3 Second Winds\n\nPixel Odyssey is a 2D turn-based roguelite RPG where your reflexes matter just as much as your strategy.\n\nTime your strikes, braceincoming attacks, and dodge at the last possible moment. A single mistake can cost you e…"
+       }
+      ]
+     }
+    },
+    {
+     "code": "SORRYFORDELAYS",
+     "reward": "Likely rewards: Mirror Of Becoming",
+     "s": "f78d918552",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "Likely rewards: Mirror Of Becoming",
+      "resmi": []
+     }
+    },
+    {
+     "code": "REBORNPHASE1",
+     "reward": "Likely rewards: 10 Soulbound Rerolls",
+     "s": "ff980f1c83",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "Likely rewards: 10 Soulbound Rerolls",
+      "resmi": []
+     }
+    },
+    {
+     "code": "TYSMFOR10KLIKES!",
+     "reward": "Likely rewards: 5 Soulbound Rerolls",
+     "s": "b699652f00",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "Likely rewards: 5 Soulbound Rerolls",
+      "resmi": []
+     }
+    },
+    {
+     "code": "THANKSFOR1MVISITS!",
+     "reward": "Likely rewards: 1 Wind",
+     "s": "0a1597bc8e",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "Likely rewards: 1 Wind",
+      "resmi": []
+     }
+    },
+    {
+     "code": "TYSMFOR25KLIKES!",
+     "reward": "Likely rewards: 5 Soulbound Rerolls",
+     "s": "f293a0f27f",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "Likely rewards: 5 Soulbound Rerolls",
+      "resmi": []
+     }
+    },
+    {
+     "code": "TYSMFOR5KLIKES!",
+     "reward": null,
+     "s": "1cf5077c3b",
+     "putusan": "tahan"
+    }
+   ],
+   "titip": [
+    {
+     "code": "HAPPYNEWYEARS!",
+     "reward": "10 free rerolls and 3 Second Winds",
+     "firstSeenAt": "2026-12-31T23:01:36.064Z",
+     "resmi": true,
+     "date": "2026-12-31T23:01:36.064Z"
     }
    ]
   }

@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T22:06:58.445Z",
+ "updatedAt": "2026-12-31T23:06:52.402Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -6916,6 +6916,20 @@
   ],
   "hyper-goal": [
    {
+    "id": "1588329819840888228",
+    "waktu": "2026-12-31T22:55:38.791Z",
+    "url": "https://www.roblox.com/events/156663068294775342",
+    "jenis": "update",
+    "judul": {
+     "id": "Season 2 Hyper Goal: ranked season baru",
+     "en": "Hyper Goal Season 2: a new ranked season"
+    },
+    "isi": {
+     "id": "Season 2 membawa item baru dan reset untuk ranked mode.",
+     "en": "Season 2 brings new items and a reset for the ranked modes."
+    }
+   },
+   {
     "id": "1586096403968284588",
     "waktu": "2026-12-25T19:00:50.952Z",
     "url": "https://www.roblox.com/events/2285824171967644304",
@@ -10725,6 +10739,20 @@
   ],
   "project-souls": [
    {
+    "id": "1588331103524606804",
+    "waktu": "2026-12-31T23:00:44.845Z",
+    "url": "https://www.roblox.com/events/4357381198224425560",
+    "jenis": "update",
+    "judul": {
+     "id": "New Year Update hadirkan TS!Underswap Sans/Papyrus",
+     "en": "New Year Update adds TS!Underswap Sans/Papyrus"
+    },
+    "isi": {
+     "id": "TS!Underswap Sans/Papyrus masuk dalam daftar isi update Tahun Baru untuk Project Soul's.",
+     "en": "TS!Underswap Sans/Papyrus is listed among the New Year additions for Project Soul's."
+    }
+   },
+   {
     "id": "1585039397446321119",
     "waktu": "2026-12-22T21:00:40.959Z",
     "url": "https://www.roblox.com/events/9167642079107613452",
@@ -12871,6 +12899,22 @@
   ],
   "sonic-speed-simulator": [
    {
+    "id": "1588330995281562400",
+    "waktu": "2026-12-31T23:00:19.038Z",
+    "url": "https://www.roblox.com/events/7778241689287787095",
+    "jenis": "event",
+    "sampai": "2027-01-04",
+    "selesai": "2027-01-04T17:00:19.038Z",
+    "judul": {
+     "id": "Midnight Countdown: kumpulkan hadiah skin New Years Shadow",
+     "en": "Midnight Countdown: earn the New Years Shadow skin"
+    },
+    "isi": {
+     "id": "Pecahkan firework balloons serta kumpulkan Chaos Orbs dan Rings untuk mendapatkan skin New Years Shadow. Selama event, kembang api muncul di atas Green Hill setiap jam.",
+     "en": "Pop firework balloons and collect Chaos Orbs and Rings to earn the New Years Shadow skin. During the event, fireworks appear over Green Hill each hour."
+    }
+   },
+   {
     "id": "1585341232162224436",
     "waktu": "2026-12-23T17:00:03.963Z",
     "url": "https://www.roblox.com/communities/13632331/x#!/announcements/623c5fea-f421-4f4a-aead-726a19694f60",
@@ -14710,6 +14754,21 @@
    }
   ],
   "tiny-snipers": [
+   {
+    "id": "1588225234967626083",
+    "waktu": "2026-12-31T16:00:03.814Z",
+    "url": "https://www.roblox.com/events/2233807843614655244",
+    "jenis": "update",
+    "sampai": "2027-01-04",
+    "judul": {
+     "id": "Map The Corner Shop dan hadiah gratis New Year",
+     "en": "The Corner Shop map and free New Year rewards"
+    },
+    "isi": {
+     "id": "Ada 2027 banner dan Fireworks kill effect gratis, serta Foxfire skins. Bonus 2X pass XP berlaku sampai 4 Januari.",
+     "en": "There is a free 2027 banner and Fireworks kill effect, plus Foxfire skins. The 2X pass XP bonus lasts until 4 January."
+    }
+   },
    {
     "id": "1586051080063373662",
     "waktu": "2026-12-25T16:00:44.891Z",
@@ -18825,7 +18884,13 @@
   "1588311497732259973": "ea2f98d5f853",
   "1588266867201360713": "3c50b9f745a9",
   "1588315823914468073": "6438b8f8d533",
-  "1588315994303691756": "65adbe50ccaf"
+  "1588315994303691756": "65adbe50ccaf",
+  "1588331405224669929": "90eb507cffe7",
+  "1588331127709102801": "81b75b558459",
+  "1588330995281562400": "746ee862c46e",
+  "1588225234967626083": "d3b6c24e8816",
+  "1588329819840888228": "55bdd3b1a7e0",
+  "1588331103524606804": "1f6fcba14f3b"
  },
  "grupPada": [
   "2026-12-31T10:18:31.856Z",

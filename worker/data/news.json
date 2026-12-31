@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-31T22:01:43.836Z",
+  "updatedAt": "2026-12-31T23:01:29.975Z",
   "counts": {
-    "active": 104,
+    "active": 103,
     "archived": 200
   },
   "articles": [
@@ -1652,7 +1652,9 @@
       "url": "https://www.hoyolab.com/article/47628017",
       "source": "HoYoLAB",
       "publishedAt": "2026-12-02T00:21:46.000Z"
-    },
+    }
+  ],
+  "archive": [
     {
       "game": "zzz",
       "gameName": "Zenless Zone Zero",
@@ -1667,10 +1669,9 @@
       "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/01/0/5060f1b942be55814769dd3373f4bab2_7666577259089913543.jpeg",
       "url": "https://www.hoyolab.com/article/47627486",
       "source": "HoYoLAB",
-      "publishedAt": "2026-12-01T23:00:05.000Z"
-    }
-  ],
-  "archive": [
+      "publishedAt": "2026-12-01T23:00:05.000Z",
+      "archivedAt": "2026-12-31T23:01:29.975Z"
+    },
     {
       "game": "zzz",
       "gameName": "Zenless Zone Zero",
@@ -5053,23 +5054,6 @@
       "source": "HoYoLAB",
       "publishedAt": "2026-07-14T23:00:05.000Z",
       "archivedAt": "2026-08-13T23:03:51.670Z"
-    },
-    {
-      "game": "hsr",
-      "gameName": "Honkai: Star Rail",
-      "title": {
-        "en": "Version 4.4 Event Warp: Phase I",
-        "id": "Event Warp Versi 4.4 (Tahap I)"
-      },
-      "excerpt": {
-        "en": "Hello, Trailblazers! ▌\"Ad Astra Nova\" and \"Brilliant Fixation: A Star That Lights the Night\" Event Warps ● During the \"Ad Astra Nova\" Character Event Warp, the drop rates of the li",
-        "id": "Halo, Trailblazer! ▌Event Warp \"Fajar Perintisan Bintang\" dan \"Fiksasi Brilian: A Star That Lights the Night\" ● Selama event Warp Karakter \"Fajar Perintisan Bintang\" berlangsung, p"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/07/13/bb2f4587858937d2d5ce45d7baa6d2b9_4514235875515648757.png",
-      "url": "https://www.hoyolab.com/article/45842578",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-07-14T03:00:08.000Z",
-      "archivedAt": "2026-08-13T03:03:29.553Z"
     }
   ]
 }

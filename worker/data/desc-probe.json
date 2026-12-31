@@ -5480,7 +5480,7 @@
   "incoming": {
    "tulis": "incoming",
    "pertama": 1785997647571,
-   "terakhir": "2026-12-24",
+   "terakhir": "2026-12-31",
    "awal": true
   },
   "august": {
@@ -39944,7 +39944,7 @@
   "mission": {
    "tulis": "mission",
    "pertama": 1785997647571,
-   "terakhir": "2026-12-24",
+   "terakhir": "2026-12-31",
    "awal": true
   },
   "objectives": {
@@ -47348,7 +47348,7 @@
   "mission": {
    "tulis": "mission",
    "pertama": 1785997647571,
-   "terakhir": "2026-12-24",
+   "terakhir": "2026-12-31",
    "awal": true
   },
   "middle": {
@@ -58100,7 +58100,7 @@
   "redesign": {
    "tulis": "Redesign",
    "pertama": 1787346511949,
-   "terakhir": "2026-12-24"
+   "terakhir": "2026-12-31"
   },
   "lush": {
    "tulis": "Lush",
@@ -58375,6 +58375,21 @@
   "aesthyrion": {
    "tulis": "Aesthyrion",
    "pertama": 1798146662754,
+   "terakhir": "2026-12-31"
+  },
+  "adharcaiin": {
+   "tulis": "Adharcaiin",
+   "pertama": 1798758363117,
+   "terakhir": "2026-12-31"
+  },
+  "ozison": {
+   "tulis": "Ozison",
+   "pertama": 1798758363117,
+   "terakhir": "2026-12-31"
+  },
+  "voloria": {
+   "tulis": "Voloria",
+   "pertama": 1798758363117,
    "terakhir": "2026-12-31"
   }
  },
@@ -77326,7 +77341,7 @@
   "incoming": {
    "tulis": "incoming",
    "pertama": 1787969019100,
-   "terakhir": "2026-12-24"
+   "terakhir": "2026-12-31"
   },
   "luffy": {
    "tulis": "Luffy",
@@ -92533,7 +92548,7 @@
   "incoming": {
    "tulis": "incoming",
    "pertama": 1792724723338,
-   "terakhir": "2026-12-24"
+   "terakhir": "2026-12-31"
   },
   "weirder": {
    "tulis": "weirder",
@@ -93878,7 +93893,7 @@
   "mission": {
    "tulis": "mission",
    "pertama": 1793019873323,
-   "terakhir": "2026-12-24"
+   "terakhir": "2026-12-31"
   },
   "5mvisits": {
    "tulis": "5MVISITS",
@@ -114149,6 +114164,26 @@
   "wouldn": {
    "tulis": "wouldn",
    "pertama": 1798106830933,
+   "terakhir": "2026-12-31"
+  },
+  "happynewyears": {
+   "tulis": "HAPPYNEWYEARS",
+   "pertama": 1798758363117,
+   "terakhir": "2026-12-31"
+  },
+  "winds": {
+   "tulis": "Winds",
+   "pertama": 1798758363117,
+   "terakhir": "2026-12-31"
+  },
+  "braceincoming": {
+   "tulis": "braceincoming",
+   "pertama": 1798758363117,
+   "terakhir": "2026-12-31"
+  },
+  "wrath": {
+   "tulis": "Wrath",
+   "pertama": 1798758363117,
    "terakhir": "2026-12-31"
   }
  },

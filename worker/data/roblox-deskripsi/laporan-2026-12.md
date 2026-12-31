@@ -8848,3 +8848,39 @@ Kode:
 Ragu: 15KLIKES
 Catatan AI: 15KLIKES ada di daftar NEW CODES, tetapi juga ditulis sebagai (Previous: 15KLIKES), sehingga statusnya bertentangan. 25K LIKES adalah target like, bukan kode. Tidak ada hadiah yang disebut untuk kode.
 
+## 2026-12-31 23:06 UTC — API (claude-haiku-5-5)
+Dibaca 3 deskripsi · 1 kode · 1 kode baru · 1 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **HAPPYNEWYEARS!** · Pixel Odyssey — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### Pixel Odyssey · 436 pemain · [deskripsi](https://www.roblox.com/games/85497205535559/)
+Versi 2026-12-31 23:01 UTC · berubah +9/−15 baris
+  + `🎆 UPDATE 16: ACTS 51-100 ARE OUT!`
+  + `Use code "HAPPYNEWYEARS!" for 10 free rerolls and 3 Second Winds`
+  + `Time your strikes, braceincoming attacks, and dodge at the last possible moment. A single mistake can cost you everything.`
+  + `Venture into an unforgiving world alone or with up to three friends. Master your class, uncover hidden evolutions, and challenge the gods th`
+  + `> 13 distinct classes with Super and Ultra evolutions`
+  + `> 500+ enemies and 100+ bosses`
+  + `> 1000+ items and 60+ gear sets`
+  + `💻 | All Devices`
+  + `Inspired by Terraria, The Calamity Mod, Wrath of the Gods, and Pixel Lineage. If you enjoy our game, we highly recommend trying Terraria!`
+  − `Time your strikes, block incoming attacks, and dodge at the last possible moment. A single mistake can cost you an entire run.`
+  − `Venture into an unforgiving world alone or alongside up to three friends. Master your class, uncover hidden evolutions, and challenge the go`
+  − `> 14+ distinct classes with Super and Ultra evolutions`
+  − `> 50 Acts, 260+ enemies, and 50+ bosses`
+  − `> 700+ items and 60+ gear sets`
+  − `> 1,589 stars across Constellation and Umbra`
+  − `> 15+ races and 50+ pets`
+  − `> The Godspire, an endless tower of escalating difficulty`
+  − `> Guilds, duels, and trading`
+  − `Solo & Co-op | PC & Mobile`
+  − `CODES`
+  − `TYSMFOR10KLIKES! — 5 rerolls`
+Kode:
+- BARU · **HAPPYNEWYEARS!** — hadiah: 10 free rerolls and 3 Second Winds — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+Ragu: HAPPYNEWYEARS
+Catatan AI: Kode disalin dengan tanda seru karena menempel langsung di dalam kutipan pada tempat kode diumumkan; versi tanpa tanda seru dicatat di ragu.
+
+**Tanpa kode & tanpa catatan (2):** Creatures of Sonaria (berubah +4/−4 baris) · Sonic Speed Simulator (berubah +1/−0 baris)
+
