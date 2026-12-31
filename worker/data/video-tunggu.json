@@ -1,29 +1,44 @@
 {
  "v": 1,
  "game": {
-  "roblox:ragdoll-prison": {
-   "nama": "Ragdoll Prison",
-   "slug": "ragdoll-prison",
-   "pemain": 25661,
+  "roblox:driving-empire": {
+   "nama": "Driving Empire",
+   "slug": "driving-empire",
+   "pemain": 31208,
    "jenis": "baru",
-   "sejak": "2026-12-31T18:48:09.063Z",
+   "sejak": "2026-12-31T19:49:57.404Z",
    "kode": [
     {
-     "code": "UPDATE32",
-     "reward": null,
+     "code": "HAPPYNEWYEAR2027",
+     "reward": "2027 Driving Empire Firework Car",
      "baru": true,
      "resmi": true,
-     "s": "877d0146df",
+     "s": "84f1322b34",
+     "putusan": "ok"
+    },
+    {
+     "code": "SPOILER",
+     "reward": "SECRET DEV PLANE",
+     "resmi": true,
+     "s": "f9ccec013d",
+     "putusan": "ok"
+    },
+    {
+     "code": "RAMBO",
+     "reward": "50,000 Cash",
+     "resmi": true,
+     "s": "be257dbe7a",
      "putusan": "ok"
     }
    ],
    "titip": [
     {
-     "code": "UPDATE32",
-     "reward": "",
-     "sejak": "2026-12-31T17:50:14.978Z",
+     "code": "HAPPYNEWYEAR2027",
+     "reward": "2027 Driving Empire Firework Car",
+     "denSejak": "2026-12-31T03:25:59.805Z",
+     "firstSeenAt": "2026-12-31T20:01:42.318Z",
      "resmi": true,
-     "date": "2026-12-31T17:50:14.978Z"
+     "date": "2026-12-31T19:32:55.120Z"
     }
    ]
   },
@@ -649,6 +664,74 @@
      "verified": true,
      "firstSeenAt": "2026-12-31T16:01:47.779Z",
      "fetchedAt": "2026-12-31T16:01:47.779Z"
+    }
+   ]
+  },
+  "roblox:zombie-castle-defense": {
+   "nama": "Zombie Castle Defense",
+   "slug": "zombie-castle-defense",
+   "pemain": 2456,
+   "jenis": "baru",
+   "sejak": "2026-12-31T20:19:13.776Z",
+   "kode": [
+    {
+     "code": "NEWYEAR",
+     "reward": null,
+     "baru": true,
+     "resmi": true,
+     "s": "096a37da28",
+     "putusan": "ok"
+    },
+    {
+     "code": "HOLIDAYS",
+     "reward": null,
+     "resmi": true,
+     "s": "d130e91254",
+     "putusan": "ok"
+    },
+    {
+     "code": "DUNGEONS",
+     "reward": "5 Stat Tokens, 3 Removal Tokens & 500 Gold",
+     "resmi": true,
+     "s": "ccc7cf3c97",
+     "putusan": "ok"
+    },
+    {
+     "code": "OMEGA",
+     "reward": "5 Stat Tokens, 3 Removal Tokens & 500 Gold",
+     "resmi": true,
+     "s": "30b2bad37e",
+     "putusan": "ok"
+    },
+    {
+     "code": "THORNBLOOM",
+     "reward": "5 Stat Tokens, 3 Removal Tokens & 500 Gold",
+     "resmi": true,
+     "s": "e8921fe81e",
+     "putusan": "ok"
+    },
+    {
+     "code": "THANKYOU",
+     "reward": "3 Stat Tokens",
+     "resmi": true,
+     "s": "3f93bd904c",
+     "putusan": "ok"
+    },
+    {
+     "code": "FROSTFANG",
+     "reward": null,
+     "resmi": true,
+     "s": "1327e83b0f",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "code": "NEWYEAR",
+     "reward": "",
+     "sejak": "2026-12-31T20:00:52.626Z",
+     "resmi": true,
+     "date": "2026-12-31T20:00:52.626Z"
     }
    ]
   },
@@ -1461,7 +1544,7 @@
   "roblox:volleyballlegends": {
    "nama": "Volleyball Legends",
    "slug": "volleyball-legends",
-   "pemain": 177709,
+   "pemain": 146879,
    "jenis": "baru",
    "sejak": "2026-12-31T19:58:32.929Z",
    "kode": [
@@ -1484,62 +1567,12 @@
      }
     },
     {
-     "code": "STOP_GIVING_ME_COAL_MAN",
-     "reward": "100 Normal Style Spins",
-     "endsAt": "2026-12-31T20:30:00.000Z",
-     "baru": true,
-     "resmi": true,
-     "s": "d2e2f643ae",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "Volleyball Legends #codes",
-        "waktu": "2026-12-31T18:24:11.145Z",
-        "url": "https://discord.com/channels/1328110081136398427/1330373891402764338/1588261504501944390",
-        "teks": "# NEW TEMPORARY CODES\n\nNEW_YEAR_SLOT = 1 Style Slot (Must be level 15+ **ingame**, expires on <t:1798786800:f> <- already in your timezone)\nROLL_FASTER = 5 Lucky Style Spins (Expires <t:1798746900:R>)\nSTOP_GIVING_ME_COAL_MAN = 100 Normal Style Spins (Expires <t:1798749000:R>)\nYOU_BROKE_CLANS = 5 Lucky Style Spins (Expires <t:1798749000:R>)"
-       },
-       {
-        "asal": "Volleyball Legends #codes",
-        "waktu": "2026-12-31T18:21:21.851Z",
-        "url": "https://discord.com/channels/1328110081136398427/1330373891402764338/1588260794431439041",
-        "teks": "…NE_HUNDRED_SPINS = 100 Normal Style Spins (Expires <t:1798741800:R>)\nCOAL_MAN_OR_BUST = 5 Lucky Style Spins (Expires <t:1798744630:R>)\nSOLD_OUT_AGAIN = 5 Lucky Style Spins (Expires <t:1798746180:R>)\nROLL_FASTER = 5 Lucky Style Spins (Expires <t:1798746900:R>)\nSTOP_GIVING_ME_COAL_MAN = 100 Normal Style Spins (Expires <t:1798749000:R>)"
-       }
-      ]
-     }
-    },
-    {
-     "code": "YOU_BROKE_CLANS",
-     "reward": "5 Lucky Style Spins",
-     "endsAt": "2026-12-31T20:30:00.000Z",
-     "baru": true,
-     "resmi": true,
-     "s": "47c649cb3f",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "Volleyball Legends #codes",
-        "waktu": "2026-12-31T18:24:11.145Z",
-        "url": "https://discord.com/channels/1328110081136398427/1330373891402764338/1588261504501944390",
-        "teks": "…ODES\n\nNEW_YEAR_SLOT = 1 Style Slot (Must be level 15+ **ingame**, expires on <t:1798786800:f> <- already in your timezone)\nROLL_FASTER = 5 Lucky Style Spins (Expires <t:1798746900:R>)\nSTOP_GIVING_ME_COAL_MAN = 100 Normal Style Spins (Expires <t:1798749000:R>)\nYOU_BROKE_CLANS = 5 Lucky Style Spins (Expires <t:1798749000:R>)"
-       },
-       {
-        "asal": "Volleyball Legends #sub-announcements",
-        "waktu": "2026-12-31T18:23:15.223Z",
-        "url": "https://discord.com/channels/1328110081136398427/1358889836098093180/1588261269947940945",
-        "teks": "hey guys ranked is a bit messed up right now ... we had to restart servers .. but here's get ANOTHER code to say sorry! \n\n5 FREE LUCKY STYLE SPINS: \n```YOU_BROKE_CLANS```\n\nCode expires <t:1798749000:R>"
-       }
-      ]
-     }
-    },
-    {
      "code": "NEW_YEAR_SLOT",
      "reward": "1 Style Slot",
-     "endsAt": "2027-01-09T16:30:00.000Z",
+     "endsAt": "2027-01-01T07:00:00Z",
      "baru": true,
      "resmi": true,
-     "s": "84abfefc37",
+     "s": "ac7e6f5992",
      "bukti": {
       "sumber": [
        "RoCodes.gg",
@@ -1593,24 +1626,8 @@
      "date": "2026-12-31T16:30:10.610Z",
      "denSejak": "2026-12-31T16:54:15.602Z",
      "firstSeenAt": "2026-12-31T17:01:47.884Z",
-     "endsAt": "2027-01-09T16:30:00.000Z",
+     "endsAt": "2027-01-01T07:00:00Z",
      "resmi": true
-    },
-    {
-     "code": "STOP_GIVING_ME_COAL_MAN",
-     "reward": "100 Normal Style Spins",
-     "sejak": "2026-12-31T18:24:11.145Z",
-     "endsAt": "2026-12-31T20:30:00.000Z",
-     "resmi": true,
-     "date": "2026-12-31T18:24:11.145Z"
-    },
-    {
-     "code": "YOU_BROKE_CLANS",
-     "reward": "5 Lucky Style Spins",
-     "sejak": "2026-12-31T18:24:11.145Z",
-     "endsAt": "2026-12-31T20:30:00.000Z",
-     "resmi": true,
-     "date": "2026-12-31T18:24:11.145Z"
     },
     {
      "code": "DEMOCHI",
@@ -1621,120 +1638,10 @@
     }
    ]
   },
-  "roblox:toilet-tower-defense": {
-   "nama": "Toilet Tower Defense",
-   "slug": "toilet-tower-defense",
-   "pemain": 50920,
-   "jenis": "baru",
-   "sejak": "2026-12-31T19:28:46.119Z",
-   "kode": [
-    {
-     "code": "2027NewYear",
-     "reward": "an extra New Years crate",
-     "baru": true,
-     "resmi": true,
-     "s": "788b9380e7",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "Toilet Tower Defense #update-logs",
-        "waktu": "2026-12-31T19:18:09.285Z",
-        "url": "https://discord.com/channels/1130182472924147854/1130183204666626128/1588275086245236878",
-        "teks": "…'ll get TEN of these crates!!\n\n## 🧨 Firework Crafting\n- Win matches to find fireworks. Harder modes give more!\n- Get all 10 and craft them at the new table at spawn, next to Summon Units\n- They turn into the **Detonator Titan TV Man (Godly)**\n\n## 🎁 New Code\n2027NewYear - Use for an extra New Years crate!\n\n## 💰 2x Coins\n- Starting now on Thursday - until the end of the weekend!\n\n## 🔨 Bug Fixes\n- Fixed units with knockback sometimes pushing toilets into your base\n\nPlay now: <https://www.roblox.com/games/13775256536/>"
-       }
-      ]
-     }
-    },
-    {
-     "code": "REBALANCE",
-     "reward": "2x Luck Boost",
-     "resmi": true,
-     "s": "5647945029",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg",
-       "Roblox Den"
-      ],
-      "hadiahSumber": "2x Luck Boost",
-      "resmi": [
-       {
-        "asal": "Toilet Tower Defense #〔🔔〕update-logs (dimasukkan manual)",
-        "waktu": "2026-11-06T18:05:00Z",
-        "url": "https://discord.com/channels/1130182472924147854/1130183204666626128/1568325404836626443",
-        "teks": "Codes are back after being gone for about 3 years!\nUse code REBALANCE for a free 2x Luck boost."
-       }
-      ]
-     }
-    }
-   ],
-   "titip": [
-    {
-     "code": "2027NewYear",
-     "reward": "an extra New Years crate",
-     "sejak": "2026-12-31T19:18:09.285Z",
-     "resmi": true,
-     "date": "2026-12-31T19:18:09.285Z"
-    }
-   ]
-  },
-  "roblox:driving-empire": {
-   "nama": "Driving Empire",
-   "slug": "driving-empire",
-   "pemain": 31208,
-   "jenis": "baru",
-   "sejak": "2026-12-31T19:49:57.404Z",
-   "kode": [
-    {
-     "code": "HAPPYNEWYEAR2027",
-     "reward": "2027 Driving Empire Firework Car",
-     "baru": true,
-     "resmi": true,
-     "s": "84f1322b34",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "resmi": [
-       {
-        "asal": "Driving Empire Community #updates",
-        "waktu": "2026-12-31T19:32:55.120Z",
-        "url": "https://discord.com/channels/706613146156138557/763593853298671636/1588278801706520727",
-        "teks": "# NEW YEAR'S FIREWORKS CODE CAR - HAPPYNEWYEAR2027 🎆\n\nHey @everyone, we wanted to thank all of our players one last time before this year comes to an end. Whether it's already 2027 for you or you're still counting down the hours until midnight, we wish you all a **Happy New Year!** We hope this year brings y…"
-       }
-      ]
-     }
-    },
-    {
-     "code": "SPOILER",
-     "reward": "SECRET DEV PLANE",
-     "resmi": true,
-     "s": "f9ccec013d",
-     "putusan": "ok"
-    },
-    {
-     "code": "RAMBO",
-     "reward": "50,000 Cash",
-     "resmi": true,
-     "s": "be257dbe7a",
-     "putusan": "ok"
-    }
-   ],
-   "titip": [
-    {
-     "code": "HAPPYNEWYEAR2027",
-     "reward": "2027 Driving Empire Firework Car",
-     "denSejak": "2026-12-31T03:25:59.805Z",
-     "firstSeenAt": "2026-12-31T20:01:42.318Z",
-     "resmi": true,
-     "date": "2026-12-31T19:32:55.120Z"
-    }
-   ]
-  },
   "roblox:kizuna": {
    "nama": "Kizuna",
    "slug": "kizuna",
-   "pemain": 4305,
+   "pemain": 3352,
    "jenis": "baru",
    "sejak": "2026-12-31T20:19:13.776Z",
    "kode": [
@@ -1802,101 +1709,126 @@
     }
    ]
   },
-  "roblox:zombie-castle-defense": {
-   "nama": "Zombie Castle Defense",
-   "slug": "zombie-castle-defense",
-   "pemain": 2456,
+  "roblox:ragdoll-fight-club": {
+   "nama": "Ragdoll Fight Club",
+   "slug": "ragdoll-fight-club",
+   "pemain": 732,
    "jenis": "baru",
-   "sejak": "2026-12-31T20:19:13.776Z",
+   "sejak": "2026-12-31T21:12:56.305Z",
    "kode": [
     {
-     "code": "NEWYEAR",
-     "reward": null,
+     "code": "NEWYEAR2027",
+     "reward": "$2000 cash",
      "baru": true,
      "resmi": true,
-     "s": "096a37da28",
+     "s": "6dd6a66a9c",
      "bukti": {
       "sumber": [],
       "resmi": [
        {
-        "asal": "Grows Offline Studios #announcements",
-        "waktu": "2026-12-31T20:00:52.626Z",
-        "url": "https://discord.com/channels/1411520709942968394/1571231952516944024/1588285837676773550",
-        "teks": "@everyone\n🎆 **HAPPY NEW YEAR! UPDATE IS LIVE!** 🎆\n\n🎟️ **New Year Pass** with 16 limited cosmetics & the **Skyrocket** skin bundle\n👕 **27 new free cosmetics** at the Tailor\n🍀 **2x Luck** until <t:1798833600:f>\n🎁 Code: **NEWYEAR**\n\nSee you in 2027! 🎉"
+        "asal": "deskripsi game di Roblox",
+        "teks": "Step into the basement and fight. Ragdoll Fight Club is a 1v1 MMA ragdoll fighting game: boxing punches, kickboxing kicks, grabs, throws and takedowns. Every knockout is real ragdoll physics.\n\n🎁 CODES (STORE > FREE)\nNEWYEAR2027: $2000 cash / 1MVISIT: $1500 / RAGDOLL: $1000 / WINTERXMAS: $1000\n\n🥊 FIGHTS\n• Step on a pad: fight a bot or a real player 1v1\n• Punch, kick, guard, slip, counter and grab\n• 3 lives: get knocked down, beat the count or stay down\n• Big hits play a slow-motion…"
        }
       ]
      }
     },
     {
-     "code": "HOLIDAYS",
-     "reward": null,
+     "code": "1MVISIT",
+     "reward": "$1500",
      "resmi": true,
-     "s": "d130e91254",
-     "putusan": "ok"
-    },
-    {
-     "code": "DUNGEONS",
-     "reward": "5 Stat Tokens, 3 Removal Tokens & 500 Gold",
-     "resmi": true,
-     "s": "ccc7cf3c97",
-     "putusan": "ok"
-    },
-    {
-     "code": "OMEGA",
-     "reward": "5 Stat Tokens, 3 Removal Tokens & 500 Gold",
-     "resmi": true,
-     "s": "30b2bad37e",
-     "putusan": "ok"
-    },
-    {
-     "code": "THORNBLOOM",
-     "reward": "5 Stat Tokens, 3 Removal Tokens & 500 Gold",
-     "resmi": true,
-     "s": "e8921fe81e",
-     "putusan": "ok"
-    },
-    {
-     "code": "THANKYOU",
-     "reward": "3 Stat Tokens",
-     "resmi": true,
-     "s": "3f93bd904c",
-     "putusan": "ok"
-    },
-    {
-     "code": "FROSTFANG",
-     "reward": null,
-     "resmi": true,
-     "s": "1327e83b0f",
-     "putusan": "ok"
-    }
-   ],
-   "titip": [
-    {
-     "code": "NEWYEAR",
-     "reward": "",
-     "sejak": "2026-12-31T20:00:52.626Z",
-     "resmi": true,
-     "date": "2026-12-31T20:00:52.626Z"
-    }
-   ]
-  },
-  "roblox:aegis": {
-   "nama": "AEGIS",
-   "slug": "aegis",
-   "pemain": 2089,
-   "jenis": "susulan",
-   "sejak": "2026-12-31T20:07:44.404Z",
-   "kode": [
-    {
-     "code": "EXPIRED",
-     "reward": "100 Tokens and 1K Cash",
-     "s": "b4c0bcb66d",
+     "s": "c42036c79e",
      "bukti": {
       "sumber": [
        "Roblox Den"
       ],
-      "hadiahSumber": "100 Tokens and 1K Cash",
+      "hadiahSumber": "Likely rewards: 1,500 Cash",
+      "resmi": [
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "Step into the basement and fight. Ragdoll Fight Club is a 1v1 MMA ragdoll fighting game: boxing punches, kickboxing kicks, grabs, throws and takedowns. Every knockout is real ragdoll physics.\n\n🎁 CODES (STORE > FREE)\nNEWYEAR2027: $2000 cash / 1MVISIT: $1500 / RAGDOLL: $1000 / WINTERXMAS: $1000\n\n🥊 FIGHTS\n• Step on a pad: fight a bot or a real player 1v1\n• Punch, kick, guard, slip, counter and grab\n• 3 lives: get knocked down, beat the count or stay down\n• Big hits play a slow-motion x-ray replay of the br…"
+       }
+      ]
+     }
+    },
+    {
+     "code": "WINTERXMAS",
+     "reward": "$1000",
+     "resmi": true,
+     "s": "2a620ca000",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "Likely rewards: 1,000 Cash",
+      "resmi": [
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "…ement and fight. Ragdoll Fight Club is a 1v1 MMA ragdoll fighting game: boxing punches, kickboxing kicks, grabs, throws and takedowns. Every knockout is real ragdoll physics.\n\n🎁 CODES (STORE > FREE)\nNEWYEAR2027: $2000 cash / 1MVISIT: $1500 / RAGDOLL: $1000 / WINTERXMAS: $1000\n\n🥊 FIGHTS\n• Step on a pad: fight a bot or a real player 1v1\n• Punch, kick, guard, slip, counter and grab\n• 3 lives: get knocked down, beat the count or stay down\n• Big hits play a slow-motion x-ray replay of the broken bone\n\n🏆 WINS\n• Ranked cages wit…"
+       }
+      ]
+     }
+    },
+    {
+     "code": "RAGDOLL",
+     "reward": "$1000",
+     "resmi": true,
+     "s": "009859d613",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "Likely rewards: 1,000 Cash",
+      "resmi": [
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "Step into the basement and fight. Ragdoll Fight Club is a 1v1 MMA ragdoll fighting game: boxing punches, kickboxing kicks, grabs, throws and takedowns. Every knockout is real ragdoll physics.\n\n🎁 CODES (STORE > FREE)\nNEWYEAR2027: $2000 cash / 1MVISIT: $1500 / RAGDOLL: $1000 / WINTERXMAS: $1000\n\n🥊 FI…"
+       }
+      ]
+     }
+    },
+    {
+     "code": "BETA",
+     "reward": "Likely rewards: 200 Cash",
+     "s": "e135925682",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "Likely rewards: 200 Cash",
       "resmi": []
+     }
+    }
+   ],
+   "titip": [
+    {
+     "code": "NEWYEAR2027",
+     "reward": "$2000 cash",
+     "firstSeenAt": "2026-12-31T21:01:54.530Z",
+     "resmi": true,
+     "date": "2026-12-31T21:01:54.530Z"
+    }
+   ]
+  },
+  "roblox:build-a-flying-boat-car": {
+   "nama": "Build a Flying Boat Car",
+   "slug": "build-a-flying-boat-car",
+   "pemain": 3887,
+   "jenis": "susulan",
+   "sejak": "2026-12-31T21:12:56.305Z",
+   "kode": [
+    {
+     "code": "WINTER",
+     "reward": "500 coins",
+     "resmi": true,
+     "s": "8f76fef092",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "…day!\n\n🌍 WORLD 2: RUINED CITY\n🏙️ Reach the oasis (1,260 m) and take the portal on your plot to a whole new track!\n🌊 Broken freeways, a flooded downtown, leaning towers and a zombie town\n⛈️ Storms, tornadoes and meteor showers. Grab the coins they drop!\n\n❄️ WINTER\n🏎️ CAR SHOW: test drive a Helicopter, Fighter Jet and more for FREE\n☄️ Daily Treasure: find 5 map pieces and open the chest\n🎄 Holiday and Santa Crates until January 6\n🔑 Code: WINTER = 500 coins (Menu > Codes)\n\n🚗🌊✈️ Build ONE machine for land, water and a…"
+       }
+      ]
      }
     }
    ]

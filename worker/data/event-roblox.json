@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T20:18:28.356Z",
+ "updatedAt": "2026-12-31T21:12:41.664Z",
  "v": 1,
  "jadwal": {
   "1-anime-destroy-planet": [
@@ -444,6 +444,12 @@
     "judul": "STORY CAMPAIGN",
     "mulai": "2027-01-02T20:00:34.692Z",
     "akhir": "2027-01-04T00:00:34.692Z"
+   },
+   {
+    "id": "4629053124481516192",
+    "judul": "LEVEL 0 EXPANSION",
+    "mulai": "2027-01-14T16:00:00.000Z",
+    "akhir": "2027-01-18T16:00:00.000Z"
    }
   ],
   "baddies": [
@@ -670,6 +676,20 @@
     "judul": "SECRET BUNKER",
     "mulai": "2026-12-31T23:30:12.514Z",
     "akhir": "2027-01-09T00:17:12.514Z"
+   }
+  ],
+  "build-a-monster-engine": [
+   {
+    "id": "8859112449121583747",
+    "judul": "Meteor Crash",
+    "mulai": "2027-01-02T00:00:07.708Z",
+    "akhir": "2027-01-04T14:45:07.708Z"
+   },
+   {
+    "id": "6448991039870075489",
+    "judul": "Rescue the Train",
+    "mulai": "2027-01-04T15:00:19.985Z",
+    "akhir": "2027-01-10T09:00:19.985Z"
    }
   ],
   "build-a-mosque": [
@@ -2381,13 +2401,13 @@
   "road-to-area-51": [
    {
     "id": "8899582766444839580",
-    "judul": "NYE CELEBRATION!",
+    "judul": "New Years Eve Update!",
     "mulai": "2026-12-31T22:00:42.526Z",
-    "akhir": "2027-01-07T22:00:42.526Z"
+    "akhir": "2027-01-09T22:00:42.526Z"
    },
    {
     "id": "89793532757410466",
-    "judul": null,
+    "judul": "SEASON 1: HARDCORE",
     "mulai": "2027-01-09T22:00:50.452Z",
     "akhir": "2027-01-16T22:00:50.452Z"
    }
@@ -2428,6 +2448,14 @@
     "judul": "ADMIN ABUSE & SEASON 6!",
     "mulai": "2027-01-02T22:00:33.578Z",
     "akhir": "2027-01-02T23:00:33.578Z"
+   }
+  ],
+  "roll-a-fisherman": [
+   {
+    "id": "3897539313105240851",
+    "judul": "Update + Admin Abuse",
+    "mulai": "2027-01-03T20:00:34.928Z",
+    "akhir": "2027-01-03T20:30:34.928Z"
    }
   ],
   "roll-a-stickman": [
@@ -3026,14 +3054,6 @@
     "akhir": "2027-01-04T03:00:43.924Z"
    }
   ],
-  "tukang-parkir-simulator": [
-   {
-    "id": "3599705299539329624",
-    "judul": "ZONE 8: JAKARTA 2099",
-    "mulai": "2027-01-03T14:00:41.021Z",
-    "akhir": "2027-01-10T11:00:41.021Z"
-   }
-  ],
   "ultimate-home-tycoon": [
    {
     "id": "1543404223224480511",
@@ -3386,14 +3406,6 @@
     "akhir": "2027-01-01T04:00:06.174Z"
    }
   ],
-  "a-bizarre-run": [
-   {
-    "id": "6584018441464840973",
-    "judul": "A BIZARRE CHRISTMAS",
-    "mulai": "2026-12-25T21:05:16.636Z",
-    "akhir": "2026-12-31T21:00:16.636Z"
-   }
-  ],
   "a-dusty-trip": [
    {
     "id": "1759834351977235213",
@@ -3586,14 +3598,6 @@
     "akhir": "2027-01-01T02:00:23.193Z"
    }
   ],
-  "avataria-life": [
-   {
-    "id": "3071099226627899971",
-    "judul": "Christmas 2027 PART 2",
-    "mulai": "2026-12-25T14:00:30.364Z",
-    "akhir": "2026-12-31T20:55:30.364Z"
-   }
-  ],
   "backpacking": [
    {
     "id": "2092688938859889252",
@@ -3648,14 +3652,6 @@
     "judul": "Season 1 Winter '26",
     "mulai": "2026-11-28T19:00:14.597Z",
     "akhir": "2027-01-17T00:00:14.597Z"
-   }
-  ],
-  "battle-for-dream-island-again": [
-   {
-    "id": "1882482497864991367",
-    "judul": "XMas BFDI Update",
-    "mulai": "2026-12-17T00:10:49.849Z",
-    "akhir": "2027-01-01T00:00:49.849Z"
    }
   ],
   "be-a-basketball-manager": [
@@ -3890,6 +3886,20 @@
     "judul": "New Flower",
     "mulai": "2026-12-03T07:00:17.731Z",
     "akhir": "2027-01-14T07:00:17.731Z"
+   }
+  ],
+  "build-a-monster-engine": [
+   {
+    "id": "4648048116503806601",
+    "judul": "New Year Ball Drop",
+    "mulai": "2026-12-31T19:00:06.005Z",
+    "akhir": "2027-01-02T00:00:06.005Z"
+   },
+   {
+    "id": "6936951933783638798",
+    "judul": "Drive Santa's Sleigh",
+    "mulai": "2026-12-25T00:00:33.866Z",
+    "akhir": "2027-01-04T00:00:33.866Z"
    }
   ],
   "build-a-mosque": [
@@ -4506,14 +4516,6 @@
     "akhir": "2027-01-02T00:00:08.009Z"
    }
   ],
-  "draw-spells-magic-arena": [
-   {
-    "id": "8764335349462860440",
-    "judul": "GAME UPDATE!!!!!!",
-    "mulai": "2026-12-21T18:35:42.710Z",
-    "akhir": "2026-12-31T20:31:42.710Z"
-   }
-  ],
   "drill-to-earths-core": [
    {
     "id": "269132645980570281",
@@ -4661,12 +4663,6 @@
    }
   ],
   "escape-huss-valley": [
-   {
-    "id": "8893392042118480490",
-    "judul": "SUPERHEROES vs ANIME",
-    "mulai": "2026-12-26T18:00:28.169Z",
-    "akhir": "2026-12-31T21:00:28.169Z"
-   },
    {
     "id": "3683816774115132066",
     "judul": "New Years Event",
@@ -4866,14 +4862,6 @@
     "akhir": "2027-01-02T20:00:19.238Z"
    }
   ],
-  "grab-and-decorate": [
-   {
-    "id": "1334489560081629869",
-    "judul": "Update 10",
-    "mulai": "2026-12-26T00:00:42.970Z",
-    "akhir": "2026-12-31T20:51:42.970Z"
-   }
-  ],
   "grand-piece-online": [
    {
     "id": "4025352149706867287",
@@ -4928,6 +4916,14 @@
     "judul": "CHRISTMAS PART 4",
     "mulai": "2026-12-26T21:30:30.049Z",
     "akhir": "2027-01-02T21:00:30.049Z"
+   }
+  ],
+  "guild-wars": [
+   {
+    "id": "7528678976582189823",
+    "judul": "NEW YEAR 2027 EVENT",
+    "mulai": "2026-12-31T19:30:47.154Z",
+    "akhir": "2027-01-01T00:00:47.154Z"
    }
   ],
   "gym-league": [
@@ -5236,14 +5232,6 @@
     "akhir": "2027-01-01T02:10:43.822Z"
    }
   ],
-  "jujutsu-beatdown": [
-   {
-    "id": "2920950227087262345",
-    "judul": "AUTHENTIC LOVE",
-    "mulai": "2026-12-18T20:00:13.895Z",
-    "akhir": "2026-12-31T21:00:13.895Z"
-   }
-  ],
   "jujutsu-farm": [
    {
     "id": "7500964645824496400",
@@ -5514,28 +5502,12 @@
     "akhir": "2027-01-02T16:10:22.066Z"
    }
   ],
-  "mugen": [
-   {
-    "id": "7872045379773137532",
-    "judul": "NEW BOSS + XMAS",
-    "mulai": "2026-12-26T21:45:24.976Z",
-    "akhir": "2026-12-31T21:10:24.976Z"
-   }
-  ],
   "mukbang-students": [
    {
     "id": "2803063055752233625",
     "judul": "Christmas Update",
     "mulai": "2026-12-20T08:00:34.678Z",
     "akhir": "2027-01-01T20:00:34.678Z"
-   }
-  ],
-  "murder-duels": [
-   {
-    "id": "8002137292932252433",
-    "judul": "SEASON 3",
-    "mulai": "2026-12-21T20:00:33.796Z",
-    "akhir": "2026-12-31T21:00:33.796Z"
    }
   ],
   "murder-infinite": [
@@ -6016,14 +5988,6 @@
     "judul": "CHRISTMAS UPDATE",
     "mulai": "2026-12-05T21:00:39.730Z",
     "akhir": "2026-12-31T22:00:39.730Z"
-   }
-  ],
-  "project-delta": [
-   {
-    "id": "3217375976650572339",
-    "judul": "XMAS Skinpack",
-    "mulai": "2026-12-16T01:27:54.690Z",
-    "akhir": "2026-12-31T21:00:54.690Z"
    }
   ],
   "project-mirror-labyrinth": [
@@ -7154,6 +7118,14 @@
     "judul": "NEW YEARS UPDATE",
     "mulai": "2026-12-31T00:00:54.290Z",
     "akhir": "2027-01-02T04:00:54.290Z"
+   }
+  ],
+  "tukang-parkir-simulator": [
+   {
+    "id": "3599705299539329624",
+    "judul": "AA + ZONE 8: JAKARTA 2099",
+    "mulai": "2026-12-31T14:00:41.021Z",
+    "akhir": "2027-01-10T11:00:41.021Z"
    }
   ],
   "turbo-soccer": [

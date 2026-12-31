@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T20:31:25.452Z",
+ "updatedAt": "2026-12-31T21:12:41.657Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -2392,6 +2392,56 @@
     "isi": {
      "id": "Update Echo menghadirkan mutasi baru yang bisa di-roll dan Guild Hall yang didesain ulang. The Fracture memuat kilatan terang, tetapi efeknya bisa disembunyikan dengan boost tetap aktif.",
      "en": "The Echo update adds a new mutation to roll and a redesigned Guild Hall. The Fracture contains bright flashes, but the effects can be hidden while keeping the boosts."
+    }
+   }
+  ],
+  "build-a-monster-engine": [
+   {
+    "id": "1588270542640205647",
+    "waktu": "2026-12-31T19:00:06.005Z",
+    "url": "https://www.roblox.com/events/4648048116503806601",
+    "jenis": "event",
+    "sampai": "2027-01-02",
+    "selesai": "2027-01-02T00:00:06.005Z",
+    "judul": {
+     "id": "New Year Ball Drop dengan hadiah cash tiap 15 menit",
+     "en": "New Year Ball Drop with cash rewards every 15 minutes"
+    },
+    "isi": {
+     "id": "Tiap 15 menit, semua yang hadir mendapat cash dan bola kecil untuk kendaraannya, dengan fireworks dan rainbow loop raksasa. Pemain baru perlu crush 3 benda dulu agar ikut dibayar.",
+     "en": "Every 15 minutes, everyone there gets cash and a small ball for their vehicle, with fireworks and a giant rainbow loop. New players need to crush 3 things first to get paid too."
+    }
+   },
+   {
+    "id": "1586541859684181844",
+    "waktu": "2026-12-27T00:30:55.871Z",
+    "url": "https://www.roblox.com/events/141613166472856202",
+    "jenis": "event",
+    "sampai": "2026-12-31",
+    "selesai": "2026-12-31T06:00:55.871Z",
+    "judul": {
+     "id": "Fight the Kraken: tarik Kraken raksasa di harbor",
+     "en": "Fight the Kraken: drag the giant Kraken out at the harbor"
+    },
+    "isi": {
+     "id": "Kraken muncul tiap 15 menit; kaitkan chain bersama pemain di server dan tarik keluar dari laut demi cash besar. Hindari lingkaran merah tempat ia menghantam. Bisa ikut setelah 12 crush.",
+     "en": "The Kraken rises every 15 minutes; hook your chain with your server and drag it out of the sea for a big cash reward. Watch the red circles where it slaps. You can join after 12 crushes."
+    }
+   },
+   {
+    "id": "1585809441910885050",
+    "waktu": "2026-12-25T00:00:33.866Z",
+    "url": "https://www.roblox.com/events/6936951933783638798",
+    "jenis": "event",
+    "sampai": "2027-01-04",
+    "selesai": "2027-01-04T00:00:33.866Z",
+    "judul": {
+     "id": "Drive Santa's Sleigh: perbaiki sleigh dan miliki selamanya",
+     "en": "Drive Santa's Sleigh: fix the sleigh and keep it forever"
+    },
+    "isi": {
+     "id": "Temukan sleigh Santa di salju, tarik pulang, dan perbaiki untuk memilikinya. Crush apa saja untuk mendapat presents yang bisa ditukar hiasan mesin. Crush pada 25 Desember memberi Christmas tree gratis.",
+     "en": "Find Santa's sleigh in the snow, drag it home and fix it to keep it. Crush anything to get presents you can trade for machine decorations. Crushing anything on December 25 gives a free Christmas tree."
     }
    }
   ],
@@ -6522,6 +6572,22 @@
    }
   ],
   "guild-wars": [
+   {
+    "id": "1588278264978406734",
+    "waktu": "2026-12-31T19:30:47.154Z",
+    "url": "https://www.roblox.com/events/7528678976582189823",
+    "jenis": "event",
+    "sampai": "2027-01-01",
+    "selesai": "2027-01-01T00:00:47.154Z",
+    "judul": {
+     "id": "New Year 2027 Event dengan x3 MONEY & LUCK",
+     "en": "New Year 2027 Event with x3 MONEY & LUCK"
+    },
+    "isi": {
+     "id": "Penonton New Year show mendapat cash gratis. x3 MONEY & LUCK berlaku 12 jam, lalu x2 selama 24 jam, dan ada fireworks pada tengah malam sesuai zona waktu pemain.",
+     "en": "Everyone who watches the New Year show gets free cash. x3 MONEY & LUCK lasts 12 hours, then x2 for 24 hours, with fireworks at midnight in each player's time zone."
+    }
+   },
    {
     "id": "1586096432669904628",
     "waktu": "2026-12-25T19:00:57.795Z",
@@ -15504,6 +15570,20 @@
   ],
   "tukang-parkir-simulator": [
    {
+    "id": "1588195192035972793",
+    "waktu": "2026-12-31T14:00:41.021Z",
+    "url": "https://www.roblox.com/events/3599705299539329624",
+    "jenis": "update",
+    "judul": {
+     "id": "Zone baru ZONE 8: JAKARTA 2099 dan Admin Abuse",
+     "en": "New ZONE 8: JAKARTA 2099 and Admin Abuse"
+    },
+    "isi": {
+     "id": "ZONE 8: JAKARTA 2099 menjadi zone baru di game, diumumkan bersama Admin Abuse.",
+     "en": "ZONE 8: JAKARTA 2099 is a new zone in the game, announced together with Admin Abuse."
+    }
+   },
+   {
     "id": "1587470349753604470",
     "waktu": "2026-12-29T14:00:25.154Z",
     "url": "https://www.roblox.com/events/4633245363139117708",
@@ -16851,12 +16931,7 @@
   }
  ],
  "dibaca": {
-  "1585025579630982155": "03271203bad1",
-  "1585024160609491241": "a84b3cc5195f",
-  "1585030281403043871": "9665784ec52a",
-  "1585039397446321119": "3196418977d3",
   "1585083039409504310": "1e2a2d2218bf",
-  "1585024337080817246": "a5f5e9edaef0",
   "1585084671669989652": "7dae047861ef",
   "1585084764610980476": "befa7e349a23",
   "1585117837650034830": "05cb4ad06357",
@@ -18712,7 +18787,13 @@
   "1588286521562104016": "5f592a025cf5",
   "1588289630897164582": "013d80f23d49",
   "1588288578461372467": "dd1cfb4bdfb1",
-  "1588292068130685039": "218a841755f6"
+  "1588292068130685039": "218a841755f6",
+  "1586428587388297302": "0960bda494d5",
+  "1588270542640205647": "4e1e5c354e93",
+  "1586541859684181844": "cc8ff20659e5",
+  "1585809441910885050": "a3fbda227090",
+  "1588278264978406734": "50668575ba4b",
+  "1588195192035972793": "eaffd2ea8d89"
  },
  "grupPada": [
   "2026-12-31T10:18:31.856Z",

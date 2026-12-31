@@ -8808,3 +8808,26 @@ Versi 2026-12-31 20:13 UTC · game baru dipantau / potret pertama
 Kode:
 - BARU · **WINTER** — hadiah: 500 coins — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
 
+## 2026-12-31 21:12 UTC — API (claude-haiku-5-5)
+Dibaca 2 deskripsi · 4 kode · 1 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **NEWYEAR2027** · Ragdoll Fight Club — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### project-throttle · 0 pemain
+Versi 2026-12-31 21:01 UTC · game baru dipantau / potret pertama
+Kode: tidak ada
+Catatan AI: Deskripsi hanya menyebut [CODES IN THE SERVER] tanpa menuliskan kode apa pun, sehingga tidak ada kode yang bisa dicatat.
+
+### Ragdoll Fight Club · 732 pemain · [deskripsi](https://www.roblox.com/games/136097043034947/)
+Versi 2026-12-31 21:01 UTC · berubah +2/−2 baris
+  + `NEWYEAR2027: $2000 cash / 1MVISIT: $1500 / RAGDOLL: $1000 / WINTERXMAS: $1000`
+  + `• Daily and weekly missions`
+  − `RAGDOLL: $1000 cash / WINTERXMAS: $1000 cash / 1MVISIT: $1500 CASH`
+  − `• Tournaments, daily and weekly missions`
+Kode:
+- BARU · **NEWYEAR2027** — hadiah: $2000 cash — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **1MVISIT** — hadiah: $1500 — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **RAGDOLL** — hadiah: $1000 — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **WINTERXMAS** — hadiah: $1000 — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+
