@@ -33,8 +33,8 @@ const UPDATE = [
     id: ["New Year Countdown Gift: hadiah lewat mail tiap hari", "Dari 28 sampai 31 Desember, login ke game untuk menerima New Year Greeting Mails dan mengambil hadiahnya."],
     en: ["New Year Countdown Gift: a gift by mail every day", "From 28 to 31 December, log in to receive New Year Greeting Mails and claim your gifts."],
     rincian: {
-      id: ["Mail dikirim sekali sehari di dalam game, dan bisa terlambat"],
-      en: ["Mail goes out once a day in the game, and may arrive late"],
+      id: ["Mail dikirim sekali sehari di dalam game, dan bisa terlambat", "Tiap mail berlaku 7 hari sejak dikirim"],
+      en: ["Mail goes out once a day in the game, and may arrive late", "Each mail is valid for 7 days from the date it is sent"],
     },
   },
   {
@@ -385,6 +385,7 @@ export default {
       ket: t("FAIRY TALE'S END, dari pengumuman resminya. Jam sudah dalam WIB.", "FAIRY TALE'S END, from the official notices. Times are in UTC+9."),
       baris: [
         { nama: "FAIRY TALE'S END", id: "Event cerita, sampai 21 Januari, 02.59.", en: "Story event, until 21 January, 04:59." },
+        { nama: "Dorothy: Goddess", id: "SSR baru, Pick Up Recruitment-nya sudah dibuka.", en: "New SSR, and her Pick Up Recruitment is open." },
         { nama: "Snow White: Heavy Arms", id: "Kembali 31 Desember, 22.00 sampai 22 Januari, 02.59.", en: "Rerun from 1 January, 00:00 to 22 January, 04:59." },
         { nama: "Dorothy: Goddess - Goddess of Victory", id: "Kostum di Costume Gacha, 31 Desember, 22.00 sampai 22 Januari, 02.59.", en: "Costume in the Costume Gacha, 1 January, 00:00 to 22 January, 04:59." },
         { nama: "Raid Rush", id: "Sampai 28 Januari, 02.59.", en: "Until 28 January, 04:59." },
@@ -422,7 +423,7 @@ export default {
       judul: t("Kapan Nikke limited kembali", "When limited Nikkes return"),
       ket: t("Pola dari banner sebelumnya, bukan janji resmi.", "A pattern from past banners, not an official promise."),
       baris: [
-        { nama: t("Musim dingin", "Winter"), id: "Kembali sekali di musim dingin berikutnya, seperti Diesel: Winter Sweets dan Brid: Silent Track bulan ini.", en: "They return once the following winter, like Diesel: Winter Sweets and Brid: Silent Track this month." },
+        { nama: t("Musim dingin", "Winter"), id: "Kembali sekali di musim dingin berikutnya, seperti Diesel: Winter Sweets dan Brid: Silent Track pada Desember 2026.", en: "They return once the following winter, like Diesel: Winter Sweets and Brid: Silent Track in December 2026." },
         { nama: t("Musim panas", "Summer"), id: "Kembali sekali di musim panas berikutnya, seperti Dorothy: Serendipity dan Elegg: Boom and Shock pada Juli 2026.", en: "They return once the following summer, like Dorothy: Serendipity and Elegg: Boom and Shock in July 2026." },
         { nama: t("Tahun Baru", "New Year"), id: "Kembali di Tahun Baru berikutnya. Rapi: Red Hood kembali 1 sampai 22 Januari 2026, dan Snow White: Heavy Arms 1 sampai 22 Januari 2027 (UTC+9).", en: "They return the following New Year. Rapi: Red Hood came back from 1 to 22 January 2026, and Snow White: Heavy Arms returns from 1 to 22 January 2027 (UTC+9)." },
         { nama: "Limited Select Recruit", id: "Tempat Nikke limited yang lebih lama. Versi musim panas ada pada Juni 2026, dan versi musim dingin pada September 2026.", en: "Where older limited Nikkes come back. The summer ones were in June 2026, and the winter ones in September 2026." },
