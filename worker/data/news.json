@@ -1,10 +1,26 @@
 {
-  "updatedAt": "2026-12-31T09:22:50.179Z",
+  "updatedAt": "2026-12-31T10:01:39.683Z",
   "counts": {
     "active": 103,
     "archived": 200
   },
   "articles": [
+    {
+      "game": "gi",
+      "gameName": "Genshin Impact",
+      "title": {
+        "en": "Story Teaser: ...Be Remembered | Genshin Impact",
+        "id": "Teaser Kisah: ...Terkenang Lagi | Genshin Impact"
+      },
+      "excerpt": {
+        "en": "In all that remains of... you find the memories... kept hidden...",
+        "id": "Di dalam jasad terakhir ... , kamu melihat kenangan yang ... sembunyikan."
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/31/0/6714d9c35360c66958b47c15fc628b6a_1641579786292243435.jpeg",
+      "url": "https://www.hoyolab.com/article/48002247",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-31T10:00:04.000Z"
+    },
     {
       "game": "gi",
       "gameName": "Genshin Impact",
@@ -614,22 +630,6 @@
       "publishedAt": "2026-12-24T06:00:07.000Z"
     },
     {
-      "game": "gi",
-      "gameName": "Genshin Impact",
-      "title": {
-        "en": "The Secret to Becoming a Better Maid? Never Stop Learning!",
-        "id": "Jadilah Pelayan yang Lebih Baik. Jangan Pernah Berhenti Berlatih!"
-      },
-      "excerpt": {
-        "en": "As Head Maid of Zapolyarny Palace, Danica has her hands full keeping the palace spotless and orderly, handling a mountain of daily duties, and training aspiring maids. This time, s",
-        "id": "Sebagai Kepala Pelayan istana, Danica tidak hanya harus menjaga kebersihan dan ketertiban Zapolyarny Palace serta menangani berbagai urusan sehari-hari yang rumit, tetapi juga perl"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/23/50224b689adf5c82b853f2ddeeafc091_4904234167968721149.jpg",
-      "url": "https://www.hoyolab.com/article/47927318",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-24T04:00:03.000Z"
-    },
-    {
       "game": "tot",
       "gameName": "Tears of Themis",
       "title": {
@@ -710,22 +710,6 @@
       "publishedAt": "2026-12-23T06:05:04.000Z"
     },
     {
-      "game": "tot",
-      "gameName": "Tears of Themis",
-      "title": {
-        "en": "✦Tears of Themis × Anhui Travel ✦ Collab Special Reward",
-        "id": "✦Tears of Themis × Anhui Travel ✦ Collab Special Reward"
-      },
-      "excerpt": {
-        "en": "Let's wander freely where mountains meet the waters. On 2026/12/31 11:00（UTC+9）, DAVIS will release a redemption code on Tears of Themis Official X account for collab-limited \"Trav",
-        "id": "Let's wander freely where mountains meet the waters. On 2026/12/31 11:00（UTC+9）, DAVIS will release a redemption code on Tears of Themis Official X account for collab-limited \"Trav"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/22/2cb6fede78b342303da55b425e4b2e53_5870879245607031715.jpg",
-      "url": "https://www.hoyolab.com/article/47913649",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-23T04:00:06.000Z"
-    },
-    {
       "game": "hsr",
       "gameName": "Honkai: Star Rail",
       "title": {
@@ -738,6 +722,22 @@
       },
       "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/21/b44ef4354aa7d8e9bbd51b6b561454d2_5322580988937759890.jpg",
       "url": "https://www.hoyolab.com/article/47913650",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-23T04:00:06.000Z"
+    },
+    {
+      "game": "tot",
+      "gameName": "Tears of Themis",
+      "title": {
+        "en": "✦Tears of Themis × Anhui Travel ✦ Collab Special Reward",
+        "id": "✦Tears of Themis × Anhui Travel ✦ Collab Special Reward"
+      },
+      "excerpt": {
+        "en": "Let's wander freely where mountains meet the waters. On 2026/12/31 11:00（UTC+9）, DAVIS will release a redemption code on Tears of Themis Official X account for collab-limited \"Trav",
+        "id": "Let's wander freely where mountains meet the waters. On 2026/12/31 11:00（UTC+9）, DAVIS will release a redemption code on Tears of Themis Official X account for collab-limited \"Trav"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/22/2cb6fede78b342303da55b425e4b2e53_5870879245607031715.jpg",
+      "url": "https://www.hoyolab.com/article/47913649",
       "source": "HoYoLAB",
       "publishedAt": "2026-12-23T04:00:06.000Z"
     },

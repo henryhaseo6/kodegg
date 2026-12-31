@@ -4,7 +4,7 @@
   "roblox:build-an-army": {
    "nama": "Build an Army!",
    "slug": "build-an-army",
-   "pemain": 12511,
+   "pemain": 13185,
    "jenis": "baru",
    "sejak": "2026-12-31T09:35:17.468Z",
    "kode": [
@@ -22,6 +22,30 @@
         "waktu": "2026-12-31T04:22:01.856Z",
         "url": "https://discord.com/channels/1584761099834757211/1587161313467961446/1588049569302716478",
         "teks": "…#1588046000826622113> \n\n(Also here's some codes that are available everyones been looking for). Invite your friends here for me to drop the rest 🤓 <:Shrug:1286730584139366502> \n\nDISCORD for 20 min x2Cash\nPAYDAY for 5 min x2Cash\nLUCKYBOOTS for 5 min 2× Luck\n||YETIRAID|| for 2,500 Snowflakes + 5 Yeti wins \n\nReact with ❤️ if we should add more codes this update"
+       }
+      ]
+     }
+    },
+    {
+     "code": "DISCORD",
+     "reward": "20 min x2Cash",
+     "baru": true,
+     "resmi": true,
+     "s": "161d0ea2dd",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "Build An Army",
+        "waktu": "2026-12-31T04:22:01.856Z",
+        "url": "https://discord.com/channels/1584761099834757211/1587161313467961446/1588049569302716478",
+        "teks": "@everyone Looking for volunteer moderators, apply here <#1588046000826622113> \n\n(Also here's some codes that are available everyones been looking for). Invite your friends here for me to drop the rest 🤓 <:Shrug:1286730584139366502> \n\nDISCORD for 20 min x2Cash\nPAYDAY for 5 min x2Cash\nLUCKYBOOTS for 5 min 2× Luck\n||YETIRAID|| for 2,500 Snowflakes + 5 Yeti wins \n\nReact with ❤️ if we should add more codes this update"
+       },
+       {
+        "asal": "Guff Inco. #announcements (dimasukkan manual)",
+        "waktu": "2026-11-28T23:43:00Z",
+        "url": "https://discord.com/channels/1569721273779753062/1569722216608825475/1576383089578352703",
+        "teks": "Use code DISCORD for some cash, and code RELEASE for x2 luck for 15 minutes!"
        }
       ]
      }
@@ -144,6 +168,13 @@
      "date": "2026-12-31T04:22:01.856Z"
     },
     {
+     "code": "DISCORD",
+     "reward": "20 min x2Cash",
+     "sejak": "2026-12-31T04:22:01.856Z",
+     "resmi": true,
+     "date": "2026-12-31T04:22:01.856Z"
+    },
+    {
      "code": "PAYDAY",
      "reward": "5 min x2Cash",
      "sejak": "2026-12-31T04:22:01.856Z",
@@ -162,7 +193,7 @@
   "roblox:fight-chickens": {
    "nama": "Fight Chickens!!!",
    "slug": "fight-chickens",
-   "pemain": 6620,
+   "pemain": 6930,
    "jenis": "baru",
    "sejak": "2026-12-31T09:14:02.874Z",
    "kode": [

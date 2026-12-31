@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T09:22:22.687Z",
+ "updatedAt": "2026-12-31T10:01:11.198Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -34,16 +34,16 @@
   "1583710403215630387": "1588049816108146689",
   "1583839939781599292": "1587972299863363726",
   "1584088213268594859": "1588060693133922429",
-  "1584114733475438642": "1588122623395762219",
+  "1584114733475438642": "1588131848943444089",
   "1584467313623699549": "1588002894907711572",
   "1584487925129805874": "1588041966925389934",
   "1584636479571886150": "1588071006113894410",
-  "1584951581517021235": "1588019986922868808",
+  "1584951581517021235": "1588134324354551890",
   "1585613661584494734": "1588065507716636735",
   "1585708586577952921": "1587854878074474630",
   "1586003492919709857": "1587041806720311400",
   "1587042077743775836": "1587799858826322030",
-  "1587800388726427859": "1587800429004070915"
+  "1587800388726427859": "1588133348067246121"
  },
  "pesan": [
   {
@@ -1905,66 +1905,6 @@
    "kandidat": [],
    "cuplikan": "**MERRY CHRISTMAS EVERYONE** I hope everyone has an enjoyable Christmas today the 24th and the 25th depending on where you are. And remember to use codes \"candycane\" and \"TheBestGift\" for some in game cash and candy canes! Merry Christmas from the **Mechanic Legends** team.",
    "ai": true
-  },
-  {
-   "id": "1585713790522228819",
-   "waktu": "2026-12-24T17:40:13.714Z",
-   "game": "chop-a-tree-and-grow-an-egg",
-   "platform": "roblox",
-   "server": "Chop a Tree and Grow an Egg",
-   "url": "https://discord.com/channels/1576877261209206834/1576877880351391764/1585713727255355392",
-   "channelAsal": "Chop a Tree and Grow an Egg #announcements",
-   "kode": [],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "hope to seen you guys on tomorrow’s xmas admin abuse!!",
-   "ai": true
-  },
-  {
-   "id": "1585714156663869627",
-   "waktu": "2026-12-24T17:41:56.093000+00:00",
-   "jenis": "follow",
-   "game": "sxs",
-   "platform": "mobile",
-   "server": "Sword x Staff #🔔｜announcements",
-   "kandidat": []
-  },
-  {
-   "id": "1585714208375439366",
-   "waktu": "2026-12-24T17:42:08.422000+00:00",
-   "jenis": "follow",
-   "game": "sxs",
-   "platform": "mobile",
-   "server": "Sword x Staff #🔧丨game-updates",
-   "kandidat": []
-  },
-  {
-   "id": "1585714265543671952",
-   "waktu": "2026-12-24T17:42:22.052000+00:00",
-   "jenis": "follow",
-   "game": "sxs",
-   "platform": "mobile",
-   "server": "Sword x Staff #🛠｜dev-log",
-   "kandidat": []
-  },
-  {
-   "id": "1585714339103375506",
-   "waktu": "2026-12-24T17:42:39.590000+00:00",
-   "jenis": "follow",
-   "game": "sxs",
-   "platform": "mobile",
-   "server": "Sword x Staff #🔔丨community-announcements",
-   "kandidat": []
-  },
-  {
-   "id": "1585714435690078341",
-   "waktu": "2026-12-24T17:43:02.618000+00:00",
-   "jenis": "follow",
-   "game": "sxs",
-   "platform": "mobile",
-   "server": "Sword x Staff #🎁｜gift-code",
-   "kandidat": []
   },
   {
    "id": "1585714640749469707",
@@ -20527,6 +20467,11 @@
      "endsAt": null
     },
     {
+     "code": "DISCORD",
+     "reward": "20 min x2Cash",
+     "endsAt": null
+    },
+    {
      "code": "PAYDAY",
      "reward": "5 min x2Cash",
      "endsAt": null
@@ -20782,7 +20727,8 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "https://twitter.com/NIKKE_en/status/2138561034327654403 【Maintenance Ends】 Dear Commanders, maintenance has ended. Please see the compensation items below. Compensation 💎: Gem *300 Thank you for your support and understanding! *Please make sure your phone has at least 18GB of av",
-   "ai": true
+   "ai": true,
+   "dihapus": true
   },
   {
    "id": "1588122582945763540",
@@ -20797,7 +20743,8 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "https://twitter.com/NIKKE_en/status/2138561269703799222 【Version Update Maintenance Notice】 The [FAIRY TALE'S END] update is complete. A new Nikke, new costumes, and a new fully voiced story event have been added to this version alongside various gameplay modes! Check out the ima",
-   "ai": true
+   "ai": true,
+   "dihapus": true
   },
   {
    "id": "1588122623395762219",
@@ -20813,6 +20760,82 @@
    "kandidat": [],
    "cuplikan": "-# <@&1328660813443108986> - To update your notification preferences, head to <id:customize>. Maintenance Reminder Hi Commanders! We are delighted to announce that maintenance has ended. Thank you for your support and understanding!",
    "ai": true
+  },
+  {
+   "id": "1588130083770470423",
+   "waktu": "2026-12-31T09:30:31.191Z",
+   "game": "gov",
+   "platform": "mobile",
+   "server": "NIKKE",
+   "url": "https://discord.com/channels/946719263866101821/946719766758973460/1588127203080667228",
+   "channelAsal": "NIKKE #game-news",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "https://twitter.com/NIKKE_en/status/2138568345473458456 <:neort:875080101035917332>https://twitter.com/NIKKE_en/status/2137130065829957790 【Dorothy: Goddess Pick Up Recruitment Notice】 On the first day of 2027, Dorothy will greet you with a brand-new look! ✨ As a token of our app",
+   "ai": true,
+   "dihapus": true
+  },
+  {
+   "id": "1588130363568427170",
+   "waktu": "2026-12-31T09:43:04.710000+00:00",
+   "game": "gov",
+   "platform": "mobile",
+   "server": "NIKKE",
+   "url": "https://discord.com/channels/946719263866101821/946719766758973460/1588120157358915678",
+   "channelAsal": "NIKKE #game-news",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "https://twitter.com/NIKKE_en/status/2138561269703799222 【Version Update Maintenance Notice】 The [FAIRY TALE'S END] update is complete. A new Nikke, new costumes, and a new fully voiced story event have been added to this version alongside various gameplay modes! Check out the ima"
+  },
+  {
+   "id": "1588130364768125013",
+   "waktu": "2026-12-31T09:43:04.996000+00:00",
+   "game": "gov",
+   "platform": "mobile",
+   "server": "NIKKE",
+   "url": "https://discord.com/channels/946719263866101821/946719766758973460/1588119904928931893",
+   "channelAsal": "NIKKE #game-news",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "https://twitter.com/NIKKE_en/status/2138561034327654403 【Maintenance Ends】 Dear Commanders, maintenance has ended. Please see the compensation items below. Compensation 💎: Gem *300 Thank you for your support and understanding! *Please make sure your phone has at least 18GB of av"
+  },
+  {
+   "id": "1588131848943444089",
+   "waktu": "2026-12-31T09:47:07.633Z",
+   "game": "sxs",
+   "platform": "mobile",
+   "server": "Sword x Staff",
+   "url": "https://discord.com/channels/1410146553573802088/1427172679521407056/1588131382461202476",
+   "channelAsal": "Sword x Staff #🔔｜announcements",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "# ✦ Official Top-Up Platform: Limited-Time Packs Just Dropped! ✦ 🎒 Never head into battle with an empty bag! Molly's here to help you stock up! ⏳ Event Period: December 31, 00:00, 2026 – January 3, 23:59, 2027 （UTC-5) 🎁 Pack Contents: Grants Covenite, Grants Mythic Universal Re",
+   "ai": true
+  },
+  {
+   "id": "1588133348067246121",
+   "waktu": "2026-12-31T09:54:56.270000+00:00",
+   "jenis": "follow",
+   "game": "bee-swarm-simulator",
+   "platform": "roblox",
+   "server": "Bee Swarm Simulator #game-news",
+   "kandidat": []
+  },
+  {
+   "id": "1588134324354551890",
+   "waktu": "2026-12-31T09:58:49.035000+00:00",
+   "game": "gov",
+   "platform": "mobile",
+   "server": "NIKKE",
+   "url": "https://discord.com/channels/946719263866101821/946719766758973460/1588127203080667228",
+   "channelAsal": "NIKKE #game-news",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "https://twitter.com/NIKKE_en/status/2138568345473458456 <:neort:875080101035917332>https://twitter.com/NIKKE_en/status/2137130065829957790 【Dorothy: Goddess Pick Up Recruitment Notice】 On the first day of 2027, Dorothy will greet you with a brand-new look! ✨ As a token of our app"
   }
  ]
 }
