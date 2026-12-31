@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T14:11:36.136Z",
+ "updatedAt": "2026-12-31T14:21:33.881Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -5689,6 +5689,20 @@
    }
   ],
   "gi": [
+   {
+    "id": "1588198976660840470",
+    "waktu": "2026-12-31T08:01:41.672Z",
+    "url": "https://discord.com/channels/522681957373575168/587911855448653825/1588104849457942558",
+    "jenis": "event",
+    "judul": {
+     "id": "Permohonan Versi 7.3 Fase II",
+     "en": "Version 7.3 Event Wishes Phase II"
+    },
+    "isi": {
+     "id": "Event wish \"Angel's Reverie\", \"The Northerly Wind's Song of Triumph\", dan \"Epitome Invocation\" tersedia mulai 5 Januari.",
+     "en": "The event wishes \"Angel's Reverie\", \"The Northerly Wind's Song of Triumph\" and \"Epitome Invocation\" will be available from 5 January."
+    }
+   },
    {
     "id": "1587811835082449077",
     "waktu": "2026-12-30T10:11:13.853Z",
@@ -17901,7 +17915,12 @@
   "1588195245139697685": "c236d19938a8",
   "1588195404703604791": "d0805a7b3d5a",
   "1588195463625052364": "b9db5d4882df",
-  "1588197194270380155": "f3b37654f363"
+  "1588197194270380155": "f3b37654f363",
+  "1588198976660840470": "d45299e7c5fb",
+  "1588198975830233312": "dc63cfb1004e",
+  "1588199018645688384": "9309b238f0c7",
+  "1588198975284969637": "4dfa71b3f2ef",
+  "1588200165834100767": "72dd44ffcb49"
  },
  "grupPada": [
   "2026-12-31T10:18:31.856Z",
