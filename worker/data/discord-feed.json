@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T17:22:57.751Z",
+ "updatedAt": "2026-12-31T17:42:22.525Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -32,15 +32,15 @@
   "1583100724567609525": "1584285119391338707",
   "1583708059933614231": "1588230708323950674",
   "1583710403215630387": "1588153889574887484",
-  "1583839939781599292": "1587972299863363726",
+  "1583839939781599292": "1588250400103071879",
   "1584088213268594859": "1588201173624819847",
-  "1584114733475438642": "1588245903398019083",
+  "1584114733475438642": "1588250236986462380",
   "1584467313623699549": "1588002894907711572",
   "1584487925129805874": "1588233901581668425",
   "1584636479571886150": "1588240159605002372",
   "1584951581517021235": "1588219554901786799",
   "1585613661584494734": "1588065507716636735",
-  "1585708586577952921": "1587854878074474630",
+  "1585708586577952921": "1588249268123205804",
   "1586003492919709857": "1588139930901684319",
   "1587042077743775836": "1588236109476003923",
   "1587800388726427859": "1588133348067246121"
@@ -547,32 +547,6 @@
     }
    ],
    "cuplikan": "<@&1577477286125379624> **Restaurant Tycoon 2 Update - Santa's Sleigh!** 🛷 🔥 **FEATURES** - 🎅 **Santa's sleigh is flying over town!** Santa and his reindeer fly over the map dropping presents, and a Santa pin shows you where he is - 🎁 Click or tap presents to pick them up, ca",
-   "ai": true
-  },
-  {
-   "id": "1584118126382026843",
-   "waktu": "2026-12-01T17:24:52.732Z",
-   "game": "throw-an-egg-into-space",
-   "platform": "roblox",
-   "server": "Throw An Egg Into Space",
-   "url": "https://discord.com/channels/1576959632059138091/1577330197944991804/1577374943468069047",
-   "channelAsal": null,
-   "kode": [
-    {
-     "code": "TOSSCREW",
-     "reward": null,
-     "endsAt": null
-    }
-   ],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [
-    {
-     "kode": "TOSSCREW",
-     "status": "baru"
-    }
-   ],
-   "cuplikan": "# CODE: TOSSCREW",
    "ai": true
   },
   {
@@ -2030,66 +2004,6 @@
      "All Richts"
     ]
    }
-  },
-  {
-   "id": "1585853893383028868",
-   "waktu": "2026-12-24T22:54:32.107Z",
-   "game": "shinobi-origins",
-   "platform": "roblox",
-   "server": "Shinobi Origins",
-   "url": "https://discord.com/channels/1572328438461890660/1572407869205385388/1585792825088282717",
-   "channelAsal": "Shinobi Origins #announcements",
-   "kode": [],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "i'm just dripped rn",
-   "ai": true
-  },
-  {
-   "id": "1585853927407222939",
-   "waktu": "2026-12-25T00:31:08.386Z",
-   "game": "shinobi-origins",
-   "platform": "roblox",
-   "server": "Shinobi Origins",
-   "url": "https://discord.com/channels/1572328438461890660/1572407869205385388/1585817136444473469",
-   "channelAsal": "Shinobi Origins #announcements",
-   "kode": [],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "# **📢 COMMUNITY FEEDBACK & UPCOMING CHANGES!** We're listening to everyone's feedback, and we've decided to bring back the **old UI**, just as the overwhelming majority of players requested. However, we'll also keep the updated UI available as an optional setting for those who p",
-   "ai": true
-  },
-  {
-   "id": "1585854055303872596",
-   "waktu": "2026-12-25T00:51:01.146Z",
-   "game": "shinobi-origins",
-   "platform": "roblox",
-   "server": "Shinobi Origins",
-   "url": "https://discord.com/channels/1572328438461890660/1572407869205385388/1585822139242778625",
-   "channelAsal": "Shinobi Origins #announcements",
-   "kode": [],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "Shutdown coming soon to adjust everything that was discussed. @everyone",
-   "ai": true
-  },
-  {
-   "id": "1585854180709371989",
-   "waktu": "2026-12-24T23:07:12.578Z",
-   "game": "shinobi-origins",
-   "platform": "roblox",
-   "server": "Shinobi Origins",
-   "url": "https://discord.com/channels/1572328438461890660/1572434300400304138/1585796014734843965",
-   "channelAsal": "Shinobi Origins #change-logs",
-   "kode": [],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "# SHINOBI ORIGINS ・ CHRISTMAS UPDATE -# Snowy villages, new bosses, the Snow bloodline, Limited weapons and level 275! ## ❄️ CHRISTMAS EVENT - 🏘️ **Grass** and **Sand Village** are covered in snow, with new music - 🍬 **Candy Canes** drop from bosses and enemies. Trade them at t",
-   "ai": true
   },
   {
    "id": "1585854308904210507",
@@ -21043,7 +20957,8 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "# 📝 Implemented Suggestions (Version 2.16.2027) - added an option to leave the terminus challenge ⁠https://canary.discord.com/channels/1254502244926361620/1350197498290897009/1587918740752703592",
-   "ai": true
+   "ai": true,
+   "dihapus": true
   },
   {
    "id": "1588245244154089634",
@@ -21388,6 +21303,129 @@
    "kandidat": [],
    "cuplikan": "Due to the high volume of players attempting to claim their **Special Drink**, the bot may be experiencing temporary issues. We kindly ask everyone to try again later. Please refrain from sending repeated messages or spamming our public channels regarding the event. Thank you for",
    "ai": true
+  },
+  {
+   "id": "1588249268123205804",
+   "waktu": "2026-12-31T17:35:33.765000+00:00",
+   "game": "fisch",
+   "platform": "roblox",
+   "server": "Fisch",
+   "url": "https://discord.com/channels/1254502244926361620/1523751763981893793/1588245069037568061",
+   "channelAsal": "Fisch #〃qa-alerts",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "# 📝 Implemented Suggestions (Version 2.16.2027) - added an option to leave the terminus challenge ⁠https://canary.discord.com/channels/1254502244926361620/1350197498290897009/1587918740752703592"
+  },
+  {
+   "id": "1588250134330875924",
+   "waktu": "2026-12-31T17:38:47.260Z",
+   "game": "trench-decay",
+   "platform": "roblox",
+   "server": "TRENCH: DECAY",
+   "url": "https://discord.com/channels/1435354354533273663/1435356607021191370/1588250079700066324",
+   "channelAsal": "TRENCH: DECAY #📢・announcements",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "<@&1524172852851376229> Happy New Years Eve guys! It's wild the journey I've gone on as a developer in the last 6 months. TD has grown so much, and so has the community! It's funny to think that the game has changed so much, and now in the next year we're returning back to what m",
+   "dihapus": true
+  },
+  {
+   "id": "1588250195915972709",
+   "waktu": "2026-12-31T17:38:24.360Z",
+   "game": "volleyballlegends",
+   "platform": "roblox",
+   "server": "Volleyball Legends",
+   "url": "https://discord.com/channels/1328110081136398427/1358889836098093180/1588249983650627715",
+   "channelAsal": "Volleyball Legends #sub-announcements",
+   "kode": [
+    {
+     "code": "SOLD_OUT_AGAIN",
+     "reward": "5 MORE FREE LUCKY STYLE SPINS",
+     "endsAt": "2026-12-31T19:43:00.000Z"
+    }
+   ],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [
+    {
+     "kode": "SOLD_OUT_AGAIN",
+     "status": "baru"
+    }
+   ],
+   "cuplikan": "@here 5 MORE FREE LUCKY STYLE SPINS 🎆 Code: ```SOLD_OUT_AGAIN``` Get the one you want before it sells out! Code expires <t:1798746180:R>",
+   "ai": true
+  },
+  {
+   "id": "1588250236986462380",
+   "waktu": "2026-12-31T17:39:13.774Z",
+   "game": "volleyballlegends",
+   "platform": "roblox",
+   "server": "Volleyball Legends",
+   "url": "https://discord.com/channels/1328110081136398427/1330373891402764338/1588250190907703578",
+   "channelAsal": "Volleyball Legends #codes",
+   "kode": [
+    {
+     "code": "NEW_YEAR_SLOT",
+     "reward": "1 Style Slot",
+     "endsAt": null
+    },
+    {
+     "code": "SPIN_INTO_2027",
+     "reward": "5 Lucky Style Spins",
+     "endsAt": "2026-12-31T18:30:00.000Z"
+    },
+    {
+     "code": "SO_MANY_STYLES",
+     "reward": "5 Lucky Style Spins",
+     "endsAt": "2026-12-31T18:30:00.000Z"
+    },
+    {
+     "code": "ONE_HUNDRED_SPINS",
+     "reward": "100 Normal Style Spins",
+     "endsAt": "2026-12-31T18:30:00.000Z"
+    },
+    {
+     "code": "COAL_MAN_OR_BUST",
+     "reward": "5 Lucky Style Spins",
+     "endsAt": "2026-12-31T19:17:10.000Z"
+    },
+    {
+     "code": "SOLD_OUT_AGAIN",
+     "reward": "5 Lucky Style Spins",
+     "endsAt": "2026-12-31T19:43:00.000Z"
+    }
+   ],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "# NEW TEMPORARY CODES NEW_YEAR_SLOT = 1 Style Slot (Must be level 15+, expires at <t:1798700400:t>) SPIN_INTO_2027 = 5 Lucky Style Spins (Expires <t:1798741800:R>) SO_MANY_STYLES = 5 Lucky Style Spins (Expires <t:1798741800:R>) ONE_HUNDRED_SPINS = 100 Normal Style Spins (Expires ",
+   "ai": true
+  },
+  {
+   "id": "1588250398181818471",
+   "waktu": "2026-12-31T17:40:03.192000+00:00",
+   "game": "trench-decay",
+   "platform": "roblox",
+   "server": "TRENCH: DECAY",
+   "url": "https://discord.com/channels/1435354354533273663/1435356607021191370/1588250079700066324",
+   "channelAsal": "TRENCH: DECAY #📢・announcements",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "@Announcement Ping Happy New Years Eve guys! It's wild the journey I've gone on as a developer in the last 6 months. TD has grown so much, and so has the community! It's funny to think that the game has changed so much, and now in the next year we're returning back to what made i"
+  },
+  {
+   "id": "1588250400103071879",
+   "waktu": "2026-12-31T17:40:03.650000+00:00",
+   "game": "trench-decay",
+   "platform": "roblox",
+   "server": "TRENCH: DECAY",
+   "url": "https://discord.com/channels/1435354354533273663/1435356607021191370/1588250170645020734",
+   "channelAsal": "TRENCH: DECAY #📢・announcements",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "heh... I've always wanted to use that song..."
   }
  ]
 }

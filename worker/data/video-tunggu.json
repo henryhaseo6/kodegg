@@ -1395,9 +1395,9 @@
    "titip": [
     {
      "code": "HAPPY2027E7",
-     "game": "e7",
-     "gameName": "Epic Seven",
      "reward": "MolaGora x10 + Potion of Ascension x1 + Awakening Elixir x1",
+     "date": "2026-12-31T16:25:39.365Z",
+     "firstSeenAt": "2026-12-31T17:23:18.770Z",
      "endsAt": "2027-03-31T14:59:59.000Z"
     }
    ]
@@ -1411,15 +1411,15 @@
    "kode": [
     {
      "code": "MIRTH",
-     "reward": "Annulith ×50",
-     "endsAt": "2027-01-30T16:00:00.000Z",
+     "reward": "Annulith ×50 · Fons ×20,000 · Senior Hunter Guide ×3",
+     "endsAt": "2027-01-30T16:00:00Z",
      "baru": true,
-     "s": "1ab7edf1cb",
+     "s": "a5ef528079",
      "bukti": {
       "sumber": [
        "Discord resmi"
       ],
-      "hadiahSumber": "Annulith ×50",
+      "hadiahSumber": "Annulith ×50 · Fons ×20,000 · Senior Hunter Guide ×3",
       "resmi": [
        {
         "asal": "NTE Global Official #🌍┆social-feed",
@@ -1474,17 +1474,17 @@
    "titip": [
     {
      "code": "MIRTH",
-     "reward": "Annulith ×50",
+     "reward": "Annulith ×50 · Fons ×20,000 · Senior Hunter Guide ×3",
      "date": "2026-12-31T16:34:30.096Z",
      "firstSeenAt": "2026-12-31T16:12:58.958Z",
-     "endsAt": "2027-01-30T16:00:00.000Z"
+     "endsAt": "2027-01-30T16:00:00Z"
     }
    ]
   },
   "roblox:fisch": {
    "nama": "Fisch",
    "slug": "fisch",
-   "pemain": 515599,
+   "pemain": 346710,
    "jenis": "baru",
    "sejak": "2026-12-31T17:29:45.133Z",
    "kode": [
@@ -1552,7 +1552,7 @@
   "roblox:snipe-for-animals": {
    "nama": "Snipe For Animals",
    "slug": "snipe-for-animals",
-   "pemain": 101365,
+   "pemain": 100578,
    "jenis": "baru",
    "sejak": "2026-12-31T16:38:56.821Z",
    "kode": [
@@ -1639,7 +1639,7 @@
   "roblox:native-southerner": {
    "nama": "คนใต้เนทีฟ - Native Southerner",
    "slug": "native-southerner",
-   "pemain": 32530,
+   "pemain": 33951,
    "jenis": "baru",
    "sejak": "2026-12-31T17:29:45.133Z",
    "kode": [
@@ -1728,6 +1728,42 @@
      "kuotaJumlah": 200000,
      "resmi": true,
      "date": "2026-12-31T17:11:36.734Z"
+    }
+   ]
+  },
+  "roblox:phonk-slap": {
+   "nama": "Phonk Slap",
+   "slug": "phonk-slap",
+   "pemain": 1317,
+   "jenis": "baru",
+   "sejak": "2026-12-31T17:48:01.655Z",
+   "kode": [
+    {
+     "code": "TWELVECHIMES",
+     "reward": "10 Spins + 2 Lucky Spins",
+     "baru": true,
+     "resmi": true,
+     "s": "dc63658dca",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "Phonk Slap (grup Roblox) (dimasukkan manual)",
+        "waktu": "2026-12-31T09:12:27.568Z",
+        "url": "https://www.roblox.com/communities/7081325/x#!/announcements/aa1b5992-bc6d-4118-be33-43bffa8d1d9b",
+        "teks": "Code: TWELVECHIMES (10 Spins + 2 Lucky Spins)\nHappy New Year!"
+       }
+      ]
+     }
+    }
+   ],
+   "titip": [
+    {
+     "code": "TWELVECHIMES",
+     "reward": "10 Spins + 2 Lucky Spins",
+     "sejak": "2026-12-31T09:12:27.568Z",
+     "resmi": true,
+     "date": "2026-12-31T09:12:27.568Z"
     }
    ]
   }
