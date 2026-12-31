@@ -1,10 +1,26 @@
 {
-  "updatedAt": "2026-12-31T07:01:41.509Z",
+  "updatedAt": "2026-12-31T08:01:34.331Z",
   "counts": {
     "active": 105,
     "archived": 200
   },
   "articles": [
+    {
+      "game": "gi",
+      "gameName": "Genshin Impact",
+      "title": {
+        "en": "Version 7.3 Event Wishes Notice - Phase II",
+        "id": "Pengumuman Event Permohonan Versi 7.3: Edisi 2"
+      },
+      "excerpt": {
+        "en": "Event Wish \"Angel's Reverie\" - Boosted Drop Rate for \"Clamor Within\" Nicole (Pyro)! Travelers, stock up on weapons and characters in the event wish to make your party stronger in c",
+        "id": "Event Permohonan \"Lamunan Mimpi Malaikat\": Persentase Perolehan \"Clamor Within\" Nicole (Pyro) Meningkat! Dapatkan Senjata dan Karakter di Event Permohonan untuk membuat party menja"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/30/0/ece2ef24d8ec9009f7ac8773d68aa19d_8133929795143351274.jpeg",
+      "url": "https://www.hoyolab.com/article/48001187",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-31T08:00:06.000Z"
+    },
     {
       "game": "zzz",
       "gameName": "Zenless Zone Zero",
@@ -278,22 +294,6 @@
       "publishedAt": "2026-12-29T04:05:08.000Z"
     },
     {
-      "game": "hsr",
-      "gameName": "Honkai: Star Rail",
-      "title": {
-        "en": "Pom-Pom Gallery: Phone Wallpapers",
-        "id": "Galeri Pom-Pom | Wallpaper Ponsel"
-      },
-      "excerpt": {
-        "en": "After such a long adventure, maybe you've felt the urge to stop and look back. In the projections of time, what wonderful moments did you once share with them...",
-        "id": "Setelah melalui petualangan yang begitu panjang, mungkin sesekali kamu juga ingin berhenti sejenak dan menoleh ke belakang. Dalam bayang-bayang waktu, momen-momen indah apa yang pe"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/28/eec263684f938e3922b5544f2fca5437_4116608337556180415.jpg",
-      "url": "https://www.hoyolab.com/article/47979386",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-29T04:00:07.000Z"
-    },
-    {
       "game": "gi",
       "gameName": "Genshin Impact",
       "title": {
@@ -306,6 +306,22 @@
       },
       "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/25/8ade88efb017b5cdf1ed4ec78af4aba7_5416471410696703039.jpg",
       "url": "https://www.hoyolab.com/article/47979385",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-29T04:00:07.000Z"
+    },
+    {
+      "game": "hsr",
+      "gameName": "Honkai: Star Rail",
+      "title": {
+        "en": "Pom-Pom Gallery: Phone Wallpapers",
+        "id": "Galeri Pom-Pom | Wallpaper Ponsel"
+      },
+      "excerpt": {
+        "en": "After such a long adventure, maybe you've felt the urge to stop and look back. In the projections of time, what wonderful moments did you once share with them...",
+        "id": "Setelah melalui petualangan yang begitu panjang, mungkin sesekali kamu juga ingin berhenti sejenak dan menoleh ke belakang. Dalam bayang-bayang waktu, momen-momen indah apa yang pe"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/28/eec263684f938e3922b5544f2fca5437_4116608337556180415.jpg",
+      "url": "https://www.hoyolab.com/article/47979386",
       "source": "HoYoLAB",
       "publishedAt": "2026-12-29T04:00:07.000Z"
     },
@@ -614,22 +630,6 @@
       "publishedAt": "2026-12-24T03:00:04.000Z"
     },
     {
-      "game": "hi3",
-      "gameName": "Honkai Impact 3rd",
-      "title": {
-        "en": "v9.2 Alone in the Vast Beyond Update Announcement",
-        "id": "Pengumuman Update v9.2 \"Jelajah Cakrawala dalam Kesendirian\""
-      },
-      "excerpt": {
-        "en": "\"Here's your chance to see Vi again! You wouldn't let it slip away, would you? Would you?\" Welcome to v9.2: Alone in the Vast Beyond (DEC 24, 2026 ~ FEB 25, 2027)! Update Content ★",
-        "id": "\"Kesempatan untuk bertemu kembali dengan Vi sudah di depan mata, kamu pasti tidak ingin melewatkannya begitu saja. Iya, 'kan?\" Selamat datang di v9.2 \"Jelajah Cakrawala dalam Kesen"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/22/13c20c92925831b4d0fd66d71cdb37d2_4661872933794491186.png",
-      "url": "https://www.hoyolab.com/article/47926822",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-24T03:00:02.000Z"
-    },
-    {
       "game": "gi",
       "gameName": "Genshin Impact",
       "title": {
@@ -642,6 +642,22 @@
       },
       "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/23/3518f714eba106be008fa03fb20ee665_5358629555173737700.jpg",
       "url": "https://www.hoyolab.com/article/47926823",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-24T03:00:02.000Z"
+    },
+    {
+      "game": "hi3",
+      "gameName": "Honkai Impact 3rd",
+      "title": {
+        "en": "v9.2 Alone in the Vast Beyond Update Announcement",
+        "id": "Pengumuman Update v9.2 \"Jelajah Cakrawala dalam Kesendirian\""
+      },
+      "excerpt": {
+        "en": "\"Here's your chance to see Vi again! You wouldn't let it slip away, would you? Would you?\" Welcome to v9.2: Alone in the Vast Beyond (DEC 24, 2026 ~ FEB 25, 2027)! Update Content ★",
+        "id": "\"Kesempatan untuk bertemu kembali dengan Vi sudah di depan mata, kamu pasti tidak ingin melewatkannya begitu saja. Iya, 'kan?\" Selamat datang di v9.2 \"Jelajah Cakrawala dalam Kesen"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/22/13c20c92925831b4d0fd66d71cdb37d2_4661872933794491186.png",
+      "url": "https://www.hoyolab.com/article/47926822",
       "source": "HoYoLAB",
       "publishedAt": "2026-12-24T03:00:02.000Z"
     },
@@ -724,22 +740,6 @@
       "url": "https://www.hoyolab.com/article/47911800",
       "source": "HoYoLAB",
       "publishedAt": "2026-12-22T23:00:06.000Z"
-    },
-    {
-      "game": "gi",
-      "gameName": "Genshin Impact",
-      "title": {
-        "en": "Cares Forgotten Amidst the Board",
-        "id": "Di Tengah Papan Permainan Segala Beban Terlupakan"
-      },
-      "excerpt": {
-        "en": "\"I hear that after young Qingping rose to the first rank, she became so absorbed in the 'Book of Forgetting Worries' that she has lost far more than she has won. Yet in my view, sh",
-        "id": "\"Kudengar setelah Qingping naik ke peringkat satu, dia jadi lebih sering kalah daripada menang karena terlalu terlena pada Buku Pelupa Lara. Tapi menurutku, justru itulah jalannya "
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/22/05b446e758243a1c75c91c57180c6b3a_3279831299318036084.jpg",
-      "url": "https://www.hoyolab.com/article/47905815",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-22T10:03:06.000Z"
     },
     {
       "game": "wuwa",

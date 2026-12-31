@@ -31534,7 +31534,7 @@
   "option": {
    "tulis": "Option",
    "pertama": 1787828628709,
-   "terakhir": "2026-09-10"
+   "terakhir": "2026-12-31"
   },
   "guild": {
    "tulis": "Guild",
@@ -31629,6 +31629,21 @@
   "233kp69": {
    "tulis": "233Kp69",
    "pertama": 1798099612903,
+   "terakhir": "2026-12-31"
+  },
+  "mngkd21": {
+   "tulis": "MNGKD21",
+   "pertama": 1798704387371,
+   "terakhir": "2026-12-31"
+  },
+  "ascension": {
+   "tulis": "Ascension",
+   "pertama": 1798704387371,
+   "terakhir": "2026-12-31"
+  },
+  "effect": {
+   "tulis": "effect",
+   "pertama": 1798704387371,
    "terakhir": "2026-12-31"
   }
  },
@@ -62036,6 +62051,16 @@
    "tulis": "higher-tier",
    "pertama": 1798099612903,
    "terakhir": "2026-12-31"
+  },
+  "ead082e": {
+   "tulis": "EAD082E",
+   "pertama": 1798704387371,
+   "terakhir": "2026-12-31"
+  },
+  "auto-equip": {
+   "tulis": "Auto-equip",
+   "pertama": 1798704387371,
+   "terakhir": "2026-12-31"
   }
  },
  "it-girl": {
@@ -80438,6 +80463,41 @@
    "pertama": 1796367965955,
    "terakhir": "2026-12-31",
    "sudahPunya": true
+  },
+  "merryxmas": {
+   "tulis": "MERRYXMAS",
+   "pertama": 1798704387371,
+   "terakhir": "2026-12-31"
+  },
+  "xmasgear": {
+   "tulis": "XMASGEAR",
+   "pertama": 1798704387371,
+   "terakhir": "2026-12-31"
+  },
+  "xmasbonus": {
+   "tulis": "XMASBONUS",
+   "pertama": 1798704387371,
+   "terakhir": "2026-12-31"
+  },
+  "xmasgift": {
+   "tulis": "XMASGIFT",
+   "pertama": 1798704387371,
+   "terakhir": "2026-12-31"
+  },
+  "chadtana": {
+   "tulis": "CHADTANA",
+   "pertama": 1798704387371,
+   "terakhir": "2026-12-31"
+  },
+  "poseidon": {
+   "tulis": "POSEIDON",
+   "pertama": 1798704387371,
+   "terakhir": "2026-12-31"
+  },
+  "supplypack": {
+   "tulis": "SUPPLYPACK",
+   "pertama": 1798704387371,
+   "terakhir": "2026-12-31"
   }
  },
  "search-for-the-needle": {
@@ -121299,6 +121359,28 @@
   "closely": {
    "tulis": "closely",
    "pertama": 1798697640918,
+   "terakhir": "2026-12-31"
+  }
+ },
+ "guild-wars": {
+  "camouflage": {
+   "tulis": "camouflage",
+   "pertama": 1798704387371,
+   "terakhir": "2026-12-31"
+  },
+  "zombie-infested": {
+   "tulis": "Zombie-infested",
+   "pertama": 1798704387371,
+   "terakhir": "2026-12-31"
+  },
+  "wardrobe": {
+   "tulis": "Wardrobe",
+   "pertama": 1798704387371,
+   "terakhir": "2026-12-31"
+  },
+  "unavailable": {
+   "tulis": "unavailable",
+   "pertama": 1798704387371,
    "terakhir": "2026-12-31"
   }
  }

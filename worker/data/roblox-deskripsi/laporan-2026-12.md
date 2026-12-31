@@ -8470,3 +8470,86 @@ Versi 2026-12-31 06:01 UTC · game baru dipantau / potret pertama
 Kode: tidak ada
 Catatan AI: Deskripsi tidak menyebut kode redeem apa pun.
 
+## 2026-12-31 08:07 UTC — API (claude-haiku-5-5)
+Dibaca 5 deskripsi · 14 kode · 14 kode baru · 3 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **UPDATE3** · fight-chickens — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **UPDATE2.1** · fight-chickens — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **EGGCOMPENSATION** · fight-chickens — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **1MILLIONCHICKEN** · fight-chickens — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **RELEASE** · fight-chickens — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **MERRYXMAS** · Sword Hunter — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **XMASGEAR** · Sword Hunter — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **XMASBONUS** · Sword Hunter — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **XMASGIFT** · Sword Hunter — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **BANANA** · Sword Hunter — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **CHADTANA** · Sword Hunter — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **ALIEN** · Sword Hunter — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **POSEIDON** · Sword Hunter — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **SUPPLYPACK** · Sword Hunter — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### +1 Slayer Blade · 63 pemain · [deskripsi](https://www.roblox.com/games/15744137588/)
+Versi 2026-12-31 08:01 UTC · berubah +4/−8 baris
+  + `December 31, 2026 Update (CODE: EAD082E)`
+  + `1.Guild Leader Transfer feature`
+  + `2.Exchange item description display`
+  + `3.Auto-equip pet gear`
+  − `Update Preview – December 24, 2026`
+  − `Christmas Event: new weapons, new equipment, new fruits, new mounts`
+  − `Increased Holiday Buffs`
+  − `Left-side UI optimization; Dragon Ball, gacha, and other bug fixes`
+  − `World 7 and World 13 Machines: added higher-tier accessories`
+  − `Price optimization for various machine items`
+  − `Preview for December 31 or January 7:`
+  − `Higher-tier tower climb and related machines, pet equipment`
+Kode: tidak ada
+Ragu: EAD082E
+Catatan AI: Teks 'CODE: EAD082E' ada di judul update, bukan di daftar kode redeem, sehingga belum jelas apakah bisa diketik. Kode 'welcome', 'updascension', dan 'GladGame' termasuk kode lama. '1000 likes' dan '2000 likes' adalah target like, bukan kode.
+
+### Arise-Shadow Hunt · 181 pemain · [deskripsi](https://www.roblox.com/games/115317601829407/)
+Versi 2026-12-31 08:01 UTC · berubah +6/−3 baris
+  + `December 31, 2026 Update (CODE: MNGKD21)`
+  + `1.New Map 23`
+  + `2.Map 22 Ascension Tower`
+  + `3.New Season Pass`
+  + `4.Guild Leader Transfer feature`
+  + `5.Exchange item stat display, pet effect hide option`
+  − `December 24, 2026 Update (CODE: 233Kp69)`
+  − `Christmas Event: 2 new fruits, 3 new heroes, 2 new mounts, 2 new weapons`
+  − `Holiday Multiplier: ATK, Gold, and Accessory Luck +50%`
+Kode: tidak ada
+Ragu: MNGKD21
+Catatan AI: Teks 'CODE: MNGKD21' ada di judul update, bukan di daftar kode redeem, sehingga belum jelas apakah bisa diketik.
+
+### fight-chickens · 0 pemain
+Versi 2026-12-31 08:01 UTC · game baru dipantau / potret pertama
+Kode:
+- BARU · **UPDATE3** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **UPDATE2.1** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **EGGCOMPENSATION** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **1MILLIONCHICKEN** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **RELEASE** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+Ragu: ???UPDATE
+Catatan AI: '???UPDATE' mengandung tanda tanya yang kemungkinan placeholder atau salah ketik, sehingga tidak diambil sebagai kode dan tidak ditebak. Hadiah tidak disebut dalam deskripsi.
+
+### Sword Hunter · 230 pemain · [deskripsi](https://www.roblox.com/games/124641526243488/)
+Versi 2026-12-31 08:01 UTC · berubah +2/−2 baris
+  + `🎆 Ring in the New Year with exciting surprises, special rewards, and a brand-new Season Pass!`
+  + `🎁 Codes:   MERRYXMAS, XMASGEAR, XMASBONUS, XMASGIFT, BANANA, CHADTANA, ALIEN, POSEIDON, SUPPLYPACK`
+  − `🎄 Celebrate Christmas with new festive pets, a flying mount, and exclusive Season Pass rewards!`
+  − `🎁 Codes:  SEASON2, BUGFIX, HUNTERSUPPLY, SUPPLYDROP, LOOTBOOST, WORLD3, WORLDBOSS, SWORDBOOST`
+Kode:
+- BARU · **MERRYXMAS** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **XMASGEAR** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **XMASBONUS** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **XMASGIFT** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **BANANA** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **CHADTANA** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **ALIEN** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **POSEIDON** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **SUPPLYPACK** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+Catatan AI: Hadiah tidak disebut untuk setiap kode dalam deskripsi.
+
+**Tanpa kode & tanpa catatan (1):** GUILD WARS (game baru dipantau / potret pertama)
+

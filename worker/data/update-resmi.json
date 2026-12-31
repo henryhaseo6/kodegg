@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T07:06:38.619Z",
+ "updatedAt": "2026-12-31T08:07:18.665Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -11670,6 +11670,24 @@
     }
    }
   ],
+  "snatch-a-seed": [
+   {
+    "id": "1588104574773038912",
+    "waktu": "2026-12-31T08:00:36.182Z",
+    "url": "https://www.roblox.com/events/3320569271823762055",
+    "jenis": "event",
+    "sampai": "2027-01-04",
+    "selesai": "2027-01-04T08:00:36.182Z",
+    "judul": {
+     "id": "New Year's Event bawa mutation Dazzled dan seed terbatas",
+     "en": "New Year's Event adds Dazzled mutation and limited seeds"
+    },
+    "isi": {
+     "id": "Fireworks mengubah buah jadi Dazzled. Firecracker Pepper, Sparkler Lily, dan Midnight Orchid hanya dibawa Farmers saat fireworks berlangsung. Party Penguin bisa ditetaskan; seed dan penguin itu hilang saat event berakhir.",
+     "en": "Fireworks turn your fruit Dazzled. Farmers carry Firecracker Pepper, Sparkler Lily and Midnight Orchid only while the fireworks are going. You can hatch the Party Penguin; the seeds and penguin leave when the event ends."
+    }
+   }
+  ],
   "sneak-out-with-friends": [
    {
     "id": "1585009136599643056",
@@ -13248,6 +13266,24 @@
     "isi": {
      "id": "Pemain melompat dari bus sekolah yang terbang dan mendarat di Bloxy Bay untuk bertahan hingga tersisa satu. Teleporter Battle Royale ada di lobi.",
      "en": "Players jump from the flying school bus, land on Bloxy Bay, and fight to be the last player alive. The Battle Royale teleporter is in the lobby."
+    }
+   }
+  ],
+  "sword-hunter": [
+   {
+    "id": "1588104601835229055",
+    "waktu": "2026-12-31T08:00:42.634Z",
+    "url": "https://www.roblox.com/events/4610848645483463255",
+    "jenis": "event",
+    "sampai": "2027-02-10",
+    "selesai": "2027-02-10T10:00:42.634Z",
+    "judul": {
+     "id": "New Year Season Pass hadirkan swords dan pets eksklusif",
+     "en": "New Year Season Pass brings exclusive swords and pets"
+    },
+    "isi": {
+     "id": "Selesaikan quests dan naikkan level pass untuk membuka swords, pets, serta hadiah eksklusif lainnya dalam rangka menyambut 2027.",
+     "en": "Complete quests and level up your pass to unlock exclusive swords, pets and other rewards in celebration of 2027."
     }
    }
   ],
@@ -17520,7 +17556,9 @@
   "1588071184388460546": "f3db702ee02b",
   "1588078014778966189": "f3db702ee02b",
   "1588080853978845186": "06af0c553056",
-  "1588081145197756551": "f2201b2a6993"
+  "1588081145197756551": "f2201b2a6993",
+  "1588104601835229055": "3dfa062b55ab",
+  "1588104574773038912": "ae453efb71e5"
  },
  "grupPada": [
   "2026-12-30T10:07:10.068Z",
