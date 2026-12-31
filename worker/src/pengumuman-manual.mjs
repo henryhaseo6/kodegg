@@ -1424,7 +1424,10 @@ export const PENGUMUMAN_MANUAL = [
   // dengan huruf besar; ejaan pengumumannya dipertahankan. Subaru, Rework, FLOOR3HYPE, dan TUSKDUNGEON tak
   // tercantum lagi di bagian mana pun → `cek` (MUNGKIN HABIS), bukan mati.
   // 25 Des 07.31 UTC: kedua kode sudah terbaca bot, tapi "these codes last 1 week" di akhir pesannya terlewat.
+  // 31 Des 13.55 UTC: sama, "lasts for 3 days" di akhir pesan NEWYEARS terlewat.
   ...[
+    { waktu: "2026-12-31T13:55:40Z", kanal: "announcements", url: "https://discord.com/channels/1571014994550849537/1571795957987934249/1588193932800430081", berlaku: "2027-01-03T13:55:40Z",
+      teks: "Happy New Years!\n\nCode: NEWYEARS\n(3x droprates 1 hour)\n(3x marks 1 hour)\n(3x xpboost 1 hour)\n\n(Minimum Level 100; lasts for 3 days)", kode: [{ code: "NEWYEARS", reward: "3x droprates 1 hour + 3x marks 1 hour + 3x xpboost 1 hour" }] },
     { waktu: "2026-12-25T07:31:46Z", kanal: "announcements", url: "https://discord.com/channels/1571014994550849537/1571795957987934249/1585922990745591850", berlaku: "2027-01-01T07:31:46Z",
       teks: "CODES\nXMAS - 25 Race Spins\nUPDATESOON - 5 Race Spins + 2 Blessing Spins\n(More codes on Update; these codes last 1 week)", kode: [{ code: "XMAS", reward: "25 Race Spins" }, { code: "UPDATESOON", reward: "5 Race Spins + 2 Blessing Spins" }] },
     { waktu: "2026-12-22T14:54:14Z", kanal: "codes", url: "https://discord.com/channels/1571014994550849537/1576350805097844777/1584947177304621087",
