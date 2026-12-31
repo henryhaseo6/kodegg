@@ -187,7 +187,7 @@ const isi = {
 
 export const mornye = halaman("mornye", "Mornye", isi, {
   judul: n("Mornye di Wuthering Waves", "Wuthering Waves Mornye Guide"),
-  topik: n("Build 260% Energy Regen, Tim & Rotasi", "260% Energy Regen Build, Teams & Rotation"),
+  topik: n("Build 260% Energy Regen, Tim & Rotasi", "260% ER Build, Teams & Rotation"),
   kartu: n("Build 260% Energy Regen, rotasi udara, tim, dan pembandingnya.", "260% Energy Regen build, air rotation, teams and comparisons."),
   ringkas: n("Build Mornye di Wuthering Waves: kenapa 260% Energy Regen, senjata F2P, rotasi, tim, dan bedanya dengan healer lain.", "Mornye build for Wuthering Waves: why 260% Energy Regen, F2P weapons, rotation, teams, and how other healers compare."),
   utama: { posisi: 50, id: "Mornye, Resonator Fusion 5★ yang rilis di versi 3.0", en: "Mornye, the 5★ Fusion Resonator released in Version 3.0" },

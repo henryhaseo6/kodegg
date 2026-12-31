@@ -7,6 +7,9 @@ const KLIP = {
   "anna-pyre": [560, 304], "anna-eclipse": [560, 304], "anna-thorncage": [560, 304], "anna-crescent": [560, 304],
   "mornye-intro": [560, 380], "mornye-forte": [548, 372], "mornye-skill": [560, 380], "mornye-liberation": [560, 380],
   "aemeath-skill": [508, 344], "aemeath-forte": [508, 344], "aemeath-liberation": [508, 344],
+  "denia-final-stagecraft": [506, 276], "denia-erosion": [506, 280], "denia-final-breakdown": [506, 276], "denia-banish": [506, 276],
+  "qingxiao-heavy": [560, 308], "qingxiao-transcendence": [520, 286], "qingxiao-reckoning": [520, 286], "qingxiao-liberation": [560, 308],
+  "hiyuki-splinter": [560, 302], "hiyuki-inward": [506, 276], "hiyuki-blade": [506, 276], "hiyuki-iai": [506, 280],
 };
 export const animasi = Object.keys(KLIP);
 export const n = (id, en) => ({ id, en });

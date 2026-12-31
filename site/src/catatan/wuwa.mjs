@@ -32,8 +32,8 @@ const UPDATE = [
     id: ["Lucielle, dengan Qingxiao dan Denia kembali", "Paruh kedua versi 4.0, bersama Tales Quest Calcharo dan event login berhadiah Astrite ×800."],
     en: ["Lucielle arrives, with Qingxiao and Denia returning", "The second half of version 4.0, with Calcharo's Tales Quest and a login event worth Astrite ×800."],
     rincian: {
-      id: ["Resonator 5★ baru: Lucielle (Spectro, Pistols), dengan senjata Meow", "Kembali: Qingxiao dengan Glint of Clouds, dan Denia dengan Forged Dwarf Star", "Tales Quest: Dust on the Old Trail", "Event tempur Sync Simulation", "Event login Dream in the Shell, dengan livery Mechsuit Silence"],
-      en: ["New 5★ Resonator: Lucielle (Spectro, Pistols), with the weapon Meow", "Returning: Qingxiao with Glint of Clouds, and Denia with Forged Dwarf Star", "Tales Quest: Dust on the Old Trail", "Sync Simulation combat event", "Dream in the Shell login event, with the Mechsuit livery Silence"],
+      id: ["Resonator 5★ baru: Lucielle (Spectro, Pistols), dengan senjata Meow", "Kembali: Qingxiao dan Denia. Rerun senjata khas mereka belum diumumkan", "Tales Quest: Dust on the Old Trail", "Event tempur Sync Simulation", "Event login Dream in the Shell, dengan livery Mechsuit Silence"],
+      en: ["New 5★ Resonator: Lucielle (Spectro, Pistols), with the weapon Meow", "Returning: Qingxiao and Denia. Reruns of their signature weapons are not announced yet", "Tales Quest: Dust on the Old Trail", "Sync Simulation combat event", "Dream in the Shell login event, with the Mechsuit livery Silence"],
     },
   },
   {
@@ -598,6 +598,9 @@ export default {
         { nama: "Anna", kelas: "anna", id: "Sub-DPS Fusion untuk Aemeath, Suoming, dan Camellya. Pilih mode Tune yang sama dengan DPS utamamu. Senjata standar Cosmic Ripples sudah cukup.", en: "A Fusion sub-DPS for Aemeath, Suoming and Camellya. Match her Tune mode to your main DPS. The standard weapon Cosmic Ripples is enough." },
         { nama: "Mornye", kelas: "mornye", id: "Healer untuk tim Tune Rupture dan Tune Strain. Kejar Energy Regen 260%, dan pakai senjata 4★ Discord kalau tidak punya senjata khasnya.", en: "The healer for Tune Rupture and Tune Strain teams. Aim for 260% Energy Regen, and use the 4★ weapon Discord if you lack her signature." },
         { nama: "Aemeath", kelas: "aemeath", id: "DPS utama Fusion dengan dua tubuh. Pakai mode Tune Rupture bersama Anna atau Lynae, dan Fusion Burst bersama Denia. Emerald of Genesis sudah cukup.", en: "A Fusion main DPS with two bodies. Use Tune Rupture mode with Anna or Lynae, and Fusion Burst with Denia. Emerald of Genesis is enough." },
+        { nama: "Denia", kelas: "denia", id: "Sub-DPS Fusion yang kembali 14 Januari. Mode Tune Strain untuk Qingxiao dan Luuk Herssen, mode Fusion Burst untuk Aemeath. Senjata khasnya tidak wajib.", en: "A Fusion sub-DPS who returns on 14 January. Use Tune Strain mode for Qingxiao and Luuk Herssen, and Fusion Burst mode for Aemeath. You can skip her signature weapon." },
+        { nama: "Qingxiao", kelas: "qingxiao", id: "DPS utama Aero yang kembali 14 Januari. Siapkan Mornye, ditambah Denia atau Lynae di mode Tune Strain. Tanpa mereka, sebagian besar bonusnya tidak jalan.", en: "An Aero main DPS who returns on 14 January. Have Mornye ready, plus Denia or Lynae in Tune Strain mode. Without them, most of her bonuses never kick in." },
+        { nama: "Hiyuki", kelas: "hiyuki", id: "DPS utama Glacio yang sedang tidak ada di banner. Tim terbaiknya Lucilla dan Suisui, dan Sanhua pilihan murahnya. Cukup 75% Crit. Rate, karena set Echo-nya menambah sisanya.", en: "A Glacio main DPS who is not on a banner right now. Her best team is Lucilla and Suisui, with Sanhua as the budget pick. 75% Crit. Rate is enough, because her Echo set adds the rest." },
       ],
     },
     {
