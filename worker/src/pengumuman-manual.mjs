@@ -779,6 +779,10 @@ export const PENGUMUMAN_MANUAL = [
     kode: [{ code: "TempestWitch", reward: "Exquisite Insight Casket x1, Jar of Picrasma Candy (Limited Time) x1, MF Polarization x1, Sharpodonty x10,000" }] },
   // Neverness to Everness — #gift-code: riwayat-nte.mjs.
   ...RIWAYAT_NTE,
+  // Diumumkan dua kali di #social-feed. Pesan kedua (tweet) terpotong sesudah "Annulith ×50", jadi hadiahnya tampil sepertiga. Teks dan tautan
+  // dari pesan pertama yang utuh; jamnya sama persis dengan pesan kedua di feed, supaya entri ini yang menang. 31 Jan 00:00 UTC+8 = 30 Jan 16:00 UTC.
+  { game: "nte", platform: "mobile", waktu: "2026-12-31T16:34:30.096Z", server: "NTE Global Official #social-feed", url: "https://discord.com/channels/1224197061889757204/1224240546734673922/1588225402869121168", dariTeks: true, berlaku: "2027-01-30T16:00:00Z",
+    teks: "Gift for the Road Ahead\n▸Redeem Code: MIRTH\n▸Rewards: Annulith ×50, Fons ×20,000, Senior Hunter Guide ×3\n▸Valid Until: Jan 31, 2027, 0:00 (UTC+8)", kode: [{ code: "MIRTH", reward: "Annulith ×50 · Fons ×20,000 · Senior Hunter Guide ×3" }] },
   // Wuthering Waves — #server-updates dan #game-updates: riwayat-wuwa.mjs.
   ...RIWAYAT_WUWA,
   // GODDESS OF VICTORY: NIKKE — #cd-keys dan #game-news: riwayat-nikke.mjs.
@@ -1587,6 +1591,8 @@ export const PENGUMUMAN_MANUAL = [
     // Jamnya tak disebut: dianggap sampai akhir 31 Des UTC.
     { game: "sail-and-sink-simulator", nama: "Sail and Sink Simulator", grup: "32500444", post: "46317de1-991a-4c78-abad-e1804849f516", waktu: "2026-12-24T16:00:28Z", berlaku: "2026-12-31T23:59:59Z", teks: "Use code MERRYCHRISTMAS to receive 200 ANCHORS\nAvailable until December 31st", kode: [{ code: "MERRYCHRISTMAS", reward: "200 ANCHORS" }] },
     { game: "sail-and-sink-simulator", nama: "Sail and Sink Simulator", grup: "32500444", post: "8188869a-1276-4ffb-9eca-c2a45a762072", waktu: "2026-12-19T15:00:09Z", teks: "Redeem code FOURFUNNELS for 150 Anchors!", kode: [{ code: "FOURFUNNELS", reward: "150 Anchors" }] },
+    // Tanpa batas waktu untuk kodenya: "Gone on January 3" di pengumuman yang sama cuma untuk Limited Slap-nya.
+    { game: "phonk-slap", nama: "Phonk Slap", grup: "7081325", post: "aa1b5992-bc6d-4118-be33-43bffa8d1d9b", waktu: "2026-12-31T09:12:27.568Z", teks: "Code: TWELVECHIMES (10 Spins + 2 Lucky Spins)\nHappy New Year!", kode: [{ code: "TWELVECHIMES", reward: "10 Spins + 2 Lucky Spins" }] },
     // Den menulisnya "100million"; ejaan resminya huruf besar.
     { game: "sail-and-sink-simulator", nama: "Sail and Sink Simulator", grup: "32500444", post: "88a3cd99-2c04-4435-917a-e0e5231e119e", waktu: "2026-11-23T20:18:24Z", teks: "As a little thank you, I added a new code: 100MILLION\nFeel free to redeem it for a bonus reward!", kode: [{ code: "100MILLION" }] },
   ].map(({ nama, grup, post, ...e }) => ({ platform: "roblox", server: `${nama} (grup Roblox)`, url: `https://www.roblox.com/communities/${grup}/x#!/announcements/${post}`, dariTeks: true, ...e })),
