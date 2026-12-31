@@ -85,12 +85,22 @@ export async function bacaTerkini(dataDir) {
  * Satu putaran pencatatan: bandingkan, lalu tulis terkini.json + tambahkan
  * versi baru ke riwayat bulanan. Tak menulis apa pun kalau tak ada perubahan.
  */
-export async function simpanDeskripsi(dataDir, sekarang, now, diganti = []) {
+// `asal` = Map(game → { nama, placeId }) untuk game yang BELUM ada di roblox-codes.json: tanpa ini email
+// "cek kode"-nya tak punya nama maupun tautan (issue #214, Fight Chickens, 31 Des 2026).
+export async function simpanDeskripsi(dataDir, sekarang, now, diganti = [], asal = new Map()) {
   const dir = DIR_DESKRIPSI(dataDir);
   const terkini = await bacaTerkini(dataDir);
   for (const g of diganti) if (sekarang.has(g)) delete terkini[g]; // halamannya kini milik game lain: ini versi pertamanya
   const awal = Object.keys(terkini).length === 0;
   const hasil = catatVersi({ sekarang, terkini, now });
+  let asalBaru = false;
+  for (const [game, a] of asal) {
+    const v = hasil.terkini[game];
+    if (!v || !a?.placeId || (v.asal?.placeId === a.placeId && v.asal?.nama === a.nama)) continue;
+    hasil.terkini[game] = { ...v, asal: { nama: a.nama, placeId: a.placeId } };
+    asalBaru = true;
+  }
+  if (asalBaru && !hasil.versiBaru.length) await writeFile(resolve(dir, "terkini.json"), susunTerkini(hasil.terkini));
   if (hasil.versiBaru.length) {
     await mkdir(dir, { recursive: true });
     await writeFile(resolve(dir, "terkini.json"), susunTerkini(hasil.terkini));

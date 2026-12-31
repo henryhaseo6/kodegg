@@ -1953,7 +1953,7 @@ async function main() {
   // kode-ai.json; itu ditulis baca-deskripsi-api.mjs, langkah berikutnya di run yang sama.
   if (process.env.DESKRIPSI_DB_OFF !== "1") {
     try {
-      const sekarang = new Map();
+      const sekarang = new Map(), asal = new Map();
       for (const [gid, g] of Object.entries(mergedGames)) {
         const pd = g.universeId ? players[g.universeId] : null;
         if (pd && typeof pd.description === "string") sekarang.set(gid, pd.description);
@@ -1961,9 +1961,9 @@ async function main() {
       // Calon game ramai: deskripsi yang menyebut kode ikut dibaca AI, supaya game-nya bisa masuk run berikutnya.
       for (const c of ramai.calon) {
         const teks = infoCalon[c.uid]?.description;
-        if (typeof teks === "string" && !mergedGames[c.id] && (menyebutKode(teks) || deskTersimpan[c.id])) sekarang.set(c.id, teks);
+        if (typeof teks === "string" && !mergedGames[c.id] && (menyebutKode(teks) || deskTersimpan[c.id])) { sekarang.set(c.id, teks); asal.set(c.id, { nama: c.name, placeId: infoCalon[c.uid].rootPlaceId }); }
       }
-      const r = await simpanDeskripsi(dirname(OUT), sekarang, now, diganti);
+      const r = await simpanDeskripsi(dirname(OUT), sekarang, now, diganti, asal);
       if (r.awal) console.log(`[deskripsi-db] POTRET PERTAMA: ${r.total} deskripsi game dicatat sebagai database`);
       else console.log(`[deskripsi-db] ${sekarang.size} deskripsi dibaca · ${r.berubah} berubah · ${r.baru} game baru · total ${r.total}`);
       for (const v of r.awal ? [] : r.versiBaru.slice(0, 8)) console.log(`  ✎ ${v.game}${v.sidikLama ? "" : " (baru)"}`);

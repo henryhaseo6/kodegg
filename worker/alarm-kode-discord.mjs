@@ -61,6 +61,7 @@ async function main() {
   try {
     desk = { kodeAi: JSON.parse(await readFile(resolve(DIR_DESKRIPSI(DATA), "kode-ai.json"), "utf8")), terkini: await bacaTerkini(DATA), roblox: bacaRoblox(DATA) };
   } catch (e) { console.log(`alarm cek-kode: deskripsi Roblox dilewati — ${String(e.message ?? e).slice(0, 120)}`); }
+  opsi.roblox = desk?.roblox ?? null; // tautan game di email
   const rencana = (issues) => [...rencanaCekKode([...feed.pesan, ...nyasar], issues, opsi), ...(desk ? rencanaCekDeskripsi({ ...desk, issues, mention: opsi.mention, runUrl: opsi.runUrl }) : [])];
   if (kering) {
     const r = rencana([]);

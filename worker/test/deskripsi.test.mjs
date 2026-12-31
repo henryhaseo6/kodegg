@@ -272,3 +272,15 @@ test("SUPES: kode target terakhir yang diragukan AI diterima, kode lama tidak", 
   assert.deepEqual(terapkanHasil({ masukan: [{ game: "supes", sidik: "s", kode: [], ragu: ["2500LIKES"] }], terkini, now: T2 }).kodeAi.hasil.supes.kode.map((k) => k.kode), ["2500LIKES"]);
   for (const t of ["Previous like goal code: 2500LIKES", "Last like goal code: 2500LIKES (expired)", "Next like goal: 2500LIKES", "Previous Codes: 2500LIKES"]) assert.deepEqual(kodeTarget(t, ["2500LIKES"]), [], t);
 });
+
+test("simpanDeskripsi: nama & placeId calon game ikut tersimpan, juga saat deskripsinya tak berubah", async () => {
+  const { mkdtemp } = await import("node:fs/promises"), { tmpdir } = await import("node:os"), { join } = await import("node:path");
+  const dir = await mkdtemp(join(tmpdir(), "kgg-asal-")), isi = new Map([["ayam", "CODES: ABC"]]);
+  await simpanDeskripsi(dir, isi, T1);
+  assert.ok(!("asal" in (await bacaTerkini(dir)).ayam));
+  const r = await simpanDeskripsi(dir, isi, T1, [], new Map([["ayam", { nama: "Ayam", placeId: 5 }], ["hilang", { nama: "H", placeId: 6 }]]));
+  assert.equal(r.versiBaru.length, 0);
+  const t = await bacaTerkini(dir);
+  assert.deepEqual(t.ayam.asal, { nama: "Ayam", placeId: 5 });
+  assert.deepEqual(Object.keys(t), ["ayam"]);
+});

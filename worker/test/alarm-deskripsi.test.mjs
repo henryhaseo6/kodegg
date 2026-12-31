@@ -1,7 +1,7 @@
 // Kode ragu dari deskripsi Roblox → issue cek-kode (src/alarm-deskripsi.mjs).
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { raguDeskripsi, rencanaCekDeskripsi, penandaDeskripsi } from "../src/alarm-deskripsi.mjs";
+import { raguDeskripsi, rencanaCekDeskripsi, penandaDeskripsi, tautanGame } from "../src/alarm-deskripsi.mjs";
 import { terapkanHasil } from "../src/deskripsi-kode.mjs";
 
 const now = Date.parse("2026-12-18T10:00:00Z");
@@ -38,4 +38,17 @@ test("alasan AI tersimpan hanya bila ada yang ragu", () => {
   const simpan = (m) => terapkanHasil({ masukan: [{ game: "a", sidik: "1", catatan: " alasan ", ...m }], terkini, now: "2026-12-18T04:00:00Z" }).kodeAi.hasil.a;
   assert.equal(simpan({ kode: ["ABC1"], ragu: ["LUCK CODE"] }).catatan, "alasan");
   assert.ok(!("catatan" in simpan({ kode: ["ABC1"], ragu: [] })));
+});
+
+// Issue #214 (31 Des 2026): Fight Chickens belum ada di situs, jadi emailnya cuma menulis "fight-chickens" tanpa tautan.
+test("email selalu punya sumber: game baru memakai nama & tautan yang disimpan bersama deskripsinya", () => {
+  const isi = (lain) => rencanaCekDeskripsi({ kodeAi: { hasil: { "fight-chickens": h({ ragu: ["???UPDATE"] }) } }, now, ...lain })[0];
+  const baru = isi({ terkini: { "fight-chickens": { sidik: "s", teks: "???UPDATE", asal: { nama: "Fight Chickens", placeId: 114787762634746 } } } });
+  assert.equal(baru.title, "[CEK KODE] Fight Chickens — ???UPDATE di deskripsi Roblox");
+  assert.ok(baru.body.includes("https://www.roblox.com/games/114787762634746/") && baru.body.includes("belum ada, gamenya baru ditemukan bot"));
+  assert.ok(isi({}).body.includes("https://www.roblox.com/discover/?Keyword=fight-chickens"));
+  // Sudah di situs: placeId dipakai kalau rootPlaceId kosong, dan halaman kita ikut kalau ada kodenya.
+  const roblox = { games: { a: { name: "A", slug: "game-a", placeId: 9 }, b: { name: "B", rootPlaceId: 8 } }, active: [{ game: "a", code: "X" }] };
+  assert.deepEqual(tautanGame("a", { roblox }), { nama: "A", roblox: "https://www.roblox.com/games/9/", halaman: "https://kodegg.com/id/roblox/game-a/" });
+  assert.equal(tautanGame("b", { roblox }).halaman, null);
 });

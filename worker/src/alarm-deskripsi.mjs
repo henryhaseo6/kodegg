@@ -14,6 +14,13 @@ export const penandaDeskripsi = (game, kode) => `<!-- kodegg-cek-deskripsi:${gam
 // Teks pihak ketiga: "@nama" tak boleh jadi sebutan GitHub sungguhan, ` tak boleh memecah format.
 const aman = (t) => String(t ?? "").replace(/@/g, "@\u200b").replace(/`/g, "'").replace(/<!--|-->/g, "");
 
+/** Tautan untuk mengecek: halaman Roblox gamenya, dan halaman kita kalau gamenya sudah punya kode di sana. Murni. */
+export function tautanGame(game, { roblox = {}, asal = null } = {}) {
+  const g = roblox.games?.[game] ?? {}, place = g.rootPlaceId ?? g.placeId ?? asal?.placeId ?? null;
+  const tayang = !!g.name && [...(roblox.active ?? []), ...(roblox.archive ?? [])].some((c) => c.game === game);
+  return { nama: g.name ?? asal?.nama ?? game, roblox: place ? `https://www.roblox.com/games/${place}/` : null, halaman: tayang ? `https://kodegg.com/id/roblox/${g.slug ?? game}/` : null };
+}
+
 /** Baris deskripsi yang memuat salah satu kode, dengan satu baris di atas & bawahnya. */
 function kutipan(teks, kode) {
   const baris = String(teks ?? "").split("\n");
@@ -37,10 +44,9 @@ export function raguDeskripsi({ kodeAi, terkini = {}, roblox = {}, issues = [], 
     const beres = new Set([...(kenal.get(game) ?? []), ...[...(h.kode ?? []), ...(h.hapus ?? [])].map((k) => inti(k.kode))]);
     const kode = h.ragu.filter((k, i, a) => !beres.has(inti(k)) && a.findIndex((x) => inti(x) === inti(k)) === i && !isiLama.includes(penandaDeskripsi(game, k)));
     if (!kode.length) continue;
-    const g = roblox.games?.[game] ?? {};
+    const t = tautanGame(game, { roblox, asal: terkini[game]?.asal });
     hasil.push({
-      game, kode, versi: h.versi, catatan: h.catatan ?? "", nama: g.name ?? game,
-      url: g.rootPlaceId ? `https://www.roblox.com/games/${g.rootPlaceId}/` : null,
+      game, kode, versi: h.versi, catatan: h.catatan ?? "", nama: t.nama, url: t.roblox, halaman: t.halaman,
       teks: terkini[game]?.sidik === h.sidik ? kutipan(terkini[game].teks, kode) : "",
       diterima: (h.kode ?? []).map((k) => k.kode),
     });
@@ -56,13 +62,15 @@ export function isiIssueDeskripsi(x, { mention = null, runUrl = null } = {}) {
     "Bot tidak yakin ini kode atau bukan, jadi belum ditampilkan di situs — tolong cek manual.",
     "",
     `**Yang diragukan:** ${x.kode.map(tik).join(", ")}`,
-    `**Game:** ${aman(x.nama)}${x.url ? ` · ${x.url}` : ""}`,
+    `**Game:** ${aman(x.nama)}`,
+    `**Sumbernya (deskripsi resmi di Roblox):** ${x.url ?? `tautannya belum tersimpan, cari di https://www.roblox.com/discover/?Keyword=${encodeURIComponent(x.nama)}`}`,
+    `**Halaman di KodeGG:** ${x.halaman ?? "belum ada, gamenya baru ditemukan bot"}`,
     `**Deskripsi berubah:** ${x.versi} (UTC)`,
     `**Kode lain yang sudah lolos dari deskripsi ini:** ${x.diterima.length ? x.diterima.map(tik).join(", ") : "tidak ada"}`,
   ];
   if (x.catatan) baris.push("", `**Kenapa ragu (catatan AI):** ${aman(x.catatan).replace(/\s+/g, " ")}`);
   if (x.teks) baris.push("", "**Bunyi deskripsinya:**", "~~~~text", x.teks.replace(/^~{3,}/gm, ""), "~~~~");
-  baris.push("", "**Kalau ternyata kode:** kirim ke Claude, nanti dimasukkan dan aturan bacanya diperbaiki.", "**Kalau bukan kode:** tutup saja issue ini, tak akan dikirim lagi.");
+  baris.push("", "**Cara cek:** buka tautan Roblox di atas dan cari kodenya di deskripsi, lalu coba tukarkan di dalam game.", "**Kalau ternyata kode:** kirim ke Claude, nanti dimasukkan dan aturan bacanya diperbaiki.", "**Kalau bukan kode:** tutup saja issue ini, tak akan dikirim lagi.");
   if (runUrl) baris.push("", `Run: ${runUrl}`);
   if (mention) baris.push("", `@${mention}`);
   return { title: `[CEK KODE] ${x.nama} — ${x.kode.slice(0, 3).join(", ")}${x.kode.length > 3 ? ` +${x.kode.length - 3}` : ""} di deskripsi Roblox`, body: baris.join("\n") };
