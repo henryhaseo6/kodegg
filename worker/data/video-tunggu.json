@@ -1,85 +1,6 @@
 {
  "v": 1,
  "game": {
-  "mobile:gi": {
-   "nama": "Genshin Impact",
-   "slug": "genshin-impact",
-   "pemain": 0,
-   "jenis": "baru",
-   "sejak": "2026-12-31T17:07:21.148Z",
-   "kode": [
-    {
-     "code": "GENSHIN2026RADIO",
-     "reward": "Primogem ×30 · Hero's Wit ×3 · Mystic Enhancement Ore ×3",
-     "baru": true,
-     "s": "0ff089a638",
-     "putusan": "ok"
-    },
-    {
-     "code": "QDXMSYFHENDJ",
-     "reward": "Primogem ×60 · Adventurer's Experience ×5",
-     "s": "8f0385664d",
-     "putusan": "ok"
-    },
-    {
-     "code": "IVYYO2VAPJW4",
-     "reward": "Primogem ×60 · Adventurer's Experience ×5",
-     "s": "7d28bd61b3",
-     "putusan": "ok"
-    },
-    {
-     "code": "Tsaritsa",
-     "reward": "Primogem ×30 · Mora ×20000 · Hero's Wit ×2",
-     "s": "f45de756bb",
-     "putusan": "ok"
-    },
-    {
-     "code": "HappyNewYear",
-     "reward": "Mora ×20000 · Grace of Everwinter ×1 · Hero's Wit ×3 · Order of the Morning ×1 · Hoarfrost Soup ×1 · Iridescent Aria ×1 · \"Energy-Replenishing Meal\" ×1",
-     "endsAt": "2027-01-09T16:00:00.000Z",
-     "s": "b6570c1c90",
-     "putusan": "ok"
-    },
-    {
-     "code": "IVYY41SS212I",
-     "reward": "Primogem ×60 · Adventurer's Experience ×5",
-     "s": "2e4773231c",
-     "putusan": "ok"
-    },
-    {
-     "code": "QIZSPTZEZGVG",
-     "reward": "Primogem ×60 · Adventurer's Experience ×5",
-     "s": "77c29e13f1",
-     "putusan": "ok"
-    },
-    {
-     "code": "IVYY6F3FI6ZM",
-     "reward": "Primogem ×60 · Adventurer's Experience ×5",
-     "s": "7dbc14b25c",
-     "putusan": "ok"
-    },
-    {
-     "code": "ULBBS93Q1I7R",
-     "reward": "Mora ×10000 · Adventurer's Experience ×10 · Fine Enhancement Ore ×5 · Jueyun Chili Chicken ×5 · Stir-Fried Fish Noodles ×5",
-     "s": "2b7bfae98f",
-     "putusan": "ok"
-    },
-    {
-     "code": "AmongSnezhnaya",
-     "reward": "Mora ×20000 · Hero's Wit ×3 · Rimecurrant Ice Cream ×1 · Mint Jelly ×1",
-     "s": "a4efd8a4d8",
-     "putusan": "ok"
-    }
-   ],
-   "titip": [
-    {
-     "code": "GENSHIN2026RADIO",
-     "game": "gi",
-     "gameName": "Genshin Impact",
-     "reward": "Primogem ×30 · Hero's Wit ×3 · Mystic Enhancement Ore ×3"
-    }
-   ]
-  },
   "mobile:e7": {
    "nama": "Epic Seven",
    "slug": "epic-seven",
@@ -1647,7 +1568,7 @@
   "roblox:native-southerner": {
    "nama": "คนใต้เนทีฟ - Native Southerner",
    "slug": "native-southerner",
-   "pemain": 30497,
+   "pemain": 28171,
    "jenis": "baru",
    "sejak": "2026-12-31T17:29:45.133Z",
    "kode": [
@@ -1744,7 +1665,7 @@
   "roblox:ragdoll-prison": {
    "nama": "Ragdoll Prison",
    "slug": "ragdoll-prison",
-   "pemain": 26084,
+   "pemain": 25735,
    "jenis": "baru",
    "sejak": "2026-12-31T18:48:09.063Z",
    "kode": [
@@ -1780,7 +1701,7 @@
   "roblox:ishin": {
    "nama": "Ishin",
    "slug": "ishin",
-   "pemain": 2530,
+   "pemain": 2438,
    "jenis": "baru",
    "sejak": "2026-12-31T18:48:09.063Z",
    "kode": [
@@ -1816,7 +1737,7 @@
   "roblox:unread": {
    "nama": "Unread",
    "slug": "unread",
-   "pemain": 741,
+   "pemain": 820,
    "jenis": "baru",
    "sejak": "2026-12-31T18:48:09.063Z",
    "kode": [
@@ -1915,7 +1836,7 @@
   "roblox:1-slash-per-click": {
    "nama": "+1 Slash Per Click!",
    "slug": "1-slash-per-click",
-   "pemain": 41581,
+   "pemain": 41662,
    "jenis": "susulan",
    "sejak": "2026-12-31T18:48:09.063Z",
    "kode": [
@@ -1939,7 +1860,7 @@
   "roblox:keeper-clash-soccer-free-kicks-1v1": {
    "nama": "Keeper Clash Soccer Free Kicks 1v1",
    "slug": "keeper-clash-soccer-free-kicks-1v1",
-   "pemain": 4210,
+   "pemain": 4172,
    "jenis": "susulan",
    "sejak": "2026-12-31T18:48:09.063Z",
    "kode": [

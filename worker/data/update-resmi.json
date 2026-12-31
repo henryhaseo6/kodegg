@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T18:47:41.041Z",
+ "updatedAt": "2026-12-31T19:07:03.466Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -10992,6 +10992,43 @@
   ],
   "ragdoll-soccer": [
    {
+    "id": "1588269921916166396",
+    "waktu": "2026-12-31T18:57:16.961Z",
+    "url": "https://discord.com/channels/1567118206815051927/1567261204454449355/1588269833617936395",
+    "jenis": "update",
+    "judul": {
+     "id": "Stadion klub dan subs",
+     "en": "Club stadiums and subs"
+    },
+    "isi": {
+     "id": "Klub bisa mengubah stadion memakai bank, dan club match sekarang punya sub dan spectator. Weekend League dibatasi maksimal 30 pertandingan dengan 2x coins.",
+     "en": "Clubs can customize their stadium using the bank, and club matches now have subs and spectators. Weekend League is capped at 30 matches with 2x coins."
+    },
+    "rincian": {
+     "id": [
+      "Stadion: bank klub bisa dipakai untuk mengubah stands, menambah billboards/signage/flags, dan mengganti pola serta warna pitch lewat tab customization baru di club menu",
+      "Subs: club match punya sampai 3 subs/spectators, dan pemain bisa keluar sendiri dengan tombol SUB OFF di kanan atas",
+      "Ball cam: tersedia untuk semua pemain, tekan B di KMB, left DPad di console, atau tombol kiri atas di mobile, dan bind bisa diganti",
+      "Scorpion kick: ada variasi passing dan shooting, kick untuk versi rendah dan lob untuk versi lambung, latihannya ada di practice mode di bawah \"Special Kicks\"",
+      "Match rating: dirombak, fielder lebih ringan dihukum saat kehilangan bola, dan rating keeper turun lebih banyak untuk gol tembakan jauh",
+      "Weekend League: maksimal 30 pertandingan, tetap perlu 15-0 untuk main lebih dari 15, seri ditentukan selisih gol lalu siapa yang selesai lebih dulu, dan record tidak bisa lagi direset dengan membayar",
+      "2x coins: aktif di setiap Weekend League untuk pertandingan dan quest",
+      "Aksesori: 17 aksesori baru, termasuk 4 iconic items dan beberapa hairstyle baru"
+     ],
+     "en": [
+      "Stadium: the club bank can be used to change the stands, add billboards/signage/flags, and change the pitch pattern and color from a new customization tab in the club menu",
+      "Subs: club matches have up to 3 subs/spectators, and players can sub themselves off with the SUB OFF button in the top right corner",
+      "Ball cam: available to every player, press B on KMB, left DPad on console, or the top left button on mobile, and the bind can be changed",
+      "Scorpion kick: a new passing and shooting variation, use kick for a low version and lob for a lofted version, with a drill in practice mode under \"Special Kicks\"",
+      "Match ratings: reworked, fielders are punished much less for giving the ball away, and keeper rating drops more for long shot goals",
+      "Weekend League: capped at 30 matches, you still need to go 15-0 to play beyond 15, ties are decided by goal differential and then who finished first, and you can no longer pay to reset your record",
+      "2x coins: active during every Weekend League for matches and quests",
+      "Accessories: 17 new accessories, including 4 iconic items and several new hairstyles"
+     ]
+    },
+    "besar": true
+   },
+   {
     "id": "1586398239320957636",
     "waktu": "2026-12-26T15:00:14.108Z",
     "url": "https://discord.com/channels/1567118206815051927/1567261147118440499/1586936299343061064",
@@ -16627,10 +16664,6 @@
   }
  ],
  "dibaca": {
-  "1585006013701038193": "48bc9c921292",
-  "1585006167149772954": "c3ae34315d00",
-  "1585006123818422325": "13d48facb6ef",
-  "1585009191347839440": "e813a9811f53",
   "1585013451854585939": "b82a8d167b7b",
   "1585025579630982155": "03271203bad1",
   "1585024160609491241": "a84b3cc5195f",
@@ -17103,7 +17136,6 @@
   "1585908284236501120": "df8c398f75ca",
   "1585908349378105489": "6c2b08ebfa1b",
   "1585908407595044875": "ca56c54417ef",
-  "1585009136599643056": "b14e210e1be2",
   "1585915044300988627": "41b3d3486017",
   "1585914854466654249": "f69f636004e1",
   "1585914889548075053": "78d61333fce4",
@@ -18467,7 +18499,11 @@
   "1588261151320440969": "0c920c419792",
   "1588261188410675345": "9212a90e75a8",
   "1588261357072031872": "767051e39f92",
-  "1588261555643088997": "9a4b06219df2"
+  "1588261555643088997": "9a4b06219df2",
+  "1588270088350343289": "4151f4752bed",
+  "1588270752297053159": "cb3647eca1de",
+  "1588270689662723955": "8c3fbf24f533",
+  "1588269921916166396": "3715181aa065"
  },
  "grupPada": [
   "2026-12-31T10:18:31.856Z",

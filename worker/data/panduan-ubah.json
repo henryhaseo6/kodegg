@@ -1928,12 +1928,37 @@
    "pada": "2026-12-31T18:12:55.635Z",
    "sebab": "ditulis",
    "diputus": "2026-12-31T18:48:07.564Z"
+  },
+  {
+   "id": "9192b8572b",
+   "kunci": [
+    "baris",
+    "Ragdoll Weekend League",
+    "Ties"
+   ],
+   "bagian": "Ragdoll Weekend League",
+   "nama": "Ties",
+   "jenis": "berubah",
+   "lama": {
+    "id": "Urutannya ditentukan oleh point differential.",
+    "en": "Ties come down to point differential."
+   },
+   "kutipan": "Ties are decided by goal differential. If goal differential is tied, it is decided by who finished their matches first.",
+   "alasan": "Penentu seri Weekend League berubah dari point differential jadi goal differential, lalu siapa yang selesai duluan.",
+   "baru": {
+    "id": "Urutannya ditentukan oleh goal differential. Kalau masih sama, ditentukan oleh klub yang lebih dulu menyelesaikan pertandingannya.",
+    "en": "Ties come down to goal differential. If goal differential is also tied, it is decided by who finished their matches first."
+   },
+   "game": "ragdoll-soccer",
+   "pesan": "1588269921916166396",
+   "waktu": "2026-12-31T18:57:16.961Z",
+   "url": "https://discord.com/channels/1567118206815051927/1567261204454449355/1588269833617936395",
+   "status": "menunggu",
+   "kurang": "kalimatnya ikut berubah",
+   "pada": "2026-12-31T19:07:12.920Z"
   }
  ],
  "dibaca": {
-  "1585006013701038193": "48bc9c921292",
-  "1585006123818422325": "13d48facb6ef",
-  "1585006167149772954": "c3ae34315d00",
   "1585013451854585939": "b82a8d167b7b",
   "1585030281403043871": "9665784ec52a",
   "1585084764610980476": "befa7e349a23",
@@ -2992,6 +3017,7 @@
   "1588261151320440969": "0c920c419792",
   "1588261188410675345": "9212a90e75a8",
   "1588261357072031872": "767051e39f92",
-  "1588261555643088997": "9a4b06219df2"
+  "1588261555643088997": "9a4b06219df2",
+  "1588269921916166396": "3715181aa065"
  }
 }
