@@ -1010,27 +1010,27 @@
    "kode": [
     {
      "code": "MIRTH",
-     "reward": "Annulith ×50",
+     "reward": "Annulith ×50 + Fons ×20,000 + Senior Hunter Guide ×3",
      "endsAt": "2027-01-30T16:00:00.000Z",
      "baru": true,
-     "s": "1ab7edf1cb",
+     "s": "53255434db",
      "bukti": {
       "sumber": [
        "Discord resmi"
       ],
-      "hadiahSumber": "Annulith ×50",
+      "hadiahSumber": "Annulith ×50 + Fons ×20,000 + Senior Hunter Guide ×3",
       "resmi": [
+       {
+        "asal": "NTE Global Official #🌍┆social-feed",
+        "waktu": "2026-12-31T16:28:45.084000+00:00",
+        "url": "https://discord.com/channels/1224197061889757204/1224240546734673922/1588225402869121168",
+        "teks": "…zFw7lgUjBF4\nVoice of Hethereau | New Year, New Journey\nAs the bells ring in the new year, Pukaland lights up the sky with its grandest fireworks show for one and all.\n\n\"I hope I can do more to help you, Appraiser.\"\n\n🎁 Gift for the Road Ahead 🎁\n▸Redeem Code: MIRTH\n▸Rewards: Annulith ×50, Fons ×20,000, Senior Hunter Guide ×3\n▸Valid Until: Jan 31, 2027, 0:00 (UTC+8)\n\n#NTE #NevernesstoEve..."
+       },
        {
         "asal": "NTE Global Official #🌍┆social-feed",
         "waktu": "2026-12-31T16:04:08.595Z",
         "url": "https://discord.com/channels/1224197061889757204/1224240546734673922/1588226261652606996",
         "teks": "…285775307>\nVoice of Hethereau | New Year, New Journey\n\nAs the bells ring in the new year, Pukaland lights up the sky with its grandest fireworks show for one and all.\n\n\"I hope I can do more to help you, Appraiser.\"\n\n🎁 Gift for the Road Ahead 🎁\n▸Redeem Code: MIRTH\n▸Rewards: Annulith ×50, https://t.co/hJaA88ISuL"
-       },
-       {
-        "asal": "NTE Global Official #🌍┆social-feed",
-        "waktu": "2026-12-31T16:00:43.845Z",
-        "url": "https://discord.com/channels/1224197061889757204/1224240546734673922/1588225402869121168",
-        "teks": "…zFw7lgUjBF4\nVoice of Hethereau | New Year, New Journey\nAs the bells ring in the new year, Pukaland lights up the sky with its grandest fireworks show for one and all.\n\n\"I hope I can do more to help you, Appraiser.\"\n\n🎁 Gift for the Road Ahead 🎁\n▸Redeem Code: MIRTH\n▸Rewards: Annulith ×50, Fons ×20,000, Senior Hunter Guide ×3\n▸Valid Until: Jan 31, 2027, 0:00 (UTC+8)\n\n#NTE #NevernesstoEve..."
        }
       ]
      }
@@ -1073,17 +1073,92 @@
    "titip": [
     {
      "code": "MIRTH",
-     "game": "nte",
-     "gameName": "Neverness to Everness",
-     "reward": "Annulith ×50",
+     "reward": "Annulith ×50 + Fons ×20,000 + Senior Hunter Guide ×3",
+     "date": "2026-12-31T16:28:45.084Z",
+     "firstSeenAt": "2026-12-31T16:12:58.958Z",
      "endsAt": "2027-01-30T16:00:00.000Z"
+    }
+   ]
+  },
+  "roblox:snipe-for-animals": {
+   "nama": "Snipe For Animals",
+   "slug": "snipe-for-animals",
+   "pemain": 100107,
+   "jenis": "baru",
+   "sejak": "2026-12-31T16:38:56.821Z",
+   "kode": [
+    {
+     "code": "TIMELESS",
+     "reward": "2x Money for 5 min",
+     "baru": true,
+     "resmi": true,
+     "s": "856a1f0100",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "Snipe For Animals #codes",
+        "waktu": "2026-12-31T16:16:58.840Z",
+        "url": "https://discord.com/channels/1573670144268574863/1576250868943290388/1588229492294422674",
+        "teks": "### 🏅 FREE 2X MONEY\n> `TIMELESS` → 2x Money for 5 min!"
+       }
+      ]
+     }
+    },
+    {
+     "code": "NEWYEAR",
+     "reward": "Mystery Egg",
+     "baru": true,
+     "resmi": true,
+     "s": "43c00c75ad",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "Snipe For Animals #codes",
+        "waktu": "2026-12-31T16:15:41.281Z",
+        "url": "https://discord.com/channels/1573670144268574863/1576250868943290388/1588229166988398633",
+        "teks": "### 🔮 24H FREE MYSTERY EGG\n> `NEWYEAR` → Mystery Egg!"
+       }
+      ]
+     }
+    },
+    {
+     "code": "GOLDENWEEK",
+     "reward": "2x Money for 5 min",
+     "resmi": true,
+     "s": "c25ddc3e4d",
+     "putusan": "ok"
+    },
+    {
+     "code": "CANDYCANES",
+     "reward": "2x Training for 5 min",
+     "resmi": true,
+     "s": "eab6dee53d",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "code": "NEWYEAR",
+     "reward": "Mystery Egg",
+     "sejak": "2026-12-31T16:15:41.281Z",
+     "resmi": true,
+     "date": "2026-12-31T16:15:41.281Z"
+    },
+    {
+     "code": "TIMELESS",
+     "reward": "2x Money for 5 min",
+     "sejak": "2026-12-31T16:16:58.840Z",
+     "resmi": true,
+     "date": "2026-12-31T16:16:58.840Z"
     }
    ]
   },
   "roblox:prism-runway-show": {
    "nama": "Prism Runway Show",
    "slug": "prism-runway-show",
-   "pemain": 1694,
+   "pemain": 1638,
    "jenis": "baru",
    "sejak": "2026-12-31T16:19:02.418Z",
    "kode": [
@@ -1210,22 +1285,10 @@
    ],
    "titip": [
     {
-     "game": "prism-runway-show",
-     "gameName": "Prism Runway Show",
-     "source": "RoCodes.gg",
-     "sources": [
-      "RoCodes.gg"
-     ],
-     "sourceUrls": {
-      "RoCodes.gg": "https://rocodes.gg/codes/prism-runway-show"
-     },
      "code": "NEWYEARSEVE",
      "reward": "",
      "date": "2026-12-31T15:56:09.669Z",
-     "endsAt": null,
-     "verified": false,
-     "firstSeenAt": "2026-12-31T16:13:16.379Z",
-     "fetchedAt": "2026-12-31T16:13:16.379Z"
+     "firstSeenAt": "2026-12-31T16:13:16.379Z"
     }
    ]
   }
