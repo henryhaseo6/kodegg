@@ -6,7 +6,7 @@
 // Dua pesan #codes dari 17 dan 19 Des diedit menjadi "expired" pada 30 Des 17.11 UTC: UpdateOne, DoIwannaknow, NEWLOBBY, dan AllAges
 // mati. Pesan kode lainnya tidak diedit, jadi tetap aktif.
 // Isi lengkap Update Log 3.0 di dalam game belum kami lihat: daftar di entri Update 3 dari layar game, wiki, dan catatan patch.
-// Tier list 28 Des: versi unit dikenali dari warna bingkai (putih = Multiversal, toska = Secret) dan nama yang terpotong (= sudah evolusi).
+// Tier list 31 Des (gambar Overall dan Support/Buff): versi unit dikenali dari warna bingkai (putih = Multiversal, toska = Secret) dan nama yang terpotong (= sudah evolusi).
 // Formulir lowongan staf dan bundle berbayar dilewati. Tak ada yang diuji di dalam game.
 import { topik, g } from "./doomsday-topik.mjs";
 const t = (id, en) => ({ id, en });
@@ -25,8 +25,11 @@ export default {
   },
   gambarMilik: "Doomsday Defense",
   gambarAsal: t("dari halaman resminya di Roblox, serta screenshot pemain di Discord resminya", "comes from its official Roblox page and player screenshots on its official Discord"),
-  diperbarui: "2026-12-31T04:37:00Z",
+  diperbarui: "2026-12-31T17:36:00Z",
   revisi: [
+    { waktu: "2026-12-31T17:36:00Z", di: ["panduan", "superior"],
+      id: "Ditambah: tier list 31 Desember dengan unit Update 3. Billionaire (Superior) masuk Top 3, Golden Guardian (Solar Ascendant) turun dari A ke C, dan peringkat support ikut diperbarui.",
+      en: "Added: the 31 December tier list with the Update 3 units. Billionaire (Superior) is in the Top 3, Golden Guardian (Solar Ascendant) drops from A to C, and the support ranking is updated too." },
     { waktu: "2026-12-31T04:37:00Z", di: ["panduan", "update"],
       id: "Diperbarui untuk Update 3: dua halaman baru (pemula, serta Superior dan Ring Temple), efek Voidborn yang baru, pity trait per unit, batas reroll dari raid, aturan tim, dan elemen raid Retro City yang tadinya keliru.",
       en: "Updated for Update 3: two new pages (beginner, and Superior with the Ring Temple), the new Voidborn effect, trait pity per unit, the raid reroll limit, the team rule, and the Retro City raid element, which was wrong before." },
@@ -52,19 +55,19 @@ export default {
     "Move to a new server and try again. The developer has said more than once that a patch and its codes only work in new servers. The developer marked the codes from 17 and 19 December as expired on 30 December.",
   ),
   tier: {
-    judul: t("Tier list unit, 28 Desember 2026", "Unit tier list, 28 December 2026"),
+    judul: t("Tier list unit, 31 Desember 2026", "Unit tier list, 31 December 2026"),
     ket: t(
-      "Dari #tierlist di Discord resminya, sebelum Update 3, jadi unit barunya belum ada. Ini pendapat pembuatnya. Unit yang sama muncul lebih dari sekali karena bentuk biasa dan bentuk evolusinya dinilai terpisah.",
-      "From #tierlist on the official Discord, before Update 3, so the new units are missing. It is its maker's opinion. The same unit can appear more than once, because its basic and evolved forms are ranked separately.",
+      "Dari #tierlist di Discord resminya, sudah termasuk unit Update 3. Ini pendapat pembuatnya, dan peringkatnya masih bisa berubah. Unit yang sama muncul lebih dari sekali karena bentuk biasa dan bentuk evolusinya dinilai terpisah.",
+      "From #tierlist on the official Discord, with the Update 3 units included. It is its maker's opinion, and ranks can still change. The same unit can appear more than once, because its basic and evolved forms are ranked separately.",
     ),
     daftar: [
       { nama: t("Semua unit", "All units"),
-        S: "Mech Overlord (Omega Protocol), God Emperor, Golden Guardian (Do I Wanna Know)",
-        A: "Spider vs Men, Magnetic Overlord, Mech Overlord, Metal Overlord, Laser Eye (Optic Overlord), Deceiver (Trickster King), Golden Guardian (Solar Ascendant)" },
+        S: "Billionaire (Superior), Mech Overlord (Omega Protocol), God Emperor, Golden Guardian (Do I Wanna Know), Spider vs Men, Martial Prodigy (Ringbound Master), Crimson Vigilante (Blind Justice)",
+        A: "Laser Eye (Optic Overlord), Magnetic Overlord, Mech Overlord, Metal Overlord, Smoke Acrobat (Riftwalker)" },
     ],
     bawah: t(
-      "Ketiga unit teratas adalah Multiversal, jadi itu tujuan akhirmu. Mech Overlord dan Metal Overlord sudah masuk A sebelum dievolusi. Tier B ke bawah ada di bagian berikutnya.",
-      "The top three are all Multiversal units, so they are your long-term goal. Mech Overlord and Metal Overlord already reach A before evolving. Tier B and below are in the next section.",
+      "Tiga unit pertama, dari Billionaire (Superior) sampai God Emperor, punya baris sendiri bernama Top 3 di atas S. Ketiganya Multiversal, jadi itu tujuan akhirmu. Laser Eye (Optic Overlord) dinilai dengan relic-nya terpasang. Mech Overlord dan Metal Overlord sudah masuk A sebelum dievolusi. Tier B ke bawah ada di bagian berikutnya.",
+      "The first three units, from Billionaire (Superior) to God Emperor, have their own row above S, called Top 3. All of them are Multiversal, so they are your long-term goal. Laser Eye (Optic Overlord) was ranked with his relic on. Mech Overlord and Metal Overlord already reach A before evolving. Tier B and below are in the next section.",
     ),
   },
   tabel: [
@@ -167,16 +170,16 @@ export default {
     {
       judul: t("Tier B ke bawah dan peran khusus", "Tier B and below, and special roles"),
       ket: t(
-        "Lanjutan tier list 28 Desember 2026, sebelum Update 3. \"Evolusi\" berarti bentuk sesudah evolusi pertamanya.",
-        "The rest of the 28 December 2026 tier list, before Update 3. \"Evolved\" means the form after the first evolution.",
+        "Lanjutan tier list 31 Desember 2026. Peringkat support dari daftar Support/Buff di hari yang sama. \"Evolusi\" berarti bentuk sesudah evolusi pertamanya.",
+        "The rest of the 31 December 2026 tier list. The support ranks come from the Support/Buff list of the same day. \"Evolved\" means the form after the first evolution.",
       ),
       baris: [
-        { nama: "B", id: "Web Slinger (Secret), Phantom Maiden (evolusi), Polarity (evolusi), Deceiver, Card Gambler (Royal Flush), Golden Guardian, Inferno (Supernova), Stone Titan (evolusi), serta Crimson Merc and Feral Berserker.", en: "Web Slinger (Secret), Phantom Maiden (evolved), Polarity (evolved), Deceiver, Card Gambler (Royal Flush), Golden Guardian, Inferno (Supernova), Stone Titan (evolved), and Crimson Merc and Feral Berserker." },
-        { nama: "C", id: "Versi evolusi Billionaire, Crescent Vigilante, Storm Bringer, Glacial Guardian, Primal Genius, dan Crimson Merc, ditambah Polarity, Webbed Vigilante, Inferno, dan Stone Titan.", en: "The evolved forms of Billionaire, Crescent Vigilante, Storm Bringer, Glacial Guardian, Primal Genius and Crimson Merc, plus Polarity, Webbed Vigilante, Inferno and Stone Titan." },
-        { nama: t("D dan F", "D and F"), id: "Unit Rare, Epic, dan Legendary ada di F, kecuali unit farm The Tycoon dan Billionaire. Sentinel dan Feral Berserker yang belum dievolusi juga di F. Sebagian besar Mythic lain yang belum dievolusi ada di D, termasuk Phantom Maiden, Laser Eye, dan Storm Bringer.", en: "Rare, Epic and Legendary units sit in F, except the farm units The Tycoon and Billionaire. Sentinel and unevolved Feral Berserker are in F too. Most other unevolved Mythics are in D, including Phantom Maiden, Laser Eye and Storm Bringer." },
-        { nama: "Sub leader", id: "Berurutan: Mech Overlord, Metal Overlord, Deceiver, Crimson Merc and Feral Berserker, Web Slinger, Webbed Vigilante, Inferno, Stone Titan, Card Gambler. Semuanya versi Secret.", en: "In this order: Mech Overlord, Metal Overlord, Deceiver, Crimson Merc and Feral Berserker, Web Slinger, Webbed Vigilante, Inferno, Stone Titan, Card Gambler. All of them in their Secret form." },
-        { nama: t("Support dan buff", "Support and buffs"), id: "Phantom Maiden di urutan pertama, disusul Web Slinger, Glacial Guardian, dan Primal Genius.", en: "Phantom Maiden comes first, followed by Web Slinger, Glacial Guardian and Primal Genius." },
-        { nama: t("Starter dan farm", "Starters and farms"), id: "Starter: Phantom Maiden, Billionaire (Iron Vanguard), dan Primal Genius. Farm: The Tycoon dan Billionaire.", en: "Starters: Phantom Maiden, Billionaire (Iron Vanguard) and Primal Genius. Farms: The Tycoon and Billionaire." },
+        { nama: "B", id: "Deceiver (Trickster King), Phantom Maiden (evolusi), Red Comrade (Scarlet Bulwark), Web Slinger (Secret), Phase Thief (Untouchable), Martial Prodigy, Card Gambler (Royal Flush), Deceiver, serta Crimson Merc and Feral Berserker.", en: "Deceiver (Trickster King), Phantom Maiden (evolved), Red Comrade (Scarlet Bulwark), Web Slinger (Secret), Phase Thief (Untouchable), Martial Prodigy, Card Gambler (Royal Flush), Deceiver, and Crimson Merc and Feral Berserker." },
+        { nama: "C", id: "Versi evolusi Polarity, Golden Guardian (Solar Ascendant), Stone Titan, Inferno (Supernova), Billionaire (Iron Vanguard), Crescent Vigilante, Storm Bringer, Glacial Guardian, Primal Genius, dan Crimson Merc, ditambah Polarity yang belum dievolusi dan Webbed Vigilante.", en: "The evolved forms of Polarity, Golden Guardian (Solar Ascendant), Stone Titan, Inferno (Supernova), Billionaire (Iron Vanguard), Crescent Vigilante, Storm Bringer, Glacial Guardian, Primal Genius and Crimson Merc, plus unevolved Polarity and Webbed Vigilante." },
+        { nama: t("D dan F", "D and F"), id: "Hampir semua Mythic yang belum dievolusi ada di D, termasuk Golden Guardian, Inferno, Laser Eye, Phantom Maiden, Smoke Acrobat, dan Phase Thief. Elastic Genius tetap di D sesudah dievolusi, sama seperti bentuk evolusi Feral Berserker dan Tiny Titan. Di F ada unit Rare, Epic, dan Legendary, Sentinel, serta Feral Berserker yang belum dievolusi. The Tycoon dan Billionaire dinilai terpisah sebagai unit farm.", en: "Almost every unevolved Mythic is in D, including Golden Guardian, Inferno, Laser Eye, Phantom Maiden, Smoke Acrobat and Phase Thief. Elastic Genius stays in D after evolving, and so do the evolved forms of Feral Berserker and Tiny Titan. F holds the Rare, Epic and Legendary units, Sentinel and unevolved Feral Berserker. The Tycoon and Billionaire are listed separately as farm units." },
+        { nama: "Sub leader", id: "Berurutan: Mech Overlord, Martial Prodigy (Ringbound Master), Crimson Vigilante (Blind Justice), Metal Overlord, Deceiver (Trickster King), Crimson Merc and Feral Berserker, Web Slinger, Webbed Vigilante, Magnetic Overlord, Inferno, Stone Titan, Card Gambler. Semuanya versi Secret.", en: "In this order: Mech Overlord, Martial Prodigy (Ringbound Master), Crimson Vigilante (Blind Justice), Metal Overlord, Deceiver (Trickster King), Crimson Merc and Feral Berserker, Web Slinger, Webbed Vigilante, Magnetic Overlord, Inferno, Stone Titan, Card Gambler. All of them in their Secret form." },
+        { nama: t("Support dan buff", "Support and buffs"), id: "S: Phantom Maiden (evolusi), Billionaire (Superior), dan Smoke Acrobat (Riftwalker). A: Web Slinger (Secret), Glacial Guardian (evolusi), dan Inferno (Supernova). B: Stone Titan dan Primal Genius versi evolusi, Spider vs Men, dan Webbed Vigilante. Daftarnya masih berlanjut sampai F. Sentinel hanya menguatkan Metal Overlord dan God Emperor.", en: "S: Phantom Maiden (evolved), Billionaire (Superior) and Smoke Acrobat (Riftwalker). A: Web Slinger (Secret), Glacial Guardian (evolved) and Inferno (Supernova). B: the evolved Stone Titan and Primal Genius, Spider vs Men and Webbed Vigilante. The list goes on down to F. Sentinel only buffs Metal Overlord and God Emperor." },
+        { nama: t("Starter, farm, dan Tournament", "Starters, farms and Tournament"), id: "Starter: Phantom Maiden (evolusi), Billionaire (Iron Vanguard), dan Primal Genius (evolusi). Farm: Billionaire dan The Tycoon. Untuk Tournament cuma satu yang disebut, Mech Overlord (Omega Protocol).", en: "Starters: Phantom Maiden (evolved), Billionaire (Iron Vanguard) and Primal Genius (evolved). Farms: Billionaire and The Tycoon. For the Tournament it names just one, Mech Overlord (Omega Protocol)." },
       ],
     },
     {
