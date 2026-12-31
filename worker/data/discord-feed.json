@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T11:25:49.966Z",
+ "updatedAt": "2026-12-31T11:41:48.131Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -26,7 +26,7 @@
  "lastIds": {
   "1582806347139907654": "1588135449535185037",
   "1582830229150499087": "1588081145197756551",
-  "1583047144301006979": "1588153270805987410",
+  "1583047144301006979": "1588156825281368169",
   "1583056298260439101": "1586611602621333596",
   "1583072703068373043": "1588152528510517344",
   "1583100724567609525": "1584285119391338707",
@@ -20882,6 +20882,33 @@
    "kode": [],
    "kandidat": [],
    "cuplikan": "Miraland's Best of 2026 One final award is still up for grabs! According to our reliable sources, this year's confirmed winners are: Most Unforgettable to Momo: BBQ Best Excuse for a Detour: Whimstar Best Navigation Award: Bling Most Popular Pink-Haired Stylist of the Year: Nikki"
+  },
+  {
+   "id": "1588156825281368169",
+   "waktu": "2026-12-31T11:28:13.674000+00:00",
+   "game": "zzz",
+   "platform": "mobile",
+   "server": "Zenless Zone Zero Official",
+   "url": "https://discord.com/channels/951972846152859699/972767979752275988/1588143000830091276",
+   "channelAsal": "Zenless Zone Zero Official #twitter-feed",
+   "kode": [
+    {
+     "code": "SEASUNBRINGER",
+     "reward": null,
+     "endsAt": null
+    }
+   ],
+   "gambar": 1,
+   "kanal": "1583047144301006979",
+   "kandidat": [
+    {
+     "kode": "SEASUNBRINGER",
+     "status": "aktif"
+    }
+   ],
+   "cuplikan": "https://vxtwitter.com/ZZZ_EN/status/2138583444678492226 This one, this one, and this one—I want them all! Thank you @ericx_gasi for the amazing artwork! #ZZZSEAYearEnd #Sunbringer #zenlesszonezero Redeem Code: SEASUNBRINGER ``💖75 🔁8``",
+   "ai": true,
+   "gambarSejak": "2026-12-31T11:41:48.099Z"
   }
  ]
 }

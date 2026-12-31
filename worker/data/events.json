@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T11:26:11.392Z",
+  "updatedAt": "2026-12-31T11:42:05.749Z",
   "counts": {
     "active": 63,
     "archived": 200
@@ -258,30 +258,6 @@
       "url": "https://www.hoyolab.com/article/47788146"
     },
     {
-      "game": "zzz",
-      "gameName": "Zenless Zone Zero",
-      "type": "event",
-      "typeName": null,
-      "title": {
-        "en": "[Polychrome Rewards] Zenless Zone Zero × Honkai: Star Rail Crossover Is Now Live Join the Discussion to Win a Comment Decoration",
-        "id": "[Hadiah Polychrome] Kolaborasi Zenless Zone Zero × Honkai: Star Rail Dimulai Ikuti Diskusi dan Menangkan Dekorasi Komentar"
-      },
-      "subtitle": "",
-      "desc": {
-        "en": "The Zenless Zone Zero × Honkai: Star Rail crossover is officially live! Log in to claim the limited S-Rank Agent Robin! The collab event \"Lost in a Theatrical Dream\" is now underway. Join Kafka and Robin to finish shooting the series \"Ere P",
-        "id": "Kolaborasi Zenless Zone Zero × Honkai: Star Rail resmi dimulai! Login untuk mendapatkan Agen Tier-S terbatas \"Robin\"! Event kolaborasi \"Tidak Ada Tempat untuk Mimpi\" telah dimulai. Proxy akan bekerja sama dengan Kafka dan Robin untuk menyel"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/01/f1819d879292170c666565a83f52856a_57460301821510716.png",
-      "startsAt": "2026-12-02T02:00:00.000Z",
-      "endsAt": "2027-01-04T15:59:59.000Z",
-      "postedAt": "2026-12-02T02:00:08.000Z",
-      "characters": [],
-      "weapons": [],
-      "rewards": [],
-      "source": "HoYoLAB",
-      "url": "https://www.hoyolab.com/article/47628511"
-    },
-    {
       "game": "gi",
       "gameName": "Genshin Impact",
       "type": "event",
@@ -304,6 +280,30 @@
       "rewards": [],
       "source": "HoYoLAB",
       "url": "https://www.hoyolab.com/article/47808675"
+    },
+    {
+      "game": "zzz",
+      "gameName": "Zenless Zone Zero",
+      "type": "event",
+      "typeName": null,
+      "title": {
+        "en": "[Polychrome Rewards] Zenless Zone Zero × Honkai: Star Rail Crossover Is Now Live Join the Discussion to Win a Comment Decoration",
+        "id": "[Hadiah Polychrome] Kolaborasi Zenless Zone Zero × Honkai: Star Rail Dimulai Ikuti Diskusi dan Menangkan Dekorasi Komentar"
+      },
+      "subtitle": "",
+      "desc": {
+        "en": "The Zenless Zone Zero × Honkai: Star Rail crossover is officially live! Log in to claim the limited S-Rank Agent Robin! The collab event \"Lost in a Theatrical Dream\" is now underway. Join Kafka and Robin to finish shooting the series \"Ere P",
+        "id": "Kolaborasi Zenless Zone Zero × Honkai: Star Rail resmi dimulai! Login untuk mendapatkan Agen Tier-S terbatas \"Robin\"! Event kolaborasi \"Tidak Ada Tempat untuk Mimpi\" telah dimulai. Proxy akan bekerja sama dengan Kafka dan Robin untuk menyel"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/01/f1819d879292170c666565a83f52856a_57460301821510716.png",
+      "startsAt": "2026-12-02T02:00:00.000Z",
+      "endsAt": "2027-01-04T15:59:59.000Z",
+      "postedAt": "2026-12-02T02:00:08.000Z",
+      "characters": [],
+      "weapons": [],
+      "rewards": [],
+      "source": "HoYoLAB",
+      "url": "https://www.hoyolab.com/article/47628511"
     },
     {
       "game": "gi",
@@ -392,30 +392,6 @@
       "type": "event",
       "typeName": null,
       "title": {
-        "en": "[Zenless Zone Zero × Honkai: Star Rail Crossover] Special Discord Event Now Live!",
-        "id": "Event Spesial Discord \"Kolaborasi Zenless Zone Zero × Honkai: Star Rail\" Telah Dimulai!"
-      },
-      "subtitle": "",
-      "desc": {
-        "en": "Head to the official Zenless Zone Zero Discord and link your account to enter the giveaway for a chance to win Polychromes and merch! Join Now: https://hoyo.link/cFdjxhzIC [Account Link Reward] Link your account to receive Polychrome ×30 an",
-        "id": "Kunjungi Discord resmi Zenless Zone Zero dan hubungkan akunmu untuk mengikuti undian dengan kesempatan memenangkan hadiah Polychrome dan merchandise! Ikuti Sekarang: https://hoyo.link/cFdjxhzIC [Hadiah Penghubungan Akun]"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/23/4955aa035ee5bb82d0368368e02e7504_6901558561793704721.jpg",
-      "startsAt": "2026-12-23T11:00:00.000Z",
-      "endsAt": "2027-01-06T15:59:59.000Z",
-      "postedAt": "2026-12-23T11:00:07.000Z",
-      "characters": [],
-      "weapons": [],
-      "rewards": [],
-      "source": "HoYoLAB",
-      "url": "https://www.hoyolab.com/article/47918093"
-    },
-    {
-      "game": "zzz",
-      "gameName": "Zenless Zone Zero",
-      "type": "event",
-      "typeName": null,
-      "title": {
         "en": "Resounding Ridu, Celebration of Wishes",
         "id": "Perayaan Harapan dalam Semarak Ridu"
       },
@@ -433,6 +409,30 @@
       "rewards": [],
       "source": "HoYoLAB",
       "url": "https://www.hoyolab.com/article/48002249"
+    },
+    {
+      "game": "zzz",
+      "gameName": "Zenless Zone Zero",
+      "type": "event",
+      "typeName": null,
+      "title": {
+        "en": "[Zenless Zone Zero × Honkai: Star Rail Crossover] Special Discord Event Now Live!",
+        "id": "Event Spesial Discord \"Kolaborasi Zenless Zone Zero × Honkai: Star Rail\" Telah Dimulai!"
+      },
+      "subtitle": "",
+      "desc": {
+        "en": "Head to the official Zenless Zone Zero Discord and link your account to enter the giveaway for a chance to win Polychromes and merch! Join Now: https://hoyo.link/cFdjxhzIC [Account Link Reward] Link your account to receive Polychrome ×30 an",
+        "id": "Kunjungi Discord resmi Zenless Zone Zero dan hubungkan akunmu untuk mengikuti undian dengan kesempatan memenangkan hadiah Polychrome dan merchandise! Ikuti Sekarang: https://hoyo.link/cFdjxhzIC [Hadiah Penghubungan Akun]"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/23/4955aa035ee5bb82d0368368e02e7504_6901558561793704721.jpg",
+      "startsAt": "2026-12-23T11:00:00.000Z",
+      "endsAt": "2027-01-06T15:59:59.000Z",
+      "postedAt": "2026-12-23T11:00:07.000Z",
+      "characters": [],
+      "weapons": [],
+      "rewards": [],
+      "source": "HoYoLAB",
+      "url": "https://www.hoyolab.com/article/47918093"
     },
     {
       "game": "tot",
