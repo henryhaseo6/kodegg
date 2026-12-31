@@ -30,8 +30,9 @@ export default {
       "The best classes, how to use the Mace and wind charges, how much SR each rank needs, and how to get each cape.",
     ),
   },
-  diperbarui: "2026-12-30T11:23:00Z",
+  diperbarui: "2026-12-31T05:24:00Z",
   revisi: [
+    { waktu: "2026-12-31T05:24:00Z", di: ["update"], id: "Dibetulkan: tidak ada update pada 2 Januari. Developer menulis update berikutnya mungkin keluar hari Sabtu sesudahnya, 9 Januari 2027.", en: "Corrected: there is no update on 2 January. The developer said the next one may come the Saturday after, 9 January 2027." },
     { waktu: "2026-12-30T11:23:00Z", di: ["panduan"], id: "Tiga halaman topik baru membahas class terbaik, cara memakai Mace, wind charge, Trident, dan Spear, serta SR untuk tiap rank di Ranked.", en: "Three new topic pages cover the best classes, how to use the Mace, wind charges, Trident and Spear, and how much SR each Ranked rank needs." },
   ],
   ringkas: t(
@@ -143,8 +144,8 @@ export default {
     },
     {
       soal: "update",
-      id: ["Kapan update berikutnya?", "Pada 28 Desember developer menulis ingin merilis update hari Sabtu, 2 Januari 2027, tapi belum punya ide dan meminta saran pemain. Belum ada tanggal pasti, dan catatan lengkap Update 4 juga belum terbit."],
-      en: ["When is the next update?", "On 28 December the developer said they want to release an update on Saturday, 2 January 2027, but had no ideas yet and asked players for suggestions. There is no firm date, and the full Update 4 notes are still missing too."],
+      id: ["Kapan update berikutnya?", "Bukan 2 Januari. Pada 31 Desember developer menulis tidak ada update minggu ini, dan mungkin baru keluar Sabtu berikutnya, 9 Januari 2027. Sayap limited baru juga segera hadir. Belum ada tanggal pasti, dan catatan lengkap Update 4 juga belum terbit."],
+      en: ["When is the next update?", "Not on 2 January. On 31 December the developer said there is no update this week, and that it may come the following Saturday, 9 January 2027. New limited wings are also coming soon. There is no firm date, and the full Update 4 notes are still missing too."],
     },
     {
       id: ["Season pass berakhir bersama tahun 2026", "Season 1 bernama Sky Brawl dan punya 100 hadiah, dengan jalur gratis dan premium. Menurut hitung mundur di dalam game, season ini berakhir sekitar 1 Januari pukul 07.00 WIB, jadi klaim hadiahmu sebelum itu. Premium hanya berlaku untuk 1 season, menurut seorang pemain."],
