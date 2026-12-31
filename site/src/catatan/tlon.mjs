@@ -19,7 +19,7 @@ export default {
       en: "Which features open at which level, how the classes differ, and which Flower Fairies are in the Link Pools.",
     },
   },
-  diperbarui: "2026-12-28T05:23:00Z",
+  diperbarui: "2026-12-31T10:24:00Z",
   // Gambar utama dari App Store (21 Des 2026).
   gambarAtas: { src: "/assets/catatan/tlon-atas.webp", besar: "/assets/catatan/tlon-atas-1200.webp", lebar: 768, tinggi: 355 },
   gambarMilik: "ArkGames",
@@ -63,9 +63,9 @@ export default {
       en: ["Redeem the Christmas code before 31 December ends", "The four earlier Christmas codes were valid until 31 January, but XMAS2026 only lasts until 31 December 2026. GOBBLE26 from Thanksgiving runs out on the same day."],
     },
     {
-      sampai: "2027-01-02T00:00:00Z",
-      id: ["Kode Tahun Baru", "Sejak 2023 selalu ada kode baru pada 31 Desember atau 1 Januari. Keempat kode Tahun Baru sebelumnya berlaku sampai 31 Januari, tapi yang baru bisa lebih singkat, seperti kode Natal tahun ini."],
-      en: ["New Year code", "Every year since 2023 there has been a new code on 31 December or 1 January. The four earlier New Year codes were valid until 31 January, but the next one may be shorter, like this year's Christmas code."],
+      sampai: "2027-01-16T00:00:00Z",
+      id: ["Tukar kode Tahun Baru NY2027 sampai 15 Januari", "Kodenya keluar 31 Desember 2026. Keempat kode Tahun Baru sebelumnya berlaku sampai 31 Januari, tapi yang ini cuma sampai 15 Januari 2027."],
+      en: ["Redeem the New Year code NY2027 by 15 January", "It came out on 31 December 2026. The four earlier New Year codes were valid until 31 January, but this one only lasts until 15 January 2027."],
     },
     {
       sampai: "2026-12-28T02:00:00Z",
@@ -74,6 +74,7 @@ export default {
     },
   ],
   ejaan: [
+    { kode: "NY2027", id: "huruf besar semua, diikuti angka 2027", en: "all capitals, followed by the number 2027" },
     { kode: "XMAS2026", id: "huruf besar semua, diikuti angka 2026", en: "all capitals, followed by the number 2026" },
     { kode: "GOBBLE26", id: "huruf besar semua, diikuti angka 26", en: "all capitals, followed by the number 26" },
   ],
