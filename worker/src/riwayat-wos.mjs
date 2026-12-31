@@ -1,6 +1,7 @@
 // Riwayat kode Whiteout Survival di Discord resminya, dari ekspor channel pemilik situs 21 Des 2026: #giftcodes
 // (96 pesan sejak Juni 2022) dan #social_media_feed (1.647 pesan; isi postingan Facebook resminya ada di kartu
-// pesannya). 223 kode, semuanya sudah lewat. Yang terbaru (4EmrNaz4a) ada di pengumuman-manual.mjs; jangan didobel.
+// pesannya), ditambah HappyXmas26 dan Bye2026 dari feed Discord. 225 kode; Bye2026 berlaku sampai 6 Jan 2027 23:59 UTC, sisanya
+// sudah lewat. 4EmrNaz4a (16 Des 2026) ada di pengumuman-manual.mjs; jangan didobel.
 // Pengumumannya tak pernah menulis isi hadiah.
 //
 // Kode yang dibagikan dua tahun berturut-turut ditulis sekali, di pengumuman TERAKHIRNYA: Happykid61 (2024 & 2026),
@@ -237,6 +238,8 @@ const RIWAYAT = [
   ["2026-11-24T03:37Z", "f", "1574630120595914783", "OFFICIALSTORE1124", "2026-11-30"],
   ["2026-11-26T13:37Z", "f", "1575505895511687259", "THANKYOU26", "2026-11-30"],
   ["2026-12-05T13:37Z", "f", "1578767389527511180", "NinjaDay", "2026-12-09"],
+  ["2026-12-25T09:37Z", "f", "1585954748484550820", "HappyXmas26", "2026-12-30"],
+  ["2026-12-31T13:37Z", "f", "1588189470178680834", "Bye2026", "2027-01-06"],
 ];
 
 const KANAL = { g: ["973162050333327390", "Whiteout Survival #🎁giftcodes"], f: ["973163367118282802", "Whiteout Survival #📱social_media_feed"], e: ["1093169941974368256", "Whiteout Survival #🎉ongoing_events"] };
