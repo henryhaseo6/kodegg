@@ -1,9 +1,7 @@
 {
  "date": "2026-12-31",
- "todayCount": 51,
+ "todayCount": 52,
  "posted": {
-  "anime-astral-simulator:UPDATE13": true,
-  "anime-astral-simulator:SPIRITS": true,
   "anime-astral-simulator:SANCTUARY": true,
   "anime-astral-simulator:SORRYFORKEYS": true,
   "anime-astral-simulator:SORRYFORKEYS2": true,
@@ -4001,9 +3999,19 @@
   "gi:genshin2026radio": true,
   "e7:happy2027e7": true,
   "nte:mirth": true,
-  "nte:ntegift": true
+  "nte:ntegift": true,
+  "volleyballlegends:NEW_YEAR_SLOT": true,
+  "volleyballlegends:SPIN_INTO_2027": true
  },
  "log": [
+  {
+   "at": "2026-12-31T19:22:02.506Z",
+   "game": "volleyballlegends",
+   "name": "Volleyball Legends",
+   "videoId": "OZ9JF7oO8bQ",
+   "title": "Volleyball Legends Codes (January 2027) 🎁 New Codes — Updated January 1, 2027 | KodeGG",
+   "mode": "upload"
+  },
   {
    "at": "2026-12-31T19:19:17.065Z",
    "game": "nte",
@@ -6397,14 +6405,6 @@
    "name": "Roll for Cars",
    "videoId": "jDFrfzZmDs4",
    "title": "Roll for Cars Codes (December 2026) 🎁 New Codes — Updated December 27, 2026 | KodeGG",
-   "mode": "upload"
-  },
-  {
-   "at": "2026-12-27T09:21:21.316Z",
-   "game": "drag-an-egg",
-   "name": "Drag An Egg",
-   "videoId": "iF__gq4zJZ8",
-   "title": "Drag An Egg Codes (December 2026) 🎁 Kode Terbaru Update 27 Desember 2026 — KodeGG",
    "mode": "upload"
   }
  ],

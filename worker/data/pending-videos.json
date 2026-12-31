@@ -1,112 +1,6 @@
 [
   {
     "platform": "ROBLOX",
-    "id": "volleyballlegends",
-    "name": "Volleyball Legends",
-    "displayName": "Volleyball Legends",
-    "slug": "volleyball-legends",
-    "players": 348720,
-    "redeemNote": {
-      "en": "You must be at least level 15 in the game before you can use codes.",
-      "id": "Kamu harus mencapai level 15 dulu di dalam game sebelum bisa memakai kode."
-    },
-    "alias": null,
-    "rank": 348720,
-    "newCodes": [
-      {
-        "code": "NEW_YEAR_SLOT",
-        "reward": "",
-        "denSejak": "2026-12-31T16:54:15.602Z",
-        "firstSeenAt": "2026-12-31T17:01:47.884Z",
-        "lemah": true,
-        "date": "2026-12-31T16:54:15.602Z"
-      },
-      {
-        "code": "SPIN_INTO_2027",
-        "reward": "",
-        "denSejak": "2026-12-31T16:54:15.602Z",
-        "firstSeenAt": "2026-12-31T17:01:47.884Z",
-        "lemah": true,
-        "date": "2026-12-31T16:54:15.602Z"
-      }
-    ],
-    "activeCount": 5,
-    "fetchedAt": "2026-12-31T17:01:47.884Z",
-    "kodeResmi": [
-      "DAILY_RETURNS",
-      "ENCHO_IS_BACK",
-      "BYE_2026"
-    ],
-    "allCodes": [
-      "DAILY_RETURNS",
-      "ENCHO_IS_BACK",
-      "BYE_2026",
-      "NEW_YEAR_SLOT",
-      "SPIN_INTO_2027"
-    ],
-    "displayCodes": [
-      {
-        "code": "NEW_YEAR_SLOT",
-        "reward": "",
-        "isNew": true
-      },
-      {
-        "code": "SPIN_INTO_2027",
-        "reward": "",
-        "isNew": true
-      },
-      {
-        "code": "DAILY_RETURNS",
-        "reward": "5 Lucky Style Spins",
-        "isNew": false,
-        "endsAt": "2027-01-02T16:30:00Z"
-      },
-      {
-        "code": "ENCHO_IS_BACK",
-        "reward": "5 Lucky Style Spins",
-        "isNew": false,
-        "endsAt": "2027-01-02T16:30:00Z"
-      },
-      {
-        "code": "BYE_2026",
-        "reward": "5 Lucky Ability Spins",
-        "isNew": false,
-        "endsAt": "2027-01-02T16:30:00Z"
-      }
-    ],
-    "descCodes": [
-      {
-        "code": "NEW_YEAR_SLOT",
-        "reward": "",
-        "isNew": true
-      },
-      {
-        "code": "SPIN_INTO_2027",
-        "reward": "",
-        "isNew": true
-      },
-      {
-        "code": "DAILY_RETURNS",
-        "reward": "5 Lucky Style Spins",
-        "isNew": false,
-        "endsAt": "2027-01-02T16:30:00Z"
-      },
-      {
-        "code": "ENCHO_IS_BACK",
-        "reward": "5 Lucky Style Spins",
-        "isNew": false,
-        "endsAt": "2027-01-02T16:30:00Z"
-      },
-      {
-        "code": "BYE_2026",
-        "reward": "5 Lucky Ability Spins",
-        "isNew": false,
-        "endsAt": "2027-01-02T16:30:00Z"
-      }
-    ]
-  },
-  {
-    "platform": "ROBLOX",
     "id": "fisch",
     "name": "Fisch",
     "displayName": "Fisch🎄[🎆NEW YEARS]",
@@ -258,6 +152,278 @@
         "code": "CANDYCANES",
         "reward": "2x Training for 5 min",
         "isNew": false
+      }
+    ]
+  },
+  {
+    "platform": "ROBLOX",
+    "id": "ragdoll-soccer",
+    "name": "Ragdoll Soccer",
+    "displayName": "[❄️] Ragdoll Soccer",
+    "slug": "ragdoll-soccer",
+    "players": 48594,
+    "redeemNote": null,
+    "alias": null,
+    "rank": 48594,
+    "newCodes": [
+      {
+        "code": "STADIUM",
+        "reward": "500 coins",
+        "sejak": "2026-12-31T19:03:53.938Z",
+        "resmi": true,
+        "date": "2026-12-31T19:03:53.938Z"
+      }
+    ],
+    "activeCount": 4,
+    "fetchedAt": "2026-12-31T19:12:57.989Z",
+    "kodeResmi": [
+      "STADIUM",
+      "LEAGUESOON",
+      "WELCOMEBACK",
+      "GOAT7"
+    ],
+    "allCodes": [
+      "STADIUM",
+      "LEAGUESOON",
+      "WELCOMEBACK",
+      "GOAT7"
+    ],
+    "displayCodes": [
+      {
+        "code": "STADIUM",
+        "reward": "500 coins",
+        "isNew": true
+      },
+      {
+        "code": "LEAGUESOON",
+        "reward": "500 coins",
+        "isNew": false
+      },
+      {
+        "code": "WELCOMEBACK",
+        "reward": "500 coins",
+        "isNew": false
+      },
+      {
+        "code": "GOAT7",
+        "reward": "500 coins",
+        "isNew": false
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "STADIUM",
+        "reward": "500 coins",
+        "isNew": true
+      },
+      {
+        "code": "LEAGUESOON",
+        "reward": "500 coins",
+        "isNew": false
+      },
+      {
+        "code": "WELCOMEBACK",
+        "reward": "500 coins",
+        "isNew": false
+      },
+      {
+        "code": "GOAT7",
+        "reward": "500 coins",
+        "isNew": false
+      }
+    ]
+  },
+  {
+    "platform": "ROBLOX",
+    "id": "native-southerner",
+    "name": "คนใต้เนทีฟ - Native Southerner",
+    "displayName": "คนใต้เนทีฟ - Native Southerner",
+    "slug": "native-southerner",
+    "players": 26881,
+    "redeemNote": null,
+    "alias": null,
+    "rank": 26881,
+    "newCodes": [
+      {
+        "code": "HNY2027",
+        "reward": "2 meal coupons, 2 drink coupons, 2 Sea ×2 cards and 2 Land ×2 cards (1h each), 5 auto-fishing tickets (2h each), 2-day rentals of a Lv.2 Hua Thong boat and an Angkot van, 5 Golden Sato seed packs and 5 bail cards",
+        "sejak": "2026-12-31T17:11:36.734Z",
+        "endsAt": "2027-01-14T17:11:36.734Z",
+        "kuota": 3,
+        "kuotaJumlah": 200000,
+        "resmi": true,
+        "date": "2026-12-31T17:11:36.734Z"
+      }
+    ],
+    "activeCount": 11,
+    "fetchedAt": "2026-12-31T19:12:57.989Z",
+    "kodeResmi": [
+      "HNY2027",
+      "KAPONG",
+      "THX60M",
+      "THX10M",
+      "THX3M",
+      "THX2M",
+      "THX1M",
+      "RELEASE"
+    ],
+    "allCodes": [
+      "THX60M",
+      "KAPONG",
+      "THX50M",
+      "THX80K",
+      "THX40M",
+      "THX30M",
+      "THX20M",
+      "THX2M",
+      "THX10M",
+      "RELEASE",
+      "THX1M",
+      "THX3M",
+      "HNY2027"
+    ],
+    "displayCodes": [
+      {
+        "code": "HNY2027",
+        "reward": "2 meal coupons, 2 drink coupons, 2 Sea ×2 cards and 2 Land ×2 cards (1h each), 5 auto-fishing tickets (2h each), 2-day rentals of a Lv.2 Hua Thong boat and an Angkot van, 5 Golden Sato seed packs and 5 bail cards",
+        "isNew": true,
+        "endsAt": "2027-01-14T17:11:36.734Z",
+        "kuota": 3,
+        "kuotaJumlah": 200000
+      },
+      {
+        "code": "KAPONG",
+        "reward": "2 meal coupons, 2 drink coupons, 2 Sea ×2 cards, 2 Land ×2 cards and 18 auto-fishing tickets (1h each), a 1-day Lv.2 Hua Thong boat rental and 5 bail cards",
+        "isNew": false,
+        "endsAt": "2027-01-11T07:14:49.136Z",
+        "kuota": 3,
+        "kuotaJumlah": 200000
+      },
+      {
+        "code": "THX60M",
+        "reward": "2 meal coupons, 2 drink coupons, 2 Sea ×2 cards, 2 Land ×2 cards and 12 auto-fishing tickets (1h each), 1-day party speaker and Angkot rentals, 10 bail cards",
+        "isNew": false,
+        "endsAt": "2027-01-10T14:57:40.582Z",
+        "kuota": 3,
+        "kuotaJumlah": 200000
+      },
+      {
+        "code": "THX10M",
+        "reward": "auto-fishing ticket 3 h, Sea ×2 card 2 h, Land ×2 card 2 h, Huatong boat Lv2 12 h, 10 beta seed packs, 5 bail cards, 1 rice coupon & 1 drink coupon",
+        "isNew": false
+      },
+      {
+        "code": "THX3M",
+        "reward": "auto-fishing ticket 3 h, Sea ×2 card 2 h, Land ×2 card 2 h, Huatong boat Lv2 6 h, 10 beta seed packs, 1 rice coupon & 1 drink coupon",
+        "isNew": false
+      },
+      {
+        "code": "THX2M",
+        "reward": "20,000 cash, auto-fishing ticket 6 h, family trike 12 h, 10 beta seed packs, rice & drink coupons ×2",
+        "isNew": false
+      },
+      {
+        "code": "THX1M",
+        "reward": "15,000 cash, auto-fishing ticket 6 h, Sea ×2 card 2 h, Land ×2 card 2 h, boombox speaker 1 day, 10 beta seed packs",
+        "isNew": false
+      },
+      {
+        "code": "RELEASE",
+        "reward": "2 auto-fishing tickets (3 h each), Sea ×2 card 2 h, Land ×2 card 2 h, boombox speaker 1 day, 10 beta seed packs",
+        "isNew": false
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "HNY2027",
+        "reward": "2 meal coupons, 2 drink coupons, 2 Sea ×2 cards and 2 Land ×2 cards (1h each), 5 auto-fishing tickets (2h each), 2-day rentals of a Lv.2 Hua Thong boat and an Angkot van, 5 Golden Sato seed packs and 5 bail cards",
+        "isNew": true,
+        "endsAt": "2027-01-14T17:11:36.734Z",
+        "kuota": 3,
+        "kuotaJumlah": 200000
+      },
+      {
+        "code": "KAPONG",
+        "reward": "2 meal coupons, 2 drink coupons, 2 Sea ×2 cards, 2 Land ×2 cards and 18 auto-fishing tickets (1h each), a 1-day Lv.2 Hua Thong boat rental and 5 bail cards",
+        "isNew": false,
+        "endsAt": "2027-01-11T07:14:49.136Z",
+        "kuota": 3,
+        "kuotaJumlah": 200000
+      },
+      {
+        "code": "THX60M",
+        "reward": "2 meal coupons, 2 drink coupons, 2 Sea ×2 cards, 2 Land ×2 cards and 12 auto-fishing tickets (1h each), 1-day party speaker and Angkot rentals, 10 bail cards",
+        "isNew": false,
+        "endsAt": "2027-01-10T14:57:40.582Z",
+        "kuota": 3,
+        "kuotaJumlah": 200000
+      },
+      {
+        "code": "THX10M",
+        "reward": "auto-fishing ticket 3 h, Sea ×2 card 2 h, Land ×2 card 2 h, Huatong boat Lv2 12 h, 10 beta seed packs, 5 bail cards, 1 rice coupon & 1 drink coupon",
+        "isNew": false
+      },
+      {
+        "code": "THX3M",
+        "reward": "auto-fishing ticket 3 h, Sea ×2 card 2 h, Land ×2 card 2 h, Huatong boat Lv2 6 h, 10 beta seed packs, 1 rice coupon & 1 drink coupon",
+        "isNew": false
+      },
+      {
+        "code": "THX2M",
+        "reward": "20,000 cash, auto-fishing ticket 6 h, family trike 12 h, 10 beta seed packs, rice & drink coupons ×2",
+        "isNew": false
+      },
+      {
+        "code": "THX1M",
+        "reward": "15,000 cash, auto-fishing ticket 6 h, Sea ×2 card 2 h, Land ×2 card 2 h, boombox speaker 1 day, 10 beta seed packs",
+        "isNew": false
+      },
+      {
+        "code": "RELEASE",
+        "reward": "2 auto-fishing tickets (3 h each), Sea ×2 card 2 h, Land ×2 card 2 h, boombox speaker 1 day, 10 beta seed packs",
+        "isNew": false
+      }
+    ]
+  },
+  {
+    "platform": "ROBLOX",
+    "id": "ragdoll-prison",
+    "name": "Ragdoll Prison",
+    "displayName": "[NEW PRISON] Ragdoll Prison",
+    "slug": "ragdoll-prison",
+    "players": 25661,
+    "redeemNote": null,
+    "alias": null,
+    "rank": 25661,
+    "newCodes": [
+      {
+        "code": "UPDATE32",
+        "reward": "",
+        "sejak": "2026-12-31T17:50:14.978Z",
+        "resmi": true,
+        "date": "2026-12-31T17:50:14.978Z"
+      }
+    ],
+    "activeCount": 1,
+    "fetchedAt": "2026-12-31T19:12:57.989Z",
+    "kodeResmi": [
+      "UPDATE32"
+    ],
+    "allCodes": [
+      "UPDATE32"
+    ],
+    "displayCodes": [
+      {
+        "code": "UPDATE32",
+        "reward": "",
+        "isNew": true
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "UPDATE32",
+        "reward": "",
+        "isNew": true
       }
     ]
   },
@@ -1191,6 +1357,57 @@
   },
   {
     "platform": "ROBLOX",
+    "id": "ishin",
+    "name": "Ishin",
+    "displayName": "[❄️] Ishin",
+    "slug": "ishin",
+    "players": 2284,
+    "redeemNote": {
+      "en": "To use codes in Ishin, you must first join the luure Roblox Community and have 2 hours of playtime.",
+      "links": [
+        {
+          "label": "luure Roblox Community",
+          "url": "https://www.roblox.com/communities/125172787/luure#!/about"
+        }
+      ],
+      "kind": "syarat"
+    },
+    "alias": null,
+    "rank": 2284,
+    "newCodes": [
+      {
+        "code": "NEWYEARS",
+        "reward": "",
+        "sejak": "2026-12-31T16:52:19.969Z",
+        "resmi": true,
+        "date": "2026-12-31T16:52:19.969Z"
+      }
+    ],
+    "activeCount": 1,
+    "fetchedAt": "2026-12-31T19:12:57.989Z",
+    "kodeResmi": [
+      "NEWYEARS"
+    ],
+    "allCodes": [
+      "NEWYEARS"
+    ],
+    "displayCodes": [
+      {
+        "code": "NEWYEARS",
+        "reward": "",
+        "isNew": true
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "NEWYEARS",
+        "reward": "",
+        "isNew": true
+      }
+    ]
+  },
+  {
+    "platform": "ROBLOX",
     "id": "land-or-die",
     "name": "Land or Die",
     "displayName": "Land or Die!🎄",
@@ -1576,6 +1793,139 @@
         "code": "NEWYEAR2027",
         "reward": "",
         "isNew": true
+      }
+    ]
+  },
+  {
+    "platform": "ROBLOX",
+    "id": "unread",
+    "name": "Unread",
+    "displayName": "[🎆] Unread [DETECTIVE MYSTERY]",
+    "slug": "unread",
+    "players": 786,
+    "redeemNote": null,
+    "alias": null,
+    "rank": 786,
+    "newCodes": [
+      {
+        "code": "NEWYEAR",
+        "reward": "",
+        "firstSeenAt": "2026-12-31T18:33:10.371Z",
+        "resmi": true,
+        "date": "2026-12-31T18:33:10.371Z"
+      },
+      {
+        "code": "HELLO2027",
+        "reward": "",
+        "firstSeenAt": "2026-12-31T18:33:10.371Z",
+        "resmi": true,
+        "date": "2026-12-31T18:33:10.371Z"
+      }
+    ],
+    "activeCount": 9,
+    "fetchedAt": "2026-12-31T19:12:57.989Z",
+    "kodeResmi": [
+      "NEWYEAR",
+      "HELLO2027"
+    ],
+    "allCodes": [
+      "FOOTPRINTS",
+      "NAUGHTYLIST",
+      "COCOA",
+      "SNOWDAY",
+      "CASECLOSED",
+      "UPDATE",
+      "LILY",
+      "NEWYEAR",
+      "HELLO2027"
+    ],
+    "displayCodes": [
+      {
+        "code": "NEWYEAR",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "HELLO2027",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "FOOTPRINTS",
+        "reward": "",
+        "isNew": false
+      },
+      {
+        "code": "NAUGHTYLIST",
+        "reward": "",
+        "isNew": false
+      },
+      {
+        "code": "COCOA",
+        "reward": "",
+        "isNew": false
+      },
+      {
+        "code": "SNOWDAY",
+        "reward": "",
+        "isNew": false
+      },
+      {
+        "code": "CASECLOSED",
+        "reward": "",
+        "isNew": false
+      },
+      {
+        "code": "UPDATE",
+        "reward": "",
+        "isNew": false
+      },
+      {
+        "code": "LILY",
+        "reward": "",
+        "isNew": false
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "NEWYEAR",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "HELLO2027",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "FOOTPRINTS",
+        "reward": "",
+        "isNew": false
+      },
+      {
+        "code": "NAUGHTYLIST",
+        "reward": "",
+        "isNew": false
+      },
+      {
+        "code": "COCOA",
+        "reward": "",
+        "isNew": false
+      },
+      {
+        "code": "SNOWDAY",
+        "reward": "",
+        "isNew": false
+      },
+      {
+        "code": "CASECLOSED",
+        "reward": "",
+        "isNew": false
+      },
+      {
+        "code": "UPDATE",
+        "reward": "",
+        "isNew": false
       }
     ]
   },
