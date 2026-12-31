@@ -221,7 +221,7 @@ const nMobileMore = Math.max(0, codes.counts.active - 8);
       <!-- PANDUAN (lib/daftar-panduan.mjs) -->
       {panduan?.terpopuler.length > 0 && (
         <section class="hp-p o4" aria-labelledby="hp-panduan">
-          <div class="hp-ph"><h2 id="hp-panduan">{id ? "Panduan terpopuler" : "Most viewed guides"}</h2><a href={route("guides", lang)}>{id ? `semua ${panduan.jumlah} panduan` : `all ${panduan.jumlah} guides`} →</a></div>
+          <div class="hp-ph"><h2 id="hp-panduan">{id ? "Panduan terpopuler" : "Most popular guides"}</h2><a href={route("guides", lang)}>{id ? `semua ${panduan.jumlah} panduan` : `all ${panduan.jumlah} guides`} →</a></div>
           <ul class="hp-pd">{panduan.terpopuler.map((g) => <li><KartuPanduan lang={lang} g={g} /></li>)}</ul>
         </section>
       )}
