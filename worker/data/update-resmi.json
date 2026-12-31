@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T20:07:14.321Z",
+ "updatedAt": "2026-12-31T20:11:57.591Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -7305,26 +7305,41 @@
    {
     "id": "1588285616948217113",
     "waktu": "2026-12-31T20:00:00.000Z",
-    "url": "https://www.roblox.com/events/7978758865038738077",
+    "url": "https://discord.com/channels/1534551286375120979/1534551290552516690/1588286415765246006",
     "jenis": "update",
+    "sampai": "2027-01-01",
+    "kode": [
+     "HAPPYNEWYEARS",
+     "LATECHRISTMAS"
+    ],
     "judul": {
      "id": "Year of the Goat",
      "en": "Year of the Goat"
     },
     "isi": {
-     "id": "Update terakhir 2026 rilis pada 31 December 2026 pukul 3 PM EST, lalu seluruh server lulus bersama dan menghitung mundur ke 2027.",
-     "en": "The last update of 2026 drops on 31 December 2026 at 3 PM EST, after which the whole server graduates together and counts down to 2027."
+     "id": "Ada kota baru di seberang sungai dari sekolah, lengkap dengan rc cars, kites, dan stargazing. Graduation night berjalan 3 kali di pergantian tahun.",
+     "en": "There is a new town across the river from the school, with rc cars, kites and stargazing. Graduation night runs 3 times at the turn of the year."
     },
     "rincian": {
      "id": [
-      "Graduation: berjalan 3 kali, pukul 6 PM EST (tengah malam di Paris), 10 PM EST (tengah malam di Rio), dan 12 AM EST (tengah malam di New York)",
-      "Persiapan: masuk game 10 menit sebelumnya, karena graduation dimulai lebih dulu",
-      "Syarat: butuh 10 class agar dipanggil ke panggung"
+      "Graduation night: 3 kali, pada 31 December 2026 23:00 UTC, 1 January 2027 03:00 UTC, dan 1 January 2027 05:00 UTC; masuk game 10 menit sebelumnya, dan dengan 10 class kamu dipanggil ke panggung di gym",
+      "Map: kota baru di seberang sungai dari sekolah, dengan red bridge dan taman akane riverside",
+      "rc cars: toko Yuzu di kota, 6 car mulai ¥9.000, bisa dimodifikasi dan diberi sampai 24 sticker; balapan di dirt track, 4 tercepat masuk lap board",
+      "kites: toko Hachiro dekat red bridge, 8 kite mulai ¥600; tali kite lawan bisa diputus dengan menyilangkan talimu",
+      "stargazing: 7 telescope, 2 di atap sekolah dan 5 di kota, dengan 22 hal untuk ditemukan di langit",
+      "surfing: kembali, ice rink hilang dan ride dibangun ulang; lompat lagi di udara untuk 360",
+      "Home dan musik: 127 piece apartment baru, batas 100 piece per home dari sebelumnya 60; music punya 10 mods dan street bands",
+      "Combat dan looks: peek-a-boo memakai momentum bar, lao kuen bisa menyalin crit, uniform baru ichikou (3%) dan night class (2%); ada banyak perbaikan bug dan optimasi vfx"
      ],
      "en": [
-      "Graduation: runs 3 times, at 6 PM EST (midnight in Paris), 10 PM EST (midnight in Rio) and 12 AM EST (midnight in New York)",
-      "Preparation: be in the game 10 minutes before, because graduation starts first",
-      "Requirement: you need 10 classes to get called up on stage"
+      "Graduation night: 3 times, on 31 December 2026 23:00 UTC, 1 January 2027 03:00 UTC and 1 January 2027 05:00 UTC; be in the game 10 minutes before, and with 10 classes you get called up on stage in the gym",
+      "Map: a whole new town across the river from the school, with a red bridge and akane riverside, a park",
+      "rc cars: Yuzu's shop in town, 6 cars from ¥9,000, customizable with up to 24 stickers; race on the dirt track, the four fastest go on the lap board",
+      "kites: Hachiro's shop by the red bridge, 8 kites from ¥600; cross someone's line to cut their kite loose",
+      "stargazing: 7 telescopes, 2 on the school roof and 5 around town, with 22 things to find in the sky",
+      "surfing: it is back, the ice rink is gone and the ride is rebuilt; jump again in the air for a 360",
+      "Home and music: 127 new apartment pieces, 100 pieces per home instead of 60; music gets 10 mods and street bands",
+      "Combat and looks: peek-a-boo runs on a momentum bar, lao kuen can copy crits, new uniforms ichikou (3%) and night class (2%); plus many bug fixes and vfx optimizations"
      ]
     },
     "besar": true
@@ -16570,9 +16585,9 @@
    {
     "id": "1588023591293947936",
     "waktu": "2026-12-30T21:32:00.642Z",
-    "url": "https://www.roblox.com/events/263891855314387711",
+    "url": "https://discord.com/channels/1411520709942968394/1571231952516944024/1588285837676773550",
     "jenis": "update",
-    "sampai": "2027-01-03",
+    "sampai": "2027-01-01",
     "kode": [
      "NEWYEAR"
     ],
@@ -16581,23 +16596,23 @@
      "en": "New Year Event"
     },
     "isi": {
-     "id": "New Year Pass membuka 16 cosmetic terbatas dan bundle Limited Weapon Skin lewat kill di mode apa pun. Pass ini berakhir 3 Januari.",
-     "en": "The New Year Pass unlocks 16 limited cosmetics and a Limited Weapon Skin bundle through kills in any mode. It ends January 3."
+     "id": "New Year Pass membuka 16 cosmetic terbatas dan bundle Skyrocket skin lewat kill di mode apa pun. Update ini juga membawa 27 cosmetic gratis di Tailor.",
+     "en": "The New Year Pass unlocks 16 limited cosmetics and the Skyrocket skin bundle through kills in any mode. The update also adds 27 free cosmetics at the Tailor."
     },
     "rincian": {
      "id": [
       "Rilis: 31 Desember 2026 pukul 20:00 UTC",
-      "New Year Pass: dapatkan kill di mode apa pun untuk membuka 16 cosmetic terbatas dan bundle Limited Weapon Skin, sampai 3 Januari",
-      "Tailor: baru, berisi cosmetic baru",
-      "2x Luck: 2x Global Luck untuk semua pemain selama 24 jam pertama, mulai tepat setelah update, sampai 1 Januari 2027 pukul 20:00 UTC",
+      "New Year Pass: 16 cosmetic terbatas dan bundle Skyrocket skin",
+      "Tailor: 27 cosmetic gratis baru",
+      "2x Luck: 2x Global Luck untuk semua pemain, mulai tepat setelah update, sampai 1 Januari 2027 pukul 20:00 UTC",
       "Lainnya: bug fix dan beberapa perubahan Quality of Life"
      ],
      "en": [
       "Release: 31 December 2026 at 20:00 UTC",
-      "New Year Pass: get kills in any mode to unlock 16 limited cosmetics and a Limited Weapon Skin bundle, until January 3",
-      "Tailor: new, with new cosmetics",
-      "2x Luck: 2x Global Luck for all players for the first 24 hours, starting right after the update, until 1 January 2027 at 20:00 UTC",
-      "Other: bug fixes and some Quality of Life changes"
+      "New Year Pass: 16 limited cosmetics and the Skyrocket skin bundle",
+      "Tailor: 27 new free cosmetics",
+      "2x Luck: 2x Global Luck for all players, starting right after the update, until 1 January 2027 at 20:00 UTC",
+      "Other: bug fixes and a few Quality of Life changes"
      ]
     },
     "besar": true
@@ -18692,7 +18707,12 @@
   "1588285616948217113": "ffc3f31c1f42",
   "1588285695317771208": "ec947474d2ef",
   "1588285714511114520": "0d6f47319822",
-  "1588284860446023894": "0182098f0ec8"
+  "1588284860446023894": "0182098f0ec8",
+  "1588285908577427469": "8f9095c2b835",
+  "1588286411197518035": "1ed6268f1bfa",
+  "1588286450028519466": "e43431fd77a9",
+  "1588286488372842537": "2791fae85eff",
+  "1588286521562104016": "5f592a025cf5"
  },
  "grupPada": [
   "2026-12-31T10:18:31.856Z",
