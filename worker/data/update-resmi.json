@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T11:51:39.559Z",
+ "updatedAt": "2026-12-31T12:11:46.910Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -7002,6 +7002,35 @@
    }
   ],
   "kingshot": [
+   {
+    "id": "1588166879334244455",
+    "waktu": "2026-12-31T12:02:37.385Z",
+    "url": "https://discord.com/channels/1260478586188730398/1260536696110448690/1588165481112543357",
+    "jenis": "jadwal",
+    "sampai": "2027-01-09",
+    "judul": {
+     "id": "Kingdom Transfer 3 sampai 9 Januari 2027",
+     "en": "Kingdom Transfer 3 to 9 January 2027"
+    },
+    "isi": {
+     "id": "Kingdom Transfer dibuka 3 sampai 9 Januari 2027 dan berlangsung 7 hari dalam tiga fase. Transfer hanya bisa ke kingdom di grup yang sama.",
+     "en": "Kingdom Transfer runs from 3 to 9 January 2027 for 7 days in three phases. You can only transfer to kingdoms within the same group."
+    },
+    "rincian": {
+     "id": [
+      "Jadwal: 2027/01/03 sampai 2027/01/09",
+      "Grup: Group 1 Kingdom 1 sampai 235, Group 2 Kingdom 236 sampai 758, Group 3 Kingdom 759 sampai 927, Group 4 Kingdom 928 sampai 1221, Group 5 Kingdom 1222 sampai 1558",
+      "Phase I: Pre-Transfer selama 3 hari. Transfer Manager bisa menetapkan Power Cap untuk masuk ke kingdom mereka",
+      "Power Cap: Governor di atas Power Cap hanya bisa pindah lewat undangan Transfer Manager di Phase II atau Phase III"
+     ],
+     "en": [
+      "Schedule: 2027/01/03 to 2027/01/09",
+      "Groups: Group 1 Kingdoms 1 to 235, Group 2 Kingdoms 236 to 758, Group 3 Kingdoms 759 to 927, Group 4 Kingdoms 928 to 1221, Group 5 Kingdoms 1222 to 1558",
+      "Phase I: Pre-Transfer lasts 3 days. Transfer Managers can set a Power Cap for entry into their kingdom",
+      "Power Cap: Governors above the Power Cap can only transfer by invitation from the Transfer Manager in Phase II or Phase III"
+     ]
+    }
+   },
    {
     "id": "1588019986922868808",
     "waktu": "2026-12-31T02:00:43.178Z",
@@ -17832,7 +17861,10 @@
   "1588152528510517344": "a20d381ce319",
   "1588153270805987410": "da68ca72e40b",
   "1588156825281368169": "87cebd9e27bd",
-  "1588161055182426335": "f7bd46a35e86"
+  "1588161055182426335": "f7bd46a35e86",
+  "1588166879334244455": "76e5fd1de5e5",
+  "1588166979968307312": "57f433144653",
+  "1588164975309099211": "a824176b09df"
  },
  "grupPada": [
   "2026-12-31T10:18:31.856Z",
