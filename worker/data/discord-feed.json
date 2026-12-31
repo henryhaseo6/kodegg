@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T16:01:08.364Z",
+ "updatedAt": "2026-12-31T16:12:44.940Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -34,7 +34,7 @@
   "1583710403215630387": "1588153889574887484",
   "1583839939781599292": "1587972299863363726",
   "1584088213268594859": "1588201173624819847",
-  "1584114733475438642": "1588223310800494729",
+  "1584114733475438642": "1588226452766330974",
   "1584467313623699549": "1588002894907711572",
   "1584487925129805874": "1588169564544303197",
   "1584636479571886150": "1588197194270380155",
@@ -2030,51 +2030,6 @@
      "All Richts"
     ]
    }
-  },
-  {
-   "id": "1585852501372960821",
-   "waktu": "2026-12-24T21:00:40.242Z",
-   "game": "ascendia-online",
-   "platform": "roblox",
-   "server": "Ascendia Online",
-   "url": "https://discord.com/channels/1571014994550849537/1571795957987934249/1585764170169585736",
-   "channelAsal": "Ascendia Online #announcements",
-   "kode": [],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "Merry Christmas from New Zealand team! 🎉🍾🥞Be safe and spend time with your Whanau (family). Make sure you also check out <@922215982326480927> video too! https://www.youtube.com/watch?v=WVIh6RBY0Cs An intuitive Ascendia Onine Guide first video chill on me beast Game link: http",
-   "ai": true
-  },
-  {
-   "id": "1585852531890978817",
-   "waktu": "2026-12-24T22:22:15.725Z",
-   "game": "ascendia-online",
-   "platform": "roblox",
-   "server": "Ascendia Online",
-   "url": "https://discord.com/channels/1571014994550849537/1571795957987934249/1585784703313514727",
-   "channelAsal": "Ascendia Online #announcements",
-   "kode": [],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "You know what I’m in the Christmas spirit, ME (Zeus) IS GIVING AWAY 8000 crowns, 1000 per person, 8 winners, and a MONARCH RACE🎉🎉🎉. @everyone",
-   "ai": true
-  },
-  {
-   "id": "1585852557794742375",
-   "waktu": "2026-12-24T22:29:43.551Z",
-   "game": "ascendia-online",
-   "platform": "roblox",
-   "server": "Ascendia Online",
-   "url": "https://discord.com/channels/1571014994550849537/1571795957987934249/1585786581631901842",
-   "channelAsal": "Ascendia Online #announcements",
-   "kode": [],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "Yo you guys killed the bot🤣 I’m trying to sort it sorry peeps give me a moment",
-   "ai": true
   },
   {
    "id": "1585852708408262801",
@@ -20986,6 +20941,105 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "<@&1577833525837566052> Hey everyone! Happy New Year! 🎉 I wish you all the best in the new year. May you achieve your dreams, reach your goals, and make the most of every opportunity. I wish you all happiness, success, and good health. Stay safe, stay healthy, and keep chasing y",
+   "ai": true
+  },
+  {
+   "id": "1588226270104387625",
+   "waktu": "2026-12-31T16:00:43.845Z",
+   "game": "nte",
+   "platform": "mobile",
+   "server": "NTE Global Official",
+   "url": "https://discord.com/channels/1224197061889757204/1224240546734673922/1588225402869121168",
+   "channelAsal": "NTE Global Official #🌍┆social-feed",
+   "kode": [
+    {
+     "code": "MIRTH",
+     "reward": "Annulith ×50 + Fons ×20,000 + Senior Hunter Guide ×3",
+     "endsAt": "2027-01-30T16:00:00.000Z"
+    }
+   ],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [
+    {
+     "kode": "MIRTH",
+     "status": "baru"
+    }
+   ],
+   "cuplikan": "<@&1245983337760297002> https://www.youtube.com/shorts/zFw7lgUjBF4 Voice of Hethereau | New Year, New Journey As the bells ring in the new year, Pukaland lights up the sky with its grandest fireworks show for one and all. \"I hope I can do more to help you, Appraiser.\" 🎁 Gift for",
+   "ai": true
+  },
+  {
+   "id": "1588226295290929327",
+   "waktu": "2026-12-31T16:04:08.595Z",
+   "game": "nte",
+   "platform": "mobile",
+   "server": "NTE Global Official",
+   "url": "https://discord.com/channels/1224197061889757204/1224240546734673922/1588226261652606996",
+   "channelAsal": "NTE Global Official #🌍┆social-feed",
+   "kode": [
+    {
+     "code": "MIRTH",
+     "reward": "Annulith ×50",
+     "endsAt": null
+    }
+   ],
+   "gambar": 1,
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [
+    {
+     "kode": "MIRTH",
+     "status": "baru"
+    }
+   ],
+   "cuplikan": "<@&1245983337760297002> <https://twitter.com/NTE_GL/status/2138666510285775307> Voice of Hethereau | New Year, New Journey As the bells ring in the new year, Pukaland lights up the sky with its grandest fireworks show for one and all. \"I hope I can do more to help you, Appraiser.",
+   "ai": true,
+   "gambarSejak": "2026-12-31T16:12:44.891Z"
+  },
+  {
+   "id": "1588226344339116245",
+   "waktu": "2026-12-31T16:01:09.155Z",
+   "game": "tlon",
+   "platform": "mobile",
+   "server": "The Legend of Neverland Global",
+   "url": "https://discord.com/channels/961211379472293908/961501958223577178/1588225509026955297",
+   "channelAsal": "The Legend of Neverland Global #🔝▸official-news",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "🪢 Earthbound Wanderer: Edgeworthia! 🪢 Event Time: 1/1/2027 05:00 - 14/1/2027 23:59 (server time) Someone woke me up again... Well, alright. I'm up now, so I guess I'll tag along for a bit. #Edgeworthia #earth #tlon 📌Notes: 1. The event does not apply to all servers 2. Please c",
+   "ai": true
+  },
+  {
+   "id": "1588226391717970193",
+   "waktu": "2026-12-31T16:00:48.544Z",
+   "game": "wuwa",
+   "platform": "mobile",
+   "server": "Wuthering Waves Official",
+   "url": "https://discord.com/channels/963760374543450182/966212301747261452/1588225422578159750",
+   "channelAsal": "Wuthering Waves Official #server-updates",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "**Here's to the new year! 🥂** @everyone *Waiter Abby is at your service.* A Solaris Special, freshly prepared just for you, has arrived. Unfold the leaflet, read the message, and discover who is behind this secret New Year surprise! ✨ **💌 How to Claim Your Solaris Special** Hea",
+   "ai": true
+  },
+  {
+   "id": "1588226452766330974",
+   "waktu": "2026-12-31T16:01:03.253Z",
+   "game": "nikki",
+   "platform": "mobile",
+   "server": "Infinity Nikki",
+   "url": "https://discord.com/channels/1245702850340978751/1248178957258330173/1588225484271919145",
+   "channelAsal": "Infinity Nikki #newsfeed",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "♾️ INFINITY | A New Chapter Begins A gentle sea breeze drifts by, stars shimmer overhead, and dazzling fireworks light up the night sky. Sweet cake, joyful laughter, and good friends by our side—together, we usher in a new year. Happy New Year, stylists! ✨ May the fireworks carry",
    "ai": true
   }
  ]

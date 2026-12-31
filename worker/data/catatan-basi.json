@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T16:07:30.067Z",
+ "updatedAt": "2026-12-31T16:18:37.455Z",
  "v": 1,
  "versi": 1,
  "temuan": [
@@ -32,22 +32,6 @@
      "jenis": "berubah",
      "kutipan": "Currently in beta testing.",
      "alasan": "Catatan menulis rilis akhir Oktober 2026, tapi pesan ini bilang masih beta dan rilisnya dalam sebulan ke depan."
-    }
-   ]
-  },
-  {
-   "id": "1588198976660840470",
-   "game": "gi",
-   "waktu": "2026-12-31T08:01:41.672Z",
-   "url": "https://discord.com/channels/522681957373575168/587911855448653825/1588104849457942558",
-   "poin": [
-    {
-     "no": "angka2.5",
-     "bagian": "Event Permohonan Versi 7.3",
-     "teks": "Paruh kedua: Menurut wiki komunitas, Nicole dan Varka mulai 5 Januari. Belum ada di pengumuman resminya.",
-     "jenis": "berubah",
-     "kutipan": "the event wishes \"Angel's Reverie,\" \"The Northerly Wind's Song of Triumph,\" and \"Epitome Invocation\" will be available on January 5!",
-     "alasan": "Catatan masih bilang Nicole dan Varka cuma dari wiki komunitas, tapi pengumuman resmi sekarang menyebut wish Phase II mulai 5 Januari dengan hashtag #Nicole dan #Varka."
     }
    ]
   },
@@ -1185,6 +1169,11 @@
   "1588218235537334365": "db60208714aa",
   "1588219554901786799": "dfcbb77b8aa9",
   "1588225230660054663": "3edcb868fdce",
-  "1588223310800494729": "4cb56b33d2c3"
+  "1588223310800494729": "4cb56b33d2c3",
+  "1588226452766330974": "4151f4752bed",
+  "1588226270104387625": "e9edd86be2e1",
+  "1588226295290929327": "525495fc1efd",
+  "1588226344339116245": "3a2896cc70cc",
+  "1588226391717970193": "4fec7199c45a"
  }
 }

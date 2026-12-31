@@ -8699,3 +8699,17 @@ Catatan AI: Deskripsi hanya menyebut koin gratis secara umum untuk semua kode, s
 
 **Tanpa kode & tanpa catatan (3):** Anime Mysterious (berubah +1/−1 baris) · Ophelia (berubah +2/−2 baris) · Royale High (berubah +1/−1 baris)
 
+## 2026-12-31 16:18 UTC — API (claude-haiku-5-5)
+Dibaca 1 deskripsi · 2 kode · 0 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+### Tiny Snipers · 4164 pemain · [deskripsi](https://www.roblox.com/games/76740361051685/)
+Versi 2026-12-31 16:13 UTC · berubah +2/−2 baris
+  + `🎆 NEW YEAR UPDATE: The Corner Shop map, free 2027 banner, Snowball Fight, Present Hunt`
+  + `🗺️ 10 maps`
+  − `🎄 CHRISTMAS UPDATE: Construction Site map, Snowball Fight, Candy Canes, Present Hunt`
+  − `🗺️ 9 maps`
+Kode:
+- **TINYSNIPERS** — hadiah: 500 Coins, case — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **THANKYOU** — hadiah: 250 Coins; level 5+ — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+Catatan AI: THANKYOU memakai syarat level 5+ di dalam tanda kurung; hadiah disalin apa adanya tanpa mengubah isi kurung.
+

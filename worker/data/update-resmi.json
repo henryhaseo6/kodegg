@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T16:12:05.684Z",
+ "updatedAt": "2026-12-31T16:18:37.444Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -2855,6 +2855,22 @@
    }
   ],
   "car-crushers-2": [
+   {
+    "id": "1588225396943005587",
+    "waktu": "2026-12-31T16:00:42.432Z",
+    "url": "https://www.roblox.com/events/6725460563715031632",
+    "jenis": "event",
+    "sampai": "2027-01-07",
+    "selesai": "2027-01-07T16:00:42.432Z",
+    "judul": {
+     "id": "New Year's event: Firework Rim, Mega Firework, dan obby",
+     "en": "New Year's event: Firework Rim, Mega Firework and an obby"
+    },
+    "isi": {
+     "id": "Ada Exclusive Firework Rim baru dan gear Mega Firework yang bisa dipakai sampai event berakhir. Sebuah obby juga ditambahkan di Lighthouse milik Runway.",
+     "en": "There is a new Exclusive Firework Rim and a new Mega Firework gear that you keep until the event ends. An obby has also been added at the Runway's Lighthouse."
+    }
+   },
    {
     "id": "1585335080686562119",
     "waktu": "2026-12-23T16:35:37.337Z",
@@ -18106,7 +18122,7 @@
   "1588212996478341246": "dfcbb77b8aa9",
   "1588218235537334365": "db60208714aa",
   "1588219554901786799": "dfcbb77b8aa9",
-  "1588225396943005587": "5d3043a43269",
+  "1588225396943005587": "5acfea66c1bd",
   "1588217706350561788": "87c196f74268",
   "1588225218969743002": "ae597b3ac7f6",
   "1588225230660054663": "3edcb868fdce",

@@ -1,419 +1,311 @@
 {
-  "generatedAt": "2026-12-31T16:01:47.779Z",
+  "generatedAt": "2026-12-31T16:13:16.379Z",
   "codes": [
     {
-      "game": "anime-expeditions",
-      "gameName": "Anime Expeditions",
+      "game": "final-swarm",
+      "gameName": "Final Swarm",
       "source": "RoCodes.gg",
       "sources": [
         "RoCodes.gg"
       ],
       "sourceUrls": {
-        "RoCodes.gg": "https://rocodes.gg/codes/anime-expeditions"
+        "RoCodes.gg": "https://rocodes.gg/codes/final-swarm"
       },
-      "code": "letitsnow",
-      "reward": "100 Trait RR",
-      "date": "2026-12-31T15:55:14.729Z",
-      "endsAt": null,
-      "verified": true,
-      "firstSeenAt": "2026-12-31T16:01:47.779Z",
-      "fetchedAt": "2026-12-31T16:01:47.779Z"
-    },
-    {
-      "game": "jujutsu-zero",
-      "gameName": "Jujutsu Zero",
-      "source": "RoCodes.gg",
-      "sources": [
-        "RoCodes.gg"
-      ],
-      "sourceUrls": {
-        "RoCodes.gg": "https://rocodes.gg/codes/jujutsu-zero"
-      },
-      "code": "thisupdateissodelayedsorryyy",
-      "reward": "500 Snowflakes, 25 Jolly Crates",
-      "date": "2026-12-31T15:53:14.407Z",
-      "endsAt": null,
-      "verified": true,
-      "firstSeenAt": "2026-12-31T16:01:47.779Z",
-      "fetchedAt": "2026-12-31T16:01:47.779Z"
-    },
-    {
-      "game": "jujutsu-zero",
-      "gameName": "Jujutsu Zero",
-      "source": "RoCodes.gg",
-      "sources": [
-        "RoCodes.gg"
-      ],
-      "sourceUrls": {
-        "RoCodes.gg": "https://rocodes.gg/codes/jujutsu-zero"
-      },
-      "code": "XMAS_lowklatetho",
-      "reward": "1500 Cursed Crystals, 500 Snowflakes",
-      "date": "2026-12-31T15:53:13.845Z",
-      "endsAt": null,
-      "verified": true,
-      "firstSeenAt": "2026-12-31T16:01:47.779Z",
-      "fetchedAt": "2026-12-31T16:01:47.779Z"
-    },
-    {
-      "game": "jujutsu-zero",
-      "gameName": "Jujutsu Zero",
-      "source": "RoCodes.gg",
-      "sources": [
-        "RoCodes.gg"
-      ],
-      "sourceUrls": {
-        "RoCodes.gg": "https://rocodes.gg/codes/jujutsu-zero"
-      },
-      "code": "xmasstuffwows",
-      "reward": "5000 Cursed Crystals, 500 Snowflakes",
-      "date": "2026-12-31T15:53:13.260Z",
-      "endsAt": null,
-      "verified": true,
-      "firstSeenAt": "2026-12-31T16:01:47.779Z",
-      "fetchedAt": "2026-12-31T16:01:47.779Z"
-    },
-    {
-      "game": "jujutsu-zero",
-      "gameName": "Jujutsu Zero",
-      "source": "RoCodes.gg",
-      "sources": [
-        "RoCodes.gg"
-      ],
-      "sourceUrls": {
-        "RoCodes.gg": "https://rocodes.gg/codes/jujutsu-zero"
-      },
-      "code": "thisisNOTtheanni",
-      "reward": "5000 Cursed Crystals",
-      "date": "2026-12-31T15:52:53.927Z",
-      "endsAt": null,
-      "verified": true,
-      "firstSeenAt": "2026-12-31T16:01:47.779Z",
-      "fetchedAt": "2026-12-31T16:01:47.779Z"
-    },
-    {
-      "game": "jujutsu-zero",
-      "gameName": "Jujutsu Zero",
-      "source": "RoCodes.gg",
-      "sources": [
-        "RoCodes.gg"
-      ],
-      "sourceUrls": {
-        "RoCodes.gg": "https://rocodes.gg/codes/jujutsu-zero"
-      },
-      "code": "1YearP1",
-      "reward": "5000 CC",
-      "date": "2026-12-31T15:52:51.570Z",
-      "endsAt": null,
-      "verified": true,
-      "firstSeenAt": "2026-12-31T16:01:47.779Z",
-      "fetchedAt": "2026-12-31T16:01:47.779Z"
-    },
-    {
-      "game": "project-mirror-labyrinth",
-      "gameName": "Project Mirror Labyrinth",
-      "source": "RoCodes.gg",
-      "sources": [
-        "RoCodes.gg"
-      ],
-      "sourceUrls": {
-        "RoCodes.gg": "https://rocodes.gg/codes/project-mirror-labyrinth"
-      },
-      "code": "EGOGiftsyay",
-      "reward": "405 Fragments",
-      "date": "2026-12-31T15:52:50.335Z",
-      "endsAt": null,
-      "verified": false,
-      "firstSeenAt": "2026-12-31T16:01:47.779Z",
-      "fetchedAt": "2026-12-31T16:01:47.779Z"
-    },
-    {
-      "game": "project-mirror-labyrinth",
-      "gameName": "Project Mirror Labyrinth",
-      "source": "RoCodes.gg",
-      "sources": [
-        "RoCodes.gg"
-      ],
-      "sourceUrls": {
-        "RoCodes.gg": "https://rocodes.gg/codes/project-mirror-labyrinth"
-      },
-      "code": "GNOMES",
-      "reward": "405 Fragments",
-      "date": "2026-12-31T15:52:49.859Z",
-      "endsAt": null,
-      "verified": false,
-      "firstSeenAt": "2026-12-31T16:01:47.779Z",
-      "fetchedAt": "2026-12-31T16:01:47.779Z"
-    },
-    {
-      "game": "project-mirror-labyrinth",
-      "gameName": "Project Mirror Labyrinth",
-      "source": "RoCodes.gg",
-      "sources": [
-        "RoCodes.gg"
-      ],
-      "sourceUrls": {
-        "RoCodes.gg": "https://rocodes.gg/codes/project-mirror-labyrinth"
-      },
-      "code": "GoobyWorldSweep",
-      "reward": "1620 Fragments",
-      "date": "2026-12-31T15:52:49.495Z",
-      "endsAt": null,
-      "verified": false,
-      "firstSeenAt": "2026-12-31T16:01:47.779Z",
-      "fetchedAt": "2026-12-31T16:01:47.779Z"
-    },
-    {
-      "game": "anime-racing-clicker",
-      "gameName": "Anime Racing Clicker",
-      "source": "RoCodes.gg",
-      "sources": [
-        "RoCodes.gg"
-      ],
-      "sourceUrls": {
-        "RoCodes.gg": "https://rocodes.gg/codes/anime-racing-clicker"
-      },
-      "code": "HellChainsaw",
+      "code": "QOL19",
       "reward": null,
-      "date": "2026-12-31T15:52:10.224Z",
+      "date": "2026-12-31T15:56:13.401Z",
       "endsAt": null,
       "verified": false,
-      "firstSeenAt": "2026-12-31T16:01:47.779Z",
-      "fetchedAt": "2026-12-31T16:01:47.779Z"
+      "firstSeenAt": "2026-12-31T16:13:16.379Z",
+      "fetchedAt": "2026-12-31T16:13:16.379Z"
     },
     {
-      "game": "anime-racing-clicker",
-      "gameName": "Anime Racing Clicker",
+      "game": "anime-girl-rng",
+      "gameName": "Anime Girl RNG",
       "source": "RoCodes.gg",
       "sources": [
         "RoCodes.gg"
       ],
       "sourceUrls": {
-        "RoCodes.gg": "https://rocodes.gg/codes/anime-racing-clicker"
+        "RoCodes.gg": "https://rocodes.gg/codes/anime-girl-rng"
       },
-      "code": "GhoulRace",
+      "code": "YACHIYO",
       "reward": null,
-      "date": "2026-12-31T15:52:09.595Z",
+      "date": "2026-12-31T15:55:42.107Z",
       "endsAt": null,
       "verified": false,
-      "firstSeenAt": "2026-12-31T16:01:47.779Z",
-      "fetchedAt": "2026-12-31T16:01:47.779Z"
+      "firstSeenAt": "2026-12-31T16:13:16.379Z",
+      "fetchedAt": "2026-12-31T16:13:16.379Z"
     },
     {
-      "game": "jujutsu-legacy",
-      "gameName": "Jujutsu Legacy",
+      "game": "anime-girl-rng",
+      "gameName": "Anime Girl RNG",
       "source": "RoCodes.gg",
       "sources": [
         "RoCodes.gg"
       ],
       "sourceUrls": {
-        "RoCodes.gg": "https://rocodes.gg/codes/jujutsu-legacy"
+        "RoCodes.gg": "https://rocodes.gg/codes/anime-girl-rng"
       },
-      "code": "BasesUpdate",
-      "reward": "75 Spins, 25 Race Spins, 25 Clan Spins",
-      "date": "2026-12-31T15:53:25.083Z",
+      "code": "WHERETHEFISHAT",
+      "reward": null,
+      "date": "2026-12-31T15:55:41.393Z",
       "endsAt": null,
       "verified": false,
-      "firstSeenAt": "2026-12-31T16:01:47.779Z",
-      "fetchedAt": "2026-12-31T16:01:47.779Z"
+      "firstSeenAt": "2026-12-31T16:13:16.379Z",
+      "fetchedAt": "2026-12-31T16:13:16.379Z"
     },
     {
-      "game": "jujutsu-legacy",
-      "gameName": "Jujutsu Legacy",
+      "game": "anime-girl-rng",
+      "gameName": "Anime Girl RNG",
       "source": "RoCodes.gg",
       "sources": [
         "RoCodes.gg"
       ],
       "sourceUrls": {
-        "RoCodes.gg": "https://rocodes.gg/codes/jujutsu-legacy"
+        "RoCodes.gg": "https://rocodes.gg/codes/anime-girl-rng"
       },
-      "code": "MerryChristmas",
-      "reward": "50 Spins, 20 Race Spins, 20 Clan Spins",
-      "date": "2026-12-31T15:53:24.024Z",
+      "code": "NIAPLIXCANTFISH",
+      "reward": null,
+      "date": "2026-12-31T15:55:40.805Z",
       "endsAt": null,
       "verified": false,
-      "firstSeenAt": "2026-12-31T16:01:47.779Z",
-      "fetchedAt": "2026-12-31T16:01:47.779Z"
+      "firstSeenAt": "2026-12-31T16:13:16.379Z",
+      "fetchedAt": "2026-12-31T16:13:16.379Z"
     },
     {
-      "game": "roll-for-cars",
-      "gameName": "Roll for Cars",
+      "game": "anime-girl-rng",
+      "gameName": "Anime Girl RNG",
       "source": "RoCodes.gg",
       "sources": [
         "RoCodes.gg"
       ],
       "sourceUrls": {
-        "RoCodes.gg": "https://rocodes.gg/codes/roll-for-cars"
+        "RoCodes.gg": "https://rocodes.gg/codes/anime-girl-rng"
       },
-      "code": "250KMEMBERS",
-      "reward": "Triple Cash Boost (20 minutes)",
-      "date": "2026-12-31T15:55:34.355Z",
-      "endsAt": null,
-      "verified": true,
-      "firstSeenAt": "2026-12-31T16:01:47.779Z",
-      "fetchedAt": "2026-12-31T16:01:47.779Z"
-    },
-    {
-      "game": "roll-for-cars",
-      "gameName": "Roll for Cars",
-      "source": "RoCodes.gg",
-      "sources": [
-        "RoCodes.gg"
-      ],
-      "sourceUrls": {
-        "RoCodes.gg": "https://rocodes.gg/codes/roll-for-cars"
-      },
-      "code": "HESOYAM",
-      "reward": "Christmas Container",
-      "date": "2026-12-31T15:55:33.722Z",
-      "endsAt": null,
-      "verified": true,
-      "firstSeenAt": "2026-12-31T16:01:47.779Z",
-      "fetchedAt": "2026-12-31T16:01:47.779Z"
-    },
-    {
-      "game": "roll-for-cars",
-      "gameName": "Roll for Cars",
-      "source": "RoCodes.gg",
-      "sources": [
-        "RoCodes.gg"
-      ],
-      "sourceUrls": {
-        "RoCodes.gg": "https://rocodes.gg/codes/roll-for-cars"
-      },
-      "code": "REALCODEUPDATE291",
-      "reward": "Christmas Container",
-      "date": "2026-12-31T15:55:33.225Z",
-      "endsAt": null,
-      "verified": true,
-      "firstSeenAt": "2026-12-31T16:01:47.779Z",
-      "fetchedAt": "2026-12-31T16:01:47.779Z"
-    },
-    {
-      "game": "roll-for-cars",
-      "gameName": "Roll for Cars",
-      "source": "RoCodes.gg",
-      "sources": [
-        "RoCodes.gg"
-      ],
-      "sourceUrls": {
-        "RoCodes.gg": "https://rocodes.gg/codes/roll-for-cars"
-      },
-      "code": "ROCKETMAN",
-      "reward": "Christmas Container",
-      "date": "2026-12-31T15:55:32.702Z",
-      "endsAt": null,
-      "verified": true,
-      "firstSeenAt": "2026-12-31T16:01:47.779Z",
-      "fetchedAt": "2026-12-31T16:01:47.779Z"
-    },
-    {
-      "game": "roll-for-cars",
-      "gameName": "Roll for Cars",
-      "source": "RoCodes.gg",
-      "sources": [
-        "RoCodes.gg"
-      ],
-      "sourceUrls": {
-        "RoCodes.gg": "https://rocodes.gg/codes/roll-for-cars"
-      },
-      "code": "UPDATE291",
-      "reward": "Cash (20 minutes)",
-      "date": "2026-12-31T15:55:32.092Z",
-      "endsAt": null,
-      "verified": true,
-      "firstSeenAt": "2026-12-31T16:01:47.779Z",
-      "fetchedAt": "2026-12-31T16:01:47.779Z"
-    },
-    {
-      "game": "moodeng-fruit",
-      "gameName": "Moodeng Fruit",
-      "source": "RoCodes.gg",
-      "sources": [
-        "RoCodes.gg"
-      ],
-      "sourceUrls": {
-        "RoCodes.gg": "https://rocodes.gg/codes/moodeng-fruit"
-      },
-      "code": "HAPPY2027",
-      "reward": "1B Money, 10M Gems, 2 Lucky Wheel Spins, 25 Trait Tickets, 10 Boss Tickets",
-      "date": "2026-12-31T15:52:42.533Z",
+      "code": "HAPPYNEWYEAR",
+      "reward": null,
+      "date": "2026-12-31T15:55:39.820Z",
       "endsAt": null,
       "verified": false,
-      "firstSeenAt": "2026-12-31T16:01:47.779Z",
-      "fetchedAt": "2026-12-31T16:01:47.779Z"
+      "firstSeenAt": "2026-12-31T16:13:16.379Z",
+      "fetchedAt": "2026-12-31T16:13:16.379Z"
     },
     {
-      "game": "moodeng-fruit",
-      "gameName": "Moodeng Fruit",
+      "game": "anime-girl-rng",
+      "gameName": "Anime Girl RNG",
       "source": "RoCodes.gg",
       "sources": [
         "RoCodes.gg"
       ],
       "sourceUrls": {
-        "RoCodes.gg": "https://rocodes.gg/codes/moodeng-fruit"
+        "RoCodes.gg": "https://rocodes.gg/codes/anime-girl-rng"
       },
-      "code": "NEWISLANDS",
-      "reward": "500M Money, 5M Gems, 20 Forge Ores, 2 Magma Shards, 10 Tickets",
-      "date": "2026-12-31T15:52:38.105Z",
+      "code": "HUZZYNEWYEAR",
+      "reward": null,
+      "date": "2026-12-31T15:55:39.334Z",
       "endsAt": null,
       "verified": false,
-      "firstSeenAt": "2026-12-31T16:01:47.779Z",
-      "fetchedAt": "2026-12-31T16:01:47.779Z"
+      "firstSeenAt": "2026-12-31T16:13:16.379Z",
+      "fetchedAt": "2026-12-31T16:13:16.379Z"
     },
     {
-      "game": "moodeng-fruit",
-      "gameName": "Moodeng Fruit",
+      "game": "anime-girl-rng",
+      "gameName": "Anime Girl RNG",
       "source": "RoCodes.gg",
       "sources": [
         "RoCodes.gg"
       ],
       "sourceUrls": {
-        "RoCodes.gg": "https://rocodes.gg/codes/moodeng-fruit"
+        "RoCodes.gg": "https://rocodes.gg/codes/anime-girl-rng"
       },
-      "code": "NEWLOOK",
-      "reward": "200M Money, 2M Gems, 15 Trait Tickets, 5 Orb Gold",
-      "date": "2026-12-31T15:52:31.741Z",
+      "code": "NEWYEARSAMEHUZZ",
+      "reward": null,
+      "date": "2026-12-31T15:55:38.710Z",
       "endsAt": null,
       "verified": false,
-      "firstSeenAt": "2026-12-31T16:01:47.779Z",
-      "fetchedAt": "2026-12-31T16:01:47.779Z"
+      "firstSeenAt": "2026-12-31T16:13:16.379Z",
+      "fetchedAt": "2026-12-31T16:13:16.379Z"
     },
     {
-      "game": "moodeng-fruit",
-      "gameName": "Moodeng Fruit",
+      "game": "anime-girl-rng",
+      "gameName": "Anime Girl RNG",
       "source": "RoCodes.gg",
       "sources": [
         "RoCodes.gg"
       ],
       "sourceUrls": {
-        "RoCodes.gg": "https://rocodes.gg/codes/moodeng-fruit"
+        "RoCodes.gg": "https://rocodes.gg/codes/anime-girl-rng"
       },
-      "code": "NINETAILS",
-      "reward": "500M Money, 5M Gems, 10 Boss Tickets, 5 Orb Mystery",
-      "date": "2026-12-31T15:52:27.547Z",
+      "code": "AQUARIUM",
+      "reward": null,
+      "date": "2026-12-31T15:55:37.833Z",
       "endsAt": null,
       "verified": false,
-      "firstSeenAt": "2026-12-31T16:01:47.779Z",
-      "fetchedAt": "2026-12-31T16:01:47.779Z"
+      "firstSeenAt": "2026-12-31T16:13:16.379Z",
+      "fetchedAt": "2026-12-31T16:13:16.379Z"
     },
     {
-      "game": "moodeng-fruit",
-      "gameName": "Moodeng Fruit",
+      "game": "anime-girl-rng",
+      "gameName": "Anime Girl RNG",
       "source": "RoCodes.gg",
       "sources": [
         "RoCodes.gg"
       ],
       "sourceUrls": {
-        "RoCodes.gg": "https://rocodes.gg/codes/moodeng-fruit"
+        "RoCodes.gg": "https://rocodes.gg/codes/anime-girl-rng"
       },
-      "code": "SOVEREIGN",
-      "reward": "3 Lucky Wheel Spins",
-      "date": "2026-12-31T15:52:12.093Z",
+      "code": "DELAYEDUNTIL2027",
+      "reward": null,
+      "date": "2026-12-31T15:55:37.343Z",
       "endsAt": null,
       "verified": false,
-      "firstSeenAt": "2026-12-31T16:01:47.779Z",
-      "fetchedAt": "2026-12-31T16:01:47.779Z"
+      "firstSeenAt": "2026-12-31T16:13:16.379Z",
+      "fetchedAt": "2026-12-31T16:13:16.379Z"
+    },
+    {
+      "game": "anime-girl-rng",
+      "gameName": "Anime Girl RNG",
+      "source": "RoCodes.gg",
+      "sources": [
+        "RoCodes.gg"
+      ],
+      "sourceUrls": {
+        "RoCodes.gg": "https://rocodes.gg/codes/anime-girl-rng"
+      },
+      "code": "FISHINGREMASTERED",
+      "reward": null,
+      "date": "2026-12-31T15:55:36.840Z",
+      "endsAt": null,
+      "verified": false,
+      "firstSeenAt": "2026-12-31T16:13:16.379Z",
+      "fetchedAt": "2026-12-31T16:13:16.379Z"
+    },
+    {
+      "game": "prism-runway-show",
+      "gameName": "Prism Runway Show",
+      "source": "RoCodes.gg",
+      "sources": [
+        "RoCodes.gg"
+      ],
+      "sourceUrls": {
+        "RoCodes.gg": "https://rocodes.gg/codes/prism-runway-show"
+      },
+      "code": "NEWYEARSEVE",
+      "reward": null,
+      "date": "2026-12-31T15:56:09.669Z",
+      "endsAt": null,
+      "verified": false,
+      "firstSeenAt": "2026-12-31T16:13:16.379Z",
+      "fetchedAt": "2026-12-31T16:13:16.379Z"
+    },
+    {
+      "game": "hots-rng",
+      "gameName": "Hot's RNG",
+      "source": "RoCodes.gg",
+      "sources": [
+        "RoCodes.gg"
+      ],
+      "sourceUrls": {
+        "RoCodes.gg": "https://rocodes.gg/codes/hots-rng"
+      },
+      "code": "Xmas2026",
+      "reward": null,
+      "date": "2026-12-31T15:56:11.642Z",
+      "endsAt": null,
+      "verified": false,
+      "firstSeenAt": "2026-12-31T16:13:16.379Z",
+      "fetchedAt": "2026-12-31T16:13:16.379Z"
+    },
+    {
+      "game": "medieval-life",
+      "gameName": "Medieval Life",
+      "source": "RoCodes.gg",
+      "sources": [
+        "RoCodes.gg"
+      ],
+      "sourceUrls": {
+        "RoCodes.gg": "https://rocodes.gg/codes/medieval-life"
+      },
+      "code": "PIBBLECLAUS",
+      "reward": null,
+      "date": "2026-12-31T15:56:09.020Z",
+      "endsAt": null,
+      "verified": false,
+      "firstSeenAt": "2026-12-31T16:13:16.379Z",
+      "fetchedAt": "2026-12-31T16:13:16.379Z"
+    },
+    {
+      "game": "medieval-life",
+      "gameName": "Medieval Life",
+      "source": "RoCodes.gg",
+      "sources": [
+        "RoCodes.gg"
+      ],
+      "sourceUrls": {
+        "RoCodes.gg": "https://rocodes.gg/codes/medieval-life"
+      },
+      "code": "ONTHEFIFTHDAYOFCHRISTMAS",
+      "reward": null,
+      "date": "2026-12-31T15:56:08.701Z",
+      "endsAt": null,
+      "verified": false,
+      "firstSeenAt": "2026-12-31T16:13:16.379Z",
+      "fetchedAt": "2026-12-31T16:13:16.379Z"
+    },
+    {
+      "game": "medieval-life",
+      "gameName": "Medieval Life",
+      "source": "RoCodes.gg",
+      "sources": [
+        "RoCodes.gg"
+      ],
+      "sourceUrls": {
+        "RoCodes.gg": "https://rocodes.gg/codes/medieval-life"
+      },
+      "code": "MYGIFTTOYOU",
+      "reward": null,
+      "date": "2026-12-31T15:56:08.343Z",
+      "endsAt": null,
+      "verified": false,
+      "firstSeenAt": "2026-12-31T16:13:16.379Z",
+      "fetchedAt": "2026-12-31T16:13:16.379Z"
+    },
+    {
+      "game": "baddies-brawl",
+      "gameName": "Baddies Brawl",
+      "source": "RoCodes.gg",
+      "sources": [
+        "RoCodes.gg"
+      ],
+      "sourceUrls": {
+        "RoCodes.gg": "https://rocodes.gg/codes/baddies-brawl"
+      },
+      "code": "xmas26",
+      "reward": "1 Style Spin",
+      "date": "2026-12-31T15:54:05.275Z",
+      "endsAt": null,
+      "verified": false,
+      "firstSeenAt": "2026-12-31T16:13:16.379Z",
+      "fetchedAt": "2026-12-31T16:13:16.379Z"
+    },
+    {
+      "game": "baddies-brawl",
+      "gameName": "Baddies Brawl",
+      "source": "RoCodes.gg",
+      "sources": [
+        "RoCodes.gg"
+      ],
+      "sourceUrls": {
+        "RoCodes.gg": "https://rocodes.gg/codes/baddies-brawl"
+      },
+      "code": "joy",
+      "reward": "1000 Snowflakes",
+      "date": "2026-12-31T15:54:01.164Z",
+      "endsAt": null,
+      "verified": false,
+      "firstSeenAt": "2026-12-31T16:13:16.379Z",
+      "fetchedAt": "2026-12-31T16:13:16.379Z"
     }
   ],
   "bulkGames": []
