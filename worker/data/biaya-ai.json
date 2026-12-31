@@ -166,11 +166,12 @@
    "update-codes:periksa": 0.01257,
    "update-codes:catatan": 0.009671,
    "update-codes:saring": 0.006374,
-   "discord-cepat:saring": 0.000532,
-   "discord-cepat:entri": 0.050512,
-   "discord-cepat:periksa": 0.011464,
+   "discord-cepat:saring": 0.000697,
+   "discord-cepat:entri": 0.079152,
+   "discord-cepat:periksa": 0.017756,
    "update-codes:panduan": 0.07509,
-   "discord-cepat:kode": 0.00944
+   "discord-cepat:kode": 0.00944,
+   "discord-cepat:ringkasan": 0.009024
   }
  }
 }

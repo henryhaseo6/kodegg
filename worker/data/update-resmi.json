@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T02:07:08.287Z",
+ "updatedAt": "2026-12-31T02:21:56.237Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -13480,6 +13480,21 @@
   ],
   "tlon": [
    {
+    "id": "1588019021113196769",
+    "waktu": "2026-12-31T01:30:59.615Z",
+    "url": "https://discord.com/channels/961211379472293908/961485134010408980/1588006526344372264",
+    "jenis": "jadwal",
+    "sampai": "2027-01-05",
+    "judul": {
+     "id": "Maintenance v1.61",
+     "en": "v1.61 update maintenance"
+    },
+    "isi": {
+     "id": "Maintenance update v1.61 berlangsung pada 5 Januari pukul 5:00 AM sampai 8:00 AM (UTC). Game tidak bisa diakses selama waktu itu.",
+     "en": "The v1.61 update maintenance runs on 5 January from 5:00 AM to 8:00 AM (UTC). The game cannot be accessed during this time."
+    }
+   },
+   {
     "id": "1587684656097140741",
     "waktu": "2026-12-30T04:00:35.602Z",
     "url": "https://discord.com/channels/961211379472293908/961502735050629120/1587681786497077382",
@@ -17281,7 +17296,9 @@
   "1587989658132811969": "6526d869ab1d",
   "1587998768438628251": "e8a13a7d1492",
   "1588002894907711572": "d948b2cc7b43",
-  "1588004720834904138": "23881367f2b8"
+  "1588004720834904138": "23881367f2b8",
+  "1588018335122202628": "c92ece37e0b3",
+  "1588019021113196769": "2e9528737694"
  },
  "grupPada": [
   "2026-12-30T10:07:10.068Z",
