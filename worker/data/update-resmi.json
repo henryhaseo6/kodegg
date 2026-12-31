@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T19:49:16.315Z",
+ "updatedAt": "2026-12-31T19:51:51.386Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -7302,6 +7302,21 @@
    }
   ],
   "kizuna": [
+   {
+    "id": "1588282731920629922",
+    "waktu": "2026-12-31T19:47:26.980Z",
+    "url": "https://discord.com/channels/1534551286375120979/1534697209566728252/1588282458552664065",
+    "jenis": "jadwal",
+    "sampai": "2026-12-31",
+    "judul": {
+     "id": "Restart untuk update tahun baru",
+     "en": "Restart for the new year update"
+    },
+    "isi": {
+     "id": "Akan ada restart saat update tahun baru rilis pada 31 December 2026 pukul 20:00 UTC.",
+     "en": "There will be a restart when the new year update drops on 31 December 2026 at 20:00 UTC."
+    }
+   },
    {
     "id": "1587466797362184224",
     "waktu": "2026-12-29T13:35:49.283Z",
@@ -18564,7 +18579,10 @@
   "1588270589939026539": "6809fa61fd14",
   "1588278984196759753": "ea2f98d5f853",
   "1588279682682327233": "033286fac75d",
-  "1588281291839905793": "588eae7b7aab"
+  "1588281291839905793": "588eae7b7aab",
+  "1588282731920629922": "50fc478b6020",
+  "1588282620163399714": "097c829b4d6f",
+  "1588282655521374402": "eac435e6ff2d"
  },
  "grupPada": [
   "2026-12-31T10:18:31.856Z",
