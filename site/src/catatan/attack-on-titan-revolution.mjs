@@ -28,10 +28,10 @@ export default {
       en: "How to shift, level up fast and use Prestige, plus Waves Market prices and Divine perks in Attack on Titan Revolution.",
     },
   },
-  diperbarui: "2026-12-21T20:15:00Z",
+  diperbarui: "2026-12-31T05:24:00Z",
   ringkas: {
-    id: "Attack on Titan Revolution adalah game aksi di Roblox dari AoTR [PI]. Kamu melawan titan dengan ODM gear, menamatkan misi dan raid, lalu merebut kemampuan berubah menjadi titan. Demonya keluar Oktober 2023, versi penuhnya Mei 2024, dan sekarang sudah dikunjungi 1,3 miliar kali. Developer sudah membagikan 190 kode di Discord resminya. LIKES1M500K habis 21 Desember 2026, jadi sekarang tinggal tiga yang masih berlaku: CHRISTMAS2026, TERRA70K, dan WZINS.",
-    en: "Attack on Titan Revolution is an action game on Roblox by AoTR [PI]. You fight titans with ODM gear, clear missions and raids, and earn the power to turn into a titan yourself. The demo came out in October 2023, the full release in May 2024, and it has now passed 1.3 billion visits. The developers have shared 190 codes on their official Discord. LIKES1M500K ran out on 21 December 2026, so only three still work: CHRISTMAS2026, TERRA70K and WZINS.",
+    id: "Attack on Titan Revolution adalah game aksi di Roblox dari AoTR [PI]. Kamu melawan titan dengan ODM gear, menamatkan misi dan raid, lalu merebut kemampuan berubah menjadi titan. Demonya keluar Oktober 2023, versi penuhnya Mei 2024, dan sekarang sudah dikunjungi 1,3 miliar kali. Developer sudah membagikan 190 kode di Discord resminya. CHRISTMAS2026 habis 31 Desember 2026, jadi sekarang tinggal dua yang masih berlaku: TERRA70K dan WZINS.",
+    en: "Attack on Titan Revolution is an action game on Roblox by AoTR [PI]. You fight titans with ODM gear, clear missions and raids, and earn the power to turn into a titan yourself. The demo came out in October 2023, the full release in May 2024, and it has now passed 1.3 billion visits. The developers have shared 190 codes on their official Discord. CHRISTMAS2026 ran out on 30 December 2026, so only two still work: TERRA70K and WZINS.",
   },
   mendatang: [
     {
