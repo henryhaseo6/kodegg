@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T19:28:18.582Z",
+ "updatedAt": "2026-12-31T19:42:16.508Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -4481,6 +4481,20 @@
    }
   ],
   "driving-empire": [
+   {
+    "id": "1588278984196759753",
+    "waktu": "2026-12-31T19:32:55.120Z",
+    "url": "https://discord.com/channels/706613146156138557/763593853298671636/1588278801706520727",
+    "jenis": "event",
+    "judul": {
+     "id": "Kembang api tiap jam dan 2025 Czinger 21C Blackbird kembali",
+     "en": "Hourly fireworks and the return of the 2025 Czinger 21C Blackbird"
+    },
+    "isi": {
+     "id": "Kembang api tiap jam diadakan di Car Dealership (Spawn), Boat Dealership, Ridgeline Pier, Wayfort Sign, dan Airport Island. 2025 Czinger 21C Blackbird juga kembali sebagai Limited.",
+     "en": "Hourly fireworks are set up at Car Dealership (Spawn), Boat Dealership, Ridgeline Pier, Wayfort Sign and Airport Island. The 2025 Czinger 21C Blackbird also returns as a Limited."
+    }
+   },
    {
     "id": "1585877100177653901",
     "waktu": "2026-12-25T03:52:37.960Z",
@@ -18542,7 +18556,9 @@
   "1588269921916166396": "3715181aa065",
   "1588272397222543442": "882fb304b7d3",
   "1588275128582799441": "6058437298ea",
-  "1588270589939026539": "6809fa61fd14"
+  "1588270589939026539": "6809fa61fd14",
+  "1588278984196759753": "ea2f98d5f853",
+  "1588279682682327233": "033286fac75d"
  },
  "grupPada": [
   "2026-12-31T10:18:31.856Z",
