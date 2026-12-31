@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T04:38:13.436Z",
+ "updatedAt": "2026-12-31T04:41:53.432Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -4954,6 +4954,35 @@
    }
   ],
   "evade": [
+   {
+    "id": "1588053722804518989",
+    "waktu": "2026-12-31T04:34:37.535Z",
+    "url": "https://discord.com/channels/796246474589470761/1431782306275790960/1588052738850160700",
+    "jenis": "event",
+    "sampai": "2027-01-02",
+    "judul": {
+     "id": "2027 New Years Live Event",
+     "en": "2027 New Years Live Event"
+    },
+    "isi": {
+     "id": "Event live berlangsung sepanjang hari dengan hitung mundur Tahun Baru setiap jam, dan Gifts bisa dikumpulkan untuk currency dan item tambahan.",
+     "en": "A live event runs all day with a New Year countdown every hour, and you can collect Gifts for extra currency and items."
+    },
+    "rincian": {
+     "id": [
+      "Jadwal: dari 5 AM EST 31 Desember sampai 5 AM EST 1 Januari, dengan live event setiap jam",
+      "Hadiah: bonus dan item tambahan selama event, plus badge",
+      "Daily Shop: 5 item exotic baru tersedia sampai 2 Januari",
+      "Gamepass: gamepass yang kembali berakhir pada 1 Januari"
+     ],
+     "en": [
+      "Schedule: from 5 AM EST December 31 until 5 AM EST January 1, with a live event every hour",
+      "Rewards: extra bonuses and items during the event, plus a badge",
+      "Daily Shop: 5 new exotic items available until January 2",
+      "Gamepasses: the returning gamepasses expire on January 1"
+     ]
+    }
+   },
    {
     "id": "1587354848360267877",
     "waktu": "2026-12-29T05:57:02.629Z",
@@ -17484,7 +17513,11 @@
   "1588046347485839544": "2c28b7db8680",
   "1588049155211796673": "cb2d58f6e045",
   "1588047083166896290": "88d12e107a1b",
-  "1588049816108146689": "b69a9671776e"
+  "1588049816108146689": "b69a9671776e",
+  "1588053237385269414": "5b6a4bc283f8",
+  "1588053263217987687": "3f96174bcb1d",
+  "1588053722804518989": "511b9a99d52a",
+  "1588053757697073182": "2c0aef917b75"
  },
  "grupPada": [
   "2026-12-30T10:07:10.068Z",
