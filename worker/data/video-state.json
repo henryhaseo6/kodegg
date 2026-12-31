@@ -1,10 +1,7 @@
 {
  "date": "2026-12-31",
- "todayCount": 54,
+ "todayCount": 55,
  "posted": {
-  "anime-astral-simulator:UPDATE13.5": true,
-  "anime-astral-simulator:SORRYFORLAG": true,
-  "anime-astral-simulator:DROPRATESPIRITBUFFED": true,
   "anime-astral-simulator:FIXEDPETAVATARS": true,
   "anime-astral-simulator:UPDATE14": true,
   "anime-astral-simulator:KARMA": true,
@@ -4001,9 +3998,20 @@
   "volleyballlegends:SPIN_INTO_2027": true,
   "fisch:Happy2027": true,
   "snipe-for-animals:NEWYEAR": true,
-  "snipe-for-animals:TIMELESS": true
+  "snipe-for-animals:TIMELESS": true,
+  "ragdoll-soccer:STADIUM": true,
+  "ragdoll-soccer:WELCOMEBACK": true,
+  "ragdoll-soccer:GOAT7": true
  },
  "log": [
+  {
+   "at": "2026-12-31T19:59:25.688Z",
+   "game": "ragdoll-soccer",
+   "name": "Ragdoll Soccer",
+   "videoId": "tpnKV_CAqjU",
+   "title": "Ragdoll Soccer Codes (January 2027) 🎁 New Codes — Updated January 1, 2027 | KodeGG",
+   "mode": "upload"
+  },
   {
    "at": "2026-12-31T19:51:07.993Z",
    "game": "snipe-for-animals",
@@ -6397,14 +6405,6 @@
    "name": "Dream Car Collection",
    "videoId": "uMYrEpBtkB8",
    "title": "Dream Car Collection Codes (December 2026) 🎁 New Codes — Updated December 27, 2026 | KodeGG",
-   "mode": "upload"
-  },
-  {
-   "at": "2026-12-27T11:22:33.819Z",
-   "game": "zzz",
-   "name": "Zenless Zone Zero",
-   "videoId": "qPj_zNdmfdk",
-   "title": "Zenless Zone Zero Codes (December 2026) 🎁 Kode Terbaru Update 27 Desember 2026 — KodeGG",
    "mode": "upload"
   }
  ],
