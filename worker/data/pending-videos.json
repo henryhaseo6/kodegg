@@ -759,6 +759,52 @@
   },
   {
     "platform": "ROBLOX",
+    "id": "kizuna",
+    "name": "Kizuna",
+    "displayName": "[NEW YEAR!] KIZUNA 絆",
+    "slug": "kizuna",
+    "players": 3352,
+    "redeemNote": null,
+    "alias": null,
+    "rank": 3352,
+    "newCodes": [
+      {
+        "code": "HAPPYNEWYEARS",
+        "reward": "100 free rerolls",
+        "sejak": "2026-12-31T20:02:50.636Z",
+        "endsAt": "2027-01-07T21:59:59.000Z",
+        "resmi": true,
+        "date": "2026-12-31T20:02:50.636Z"
+      }
+    ],
+    "activeCount": 1,
+    "fetchedAt": "2026-12-31T21:01:54.530Z",
+    "kodeResmi": [
+      "HAPPYNEWYEARS",
+      "LATECHRISTMAS"
+    ],
+    "allCodes": [
+      "HAPPYNEWYEARS"
+    ],
+    "displayCodes": [
+      {
+        "code": "HAPPYNEWYEARS",
+        "reward": "100 free rerolls",
+        "isNew": true,
+        "endsAt": "2027-01-07T21:59:59.000Z"
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "HAPPYNEWYEARS",
+        "reward": "100 free rerolls",
+        "isNew": true,
+        "endsAt": "2027-01-07T21:59:59.000Z"
+      }
+    ]
+  },
+  {
+    "platform": "ROBLOX",
     "id": "jujutsu-zero",
     "name": "Jujutsu Zero",
     "displayName": "[🎄XMAS] Jujutsu: Zero",
@@ -1611,6 +1657,95 @@
       {
         "code": "UPDATE",
         "reward": "",
+        "isNew": false
+      }
+    ]
+  },
+  {
+    "platform": "ROBLOX",
+    "id": "ragdoll-fight-club",
+    "name": "Ragdoll Fight Club",
+    "displayName": "Ragdoll Fight Club [BETA]",
+    "slug": "ragdoll-fight-club",
+    "players": 732,
+    "redeemNote": null,
+    "alias": null,
+    "rank": 732,
+    "newCodes": [
+      {
+        "code": "NEWYEAR2027",
+        "reward": "$2000 cash",
+        "firstSeenAt": "2026-12-31T21:01:54.530Z",
+        "resmi": true,
+        "date": "2026-12-31T21:01:54.530Z"
+      }
+    ],
+    "activeCount": 5,
+    "fetchedAt": "2026-12-31T21:01:54.530Z",
+    "kodeResmi": [
+      "NEWYEAR2027",
+      "1MVISIT",
+      "WINTERXMAS",
+      "RAGDOLL"
+    ],
+    "allCodes": [
+      "WINTERXMAS",
+      "1MVISIT",
+      "BETA",
+      "RAGDOLL",
+      "NEWYEAR2027"
+    ],
+    "displayCodes": [
+      {
+        "code": "NEWYEAR2027",
+        "reward": "$2000 cash",
+        "isNew": true
+      },
+      {
+        "code": "1MVISIT",
+        "reward": "$1500",
+        "isNew": false
+      },
+      {
+        "code": "WINTERXMAS",
+        "reward": "$1000",
+        "isNew": false
+      },
+      {
+        "code": "RAGDOLL",
+        "reward": "$1000",
+        "isNew": false
+      },
+      {
+        "code": "BETA",
+        "reward": "Likely rewards: 200 Cash",
+        "isNew": false
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "NEWYEAR2027",
+        "reward": "$2000 cash",
+        "isNew": true
+      },
+      {
+        "code": "1MVISIT",
+        "reward": "$1500",
+        "isNew": false
+      },
+      {
+        "code": "WINTERXMAS",
+        "reward": "$1000",
+        "isNew": false
+      },
+      {
+        "code": "RAGDOLL",
+        "reward": "$1000",
+        "isNew": false
+      },
+      {
+        "code": "BETA",
+        "reward": "Likely rewards: 200 Cash",
         "isNew": false
       }
     ]

@@ -1,9 +1,7 @@
 {
  "date": "2026-12-31",
- "todayCount": 59,
+ "todayCount": 60,
  "posted": {
-  "anime-astral-simulator:UPDATE17": true,
-  "anime-astral-simulator:NIGHTCITY": true,
   "anime-astral-simulator:CYBERDECK": true,
   "anime-astral-simulator:SANDEVISTAN": true,
   "anime-astral-simulator:MINIUPDATE17.5": true,
@@ -4001,9 +3999,19 @@
   "ragdoll-prison:UPDATE32": true,
   "toilet-tower-defense:2027NewYear": true,
   "driving-empire:RAMBO": true,
-  "driving-empire:HAPPYNEWYEAR2027": true
+  "driving-empire:HAPPYNEWYEAR2027": true,
+  "volleyballlegends:COAL_MAN_OR_BUST": true,
+  "volleyballlegends:DEMOCHI": true
  },
  "log": [
+  {
+   "at": "2026-12-31T21:21:35.354Z",
+   "game": "volleyballlegends",
+   "name": "Volleyball Legends",
+   "videoId": "MKNv9d28DUg",
+   "title": "Volleyball Legends Codes (January 2027) 🎁 New Codes — Updated January 1, 2027 | KodeGG",
+   "mode": "upload"
+  },
   {
    "at": "2026-12-31T21:13:52.338Z",
    "game": "driving-empire",
@@ -6397,14 +6405,6 @@
    "name": "Ice Fishing Simulator",
    "videoId": "H-TFYbKSLQ4",
    "title": "Ice Fishing Simulator Codes (December 2026) 🎁 New Codes — Updated December 27, 2026 | KodeGG",
-   "mode": "upload"
-  },
-  {
-   "at": "2026-12-27T13:22:02.511Z",
-   "game": "height-rng",
-   "name": "Height RNG",
-   "videoId": "Sxt_eZKLHfg",
-   "title": "Height RNG Codes (December 2026) 🎁 New Codes — Updated December 27, 2026 | KodeGG",
    "mode": "upload"
   }
  ],
