@@ -1,53 +1,6 @@
 {
  "v": 1,
  "game": {
-  "roblox:ragdoll-soccer": {
-   "nama": "Ragdoll Soccer",
-   "slug": "ragdoll-soccer",
-   "pemain": 48594,
-   "jenis": "baru",
-   "sejak": "2026-12-31T19:18:25.947Z",
-   "kode": [
-    {
-     "code": "STADIUM",
-     "reward": "500 coins",
-     "baru": true,
-     "resmi": true,
-     "s": "82959789d1",
-     "putusan": "ok"
-    },
-    {
-     "code": "LEAGUESOON",
-     "reward": "500 coins",
-     "resmi": true,
-     "s": "2108b0cdb2",
-     "putusan": "ok"
-    },
-    {
-     "code": "WELCOMEBACK",
-     "reward": "500 coins",
-     "resmi": true,
-     "s": "2d59e75f74",
-     "putusan": "ok"
-    },
-    {
-     "code": "GOAT7",
-     "reward": "500 coins",
-     "resmi": true,
-     "s": "f2ed8f6f08",
-     "putusan": "ok"
-    }
-   ],
-   "titip": [
-    {
-     "code": "STADIUM",
-     "reward": "500 coins",
-     "sejak": "2026-12-31T19:03:53.938Z",
-     "resmi": true,
-     "date": "2026-12-31T19:03:53.938Z"
-    }
-   ]
-  },
   "roblox:native-southerner": {
    "nama": "คนใต้เนทีฟ - Native Southerner",
    "slug": "native-southerner",
@@ -1595,7 +1548,7 @@
   "roblox:volleyballlegends": {
    "nama": "Volleyball Legends",
    "slug": "volleyball-legends",
-   "pemain": 195334,
+   "pemain": 185835,
    "jenis": "baru",
    "sejak": "2026-12-31T19:58:32.929Z",
    "kode": [
@@ -1679,7 +1632,6 @@
        "RoCodes.gg",
        "Roblox Den"
       ],
-      "hadiahSumber": "Likely rewards: 5 Lucky Style Spins",
       "resmi": [
        {
         "asal": "Volleyball Legends #codes",
@@ -1759,7 +1711,7 @@
   "roblox:toilet-tower-defense": {
    "nama": "Toilet Tower Defense",
    "slug": "toilet-tower-defense",
-   "pemain": 56536,
+   "pemain": 55403,
    "jenis": "baru",
    "sejak": "2026-12-31T19:28:46.119Z",
    "kode": [
@@ -1816,7 +1768,7 @@
   "roblox:driving-empire": {
    "nama": "Driving Empire",
    "slug": "driving-empire",
-   "pemain": 31730,
+   "pemain": 31711,
    "jenis": "baru",
    "sejak": "2026-12-31T19:49:57.404Z",
    "kode": [
@@ -1827,7 +1779,9 @@
      "resmi": true,
      "s": "84f1322b34",
      "bukti": {
-      "sumber": [],
+      "sumber": [
+       "Roblox Den"
+      ],
       "resmi": [
        {
         "asal": "Driving Empire Community #updates",
@@ -1857,9 +1811,31 @@
     {
      "code": "HAPPYNEWYEAR2027",
      "reward": "2027 Driving Empire Firework Car",
-     "sejak": "2026-12-31T19:32:55.120Z",
+     "denSejak": "2026-12-31T03:25:59.805Z",
+     "firstSeenAt": "2026-12-31T20:01:42.318Z",
      "resmi": true,
      "date": "2026-12-31T19:32:55.120Z"
+    }
+   ]
+  },
+  "roblox:aegis": {
+   "nama": "AEGIS",
+   "slug": "aegis",
+   "pemain": 2104,
+   "jenis": "susulan",
+   "sejak": "2026-12-31T20:07:44.404Z",
+   "kode": [
+    {
+     "code": "EXPIRED",
+     "reward": "100 Tokens and 1K Cash",
+     "s": "b4c0bcb66d",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "100 Tokens and 1K Cash",
+      "resmi": []
+     }
     }
    ]
   }

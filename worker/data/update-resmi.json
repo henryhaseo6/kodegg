@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T19:51:51.386Z",
+ "updatedAt": "2026-12-31T20:07:14.321Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -7303,6 +7303,33 @@
   ],
   "kizuna": [
    {
+    "id": "1588285616948217113",
+    "waktu": "2026-12-31T20:00:00.000Z",
+    "url": "https://www.roblox.com/events/7978758865038738077",
+    "jenis": "update",
+    "judul": {
+     "id": "Year of the Goat",
+     "en": "Year of the Goat"
+    },
+    "isi": {
+     "id": "Update terakhir 2026 rilis pada 31 December 2026 pukul 3 PM EST, lalu seluruh server lulus bersama dan menghitung mundur ke 2027.",
+     "en": "The last update of 2026 drops on 31 December 2026 at 3 PM EST, after which the whole server graduates together and counts down to 2027."
+    },
+    "rincian": {
+     "id": [
+      "Graduation: berjalan 3 kali, pukul 6 PM EST (tengah malam di Paris), 10 PM EST (tengah malam di Rio), dan 12 AM EST (tengah malam di New York)",
+      "Persiapan: masuk game 10 menit sebelumnya, karena graduation dimulai lebih dulu",
+      "Syarat: butuh 10 class agar dipanggil ke panggung"
+     ],
+     "en": [
+      "Graduation: runs 3 times, at 6 PM EST (midnight in Paris), 10 PM EST (midnight in Rio) and 12 AM EST (midnight in New York)",
+      "Preparation: be in the game 10 minutes before, because graduation starts first",
+      "Requirement: you need 10 classes to get called up on stage"
+     ]
+    },
+    "besar": true
+   },
+   {
     "id": "1588282731920629922",
     "waktu": "2026-12-31T19:47:26.980Z",
     "url": "https://discord.com/channels/1534551286375120979/1534697209566728252/1588282458552664065",
@@ -9637,7 +9664,41 @@
     "besar": true
    }
   ],
+  "parkour-fighting-game": [
+   {
+    "id": "1588268044403634964",
+    "waktu": "2026-12-31T18:50:10.379Z",
+    "url": "https://www.roblox.com/events/5118248278347088469",
+    "jenis": "event",
+    "sampai": "2027-01-01",
+    "selesai": "2027-01-01T08:10:10.379Z",
+    "judul": {
+     "id": "NEW YEAR FIREWORKS SHOW hadir tiap jam",
+     "en": "NEW YEAR FIREWORKS SHOW plays every hour"
+    },
+    "isi": {
+     "id": "Naik ke atap untuk melihat drone menghitung mundur, lalu fireworks menulis HAPPY NEW YEAR 2027. Pertunjukan dimulai tiap jam tepat dan berlangsung semenit lebih, jadi masuk server beberapa menit lebih awal.",
+     "en": "Get on a roof to watch drones count down, then fireworks write HAPPY NEW YEAR 2027. The show starts every hour on the hour and lasts a little over a minute, so join a server a few minutes early."
+    }
+   }
+  ],
   "penny-to-billionaire": [
+   {
+    "id": "1588266147588821900",
+    "waktu": "2026-12-31T18:42:38.143Z",
+    "url": "https://www.roblox.com/events/5461581167203582566",
+    "jenis": "event",
+    "sampai": "2027-01-02",
+    "selesai": "2027-01-02T12:00:38.143Z",
+    "judul": {
+     "id": "New Year Event: 4x money dan mobil Midnight 2027",
+     "en": "New Year Event: 4x money and the Midnight 2027 car"
+    },
+    "isi": {
+     "id": "Countdown digelar tiap jam penuh, disusul 4x money, 10 menit setelah tiap countdown. Ada 1 jam 2x money saat tengah malammu atau kapan saja pada 1 January. Mobil Midnight 2027 tersedia hingga 2 January.",
+     "en": "A countdown runs every full hour, with 4x money, 10 minutes after each one. Get 1 hour of 2x money at your own midnight or any time on 1 January. The Midnight 2027 car is available until 2 January."
+    }
+   },
    {
     "id": "1586428437488122885",
     "waktu": "2026-12-26T17:00:13.912Z",
@@ -11660,7 +11721,7 @@
    {
     "id": "1587908594890711194",
     "waktu": "2026-12-30T18:59:01.938Z",
-    "url": "https://discord.com/channels/1561382357146144938/1561382360916688908/1588281220658237663",
+    "url": "https://www.roblox.com/events/3822525234496537139",
     "jenis": "update",
     "sampai": "2027-01-10",
     "judul": {
@@ -11669,30 +11730,31 @@
     },
     "isi": {
      "id": "Update 2.9.5 dirilis lebih awal dengan New Year Container, Celestial Auto-Merge, filter koleksi, Bulk Selling, Car Locking, dan Auto Open 2x lebih cepat.",
-     "en": "Update 2.9.5 was released early with the New Year Container, Celestial Auto-Merge, collection filters, Bulk Selling, Car Locking, and a 2x faster Auto Open."
+     "en": "Update 2.9.5 was released early with the New Year Container, Celestial Auto-Merge, collection filters, Bulk Selling, Car Locking and 2x faster Auto Open."
     },
     "rincian": {
      "id": [
-      "New Year Container: 5 car eksklusif, tersedia 1 Januari 2027 00:00 UTC sampai 10 Januari 2027 15:00 UTC, bisa di-gift",
+      "New Year Container: 5 Limited Car eksklusif, tersedia 1 Januari 2027 00:00 UTC sampai 10 Januari 2027 15:00 UTC, bisa di-gift",
       "Filter: koleksi bisa difilter berdasarkan Family, Rarity, dan Mutation di MY CARS dan MERGE",
       "Bulk Selling: jual car duplikat dari MY CARS dan satu salinan tiap car tetap disimpan",
-      "Car Locking: car favorit bisa dikunci agar tidak dipindah atau dijual",
+      "Car Locking: car favorit bisa dikunci di Parking agar tidak dipindah atau dijual",
       "Celestial Auto-Merge: car bisa di-merge otomatis menjadi Celestial, dan bisa memakai VOID car yang disimpan kalau opsinya tidak dimatikan",
-      "Tampilan: saldo pemain lain terlihat di atas Money Pads mereka, dan chat menampilkan gift Robux serta car dari container",
       "Auto Open: container dibuka tiap 4 detik, sebelumnya 8 detik",
-      "Parking Colors: harga mulai dari 3 jam pendapatan, sebelumnya 10. LAVA dan GOLD tetap di harga awal"
+      "Parking Colors: harga mulai dari 3 jam pendapatan, sebelumnya 10. LAVA dan GOLD tetap di harga awal",
+      "Lainnya: saldo pemain lain terlihat di atas Money Pads, chat menampilkan gift Robux serta car dari container, RFC Giant baru, pencahayaan dan performa diperbaiki, serta perbaikan bug"
      ],
      "en": [
-      "New Year Container: 5 exclusive cars, available 1 January 2027 00:00 UTC until 10 January 2027 15:00 UTC, can be gifted",
-      "Filters: filter cars by Family, Rarity and Mutation in MY CARS and MERGE",
-      "Bulk Selling: sell duplicate cars from MY CARS while keeping one copy of each",
-      "Car Locking: lock favorite cars to prevent them from being moved or sold",
-      "Celestial Auto-Merge: cars can be merged automatically into Celestial, and it can use your saved VOID cars unless the option is unchecked",
-      "Display: other players' balances show above their Money Pads, and chat shows Robux gifts and cars from containers",
-      "Auto Open: containers open every 4 seconds instead of 8",
-      "Parking Colors: prices start at 3 hours of income instead of 10. LAVA and GOLD keep their original prices"
+      "New Year Container: 5 exclusive Limited Cars, available from 1 January 2027 00:00 UTC until 10 January 2027 15:00 UTC, can be gifted",
+      "Filters: filter your collection by Family, Rarity and Mutation in MY CARS and MERGE",
+      "Bulk Selling: sell duplicate cars from MY CARS while one copy of each car is kept",
+      "Car Locking: lock favorite cars in Parking so they are not moved or sold",
+      "Celestial Auto-Merge: cars can be merged automatically into Celestial, and stored VOID cars can be used unless the option is turned off",
+      "Auto Open: containers open every 4 seconds, down from 8 seconds",
+      "Parking Colors: prices start at 3 hours of earnings, down from 10. LAVA and GOLD keep their original price",
+      "Other: other players' balances show above their Money Pads, chat shows Robux gifts and cars from containers, a new RFC Giant, improved lighting and performance, and bug fixes"
      ]
-    }
+    },
+    "besar": true
    },
    {
     "id": "1587112338056814735",
@@ -11843,6 +11905,22 @@
     "isi": {
      "id": "Badai jiwa berlangsung 15 menit setiap jam di semua server. Musuh yang dikalahkan langsung menjatuhkan Souls tanpa perlu prestige, dengan Souls 10x dan drop makin besar di stage yang lebih dalam. Musuh yang dibersihkan lewat Fast Clear juga dihitung.",
      "en": "A Soul Storm hits every server every hour for 15 minutes. Every enemy you defeat drops Souls on the spot without needing prestige, with 10x Souls and bigger drops on deeper stages. Enemies cleared by Fast Clear count too."
+    }
+   }
+  ],
+  "run-a-paris-cafe": [
+   {
+    "id": "1588285624925720801",
+    "waktu": "2026-12-31T20:00:01.902Z",
+    "url": "https://www.roblox.com/events/6047738730471621207",
+    "jenis": "update",
+    "judul": {
+     "id": "Store Staff Update: rekrut staff untuk toko",
+     "en": "Store Staff Update: hire staff for your store"
+    },
+    "isi": {
+     "id": "Pemain bisa merekrut staff untuk membantu menjalankan toko dan menjaga semuanya tetap lancar.",
+     "en": "Players can hire staff to help run their store and keep everything running smoothly."
     }
    }
   ],
@@ -16492,31 +16570,37 @@
    {
     "id": "1588023591293947936",
     "waktu": "2026-12-30T21:32:00.642Z",
-    "url": "https://discord.com/channels/1411520709942968394/1571231952516944024/1587946384332431501",
-    "jenis": "jadwal",
-    "sampai": "2027-01-01",
+    "url": "https://www.roblox.com/events/263891855314387711",
+    "jenis": "update",
+    "sampai": "2027-01-03",
+    "kode": [
+     "NEWYEAR"
+    ],
     "judul": {
-     "id": "Update 31 Desember: New Year's Pass dan Tailor",
-     "en": "31 December update: New Year's Pass and Tailor"
+     "id": "New Year Event",
+     "en": "New Year Event"
     },
     "isi": {
-     "id": "Update rilis 31 Desember 2026 pukul 20:00 UTC dengan New Year's Pass dan Tailor. Ada juga 2X LUCK EVENT sampai 1 Januari 2027 pukul 20:00 UTC.",
-     "en": "An update goes live on 31 December 2026 at 20:00 UTC with the New Year's Pass and the Tailor. A 2X LUCK EVENT also runs until 1 January 2027 at 20:00 UTC."
+     "id": "New Year Pass membuka 16 cosmetic terbatas dan bundle Limited Weapon Skin lewat kill di mode apa pun. Pass ini berakhir 3 Januari.",
+     "en": "The New Year Pass unlocks 16 limited cosmetics and a Limited Weapon Skin bundle through kills in any mode. It ends January 3."
     },
     "rincian": {
      "id": [
-      "New Year's Pass: baru di update ini",
+      "Rilis: 31 Desember 2026 pukul 20:00 UTC",
+      "New Year Pass: dapatkan kill di mode apa pun untuk membuka 16 cosmetic terbatas dan bundle Limited Weapon Skin, sampai 3 Januari",
       "Tailor: baru, berisi cosmetic baru",
-      "2X LUCK EVENT: 2x Global Luck untuk semua pemain, mulai tepat setelah update, sampai 1 Januari 2027 pukul 20:00 UTC",
+      "2x Luck: 2x Global Luck untuk semua pemain selama 24 jam pertama, mulai tepat setelah update, sampai 1 Januari 2027 pukul 20:00 UTC",
       "Lainnya: bug fix dan beberapa perubahan Quality of Life"
      ],
      "en": [
-      "New Year's Pass: new in this update",
-      "Tailor: new, with fresh cosmetics",
-      "2X LUCK EVENT: 2x Global Luck for everyone, starting right after the update, until 1 January 2027 at 20:00 UTC",
-      "Other: bug fixes and a few Quality of Life changes"
+      "Release: 31 December 2026 at 20:00 UTC",
+      "New Year Pass: get kills in any mode to unlock 16 limited cosmetics and a Limited Weapon Skin bundle, until January 3",
+      "Tailor: new, with new cosmetics",
+      "2x Luck: 2x Global Luck for all players for the first 24 hours, starting right after the update, until 1 January 2027 at 20:00 UTC",
+      "Other: bug fixes and some Quality of Life changes"
      ]
-    }
+    },
+    "besar": true
    },
    {
     "id": "1585371483654760295",
@@ -16715,6 +16799,25 @@
   ]
  },
  "kodeNyasar": [
+  {
+   "id": "1588285695317771208",
+   "waktu": "2026-12-31T20:00:18.685Z",
+   "game": "zombie-castle-defense",
+   "platform": "roblox",
+   "server": "Zombie Castle Defense (event Roblox)",
+   "url": "https://www.roblox.com/events/263891855314387711",
+   "situs": true,
+   "event": true,
+   "cuplikan": "🎆 New Year Event Limited New Year Pass 🎆 Celebrate 2027 at the castle! 🎟️ New Year Pass: get kills in any mode and unlock 16 limited cosmetics and an Limited Weapon Skin bundle 🍀 2x Luck for the first 24 hours 🎁 Code: NEWYEAR Ends January 3!",
+   "kode": [],
+   "kandidat": [],
+   "ragu": [
+    {
+     "code": "NEWYEAR",
+     "alasan": "tertulis di event resmi gamenya di Roblox, belum ada di daftar kode kita"
+    }
+   ]
+  },
   {
    "id": "1586366775288082459",
    "waktu": "2026-12-26T12:55:12.498Z",
@@ -18582,7 +18685,14 @@
   "1588281291839905793": "588eae7b7aab",
   "1588282731920629922": "50fc478b6020",
   "1588282620163399714": "097c829b4d6f",
-  "1588282655521374402": "eac435e6ff2d"
+  "1588282655521374402": "eac435e6ff2d",
+  "1588285624925720801": "eba344cff21b",
+  "1588268044403634964": "5e7920e64bf8",
+  "1588266147588821900": "3871f93875da",
+  "1588285616948217113": "ffc3f31c1f42",
+  "1588285695317771208": "ec947474d2ef",
+  "1588285714511114520": "0d6f47319822",
+  "1588284860446023894": "0182098f0ec8"
  },
  "grupPada": [
   "2026-12-31T10:18:31.856Z",

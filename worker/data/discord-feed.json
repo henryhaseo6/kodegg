@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T19:52:37.421Z",
+ "updatedAt": "2026-12-31T20:01:06.681Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -34,7 +34,7 @@
   "1583710403215630387": "1588270088350343289",
   "1583839939781599292": "1588250400103071879",
   "1584088213268594859": "1588201173624819847",
-  "1584114733475438642": "1588282731920629922",
+  "1584114733475438642": "1588284860446023894",
   "1584467313623699549": "1588262449948131383",
   "1584487925129805874": "1588233901581668425",
   "1584636479571886150": "1588240159605002372",
@@ -2040,18 +2040,6 @@
    "kandidat": [],
    "cuplikan": "## New codes for you to enjoy this Christmas! 🎁 **MERRYCHRISTMAS** - 100 SPINS + 15 MIN 2X LUCK **SNOWNOW **- 30 SPINS **ICEKINGANDSANTA** - 2X DROP - 3 HOURS **LOVEYALL** - 2X XP 20 MINUTES <@&1573915974573232249>",
    "ai": true
-  },
-  {
-   "id": "1585856891689504768",
-   "waktu": "2026-12-25T03:09:06.775000+00:00",
-   "game": "r1999",
-   "platform": "mobile",
-   "server": "Reverse: 1999",
-   "url": "https://discord.com/channels/928141101846650890/1130791835606982686/1585854776799666259",
-   "channelAsal": "Reverse: 1999 #twitter-feed",
-   "kode": [],
-   "kandidat": [],
-   "cuplikan": "@Radio News Hey Timekeeper! New tweet has been posted on the Pirate Radio board. Please check it out! [Tweeted](https://twitter.com/Reverse1999_GL/status/2136295871977513316) Regulus Event Free Garment | The Greatest Chord I strum the rhythm of my second heartbeat, and play the m"
   },
   {
    "id": "1585857790176534529",
@@ -21017,7 +21005,7 @@
    "kandidat": [
     {
      "kode": "COAL_MAN_OR_BUST",
-     "status": "baru"
+     "status": "aktif"
     }
    ],
    "cuplikan": "@here COAL MAN IS BACK IN STOCK: 4K QUANTITY 🪨 Here's 5 FREE LUCKY STYLE SPINS to go get him! Code: ```COAL_MAN_OR_BUST``` Code expires <t:1798744630:R>",
@@ -21151,7 +21139,7 @@
    "kandidat": [
     {
      "kode": "SOLD_OUT_AGAIN",
-     "status": "baru"
+     "status": "aktif"
     }
    ],
    "cuplikan": "@here 5 MORE FREE LUCKY STYLE SPINS 🎆 Code: ```SOLD_OUT_AGAIN``` Get the one you want before it sells out! Code expires <t:1798746180:R>",
@@ -21275,7 +21263,7 @@
    "kandidat": [
     {
      "kode": "ROLL_FASTER",
-     "status": "baru"
+     "status": "aktif"
     }
    ],
    "cuplikan": "<@&1331080233956147200> 5 FREE LUCKY STYLE SPINS 🎆 Code: ```ROLL_FASTER``` Styles are selling out in minutes, go go go! Code expires <t:1798746900:R>",
@@ -21737,6 +21725,21 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "small reminder there'll be a restart for newyears update when it drops <t:1798747200:R>",
+   "ai": true
+  },
+  {
+   "id": "1588284860446023894",
+   "waktu": "2026-12-31T19:55:46.107Z",
+   "game": "murderers-vs-sheriffs",
+   "platform": "roblox",
+   "server": "[DUELS] Murderers vs Sheriffs Community",
+   "url": "https://discord.com/channels/1292354248213925918/1459262626046415112/1588284552042778777",
+   "channelAsal": null,
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "**🇬🇧 English | 🇪🇸 Español** ## Chat Moderator Applications To anyone applying, please take the time to write **detailed, well-developed answers**. For each scenario, walk us through what you’d do, step by step, and explain **why** you’d take those actions. **Applications with",
    "ai": true
   }
  ]

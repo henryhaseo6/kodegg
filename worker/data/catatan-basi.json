@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T19:58:13.952Z",
+ "updatedAt": "2026-12-31T20:07:14.328Z",
  "v": 1,
  "versi": 1,
  "temuan": [
@@ -88,6 +88,38 @@
      "jenis": "tambahan",
      "kutipan": "You can also gift them to your friends!",
      "alasan": "Catatan hanya menyebut booster dan Christmas Container sebagai hadiah selain mobil; New Year Container kini juga bisa diberikan."
+    }
+   ]
+  },
+  {
+   "id": "1588285714511114520",
+   "game": "roll-for-cars",
+   "waktu": "2026-12-31T20:00:23.261Z",
+   "url": "https://www.roblox.com/events/3822525234496537139",
+   "poin": [
+    {
+     "no": "mendatang1",
+     "bagian": "Yang akan datang",
+     "teks": "New Year Container, 1 Januari 07.00 WIB — Container baru dengan Limited Cars eksklusif. Di jam yang sama Instant Garage berhenti dijual permanen, dan yang sudah punya tetap memilikinya.",
+     "jenis": "berubah",
+     "kutipan": "We're dropping this update early to celebrate the New Year!",
+     "alasan": "Catatan menulis New Year Container rilis 1 Januari 07.00 WIB, tapi pengumuman ini menyebut update dirilis lebih awal."
+    },
+    {
+     "no": "mendatang3",
+     "bagian": "Yang akan datang",
+     "teks": "Update 2.9.5, 3 Januari 23.30 WIB — Celestial masuk Auto-Merge, filter Family, Rarity, dan Mutation di My Cars dan Merge, serta Auto Open yang lebih cepat.",
+     "jenis": "berubah",
+     "kutipan": "We're dropping this update early to celebrate the New Year!",
+     "alasan": "Catatan menjadwalkan Update 2.9.5 pada 3 Januari 23.30 WIB, sekarang update dirilis lebih awal dari jadwal itu."
+    },
+    {
+     "no": "angka1.7",
+     "bagian": "Peluang merge dan hasilnya",
+     "teks": "Celestial: Pendapatan 100x. Hadir sejak Update 2.9, 27 Desember. Mulai Update 2.9.5, 3 Januari, Auto-Merge bisa membuatnya. Developer belum menulis mobil apa yang dibutuhkan.",
+     "jenis": "berubah",
+     "kutipan": "Celestial added to Auto-Merge",
+     "alasan": "Catatan menulis Auto-Merge bisa membuat Celestial mulai 3 Januari, sekarang fiturnya sudah ditambahkan lebih awal."
     }
    ]
   }
@@ -1160,6 +1192,10 @@
   "1588281291839905793": "588eae7b7aab",
   "1588282731920629922": "50fc478b6020",
   "1588282620163399714": "097c829b4d6f",
-  "1588282655521374402": "eac435e6ff2d"
+  "1588282655521374402": "eac435e6ff2d",
+  "1588285616948217113": "ffc3f31c1f42",
+  "1588284860446023894": "0182098f0ec8",
+  "1588285714511114520": "0d6f47319822",
+  "1588285695317771208": "ec947474d2ef"
  }
 }
