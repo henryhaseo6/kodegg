@@ -9,8 +9,8 @@ const n = (id, en) => ({ id, en });
 export const beginner = (g) => ({
   judul: n("Rute pemula, langkah demi langkah", "Beginner route, step by step"),
   ket: n(
-    "Disusun dari saran pemain yang sering membantu di Discord resminya, wiki resminya, dan layar di dalam game, sampai 31 Desember 2026.",
-    "Put together from the advice of regular helpers on the official Discord, its official wiki and in-game screens, up to 31 December 2026.",
+    "Disusun dari saran pemain yang sering membantu di Discord resminya, wiki game-nya, dan layar di dalam game, sampai 31 Desember 2026.",
+    "Put together from the advice of regular helpers on the official Discord, the game's wiki and in-game screens, up to 31 December 2026.",
   ),
   baris: [
     { nama: n("1. Tukar kode sebelum summon", "1. Redeem the codes before you summon"),
