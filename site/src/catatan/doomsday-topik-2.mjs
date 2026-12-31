@@ -1,6 +1,6 @@
 // Dua halaman topik Doomsday Defense yang ditulis sesudah Update 3 (30 Des 2026): rute pemula, serta Superior & Ring Temple.
 // Bahan: layar di dalam game dari screenshot pemain, jawaban pemain di #questions Discord resminya (28 sampai 31 Des 2026), dan wiki
-// komunitas yang dibagikan di Discord itu (dokumen 30 Des 2026). Kalau wiki dan layar game berbeda, yang dipakai layar game: ongkos
+// resminya (ditulis pemain atas izin developer) (dokumen 30 Des 2026). Kalau wiki dan layar game berbeda, yang dipakai layar game: ongkos
 // Martial Prodigy 1.100, efek Voidborn yang baru, dan enam quest Superior (wiki hanya menulis lima).
 // Belum diketahui: tanggal akhir New Year event, hadiah Bingo, cara mengumpulkan New Year Coins, dan peluang drop item tiga Mythic baru.
 // Tak ada yang diuji di dalam game.
@@ -9,16 +9,16 @@ const n = (id, en) => ({ id, en });
 export const beginner = (g) => ({
   judul: n("Rute pemula, langkah demi langkah", "Beginner route, step by step"),
   ket: n(
-    "Disusun dari saran pemain yang sering membantu di Discord resminya, wiki komunitasnya, dan layar di dalam game, sampai 31 Desember 2026.",
-    "Put together from the advice of regular helpers on the official Discord, its community wiki and in-game screens, up to 31 December 2026.",
+    "Disusun dari saran pemain yang sering membantu di Discord resminya, wiki resminya, dan layar di dalam game, sampai 31 Desember 2026.",
+    "Put together from the advice of regular helpers on the official Discord, its official wiki and in-game screens, up to 31 December 2026.",
   ),
   baris: [
     { nama: n("1. Tukar kode sebelum summon", "1. Redeem the codes before you summon"),
       id: "Kode memberi gem dan Trait Reroll, jadi tukar semuanya sebelum summon pertama. Ada dua tempat untuk memasukkannya.",
       en: "Codes pay gems and Trait Rerolls, so redeem all of them before your first summon. There are two places to enter them.",
       butir: {
-        id: ["Di tengah lobby: datangi karakter di bawah papan Codes, dengan tulisan \"Free rewards! Walk up to me\".", "Lewat menu: tekan tombol update log di kanan atas, lalu Codes, menurut wiki komunitasnya.", "Ambil juga hadiah follow event di NPC Event Host, daily login, dan quest di Guidebook."],
-        en: ["In the middle of the lobby: walk up to the character under the Codes sign, marked \"Free rewards! Walk up to me\".", "From the menu: press the update log button at the top right, then Codes, according to the community wiki.", "Also collect the event follow reward at the Event Host NPC, the daily login and the Guidebook quests."],
+        id: ["Di tengah lobby: datangi karakter di bawah papan Codes, dengan tulisan \"Free rewards! Walk up to me\".", "Lewat menu: tekan tombol update log di kanan atas, lalu Codes, menurut wiki resminya.", "Ambil juga hadiah follow event di NPC Event Host, daily login, dan quest di Guidebook."],
+        en: ["In the middle of the lobby: walk up to the character under the Codes sign, marked \"Free rewards! Walk up to me\".", "From the menu: press the update log button at the top right, then Codes, according to the official wiki.", "Also collect the event follow reward at the Event Host NPC, the daily login and the Guidebook quests."],
       } },
     { nama: n("2. Summon di Selection Banner", "2. Summon on the Selection Banner"),
       id: "Jangan habiskan gem di Starter Banner. Di Selection Banner kamu memilih sendiri satu Mythic, dan peluangnya delapan kali Mythic lain yang sedang tampil.",
@@ -39,15 +39,15 @@ export const beginner = (g) => ({
       id: "Story adalah sumber gem pertamamu, karena clear pertama tiap act memberi bonus. Tiap map berisi 6 act, dan sesudah itu 3 Legend Stage terbuka. Di sanalah item evolusi jatuh.",
       en: "The story is your first source of gems, because the first clear of each act pays a bonus. Each map has 6 acts, and after those its 3 Legend Stages open. That is where evolution items drop.",
       butir: {
-        id: ["Unit murah seperti Android, Iron Soldier, dan bentuk Secret Web Slinger sudah cukup untuk story, menurut wiki komunitasnya.", "Mainkan Normal dulu, lalu Hard untuk hadiah clear pertama yang berikutnya.", "Update 3 menambah map Hero HQ. Kerjakan map lama lebih dulu."],
-        en: ["Cheap units like Android, Iron Soldier and the Secret form of Web Slinger are enough for the story, according to the community wiki.", "Play Normal first, then Hard for the next set of first clear rewards.", "Update 3 added the Hero HQ map. Do the older maps first."],
+        id: ["Unit tingkat bawah seperti Android, Iron Soldier, dan bentuk Secret Web Slinger sudah cukup untuk story, menurut wiki resminya. Web Slinger itu mahal ditaruh: 1.700.", "Mainkan Normal dulu, lalu Hard untuk hadiah clear pertama yang berikutnya.", "Update 3 menambah map Hero HQ. Kerjakan map lama lebih dulu."],
+        en: ["Lower-tier units like Android, Iron Soldier and the Secret form of Web Slinger are enough for the story, according to the official wiki. That Web Slinger is expensive to place: 1,700.", "Play Normal first, then Hard for the next set of first clear rewards.", "Update 3 added the Hero HQ map. Do the older maps first."],
       } },
     { nama: n("5. Cara membuka sebuah match", "5. How to open a match"),
       id: "Uang lebih penting daripada damage di wave pertama. Taruh satu unit murah supaya tidak ada yang lolos, lalu bangun farm.",
       en: "In the first waves money matters more than damage. Place one cheap unit so nothing leaks, then build your farms.",
       langkah: {
-        id: ["Taruh satu starter murah, misalnya Phantom Maiden atau Storm Bringer.", "Taruh farm: The Tycoon untuk stage sampai 20 wave, Billionaire untuk yang lebih panjang.", "Naikkan semua farm bergantian.", "Baru taruh unit damage terkuatmu, dan upgrade sampai penuh satu per satu."],
-        en: ["Place one cheap starter, for example Phantom Maiden or Storm Bringer.", "Place farms: The Tycoon for stages of up to 20 waves, Billionaire for longer ones.", "Raise all farms in turn.", "Only then place your strongest damage unit, and fully upgrade one unit at a time."],
+        id: ["Taruh satu starter murah, misalnya Phantom Maiden atau Storm Bringer.", "Taruh farm: The Tycoon untuk stage sampai 15 wave, Billionaire untuk lebih dari 20 wave. Di antaranya, pilih sesukamu.", "Naikkan semua farm bergantian.", "Baru taruh unit damage terkuatmu, dan upgrade sampai penuh satu per satu."],
+        en: ["Place one cheap starter, for example Phantom Maiden or Storm Bringer.", "Place farms: The Tycoon for stages of up to 15 waves, Billionaire for more than 20 waves. In between, pick whichever you like.", "Raise all farms in turn.", "Only then place your strongest damage unit, and fully upgrade one unit at a time."],
       } },
     { nama: n("6. Cek asal item lewat menu Items", "6. Check where an item comes from in the Items menu"),
       id: "Kamu tidak perlu menebak. Buka Items atau menu Evolve, lalu arahkan kursor atau tahan jarimu di bahan yang kurang. Bagian How to get menyebut stage dan peluangnya.",
@@ -65,12 +65,12 @@ export const beginner = (g) => ({
       id: "Hadiah terbaik punya jatah harian. Ambil semuanya dulu, baru farming bebas.",
       en: "The best rewards have a daily limit. Take all of them first, then farm whatever you like.",
       butir: {
-        id: ["Daily Challenge: 12 Trait Reroll dan 150 gem, menurut wiki komunitasnya.", "Weekly Challenge, sekali seminggu: 40 Trait Reroll, 500 gem, dan 3 Stat Cube.", "3 clear raid Stage 6: Trait Reroll-nya pasti hanya di 3 clear pertama tiap hari, untuk semua raid bersama.", "3 kemenangan pertama di Billionaire's Trial: masing-masing 2 Trait Reroll, kalau timmu sudah cukup kuat.", "Toko gold dan toko raid terisi lagi tiap 3 jam. Borong makanannya."],
-        en: ["Daily Challenge: 12 Trait Rerolls and 150 gems, according to the community wiki.", "Weekly Challenge, once a week: 40 Trait Rerolls, 500 gems and 3 Stat Cubes.", "3 raid Stage 6 clears: the Trait Reroll is only guaranteed on the first 3 clears a day, counted over all raids.", "The first 3 wins in the Billionaire's Trial: 2 Trait Rerolls each, once your team is strong enough.", "The gold shop and the raid shops restock every 3 hours. Buy all the food."],
+        id: ["Daily Challenge: 12 Trait Reroll dan 150 gem, menurut wiki resminya.", "Weekly Challenge, sekali seminggu: 40 Trait Reroll, 500 gem, dan 3 Stat Cube.", "3 clear raid Stage 6: Trait Reroll-nya pasti hanya di 3 clear pertama tiap hari, untuk semua raid bersama.", "3 kemenangan pertama di Billionaire's Trial: masing-masing 2 Trait Reroll, kalau timmu sudah cukup kuat.", "Toko gold dan toko raid terisi lagi tiap 3 jam. Borong makanannya."],
+        en: ["Daily Challenge: 12 Trait Rerolls and 150 gems, according to the official wiki.", "Weekly Challenge, once a week: 40 Trait Rerolls, 500 gems and 3 Stat Cubes.", "3 raid Stage 6 clears: the Trait Reroll is only guaranteed on the first 3 clears a day, counted over all raids.", "The first 3 wins in the Billionaire's Trial: 2 Trait Rerolls each, once your team is strong enough.", "The gold shop and the raid shops restock every 3 hours. Buy all the food."],
       } },
     { nama: n("9. Farming gem sesuai kekuatanmu", "9. Farm gems at your own level"), kelas: "raids-farming",
-      id: "Habiskan dulu semua hadiah clear pertama. Sesudah itu, ulang Act 5 dari raid tersulit yang bisa kamu menangkan sendirian. Itu saran yang sama dari dua pemain.",
-      en: "Use up every first clear reward first. After that, repeat Act 5 of the hardest raid you can win alone. Two players give this same advice.",
+      id: "Habiskan dulu semua hadiah clear pertama. Sesudah itu, ulang Act 5 dari raid tersulit yang bisa kamu menangkan sendirian. Itu saran seorang pemain yang sering membantu.",
+      en: "Use up every first clear reward first. After that, repeat Act 5 of the hardest raid you can win alone. That is the advice of one player who often helps out.",
       butir: {
         id: ["Story yang diulang tetap memberi 50 gem, tapi raid jauh lebih cepat.", "Beli Raid Totem lebih dulu: enam totem menambah 150% damage di raid itu.", "Raid Dustfall District terlalu berat untuk pemain baru. Mulai dari New York City."],
         en: ["Repeated story acts still pay 50 gems, but raids are much faster.", "Buy the Raid Totems first: six totems add 150% damage in that raid.", "The Dustfall District raid is too hard for new players. Start with New York City."],
@@ -107,15 +107,15 @@ export const beginner = (g) => ({
       id: "Semua ini muncul berulang kali di channel tanya jawab.",
       en: "All of these come up again and again in the questions channel.",
       butir: {
-        id: ["Membeli Solar Core di toko raid Retro City untuk Golden Guardian. Yang itu hanya untuk Inferno.", "Mengevolusi Billionaire yang menjadi satu-satunya farm. Iron Vanguard tidak menghasilkan uang.", "Memasang bentuk biasa dan bentuk evolusi dari unit yang sama. Sejak Update 3, keduanya tidak bisa masuk satu tim.", "Mengejar Elastic Genius. Unit ini di urutan terbawah daftar pemula, dan wiki komunitasnya juga menyarankan melewatinya.", "Melewatkan Quests: tab Secret Trials menunjukkan semua syarat evolusi sejak awal."],
-        en: ["Buying the Solar Core in the Retro City raid shop for Golden Guardian. That one is only for Inferno.", "Evolving the Billionaire that is your only farm. Iron Vanguard makes no money.", "Bringing the basic and the evolved form of the same unit. Since Update 3 the two can't be in one team.", "Chasing Elastic Genius. He is at the bottom of the beginner list, and the community wiki also advises skipping him.", "Ignoring Quests: the Secret Trials tab shows every evolution requirement from the start."],
+        id: ["Membeli Solar Core di toko raid Retro City untuk Golden Guardian. Yang itu hanya untuk Inferno.", "Mengevolusi Billionaire yang menjadi satu-satunya farm. Iron Vanguard tidak menghasilkan uang.", "Memasang bentuk biasa dan bentuk evolusi dari unit yang sama. Sejak Update 3, keduanya tidak bisa masuk satu tim.", "Mengejar Elastic Genius. Unit ini di urutan terbawah daftar pemula, dan wiki resminya juga menyarankan melewatinya.", "Melewatkan Quests: tab Secret Trials dan Multiversal Trials menunjukkan quest trial-nya sejak awal, dan menu Evolve menunjukkan bahannya."],
+        en: ["Buying the Solar Core in the Retro City raid shop for Golden Guardian. That one is only for Inferno.", "Evolving the Billionaire that is your only farm. Iron Vanguard makes no money.", "Bringing the basic and the evolved form of the same unit. Since Update 3 the two can't be in one team.", "Chasing Elastic Genius. He is at the bottom of the beginner list, and the official wiki also advises skipping him.", "Ignoring Quests: the Secret Trials and Multiversal Trials tabs show the trial quests from the start, and the Evolve menu shows the materials."],
       } },
     { nama: n("Bermain sambil ditinggal", "Playing while you are away"),
       id: "Game ini punya macro sendiri, jadi kamu tidak butuh program lain. Rekam satu kemenangan, nyalakan Auto Replay, dan mulai dari stage yang pasti kamu menangkan.",
       en: "The game has its own macro, so you need no other program. Record one win, turn on Auto Replay, and start with a stage you are sure to win.",
       butir: {
-        id: ["AFK Time Machine di lobby memberi gem dan kristal selama kamu diam, menurut wiki komunitasnya.", "Hadiah masuk sesudah tiap wave, jadi putus koneksi tidak menghapus apa yang sudah kamu dapat.", "Rekam ulang macro lamamu. Musuh lebih kuat sejak Update 3, dan dua pemain melaporkan macro mereka tidak jalan lagi."],
-        en: ["The AFK Time Machine in the lobby pays gems and crystals while you stand still, according to the community wiki.", "Rewards arrive after every wave, so a disconnect does not take back what you already earned.", "Record your old macros again. Enemies are tougher since Update 3, and two players report that their macros no longer work."],
+        id: ["AFK Time Machine di lobby memberi gem dan kristal selama kamu diam, menurut wiki resminya.", "Hadiah masuk sesudah tiap wave, jadi putus koneksi tidak menghapus apa yang sudah kamu dapat.", "Rekam ulang macro lamamu. Musuh lebih kuat sejak Update 3, dan dua pemain melaporkan macro mereka tidak jalan lagi."],
+        en: ["The AFK Time Machine in the lobby pays gems and crystals while you stand still, according to the official wiki.", "Rewards arrive after every wave, so a disconnect does not take back what you already earned.", "Record your old macros again. Enemies are tougher since Update 3, and two players report that their macros no longer work."],
       } },
   ],
 });
@@ -123,8 +123,8 @@ export const beginner = (g) => ({
 export const superior = (g) => ({
   judul: n("Unit dan mode baru di Update 3", "The new units and modes of Update 3"),
   ket: n(
-    "Syarat, peluang, dan hadiah dari layar di dalam game. Quest Superior 1 sampai 4 dan elemen Ring Temple dari wiki komunitas Discord resminya, per 31 Desember 2026.",
-    "Requirements, odds and rewards come from in-game screens. Superior's quests 1 to 4 and the Ring Temple's element come from the official Discord's community wiki, as of 31 December 2026.",
+    "Syarat, peluang, dan hadiah dari layar di dalam game. Quest Superior 1 sampai 4, detail quest 6, dan elemen Ring Temple dari wiki resminya, per 31 Desember 2026.",
+    "Requirements, odds and rewards come from in-game screens. Superior's quests 1 to 4, the details of quest 6 and the Ring Temple's element come from the official wiki, as of 31 December 2026.",
   ),
   baris: [
     { nama: n("Urutan mengerjakan semuanya", "The order to do everything in"),
@@ -138,16 +138,16 @@ export const superior = (g) => ({
       id: "Ring Temple adalah map kedua Boss Rush. Masuk lewat gerbang Boss Rush di lobby, lalu pilih map itu. Isinya 50 wave dengan boss tiap 5 wave.",
       en: "The Ring Temple is the second Boss Rush map. Walk into the Boss Rush gate in the lobby and choose it there. It has 50 waves with a boss every 5.",
       butir: {
-        id: ["Clear penuh: 10.000 gold, 300 gem, 10 koin Boss Rush, dan peluang 2% untuk Martial Prodigy.", "Tiap wave yang selesai menambah 50 gold.", "Musuhnya Nature menurut wiki komunitasnya, jadi bawa unit Fire.", "Tim yang kuat butuh sekitar 7 sampai 8 menit per clear."],
-        en: ["Full clear: 10,000 gold, 300 gems, 10 Boss Rush coins and a 2% chance at Martial Prodigy.", "Every wave you clear adds 50 gold.", "The enemies are Nature according to the community wiki, so bring Fire units.", "A strong team needs about 7 to 8 minutes per clear."],
+        id: ["Clear penuh: 10.000 gold, 300 gem, 10 koin Boss Rush, dan peluang 2% untuk Martial Prodigy.", "Tiap wave yang selesai menambah 50 gold.", "Musuhnya Nature menurut wiki resminya, jadi bawa unit Fire.", "Tim yang kuat butuh sekitar 7 sampai 8 menit per clear."],
+        en: ["Full clear: 10,000 gold, 300 gems, 10 Boss Rush coins and a 2% chance at Martial Prodigy.", "Every wave you clear adds 50 gold.", "The enemies are Nature according to the official wiki, so bring Fire units.", "A strong team needs about 7 to 8 minutes per clear."],
       },
       foto: [g("ring-temple", "Stage Info Ring Temple di wave 49, dengan pity Martial Prodigy 2 dari 50", "Ring Temple Stage Info at wave 49, with Martial Prodigy's pity at 2 of 50")] },
     { nama: n("Martial Prodigy: Secret baru", "Martial Prodigy: the new Secret"),
-      id: "Pemain menyebutnya Shang-Chi. Ia hanya jatuh dari clear penuh Ring Temple: 2%, pasti di clear ke-50. Dengan 8 menit per clear, pity itu memakan hampir 7 jam.",
-      en: "Players call him Shang-Chi. He only drops from full Ring Temple clears: 2%, guaranteed on clear 50. At 8 minutes per clear, that pity takes almost 7 hours.",
+      id: "Unit ini hanya jatuh dari clear penuh Ring Temple: 2%, pasti di clear ke-50. Dengan 8 menit per clear, pity itu memakan hampir 7 jam.",
+      en: "This unit only drops from full Ring Temple clears: 2%, guaranteed on clear 50. At 8 minutes per clear, that pity takes almost 7 hours.",
       butir: {
-        id: ["Elemennya Light, dan ongkos menaruhnya 1.100.", "Sesudah menjadi Ringbound Master, ia memberi +10% damage tim sebagai sub leader. Itu bonus damage tertinggi di slot 2 yang kami lihat; Deceiver memberi 8%.", "Trait yang disarankan wiki komunitasnya: Divinity atau Genesis.", "Kumpulkan Lost Ring di Hero HQ dulu, supaya cincin di Ring Temple dan unitnya kamu kejar bersamaan."],
-        en: ["His element is Light, and he costs 1,100 to place.", "Once he is Ringbound Master, he gives +10% team damage as sub leader. That is the highest damage bonus we have seen in slot 2; Deceiver gives 8%.", "Traits the community wiki suggests: Divinity or Genesis.", "Collect the Lost Rings in Hero HQ first, so you chase the Ring Temple's ring and the unit at the same time."],
+        id: ["Elemennya Light, dan ongkos menaruhnya 1.100.", "Sesudah menjadi Ringbound Master, ia memberi +10% damage tim sebagai sub leader. Itu bonus damage tertinggi di slot 2 yang kami lihat; Deceiver memberi 8%.", "Trait yang disarankan wiki resminya: Divinity atau Genesis.", "Kumpulkan Lost Ring di Hero HQ dulu, supaya cincin di Ring Temple dan unitnya kamu kejar bersamaan."],
+        en: ["His element is Light, and he costs 1,100 to place.", "Once he is Ringbound Master, he gives +10% team damage as sub leader. That is the highest damage bonus we have seen in slot 2; Deceiver gives 8%.", "Traits the official wiki suggests: Divinity or Genesis.", "Collect the Lost Rings in Hero HQ first, so you chase the Ring Temple's ring and the unit at the same time."],
       } },
     { nama: n("Lokasi 10 Lost Ring", "Where the 10 Lost Rings are"),
       id: "Cincinnya bukan drop. Di satu wave tertentu, cincin itu muncul di map dan kamu harus berjalan mengambilnya. Buka penjelasan Lost Rings di dalam stage untuk melihat wave-nya.",
@@ -169,8 +169,8 @@ export const superior = (g) => ({
       id: "Mode baru ini dimulai di NPC Billionaire, di samping gerbang Boss Rush. Kamu harus menamatkan Ring Temple sekali sebelum bisa masuk.",
       en: "This new mode starts at the Billionaire NPC, next to the Boss Rush gate. You have to beat the Ring Temple once before you can enter.",
       butir: {
-        id: ["30 wave, base 10 HP, modal awal 5.000. Musuhnya Dark, jadi unit Light memberi damage 2x.", "Unit baru mendapat +25% damage, unit lain -15%.", "Wave 1-10 musuh memakai shield, 11-20 menyembuhkan diri, dan 21-29 membuat unitmu stun.", "Boss terakhirnya Superior di wave 30, dengan 10.080.000 HP dan 3 fase.", "Menang: 150 gem, 15.000 gold, 1.000 Unit XP, dan 2 New Year Stamp. Kalah pun tetap 100 gold per wave."],
-        en: ["30 waves, 10 base HP, 5,000 to start with. The enemies are Dark, so Light units deal 2x damage.", "New units deal +25% damage, all others -15%.", "On waves 1-10 enemies have shields, on 11-20 they heal, and on 21-29 they stun your units.", "The last boss is Superior on wave 30, with 10,080,000 HP and 3 phases.", "A win pays 150 gems, 15,000 gold, 1,000 Unit XP and 2 New Year Stamps. Even a loss pays 100 gold per wave."],
+        id: ["30 wave, base 10 HP, modal awal 5.000. Musuhnya Dark, jadi unit Light memberi damage 2x.", "Unit baru mendapat +25% damage, unit lain -15%.", "Wave 1-10 musuh memakai shield, 11-20 menyembuhkan diri, dan 21-29 membuat unitmu stun.", "Boss terakhirnya Superior di wave 30, dengan 10.080.000 HP dan 3 fase.", "Menang: 150 gem, 15.000 gold, 1.000 Unit XP, dan 2 New Year Stamp. Sesudah 3 kemenangan pertama tiap hari, gold-nya tinggal 25%. Kalah pun tetap 100 gold per wave."],
+        en: ["30 waves, 10 base HP, 5,000 to start with. The enemies are Dark, so Light units deal 2x damage.", "New units deal +25% damage, all others -15%.", "On waves 1-10 enemies have shields, on 11-20 they heal, and on 21-29 they stun your units.", "The last boss is Superior on wave 30, with 10,080,000 HP and 3 phases.", "A win pays 150 gems, 15,000 gold, 1,000 Unit XP and 2 New Year Stamps. After your first 3 wins a day the gold drops to 25%. Even a loss pays 100 gold per wave."],
       },
       foto: [g("billionaire-trial", "Tiga kemenangan pertama tiap hari memberi 2 Trait Reroll", "The first three wins a day pay 2 Trait Rerolls")] },
     { nama: n("Cosmic Trial: sumber Cosmic Essence", "Cosmic Trial: where Cosmic Essence comes from"),
@@ -185,8 +185,8 @@ export const superior = (g) => ({
       id: "Smoke Acrobat, Phase Thief, dan Red Comrade ada di Selection Banner, jadi kamu bisa memilih salah satunya dengan peluang 0,40%. Trial Superior meminta ketiganya dalam bentuk evolusi.",
       en: "Smoke Acrobat, Phase Thief and Red Comrade are on the Selection Banner, so you can pick one of them at 0.40%. Superior's trial asks for all three in their evolved form.",
       butir: {
-        id: ["Smoke Acrobat (Dark), julukannya Nightcrawler.", "Phase Thief (Neutral), julukannya Ghost. Ongkosnya 800.", "Red Comrade (Light), julukannya Red Guardian. Ongkosnya 1.000."],
-        en: ["Smoke Acrobat (Dark), nicknamed Nightcrawler.", "Phase Thief (Neutral), nicknamed Ghost. Costs 800.", "Red Comrade (Light), nicknamed Red Guardian. Costs 1,000."],
+        id: ["Smoke Acrobat, elemen Dark.", "Phase Thief, elemen Neutral. Ongkosnya 800.", "Red Comrade, elemen Light. Ongkosnya 1.000."],
+        en: ["Smoke Acrobat, a Dark unit.", "Phase Thief, a Neutral unit. Costs 800.", "Red Comrade, a Light unit. Costs 1,000."],
       },
       foto: [g("featured", "Ketiganya di baris bawah menu pilihan. Tampilan berbahasa Spanyol", "All three in the bottom row of the pick menu. The interface is in Spanish")] },
     { nama: n("Mengevolusi ketiga Mythic itu", "Evolving those three Mythics"),
@@ -255,12 +255,12 @@ export const superior = (g) => ({
       id: "Saat ditaruh, Superior menawarkan uji coba gratis sekali per match: semua unitmu mendapat +35% damage, range, dan kecepatan serangan selama 2 wave. Sesudah itu buff-nya harus dibayar tiap wave.",
       en: "When you place him, Superior offers one free trial per match: all your units get +35% damage, range and attack speed for 2 waves. After that you pay for the buff every wave.",
       butir: {
-        id: ["Harganya mulai 7.500 yen dan naik 7% tiap wave.", "Kalau kamu berhenti membayar, buff-nya hilang sampai match selesai. Unit di dalam range-nya stun 4 detik dan menyerang 50% lebih lambat selama 10 detik.", "Karena itu, terima tawarannya saat farm-mu sudah penuh, atau hanya untuk wave terakhir."],
-        en: ["The price starts at 7,500 yen and rises 7% every wave.", "If you stop paying, the buff is gone for the rest of the match. Units in his range are stunned for 4 seconds and attack 50% slower for 10 seconds.", "So accept the offer once your farms are maxed, or only for the last waves."],
+        id: ["Harganya mulai 7.500 yen dan naik 7% tiap wave.", "Kalau kamu berhenti membayar, buff-nya hilang sampai match selesai. Unit di dalam range-nya stun 4 detik dan menyerang 50% lebih lambat selama 10 detik.", "Karena itu, terima tawarannya hanya kalau farm-mu sanggup membayar tiap wave. Kami belum tahu apakah tawaran itu bisa diterima belakangan."],
+        en: ["The price starts at 7,500 yen and rises 7% every wave.", "If you stop paying, the buff is gone for the rest of the match. Units in his range are stunned for 4 seconds and attack 50% slower for 10 seconds.", "So only accept the offer if your farms can pay for it every wave. We don't know yet whether you can accept it later."],
       } },
     { nama: n("Apakah Superior sepadan?", "Is Superior worth it?"),
-      id: "Belum ada kesepakatan. Trial-nya paling panjang di antara semua Multiversal, dan pemain masih menyebut God Emperor dan Omega Protocol sebagai unit terkuat per 31 Desember.",
-      en: "There is no agreement yet. His trial is the longest road to any Multiversal, and players still name God Emperor and Omega Protocol as the strongest units as of 31 December.",
+      id: "Belum ada kesepakatan. Trial-nya hanya 6 quest, tetapi kamu harus punya Blind Justice dan ketiga Mythic baru dalam bentuk evolusi lebih dulu. Di sisi lain, pemain masih menyebut God Emperor dan Omega Protocol sebagai unit terkuat per 31 Desember.",
+      en: "There is no agreement yet. His trial has only 6 quests, but you first need Blind Justice and all three new Mythics in their evolved form. Meanwhile, players still name God Emperor and Omega Protocol as the strongest units as of 31 December.",
       butir: {
         id: ["Seorang pemiliknya menyebut Superior tidak buruk, tapi juga bukan yang terbaik.", "Dengan Genesis dan stat SS di level 60, layarnya menunjukkan 137.000 damage tiap serangan pada upgrade penuh, dengan jeda 3,39 detik.", "Buff tim dari Full Throttle bisa lebih berharga daripada damage-nya sendiri, terutama di mode panjang. Itu penilaian kami dari teks passive-nya."],
         en: ["One owner says Superior is not bad, but not the best either.", "With Genesis and SS stats at level 60, his screen shows 137,000 damage per attack at full upgrade, with 3.39 seconds between attacks.", "The team buff from Full Throttle may be worth more than his own damage, above all in long modes. That is our reading of the passive's text."],
@@ -274,8 +274,8 @@ export const superior = (g) => ({
       },
       foto: [g("crate", "Isi dan pity New Year's Crate. Sebagian tampilan berbahasa Spanyol", "What is in the New Year's Crate, and its pity. Part of the interface is in Spanish")] },
     { nama: n("Bingo, stamp, dan koin New Year", "New Year Bingo, stamps and coins"),
-      id: "Event ini dibuka 30 Desember bersama Update 3. New Year Stamp mengisi papan Bingo, dan hadiah Bingo termasuk New Year Coins untuk crate, menurut wiki komunitasnya.",
-      en: "The event opened on 30 December with Update 3. New Year Stamps fill the Bingo board, and the Bingo prizes include New Year Coins for the crate, according to the community wiki.",
+      id: "Event ini dibuka 30 Desember bersama Update 3. New Year Stamp mengisi papan Bingo, dan hadiah Bingo termasuk New Year Coins untuk crate, menurut wiki resminya.",
+      en: "The event opened on 30 December with Update 3. New Year Stamps fill the Bingo board, and the Bingo prizes include New Year Coins for the crate, according to the official wiki.",
       butir: {
         id: ["Stamp: 2 dari tiap kemenangan di Billionaire's Trial, dan 50 dari kode SUPERIOR.", "Koin: 3.000 dari kode 5KCCU, cukup untuk 12 crate.", "Tanggal berakhirnya tidak tertulis di layar mana pun yang kami lihat. Pakai stamp dan koinmu sebelum Update 4, yang dijadwalkan 8 Januari 2027 waktu UTC."],
         en: ["Stamps: 2 from every win in the Billionaire's Trial, and 50 from the code SUPERIOR.", "Coins: 3,000 from the code 5KCCU, enough for 12 crates.", "None of the screens we saw show an end date. Use your stamps and coins before Update 4, scheduled for 8 January 2027, UTC time."],

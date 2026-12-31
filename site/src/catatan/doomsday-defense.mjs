@@ -1,7 +1,7 @@
 // Catatan KodeGG untuk Doomsday Defense (Roblox, grup Average Anime Tower Defense 639876171). Bahan: #annoucements, #codes, #updatelog,
 // #tierlist, dan #questions Discord resminya (10 sampai 31 Des 2026, diekspor pemilik situs 25, 28, dan 31 Des 2026; kodenya di
-// worker/src/pengumuman-manual.mjs), layar di dalam game, deskripsi dan event resminya di Roblox (API publik), serta wiki komunitas
-// yang dibagikan di Discord itu (30 Des 2026). Halaman topiknya di doomsday-topik.mjs dan doomsday-topik-2.mjs.
+// worker/src/pengumuman-manual.mjs), layar di dalam game, deskripsi dan event resminya di Roblox (API publik), serta wiki resminya
+// (ditulis pemain atas izin developer) (30 Des 2026). Halaman topiknya di doomsday-topik.mjs dan doomsday-topik-2.mjs.
 //
 // Dua pesan #codes dari 17 dan 19 Des diedit menjadi "expired" pada 30 Des 17.11 UTC: UpdateOne, DoIwannaknow, NEWLOBBY, dan AllAges
 // mati. Pesan kode lainnya tidak diedit, jadi tetap aktif.
@@ -25,9 +25,9 @@ export default {
   },
   gambarMilik: "Doomsday Defense",
   gambarAsal: t("dari halaman resminya di Roblox, serta screenshot pemain di Discord resminya", "comes from its official Roblox page and player screenshots on its official Discord"),
-  diperbarui: "2026-12-31T04:28:00Z",
+  diperbarui: "2026-12-31T04:37:00Z",
   revisi: [
-    { waktu: "2026-12-31T04:28:00Z", di: ["panduan", "update"],
+    { waktu: "2026-12-31T04:37:00Z", di: ["panduan", "update"],
       id: "Diperbarui untuk Update 3: dua halaman baru (pemula, serta Superior dan Ring Temple), efek Voidborn yang baru, pity trait per unit, batas reroll dari raid, aturan tim, dan elemen raid Retro City yang tadinya keliru.",
       en: "Updated for Update 3: two new pages (beginner, and Superior with the Ring Temple), the new Voidborn effect, trait pity per unit, the raid reroll limit, the team rule, and the Retro City raid element, which was wrong before." },
   ],
@@ -145,7 +145,7 @@ export default {
         "Checked on 31 December 2026. No end date has been announced, so do the exclusive parts first. The rules come from Update Log 2.0.",
       ),
       baris: [
-        { nama: "Exclusive Trial", id: "Lima quest ini hilang bersama event-nya. Hadiahnya 150 Trait Reroll dan title Winter Champion. Isinya dari wiki komunitasnya.", en: "These five quests go away with the event. They pay 150 Trait Rerolls and the Winter Champion title. The steps are from the community wiki.",
+        { nama: "Exclusive Trial", id: "Lima quest ini hilang bersama event-nya. Hadiahnya 150 Trait Reroll dan title Winter Champion. Isinya dari wiki resminya.", en: "These five quests go away with the event. They pay 150 Trait Rerolls and the Winter Champion title. The steps are from the official wiki.",
           langkah: {
             id: ["Tamatkan Christmas Event 20 kali, di Normal atau Hard.", "Dapatkan Spider vs Men.", "Kumpulkan total 30.000 Winter Coins. Koin yang sudah dipakai tetap dihitung.", "Dapatkan Yuletide Charm.", "Dapatkan Glacial Guardian (Absolute Zero)."],
             en: ["Beat the Christmas Event 20 times, on Normal or Hard.", "Obtain Spider vs Men.", "Earn 30,000 Winter Coins in total. Coins you have spent still count.", "Obtain the Yuletide Charm.", "Obtain Glacial Guardian (Absolute Zero)."],
@@ -196,7 +196,7 @@ export default {
       judul: t("Yang sering ditanyakan", "Questions players keep asking"),
       ket: t("Dari channel tanya jawab di Discord resminya dan catatan patch, sampai 31 Desember 2026.", "From the questions channel on the official Discord and the patch notes, up to 31 December 2026."),
       baris: [
-        { nama: t("Di mana memasukkan kode?", "Where do I enter codes?"), kelas: "beginner", id: "Datangi karakter di bawah papan Codes di tengah lobby. Wiki komunitasnya juga menyebut jalan lewat menu: tombol update log di kanan atas, lalu Codes.", en: "Walk up to the character under the Codes sign in the middle of the lobby. The community wiki also gives a way through the menu: the update log button at the top right, then Codes." },
+        { nama: t("Di mana memasukkan kode?", "Where do I enter codes?"), kelas: "beginner", id: "Datangi karakter di bawah papan Codes di tengah lobby. Wiki resminya juga menyebut jalan lewat menu: tombol update log di kanan atas, lalu Codes.", en: "Walk up to the character under the Codes sign in the middle of the lobby. The official wiki also gives a way through the menu: the update log button at the top right, then Codes." },
         { nama: t("Kode mana yang sudah mati?", "Which codes are dead?"), id: "UpdateOne, DoIwannaknow, NEWLOBBY, dan AllAges. Developer mengganti kedua pesannya menjadi \"expired\" beberapa menit sesudah Update 3. Kode yang lebih baru tidak diubah.", en: "UpdateOne, DoIwannaknow, NEWLOBBY and AllAges. The developer changed both of those messages to \"expired\" a few minutes after Update 3. The newer codes were left as they are." },
         { nama: t("Kapan Christmas dan New Year event berakhir?", "When do the Christmas and New Year events end?"), id: "Belum diumumkan. Jawaban pemain di Discord hanya tebakan. Update 4 pada 8 Januari 2027 waktu UTC adalah batas yang paling masuk akal, jadi pakai koinmu sebelum itu.", en: "Not announced. The answers players give on Discord are guesses. Update 4 on 8 January 2027, UTC time, is the most sensible limit, so spend your coins before then." },
         { nama: t("Skin yang kudapat ada di mana?", "Where did my new skin go?"), id: "Buka Items, lalu tab Skins. Skin tidak masuk ke daftar unit.", en: "Open Items, then the Skins tab. Skins don't show up in your unit list." },
@@ -209,6 +209,13 @@ export default {
       ],
     },
   ],
+  panduan: {
+    ket: t("Ditulis pemain atas izin developernya dan dibagikan di Discord resminya. Berbahasa Inggris.", "Written by players with the developer's permission and shared on the official Discord."),
+    daftar: [
+      // Wiki disalin ke tautan BARU sesudah tiap update: cek lagi tautan ini.
+      { nama: "Doomsday Defense Wiki", oleh: t("wiki resmi", "official wiki"), waktu: "2026-12", url: "https://docs.google.com/document/d/1iDReFcnzFlx-IfCvaqayCdZtzYaUPNT9e13T9c21NAo/edit", id: "daftar unit, trait, stat, dan isi setiap trial", en: "lists of units, traits, stats and every trial's quests" },
+    ],
+  },
   lain: [
     {
       id: ["Game buatan penggemar", "Developer menulis di halaman Roblox-nya bahwa Doomsday Defense tidak resmi dan tidak berafiliasi dengan pemilik karakter mana pun di dalamnya."],
@@ -230,8 +237,8 @@ export default {
         en: ["Lost Rings: easier to see on the map", "Event rewards: fixed"],
       } },
     { waktu: "2026-12-30T17:02:00Z", besar: true, kode: ["4KCCU", "5KCCU", "SUPERIOR"],
-      id: ["Update 3: New Year dan Superior", "New Year event, 10 unit baru, Ring Temple, dua trial baru, dan map story Hero HQ. Daftarnya kami susun dari layar di dalam game dan wiki komunitasnya."],
-      en: ["Update 3: New Year and Superior", "The New Year event, 10 new units, the Ring Temple, two new trials and the Hero HQ story map. We put this list together from in-game screens and the community wiki."],
+      id: ["Update 3: New Year dan Superior", "New Year event, 10 unit baru, Ring Temple, dua trial baru, dan map story Hero HQ. Daftarnya kami susun dari layar di dalam game dan wiki resminya."],
+      en: ["Update 3: New Year and Superior", "The New Year event, 10 new units, the Ring Temple, two new trials and the Hero HQ story map. We put this list together from in-game screens and the official wiki."],
       rincian: {
         id: ["New Year event: papan Bingo dan New Year's Crate berisi skin", "Billionaire (Superior): unit Multiversal baru, dengan trial 6 quest", "Martial Prodigy: Secret baru dari Ring Temple, 2%", "Crimson Vigilante: bisa menjadi Blind Justice, unit Secret", "Smoke Acrobat, Phase Thief, dan Red Comrade: tiga Mythic baru", "Ring Temple: map kedua Boss Rush, 50 wave", "Billionaire's Trial dan Cosmic Trial: mode Very Hard dengan 30 wave", "Cosmic Essence: kini hanya dari Cosmic Trial, 1 tiap 3 kemenangan", "Hero HQ: map story baru dengan 6 act dan 3 Legend Stage", "Evolusi: menaikkan setiap stat satu tingkat", "Pity trait: dihitung per unit, dan pity lama tersimpan", "Voidborn: kini +20% damage, +120% damage dari efek seperti bleed, dan +25% durasinya", "Trait Reroll dari raid: 3 pasti per hari, lalu 30%", "Tim: bentuk biasa dan evolusi dari satu unit tidak bisa bersama, menurut lima pemain", "Fuse: korbankan unit untuk memberi XP ke unit lain", "Filter Category di menu Units, macro goals, dan auto buy", "Musuh lebih kuat, tanpa angka resmi"],
         en: ["New Year event: a Bingo board and the New Year's Crate with skins", "Billionaire (Superior): a new Multiversal unit with a trial of 6 quests", "Martial Prodigy: a new Secret from the Ring Temple, 2%", "Crimson Vigilante: can evolve into Blind Justice, a Secret unit", "Smoke Acrobat, Phase Thief and Red Comrade: three new Mythics", "Ring Temple: the second Boss Rush map, 50 waves", "Billionaire's Trial and Cosmic Trial: Very Hard modes with 30 waves", "Cosmic Essence: now only from the Cosmic Trial, 1 for every 3 wins", "Hero HQ: a new story map with 6 acts and 3 Legend Stages", "Evolving: raises every stat by one tier", "Trait pity: counted per unit, with your old pity saved", "Voidborn: now +20% damage, +120% damage over time such as bleeds, and +25% to how long that lasts", "Trait Rerolls from raids: 3 sure ones a day, then 30%", "Teams: the basic and evolved form of one unit can't be used together, according to five players", "Fuse: use up units to give XP to another one", "A Category filter in the Units menu, macro goals and auto buy", "Tougher enemies, with no official numbers"],
@@ -272,8 +279,8 @@ export default {
         en: ["Fixed the in-game macro", "Fixed the Infinite leaderboard cutoff", "Reworked parts of the interface", "Private servers: free"],
       } },
     { waktu: "2026-12-17T04:50:00Z", besar: true, kode: ["UpdateOne", "DoIwannaknow"],
-      id: ["Update 1", "19 unit baru, sistem elemen yang dirombak, Boss Rush, dan Retro City. Isinya dirangkum dari wiki komunitasnya."],
-      en: ["Update 1", "19 new units, a reworked element system, Boss Rush and Retro City. Summarised from the community wiki."],
+      id: ["Update 1", "19 unit baru, sistem elemen yang dirombak, Boss Rush, dan Retro City. Isinya dirangkum dari wiki resminya."],
+      en: ["Update 1", "19 new units, a reworked element system, Boss Rush and Retro City. Summarised from the official wiki."],
       rincian: {
         id: ["Unit Multiversal: Do I Wanna Know dan Omega Protocol", "Rarity Exclusive, dimulai dengan Sentinel di Battlepass", "Boss Rush: 50 wave dengan kartu, dan boss tiap 5 wave", "Retro City: map story ke-5 dan raid ke-3", "Elemen: 2x untuk yang tepat dan 0,33x untuk yang salah", "Selection Banner: pilih satu Mythic dengan peluang 0,4%", "Level maksimum: 50 sampai Legendary, 60 untuk Mythic, 75 untuk Secret, 90 untuk Multiversal"],
         en: ["Multiversal units: Do I Wanna Know and Omega Protocol", "The Exclusive rarity, starting with Sentinel on the Battlepass", "Boss Rush: 50 waves with cards, and a boss every 5 waves", "Retro City: the 5th story map and the 3rd raid", "Elements: 2x for the right one and 0.33x for the wrong one", "Selection Banner: choose one Mythic at 0.4%", "Maximum levels: 50 up to Legendary, 60 for Mythic, 75 for Secret, 90 for Multiversal"],
