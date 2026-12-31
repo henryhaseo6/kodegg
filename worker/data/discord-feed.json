@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T10:12:30.494Z",
+ "updatedAt": "2026-12-31T10:32:24.760Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -31,18 +31,18 @@
   "1583072703068373043": "1588018335122202628",
   "1583100724567609525": "1584285119391338707",
   "1583708059933614231": "1588078014778966189",
-  "1583710403215630387": "1588049816108146689",
+  "1583710403215630387": "1588138345765142654",
   "1583839939781599292": "1587972299863363726",
   "1584088213268594859": "1588060693133922429",
-  "1584114733475438642": "1588131848943444089",
+  "1584114733475438642": "1588141009768939591",
   "1584467313623699549": "1588002894907711572",
   "1584487925129805874": "1588041966925389934",
   "1584636479571886150": "1588071006113894410",
   "1584951581517021235": "1588134324354551890",
   "1585613661584494734": "1588065507716636735",
   "1585708586577952921": "1587854878074474630",
-  "1586003492919709857": "1587041806720311400",
-  "1587042077743775836": "1587799858826322030",
+  "1586003492919709857": "1588139930901684319",
+  "1587042077743775836": "1588139932067692579",
   "1587800388726427859": "1588133348067246121"
  },
  "pesan": [
@@ -1904,55 +1904,6 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "**MERRY CHRISTMAS EVERYONE** I hope everyone has an enjoyable Christmas today the 24th and the 25th depending on where you are. And remember to use codes \"candycane\" and \"TheBestGift\" for some in game cash and candy canes! Merry Christmas from the **Mechanic Legends** team.",
-   "ai": true
-  },
-  {
-   "id": "1585714676271030438",
-   "waktu": "2026-12-24T17:41:06.492Z",
-   "game": "fisch",
-   "platform": "roblox",
-   "server": "Fisch",
-   "url": "https://discord.com/channels/1254502244926361620/1254504608676581376/1585713948622332069",
-   "channelAsal": null,
-   "kode": [],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "10 seconds from RIGHT b rdy also i love yall say it back, hope everyone reading this has a great christmas !",
-   "ai": true
-  },
-  {
-   "id": "1585714709146112142",
-   "waktu": "2026-12-24T17:42:40.526Z",
-   "game": "fisch",
-   "platform": "roblox",
-   "server": "Fisch",
-   "url": "https://discord.com/channels/1254502244926361620/1254504608676581376/1585714343029252320",
-   "channelAsal": "Fisch #announcements",
-   "kode": [],
-   "bukanKode": [
-    "RBJPUGQ9UWEQ3RQC",
-    "RBTS5UKUM4ZK7D26"
-   ],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "TWO MORE ONES THAT I DIDNT REALIZE I HAD OK BYE UNTIL TMRW I LOVE YALLL !!!!!!!!!!! MERRY FISCHMAS AND HAPPY SANTA WISHES!",
-   "ai": true
-  },
-  {
-   "id": "1585714776187740312",
-   "waktu": "2026-12-24T17:39:39.574Z",
-   "game": "fisch",
-   "platform": "roblox",
-   "server": "Fisch",
-   "url": "https://discord.com/channels/1254502244926361620/1254504632114352239/1585713584061550705",
-   "channelAsal": null,
-   "kode": [],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "If you wished for Lullaby, check your Quest Book and you should have automatically received the quests for other modes",
    "ai": true
   },
   {
@@ -19041,7 +18992,23 @@
    "server": "Doomsday Defense",
    "url": "https://discord.com/channels/1580292175906869372/1580407051983786115/1587878677423849532",
    "channelAsal": "Doomsday Defense #annoucements",
-   "kode": [],
+   "kode": [
+    {
+     "code": "4KCCU",
+     "reward": "10 Trait Rerolls + 2,000 Gems",
+     "endsAt": null
+    },
+    {
+     "code": "5KCCU",
+     "reward": "15 Trait Rerolls + 3,000 New Year Coins + 10 Stat Cubes",
+     "endsAt": null
+    },
+    {
+     "code": "SUPERIOR",
+     "reward": "10 Trait Rerolls + 5 Curse Tokens + 50 New Year Stamps",
+     "endsAt": null
+    }
+   ],
    "kanal": "1584114733475438642",
    "masuk": "forward",
    "kandidat": [],
@@ -19056,7 +19023,23 @@
    "server": "Doomsday Defense",
    "url": "https://discord.com/channels/1580292175906869372/1580407034581491712/1587880768598843433",
    "channelAsal": "Doomsday Defense #codes",
-   "kode": [],
+   "kode": [
+    {
+     "code": "4KCCU",
+     "reward": null,
+     "endsAt": null
+    },
+    {
+     "code": "5KCCU",
+     "reward": null,
+     "endsAt": null
+    },
+    {
+     "code": "SUPERIOR",
+     "reward": null,
+     "endsAt": null
+    }
+   ],
    "kanal": "1584114733475438642",
    "masuk": "forward",
    "kandidat": [],
@@ -20835,7 +20818,8 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "<@&1132507262020227103> Hey Timekeeper! New tweet has been posted on the Pirate Radio board. Please check it out! [Tweeted](https://twitter.com/Reverse1999_GL/status/2138575900652249175) [Double Analysis] Event Coming Soon During the event, get double rewards from [Pneuma Analysi",
-   "ai": true
+   "ai": true,
+   "dihapus": true
   },
   {
    "id": "1588135449535185037",
@@ -20858,7 +20842,7 @@
    "kandidat": [
     {
      "kode": "NY2027",
-     "status": "baru"
+     "status": "aktif"
     }
    ],
    "cuplikan": "🎆 **Happy New Year 2027, Adventurers!** ✨ @everyone As a brand-new year of adventure begins, we’ve prepared a little New Year gift for you! Use the gift code below to claim your present in The Legend of Neverland! 💎 🎁 Gift Code: **NY2027** Thank you for being part of our journ",
@@ -20879,6 +20863,72 @@
      "XXX"
     ]
    }
+  },
+  {
+   "id": "1588138345765142654",
+   "waktu": "2026-12-31T10:14:47.814000+00:00",
+   "game": "r1999",
+   "platform": "mobile",
+   "server": "Reverse: 1999",
+   "url": "https://discord.com/channels/928141101846650890/1130791835606982686/1588134811837534321",
+   "channelAsal": "Reverse: 1999 #twitter-feed",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "@Radio News Hey Timekeeper! New tweet has been posted on the Pirate Radio board. Please check it out! [Tweeted](https://twitter.com/Reverse1999_GL/status/2138575900652249175) [Double Analysis] Event Coming Soon During the event, get double rewards from [Pneuma Analysis] stages (u"
+  },
+  {
+   "id": "1588139930901684319",
+   "waktu": "2026-12-31T10:21:05.740000+00:00",
+   "game": "afka",
+   "platform": "mobile",
+   "server": "AFK Arena",
+   "url": "https://discord.com/channels/441477431501783060/1432354477444169758/1588139730061754432",
+   "channelAsal": "AFK Arena #dev-corner",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "***📢 ABOUT 3D PARTY TOOLS: MESSAGE FROM AFK DEVELOPERS <:lycalurk:646429527379017768> *** Greetings Adventurer, Recently, we became aware of feedback from some players regarding the fairness of competitive gameplay. After investigation, we found that some accounts had violated t"
+  },
+  {
+   "id": "1588139932067692579",
+   "waktu": "2026-12-31T10:21:06.018000+00:00",
+   "game": "afka",
+   "platform": "mobile",
+   "server": "AFK Arena",
+   "url": "https://discord.com/channels/441477431501783060/1432354477444169758/1588139730061754432",
+   "channelAsal": "AFK Arena #dev-corner",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "***📢 ABOUT 3D PARTY TOOLS: MESSAGE FROM AFK DEVELOPERS <:lycalurk:646429527379017768> *** Greetings Adventurer, Recently, we became aware of feedback from some players regarding the fairness of competitive gameplay. After investigation, we found that some accounts had violated t"
+  },
+  {
+   "id": "1588140930207186995",
+   "waktu": "2026-12-31T10:16:07.007Z",
+   "game": "evade",
+   "platform": "roblox",
+   "server": "Evade",
+   "url": "https://discord.com/channels/796246474589470761/1352059967896555631/1588138677924798516",
+   "channelAsal": "Evade #announcements",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "Just for clarification, today's event will NOT be available in Pro servers, so join the regular mode or any other gamemode to experience the event (and join Pro if you'd like to skip it)",
+   "ai": true
+  },
+  {
+   "id": "1588141009768939591",
+   "waktu": "2026-12-31T10:20:17.856Z",
+   "game": null,
+   "platform": "mobile",
+   "server": "AFK Arena",
+   "url": "https://discord.com/channels/441477431501783060/1432354477444169758/1588139730061754432",
+   "channelAsal": null,
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "***📢 ABOUT 3D PARTY TOOLS: MESSAGE FROM AFK DEVELOPERS <:lycalurk:646429527379017768> *** Greetings Adventurer, Recently, we became aware of feedback from some players regarding the fairness of competitive gameplay. After investigation, we found that some accounts had violated t",
+   "dihapus": true
   }
  ]
 }

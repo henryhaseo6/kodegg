@@ -1,10 +1,26 @@
 {
-  "updatedAt": "2026-12-31T10:12:57.615Z",
+  "updatedAt": "2026-12-31T10:32:50.597Z",
   "counts": {
     "active": 103,
     "archived": 200
   },
   "articles": [
+    {
+      "game": "zzz",
+      "gameName": "Zenless Zone Zero",
+      "title": {
+        "en": "This one, this one, and this one—I want them all!",
+        "id": "Ilustrasi Seri Hitung Mundur Akhir Tahun SEA: Indonesia"
+      },
+      "excerpt": {
+        "en": "This one, this one, and this one—I want them all! Thank you @ericx_gasi for the amazing artwork! Redeem Code: SEASUNBRINGER",
+        "id": "Yang ini, yang ini, dan yang ini—aku mau semuanya! Terima kasih @ericx_gasi untuk karyanya yang luar biasa! Redeem Code: SEASUNBRINGER"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/30/129919c2c7cca4c48df23ef688b1bc5e_7474914875075984552.png",
+      "url": "https://www.hoyolab.com/article/48002525",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-31T10:30:03.000Z"
+    },
     {
       "game": "gi",
       "gameName": "Genshin Impact",
@@ -518,22 +534,6 @@
       "publishedAt": "2026-12-28T04:00:05.000Z"
     },
     {
-      "game": "zzz",
-      "gameName": "Zenless Zone Zero",
-      "title": {
-        "en": "SEA Year-End Countdown Series Artwork: Malaysia Edition",
-        "id": "Ilustrasi Seri Hitung Mundur Akhir Tahun SEA: Malaysia"
-      },
-      "excerpt": {
-        "en": "I opened this durian myself—want to give it a try? 5 Days Until New Year! Thank you @ArtofMiin for the amazing artwork! Redeem Code: SEASUNBRINGER",
-        "id": "Durian ini kubuka sendiri, mau coba? 5 Hari Menuju Tahun Baru! Terima kasih @ArtofMiin untuk karyanya yang luar biasa! Redeem Code: SEASUNBRINGER"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/26/9d1891aa4733d188147d141c456c6ffd_5166162664244157865.png",
-      "url": "https://www.hoyolab.com/article/47962195",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-27T10:30:06.000Z"
-    },
-    {
       "game": "gi",
       "gameName": "Genshin Impact",
       "title": {
@@ -710,22 +710,6 @@
       "publishedAt": "2026-12-23T06:05:04.000Z"
     },
     {
-      "game": "hsr",
-      "gameName": "Honkai: Star Rail",
-      "title": {
-        "en": "\"Event With Rewards\" Honkai: Star Rail × Zenless Zone Zero Collaboration Strategy Discussion Event",
-        "id": "[Event Berhadiah] Event Diskusi Panduan Strategi Kolaborasi \"Honkai: Star Rail\" × \"Zenless Zone Zero\""
-      },
-      "excerpt": {
-        "en": "Traveler from the Film Reel The phantom of Finality returns once more, and destiny's coercion follows like a shadow. Deep within the anomaly, a traveler from another cosmos eagerly",
-        "id": "Pengembara dari Rol Film Bayangan Finality muncul kembali, ancaman takdir terus membayangi. Jauh di dalam anomali tersebut, seorang pengembara dari alam semesta lain menantikan ked"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/21/b44ef4354aa7d8e9bbd51b6b561454d2_5322580988937759890.jpg",
-      "url": "https://www.hoyolab.com/article/47913650",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-23T04:00:06.000Z"
-    },
-    {
       "game": "tot",
       "gameName": "Tears of Themis",
       "title": {
@@ -738,6 +722,22 @@
       },
       "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/22/2cb6fede78b342303da55b425e4b2e53_5870879245607031715.jpg",
       "url": "https://www.hoyolab.com/article/47913649",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-23T04:00:06.000Z"
+    },
+    {
+      "game": "hsr",
+      "gameName": "Honkai: Star Rail",
+      "title": {
+        "en": "\"Event With Rewards\" Honkai: Star Rail × Zenless Zone Zero Collaboration Strategy Discussion Event",
+        "id": "[Event Berhadiah] Event Diskusi Panduan Strategi Kolaborasi \"Honkai: Star Rail\" × \"Zenless Zone Zero\""
+      },
+      "excerpt": {
+        "en": "Traveler from the Film Reel The phantom of Finality returns once more, and destiny's coercion follows like a shadow. Deep within the anomaly, a traveler from another cosmos eagerly",
+        "id": "Pengembara dari Rol Film Bayangan Finality muncul kembali, ancaman takdir terus membayangi. Jauh di dalam anomali tersebut, seorang pengembara dari alam semesta lain menantikan ked"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/21/b44ef4354aa7d8e9bbd51b6b561454d2_5322580988937759890.jpg",
+      "url": "https://www.hoyolab.com/article/47913650",
       "source": "HoYoLAB",
       "publishedAt": "2026-12-23T04:00:06.000Z"
     },

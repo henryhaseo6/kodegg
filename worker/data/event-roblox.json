@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T10:06:53.753Z",
+ "updatedAt": "2026-12-31T10:38:05.696Z",
  "v": 1,
  "jadwal": {
   "1-anime-destroy-planet": [
@@ -2400,6 +2400,12 @@
     "judul": "Asian Signatures",
     "mulai": "2027-01-01T08:00:35.511Z",
     "akhir": "2027-01-07T16:00:35.511Z"
+   },
+   {
+    "id": "1974877674025386618",
+    "judul": "Sign Editor Update",
+    "mulai": "2027-01-08T16:00:51.273Z",
+    "akhir": "2027-01-14T16:00:51.273Z"
    }
   ],
   "ride-storm": [
