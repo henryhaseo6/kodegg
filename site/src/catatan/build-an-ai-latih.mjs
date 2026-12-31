@@ -311,12 +311,14 @@ export const latih = {
           "Pakai saat rack-mu sudah penuh, supaya yang dikali dua lebih besar.",
           "Waktu boost bisa ditumpuk sampai 3 jam.",
           "Sejak New Year Update, 2x Cash dan 2x Compute tetap dihitung saat kamu pergi. 2x Training yang habis selagi kamu pergi juga tetap dihitung.",
+          "Sejak update yang sama, training skip langsung masuk ke training-mu.",
         ],
         en: [
           "A 2x Cash boost goes past the demand cap too: $105,000 becomes $210,000 a minute.",
           "Use it when your racks are full, so there is more to double.",
           "Boost time stacks up to 3 hours.",
           "Since the New Year Update, 2x Cash and 2x Compute count while you are away. A 2x Training boost that runs out while you are away still counts.",
+          "Since the same update, training skips go into your run right away.",
         ],
       },
     },
@@ -384,12 +386,12 @@ export const latih = {
       butir: {
         id: [
           "Demand cap untuk Gen 1, 2, 10, dan 11.",
-          "Cara memakai waktu \"Banked\" di jendela Skip ahead. Sejak New Year Update, training skip langsung masuk ke training-mu.",
+          "Cara memakai waktu \"Banked\" di jendela Skip ahead.",
           "Apakah boost 2x harus aktif saat contract ditandatangani atau saat bayarannya diambil.",
         ],
         en: [
           "The demand caps of Gen 1, 2, 10 and 11.",
-          "How to spend \"Banked\" time in the Skip ahead window. Since the New Year Update, training skips go into your run right away.",
+          "How to spend \"Banked\" time in the Skip ahead window.",
           "Whether a 2x boost has to be active when you sign a contract or when you collect it.",
         ],
       },
