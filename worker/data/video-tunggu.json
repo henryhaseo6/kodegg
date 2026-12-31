@@ -1,6 +1,21 @@
 {
  "v": 1,
  "game": {
+  "roblox:roblox-promo": {
+   "nama": "Roblox Promo Codes",
+   "slug": "promo-codes",
+   "pemain": 0,
+   "jenis": "promo",
+   "sejak": "2026-12-31T17:07:21.148Z",
+   "kode": [
+    {
+     "code": "SPIDERCOLA",
+     "reward": "Spider Cola",
+     "s": "a7ea2c6cdd",
+     "putusan": "ok"
+    }
+   ]
+  },
   "mobile:wos": {
    "nama": "Whiteout Survival",
    "slug": "whiteout-survival",
@@ -1001,6 +1016,91 @@
     }
    ]
   },
+  "mobile:gi": {
+   "nama": "Genshin Impact",
+   "slug": "genshin-impact",
+   "pemain": 0,
+   "jenis": "baru",
+   "sejak": "2026-12-31T17:07:21.148Z",
+   "kode": [
+    {
+     "code": "GENSHIN2026RADIO",
+     "reward": "Primogem ×30 · Hero's Wit ×3 · Mystic Enhancement Ore ×3",
+     "baru": true,
+     "s": "0ff089a638",
+     "bukti": {
+      "sumber": [
+       "wiki"
+      ],
+      "hadiahSumber": "Primogem ×30 · Hero's Wit ×3 · Mystic Enhancement Ore ×3",
+      "resmi": []
+     }
+    },
+    {
+     "code": "QDXMSYFHENDJ",
+     "reward": "Primogem ×60 · Adventurer's Experience ×5",
+     "s": "8f0385664d",
+     "putusan": "ok"
+    },
+    {
+     "code": "IVYYO2VAPJW4",
+     "reward": "Primogem ×60 · Adventurer's Experience ×5",
+     "s": "7d28bd61b3",
+     "putusan": "ok"
+    },
+    {
+     "code": "Tsaritsa",
+     "reward": "Primogem ×30 · Mora ×20000 · Hero's Wit ×2",
+     "s": "f45de756bb",
+     "putusan": "ok"
+    },
+    {
+     "code": "HappyNewYear",
+     "reward": "Mora ×20000 · Grace of Everwinter ×1 · Hero's Wit ×3 · Order of the Morning ×1 · Hoarfrost Soup ×1 · Iridescent Aria ×1 · \"Energy-Replenishing Meal\" ×1",
+     "endsAt": "2027-01-09T16:00:00.000Z",
+     "s": "b6570c1c90",
+     "putusan": "ok"
+    },
+    {
+     "code": "IVYY41SS212I",
+     "reward": "Primogem ×60 · Adventurer's Experience ×5",
+     "s": "2e4773231c",
+     "putusan": "ok"
+    },
+    {
+     "code": "QIZSPTZEZGVG",
+     "reward": "Primogem ×60 · Adventurer's Experience ×5",
+     "s": "77c29e13f1",
+     "putusan": "ok"
+    },
+    {
+     "code": "IVYY6F3FI6ZM",
+     "reward": "Primogem ×60 · Adventurer's Experience ×5",
+     "s": "7dbc14b25c",
+     "putusan": "ok"
+    },
+    {
+     "code": "ULBBS93Q1I7R",
+     "reward": "Mora ×10000 · Adventurer's Experience ×10 · Fine Enhancement Ore ×5 · Jueyun Chili Chicken ×5 · Stir-Fried Fish Noodles ×5",
+     "s": "2b7bfae98f",
+     "putusan": "ok"
+    },
+    {
+     "code": "AmongSnezhnaya",
+     "reward": "Mora ×20000 · Hero's Wit ×3 · Rimecurrant Ice Cream ×1 · Mint Jelly ×1",
+     "s": "a4efd8a4d8",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "code": "GENSHIN2026RADIO",
+     "game": "gi",
+     "gameName": "Genshin Impact",
+     "reward": "Primogem ×30 · Hero's Wit ×3 · Mystic Enhancement Ore ×3"
+    }
+   ]
+  },
   "mobile:nte": {
    "nama": "Neverness to Everness",
    "slug": "neverness-to-everness",
@@ -1080,10 +1180,85 @@
     }
    ]
   },
+  "roblox:volleyballlegends": {
+   "nama": "Volleyball Legends",
+   "slug": "volleyball-legends",
+   "pemain": 348720,
+   "jenis": "baru",
+   "sejak": "2026-12-31T17:07:21.148Z",
+   "kode": [
+    {
+     "code": "NEW_YEAR_SLOT",
+     "reward": null,
+     "baru": true,
+     "s": "ca2d5bb8e3",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "resmi": []
+     }
+    },
+    {
+     "code": "SPIN_INTO_2027",
+     "reward": null,
+     "baru": true,
+     "s": "14a2654225",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "resmi": []
+     }
+    },
+    {
+     "code": "DAILY_RETURNS",
+     "reward": "5 Lucky Style Spins",
+     "endsAt": "2027-01-02T16:30:00Z",
+     "resmi": true,
+     "s": "b603096ee5",
+     "putusan": "ok"
+    },
+    {
+     "code": "ENCHO_IS_BACK",
+     "reward": "5 Lucky Style Spins",
+     "endsAt": "2027-01-02T16:30:00Z",
+     "resmi": true,
+     "s": "6723c874ad",
+     "putusan": "ok"
+    },
+    {
+     "code": "BYE_2026",
+     "reward": "5 Lucky Ability Spins",
+     "endsAt": "2027-01-02T16:30:00Z",
+     "resmi": true,
+     "s": "cdb98e5739",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "code": "NEW_YEAR_SLOT",
+     "reward": "",
+     "denSejak": "2026-12-31T16:54:15.602Z",
+     "firstSeenAt": "2026-12-31T17:01:47.884Z",
+     "lemah": true,
+     "date": "2026-12-31T16:54:15.602Z"
+    },
+    {
+     "code": "SPIN_INTO_2027",
+     "reward": "",
+     "denSejak": "2026-12-31T16:54:15.602Z",
+     "firstSeenAt": "2026-12-31T17:01:47.884Z",
+     "lemah": true,
+     "date": "2026-12-31T16:54:15.602Z"
+    }
+   ]
+  },
   "roblox:snipe-for-animals": {
    "nama": "Snipe For Animals",
    "slug": "snipe-for-animals",
-   "pemain": 105154,
+   "pemain": 100972,
    "jenis": "baru",
    "sejak": "2026-12-31T16:38:56.821Z",
    "kode": [
@@ -1158,7 +1333,7 @@
   "roblox:land-or-die": {
    "nama": "Land or Die",
    "slug": "land-or-die",
-   "pemain": 1718,
+   "pemain": 1637,
    "jenis": "baru",
    "sejak": "2026-12-31T16:48:09.262Z",
    "kode": [
@@ -1257,7 +1432,7 @@
   "roblox:prism-runway-show": {
    "nama": "Prism Runway Show",
    "slug": "prism-runway-show",
-   "pemain": 1617,
+   "pemain": 1276,
    "jenis": "baru",
    "sejak": "2026-12-31T16:19:02.418Z",
    "kode": [
@@ -1388,6 +1563,37 @@
      "reward": "",
      "date": "2026-12-31T15:56:09.669Z",
      "firstSeenAt": "2026-12-31T16:13:16.379Z"
+    }
+   ]
+  },
+  "roblox:glorybound": {
+   "nama": "GloryBound",
+   "slug": "glorybound",
+   "pemain": 1258,
+   "jenis": "baru",
+   "sejak": "2026-12-31T17:07:21.148Z",
+   "kode": [
+    {
+     "code": "NEWYEAR2027",
+     "reward": null,
+     "baru": true,
+     "s": "bf8a4d012e",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "resmi": []
+     }
+    }
+   ],
+   "titip": [
+    {
+     "code": "NEWYEAR2027",
+     "reward": "",
+     "denSejak": "2026-12-31T17:01:02.477Z",
+     "firstSeenAt": "2026-12-31T17:01:47.884Z",
+     "lemah": true,
+     "date": "2026-12-31T17:01:02.477Z"
     }
    ]
   }

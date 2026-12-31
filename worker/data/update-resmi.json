@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T16:51:29.461Z",
+ "updatedAt": "2026-12-31T17:07:07.575Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -5346,6 +5346,22 @@
     "isi": {
      "id": "Monster Truck, Fire Truck, dan Wrecking Crane kini bisa dikendarai. Rumah bisa terbakar dan roboh, dummy bereaksi terhadap setiap pukulan, dan Goo Box mendapat warna goo baru.",
      "en": "Monster Truck, Fire Truck, and Wrecking Crane can now be driven. Houses can catch fire and burn down, dummies react to every hit, and Goo Box has new goo colours."
+    }
+   }
+  ],
+  "fireworks-playground": [
+   {
+    "id": "1588240525247896200",
+    "waktu": "2026-12-31T17:00:49.301Z",
+    "url": "https://www.roblox.com/events/8797854741609710211",
+    "jenis": "update",
+    "judul": {
+     "id": "Fireworks baru dan limiteds baru di Fireworks Playground",
+     "en": "New fireworks and new limiteds in Fireworks Playground"
+    },
+    "isi": {
+     "id": "Update terbaru menghadirkan fireworks baru, limiteds baru, dan tambahan lainnya.",
+     "en": "The latest update brings new fireworks, new limiteds, and other additions."
     }
    }
   ],
@@ -11022,6 +11038,22 @@
     "selesai": "2026-12-30T17:00:13.558Z"
    }
   ],
+  "reign-piece": [
+   {
+    "id": "1588240408302786474",
+    "waktu": "2026-12-31T17:00:21.419Z",
+    "url": "https://www.roblox.com/events/4883650976480887449",
+    "jenis": "update",
+    "judul": {
+     "id": "GILGAMESH UPDATE: spec, island, dan trait baru",
+     "en": "GILGAMESH UPDATE: new spec, island, and trait"
+    },
+    "isi": {
+     "id": "Update ini menambah spec, systems, island, accessory, cosmetic aura, title, trait, dan materials baru, disertai banyak bug fixes dan QOL.",
+     "en": "This update adds a new spec, systems, island, accessory, cosmetic aura, title, trait, and materials, along with many bug fixes and QOL changes."
+    }
+   }
+  ],
   "reincarnated": [
    {
     "id": "1588127261054970983",
@@ -12358,6 +12390,24 @@
     }
    }
   ],
+  "something-evil-will-happen": [
+   {
+    "id": "1588240530402266192",
+    "waktu": "2026-12-31T17:00:50.530Z",
+    "url": "https://www.roblox.com/events/3510371597106151989",
+    "jenis": "event",
+    "sampai": "2027-01-31",
+    "selesai": "2027-01-31T17:00:50.530Z",
+    "judul": {
+     "id": "THE BITTER WINTER: event Winter kedua di SEWH",
+     "en": "THE BITTER WINTER: the second Winter event in SEWH"
+    },
+    "isi": {
+     "id": "Ada Gear, Maps, dan Cosmetics baru. Di event terbatas, hancurkan Frozen Artifacts untuk upgrade Gear dan bertahan dari Snowfall. Expansion 1 untuk FTD menambah Packages, Hats, dan Hidden Realm.",
+     "en": "It adds new Gear, Maps, and Cosmetics. In the limited-time event, destroy Frozen Artifacts to upgrade Gear and survive the Snowfall. Expansion 1 for FTD adds Packages, Hats, and a Hidden Realm."
+    }
+   }
+  ],
   "sonic-speed-simulator": [
    {
     "id": "1585341232162224436",
@@ -12634,6 +12684,22 @@
    }
   ],
   "steal-a-wild-horse": [
+   {
+    "id": "1588240422286125238",
+    "waktu": "2026-12-31T17:00:24.753Z",
+    "url": "https://www.roblox.com/events/5331119360387973738",
+    "jenis": "event",
+    "sampai": "2027-01-09",
+    "selesai": "2027-01-09T17:00:24.753Z",
+    "judul": {
+     "id": "Event tahun baru Firework Festival dibuka di hub",
+     "en": "Firework Festival New Year's event opens in the hub"
+    },
+    "isi": {
+     "id": "Rayakan tahun baru di Firework Festival, event baru di hub yang menyediakan hadiah.",
+     "en": "Celebrate New Year's at the Firework Festival, a new event in the hub that offers rewards."
+    }
+   },
    {
     "id": "1588134739729230085",
     "waktu": "2026-12-31T10:00:28.068Z",
@@ -13034,6 +13100,20 @@
    }
   ],
   "super-league-soccer": [
+   {
+    "id": "1588240510362611134",
+    "waktu": "2026-12-31T17:00:45.752Z",
+    "url": "https://www.roblox.com/events/5108316617782199039",
+    "jenis": "update",
+    "judul": {
+     "id": "New Years Update bawa limited drops dan quest tahun baru",
+     "en": "New Years Update adds limited drops and a new years quest"
+    },
+    "isi": {
+     "id": "Pemain kini bisa mendapati limited drops baru serta new years quest yang unik.",
+     "en": "Players can now find new limited drops as well as a unique new years quest."
+    }
+   },
    {
     "id": "1585725763431190516",
     "waktu": "2026-12-24T18:28:03.362Z",
@@ -16368,15 +16448,6 @@
   }
  ],
  "dibaca": {
-  "1584977420405182624": "f280178d21d5",
-  "1584977684029751356": "ec46b7542eb4",
-  "1584978966719436266": "39515e57d4ff",
-  "1584978979453654072": "ca9ac35bc05a",
-  "1584979069898939288": "5b6368151d2b",
-  "1584976998735020084": "78b929260d5d",
-  "1584977177395597354": "623859f6266f",
-  "1584977103462473799": "d2b5e8ab45bf",
-  "1584977276636893307": "143475395152",
   "1584982041160589413": "480a30d97fbe",
   "1584990236709093512": "7de09da257c5",
   "1584990175296102588": "d0173c669d16",
@@ -18183,7 +18254,16 @@
   "1588232944315982092": "91544cb3299e",
   "1588232806436495556": "3c94b6591d3d",
   "1588233901581668425": "c24d7deedbb8",
-  "1588236109476003923": "aa4863fb3066"
+  "1588236109476003923": "aa4863fb3066",
+  "1588240159605002372": "a93799444305",
+  "1588239870256746623": "442f32c07ef1",
+  "1588240508042358586": "2424c6c89551",
+  "1588240510362611134": "56dc64ce1574",
+  "1588240525247896200": "13168081f785",
+  "1588240530402266192": "ebd63b133903",
+  "1588240422286125238": "9e3ea628b402",
+  "1588240408302786474": "cde8b31a2d67",
+  "1588240318464054466": "2289a80f3ed5"
  },
  "grupPada": [
   "2026-12-31T10:18:31.856Z",
