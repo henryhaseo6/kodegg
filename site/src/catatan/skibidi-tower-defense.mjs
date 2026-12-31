@@ -1,12 +1,14 @@
 // Catatan KodeGG untuk Skibidi Tower Defense (Roblox, grup SuperSkibidi Games 33397850). Bahan: #announcements, #sub-news, dan #update-log
 // Discord resminya (8 Mar 2024 sampai 25 Des 2026, diekspor pemilik situs 25 Des 2026; kodenya di worker/src/pengumuman-manual.mjs), serta
-// deskripsi, badge, dan event resminya di Roblox (API publik, 25 Des 2026). #codes belum diekspor.
+// deskripsi, badge, dan event resminya di Roblox (API publik, 25 Des 2026). #codes belum diekspor. Halaman topiknya di skibidi-td-topik.mjs dan
+// skibidi-td-topik-2.mjs, dari #general-chat 30 dan 31 Des 2026, layar di dalam game yang dikirim pemain di sana, dan wiki pemain.
 //
 // Gamenya berhenti di-update dari Januari sampai 20 Des 2026, jadi angka lama di panduan diberi tanggalnya. Syarat 5 kemenangan dari Den
 // (developer cuma menulis "a certain amount of wins", 2 Mar 2025). Kode "superbased" cuma ada di Story Instagram denisbased, yang
 // ditautkan developer di #sub-news; tulisannya dilihat pemilik situs 25 Des 2026.
 // Sengaja TIDAK ditulis: harga dan diskon Robux, lowongan dan nama staf, daftar pemain yang di-ban, situs value list pihak ketiga, giveaway.
 // Tak ada yang diuji di dalam game.
+import { topik, g } from "./skibidi-td-topik.mjs";
 const t = (id, en) => ({ id, en });
 const gambar = (nama, id, en) => ({ src: `/assets/catatan/skibidi-tower-defense/${nama}.webp`, lebar: 768, tinggi: 432, id, en });
 
@@ -32,20 +34,23 @@ const UNIT = [
 
 export default {
   halaman: {
-    topik: t("Unit, Mode & Map", "Units, Modes & Maps"),
+    topik: t("Pemula, Unit, Trait & Doomsday", "Beginner, Units & Traits"),
     update: t(
       "Update Skibidi Tower Defense terbaru: Christmas Update, comeback Doomsday, penyeimbangan unit, dan riwayat sejak 2024.",
       "The latest Skibidi Tower Defense updates: Christmas, the Doomsday comeback, unit balancing and the history since 2024.",
     ),
     panduan: t(
-      "Panduan Skibidi Tower Defense: kemampuan unit, mode Nightmare, map, critical, Executioner, dan aturan unit dupe.",
-      "Skibidi Tower Defense guide: unit abilities, Nightmare mode, maps, critical hits, Executioner and the duped unit rules.",
+      "Panduan Skibidi Tower Defense: rute pemula, statistik unit, trait terbaik, resep Watchman of Doom, dan trading aman.",
+      "Skibidi Tower Defense guide: beginner route, unit stats, best traits, the Watchman of Doom recipe and safe trading.",
     ),
   },
   gambarMilik: "SuperSkibidi Games",
-  gambarAsal: t("dari halaman, event, dan Discord resminya", "comes from its official page, events and Discord"),
-  diperbarui: "2026-12-31T07:51:00Z",
+  gambarAsal: t("dari halaman, event, dan Discord resminya, serta screenshot pemain di Discord itu", "comes from its official page, events and Discord, plus player screenshots posted there"),
+  diperbarui: "2026-12-31T08:12:00Z",
   revisi: [
+    { waktu: "2026-12-31T08:12:00Z", di: ["panduan"],
+      id: "Lima halaman baru: pemula dan mode, statistik unit, trait, Watchman of Doom, dan trading. Ditambah bagian event Natal. Koreksi: Samurai Cameraman tidak lagi didapat dari Endless.",
+      en: "Five new pages: beginner and modes, unit stats, traits, Watchman of Doom, and trading. Also added a Christmas event section. Corrected: Samurai Cameraman no longer comes from Endless." },
     { waktu: "2026-12-29T15:23:00Z", di: ["panduan"], id: "Ditambah: rencana penyeimbangan ulang unit dan tingkat kesulitan sesudah update Tahun Baru.", en: "Added: the plan to rebalance units and difficulties after the New Year's update." },
   ],
   ringkas: t(
@@ -95,12 +100,30 @@ export default {
       },
     },
   ],
+  // Halaman topik di /panduan/<slug>/ (skibidi-td-topik.mjs).
+  kelas: {
+    topik: true,
+    judul: t("Panduan per topik", "Guides by topic"),
+    ket: t("Halaman yang lebih rinci, dengan gambar dari dalam game.", "More detailed pages, with pictures from the game."),
+  },
   angka: [
+    ...topik,
+    // UBAH: hapus atau ubah ke bentuk lampau begitu event Natal ditutup.
+    {
+      judul: t("Yang bisa diambil dari event Natal", "What to get from the Christmas event"),
+      ket: t("Dari pengumuman resmi dan jawaban pemain, 24 sampai 31 Desember 2026. Tanggal akhirnya belum diumumkan.", "From the official posts and player answers, 24 to 31 December 2026. No end date has been announced."),
+      baris: [
+        { nama: t("Mr. Claus Clockman gratis", "Free Mr. Claus Clockman"), id: "Buka advent calendar di lobby dan ambil hadiah hari itu. Pada 31 Desember seorang pemain menulis bahwa unit ini tersedia di sana, pada hari ke-12. Unit ini membantu melawan boss kalau dipasang beberapa sekaligus, tapi kurang cocok sebagai unit pertama.", en: "Open the advent calendar in the lobby and take that day's reward. On 31 December a player wrote that this unit was available there, on day 12. Several of them together help against bosses, but he is a poor first unit." },
+        { nama: "Mrs. Claus Clockwoman", id: "Unit yang berbeda, dari Christmas pass. Naikkan pass-nya lewat quest di dalam pass, misalnya main satu kali bersama teman untuk 250 XP.", en: "A different unit, from the Christmas pass. Level the pass with the quests inside it, for example one game with friends for 250 XP.", foto: [g("quest", "Quest Natal: main satu kali bersama teman memberi 250 XP", "A Christmas quest: one game with friends pays 250 XP")] },
+        { nama: "Snowflakes", id: "Mata uang event untuk membuka Christmas Crate. Pakai sebelum event-nya berakhir, karena saldo dari tahun lalu direset saat event ini mulai.", en: "The event currency for opening Christmas Crates. Spend them before the event ends, because last year's balances were reset when this one began." },
+        { nama: t("Christmas Crate lama atau baru?", "The old or the new Christmas Crate?"), id: "Lihat dulu isi keduanya, lalu buka crate yang memuat unit yang memang kamu cari. Jangan berharap Cosmic cepat keluar. Seorang pemain memakai 110 ribu Snowflakes tanpa mendapat satu pun.", en: "Look at the contents of both, then open the one with the unit you really want. Don't count on a quick Cosmic. One player spent 110 thousand Snowflakes without getting any." },
+      ],
+    },
     {
       judul: t("Kemampuan unit penting", "What key units do"),
       ket: t("Dari catatan update resmi, September 2024 sampai Juni 2025. Angkanya bisa sudah berubah sejak game ini kembali.", "From the official update notes, September 2024 to June 2025. Numbers may have changed since the game came back."),
       baris: [
-        { nama: "G-Toilet", id: "Menembak beberapa musuh sekaligus, 100k DPS ke 4 musuh. Ability Focus Switch mengubahnya jadi 200k DPS ke satu target. Musuh astro menerima 50% damage tambahan.", en: "Shoots several enemies at once, 100k DPS to 4 enemies. The Focus Switch ability turns that into 200k DPS on a single target. Astro enemies take 50% more damage." },
+        { nama: "G-Toilet", kelas: "units", id: "Menembak beberapa musuh sekaligus, 100k DPS ke 4 musuh. Ability Focus Switch mengubahnya jadi 200k DPS ke satu target. Musuh astro menerima 50% damage tambahan.", en: "Shoots several enemies at once, 100k DPS to 4 enemies. The Focus Switch ability turns that into 200k DPS on a single target. Astro enemies take 50% more damage." },
         { nama: "Speaker Strider 2.0", id: "Serangan jarak jauh dengan splash. Kalau dikepung terlalu banyak musuh, ability penahannya aktif sendiri.", en: "Long range attacks with splash. Its crowd control ability triggers by itself when too many enemies surround it." },
         { nama: "Larry", id: "Damage langsung yang sangat tinggi untuk harganya, tanpa splash. Bentuk astro-nya terbang mengitari map.", en: "Very high direct damage for its cost, without splash. Its astro form flies around the map." },
         { nama: "Upgraded Titan Cloverman", id: "Memberi berbagai efek ke musuh, dengan peluang kecil menghasilkan 100x damage.", en: "Hits enemies with a variety of effects, with a small chance of 100x damage." },
@@ -128,8 +151,8 @@ export default {
       judul: t("Tag OG, unit dupe, dan aman saat trade", "OG tags, duped units and safe trading"),
       ket: t("Dari pengumuman resmi Februari 2025 sampai Desember 2026.", "From the official announcements, February 2025 to December 2026."),
       baris: [
-        { nama: t("Tag OG", "OG tag"), id: "Dipasang ke unit Christmas Crate lama yang didapat sebelum Christmas Update 2026, dan ke Glacier Titan TV Man lama sebelum patch 25 Desember.", en: "Given to old Christmas Crate units acquired before the 2026 Christmas Update, and to old Glacier Titan TV Man units from before the 25 December patch." },
-        { nama: t("Unit dupe", "Duped units"), id: "Tetap bisa dipakai bermain, tapi terkunci dan tidak bisa di-trade.", en: "You can still play with them, but they are locked and can't be traded." },
+        { nama: t("Tag OG", "OG tag"), kelas: "trading", id: "Dipasang ke unit Christmas Crate lama yang didapat sebelum Christmas Update 2026, dan ke Glacier Titan TV Man lama sebelum patch 25 Desember.", en: "Given to old Christmas Crate units acquired before the 2026 Christmas Update, and to old Glacier Titan TV Man units from before the 25 December patch." },
+        { nama: t("Unit dupe", "Duped units"), kelas: "trading", id: "Tetap bisa dipakai bermain, tapi terkunci dan tidak bisa di-trade.", en: "You can still play with them, but they are locked and can't be traded." },
         { nama: t("ID unit", "Unit IDs"), id: "Muncul di bagian bawah tooltip tiap unit sejak 22 Desember 2026.", en: "Shown at the bottom of each unit's tooltip since 22 December 2026." },
         { nama: "King Clockman", id: "Pada Januari 2026 developer meminta pemain tidak men-trade unit ini, karena hampir semua yang beredar adalah dupe.", en: "In January 2026 the developer asked players not to trade this unit, because almost all of the ones going around were duped." },
       ],
@@ -140,9 +163,9 @@ export default {
       baris: [
         { nama: "Nightmare", id: "60 wave dengan musuh baru dan boss Astro Duchess.", en: "60 waves with new enemies and the Astro Duchess boss." },
         { nama: "Insane", id: "Necromancer Toilet muncul di wave 50.", en: "The Necromancer Toilet appears on wave 50." },
-        { nama: "Endless", id: "Punya perk sendiri dan bisa dimainkan di semua map. Samurai Cameraman didapat sebagai drop dari sini.", en: "Has its own perks and works on every map. Samurai Cameraman is a drop from this mode." },
+        { nama: "Endless", kelas: "beginner", id: "Bisa dimainkan di semua map. Samurai Cameraman dulu didapat dari sini, tapi pemain bilang pada 30 Desember unit ini sudah tidak bisa didapat.", en: "Works on every map. Samurai Cameraman used to drop here, but players said on 30 December that he can't be obtained any more." },
         { nama: "Challenges", id: "2 tantangan baru tiap hari dengan aturan khusus. Hadiahnya Prisms untuk membuka Prism Crate.", en: "2 new challenges every day with custom rules. They pay Prisms, which open the Prism Crate." },
-        { nama: "Astro Shield", id: "Perisai musuh yang cuma berkurang 1 per pukulan, jadi unit dengan serangan cepat lebih berguna daripada satu pukulan besar.", en: "An enemy shield that only takes 1 damage per hit, so fast attackers do more than one big hit." },
+        { nama: "Astro Shield", kelas: "traits", id: "Perisai musuh yang cuma berkurang 1 per pukulan, jadi unit dengan serangan cepat lebih berguna daripada satu pukulan besar.", en: "An enemy shield that only takes 1 damage per hit, so fast attackers do more than one big hit." },
       ],
     },
     {
@@ -165,6 +188,13 @@ export default {
       ],
     },
   ],
+  panduan: {
+    judul: t("Wiki pemain", "The player wiki"),
+    ket: t("Peluang dan efek trait selain Grandmaster di halaman trait berasal dari wiki ini. Tabelnya bertanggal April 2025.", "The odds and effects of every trait except Grandmaster on the traits page come from this wiki. Its table dates from April 2025."),
+    daftar: [
+      { nama: "Skibidi Tower Defense Wiki", url: "https://skibidi-tower-defense.fandom.com/wiki/Traits", oleh: "Skibidi Tower Defense Wiki", waktu: "2025-04", kelas: ["traits", "beginner"], id: "wiki pemain dengan tabel trait dan saran untuk Endless", en: "a player wiki with a trait table and tips for Endless" },
+    ],
+  },
   lain: [
     {
       soal: "kode",

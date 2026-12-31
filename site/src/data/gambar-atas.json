@@ -447,5 +447,16 @@
   "posisi": {
    "/assets/catatan/paper-to-plane/update-1.webp": 0
   }
+ },
+ "skibidi-tower-defense": {
+  "panduan": {
+   "src": "/assets/atas/skibidi-tower-defense-panduan.webp",
+   "lebar": 768,
+   "tinggi": 432,
+   "asal": "roblox:135403055466787"
+  },
+  "posisi": {
+   "/assets/atas/skibidi-tower-defense-panduan.webp": 10
+  }
  }
 }
