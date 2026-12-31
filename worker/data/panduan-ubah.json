@@ -1897,6 +1897,35 @@
    "pada": "2026-12-31T13:47:57.180Z",
    "sebab": "ditulis",
    "diputus": "2026-12-31T14:38:38.224Z"
+  },
+  {
+   "id": "f40fe326cf",
+   "kunci": [
+    "baris",
+    "Secret combos that pay diamonds",
+    "Cake"
+   ],
+   "bagian": "Secret combos that pay diamonds",
+   "nama": "Cake",
+   "jenis": "tambahan",
+   "lama": {
+    "id": "Enam combo. Petunjuknya Black Forest dan Royal Wedding.",
+    "en": "Six combos. The hints are Black Forest and Royal Wedding."
+   },
+   "kutipan": "- Discover 6 new combos at the Sushi Stand, including the Dragon Roll, Green Machine and Rainbow Roll!",
+   "alasan": "Ada 6 combo rahasia baru di Sushi Stand yang belum punya baris di tabel combo, jadi ditambah baris Sushi.",
+   "baru": {
+    "id": "Enam combo, totalnya 13 diamonds. Petunjuknya Dragon Roll, Green Machine, dan Rainbow Roll.",
+    "en": "Six combos, worth 13 diamonds in total. The hints are Dragon Roll, Green Machine and Rainbow Roll.",
+    "nama": "Sushi"
+   },
+   "game": "restaurant-tycoon-3",
+   "pesan": "1588255591535485050",
+   "waktu": "2026-12-31T18:00:22.179Z",
+   "url": "https://discord.com/channels/285276870159630338/574234262405120007/1588255510983872604",
+   "status": "menunggu",
+   "kurang": "bukan perubahan angka di satu baris tabel",
+   "pada": "2026-12-31T18:12:55.635Z"
   }
  ],
  "dibaca": {
@@ -2951,6 +2980,10 @@
   "1588250398181818471": "2133c810d8f2",
   "1588245833374105815": "1f7d2d4d849a",
   "1588250195915972709": "e7e311723a7d",
-  "1588250236986462380": "85ddc044fbf2"
+  "1588250236986462380": "85ddc044fbf2",
+  "1588254233403072574": "1eb9dea7452c",
+  "1588255591535485050": "2d616b9e1bf6",
+  "1588254597024059577": "1d8dece0aa4f",
+  "1588254648584769567": "67b812b06a1f"
  }
 }

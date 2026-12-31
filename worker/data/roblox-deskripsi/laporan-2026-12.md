@@ -8732,3 +8732,22 @@ Versi 2026-12-31 17:01 UTC · berubah +1/−1 baris
 Kode: tidak ada
 Catatan AI: Deskripsi tidak menyebut kode redeem apa pun; tidak ada kata code, codes, atau tabel kode-hadiah.
 
+## 2026-12-31 18:12 UTC — API (claude-haiku-5-5)
+Dibaca 4 deskripsi · 2 kode · 2 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **FREEPET** · 1-slash-per-click — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **HOLIDAYCUP** · keeper-clash-soccer-free-kicks-1v1 — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### 1-slash-per-click · 0 pemain
+Versi 2026-12-31 18:02 UTC · game baru dipantau / potret pertama
+Kode:
+- BARU · **FREEPET** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### keeper-clash-soccer-free-kicks-1v1 · 0 pemain
+Versi 2026-12-31 18:02 UTC · game baru dipantau / potret pertama
+Kode:
+- BARU · **HOLIDAYCUP** — hadiah: +750 Coins & +5 Cash — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+**Tanpa kode & tanpa catatan (2):** Garden Tower Defense (berubah +1/−1 baris) · Murder Duels (berubah +0/−1 baris)
+

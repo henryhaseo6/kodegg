@@ -1484,7 +1484,7 @@
   "roblox:fisch": {
    "nama": "Fisch",
    "slug": "fisch",
-   "pemain": 346710,
+   "pemain": 264027,
    "jenis": "baru",
    "sejak": "2026-12-31T17:29:45.133Z",
    "kode": [
@@ -1552,16 +1552,17 @@
   "roblox:snipe-for-animals": {
    "nama": "Snipe For Animals",
    "slug": "snipe-for-animals",
-   "pemain": 100578,
+   "pemain": 98466,
    "jenis": "baru",
    "sejak": "2026-12-31T16:38:56.821Z",
    "kode": [
     {
      "code": "NEWYEAR",
      "reward": "1 free Mystery Egg",
+     "endsAt": "2027-01-01T16:15:41Z",
      "baru": true,
      "resmi": true,
-     "s": "d81cfb81b7",
+     "s": "52f6aebaab",
      "bukti": {
       "sumber": [],
       "resmi": [
@@ -1624,6 +1625,7 @@
      "code": "NEWYEAR",
      "reward": "1 free Mystery Egg",
      "sejak": "2026-12-31T16:33:55.841Z",
+     "endsAt": "2027-01-01T16:15:41Z",
      "resmi": true,
      "date": "2026-12-31T16:33:55.841Z"
     },
@@ -1639,7 +1641,7 @@
   "roblox:native-southerner": {
    "nama": "คนใต้เนทีฟ - Native Southerner",
    "slug": "native-southerner",
-   "pemain": 33951,
+   "pemain": 33830,
    "jenis": "baru",
    "sejak": "2026-12-31T17:29:45.133Z",
    "kode": [
@@ -1731,10 +1733,221 @@
     }
    ]
   },
+  "roblox:restaurant-tycoon-3": {
+   "nama": "Restaurant Tycoon 3",
+   "slug": "restaurant-tycoon-3",
+   "pemain": 6007,
+   "jenis": "baru",
+   "sejak": "2026-12-31T18:13:22.650Z",
+   "kode": [
+    {
+     "code": "newfood2027",
+     "reward": "10 free Diamonds",
+     "baru": true,
+     "resmi": true,
+     "s": "9f084bb3bd",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "Ultraw Games #updates",
+        "waktu": "2026-12-31T18:00:22.179Z",
+        "url": "https://discord.com/channels/285276870159630338/574234262405120007/1588255510983872604",
+        "teks": "…her (new badge!)\n- Already have the badge? Claim your dish straight away!\n\n**🍣 SUSHI COMBOS**\n- Discover 6 new combos at the Sushi Stand, including the Dragon Roll, Green Machine and Rainbow Roll!\n- Each one earns you free Diamonds, 13 in total\n\n💸 Use code 'newfood2027' for 10 free Diamonds!\n\n-# React with 🍔 to opt in to future updates"
+       }
+      ]
+     }
+    },
+    {
+     "code": "ultrawdj",
+     "reward": "10 free Diamonds",
+     "resmi": true,
+     "s": "f317ea2fec",
+     "putusan": "ok"
+    },
+    {
+     "code": "strikeapose",
+     "reward": "free 1-hour Custom Statues trial",
+     "resmi": true,
+     "s": "d9aa0243a6",
+     "putusan": "ok"
+    },
+    {
+     "code": "moneymoneymoney",
+     "reward": "auto collect gamepass free trial",
+     "resmi": true,
+     "s": "adb4adaebc",
+     "putusan": "ok"
+    },
+    {
+     "code": "UltrawEats",
+     "reward": "1 Ultraw Poster, 1 Ultraw Statue and 1 Ultraw Trophy",
+     "resmi": true,
+     "s": "1fe7b8c01f",
+     "putusan": "ok"
+    },
+    {
+     "code": "presents2026",
+     "reward": "250 Snowflakes",
+     "s": "da6a727ba2",
+     "putusan": "ok"
+    },
+    {
+     "code": "Seniac",
+     "reward": "Seniac Trophy, the Seniac Poster, and the Seniac Statue",
+     "s": "27d54924b6",
+     "putusan": "ok"
+    },
+    {
+     "code": "WeirdBlox",
+     "reward": "Weirdblox Trophy, the Weirdblox Poster, and the Weirdblox Statue",
+     "s": "33e576a191",
+     "putusan": "ok"
+    },
+    {
+     "code": "SANTY22",
+     "reward": "Santy22 Trophy, the Santy22 Poster, and the Santy22 Statue",
+     "s": "22f1b998fb",
+     "putusan": "ok"
+    },
+    {
+     "code": "01",
+     "reward": "janisjanis01 Trophy, the janisjanis01 Poster, and the janisjanis01 Statue",
+     "s": "1835229495",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "code": "newfood2027",
+     "reward": "10 free Diamonds",
+     "sejak": "2026-12-31T18:00:22.179Z",
+     "resmi": true,
+     "date": "2026-12-31T18:00:22.179Z"
+    }
+   ]
+  },
+  "roblox:death-ball": {
+   "nama": "Death Ball",
+   "slug": "death-ball",
+   "pemain": 4508,
+   "jenis": "baru",
+   "sejak": "2026-12-31T18:13:22.650Z",
+   "kode": [
+    {
+     "code": "NYE",
+     "reward": null,
+     "baru": true,
+     "s": "1ddee5ebf1",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "resmi": []
+     }
+    },
+    {
+     "code": "PARTY",
+     "reward": null,
+     "baru": true,
+     "s": "4d532774a3",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "resmi": []
+     }
+    },
+    {
+     "code": "MERRYXMAS",
+     "reward": null,
+     "s": "4046582f9a",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "resmi": []
+     }
+    },
+    {
+     "code": "STOCKING",
+     "reward": null,
+     "s": "6aa4392b54",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "resmi": []
+     }
+    },
+    {
+     "code": "PRESENT",
+     "reward": null,
+     "s": "76c535837b",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "resmi": []
+     }
+    },
+    {
+     "code": "LUCIA",
+     "reward": null,
+     "s": "011b388ece",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "resmi": []
+     }
+    },
+    {
+     "code": "AAINCOMING",
+     "reward": null,
+     "s": "bdbff0bd01",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "resmi": []
+     }
+    },
+    {
+     "code": "MULTIUNBOX",
+     "reward": null,
+     "s": "f1c5b10262",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "resmi": []
+     }
+    }
+   ],
+   "titip": [
+    {
+     "code": "NYE",
+     "reward": "",
+     "denSejak": "2026-12-30T02:12:56.403Z",
+     "firstSeenAt": "2026-12-31T18:02:01.746Z",
+     "lemah": true,
+     "date": "2026-12-30T02:12:56.403Z"
+    },
+    {
+     "code": "PARTY",
+     "reward": "",
+     "denSejak": "2026-12-30T02:12:56.403Z",
+     "firstSeenAt": "2026-12-31T18:02:01.746Z",
+     "lemah": true,
+     "date": "2026-12-30T02:12:56.403Z"
+    }
+   ]
+  },
   "roblox:phonk-slap": {
    "nama": "Phonk Slap",
    "slug": "phonk-slap",
-   "pemain": 1317,
+   "pemain": 1319,
    "jenis": "baru",
    "sejak": "2026-12-31T17:48:01.655Z",
    "kode": [

@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T17:47:43.093Z",
+ "updatedAt": "2026-12-31T18:12:35.000Z",
  "v": 1,
  "versi": 1,
  "temuan": [
@@ -50,10 +50,33 @@
      "alasan": "Catatan bilang Bon ganti target tiap 3 detik, tapi pengumuman ini menyebut sekarang Bon fokus satu target selama 6 detik."
     }
    ]
+  },
+  {
+   "id": "1588255591535485050",
+   "game": "restaurant-tycoon-3",
+   "waktu": "2026-12-31T18:00:22.179Z",
+   "url": "https://discord.com/channels/285276870159630338/574234262405120007/1588255510983872604",
+   "poin": [
+    {
+     "no": "angka5.ket",
+     "bagian": "Signature dish tiap negara",
+     "teks": "Harganya tinggi dan menaikkan rating restoran. Syarat tiap hidangan terlihat di menu milestones. Update Eropa pada 31 Juli 2026 menambah 8 lagi.",
+     "jenis": "tambahan",
+     "kutipan": "ASIAN SIGNATURE DISHES",
+     "alasan": "Catatan cuma punya signature dish Amerika, Eropa, dan Filipina, sekarang ada tambahan signature dish dari beberapa negara Asia."
+    },
+    {
+     "no": "angka8.4",
+     "bagian": "Combo rahasia yang memberi diamonds",
+     "teks": "Semua combo: Menemukan semuanya memberi title Enthusiast.",
+     "jenis": "tambahan",
+     "kutipan": "Discover 6 new combos at the Sushi Stand, including the Dragon Roll, Green Machine and Rainbow Roll!",
+     "alasan": "Catatan bilang semua combo ada di poin 8, sekarang ada 6 combo sushi baru yang juga memberi diamonds."
+    }
+   ]
   }
  ],
  "dibaca": {
-  "1584993161439355093": "bc2880c0bb29",
   "1585006013701038193": "48bc9c921292",
   "1585006167149772954": "c3ae34315d00",
   "1585006123818422325": "13d48facb6ef",
@@ -1104,6 +1127,10 @@
   "1588245903398019083": "64fe88bc2a17",
   "1588250398181818471": "2133c810d8f2",
   "1588250195915972709": "e7e311723a7d",
-  "1588250236986462380": "85ddc044fbf2"
+  "1588250236986462380": "85ddc044fbf2",
+  "1588254233403072574": "1eb9dea7452c",
+  "1588255591535485050": "2d616b9e1bf6",
+  "1588254597024059577": "1d8dece0aa4f",
+  "1588254648584769567": "67b812b06a1f"
  }
 }

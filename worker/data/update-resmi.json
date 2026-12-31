@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T18:11:47.712Z",
+ "updatedAt": "2026-12-31T18:12:34.991Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -1342,6 +1342,20 @@
    }
   ],
   "arise-shadow-hunt": [
+   {
+    "id": "1588118970437868164",
+    "waktu": "2026-12-31T08:57:48.376Z",
+    "url": "https://www.roblox.com/events/8932355506746557203",
+    "jenis": "update",
+    "judul": {
+     "id": "MAP23 One-Punch Man: map, hero, dan equipment baru",
+     "en": "One-Punch Man MAP23: new map, heroes and equipment"
+    },
+    "isi": {
+     "id": "Isi bertema One-Punch Man ini mencakup map baru, hero baru, equipment baru, dan ascension tower baru.",
+     "en": "The One-Punch Man content includes a new map, new heroes, new equipment and a new ascension tower."
+    }
+   },
    {
     "id": "1584495739621869853",
     "waktu": "2026-12-21T09:00:22.833Z",
@@ -10889,6 +10903,20 @@
   ],
   "ragdoll-prison": [
    {
+    "id": "1588252964198788273",
+    "waktu": "2026-12-31T17:50:14.978Z",
+    "url": "https://www.roblox.com/events/2284907914951000643",
+    "jenis": "update",
+    "judul": {
+     "id": "Penjara Irongate dibangun ulang dengan 12 cara kabur baru",
+     "en": "Irongate prison rebuilt with 12 new ways to escape"
+    },
+    "isi": {
+     "id": "Penjara baru punya aula kubah raksasa dan tiga sayap sel. Ada tiga style baru termasuk Taekwondo dan Wing Chun, dua tingkat kesulitan baru, serta bayaran Jobs dan shift naik 25%.",
+     "en": "The new prison has a giant domed hall and three cell wings. There are three new styles including Taekwondo and Wing Chun, two new difficulties, and Jobs and shifts pay 25% more."
+    }
+   },
+   {
     "id": "1586224842741437198",
     "waktu": "2026-12-26T03:31:13.142Z",
     "url": "https://www.roblox.com/communities/502476408/x#!/announcements/571c9453-2c2b-4ec7-8764-f8ced728a116",
@@ -16535,6 +16563,25 @@
  },
  "kodeNyasar": [
   {
+   "id": "1588252964198788273",
+   "waktu": "2026-12-31T17:50:14.978Z",
+   "game": "ragdoll-prison",
+   "platform": "roblox",
+   "server": "Ragdoll Prison (event Roblox)",
+   "url": "https://www.roblox.com/events/2284907914951000643",
+   "situs": true,
+   "event": true,
+   "cuplikan": "NEW PRISON! PLAY NOW! Irongate has been rebuilt from the ground up. The new prison is open! 🏛️ All new, inside and out: a giant domed hall, three cell wings, one big yard and a castle gate on the harbour 🧗 Twelve new ways to escape: climb the pipes, crawl through the vents and find the secret rout",
+   "kode": [],
+   "kandidat": [],
+   "ragu": [
+    {
+     "code": "UPDATE32",
+     "alasan": "tertulis di event resmi gamenya di Roblox, belum ada di daftar kode kita"
+    }
+   ]
+  },
+  {
    "id": "1588238388954300566",
    "waktu": "2026-12-31T16:52:19.969Z",
    "game": "ishin",
@@ -18409,7 +18456,10 @@
   "1588255591535485050": "2d616b9e1bf6",
   "1588254233403072574": "1eb9dea7452c",
   "1588254597024059577": "1d8dece0aa4f",
-  "1588254648584769567": "67b812b06a1f"
+  "1588254648584769567": "67b812b06a1f",
+  "1588118970437868164": "b7b7fb53dedc",
+  "1588252964198788273": "819cee344535",
+  "1588255541506722324": "f6f4bafaf8b3"
  },
  "grupPada": [
   "2026-12-31T10:18:31.856Z",
@@ -18425,5 +18475,17 @@
   "2026-12-31T10:18:31.866Z",
   "2026-12-31T10:18:31.867Z"
  ],
- "ditahan": []
+ "ditahan": [
+  {
+   "id": "1588255541506722324",
+   "game": "elemental-dungeons",
+   "waktu": "2026-12-31T18:00:29.456Z",
+   "url": "https://www.roblox.com/events/3620530400882983570",
+   "sidik": "f6f4bafaf8b3",
+   "pada": "2026-12-31T18:12:34.932Z",
+   "alasan": "istilah \"New Year's Eve\" tak ada di pengumuman",
+   "tulisan": "Live event New Year's Eve di Elemental Dungeons: Live event dimulai 31 Desember pada tengah hari ET. Tempat berkumpulnya di dekat Christmas tree di town.",
+   "teks": "🎆 NEW YEARS LIVE EVENT Meet us at the tree! 🎄 🎆 One last party in Elemental Dungeons before 2027! Grab your squad and meet us by the Christmas tree in town for our New Year’s Eve live event. We’re kicking things off at noon ET on December 31. See you there! 🎉"
+  }
+ ]
 }
