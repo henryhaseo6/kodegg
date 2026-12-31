@@ -23,6 +23,7 @@ import { dirname, resolve } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 import webpush from "web-push";
 import { gameSlug } from "./src/games.mjs";
+import { kodeLikeHabis } from "./src/kode-like.mjs";
 const DRY = process.argv.includes("--dry");
 const T = (x) => (x && typeof x === "object" ? x.id || x.en || "" : x || "");
 
@@ -97,6 +98,23 @@ export async function eventReminders(nowMs = Date.now()) {
   }
 }
 
+/**
+ * Kode Roblox baru run ini: ditandai platform + slug-nya (id ≠ slug) untuk URL /roblox/<slug>. Kode like yang batas
+ * like-nya sudah lewat dibuang: sumbernya bisa telat mencatatnya, dan di halaman gamenya kode itu sudah di arsip
+ * (Blind But Dangerous 32klikes, 31 Des 2026: baru tercatat di 33.119 like, saat 33KLIKES sudah menggantikannya).
+ */
+export async function kodeRobloxBaru(dir = resolve(HERE, "data")) {
+  const baca = (f, cadangan) => readFile(resolve(dir, f), "utf8").then(JSON.parse).catch(() => cadangan);
+  const rb = (await baca("new-roblox-codes.json", {})).codes ?? [];
+  if (!rb.length) return [];
+  const habis = kodeLikeHabis(await baca("like-roblox.json", null));
+  const mati = (c) => habis.has(`${c.game}:${String(c.code).toLowerCase()}`);
+  const buang = rb.filter(mati);
+  if (buang.length) console.log(`push-notify: ${buang.length} kode like sudah lewat batasnya, tak dikirim: ${buang.map((c) => `${c.game}:${c.code}`).join(", ")}`);
+  const games = (await baca("roblox-codes.json", {})).games ?? {};
+  return rb.filter((c) => !mati(c)).map((c) => ({ ...c, platform: "roblox", gameSlug: games[c.game]?.slug ?? c.game }));
+}
+
 async function main() {
   if (!DRY && (!VAPID_PUBLIC || !VAPID_PRIVATE || !PUSH_SECRET)) {
     console.log("push-notify: VAPID/PUSH_SECRET belum lengkap — dilewati.");
@@ -109,18 +127,8 @@ async function main() {
   } catch {
     /* tak ada kode mobile baru — mungkin ada kode Roblox baru di bawah */
   }
-  // Kode Roblox baru: tandai platform + resolve slug (id ≠ slug) utk URL
-  // /roblox/<slug>. Subscriber yg memilih game Roblox (id) di picker menerimanya.
-  try {
-    const rb = JSON.parse(await readFile(resolve(HERE, "data/new-roblox-codes.json"), "utf8")).codes ?? [];
-    if (rb.length) {
-      let rbGames = {};
-      try {
-        rbGames = JSON.parse(await readFile(resolve(HERE, "data/roblox-codes.json"), "utf8")).games ?? {};
-      } catch {}
-      for (const c of rb) codes.push({ ...c, platform: "roblox", gameSlug: rbGames[c.game]?.slug ?? c.game });
-    }
-  } catch {}
+  // Subscriber yg memilih game Roblox (id) di picker menerimanya.
+  codes.push(...(await kodeRobloxBaru()));
   const reminders = await eventReminders();
   if (DRY) {
     console.log(`push-notify --dry: ${codes.length} kode baru, ${reminders.length} pengingat event:`);
