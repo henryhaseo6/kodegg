@@ -1,110 +1,6 @@
 {
  "v": 1,
  "game": {
-  "mobile:nte": {
-   "nama": "Neverness to Everness",
-   "slug": "neverness-to-everness",
-   "pemain": 0,
-   "jenis": "baru",
-   "sejak": "2026-12-31T16:19:02.418Z",
-   "kode": [
-    {
-     "code": "MIRTH",
-     "reward": "Annulith ×50 · Fons ×20,000 · Senior Hunter Guide ×3",
-     "endsAt": "2027-01-30T16:00:00Z",
-     "baru": true,
-     "s": "a5ef528079",
-     "putusan": "ok"
-    },
-    {
-     "code": "WINTERGIFTNTE",
-     "reward": "Annulith ×30 · Senior Hunter Guide ×3 · Fons ×50000",
-     "endsAt": "2027-01-31T15:59:00.000Z",
-     "s": "bb7b164ae7",
-     "putusan": "ok"
-    },
-    {
-     "code": "NTEGIFT",
-     "reward": "50 annulith, five rising hunter guides, and five light dye",
-     "s": "402a64a67c",
-     "putusan": "ok"
-    }
-   ],
-   "titip": [
-    {
-     "code": "MIRTH",
-     "reward": "Annulith ×50 · Fons ×20,000 · Senior Hunter Guide ×3",
-     "date": "2026-12-31T16:34:30.096Z",
-     "firstSeenAt": "2026-12-31T16:12:58.958Z",
-     "endsAt": "2027-01-30T16:00:00Z"
-    }
-   ]
-  },
-  "roblox:volleyballlegends": {
-   "nama": "Volleyball Legends",
-   "slug": "volleyball-legends",
-   "pemain": 348720,
-   "jenis": "baru",
-   "sejak": "2026-12-31T17:07:21.148Z",
-   "kode": [
-    {
-     "code": "NEW_YEAR_SLOT",
-     "reward": null,
-     "baru": true,
-     "s": "ca2d5bb8e3",
-     "putusan": "ok"
-    },
-    {
-     "code": "SPIN_INTO_2027",
-     "reward": null,
-     "baru": true,
-     "s": "14a2654225",
-     "putusan": "ok"
-    },
-    {
-     "code": "DAILY_RETURNS",
-     "reward": "5 Lucky Style Spins",
-     "endsAt": "2027-01-02T16:30:00Z",
-     "resmi": true,
-     "s": "b603096ee5",
-     "putusan": "ok"
-    },
-    {
-     "code": "ENCHO_IS_BACK",
-     "reward": "5 Lucky Style Spins",
-     "endsAt": "2027-01-02T16:30:00Z",
-     "resmi": true,
-     "s": "6723c874ad",
-     "putusan": "ok"
-    },
-    {
-     "code": "BYE_2026",
-     "reward": "5 Lucky Ability Spins",
-     "endsAt": "2027-01-02T16:30:00Z",
-     "resmi": true,
-     "s": "cdb98e5739",
-     "putusan": "ok"
-    }
-   ],
-   "titip": [
-    {
-     "code": "NEW_YEAR_SLOT",
-     "reward": "",
-     "denSejak": "2026-12-31T16:54:15.602Z",
-     "firstSeenAt": "2026-12-31T17:01:47.884Z",
-     "lemah": true,
-     "date": "2026-12-31T16:54:15.602Z"
-    },
-    {
-     "code": "SPIN_INTO_2027",
-     "reward": "",
-     "denSejak": "2026-12-31T16:54:15.602Z",
-     "firstSeenAt": "2026-12-31T17:01:47.884Z",
-     "lemah": true,
-     "date": "2026-12-31T16:54:15.602Z"
-    }
-   ]
-  },
   "roblox:fisch": {
    "nama": "Fisch",
    "slug": "fisch",
@@ -201,6 +97,166 @@
      "sejak": "2026-12-31T16:33:55.841Z",
      "resmi": true,
      "date": "2026-12-31T16:33:55.841Z"
+    }
+   ]
+  },
+  "roblox:ragdoll-soccer": {
+   "nama": "Ragdoll Soccer",
+   "slug": "ragdoll-soccer",
+   "pemain": 48594,
+   "jenis": "baru",
+   "sejak": "2026-12-31T19:18:25.947Z",
+   "kode": [
+    {
+     "code": "STADIUM",
+     "reward": "500 coins",
+     "baru": true,
+     "resmi": true,
+     "s": "82959789d1",
+     "putusan": "ok"
+    },
+    {
+     "code": "LEAGUESOON",
+     "reward": "500 coins",
+     "resmi": true,
+     "s": "2108b0cdb2",
+     "putusan": "ok"
+    },
+    {
+     "code": "WELCOMEBACK",
+     "reward": "500 coins",
+     "resmi": true,
+     "s": "2d59e75f74",
+     "putusan": "ok"
+    },
+    {
+     "code": "GOAT7",
+     "reward": "500 coins",
+     "resmi": true,
+     "s": "f2ed8f6f08",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "code": "STADIUM",
+     "reward": "500 coins",
+     "sejak": "2026-12-31T19:03:53.938Z",
+     "resmi": true,
+     "date": "2026-12-31T19:03:53.938Z"
+    }
+   ]
+  },
+  "roblox:native-southerner": {
+   "nama": "คนใต้เนทีฟ - Native Southerner",
+   "slug": "native-southerner",
+   "pemain": 26881,
+   "jenis": "baru",
+   "sejak": "2026-12-31T17:29:45.133Z",
+   "kode": [
+    {
+     "code": "HNY2027",
+     "reward": "2 meal coupons, 2 drink coupons, 2 Sea ×2 cards and 2 Land ×2 cards (1h each), 5 auto-fishing tickets (2h each), 2-day rentals of a Lv.2 Hua Thong boat and an Angkot van, 5 Golden Sato seed packs and 5 bail cards",
+     "endsAt": "2027-01-14T17:11:36.734Z",
+     "kuota": 3,
+     "kuotaJumlah": 200000,
+     "baru": true,
+     "resmi": true,
+     "s": "a2b57a7e3e",
+     "putusan": "ok"
+    },
+    {
+     "code": "KAPONG",
+     "reward": "2 meal coupons, 2 drink coupons, 2 Sea ×2 cards, 2 Land ×2 cards and 18 auto-fishing tickets (1h each), a 1-day Lv.2 Hua Thong boat rental and 5 bail cards",
+     "endsAt": "2027-01-11T07:14:49.136Z",
+     "kuota": 3,
+     "kuotaJumlah": 200000,
+     "resmi": true,
+     "s": "f23ed454f6",
+     "putusan": "ok"
+    },
+    {
+     "code": "THX60M",
+     "reward": "2 meal coupons, 2 drink coupons, 2 Sea ×2 cards, 2 Land ×2 cards and 12 auto-fishing tickets (1h each), 1-day party speaker and Angkot rentals, 10 bail cards",
+     "endsAt": "2027-01-10T14:57:40.582Z",
+     "kuota": 3,
+     "kuotaJumlah": 200000,
+     "resmi": true,
+     "s": "5183994eb1",
+     "putusan": "ok"
+    },
+    {
+     "code": "THX10M",
+     "reward": "auto-fishing ticket 3 h, Sea ×2 card 2 h, Land ×2 card 2 h, Huatong boat Lv2 12 h, 10 beta seed packs, 5 bail cards, 1 rice coupon & 1 drink coupon",
+     "resmi": true,
+     "s": "53298a238e",
+     "putusan": "ok"
+    },
+    {
+     "code": "THX3M",
+     "reward": "auto-fishing ticket 3 h, Sea ×2 card 2 h, Land ×2 card 2 h, Huatong boat Lv2 6 h, 10 beta seed packs, 1 rice coupon & 1 drink coupon",
+     "resmi": true,
+     "s": "346f607440",
+     "putusan": "ok"
+    },
+    {
+     "code": "THX2M",
+     "reward": "20,000 cash, auto-fishing ticket 6 h, family trike 12 h, 10 beta seed packs, rice & drink coupons ×2",
+     "resmi": true,
+     "s": "079d05bbd0",
+     "putusan": "ok"
+    },
+    {
+     "code": "THX1M",
+     "reward": "15,000 cash, auto-fishing ticket 6 h, Sea ×2 card 2 h, Land ×2 card 2 h, boombox speaker 1 day, 10 beta seed packs",
+     "resmi": true,
+     "s": "d7ed4e9d6e",
+     "putusan": "ok"
+    },
+    {
+     "code": "RELEASE",
+     "reward": "2 auto-fishing tickets (3 h each), Sea ×2 card 2 h, Land ×2 card 2 h, boombox speaker 1 day, 10 beta seed packs",
+     "resmi": true,
+     "s": "d109ffec6c",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "code": "HNY2027",
+     "reward": "2 meal coupons, 2 drink coupons, 2 Sea ×2 cards and 2 Land ×2 cards (1h each), 5 auto-fishing tickets (2h each), 2-day rentals of a Lv.2 Hua Thong boat and an Angkot van, 5 Golden Sato seed packs and 5 bail cards",
+     "sejak": "2026-12-31T17:11:36.734Z",
+     "endsAt": "2027-01-14T17:11:36.734Z",
+     "kuota": 3,
+     "kuotaJumlah": 200000,
+     "resmi": true,
+     "date": "2026-12-31T17:11:36.734Z"
+    }
+   ]
+  },
+  "roblox:ragdoll-prison": {
+   "nama": "Ragdoll Prison",
+   "slug": "ragdoll-prison",
+   "pemain": 25661,
+   "jenis": "baru",
+   "sejak": "2026-12-31T18:48:09.063Z",
+   "kode": [
+    {
+     "code": "UPDATE32",
+     "reward": null,
+     "baru": true,
+     "resmi": true,
+     "s": "877d0146df",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "code": "UPDATE32",
+     "reward": "",
+     "sejak": "2026-12-31T17:50:14.978Z",
+     "resmi": true,
+     "date": "2026-12-31T17:50:14.978Z"
     }
    ]
   },
@@ -829,6 +885,32 @@
     }
    ]
   },
+  "roblox:ishin": {
+   "nama": "Ishin",
+   "slug": "ishin",
+   "pemain": 2284,
+   "jenis": "baru",
+   "sejak": "2026-12-31T18:48:09.063Z",
+   "kode": [
+    {
+     "code": "NEWYEARS",
+     "reward": null,
+     "baru": true,
+     "resmi": true,
+     "s": "729b5bb4e4",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "code": "NEWYEARS",
+     "reward": "",
+     "sejak": "2026-12-31T16:52:19.969Z",
+     "resmi": true,
+     "date": "2026-12-31T16:52:19.969Z"
+    }
+   ]
+  },
   "roblox:land-or-die": {
    "nama": "Land or Die",
    "slug": "land-or-die",
@@ -1064,6 +1146,89 @@
      "firstSeenAt": "2026-12-31T17:01:47.884Z",
      "lemah": true,
      "date": "2026-12-31T17:01:02.477Z"
+    }
+   ]
+  },
+  "roblox:unread": {
+   "nama": "Unread",
+   "slug": "unread",
+   "pemain": 786,
+   "jenis": "baru",
+   "sejak": "2026-12-31T18:48:09.063Z",
+   "kode": [
+    {
+     "code": "NEWYEAR",
+     "reward": null,
+     "baru": true,
+     "resmi": true,
+     "s": "096a37da28",
+     "putusan": "ok"
+    },
+    {
+     "code": "HELLO2027",
+     "reward": null,
+     "baru": true,
+     "resmi": true,
+     "s": "d292f4b32c",
+     "putusan": "ok"
+    },
+    {
+     "code": "FOOTPRINTS",
+     "reward": null,
+     "s": "5fc65d822a",
+     "putusan": "ok"
+    },
+    {
+     "code": "NAUGHTYLIST",
+     "reward": null,
+     "s": "ba8d3b1ef0",
+     "putusan": "ok"
+    },
+    {
+     "code": "COCOA",
+     "reward": null,
+     "s": "423622223f",
+     "putusan": "ok"
+    },
+    {
+     "code": "SNOWDAY",
+     "reward": null,
+     "s": "d5bd67e9f1",
+     "putusan": "ok"
+    },
+    {
+     "code": "CASECLOSED",
+     "reward": null,
+     "s": "ca0e4dbf56",
+     "putusan": "ok"
+    },
+    {
+     "code": "UPDATE",
+     "reward": null,
+     "s": "49eac8c204",
+     "putusan": "ok"
+    },
+    {
+     "code": "LILY",
+     "reward": null,
+     "s": "68d7f573a5",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "code": "NEWYEAR",
+     "reward": "",
+     "firstSeenAt": "2026-12-31T18:33:10.371Z",
+     "resmi": true,
+     "date": "2026-12-31T18:33:10.371Z"
+    },
+    {
+     "code": "HELLO2027",
+     "reward": "",
+     "firstSeenAt": "2026-12-31T18:33:10.371Z",
+     "resmi": true,
+     "date": "2026-12-31T18:33:10.371Z"
     }
    ]
   },
@@ -1526,93 +1691,48 @@
     }
    ]
   },
-  "roblox:ragdoll-soccer": {
-   "nama": "Ragdoll Soccer",
-   "slug": "ragdoll-soccer",
-   "pemain": 48594,
+  "roblox:toilet-tower-defense": {
+   "nama": "Toilet Tower Defense",
+   "slug": "toilet-tower-defense",
+   "pemain": 66451,
    "jenis": "baru",
-   "sejak": "2026-12-31T19:18:25.947Z",
+   "sejak": "2026-12-31T19:28:46.119Z",
    "kode": [
     {
-     "code": "STADIUM",
-     "reward": "500 coins",
+     "code": "2027NewYear",
+     "reward": "an extra New Years crate",
      "baru": true,
      "resmi": true,
-     "s": "82959789d1",
+     "s": "788b9380e7",
      "bukti": {
       "sumber": [],
       "resmi": [
        {
-        "asal": "Ragdoll Soccer",
-        "waktu": "2026-12-31T19:03:53.938Z",
-        "url": "https://discord.com/channels/1567118206815051927/1567261261505495040/1588271498659893511",
-        "teks": "STADIUM - 500 coins (give it a few mins)"
-       },
-       {
-        "asal": "Ragdoll Soccer",
-        "waktu": "2026-12-31T18:57:16.961Z",
-        "url": "https://discord.com/channels/1567118206815051927/1567261204454449355/1588269833617936395",
-        "teks": "<@&1570209229720133822> \n\nNew update has been dropped, it will begin rolling out to all live servers soon, we appreciate your patience <:shocked:1581783531355643984> \n\nClubs can now use their bank to customize their stadium by changing the stands, adding billboards/signage/flags, changing pitch pattern/color, and more! There is a new customization tab in the club menu where everything can be changed\n\nClub matches now have subs and spectators! You can have up to 3 subs/spectators…"
+        "asal": "Toilet Tower Defense #update-logs",
+        "waktu": "2026-12-31T19:18:09.285Z",
+        "url": "https://discord.com/channels/1130182472924147854/1130183204666626128/1588275086245236878",
+        "teks": "…'ll get TEN of these crates!!\n\n## 🧨 Firework Crafting\n- Win matches to find fireworks. Harder modes give more!\n- Get all 10 and craft them at the new table at spawn, next to Summon Units\n- They turn into the **Detonator Titan TV Man (Godly)**\n\n## 🎁 New Code\n2027NewYear - Use for an extra New Years crate!\n\n## 💰 2x Coins\n- Starting now on Thursday - until the end of the weekend!\n\n## 🔨 Bug Fixes\n- Fixed units with knockback sometimes pushing toilets into your base\n\nPlay now: <https://www.roblox.com/games/13775256536/>"
        }
       ]
      }
     },
     {
-     "code": "LEAGUESOON",
-     "reward": "500 coins",
+     "code": "REBALANCE",
+     "reward": "2x Luck Boost",
      "resmi": true,
-     "s": "2108b0cdb2",
+     "s": "5647945029",
      "bukti": {
       "sumber": [
+       "RoCodes.gg",
        "Roblox Den"
       ],
-      "hadiahSumber": "500 Coins",
+      "hadiahSumber": "2x Luck Boost",
       "resmi": [
        {
-        "asal": "Ragdoll Soccer #codes (dimasukkan manual)",
-        "waktu": "2026-12-18T19:03:17Z",
-        "url": "https://discord.com/channels/1567118206815051927/1567261261505495040/1583560305647165634",
-        "teks": "**LEAGUESOON** - 500 coins"
-       }
-      ]
-     }
-    },
-    {
-     "code": "WELCOMEBACK",
-     "reward": "500 coins",
-     "resmi": true,
-     "s": "2d59e75f74",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "500 Coins",
-      "resmi": [
-       {
-        "asal": "Ragdoll Soccer #codes (dimasukkan manual)",
-        "waktu": "2026-12-04T00:08:05Z",
-        "url": "https://discord.com/channels/1567118206815051927/1567261261505495040/1578201188971585559",
-        "teks": "**WELCOMEBACK** - 500 coins"
-       }
-      ]
-     }
-    },
-    {
-     "code": "GOAT7",
-     "reward": "500 coins",
-     "resmi": true,
-     "s": "f2ed8f6f08",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "500 Coins",
-      "resmi": [
-       {
-        "asal": "Ragdoll Soccer #codes (dimasukkan manual)",
-        "waktu": "2026-11-27T18:18:02Z",
-        "url": "https://discord.com/channels/1567118206815051927/1567261261505495040/1575938771294224546",
-        "teks": "**GOAT7** - 500 coins"
+        "asal": "Toilet Tower Defense #〔🔔〕update-logs (dimasukkan manual)",
+        "waktu": "2026-11-06T18:05:00Z",
+        "url": "https://discord.com/channels/1130182472924147854/1130183204666626128/1568325404836626443",
+        "teks": "Codes are back after being gone for about 3 years!\nUse code REBALANCE for a free 2x Luck boost."
        }
       ]
      }
@@ -1620,381 +1740,11 @@
    ],
    "titip": [
     {
-     "code": "STADIUM",
-     "reward": "500 coins",
-     "sejak": "2026-12-31T19:03:53.938Z",
+     "code": "2027NewYear",
+     "reward": "an extra New Years crate",
+     "sejak": "2026-12-31T19:18:09.285Z",
      "resmi": true,
-     "date": "2026-12-31T19:03:53.938Z"
-    }
-   ]
-  },
-  "roblox:native-southerner": {
-   "nama": "คนใต้เนทีฟ - Native Southerner",
-   "slug": "native-southerner",
-   "pemain": 26881,
-   "jenis": "baru",
-   "sejak": "2026-12-31T17:29:45.133Z",
-   "kode": [
-    {
-     "code": "HNY2027",
-     "reward": "2 meal coupons, 2 drink coupons, 2 Sea ×2 cards and 2 Land ×2 cards (1h each), 5 auto-fishing tickets (2h each), 2-day rentals of a Lv.2 Hua Thong boat and an Angkot van, 5 Golden Sato seed packs and 5 bail cards",
-     "endsAt": "2027-01-14T17:11:36.734Z",
-     "kuota": 3,
-     "kuotaJumlah": 200000,
-     "baru": true,
-     "resmi": true,
-     "s": "a2b57a7e3e",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "คนใต้เนทีฟ #codes-kode",
-        "waktu": "2026-12-31T17:11:36.734Z",
-        "url": "https://discord.com/channels/1570993525959565333/1576843229330935899/1588243240778207346",
-        "teks": "🎆 สวัสดีปีใหม่ 2027 พี่น้องคนใต้เนทีฟฟฟ!\n\n🛵 บอก EB ให้มารับไปแจกของขวัญ ไหงเดฟได้นั่งถังนิ 🤣\n🐳 น้องละมุนขนของมาเต็มคัน ใครจะออกเล เอาโค้ดไปก่อนนน!\n\n🎁 โค้ดปีใหม่\n\nHNY2027\n\n🔥 เฉพาะ 200,000 คนแรกเท่านั้น!\n\n🍚 คูปองข้าว 2 ใบ\n🥤 คูปองน้ำ 2 ใบ\n🌊 บัตรทะเล ×2 (1 ชม.) 2 ใบ\n🌴 บัตรบก ×2 (1 ชม.) 2 ใบ\n🎣 ตั๋วตกปลาออโต้ (2 ชม.) 5 ใบ รวม 10 ชม.\n🚤 บัตรเช่าเรือหัวโทง Lv.2 นาน 2 วัน\n🚐 บัตรเช่ารถอังกต นาน 2 วัน\n🫛 สะตอทองคำแพ็ค 5 ซอง\n🔓 บั…\n[batas waktu/kuota di pesan yang sama] Happy New Year! Code HNY2027 for the first 200,000 players!"
-       }
-      ]
-     }
-    },
-    {
-     "code": "KAPONG",
-     "reward": "2 meal coupons, 2 drink coupons, 2 Sea ×2 cards, 2 Land ×2 cards and 18 auto-fishing tickets (1h each), a 1-day Lv.2 Hua Thong boat rental and 5 bail cards",
-     "endsAt": "2027-01-11T07:14:49.136Z",
-     "kuota": 3,
-     "kuotaJumlah": 200000,
-     "resmi": true,
-     "s": "f23ed454f6",
-     "putusan": "ok"
-    },
-    {
-     "code": "THX60M",
-     "reward": "2 meal coupons, 2 drink coupons, 2 Sea ×2 cards, 2 Land ×2 cards and 12 auto-fishing tickets (1h each), 1-day party speaker and Angkot rentals, 10 bail cards",
-     "endsAt": "2027-01-10T14:57:40.582Z",
-     "kuota": 3,
-     "kuotaJumlah": 200000,
-     "resmi": true,
-     "s": "5183994eb1",
-     "putusan": "ok"
-    },
-    {
-     "code": "THX10M",
-     "reward": "auto-fishing ticket 3 h, Sea ×2 card 2 h, Land ×2 card 2 h, Huatong boat Lv2 12 h, 10 beta seed packs, 5 bail cards, 1 rice coupon & 1 drink coupon",
-     "resmi": true,
-     "s": "53298a238e",
-     "putusan": "ok"
-    },
-    {
-     "code": "THX3M",
-     "reward": "auto-fishing ticket 3 h, Sea ×2 card 2 h, Land ×2 card 2 h, Huatong boat Lv2 6 h, 10 beta seed packs, 1 rice coupon & 1 drink coupon",
-     "resmi": true,
-     "s": "346f607440",
-     "putusan": "ok"
-    },
-    {
-     "code": "THX2M",
-     "reward": "20,000 cash, auto-fishing ticket 6 h, family trike 12 h, 10 beta seed packs, rice & drink coupons ×2",
-     "resmi": true,
-     "s": "079d05bbd0",
-     "putusan": "ok"
-    },
-    {
-     "code": "THX1M",
-     "reward": "15,000 cash, auto-fishing ticket 6 h, Sea ×2 card 2 h, Land ×2 card 2 h, boombox speaker 1 day, 10 beta seed packs",
-     "resmi": true,
-     "s": "d7ed4e9d6e",
-     "putusan": "ok"
-    },
-    {
-     "code": "RELEASE",
-     "reward": "2 auto-fishing tickets (3 h each), Sea ×2 card 2 h, Land ×2 card 2 h, boombox speaker 1 day, 10 beta seed packs",
-     "resmi": true,
-     "s": "d109ffec6c",
-     "putusan": "ok"
-    }
-   ],
-   "titip": [
-    {
-     "code": "HNY2027",
-     "reward": "2 meal coupons, 2 drink coupons, 2 Sea ×2 cards and 2 Land ×2 cards (1h each), 5 auto-fishing tickets (2h each), 2-day rentals of a Lv.2 Hua Thong boat and an Angkot van, 5 Golden Sato seed packs and 5 bail cards",
-     "sejak": "2026-12-31T17:11:36.734Z",
-     "endsAt": "2027-01-14T17:11:36.734Z",
-     "kuota": 3,
-     "kuotaJumlah": 200000,
-     "resmi": true,
-     "date": "2026-12-31T17:11:36.734Z"
-    }
-   ]
-  },
-  "roblox:ragdoll-prison": {
-   "nama": "Ragdoll Prison",
-   "slug": "ragdoll-prison",
-   "pemain": 25661,
-   "jenis": "baru",
-   "sejak": "2026-12-31T18:48:09.063Z",
-   "kode": [
-    {
-     "code": "UPDATE32",
-     "reward": null,
-     "baru": true,
-     "resmi": true,
-     "s": "877d0146df",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "Ragdoll Prison (event Roblox) (dimasukkan manual)",
-        "waktu": "2026-12-31T17:50:14.978Z",
-        "url": "https://www.roblox.com/events/2284907914951000643",
-        "teks": "Use code UPDATE32 in Settings for free rewards."
-       }
-      ]
-     }
-    }
-   ],
-   "titip": [
-    {
-     "code": "UPDATE32",
-     "reward": "",
-     "sejak": "2026-12-31T17:50:14.978Z",
-     "resmi": true,
-     "date": "2026-12-31T17:50:14.978Z"
-    }
-   ]
-  },
-  "roblox:ishin": {
-   "nama": "Ishin",
-   "slug": "ishin",
-   "pemain": 2284,
-   "jenis": "baru",
-   "sejak": "2026-12-31T18:48:09.063Z",
-   "kode": [
-    {
-     "code": "NEWYEARS",
-     "reward": null,
-     "baru": true,
-     "resmi": true,
-     "s": "729b5bb4e4",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "Ishin (grup Roblox) (dimasukkan manual)",
-        "waktu": "2026-12-31T16:52:19.969Z",
-        "url": "https://www.roblox.com/communities/125172787/x#!/announcements/7113548c-5261-4498-9094-a78a8be5b593",
-        "teks": "HAPPY NEW YEAR\nCODE: NEWYEARS"
-       }
-      ]
-     }
-    }
-   ],
-   "titip": [
-    {
-     "code": "NEWYEARS",
-     "reward": "",
-     "sejak": "2026-12-31T16:52:19.969Z",
-     "resmi": true,
-     "date": "2026-12-31T16:52:19.969Z"
-    }
-   ]
-  },
-  "roblox:unread": {
-   "nama": "Unread",
-   "slug": "unread",
-   "pemain": 786,
-   "jenis": "baru",
-   "sejak": "2026-12-31T18:48:09.063Z",
-   "kode": [
-    {
-     "code": "NEWYEAR",
-     "reward": null,
-     "baru": true,
-     "resmi": true,
-     "s": "096a37da28",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "deskripsi game di Roblox",
-        "teks": "🎆 NEW YEAR UPDATE 🎆\n18 New Cases\n7 Interactive Cases\nCODE: NEWYEAR & HELLO2027 [MORE IN COMMUNITY CHANNEL]"
-       }
-      ]
-     }
-    },
-    {
-     "code": "HELLO2027",
-     "reward": null,
-     "baru": true,
-     "resmi": true,
-     "s": "d292f4b32c",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "deskripsi game di Roblox",
-        "teks": "🎆 NEW YEAR UPDATE 🎆\n18 New Cases\n7 Interactive Cases\nCODE: NEWYEAR & HELLO2027 [MORE IN COMMUNITY CHANNEL]"
-       }
-      ]
-     }
-    },
-    {
-     "code": "FOOTPRINTS",
-     "reward": null,
-     "s": "5fc65d822a",
-     "putusan": "ok"
-    },
-    {
-     "code": "NAUGHTYLIST",
-     "reward": null,
-     "s": "ba8d3b1ef0",
-     "putusan": "ok"
-    },
-    {
-     "code": "COCOA",
-     "reward": null,
-     "s": "423622223f",
-     "putusan": "ok"
-    },
-    {
-     "code": "SNOWDAY",
-     "reward": null,
-     "s": "d5bd67e9f1",
-     "putusan": "ok"
-    },
-    {
-     "code": "CASECLOSED",
-     "reward": null,
-     "s": "ca0e4dbf56",
-     "putusan": "ok"
-    },
-    {
-     "code": "UPDATE",
-     "reward": null,
-     "s": "49eac8c204",
-     "putusan": "ok"
-    },
-    {
-     "code": "LILY",
-     "reward": null,
-     "s": "68d7f573a5",
-     "putusan": "ok"
-    }
-   ],
-   "titip": [
-    {
-     "code": "NEWYEAR",
-     "reward": "",
-     "firstSeenAt": "2026-12-31T18:33:10.371Z",
-     "resmi": true,
-     "date": "2026-12-31T18:33:10.371Z"
-    },
-    {
-     "code": "HELLO2027",
-     "reward": "",
-     "firstSeenAt": "2026-12-31T18:33:10.371Z",
-     "resmi": true,
-     "date": "2026-12-31T18:33:10.371Z"
-    }
-   ]
-  },
-  "roblox:1-slash-per-click": {
-   "nama": "+1 Slash Per Click!",
-   "slug": "1-slash-per-click",
-   "pemain": 41654,
-   "jenis": "susulan",
-   "sejak": "2026-12-31T18:48:09.063Z",
-   "kode": [
-    {
-     "code": "FREEPET",
-     "reward": null,
-     "resmi": true,
-     "s": "91200eabd9",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "deskripsi game di Roblox",
-        "teks": "⚔️ Welcome to +1 Slash Per Click!\n\nUSE CODE: \"FREEPET\"\n\nJoin the group to unlock exclusive in-game rewards! 🎁\nGet +10% Slash with Roblox Plus!\n\n💥 Tap with your Katana to gain slashes!\n🧱 Break Walls and earn Wins!\n⚔️ Upgrade your Katana and become stronger!\n🔥 Unlock powerful Auras with unique multipliers!\n🏆…"
-       }
-      ]
-     }
-    }
-   ]
-  },
-  "roblox:build-a-monster-engine": {
-   "nama": "Build a Monster Engine",
-   "slug": "build-a-monster-engine",
-   "pemain": 6047,
-   "jenis": "susulan",
-   "sejak": "2026-12-31T19:18:25.947Z",
-   "kode": [
-    {
-     "code": "SANTA",
-     "reward": null,
-     "resmi": true,
-     "s": "990c544abd",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "deskripsi game di Roblox",
-        "teks": "…blue tug of war. New Year ball drop December 31 at 2 PM EST.\nCrush cars, grab the engine parts that fall out and build an engine strong enough to drag the Titanic.\n🕰️ New: Big Ben, the Tower of Pisa and a frozen mammoth\n🎄 Christmas event until January 3\n🎅 Santa crashed his sleigh. Find it, drag it home and fix it to drive it\n🎁 Crush anything to get presents. Trade them for lights, antlers and more\n🗼 A free mini statue for your vehicle every day\n\nYou start on a lawn mower with 13 hp. Crush something and parts fall…"
-       }
-      ]
-     }
-    },
-    {
-     "code": "RELEASE",
-     "reward": null,
-     "resmi": true,
-     "s": "be100323b2",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "deskripsi game di Roblox",
-        "teks": "…Liberty and the Titanic\n21 vehicles, from a lawn mower to a couch, and 10 engines. Put 4 on one vehicle\nRace other players\nRare loot drops every few minutes. The first one to hook it keeps it\nBuild a museum that makes cash while you're offline\n\nCodes: SANTA, RELEASE, DUCK\nWorks on phone, tablet and PC"
-       }
-      ]
-     }
-    },
-    {
-     "code": "DUCK",
-     "reward": null,
-     "resmi": true,
-     "s": "37e0ce5abc",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "deskripsi game di Roblox",
-        "teks": "…and the Titanic\n21 vehicles, from a lawn mower to a couch, and 10 engines. Put 4 on one vehicle\nRace other players\nRare loot drops every few minutes. The first one to hook it keeps it\nBuild a museum that makes cash while you're offline\n\nCodes: SANTA, RELEASE, DUCK\nWorks on phone, tablet and PC"
-       }
-      ]
-     }
-    }
-   ]
-  },
-  "roblox:keeper-clash-soccer-free-kicks-1v1": {
-   "nama": "Keeper Clash Soccer Free Kicks 1v1",
-   "slug": "keeper-clash-soccer-free-kicks-1v1",
-   "pemain": 4151,
-   "jenis": "susulan",
-   "sejak": "2026-12-31T18:48:09.063Z",
-   "kode": [
-    {
-     "code": "HOLIDAYCUP",
-     "reward": "+750 Coins & +5 Cash",
-     "resmi": true,
-     "s": "1c9da332ff",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "deskripsi game di Roblox",
-        "teks": "⚽ 1v1 Football & Soccer Free Kicks and Penalty Shootout!\nSwipe to bend unstoppable banana free kicks, dive as the Goalkeeper to make miracle saves, challenge friends in 1v1 duels, and win the 8-Player Knockout Cup!\n\n🎁 ACTIVE CODE: HOLIDAYCUP (+750 Coins & +5 Cash — redeem in Settings > Codes! New free code every Saturday!)\n👥 INVITE FRIENDS: Both players unlock the exclusive Squad Banner + Coins when your friend finishes 3 matches (1,500 Coins for you, 500 Coins for your friend) + +25% Friend Boo…"
-       }
-      ]
-     }
+     "date": "2026-12-31T19:18:09.285Z"
     }
    ]
   }

@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T19:18:11.733Z",
+ "updatedAt": "2026-12-31T19:28:18.589Z",
  "v": 1,
  "jadwal": {
   "1-anime-destroy-planet": [
@@ -3480,14 +3480,6 @@
     "akhir": "2027-01-23T05:37:54.561Z"
    }
   ],
-  "anime-final-quest": [
-   {
-    "id": "7889555430473597707",
-    "judul": "CHRISTMAS UPDATE",
-    "mulai": "2026-12-26T19:45:52.731Z",
-    "akhir": "2026-12-31T19:25:52.731Z"
-   }
-  ],
   "anime-nexus-rng-x": [
    {
     "id": "8164701194260972178",
@@ -6173,6 +6165,12 @@
    }
   ],
   "ragdoll-soccer": [
+   {
+    "id": "4247863201085129378",
+    "judul": "CUSTOMIZATION + MORE!!!",
+    "mulai": "2026-12-31T19:00:17.282Z",
+    "akhir": "2027-01-01T19:00:17.282Z"
+   },
    {
     "id": "8164351945639854641",
     "judul": "WINTER EVENT",

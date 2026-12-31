@@ -1956,6 +1956,34 @@
    "status": "menunggu",
    "kurang": "kalimatnya ikut berubah",
    "pada": "2026-12-31T19:07:12.920Z"
+  },
+  {
+   "id": "567475ad6c",
+   "kunci": [
+    "baris",
+    "Ragdoll Weekend League",
+    "Ties"
+   ],
+   "bagian": "Ragdoll Weekend League",
+   "nama": "Ties",
+   "jenis": "berubah",
+   "lama": {
+    "id": "Urutannya ditentukan oleh point differential.",
+    "en": "Ties come down to point differential."
+   },
+   "kutipan": "🏆 Weekend League: 30 matches max, ties decided by goal difference, no more paid resets",
+   "alasan": "Penentu seri Weekend League berubah dari point differential jadi goal difference.",
+   "baru": {
+    "id": "Urutannya ditentukan oleh goal difference.",
+    "en": "Ties come down to goal difference."
+   },
+   "game": "ragdoll-soccer",
+   "pesan": "1588270589939026539",
+   "waktu": "2026-12-31T19:00:17.282Z",
+   "url": "https://www.roblox.com/events/4247863201085129378",
+   "status": "menunggu",
+   "kurang": "kalimatnya ikut berubah",
+   "pada": "2026-12-31T19:28:26.304Z"
   }
  ],
  "dibaca": {
@@ -3018,6 +3046,8 @@
   "1588261357072031872": "767051e39f92",
   "1588261555643088997": "9a4b06219df2",
   "1588269921916166396": "3715181aa065",
-  "1588272397222543442": "882fb304b7d3"
+  "1588272397222543442": "882fb304b7d3",
+  "1588270589939026539": "6809fa61fd14",
+  "1588275128582799441": "6058437298ea"
  }
 }

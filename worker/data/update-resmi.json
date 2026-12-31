@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T19:21:54.989Z",
+ "updatedAt": "2026-12-31T19:28:18.582Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -10994,36 +10994,36 @@
    {
     "id": "1588269921916166396",
     "waktu": "2026-12-31T18:57:16.961Z",
-    "url": "https://discord.com/channels/1567118206815051927/1567261204454449355/1588269833617936395",
+    "url": "https://www.roblox.com/events/4247863201085129378",
     "jenis": "update",
     "judul": {
-     "id": "Stadion klub dan subs",
+     "id": "Club stadiums dan subs",
      "en": "Club stadiums and subs"
     },
     "isi": {
-     "id": "Klub bisa mengubah stadion memakai bank, dan club match sekarang punya sub dan spectator. Weekend League dibatasi maksimal 30 pertandingan dengan 2x coins.",
-     "en": "Clubs can customize their stadium using the bank, and club matches now have subs and spectators. Weekend League is capped at 30 matches with 2x coins."
+     "id": "Klub bisa mengubah stadion memakai bank, dan club match sekarang punya subs yang bisa spectate dan sub in. Weekend League dibatasi maksimal 30 match dengan 2x coins.",
+     "en": "Clubs can change their stadium using the club bank, and club matches now have subs who can spectate and sub in. Weekend League is capped at 30 matches with 2x coins."
     },
     "rincian": {
      "id": [
-      "Stadion: bank klub bisa dipakai untuk mengubah stands, menambah billboards/signage/flags, dan mengganti pola serta warna pitch lewat tab customization baru di club menu",
-      "Subs: club match punya sampai 3 subs/spectators, dan pemain bisa keluar sendiri dengan tombol SUB OFF di kanan atas",
-      "Ball cam: tersedia untuk semua pemain, tekan B di KMB, left DPad di console, atau tombol kiri atas di mobile, dan bind bisa diganti",
-      "Scorpion kick: ada variasi passing dan shooting, kick untuk versi rendah dan lob untuk versi lambung, latihannya ada di practice mode di bawah \"Special Kicks\"",
-      "Match rating: dirombak, fielder lebih ringan dihukum saat kehilangan bola, dan rating keeper turun lebih banyak untuk gol tembakan jauh",
-      "Weekend League: maksimal 30 pertandingan, tetap perlu 15-0 untuk main lebih dari 15, seri ditentukan selisih gol lalu siapa yang selesai lebih dulu, dan record tidak bisa lagi direset dengan membayar",
-      "2x coins: aktif di setiap Weekend League untuk pertandingan dan quest",
-      "Aksesori: 17 aksesori baru, termasuk 4 iconic items dan beberapa hairstyle baru"
+      "Club stadiums: bank klub bisa dipakai untuk mengubah stands, flags, billboards, pola pitch, dan lainnya",
+      "Club subs: sampai 3 subs per klub, yang bisa spectate dan sub in",
+      "Ball cam: B di keyboard, D-pad left di controller, tombol kiri atas di mobile",
+      "Scorpion kick: pass dan shot baru untuk bola yang mendarat di belakang pemain, bisa dicoba di Practice di bawah Special Kicks",
+      "Match ratings: kehilangan bola lebih ringan dihukum, dan goalkeeper mendapat lebih banyak dari save",
+      "Weekend League: maksimal 30 match, seri ditentukan selisih gol, dan tidak ada lagi reset berbayar",
+      "2x coins: dari match dan quest selama Weekend League",
+      "Item baru: 17 item berupa hats, faces, dan hairstyles, termasuk 3 Iconics"
      ],
      "en": [
-      "Stadium: the club bank can be used to change the stands, add billboards/signage/flags, and change the pitch pattern and color from a new customization tab in the club menu",
-      "Subs: club matches have up to 3 subs/spectators, and players can sub themselves off with the SUB OFF button in the top right corner",
-      "Ball cam: available to every player, press B on KMB, left DPad on console, or the top left button on mobile, and the bind can be changed",
-      "Scorpion kick: a new passing and shooting variation, use kick for a low version and lob for a lofted version, with a drill in practice mode under \"Special Kicks\"",
-      "Match ratings: reworked, fielders are punished much less for giving the ball away, and keeper rating drops more for long shot goals",
-      "Weekend League: capped at 30 matches, you still need to go 15-0 to play beyond 15, ties are decided by goal differential and then who finished first, and you can no longer pay to reset your record",
-      "2x coins: active during every Weekend League for matches and quests",
-      "Accessories: 17 new accessories, including 4 iconic items and several new hairstyles"
+      "Club stadiums: the club bank can be used to change stands, flags, billboards, pitch pattern and more",
+      "Club subs: up to 3 subs per club, who can spectate and sub in",
+      "Ball cam: B on keyboard, D-pad left on controller, top left button on mobile",
+      "Scorpion kick: a new pass and shot for balls landing behind you, which you can try in Practice under Special Kicks",
+      "Match ratings: losing the ball costs less, and goalkeepers earn more for saves",
+      "Weekend League: 30 matches max, ties decided by goal difference, and no more paid resets",
+      "2x coins: from matches and quests during Weekend League",
+      "New items: 17 items including hats, faces and hairstyles, among them 3 Iconics"
      ]
     },
     "besar": true
@@ -18541,7 +18541,8 @@
   "1588270689662723955": "8c3fbf24f533",
   "1588269921916166396": "3715181aa065",
   "1588272397222543442": "882fb304b7d3",
-  "1588275128582799441": "6058437298ea"
+  "1588275128582799441": "6058437298ea",
+  "1588270589939026539": "6809fa61fd14"
  },
  "grupPada": [
   "2026-12-31T10:18:31.856Z",
