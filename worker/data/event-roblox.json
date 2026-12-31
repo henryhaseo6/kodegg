@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T11:47:07.201Z",
+ "updatedAt": "2026-12-31T12:13:28.047Z",
  "v": 1,
  "jadwal": {
   "1-anime-destroy-planet": [
@@ -262,14 +262,6 @@
     "judul": "Adventure Time Update 15",
     "mulai": "2027-01-06T22:00:56.077Z",
     "akhir": "2027-01-13T22:00:56.077Z"
-   }
-  ],
-  "all-star-tower-defense": [
-   {
-    "id": "7118272462908949078",
-    "judul": "ASTD V.6 (Anni. Update)",
-    "mulai": "2027-01-01T07:59:24.423Z",
-    "akhir": "2027-01-02T07:59:24.423Z"
    }
   ],
   "anime-brawlers-simulator": [
@@ -1480,8 +1472,8 @@
    {
     "id": "6345382064686236281",
     "judul": "SECRET UPDATE",
-    "mulai": "2026-12-31T15:00:44.931Z",
-    "akhir": "2027-01-04T12:15:44.931Z"
+    "mulai": "2027-01-01T15:00:44.931Z",
+    "akhir": "2027-01-10T12:15:44.931Z"
    }
   ],
   "ghoul-re": [
@@ -2522,6 +2514,14 @@
     "judul": "Customisation",
     "mulai": "2027-01-05T07:00:58.807Z",
     "akhir": "2027-01-20T05:00:58.808Z"
+   }
+  ],
+  "run-a-sari-sari-store": [
+   {
+    "id": "1912724721248633433",
+    "judul": "New Year Fireworks Show",
+    "mulai": "2026-12-31T15:30:08.852Z",
+    "akhir": "2026-12-31T18:40:08.852Z"
    }
   ],
   "sailor-piece": [
@@ -3660,16 +3660,16 @@
   ],
   "arrow-a-dragon": [
    {
-    "id": "9182125698584806036",
-    "judul": "RIFT EVENT: New Dragons",
-    "mulai": "2026-12-23T19:27:59.690Z",
-    "akhir": "2026-12-31T19:00:59.690Z"
-   },
-   {
     "id": "2361901762885059210",
     "judul": "GLITCH + OLYMPUS UPDATE",
     "mulai": "2026-12-27T12:00:54.882Z",
     "akhir": "2027-01-03T19:00:54.882Z"
+   },
+   {
+    "id": "2458675846947406458",
+    "judul": "NEW ZONE: SKY OCEAN",
+    "mulai": "2026-12-31T10:24:00.000Z",
+    "akhir": "2027-01-07T19:00:29.256Z"
    }
   ],
   "asylum-life": [
@@ -4205,12 +4205,6 @@
    }
   ],
   "car-crushers-2": [
-   {
-    "id": "3501014867540836913",
-    "judul": "12 Cars + Gift Opening",
-    "mulai": "2026-12-25T12:00:45.721Z",
-    "akhir": "2026-12-31T12:00:45.721Z"
-   },
    {
     "id": "8005824803743335184",
     "judul": "Christmas Part 2",

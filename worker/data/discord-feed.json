@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T11:41:48.131Z",
+ "updatedAt": "2026-12-31T12:01:12.928Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -34,7 +34,7 @@
   "1583710403215630387": "1588153889574887484",
   "1583839939781599292": "1587972299863363726",
   "1584088213268594859": "1588060693133922429",
-  "1584114733475438642": "1588151691851595860",
+  "1584114733475438642": "1588164975309099211",
   "1584467313623699549": "1588002894907711572",
   "1584487925129805874": "1588041966925389934",
   "1584636479571886150": "1588071006113894410",
@@ -1904,36 +1904,6 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "**MERRY CHRISTMAS EVERYONE** I hope everyone has an enjoyable Christmas today the 24th and the 25th depending on where you are. And remember to use codes \"candycane\" and \"TheBestGift\" for some in game cash and candy canes! Merry Christmas from the **Mechanic Legends** team.",
-   "ai": true
-  },
-  {
-   "id": "1585724432314532031",
-   "waktu": "2026-12-24T18:21:11.720Z",
-   "game": "deceive",
-   "platform": "roblox",
-   "server": "Deceive",
-   "url": "https://discord.com/channels/1575988472617902331/1576008005982355509/1585724036879745138",
-   "channelAsal": "Deceive #announcements",
-   "kode": [],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "🎉 **GIVEAWAY** 🎉 <:small_star:1302852023741583390> Prize: **1k robux** <:small_star:1302852023741583390> Ends At: <t:1798208471:R> <t:1798208471:d> <t:1798208471:T> <:small_star:1302852023741583390> Hosted By: <@1466120457009758425> <:small_star:1302852023741583390> Winners: **",
-   "ai": true
-  },
-  {
-   "id": "1585724485632262185",
-   "waktu": "2026-12-24T18:21:54.153Z",
-   "game": "deceive",
-   "platform": "roblox",
-   "server": "Deceive",
-   "url": "https://discord.com/channels/1575988472617902331/1576008005982355509/1585724214856650925",
-   "channelAsal": "Deceive #announcements",
-   "kode": [],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "@everyone Christmas Giveaway",
    "ai": true
   },
   {
@@ -19542,11 +19512,11 @@
    "url": "https://discord.com/channels/962331206509281310/1099420349378089162/1588009530095177832",
    "channelAsal": null,
    "kode": [],
+   "dihapus": true,
    "kanal": "1584114733475438642",
    "masuk": "forward",
    "kandidat": [],
-   "cuplikan": "# SERVER UPDATE [ 31.12.2026 ] Hello everyone, we cleaned up the server. Please pick your roles, so you only get pinged for things you want. ## Pick Your Roles Open <id:customize> and take what you like: `- Game Updates (new): the game got an update` `- Sneak Peeks: stuff we are ",
-   "ai": true
+   "cuplikan": ""
   },
   {
    "id": "1588023793660600321",
@@ -20920,6 +20890,36 @@
      "sediai"
     ]
    }
+  },
+  {
+   "id": "1588161055182426335",
+   "waktu": "2026-12-31T01:42:55.765Z",
+   "game": "get-a-grip",
+   "platform": "roblox",
+   "server": "Intermediate Studios",
+   "url": "https://discord.com/channels/962331206509281310/1099420349378089162/1588009530095177832",
+   "channelAsal": null,
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "# SERVER UPDATE [ 31.12.2026 ] Hello everyone, we cleaned up the server. Please pick your roles, so you only get pinged for things you want. ## Pick Your Roles Open <id:customize> and take what you like: `- Game Updates (new): the game got an update` `- Sneak Peeks: stuff we are ",
+   "ai": true
+  },
+  {
+   "id": "1588164975309099211",
+   "waktu": "2026-12-31T12:00:04.998Z",
+   "game": "wuwa",
+   "platform": "mobile",
+   "server": "Wuthering Waves Official",
+   "url": "https://discord.com/channels/963760374543450182/966212301747261452/1588164841955270696",
+   "channelAsal": "Wuthering Waves Official #server-updates",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "**📜 Buffalo Rock Alliance | Round 1 Winners Announcement** Rovers, Round 1 has come to a close! Together, you've completed 1,558 valid bounties. Thank you all for participating, and congratulations to our lucky winners! **🎁 Round 1 Lucky Draw ($20 Gift Card)** <@734370675480985",
+   "ai": true
   }
  ]
 }

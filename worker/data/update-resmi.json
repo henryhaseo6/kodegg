@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T12:11:46.910Z",
+ "updatedAt": "2026-12-31T12:13:28.040Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -1406,6 +1406,21 @@
    }
   ],
   "arrow-a-dragon": [
+   {
+    "id": "1588140661801151557",
+    "waktu": "2026-12-31T10:24:00.000Z",
+    "url": "https://www.roblox.com/events/2458675846947406458",
+    "jenis": "update",
+    "sampai": "2027-01-10",
+    "judul": {
+     "id": "SKY OCEAN: zone baru dengan 16 sea dragon",
+     "en": "SKY OCEAN: a new zone with 16 sea dragons"
+    },
+    "isi": {
+     "id": "Ada juga Demon dragon Hadalfang, balloon Jelly Drifter dan Tide Emperor, serta enclosure theme Ocean. Di New Year event, tangkap dragon dan tembak rocket untuk Firework Points sampai 10 Januari.",
+     "en": "Also new are the Demon dragon Hadalfang, Jelly Drifter and Tide Emperor balloons, and an Ocean enclosure theme. In the New Year event, catch dragons and shoot rockets for Firework Points until January 10."
+    }
+   },
    {
     "id": "1586715499721442520",
     "waktu": "2026-12-27T12:00:54.882Z",
@@ -17864,7 +17879,8 @@
   "1588161055182426335": "f7bd46a35e86",
   "1588166879334244455": "76e5fd1de5e5",
   "1588166979968307312": "57f433144653",
-  "1588164975309099211": "a824176b09df"
+  "1588164975309099211": "a824176b09df",
+  "1588140661801151557": "b987856f45a4"
  },
  "grupPada": [
   "2026-12-31T10:18:31.856Z",
