@@ -1,48 +1,6 @@
 {
  "v": 1,
  "game": {
-  "roblox:fisch": {
-   "nama": "Fisch",
-   "slug": "fisch",
-   "pemain": 264027,
-   "jenis": "baru",
-   "sejak": "2026-12-31T17:29:45.133Z",
-   "kode": [
-    {
-     "code": "Happy2027",
-     "reward": "2027 Coins, 27x 2027 Fireworks, 27x Firecracker, 2027 Title, and 500x Peppermints",
-     "baru": true,
-     "resmi": true,
-     "s": "eced6b7990",
-     "putusan": "ok"
-    },
-    {
-     "code": "MerryChristmas",
-     "reward": "500x Peppermints, Santa Companion skin for Him, 15x Northstar Bait, 30x Gingerbread Grub, 30x Mistletoe Cluster, 30x Candy Cane Cluster, and a Title",
-     "resmi": true,
-     "s": "6f65535643",
-     "putusan": "ok"
-    },
-    {
-     "code": "MerryFischmas3",
-     "reward": "250 peppermints, 15 Northstar bait, 25 gingerbread grub, 25 mistletoe clusters, 25 candy cane clusters, and a title (requires level 25+)",
-     "resmi": true,
-     "s": "d0a4b54e31",
-     "putusan": "ok"
-    }
-   ],
-   "titip": [
-    {
-     "code": "Happy2027",
-     "reward": "2027 Coins, 27x 2027 Fireworks, 27x Firecracker, 2027 Title, and 500x Peppermints",
-     "sejak": "2026-12-31T17:00:32.706Z",
-     "resmi": true,
-     "date": "2026-12-31T17:00:32.706Z",
-     "firstSeenAt": "2026-12-31T17:01:47.884Z",
-     "bulk": true
-    }
-   ]
-  },
   "roblox:snipe-for-animals": {
    "nama": "Snipe For Animals",
    "slug": "snipe-for-animals",
@@ -1694,7 +1652,7 @@
   "roblox:toilet-tower-defense": {
    "nama": "Toilet Tower Defense",
    "slug": "toilet-tower-defense",
-   "pemain": 66451,
+   "pemain": 60274,
    "jenis": "baru",
    "sejak": "2026-12-31T19:28:46.119Z",
    "kode": [
@@ -1745,6 +1703,56 @@
      "sejak": "2026-12-31T19:18:09.285Z",
      "resmi": true,
      "date": "2026-12-31T19:18:09.285Z"
+    }
+   ]
+  },
+  "roblox:driving-empire": {
+   "nama": "Driving Empire",
+   "slug": "driving-empire",
+   "pemain": 31927,
+   "jenis": "baru",
+   "sejak": "2026-12-31T19:49:57.404Z",
+   "kode": [
+    {
+     "code": "HAPPYNEWYEAR2027",
+     "reward": "2027 Driving Empire Firework Car",
+     "baru": true,
+     "resmi": true,
+     "s": "84f1322b34",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "Driving Empire Community #updates",
+        "waktu": "2026-12-31T19:32:55.120Z",
+        "url": "https://discord.com/channels/706613146156138557/763593853298671636/1588278801706520727",
+        "teks": "# NEW YEAR'S FIREWORKS CODE CAR - HAPPYNEWYEAR2027 🎆\n\nHey @everyone, we wanted to thank all of our players one last time before this year comes to an end. Whether it's already 2027 for you or you're still counting down the hours until midnight, we wish you all a **Happy New Year!** We hope this year brings y…"
+       }
+      ]
+     }
+    },
+    {
+     "code": "SPOILER",
+     "reward": "SECRET DEV PLANE",
+     "resmi": true,
+     "s": "f9ccec013d",
+     "putusan": "ok"
+    },
+    {
+     "code": "RAMBO",
+     "reward": "50,000 Cash",
+     "resmi": true,
+     "s": "be257dbe7a",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "code": "HAPPYNEWYEAR2027",
+     "reward": "2027 Driving Empire Firework Car",
+     "sejak": "2026-12-31T19:32:55.120Z",
+     "resmi": true,
+     "date": "2026-12-31T19:32:55.120Z"
     }
    ]
   }

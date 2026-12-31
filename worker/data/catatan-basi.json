@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T19:28:18.591Z",
+ "updatedAt": "2026-12-31T19:49:16.324Z",
  "v": 1,
  "versi": 1,
  "temuan": [
@@ -48,6 +48,46 @@
      "jenis": "berubah",
      "kutipan": "Bon currently focuses on one target for 6 seconds, ignoring everyone else.",
      "alasan": "Catatan bilang Bon ganti target tiap 3 detik, tapi pengumuman ini menyebut sekarang Bon fokus satu target selama 6 detik."
+    }
+   ]
+  },
+  {
+   "id": "1588278984196759753",
+   "game": "driving-empire",
+   "waktu": "2026-12-31T19:32:55.120Z",
+   "url": "https://discord.com/channels/706613146156138557/763593853298671636/1588278801706520727",
+   "poin": [
+    {
+     "no": "mendatang3",
+     "bagian": "Yang akan datang",
+     "teks": "Kode kejutan sekitar Tahun Baru — Developer menjanjikan kejutan berupa kode di sekitar Tahun Baru. Tanggal dan hadiahnya belum diumumkan.",
+     "jenis": "berubah",
+     "kutipan": "Redeem code `HAPPYNEWYEAR2027` to receive the 2027 Driving Empire Firework Car!",
+     "alasan": "Catatan bilang tanggal dan hadiah kode Tahun Baru belum diumumkan, sekarang kode HAPPYNEWYEAR2027 untuk Firework Car sudah diumumkan."
+    }
+   ]
+  },
+  {
+   "id": "1588281291839905793",
+   "game": "roll-for-cars",
+   "waktu": "2026-12-31T19:42:31.843Z",
+   "url": "https://discord.com/channels/1561382357146144938/1561382360916688908/1588281220658237663",
+   "poin": [
+    {
+     "no": "mendatang3",
+     "bagian": "Yang akan datang",
+     "teks": "Update 2.9.5, 3 Januari 23.30 WIB — Celestial masuk Auto-Merge, filter Family, Rarity, dan Mutation di My Cars dan Merge, serta Auto Open yang lebih cepat.",
+     "jenis": "berubah",
+     "kutipan": "UPDATE 2.9.5 IS HERE EARLY!",
+     "alasan": "Catatan menulis Update 2.9.5 tanggal 3 Januari, tapi sekarang sudah rilis lebih awal."
+    },
+    {
+     "no": "angka8.4",
+     "bagian": "Memberi mobil ke teman",
+     "teks": "Selain mobil: Sejak Update 2.9.1 kamu juga bisa memberi booster Cash, Luck, dan Garage Speed, serta Christmas Container.",
+     "jenis": "tambahan",
+     "kutipan": "You can also gift them to your friends!",
+     "alasan": "Catatan hanya menyebut booster dan Christmas Container sebagai hadiah selain mobil; New Year Container kini juga bisa diberikan."
     }
    ]
   }
@@ -1114,6 +1154,9 @@
   "1588269921916166396": "3715181aa065",
   "1588272397222543442": "882fb304b7d3",
   "1588270589939026539": "6809fa61fd14",
-  "1588275128582799441": "6058437298ea"
+  "1588275128582799441": "6058437298ea",
+  "1588278984196759753": "ea2f98d5f853",
+  "1588279682682327233": "033286fac75d",
+  "1588281291839905793": "588eae7b7aab"
  }
 }

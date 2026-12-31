@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T19:22:52.474Z",
+ "updatedAt": "2026-12-31T19:43:14.763Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -34,7 +34,7 @@
   "1583710403215630387": "1588270088350343289",
   "1583839939781599292": "1588250400103071879",
   "1584088213268594859": "1588201173624819847",
-  "1584114733475438642": "1588275128582799441",
+  "1584114733475438642": "1588281291839905793",
   "1584467313623699549": "1588262449948131383",
   "1584487925129805874": "1588233901581668425",
   "1584636479571886150": "1588240159605002372",
@@ -2040,36 +2040,6 @@
    "kandidat": [],
    "cuplikan": "## New codes for you to enjoy this Christmas! 🎁 **MERRYCHRISTMAS** - 100 SPINS + 15 MIN 2X LUCK **SNOWNOW **- 30 SPINS **ICEKINGANDSANTA** - 2X DROP - 3 HOURS **LOVEYALL** - 2X XP 20 MINUTES <@&1573915974573232249>",
    "ai": true
-  },
-  {
-   "id": "1585855916551708793",
-   "waktu": "2026-12-25T02:57:49.005Z",
-   "game": "ability-craft",
-   "platform": "roblox",
-   "server": "Ability Craft",
-   "url": "https://discord.com/channels/1574625832016678944/1578182766548492461/1585854048916209765",
-   "channelAsal": "Ability Craft #game-announcements",
-   "kode": [],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "@everyone come help us test the new anti-cheat! **you don't need to cheat to test it, just play like normal.** the server now checks how everyone moves, which makes it way harder for cheaters to fly, speed or teleport. we need to make sure it still feels good for everyone who's N",
-   "ai": true
-  },
-  {
-   "id": "1585856030317744262",
-   "waktu": "2026-12-25T02:00:31.815Z",
-   "game": "gov",
-   "platform": "mobile",
-   "server": "NIKKE",
-   "url": "https://discord.com/channels/946719263866101821/946719766758973460/1585839632296452108",
-   "channelAsal": "NIKKE #game-news",
-   "kode": [],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "https://twitter.com/NIKKE_en/status/2136280775318209019 【NIKKE New Year Special Livestream】 2 days until the NIKKE New Year Special Livestream! Today, we’re revealing a few hints about the other special host. Please share your guesses, Commanders! [#NIKKENewYear2027](<https://twi",
-   "dihapus": true
   },
   {
    "id": "1585856208378658956",
@@ -21715,6 +21685,62 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "# 🎆 New Year's Event! @everyone Ends Sunday (Jan 3) @ 11:59 PM EST (This Saturday will still have an update too!) ## 🎆 New Years (2027) Crate - 🏴‍☠️ Flintlock Cameraman (Rare) - 89.9% - 🚀 Mortar Speakerman (Mythic) - 10% - 💥 **Gunpowder Titan Cameraman (ULTIMATE)** - 0.1% - ",
+   "ai": true
+  },
+  {
+   "id": "1588278984196759753",
+   "waktu": "2026-12-31T19:32:55.120Z",
+   "game": "driving-empire",
+   "platform": "roblox",
+   "server": "Driving Empire Community",
+   "url": "https://discord.com/channels/706613146156138557/763593853298671636/1588278801706520727",
+   "channelAsal": "Driving Empire Community #updates",
+   "kode": [
+    {
+     "code": "HAPPYNEWYEAR2027",
+     "reward": "2027 Driving Empire Firework Car",
+     "endsAt": null
+    }
+   ],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [
+    {
+     "kode": "HAPPYNEWYEAR2027",
+     "status": "baru"
+    }
+   ],
+   "cuplikan": "# NEW YEAR'S FIREWORKS CODE CAR - HAPPYNEWYEAR2027 🎆 Hey @everyone, we wanted to thank all of our players one last time before this year comes to an end. Whether it's already 2027 for you or you're still counting down the hours until midnight, we wish you all a **Happy New Year!",
+   "ai": true
+  },
+  {
+   "id": "1588279682682327233",
+   "waktu": "2026-12-31T19:35:55.351Z",
+   "game": "murderers-vs-sheriffs",
+   "platform": "roblox",
+   "server": "[DUELS] Murderers vs Sheriffs Community",
+   "url": "https://discord.com/channels/1292354248213925918/1459262626046415112/1588279557650251900",
+   "channelAsal": null,
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "**🇬🇧 English | 🇪🇸 Español** ## Chat Moderator Applications Applications for **Chat Moderator** are now officially open! We're looking for active and dedicated members of our community to join the moderation team and help oversee our Discord server. We've also introduced the o",
+   "ai": true
+  },
+  {
+   "id": "1588281291839905793",
+   "waktu": "2026-12-31T19:42:31.843Z",
+   "game": "roll-for-cars",
+   "platform": "roblox",
+   "server": "Roll for Cars",
+   "url": "https://discord.com/channels/1561382357146144938/1561382360916688908/1588281220658237663",
+   "channelAsal": "Roll for Cars #announcements",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "🎉 ***SURPRISE! UPDATE 2.9.5 IS HERE EARLY!*** We decided to drop the update ahead of schedule as a little New Year's surprise for you guys! ❤️ ***What's New?*** - **New Year Container** – 5 exclusive cars to collect! Available for 79 / 199 / 399 Robux (x1 / x3 / x7). You can als",
    "ai": true
   }
  ]

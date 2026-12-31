@@ -1953,9 +1953,11 @@
    "pesan": "1588269921916166396",
    "waktu": "2026-12-31T18:57:16.961Z",
    "url": "https://discord.com/channels/1567118206815051927/1567261204454449355/1588269833617936395",
-   "status": "menunggu",
+   "status": "basi",
    "kurang": "kalimatnya ikut berubah",
-   "pada": "2026-12-31T19:07:12.920Z"
+   "pada": "2026-12-31T19:07:12.920Z",
+   "sebab": "ditulis",
+   "diputus": "2026-12-31T19:49:55.948Z"
   },
   {
    "id": "567475ad6c",
@@ -1981,9 +1983,95 @@
    "pesan": "1588270589939026539",
    "waktu": "2026-12-31T19:00:17.282Z",
    "url": "https://www.roblox.com/events/4247863201085129378",
+   "status": "basi",
+   "kurang": "kalimatnya ikut berubah",
+   "pada": "2026-12-31T19:28:26.304Z",
+   "sebab": "ditulis",
+   "diputus": "2026-12-31T19:49:55.948Z"
+  },
+  {
+   "id": "7f0b43c9cd",
+   "kunci": [
+    "baris",
+    "Merge odds and what you get",
+    "Celestial"
+   ],
+   "bagian": "Merge odds and what you get",
+   "nama": "Celestial",
+   "jenis": "berubah",
+   "lama": {
+    "id": "Pendapatan 100x. Hadir sejak Update 2.9, 27 Desember. Mulai Update 2.9.5, 3 Januari, Auto-Merge bisa membuatnya. Developer belum menulis mobil apa yang dibutuhkan.",
+    "en": "Earns 100x. Added in Update 2.9 on 27 December. From Update 2.9.5 on 3 January, Auto-Merge can make it. The developer has not said which cars it takes."
+   },
+   "kutipan": "Auto-Merge can now consume your saved VOID cars to create CELESTIAL cars.",
+   "alasan": "Kebutuhan mobil Celestial di Auto-Merge sekarang jelas: mobil Void yang tersimpan, bukan 'belum ditulis'.",
+   "baru": {
+    "id": "Pendapatan 100x. Hadir sejak Update 2.9, 27 Desember. Mulai Update 2.9.5, 3 Januari, Auto-Merge bisa membuatnya dari mobil Void yang tersimpan.",
+    "en": "Earns 100x. Added in Update 2.9 on 27 December. From Update 2.9.5 on 3 January, Auto-Merge can make it from your saved Void cars."
+   },
+   "game": "roll-for-cars",
+   "pesan": "1588281291839905793",
+   "waktu": "2026-12-31T19:42:31.843Z",
+   "url": "https://discord.com/channels/1561382357146144938/1561382360916688908/1588281220658237663",
    "status": "menunggu",
    "kurang": "kalimatnya ikut berubah",
-   "pada": "2026-12-31T19:28:26.304Z"
+   "pada": "2026-12-31T19:49:37.647Z"
+  },
+  {
+   "id": "c7ed887aa7",
+   "kunci": [
+    "baris",
+    "Track, parking and garage",
+    "Container Storage"
+   ],
+   "bagian": "Track, parking and garage",
+   "nama": "Container Storage",
+   "jenis": "berubah",
+   "lama": {
+    "id": "Simpan container sekarang, buka kapan saja. Sejak Update 2.9.1, container tier tinggi butuh waktu lebih lama untuk dibuka.",
+    "en": "Save containers now and open them whenever you like. Since Update 2.9.1, high-tier containers take longer to open."
+   },
+   "kutipan": "2x Faster Auto Open – Containers now open every 4 seconds instead of 8.",
+   "alasan": "Auto Open sekarang membuka container tiap 4 detik, sebelumnya 8 detik.",
+   "baru": {
+    "id": "Simpan container sekarang, buka kapan saja. Sejak Update 2.9.1, container tier tinggi butuh waktu lebih lama untuk dibuka. Auto Open membuka container tiap 4 detik, bukan 8.",
+    "en": "Save containers now and open them whenever you like. Since Update 2.9.1, high-tier containers take longer to open. Auto Open opens containers every 4 seconds instead of 8."
+   },
+   "game": "roll-for-cars",
+   "pesan": "1588281291839905793",
+   "waktu": "2026-12-31T19:42:31.843Z",
+   "url": "https://discord.com/channels/1561382357146144938/1561382360916688908/1588281220658237663",
+   "status": "menunggu",
+   "kurang": "kalimatnya ikut berubah",
+   "pada": "2026-12-31T19:49:37.647Z"
+  },
+  {
+   "id": "750217d7e6",
+   "kunci": [
+    "baris",
+    "Track, parking and garage",
+    "Parking colors"
+   ],
+   "bagian": "Track, parking and garage",
+   "nama": "Parking colors",
+   "jenis": "berubah",
+   "lama": {
+    "id": "Ada 10 warna baru, dibeli dengan Cash.",
+    "en": "There are 10 new colors, bought with Cash."
+   },
+   "kutipan": "Prices now start at just 3 hours of income instead of 10. LAVA and GOLD retain their original prices.",
+   "alasan": "Harga warna parkir turun dari mulai 10 jam jadi 3 jam pendapatan, LAVA dan GOLD tetap.",
+   "baru": {
+    "id": "Ada 10 warna baru, dibeli dengan Cash. Harganya mulai dari 3 jam pendapatan, bukan 10, kecuali LAVA dan GOLD yang harganya tetap.",
+    "en": "There are 10 new colors, bought with Cash. Prices now start at 3 hours of income instead of 10, except LAVA and GOLD, which keep their original prices."
+   },
+   "game": "roll-for-cars",
+   "pesan": "1588281291839905793",
+   "waktu": "2026-12-31T19:42:31.843Z",
+   "url": "https://discord.com/channels/1561382357146144938/1561382360916688908/1588281220658237663",
+   "status": "menunggu",
+   "kurang": "kalimatnya ikut berubah",
+   "pada": "2026-12-31T19:49:37.647Z"
   }
  ],
  "dibaca": {
@@ -3048,6 +3136,9 @@
   "1588269921916166396": "3715181aa065",
   "1588272397222543442": "882fb304b7d3",
   "1588270589939026539": "6809fa61fd14",
-  "1588275128582799441": "6058437298ea"
+  "1588275128582799441": "6058437298ea",
+  "1588278984196759753": "ea2f98d5f853",
+  "1588279682682327233": "033286fac75d",
+  "1588281291839905793": "588eae7b7aab"
  }
 }

@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T19:42:16.508Z",
+ "updatedAt": "2026-12-31T19:49:16.315Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -11645,31 +11645,37 @@
    {
     "id": "1587908594890711194",
     "waktu": "2026-12-30T18:59:01.938Z",
-    "url": "https://discord.com/channels/1561382357146144938/1561382360916688908/1587907886057525258",
-    "jenis": "jadwal",
-    "sampai": "2027-01-03",
+    "url": "https://discord.com/channels/1561382357146144938/1561382360916688908/1588281220658237663",
+    "jenis": "update",
+    "sampai": "2027-01-10",
     "judul": {
      "id": "Update 2.9.5: Community Requests & QoL",
      "en": "Update 2.9.5: Community Requests & QoL"
     },
     "isi": {
-     "id": "Update 2.9.5 dijadwalkan rilis pada 3 Januari 2027 pukul 23.30 WIB, dengan Celestial Auto-Merge, filter koleksi baru, dan Auto Open yang lebih cepat.",
-     "en": "Update 2.9.5 is scheduled for release on 3 January 2027 at 16:30 UTC, with Celestial Auto-Merge, new collection filters and a faster Auto Open."
+     "id": "Update 2.9.5 dirilis lebih awal dengan New Year Container, Celestial Auto-Merge, filter koleksi, Bulk Selling, Car Locking, dan Auto Open 2x lebih cepat.",
+     "en": "Update 2.9.5 was released early with the New Year Container, Celestial Auto-Merge, collection filters, Bulk Selling, Car Locking, and a 2x faster Auto Open."
     },
     "rincian": {
      "id": [
-      "Celestial Auto-Merge: mobil kini bisa di-merge otomatis menjadi Celestial",
-      "Filter: koleksi bisa difilter berdasarkan Family, Rarity, dan Mutation di My Cars dan Merge",
-      "Auto Open: membuka container lebih cepat",
-      "Cash Display: total Cash pemain lain terlihat di atas Money Pads mereka",
-      "Perbaikan: bug fix dan QoL di berbagai bagian game"
+      "New Year Container: 5 car eksklusif, tersedia 1 Januari 2027 00:00 UTC sampai 10 Januari 2027 15:00 UTC, bisa di-gift",
+      "Filter: koleksi bisa difilter berdasarkan Family, Rarity, dan Mutation di MY CARS dan MERGE",
+      "Bulk Selling: jual car duplikat dari MY CARS dan satu salinan tiap car tetap disimpan",
+      "Car Locking: car favorit bisa dikunci agar tidak dipindah atau dijual",
+      "Celestial Auto-Merge: car bisa di-merge otomatis menjadi Celestial, dan bisa memakai VOID car yang disimpan kalau opsinya tidak dimatikan",
+      "Tampilan: saldo pemain lain terlihat di atas Money Pads mereka, dan chat menampilkan gift Robux serta car dari container",
+      "Auto Open: container dibuka tiap 4 detik, sebelumnya 8 detik",
+      "Parking Colors: harga mulai dari 3 jam pendapatan, sebelumnya 10. LAVA dan GOLD tetap di harga awal"
      ],
      "en": [
-      "Celestial Auto-Merge: cars can now be merged into Celestial automatically",
-      "Filters: the collection can be filtered by Family, Rarity and Mutation in My Cars and Merge",
-      "Auto Open: containers open faster",
-      "Cash Display: other players' total Cash is shown above their Money Pads",
-      "Fixes: bug fixes and QoL changes across the game"
+      "New Year Container: 5 exclusive cars, available 1 January 2027 00:00 UTC until 10 January 2027 15:00 UTC, can be gifted",
+      "Filters: filter cars by Family, Rarity and Mutation in MY CARS and MERGE",
+      "Bulk Selling: sell duplicate cars from MY CARS while keeping one copy of each",
+      "Car Locking: lock favorite cars to prevent them from being moved or sold",
+      "Celestial Auto-Merge: cars can be merged automatically into Celestial, and it can use your saved VOID cars unless the option is unchecked",
+      "Display: other players' balances show above their Money Pads, and chat shows Robux gifts and cars from containers",
+      "Auto Open: containers open every 4 seconds instead of 8",
+      "Parking Colors: prices start at 3 hours of income instead of 10. LAVA and GOLD keep their original prices"
      ]
     }
    },
@@ -17784,7 +17790,6 @@
   "1586936993688846447": "b367989bcec2",
   "1586936643078848573": "14258d6c63c1",
   "1586936274797863045": "cc26fa05a440",
-  "1585019567049277442": "f280178d21d5",
   "1586937241278881945": "4da0ebb6e96d",
   "1586937384115634277": "e0808f3ee2c9",
   "1586937730082934815": "3e297ea2bea5",
@@ -18558,7 +18563,8 @@
   "1588275128582799441": "6058437298ea",
   "1588270589939026539": "6809fa61fd14",
   "1588278984196759753": "ea2f98d5f853",
-  "1588279682682327233": "033286fac75d"
+  "1588279682682327233": "033286fac75d",
+  "1588281291839905793": "588eae7b7aab"
  },
  "grupPada": [
   "2026-12-31T10:18:31.856Z",
