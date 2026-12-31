@@ -133,3 +133,9 @@ test("penjalan: menulis yang berubah saja, dan peta channel tanpa isi chat", asy
   assert.equal(jalankan(rumah, { tambahan: [{ p: { ...p, id: id(-3), url: p.url.replace(/\d+$/, id(-4)) }, teks: "Only in the update channel" }], log: () => {} }).baru, 1);
   assert.equal(bacaArsip(rumah)["fish-it"].channel["game-updates"].post.length, 3);
 });
+
+test("petaKanal: server diambil dari tautan postingannya, bukan dari server pertama gamenya", () => {
+  const post = [{ url: "https://discord.com/channels/77/500/1" }];
+  const p = petaKanal({ rt3: { id: "rt3", nama: "RT3", channel: { news: { nama: "news", kanal: ["500"], post }, lain: { nama: "lain", kanal: ["501"], post: [] } } } }, server);
+  assert.deepEqual([p["500"].guildId, p["501"].guildId], ["77", "1"]);
+});
