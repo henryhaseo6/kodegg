@@ -1,9 +1,7 @@
 {
  "date": "2026-12-31",
- "todayCount": 60,
+ "todayCount": 61,
  "posted": {
-  "anime-astral-simulator:CYBERDECK": true,
-  "anime-astral-simulator:SANDEVISTAN": true,
   "anime-astral-simulator:MINIUPDATE17.5": true,
   "anime-astral-simulator:SERVERBOOSTS": true,
   "anime-astral-simulator:FIXERGIGS": true,
@@ -4001,9 +3999,19 @@
   "driving-empire:RAMBO": true,
   "driving-empire:HAPPYNEWYEAR2027": true,
   "volleyballlegends:COAL_MAN_OR_BUST": true,
-  "volleyballlegends:DEMOCHI": true
+  "volleyballlegends:DEMOCHI": true,
+  "roll-for-cars:HESOYAM": true,
+  "roll-for-cars:ROCKETMAN": true
  },
  "log": [
+  {
+   "at": "2026-12-31T22:08:14.331Z",
+   "game": "roll-for-cars",
+   "name": "Roll for Cars",
+   "videoId": "lateaEi89mA",
+   "title": "Roll for Cars Codes (January 2027) 🎁 New Codes — Updated January 1, 2027 | KodeGG",
+   "mode": "upload"
+  },
   {
    "at": "2026-12-31T21:21:35.354Z",
    "game": "volleyballlegends",
@@ -6397,14 +6405,6 @@
    "name": "Pull a Seed",
    "videoId": "XArUOGR4Qr4",
    "title": "Pull a Seed Codes (December 2026) 🎁 New Codes — Updated December 27, 2026 | KodeGG",
-   "mode": "upload"
-  },
-  {
-   "at": "2026-12-27T13:22:02.511Z",
-   "game": "ice-fishing-simulator",
-   "name": "Ice Fishing Simulator",
-   "videoId": "H-TFYbKSLQ4",
-   "title": "Ice Fishing Simulator Codes (December 2026) 🎁 New Codes — Updated December 27, 2026 | KodeGG",
    "mode": "upload"
   }
  ],
