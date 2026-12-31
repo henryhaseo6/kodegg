@@ -106,8 +106,8 @@ export const latih = {
     },
     {
       nama: t("Cara mendapat grade A", "How to get an A grade"),
-      id: "Hasil biasa adalah B. Di akhir training muncul satu gangguan, dan memperbaikinya tepat waktu mengubah B jadi A. Pemain mengalaminya di Gen awal maupun akhir, jadi latihlah sejak awal. Untuk Gen 10 ceritanya berbeda-beda, lihat halaman Space Data Center.",
-      en: "The normal result is a B. One fault appears at the end of training, and fixing it in time turns the B into an A. Players met it on early and late gens alike, so practise from the start. For Gen 10 the reports differ, see the Space Data Center page.",
+      id: "Hasil biasa adalah B. Di akhir training muncul satu gangguan, dan memperbaikinya tepat waktu mengubah B jadi A. Pemain mengalaminya di Gen awal maupun akhir, jadi latihlah sejak awal. Gen 10 dan 11 juga bisa mendapat A sejak New Year Update, kata developer. Lihat halaman Space Data Center.",
+      en: "The normal result is a B. One fault appears at the end of training, and fixing it in time turns the B into an A. Players met it on early and late gens alike, so practise from the start. Gen 10 and 11 can get an A too since the New Year Update, the developers say. See the Space Data Center page.",
       langkah: {
         id: [
           "Masuk ke game sekitar 5 menit sebelum training selesai.",
@@ -310,11 +310,15 @@ export const latih = {
           "Boost 2x Cash juga menembus demand cap: $105,000 jadi $210,000 per menit.",
           "Pakai saat rack-mu sudah penuh, supaya yang dikali dua lebih besar.",
           "Waktu boost bisa ditumpuk sampai 3 jam.",
+          "Sejak New Year Update, 2x Cash dan 2x Compute tetap dihitung saat kamu pergi. 2x Training yang habis selagi kamu pergi juga tetap dihitung.",
+          "Sejak update yang sama, training skip langsung masuk ke training-mu.",
         ],
         en: [
           "A 2x Cash boost goes past the demand cap too: $105,000 becomes $210,000 a minute.",
           "Use it when your racks are full, so there is more to double.",
           "Boost time stacks up to 3 hours.",
+          "Since the New Year Update, 2x Cash and 2x Compute count while you are away. A 2x Training boost that runs out while you are away still counts.",
+          "Since the same update, training skips go into your run right away.",
         ],
       },
     },

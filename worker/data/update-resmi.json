@@ -2528,19 +2528,19 @@
      "en": "THE NEW YEAR UPDATE"
     },
     "isi": {
-     "id": "Kembang api bisa dibeli dengan cash di fireworks stand baru, dan ada 27 midnight show, satu untuk tiap tengah malam di seluruh dunia, mulai 31 Desember pukul 2 AM PT.",
-     "en": "Fireworks can be bought with cash at the new fireworks stand, and there are 27 midnight shows, one for each midnight around the world, starting Dec 31 at 2 AM PT."
+     "id": "Kembang api bisa dibeli dengan cash di fireworks stand baru, dan ada 27 midnight show, satu untuk tiap tengah malam di seluruh dunia, mulai 31 Desember pukul 17.00 WIB. Barang New Year hilang pada 4 Januari.",
+     "en": "Fireworks can be bought with cash at the new fireworks stand, and there are 27 midnight shows, one for each midnight around the world, starting Dec 31 at 10:00 UTC. New Year items leave on Jan 4."
     },
     "rincian": {
      "id": [
       "Fireworks: beli Roman candles, firework boxes, confetti cannons, dan shell yang menulis 2027 di langit dengan cash di fireworks stand di luar tempatmu",
-      "Free gift: kirim AI pertamamu dan main pada 31 Desember atau 1 Januari untuk dapat fireworks dan 2027 plaque",
+      "Free gift: selesaikan AI pertamamu dan main pada 31 Desember atau 1 Januari untuk dapat fireworks dan 2027 plaque",
       "Dekorasi: giant disco ball untuk ceiling",
       "New Year Crate and Pack: 2027 servers, midnight gold racks, dan two-story frame dengan 12 graphics card",
       "Party hats: tersedia untuk semua pemain mulai 31 Desember",
       "Astronauts: rekrut di tab CREW, mereka memasang rack, kabel, dan menyalakan server di space station-mu",
-      "Dari masukan pemain: forklift dan truck tidak lagi memantul di HP, station room tanpa rack mendapatkannya kembali, 2x Cash, 2x Compute, dan 2x Training boost tetap dihitung saat kamu pergi",
-      "Lainnya: Gen 10 dan 11 bisa dapat A di luar angkasa, training skip langsung masuk ke run, harga roket dan gedung menampilkan harga sebenarnya, dan delivery tidak lagi macet"
+      "Dari masukan pemain: forklift dan truck tidak lagi memantul di HP, station room tanpa rack mendapatkannya kembali, 2x Cash dan 2x Compute tetap dihitung saat kamu pergi, begitu juga 2x Training yang habis selagi kamu pergi",
+      "Lainnya: Gen 10 dan 11 bisa dapat A di luar angkasa, training skip langsung masuk ke run, harga roket dan gedung menampilkan yang benar-benar kamu bayar, dan delivery seharusnya tidak lagi macet"
      ],
      "en": [
       "Fireworks: buy Roman candles, firework boxes, confetti cannons and a shell that writes 2027 in the sky with cash at the fireworks stand outside your place",
@@ -2549,8 +2549,8 @@
       "New Year Crate and Pack: 2027 servers, midnight gold racks and a two-story frame with 12 graphics cards",
       "Party hats: available for everyone from Dec 31",
       "Astronauts: hire them on the CREW tab and they rack, cable and start servers on your space station",
-      "From player feedback: forklifts and trucks no longer bounce on phones, station rooms with no racks get them back, and 2x Cash, 2x Compute and 2x Training boost still count while you're away",
-      "Other: Gen 10 and 11 can get an A in space, training skips go into your run right away, rocket and building prices show the real price, and deliveries should no longer get stuck"
+      "From player feedback: forklifts and trucks no longer bounce on phones, station rooms with no racks get them back, and 2x Cash and 2x Compute count while you're away, and so does a 2x Training boost that runs out while you're away",
+      "Other: Gen 10 and 11 can get an A in space, training skips go into your run right away, rocket and building prices show what you'll actually pay, and deliveries should no longer get stuck"
      ]
     },
     "besar": true
