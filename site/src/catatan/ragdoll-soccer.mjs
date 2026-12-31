@@ -53,7 +53,7 @@ export default {
       judul: { id: "Ragdoll Weekend League", en: "Ragdoll Weekend League" },
       ket: { id: "Kompetisi klub tiap akhir pekan, mulai 26 Desember 2026.", en: "A club competition every weekend, starting on 26 December 2026." },
       baris: [
-        { nama: "Format", id: "Tiap klub main 15 pertandingan, atau berhenti begitu kalah. Klub yang menang 15-0 boleh lanjut. Sesudah liga pertama, batasnya 30 pertandingan per klub.", en: "Each club plays 15 matches, or stops as soon as it loses. A club that is 15-0 can keep playing. After the first league, the cap is 30 matches per club." },
+        { nama: "Format", id: "Tiap klub main 15 pertandingan, atau berhenti begitu kalah. Klub yang menang 15-0 boleh lanjut. Batasnya 30 pertandingan per klub.", en: "Each club plays 15 matches, or stops as soon as it loses. A club that is 15-0 can keep playing. The cap is 30 matches per club." },
         { nama: { id: "Poin", en: "Points" }, id: "Menang 3 poin, seri 1 poin, kalah -3 poin.", en: "3 points for a win, 1 for a draw, -3 for a loss." },
         { nama: { id: "Nilai dari 15 kemenangan", en: "Score for 15 wins" }, id: "45 poin. Klub yang lanjut sesudah 15-0 masih bisa menambah poin.", en: "45 points. A club that plays on after going 15-0 can still add to its score." },
         { nama: { id: "Kalau nilainya sama", en: "Ties" }, id: "Urutannya ditentukan oleh goal differential. Kalau masih sama, ditentukan oleh klub yang lebih dulu menyelesaikan pertandingannya.", en: "Ties are decided by goal differential. If that is also tied, it is decided by who finished their matches first." },
@@ -200,8 +200,8 @@ export default {
   lain: [
     {
       soal: "kode",
-      id: ["2.000 coins dari empat kode", "GOAT7, WELCOMEBACK, LEAGUESOON, dan STADIUM masing-masing memberi 500 coins. Kalau mau dipakai untuk kit klub, main dulu 30 menit sebelum menyetornya ke bank klub."],
-      en: ["2,000 coins from four codes", "GOAT7, WELCOMEBACK, LEAGUESOON and STADIUM give 500 coins each. To spend them on club kits, play for 30 minutes first, then deposit them into the club bank."],
+      id: ["2.000 coins dari empat kode", "GOAT7, WELCOMEBACK, LEAGUESOON, dan STADIUM masing-masing memberi 500 coins. Kalau mau dipakai untuk kit atau stadion klub, main dulu 30 menit sebelum menyetornya ke bank klub."],
+      en: ["2,000 coins from four codes", "GOAT7, WELCOMEBACK, LEAGUESOON and STADIUM give 500 coins each. To spend them on club kits or your stadium, play for 30 minutes first, then deposit them into the club bank."],
     },
     {
       soal: "update",
