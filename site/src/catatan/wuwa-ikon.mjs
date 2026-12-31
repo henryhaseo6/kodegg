@@ -1,0 +1,39 @@
+// Ikon senjata, Echo, Sonata, dan bahan Wuthering Waves untuk halaman topiknya (`ikon` di wuwa-topik-alat.mjs), plus potret Resonator.
+// Gambarnya karya Kuro Games, dari wiki komunitasnya (wutheringwaves.fandom.com, lewat api.php), dikecilkan ke 96 px di server sendiri.
+// Nama baru: tambah di sini, lalu jalankan `node site/scripts/ambil-ikon-wuwa.mjs`. Yang tak punya gambar disebutkan, dan teksnya tetap tampil.
+import { NAMA, potret } from "./wuwa-karakter.mjs";
+
+const TINGKAT = ["LF", "MF", "HF", "FF"];
+/** Bahan bertingkat: [nama keluarga, tingkat dari yang terendah, nama lengkap satu tingkat]. */
+export const KELUARGA = [
+  ...["Mech Core", "Exoswarm Core", "Warborn Core", "Autopuppet Kernel", "Carved Crystal"].map((k) => [k, TINGKAT, (t) => `${t} ${k}`]),
+  ["Polarizer", ["Broken Wing", "Monowing", "Polywing", "Layered Wing"], (t) => `${t} Polarizer`],
+  ["String", ["Spliced", "Broken", "Solidified", "Melodic"], (t) => `${t} String`],
+  ["Etched Stone", ["Rain", "Drizzle", "Shower", "Storm"], (t) => `${t}-Etched Stone`],
+];
+export const SENJATA = [
+  "Nightmare's Desire", "Whispers of Sirens", "Cosmic Ripples", "Rime-Draped Sprouts", "Radiant Dawn", "Augment", "Starfield Calibrator", "Discord",
+  "Broadblade#41", "Broadblade of Voyager", "Radiance Cleaver", "Dauntless Evernight", "Everbright Polestar", "Emerald of Genesis", "Feather Edge",
+  "Endless Collapse", "Forged Dwarf Star", "Stringmaster", "Glint of Clouds", "Frostburn", "Blazing Brilliance",
+];
+export const ECHO = [
+  "Polemos", "Hyvatia", "Voidwing Moth", "Nameless Explorer", "Impermanence Heron", "Reactor Husk", "Fallacy of No Return", "Sigillum", "Inferno Rider",
+  "Reminiscence: Denia", "Calamity Effigy", "Reminiscence: Threnodian - Voidborne Construct",
+];
+export const SONATA = [
+  "Thorns of Ambition", "Pact of Neonlight Leap", "Reel of Spliced Memories", "Moonlit Clouds", "Halo of Starry Radiance", "Rejuvenating Glow", "Trailblazing Star",
+  "Molten Rift", "Chromatic Foam", "Heart of Evil's Purge", "Sierra Gale", "Wishes of Quiet Snowfall", "Lingering Tunes",
+];
+export const BAHAN = [
+  "Cagebreaker's Slough", "Blood and Marrow", "To Tomorrow", "Burning Judgment", "Gemini Spore", "The Netherworld's Stare", "Our Choice", "Moss Amber", "Gold in Memory",
+  "Dream of Stars", "We Who Question", "Forged Empyrean's Sigh", "Blade Blossom", "Redbell", ...KELUARGA.flatMap(([, t, f]) => t.map(f)),
+  "Shell Credit", "Astrite", "Radiant Tide", "Forging Tide", "Lustrous Tide", "Waveplate", "Waveplate Crystal", "Premium Tuner", "Premium Sealed Tube",
+];
+export const slug = (s) => s.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+/** Yang belum ada gambarnya: item baru 4.0 yang wikinya belum punya halamannya (dicek 1 Jan 2027). Nightmare's Desire dipotong dari gambar banner resminya. */
+export const TANPA = [
+  "Polemos", "Thorns of Ambition", "Cagebreaker's Slough", "Blood and Marrow", "To Tomorrow", "Waveplate Crystal",
+  ...KELUARGA.filter(([k]) => ["Warborn Core", "Etched Stone"].includes(k)).flatMap(([, t, f]) => t.map(f)),
+];
+export const GAMBAR = [...SENJATA, ...ECHO, ...SONATA, ...BAHAN].filter((x) => !TANPA.includes(x));
+export { NAMA, potret };

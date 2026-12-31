@@ -1,6 +1,6 @@
 // Wuthering Waves: halaman topik Anna (/panduan/anna/). Skill: teks resmi di gambar pengumumannya (artikel 6027 dan 6037), angkanya dari panduan pemain di
 // Discord resmi (22 sampai 30 Des 2026) karena wiki belum punya halaman skill Anna. Pendapat dan pertanyaan pemain: channel gameplay-help, 29 sampai 31 Des 2026.
-import { b, halaman, n, v } from "./wuwa-topik-alat.mjs";
+import { b, halaman, n, senjata, v } from "./wuwa-topik-alat.mjs";
 
 const isi = {
   judul: n("Anna di Wuthering Waves", "Anna in Wuthering Waves"),
@@ -77,6 +77,7 @@ const isi = {
       ],
     }),
     b("Senjata terbaik dan pengganti murahnya", "Best weapon and cheaper options", "Cosmic Ripples sudah cukup, dan itu jawaban yang paling sering diberikan pemain. Hitungan pembuat panduan berbeda-beda: selisihnya dengan Nightmare's Desire antara 8% dan 14%.", "Cosmic Ripples is good enough, and that is the answer players give most. Guide authors calculate the gap to Nightmare's Desire differently, from 8% to 14%.", {
+      ikon: "awal", foto: [senjata("Nightmare's Desire", "Nightmare's Desire, senjata khas Anna. Gambar dari pengumuman banner resminya.", "Nightmare's Desire, Anna's signature weapon. Artwork from its official banner notice.")],
       butir: [
         ["Nightmare's Desire (5★): memberi Crit. Rate 24,3%, dan seluruh tim memberi DMG 24% lebih besar selama 30 detik sesudah Anna memberi Shifting (rank pertama).", "Nightmare's Desire (5★): gives 24.3% Crit. Rate, and the whole team deals 24% more DMG for 30 seconds after Anna inflicts Shifting (at the first rank)."],
         ["Whispers of Sirens (5★): sekitar 11% di bawahnya menurut Alex & Noela Gaming.", "Whispers of Sirens (5★): about 11% behind by Alex & Noela Gaming's figures."],
@@ -95,6 +96,7 @@ const isi = {
       ],
     }),
     b("Echo untuk mode Tune Rupture", "Echoes for Tune Rupture", "Panduan pemain terbelah antara dua set, dan belum ada yang menunjukkan hitungan perbandingannya. Pakai saja set yang substat-nya sudah bagus di akunmu.", "Player guides are split between two sets, and nobody has shown numbers comparing them. Use whichever one already has good substats on your account.", {
+      ikon: "awal",
       butir: [
         ["Pact of Neonlight Leap ×5 dengan Hyvatia, susunan 4-3-3-1-1. Outro Skill menaikkan ATK karakter berikutnya 15%, ditambah sampai 15% lagi mengikuti Tune Break Boost, selama 15 detik. Set Lynae bisa dipindah ke Anna.", "Pact of Neonlight Leap ×5 with Hyvatia, 4-3-3-1-1. The Outro Skill raises the next character's ATK by 15%, plus up to 15% more based on Tune Break Boost, for 15 seconds. You can move Lynae's set over to Anna."],
         ["Reel of Spliced Memories ×5 dengan Voidwing Moth sebagai Echo utama. Echo ini COST 3, jadi susunannya 3-4-3-1-1 dan Echo COST 4 dipasang di slot lain. Memberi Shifting menambah Tune Break Boost seluruh tim 20 poin selama 30 detik.", "Reel of Spliced Memories ×5 with Voidwing Moth as the main Echo. It is a COST 3 Echo, so the layout is 3-4-3-1-1 and your COST 4 Echo goes in another slot. Inflicting Shifting gives the whole team 20 points of Tune Break Boost for 30 seconds."],
@@ -121,6 +123,7 @@ const isi = {
       ],
     }),
     b("Tim terbaik dengan Aemeath", "Best team with Aemeath", "Aemeath, Anna, dan Mornye, dengan Aemeath dan Anna di mode Tune Rupture. Masing-masing punya banner sendiri, dan ketiganya berjalan sampai 14 Januari.", "Aemeath, Anna and Mornye, with Aemeath and Anna in Tune Rupture mode. Each has her own banner, and all three run until 14 January.", {
+      pajang: ["Aemeath", "Anna", "Mornye"],
       langkah: [
         ["Mulai dengan Aemeath: satu rangkaian Basic Attack penuh, lalu ganti ke Mornye.", "Start with Aemeath: one full Basic Attack chain, then swap to Mornye."],
         ["Mornye menyiapkan area dan buff timnya sampai Concerto Energy penuh. Rotasi lengkapnya ada di halaman Mornye.", "Mornye sets up her field and team buffs until her Concerto Energy is full. Her full rotation is on the Mornye page."],
@@ -133,6 +136,7 @@ const isi = {
       ],
     }),
     b("Tim dengan Suoming atau Camellya", "Teams with Suoming or Camellya", "Pasang Anna di mode Tune Concord. Healer-nya bebas: Mornye, Shorekeeper, atau Suisui.", "Set Anna to Tune Concord. The healer is up to you: Mornye, Shorekeeper or Suisui.", {
+      pajang: ["Suoming", "Camellya", "Anna", "Mornye", "Shorekeeper", "Suisui"],
       butir: [
         ["Urutannya sama: healer dulu, lalu Anna, lalu DPS utama.", "The order stays the same: healer first, then Anna, then the main DPS."],
         ["Selesaikan giliran Suoming dalam 14 detik. Sesudah itu buff Anna mulai habis.", "Finish Suoming's turn within 14 seconds. After that Anna's buffs start to run out."],
@@ -141,6 +145,7 @@ const isi = {
       ],
     }),
     b("Tim murah untuk akun baru", "Cheap teams for new accounts", "Anna tetap berguna dengan anggota 4★ dan Resonator standar. DMG-nya memang lebih kecil, tapi cukup untuk menamatkan cerita dan mengumpulkan bahan.", "Anna still works with 4★ units and standard Resonators. The DMG is lower, but fine for the story and for farming.", {
+      ikon: "awal",
       butir: [
         ["Anna, Sanhua, dan Verina: Anna jadi penyerang utamanya. Tim ini ada di panduan Haruyuki Noheka.", "Anna, Sanhua and Verina: Anna is the main attacker here. The team comes from Haruyuki Noheka's guide."],
         ["Verina, Anna, dan Aemeath: Verina cukup untuk menggantikan Mornye. Beberapa pemain menyebutnya aman.", "Verina, Anna and Aemeath: Verina is enough in place of Mornye. Several players call this fine."],
@@ -148,6 +153,7 @@ const isi = {
       ],
     }),
     b("Karakter yang kurang cocok", "Characters who do not fit well", "Mereka tetap bisa satu tim, tapi sebagian besar buff Anna tidak terpakai.", "You can still put them on one team, but most of Anna's buffs go unused.", {
+      ikon: [["Qingxiao", "Denia", "Luuk Herssen"], ["Aemeath"], ["Hiyuki"], ["Galbrena"]],
       butir: [
         ["Qingxiao, Denia, dan Luuk Herssen memakai Tune Strain, sedangkan Anna hanya punya Tune Concord dan Tune Rupture.", "Qingxiao, Denia and Luuk Herssen use Tune Strain, while Anna only has Tune Concord and Tune Rupture."],
         ["Aemeath di mode Fusion Burst. Ubah dulu ke Tune Rupture.", "Aemeath in Fusion Burst mode. Switch her to Tune Rupture first."],
@@ -156,6 +162,7 @@ const isi = {
       ],
     }),
     b("Perbandingan DMG tim", "Team DMG comparison", "Hitungan Alex & Noela Gaming per rotasi 25 sampai 30 detik, tanpa Resonance Chain dan dengan senjata khas masing-masing. Ini kalkulasi seorang pembuat panduan, jadi pakai untuk membandingkan, bukan sebagai angka pasti.", "Alex & Noela Gaming's figures per 25 to 30 second rotation, with no Resonance Chain and signature weapons. This is one author's calculation, so use it to compare teams rather than as exact numbers.", {
+      ikon: "awal",
       butir: [
         ["Suoming, Anna, Mornye: 2,34 juta.", "Suoming, Anna, Mornye: 2.34 million."],
         ["Aemeath, Anna, Lupa: 2,32 juta.", "Aemeath, Anna, Lupa: 2.32 million."],
@@ -172,6 +179,7 @@ const isi = {
       ],
     }),
     b("Bahan level dan skill", "Ascension and skill materials", "Jumlah ini untuk level 1 sampai 90 dan semua skill sampai 10.", "These totals cover level 1 to 90 and every skill to 10.", {
+      ikon: "teks",
       butir: [
         ["Level: Cagebreaker's Slough ×46 dan Blood and Marrow ×60.", "Levels: Cagebreaker's Slough ×46 and Blood and Marrow ×60."],
         ["Skill: To Tomorrow ×26, dari bos mingguan.", "Skills: To Tomorrow ×26, from the weekly boss."],
@@ -181,6 +189,7 @@ const isi = {
       ],
     }),
     b("Tempat mencari bahannya", "Where to farm the materials", "Hampir semuanya ada di Sierra Buffalo, dan Old Eden terbuka lewat Chapter V. Chapter V butuh Chapter IV Act V selesai. Belum sampai sana? Pakai jalur cepat Pioneer Experience begitu syaratnya terpenuhi.", "Almost everything is in Sierra Buffalo, and Old Eden opens through Chapter V. Chapter V needs Chapter IV Act V finished. Not there yet? Use the Pioneer Experience fast track once you meet its requirements.", {
+      ikon: "teks",
       butir: [
         ["Cagebreaker's Slough: bos Ceto di Archspring Depths.", "Cagebreaker's Slough: the boss Ceto in Archspring Depths."],
         ["Blood and Marrow: gua Old Eden dan Archspring Waterpath. Bar di Buffalo Rock juga menjual 15 per minggu seharga 45.000 Shell Credit sesudah Prologue Chapter V.", "Blood and Marrow: the caves of Old Eden and the Archspring Waterpath. The bar in Buffalo Rock also sells 15 per week for 45,000 Shell Credits after the Chapter V Prologue."],
@@ -198,8 +207,8 @@ const isi = {
         ["DPS utama berganti di tengah buff. Outro Skill dan Bloodbathed langsung hilang begitu dia keluar arena.", "The main DPS swaps out mid-buff. The Outro Skill effect and Bloodbathed end the moment they leave the field."],
       ],
     }),
-    b("Anna atau Lynae untuk Aemeath?", "Anna or Lynae for Aemeath?", "Keduanya dekat. Pembuat kartu rotasi menulis Anna sedikit lebih baik saat ini, sementara kebanyakan pemain bilang tidak perlu mengganti Lynae yang sudah jadi. Lynae lebih cepat mengisi Off-Tune, jadi Anna lebih jarang mendapat dua Tune Rupture dalam satu rotasi. Punya keduanya? Pakai Anna dengan Aemeath dulu, lalu kembalikan Lynae ke Aemeath kalau Anna kamu butuhkan di tim Tune Concord.", "They are close. The author of the rotation cards rates Anna slightly higher right now, while most players say a finished Lynae does not need replacing. Lynae builds Off-Tune faster, so Anna gets two Tune Ruptures in one rotation less often. Own both? Use Anna with Aemeath for now, and give Lynae back to Aemeath once you need Anna in a Tune Concord team."),
-    b("Anna atau Lucielle dulu?", "Anna or Lucielle first?", "Kalau cuma bisa satu, pemain di Discord resminya lebih sering menyarankan Anna. Lucielle baru rilis 14 Januari, jadi belum ada yang bisa mencobanya. Tim Anna sekarang sudah lengkap dengan Mornye, Shorekeeper, atau Verina. Lucielle paling menarik untuk rencana tim Tune Concord, dan peran resminya juga mencakup Tune Rupture.", "If you can only get one, players on the official Discord suggest Anna more often. Lucielle arrives on 14 January, so nobody can test her yet. Anna's teams already work with Mornye, Shorekeeper or Verina. Lucielle is most interesting for a Tune Concord plan, and her official roles also include Tune Rupture."),
+    b("Anna atau Lynae untuk Aemeath?", "Anna or Lynae for Aemeath?", "Keduanya dekat. Pembuat kartu rotasi menulis Anna sedikit lebih baik saat ini, sementara kebanyakan pemain bilang tidak perlu mengganti Lynae yang sudah jadi. Lynae lebih cepat mengisi Off-Tune, jadi Anna lebih jarang mendapat dua Tune Rupture dalam satu rotasi. Punya keduanya? Pakai Anna dengan Aemeath dulu, lalu kembalikan Lynae ke Aemeath kalau Anna kamu butuhkan di tim Tune Concord.", "They are close. The author of the rotation cards rates Anna slightly higher right now, while most players say a finished Lynae does not need replacing. Lynae builds Off-Tune faster, so Anna gets two Tune Ruptures in one rotation less often. Own both? Use Anna with Aemeath for now, and give Lynae back to Aemeath once you need Anna in a Tune Concord team.", { pajang: ["Anna", "Lynae"] }),
+    b("Anna atau Lucielle dulu?", "Anna or Lucielle first?", "Kalau cuma bisa satu, pemain di Discord resminya lebih sering menyarankan Anna. Lucielle baru rilis 14 Januari, jadi belum ada yang bisa mencobanya. Tim Anna sekarang sudah lengkap dengan Mornye, Shorekeeper, atau Verina. Lucielle paling menarik untuk rencana tim Tune Concord, dan peran resminya juga mencakup Tune Rupture.", "If you can only get one, players on the official Discord suggest Anna more often. Lucielle arrives on 14 January, so nobody can test her yet. Anna's teams already work with Mornye, Shorekeeper or Verina. Lucielle is most interesting for a Tune Concord plan, and her official roles also include Tune Rupture.", { pajang: ["Anna", "Lucielle"] }),
     b("Bisa jadi DPS utama?", "Can she be the main DPS?", "Bisa untuk cerita, tapi tidak dirancang untuk itu. Beberapa pemain baru menganggapnya mungkin dengan tiga atau enam Resonance Chain. Kalau kamu baru mulai dan hanya punya Anna, mainkan saja bersama Sanhua dan Verina sampai DPS utamamu datang.", "Fine for the story, but she is not designed for it. Some players only consider it with three or six Resonance Chain nodes. If you are new and Anna is all you have, play her with Sanhua and Verina until a main DPS arrives."),
   ],
 };

@@ -1,6 +1,6 @@
 // Wuthering Waves: halaman topik Qingxiao (/panduan/qingxiao/). Skill dari situs resmi (5357) dan wiki komunitas (wutheringwaves.fandom.com, Qingxiao/Combat); rerun dari pratinjau versi 4.0.
 // Build, rotasi, dan tim dari panduan pemain di Discord resmi, Agustus sampai Oktober 2026 (belum ada panduan Qingxiao versi 4.0); angka tim dari obrolan #gameplay-help ditandai pendapat pemain.
-import { b, halaman, n, v } from "./wuwa-topik-alat.mjs";
+import { b, halaman, n, senjata, v } from "./wuwa-topik-alat.mjs";
 
 const isi = {
   judul: n("Qingxiao di Wuthering Waves", "Qingxiao in Wuthering Waves"),
@@ -18,6 +18,7 @@ const isi = {
       ],
     }),
     b("Qingxiao atau Lucielle?", "Qingxiao or Lucielle?", "Banner keduanya mulai bersamaan, tapi tugasnya berbeda. Per 31 Desember, angka skill Lucielle belum diumumkan.", "Their banners start together, but they do different jobs. As of 31 December, Lucielle's skill numbers are not out yet.", {
+      pajang: ["Qingxiao", "Lucielle"],
       butir: [
         ["Butuh DPS utama dan sudah punya teman Tune Strain: Qingxiao.", "You need a main DPS and have the Tune Strain partners: Qingxiao."],
         ["Butuh healer sekaligus support untuk tim Tune Rupture atau Tune Concord: Lucielle. Itu peran resminya.", "You need a healer and support for a Tune Rupture or Tune Concord team: Lucielle. Those are her official roles."],
@@ -74,6 +75,7 @@ const isi = {
       foto: [v("qingxiao-liberation", "Billows Beneath Heaven, Resonance Liberation Qingxiao", "Billows Beneath Heaven, Qingxiao's Resonance Liberation")],
     }),
     b("Rotasi cepat dengan tim lengkap", "The fast rotation with a full team", "Dari kumpulan rotasi rolang, versi 3.6. Bagian Qingxiao sama saja dengan Denia maupun Lynae.", "From rolang's rotation collection, version 3.6. Qingxiao's part is the same with Denia or Lynae.", {
+      pajang: ["Mornye", "Denia", "Lynae", "Qingxiao"],
       langkah: [
         ["Mornye membuka areanya, lalu ganti ke Denia atau Lynae.", "Mornye sets up her field, then swap to Denia or Lynae."],
         ["Denia memasang Erosion Field dan memicu Outro Skill.", "Denia places her Erosion Field and triggers her Outro Skill."],
@@ -93,6 +95,7 @@ const isi = {
       ],
     }),
     b("Tim terbaik", "Best teams", "Mornye hampir selalu ada di dalamnya. Slot satunya untuk Denia, dan Lynae kalau Denia belum ada.", "Mornye is in nearly all of them. The other slot goes to Denia, or to Lynae if you do not have Denia.", {
+      ikon: "awal",
       butir: [
         ["Qingxiao, Denia, Mornye: tim terkuatnya di semua panduan pemain, dan paling enak melawan banyak musuh.", "Qingxiao, Denia, Mornye: her strongest team in every player guide, and the best one against groups."],
         ["Qingxiao, Lynae, Mornye: untuk yang belum punya Denia, atau yang Denia-nya dipakai Aemeath.", "Qingxiao, Lynae, Mornye: if you lack Denia, or if Aemeath is using her."],
@@ -107,6 +110,7 @@ const isi = {
       ],
     }),
     b("Apa yang dibawa tiap teman", "What each partner brings", "Tiga teman utamanya mengisi lubang yang berbeda.", "Her three main partners fill different gaps.", {
+      ikon: "awal",
       butir: [
         ["Denia: menarik musuh, menjaga Interfered saat dia di luar lapangan, dan Outro Skill sampai 40% All DMG Amplification.", "Denia: pulls enemies, keeps Interfered going from off the field, and her Outro Skill gives up to 40% All DMG Amplification."],
         ["Mornye: Tune Break lebih sering, penyembuhan, dan DMG lebih besar ke musuh yang terkena Interfered.", "Mornye: more frequent Tune Breaks, healing, and more DMG against targets with Interfered."],
@@ -114,6 +118,7 @@ const isi = {
       ],
     }),
     b("Tim murah untuk sementara", "Budget teams for now", "Bisa dipakai untuk story dan konten ringan. Tanpa teman Tune Strain, sebagian besar bonusnya tidak jalan.", "Fine for story and light content. Without Tune Strain partners, most of her bonuses never kick in.", {
+      ikon: "awal",
       butir: [
         ["Qingxiao, Sanhua, Verina.", "Qingxiao, Sanhua, Verina."],
         ["Qingxiao, Mortefi, Verina.", "Qingxiao, Mortefi, Verina."],
@@ -121,6 +126,7 @@ const isi = {
       ],
     }),
     b("Senjata terbaik dan pilihan gratis", "Best weapons and free options", "Qingxiao tetap bisa dipakai tanpa senjata khasnya. Teman setim didahulukan, baru senjata.", "Qingxiao works without her signature weapon. Get her partners first, then the weapon.", {
+      ikon: "awal", foto: [senjata("Glint of Clouds", "Glint of Clouds, senjata khas Qingxiao. Gambar dari pengumuman banner resminya.", "Glint of Clouds, Qingxiao's signature weapon. Artwork from its official banner notice.")],
       butir: [
         ["Glint of Clouds (5★): senjata khasnya, dengan Crit. Rate, ATK, Aero DMG, dan menembus DEF. Sekitar 19% sampai 25% di atas Emerald of Genesis menurut panduan pemain.", "Glint of Clouds (5★): her signature, with Crit. Rate, ATK, Aero DMG and DEF ignore. Player guides put it about 19% to 25% ahead of Emerald of Genesis."],
         ["Emerald of Genesis (5★ standar): pilihan gratis terbaik. Crit. Rate, ATK, dan Energy Regen yang dia butuhkan.", "Emerald of Genesis (standard 5★): the best free pick. Crit. Rate, ATK and the Energy Regen she needs."],
@@ -129,6 +135,7 @@ const isi = {
       ],
     }),
     b("Echo terbaik", "Best Echoes", "Satu set untuk semua tim, dan Qingxiao mengaktifkannya sendiri.", "One set for every team, and Qingxiao activates it by herself.", {
+      pajang: ["Heart of Evil's Purge", "Calamity Effigy"], ikon: "teks",
       butir: [
         ["Heart of Evil's Purge ×5: memberi Shifting menaikkan Crit. DMG 20% dan Aero DMG 30% selama 15 detik.", "Heart of Evil's Purge ×5: inflicting Shifting raises Crit. DMG by 20% and Aero DMG by 30% for 15 seconds."],
         ["Echo utama: Calamity Effigy, bos di Xuanfang Hold.", "Main Echo: Calamity Effigy, a boss in Xuanfang Hold."],
@@ -176,6 +183,7 @@ const isi = {
       ],
     }),
     b("Bahan level dan skill", "Ascension and skill materials", "Untuk level 1 sampai 90 dan semua skill sampai 10.", "For level 1 to 90 and every skill to 10.", {
+      ikon: "teks",
       butir: [
         ["Level: Forged Empyrean's Sigh ×46 dan Blade Blossom ×60.", "Levels: Forged Empyrean's Sigh ×46 and Blade Blossom ×60."],
         ["Skill: We Who Question ×26, dari bos mingguan. Sama dengan Denia.", "Skills: We Who Question ×26, from a weekly boss. The same as Denia."],
@@ -185,6 +193,7 @@ const isi = {
       ],
     }),
     b("Tempat mencari bahannya", "Where to farm the materials", "Hampir semuanya ada di Mengzhou, jadi buka wilayah itu dulu.", "Nearly all of it is in Mengzhou, so open that region first.", {
+      ikon: "teks",
       butir: [
         ["Forged Empyrean's Sigh: bos Calamity Effigy di Xuanfang Hold. Echo utamanya juga dari sini.", "Forged Empyrean's Sigh: the boss Calamity Effigy in Xuanfang Hold, which also drops her main Echo."],
         ["We Who Question: bos mingguan Seed of Illusory Origin di Dimmr Deep.", "We Who Question: the weekly boss Seed of Illusory Origin in Dimmr Deep."],

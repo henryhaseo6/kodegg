@@ -1,7 +1,12 @@
 // Alat bantu halaman topik Wuthering Waves (/panduan/<slug>/): teks dua bahasa, baris, gambar, animasi skill, dan kepala halamannya.
 // Gambar kepala, kartu, dan animasinya karya Kuro Games, dari pengumuman karakter di situs resminya (wutheringwaves.kurogames.com). Animasinya dipotong dari GIF
 // skill resmi ke bagian yang bergerak, lalu diubah ke MP4 tanpa suara (libx264, lebar 506-560 px). Lucy dan Rebecca (kolaborasi) tidak digambar.
-const G = "/assets/catatan/wuwa-topik";
+// Gambar senjata khas (senjata-*.webp): dari pengumuman banner senjatanya (6027, 5830, 5332, 5318), dipotong tanpa logo dan tulisan.
+// Ikon di daftar, di dalam teks, dan di deretan gambar: namanya dicocokkan dengan wuwa-ikon.mjs dan daftar Resonator, jadi teksnya tidak ditulis dua kali.
+import { GAMBAR, KELUARGA, NAMA, SENJATA, potret, slug } from "./wuwa-ikon.mjs";
+import { KOLAB } from "./wuwa-karakter.mjs";
+
+const G = "/assets/catatan/wuwa-topik", I = "/assets/catatan/wuwa-ikon";
 /** Animasi skill: [lebar, tinggi]. Tiap nama punya <nama>.mp4 dan <nama>.webp (gambar awalnya). */
 const KLIP = {
   "anna-pyre": [560, 304], "anna-eclipse": [560, 304], "anna-thorncage": [560, 304], "anna-crescent": [560, 304],
@@ -17,14 +22,43 @@ export const n = (id, en) => ({ id, en });
 export const v = (nama, id, en) => ({ src: `${G}/${nama}.webp`, video: `${G}/${nama}.mp4`, lebar: KLIP[nama][0], tinggi: KLIP[nama][1], id, en, penuh: KLIP[nama][0] });
 /** Key art satu versi, gambar yang sama dengan halaman Update. */
 export const seni = (berkas, id, en) => ({ src: `/assets/catatan/wuwa/${berkas}.webp`, lebar: 768, tinggi: 432, id, en, penuh: 480 });
+/** Senjata khas, dari gambar banner resminya: [nama, tinggi gambar]. */
+export const SENJATA_BESAR = { "Nightmare's Desire": 464, "Everbright Polestar": 400, "Starfield Calibrator": 400, Frostburn: 400, "Forged Dwarf Star": 450, "Glint of Clouds": 400 };
+export const senjata = (nama, id, en) => ({ src: `${G}/senjata-${slug(nama.replace("'", ""))}.webp`, lebar: 640, tinggi: SENJATA_BESAR[nama], id, en, penuh: 440 });
+
+const gambar = (nama) => (GAMBAR.includes(nama) ? { src: `${I}/${slug(nama)}.webp`, nama } : NAMA.includes(nama) && potret(nama) ? { src: potret(nama), nama, potret: true } : null);
+// Akhiran "s" boleh menempel ("Shell Credits"), sama dengan di TeksIkon.astro.
+const pola = (x) => new RegExp(`(?<![\\p{L}\\p{N}])(?:${[...x].sort((a, b) => b.length - a.length).map((y) => y.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join("|")})(?!(?!s(?![\\p{L}\\p{N}]))[\\p{L}\\p{N}])`, "gu");
+const SEMUA = pola([...GAMBAR, ...NAMA]);
+/** Ikon nama yang disebut di awal satu butir, sebelum titik dua atau akhir kalimat pertamanya. Butir yang menyebut Resonator kolaborasi tidak diberi ikon. */
+const diAwal = (en) => {
+  const nama = [...en.matchAll(SEMUA)].filter((m) => !/: |\. | \(/.test(en.slice(0, m.index))).map((m) => m[0]);
+  return nama.some((x) => KOLAB.includes(x)) ? [] : [...new Set(nama)].map(gambar).filter(Boolean);
+};
+/** { nama: gambar } untuk ikon di dalam teks. Tanpa `karakter`: cuma bahan, Echo, dan Sonata ("Tacet Discords" bukan senjata Discord). Tingkat bahan ("LF", "Broken Wing") mengikuti keluarga yang disebut di teks yang sama. */
+export const ikonTeks = (en, karakter = false) => {
+  const p = Object.fromEntries([...en.matchAll(SEMUA)].map((m) => gambar(m[0])).filter((x) => x && (karakter || (!x.potret && !SENJATA.includes(x.nama)))).map((x) => [x.nama, x]));
+  for (const [k, tingkat, penuh] of KELUARGA) if (en.includes(k)) for (const t of tingkat) if (GAMBAR.includes(penuh(t)) && en.includes(`${t} ×`)) p[t] = { ...gambar(penuh(t)), nama: penuh(t) };
+  return p;
+};
 const dua = (x) => ({ id: x.map((y) => y[0]), en: x.map((y) => y[1]) });
-/** Satu baris: judul, isi, lalu butir atau langkah berpasangan [Indonesia, Inggris], dan foto. Urutan butir dan langkah mengikuti penulisannya. */
-export const b = (namaId, namaEn, id, en, { foto, ...isi } = {}) => ({
-  nama: namaId === namaEn ? namaId : n(namaId, namaEn), id, en,
-  ...Object.fromEntries(Object.entries(isi).map(([k, x]) => [k, dua(x)])), ...(foto ? { foto } : {}),
-});
+/**
+ * Satu baris: judul, isi, lalu butir atau langkah berpasangan [Indonesia, Inggris], dan foto. Urutan butir dan langkah mengikuti penulisannya.
+ * `pajang` = nama yang dideretkan bergambar di atas isinya. `ikon` = ikon butirnya: "awal" (nama di awal tiap butir), "teks" (di dalam kalimatnya),
+ * atau daftar nama per butir ([] = tanpa ikon).
+ */
+export const b = (namaId, namaEn, id, en, { foto, pajang, ikon, ...isi } = {}) => {
+  const en1 = isi.butir?.map((x) => x[1]) ?? [];
+  const perButir = ikon === "awal" ? en1.map(diAwal) : Array.isArray(ikon) ? ikon.map((x) => x.map((y) => gambar(y) ?? salah(y))) : null;
+  return {
+    nama: namaId === namaEn ? namaId : n(namaId, namaEn), id, en,
+    ...Object.fromEntries(Object.entries(isi).map(([k, x]) => [k, dua(x)])), ...(foto ? { foto } : {}),
+    ...(pajang ? { pajang: pajang.map((x) => gambar(x) ?? salah(x)) } : {}), ...(perButir ? { ikonButir: perButir } : {}), ...(ikon === "teks" ? { ikonTeks: en1.map((x) => ikonTeks(x)) } : {}),
+  };
+};
+const salah = (x) => { throw new Error(`wuwa-topik: tak ada gambar untuk ${x}`); };
 export const halaman = (slug, nama, bagian, kelas) => ({
   ...bagian,
   soal: "kelas",
-  kelas: { slug, nama, gambar: `${G}/kartu-${slug}.webp`, ...kelas, utama: { src: `${G}/atas-${slug}.webp`, lebar: 768, tinggi: 432, ...kelas.utama } },
+  kelas: { slug, nama, gambar: `${G}/kartu-${slug}.webp`, ...kelas, ikonFakta: kelas.fakta.map(([, x]) => ikonTeks(x.en, true)), utama: { src: `${G}/atas-${slug}.webp`, lebar: 768, tinggi: 432, ...kelas.utama } },
 });

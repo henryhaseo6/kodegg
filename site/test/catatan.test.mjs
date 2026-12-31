@@ -1041,7 +1041,7 @@ test("Sword x Staff: dua belas halaman topik, tautannya ada, gambarnya pas, angk
 
 test("Wuthering Waves: halaman topik, gambar dan animasinya pas, angkanya sama di dua bahasa", async () => {
   const c = catatanGame("wuwa"), topik = c.angka.filter((a) => a.soal === "kelas"), slug = topik.map((a) => a.kelas.slug);
-  const { animasi } = await import("../src/catatan/wuwa-topik-alat.mjs"), sharp = (await import("sharp")).default;
+  const { SENJATA_BESAR, animasi, senjata } = await import("../src/catatan/wuwa-topik-alat.mjs"), sharp = (await import("sharp")).default;
   assert.deepEqual(slug, ["anna", "mornye", "aemeath", "denia", "qingxiao", "hiyuki", "versions", "beginner"]);
   for (const a of topik) assert.ok(a.baris.length >= 10, a.kelas.slug);
   const baris = topik.flatMap((a) => a.baris), foto = baris.flatMap((b) => b.foto ?? []), video = foto.filter((f) => f.video);
@@ -1058,7 +1058,28 @@ test("Wuthering Waves: halaman topik, gambar dan animasinya pas, angkanya sama d
   for (const f of video) { const isi = readFileSync(berkas(f.video)); assert.equal(isi.toString("latin1", 4, 8), "ftyp", f.video); assert.ok(isi.length < 400 * 1024, f.video); assert.ok(isi.indexOf("moov") < isi.indexOf("mdat"), f.video); assert.equal(f.src, f.video.replace(".mp4", ".webp")); }
   // Resonator kolaborasi tidak digambar.
   assert.ok(!foto.some((f) => /Lucy|Rebecca/.test(f.en)));
-  assert.deepEqual(readdirSync(berkas("/assets/catatan/wuwa-topik/")).sort(), [...animasi.flatMap((x) => [`${x}.mp4`, `${x}.webp`]), ...slug.flatMap((x) => [`atas-${x}.webp`, `kartu-${x}.webp`])].sort(), "tak ada gambar yatim");
+  assert.deepEqual(readdirSync(berkas("/assets/catatan/wuwa-topik/")).sort(), [...animasi.flatMap((x) => [`${x}.mp4`, `${x}.webp`]), ...Object.keys(SENJATA_BESAR).map((x) => senjata(x, "", "").src.split("/").at(-1)), ...slug.flatMap((x) => [`atas-${x}.webp`, `kartu-${x}.webp`])].sort(), "tak ada gambar yatim");
+  assert.equal(new Set(foto.filter((f) => f.src.includes("/senjata-")).map((f) => f.src)).size, Object.keys(SENJATA_BESAR).length);
+});
+
+test("Wuthering Waves: ikon halaman topik ada berkasnya, dipakai semua, jumlahnya pas dengan butirnya, dan tidak memajang karakter kolaborasi", async () => {
+  const { GAMBAR, TANPA, slug } = await import("../src/catatan/wuwa-ikon.mjs"), { ikonTeks } = await import("../src/catatan/wuwa-topik-alat.mjs"), sharp = (await import("sharp")).default, { readdirSync } = await import("node:fs");
+  const topik = catatanGame("wuwa").angka.filter((a) => a.soal === "kelas"), baris = topik.flatMap((a) => a.baris), D = new URL("../public/assets/catatan/", import.meta.url);
+  const semua = [...baris.flatMap((b) => [...(b.pajang ?? []), ...(b.ikonButir ?? []).flat(), ...(b.ikonTeks ?? []).flatMap(Object.values)]), ...topik.flatMap((a) => a.kelas.ikonFakta.flatMap(Object.values))];
+  for (const b of baris) for (const l of [b.ikonButir, b.ikonTeks]) if (l) assert.equal(l.length, b.butir.en.length, b.nama.en ?? b.nama);
+  // Ikon di dalam teks harus ketemu namanya di kedua bahasa.
+  for (const b of baris) b.ikonTeks?.forEach((p, i) => { for (const k of Object.keys(p)) for (const l of ["id", "en"]) assert.ok(b.butir[l][i].includes(k), `${k}: ${b.butir[l][i]}`); });
+  assert.ok(!semua.some((x) => /Lucy|Rebecca/.test(x.nama) || /lucy|rebecca/.test(x.src)));
+  const berkas = readdirSync(new URL("wuwa-ikon/", D)).sort();
+  assert.deepEqual(berkas, GAMBAR.map((x) => `${slug(x)}.webp`).sort(), "semua ikon ada berkasnya");
+  assert.deepEqual([...new Set(semua.filter((x) => !x.potret).map((x) => x.src.split("/").at(-1)))].sort(), berkas, "tak ada ikon yatim");
+  for (const x of TANPA) assert.ok(!GAMBAR.includes(x), x);
+  for (const x of berkas) { const m = await sharp(new URL(`wuwa-ikon/${x}`, D).pathname).metadata(); assert.deepEqual([m.width, m.height], [96, 96], x); }
+  const potret = new Set(readdirSync(new URL("wuwa-karakter/", D)));
+  for (const x of semua.filter((y) => y.potret)) assert.ok(potret.has(x.src.split("/").at(-1)), x.nama);
+  // "Tacet Discords" bukan senjata Discord, dan tingkat bahan mengikuti keluarga yang disebut.
+  assert.deepEqual(Object.keys(ikonTeks("Mech Core: Tacet Discords, LF ×29 and FF ×61. About 3 Shell Credits.")), ["Shell Credit", "LF", "FF"]);
+  assert.equal(ikonTeks("Exoswarm Core: LF ×29").LF.nama, "LF Exoswarm Core");
 });
 
 test("Epic Seven: delapan halaman topik, tautannya ada, gambarnya pas, angkanya sama di dua bahasa", async () => {

@@ -1,6 +1,6 @@
 // Wuthering Waves: halaman topik Mornye (/panduan/mornye/). Angka skill dari wiki komunitas (wutheringwaves.fandom.com, Mornye/Combat) dan gambar resmi 3.0; efek set
 // Echo dari catatan update resmi (3920). Build, rotasi, dan tim dari panduan pemain di Discord resmi, Jan sampai Des 2026. Substat yang dibutuhkan untuk 260% Energy Regen hitungan kami.
-import { b, halaman, n, v } from "./wuwa-topik-alat.mjs";
+import { b, halaman, n, senjata, v } from "./wuwa-topik-alat.mjs";
 
 const isi = {
   judul: n("Mornye di Wuthering Waves", "Mornye in Wuthering Waves"),
@@ -88,6 +88,7 @@ const isi = {
       foto: [v("mornye-skill", "Resolution, Resonance Skill di darat: menyembuhkan sambil bersiap menangkis", "Resolution, her ground Resonance Skill: heals and gets ready to parry")],
     }),
     b("Senjata: Discord sudah cukup", "Weapons: Discord is enough", "Cari Energy Regen, bukan ATK. Discord adalah senjata 4★ dan sedang naik peluangnya di banner senjata paruh pertama 4.0.", "Look for Energy Regen, not ATK. Discord is a 4★ weapon and has a boosted rate on the weapon banners in the first half of 4.0.", {
+      ikon: [["Starfield Calibrator"], ["Discord"], ["Broadblade#41", "Broadblade of Voyager"], ["Radiance Cleaver", "Dauntless Evernight"]], foto: [senjata("Starfield Calibrator", "Starfield Calibrator, senjata khas Mornye. Gambar dari pengumuman banner resminya.", "Starfield Calibrator, Mornye's signature weapon. Artwork from its official banner notice.")],
       butir: [
         ["Starfield Calibrator (5★): Energy Regen 77%, DEF, dan Crit. DMG tim 20% setiap kali dia menyembuhkan. Hitungan dua pembuat panduan: 4% sampai 7% lebih baik dari Discord.", "Starfield Calibrator (5★): 77% Energy Regen, DEF, and 20% team Crit. DMG whenever she heals. Two guide authors put it 4% to 7% ahead of Discord."],
         ["Discord (4★): Energy Regen 51,8%, dan Resonance Skill mengisi Concerto Energy. Cukup bahkan tanpa duplikat.", "Discord (4★): 51.8% Energy Regen, and Resonance Skill restores Concerto Energy. Good enough even without duplicates."],
@@ -96,6 +97,7 @@ const isi = {
       ],
     }),
     b("Echo dan Sonata", "Echoes and Sonata", "Halo of Starry Radiance ×5 dengan Echo utama Reactor Husk, susunan 4-3-3-1-1. Set ini dibuat untuk healer seperti dia.", "Halo of Starry Radiance ×5 with Reactor Husk as the main Echo, 4-3-3-1-1. The set is made for healers like her.", {
+      pajang: ["Halo of Starry Radiance", "Reactor Husk"], ikon: "teks",
       butir: [
         ["Setiap menyembuhkan, ATK seluruh tim naik sampai 25% selama 4 detik. Areanya menyembuhkan tiap 3 detik, jadi buff-nya terus menyala.", "Each heal raises the whole team's ATK by up to 25% for 4 seconds. Her field heals every 3 seconds, so the buff stays on."],
         ["Besarnya mengikuti Off-Tune Buildup Rate, dan area Mornye sendiri sudah menambah 50%. Itu lebih dari cukup untuk batas maksimalnya.", "It scales with Off-Tune Buildup Rate, and Mornye's own field already adds 50%. That is more than enough to reach the cap."],
@@ -121,6 +123,7 @@ const isi = {
       ],
     }),
     b("Tim terbaiknya", "Her best teams", "Tiga tim ini memakai semua buff Mornye. DPS dan sub-DPS-nya harus di mode Tune Rupture atau Tune Strain yang sama.", "These three teams use all of Mornye's buffs. The DPS and sub-DPS must share the same mode, Tune Rupture or Tune Strain.", {
+      ikon: "awal",
       butir: [
         ["Aemeath, Anna atau Lynae, dan Mornye: Tune Rupture. Tim yang paling sering disebut pemain di 4.0.", "Aemeath, Anna or Lynae, and Mornye: Tune Rupture. The team players name most in 4.0."],
         ["Qingxiao, Denia, dan Mornye: Tune Strain. Beberapa panduan menyebut Mornye hampir wajib di sini.", "Qingxiao, Denia and Mornye: Tune Strain. Several guides call Mornye close to mandatory here."],
@@ -128,6 +131,7 @@ const isi = {
       ],
     }),
     b("Tim lain yang masih cocok", "Other teams that still work", "Di sini dia tetap healer yang bagus dengan 25% All DMG Amplification, tapi buff 40%-nya tidak menyala.", "Here she is still a good healer with 25% All DMG Amplification, but the 40% buff stays off.", {
+      ikon: [["Suoming", "Anna", "Mornye"], [], ["Jingran"], ["Aemeath"]],
       butir: [
         ["Suoming, Anna, dan Mornye: Anna di mode Tune Concord.", "Suoming, Anna and Mornye: Anna in Tune Concord mode."],
         ["Lucy, Rebecca, dan Mornye: seorang pemain memperkirakan hanya 5% sampai 10% lebih baik dari Shorekeeper.", "Lucy, Rebecca and Mornye: one player estimates only 5% to 10% better than Shorekeeper."],
@@ -136,6 +140,7 @@ const isi = {
       ],
     }),
     b("Mornye, Shorekeeper, Verina, atau Suisui?", "Mornye, Shorekeeper, Verina or Suisui?", "Semuanya healer yang bagus. Pilih berdasarkan mekanik DPS utamamu.", "They are all good healers. Choose by the mechanic your main DPS uses.", {
+      ikon: [["Mornye"], ["Shorekeeper"], ["Verina"], ["Suisui"]],
       butir: [
         ["Tune Rupture dan Tune Strain: Mornye. Dengan Aemeath dan Lynae, hitungan Kanen (Maret 2026, versi 3.1) menaruhnya sekitar 23% di atas Shorekeeper dan 32% di atas Verina.", "Tune Rupture and Tune Strain: Mornye. With Aemeath and Lynae, Kanen's figures (March 2026, version 3.1) put her about 23% above Shorekeeper and 32% above Verina."],
         ["Tim lain: Shorekeeper cocok di mana saja, dan selisihnya dengan Mornye kecil.", "Other teams: Shorekeeper fits anywhere, and the gap to Mornye is small."],
@@ -144,6 +149,7 @@ const isi = {
       ],
     }),
     b("Mornye atau tunggu Lucielle?", "Mornye or wait for Lucielle?", "Lucielle datang 14 Januari, hari yang sama dengan berakhirnya banner Mornye. Peran resminya healer dengan respons Tune Concord dan Tune Rupture. Angka skill-nya belum terbit per 31 Desember, jadi belum ada yang tahu siapa yang lebih kuat.", "Lucielle arrives on 14 January, the day Mornye's banner ends. Her official roles are healer with Tune Concord and Tune Rupture responses. Her skill numbers were not out as of 31 December, so nobody knows who is stronger yet.", {
+      pajang: ["Mornye", "Lucielle"],
       butir: [
         ["Punya Qingxiao atau Luuk Herssen: ambil Mornye. Peran resmi Lucielle tidak menyebut Tune Strain.", "You have Qingxiao or Luuk Herssen: get Mornye. Lucielle's official roles do not mention Tune Strain."],
         ["Mau tim Tune Concord: tunggu Lucielle.", "You want a Tune Concord team: wait for Lucielle."],
@@ -158,6 +164,7 @@ const isi = {
       ],
     }),
     b("Bahan level dan skill", "Ascension and skill materials", "Untuk level 1 sampai 90 dan semua skill sampai 10. Kalau hemat, Normal Attack dan Intro Skill boleh ditunda.", "For level 1 to 90 and every skill to 10. On a budget, you can put off Normal Attack and Intro Skill.", {
+      ikon: "teks",
       butir: [
         ["Level: Burning Judgment ×46 dan Gemini Spore ×60.", "Levels: Burning Judgment ×46 and Gemini Spore ×60."],
         ["Skill: The Netherworld's Stare ×26, dari bos mingguan.", "Skills: The Netherworld's Stare ×26, from a weekly boss."],
@@ -167,6 +174,7 @@ const isi = {
       ],
     }),
     b("Tempat mencari bahannya", "Where to farm the materials", "Hampir semuanya di Lahai-Roi dan Roya Frostlands, wilayah Chapter III.", "Almost everything is in Lahai-Roi and the Roya Frostlands, the Chapter III regions.", {
+      ikon: "teks",
       butir: [
         ["Burning Judgment: bos Reactor Husk di Fangspire Chasm. Bos ini juga menjatuhkan Echo utamanya, jadi lawan dia dulu.", "Burning Judgment: the boss Reactor Husk in Fangspire Chasm. It also drops her main Echo, so fight it first."],
         ["Gemini Spore: sekitar 50 bisa dipetik di Fangspire Chasm, Etching Plains, dan Stagnant Run. Toko di Startorch Academy menjual 15 per minggu.", "Gemini Spore: about 50 can be picked in Fangspire Chasm, Etching Plains and Stagnant Run. A shop in Startorch Academy sells 15 per week."],

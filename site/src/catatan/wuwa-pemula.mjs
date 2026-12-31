@@ -29,6 +29,7 @@ const isi = {
       ],
     }),
     b("Tim gratis yang cukup untuk cerita", "A free team that carries you through the story", "Rover: Havoc, Sanhua, dan Verina. Ini tim yang paling sering disarankan pemain, dan cukup untuk Main Quest dan eksplorasi.", "Rover: Havoc, Sanhua and Verina. It is the team players suggest most, and it is enough for the Main Quest and exploring.", {
+      pajang: ["Rover", "Sanhua", "Verina"],
       butir: [
         ["Rover: Havoc terbuka dari cerita Chapter I. Sebelum itu, pakai Rover: Spectro.", "Rover: Havoc unlocks in the Chapter I story. Use Rover: Spectro until then."],
         ["Sanhua dulu hadiah hari ke-5 dari event login akun baru, jadi cek New Voyage Login. Verina menyembuhkan dan menaikkan DMG tim. Belum punya? Baizhi didapat gratis saat tutorial Convene.", "Sanhua used to be the day 5 gift of the new account login event, so check New Voyage Login. Verina heals and raises team DMG. Do not have her? The Convene tutorial gives you Baizhi for free."],
@@ -67,6 +68,7 @@ const isi = {
       ],
     }),
     b("Banner sampai 14 Januari: Anna, Mornye, Aemeath", "Banners until 14 January: Anna, Mornye, Aemeath", "Ketiganya bisa menjadi satu tim, tapi akun baru jarang sanggup menarik semuanya. Pilih menurut isi akunmu.", "The three work as one team, but a new account can rarely afford them all. Choose by what you own.", {
+      ikon: [["Aemeath"], ["Anna"], ["Mornye"], []],
       butir: [
         ["Belum punya DPS utama: Aemeath, kalau kamu juga siap mencari temannya. Kalau tidak, simpan dulu.", "No main DPS yet: Aemeath, if you are ready to get her partners as well. If not, save."],
         ["Mau tim Tune Concord nanti: Anna. Banyak pemain menyarankannya untuk akun baru, bersama Lucielle yang datang 14 Januari.", "Want a Tune Concord team later: Anna. Many players suggest her for new accounts, with Lucielle arriving on 14 January."],
@@ -83,6 +85,7 @@ const isi = {
       ],
     }),
     b("Untuk apa Astrite dan tiap Tide?", "What to spend Astrite and each Tide on", "Simpan Astrite untuk karakter limited. Satu Convene butuh Astrite ×160.", "Save Astrite for limited characters. One Convene costs Astrite ×160.", {
+      ikon: [["Radiant Tide"], ["Forging Tide"], ["Lustrous Tide"], ["Waveplate"]],
       butir: [
         ["Radiant Tide: banner karakter limited biasa. Banner kolaborasi Lucy dan Rebecca memakai Dreamcatcher Tide, sampai 1 Februari 2027.", "Radiant Tide: regular limited character banners. The Lucy and Rebecca collab banners use Dreamcatcher Tide instead, until 1 February 2027."],
         ["Forging Tide: banner senjata limited biasa. Banner senjata kolaborasi memakai Shadowforge Tide.", "Forging Tide: regular limited weapon banners. The collab weapon banners use Shadowforge Tide."],
@@ -98,6 +101,7 @@ const isi = {
       ],
     }),
     b("Senjata 5★ gratis: jangan dipilih dulu", "Your free 5★ weapon: do not choose yet", "Simpan pilihannya sampai kamu tahu siapa DPS utamamu. Senjata yang tipenya tidak cocok tidak akan terpakai.", "Keep the choice until you know who your main DPS is. A weapon of the wrong type is no use to you.", {
+      ikon: [["Emerald of Genesis"], ["Cosmic Ripples"], []],
       butir: [
         ["Pedang: Emerald of Genesis, cocok untuk Aemeath dan banyak DPS lain.", "Sword: Emerald of Genesis, which suits Aemeath and many other DPS."],
         ["Rectifier: Cosmic Ripples, cukup untuk Anna.", "Rectifier: Cosmic Ripples, enough for Anna."],
@@ -105,6 +109,7 @@ const isi = {
       ],
     }),
     b("Rutinitas harian, sekitar 10 menit", "A daily routine of about 10 minutes", "Hadiah Activity hangus kalau dilewatkan. Waveplate yang penuh masih tersimpan sebagai Waveplate Crystal, tapi terisi lebih lambat. Sisanya boleh kapan saja.", "Activity rewards are lost if you skip a day. Full Waveplates still build up as Waveplate Crystals, only more slowly. The rest can wait.", {
+      pajang: ["Astrite", "Waveplate"],
       langkah: [
         ["Kumpulkan 100 Activity Points di Guidebook: Astrite ×60 dan banyak Union EXP. Reset tiap jam 4 pagi waktu server.", "Reach 100 Activity Points in the Guidebook: Astrite ×60 and plenty of Union EXP. It resets at 4 in the morning, server time."],
         ["Pakai Waveplate. Terisi 1 tiap 6 menit sampai 240, jadi penuh dalam 24 jam.", "Spend your Waveplates. You gain 1 every 6 minutes up to 240, so they fill in 24 hours."],
@@ -145,6 +150,7 @@ const isi = {
       ],
     }),
     b("Kapan mulai mencari Echo serius?", "When should you farm Echoes seriously?", "Sesudah Union Level 40 dan Data Bank level 21. Sebelum itu, Echo yang kamu rawat akan cepat diganti.", "After Union Level 40 and Data Bank level 21. Before that, you will soon replace any Echo you invest in.", {
+      pajang: ["Premium Sealed Tube", "Premium Tuner"],
       butir: [
         ["Sebelumnya, cukup pakai Echo dengan main stat yang benar dan naikkan levelnya sedikit saja.", "Until then, wear Echoes with the right main stat and raise their level only a little."],
         ["Simpan Sealed Tube dan Tuner. Keduanya cepat habis nanti.", "Save your Sealed Tubes and Tuners. You will run through both quickly later."],
@@ -153,6 +159,7 @@ const isi = {
       ],
     }),
     b("Echo: COST, main stat, dan Sonata", "Echoes: COST, main stats and Sonata", "Satu karakter memakai lima Echo dengan total COST 12. Susunan yang paling umum 4-3-3-1-1.", "Each character wears five Echoes with 12 total COST. The most common setup is 4-3-3-1-1.", {
+      pajang: ["Rejuvenating Glow"],
       butir: [
         ["DPS: Crit. Rate atau Crit. DMG di COST 4, DMG Attribute di COST 3, ATK% di COST 1.", "DPS: Crit. Rate or Crit. DMG on COST 4, Attribute DMG on COST 3, ATK% on COST 1."],
         ["Support: biasanya Energy Regen di COST 3.", "Support: usually Energy Regen on COST 3."],
