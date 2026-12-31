@@ -48,6 +48,150 @@
     }
    ]
   },
+  "mobile:gi": {
+   "nama": "Genshin Impact",
+   "slug": "genshin-impact",
+   "pemain": 0,
+   "jenis": "baru",
+   "sejak": "2026-12-31T17:07:21.148Z",
+   "kode": [
+    {
+     "code": "GENSHIN2026RADIO",
+     "reward": "Primogem ×30 · Hero's Wit ×3 · Mystic Enhancement Ore ×3",
+     "baru": true,
+     "s": "0ff089a638",
+     "putusan": "ok"
+    },
+    {
+     "code": "QDXMSYFHENDJ",
+     "reward": "Primogem ×60 · Adventurer's Experience ×5",
+     "s": "8f0385664d",
+     "putusan": "ok"
+    },
+    {
+     "code": "IVYYO2VAPJW4",
+     "reward": "Primogem ×60 · Adventurer's Experience ×5",
+     "s": "7d28bd61b3",
+     "putusan": "ok"
+    },
+    {
+     "code": "Tsaritsa",
+     "reward": "Primogem ×30 · Mora ×20000 · Hero's Wit ×2",
+     "s": "f45de756bb",
+     "putusan": "ok"
+    },
+    {
+     "code": "HappyNewYear",
+     "reward": "Mora ×20000 · Grace of Everwinter ×1 · Hero's Wit ×3 · Order of the Morning ×1 · Hoarfrost Soup ×1 · Iridescent Aria ×1 · \"Energy-Replenishing Meal\" ×1",
+     "endsAt": "2027-01-09T16:00:00.000Z",
+     "s": "b6570c1c90",
+     "putusan": "ok"
+    },
+    {
+     "code": "IVYY41SS212I",
+     "reward": "Primogem ×60 · Adventurer's Experience ×5",
+     "s": "2e4773231c",
+     "putusan": "ok"
+    },
+    {
+     "code": "QIZSPTZEZGVG",
+     "reward": "Primogem ×60 · Adventurer's Experience ×5",
+     "s": "77c29e13f1",
+     "putusan": "ok"
+    },
+    {
+     "code": "IVYY6F3FI6ZM",
+     "reward": "Primogem ×60 · Adventurer's Experience ×5",
+     "s": "7dbc14b25c",
+     "putusan": "ok"
+    },
+    {
+     "code": "ULBBS93Q1I7R",
+     "reward": "Mora ×10000 · Adventurer's Experience ×10 · Fine Enhancement Ore ×5 · Jueyun Chili Chicken ×5 · Stir-Fried Fish Noodles ×5",
+     "s": "2b7bfae98f",
+     "putusan": "ok"
+    },
+    {
+     "code": "AmongSnezhnaya",
+     "reward": "Mora ×20000 · Hero's Wit ×3 · Rimecurrant Ice Cream ×1 · Mint Jelly ×1",
+     "s": "a4efd8a4d8",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "code": "GENSHIN2026RADIO",
+     "game": "gi",
+     "gameName": "Genshin Impact",
+     "reward": "Primogem ×30 · Hero's Wit ×3 · Mystic Enhancement Ore ×3"
+    }
+   ]
+  },
+  "roblox:volleyballlegends": {
+   "nama": "Volleyball Legends",
+   "slug": "volleyball-legends",
+   "pemain": 348720,
+   "jenis": "baru",
+   "sejak": "2026-12-31T17:07:21.148Z",
+   "kode": [
+    {
+     "code": "NEW_YEAR_SLOT",
+     "reward": null,
+     "baru": true,
+     "s": "ca2d5bb8e3",
+     "putusan": "ok"
+    },
+    {
+     "code": "SPIN_INTO_2027",
+     "reward": null,
+     "baru": true,
+     "s": "14a2654225",
+     "putusan": "ok"
+    },
+    {
+     "code": "DAILY_RETURNS",
+     "reward": "5 Lucky Style Spins",
+     "endsAt": "2027-01-02T16:30:00Z",
+     "resmi": true,
+     "s": "b603096ee5",
+     "putusan": "ok"
+    },
+    {
+     "code": "ENCHO_IS_BACK",
+     "reward": "5 Lucky Style Spins",
+     "endsAt": "2027-01-02T16:30:00Z",
+     "resmi": true,
+     "s": "6723c874ad",
+     "putusan": "ok"
+    },
+    {
+     "code": "BYE_2026",
+     "reward": "5 Lucky Ability Spins",
+     "endsAt": "2027-01-02T16:30:00Z",
+     "resmi": true,
+     "s": "cdb98e5739",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "code": "NEW_YEAR_SLOT",
+     "reward": "",
+     "denSejak": "2026-12-31T16:54:15.602Z",
+     "firstSeenAt": "2026-12-31T17:01:47.884Z",
+     "lemah": true,
+     "date": "2026-12-31T16:54:15.602Z"
+    },
+    {
+     "code": "SPIN_INTO_2027",
+     "reward": "",
+     "denSejak": "2026-12-31T16:54:15.602Z",
+     "firstSeenAt": "2026-12-31T17:01:47.884Z",
+     "lemah": true,
+     "date": "2026-12-31T16:54:15.602Z"
+    }
+   ]
+  },
   "roblox:roll-for-cars": {
    "nama": "Roll for Cars",
    "slug": "roll-for-cars",
@@ -512,6 +656,69 @@
     }
    ]
   },
+  "roblox:land-or-die": {
+   "nama": "Land or Die",
+   "slug": "land-or-die",
+   "pemain": 1637,
+   "jenis": "baru",
+   "sejak": "2026-12-31T16:48:09.262Z",
+   "kode": [
+    {
+     "code": "3MILLION",
+     "reward": "1000 Miles",
+     "baru": true,
+     "s": "8eddbc1987",
+     "putusan": "ok"
+    },
+    {
+     "code": "BACONAIRFORCE",
+     "reward": "1000 Miles",
+     "baru": true,
+     "s": "7da92a7c62",
+     "putusan": "ok"
+    },
+    {
+     "code": "BOO",
+     "reward": "2,300 Miles",
+     "s": "1a07f10e1e",
+     "putusan": "ok"
+    },
+    {
+     "code": "CANDY",
+     "reward": "50 Candy",
+     "s": "8e89b441e4",
+     "putusan": "ok"
+    },
+    {
+     "code": "FIRSTOFFICERFAIZ",
+     "reward": "500 Miles",
+     "s": "b89aa0758e",
+     "putusan": "ok"
+    },
+    {
+     "code": "WELCOMEABOARD",
+     "reward": "350 Miles",
+     "s": "f8a81cc7be",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "code": "3MILLION",
+     "reward": "1000 Miles",
+     "denSejak": "2026-12-31T14:04:28.390Z",
+     "firstSeenAt": "2026-12-31T16:42:47.888Z",
+     "date": "2026-12-31T14:04:28.390Z"
+    },
+    {
+     "code": "BACONAIRFORCE",
+     "reward": "1000 Miles",
+     "denSejak": "2026-12-31T14:04:28.390Z",
+     "firstSeenAt": "2026-12-31T16:42:47.888Z",
+     "date": "2026-12-31T14:04:28.390Z"
+    }
+   ]
+  },
   "roblox:car-crushers-2": {
    "nama": "Car Crushers 2",
    "slug": "car-crushers-2",
@@ -554,6 +761,110 @@
      "firstSeenAt": "2026-12-31T16:01:47.779Z",
      "resmi": true,
      "date": "2026-12-31T16:01:47.779Z"
+    }
+   ]
+  },
+  "roblox:prism-runway-show": {
+   "nama": "Prism Runway Show",
+   "slug": "prism-runway-show",
+   "pemain": 1276,
+   "jenis": "baru",
+   "sejak": "2026-12-31T16:19:02.418Z",
+   "kode": [
+    {
+     "code": "NEWYEARSEVE",
+     "reward": null,
+     "baru": true,
+     "s": "21ca2255aa",
+     "putusan": "ok"
+    },
+    {
+     "code": "STARRYCANDY",
+     "reward": null,
+     "s": "6fdcfd1a5e",
+     "putusan": "ok"
+    },
+    {
+     "code": "MRLEAF",
+     "reward": "100 Coins",
+     "s": "db89cf84b0",
+     "putusan": "ok"
+    },
+    {
+     "code": "CHIOTOKIO",
+     "reward": "100 Coins",
+     "s": "954d1f89ea",
+     "putusan": "ok"
+    },
+    {
+     "code": "RAINE",
+     "reward": "100 Coins",
+     "s": "db91e84849",
+     "putusan": "ok"
+    },
+    {
+     "code": "DELYRIONN",
+     "reward": "100 Coins",
+     "s": "64ee977145",
+     "putusan": "ok"
+    },
+    {
+     "code": "THANKYOUSTYLISTS",
+     "reward": "Rollcake Backpack",
+     "s": "1e3b960178",
+     "putusan": "ok"
+    },
+    {
+     "code": "PARTYWITHPRS",
+     "reward": "Dessert Shoes",
+     "s": "f81f556a55",
+     "putusan": "ok"
+    },
+    {
+     "code": "SWEET1STCELEBRATION",
+     "reward": "Dessert Dress Bottom",
+     "s": "4e61e9f8d1",
+     "putusan": "ok"
+    },
+    {
+     "code": "MAKEAWISH",
+     "reward": "Dessert Dress Top",
+     "s": "6d7322e324",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "code": "NEWYEARSEVE",
+     "reward": "",
+     "date": "2026-12-31T15:56:09.669Z",
+     "firstSeenAt": "2026-12-31T16:13:16.379Z"
+    }
+   ]
+  },
+  "roblox:glorybound": {
+   "nama": "GloryBound",
+   "slug": "glorybound",
+   "pemain": 1258,
+   "jenis": "baru",
+   "sejak": "2026-12-31T17:07:21.148Z",
+   "kode": [
+    {
+     "code": "NEWYEAR2027",
+     "reward": null,
+     "baru": true,
+     "s": "bf8a4d012e",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "code": "NEWYEAR2027",
+     "reward": "",
+     "denSejak": "2026-12-31T17:01:02.477Z",
+     "firstSeenAt": "2026-12-31T17:01:47.884Z",
+     "lemah": true,
+     "date": "2026-12-31T17:01:02.477Z"
     }
    ]
   },
@@ -1016,88 +1327,78 @@
     }
    ]
   },
-  "mobile:gi": {
-   "nama": "Genshin Impact",
-   "slug": "genshin-impact",
+  "mobile:e7": {
+   "nama": "Epic Seven",
+   "slug": "epic-seven",
    "pemain": 0,
    "jenis": "baru",
-   "sejak": "2026-12-31T17:07:21.148Z",
+   "sejak": "2026-12-31T17:29:45.133Z",
    "kode": [
     {
-     "code": "GENSHIN2026RADIO",
-     "reward": "Primogem ×30 · Hero's Wit ×3 · Mystic Enhancement Ore ×3",
+     "code": "HAPPY2027E7",
+     "reward": "MolaGora x10 + Potion of Ascension x1 + Awakening Elixir x1",
+     "endsAt": "2027-03-31T14:59:59.000Z",
      "baru": true,
-     "s": "0ff089a638",
+     "s": "f774b527ae",
      "bukti": {
       "sumber": [
-       "wiki"
+       "Discord resmi"
       ],
-      "hadiahSumber": "Primogem ×30 · Hero's Wit ×3 · Mystic Enhancement Ore ×3",
-      "resmi": []
+      "hadiahSumber": "MolaGora x10 + Potion of Ascension x1 + Awakening Elixir x1",
+      "resmi": [
+       {
+        "asal": "Epic 7 Official Discord",
+        "waktu": "2026-12-31T16:25:39.365Z",
+        "url": "https://discord.com/channels/595385354908073984/1415051395299803176/1588231675534639307",
+        "teks": "2027 New Year's Coupon\n<@&971569735051391066>\nHAPPY2027E7\nRewards:\n- MolaGora x10\n- Potion of Ascension x1\n- Awakening Elixir x1\n*Valid until <t:1806505199:F>\n\nRedemption Link:  https://epic7.onstove.com/en/coupon"
+       }
+      ]
      }
     },
     {
-     "code": "QDXMSYFHENDJ",
-     "reward": "Primogem ×60 · Adventurer's Experience ×5",
-     "s": "8f0385664d",
-     "putusan": "ok"
+     "code": "E7_12PSYKE10",
+     "reward": "Leif x15, Epic Equipment Charm x5, Epic Accessory Charm x5, Epic Artifact Charm x5",
+     "endsAt": "2027-02-11T02:59:00Z",
+     "s": "d0942dc1fb",
+     "bukti": {
+      "sumber": [
+       "Discord resmi",
+       "gameguide",
+       "pocketgamer",
+       "memuplay"
+      ],
+      "hadiahSumber": "Leif x15, Epic Equipment Charm x5, Epic Accessory Charm x5, Epic Artifact Charm x5",
+      "resmi": [
+       {
+        "asal": "Epic Seven STOVE (dimasukkan manual)",
+        "waktu": "2026-12-02T10:30:00Z",
+        "url": "https://page.onstove.com/epicseven/global/view/14660637",
+        "teks": "Coupon Code: E7_12PSYKE10"
+       }
+      ]
+     }
     },
     {
-     "code": "IVYYO2VAPJW4",
-     "reward": "Primogem ×60 · Adventurer's Experience ×5",
-     "s": "7d28bd61b3",
-     "putusan": "ok"
-    },
-    {
-     "code": "Tsaritsa",
-     "reward": "Primogem ×30 · Mora ×20000 · Hero's Wit ×2",
-     "s": "f45de756bb",
-     "putusan": "ok"
-    },
-    {
-     "code": "HappyNewYear",
-     "reward": "Mora ×20000 · Grace of Everwinter ×1 · Hero's Wit ×3 · Order of the Morning ×1 · Hoarfrost Soup ×1 · Iridescent Aria ×1 · \"Energy-Replenishing Meal\" ×1",
-     "endsAt": "2027-01-09T16:00:00.000Z",
-     "s": "b6570c1c90",
-     "putusan": "ok"
-    },
-    {
-     "code": "IVYY41SS212I",
-     "reward": "Primogem ×60 · Adventurer's Experience ×5",
-     "s": "2e4773231c",
-     "putusan": "ok"
-    },
-    {
-     "code": "QIZSPTZEZGVG",
-     "reward": "Primogem ×60 · Adventurer's Experience ×5",
-     "s": "77c29e13f1",
-     "putusan": "ok"
-    },
-    {
-     "code": "IVYY6F3FI6ZM",
-     "reward": "Primogem ×60 · Adventurer's Experience ×5",
-     "s": "7dbc14b25c",
-     "putusan": "ok"
-    },
-    {
-     "code": "ULBBS93Q1I7R",
-     "reward": "Mora ×10000 · Adventurer's Experience ×10 · Fine Enhancement Ore ×5 · Jueyun Chili Chicken ×5 · Stir-Fried Fish Noodles ×5",
-     "s": "2b7bfae98f",
-     "putusan": "ok"
-    },
-    {
-     "code": "AmongSnezhnaya",
-     "reward": "Mora ×20000 · Hero's Wit ×3 · Rimecurrant Ice Cream ×1 · Mint Jelly ×1",
-     "s": "a4efd8a4d8",
-     "putusan": "ok"
+     "code": "K7M2X9",
+     "reward": "Gold ×500,000",
+     "s": "d2694418f8",
+     "bukti": {
+      "sumber": [
+       "pocketgamer",
+       "memuplay"
+      ],
+      "hadiahSumber": "Gold ×500,000",
+      "resmi": []
+     }
     }
    ],
    "titip": [
     {
-     "code": "GENSHIN2026RADIO",
-     "game": "gi",
-     "gameName": "Genshin Impact",
-     "reward": "Primogem ×30 · Hero's Wit ×3 · Mystic Enhancement Ore ×3"
+     "code": "HAPPY2027E7",
+     "game": "e7",
+     "gameName": "Epic Seven",
+     "reward": "MolaGora x10 + Potion of Ascension x1 + Awakening Elixir x1",
+     "endsAt": "2027-03-31T14:59:59.000Z"
     }
    ]
   },
@@ -1180,120 +1481,125 @@
     }
    ]
   },
-  "roblox:volleyballlegends": {
-   "nama": "Volleyball Legends",
-   "slug": "volleyball-legends",
-   "pemain": 348720,
+  "roblox:fisch": {
+   "nama": "Fisch",
+   "slug": "fisch",
+   "pemain": 515599,
    "jenis": "baru",
-   "sejak": "2026-12-31T17:07:21.148Z",
+   "sejak": "2026-12-31T17:29:45.133Z",
    "kode": [
     {
-     "code": "NEW_YEAR_SLOT",
-     "reward": null,
+     "code": "Happy2027",
+     "reward": "2027 Coins, 27x 2027 Fireworks, 27x Firecracker, 2027 Title, and 500x Peppermints",
      "baru": true,
-     "s": "ca2d5bb8e3",
+     "resmi": true,
+     "s": "eced6b7990",
      "bukti": {
       "sumber": [
-       "Roblox Den"
+       "Beebom"
       ],
-      "resmi": []
+      "hadiahSumber": "2027 Coins, 27x 2027 Fireworks, 27x Firecracker, 2027 Title, and 500x Peppermints",
+      "resmi": [
+       {
+        "asal": "Fisch #updates",
+        "waktu": "2026-12-31T17:00:32.706Z",
+        "url": "https://discord.com/channels/1254502244926361620/1254504632114352239/1588240455642914929",
+        "teks": "…ewood docks!\n- It'll wash back up **next New Year's**... and your fish might come back a little different.\n- You can only send one, so choose wisely!\n\n## ✨ Misc. Changes\n- Added the ability to appraise for several existing unique Fischmas mutations\n\nUse code `Happy2027` asap!!!\n\nLeaks for Voyages and more otw soon; alongside a new roadmap... ⛵"
+       }
+      ]
      }
     },
     {
-     "code": "SPIN_INTO_2027",
-     "reward": null,
-     "baru": true,
-     "s": "14a2654225",
+     "code": "MerryChristmas",
+     "reward": "500x Peppermints, Santa Companion skin for Him, 15x Northstar Bait, 30x Gingerbread Grub, 30x Mistletoe Cluster, 30x Candy Cane Cluster, and a Title",
+     "resmi": true,
+     "s": "6f65535643",
      "bukti": {
       "sumber": [
-       "Roblox Den"
+       "RoCodes.gg"
       ],
-      "resmi": []
+      "hadiahSumber": "500x Peppermints, Santa Companion skin for Him, 15x Northstar Bait, 30x Gingerbread Grub, 30x Mistletoe Cluster, 30x Candy Cane Cluster, and a Title",
+      "resmi": [
+       {
+        "asal": "Fisch #〃updates",
+        "waktu": "2026-12-28T08:12:46.912000+00:00",
+        "url": "https://discord.com/channels/1254502244926361620/1254504632114352239/1585703948164005921",
+        "teks": "…now taking wishes! Send yours before **December 27th**!\n\n## 🐉 Jollyfrost Hydra\n- The **Permafrost Hydra** seems to have caught the Fischmas spirit...\n- Each Permafrost Hydra hunt now has a chance to be replaced by the festive **Jollyfrost Hydra**!\n\nUse code `MerryChristmas` ASAP, you WILL not regret it… 🎅\n\nEnjoy Christmas everyone, I know it may not be super special to *everyone*; but make sure to cherish everything and everyone you have around you regardless! ❤️\n-# announcing miku's melody code in-game exclusively soon!"
+       }
+      ]
      }
     },
     {
-     "code": "DAILY_RETURNS",
-     "reward": "5 Lucky Style Spins",
-     "endsAt": "2027-01-02T16:30:00Z",
+     "code": "MerryFischmas3",
+     "reward": "250 peppermints, 15 Northstar bait, 25 gingerbread grub, 25 mistletoe clusters, 25 candy cane clusters, and a title (requires level 25+)",
      "resmi": true,
-     "s": "b603096ee5",
-     "putusan": "ok"
-    },
-    {
-     "code": "ENCHO_IS_BACK",
-     "reward": "5 Lucky Style Spins",
-     "endsAt": "2027-01-02T16:30:00Z",
-     "resmi": true,
-     "s": "6723c874ad",
-     "putusan": "ok"
-    },
-    {
-     "code": "BYE_2026",
-     "reward": "5 Lucky Ability Spins",
-     "endsAt": "2027-01-02T16:30:00Z",
-     "resmi": true,
-     "s": "cdb98e5739",
+     "s": "d0a4b54e31",
      "putusan": "ok"
     }
    ],
    "titip": [
     {
-     "code": "NEW_YEAR_SLOT",
-     "reward": "",
-     "denSejak": "2026-12-31T16:54:15.602Z",
+     "code": "Happy2027",
+     "reward": "2027 Coins, 27x 2027 Fireworks, 27x Firecracker, 2027 Title, and 500x Peppermints",
+     "sejak": "2026-12-31T17:00:32.706Z",
+     "resmi": true,
+     "date": "2026-12-31T17:00:32.706Z",
      "firstSeenAt": "2026-12-31T17:01:47.884Z",
-     "lemah": true,
-     "date": "2026-12-31T16:54:15.602Z"
-    },
-    {
-     "code": "SPIN_INTO_2027",
-     "reward": "",
-     "denSejak": "2026-12-31T16:54:15.602Z",
-     "firstSeenAt": "2026-12-31T17:01:47.884Z",
-     "lemah": true,
-     "date": "2026-12-31T16:54:15.602Z"
+     "bulk": true
     }
    ]
   },
   "roblox:snipe-for-animals": {
    "nama": "Snipe For Animals",
    "slug": "snipe-for-animals",
-   "pemain": 100972,
+   "pemain": 101365,
    "jenis": "baru",
    "sejak": "2026-12-31T16:38:56.821Z",
    "kode": [
     {
-     "code": "TIMELESS",
-     "reward": "2x Money for 5 min",
+     "code": "NEWYEAR",
+     "reward": "1 free Mystery Egg",
      "baru": true,
      "resmi": true,
-     "s": "856a1f0100",
+     "s": "d81cfb81b7",
      "bukti": {
       "sumber": [],
       "resmi": [
        {
-        "asal": "Snipe For Animals #codes",
-        "waktu": "2026-12-31T16:16:58.840Z",
-        "url": "https://discord.com/channels/1573670144268574863/1576250868943290388/1588229492294422674",
-        "teks": "### 🏅 FREE 2X MONEY\n> `TIMELESS` → 2x Money for 5 min!"
-       }
-      ]
-     }
-    },
-    {
-     "code": "NEWYEAR",
-     "reward": "Mystery Egg",
-     "baru": true,
-     "resmi": true,
-     "s": "43c00c75ad",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
+        "asal": "Snipe For Animals #sub-announcements",
+        "waktu": "2026-12-31T16:33:55.841Z",
+        "url": "https://discord.com/channels/1573670144268574863/1573674630286151742/1588233757905789138",
+        "teks": "# 🎉 Happy New Year from Snipe for Animals! 🎉\n<@&1573674550351237261> \n\nOur next big update lands on **January 2**! To get you ready:\n\n🍀 **×5 LUCK for 24 hours, live now!**\n\n🎁 **Two new codes:**\n> `NEWYEAR`: 1 free Mystery Egg\n> `TIMELESS`: ×2 Money for 5 minutes\n\nGood luck, and see you on January 2! 🎯"
+       },
        {
         "asal": "Snipe For Animals #codes",
         "waktu": "2026-12-31T16:15:41.281Z",
         "url": "https://discord.com/channels/1573670144268574863/1576250868943290388/1588229166988398633",
         "teks": "### 🔮 24H FREE MYSTERY EGG\n> `NEWYEAR` → Mystery Egg!"
+       }
+      ]
+     }
+    },
+    {
+     "code": "TIMELESS",
+     "reward": "×2 Money for 5 minutes",
+     "baru": true,
+     "resmi": true,
+     "s": "ec5a007aec",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "Snipe For Animals #sub-announcements",
+        "waktu": "2026-12-31T16:33:55.841Z",
+        "url": "https://discord.com/channels/1573670144268574863/1573674630286151742/1588233757905789138",
+        "teks": "# 🎉 Happy New Year from Snipe for Animals! 🎉\n<@&1573674550351237261> \n\nOur next big update lands on **January 2**! To get you ready:\n\n🍀 **×5 LUCK for 24 hours, live now!**\n\n🎁 **Two new codes:**\n> `NEWYEAR`: 1 free Mystery Egg\n> `TIMELESS`: ×2 Money for 5 minutes\n\nGood luck, and see you on January 2! 🎯"
+       },
+       {
+        "asal": "Snipe For Animals #codes",
+        "waktu": "2026-12-31T16:16:58.840Z",
+        "url": "https://discord.com/channels/1573670144268574863/1576250868943290388/1588229492294422674",
+        "teks": "### 🏅 FREE 2X MONEY\n> `TIMELESS` → 2x Money for 5 min!"
        }
       ]
      }
@@ -1316,284 +1622,112 @@
    "titip": [
     {
      "code": "NEWYEAR",
-     "reward": "Mystery Egg",
-     "sejak": "2026-12-31T16:15:41.281Z",
+     "reward": "1 free Mystery Egg",
+     "sejak": "2026-12-31T16:33:55.841Z",
      "resmi": true,
-     "date": "2026-12-31T16:15:41.281Z"
+     "date": "2026-12-31T16:33:55.841Z"
     },
     {
      "code": "TIMELESS",
-     "reward": "2x Money for 5 min",
-     "sejak": "2026-12-31T16:16:58.840Z",
+     "reward": "×2 Money for 5 minutes",
+     "sejak": "2026-12-31T16:33:55.841Z",
      "resmi": true,
-     "date": "2026-12-31T16:16:58.840Z"
+     "date": "2026-12-31T16:33:55.841Z"
     }
    ]
   },
-  "roblox:land-or-die": {
-   "nama": "Land or Die",
-   "slug": "land-or-die",
-   "pemain": 1637,
+  "roblox:native-southerner": {
+   "nama": "คนใต้เนทีฟ - Native Southerner",
+   "slug": "native-southerner",
+   "pemain": 32530,
    "jenis": "baru",
-   "sejak": "2026-12-31T16:48:09.262Z",
+   "sejak": "2026-12-31T17:29:45.133Z",
    "kode": [
     {
-     "code": "3MILLION",
-     "reward": "1000 Miles",
+     "code": "HNY2027",
+     "reward": null,
+     "kuota": 3,
+     "kuotaJumlah": 200000,
      "baru": true,
-     "s": "8eddbc1987",
+     "resmi": true,
+     "s": "9dd86d6046",
      "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "1000 Miles",
-      "resmi": []
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "คนใต้เนทีฟ #codes-kode",
+        "waktu": "2026-12-31T17:11:36.734Z",
+        "url": "https://discord.com/channels/1570993525959565333/1576843229330935899/1588243240778207346",
+        "teks": "🎆 สวัสดีปีใหม่ 2027 พี่น้องคนใต้เนทีฟฟฟ!\n\n🛵 บอก EB ให้มารับไปแจกของขวัญ ไหงเดฟได้นั่งถังนิ 🤣\n🐳 น้องละมุนขนของมาเต็มคัน ใครจะออกเล เอาโค้ดไปก่อนนน!\n\n🎁 โค้ดปีใหม่\n\nHNY2027\n\n🔥 เฉพาะ 200,000 คนแรกเท่านั้น!\n\n🍚 คูปองข้าว 2 ใบ\n🥤 คูปองน้ำ 2 ใบ\n🌊 บัตรทะเล ×2 (1 ชม.) 2 ใบ\n🌴 บัตรบก ×2 (1 ชม.) 2 ใบ\n🎣 ตั๋วตกปลาออโต้ (2 ชม.) 5 ใบ รวม 10 ชม.\n🚤 บัตรเช่าเรือหัวโทง Lv.2 นาน 2 วัน\n🚐 บัตรเช่ารถอังกต นาน 2 วัน\n🫛 สะตอทองคำแพ็ค 5 ซอง\n🔓 บั…\n[batas waktu/kuota di pesan yang sama] Happy New Year! Code HNY2027 for the first 200,000 players!"
+       }
+      ]
      }
     },
     {
-     "code": "BACONAIRFORCE",
-     "reward": "1000 Miles",
-     "baru": true,
-     "s": "7da92a7c62",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "1000 Miles",
-      "resmi": []
-     }
+     "code": "KAPONG",
+     "reward": "2 meal coupons, 2 drink coupons, 2 Sea ×2 cards, 2 Land ×2 cards and 18 auto-fishing tickets (1h each), a 1-day Lv.2 Hua Thong boat rental and 5 bail cards",
+     "endsAt": "2027-01-11T07:14:49.136Z",
+     "kuota": 3,
+     "kuotaJumlah": 200000,
+     "resmi": true,
+     "s": "f23ed454f6",
+     "putusan": "ok"
     },
     {
-     "code": "BOO",
-     "reward": "2,300 Miles",
-     "s": "1a07f10e1e",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "2,300 Miles",
-      "resmi": []
-     }
+     "code": "THX60M",
+     "reward": "2 meal coupons, 2 drink coupons, 2 Sea ×2 cards, 2 Land ×2 cards and 12 auto-fishing tickets (1h each), 1-day party speaker and Angkot rentals, 10 bail cards",
+     "endsAt": "2027-01-10T14:57:40.582Z",
+     "kuota": 3,
+     "kuotaJumlah": 200000,
+     "resmi": true,
+     "s": "5183994eb1",
+     "putusan": "ok"
     },
     {
-     "code": "CANDY",
-     "reward": "50 Candy",
-     "s": "8e89b441e4",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "50 Candy",
-      "resmi": []
-     }
+     "code": "THX10M",
+     "reward": "auto-fishing ticket 3 h, Sea ×2 card 2 h, Land ×2 card 2 h, Huatong boat Lv2 12 h, 10 beta seed packs, 5 bail cards, 1 rice coupon & 1 drink coupon",
+     "resmi": true,
+     "s": "53298a238e",
+     "putusan": "ok"
     },
     {
-     "code": "FIRSTOFFICERFAIZ",
-     "reward": "500 Miles",
-     "s": "b89aa0758e",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "500 Miles",
-      "resmi": []
-     }
+     "code": "THX3M",
+     "reward": "auto-fishing ticket 3 h, Sea ×2 card 2 h, Land ×2 card 2 h, Huatong boat Lv2 6 h, 10 beta seed packs, 1 rice coupon & 1 drink coupon",
+     "resmi": true,
+     "s": "346f607440",
+     "putusan": "ok"
     },
     {
-     "code": "WELCOMEABOARD",
-     "reward": "350 Miles",
-     "s": "f8a81cc7be",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "350 Miles",
-      "resmi": []
-     }
+     "code": "THX2M",
+     "reward": "20,000 cash, auto-fishing ticket 6 h, family trike 12 h, 10 beta seed packs, rice & drink coupons ×2",
+     "resmi": true,
+     "s": "079d05bbd0",
+     "putusan": "ok"
+    },
+    {
+     "code": "THX1M",
+     "reward": "15,000 cash, auto-fishing ticket 6 h, Sea ×2 card 2 h, Land ×2 card 2 h, boombox speaker 1 day, 10 beta seed packs",
+     "resmi": true,
+     "s": "d7ed4e9d6e",
+     "putusan": "ok"
+    },
+    {
+     "code": "RELEASE",
+     "reward": "2 auto-fishing tickets (3 h each), Sea ×2 card 2 h, Land ×2 card 2 h, boombox speaker 1 day, 10 beta seed packs",
+     "resmi": true,
+     "s": "d109ffec6c",
+     "putusan": "ok"
     }
    ],
    "titip": [
     {
-     "code": "3MILLION",
-     "reward": "1000 Miles",
-     "denSejak": "2026-12-31T14:04:28.390Z",
-     "firstSeenAt": "2026-12-31T16:42:47.888Z",
-     "date": "2026-12-31T14:04:28.390Z"
-    },
-    {
-     "code": "BACONAIRFORCE",
-     "reward": "1000 Miles",
-     "denSejak": "2026-12-31T14:04:28.390Z",
-     "firstSeenAt": "2026-12-31T16:42:47.888Z",
-     "date": "2026-12-31T14:04:28.390Z"
-    }
-   ]
-  },
-  "roblox:prism-runway-show": {
-   "nama": "Prism Runway Show",
-   "slug": "prism-runway-show",
-   "pemain": 1276,
-   "jenis": "baru",
-   "sejak": "2026-12-31T16:19:02.418Z",
-   "kode": [
-    {
-     "code": "NEWYEARSEVE",
-     "reward": null,
-     "baru": true,
-     "s": "21ca2255aa",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg"
-      ],
-      "resmi": []
-     }
-    },
-    {
-     "code": "STARRYCANDY",
-     "reward": null,
-     "s": "6fdcfd1a5e",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg"
-      ],
-      "resmi": []
-     }
-    },
-    {
-     "code": "MRLEAF",
-     "reward": "100 Coins",
-     "s": "db89cf84b0",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "100 Coins",
-      "resmi": []
-     }
-    },
-    {
-     "code": "CHIOTOKIO",
-     "reward": "100 Coins",
-     "s": "954d1f89ea",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "100 Coins",
-      "resmi": []
-     }
-    },
-    {
-     "code": "RAINE",
-     "reward": "100 Coins",
-     "s": "db91e84849",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "100 Coins",
-      "resmi": []
-     }
-    },
-    {
-     "code": "DELYRIONN",
-     "reward": "100 Coins",
-     "s": "64ee977145",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "100 Coins",
-      "resmi": []
-     }
-    },
-    {
-     "code": "THANKYOUSTYLISTS",
-     "reward": "Rollcake Backpack",
-     "s": "1e3b960178",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "Rollcake Backpack",
-      "resmi": []
-     }
-    },
-    {
-     "code": "PARTYWITHPRS",
-     "reward": "Dessert Shoes",
-     "s": "f81f556a55",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "Dessert Shoes",
-      "resmi": []
-     }
-    },
-    {
-     "code": "SWEET1STCELEBRATION",
-     "reward": "Dessert Dress Bottom",
-     "s": "4e61e9f8d1",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg",
-       "Roblox Den"
-      ],
-      "hadiahSumber": "Dessert Dress Bottom",
-      "resmi": []
-     }
-    },
-    {
-     "code": "MAKEAWISH",
-     "reward": "Dessert Dress Top",
-     "s": "6d7322e324",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "Dessert Dress Top",
-      "resmi": []
-     }
-    }
-   ],
-   "titip": [
-    {
-     "code": "NEWYEARSEVE",
+     "code": "HNY2027",
      "reward": "",
-     "date": "2026-12-31T15:56:09.669Z",
-     "firstSeenAt": "2026-12-31T16:13:16.379Z"
-    }
-   ]
-  },
-  "roblox:glorybound": {
-   "nama": "GloryBound",
-   "slug": "glorybound",
-   "pemain": 1258,
-   "jenis": "baru",
-   "sejak": "2026-12-31T17:07:21.148Z",
-   "kode": [
-    {
-     "code": "NEWYEAR2027",
-     "reward": null,
-     "baru": true,
-     "s": "bf8a4d012e",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "resmi": []
-     }
-    }
-   ],
-   "titip": [
-    {
-     "code": "NEWYEAR2027",
-     "reward": "",
-     "denSejak": "2026-12-31T17:01:02.477Z",
-     "firstSeenAt": "2026-12-31T17:01:47.884Z",
-     "lemah": true,
-     "date": "2026-12-31T17:01:02.477Z"
+     "sejak": "2026-12-31T17:11:36.734Z",
+     "kuota": 3,
+     "kuotaJumlah": 200000,
+     "resmi": true,
+     "date": "2026-12-31T17:11:36.734Z"
     }
    ]
   }
