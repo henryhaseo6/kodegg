@@ -1,6 +1,129 @@
 {
  "v": 1,
  "game": {
+  "mobile:wos": {
+   "nama": "Whiteout Survival",
+   "slug": "whiteout-survival",
+   "pemain": 0,
+   "jenis": "baru",
+   "sejak": "2026-12-31T13:07:54.278Z",
+   "kode": [
+    {
+     "code": "Bye2026",
+     "reward": null,
+     "endsAt": "2027-01-06T23:59:59.000Z",
+     "baru": true,
+     "s": "96d54596c2",
+     "putusan": "ok"
+    },
+    {
+     "code": "gogoWOS",
+     "reward": "10K Hero XP, 2x Gold Keys, 5x 100 Gems, 20x 5m General Speedup",
+     "s": "b1dc3e3e7c",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "code": "Bye2026",
+     "reward": "",
+     "date": "2026-12-31T14:24:27.143Z",
+     "firstSeenAt": "2026-12-31T13:01:42.825Z",
+     "endsAt": "2027-01-06T23:59:59.000Z"
+    }
+   ]
+  },
+  "roblox:ascendia-online": {
+   "nama": "Ascendia Online",
+   "slug": "ascendia-online",
+   "pemain": 10177,
+   "jenis": "baru",
+   "sejak": "2026-12-31T14:07:37.096Z",
+   "kode": [
+    {
+     "code": "NEWYEARS",
+     "reward": "3x droprates 1 hour + 3x marks 1 hour + 3x xpboost 1 hour",
+     "endsAt": "2027-01-03T13:55:40Z",
+     "baru": true,
+     "resmi": true,
+     "s": "a8619eb9d4",
+     "putusan": "ok"
+    },
+    {
+     "code": "LASTXMASRESTART",
+     "reward": "10 Race Spins, 10 Lineage Spins, 5 Blessing Spins, 3x Drops for 1 Hour",
+     "resmi": true,
+     "s": "edf9177695",
+     "putusan": "ok"
+    },
+    {
+     "code": "ZEUSXMAS",
+     "reward": "5 Race Spins, 5 Lineage Spins, 3 Blessing Spins",
+     "resmi": true,
+     "s": "4ba7dd51d2",
+     "putusan": "ok"
+    },
+    {
+     "code": "ZeusFix",
+     "reward": "10 Race Spins, 10 Lineage Spins, 3 Blessing Spins, 3x Drops for 20 Minutes",
+     "resmi": true,
+     "s": "992e1e404a",
+     "putusan": "ok"
+    },
+    {
+     "code": "500CCU",
+     "reward": "10 Race, 10 Lineage & 3 Blessing Spins",
+     "resmi": true,
+     "s": "af1f7d98eb",
+     "putusan": "ok"
+    },
+    {
+     "code": "400CCU",
+     "reward": "5 Race Spins",
+     "resmi": true,
+     "s": "cabee809d7",
+     "putusan": "ok"
+    },
+    {
+     "code": "Wrath",
+     "reward": "3 Blessing Spins",
+     "resmi": true,
+     "s": "067257fd27",
+     "putusan": "ok"
+    },
+    {
+     "code": "FADE",
+     "reward": "3x Drop Rate (1 Hour)",
+     "resmi": true,
+     "s": "44c9d0b78f",
+     "putusan": "ok"
+    },
+    {
+     "code": "WhoDecidedThat",
+     "reward": "2 Blessing Spins",
+     "resmi": true,
+     "s": "bff7316782",
+     "putusan": "ok"
+    },
+    {
+     "code": "Sunshine",
+     "reward": "5 Race & 5 Lineage Spins",
+     "resmi": true,
+     "s": "e68de9e55d",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "code": "NEWYEARS",
+     "reward": "3x droprates 1 hour + 3x marks 1 hour + 3x xpboost 1 hour",
+     "sejak": "2026-12-31T13:55:40.796Z",
+     "endsAt": "2027-01-03T13:55:40Z",
+     "resmi": true,
+     "date": "2026-12-31T13:55:40.796Z"
+    }
+   ]
+  },
   "roblox:anime-expeditions": {
    "nama": "Anime Expeditions",
    "slug": "anime-expeditions",
@@ -166,6 +289,51 @@
      "firstSeenAt": "2026-12-31T10:13:02.946Z",
      "fetchedAt": "2026-12-31T10:13:02.946Z",
      "lemah": true
+    }
+   ]
+  },
+  "roblox:ghoul-re": {
+   "nama": "GHOUL://RE",
+   "slug": "ghoul-re",
+   "pemain": 597,
+   "jenis": "baru",
+   "sejak": "2026-12-31T14:38:39.586Z",
+   "kode": [
+    {
+     "code": "omgomg",
+     "reward": null,
+     "baru": true,
+     "s": "523431713d",
+     "putusan": "ok"
+    },
+    {
+     "code": "killallthebugs",
+     "reward": null,
+     "baru": true,
+     "s": "3e8b9a7673",
+     "putusan": "ok"
+    },
+    {
+     "code": "yonsiupdatesoon",
+     "reward": "250 Ghoul Points",
+     "s": "d015421469",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "code": "killallthebugs",
+     "reward": "",
+     "date": "2026-12-29T16:04:22.066Z",
+     "firstSeenAt": "2026-12-29T17:01:53.578Z"
+    },
+    {
+     "code": "omgomg",
+     "reward": "",
+     "denSejak": "2026-12-31T14:11:09.394Z",
+     "firstSeenAt": "2026-12-31T14:32:50.259Z",
+     "lemah": true,
+     "date": "2026-12-31T14:11:09.394Z"
     }
    ]
   },
@@ -490,200 +658,436 @@
     }
    ]
   },
-  "mobile:wos": {
-   "nama": "Whiteout Survival",
-   "slug": "whiteout-survival",
-   "pemain": 0,
+  "roblox:roll-for-cars": {
+   "nama": "Roll for Cars",
+   "slug": "roll-for-cars",
+   "pemain": 11651,
    "jenis": "baru",
-   "sejak": "2026-12-31T13:07:54.278Z",
+   "sejak": "2026-12-31T16:08:05.823Z",
    "kode": [
     {
-     "code": "Bye2026",
-     "reward": null,
-     "endsAt": "2027-01-06T23:59:59.000Z",
+     "code": "HESOYAM",
+     "reward": "Christmas Container",
      "baru": true,
-     "s": "96d54596c2",
+     "s": "b8b758b408",
      "bukti": {
       "sumber": [
-       "Discord resmi",
-       "memuplay",
-       "whiteoutredeem"
+       "RoCodes.gg"
       ],
+      "hadiahSumber": "Christmas Container",
+      "resmi": []
+     }
+    },
+    {
+     "code": "ROCKETMAN",
+     "reward": "Christmas Container",
+     "baru": true,
+     "s": "93bfcf822b",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "Christmas Container",
+      "resmi": []
+     }
+    },
+    {
+     "code": "250KMEMBERS",
+     "reward": "20 mins x3 cash boost",
+     "endsAt": "2027-01-01T17:30:00.000Z",
+     "baru": true,
+     "resmi": true,
+     "s": "845ecd0524",
+     "putusan": "ok"
+    },
+    {
+     "code": "REALCODEUPDATE291",
+     "reward": "1x Christmas Container",
+     "endsAt": "2027-01-01T17:30:00.000Z",
+     "baru": true,
+     "resmi": true,
+     "s": "7b0df3c6cd",
+     "putusan": "ok"
+    },
+    {
+     "code": "UPDATE291",
+     "reward": "20 min cash",
+     "endsAt": "2027-01-01T17:30:00.000Z",
+     "baru": true,
+     "resmi": true,
+     "s": "bbb8f4ba66",
+     "putusan": "ok"
+    },
+    {
+     "code": "22MVISITS",
+     "reward": "5X cash for 10 mins",
+     "endsAt": "2027-01-02T18:30:00.000Z",
+     "resmi": true,
+     "s": "82e75ca34e",
+     "putusan": "ok"
+    },
+    {
+     "code": "UPDATE2POINT7",
+     "reward": "2x cash 10 Mins",
+     "resmi": true,
+     "s": "04dfc00a2c",
+     "putusan": "ok"
+    },
+    {
+     "code": "AUTOMERGE",
+     "reward": "2x Garage 20 Min",
+     "s": "c0b66cbc81",
+     "putusan": "tahan"
+    }
+   ],
+   "titip": [
+    {
+     "game": "roll-for-cars",
+     "gameName": "Roll for Cars",
+     "source": "RoCodes.gg",
+     "sources": [
+      "RoCodes.gg"
+     ],
+     "sourceUrls": {
+      "RoCodes.gg": "https://rocodes.gg/codes/roll-for-cars"
+     },
+     "code": "250KMEMBERS",
+     "reward": "20 mins x3 cash boost",
+     "date": "2026-12-29T17:31:39.990Z",
+     "endsAt": "2027-01-01T17:30:00.000Z",
+     "verified": true,
+     "firstSeenAt": "2026-12-31T16:01:47.779Z",
+     "fetchedAt": "2026-12-31T16:01:47.779Z",
+     "resmi": true
+    },
+    {
+     "game": "roll-for-cars",
+     "gameName": "Roll for Cars",
+     "source": "RoCodes.gg",
+     "sources": [
+      "RoCodes.gg"
+     ],
+     "sourceUrls": {
+      "RoCodes.gg": "https://rocodes.gg/codes/roll-for-cars"
+     },
+     "code": "HESOYAM",
+     "reward": "Christmas Container",
+     "date": "2026-12-31T15:55:33.722Z",
+     "endsAt": null,
+     "verified": true,
+     "firstSeenAt": "2026-12-31T16:01:47.779Z",
+     "fetchedAt": "2026-12-31T16:01:47.779Z"
+    },
+    {
+     "game": "roll-for-cars",
+     "gameName": "Roll for Cars",
+     "source": "RoCodes.gg",
+     "sources": [
+      "RoCodes.gg"
+     ],
+     "sourceUrls": {
+      "RoCodes.gg": "https://rocodes.gg/codes/roll-for-cars"
+     },
+     "code": "REALCODEUPDATE291",
+     "reward": "1x Christmas Container",
+     "date": "2026-12-29T17:31:39.990Z",
+     "endsAt": "2027-01-01T17:30:00.000Z",
+     "verified": true,
+     "firstSeenAt": "2026-12-31T16:01:47.779Z",
+     "fetchedAt": "2026-12-31T16:01:47.779Z",
+     "resmi": true
+    },
+    {
+     "game": "roll-for-cars",
+     "gameName": "Roll for Cars",
+     "source": "RoCodes.gg",
+     "sources": [
+      "RoCodes.gg"
+     ],
+     "sourceUrls": {
+      "RoCodes.gg": "https://rocodes.gg/codes/roll-for-cars"
+     },
+     "code": "ROCKETMAN",
+     "reward": "Christmas Container",
+     "date": "2026-12-31T15:55:32.702Z",
+     "endsAt": null,
+     "verified": true,
+     "firstSeenAt": "2026-12-31T16:01:47.779Z",
+     "fetchedAt": "2026-12-31T16:01:47.779Z"
+    },
+    {
+     "game": "roll-for-cars",
+     "gameName": "Roll for Cars",
+     "source": "RoCodes.gg",
+     "sources": [
+      "RoCodes.gg"
+     ],
+     "sourceUrls": {
+      "RoCodes.gg": "https://rocodes.gg/codes/roll-for-cars"
+     },
+     "code": "UPDATE291",
+     "reward": "20 min cash",
+     "date": "2026-12-29T17:31:39.990Z",
+     "endsAt": "2027-01-01T17:30:00.000Z",
+     "verified": true,
+     "firstSeenAt": "2026-12-31T16:01:47.779Z",
+     "fetchedAt": "2026-12-31T16:01:47.779Z",
+     "resmi": true
+    }
+   ]
+  },
+  "roblox:jujutsu-zero": {
+   "nama": "Jujutsu Zero",
+   "slug": "jujutsu-zero",
+   "pemain": 2673,
+   "jenis": "baru",
+   "sejak": "2026-12-31T16:08:05.823Z",
+   "kode": [
+    {
+     "code": "thisupdateissodelayedsorryyy",
+     "reward": "500 Snowflakes, 25 Jolly Crates",
+     "baru": true,
+     "s": "868327bfdd",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "500 Snowflakes, 25 Jolly Crates",
+      "resmi": []
+     }
+    },
+    {
+     "code": "xmasstuffwows",
+     "reward": "5000 Cursed Crystals, 500 Snowflakes",
+     "baru": true,
+     "s": "8e77c271c1",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "5000 Cursed Crystals, 500 Snowflakes",
+      "resmi": []
+     }
+    },
+    {
+     "code": "thisisNOTtheanni",
+     "reward": "5000 Cursed Crystals",
+     "baru": true,
+     "s": "b95d00f721",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "5000 Cursed Crystals",
+      "resmi": []
+     }
+    },
+    {
+     "code": "XMAS_lowklatetho",
+     "reward": "1500 Cursed Crystals, 500 Snowflakes",
+     "baru": true,
+     "resmi": true,
+     "s": "186ccbfd72",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "1500 Cursed Crystals, 500 Snowflakes",
       "resmi": [
        {
-        "asal": "Whiteout Survival #📱social_media_feed",
-        "waktu": "2026-12-31T14:24:27.143000+00:00",
-        "url": "https://discord.com/channels/973157270554804264/973163367118282802/1588189470178680834",
-        "teks": "…3180055100/\nOpening presents is apparently a team event now. 😂🎁\n\nBye, 2026! Thanks for another year together—l\nOpening presents is apparently a team event now. 😂🎁\n\nBye, 2026! Thanks for another year together—let’s see what 2027 brings! 🎆💛\n\n🎁 Gift code: Bye2026\n⏰ Valid until: January 6, 23:59 (UTC+0)\n🥳Redemption page: https://wos-giftcode.centurygame.com/\n\n=============================\n👉Join us on Discord: https://discord.gg/whiteoutsurvival\n💎Frost Star Shop: https://store.centurygames.com/wos?code=636b53121e\n\n#w…"
+        "asal": "deskripsi game di Roblox",
+        "teks": "…\udf84 [BETA UPDATE - XMAS]\n- 50% OFF Gamepasses, 25% OFF Bundles\n- NEW Overworld Raid: Xmas Boss Rush\n- NEW Questline + 3 Mini-Bosses\n- NEW LIMITED Skins, Accessories and Gear Set\n- NEW FEATURES: Gift Share, Xmas Shop, Xmas Global Shop\n- QOL, Bug Fixes and More!\n\nXMAS_lowklatetho | 1.5K Crystals and 500 Snowflakes\n\n⚠️This is a BETA of the game, data will not reset.\n❓Available for all devices!"
        }
       ]
      }
     },
     {
-     "code": "gogoWOS",
-     "reward": "10K Hero XP, 2x Gold Keys, 5x 100 Gems, 20x 5m General Speedup",
-     "s": "b1dc3e3e7c",
-     "putusan": "ok"
+     "code": "1YearP1",
+     "reward": "5000 CC",
+     "baru": true,
+     "s": "1d06b2dec3",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "5000 CC",
+      "resmi": []
+     }
     }
    ],
    "titip": [
     {
-     "code": "Bye2026",
-     "reward": "",
-     "date": "2026-12-31T14:24:27.143Z",
-     "firstSeenAt": "2026-12-31T13:01:42.825Z",
-     "endsAt": "2027-01-06T23:59:59.000Z"
+     "game": "jujutsu-zero",
+     "gameName": "Jujutsu Zero",
+     "source": "RoCodes.gg",
+     "sources": [
+      "RoCodes.gg"
+     ],
+     "sourceUrls": {
+      "RoCodes.gg": "https://rocodes.gg/codes/jujutsu-zero"
+     },
+     "code": "thisupdateissodelayedsorryyy",
+     "reward": "500 Snowflakes, 25 Jolly Crates",
+     "date": "2026-12-31T15:53:14.407Z",
+     "endsAt": null,
+     "verified": true,
+     "firstSeenAt": "2026-12-31T16:01:47.779Z",
+     "fetchedAt": "2026-12-31T16:01:47.779Z"
+    },
+    {
+     "game": "jujutsu-zero",
+     "gameName": "Jujutsu Zero",
+     "source": "RoCodes.gg",
+     "sources": [
+      "RoCodes.gg"
+     ],
+     "sourceUrls": {
+      "RoCodes.gg": "https://rocodes.gg/codes/jujutsu-zero"
+     },
+     "code": "XMAS_lowklatetho",
+     "reward": "1500 Cursed Crystals, 500 Snowflakes",
+     "date": "2026-12-29T23:01:47.666Z",
+     "endsAt": null,
+     "verified": true,
+     "firstSeenAt": "2026-12-31T16:01:47.779Z",
+     "fetchedAt": "2026-12-31T16:01:47.779Z",
+     "resmi": true
+    },
+    {
+     "game": "jujutsu-zero",
+     "gameName": "Jujutsu Zero",
+     "source": "RoCodes.gg",
+     "sources": [
+      "RoCodes.gg"
+     ],
+     "sourceUrls": {
+      "RoCodes.gg": "https://rocodes.gg/codes/jujutsu-zero"
+     },
+     "code": "xmasstuffwows",
+     "reward": "5000 Cursed Crystals, 500 Snowflakes",
+     "date": "2026-12-31T15:53:13.260Z",
+     "endsAt": null,
+     "verified": true,
+     "firstSeenAt": "2026-12-31T16:01:47.779Z",
+     "fetchedAt": "2026-12-31T16:01:47.779Z"
+    },
+    {
+     "game": "jujutsu-zero",
+     "gameName": "Jujutsu Zero",
+     "source": "RoCodes.gg",
+     "sources": [
+      "RoCodes.gg"
+     ],
+     "sourceUrls": {
+      "RoCodes.gg": "https://rocodes.gg/codes/jujutsu-zero"
+     },
+     "code": "thisisNOTtheanni",
+     "reward": "5000 Cursed Crystals",
+     "date": "2026-12-31T15:52:53.927Z",
+     "endsAt": null,
+     "verified": true,
+     "firstSeenAt": "2026-12-31T16:01:47.779Z",
+     "fetchedAt": "2026-12-31T16:01:47.779Z"
+    },
+    {
+     "game": "jujutsu-zero",
+     "gameName": "Jujutsu Zero",
+     "source": "RoCodes.gg",
+     "sources": [
+      "RoCodes.gg"
+     ],
+     "sourceUrls": {
+      "RoCodes.gg": "https://rocodes.gg/codes/jujutsu-zero"
+     },
+     "code": "1YearP1",
+     "reward": "5000 CC",
+     "date": "2026-12-31T15:52:51.570Z",
+     "endsAt": null,
+     "verified": true,
+     "firstSeenAt": "2026-12-31T16:01:47.779Z",
+     "fetchedAt": "2026-12-31T16:01:47.779Z"
     }
    ]
   },
-  "roblox:ascendia-online": {
-   "nama": "Ascendia Online",
-   "slug": "ascendia-online",
-   "pemain": 10177,
+  "roblox:car-crushers-2": {
+   "nama": "Car Crushers 2",
+   "slug": "car-crushers-2",
+   "pemain": 1589,
    "jenis": "baru",
-   "sejak": "2026-12-31T14:07:37.096Z",
+   "sejak": "2026-12-31T16:08:05.823Z",
    "kode": [
     {
-     "code": "NEWYEARS",
-     "reward": "3x droprates 1 hour + 3x marks 1 hour + 3x xpboost 1 hour",
-     "endsAt": "2027-01-03T13:55:40Z",
+     "code": "LAUNCHINTO2027",
+     "reward": null,
      "baru": true,
      "resmi": true,
-     "s": "a8619eb9d4",
+     "s": "9e30486350",
      "bukti": {
       "sumber": [],
       "resmi": [
        {
-        "asal": "Ascendia Online #announcements",
-        "waktu": "2026-12-31T13:55:40.796Z",
-        "url": "https://discord.com/channels/1571014994550849537/1571795957987934249/1588193932800430081",
-        "teks": "@everyone HUGE REVAMP coming soon.. (Wizard 101 type pets; hatching eggs; etc. etc.)\n\nHappy New Years!\n\nCode: NEWYEARS\n(3x droprates 1 hour)\n(3x marks 1 hour)\n(3x xpboost 1 hour)\n\n(Minimum Level 100; lasts for 3 days)"
+        "asal": "deskripsi game di Roblox",
+        "teks": "…⭐ Favorite & Join the group to access extra cars: https://www.roblox.com/My/Groups.aspx?gid=2726951\n🛠️ BUILD TOOLS IN PRIVATE SERVERS (PC/Mobile only)\n\nLatest Update:\n🎉 Added New Year's event\n🛞 New Exclusive Firework Rim & Mega Firework Gear\n💰 Added Code 'LAUNCHINTO2027'\n\nUpdate 93 (Christmas Updates):\n🏗️ 7 New Vehicles (New Top tier 4)\n🎅 Interactive story with Santa\n🎯 Christmas event with Crusher Gamemode, Target Attack & Gift Rain\n💥 New Gamepass: Titan Mode\n❄️ Facility Winter + Ice Races\n💰 Playtime rewards\n💛 Code GIF…"
        }
       ]
      }
     },
     {
-     "code": "LASTXMASRESTART",
-     "reward": "10 Race Spins, 10 Lineage Spins, 5 Blessing Spins, 3x Drops for 1 Hour",
+     "code": "GIFTHUNT2026",
+     "reward": "Free Rewards",
      "resmi": true,
-     "s": "edf9177695",
-     "putusan": "ok"
-    },
-    {
-     "code": "ZEUSXMAS",
-     "reward": "5 Race Spins, 5 Lineage Spins, 3 Blessing Spins",
-     "resmi": true,
-     "s": "4ba7dd51d2",
-     "putusan": "ok"
-    },
-    {
-     "code": "ZeusFix",
-     "reward": "10 Race Spins, 10 Lineage Spins, 3 Blessing Spins, 3x Drops for 20 Minutes",
-     "resmi": true,
-     "s": "992e1e404a",
-     "putusan": "ok"
-    },
-    {
-     "code": "500CCU",
-     "reward": "10 Race, 10 Lineage & 3 Blessing Spins",
-     "resmi": true,
-     "s": "af1f7d98eb",
-     "putusan": "ok"
-    },
-    {
-     "code": "400CCU",
-     "reward": "5 Race Spins",
-     "resmi": true,
-     "s": "cabee809d7",
-     "putusan": "ok"
-    },
-    {
-     "code": "Wrath",
-     "reward": "3 Blessing Spins",
-     "resmi": true,
-     "s": "067257fd27",
-     "putusan": "ok"
-    },
-    {
-     "code": "FADE",
-     "reward": "3x Drop Rate (1 Hour)",
-     "resmi": true,
-     "s": "44c9d0b78f",
-     "putusan": "ok"
-    },
-    {
-     "code": "WhoDecidedThat",
-     "reward": "2 Blessing Spins",
-     "resmi": true,
-     "s": "bff7316782",
-     "putusan": "ok"
-    },
-    {
-     "code": "Sunshine",
-     "reward": "5 Race & 5 Lineage Spins",
-     "resmi": true,
-     "s": "e68de9e55d",
-     "putusan": "ok"
-    }
-   ],
-   "titip": [
-    {
-     "code": "NEWYEARS",
-     "reward": "3x droprates 1 hour + 3x marks 1 hour + 3x xpboost 1 hour",
-     "sejak": "2026-12-31T13:55:40.796Z",
-     "endsAt": "2027-01-03T13:55:40Z",
-     "resmi": true,
-     "date": "2026-12-31T13:55:40.796Z"
-    }
-   ]
-  },
-  "roblox:ghoul-re": {
-   "nama": "GHOUL://RE",
-   "slug": "ghoul-re",
-   "pemain": 597,
-   "jenis": "baru",
-   "sejak": "2026-12-31T14:38:39.586Z",
-   "kode": [
-    {
-     "code": "omgomg",
-     "reward": null,
-     "baru": true,
-     "s": "523431713d",
+     "s": "8a9ece9916",
      "bukti": {
       "sumber": [
-       "Roblox Den"
+       "Beebom",
+       "Techwiser"
+      ],
+      "hadiahSumber": "Free Rewards",
+      "resmi": [
+       {
+        "asal": "Car Crushers 2 (event Roblox) (dimasukkan manual)",
+        "waktu": "2026-12-23T16:35:37Z",
+        "url": "https://www.roblox.com/events/8005824803743335184",
+        "teks": "Christmas Part 2\nUse code 'GIFTHUNT2026'"
+       },
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "…027'\n\nUpdate 93 (Christmas Updates):\n🏗️ 7 New Vehicles (New Top tier 4)\n🎅 Interactive story with Santa\n🎯 Christmas event with Crusher Gamemode, Target Attack & Gift Rain\n💥 New Gamepass: Titan Mode\n❄️ Facility Winter + Ice Races\n💰 Playtime rewards\n💛 Code GIFTHUNT2026\n➕ More in event desc!\n\nGenres: Physics Simulation, Car Destruction, Driving, Demolition Derby, Ragdoll Physics"
+       }
+      ]
+     }
+    },
+    {
+     "code": "XMASPART1",
+     "reward": null,
+     "s": "2ed1965b1b",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
       ],
       "resmi": []
      }
     },
     {
-     "code": "killallthebugs",
-     "reward": null,
-     "baru": true,
-     "s": "3e8b9a7673",
-     "putusan": "ok"
-    },
-    {
-     "code": "yonsiupdatesoon",
-     "reward": "250 Ghoul Points",
-     "s": "d015421469",
-     "putusan": "ok"
+     "code": "HITTHEORBS",
+     "reward": "2.4k Cash",
+     "s": "dc4a7ec198",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "2.4k Cash",
+      "resmi": []
+     }
     }
    ],
    "titip": [
     {
-     "code": "killallthebugs",
+     "code": "LAUNCHINTO2027",
      "reward": "",
-     "date": "2026-12-29T16:04:22.066Z",
-     "firstSeenAt": "2026-12-29T17:01:53.578Z"
-    },
-    {
-     "code": "omgomg",
-     "reward": "",
-     "denSejak": "2026-12-31T14:11:09.394Z",
-     "firstSeenAt": "2026-12-31T14:32:50.259Z",
-     "lemah": true,
-     "date": "2026-12-31T14:11:09.394Z"
+     "firstSeenAt": "2026-12-31T16:01:47.779Z",
+     "resmi": true,
+     "date": "2026-12-31T16:01:47.779Z"
     }
    ]
   }

@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T15:12:42.938Z",
+ "updatedAt": "2026-12-31T16:07:30.065Z",
  "v": 1,
  "jadwal": {
   "1-anime-destroy-planet": [
@@ -758,14 +758,6 @@
     "akhir": "2027-01-09T15:00:00.150Z"
    }
   ],
-  "car-crushers-2": [
-   {
-    "id": "6725460563715031632",
-    "judul": "New Years Event",
-    "mulai": "2026-12-31T16:00:42.432Z",
-    "akhir": "2027-01-07T16:00:42.432Z"
-   }
-  ],
   "car-dealership-tycoon": [
    {
     "id": "7765234152124842649",
@@ -984,6 +976,14 @@
     "judul": "Prehistoric Permafrost",
     "mulai": "2027-01-08T21:30:54.000Z",
     "akhir": "2027-01-11T21:30:54.000Z"
+   }
+  ],
+  "criminal-simulator": [
+   {
+    "id": "1339914059987944211",
+    "judul": "new map and heist",
+    "mulai": "2027-01-01T14:00:12.361Z",
+    "akhir": "2027-01-01T15:00:12.361Z"
    }
   ],
   "cross-country": [
@@ -1708,7 +1708,7 @@
    {
     "id": "6511932474419970733",
     "judul": "Update",
-    "mulai": "2026-12-31T16:00:52.446Z",
+    "mulai": "2026-12-31T16:30:52.446Z",
     "akhir": "2027-01-07T16:00:52.446Z"
    }
   ],
@@ -2032,14 +2032,6 @@
     "akhir": "2027-01-08T20:00:27.885Z"
    }
   ],
-  "native-southerner": [
-   {
-    "id": "6224274535938654986",
-    "judul": "New Year 2027 at Sea",
-    "mulai": "2026-12-31T16:00:02.787Z",
-    "akhir": "2027-01-08T17:00:02.787Z"
-   }
-  ],
   "night-rider": [
    {
     "id": "566058572151128624",
@@ -2256,6 +2248,14 @@
     "akhir": "2027-01-09T19:00:24.887Z"
    }
   ],
+  "project-souls": [
+   {
+    "id": "4357381198224425560",
+    "judul": "UPDATE",
+    "mulai": "2026-12-31T23:00:44.845Z",
+    "akhir": "2027-01-02T23:00:44.845Z"
+   }
+  ],
   "pull-a-seed": [
    {
     "id": "5939218105453642506",
@@ -2448,12 +2448,6 @@
   ],
   "roblox-cat-battles": [
    {
-    "id": "2565547896309154387",
-    "judul": "Admin Abuse",
-    "mulai": "2026-12-31T16:00:00.000Z",
-    "akhir": "2026-12-31T17:00:00.000Z"
-   },
-   {
     "id": "3217733416277639742",
     "judul": "New Year's Cats",
     "mulai": "2027-01-02T16:00:00.000Z",
@@ -2532,14 +2526,6 @@
     "akhir": "2027-01-20T05:00:58.808Z"
    }
   ],
-  "run-a-sari-sari-store": [
-   {
-    "id": "1912724721248633433",
-    "judul": "New Year Fireworks Show",
-    "mulai": "2026-12-31T15:30:08.852Z",
-    "akhir": "2026-12-31T18:40:08.852Z"
-   }
-  ],
   "sailor-piece": [
    {
     "id": "8216924844141445792",
@@ -2568,6 +2554,14 @@
     "judul": "THE GANG WARS UPDATE",
     "mulai": "2027-01-09T17:00:57.862Z",
     "akhir": "2027-01-11T17:00:57.862Z"
+   }
+  ],
+  "savannah-life": [
+   {
+    "id": "5437199331501409042",
+    "judul": "Meerkat",
+    "mulai": "2027-01-01T16:00:00.000Z",
+    "akhir": "2027-01-08T16:00:00.000Z"
    }
   ],
   "scp-architect-x": [
@@ -2838,14 +2832,6 @@
     "akhir": "2026-12-31T23:15:33.483Z"
    }
   ],
-  "steel-crossfire": [
-   {
-    "id": "3540031223107814160",
-    "judul": "New Year's Eve",
-    "mulai": "2026-12-31T16:00:45.466Z",
-    "akhir": "2027-01-07T16:00:45.466Z"
-   }
-  ],
   "stop-the-timer": [
    {
     "id": "3523386431686967893",
@@ -3020,12 +3006,6 @@
   ],
   "toilet-masters-tower-defense": [
    {
-    "id": "6392663644636840496",
-    "judul": "Toilet Master",
-    "mulai": "2026-12-31T16:00:08.745Z",
-    "akhir": "2027-01-01T22:00:08.745Z"
-   },
-   {
     "id": "2491925692080587333",
     "judul": "UPDATE 11",
     "mulai": "2027-01-09T14:00:21.333Z",
@@ -3167,7 +3147,7 @@
   "volleyballlegends": [
    {
     "id": "1145049891402285729",
-    "judul": "Something comes tomorrow",
+    "judul": "Something comes today",
     "mulai": "2026-12-31T16:30:08.993Z",
     "akhir": "2027-01-01T16:00:08.993Z"
    },
@@ -3350,14 +3330,6 @@
     "judul": "NEW YEARS UPDATE",
     "mulai": "2026-12-31T04:00:54.973Z",
     "akhir": "2027-01-05T22:00:54.973Z"
-   }
-  ],
-  "1-power-fruit-evolution": [
-   {
-    "id": "2185681619780764428",
-    "judul": "ADMIN ABUSE!",
-    "mulai": "2026-12-31T14:30:43.953Z",
-    "akhir": "2026-12-31T15:30:43.953Z"
    }
   ],
   "1-power-per-click": [
@@ -3668,14 +3640,6 @@
     "akhir": "2027-01-02T16:00:07.126Z"
    }
   ],
-  "army-commander-tycoon": [
-   {
-    "id": "7971141040996483736",
-    "judul": "New Year's Blast",
-    "mulai": "2026-12-31T14:55:12.504Z",
-    "akhir": "2026-12-31T15:15:12.504Z"
-   }
-  ],
   "arrow-a-dragon": [
    {
     "id": "2361901762885059210",
@@ -3728,14 +3692,6 @@
     "judul": "Backpacking Xmas",
     "mulai": "2026-12-22T23:45:35.791Z",
     "akhir": "2027-01-15T23:37:35.791Z"
-   }
-  ],
-  "backrooms": [
-   {
-    "id": "3461457901470745361",
-    "judul": "CHRISTMAS",
-    "mulai": "2026-12-18T17:05:50.447Z",
-    "akhir": "2026-12-31T16:00:50.447Z"
    }
   ],
   "backyard-power-tycoon": [
@@ -4210,6 +4166,12 @@
   ],
   "car-crushers-2": [
    {
+    "id": "6725460563715031632",
+    "judul": "New Years Event",
+    "mulai": "2026-12-31T16:00:42.432Z",
+    "akhir": "2027-01-07T16:00:42.432Z"
+   },
+   {
     "id": "8005824803743335184",
     "judul": "Christmas Part 2",
     "mulai": "2026-12-23T16:35:37.337Z",
@@ -4504,14 +4466,6 @@
     "akhir": "2027-01-02T19:00:16.905Z"
    }
   ],
-  "deep-fishing": [
-   {
-    "id": "2720719370247602957",
-    "judul": "CRYSTAL and FISH",
-    "mulai": "2026-12-27T16:00:58.105Z",
-    "akhir": "2026-12-31T16:00:58.105Z"
-   }
-  ],
   "defeat-anime-rng": [
    {
     "id": "2634608647512130133",
@@ -4534,14 +4488,6 @@
     "judul": "UPDATE + ADMIN ABUSE",
     "mulai": "2026-12-26T19:00:54.808Z",
     "akhir": "2027-01-02T19:00:54.808Z"
-   }
-  ],
-  "detective-duck": [
-   {
-    "id": "3067010857358721804",
-    "judul": "TRADER WEDNESDAY",
-    "mulai": "2026-12-30T16:00:00.000Z",
-    "akhir": "2026-12-31T16:00:00.000Z"
    }
   ],
   "dinosaur-simulator": [
@@ -4680,14 +4626,6 @@
     "judul": "GAME UPDATE!!!!!!",
     "mulai": "2026-12-21T18:35:42.710Z",
     "akhir": "2026-12-31T20:31:42.710Z"
-   }
-  ],
-  "dresstoimpress": [
-   {
-    "id": "7400047326986896146",
-    "judul": "Winter Update",
-    "mulai": "2026-12-12T16:15:29.405Z",
-    "akhir": "2026-12-31T16:00:29.405Z"
    }
   ],
   "drill-to-earths-core": [
@@ -4940,14 +4878,6 @@
     "judul": "UPDATE 2: CHRISTMAS",
     "mulai": "2026-12-18T17:30:11.428Z",
     "akhir": "2027-01-15T15:00:11.428Z"
-   }
-  ],
-  "firefighting-sim": [
-   {
-    "id": "5392541547598316175",
-    "judul": "CHRISTMAS UPDATE",
-    "mulai": "2026-12-25T17:00:29.822Z",
-    "akhir": "2026-12-31T16:00:29.822Z"
    }
   ],
   "fireworks-playground": [
@@ -5654,14 +5584,6 @@
     "akhir": "2027-01-04T20:00:18.961Z"
    }
   ],
-  "malam-sama-opah": [
-   {
-    "id": "4112151600429138483",
-    "judul": "SURVIVAL MODE",
-    "mulai": "2026-12-05T14:30:59.175Z",
-    "akhir": "2026-12-31T15:58:59.175Z"
-   }
-  ],
   "mechanic-legends-wffi": [
    {
     "id": "3729242458717029130",
@@ -5721,12 +5643,6 @@
    }
   ],
   "military-tycoon": [
-   {
-    "id": "6600226097137320715",
-    "judul": "GUNMAS SHOP",
-    "mulai": "2026-12-19T16:00:50.347Z",
-    "akhir": "2026-12-31T16:00:50.347Z"
-   },
    {
     "id": "7420983313631937208",
     "judul": "PROJECT A UPDATE!",
@@ -5910,6 +5826,14 @@
     "judul": "Christmas Update 2",
     "mulai": "2026-12-19T01:00:58.328Z",
     "akhir": "2027-01-01T07:55:58.328Z"
+   }
+  ],
+  "native-southerner": [
+   {
+    "id": "6224274535938654986",
+    "judul": "New Year 2027 at Sea",
+    "mulai": "2026-12-31T16:00:02.787Z",
+    "akhir": "2027-01-08T17:00:02.787Z"
    }
   ],
   "nebulous": [
@@ -6492,14 +6416,6 @@
     "akhir": "2027-01-08T20:00:55.603Z"
    }
   ],
-  "restaurant-tycoon-3": [
-   {
-    "id": "7229817108599800441",
-    "judul": "DJ Set Update",
-    "mulai": "2026-12-26T16:00:01.456Z",
-    "akhir": "2026-12-31T16:00:01.456Z"
-   }
-  ],
   "retrostudio": [
    {
     "id": "4536212857571902012",
@@ -6572,6 +6488,14 @@
     "judul": "EXHAUST TUNING, LOWRIDERS",
     "mulai": "2026-12-26T16:30:02.000Z",
     "akhir": "2027-01-09T16:00:00.000Z"
+   }
+  ],
+  "roblox-cat-battles": [
+   {
+    "id": "2565547896309154387",
+    "judul": "Admin Abuse",
+    "mulai": "2026-12-31T16:00:00.000Z",
+    "akhir": "2026-12-31T17:00:00.000Z"
    }
   ],
   "roblox-elementalism": [
@@ -6671,6 +6595,12 @@
    }
   ],
   "run-a-sari-sari-store": [
+   {
+    "id": "1912724721248633433",
+    "judul": "New Year Fireworks Show",
+    "mulai": "2026-12-31T15:30:08.852Z",
+    "akhir": "2026-12-31T18:40:08.852Z"
+   },
    {
     "id": "1538095359155372660",
     "judul": "Christmas Part 4",
@@ -7036,6 +6966,12 @@
     "judul": "CHRISTMAS!",
     "mulai": "2026-12-18T16:30:00.000Z",
     "akhir": "2027-01-02T16:00:10.552Z"
+   },
+   {
+    "id": "3540031223107814160",
+    "judul": "New Year's Eve",
+    "mulai": "2026-12-31T16:00:45.466Z",
+    "akhir": "2027-01-07T16:00:45.466Z"
    }
   ],
   "strafe-fps": [
@@ -7290,14 +7226,6 @@
     "akhir": "2027-01-09T19:34:57.031Z"
    }
   ],
-  "throw-a-coin": [
-   {
-    "id": "2154572790880141932",
-    "judul": "NEW YEARS EVE ADMIN ABUSE",
-    "mulai": "2026-12-31T14:30:36.846Z",
-    "akhir": "2026-12-31T15:30:36.846Z"
-   }
-  ],
   "throw-an-egg-into-space": [
    {
     "id": "7712504572108997375",
@@ -7340,6 +7268,14 @@
     "judul": "Gman5.0",
     "mulai": "2026-12-30T22:30:45.908Z",
     "akhir": "2026-12-31T18:45:45.908Z"
+   }
+  ],
+  "toilet-masters-tower-defense": [
+   {
+    "id": "6392663644636840496",
+    "judul": "Toilet Master",
+    "mulai": "2026-12-31T16:00:08.745Z",
+    "akhir": "2027-01-01T22:00:08.745Z"
    }
   ],
   "tower-defense-simulator": [

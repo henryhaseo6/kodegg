@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T15:21:38.372Z",
+ "updatedAt": "2026-12-31T16:07:30.057Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -5824,7 +5824,7 @@
   ],
   "gov": [
    {
-    "id": "1588212996478341246",
+    "id": "1588219554901786799",
     "waktu": "2026-12-31T15:10:43.103Z",
     "url": "https://discord.com/channels/946719263866101821/946719766758973460/1588212816844955924",
     "jenis": "event",
@@ -8583,6 +8583,22 @@
   ],
   "native-southerner": [
    {
+    "id": "1588225230660054663",
+    "waktu": "2026-12-31T16:00:02.787Z",
+    "url": "https://www.roblox.com/events/6224274535938654986",
+    "jenis": "event",
+    "sampai": "2027-01-08",
+    "selesai": "2027-01-08T17:00:02.787Z",
+    "judul": {
+     "id": "New Year 2027 at Sea",
+     "en": "New Year 2027 at Sea"
+    },
+    "isi": {
+     "id": "Ada pertunjukan tengah malam yang diputar langsung sekali saja pada malam 31 Desember. Masuk ke game sebelum pukul 11:45 PM (waktu Thailand, UTC+7) untuk ikut hitung mundur bersama.",
+     "en": "A live midnight show plays only once on the night of 31 December. Be in the game before 11:45 PM (Thailand time, UTC+7) to join the countdown together."
+    }
+   },
+   {
     "id": "1588206911336087667",
     "waktu": "2026-12-31T14:46:25.771Z",
     "url": "https://discord.com/channels/1570993525959565333/1571175711040077875/1588206704351248476",
@@ -11231,6 +11247,22 @@
   ],
   "roblox-cat-battles": [
    {
+    "id": "1588225218969743002",
+    "waktu": "2026-12-31T16:00:00.000Z",
+    "url": "https://www.roblox.com/events/2565547896309154387",
+    "jenis": "event",
+    "sampai": "2026-12-31",
+    "selesai": "2026-12-31T17:00:00.000Z",
+    "judul": {
+     "id": "Admin Abuse bersama para admin di Cat Battles",
+     "en": "Admin Abuse with the admins in Cat Battles"
+    },
+    "isi": {
+     "id": "Para admin mengambil alih Cat Battles dalam Admin Abuse yang berlangsung live pada Kamis, 31 Desember, pukul 11 AM Eastern.",
+     "en": "The admins take over Cat Battles for a live Admin Abuse on Thursday, 31 December, at 11 AM Eastern."
+    }
+   },
+   {
     "id": "1586413298163789466",
     "waktu": "2026-12-26T16:00:04.416Z",
     "url": "https://www.roblox.com/events/2565547896309154387",
@@ -11513,6 +11545,22 @@
    }
   ],
   "run-a-sari-sari-store": [
+   {
+    "id": "1588217706350561788",
+    "waktu": "2026-12-31T15:30:08.852Z",
+    "url": "https://www.roblox.com/events/1912724721248633433",
+    "jenis": "event",
+    "sampai": "2026-12-31",
+    "selesai": "2026-12-31T18:40:08.852Z",
+    "judul": {
+     "id": "New Year Fireworks Show dan Mother Rocket Launcher gratis",
+     "en": "New Year Fireworks Show and a free Mother Rocket Launcher"
+    },
+    "isi": {
+     "id": "Menyambut 2027, fireworks show 35 menit digelar di Event Area pukul 12:40 AM PHT. Pemain yang online saat tengah malam mendapat 50 Lucky Coins dan cash gift; main 10 menit antara 12:40 AM dan 2:40 AM PHT untuk Mother Rocket Launcher.",
+     "en": "To ring in 2027, a 35-minute fireworks show runs in the Event Area at 12:40 AM PHT. Players online at midnight get 50 Lucky Coins and a cash gift; play 10 minutes between 12:40 AM and 2:40 AM PHT to earn the Mother Rocket Launcher."
+    }
+   },
    {
     "id": "1585686181109113051",
     "waktu": "2026-12-24T15:50:46.201Z",
@@ -18040,7 +18088,14 @@
   "1588212700142375025": "df0eff799925",
   "1588208913630561741": "d5c1a6fca79f",
   "1588210315164832246": "3be29a4c254f",
-  "1588212996478341246": "dfcbb77b8aa9"
+  "1588212996478341246": "dfcbb77b8aa9",
+  "1588218235537334365": "db60208714aa",
+  "1588219554901786799": "dfcbb77b8aa9",
+  "1588225396943005587": "5d3043a43269",
+  "1588217706350561788": "87c196f74268",
+  "1588225218969743002": "ae597b3ac7f6",
+  "1588225230660054663": "3edcb868fdce",
+  "1588223310800494729": "4cb56b33d2c3"
  },
  "grupPada": [
   "2026-12-31T10:18:31.856Z",

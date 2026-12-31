@@ -1,10 +1,26 @@
 {
-  "updatedAt": "2026-12-31T15:01:36.518Z",
+  "updatedAt": "2026-12-31T16:01:43.485Z",
   "counts": {
     "active": 104,
     "archived": 200
   },
   "articles": [
+    {
+      "game": "hsr",
+      "gameName": "Honkai: Star Rail",
+      "title": {
+        "en": "Stellar Photography | Astral Express Livestream Returns",
+        "id": "Foto Perjalanan Antarbintang | Live Streaming Astral Express Hadir Kembali"
+      },
+      "excerpt": {
+        "en": "Share this moment with everyone and set forth together in laughter and smiles. The Astral Express livestream returns! \"Thanks for the likes and support, everyone! Presenting this n",
+        "id": "Bagikan momen ini ke semua orang, dan melangkahlah bersama dengan penuh tawa. Live streaming Astral Express hadir kembali! \"Terima kasih sudah menyukai dan memberi dukungan, semuan"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/31/97c1e0fa854c1795c9f7409f3c170fe5_3108962659765758715.jpg",
+      "url": "https://www.hoyolab.com/article/48006264",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-31T16:00:06.000Z"
+    },
     {
       "game": "tot",
       "gameName": "Tears of Themis",
@@ -1204,22 +1220,6 @@
       "url": "https://www.hoyolab.com/article/47856773",
       "source": "HoYoLAB",
       "publishedAt": "2026-12-18T08:09:57.000Z"
-    },
-    {
-      "game": "hsr",
-      "gameName": "Honkai: Star Rail",
-      "title": {
-        "en": "Keeping Up With Star Rail — Astra Yao: She's Astra, with an Astral Voice | Honkai: Star Rail",
-        "id": "Mendekati Star Rail — Astra Yao: Astra, dengan Suara Astral | Honkai: Star Rail"
-      },
-      "excerpt": {
-        "en": "Legend has it that on the final day of creating the cosmos, God declared, \"Let there be astral music!\" And so, Astra Yao was born. ※ The stats displayed in the combat demo is for r",
-        "id": "Legenda mengatakan bahwa pada hari terakhir penciptaan alam semesta, dewa berfirman, \"Jadilah musik astral!\" Maka lahirlah Astra Yao. ※ Nilai spesifik yang ditampilkan dalam demons"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/17/0/3563bfce4e8eaa579ce74ba4ddc2df1e_6529997423280846410.jpeg",
-      "url": "https://www.hoyolab.com/article/47838673",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-17T04:00:03.000Z"
     },
     {
       "game": "wuwa",
