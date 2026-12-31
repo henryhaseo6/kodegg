@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T10:18:31.863Z",
+ "updatedAt": "2026-12-31T10:21:34.583Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -10317,7 +10317,7 @@
   ],
   "r1999": [
    {
-    "id": "1588135386398589090",
+    "id": "1588138345765142654",
     "waktu": "2026-12-31T10:00:45.260Z",
     "url": "https://discord.com/channels/928141101846650890/1130791835606982686/1588134811837534321",
     "jenis": "event",
@@ -10327,8 +10327,18 @@
      "en": "Double Analysis"
     },
     "isi": {
-     "id": "Selama event, stage [Pneuma Analysis] memberi hadiah dua kali lipat, maksimal 4 kali per hari dan 20 kali selama event. Dua kemenangan [In-depth Analysis] harian tidak termasuk.",
-     "en": "During the event, [Pneuma Analysis] stages give double rewards, up to 4 times per day and 20 times in total. The two daily [In-depth Analysis] wins are not included."
+     "id": "Selama event, stage [Pneuma Analysis] memberi hadiah dua kali lipat, sampai 4 kali per hari dan 20 kali total. Dua kemenangan [In-depth Analysis] harianmu tidak termasuk.",
+     "en": "During the event, [Pneuma Analysis] stages give double rewards, up to 4 times per day and 20 times in total. Your two daily [In-depth Analysis] wins are not included."
+    },
+    "rincian": {
+     "id": [
+      "Waktu: 2 Januari 2027 pukul 05:00 sampai 12 Januari 2027 pukul 04:59 (UTC-5)",
+      "Batas: sampai 4 kali per hari, 20 kali total"
+     ],
+     "en": [
+      "Time: 2 January 2027 at 05:00 until 12 January 2027 at 04:59 (UTC-5)",
+      "Limit: up to 4 times per day, 20 times in total"
+     ]
     }
    },
    {
@@ -17778,7 +17788,9 @@
   "1586752228008466209": "b4b40ba248dd",
   "1587217434707604184": "74d18df8ee21",
   "1587905147403592026": "8d7959b77d0f",
-  "1587926047826764471": "b0b9a2cbcc14"
+  "1587926047826764471": "b0b9a2cbcc14",
+  "1588139930901684319": "c02993aa470d",
+  "1588138345765142654": "ca01acacd909"
  },
  "grupPada": [
   "2026-12-31T10:18:31.856Z",
