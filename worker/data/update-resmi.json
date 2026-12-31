@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T16:07:30.057Z",
+ "updatedAt": "2026-12-31T16:12:05.684Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -14185,6 +14185,21 @@
   ],
   "tlon": [
    {
+    "id": "1588226344339116245",
+    "waktu": "2026-12-31T16:01:09.155Z",
+    "url": "https://discord.com/channels/961211379472293908/961501958223577178/1588225509026955297",
+    "jenis": "event",
+    "sampai": "2027-01-14",
+    "judul": {
+     "id": "Earthbound Wanderer: Edgeworthia",
+     "en": "Earthbound Wanderer: Edgeworthia"
+    },
+    "isi": {
+     "id": "Event Earthbound Wanderer: Edgeworthia berlangsung dari 1 Januari 2027 pukul 05:00 sampai 14 Januari 2027 pukul 23:59 (waktu server). Event tidak berlaku untuk semua server.",
+     "en": "The Earthbound Wanderer: Edgeworthia event runs from 1 January 2027 at 05:00 until 14 January 2027 at 23:59 (server time). The event does not apply to all servers."
+    }
+   },
+   {
     "id": "1588019021113196769",
     "waktu": "2026-12-31T01:30:59.615Z",
     "url": "https://discord.com/channels/961211379472293908/961485134010408980/1588006526344372264",
@@ -18095,7 +18110,12 @@
   "1588217706350561788": "87c196f74268",
   "1588225218969743002": "ae597b3ac7f6",
   "1588225230660054663": "3edcb868fdce",
-  "1588223310800494729": "4cb56b33d2c3"
+  "1588223310800494729": "4cb56b33d2c3",
+  "1588226270104387625": "e9edd86be2e1",
+  "1588226295290929327": "525495fc1efd",
+  "1588226452766330974": "4151f4752bed",
+  "1588226391717970193": "4fec7199c45a",
+  "1588226344339116245": "3a2896cc70cc"
  },
  "grupPada": [
   "2026-12-31T10:18:31.856Z",
