@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T06:01:16.019Z",
+ "updatedAt": "2026-12-31T07:01:12.800Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -24,13 +24,13 @@
   "1587800388726427859"
  ],
  "lastIds": {
-  "1582806347139907654": "1587693802250838138",
-  "1582830229150499087": "1588070320416493630",
+  "1582806347139907654": "1588080853978845186",
+  "1582830229150499087": "1588081145197756551",
   "1583047144301006979": "1588061049872056354",
   "1583056298260439101": "1586611602621333596",
   "1583072703068373043": "1588018335122202628",
   "1583100724567609525": "1584285119391338707",
-  "1583708059933614231": "1588019021113196769",
+  "1583708059933614231": "1588078014778966189",
   "1583710403215630387": "1588049816108146689",
   "1583839939781599292": "1587972299863363726",
   "1584088213268594859": "1588060693133922429",
@@ -1905,42 +1905,6 @@
    "kandidat": [],
    "cuplikan": "**MERRY CHRISTMAS EVERYONE** I hope everyone has an enjoyable Christmas today the 24th and the 25th depending on where you are. And remember to use codes \"candycane\" and \"TheBestGift\" for some in game cash and candy canes! Merry Christmas from the **Mechanic Legends** team.",
    "ai": true
-  },
-  {
-   "id": "1585711839197536481",
-   "waktu": "2026-12-24T17:32:43.566000+00:00",
-   "game": "mlbb",
-   "platform": "mobile",
-   "server": "Mobile Legends: Bang Bang",
-   "url": "https://discord.com/channels/342452785658331137/499431303482179584/1585692627414556892",
-   "channelAsal": "Mobile Legends: Bang Bang #official-news",
-   "kode": [],
-   "kandidat": [],
-   "cuplikan": "The Stellar Summon update is now live! Lightborn series skins join the prize pool for a limited time! Get Alucard \"Lightborn - Striker\", Tigreal \"Lightborn - Defender\", Fanny \"Lightborn - Ranger\", Harith \"Lightborn - Inspirer\", and Granger \"Lightborn - Overrider\". Your first Stel"
-  },
-  {
-   "id": "1585711840304828417",
-   "waktu": "2026-12-24T17:32:43.830000+00:00",
-   "game": "mlbb",
-   "platform": "mobile",
-   "server": "Mobile Legends: Bang Bang",
-   "url": "https://discord.com/channels/342452785658331137/499431303482179584/1585692293459878010",
-   "channelAsal": "Mobile Legends: Bang Bang #official-news",
-   "kode": [],
-   "kandidat": [],
-   "cuplikan": "Martis \"Capricorn\" skin returns for a limited time! Enjoy 30% OFF in the first week. Join the event now! Event period: 12/22 - 01/19 <:b9:853296952643944652> -# #MobileLegendsBangBang <:b9:853296952643944652>"
-  },
-  {
-   "id": "1585711849549074493",
-   "waktu": "2026-12-24T17:32:46.034000+00:00",
-   "game": "mlbb",
-   "platform": "mobile",
-   "server": "Mobile Legends: Bang Bang",
-   "url": "https://discord.com/channels/342452785658331137/499431303482179584/1585688526534484038",
-   "channelAsal": "Mobile Legends: Bang Bang #official-news",
-   "kode": [],
-   "kandidat": [],
-   "cuplikan": "MLBB × Avatar: The Last Airbender Lucky Flip is now live! Join for a chance to get the collab-exclusive skin Kadita \"Katara\". The collab-exclusive Recall Effect Pack, Killing Notification Pack, and Interactive Effect Pack are also available in the in-game Shop for a limited time!"
   },
   {
    "id": "1585713229978406983",
@@ -20813,7 +20777,45 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "🎆 **Hello 2027! Cabala New Year Resolutions!** ✨ Happy New Year, Adventurers! 🎉 A brand-new year has arrived in Cabala, bringing fresh adventures, new Flower Fairies, and endless possibilities! 🌟 What is your biggest goal or wish in The Legend of Neverland for 2027? Whether it",
+   "ai": true,
+   "dihapus": true
+  },
+  {
+   "id": "1588078014778966189",
+   "waktu": "2026-12-31T06:15:03.786000+00:00",
+   "game": "tlon",
+   "platform": "mobile",
+   "server": "The Legend of Neverland Global",
+   "url": "https://discord.com/channels/961211379472293908/961502853611003914/1588070228040876074",
+   "channelAsal": "The Legend of Neverland Global #🎡┇event",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "🎆 **Hello 2027! Cabala New Year Resolutions!** ✨ Happy New Year, Adventurers! 🎉 A brand-new year has arrived in Cabala, bringing fresh adventures, new Flower Fairies, and endless possibilities! 🌟 What is your biggest goal or wish in The Legend of Neverland for 2027? Whether it"
+  },
+  {
+   "id": "1588080853978845186",
+   "waktu": "2026-12-31T06:26:20.704000+00:00",
+   "game": "bee-swarm-simulator",
+   "platform": "roblox",
+   "server": "Bee Swarm Simulator",
+   "url": "https://discord.com/channels/427553293862961153/427560506832715796/1587962542007787735",
+   "channelAsal": "Bee Swarm Simulator #game-news",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "I've been made aware of the issue where goo is not increased by critical hits. After examining the current code and code from backups, this has been the case since goo's introduction in May 2018. Goo is calculated and applied before the calculation and application of critical hit",
    "ai": true
+  },
+  {
+   "id": "1588081145197756551",
+   "waktu": "2026-12-31T06:27:30.136000+00:00",
+   "game": "gi",
+   "platform": "mobile",
+   "server": "Genshin Impact Official",
+   "url": "https://discord.com/channels/522681957373575168/587911855448653825/1588044445167788183",
+   "channelAsal": "Genshin Impact Official #genshin-twitter",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "https://vxtwitter.com/GenshinImpact/status/2138485296593346777 Happy Birthday, Zhongli! #GenshinImpact #Zhongli There's an art to knowing just when to pour the tea. A moment too late, and it turns bitter. A moment too soon, and its flavor has yet to fully develop. Here, try some."
   }
  ]
 }
