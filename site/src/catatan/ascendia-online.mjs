@@ -22,21 +22,21 @@ export default {
       en: "Ascendia Online builds and tier list, the route from level 1 to 200, the Krampus event, boss locations, AFK and the Market.",
     },
   },
-  diperbarui: "2026-12-27T18:16:00Z",
+  diperbarui: "2026-12-31T14:22:00Z",
   ringkas: {
     id: "Ascendia Online adalah MMORPG di Roblox dari Joycade Studios, dengan dunia yang dibagi per floor dan terinspirasi dari Swordburst 2. Gamenya dibuka untuk umum 27 November 2026 dan sudah dikunjungi lebih dari 4 juta kali. Update besarnya keluar setiap Sabtu. Kodenya memberi race, lineage, dan blessing spins, atau drop rate 3x.",
     en: "Ascendia Online is an MMORPG on Roblox by Joycade Studios, with a world split into floors and inspired by Swordburst 2. It went public on 27 November 2026 and has passed 4 million visits. Big updates arrive every Saturday. Its codes give race, lineage and blessing spins, or a 3x drop rate.",
   },
   mendatang: [
     {
-      sampai: "2026-12-28T14:38:00Z",
-      id: ["ANUBISFIX berakhir sekitar 28 Desember, 21.38 WIB", "Jamnya dihitung dari pengumuman developer."],
-      en: ["ANUBISFIX ends around 28 December, 14:38 UTC", "The time is counted from the developer's announcement."],
-    },
-    {
       sampai: "2027-01-01T07:31:00Z",
       id: ["UPDATESOON berlaku seminggu, sampai sekitar 1 Januari, 14.31 WIB", "Hadiahnya 5 Race Spins dan 2 Blessing Spins. Jamnya dihitung dari pengumuman 25 Desember, karena developer cuma menulis kodenya berlaku 1 minggu."],
       en: ["UPDATESOON lasts a week, until around 1 January, 07:31 UTC", "It gives 5 Race Spins and 2 Blessing Spins. The time is counted from the 25 December announcement, because the developer only wrote that the code lasts 1 week."],
+    },
+    {
+      sampai: "2027-01-03T13:55:00Z",
+      id: ["NEWYEARS berlaku 3 hari, sampai sekitar 3 Januari, 20.55 WIB", "Kodenya butuh minimal level 100. Hadiahnya 3x droprates, 3x marks, dan 3x xpboost, masing-masing 1 jam. Jamnya dihitung dari pengumuman 31 Desember, karena developer cuma menulis kodenya berlaku 3 hari."],
+      en: ["NEWYEARS lasts 3 days, until around 3 January, 13:55 UTC", "The code needs at least level 100. It gives 3x droprates, 3x marks and 3x xpboost, 1 hour each. The time is counted from the 31 December announcement, because the developer only wrote that the code lasts 3 days."],
     },
     {
       // Developer di #general, 27 Des 2026 04.05 UTC: "gonna be added wit floor 4 on saturday".
@@ -55,8 +55,8 @@ export default {
     { kode: "FADE", id: "semuanya huruf besar", en: "all capitals" },
   ],
   ditolak: {
-    id: "Kode XMAS memang tidak jalan. Developer sendiri yang menulisnya di Discord, jadi pakai kode Natal yang lain. Kodenya dimasukkan lewat Settings, lalu Codes. Beberapa kode cuma berlaku 1 hari sampai seminggu, dan yang dibagikan di acara Discord dibatasi 500 pemakaian.",
-    en: "The code XMAS does not work. The developer said so on Discord, so use the other Christmas codes. Codes go in Settings, then Codes. Some only last from a day to a week, and the ones shared at Discord events are limited to 500 uses.",
+    id: "Kode XMAS memang tidak jalan. Developer sendiri yang menulisnya di Discord, jadi pakai kode Natal yang lain. NEWYEARS baru bisa dipakai mulai level 100. Kodenya dimasukkan lewat Settings, lalu Codes. Beberapa kode cuma berlaku 1 hari sampai seminggu, dan yang dibagikan di acara Discord dibatasi 500 pemakaian.",
+    en: "The code XMAS does not work. The developer said so on Discord, so use the other Christmas codes. NEWYEARS needs at least level 100. Codes go in Settings, then Codes. Some only last from a day to a week, and the ones shared at Discord events are limited to 500 uses.",
   },
   tier: {
     judul: { id: "Race, Lineage, dan Blessing terbaik", en: "Best Races, Lineages and Blessings" },
