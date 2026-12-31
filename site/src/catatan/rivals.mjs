@@ -43,11 +43,11 @@ export default {
   },
   gambarMilik: "Nosniy Games",
   gambarAsal: t("dari pengumuman resminya di Discord dan halaman Roblox-nya. Screenshot-nya dari pemain", "comes from its official Discord announcements and Roblox page. The screenshots are by players"),
-  diperbarui: "2026-12-31T10:21:00Z",
+  diperbarui: "2026-12-31T10:30:00Z",
   // Penjelasan di "Riwayat perubahan" (lib/log-panduan.mjs); waktu = diperbarui editannya.
   revisi: [
-    { waktu: "2026-12-31T10:21:00Z", di: ["panduan"], id: "Ditambah: stat semua senjata, balance Update 26, dan tujuh halaman topik. Dibetulkan: kode FREE terakhir yang jalan di wiki adalah FREE210, bukan FREE211.", en: "Added: stats for every weapon, the Update 26 balance changes and seven topic pages. Corrected: the last FREE code the wiki lists as working is FREE210, not FREE211." },
-    { waktu: "2026-12-31T10:21:00Z", di: ["update"], id: "Ditambah: perubahan Sniper, Wildcat, Knife, dan Uzi di Update 26, menurut wiki komunitas.", en: "Added: the Sniper, Wildcat, Knife and Uzi changes in Update 26, according to the community wiki." },
+    { waktu: "2026-12-31T10:30:00Z", di: ["panduan"], id: "Ditambah: stat semua senjata, balance Update 26, dan tujuh halaman topik. Dibetulkan: kode FREE terakhir yang jalan di wiki adalah FREE210, bukan FREE211.", en: "Added: stats for every weapon, the Update 26 balance changes and seven topic pages. Corrected: the last FREE code the wiki lists as working is FREE210, not FREE211." },
+    { waktu: "2026-12-31T10:30:00Z", di: ["update"], id: "Ditambah: perubahan Sniper, Wildcat, Knife, dan Uzi di Update 26, menurut wiki komunitas.", en: "Added: the Sniper, Wildcat, Knife and Uzi changes in Update 26, according to the community wiki." },
   ],
   ringkas: t(
     "RIVALS adalah game tembak-menembak di Roblox dari Nosniy Games. Dua tim beradu dari 1v1 sampai 5v5, dan tim pertama yang memenangkan 5 ronde menang. Gamenya rilis Juni 2024, sudah melewati 20 miliar kunjungan, dan memenangkan Best Shooter di Roblox Innovation Awards dua tahun berturut-turut.",
@@ -61,8 +61,8 @@ export default {
     },
     {
       sampai: "2027-01-09T02:00:00Z",
-      id: ["Festive Event sampai 9 Januari", "Rivalsmas berakhir 9 Januari pukul 09.00 WIB. Menurut pemain, Advent Calendar-nya sudah selesai pada 25 Desember."],
-      en: ["Festive Event until 9 January", "Rivalsmas ends on 9 January, 02:00 UTC. Players say its Advent Calendar already finished on 25 December."],
+      id: ["Festive Event sampai 9 Januari", "Rivalsmas berakhir 9 Januari pukul 09.00 WIB. Menurut seorang pemain, Advent Calendar-nya sudah selesai pada 25 Desember."],
+      en: ["Festive Event until 9 January", "Rivalsmas ends on 9 January, 02:00 UTC. One player says its Advent Calendar already finished on 25 December."],
     },
     {
       sampai: "2027-01-22T21:00:00Z",
@@ -156,7 +156,7 @@ export default {
           ["Crossbow", "37,5", "1, 1,15 detik", "4, headshot 2"],
           ["Shotgun", "10 x 8 sampai 10 x 4,5", "7", "2"],
           ["Sniper", "50", "4, 1,80 detik", "3, headshot 1"],
-          ["Wildcat", "8 sampai 4", "30, 0,78 lalu 1,56 detik", "19"],
+          ["Wildcat", "8 sampai 4 (atau 6)", "30, 0,78 lalu 1,56 detik", "19"],
           ["Gunblade", "45, tebasan 35", "12", "4"],
           ["RPG", "Ledakan 50", "1, 1,04 detik", "3 ledakan, kena langsung 2"],
           ["Flamethrower", "85 per detik", "100, terisi sendiri", "Sekitar 2 detik"],
@@ -174,7 +174,7 @@ export default {
           ["Crossbow", "37.5", "1, 1.15 s", "4, headshots 2"],
           ["Shotgun", "10 x 8 to 10 x 4.5", "7", "2"],
           ["Sniper", "50", "4, 1.80 s", "3, headshot 1"],
-          ["Wildcat", "8 to 4", "30, 0.78 then 1.56 s", "19"],
+          ["Wildcat", "8 to 4 (or 6)", "30, 0.78 then 1.56 s", "19"],
           ["Gunblade", "45, slash 35", "12", "4"],
           ["RPG", "Blast 50", "1, 1.04 s", "3 blasts, direct hits 2"],
           ["Flamethrower", "85 per second", "100, refills", "About 2 seconds"],
@@ -201,7 +201,7 @@ export default {
           ["Revolver", "30 sampai 15", "6, 1,80 detik", "5, headshot 4"],
           ["Daggers", "2 x 20", "2, 0,15 detik", "4 lemparan"],
           ["Slingshot", "8", "99", "19"],
-          ["Exogun", "20, ledakan 10", "6, 0,65 detik", "8"],
+          ["Exogun", "20 sampai 4, ledakan 10 sampai 2", "6, 0,65 detik", "8"],
           ["Energy Pistols", "2,1", "Tak terbatas", "72"],
           ["Warper", "Tidak ada", "Portal", "-"],
         ],
@@ -214,7 +214,7 @@ export default {
           ["Revolver", "30 to 15", "6, 1.80 s", "5, headshots 4"],
           ["Daggers", "2 x 20", "2, 0.15 s", "4 throws"],
           ["Slingshot", "8", "99", "19"],
-          ["Exogun", "20, blast 10", "6, 0.65 s", "8"],
+          ["Exogun", "20 to 4, blast 10 to 2", "6, 0.65 s", "8"],
           ["Energy Pistols", "2.1", "Unlimited", "72"],
           ["Warper", "None", "Portals", "-"],
         ],
@@ -332,7 +332,7 @@ export default {
       kolom: { id: ["Senjata", "Perubahan"], en: ["Weapon", "Change"] },
       data: {
         id: [
-          ["Wildcat", "Damage 10 jadi 9, critical 13 jadi 12, kecepatan gerak +10% jadi +5%"],
+          ["Wildcat", "Damage 10 jadi 9, critical 13 jadi 12, kecepatan gerak +10% jadi +5%, tapi damage terendahnya naik 3 jadi 6"],
           ["Energy Rifle", "Critical 25 jadi 60, tapi hanya lewat pantulan. Headshot langsung tidak critical lagi"],
           ["Permafrost", "Cooldown 0,20 jadi 0,15 detik. Butuh 10 stack slow, dari 8"],
           ["Assault Rifle", "Damage jarak jauh 3 jadi 6"],
@@ -343,12 +343,12 @@ export default {
           ["Shotgun, Shorty", "Damage jarak jauh per peluru 2,7 jadi 4,5"],
           ["Minigun", "Damage jarak jauh 4 jadi 5"],
           ["Paintball Gun", "Cipratan Paint Grenade bertahan 5 detik, dari 2,5"],
-          ["Grappler", "Mendapat 1 double jump"],
+          ["Grappler", "Mendapat 1 double jump, tapi lawan yang kena kait langsung menghadapmu"],
           ["Spear", "Spear yang dilempar bisa dipungut lagi"],
           ["Warpstone", "Bisa diaktifkan lagi untuk warp di udara"],
         ],
         en: [
-          ["Wildcat", "Damage 10 to 9, critical 13 to 12, move speed +10% to +5%"],
+          ["Wildcat", "Damage 10 to 9, critical 13 to 12, move speed +10% to +5%, but its lowest damage went up from 3 to 6"],
           ["Energy Rifle", "Critical 25 to 60, but only off a bounce. Direct headshots no longer crit"],
           ["Permafrost", "Cooldown 0.20 to 0.15 seconds. Needs 10 slow stacks, up from 8"],
           ["Assault Rifle", "Long-range damage 3 to 6"],
@@ -359,7 +359,7 @@ export default {
           ["Shotgun, Shorty", "Long-range damage per pellet 2.7 to 4.5"],
           ["Minigun", "Long-range damage 4 to 5"],
           ["Paintball Gun", "Paint Grenade splatter lasts 5 seconds, up from 2.5"],
-          ["Grappler", "Gains 1 double jump"],
+          ["Grappler", "Gains 1 double jump, but a hooked enemy now faces you at once"],
           ["Spear", "Thrown Spears can be picked up again"],
           ["Warpstone", "Can be reactivated to warp in mid-air"],
         ],
@@ -432,7 +432,7 @@ export default {
       utama: { posisi: 50, ...t("Pemain RIVALS menembakkan Assault Rifle, dari art official", "A RIVALS player firing an Assault Rifle, from the official art") },
       fakta: [
         [t("Gratis", "Free"), t("Assault Rifle", "Assault Rifle")],
-        [t("Termurah", "Cheapest"), t("Bow, 15 Key", "Bow, 15 Keys")],
+        [t("Berbayar termurah", "Cheapest to buy"), t("Bow, 15 Key", "Bow, 15 Keys")],
         [t("Eliminasi satu tembakan", "One-shot elimination"), t("Headshot Sniper, 75 Key", "Sniper headshot, 75 Keys")],
         [t("Termahal", "Most expensive"), t("Distortion, 700 Key", "Distortion, 700 Keys")],
       ],
@@ -458,7 +458,7 @@ export default {
       utama: { posisi: 50, ...t("Satchel dilempar ke lawan, dari art official", "A Satchel thrown at an enemy, from the official art") },
       fakta: [
         [t("Gratis", "Free"), t("Grenade, dan Jump Pad lewat 9 Jump Shard", "Grenade, and the Jump Pad with 9 Jump Shards")],
-        [t("Termurah", "Cheapest"), t("Smoke Grenade, 10 Key", "Smoke Grenade, 10 Keys")],
+        [t("Berbayar termurah", "Cheapest to buy"), t("Smoke Grenade, 10 Key", "Smoke Grenade, 10 Keys")],
         [t("Memulihkan HP", "Healing"), t("Medkit, 70 atau 25 HP", "Medkit, 70 or 25 HP")],
         [t("Untuk tim", "For the team"), t("War Horn dan Holodome", "War Horn and Holodome")],
       ],
@@ -520,7 +520,7 @@ export default {
       ket: t("Angkanya dari wiki komunitas, 31 Desember 2026.", "Numbers from the community wiki, 31 December 2026."),
       baris: [
         { nama: "Daily Tasks", kelas: "free-keys", id: "6 Key per hari: main 5 duel, eliminasi 15 pemain, dan menangkan 2 duel.", en: "6 Keys per day: play 5 duels, eliminate 15 players and win 2 duels." },
-        { nama: "Contracts", kelas: "free-keys", id: "Tiap senjata baru mengembalikan 2 Key: 1 setelah 5 menit dipakai, dan 1 dari contract pertamanya.", en: "Every new weapon pays back 2 Keys: 1 after 5 minutes of use, and 1 from its first contract." },
+        { nama: "Contracts", kelas: "free-keys", id: "Tiap senjata baru mengembalikan 2 Key: 1 setelah 5 menit ada di loadout-mu, dan 1 dari contract pertamanya.", en: "Every new weapon pays back 2 Keys: 1 after 5 minutes in your loadout, and 1 from its first contract." },
         { nama: "Prize Wheel", kelas: "free-keys", id: "Dari Daily Tasks di hari ke-2, 4, 6, dan 7. Bisa berisi 4 atau 10 Key.", en: "From your Daily Tasks on days 2, 4, 6 and 7. It can hold 4 or 10 Keys." },
         { nama: t("Kode like", "Like codes"), id: "Papan di lobby menampilkan kode FREE terbaru. Hadiahnya 3 Key.", en: "The board in the lobby shows the newest FREE code. It gives 3 Keys." },
       ],
@@ -572,8 +572,8 @@ export default {
     },
     {
       soal: "kode",
-      id: ["Apa hadiah kode ELBILLUG?", "Tidak ada. Kalau dibaca terbalik, tulisannya GULLIBLE, artinya orang yang gampang percaya. Kodenya memang lelucon dari developer."],
-      en: ["What does the code ELBILLUG give?", "Nothing. Read it backwards and you get GULLIBLE. The code is a joke from the developers."],
+      id: ["Apa hadiah kode ELBILLUG?", "Tidak ada. Kalau dibaca terbalik, tulisannya GULLIBLE, artinya orang yang gampang percaya. Awalnya ini lelucon para pemain, lalu benar-benar dimasukkan ke dalam game."],
+      en: ["What does the code ELBILLUG give?", "Nothing. Read it backwards and you get GULLIBLE. It started as a joke among players, and was later really added to the game."],
     },
     {
       id: ["Senjata apa yang sebaiknya dibeli dulu?", "Tidak ada jawaban resmi. Saran kami: Scythe (40 Key) karena dash-nya berguna di mana saja, lalu Smoke Grenade (10 Key) dan Revolver (25 Key). Assault Rifle gratis cukup sebagai primary. Coba dulu di Shooting Range, senjata yang terkunci juga bisa dipakai di sana."],
@@ -584,16 +584,16 @@ export default {
       en: ["Why can't I use my Advent Key?", "Several players reported the same on 30 and 31 December 2026. One player explains that the calendar is over, with 25 December as its last day, so leftover Advent Keys no longer do anything. The developers have not commented."],
     },
     {
-      id: ["Assault Rifle atau Wildcat, mana yang lebih bagus?", "Dari dekat keduanya hampir sama cepat sejak Update 26. Dari jauh Assault Rifle lebih kuat: 6 damage di 150 studs, sedangkan Wildcat cuma 4 sejak 80 studs. Assault Rifle juga gratis."],
-      en: ["Assault Rifle or Wildcat, which is better?", "Up close they are almost equally fast since Update 26. From afar the Assault Rifle is stronger: 6 damage at 150 studs, while the Wildcat drops to 4 from 80 studs. The Assault Rifle is also free."],
+      id: ["Assault Rifle atau Wildcat, mana yang lebih bagus?", "Dari dekat keduanya hampir sama cepat sejak Update 26. Di jarak menengah Assault Rifle unggul: sekitar 10 damage per tembakan di 80 studs, sedangkan Wildcat sudah turun ke 4 atau 6. Assault Rifle juga gratis."],
+      en: ["Assault Rifle or Wildcat, which is better?", "Up close they are almost equally fast since Update 26. At medium range the Assault Rifle is ahead: about 10 damage per shot at 80 studs, while the Wildcat is already down to 4 or 6. The Assault Rifle is also free."],
     },
     {
       id: ["Bisakah main Ranked tanpa Robux?", "Bisa. Capai level 100, selesaikan 50 task, menangkan 10 duel biasa, lakukan age check, dan pakai akun yang berumur minimal 30 hari. Level 100 yang paling lama."],
       en: ["Can I play Ranked without Robux?", "Yes. Reach level 100, complete 50 tasks, win 10 normal duels, do the age check and use an account that is at least 30 days old. Level 100 takes the longest."],
     },
     {
-      id: ["Berapa HP pemain di RIVALS?", "150. Karena itu satu headshot Sniper (150 damage) langsung mengeliminasi, dan Assault Rifle butuh 13 tembakan ke badan dari dekat."],
-      en: ["How much health do players have in RIVALS?", "150. That is why one Sniper headshot (150 damage) eliminates at once, and the Assault Rifle needs 13 body shots up close."],
+      id: ["Berapa HP pemain di RIVALS?", "150 di duel, dan 100 di Free For All, Team Deathmatch, dan Gun Game. Karena itu, di duel, satu headshot Sniper (150 damage) langsung mengeliminasi, dan Assault Rifle butuh 13 tembakan ke badan dari dekat."],
+      en: ["How much health do players have in RIVALS?", "150 in duels, and 100 in Free For All, Team Deathmatch and Gun Game. That is why, in duels, one Sniper headshot (150 damage) eliminates at once, and the Assault Rifle needs 13 body shots up close."],
     },
     {
       id: ["Apa yang membuat akun RIVALS dibanned?", "Developer menyebut script, FFlags, memetakan ulang input untuk mendapat aim assist, dan melewati efek Flashbang atau Smoke Grenade sebagai alasan ban permanen."],

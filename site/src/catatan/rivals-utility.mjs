@@ -47,8 +47,8 @@ export const utility = {
       id: "Menutup garis pandang dan memadamkan api. Jawaban termurah untuk Sniper dan Flamethrower.",
       en: "Blocks sightlines and puts out fire. The cheapest answer to Snipers and Flamethrowers.",
       butir: {
-        id: ["3 smoke, masing-masing beradius 24 studs selama 15 detik.", "Semua orang di dalamnya sulit melihat, termasuk kamu dan timmu.", "Smoke kedua di tempat yang sama memperbesar awannya.", "Tidak bisa dipakai di Free For All dan Team Deathmatch."],
-        en: ["3 smokes, each with a 24 stud radius for 15 seconds.", "Everyone inside struggles to see, including you and your team.", "A second smoke in the same spot makes the cloud bigger.", "You cannot use it in Free For All or Team Deathmatch."],
+        id: ["3 smoke, masing-masing beradius 24 studs selama 15 detik.", "Semua orang di dalamnya tidak bisa melihat sama sekali, termasuk kamu dan timmu.", "Smoke kedua di tempat yang sama memperbesar awannya.", "Tidak bisa dipakai di Free For All dan Team Deathmatch."],
+        en: ["3 smokes, each with a 24 stud radius for 15 seconds.", "Everyone inside is completely blinded, including you and your team.", "A second smoke in the same spot makes the cloud bigger.", "You cannot use it in Free For All or Team Deathmatch."],
       },
     },
     {
@@ -56,8 +56,8 @@ export const utility = {
       id: "Membutakan lawan 3 detik. Kesalahan paling umum adalah ikut buta sendiri.",
       en: "Blinds enemies for 3 seconds. The most common mistake is blinding yourself too.",
       butir: {
-        id: ["2 Flashbang, meledak 1,5 detik setelah dilempar.", "Lempar lurus ke atas, lalu tetap lihat ke depan. Lawan yang menghadapmu buta, kamu dan timmu tidak.", "Menghilangkan efeknya dengan cheat berujung ban permanen."],
-        en: ["2 Flashbangs that go off 1.5 seconds after you throw them.", "Throw it straight up and keep looking ahead. Enemies facing you go blind, you and your team do not.", "Removing the effect with cheats leads to a permanent ban."],
+        id: ["2 Flashbang, meledak 1,5 detik setelah dilempar.", "Lempar lurus ke atas, lalu tetap lihat ke depan. Lawan yang menghadapmu buta, kamu dan timmu tidak.", "Menghilangkan efeknya dengan cheat berujung ban permanen.", "Tidak bisa dipakai di Free For All atau Team Deathmatch."],
+        en: ["2 Flashbangs that go off 1.5 seconds after you throw them.", "Throw it straight up and keep looking ahead. Enemies facing you go blind, you and your team do not.", "Removing the effect with cheats leads to a permanent ban.", "You cannot use it in Free For All or Team Deathmatch."],
       },
     },
     {
@@ -136,8 +136,8 @@ export const utility = {
     },
     {
       nama: t("Apakah Medkit wajib untuk Ranked?", "Is the Medkit a must for Ranked?"),
-      id: "Tidak wajib. Tapi banyak pemain memakainya, dan senjata ini sering di-ban.",
-      en: "No. But many players use it, and it is often banned.",
+      id: "Tidak wajib. Tapi beberapa pemain memasukkannya ke loadout Ranked, dan ada juga yang mem-ban-nya.",
+      en: "No. But some players put it in their Ranked loadout, and others ban it.",
       butir: {
         id: ["Nilainya paling besar di 1v1: 70 HP hampir setengah dari HP penuh.", "Di 2v2 dan 3v3, War Horn dan Holodome membantu seluruh tim dengan harga jauh lebih murah.", "Siapkan utility kedua, karena Medkit-mu bisa hilang di tahap ban."],
         en: ["It is worth most in 1v1: 70 HP is almost half of full health.", "In 2v2 and 3v3 the War Horn and Holodome help the whole team for far fewer Keys.", "Have a second utility ready, because you can lose the Medkit in the ban phase."],
@@ -157,8 +157,8 @@ export const utility = {
       id: "Kait untuk naik ke dinding dalam sekejap, atau menarik lawan ke arahmu.",
       en: "A hook that zips you up walls, or drags an enemy to you.",
       butir: {
-        id: ["Jangkauan 100 studs, cooldown 8 detik, dan cuma 1 detik kalau meleset.", "Lawan yang kena tertahan sekitar 0,8 detik. Langsung sambung dengan Shotgun atau Knife.", "Sejak Season 4 ia memberi 1 double jump.", "Kecepatan gerak -10% saat dipegang."],
-        en: ["100 stud range, 8 second cooldown, and just 1 second if you miss.", "A hooked enemy is stunned for about 0.8 seconds. Follow up at once with a Shotgun or Knife.", "Since Season 4 it gives 1 double jump.", "-10% move speed while you hold it."],
+        id: ["Jangkauan 100 studs, cooldown 8 detik, dan cuma 1 detik kalau meleset.", "Lawan yang kena tertahan sekitar 0,8 detik. Langsung sambung dengan Shotgun. Ia akan menghadapmu, jadi backstab Knife tidak bisa.", "Sejak Season 4 ia memberi 1 double jump.", "Kecepatan gerak -10% saat dipegang."],
+        en: ["100 stud range, 8 second cooldown, and just 1 second if you miss.", "A hooked enemy is stunned for about 0.8 seconds. Follow up at once with a Shotgun. They turn to face you, so a Knife backstab will not work.", "Since Season 4 it gives 1 double jump.", "-10% move speed while you hold it."],
       },
       foto: [g("grappler", "Kait Grappler ditembakkan ke lawan, dari art official", "The Grappler's hook fired at an enemy, from the official art")],
     },

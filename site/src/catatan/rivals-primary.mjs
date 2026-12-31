@@ -6,8 +6,8 @@ import { g, t } from "./rivals-gambar.mjs";
 export const primary = {
   judul: t("Semua primary weapon dan urutan belinya", "Every primary weapon and what to buy first"),
   ket: t(
-    "Angkanya dari wiki komunitas per 31 Desember 2026, disesuaikan dengan patch notes terbaru. Semua pemain punya 150 HP. Kami belum mengujinya di dalam game.",
-    "Numbers come from the community wiki as of 31 December 2026, matched against the newest patch notes. Every player has 150 HP. We have not tested them in the game.",
+    "Angkanya dari wiki komunitas per 31 Desember 2026, disesuaikan dengan patch notes terbaru. Di duel kamu punya 150 HP. Kami belum mengujinya di dalam game.",
+    "Numbers come from the community wiki as of 31 December 2026, matched against the newest patch notes. In duels you have 150 HP. We have not tested them in the game.",
   ),
   baris: [
     {
@@ -88,8 +88,8 @@ export const primary = {
     },
     {
       nama: t("Bow (15 Key)", "Bow (15 Keys)"),
-      id: "Primary termurah, dan satu-satunya yang memberi double jump. Banyak dipakai untuk bergerak, bukan cuma menembak.",
-      en: "The cheapest primary, and the only one that gives a double jump. Many use it to move as much as to shoot.",
+      id: "Primary berbayar termurah, dan satu-satunya yang memberi double jump. Banyak dipakai untuk bergerak, bukan cuma menembak.",
+      en: "The cheapest primary you can buy, and the only one that gives a double jump. Many use it to move as much as to shoot.",
       butir: {
         id: [
           "Damage 30 tanpa charge, sampai 60 dengan charge penuh. Headshot 60 sampai 120.",
@@ -109,12 +109,12 @@ export const primary = {
       en: "The fastest automatic among the Standard primaries. Its recoil climbs, so pull your aim down while you fire.",
       butir: {
         id: [
-          "Damage 8 sampai 40 studs, lalu 4 di 80 studs. Headshot 12.",
+          "Damage 8 sampai 40 studs, lalu turun sampai 80 studs: jadi 4 menurut halaman senjatanya, atau 6 menurut patch notes Update 25. Headshot 12.",
           "30 peluru. Reload pertama 0,78 detik, yang berikutnya 1,56 detik, lalu bergantian.",
           "Melemah di Update 26: damage dari 9 jadi 8, dan kecepatan gerak dari +5% jadi -5%.",
         ],
         en: [
-          "8 damage up to 40 studs, then 4 at 80 studs. Headshots deal 12.",
+          "8 damage up to 40 studs, then it falls until 80 studs: to 4 according to the weapon's page, or 6 according to the Update 25 patch notes. Headshots deal 12.",
           "30 rounds. The first reload takes 0.78 seconds, the next 1.56, and they alternate.",
           "Weakened in Update 26: damage went from 9 to 8 and move speed from +5% to -5%.",
         ],
@@ -128,13 +128,13 @@ export const primary = {
       butir: {
         id: [
           "Dari dekat ke badan: Assault Rifle 13 tembakan dalam sekitar 1,2 detik, Wildcat 19 tembakan dalam sekitar 1,1 detik.",
-          "Dari jauh Assault Rifle menang jelas: 6 damage di 150 studs, sedangkan Wildcat cuma 4 sejak 80 studs.",
+          "Di jarak menengah Assault Rifle unggul: sekitar 10 damage per tembakan di 80 studs. Wildcat sudah turun ke 4 atau 6 di sana.",
           "Wildcat boleh meleset 11 kali dalam satu magazine, Assault Rifle 7 kali.",
           "Simpulan kami: Assault Rifle di Docks dan Station, Wildcat di Bridge dan Arena. Seorang pemain juga menyebut jangkauan sebagai kelebihan Assault Rifle.",
         ],
         en: [
           "Up close to the body: the Assault Rifle takes 13 shots in about 1.2 seconds, the Wildcat 19 shots in about 1.1 seconds.",
-          "From afar the Assault Rifle clearly wins: 6 damage at 150 studs, while the Wildcat drops to 4 from 80 studs.",
+          "At medium range the Assault Rifle is ahead: about 10 damage per shot at 80 studs. The Wildcat is already down to 4 or 6 there.",
           "The Wildcat can miss 11 times per magazine, the Assault Rifle 7 times.",
           "Our take: Assault Rifle on Docks and Station, Wildcat on Bridge and Arena. One player also named range as the Assault Rifle's strength.",
         ],
@@ -166,13 +166,13 @@ export const primary = {
           "Damage 50 ke badan dan 150 ke kepala.",
           "4 peluru, jeda 1,50 detik, kecepatan gerak -20%.",
           "Update 26 membuat membidiknya 25% lebih lambat. Alasannya, menurut catatan di wiki: senjata ini terlalu dominan.",
-          "Di Ranked senjata ini sering di-ban, jadi siapkan primary kedua.",
+          "Senjata ini bisa di-ban di Ranked, jadi siapkan primary kedua.",
         ],
         en: [
           "50 damage to the body and 150 to the head.",
           "4 rounds, 1.50 seconds between shots, -20% move speed.",
           "Update 26 made aiming 25% slower. The reason, according to the note on the wiki: it was too dominant.",
-          "It is often banned in Ranked, so have a second primary ready.",
+          "It can be banned in Ranked, so have a second primary ready.",
         ],
       },
       foto: [g("sniper", "Sniper dengan lawan terlihat di scope, dari art official", "The Sniper with an enemy in its scope, from the official art")],
@@ -204,13 +204,13 @@ export const primary = {
       en: "The Shotgun and Shorty are only dangerous up close. Your job is to keep your distance, not to win the close fight.",
       butir: {
         id: [
-          "Mulai 40 studs, satu tembakan Shotgun paling banyak 45 damage, dari 80. Shorty sudah melemah di 20 studs.",
+          "Mulai 40 studs, satu tembakan Shotgun ke badan paling banyak 45 damage, dari 80. Shorty sudah melemah di 20 studs.",
           "Mundur sambil menembak lewat jalur yang kamu kenal, jangan masuk ke sudut buntu.",
           "Freeze Ray membekukan lawan sampai 4 detik. Damage pertama memecahkan esnya, jadi pakai waktunya untuk menjauh.",
           "Riot Shield menahan pellet, dan pukulannya mendorong lawan menjauh.",
         ],
         en: [
-          "From 40 studs, one Shotgun shot deals at most 45 damage instead of 80. The Shorty is already weak at 20 studs.",
+          "From 40 studs, one Shotgun shot to the body deals at most 45 damage instead of 80. The Shorty is already weak at 20 studs.",
           "Back away while firing along a route you know, and stay out of dead ends.",
           "A Freeze Ray locks an enemy for up to 4 seconds. The first damage breaks the ice, so use the time to get away.",
           "A Riot Shield blocks pellets, and hitting with it knocks enemies back.",
@@ -225,12 +225,12 @@ export const primary = {
         id: [
           "Tembakan 45 damage, headshot 55. Tiga headshot atau 4 tembakan badan mengeliminasi lawan.",
           "Tebasan 35 damage, ditambah 15 kalau masih ada peluru.",
-          "Dash bisa dipakai tiap 1,50 detik. 12 peluru, kecepatan gerak normal.",
+          "Di Blade Mode, dash bisa dipakai tiap 1,50 detik. Kamu masuk ke mode itu setelah tembakanmu kena. 12 peluru, kecepatan gerak normal.",
         ],
         en: [
           "Shots deal 45 damage, headshots 55. Three headshots or 4 body shots eliminate an enemy.",
           "Slashes deal 35 damage, plus 15 if you still have ammo.",
-          "You can dash every 1.50 seconds. 12 rounds, normal move speed.",
+          "In Blade Mode you can dash every 1.50 seconds. A shot that hits switches you to it. 12 rounds, normal move speed.",
         ],
       },
       foto: [g("gunblade", "Gunblade, dari art official gamenya", "The Gunblade, from the game's official art")],
@@ -346,8 +346,8 @@ export const primary = {
     },
     {
       nama: t("Permafrost (600 Key)", "Permafrost (600 Keys)"),
-      id: "SMG yang memperlambat lawan tiap kali kena. Beberapa pemain di Discord resminya memakainya untuk mengejar rank.",
-      en: "An SMG that slows enemies with every hit. Several players on the official Discord use it to climb the ranks.",
+      id: "SMG yang memperlambat lawan tiap kali kena. Lawan yang terus kena jadi sulit kabur.",
+      en: "An SMG that slows enemies with every hit. Anyone you keep hitting struggles to get away.",
       butir: {
         id: [
           "Damage 14 sampai 40 studs, lalu 7 di 80 studs. Headshot 17,5.",

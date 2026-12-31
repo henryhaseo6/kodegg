@@ -33,8 +33,8 @@ export const map = {
       id: "Jembatan di tengah bisa ditutup dengan memukul tombol di dalamnya. Lawan yang menyeberang jadi terhambat.",
       en: "Hit a button inside the central bridge to close its middle. That slows down enemies who are crossing.",
       butir: {
-        id: ["Balok panjang di dekat spawn adalah cover pertamamu.", "Mudah, dan ada di Ranked 2v2 dan 3v3."],
-        en: ["The long blocks near your spawn are your first cover.", "Easy, and part of Ranked 2v2 and 3v3."],
+        id: ["Balok panjang di dekat spawn adalah cover pertamamu.", "Mudah, dan ada di Ranked 2v2 dan 3v3. Daftar Ranked di wiki juga menulisnya untuk 1v1."],
+        en: ["The long blocks near your spawn are your first cover.", "Easy, and part of Ranked 2v2 and 3v3. The wiki's Ranked list also names it for 1v1."],
       },
     },
     {
@@ -87,8 +87,8 @@ export const map = {
       id: "Sulit, dan dikelilingi lava. Lava memantulkanmu sambil memberi damage, jadi jatuh sekali belum tentu mati.",
       en: "Hard, and surrounded by lava. The lava bounces you and hurts you, so one fall is not always the end.",
       butir: {
-        id: ["Menurut wiki, tiap sentuhan memberi sekitar 10 sampai 70 damage.", "Kedua tim muncul di pilar. Jangan berlama-lama di sana, karena posisimu mudah ditebak."],
-        en: ["The wiki says each touch deals about 10 to 70 damage.", "Both teams spawn on pillars. Do not stay there, because everyone knows where you are."],
+        id: ["Menurut wiki, tiap sentuhan memberi 5 sampai 70 damage.", "Kedua tim muncul di pilar. Jangan berlama-lama di sana, karena posisimu mudah ditebak."],
+        en: ["The wiki says each touch deals 5 to 70 damage.", "Both teams spawn on pillars. Do not stay there, because everyone knows where you are."],
       },
     },
     {
@@ -96,8 +96,8 @@ export const map = {
       id: "Dua map air dengan aturan yang berbeda, jadi jangan sampai tertukar.",
       en: "Two water maps with different rules, so do not mix them up.",
       butir: {
-        id: ["Splash: airnya memantulkanmu sedikit, jadi kamu masih bisa kembali. Ada trampolin di tengah.", "Iceberg: air berarti mati. Ada 3 titik spawn, menara logam, dan 2 explosive barrel."],
-        en: ["Splash: the water bounces you a little, so you can still get back. There is a trampoline in the middle.", "Iceberg: water means death. It has 3 spawn points, metal towers and 2 explosive barrels."],
+        id: ["Splash: airnya memantulkanmu sedikit, jadi kamu masih bisa kembali, kecuali kalau kamu sedang membeku. Ada trampolin di tengah.", "Iceberg: air berarti mati. Ada 3 titik spawn, menara logam, dan 2 explosive barrel."],
+        en: ["Splash: the water bounces you a little, so you can still get back, unless you are frozen. There is a trampoline in the middle.", "Iceberg: water means death. It has 3 spawn points, metal towers and 2 explosive barrels."],
       },
     },
     {
@@ -141,8 +141,8 @@ export const map = {
       id: "Developer menjanjikan 4 map baru di Season 4. Delta datang 28 November dan Split 5 Desember 2026.",
       en: "The developers promised 4 new maps for Season 4. Delta arrived on 28 November and Split on 5 December 2026.",
       butir: {
-        id: ["Brawl dan Clash juga tercatat di wiki sebagai map baru yang mudah dan simetris.", "Belum ada catatan rinci soal bentuk keempatnya, jadi kami tidak menebaknya.", "Factory sudah dihapus. Gate masih berstatus eksperimen."],
-        en: ["The wiki also lists Brawl and Clash as new, easy and mirrored maps.", "There are no detailed notes on any of the four layouts yet, so we do not guess.", "Factory has been removed. Gate is still an experiment."],
+        id: ["Brawl: arena persegi panjang dengan dinding miring, pintu, dan platform tinggi. Bagian tengahnya sedikit lebih rendah.", "Clash: satu sisi merah dan satu sisi biru.", "Bentuk Delta dan Split belum tercatat rinci, jadi kami tidak menebaknya.", "Factory sudah dihapus. Di wiki, Gate, Brawl, dan Delta masih berstatus eksperimen."],
+        en: ["Brawl: a rectangular arena with slanted walls, doorways and raised platforms. The middle sits slightly lower.", "Clash: one red side and one blue side.", "The layouts of Delta and Split are not described in detail yet, so we do not guess.", "Factory has been removed. The wiki still marks Gate, Brawl and Delta as experimental."],
       },
     },
     {
@@ -168,8 +168,8 @@ export const map = {
       id: "Bagian dari Arcade Server: kamu bisa masuk kapan saja, dan kalah tidak merusak win streak.",
       en: "Part of the Arcade Servers: you can join at any time, and losing does not hurt your win streak.",
       butir: {
-        id: ["Eliminasi memberi 2 poin, assist 1 poin.", "Tidak ada EXP di bawah level 100.", "Riot Shield, Subspace Tripmine, Smoke Grenade, dan War Horn tidak boleh dipakai.", "Pakai untuk pemanasan, bukan untuk mengejar contract: wiki mencatat eliminasinya tidak dihitung."],
-        en: ["An elimination gives 2 points, an assist 1 point.", "No EXP below level 100.", "The Riot Shield, Subspace Tripmine, Smoke Grenade and War Horn are not allowed.", "Use it to warm up, not for contracts: the wiki notes that eliminations there do not count."],
+        id: ["Semua pemain punya 100 HP, bukan 150.", "Eliminasi memberi 2 poin, assist 1 poin.", "Tidak ada EXP di bawah level 100.", "Riot Shield, Subspace Tripmine, Smoke Grenade, Flashbang, dan War Horn tidak boleh dipakai.", "Cocok untuk pemanasan sebelum Ranked."],
+        en: ["Everyone has 100 HP instead of 150.", "An elimination gives 2 points, an assist 1 point.", "No EXP below level 100.", "The Riot Shield, Subspace Tripmine, Smoke Grenade, Flashbang and War Horn are not allowed.", "Good for warming up before Ranked."],
       },
     },
     {

@@ -17,13 +17,13 @@ export const key = {
       langkah: {
         id: [
           "Selesaikan 9 task pemula: 18 Key.",
-          "Pakai Assault Rifle, Handgun, Fists, dan Grenade masing-masing 5 menit: 4 Key.",
+          "Main 5 menit dengan Assault Rifle, Handgun, Fists, dan Grenade di loadout-mu: 4 Key. Waktunya jalan untuk semuanya sekaligus.",
           "Selesaikan contract pertama tiap senjata itu: 4 Key. Assault Rifle dan Handgun butuh 5 eliminasi, Fists 3, dan Grenade 100 damage.",
           "Tukar kode yang masih aktif di halaman kode kami.",
         ],
         en: [
           "Finish the 9 beginner tasks: 18 Keys.",
-          "Use the Assault Rifle, Handgun, Fists and Grenade for 5 minutes each: 4 Keys.",
+          "Play for 5 minutes with the Assault Rifle, Handgun, Fists and Grenade in your loadout: 4 Keys. The time counts for all of them at once.",
           "Finish the first contract of each: 4 Keys. The Assault Rifle and Handgun need 5 eliminations, the Fists 3 and the Grenade 100 damage.",
           "Redeem the active codes on our codes page.",
         ],
@@ -69,8 +69,8 @@ export const key = {
     },
     {
       nama: t("Contract senjata: Key cepat dari senjata murah", "Weapon contracts: quick Keys from cheap weapons"),
-      id: "Tiap senjata baru memberi 2 Key dengan mudah: 1 setelah dipakai 5 menit, dan 1 dari contract pertamanya.",
-      en: "Every new weapon gives 2 easy Keys: 1 after 5 minutes of use, and 1 from its first contract.",
+      id: "Tiap senjata baru memberi 2 Key dengan mudah: 1 setelah 5 menit ada di loadout-mu, dan 1 dari contract pertamanya.",
+      en: "Every new weapon gives 2 easy Keys: 1 after 5 minutes in your loadout, and 1 from its first contract.",
       butir: {
         id: [
           "Jadi Spray (5 Key) sebenarnya cuma 3 Key.",

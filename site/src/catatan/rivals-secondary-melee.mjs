@@ -6,8 +6,8 @@ import { g, t } from "./rivals-gambar.mjs";
 export const kedua = {
   judul: t("Semua secondary dan melee, dan mana yang dibeli dulu", "Every secondary and melee weapon, and what to buy first"),
   ket: t(
-    "Angkanya dari wiki komunitas per 31 Desember 2026, disesuaikan dengan patch notes terbaru. Semua pemain punya 150 HP. Kami belum mengujinya di dalam game.",
-    "Numbers come from the community wiki as of 31 December 2026, matched against the newest patch notes. Every player has 150 HP. We have not tested them in the game.",
+    "Angkanya dari wiki komunitas per 31 Desember 2026, disesuaikan dengan patch notes terbaru. Di duel kamu punya 150 HP. Kami belum mengujinya di dalam game.",
+    "Numbers come from the community wiki as of 31 December 2026, matched against the newest patch notes. In duels you have 150 HP. We have not tested them in the game.",
   ),
   baris: [
     {
@@ -110,8 +110,8 @@ export const kedua = {
       id: "Tembakan energi yang meledak kecil, jadi meleset sedikit pun masih kena. Wiki menyebutnya salah satu secondary terbaik.",
       en: "Energy shots with a small blast, so a near miss still counts. The wiki calls it one of the best secondaries.",
       butir: {
-        id: ["Kena langsung 20 damage, ledakannya 10 dalam radius sekitar 6 studs.", "6 tembakan, jeda 0,28 detik, reload cuma 0,65 detik.", "Tidak bisa dipantulkan Katana dan tidak ditahan Riot Shield.", "Beberapa pemain di Discord resminya memasangkannya dengan Wildcat atau Permafrost."],
-        en: ["20 damage on a direct hit, 10 from the blast in a radius of about 6 studs.", "6 shots, 0.28 seconds apart, and a reload of just 0.65 seconds.", "A Katana cannot deflect it and a Riot Shield does not stop it.", "Several players on the official Discord pair it with the Wildcat or Permafrost."],
+        id: ["Kena langsung 20 damage, ledakannya 10 dalam radius sekitar 6 studs. Dari 60 sampai 280 studs turun jadi 4 dan 2.", "6 tembakan, jeda 0,28 detik, reload cuma 0,65 detik.", "Tidak bisa dipantulkan Katana dan tidak ditahan Riot Shield.", "Seorang pemain di Discord resminya memasangkannya dengan Wildcat atau Permafrost."],
+        en: ["20 damage on a direct hit, 10 from the blast in a radius of about 6 studs. From 60 to 280 studs these fall to 4 and 2.", "6 shots, 0.28 seconds apart, and a reload of just 0.65 seconds.", "A Katana cannot deflect it and a Riot Shield does not stop it.", "One player on the official Discord pairs it with the Wildcat or Permafrost."],
       },
     },
     {
@@ -144,8 +144,8 @@ export const kedua = {
     },
     {
       nama: t("Fists (gratis)", "Fists (free)"),
-      id: "Melee gratis dengan double jump. Beberapa pemain menyebutnya melee yang cocok dengan loadout apa pun.",
-      en: "The free melee with a double jump. Some players say it fits any loadout.",
+      id: "Melee gratis dengan double jump. Seorang pemain menyebutnya melee yang cocok dengan loadout apa pun.",
+      en: "The free melee with a double jump. One player says it fits any loadout.",
       butir: {
         id: ["30 damage tiap 0,35 detik, jadi 5 pukulan untuk HP penuh.", "Kecepatan gerak +5%."],
         en: ["30 damage every 0.35 seconds, so 5 punches for a full-health enemy.", "+5% move speed."],
@@ -181,8 +181,8 @@ export const kedua = {
     },
     {
       nama: t("Katana (45 Key)", "Katana (45 Keys)"),
-      id: "Memantulkan peluru kembali ke penembaknya dengan damage yang sama. Sering di-ban di Ranked.",
-      en: "Sends bullets back at the shooter with the same damage. Often banned in Ranked.",
+      id: "Memantulkan peluru kembali ke penembaknya dengan damage yang sama. Ada pemain yang mem-ban senjata ini di Ranked.",
+      en: "Sends bullets back at the shooter with the same damage. Some players ban it in Ranked.",
       butir: {
         id: ["45 damage tiap 0,70 detik, 4 tebasan untuk HP penuh.", "Deflect aktif 1 detik, sekali tiap 4 detik. Bilahnya berkilau sebentar, jadi lawan bisa melihatnya.", "Pakai saat Sniper akan menembak, bukan terus-menerus."],
         en: ["45 damage every 0.70 seconds, 4 slashes for a full-health enemy.", "Deflect lasts 1 second, once every 4 seconds. The blade glints briefly, so enemies can see it.", "Use it when a Sniper is about to fire, not all the time."],
@@ -194,13 +194,15 @@ export const kedua = {
       en: "If your shots keep coming back, change the weapon, not your aim.",
       butir: {
         id: [
-          "Tidak bisa dipantulkan Katana: Spray, Exogun, Crossbow, Daggers, Slingshot, api, ledakan, dan serangan melee.",
+          "Tidak bisa dipantulkan Katana: Spray, Exogun, Bow, Crossbow, Daggers, Slingshot, Paintball Gun, api, ledakan, dan serangan melee.",
           "Tidak ditahan Riot Shield: Spray, Exogun, Distortion, api seperti Flamethrower dan Molotov, dan ledakan seperti RPG dan Grenade.",
+          "Efek freeze dan slow dari Permafrost menembus keduanya.",
           "Spray (5 Key) ada di kedua daftar, dan itu pilihan termurah.",
         ],
         en: [
-          "A Katana cannot deflect: Spray, Exogun, Crossbow, Daggers, Slingshot, fire, explosions and melee attacks.",
+          "A Katana cannot deflect: Spray, Exogun, Bow, Crossbow, Daggers, Slingshot, Paintball Gun, fire, explosions and melee attacks.",
           "A Riot Shield does not stop: Spray, Exogun, Distortion, fire such as the Flamethrower and Molotov, and explosions such as the RPG and Grenade.",
+          "The Permafrost's freeze and slow get past both.",
           "The Spray (5 Keys) is on both lists, and it is the cheapest option.",
         ],
       },

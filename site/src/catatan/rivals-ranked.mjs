@@ -16,7 +16,7 @@ export const ranked = {
       en: "Every requirement can be met for free. Level 100 takes the longest, so start there.",
       langkah: {
         id: [
-          "Main duel biasa sampai level 100. Di bawah level itu, Free For All, Team Deathmatch, dan Gun Game tidak memberi EXP sejak Season 4.",
+          "Main duel biasa sampai level 100. Di bawah level itu, Free For All, Team Deathmatch, dan Gun Game tidak memberi EXP.",
           "Selesaikan task tiap hari. Kamu butuh 50 task, dan Key-nya sekalian terkumpul.",
           "Menangkan 10 duel biasa.",
           "Lakukan age check Roblox. Akunmu juga harus berumur minimal 30 hari.",
@@ -24,7 +24,7 @@ export const ranked = {
           "Masih terkunci? Masuk ke Private Server baru, lalu coba lagi. Itu saran developer.",
         ],
         en: [
-          "Play normal duels until level 100. Below that level, Free For All, Team Deathmatch and Gun Game give no EXP since Season 4.",
+          "Play normal duels until level 100. Below that level, Free For All, Team Deathmatch and Gun Game give no EXP.",
           "Finish your tasks every day. You need 50 of them, and the Keys add up along the way.",
           "Win 10 normal duels.",
           "Do the Roblox age check. Your account also has to be at least 30 days old.",
@@ -58,15 +58,15 @@ export const ranked = {
       butir: {
         id: [
           "Ban yang menghambat loadout-mu sendiri, bukan yang sekadar menyebalkan.",
-          "Yang sering di-ban menurut pemain: Sniper, Crossbow, Medkit, Wildcat, Katana, dan Riot Shield.",
+          "Yang di-ban menurut cerita beberapa pemain: Sniper, Crossbow, Medkit, Wildcat, Katana, dan Riot Shield.",
           "Siapkan cadangan untuk tiap slot. Kamu cuma boleh mengganti loadout 2 kali per duel.",
-          "Assault Rifle, Handgun, Fists, dan Grenade biasanya tidak bisa di-ban, jadi latihlah juga.",
+          "Assault Rifle, Handgun, Fists, dan Grenade baru bisa di-ban kalau semua pemain di match punya lebih dari 4 senjata di kategorinya. Latihlah juga.",
         ],
         en: [
           "Ban what stops your own loadout, not what simply annoys you.",
-          "Often banned, players say: the Sniper, Crossbow, Medkit, Wildcat, Katana and Riot Shield.",
+          "Bans that a few players mention: the Sniper, Crossbow, Medkit, Wildcat, Katana and Riot Shield.",
           "Have a backup for every slot. You can change your loadout only 2 times per duel.",
-          "The Assault Rifle, Handgun, Fists and Grenade usually cannot be banned, so practise them too.",
+          "The Assault Rifle, Handgun, Fists and Grenade can only be banned if everyone in the match owns more than 4 weapons of that category. Practise them too.",
         ],
       },
     },

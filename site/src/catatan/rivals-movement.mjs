@@ -112,12 +112,12 @@ export const gerak = {
         id: [
           "Saat melayang, tembak dinding dengan arah agak ke bawah.",
           "Dengan Grenade Launcher, tembakkan granat berikutnya ke depan supaya meledak di bawahmu dan kecepatanmu bertahan.",
-          "Paling enak di map terbuka: Big Arena, Big Crossroads, dan Bridge. Sulit di Construction dan Splash.",
+          "Paling enak di map terbuka: Big Arena dan Big Crossroads. Sulit di Construction dan Splash.",
         ],
         en: [
           "While you are in the air, fire at a wall, angled slightly down.",
           "With the Grenade Launcher, fire more grenades ahead so they go off below you and keep your speed up.",
-          "Best on open maps: Big Arena, Big Crossroads and Bridge. Hard on Construction and Splash.",
+          "Best on open maps: Big Arena and Big Crossroads. Hard on Construction and Splash.",
         ],
       },
     },
@@ -153,8 +153,8 @@ export const gerak = {
       id: "Banyak ronde hilang karena jatuh, bukan karena ditembak. Simpan satu alat untuk ini.",
       en: "Many rounds are lost to a fall, not to a bullet. Keep one tool for this.",
       butir: {
-        id: ["Dash dari Scythe atau Gunblade ke arah tepi.", "Double jump dari Fists, Bow, Daggers, atau Grappler.", "Warpstone, yang sejak Season 4 bisa dipakai saat batunya masih di udara."],
-        en: ["Dash towards the edge with a Scythe or Gunblade.", "Double jump with the Fists, Bow, Daggers or Grappler.", "The Warpstone, which since Season 4 works while the stone is still in the air."],
+        id: ["Dash dari Scythe ke arah tepi.", "Double jump dari Fists, Bow, Daggers, atau Grappler.", "Warpstone, yang sejak Season 4 bisa dipakai saat batunya masih di udara."],
+        en: ["Dash towards the edge with a Scythe.", "Double jump with the Fists, Bow, Daggers or Grappler.", "The Warpstone, which since Season 4 works while the stone is still in the air."],
       },
     },
     {
@@ -164,12 +164,12 @@ export const gerak = {
       butir: {
         id: [
           "Super Flashbang: lempar lurus ke atas, tetap lihat ke depan, lalu maju.",
-          "Knife dan Grappler: pakai kaitnya untuk mendekati lawan yang sendirian, lalu tusuk dari belakang.",
+          "Knife dan Grappler: tarik dirimu ke dinding di belakang lawan, lalu tusuk dari belakang. Jangan kaitkan lawannya, karena ia akan langsung menghadapmu.",
           "Riot Shield dan Satchel: berlindung di balik tameng, lempar Satchel, lalu nyalakan.",
         ],
         en: [
           "Super Flashbang: throw it straight up, keep looking ahead, then push.",
-          "Knife and Grappler: use the hook to reach an enemy who is alone, then stab from behind.",
+          "Knife and Grappler: pull yourself to a wall behind the enemy, then stab from behind. Do not hook the enemy, because that turns them to face you.",
           "Riot Shield and Satchel: stay behind the shield, toss a Satchel, then set it off.",
         ],
       },
