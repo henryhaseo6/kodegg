@@ -51,7 +51,7 @@ const BADGE = [
 ];
 // [waktu UTC, kode, judul & isi ID, judul & isi EN, rincian?]. Yang punya rincian tampil sebagai update besar.
 const UPDATE = [
-  ["2026-12-31T18:00:22Z", ["newfood2027"], ["New Year Update", "Enam signature dish Asia dan enam combo sushi baru. Rilisnya 1 Januari 2027 pukul 15.00 WIB."], ["New Year Update", "Six Asian signature dishes and six new sushi combos. It releases on 1 January 2027 at 08:00 UTC."], {
+  ["2026-12-31T18:00:22Z", ["newfood2027"], ["New Year Update", "Enam signature dish Asia dan enam combo sushi baru, mulai 1 Januari 2027 pukul 15.00 WIB."], ["New Year Update", "Six Asian signature dishes and six new sushi combos, from 1 January 2027 at 08:00 UTC."], {
     id: ["Xiao Long Bao: masak 13 hidangan sendiri dalam satu sesi", "Galbi: gosongkan satu hidangan saat memasak", "Bún Chả: selesaikan satu pengantaran sambil naik moped", "Ayam Goreng: tenangkan satu pelanggan yang marah", "Tumpeng: luncurkan firework (badge baru)", "Hainanese Chicken Rice: buat security guard-mu menangkap pelanggan yang kabur tanpa membayar (badge baru)", "Cara klaim: buka halaman Badge Rewards di menu milestones. Kalau badge-nya sudah punya, hidangannya bisa langsung diklaim", "Combo sushi: 6 combo baru di Sushi Stand, termasuk Dragon Roll, Green Machine, dan Rainbow Roll, dengan total 13 diamonds"],
     en: ["Xiao Long Bao: cook 13 dishes yourself in one session", "Galbi: burn a dish while cooking", "Bún Chả: complete a delivery while sat on a moped", "Ayam Goreng: calm a rude customer", "Tumpeng: launch a firework (new badge)", "Hainanese Chicken Rice: have your security guard catch a dine-and-dasher (new badge)", "How to claim: open the Badge Rewards page in the milestones menu. If you already have the badge, you can claim the dish straight away", "Sushi combos: 6 new combos at the Sushi Stand, including the Dragon Roll, Green Machine and Rainbow Roll, worth 13 diamonds in total"] }],
   ["2026-12-26T16:00:00Z", ["ultrawdj"], ["Ultraw DJ Update", "Ultraw DJ bisa dipesan untuk panggungmu seharga $17.500, dan ada 4 track baru."], ["Ultraw DJ Update", "You can book the Ultraw DJ for your stage for $17,500, and there are 4 new tracks."], {
@@ -264,7 +264,7 @@ export default {
     },
     {
       judul: t("Signature dish tiap negara", "Signature dishes by country"),
-      ket: t("Harganya tinggi dan menaikkan rating restoran. Syarat tiap hidangan terlihat di menu milestones. Update Eropa pada 31 Juli 2026 menambah 8 lagi, dan enam hidangan Asia menyusul pada 1 Januari 2027 pukul 15.00 WIB. Yang dari Asia dibuka lewat badge: klaim di halaman Badge Rewards di menu milestones. Kalau badge-nya sudah punya, hidangannya bisa langsung diklaim.", "They sell for a high price and boost your restaurant rating. The milestones menu shows what each one needs. The Europe update on 31 July 2026 added 8 more, and six Asian dishes follow on 1 January 2027 at 08:00 UTC. The Asian ones unlock through badges: claim them on the Badge Rewards page in the milestones menu. If you already have the badge, you can claim the dish straight away."),
+      ket: t("Harganya tinggi dan menaikkan rating restoran. Syarat tiap hidangan terlihat di menu milestones. Update Eropa pada 31 Juli 2026 menambah 8 lagi, dan New Year Update menambah enam hidangan Asia mulai 1 Januari 2027 pukul 15.00 WIB. Hidangan Asia diklaim di halaman Badge Rewards di menu milestones. Kalau badge-nya sudah punya, hidangannya bisa langsung diklaim.", "They sell for a high price and boost your restaurant rating. The milestones menu shows what each one needs. The Europe update on 31 July 2026 added 8 more, and the New Year Update adds six Asian dishes from 1 January 2027 at 08:00 UTC. Claim the Asian dishes on the Badge Rewards page in the milestones menu. If you already have the badge, you can claim the dish straight away."),
       baris: [
         { nama: t("Amerika Serikat", "USA"), id: "Boston Cream Pie.", en: "Boston Cream Pie." },
         { nama: t("India", "India"), id: "Lamb Rogan Josh, pengganti Aloo Gobi.", en: "Lamb Rogan Josh, which replaced Aloo Gobi." },
@@ -313,7 +313,7 @@ export default {
         { nama: "Pizza", id: "Petunjuknya pizza Hawaii, jadi coba nanas.", en: "The hint is a Hawaiian pizza, so try pineapple." },
         { nama: "Burger", id: "Enam combo, masing-masing 2 sampai 3 diamonds.", en: "Six combos, worth 2 to 3 diamonds each." },
         { nama: t("Kue", "Cake"), id: "Enam combo. Petunjuknya Black Forest dan Royal Wedding.", en: "Six combos. The hints are Black Forest and Royal Wedding." },
-        { nama: "Sushi", id: "Enam combo baru dari New Year Update, totalnya 13 diamonds. Petunjuknya Dragon Roll, Green Machine, dan Rainbow Roll.", en: "Six new combos from the New Year Update, worth 13 diamonds in total. The hints are Dragon Roll, Green Machine and Rainbow Roll." },
+        { nama: "Sushi", id: "Enam combo baru dari New Year Update, totalnya 13 diamonds. Di antaranya Dragon Roll, Green Machine, dan Rainbow Roll.", en: "Six new combos from the New Year Update, worth 13 diamonds in total. They include the Dragon Roll, Green Machine and Rainbow Roll." },
         { nama: t("Semua combo", "Every combo"), id: "Menemukan semuanya memberi title Enthusiast.", en: "Finding all of them gives you the Enthusiast title." },
       ],
     },
