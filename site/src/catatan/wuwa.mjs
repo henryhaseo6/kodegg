@@ -353,7 +353,10 @@ export default {
       "Sierra Buffalo's areas, the 4.0 events and rewards, pity rules, the Mechsuit, character builds, and when new codes appear.",
     ),
   },
-  diperbarui: "2026-12-24T19:19:00Z",
+  diperbarui: "2026-12-31T19:35:00Z",
+  revisi: [
+    { waktu: "2026-12-31T19:35:00Z", di: ["panduan"], id: "Ditambah: delapan halaman topik, yaitu Anna, Mornye, Aemeath, Denia, Qingxiao, Hiyuki, semua versi, dan panduan pemula. Halaman karakter berisi build, rotasi, tim, bahan, dan animasi skill resmi.", en: "Added: eight topic pages for Anna, Mornye, Aemeath, Denia, Qingxiao, Hiyuki, all versions and beginners. The character pages have builds, rotations, teams, materials and official skill clips." },
+  ],
   kelas: {
     topik: true,
     judul: t("Panduan per karakter dan topik", "Guides by character and topic"),

@@ -16,7 +16,7 @@ const isi = {
         ["Klaim mail. Sampai versi 4.0 berakhir ada Radiant Tide ×10 untuk Union Level 2 ke atas.", "Claim your mail. Until version 4.0 ends, it holds Radiant Tide ×10 for Union Level 2 and above."],
         ["Tukarkan kode redeem yang masih aktif.", "Redeem any codes that still work."],
         ["Buka halaman Events dan klaim New Voyage, rangkaian event khusus akun baru.", "Open the Events page and claim New Voyage, a set of events for new accounts."],
-        ["Lanjutkan Main Quest sampai Union Level 14. Sebagian besar event 4.0 baru terbuka di situ.", "Continue the Main Quest to Union Level 14. Most 4.0 events open there."],
+        ["Lanjutkan Main Quest sampai Union Level 14. Banyak event 4.0 butuh level itu, tapi beberapa juga butuh progres Chapter V, yang bisa dibuka lebih awal lewat Pioneer Experience.", "Continue the Main Quest to Union Level 14. Many 4.0 events need that level, but several also need Chapter V progress, which Pioneer Experience can open early."],
       ],
     }),
     b("Event New Voyage: hadiah akun baru", "New Voyage events: rewards for new accounts", "Sejak versi 3.5, akun baru mendapat lima event ini. Empat di antaranya permanen, jadi tidak perlu buru-buru.", "Since version 3.5, new accounts get these five events. Four of them are permanent, so there is no rush.", {
@@ -24,14 +24,14 @@ const isi = {
         ["New Voyage Login: hadiah login harian.", "New Voyage Login: rewards for logging in each day."],
         ["A New Voyage: hadiah untuk tiap kenaikan Union Level.", "A New Voyage: rewards as your Union Level goes up."],
         ["New Voyage Goals dan Gifts of New Adventure: hadiah dari target, Main Quest, dan Companion Story.", "New Voyage Goals and Gifts of New Adventure: rewards from goals, Main Quests and Companion Stories."],
-        ["New Voyage Aid: satu-satunya yang berbatas waktu. Isinya karakter pinjaman, bonus Union EXP, dan New Voyage Convene.", "New Voyage Aid: the only one with a time limit. It lends you a character, boosts Union EXP and opens New Voyage Convene."],
-        ["Menurut pemain di Discord resminya, dari sini kamu juga mendapat Verina gratis serta pilihan karakter dan senjata 5★ standar.", "Players on the official Discord say these events also give you a free Verina and a choice of standard 5★ character and weapon."],
+        ["New Voyage Aid: satu-satunya yang berbatas waktu. Isinya karakter pinjaman, bonus Union EXP, dan New Voyage Convene, banner tempat kamu memilih satu karakter limited lama seperti Iuno atau Phrolova. Beberapa pemain menyarankan melewatkannya kalau kamu tidak suka karakternya.", "New Voyage Aid: the only one with a time limit. It lends you a character, boosts Union EXP and opens New Voyage Convene, a banner where you choose one older limited character such as Iuno or Phrolova. Several players suggest skipping it unless you like the character."],
+        ["Menurut pemain di Discord resminya, dari sini kamu juga mendapat Verina gratis serta pilihan karakter dan senjata 5★ standar. Untuk karakternya, mereka paling sering menyarankan Verina lagi.", "Players on the official Discord say these events also give you a free Verina and a choice of standard 5★ character and weapon. For the character, they most often suggest Verina again."],
       ],
     }),
     b("Tim gratis yang cukup untuk cerita", "A free team that carries you through the story", "Rover: Havoc, Sanhua, dan Verina. Ini tim yang paling sering disarankan pemain, dan cukup untuk Main Quest dan eksplorasi.", "Rover: Havoc, Sanhua and Verina. It is the team players suggest most, and it is enough for the Main Quest and exploring.", {
       butir: [
         ["Rover: Havoc terbuka dari cerita Chapter I. Sebelum itu, pakai Rover: Spectro.", "Rover: Havoc unlocks in the Chapter I story. Use Rover: Spectro until then."],
-        ["Verina menyembuhkan dan menaikkan DMG tim. Belum punya? Baizhi didapat gratis saat tutorial Convene.", "Verina heals and raises team DMG. Do not have her? The Convene tutorial gives you Baizhi for free."],
+        ["Sanhua dulu hadiah hari ke-5 dari event login akun baru, jadi cek New Voyage Login. Verina menyembuhkan dan menaikkan DMG tim. Belum punya? Baizhi didapat gratis saat tutorial Convene.", "Sanhua used to be the day 5 gift of the new account login event, so check New Voyage Login. Verina heals and raises team DMG. Do not have her? The Convene tutorial gives you Baizhi for free."],
         ["Sudah punya karakter limited? Jadikan dia pusat tim, lalu isi dua tempat lain dengan Sanhua dan Verina.", "Already have a limited character? Build around them and fill the other two spots with Sanhua and Verina."],
       ],
     }),
@@ -53,7 +53,7 @@ const isi = {
     }),
     b("Harus main ceritanya dari awal?", "Do you have to play the story in order?", "Tidak, tapi sebaiknya iya kalau kamu suka ceritanya. Karakter lama terus muncul lagi di Chapter baru.", "No, but do it if you care about the story. Older characters keep coming back in newer Chapters.", {
       butir: [
-        ["Urutannya: Huanglong, Rinascita, Lahai-Roi, Mengzhou, lalu New Federation.", "The order is Huanglong, Rinascita, Lahai-Roi, Mengzhou, then New Federation."],
+        ["Urutannya: Jinzhou di Huanglong, Black Shores, Rinascita, Lahai-Roi, Mengzhou yang juga di Huanglong, lalu New Federation.", "The order is Jinzhou in Huanglong, the Black Shores, Rinascita, Lahai-Roi, Mengzhou (also in Huanglong), then New Federation."],
         ["Mau ikut event 4.0 sekarang? Pioneer Experience membuka Prologue Chapter V lebih awal. Progres cerita lamamu tidak berubah, dan kamu bisa kembali kapan saja.", "Want to join the 4.0 events now? Pioneer Experience opens the Chapter V Prologue early. Your older story progress stays as it is, and you can return to it any time."],
         ["New Federation: An Invitation memberi Astrite sampai ×300 dari Chapter V, dan berakhir 1 Februari 2027.", "New Federation: An Invitation gives up to Astrite ×300 from Chapter V, and ends on 1 February 2027."],
       ],
@@ -84,8 +84,8 @@ const isi = {
     }),
     b("Untuk apa Astrite dan tiap Tide?", "What to spend Astrite and each Tide on", "Simpan Astrite untuk karakter limited. Satu Convene butuh Astrite ×160.", "Save Astrite for limited characters. One Convene costs Astrite ×160.", {
       butir: [
-        ["Radiant Tide: banner karakter limited.", "Radiant Tide: limited character banners."],
-        ["Forging Tide: banner senjata limited.", "Forging Tide: limited weapon banners."],
+        ["Radiant Tide: banner karakter limited biasa. Banner kolaborasi Lucy dan Rebecca memakai Dreamcatcher Tide, sampai 1 Februari 2027.", "Radiant Tide: regular limited character banners. The Lucy and Rebecca collab banners use Dreamcatcher Tide instead, until 1 February 2027."],
+        ["Forging Tide: banner senjata limited biasa. Banner senjata kolaborasi memakai Shadowforge Tide.", "Forging Tide: regular limited weapon banners. The collab weapon banners use Shadowforge Tide."],
         ["Lustrous Tide: banner pemula dan banner standar. Jangan beli ini dengan Astrite.", "Lustrous Tide: beginner and standard banners. Never buy it with Astrite."],
         ["Mengisi Waveplate dengan Astrite tidak disarankan untuk akun baru. Convene lebih berharga.", "Do not refill Waveplates with Astrite on a new account. Convenes are worth more."],
       ],
@@ -93,8 +93,8 @@ const isi = {
     b("Lustrous Tide: banner pemula atau senjata?", "Lustrous Tide: beginner banners or weapons?", "Pemain berbeda pendapat, jadi lihat apa yang kurang di akunmu.", "Players disagree, so look at what your account lacks.", {
       butir: [
         ["Utterance of Marvels: 50 Convene dengan harga 40 Tide, dan satu 5★ standar pasti keluar. Paling murah kalau karaktermu masih sedikit.", "Utterance of Marvels: 50 Convenes for 40 Tides, with one standard 5★ guaranteed. The cheapest option while you have few characters."],
-        ["Beginner's Choice Convene: 80 Convene untuk satu 5★ pilihanmu. Verina paling sering disarankan, tapi cek dulu apakah kamu sudah mendapatnya gratis.", "Beginner's Choice Convene: 80 Convenes for one 5★ you choose. Verina is suggested most, but check first whether you already got her for free."],
-        ["Banner senjata standar: kamu memilih senjata 5★-nya. Beberapa pemain lama menaruh semua Lustrous Tide di sini, karena karakter standar jarang dipakai.", "Standard weapon banner: you choose the 5★ weapon. Several veterans put every Lustrous Tide here, because standard characters see little use."],
+        ["Beginner's Choice Convene: paling banyak 80 Convene untuk satu 5★ pilihanmu, terbuka sesudah Utterance of Marvels selesai. Sejak versi 3.5 akun baru sudah mendapat Verina gratis, jadi beberapa pemain menyarankan melewatkan banner ini.", "Beginner's Choice Convene: up to 80 Convenes for one 5★ you choose, open once Utterance of Marvels is finished. Since version 3.5 new accounts already get Verina for free, so several players suggest skipping this banner."],
+        ["Banner senjata standar: kamu memilih senjata 5★-nya. Beberapa pemain lama menaruh semua Lustrous Tide di sini, karena karakter standar jarang dipakai. Simpan dulu sampai kamu tahu senjata apa yang dibutuhkan.", "Standard weapon banner: you choose the 5★ weapon. Several veterans put every Lustrous Tide here, because standard characters see little use. Save them until you know which weapon you need."],
       ],
     }),
     b("Senjata 5★ gratis: jangan dipilih dulu", "Your free 5★ weapon: do not choose yet", "Simpan pilihannya sampai kamu tahu siapa DPS utamamu. Senjata yang tipenya tidak cocok tidak akan terpakai.", "Keep the choice until you know who your main DPS is. A weapon of the wrong type is no use to you.", {
@@ -104,7 +104,7 @@ const isi = {
         ["Healer tidak perlu ini. Senjata 4★ dengan Energy Regen sudah cukup.", "Healers do not need it. A 4★ weapon with Energy Regen is enough."],
       ],
     }),
-    b("Rutinitas harian, sekitar 10 menit", "A daily routine of about 10 minutes", "Dua hal ini yang rugi kalau dilewatkan. Sisanya boleh kapan saja.", "These two are the ones you lose by skipping. The rest can wait.", {
+    b("Rutinitas harian, sekitar 10 menit", "A daily routine of about 10 minutes", "Hadiah Activity hangus kalau dilewatkan. Waveplate yang penuh masih tersimpan sebagai Waveplate Crystal, tapi terisi lebih lambat. Sisanya boleh kapan saja.", "Activity rewards are lost if you skip a day. Full Waveplates still build up as Waveplate Crystals, only more slowly. The rest can wait.", {
       langkah: [
         ["Kumpulkan 100 Activity Points di Guidebook: Astrite ×60 dan banyak Union EXP. Reset tiap jam 4 pagi waktu server.", "Reach 100 Activity Points in the Guidebook: Astrite ×60 and plenty of Union EXP. It resets at 4 in the morning, server time."],
         ["Pakai Waveplate. Terisi 1 tiap 6 menit sampai 240, jadi penuh dalam 24 jam.", "Spend your Waveplates. You gain 1 every 6 minutes up to 240, so they fill in 24 hours."],
@@ -130,13 +130,13 @@ const isi = {
     b("Fitur yang terbuka di tiap Union Level", "What unlocks at each Union Level", "Angka ini membantu kamu tahu kenapa sesuatu belum muncul.", "Use these to see why something has not appeared yet.", {
       butir: [
         ["Level 10: Boss Challenge.", "Level 10: Boss Challenge."],
-        ["Level 14: sebagian besar event 4.0.", "Level 14: most 4.0 events."],
+        ["Level 14: banyak event 4.0, tapi beberapa juga butuh progres Chapter V.", "Level 14: many 4.0 events, though several also need Chapter V progress."],
         ["Level 15: bos mingguan dan Tower of Adversity.", "Level 15: weekly bosses and Tower of Adversity."],
         ["Level 19 dan 20: Tacet Field, lalu Forgery Challenge.", "Levels 19 and 20: Tacet Field, then Forgery Challenge."],
         ["Level 30: Whimpering Wastes, sesudah quest Ocean Is a Soul's Rest.", "Level 30: Whimpering Wastes, after the quest Ocean Is a Soul's Rest."],
       ],
     }),
-    b("Data Bank menentukan mutu Echo", "The Data Bank decides your Echo quality", "Data Bank naik setiap kamu menyerap jenis Echo baru. Jadi serap Echo apa pun yang belum kamu punya, walau tidak dipakai.", "The Data Bank levels up when you absorb Echoes you did not have. So absorb every new kind, even if you will not use it.", {
+    b("Data Bank menentukan mutu Echo", "The Data Bank decides your Echo quality", "Data Bank naik setiap kamu menyerap jenis Echo baru, atau Echo lama dengan bintang lebih tinggi. Jadi serap keduanya, walau tidak dipakai.", "The Data Bank levels up when you absorb a new kind of Echo, or a higher rarity of one you already have. So absorb both, even if you will not use them.", {
       butir: [
         ["Level 9: batas COST menjadi 12, cukup untuk susunan 4-3-3-1-1.", "Level 9: the COST limit reaches 12, enough for a 4-3-3-1-1 setup."],
         ["Level 15: Echo 5★ mulai keluar, dengan peluang 30%.", "Level 15: 5★ Echoes start to drop, at a 30% rate."],
@@ -171,7 +171,7 @@ const isi = {
     b("Konten sulit: kapan mulai?", "Harder content: when to start", "Tidak perlu buru-buru. Kehilangan sedikit Astrite tiap siklus tidak merusak rencanamu.", "There is no hurry. Missing a little Astrite each cycle will not ruin your plans.", {
       butir: [
         ["Tower of Adversity: zona awalnya cukup dengan satu tim yang rapi. Hazard Zone, yang hadiahnya kembali tiap siklus, butuh lebih dari satu.", "Tower of Adversity: one solid team handles the early zones. Hazard Zone, where rewards come back each cycle, needs more than one."],
-        ["Whimpering Wastes: banyak musuh sekaligus, jadi pilih DPS yang serangannya lebar.", "Whimpering Wastes: many enemies at once, so bring a DPS with wide attacks."],
+        ["Whimpering Wastes: tiap tantangan butuh dua tim berbeda. Musuhnya banyak sekaligus, jadi pilih DPS yang serangannya lebar.", "Whimpering Wastes: each challenge needs two separate teams. There are many enemies at once, so bring DPS with wide attacks."],
         ["Endstate Matrix: paling berat, dan baru terbuka sesudah hasil bagus di dua mode tadi.", "Endstate Matrix: the hardest, and it only opens after good results in the other two."],
         ["Selesaikan satu tim dulu, lalu mulai tim kedua.", "Finish one team before you start a second."],
       ],
@@ -184,7 +184,8 @@ const isi = {
     }),
     b("Kembali main: apa yang dikerjakan dulu", "Returning: what to do first", "Klaim hadiahnya dulu, baru pikirkan banner.", "Claim your rewards first, then think about banners.", {
       langkah: [
-        ["Klaim mail dan Gifts of Wilderness: totalnya Radiant Tide ×15 dan Lustrous Tide ×5.", "Claim your mail and Gifts of Wilderness: Radiant Tide ×15 and Lustrous Tide ×5 in total."],
+        ["Belum login lagi? Terima dulu undangan Journey with Friends dari teman di Discord resminya, sampai 8 Januari 2027. Syaratnya sama dengan Reprise of Tides di bawah.", "Have not logged back in yet? Accept a friend's Journey with Friends invitation on the official Discord first, until 8 January 2027. It has the same requirements as Reprise of Tides below."],
+        ["Klaim Radiant Tide ×10 dari mail, lalu login 7 hari untuk Gifts of Wilderness sebelum 1 Februari 2027: Radiant Tide ×5 dan Lustrous Tide ×5.", "Claim Radiant Tide ×10 from your mail, then log in on 7 days for Gifts of Wilderness before 1 February 2027: Radiant Tide ×5 and Lustrous Tide ×5."],
         ["Buka Reprise of Tides. Syaratnya Union Level 8 dan minimal 30 hari tidak login. Event ini berjalan 14 hari.", "Open Reprise of Tides. You need Union Level 8 and at least 30 days away. It runs for 14 days."],
         ["Pinjam karakter dari event itu. Di versi 4.0 pilihannya Carlotta, Cantarella, Cartethyia, Lupa, dan Phrolova.", "Borrow a character from that event. In version 4.0 the choices are Carlotta, Cantarella, Cartethyia, Lupa and Phrolova."],
         ["Ulangi Skill Training untuk karakter yang tombolnya sudah kamu lupa.", "Redo Skill Training for characters whose buttons you have forgotten."],

@@ -9,19 +9,20 @@ const isi = {
     "Every Wuthering Waves version from 1.0 to 4.0: release date, new characters and weapons, areas and story, and what you can still play today. Based on the official patch notes, newest first."
   ),
   baris: [
-    b("Urutan cerita dan wilayahnya", "Story and region order", "Cerita utama dibagi menjadi lima Chapter, dan tiap Chapter punya wilayahnya sendiri. Semua Main Quest lama tetap ada, jadi kamu tidak ketinggalan cerita.", "The main story has five Chapters, each with its own region. Every old Main Quest stays in the game, so you have not missed any of the story.", {
+    b("Urutan cerita dan wilayahnya", "Story and region order", "Cerita utama dibagi menjadi lima Chapter. Tiap Chapter membuka area baru, dan Chapter IV kembali ke Huanglong. Semua Main Quest lama tetap ada, jadi kamu tidak ketinggalan cerita.", "The main story has five Chapters. Each one opens new areas, and Chapter IV returns to Huanglong. Every old Main Quest stays in the game, so you have not missed any of the story.", {
       butir: [
-        ["Chapter I, versi 1.0 sampai 1.3: Huanglong, Mt. Firmament, lalu Black Shores.", "Chapter I, versions 1.0 to 1.3: Huanglong, Mt. Firmament, then the Black Shores."],
-        ["Chapter II, versi 2.0 sampai 2.8: Rinascita, lalu Septimont dan Honami City.", "Chapter II, versions 2.0 to 2.8: Rinascita, followed by Septimont and Honami City."],
+        ["Chapter I, versi 1.0 sampai 1.3: Jinzhou di Huanglong, Mt. Firmament, lalu Black Shores.", "Chapter I, versions 1.0 to 1.3: Jinzhou in Huanglong, Mt. Firmament, then the Black Shores."],
+        ["Chapter II, versi 2.0 sampai 2.8: Ragunna dan Septimont di Rinascita, lalu Honami City.", "Chapter II, versions 2.0 to 2.8: Ragunna and Septimont in Rinascita, then Honami City."],
         ["Chapter III, versi 3.0 sampai 3.4: Lahai-Roi dan Roya Frostlands.", "Chapter III, versions 3.0 to 3.4: Lahai-Roi and the Roya Frostlands."],
-        ["Chapter IV, versi 3.5 sampai 3.8: Mengzhou, dimulai dari Land of Xuanfang.", "Chapter IV, versions 3.5 to 3.8: Mengzhou, starting in the Land of Xuanfang."],
+        ["Chapter IV, versi 3.5 sampai 3.8: Mengzhou di Huanglong, dimulai dari Land of Xuanfang.", "Chapter IV, versions 3.5 to 3.8: Mengzhou in Huanglong, starting in the Land of Xuanfang."],
         ["Chapter V, mulai versi 4.0: Sierra Buffalo di New Federation.", "Chapter V, from version 4.0: Sierra Buffalo in the New Federation."],
       ],
     }),
     b("Yang masih bisa kamu ambil dari versi lama", "What you can still get from old versions", "Baru mulai atau kembali main? Semua ini permanen menurut catatan update resminya.", "New or returning? All of this is permanent according to the official patch notes.", {
       butir: [
         ["Outfit gratis Perpetual Spark untuk Rover: selesaikan Main Quest Chapter III Act III, lalu klaim di halaman Events.", "The free Perpetual Spark outfit for Rover: finish Main Quest Chapter III Act III, then claim it on the Events page."],
-        ["Dua Expedition Motorbike livery dan chassis dari cerita: Memories of the Stars dari Whispers Between Stars, dan Cloud Ride dari Main Quest Chapter IV Act I.", "Two Expedition Motorbike looks from the story: the Memories of the Stars livery from Whispers Between Stars, and the Cloud Ride chassis from Main Quest Chapter IV Act I."],
+        ["Dua tampilan Expedition Motorbike dari cerita: livery Memories of the Stars dari Whispers Between Stars, dan chassis Cloud Ride dari Main Quest Chapter IV Act I.", "Two Expedition Motorbike looks from the story: the Memories of the Stars livery from Whispers Between Stars, and the Cloud Ride chassis from Main Quest Chapter IV Act I."],
+        ["Pedang 5★ gratis Bloodpact's Pledge untuk Rover: Aero, dari Main Quest Chapter II Act IV.", "The free 5★ sword Bloodpact's Pledge for Rover: Aero, from Main Quest Chapter II Act IV."],
         ["Strider Mechsuit, kendaraan terbang dan tempur dari Chapter V.", "The Strider Mechsuit, a vehicle for flying and fighting from Chapter V."],
         ["Tantangan yang diulang untuk Astrite: Tower of Adversity, Whimpering Wastes, dan Endstate Matrix.", "Recurring challenges that pay Astrite: Tower of Adversity, Whimpering Wastes and Endstate Matrix."],
         ["Weekly Activity: Fantasies of the Thousand Gateways dan Phantasma Dreamland: Rhapsody. Keduanya terbuka di Union Level 30 dan hadiahnya direset tiap Senin.", "Weekly Activity: Fantasies of the Thousand Gateways and Phantasma Dreamland: Rhapsody. Both open at Union Level 30 and reset their rewards every Monday."],
@@ -46,7 +47,7 @@ const isi = {
     b("Versi 4.0: Sierra Buffalo dan Anna", "Version 4.0: Sierra Buffalo and Anna", "Rilis 22 Desember 2026, dengan judul Homebound, Into Twilight, Scars and All. Awal Chapter V, dan versi yang sedang berjalan.", "Released on 22 December 2026 as Homebound, Into Twilight, Scars and All. It opens Chapter V and is the current version.", {
       butir: [
         ["Karakter: Anna dengan Nightmare's Desire, lalu Lucielle dengan Meow mulai 14 Januari 2027.", "Characters: Anna with Nightmare's Desire, then Lucielle with Meow from 14 January 2027."],
-        ["Cerita: Chapter V Prologue dan Act I, Rustbone's Plaint. Tales Quest Dust on the Old Trail menyusul 14 Januari.", "Story: the Chapter V Prologue and Act I, Rustbone's Plaint. The Tales Quest Dust on the Old Trail follows on 14 January."],
+        ["Cerita: Chapter V Prologue dan Act I, Rustbone's Plaint. Tales Quest Dust on the Old Trail menyusul 14 Januari, dengan hadiah broadblade 4★ Old Fang.", "Story: the Chapter V Prologue and Act I, Rustbone's Plaint. The Tales Quest Dust on the Old Trail follows on 14 January and gives the 4★ broadblade Old Fang."],
         ["Fitur: Strider Mechsuit dan Off-Tune mode baru, Tune Concord.", "Features: the Strider Mechsuit and a new Off-Tune mode, Tune Concord."],
         ["Permanen: Buffalo Gold Rush, New Fed, Old Scars, dan Mechsuit Prime. Yang terbatas: Astrite ×300 dari New Federation: An Invitation, selama 4.0 saja.", "Permanent: Buffalo Gold Rush, New Fed, Old Scars and Mechsuit Prime. Limited: Astrite ×300 from New Federation: An Invitation, during 4.0 only."],
       ],
@@ -88,7 +89,7 @@ const isi = {
     }),
     b("Versi 3.4: kolaborasi Edgerunners dan Lucilla", "Version 3.4: Edgerunners collab and Lucilla", "Rilis 8 Juni 2026, dengan judul The Dream Not Dreamed. Kolaborasi dengan Cyberpunk: Edgerunners.", "Released on 8 June 2026 as The Dream Not Dreamed. A collaboration with Cyberpunk: Edgerunners.", {
       butir: [
-        ["Karakter: Lucy dengan Spectral Trigger dan Rebecca dengan Skull Thrasher, lalu Lucilla dengan Freeze Frame mulai 13 Juni.", "Characters: Lucy with Spectral Trigger and Rebecca with Skull Thrasher, then Lucilla with Freeze Frame from 13 June."],
+        ["Karakter: Lucy dengan Spectral Trigger dan Rebecca dengan Skull Thrasher, lalu Lucilla dengan Freeze Frame mulai 13 Juni. Selama versi ini Rebecca gratis dari event login.", "Characters: Lucy with Spectral Trigger and Rebecca with Skull Thrasher, then Lucilla with Freeze Frame from 13 June. Rebecca was free from a login event during this version."],
         ["Cerita: At Dream's Edge, cerita kolaborasinya, dan segue We Choose the Sky. Keduanya permanen.", "Story: At Dream's Edge, the collab story, and the segue We Choose the Sky. Both are permanent."],
         ["Masih bisa: event Phantasma Dreamland, lalu versi mingguannya, Phantasma Dreamland: Rhapsody.", "Still available: the Phantasma Dreamland event and its weekly version, Phantasma Dreamland: Rhapsody."],
         ["Fitur: tab Weekly Activity di Guidebook.", "Features: the Weekly Activity tab in the Guidebook."],
@@ -159,7 +160,7 @@ const isi = {
     b("Versi 2.5: Fabricatorium of the Deep dan Phrolova", "Version 2.5: Fabricatorium of the Deep and Phrolova", "Rilis 24 Juli 2025, dengan judul Unfading Melody of Life.", "Released on 24 July 2025 as Unfading Melody of Life.", {
       butir: [
         ["Karakter: Phrolova dengan Lethean Elegy.", "Characters: Phrolova with Lethean Elegy."],
-        ["Cerita dan area: Chapter II Act VII, Dreamcatchers in the Secret Gardens, di Fabricatorium of the Deep.", "Story and area: Chapter II Act VII, Dreamcatchers in the Secret Gardens, in the Fabricatorium of the Deep."],
+        ["Cerita dan area: Chapter II Act VII, Dreamcatchers in the Secret Gardens, di Fabricatorium of the Deep, lalu Main Quest Overture: Rust, Sword and the Sun tentang masa lalu Augusta. Keduanya permanen.", "Story and area: Chapter II Act VII, Dreamcatchers in the Secret Gardens, in the Fabricatorium of the Deep, then the Main Quest Overture: Rust, Sword and the Sun about Augusta's past. Both are permanent."],
         ["Masih bisa: Nightmare Purification, Echo Nightmare harian tanpa Waveplate.", "Still available: Nightmare Purification, daily Nightmare Echoes at no Waveplate cost."],
         ["Fitur: Echo bisa dikunci dan dibuang otomatis, dan slot tim naik dari 5 menjadi 10.", "Features: automatic locking and discarding of Echoes, and team slots went from 5 to 10."],
       ],
@@ -168,7 +169,7 @@ const isi = {
     b("Versi 2.4: Septimont, Cartethyia, dan Lupa", "Version 2.4: Septimont, Cartethyia and Lupa", "Rilis 12 Juni 2025, dengan judul Lightly We Toss the Crown.", "Released on 12 June 2025 as Lightly We Toss the Crown.", {
       butir: [
         ["Karakter: Cartethyia dengan Defier's Thorn, lalu Lupa dengan Wildfire Mark mulai 3 Juli.", "Characters: Cartethyia with Defier's Thorn, then Lupa with Wildfire Mark from 3 July."],
-        ["Cerita dan area: Chapter II Act V, Shadow of Glory, dan Act VI, Flames of Heart, di Septimont, plus Exploration Quest Where Sky is Clear and Glory Shines.", "Story and area: Chapter II Act V, Shadow of Glory, and Act VI, Flames of Heart, in Septimont, plus the Exploration Quests Where Sky is Clear and Glory Shines."],
+        ["Cerita dan area: Chapter II Act V, Shadow of Glory, dan Act VI, Flames of Heart, di Septimont, plus tiga Exploration Quest Where Sky is Clear and Glory Shines dan satu lagi, Flames in the Deep.", "Story and area: Chapter II Act V, Shadow of Glory, and Act VI, Flames of Heart, in Septimont, plus the three Exploration Quests of Where Sky is Clear and Glory Shines and one more, Flames in the Deep."],
         ["Masih bisa: Banners Never Fall, tantangan berburu Tacet Discord.", "Still available: Banners Never Fall, a Tacet Discord hunting challenge."],
       ],
       foto: [seni("2.4", "Key art resmi versi 2.4", "Official key art for version 2.4")],
@@ -185,14 +186,14 @@ const isi = {
       butir: [
         ["Karakter: Cantarella dengan Whispers of Sirens. Rover mendapat Attribute Aero, dan bisa menyembuhkan tim.", "Characters: Cantarella with Whispers of Sirens. Rover gained the Aero Attribute, which can heal the team."],
         ["Cerita dan area: Chapter II Act IV, The Maiden, The Defier, The Death Crier, di Avinoleum. Act ini membuka Rover: Aero, jadi dia masih bisa kamu dapat gratis.", "Story and area: Chapter II Act IV, The Maiden, The Defier, The Death Crier, in Avinoleum. This Act unlocks Rover: Aero, so you can still get that form for free."],
-        ["Masih bisa: Companion Story Cantarella, A Fleeting Night's Dream, dan Exploration Quest Should the Shooting Stars Blaze.", "Still available: Cantarella's Companion Story, A Fleeting Night's Dream, and the Exploration Quest Should the Shooting Stars Blaze."],
+        ["Masih bisa: pedang 5★ gratis Bloodpact's Pledge dari Act IV, yang dibuat untuk Rover: Aero, Companion Story Cantarella, A Fleeting Night's Dream, dan Exploration Quest Should the Shooting Stars Blaze.", "Still available: the free 5★ sword Bloodpact's Pledge from Act IV, made for Rover: Aero, Cantarella's Companion Story, A Fleeting Night's Dream, and the Exploration Quest Should the Shooting Stars Blaze."],
       ],
       foto: [seni("2.2", "Key art resmi versi 2.2", "Official key art for version 2.2")],
     }),
     b("Versi 2.1: Riccioli Islands, Phoebe, dan Brant", "Version 2.1: Riccioli Islands, Phoebe and Brant", "Rilis 13 Februari 2025, dengan judul Waves Sing, and the Cerulean Bird Calls.", "Released on 13 February 2025 as Waves Sing, and the Cerulean Bird Calls.", {
       butir: [
         ["Karakter: Phoebe dengan Luminous Hymn, lalu Brant dengan Unflickering Valor mulai 6 Maret.", "Characters: Phoebe with Luminous Hymn, then Brant with Unflickering Valor from 6 March."],
-        ["Cerita dan area: Exploration Quest Silent as a Falling Leaf di Riccioli Islands dan Vault Underground, dan Companion Story Brant, Sail Day, Captain!", "Story and area: the Exploration Quest Silent as a Falling Leaf in the Riccioli Islands and Vault Underground, and Brant's Companion Story, Sail Day, Captain!"],
+        ["Cerita dan area: Vault Underground lewat Exploration Quest Silent as a Falling Leaf, Riccioli Islands lewat Tutorial Quest Set Sail! Pro Angler!, dan Companion Story Brant, Sail Day, Captain!", "Story and area: the Vault Underground through the Exploration Quest Silent as a Falling Leaf, the Riccioli Islands through the Tutorial Quest Set Sail! Pro Angler!, and Brant's Companion Story, Sail Day, Captain!"],
         ["Masih bisa: memancing di Old Man and the Whale, dan Whimpering Wastes dari Union Level 30.", "Still available: fishing in Old Man and the Whale, and Whimpering Wastes from Union Level 30."],
         ["Fitur: saran Echo, preset Echo, dan filter stat.", "Features: Echo suggestions, Echo presets and stat filters."],
       ],
@@ -233,7 +234,7 @@ const isi = {
     b("Versi 1.1: Mt. Firmament, Jinhsi, dan Changli", "Version 1.1: Mt. Firmament, Jinhsi and Changli", "Rilis 28 Juni 2024, dengan judul Thaw of Eons.", "Released on 28 June 2024 as Thaw of Eons.", {
       butir: [
         ["Karakter: Jinhsi dengan Ages of Harvest, lalu Changli dengan Blazing Brilliance mulai 22 Juli.", "Characters: Jinhsi with Ages of Harvest, then Changli with Blazing Brilliance from 22 July."],
-        ["Cerita dan area: Chapter I Act VII, Thaw of Eons, di Mt. Firmament. Masih bisa dimainkan.", "Story and area: Chapter I Act VII, Thaw of Eons, on Mt. Firmament. Still playable."],
+        ["Cerita dan area: Chapter I Act VII, Thaw of Eons, di Mt. Firmament, dan Companion Story Changli, Immortal Blaze. Masih bisa dimainkan.", "Story and area: Chapter I Act VII, Thaw of Eons, on Mt. Firmament, and Changli's Companion Story, Immortal Blaze. Still playable."],
         ["Fitur: batas level Data Bank naik ke 21. Di level itu semua Echo yang jatuh bintang lima.", "Features: the Data Bank level cap rose to 21. At that level every Echo that drops is five-star."],
       ],
       foto: [seni("1.1", "Key art resmi versi 1.1", "Official key art for version 1.1")],
