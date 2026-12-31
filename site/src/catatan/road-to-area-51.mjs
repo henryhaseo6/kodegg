@@ -7,6 +7,7 @@
 // Sengaja TIDAK ditulis: harga Robux, peluang crate berbayar, lowongan moderator dan content creator, kode pintu lab (berubah tiap run),
 // peluang muncul Krampus (tak ada sumber yang pasti). Tak ada yang diuji di dalam game.
 //
+// New Years Eve Update dan jadwal Season 1: dua event resminya di Roblox (API publik, 31 Des 2026 22.24 UTC).
 // 28 Des 2026: halaman topik (ending, boss, Stamps & crate) ada di area51-topik.mjs, dari export channel game-discussion.
 import { topik } from "./area51-topik.mjs";
 const t = (id, en) => ({ id, en });
@@ -20,18 +21,27 @@ export default {
   halaman: {
     topik: t("Ending, Class & Boss", "Endings, Classes & Bosses"),
     update: t(
-      "Update Road to Area 51 terbaru: mode Road to the North Pole, event Natal, class baru, dan riwayat patch sejak rilis.",
-      "The latest Road to Area 51 updates: the Road to the North Pole mode, the Christmas event, new classes and past patches.",
+      "Update Road to Area 51 terbaru: New Years Eve Update, Class Mastery, 2 class baru, event Natal, dan riwayat patch sejak rilis.",
+      "The latest Road to Area 51 updates: the New Years Eve Update, Class Mastery, 2 new classes, the Christmas event and past patches.",
     ),
     panduan: t(
-      "Panduan Road to Area 51: rute tiap ending, 22 class, semua boss, farming Stamps, peluang crate, dan mode North Pole.",
-      "Road to Area 51 guide: routes to every ending, all 22 classes, every boss, Stamps farming, crate odds and North Pole mode.",
+      "Panduan Road to Area 51: rute ending, kemampuan 22 class, boss, farming Stamps, peluang crate, dan mode North Pole.",
+      "Road to Area 51 guide: ending routes, what 22 classes do, bosses, Stamps farming, crate odds and North Pole mode.",
     ),
   },
   gambarMilik: "Road to Area 51",
   gambarAsal: t("dari halaman, badge, dan event resminya di Roblox, serta screenshot pemain di Discord resminya", "comes from its official Roblox page, badges and events, plus player screenshots on its official Discord"),
-  diperbarui: "2026-12-28T12:04:00Z",
+  diperbarui: "2026-12-31T22:23:00Z",
   revisi: [
+    { waktu: "2026-12-31T22:23:00Z", di: ["panduan"],
+      id: "Ditambah: Class Mastery, yang membuka perk baru lewat level class sejak New Years Eve Update. Event resmi mode North Pole sudah berakhir.",
+      en: "Added: Class Mastery, which unlocks new perks through class levels since the New Years Eve Update. The official North Pole mode event has ended." },
+    { waktu: "2026-12-31T22:23:00Z", di: ["update"],
+      id: "Ditambah: isi New Years Eve Update, termasuk class Weatherman dan Crash Test Dummy, serta jadwal Season 1 Hardcore.",
+      en: "Added: what the New Years Eve Update brings, including the Weatherman and Crash Test Dummy classes, plus the Season 1 Hardcore date." },
+    { waktu: "2026-12-31T22:23:00Z", di: ["stamps"],
+      id: "Ditambah: PARTY BUS bisa didapat dengan Snowflake Tokens sejak New Years Eve Update.",
+      en: "Added: the PARTY BUS can be earned with Snowflake Tokens since the New Years Eve Update." },
     { waktu: "2026-12-28T12:04:00Z", di: ["panduan", "badges"],
       id: "Halaman topik baru tentang badge, dengan 14 gambar dari dalam game: syarat dan cara mendapat Not a Scratch, Mint Condition, Unstoppable, Speed Bumps, dan badge langka lainnya.",
       en: "A new topic page on badges, with 14 in-game pictures: what Not a Scratch, Mint Condition, Unstoppable, Speed Bumps and other rare badges ask for and how players get them." },
@@ -45,19 +55,24 @@ export default {
   ),
   mendatang: [
     {
-      sampai: "2026-12-28T14:00:51Z",
-      id: ["2X Stamps dan crate gratis tiap jam, sampai 28 Desember pukul 21.00 WIB", "Event resminya mulai 25 Desember pukul 21.00 WIB. Crate dibagikan sekali tiap jam selama akhir pekan Natal."],
-      en: ["2X Stamps and a free crate every hour, until 28 December at 14:00 UTC", "The official event starts on 25 December at 14:00 UTC. A crate is given away once an hour over the Christmas weekend."],
+      sampai: "2027-01-01T05:00:00Z",
+      id: ["Crate gratis tiap jam, sampai 1 Januari pukul 12.00 WIB", "Pada jam itu juga ada FIREWORK SHOW dan STAMP RAIN di lobby."],
+      en: ["A free crate every hour, until 1 January at 05:00 UTC", "The FIREWORK SHOW and STAMP RAIN in the lobby are set for that same time."],
     },
     {
-      sampai: "2026-12-31T22:00:06Z",
-      id: ["Mode Road to the North Pole, sampai 1 Januari pukul 05.00 WIB", "Itu jam berakhir event resminya. Developer menyebut mode ini terbatas."],
-      en: ["Road to the North Pole mode, until 31 December at 22:00 UTC", "That is when the official event ends. The developer calls this a limited time mode."],
+      sampai: "2027-01-04T05:00:00Z",
+      id: ["2X Stamps, sampai 4 Januari pukul 12.00 WIB", "Berlaku sepanjang akhir pekan. Developer menulis batasnya tengah malam EST tanggal 4 Januari."],
+      en: ["2X Stamps, until 4 January at 05:00 UTC", "It runs all weekend. The developer gives the end as midnight EST on 4 January."],
     },
     {
-      sampai: "2026-12-31T22:00:42Z",
-      id: ["NYE CELEBRATION!, 1 Januari pukul 05.00 WIB", "Isinya belum diumumkan. Satu event lagi dijadwalkan 2 Januari pukul 05.00 WIB, dengan gambar bertuliskan 2027."],
-      en: ["NYE CELEBRATION!, 31 December at 22:00 UTC", "The developer has not said what is in it. Another event is set for 1 January at 22:00 UTC, with 2027 on its banner."],
+      sampai: "2027-01-09T22:00:42Z",
+      id: ["Event New Years Eve Update, sampai 10 Januari pukul 05.00 WIB", "Itu jam berakhir event resminya. New Year Wheel disebut terbatas, tapi batas waktunya sendiri tidak ditulis."],
+      en: ["The New Years Eve Update event, until 9 January at 22:00 UTC", "That is when the official event ends. The New Year Wheel is called limited time, but no end date is given for it."],
+    },
+    {
+      sampai: "2027-01-09T22:00:50Z",
+      id: ["SEASON 1: HARDCORE, 10 Januari pukul 05.00 WIB", "Ini jam mulai event resminya. Developer menyebutnya Hardcore Mode dan belum menjelaskan isinya."],
+      en: ["SEASON 1: HARDCORE, 9 January at 22:00 UTC", "That is when the official event starts. The developer calls it Hardcore Mode and has not said what is in it."],
     },
   ],
   ejaan: [
@@ -78,16 +93,16 @@ export default {
       { nama: t("Semua peran", "All roles"), S: "Medic, Trucker, Sharpshooter, Rocket Scientist, Speedster", A: "Grey, Tinfoil, Juggernaut, Scavenger" },
     ],
     bawah: t(
-      "Medic paling murah di antara class S. Lazarus dan Hustler terbelah, masing-masing 2 daftar di atas dan 2 di bawah. Rocket Scientist dan Speedster baru dinilai 2 daftar. Class dari update 24 Desember belum dinilai. Di Discord resminya, Vampire dan Rocket Scientist paling sering disebut sesudah update itu.",
-      "Medic is the cheapest of the S classes. Lazarus and Hustler split the lists, with 2 rating them high and 2 rating them lower. Rocket Scientist and Speedster are only rated by 2 lists. The classes from the 24 December update are not rated yet. On the official Discord, Vampire and Rocket Scientist come up most often since that update.",
+      "Medic paling murah di antara class S. Lazarus dan Hustler terbelah, masing-masing 2 daftar di atas dan 2 di bawah. Rocket Scientist dan Speedster baru dinilai 2 daftar. Class dari update 24 Desember dan sesudahnya belum dinilai. Di Discord resminya, Vampire dan Rocket Scientist paling sering disebut sesudah update itu.",
+      "Medic is the cheapest of the S classes. Lazarus and Hustler split the lists, with 2 rating them high and 2 rating them lower. Rocket Scientist and Speedster are only rated by 2 lists. The classes from the 24 December update and later are not rated yet. On the official Discord, Vampire and Rocket Scientist come up most often since that update.",
     ),
   },
   tabel: [
     {
       judul: t("Semua ending dan badge-nya", "Every ending and its badge"),
       ket: t(
-        "Ikon dan jumlahnya dari badge resmi di Roblox, 28 Desember 2026. Badge The Mountain dan North Pole baru dibuat 24 Desember.",
-        "Icons and counts come from the official Roblox badges on 28 December 2026. The Mountain and North Pole badges were only created on 24 December.",
+        "Ikon dan jumlahnya dari badge resmi di Roblox, 28 Desember 2026. Badge The Mountain dan North Pole baru dibuat 24 Desember. New Years Eve Update memberi petunjuk ending baru, yang belum ada di tabel ini.",
+        "Icons and counts come from the official Roblox badges on 28 December 2026. The Mountain and North Pole badges were only created on 24 December. The New Years Eve Update hints at a new ending, which is not in this table yet.",
       ),
       kolom: { id: ["Ending", "Syarat dan badge"], en: ["Ending", "Requirement and badge"] },
       ikon: { url: badge, kolom: [0] },
@@ -120,8 +135,8 @@ export default {
     {
       judul: t("Mulai dari mana", "Where to start"),
       ket: t(
-        "Rangkuman saran pemain di Discord resminya, 5 sampai 28 Desember 2026.",
-        "A summary of player advice on the official Discord, 5 to 28 December 2026.",
+        "Rangkuman saran pemain di Discord resminya, 5 sampai 28 Desember 2026. Class Mastery dan mode Hardcore dari catatan New Years Eve Update.",
+        "A summary of player advice on the official Discord, 5 to 28 December 2026. Class Mastery and Hardcore mode come from the New Years Eve Update notes.",
       ),
       baris: [
         { nama: t("Tamatkan Overseer dulu", "Beat the Overseer first"), kelas: "endings", id: "Tetap di jalan raya sampai Area 51. Truk gratis tanpa class pun cukup, dan ending ini membuka class Grey.", en: "Stay on the highway all the way to Area 51. The free truck without a class is enough, and this ending unlocks the Grey class." },
@@ -131,7 +146,7 @@ export default {
         { nama: t("Pilih senjata yang tepat", "Pick the right guns"), id: "Heavy Sniper untuk boss, rifle otomatis untuk gerombolan. Tiga pemain menghindari shotgun, terutama saat melawan boss.", en: "A Heavy Sniper for bosses and an automatic rifle for crowds. Three players avoid shotguns, mostly in boss fights." },
         { nama: t("Bermain sendirian", "Playing solo"), kelas: "bosses", id: "Bisa, asalkan kamu menyelamatkan crew NPC sejak awal. Satu pemain butuh sekitar 45 menit dengan truk gratis.", en: "It works, as long as you rescue NPC crew early. One player needs about 45 minutes with the free truck." },
         { nama: t("Mengejar badge langka", "Hunting rare badges"), kelas: "badges", id: "Baca syaratnya di menu Badges sebelum berangkat. Unstoppable dan Speed Bumps butuh tempat yang musuhnya terus muncul, sedangkan Mint Condition butuh jalan yang bersih.", en: "Read the requirement in the Badges menu before you leave. Unstoppable and Speed Bumps need a place that keeps spawning enemies, while Mint Condition needs a clean drive." },
-        { nama: t("Level cuma untuk papan peringkat", "Levels only matter for the leaderboard"), id: "Menurut dua pemain, naik level tidak menambah kekuatan. Game ini juga belum punya mode Hard atau Nightmare.", en: "Two players say levels don't make you stronger. The game has no Hard or Nightmare mode yet either." },
+        { nama: t("Level dan Class Mastery", "Levels and Class Mastery"), id: "Sebelum New Years Eve Update, dua pemain bilang naik level tidak menambah kekuatan. Update itu membawa Class Mastery: naikkan level class untuk membuka perk baru. Mode Hardcore belum ada, tapi sudah dijadwalkan.", en: "Before the New Years Eve Update, two players said levels don't make you stronger. That update brought Class Mastery: level up a class to unlock new perks. Hardcore mode is not out yet, but it has a date." },
       ],
     },
     {
@@ -149,10 +164,10 @@ export default {
       ],
     },
     {
-      judul: t("Semua 22 class dan kemampuannya", "All 22 classes and what they do"),
+      judul: t("Semua 22 class sebelum New Years Eve Update", "All 22 classes before the New Years Eve Update"),
       ket: t(
-        "Dari kartu class di dalam game, dicatat pemain 10 sampai 24 Desember 2026. Kamu membawa satu class tiap run.",
-        "From the class cards in the game, noted by players between 10 and 24 December 2026. You bring one class per run.",
+        "Dari kartu class di dalam game, dicatat pemain 10 sampai 24 Desember 2026. Kamu membawa satu class tiap run. New Years Eve Update menambah Weatherman dan Crash Test Dummy. Kemampuan keduanya dan perk Class Mastery belum kami lihat.",
+        "From the class cards in the game, noted by players between 10 and 24 December 2026. You bring one class per run. The New Years Eve Update adds Weatherman and Crash Test Dummy. We have not seen their perks or the Class Mastery perks yet.",
       ),
       baris: [
         { nama: t("Survivor (gratis)", "Survivor (free)"), id: "Class awal tanpa kemampuan khusus.", en: "The starting class, with no perks." },
@@ -238,8 +253,8 @@ export default {
     {
       judul: t("Mode Road to the North Pole", "Road to the North Pole mode"),
       ket: t(
-        "Dari catatan update resmi, satu panduan pemain, dan jawaban di Discord, 24 sampai 28 Desember 2026. Event resminya berakhir 1 Januari pukul 05.00 WIB.",
-        "From the official update notes, one player guide and Discord answers, 24 to 28 December 2026. The official event ends on 31 December at 22:00 UTC.",
+        "Dari catatan update resmi, satu panduan pemain, dan jawaban di Discord, 24 sampai 28 Desember 2026. Event resminya sudah berakhir 1 Januari pukul 05.00 WIB. Catatan New Years Eve Update tidak menyebut apakah modenya masih bisa dimainkan.",
+        "From the official update notes, one player guide and Discord answers, 24 to 28 December 2026. The official event ended on 31 December at 22:00 UTC. The New Years Eve Update notes don't say whether the mode is still playable.",
       ),
       baris: [
         { nama: t("Cara masuk", "How to start"), id: "Dekati truk di lobby, lalu pilih North Pole di bagian Modes. Catatan update-nya tidak menyebut syarat class atau level.", en: "Walk up to a truck in the lobby and pick North Pole under Modes. The update notes don't ask for a class or level." },
@@ -311,6 +326,13 @@ export default {
     en: ["Summarised from the announcements on the", "official Road to Area 51 Discord"],
   },
   update: [
+    { waktu: "2026-12-31T22:00:42Z", besar: true, kode: [],
+      id: ["New Years Eve Update", "Class Mastery, 2 class baru, weather events, dan New Year Wheel terbatas. Developer juga merayakan 200 juta kunjungan."],
+      en: ["New Years Eve Update", "Class Mastery, 2 new classes, weather events and a limited time New Year Wheel. The developer also celebrates 200 million visits."],
+      rincian: {
+        id: ["Ending baru: developer hanya menulis \"NEW ENDING???\"", "New Year Wheel: terbatas, dengan 8 hadiah baru", "New Year Quest: dapatkan THE TWELFTH HOUR", "Class Mastery: naikkan level class untuk membuka perk baru", "2 class baru: Weatherman dan Crash Test Dummy", "Weather events baru: musuhnya punya trait", "Bangunan besar baru: dijaga musuh baru", "2 crate baru: REDACTED dan SPECIAL ACCESS", "PARTY BUS: didapat dengan Snowflake Tokens", "Garage: kendaraan baru dan 4 bundle terbatas", "2X Stamps: sepanjang akhir pekan", "Banyak perbaikan bug dan kenyamanan bermain"],
+        en: ["New ending: the developer only wrote \"NEW ENDING???\"", "New Year Wheel: limited time, with 8 new prizes", "New Year Quest: earn THE TWELFTH HOUR", "Class Mastery: level up your classes to unlock new perks", "2 new classes: Weatherman and Crash Test Dummy", "New weather events: with trait based enemies", "New large buildings: guarded by new enemies", "2 new crates: REDACTED and SPECIAL ACCESS", "PARTY BUS: earned with Snowflake Tokens", "Garage: new vehicles and 4 limited bundles", "2X Stamps: all weekend", "Massive quality of life improvements and bug fixes"],
+      } },
     { waktu: "2026-12-25T14:00:51Z", diumumkan: "2026-12-24T22:01:44Z", kode: [],
       gambar: gambar("natal", "Gambar event resmi: tiga alien hijau bertopi Santa di sekitar pohon Natal, dengan kado beterbangan di gurun", "Official event image: three green aliens in Santa hats around a Christmas tree, with presents flying over the desert"),
       id: ["2X Stamps dan crate gratis", "Selama akhir pekan Natal, Stamps menjadi 2X dan crate gratis dibagikan tiap jam."],
