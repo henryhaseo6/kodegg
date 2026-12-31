@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T14:31:32.866Z",
+ "updatedAt": "2026-12-31T14:38:03.457Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -266,6 +266,22 @@
    }
   ],
   "1-power-fruit-evolution": [
+   {
+    "id": "1588202754080377367",
+    "waktu": "2026-12-31T14:30:43.953Z",
+    "url": "https://www.roblox.com/events/2185681619780764428",
+    "jenis": "event",
+    "sampai": "2026-12-31",
+    "selesai": "2026-12-31T15:30:43.953Z",
+    "judul": {
+     "id": "Mystery Admin Abuse",
+     "en": "Mystery Admin Abuse"
+    },
+    "isi": {
+     "id": "Event ADMIN ABUSE hadir dengan admin power, free boost, dan surprise di dalam game, disertai bug fix.",
+     "en": "The ADMIN ABUSE event brings admin powers, free boosts and surprises in the game, along with bug fixes."
+    }
+   },
    {
     "id": "1585665854669255431",
     "waktu": "2026-12-24T14:30:00.000Z",
@@ -13823,6 +13839,22 @@
   ],
   "throw-a-coin": [
    {
+    "id": "1588202724271622484",
+    "waktu": "2026-12-31T14:30:36.846Z",
+    "url": "https://www.roblox.com/events/2154572790880141932",
+    "jenis": "event",
+    "sampai": "2026-12-31",
+    "selesai": "2026-12-31T15:30:36.846Z",
+    "judul": {
+     "id": "New Years Eve Admin Abuse dengan kembang api dan aura baru",
+     "en": "New Years Eve Admin Abuse brings fireworks and new auras"
+    },
+    "isi": {
+     "id": "Para admin mengambil alih semua server dengan boost, kejutan, dan New Year chaos selagi pemain melempar koin. New Year auras dan coin trails hadir di pertengahan acara.",
+     "en": "Admins take over every server with boosts, surprises and New Year chaos while players throw coins. The New Year auras and coin trails arrive halfway through."
+    }
+   },
+   {
     "id": "1586096288746427429",
     "waktu": "2026-12-25T19:00:23.481Z",
     "url": "https://www.roblox.com/events/8300126685586653853",
@@ -16118,8 +16150,6 @@
   }
  ],
  "dibaca": {
-  "1584940459107688541": "a0c41e81cb96",
-  "1584940322541150239": "afeb50d9f37a",
   "1584951430127689860": "633b22cc6457",
   "1584951430702174268": "3376814d8924",
   "1584947324038291596": "424ed8cff98f",
@@ -17922,7 +17952,9 @@
   "1588198975284969637": "4dfa71b3f2ef",
   "1588200165834100767": "72dd44ffcb49",
   "1588201173624819847": "70095b3abae5",
-  "1588202072388407410": "1a2986e96c6c"
+  "1588202072388407410": "1a2986e96c6c",
+  "1588202724271622484": "e409803e8509",
+  "1588202754080377367": "05e4a9305fbe"
  },
  "grupPada": [
   "2026-12-31T10:18:31.856Z",

@@ -1,38 +1,6 @@
 {
  "v": 1,
  "game": {
-  "mobile:wos": {
-   "nama": "Whiteout Survival",
-   "slug": "whiteout-survival",
-   "pemain": 0,
-   "jenis": "baru",
-   "sejak": "2026-12-31T13:07:54.278Z",
-   "kode": [
-    {
-     "code": "Bye2026",
-     "reward": null,
-     "endsAt": "2027-01-30T23:59:00.000Z",
-     "baru": true,
-     "s": "1cdabdbc0c",
-     "putusan": "ok"
-    },
-    {
-     "code": "gogoWOS",
-     "reward": "10K Hero XP, 2x Gold Keys, 5x 100 Gems, 20x 5m General Speedup",
-     "s": "b1dc3e3e7c",
-     "putusan": "ok"
-    }
-   ],
-   "titip": [
-    {
-     "code": "Bye2026",
-     "game": "wos",
-     "gameName": "Whiteout Survival",
-     "reward": "",
-     "endsAt": "2027-01-30T23:59:00.000Z"
-    }
-   ]
-  },
   "roblox:anime-expeditions": {
    "nama": "Anime Expeditions",
    "slug": "anime-expeditions",
@@ -522,104 +490,66 @@
     }
    ]
   },
-  "roblox:animeadventures": {
-   "nama": "Anime Adventures",
-   "slug": "anime-adventures",
-   "pemain": 64097,
+  "mobile:wos": {
+   "nama": "Whiteout Survival",
+   "slug": "whiteout-survival",
+   "pemain": 0,
    "jenis": "baru",
-   "sejak": "2026-12-31T14:07:37.096Z",
+   "sejak": "2026-12-31T13:07:54.278Z",
    "kode": [
     {
-     "code": "DUNGEONREWORK",
-     "reward": "Free 2000 Gems and 25 Star Remnants",
+     "code": "Bye2026",
+     "reward": null,
+     "endsAt": "2027-01-06T23:59:59.000Z",
      "baru": true,
-     "s": "c41fa32d9e",
+     "s": "96d54596c2",
      "bukti": {
       "sumber": [
-       "Roblox Den"
+       "Discord resmi",
+       "memuplay",
+       "whiteoutredeem"
       ],
-      "hadiahSumber": "Free 2000 Gems and 25 Star Remnants",
-      "resmi": []
+      "resmi": [
+       {
+        "asal": "Whiteout Survival #📱social_media_feed",
+        "waktu": "2026-12-31T14:24:27.143000+00:00",
+        "url": "https://discord.com/channels/973157270554804264/973163367118282802/1588189470178680834",
+        "teks": "…3180055100/\nOpening presents is apparently a team event now. 😂🎁\n\nBye, 2026! Thanks for another year together—l\nOpening presents is apparently a team event now. 😂🎁\n\nBye, 2026! Thanks for another year together—let’s see what 2027 brings! 🎆💛\n\n🎁 Gift code: Bye2026\n⏰ Valid until: January 6, 23:59 (UTC+0)\n🥳Redemption page: https://wos-giftcode.centurygame.com/\n\n=============================\n👉Join us on Discord: https://discord.gg/whiteoutsurvival\n💎Frost Star Shop: https://store.centurygames.com/wos?code=636b53121e\n\n#w…"
+       }
+      ]
      }
     },
     {
-     "code": "CHRISTMAS26",
-     "reward": "Free 2000 Gems and 25 Star Remnants",
-     "s": "485438408f",
-     "putusan": "ok"
-    },
-    {
-     "code": "MATCHMAKINGFIX1226",
-     "reward": "rewards (level 20+)",
-     "s": "ca196ba194",
-     "putusan": "ok"
-    },
-    {
-     "code": "NIGHTMAREARENA",
-     "reward": "rewards (level 20+)",
-     "s": "9eef329a25",
-     "putusan": "ok"
-    },
-    {
-     "code": "SORRY4SHUTDOWN",
-     "reward": "rewards (level 20+)",
-     "s": "ee0caadfc5",
-     "putusan": "ok"
-    },
-    {
-     "code": "SWORDSMITH",
-     "reward": "rewards (level 20+)",
-     "s": "9a51e1e302",
-     "putusan": "ok"
-    },
-    {
-     "code": "2MILLIONFAVES",
-     "reward": "Star Remnant and 2,000 Gems",
-     "s": "0805ff9c22",
-     "putusan": "ok"
-    },
-    {
-     "code": "CELESTIALCOMPASSU21",
-     "reward": "Celestial Compass (Update 21)",
-     "s": "2b203db6a0",
-     "putusan": "ok"
-    },
-    {
-     "code": "SUMMERCOMEBACK",
-     "reward": "Rewards (Requires Level 20+)",
-     "s": "8dd702bced",
-     "putusan": "ok"
-    },
-    {
-     "code": "AACOMEBACK",
-     "reward": "25 Star Remnants, 5 Star Fruit Capsules",
-     "s": "fe0394eb3d",
+     "code": "gogoWOS",
+     "reward": "10K Hero XP, 2x Gold Keys, 5x 100 Gems, 20x 5m General Speedup",
+     "s": "b1dc3e3e7c",
      "putusan": "ok"
     }
    ],
    "titip": [
     {
-     "code": "DUNGEONREWORK",
-     "reward": "Free 2000 Gems and 25 Star Remnants",
-     "denSejak": "2026-12-31T10:51:41.473Z",
-     "firstSeenAt": "2026-12-31T14:01:54.072Z",
-     "date": "2026-12-31T10:51:41.473Z"
+     "code": "Bye2026",
+     "reward": "",
+     "date": "2026-12-31T14:24:27.143Z",
+     "firstSeenAt": "2026-12-31T13:01:42.825Z",
+     "endsAt": "2027-01-06T23:59:59.000Z"
     }
    ]
   },
   "roblox:ascendia-online": {
    "nama": "Ascendia Online",
    "slug": "ascendia-online",
-   "pemain": 9455,
+   "pemain": 9879,
    "jenis": "baru",
    "sejak": "2026-12-31T14:07:37.096Z",
    "kode": [
     {
      "code": "NEWYEARS",
      "reward": "3x droprates 1 hour + 3x marks 1 hour + 3x xpboost 1 hour",
+     "endsAt": "2027-01-03T13:55:40Z",
      "baru": true,
      "resmi": true,
-     "s": "a5d115f425",
+     "s": "a8619eb9d4",
      "bukti": {
       "sumber": [],
       "resmi": [
@@ -701,32 +631,59 @@
      "code": "NEWYEARS",
      "reward": "3x droprates 1 hour + 3x marks 1 hour + 3x xpboost 1 hour",
      "sejak": "2026-12-31T13:55:40.796Z",
+     "endsAt": "2027-01-03T13:55:40Z",
      "resmi": true,
      "date": "2026-12-31T13:55:40.796Z"
     }
    ]
   },
-  "roblox:brick-it-up": {
-   "nama": "Brick It Up",
-   "slug": "brick-it-up",
-   "pemain": 6112,
-   "jenis": "susulan",
-   "sejak": "2026-12-31T14:07:37.096Z",
+  "roblox:ghoul-re": {
+   "nama": "GHOUL://RE",
+   "slug": "ghoul-re",
+   "pemain": 594,
+   "jenis": "baru",
+   "sejak": "2026-12-31T14:38:39.586Z",
    "kode": [
     {
-     "code": "BESTBUILDERS",
-     "reward": "100 gems",
-     "resmi": true,
-     "s": "b8c71aee11",
+     "code": "omgomg",
+     "reward": null,
+     "baru": true,
+     "s": "523431713d",
      "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "deskripsi game di Roblox",
-        "teks": "🧱 Welcome to Brick It Up!\n\n🏘️ A whole town needs rebuilding, and every brick counts!\nPick up bricks, carry them to construction sites, and build an entire town BRICK BY BRICK!\n\n🎁 New promo code BESTBUILDERS for 100 gems!\n\n🔨 Use different tools to make building easier!\n🏠 Construct new buildings and watch the town come to life!\n👷 Team up with friends and build together!\n🏙️ From the first brick to a fully rebuilt town — it's all up to YOU!\n🎮 Play on PC, Mobile…"
-       }
-      ]
+      "sumber": [
+       "Roblox Den"
+      ],
+      "resmi": []
      }
+    },
+    {
+     "code": "killallthebugs",
+     "reward": null,
+     "baru": true,
+     "s": "3e8b9a7673",
+     "putusan": "ok"
+    },
+    {
+     "code": "yonsiupdatesoon",
+     "reward": "250 Ghoul Points",
+     "s": "d015421469",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "code": "killallthebugs",
+     "reward": "",
+     "date": "2026-12-29T16:04:22.066Z",
+     "firstSeenAt": "2026-12-29T17:01:53.578Z"
+    },
+    {
+     "code": "omgomg",
+     "reward": "",
+     "denSejak": "2026-12-31T14:11:09.394Z",
+     "firstSeenAt": "2026-12-31T14:32:50.259Z",
+     "lemah": true,
+     "date": "2026-12-31T14:11:09.394Z"
     }
    ]
   }

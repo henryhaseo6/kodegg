@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T14:07:21.945Z",
+ "updatedAt": "2026-12-31T14:38:03.464Z",
  "v": 1,
  "jadwal": {
   "1-anime-destroy-planet": [
@@ -136,12 +136,6 @@
   ],
   "1-power-fruit-evolution": [
    {
-    "id": "2185681619780764428",
-    "judul": "ADMIN ABUSE!",
-    "mulai": "2026-12-31T14:30:43.953Z",
-    "akhir": "2026-12-31T15:30:43.953Z"
-   },
-   {
     "id": "7155205896491106922",
     "judul": "NEW CONTENT + ADMIN ABUSE",
     "mulai": "2027-01-02T14:30:45.081Z",
@@ -267,7 +261,7 @@
   "anime-brawlers-simulator": [
    {
     "id": "1044231729350574712",
-    "judul": null,
+    "judul": "New Years Update!",
     "mulai": "2027-01-01T22:00:14.054Z",
     "akhir": "2027-01-08T22:00:14.054Z"
    }
@@ -774,8 +768,8 @@
    {
     "id": "487808735052432041",
     "judul": "CHRISTMAS UPDATE 3",
-    "mulai": "2026-12-31T15:00:30.958Z",
-    "akhir": "2027-01-08T10:00:30.958Z"
+    "mulai": "2027-01-08T15:00:30.958Z",
+    "akhir": "2027-01-22T10:00:30.958Z"
    }
   ],
   "car-soccer": [
@@ -2966,12 +2960,6 @@
   ],
   "throw-a-coin": [
    {
-    "id": "2154572790880141932",
-    "judul": "NEW YEARS EVE ADMIN ABUSE",
-    "mulai": "2026-12-31T14:30:36.846Z",
-    "akhir": "2026-12-31T15:30:36.846Z"
-   },
-   {
     "id": "3027112947324420710",
     "judul": "WORLD 18 + ADMIN ABUSE",
     "mulai": "2027-01-03T15:00:00.000Z",
@@ -3346,6 +3334,14 @@
     "judul": "NEW YEARS UPDATE",
     "mulai": "2026-12-31T04:00:54.973Z",
     "akhir": "2027-01-05T22:00:54.973Z"
+   }
+  ],
+  "1-power-fruit-evolution": [
+   {
+    "id": "2185681619780764428",
+    "judul": "ADMIN ABUSE!",
+    "mulai": "2026-12-31T14:30:43.953Z",
+    "akhir": "2026-12-31T15:30:43.953Z"
    }
   ],
   "1-power-per-click": [
@@ -6972,12 +6968,6 @@
   ],
   "speed-boat-tsunami": [
    {
-    "id": "3331848316309865027",
-    "judul": "BIG UPDATE!",
-    "mulai": "2026-12-27T13:20:04.219Z",
-    "akhir": "2026-12-31T14:20:04.219Z"
-   },
-   {
     "id": "463972462873412204",
     "judul": "PIRATE UPDATE!",
     "mulai": "2026-12-28T18:17:19.269Z",
@@ -7316,16 +7306,24 @@
   ],
   "thrift-off": [
    {
-    "id": "6690769675952980735",
-    "judul": "WEEKLY CONTESTS!",
-    "mulai": "2026-12-19T19:00:57.031Z",
-    "akhir": "2026-12-31T19:34:57.031Z"
-   },
-   {
     "id": "8297986218539483787",
     "judul": "DUO MODE!",
     "mulai": "2026-12-30T16:00:57.656Z",
     "akhir": "2027-01-06T01:15:57.656Z"
+   },
+   {
+    "id": "6690769675952980735",
+    "judul": "WEEKLY CONTESTS!",
+    "mulai": "2026-12-19T19:00:57.031Z",
+    "akhir": "2027-01-09T19:34:57.031Z"
+   }
+  ],
+  "throw-a-coin": [
+   {
+    "id": "2154572790880141932",
+    "judul": "NEW YEARS EVE ADMIN ABUSE",
+    "mulai": "2026-12-31T14:30:36.846Z",
+    "akhir": "2026-12-31T15:30:36.846Z"
    }
   ],
   "throw-an-egg-into-space": [

@@ -1,31 +1,31 @@
 {
- "dicoba": "2026-12-31T13:01:42.908Z",
+ "dicoba": "2026-12-31T14:32:30.223Z",
  "gagal": null,
  "kartu": [
   {
    "code": "Bye2026",
    "status": "active",
-   "terakhir": "2026-12-31T13:00:00.000Z"
+   "terakhir": "2026-12-31T14:20:00.000Z"
   },
   {
    "code": "JESSIE1230",
    "status": "active",
-   "terakhir": "2026-12-31T12:59:00.000Z"
+   "terakhir": "2026-12-31T13:05:00.000Z"
   },
   {
    "code": "WOS2027",
    "status": "active",
-   "terakhir": "2026-12-31T12:58:00.000Z"
+   "terakhir": "2026-12-31T13:05:00.000Z"
   },
   {
    "code": "WOS27TGS",
    "status": "active",
-   "terakhir": "2026-12-31T12:58:00.000Z"
+   "terakhir": "2026-12-31T13:05:00.000Z"
   },
   {
    "code": "gogoWOS",
    "status": "active",
-   "terakhir": "2026-12-31T12:58:00.000Z"
+   "terakhir": "2026-12-31T13:05:00.000Z"
   },
   {
    "code": "HappyXmas26",
@@ -40,7 +40,7 @@
   {
    "code": "VIP1219",
    "status": "expired",
-   "terakhir": "2026-12-31T13:01:00.000Z"
+   "terakhir": "2026-12-31T14:32:00.000Z"
   },
   {
    "code": "WINTER1219",
@@ -115,7 +115,7 @@
   {
    "code": "VIP1021",
    "status": "expired",
-   "terakhir": "2026-12-31T13:01:00.000Z"
+   "terakhir": "2026-12-31T14:32:00.000Z"
   },
   {
    "code": "WOS1018",
@@ -268,5 +268,5 @@
    "terakhir": "2026-10-11T17:34:00.000Z"
   }
  ],
- "dibaca": "2026-12-31T13:01:42.908Z"
+ "dibaca": "2026-12-31T14:32:30.223Z"
 }
