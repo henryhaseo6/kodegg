@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T02:52:30.805Z",
+ "updatedAt": "2026-12-31T22:01:30.715Z",
  "mati": {
   "grimwilds:5klikes": {
    "game": "grimwilds",
@@ -9,6 +9,15 @@
    "jaringan": 10,
    "jalan": 1,
    "at": "2026-12-31T02:52:30.804Z"
+  },
+  "grimwilds:hotfix1": {
+   "game": "grimwilds",
+   "code": "HOTFIX1",
+   "dari": "discord",
+   "perangkat": 10,
+   "jaringan": 10,
+   "jalan": 1,
+   "at": "2026-12-31T22:01:30.714Z"
   }
  }
 }

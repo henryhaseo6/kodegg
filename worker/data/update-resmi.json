@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T21:12:41.657Z",
+ "updatedAt": "2026-12-31T22:06:58.445Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -4532,7 +4532,7 @@
   ],
   "driving-empire": [
    {
-    "id": "1588278984196759753",
+    "id": "1588311497732259973",
     "waktu": "2026-12-31T19:32:55.120Z",
     "url": "https://discord.com/channels/706613146156138557/763593853298671636/1588278801706520727",
     "jenis": "event",
@@ -11685,6 +11685,21 @@
   ],
   "road-to-area-51": [
    {
+    "id": "1588315994303691756",
+    "waktu": "2026-12-31T22:00:42.526Z",
+    "url": "https://www.roblox.com/events/8899582766444839580",
+    "jenis": "update",
+    "sampai": "2027-01-09",
+    "judul": {
+     "id": "New Years Eve Update: class Weatherman dan Crash Test Dummy",
+     "en": "New Years Eve Update: Weatherman and Crash Test Dummy classes"
+    },
+    "isi": {
+     "id": "Ada Class Mastery, weather events baru, dan New Year Wheel terbatas dengan 8 hadiah baru. 2X Stamps berlaku sampai 4 Januari tengah malam EST, dan Hardcore Mode datang 9 Januari.",
+     "en": "Adds Class Mastery, new weather events, and a limited New Year Wheel with 8 new prizes. 2X Stamps runs until 4 January at midnight EST, and Hardcore Mode arrives on 9 January."
+    }
+   },
+   {
     "id": "1583967317292630378",
     "waktu": "2026-12-19T22:00:37.132Z",
     "url": "https://www.roblox.com/events/6160650757082317473",
@@ -12006,6 +12021,20 @@
    }
   ],
   "run-a-paris-cafe": [
+   {
+    "id": "1588315823914468073",
+    "waktu": "2026-12-31T22:00:01.902Z",
+    "url": "https://www.roblox.com/events/2113979970771616440",
+    "jenis": "update",
+    "judul": {
+     "id": "Store Restock Update: pesan supplies untuk toko",
+     "en": "Store Restock Update: order supplies for your store"
+    },
+    "isi": {
+     "id": "Lewat Stock & Deliveries, pemain bisa memesan supplies untuk toko dan mengambil deliveries yang datang dari pintu belakang.",
+     "en": "With Stock & Deliveries, players can order supplies for their store and collect incoming deliveries from the back door."
+    }
+   },
    {
     "id": "1588285624925720801",
     "waktu": "2026-12-31T20:00:01.902Z",
@@ -18338,7 +18367,6 @@
   "1587531661107667198": "78b32fd1f16d",
   "1587531722390638634": "ea4487b5d886",
   "1587530869902636284": "82f472df2db1",
-  "1585054503743828594": "83d5330cc3dc",
   "1586911600580000102": "d230b9af882e",
   "1587530642227205165": "979e95634827",
   "1586775667507214076": "42a843f381ff",
@@ -18793,7 +18821,11 @@
   "1586541859684181844": "cc8ff20659e5",
   "1585809441910885050": "a3fbda227090",
   "1588278264978406734": "50668575ba4b",
-  "1588195192035972793": "eaffd2ea8d89"
+  "1588195192035972793": "eaffd2ea8d89",
+  "1588311497732259973": "ea2f98d5f853",
+  "1588266867201360713": "3c50b9f745a9",
+  "1588315823914468073": "6438b8f8d533",
+  "1588315994303691756": "65adbe50ccaf"
  },
  "grupPada": [
   "2026-12-31T10:18:31.856Z",

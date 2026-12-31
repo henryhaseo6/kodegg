@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T21:12:41.665Z",
+ "updatedAt": "2026-12-31T22:06:58.454Z",
  "v": 1,
  "versi": 1,
  "temuan": [
@@ -48,6 +48,30 @@
      "jenis": "berubah",
      "kutipan": "Bon currently focuses on one target for 6 seconds, ignoring everyone else.",
      "alasan": "Catatan bilang Bon ganti target tiap 3 detik, tapi pengumuman ini menyebut sekarang Bon fokus satu target selama 6 detik."
+    }
+   ]
+  },
+  {
+   "id": "1588315994303691756",
+   "game": "road-to-area-51",
+   "waktu": "2026-12-31T22:00:42.526Z",
+   "url": "https://www.roblox.com/events/8899582766444839580",
+   "poin": [
+    {
+     "no": "angka5.8",
+     "bagian": "Mulai dari mana",
+     "teks": "Level cuma untuk papan peringkat: Menurut dua pemain, naik level tidak menambah kekuatan. Game ini juga belum punya mode Hard atau Nightmare.",
+     "jenis": "berubah",
+     "kutipan": "CLASS MASTERY: level up your classes and unlock new perks",
+     "alasan": "Catatan bilang naik level tidak menambah kekuatan, padahal pengumuman ini menyebut level up membuka perk baru."
+    },
+    {
+     "no": "angka7.ket",
+     "bagian": "Semua 22 class dan kemampuannya",
+     "teks": "Dari kartu class di dalam game, dicatat pemain 10 sampai 24 Desember 2026. Kamu membawa satu class tiap run.",
+     "jenis": "tambahan",
+     "kutipan": "2 NEW classes: Weatherman and Crash Test Dummy",
+     "alasan": "Catatan memuat semua 22 class, sekarang ada 2 class baru: Weatherman dan Crash Test Dummy."
     }
    ]
   }
@@ -1130,6 +1154,7 @@
   "1588286521562104016": "5f592a025cf5",
   "1588288578461372467": "dd1cfb4bdfb1",
   "1588285908577427469": "8f9095c2b835",
-  "1588292068130685039": "218a841755f6"
+  "1588292068130685039": "218a841755f6",
+  "1588315994303691756": "65adbe50ccaf"
  }
 }

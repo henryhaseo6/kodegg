@@ -1,47 +1,6 @@
 {
  "v": 1,
  "game": {
-  "roblox:driving-empire": {
-   "nama": "Driving Empire",
-   "slug": "driving-empire",
-   "pemain": 31208,
-   "jenis": "baru",
-   "sejak": "2026-12-31T19:49:57.404Z",
-   "kode": [
-    {
-     "code": "HAPPYNEWYEAR2027",
-     "reward": "2027 Driving Empire Firework Car",
-     "baru": true,
-     "resmi": true,
-     "s": "84f1322b34",
-     "putusan": "ok"
-    },
-    {
-     "code": "SPOILER",
-     "reward": "SECRET DEV PLANE",
-     "resmi": true,
-     "s": "f9ccec013d",
-     "putusan": "ok"
-    },
-    {
-     "code": "RAMBO",
-     "reward": "50,000 Cash",
-     "resmi": true,
-     "s": "be257dbe7a",
-     "putusan": "ok"
-    }
-   ],
-   "titip": [
-    {
-     "code": "HAPPYNEWYEAR2027",
-     "reward": "2027 Driving Empire Firework Car",
-     "denSejak": "2026-12-31T03:25:59.805Z",
-     "firstSeenAt": "2026-12-31T20:01:42.318Z",
-     "resmi": true,
-     "date": "2026-12-31T19:32:55.120Z"
-    }
-   ]
-  },
   "roblox:roll-for-cars": {
    "nama": "Roll for Cars",
    "slug": "roll-for-cars",
@@ -526,6 +485,34 @@
      "firstSeenAt": "2026-12-31T18:02:01.746Z",
      "lemah": true,
      "date": "2026-12-30T02:12:56.403Z"
+    }
+   ]
+  },
+  "roblox:kizuna": {
+   "nama": "Kizuna",
+   "slug": "kizuna",
+   "pemain": 3352,
+   "jenis": "baru",
+   "sejak": "2026-12-31T20:19:13.776Z",
+   "kode": [
+    {
+     "code": "HAPPYNEWYEARS",
+     "reward": "100 free rerolls",
+     "endsAt": "2027-01-07T21:59:59.000Z",
+     "baru": true,
+     "resmi": true,
+     "s": "01a9e452c2",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "code": "HAPPYNEWYEARS",
+     "reward": "100 free rerolls",
+     "sejak": "2026-12-31T20:02:50.636Z",
+     "endsAt": "2027-01-07T21:59:59.000Z",
+     "resmi": true,
+     "date": "2026-12-31T20:02:50.636Z"
     }
    ]
   },
@@ -1082,6 +1069,59 @@
     }
    ]
   },
+  "roblox:ragdoll-fight-club": {
+   "nama": "Ragdoll Fight Club",
+   "slug": "ragdoll-fight-club",
+   "pemain": 732,
+   "jenis": "baru",
+   "sejak": "2026-12-31T21:12:56.305Z",
+   "kode": [
+    {
+     "code": "NEWYEAR2027",
+     "reward": "$2000 cash",
+     "baru": true,
+     "resmi": true,
+     "s": "6dd6a66a9c",
+     "putusan": "ok"
+    },
+    {
+     "code": "1MVISIT",
+     "reward": "$1500",
+     "resmi": true,
+     "s": "c42036c79e",
+     "putusan": "ok"
+    },
+    {
+     "code": "WINTERXMAS",
+     "reward": "$1000",
+     "resmi": true,
+     "s": "2a620ca000",
+     "putusan": "ok"
+    },
+    {
+     "code": "RAGDOLL",
+     "reward": "$1000",
+     "resmi": true,
+     "s": "009859d613",
+     "putusan": "ok"
+    },
+    {
+     "code": "BETA",
+     "reward": "Likely rewards: 200 Cash",
+     "s": "e135925682",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "code": "NEWYEAR2027",
+     "reward": "$2000 cash",
+     "firstSeenAt": "2026-12-31T21:01:54.530Z",
+     "resmi": true,
+     "date": "2026-12-31T21:01:54.530Z"
+    }
+   ]
+  },
   "roblox:catch-and-tame": {
    "nama": "Catch And Tame",
    "slug": "catch-and-tame",
@@ -1541,295 +1581,58 @@
     }
    ]
   },
-  "roblox:volleyballlegends": {
-   "nama": "Volleyball Legends",
-   "slug": "volleyball-legends",
-   "pemain": 146879,
+  "roblox:supes": {
+   "nama": "SUPES",
+   "slug": "supes",
+   "pemain": 4117,
    "jenis": "baru",
-   "sejak": "2026-12-31T19:58:32.929Z",
-   "kode": [
-    {
-     "code": "DEMOCHI",
-     "reward": "1 Yen",
-     "baru": true,
-     "resmi": true,
-     "s": "f831b43927",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "Volleyball Legends #codes",
-        "waktu": "2026-12-31T19:46:51.508Z",
-        "url": "https://discord.com/channels/1328110081136398427/1330373891402764338/1588282309772050463",
-        "teks": "“DEMOCHI” is also a code for **1 Yen**"
-       }
-      ]
-     }
-    },
-    {
-     "code": "NEW_YEAR_SLOT",
-     "reward": "1 Style Slot",
-     "endsAt": "2027-01-01T07:00:00Z",
-     "baru": true,
-     "resmi": true,
-     "s": "ac7e6f5992",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg",
-       "Roblox Den"
-      ],
-      "resmi": [
-       {
-        "asal": "Volleyball Legends #codes",
-        "waktu": "2026-12-31T18:24:11.145Z",
-        "url": "https://discord.com/channels/1328110081136398427/1330373891402764338/1588261504501944390",
-        "teks": "# NEW TEMPORARY CODES\n\nNEW_YEAR_SLOT = 1 Style Slot (Must be level 15+ **ingame**, expires on <t:1798786800:f> <- already in your timezone)\nROLL_FASTER = 5 Lucky Style Spins (Expires <t:1798746900:R>)\nSTOP_GIVING_ME_COAL_MAN = 100 Normal Style Spins (Expires <t:1798749000:R>)\nYOU_BROKE_CLANS = 5…"
-       },
-       {
-        "asal": "Volleyball Legends #codes",
-        "waktu": "2026-12-31T18:21:21.851Z",
-        "url": "https://discord.com/channels/1328110081136398427/1330373891402764338/1588260794431439041",
-        "teks": "# NEW TEMPORARY CODES\n\nNEW_YEAR_SLOT = 1 Style Slot (Must be level 15+, expires at <t:1798700400:t>)\nSPIN_INTO_2027 = 5 Lucky Style Spins (Expires <t:1798741800:R>)\nSO_MANY_STYLES = 5 Lucky Style Spins (Expires <t:1798741800:R>)\nONE_HUNDRED_SPINS = 100 Normal Style Spins (Expires <t:1798741800:R…"
-       }
-      ]
-     }
-    },
-    {
-     "code": "DAILY_RETURNS",
-     "reward": "5 Lucky Style Spins",
-     "endsAt": "2027-01-02T16:30:00Z",
-     "resmi": true,
-     "s": "b603096ee5",
-     "putusan": "ok"
-    },
-    {
-     "code": "ENCHO_IS_BACK",
-     "reward": "5 Lucky Style Spins",
-     "endsAt": "2027-01-02T16:30:00Z",
-     "resmi": true,
-     "s": "6723c874ad",
-     "putusan": "ok"
-    },
-    {
-     "code": "BYE_2026",
-     "reward": "5 Lucky Ability Spins",
-     "endsAt": "2027-01-02T16:30:00Z",
-     "resmi": true,
-     "s": "cdb98e5739",
-     "putusan": "ok"
-    }
-   ],
-   "titip": [
-    {
-     "code": "NEW_YEAR_SLOT",
-     "reward": "1 Style Slot",
-     "date": "2026-12-31T16:30:10.610Z",
-     "denSejak": "2026-12-31T16:54:15.602Z",
-     "firstSeenAt": "2026-12-31T17:01:47.884Z",
-     "endsAt": "2027-01-01T07:00:00Z",
-     "resmi": true
-    },
-    {
-     "code": "DEMOCHI",
-     "reward": "1 Yen",
-     "sejak": "2026-12-31T19:46:51.508Z",
-     "resmi": true,
-     "date": "2026-12-31T19:46:51.508Z"
-    }
-   ]
-  },
-  "roblox:kizuna": {
-   "nama": "Kizuna",
-   "slug": "kizuna",
-   "pemain": 3352,
-   "jenis": "baru",
-   "sejak": "2026-12-31T20:19:13.776Z",
-   "kode": [
-    {
-     "code": "HAPPYNEWYEARS",
-     "reward": "100 free rerolls",
-     "endsAt": "2027-01-07T21:59:59.000Z",
-     "baru": true,
-     "resmi": true,
-     "s": "01a9e452c2",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "Kizuna #update-logs",
-        "waktu": "2026-12-31T20:02:50.636Z",
-        "url": "https://discord.com/channels/1534551286375120979/1534551290552516690/1588286332646461441",
-        "teks": "||@everyone ||\n# year of the goat\n\n**codes: HAPPYNEWYEARS and LATECHRISTMAS**\n-# └ 100 free rerolls till <t:1799359199:f> and 120 till <t:1798927199:f>, redeem them in the codes page of the menu\n\n## tonight\n\n**[graduation night](<https://kizunahigh.com/board/graduation-night>)**\n-# ├ three times so nobody misses it:…"
-       }
-      ]
-     }
-    },
-    {
-     "code": "LATECHRISTMAS",
-     "reward": "120 Rerolls",
-     "endsAt": "2027-01-07T21:59:59.000Z",
-     "baru": true,
-     "resmi": true,
-     "s": "bf2edd9810",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "Kizuna #update-logs",
-        "waktu": "2026-12-31T20:02:50.636Z",
-        "url": "https://discord.com/channels/1534551286375120979/1534551290552516690/1588286332646461441",
-        "teks": "||@everyone ||\n# year of the goat\n\n**codes: HAPPYNEWYEARS and LATECHRISTMAS**\n-# └ 100 free rerolls till <t:1799359199:f> and 120 till <t:1798927199:f>, redeem them in the codes page of the menu\n\n## tonight\n\n**[graduation night](<https://kizunahigh.com/board/graduation-night>)**\n-# ├ three times so nobody misses it: <t:1798758000:f>,…"
-       },
-       {
-        "asal": "Kizuna #update-logs",
-        "waktu": "2026-12-26T21:46:36.967Z",
-        "url": "https://discord.com/channels/1534551286375120979/1534551290552516690/1586500508443480085",
-        "teks": "those were the old upd codes, new code is **LATECHRISTMAS**"
-       }
-      ]
-     }
-    }
-   ],
-   "titip": [
-    {
-     "code": "HAPPYNEWYEARS",
-     "reward": "100 free rerolls",
-     "sejak": "2026-12-31T20:02:50.636Z",
-     "endsAt": "2027-01-07T21:59:59.000Z",
-     "resmi": true,
-     "date": "2026-12-31T20:02:50.636Z"
-    },
-    {
-     "code": "LATECHRISTMAS",
-     "reward": "120 Rerolls",
-     "sejak": "2026-12-31T20:02:50.636Z",
-     "endsAt": "2027-01-07T21:59:59.000Z",
-     "resmi": true,
-     "date": "2026-12-31T20:02:50.636Z"
-    }
-   ]
-  },
-  "roblox:ragdoll-fight-club": {
-   "nama": "Ragdoll Fight Club",
-   "slug": "ragdoll-fight-club",
-   "pemain": 732,
-   "jenis": "baru",
-   "sejak": "2026-12-31T21:12:56.305Z",
+   "sejak": "2026-12-31T22:07:25.100Z",
    "kode": [
     {
      "code": "NEWYEAR2027",
-     "reward": "$2000 cash",
+     "reward": null,
      "baru": true,
      "resmi": true,
-     "s": "6dd6a66a9c",
+     "s": "bf8a4d012e",
      "bukti": {
       "sumber": [],
       "resmi": [
        {
         "asal": "deskripsi game di Roblox",
-        "teks": "Step into the basement and fight. Ragdoll Fight Club is a 1v1 MMA ragdoll fighting game: boxing punches, kickboxing kicks, grabs, throws and takedowns. Every knockout is real ragdoll physics.\n\n🎁 CODES (STORE > FREE)\nNEWYEAR2027: $2000 cash / 1MVISIT: $1500 / RAGDOLL: $1000 / WINTERXMAS: $1000\n\n🥊 FIGHTS\n• Step on a pad: fight a bot or a real player 1v1\n• Punch, kick, guard, slip, counter and grab\n• 3 lives: get knocked down, beat the count or stay down\n• Big hits play a slow-motion…"
+        "teks": "🎆 NEW CODES: NEWYEAR2027, 15KLIKES\nNew Code @ 25K LIKES (Previous: 15KLIKES)\n\nNEW UPDATE: Bomb Site & Storm powers, Vigil Express Train Heist, Raid Sub-Level 4, Prestige I-V, Gene Lab & Christmas Event!\n\nPowers are obtained by using Serum V\n\n<< WELCOME TO SUPES, This is a open world…"
        }
       ]
      }
     },
     {
-     "code": "1MVISIT",
-     "reward": "$1500",
+     "code": "XMAS",
+     "reward": "$20,000, 40 Gems, 3 Rokakaka, 3 Pure V samples, 3 Stabilizers, 6 V vials, 1 Lump of Coal",
      "resmi": true,
-     "s": "c42036c79e",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "Likely rewards: 1,500 Cash",
-      "resmi": [
-       {
-        "asal": "deskripsi game di Roblox",
-        "teks": "Step into the basement and fight. Ragdoll Fight Club is a 1v1 MMA ragdoll fighting game: boxing punches, kickboxing kicks, grabs, throws and takedowns. Every knockout is real ragdoll physics.\n\n🎁 CODES (STORE > FREE)\nNEWYEAR2027: $2000 cash / 1MVISIT: $1500 / RAGDOLL: $1000 / WINTERXMAS: $1000\n\n🥊 FIGHTS\n• Step on a pad: fight a bot or a real player 1v1\n• Punch, kick, guard, slip, counter and grab\n• 3 lives: get knocked down, beat the count or stay down\n• Big hits play a slow-motion x-ray replay of the br…"
-       }
-      ]
-     }
+     "s": "dead0024ee",
+     "putusan": "ok"
     },
     {
-     "code": "WINTERXMAS",
-     "reward": "$1000",
+     "code": "7000LIKES",
+     "reward": "$25,000, 50 Gems, 3 Rokakaka, 4 Pure V samples, 4 Stabilizers, 8 V vials",
      "resmi": true,
-     "s": "2a620ca000",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "Likely rewards: 1,000 Cash",
-      "resmi": [
-       {
-        "asal": "deskripsi game di Roblox",
-        "teks": "…ement and fight. Ragdoll Fight Club is a 1v1 MMA ragdoll fighting game: boxing punches, kickboxing kicks, grabs, throws and takedowns. Every knockout is real ragdoll physics.\n\n🎁 CODES (STORE > FREE)\nNEWYEAR2027: $2000 cash / 1MVISIT: $1500 / RAGDOLL: $1000 / WINTERXMAS: $1000\n\n🥊 FIGHTS\n• Step on a pad: fight a bot or a real player 1v1\n• Punch, kick, guard, slip, counter and grab\n• 3 lives: get knocked down, beat the count or stay down\n• Big hits play a slow-motion x-ray replay of the broken bone\n\n🏆 WINS\n• Ranked cages wit…"
-       }
-      ]
-     }
+     "s": "64bfaf5121",
+     "putusan": "ok"
     },
     {
-     "code": "RAGDOLL",
-     "reward": "$1000",
+     "code": "2500LIKES",
+     "reward": "$15,000, 30 Gems, 2 Rokakaka, 2 Pure V samples, 2 Stabilizers, 4 V vials",
      "resmi": true,
-     "s": "009859d613",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "Likely rewards: 1,000 Cash",
-      "resmi": [
-       {
-        "asal": "deskripsi game di Roblox",
-        "teks": "Step into the basement and fight. Ragdoll Fight Club is a 1v1 MMA ragdoll fighting game: boxing punches, kickboxing kicks, grabs, throws and takedowns. Every knockout is real ragdoll physics.\n\n🎁 CODES (STORE > FREE)\nNEWYEAR2027: $2000 cash / 1MVISIT: $1500 / RAGDOLL: $1000 / WINTERXMAS: $1000\n\n🥊 FI…"
-       }
-      ]
-     }
-    },
-    {
-     "code": "BETA",
-     "reward": "Likely rewards: 200 Cash",
-     "s": "e135925682",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "Likely rewards: 200 Cash",
-      "resmi": []
-     }
+     "s": "01b44e8820",
+     "putusan": "ok"
     }
    ],
    "titip": [
     {
      "code": "NEWYEAR2027",
-     "reward": "$2000 cash",
-     "firstSeenAt": "2026-12-31T21:01:54.530Z",
+     "reward": "",
+     "firstSeenAt": "2026-12-31T22:01:44.865Z",
      "resmi": true,
-     "date": "2026-12-31T21:01:54.530Z"
-    }
-   ]
-  },
-  "roblox:build-a-flying-boat-car": {
-   "nama": "Build a Flying Boat Car",
-   "slug": "build-a-flying-boat-car",
-   "pemain": 3887,
-   "jenis": "susulan",
-   "sejak": "2026-12-31T21:12:56.305Z",
-   "kode": [
-    {
-     "code": "WINTER",
-     "reward": "500 coins",
-     "resmi": true,
-     "s": "8f76fef092",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "deskripsi game di Roblox",
-        "teks": "…day!\n\n🌍 WORLD 2: RUINED CITY\n🏙️ Reach the oasis (1,260 m) and take the portal on your plot to a whole new track!\n🌊 Broken freeways, a flooded downtown, leaning towers and a zombie town\n⛈️ Storms, tornadoes and meteor showers. Grab the coins they drop!\n\n❄️ WINTER\n🏎️ CAR SHOW: test drive a Helicopter, Fighter Jet and more for FREE\n☄️ Daily Treasure: find 5 map pieces and open the chest\n🎄 Holiday and Santa Crates until January 6\n🔑 Code: WINTER = 500 coins (Menu > Codes)\n\n🚗🌊✈️ Build ONE machine for land, water and a…"
-       }
-      ]
-     }
+     "date": "2026-12-31T22:01:44.865Z"
     }
    ]
   }

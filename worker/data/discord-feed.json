@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T21:01:13.477Z",
+ "updatedAt": "2026-12-31T22:01:20.677Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -39,7 +39,7 @@
   "1584487925129805874": "1588233901581668425",
   "1584636479571886150": "1588240159605002372",
   "1584951581517021235": "1588219554901786799",
-  "1585613661584494734": "1588065507716636735",
+  "1585613661584494734": "1588311497732259973",
   "1585708586577952921": "1588249268123205804",
   "1586003492919709857": "1588139930901684319",
   "1587042077743775836": "1588292068130685039",
@@ -20472,7 +20472,13 @@
    "server": "Snipe For Animals",
    "url": "https://discord.com/channels/1573670144268574863/1576250868943290388/1588229166988398633",
    "channelAsal": "Snipe For Animals #codes",
-   "kode": [],
+   "kode": [
+    {
+     "code": "NEWYEAR",
+     "reward": "Mystery Egg",
+     "endsAt": null
+    }
+   ],
    "kanal": "1584114733475438642",
    "masuk": "forward",
    "kandidat": [],
@@ -20707,11 +20713,11 @@
    "kandidat": [
     {
      "kode": "NEWYEAR",
-     "status": "baru"
+     "status": "aktif"
     },
     {
      "kode": "TIMELESS",
-     "status": "baru"
+     "status": "aktif"
     }
    ],
    "cuplikan": "# 🎉 Happy New Year from Snipe for Animals! 🎉 <@&1573674550351237261> Our next big update lands on **January 2**! To get you ready: 🍀 **×5 LUCK for 24 hours, live now!** 🎁 **Two new codes:** > `NEWYEAR`: 1 free Mystery Egg > `TIMELESS`: ×2 Money for 5 minutes Good luck, and se",
@@ -21541,23 +21547,13 @@
    "server": "Driving Empire Community",
    "url": "https://discord.com/channels/706613146156138557/763593853298671636/1588278801706520727",
    "channelAsal": "Driving Empire Community #updates",
-   "kode": [
-    {
-     "code": "HAPPYNEWYEAR2027",
-     "reward": "2027 Driving Empire Firework Car",
-     "endsAt": null
-    }
-   ],
+   "kode": [],
    "kanal": "1584114733475438642",
    "masuk": "forward",
-   "kandidat": [
-    {
-     "kode": "HAPPYNEWYEAR2027",
-     "status": "aktif"
-    }
-   ],
+   "kandidat": [],
    "cuplikan": "# NEW YEAR'S FIREWORKS CODE CAR - HAPPYNEWYEAR2027 🎆 Hey @everyone, we wanted to thank all of our players one last time before this year comes to an end. Whether it's already 2027 for you or you're still counting down the hours until midnight, we wish you all a **Happy New Year!",
-   "ai": true
+   "ai": true,
+   "dihapus": true
   },
   {
    "id": "1588279682682327233",
@@ -21804,6 +21800,30 @@
    "kode": [],
    "kandidat": [],
    "cuplikan": "@Community ## [REMINDER] Last Day to Share Your New Year Wish! ✨ > We did it, Heirs! 🎉 We've hit **300 comments**, so **Tier 1 (3x Greater Accessory Charm)** is unlocked for everyone! Today is the **last day** of the event, so this is your final chance to join in 👀 ⏰ The event "
+  },
+  {
+   "id": "1588311497732259973",
+   "waktu": "2026-12-31T21:42:50.460000+00:00",
+   "game": "driving-empire",
+   "platform": "roblox",
+   "server": "Driving Empire Community",
+   "url": "https://discord.com/channels/706613146156138557/763593853298671636/1588278801706520727",
+   "channelAsal": "Driving Empire Community #📣・updates",
+   "kode": [
+    {
+     "code": "HAPPYNEWYEAR2027",
+     "reward": "2027 Driving Empire Firework Car",
+     "endsAt": null
+    }
+   ],
+   "kandidat": [
+    {
+     "kode": "HAPPYNEWYEAR2027",
+     "status": "aktif"
+    }
+   ],
+   "cuplikan": "# NEW YEAR'S FIREWORKS CODE CAR - HAPPYNEWYEAR2027 🎆 Hey @everyone, we wanted to thank all of our players one last time before this year comes to an end. Whether it's already 2027 for you or you're still counting down the hours until midnight, we wish you all a **Happy New Year!",
+   "ai": true
   }
  ]
 }

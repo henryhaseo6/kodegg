@@ -8831,3 +8831,20 @@ Kode:
 - **RAGDOLL** — hadiah: $1000 — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
 - **WINTERXMAS** — hadiah: $1000 — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
 
+## 2026-12-31 22:06 UTC — API (claude-haiku-5-5)
+Dibaca 1 deskripsi · 1 kode · 1 kode baru · 1 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **NEWYEAR2027** · SUPES — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### SUPES · 4117 pemain · [deskripsi](https://www.roblox.com/games/83200528182906/)
+Versi 2026-12-31 22:01 UTC · berubah +2/−2 baris
+  + `🎆 NEW CODES: NEWYEAR2027, 15KLIKES`
+  + `New Code @ 25K LIKES (Previous: 15KLIKES)`
+  − `🎄 NEW CODE: XMAS`
+  − `New Code @ 15000 LIKES (Previous: 7000LIKES)`
+Kode:
+- BARU · **NEWYEAR2027** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+Ragu: 15KLIKES
+Catatan AI: 15KLIKES ada di daftar NEW CODES, tetapi juga ditulis sebagai (Previous: 15KLIKES), sehingga statusnya bertentangan. 25K LIKES adalah target like, bukan kode. Tidak ada hadiah yang disebut untuk kode.
+
