@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T10:38:05.696Z",
+ "updatedAt": "2026-12-31T11:06:38.669Z",
  "v": 1,
  "jadwal": {
   "1-anime-destroy-planet": [
@@ -728,14 +728,6 @@
     "judul": "New Update!",
     "mulai": "2027-01-02T13:00:41.702Z",
     "akhir": "2027-01-04T13:00:41.702Z"
-   }
-  ],
-  "build-an-engine": [
-   {
-    "id": "5585605331962167888",
-    "judul": "New Year's Update",
-    "mulai": "2026-12-31T11:00:00.000Z",
-    "akhir": "2027-01-01T11:00:00.000Z"
    }
   ],
   "build-and-hide-to-survive": [
@@ -2646,14 +2638,6 @@
     "akhir": "2027-01-03T16:19:10.254Z"
    }
   ],
-  "skibidi-masters-tower-defense": [
-   {
-    "id": "2671364479113101970",
-    "judul": "SMTD 2.0 Part 1 & Event",
-    "mulai": "2026-12-31T11:00:17.751Z",
-    "akhir": "2027-01-02T21:00:17.751Z"
-   }
-  ],
   "skibidi-toilet-battle-boom": [
    {
     "id": "3621847526289834644",
@@ -3362,7 +3346,7 @@
    {
     "id": "3125283112165180066",
     "judul": "NEW YEARS UPDATE",
-    "mulai": "2026-12-31T02:00:54.973Z",
+    "mulai": "2026-12-31T04:00:54.973Z",
     "akhir": "2027-01-05T22:00:54.973Z"
    }
   ],
@@ -4160,6 +4144,14 @@
     "akhir": "2027-01-08T00:00:59.057Z"
    }
   ],
+  "build-an-engine": [
+   {
+    "id": "5585605331962167888",
+    "judul": "New Year's Update",
+    "mulai": "2026-12-31T11:00:00.000Z",
+    "akhir": "2027-01-01T11:00:00.000Z"
+   }
+  ],
   "build-your-own-idol-group": [
    {
     "id": "7224035368581071462",
@@ -4322,14 +4314,6 @@
     "akhir": "2027-01-02T14:00:27.602Z"
    }
   ],
-  "climb-keyboard-dumpling-tower": [
-   {
-    "id": "8183247630955053719",
-    "judul": "Cat Paw Hunt",
-    "mulai": "2026-11-11T22:18:05.168Z",
-    "akhir": "2026-12-31T10:59:05.168Z"
-   }
-  ],
   "clover-retribution": [
    {
     "id": "6318947783187497554",
@@ -4478,14 +4462,6 @@
     "judul": "Christmas Event",
     "mulai": "2026-12-11T20:00:28.260Z",
     "akhir": "2027-01-15T20:00:28.260Z"
-   }
-  ],
-  "dart-and-dash": [
-   {
-    "id": "1686760547521004189",
-    "judul": "THE CHRISTMAS EVENT",
-    "mulai": "2026-11-30T23:00:54.431Z",
-    "akhir": "2026-12-31T11:00:54.431Z"
    }
   ],
   "daybreak": [
@@ -4812,20 +4788,6 @@
     "judul": "Raid Boss",
     "mulai": "2026-12-27T14:00:28.395Z",
     "akhir": "2027-01-11T02:00:28.395Z"
-   }
-  ],
-  "eagle-nation": [
-   {
-    "id": "2404635245092667992",
-    "judul": "CHRISTMAS EVENT",
-    "mulai": "2026-12-07T20:00:08.154Z",
-    "akhir": "2027-01-01T16:55:08.154Z"
-   },
-   {
-    "id": "3158453715688620641",
-    "judul": "UI UPDATE!",
-    "mulai": "2026-12-28T19:00:36.494Z",
-    "akhir": "2027-01-04T19:00:36.494Z"
    }
   ],
   "eat-1-million-cookies": [
@@ -6906,6 +6868,14 @@
     "judul": "BACKWARDS WEEKEND",
     "mulai": "2026-12-30T14:00:46.694Z",
     "akhir": "2027-01-04T04:59:46.694Z"
+   }
+  ],
+  "skibidi-masters-tower-defense": [
+   {
+    "id": "2671364479113101970",
+    "judul": "SMTD 2.0 Part 1 & Event",
+    "mulai": "2026-12-31T11:00:17.751Z",
+    "akhir": "2027-01-02T21:00:17.751Z"
    }
   ],
   "skibidi-toilet-battle-boom": [

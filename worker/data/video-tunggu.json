@@ -1,1362 +1,10 @@
 {
  "v": 1,
  "game": {
-  "mobile:tlon": {
-   "nama": "The Legend of Neverland",
-   "slug": "the-legend-of-neverland",
-   "pemain": 0,
-   "jenis": "baru",
-   "sejak": "2026-12-31T10:18:57.139Z",
-   "kode": [
-    {
-     "code": "NY2027",
-     "reward": null,
-     "endsAt": "2027-01-15T23:59:59.000Z",
-     "baru": true,
-     "s": "2a169e3ca2",
-     "putusan": "ok"
-    },
-    {
-     "code": "XMAS2026",
-     "reward": null,
-     "endsAt": "2026-12-31T23:59:59.000Z",
-     "s": "f716fb5058",
-     "putusan": "ok"
-    },
-    {
-     "code": "GOBBLE26",
-     "reward": null,
-     "endsAt": "2026-12-31T23:59:59.000Z",
-     "s": "8118156fa6",
-     "putusan": "ok"
-    }
-   ],
-   "titip": [
-    {
-     "code": "NY2027",
-     "reward": "",
-     "date": "2026-12-31T10:00:28.350Z",
-     "firstSeenAt": "2026-12-31T10:12:44.426Z",
-     "endsAt": "2027-01-15T23:59:59.000Z"
-    }
-   ]
-  },
-  "roblox:throw-an-egg-into-space": {
-   "nama": "Throw An Egg Into Space",
-   "slug": "throw-an-egg-into-space",
-   "pemain": 51898,
-   "jenis": "baru",
-   "sejak": "2026-12-31T10:18:57.139Z",
-   "kode": [
-    {
-     "code": "130KLIKES",
-     "reward": "$500",
-     "baru": true,
-     "s": "cc5198b730",
-     "putusan": "ok"
-    },
-    {
-     "code": "YINYANG",
-     "reward": "Cash and EXP",
-     "resmi": true,
-     "s": "9b0da529a8",
-     "putusan": "ok"
-    },
-    {
-     "code": "TOSSCREW",
-     "reward": "+10% LUCK",
-     "resmi": true,
-     "s": "65f8a36171",
-     "putusan": "ok"
-    }
-   ],
-   "titip": [
-    {
-     "game": "throw-an-egg-into-space",
-     "gameName": "Throw An Egg Into Space",
-     "source": "Roblox Den",
-     "sources": [
-      "Roblox Den"
-     ],
-     "sourceUrls": {
-      "Roblox Den": "https://robloxden.com/game-codes/throw-an-egg-into-space"
-     },
-     "code": "130KLIKES",
-     "date": null,
-     "srcNew": true,
-     "srcNewAt": 1798689558288,
-     "verified": false,
-     "firstSeenAt": "2026-12-31T10:13:02.946Z",
-     "fetchedAt": "2026-12-31T10:13:02.946Z",
-     "lemah": true,
-     "reward": "$500"
-    }
-   ]
-  },
-  "roblox:native-southerner": {
-   "nama": "คนใต้เนทีฟ - Native Southerner",
-   "slug": "native-southerner",
-   "pemain": 32182,
-   "jenis": "baru",
-   "sejak": "2026-12-31T10:18:57.139Z",
-   "kode": [
-    {
-     "code": "KAPONG",
-     "reward": "2 meal coupons, 2 drink coupons, 2 Sea ×2 cards, 2 Land ×2 cards and 18 auto-fishing tickets (1h each), a 1-day Lv.2 Hua Thong boat rental and 5 bail cards",
-     "endsAt": "2027-01-11T07:14:49.136Z",
-     "kuota": 3,
-     "kuotaJumlah": 200000,
-     "baru": true,
-     "resmi": true,
-     "s": "f23ed454f6",
-     "putusan": "ok"
-    },
-    {
-     "code": "THX60M",
-     "reward": "2 meal coupons, 2 drink coupons, 2 Sea ×2 cards, 2 Land ×2 cards and 12 auto-fishing tickets (1h each), 1-day party speaker and Angkot rentals, 10 bail cards",
-     "endsAt": "2027-01-10T14:57:40.582Z",
-     "kuota": 3,
-     "kuotaJumlah": 200000,
-     "resmi": true,
-     "s": "5183994eb1",
-     "putusan": "ok"
-    },
-    {
-     "code": "THX10M",
-     "reward": "auto-fishing ticket 3 h, Sea ×2 card 2 h, Land ×2 card 2 h, Huatong boat Lv2 12 h, 10 beta seed packs, 5 bail cards, 1 rice coupon & 1 drink coupon",
-     "resmi": true,
-     "s": "53298a238e",
-     "putusan": "ok"
-    },
-    {
-     "code": "THX3M",
-     "reward": "auto-fishing ticket 3 h, Sea ×2 card 2 h, Land ×2 card 2 h, Huatong boat Lv2 6 h, 10 beta seed packs, 1 rice coupon & 1 drink coupon",
-     "resmi": true,
-     "s": "346f607440",
-     "putusan": "ok"
-    },
-    {
-     "code": "THX2M",
-     "reward": "20,000 cash, auto-fishing ticket 6 h, family trike 12 h, 10 beta seed packs, rice & drink coupons ×2",
-     "resmi": true,
-     "s": "079d05bbd0",
-     "putusan": "ok"
-    },
-    {
-     "code": "THX1M",
-     "reward": "15,000 cash, auto-fishing ticket 6 h, Sea ×2 card 2 h, Land ×2 card 2 h, boombox speaker 1 day, 10 beta seed packs",
-     "resmi": true,
-     "s": "d7ed4e9d6e",
-     "putusan": "ok"
-    },
-    {
-     "code": "RELEASE",
-     "reward": "2 auto-fishing tickets (3 h each), Sea ×2 card 2 h, Land ×2 card 2 h, boombox speaker 1 day, 10 beta seed packs",
-     "resmi": true,
-     "s": "d109ffec6c",
-     "putusan": "ok"
-    }
-   ],
-   "titip": [
-    {
-     "game": "native-southerner",
-     "gameName": "คนใต้เนทีฟ - Native Southerner",
-     "source": "Roblox Den",
-     "sources": [
-      "Roblox Den"
-     ],
-     "sourceUrls": {
-      "Roblox Den": "https://robloxden.com/game-codes/native-southerner"
-     },
-     "code": "KAPONG",
-     "date": "2026-12-28T07:14:49.136Z",
-     "srcNew": true,
-     "srcNewAt": 1798547376709,
-     "verified": false,
-     "firstSeenAt": "2026-12-31T10:13:02.946Z",
-     "fetchedAt": "2026-12-31T10:13:02.946Z",
-     "resmi": true,
-     "reward": "2 meal coupons, 2 drink coupons, 2 Sea ×2 cards, 2 Land ×2 cards and 18 auto-fishing tickets (1h each), a 1-day Lv.2 Hua Thong boat rental and 5 bail cards",
-     "endsAt": "2027-01-11T07:14:49.136Z",
-     "kuota": 3,
-     "kuotaJumlah": 200000
-    }
-   ]
-  },
-  "roblox:knife-for-animals": {
-   "nama": "Knife For Animals",
-   "slug": "knife-for-animals",
-   "pemain": 16291,
-   "jenis": "baru",
-   "sejak": "2026-12-31T10:18:57.139Z",
-   "kode": [
-    {
-     "code": "10klikes",
-     "reward": "5 Lucky Throws and $1K",
-     "baru": true,
-     "s": "5e30f57cf4",
-     "putusan": "ok"
-    },
-    {
-     "code": "RELEASE",
-     "reward": "3 Lucky Throws",
-     "baru": true,
-     "s": "8ccfe1b307",
-     "putusan": "ok"
-    },
-    {
-     "code": "7klikes",
-     "reward": "2 Lucky Thorws and 250 Cash",
-     "baru": true,
-     "s": "c04a6288b4",
-     "putusan": "ok"
-    },
-    {
-     "code": "JINGLE",
-     "reward": "3 Lucky Throws",
-     "resmi": true,
-     "s": "2107133f3b",
-     "putusan": "ok"
-    },
-    {
-     "code": "5KLIKES",
-     "reward": "500 Cash and 3 Lucky Throws",
-     "s": "72bbf2ecd0",
-     "putusan": "ok"
-    }
-   ],
-   "titip": [
-    {
-     "game": "knife-for-animals",
-     "gameName": "Knife For Animals",
-     "source": "Roblox Den",
-     "sources": [
-      "Roblox Den"
-     ],
-     "sourceUrls": {
-      "Roblox Den": "https://robloxden.com/game-codes/knife-for-animals"
-     },
-     "code": "10klikes",
-     "date": null,
-     "srcNew": true,
-     "srcNewAt": 1798455283731,
-     "verified": false,
-     "firstSeenAt": "2026-12-31T10:13:02.946Z",
-     "fetchedAt": "2026-12-31T10:13:02.946Z",
-     "lemah": true,
-     "reward": "5 Lucky Throws and $1K"
-    },
-    {
-     "game": "knife-for-animals",
-     "gameName": "Knife For Animals",
-     "source": "Roblox Den",
-     "sources": [
-      "Roblox Den"
-     ],
-     "sourceUrls": {
-      "Roblox Den": "https://robloxden.com/game-codes/knife-for-animals"
-     },
-     "code": "RELEASE",
-     "date": null,
-     "srcNew": true,
-     "srcNewAt": 1798455283731,
-     "verified": false,
-     "firstSeenAt": "2026-12-31T10:13:02.946Z",
-     "fetchedAt": "2026-12-31T10:13:02.946Z",
-     "lemah": true,
-     "reward": "3 Lucky Throws"
-    },
-    {
-     "game": "knife-for-animals",
-     "gameName": "Knife For Animals",
-     "source": "Roblox Den",
-     "sources": [
-      "Roblox Den"
-     ],
-     "sourceUrls": {
-      "Roblox Den": "https://robloxden.com/game-codes/knife-for-animals"
-     },
-     "code": "7klikes",
-     "date": null,
-     "srcNew": true,
-     "srcNewAt": 1798455283731,
-     "verified": false,
-     "firstSeenAt": "2026-12-31T10:13:02.946Z",
-     "fetchedAt": "2026-12-31T10:13:02.946Z",
-     "lemah": true,
-     "reward": "2 Lucky Thorws and 250 Cash"
-    }
-   ]
-  },
-  "roblox:build-an-army": {
-   "nama": "Build an Army!",
-   "slug": "build-an-army",
-   "pemain": 12986,
-   "jenis": "baru",
-   "sejak": "2026-12-31T09:35:17.468Z",
-   "kode": [
-    {
-     "code": "YETIRAID",
-     "reward": "2,500 Snowflakes + 5 Yeti wins",
-     "baru": true,
-     "resmi": true,
-     "s": "34fd3b0d76",
-     "putusan": "ok"
-    },
-    {
-     "code": "DISCORD",
-     "reward": "20 min x2Cash",
-     "baru": true,
-     "resmi": true,
-     "s": "161d0ea2dd",
-     "putusan": "ok"
-    },
-    {
-     "code": "PAYDAY",
-     "reward": "5 min x2Cash",
-     "baru": true,
-     "resmi": true,
-     "s": "428a7a74d6",
-     "putusan": "ok"
-    },
-    {
-     "code": "LUCKYBOOTS",
-     "reward": "5 min 2× Luck",
-     "baru": true,
-     "resmi": true,
-     "s": "e04c71a364",
-     "putusan": "ok"
-    },
-    {
-     "code": "10KLIKES",
-     "reward": null,
-     "resmi": true,
-     "s": "4b126d1abf",
-     "putusan": "ok"
-    },
-    {
-     "code": "XMASUPD",
-     "reward": "500 snowflakes",
-     "resmi": true,
-     "s": "6f5c97e71e",
-     "putusan": "ok"
-    },
-    {
-     "code": "1MVISITS",
-     "reward": null,
-     "resmi": true,
-     "s": "01709ecf95",
-     "putusan": "ok"
-    },
-    {
-     "code": "RELEASE",
-     "reward": "x2 luck for 15 minutes",
-     "resmi": true,
-     "s": "45443a1600",
-     "putusan": "ok"
-    }
-   ],
-   "titip": [
-    {
-     "code": "YETIRAID",
-     "reward": "2,500 Snowflakes + 5 Yeti wins",
-     "sejak": "2026-12-31T04:22:01.856Z",
-     "resmi": true,
-     "date": "2026-12-31T04:22:01.856Z"
-    },
-    {
-     "code": "DISCORD",
-     "reward": "20 min x2Cash",
-     "sejak": "2026-12-31T04:22:01.856Z",
-     "resmi": true,
-     "date": "2026-12-31T04:22:01.856Z"
-    },
-    {
-     "code": "PAYDAY",
-     "reward": "5 min x2Cash",
-     "sejak": "2026-12-31T04:22:01.856Z",
-     "resmi": true,
-     "date": "2026-12-31T04:22:01.856Z"
-    },
-    {
-     "code": "LUCKYBOOTS",
-     "reward": "5 min 2× Luck",
-     "sejak": "2026-12-31T04:22:01.856Z",
-     "resmi": true,
-     "date": "2026-12-31T04:22:01.856Z"
-    }
-   ]
-  },
-  "roblox:anime-incursions": {
-   "nama": "Anime Incursions",
-   "slug": "anime-incursions",
-   "pemain": 10586,
-   "jenis": "baru",
-   "sejak": "2026-12-31T10:18:57.139Z",
-   "kode": [
-    {
-     "code": "SORRYFORBUG!",
-     "reward": "Freebies",
-     "baru": true,
-     "s": "6f30961fb4",
-     "putusan": "ok"
-    },
-    {
-     "code": "DOOMNERF",
-     "reward": "5K Doom Coins and 50 Trait Crystals",
-     "baru": true,
-     "s": "8d086e7c6d",
-     "putusan": "ok"
-    },
-    {
-     "code": "2MVISITS!",
-     "reward": "5K Doom Coins, 25 Trait Crystals, 1K Gold and 500 Gems",
-     "baru": true,
-     "s": "63bf548477",
-     "putusan": "ok"
-    },
-    {
-     "code": "10KCCU!",
-     "reward": "1K Gold, 500 Gems and 50 Trait Crystals",
-     "baru": true,
-     "s": "e28b10222c",
-     "putusan": "ok"
-    },
-    {
-     "code": "20KFAV!",
-     "reward": "500 Gems, 1K Gold and 25 Trait Crystals",
-     "baru": true,
-     "s": "44393903f4",
-     "putusan": "ok"
-    },
-    {
-     "code": "SHOPBUFF",
-     "reward": "Freebies",
-     "baru": true,
-     "s": "97ec41d309",
-     "putusan": "ok"
-    },
-    {
-     "code": "1.5KLIKES!",
-     "reward": "Freebies",
-     "baru": true,
-     "s": "50eeb4cd70",
-     "putusan": "ok"
-    },
-    {
-     "code": "NEWYEARS!",
-     "reward": "50 Rerolls and 2,000 Gems",
-     "s": "e3921d4af9",
-     "putusan": "ok"
-    },
-    {
-     "code": "DOOMSDAY!",
-     "reward": "25 Rerolls and 20 Stat Cubes",
-     "s": "3219ccbc30",
-     "putusan": "ok"
-    },
-    {
-     "code": "XMAS!",
-     "reward": "25 Rerolls and 20 Stat Cubes",
-     "s": "bb61c32c82",
-     "putusan": "ok"
-    }
-   ],
-   "titip": [
-    {
-     "game": "anime-incursions",
-     "gameName": "Anime Incursions",
-     "source": "Roblox Den",
-     "sources": [
-      "Roblox Den"
-     ],
-     "sourceUrls": {
-      "Roblox Den": "https://robloxden.com/game-codes/anime-incursions"
-     },
-     "code": "DOOMNERF",
-     "date": null,
-     "srcNew": true,
-     "srcNewAt": 1798553285292,
-     "verified": false,
-     "firstSeenAt": "2026-12-31T10:13:02.946Z",
-     "fetchedAt": "2026-12-31T10:13:02.946Z",
-     "lemah": true,
-     "reward": "5K Doom Coins and 50 Trait Crystals"
-    },
-    {
-     "game": "anime-incursions",
-     "gameName": "Anime Incursions",
-     "source": "Roblox Den",
-     "sources": [
-      "Roblox Den"
-     ],
-     "sourceUrls": {
-      "Roblox Den": "https://robloxden.com/game-codes/anime-incursions"
-     },
-     "code": "2MVISITS!",
-     "date": null,
-     "srcNew": true,
-     "srcNewAt": 1798553285292,
-     "verified": false,
-     "firstSeenAt": "2026-12-31T10:13:02.946Z",
-     "fetchedAt": "2026-12-31T10:13:02.946Z",
-     "lemah": true,
-     "reward": "5K Doom Coins, 25 Trait Crystals, 1K Gold and 500 Gems"
-    },
-    {
-     "game": "anime-incursions",
-     "gameName": "Anime Incursions",
-     "source": "Roblox Den",
-     "sources": [
-      "Roblox Den"
-     ],
-     "sourceUrls": {
-      "Roblox Den": "https://robloxden.com/game-codes/anime-incursions"
-     },
-     "code": "10KCCU!",
-     "date": null,
-     "srcNew": true,
-     "srcNewAt": 1798553285292,
-     "verified": false,
-     "firstSeenAt": "2026-12-31T10:13:02.946Z",
-     "fetchedAt": "2026-12-31T10:13:02.946Z",
-     "lemah": true,
-     "reward": "1K Gold, 500 Gems and 50 Trait Crystals"
-    },
-    {
-     "game": "anime-incursions",
-     "gameName": "Anime Incursions",
-     "source": "Roblox Den",
-     "sources": [
-      "Roblox Den"
-     ],
-     "sourceUrls": {
-      "Roblox Den": "https://robloxden.com/game-codes/anime-incursions"
-     },
-     "code": "20KFAV!",
-     "date": null,
-     "srcNew": true,
-     "srcNewAt": 1798553285292,
-     "verified": false,
-     "firstSeenAt": "2026-12-31T10:13:02.946Z",
-     "fetchedAt": "2026-12-31T10:13:02.946Z",
-     "lemah": true,
-     "reward": "500 Gems, 1K Gold and 25 Trait Crystals"
-    },
-    {
-     "game": "anime-incursions",
-     "gameName": "Anime Incursions",
-     "source": "Roblox Den",
-     "sources": [
-      "Roblox Den"
-     ],
-     "sourceUrls": {
-      "Roblox Den": "https://robloxden.com/game-codes/anime-incursions"
-     },
-     "code": "SHOPBUFF",
-     "syarat": "Reach level 5 to use this code",
-     "date": null,
-     "srcNew": true,
-     "srcNewAt": 1798553285292,
-     "verified": false,
-     "firstSeenAt": "2026-12-31T10:13:02.946Z",
-     "fetchedAt": "2026-12-31T10:13:02.946Z",
-     "lemah": true,
-     "reward": "Freebies"
-    },
-    {
-     "game": "anime-incursions",
-     "gameName": "Anime Incursions",
-     "source": "Roblox Den",
-     "sources": [
-      "Roblox Den"
-     ],
-     "sourceUrls": {
-      "Roblox Den": "https://robloxden.com/game-codes/anime-incursions"
-     },
-     "code": "SORRYFORBUG!",
-     "syarat": "Reach level 5 to use this code",
-     "date": null,
-     "srcNew": true,
-     "srcNewAt": 1798553285292,
-     "verified": true,
-     "firstSeenAt": "2026-12-31T10:13:02.946Z",
-     "fetchedAt": "2026-12-31T10:13:02.946Z",
-     "reward": "Freebies"
-    },
-    {
-     "game": "anime-incursions",
-     "gameName": "Anime Incursions",
-     "source": "Roblox Den",
-     "sources": [
-      "Roblox Den"
-     ],
-     "sourceUrls": {
-      "Roblox Den": "https://robloxden.com/game-codes/anime-incursions"
-     },
-     "code": "1.5KLIKES!",
-     "syarat": "Reach level 5 to use this code",
-     "date": null,
-     "srcNew": true,
-     "srcNewAt": 1798553285292,
-     "verified": false,
-     "firstSeenAt": "2026-12-31T10:13:02.946Z",
-     "fetchedAt": "2026-12-31T10:13:02.946Z",
-     "lemah": true,
-     "reward": "Freebies"
-    }
-   ]
-  },
-  "roblox:fight-chickens": {
-   "nama": "Fight Chickens!!!",
-   "slug": "fight-chickens",
-   "pemain": 7412,
-   "jenis": "baru",
-   "sejak": "2026-12-31T09:14:02.874Z",
-   "kode": [
-    {
-     "code": "???UPDATE",
-     "reward": null,
-     "baru": true,
-     "resmi": true,
-     "s": "11c7cf722f",
-     "putusan": "ok"
-    },
-    {
-     "code": "UPDATE3",
-     "reward": null,
-     "resmi": true,
-     "s": "59c8ae953e",
-     "putusan": "ok"
-    },
-    {
-     "code": "UPDATE2.1",
-     "reward": null,
-     "resmi": true,
-     "s": "739a2567c9",
-     "putusan": "ok"
-    },
-    {
-     "code": "EGGCOMPENSATION",
-     "reward": null,
-     "resmi": true,
-     "s": "810f68ad1b",
-     "putusan": "ok"
-    },
-    {
-     "code": "1MILLIONCHICKEN",
-     "reward": null,
-     "resmi": true,
-     "s": "634b49663c",
-     "putusan": "ok"
-    },
-    {
-     "code": "RELEASE",
-     "reward": null,
-     "resmi": true,
-     "s": "be100323b2",
-     "putusan": "ok"
-    }
-   ],
-   "titip": [
-    {
-     "code": "???UPDATE",
-     "reward": "",
-     "sejak": "2026-12-31T08:01:47.922Z",
-     "resmi": true,
-     "date": "2026-12-31T08:01:47.922Z"
-    }
-   ]
-  },
-  "roblox:eat-1-million-cookies": {
-   "nama": "Eat 1 Million Cookies",
-   "slug": "eat-1-million-cookies",
-   "pemain": 6938,
-   "jenis": "baru",
-   "sejak": "2026-12-31T10:18:57.139Z",
-   "kode": [
-    {
-     "code": "10MVISITS",
-     "reward": "100 Diamonds",
-     "baru": true,
-     "resmi": true,
-     "s": "b6b1f14513",
-     "putusan": "ok"
-    },
-    {
-     "code": "SANTA",
-     "reward": "3 Christmas Rolls",
-     "resmi": true,
-     "s": "af5dbde975",
-     "putusan": "ok"
-    }
-   ],
-   "titip": [
-    {
-     "game": "eat-1-million-cookies",
-     "gameName": "Eat 1 Million Cookies",
-     "source": "Roblox Den",
-     "sources": [
-      "Roblox Den"
-     ],
-     "sourceUrls": {
-      "Roblox Den": "https://robloxden.com/game-codes/eat-1-million-cookies"
-     },
-     "code": "10MVISITS",
-     "date": "2026-12-25T16:00:23.000Z",
-     "srcNew": true,
-     "srcNewAt": 1798468341728,
-     "verified": true,
-     "firstSeenAt": "2026-12-31T10:13:02.946Z",
-     "fetchedAt": "2026-12-31T10:13:02.946Z",
-     "resmi": true,
-     "reward": "100 Diamonds"
-    }
-   ]
-  },
-  "roblox:roll-knights-to-fight": {
-   "nama": "Roll Knights to Fight",
-   "slug": "roll-knights-to-fight",
-   "pemain": 6760,
-   "jenis": "baru",
-   "sejak": "2026-12-31T10:18:57.139Z",
-   "kode": [
-    {
-     "code": "UPDATE5",
-     "reward": "50 Raid Tokens, 2 Lucky Wheel Spins, 1 10M Time Skip, and $10.8K",
-     "baru": true,
-     "s": "c79a1f1607",
-     "putusan": "ok"
-    },
-    {
-     "code": "KNIGHTNIGHT2",
-     "reward": "50 Moon Shards",
-     "baru": true,
-     "s": "b9432e5a87",
-     "putusan": "ok"
-    },
-    {
-     "code": "RELEASE",
-     "reward": "5,000 Cash",
-     "resmi": true,
-     "s": "0f04dab21b",
-     "putusan": "ok"
-    },
-    {
-     "code": "UPDATE1",
-     "reward": "60 Raid Tokens and 25,000 Cash",
-     "resmi": true,
-     "s": "5a96d36d98",
-     "putusan": "ok"
-    },
-    {
-     "code": "CHRISTMAS",
-     "reward": "1 Tower Revive, 2 Lucky Wheel Spins, 2 King's Seal, Time Skip (5 Minutes), Time Skip (10 Minutes)",
-     "s": "472df92ca3",
-     "putusan": "ok"
-    },
-    {
-     "code": "REVIVES",
-     "reward": "2 Tower Revives",
-     "s": "1b729cdb76",
-     "putusan": "ok"
-    },
-    {
-     "code": "TOWER",
-     "reward": "1 Tower Revive and 1 5 Minutes Time Skip",
-     "s": "16bf9012a4",
-     "putusan": "ok"
-    },
-    {
-     "code": "KNIGHTNIGHT",
-     "reward": "50K Cash, 10K Golem Cores, and 1 Siege Catapult",
-     "s": "d0e6bbf7ae",
-     "putusan": "ok"
-    },
-    {
-     "code": "UPDATE4",
-     "reward": "50 Raid Tokens, 50K Cash, and 1K Golem Cores",
-     "s": "d53b5fa2a5",
-     "putusan": "ok"
-    }
-   ],
-   "titip": [
-    {
-     "game": "roll-knights-to-fight",
-     "gameName": "Roll Knights to Fight",
-     "source": "Roblox Den",
-     "sources": [
-      "Roblox Den"
-     ],
-     "sourceUrls": {
-      "Roblox Den": "https://robloxden.com/game-codes/roll-knights-to-fight"
-     },
-     "code": "KNIGHTNIGHT2",
-     "date": null,
-     "srcNew": true,
-     "srcNewAt": 1798680286057,
-     "verified": false,
-     "firstSeenAt": "2026-12-31T10:13:02.946Z",
-     "fetchedAt": "2026-12-31T10:13:02.946Z",
-     "lemah": true,
-     "reward": "50 Moon Shards"
-    },
-    {
-     "game": "roll-knights-to-fight",
-     "gameName": "Roll Knights to Fight",
-     "source": "Roblox Den",
-     "sources": [
-      "Roblox Den"
-     ],
-     "sourceUrls": {
-      "Roblox Den": "https://robloxden.com/game-codes/roll-knights-to-fight"
-     },
-     "code": "UPDATE5",
-     "date": null,
-     "srcNew": true,
-     "srcNewAt": 1798680286057,
-     "verified": true,
-     "firstSeenAt": "2026-12-31T10:13:02.946Z",
-     "fetchedAt": "2026-12-31T10:13:02.946Z",
-     "reward": "50 Raid Tokens, 2 Lucky Wheel Spins, 1 10M Time Skip, and $10.8K"
-    }
-   ]
-  },
-  "roblox:build-an-engine": {
-   "nama": "Build an engine",
-   "slug": "build-an-engine",
-   "pemain": 6462,
-   "jenis": "baru",
-   "sejak": "2026-12-31T10:18:57.139Z",
-   "kode": [
-    {
-     "code": "5MVISITS",
-     "reward": "30 Minutes Time Skip",
-     "baru": true,
-     "s": "ddad9b33f5",
-     "putusan": "ok"
-    },
-    {
-     "code": "HAPPYHOLIDAYS",
-     "reward": "2x Coins (30 Minutes)",
-     "resmi": true,
-     "s": "89c850f94e",
-     "putusan": "ok"
-    },
-    {
-     "code": "1MVISITS",
-     "reward": "Race Crate",
-     "s": "53aa6ab936",
-     "putusan": "ok"
-    }
-   ],
-   "titip": [
-    {
-     "game": "build-an-engine",
-     "gameName": "Build an engine",
-     "source": "Roblox Den",
-     "sources": [
-      "Roblox Den"
-     ],
-     "sourceUrls": {
-      "Roblox Den": "https://robloxden.com/game-codes/build-an-engine"
-     },
-     "code": "5MVISITS",
-     "date": null,
-     "srcNew": true,
-     "srcNewAt": 1798631241922,
-     "verified": true,
-     "firstSeenAt": "2026-12-31T10:13:02.946Z",
-     "fetchedAt": "2026-12-31T10:13:02.946Z",
-     "reward": "30 Minutes Time Skip"
-    }
-   ]
-  },
-  "roblox:anime-pixel-defense": {
-   "nama": "Anime Pixel Defense",
-   "slug": "anime-pixel-defense",
-   "pemain": 6349,
-   "jenis": "baru",
-   "sejak": "2026-12-31T10:18:57.139Z",
-   "kode": [
-    {
-     "code": "SUBTO_DOMIBLOX",
-     "reward": "25 Trait Rerolls",
-     "baru": true,
-     "s": "7a758ec4ae",
-     "putusan": "ok"
-    },
-    {
-     "code": "SUBTO_J5",
-     "reward": "25 Trait Rerolls",
-     "baru": true,
-     "s": "ed23221654",
-     "putusan": "ok"
-    },
-    {
-     "code": "SUBTO_2KANE",
-     "reward": "25 Trait Rerolls",
-     "baru": true,
-     "s": "0698cca8a6",
-     "putusan": "ok"
-    },
-    {
-     "code": "CHRISTMAS",
-     "reward": "100,000 Gems",
-     "baru": true,
-     "s": "4a8aeb4fa3",
-     "putusan": "ok"
-    },
-    {
-     "code": "BRANDONCLAUS",
-     "reward": "350 Trait Rerolls",
-     "baru": true,
-     "s": "036b61cdd1",
-     "putusan": "ok"
-    },
-    {
-     "code": "XMAS2026",
-     "reward": "100 Trait Rerolls",
-     "s": "74e9cacb1a",
-     "putusan": "ok"
-    },
-    {
-     "code": "IFORGOTCODES",
-     "reward": "50,000 Gems",
-     "s": "0ff697f28e",
-     "putusan": "ok"
-    },
-    {
-     "code": "10KCCU",
-     "reward": "10,000 Gems and 100 Rerolls",
-     "s": "5d0450eb17",
-     "putusan": "ok"
-    },
-    {
-     "code": "PRESENTS",
-     "reward": "150 Trait Rerolls and 10,000 Snowflakes",
-     "s": "a202089262",
-     "putusan": "ok"
-    },
-    {
-     "code": "RELEASE",
-     "reward": "Copycat Unit, 100 Trait Rerolls, and 2,500 Gems",
-     "s": "6def953574",
-     "putusan": "ok"
-    }
-   ],
-   "titip": [
-    {
-     "game": "anime-pixel-defense",
-     "gameName": "Anime Pixel Defense",
-     "source": "Roblox Den",
-     "sources": [
-      "Roblox Den"
-     ],
-     "sourceUrls": {
-      "Roblox Den": "https://robloxden.com/game-codes/anime-pixel-defense"
-     },
-     "code": "SUBTO_DOMIBLOX",
-     "date": null,
-     "srcNew": true,
-     "srcNewAt": 1798449169481,
-     "verified": false,
-     "firstSeenAt": "2026-12-31T10:13:02.946Z",
-     "fetchedAt": "2026-12-31T10:13:02.946Z",
-     "lemah": true,
-     "reward": "25 Trait Rerolls"
-    },
-    {
-     "game": "anime-pixel-defense",
-     "gameName": "Anime Pixel Defense",
-     "source": "Roblox Den",
-     "sources": [
-      "Roblox Den"
-     ],
-     "sourceUrls": {
-      "Roblox Den": "https://robloxden.com/game-codes/anime-pixel-defense"
-     },
-     "code": "SUBTO_J5",
-     "date": null,
-     "srcNew": true,
-     "srcNewAt": 1798449169481,
-     "verified": false,
-     "firstSeenAt": "2026-12-31T10:13:02.946Z",
-     "fetchedAt": "2026-12-31T10:13:02.946Z",
-     "lemah": true,
-     "reward": "25 Trait Rerolls"
-    },
-    {
-     "game": "anime-pixel-defense",
-     "gameName": "Anime Pixel Defense",
-     "source": "Roblox Den",
-     "sources": [
-      "Roblox Den"
-     ],
-     "sourceUrls": {
-      "Roblox Den": "https://robloxden.com/game-codes/anime-pixel-defense"
-     },
-     "code": "SUBTO_2KANE",
-     "date": null,
-     "srcNew": true,
-     "srcNewAt": 1798449169481,
-     "verified": false,
-     "firstSeenAt": "2026-12-31T10:13:02.946Z",
-     "fetchedAt": "2026-12-31T10:13:02.946Z",
-     "lemah": true,
-     "reward": "25 Trait Rerolls"
-    },
-    {
-     "game": "anime-pixel-defense",
-     "gameName": "Anime Pixel Defense",
-     "source": "Roblox Den",
-     "sources": [
-      "Roblox Den"
-     ],
-     "sourceUrls": {
-      "Roblox Den": "https://robloxden.com/game-codes/anime-pixel-defense"
-     },
-     "code": "CHRISTMAS",
-     "date": null,
-     "srcNew": true,
-     "srcNewAt": 1798449169481,
-     "verified": false,
-     "firstSeenAt": "2026-12-31T10:13:02.946Z",
-     "fetchedAt": "2026-12-31T10:13:02.946Z",
-     "lemah": true,
-     "reward": "100,000 Gems"
-    },
-    {
-     "game": "anime-pixel-defense",
-     "gameName": "Anime Pixel Defense",
-     "source": "Roblox Den",
-     "sources": [
-      "Roblox Den"
-     ],
-     "sourceUrls": {
-      "Roblox Den": "https://robloxden.com/game-codes/anime-pixel-defense"
-     },
-     "code": "BRANDONCLAUS",
-     "date": null,
-     "srcNew": true,
-     "srcNewAt": 1798449169481,
-     "verified": false,
-     "firstSeenAt": "2026-12-31T10:13:02.946Z",
-     "fetchedAt": "2026-12-31T10:13:02.946Z",
-     "lemah": true,
-     "reward": "350 Trait Rerolls"
-    }
-   ]
-  },
-  "roblox:tower-defense-x": {
-   "nama": "Tower Defense X",
-   "slug": "tower-defense-x",
-   "pemain": 4863,
-   "jenis": "baru",
-   "sejak": "2026-12-31T10:18:57.139Z",
-   "kode": [
-    {
-     "code": "merryxmas",
-     "reward": "Christmas Grenadier",
-     "baru": true,
-     "s": "9858d2e07f",
-     "putusan": "ok"
-    },
-    {
-     "code": "xenoniswinning",
-     "reward": "Xenon Crate",
-     "baru": true,
-     "s": "940df1c502",
-     "putusan": "ok"
-    },
-    {
-     "code": "TB4LIFE",
-     "reward": "1,000 Gold",
-     "s": "4b91166825",
-     "putusan": "ok"
-    },
-    {
-     "code": "tdxiswinning",
-     "reward": "TDX Name Tag",
-     "s": "8bcf3ab0e3",
-     "putusan": "ok"
-    },
-    {
-     "code": "powerupzbutworks",
-     "reward": null,
-     "s": "402f5476da",
-     "putusan": "ok"
-    },
-    {
-     "code": "johnrobloxforever",
-     "reward": "500 Gold, 1000 XP",
-     "s": "6c556204b1",
-     "putusan": "ok"
-    }
-   ],
-   "titip": [
-    {
-     "game": "tower-defense-x",
-     "gameName": "Tower Defense X",
-     "source": "Roblox Den",
-     "sources": [
-      "Roblox Den"
-     ],
-     "sourceUrls": {
-      "Roblox Den": "https://robloxden.com/game-codes/tower-defense-x"
-     },
-     "code": "merryxmas",
-     "date": null,
-     "srcNew": true,
-     "srcNewAt": 1798293048670,
-     "verified": false,
-     "firstSeenAt": "2026-12-31T10:13:02.946Z",
-     "fetchedAt": "2026-12-31T10:13:02.946Z",
-     "lemah": true,
-     "reward": "Christmas Grenadier"
-    },
-    {
-     "game": "tower-defense-x",
-     "gameName": "Tower Defense X",
-     "source": "Roblox Den",
-     "sources": [
-      "Roblox Den"
-     ],
-     "sourceUrls": {
-      "Roblox Den": "https://robloxden.com/game-codes/tower-defense-x"
-     },
-     "code": "xenoniswinning",
-     "date": null,
-     "srcNew": true,
-     "srcNewAt": 1798293048670,
-     "verified": false,
-     "firstSeenAt": "2026-12-31T10:13:02.946Z",
-     "fetchedAt": "2026-12-31T10:13:02.946Z",
-     "lemah": true,
-     "reward": "Xenon Crate"
-    }
-   ]
-  },
-  "roblox:flood-a-house": {
-   "nama": "Flood a House",
-   "slug": "flood-a-house",
-   "pemain": 4710,
-   "jenis": "baru",
-   "sejak": "2026-12-31T10:18:57.139Z",
-   "kode": [
-    {
-     "code": "Update4",
-     "reward": "25 Gems",
-     "baru": true,
-     "s": "d191e8e6f9",
-     "putusan": "ok"
-    },
-    {
-     "code": "Update2",
-     "reward": "25 Gems",
-     "baru": true,
-     "s": "54d265ee8a",
-     "putusan": "ok"
-    },
-    {
-     "code": "Update3",
-     "reward": "25 Gems",
-     "baru": true,
-     "s": "d77418ed16",
-     "putusan": "ok"
-    },
-    {
-     "code": "Launch",
-     "reward": "25 Gems",
-     "resmi": true,
-     "s": "ce67209edd",
-     "putusan": "ok"
-    },
-    {
-     "code": "Winter",
-     "reward": "25 Snowflakes",
-     "s": "9fc02bb3d7",
-     "putusan": "ok"
-    },
-    {
-     "code": "Water",
-     "reward": "25 Gems",
-     "s": "2084704f69",
-     "putusan": "ok"
-    },
-    {
-     "code": "Swimming",
-     "reward": "25 Gems",
-     "s": "743fa916cb",
-     "putusan": "ok"
-    },
-    {
-     "code": "FLOOD",
-     "reward": "50 Gems",
-     "s": "45e0536038",
-     "putusan": "ok"
-    },
-    {
-     "code": "update1",
-     "reward": "50 Gems",
-     "s": "d9b9b92a6b",
-     "putusan": "ok"
-    }
-   ],
-   "titip": [
-    {
-     "game": "flood-a-house",
-     "gameName": "Flood a House",
-     "source": "Roblox Den",
-     "sources": [
-      "Roblox Den"
-     ],
-     "sourceUrls": {
-      "Roblox Den": "https://robloxden.com/game-codes/flood-a-house"
-     },
-     "code": "Update4",
-     "date": null,
-     "srcNew": true,
-     "srcNewAt": 1798372754106,
-     "verified": false,
-     "firstSeenAt": "2026-12-31T10:13:02.946Z",
-     "fetchedAt": "2026-12-31T10:13:02.946Z",
-     "lemah": true,
-     "reward": "25 Gems"
-    },
-    {
-     "game": "flood-a-house",
-     "gameName": "Flood a House",
-     "source": "Roblox Den",
-     "sources": [
-      "Roblox Den"
-     ],
-     "sourceUrls": {
-      "Roblox Den": "https://robloxden.com/game-codes/flood-a-house"
-     },
-     "code": "Update2",
-     "date": null,
-     "srcNew": true,
-     "srcNewAt": 1798372754106,
-     "verified": false,
-     "firstSeenAt": "2026-12-31T10:13:02.946Z",
-     "fetchedAt": "2026-12-31T10:13:02.946Z",
-     "lemah": true,
-     "reward": "25 Gems"
-    },
-    {
-     "game": "flood-a-house",
-     "gameName": "Flood a House",
-     "source": "Roblox Den",
-     "sources": [
-      "Roblox Den"
-     ],
-     "sourceUrls": {
-      "Roblox Den": "https://robloxden.com/game-codes/flood-a-house"
-     },
-     "code": "Update3",
-     "date": null,
-     "srcNew": true,
-     "srcNewAt": 1798372754106,
-     "verified": false,
-     "firstSeenAt": "2026-12-31T10:13:02.946Z",
-     "fetchedAt": "2026-12-31T10:13:02.946Z",
-     "lemah": true,
-     "reward": "25 Gems"
-    }
-   ]
-  },
-  "roblox:greenville": {
-   "nama": "Greenville",
-   "slug": "greenville",
-   "pemain": 4141,
-   "jenis": "baru",
-   "sejak": "2026-12-31T10:18:57.139Z",
-   "kode": [
-    {
-     "code": "CHRISTMAS2026",
-     "reward": "$100,000 In-Game Credits",
-     "baru": true,
-     "s": "ee054bea1e",
-     "putusan": "ok"
-    }
-   ],
-   "titip": [
-    {
-     "game": "greenville",
-     "gameName": "Greenville",
-     "source": "Roblox Den",
-     "sources": [
-      "Roblox Den"
-     ],
-     "sourceUrls": {
-      "Roblox Den": "https://robloxden.com/game-codes/greenville"
-     },
-     "code": "CHRISTMAS2026",
-     "date": null,
-     "srcNew": true,
-     "srcNewAt": 1798293236277,
-     "verified": true,
-     "firstSeenAt": "2026-12-31T10:13:02.946Z",
-     "fetchedAt": "2026-12-31T10:13:02.946Z",
-     "reward": "$100,000 In-Game Credits"
-    }
-   ]
-  },
-  "roblox:anime-champions-x": {
-   "nama": "Anime Champions X",
-   "slug": "anime-champions-x",
-   "pemain": 3722,
-   "jenis": "baru",
-   "sejak": "2026-12-31T10:18:57.139Z",
-   "kode": [
-    {
-     "code": "DUNGEONS",
-     "reward": "50 Rift Crystals, 1 Dungeon Key, and 25,000 Gems",
-     "baru": true,
-     "s": "56d8026dfb",
-     "putusan": "ok"
-    },
-    {
-     "code": "holidayupdate",
-     "reward": "10 Holiday Trait Tokens, 5 Luck Booster, 1,000 Candy Canes, and 10,000 Gems",
-     "s": "d530af2b40",
-     "putusan": "ok"
-    },
-    {
-     "code": "gems",
-     "reward": "5K Gems and 25 Trait Tokens",
-     "s": "a885e5634b",
-     "putusan": "ok"
-    }
-   ],
-   "titip": [
-    {
-     "game": "anime-champions-x",
-     "gameName": "Anime Champions X",
-     "source": "Roblox Den",
-     "sources": [
-      "Roblox Den"
-     ],
-     "sourceUrls": {
-      "Roblox Den": "https://robloxden.com/game-codes/anime-champions-x"
-     },
-     "code": "DUNGEONS",
-     "date": null,
-     "srcNew": true,
-     "srcNewAt": 1798518428127,
-     "verified": false,
-     "firstSeenAt": "2026-12-31T10:13:02.946Z",
-     "fetchedAt": "2026-12-31T10:13:02.946Z",
-     "lemah": true,
-     "reward": "50 Rift Crystals, 1 Dungeon Key, and 25,000 Gems"
-    }
-   ]
-  },
   "roblox:tiny-snipers": {
    "nama": "Tiny Snipers",
    "slug": "tiny-snipers",
-   "pemain": 2652,
+   "pemain": 2645,
    "jenis": "baru",
    "sejak": "2026-12-31T10:18:57.139Z",
    "kode": [
@@ -1394,21 +42,148 @@
       "Roblox Den": "https://robloxden.com/game-codes/tiny-snipers"
      },
      "code": "LIKES19000",
+     "reward": "250 Coins",
      "date": null,
      "srcNew": true,
      "srcNewAt": 1798682621706,
+     "endsAt": null,
      "verified": false,
      "firstSeenAt": "2026-12-31T10:13:02.946Z",
      "fetchedAt": "2026-12-31T10:13:02.946Z",
-     "lemah": true,
-     "reward": "250 Coins"
+     "lemah": true
+    }
+   ]
+  },
+  "roblox:highway-racing": {
+   "nama": "Highway Racing",
+   "slug": "highway-racing",
+   "pemain": 2590,
+   "jenis": "baru",
+   "sejak": "2026-12-31T10:18:57.139Z",
+   "kode": [
+    {
+     "code": "NEWLIFE",
+     "reward": "$50000 and 10 Min X2 Cash",
+     "baru": true,
+     "s": "d1497c6099",
+     "putusan": "ok"
+    },
+    {
+     "code": "HYPE",
+     "reward": "$25000 and 15 Min X2 Cash",
+     "baru": true,
+     "s": "01a2783355",
+     "putusan": "ok"
+    },
+    {
+     "code": "REEXIFY",
+     "reward": "$75000 and 15 Min X2 Cash",
+     "baru": true,
+     "s": "ccbb983917",
+     "putusan": "ok"
+    },
+    {
+     "code": "HIGHWAY",
+     "reward": "$15000",
+     "resmi": true,
+     "s": "134cc8c608",
+     "putusan": "ok"
+    },
+    {
+     "code": "HOLIDAYS",
+     "reward": "$50000",
+     "s": "c2d3d20294",
+     "putusan": "ok"
+    },
+    {
+     "code": "Secret",
+     "reward": "30K Cash",
+     "s": "40d71b8655",
+     "putusan": "ok"
+    },
+    {
+     "code": "GOAL",
+     "reward": "$50000 Cash and X2 Cash 10 Min",
+     "s": "0514d3e47f",
+     "putusan": "ok"
+    },
+    {
+     "code": "RELEASE",
+     "reward": "10K Cash",
+     "s": "e91b3db229",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "game": "highway-racing",
+     "gameName": "Highway Racing",
+     "source": "Roblox Den",
+     "sources": [
+      "Roblox Den"
+     ],
+     "sourceUrls": {
+      "Roblox Den": "https://robloxden.com/game-codes/highway-racing"
+     },
+     "code": "NEWLIFE",
+     "reward": "$50000 and 10 Min X2 Cash",
+     "date": null,
+     "srcNew": true,
+     "srcNewAt": 1798248572121,
+     "endsAt": null,
+     "verified": false,
+     "firstSeenAt": "2026-12-31T10:13:02.946Z",
+     "fetchedAt": "2026-12-31T10:13:02.946Z",
+     "lemah": true
+    },
+    {
+     "game": "highway-racing",
+     "gameName": "Highway Racing",
+     "source": "Roblox Den",
+     "sources": [
+      "Roblox Den"
+     ],
+     "sourceUrls": {
+      "Roblox Den": "https://robloxden.com/game-codes/highway-racing"
+     },
+     "code": "HYPE",
+     "reward": "$25000 and 15 Min X2 Cash",
+     "date": null,
+     "srcNew": true,
+     "srcNewAt": 1798248572121,
+     "endsAt": null,
+     "verified": false,
+     "firstSeenAt": "2026-12-31T10:13:02.946Z",
+     "fetchedAt": "2026-12-31T10:13:02.946Z",
+     "lemah": true
+    },
+    {
+     "game": "highway-racing",
+     "gameName": "Highway Racing",
+     "source": "Roblox Den",
+     "sources": [
+      "Roblox Den"
+     ],
+     "sourceUrls": {
+      "Roblox Den": "https://robloxden.com/game-codes/highway-racing"
+     },
+     "code": "REEXIFY",
+     "reward": "$75000 and 15 Min X2 Cash",
+     "date": null,
+     "srcNew": true,
+     "srcNewAt": 1798248572121,
+     "endsAt": null,
+     "verified": false,
+     "firstSeenAt": "2026-12-31T10:13:02.946Z",
+     "fetchedAt": "2026-12-31T10:13:02.946Z",
+     "lemah": true
     }
    ]
   },
   "roblox:1-assassin-leveling": {
    "nama": "+1 Assassin Leveling",
    "slug": "1-assassin-leveling",
-   "pemain": 2644,
+   "pemain": 2495,
    "jenis": "baru",
    "sejak": "2026-12-31T10:18:57.139Z",
    "kode": [
@@ -1478,144 +253,22 @@
       "Roblox Den": "https://robloxden.com/game-codes/1-assassin-leveling"
      },
      "code": "CHRISTMAS",
+     "reward": "2,000 Candy Canes",
      "date": null,
      "srcNew": true,
      "srcNewAt": 1798443232978,
+     "endsAt": null,
      "verified": false,
      "firstSeenAt": "2026-12-31T10:13:02.946Z",
      "fetchedAt": "2026-12-31T10:13:02.946Z",
-     "lemah": true,
-     "reward": "2,000 Candy Canes"
-    }
-   ]
-  },
-  "roblox:highway-racing": {
-   "nama": "Highway Racing",
-   "slug": "highway-racing",
-   "pemain": 2608,
-   "jenis": "baru",
-   "sejak": "2026-12-31T10:18:57.139Z",
-   "kode": [
-    {
-     "code": "NEWLIFE",
-     "reward": "$50000 and 10 Min X2 Cash",
-     "baru": true,
-     "s": "d1497c6099",
-     "putusan": "ok"
-    },
-    {
-     "code": "HYPE",
-     "reward": "$25000 and 15 Min X2 Cash",
-     "baru": true,
-     "s": "01a2783355",
-     "putusan": "ok"
-    },
-    {
-     "code": "REEXIFY",
-     "reward": "$75000 and 15 Min X2 Cash",
-     "baru": true,
-     "s": "ccbb983917",
-     "putusan": "ok"
-    },
-    {
-     "code": "HIGHWAY",
-     "reward": "$15000",
-     "resmi": true,
-     "s": "134cc8c608",
-     "putusan": "ok"
-    },
-    {
-     "code": "HOLIDAYS",
-     "reward": "$50000",
-     "s": "c2d3d20294",
-     "putusan": "ok"
-    },
-    {
-     "code": "Secret",
-     "reward": "30K Cash",
-     "s": "40d71b8655",
-     "putusan": "ok"
-    },
-    {
-     "code": "GOAL",
-     "reward": "$50000 Cash and X2 Cash 10 Min",
-     "s": "0514d3e47f",
-     "putusan": "ok"
-    },
-    {
-     "code": "RELEASE",
-     "reward": "10K Cash",
-     "s": "e91b3db229",
-     "putusan": "ok"
-    }
-   ],
-   "titip": [
-    {
-     "game": "highway-racing",
-     "gameName": "Highway Racing",
-     "source": "Roblox Den",
-     "sources": [
-      "Roblox Den"
-     ],
-     "sourceUrls": {
-      "Roblox Den": "https://robloxden.com/game-codes/highway-racing"
-     },
-     "code": "NEWLIFE",
-     "date": null,
-     "srcNew": true,
-     "srcNewAt": 1798248572121,
-     "verified": false,
-     "firstSeenAt": "2026-12-31T10:13:02.946Z",
-     "fetchedAt": "2026-12-31T10:13:02.946Z",
-     "lemah": true,
-     "reward": "$50000 and 10 Min X2 Cash"
-    },
-    {
-     "game": "highway-racing",
-     "gameName": "Highway Racing",
-     "source": "Roblox Den",
-     "sources": [
-      "Roblox Den"
-     ],
-     "sourceUrls": {
-      "Roblox Den": "https://robloxden.com/game-codes/highway-racing"
-     },
-     "code": "HYPE",
-     "date": null,
-     "srcNew": true,
-     "srcNewAt": 1798248572121,
-     "verified": false,
-     "firstSeenAt": "2026-12-31T10:13:02.946Z",
-     "fetchedAt": "2026-12-31T10:13:02.946Z",
-     "lemah": true,
-     "reward": "$25000 and 15 Min X2 Cash"
-    },
-    {
-     "game": "highway-racing",
-     "gameName": "Highway Racing",
-     "source": "Roblox Den",
-     "sources": [
-      "Roblox Den"
-     ],
-     "sourceUrls": {
-      "Roblox Den": "https://robloxden.com/game-codes/highway-racing"
-     },
-     "code": "REEXIFY",
-     "date": null,
-     "srcNew": true,
-     "srcNewAt": 1798248572121,
-     "verified": false,
-     "firstSeenAt": "2026-12-31T10:13:02.946Z",
-     "fetchedAt": "2026-12-31T10:13:02.946Z",
-     "lemah": true,
-     "reward": "$75000 and 15 Min X2 Cash"
+     "lemah": true
     }
    ]
   },
   "roblox:pixel-blade": {
    "nama": "Pixel Blade",
    "slug": "pixel-blade",
-   "pemain": 2209,
+   "pemain": 2269,
    "jenis": "baru",
    "sejak": "2026-12-31T10:18:57.139Z",
    "kode": [
@@ -1648,16 +301,15 @@
      "putusan": "ok"
     },
     {
-     "code": "SERPENT",
-     "reward": "Coins x250, Wishes x1",
-     "baru": true,
-     "s": "87bec56cf8",
-     "putusan": "ok"
-    },
-    {
      "code": "INFERS3CR3T",
      "reward": "1 Wishes, 3 Class Dice, 3 Daily Chests, and 300 Coins",
      "s": "100df58d37",
+     "putusan": "ok"
+    },
+    {
+     "code": "SERPENT",
+     "reward": "Coins x250, Wishes x1",
+     "s": "87bec56cf8",
      "putusan": "ok"
     },
     {
@@ -1687,12 +339,6 @@
    ],
    "titip": [
     {
-     "code": "SERPENT",
-     "reward": "Coins x250, Wishes x1",
-     "date": "2026-12-30T19:03:53.237Z",
-     "firstSeenAt": "2026-11-16T12:32:25.011Z"
-    },
-    {
      "game": "pixel-blade",
      "gameName": "Pixel Blade",
      "source": "Roblox Den",
@@ -1703,13 +349,14 @@
       "Roblox Den": "https://robloxden.com/game-codes/pixel-blade"
      },
      "code": "PENGUIN",
+     "reward": "1 Wish, 5 Classic Dice, and 3 Daily Chests",
      "date": null,
      "srcNew": true,
      "srcNewAt": 1798455424315,
+     "endsAt": null,
      "verified": true,
      "firstSeenAt": "2026-12-31T10:13:02.946Z",
-     "fetchedAt": "2026-12-31T10:13:02.946Z",
-     "reward": "1 Wish, 5 Classic Dice, and 3 Daily Chests"
+     "fetchedAt": "2026-12-31T10:13:02.946Z"
     },
     {
      "game": "pixel-blade",
@@ -1722,13 +369,14 @@
       "Roblox Den": "https://robloxden.com/game-codes/pixel-blade"
      },
      "code": "SNOWMAN",
+     "reward": "1 Wish, 25 Dead Sticks, and 500 Coins",
      "date": null,
      "srcNew": true,
      "srcNewAt": 1798455424315,
+     "endsAt": null,
      "verified": true,
      "firstSeenAt": "2026-12-31T10:13:02.946Z",
-     "fetchedAt": "2026-12-31T10:13:02.946Z",
-     "reward": "1 Wish, 25 Dead Sticks, and 500 Coins"
+     "fetchedAt": "2026-12-31T10:13:02.946Z"
     },
     {
      "game": "pixel-blade",
@@ -1741,13 +389,14 @@
       "Roblox Den": "https://robloxden.com/game-codes/pixel-blade"
      },
      "code": "WINTER",
+     "reward": "1 Wish",
      "date": null,
      "srcNew": true,
      "srcNewAt": 1798455424315,
+     "endsAt": null,
      "verified": true,
      "firstSeenAt": "2026-12-31T10:13:02.946Z",
-     "fetchedAt": "2026-12-31T10:13:02.946Z",
-     "reward": "1 Wish"
+     "fetchedAt": "2026-12-31T10:13:02.946Z"
     },
     {
      "game": "pixel-blade",
@@ -1760,20 +409,21 @@
       "Roblox Den": "https://robloxden.com/game-codes/pixel-blade"
      },
      "code": "7DAYS",
+     "reward": "1 Wish",
      "date": null,
      "srcNew": true,
      "srcNewAt": 1798455424315,
+     "endsAt": null,
      "verified": true,
      "firstSeenAt": "2026-12-31T10:13:02.946Z",
-     "fetchedAt": "2026-12-31T10:13:02.946Z",
-     "reward": "1 Wish"
+     "fetchedAt": "2026-12-31T10:13:02.946Z"
     }
    ]
   },
   "roblox:runaways": {
    "nama": "RUNAWAYS",
    "slug": "runaways",
-   "pemain": 2131,
+   "pemain": 2193,
    "jenis": "baru",
    "sejak": "2026-12-31T10:18:57.139Z",
    "kode": [
@@ -1852,13 +502,14 @@
       "Roblox Den": "https://robloxden.com/game-codes/runaways"
      },
      "code": "XMAS",
+     "reward": "10,000 Credz",
      "date": null,
      "srcNew": true,
      "srcNewAt": 1798362247574,
+     "endsAt": null,
      "verified": true,
      "firstSeenAt": "2026-12-31T10:13:02.946Z",
-     "fetchedAt": "2026-12-31T10:13:02.946Z",
-     "reward": "10,000 Credz"
+     "fetchedAt": "2026-12-31T10:13:02.946Z"
     }
    ]
   },
@@ -1934,22 +585,23 @@
       "Roblox Den": "https://robloxden.com/game-codes/roll-a-stickman"
      },
      "code": "SANTA",
+     "reward": "3 Starlit Presents",
      "syarat": "You must reach Stage 150 to claim this code",
      "date": null,
      "srcNew": true,
      "srcNewAt": 1798232221743,
+     "endsAt": null,
      "verified": false,
      "firstSeenAt": "2026-12-31T10:13:02.946Z",
      "fetchedAt": "2026-12-31T10:13:02.946Z",
-     "lemah": true,
-     "reward": "3 Starlit Presents"
+     "lemah": true
     }
    ]
   },
   "roblox:grimoires-era-62y4": {
    "nama": "Grimoires Era",
    "slug": "grimoires-era-62y4",
-   "pemain": 1509,
+   "pemain": 1492,
    "jenis": "baru",
    "sejak": "2026-12-31T10:18:57.139Z",
    "kode": [
@@ -1998,14 +650,12 @@
     {
      "code": "TowerFix",
      "reward": "10 Grimoire Spins",
-     "baru": true,
      "s": "9581430aec",
      "putusan": "ok"
     },
     {
      "code": "FROSTFLIGHT",
      "reward": "10 Lucky Spins",
-     "baru": true,
      "s": "2725104c1d",
      "putusan": "ok"
     },
@@ -2024,24 +674,6 @@
    ],
    "titip": [
     {
-     "code": "TowerFix",
-     "reward": "10 Grimoire Spins",
-     "denSejak": "2026-12-29T19:57:43.036Z",
-     "firstSeenAt": "2026-12-29T23:01:47.666Z",
-     "srcNew": true,
-     "lemah": true,
-     "date": "2026-12-29T19:57:43.036Z"
-    },
-    {
-     "code": "FROSTFLIGHT",
-     "reward": "10 Lucky Spins",
-     "denSejak": "2026-12-29T19:57:43.036Z",
-     "firstSeenAt": "2026-12-29T23:01:47.666Z",
-     "srcNew": true,
-     "lemah": true,
-     "date": "2026-12-29T19:57:43.036Z"
-    },
-    {
      "game": "grimoires-era-62y4",
      "gameName": "Grimoires Era",
      "source": "Roblox Den",
@@ -2052,14 +684,15 @@
       "Roblox Den": "https://robloxden.com/game-codes/grimoires-era-62y4"
      },
      "code": "UPDATE1P1",
+     "reward": "100 Grimoire Spins",
      "date": null,
      "srcNew": true,
      "srcNewAt": 1798625136419,
+     "endsAt": null,
      "verified": false,
      "firstSeenAt": "2026-12-31T10:13:02.946Z",
      "fetchedAt": "2026-12-31T10:13:02.946Z",
-     "lemah": true,
-     "reward": "100 Grimoire Spins"
+     "lemah": true
     },
     {
      "game": "grimoires-era-62y4",
@@ -2072,14 +705,15 @@
       "Roblox Den": "https://robloxden.com/game-codes/grimoires-era-62y4"
      },
      "code": "RPTEST",
+     "reward": "25 Race Spins, 25 Lineage Spins and 1 Stat Reset",
      "date": null,
      "srcNew": true,
      "srcNewAt": 1798625136419,
+     "endsAt": null,
      "verified": false,
      "firstSeenAt": "2026-12-31T10:13:02.946Z",
      "fetchedAt": "2026-12-31T10:13:02.946Z",
-     "lemah": true,
-     "reward": "25 Race Spins, 25 Lineage Spins and 1 Stat Reset"
+     "lemah": true
     },
     {
      "game": "grimoires-era-62y4",
@@ -2092,15 +726,16 @@
       "Roblox Den": "https://robloxden.com/game-codes/grimoires-era-62y4"
      },
      "code": "SandMagic",
+     "reward": "100 Grimoire Spins and 10 Lucky Spins",
      "syarat": "This code requires you to join the Grimoires Era Roblox group",
      "date": null,
      "srcNew": true,
      "srcNewAt": 1798625136419,
+     "endsAt": null,
      "verified": false,
      "firstSeenAt": "2026-12-31T10:13:02.946Z",
      "fetchedAt": "2026-12-31T10:13:02.946Z",
-     "lemah": true,
-     "reward": "100 Grimoire Spins and 10 Lucky Spins"
+     "lemah": true
     },
     {
      "game": "grimoires-era-62y4",
@@ -2113,15 +748,16 @@
       "Roblox Den": "https://robloxden.com/game-codes/grimoires-era-62y4"
      },
      "code": "PartyOf10",
+     "reward": "2x EXP for 1 Hour",
      "syarat": "This code requires you to join the Grimoires Era Roblox group",
      "date": null,
      "srcNew": true,
      "srcNewAt": 1798625136419,
+     "endsAt": null,
      "verified": false,
      "firstSeenAt": "2026-12-31T10:13:02.946Z",
      "fetchedAt": "2026-12-31T10:13:02.946Z",
-     "lemah": true,
-     "reward": "2x EXP for 1 Hour"
+     "lemah": true
     },
     {
      "game": "grimoires-era-62y4",
@@ -2134,15 +770,16 @@
       "Roblox Den": "https://robloxden.com/game-codes/grimoires-era-62y4"
      },
      "code": "ThankYouReports",
+     "reward": "30 Race Spins, 30 Lineage Spins, and 1 Stats Reset",
      "syarat": "This code requires you to join the Grimoires Era Roblox group",
      "date": null,
      "srcNew": true,
      "srcNewAt": 1798625136419,
+     "endsAt": null,
      "verified": false,
      "firstSeenAt": "2026-12-31T10:13:02.946Z",
      "fetchedAt": "2026-12-31T10:13:02.946Z",
-     "lemah": true,
-     "reward": "30 Race Spins, 30 Lineage Spins, and 1 Stats Reset"
+     "lemah": true
     },
     {
      "game": "grimoires-era-62y4",
@@ -2155,21 +792,22 @@
       "Roblox Den": "https://robloxden.com/game-codes/grimoires-era-62y4"
      },
      "code": "QuestFix",
+     "reward": "50 Grimoire Spins, 20 Race Spins, and 20 Lineage Spins",
      "date": null,
      "srcNew": true,
      "srcNewAt": 1798625136419,
+     "endsAt": null,
      "verified": false,
      "firstSeenAt": "2026-12-31T10:13:02.946Z",
      "fetchedAt": "2026-12-31T10:13:02.946Z",
-     "lemah": true,
-     "reward": "50 Grimoire Spins, 20 Race Spins, and 20 Lineage Spins"
+     "lemah": true
     }
    ]
   },
   "roblox:mukbang-students": {
    "nama": "Mukbang Students",
    "slug": "mukbang-students",
-   "pemain": 1486,
+   "pemain": 1465,
    "jenis": "baru",
    "sejak": "2026-12-31T10:18:57.139Z",
    "kode": [
@@ -2243,14 +881,15 @@
       "Roblox Den": "https://robloxden.com/game-codes/mukbang-students"
      },
      "code": "CHRISTMAS",
+     "reward": "25 Gems and 300 Gold",
      "date": null,
      "srcNew": true,
      "srcNewAt": 1798363051182,
+     "endsAt": null,
      "verified": false,
      "firstSeenAt": "2026-12-31T10:13:02.946Z",
      "fetchedAt": "2026-12-31T10:13:02.946Z",
-     "lemah": true,
-     "reward": "25 Gems and 300 Gold"
+     "lemah": true
     },
     {
      "game": "mukbang-students",
@@ -2263,21 +902,22 @@
       "Roblox Den": "https://robloxden.com/game-codes/mukbang-students"
      },
      "code": "SNOWFLAKE",
+     "reward": "25 Gems and 300 Gold",
      "date": null,
      "srcNew": true,
      "srcNewAt": 1798363051182,
+     "endsAt": null,
      "verified": false,
      "firstSeenAt": "2026-12-31T10:13:02.946Z",
      "fetchedAt": "2026-12-31T10:13:02.946Z",
-     "lemah": true,
-     "reward": "25 Gems and 300 Gold"
+     "lemah": true
     }
    ]
   },
   "roblox:cave-casualties": {
    "nama": "Cave Casualties",
    "slug": "cave-casualties",
-   "pemain": 1274,
+   "pemain": 1256,
    "jenis": "baru",
    "sejak": "2026-12-31T10:18:57.139Z",
    "kode": [
@@ -2326,21 +966,22 @@
       "Roblox Den": "https://robloxden.com/game-codes/cave-casualties"
      },
      "code": "JOLLYTIME",
+     "reward": "1 Rescue Token, 2 Trait Spins, 999 Coins, 1 Flag, 5 Hot Cocoa & 5 Gingerbread",
      "date": "2026-12-23T14:31:28.000Z",
      "srcNew": true,
      "srcNewAt": 1798202385140,
+     "endsAt": null,
      "verified": false,
      "firstSeenAt": "2026-12-31T10:13:02.946Z",
      "fetchedAt": "2026-12-31T10:13:02.946Z",
-     "resmi": true,
-     "reward": "1 Rescue Token, 2 Trait Spins, 999 Coins, 1 Flag, 5 Hot Cocoa & 5 Gingerbread"
+     "resmi": true
     }
    ]
   },
   "roblox:ishin": {
    "nama": "Ishin",
    "slug": "ishin",
-   "pemain": 1121,
+   "pemain": 1115,
    "jenis": "baru",
    "sejak": "2026-12-31T10:18:57.139Z",
    "kode": [
@@ -2406,20 +1047,21 @@
       "Roblox Den": "https://robloxden.com/game-codes/ishin"
      },
      "code": "LOVE",
+     "reward": "Rerolls and Yen",
      "date": null,
      "srcNew": true,
      "srcNewAt": 1798473647914,
+     "endsAt": null,
      "verified": true,
      "firstSeenAt": "2026-12-31T10:13:02.946Z",
-     "fetchedAt": "2026-12-31T10:13:02.946Z",
-     "reward": "Rerolls and Yen"
+     "fetchedAt": "2026-12-31T10:13:02.946Z"
     }
    ]
   },
   "roblox:car-soccer": {
    "nama": "Car Soccer",
    "slug": "car-soccer",
-   "pemain": 1048,
+   "pemain": 1021,
    "jenis": "baru",
    "sejak": "2026-12-31T10:18:57.139Z",
    "kode": [
@@ -2497,21 +1139,22 @@
       "Roblox Den": "https://robloxden.com/game-codes/car-soccer"
      },
      "code": "MERRYCHRISTMAS",
+     "reward": "250,000 Free Credits",
      "date": null,
      "srcNew": true,
      "srcNewAt": 1798276178019,
+     "endsAt": null,
      "verified": false,
      "firstSeenAt": "2026-12-31T10:13:02.946Z",
      "fetchedAt": "2026-12-31T10:13:02.946Z",
-     "lemah": true,
-     "reward": "250,000 Free Credits"
+     "lemah": true
     }
    ]
   },
   "roblox:last-stop": {
    "nama": "Last Stop",
    "slug": "last-stop",
-   "pemain": 831,
+   "pemain": 840,
    "jenis": "baru",
    "sejak": "2026-12-31T10:18:57.139Z",
    "kode": [
@@ -2578,14 +1221,15 @@
       "Roblox Den": "https://robloxden.com/game-codes/last-stop"
      },
      "code": "MERRYCHRISTMAS",
+     "reward": "700 Tickets",
      "date": null,
      "srcNew": true,
      "srcNewAt": 1798204556104,
+     "endsAt": null,
      "verified": false,
      "firstSeenAt": "2026-12-31T10:13:02.946Z",
      "fetchedAt": "2026-12-31T10:13:02.946Z",
-     "lemah": true,
-     "reward": "700 Tickets"
+     "lemah": true
     },
     {
      "game": "last-stop",
@@ -2598,21 +1242,22 @@
       "Roblox Den": "https://robloxden.com/game-codes/last-stop"
      },
      "code": "FISH",
+     "reward": "600 Tickets",
      "date": null,
      "srcNew": true,
      "srcNewAt": 1798204556104,
+     "endsAt": null,
      "verified": false,
      "firstSeenAt": "2026-12-31T10:13:02.946Z",
      "fetchedAt": "2026-12-31T10:13:02.946Z",
-     "lemah": true,
-     "reward": "600 Tickets"
+     "lemah": true
     }
    ]
   },
   "roblox:dummy-counter-your-friends": {
    "nama": "Dummy Counter Your Friends",
    "slug": "dummy-counter-your-friends",
-   "pemain": 795,
+   "pemain": 821,
    "jenis": "baru",
    "sejak": "2026-12-31T10:18:57.139Z",
    "kode": [
@@ -2699,14 +1344,15 @@
       "Roblox Den": "https://robloxden.com/game-codes/dummy-counter-your-friends"
      },
      "code": "CHOSENONE",
+     "reward": "Saiyan",
      "date": null,
      "srcNew": true,
      "srcNewAt": 1798202283470,
+     "endsAt": null,
      "verified": false,
      "firstSeenAt": "2026-12-31T10:13:02.946Z",
      "fetchedAt": "2026-12-31T10:13:02.946Z",
-     "lemah": true,
-     "reward": "Saiyan"
+     "lemah": true
     },
     {
      "game": "dummy-counter-your-friends",
@@ -2719,14 +1365,15 @@
       "Roblox Den": "https://robloxden.com/game-codes/dummy-counter-your-friends"
      },
      "code": "HALLOWEEN2026",
+     "reward": "Saiyan",
      "date": null,
      "srcNew": true,
      "srcNewAt": 1798202283470,
+     "endsAt": null,
      "verified": false,
      "firstSeenAt": "2026-12-31T10:13:02.946Z",
      "fetchedAt": "2026-12-31T10:13:02.946Z",
-     "lemah": true,
-     "reward": "Saiyan"
+     "lemah": true
     },
     {
      "game": "dummy-counter-your-friends",
@@ -2739,21 +1386,22 @@
       "Roblox Den": "https://robloxden.com/game-codes/dummy-counter-your-friends"
      },
      "code": "REWORK",
+     "reward": "200 Counters",
      "date": null,
      "srcNew": true,
      "srcNewAt": 1798202283470,
+     "endsAt": null,
      "verified": false,
      "firstSeenAt": "2026-12-31T10:13:02.946Z",
      "fetchedAt": "2026-12-31T10:13:02.946Z",
-     "lemah": true,
-     "reward": "200 Counters"
+     "lemah": true
     }
    ]
   },
   "roblox:counter-blox": {
    "nama": "Counter Blox",
    "slug": "counter-blox",
-   "pemain": 793,
+   "pemain": 760,
    "jenis": "baru",
    "sejak": "2026-12-31T10:18:57.139Z",
    "kode": [
@@ -2777,21 +1425,22 @@
       "Roblox Den": "https://robloxden.com/game-codes/counter-blox"
      },
      "code": "christmas2026",
+     "reward": "",
      "date": null,
      "srcNew": true,
      "srcNewAt": 1798385153065,
+     "endsAt": null,
      "verified": false,
      "firstSeenAt": "2026-12-31T10:13:02.946Z",
      "fetchedAt": "2026-12-31T10:13:02.946Z",
-     "lemah": true,
-     "reward": ""
+     "lemah": true
     }
    ]
   },
   "roblox:throw-food-for-baddies": {
    "nama": "Throw Food For Baddies",
    "slug": "throw-food-for-baddies",
-   "pemain": 745,
+   "pemain": 726,
    "jenis": "baru",
    "sejak": "2026-12-31T10:18:57.139Z",
    "kode": [
@@ -2845,14 +1494,15 @@
       "Roblox Den": "https://robloxden.com/game-codes/throw-food-for-baddies"
      },
      "code": "plsegg",
+     "reward": "2 Christmas Egg",
      "date": null,
      "srcNew": true,
      "srcNewAt": 1798471855023,
+     "endsAt": null,
      "verified": false,
      "firstSeenAt": "2026-12-31T10:13:02.946Z",
      "fetchedAt": "2026-12-31T10:13:02.946Z",
-     "lemah": true,
-     "reward": "2 Christmas Egg"
+     "lemah": true
     }
    ]
   },
@@ -2873,7 +1523,6 @@
     {
      "code": "CHRISTMASFINALPART",
      "reward": "25 Popsicles, 25 Ice Cubes, and 25 Gingerbread Cookies",
-     "baru": true,
      "s": "005fa33084",
      "putusan": "ok"
     },
@@ -2928,13 +1577,6 @@
    ],
    "titip": [
     {
-     "code": "CHRISTMASFINALPART",
-     "reward": "25 Popsicles, 25 Ice Cubes, and 25 Gingerbread Cookies",
-     "date": "2026-12-29T16:05:36.116Z",
-     "firstSeenAt": "2026-12-29T17:01:53.578Z",
-     "srcNew": true
-    },
-    {
      "game": "catch-and-tame",
      "gameName": "Catch And Tame",
      "source": "Roblox Den",
@@ -2945,21 +1587,22 @@
       "Roblox Den": "https://robloxden.com/game-codes/catch-and-tame"
      },
      "code": "NEWYEARS",
+     "reward": "25 Firework Popcorn, 25 Midnight Grapes, and 25 Confetti Cakes",
      "date": null,
      "srcNew": true,
      "srcNewAt": 1798455663765,
+     "endsAt": null,
      "verified": false,
      "firstSeenAt": "2026-12-31T10:13:02.946Z",
      "fetchedAt": "2026-12-31T10:13:02.946Z",
-     "lemah": true,
-     "reward": "25 Firework Popcorn, 25 Midnight Grapes, and 25 Confetti Cakes"
+     "lemah": true
     }
    ]
   },
   "roblox:track-and-field-dreams": {
    "nama": "Track & Field Dreams",
    "slug": "track-and-field-dreams",
-   "pemain": 359,
+   "pemain": 346,
    "jenis": "baru",
    "sejak": "2026-12-31T10:18:57.139Z",
    "kode": [
@@ -3008,14 +1651,15 @@
       "Roblox Den": "https://robloxden.com/game-codes/track-and-field-dreams"
      },
      "code": "10KDISC",
+     "reward": "$20000, 40,000 XP, 2 Free Lucky Rolls, and 1 Level",
      "date": null,
      "srcNew": true,
      "srcNewAt": 1798574870348,
+     "endsAt": null,
      "verified": false,
      "firstSeenAt": "2026-12-31T10:13:02.946Z",
      "fetchedAt": "2026-12-31T10:13:02.946Z",
-     "lemah": true,
-     "reward": "$20000, 40,000 XP, 2 Free Lucky Rolls, and 1 Level"
+     "lemah": true
     },
     {
      "game": "track-and-field-dreams",
@@ -3028,21 +1672,22 @@
       "Roblox Den": "https://robloxden.com/game-codes/track-and-field-dreams"
      },
      "code": "olympics",
+     "reward": "$20000, 50,000 XP, 3 Free Lucky Rolls, and 100 Mp",
      "date": null,
      "srcNew": true,
      "srcNewAt": 1798574870348,
+     "endsAt": null,
      "verified": false,
      "firstSeenAt": "2026-12-31T10:13:02.946Z",
      "fetchedAt": "2026-12-31T10:13:02.946Z",
-     "lemah": true,
-     "reward": "$20000, 50,000 XP, 3 Free Lucky Rolls, and 100 Mp"
+     "lemah": true
     }
    ]
   },
   "roblox:cyberpsychosis": {
    "nama": "CYBERPSYCHOSIS",
    "slug": "cyberpsychosis",
-   "pemain": 231,
+   "pemain": 244,
    "jenis": "baru",
    "sejak": "2026-12-31T10:18:57.139Z",
    "kode": [
@@ -3115,14 +1760,15 @@
       "Roblox Den": "https://robloxden.com/game-codes/cyberpsychosis"
      },
      "code": "PATCHY1",
+     "reward": "5 Origin Rerolls and 5 Born Trait Rerolls",
      "date": null,
      "srcNew": true,
      "srcNewAt": 1798684547327,
+     "endsAt": null,
      "verified": false,
      "firstSeenAt": "2026-12-31T10:13:02.946Z",
      "fetchedAt": "2026-12-31T10:13:02.946Z",
-     "lemah": true,
-     "reward": "5 Origin Rerolls and 5 Born Trait Rerolls"
+     "lemah": true
     },
     {
      "game": "cyberpsychosis",
@@ -3135,14 +1781,15 @@
       "Roblox Den": "https://robloxden.com/game-codes/cyberpsychosis"
      },
      "code": "OVERHAUL",
+     "reward": "10 Origin Rerolls",
      "date": null,
      "srcNew": true,
      "srcNewAt": 1798684547327,
+     "endsAt": null,
      "verified": false,
      "firstSeenAt": "2026-12-31T10:13:02.946Z",
      "fetchedAt": "2026-12-31T10:13:02.946Z",
-     "lemah": true,
-     "reward": "10 Origin Rerolls"
+     "lemah": true
     },
     {
      "game": "cyberpsychosis",
@@ -3155,15 +1802,16 @@
       "Roblox Den": "https://robloxden.com/game-codes/cyberpsychosis"
      },
      "code": "FIRMWARE",
+     "reward": "",
      "syarat": "You must use some rerolls to fall below the cap before claiming this code",
      "date": null,
      "srcNew": true,
      "srcNewAt": 1798684547327,
+     "endsAt": null,
      "verified": false,
      "firstSeenAt": "2026-12-31T10:13:02.946Z",
      "fetchedAt": "2026-12-31T10:13:02.946Z",
-     "lemah": true,
-     "reward": ""
+     "lemah": true
     },
     {
      "game": "cyberpsychosis",
@@ -3176,14 +1824,15 @@
       "Roblox Den": "https://robloxden.com/game-codes/cyberpsychosis"
      },
      "code": "CHRISTMAS",
+     "reward": "",
      "date": null,
      "srcNew": true,
      "srcNewAt": 1798684547327,
+     "endsAt": null,
      "verified": false,
      "firstSeenAt": "2026-12-31T10:13:02.946Z",
      "fetchedAt": "2026-12-31T10:13:02.946Z",
-     "lemah": true,
-     "reward": ""
+     "lemah": true
     },
     {
      "game": "cyberpsychosis",
@@ -3196,14 +1845,15 @@
       "Roblox Den": "https://robloxden.com/game-codes/cyberpsychosis"
      },
      "code": "DOGTAGS",
+     "reward": "1 Mystery Box",
      "date": null,
      "srcNew": true,
      "srcNewAt": 1798684547327,
+     "endsAt": null,
      "verified": false,
      "firstSeenAt": "2026-12-31T10:13:02.946Z",
      "fetchedAt": "2026-12-31T10:13:02.946Z",
-     "lemah": true,
-     "reward": "1 Mystery Box"
+     "lemah": true
     },
     {
      "game": "cyberpsychosis",
@@ -3216,14 +1866,15 @@
       "Roblox Den": "https://robloxden.com/game-codes/cyberpsychosis"
      },
      "code": "JOLLY",
+     "reward": "10 Born Trait Rerolls (every Character) and 30 Minutes X2 XP",
      "date": null,
      "srcNew": true,
      "srcNewAt": 1798684547327,
+     "endsAt": null,
      "verified": false,
      "firstSeenAt": "2026-12-31T10:13:02.946Z",
      "fetchedAt": "2026-12-31T10:13:02.946Z",
-     "lemah": true,
-     "reward": "10 Born Trait Rerolls (every Character) and 30 Minutes X2 XP"
+     "lemah": true
     },
     {
      "game": "cyberpsychosis",
@@ -3236,14 +1887,15 @@
       "Roblox Den": "https://robloxden.com/game-codes/cyberpsychosis"
      },
      "code": "AGEFIX",
+     "reward": "Mystery Box and 5 Born Trait Rerolls",
      "date": null,
      "srcNew": true,
      "srcNewAt": 1798684547327,
+     "endsAt": null,
      "verified": false,
      "firstSeenAt": "2026-12-31T10:13:02.946Z",
      "fetchedAt": "2026-12-31T10:13:02.946Z",
-     "lemah": true,
-     "reward": "Mystery Box and 5 Born Trait Rerolls"
+     "lemah": true
     },
     {
      "game": "cyberpsychosis",
@@ -3256,14 +1908,202 @@
       "Roblox Den": "https://robloxden.com/game-codes/cyberpsychosis"
      },
      "code": "15KLIKES",
+     "reward": "1 Mystery Box and 6 Born Trait Rerolls",
      "date": null,
      "srcNew": true,
      "srcNewAt": 1798684547327,
+     "endsAt": null,
      "verified": false,
      "firstSeenAt": "2026-12-31T10:13:02.946Z",
      "fetchedAt": "2026-12-31T10:13:02.946Z",
-     "lemah": true,
-     "reward": "1 Mystery Box and 6 Born Trait Rerolls"
+     "lemah": true
+    }
+   ]
+  },
+  "roblox:anime-expeditions": {
+   "nama": "Anime Expeditions",
+   "slug": "anime-expeditions",
+   "pemain": 6240,
+   "jenis": "baru",
+   "sejak": "2026-12-31T11:06:49.418Z",
+   "kode": [
+    {
+     "code": "winterishere",
+     "reward": "100 Trait Crystals, 20 Equipment Rerolls and 20 Stat Rerolls",
+     "baru": true,
+     "s": "020865d765",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "100 Trait Crystals, 20 Equipment Rerolls and 20 Stat Rerolls",
+      "resmi": []
+     }
+    },
+    {
+     "code": "staygoldsunshine",
+     "reward": "500 Snowflakes and 50 Trait Crystals",
+     "baru": true,
+     "s": "d1d618ff3c",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "500 Snowflakes and 50 Trait Crystals",
+      "resmi": []
+     }
+    },
+    {
+     "code": "Winterbreak",
+     "reward": "150 Trait RRs",
+     "s": "741c20be86",
+     "putusan": "ok"
+    },
+    {
+     "code": "animeexpectations",
+     "reward": "150 Trait RRs",
+     "s": "ecd9009fd3",
+     "putusan": "ok"
+    },
+    {
+     "code": "sorryforrestarting",
+     "reward": "200 Trait Crystals",
+     "s": "31163b8cf6",
+     "putusan": "ok"
+    },
+    {
+     "code": "sevengardens",
+     "reward": "50 Trait Crystals",
+     "s": "54d6e400ca",
+     "putusan": "ok"
+    },
+    {
+     "code": "levelzero",
+     "reward": "100 Trait Crystals and 2,500 Gems",
+     "s": "05e60dafd8",
+     "putusan": "ok"
+    },
+    {
+     "code": "happyhalloween",
+     "reward": "750 Candy Corns, 150 Trait Crystals, 20 Equipment Rerolls, 10 Equipment Locks, and 10 Stat Locks",
+     "s": "f348b3bfc2",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "code": "winterishere",
+     "reward": "100 Trait Crystals, 20 Equipment Rerolls and 20 Stat Rerolls",
+     "denSejak": "2026-12-31T10:56:54.524Z",
+     "firstSeenAt": "2026-12-31T11:01:42.840Z",
+     "date": "2026-12-31T10:56:54.524Z"
+    },
+    {
+     "code": "staygoldsunshine",
+     "reward": "500 Snowflakes and 50 Trait Crystals",
+     "denSejak": "2026-12-31T10:56:54.524Z",
+     "firstSeenAt": "2026-12-31T11:01:42.840Z",
+     "date": "2026-12-31T10:56:54.524Z"
+    }
+   ]
+  },
+  "roblox:fireworks-playground": {
+   "nama": "Fireworks Playground",
+   "slug": "fireworks-playground",
+   "pemain": 2178,
+   "jenis": "susulan",
+   "sejak": "2026-12-31T11:06:49.418Z",
+   "kode": [
+    {
+     "code": "1MMEMBERS",
+     "reward": "1,000,000 Coins",
+     "resmi": true,
+     "s": "a3d618526c",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "1,000,000 Coins",
+      "resmi": [
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "Welcome to Fireworks Playground!\n\nThe BEST Firework game on Roblox, created by Pseudo Studio!\n\nUpdated weekly!\n\n💰FREE CODES 💰\n1MMEMBERS\n150MVISITS\n145KLIKES\nTHANKSFORPLAYING\n\n💥 Experience the BEST looking fireworks in all of Roblox, with thousands of Fireworks to play with!\n\n💬 Follow our social links to stay up to date with sneak peaks and codes!\n\n⚠️ Please report any issues you encounter t…"
+       }
+      ]
+     }
+    },
+    {
+     "code": "150MVISITS",
+     "reward": "500,000 Coins",
+     "resmi": true,
+     "s": "fed7dd8011",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "500,000 Coins",
+      "resmi": [
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "Welcome to Fireworks Playground!\n\nThe BEST Firework game on Roblox, created by Pseudo Studio!\n\nUpdated weekly!\n\n💰FREE CODES 💰\n1MMEMBERS\n150MVISITS\n145KLIKES\nTHANKSFORPLAYING\n\n💥 Experience the BEST looking fireworks in all of Roblox, with thousands of Fireworks to play with!\n\n💬 Follow our social links to stay up to date with sneak peaks and codes!\n\n⚠️ Please report any issues you encounter to our group…"
+       }
+      ]
+     }
+    },
+    {
+     "code": "145KLIKES",
+     "reward": "500,000 Coins",
+     "resmi": true,
+     "s": "f03e8d7b4f",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "500,000 Coins",
+      "resmi": [
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "Welcome to Fireworks Playground!\n\nThe BEST Firework game on Roblox, created by Pseudo Studio!\n\nUpdated weekly!\n\n💰FREE CODES 💰\n1MMEMBERS\n150MVISITS\n145KLIKES\nTHANKSFORPLAYING\n\n💥 Experience the BEST looking fireworks in all of Roblox, with thousands of Fireworks to play with!\n\n💬 Follow our social links to stay up to date with sneak peaks and codes!\n\n⚠️ Please report any issues you encounter to our group wall or s…"
+       }
+      ]
+     }
+    },
+    {
+     "code": "THANKSFORPLAYING",
+     "reward": "1,000,000 Coins",
+     "resmi": true,
+     "s": "2a16e609cc",
+     "putusan": "ok"
+    },
+    {
+     "code": "125MVISITS",
+     "reward": "Coins",
+     "s": "d1fd67c123",
+     "putusan": "ok"
+    },
+    {
+     "code": "600KMEMBERS",
+     "reward": "400,000 Coins",
+     "s": "e451cde483",
+     "putusan": "ok"
+    },
+    {
+     "code": "100KLIKES",
+     "reward": "1,000,000 Coins",
+     "s": "445fd84a77",
+     "putusan": "ok"
+    },
+    {
+     "code": "MINIGAMES",
+     "reward": "100,000 Coins",
+     "s": "ed8397d54b",
+     "putusan": "ok"
+    },
+    {
+     "code": "BANANAS",
+     "reward": "25,000 Coins",
+     "s": "e62d2f8f5d",
+     "putusan": "ok"
     }
    ]
   }

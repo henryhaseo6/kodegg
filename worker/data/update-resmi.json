@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T10:31:42.086Z",
+ "updatedAt": "2026-12-31T11:06:38.664Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -2697,6 +2697,22 @@
    }
   ],
   "build-an-engine": [
+   {
+    "id": "1588149721497653605",
+    "waktu": "2026-12-31T11:00:00.000Z",
+    "url": "https://www.roblox.com/events/5585605331962167888",
+    "jenis": "event",
+    "sampai": "2027-01-01",
+    "selesai": "2027-01-01T11:00:00.000Z",
+    "judul": {
+     "id": "New Year's Update: exhaust skin kembang api dan 2x cash",
+     "en": "New Year's Update: fireworks exhaust skin and 2x cash"
+    },
+    "isi": {
+     "id": "Main pada 31 Desember untuk membuka exhaust skin yang menembakkan kembang api secara permanen. Pemain yang main di tanggal itu juga mendapat 2x cash dalam game sepanjang 1 Januari, tanpa perlu online saat tengah malam.",
+     "en": "Play on 31 December to unlock a fireworks-shooting exhaust skin that you keep forever. Those who play that day also earn 2x in-game cash all day on 1 January, with no need to be online at midnight."
+    }
+   },
    {
     "id": "1585613006439321866",
     "waktu": "2026-12-24T11:00:00.000Z",
@@ -17793,7 +17809,8 @@
   "1587926047826764471": "b0b9a2cbcc14",
   "1588139930901684319": "c02993aa470d",
   "1588138345765142654": "ca01acacd909",
-  "1588140930207186995": "aaf50f589f7d"
+  "1588140930207186995": "aaf50f589f7d",
+  "1588149721497653605": "e17de8ee858f"
  },
  "grupPada": [
   "2026-12-31T10:18:31.856Z",
