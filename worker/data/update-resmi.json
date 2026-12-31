@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T10:21:34.583Z",
+ "updatedAt": "2026-12-31T10:31:42.086Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -4971,30 +4971,32 @@
    {
     "id": "1588057256308510856",
     "waktu": "2026-12-31T04:34:37.535Z",
-    "url": "https://www.roblox.com/events/4403229958875513617",
+    "url": "https://discord.com/channels/796246474589470761/1352059967896555631/1588138677924798516",
     "jenis": "event",
-    "sampai": "2027-01-02",
-    "selesai": "2027-01-02T23:00:19.241Z",
+    "sampai": "2027-01-01",
     "judul": {
      "id": "2027 New Years Live Event",
      "en": "2027 New Years Live Event"
     },
     "isi": {
-     "id": "Pada 31 Desember, tiap jam server menampilkan hitung mundur Tahun Baru, dan kamu bisa mengumpulkan Gifts untuk currency dan item tambahan.",
-     "en": "On December 31st, servers show a live countdown to the New Year every hour, and you can collect Gifts for extra currency and items."
+     "id": "Pada 31 Desember, tiap jam server menampilkan hitung mundur Tahun Baru, dan kamu bisa mengumpulkan Gifts untuk currency dan item tambahan. Event ini tidak tersedia di server Pro.",
+     "en": "On 31 December, servers show a New Year countdown every hour, and you can collect Gifts for extra currency and items. The event is not available in Pro servers."
     },
     "rincian": {
      "id": [
       "Live event: tiap jam ada hitung mundur Tahun Baru di server, dan Gifts bisa dikumpulkan selama event",
+      "Pro: event tidak tersedia di server Pro, jadi ikut mode regular atau mode lain untuk merasakannya",
       "Daily Shop: 5 exotic item baru tersedia sampai 2 Januari",
       "Gamepass: gamepass yang kembali berakhir pada 1 Januari, jadi beli atau berikan sebagai hadiah sebelum itu"
      ],
      "en": [
-      "Live event: each hour servers have a live New Year countdown, and Gifts can be collected during the event",
-      "Daily Shop: 5 new exotic items are available until January 2nd",
-      "Gamepasses: the returning gamepasses expire on January 1st, so buy or gift them before then"
+      "Live event: a New Year countdown runs on the server every hour, and Gifts can be collected during the event",
+      "Pro: the event is not available in Pro servers, so join the regular mode or any other gamemode to experience it",
+      "Daily Shop: 5 new exotic items are available until 2 January",
+      "Gamepass: the returning gamepasses end on 1 January, so buy or gift them before then"
      ]
-    }
+    },
+    "besar": true
    },
    {
     "id": "1587354848360267877",
@@ -17790,7 +17792,8 @@
   "1587905147403592026": "8d7959b77d0f",
   "1587926047826764471": "b0b9a2cbcc14",
   "1588139930901684319": "c02993aa470d",
-  "1588138345765142654": "ca01acacd909"
+  "1588138345765142654": "ca01acacd909",
+  "1588140930207186995": "aaf50f589f7d"
  },
  "grupPada": [
   "2026-12-31T10:18:31.856Z",
