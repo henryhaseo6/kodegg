@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T09:21:37.488Z",
+ "updatedAt": "2026-12-31T09:35:01.559Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -10662,6 +10662,22 @@
   ],
   "reincarnated": [
    {
+    "id": "1588127261054970983",
+    "waktu": "2026-12-31T09:30:45.013Z",
+    "url": "https://www.roblox.com/events/9123869914743046794",
+    "jenis": "event",
+    "sampai": "2027-01-01",
+    "selesai": "2027-01-01T12:00:45.013Z",
+    "judul": {
+     "id": "Ball Drop New Year 2027 hadir di Reincarnated",
+     "en": "New Year 2027 Ball Drop comes to Reincarnated"
+    },
+    "isi": {
+     "id": "Bola jatuh tiap kali tahun baru dimulai di suatu tempat di dunia. Berada di dalam game saat itu memberi reward, dan makin banyak drop yang diikuti, makin bagus reward-nya. Winter event tetap berlanjut setelah New Year.",
+     "en": "The ball drops each time the new year starts somewhere in the world. Being in the game at that moment earns a reward, and catching more drops earns better ones. The Winter event continues after New Year."
+    }
+   },
+   {
     "id": "1586020926003528870",
     "waktu": "2026-12-25T14:00:55.603Z",
     "url": "https://www.roblox.com/events/4754988917292401423",
@@ -15819,32 +15835,6 @@
   }
  ],
  "dibaca": {
-  "1584834387147620394": "25c104c25e22",
-  "1584834726235996171": "ce944c55ca5c",
-  "1584835587570143236": "fd95881cef7b",
-  "1584835518355607653": "bb1cca6cfb61",
-  "1584834985314222134": "99590c7a2612",
-  "1584835626849665067": "60b7183fec72",
-  "1584833715098620007": "aaf94adb4556",
-  "1584833756970360957": "4b86c636e61a",
-  "1584833791287894150": "b228c0891c5b",
-  "1584836000742375544": "92acde3555b2",
-  "1584837251547009078": "6213b45b998a",
-  "1584837318408273935": "c917ba4ec799",
-  "1584836786486640710": "41e38ef34775",
-  "1584843055457769541": "3bfe48a505fa",
-  "1584843088189460480": "5956125854fb",
-  "1584843233467441255": "f5bb2d834af8",
-  "1584844949126651925": "c27e1c9ce3f3",
-  "1584845604889043007": "9a1ca131eb05",
-  "1584846080347082843": "84a18eb98778",
-  "1584846723556057149": "22f731e02fc2",
-  "1584859650514358345": "4fb8ac916fdf",
-  "1584855977298231400": "d3921cf395fe",
-  "1584861125928041291": "05b35aa0c7b7",
-  "1584862723601338503": "68f96b191a44",
-  "1584861730977358016": "42589362d2d4",
-  "1584864675991126083": "f94101a73a08",
   "1584868048282583061": "11e26e13907f",
   "1584868141798920232": "dfc81eb44480",
   "1584868001725939866": "92bef836156d",
@@ -17620,7 +17610,8 @@
   "1586096432669904628": "0046abdf73c5",
   "1588122582945763540": "40fee190faa7",
   "1588122623395762219": "3dd47e4d2700",
-  "1588122553514197043": "eeb2e5dd8422"
+  "1588122553514197043": "eeb2e5dd8422",
+  "1588127261054970983": "548032fb9606"
  },
  "grupPada": [
   "2026-12-30T10:07:10.068Z",
