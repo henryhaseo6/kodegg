@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T02:38:36.862Z",
+ "updatedAt": "2026-12-31T02:42:06.025Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -489,6 +489,20 @@
    }
   ],
   "ability-craft": [
+   {
+    "id": "1588023248883556504",
+    "waktu": "2026-12-31T01:52:13.905Z",
+    "url": "https://discord.com/channels/1574625832016678944/1578182766548492461/1588011871104139348",
+    "jenis": "update",
+    "judul": {
+     "id": "Rombakan semua abilities tersedia di test place",
+     "en": "Revamp of all abilities is in the test place"
+    },
+    "isi": {
+     "id": "Semua abilities dirombak di test place (16+). Jika tanggapan pemain umumnya positif, versi ini akan dibawa ke main place.",
+     "en": "All the abilities have been revamped in the test place (16+). If feedback is generally positive, this version will be pushed to the main place."
+    }
+   },
    {
     "id": "1586096799884771444",
     "waktu": "2026-12-25T19:01:19.071Z",
@@ -5892,6 +5906,21 @@
    }
   ],
   "grimwilds": [
+   {
+    "id": "1588023528257618061",
+    "waktu": "2026-12-30T22:51:59.495Z",
+    "url": "https://discord.com/channels/1487106852025270385/1487107095747629077/1587966512180764794",
+    "jenis": "jadwal",
+    "sampai": "2026-12-31",
+    "judul": {
+     "id": "Jadwal rilis update besar",
+     "en": "Large update release schedule"
+    },
+    "isi": {
+     "id": "Update besar dirilis pada 31 Desember 2026 pukul 22:00 UTC.",
+     "en": "A large update releases on 31 December 2026 at 22:00 UTC."
+    }
+   },
    {
     "id": "1586211492028747839",
     "waktu": "2026-12-25T23:00:38.266Z",
@@ -17312,7 +17341,19 @@
   "1588019986922868808": "b00c77975a5e",
   "1588021013910913037": "009f5496f31a",
   "1588019766721904800": "1bcb8eb7b145",
-  "1588021604641293404": "334340085024"
+  "1588021604641293404": "334340085024",
+  "1588023277853478915": "0ecae020a6b7",
+  "1588023248883556504": "a4d1332887fb",
+  "1588023477896613910": "d039fabe435f",
+  "1588023853534412831": "ad32943df9ac",
+  "1588023528257618061": "16640052c7fb",
+  "1588023384028225647": "5563cd92c63f",
+  "1588023740237877250": "2a3459281da1",
+  "1588023554044207328": "9a8312b453f5",
+  "1588023793660600321": "286948f7439e",
+  "1588023818075512903": "37205d5e3db0",
+  "1588023918017519749": "a725cc37faba",
+  "1588023998632038511": "d5e6c08bf864"
  },
  "grupPada": [
   "2026-12-30T10:07:10.068Z",
