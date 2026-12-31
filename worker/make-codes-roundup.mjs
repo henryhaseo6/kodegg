@@ -17,6 +17,7 @@ import { simpanPending, buangPending, ambilPending } from "./video/pending-thumb
 import { sudahDibuat, catatDibuat } from "./src/video-harian.mjs";
 import { diragukan } from "./video/saring-kode.mjs";
 import { kodeDitahan } from "./video/antre-cek.mjs";
+import { KODE_LIKE, kodeLikeHabis } from "./src/kode-like.mjs";
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const ARG = Object.fromEntries(process.argv.slice(2).map((a) => { const m = a.match(/^--([^=]+)(?:=(.*))?$/); return m ? [m[1], m[2] ?? "1"] : [a, "1"]; }));
@@ -71,11 +72,14 @@ function loadGames() {
   // Video ini tak menunggu editor (terbit sekali sehari), tapi kode yang DITAHAN editor tak ikut.
   let ditahan = new Map();
   try { ditahan = kodeDitahan(JSON.parse(readFileSync(resolve(HERE, "data/video-izin.json"), "utf8"))); } catch { /* belum ada putusan */ }
+  // Kode like otomatis yang sudah tergantikan (Blind But Dangerous 32klikes): sumbernya telat mencatat matinya.
+  let likeHabis = new Set();
+  try { likeHabis = kodeLikeHabis(JSON.parse(readFileSync(resolve(HERE, "data/like-roblox.json"), "utf8")), KODE_LIKE); } catch { /* belum ada data */ }
   for (const c of (db.active || [])) { // hanya kode AKTIF (redeemable) — bukan arsip expired
     // Badge "CEK DULU" (check ATAU srcCheck) → jangan masuk video. Dulu cuma
     // `c.check`, jadi kode yang Den/aturan kita ragukan (srcCheck) bocor ke
     // roundup — kebocoran yang sama yang sudah ditambal di make-videos.mjs.
-    if (!c.game || !c.code || diragukan(c) || ditahan.get(`roblox:${c.game}`)?.has(String(c.code).toLowerCase())) continue;
+    if (!c.game || !c.code || diragukan(c) || ditahan.get(`roblox:${c.game}`)?.has(String(c.code).toLowerCase()) || likeHabis.has(`${c.game}:${String(c.code).toLowerCase()}`)) continue;
     if (wibDay(c.firstSeenAt) !== DATE) continue; // JANGKAR: hari pertama ke-detect (WIB) == DATE
     const big = (G[c.game]?.players || 0) >= MINP && winDate(c);
     // EST dulu cuma `!c.bulk`, dengan asumsi: kode non-bulk yang baru kita lihat
