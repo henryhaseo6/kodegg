@@ -213,7 +213,7 @@ export default {
     ket: t("Ditulis pemain atas izin developernya dan dibagikan di Discord resminya. Berbahasa Inggris.", "Written by players with the developer's permission and shared on the official Discord."),
     daftar: [
       // Wiki disalin ke tautan BARU sesudah tiap update: cek lagi tautan ini.
-      { nama: "Doomsday Defense Wiki", oleh: t("wiki resmi", "official wiki"), waktu: "2026-12", url: "https://docs.google.com/document/d/1iDReFcnzFlx-IfCvaqayCdZtzYaUPNT9e13T9c21NAo/edit", id: "daftar unit, trait, stat, dan isi setiap trial", en: "lists of units, traits, stats and every trial's quests" },
+      { nama: "Doomsday Defense Wiki", oleh: t("pemain, diakui resmi", "players, officially endorsed"), waktu: "2026-12", url: "https://docs.google.com/document/d/1iDReFcnzFlx-IfCvaqayCdZtzYaUPNT9e13T9c21NAo/edit", id: "daftar unit, trait, stat, dan isi setiap trial", en: "lists of units, traits, stats and every trial's quests" },
     ],
   },
   lain: [
