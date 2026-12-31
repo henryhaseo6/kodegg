@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T02:28:10.753Z",
+ "updatedAt": "2026-12-31T02:31:43.349Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -6809,6 +6809,40 @@
      "id": "Mode ranked Pro yang akan datang memiliki 5 divisi untuk dinaiki hingga status Champion, dengan pertandingan 10 pemain dalam FFA atau tim 5v5. Mode Hardpoint baru juga hadir, dengan tim menguasai titik di map untuk meraih kemenangan.",
      "en": "The upcoming ranked Pro Mode has 5 divisions to climb toward Champion status, with 10-player matches in FFA or 5v5 team play. A new Hardpoint mode, where teams control points on the map, is also included."
     }
+   }
+  ],
+  "kingshot": [
+   {
+    "id": "1588019986922868808",
+    "waktu": "2026-12-31T02:00:43.178Z",
+    "url": "https://discord.com/channels/1260478586188730398/1260536696110448690/1588014007149789266",
+    "jenis": "event",
+    "sampai": "2027-01-07",
+    "judul": {
+     "id": "New Year Celebration",
+     "en": "New Year Celebration"
+    },
+    "isi": {
+     "id": "Event tahun baru berjalan 1 sampai 7 Januari 2027 (UTC) di kingdom yang memenuhi syarat, dengan Town Center Lv. 6 atau lebih.",
+     "en": "The New Year event runs 1 to 7 January 2027 (UTC) in eligible Kingdoms and requires a Town Center of Lv. 6 or higher."
+    },
+    "rincian": {
+     "id": [
+      "Jadwal: 1 Januari 2027 00:00:00 sampai 7 Januari 2027 23:59:59 UTC. Beberapa aktivitas bisa berlangsung sampai 8 Januari 2027 pukul 23:59:59 UTC",
+      "Wow Spree: cocokkan four-leaf clover yang sama untuk mendapat Wow Points dan Wow Coins. Bonanza membuka stage Bounty Gift",
+      "Wow Coins: ditukar di New Year’s Convoy dengan Town Skin dan Decoration khusus event",
+      "Top-up Benefits: dengan Top-up Points yang cukup, kamu mendapat Name Card permanen eksklusif dan March Skin “Memory Express”",
+      "Daftar event: Wow Spree, New Voyage, New Year’s Convoy, Top-up Benefits, dan New Year Anthem"
+     ],
+     "en": [
+      "Schedule: 1 January 2027 00:00:00 to 7 January 2027 23:59:59 UTC. Some activities may run until 8 January 2027 at 23:59:59 UTC",
+      "Wow Spree: match identical four-leaf clovers to earn Wow Points and Wow Coins. A Bonanza unlocks the Bounty Gift stage",
+      "Wow Coins: redeem them in New Year’s Convoy for event-exclusive Town Skins and Decorations",
+      "Top-up Benefits: with enough Top-up Points you can claim a permanent exclusive Name Card and the “Memory Express” March Skin",
+      "Event lineup: Wow Spree, New Voyage, New Year’s Convoy, Top-up Benefits, and New Year Anthem"
+     ]
+    },
+    "besar": true
    }
   ],
   "kizuna": [
@@ -17299,7 +17333,10 @@
   "1588004720834904138": "23881367f2b8",
   "1588018335122202628": "c92ece37e0b3",
   "1588019021113196769": "2e9528737694",
-  "1588019499737808960": "5c2ed91b51b4"
+  "1588019499737808960": "5c2ed91b51b4",
+  "1588019986922868808": "b00c77975a5e",
+  "1588021013910913037": "009f5496f31a",
+  "1588019766721904800": "1bcb8eb7b145"
  },
  "grupPada": [
   "2026-12-30T10:07:10.068Z",
