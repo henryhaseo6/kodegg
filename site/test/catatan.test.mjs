@@ -1470,17 +1470,20 @@ test("The Woods: kode di update ada di daftar resmi, lima halaman topik, tiap ga
   }
   for (const u of c.update) { assert.equal(n(u.id[1]), n(u.en[1]), u.id[0]); if (u.rincian) u.rincian.id.forEach((r, i) => assert.equal(n(r), n(u.rincian.en[i]), r)); }
 });
-test("Doomsday Defense: sepuluh kode resmi aktif, tiga halaman topik, tiap gambar dipakai dan ukurannya benar, angkanya sama di dua bahasa", async () => {
+test("Doomsday Defense: 14 kode resmi dan empat di antaranya mati sejak Update 3, lima halaman topik, tiap gambar dipakai dan ukurannya benar, angkanya sama di dua bahasa", async () => {
   const { pesanManual } = await import("../../worker/src/pengumuman-manual.mjs");
   const { kodeDiscord } = await import("../../worker/src/sources/discord-resmi.mjs");
   const id = "doomsday-defense", c = catatanGame(id), manual = pesanManual().filter((p) => p.game === id), resmi = manual.flatMap((p) => p.kode.map((k) => k.code));
-  assert.equal(resmi.length, 10);
+  assert.equal(resmi.length, 14);
   assert.deepEqual(c.update.flatMap((u) => u.kode).sort(), [...resmi].sort());
   for (const e of c.ejaan) assert.ok(resmi.includes(e.kode), e.kode);
-  const aktif = kodeDiscord({ pesan: [] }, { platform: "roblox", now: Date.parse("2026-12-25T11:00:00Z"), manual }).aktif.get(id).map((k) => k.code);
-  assert.deepEqual([...aktif].sort(), [...resmi].sort());
+  const mati = ["AllAges", "DoIwannaknow", "NEWLOBBY", "UpdateOne"];
+  const aktif = (jam) => kodeDiscord({ pesan: [] }, { platform: "roblox", now: Date.parse(jam), manual }).aktif.get(id).map((k) => k.code).sort();
+  assert.ok(mati.every((k) => aktif("2026-12-30T17:11:00Z").includes(k)));
+  assert.deepEqual(aktif("2026-12-31T00:00:00Z"), resmi.filter((k) => !mati.includes(k)).sort());
+  for (const e of c.ejaan) assert.ok(!mati.includes(e.kode), e.kode);
   const { gambarTopik } = await import("../src/catatan/doomsday-topik.mjs"), sharp = (await import("sharp")).default;
-  assert.deepEqual(c.angka.filter((a) => a.soal === "kelas").map((a) => a.kelas.slug), ["evolutions", "traits-teams", "raids-farming"]);
+  assert.deepEqual(c.angka.filter((a) => a.soal === "kelas").map((a) => a.kelas.slug), ["beginner", "superior", "evolutions", "traits-teams", "raids-farming"]);
   const foto = c.angka.flatMap((a) => a.baris).flatMap((b) => b.foto ?? []);
   assert.deepEqual([...new Set(foto.map((f) => f.src.split("/").at(-1).slice(0, -5)))].sort(), [...gambarTopik].sort());
   for (const f of foto) {

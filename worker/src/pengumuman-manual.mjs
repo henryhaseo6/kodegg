@@ -519,19 +519,24 @@ export const PENGUMUMAN_MANUAL = [
     url: `https://discord.com/channels/1290114207462854737/${kanal.split("/").slice(1).join("/")}`,
     kode: Object.entries(kode).map(([code, reward]) => ({ code, ...(reward ? { reward } : {}) })),
   })),
-  // Doomsday Defense — #codes (ekspor pemilik situs 25 Des 2026). Isinya cuma kode, tanpa hadiah dan masa berlaku. Pesan teratasnya
-  // "These will expire next update!" tak menyebut kode yang mana: jadi catatan di halamannya, bukan endsAt. Update 3 dijadwalkan 30 Des
-  // 17.00 UTC → cek kode lama sesudah itu.
+  // Doomsday Defense — #codes (ekspor pemilik situs 25 dan 31 Des 2026). Isinya cuma kode, tanpa masa berlaku; hadiah kode Update 3 dari
+  // #annoucements. Pesan 17 dan 19 Des diedit menjadi "expired" pada 30 Des 17.11 UTC, jadi empat kode itu berakhir di jam edit-nya. Pesan
+  // kode lain tidak diedit. Hadiah 6KCCU tak pernah ditulis.
   ...[
+    { waktu: "2026-12-30T17:27:44Z", id: "1587884911124156431", kode: ["6KCCU"] },
+    { waktu: "2026-12-30T17:11:16Z", id: "1587880768598843433", kode: ["4KCCU", "5KCCU", "SUPERIOR"], hadiah: {
+      "4KCCU": "10 Trait Rerolls + 2,000 Gems", "5KCCU": "15 Trait Rerolls + 3,000 New Year Coins + 10 Stat Cubes",
+      SUPERIOR: "10 Trait Rerolls + 5 Curse Tokens + 50 New Year Stamps" } },
     { waktu: "2026-12-23T23:38:52Z", id: "1585441597812646110", kode: ["2kCCU"] },
     { waktu: "2026-12-23T17:06:57Z", id: "1585342964798857289", kode: ["1kCCU"] },
     { waktu: "2026-12-23T17:00:53Z", id: "1585341439670227198", kode: ["Christmas!", "2x!"] },
     { waktu: "2026-12-20T17:37:12Z", id: "1584263413755027478", kode: ["ChristmasSoon!", "PATCH"] },
-    { waktu: "2026-12-19T22:21:28Z", id: "1583972565926281389", kode: ["NEWLOBBY", "AllAges"] },
-    { waktu: "2026-12-17T04:50:57Z", id: "1582983419686821900", kode: ["UpdateOne", "DoIwannaknow"] },
-  ].map(({ waktu, id, kode }) => ({
+    { waktu: "2026-12-19T22:21:28Z", id: "1583972565926281389", kode: ["NEWLOBBY", "AllAges"], endsAt: "2026-12-30T17:11:25Z" },
+    { waktu: "2026-12-17T04:50:57Z", id: "1582983419686821900", kode: ["UpdateOne", "DoIwannaknow"], endsAt: "2026-12-30T17:11:20Z" },
+  ].map(({ waktu, id, kode, hadiah, endsAt }) => ({
     game: "doomsday-defense", platform: "roblox", waktu, server: "Doomsday Defense #codes", dariTeks: true,
-    url: `https://discord.com/channels/1580292175906869372/1580407034581491712/${id}`, teks: kode.join("\n"), kode: kode.map((code) => ({ code })),
+    url: `https://discord.com/channels/1580292175906869372/1580407034581491712/${id}`, teks: kode.join("\n"),
+    kode: kode.map((code) => ({ code, ...(hadiah?.[code] ? { reward: hadiah[code] } : {}), ...(endsAt ? { endsAt } : {}) })),
   })),
   // Zombie Castle Defense — #announcements (ekspor pemilik situs 29 Des 2026). Developernya tak pernah menulis masa berlaku. RELEASE mati:
   // tim gamenya menulis "Release should not work anymore" di #questions, 28 Nov 19.46 UTC. FRIENDS, 1KLIKES, dan NIGHTMARE hanya disebut
