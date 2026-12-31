@@ -370,6 +370,21 @@ export const LANGKAH_STANDAR = {
 };
 
 export const LANGKAH_MANUAL = {
+  // Papan Codes di lobby dari screenshot pemain di Discord resminya, jalan lewat update log dari wiki komunitasnya, 31 Des 2026.
+  "doomsday-defense": {
+    id: [
+      "Jalankan Doomsday Defense di Roblox",
+      "Datangi karakter di bawah papan Codes di tengah lobby",
+      "Atau tekan tombol update log di kanan atas, lalu Codes",
+      "Ketik kodenya persis seperti tertulis, lalu tukarkan",
+    ],
+    en: [
+      "Launch Doomsday Defense on Roblox",
+      "Walk up to the character under the Codes sign in the middle of the lobby",
+      "Or press the update log button at the top right, then Codes",
+      "Type the code exactly as written, then redeem it",
+    ],
+  },
   // Letak tombolnya dicocokkan dari dua situs lain, 28 Des 2026 (RoCodes dan Den belum punya halamannya).
   "pull-a-seed": {
     id: [
