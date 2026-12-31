@@ -1,53 +1,6 @@
 {
  "v": 1,
  "game": {
-  "roblox:roblox-promo": {
-   "nama": "Roblox Promo Codes",
-   "slug": "promo-codes",
-   "pemain": 0,
-   "jenis": "promo",
-   "sejak": "2026-12-31T17:07:21.148Z",
-   "kode": [
-    {
-     "code": "SPIDERCOLA",
-     "reward": "Spider Cola",
-     "s": "a7ea2c6cdd",
-     "putusan": "ok"
-    }
-   ]
-  },
-  "mobile:wos": {
-   "nama": "Whiteout Survival",
-   "slug": "whiteout-survival",
-   "pemain": 0,
-   "jenis": "baru",
-   "sejak": "2026-12-31T13:07:54.278Z",
-   "kode": [
-    {
-     "code": "Bye2026",
-     "reward": null,
-     "endsAt": "2027-01-06T23:59:59.000Z",
-     "baru": true,
-     "s": "96d54596c2",
-     "putusan": "ok"
-    },
-    {
-     "code": "gogoWOS",
-     "reward": "10K Hero XP, 2x Gold Keys, 5x 100 Gems, 20x 5m General Speedup",
-     "s": "b1dc3e3e7c",
-     "putusan": "ok"
-    }
-   ],
-   "titip": [
-    {
-     "code": "Bye2026",
-     "reward": "",
-     "date": "2026-12-31T14:24:27.143Z",
-     "firstSeenAt": "2026-12-31T13:01:42.825Z",
-     "endsAt": "2027-01-06T23:59:59.000Z"
-    }
-   ]
-  },
   "mobile:gi": {
    "nama": "Genshin Impact",
    "slug": "genshin-impact",
@@ -127,6 +80,84 @@
     }
    ]
   },
+  "mobile:e7": {
+   "nama": "Epic Seven",
+   "slug": "epic-seven",
+   "pemain": 0,
+   "jenis": "baru",
+   "sejak": "2026-12-31T17:29:45.133Z",
+   "kode": [
+    {
+     "code": "HAPPY2027E7",
+     "reward": "MolaGora x10 + Potion of Ascension x1 + Awakening Elixir x1",
+     "endsAt": "2027-03-31T14:59:59.000Z",
+     "baru": true,
+     "s": "f774b527ae",
+     "putusan": "ok"
+    },
+    {
+     "code": "E7_12PSYKE10",
+     "reward": "Leif x15, Epic Equipment Charm x5, Epic Accessory Charm x5, Epic Artifact Charm x5",
+     "endsAt": "2027-02-11T02:59:00Z",
+     "s": "d0942dc1fb",
+     "putusan": "ok"
+    },
+    {
+     "code": "K7M2X9",
+     "reward": "Gold ×500,000",
+     "s": "d2694418f8",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "code": "HAPPY2027E7",
+     "reward": "MolaGora x10 + Potion of Ascension x1 + Awakening Elixir x1",
+     "date": "2026-12-31T16:25:39.365Z",
+     "firstSeenAt": "2026-12-31T17:23:18.770Z",
+     "endsAt": "2027-03-31T14:59:59.000Z"
+    }
+   ]
+  },
+  "mobile:nte": {
+   "nama": "Neverness to Everness",
+   "slug": "neverness-to-everness",
+   "pemain": 0,
+   "jenis": "baru",
+   "sejak": "2026-12-31T16:19:02.418Z",
+   "kode": [
+    {
+     "code": "MIRTH",
+     "reward": "Annulith ×50 · Fons ×20,000 · Senior Hunter Guide ×3",
+     "endsAt": "2027-01-30T16:00:00Z",
+     "baru": true,
+     "s": "a5ef528079",
+     "putusan": "ok"
+    },
+    {
+     "code": "WINTERGIFTNTE",
+     "reward": "Annulith ×30 · Senior Hunter Guide ×3 · Fons ×50000",
+     "endsAt": "2027-01-31T15:59:00.000Z",
+     "s": "bb7b164ae7",
+     "putusan": "ok"
+    },
+    {
+     "code": "NTEGIFT",
+     "reward": "50 annulith, five rising hunter guides, and five light dye",
+     "s": "402a64a67c",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "code": "MIRTH",
+     "reward": "Annulith ×50 · Fons ×20,000 · Senior Hunter Guide ×3",
+     "date": "2026-12-31T16:34:30.096Z",
+     "firstSeenAt": "2026-12-31T16:12:58.958Z",
+     "endsAt": "2027-01-30T16:00:00Z"
+    }
+   ]
+  },
   "roblox:volleyballlegends": {
    "nama": "Volleyball Legends",
    "slug": "volleyball-legends",
@@ -189,6 +220,105 @@
      "firstSeenAt": "2026-12-31T17:01:47.884Z",
      "lemah": true,
      "date": "2026-12-31T16:54:15.602Z"
+    }
+   ]
+  },
+  "roblox:fisch": {
+   "nama": "Fisch",
+   "slug": "fisch",
+   "pemain": 264027,
+   "jenis": "baru",
+   "sejak": "2026-12-31T17:29:45.133Z",
+   "kode": [
+    {
+     "code": "Happy2027",
+     "reward": "2027 Coins, 27x 2027 Fireworks, 27x Firecracker, 2027 Title, and 500x Peppermints",
+     "baru": true,
+     "resmi": true,
+     "s": "eced6b7990",
+     "putusan": "ok"
+    },
+    {
+     "code": "MerryChristmas",
+     "reward": "500x Peppermints, Santa Companion skin for Him, 15x Northstar Bait, 30x Gingerbread Grub, 30x Mistletoe Cluster, 30x Candy Cane Cluster, and a Title",
+     "resmi": true,
+     "s": "6f65535643",
+     "putusan": "ok"
+    },
+    {
+     "code": "MerryFischmas3",
+     "reward": "250 peppermints, 15 Northstar bait, 25 gingerbread grub, 25 mistletoe clusters, 25 candy cane clusters, and a title (requires level 25+)",
+     "resmi": true,
+     "s": "d0a4b54e31",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "code": "Happy2027",
+     "reward": "2027 Coins, 27x 2027 Fireworks, 27x Firecracker, 2027 Title, and 500x Peppermints",
+     "sejak": "2026-12-31T17:00:32.706Z",
+     "resmi": true,
+     "date": "2026-12-31T17:00:32.706Z",
+     "firstSeenAt": "2026-12-31T17:01:47.884Z",
+     "bulk": true
+    }
+   ]
+  },
+  "roblox:snipe-for-animals": {
+   "nama": "Snipe For Animals",
+   "slug": "snipe-for-animals",
+   "pemain": 98466,
+   "jenis": "baru",
+   "sejak": "2026-12-31T16:38:56.821Z",
+   "kode": [
+    {
+     "code": "NEWYEAR",
+     "reward": "1 free Mystery Egg",
+     "endsAt": "2027-01-01T16:15:41Z",
+     "baru": true,
+     "resmi": true,
+     "s": "52f6aebaab",
+     "putusan": "ok"
+    },
+    {
+     "code": "TIMELESS",
+     "reward": "×2 Money for 5 minutes",
+     "baru": true,
+     "resmi": true,
+     "s": "ec5a007aec",
+     "putusan": "ok"
+    },
+    {
+     "code": "GOLDENWEEK",
+     "reward": "2x Money for 5 min",
+     "resmi": true,
+     "s": "c25ddc3e4d",
+     "putusan": "ok"
+    },
+    {
+     "code": "CANDYCANES",
+     "reward": "2x Training for 5 min",
+     "resmi": true,
+     "s": "eab6dee53d",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "code": "NEWYEAR",
+     "reward": "1 free Mystery Egg",
+     "sejak": "2026-12-31T16:33:55.841Z",
+     "endsAt": "2027-01-01T16:15:41Z",
+     "resmi": true,
+     "date": "2026-12-31T16:33:55.841Z"
+    },
+    {
+     "code": "TIMELESS",
+     "reward": "×2 Money for 5 minutes",
+     "sejak": "2026-12-31T16:33:55.841Z",
+     "resmi": true,
+     "date": "2026-12-31T16:33:55.841Z"
     }
    ]
   },
@@ -518,6 +648,167 @@
     }
    ]
   },
+  "roblox:restaurant-tycoon-3": {
+   "nama": "Restaurant Tycoon 3",
+   "slug": "restaurant-tycoon-3",
+   "pemain": 6007,
+   "jenis": "baru",
+   "sejak": "2026-12-31T18:13:22.650Z",
+   "kode": [
+    {
+     "code": "newfood2027",
+     "reward": "10 free Diamonds",
+     "baru": true,
+     "resmi": true,
+     "s": "9f084bb3bd",
+     "putusan": "ok"
+    },
+    {
+     "code": "ultrawdj",
+     "reward": "10 free Diamonds",
+     "resmi": true,
+     "s": "f317ea2fec",
+     "putusan": "ok"
+    },
+    {
+     "code": "strikeapose",
+     "reward": "free 1-hour Custom Statues trial",
+     "resmi": true,
+     "s": "d9aa0243a6",
+     "putusan": "ok"
+    },
+    {
+     "code": "moneymoneymoney",
+     "reward": "auto collect gamepass free trial",
+     "resmi": true,
+     "s": "adb4adaebc",
+     "putusan": "ok"
+    },
+    {
+     "code": "UltrawEats",
+     "reward": "1 Ultraw Poster, 1 Ultraw Statue and 1 Ultraw Trophy",
+     "resmi": true,
+     "s": "1fe7b8c01f",
+     "putusan": "ok"
+    },
+    {
+     "code": "presents2026",
+     "reward": "250 Snowflakes",
+     "s": "da6a727ba2",
+     "putusan": "ok"
+    },
+    {
+     "code": "Seniac",
+     "reward": "Seniac Trophy, the Seniac Poster, and the Seniac Statue",
+     "s": "27d54924b6",
+     "putusan": "ok"
+    },
+    {
+     "code": "WeirdBlox",
+     "reward": "Weirdblox Trophy, the Weirdblox Poster, and the Weirdblox Statue",
+     "s": "33e576a191",
+     "putusan": "ok"
+    },
+    {
+     "code": "SANTY22",
+     "reward": "Santy22 Trophy, the Santy22 Poster, and the Santy22 Statue",
+     "s": "22f1b998fb",
+     "putusan": "ok"
+    },
+    {
+     "code": "01",
+     "reward": "janisjanis01 Trophy, the janisjanis01 Poster, and the janisjanis01 Statue",
+     "s": "1835229495",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "code": "newfood2027",
+     "reward": "10 free Diamonds",
+     "sejak": "2026-12-31T18:00:22.179Z",
+     "resmi": true,
+     "date": "2026-12-31T18:00:22.179Z"
+    }
+   ]
+  },
+  "roblox:death-ball": {
+   "nama": "Death Ball",
+   "slug": "death-ball",
+   "pemain": 4508,
+   "jenis": "baru",
+   "sejak": "2026-12-31T18:13:22.650Z",
+   "kode": [
+    {
+     "code": "NYE",
+     "reward": null,
+     "baru": true,
+     "s": "1ddee5ebf1",
+     "putusan": "ok"
+    },
+    {
+     "code": "PARTY",
+     "reward": null,
+     "baru": true,
+     "s": "4d532774a3",
+     "putusan": "ok"
+    },
+    {
+     "code": "MERRYXMAS",
+     "reward": null,
+     "s": "4046582f9a",
+     "putusan": "ok"
+    },
+    {
+     "code": "STOCKING",
+     "reward": null,
+     "s": "6aa4392b54",
+     "putusan": "ok"
+    },
+    {
+     "code": "PRESENT",
+     "reward": null,
+     "s": "76c535837b",
+     "putusan": "ok"
+    },
+    {
+     "code": "LUCIA",
+     "reward": null,
+     "s": "011b388ece",
+     "putusan": "ok"
+    },
+    {
+     "code": "AAINCOMING",
+     "reward": null,
+     "s": "bdbff0bd01",
+     "putusan": "ok"
+    },
+    {
+     "code": "MULTIUNBOX",
+     "reward": null,
+     "s": "f1c5b10262",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "code": "NYE",
+     "reward": "",
+     "denSejak": "2026-12-30T02:12:56.403Z",
+     "firstSeenAt": "2026-12-31T18:02:01.746Z",
+     "lemah": true,
+     "date": "2026-12-30T02:12:56.403Z"
+    },
+    {
+     "code": "PARTY",
+     "reward": "",
+     "denSejak": "2026-12-30T02:12:56.403Z",
+     "firstSeenAt": "2026-12-31T18:02:01.746Z",
+     "lemah": true,
+     "date": "2026-12-30T02:12:56.403Z"
+    }
+   ]
+  },
   "roblox:jujutsu-zero": {
    "nama": "Jujutsu Zero",
    "slug": "jujutsu-zero",
@@ -761,6 +1052,32 @@
      "firstSeenAt": "2026-12-31T16:01:47.779Z",
      "resmi": true,
      "date": "2026-12-31T16:01:47.779Z"
+    }
+   ]
+  },
+  "roblox:phonk-slap": {
+   "nama": "Phonk Slap",
+   "slug": "phonk-slap",
+   "pemain": 1319,
+   "jenis": "baru",
+   "sejak": "2026-12-31T17:48:01.655Z",
+   "kode": [
+    {
+     "code": "TWELVECHIMES",
+     "reward": "10 Spins + 2 Lucky Spins",
+     "baru": true,
+     "resmi": true,
+     "s": "dc63658dca",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "code": "TWELVECHIMES",
+     "reward": "10 Spins + 2 Lucky Spins",
+     "sejak": "2026-12-31T09:12:27.568Z",
+     "resmi": true,
+     "date": "2026-12-31T09:12:27.568Z"
     }
    ]
   },
@@ -1327,332 +1644,22 @@
     }
    ]
   },
-  "mobile:e7": {
-   "nama": "Epic Seven",
-   "slug": "epic-seven",
-   "pemain": 0,
-   "jenis": "baru",
-   "sejak": "2026-12-31T17:29:45.133Z",
-   "kode": [
-    {
-     "code": "HAPPY2027E7",
-     "reward": "MolaGora x10 + Potion of Ascension x1 + Awakening Elixir x1",
-     "endsAt": "2027-03-31T14:59:59.000Z",
-     "baru": true,
-     "s": "f774b527ae",
-     "bukti": {
-      "sumber": [
-       "Discord resmi"
-      ],
-      "hadiahSumber": "MolaGora x10 + Potion of Ascension x1 + Awakening Elixir x1",
-      "resmi": [
-       {
-        "asal": "Epic 7 Official Discord",
-        "waktu": "2026-12-31T16:25:39.365Z",
-        "url": "https://discord.com/channels/595385354908073984/1415051395299803176/1588231675534639307",
-        "teks": "2027 New Year's Coupon\n<@&971569735051391066>\nHAPPY2027E7\nRewards:\n- MolaGora x10\n- Potion of Ascension x1\n- Awakening Elixir x1\n*Valid until <t:1806505199:F>\n\nRedemption Link:  https://epic7.onstove.com/en/coupon"
-       }
-      ]
-     }
-    },
-    {
-     "code": "E7_12PSYKE10",
-     "reward": "Leif x15, Epic Equipment Charm x5, Epic Accessory Charm x5, Epic Artifact Charm x5",
-     "endsAt": "2027-02-11T02:59:00Z",
-     "s": "d0942dc1fb",
-     "bukti": {
-      "sumber": [
-       "Discord resmi",
-       "gameguide",
-       "pocketgamer",
-       "memuplay"
-      ],
-      "hadiahSumber": "Leif x15, Epic Equipment Charm x5, Epic Accessory Charm x5, Epic Artifact Charm x5",
-      "resmi": [
-       {
-        "asal": "Epic Seven STOVE (dimasukkan manual)",
-        "waktu": "2026-12-02T10:30:00Z",
-        "url": "https://page.onstove.com/epicseven/global/view/14660637",
-        "teks": "Coupon Code: E7_12PSYKE10"
-       }
-      ]
-     }
-    },
-    {
-     "code": "K7M2X9",
-     "reward": "Gold ×500,000",
-     "s": "d2694418f8",
-     "bukti": {
-      "sumber": [
-       "pocketgamer",
-       "memuplay"
-      ],
-      "hadiahSumber": "Gold ×500,000",
-      "resmi": []
-     }
-    }
-   ],
-   "titip": [
-    {
-     "code": "HAPPY2027E7",
-     "reward": "MolaGora x10 + Potion of Ascension x1 + Awakening Elixir x1",
-     "date": "2026-12-31T16:25:39.365Z",
-     "firstSeenAt": "2026-12-31T17:23:18.770Z",
-     "endsAt": "2027-03-31T14:59:59.000Z"
-    }
-   ]
-  },
-  "mobile:nte": {
-   "nama": "Neverness to Everness",
-   "slug": "neverness-to-everness",
-   "pemain": 0,
-   "jenis": "baru",
-   "sejak": "2026-12-31T16:19:02.418Z",
-   "kode": [
-    {
-     "code": "MIRTH",
-     "reward": "Annulith ×50 · Fons ×20,000 · Senior Hunter Guide ×3",
-     "endsAt": "2027-01-30T16:00:00Z",
-     "baru": true,
-     "s": "a5ef528079",
-     "bukti": {
-      "sumber": [
-       "Discord resmi"
-      ],
-      "hadiahSumber": "Annulith ×50 · Fons ×20,000 · Senior Hunter Guide ×3",
-      "resmi": [
-       {
-        "asal": "NTE Global Official #🌍┆social-feed",
-        "waktu": "2026-12-31T16:34:30.096000+00:00",
-        "url": "https://discord.com/channels/1224197061889757204/1224240546734673922/1588226261652606996",
-        "teks": "…285775307>\nVoice of Hethereau | New Year, New Journey\n\nAs the bells ring in the new year, Pukaland lights up the sky with its grandest fireworks show for one and all.\n\n\"I hope I can do more to help you, Appraiser.\"\n\n🎁 Gift for the Road Ahead 🎁\n▸Redeem Code: MIRTH\n▸Rewards: Annulith ×50, https://t.co/hJaA88ISuL"
-       },
-       {
-        "asal": "NTE Global Official #🌍┆social-feed",
-        "waktu": "2026-12-31T16:28:45.084000+00:00",
-        "url": "https://discord.com/channels/1224197061889757204/1224240546734673922/1588225402869121168",
-        "teks": "…zFw7lgUjBF4\nVoice of Hethereau | New Year, New Journey\nAs the bells ring in the new year, Pukaland lights up the sky with its grandest fireworks show for one and all.\n\n\"I hope I can do more to help you, Appraiser.\"\n\n🎁 Gift for the Road Ahead 🎁\n▸Redeem Code: MIRTH\n▸Rewards: Annulith ×50, Fons ×20,000, Senior Hunter Guide ×3\n▸Valid Until: Jan 31, 2027, 0:00 (UTC+8)\n\n#NTE #NevernesstoEve..."
-       }
-      ]
-     }
-    },
-    {
-     "code": "WINTERGIFTNTE",
-     "reward": "Annulith ×30 · Senior Hunter Guide ×3 · Fons ×50000",
-     "endsAt": "2027-01-31T15:59:00.000Z",
-     "s": "bb7b164ae7",
-     "bukti": {
-      "sumber": [
-       "Discord resmi",
-       "game8"
-      ],
-      "hadiahSumber": "Annulith ×30 · Senior Hunter Guide ×3 · Fons ×50000",
-      "resmi": [
-       {
-        "asal": "NTE Global Official #🏷┆gift-code",
-        "waktu": "2026-12-24T10:39:31.356000+00:00",
-        "url": "https://discord.com/channels/1224197061889757204/1224241271481040936/1585600632931356833",
-        "teks": "`WINTERGIFTNTE` - <:Annulith:1496424845146193950> x30, <:SeniorHunterGuide:1496425899321589811> x3, <:Fons:1499352073073070200> x50000\n\nAvailable until <t:1801411140:f> \n\n-# How to Redeem:\n> In-game Menu (ESC) -> (...) -> Redeem Code\n-# @Gift Code"
-       }
-      ]
-     }
-    },
-    {
-     "code": "NTEGIFT",
-     "reward": "50 annulith, five rising hunter guides, and five light dye",
-     "s": "402a64a67c",
-     "bukti": {
-      "sumber": [
-       "pocketgamer",
-       "pockettactics"
-      ],
-      "hadiahSumber": "50 annulith, five rising hunter guides, and five light dye",
-      "resmi": []
-     }
-    }
-   ],
-   "titip": [
-    {
-     "code": "MIRTH",
-     "reward": "Annulith ×50 · Fons ×20,000 · Senior Hunter Guide ×3",
-     "date": "2026-12-31T16:34:30.096Z",
-     "firstSeenAt": "2026-12-31T16:12:58.958Z",
-     "endsAt": "2027-01-30T16:00:00Z"
-    }
-   ]
-  },
-  "roblox:fisch": {
-   "nama": "Fisch",
-   "slug": "fisch",
-   "pemain": 264027,
-   "jenis": "baru",
-   "sejak": "2026-12-31T17:29:45.133Z",
-   "kode": [
-    {
-     "code": "Happy2027",
-     "reward": "2027 Coins, 27x 2027 Fireworks, 27x Firecracker, 2027 Title, and 500x Peppermints",
-     "baru": true,
-     "resmi": true,
-     "s": "eced6b7990",
-     "bukti": {
-      "sumber": [
-       "Beebom"
-      ],
-      "hadiahSumber": "2027 Coins, 27x 2027 Fireworks, 27x Firecracker, 2027 Title, and 500x Peppermints",
-      "resmi": [
-       {
-        "asal": "Fisch #updates",
-        "waktu": "2026-12-31T17:00:32.706Z",
-        "url": "https://discord.com/channels/1254502244926361620/1254504632114352239/1588240455642914929",
-        "teks": "…ewood docks!\n- It'll wash back up **next New Year's**... and your fish might come back a little different.\n- You can only send one, so choose wisely!\n\n## ✨ Misc. Changes\n- Added the ability to appraise for several existing unique Fischmas mutations\n\nUse code `Happy2027` asap!!!\n\nLeaks for Voyages and more otw soon; alongside a new roadmap... ⛵"
-       }
-      ]
-     }
-    },
-    {
-     "code": "MerryChristmas",
-     "reward": "500x Peppermints, Santa Companion skin for Him, 15x Northstar Bait, 30x Gingerbread Grub, 30x Mistletoe Cluster, 30x Candy Cane Cluster, and a Title",
-     "resmi": true,
-     "s": "6f65535643",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg"
-      ],
-      "hadiahSumber": "500x Peppermints, Santa Companion skin for Him, 15x Northstar Bait, 30x Gingerbread Grub, 30x Mistletoe Cluster, 30x Candy Cane Cluster, and a Title",
-      "resmi": [
-       {
-        "asal": "Fisch #〃updates",
-        "waktu": "2026-12-28T08:12:46.912000+00:00",
-        "url": "https://discord.com/channels/1254502244926361620/1254504632114352239/1585703948164005921",
-        "teks": "…now taking wishes! Send yours before **December 27th**!\n\n## 🐉 Jollyfrost Hydra\n- The **Permafrost Hydra** seems to have caught the Fischmas spirit...\n- Each Permafrost Hydra hunt now has a chance to be replaced by the festive **Jollyfrost Hydra**!\n\nUse code `MerryChristmas` ASAP, you WILL not regret it… 🎅\n\nEnjoy Christmas everyone, I know it may not be super special to *everyone*; but make sure to cherish everything and everyone you have around you regardless! ❤️\n-# announcing miku's melody code in-game exclusively soon!"
-       }
-      ]
-     }
-    },
-    {
-     "code": "MerryFischmas3",
-     "reward": "250 peppermints, 15 Northstar bait, 25 gingerbread grub, 25 mistletoe clusters, 25 candy cane clusters, and a title (requires level 25+)",
-     "resmi": true,
-     "s": "d0a4b54e31",
-     "putusan": "ok"
-    }
-   ],
-   "titip": [
-    {
-     "code": "Happy2027",
-     "reward": "2027 Coins, 27x 2027 Fireworks, 27x Firecracker, 2027 Title, and 500x Peppermints",
-     "sejak": "2026-12-31T17:00:32.706Z",
-     "resmi": true,
-     "date": "2026-12-31T17:00:32.706Z",
-     "firstSeenAt": "2026-12-31T17:01:47.884Z",
-     "bulk": true
-    }
-   ]
-  },
-  "roblox:snipe-for-animals": {
-   "nama": "Snipe For Animals",
-   "slug": "snipe-for-animals",
-   "pemain": 98466,
-   "jenis": "baru",
-   "sejak": "2026-12-31T16:38:56.821Z",
-   "kode": [
-    {
-     "code": "NEWYEAR",
-     "reward": "1 free Mystery Egg",
-     "endsAt": "2027-01-01T16:15:41Z",
-     "baru": true,
-     "resmi": true,
-     "s": "52f6aebaab",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "Snipe For Animals #sub-announcements",
-        "waktu": "2026-12-31T16:33:55.841Z",
-        "url": "https://discord.com/channels/1573670144268574863/1573674630286151742/1588233757905789138",
-        "teks": "# 🎉 Happy New Year from Snipe for Animals! 🎉\n<@&1573674550351237261> \n\nOur next big update lands on **January 2**! To get you ready:\n\n🍀 **×5 LUCK for 24 hours, live now!**\n\n🎁 **Two new codes:**\n> `NEWYEAR`: 1 free Mystery Egg\n> `TIMELESS`: ×2 Money for 5 minutes\n\nGood luck, and see you on January 2! 🎯"
-       },
-       {
-        "asal": "Snipe For Animals #codes",
-        "waktu": "2026-12-31T16:15:41.281Z",
-        "url": "https://discord.com/channels/1573670144268574863/1576250868943290388/1588229166988398633",
-        "teks": "### 🔮 24H FREE MYSTERY EGG\n> `NEWYEAR` → Mystery Egg!"
-       }
-      ]
-     }
-    },
-    {
-     "code": "TIMELESS",
-     "reward": "×2 Money for 5 minutes",
-     "baru": true,
-     "resmi": true,
-     "s": "ec5a007aec",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "Snipe For Animals #sub-announcements",
-        "waktu": "2026-12-31T16:33:55.841Z",
-        "url": "https://discord.com/channels/1573670144268574863/1573674630286151742/1588233757905789138",
-        "teks": "# 🎉 Happy New Year from Snipe for Animals! 🎉\n<@&1573674550351237261> \n\nOur next big update lands on **January 2**! To get you ready:\n\n🍀 **×5 LUCK for 24 hours, live now!**\n\n🎁 **Two new codes:**\n> `NEWYEAR`: 1 free Mystery Egg\n> `TIMELESS`: ×2 Money for 5 minutes\n\nGood luck, and see you on January 2! 🎯"
-       },
-       {
-        "asal": "Snipe For Animals #codes",
-        "waktu": "2026-12-31T16:16:58.840Z",
-        "url": "https://discord.com/channels/1573670144268574863/1576250868943290388/1588229492294422674",
-        "teks": "### 🏅 FREE 2X MONEY\n> `TIMELESS` → 2x Money for 5 min!"
-       }
-      ]
-     }
-    },
-    {
-     "code": "GOLDENWEEK",
-     "reward": "2x Money for 5 min",
-     "resmi": true,
-     "s": "c25ddc3e4d",
-     "putusan": "ok"
-    },
-    {
-     "code": "CANDYCANES",
-     "reward": "2x Training for 5 min",
-     "resmi": true,
-     "s": "eab6dee53d",
-     "putusan": "ok"
-    }
-   ],
-   "titip": [
-    {
-     "code": "NEWYEAR",
-     "reward": "1 free Mystery Egg",
-     "sejak": "2026-12-31T16:33:55.841Z",
-     "endsAt": "2027-01-01T16:15:41Z",
-     "resmi": true,
-     "date": "2026-12-31T16:33:55.841Z"
-    },
-    {
-     "code": "TIMELESS",
-     "reward": "×2 Money for 5 minutes",
-     "sejak": "2026-12-31T16:33:55.841Z",
-     "resmi": true,
-     "date": "2026-12-31T16:33:55.841Z"
-    }
-   ]
-  },
   "roblox:native-southerner": {
    "nama": "คนใต้เนทีฟ - Native Southerner",
    "slug": "native-southerner",
-   "pemain": 33830,
+   "pemain": 30497,
    "jenis": "baru",
    "sejak": "2026-12-31T17:29:45.133Z",
    "kode": [
     {
      "code": "HNY2027",
-     "reward": null,
+     "reward": "2 meal coupons, 2 drink coupons, 2 Sea ×2 cards and 2 Land ×2 cards (1h each), 5 auto-fishing tickets (2h each), 2-day rentals of a Lv.2 Hua Thong boat and an Angkot van, 5 Golden Sato seed packs and 5 bail cards",
+     "endsAt": "2027-01-14T17:11:36.734Z",
      "kuota": 3,
      "kuotaJumlah": 200000,
      "baru": true,
      "resmi": true,
-     "s": "9dd86d6046",
+     "s": "a2b57a7e3e",
      "bukti": {
       "sumber": [],
       "resmi": [
@@ -1724,8 +1731,9 @@
    "titip": [
     {
      "code": "HNY2027",
-     "reward": "",
+     "reward": "2 meal coupons, 2 drink coupons, 2 Sea ×2 cards and 2 Land ×2 cards (1h each), 5 auto-fishing tickets (2h each), 2-day rentals of a Lv.2 Hua Thong boat and an Angkot van, 5 Golden Sato seed packs and 5 bail cards",
      "sejak": "2026-12-31T17:11:36.734Z",
+     "endsAt": "2027-01-14T17:11:36.734Z",
      "kuota": 3,
      "kuotaJumlah": 200000,
      "resmi": true,
@@ -1733,238 +1741,27 @@
     }
    ]
   },
-  "roblox:restaurant-tycoon-3": {
-   "nama": "Restaurant Tycoon 3",
-   "slug": "restaurant-tycoon-3",
-   "pemain": 6007,
+  "roblox:ragdoll-prison": {
+   "nama": "Ragdoll Prison",
+   "slug": "ragdoll-prison",
+   "pemain": 26084,
    "jenis": "baru",
-   "sejak": "2026-12-31T18:13:22.650Z",
+   "sejak": "2026-12-31T18:48:09.063Z",
    "kode": [
     {
-     "code": "newfood2027",
-     "reward": "10 free Diamonds",
+     "code": "UPDATE32",
+     "reward": null,
      "baru": true,
      "resmi": true,
-     "s": "9f084bb3bd",
+     "s": "877d0146df",
      "bukti": {
       "sumber": [],
       "resmi": [
        {
-        "asal": "Ultraw Games #updates",
-        "waktu": "2026-12-31T18:00:22.179Z",
-        "url": "https://discord.com/channels/285276870159630338/574234262405120007/1588255510983872604",
-        "teks": "…her (new badge!)\n- Already have the badge? Claim your dish straight away!\n\n**🍣 SUSHI COMBOS**\n- Discover 6 new combos at the Sushi Stand, including the Dragon Roll, Green Machine and Rainbow Roll!\n- Each one earns you free Diamonds, 13 in total\n\n💸 Use code 'newfood2027' for 10 free Diamonds!\n\n-# React with 🍔 to opt in to future updates"
-       }
-      ]
-     }
-    },
-    {
-     "code": "ultrawdj",
-     "reward": "10 free Diamonds",
-     "resmi": true,
-     "s": "f317ea2fec",
-     "putusan": "ok"
-    },
-    {
-     "code": "strikeapose",
-     "reward": "free 1-hour Custom Statues trial",
-     "resmi": true,
-     "s": "d9aa0243a6",
-     "putusan": "ok"
-    },
-    {
-     "code": "moneymoneymoney",
-     "reward": "auto collect gamepass free trial",
-     "resmi": true,
-     "s": "adb4adaebc",
-     "putusan": "ok"
-    },
-    {
-     "code": "UltrawEats",
-     "reward": "1 Ultraw Poster, 1 Ultraw Statue and 1 Ultraw Trophy",
-     "resmi": true,
-     "s": "1fe7b8c01f",
-     "putusan": "ok"
-    },
-    {
-     "code": "presents2026",
-     "reward": "250 Snowflakes",
-     "s": "da6a727ba2",
-     "putusan": "ok"
-    },
-    {
-     "code": "Seniac",
-     "reward": "Seniac Trophy, the Seniac Poster, and the Seniac Statue",
-     "s": "27d54924b6",
-     "putusan": "ok"
-    },
-    {
-     "code": "WeirdBlox",
-     "reward": "Weirdblox Trophy, the Weirdblox Poster, and the Weirdblox Statue",
-     "s": "33e576a191",
-     "putusan": "ok"
-    },
-    {
-     "code": "SANTY22",
-     "reward": "Santy22 Trophy, the Santy22 Poster, and the Santy22 Statue",
-     "s": "22f1b998fb",
-     "putusan": "ok"
-    },
-    {
-     "code": "01",
-     "reward": "janisjanis01 Trophy, the janisjanis01 Poster, and the janisjanis01 Statue",
-     "s": "1835229495",
-     "putusan": "ok"
-    }
-   ],
-   "titip": [
-    {
-     "code": "newfood2027",
-     "reward": "10 free Diamonds",
-     "sejak": "2026-12-31T18:00:22.179Z",
-     "resmi": true,
-     "date": "2026-12-31T18:00:22.179Z"
-    }
-   ]
-  },
-  "roblox:death-ball": {
-   "nama": "Death Ball",
-   "slug": "death-ball",
-   "pemain": 4508,
-   "jenis": "baru",
-   "sejak": "2026-12-31T18:13:22.650Z",
-   "kode": [
-    {
-     "code": "NYE",
-     "reward": null,
-     "baru": true,
-     "s": "1ddee5ebf1",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "resmi": []
-     }
-    },
-    {
-     "code": "PARTY",
-     "reward": null,
-     "baru": true,
-     "s": "4d532774a3",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "resmi": []
-     }
-    },
-    {
-     "code": "MERRYXMAS",
-     "reward": null,
-     "s": "4046582f9a",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg"
-      ],
-      "resmi": []
-     }
-    },
-    {
-     "code": "STOCKING",
-     "reward": null,
-     "s": "6aa4392b54",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg"
-      ],
-      "resmi": []
-     }
-    },
-    {
-     "code": "PRESENT",
-     "reward": null,
-     "s": "76c535837b",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg"
-      ],
-      "resmi": []
-     }
-    },
-    {
-     "code": "LUCIA",
-     "reward": null,
-     "s": "011b388ece",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg"
-      ],
-      "resmi": []
-     }
-    },
-    {
-     "code": "AAINCOMING",
-     "reward": null,
-     "s": "bdbff0bd01",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg"
-      ],
-      "resmi": []
-     }
-    },
-    {
-     "code": "MULTIUNBOX",
-     "reward": null,
-     "s": "f1c5b10262",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "resmi": []
-     }
-    }
-   ],
-   "titip": [
-    {
-     "code": "NYE",
-     "reward": "",
-     "denSejak": "2026-12-30T02:12:56.403Z",
-     "firstSeenAt": "2026-12-31T18:02:01.746Z",
-     "lemah": true,
-     "date": "2026-12-30T02:12:56.403Z"
-    },
-    {
-     "code": "PARTY",
-     "reward": "",
-     "denSejak": "2026-12-30T02:12:56.403Z",
-     "firstSeenAt": "2026-12-31T18:02:01.746Z",
-     "lemah": true,
-     "date": "2026-12-30T02:12:56.403Z"
-    }
-   ]
-  },
-  "roblox:phonk-slap": {
-   "nama": "Phonk Slap",
-   "slug": "phonk-slap",
-   "pemain": 1319,
-   "jenis": "baru",
-   "sejak": "2026-12-31T17:48:01.655Z",
-   "kode": [
-    {
-     "code": "TWELVECHIMES",
-     "reward": "10 Spins + 2 Lucky Spins",
-     "baru": true,
-     "resmi": true,
-     "s": "dc63658dca",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "Phonk Slap (grup Roblox) (dimasukkan manual)",
-        "waktu": "2026-12-31T09:12:27.568Z",
-        "url": "https://www.roblox.com/communities/7081325/x#!/announcements/aa1b5992-bc6d-4118-be33-43bffa8d1d9b",
-        "teks": "Code: TWELVECHIMES (10 Spins + 2 Lucky Spins)\nHappy New Year!"
+        "asal": "Ragdoll Prison (event Roblox) (dimasukkan manual)",
+        "waktu": "2026-12-31T17:50:14.978Z",
+        "url": "https://www.roblox.com/events/2284907914951000643",
+        "teks": "Use code UPDATE32 in Settings for free rewards."
        }
       ]
      }
@@ -1972,11 +1769,194 @@
    ],
    "titip": [
     {
-     "code": "TWELVECHIMES",
-     "reward": "10 Spins + 2 Lucky Spins",
-     "sejak": "2026-12-31T09:12:27.568Z",
+     "code": "UPDATE32",
+     "reward": "",
+     "sejak": "2026-12-31T17:50:14.978Z",
      "resmi": true,
-     "date": "2026-12-31T09:12:27.568Z"
+     "date": "2026-12-31T17:50:14.978Z"
+    }
+   ]
+  },
+  "roblox:ishin": {
+   "nama": "Ishin",
+   "slug": "ishin",
+   "pemain": 2530,
+   "jenis": "baru",
+   "sejak": "2026-12-31T18:48:09.063Z",
+   "kode": [
+    {
+     "code": "NEWYEARS",
+     "reward": null,
+     "baru": true,
+     "resmi": true,
+     "s": "729b5bb4e4",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "Ishin (grup Roblox) (dimasukkan manual)",
+        "waktu": "2026-12-31T16:52:19.969Z",
+        "url": "https://www.roblox.com/communities/125172787/x#!/announcements/7113548c-5261-4498-9094-a78a8be5b593",
+        "teks": "HAPPY NEW YEAR\nCODE: NEWYEARS"
+       }
+      ]
+     }
+    }
+   ],
+   "titip": [
+    {
+     "code": "NEWYEARS",
+     "reward": "",
+     "sejak": "2026-12-31T16:52:19.969Z",
+     "resmi": true,
+     "date": "2026-12-31T16:52:19.969Z"
+    }
+   ]
+  },
+  "roblox:unread": {
+   "nama": "Unread",
+   "slug": "unread",
+   "pemain": 741,
+   "jenis": "baru",
+   "sejak": "2026-12-31T18:48:09.063Z",
+   "kode": [
+    {
+     "code": "NEWYEAR",
+     "reward": null,
+     "baru": true,
+     "resmi": true,
+     "s": "096a37da28",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "🎆 NEW YEAR UPDATE 🎆\n18 New Cases\n7 Interactive Cases\nCODE: NEWYEAR & HELLO2027 [MORE IN COMMUNITY CHANNEL]"
+       }
+      ]
+     }
+    },
+    {
+     "code": "HELLO2027",
+     "reward": null,
+     "baru": true,
+     "resmi": true,
+     "s": "d292f4b32c",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "🎆 NEW YEAR UPDATE 🎆\n18 New Cases\n7 Interactive Cases\nCODE: NEWYEAR & HELLO2027 [MORE IN COMMUNITY CHANNEL]"
+       }
+      ]
+     }
+    },
+    {
+     "code": "FOOTPRINTS",
+     "reward": null,
+     "s": "5fc65d822a",
+     "putusan": "ok"
+    },
+    {
+     "code": "NAUGHTYLIST",
+     "reward": null,
+     "s": "ba8d3b1ef0",
+     "putusan": "ok"
+    },
+    {
+     "code": "COCOA",
+     "reward": null,
+     "s": "423622223f",
+     "putusan": "ok"
+    },
+    {
+     "code": "SNOWDAY",
+     "reward": null,
+     "s": "d5bd67e9f1",
+     "putusan": "ok"
+    },
+    {
+     "code": "CASECLOSED",
+     "reward": null,
+     "s": "ca0e4dbf56",
+     "putusan": "ok"
+    },
+    {
+     "code": "UPDATE",
+     "reward": null,
+     "s": "49eac8c204",
+     "putusan": "ok"
+    },
+    {
+     "code": "LILY",
+     "reward": null,
+     "s": "68d7f573a5",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "code": "NEWYEAR",
+     "reward": "",
+     "firstSeenAt": "2026-12-31T18:33:10.371Z",
+     "resmi": true,
+     "date": "2026-12-31T18:33:10.371Z"
+    },
+    {
+     "code": "HELLO2027",
+     "reward": "",
+     "firstSeenAt": "2026-12-31T18:33:10.371Z",
+     "resmi": true,
+     "date": "2026-12-31T18:33:10.371Z"
+    }
+   ]
+  },
+  "roblox:1-slash-per-click": {
+   "nama": "+1 Slash Per Click!",
+   "slug": "1-slash-per-click",
+   "pemain": 41581,
+   "jenis": "susulan",
+   "sejak": "2026-12-31T18:48:09.063Z",
+   "kode": [
+    {
+     "code": "FREEPET",
+     "reward": null,
+     "resmi": true,
+     "s": "91200eabd9",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "⚔️ Welcome to +1 Slash Per Click!\n\nUSE CODE: \"FREEPET\"\n\nJoin the group to unlock exclusive in-game rewards! 🎁\nGet +10% Slash with Roblox Plus!\n\n💥 Tap with your Katana to gain slashes!\n🧱 Break Walls and earn Wins!\n⚔️ Upgrade your Katana and become stronger!\n🔥 Unlock powerful Auras with unique multipliers!\n🏆…"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "roblox:keeper-clash-soccer-free-kicks-1v1": {
+   "nama": "Keeper Clash Soccer Free Kicks 1v1",
+   "slug": "keeper-clash-soccer-free-kicks-1v1",
+   "pemain": 4210,
+   "jenis": "susulan",
+   "sejak": "2026-12-31T18:48:09.063Z",
+   "kode": [
+    {
+     "code": "HOLIDAYCUP",
+     "reward": "+750 Coins & +5 Cash",
+     "resmi": true,
+     "s": "1c9da332ff",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "⚽ 1v1 Football & Soccer Free Kicks and Penalty Shootout!\nSwipe to bend unstoppable banana free kicks, dive as the Goalkeeper to make miracle saves, challenge friends in 1v1 duels, and win the 8-Player Knockout Cup!\n\n🎁 ACTIVE CODE: HOLIDAYCUP (+750 Coins & +5 Cash — redeem in Settings > Codes! New free code every Saturday!)\n👥 INVITE FRIENDS: Both players unlock the exclusive Squad Banner + Coins when your friend finishes 3 matches (1,500 Coins for you, 500 Coins for your friend) + +25% Friend Boo…"
+       }
+      ]
+     }
     }
    ]
   }
