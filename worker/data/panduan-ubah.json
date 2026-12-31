@@ -1837,12 +1837,37 @@
    "pada": "2026-12-31T03:37:10.442Z",
    "sebab": "ditulis",
    "diputus": "2026-12-31T04:38:32.536Z"
+  },
+  {
+   "id": "90e99468b6",
+   "kunci": [
+    "baris",
+    "When new codes usually come out",
+    "New Year"
+   ],
+   "bagian": "When new codes usually come out",
+   "nama": "New Year",
+   "jenis": "berubah",
+   "lama": {
+    "id": "Setiap tahun, 31 Desember atau 1 Januari: Year2023, Hi2024, NY2025, HNY2026.",
+    "en": "Every year, on 31 December or 1 January: Year2023, Hi2024, NY2025, HNY2026."
+   },
+   "kutipan": "🎁 Gift Code: NY2027",
+   "alasan": "Daftar kode tahun baru kurang satu, jadi NY2027 ditambahkan ke baris New Year.",
+   "baru": {
+    "id": "Setiap tahun, 31 Desember atau 1 Januari: Year2023, Hi2024, NY2025, HNY2026, NY2027.",
+    "en": "Every year, on 31 December or 1 January: Year2023, Hi2024, NY2025, HNY2026, NY2027."
+   },
+   "game": "tlon",
+   "pesan": "1588135449535185037",
+   "waktu": "2026-12-31T10:00:28.350Z",
+   "url": "https://discord.com/channels/961211379472293908/962952537378521109/1588134740911726633",
+   "status": "menunggu",
+   "kurang": "kalimatnya ikut berubah",
+   "pada": "2026-12-31T10:18:43.478Z"
   }
  ],
  "dibaca": {
-  "1584877033534525493": "3623a2e88016",
-  "1584876091728855052": "32ad6172230c",
-  "1584876020807246018": "6e0b812dd15c",
   "1584892481537835051": "6294512c3036",
   "1584892418572943381": "268d0cee4a0a",
   "1584892338608672831": "8ca113191c05",
@@ -2854,6 +2879,8 @@
   "1588134702706628440": "b17ae7c84f18",
   "1588134324354551890": "0d516fd35b3a",
   "1588134761753457321": "59f4e54aee8b",
-  "1588131848943444089": "90b540d9b646"
+  "1588131848943444089": "90b540d9b646",
+  "1588135386398589090": "71f83ab8d990",
+  "1588135449535185037": "84c11f5b1235"
  }
 }

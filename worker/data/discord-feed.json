@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T10:01:11.198Z",
+ "updatedAt": "2026-12-31T10:12:30.494Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -24,7 +24,7 @@
   "1587800388726427859"
  ],
  "lastIds": {
-  "1582806347139907654": "1588080853978845186",
+  "1582806347139907654": "1588135449535185037",
   "1582830229150499087": "1588081145197756551",
   "1583047144301006979": "1588061049872056354",
   "1583056298260439101": "1586611602621333596",
@@ -1904,21 +1904,6 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "**MERRY CHRISTMAS EVERYONE** I hope everyone has an enjoyable Christmas today the 24th and the 25th depending on where you are. And remember to use codes \"candycane\" and \"TheBestGift\" for some in game cash and candy canes! Merry Christmas from the **Mechanic Legends** team.",
-   "ai": true
-  },
-  {
-   "id": "1585714640749469707",
-   "waktu": "2026-12-24T17:39:18.982Z",
-   "game": "fisch",
-   "platform": "roblox",
-   "server": "Fisch",
-   "url": "https://discord.com/channels/1254502244926361620/1254504608676581376/1585713497692438610",
-   "channelAsal": null,
-   "kode": [],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "WHO EVER GOT THEM GG. dropping 3 more on the story. then ill do more here tmrw on christmas day <3",
    "ai": true
   },
   {
@@ -20836,6 +20821,49 @@
    "kode": [],
    "kandidat": [],
    "cuplikan": "https://twitter.com/NIKKE_en/status/2138568345473458456 <:neort:875080101035917332>https://twitter.com/NIKKE_en/status/2137130065829957790 【Dorothy: Goddess Pick Up Recruitment Notice】 On the first day of 2027, Dorothy will greet you with a brand-new look! ✨ As a token of our app"
+  },
+  {
+   "id": "1588135386398589090",
+   "waktu": "2026-12-31T10:00:45.260Z",
+   "game": "r1999",
+   "platform": "mobile",
+   "server": "Reverse: 1999",
+   "url": "https://discord.com/channels/928141101846650890/1130791835606982686/1588134811837534321",
+   "channelAsal": "Reverse: 1999 #twitter-feed",
+   "kode": [],
+   "kanal": "1582806347139907654",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "<@&1132507262020227103> Hey Timekeeper! New tweet has been posted on the Pirate Radio board. Please check it out! [Tweeted](https://twitter.com/Reverse1999_GL/status/2138575900652249175) [Double Analysis] Event Coming Soon During the event, get double rewards from [Pneuma Analysi",
+   "ai": true
+  },
+  {
+   "id": "1588135449535185037",
+   "waktu": "2026-12-31T10:00:28.350Z",
+   "game": "tlon",
+   "platform": "mobile",
+   "server": "The Legend of Neverland Global",
+   "url": "https://discord.com/channels/961211379472293908/962952537378521109/1588134740911726633",
+   "channelAsal": "The Legend of Neverland Global #random-giveaway",
+   "kode": [
+    {
+     "code": "NY2027",
+     "reward": null,
+     "endsAt": "2027-01-15T23:59:59.000Z"
+    }
+   ],
+   "gambar": 1,
+   "kanal": "1582806347139907654",
+   "masuk": "forward",
+   "kandidat": [
+    {
+     "kode": "NY2027",
+     "status": "baru"
+    }
+   ],
+   "cuplikan": "🎆 **Happy New Year 2027, Adventurers!** ✨ @everyone As a brand-new year of adventure begins, we’ve prepared a little New Year gift for you! Use the gift code below to claim your present in The Legend of Neverland! 💎 🎁 Gift Code: **NY2027** Thank you for being part of our journ",
+   "ai": true,
+   "gambarSejak": "2026-12-31T10:12:30.449Z"
   }
  ]
 }

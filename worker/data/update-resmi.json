@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T10:11:50.846Z",
+ "updatedAt": "2026-12-31T10:18:31.863Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -4413,6 +4413,20 @@
   ],
   "drop-an-egg-to-the-core": [
    {
+    "id": "1587905147403592026",
+    "waktu": "2026-12-30T18:48:08.992Z",
+    "url": "https://www.roblox.com/communities/787941224/x#!/announcements/6b77d317-3293-4693-abeb-6594b5b3755e",
+    "jenis": "update",
+    "judul": {
+     "id": "Mars dibuka dengan 20 zona baru",
+     "en": "Mars is open with 20 new zones"
+    },
+    "isi": {
+     "id": "Tembus The Core lalu jatuhkan egg menembus Mars. Ada pets, eggs, bars, dan trails baru, serta sebuah rahasia di bagian paling dasar.",
+     "en": "Break through The Core and drop your egg down through Mars. There are new pets, eggs, bars and trails, plus a secret at the very bottom."
+    }
+   },
+   {
     "id": "1586805978459522554",
     "waktu": "2026-12-27T18:00:26.694Z",
     "url": "https://www.roblox.com/events/3446241948579529335",
@@ -6168,6 +6182,23 @@
      ]
     },
     "besar": true
+   }
+  ],
+  "grow-an-apartment": [
+   {
+    "id": "1586752228008466209",
+    "waktu": "2026-12-27T14:26:51.588Z",
+    "url": "https://www.roblox.com/communities/85545136/x#!/announcements/8a2152e7-7ef4-4ec6-a0e7-e0454f4ba343",
+    "jenis": "event",
+    "sampai": "2027-01-03",
+    "judul": {
+     "id": "THE INCURSION ADMIN ABUSE pada 3 Januari",
+     "en": "THE INCURSION ADMIN ABUSE on January 3"
+    },
+    "isi": {
+     "id": "Mulai Minggu, 3 Januari pukul 9 AM ET (2 PM GMT). ANOTHER EARTH mengarah ke kota, villain baru MR DOOMER muncul, robotnya dilawan bersama satu server, dan ada reward gratis untuk semua yang hadir.",
+     "en": "Starts Sunday, January 3 at 9 AM ET (2 PM GMT). ANOTHER EARTH is heading for the town, new villain MR DOOMER appears, the whole server fights his robots, and everyone there gets free rewards."
+    }
    }
   ],
   "grow-every-bite-2": [
@@ -8289,6 +8320,22 @@
     }
    }
   ],
+  "musket-defender": [
+   {
+    "id": "1587926047826764471",
+    "waktu": "2026-12-30T20:11:12.041Z",
+    "url": "https://www.roblox.com/communities/15128542/x#!/announcements/97eee033-6846-46c2-ae3e-0c22b64e9382",
+    "jenis": "update",
+    "judul": {
+     "id": "BATTLE Update: 1v1 Battles dan 3 soldier baru",
+     "en": "BATTLE Update: 1v1 Battles and 3 new soldiers"
+    },
+    "isi": {
+     "id": "Di 1v1 Battles, fort dan army kamu melawan milik pemain lain tanpa kehilangan apa pun dari base. Ada juga Marine, Highland Piper, Emperor's Bodyguard, dan battlefield The Pass yang terbuka di wave 100.",
+     "en": "1v1 Battles pit your fort and army against another player's, with nothing lost from your base. There are also the Marine, Highland Piper, Emperor's Bodyguard and The Pass battlefield, unlocked at wave 100."
+    }
+   }
+  ],
   "my-avatar": [
    {
     "id": "1585809319876738115",
@@ -9807,6 +9854,22 @@
     }
    }
   ],
+  "portals": [
+   {
+    "id": "1587217434707604184",
+    "waktu": "2026-12-28T21:15:25.508Z",
+    "url": "https://www.roblox.com/communities/736024657/x#!/announcements/697c17d4-5b05-4353-a3f8-a070a1c1fbeb",
+    "jenis": "update",
+    "judul": {
+     "id": "PORTALS: SEASON ZERO bawa 4 map baru dan 3v3",
+     "en": "PORTALS: SEASON ZERO brings 4 new maps and 3v3"
+    },
+    "isi": {
+     "id": "Ada map RESORT, SKATEPARK, REACTOR, dan SUMMIT serta battle pass 50 tier. 3v3 kembali, weapon upgrade dihapus dengan coins dikembalikan, dan Crates tidak lagi memakai Robux.",
+     "en": "Adds the RESORT, SKATEPARK, REACTOR and SUMMIT maps and a 50-tier battle pass. 3v3 is back, weapon upgrades are removed with coins refunded, and Crates no longer cost Robux."
+    }
+   }
+  ],
   "power-a-city": [
    {
     "id": "1583876564583396816",
@@ -11221,6 +11284,22 @@
     "isi": {
      "id": "Auto-Merge menggabungkan mobil secara berkelompok saat bermain dan terbuka di Rebirth 1. Parkir bertambah 9 lantai gratis dengan 572 ruang, dan 2x Faster Garage Game Pass kini terlihat.",
      "en": "Auto-Merge combines cars in batches while you play, unlocking at Rebirth 1. Parking adds 9 free floors with 572 spaces, and the 2x Faster Garage Game Pass is now visible."
+    }
+   }
+  ],
+  "roll-knights-to-fight": [
+   {
+    "id": "1587879327843013390",
+    "waktu": "2026-12-30T17:05:33.129Z",
+    "url": "https://www.roblox.com/communities/50866685/x#!/announcements/077dda50-6fe4-4e31-970e-544c91705986",
+    "jenis": "update",
+    "judul": {
+     "id": "KNIGHT DREAMS: dunia baru, 2 boss, dan kuda",
+     "en": "KNIGHT DREAMS: a new world, 2 bosses and horses"
+    },
+    "isi": {
+     "id": "Gerbang di pohon raksasa bisa dibuka dengan Moon Key (500 Moon Shards di Moon Merchant). Ada Glow Caves, mutation Dreamlit Stone yang membuat knight memukul 9x lebih keras, boss Scraps dan Gloomfang, serta Starter Horse gratis.",
+     "en": "The gate in the giant tree opens with the Moon Key (500 Moon Shards from the Moon Merchant). There are Glow Caves, the Dreamlit Stone mutation that makes a knight hit 9x harder, bosses Scraps and Gloomfang, and a free Starter Horse."
     }
    }
   ],
@@ -15910,9 +15989,6 @@
   }
  ],
  "dibaca": {
-  "1584876020807246018": "6e0b812dd15c",
-  "1584876091728855052": "32ad6172230c",
-  "1584877033534525493": "3623a2e88016",
   "1584892418572943381": "268d0cee4a0a",
   "1584892481537835051": "6294512c3036",
   "1584892338608672831": "8ca113191c05",
@@ -17690,21 +17766,33 @@
   "1588134761753457321": "59f4e54aee8b",
   "1588134702706628440": "b17ae7c84f18",
   "1588135386398589090": "71f83ab8d990",
-  "1588135449535185037": "84c11f5b1235"
+  "1588135449535185037": "84c11f5b1235",
+  "1585854819171425737": "2e6775742b99",
+  "1587937245028546515": "54e2c91ffb23",
+  "1586427727081216435": "18f33ebd7975",
+  "1586064533297718025": "57b6f29c883a",
+  "1586213578078900665": "569921bea2d4",
+  "1585786120132634429": "3e4f629aec1d",
+  "1587749534832989134": "de79be2fdae4",
+  "1587879327843013390": "33f9dd1d6d37",
+  "1586752228008466209": "b4b40ba248dd",
+  "1587217434707604184": "74d18df8ee21",
+  "1587905147403592026": "8d7959b77d0f",
+  "1587926047826764471": "b0b9a2cbcc14"
  },
  "grupPada": [
-  "2026-12-30T10:07:10.068Z",
-  "2026-12-30T10:07:10.069Z",
-  "2026-12-30T10:07:10.070Z",
-  "2026-12-30T10:07:10.071Z",
-  "2026-12-30T10:07:10.072Z",
-  "2026-12-30T10:07:10.073Z",
-  "2026-12-30T10:07:10.074Z",
-  "2026-12-30T10:07:10.075Z",
-  "2026-12-30T10:07:10.076Z",
-  "2026-12-30T10:07:10.077Z",
-  "2026-12-30T10:07:10.078Z",
-  "2026-12-30T10:07:10.079Z"
+  "2026-12-31T10:18:31.856Z",
+  "2026-12-31T10:18:31.857Z",
+  "2026-12-31T10:18:31.858Z",
+  "2026-12-31T10:18:31.859Z",
+  "2026-12-31T10:18:31.860Z",
+  "2026-12-31T10:18:31.861Z",
+  "2026-12-31T10:18:31.862Z",
+  "2026-12-31T10:18:31.863Z",
+  "2026-12-31T10:18:31.864Z",
+  "2026-12-31T10:18:31.865Z",
+  "2026-12-31T10:18:31.866Z",
+  "2026-12-31T10:18:31.867Z"
  ],
  "ditahan": []
 }
