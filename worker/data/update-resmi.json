@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T03:36:55.230Z",
+ "updatedAt": "2026-12-31T03:51:45.156Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -14999,6 +14999,36 @@
   ],
   "wos": [
    {
+    "id": "1588039517745586187",
+    "waktu": "2026-12-31T03:37:56.291Z",
+    "url": "https://discord.com/channels/973157270554804264/973163367118282802/1588038472998977677",
+    "jenis": "jadwal",
+    "judul": {
+     "id": "State Transfer 3 Januari",
+     "en": "State Transfer on 3 January"
+    },
+    "isi": {
+     "id": "Event State Transfer dibuka pada 3 Januari untuk State 4 sampai 4626. Kamu hanya bisa pindah ke State yang masih satu group.",
+     "en": "The State Transfer event opens on 3 January for State 4 to 4626. You can only transfer to States within the same group."
+    },
+    "rincian": {
+     "id": [
+      "Group 1: State 4-7; Group 2: State 14-99; Group 3: State 101-231; Group 4: State 240-463",
+      "Group 5: State 469-697; Group 6: State 702-976; Group 7: State 986-1308; Group 8: State 1313-1680",
+      "Group 9: State 1681-2122; Group 10: State 2123-2571; Group 11: State 2572-2876; Group 12: State 2877-3246",
+      "Group 13: State 3247-3453; Group 14: State 3454-3630; Group 15: State 3631-4007; Group 16: State 4008-4168",
+      "Group 17: State 4169-4289; Group 18: State 4290-4445; Group 19: State 4446-4519; Group 20: State 4520-4553; Group 21: State 4554-4626"
+     ],
+     "en": [
+      "Group 1: State 4-7; Group 2: State 14-99; Group 3: State 101-231; Group 4: State 240-463",
+      "Group 5: State 469-697; Group 6: State 702-976; Group 7: State 986-1308; Group 8: State 1313-1680",
+      "Group 9: State 1681-2122; Group 10: State 2123-2571; Group 11: State 2572-2876; Group 12: State 2877-3246",
+      "Group 13: State 3247-3453; Group 14: State 3454-3630; Group 15: State 3631-4007; Group 16: State 4008-4168",
+      "Group 17: State 4169-4289; Group 18: State 4290-4445; Group 19: State 4446-4519; Group 20: State 4520-4553; Group 21: State 4554-4626"
+     ]
+    }
+   },
+   {
     "id": "1587685935837872152",
     "waktu": "2026-12-30T03:37:58.130Z",
     "url": "https://discord.com/channels/973157270554804264/973163367118282802/1587676092846571600",
@@ -17420,7 +17450,9 @@
   "1588033078008348733": "243c8cbf8d77",
   "1588032990863433910": "67a8d1ef326e",
   "1588034110650323050": "1983a11f4956",
-  "1588034375742922823": "fbbe292ebc14"
+  "1588034375742922823": "fbbe292ebc14",
+  "1588039517745586187": "c6322866a992",
+  "1588039477673328692": "dfc2275e414c"
  },
  "grupPada": [
   "2026-12-30T10:07:10.068Z",
