@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T13:42:17.213Z",
+ "updatedAt": "2026-12-31T14:01:15.496Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -34,7 +34,7 @@
   "1583710403215630387": "1588153889574887484",
   "1583839939781599292": "1587972299863363726",
   "1584088213268594859": "1588060693133922429",
-  "1584114733475438642": "1588189747266715801",
+  "1584114733475438642": "1588195289108455506",
   "1584467313623699549": "1588002894907711572",
   "1584487925129805874": "1588169564544303197",
   "1584636479571886150": "1588180727432749128",
@@ -42,7 +42,7 @@
   "1585613661584494734": "1588065507716636735",
   "1585708586577952921": "1587854878074474630",
   "1586003492919709857": "1588139930901684319",
-  "1587042077743775836": "1588139932067692579",
+  "1587042077743775836": "1588191453530816563",
   "1587800388726427859": "1588133348067246121"
  },
  "pesan": [
@@ -1960,36 +1960,6 @@
     }
    ],
    "cuplikan": "USE CODE `BOMBSITE` AND `XMAS`",
-   "ai": true
-  },
-  {
-   "id": "1585752357118148618",
-   "waktu": "2026-12-24T20:13:26.492Z",
-   "game": "volleyballlegends",
-   "platform": "roblox",
-   "server": "Volleyball Legends",
-   "url": "https://discord.com/channels/1328110081136398427/1358889836098093180/1585752284560621668",
-   "channelAsal": "Volleyball Legends #sub-announcements",
-   "kode": [],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "# 👀 THE MOST REQUESTED STYLE RETURNS... TOMORROW! @everyone You asked for it. A LOT. Back for **24 hours only** from <t:1798216200:F> (<t:1798216200:R>) ## 🎁 XMAS PRESENTS START TOMORROW A free gift and a quest gift every day, from Christmas Day until **December 31st**! ## 🪽 L",
-   "ai": true
-  },
-  {
-   "id": "1585752429352325181",
-   "waktu": "2026-12-24T20:10:25.083Z",
-   "game": "grimwilds",
-   "platform": "roblox",
-   "server": "Grimwilds",
-   "url": "https://discord.com/channels/1487106852025270385/1585747756109005024/1585751523676266517",
-   "channelAsal": null,
-   "kode": [],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "With the expansion of Grimwilds, and our continuous growth within the community and game; it has come to our attention we need to expand our staff team to accommodate a growing fan base. You may apply here if you believe you'd be a good fit for our team, or otherwise would like t",
    "ai": true
   },
   {
@@ -20831,7 +20801,8 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "<@&948993298171826236> ## 📣 What's Your Wish for 2027? ✨ > As 2026 comes to a close, share your New Year's wishes with us and get **2 Leif**! > Entries close <t:1799247540:f> 👇 ## [2027 New Year Celebration! GM Sez's New Year Wishes Mailbox Opens 📮](<https://page.onstove.com/e",
-   "ai": true
+   "ai": true,
+   "dihapus": true
   },
   {
    "id": "1588184384241008814",
@@ -20932,6 +20903,58 @@
    "kandidat": [],
    "cuplikan": "# NewVisage | The Pinker, the Fiercer! \"Did I hear an Adventurer got hurt? Hang tight! The Pink Savior is on the way!\" Hello, Adventurers! Naira here! Sakura Solace, our newest Visage, is coming soon! Pink-and-white coat? Check. Omni Medkit? Check. IV drips, syringes, pills... al",
    "ai": true
+  },
+  {
+   "id": "1588191453530816563",
+   "waktu": "2026-12-31T13:45:49.692000+00:00",
+   "game": "e7",
+   "platform": "mobile",
+   "server": "Epic 7 Official Discord",
+   "url": "https://discord.com/channels/595385354908073984/595728589123747891/1588183855162982533",
+   "channelAsal": "Epic 7 Official Discord #high-command-board",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "@Announcement ## 📣 What's Your Wish for 2027? ✨ > As 2026 comes to a close, share your New Year's wishes with us and get **2 Leif**! > Entries close <t:1799247540:f> 👇 ## [2027 New Year Celebration! GM Sez's New Year Wishes Mailbox Opens 📮](<https://page.onstove.com/epicseven/"
+  },
+  {
+   "id": "1588195245139697685",
+   "waktu": "2026-12-31T13:55:40.796Z",
+   "game": "ascendia-online",
+   "platform": "roblox",
+   "server": "Ascendia Online",
+   "url": "https://discord.com/channels/1571014994550849537/1571795957987934249/1588193932800430081",
+   "channelAsal": "Ascendia Online #announcements",
+   "kode": [
+    {
+     "code": "NEWYEARS",
+     "reward": "3x droprates 1 hour + 3x marks 1 hour + 3x xpboost 1 hour",
+     "endsAt": null
+    }
+   ],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [
+    {
+     "kode": "NEWYEARS",
+     "status": "baru"
+    }
+   ],
+   "cuplikan": "@everyone HUGE REVAMP coming soon.. (Wizard 101 type pets; hatching eggs; etc. etc.) Happy New Years! Code: NEWYEARS (3x droprates 1 hour) (3x marks 1 hour) (3x xpboost 1 hour) (Minimum Level 100; lasts for 3 days)",
+   "ai": true
+  },
+  {
+   "id": "1588195289108455506",
+   "waktu": "2026-12-31T13:55:51.479Z",
+   "game": "ascendia-online",
+   "platform": "roblox",
+   "server": "Ascendia Online",
+   "url": "https://discord.com/channels/1571014994550849537/1571795957987934249/1588193977608441857",
+   "channelAsal": "Ascendia Online #announcements",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "👀"
   }
  ]
 }

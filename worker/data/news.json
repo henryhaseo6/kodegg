@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T13:42:45.442Z",
+  "updatedAt": "2026-12-31T14:01:49.781Z",
   "counts": {
     "active": 104,
     "archived": 200
@@ -390,22 +390,6 @@
       "publishedAt": "2026-12-29T04:05:08.000Z"
     },
     {
-      "game": "hsr",
-      "gameName": "Honkai: Star Rail",
-      "title": {
-        "en": "Pom-Pom Gallery: Phone Wallpapers",
-        "id": "Galeri Pom-Pom | Wallpaper Ponsel"
-      },
-      "excerpt": {
-        "en": "After such a long adventure, maybe you've felt the urge to stop and look back. In the projections of time, what wonderful moments did you once share with them...",
-        "id": "Setelah melalui petualangan yang begitu panjang, mungkin sesekali kamu juga ingin berhenti sejenak dan menoleh ke belakang. Dalam bayang-bayang waktu, momen-momen indah apa yang pe"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/28/eec263684f938e3922b5544f2fca5437_4116608337556180415.jpg",
-      "url": "https://www.hoyolab.com/article/47979386",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-29T04:00:07.000Z"
-    },
-    {
       "game": "gi",
       "gameName": "Genshin Impact",
       "title": {
@@ -418,6 +402,22 @@
       },
       "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/25/8ade88efb017b5cdf1ed4ec78af4aba7_5416471410696703039.jpg",
       "url": "https://www.hoyolab.com/article/47979385",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-29T04:00:07.000Z"
+    },
+    {
+      "game": "hsr",
+      "gameName": "Honkai: Star Rail",
+      "title": {
+        "en": "Pom-Pom Gallery: Phone Wallpapers",
+        "id": "Galeri Pom-Pom | Wallpaper Ponsel"
+      },
+      "excerpt": {
+        "en": "After such a long adventure, maybe you've felt the urge to stop and look back. In the projections of time, what wonderful moments did you once share with them...",
+        "id": "Setelah melalui petualangan yang begitu panjang, mungkin sesekali kamu juga ingin berhenti sejenak dan menoleh ke belakang. Dalam bayang-bayang waktu, momen-momen indah apa yang pe"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/28/eec263684f938e3922b5544f2fca5437_4116608337556180415.jpg",
+      "url": "https://www.hoyolab.com/article/47979386",
       "source": "HoYoLAB",
       "publishedAt": "2026-12-29T04:00:07.000Z"
     },
@@ -726,22 +726,6 @@
       "publishedAt": "2026-12-23T06:05:04.000Z"
     },
     {
-      "game": "hsr",
-      "gameName": "Honkai: Star Rail",
-      "title": {
-        "en": "\"Event With Rewards\" Honkai: Star Rail × Zenless Zone Zero Collaboration Strategy Discussion Event",
-        "id": "[Event Berhadiah] Event Diskusi Panduan Strategi Kolaborasi \"Honkai: Star Rail\" × \"Zenless Zone Zero\""
-      },
-      "excerpt": {
-        "en": "Traveler from the Film Reel The phantom of Finality returns once more, and destiny's coercion follows like a shadow. Deep within the anomaly, a traveler from another cosmos eagerly",
-        "id": "Pengembara dari Rol Film Bayangan Finality muncul kembali, ancaman takdir terus membayangi. Jauh di dalam anomali tersebut, seorang pengembara dari alam semesta lain menantikan ked"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/21/b44ef4354aa7d8e9bbd51b6b561454d2_5322580988937759890.jpg",
-      "url": "https://www.hoyolab.com/article/47913650",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-23T04:00:06.000Z"
-    },
-    {
       "game": "tot",
       "gameName": "Tears of Themis",
       "title": {
@@ -754,6 +738,22 @@
       },
       "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/22/2cb6fede78b342303da55b425e4b2e53_5870879245607031715.jpg",
       "url": "https://www.hoyolab.com/article/47913649",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-23T04:00:06.000Z"
+    },
+    {
+      "game": "hsr",
+      "gameName": "Honkai: Star Rail",
+      "title": {
+        "en": "\"Event With Rewards\" Honkai: Star Rail × Zenless Zone Zero Collaboration Strategy Discussion Event",
+        "id": "[Event Berhadiah] Event Diskusi Panduan Strategi Kolaborasi \"Honkai: Star Rail\" × \"Zenless Zone Zero\""
+      },
+      "excerpt": {
+        "en": "Traveler from the Film Reel The phantom of Finality returns once more, and destiny's coercion follows like a shadow. Deep within the anomaly, a traveler from another cosmos eagerly",
+        "id": "Pengembara dari Rol Film Bayangan Finality muncul kembali, ancaman takdir terus membayangi. Jauh di dalam anomali tersebut, seorang pengembara dari alam semesta lain menantikan ked"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/21/b44ef4354aa7d8e9bbd51b6b561454d2_5322580988937759890.jpg",
+      "url": "https://www.hoyolab.com/article/47913650",
       "source": "HoYoLAB",
       "publishedAt": "2026-12-23T04:00:06.000Z"
     },

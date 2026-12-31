@@ -521,6 +521,214 @@
      "lemah": true
     }
    ]
+  },
+  "roblox:animeadventures": {
+   "nama": "Anime Adventures",
+   "slug": "anime-adventures",
+   "pemain": 64097,
+   "jenis": "baru",
+   "sejak": "2026-12-31T14:07:37.096Z",
+   "kode": [
+    {
+     "code": "DUNGEONREWORK",
+     "reward": "Free 2000 Gems and 25 Star Remnants",
+     "baru": true,
+     "s": "c41fa32d9e",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "Free 2000 Gems and 25 Star Remnants",
+      "resmi": []
+     }
+    },
+    {
+     "code": "CHRISTMAS26",
+     "reward": "Free 2000 Gems and 25 Star Remnants",
+     "s": "485438408f",
+     "putusan": "ok"
+    },
+    {
+     "code": "MATCHMAKINGFIX1226",
+     "reward": "rewards (level 20+)",
+     "s": "ca196ba194",
+     "putusan": "ok"
+    },
+    {
+     "code": "NIGHTMAREARENA",
+     "reward": "rewards (level 20+)",
+     "s": "9eef329a25",
+     "putusan": "ok"
+    },
+    {
+     "code": "SORRY4SHUTDOWN",
+     "reward": "rewards (level 20+)",
+     "s": "ee0caadfc5",
+     "putusan": "ok"
+    },
+    {
+     "code": "SWORDSMITH",
+     "reward": "rewards (level 20+)",
+     "s": "9a51e1e302",
+     "putusan": "ok"
+    },
+    {
+     "code": "2MILLIONFAVES",
+     "reward": "Star Remnant and 2,000 Gems",
+     "s": "0805ff9c22",
+     "putusan": "ok"
+    },
+    {
+     "code": "CELESTIALCOMPASSU21",
+     "reward": "Celestial Compass (Update 21)",
+     "s": "2b203db6a0",
+     "putusan": "ok"
+    },
+    {
+     "code": "SUMMERCOMEBACK",
+     "reward": "Rewards (Requires Level 20+)",
+     "s": "8dd702bced",
+     "putusan": "ok"
+    },
+    {
+     "code": "AACOMEBACK",
+     "reward": "25 Star Remnants, 5 Star Fruit Capsules",
+     "s": "fe0394eb3d",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "code": "DUNGEONREWORK",
+     "reward": "Free 2000 Gems and 25 Star Remnants",
+     "denSejak": "2026-12-31T10:51:41.473Z",
+     "firstSeenAt": "2026-12-31T14:01:54.072Z",
+     "date": "2026-12-31T10:51:41.473Z"
+    }
+   ]
+  },
+  "roblox:ascendia-online": {
+   "nama": "Ascendia Online",
+   "slug": "ascendia-online",
+   "pemain": 9455,
+   "jenis": "baru",
+   "sejak": "2026-12-31T14:07:37.096Z",
+   "kode": [
+    {
+     "code": "NEWYEARS",
+     "reward": "3x droprates 1 hour + 3x marks 1 hour + 3x xpboost 1 hour",
+     "baru": true,
+     "resmi": true,
+     "s": "a5d115f425",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "Ascendia Online #announcements",
+        "waktu": "2026-12-31T13:55:40.796Z",
+        "url": "https://discord.com/channels/1571014994550849537/1571795957987934249/1588193932800430081",
+        "teks": "@everyone HUGE REVAMP coming soon.. (Wizard 101 type pets; hatching eggs; etc. etc.)\n\nHappy New Years!\n\nCode: NEWYEARS\n(3x droprates 1 hour)\n(3x marks 1 hour)\n(3x xpboost 1 hour)\n\n(Minimum Level 100; lasts for 3 days)"
+       }
+      ]
+     }
+    },
+    {
+     "code": "LASTXMASRESTART",
+     "reward": "10 Race Spins, 10 Lineage Spins, 5 Blessing Spins, 3x Drops for 1 Hour",
+     "resmi": true,
+     "s": "edf9177695",
+     "putusan": "ok"
+    },
+    {
+     "code": "ZEUSXMAS",
+     "reward": "5 Race Spins, 5 Lineage Spins, 3 Blessing Spins",
+     "resmi": true,
+     "s": "4ba7dd51d2",
+     "putusan": "ok"
+    },
+    {
+     "code": "ZeusFix",
+     "reward": "10 Race Spins, 10 Lineage Spins, 3 Blessing Spins, 3x Drops for 20 Minutes",
+     "resmi": true,
+     "s": "992e1e404a",
+     "putusan": "ok"
+    },
+    {
+     "code": "500CCU",
+     "reward": "10 Race, 10 Lineage & 3 Blessing Spins",
+     "resmi": true,
+     "s": "af1f7d98eb",
+     "putusan": "ok"
+    },
+    {
+     "code": "400CCU",
+     "reward": "5 Race Spins",
+     "resmi": true,
+     "s": "cabee809d7",
+     "putusan": "ok"
+    },
+    {
+     "code": "Wrath",
+     "reward": "3 Blessing Spins",
+     "resmi": true,
+     "s": "067257fd27",
+     "putusan": "ok"
+    },
+    {
+     "code": "FADE",
+     "reward": "3x Drop Rate (1 Hour)",
+     "resmi": true,
+     "s": "44c9d0b78f",
+     "putusan": "ok"
+    },
+    {
+     "code": "WhoDecidedThat",
+     "reward": "2 Blessing Spins",
+     "resmi": true,
+     "s": "bff7316782",
+     "putusan": "ok"
+    },
+    {
+     "code": "Sunshine",
+     "reward": "5 Race & 5 Lineage Spins",
+     "resmi": true,
+     "s": "e68de9e55d",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "code": "NEWYEARS",
+     "reward": "3x droprates 1 hour + 3x marks 1 hour + 3x xpboost 1 hour",
+     "sejak": "2026-12-31T13:55:40.796Z",
+     "resmi": true,
+     "date": "2026-12-31T13:55:40.796Z"
+    }
+   ]
+  },
+  "roblox:brick-it-up": {
+   "nama": "Brick It Up",
+   "slug": "brick-it-up",
+   "pemain": 6112,
+   "jenis": "susulan",
+   "sejak": "2026-12-31T14:07:37.096Z",
+   "kode": [
+    {
+     "code": "BESTBUILDERS",
+     "reward": "100 gems",
+     "resmi": true,
+     "s": "b8c71aee11",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "🧱 Welcome to Brick It Up!\n\n🏘️ A whole town needs rebuilding, and every brick counts!\nPick up bricks, carry them to construction sites, and build an entire town BRICK BY BRICK!\n\n🎁 New promo code BESTBUILDERS for 100 gems!\n\n🔨 Use different tools to make building easier!\n🏠 Construct new buildings and watch the town come to life!\n👷 Team up with friends and build together!\n🏙️ From the first brick to a fully rebuilt town — it's all up to YOU!\n🎮 Play on PC, Mobile…"
+       }
+      ]
+     }
+    }
+   ]
   }
  }
 }

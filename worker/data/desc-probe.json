@@ -121440,5 +121440,47 @@
    "pertama": 1798708388156,
    "terakhir": "2026-12-31"
   }
+ },
+ "brick-it-up": {
+  "brick": {
+   "tulis": "Brick",
+   "pertama": 1798725985620,
+   "terakhir": "2026-12-31"
+  },
+  "rebuilding": {
+   "tulis": "rebuilding",
+   "pertama": 1798725985620,
+   "terakhir": "2026-12-31"
+  },
+  "bricks": {
+   "tulis": "bricks",
+   "pertama": 1798725985620,
+   "terakhir": "2026-12-31"
+  },
+  "construction": {
+   "tulis": "construction",
+   "pertama": 1798725985620,
+   "terakhir": "2026-12-31"
+  },
+  "sites": {
+   "tulis": "sites",
+   "pertama": 1798725985620,
+   "terakhir": "2026-12-31"
+  },
+  "bestbuilders": {
+   "tulis": "BESTBUILDERS",
+   "pertama": 1798725985620,
+   "terakhir": "2026-12-31"
+  },
+  "construct": {
+   "tulis": "Construct",
+   "pertama": 1798725985620,
+   "terakhir": "2026-12-31"
+  },
+  "misplaced": {
+   "tulis": "misplaced",
+   "pertama": 1798725985620,
+   "terakhir": "2026-12-31"
+  }
  }
 }
