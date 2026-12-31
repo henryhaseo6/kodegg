@@ -1,63 +1,6 @@
 {
  "v": 1,
  "game": {
-  "roblox:snipe-for-animals": {
-   "nama": "Snipe For Animals",
-   "slug": "snipe-for-animals",
-   "pemain": 98466,
-   "jenis": "baru",
-   "sejak": "2026-12-31T16:38:56.821Z",
-   "kode": [
-    {
-     "code": "NEWYEAR",
-     "reward": "1 free Mystery Egg",
-     "endsAt": "2027-01-01T16:15:41Z",
-     "baru": true,
-     "resmi": true,
-     "s": "52f6aebaab",
-     "putusan": "ok"
-    },
-    {
-     "code": "TIMELESS",
-     "reward": "×2 Money for 5 minutes",
-     "baru": true,
-     "resmi": true,
-     "s": "ec5a007aec",
-     "putusan": "ok"
-    },
-    {
-     "code": "GOLDENWEEK",
-     "reward": "2x Money for 5 min",
-     "resmi": true,
-     "s": "c25ddc3e4d",
-     "putusan": "ok"
-    },
-    {
-     "code": "CANDYCANES",
-     "reward": "2x Training for 5 min",
-     "resmi": true,
-     "s": "eab6dee53d",
-     "putusan": "ok"
-    }
-   ],
-   "titip": [
-    {
-     "code": "NEWYEAR",
-     "reward": "1 free Mystery Egg",
-     "sejak": "2026-12-31T16:33:55.841Z",
-     "endsAt": "2027-01-01T16:15:41Z",
-     "resmi": true,
-     "date": "2026-12-31T16:33:55.841Z"
-    },
-    {
-     "code": "TIMELESS",
-     "reward": "×2 Money for 5 minutes",
-     "sejak": "2026-12-31T16:33:55.841Z",
-     "resmi": true,
-     "date": "2026-12-31T16:33:55.841Z"
-    }
-   ]
-  },
   "roblox:ragdoll-soccer": {
    "nama": "Ragdoll Soccer",
    "slug": "ragdoll-soccer",
@@ -1649,10 +1592,174 @@
     }
    ]
   },
+  "roblox:volleyballlegends": {
+   "nama": "Volleyball Legends",
+   "slug": "volleyball-legends",
+   "pemain": 195334,
+   "jenis": "baru",
+   "sejak": "2026-12-31T19:58:32.929Z",
+   "kode": [
+    {
+     "code": "DEMOCHI",
+     "reward": "1 Yen",
+     "baru": true,
+     "resmi": true,
+     "s": "f831b43927",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "Volleyball Legends #codes",
+        "waktu": "2026-12-31T19:46:51.508Z",
+        "url": "https://discord.com/channels/1328110081136398427/1330373891402764338/1588282309772050463",
+        "teks": "“DEMOCHI” is also a code for **1 Yen**"
+       }
+      ]
+     }
+    },
+    {
+     "code": "STOP_GIVING_ME_COAL_MAN",
+     "reward": "100 Normal Style Spins",
+     "endsAt": "2026-12-31T20:30:00.000Z",
+     "baru": true,
+     "resmi": true,
+     "s": "d2e2f643ae",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "Volleyball Legends #codes",
+        "waktu": "2026-12-31T18:24:11.145Z",
+        "url": "https://discord.com/channels/1328110081136398427/1330373891402764338/1588261504501944390",
+        "teks": "# NEW TEMPORARY CODES\n\nNEW_YEAR_SLOT = 1 Style Slot (Must be level 15+ **ingame**, expires on <t:1798786800:f> <- already in your timezone)\nROLL_FASTER = 5 Lucky Style Spins (Expires <t:1798746900:R>)\nSTOP_GIVING_ME_COAL_MAN = 100 Normal Style Spins (Expires <t:1798749000:R>)\nYOU_BROKE_CLANS = 5 Lucky Style Spins (Expires <t:1798749000:R>)"
+       },
+       {
+        "asal": "Volleyball Legends #codes",
+        "waktu": "2026-12-31T18:21:21.851Z",
+        "url": "https://discord.com/channels/1328110081136398427/1330373891402764338/1588260794431439041",
+        "teks": "…NE_HUNDRED_SPINS = 100 Normal Style Spins (Expires <t:1798741800:R>)\nCOAL_MAN_OR_BUST = 5 Lucky Style Spins (Expires <t:1798744630:R>)\nSOLD_OUT_AGAIN = 5 Lucky Style Spins (Expires <t:1798746180:R>)\nROLL_FASTER = 5 Lucky Style Spins (Expires <t:1798746900:R>)\nSTOP_GIVING_ME_COAL_MAN = 100 Normal Style Spins (Expires <t:1798749000:R>)"
+       }
+      ]
+     }
+    },
+    {
+     "code": "YOU_BROKE_CLANS",
+     "reward": "5 Lucky Style Spins",
+     "endsAt": "2026-12-31T20:30:00.000Z",
+     "baru": true,
+     "resmi": true,
+     "s": "47c649cb3f",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "Volleyball Legends #codes",
+        "waktu": "2026-12-31T18:24:11.145Z",
+        "url": "https://discord.com/channels/1328110081136398427/1330373891402764338/1588261504501944390",
+        "teks": "…ODES\n\nNEW_YEAR_SLOT = 1 Style Slot (Must be level 15+ **ingame**, expires on <t:1798786800:f> <- already in your timezone)\nROLL_FASTER = 5 Lucky Style Spins (Expires <t:1798746900:R>)\nSTOP_GIVING_ME_COAL_MAN = 100 Normal Style Spins (Expires <t:1798749000:R>)\nYOU_BROKE_CLANS = 5 Lucky Style Spins (Expires <t:1798749000:R>)"
+       },
+       {
+        "asal": "Volleyball Legends #sub-announcements",
+        "waktu": "2026-12-31T18:23:15.223Z",
+        "url": "https://discord.com/channels/1328110081136398427/1358889836098093180/1588261269947940945",
+        "teks": "hey guys ranked is a bit messed up right now ... we had to restart servers .. but here's get ANOTHER code to say sorry! \n\n5 FREE LUCKY STYLE SPINS: \n```YOU_BROKE_CLANS```\n\nCode expires <t:1798749000:R>"
+       }
+      ]
+     }
+    },
+    {
+     "code": "NEW_YEAR_SLOT",
+     "reward": "1 Style Slot",
+     "endsAt": "2027-01-09T16:30:00.000Z",
+     "baru": true,
+     "resmi": true,
+     "s": "84abfefc37",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg",
+       "Roblox Den"
+      ],
+      "hadiahSumber": "Likely rewards: 5 Lucky Style Spins",
+      "resmi": [
+       {
+        "asal": "Volleyball Legends #codes",
+        "waktu": "2026-12-31T18:24:11.145Z",
+        "url": "https://discord.com/channels/1328110081136398427/1330373891402764338/1588261504501944390",
+        "teks": "# NEW TEMPORARY CODES\n\nNEW_YEAR_SLOT = 1 Style Slot (Must be level 15+ **ingame**, expires on <t:1798786800:f> <- already in your timezone)\nROLL_FASTER = 5 Lucky Style Spins (Expires <t:1798746900:R>)\nSTOP_GIVING_ME_COAL_MAN = 100 Normal Style Spins (Expires <t:1798749000:R>)\nYOU_BROKE_CLANS = 5…"
+       },
+       {
+        "asal": "Volleyball Legends #codes",
+        "waktu": "2026-12-31T18:21:21.851Z",
+        "url": "https://discord.com/channels/1328110081136398427/1330373891402764338/1588260794431439041",
+        "teks": "# NEW TEMPORARY CODES\n\nNEW_YEAR_SLOT = 1 Style Slot (Must be level 15+, expires at <t:1798700400:t>)\nSPIN_INTO_2027 = 5 Lucky Style Spins (Expires <t:1798741800:R>)\nSO_MANY_STYLES = 5 Lucky Style Spins (Expires <t:1798741800:R>)\nONE_HUNDRED_SPINS = 100 Normal Style Spins (Expires <t:1798741800:R…"
+       }
+      ]
+     }
+    },
+    {
+     "code": "DAILY_RETURNS",
+     "reward": "5 Lucky Style Spins",
+     "endsAt": "2027-01-02T16:30:00Z",
+     "resmi": true,
+     "s": "b603096ee5",
+     "putusan": "ok"
+    },
+    {
+     "code": "ENCHO_IS_BACK",
+     "reward": "5 Lucky Style Spins",
+     "endsAt": "2027-01-02T16:30:00Z",
+     "resmi": true,
+     "s": "6723c874ad",
+     "putusan": "ok"
+    },
+    {
+     "code": "BYE_2026",
+     "reward": "5 Lucky Ability Spins",
+     "endsAt": "2027-01-02T16:30:00Z",
+     "resmi": true,
+     "s": "cdb98e5739",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "code": "NEW_YEAR_SLOT",
+     "reward": "1 Style Slot",
+     "date": "2026-12-31T16:30:10.610Z",
+     "denSejak": "2026-12-31T16:54:15.602Z",
+     "firstSeenAt": "2026-12-31T17:01:47.884Z",
+     "endsAt": "2027-01-09T16:30:00.000Z",
+     "resmi": true
+    },
+    {
+     "code": "STOP_GIVING_ME_COAL_MAN",
+     "reward": "100 Normal Style Spins",
+     "sejak": "2026-12-31T18:24:11.145Z",
+     "endsAt": "2026-12-31T20:30:00.000Z",
+     "resmi": true,
+     "date": "2026-12-31T18:24:11.145Z"
+    },
+    {
+     "code": "YOU_BROKE_CLANS",
+     "reward": "5 Lucky Style Spins",
+     "sejak": "2026-12-31T18:24:11.145Z",
+     "endsAt": "2026-12-31T20:30:00.000Z",
+     "resmi": true,
+     "date": "2026-12-31T18:24:11.145Z"
+    },
+    {
+     "code": "DEMOCHI",
+     "reward": "1 Yen",
+     "sejak": "2026-12-31T19:46:51.508Z",
+     "resmi": true,
+     "date": "2026-12-31T19:46:51.508Z"
+    }
+   ]
+  },
   "roblox:toilet-tower-defense": {
    "nama": "Toilet Tower Defense",
    "slug": "toilet-tower-defense",
-   "pemain": 60274,
+   "pemain": 56536,
    "jenis": "baru",
    "sejak": "2026-12-31T19:28:46.119Z",
    "kode": [
@@ -1709,7 +1816,7 @@
   "roblox:driving-empire": {
    "nama": "Driving Empire",
    "slug": "driving-empire",
-   "pemain": 31927,
+   "pemain": 31730,
    "jenis": "baru",
    "sejak": "2026-12-31T19:49:57.404Z",
    "kode": [
