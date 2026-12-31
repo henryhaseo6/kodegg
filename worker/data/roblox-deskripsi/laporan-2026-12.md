@@ -8359,3 +8359,43 @@ Kode:
 - BARU · **2027** — hadiah: LUCKY EGG — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
 Catatan AI: LUCKY dan PULL dilewati karena tercantum di 'Old codes'. 'Next code at 10k Likes' adalah target like sehingga tidak diambil.
 
+## 2026-12-31 00:14 UTC — API (claude-haiku-5-5)
+Dibaca 2 deskripsi · 7 kode · 2 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **500KMEMBERS** · Height RNG — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **7500CCU** · Height RNG — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### Height RNG · 4383 pemain · [deskripsi](https://www.roblox.com/games/81184490179594/)
+Versi 2026-12-31 00:01 UTC · berubah +9/−7 baris
+  + `♾️ THE ENDGAME UPDATE ♾️`
+  + `💎 15 NEW rarities, up to 1 in 1 QUINTILLION`
+  + `🌳 NEW upgrade tree`
+  + `🏠 NEW lobby, icons and look`
+  + `🎬 ALL cutscenes reworked + 3 NEW ones`
+  + `🎁 NEW codes: 500KMEMBERS, 7500CCU`
+  + `🎁 More codes: CHRISTMAS, 1MVISITS, 5KCCU`
+  + `🎲 125 rarities, from a 1-stud Common to ENDGAME at almost 500,000 studs`
+  + `Can you roll Creator, Unwritten or even ENDGAME? 👀`
+  − `🛠️ THE REWORK UPDATE 🛠️`
+  − `💎 10 NEW rarities, up to 1 in 250 TRILLION`
+  − `🎬 ALL cutscenes reworked + 3 NEW ones for the rarest rolls`
+  − `👑 NEW world: Golden Kingdom`
+  − `🎁 Codes: CHRISTMAS, 1MVISITS, 5KCCU`
+  − `🎲 110 rarities, from a 1-stud Common to FINALITY at almost 75,000 studs`
+  − `Can you roll Godslayer, Beyond or even FINALITY? 👀`
+Kode:
+- BARU · **500KMEMBERS** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **7500CCU** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **CHRISTMAS** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **1MVISITS** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **5KCCU** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### Spear and Hatch · 8977 pemain · [deskripsi](https://www.roblox.com/games/110001648522881/)
+Versi 2026-12-31 00:01 UTC · berubah +1/−0 baris
+  + `Cheat scripts and auto-farm tools send you to the waiting room, and get you banned the second time. Think it's a mistake? Tell us right ther`
+Kode:
+- **REALM** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **UPDATE6** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+Catatan AI: Dua kode dipisah tanda & pada baris 'NEW CODES: REALM & UPDATE6', jadi dicatat terpisah. Tidak ada hadiah yang disebut.
+

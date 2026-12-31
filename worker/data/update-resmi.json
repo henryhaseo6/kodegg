@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T23:21:42.281Z",
+ "updatedAt": "2026-12-31T00:14:50.996Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -679,6 +679,20 @@
    }
   ],
   "adventure-time-rpg": [
+   {
+    "id": "1587983862264061196",
+    "waktu": "2026-12-31T00:00:56.077Z",
+    "url": "https://www.roblox.com/events/3158943159726244472",
+    "jenis": "update",
+    "judul": {
+     "id": "Update 14 bawa konten baru Dungeon Train",
+     "en": "Update 14 brings new Dungeon Train content"
+    },
+    "isi": {
+     "id": "Capai Level 100 di Dungeon Train untuk membuka Dungeon Train Jake Skin secara gratis. Dungeon Train juga punya Weekly Leaderboard.",
+     "en": "Reach Level 100 on the Dungeon Train to unlock the Dungeon Train Jake Skin for free. Dungeon Train also has a Weekly Leaderboard."
+    }
+   },
    {
     "id": "1585809415893116197",
     "waktu": "2026-12-25T00:00:27.663Z",
@@ -2502,6 +2516,38 @@
    }
   ],
   "build-an-ai": [
+   {
+    "id": "1587983817523175062",
+    "waktu": "2026-12-31T00:00:45.410Z",
+    "url": "https://www.roblox.com/events/8575141369488736952",
+    "jenis": "event",
+    "sampai": "2027-01-04",
+    "selesai": "2027-01-04T08:00:45.410Z",
+    "judul": {
+     "id": "New Year 2027",
+     "en": "New Year 2027"
+    },
+    "isi": {
+     "id": "Kembang api bisa dibeli dengan in-game cash, dan ada 27 show tengah malam, satu untuk tiap tengah malam di seluruh dunia, tiap jam mulai 31 Desember pukul 2 AM PT.",
+     "en": "Fireworks can be bought with in-game cash, and there are 27 midnight shows, one for every midnight around the world, every hour from December 31, 2 AM PT."
+    },
+    "rincian": {
+     "id": [
+      "Fireworks: beli Roman candles, firework boxes, confetti cannons, dan shell yang menulis 2027 di langit dengan in-game cash",
+      "Hadiah gratis: kirim AI pertamamu dan main pada 31 Desember atau 1 Januari untuk dapat fireworks gratis dan 2027 plaque",
+      "Dekorasi: giant disco ball yang bisa digantung dari ceiling",
+      "New Year Crate and Pack: 2027 servers, midnight gold racks, dan two-story frame dengan 12 graphics card",
+      "Party hats: tersedia untuk semua pemain mulai 31 Desember"
+     ],
+     "en": [
+      "Fireworks: buy Roman candles, firework boxes, confetti cannons and a shell that writes 2027 in the sky with in-game cash",
+      "Free rewards: ship your first AI and play on December 31 or January 1 for free fireworks and a 2027 plaque",
+      "Decor: a giant disco ball to hang from your ceiling",
+      "New Year Crate and Pack: 2027 servers, midnight gold racks and a two-story frame with 12 graphics cards",
+      "Party hats: available to everyone from December 31"
+     ]
+    }
+   },
    {
     "id": "1587307776827326608",
     "waktu": "2026-12-29T03:13:30.574Z",
@@ -15431,25 +15477,6 @@
    ]
   },
   {
-   "id": "1586419001738411114",
-   "waktu": "2026-12-26T16:22:44.254Z",
-   "game": "pull-a-seed",
-   "platform": "roblox",
-   "server": "Pull a Seed (grup Roblox)",
-   "url": "https://www.roblox.com/communities/528251375/x#!/announcements/be0e4b90-5eb6-4963-a79d-dc9cd6d29e4b",
-   "situs": true,
-   "grup": true,
-   "cuplikan": "UPDATE 2 NOTES Pull a Seed just got its second update! 🌱 🪱 16 WEATHER EVENTS Every mutation weather now brings its own event! Battle a giant Sand Worm, ride a bee, race a fox through the aurora and more. 🍎 MUTATION FRUITS Join a weather event and win it to earn its fruit. Feed it to a growing pla",
-   "kode": [],
-   "kandidat": [],
-   "ragu": [
-    {
-     "code": "PULL",
-     "alasan": "tertulis di pengumuman grup Roblox resmi developernya, belum ada di daftar kode kita"
-    }
-   ]
-  },
-  {
    "id": "1586366775288082459",
    "waktu": "2026-12-26T12:55:12.498Z",
    "game": "restaurant-tycoon-2",
@@ -15470,7 +15497,6 @@
   }
  ],
  "dibaca": {
-  "1584722271296140692": "5eedc61e5356",
   "1584732213998657608": "fcb0917b7bc6",
   "1584737397307055150": "bbb04999648b",
   "1584740936574050340": "6c3ebbaa33e0",
@@ -15767,7 +15793,6 @@
   "1585326116045588492": "f451b15e6a96",
   "1585083434870476187": "c438dc2066be",
   "1585416948215723685": "0f110aa5ccd0",
-  "1584721028569908610": "520bb69e4099",
   "1585416898555031025": "5b066b6cb1a5",
   "1585416758465710625": "4c673b0712b7",
   "1585431812506060572": "299b0e5ae712",
@@ -17248,7 +17273,9 @@
   "1587968651729123623": "4e2d2a155517",
   "1587894968084108712": "1a6dc3c882e6",
   "1587972299863363726": "025b95da8880",
-  "1587972282066669694": "4ff953251029"
+  "1587972282066669694": "4ff953251029",
+  "1587983862264061196": "dad7c2415559",
+  "1587983817523175062": "8dea9df42268"
  },
  "grupPada": [
   "2026-12-30T10:07:10.068Z",

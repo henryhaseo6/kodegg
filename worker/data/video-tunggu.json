@@ -1,168 +1,224 @@
 {
  "v": 1,
  "game": {
-  "roblox:pull-a-seed": {
-   "nama": "Pull a Seed",
-   "slug": "pull-a-seed",
-   "pemain": 11044,
+  "roblox:volleyballlegends": {
+   "nama": "Volleyball Legends",
+   "slug": "volleyball-legends",
+   "pemain": 91408,
    "jenis": "baru",
-   "sejak": "2026-12-30T23:07:35.114Z",
+   "sejak": "2026-12-31T00:15:10.671Z",
    "kode": [
     {
-     "code": "2027",
-     "reward": "LUCKY EGG",
+     "code": "BIG_DAY_TOMORROW",
+     "reward": "200 Gems",
+     "endsAt": "2026-12-31T06:10:00.000Z",
      "baru": true,
      "resmi": true,
-     "s": "da0feb399e",
+     "s": "e546060e9c",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "resmi": [
+       {
+        "asal": "Volleyball Legends #codes",
+        "waktu": "2026-12-30T18:02:28.188Z",
+        "url": "https://discord.com/channels/1328110081136398427/1330373891402764338/1587893651638452347",
+        "teks": "…_ITS_GONE = 67 Yen (Expires <t:1861724220:R> ???)\nSHINY_ROCKS = 100 Gems (Expires <t:1798692900:R>)\nEVEN_SHINIER_ROCKS = 200 Gems (Expires <t:1798694460:R>)\nSHINY_SOCKS = Coal (Expires <t:1798694040:R>)\nTHIS_ONE_ISNT_COAL = 100 Gems (Expires <t:1798696140:R>)\nBIG_DAY_TOMORROW = 200 Gems (Expires <t:1798697400:R>)"
+       },
+       {
+        "asal": "Volleyball Legends #sub-announcements",
+        "waktu": "2026-12-30T18:00:29.734Z",
+        "url": "https://discord.com/channels/1328110081136398427/1358889836098093180/1587893154806501522",
+        "teks": "last code for today, save your energy for tomorrow\n```\nBIG_DAY_TOMORROW\n```\nEXPIRES <t:1798697400:R>\n\nThat makes 600 gems from codes today! The daily present has another 750 gems, plus 10 lucky spins if you finish the quest!"
+       }
+      ]
+     }
+    },
+    {
+     "code": "THIS_ONE_ISNT_COAL",
+     "reward": "100 Gems",
+     "endsAt": "2026-12-31T05:49:00.000Z",
+     "baru": true,
+     "resmi": true,
+     "s": "6a5ecd89bc",
+     "putusan": "ok"
+    },
+    {
+     "code": "SHINY_SOCKS",
+     "reward": "Coal",
+     "endsAt": "2026-12-31T05:14:00.000Z",
+     "baru": true,
+     "resmi": true,
+     "s": "dffc8bd6f5",
+     "putusan": "ok"
+    },
+    {
+     "code": "EVEN_SHINIER_ROCKS",
+     "reward": "200 Gems",
+     "endsAt": "2026-12-31T05:21:00.000Z",
+     "baru": true,
+     "resmi": true,
+     "s": "9ecf8e7bd2",
+     "putusan": "ok"
+    },
+    {
+     "code": "SHINY_ROCKS",
+     "reward": "100 Gems",
+     "endsAt": "2026-12-31T04:55:00.000Z",
+     "baru": true,
+     "resmi": true,
+     "s": "0a2d3d8fdd",
+     "putusan": "ok"
+    },
+    {
+     "code": "DAILY_RETURNS",
+     "reward": "5 Lucky Style Spins",
+     "endsAt": "2027-01-02T16:30:00Z",
+     "resmi": true,
+     "s": "b603096ee5",
+     "putusan": "ok"
+    },
+    {
+     "code": "ENCHO_IS_BACK",
+     "reward": "5 Lucky Style Spins",
+     "endsAt": "2027-01-02T16:30:00Z",
+     "resmi": true,
+     "s": "6723c874ad",
+     "putusan": "ok"
+    },
+    {
+     "code": "BYE_2026",
+     "reward": "5 Lucky Ability Spins",
+     "endsAt": "2027-01-02T16:30:00Z",
+     "resmi": true,
+     "s": "cdb98e5739",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "code": "THIS_ONE_ISNT_COAL",
+     "reward": "100 Gems",
+     "denSejak": "2026-12-30T15:43:26.115Z",
+     "firstSeenAt": "2026-12-31T00:01:51.016Z",
+     "endsAt": "2026-12-31T05:49:00.000Z",
+     "resmi": true,
+     "date": "2026-12-30T17:21:17.766Z"
+    },
+    {
+     "code": "BIG_DAY_TOMORROW",
+     "reward": "200 Gems",
+     "denSejak": "2026-12-30T15:43:26.115Z",
+     "firstSeenAt": "2026-12-31T00:01:51.016Z",
+     "endsAt": "2026-12-31T06:10:00.000Z",
+     "resmi": true,
+     "date": "2026-12-30T18:00:29.734Z"
+    },
+    {
+     "code": "SHINY_SOCKS",
+     "reward": "Coal",
+     "denSejak": "2026-12-30T15:43:26.115Z",
+     "firstSeenAt": "2026-12-30T20:01:56.711Z",
+     "endsAt": "2026-12-31T05:14:00.000Z",
+     "resmi": true,
+     "date": "2026-12-30T17:14:17.971Z"
+    },
+    {
+     "code": "SHINY_ROCKS",
+     "reward": "100 Gems",
+     "denSejak": "2026-12-30T15:43:26.115Z",
+     "firstSeenAt": "2026-12-30T20:01:56.711Z",
+     "endsAt": "2026-12-31T04:55:00.000Z",
+     "resmi": true,
+     "date": "2026-12-30T16:55:51.965Z"
+    },
+    {
+     "code": "EVEN_SHINIER_ROCKS",
+     "reward": "200 Gems",
+     "denSejak": "2026-12-30T15:43:26.115Z",
+     "firstSeenAt": "2026-12-30T20:01:56.711Z",
+     "endsAt": "2026-12-31T05:21:00.000Z",
+     "resmi": true,
+     "date": "2026-12-30T17:02:48.954Z"
+    }
+   ]
+  },
+  "roblox:height-rng": {
+   "nama": "Height RNG",
+   "slug": "height-rng",
+   "pemain": 4383,
+   "jenis": "baru",
+   "sejak": "2026-12-31T00:15:10.671Z",
+   "kode": [
+    {
+     "code": "500KMEMBERS",
+     "reward": null,
+     "baru": true,
+     "resmi": true,
+     "s": "b1de3ef9b6",
      "bukti": {
       "sumber": [],
       "resmi": [
        {
         "asal": "deskripsi game di Roblox",
-        "teks": "🌱 Plant a mystery seed, let it grow, then PULL it out and see what you got!\n\n🎟️ USE CODE “2027” FOR LUCKY EGG\n🔓 NEXT CODE AT 10k LIKES!\nOld codes: LUCKY, PULL\n\n🍀 The longer it grows, the luckier it gets, up to x10,000 Luck. Water it to grow 5x faster!\n⛏️ 12 soil layers to dig into, from Topsoil down to the Diamond Core, each with its own plants\n✨ 7 r…"
+        "teks": "♾️ THE ENDGAME UPDATE ♾️\n💎 15 NEW rarities, up to 1 in 1 QUINTILLION\n🌳 NEW upgrade tree\n🏠 NEW lobby, icons and look\n🎬 ALL cutscenes reworked + 3 NEW ones\n🎁 NEW codes: 500KMEMBERS, 7500CCU\n🎁 More codes: CHRISTMAS, 1MVISITS, 5KCCU\n\n📏 How tall will YOU be? Roll a random height and grow in front of everyone!\n\n🎲 125 rarities, from a 1-stud Common to ENDGAME at almost 500,000 studs\n✨ Rarer heights get bigger auras, epic cutscenes and a s…"
        }
       ]
      }
     },
     {
-     "code": "PULL",
-     "reward": "1 Lucky Pull",
-     "s": "4c66ddcbe6",
-     "bukti": {
-      "sumber": [
-       "Beebom"
-      ],
-      "hadiahSumber": "1 Lucky Pull",
-      "resmi": [
-       {
-        "asal": "deskripsi game di Roblox",
-        "teks": "🌱 Plant a mystery seed, let it grow, then PULL it out and see what you got!\n\n🎟️ USE CODE “2027” FOR LUCKY EGG\n🔓 NEXT CODE AT 10k LIKES!\nOld codes: LUCKY, PULL\n\n🍀 The longer it grows, the luckier it gets, up to x10,000 Luck. Water it to grow 5x faster!\n⛏️ 12 soil layers to dig into, from Topsoil down to…"
-       }
-      ]
-     }
-    }
-   ],
-   "titip": [
-    {
-     "code": "2027",
-     "reward": "LUCKY EGG",
-     "firstSeenAt": "2026-12-30T23:01:53.481Z",
-     "resmi": true,
-     "date": "2026-12-30T23:01:53.481Z"
-    }
-   ]
-  },
-  "roblox:poem-panic": {
-   "nama": "Poem Panic!",
-   "slug": "poem-panic",
-   "pemain": 7288,
-   "jenis": "baru",
-   "sejak": "2026-12-30T23:07:35.114Z",
-   "kode": [
-    {
-     "code": "DreamerDay",
-     "reward": "$150 and 2 hours of 2x Mastery",
+     "code": "7500CCU",
+     "reward": null,
      "baru": true,
      "resmi": true,
-     "s": "50fe1110d8",
+     "s": "30baaa7aab",
      "bukti": {
       "sumber": [],
       "resmi": [
        {
         "asal": "deskripsi game di Roblox",
-        "teks": "Use code \"DreamerDay\" for $150 and 2 hours of 2x Mastery.\nNext code at 15k Likes!\n\nWelcome to the literature club!\n\nStudents- Survive and escape the school while trying to delete the killer\n\nKiller- Delete everyone else to obtain your goal of reaching the player\n\nDDLC\nHeavily ins…"
+        "teks": "♾️ THE ENDGAME UPDATE ♾️\n💎 15 NEW rarities, up to 1 in 1 QUINTILLION\n🌳 NEW upgrade tree\n🏠 NEW lobby, icons and look\n🎬 ALL cutscenes reworked + 3 NEW ones\n🎁 NEW codes: 500KMEMBERS, 7500CCU\n🎁 More codes: CHRISTMAS, 1MVISITS, 5KCCU\n\n📏 How tall will YOU be? Roll a random height and grow in front of everyone!\n\n🎲 125 rarities, from a 1-stud Common to ENDGAME at almost 500,000 studs\n✨ Rarer heights get bigger auras, epic cutscenes and a server-wid…"
        }
       ]
      }
-    }
-   ],
-   "titip": [
+    },
     {
-     "code": "DreamerDay",
-     "reward": "$150 and 2 hours of 2x Mastery",
-     "firstSeenAt": "2026-12-30T23:01:53.481Z",
+     "code": "1MVISITS",
+     "reward": null,
      "resmi": true,
-     "date": "2026-12-30T23:01:53.481Z"
-    }
-   ]
-  },
-  "roblox:anime-final-quest": {
-   "nama": "Anime Final Quest",
-   "slug": "anime-final-quest",
-   "pemain": 2453,
-   "jenis": "baru",
-   "sejak": "2026-12-30T23:07:35.114Z",
-   "kode": [
+     "s": "01709ecf95",
+     "putusan": "ok"
+    },
     {
-     "code": "NAUGHTYORNICE",
+     "code": "5KCCU",
      "reward": null,
-     "baru": true,
-     "s": "ab7f257217",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "resmi": []
-     }
+     "resmi": true,
+     "s": "f6a5368fa7",
+     "putusan": "ok"
     },
     {
-     "code": "ROAD TO INSTINCT",
+     "code": "CHRISTMAS",
      "reward": null,
-     "s": "49a1c9cab1",
+     "resmi": true,
+     "s": "65d9527232",
      "putusan": "ok"
-    },
-    {
-     "code": "EOS",
-     "reward": "30 Runes, 30 Gear Lucky Spins,25 Weapon Lucky Spins, 40 Raid Tickets, and 200K Cash",
-     "s": "6c49991848",
-     "putusan": "ok"
-    },
-    {
-     "code": "QOLQOLUPDATE",
-     "reward": "30 Runes, 30 Gear Lucky Spin ,25 Weapon Lucky Spin, 40 Raid Tickets, 200K Cash",
-     "s": "9fe20389f3",
-     "putusan": "ok"
-    },
-    {
-     "code": "GOKU",
-     "reward": "50 Runes, 100K Cash, 50 Weapon Lucky Spins",
-     "s": "168f6139fa",
-     "putusan": "ok"
-    },
-    {
-     "code": "QOLFEATURES",
-     "reward": "20 Raid Tickets, 30 Gear Lucky Spins",
-     "s": "6b1e36fe5c",
-     "putusan": "ok"
-    },
-    {
-     "code": "SORRYFORTHEDELAY",
-     "reward": "100 Runes, 30 Shiny Crystals",
-     "s": "0590968a03",
-     "putusan": "ok"
-    },
-    {
-     "code": "REAWAKENUPDATECODE",
-     "reward": "80 Raid Tickets, 100 Runes, 100 Lucky Weapon Spins, 5M Gold, 5 Soul Manipulator Hands",
-     "s": "c2d6fd0d06",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg",
-       "Roblox Den"
-      ],
-      "hadiahSumber": "80 Raid Tickets, 100 Runes, 100 Lucky Weapon Spins, 5M Gold, 5 Soul Manipulator Hands",
-      "resmi": []
-     }
     }
    ],
    "titip": [
     {
-     "code": "NAUGHTYORNICE",
+     "code": "500KMEMBERS",
      "reward": "",
-     "denSejak": "2026-12-30T03:24:06.663Z",
-     "firstSeenAt": "2026-12-30T23:01:53.481Z",
-     "lemah": true,
-     "date": "2026-12-30T03:24:06.663Z"
+     "firstSeenAt": "2026-12-31T00:01:51.016Z",
+     "resmi": true,
+     "date": "2026-12-31T00:01:51.016Z"
+    },
+    {
+     "code": "7500CCU",
+     "reward": "",
+     "firstSeenAt": "2026-12-31T00:01:51.016Z",
+     "resmi": true,
+     "date": "2026-12-31T00:01:51.016Z"
     }
    ]
   }
