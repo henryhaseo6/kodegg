@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T09:11:37.174Z",
+ "updatedAt": "2026-12-31T09:13:54.650Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -6208,6 +6208,24 @@
     "isi": {
      "id": "Update ini memperkenalkan Christmas Event baru, berbagai aktivitas, cara menggunakan pet di kebun Natal, serta tanaman, pet, pagar, dan hadiah baru.",
      "en": "This update adds the new Christmas Event, various activities, a way to use pets in your Christmas garden, plus new plants, pets, fence and rewards."
+    }
+   }
+  ],
+  "guild-wars": [
+   {
+    "id": "1586096432669904628",
+    "waktu": "2026-12-25T19:00:57.795Z",
+    "url": "https://www.roblox.com/events/3383956548943479436",
+    "jenis": "event",
+    "sampai": "2026-12-26",
+    "selesai": "2026-12-26T00:00:57.795Z",
+    "judul": {
+     "id": "Christmas Admin Abuse kembali dengan x3 Luck dan x3 Money",
+     "en": "Christmas Admin Abuse returns with x3 Luck and x3 Money"
+    },
+    "isi": {
+     "id": "Christmas show live menghadirkan hadiah yang jatuh dari langit dan kejutan di akhir. x3 Luck dan x3 Money tetap aktif setelah show sampai 7 AM Paris time (1 AM ET).",
+     "en": "A live Christmas show brings gifts falling from the sky and a surprise at the end. x3 Luck and x3 Money stay on after the show until 7 AM Paris time (1 AM ET)."
     }
    }
   ],
@@ -17559,7 +17577,10 @@
   "1588081145197756551": "f2201b2a6993",
   "1588104601835229055": "3dfa062b55ab",
   "1588104574773038912": "ae453efb71e5",
-  "1588049860245065792": "be1c1a18ea00"
+  "1588049860245065792": "be1c1a18ea00",
+  "1586096425866812784": "3f66c704e3dc",
+  "1585733895885225838": "daf10acb7d2d",
+  "1586096432669904628": "0046abdf73c5"
  },
  "grupPada": [
   "2026-12-30T10:07:10.068Z",
