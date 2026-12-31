@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T15:12:42.932Z",
+ "updatedAt": "2026-12-31T15:21:38.372Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -5823,6 +5823,21 @@
    }
   ],
   "gov": [
+   {
+    "id": "1588212996478341246",
+    "waktu": "2026-12-31T15:10:43.103Z",
+    "url": "https://discord.com/channels/946719263866101821/946719766758973460/1588212816844955924",
+    "jenis": "event",
+    "sampai": "2027-01-22",
+    "judul": {
+     "id": "Pick Up Recruitment Dorothy: Goddess",
+     "en": "Dorothy: Goddess Pick Up Recruitment"
+    },
+    "isi": {
+     "id": "Pick Up Recruitment SSR Nikke Dorothy: Goddess sudah dibuka dan berlangsung sampai 22 Januari 2027 pukul 04:59 (UTC+9).",
+     "en": "The SSR Nikke Dorothy: Goddess Pick Up Recruitment has begun and runs until 22 January 2027, 04:59 (UTC+9)."
+    }
+   },
    {
     "id": "1588134324354551890",
     "waktu": "2026-12-31T09:30:31.191Z",
@@ -18024,7 +18039,8 @@
   "1588212602348109976": "db60208714aa",
   "1588212700142375025": "df0eff799925",
   "1588208913630561741": "d5c1a6fca79f",
-  "1588210315164832246": "3be29a4c254f"
+  "1588210315164832246": "3be29a4c254f",
+  "1588212996478341246": "dfcbb77b8aa9"
  },
  "grupPada": [
   "2026-12-31T10:18:31.856Z",
