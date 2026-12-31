@@ -1,8 +1,7 @@
 {
  "date": "2026-12-31",
- "todayCount": 47,
+ "todayCount": 48,
  "posted": {
-  "anime-astral-simulator:UPD10PATCH": true,
   "anime-astral-simulator:MINI10.5": true,
   "anime-astral-simulator:AUTOENTERGAMEMODE": true,
   "anime-astral-simulator:GAMEBOOSTS": true,
@@ -4001,9 +4000,18 @@
   "animeadventures:NIGHTMAREARENA": true,
   "animeadventures:SORRY4SHUTDOWN": true,
   "animeadventures:DUNGEONREWORK": true,
-  "promo:SPIDERCOLA": true
+  "promo:SPIDERCOLA": true,
+  "wos:bye2026": true
  },
  "log": [
+  {
+   "at": "2026-12-31T18:24:49.318Z",
+   "game": "wos",
+   "name": "Whiteout Survival",
+   "videoId": "W8SRLyHZwYc",
+   "title": "Whiteout Survival Codes (January 2027) 🎁 New Codes — Updated January 1, 2027 | KodeGG",
+   "mode": "upload"
+  },
   {
    "at": "2026-12-31T18:14:31.246Z",
    "game": "roblox-promo",
@@ -6397,14 +6405,6 @@
    "name": "AKAYUKI: Steel Blossoms Red",
    "videoId": "nelE32kepuI",
    "title": "AKAYUKI: Steel Blossoms Red Codes (December 2026) 🎁 Kode Terbaru Update 27 Desember 2026 — KodeGG",
-   "mode": "upload"
-  },
-  {
-   "at": "2026-12-27T08:48:50.848Z",
-   "game": "ultimate-tower-defense",
-   "name": "Ultimate Tower Defense",
-   "videoId": "5FYYGoGaHks",
-   "title": "Ultimate Tower Defense Codes (December 2026) 🎁 Kode Terbaru Update 27 Desember 2026 — KodeGG",
    "mode": "upload"
   }
  ],

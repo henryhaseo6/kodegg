@@ -1,56 +1,6 @@
 [
   {
     "platform": "MOBILE",
-    "id": "wos",
-    "name": "Whiteout Survival",
-    "slug": "whiteout-survival",
-    "players": 0,
-    "rank": 1000000000,
-    "newCodes": [
-      {
-        "code": "Bye2026",
-        "reward": "",
-        "date": "2026-12-31T14:24:27.143Z",
-        "firstSeenAt": "2026-12-31T13:01:42.825Z",
-        "endsAt": "2027-01-06T23:59:59.000Z"
-      }
-    ],
-    "activeCount": 2,
-    "fetchedAt": "2026-12-31T15:01:23.242Z",
-    "kodeResmi": [],
-    "allCodes": [
-      "Bye2026",
-      "gogoWOS"
-    ],
-    "displayCodes": [
-      {
-        "code": "Bye2026",
-        "reward": "",
-        "isNew": true,
-        "endsAt": "2027-01-06T23:59:59.000Z"
-      },
-      {
-        "code": "gogoWOS",
-        "reward": "10K Hero XP, 2x Gold Keys, 5x 100 Gems, 20x 5m General Speedup",
-        "isNew": false
-      }
-    ],
-    "descCodes": [
-      {
-        "code": "Bye2026",
-        "reward": "",
-        "isNew": true,
-        "endsAt": "2027-01-06T23:59:59.000Z"
-      },
-      {
-        "code": "gogoWOS",
-        "reward": "10K Hero XP, 2x Gold Keys, 5x 100 Gems, 20x 5m General Speedup",
-        "isNew": false
-      }
-    ]
-  },
-  {
-    "platform": "MOBILE",
     "id": "gi",
     "name": "Genshin Impact",
     "slug": "genshin-impact",
@@ -186,6 +136,132 @@
     ]
   },
   {
+    "platform": "MOBILE",
+    "id": "e7",
+    "name": "Epic Seven",
+    "slug": "epic-seven",
+    "players": 0,
+    "rank": 1000000000,
+    "newCodes": [
+      {
+        "code": "HAPPY2027E7",
+        "reward": "MolaGora x10 + Potion of Ascension x1 + Awakening Elixir x1",
+        "date": "2026-12-31T16:25:39.365Z",
+        "firstSeenAt": "2026-12-31T17:23:18.770Z",
+        "endsAt": "2027-03-31T14:59:59.000Z"
+      }
+    ],
+    "activeCount": 3,
+    "fetchedAt": "2026-12-31T18:01:32.100Z",
+    "kodeResmi": [],
+    "allCodes": [
+      "E7_12PSYKE10",
+      "HAPPY2027E7",
+      "K7M2X9"
+    ],
+    "displayCodes": [
+      {
+        "code": "HAPPY2027E7",
+        "reward": "MolaGora x10 + Potion of Ascension x1 + Awakening Elixir x1",
+        "isNew": true,
+        "endsAt": "2027-03-31T14:59:59.000Z"
+      },
+      {
+        "code": "E7_12PSYKE10",
+        "reward": "Leif x15, Epic Equipment Charm x5, Epic Accessory Charm x5, Epic Artifact Charm x5",
+        "isNew": false,
+        "endsAt": "2027-02-11T02:59:00Z"
+      },
+      {
+        "code": "K7M2X9",
+        "reward": "Gold ×500,000",
+        "isNew": false
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "HAPPY2027E7",
+        "reward": "MolaGora x10 + Potion of Ascension x1 + Awakening Elixir x1",
+        "isNew": true,
+        "endsAt": "2027-03-31T14:59:59.000Z"
+      },
+      {
+        "code": "E7_12PSYKE10",
+        "reward": "Leif x15, Epic Equipment Charm x5, Epic Accessory Charm x5, Epic Artifact Charm x5",
+        "isNew": false,
+        "endsAt": "2027-02-11T02:59:00Z"
+      },
+      {
+        "code": "K7M2X9",
+        "reward": "Gold ×500,000",
+        "isNew": false
+      }
+    ]
+  },
+  {
+    "platform": "MOBILE",
+    "id": "nte",
+    "name": "Neverness to Everness",
+    "slug": "neverness-to-everness",
+    "players": 0,
+    "rank": 1000000000,
+    "newCodes": [
+      {
+        "code": "MIRTH",
+        "reward": "Annulith ×50 · Fons ×20,000 · Senior Hunter Guide ×3",
+        "date": "2026-12-31T16:34:30.096Z",
+        "firstSeenAt": "2026-12-31T16:12:58.958Z",
+        "endsAt": "2027-01-30T16:00:00Z"
+      }
+    ],
+    "activeCount": 3,
+    "fetchedAt": "2026-12-31T18:01:32.100Z",
+    "kodeResmi": [],
+    "allCodes": [
+      "WINTERGIFTNTE",
+      "MIRTH",
+      "NTEGIFT"
+    ],
+    "displayCodes": [
+      {
+        "code": "MIRTH",
+        "reward": "Annulith ×50 · Fons ×20,000 · Senior Hunter Guide ×3",
+        "isNew": true,
+        "endsAt": "2027-01-30T16:00:00Z"
+      },
+      {
+        "code": "WINTERGIFTNTE",
+        "reward": "Annulith ×30 · Senior Hunter Guide ×3 · Fons ×50000",
+        "isNew": false,
+        "endsAt": "2027-01-31T15:59:00.000Z"
+      },
+      {
+        "code": "NTEGIFT",
+        "reward": "50 annulith, five rising hunter guides, and five light dye",
+        "isNew": false
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "MIRTH",
+        "reward": "Annulith ×50 · Fons ×20,000 · Senior Hunter Guide ×3",
+        "isNew": true,
+        "endsAt": "2027-01-30T16:00:00Z"
+      },
+      {
+        "code": "WINTERGIFTNTE",
+        "reward": "Annulith ×30 · Senior Hunter Guide ×3 · Fons ×50000",
+        "isNew": false,
+        "endsAt": "2027-01-31T15:59:00.000Z"
+      },
+      {
+        "code": "NTEGIFT",
+        "reward": "50 annulith, five rising hunter guides, and five light dye",
+        "isNew": false
+      }
+    ]
+  },
+  {
     "platform": "ROBLOX",
     "id": "volleyballlegends",
     "name": "Volleyball Legends",
@@ -288,6 +364,162 @@
         "reward": "5 Lucky Ability Spins",
         "isNew": false,
         "endsAt": "2027-01-02T16:30:00Z"
+      }
+    ]
+  },
+  {
+    "platform": "ROBLOX",
+    "id": "fisch",
+    "name": "Fisch",
+    "displayName": "Fisch🎄[🎆NEW YEARS]",
+    "slug": "fisch",
+    "players": 264027,
+    "redeemNote": null,
+    "alias": null,
+    "rank": 264027,
+    "newCodes": [
+      {
+        "code": "Happy2027",
+        "reward": "2027 Coins, 27x 2027 Fireworks, 27x Firecracker, 2027 Title, and 500x Peppermints",
+        "sejak": "2026-12-31T17:00:32.706Z",
+        "resmi": true,
+        "date": "2026-12-31T17:00:32.706Z",
+        "firstSeenAt": "2026-12-31T17:01:47.884Z",
+        "bulk": true
+      }
+    ],
+    "activeCount": 3,
+    "fetchedAt": "2026-12-31T18:02:01.746Z",
+    "kodeResmi": [
+      "Happy2027",
+      "MerryChristmas",
+      "MerryFischmas3"
+    ],
+    "allCodes": [
+      "MerryChristmas",
+      "MerryFischmas3",
+      "Happy2027"
+    ],
+    "displayCodes": [
+      {
+        "code": "Happy2027",
+        "reward": "2027 Coins, 27x 2027 Fireworks, 27x Firecracker, 2027 Title, and 500x Peppermints",
+        "isNew": true
+      },
+      {
+        "code": "MerryChristmas",
+        "reward": "500x Peppermints, Santa Companion skin for Him, 15x Northstar Bait, 30x Gingerbread Grub, 30x Mistletoe Cluster, 30x Candy Cane Cluster, and a Title",
+        "isNew": false
+      },
+      {
+        "code": "MerryFischmas3",
+        "reward": "250 peppermints, 15 Northstar bait, 25 gingerbread grub, 25 mistletoe clusters, 25 candy cane clusters, and a title (requires level 25+)",
+        "isNew": false
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "Happy2027",
+        "reward": "2027 Coins, 27x 2027 Fireworks, 27x Firecracker, 2027 Title, and 500x Peppermints",
+        "isNew": true
+      },
+      {
+        "code": "MerryChristmas",
+        "reward": "500x Peppermints, Santa Companion skin for Him, 15x Northstar Bait, 30x Gingerbread Grub, 30x Mistletoe Cluster, 30x Candy Cane Cluster, and a Title",
+        "isNew": false
+      },
+      {
+        "code": "MerryFischmas3",
+        "reward": "250 peppermints, 15 Northstar bait, 25 gingerbread grub, 25 mistletoe clusters, 25 candy cane clusters, and a title (requires level 25+)",
+        "isNew": false
+      }
+    ]
+  },
+  {
+    "platform": "ROBLOX",
+    "id": "snipe-for-animals",
+    "name": "Snipe For Animals",
+    "displayName": "Snipe For Animals",
+    "slug": "snipe-for-animals",
+    "players": 98466,
+    "redeemNote": null,
+    "alias": null,
+    "rank": 98466,
+    "newCodes": [
+      {
+        "code": "NEWYEAR",
+        "reward": "1 free Mystery Egg",
+        "sejak": "2026-12-31T16:33:55.841Z",
+        "endsAt": "2027-01-01T16:15:41Z",
+        "resmi": true,
+        "date": "2026-12-31T16:33:55.841Z"
+      },
+      {
+        "code": "TIMELESS",
+        "reward": "×2 Money for 5 minutes",
+        "sejak": "2026-12-31T16:33:55.841Z",
+        "resmi": true,
+        "date": "2026-12-31T16:33:55.841Z"
+      }
+    ],
+    "activeCount": 4,
+    "fetchedAt": "2026-12-31T18:02:01.746Z",
+    "kodeResmi": [
+      "NEWYEAR",
+      "TIMELESS",
+      "GOLDENWEEK",
+      "CANDYCANES"
+    ],
+    "allCodes": [
+      "GOLDENWEEK",
+      "CANDYCANES",
+      "NEWYEAR",
+      "TIMELESS"
+    ],
+    "displayCodes": [
+      {
+        "code": "NEWYEAR",
+        "reward": "1 free Mystery Egg",
+        "isNew": true,
+        "endsAt": "2027-01-01T16:15:41Z"
+      },
+      {
+        "code": "TIMELESS",
+        "reward": "×2 Money for 5 minutes",
+        "isNew": true
+      },
+      {
+        "code": "GOLDENWEEK",
+        "reward": "2x Money for 5 min",
+        "isNew": false
+      },
+      {
+        "code": "CANDYCANES",
+        "reward": "2x Training for 5 min",
+        "isNew": false
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "NEWYEAR",
+        "reward": "1 free Mystery Egg",
+        "isNew": true,
+        "endsAt": "2027-01-01T16:15:41Z"
+      },
+      {
+        "code": "TIMELESS",
+        "reward": "×2 Money for 5 minutes",
+        "isNew": true
+      },
+      {
+        "code": "GOLDENWEEK",
+        "reward": "2x Money for 5 min",
+        "isNew": false
+      },
+      {
+        "code": "CANDYCANES",
+        "reward": "2x Training for 5 min",
+        "isNew": false
       }
     ]
   },
@@ -789,6 +1021,268 @@
   },
   {
     "platform": "ROBLOX",
+    "id": "restaurant-tycoon-3",
+    "name": "Restaurant Tycoon 3",
+    "displayName": "Restaurant Tycoon 3",
+    "slug": "restaurant-tycoon-3",
+    "players": 6007,
+    "redeemNote": null,
+    "alias": null,
+    "rank": 6007,
+    "newCodes": [
+      {
+        "code": "newfood2027",
+        "reward": "10 free Diamonds",
+        "sejak": "2026-12-31T18:00:22.179Z",
+        "resmi": true,
+        "date": "2026-12-31T18:00:22.179Z"
+      }
+    ],
+    "activeCount": 10,
+    "fetchedAt": "2026-12-31T18:02:01.746Z",
+    "kodeResmi": [
+      "newfood2027",
+      "ultrawdj",
+      "strikeapose",
+      "moneymoneymoney",
+      "UltrawEats"
+    ],
+    "allCodes": [
+      "strikeapose",
+      "ultrawdj",
+      "presents2026",
+      "moneymoneymoney",
+      "UltrawEats",
+      "Seniac",
+      "WeirdBlox",
+      "SANTY22",
+      "01",
+      "newfood2027",
+      "Moneymoneymoney"
+    ],
+    "displayCodes": [
+      {
+        "code": "newfood2027",
+        "reward": "10 free Diamonds",
+        "isNew": true
+      },
+      {
+        "code": "ultrawdj",
+        "reward": "10 free Diamonds",
+        "isNew": false
+      },
+      {
+        "code": "strikeapose",
+        "reward": "free 1-hour Custom Statues trial",
+        "isNew": false
+      },
+      {
+        "code": "moneymoneymoney",
+        "reward": "auto collect gamepass free trial",
+        "isNew": false
+      },
+      {
+        "code": "UltrawEats",
+        "reward": "1 Ultraw Poster, 1 Ultraw Statue and 1 Ultraw Trophy",
+        "isNew": false
+      },
+      {
+        "code": "presents2026",
+        "reward": "250 Snowflakes",
+        "isNew": false
+      },
+      {
+        "code": "Seniac",
+        "reward": "Seniac Trophy, the Seniac Poster, and the Seniac Statue",
+        "isNew": false
+      },
+      {
+        "code": "WeirdBlox",
+        "reward": "Weirdblox Trophy, the Weirdblox Poster, and the Weirdblox Statue",
+        "isNew": false
+      },
+      {
+        "code": "SANTY22",
+        "reward": "Santy22 Trophy, the Santy22 Poster, and the Santy22 Statue",
+        "isNew": false
+      },
+      {
+        "code": "01",
+        "reward": "janisjanis01 Trophy, the janisjanis01 Poster, and the janisjanis01 Statue",
+        "isNew": false
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "newfood2027",
+        "reward": "10 free Diamonds",
+        "isNew": true
+      },
+      {
+        "code": "ultrawdj",
+        "reward": "10 free Diamonds",
+        "isNew": false
+      },
+      {
+        "code": "strikeapose",
+        "reward": "free 1-hour Custom Statues trial",
+        "isNew": false
+      },
+      {
+        "code": "moneymoneymoney",
+        "reward": "auto collect gamepass free trial",
+        "isNew": false
+      },
+      {
+        "code": "UltrawEats",
+        "reward": "1 Ultraw Poster, 1 Ultraw Statue and 1 Ultraw Trophy",
+        "isNew": false
+      },
+      {
+        "code": "presents2026",
+        "reward": "250 Snowflakes",
+        "isNew": false
+      },
+      {
+        "code": "Seniac",
+        "reward": "Seniac Trophy, the Seniac Poster, and the Seniac Statue",
+        "isNew": false
+      },
+      {
+        "code": "WeirdBlox",
+        "reward": "Weirdblox Trophy, the Weirdblox Poster, and the Weirdblox Statue",
+        "isNew": false
+      }
+    ]
+  },
+  {
+    "platform": "ROBLOX",
+    "id": "death-ball",
+    "name": "Death Ball",
+    "displayName": "[❄️] Death Ball",
+    "slug": "death-ball",
+    "players": 4508,
+    "redeemNote": null,
+    "alias": null,
+    "rank": 4508,
+    "newCodes": [
+      {
+        "code": "NYE",
+        "reward": "",
+        "denSejak": "2026-12-30T02:12:56.403Z",
+        "firstSeenAt": "2026-12-31T18:02:01.746Z",
+        "lemah": true,
+        "date": "2026-12-30T02:12:56.403Z"
+      },
+      {
+        "code": "PARTY",
+        "reward": "",
+        "denSejak": "2026-12-30T02:12:56.403Z",
+        "firstSeenAt": "2026-12-31T18:02:01.746Z",
+        "lemah": true,
+        "date": "2026-12-30T02:12:56.403Z"
+      }
+    ],
+    "activeCount": 8,
+    "fetchedAt": "2026-12-31T18:02:01.746Z",
+    "kodeResmi": [],
+    "allCodes": [
+      "MERRYXMAS",
+      "STOCKING",
+      "PRESENT",
+      "LUCIA",
+      "AAINCOMING",
+      "NYE",
+      "PARTY",
+      "MULTIUNBOX"
+    ],
+    "displayCodes": [
+      {
+        "code": "NYE",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "PARTY",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "MERRYXMAS",
+        "reward": "",
+        "isNew": false
+      },
+      {
+        "code": "STOCKING",
+        "reward": "",
+        "isNew": false
+      },
+      {
+        "code": "PRESENT",
+        "reward": "",
+        "isNew": false
+      },
+      {
+        "code": "LUCIA",
+        "reward": "",
+        "isNew": false
+      },
+      {
+        "code": "AAINCOMING",
+        "reward": "",
+        "isNew": false
+      },
+      {
+        "code": "MULTIUNBOX",
+        "reward": "",
+        "isNew": false
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "NYE",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "PARTY",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "MERRYXMAS",
+        "reward": "",
+        "isNew": false
+      },
+      {
+        "code": "STOCKING",
+        "reward": "",
+        "isNew": false
+      },
+      {
+        "code": "PRESENT",
+        "reward": "",
+        "isNew": false
+      },
+      {
+        "code": "LUCIA",
+        "reward": "",
+        "isNew": false
+      },
+      {
+        "code": "AAINCOMING",
+        "reward": "",
+        "isNew": false
+      },
+      {
+        "code": "MULTIUNBOX",
+        "reward": "",
+        "isNew": false
+      }
+    ]
+  },
+  {
+    "platform": "ROBLOX",
     "id": "jujutsu-zero",
     "name": "Jujutsu Zero",
     "displayName": "[🎄XMAS] Jujutsu: Zero",
@@ -1132,6 +1626,48 @@
         "code": "HITTHEORBS",
         "reward": "2.4k Cash",
         "isNew": false
+      }
+    ]
+  },
+  {
+    "platform": "ROBLOX",
+    "id": "phonk-slap",
+    "name": "Phonk Slap",
+    "displayName": "[🎉] Phonk Slap 🎵",
+    "slug": "phonk-slap",
+    "players": 1319,
+    "redeemNote": null,
+    "alias": null,
+    "rank": 1319,
+    "newCodes": [
+      {
+        "code": "TWELVECHIMES",
+        "reward": "10 Spins + 2 Lucky Spins",
+        "sejak": "2026-12-31T09:12:27.568Z",
+        "resmi": true,
+        "date": "2026-12-31T09:12:27.568Z"
+      }
+    ],
+    "activeCount": 1,
+    "fetchedAt": "2026-12-31T18:02:01.746Z",
+    "kodeResmi": [
+      "TWELVECHIMES"
+    ],
+    "allCodes": [
+      "TWELVECHIMES"
+    ],
+    "displayCodes": [
+      {
+        "code": "TWELVECHIMES",
+        "reward": "10 Spins + 2 Lucky Spins",
+        "isNew": true
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "TWELVECHIMES",
+        "reward": "10 Spins + 2 Lucky Spins",
+        "isNew": true
       }
     ]
   },
