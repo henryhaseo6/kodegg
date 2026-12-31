@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T02:42:06.025Z",
+ "updatedAt": "2026-12-31T02:51:38.682Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -15342,6 +15342,35 @@
   ],
   "zombie-castle-defense": [
    {
+    "id": "1588023591293947936",
+    "waktu": "2026-12-30T21:32:00.642Z",
+    "url": "https://discord.com/channels/1411520709942968394/1571231952516944024/1587946384332431501",
+    "jenis": "jadwal",
+    "sampai": "2027-01-01",
+    "judul": {
+     "id": "Update 31 Desember: New Year's Pass dan Tailor",
+     "en": "31 December update: New Year's Pass and Tailor"
+    },
+    "isi": {
+     "id": "Update rilis 31 Desember 2026 pukul 20:00 UTC dengan New Year's Pass dan Tailor. Ada juga 2X LUCK EVENT sampai 1 Januari 2027 pukul 20:00 UTC.",
+     "en": "An update goes live on 31 December 2026 at 20:00 UTC with the New Year's Pass and the Tailor. A 2X LUCK EVENT also runs until 1 January 2027 at 20:00 UTC."
+    },
+    "rincian": {
+     "id": [
+      "New Year's Pass: baru di update ini",
+      "Tailor: baru, berisi cosmetic baru",
+      "2X LUCK EVENT: 2x Global Luck untuk semua pemain, mulai tepat setelah update, sampai 1 Januari 2027 pukul 20:00 UTC",
+      "Lainnya: bug fix dan beberapa perubahan Quality of Life"
+     ],
+     "en": [
+      "New Year's Pass: new in this update",
+      "Tailor: new, with fresh cosmetics",
+      "2X LUCK EVENT: 2x Global Luck for everyone, starting right after the update, until 1 January 2027 at 20:00 UTC",
+      "Other: bug fixes and a few Quality of Life changes"
+     ]
+    }
+   },
+   {
     "id": "1585371483654760295",
     "waktu": "2026-12-23T19:00:16.481Z",
     "url": "https://www.roblox.com/events/2216808608373539594",
@@ -17353,7 +17382,11 @@
   "1588023793660600321": "286948f7439e",
   "1588023818075512903": "37205d5e3db0",
   "1588023918017519749": "a725cc37faba",
-  "1588023998632038511": "d5e6c08bf864"
+  "1588023998632038511": "d5e6c08bf864",
+  "1588024419178250411": "5ba9977146df",
+  "1588024025618055340": "4197327ca183",
+  "1588023591293947936": "36d6bde1a360",
+  "1588024133869113477": "da88084c0f95"
  },
  "grupPada": [
   "2026-12-30T10:07:10.068Z",
