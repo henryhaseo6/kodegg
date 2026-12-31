@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T03:36:55.246Z",
+ "updatedAt": "2026-12-31T04:07:17.635Z",
  "v": 1,
  "versi": 1,
  "temuan": [
@@ -32,6 +32,22 @@
      "jenis": "berubah",
      "kutipan": "Currently in beta testing.",
      "alasan": "Catatan menulis rilis akhir Oktober 2026, tapi pesan ini bilang masih beta dan rilisnya dalam sebulan ke depan."
+    }
+   ]
+  },
+  {
+   "id": "1588039517745586187",
+   "game": "wos",
+   "waktu": "2026-12-31T03:37:56.291Z",
+   "url": "https://discord.com/channels/973157270554804264/973163367118282802/1588038472998977677",
+   "poin": [
+    {
+     "no": "mendatang5",
+     "bagian": "Yang akan datang",
+     "teks": "State Transfer berikutnya, 3 sampai 9 Januari — Grup state-nya belum diumumkan. Untuk transfer bulan November dan Desember, daftar grup baru keluar tiga sampai lima hari sebelum event dibuka.",
+     "jenis": "berubah",
+     "kutipan": "The State Transfer event will be available for State 4-4626 on January 3.",
+     "alasan": "Catatan bilang grup State Transfer 3 sampai 9 Januari belum diumumkan, tapi sekarang daftar 21 grupnya sudah keluar."
     }
    ]
   }
@@ -1041,6 +1057,8 @@
   "1588034110650323050": "1983a11f4956",
   "1588033717694111868": "32e1395fbcba",
   "1588033521388363848": "551bd518869e",
-  "1588033589637816622": "bf87c8d24bf7"
+  "1588033589637816622": "bf87c8d24bf7",
+  "1588041966925389934": "0abe6047d51c",
+  "1588039517745586187": "c6322866a992"
  }
 }
