@@ -94,7 +94,12 @@ export const ROBLOX_NAME_OVERRIDE = {
 // Game yang videonya TETAP berbahasa utama Indonesia walau VIDEO_BAHASA=en (17 Des
 // 2026): game buatan/bertema Indonesia yang dicari dengan kueri Indonesia ("kode
 // redeem ontel purwodadi terbaru" = kata kunci YouTube teratas 28 hari s.d. 16 Des).
-export const ROBLOX_BAHASA_ID = new Set(["onthel-purwodadi", "car-driving-indonesia"]);
+// Lima terakhir ditambah 31 Des 2026 dari uji bahasa YouTube (terbit 18-29 Des):
+// 61-99% tayangan video dengan penonton terbanyaknya datang dari Indonesia.
+export const ROBLOX_BAHASA_ID = new Set([
+  "onthel-purwodadi", "car-driving-indonesia",
+  "drag-drive-simulator", "malam-sama-opah", "train-your-pigeons", "fish-it", "roblox-go-fishing",
+]);
 
 // Judul playlist YouTube yang DIPERTAHANKAN saat nama game diganti lewat override
 // di atas. Video masuk playlist lewat judul "<nama> — Kode Redeem" (video/upload.mjs
