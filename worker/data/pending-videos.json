@@ -97,6 +97,248 @@
     ]
   },
   {
+    "platform": "MOBILE",
+    "id": "gi",
+    "name": "Genshin Impact",
+    "slug": "genshin-impact",
+    "players": 0,
+    "rank": 1000000000,
+    "newCodes": [
+      {
+        "code": "GENSHIN2026RADIO",
+        "game": "gi",
+        "gameName": "Genshin Impact",
+        "reward": "Primogem ×30 · Hero's Wit ×3 · Mystic Enhancement Ore ×3"
+      }
+    ],
+    "activeCount": 19,
+    "fetchedAt": "2026-12-31T17:01:28.394Z",
+    "kodeResmi": [],
+    "allCodes": [
+      "HappyNewYear",
+      "Tsaritsa",
+      "AmongSnezhnaya",
+      "TsaritsasCallToArms",
+      "ULBBS93Q1I7R",
+      "IVYY41SS212I",
+      "BDDXLL2RKD9S",
+      "Anastasya",
+      "YSUQJBOHAYII",
+      "QIZSPTZEZGVG",
+      "IVYY6F3FI6ZM",
+      "IVYYO2VAPJW4",
+      "QDXMSYFHENDJ",
+      "GENSHIN2026RADIO",
+      "GS73XIABBB",
+      "GS73XOQOTQ",
+      "GS73XANLRT",
+      "GS73XANALH",
+      "GS73XDGELU"
+    ],
+    "displayCodes": [
+      {
+        "code": "GENSHIN2026RADIO",
+        "reward": "Primogem ×30 · Hero's Wit ×3 · Mystic Enhancement Ore ×3",
+        "isNew": true
+      },
+      {
+        "code": "QDXMSYFHENDJ",
+        "reward": "Primogem ×60 · Adventurer's Experience ×5",
+        "isNew": false
+      },
+      {
+        "code": "IVYYO2VAPJW4",
+        "reward": "Primogem ×60 · Adventurer's Experience ×5",
+        "isNew": false
+      },
+      {
+        "code": "Tsaritsa",
+        "reward": "Primogem ×30 · Mora ×20000 · Hero's Wit ×2",
+        "isNew": false
+      },
+      {
+        "code": "HappyNewYear",
+        "reward": "Mora ×20000 · Grace of Everwinter ×1 · Hero's Wit ×3 · Order of the Morning ×1 · Hoarfrost Soup ×1 · Iridescent Aria ×1 · \"Energy-Replenishing Meal\" ×1",
+        "isNew": false,
+        "endsAt": "2027-01-09T16:00:00.000Z"
+      },
+      {
+        "code": "IVYY41SS212I",
+        "reward": "Primogem ×60 · Adventurer's Experience ×5",
+        "isNew": false
+      },
+      {
+        "code": "QIZSPTZEZGVG",
+        "reward": "Primogem ×60 · Adventurer's Experience ×5",
+        "isNew": false
+      },
+      {
+        "code": "IVYY6F3FI6ZM",
+        "reward": "Primogem ×60 · Adventurer's Experience ×5",
+        "isNew": false
+      },
+      {
+        "code": "ULBBS93Q1I7R",
+        "reward": "Mora ×10000 · Adventurer's Experience ×10 · Fine Enhancement Ore ×5 · Jueyun Chili Chicken ×5 · Stir-Fried Fish Noodles ×5",
+        "isNew": false
+      },
+      {
+        "code": "AmongSnezhnaya",
+        "reward": "Mora ×20000 · Hero's Wit ×3 · Rimecurrant Ice Cream ×1 · Mint Jelly ×1",
+        "isNew": false
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "GENSHIN2026RADIO",
+        "reward": "Primogem ×30 · Hero's Wit ×3 · Mystic Enhancement Ore ×3",
+        "isNew": true
+      },
+      {
+        "code": "QDXMSYFHENDJ",
+        "reward": "Primogem ×60 · Adventurer's Experience ×5",
+        "isNew": false
+      },
+      {
+        "code": "IVYYO2VAPJW4",
+        "reward": "Primogem ×60 · Adventurer's Experience ×5",
+        "isNew": false
+      },
+      {
+        "code": "Tsaritsa",
+        "reward": "Primogem ×30 · Mora ×20000 · Hero's Wit ×2",
+        "isNew": false
+      },
+      {
+        "code": "HappyNewYear",
+        "reward": "Mora ×20000 · Grace of Everwinter ×1 · Hero's Wit ×3 · Order of the Morning ×1 · Hoarfrost Soup ×1 · Iridescent Aria ×1 · \"Energy-Replenishing Meal\" ×1",
+        "isNew": false,
+        "endsAt": "2027-01-09T16:00:00.000Z"
+      },
+      {
+        "code": "IVYY41SS212I",
+        "reward": "Primogem ×60 · Adventurer's Experience ×5",
+        "isNew": false
+      },
+      {
+        "code": "QIZSPTZEZGVG",
+        "reward": "Primogem ×60 · Adventurer's Experience ×5",
+        "isNew": false
+      },
+      {
+        "code": "IVYY6F3FI6ZM",
+        "reward": "Primogem ×60 · Adventurer's Experience ×5",
+        "isNew": false
+      }
+    ]
+  },
+  {
+    "platform": "ROBLOX",
+    "id": "volleyballlegends",
+    "name": "Volleyball Legends",
+    "displayName": "Volleyball Legends",
+    "slug": "volleyball-legends",
+    "players": 348720,
+    "redeemNote": {
+      "en": "You must be at least level 15 in the game before you can use codes.",
+      "id": "Kamu harus mencapai level 15 dulu di dalam game sebelum bisa memakai kode."
+    },
+    "alias": null,
+    "rank": 348720,
+    "newCodes": [
+      {
+        "code": "NEW_YEAR_SLOT",
+        "reward": "",
+        "denSejak": "2026-12-31T16:54:15.602Z",
+        "firstSeenAt": "2026-12-31T17:01:47.884Z",
+        "lemah": true,
+        "date": "2026-12-31T16:54:15.602Z"
+      },
+      {
+        "code": "SPIN_INTO_2027",
+        "reward": "",
+        "denSejak": "2026-12-31T16:54:15.602Z",
+        "firstSeenAt": "2026-12-31T17:01:47.884Z",
+        "lemah": true,
+        "date": "2026-12-31T16:54:15.602Z"
+      }
+    ],
+    "activeCount": 5,
+    "fetchedAt": "2026-12-31T17:01:47.884Z",
+    "kodeResmi": [
+      "DAILY_RETURNS",
+      "ENCHO_IS_BACK",
+      "BYE_2026"
+    ],
+    "allCodes": [
+      "DAILY_RETURNS",
+      "ENCHO_IS_BACK",
+      "BYE_2026",
+      "NEW_YEAR_SLOT",
+      "SPIN_INTO_2027"
+    ],
+    "displayCodes": [
+      {
+        "code": "NEW_YEAR_SLOT",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "SPIN_INTO_2027",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "DAILY_RETURNS",
+        "reward": "5 Lucky Style Spins",
+        "isNew": false,
+        "endsAt": "2027-01-02T16:30:00Z"
+      },
+      {
+        "code": "ENCHO_IS_BACK",
+        "reward": "5 Lucky Style Spins",
+        "isNew": false,
+        "endsAt": "2027-01-02T16:30:00Z"
+      },
+      {
+        "code": "BYE_2026",
+        "reward": "5 Lucky Ability Spins",
+        "isNew": false,
+        "endsAt": "2027-01-02T16:30:00Z"
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "NEW_YEAR_SLOT",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "SPIN_INTO_2027",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "DAILY_RETURNS",
+        "reward": "5 Lucky Style Spins",
+        "isNew": false,
+        "endsAt": "2027-01-02T16:30:00Z"
+      },
+      {
+        "code": "ENCHO_IS_BACK",
+        "reward": "5 Lucky Style Spins",
+        "isNew": false,
+        "endsAt": "2027-01-02T16:30:00Z"
+      },
+      {
+        "code": "BYE_2026",
+        "reward": "5 Lucky Ability Spins",
+        "isNew": false,
+        "endsAt": "2027-01-02T16:30:00Z"
+      }
+    ]
+  },
+  {
     "platform": "ROBLOX",
     "id": "roll-for-cars",
     "name": "Roll for Cars",
@@ -764,6 +1006,108 @@
   },
   {
     "platform": "ROBLOX",
+    "id": "land-or-die",
+    "name": "Land or Die",
+    "displayName": "Land or Die!🎄",
+    "slug": "land-or-die",
+    "players": 1637,
+    "redeemNote": null,
+    "alias": null,
+    "rank": 1637,
+    "newCodes": [
+      {
+        "code": "3MILLION",
+        "reward": "1000 Miles",
+        "denSejak": "2026-12-31T14:04:28.390Z",
+        "firstSeenAt": "2026-12-31T16:42:47.888Z",
+        "date": "2026-12-31T14:04:28.390Z"
+      },
+      {
+        "code": "BACONAIRFORCE",
+        "reward": "1000 Miles",
+        "denSejak": "2026-12-31T14:04:28.390Z",
+        "firstSeenAt": "2026-12-31T16:42:47.888Z",
+        "date": "2026-12-31T14:04:28.390Z"
+      }
+    ],
+    "activeCount": 6,
+    "fetchedAt": "2026-12-31T17:01:47.884Z",
+    "kodeResmi": [],
+    "allCodes": [
+      "3MILLION",
+      "BACONAIRFORCE",
+      "BOO",
+      "CANDY",
+      "FIRSTOFFICERFAIZ",
+      "WELCOMEABOARD"
+    ],
+    "displayCodes": [
+      {
+        "code": "3MILLION",
+        "reward": "1000 Miles",
+        "isNew": true
+      },
+      {
+        "code": "BACONAIRFORCE",
+        "reward": "1000 Miles",
+        "isNew": true
+      },
+      {
+        "code": "BOO",
+        "reward": "2,300 Miles",
+        "isNew": false
+      },
+      {
+        "code": "CANDY",
+        "reward": "50 Candy",
+        "isNew": false
+      },
+      {
+        "code": "FIRSTOFFICERFAIZ",
+        "reward": "500 Miles",
+        "isNew": false
+      },
+      {
+        "code": "WELCOMEABOARD",
+        "reward": "350 Miles",
+        "isNew": false
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "3MILLION",
+        "reward": "1000 Miles",
+        "isNew": true
+      },
+      {
+        "code": "BACONAIRFORCE",
+        "reward": "1000 Miles",
+        "isNew": true
+      },
+      {
+        "code": "BOO",
+        "reward": "2,300 Miles",
+        "isNew": false
+      },
+      {
+        "code": "CANDY",
+        "reward": "50 Candy",
+        "isNew": false
+      },
+      {
+        "code": "FIRSTOFFICERFAIZ",
+        "reward": "500 Miles",
+        "isNew": false
+      },
+      {
+        "code": "WELCOMEABOARD",
+        "reward": "350 Miles",
+        "isNew": false
+      }
+    ]
+  },
+  {
+    "platform": "ROBLOX",
     "id": "car-crushers-2",
     "name": "Car Crushers 2",
     "displayName": "[NEW YEAR🎆] Car Crushers 2 - Physics Simulation",
@@ -835,6 +1179,176 @@
         "code": "HITTHEORBS",
         "reward": "2.4k Cash",
         "isNew": false
+      }
+    ]
+  },
+  {
+    "platform": "ROBLOX",
+    "id": "prism-runway-show",
+    "name": "Prism Runway Show",
+    "displayName": "Prism Runway Show💎",
+    "slug": "prism-runway-show",
+    "players": 1276,
+    "redeemNote": null,
+    "alias": null,
+    "rank": 1276,
+    "newCodes": [
+      {
+        "code": "NEWYEARSEVE",
+        "reward": "",
+        "date": "2026-12-31T15:56:09.669Z",
+        "firstSeenAt": "2026-12-31T16:13:16.379Z"
+      }
+    ],
+    "activeCount": 11,
+    "fetchedAt": "2026-12-31T17:01:47.884Z",
+    "kodeResmi": [],
+    "allCodes": [
+      "NEWYEARSEVE",
+      "STARRYCANDY",
+      "SWEET1STCELEBRATION",
+      "PANCAKEPARTY",
+      "MRLEAF",
+      "CHIOTOKIO",
+      "RAINE",
+      "DELYRIONN",
+      "THANKYOUSTYLISTS",
+      "PARTYWITHPRS",
+      "MAKEAWISH"
+    ],
+    "displayCodes": [
+      {
+        "code": "NEWYEARSEVE",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "STARRYCANDY",
+        "reward": "",
+        "isNew": false
+      },
+      {
+        "code": "MRLEAF",
+        "reward": "100 Coins",
+        "isNew": false
+      },
+      {
+        "code": "CHIOTOKIO",
+        "reward": "100 Coins",
+        "isNew": false
+      },
+      {
+        "code": "RAINE",
+        "reward": "100 Coins",
+        "isNew": false
+      },
+      {
+        "code": "DELYRIONN",
+        "reward": "100 Coins",
+        "isNew": false
+      },
+      {
+        "code": "THANKYOUSTYLISTS",
+        "reward": "Rollcake Backpack",
+        "isNew": false
+      },
+      {
+        "code": "PARTYWITHPRS",
+        "reward": "Dessert Shoes",
+        "isNew": false
+      },
+      {
+        "code": "SWEET1STCELEBRATION",
+        "reward": "Dessert Dress Bottom",
+        "isNew": false
+      },
+      {
+        "code": "MAKEAWISH",
+        "reward": "Dessert Dress Top",
+        "isNew": false
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "NEWYEARSEVE",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "STARRYCANDY",
+        "reward": "",
+        "isNew": false
+      },
+      {
+        "code": "MRLEAF",
+        "reward": "100 Coins",
+        "isNew": false
+      },
+      {
+        "code": "CHIOTOKIO",
+        "reward": "100 Coins",
+        "isNew": false
+      },
+      {
+        "code": "RAINE",
+        "reward": "100 Coins",
+        "isNew": false
+      },
+      {
+        "code": "DELYRIONN",
+        "reward": "100 Coins",
+        "isNew": false
+      },
+      {
+        "code": "THANKYOUSTYLISTS",
+        "reward": "Rollcake Backpack",
+        "isNew": false
+      },
+      {
+        "code": "PARTYWITHPRS",
+        "reward": "Dessert Shoes",
+        "isNew": false
+      }
+    ]
+  },
+  {
+    "platform": "ROBLOX",
+    "id": "glorybound",
+    "name": "GloryBound",
+    "displayName": "[🔥S2] GloryBound",
+    "slug": "glorybound",
+    "players": 1258,
+    "redeemNote": null,
+    "alias": null,
+    "rank": 1258,
+    "newCodes": [
+      {
+        "code": "NEWYEAR2027",
+        "reward": "",
+        "denSejak": "2026-12-31T17:01:02.477Z",
+        "firstSeenAt": "2026-12-31T17:01:47.884Z",
+        "lemah": true,
+        "date": "2026-12-31T17:01:02.477Z"
+      }
+    ],
+    "activeCount": 1,
+    "fetchedAt": "2026-12-31T17:01:47.884Z",
+    "kodeResmi": [],
+    "allCodes": [
+      "NEWYEAR2027"
+    ],
+    "displayCodes": [
+      {
+        "code": "NEWYEAR2027",
+        "reward": "",
+        "isNew": true
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "NEWYEAR2027",
+        "reward": "",
+        "isNew": true
       }
     ]
   },
