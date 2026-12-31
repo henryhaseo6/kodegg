@@ -31,15 +31,15 @@ export default {
   },
   gambarMilik: "Road to Area 51",
   gambarAsal: t("dari halaman, badge, dan event resminya di Roblox, serta screenshot pemain di Discord resminya", "comes from its official Roblox page, badges and events, plus player screenshots on its official Discord"),
-  diperbarui: "2026-12-31T22:23:00Z",
+  diperbarui: "2026-12-31T22:26:00Z",
   revisi: [
-    { waktu: "2026-12-31T22:23:00Z", di: ["panduan"],
+    { waktu: "2026-12-31T22:26:00Z", di: ["panduan"],
       id: "Ditambah: Class Mastery, yang membuka perk baru lewat level class sejak New Years Eve Update. Event resmi mode North Pole sudah berakhir.",
       en: "Added: Class Mastery, which unlocks new perks through class levels since the New Years Eve Update. The official North Pole mode event has ended." },
-    { waktu: "2026-12-31T22:23:00Z", di: ["update"],
+    { waktu: "2026-12-31T22:26:00Z", di: ["update"],
       id: "Ditambah: isi New Years Eve Update, termasuk class Weatherman dan Crash Test Dummy, serta jadwal Season 1 Hardcore.",
       en: "Added: what the New Years Eve Update brings, including the Weatherman and Crash Test Dummy classes, plus the Season 1 Hardcore date." },
-    { waktu: "2026-12-31T22:23:00Z", di: ["stamps"],
+    { waktu: "2026-12-31T22:26:00Z", di: ["stamps"],
       id: "Ditambah: PARTY BUS bisa didapat dengan Snowflake Tokens sejak New Years Eve Update.",
       en: "Added: the PARTY BUS can be earned with Snowflake Tokens since the New Years Eve Update." },
     { waktu: "2026-12-28T12:04:00Z", di: ["panduan", "badges"],
@@ -298,8 +298,8 @@ export default {
       en: ["Some codes only appear in the lobby", "When the game passed 5 thousand likes on 8 December, the developer put a special code on the like sign in the lobby, not on Discord. Check that sign whenever you join."],
     },
     {
-      id: ["SNOWFLAKE SHOWER tiap hari pukul 05.00 WIB", "Selama event Natal, Snowflake Tokens turun di lobby setiap hari pada jam itu. Token juga didapat dari musuh Natal, dan dipakai untuk memutar roda hadiah terbatas."],
-      en: ["SNOWFLAKE SHOWER every day at 5 PM EST (22:00 UTC)", "During the Christmas event, Snowflake Tokens fall in the lobby at that time every day. Christmas enemies drop them too, and they spin the limited time reward wheel."],
+      id: ["SNOWFLAKE SHOWER tiap hari pukul 05.00 WIB", "Selama event Natal, Snowflake Tokens turun di lobby setiap hari pada jam itu. Token juga didapat dari musuh Natal, dan dipakai untuk memutar roda hadiah terbatas. Catatan New Years Eve Update tidak menyebut apakah ini masih berjalan."],
+      en: ["SNOWFLAKE SHOWER every day at 5 PM EST (22:00 UTC)", "During the Christmas event, Snowflake Tokens fall in the lobby at that time every day. Christmas enemies drop them too, and they spin the limited time reward wheel. The New Years Eve Update notes don't say whether this is still running."],
     },
     {
       id: ["Hanya ada satu Discord resmi", "Developer memperingatkan pada 13 Desember bahwa banyak server meniru namanya. Menurut mereka, satu-satunya undangan resmi adalah discord.gg/area51roblox."],
@@ -326,7 +326,7 @@ export default {
     en: ["Summarised from the announcements on the", "official Road to Area 51 Discord"],
   },
   update: [
-    { waktu: "2026-12-31T22:00:42Z", besar: true, kode: [],
+    { waktu: "2026-12-31T22:00:42Z", besar: true, kode: [], url: "https://www.roblox.com/events/8899582766444839580",
       id: ["New Years Eve Update", "Class Mastery, 2 class baru, weather events, dan New Year Wheel terbatas. Developer juga merayakan 200 juta kunjungan."],
       en: ["New Years Eve Update", "Class Mastery, 2 new classes, weather events and a limited time New Year Wheel. The developer also celebrates 200 million visits."],
       rincian: {

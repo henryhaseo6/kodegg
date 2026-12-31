@@ -253,8 +253,8 @@ const bosses = {
 const stamps = {
   judul: n("Cara mendapat dan memakai Stamps", "How to earn and spend Stamps"),
   ket: n(
-    "Harga dan peluang dari layar di dalam game, 14 sampai 25 Desember 2026, dan bisa berubah. Kecepatan farming adalah hitungan pemain, bukan angka resmi.",
-    "Prices and odds come from in-game screens between 14 and 25 December 2026, and may change. Farming speeds are player estimates, not official numbers.",
+    "Harga dan peluang dari layar di dalam game, 14 sampai 25 Desember 2026, dan bisa berubah. Kecepatan farming adalah hitungan pemain, bukan angka resmi. Isi New Years Eve Update dari catatan update resminya.",
+    "Prices and odds come from in-game screens between 14 and 25 December 2026, and may change. Farming speeds are player estimates, not official numbers. New Years Eve Update details come from its official notes.",
   ),
   baris: [
     { nama: n("Ending mana yang paling cepat", "Which ending is fastest"),
@@ -301,8 +301,8 @@ const stamps = {
       },
       foto: [g("general-store", "Isi General Store di lobby", "What the General Store in the lobby sells")] },
     { nama: n("Covert Crate, 100 Stamps", "Covert Crate, 100 Stamps"),
-      id: "Isinya kebanyakan hiasan truk. Peluangnya dicatat sebelum 24 Desember, dan selama event lobby menampilkan crate Natal.",
-      en: "Mostly truck cosmetics. The odds were noted before 24 December, and during the event the lobby shows Christmas crates instead.",
+      id: "Isinya kebanyakan hiasan truk. Peluangnya dicatat sebelum 24 Desember, dan selama event Natal lobby menampilkan crate Natal. New Years Eve Update menambah dua crate lagi, REDACTED dan SPECIAL ACCESS, yang isinya belum kami lihat.",
+      en: "Mostly truck cosmetics. The odds were noted before 24 December, and during the Christmas event the lobby showed Christmas crates instead. The New Years Eve Update adds two more crates, REDACTED and SPECIAL ACCESS. We have not seen what they hold.",
       butir: {
         id: ["Hiasan truk: Sport Rims 28%, Red Tires 22%, Disco Headlights 14%, Area 51 Plate 12%, Red Underglow 6%", "Stamps: +100 (10%) atau +250 (7,04%)", "Senjata: Plasma Saber 0,636% dan Golden Hand Cannon 0,32%", "Kendaraan: Snowed In Tank 0,004%"],
         en: ["Truck cosmetics: Sport Rims 28%, Red Tires 22%, Disco Headlights 14%, Area 51 Plate 12%, Red Underglow 6%", "Stamps: +100 (10%) or +250 (7.04%)", "Weapons: Plasma Saber 0.636% and Golden Hand Cannon 0.32%", "Vehicle: Snowed In Tank 0.004%"],
@@ -317,8 +317,8 @@ const stamps = {
       },
       foto: [g("top-secret", "Isi dan peluang Top Secret Crate", "Top Secret Crate contents and odds")] },
     { nama: n("Polar Vault, 600 Stamps", "Polar Vault, 600 Stamps"),
-      id: "Crate Natal ini memuat class Swordsman. Penghitung di atasnya menunjuk ke sekitar 1 Januari 2027.",
-      en: "This Christmas crate holds the Swordsman class. The timer above it points to about 1 January 2027.",
+      id: "Crate Natal ini memuat class Swordsman. Penghitung di atasnya menunjuk ke sekitar 1 Januari 2027, jadi crate ini mungkin sudah hilang.",
+      en: "This Christmas crate holds the Swordsman class. The timer above it points to about 1 January 2027, so this crate may be gone by now.",
       butir: {
         id: ["Swordsman 5,01%. Kalau kamu sudah punya, gantinya +300 Stamps.", "Stamps: +500 (22%) atau +200 (9%)", "Hiasan truk: Toy Soldier Rims 21%, Gilded Flag 18%, Gilt Swirl 14%", "Senjata: Candy Cane 8% dan Holly and Jolly 2,8%", "Kendaraan: Tankenbaum 0,12%, Northbound 0,064%, dan Jet Sleigh 0,008%", "Hadiah baris atas dijamin paling lambat pada bukaan ke-20."],
         en: ["Swordsman 5.01%. If you already own it, you get +300 Stamps instead.", "Stamps: +500 (22%) or +200 (9%)", "Truck cosmetics: Toy Soldier Rims 21%, Gilded Flag 18%, Gilt Swirl 14%", "Weapons: Candy Cane 8% and Holly and Jolly 2.8%", "Vehicles: Tankenbaum 0.12%, Northbound 0.064% and Jet Sleigh 0.008%", "A top row prize is guaranteed by the 20th open."],
@@ -335,8 +335,8 @@ const stamps = {
         en: ["Kills by the NPC crew don't count, according to two players.", "There is a cap per run. One player and one guide put it at about 2,500 tokens from kills, but another player only hit it at 6,400.", "Players suggest North Pole mode with the Santa class, or the volcano lab. In the lab, pull 2 of the 3 levers and clear the aliens that keep coming.", "The Santa class gives 1.5x tokens."],
       } },
     { nama: n("Memakai Snowflake Tokens", "Spending Snowflake Tokens"),
-      id: "Selama event Natal pilihannya dua: roda hadiah, 500 token per putaran kata satu pemain, atau menabung untuk Arctic Crawler seharga 10.000 token.",
-      en: "During the Christmas event you had two choices: the reward wheel, 500 tokens per spin according to one player, or saving up for the Arctic Crawler at 10,000 tokens.",
+      id: "Pemain mencatat dua pilihan selama event Natal: roda hadiah, 500 token per putaran kata satu pemain, atau menabung untuk Arctic Crawler seharga 10.000 token. Catatan New Years Eve Update tidak menyebut apakah keduanya masih ada.",
+      en: "Players noted two choices during the Christmas event: the reward wheel, 500 tokens per spin according to one player, or saving up for the Arctic Crawler at 10,000 tokens. The New Years Eve Update notes don't say whether both are still there.",
       butir: {
         id: ["Sejak New Years Eve Update, PARTY BUS juga didapat dengan token. Harganya belum kami lihat.", "Arctic Crawler hadiahnya pasti, sedangkan roda bisa mengecewakan. Satu pemain memutar sekitar 130 kali tanpa hasil yang ia cari.", "Satu pemain menilai kendaraannya biasa saja. Stat-nya belum kami lihat."],
         en: ["Since the New Years Eve Update, the PARTY BUS is also earned with tokens. We have not seen its price.", "The Arctic Crawler is guaranteed, while the wheel can disappoint. One player spun about 130 times without the prize they wanted.", "One player calls the vehicle average. We have not seen its stats."],
