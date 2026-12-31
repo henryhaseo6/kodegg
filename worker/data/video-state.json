@@ -1,9 +1,7 @@
 {
  "date": "2026-12-31",
- "todayCount": 50,
+ "todayCount": 51,
  "posted": {
-  "anime-astral-simulator:GAMEBOOSTS": true,
-  "anime-astral-simulator:NENHXH": true,
   "anime-astral-simulator:UPDATE13": true,
   "anime-astral-simulator:SPIRITS": true,
   "anime-astral-simulator:SANCTUARY": true,
@@ -4001,9 +3999,19 @@
   "promo:SPIDERCOLA": true,
   "wos:bye2026": true,
   "gi:genshin2026radio": true,
-  "e7:happy2027e7": true
+  "e7:happy2027e7": true,
+  "nte:mirth": true,
+  "nte:ntegift": true
  },
  "log": [
+  {
+   "at": "2026-12-31T19:19:17.065Z",
+   "game": "nte",
+   "name": "Neverness to Everness",
+   "videoId": "03MFgQjZbcg",
+   "title": "Neverness to Everness Codes (January 2027) 🎁 New Codes — Updated January 1, 2027 | KodeGG",
+   "mode": "upload"
+  },
   {
    "at": "2026-12-31T19:08:45.061Z",
    "game": "e7",
@@ -6397,14 +6405,6 @@
    "name": "Drag An Egg",
    "videoId": "iF__gq4zJZ8",
    "title": "Drag An Egg Codes (December 2026) 🎁 Kode Terbaru Update 27 Desember 2026 — KodeGG",
-   "mode": "upload"
-  },
-  {
-   "at": "2026-12-27T08:48:50.848Z",
-   "game": "the-vampire-legacies-2",
-   "name": "The Vampire Legacies 2",
-   "videoId": "eP_eMKW5Ed4",
-   "title": "The Vampire Legacies 2 Codes (December 2026) 🎁 New Codes — Updated December 27, 2026 | KodeGG",
    "mode": "upload"
   }
  ],
