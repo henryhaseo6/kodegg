@@ -10,6 +10,8 @@
 // Tiap versi baru (sekitar 6 minggu, dua paruh): entri update, baris K/BANNER/BAHAN, jadwal, dan key art dari gambar pertama patch notes-nya.
 import { build, PANDUAN } from "./wuwa-build.mjs";
 import { BAHAN, BANNER, karakter, potret } from "./wuwa-karakter.mjs";
+import { sumberTopik } from "./wuwa-sumber.mjs";
+import { topik } from "./wuwa-topik.mjs";
 import { fotoWilayah, tim, wilayah } from "./wuwa-wilayah.mjs";
 
 const t = (id, en) => ({ id, en });
@@ -18,6 +20,9 @@ const A = "https://wutheringwaves.kurogames.com/en/main/news/detail/";
 const gambar = (berkas, id, en) => ({ src: `/assets/catatan/wuwa/${berkas}.webp`, besar: `/assets/catatan/wuwa/${berkas}-1200.webp`, lebar: 768, tinggi: 432, id, en });
 const versi = (v, judul) => gambar(v, `Gambar resmi Wuthering Waves versi ${v}, ${judul}`, `Official art for Wuthering Waves version ${v}, ${judul}`);
 const banner = (berkas, nama, siapa) => gambar(berkas, `Gambar resmi banner ${nama} dengan ${siapa}`, `Official art for the ${nama} banner with ${siapa}`);
+
+/** Halaman panduan satu Resonator, untuk namanya di tabel Karakter. */
+const halamanKarakter = (nama, l) => { const a = topik.find((x) => x.kelas.nama === nama); return a ? `/${l}/game/wuthering-waves/${l === "id" ? "panduan" : "guide"}/${a.kelas.slug}/` : null; };
 
 const UPDATE = [
   {
@@ -344,11 +349,16 @@ export default {
       "What came with every Wuthering Waves version since 1.1, with new characters, returning banners and preview stream codes.",
     ),
     panduan: t(
-      "Wilayah Sierra Buffalo, jadwal dan hadiah event 4.0, aturan pity, Mechsuit, build Anna, dan kapan kode baru keluar.",
-      "Sierra Buffalo's areas, the 4.0 events and rewards, pity rules, the Mechsuit, Anna's build, and when new codes appear.",
+      "Wilayah Sierra Buffalo, jadwal dan hadiah event 4.0, aturan pity, Mechsuit, build karakter, dan kapan kode baru keluar.",
+      "Sierra Buffalo's areas, the 4.0 events and rewards, pity rules, the Mechsuit, character builds, and when new codes appear.",
     ),
   },
   diperbarui: "2026-12-24T19:19:00Z",
+  kelas: {
+    topik: true,
+    judul: t("Panduan per karakter dan topik", "Guides by character and topic"),
+    ket: t("Halaman yang lebih rinci, dengan build, rotasi, tim, dan animasi skill resminya.", "More detailed pages, with builds, rotations, teams and official skill animations."),
+  },
   gambarAtas: { src: "/assets/catatan/wuwa-atas.webp", besar: "/assets/catatan/wuwa-atas-1200.webp", lebar: 768, tinggi: 432 },
   gambarMilik: "Kuro Games",
   ringkas: t(
@@ -402,7 +412,7 @@ export default {
           "Limited characters come first, newest at the top, then standard 5★, 4★ and Rover. Limited characters are only on their own banner. Lucielle arrives on 14 January.",
         ),
         kolom: { id: ["Resonator", "Rarity", "Attribute", "Senjata", "Dari"], en: ["Resonator", "Rarity", "Attribute", "Weapon", "From"] },
-        data: { id: karakter("id"), en: karakter("en") }, ikon: { url: potret, kolom: [0] },
+        data: { id: karakter("id"), en: karakter("en") }, ikon: { url: potret, kolom: [0] }, halaman: halamanKarakter,
       },
       {
         judul: t("Build tiap Resonator", "A build for each Resonator"),
@@ -411,7 +421,7 @@ export default {
           "A summary of the WW Echoes guides on the official Discord. This is player opinion, not official data. The best weapon comes first, and the Echo setup is COST 4-3-3-1-1 unless noted. Targets assume a Level 90 character, usually with their signature weapon. Select the version to open the full guide. Guides from versions 1 and 2 predate many newer Sonata Effects, so check again before spending materials. Lucielle and other characters missing here have no guide in that series yet.",
         ),
         kolom: { id: ["Resonator", "Senjata", "Sonata dan Echo utama", "Stat utama", "Substat", "Target minimal", "Peran", "Versi panduan"], en: ["Resonator", "Weapon", "Sonata and main Echo", "Main stats", "Substats", "Minimum targets", "Role", "Guide version"] },
-        data: { id: build("id"), en: build("en") }, ikon: { url: potret, kolom: [0] }, tautan: { kolom: 7, url: (n) => PANDUAN[n] },
+        data: { id: build("id"), en: build("en") }, ikon: { url: potret, kolom: [0] }, tautan: { kolom: 7, url: (n) => PANDUAN[n] }, halaman: halamanKarakter,
       },
       {
         judul: t("Tim dan rotasi Anna", "Anna's teams and rotations"),
@@ -460,6 +470,7 @@ export default {
     },
   ],
   angka: [
+    ...topik,
     {
       judul: t("Musim dan aktivitas di Sierra Buffalo", "Seasons and activities in Sierra Buffalo"),
       ket: t("Dari dua pengumuman wilayah barunya, 16 dan 17 Desember, dan kalender event resminya.", "From the two new region notices of 16 and 17 December, and the official event calendar."),
@@ -581,25 +592,19 @@ export default {
       ],
     },
     {
-      judul: t("Bahan dan build Anna", "Anna's materials and build"),
-      ket: t("Dari empat panduan pemain di Discord resminya, 22 dan 23 Desember. Build dan hitungan DMG-nya pendapat mereka, dan bisa berubah. Rotasi timnya ada di halaman Karakter.", "From four player guides on the official Discord, 22 and 23 December. The build and DMG figures are their opinion and may change. Team rotations are on the Characters page."),
+      judul: t("Build karakter versi 4.0", "Character builds in version 4.0"),
+      ket: t("Ringkasan enam karakter yang sedang atau segera dapat banner, dan yang banyak ditanyakan. Build lengkap, rotasi, dan timnya ada di halaman masing-masing.", "A short look at six characters who are on banner now or soon, or who players ask about most. Full builds, rotations and teams are on their own pages."),
       baris: [
-        { nama: t("Bahan level", "Ascension materials"), id: "Cagebreaker's Slough ×46, Blood and Marrow ×60, Warborn Core (LF ×4, MF ×12, HF ×12, FF ×4), dan Shell Credit ×170.000.", en: "Cagebreaker's Slough ×46, Blood and Marrow ×60, Warborn Core (LF ×4, MF ×12, HF ×12, FF ×4) and Shell Credit ×170,000." },
-        { nama: t("Bahan skill", "Skill materials"), id: "Rain-, Drizzle-, Shower-, dan Storm-Etched Stone, Warborn Core, dan To Tomorrow ×26 dari bos mingguan.", en: "Rain-, Drizzle-, Shower- and Storm-Etched Stone, Warborn Core, and To Tomorrow ×26 from the weekly boss." },
-        { nama: t("Peran", "Role"), id: "Sub-DPS yang memperkuat karakter berikutnya: Outro Skill-nya memberi 15% All DMG Amplification, atau 40% di mode Tune Rupture.", en: "A sub-DPS who boosts the next character in: her Outro Skill gives 15% All DMG Amplification, or 40% in Tune Rupture mode." },
-        { nama: t("Pilih mode", "Which mode"), id: "Tune Concord untuk karakter yang mengandalkan Basic Attack, seperti Suoming dan Camellya. Tune Rupture untuk Aemeath.", en: "Tune Concord for carries who rely on Basic Attacks, such as Suoming and Camellya. Tune Rupture for Aemeath." },
-        { nama: "Sonata", id: "Thorns of Ambition ×5 dengan Polemos di mode Tune Concord. Di mode Tune Rupture pilihannya berbeda-beda: Reel of Spliced Memories, Moonlit Clouds, atau tetap Thorns of Ambition.", en: "Thorns of Ambition ×5 with Polemos in Tune Concord mode. For Tune Rupture the guides differ: Reel of Spliced Memories, Moonlit Clouds, or still Thorns of Ambition." },
-        { nama: t("Senjata lain", "Other weapons"), id: "Menurut Alex & Noela Gaming, Whisper of Sirens sekitar 11% di bawah Nightmare's Desire, dan Cosmic Ripples sekitar 12%. Pilihan 4★: Radiant Dawn, Augment, atau Variation.", en: "By Alex & Noela Gaming's figures, Whisper of Sirens is about 11% behind Nightmare's Desire and Cosmic Ripples about 12%. 4★ options are Radiant Dawn, Augment or Variation." },
-        { nama: t("Urutan skill", "Skill order"), id: "Forte Circuit dulu, sekitar 64% dari DMG-nya, lalu Resonance Liberation, sekitar 17%. Intro Skill paling akhir.", en: "Forte Circuit first, at about 64% of her DMG, then Resonance Liberation at about 17%. Intro Skill comes last." },
-        { nama: "Resonance Chain", id: "Tanpa Resonance Chain pun kemampuannya sudah lengkap.", en: "She is already fully functional without any." },
-        { nama: t("Perkiraan DMG tim", "Estimated team DMG"), id: "Per rotasi 25 sampai 30 detik: Suoming dan Mornye 2,34 juta, Aemeath dan Lupa 2,32 juta, Aemeath dan Mornye 2,17 juta. Dengan Lucielle, yang baru ada 14 Januari: 2,54 juta bersama Suoming dan 2,36 juta bersama Aemeath.", en: "Per 25 to 30 second rotation: Suoming and Mornye 2.34 million, Aemeath and Lupa 2.32 million, Aemeath and Mornye 2.17 million. With Lucielle, who arrives on 14 January: 2.54 million with Suoming and 2.36 million with Aemeath." },
+        { nama: "Anna", kelas: "anna", id: "Sub-DPS Fusion untuk Aemeath, Suoming, dan Camellya. Pilih mode Tune yang sama dengan DPS utamamu. Senjata standar Cosmic Ripples sudah cukup.", en: "A Fusion sub-DPS for Aemeath, Suoming and Camellya. Match her Tune mode to your main DPS. The standard weapon Cosmic Ripples is enough." },
+        { nama: "Mornye", kelas: "mornye", id: "Healer untuk tim Tune Rupture dan Tune Strain. Kejar Energy Regen 260%, dan pakai senjata 4★ Discord kalau tidak punya senjata khasnya.", en: "The healer for Tune Rupture and Tune Strain teams. Aim for 260% Energy Regen, and use the 4★ weapon Discord if you lack her signature." },
+        { nama: "Aemeath", kelas: "aemeath", id: "DPS utama Fusion dengan dua tubuh. Pakai mode Tune Rupture bersama Anna atau Lynae, dan Fusion Burst bersama Denia. Emerald of Genesis sudah cukup.", en: "A Fusion main DPS with two bodies. Use Tune Rupture mode with Anna or Lynae, and Fusion Burst with Denia. Emerald of Genesis is enough." },
       ],
     },
     {
       judul: t("Kembali main sesudah lama berhenti", "Coming back after a break"),
       ket: t("Ringkasan saran pemain di channel panduan pemain lama, Discord resminya. Journey with Friends dari pengumuman resminya, 24 Desember.", "A summary of player advice in the returning-player channel on the official Discord. Journey with Friends comes from the official announcement of 24 December."),
       baris: [
-        { nama: t("Hari pertama", "Day one"), id: "Klaim mail, buka event login, lalu cek event Reprise of Tides untuk pemain yang kembali.", en: "Claim your mail, open the login events, then check the Reprise of Tides event for returning players." },
+        { nama: t("Hari pertama", "Day one"), kelas: "beginner", id: "Klaim mail, buka event login, lalu cek event Reprise of Tides untuk pemain yang kembali.", en: "Claim your mail, open the login events, then check the Reprise of Tides event for returning players." },
         { nama: "Journey with Friends", id: "Sampai 8 Januari 2027. Terima undangan teman di Discord resminya sebelum login lagi ke game. Syaratnya Union Level 8 ke atas dan tidak login minimal 30 hari berturut-turut.", en: "Until 8 January 2027. Accept a friend's invitation on the official Discord before you log back in. You need Union Level 8 or above and at least 30 days in a row without logging in." },
         { nama: t("Cerita", "Story"), id: "Pioneer Experience membuka Chapter V lebih awal, dan progres Main Quest lamamu tidak terpengaruh. Mechsuit dan Astrite ×300 ada di sana.", en: "Pioneer Experience lets you start Chapter V early, and it does not affect your current Main Quest progress. The Mechsuit and Astrite ×300 are there." },
         { nama: "Skill Training", id: "Di menu Path of Growth, untuk mencoba lagi karakter yang sudah kamu lupa.", en: "In the Path of Growth menu, to relearn characters you have forgotten." },
@@ -611,13 +616,13 @@ export default {
     judul: t("Alat dan panduan pemain", "Player tools and guides"),
     ket: t("Dibagikan di Discord resminya, dan sebagian dipilih adminnya untuk channel featured-guides. Semuanya dalam bahasa Inggris.", "Shared on the official Discord, some picked by its staff for the featured-guides channel. All in English."),
     daftar: [
-      { nama: "Returning Player Guide 4.0", oleh: "Alex & Noela Gaming", waktu: "2026-12", url: D + "1584864587063492658", id: "urutan yang perlu dikerjakan pemain lama, dengan video", en: "what returning players should do first, with a video" },
+      { nama: "Returning Player Guide 4.0", oleh: "Alex & Noela Gaming", waktu: "2026-12", url: D + "1584864587063492658", id: "urutan yang perlu dikerjakan pemain lama, dengan video", en: "what returning players should do first, with a video", kelas: ["beginner"] },
       { nama: "Sierra Buffalo Guide", oleh: "RoseZayd", waktu: "2026-12", url: D + "1584938986529366127", id: "tujuh infografis: wilayah, Mechsuit, tempat mencari Echo, jadwal, dan build", en: "seven infographics on the areas, the Mechsuit, Echo farming, the schedule and builds" },
-      { nama: "Anna Guide", oleh: "Alex & Noela Gaming", waktu: "2026-12", url: D + "1584861073025015898", id: "senjata, Echo, dan perbandingan DMG tiap tim", en: "weapons, Echoes and a DMG comparison of each team" },
-      { nama: "Anna Build Infographic Guide", oleh: "WW Echoes", waktu: "2026-12", url: D + "1585188017545547866", id: "tiga tim Anna, dengan perlengkapan semua anggotanya", en: "three Anna teams, with gear for every member" },
-      { nama: "Resonator Rotation Cards 4.0", oleh: t("pemain di Discord resminya", "a player on the official Discord"), waktu: "2026-12", url: D + "1585229070545977354", id: "rotasi Anna dengan Suoming, Aemeath, dan Hiyuki, dari yang mudah sampai yang sulit", en: "Anna rotations with Suoming, Aemeath and Hiyuki, from easy to hard" },
-      { nama: "Anna Material & Farming Route", oleh: "WW Echoes", waktu: "2026-12", url: D + "1584843001321226321", id: "semua bahan Anna dan rute mengambilnya", en: "all of Anna's materials and a route to collect them" },
-      { nama: "Anna, Aemeath & Mornye Pull and Build Guide", oleh: "WW Echoes", waktu: "2026-12", url: D + "1584845018705956995", id: "analisis banner paruh pertama 4.0", en: "an analysis of the first-half 4.0 banners" },
+      { nama: "Anna Guide", oleh: "Alex & Noela Gaming", waktu: "2026-12", url: D + "1584861073025015898", id: "senjata, Echo, dan perbandingan DMG tiap tim", en: "weapons, Echoes and a DMG comparison of each team", kelas: ["anna"] },
+      { nama: "Anna Build Infographic Guide", oleh: "WW Echoes", waktu: "2026-12", url: D + "1585188017545547866", id: "tiga tim Anna, dengan perlengkapan semua anggotanya", en: "three Anna teams, with gear for every member", kelas: ["anna"] },
+      { nama: "Resonator Rotation Cards 4.0", oleh: t("pemain di Discord resminya", "a player on the official Discord"), waktu: "2026-12", url: D + "1585229070545977354", id: "rotasi Anna dengan Suoming, Aemeath, dan Hiyuki, dari yang mudah sampai yang sulit", en: "Anna rotations with Suoming, Aemeath and Hiyuki, from easy to hard", kelas: ["anna", "aemeath", "mornye"] },
+      { nama: "Anna Material & Farming Route", oleh: "WW Echoes", waktu: "2026-12", url: D + "1584843001321226321", id: "semua bahan Anna dan rute mengambilnya", en: "all of Anna's materials and a route to collect them", kelas: ["anna"] },
+      { nama: "Anna, Aemeath & Mornye Pull and Build Guide", oleh: "WW Echoes", waktu: "2026-12", url: D + "1584845018705956995", id: "analisis banner paruh pertama 4.0", en: "an analysis of the first-half 4.0 banners", kelas: ["anna", "mornye", "aemeath"] },
       { nama: "Check This Before Spending Your Astrites", oleh: "Setsuna", waktu: "2026-12", url: D + "1584857967663120504", id: "cara menentukan banner mana yang perlu akunmu", en: "how to decide which banner your account needs" },
       { nama: "WuWa Builder", oleh: "Tripeppi", waktu: "2026-10", url: "https://app.tripeppi-wuwabuilder.com/", id: "menghitung hasil Echo dan build semua karakter", en: "works out Echo and build results for every character" },
       { nama: "Echo Lab", oleh: "ONQNOIR", waktu: "2026-08", url: "https://onqnoir.github.io/echo-lab/", id: "membandingkan Echo baru dengan yang sedang kamu pakai", en: "compares a new Echo with the one you are using" },
@@ -631,6 +636,7 @@ export default {
       { nama: "Tidal Supply Chests Locations", oleh: "Noodles", waktu: "2026-10", url: D + "1555474782722457660", id: "letak peti berisi Lustrous Tide, versi 2.0 sampai 3.7", en: "chests that hold Lustrous Tides, versions 2.0 to 3.7" },
       { nama: "Tidal Supply Chests Locations 4.0", oleh: "Noodles", waktu: "2026-12", url: D + "1585340915310919680", id: "lanjutannya untuk Sierra Buffalo, masih dilengkapi", en: "the Sierra Buffalo follow-up, still being filled in" },
       { nama: "Wuthering Waves Changelogs", oleh: "Noodles", waktu: "2026-12", url: "https://github.com/noodlescritic/WutheringWavesArchive/tree/main/Changelogs", id: "arsip bug dan perbaikan yang diumumkan di dalam game", en: "an archive of known issues and fixes posted in the game" },
+      ...sumberTopik,
     ],
   },
   lain: [

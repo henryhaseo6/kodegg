@@ -1,0 +1,34 @@
+---
+// Animasi pendek tanpa suara di baris panduan (`foto[]` dengan `video`, IsiBaris.astro): MP4-nya baru diunduh saat hampir terlihat, dan berhenti saat lewat.
+// Kliknya menghentikan atau memutar lagi. Tanpa JavaScript, atau kalau pembaca memilih gerakan dikurangi, tombol bawaan browser yang tampil dan tak ada yang jalan sendiri.
+interface Props { src: string; poster: string; lebar: number; tinggi: number; ket: string }
+const { src, poster, lebar, tinggi, ket } = Astro.props;
+---
+
+<video class="vp" muted loop playsinline preload="none" controls disablepictureinpicture poster={poster} width={lebar} height={tinggi} aria-label={ket}><source src={src} type="video/mp4" /></video>
+
+<style>
+  .vp { display: block; box-sizing: border-box; width: 100%; height: auto; border: 1px solid var(--line3); background: var(--surface); cursor: pointer; }
+  .vp:focus-visible { outline: 2px solid var(--acc); outline-offset: 2px; }
+</style>
+
+<script>
+  const video = [...document.querySelectorAll<HTMLVideoElement>("video.vp")];
+  if ("IntersectionObserver" in window && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    const berhenti = new WeakSet<HTMLVideoElement>(); // dihentikan pembaca sendiri: jangan diputar lagi
+    // Mode hemat daya di iPhone menolak putar otomatis: tombol bawaannya dikembalikan.
+    const putar = (v: HTMLVideoElement) => v.play().catch((e) => { if (e.name === "NotAllowedError") v.controls = true; });
+    const lihat = new IntersectionObserver((e) => e.forEach(({ target, isIntersecting }) => {
+      const v = target as HTMLVideoElement;
+      if (!isIntersecting) v.pause();
+      else if (!berhenti.has(v)) putar(v);
+    }), { threshold: 0.35 });
+    for (const v of video) {
+      const ganti = () => { if (v.controls) return; if (v.paused) { berhenti.delete(v); putar(v); } else { berhenti.add(v); v.pause(); } };
+      v.muted = true; v.controls = false; v.tabIndex = 0;
+      v.addEventListener("click", ganti);
+      v.addEventListener("keydown", (e) => { if (e.key === " " || e.key === "Enter") { e.preventDefault(); ganti(); } });
+      lihat.observe(v);
+    }
+  }
+</script>

@@ -1,0 +1,39 @@
+// Wuthering Waves: panduan dan sumber yang dipakai di tiap halaman topik. `khusus` = tampil di halaman topiknya saja, supaya daftar di halaman Panduan tetap pendek.
+const D = "https://discord.com/channels/963760374543450182/";
+const WIKI = "https://wutheringwaves.fandom.com/wiki/";
+const d = (id, kelas, waktu, nama, oleh, ket, en) => ({ nama, oleh, waktu, url: `${D}${id}/${id}`, id: ket, en, kelas, khusus: true });
+const w = (halaman, kelas, nama, ket, en) => ({ nama, oleh: { id: "komunitas wiki", en: "the wiki community" }, url: WIKI + halaman, id: ket, en, kelas, khusus: true });
+
+export const sumberTopik = [
+  // Anna
+  d("1586616575476371486", ["anna", "aemeath"], "2026-12", "Anna All-Round Build Guide", "WW Echoes", "build, senjata, dan tim Anna di versi 4.0", "Anna's build, weapons and teams in version 4.0"),
+  d("1585734966657155112", ["anna", "aemeath"], "2026-12", "Anna Guide 4.0", "Alex & Noela Gaming", "perbandingan DMG tim", "a DMG comparison of her teams"),
+  d("1584817281458774129", ["anna"], "2026-12", "Anna Build Recommendation 4.0", "Haruyuki Noheka", "build dan rotasi", "build and rotations"),
+  d("1586248648918966272", ["anna"], "2026-12", "F2P AoE Team Guide", "RoseZayd", "tim tanpa karakter limited selain Anna", "a team with no other limited characters"),
+  d("1588129329928343644", ["anna", "aemeath"], "2026-12", "Endstate Matrix 4.0 Summary", "WiseSam", "musuh dan buff Endstate Matrix fase ini", "this phase's Endstate Matrix enemies and buffs"),
+  // Mornye
+  d("1463039790999146578", ["mornye"], "2026-01", "Mornye All-Round Build Guide", "WW Echoes", "build, senjata, dan rotasi versi 3.0", "build, weapons and rotation from version 3.0"),
+  d("1501503912320958514", ["mornye"], "2026-05", "Mornye Build Recommendation 3.3", "Haruyuki Noheka", "build dan rotasi", "build and rotation"),
+  d("1463097601778909245", ["mornye"], "2026-01", "Mornye Q&A and Full Maths", "Kanen", "hitungan senjata dan stat", "weapon and stat calculations"),
+  d("1462853091463397611", ["mornye"], "2026-01", "Mornye Rotation Timings", "FThirenLover", "lama tiap gilirannya", "how long each of her turns takes"),
+  d("1461240127614353438", ["mornye"], "2026-01", "Mornye Material & Farming Route", "WW Echoes", "bahan dan rute mengambilnya", "materials and a route to collect them"),
+  w("Mornye/Combat", ["mornye"], "Mornye/Combat", "angka skill dan Resonance Chain", "skill and Resonance Chain numbers"),
+  // Aemeath
+  d("1470673489320087654", ["aemeath"], "2026-02", "Aemeath All-Round Build Guide", "WW Echoes", "build dan kedua modenya, versi 3.1", "her build and both modes, from version 3.1"),
+  d("1471105978983514142", ["aemeath", "mornye"], "2026-07", "Aemeath Q&A and Full Maths", "Kanen", "tabel DPS tim, senjata, dan stat", "DPS tables for teams, weapons and stats"),
+  d("1507697083417886730", ["aemeath"], "2026-05", "Denia Build Infographic Guide", "WW Echoes", "tim Fusion Burst dengan Denia dan Chisa", "the Fusion Burst team with Denia and Chisa"),
+  d("1468805331688751391", ["aemeath"], "2026-02", "Aemeath Build Recommendation 3.1", "Haruyuki Noheka", "build dan cara mempercepat rotasi", "build and ways to speed up the rotation"),
+  d("1468895717572608011", ["aemeath"], "2026-02", "Aemeath Build and Teams Guide", "Camellya's Flower", "tim, termasuk yang murah", "teams, budget ones included"),
+  d("1468878284791218187", ["aemeath"], "2026-02", "Aemeath Material & Farming Route", "WW Echoes", "bahan dan rute mengambilnya", "materials and a route to collect them"),
+  w("Aemeath/Combat", ["aemeath"], "Aemeath/Combat", "angka skill dan Resonance Chain", "skill and Resonance Chain numbers"),
+  // Pemula
+  d("1587741323912286239", ["beginner"], "2026-12", "WuWa 4.0: Tips for Returning Players", "PeaceWalKer", "yang dikerjakan dulu setelah kembali", "what to do first after coming back"),
+  d("1587326393468059809", ["beginner"], "2026-12", "Pulling Strategy and Resource Management 4.0", "WiseSam", "urutan memakai Waveplate dan bahan", "how to prioritise Waveplates and materials"),
+  d("1585210382576779396", ["beginner"], "2026-12", "Check This Before Spending Your Astrites 4.0", "Setsuna", "cara membaca pity sebelum Convene", "how to read your pity before you Convene"),
+  d("1541404038887899168", ["beginner"], "2026-08", "Echo and Resource Guide for Newer Players", "Judy Alvarez", "kapan Echo dilanjutkan atau dibuang", "when to keep leveling an Echo or drop it"),
+  w("Data_Bank", ["beginner"], "Data Bank", "peluang Echo tiap level", "Echo rates at each level"),
+  w("Waveplate", ["beginner"], "Waveplate", "pemulihan dan pemakaiannya", "how they refill and what they cost"),
+  // Semua versi
+  w("Version", ["versions"], "Version", "daftar versi dan tanggalnya", "a list of versions and dates"),
+  { nama: "Wuthering Waves News", oleh: { id: "Kuro Games", en: "Kuro Games" }, url: "https://wutheringwaves.kurogames.com/en/main/news", id: "catatan update resmi tiap versi", en: "the official patch notes for each version", kelas: ["versions", "beginner"], khusus: true },
+];

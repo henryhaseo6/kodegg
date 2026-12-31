@@ -1,7 +1,9 @@
 ---
 // Isi satu baris panduan (`angka[].baris[]` di src/catatan/): teks, warna, butir, langkah bernomor, dan gambar.
+// `foto.video`: animasi MP4 tanpa suara, `src`-nya jadi gambar awalnya (VideoPendek.astro).
 // `foto.penuh`: true = selebar kolom, angka = selebar kolom tapi paling lebar sekian piksel, kosong = kecil (300).
 // Tanggal editnya di TanggalBagian.astro. Dipakai halaman Panduan (HalamanGame) dan halaman per class (HalamanKelas).
+import VideoPendek from "./VideoPendek.astro";
 interface Props { lang: "id" | "en"; b: any }
 const { lang, b } = Astro.props;
 // Butir dan langkah tampil sesuai urutan menulisnya di catatan: tips tambahan biasanya ditulis sesudah langkahnya.
@@ -17,7 +19,7 @@ const daftar = Object.keys(b).filter((k) => (k === "butir" || k === "langkah") &
   <div class="ib-gal">
     {b.foto.map((g) => (
       <figure class:list={[{ penuh: g.penuh }]} style={g.penuh === true ? undefined : `max-width:${g.penuh || Math.min(g.lebar, 300)}px`}>
-        <a href={g.src} target="_blank" rel="noopener"><img src={g.src} alt={g[lang]} width={g.lebar} height={g.tinggi} loading="lazy" decoding="async" /></a>
+        {g.video ? <VideoPendek src={g.video} poster={g.src} lebar={g.lebar} tinggi={g.tinggi} ket={g[lang]} /> : <a href={g.src} target="_blank" rel="noopener"><img src={g.src} alt={g[lang]} width={g.lebar} height={g.tinggi} loading="lazy" decoding="async" /></a>}
         <figcaption>{g[lang]}</figcaption>
       </figure>
     ))}
