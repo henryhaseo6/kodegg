@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T04:41:53.432Z",
+ "updatedAt": "2026-12-31T05:06:57.407Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -4955,7 +4955,7 @@
   ],
   "evade": [
    {
-    "id": "1588053722804518989",
+    "id": "1588057256308510856",
     "waktu": "2026-12-31T04:34:37.535Z",
     "url": "https://discord.com/channels/796246474589470761/1431782306275790960/1588052738850160700",
     "jenis": "event",
@@ -4965,21 +4965,19 @@
      "en": "2027 New Years Live Event"
     },
     "isi": {
-     "id": "Event live berlangsung sepanjang hari dengan hitung mundur Tahun Baru setiap jam, dan Gifts bisa dikumpulkan untuk currency dan item tambahan.",
-     "en": "A live event runs all day with a New Year countdown every hour, and you can collect Gifts for extra currency and items."
+     "id": "Pada 31 Desember, tiap jam server menampilkan hitung mundur Tahun Baru, dan kamu bisa mengumpulkan Gifts untuk currency dan item tambahan.",
+     "en": "On December 31st, servers show a live countdown to the New Year every hour, and you can collect Gifts for extra currency and items."
     },
     "rincian": {
      "id": [
-      "Jadwal: dari 5 AM EST 31 Desember sampai 5 AM EST 1 Januari, dengan live event setiap jam",
-      "Hadiah: bonus dan item tambahan selama event, plus badge",
-      "Daily Shop: 5 item exotic baru tersedia sampai 2 Januari",
+      "Live event: tiap jam ada hitung mundur Tahun Baru di server, dan Gifts bisa dikumpulkan selama event",
+      "Daily Shop: 5 exotic item baru tersedia sampai 2 Januari",
       "Gamepass: gamepass yang kembali berakhir pada 1 Januari"
      ],
      "en": [
-      "Schedule: from 5 AM EST December 31 until 5 AM EST January 1, with a live event every hour",
-      "Rewards: extra bonuses and items during the event, plus a badge",
-      "Daily Shop: 5 new exotic items available until January 2",
-      "Gamepasses: the returning gamepasses expire on January 1"
+      "Live event: a New Year countdown runs on servers every hour, and Gifts can be collected during the event",
+      "Daily Shop: 5 new exotic items are available until January 2nd",
+      "Gamepasses: the returning gamepasses expire on January 1st"
      ]
     }
    },
@@ -15730,7 +15728,6 @@
   }
  ],
  "dibaca": {
-  "1584792252801089577": "061a8c83013c",
   "1584804132462657628": "2e1a0caa88ce",
   "1584803664990703690": "d0c5a98c41c0",
   "1584811228054691860": "86280087ac57",
@@ -17517,7 +17514,11 @@
   "1588053237385269414": "5b6a4bc283f8",
   "1588053263217987687": "3f96174bcb1d",
   "1588053722804518989": "511b9a99d52a",
-  "1588053757697073182": "2c0aef917b75"
+  "1588053757697073182": "2c0aef917b75",
+  "1586066218023828378": "aa5d9b9a985e",
+  "1588057256308510856": "bf646fd18a10",
+  "1588057370314018939": "d2b20cc90b78",
+  "1588058275088441561": "ae32242b6655"
  },
  "grupPada": [
   "2026-12-30T10:07:10.068Z",
