@@ -203,6 +203,9 @@ export const PENGUMUMAN_MANUAL = [
   // Bot membaca hadiahnya cuma "5 min". Jamnya persis sama dengan pesan di feed, supaya entri ini yang menang.
   { game: "snipe-for-animals", platform: "roblox", waktu: "2026-12-22T00:23:37.604Z", server: "Snipe For Animals #codes", url: "https://discord.com/channels/1573670144268574863/1576250868943290388/1584728082130935869", dariTeks: true,
     teks: "FREE 2X MONEY\n`GUNDRIP` → 2x Money for 5 min!", kode: [{ code: "GUNDRIP", reward: "2x Money for 5 minutes" }] },
+  // "24H" di judulnya = masa berlaku kodenya, seperti "24 HRS CODE" (CRIMSON) dan "1HR" (100KCCU) di atas. Bot tak membacanya. Jamnya sama persis dengan pesan di feed.
+  { game: "snipe-for-animals", platform: "roblox", waktu: "2026-12-31T16:15:41.281Z", server: "Snipe For Animals #codes", url: "https://discord.com/channels/1573670144268574863/1576250868943290388/1588229166988398633", dariTeks: true, berlaku: "2027-01-01T16:15:41Z",
+    teks: "24H FREE MYSTERY EGG\n`NEWYEAR` → Mystery Egg!", kode: [{ code: "NEWYEAR", reward: "Mystery Egg" }] },
   // Build an AI — #announcements (ekspor pemilik situs 21 Des 2026). Tak satu pun menulis batas waktu. Untuk boost 2x
   // developer tak menyebut lamanya. DESERT dan SANDSTORM dibiarkan kosong supaya hadiah dari situs lain tetap tampil. GARAGE dan
   // OVERCLOCK ditulis di sini karena Roblox Den menulisnya "2 Cash" dan "2 Training"; "10 minutes"-nya dari situs pencatat (dua situs sama).
