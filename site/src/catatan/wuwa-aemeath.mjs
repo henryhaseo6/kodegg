@@ -1,6 +1,6 @@
 // Wuthering Waves: halaman topik Aemeath (/panduan/aemeath/). Skill dari situs resmi (4140, 4188) dan wiki komunitas (wutheringwaves.fandom.com, Aemeath/Combat); banner dari 6027.
 // Build, rotasi, dan tim dari panduan pemain di Discord resmi, Feb sampai Des 2026. Persentase antartim dihitung dari tabel DPS Kanen (sebelum Anna rilis).
-import { b, halaman, n, v } from "./wuwa-topik-alat.mjs";
+import { b, halaman, n, senjata, v } from "./wuwa-topik-alat.mjs";
 
 const isi = {
   judul: n("Aemeath di Wuthering Waves", "Aemeath in Wuthering Waves"),
@@ -86,6 +86,7 @@ const isi = {
       ],
     }),
     b("Tim terbaik di versi 4.0", "Best teams in version 4.0", "Pasang mode yang sama pada semua anggota tim. Anna di mode Tune Concord justru melemahkan Aemeath.", "Set every team member to the same mode. Anna in Tune Concord mode makes Aemeath weaker.", {
+      ikon: "awal",
       butir: [
         ["Aemeath, Anna, Mornye (Tune Rupture). Kartu rotasi 4.0 menaruh Anna sedikit di atas Lynae.", "Aemeath, Anna, Mornye (Tune Rupture). The 4.0 rotation cards put Anna slightly ahead of Lynae."],
         ["Aemeath, Lynae, Mornye (Tune Rupture). Lynae mengisi Off-Tune Level lebih cepat.", "Aemeath, Lynae, Mornye (Tune Rupture). Lynae fills Off-Tune Level faster."],
@@ -94,6 +95,7 @@ const isi = {
       ],
     }),
     b("Anna atau Lynae untuk Aemeath?", "Anna or Lynae for Aemeath?", "Pakai yang sudah kamu punya. Sebagian besar pemain menyebut keduanya setara, dengan Anna sedikit di atas.", "Use the one you own. Most players call them equal, with Anna slightly ahead.", {
+      pajang: ["Anna", "Lynae"],
       butir: [
         ["Sudah punya Lynae: tidak perlu menarik Anna hanya untuk Aemeath.", "You have Lynae: no need to pull Anna just for Aemeath."],
         ["Punya keduanya: beri Anna ke Aemeath, dan Lynae bebas untuk tim lain. Kalau nanti kamu butuh Anna di tim Tune Concord, tukar saja.", "You have both: give Anna to Aemeath and use Lynae elsewhere. If a Tune Concord team needs Anna later, just swap them."],
@@ -101,14 +103,18 @@ const isi = {
       ],
     }),
     b("Tim murah dan pengganti", "Budget teams and replacements", "Persentasenya kami hitung dari tabel DPS Kanen, tanpa Resonance Chain, sebelum Anna rilis. Lynae dengan Mornye dihitung 100%.", "We worked out these percentages from Kanen's DPS table, without Resonance Chain, from before Anna came out. Lynae with Mornye counts as 100%.", {
+      ikon: "awal",
       butir: [
-        ["Denia dan Lupa: 97%. Denia dan Chisa: 93%.", "Denia and Lupa: 97%. Denia and Chisa: 93%."],
+        ["Denia dan Lupa: 97%.", "Denia and Lupa: 97%."],
+        ["Denia dan Chisa: 93%.", "Denia and Chisa: 93%."],
         ["Lupa dan Mornye: 86%. Pilihan bagus kalau baru punya Mornye.", "Lupa and Mornye: 86%. A good choice if Mornye is the only partner you have."],
-        ["Lynae dan Shorekeeper: 81%. Lynae dan Verina: 76%.", "Lynae and Shorekeeper: 81%. Lynae and Verina: 76%."],
+        ["Lynae dan Shorekeeper: 81%.", "Lynae and Shorekeeper: 81%."],
+        ["Lynae dan Verina: 76%.", "Lynae and Verina: 76%."],
         ["Sanhua dan Verina: 46%. Cukup untuk story, terasa berat di Tower of Adversity.", "Sanhua and Verina: 46%. Fine for the story, hard work in Tower of Adversity."],
       ],
     }),
     b("Senjata", "Weapons", "Emerald of Genesis dari banner standar sudah cukup. Crit. Rate-nya sama dengan senjata khasnya, jadi Echo tidak perlu disusun ulang kalau nanti kamu ganti.", "Emerald of Genesis from the standard banner is enough. It has the same Crit. Rate as her signature weapon, so you can switch later without rebuilding your Echoes.", {
+      ikon: "awal", foto: [senjata("Everbright Polestar", "Everbright Polestar, senjata khas Aemeath. Gambar dari pengumuman banner resminya.", "Everbright Polestar, Aemeath's signature weapon. Artwork from its official banner notice.")],
       butir: [
         ["Everbright Polestar (5★): senjata khasnya. Resonance Liberation-nya mengabaikan 32% DEF. Panduan pemain memberi selisih 12% sampai 22% dari Emerald of Genesis.", "Everbright Polestar (5★): her signature. Her Resonance Liberation ignores 32% DEF. Player guides put it 12% to 22% ahead of Emerald of Genesis."],
         ["Emerald of Genesis (5★ standar): Crit. Rate 24,3%, plus ATK dan Energy Regen.", "Emerald of Genesis (standard 5★): 24.3% Crit. Rate, plus ATK and Energy Regen."],
@@ -117,6 +123,7 @@ const isi = {
       ],
     }),
     b("Echo dan Sonata", "Echoes and Sonata", "Trailblazing Star ×5 dengan Sigillum, susunan 4-3-3-1-1. Set ini dipakai di kedua mode.", "Trailblazing Star ×5 with Sigillum, 4-3-3-1-1. She wears it in both modes.", {
+      pajang: ["Trailblazing Star", "Sigillum"], ikon: "teks",
       butir: [
         ["Set ini memberi Crit. Rate 20% dan Fusion DMG 20% selama 8 detik setelah memberi Fusion Burst atau Tune Rupture - Shifting. Basic Attack-nya membuat bonus ini terus menyala.", "The set gives 20% Crit. Rate and 20% Fusion DMG for 8 seconds after inflicting Fusion Burst or Tune Rupture - Shifting. Her Basic Attacks keep it active."],
         ["Sigillum dijatuhkan bos mingguan di Gate of the Lost Star, Roya Frostlands. Belum terbuka? Lanjutkan Main Quest.", "Sigillum drops from the weekly boss at Gate of the Lost Star in the Roya Frostlands. Not open yet? Continue the Main Quest."],
@@ -150,6 +157,7 @@ const isi = {
       ],
     }),
     b("Aemeath dulu, temannya, atau senjatanya?", "Aemeath, her partner or her weapon first?", "Lengkapi tim dulu. Teman yang tepat menaikkan DMG jauh lebih banyak daripada senjata khas.", "Complete the team first. The right partner raises DMG far more than the signature weapon does.", {
+      pajang: ["Aemeath", "Mornye", "Anna", "Everbright Polestar"],
       langkah: [
         ["Aemeath tanpa Resonance Chain.", "Aemeath with no Resonance Chain."],
         ["Teman yang belum ada. Mornye dan Anna sama-sama di banner sampai 14 Januari.", "The partner you are missing. Mornye and Anna are both on banner until 14 January."],
@@ -158,6 +166,7 @@ const isi = {
       ],
     }),
     b("Bahan level dan skill", "Ascension and skill materials", "Untuk level 1 sampai 90 dan semua skill sampai 10.", "For level 1 to 90 and every skill to 10.", {
+      ikon: "teks",
       butir: [
         ["Level: Our Choice ×46 dan Moss Amber ×60.", "Levels: Our Choice ×46 and Moss Amber ×60."],
         ["Skill: Gold in Memory ×26, dari bos mingguan.", "Skills: Gold in Memory ×26, from a weekly boss."],
@@ -167,6 +176,7 @@ const isi = {
       ],
     }),
     b("Tempat mencari bahannya", "Where to farm the materials", "Semuanya di Roya Frostlands, wilayah Chapter III.", "All of it is in the Roya Frostlands, a Chapter III region.", {
+      ikon: "teks",
       butir: [
         ["Our Choice: bos Nameless Explorer di SkyArk Space Station, Starblind Crashsite.", "Our Choice: the boss Nameless Explorer at SkyArk Space Station, Starblind Crashsite."],
         ["Gold in Memory: bos mingguan di Gate of the Lost Star. Sigillum juga dari sini.", "Gold in Memory: the weekly boss at Gate of the Lost Star, which also drops Sigillum."],

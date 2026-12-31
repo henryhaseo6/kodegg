@@ -1,6 +1,6 @@
 // Wuthering Waves: halaman topik Denia (/panduan/denia/). Skill dari situs resmi (4613, 4665) dan wiki komunitas (wutheringwaves.fandom.com, Denia/Combat); rerun dari pratinjau versi 4.0.
 // Build, rotasi, dan tim dari panduan pemain di Discord resmi, Mei sampai Sept 2026 (belum ada panduan Denia versi 4.0). Persentase tim dihitung dari tabel DPS Kanen, versi 3.3.
-import { b, halaman, n, v } from "./wuwa-topik-alat.mjs";
+import { b, halaman, n, senjata, v } from "./wuwa-topik-alat.mjs";
 
 const isi = {
   judul: n("Denia di Wuthering Waves", "Denia in Wuthering Waves"),
@@ -88,6 +88,7 @@ const isi = {
       ],
     }),
     b("Tim terbaik Denia", "Denia's best teams", "Pilih tim dari DPS utamanya, lalu cocokkan mode Denia.", "Start from the main DPS, then match Denia's mode to it.", {
+      ikon: "awal",
       butir: [
         ["Qingxiao, Denia, Mornye (Tune Strain): tim yang paling sering disebut panduan pemain.", "Qingxiao, Denia, Mornye (Tune Strain): the team player guides name most."],
         ["Luuk Herssen, Denia, Mornye (Tune Strain).", "Luuk Herssen, Denia, Mornye (Tune Strain)."],
@@ -96,6 +97,7 @@ const isi = {
       ],
     }),
     b("Tim murah", "Budget teams", "Kalau healer-nya belum ada, tim tetap jalan dengan DMG lebih kecil. Persentasenya kami hitung dari tabel DPS Kanen, versi 3.3.", "Without the ideal healer the team still works, with less DMG. We worked out the percentages from Kanen's DPS table, version 3.3.", {
+      ikon: "awal",
       butir: [
         ["Aemeath, Denia, Shorekeeper: 84% dari tim dengan Chisa.", "Aemeath, Denia, Shorekeeper: 84% of the team with Chisa."],
         ["Aemeath, Denia, Verina: 78%.", "Aemeath, Denia, Verina: 78%."],
@@ -104,6 +106,7 @@ const isi = {
       ],
     }),
     b("Siapa pengganti Denia?", "Who can replace Denia?", "Lynae, untuk hampir semua tim Tune Strain. Kerugiannya paling terasa saat musuhnya banyak, karena Lynae tidak menarik mereka.", "Lynae, for nearly every Tune Strain team. You feel the loss most against groups, because Lynae does not pull them in.", {
+      ikon: [["Qingxiao", "Lynae"], ["Luuk Herssen", "Lynae"], ["Aemeath", "Lynae", "Chisa"], []],
       butir: [
         ["Qingxiao dengan Lynae: masih kuat ke satu bos. Satu pemain memperkirakan cuma sekitar 5% lebih lemah.", "Qingxiao with Lynae: still strong against one boss. One player puts the loss at only about 5%."],
         ["Luuk Herssen dengan Lynae: sekitar 15% lebih lemah, dihitung dari tabel Kanen.", "Luuk Herssen with Lynae: about 15% weaker, worked out from Kanen's table."],
@@ -112,6 +115,7 @@ const isi = {
       ],
     }),
     b("Denia, Mornye, atau Qingxiao dulu?", "Denia, Mornye or Qingxiao first?", "Banner Mornye berakhir tepat saat banner Denia dan Qingxiao mulai, jadi rencanakan sebelum 14 Januari.", "Mornye's banner ends just as Denia's and Qingxiao's begin, so plan before 14 January.", {
+      pajang: ["Qingxiao", "Mornye", "Denia"],
       butir: [
         ["Punya Qingxiao tanpa keduanya: Mornye lebih mendesak. Denia masih bisa digantikan Lynae.", "You have Qingxiao and neither of them: Mornye is more urgent. Lynae can stand in for Denia."],
         ["Punya Qingxiao dan Mornye: simpan untuk Denia.", "You have Qingxiao and Mornye: save for Denia."],
@@ -119,6 +123,7 @@ const isi = {
       ],
     }),
     b("Senjata: tidak perlu yang khas", "Weapons: you can skip the signature", "Cosmic Ripples dari banner standar sudah cukup. Lebih baik Astrite dipakai untuk teman setimnya.", "Cosmic Ripples from the standard banner is enough. Your Astrite is better spent on a teammate.", {
+      pajang: ["Cosmic Ripples"], ikon: "awal", foto: [senjata("Forged Dwarf Star", "Forged Dwarf Star, senjata khas Denia. Gambar dari pengumuman banner resminya.", "Forged Dwarf Star, Denia's signature weapon. Artwork from its official banner notice.")],
       butir: [
         ["Forged Dwarf Star (5★): senjata khasnya. Selain Crit. Rate 36%, ATK teman yang memberi Fusion Burst atau Shifting naik 24%.", "Forged Dwarf Star (5★): her signature. Besides 36% Crit. Rate, it raises the ATK of teammates who inflict Fusion Burst or Shifting by 24%."],
         ["Stringmaster (5★): Crit. Rate 36% dan ATK. Setara Cosmic Ripples menurut hitungan Kanen.", "Stringmaster (5★): 36% Crit. Rate and ATK. On par with Cosmic Ripples by Kanen's figures."],
@@ -127,6 +132,7 @@ const isi = {
       ],
     }),
     b("Echo: beda mode, beda set", "Echoes: each mode has its own set", "Kalau kamu memainkan Denia di dua tim, siapkan dua set.", "If you play Denia in both kinds of team, build two sets.", {
+      ikon: [["Reel of Spliced Memories"], ["Chromatic Foam", "Reminiscence: Denia"], ["Moonlit Clouds"]],
       butir: [
         ["Tune Strain: Reel of Spliced Memories ×5. Setiap memberi Shifting, Tune Break Boost seluruh tim naik 20 selama 30 detik. Voidwing Moth di tempat pertama, Nameless Explorer sebagai COST 4.", "Tune Strain: Reel of Spliced Memories ×5. Inflicting Shifting raises the whole team's Tune Break Boost by 20 for 30 seconds. Voidwing Moth goes in the first slot, with Nameless Explorer as the COST 4 Echo."],
         ["Fusion Burst: Chromatic Foam ×5 dengan Reminiscence: Denia. Outro Skill memberi karakter berikutnya 25% Fusion DMG selama 15 detik.", "Fusion Burst: Chromatic Foam ×5 with Reminiscence: Denia. Her Outro Skill gives the next character 25% Fusion DMG for 15 seconds."],
@@ -159,6 +165,7 @@ const isi = {
       ],
     }),
     b("Bahan level dan skill", "Ascension and skill materials", "Untuk level 1 sampai 90 dan semua skill sampai 10.", "For level 1 to 90 and every skill to 10.", {
+      ikon: "teks",
       butir: [
         ["Level: Burning Judgment ×46 dan Dream of Stars ×60.", "Levels: Burning Judgment ×46 and Dream of Stars ×60."],
         ["Skill: We Who Question ×26, dari bos mingguan.", "Skills: We Who Question ×26, from a weekly boss."],
@@ -168,6 +175,7 @@ const isi = {
       ],
     }),
     b("Tempat mencari bahannya", "Where to farm the materials", "Kumpulkan sebelum 14 Januari supaya dia langsung bisa dipakai.", "Gather these before 14 January so she is ready on day one.", {
+      ikon: "teks",
       butir: [
         ["Burning Judgment: bos Reactor Husk di Roya Frostlands, sama dengan Mornye.", "Burning Judgment: the boss Reactor Husk in the Roya Frostlands, the same as for Mornye."],
         ["We Who Question: bos mingguan Seed of Illusory Origin di Dimmr Deep. Reminiscence: Denia juga dari sini.", "We Who Question: the weekly boss Seed of Illusory Origin in Dimmr Deep, which also drops Reminiscence: Denia."],

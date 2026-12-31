@@ -16,6 +16,7 @@ import KotakAngka from "./KotakAngka.astro";
 import GambarAtas from "./GambarAtas.astro";
 import GameTutup from "./GameTutup.astro";
 import IsiBaris from "./IsiBaris.astro";
+import TeksIkon from "./TeksIkon.astro";
 import KartuKelas from "./KartuKelas.astro";
 import RiwayatUbah from "./RiwayatUbah.astro";
 import TanggalBagian from "./TanggalBagian.astro";
@@ -84,7 +85,7 @@ const jsonLd = [
           <p class="hk-awal">{bagian.ket[lang]}</p>
           <RiwayatUbah lang={lang} id={game.id} dasar={game.dasar} hal={slug} />
           <dl class="hk-fakta">
-            {fakta.map(([nama, x]) => <div><dt>{nama}</dt><dd>{x[lang]}</dd></div>)}
+            {fakta.map(([nama, x], i) => <div><dt>{nama}</dt><dd><TeksIkon teks={x[lang]} ikon={k.ikonFakta?.[i]} /></dd></div>)}
           </dl>
           {asal && <p>{id ? "Subclass dari" : "A subclass of"}{" "}<a href={kelasPaths(game.dasar, asal.kelas.slug)[lang]}>{asal.kelas.nama}</a>. {id ? "Cara membukanya ada di" : "How to unlock it is in"}{" "}<a href={`${panduan}#how-to-unlock-the-subclasses`}>{id ? "panduan utama" : "the main guide"}</a>.</p>}
           {turunan.length > 0 && <p>{id ? "Subclass-nya" : "Its subclass is"}{" "}{turunan.map((a) => <a href={kelasPaths(game.dasar, a.kelas.slug)[lang]}>{a.kelas.nama}</a>)}.</p>}

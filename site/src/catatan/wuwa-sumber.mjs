@@ -57,6 +57,8 @@ export const sumberTopik = [
   d("1541404038887899168", ["beginner"], "2026-08", "Echo and Resource Guide for Newer Players", "Judy Alvarez", "kapan Echo dilanjutkan atau dibuang", "when to keep leveling an Echo or drop it"),
   w("Data_Bank", ["beginner"], "Data Bank", "peluang Echo tiap level", "Echo rates at each level"),
   w("Waveplate", ["beginner"], "Waveplate", "pemulihan dan pemakaiannya", "how they refill and what they cost"),
+  // Ikon di semua halaman topik (wuwa-ikon.mjs)
+  w("Wuthering_Waves_Wiki", ["anna", "mornye", "aemeath", "denia", "qingxiao", "hiyuki", "beginner"], "Wuthering Waves Wiki", "ikon senjata, Echo, dan bahan, karya Kuro Games", "weapon, Echo and material icons, artwork by Kuro Games"),
   // Semua versi
   w("Version", ["versions"], "Version", "daftar versi dan tanggalnya", "a list of versions and dates"),
   { nama: "Wuthering Waves News", oleh: { id: "Kuro Games", en: "Kuro Games" }, url: "https://wutheringwaves.kurogames.com/en/main/news", id: "catatan update resmi tiap versi", en: "the official patch notes for each version", kelas: ["versions", "beginner"], khusus: true },

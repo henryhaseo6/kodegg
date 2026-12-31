@@ -1,6 +1,6 @@
 // Wuthering Waves: halaman topik Hiyuki (/panduan/hiyuki/). Skill dan set Echo dari situs resmi (4613) dan wiki komunitas (wutheringwaves.fandom.com, Hiyuki/Combat, Negative Status).
 // Tanggal banner dari pengumuman resmi. Build, rotasi, dan tim dari panduan pemain di Discord resmi, April sampai Desember 2026. Hitungan DMG berasal dari versi 3.3 dan ditandai di teksnya.
-import { b, halaman, n, v } from "./wuwa-topik-alat.mjs";
+import { b, halaman, n, senjata, v } from "./wuwa-topik-alat.mjs";
 
 const isi = {
   judul: n("Hiyuki di Wuthering Waves", "Hiyuki in Wuthering Waves"),
@@ -25,6 +25,7 @@ const isi = {
       ],
     }),
     b("Sudah punya Hiyuki: tarik siapa berikutnya?", "You own Hiyuki: who should you pull next?", "Lengkapi timnya dulu. Lucilla dan Suisui juga sedang tidak ada di banner, jadi simpan Astrite-mu.", "Finish her team first. Lucilla and Suisui are not on a banner either, so save your Astrite.", {
+      pajang: ["Lucilla", "Suisui", "Frostburn"],
       langkah: [
         ["Lucilla atau Suisui, siapa pun yang belum kamu punya.", "Lucilla or Suisui, whichever you are missing."],
         ["Frostburn, senjata khasnya, di banner Hiyuki berikutnya.", "Frostburn, her signature weapon, on her next banner."],
@@ -97,6 +98,7 @@ const isi = {
       ],
     }),
     b("Tim terbaik", "Best teams", "Lucilla dan Suisui adalah pasangan yang paling sering disarankan panduan sejak versi 3.5.", "Lucilla and Suisui are the pair that guides have suggested most since version 3.5.", {
+      ikon: [["Hiyuki", "Lucilla", "Suisui"], ["Hiyuki", "Lucilla", "Chisa"], ["Hiyuki", "Lynae", "Mornye"], []],
       butir: [
         ["Hiyuki, Lucilla, Suisui: tim terbaiknya.", "Hiyuki, Lucilla, Suisui: her best team."],
         ["Hiyuki, Lucilla, Chisa: hampir setara, dan Chisa juga menyembuhkan.", "Hiyuki, Lucilla, Chisa: very close, and Chisa heals as well."],
@@ -105,6 +107,7 @@ const isi = {
       ],
     }),
     b("Tim murah yang masuk akal", "A budget team that makes sense", "Sanhua adalah karakter 4★ yang paling mudah masuk. Gilirannya singkat, jadi tidak memakan waktu Hiyuki.", "Sanhua is the easiest 4★ to fit in. Her turn is short, so she does not eat into Hiyuki's time.", {
+      ikon: [["Hiyuki", "Sanhua", "Suisui"], ["Hiyuki", "Sanhua", "Verina", "Baizhi"], ["Sanhua"]],
       butir: [
         ["Hiyuki, Sanhua, Suisui: kalau kamu cuma punya satu support 5★ terbatas.", "Hiyuki, Sanhua, Suisui: if you own just one limited 5★ support."],
         ["Hiyuki, Sanhua, Verina atau Baizhi: tanpa karakter terbatas lain.", "Hiyuki, Sanhua, Verina or Baizhi: with no other limited character."],
@@ -112,6 +115,7 @@ const isi = {
       ],
     }),
     b("Pengganti Lucilla dan Suisui", "Replacing Lucilla or Suisui", "Tidak ada hitungan yang mencakup semua tim, jadi pakai urutan ini sebagai arah saja.", "No single set of figures covers every team, so treat this order as a direction only.", {
+      ikon: [["Lucilla", "Lynae"], ["Suisui", "Chisa"], ["Mornye", "Lynae"]],
       butir: [
         ["Lucilla diganti Lynae: sekitar 9% lebih lemah menurut satu hitungan pemain dari Juni.", "Lucilla replaced by Lynae: about 9% weaker by one player's figures from June."],
         ["Suisui diganti Chisa: selisihnya kecil. Shorekeeper dan Verina aman, tapi tidak memberi Snow Rust.", "Suisui replaced by Chisa: a small gap. Shorekeeper and Verina are safe but give no Snow Rust."],
@@ -119,6 +123,7 @@ const isi = {
       ],
     }),
     b("Apakah Anna cocok dengan Hiyuki?", "Does Anna work with Hiyuki?", "Bisa, di mode Tune Concord. Tapi jangan tarik Anna cuma untuk Hiyuki.", "Yes, in Tune Concord mode. Just do not pull Anna only for Hiyuki.", {
+      pajang: ["Hiyuki", "Anna"],
       butir: [
         ["Buff Basic Attack dari Anna terbuang, karena serangan Hiyuki dihitung sebagai Resonance Liberation DMG.", "Anna's Basic Attack buff is wasted, because Hiyuki's hits count as Resonance Liberation DMG."],
         ["Buff All DMG-nya tetap berlaku.", "Her All DMG buff still works."],
@@ -127,6 +132,7 @@ const isi = {
       ],
     }),
     b("Senjata terbaik dan pilihan gratis", "Best weapons and free options", "Emerald of Genesis sudah cukup untuk konten biasa. Senjata khasnya lebih baik daripada menambah Resonance Chain.", "Emerald of Genesis is enough for normal content. Her signature is a better buy than Resonance Chain.", {
+      ikon: "awal", foto: [senjata("Frostburn", "Frostburn, senjata khas Hiyuki. Gambar dari pengumuman banner resminya.", "Frostburn, Hiyuki's signature weapon. Artwork from its official banner notice.")],
       butir: [
         ["Frostburn (5★): senjata khasnya. Sekitar 13% sampai 25% di atas Emerald of Genesis, tergantung panduannya.", "Frostburn (5★): her signature. About 13% to 25% ahead of Emerald of Genesis, depending on the guide."],
         ["Emerald of Genesis (5★ standar): Crit. Rate, ATK, dan Energy Regen.", "Emerald of Genesis (standard 5★): Crit. Rate, ATK and Energy Regen."],
@@ -135,6 +141,7 @@ const isi = {
       ],
     }),
     b("Echo terbaik", "Best Echoes", "Wishes of Quiet Snowfall ×5 di semua panduan. Lucilla memakai set yang sama, jadi sisa Echo-nya tidak terbuang.", "Wishes of Quiet Snowfall ×5 in every guide. Lucilla uses the same set, so your spare Echoes are not wasted.", {
+      pajang: ["Wishes of Quiet Snowfall", "Reminiscence: Threnodian - Voidborne Construct"], ikon: "teks",
       butir: [
         ["Memasang Glacio Chafe menaikkan Glacio DMG 10% selama 15 detik.", "Applying Glacio Chafe raises Glacio DMG by 10% for 15 seconds."],
         ["Saat bertarung, set ini juga memberi 25% Crit. Rate. Lihat target di bawah.", "In combat the set also gives 25% Crit. Rate. See the targets below."],
@@ -183,6 +190,7 @@ const isi = {
       ],
     }),
     b("Bahan level dan skill", "Ascension and skill materials", "Untuk level 1 sampai 90 dan semua skill sampai 10.", "For level 1 to 90 and every skill to 10.", {
+      ikon: "teks",
       butir: [
         ["Level: Our Choice ×46 dan Redbell ×60.", "Levels: Our Choice ×46 and Redbell ×60."],
         ["Skill: We Who Question ×26, dari bos mingguan.", "Skills: We Who Question ×26, from a weekly boss."],
@@ -192,6 +200,7 @@ const isi = {
       ],
     }),
     b("Tempat mencari bahannya", "Where to farm the materials", "Semuanya bisa dikumpulkan sambil menunggu banner-nya.", "You can gather all of it while you wait for her banner.", {
+      ikon: "teks",
       butir: [
         ["Our Choice: bos Nameless Explorer di SkyArk Space Station.", "Our Choice: the boss Nameless Explorer at SkyArk Space Station."],
         ["Redbell: petik di Solisia Landing dan Sealed Fissure, atau beli 15 per minggu di toko Startorch Academy.", "Redbell: pick it at Solisia Landing and Sealed Fissure, or buy 15 per week at the Startorch Academy shop."],

@@ -2,19 +2,25 @@
 // Isi satu baris panduan (`angka[].baris[]` di src/catatan/): teks, warna, butir, langkah bernomor, dan gambar.
 // `foto.video`: animasi MP4 tanpa suara, `src`-nya jadi gambar awalnya (VideoPendek.astro).
 // `foto.penuh`: true = selebar kolom, angka = selebar kolom tapi paling lebar sekian piksel, kosong = kecil (300).
+// Ikon (opsional, disiapkan catatannya): `pajang` = deretan gambar bernama di atas isinya, `ikonButir` = ikon di kiri tiap butir, `ikonTeks` = ikon di dalam kalimat butirnya.
 // Tanggal editnya di TanggalBagian.astro. Dipakai halaman Panduan (HalamanGame) dan halaman per class (HalamanKelas).
+import TeksIkon from "./TeksIkon.astro";
 import VideoPendek from "./VideoPendek.astro";
 interface Props { lang: "id" | "en"; b: any }
 const { lang, b } = Astro.props;
 // Butir dan langkah tampil sesuai urutan menulisnya di catatan: tips tambahan biasanya ditulis sesudah langkahnya.
 const daftar = Object.keys(b).filter((k) => (k === "butir" || k === "langkah") && b[k]);
+const lajur = Math.max(1, ...(b.ikonButir ?? []).map((x) => x.length));
 ---
 
+{b.pajang && <ul class="ib-pajang">{b.pajang.map((x) => <li class:list={{ potret: x.potret }}><img src={x.src} alt="" width="64" height="64" loading="lazy" decoding="async" />{x.nama}</li>)}</ul>}
 {b[lang]}
 {b.warna && <ul class="ib-warna">{b.warna.map(([n, rgb]) => <li><span style={`background:rgb(${rgb})`}></span>{n}{" "}<code>{rgb.replaceAll(",", ", ")}</code></li>)}</ul>}
 {daftar.map((k) => k === "langkah"
   ? <ol class="ib-butir">{b.langkah[lang].map((x) => <li>{x}</li>)}</ol>
-  : <ul class="ib-butir">{b.butir[lang].map((x) => <li>{x}</li>)}</ul>)}
+  : b.ikonButir
+    ? <ul class:list={["ib-berikon", { tim: lajur > 1 }]} style={`--lajur:${lajur}`}>{b.butir[lang].map((x, i) => <li><span class="ib-ik">{b.ikonButir[i].map((g) => <img src={g.src} alt="" title={g.nama} width="44" height="44" loading="lazy" decoding="async" class:list={{ potret: g.potret }} />)}</span><span>{x}</span></li>)}</ul>
+    : <ul class="ib-butir">{b.butir[lang].map((x, i) => <li><TeksIkon teks={x} ikon={b.ikonTeks?.[i]} /></li>)}</ul>)}
 {b.foto && (
   <div class="ib-gal">
     {b.foto.map((g) => (
@@ -35,6 +41,19 @@ const daftar = Object.keys(b).filter((k) => (k === "butir" || k === "langkah") &
   .ib-warna code { margin-left: auto; color: var(--muted); }
   .ib-butir { margin: 8px 0 4px; padding-left: 20px; }
   .ib-butir li { margin: 0 0 6px; }
+  .ib-pajang { display: flex; flex-wrap: wrap; gap: 10px 6px; margin: 0 0 12px; padding: 0; list-style: none; }
+  .ib-pajang li { width: 92px; font-size: 13px; line-height: 1.35; text-align: center; color: var(--txt); }
+  .ib-pajang img { display: block; box-sizing: border-box; width: 72px; height: 72px; margin: 0 auto 5px; padding: 4px; border: 1px solid var(--line3); background: var(--surface); object-fit: contain; }
+  .ib-pajang .potret img { padding: 0; object-fit: cover; }
+  .ib-berikon { display: grid; gap: 10px; margin: 10px 0 4px; padding: 0; list-style: none; }
+  .ib-berikon li { display: flex; gap: 12px; align-items: center; }
+  .ib-ik { flex: none; display: flex; gap: 4px; width: calc(var(--lajur) * 48px - 4px); }
+  .ib-ik img { box-sizing: border-box; width: 44px; height: 44px; border: 1px solid var(--line3); background: var(--surface); object-fit: contain; }
+  @media (max-width: 560px) {
+    .ib-berikon.tim li { flex-direction: column; align-items: flex-start; gap: 5px; }
+    .ib-berikon.tim .ib-ik { width: auto; }
+    .ib-berikon.tim .ib-ik:empty { display: none; }
+  }
   .ib-gal { display: flex; flex-wrap: wrap; justify-content: center; align-items: flex-start; gap: 14px; margin: 14px 0 6px; }
   .ib-gal figure { flex: 1 1 220px; min-width: 0; margin: 0; }
   .ib-gal .penuh { flex-basis: 100%; }

@@ -5,7 +5,7 @@
 // Versi baru: tambah baris di K, BANNER (yang terbaru dulu), dan BAHAN, plus potretnya di public/assets/catatan/wuwa-karakter/.
 
 /** Lucy dan Rebecca (kolaborasi Cyberpunk: Edgerunners) berlisensi pihak ketiga: tanpa potret. */
-const KOLAB = ["Lucy", "Rebecca"];
+export const KOLAB = ["Lucy", "Rebecca"];
 /** Potret kecil Resonator (karya Kuro Games, dari wiki Fandom, 22 Des 2026). */
 export const potret = (nama) => (KOLAB.includes(nama) ? null : `/assets/catatan/wuwa-karakter/${nama.toLowerCase().replace(/[^a-z0-9]+/g, "-")}.webp`);
 
