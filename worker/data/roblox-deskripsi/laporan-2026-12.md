@@ -8425,3 +8425,40 @@ Versi 2026-12-31 04:01 UTC · berubah +3/−3 baris
 Kode: tidak ada
 Catatan AI: Tidak ada kode redeem yang diumumkan; kalimat 'Please thumbs-up dan favorite' adalah ajakan, bukan kode.
 
+## 2026-12-31 04:38 UTC — API (claude-haiku-5-5)
+Dibaca 1 deskripsi · 5 kode · 1 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **100LIKES** · TruckNg — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### TruckNg · 6249 pemain · [deskripsi](https://www.roblox.com/games/81307032316558/)
+Versi 2026-12-31 04:32 UTC · berubah +12/−10 baris
+  + `Drive big trucks into walls, traffic and each other, then watch them crumple, jackknife and spill their cargo. Or take a job and get the loa`
+  + `🚚 NEW DELIVERY MODE: haul fuel, logs, wind turbine blades and a rocket from the coast to the mountains, day and night, in rain and fog`
+  + `🆓 Try one big delivery truck for free`
+  + `🆕 27 NEW VEHICLES, like the hovering Mesa Hover`
+  + `🚛 110+ VEHICLES: from a free Box Truck to semis, fire trucks and supercars`
+  + `💥 REAL DAMAGE: cabs bend where they're hit, loads break loose, tankers explode`
+  + `🗺️ 6 MAPS, plus a sandbox to wreck trucks in`
+  + `👥 Make your own server and invite friends`
+  + `🎁 Play 10 minutes for a free Monster Truck, 1 hour for a Fire Engine`
+  + `🎄 CHRISTMAS EVENT until January 12: 14 free gifts`
+  + `🚜 Join our group for a free Bulldozer!`
+  + `Still in early development, so expect bugs. Tell us: SETTINGS > SEND FEEDBACK. We read every one!`
+  − `Drive big trucks into walls, traffic and each other, then watch them crumple, jackknife and spill their cargo. The harder you crash, the mor`
+  − `🎄 CHRISTMAS EVENT until January 12: 14 free gifts, 12 tasks and a snowy new map`
+  − `🐉 NEW: the fire-breathing Firedrake, Buzzsaw, Bullhorn, a shark truck and 2 cars`
+  − `🚛 80+ VEHICLES: from a free Box Truck to semis, fire trucks, snow plows and a supercar`
+  − `💥 CRASH DAMAGE: cabs bend where they're hit, loads break loose and tankers explode`
+  − `🗺️ 5 MAPS: desert canyon, crash island, mountain road, coastal freeway and Christmas Town`
+  − `🏁 Races, Crash Frenzy and the giant IRONJAW`
+  − `🎁 Free Cash every day. Play 20 minutes for a free Monster Truck, 1 hour for a Fire Engine`
+  − `🚜 Join our group to drive the Bulldozer for free!`
+  − `Still in early development, so expect some bugs. Tell us in SETTINGS > SEND FEEDBACK. We read every one!`
+Kode:
+- **SNOWDAY** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **CHRISTMAS** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **100LIKES** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **TRUCKS** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **CRASH** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+

@@ -1,10 +1,42 @@
 {
-  "updatedAt": "2026-12-31T04:01:45.862Z",
+  "updatedAt": "2026-12-31T04:32:41.800Z",
   "counts": {
     "active": 105,
     "archived": 200
   },
   "articles": [
+    {
+      "game": "zzz",
+      "gameName": "Zenless Zone Zero",
+      "title": {
+        "en": "Ridu Studio Behind-the-Scenes",
+        "id": "Di Balik Layar Studio Ridu"
+      },
+      "excerpt": {
+        "en": "\"Shooting with a big star is such a rush, and kinda surreal too. I swear it's even made me hungrier.\" \"You've worked hard, Belle. Want another bowl of rice?\" The Zenless Zone Zero ",
+        "id": "\"Bisa syuting bareng superstar itu seru sekaligus bikin takjub, rasanya nafsu makanku juga ikut membaik.\" \"Belle, pasti lelah setelah syuting tadi. Mau tambah satu mangkuk nasi lag"
+      },
+      "image": "https://vod-static.hoyolab.com/4/2026-12-31/transcoded/142137831804422901760_captions.0000000.jpg",
+      "url": "https://www.hoyolab.com/article/47999546",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-31T04:30:06.000Z"
+    },
+    {
+      "game": "zzz",
+      "gameName": "Zenless Zone Zero",
+      "title": {
+        "en": "Happy Birthday Severian | Nothing More to Wish For",
+        "id": "Selamat Ulang Tahun, Severian | Ultah Tapi Tidak Mengharap Apa-Apa?"
+      },
+      "excerpt": {
+        "en": "\"Didn't think you'd remember my birthday. You even went out of your way to get a cake, too.\" \"That said, could we maybe skip the whole candle-lighting part later?\" \"After all, wish",
+        "id": "\"Aku tidak menyangka kamu ingat hari ulang tahunku, dan bahkan beli kue untukku.\" \"Tapi, apa bagian tiup lilin bisa dilewati saja?\" \"Karena... rasanya terlalu serakah kalau aku mas"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/30/0/8b102f9c52b28786086896fcaa62450a_8688594221524042093.png",
+      "url": "https://www.hoyolab.com/article/47999450",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-31T04:15:09.000Z"
+    },
     {
       "game": "gi",
       "gameName": "Genshin Impact",
@@ -422,22 +454,6 @@
       "publishedAt": "2026-12-27T10:30:06.000Z"
     },
     {
-      "game": "zzz",
-      "gameName": "Zenless Zone Zero",
-      "title": {
-        "en": "For Display Only | Kafka",
-        "id": "For Display Only | Kafka"
-      },
-      "excerpt": {
-        "en": "\"I wonder how this world's story will play out...\"",
-        "id": "\"I wonder how this world's story will play out...\""
-      },
-      "image": "https://vod-static.hoyolab.com/4/2026-12-27/transcoded/142136412339606638592_captions.0000000.jpg",
-      "url": "https://www.hoyolab.com/article/47961979",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-27T10:00:04.000Z"
-    },
-    {
       "game": "gi",
       "gameName": "Genshin Impact",
       "title": {
@@ -452,22 +468,6 @@
       "url": "https://www.hoyolab.com/article/47961980",
       "source": "HoYoLAB",
       "publishedAt": "2026-12-27T10:00:04.000Z"
-    },
-    {
-      "game": "zzz",
-      "gameName": "Zenless Zone Zero",
-      "title": {
-        "en": "Happy Birthday Lighter | Arms Down, Bottoms Up!",
-        "id": "Selamat Ulang Tahun, Lighter | Saatnya Beradu dan Bersulang!"
-      },
-      "excerpt": {
-        "en": "\"Lighter, my man. Looks like you've been taking it easy on your training, huh?\" \"Victory all comes down to one split second, Billy. If I were you, I wouldn't be wasting it on cheap",
-        "id": "\"Dek Lighter, sepertinya kamu sudah lama tidak latihan ya.\" \"Bang, siapa yang menang atau kalah bisa berubah dalam sekejap loh. Kalau aku jadi kamu, aku tidak akan lengah dan ngeje"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/26/0/d02b1c4c476f583251219ffc13dd55dd_7459872517520991928.png",
-      "url": "https://www.hoyolab.com/article/47959675",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-27T04:15:04.000Z"
     },
     {
       "game": "hsr",
@@ -614,22 +614,6 @@
       "publishedAt": "2026-12-24T03:00:04.000Z"
     },
     {
-      "game": "hi3",
-      "gameName": "Honkai Impact 3rd",
-      "title": {
-        "en": "v9.2 Alone in the Vast Beyond Update Announcement",
-        "id": "Pengumuman Update v9.2 \"Jelajah Cakrawala dalam Kesendirian\""
-      },
-      "excerpt": {
-        "en": "\"Here's your chance to see Vi again! You wouldn't let it slip away, would you? Would you?\" Welcome to v9.2: Alone in the Vast Beyond (DEC 24, 2026 ~ FEB 25, 2027)! Update Content ★",
-        "id": "\"Kesempatan untuk bertemu kembali dengan Vi sudah di depan mata, kamu pasti tidak ingin melewatkannya begitu saja. Iya, 'kan?\" Selamat datang di v9.2 \"Jelajah Cakrawala dalam Kesen"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/22/13c20c92925831b4d0fd66d71cdb37d2_4661872933794491186.png",
-      "url": "https://www.hoyolab.com/article/47926822",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-24T03:00:02.000Z"
-    },
-    {
       "game": "gi",
       "gameName": "Genshin Impact",
       "title": {
@@ -642,6 +626,22 @@
       },
       "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/23/3518f714eba106be008fa03fb20ee665_5358629555173737700.jpg",
       "url": "https://www.hoyolab.com/article/47926823",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-24T03:00:02.000Z"
+    },
+    {
+      "game": "hi3",
+      "gameName": "Honkai Impact 3rd",
+      "title": {
+        "en": "v9.2 Alone in the Vast Beyond Update Announcement",
+        "id": "Pengumuman Update v9.2 \"Jelajah Cakrawala dalam Kesendirian\""
+      },
+      "excerpt": {
+        "en": "\"Here's your chance to see Vi again! You wouldn't let it slip away, would you? Would you?\" Welcome to v9.2: Alone in the Vast Beyond (DEC 24, 2026 ~ FEB 25, 2027)! Update Content ★",
+        "id": "\"Kesempatan untuk bertemu kembali dengan Vi sudah di depan mata, kamu pasti tidak ingin melewatkannya begitu saja. Iya, 'kan?\" Selamat datang di v9.2 \"Jelajah Cakrawala dalam Kesen"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/22/13c20c92925831b4d0fd66d71cdb37d2_4661872933794491186.png",
+      "url": "https://www.hoyolab.com/article/47926822",
       "source": "HoYoLAB",
       "publishedAt": "2026-12-24T03:00:02.000Z"
     },

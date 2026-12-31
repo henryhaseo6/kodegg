@@ -45211,7 +45211,7 @@
   "supercar": {
    "tulis": "Supercar",
    "pertama": 1785997647571,
-   "terakhir": "2026-12-25",
+   "terakhir": "2026-12-31",
    "awal": true
   },
   "drifting": {
@@ -57748,7 +57748,7 @@
   "supercar": {
    "tulis": "Supercar",
    "pertama": 1786003350535,
-   "terakhir": "2026-12-25"
+   "terakhir": "2026-12-31"
   },
   "revamp": {
    "tulis": "REVAMP",
@@ -65062,7 +65062,7 @@
   "shark": {
    "tulis": "shark",
    "pertama": 1786695454025,
-   "terakhir": "2026-12-25"
+   "terakhir": "2026-12-31"
   },
   "jaws": {
    "tulis": "Jaws",
@@ -87476,7 +87476,7 @@
   "supercar": {
    "tulis": "Supercar",
    "pertama": 1791019547430,
-   "terakhir": "2026-12-25"
+   "terakhir": "2026-12-31"
   },
   "rally": {
    "tulis": "Rally",
@@ -110909,7 +110909,7 @@
   "shark": {
    "tulis": "shark",
    "pertama": 1795680327713,
-   "terakhir": "2026-12-25"
+   "terakhir": "2026-12-31"
   }
  },
  "1-avengers-evolution": {
@@ -114163,7 +114163,7 @@
   "shark": {
    "tulis": "Shark",
    "pertama": 1797689356313,
-   "terakhir": "2026-12-25"
+   "terakhir": "2026-12-31"
   },
   "apex": {
    "tulis": "apex",
@@ -119065,6 +119065,36 @@
   "snowday": {
    "tulis": "SNOWDAY",
    "pertama": 1798225556969,
+   "terakhir": "2026-12-31"
+  },
+  "turbine": {
+   "tulis": "turbine",
+   "pertama": 1798691855338,
+   "terakhir": "2026-12-31"
+  },
+  "coast": {
+   "tulis": "coast",
+   "pertama": 1798691855338,
+   "terakhir": "2026-12-31"
+  },
+  "hovering": {
+   "tulis": "hovering",
+   "pertama": 1798691855338,
+   "terakhir": "2026-12-31"
+  },
+  "mesa": {
+   "tulis": "Mesa",
+   "pertama": 1798691855338,
+   "terakhir": "2026-12-31"
+  },
+  "hover": {
+   "tulis": "Hover",
+   "pertama": 1798691855338,
+   "terakhir": "2026-12-31"
+  },
+  "wreck": {
+   "tulis": "wreck",
+   "pertama": 1798691855338,
    "terakhir": "2026-12-31"
   }
  },

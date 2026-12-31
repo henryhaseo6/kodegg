@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T04:07:17.633Z",
+ "updatedAt": "2026-12-31T04:38:13.451Z",
  "v": 1,
  "jadwal": {
   "1-anime-destroy-planet": [
@@ -1262,6 +1262,14 @@
     "judul": "NEW YEAR UPDATE",
     "mulai": "2027-01-02T18:00:27.015Z",
     "akhir": "2027-01-09T18:30:27.015Z"
+   }
+  ],
+  "evade": [
+   {
+    "id": "4403229958875513617",
+    "judul": "LIVE EVENT",
+    "mulai": "2026-12-31T10:00:19.241Z",
+    "akhir": "2027-01-02T23:00:19.241Z"
    }
   ],
   "evomon": [
