@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T11:11:38.683Z",
+ "updatedAt": "2026-12-31T11:21:51.344Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -14300,6 +14300,21 @@
   ],
   "tot": [
    {
+    "id": "1588152528510517344",
+    "waktu": "2026-12-31T11:01:28.251Z",
+    "url": "https://discord.com/channels/836849831413547019/836849832236154973/1588150091649388678",
+    "jenis": "update",
+    "sampai": "2027-01-01",
+    "judul": {
+     "id": "Birthday System diperbarui dengan cerita bersuara baru",
+     "en": "Birthday System updated with new voiced story content"
+    },
+    "isi": {
+     "id": "Pembaruan Birthday System berlaku mulai 1 Januari 2027 pukul 00:00 (UTC+9) dan menghadirkan konten cerita baru yang disertai suara.",
+     "en": "The Birthday System update takes effect starting 1 January 2027 at 00:00 (UTC+9) and brings brand-new voiced story content."
+    }
+   },
+   {
     "id": "1587654715863470083",
     "waktu": "2026-12-30T02:01:19.847Z",
     "url": "https://discord.com/channels/836849831413547019/836849832236154973/1587651773085253864",
@@ -17812,7 +17827,10 @@
   "1588140930207186995": "aaf50f589f7d",
   "1588149721497653605": "e17de8ee858f",
   "1588151691851595860": "9ece1a70eaba",
-  "1588152371811319911": "0eb3d2512d55"
+  "1588152371811319911": "0eb3d2512d55",
+  "1588153889574887484": "9ece1a70eaba",
+  "1588152528510517344": "a20d381ce319",
+  "1588153270805987410": "da68ca72e40b"
  },
  "grupPada": [
   "2026-12-31T10:18:31.856Z",
