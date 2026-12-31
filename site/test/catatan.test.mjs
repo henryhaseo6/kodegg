@@ -1500,6 +1500,38 @@ test("Doomsday Defense: 14 kode resmi dan empat di antaranya mati sejak Update 3
   for (const u of c.update) { assert.equal(n(u.id[1]), n(u.en[1]), u.id[0]); if (u.rincian) u.rincian.id.forEach((r, i) => assert.equal(n(r), n(u.rincian.en[i]), r)); }
 });
 
+test("RIVALS: tujuh halaman topik, tiap gambar dipakai dan ukurannya benar, hitungan tembakannya cocok, angkanya sama di dua bahasa", async () => {
+  const { readdirSync } = await import("node:fs"), sharp = (await import("sharp")).default;
+  const c = catatanGame("rivals"), topik = c.angka.filter((a) => a.soal === "kelas"), slug = topik.map((a) => a.kelas.slug);
+  assert.deepEqual(slug, ["primary-weapons", "secondary-melee", "utility", "movement", "ranked", "maps-modes", "free-keys"]);
+  for (const a of topik) assert.ok(a.baris.length >= 10, a.kelas.slug);
+  for (const b of c.angka.flatMap((a) => a.baris)) if (b.kelas) assert.ok(slug.includes(b.kelas), b.kelas);
+  const foto = c.angka.flatMap((a) => a.baris).flatMap((b) => b.foto ?? []), pakai = new Set([...foto.map((f) => f.src), ...topik.flatMap((a) => [a.kelas.gambar, a.kelas.utama.src]), ...c.update.flatMap((u) => (u.gambar ? [u.gambar.src] : []))]);
+  const ada = readdirSync(new URL("../public/assets/catatan/rivals/", import.meta.url)).map((f) => `/assets/catatan/rivals/${f}`);
+  assert.deepEqual([...pakai].sort(), ada.sort());
+  for (const f of [...foto, ...topik.map((a) => a.kelas.utama), ...topik.map((a) => ({ src: a.kelas.gambar, lebar: 480, tinggi: 270 }))]) {
+    const m = await sharp(new URL(`../public${f.src}`, import.meta.url).pathname).metadata();
+    assert.deepEqual([m.width, m.height], [f.lebar, f.tinggi], f.src);
+  }
+  // Kolom terakhir tabel stat = 150 HP dibagi damage badan dari dekat, untuk senjata yang damage-nya satu angka per tembakan.
+  let cocok = 0;
+  for (const tb of c.tabel.filter((x) => /stats$/.test(x.judul.en))) for (const [nama, damage, , kena] of tb.data.en) {
+    const d = damage.match(/^(?:(\d+) x )?(\d+(?:\.\d+)?)(?= to |,|$)/), k = kena.match(/^\d+/);
+    if (!d || !k) continue;
+    assert.equal(+k[0], Math.ceil(150 / ((+d[1] || 1) * +d[2])), nama); cocok++;
+  }
+  assert.ok(cocok >= 28, String(cocok));
+  const n = (s) => (s.match(/\d[\d.,]*\d|\d/g) ?? []).map((x) => x.replace(/[.,]/g, "")).sort().join(" ");
+  for (const f of foto) assert.equal(n(f.id), n(f.en), f.en);
+  for (const t of c.angka) for (const b of t.baris) {
+    assert.equal(n(b.id), n(b.en), b.nama.en ?? b.nama);
+    for (const l of [b.butir, b.langkah]) { assert.equal(l?.id.length, l?.en.length); (l?.id ?? []).forEach((x, i) => assert.equal(n(x), n(l.en[i]), x)); }
+  }
+  for (const u of c.update) { if (u.rincian) u.rincian.id.forEach((r, i) => assert.equal(n(r), n(u.rincian.en[i]), r)); }
+  for (const t of c.tabel) t.data.en.forEach((r, i) => r.forEach((x, k) => assert.equal(n(t.data.id[i][k]), n(x), x)));
+  for (const l of c.lain) assert.equal(n(l.id[1]), n(l.en[1]), l.en[0]);
+});
+
 test("STAY ALIVE: lima kode resmi, POOL diragukan, titik di kodenya utuh, dan angkanya sama di dua bahasa", async () => {
   const { existsSync } = await import("node:fs");
   const { pesanManual } = await import("../../worker/src/pengumuman-manual.mjs");

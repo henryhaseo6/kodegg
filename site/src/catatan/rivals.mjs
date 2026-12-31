@@ -8,25 +8,47 @@
 // Isi Festive Event 2026 belum ada catatan resminya di Discord maupun wiki: jangan salin angka event 2025 ke sini.
 // Sengaja TIDAK ditulis: harga Robux, isi bundle berbayar, Black Friday, drop Twitch, UGC, nama pemenang dan staf.
 // Tak ada yang diuji di dalam game.
-const t = (id, en) => ({ id, en });
+//
+// 31 Des 2026: tujuh halaman topik (rivals-{primary,secondary-melee,utility,movement,ranked,maps-modes,free-keys}.mjs) dan tabel
+// stat senjata, dari wiki yang sama (dibaca ulang 31 Des 2026) dan #rivals-discussion Discord resminya (30 dan 31 Des 2026, tanpa
+// nama pemain). Update 26 (12 Des 2026) cuma tercatat di halaman senjatanya di wiki, tidak di Discord, dan disebut begitu.
+// Kolom "tembakan untuk 150 HP" = hitungan sendiri: 150 dibagi damage badan dari dekat, dibulatkan ke atas.
+import { gerak } from "./rivals-movement.mjs";
+import { g, t } from "./rivals-gambar.mjs";
+import { key } from "./rivals-free-keys.mjs";
+import { kedua } from "./rivals-secondary-melee.mjs";
+import { map } from "./rivals-maps-modes.mjs";
+import { primary } from "./rivals-primary.mjs";
+import { ranked } from "./rivals-ranked.mjs";
+import { utility } from "./rivals-utility.mjs";
+
+const halaman = (slug, nama, bagian, kelas) => ({
+  ...bagian, soal: "kelas",
+  kelas: { slug, nama, gambar: `/assets/catatan/rivals/kartu-${slug}.webp`, ...kelas, utama: { src: `/assets/catatan/rivals/atas-${slug}.webp`, lebar: 768, tinggi: 432, ...kelas.utama } },
+});
 const gambar = (nama, id, en) => ({ src: `/assets/catatan/rivals/${nama}.webp`, lebar: 768, tinggi: 432, id, en });
 
 export default {
   // Halaman /update/ dan /panduan/ (lib/halaman-game.mjs).
   halaman: {
-    topik: t("Harga Senjata, Ranked & Key", "Weapon Costs, Ranked & Keys"),
+    topik: t("Stat Senjata, Ranked & Key Gratis", "Weapon Stats, Ranked & Free Keys"),
     update: t(
       "Semua update besar RIVALS: Festive Event 2026, Season 4, Holodome, map Split dan Delta, Gargoyle Tower, dan Wildcat.",
       "Every big RIVALS update: the 2026 Festive Event, Season 4, Holodome, the Split and Delta maps, Gargoyle Tower and Wildcat.",
     ),
     panduan: t(
-      "Harga semua senjata dalam Key, syarat dan ELO Ranked, cara dapat Key gratis, lokasi Jump Shard, dan mode bergilir.",
-      "Every weapon's Key cost, Ranked requirements and ELO, how to earn free Keys, Jump Shard spots and rotating modes.",
+      "Stat dan harga semua senjata, mana yang dibeli dulu, syarat Ranked, Key gratis, teknik gerak, map, dan Jump Shard.",
+      "Stats and costs for every weapon, what to buy first, Ranked requirements, free Keys, movement, maps and Jump Shards.",
     ),
   },
   gambarMilik: "Nosniy Games",
-  gambarAsal: t("dari pengumuman resminya di Discord", "comes from its official Discord announcements"),
-  diperbarui: "2026-12-24T14:20:00Z",
+  gambarAsal: t("dari pengumuman resminya di Discord dan halaman Roblox-nya. Screenshot-nya dari pemain", "comes from its official Discord announcements and Roblox page. The screenshots are by players"),
+  diperbarui: "2026-12-31T10:21:00Z",
+  // Penjelasan di "Riwayat perubahan" (lib/log-panduan.mjs); waktu = diperbarui editannya.
+  revisi: [
+    { waktu: "2026-12-31T10:21:00Z", di: ["panduan"], id: "Ditambah: stat semua senjata, balance Update 26, dan tujuh halaman topik. Dibetulkan: kode FREE terakhir yang jalan di wiki adalah FREE210, bukan FREE211.", en: "Added: stats for every weapon, the Update 26 balance changes and seven topic pages. Corrected: the last FREE code the wiki lists as working is FREE210, not FREE211." },
+    { waktu: "2026-12-31T10:21:00Z", di: ["update"], id: "Ditambah: perubahan Sniper, Wildcat, Knife, dan Uzi di Update 26, menurut wiki komunitas.", en: "Added: the Sniper, Wildcat, Knife and Uzi changes in Update 26, according to the community wiki." },
+  ],
   ringkas: t(
     "RIVALS adalah game tembak-menembak di Roblox dari Nosniy Games. Dua tim beradu dari 1v1 sampai 5v5, dan tim pertama yang memenangkan 5 ronde menang. Gamenya rilis Juni 2024, sudah melewati 20 miliar kunjungan, dan memenangkan Best Shooter di Roblox Innovation Awards dua tahun berturut-turut.",
     "RIVALS is a first-person shooter on Roblox by Nosniy Games. Two teams face off in anything from 1v1 to 5v5, and the first to win 5 rounds takes the duel. It launched in June 2024, has passed 20 billion visits and won Best Shooter at the Roblox Innovation Awards two years in a row.",
@@ -39,8 +61,8 @@ export default {
     },
     {
       sampai: "2027-01-09T02:00:00Z",
-      id: ["Festive Event sampai 9 Januari", "Rivalsmas berakhir 9 Januari pukul 09.00 WIB. Hadiah Advent Calendar tidak bisa diklaim? Developer menyarankan mencobanya di Private Server, yang gratis."],
-      en: ["Festive Event until 9 January", "Rivalsmas ends on 9 January, 02:00 UTC. Can't claim an Advent Calendar reward? The developers suggest trying in a Private Server, which is free."],
+      id: ["Festive Event sampai 9 Januari", "Rivalsmas berakhir 9 Januari pukul 09.00 WIB. Menurut pemain, Advent Calendar-nya sudah selesai pada 25 Desember."],
+      en: ["Festive Event until 9 January", "Rivalsmas ends on 9 January, 02:00 UTC. Players say its Advent Calendar already finished on 25 December."],
     },
     {
       sampai: "2027-01-22T21:00:00Z",
@@ -52,7 +74,7 @@ export default {
   tabel: [
     {
       judul: t("Harga senjata Standard", "Standard weapon costs"),
-      ket: t("Harga dalam Key, dari wiki komunitas per 24 Desember 2026. Jump Pad tidak dijual, lihat Jump Shard di bawah.", "Prices in Keys, from the community wiki as of 24 December 2026. The Jump Pad is not sold, see Jump Shards below."),
+      ket: t("Harga dalam Key, dari wiki komunitas per 31 Desember 2026. Jump Pad tidak dijual, lihat Jump Shard di bawah.", "Prices in Keys, from the community wiki as of 31 December 2026. The Jump Pad is not sold, see Jump Shards below."),
       kolom: { id: ["Key", "Senjata"], en: ["Keys", "Weapons"] },
       data: {
         id: [
@@ -123,6 +145,113 @@ export default {
       },
     },
     {
+      judul: t("Stat primary weapon", "Primary weapon stats"),
+      ket: t("Damage dari dekat sampai jauh. Dari wiki komunitas per 31 Desember 2026, dengan patch notes terbaru. Kolom terakhir hitungan kami, dari dekat ke badan.", "Damage from close to far. From the community wiki as of 31 December 2026, with the newest patch notes. The last column is our own maths, up close to the body."),
+      kolom: { id: ["Senjata", "Damage badan", "Peluru, reload", "Tembakan untuk 150 HP"], en: ["Weapon", "Body damage", "Ammo, reload", "Hits for 150 HP"] },
+      data: {
+        id: [
+          ["Assault Rifle", "12 sampai 6", "20, 1,56 detik", "13"],
+          ["Bow", "30, charge penuh 60", "1, 0,19 detik", "5, charge penuh 3"],
+          ["Burst Rifle", "20 sampai 10", "12, 1,60 detik", "8 (3 burst)"],
+          ["Crossbow", "37,5", "1, 1,15 detik", "4, headshot 2"],
+          ["Shotgun", "10 x 8 sampai 10 x 4,5", "7", "2"],
+          ["Sniper", "50", "4, 1,80 detik", "3, headshot 1"],
+          ["Wildcat", "8 sampai 4", "30, 0,78 lalu 1,56 detik", "19"],
+          ["Gunblade", "45, tebasan 35", "12", "4"],
+          ["RPG", "Ledakan 50", "1, 1,04 detik", "3 ledakan, kena langsung 2"],
+          ["Flamethrower", "85 per detik", "100, terisi sendiri", "Sekitar 2 detik"],
+          ["Energy Rifle", "60 lewat pantulan", "Tak terbatas", "3 pantulan"],
+          ["Grenade Launcher", "Ledakan 45", "6, 2,5 detik", "4 ledakan, kena langsung 2"],
+          ["Minigun", "8 sampai 5", "300", "19"],
+          ["Paintball Gun", "22", "16, 2,40 detik", "7"],
+          ["Permafrost", "14 sampai 7", "24, 1,90 detik", "11"],
+          ["Distortion", "5 x 7", "45", "5"],
+        ],
+        en: [
+          ["Assault Rifle", "12 to 6", "20, 1.56 s", "13"],
+          ["Bow", "30, full charge 60", "1, 0.19 s", "5, full charge 3"],
+          ["Burst Rifle", "20 to 10", "12, 1.60 s", "8 (3 bursts)"],
+          ["Crossbow", "37.5", "1, 1.15 s", "4, headshots 2"],
+          ["Shotgun", "10 x 8 to 10 x 4.5", "7", "2"],
+          ["Sniper", "50", "4, 1.80 s", "3, headshot 1"],
+          ["Wildcat", "8 to 4", "30, 0.78 then 1.56 s", "19"],
+          ["Gunblade", "45, slash 35", "12", "4"],
+          ["RPG", "Blast 50", "1, 1.04 s", "3 blasts, direct hits 2"],
+          ["Flamethrower", "85 per second", "100, refills", "About 2 seconds"],
+          ["Energy Rifle", "60 off a bounce", "Unlimited", "3 bounce hits"],
+          ["Grenade Launcher", "Blast 45", "6, 2.5 s", "4 blasts, direct hits 2"],
+          ["Minigun", "8 to 5", "300", "19"],
+          ["Paintball Gun", "22", "16, 2.40 s", "7"],
+          ["Permafrost", "14 to 7", "24, 1.90 s", "11"],
+          ["Distortion", "5 x 7", "45", "5"],
+        ],
+      },
+    },
+    {
+      judul: t("Stat secondary weapon", "Secondary weapon stats"),
+      ket: t("Sumber dan cara hitungnya sama. Shorty dan Shotgun menembak 10 pellet sekaligus.", "Same source and maths. The Shorty and Shotgun fire 10 pellets at once."),
+      kolom: { id: ["Senjata", "Damage badan", "Peluru, reload", "Tembakan untuk 150 HP"], en: ["Weapon", "Body damage", "Ammo, reload", "Hits for 150 HP"] },
+      data: {
+        id: [
+          ["Handgun", "12 sampai 6", "13, 1,06 detik", "13"],
+          ["Spray", "8 sampai 4", "30, 1,30 detik", "19 (4 burst)"],
+          ["Flare Gun", "50 per detik", "1, 0,77 detik", "3 detik di dalam api"],
+          ["Shorty", "10 x 8 sampai 10 x 4,5", "2, 1,70 detik", "2"],
+          ["Uzi", "8 sampai 4", "27, 1,50 detik", "19"],
+          ["Revolver", "30 sampai 15", "6, 1,80 detik", "5, headshot 4"],
+          ["Daggers", "2 x 20", "2, 0,15 detik", "4 lemparan"],
+          ["Slingshot", "8", "99", "19"],
+          ["Exogun", "20, ledakan 10", "6, 0,65 detik", "8"],
+          ["Energy Pistols", "2,1", "Tak terbatas", "72"],
+          ["Warper", "Tidak ada", "Portal", "-"],
+        ],
+        en: [
+          ["Handgun", "12 to 6", "13, 1.06 s", "13"],
+          ["Spray", "8 to 4", "30, 1.30 s", "19 (4 bursts)"],
+          ["Flare Gun", "50 per second", "1, 0.77 s", "3 seconds in the fire"],
+          ["Shorty", "10 x 8 to 10 x 4.5", "2, 1.70 s", "2"],
+          ["Uzi", "8 to 4", "27, 1.50 s", "19"],
+          ["Revolver", "30 to 15", "6, 1.80 s", "5, headshots 4"],
+          ["Daggers", "2 x 20", "2, 0.15 s", "4 throws"],
+          ["Slingshot", "8", "99", "19"],
+          ["Exogun", "20, blast 10", "6, 0.65 s", "8"],
+          ["Energy Pistols", "2.1", "Unlimited", "72"],
+          ["Warper", "None", "Portals", "-"],
+        ],
+      },
+    },
+    {
+      judul: t("Stat melee", "Melee stats"),
+      ket: t("Jangkauan melee biasanya 6 studs. Maul 8, Spear 18, dan serangan berat Knife 8.", "Melee weapons usually reach 6 studs. The Maul reaches 8, the Spear 18 and the Knife's heavy attack 8."),
+      kolom: { id: ["Melee", "Damage", "Jeda", "Serangan untuk 150 HP"], en: ["Melee", "Damage", "Delay", "Hits for 150 HP"] },
+      data: {
+        id: [
+          ["Fists", "30", "0,35 detik", "5"],
+          ["Chainsaw", "60, kemampuan 180 per detik", "0,60 detik", "3"],
+          ["Knife", "40, backstab langsung habis", "0,60 detik", "4"],
+          ["Scythe", "35", "0,70 detik", "5"],
+          ["Katana", "45", "0,70 detik", "4"],
+          ["Riot Shield", "25", "0,70 detik", "6"],
+          ["Battle Axe", "55, putaran 30", "0,70 detik", "3"],
+          ["Trowel", "50", "0,60 detik", "3"],
+          ["Spear", "3 x 15, lemparan 30", "-", "4"],
+          ["Maul", "75, hantaman 50", "1,00 detik", "2"],
+        ],
+        en: [
+          ["Fists", "30", "0.35 s", "5"],
+          ["Chainsaw", "60, ability 180 per second", "0.60 s", "3"],
+          ["Knife", "40, a backstab eliminates", "0.60 s", "4"],
+          ["Scythe", "35", "0.70 s", "5"],
+          ["Katana", "45", "0.70 s", "4"],
+          ["Riot Shield", "25", "0.70 s", "6"],
+          ["Battle Axe", "55, spin 30", "0.70 s", "3"],
+          ["Trowel", "50", "0.60 s", "3"],
+          ["Spear", "3 x 15, throw 30", "-", "4"],
+          ["Maul", "75, slam 50", "1.00 s", "2"],
+        ],
+      },
+    },
+    {
       judul: t("ELO tiap rank", "ELO for each rank"),
       ket: t("ELO minimum untuk tingkat I, II, dan III. Rank awalmu terbuka setelah 10 placement match.", "Minimum ELO for tiers I, II and III. Your first rank shows after 10 placement matches."),
       kolom: { id: ["Rank", "I / II / III"], en: ["Rank", "I / II / III"] },
@@ -179,7 +308,26 @@ export default {
       },
     },
     {
-      judul: t("Balance terbaru: Season 4", "Latest balance changes: Season 4"),
+      judul: t("Balance terbaru: Update 26", "Latest balance changes: Update 26"),
+      ket: t("Sejak 12 Desember 2026, menurut halaman senjatanya di wiki komunitas. Developer belum menulisnya di Discord.", "Since 12 December 2026, according to the weapon pages on the community wiki. The developers have not posted these on Discord."),
+      kolom: { id: ["Senjata", "Perubahan"], en: ["Weapon", "Change"] },
+      data: {
+        id: [
+          ["Sniper", "Membidik 25% lebih lambat"],
+          ["Wildcat", "Damage 9 jadi 8, kecepatan gerak +5% jadi -5%, waktu keluar 0,45 jadi 0,65 detik"],
+          ["Knife", "Jangkauan serangan berat 7 jadi 8 studs"],
+          ["Uzi", "Damage terendahnya kini di 125 studs, dari 100"],
+        ],
+        en: [
+          ["Sniper", "Aiming is 25% slower"],
+          ["Wildcat", "Damage 9 to 8, move speed +5% to -5%, equip time 0.45 to 0.65 seconds"],
+          ["Knife", "Heavy attack reach 7 to 8 studs"],
+          ["Uzi", "Its lowest damage now starts at 125 studs, up from 100"],
+        ],
+      },
+    },
+    {
+      judul: t("Balance Season 4", "Season 4 balance changes"),
       ket: t("Update 25, 14 November 2026. Banyak senjata kini lebih kuat dari jauh, supaya bisa melawan Sniper dan Crossbow.", "Update 25, 14 November 2026. Many weapons now hit harder at long range so they can answer the Sniper and Crossbow."),
       kolom: { id: ["Senjata", "Perubahan"], en: ["Weapon", "Change"] },
       data: {
@@ -257,17 +405,123 @@ export default {
       },
     },
   ],
+  kelas: {
+    topik: true,
+    judul: t("Panduan per topik", "Guides by topic"),
+    ket: t("Penjelasan lengkap untuk tiap jenis senjata, teknik gerak, Ranked, map, dan Key gratis.", "Full guides to every weapon type, movement, Ranked, maps and free Keys."),
+  },
   angka: [
     {
-      judul: t("Cara dapat Key gratis", "How to earn free Keys"),
-      ket: t("Key dipakai untuk membuka senjata. Angka task dari wiki komunitas, 24 Desember 2026.", "Keys unlock weapons. Task numbers from the community wiki, 24 December 2026."),
+      judul: t("Mulai dari sini", "Start here"),
+      ket: t("Urutan untuk pemain baru, dari hari pertama sampai Ranked.", "The order for new players, from day one to Ranked."),
       baris: [
-        { nama: t("Task pemula", "Beginner tasks"), id: "9 task pertama memberi total 18 Key. Cukup untuk Flare Gun dan Spray, atau Bow.", en: "The first 9 tasks give 18 Keys in total. That covers a Flare Gun and a Spray, or a Bow." },
-        { nama: t("Daily Tasks", "Daily Tasks"), id: "Main 5 duel (1 Key), eliminasi 15 pemain (2 Key), dan menang 2 duel (3 Key).", en: "Play 5 duels (1 Key), eliminate 15 players (2 Keys) and win 2 duels (3 Keys)." },
-        { nama: t("Bonus Tasks", "Bonus Tasks"), id: "Terbuka setelah Daily Tasks selesai: 1 sampai 3 Key per task. Sebagian dibatasi 3 kali sehari.", en: "They open after your Daily Tasks: 1 to 3 Keys each. Some are limited to 3 times per day." },
-        { nama: "Prize Wheel", id: "Sampai 5 per minggu dari Daily Tasks. Isinya 4 atau 10 Key, Goodie Bag, wrap, Skin Ticket, atau skin Light Fifty.", en: "Up to 5 per week from Daily Tasks. They hold 4 or 10 Keys, Goodie Bags, a wrap, a Skin Ticket or the Light Fifty skin." },
-        { nama: "Login Rewards", id: "Klaim gratis tiap hari di bagian bawah Daily Shop, tanpa perlu main. Hari ke-7 hadiahnya paling besar.", en: "Claim one for free each day at the bottom of the Daily Shop, no playing needed. Day 7 is the biggest." },
-        { nama: "Contracts", id: "Tiap senjata memberi 1 Key setelah dipakai 5 menit, dan 1 Key lagi setelah beberapa eliminasi pertama.", en: "Each weapon gives 1 Key after 5 minutes of use and another for your first few eliminations with it." },
+        { nama: t("Selesaikan 9 task pemula", "Finish the 9 beginner tasks"), kelas: "free-keys", id: "Hadiahnya 18 Key. Dengan contract senjata gratismu, kamu bisa sampai 26 Key di hari pertama.", en: "They give 18 Keys. With your free weapons' contracts you can reach 26 Keys on day one." },
+        { nama: t("Beli Scythe dulu (40 Key)", "Buy the Scythe first (40 Keys)"), kelas: "secondary-melee", id: "Itu saran kami. Dash-nya berguna di semua map dan dengan primary apa pun, jadi Key-mu tidak terbuang saat gaya mainmu berubah.", en: "That is our advice. Its dash helps on every map and with any primary, so your Keys are not wasted when your style changes." },
+        { nama: t("Tetap pakai Assault Rifle", "Keep the Assault Rifle"), kelas: "primary-weapons", id: "Senjata gratis ini bekerja di semua jarak. Primary baru bisa menunggu sampai kamu tahu jarak yang kamu suka.", en: "This free weapon works at every range. A new primary can wait until you know which range you like." },
+        { nama: t("Tambah satu utility murah", "Add one cheap utility"), kelas: "utility", id: "Smoke Grenade (10 Key) untuk melawan Sniper, atau Flashbang (15 Key) untuk masuk ke ruangan.", en: "The Smoke Grenade (10 Keys) against Snipers, or the Flashbang (15 Keys) for entering rooms." },
+        { nama: t("Latih slide jump", "Practise slide jumps"), kelas: "movement", id: "Lari, slide, lalu langsung lompat. Ini gratis, dan paling cepat membuatmu lebih sulit ditembak.", en: "Sprint, slide, then jump right away. It is free, and the quickest way to become harder to hit." },
+        { nama: t("Hafalkan satu map", "Learn one map well"), kelas: "maps-modes", id: "Mulai dari Arena. Map ini paling sering dipilih, dan kedua sisinya sama.", en: "Start with Arena. Players choose it most, and both sides are the same." },
+        { nama: t("Menuju Ranked", "On to Ranked"), kelas: "ranked", id: "Syarat terlamanya level 100. Main duel biasa, karena Arcade Server tidak memberi EXP di bawah level itu.", en: "The slowest requirement is level 100. Play normal duels, because Arcade Servers give no EXP below that level." },
+      ],
+    },
+    halaman("primary-weapons", "Primary Weapons", primary, {
+      judul: t("Panduan Primary Weapon RIVALS", "RIVALS Primary Weapons Guide"),
+      topik: t("Stat & Senjata Pertama", "Stats & What to Buy First"),
+      kartu: t("Semua 16 primary, stat, dan mana yang dibeli dulu.", "All 16 primaries, their stats and what to buy first."),
+      ringkas: t("Stat semua 16 primary, mana yang dibeli dulu, AR atau Wildcat, dan cara melawan Sniper.", "Stats for all 16 primaries, what to buy first, AR or Wildcat, and how to beat Snipers."),
+      utama: { posisi: 50, ...t("Pemain RIVALS menembakkan Assault Rifle, dari art official", "A RIVALS player firing an Assault Rifle, from the official art") },
+      fakta: [
+        [t("Gratis", "Free"), t("Assault Rifle", "Assault Rifle")],
+        [t("Termurah", "Cheapest"), t("Bow, 15 Key", "Bow, 15 Keys")],
+        [t("Eliminasi satu tembakan", "One-shot elimination"), t("Headshot Sniper, 75 Key", "Sniper headshot, 75 Keys")],
+        [t("Termahal", "Most expensive"), t("Distortion, 700 Key", "Distortion, 700 Keys")],
+      ],
+    }),
+    halaman("secondary-melee", "Secondary & Melee", kedua, {
+      judul: t("Panduan Secondary & Melee RIVALS", "RIVALS Secondary & Melee Guide"),
+      topik: t("Scythe, Katana, Exogun & Lainnya", "Scythe, Katana, Exogun & More"),
+      kartu: t("11 secondary, 10 melee, dan yang menembus Katana.", "11 secondaries, 10 melee weapons, and what beats a Katana."),
+      ringkas: t("Stat 11 secondary dan 10 melee, mana yang dibeli dulu, dan apa yang menembus Katana dan Riot Shield.", "Stats for 11 secondaries and 10 melee weapons, what to buy first, and what gets past a Katana or Riot Shield."),
+      utama: { posisi: 50, ...t("Mengintai lawan dengan Knife, dari art official", "Sneaking up on an enemy with a Knife, from the official art") },
+      fakta: [
+        [t("Gratis", "Free"), t("Handgun dan Fists", "Handgun and Fists")],
+        [t("Beli dulu", "Buy first"), t("Scythe, 40 Key", "Scythe, 40 Keys")],
+        [t("Lawan Katana", "Against a Katana"), t("Spray, 5 Key", "Spray, 5 Keys")],
+        [t("Jangkauan terjauh", "Longest melee reach"), t("Spear, 18 studs", "Spear, 18 studs")],
+      ],
+    }),
+    halaman("utility", "Utility", utility, {
+      judul: t("Panduan Utility RIVALS", "RIVALS Utility Guide"),
+      topik: t("Medkit, Holodome & Freeze Ray", "Medkit, Holodome & Freeze Ray"),
+      kartu: t("Semua 13 utility dan kapan memakainya.", "All 13 utilities and when to use them."),
+      ringkas: t("Stat semua 13 utility, mana yang dibeli dulu, dan apakah Medkit wajib untuk Ranked.", "Stats for all 13 utilities, which to buy first, and whether you need a Medkit for Ranked."),
+      utama: { posisi: 50, ...t("Satchel dilempar ke lawan, dari art official", "A Satchel thrown at an enemy, from the official art") },
+      fakta: [
+        [t("Gratis", "Free"), t("Grenade, dan Jump Pad lewat 9 Jump Shard", "Grenade, and the Jump Pad with 9 Jump Shards")],
+        [t("Termurah", "Cheapest"), t("Smoke Grenade, 10 Key", "Smoke Grenade, 10 Keys")],
+        [t("Memulihkan HP", "Healing"), t("Medkit, 70 atau 25 HP", "Medkit, 70 or 25 HP")],
+        [t("Untuk tim", "For the team"), t("War Horn dan Holodome", "War Horn and Holodome")],
+      ],
+    }),
+    halaman("movement", "Movement", gerak, {
+      judul: t("Panduan Movement RIVALS", "RIVALS Movement Guide"),
+      topik: t("Slide Jump, Triple Jump & Boost", "Slide Jump, Triple Jump & Boosts"),
+      kartu: t("Dari slide jump sampai rocket jump, langkah demi langkah.", "From slide jumps to rocket jumps, step by step."),
+      ringkas: t("Slide jump, triple jump, Grenade boost, rocket jump, dan cara kembali ke map saat hampir jatuh.", "Slide jumps, triple jumps, Grenade boosts, rocket jumps, and how to get back when you are about to fall."),
+      utama: { posisi: 50, ...t("Mode Hardcore Parkour, dari art official", "The Hardcore Parkour mode, from the official art") },
+      fakta: [
+        [t("Mulai dari", "Start with"), t("Slide jump, tanpa senjata", "Slide jump, no weapon needed")],
+        [t("Double jump", "Double jump"), t("Fists, Bow, Daggers, Grappler", "Fists, Bow, Daggers, Grappler")],
+        [t("Boost gratis", "Free boost"), t("Grenade", "Grenade")],
+        [t("Map latihan", "Practice map"), t("Arena dan Dimension", "Arena and Dimension")],
+      ],
+    }),
+    halaman("ranked", "Ranked", ranked, {
+      judul: t("Panduan Ranked RIVALS", "RIVALS Ranked Guide"),
+      topik: t("Syarat, ELO, Ban & Glory", "Requirements, ELO, Bans & Glory"),
+      kartu: t("Syarat, ELO, ban, map, dan cara naik rank.", "Requirements, ELO, bans, maps and how to climb."),
+      ringkas: t("Cara membuka Ranked gratis, cara ELO dihitung, senjata yang sering di-ban, map, Glory, dan tips naik rank.", "How to unlock Ranked for free, how ELO works, which weapons get banned, maps, Glory and tips to climb."),
+      utama: { posisi: 50, ...t("Art official saat Ranked dirilis", "The official art from the Ranked release") },
+      fakta: [
+        [t("Syarat", "Requirements"), t("Level 100, 50 task, 10 kemenangan", "Level 100, 50 tasks, 10 wins")],
+        [t("Placement", "Placements"), t("10 match, paling tinggi Diamond I", "10 matches, Diamond I at most")],
+        [t("Ban", "Bans"), t("1 map dan 2 senjata per tim", "1 map and 2 weapons per team")],
+        [t("Rank teratas", "Top rank"), t("Archnemesis, 200 pemain", "Archnemesis, 200 players")],
+      ],
+    }),
+    halaman("maps-modes", "Maps & Modes", map, {
+      judul: t("Panduan Map & Mode RIVALS", "RIVALS Maps & Modes Guide"),
+      topik: t("Map Mudah, Mode & Senjatanya", "Easy Maps, Modes & Best Weapons"),
+      kartu: t("Bentuk tiap map, jebakannya, dan mode yang ada.", "Each map's layout, its traps and every mode."),
+      ringkas: t("Map mudah dan sulit, tempat yang membuatmu jatuh, senjata yang cocok, Arcade Server, dan mode bergilir.", "Easy and hard maps, where you can fall, which weapons fit, Arcade Servers and rotating modes."),
+      utama: { posisi: 50, ...t("Mode Juggernaut, dari art official", "The Juggernaut mode, from the official art") },
+      fakta: [
+        [t("Untuk pemula", "For beginners"), t("Arena, di Beginner 2v2", "Arena, in Beginner 2v2")],
+        [t("Jarak jauh", "Long range"), t("Docks dan Station", "Docks and Station")],
+        [t("Mudah jatuh", "Easy to fall"), t("Construction dan Dimension", "Construction and Dimension")],
+        [t("Map terbaru", "Newest map"), t("Split, 5 Desember 2026", "Split, 5 December 2026")],
+      ],
+    }),
+    halaman("free-keys", "Free Keys", key, {
+      judul: t("Panduan Key & Skin Gratis RIVALS", "RIVALS Free Keys & Skins Guide"),
+      topik: t("Task, Contract & Skin Ticket", "Tasks, Contracts & Skin Tickets"),
+      kartu: t("Semua cara dapat Key dan skin tanpa Robux.", "Every way to get Keys and skins without Robux."),
+      ringkas: t("26 Key di hari pertama, task harian, contract, Prize Wheel, skin gratis, dan urutan belanja Key.", "26 Keys on day one, daily tasks, contracts, Prize Wheels, free skins and what to spend Keys on."),
+      utama: { posisi: 40, ...t("Tumpukan Key, dari art official", "A pile of Keys, from the official art") },
+      fakta: [
+        [t("Hari pertama", "Day one"), t("Sampai 26 Key", "Up to 26 Keys")],
+        [t("Daily Tasks", "Daily Tasks"), t("6 Key per hari", "6 Keys per day")],
+        [t("Senjata baru", "Each new weapon"), t("2 Key dari contract", "2 Keys from contracts")],
+        [t("Skin gratis", "Free skin"), t("10 Skin Ticket", "10 Skin Tickets")],
+      ],
+    }),
+    {
+      judul: t("Key gratis secara singkat", "Free Keys at a glance"),
+      ket: t("Angkanya dari wiki komunitas, 31 Desember 2026.", "Numbers from the community wiki, 31 December 2026."),
+      baris: [
+        { nama: "Daily Tasks", kelas: "free-keys", id: "6 Key per hari: main 5 duel, eliminasi 15 pemain, dan menangkan 2 duel.", en: "6 Keys per day: play 5 duels, eliminate 15 players and win 2 duels." },
+        { nama: "Contracts", kelas: "free-keys", id: "Tiap senjata baru mengembalikan 2 Key: 1 setelah 5 menit dipakai, dan 1 dari contract pertamanya.", en: "Every new weapon pays back 2 Keys: 1 after 5 minutes of use, and 1 from its first contract." },
+        { nama: "Prize Wheel", kelas: "free-keys", id: "Dari Daily Tasks di hari ke-2, 4, 6, dan 7. Bisa berisi 4 atau 10 Key.", en: "From your Daily Tasks on days 2, 4, 6 and 7. It can hold 4 or 10 Keys." },
         { nama: t("Kode like", "Like codes"), id: "Papan di lobby menampilkan kode FREE terbaru. Hadiahnya 3 Key.", en: "The board in the lobby shows the newest FREE code. It gives 3 Keys." },
       ],
     },
@@ -284,17 +538,13 @@ export default {
       ],
     },
     {
-      judul: t("Aturan Ranked yang perlu diketahui", "Ranked rules worth knowing"),
-      ket: t("Dari patch notes Season 4 dan wiki komunitas.", "From the Season 4 patch notes and the community wiki."),
+      judul: t("Aturan Ranked yang sering mengejutkan", "Ranked rules that surprise people"),
+      ket: t("Dari patch notes Season 4 dan wiki komunitas. Selengkapnya di halaman Ranked.", "From the Season 4 patch notes and the community wiki. The Ranked page has the rest."),
       baris: [
-        { nama: "Ban", id: "Tiap tim memblokir 1 map dan 2 senjata sebelum duel mulai.", en: "Each team bans 1 map and 2 weapons before the duel starts." },
-        { nama: t("Ganti loadout", "Loadout swaps"), id: "Maksimal 2 kali per duel.", en: "Up to 2 per duel." },
-        { nama: "ELO Shield", id: "1 gratis per hari di bawah Platinum I. Terpakai di match berikutnya, menang atau kalah.", en: "1 free per day below Platinum I. It is used up by your next match, win or lose." },
-        { nama: "ELO decay", id: "Mulai Onyx I, mainkan 10 duel Ranked tiap 3 hari. Kalau tidak, ELO turun 100 per hari sampai 3.000.", en: "From Onyx I, play 10 Ranked duels every 3 days. Otherwise you lose 100 ELO per day, down to 3,000." },
-        { nama: "Party", id: "Selisih ELO dalam satu party maksimal 400, termasuk pemain yang belum punya rank.", en: "Party members can be at most 400 ELO apart, and this includes unranked players." },
-        { nama: "Nemesis", id: "Nemesis ke atas tidak bisa lagi antre 1v1 atau 2v2.", en: "Nemesis and above can no longer queue for 1v1 or 2v2." },
-        { nama: t("Keluar di tengah match", "Leaving mid-match"), id: "Dihitung kalah dan kamu tidak bisa antre selama 15 menit.", en: "Counts as a loss and locks you out of matchmaking for 15 minutes." },
-        { nama: "Aim Assist", id: "Kekuatannya dipotong 50%, dan Auto Shoot dikunci ke mode Dynamic.", en: "Its strength is cut by 50%, and Auto Shoot is locked to Dynamic." },
+        { nama: "Ban", kelas: "ranked", id: "Tiap tim memblokir 1 map dan 2 senjata. Siapkan senjata cadangan sebelum antre.", en: "Each team bans 1 map and 2 weapons. Have backup weapons ready before you queue." },
+        { nama: t("Menang tanpa ELO", "Winning without ELO"), kelas: "ranked", id: "Melawan pemain yang jauh di bawahmu bisa memberi +0 ELO. Kamu mendapat charm Stomp sebagai gantinya.", en: "Beating players far below you can give +0 ELO. You get a Stomp charm instead." },
+        { nama: "ELO decay", kelas: "ranked", id: "Dari Onyx I, mainkan 10 duel tiap 3 hari. Kalau tidak, ELO turun 100 per hari sampai 3.000.", en: "From Onyx I, play 10 duels every 3 days. Otherwise you lose 100 ELO per day, down to 3,000." },
+        { nama: t("Keluar di tengah match", "Leaving mid-match"), kelas: "ranked", id: "Dihitung kalah, dan kamu tidak bisa antre selama 15 menit.", en: "It counts as a loss, and you cannot queue for 15 minutes." },
       ],
     },
     {
@@ -308,23 +558,12 @@ export default {
         { nama: "Skin Ticket", id: "10 tiket ditukar dengan satu Skin Case atau satu skin di Daily Shop. Tiket tidak hangus antar-season.", en: "10 tickets buy one Skin Case or one skin in the Daily Shop. They carry over between seasons." },
       ],
     },
-    {
-      judul: t("Teknik gerak untuk pemula", "Movement tricks for beginners"),
-      ket: t("Tips dari pemain di wiki komunitas, bukan panduan resmi developer.", "Tips from players on the community wiki, not official developer advice."),
-      baris: [
-        { nama: "Slide jump", id: "Lari, tekan slide, lalu langsung lompat. Kamu lebih cepat dan lebih sulit ditembak.", en: "Sprint, slide, then jump right away. You move faster and are harder to hit." },
-        { nama: "Triple jump", id: "Bawa dua dari Bow, Daggers, dan Fists. Lompat, ganti senjata, lalu lompat lagi.", en: "Carry two of Bow, Daggers and Fists. Jump, swap weapons, then jump again." },
-        { nama: "Grenade boost", id: "Tahan Grenade sekitar 3 detik, lalu lompat tepat sebelum meledak dengan punggung ke arah tujuan.", en: "Hold a Grenade for about 3 seconds and jump just before it goes off, with your back to where you want to go." },
-        { nama: "Rocket jump", id: "Tembakkan RPG ke dinding dengan arah agak ke bawah saat kamu di udara.", en: "Fire the RPG at a wall, angled slightly down, while you are in the air." },
-        { nama: "Subspace jump", id: "Injak Subspace Tripmine milikmu sendiri. Kamu terlempar tinggi tanpa terkena damage.", en: "Step on your own Subspace Tripmine. It launches you high without hurting you." },
-      ],
-    },
   ],
   lain: [
     {
       soal: "kode",
-      id: ["Apa kode FREE terbaru di RIVALS?", "Lihat papan di lobby, karena kodenya berganti mengikuti jumlah like game. Hanya nomor terbaru yang jalan, dan hadiahnya 3 Key. Yang terakhir tercatat di wiki komunitas adalah FREE211, pada 18 Desember 2026. Kami belum mencobanya di dalam game."],
-      en: ["What is the newest FREE code in RIVALS?", "Check the board in the lobby, because the code changes as the game gets more likes. Only the newest number works, and it gives 3 Keys. The last one recorded on the community wiki is FREE211, on 18 December 2026. We have not tried it in the game."],
+      id: ["Apa kode FREE terbaru di RIVALS?", "Lihat papan di lobby, karena kodenya berganti mengikuti jumlah like game. Hanya nomor terbaru yang jalan, dan hadiahnya 3 Key. Di wiki komunitas, kode terakhir yang tercatat jalan adalah FREE210. Seorang editornya menulis pada 26 Desember 2026 bahwa FREE211 tidak valid. Kami belum mencobanya di dalam game."],
+      en: ["What is the newest FREE code in RIVALS?", "Check the board in the lobby, because the code changes as the game gets more likes. Only the newest number works, and it gives 3 Keys. On the community wiki, the last one listed as working is FREE210. One of its editors wrote on 26 December 2026 that FREE211 is not valid. We have not tried them in the game."],
     },
     {
       soal: "kode",
@@ -337,8 +576,24 @@ export default {
       en: ["What does the code ELBILLUG give?", "Nothing. Read it backwards and you get GULLIBLE. The code is a joke from the developers."],
     },
     {
-      id: ["Senjata apa yang sebaiknya dibeli dulu?", "Tidak ada jawaban resmi. Senjata murah seperti Spray (5 Key) dan Flare Gun (10 Key) bisa dibeli dari task pemula. Kamu bisa mencoba senjata lain di Shooting Range sebelum menabung."],
-      en: ["Which weapon should I buy first?", "There is no official answer. Cheap ones like the Spray (5 Keys) and Flare Gun (10 Keys) are covered by the beginner tasks. You can test other weapons in the Shooting Range before you save up."],
+      id: ["Senjata apa yang sebaiknya dibeli dulu?", "Tidak ada jawaban resmi. Saran kami: Scythe (40 Key) karena dash-nya berguna di mana saja, lalu Smoke Grenade (10 Key) dan Revolver (25 Key). Assault Rifle gratis cukup sebagai primary. Coba dulu di Shooting Range, senjata yang terkunci juga bisa dipakai di sana."],
+      en: ["Which weapon should I buy first?", "There is no official answer. Our advice: the Scythe (40 Keys) because its dash helps everywhere, then the Smoke Grenade (10 Keys) and Revolver (25 Keys). The free Assault Rifle is enough as a primary. Try them in the Shooting Range first, where locked weapons work too."],
+    },
+    {
+      id: ["Kenapa Advent Key saya tidak bisa dipakai?", "Beberapa pemain mengeluhkan hal yang sama pada 30 dan 31 Desember 2026. Seorang pemain menjelaskan bahwa kalendernya sudah selesai, dengan 25 Desember sebagai hari terakhir, jadi Advent Key yang tersisa tidak berguna lagi. Developer belum menulis soal ini."],
+      en: ["Why can't I use my Advent Key?", "Several players reported the same on 30 and 31 December 2026. One player explains that the calendar is over, with 25 December as its last day, so leftover Advent Keys no longer do anything. The developers have not commented."],
+    },
+    {
+      id: ["Assault Rifle atau Wildcat, mana yang lebih bagus?", "Dari dekat keduanya hampir sama cepat sejak Update 26. Dari jauh Assault Rifle lebih kuat: 6 damage di 150 studs, sedangkan Wildcat cuma 4 sejak 80 studs. Assault Rifle juga gratis."],
+      en: ["Assault Rifle or Wildcat, which is better?", "Up close they are almost equally fast since Update 26. From afar the Assault Rifle is stronger: 6 damage at 150 studs, while the Wildcat drops to 4 from 80 studs. The Assault Rifle is also free."],
+    },
+    {
+      id: ["Bisakah main Ranked tanpa Robux?", "Bisa. Capai level 100, selesaikan 50 task, menangkan 10 duel biasa, lakukan age check, dan pakai akun yang berumur minimal 30 hari. Level 100 yang paling lama."],
+      en: ["Can I play Ranked without Robux?", "Yes. Reach level 100, complete 50 tasks, win 10 normal duels, do the age check and use an account that is at least 30 days old. Level 100 takes the longest."],
+    },
+    {
+      id: ["Berapa HP pemain di RIVALS?", "150. Karena itu satu headshot Sniper (150 damage) langsung mengeliminasi, dan Assault Rifle butuh 13 tembakan ke badan dari dekat."],
+      en: ["How much health do players have in RIVALS?", "150. That is why one Sniper headshot (150 damage) eliminates at once, and the Assault Rifle needs 13 body shots up close."],
     },
     {
       id: ["Apa yang membuat akun RIVALS dibanned?", "Developer menyebut script, FFlags, memetakan ulang input untuk mendapat aim assist, dan melewati efek Flashbang atau Smoke Grenade sebagai alasan ban permanen."],
@@ -353,6 +608,13 @@ export default {
       en: ["Where can I play RIVALS?", "On PC, phones, tablets, Xbox and PlayStation 5 through Roblox."],
     },
   ],
+  panduan: {
+    ket: t("Sebagian besar angka senjata, map, dan task berasal dari wiki yang ditulis para pemain ini. Kalimatnya tulisan kami sendiri.", "Most weapon, map and task numbers come from this wiki, written by players. The wording is our own."),
+    daftar: [
+      { nama: "Roblox Rivals Wiki", url: "https://robloxrivals.fandom.com/wiki/Roblox_Rivals_Wiki", oleh: "RIVALS Wiki editors (CC BY-SA)", waktu: "2026-12", kelas: ["primary-weapons", "secondary-melee", "utility", "movement", "ranked", "maps-modes", "free-keys"],
+        id: "stat senjata, patch notes, map, task, dan teknik gerak", en: "weapon stats, patch notes, maps, tasks and movement techs" },
+    ],
+  },
   gambar: [],
   sumberUpdate: {
     url: "https://discord.gg/ngUdx22",
@@ -370,6 +632,10 @@ export default {
     { waktu: "2026-12-12T02:06:00Z", besar: true, kode: ["COMMUNITY29"],
       id: ["Festive Event 2026", "Rivalsmas dimulai, lengkap dengan Advent Calendar. Event ini berjalan sampai 9 Januari 2027."],
       en: ["2026 Festive Event", "Rivalsmas begins, complete with an Advent Calendar. The event runs until 9 January 2027."],
+      rincian: {
+        id: ["Update 26 (menurut wiki komunitas): Sniper membidik 25% lebih lambat", "Wildcat (wiki): damage 9 jadi 8, dan kecepatan gerak +5% jadi -5%", "Knife (wiki): jangkauan serangan berat 7 jadi 8 studs", "Uzi (wiki): damage terendahnya kini di 125 studs, dari 100"],
+        en: ["Update 26 (according to the community wiki): the Sniper aims 25% slower", "Wildcat (wiki): damage 9 to 8, and move speed +5% to -5%", "Knife (wiki): heavy attack reach 7 to 8 studs", "Uzi (wiki): its lowest damage now starts at 125 studs, up from 100"],
+      },
       gambar: gambar("rivalsmas", "Art resmi Festive Event RIVALS: satu karakter membeku di dalam es dan satu lagi memegang Freeze Ray", "Official RIVALS Festive Event art: one character frozen in ice and another holding a Freeze Ray") },
     { waktu: "2026-12-05T02:00:00Z", besar: true, kode: [],
       id: ["Map Split", "Split adalah map baru keempat dan terakhir dari rangkaian map Season 4."],
