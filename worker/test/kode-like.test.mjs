@@ -34,6 +34,23 @@ test("kode like Survive Dr Doom mati tepat di batas like yang ditulis papan resm
   assert.deepEqual([ada(11999, "10klikes"), ada(12000, "10klikes"), ada(12999, "11klikes"), ada(13000, "11klikes")], [false, true, false, true]);
   assert.deepEqual([ada(11183, "9klikes"), ada(11183, "8klikes"), ada(11183, "2.5klikes"), ada(11183, "goodluck")], [true, true, true, false]);
   for (const d of [null, {}, { game: {} }, { game: { "survive-dr-doom": { like: "11183" } } }]) assert.equal(kodeLikeHabis(d).size, 0);
-  assert.equal(habis(99999).has("blind-but-dangerous:1500likes"), false); // aturannya sendiri: KODE_LIKE
+  // Batasnya tetap dari papan resminya (2.000 like), dan angka like satu game tak mematikan kode game lain.
+  assert.ok([...habis(99999)].every((k) => k.startsWith("survive-dr-doom:")));
   assert.ok(gabungLike(null, { data: [{ id: UMUR_LIKE["survive-dr-doom"].universeId, upVotes: 11183 }] }).game["survive-dr-doom"]);
+});
+
+// Dulu game KODE_LIKE sengaja tak ikut kodeLikeHabis: kodenya dianggap cuma hasil hitungan situs, jadi tak ada yang perlu
+// dimatikan. Ternyata Roblox Den juga mencatatnya, dan telat: 31 Des 2026 `32klikes` masih aktif di sana pada 33.119 like.
+// Aturan developernya "the previous like code expires when a new one drops", jadi umurnya satu langkah.
+test("kode like otomatis mati begitu kode berikutnya keluar, yang sedang berlaku tak pernah ikut", () => {
+  const habis = (like) => kodeLikeHabis({ game: { "blind-but-dangerous": { like, waktu: "2026-12-31T10:17:00Z" } } });
+  const ada = (like, k) => habis(like).has(`blind-but-dangerous:${k}`);
+  assert.deepEqual(["32klikes", "32500likes", "32.5klikes", "12klikes", "1500likes"].map((k) => ada(33119, k)), [true, true, true, true, true]);
+  assert.deepEqual(["33klikes", "33500likes", "xmasupdate", "10mvisits"].map((k) => ada(33119, k)), [false, false, false, false]);
+  assert.deepEqual([ada(32499, "32klikes"), ada(32500, "32klikes"), ada(33499, "33klikes"), ada(33500, "33klikes")], [false, true, false, true]);
+  for (const like of [1499, 1500, 1999, 2000, 29720, 33000, 33119, 33499, 33500]) {
+    const kini = hitungKodeLike(like, A);
+    if (kini) assert.equal(ada(like, kini.kode.toLowerCase()), false, `${like}: ${kini.kode} sedang berlaku`);
+  }
+  assert.equal(habis(1999).size, 0);
 });
