@@ -2,6 +2,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
+import { lajuBaris } from "../src/lib/laju-baris.mjs";
 
 const baca = (f) => readFileSync(new URL(`../src/components/${f}.astro`, import.meta.url), "utf8");
 const beranda = baca("HomePage"), jalan = baca("BarisJalan");
@@ -43,4 +44,11 @@ test("halaman Update & Event memakai baris \"Berakhir segera\" yang sama dengan 
   assert.match(feed, /<Kartu class="fp-end" data-berakhir=/); // dibuang skrip barisnya begitu event-nya lewat
   assert.match(beranda, /<li data-berakhir=/);
   assert.match(halaman, /loadBerakhirSegera\(lang, \{ feed: feed\.items, mobile: cat\.games, roblox \}\)/);
+});
+
+test("baris berjalan: makin panjang makin cepat, tapi ada batasnya", () => {
+  assert.match(jalan, /\* lajuBaris\(lebar, el\.clientWidth\)/);
+  assert.equal(lajuBaris(900, 1200), 32); assert.equal(lajuBaris(2400, 1200), 32);
+  assert.ok(lajuBaris(6000, 1200) > 45 && lajuBaris(12000, 1200) > lajuBaris(6000, 1200));
+  assert.equal(lajuBaris(60000, 1200), 100); assert.equal(lajuBaris(60000, 375), 60);
 });
