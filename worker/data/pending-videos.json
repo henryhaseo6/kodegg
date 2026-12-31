@@ -1,153 +1,6 @@
 [
   {
     "platform": "ROBLOX",
-    "id": "ascendia-online",
-    "name": "Ascendia Online",
-    "displayName": "[🎄XMAS] Ascendia Online",
-    "slug": "ascendia-online",
-    "players": 10177,
-    "redeemNote": null,
-    "alias": null,
-    "rank": 10177,
-    "newCodes": [
-      {
-        "code": "NEWYEARS",
-        "reward": "3x droprates 1 hour + 3x marks 1 hour + 3x xpboost 1 hour",
-        "sejak": "2026-12-31T13:55:40.796Z",
-        "endsAt": "2027-01-03T13:55:40Z",
-        "resmi": true,
-        "date": "2026-12-31T13:55:40.796Z"
-      }
-    ],
-    "activeCount": 10,
-    "fetchedAt": "2026-12-31T15:01:41.978Z",
-    "kodeResmi": [
-      "NEWYEARS",
-      "LASTXMASRESTART",
-      "ZEUSXMAS",
-      "ZeusFix",
-      "500CCU",
-      "400CCU",
-      "Wrath",
-      "FADE",
-      "WhoDecidedThat",
-      "Sunshine"
-    ],
-    "allCodes": [
-      "ZEUSXMAS",
-      "ZeusFix",
-      "LASTXMASRESTART",
-      "ANUBISFIX",
-      "FLOOR3NEW",
-      "ANUBIS",
-      "GOATEDCOMMUNITY",
-      "Sunshine",
-      "WhoDecidedThat",
-      "FADE",
-      "Wrath",
-      "500CCU",
-      "400CCU",
-      "NEWYEARS"
-    ],
-    "displayCodes": [
-      {
-        "code": "NEWYEARS",
-        "reward": "3x droprates 1 hour + 3x marks 1 hour + 3x xpboost 1 hour",
-        "isNew": true,
-        "endsAt": "2027-01-03T13:55:40Z"
-      },
-      {
-        "code": "LASTXMASRESTART",
-        "reward": "10 Race Spins, 10 Lineage Spins, 5 Blessing Spins, 3x Drops for 1 Hour",
-        "isNew": false
-      },
-      {
-        "code": "ZEUSXMAS",
-        "reward": "5 Race Spins, 5 Lineage Spins, 3 Blessing Spins",
-        "isNew": false
-      },
-      {
-        "code": "ZeusFix",
-        "reward": "10 Race Spins, 10 Lineage Spins, 3 Blessing Spins, 3x Drops for 20 Minutes",
-        "isNew": false
-      },
-      {
-        "code": "500CCU",
-        "reward": "10 Race, 10 Lineage & 3 Blessing Spins",
-        "isNew": false
-      },
-      {
-        "code": "400CCU",
-        "reward": "5 Race Spins",
-        "isNew": false
-      },
-      {
-        "code": "Wrath",
-        "reward": "3 Blessing Spins",
-        "isNew": false
-      },
-      {
-        "code": "FADE",
-        "reward": "3x Drop Rate (1 Hour)",
-        "isNew": false
-      },
-      {
-        "code": "WhoDecidedThat",
-        "reward": "2 Blessing Spins",
-        "isNew": false
-      },
-      {
-        "code": "Sunshine",
-        "reward": "5 Race & 5 Lineage Spins",
-        "isNew": false
-      }
-    ],
-    "descCodes": [
-      {
-        "code": "NEWYEARS",
-        "reward": "3x droprates 1 hour + 3x marks 1 hour + 3x xpboost 1 hour",
-        "isNew": true,
-        "endsAt": "2027-01-03T13:55:40Z"
-      },
-      {
-        "code": "LASTXMASRESTART",
-        "reward": "10 Race Spins, 10 Lineage Spins, 5 Blessing Spins, 3x Drops for 1 Hour",
-        "isNew": false
-      },
-      {
-        "code": "ZEUSXMAS",
-        "reward": "5 Race Spins, 5 Lineage Spins, 3 Blessing Spins",
-        "isNew": false
-      },
-      {
-        "code": "ZeusFix",
-        "reward": "10 Race Spins, 10 Lineage Spins, 3 Blessing Spins, 3x Drops for 20 Minutes",
-        "isNew": false
-      },
-      {
-        "code": "500CCU",
-        "reward": "10 Race, 10 Lineage & 3 Blessing Spins",
-        "isNew": false
-      },
-      {
-        "code": "400CCU",
-        "reward": "5 Race Spins",
-        "isNew": false
-      },
-      {
-        "code": "Wrath",
-        "reward": "3 Blessing Spins",
-        "isNew": false
-      },
-      {
-        "code": "FADE",
-        "reward": "3x Drop Rate (1 Hour)",
-        "isNew": false
-      }
-    ]
-  },
-  {
-    "platform": "ROBLOX",
     "id": "anime-expeditions",
     "name": "Anime Expeditions",
     "displayName": "[UPDATE 6.0❄️] Anime Expeditions",
@@ -532,6 +385,84 @@
       {
         "code": "MULTIUNBOX",
         "reward": "",
+        "isNew": false
+      }
+    ]
+  },
+  {
+    "platform": "ROBLOX",
+    "id": "supes",
+    "name": "SUPES",
+    "displayName": "SUPES [BOMBSITE + STORM]",
+    "slug": "supes",
+    "players": 4117,
+    "redeemNote": null,
+    "alias": null,
+    "rank": 4117,
+    "newCodes": [
+      {
+        "code": "NEWYEAR2027",
+        "reward": "",
+        "firstSeenAt": "2026-12-31T22:01:44.865Z",
+        "resmi": true,
+        "date": "2026-12-31T22:01:44.865Z"
+      }
+    ],
+    "activeCount": 7,
+    "fetchedAt": "2026-12-31T22:01:44.865Z",
+    "kodeResmi": [
+      "NEWYEAR2027",
+      "XMAS",
+      "7000LIKES",
+      "2500LIKES"
+    ],
+    "allCodes": [
+      "XMAS",
+      "NEWYEAR2027",
+      "7000LIKES",
+      "2500LIKES"
+    ],
+    "displayCodes": [
+      {
+        "code": "NEWYEAR2027",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "XMAS",
+        "reward": "$20,000, 40 Gems, 3 Rokakaka, 3 Pure V samples, 3 Stabilizers, 6 V vials, 1 Lump of Coal",
+        "isNew": false
+      },
+      {
+        "code": "7000LIKES",
+        "reward": "$25,000, 50 Gems, 3 Rokakaka, 4 Pure V samples, 4 Stabilizers, 8 V vials",
+        "isNew": false
+      },
+      {
+        "code": "2500LIKES",
+        "reward": "$15,000, 30 Gems, 2 Rokakaka, 2 Pure V samples, 2 Stabilizers, 4 V vials",
+        "isNew": false
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "NEWYEAR2027",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "XMAS",
+        "reward": "$20,000, 40 Gems, 3 Rokakaka, 3 Pure V samples, 3 Stabilizers, 6 V vials, 1 Lump of Coal",
+        "isNew": false
+      },
+      {
+        "code": "7000LIKES",
+        "reward": "$25,000, 50 Gems, 3 Rokakaka, 4 Pure V samples, 4 Stabilizers, 8 V vials",
+        "isNew": false
+      },
+      {
+        "code": "2500LIKES",
+        "reward": "$15,000, 30 Gems, 2 Rokakaka, 2 Pure V samples, 2 Stabilizers, 4 V vials",
         "isNew": false
       }
     ]

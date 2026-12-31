@@ -1,8 +1,7 @@
 {
  "date": "2026-12-31",
- "todayCount": 61,
+ "todayCount": 62,
  "posted": {
-  "anime-astral-simulator:MINIUPDATE17.5": true,
   "anime-astral-simulator:SERVERBOOSTS": true,
   "anime-astral-simulator:FIXERGIGS": true,
   "anime-astral-simulator:OVERCLOCK": true,
@@ -4001,9 +4000,18 @@
   "volleyballlegends:COAL_MAN_OR_BUST": true,
   "volleyballlegends:DEMOCHI": true,
   "roll-for-cars:HESOYAM": true,
-  "roll-for-cars:ROCKETMAN": true
+  "roll-for-cars:ROCKETMAN": true,
+  "ascendia-online:NEWYEARS": true
  },
  "log": [
+  {
+   "at": "2026-12-31T22:22:04.773Z",
+   "game": "ascendia-online",
+   "name": "Ascendia Online",
+   "videoId": "J9hEHl8C27c",
+   "title": "Ascendia Online Codes (January 2027) 🎁 New Codes — Updated January 1, 2027 | KodeGG",
+   "mode": "upload"
+  },
   {
    "at": "2026-12-31T22:08:14.331Z",
    "game": "roll-for-cars",
@@ -6397,14 +6405,6 @@
    "name": "Fish For Space Animals",
    "videoId": "WPsvY400k0A",
    "title": "Fish For Space Animals Codes (December 2026) 🎁 New Codes — Updated December 27, 2026 | KodeGG",
-   "mode": "upload"
-  },
-  {
-   "at": "2026-12-27T15:21:34.482Z",
-   "game": "pull-a-seed",
-   "name": "Pull a Seed",
-   "videoId": "XArUOGR4Qr4",
-   "title": "Pull a Seed Codes (December 2026) 🎁 New Codes — Updated December 27, 2026 | KodeGG",
    "mode": "upload"
   }
  ],
