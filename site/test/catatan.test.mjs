@@ -1595,17 +1595,18 @@ test("STAY ALIVE: lima kode resmi, POOL diragukan, titik di kodenya utuh, dan an
   for (const t of c.tabel) t.data.en.forEach((r, i) => r.forEach((x, k) => assert.equal(n(t.data.id[i][k]), n(x), x)));
 });
 
-test("SUPES: sepuluh kode resmi, yang lewat seminggu diragukan, gambarnya ada, dan angkanya sama di dua bahasa", async () => {
+test("SUPES: sebelas kode resmi, yang lewat seminggu diragukan, gambarnya ada, dan angkanya sama di dua bahasa", async () => {
   const { existsSync } = await import("node:fs");
   const { pesanManual } = await import("../../worker/src/pengumuman-manual.mjs");
   const { kodeDiscord } = await import("../../worker/src/sources/discord-resmi.mjs");
   const c = catatanGame("supes"), manual = pesanManual().filter((p) => p.game === "supes"), resmi = manual.filter((p) => !p.mati).flatMap((p) => p.kode.map((k) => k.code));
-  assert.equal(resmi.length, 10);
+  assert.equal(resmi.length, 11);
   assert.deepEqual(manual.filter((p) => p.mati).flatMap((p) => p.kode.map((k) => k.code)), ["BOMBSITE"]);
   // BOMBSITE dibaca bot langsung dari #updates; di daftar manual cuma ada laporan pemain bahwa kode itu sudah mati.
-  assert.deepEqual(c.update.flatMap((u) => u.kode).sort(), [...resmi, "BOMBSITE"].sort());
+  // 15KLIKES cuma ada di deskripsi Roblox, bukan bagian dari satu update.
+  assert.deepEqual(c.update.flatMap((u) => u.kode).sort(), [...resmi.filter((k) => k !== "15KLIKES"), "BOMBSITE"].sort());
   const aktif = kodeDiscord({ pesan: [] }, { platform: "roblox", now: Date.parse("2026-12-25T09:00:00Z"), manual }).aktif.get("supes");
-  assert.deepEqual(aktif.filter((k) => !k.cekKuota).map((k) => k.code).sort(), ["2500LIKES", "7000LIKES", "CHRISTMAS", "ROKA", "XMAS"]);
+  assert.deepEqual(aktif.filter((k) => !k.cekKuota).map((k) => k.code).sort(), ["15KLIKES", "2500LIKES", "7000LIKES", "CHRISTMAS", "ROKA", "XMAS"]);
   for (const u of [...c.update, ...c.mendatang]) if (u.gambar) assert.ok(existsSync(new URL(`../public${u.gambar.src}`, import.meta.url)), u.gambar.src);
   const n = (s) => (s.match(/\d[\d.,]*\d|\d/g) ?? []).map((x) => x.replace(/[.,]/g, "")).sort().join(" ");
   for (const t of c.angka) for (const b of t.baris) assert.equal(n(b.id), n(b.en), b.nama.en ?? b.nama);

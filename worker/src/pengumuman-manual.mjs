@@ -653,6 +653,10 @@ export const PENGUMUMAN_MANUAL = [
   // Hadiah kode SUPES dari kartu "Codes" di Trello resminya (file ekspor dari pemilik situs, 27 Des 2026).
   { game: "supes", platform: "roblox", waktu: "2026-12-24T19:46:00Z", server: "SUPES #updates", url: null, dariTeks: true,
     teks: "USE CODE BOMBSITE AND XMAS", kode: [{ code: "XMAS", reward: "$20,000, 40 Gems, 3 Rokakaka, 3 Pure V samples, 3 Stabilizers, 6 V vials, 1 Lump of Coal" }] },
+  // 15KLIKES dari deskripsi resmi di Roblox (berubah 31 Des 22.01 UTC). "Previous" = kode target like yang terakhir dibuka, bukan kode mati:
+  // kodenya sendiri ada di baris NEW CODES. Hadiahnya tidak disebut. NEWYEAR2027 di baris yang sama sudah dibaca bot.
+  { game: "supes", platform: "roblox", waktu: "2026-12-31T22:01:44Z", server: "SUPES (deskripsi resmi di Roblox)", url: "https://www.roblox.com/games/83200528182906/", dariTeks: true,
+    teks: "NEW CODES: NEWYEAR2027, 15KLIKES\nNew Code @ 25K LIKES (Previous: 15KLIKES)", kode: [{ code: "15KLIKES" }] },
   // BOMBSITE (diumumkan 24 Des 19.46 UTC): di #questions dan #general, tujuh pemain berbeda melapor "expired" sejak 25 Des 10.48 UTC,
   // terakhir 27 Des 00.44; cuma satu bilang masih bisa (25 Des 13.08). Ekspor pemilik situs 27 Des. XMAS masih disebut jalan, dibiarkan.
   { game: "supes", platform: "roblox", waktu: "2026-12-27T00:44:00Z", server: "SUPES #questions (laporan pemain)", url: null, dariTeks: true, mati: true,
