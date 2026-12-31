@@ -10631,6 +10631,109 @@
    },
    "mati": [],
    "ragu": []
+  },
+  "1588261119817154642": {
+   "sidik": "2dbb03b82a18",
+   "versi": 2,
+   "waktu": "2026-12-31T18:31:33.322Z",
+   "kode": [],
+   "hadiah": {},
+   "mati": [],
+   "ragu": []
+  },
+  "1588261151320440969": {
+   "sidik": "54967c4cd348",
+   "versi": 2,
+   "waktu": "2026-12-31T18:31:33.322Z",
+   "kode": [
+    "STOP_GIVING_ME_COAL_MAN"
+   ],
+   "hadiah": {
+    "stop_giving_me_coal_man": "100 normal spins"
+   },
+   "mati": [],
+   "ragu": [],
+   "tinjau": {
+    "stop_giving_me_coal_man": "kode"
+   }
+  },
+  "1588261188410675345": {
+   "sidik": "899e3ade76be",
+   "versi": 2,
+   "waktu": "2026-12-31T18:31:33.322Z",
+   "kode": [
+    "NEW_YEAR_SLOT",
+    "SPIN_INTO_2027",
+    "SO_MANY_STYLES",
+    "ONE_HUNDRED_SPINS",
+    "COAL_MAN_OR_BUST",
+    "SOLD_OUT_AGAIN",
+    "ROLL_FASTER",
+    "STOP_GIVING_ME_COAL_MAN"
+   ],
+   "hadiah": {
+    "new_year_slot": "1 Style Slot",
+    "spin_into_2027": "5 Lucky Style Spins",
+    "so_many_styles": "5 Lucky Style Spins",
+    "one_hundred_spins": "100 Normal Style Spins",
+    "coal_man_or_bust": "5 Lucky Style Spins",
+    "sold_out_again": "5 Lucky Style Spins",
+    "roll_faster": "5 Lucky Style Spins",
+    "stop_giving_me_coal_man": "100 Normal Style Spins"
+   },
+   "mati": [],
+   "ragu": []
+  },
+  "1588261268316360898": {
+   "sidik": "16cba0709007",
+   "versi": 2,
+   "waktu": "2026-12-31T18:31:33.322Z",
+   "kode": [],
+   "hadiah": {},
+   "mati": [],
+   "ragu": []
+  },
+  "1588261357072031872": {
+   "sidik": "4c3078ec32db",
+   "versi": 2,
+   "waktu": "2026-12-31T18:31:33.322Z",
+   "kode": [
+    "YOU_BROKE_CLANS"
+   ],
+   "hadiah": {
+    "you_broke_clans": "5 FREE LUCKY STYLE SPINS"
+   },
+   "mati": [],
+   "ragu": []
+  },
+  "1588261555643088997": {
+   "sidik": "b0638a26ba6c",
+   "versi": 2,
+   "waktu": "2026-12-31T18:31:33.322Z",
+   "kode": [
+    "NEW_YEAR_SLOT",
+    "SPIN_INTO_2027",
+    "SO_MANY_STYLES",
+    "ONE_HUNDRED_SPINS",
+    "COAL_MAN_OR_BUST",
+    "SOLD_OUT_AGAIN",
+    "ROLL_FASTER",
+    "STOP_GIVING_ME_COAL_MAN",
+    "YOU_BROKE_CLANS"
+   ],
+   "hadiah": {
+    "new_year_slot": "1 Style Slot",
+    "spin_into_2027": "5 Lucky Style Spins",
+    "so_many_styles": "5 Lucky Style Spins",
+    "one_hundred_spins": "100 Normal Style Spins",
+    "coal_man_or_bust": "5 Lucky Style Spins",
+    "sold_out_again": "5 Lucky Style Spins",
+    "roll_faster": "5 Lucky Style Spins",
+    "stop_giving_me_coal_man": "100 Normal Style Spins",
+    "you_broke_clans": "5 Lucky Style Spins"
+   },
+   "mati": [],
+   "ragu": []
   }
  }
 }
