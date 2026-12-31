@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T04:07:17.625Z",
+ "updatedAt": "2026-12-31T04:12:01.858Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -6265,6 +6265,20 @@
   ],
   "hi3": [
    {
+    "id": "1588046685785817232",
+    "waktu": "2026-12-31T03:04:04.228Z",
+    "url": "https://discord.com/channels/418652140454674432/438184521603743745/1588029949909139516",
+    "jenis": "event",
+    "judul": {
+     "id": "Login event dan Outfit Supply hadir mulai 1 Januari",
+     "en": "Login event and Outfit Supply arrive from 1 January"
+    },
+    "isi": {
+     "id": "Mulai 1 Januari, login event, Outfit Supply, dan konten lainnya tersedia untuk waktu terbatas. Rinciannya ada di pengumuman dalam game.",
+     "en": "From 1 January, a login event, Outfit Supply, and more are available for a limited time. Details are in the in-game announcements."
+    }
+   },
+   {
     "id": "1585162459868696631",
     "waktu": "2026-12-23T04:09:20.580Z",
     "url": "https://discord.com/channels/418652140454674432/438184521603743745/1585147273355071498",
@@ -7720,8 +7734,8 @@
    {
     "id": "1587470607598096500",
     "waktu": "2026-12-28T16:00:33.712Z",
-    "url": "https://discord.com/channels/342452785658331137/499431303482179584/1587138196771442811",
-    "jenis": "event",
+    "url": "https://discord.com/channels/342452785658331137/499431303482179584/1588044192771219609",
+    "jenis": "update",
     "sampai": "2027-02-07",
     "judul": {
      "id": "M8 Pass",
@@ -7729,7 +7743,7 @@
     },
     "isi": {
      "id": "M8 Pass berlangsung 1 Januari sampai 7 Februari. Di Level 45 kamu mendapat Alpha \"Nazar Sentinel\" gratis, dan membeli pass langsung memberi Freya \"Ardent Blaze\".",
-     "en": "The M8 Pass runs from 1 January to 7 February. At Level 45 you get Alpha \"Nazar Sentinel\" for free, and buying the pass gives you Freya \"Ardent Blaze\" right away."
+     "en": "The M8 Pass runs from 1 January to 7 February. At Level 45 you get Alpha \"Nazar Sentinel\" for free, and buying the pass gives Freya \"Ardent Blaze\" right away."
     },
     "rincian": {
      "id": [
@@ -7737,14 +7751,20 @@
       "Freya \"Blaze of Dawn\": terbuka di Pass Level 75",
       "Tukar skin: dengan harga lebih tinggi, skin Epic dan Prime M8 Freya bisa ditukar dengan set skin Epic dan Prime dari M4 atau M5 pilihanmu",
       "Freya Figurine: hadiah eksklusif M8, didapat di Level 150",
-      "Hadiah lain: ada hadiah eksklusif M8 lainnya dengan total nilai lebih dari 20.000 Diamonds"
+      "Hadiah lain: ada hadiah eksklusif M8 lainnya dengan total nilai lebih dari 20.000 Diamonds",
+      "Growth Funds: 3 fund dibeli terpisah dengan Diamonds, hadiahnya didapat saat mencapai level Pass yang disyaratkan",
+      "Upgraded Rebate Fund: semua Diamonds yang dipakai membelinya kembali, plus bonus M8 Pass EXP",
+      "Banner of Morale Fund: total Banner of Morale ×14 dan M8 Card Token ×6. Lucky Gift Fund: total Lucky Gift Token ×700 dan M8 Card Token ×6"
      ],
      "en": [
       "Alpha \"Nazar Sentinel\": a new skin, free at Level 45",
       "Freya \"Blaze of Dawn\": unlocked at Pass Level 75",
-      "Skin swap: for a higher price, Freya's M8 Epic and Prime skin rewards can be swapped for the Epic and Prime skin set from your choice of M4 or M5",
-      "Freya Figurine: an M8-exclusive physical reward, earned at Level 150",
-      "Other rewards: more M8-exclusive rewards, with a total value of over 20,000 Diamonds"
+      "Skin exchange: for a higher price, the M8 Freya Epic and Prime skins can be exchanged for your choice of the Epic and Prime skin set from M4 or M5",
+      "Freya Figurine: an M8 exclusive reward, earned at Level 150",
+      "Other rewards: more M8 exclusive rewards with a total value of over 20,000 Diamonds",
+      "Growth Funds: 3 funds are bought separately with Diamonds, and rewards are earned at the required Pass levels",
+      "Upgraded Rebate Fund: all Diamonds spent on it are returned, plus bonus M8 Pass EXP",
+      "Banner of Morale Fund: Banner of Morale ×14 and M8 Card Token ×6 in total. Lucky Gift Fund: Lucky Gift Token ×700 and M8 Card Token ×6 in total"
      ]
     }
    },
@@ -17432,7 +17452,11 @@
   "1588034375742922823": "fbbe292ebc14",
   "1588039517745586187": "c6322866a992",
   "1588039477673328692": "dfc2275e414c",
-  "1588041966925389934": "0abe6047d51c"
+  "1588041966925389934": "0abe6047d51c",
+  "1588046685785817232": "ec1d433ba9c9",
+  "1588046695055364198": "b69a9671776e",
+  "1588046755436568637": "16334313ab46",
+  "1588046347485839544": "2c28b7db8680"
  },
  "grupPada": [
   "2026-12-30T10:07:10.068Z",
