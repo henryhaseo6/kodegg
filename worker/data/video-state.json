@@ -1,8 +1,7 @@
 {
  "date": "2026-12-31",
- "todayCount": 48,
+ "todayCount": 49,
  "posted": {
-  "anime-astral-simulator:MINI10.5": true,
   "anime-astral-simulator:AUTOENTERGAMEMODE": true,
   "anime-astral-simulator:GAMEBOOSTS": true,
   "anime-astral-simulator:NENHXH": true,
@@ -4001,9 +4000,18 @@
   "animeadventures:SORRY4SHUTDOWN": true,
   "animeadventures:DUNGEONREWORK": true,
   "promo:SPIDERCOLA": true,
-  "wos:bye2026": true
+  "wos:bye2026": true,
+  "gi:genshin2026radio": true
  },
  "log": [
+  {
+   "at": "2026-12-31T18:49:04.687Z",
+   "game": "gi",
+   "name": "Genshin Impact",
+   "videoId": "ZydS-CL3ajM",
+   "title": "Genshin Impact Codes (January 2027) 🎁 New Codes — Updated January 1, 2027 | KodeGG",
+   "mode": "upload"
+  },
   {
    "at": "2026-12-31T18:24:49.318Z",
    "game": "wos",
@@ -6397,14 +6405,6 @@
    "name": "+1 Huss Training",
    "videoId": "3fzoXYgo1Nk",
    "title": "+1 Huss Training Codes (December 2026) 🎁 Kode Terbaru Update 27 Desember 2026 — KodeGG",
-   "mode": "upload"
-  },
-  {
-   "at": "2026-12-27T08:48:50.848Z",
-   "game": "akayuki-steel-blossoms-red",
-   "name": "AKAYUKI: Steel Blossoms Red",
-   "videoId": "nelE32kepuI",
-   "title": "AKAYUKI: Steel Blossoms Red Codes (December 2026) 🎁 Kode Terbaru Update 27 Desember 2026 — KodeGG",
    "mode": "upload"
   }
  ],
