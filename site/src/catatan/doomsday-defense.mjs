@@ -6,7 +6,7 @@
 // Dua pesan #codes dari 17 dan 19 Des diedit menjadi "expired" pada 30 Des 17.11 UTC: UpdateOne, DoIwannaknow, NEWLOBBY, dan AllAges
 // mati. Pesan kode lainnya tidak diedit, jadi tetap aktif.
 // Isi lengkap Update Log 3.0 di dalam game belum kami lihat: daftar di entri Update 3 dari layar game, wiki, dan catatan patch.
-// Tier list 31 Des (gambar Overall dan Support/Buff): versi unit dikenali dari warna bingkai (putih = Multiversal, toska = Secret) dan nama yang terpotong (= sudah evolusi).
+// Tier list 31 Des (gambar Overall, Support/Buff, dan Beginner): versi unit dikenali dari warna bingkai (putih = Multiversal, toska = Secret) dan nama yang terpotong (= sudah evolusi).
 // Formulir lowongan staf dan bundle berbayar dilewati. Tak ada yang diuji di dalam game.
 import { topik, g } from "./doomsday-topik.mjs";
 const t = (id, en) => ({ id, en });
@@ -25,8 +25,11 @@ export default {
   },
   gambarMilik: "Doomsday Defense",
   gambarAsal: t("dari halaman resminya di Roblox, serta screenshot pemain di Discord resminya", "comes from its official Roblox page and player screenshots on its official Discord"),
-  diperbarui: "2026-12-31T17:36:00Z",
+  diperbarui: "2026-12-31T20:16:00Z",
   revisi: [
+    { waktu: "2026-12-31T20:16:00Z", di: ["panduan", "superior"],
+      id: "Diperbarui: unit terbaik untuk pemula memakai daftar 31 Desember. Red Comrade masuk A, Smoke Acrobat dan Phase Thief masuk B, sedangkan Stone Titan dan Crimson Merc turun dari B ke C.",
+      en: "Updated: the best units for beginners now follow the 31 December list. Red Comrade enters in A, Smoke Acrobat and Phase Thief in B, while Stone Titan and Crimson Merc drop from B to C." },
     { waktu: "2026-12-31T17:36:00Z", di: ["panduan", "superior"],
       id: "Ditambah: tier list 31 Desember dengan unit Update 3. Billionaire (Superior) masuk Top 3, Golden Guardian (Solar Ascendant) turun dari A ke C, dan peringkat support ikut diperbarui.",
       en: "Added: the 31 December tier list with the Update 3 units. Billionaire (Superior) is in the Top 3, Golden Guardian (Solar Ascendant) drops from A to C, and the support ranking is updated too." },
@@ -185,13 +188,14 @@ export default {
     {
       judul: t("Unit terbaik untuk pemula", "Best units for beginners"),
       ket: t(
-        "Dari #tierlist di Discord resminya, 25 Desember 2026. Semuanya unit yang belum dievolusi, dipilih untuk membantumu mencapai evolusi pertama.",
-        "From #tierlist on the official Discord, 25 December 2026. All of them are unevolved units, picked to help you reach your first evolution.",
+        "Dari #tierlist di Discord resminya, 31 Desember 2026. Semuanya unit yang belum dievolusi, dipilih untuk membantumu mencapai evolusi pertama.",
+        "From #tierlist on the official Discord, 31 December 2026. All of them are unevolved units, picked to help you reach your first evolution.",
       ),
       baris: [
         { nama: "S", id: "Golden Guardian, Polarity, Inferno, Storm Bringer.", en: "Golden Guardian, Polarity, Inferno, Storm Bringer." },
-        { nama: "A", id: "Laser Eye, Phantom Maiden.", en: "Laser Eye, Phantom Maiden." },
-        { nama: "B", id: "Stone Titan, Crimson Merc.", en: "Stone Titan, Crimson Merc." },
+        { nama: "A", id: "Laser Eye, Phantom Maiden, Red Comrade.", en: "Laser Eye, Phantom Maiden, Red Comrade." },
+        { nama: "B", id: "Smoke Acrobat, Phase Thief.", en: "Smoke Acrobat, Phase Thief." },
+        { nama: "C", id: "Stone Titan, Crimson Merc.", en: "Stone Titan, Crimson Merc." },
         { nama: "D", id: "Elastic Genius, Feral Berserker.", en: "Elastic Genius, Feral Berserker." },
       ],
     },
