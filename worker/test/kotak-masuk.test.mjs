@@ -197,3 +197,11 @@ test("gift card Roblox: tak dicatat sebagai kode dan tak dikirimi email, kode ga
   assert.deepEqual(perluCek([p], DASAR), []);
   assert.deepEqual(b.kode.map((k) => k.code), ["WINTERTRENCH"]);
 });
+
+test("Build an Army! pindah server: server baru = gamenya, server lama cuma kalau menyebut namanya", () => {
+  const isi = "DISCORD for 20 min x2Cash\nPAYDAY for 5 min x2Cash\nLUCKYBOOTS for 5 min 2× Luck";
+  const game = (guild, t) => baca([forward(0, guild, t)])[0].game;
+  assert.equal(game("1584761099834757211", isi), "build-an-army");
+  assert.equal(game("1569721273779753062", isi), null);
+  assert.equal(game("1569721273779753062", `Build an Army! update\n${isi}`), "build-an-army");
+});

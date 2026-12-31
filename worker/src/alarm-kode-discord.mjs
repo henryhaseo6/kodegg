@@ -12,7 +12,7 @@
 // Satu issue per pengumuman, tak pernah dibuka ulang (penanda di body). Ditutup sendiri begitu semua
 // kodenya tercatat atau pengumumannya dimasukkan tangan (`rencanaTutup`).
 
-import { inti } from "./alarm-deskripsi.mjs";
+import { inti, tautanGame } from "./alarm-deskripsi.mjs";
 import { bukanKode, kataUmum } from "./discord-kode.mjs";
 import { cocokDikenal } from "./discord-ocr.mjs";
 import { tanpaIsi } from "./kotak-masuk.mjs";
@@ -91,16 +91,19 @@ export function perluCek(pesan, now = Date.now(), dikenal = null, tangan = null,
 }
 
 /** Judul & isi issue untuk satu pengumuman. */
-export function isiIssue({ p, alasan }, { mention = null, runUrl = null, teks = null } = {}) {
+export function isiIssue({ p, alasan }, { mention = null, runUrl = null, teks = null, roblox = null } = {}) {
   const nama = p.server ?? p.channelAsal ?? p.game ?? "Discord";
   const kanal = p.channelAsal?.includes("#") ? `#${p.channelAsal.split("#").at(-1)}` : "";
   const lolos = (p.kode ?? []).map((k) => `\`${k.code}\`${k.game && k.game !== p.game ? ` (${k.game})` : ""}`);
+  const tautan = p.game && roblox?.games?.[p.game] ? tautanGame(p.game, { roblox }) : null;
   const baris = [
     penanda(p.id),
     "Bot belum bisa membaca kode dari pengumuman resmi ini dengan yakin — tolong cek manual.",
     "",
     `**Pengumuman:** ${p.url ?? (p.masuk ? "tempelan di #kotak-masuk" : "(tautan tak ada)")}`,
     `**Server:** ${nama}${kanal && !nama.includes(kanal) ? ` ${kanal}` : ""} · game KodeGG: \`${p.game ?? "?"}\``,
+    ...(tautan?.roblox ? [`**Gamenya di Roblox:** ${tautan.roblox}`] : []),
+    ...(tautan?.halaman ? [`**Halaman di KodeGG:** ${tautan.halaman}`] : []),
     `**Terbit:** ${p.waktu ?? "?"} (UTC)`,
     `**Kode yang sudah lolos:** ${lolos.length ? lolos.join(", ") : "belum ada"}`,
     "",
