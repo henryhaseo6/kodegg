@@ -44,7 +44,7 @@ export default {
   },
   gambarMilik: "SuperSkibidi Games",
   gambarAsal: t("dari halaman, event, dan Discord resminya", "comes from its official page, events and Discord"),
-  diperbarui: "2026-12-29T15:23:00Z",
+  diperbarui: "2026-12-31T07:51:00Z",
   revisi: [
     { waktu: "2026-12-29T15:23:00Z", di: ["panduan"], id: "Ditambah: rencana penyeimbangan ulang unit dan tingkat kesulitan sesudah update Tahun Baru.", en: "Added: the plan to rebalance units and difficulties after the New Year's update." },
   ],
@@ -54,9 +54,9 @@ export default {
   ),
   mendatang: [
     {
-      sampai: "2026-12-31T18:00:28Z",
-      id: ["Update Tahun Baru, 1 Januari pukul 01.00 WIB", "Event resminya menyebut unit baru dan isi lainnya. Eventnya dijadwalkan sampai 8 Januari."],
-      en: ["New Year's update, 31 December at 18:00 UTC", "The official event promises new units and more. It is scheduled to run until 8 January."],
+      sampai: "2027-01-01T18:00:28Z",
+      id: ["Update Tahun Baru, 2 Januari pukul 01.00 WIB", "Jadwal ini dari event resmi di Roblox, yang digeser satu hari pada 30 Desember. Event itu menyebut unit baru dan isi lainnya."],
+      en: ["New Year's update, 1 January at 18:00 UTC", "This comes from the official Roblox event, which was moved back by one day on 30 December. It promises new units and more."],
     },
   ],
   ejaan: [
