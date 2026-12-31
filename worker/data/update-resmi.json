@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T14:38:03.457Z",
+ "updatedAt": "2026-12-31T14:51:49.201Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -8536,6 +8536,37 @@
    }
   ],
   "native-southerner": [
+   {
+    "id": "1588206911336087667",
+    "waktu": "2026-12-31T14:46:25.771Z",
+    "url": "https://discord.com/channels/1570993525959565333/1571175711040077875/1588206704351248476",
+    "jenis": "jadwal",
+    "sampai": "2026-12-31",
+    "judul": {
+     "id": "Event Natal berakhir 31 Desember",
+     "en": "Christmas event ends 31 December"
+    },
+    "isi": {
+     "id": "Event Natal ditutup setelah tengah malam 31/12/2026 (waktu Thailand, UTC+7). Kotak yang sudah dimiliki tapi belum dibuka tidak hilang.",
+     "en": "The Christmas event closes after midnight on 31/12/2026 (Thai time, UTC+7). Boxes you already have but have not opened will not disappear."
+    },
+    "rincian": {
+     "id": [
+      "Tidak bisa dibeli: Christmas boxes dan weapon skin boxes",
+      "Snowflakes: tidak bisa ditukar dengan item lagi, jadi tukar dulu sebelum event ditutup",
+      "Ice-seal boxes: tidak bisa ditukar lagi",
+      "Christmas quests: berakhir",
+      "Boxes yang belum dibuka: Christmas, weapon skin, ice-seal, dan Santa boxes bisa dibuka kapan saja"
+     ],
+     "en": [
+      "No longer for sale: Christmas boxes and weapon skin boxes",
+      "Snowflakes: can no longer be swapped for items, so swap them before the event closes",
+      "Ice-seal boxes: can no longer be swapped for",
+      "Christmas quests: end",
+      "Unopened boxes: Christmas, weapon skin, ice-seal and Santa boxes can be opened any day"
+     ]
+    }
+   },
    {
     "id": "1587400024533377065",
     "waktu": "2026-12-29T08:59:32.512Z",
@@ -17954,7 +17985,8 @@
   "1588201173624819847": "70095b3abae5",
   "1588202072388407410": "1a2986e96c6c",
   "1588202724271622484": "e409803e8509",
-  "1588202754080377367": "05e4a9305fbe"
+  "1588202754080377367": "05e4a9305fbe",
+  "1588206911336087667": "912baf4ff308"
  },
  "grupPada": [
   "2026-12-31T10:18:31.856Z",
