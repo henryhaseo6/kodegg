@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T09:13:54.650Z",
+ "updatedAt": "2026-12-31T09:21:37.488Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -5714,6 +5714,43 @@
    }
   ],
   "gov": [
+   {
+    "id": "1588122582945763540",
+    "waktu": "2026-12-31T09:02:31.360Z",
+    "url": "https://discord.com/channels/946719263866101821/946719766758973460/1588120157358915678",
+    "jenis": "update",
+    "judul": {
+     "id": "FAIRY TALE'S END",
+     "en": "FAIRY TALE'S END"
+    },
+    "isi": {
+     "id": "Update FAIRY TALE'S END sudah selesai dan membawa Nikke baru, costume baru, serta event cerita baru dengan voice penuh, bersama berbagai mode permainan.",
+     "en": "The FAIRY TALE'S END update is complete, adding a new Nikke, new costumes, and a new fully voiced story event alongside various gameplay modes."
+    },
+    "besar": true
+   },
+   {
+    "id": "1588122553514197043",
+    "waktu": "2026-12-31T09:01:31.176Z",
+    "url": "https://discord.com/channels/946719263866101821/946719766758973460/1588119904928931893",
+    "jenis": "update",
+    "judul": {
+     "id": "Maintenance selesai, kompensasi Gem 300",
+     "en": "Maintenance ended, compensation of Gem 300"
+    },
+    "isi": {
+     "id": "Maintenance sudah selesai dan semua pemain mendapat kompensasi Gem 300.",
+     "en": "Maintenance has ended and all players receive compensation of Gem 300."
+    },
+    "rincian": {
+     "id": [
+      "Ruang kosong: HP butuh minimal 18GB untuk update, atau 25GB untuk Commander baru yang main NIKKE pertama kali"
+     ],
+     "en": [
+      "Free space: your phone needs at least 18GB of available space for the update, or 25GB for new Commanders playing NIKKE for the first time"
+     ]
+    }
+   },
    {
     "id": "1587792390146625607",
     "waktu": "2026-12-30T11:01:18.854Z",
@@ -17580,7 +17617,10 @@
   "1588049860245065792": "be1c1a18ea00",
   "1586096425866812784": "3f66c704e3dc",
   "1585733895885225838": "daf10acb7d2d",
-  "1586096432669904628": "0046abdf73c5"
+  "1586096432669904628": "0046abdf73c5",
+  "1588122582945763540": "40fee190faa7",
+  "1588122623395762219": "3dd47e4d2700",
+  "1588122553514197043": "eeb2e5dd8422"
  },
  "grupPada": [
   "2026-12-30T10:07:10.068Z",
