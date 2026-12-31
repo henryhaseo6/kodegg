@@ -25,11 +25,23 @@ export default {
   },
   gambarMilik: "Grows Offline Studios",
   gambarAsal: t("dari halaman Roblox dan Discord resminya", "comes from its Roblox page and official Discord"),
-  diperbarui: "2026-12-29T20:50:00Z",
+  diperbarui: "2026-12-31T05:24:00Z",
   ringkas: t(
     "Zombie Castle Defense adalah game Roblox dari Grows Offline Studios. Kamu menjaga gerbang castle dari serbuan zombie dan boss, membuat senjata di forge, lalu mengisinya dengan attachment, core, dan rune. Gamenya dirilis untuk semua umur pada 20 November 2026 dan sudah dikunjungi lebih dari 27 juta kali.",
     "Zombie Castle Defense is a Roblox game by Grows Offline Studios. You hold the castle gate against zombies and bosses, forge guns, then fill them with attachments, cores and runes. It opened to all ages on 20 November 2026 and has passed 27 million visits.",
   ),
+  mendatang: [
+    {
+      sampai: "2026-12-31T20:00:00Z",
+      id: ["Update berikutnya, 1 Januari 03.00 WIB", "Membawa New Year's Pass, Tailor dengan cosmetic baru, perbaikan bug, dan beberapa perubahan kecil untuk kenyamanan bermain."],
+      en: ["Next update, 31 December 20:00 UTC", "It brings the New Year's Pass, the Tailor with fresh cosmetics, bug fixes and a few quality of life changes."],
+    },
+    {
+      sampai: "2027-01-01T20:00:00Z",
+      id: ["2x Global Luck sampai 2 Januari, 03.00 WIB", "Untuk semua pemain, mulai tepat sesudah update 1 Januari pukul 03.00 WIB."],
+      en: ["2x Global Luck until 1 January, 20:00 UTC", "For everyone, starting right after the update on 31 December at 20:00 UTC."],
+    },
+  ],
   ejaan: [
     { kode: "CHRISTMAS2026", id: "CHRISTMAS lalu tahunnya, tanpa spasi", en: "CHRISTMAS and then the year, with no space" },
     { kode: "THORNBLOOM", id: "THORN dan BLOOM digabung, dari World 9: Thornbloom Wilds", en: "THORN and BLOOM as one word, from World 9: Thornbloom Wilds" },
