@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T10:06:53.744Z",
+ "updatedAt": "2026-12-31T10:11:50.846Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -10254,6 +10254,21 @@
   ],
   "r1999": [
    {
+    "id": "1588135386398589090",
+    "waktu": "2026-12-31T10:00:45.260Z",
+    "url": "https://discord.com/channels/928141101846650890/1130791835606982686/1588134811837534321",
+    "jenis": "event",
+    "sampai": "2027-01-12",
+    "judul": {
+     "id": "Double Analysis",
+     "en": "Double Analysis"
+    },
+    "isi": {
+     "id": "Selama event, stage [Pneuma Analysis] memberi hadiah dua kali lipat, maksimal 4 kali per hari dan 20 kali selama event. Dua kemenangan [In-depth Analysis] harian tidak termasuk.",
+     "en": "During the event, [Pneuma Analysis] stages give double rewards, up to 4 times per day and 20 times in total. The two daily [In-depth Analysis] wins are not included."
+    }
+   },
+   {
     "id": "1586566487307456644",
     "waktu": "2026-12-27T02:00:54.201Z",
     "url": "https://discord.com/channels/928141101846650890/1130791835606982686/1586564501921341553",
@@ -17673,7 +17688,9 @@
   "1588134324354551890": "0d516fd35b3a",
   "1588134739729230085": "f5f3294ea816",
   "1588134761753457321": "59f4e54aee8b",
-  "1588134702706628440": "b17ae7c84f18"
+  "1588134702706628440": "b17ae7c84f18",
+  "1588135386398589090": "71f83ab8d990",
+  "1588135449535185037": "84c11f5b1235"
  },
  "grupPada": [
   "2026-12-30T10:07:10.068Z",
