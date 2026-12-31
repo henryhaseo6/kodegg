@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T01:06:57.292Z",
+ "updatedAt": "2026-12-31T01:21:35.608Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -2519,34 +2519,41 @@
    {
     "id": "1587983817523175062",
     "waktu": "2026-12-31T00:00:45.410Z",
-    "url": "https://www.roblox.com/events/8575141369488736952",
-    "jenis": "event",
+    "url": "https://discord.com/channels/1578094177370243194/1578097667895197848/1588002832722825298",
+    "jenis": "update",
     "sampai": "2027-01-04",
     "selesai": "2027-01-04T08:00:45.410Z",
     "judul": {
-     "id": "New Year 2027",
-     "en": "New Year 2027"
+     "id": "THE NEW YEAR UPDATE",
+     "en": "THE NEW YEAR UPDATE"
     },
     "isi": {
-     "id": "Kembang api bisa dibeli dengan in-game cash, dan ada 27 show tengah malam, satu untuk tiap tengah malam di seluruh dunia, tiap jam mulai 31 Desember pukul 2 AM PT.",
-     "en": "Fireworks can be bought with in-game cash, and there are 27 midnight shows, one for every midnight around the world, every hour from December 31, 2 AM PT."
+     "id": "Kembang api bisa dibeli dengan cash di fireworks stand baru, dan ada 27 midnight show, satu untuk tiap tengah malam di seluruh dunia, mulai 31 Desember pukul 2 AM PT.",
+     "en": "Fireworks can be bought with cash at the new fireworks stand, and there are 27 midnight shows, one for each midnight around the world, starting Dec 31 at 2 AM PT."
     },
     "rincian": {
      "id": [
-      "Fireworks: beli Roman candles, firework boxes, confetti cannons, dan shell yang menulis 2027 di langit dengan in-game cash",
-      "Hadiah gratis: kirim AI pertamamu dan main pada 31 Desember atau 1 Januari untuk dapat fireworks gratis dan 2027 plaque",
-      "Dekorasi: giant disco ball yang bisa digantung dari ceiling",
+      "Fireworks: beli Roman candles, firework boxes, confetti cannons, dan shell yang menulis 2027 di langit dengan cash di fireworks stand di luar tempatmu",
+      "Free gift: kirim AI pertamamu dan main pada 31 Desember atau 1 Januari untuk dapat fireworks dan 2027 plaque",
+      "Dekorasi: giant disco ball untuk ceiling",
       "New Year Crate and Pack: 2027 servers, midnight gold racks, dan two-story frame dengan 12 graphics card",
-      "Party hats: tersedia untuk semua pemain mulai 31 Desember"
+      "Party hats: tersedia untuk semua pemain mulai 31 Desember",
+      "Astronauts: rekrut di tab CREW, mereka memasang rack, kabel, dan menyalakan server di space station-mu",
+      "Dari masukan pemain: forklift dan truck tidak lagi memantul di HP, station room tanpa rack mendapatkannya kembali, 2x Cash, 2x Compute, dan 2x Training boost tetap dihitung saat kamu pergi",
+      "Lainnya: Gen 10 dan 11 bisa dapat A di luar angkasa, training skip langsung masuk ke run, harga roket dan gedung menampilkan harga sebenarnya, dan delivery tidak lagi macet"
      ],
      "en": [
-      "Fireworks: buy Roman candles, firework boxes, confetti cannons and a shell that writes 2027 in the sky with in-game cash",
-      "Free rewards: ship your first AI and play on December 31 or January 1 for free fireworks and a 2027 plaque",
-      "Decor: a giant disco ball to hang from your ceiling",
+      "Fireworks: buy Roman candles, firework boxes, confetti cannons and a shell that writes 2027 in the sky with cash at the fireworks stand outside your place",
+      "Free gift: ship your first AI and play Dec 31 or Jan 1 for fireworks and a 2027 plaque",
+      "Decor: a giant disco ball for your ceiling",
       "New Year Crate and Pack: 2027 servers, midnight gold racks and a two-story frame with 12 graphics cards",
-      "Party hats: available to everyone from December 31"
+      "Party hats: available for everyone from Dec 31",
+      "Astronauts: hire them on the CREW tab and they rack, cable and start servers on your space station",
+      "From player feedback: forklifts and trucks no longer bounce on phones, station rooms with no racks get them back, and 2x Cash, 2x Compute and 2x Training boost still count while you're away",
+      "Other: Gen 10 and 11 can get an A in space, training skips go into your run right away, rocket and building prices show the real price, and deliveries should no longer get stuck"
      ]
-    }
+    },
+    "besar": true
    },
    {
     "id": "1587307776827326608",
@@ -17275,7 +17282,8 @@
   "1587983862264061196": "dad7c2415559",
   "1587983817523175062": "8dea9df42268",
   "1587989658132811969": "6526d869ab1d",
-  "1587998768438628251": "e8a13a7d1492"
+  "1587998768438628251": "e8a13a7d1492",
+  "1588002894907711572": "d948b2cc7b43"
  },
  "grupPada": [
   "2026-12-30T10:07:10.068Z",
