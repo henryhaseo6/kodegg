@@ -1,4 +1,16 @@
 {
+ "build-an-ai": {
+  "update": {
+   "src": "/assets/atas/build-an-ai-update.webp",
+   "lebar": 768,
+   "tinggi": 432,
+   "asal": "roblox:94047251687786 (event New Year 2027)"
+  },
+  "lewati": [
+   "/assets/event/build-an-ai/4748815754741285456.webp",
+   "/assets/event/build-an-ai/2615039577427149468.webp"
+  ]
+ },
  "grimwilds": {
   "update": {
    "src": "/assets/atas/grimwilds-update.webp",

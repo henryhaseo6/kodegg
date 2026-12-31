@@ -1,14 +1,14 @@
 // Halaman "Space Data Center" di panduan Build an AI: core kit, can, wing, radiator, Corbel Z8, crew capsule, Starmind.
-// Bahan: layar game di screenshot dan klip pemain dari #community-help Discord resminya, 26 Desember 2026. Jumlah truss dan
-// biaya station penuh adalah hitungan kami dari angka di layar, dan ditulis begitu di teksnya.
+// Bahan: layar game di screenshot dan klip pemain dari #community-help Discord resminya, 26 sampai 31 Desember 2026. Jumlah
+// pallet, biaya station penuh, dan TF-hour Galaxy Brain adalah hitungan kami dari angka di layar, dan ditulis begitu di teksnya.
 // Astronaut, rack yang kembali, dan grade A Gen 10-11: #announcements, 31 Desember 2026 (New Year Update).
 import { g, t } from "./build-an-ai-gambar.mjs";
 
 export const station = {
   judul: t("Panduan Space Data Center", "Space Data Center guide"),
   ket: t(
-    "Membangun data center di orbit untuk melatih Starmind (Gen 10): apa yang dikirim lebih dulu, kebutuhan tiap can, dan cara naik ke sana. Angkanya dari layar game di screenshot pemain, 26 sampai 28 Desember 2026.",
-    "Building a data center in orbit to train Starmind (Gen 10): what to send first, what each can needs, and how to get up there. The numbers come from game screens in player screenshots, 26 to 28 December 2026.",
+    "Membangun data center di orbit untuk melatih Starmind (Gen 10) dan Galaxy Brain (Gen 11): apa yang dikirim lebih dulu, kebutuhan tiap can, dan cara naik ke sana. Angkanya dari layar game di screenshot pemain, 26 sampai 31 Desember 2026.",
+    "Building a data center in orbit to train Starmind (Gen 10) and Galaxy Brain (Gen 11): what to send first, what each can needs, and how to get up there. The numbers come from game screens in player screenshots, 26 to 31 December 2026.",
   ),
   baris: [
     {
@@ -39,13 +39,13 @@ export const station = {
         id: [
           "Kapsulnya baru muncul sesudah core kit sampai di orbit. Penerbangan kosong atau yang hanya berisi pallet klien tidak memunculkannya.",
           "Roket yang membawa cargo tidak ikut membawamu.",
-          "Sejak New Year Update kamu bisa merekrut Astronaut di tab CREW. Mereka memasang rack, kabel, dan menyalakan server di station. Sebelumnya semua itu harus kamu kerjakan sendiri.",
+          "Sejak New Year Update (31 Desember), Astronaut bisa memasang server-nya untukmu. Tetaplah di station selama mereka bekerja.",
           "Jatuh dari station tidak masalah. Kamu ditarik kembali.",
         ],
         en: [
           "The capsule appears only after the core kit has reached orbit. An empty flight, or one with only client pallets, does not bring it.",
           "The rocket that carries your cargo does not take you along.",
-          "Since the New Year Update you can hire Astronauts on the CREW tab. They rack, cable and start servers on the station. Before that you had to do all of it yourself.",
+          "Since the New Year Update (31 December), Astronauts can fit the servers for you. Stay on the station while they work.",
           "Falling off the station is harmless. You are pulled back.",
         ],
       },
@@ -202,6 +202,35 @@ export const station = {
       ],
     },
     {
+      nama: t("Merekrut Astronaut", "Hiring Astronauts"),
+      id: "Astronaut memasang server di rack, menyambung kabelnya, lalu menyalakannya. Rekrut di aplikasi Sites, tab CREW, paling banyak 2 orang. Upahnya dihitung per server, bukan per menit.",
+      en: "Astronauts put servers in the racks, cable them and switch them on. Hire them in the Sites app on the CREW tab, 2 at most. They are paid by the server, not by the minute.",
+      butir: {
+        id: [
+          "Tetaplah di station. Kartunya menulis \"Works aboard your station while you are there\". Seorang pemain meninggalkan mereka 10 menit, dan tidak ada server yang terpasang.",
+          "Steady: rekrut $5B, upah $100M per server.",
+          "Quick: 25% lebih cepat, rekrut $8.75B, upah $100M per server.",
+          "Thrifty: rekrut $7.5B, upah $75M per server. Baru lebih murah dari Steady kalau dia memasang lebih dari 100 server, menurut hitungan kami.",
+          "Pro: 50% lebih cepat, upah $125M per server. Harga rekrutnya belum kami lihat.",
+          "Mengisi station penuh (192 server) berarti upah $19.2B dengan Steady atau $14.4B dengan Thrifty, menurut hitungan kami. Selama tidak ada pekerjaan, mereka tidak digaji.",
+          "Seorang pemain merasa mereka juga membereskan sampah, tapi dia tidak yakin.",
+        ],
+        en: [
+          "Stay on the station. The card says \"Works aboard your station while you are there\". One player left them for 10 minutes and no server had been placed.",
+          "Steady: $5B to hire, $100M a server.",
+          "Quick: 25% faster, $8.75B to hire, $100M a server.",
+          "Thrifty: $7.5B to hire, $75M a server. Only cheaper than a Steady one after more than 100 servers, by our count.",
+          "Pro: 50% faster, $125M a server. We have not seen the hiring price.",
+          "Filling a full station (192 servers) costs $19.2B in wages with Steady or $14.4B with Thrifty, by our count. They get no wage while there is no job.",
+          "One player thinks they also clear up trash, but was not sure.",
+        ],
+      },
+      foto: [
+        g("astronauts", "Tiga pelamar Astronaut: Steady, Quick, dan Thrifty", "Three Astronaut applicants: Steady, Quick and Thrifty", true),
+        g("astronaut-pro", "Astronaut Pro yang sudah direkrut: $125M per server", "A Pro Astronaut already hired: $125M a server"),
+      ],
+    },
+    {
       nama: t("Kabel dan alat di station", "Cables and tools on the station"),
       id: "Toko tetap bisa dibuka di station, tapi yang diantar langsung ke cargo lock hanya kabel tertentu. Sisanya ikut roket.",
       en: "You can still open the store on the station, but only some leads come straight to the cargo lock. Everything else goes up by rocket.",
@@ -211,14 +240,16 @@ export const station = {
           "Untuk listrik, beli Power patch lead, bukan Power lead. Dua kabel itu sering tertukar, dan yang kedua tidak diantar ke station.",
           "Menunggu di Desert Hall sampai penerbangan berikutnya: Long network lead dan Fiber lead.",
           "Network patch lead panjangnya 8 studs, Long network lead 24 studs. Kirim yang panjang lebih dulu kalau rack-mu jauh dari switch.",
-          "Pallet jack tidak bisa dibawa ke station, kata beberapa pemain. Server dipindahkan satu per satu dengan tangan. Di station ada Hand Cart: seorang pemain memakainya untuk kabel, dan pemain lain tidak bisa menaruh server di atasnya.",
+          "Pallet yang bisa kamu pesan untuk roket hanya truss, solar wing, radiator, server module, server, dan pallet klien, kata seorang pemain. Kabel panjang tidak perlu pallet sendiri: kabelnya ikut penerbangan berikutnya.",
+          "Pallet jack dan forklift tidak bisa dibawa ke station, juga sesudah New Year Update, kata beberapa pemain. Pindahkan server satu per satu, atau serahkan ke Astronaut. Di station ada Hand Cart: seorang pemain memakainya untuk kabel, dan pemain lain tidak bisa menaruh server di atasnya.",
         ],
         en: [
           "Open page 2 of the Cables category. These arrive in about 1 minute: Rack cord, Power patch lead, Network patch lead and Coolant hose.",
           "For power, buy the Power patch lead, not the Power lead. The two are easy to mix up, and the second one is not delivered to the station.",
           "These wait at the Desert Hall for your next flight: Long network lead and Fiber lead.",
           "A Network patch lead is 8 studs long and a Long network lead 24. Send the long ones up early if a rack sits far from the switch.",
-          "You cannot bring a pallet jack to the station, several players say. You move the servers one by one by hand. There is a Hand Cart up there: one player uses it for cables, and another could not put servers on it.",
+          "The only pallets you can order for the rocket are trusses, solar wings, radiators, server modules, servers and client pallets, one player says. Long leads need no pallet of their own: they come along on the next flight.",
+          "You cannot bring a pallet jack or forklift to the station, not even since the New Year Update, several players say. Move the servers one by one, or leave it to Astronauts. There is a Hand Cart up there: one player uses it for cables, and another could not put servers on it.",
         ],
       },
       foto: [
@@ -227,28 +258,22 @@ export const station = {
     },
     {
       nama: t("Station yang sudah penuh", "A full station"),
-      id: "Papan \"Your station\" di dalam station menunjukkan ukuran akhirnya: hub dan 6 bagian.",
-      en: "The \"Your station\" board inside the station shows the final size: the hub and 6 sections.",
+      id: "Ukuran akhirnya adalah hub dan 6 can. Lebih dari itu tidak bisa, dan station kedua juga tidak bisa, kata beberapa pemain.",
+      en: "The final size is the hub and 6 cans. You cannot go past that or build a second station, several players say.",
       butir: {
         id: [
-          "6 can, 48 rack, dan 192 server.",
-          "18 solar wing dan 12 radiator, dengan 1152 kW untuk listrik dan pembuangan panas.",
-          "Compute-nya kira-kira 98.3M TF, kata seorang pemain. Itu cocok dengan angka di layar pemain lain.",
-          "Menurut hitungan kami, itu 7 truss dan 79 pallet. Dengan 8 pallet sekali terbang, kira-kira 10 penerbangan. Dengan Glider kira-kira 16.",
-          "Part station-nya kira-kira $569B menurut hitungan yang sama, belum termasuk server, bahan bakar, dan refurbish.",
-          "Pendapatan: layar seorang pemain dengan station penuh menunjukkan 126M TF, sudah termasuk gedung di bumi, dan $42.6B per menit. Itu jauh di atas angka di bawah, jadi kemungkinan ada boost yang aktif.",
-          "Sesudah Galaxy Brain selesai, dua pemain mendapat $18.6B dan $19.8B per menit. Salah satunya merinci: station $15.3B, Desert Hall $3.8B, dan Big Warehouse $479M.",
-          "Menurut beberapa pemain trussnya 6, bukan 7. Truss yang berlebih cuma tertulis WAITING dan tidak dipakai.",
+          "6 can, 48 rack, dan 192 server. Compute-nya kira-kira 98.3M TF, 4 kali Desert Hall yang penuh.",
+          "18 solar wing dan 12 radiator, dengan 1,152 kW untuk listrik dan pembuangan panas. Semuanya terpakai kira-kira 1,100 kW.",
+          "Truss-nya 6, termasuk 2 dari core kit. Truss atau server module lebih dari itu hanya menunggu di WAITING. Sejak New Year Update daftar part-nya menulis \"No more fit: full size\".",
+          "Menurut hitungan kami, totalnya 78 pallet: 54 pallet part dan 24 pallet server. Dengan 8 pallet sekali terbang, paling sedikit 10 penerbangan. Kenyataannya seorang pemain butuh 12, dan pemain lain 17 karena membawa lebih sedikit.",
+          "Biayanya menurut hitungan yang sama: part $564B termasuk core kit, ditambah $902.4B untuk 188 server siap pakai. Jadi kira-kira $1.47T, belum termasuk bahan bakar, refurbish, dan upah.",
         ],
         en: [
-          "6 cans, 48 racks and 192 servers.",
-          "18 solar wings and 12 radiators, with 1152 kW of power and of heat shedding.",
-          "Compute is about 98.3M TF, one player says. That matches the numbers on other players' screens.",
-          "By our count that is 7 trusses and 79 pallets. At 8 pallets a flight that is about 10 flights. With the Glider it is about 16.",
-          "The station parts come to about $569B by the same count, before servers, fuel and refurbishing.",
-          "Income: the screen of one player with a full station shows 126M TF, buildings on Earth included, and $42.6B a minute. That is far above the numbers below, so a boost was probably running.",
-          "With Galaxy Brain finished, two players earn $18.6B and $19.8B a minute. One of them lists the parts: station $15.3B, Desert Hall $3.8B and Big Warehouse $479M.",
-          "Several players say it takes 6 trusses, not 7. Extra trusses just say WAITING and are not used.",
+          "6 cans, 48 racks and 192 servers. Compute is about 98.3M TF, 4 times a full Desert Hall.",
+          "18 solar wings and 12 radiators, with 1,152 kW of power and of heat shedding. A full station uses about 1,100 kW of it.",
+          "It takes 6 trusses, including the 2 from the core kit. Any truss or server module beyond that just sits under WAITING. Since the New Year Update the parts list says \"No more fit: full size\".",
+          "By our count it is 78 pallets in all: 54 of parts and 24 of servers. At 8 pallets a flight that is 10 flights at the very least. In practice one player needed 12, and another 17 because they carried fewer.",
+          "The cost by the same count: $564B for parts, core kit included, plus $902.4B for 188 ready-built servers. That makes about $1.47T before fuel, refurbishing and wages.",
         ],
       },
       foto: [
@@ -258,6 +283,45 @@ export const station = {
       ],
     },
     {
+      nama: t("Pendapatan station penuh", "What a full station earns"),
+      id: "Dengan station, Desert Hall, dan Big Warehouse yang semuanya penuh, layar pemain menunjukkan 126.7M TF. Pendapatannya bergantung pada AI model dan grade-nya.",
+      en: "With the station, Desert Hall and Big Warehouse all full, players' screens show 126.7M TF. What it earns depends on your AI model and its grade.",
+      butir: {
+        id: [
+          "Starmind (Gen 10) dengan grade B: sedikit di bawah $10B per menit. Dengan grade A sekitar $10.9B menurut hitungan kami.",
+          "Galaxy Brain (Gen 11) dengan grade B: $19.8B per menit. Seorang pemain merinci: station $15.3B, Desert Hall $3.8B, dan Big Warehouse $479M.",
+          "Galaxy Brain dengan grade A: $21.7B per menit.",
+          "Ada juga layar dengan $42.6B atau $43.5B per menit. Itu kira-kira 2x dari angka di atas, jadi kemungkinan besar ada pengganda 2x yang aktif.",
+          "Sesudah semuanya penuh, yang tersisa adalah contract, launch letters dari klien, dan menunggu update berikutnya, kata beberapa pemain.",
+        ],
+        en: [
+          "Starmind (Gen 10) with a B: just under $10B a minute. With an A it is about $10.9B by our count.",
+          "Galaxy Brain (Gen 11) with a B: $19.8B a minute. One player lists the parts: station $15.3B, Desert Hall $3.8B and Big Warehouse $479M.",
+          "Galaxy Brain with an A: $21.7B a minute.",
+          "There are also screens with $42.6B or $43.5B a minute. That is about 2x the number above, so a 2x multiplier was most likely active.",
+          "Once everything is full, what is left is contracts, launch letters from clients and waiting for the next update, several players say.",
+        ],
+      },
+      foto: [g("galaxy-brain-a", "Galaxy Brain dengan grade A: 6,920 Smarts dan $21.7B per menit", "Galaxy Brain with an A grade: 6,920 Smarts and $21.7B a minute")],
+    },
+    {
+      nama: t("Server di can ke-6 tidak mau menyala", "The servers in can 6 will not start"),
+      id: "Beberapa pemain mendapat peringatan listrik atau panas waktu mengisi can terakhir. Belum ada solusi yang terbukti, tapi periksa ini dulu.",
+      en: "Several players got a power or heat warning while filling the last can. There is no proven fix, but check these first.",
+      langkah: {
+        id: [
+          "Hitung solar wing dan radiator di papan station: harus 18 dan 12, dan semuanya sudah terbuka.",
+          "Dengan 5 can penuh, HUD menunjukkan kira-kira 80%. Itu normal, dan can ke-6 masih muat.",
+          "Nyalakan server can ke-6. Dengan semuanya terbuka, angkanya berhenti di 95%, jadi masih di bawah batas.",
+        ],
+        en: [
+          "Count the solar wings and radiators on the station board: it should be 18 and 12, all of them open.",
+          "With 5 full cans the HUD shows about 80%. That is normal, and can 6 still fits.",
+          "Switch on the servers in can 6. With everything open the number stops at 95%, so you stay under the limit.",
+        ],
+      },
+    },
+    {
       nama: t("Melatih Starmind", "Training Starmind"),
       id: "Starmind adalah Gen 10, dan hanya bisa dilatih di station.",
       en: "Starmind is Gen 10, and it can only be trained on the station.",
@@ -265,14 +329,14 @@ export const station = {
         id: [
           "Makin banyak server di orbit, makin cepat. Tulisan di layarnya: \"More servers train Starmind faster\".",
           "Contoh dari pemain: masih 10 jam di 10.5%, dan pemain dengan lebih banyak server masih 3 jam 30 menit di 44.6%.",
-          "Hasil grade B: 6,600 Smarts dan bayaran $78 per TF. Omnimind (Gen 9) membayar $72. Mulai dari 5,980 atau 6,000 tidak ada bedanya.",
-          "Dua layar hasil yang kami lihat sama-sama grade B, dengan 3 dari 5 tes lulus.",
+          "Hasil grade B: 6,600 Smarts dan bayaran $78 per TF, dengan 3 dari 5 tes lulus. Omnimind (Gen 9) membayar $72. Mulai dari 5,980 atau 6,000 tidak ada bedanya.",
+          "Hasil grade A: 6,620 Smarts dan $85.80 per TF.",
         ],
         en: [
           "The more servers you have in orbit, the faster it goes. The screen says \"More servers train Starmind faster\".",
           "Examples from players: 10 hours left at 10.5%, and 3 hours 30 minutes left at 44.6% for someone with more servers.",
-          "A grade B result: 6,600 Smarts and $78 per TF. Omnimind (Gen 9) pays $72. Starting from 5,980 or 6,000 makes no difference.",
-          "Both result screens we have seen are grade B, with 3 of 5 tests passed.",
+          "A grade B result: 6,600 Smarts and $78 per TF, with 3 of 5 tests passed. Omnimind (Gen 9) pays $72. Starting from 5,980 or 6,000 makes no difference.",
+          "A grade A result: 6,620 Smarts and $85.80 per TF.",
         ],
       },
       foto: [g("starmind-result", "Layar hasil Starmind: 6,600 Smarts, grade B, $78 per TF", "The Starmind result screen: 6,600 Smarts, grade B, $78 per TF")],
@@ -283,62 +347,60 @@ export const station = {
       en: "Three things players often ask about. Going by the answers in the chat, none of them is a problem.",
       butir: {
         id: [
-          "Kartunya masih meminta 24 pallet server dan menulis 48 rack kosong. Pemain yang station-nya sudah penuh juga melihatnya. Kalau 192 server-mu sudah menyala, abaikan saja, saran seorang pemain.",
-          "Listrik dan panas berwarna merah di 95%. Itu normal kalau semua can penuh. Kalau belum penuh, cek apakah masih ada wing atau radiator yang terlipat.",
+          "Kartunya masih meminta 24 pallet server dan menulis 48 rack kosong. Pemain yang station-nya sudah penuh juga melihatnya. Kalau 192 server-mu sudah menyala, abaikan saja, kata beberapa pemain. Per 31 Desember kartu ini masih muncul.",
+          "Listrik dan panas berwarna merah di 95%. Itu normal kalau semua can penuh, dan server-nya baru kepanasan di atas 100%, kata beberapa pemain. Kalau belum penuh, cek apakah masih ada wing atau radiator yang terlipat.",
           "Hitung mundur di spanduk Space Data Center. Itu hanya untuk acaranya di Roblox, kata moderator. Station-mu tidak hilang.",
         ],
         en: [
-          "The card still asks for 24 pallets of servers and says 48 racks are empty. Players with a full station see it too. If all 192 servers are running, just ignore it, one player advises.",
-          "Power and heat turn red at 95%. That is normal once every can is full. If yours is not full yet, check for a wing or radiator that is still folded.",
+          "The card still asks for 24 pallets of servers and says 48 racks are empty. Players with a full station see it too. If all 192 servers are running, just ignore it, several players say. As of 31 December the card is still there.",
+          "Power and heat turn red at 95%. That is normal once every can is full, and servers only overheat above 100%, several players say. If yours is not full yet, check for a wing or radiator that is still folded.",
           "The countdown on the Space Data Center banner. It is only for the event on Roblox, a moderator says. Your station stays.",
         ],
       },
       foto: [g("servers-card", "Kartu yang tetap meminta 24 pallet server", "The card that keeps asking for 24 pallets of servers")],
     },
     {
-      nama: t("Grade A untuk Starmind", "An A grade for Starmind"),
-      id: "Bisa, kata developer di New Year Update (31 Desember): Gen 10 dan 11 sekarang bisa mendapat A di luar angkasa. Catatan di bawah dari sebelum update itu. Waktu itu satu layar menunjukkan 6,620 Smarts sesudah Starmind selesai, sedangkan grade B berakhir di 6,600. Huruf A-nya sendiri belum kami lihat.",
-      en: "Yes, the developers say in the New Year Update (31 December): Gen 10 and 11 can get an A in space now. The notes below are from before that update. Back then one screen showed 6,620 Smarts after Starmind finished, while a grade B ends at 6,600. We have not seen the letter A itself.",
+      nama: t("Grade A untuk Gen 10 dan 11", "An A grade on Gen 10 and 11"),
+      id: "Bisa. Layar pemain sudah menunjukkan keduanya: Starmind A dengan 6,620 Smarts dan Galaxy Brain A dengan 6,920 Smarts. Gangguannya muncul di 2 menit terakhir, seperti di Gen lain, dan kamu punya kira-kira 30 detik.",
+      en: "Yes, you can. Players' screens now show both: a Starmind A at 6,620 Smarts and a Galaxy Brain A at 6,920. The fault comes in the last 2 minutes, as on the other gens, and you have about 30 seconds.",
       butir: {
         id: [
-          "Selisih 20 itu sama seperti di Omnimind: 5,980 untuk B dan 6,000 untuk A.",
-          "Pemain dengan 6,620 bilang gangguannya kadang tidak ditulis di layar. Jadi berkelilinglah dan cari sendiri.",
-          "Banyak pemain lain online sampai selesai, tidak melihat gangguan apa pun, dan tetap mendapat B, juga yang sedang di station.",
-          "Saran dari dua pemain: tunggu 2 menit terakhir, lalu cari kabel yang lepas atau breaker yang turun. Waktunya 30 detik. Yang satu menyarankan menunggu di station, tapi itu tebakannya.",
-          "Yang pasti, training-nya punya \"FINAL STRETCH\" dengan hitungan mundur seperti Gen lain. Jadi masuklah ke game sebelum itu mulai.",
+          "Sejak New Year Update (31 Desember) grade A bisa didapat di luar angkasa, kata developer. Kami belum melihat layar pemain yang mendapatkannya di station sesudah update itu.",
+          "Sebelum update itu, beberapa pemain hanya berhasil dengan berdiri di Desert Hall. Banyak yang menunggu di station tidak melihat gangguan apa pun dan mendapat B.",
+          "Pilih satu tempat sebelum hitungannya mencapai 2 menit, lalu jangan pindah. Menurut seorang pemain, gangguannya muncul di tempat kamu berada saat itu.",
+          "Layar tidak selalu mengumumkan gangguannya. Di Desert Hall, baris yang mati di panel listrik HUD menunjukkan tempatnya, lihat halaman Training & Income. Di station, panel itu menampilkan can, bukan baris.",
         ],
         en: [
-          "Omnimind has the same gap of 20: 5,980 for a B and 6,000 for an A.",
-          "The player with 6,620 says the screen does not always announce the fault. So walk around and look for it yourself.",
-          "Many other players stayed online to the end, saw no fault at all and still got a B, including some who were on the station.",
-          "Advice from two players: wait for the last 2 minutes, then look for a loose cable or a tripped breaker. You have 30 seconds. One of them says to wait on the station, but that is a guess.",
-          "What is certain is that the run has a \"FINAL STRETCH\" with a countdown, like the other gens. So be in the game before it starts.",
+          "Since the New Year Update (31 December) you can get an A in space, the developers say. We have not yet seen a screen from a player who got one on the station after that update.",
+          "Before it, several players only managed it by standing in the Desert Hall. Many who waited on the station saw no fault at all and got a B.",
+          "Pick one place before the timer reaches 2 minutes, then stay there. One player says the fault appears wherever you are at that moment.",
+          "The screen does not always announce the fault. In the Desert Hall, the row that goes dark on the HUD power panel shows where it is, see the Training & Income page. On the station that panel shows cans, not rows.",
         ],
       },
     },
     {
       nama: t("Sesudah Starmind: Galaxy Brain (Gen 11)", "After Starmind: Galaxy Brain (Gen 11)"),
-      id: "Pengumuman update-nya hanya menyebut Gen 10, tapi di layar beberapa pemain sudah ada Gen 11 bernama Galaxy Brain.",
-      en: "The update announcement only mentions Gen 10, but several players' screens already show a Gen 11 called Galaxy Brain.",
+      id: "Galaxy Brain adalah AI model terakhir untuk saat ini. Bayarannya 2 kali lipat Starmind, jadi mulai latih begitu Starmind selesai.",
+      en: "Galaxy Brain is the last AI model for now. It pays 2 times as much as Starmind, so start it as soon as Starmind is done.",
       butir: {
         id: [
-          "Training-nya lebih lama. Tiga layar pemain: 15.8% dengan sisa 18 jam 4 menit, 18.2% dengan sisa 10 jam 35 menit, dan 38.5% dengan sisa 22 jam 21 menit.",
-          "Sisa waktunya berbeda-beda, kemungkinan karena jumlah server tiap pemain juga berbeda.",
-          "Hasil grade B: 6,900 Smarts. Bayarannya kira-kira $156 per TF menurut hitungan kami, 2 kali lipat Starmind.",
+          "Hasil grade B: 6,900 Smarts dan $156 per TF. Grade A: 6,920 Smarts dan kira-kira $171 per TF.",
+          "Lamanya bergantung pada compute-mu. Satu layar menulis 12 jam 57 menit dengan 77.3M TF.",
+          "Menurut hitungan kami itu kira-kira 1 miliar TF-hour. Jadi 30M TF butuh kira-kira 33 jam, 44M 23 jam, dan 126M 8 jam.",
           "Selama training, pendapatanmu turun kira-kira separuh. Seorang pemain turun dari $9.82B ke $4.9B per menit.",
-          "Grade A belum pernah kami lihat di Gen 11, sampai 28 Desember. Sejak New Year Update, developer bilang grade A bisa didapat.",
+          "Grade-nya tidak bisa diulang, dan belum ada Gen 12. Jadi pastikan kamu ada di game waktu training-nya selesai.",
         ],
         en: [
-          "It trains longer. Three players' screens: 15.8% with 18 hours 4 minutes left, 18.2% with 10 hours 35 minutes left, and 38.5% with 22 hours 21 minutes left.",
-          "The time left varies, most likely because each player has a different number of servers.",
-          "A grade B result: 6,900 Smarts. It pays about $156 per TF by our count, 2 times as much as Starmind.",
+          "A grade B result: 6,900 Smarts and $156 per TF. Grade A: 6,920 Smarts and about $171 per TF.",
+          "How long it takes depends on your compute. One screen says 12 hours 57 minutes with 77.3M TF.",
+          "By our count that is about 1 billion TF-hours. So 30M TF needs about 33 hours, 44M 23 hours and 126M 8 hours.",
           "While it trains, your income drops by about half. One player went from $9.82B to $4.9B a minute.",
-          "We have not seen an A grade for Gen 11, as of 28 December. Since the New Year Update, the developers say you can get one.",
+          "You cannot redo the grade, and there is no Gen 12 yet. So make sure you are in the game when training ends.",
         ],
       },
       foto: [
+        g("galaxy-brain-start", "Sebelum melatih Galaxy Brain: 12 jam 57 menit dan $156 per TF", "Before training Galaxy Brain: 12 hours 57 minutes and $156 per TF"),
         g("galaxy-brain-result", "Hasil Galaxy Brain grade B: 6,900 Smarts", "A grade B Galaxy Brain: 6,900 Smarts"),
-        g("galaxy-brain-run", "Galaxy Brain di 38.5% di layar seorang pemain", "Galaxy Brain at 38.5% on a player's screen"),
       ],
     },
     {

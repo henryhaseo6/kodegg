@@ -1,6 +1,6 @@
 // Halaman "Launch & Landing" di panduan Build an AI: memuat cargo, papan LAUNCH, urutan terbang, landing pad, latihan
 // mendarat, booster, dan launch letters. Bahan: layar game di screenshot dan klip pemain dari #community-help Discord
-// resminya, 26 Desember 2026 (sesudah update Space Data Center), dan Bug Fix Update di #announcements, 29 Desember 2026. Yang cuma dari obrolan pemain disebut begitu.
+// resminya, 26 sampai 31 Desember 2026, dan Bug Fix Update di #announcements, 29 Desember 2026. Yang cuma dari obrolan pemain disebut begitu.
 import { g, t } from "./build-an-ai-gambar.mjs";
 
 export const luncur = {
@@ -109,19 +109,21 @@ export const luncur = {
     },
     {
       nama: t("Kapan aman meluncur", "When it is safe to launch"),
-      id: "Banyak pemain menunggu sampai 100 untuk cargo dan 98 untuk booster. Angka booster tertinggi yang kami lihat di tab Readiness adalah 99.",
-      en: "Many players wait for 100 on cargo and 98 on the booster. The highest booster number we have seen on the Readiness tab is 99.",
+      id: "Banyak pemain menunggu sampai 100 untuk cargo dan 98 untuk booster. Angka booster bisa lebih tinggi lagi: 99 di beberapa layar, dan 100 di satu layar.",
+      en: "Many players wait for 100 on cargo and 98 on the booster. The booster can go higher still: 99 on several screens, and 100 on one.",
       butir: {
         id: [
           "Angka cargo naik lewat inspeksi, perbaikan, dan static fire.",
           "Angka booster naik lewat landing practice, dan ikut turun kalau roketnya masih berisiko.",
           "Peluang tinggi tetap bukan jaminan. Booster pernah meleset di 92, 94, 98, dan bahkan 99, dan satu cargo hilang di 91.",
+          "Ganti desain membuat angkanya turun lagi, karena bagian yang baru belum teruji. Seorang pemain turun dari 99 ke 90.",
           "Cara meluncur: tekan \"Lift the cover\", lalu tahan tombolnya sampai penuh. Hitungannya 30 detik dan tidak bisa dihentikan lagi.",
         ],
         en: [
           "The cargo number goes up with inspections, repairs and static fires.",
           "The booster number goes up with landing practice, and drops when the rocket itself still carries risk.",
           "High odds are still no guarantee. Boosters have missed at 92, 94, 98 and even 99, and one cargo was lost at 91.",
+          "Changing designs lowers the numbers again, because the new part is untested. One player fell from 99 to 90.",
           "To launch, press \"Lift the cover\", then hold the button until it fills. The count is 30 seconds and cannot be stopped after that.",
         ],
       },
@@ -212,15 +214,15 @@ export const luncur = {
       butir: {
         id: [
           "Peluangnya mulai dari 60, lalu 80, 90, 95, dan 98 dari 100. Angka 98 adalah batas latihannya, dan desain roket bisa menaikkannya lagi.",
-          "Mau 99? Latih sampai 98, lalu pakai Radar ears dan Spider legs, kata seorang pemain. Layarnya memang menunjukkan 99.",
-          "Tiap latihan 20 menit dan memakai compute, jadi pendapatanmu turun sementara.",
+          "Mau lebih dari 98? Pakai Radar ears dan Spider legs juga, kata seorang pemain. Layarnya menunjukkan 99, dan di satu layar pemain lain tab Flights menulis 100 dari 100.",
+          "Tiap latihan 20 menit dan memakai seperempat compute-mu menurut hitungan kami, jadi pendapatanmu turun sementara.",
           "Menurut dua pemain, latihannya berhenti waktu kamu keluar dari game.",
           "Latihan bisa memunculkan masalah baru di roket menurut seorang pemain, jadi lakukan ini sebelum inspeksi terakhir.",
         ],
         en: [
           "The odds start at 60, then go to 80, 90, 95 and 98 in 100. 98 is as far as practice goes, and your rocket's designs can raise it further.",
-          "Want 99? Train to 98, then fit Radar ears and Spider legs, one player says. Their screen does show 99.",
-          "Each practice takes 20 minutes and uses compute, so your income dips for a while.",
+          "Want more than 98? Fit Radar ears and Spider legs too, one player says. Their screen shows 99, and on another player's screen the Flights tab says 100 in 100.",
+          "Each practice takes 20 minutes and uses a quarter of your compute by our count, so your income dips for a while.",
           "Two players say practice stops when you leave the game.",
           "Practice can turn up new problems in the rocket according to one player, so do it before your last inspections.",
         ],
@@ -267,20 +269,22 @@ export const luncur = {
       en: "Clients pay you to fly their pallets. Their squares are orange and only earn money; they add nothing to your station.",
       butir: {
         id: [
-          "Tawarannya ada di Mail, di komputer mana pun. Yang baru datang tiap 10 menit, dan paling banyak 3 yang ditandatangani.",
+          "Tawarannya ada di Mail, di komputer mana pun. Yang baru datang tiap 10 menit, atau langsung sesudah kamu menandatangani satu, kata seorang pemain. Paling banyak 3 yang ditandatangani.",
           "Bayaran awalnya $12B per pallet. Setelah penerbangan yang berhasil, naik jadi $16B, $22B, lalu $28B.",
-          "Penerbangan dengan kurang dari 4 pallet tidak dihitung untuk kenaikan itu.",
+          "Bayarannya mengikuti 5 penerbangan terakhirmu. Satu layar dengan 1 penerbangan gagal di antaranya menunjukkan $22B, bukan $28B, dan satu pengiriman lagi tetap $22B. Jadi menurut kami bayarannya baru pulih sesudah penerbangan yang gagal itu keluar dari 5 terakhir. Yang membawa kurang dari 4 pallet tidak dihitung.",
+          "Penerbangan penuh dengan pallet klien: 8 x $28B = $224B. Dengan desain standar bahan bakarnya $10B, jadi sisanya $214B. Dengan Cargo pods dan Spike engine bahan bakarnya $70B, jadi sisanya $154B. Keduanya belum dikurangi refurbish, menurut hitungan kami.",
           "Tenggatnya kira-kira 24 jam sejak ditandatangani, jadi kirim core kit dulu dan sisipkan pesanan klien sesudahnya.",
           "Banyak pemain mengisi penerbangan pertama dengan pallet klien, lalu bingung karena station-nya tidak muncul.",
-          "Tidak mau mengirimnya? Contract-nya bisa dibatalkan, kata dua pemain, atau dibiarkan sampai habis. Palletnya hilang sesudah kira-kira 1 hari, kata seorang pemain. Apakah ada denda, kami belum tahu.",
+          "Tidak mau mengirimnya? Biarkan saja sampai habis, atau batalkan contract-nya. Tidak ada denda, kata beberapa pemain: kamu hanya kehilangan contract itu. Palletnya hilang sesudah kira-kira 1 hari, kata seorang pemain.",
         ],
         en: [
-          "Offers arrive in Mail, on any computer. A new one comes every 10 minutes, and you can have 3 signed at most.",
+          "Offers arrive in Mail, on any computer. A new one comes every 10 minutes, or right after you sign one, a player says. You can have 3 signed at most.",
           "Pay starts at $12B a pallet. After successful flights it rises to $16B, $22B and then $28B.",
-          "Flights with under 4 pallets do not count towards that rise.",
+          "The pay follows your last 5 flights. One screen with 1 lost flight among them shows $22B instead of $28B, and one more delivery still leaves it at $22B. So by our reading the pay only recovers once the lost flight is out of the last 5. Flights with under 4 pallets do not count.",
+          "A flight full of client pallets: 8 x $28B = $224B. With the standard designs fuel is $10B, so $214B is left. With Cargo pods and the Spike engine fuel is $70B, so $154B is left. Both are before refurbishing, by our count.",
           "They are due about 24 hours after you sign, so send the core kit first and fit client orders in later.",
           "Many players filled their first flight with client pallets, then wondered why no station appeared.",
-          "Do not want to fly it? You can cancel the contract, two players say, or let it run out. The pallets go away after about 1 day, one player says. We do not know whether there is a fee.",
+          "Do not want to fly it? Let it run out, or cancel the contract. There is no fee, several players say: you only lose that contract. The pallets go away after about 1 day, one player says.",
         ],
       },
       foto: [g("launch-letters", "Dua letter yang sudah ditandatangani, $12B per pallet", "Two signed letters at $12B a pallet")],
