@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T16:21:32.674Z",
+ "updatedAt": "2026-12-31T16:32:05.044Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -8599,6 +8599,21 @@
   ],
   "native-southerner": [
    {
+    "id": "1588231388585525310",
+    "waktu": "2026-12-31T16:22:47.785Z",
+    "url": "https://discord.com/channels/1570993525959565333/1574132486311645345/1588230955875704926",
+    "jenis": "update",
+    "sampai": "2027-01-01",
+    "judul": {
+     "id": "Update Tahun Baru: pulau Emerald Heart Isle dan tuk-tuk",
+     "en": "New Year Update: Emerald Heart Isle and a tuk-tuk"
+    },
+    "isi": {
+     "id": "Emerald Heart Isle dibuka, tetapi ikan baru dan halaman buku ikannya menyusul di update berikutnya. Ada juga tuk-tuk untuk yang bermain 14 hari, 14 hadiah model baru di Rainbow Net, dan kembang api di Kotak Surat sampai malam 1 Januari.",
+     "en": "Emerald Heart Isle opens, but its new fish and fish book page come in the next update. There is also a tuk-tuk for playing 14 days, 14 remodelled Rainbow Net prizes, and fireworks in the mailbox until the night of 1 January."
+    }
+   },
+   {
     "id": "1588225230660054663",
     "waktu": "2026-12-31T16:00:02.787Z",
     "url": "https://www.roblox.com/events/6224274535938654986",
@@ -14201,7 +14216,7 @@
   ],
   "tlon": [
    {
-    "id": "1588226344339116245",
+    "id": "1588230708323950674",
     "waktu": "2026-12-31T16:01:09.155Z",
     "url": "https://discord.com/channels/961211379472293908/961501958223577178/1588225509026955297",
     "jenis": "event",
@@ -18132,7 +18147,13 @@
   "1588226452766330974": "4151f4752bed",
   "1588226391717970193": "4fec7199c45a",
   "1588226344339116245": "3a2896cc70cc",
-  "1588230109809352868": "a852a4f2ba6a"
+  "1588230109809352868": "a852a4f2ba6a",
+  "1588230708323950674": "3a2896cc70cc",
+  "1588231388585525310": "9115f731e9c8",
+  "1588231623412027596": "0d89d7b36520",
+  "1588232454496325828": "b01ce63ae4ff",
+  "1588231528339742754": "2e82ba4f3a5b",
+  "1588231573071859787": "70cdade6ac8e"
  },
  "grupPada": [
   "2026-12-31T10:18:31.856Z",
