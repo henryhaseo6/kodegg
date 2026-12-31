@@ -59,8 +59,8 @@ export default {
     },
     {
       sampai: "2027-01-04T23:59:59Z",
-      id: ["Voting Avatar Frame ulang tahun ke-2", "Lima finalisnya sudah dipilih, dan pemain bisa memberi suara sampai 5 Januari pukul 06.59 WIB. Pemenangnya diumumkan 5 sampai 8 Januari."],
-      en: ["Second anniversary Avatar Frame vote", "The five finalists are in, and players can vote until 4 January at 23:59 UTC. The winner is announced between 5 and 8 January."],
+      id: ["Voting Avatar Frame ulang tahun ke-2", "Lima finalisnya sudah dipilih, dan pemain bisa memberi suara sampai 5 Januari pukul 06.59 WIB. Desain dengan suara terbanyak mendapat People’s Choice Reward."],
+      en: ["Second anniversary Avatar Frame vote", "The five finalists are in, and players can vote until 4 January at 23:59 UTC. The design with the most votes earns the People’s Choice Reward."],
     },
     {
       sampai: "2027-01-05T00:00:00Z",
@@ -98,7 +98,7 @@ export default {
     {
       soal: "kode",
       judul: t("Kapan kode baru biasanya keluar", "When new codes usually come out"),
-      ket: t("Dari 101 pengumuman kode resmi sejak April 2025, kebanyakan jam 12.02 UTC. Ini pola yang sudah lewat, bukan janji developer. Kode yang ditulis di sini sudah kedaluwarsa.", "Based on 101 official code announcements since April 2025, most of them at 12:02 UTC. This is a past pattern, not a promise from the developer. The codes named here have expired."),
+      ket: t("Dari 101 pengumuman kode resmi sejak April 2025, kebanyakan pukul 19.02 WIB. Ini pola yang sudah lewat, bukan janji developer. Kode yang ditulis di sini sudah kedaluwarsa.", "Based on 101 official code announcements since April 2025, most of them at 12:02 UTC. This is a past pattern, not a promise from the developer. The codes named here have expired."),
       baris: [
         b(["Hari Jumat", "Fridays"], "Kode akhir pekan yang datang sesekali: TGIFTIME, TGIF1016, TGIF1107, ITSFRIDAY227, FIREFRIDAY.", "Weekend codes that turn up now and then: TGIFTIME, TGIF1016, TGIF1107, ITSFRIDAY227, FIREFRIDAY."),
         b(["Toko resmi", "Official store"], "Hampir tiap bulan sejak Desember 2025: STORELAUNCH, KINGSTORE210, OFFICIALSTORE0709, OFFICIALSTORE1023.", "Almost every month since December 2025: STORELAUNCH, KINGSTORE210, OFFICIALSTORE0709, OFFICIALSTORE1023."),
