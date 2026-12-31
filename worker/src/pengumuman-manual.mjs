@@ -1287,11 +1287,13 @@ export const PENGUMUMAN_MANUAL = [
   })),
   // The Legend of Neverland — #random-giveaway, sebelum Follow tersambung (screenshot
   // pemilik situs 18 Des 2026: 42 pengumuman berkode di #important, #official-news,
-  // #event, #random-giveaway, Sep 2022–Nov 2026). Yang masih berlaku GOBBLE26 dan XMAS2026 (forward 24 Des 2026);
+  // #event, #random-giveaway, Sep 2022–Nov 2026). Yang masih berlaku GOBBLE26, XMAS2026 (forward 24 Des 2026), dan NY2027 (31 Des);
   // EERIE26 dicatat supaya vonis matinya resmi (s.d. 30 Nov). Sisanya sudah lewat
   // tanggalnya, atau tanpa tanggal dan >30 hari (BLKWHT, DYE0709, B1W1DYE, TLON4th,
   // DELPHIN) — format-formatnya jadi tes (discord-kode.test.mjs).
   ...[
+    { waktu: "2026-12-31T10:00:28Z", id: "1588134740911726633",
+      teks: "Happy New Year 2027, Adventurers! @everyone\n\nAs a brand-new year of adventure begins, we’ve prepared a little New Year gift for you!\nUse the gift code below to claim your present in The Legend of Neverland!\n\nGift Code: **NY2027**\n\nThank you for being part of our journey through Cabala. Wishing you amazing luck and joy in 2027!\n\nNotes:\n1. The redeem code will expire on 15th January, 2027. Remember to use it before then!\n2. Redeem the code via Settings → Redeem Code.\n3. The code is case sensitive." },
     { waktu: "2026-12-24T10:00:27Z", id: "1585598022333497494",
       teks: "Merry Christmas 2026, Adventurers! @everyone\n\nUse the gift code below to claim your present in The Legend of Neverland!\n\nGift Code: **XMAS2026**\n\nNotes:\n1. The redeem code will expire on 31st December, 2026. Remember to use it before then!\n2. Redeem the code via Settings → Redeem Code.\n3. The code is case sensitive." },
     { waktu: "2026-11-26T10:00:08Z", id: "1575451083403165736",
