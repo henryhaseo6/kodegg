@@ -1,45 +1,6 @@
 {
  "v": 1,
  "game": {
-  "mobile:e7": {
-   "nama": "Epic Seven",
-   "slug": "epic-seven",
-   "pemain": 0,
-   "jenis": "baru",
-   "sejak": "2026-12-31T17:29:45.133Z",
-   "kode": [
-    {
-     "code": "HAPPY2027E7",
-     "reward": "MolaGora x10 + Potion of Ascension x1 + Awakening Elixir x1",
-     "endsAt": "2027-03-31T14:59:59.000Z",
-     "baru": true,
-     "s": "f774b527ae",
-     "putusan": "ok"
-    },
-    {
-     "code": "E7_12PSYKE10",
-     "reward": "Leif x15, Epic Equipment Charm x5, Epic Accessory Charm x5, Epic Artifact Charm x5",
-     "endsAt": "2027-02-11T02:59:00Z",
-     "s": "d0942dc1fb",
-     "putusan": "ok"
-    },
-    {
-     "code": "K7M2X9",
-     "reward": "Gold ×500,000",
-     "s": "d2694418f8",
-     "putusan": "ok"
-    }
-   ],
-   "titip": [
-    {
-     "code": "HAPPY2027E7",
-     "reward": "MolaGora x10 + Potion of Ascension x1 + Awakening Elixir x1",
-     "date": "2026-12-31T16:25:39.365Z",
-     "firstSeenAt": "2026-12-31T17:23:18.770Z",
-     "endsAt": "2027-03-31T14:59:59.000Z"
-    }
-   ]
-  },
   "mobile:nte": {
    "nama": "Neverness to Everness",
    "slug": "neverness-to-everness",
@@ -1565,10 +1526,112 @@
     }
    ]
   },
+  "roblox:ragdoll-soccer": {
+   "nama": "Ragdoll Soccer",
+   "slug": "ragdoll-soccer",
+   "pemain": 48594,
+   "jenis": "baru",
+   "sejak": "2026-12-31T19:18:25.947Z",
+   "kode": [
+    {
+     "code": "STADIUM",
+     "reward": "500 coins",
+     "baru": true,
+     "resmi": true,
+     "s": "82959789d1",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "Ragdoll Soccer",
+        "waktu": "2026-12-31T19:03:53.938Z",
+        "url": "https://discord.com/channels/1567118206815051927/1567261261505495040/1588271498659893511",
+        "teks": "STADIUM - 500 coins (give it a few mins)"
+       },
+       {
+        "asal": "Ragdoll Soccer",
+        "waktu": "2026-12-31T18:57:16.961Z",
+        "url": "https://discord.com/channels/1567118206815051927/1567261204454449355/1588269833617936395",
+        "teks": "<@&1570209229720133822> \n\nNew update has been dropped, it will begin rolling out to all live servers soon, we appreciate your patience <:shocked:1581783531355643984> \n\nClubs can now use their bank to customize their stadium by changing the stands, adding billboards/signage/flags, changing pitch pattern/color, and more! There is a new customization tab in the club menu where everything can be changed\n\nClub matches now have subs and spectators! You can have up to 3 subs/spectators…"
+       }
+      ]
+     }
+    },
+    {
+     "code": "LEAGUESOON",
+     "reward": "500 coins",
+     "resmi": true,
+     "s": "2108b0cdb2",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "500 Coins",
+      "resmi": [
+       {
+        "asal": "Ragdoll Soccer #codes (dimasukkan manual)",
+        "waktu": "2026-12-18T19:03:17Z",
+        "url": "https://discord.com/channels/1567118206815051927/1567261261505495040/1583560305647165634",
+        "teks": "**LEAGUESOON** - 500 coins"
+       }
+      ]
+     }
+    },
+    {
+     "code": "WELCOMEBACK",
+     "reward": "500 coins",
+     "resmi": true,
+     "s": "2d59e75f74",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "500 Coins",
+      "resmi": [
+       {
+        "asal": "Ragdoll Soccer #codes (dimasukkan manual)",
+        "waktu": "2026-12-04T00:08:05Z",
+        "url": "https://discord.com/channels/1567118206815051927/1567261261505495040/1578201188971585559",
+        "teks": "**WELCOMEBACK** - 500 coins"
+       }
+      ]
+     }
+    },
+    {
+     "code": "GOAT7",
+     "reward": "500 coins",
+     "resmi": true,
+     "s": "f2ed8f6f08",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "500 Coins",
+      "resmi": [
+       {
+        "asal": "Ragdoll Soccer #codes (dimasukkan manual)",
+        "waktu": "2026-11-27T18:18:02Z",
+        "url": "https://discord.com/channels/1567118206815051927/1567261261505495040/1575938771294224546",
+        "teks": "**GOAT7** - 500 coins"
+       }
+      ]
+     }
+    }
+   ],
+   "titip": [
+    {
+     "code": "STADIUM",
+     "reward": "500 coins",
+     "sejak": "2026-12-31T19:03:53.938Z",
+     "resmi": true,
+     "date": "2026-12-31T19:03:53.938Z"
+    }
+   ]
+  },
   "roblox:native-southerner": {
    "nama": "คนใต้เนทีฟ - Native Southerner",
    "slug": "native-southerner",
-   "pemain": 28171,
+   "pemain": 26881,
    "jenis": "baru",
    "sejak": "2026-12-31T17:29:45.133Z",
    "kode": [
@@ -1665,7 +1728,7 @@
   "roblox:ragdoll-prison": {
    "nama": "Ragdoll Prison",
    "slug": "ragdoll-prison",
-   "pemain": 25735,
+   "pemain": 25661,
    "jenis": "baru",
    "sejak": "2026-12-31T18:48:09.063Z",
    "kode": [
@@ -1701,7 +1764,7 @@
   "roblox:ishin": {
    "nama": "Ishin",
    "slug": "ishin",
-   "pemain": 2438,
+   "pemain": 2284,
    "jenis": "baru",
    "sejak": "2026-12-31T18:48:09.063Z",
    "kode": [
@@ -1737,7 +1800,7 @@
   "roblox:unread": {
    "nama": "Unread",
    "slug": "unread",
-   "pemain": 820,
+   "pemain": 786,
    "jenis": "baru",
    "sejak": "2026-12-31T18:48:09.063Z",
    "kode": [
@@ -1836,7 +1899,7 @@
   "roblox:1-slash-per-click": {
    "nama": "+1 Slash Per Click!",
    "slug": "1-slash-per-click",
-   "pemain": 41662,
+   "pemain": 41654,
    "jenis": "susulan",
    "sejak": "2026-12-31T18:48:09.063Z",
    "kode": [
@@ -1857,10 +1920,64 @@
     }
    ]
   },
+  "roblox:build-a-monster-engine": {
+   "nama": "Build a Monster Engine",
+   "slug": "build-a-monster-engine",
+   "pemain": 6047,
+   "jenis": "susulan",
+   "sejak": "2026-12-31T19:18:25.947Z",
+   "kode": [
+    {
+     "code": "SANTA",
+     "reward": null,
+     "resmi": true,
+     "s": "990c544abd",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "…blue tug of war. New Year ball drop December 31 at 2 PM EST.\nCrush cars, grab the engine parts that fall out and build an engine strong enough to drag the Titanic.\n🕰️ New: Big Ben, the Tower of Pisa and a frozen mammoth\n🎄 Christmas event until January 3\n🎅 Santa crashed his sleigh. Find it, drag it home and fix it to drive it\n🎁 Crush anything to get presents. Trade them for lights, antlers and more\n🗼 A free mini statue for your vehicle every day\n\nYou start on a lawn mower with 13 hp. Crush something and parts fall…"
+       }
+      ]
+     }
+    },
+    {
+     "code": "RELEASE",
+     "reward": null,
+     "resmi": true,
+     "s": "be100323b2",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "…Liberty and the Titanic\n21 vehicles, from a lawn mower to a couch, and 10 engines. Put 4 on one vehicle\nRace other players\nRare loot drops every few minutes. The first one to hook it keeps it\nBuild a museum that makes cash while you're offline\n\nCodes: SANTA, RELEASE, DUCK\nWorks on phone, tablet and PC"
+       }
+      ]
+     }
+    },
+    {
+     "code": "DUCK",
+     "reward": null,
+     "resmi": true,
+     "s": "37e0ce5abc",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "…and the Titanic\n21 vehicles, from a lawn mower to a couch, and 10 engines. Put 4 on one vehicle\nRace other players\nRare loot drops every few minutes. The first one to hook it keeps it\nBuild a museum that makes cash while you're offline\n\nCodes: SANTA, RELEASE, DUCK\nWorks on phone, tablet and PC"
+       }
+      ]
+     }
+    }
+   ]
+  },
   "roblox:keeper-clash-soccer-free-kicks-1v1": {
    "nama": "Keeper Clash Soccer Free Kicks 1v1",
    "slug": "keeper-clash-soccer-free-kicks-1v1",
-   "pemain": 4172,
+   "pemain": 4151,
    "jenis": "susulan",
    "sejak": "2026-12-31T18:48:09.063Z",
    "kode": [

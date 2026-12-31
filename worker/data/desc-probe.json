@@ -37735,7 +37735,7 @@
   "clock": {
    "tulis": "clock",
    "pertama": 1785997647571,
-   "terakhir": "2026-12-26",
+   "terakhir": "2026-12-31",
    "awal": true
   },
   "ticking": {
@@ -39985,7 +39985,7 @@
   "bfdi": {
    "tulis": "BFDI",
    "pertama": 1785996161549,
-   "terakhir": "2026-12-22",
+   "terakhir": "2026-12-31",
    "n": 1,
    "awal": true
   },
@@ -66374,6 +66374,16 @@
    "tulis": "REVEALED",
    "pertama": 1798308889012,
    "terakhir": "2026-12-31"
+  },
+  "detonator": {
+   "tulis": "Detonator",
+   "pertama": 1798744649976,
+   "terakhir": "2026-12-31"
+  },
+  "tonight": {
+   "tulis": "TONIGHT",
+   "pertama": 1798744649976,
+   "terakhir": "2026-12-31"
   }
  },
  "car-dealership-tycoon": {
@@ -92204,7 +92214,7 @@
   "clock": {
    "tulis": "clock",
    "pertama": 1792717488655,
-   "terakhir": "2026-12-26"
+   "terakhir": "2026-12-31"
   },
   "dinner": {
    "tulis": "dinner",
@@ -93737,7 +93747,7 @@
   "clock": {
    "tulis": "Clock",
    "pertama": 1792929900644,
-   "terakhir": "2026-12-26"
+   "terakhir": "2026-12-31"
   },
   "expert": {
    "tulis": "Expert",
@@ -121589,6 +121599,58 @@
   "supporter": {
    "tulis": "Supporter",
    "pertama": 1798742817923,
+   "terakhir": "2026-12-31"
+  }
+ },
+ "build-a-monster-engine": {
+  "titanic": {
+   "tulis": "Titanic",
+   "pertama": 1798744649976,
+   "terakhir": "2026-12-31"
+  },
+  "pisa": {
+   "tulis": "Pisa",
+   "pertama": 1798744649976,
+   "terakhir": "2026-12-31"
+  },
+  "crashed": {
+   "tulis": "crashed",
+   "pertama": 1798744649976,
+   "terakhir": "2026-12-31"
+  },
+  "sleigh": {
+   "tulis": "sleigh",
+   "pertama": 1798744649976,
+   "terakhir": "2026-12-31"
+  },
+  "antlers": {
+   "tulis": "antlers",
+   "pertama": 1798744649976,
+   "terakhir": "2026-12-31"
+  },
+  "statue": {
+   "tulis": "statue",
+   "pertama": 1798744649976,
+   "terakhir": "2026-12-31"
+  },
+  "lawn": {
+   "tulis": "lawn",
+   "pertama": 1798744649976,
+   "terakhir": "2026-12-31"
+  },
+  "mower": {
+   "tulis": "mower",
+   "pertama": 1798744649976,
+   "terakhir": "2026-12-31"
+  },
+  "liberty": {
+   "tulis": "Liberty",
+   "pertama": 1798744649976,
+   "terakhir": "2026-12-31"
+  },
+  "couch": {
+   "tulis": "couch",
+   "pertama": 1798744649976,
    "terakhir": "2026-12-31"
   }
  }

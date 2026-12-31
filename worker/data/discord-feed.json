@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T19:01:10.656Z",
+ "updatedAt": "2026-12-31T19:12:20.208Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -34,7 +34,7 @@
   "1583710403215630387": "1588270088350343289",
   "1583839939781599292": "1588250400103071879",
   "1584088213268594859": "1588201173624819847",
-  "1584114733475438642": "1588269921916166396",
+  "1584114733475438642": "1588272397222543442",
   "1584467313623699549": "1588262449948131383",
   "1584487925129805874": "1588233901581668425",
   "1584636479571886150": "1588240159605002372",
@@ -21674,6 +21674,27 @@
    "kode": [],
    "kandidat": [],
    "cuplikan": "♾️ INFINITY | A New Chapter Begins A gentle sea breeze drifts by, stars shimmer overhead, and dazzling fireworks light up the night sky. Sweet cake, joyful laughter, and good friends by our side—together, we usher in a new year. Happy New Year, stylists! ✨ May the fireworks carry"
+  },
+  {
+   "id": "1588272397222543442",
+   "waktu": "2026-12-31T19:03:53.938Z",
+   "game": "ragdoll-soccer",
+   "platform": "roblox",
+   "server": "Ragdoll Soccer",
+   "url": "https://discord.com/channels/1567118206815051927/1567261261505495040/1588271498659893511",
+   "channelAsal": null,
+   "kode": [
+    {
+     "code": "STADIUM",
+     "reward": "500 coins",
+     "endsAt": null
+    }
+   ],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "STADIUM - 500 coins (give it a few mins)",
+   "ai": true
   }
  ]
 }
