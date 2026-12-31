@@ -1,6 +1,134 @@
 [
   {
     "platform": "ROBLOX",
+    "id": "anime-expeditions",
+    "name": "Anime Expeditions",
+    "displayName": "[UPDATE 6.0❄️] Anime Expeditions",
+    "slug": "anime-expeditions",
+    "players": 6240,
+    "redeemNote": {
+      "en": "To use codes in Anime Expeditions, you must first reach Level 25.",
+      "links": [],
+      "kind": "syarat"
+    },
+    "alias": null,
+    "rank": 6240,
+    "newCodes": [
+      {
+        "code": "winterishere",
+        "reward": "100 Trait Crystals, 20 Equipment Rerolls and 20 Stat Rerolls",
+        "denSejak": "2026-12-31T10:56:54.524Z",
+        "firstSeenAt": "2026-12-31T11:01:42.840Z",
+        "date": "2026-12-31T10:56:54.524Z"
+      },
+      {
+        "code": "staygoldsunshine",
+        "reward": "500 Snowflakes and 50 Trait Crystals",
+        "denSejak": "2026-12-31T10:56:54.524Z",
+        "firstSeenAt": "2026-12-31T11:01:42.840Z",
+        "date": "2026-12-31T10:56:54.524Z"
+      }
+    ],
+    "activeCount": 8,
+    "fetchedAt": "2026-12-31T11:01:42.840Z",
+    "kodeResmi": [],
+    "allCodes": [
+      "Winterbreak",
+      "animeexpectations",
+      "sorryforrestarting",
+      "sevengardens",
+      "levelzero",
+      "happyhalloween",
+      "winterishere",
+      "staygoldsunshine"
+    ],
+    "displayCodes": [
+      {
+        "code": "winterishere",
+        "reward": "100 Trait Crystals, 20 Equipment Rerolls and 20 Stat Rerolls",
+        "isNew": true
+      },
+      {
+        "code": "staygoldsunshine",
+        "reward": "500 Snowflakes and 50 Trait Crystals",
+        "isNew": true
+      },
+      {
+        "code": "Winterbreak",
+        "reward": "150 Trait RRs",
+        "isNew": false
+      },
+      {
+        "code": "animeexpectations",
+        "reward": "150 Trait RRs",
+        "isNew": false
+      },
+      {
+        "code": "sorryforrestarting",
+        "reward": "200 Trait Crystals",
+        "isNew": false
+      },
+      {
+        "code": "sevengardens",
+        "reward": "50 Trait Crystals",
+        "isNew": false
+      },
+      {
+        "code": "levelzero",
+        "reward": "100 Trait Crystals and 2,500 Gems",
+        "isNew": false
+      },
+      {
+        "code": "happyhalloween",
+        "reward": "750 Candy Corns, 150 Trait Crystals, 20 Equipment Rerolls, 10 Equipment Locks, and 10 Stat Locks",
+        "isNew": false
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "winterishere",
+        "reward": "100 Trait Crystals, 20 Equipment Rerolls and 20 Stat Rerolls",
+        "isNew": true
+      },
+      {
+        "code": "staygoldsunshine",
+        "reward": "500 Snowflakes and 50 Trait Crystals",
+        "isNew": true
+      },
+      {
+        "code": "Winterbreak",
+        "reward": "150 Trait RRs",
+        "isNew": false
+      },
+      {
+        "code": "animeexpectations",
+        "reward": "150 Trait RRs",
+        "isNew": false
+      },
+      {
+        "code": "sorryforrestarting",
+        "reward": "200 Trait Crystals",
+        "isNew": false
+      },
+      {
+        "code": "sevengardens",
+        "reward": "50 Trait Crystals",
+        "isNew": false
+      },
+      {
+        "code": "levelzero",
+        "reward": "100 Trait Crystals and 2,500 Gems",
+        "isNew": false
+      },
+      {
+        "code": "happyhalloween",
+        "reward": "750 Candy Corns, 150 Trait Crystals, 20 Equipment Rerolls, 10 Equipment Locks, and 10 Stat Locks",
+        "isNew": false
+      }
+    ]
+  },
+  {
+    "platform": "ROBLOX",
     "id": "catch-and-tame",
     "name": "Catch And Tame",
     "displayName": "[🎇] Catch And Tame!",
