@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T17:07:07.575Z",
+ "updatedAt": "2026-12-31T17:22:12.274Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -5363,6 +5363,63 @@
      "id": "Update terbaru menghadirkan fireworks baru, limiteds baru, dan tambahan lainnya.",
      "en": "The latest update brings new fireworks, new limiteds, and other additions."
     }
+   }
+  ],
+  "fisch": [
+   {
+    "id": "1588245146972197066",
+    "waktu": "2026-12-31T17:18:52.625Z",
+    "url": "https://discord.com/channels/1254502244926361620/1523751763981893793/1588245069037568061",
+    "jenis": "update",
+    "judul": {
+     "id": "Implemented Suggestions (Version 2.16.2027)",
+     "en": "Implemented Suggestions (Version 2.16.2027)"
+    },
+    "isi": {
+     "id": "Sekarang ada opsi untuk keluar dari terminus challenge.",
+     "en": "There is now an option to leave the terminus challenge."
+    }
+   },
+   {
+    "id": "1588245041338523813",
+    "waktu": "2026-12-31T17:00:32.706Z",
+    "url": "https://discord.com/channels/1254502244926361620/1254504632114352239/1588240455642914929",
+    "jenis": "update",
+    "sampai": "2027-01-09",
+    "kode": [
+     "Happy2027"
+    ],
+    "judul": {
+     "id": "NEW YEARS UPDATE",
+     "en": "NEW YEARS UPDATE"
+    },
+    "isi": {
+     "id": "Moosewood dihias untuk tahun baru 2027 dengan kembang api, questline Boomer, dan New Year Nessie yang bisa ditangkap di mana saja.",
+     "en": "Moosewood is decorated for 2027 with fireworks, Boomer's questline, and the New Year Nessie, which can be caught anywhere."
+    },
+    "rincian": {
+     "id": [
+      "Perayaan: berlangsung sampai 9 Januari, bersama Fischmas 3",
+      "2027 Glasses: companion hat dan limited title untuk yang online antara 31 Desember pukul 6PM EST dan akhir 1 Januari (EST)",
+      "Boomer's Big Show: selesaikan questline Boomer untuk mendapat Countdown Caster",
+      "New Year Nessie: bisa ditangkap di mana saja setelah membantu Boomer, dan lebih mudah ditemukan sampai tertangkap pertama kali",
+      "Celebration: buff baru dari memancing dekat pemain lain, sampai 3x Luck dan +10% Progress Speed",
+      "Fisch Fireworks dan Firecracker Bait: Fisch Fireworks 2.500 C$ per buah di Boomer's Cart; Firecracker Bait didapat dari Boomer atau jarang di Bait Crates",
+      "New Year's Exclusives: set hadiah baru, spin dengan 1.000 Peppermints",
+      "Message in a Bottle: kirim satu ikan dan pesan dari dermaga Moosewood, kembali saat tahun baru berikutnya"
+     ],
+     "en": [
+      "Celebration period: runs until 9 January, alongside Fischmas 3",
+      "2027 Glasses: a companion hat and a limited title for players in-game between 31 December at 6PM EST and the end of 1 January (EST)",
+      "Boomer's Big Show: complete Boomer's questline to earn the Countdown Caster",
+      "New Year Nessie: can be caught anywhere after helping Boomer, and is much easier to find until you catch her for the first time",
+      "Celebration: a new buff from fishing near other players, up to 3x Luck and +10% Progress Speed",
+      "Fisch Fireworks and Firecracker Bait: Fisch Fireworks cost 2,500 C$ each at Boomer's Cart; Firecracker Bait comes from Boomer or rarely from Bait Crates",
+      "New Year's Exclusives: a new set of rewards, spin for 1,000 Peppermints",
+      "Message in a Bottle: send one fish and a message from the Moosewood docks, it returns next New Year's"
+     ]
+    },
+    "besar": true
    }
   ],
   "fish-for-secret-animals": [
@@ -12247,6 +12304,24 @@
   ],
   "snipe-for-animals": [
    {
+    "id": "1588245244154089634",
+    "waktu": "2026-12-31T16:33:55.841Z",
+    "url": "https://discord.com/channels/1573670144268574863/1573674630286151742/1588233757905789138",
+    "jenis": "event",
+    "kode": [
+     "NEWYEAR",
+     "TIMELESS"
+    ],
+    "judul": {
+     "id": "×5 LUCK selama 24 jam",
+     "en": "×5 LUCK for 24 hours"
+    },
+    "isi": {
+     "id": "×5 LUCK aktif selama 24 jam. Update besar berikutnya dijadwalkan rilis pada 2 Januari.",
+     "en": "×5 LUCK is active for 24 hours. The next big update is scheduled to land on 2 January."
+    }
+   },
+   {
     "id": "1586753368292986964",
     "waktu": "2026-12-27T14:29:36.624Z",
     "url": "https://discord.com/channels/1573670144268574863/1573674628704894986/1586752920219815937",
@@ -15200,28 +15275,39 @@
    {
     "id": "1588232806436495556",
     "waktu": "2026-12-31T16:30:08.993Z",
-    "url": "https://www.roblox.com/events/1145049891402285729",
+    "url": "https://discord.com/channels/1328110081136398427/1328110082226913470/1588232977064792085",
     "jenis": "event",
-    "sampai": "2027-01-01",
-    "selesai": "2027-01-01T16:00:08.993Z",
+    "sampai": "2027-01-09",
+    "kode": [
+     "NEW_YEAR_SLOT",
+     "COAL_MAN_OR_BUST"
+    ],
     "judul": {
      "id": "ALL STYLES ARE BACK",
      "en": "ALL STYLES ARE BACK"
     },
     "isi": {
-     "id": "Semua style kembali hanya selama 24 jam, dan sebuah DEV STYLE rahasia kini bisa didapat lewat roll.",
-     "en": "Every style is back for 24 hours only, and a secret DEV STYLE is now rollable."
+     "id": "Semua style kembali bersamaan sampai 1 Januari 2027 pukul 07:00 UTC, dengan stok bersama dan DEV STYLE yang bisa di-roll sampai stoknya habis.",
+     "en": "Every style is back at once until 1 January 2027 07:00 UTC, with shared stock and a DEV STYLE that can be rolled until its stock runs out."
     },
     "rincian": {
      "id": [
-      "Style: semua style kembali hanya selama 24 jam",
-      "DEV STYLE: style rahasia yang bisa didapat lewat roll",
-      "Xmas Present #7: 5 Lucky Style Spins gratis, klaim di dalam game"
+      "Waktu: mulai 31 Desember 2026 pukul 16:30 UTC dan berakhir 1 Januari 2027 pukul 07:00 UTC",
+      "Stok: stok dibagi bersama, roll style mengambil 1 dari stoknya, spin off mengembalikan 1, dan style yang habis bisa di-roll lagi setelah restock 1 jam kemudian",
+      "Stok awal: Secret (18 style) 10k, Ultra (4 style) 5k, Evo (1 style) 5k, restock menambah 5k, dan Ibara hanya 500 dengan restock +500",
+      "Stok tanpa batas: Ikasama, Sanju, dan Kisuki bisa di-roll selama event, dan setiap style mendapat tag NEW YEARS",
+      "DEV STYLE: stok ditambah 2.000, dan COAL MAN kembali dengan stok 4K",
+      "NEW YEAR BUNDLE: Firework Sendoff Score Effect, 2027 Animated Playercard, Collaborative Firework Emote, dan 2027 Profile Art, sampai 9 Januari 2027 pukul 16:30 UTC",
+      "Hadiah: 5 Lucky Spins gratis, quest MVP 10x di ranked untuk 15 Lucky Style Spins, dan IKASAMA pergi 1 Januari 2027 pukul 16:30 UTC"
      ],
      "en": [
-      "Styles: every style is back for 24 hours only",
-      "DEV STYLE: a secret style that can be rolled for",
-      "Xmas Present #7: 5 free Lucky Style Spins, claimed in game"
+      "Time: starts 31 December 2026 16:30 UTC and ends 1 January 2027 07:00 UTC",
+      "Stock: stock is shared, rolling a style takes 1 from its stock, spinning off puts 1 back, and a sold out style can be rolled again after it restocks 1 hour later",
+      "Starting stock: Secret (18 styles) 10k, Ultra (4 styles) 5k, Evo (1 style) 5k, restocks add 5k, and Ibara has only 500 with +500 per restock",
+      "Unlimited stock: Ikasama, Sanju and Kisuki can be rolled the whole time, and styles get their own NEW YEARS tag",
+      "DEV STYLE: stock raised by 2,000, and COAL MAN is back in stock with 4K",
+      "NEW YEAR BUNDLE: Firework Sendoff Score Effect, 2027 Animated Playercard, Collaborative Firework Emote, and 2027 Profile Art, until 9 January 2027 16:30 UTC",
+      "Rewards: 5 free Lucky Spins, quest MVP 10x in ranked for 15 Lucky Style Spins, and IKASAMA leaves 1 January 2027 16:30 UTC"
      ]
     }
    },
@@ -18263,7 +18349,19 @@
   "1588240530402266192": "ebd63b133903",
   "1588240422286125238": "9e3ea628b402",
   "1588240408302786474": "cde8b31a2d67",
-  "1588240318464054466": "2289a80f3ed5"
+  "1588240318464054466": "2289a80f3ed5",
+  "1588245041338523813": "6e88c05b35e8",
+  "1588245146972197066": "23b507fc77d3",
+  "1588245244154089634": "5bc067301dfb",
+  "1588245347350614118": "ca3e3f729037",
+  "1588245435913343099": "d9a8da17a378",
+  "1588245469241409621": "c367ff3d3575",
+  "1588245600552616009": "bcd3458172e2",
+  "1588244836736045078": "d88edbee83d5",
+  "1588245398533832726": "36c87af2425a",
+  "1588245496814633127": "df4d5024c252",
+  "1588245523150667879": "1e54b3fa8f3c",
+  "1588245313435598953": "aaf18fccd727"
  },
  "grupPada": [
   "2026-12-31T10:18:31.856Z",
