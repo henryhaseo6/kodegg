@@ -7,7 +7,7 @@
 // Harga Tuning Kit dan syarat fuse berasal dari bagan resmi Mei 2025, belum ada pengumuman yang mengubahnya.
 // Kendaraan baru 23 Des 2026 (Huayra R Evo) cuma terlihat di forum pemain, tidak ditulis di #updates.
 // Sengaja TIDAK ditulis: harga Robux, giveaway, nama pemenang dan staf, lelucon April Mop, art kendaraan Batman (lisensi pihak ketiga).
-// Mobil Noble keluar dari dealership: #announcements 25 Des 2026.
+// Mobil Noble keluar dari dealership: #announcements 25 Des 2026. Kode Tahun Baru dan kembang api: #updates 31 Des 2026, 19:32 UTC.
 // Tak ada yang diuji di dalam game.
 const t = (id, en) => ({ id, en });
 const gambar = (nama, id, en) => ({ src: `/assets/catatan/driving-empire/${nama}.webp`, lebar: 768, tinggi: 432, id, en });
@@ -26,7 +26,10 @@ export default {
   },
   gambarMilik: "Voldex",
   gambarAsal: t("dari pengumuman resminya di Discord dan event resminya di Roblox", "comes from its official Discord announcements and Roblox events"),
-  diperbarui: "2026-12-25T05:18:00Z",
+  diperbarui: "2026-12-31T20:26:00Z",
+  revisi: [
+    { waktu: "2026-12-31T20:26:00Z", di: ["panduan"], id: "Ditambah: kode HAPPYNEWYEAR2027 di daftar kendaraan gratis, dengan hadiah 2027 Driving Empire Firework Car.", en: "Added: the code HAPPYNEWYEAR2027 in the list of free vehicles, which gives the 2027 Driving Empire Firework Car." },
+  ],
   ringkas: t(
     "Driving Empire adalah game balap dan simulasi mengemudi di Roblox dari Voldex, dengan lebih dari 300 mobil dan kapal di kota Wayfort. Kamu mengumpulkan uang lewat balapan dan job, membeli kendaraan, lalu menyetelnya dengan part dari Tuning Kit. Game ini rilis tahun 2019, sudah melewati 3,5 miliar kunjungan, dan mencetak rekor 104 ribu pemain bersamaan saat Winterfest 2026.",
     "Driving Empire is a racing and driving simulation game on Roblox by Voldex, with more than 300 cars and boats in the city of Wayfort. You earn cash from races and jobs, buy vehicles and tune them with parts from Tuning Kits. It launched in 2019, has passed 3.5 billion visits and set a record of 104K concurrent players during Winterfest 2026.",
@@ -41,11 +44,6 @@ export default {
       sampai: "2027-01-01T18:00:00Z",
       id: ["Winterfest 2026 sampai 2 Januari", "Event resminya di Roblox berakhir 2 Januari pukul 01.00 WIB. Kumpulkan dan tukarkan present sebelum itu."],
       en: ["Winterfest 2026 until 1 January", "The official Roblox event ends on 1 January, 18:00 UTC. Collect and spend your presents before then."],
-    },
-    {
-      sampai: "2027-01-03T18:00:00Z",
-      id: ["Kode kejutan sekitar Tahun Baru", "Developer menjanjikan kejutan berupa kode di sekitar Tahun Baru. Tanggal dan hadiahnya belum diumumkan."],
-      en: ["A surprise code around New Year's", "The developers promised a surprise in the form of a code around New Year's. No date or reward has been announced."],
     },
   ],
   ejaan: [],
@@ -190,8 +188,8 @@ export default {
     },
     {
       soal: "kode",
-      id: ["Kapan kode Driving Empire berikutnya?", "Developer menjanjikan satu kode kejutan di sekitar Tahun Baru. Kode biasanya muncul bersama update hari Jumat, tapi tidak setiap minggu."],
-      en: ["When is the next Driving Empire code?", "The developers promised a surprise code around New Year's. Codes usually arrive with a Friday update, but not every week."],
+      id: ["Kapan kode Driving Empire berikutnya?", "Kode Tahun Baru yang dijanjikan developer sudah keluar: HAPPYNEWYEAR2027. Kode berikutnya belum diumumkan. Kode biasanya muncul bersama update hari Jumat, tapi tidak setiap minggu."],
+      en: ["When is the next Driving Empire code?", "The New Year's code the developers promised is out: HAPPYNEWYEAR2027. The next one has not been announced. Codes usually arrive with a Friday update, but not every week."],
     },
     {
       soal: "panduan",
@@ -200,8 +198,8 @@ export default {
     },
     {
       soal: "panduan",
-      id: ["Kendaraan apa yang gratis?", "Kapal Lumina Solara 24X gratis di dealership dan Lumina Racing Tide Jetski sudah ada di inventory sejak update air. Kode SPOILER memberi pesawat rahasia, dan buggy untuk Airport Buggy Race bisa diambil gratis di titik mulainya."],
-      en: ["Which vehicles are free?", "The Lumina Solara 24X boat is free in the dealership and the Lumina Racing Tide Jetski is already in your inventory since the water update. The code SPOILER gives a secret plane, and you can grab a free buggy at the Airport Buggy Race pad."],
+      id: ["Kendaraan apa yang gratis?", "Kapal Lumina Solara 24X gratis di dealership dan Lumina Racing Tide Jetski sudah ada di inventory sejak update air. Kode SPOILER memberi pesawat rahasia, HAPPYNEWYEAR2027 memberi 2027 Driving Empire Firework Car, dan buggy untuk Airport Buggy Race bisa diambil gratis di titik mulainya."],
+      en: ["Which vehicles are free?", "The Lumina Solara 24X boat is free in the dealership and the Lumina Racing Tide Jetski is already in your inventory since the water update. The code SPOILER gives a secret plane, HAPPYNEWYEAR2027 gives the 2027 Driving Empire Firework Car, and you can grab a free buggy at the Airport Buggy Race pad."],
     },
     {
       soal: "panduan",
@@ -217,6 +215,12 @@ export default {
   gambar: [],
   sumberUpdate: { url: "https://discord.gg/driving", id: ["Sumber: channel update di", "Discord resmi Driving Empire"], en: ["Source: the update channels on", "the official Driving Empire Discord"] },
   update: [
+    { waktu: "2026-12-31T19:32:55Z", kode: ["HAPPYNEWYEAR2027"], url: "https://discord.com/channels/706613146156138557/763593853298671636/1588278801706520727",
+      id: ["Kode mobil Tahun Baru dan kembang api", "HAPPYNEWYEAR2027 memberi 2027 Driving Empire Firework Car. Kembang api menyala tiap jam di Car Dealership (Spawn), Boat Dealership, Ridgeline Pier, Wayfort Sign, dan Airport Island. 2025 Czinger 21C Blackbird juga kembali sebagai Limited."],
+      en: ["A New Year's code car and fireworks", "HAPPYNEWYEAR2027 gives the 2027 Driving Empire Firework Car. Fireworks go off every hour at the Car Dealership (Spawn), Boat Dealership, Ridgeline Pier, Wayfort Sign and Airport Island. The 2025 Czinger 21C Blackbird is also back as a Limited."] },
+    { waktu: "2026-12-25T03:52:37Z", kode: [], url: "https://discord.com/channels/706613146156138557/706630209566146612/1585867843793068053",
+      id: ["Mobil Noble keluar dari dealership", "Mulai 1 Januari 2027 mobil Noble tidak bisa dibeli lagi, baik di dealership maupun lewat Noble Pack. Yang sudah kamu punya tetap ada di inventory."],
+      en: ["Noble cars leave the dealership", "From 1 January 2027 Noble cars can no longer be bought, either in the dealership or through the Noble Pack. The ones you already own stay in your inventory."] },
     { waktu: "2026-12-23T19:06:00Z", kode: [],
       id: ["Rekor 104 ribu pemain", "Winterfest 2026 mencetak rekor pemain bersamaan. Event di Roblox berlanjut sampai 2 Januari, dan developer menjanjikan kode kejutan di sekitar Tahun Baru. Pemain di forum juga sudah memakai Pagani Huayra R Evo mulai hari itu."],
       en: ["A record 104K players", "Winterfest 2026 set a new concurrent player record. The Roblox event continues until 1 January, and the developers promised a surprise code around New Year's. Players on the forum have also been driving a Pagani Huayra R Evo since that day."] },
