@@ -489,6 +489,44 @@
      "lemah": true
     }
    ]
+  },
+  "mobile:wos": {
+   "nama": "Whiteout Survival",
+   "slug": "whiteout-survival",
+   "pemain": 0,
+   "jenis": "baru",
+   "sejak": "2026-12-31T13:07:54.278Z",
+   "kode": [
+    {
+     "code": "Bye2026",
+     "reward": null,
+     "endsAt": "2027-01-30T23:59:00.000Z",
+     "baru": true,
+     "s": "1cdabdbc0c",
+     "bukti": {
+      "sumber": [
+       "memuplay",
+       "whiteoutredeem"
+      ],
+      "resmi": []
+     }
+    },
+    {
+     "code": "gogoWOS",
+     "reward": "10K Hero XP, 2x Gold Keys, 5x 100 Gems, 20x 5m General Speedup",
+     "s": "b1dc3e3e7c",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "code": "Bye2026",
+     "game": "wos",
+     "gameName": "Whiteout Survival",
+     "reward": "",
+     "endsAt": "2027-01-30T23:59:00.000Z"
+    }
+   ]
   }
  }
 }
