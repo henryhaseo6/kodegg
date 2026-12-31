@@ -1,0 +1,11 @@
+// Wuthering Waves: daftar halaman topiknya, sesuai urutan tampil. Isinya di berkas masing-masing, alatnya di wuwa-topik-alat.mjs.
+import { anna } from "./wuwa-anna.mjs";
+import { mornye } from "./wuwa-mornye.mjs";
+import { aemeath } from "./wuwa-aemeath.mjs";
+import { denia } from "./wuwa-denia.mjs";
+import { qingxiao } from "./wuwa-qingxiao.mjs";
+import { hiyuki } from "./wuwa-hiyuki.mjs";
+import { versi } from "./wuwa-versi.mjs";
+import { pemula } from "./wuwa-pemula.mjs";
+
+export const topik = [anna, mornye, aemeath, denia, qingxiao, hiyuki, versi, pemula];

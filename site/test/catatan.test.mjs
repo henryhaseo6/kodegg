@@ -1039,6 +1039,28 @@ test("Sword x Staff: dua belas halaman topik, tautannya ada, gambarnya pas, angk
   assert.deepEqual(readdirSync(dir).sort(), [...gambarTopik, ...slug.flatMap((x) => [`atas-${x}`, `kartu-${x}`])].map((x) => `${x}.webp`).sort(), "tak ada gambar yatim");
 });
 
+test("Wuthering Waves: halaman topik, gambar dan animasinya pas, angkanya sama di dua bahasa", async () => {
+  const c = catatanGame("wuwa"), topik = c.angka.filter((a) => a.soal === "kelas"), slug = topik.map((a) => a.kelas.slug);
+  const { animasi } = await import("../src/catatan/wuwa-topik-alat.mjs"), sharp = (await import("sharp")).default;
+  assert.deepEqual(slug, ["anna", "mornye", "aemeath", "denia", "qingxiao", "hiyuki", "versions", "beginner"]);
+  for (const a of topik) assert.ok(a.baris.length >= 10, a.kelas.slug);
+  const baris = topik.flatMap((a) => a.baris), foto = baris.flatMap((b) => b.foto ?? []), video = foto.filter((f) => f.video);
+  for (const b of c.angka.flatMap((a) => a.baris)) if (b.kelas) assert.ok(slug.includes(b.kelas), b.nama.en ?? b.nama);
+  const n = (s) => (s.match(/\d[\d.,]*\d|\d/g) ?? []).map((x) => x.replace(/[.,]/g, "")).sort().join(" ");
+  for (const b of baris) { assert.equal(n(b.id), n(b.en), b.nama.en ?? b.nama); for (const l of [b.butir, b.langkah]) { assert.equal(l?.id.length, l?.en.length); (l?.id ?? []).forEach((x, i) => assert.equal(n(x), n(l.en[i]), x)); } }
+  for (const f of foto) assert.equal(n(f.id), n(f.en), f.en);
+  const berkas = (src) => new URL(`../public${src}`, import.meta.url), ukuran = async (src) => { const m = await sharp(berkas(src).pathname).metadata(); return [m.width, m.height]; };
+  for (const f of foto) assert.deepEqual(await ukuran(f.src), [f.lebar, f.tinggi], f.src);
+  for (const a of topik) { assert.deepEqual(await ukuran(a.kelas.utama.src), [768, 432]); assert.deepEqual(await ukuran(a.kelas.gambar), [480, 270]); }
+  // Animasi skill: MP4 kecil dengan indeks di depan (moov sebelum mdat), jadi mulai main sebelum seluruh berkasnya terunduh.
+  const { readdirSync, readFileSync } = await import("node:fs");
+  assert.deepEqual([...new Set(video.map((f) => f.video.split("/").at(-1).slice(0, -4)))].sort(), [...animasi].sort());
+  for (const f of video) { const isi = readFileSync(berkas(f.video)); assert.equal(isi.toString("latin1", 4, 8), "ftyp", f.video); assert.ok(isi.length < 400 * 1024, f.video); assert.ok(isi.indexOf("moov") < isi.indexOf("mdat"), f.video); assert.equal(f.src, f.video.replace(".mp4", ".webp")); }
+  // Resonator kolaborasi tidak digambar.
+  assert.ok(!foto.some((f) => /Lucy|Rebecca/.test(f.en)));
+  assert.deepEqual(readdirSync(berkas("/assets/catatan/wuwa-topik/")).sort(), [...animasi.flatMap((x) => [`${x}.mp4`, `${x}.webp`]), ...slug.flatMap((x) => [`atas-${x}.webp`, `kartu-${x}.webp`])].sort(), "tak ada gambar yatim");
+});
+
 test("Epic Seven: delapan halaman topik, tautannya ada, gambarnya pas, angkanya sama di dua bahasa", async () => {
   const c = catatanGame("e7"), topik = c.angka.filter((a) => a.soal === "kelas"), slug = topik.map((a) => a.kelas.slug);
   const { gambarTopik } = await import("../src/catatan/epic-seven-alat.mjs"), sharp = (await import("sharp")).default;
