@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T17:47:43.082Z",
+ "updatedAt": "2026-12-31T18:11:47.712Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -11181,6 +11181,46 @@
   ],
   "restaurant-tycoon-3": [
    {
+    "id": "1588255591535485050",
+    "waktu": "2026-12-31T18:00:22.179Z",
+    "url": "https://discord.com/channels/285276870159630338/574234262405120007/1588255510983872604",
+    "jenis": "update",
+    "kode": [
+     "newfood2027"
+    ],
+    "judul": {
+     "id": "NEW YEAR UPDATE",
+     "en": "NEW YEAR UPDATE"
+    },
+    "isi": {
+     "id": "Rilis 1 Januari 2027 pukul 08:00 UTC dengan 6 Asian signature dishes dan 6 sushi combo yang bisa di-unlock.",
+     "en": "Releases on 1 January 2027 at 08:00 UTC with 6 Asian signature dishes and 6 sushi combos to unlock."
+    },
+    "rincian": {
+     "id": [
+      "Asian Signature Dishes: dapatkan badge untuk membuka hidangan dari seluruh Asia, lalu klaim di halaman Badge Rewards di menu milestones",
+      "Xiao Long Bao: masak 13 dish sendiri dalam satu session",
+      "Galbi: gosongkan satu dish saat memasak",
+      "Ayam Goreng: tenangkan rude customer",
+      "Tumpeng: luncurkan firework (badge baru)",
+      "Hainanese Chicken Rice: minta security guard menangkap dine-and-dasher (badge baru)",
+      "Klaim langsung: kalau badge-nya sudah dimiliki, hidangannya bisa langsung diklaim",
+      "Sushi Combos: 6 combo baru di Sushi Stand, termasuk Dragon Roll, Green Machine, dan Rainbow Roll, dengan total 13 Diamonds gratis"
+     ],
+     "en": [
+      "Asian Signature Dishes: earn badges to unlock dishes from across Asia, then claim them on the Badge Rewards page in the milestones menu",
+      "Xiao Long Bao: cook 13 dishes yourself in one session",
+      "Galbi: burn a dish while cooking",
+      "Ayam Goreng: calm a rude customer",
+      "Tumpeng: launch a firework (new badge)",
+      "Hainanese Chicken Rice: have your security guard catch a dine-and-dasher (new badge)",
+      "Claim right away: if you already have the badge, you can claim the dish straight away",
+      "Sushi Combos: 6 new combos at the Sushi Stand, including the Dragon Roll, Green Machine and Rainbow Roll, giving 13 free Diamonds in total"
+     ]
+    },
+    "besar": true
+   },
+   {
     "id": "1586353564350152745",
     "waktu": "2026-12-26T12:00:05.494Z",
     "url": "https://www.roblox.com/events/7229817108599800441",
@@ -18365,7 +18405,11 @@
   "1588249268123205804": "23b507fc77d3",
   "1588250398181818471": "2133c810d8f2",
   "1588250195915972709": "e7e311723a7d",
-  "1588250236986462380": "85ddc044fbf2"
+  "1588250236986462380": "85ddc044fbf2",
+  "1588255591535485050": "2d616b9e1bf6",
+  "1588254233403072574": "1eb9dea7452c",
+  "1588254597024059577": "1d8dece0aa4f",
+  "1588254648584769567": "67b812b06a1f"
  },
  "grupPada": [
   "2026-12-31T10:18:31.856Z",
