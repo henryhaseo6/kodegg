@@ -1,6 +1,7 @@
 // Halaman "Space Data Center" di panduan Build an AI: core kit, can, wing, radiator, Corbel Z8, crew capsule, Starmind.
 // Bahan: layar game di screenshot dan klip pemain dari #community-help Discord resminya, 26 Desember 2026. Jumlah truss dan
 // biaya station penuh adalah hitungan kami dari angka di layar, dan ditulis begitu di teksnya.
+// Astronaut, rack yang kembali, dan grade A Gen 10-11: #announcements, 31 Desember 2026 (New Year Update).
 import { g, t } from "./build-an-ai-gambar.mjs";
 
 export const station = {
@@ -18,13 +19,13 @@ export const station = {
         id: [
           "Isinya 2 truss, 2 solar wing, 1 radiator, dan 3 server module.",
           "Yang kamu dapat: hub, airlock, satu can berisi rack, dan 4 server.",
-          "Station-nya berdiri kira-kira satu menit sesudah cargo dilepas. Ke-4 server menunggu di cargo lock dan kamu pasang sendiri.",
+          "Station-nya berdiri kira-kira satu menit sesudah cargo dilepas. Ke-4 server menunggu di cargo lock. Pasang sendiri, atau serahkan ke Astronaut.",
           "Glider hanya membawa 5 pallet, atau 8 dengan Cargo pods dan Spike engine. Tanpa keduanya, pakai Standard stage untuk penerbangan ini kalau mau selesai sekali jalan.",
         ],
         en: [
           "It holds 2 trusses, 2 solar wings, 1 radiator and 3 server modules.",
           "You get the hub, the airlock, one can of racks and 4 servers.",
-          "The station stands about a minute after the cargo is released. The 4 servers wait in the cargo lock and you rack them yourself.",
+          "The station stands about a minute after the cargo is released. The 4 servers wait in the cargo lock. Rack them yourself, or leave it to Astronauts.",
           "The Glider carries only 5 pallets, or 8 with Cargo pods and the Spike engine. Without those two, use the Standard stage for this flight if you want it done in one go.",
         ],
       },
@@ -38,13 +39,13 @@ export const station = {
         id: [
           "Kapsulnya baru muncul sesudah core kit sampai di orbit. Penerbangan kosong atau yang hanya berisi pallet klien tidak memunculkannya.",
           "Roket yang membawa cargo tidak ikut membawamu.",
-          "Kru tidak bisa ikut, jadi semua pekerjaan di station kamu lakukan sendiri.",
+          "Sejak New Year Update kamu bisa merekrut Astronaut di tab CREW. Mereka memasang rack, kabel, dan menyalakan server di station. Sebelumnya semua itu harus kamu kerjakan sendiri.",
           "Jatuh dari station tidak masalah. Kamu ditarik kembali.",
         ],
         en: [
           "The capsule appears only after the core kit has reached orbit. An empty flight, or one with only client pallets, does not bring it.",
           "The rocket that carries your cargo does not take you along.",
-          "Your crew cannot come, so you do all the work on the station yourself.",
+          "Since the New Year Update you can hire Astronauts on the CREW tab. They rack, cable and start servers on the station. Before that you had to do all of it yourself.",
           "Falling off the station is harmless. You are pulled back.",
         ],
       },
@@ -99,6 +100,7 @@ export const station = {
           "1 truss sebagai tempat can berikutnya. Tulisan \"No free place: a truss first\" berarti truss-nya belum ada.",
           "4 pallet server, masing-masing berisi 8 Corbel Z8.",
           "Totalnya 13 pallet untuk tiap can baru, menurut hitungan kami.",
+          "Ada ruangan yang datang tanpa rack? New Year Update mengembalikan rack-nya, kata developer.",
         ],
         en: [
           "3 server modules make one can.",
@@ -106,6 +108,7 @@ export const station = {
           "1 truss as the place for the next can. \"No free place: a truss first\" means that truss is missing.",
           "4 pallets of servers, with 8 Corbel Z8 on each.",
           "That is 13 pallets for every new can, by our count.",
+          "Did a room come with no racks? The New Year Update gives them back, the developers say.",
         ],
       },
       foto: [g("station-parts", "Kartu kebutuhan station dan harga tiap part", "The station's needs and the price of each part")],
@@ -294,8 +297,8 @@ export const station = {
     },
     {
       nama: t("Grade A untuk Starmind", "An A grade for Starmind"),
-      id: "Kelihatannya bisa, tapi jarang. Satu layar menunjukkan 6,620 Smarts sesudah Starmind selesai, sedangkan grade B berakhir di 6,600. Huruf A-nya sendiri belum kami lihat.",
-      en: "It looks possible, but rare. One screen shows 6,620 Smarts after Starmind finished, while a grade B ends at 6,600. We have not seen the letter A itself.",
+      id: "Bisa, kata developer di New Year Update (31 Desember): Gen 10 dan 11 sekarang bisa mendapat A di luar angkasa. Catatan di bawah dari sebelum update itu. Waktu itu satu layar menunjukkan 6,620 Smarts sesudah Starmind selesai, sedangkan grade B berakhir di 6,600. Huruf A-nya sendiri belum kami lihat.",
+      en: "Yes, the developers say in the New Year Update (31 December): Gen 10 and 11 can get an A in space now. The notes below are from before that update. Back then one screen showed 6,620 Smarts after Starmind finished, while a grade B ends at 6,600. We have not seen the letter A itself.",
       butir: {
         id: [
           "Selisih 20 itu sama seperti di Omnimind: 5,980 untuk B dan 6,000 untuk A.",
@@ -323,14 +326,14 @@ export const station = {
           "Sisa waktunya berbeda-beda, kemungkinan karena jumlah server tiap pemain juga berbeda.",
           "Hasil grade B: 6,900 Smarts. Bayarannya kira-kira $156 per TF menurut hitungan kami, 2 kali lipat Starmind.",
           "Selama training, pendapatanmu turun kira-kira separuh. Seorang pemain turun dari $9.82B ke $4.9B per menit.",
-          "Grade A belum pernah kami lihat di Gen 11, sampai 28 Desember.",
+          "Grade A belum pernah kami lihat di Gen 11, sampai 28 Desember. Sejak New Year Update, developer bilang grade A bisa didapat.",
         ],
         en: [
           "It trains longer. Three players' screens: 15.8% with 18 hours 4 minutes left, 18.2% with 10 hours 35 minutes left, and 38.5% with 22 hours 21 minutes left.",
           "The time left varies, most likely because each player has a different number of servers.",
           "A grade B result: 6,900 Smarts. It pays about $156 per TF by our count, 2 times as much as Starmind.",
           "While it trains, your income drops by about half. One player went from $9.82B to $4.9B a minute.",
-          "We have not seen an A grade for Gen 11, as of 28 December.",
+          "We have not seen an A grade for Gen 11, as of 28 December. Since the New Year Update, the developers say you can get one.",
         ],
       },
       foto: [

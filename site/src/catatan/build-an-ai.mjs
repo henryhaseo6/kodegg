@@ -8,7 +8,7 @@
 // Sengaja TIDAK ditulis: harga Robux, Cash Pack, dan obrolan pribadi pemain. Tak ada yang diuji di dalam game.
 //
 // 26 Des 2026 (malam UTC): halaman per topik (build-an-ai-{santa,awal,gurun,latih,roket,luncur,station}.mjs) dari screenshot dan klip pemain di
-// #community-help, ekspor pemilik situs (28 Des 2026: 9.962 pesan lagi, 27-28 Des). Bug Fix Update = #announcements, 29 Des 2026 03.13 UTC. Mekanismenya sama dengan halaman per class Grimwilds, dengan `kelas.topik`.
+// #community-help, ekspor pemilik situs (28 Des 2026: 9.962 pesan lagi, 27-28 Des). Bug Fix Update = #announcements, 29 Des 2026 03.13 UTC. New Year Update = #announcements, 31 Des 2026 01.16 UTC, dan jam selesainya dari event resminya di Roblox. Mekanismenya sama dengan halaman per class Grimwilds, dengan `kelas.topik`.
 import { t } from "./build-an-ai-gambar.mjs";
 import { awal } from "./build-an-ai-awal.mjs";
 import { gurun } from "./build-an-ai-gurun.mjs";
@@ -36,9 +36,12 @@ export default {
       "From your first PC to the Desert Hall, how to get an A grade, build the rocket and set up your Space Data Center.",
     ),
   },
-  diperbarui: "2026-12-29T05:22:00Z",
+  diperbarui: "2026-12-31T02:22:00Z",
   // Penjelasan di "Riwayat perubahan" (lib/log-panduan.mjs); waktu = diperbarui editannya.
   revisi: [
+    { waktu: "2026-12-31T02:22:00Z", di: ["space-station"], id: "Dibetulkan: sejak New Year Update, Astronaut bisa memasang rack, kabel, dan menyalakan server di station, dan developer bilang Gen 10 dan 11 bisa mendapat grade A.", en: "Corrected: since the New Year Update, Astronauts can rack, cable and start servers on the station, and the developers say Gen 10 and 11 can get an A." },
+    { waktu: "2026-12-31T02:22:00Z", di: ["training"], id: "Ditambah: boost 2x Cash dan 2x Compute sekarang tetap dihitung saat kamu pergi, menurut New Year Update.", en: "Added: 2x Cash and 2x Compute boosts now count while you are away, according to the New Year Update." },
+    { waktu: "2026-12-31T02:22:00Z", di: ["panduan", "desert-hall"], id: "Ditambah: Astronaut, kru baru untuk space station-mu.", en: "Added: Astronauts, a new kind of crew for your space station." },
     { waktu: "2026-12-29T05:22:00Z", di: ["launch"], id: "Dibetulkan: sejak Bug Fix Update, perbaikan launch pad dan landing pad bisa dipesan di papan Rocket Program, dan daftar engineer tidak lagi menulis \"nil\".", en: "Corrected: since the Bug Fix Update you can order launch pad and landing pad repairs on the Rocket Program board, and the engineers' list no longer says \"nil\"." },
     { waktu: "2026-12-29T05:22:00Z", di: ["desert-hall"], id: "Ditambah: Bug Fix Update memperbaiki technician, cabler, dan pelamar baru yang freeze.", en: "Added: the Bug Fix Update fixed technicians, cablers and new applicants freezing." },
     { waktu: "2026-12-29T05:22:00Z", di: ["space-station"], id: "Dibetulkan: menurut developer, crew capsule sekarang menahanmu di dalam sampai tiba, juga di server yang ramai.", en: "Corrected: the developers say the crew capsule now keeps you on board until you arrive, even on busy servers." },
@@ -52,6 +55,11 @@ export default {
     "Build an AI is a Roblox tycoon where you put together a computer in your garage, train an AI, then grow it into a data center. The game was created on 14 November 2026 and has passed 58 million visits. Its codes give GPU Crates, Cash or training boosts, and a statue of your own avatar.",
   ),
   mendatang: [
+    {
+      sampai: "2027-01-04T08:00:00Z",
+      id: ["Barang New Year sampai 4 Januari", "Beli kembang api dengan Cash di fireworks stand di luar tempatmu. Hadiah gratis: selesaikan AI model pertamamu dan main pada 31 Desember atau 1 Januari untuk mendapat fireworks dan 2027 plaque."],
+      en: ["New Year items until 4 January", "Buy fireworks with Cash at the fireworks stand outside your place. Free gift: finish your first AI model and play on 31 December or 1 January to get fireworks and a 2027 plaque."],
+    },
     {
       sampai: "2027-01-02T00:00:00Z",
       id: ["Santa's shop sampai 1 Januari", "Santa berhenti di bundaran baru di jalan selama 5 menit dari tiap 10 menit, dengan part eksklusif bernomor. Sejak 26 Desember dia juga berhenti di gurun. Sejak 27 Desember dia menjual server Corbel E8 Gingerbread, pengganti Candy Cane."],
@@ -275,12 +283,13 @@ export default {
     },
     {
       judul: t("Kru yang bisa kamu rekrut", "The crew you can hire"),
-      ket: t("Dari tab CREW di aplikasi Sites, menurut catatan 11 sampai 21 Desember 2026.", "From the CREW tab in the Sites app, based on notes from 11 to 21 December 2026."),
+      ket: t("Dari tab CREW di aplikasi Sites, menurut catatan 11 sampai 31 Desember 2026.", "From the CREW tab in the Sites app, based on notes from 11 to 31 December 2026."),
       baris: [
         { nama: "Technician", kelas: "desert-hall", id: "Mengisi rack di Desert Hall dan mengganti server lama. Tetap bekerja saat kamu offline, dengan gaji penuh. Paling banyak 4.", en: "Fills racks in the Desert Hall and swaps old servers. Keeps working while you are offline, at full wages. 4 at most." },
         { nama: "Cabler", kelas: "desert-hall", id: "Memasang semua kabel rack, kecuali fiber drum. Kalau pod power, coolant loop, atau fiber belum siap, rack-nya dilewati dan alasannya disebut.", en: "Plugs in every rack cable, except the fiber drum. If pod power, the coolant loop or fiber is not ready, the rack is skipped and they say why." },
         { nama: "Recycler", id: "Membuang kardus dan kemasan kosong.", en: "Clears away empty boxes and packaging." },
         { nama: "Engineer", id: "Membuat dan memeriksa section roket di bawah Rhea.", en: "Builds and inspects rocket sections under Rhea." },
+        { nama: "Astronaut", kelas: "space-station", id: "Memasang rack, kabel, dan menyalakan server di space station-mu. Baru sejak New Year Update.", en: "Racks, cables and starts servers on your space station. New since the New Year Update." },
       ],
     },
     {
