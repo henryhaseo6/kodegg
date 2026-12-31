@@ -304,6 +304,13 @@
    ],
    "tahan": {}
   },
+  "roblox:aegis": {
+   "pada": "2026-12-31T20:21:55.840Z",
+   "ok": [],
+   "tahan": {
+    "b4c0bcb66d": "EXPIRED"
+   }
+  },
   "roblox:akayuki-steel-blossoms-red": {
    "pada": "2026-12-26T13:24:55.645Z",
    "ok": [
@@ -1533,11 +1540,12 @@
    "tahan": {}
   },
   "roblox:driving-empire": {
-   "pada": "2026-12-31T10:23:11.438Z",
+   "pada": "2026-12-31T20:21:55.840Z",
    "ok": [
     "f9ccec013d",
     "be257dbe7a",
-    "c3e2c89654"
+    "c3e2c89654",
+    "84f1322b34"
    ],
    "tahan": {
     "7918b8b493": "Happynewyear2026"
@@ -3525,6 +3533,14 @@
    ],
    "tahan": {}
   },
+  "roblox:toilet-tower-defense": {
+   "pada": "2026-12-31T20:21:55.840Z",
+   "ok": [
+    "788b9380e7",
+    "5647945029"
+   ],
+   "tahan": {}
+  },
   "roblox:tower-defense-x": {
    "pada": "2026-12-31T10:23:11.438Z",
    "ok": [
@@ -3865,7 +3881,7 @@
    }
   },
   "roblox:zombie-castle-defense": {
-   "pada": "2026-12-29T21:21:28.492Z",
+   "pada": "2026-12-31T20:21:55.840Z",
    "ok": [
     "d130e91254",
     "ccc7cf3c97",
@@ -3873,7 +3889,8 @@
     "e8921fe81e",
     "3f93bd904c",
     "1327e83b0f",
-    "e882b134ec"
+    "e882b134ec",
+    "096a37da28"
    ],
    "tahan": {}
   }
