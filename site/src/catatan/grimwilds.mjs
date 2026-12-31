@@ -36,7 +36,7 @@ export default {
       en: "Full builds for 13 classes with skill tree screenshots, boons, gear and skill orders, plus boss tips and subclass unlocks.",
     },
   },
-  diperbarui: "2026-12-28T05:16:00Z",
+  diperbarui: "2026-12-31T05:24:00Z",
   // Penjelasan singkat untuk "Riwayat perubahan" di halamannya. `waktu` sama dengan `diperbarui` waktu editannya.
   revisi: [
     { waktu: "2026-12-28T05:16:00Z", di: ["panduan"], id: "Lima bagian baru dari pertanyaan yang paling sering muncul di Discord. Dibetulkan: Paladin butuh Warrior level 15 juga, Berserker cuma butuh sekitar 300 damage, dan subclass terbuka begitu boss ujiannya kalah.", en: "Five new parts based on the questions players ask most on Discord. Corrected: Paladin also needs Warrior level 15, Berserker only needs about 300 damage, and a subclass unlocks as soon as you beat its trial boss." },
@@ -56,6 +56,11 @@ export default {
     en: "Grimwilds is a turn-based roguelike on Roblox by Goated Industries for up to four players. It launched on 12 December 2026, and the developer had shared fifteen codes by 27 December. The time-limited ones last between 2 hours and 7 days, so redeem new codes quickly.",
   },
   mendatang: [
+    {
+      sampai: "2026-12-31T22:00:00Z",
+      id: ["Update besar, 1 Januari 05.00 WIB", "Developer menyebut boss baru dan boss yang diperbarui, 3 class baru, dan perombakan fishing."],
+      en: ["Large update, 31 December 22:00 UTC", "The developer lists new and updated bosses, 3 new classes and a fishing overhaul."],
+    },
     {
       sampai: "2027-01-04T23:00:00Z",
       id: ["Event Natal, sampai 5 Januari", "Berjalan sejak 22 Desember. Menurut jadwal resminya di Roblox, event ini berakhir 5 Januari pukul 06.00 WIB. Mulai dengan bicara ke Lucien di lobby."],

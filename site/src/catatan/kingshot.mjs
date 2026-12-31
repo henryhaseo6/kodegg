@@ -29,7 +29,7 @@ export default {
       "Town Center, Governor Gear and Charm costs, the kingdom timeline, troop formations and Truegold priorities.",
     ),
   },
-  diperbarui: "2026-12-23T13:31:00Z",
+  diperbarui: "2026-12-31T05:24:00Z",
   gambarAtas: { src: "/assets/catatan/kingshot-atas.webp", besar: "/assets/catatan/kingshot-atas-1200.webp", lebar: 768, tinggi: 432 },
   gambarMilik: "Century Games",
   ringkas: t(
@@ -54,23 +54,28 @@ export default {
     },
     {
       sampai: "2027-01-02T00:00:00Z",
-      id: ["Kode Tahun Baru", "Tahun lalu kodenya keluar 31 Desember jam 02.01 UTC."],
+      id: ["Kode Tahun Baru", "Tahun lalu kodenya keluar 31 Desember pukul 09.01 WIB."],
       en: ["New Year code", "Last year it came out on 31 December at 02:01 UTC."],
     },
     {
       sampai: "2027-01-04T23:59:59Z",
-      id: ["Voting Avatar Frame ulang tahun ke-2", "Tim seni gamenya memilih 5 karya, lalu pemain memberi suara pada 29 Desember sampai 4 Januari. Pemenangnya diumumkan 5 sampai 8 Januari."],
-      en: ["Second anniversary Avatar Frame vote", "The art team picks 5 entries, then players vote from 29 December to 4 January. The winner is announced between 5 and 8 January."],
+      id: ["Voting Avatar Frame ulang tahun ke-2", "Lima finalisnya sudah dipilih, dan pemain bisa memberi suara sampai 5 Januari pukul 06.59 WIB. Desain dengan suara terbanyak mendapat People’s Choice Reward."],
+      en: ["Second anniversary Avatar Frame vote", "The five finalists are in, and players can vote until 4 January at 23:59 UTC. The design with the most votes earns the People’s Choice Reward."],
     },
     {
       sampai: "2027-01-05T00:00:00Z",
-      id: ["Master baru: Maia", "Mulai 4 Januari 00.00 UTC, Quinn bisa bertemu Maia, Master untuk Tri-Alliance Clash. Kingdom 1 sampai 1221 mendapatnya lebih dulu."],
+      id: ["Master baru: Maia", "Mulai 4 Januari pukul 07.00 WIB, Quinn bisa bertemu Maia, Master untuk Tri-Alliance Clash. Kingdom 1 sampai 1221 mendapatnya lebih dulu."],
       en: ["New Master: Maia", "From 4 January 00:00 UTC, Quinn can meet Maia, a Master for Tri-Alliance Clash. Kingdoms 1 to 1221 get her first."],
     },
     {
+      sampai: "2027-01-07T23:59:59Z",
+      id: ["New Year Celebration, 1 Januari 07.00 WIB sampai 8 Januari 06.59 WIB", "Hadir di kingdom yang memenuhi syarat, dan butuh Town Center Lv. 6 atau lebih. Cocokkan four-leaf clover yang sama di Wow Spree untuk Wow Coins, lalu tukar di New Year’s Convoy dengan Town Skin dan Decoration khusus event. Beberapa aktivitas bisa berjalan sehari lebih lama."],
+      en: ["New Year Celebration, 1 January 00:00 UTC to 7 January 23:59 UTC", "Available in eligible Kingdoms, and you need Town Center Lv. 6 or higher. Match identical four-leaf clovers in Wow Spree to earn Wow Coins, then trade them in New Year’s Convoy for event-exclusive Town Skins and Decorations. Some activities may run a day longer."],
+    },
+    {
       sampai: "2027-01-09T23:59:59Z",
-      id: ["Kingdom Transfer berikutnya, 3 sampai 9 Januari", "Daftar grup kingdom biasanya diumumkan 2 atau 3 hari sebelum event dibuka."],
-      en: ["Next Kingdom Transfer, 3 to 9 January", "The kingdom groups are usually announced 2 or 3 days before the event opens."],
+      id: ["Kingdom Transfer berikutnya, 3 sampai 9 Januari (UTC)", "Daftar grup kingdom biasanya diumumkan 2 atau 3 hari sebelum event dibuka."],
+      en: ["Next Kingdom Transfer, 3 to 9 January (UTC)", "The kingdom groups are usually announced 2 or 3 days before the event opens."],
     },
   ],
   ejaan: [],
@@ -93,7 +98,7 @@ export default {
     {
       soal: "kode",
       judul: t("Kapan kode baru biasanya keluar", "When new codes usually come out"),
-      ket: t("Dari 101 pengumuman kode resmi sejak April 2025, kebanyakan jam 12.02 UTC. Ini pola yang sudah lewat, bukan janji developer. Kode yang ditulis di sini sudah kedaluwarsa.", "Based on 101 official code announcements since April 2025, most of them at 12:02 UTC. This is a past pattern, not a promise from the developer. The codes named here have expired."),
+      ket: t("Dari 101 pengumuman kode resmi sejak April 2025, kebanyakan pukul 19.02 WIB. Ini pola yang sudah lewat, bukan janji developer. Kode yang ditulis di sini sudah kedaluwarsa.", "Based on 101 official code announcements since April 2025, most of them at 12:02 UTC. This is a past pattern, not a promise from the developer. The codes named here have expired."),
       baris: [
         b(["Hari Jumat", "Fridays"], "Kode akhir pekan yang datang sesekali: TGIFTIME, TGIF1016, TGIF1107, ITSFRIDAY227, FIREFRIDAY.", "Weekend codes that turn up now and then: TGIFTIME, TGIF1016, TGIF1107, ITSFRIDAY227, FIREFRIDAY."),
         b(["Toko resmi", "Official store"], "Hampir tiap bulan sejak Desember 2025: STORELAUNCH, KINGSTORE210, OFFICIALSTORE0709, OFFICIALSTORE1023.", "Almost every month since December 2025: STORELAUNCH, KINGSTORE210, OFFICIALSTORE0709, OFFICIALSTORE1023."),
