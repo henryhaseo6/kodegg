@@ -8603,3 +8603,31 @@ Kode:
 - **LARP** — hadiah: a luck boost — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
 Catatan AI: Kata ALPHA di '[ALPHA]' adalah label status game, bukan kode, sehingga tidak dicatat.
 
+## 2026-12-31 15:12 UTC — API (claude-haiku-5-5)
+Dibaca 2 deskripsi · 0 kode · 0 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+### Anime Mysterious · 2 pemain · [deskripsi](https://www.roblox.com/games/117949143041402/)
+Versi 2026-12-31 15:01 UTC · berubah +1/−1 baris
+  + `In this game, you will be able to summon powerful anime units, build your strategy, and defend against waves of enemies. We are continuously`
+  − `In this game, you will be able to summon powerful anime units, build your strategy, and defend against waves of enemies.. We are continuousl`
+Kode: tidak ada
+Catatan AI: Deskripsi hanya berisi sambutan komunitas dan tautan Roblox Community, tidak ada kode redeem.
+
+### Gnomes! · 311 pemain · [deskripsi](https://www.roblox.com/games/103331563595376/)
+Versi 2026-12-31 15:01 UTC · berubah +1/−13 baris
+  + `############################################################################################################################################`
+  − `🍄 Welcome to GNOMES! [Steal & Escape]`
+  − `Sneak into the house, grab as much loot as you can, and escape before the Homeowner catches you! 🏃💨`
+  − `🏠 Break into the house`
+  − `💰 Steal valuable items`
+  − `🤝 Team up with other Gnomes`
+  − `🛠️ Unlock useful tools & upgrades`
+  − `🎯 Complete quests and earn rewards`
+  − `😱 Don’t get caught!`
+  − `🎁 FREE CODE: RELEASE! → 125 Coins`
+  − `Can you become the ultimate Gnome Thief?`
+  − `⭐ Favorite the game and 👍 Like for future updates!`
+  − `💬 Join our Discord for update news, new codes, sneak peeks & more!`
+Kode: tidak ada
+Catatan AI: Deskripsi hanya berisi deretan tanda pagar tanpa kode atau hadiah.
+

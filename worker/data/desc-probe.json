@@ -53036,7 +53036,7 @@
   "thief": {
    "tulis": "Thief",
    "pertama": 1789344267328,
-   "terakhir": "2026-12-23"
+   "terakhir": "2026-12-31"
   },
   "bandit-fighting": {
    "tulis": "bandit-fighting",
@@ -110912,7 +110912,7 @@
   "thief": {
    "tulis": "thief",
    "pertama": 1797613654939,
-   "terakhir": "2026-12-23"
+   "terakhir": "2026-12-31"
   },
   "oscar": {
    "tulis": "Oscar",
@@ -118123,6 +118123,11 @@
   "decoys": {
    "tulis": "decoys",
    "pertama": 1798015674476,
+   "terakhir": "2026-12-31"
+  },
+  "thief": {
+   "tulis": "THIEF",
+   "pertama": 1798729921632,
    "terakhir": "2026-12-31"
   }
  },

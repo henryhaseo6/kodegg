@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T15:11:45.218Z",
+ "updatedAt": "2026-12-31T15:12:42.932Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -1390,6 +1390,21 @@
    }
   ],
   "army-commander-tycoon": [
+   {
+    "id": "1588208913630561741",
+    "waktu": "2026-12-31T14:55:12.504Z",
+    "url": "https://www.roblox.com/events/7971141040996483736",
+    "jenis": "event",
+    "sampai": "2027-01-01",
+    "judul": {
+     "id": "Event New Year's Blast: lawan Firework Raiders di pulau",
+     "en": "New Year's Blast event: fight the Firework Raiders on the island"
+    },
+    "isi": {
+     "id": "Semua yang ikut bertarung mendapat Gold dan army uniform Midnight Gala; jika menang, seluruh server mendapat Party Hats. Pertempuran digelar 31 Desember pukul 15:00 dan 23:00 UTC, serta 1 Januari pukul 11:00 UTC.",
+     "en": "Everyone who fights earns Gold and the Midnight Gala army uniform; winning earns the whole server Party Hats. Battles run on 31 December at 15:00 and 23:00 UTC, and on 1 January at 11:00 UTC."
+    }
+   },
    {
     "id": "1586034778204301420",
     "waktu": "2026-12-25T14:55:58.225Z",
@@ -3305,6 +3320,22 @@
    }
   ],
   "convenience-store-in-korea-asmr": [
+   {
+    "id": "1588210315164832246",
+    "waktu": "2026-12-31T15:00:46.656Z",
+    "url": "https://www.roblox.com/events/7100612347611447854",
+    "jenis": "event",
+    "sampai": "2027-01-11",
+    "selesai": "2027-01-11T15:00:46.656Z",
+    "judul": {
+     "id": "2027 New Year Event: kumpulkan Lucky Pouches",
+     "en": "2027 New Year Event: collect Lucky Pouches"
+    },
+    "isi": {
+     "id": "Lucky Pouches yang dikumpulkan bisa memberi item dan title limited edition dari season 2024, 2025, dan 2026.",
+     "en": "Collecting Lucky Pouches can get you limited-edition items and titles from the 2024, 2025, and 2026 seasons."
+    }
+   },
    {
     "id": "1586286357884801635",
     "waktu": "2026-12-26T07:35:39.495Z",
@@ -17991,7 +18022,9 @@
   "1588212840987234364": "1cf936e63a7b",
   "1588212878568333333": "e6b235ae8460",
   "1588212602348109976": "db60208714aa",
-  "1588212700142375025": "df0eff799925"
+  "1588212700142375025": "df0eff799925",
+  "1588208913630561741": "d5c1a6fca79f",
+  "1588210315164832246": "3be29a4c254f"
  },
  "grupPada": [
   "2026-12-31T10:18:31.856Z",
