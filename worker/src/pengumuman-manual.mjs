@@ -153,6 +153,10 @@ export const PENGUMUMAN_MANUAL = [
   // 29 Des: kode dua menit (1798566487 = 17.48.07 UTC). Bot membaca hadiahnya tanpa batas waktunya, jadi tampil aktif sesudah habis.
   { game: "volleyballlegends", platform: "roblox", waktu: "2026-12-29T17:46:11Z", server: "Volleyball Legends #sub-announcements", url: "https://discord.com/channels/1328110081136398427/1358889836098093180/1587527163903475804", dariTeks: true,
     teks: "no rush with this one\nTAKE_YOUR_TIME\n1 lucky style spin, EXPIRES <t:1798566487:R>", kode: [{ code: "TAKE_YOUR_TIME", reward: "1 lucky style spin", endsAt: "2026-12-29T17:48:07Z" }] },
+  // NEW_YEAR_SLOT, 31 Des: #announcements 16.30 UTC juga memuat batas New Year Bundle (9 Jan 16.30 UTC), dan bot menempelkannya ke kodenya. Daftar #codes
+  // semula memakai stempel yang salah (1798700400, sudah lewat), lalu dibetulkan developer di daftar 18.24.11 UTC: 1798786800 = 1 Jan 07.00 UTC.
+  { game: "volleyballlegends", platform: "roblox", waktu: "2026-12-31T18:24:12Z", server: "Volleyball Legends #codes", url: "https://discord.com/channels/1328110081136398427/1330373891402764338/1588261504501944390", dariTeks: true,
+    teks: "NEW_YEAR_SLOT = 1 Style Slot (Must be level 15+ **ingame**, expires on <t:1798786800:f> <- already in your timezone)", kode: [{ code: "NEW_YEAR_SLOT", reward: "1 Style Slot", endsAt: "2027-01-01T07:00:00Z" }] },
   // Dua update sebelumnya, dari #announcements (copasan yang sama). Kode Update 1–98: riwayat-volleyball.mjs.
   // Dua kode 25 Des yang cuma sekali tertulis di #codes: KEEP_ON_SPINNING (17.28 UTC) sudah tak ada di daftar 18.02 dan sesudahnya,
   // PLEASE_GIMME_AKARI (18.02 UTC) tak ada di daftar 18.34 sampai 19.46. Per 29 Des pesannya sudah dihapus dari #codes, jadi mati.

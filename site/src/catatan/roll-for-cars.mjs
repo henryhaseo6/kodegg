@@ -4,6 +4,7 @@
 // situs hari yang sama); serta deskripsi, event, dan badge resminya di Roblox (API publik, 21 Des 2026). Update 2.7 dari
 // #announcements (22 Des), Update 2.9 dari event resminya di Roblox (dibaca 27 Des 2026), Update 2.9.1 dari #announcements (28 Des).
 // Update 2.9.5 dan New Year Container dari #announcements (30 Des); soal trading dari #sub-announcements (29 Des); jadwal dari event resminya di Roblox (30 Des 2026).
+// Update 2.9.5 rilis lebih awal: #announcements 31 Des 2026, 19:42 UTC. Update 2.9.1 di riwayat: #announcements 28 Des 2026.
 //
 // Panduan forum menulis 5 mobil untuk tiap merge. Rekaman layarnya memperlihatkan pilihan 3 dan 4 mobil dengan peluang 60%
 // dan 80%, jadi ketiganya ditulis. Perkiraan mobil yang hilang juga dari layar itu (17 merge x 4 x 20% = 14; 31 x 3 x 40% = 37). Undangan Discord-nya tidak tetap, jadi sumbernya menaut halaman gamenya di Roblox.
@@ -20,16 +21,17 @@ export default {
   halaman: {
     topik: t("Merge, Truck Luck & Drag Race", "Merging, Truck Luck & Drag Racing"),
     update: t(
-      "Semua update Roll for Cars sejak Merge Update: Update 1 sampai 2.9.1, tiga Admin Abuse pertama, dan jadwal Update 3, beserta kodenya.",
-      "Every Roll for Cars update since the Merge Update: Update 1 to 2.9.1, the first three Admin Abuse events, and the date of Update 3, with codes.",
+      "Semua update Roll for Cars sejak Merge Update: Update 1 sampai 2.9.5, tiga Admin Abuse pertama, dan jadwal Update 3, beserta kodenya.",
+      "Every Roll for Cars update since the Merge Update: Update 1 to 2.9.5, the first three Admin Abuse events, and the date of Update 3, with codes.",
     ),
     panduan: t(
       "Peluang merge, cara mengatur Truck Luck, aturan Drag Race, Cash gratis tiap 10 menit, dan semua keluarga mobil.",
       "Merge odds, how to set your Truck Luck, Drag Race rules, free Cash every 10 minutes, and every car family.",
     ),
   },
-  diperbarui: "2026-12-30T20:23:00Z",
+  diperbarui: "2026-12-31T20:26:00Z",
   revisi: [
+    { waktu: "2026-12-31T20:26:00Z", di: ["panduan"], id: "Dibetulkan: Update 2.9.5 rilis lebih awal, jadi Auto-Merge sudah bisa membuat Celestial dari mobil Void simpananmu. Ditambah: filter, Bulk Selling, Car Locking, dan harga baru warna parkir.", en: "Corrected: Update 2.9.5 came out early, so Auto-Merge can already make Celestial cars from your saved Void cars. Added: filters, Bulk Selling, Car Locking and the new parking color prices." },
     { waktu: "2026-12-30T20:23:00Z", di: ["panduan"], id: "Dibetulkan: Update 3 dan perombakan Drag Race diundur developer dari 3 ke 10 Januari. Ditambah: Celestial masuk Auto-Merge di Update 2.9.5, dan gamenya belum punya sistem trading.", en: "Corrected: the developer moved Update 3 and its Drag Race revamp from 3 to 10 January. Added: Celestial joins Auto-Merge in Update 2.9.5, and the game currently has no trading system." },
     { waktu: "2026-12-28T16:39:00Z", di: ["panduan"], id: "Ditambah: enam Limited Car, Daily Rewards 20 hari, dan pemberian booster ke teman dari Update 2.9.1.", en: "Added: the six Limited Cars, the 20-day Daily Rewards and gifting boosters to friends from Update 2.9.1." },
   ],
@@ -40,19 +42,14 @@ export default {
   // Jadwal dari event resminya di Roblox (dibaca 30 Des 2026) dan #announcements 30 Des. Update 3 semula 27 Des, diundur ke 3 Jan pada 23 Des, lalu ke 10 Jan.
   mendatang: [
     {
-      sampai: "2027-01-03T16:30:00Z",
-      id: ["New Year Container, 1 Januari 07.00 WIB", "Container baru dengan Limited Cars eksklusif. Di jam yang sama Instant Garage berhenti dijual permanen, dan yang sudah punya tetap memilikinya."],
-      en: ["New Year Container, 1 January 00:00 UTC", "A new container with exclusive Limited Cars. Instant Garage goes off sale permanently at the same time, and owners keep it."],
+      sampai: "2027-01-10T15:00:00Z",
+      id: ["New Year Container, 1 Januari 07.00 WIB sampai 10 Januari 22.00 WIB", "Container berbayar berisi 5 mobil eksklusif, dan bisa kamu berikan ke teman. Instant Garage berhenti dijual permanen saat container ini mulai tersedia, dan yang sudah punya tetap memilikinya."],
+      en: ["New Year Container, 1 January 00:00 UTC to 10 January 15:00 UTC", "A paid container with 5 exclusive cars, and you can gift it to friends. Instant Garage goes off sale permanently when this container becomes available, and owners keep it."],
     },
     {
       sampai: "2027-01-03T16:20:00Z",
       id: ["Admin Abuse 5, 3 Januari 22.00 WIB", "Event resminya menulis gift, kode, dan admin yang hadir langsung, sampai 23.20 WIB."],
       en: ["Admin Abuse 5, 3 January 15:00 UTC", "The official event lists gifts, codes and a live admin, until 16:20 UTC."],
-    },
-    {
-      sampai: "2027-01-06T15:00:00Z",
-      id: ["Update 2.9.5, 3 Januari 23.30 WIB", "Celestial masuk Auto-Merge, filter Family, Rarity, dan Mutation di My Cars dan Merge, serta Auto Open yang lebih cepat."],
-      en: ["Update 2.9.5, 3 January 16:30 UTC", "Celestial joins Auto-Merge, with Family, Rarity and Mutation filters in My Cars and Merge, and a faster Auto Open."],
     },
     {
       sampai: "2027-01-13T15:00:00Z",
@@ -80,7 +77,7 @@ export default {
         { nama: "Golden", id: "Pendapatan 3x mobil Normal.", en: "Earns 3x a Normal car." },
         { nama: "Diamond", id: "Pendapatan 10x. Dibuat dari mobil Golden.", en: "Earns 10x. Made from Golden cars." },
         { nama: "Void", id: "Pendapatan 30x. Dibuat dari mobil Diamond.", en: "Earns 30x. Made from Diamond cars." },
-        { nama: "Celestial", id: "Pendapatan 100x. Hadir sejak Update 2.9, 27 Desember. Mulai Update 2.9.5, 3 Januari, Auto-Merge bisa membuatnya. Developer belum menulis mobil apa yang dibutuhkan.", en: "Earns 100x. Added in Update 2.9 on 27 December. From Update 2.9.5 on 3 January, Auto-Merge can make it. The developer has not said which cars it takes." },
+        { nama: "Celestial", id: "Pendapatan 100x. Hadir sejak Update 2.9, 27 Desember. Sejak Update 2.9.5, Auto-Merge bisa membuatnya dari mobil Void simpananmu. Hapus centang opsinya kalau kamu mau menyimpan mobil itu.", en: "Earns 100x. Added in Update 2.9 on 27 December. Since Update 2.9.5, Auto-Merge can make it from your saved Void cars. Uncheck the option if you want to keep them." },
         { nama: "Auto-Merge", id: "Terbuka di Rebirth 1. Pilih targetnya, dan tentukan apakah mobil di track ikut dipakai.", en: "Unlocks at Rebirth 1. Pick your targets and choose whether cars on your track are used." },
       ],
     },
@@ -140,23 +137,26 @@ export default {
     },
     {
       judul: t("Track, parkir, dan garasi", "Track, parking and garage"),
-      ket: t("Dari catatan Update 1 sampai 2.9.1.", "From the notes of Update 1 to 2.9.1."),
+      ket: t("Dari catatan Update 1 sampai 2.9.5.", "From the notes of Update 1 to 2.9.5."),
       baris: [
         { nama: "Track", id: "Dulu sampai 20 lantai, lalu Update 2.9 menambah 10 lantai pada 27 Desember. Batas mobilnya naik lewat upgrade, dan sebagian upgrade meminta rebirth, misalnya 120 ke 140 mobil di Rebirth 5.", en: "It went up to 20 floors, then Update 2.9 added 10 more on 27 December. Upgrades raise the car limit, and some need rebirths, such as 120 to 140 cars at Rebirth 5." },
         { nama: "Parking", id: "9 lantai gratis dengan 572 tempat.", en: "9 free floors with 572 spaces." },
-        { nama: "Container Storage", id: "Simpan container sekarang, buka kapan saja. Sejak Update 2.9.1, container tier tinggi butuh waktu lebih lama untuk dibuka.", en: "Save containers now and open them whenever you like. Since Update 2.9.1, high-tier containers take longer to open." },
-        { nama: t("Warna parkir", "Parking colors"), id: "Ada 10 warna baru, dibeli dengan Cash.", en: "There are 10 new colors, bought with Cash." },
+        { nama: "Container Storage", id: "Simpan container sekarang, buka kapan saja. Sejak Update 2.9.1, container tier tinggi butuh waktu lebih lama untuk dibuka. Sejak Update 2.9.5, Auto Open membuka satu container tiap 4 detik, dari sebelumnya 8.", en: "Save containers now and open them whenever you like. Since Update 2.9.1, high-tier containers take longer to open. Since Update 2.9.5, Auto Open opens one every 4 seconds, down from 8." },
+        { nama: t("Warna parkir", "Parking colors"), id: "Ada 10 warna baru, dibeli dengan Cash. Sejak Update 2.9.5 harganya mulai dari 3 jam pendapatan, turun dari 10, kecuali LAVA dan GOLD yang harganya tetap.", en: "There are 10 new colors, bought with Cash. Since Update 2.9.5 prices start at 3 hours of income, down from 10, except LAVA and GOLD, which keep their original prices." },
+        { nama: t("Filter mobil", "Car filters"), id: "Saring mobil menurut Family, Rarity, dan Mutation di MY CARS dan MERGE.", en: "Filter cars by Family, Rarity and Mutation in MY CARS and MERGE." },
+        { nama: "Bulk Selling", id: "Jual mobil duplikat langsung dari MY CARS. Satu dari tiap mobil tetap disimpan.", en: "Sell duplicate cars straight from MY CARS. One copy of each is kept." },
+        { nama: "Car Locking", id: "Kunci mobil favoritmu supaya tidak ikut dipindah atau dijual.", en: "Lock your favorite cars so they are not moved or sold." },
         { nama: t("Awas dicuri", "Watch for thieves"), id: "Sejak Update 2.5, mobil di Parking dan Showroom Podium juga bisa dicuri.", en: "Since Update 2.5, cars in Parking and on Showroom Podiums can be stolen too." },
       ],
     },
     {
       judul: t("Memberi mobil ke teman", "Giving a car to a friend"),
-      ket: t("Dari panduan studio, 8 Desember 2026, Update 2.9.1, dan peringatan di Discord-nya.", "From the studio's guide, 8 December 2026, Update 2.9.1, and a warning on its Discord."),
+      ket: t("Dari panduan studio, 8 Desember 2026, Update 2.9.1 dan 2.9.5, serta peringatan di Discord-nya.", "From the studio's guide, 8 December 2026, Update 2.9.1 and 2.9.5, and a warning on its Discord."),
       baris: [
         { nama: t("Langkah 1", "Step 1"), id: "Pegang mobil yang mau kamu berikan.", en: "Hold the car you want to give away." },
         { nama: t("Langkah 2", "Step 2"), id: "Dekati temanmu, dan dua pilihan akan muncul.", en: "Walk up to your friend and two options appear." },
         { nama: t("Langkah 3", "Step 3"), id: "Pilih Gift car. Jangan salah ketuk Drag race, karena di sana mobilmu bisa hilang.", en: "Choose Gift car. Do not tap Drag race by mistake, because you can lose your car there." },
-        { nama: t("Selain mobil", "Besides cars"), id: "Sejak Update 2.9.1 kamu juga bisa memberi booster Cash, Luck, dan Garage Speed, serta Christmas Container.", en: "Since Update 2.9.1 you can also gift Cash, Luck and Garage Speed boosters, as well as Christmas Containers." },
+        { nama: t("Selain mobil", "Besides cars"), id: "Sejak Update 2.9.1 kamu juga bisa memberi booster Cash, Luck, dan Garage Speed, serta Christmas Container. New Year Container dari Update 2.9.5 juga bisa diberikan.", en: "Since Update 2.9.1 you can also gift Cash, Luck and Garage Speed boosters, as well as Christmas Containers. The New Year Container from Update 2.9.5 can be gifted too." },
         { nama: "Trading", id: "Saat ini belum ada sistem trading, hanya gift. Studionya meminta pemain menolak tawaran \"trade\", karena hampir selalu penipuan.", en: "There is currently no trading system, only gifting. The studio asks players not to accept any \"trades\", because they are almost always scams." },
       ],
     },
@@ -191,6 +191,20 @@ export default {
     en: ["Summarised from the announcements on the studio's Discord and the official events on the", "Roll for Cars page on Roblox"],
   },
   update: [
+    { waktu: "2026-12-31T19:42:31Z", besar: true, kode: [], url: "https://discord.com/channels/1561382357146144938/1561382360916688908/1588281220658237663",
+      id: ["Update 2.9.5: Community Requests & QoL", "Dirilis lebih awal sebagai kejutan Tahun Baru. Auto-Merge sekarang bisa membuat Celestial, dan koleksi mobilmu lebih mudah disaring, dijual, dan dikunci."],
+      en: ["Update 2.9.5: Community Requests & QoL", "Released early as a New Year's surprise. Auto-Merge can now make Celestial cars, and your collection is easier to filter, sell and lock."],
+      rincian: {
+        id: ["New Year Container: container berbayar dengan 5 mobil eksklusif, bisa diberikan ke teman", "Celestial Auto-Merge: bisa memakai mobil Void simpananmu, jadi hapus centang opsinya kalau mau menyimpannya", "Filter: Family, Rarity, dan Mutation di MY CARS dan MERGE", "Bulk Selling: jual duplikat dari MY CARS, satu dari tiap mobil disimpan", "Car Locking: mobil yang dikunci tidak ikut dipindah atau dijual", "Cash Display: saldo pemain lain terlihat di atas Money Pads mereka", "Chat: menampilkan gift dan mobil yang didapat dari container", "Auto Open: tiap 4 detik, dari sebelumnya 8", "Warna parkir: mulai dari 3 jam pendapatan, dari sebelumnya 10. LAVA dan GOLD tetap", "Giant: Santa diganti ROLL for CARS Giant", "Perbaikan: Boutique, pencahayaan mobil, dan performa"],
+        en: ["New Year Container: a paid container with 5 exclusive cars, and you can gift it to friends", "Celestial Auto-Merge: it can use your saved Void cars, so uncheck the option if you want to keep them", "Filters: Family, Rarity and Mutation in MY CARS and MERGE", "Bulk Selling: sell duplicates from MY CARS, with one copy of each kept", "Car Locking: locked cars are not moved or sold", "Cash Display: other players' balances show above their Money Pads", "Chat: shows gifts and cars obtained from containers", "Auto Open: every 4 seconds, down from 8", "Parking colors: from 3 hours of income, down from 10. LAVA and GOLD stay the same", "Giant: Santa was replaced by the ROLL for CARS Giant", "Fixes: the Boutique, car lighting and performance"],
+      } },
+    { waktu: "2026-12-28T14:16:39Z", besar: true, kode: [], url: "https://discord.com/channels/1561382357146144938/1561382360916688908/1587112050046541948",
+      id: ["Update 2.9.1: Limited Cars & More", "Enam Limited Car dengan stok terbatas dan pendapatan sampai 10x, ditambah Limited Boutique dan Daily Rewards 20 hari."],
+      en: ["Update 2.9.1: Limited Cars & More", "Six Limited Cars with limited stock and up to 10x earnings, plus the Limited Boutique and 20-day Daily Rewards."],
+      rincian: {
+        id: ["Limited Cars: pendapatan 3x, 7x, dan 10x", "Limited Boutique: tiap kunjungan menampilkan Limited Cars baru", "Daily Rewards: mobil di hari ke-3, 7, 10, 15, dan 20", "Gift: booster Cash, Luck, dan Garage Speed, serta Christmas Container", "Parking: 10 warna baru, dan tampilan dari atas dirombak", "Car Inspection: lihat mobilmu dari dekat dan atur pencahayaannya", "Keseimbangan: container tier tinggi lebih lama dibuka, dan harga Finish Now disesuaikan", "Tampilan: loading screen baru, container preview, dan MERGE yang diperbarui", "Perbaikan: performa HP, controller, dan gift"],
+        en: ["Limited Cars: 3x, 7x and 10x earnings", "Limited Boutique: every visit shows new Limited Cars", "Daily Rewards: cars on days 3, 7, 10, 15 and 20", "Gifting: Cash, Luck and Garage Speed boosters, as well as Christmas Containers", "Parking: 10 new colors and a redesigned overhead view", "Car Inspection: take a closer look at your cars and set the lighting", "Balance: high-tier containers take longer to open, and Finish Now prices were adjusted", "Interface: a new loading screen, container previews and an updated MERGE display", "Fixes: mobile performance, controllers and gifting"],
+      } },
     { waktu: "2026-12-27T15:00:37Z", besar: true, kode: [], url: "https://www.roblox.com/events/4979015862328623789",
       id: ["Update 2.9: New Cars and More", "125 mobil dan 23 container baru, dengan mutation Celestial yang pendapatannya 100x. Jadwalnya bersamaan dengan Admin Abuse 4."],
       en: ["Update 2.9: New Cars and More", "125 new cars and 23 new containers, with a Celestial mutation that earns 100x. It was scheduled at the same time as Admin Abuse 4."],
