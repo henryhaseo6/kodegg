@@ -1,10 +1,42 @@
 {
-  "updatedAt": "2026-12-31T08:01:34.331Z",
+  "updatedAt": "2026-12-31T09:01:42.188Z",
   "counts": {
-    "active": 105,
+    "active": 103,
     "archived": 200
   },
   "articles": [
+    {
+      "game": "gi",
+      "gameName": "Genshin Impact",
+      "title": {
+        "en": "Notice Regarding Recent Enforcement Actions Against the Unauthorized Use of Third-Party Tools",
+        "id": "Pengumuman Penanganan atas Pelanggaran Penggunaan Alat Pihak Ketiga Baru-baru Ini"
+      },
+      "excerpt": {
+        "en": "Dear Travelers, The unauthorized use of third-party tools to modify game data and obtain in-game rewards through illegitimate means has been an ongoing issue, seriously undermining",
+        "id": "Dear Traveler, Untuk waktu yang cukup lama, di dalam game terus ada sebagian Traveler yang melanggar aturan dengan menggunakan alat pihak ketiga untuk mengubah data game dan memper"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/31/05c288b456815fbaf6aeb54f362f4f9f_8810996530269266940.png",
+      "url": "https://www.hoyolab.com/article/48001694",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-31T09:00:03.000Z"
+    },
+    {
+      "game": "gi",
+      "gameName": "Genshin Impact",
+      "title": {
+        "en": "\"The World She Loves\" Version 7.3 Events Preview - Phase II",
+        "id": "Preview Event Versi 7.3 - Tahap 2 \"Dunia yang Ia Cintai\""
+      },
+      "excerpt": {
+        "en": "Hello Traveler! Let's take a look at the latest events! The \"The Wind's Refrain, the Flower's Name\" event, the limited-time reward event for the \"The World She Loves\" Archon Quest,",
+        "id": "Halo, Traveler semua! Yuk kita lihat sama-sama event apa saja yang sedang berlangsung akhir-akhir ini! Event \"Senandung Angin dan Nama Bunga\", event hadiah terbatas Quest Archon \"D"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/30/0/e6f4f31b769ea3b2763035b543c14bd7_2951055437546546715.jpeg",
+      "url": "https://www.hoyolab.com/article/48001275",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-31T08:10:06.000Z"
+    },
     {
       "game": "gi",
       "gameName": "Genshin Impact",
@@ -294,22 +326,6 @@
       "publishedAt": "2026-12-29T04:05:08.000Z"
     },
     {
-      "game": "gi",
-      "gameName": "Genshin Impact",
-      "title": {
-        "en": "\"The Wind's Refrain, the Flower's Name\" Event: Take Part to Obtain the Event-Exclusive Weapon \"Blazing Lionfang\" (Claymore)",
-        "id": "Event \"Senandung Angin dan Nama Bunga \": Ikuti dan Dapatkan Senjata Eksklusif Event, Blazing Lionfang (Claymore)"
-      },
-      "excerpt": {
-        "en": "〓Event Rewards〓 〓Event Duration〓 〓Eligibility〓 Adventure Rank 20 or above Complete Archon Quest Prologue: Act III \"Song of the Dragon and Freedom\" ※ Complete the Archon Quest Chapt",
-        "id": "〓 Hadiah Event 〓 〓 Waktu Event 〓 〓 Syarat Partisipasi 〓 Rank Adventure Lv. 20 ke atas Telah menyelesaikan Quest Archon Prolog: Bag. III \"Lagu Naga dan Kebebasan\" ※ Selesaikan Quest"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/25/8ade88efb017b5cdf1ed4ec78af4aba7_5416471410696703039.jpg",
-      "url": "https://www.hoyolab.com/article/47979385",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-29T04:00:07.000Z"
-    },
-    {
       "game": "hsr",
       "gameName": "Honkai: Star Rail",
       "title": {
@@ -322,6 +338,22 @@
       },
       "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/28/eec263684f938e3922b5544f2fca5437_4116608337556180415.jpg",
       "url": "https://www.hoyolab.com/article/47979386",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-29T04:00:07.000Z"
+    },
+    {
+      "game": "gi",
+      "gameName": "Genshin Impact",
+      "title": {
+        "en": "\"The Wind's Refrain, the Flower's Name\" Event: Take Part to Obtain the Event-Exclusive Weapon \"Blazing Lionfang\" (Claymore)",
+        "id": "Event \"Senandung Angin dan Nama Bunga \": Ikuti dan Dapatkan Senjata Eksklusif Event, Blazing Lionfang (Claymore)"
+      },
+      "excerpt": {
+        "en": "〓Event Rewards〓 〓Event Duration〓 〓Eligibility〓 Adventure Rank 20 or above Complete Archon Quest Prologue: Act III \"Song of the Dragon and Freedom\" ※ Complete the Archon Quest Chapt",
+        "id": "〓 Hadiah Event 〓 〓 Waktu Event 〓 〓 Syarat Partisipasi 〓 Rank Adventure Lv. 20 ke atas Telah menyelesaikan Quest Archon Prolog: Bag. III \"Lagu Naga dan Kebebasan\" ※ Selesaikan Quest"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/25/8ade88efb017b5cdf1ed4ec78af4aba7_5416471410696703039.jpg",
+      "url": "https://www.hoyolab.com/article/47979385",
       "source": "HoYoLAB",
       "publishedAt": "2026-12-29T04:00:07.000Z"
     },
@@ -628,22 +660,6 @@
       "url": "https://www.hoyolab.com/article/47926825",
       "source": "HoYoLAB",
       "publishedAt": "2026-12-24T03:00:04.000Z"
-    },
-    {
-      "game": "gi",
-      "gameName": "Genshin Impact",
-      "title": {
-        "en": "\"Team Cryo Archon\" Offline Event Recap! 📸",
-        "id": "Foto-foto Event Offline \"Team Cryo Archon\" Sudah Hadir! 📸"
-      },
-      "excerpt": {
-        "en": "〓\"Team Cryo Archon\" In-Game Photo Taking Event Winners Announcement🏆〓 See the full list of winners here: https://hoyo.link/pKgI8L8nk Winners, please complete the Google Form by Ja",
-        "id": "〓 Pengumuman Pemenang Event Tangkapan Layar Online \"Team Cryo Archon\" 🏆 〓 Berikut adalah para pemenang event online-nya: https://hoyo.link/pKgI8L8nk Mohon para pemenang untuk meng"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/23/3518f714eba106be008fa03fb20ee665_5358629555173737700.jpg",
-      "url": "https://www.hoyolab.com/article/47926823",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-24T03:00:02.000Z"
     },
     {
       "game": "hi3",
@@ -1636,7 +1652,9 @@
       "url": "https://www.hoyolab.com/article/47627486",
       "source": "HoYoLAB",
       "publishedAt": "2026-12-01T23:00:05.000Z"
-    },
+    }
+  ],
+  "archive": [
     {
       "game": "zzz",
       "gameName": "Zenless Zone Zero",
@@ -1651,7 +1669,8 @@
       "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/01/0/d6405b25f091f1729dc37beb8d9f3a37_6379422666207765763.png",
       "url": "https://www.hoyolab.com/article/47620030",
       "source": "HoYoLAB",
-      "publishedAt": "2026-12-01T08:30:05.000Z"
+      "publishedAt": "2026-12-01T08:30:05.000Z",
+      "archivedAt": "2026-12-31T09:01:42.188Z"
     },
     {
       "game": "zzz",
@@ -1667,7 +1686,8 @@
       "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/01/0/e1efced75c7b7a2cf438028b15a33c5a_9000534188733689107.jpeg",
       "url": "https://www.hoyolab.com/article/47619957",
       "source": "HoYoLAB",
-      "publishedAt": "2026-12-01T08:20:04.000Z"
+      "publishedAt": "2026-12-01T08:20:04.000Z",
+      "archivedAt": "2026-12-31T09:01:42.188Z"
     },
     {
       "game": "zzz",
@@ -1683,10 +1703,9 @@
       "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/01/0/83b6c8bbbd10ac7007b8210138f4d935_4999218967417305182.png",
       "url": "https://www.hoyolab.com/article/47619881",
       "source": "HoYoLAB",
-      "publishedAt": "2026-12-01T08:10:03.000Z"
-    }
-  ],
-  "archive": [
+      "publishedAt": "2026-12-01T08:10:03.000Z",
+      "archivedAt": "2026-12-31T09:01:42.188Z"
+    },
     {
       "game": "hsr",
       "gameName": "Honkai: Star Rail",
@@ -5035,57 +5054,6 @@
       "source": "HoYoLAB",
       "publishedAt": "2026-07-14T03:00:08.000Z",
       "archivedAt": "2026-08-13T03:03:29.553Z"
-    },
-    {
-      "game": "hsr",
-      "gameName": "Honkai: Star Rail",
-      "title": {
-        "en": "Version 4.4 Update and Maintenance Notice",
-        "id": "Pengumuman Update dan Maintenance Versi 4.4"
-      },
-      "excerpt": {
-        "en": "Hello, Trailblazers! The Version 4.4 pre-installation begins at 2026/07/13 14:00 (UTC+8). Trailblazers can download some resources in advance, allowing for faster game access after",
-        "id": "Halo, Trailblazer! Pra-unduh Versi 4.4 dimulai pada 2026/07/13 14:00 (UTC+8), Trailblazer dapat mengunduh sebagian sumber data lebih awal agar dapat masuk ke dalam game dengan lebi"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/07/10/92489c5956aae5609c9b7bcd7e9f8e6f_2428408202700121987.png",
-      "url": "https://www.hoyolab.com/article/45832917",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-07-13T06:00:05.000Z",
-      "archivedAt": "2026-08-12T06:02:41.059Z"
-    },
-    {
-      "game": "hsr",
-      "gameName": "Honkai: Star Rail",
-      "title": {
-        "en": "\"Currency Wars: Zero-Sum Game\" Season Expansion Details V4.4",
-        "id": "Penjelasan Ekspansi Musim Versi 4.4 \"Perang Mata Uang: Permainan Zero-Sum\""
-      },
-      "excerpt": {
-        "en": "After the Version 4.4 update, \"Currency Wars: Zero-Sum Game\" welcomes a season expansion! Mortenax Blade and Himeko • Nova will come on board as new employees, entering Currency Wa",
-        "id": "Setelah update Versi 4.4, \"Perang Mata Uang: Permainan Zero-Sum\" akan menyambut ekspansi musim! Mortenax Blade dan Himeko • Nova, kedua karakter ini akan hadir sebagai staf baru da"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/07/10/75fce86e94716beab48035441c5415b0_6267362300949700022.png",
-      "url": "https://www.hoyolab.com/article/45832086",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-07-13T04:00:05.000Z",
-      "archivedAt": "2026-08-12T04:03:32.530Z"
-    },
-    {
-      "game": "hi3",
-      "gameName": "Honkai Impact 3rd",
-      "title": {
-        "en": "[Wallpaper] A Rose in a Curtsy | Wallpaper Download",
-        "id": "[Wallpaper] Sekuntum Mawar Penghormatan | Bagi-Bagi Wallpaper"
-      },
-      "excerpt": {
-        "en": "Cherish the beauty that blooms for only a fleeting instant, and those enchanted by its light, even as dusk slips quietly into the night, and time bids its farewell. Ai-chan hopes y",
-        "id": "Cintailah keindahan yang mekar hanya untuk sesaat, dan mereka yang terpesona oleh cahayanya, bahkan saat senja perlahan berganti malam, dan waktu mengucapkan selamat tinggal terakh"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/07/02/79572e30b549528f70e262343718ac65_8293212553597546058.png",
-      "url": "https://www.hoyolab.com/article/45831697",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-07-13T03:00:09.000Z",
-      "archivedAt": "2026-08-12T03:02:35.982Z"
     }
   ]
 }

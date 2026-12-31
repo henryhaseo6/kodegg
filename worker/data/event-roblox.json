@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T08:07:18.670Z",
+ "updatedAt": "2026-12-31T09:13:54.658Z",
  "v": 1,
  "jadwal": {
   "1-anime-destroy-planet": [
@@ -488,6 +488,14 @@
     "judul": "New Years Style + More",
     "mulai": "2027-01-01T17:30:27.921Z",
     "akhir": "2027-01-04T18:19:27.921Z"
+   }
+  ],
+  "battle-for-dream-island-again": [
+   {
+    "id": "2540831131362787942",
+    "judul": "Anonymous Objects Release",
+    "mulai": "2027-01-03T23:30:48.261Z",
+    "akhir": "2027-01-04T00:00:48.261Z"
    }
   ],
   "be-a-lucky-block": [
@@ -1990,6 +1998,14 @@
     "akhir": "2027-01-16T22:42:39.968Z"
    }
   ],
+  "my-kpop-shop": [
+   {
+    "id": "5663997916191261330",
+    "judul": "New Update!",
+    "mulai": "2027-01-01T19:00:21.356Z",
+    "akhir": "2027-01-08T19:00:21.356Z"
+   }
+  ],
   "my-pho-restaurant": [
    {
     "id": "4588631964938011215",
@@ -2774,6 +2790,14 @@
     "judul": "New Year Update",
     "mulai": "2027-01-02T12:00:50.405Z",
     "akhir": "2027-01-02T13:00:50.405Z"
+   }
+  ],
+  "steal-a-sanrio-egg": [
+   {
+    "id": "7420257623173366380",
+    "judul": "2 NEW AREAS!",
+    "mulai": "2027-01-02T00:00:00.000Z",
+    "akhir": "2027-01-03T00:00:00.000Z"
    }
   ],
   "steal-a-wild-horse": [
@@ -5930,21 +5954,7 @@
     "akhir": "2027-01-01T01:00:42.945Z"
    }
   ],
-  "my-jail-cell": [
-   {
-    "id": "5693066421850997314",
-    "judul": "Merry Jailmas!",
-    "mulai": "2026-12-22T07:00:40.262Z",
-    "akhir": "2026-12-31T08:11:40.262Z"
-   }
-  ],
   "my-kpop-shop": [
-   {
-    "id": "7638802267824587539",
-    "judul": "New Update!",
-    "mulai": "2026-12-25T19:00:19.965Z",
-    "akhir": "2027-01-01T19:00:19.965Z"
-   },
    {
     "id": "4560728779015717457",
     "judul": "Winter Event!",
@@ -6454,14 +6464,6 @@
     "judul": "Season 1: Fight for Gold",
     "mulai": "2026-12-01T13:19:27.663Z",
     "akhir": "2027-01-11T00:00:27.663Z"
-   }
-  ],
-  "ragdoll-prison": [
-   {
-    "id": "2733382218668966453",
-    "judul": "BIG UPDATE!",
-    "mulai": "2026-12-26T03:35:51.647Z",
-    "akhir": "2026-12-31T08:55:51.647Z"
    }
   ],
   "ragdoll-restaurant": [
@@ -6984,12 +6986,6 @@
   ],
   "sonic-speed-simulator": [
    {
-    "id": "8014559314115166817",
-    "judul": "NUTCRACKER METAL SONIC",
-    "mulai": "2026-12-19T00:00:46.090Z",
-    "akhir": "2027-01-01T22:00:46.090Z"
-   },
-   {
     "id": "1387571883446239852",
     "judul": "SUPER EVENT",
     "mulai": "2026-12-23T17:00:09.512Z",
@@ -7410,6 +7406,14 @@
     "judul": "SNOWBALL FIGHT",
     "mulai": "2026-12-18T16:00:53.603Z",
     "akhir": "2027-01-08T16:00:53.603Z"
+   }
+  ],
+  "titans-ultra-boss-rush": [
+   {
+    "id": "4603645868827083532",
+    "judul": "Gman5.0",
+    "mulai": "2026-12-30T22:30:45.908Z",
+    "akhir": "2026-12-31T18:45:45.908Z"
    }
   ],
   "tower-defense-simulator": [

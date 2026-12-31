@@ -29629,6 +29629,11 @@
    "tulis": "Previously",
    "pertama": 1797905163045,
    "terakhir": "2026-12-31"
+  },
+  "alliance": {
+   "tulis": "Alliance",
+   "pertama": 1798708388156,
+   "terakhir": "2026-12-31"
   }
  },
  "build-a-basketball-team": {
@@ -41500,6 +41505,36 @@
    "pertama": 1790971543253,
    "terakhir": "2026-12-31",
    "sudahPunya": true
+  },
+  "stolen": {
+   "tulis": "STOLEN",
+   "pertama": 1798708388156,
+   "terakhir": "2026-12-31"
+  },
+  "acts": {
+   "tulis": "acts",
+   "pertama": 1798708388156,
+   "terakhir": "2026-12-31"
+  },
+  "birthday": {
+   "tulis": "BIRTHDAY",
+   "pertama": 1798708388156,
+   "terakhir": "2026-12-31"
+  },
+  "balloons": {
+   "tulis": "balloons",
+   "pertama": 1798708388156,
+   "terakhir": "2026-12-31"
+  },
+  "window": {
+   "tulis": "window",
+   "pertama": 1798708388156,
+   "terakhir": "2026-12-31"
+  },
+  "redrawn": {
+   "tulis": "redrawn",
+   "pertama": 1798708388156,
+   "terakhir": "2026-12-31"
   }
  },
  "dragon-ball-rage": {
@@ -71447,7 +71482,7 @@
   "alliance": {
    "tulis": "Alliance",
    "pertama": 1786770823708,
-   "terakhir": "2026-12-21"
+   "terakhir": "2026-12-31"
   },
   "transforming": {
    "tulis": "transforming",
@@ -83437,7 +83472,7 @@
   "alliance": {
    "tulis": "Alliance",
    "pertama": 1789848262917,
-   "terakhir": "2026-12-21"
+   "terakhir": "2026-12-31"
   },
   "mruptime": {
    "tulis": "MrUpTime",
@@ -121381,6 +121416,28 @@
   "unavailable": {
    "tulis": "unavailable",
    "pertama": 1798704387371,
+   "terakhir": "2026-12-31"
+  }
+ },
+ "fight-chickens": {
+  "toothpick": {
+   "tulis": "toothpick",
+   "pertama": 1798708388156,
+   "terakhir": "2026-12-31"
+  },
+  "shred": {
+   "tulis": "Shred",
+   "pertama": 1798708388156,
+   "terakhir": "2026-12-31"
+  },
+  "eggcompensation": {
+   "tulis": "EGGCOMPENSATION",
+   "pertama": 1798708388156,
+   "terakhir": "2026-12-31"
+  },
+  "1millionchicken": {
+   "tulis": "1MILLIONCHICKEN",
+   "pertama": 1798708388156,
    "terakhir": "2026-12-31"
   }
  }

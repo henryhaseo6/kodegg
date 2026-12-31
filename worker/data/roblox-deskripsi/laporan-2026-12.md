@@ -8553,3 +8553,29 @@ Catatan AI: Hadiah tidak disebut untuk setiap kode dalam deskripsi.
 
 **Tanpa kode & tanpa catatan (1):** GUILD WARS (game baru dipantau / potret pertama)
 
+## 2026-12-31 09:13 UTC — API (claude-haiku-5-5)
+Dibaca 1 deskripsi · 4 kode · 0 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+### Skibidi Masters Tower Defense · 472 pemain · [deskripsi](https://www.roblox.com/games/15111895255/)
+Versi 2026-12-31 09:01 UTC · berubah +7/−7 baris
+  + `🎄 THE STOLEN CHRISTMAS: 5 acts and Endless on a new Christmas map!`
+  + `🔥 22 NEW UNITS: Each one fights in its own way!`
+  + `❄️ CHRISTMAS SKILL TREE: 75 skills and 15 new Christmas traits!`
+  + `🎁 12 DAYS OF GIFTS: The last gift is a unit!`
+  + `🎂 BIRTHDAY PARTY: Pop balloons in any match to get a Birthday Box!`
+  + `✨ BRAND-NEW LOOK: Every window, button and icon is redrawn!`
+  + `🎁 NEW CODE unlocks at 180,000 LIKES!`
+  − `⚔️ ARMADA RAID: Face Astro Toilets in new raid!`
+  − `💥 TITAN SPEAKERMAN 3.0: The legendary titan returns, stronger than ever!`
+  − `💯 EXECUTIONER SPEAKERMAN: A deadly new elite unit!`
+  − `🔥 15 NEW UNITS: Discover 15 brand-new units ready to join your squad!`
+  − `🛡️ ALLIANCES: Create or join an Alliance, team up with friends and grow together!`
+  − `⭐ SKILL TREE: Unlock permanent upgrades and customize your progression`
+  − `🎁 NEW CODE unlocks at 175,000 LIKES!`
+Kode:
+- **FREETRAIT** — TERKONFIRMASI — sumber lain menulisnya freetrait → Kode resmi, freetrait jadi ejaan lain
+- **POTIONS** — TERKONFIRMASI — sumber lain menulisnya potions → Kode resmi, potions jadi ejaan lain
+- **TRADEPLAZA** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **50MVISITS** — ada di ARSIP (expired) di sumber → tidak tampil
+Catatan AI: NEW CODE di 180,000 LIKES adalah target like, bukan kode. Hadiah tidak disebutkan untuk kode mana pun.
+
