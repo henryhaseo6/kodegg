@@ -967,6 +967,11 @@ export const PENGUMUMAN_MANUAL = [
   // `mati: true` = diketahui mati walau pengumumannya tak menyebut tanggal.
   // Tears of Themis — #twitter-announcements
   ...[
+    // Bot memakai jam MULAI dari rentang "Valid Until: A - -B" sebagai jam berakhir. Jamnya sama
+    // dengan pesan di feed, supaya entri ini yang menang.
+    { waktu: "2026-12-31T02:17:55.047Z", id: "1588014238515990640", dariTeks: true,
+      teks: "✦ #TearsOfThemis × Anhui Travel ✦ Collab Event Bonus\n\nThe Unfettered Journey event is now available. Don't forget to redeem the limited \"Travel - Anhui's Charm\" Namecard and join the event!\n\nCode:ANHUITRAVEL\nValid Until: 2026/12/31 11:00- -2027/1/7 04:00(UTC+9)\nRedeem at:https://t.co/MtS5NuzyWz\n\n#TheUnfetteredJourney",
+      kode: [{ code: "ANHUITRAVEL", reward: "\"Travel - Anhui's Charm\" Namecard", endsAt: "2027-01-06T19:00:00Z" }] },
     // Feed sudah menerimanya (18 Des 2026) tapi pembaca gagal karena "RC\\:" — pesan
     // lama tak dibaca ulang, jadi dimasukkan di sini (teks dari pemilik situs).
     { waktu: "2026-12-18T02:01:39Z", id: "1583303201577369840",
