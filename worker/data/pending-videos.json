@@ -1677,6 +1677,114 @@
   },
   {
     "platform": "ROBLOX",
+    "id": "pixel-odyssey",
+    "name": "Pixel Odyssey",
+    "displayName": "[ACT 100 + UI FIX] Pixel Odyssey",
+    "slug": "pixel-odyssey",
+    "players": 436,
+    "redeemNote": null,
+    "alias": null,
+    "rank": 436,
+    "newCodes": [
+      {
+        "code": "HAPPYNEWYEARS!",
+        "reward": "10 free rerolls and 3 Second Winds",
+        "firstSeenAt": "2026-12-31T23:01:36.064Z",
+        "resmi": true,
+        "date": "2026-12-31T23:01:36.064Z"
+      }
+    ],
+    "activeCount": 7,
+    "fetchedAt": "2026-12-31T23:01:36.064Z",
+    "kodeResmi": [
+      "HAPPYNEWYEARS!"
+    ],
+    "allCodes": [
+      "SORRYFORDELAYS",
+      "REBORNPHASE1",
+      "TYSMFOR10KLIKES!",
+      "THANKSFOR1MVISITS!",
+      "TYSMFOR25KLIKES!",
+      "TYSMFOR5KLIKES!",
+      "HAPPYNEWYEARS!"
+    ],
+    "displayCodes": [
+      {
+        "code": "HAPPYNEWYEARS!",
+        "reward": "10 free rerolls and 3 Second Winds",
+        "isNew": true
+      },
+      {
+        "code": "SORRYFORDELAYS",
+        "reward": "Likely rewards: Mirror Of Becoming",
+        "isNew": false
+      },
+      {
+        "code": "REBORNPHASE1",
+        "reward": "Likely rewards: 10 Soulbound Rerolls",
+        "isNew": false
+      },
+      {
+        "code": "TYSMFOR10KLIKES!",
+        "reward": "Likely rewards: 5 Soulbound Rerolls",
+        "isNew": false
+      },
+      {
+        "code": "THANKSFOR1MVISITS!",
+        "reward": "Likely rewards: 1 Wind",
+        "isNew": false
+      },
+      {
+        "code": "TYSMFOR25KLIKES!",
+        "reward": "Likely rewards: 5 Soulbound Rerolls",
+        "isNew": false
+      },
+      {
+        "code": "TYSMFOR5KLIKES!",
+        "reward": "",
+        "isNew": false
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "HAPPYNEWYEARS!",
+        "reward": "10 free rerolls and 3 Second Winds",
+        "isNew": true
+      },
+      {
+        "code": "SORRYFORDELAYS",
+        "reward": "Likely rewards: Mirror Of Becoming",
+        "isNew": false
+      },
+      {
+        "code": "REBORNPHASE1",
+        "reward": "Likely rewards: 10 Soulbound Rerolls",
+        "isNew": false
+      },
+      {
+        "code": "TYSMFOR10KLIKES!",
+        "reward": "Likely rewards: 5 Soulbound Rerolls",
+        "isNew": false
+      },
+      {
+        "code": "THANKSFOR1MVISITS!",
+        "reward": "Likely rewards: 1 Wind",
+        "isNew": false
+      },
+      {
+        "code": "TYSMFOR25KLIKES!",
+        "reward": "Likely rewards: 5 Soulbound Rerolls",
+        "isNew": false
+      },
+      {
+        "code": "TYSMFOR5KLIKES!",
+        "reward": "",
+        "isNew": false
+      }
+    ]
+  },
+  {
+    "platform": "ROBLOX",
     "id": "track-and-field-dreams",
     "name": "Track & Field Dreams",
     "displayName": "Track & Field Dreams {OLYMPICS + TRAITS}",
