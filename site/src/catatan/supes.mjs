@@ -45,7 +45,7 @@ export default {
   },
   gambarMilik: "bird game okey",
   gambarAsal: t("dari halaman resminya di Roblox", "comes from its official Roblox page"),
-  diperbarui: "2026-12-28T16:39:00Z",
+  diperbarui: "2026-12-31T22:23:00Z",
   revisi: [
     { waktu: "2026-12-28T16:39:00Z", di: ["powers"], id: "Ditambah: semua power terbang bisa membawa anggota crew, dan Spider bisa berayun ke pemain yang terbang atau menghentikan kereta di level maksimal.", en: "Added: every flying power can carry crewmates, and Spider can swing onto flying players or stop trains at max level." },
     { waktu: "2026-12-28T16:39:00Z", di: ["missions"], id: "Ditambah: Spider level maksimal bisa menghentikan kereta Vigil Express.", en: "Added: a max level Spider can stop the Vigil Express train." },
@@ -286,8 +286,8 @@ export default {
     },
     {
       soal: "kode",
-      id: ["Kapan kode berikutnya keluar?", "Saat gamenya mencapai 15.000 like, menurut deskripsi resminya di Roblox. Kode juga sering datang bersama update besar, seperti CHRISTMAS dan BOMBSITE."],
-      en: ["When is the next code?", "When the game reaches 15,000 likes, according to its official Roblox description. Codes also tend to arrive with big updates, like CHRISTMAS and BOMBSITE."],
+      id: ["Kapan kode berikutnya keluar?", "Saat gamenya mencapai 25.000 like, menurut deskripsi resminya di Roblox. Kode juga sering datang bersama update besar, seperti CHRISTMAS dan BOMBSITE."],
+      en: ["When is the next code?", "When the game reaches 25,000 likes, according to its official Roblox description. Codes also tend to arrive with big updates, like CHRISTMAS and BOMBSITE."],
     },
     {
       id: ["Apa saja yang bisa di-trade?", "Hampir semuanya sejak 19 Desember: outfit, mask, snowmobile, barang event, serum, token, dan crate. Yang tetap tidak bisa adalah barang dari kode. Gamepass juga bisa. Menurut pemain, kirim dulu gamepass itu sebagai gift ke dirimu sendiri, lalu masukkan ke trade."],
