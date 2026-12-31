@@ -1,8 +1,7 @@
 {
  "date": "2026-12-31",
- "todayCount": 52,
+ "todayCount": 53,
  "posted": {
-  "anime-astral-simulator:SANCTUARY": true,
   "anime-astral-simulator:SORRYFORKEYS": true,
   "anime-astral-simulator:SORRYFORKEYS2": true,
   "anime-astral-simulator:UPDATE13.5": true,
@@ -4001,9 +4000,18 @@
   "nte:mirth": true,
   "nte:ntegift": true,
   "volleyballlegends:NEW_YEAR_SLOT": true,
-  "volleyballlegends:SPIN_INTO_2027": true
+  "volleyballlegends:SPIN_INTO_2027": true,
+  "fisch:Happy2027": true
  },
  "log": [
+  {
+   "at": "2026-12-31T19:29:37.475Z",
+   "game": "fisch",
+   "name": "Fisch",
+   "videoId": "UwfH9X30OEw",
+   "title": "Fisch Codes (January 2027) 🎁 New Codes — Updated January 1, 2027 | KodeGG",
+   "mode": "upload"
+  },
   {
    "at": "2026-12-31T19:22:02.506Z",
    "game": "volleyballlegends",
@@ -6397,14 +6405,6 @@
    "name": "Goddess of Victory: NIKKE",
    "videoId": "QLJvKaK8Kso",
    "title": "Goddess of Victory: NIKKE Codes (December 2026) 🎁 Kode Terbaru Update 27 Desember 2026 — KodeGG",
-   "mode": "upload"
-  },
-  {
-   "at": "2026-12-27T10:22:03.333Z",
-   "game": "roll-for-cars",
-   "name": "Roll for Cars",
-   "videoId": "jDFrfzZmDs4",
-   "title": "Roll for Cars Codes (December 2026) 🎁 New Codes — Updated December 27, 2026 | KodeGG",
    "mode": "upload"
   }
  ],
