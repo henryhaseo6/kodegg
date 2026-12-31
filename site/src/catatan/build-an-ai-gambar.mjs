@@ -1,5 +1,6 @@
-// Gambar panduan Build an AI: potongan screenshot dan klip pemain dari Discord resminya, 24 sampai 28 Desember 2026
+// Gambar panduan Build an AI: potongan screenshot dan klip pemain dari Discord resminya, 24 sampai 31 Desember 2026
 // (tanpa chat, nama, atau User ID). Lebar dan tinggi ditulis di sini supaya halaman tidak bergeser waktu gambarnya dimuat.
+// Header early-game, training, dan desert-hall adalah gambar official dari halaman Roblox-nya.
 const UKURAN = {
   "access": [900, 575],
   "galaxy-brain-result": [512, 295],
@@ -118,7 +119,7 @@ const UKURAN = {
   "supplier-file": [370, 198],
   "suppliers": [1000, 410],
   "technicians": [1000, 513],
-  "top-models": [800, 605],
+  "top-models": [780, 540],
   "work-orders": [1000, 585],
   "your-saves": [1000, 421],
   "z8-pallet": [460, 753],
@@ -133,7 +134,19 @@ const UKURAN = {
   "station-full": [363, 284],
   "pad-repair": [800, 682],
   "station-store": [1000, 536],
-  "galaxy-brain-run": [740, 85],
+  "assembly-building": [1000, 525],
+  "astronaut-pro": [334, 490],
+  "astronauts": [1000, 474],
+  "bells-done": [786, 518],
+  "fireworks": [600, 693],
+  "galaxy-brain-a": [500, 310],
+  "galaxy-brain-start": [715, 690],
+  "midnight-gold": [700, 758],
+  "nice-list": [700, 605],
+  "power-panel": [325, 212],
+  "range-land": [820, 740],
+  "servers-2027": [365, 400],
+  "sleigh-machines": [510, 330],
 };
 
 export const t = (id, en) => ({ id, en });

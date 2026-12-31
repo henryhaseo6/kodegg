@@ -1,13 +1,13 @@
 // Halaman "Early Game" di panduan Build an AI: garage, City loft, dan Small Warehouse sampai Row B menyala.
-// Bahan: layar game di screenshot pemain dan obrolan #community-help Discord resminya, 20 sampai 26 Desember 2026, serta #faq.
+// Bahan: layar game di screenshot pemain dan obrolan #community-help Discord resminya, 17 sampai 31 Desember 2026, serta #faq.
 // Harga kartu, rack Corbel R4, dan N4 siap pakai belum terlihat di layar mana pun, jadi tidak ditulis.
 import { g, t } from "./build-an-ai-gambar.mjs";
 
 export const awal = {
   judul: t("Panduan awal game", "Early game guide"),
   ket: t(
-    "Dari PC pertama di garage, mengatasi panas di City loft, sampai delapan rack di Small Warehouse. Angkanya dari layar game di screenshot pemain, 17 sampai 26 Desember 2026.",
-    "From the first PC in the garage, through the heat in the City loft, to eight racks in the Small Warehouse. The numbers come from game screens in player screenshots, 17 to 26 December 2026.",
+    "Dari PC pertama di garage, mengatasi panas di City loft, sampai delapan rack di Small Warehouse. Angkanya dari layar game di screenshot pemain, 17 sampai 31 Desember 2026.",
+    "From the first PC in the garage, through the heat in the City loft, to eight racks in the Small Warehouse. The numbers come from game screens in player screenshots, 17 to 31 December 2026.",
   ),
   baris: [
     {
@@ -153,11 +153,11 @@ export const awal = {
       en: "Most players suggest 2 full Lattices, 3 at most. The Gale Glacier 30 AC does not work here.",
       butir: {
         id: [
-          "Jumlah kipasnya berbeda-beda: dua pemain memakai 12 dan 20, seorang pemain menjalankan 2 Lattice tanpa kipas, dan seorang lagi tetap kepanasan dengan 20 kipas.",
+          "Jumlah kipasnya berbeda-beda: dua pemain memakai 12 dan 20, seorang pemain menjalankan 2 Lattice tanpa kipas, dan seorang lagi tetap kepanasan dengan 20 kipas. Pemain lain juga bilang 2 Lattice tidak butuh kipas asal pintunya terbuka, tanpa menyebut jumlah kartunya.",
           "Dengan Gen 3, pendapatan berhenti di $18,000 per menit, atau $19,800 dengan grade A. Rig tambahan tidak menaikkannya, tapi mempercepat training Gen 4, dan itu yang menaikkan batasnya.",
         ],
         en: [
-          "Fan counts vary: two players used 12 and 20, one ran 2 Lattices without any, and one still overheated with 20.",
+          "Fan counts vary: two players used 12 and 20, one ran 2 Lattices without any, and one still overheated with 20 fans. Another player also says 2 Lattices need no fans as long as the doors are open, without saying how many cards they held.",
           "With Gen 3, income stops at $18,000 a minute, or $19,800 with an A grade. Extra rigs do not raise that, but they speed up training Gen 4, which does.",
         ],
       },

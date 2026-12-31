@@ -1,13 +1,13 @@
 // Halaman "Rocket Program" di panduan Build an AI. Bahan: layar game di screenshot dan klip pemain dari #community-help
-// Discord resminya (25 dan 26 Desember 2026) dan catatan update resmi 19, 21, 24, dan 26 Desember. Yang cuma dari
+// Discord resminya (25 sampai 31 Desember 2026) dan catatan update resmi 19, 21, 24, dan 26 Desember. Yang cuma dari
 // obrolan pemain disebut begitu. Harga supplier berbeda di tiap permainan, jadi tak ada daftar "supplier terbaik".
 import { g, t } from "./build-an-ai-gambar.mjs";
 
 export const roket = {
   judul: t("Panduan Rocket Program", "Rocket Program guide"),
   ket: t(
-    "Dari lahan kosong sampai roket yang siap terbang: desain tiap section, engineer, supplier, flight computer, dan cara menurunkan Risk. Angkanya dari layar game di screenshot pemain, 25 sampai 28 Desember 2026.",
-    "From an empty lot to a rocket that is ready to fly: the design of every section, engineers, suppliers, flight computers and how to lower Risk. The numbers come from game screens in player screenshots from 25 to 28 December 2026.",
+    "Dari lahan kosong sampai roket yang siap terbang: desain tiap section, engineer, supplier, flight computer, dan cara menurunkan Risk. Angkanya dari layar game di screenshot pemain, 25 sampai 31 Desember 2026.",
+    "From an empty lot to a rocket that is ready to fly: the design of every section, engineers, suppliers, flight computers and how to lower Risk. The numbers come from game screens in player screenshots from 25 to 31 December 2026.",
   ),
   baris: [
     {
@@ -36,7 +36,41 @@ export const roket = {
           "Bring the rocket back in to load cargo. That step and everything after it is on the Launch & Landing page.",
         ],
       },
-      foto: [g("board", "Tab Board: enam section di kanan, tombol test stand dan pad di kiri bawah", "The Board tab: six sections on the right, the test stand and pad buttons at the bottom left", true)],
+      foto: [g("board", "Tab Board: enam section di kanan, tombol test stand dan pad di kiri bawah", "The Board tab: six sections on the right, the test stand and pad buttons at the bottom left", true), g("assembly-building", "Assembly building, tempat keenam section dirakit", "The assembly building, where the six sections are put together", true)],
+    },
+    {
+      nama: t("Membangun launch range", "Building the launch range"),
+      id: "Lahannya $50B, lalu ada enam tahap bangunan dari Bedrock Builders. Gamenya menulis totalnya: bahan $175B, belum termasuk upah.",
+      en: "The land is $50B, followed by six building stages from Bedrock Builders. The game gives the total: $175B of materials, before wages.",
+      langkah: {
+        id: [
+          "Road and grading: $10B, 30 menit.",
+          "Assembly building: $40B, 2 jam.",
+          "Test stand: $25B, 1 jam 30 menit.",
+          "Launch mount and tower: $50B, 3 jam.",
+          "Tank farm: $30B, 2 jam.",
+          "Launch control: $20B, 1 jam 30 menit.",
+        ],
+        en: [
+          "Road and grading: $10B, 30 minutes.",
+          "Assembly building: $40B, 2 hours.",
+          "Test stand: $25B, 1 hour 30 minutes.",
+          "Launch mount and tower: $50B, 3 hours.",
+          "Tank farm: $30B, 2 hours.",
+          "Launch control: $20B, 1 hour 30 minutes.",
+        ],
+      },
+      butir: {
+        id: [
+          "Itu waktu dengan 4 pekerja, jadi totalnya 10 jam 30 menit. Upahnya kira-kira $63B, tertulis di layarnya.",
+          "Pekerja lebih banyak mempercepatnya, tapi upahnya naik. Seorang pemain membayar 271B untuk keenam tahap.",
+        ],
+        en: [
+          "Those are the times with 4 workers, so 10 hours 30 minutes in all. Wages are about $63B, as the screen says.",
+          "More workers speed it up, but wages go up too. One player paid 271B for all six stages.",
+        ],
+      },
+      foto: [g("range-land", "Enam tahap launch range dengan harga dan waktunya", "The six launch range stages with their prices and times", true)],
     },
     {
       nama: t("Desain mana yang dipilih", "Which designs to pick"),
@@ -48,14 +82,14 @@ export const roket = {
           "Cara menggantinya: buka work order section itu, lihat baris VERSION, lalu tekan Change. Tombolnya hilang begitu pengerjaan dimulai.",
           "Kalau section-nya sudah jadi, pakai dulu atau ganti yang lama. Pilihan desain muncul lagi di work order berikutnya.",
           "Tombol gantinya di tab Readiness: buka work order section itu, tekan Replace, lalu Scrap. Tombol Change muncul sesudahnya. Payload bay harus kosong dulu.",
-          "Desain yang pernah kamu buat jadi lebih murah: 8% di pembuatan kedua dan 15% di pembuatan ketiga.",
+          "Desain yang pernah kamu buat jadi lebih murah: 8% di pembuatan kedua, 15% di pembuatan ketiga, dan 28% di pembuatan kelima.",
         ],
         en: [
           "The part players swap most is the upper stage. The Standard stage has to be built again for every flight, while the Glider comes home. Most players choose the Glider for regular flights.",
           "To change it, open the work order for that section, find the VERSION line and press Change. The button goes away once work starts.",
           "If the section is already built, use it or replace it first. The design choice comes back on the next work order.",
           "The swap button is on the Readiness tab: open that section's work order, press Replace, then Scrap. The Change button shows up after that. The payload bay has to be empty first.",
-          "Designs you have built before get cheaper: 8% off the second build and 15% off the third.",
+          "Designs you have built before get cheaper: 8% off the second build, 15% off the third and 28% off the fifth.",
         ],
       },
     },
@@ -105,12 +139,12 @@ export const roket = {
       butir: {
         id: [
           "Round nose: serba bisa, pilihan Rhea.",
-          "Cargo pods: menambah 2 pallet, tapi memakai bahan bakar $40B lebih banyak tiap peluncuran dan membuat roketmu 50% lebih mungkin pecah.",
+          "Cargo pods: menambah 2 pallet, tapi memakai bahan bakar $40B lebih banyak tiap peluncuran dan membuat roketmu 50% lebih mungkin pecah. Di banyak layar kartunya terpotong di \"50 % more\".",
           "Needle nose: 40% lebih kecil kemungkinannya pecah dan hemat bahan bakar $5B, dengan muatan 1 pallet lebih sedikit.",
         ],
         en: [
           "Round nose: the all-rounder and Rhea's pick.",
-          "Cargo pods: carry 2 more pallets, but burn $40B more fuel a launch and make your rocket 50% more likely to break up.",
+          "Cargo pods: carry 2 more pallets, but burn $40B more fuel a launch and make your rocket 50% more likely to break up. On many screens the card is cut off at \"50 % more\".",
           "Needle nose: 40% less likely to break up and saves $5B of fuel, with 1 fewer pallet.",
         ],
       },
@@ -214,7 +248,8 @@ export const roket = {
       en: "Watch the Mistakes number on the Board tab: lower is better. The limit is 12 people.",
       butir: {
         id: [
-          "Principal lebih baik dari Senior, dan Senior lebih baik dari Junior.",
+          "Principal lebih baik dari Senior, dan Senior lebih baik dari Junior. Angka Mistakes dan upah dasarnya menurut daftar seorang pemain: Principal x0.70 dan $80M per menit, Senior x1.00 dan $40M, Junior x1.30 dan $20M.",
+          "Sifatnya mengubah angka itu, menurut daftar yang sama: Careful mengalikan Mistakes dengan 0.6, Pro dengan 0.8 (upah 25% lebih tinggi), dan Quick dengan 1.25.",
           "Harga rekrut menurut panduan seorang pemain: Careful Principal $5B (kesalahan x0.42) dan Pro Principal $7.5B (x0.56, tapi lebih cepat).",
           "Tim 12 Careful Principal mencapai Mistakes x0.42, angka terendah yang kami lihat. Bayarannya $960M per menit selama mereka bekerja.",
           "Kalau itu terasa lambat, campur dengan Pro Principal. Satu pemain memakai 10 Pro dan 2 Careful.",
@@ -222,7 +257,8 @@ export const roket = {
           "Rhea sudah direkrut tapi engineer masih terkunci? Masuk ulang atau pindah server. Itu berhasil untuk beberapa pemain sebelum update 26 Desember.",
         ],
         en: [
-          "Principal beats Senior, and Senior beats Junior.",
+          "Principal beats Senior, and Senior beats Junior. Base Mistakes and wages from one player's list: Principal x0.70 and $80M a minute, Senior x1.00 and $40M, Junior x1.30 and $20M.",
+          "Their trait changes that, by the same list: Careful multiplies Mistakes by 0.6, Pro by 0.8 (with 25% higher wages) and Quick by 1.25.",
           "Hiring prices from one player's guide: a Careful Principal costs $5B (mistakes x0.42) and a Pro Principal $7.5B (x0.56, but faster).",
           "A team of 12 Careful Principals reaches Mistakes x0.42, the lowest we have seen. It costs $960M a minute while they work.",
           "If that feels slow, mix in Pro Principals. One player runs 10 Pro and 2 Careful.",
@@ -240,17 +276,19 @@ export const roket = {
           "Pertanyaan: kamu boleh menanyakan 3 dari 6. Hindari yang mengelak.",
           "Sample: stiker serial kedua yang menutupi stiker lain adalah tanda buruk, menurut dua pemain. Kembalikan yang begitu.",
           "Audit: ketuk nama supplier di tab Suppliers. Biayanya $2B, butuh 15 menit, dan penilaian principal engineer benar 95% dari waktu. Cari hasil a sound shop.",
-          "Warranty: pilih yang punya. Satu pemain rugi dua kali $72B sebelum memakai supplier bergaransi.",
+          "Warranty: pilih yang punya, kecuali supplier-nya sudah terbukti sound shop. Satu pemain rugi dua kali $72B sebelum memakai supplier bergaransi, tapi pemain lain lebih memilih sound shop tanpa warranty.",
           "Incoming inspection: nyalakan. Tiap lot butuh 5 menit, dan principal engineer menemukan lot jelek 85% dari waktu.",
           "Supplier file mencatat kiriman terlambat dan cacat, jadi periksa sebelum memesan lagi. Kalau semuanya jelek, tekan Ask for new quotes.",
+          "Salah menekan Ask for new quotes? Wakil supplier yang tidak kamu perlukan bisa disuruh pulang dari kartunya, kata seorang pemain.",
         ],
         en: [
           "Questions: you can ask 3 of the 6. Avoid anyone who dodges them.",
           "Sample: a second serial sticker covering another one is a bad sign, according to two players. Send that one back.",
           "Audit: tap the supplier's name on the Suppliers tab. It costs $2B and takes 15 minutes, and a principal engineer is right 95% of the time. Look for a sound shop.",
-          "Warranty: choose someone who offers it. One player lost $72B twice before switching to a supplier with a warranty.",
+          "Warranty: choose someone who offers it, unless an audit already showed a sound shop. One player lost $72B twice before switching to a supplier with a warranty, but others prefer a sound shop without one.",
           "Incoming inspection: keep it on. Each lot takes 5 minutes, and principal engineers find a bad lot 85% of the time.",
           "The supplier file records late deliveries and defects, so check it before you order again. If they all look bad, press Ask for new quotes.",
+          "Pressed Ask for new quotes by accident? You can send the reps you do not need home from their card, one player says.",
         ],
       },
       foto: [
@@ -278,11 +316,11 @@ export const roket = {
       },
       butir: {
         id: [
-          "Node apa pun boleh asal rakitan tangan, kata beberapa pemain. Ada yang menyarankan N4, ada yang E8.",
+          "Node apa pun boleh asal rakitan tangan, kata beberapa pemain. Ada yang menyarankan N4, ada yang E8. Server dari Santa atau New Year tidak diterima, kata seorang pemain.",
           "Panelnya menulis \"Three flight computers: one can fail\", jadi roketnya masih punya cadangan.",
         ],
         en: [
-          "Any node works as long as you build it by hand, several players say. Some suggest N4, others E8.",
+          "Any node works as long as you build it by hand, several players say. Some suggest N4, others E8. Santa's and New Year servers are not accepted, one player says.",
           "The panel says \"Three flight computers: one can fail\", so the rocket has a spare.",
         ],
       },
@@ -320,9 +358,11 @@ export const roket = {
           "Payload bay dan upper stage: hanya lewat inspeksi. Menurut seorang pemain, tiap inspeksi berikutnya makin kecil efeknya.",
           "Satu uji bisa memunculkan masalah baru, jadi perbaiki dan periksa lagi sesudahnya.",
           "Contoh dari dua pemain yang semua section-nya Low: 6 sampai 10 inspeksi, semua titik dicek dengan tangan, dan 7 sampai 20 uji api untuk section yang bisa diuji.",
+          "Resep seorang pemain: tim dengan Mistakes di bawah x0.85, tanpa Rush, 2-4 inspeksi untuk semua section, 2-3 uji mesin, 4-8 static fire, lalu landing practice sampai 95 ke atas.",
+          "Static fire tidak membuat roketnya aus, kata seorang pemain.",
           "Macet di 99? Cari section bertuliskan 1 in 100, bukan under 1 in 100. Kalau ada pallet ke-9 atau ke-10, lepaskan.",
           "\"Unproven design\" bukan kerusakan, kata seorang pemain. Tulisan ini juga tampil di section yang Risk-nya sudah Low.",
-          "Tulisan seperti \"Proven 50 %\" berarti desain itu sudah pernah kamu terbangkan. Section berikutnya dengan desain yang sama jadi lebih sedikit cacatnya.",
+          "Tulisan seperti \"Proven 50 %\" berarti desain itu sudah pernah kamu terbangkan. Section berikutnya dengan desain yang sama jadi lebih sedikit cacatnya. Angkanya berhenti di 50%, kata seorang pemain sesudah lebih dari 15 penerbangan.",
         ],
         en: [
           "Engine bay: fire it on the test stand, or in a static fire.",
@@ -330,9 +370,11 @@ export const roket = {
           "Payload bay and upper stage: only through inspections. One player says each extra inspection helps a little less.",
           "A test can turn up a new problem, so repair and inspect again afterwards.",
           "An example from two players with every section at Low: 6 to 10 inspections, every spot checked by hand, and 7 to 20 fire tests on the sections you can fire.",
+          "One player's recipe: a team with Mistakes under x0.85, no Rush, 2 to 4 inspections on every section, 2 to 3 engine tests, 4 to 8 static fires, then landing practice to 95 or more.",
+          "Static fires do not wear the rocket out, one player says.",
           "Stuck at 99? Look for a section that says 1 in 100 instead of under 1 in 100. If you carry a 9th or 10th pallet, take it off.",
           "\"Unproven design\" is not damage, one player says. It also shows on a section whose Risk is already Low.",
-          "A line such as \"Proven 50 %\" means you have flown that design before. The next section you build with it comes out with fewer defects.",
+          "A line such as \"Proven 50 %\" means you have flown that design before. The next section you build with it comes out with fewer defects. It stops at 50%, says one player after more than 15 flights.",
         ],
       },
     },
