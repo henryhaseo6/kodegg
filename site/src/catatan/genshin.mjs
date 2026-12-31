@@ -364,7 +364,10 @@ export default {
       "Version 7.3 event and Wish schedules, pity rules, talent book days, endgame, and when new codes usually appear.",
     ),
   },
-  diperbarui: "2026-12-23T08:31:00Z",
+  diperbarui: "2026-12-31T15:57:00Z",
+  revisi: [
+    { waktu: "2026-12-31T15:57:00Z", di: ["panduan"], id: "Ditambah: jadwal resmi Permohonan Nicole dan Varka, 5 sampai 26 Januari, dengan karakter dan senjata 4★-nya, serta event Senandung Angin dan Nama Bunga.", en: "Added: the official schedule for the Nicole and Varka Wishes, 5 to 26 January, with their 4★ characters and weapons, plus the event The Wind's Refrain, the Flower's Name." },
+  ],
   gambarAtas: { src: "/assets/catatan/genshin-atas.webp", besar: "/assets/catatan/genshin-atas-1200.webp", lebar: 768, tinggi: 354 },
   gambarMilik: "HoYoverse",
   ringkas: t(
@@ -372,11 +375,6 @@ export default {
     "Genshin Impact is an open-world RPG by HoYoverse that launched on 28 September 2020, with Version 7.3 out on 16 December 2026. Each preview stream for a new version gives three codes worth 300 Primogems in total, and they only last a few days.",
   ),
   mendatang: [
-    {
-      sampai: "2026-12-27T19:59:00Z",
-      id: ["Event Pencarian Kebenaran Unik sampai 28 Desember", "Selesai pukul 02.59 WIB di server Asia. Cari 7 perbedaan di tiap stage, dan kelima stage-nya sudah terbuka."],
-      en: ["A Study in Divergence ends on 28 December", "It closes at 03:59 server time. Find 7 differences in each stage; all five stages are open."],
-    },
     {
       sampai: "2026-12-31T20:00:00Z",
       id: ["Imaginarium Theater baru mulai 1 Januari", "Elemennya Electro, Cryo, dan Anemo, dengan Sandrone dan Yae Miko di antara Karakter Pembuka."],
@@ -396,6 +394,11 @@ export default {
       sampai: "2027-01-25T19:59:00Z",
       id: ["Stygian Onslaught sampai 26 Januari", "Selesai pukul 02.59 WIB di server Asia, menjelang akhir Versi 7.3."],
       en: ["Stygian Onslaught ends on 26 January", "It closes at 03:59 server time, just before Version 7.3 ends."],
+    },
+    {
+      sampai: "2027-01-26T06:59:00Z",
+      id: ["Permohonan Nicole dan Varka, 5 sampai 26 Januari", "Dibuka 5 Januari pukul 17.00 WIB dan selesai 26 Januari pukul 13.59 WIB di server Asia, termasuk senjata Angelos' Heptades dan Gest of the Mighty Wolf."],
+      en: ["Nicole and Varka Wishes, 5 to 26 January", "They open on 5 January at 18:00 and close on 26 January at 14:59 server time, along with the weapons Angelos' Heptades and Gest of the Mighty Wolf."],
     },
   ],
   ejaan: [],
@@ -448,11 +451,10 @@ export default {
   angka: [
     {
       judul: t("Jadwal event Versi 7.3", "Version 7.3 event schedule"),
-      ket: t("Dari pengumuman di dalam game. Jam server Asia, dalam WIB. Nama eventnya sama seperti di game.", "From the in-game notices. Times are server time."),
+      ket: t("Dari pengumuman di dalam game dan situs resminya. Jam server Asia, dalam WIB. Nama eventnya sama seperti di game.", "From the in-game notices and the official website. Times are server time."),
       baris: [
         { nama: "Stygian Onslaught", id: "23 Desember, 09.00 sampai 26 Januari, 02.59. Tiga pertarungan berwaktu dengan enam tingkat kesulitan. Disturbance Outbreak-nya sampai 2 Januari, 02.59. Adventure Rank minimal 20.", en: "23 December, 10:00 to 26 January, 03:59. Three timed battles with six difficulty levels. Its Disturbance Outbreak lasts until 2 January, 03:59. Needs Adventure Rank 20." },
-        { nama: t("Pencarian Kebenaran Unik", "A Study in Divergence"), id: "Sampai 28 Desember, 02.59. Cari 7 perbedaan di tiap stage, dengan lima stage. Adventure Rank minimal 20.", en: "Until 28 December, 03:59. Find 7 differences in each of the five stages. Needs Adventure Rank 20." },
-        { nama: t("Musim Dingin Akan Berlalu", "Winter Nears Its End"), id: "Sampai 29 Desember. Event web: misinya memberi Primogem dan kupon untuk undian hadiah. Adventure Rank minimal 1.", en: "Until 29 December. A web event: its missions give Primogems and vouchers for a prize draw. Needs Adventure Rank 1." },
+        { nama: t("Senandung Angin dan Nama Bunga", "The Wind's Refrain, the Flower's Name"), id: "Mulai 31 Desember, 09.00. Selesaikan target tantangannya untuk senjata eksklusif Blazing Lionfang (Claymore), Primogem, dan Crown of Insight.", en: "From 31 December, 10:00. Complete its challenge objectives for the event-exclusive weapon Blazing Lionfang (Claymore), Primogems and Crown of Insight." },
         { nama: t("Dunia yang Ia Cintai", "The World She Loves"), id: "Sampai 26 Januari, 13.59. Tamatkan Quest Archon-nya sebelum itu untuk Primogem dan bahan karakter tambahan. Adventure Rank minimal 18.", en: "Until 26 January, 14:59. Finish the Archon Quest before then for extra Primogems and character materials. Needs Adventure Rank 18." },
         { nama: t("Tempat Akar Kristal Tumbuh Mendalam", "Where Kristall Roots Run Deep"), id: "Sampai 26 Januari, 13.59. Misi eksplorasi Novokitezhgrad dan Wingspan Peak, dengan tambahan Primogem ×400.", en: "Until 26 January, 14:59. Exploration missions in Novokitezhgrad and Wingspan Peak, with an extra Primogems ×400." },
         { nama: t("Perjalanan Menempa Diri Tanpa Henti", "To Temper Thyself and Journey Far"), id: "Sampai 25 Januari, 02.59. Selesaikan target harian 5 hari seminggu selama 8 minggu untuk satu Stella Fortuna karakter pilihan dari daftar eventnya. Karakternya harus sudah kamu punya. Adventure Rank minimal 14.", en: "Until 25 January, 03:59. Meet the daily goals 5 days a week for 8 weeks to earn one Stella Fortuna for a character you choose from the event's list. You must already own that character. Needs Adventure Rank 14." },
@@ -462,13 +464,14 @@ export default {
     },
     {
       judul: t("Event Permohonan Versi 7.3", "Version 7.3 Event Wishes"),
-      ket: t("Dari pengumuman Permohonan di dalam game. Jam server Asia, dalam WIB.", "From the in-game Wish notices. Times are server time."),
+      ket: t("Dari pengumuman Permohonan di dalam game dan situs resminya. Jam server Asia, dalam WIB.", "From the in-game Wish notices and the official website. Times are server time."),
       baris: [
         { nama: "Anastasya (Cryo, Bow)", id: "Fajar Menyibak Malam Abadi, sampai 5 Januari, 16.59. Senjata khasnya Silverdawn.", en: "Darkest Night Turns to Dawn, until 5 January, 17:59. Signature weapon: Silverdawn." },
         { nama: "Danica (Electro, Claymore)", id: "Upacara di Bawah Gemintang, sampai 5 Januari, 16.59. Senjata khasnya Torrents of Spring.", en: "In the Pale Star's Service, until 5 January, 17:59. Signature weapon: Torrents of Spring." },
-        { nama: t("Karakter 4★ dengan peluang lebih besar", "Boosted 4★ characters"), id: "Alyosha, Layla, dan Sucrose.", en: "Alyosha, Layla and Sucrose." },
-        { nama: t("Senjata 4★ dengan peluang lebih besar", "Boosted 4★ weapons"), id: "Breezeborne Refrain, Lion's Roar, Rainslasher, Favonius Lance, dan Sacrificial Fragments.", en: "Breezeborne Refrain, Lion's Roar, Rainslasher, Favonius Lance and Sacrificial Fragments." },
-        { nama: t("Paruh kedua", "Second half"), id: "Menurut wiki komunitas, Nicole dan Varka mulai 5 Januari. Belum ada di pengumuman resminya.", en: "According to the community wiki, Nicole and Varka from 5 January. Not in an official notice yet." },
+        { nama: "Nicole (Pyro, Catalyst)", id: "Lamunan Mimpi Malaikat, 5 Januari, 17.00 sampai 26 Januari, 13.59. Senjata khasnya Angelos' Heptades.", en: "Angel's Reverie, 5 January, 18:00 to 26 January, 14:59. Signature weapon: Angelos' Heptades." },
+        { nama: "Varka (Anemo, Claymore)", id: "Seruan Kemenangan Angin Utara, 5 Januari, 17.00 sampai 26 Januari, 13.59. Senjata khasnya Gest of the Mighty Wolf.", en: "The Northerly Wind's Song of Triumph, 5 January, 18:00 to 26 January, 14:59. Signature weapon: Gest of the Mighty Wolf." },
+        { nama: t("Karakter 4★ dengan peluang lebih besar", "Boosted 4★ characters"), id: "Sampai 5 Januari: Alyosha, Layla, dan Sucrose. Sesudahnya: Prune, Thoma, dan Noelle.", en: "Until 5 January: Alyosha, Layla and Sucrose. After that: Prune, Thoma and Noelle." },
+        { nama: t("Senjata 4★ dengan peluang lebih besar", "Boosted 4★ weapons"), id: "Sampai 5 Januari: Breezeborne Refrain, Lion's Roar, Rainslasher, Favonius Lance, dan Sacrificial Fragments. Sesudahnya: The Alley Flash, Wine and Song, Alley Hunter, Favonius Greatsword, dan Dragon's Bane.", en: "Until 5 January: Breezeborne Refrain, Lion's Roar, Rainslasher, Favonius Lance and Sacrificial Fragments. After that: The Alley Flash, Wine and Song, Alley Hunter, Favonius Greatsword and Dragon's Bane." },
       ],
     },
     {

@@ -26,7 +26,7 @@ export default {
   },
   gambarMilik: "Hexagon Development Community",
   gambarAsal: t("dari halaman dan event resminya di Roblox", "comes from its official Roblox page and events"),
-  diperbarui: "2026-12-31T05:24:00Z",
+  diperbarui: "2026-12-31T15:57:00Z",
   ringkas: t(
     "Evade adalah game horor parkour di Roblox dari Hexagon Development Community. Kamu bertahan hidup dari kejaran Nextbots dengan bergerak cepat, memakai alat, dan menghidupkan kembali teman yang tumbang. Gamenya rilis 4 Agustus 2022 dan sudah dikunjungi lebih dari 9,6 miliar kali.",
     "Evade is a horror parkour game on Roblox by Hexagon Development Community. You survive the Nextbots chasing you by moving fast, using tools and reviving teammates who go down. It was released on 4 August 2022 and has passed 9.6 billion visits.",
@@ -34,8 +34,8 @@ export default {
   mendatang: [
     {
       sampai: "2027-01-01T10:00:00Z",
-      id: ["New Years Live Event, 31 Desember 17.00 WIB sampai 1 Januari 17.00 WIB", "Tiap jam ada live event dengan hitung mundur Tahun Baru. Kumpulkan Gifts selama event untuk currency dan item tambahan. Ada juga badge."],
-      en: ["New Years Live Event, 31 December 10:00 UTC to 1 January 10:00 UTC", "A live event with a New Year countdown happens every hour. Collect Gifts during it for extra currency and items. There is also a badge."],
+      id: ["New Years Live Event, 31 Desember 17.00 WIB sampai 1 Januari 17.00 WIB", "Tiap jam ada live event dengan hitung mundur Tahun Baru. Kumpulkan Gifts selama event untuk currency dan item tambahan. Ada juga badge. Event ini tidak ada di server Pro, jadi masuk lewat mode biasa atau mode lain."],
+      en: ["New Years Live Event, 31 December 10:00 UTC to 1 January 10:00 UTC", "A live event with a New Year countdown happens every hour. Collect Gifts during it for extra currency and items. There is also a badge. The event is not available in Pro servers, so join the regular mode or any other gamemode."],
     },
     {
       sampai: "2027-01-02T23:00:00Z",
