@@ -263,7 +263,10 @@ test("Snipe For Animals: kode resmi ada di riwayat update, yang ditandai EXPIRED
   const { kodeDiscord } = await import("../../worker/src/sources/discord-resmi.mjs");
   const id = "snipe-for-animals", c = Object.fromEntries(semuaCatatan())[id], ditulis = c.update.flatMap((u) => u.kode), manual = pesanManual().filter((p) => p.game === id);
   assert.deepEqual([...ditulis].sort(), manual.flatMap((p) => p.kode.map((k) => k.code)).sort());
-  const { aktif, mati } = kodeDiscord({ pesan: [] }, { platform: "roblox", now: Date.parse("2026-12-21T07:30:00Z"), manual });
+  // Keadaan 21-22 Des; kode yang diumumkan sesudahnya (NEWYEAR, 31 Des, 24 jam) dicek terpisah.
+  const { aktif, mati } = kodeDiscord({ pesan: [] }, { platform: "roblox", now: Date.parse("2026-12-21T07:30:00Z"), manual: manual.filter((p) => p.waktu < "2026-12-23") });
+  const newyear = (now) => { const h = kodeDiscord({ pesan: [] }, { platform: "roblox", now: Date.parse(now), manual }); return [h.aktif.get(id), h.mati].map((d) => (d ?? []).some((k) => k.code === "NEWYEAR")); };
+  assert.deepEqual([newyear("2027-01-01T16:15:00Z"), newyear("2027-01-01T16:16:00Z")], [[true, false], [false, true]]);
   assert.deepEqual(aktif.get(id).map((k) => k.code).sort(), ["GUNDRIP", "KING", "R4NG3"]);
   assert.deepEqual(mati.map((k) => k.code).sort(), ["100KCCU", "CRIMSON", "GOBLINS12", "NEWZONE", "WINTERISCOMING"]);
   // Pesan aslinya juga ada di feed, dan di sana hadiahnya terbaca "5 min": entri tangan yang menang.
