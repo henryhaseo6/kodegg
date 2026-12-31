@@ -6,7 +6,7 @@
 // (field identitas berganti nama) TIDAK LAGI SENYAP.
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { saringSusulan } from "../video/susulan.mjs";
+import { gelombangLanjut, saringSusulan } from "../video/susulan.mjs";
 
 /** Kandidat jalur kode-baru: game yang serentak baru masuk katalog DAN membawa
  *  kode baru — satu-satunya bentuk yang memenuhi syarat kedua jalur sekaligus. */
@@ -68,4 +68,12 @@ test("kandidat tanpa field identitas → saringan berteriak, bukan diam", () => 
 test("masukan kosong/null tidak melempar (dipanggil di jalur upload)", () => {
   assert.deepEqual(saringSusulan(null, null), []);
   assert.deepEqual(saringSusulan(undefined, [kandidat("a")]), []);
+});
+
+test("gelombang berikutnya tak pernah mengulang game yang sudah dipilih run ini, walau penyusunnya terus menawarkannya", async () => {
+  // 30 Des 2026: Roll Knights to Fight terbit 14 kali, sekali di tiap gelombang.
+  const terpakai = [kandidat("chicken-farm"), susul("roll-knights-to-fight")], ambil = async () => [susul("roll-knights-to-fight"), susul("baru")];
+  assert.deepEqual((await gelombangLanjut(terpakai, ambil)).map((c) => c.id), ["baru"]);
+  assert.deepEqual(await gelombangLanjut(terpakai, ambil), [], "gelombang ketiga juga tidak");
+  assert.deepEqual(terpakai.map((c) => c.id), ["chicken-farm", "roll-knights-to-fight", "baru"]);
 });

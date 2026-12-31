@@ -3,6 +3,7 @@ import assert from "node:assert/strict";
 import { test } from "node:test";
 import { barisBatas, kutip, pembuatBukti } from "../video/bukti-kode.mjs";
 import { UMUR_MS, kodeDitahan, kodeTampil, kunciGame, pilahIzin, segarkanMobile, segarkanRoblox, sidik, susunAntrean, terapkanPutusan, titipan, titipanPromo, titipanSemua } from "../video/antre-cek.mjs";
+import { kodeSusulan } from "../video/kode-deskripsi.mjs";
 
 const T = Date.parse("2026-12-25T12:00:00Z");
 const k = (code, reward = "", x = {}) => ({ code, reward, ...x });
@@ -61,6 +62,27 @@ test("semua kode baru ditahan → tak ada video; video semua-kode tetap terbit t
   // Sisa kode barunya sudah pernah divideokan → sama saja tak ada video.
   const dua = kandidat({ newCodes: [k("XMAS", "3x Luck"), k("PERNAH")] });
   assert.equal(pilahIzin([dua], izinDari(dua, { ok: "semua", tahan: ["XMAS"] }), (_, nc) => nc.code !== "PERNAH").batal.length, 1);
+});
+
+test("kode yang ditahan bukan alasan membuat video semua-kode lagi", () => {
+  // 30 Des 2026: UPDATE2 (Roll Knights to Fight) ditahan → tak pernah ditandai → gamenya terbit 14 kali dalam satu run.
+  const posted = new Set(), sudah = (code) => posted.has(code), aktif = [k("KNIGHTS", "Wooden Chest"), k("UPDATE2", "1 Lucky Whee")];
+  const susulan = (x = {}) => {
+    const p = kodeSusulan({ aktif, sudah, pernahVideo: posted.size > 0, ...x });
+    return p && kandidat({ newCodes: [], displayCodes: p.kode, allCodes: p.tandai, picu: p.picu, allMode: true, backlog: true });
+  };
+  const izin = izinDari(susulan(), { ok: "semua", tahan: ["UPDATE2"] });
+  const [video] = pilahIzin([susulan()], izin).lolos;
+  assert.deepEqual(video.displayCodes.map((n) => n.code), ["KNIGHTS"]);
+  for (const code of video.allCodes) posted.add(code);
+  assert.ok(susulan(), "UPDATE2 masih belum tertandai");
+  assert.deepEqual([pilahIzin([susulan()], izin).lolos.length, pilahIzin([susulan()], izin).batal.length], [0, 1]);
+  // Kode lain yang belum pernah divideokan, atau UPDATE2 yang datanya dibetulkan, tetap memicu.
+  aktif[1] = k("UPDATE2", "1 Lucky Wheel");
+  assert.equal(pilahIzin([susulan()], izin).tunggu.length, 1);
+  // Impor game baru (tanpa `picu`): aturan yang sama, dibaca dari catatan sudah-divideokan.
+  const impor = kandidat({ allMode: true }), izinImpor = izinDari(impor, { ok: ["LAMA"], tahan: ["XMAS"] });
+  assert.equal(pilahIzin([impor], izinImpor, (_, nc) => nc.code === "XMAS").batal.length, 1);
 });
 
 test("kandidat tanpa kartu kode tak pernah dianggap sudah diperiksa", () => {

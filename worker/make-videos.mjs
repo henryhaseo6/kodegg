@@ -17,7 +17,7 @@ import { UNIT_PER_VIDEO, unitSisa, sisaPlaylist, PLAYLIST_HARIAN, ringkas as rin
 import { gameSlug } from "./src/games.mjs";
 import { bacaRoblox, bacaArsip } from "./src/roblox-store.mjs";
 import { simpanPending, buangPending, semuaPending, siapDicoba, tundaPending } from "./video/pending-thumbs.mjs";
-import { saringSusulan } from "./video/susulan.mjs";
+import { gelombangLanjut, saringSusulan } from "./video/susulan.mjs";
 import { pilahIzin, segarkanMobile, segarkanRoblox, susunAntrean, titipan, titipanPromo, titipanSemua } from "./video/antre-cek.mjs";
 import { pembuatBukti } from "./video/bukti-kode.mjs";
 import { PENGUMUMAN_MANUAL } from "./src/pengumuman-manual.mjs";
@@ -1088,7 +1088,7 @@ async function buildBacklog(state, batas) {
       // duplikat (A Dusty Trip, Build A Boat For Treasure, My Avatar, Realistic
       // Street Soccer, Tower Defense Simulator).
       allCodes: [...new Set([...pilih.tandai, ...active.flatMap((c) => (c.ejaan ? [c.code, c.ejaan] : [c.code]))])],
-      allMode: true, backlog: true, kodeResmi: active.filter((c) => c.resmi).map((c) => c.code),
+      picu: pilih.picu, allMode: true, backlog: true, kodeResmi: active.filter((c) => c.resmi).map((c) => c.code),
       // SENGAJA TANPA tandaiBaru — video borongan TIDAK BOLEH memasang badge/[NEW]
       // (keputusan 12 Agu 2026). Alasannya bukan estetika: game borongan justru
       // yang baru MASUK pantauan kita, jadi kode lamanya berulang kali ber-firstSeen
@@ -1459,8 +1459,8 @@ async function main() {
   //
   // Sekarang: render satu gelombang, periksa sisa kuota, susun ulang daftar
   // borongan, lanjut sampai kuota habis. Daftarnya memang diturunkan ulang tiap
-  // kali (bukan diantrikan), jadi gelombang berikutnya otomatis tak mengulang
-  // yang barusan — tandanya sudah ditulis ke state tiap video selesai.
+  // kali (bukan diantrikan). Yang barusan terbit tak terulang karena dua hal:
+  // tandanya di state, dan daftar `terpakai` di bawah.
   //
   // Tiga rem, dan ketiganya perlu:
   //   kuota    — tujuan utamanya; berhenti tepat saat habis
@@ -1470,6 +1470,7 @@ async function main() {
   const MENIT_MAX = Number(process.env.VIDEO_MAX_MENIT || 40);
   const mulaiMs = Date.now();
   let gelombang = 1;
+  const terpakai = [...candidates]; // game yang sudah dipilih run ini tak boleh terpilih lagi (gelombangLanjut)
   let sudahRender = 0; // laju render dihitung darinya → ukuran gelombang berikutnya
   while (picks.length) {
   for (const c of picks) {
@@ -1721,7 +1722,7 @@ async function main() {
       })();
       const muatSebelumReset = Math.max(0, Math.floor((kePT00 - perVideo) / Math.max(0.2, perVideo)));
       const jatah = Math.min(remaining, RENDER_MAX, muatWaktu, muatSebelumReset);
-      const lanjut = jatah > 0 ? (await kumpulkanSusulan(state, jatah, kumpulan.tunggu)).siap : [];
+      const lanjut = jatah > 0 ? await gelombangLanjut(terpakai, async (sudah) => (await kumpulkanSusulan(state, jatah, [...sudah, ...kumpulan.tunggu])).siap) : [];
       if (lanjut.length) {
         gelombang += 1;
         picks = lanjut;

@@ -41,6 +41,10 @@ export function kodeTampil(c) {
  *   lolos  = semua kode yang tampil sudah diputuskan; yang ditahan editor sudah dikeluarkan
  *   tunggu = ada kode yang belum diperiksa
  *   batal  = tak ada lagi yang layak divideokan sesudah kode yang ditahan dikeluarkan
+ *
+ * Kode yang ditahan tak pernah ditandai "sudah divideokan", jadi ia tak boleh menjadi alasan membuat
+ * video, termasuk video semua-kode. 30 Des 2026: UPDATE2 (Roll Knights to Fight) ditahan, gamenya
+ * terus dianggap perlu video, dan terbit 14 kali dalam satu run.
  * @param {(c: object, nc: object) => boolean} pemicu  kode baru ini belum pernah divideokan
  */
 export function pilahIzin(kandidat, izin, pemicu = () => true) {
@@ -58,7 +62,10 @@ export function pilahIzin(kandidat, izin, pemicu = () => true) {
       // Yang ditahan tak ikut ditandai "sudah divideokan": kalau datanya dibetulkan, ia masih bisa tampil.
       ...(c.allCodes ? { allCodes: c.allCodes.filter((k) => !buang.has(k)) } : {}),
     };
-    const layak = x.displayCodes.length > 0 && (x.allMode || x.newCodes.some((nc) => pemicu(x, nc)));
+    const perlu = c.picu ? c.picu.some((k) => !buang.has(k)) // susulan (kodeSusulan)
+      : x.allMode && x.allCodes ? x.allCodes.some((code) => pemicu(x, { code }))
+      : x.allMode || x.newCodes.some((nc) => pemicu(x, nc));
+    const layak = x.displayCodes.length > 0 && perlu;
     (layak ? lolos : batal).push(x);
   }
   return { lolos, tunggu, batal };
