@@ -2,7 +2,7 @@
 // #official-links Discord resminya (21 Nov sampai 19 Des 2026, diekspor pemilik situs 21 Des 2026; kodenya di
 // worker/src/pengumuman-manual.mjs), serta deskripsi, event, dan badge resminya di Roblox (API publik, 21 Des 2026).
 // Ditambah #sub-announcements 23 Des, Candy Cane Drive dari #announcements 25 Des, serta Golden Week dari #announcements 27 Des
-// dan event resminya di Roblox (27 Des 2026), dan dua kode di #codes 26 Des. Bagian Natal dibiarkan sebagai arsip, ditandai sudah selesai.
+// dan event resminya di Roblox (27 Des 2026), dan kode di #codes 26 dan 31 Des. Bagian Natal dibiarkan sebagai arsip, ditandai sudah selesai.
 //
 // Yang sudah selesai ditulis sebagai sudah selesai: Golden Sun digantikan Blizzard (Update 2), dan Frost Machine pergi 19 Des.
 // Nama hewan, senjata, telur, stage, dan rarity verbatim. "8 AM New York time" = 13.00 UTC di musim dingin = 20.00 WIB.
@@ -31,10 +31,10 @@ export default {
       "Golden Chest and Goblin Gold Mine times, Goblin Shop, Gold Eggs, Daily Quests, mutations, stages and the Christmas archive.",
     ),
   },
-  diperbarui: "2026-12-28T16:39:00Z",
+  diperbarui: "2026-12-31T17:27:00Z",
   ringkas: t(
-    "Snipe For Animals adalah simulator di Roblox dari Marde Studios. Kamu menembak hewan dari sejauh mungkin, menaruhnya di pen untuk menghasilkan uang, lalu membeli senjata yang lebih bagus. Gamenya dibuat 14 November 2026 dan sudah dikunjungi 335 juta kali. Kodenya memberi boost singkat atau Lucky Snipe, dan kebanyakan cepat mati.",
-    "Snipe For Animals is a Roblox simulator by Marde Studios. You snipe animals from as far away as you can, keep them in your pen to earn money, then buy better guns. The game was created on 14 November 2026 and has passed 335 million visits. Its codes give a short boost or a Lucky Snipe, and most of them expire quickly.",
+    "Snipe For Animals adalah simulator di Roblox dari Marde Studios. Kamu menembak hewan dari sejauh mungkin, menaruhnya di pen untuk menghasilkan uang, lalu membeli senjata yang lebih bagus. Gamenya dibuat 14 November 2026 dan sudah dikunjungi 335 juta kali. Kodenya memberi boost singkat, Lucky Snipe, atau Mystery Egg, dan kebanyakan cepat mati.",
+    "Snipe For Animals is a Roblox simulator by Marde Studios. You snipe animals from as far away as you can, keep them in your pen to earn money, then buy better guns. The game was created on 14 November 2026 and has passed 335 million visits. Its codes give a short boost, a Lucky Snipe or a Mystery Egg, and most of them expire quickly.",
   ),
   mendatang: [
     {
@@ -178,6 +178,9 @@ export default {
     en: ["Summarised from the announcements on the", "official Snipe For Animals Discord"],
   },
   update: [
+    { waktu: "2026-12-31T16:15:00Z", kode: ["NEWYEAR"], url: "https://discord.com/channels/1573670144268574863/1576250868943290388/1588229166988398633",
+      id: ["Kode NEWYEAR dan TIMELESS", "NEWYEAR memberi Mystery Egg dan berlaku 24 jam, sampai 1 Januari pukul 23.15 WIB. TIMELESS memberi 2x Money selama 5 menit, dan developer tidak menulis batas waktunya."],
+      en: ["The NEWYEAR and TIMELESS codes", "NEWYEAR gives a Mystery Egg and lasts 24 hours, until 1 January at 16:15 UTC. TIMELESS gives 2x Money for 5 minutes, and the developer did not give an end date."] },
     { waktu: "2026-12-27T14:29:00Z", besar: true, kode: [], url: "https://discord.com/channels/1573670144268574863/1573674628704894986/1586752920219815937",
       id: ["The Golden Week Update", "Natal selesai dan para Goblin mengambil alih, dengan Golden Chest, Goblin Gold Mine, dan Gold Eggs."],
       en: ["The Golden Week Update", "Christmas is over and the Goblins have taken over, with the Golden Chest, the Goblin Gold Mine and Gold Eggs."],
