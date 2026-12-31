@@ -1,6 +1,6 @@
 // Catatan KodeGG untuk Kizuna (Roblox, grup Kizuna High 206710124). Bahan: #announcements, #sub-announcements, #update-logs, dan #rules
 // Discord resminya (10 Agu sampai 22 Des 2026, diekspor pemilik situs 22 Des 2026; kodenya di worker/src/pengumuman-manual.mjs), screenshot
-// kizunahigh.com/codes (22 Des 2026), trailer resmi di Discord-nya, serta deskripsi, badge, dan event resminya di Roblox. Class of '26: #update-logs 26 Des 2026, 21:33 sampai 21:47 UTC. Jadwal graduation dan Year of the Goat: #announcements 29 Des 2026, 13:35 UTC.
+// kizunahigh.com/codes (22 Des 2026), trailer resmi di Discord-nya, serta deskripsi, badge, dan event resminya di Roblox. Class of '26: #update-logs 26 Des 2026, 21:33 sampai 21:47 UTC. Jadwal graduation dan Year of the Goat: #announcements 29 Des 2026, 13:35 UTC. Isi Year of the Goat: #update-logs 31 Des 2026, 20:02 sampai 20:08 UTC.
 //
 // kizunahigh.com menolak bot, jadi tidak dibaca otomatis; halaman /board/ di sana hanya disebut, tidak disalin. Banner event Update 4,
 // Update 5, dan Class of '26 memakai foto atlet sungguhan, jadi tidak dipakai. Rarity style hanya untuk yang disebut di catatan update.
@@ -17,14 +17,19 @@ export default {
       "Every Kizuna update since launch: the town, apartments, paintball, ice skating, new fighting styles, and their codes.",
     ),
     panduan: t(
-      "Panduan Kizuna: rarity fighting style, cara grab dan dropkick, cara mencari yen, safe job, event Natal, dan badge langka.",
-      "Kizuna guide: fighting style rarities, grabs and dropkicks, ways to earn yen, the safe job, Christmas, and the rarest badges.",
+      "Panduan Kizuna: rarity fighting style, cara grab dan dropkick, cara mencari yen, safe job, rc car, kite, dan badge langka.",
+      "Kizuna guide: fighting style rarities, grabs and dropkicks, earning yen, the safe job, rc cars, kites, and the rarest badges.",
     ),
   },
   gambarMilik: "Kizuna High",
   gambarAsal: t("dari halaman resminya di Roblox dan trailer resmi di Discord-nya", "comes from its official Roblox page and the official trailers on its Discord"),
-  diperbarui: "2026-12-29T14:24:00Z",
+  diperbarui: "2026-12-31T20:26:00Z",
   revisi: [
+    {
+      waktu: "2026-12-31T20:26:00Z", di: ["panduan"],
+      id: "Dibetulkan: sejak Year of the Goat, surfing dibuka lagi, ice rink dan event Natal sudah hilang, dan Peek-a-boo memakai momentum bar. Ditambah: rc car, kite, dan stargazing.",
+      en: "Corrected: since Year of the Goat, surfing is open again, the ice rink and Christmas event are gone, and Peek-a-boo runs on a momentum bar. Added: rc cars, kites and stargazing.",
+    },
     {
       waktu: "2026-12-29T14:24:00Z", di: ["update"],
       id: "Dibetulkan: graduation night berjalan 3 kali, dengan hitung mundur 1 Januari pukul 06.00, 10.00, dan 12.00 WIB. Tadinya cuma tertulis satu jadwal, pukul 11.54 WIB.",
@@ -37,14 +42,9 @@ export default {
   ),
   mendatang: [
     {
-      sampai: "2026-12-31T20:00:00Z",
-      id: ["Update Year of the Goat, 1 Januari pukul 03.00 WIB", "Update terakhir untuk 2026, keluar 3 jam sebelum hitung mundur graduation night yang pertama. Isinya belum diumumkan."],
-      en: ["Year of the Goat update, 31 December at 20:00 UTC", "The last update of 2026, out 3 hours before the first graduation night countdown. Its contents have not been announced."],
-    },
-    {
       sampai: "2027-01-01T05:00:00Z",
-      id: ["Graduation night 3 kali, 1 Januari pukul 06.00, 10.00, dan 12.00 WIB", "Itu jam hitung mundur ke 2027 untuk Paris, Rio, dan New York. Masuk game 10 menit sebelumnya, karena graduation dimulai lebih dulu. Kamu butuh 10 class untuk dipanggil ke panggung. Ada penghargaan untuk club teratas dan pemegang rekor. Match dan fight berhenti selama acara, dan tidak ada yang kehilangan rating."],
-      en: ["Graduation night runs 3 times: 31 December at 23:00 UTC, then 1 January at 03:00 and 05:00 UTC", "Those are the countdowns to 2027 for Paris, Rio and New York. Be in the game 10 minutes before, because graduation starts first. You need 10 classes to get called up on stage. There are awards for the top clubs and record holders. Matches and fights stop while it is on, and nobody loses rating."],
+      id: ["Graduation night 3 kali, 1 Januari pukul 06.00, 10.00, dan 12.00 WIB", "Itu jam hitung mundur ke 2027 untuk Paris, Rio, dan New York. Masuk game 10 menit sebelumnya, karena graduation dimulai lebih dulu. Kamu butuh 10 class untuk dipanggil ke panggung. Ada penghargaan untuk club teratas dan pemegang rekor. Match dan fight berhenti selama acara, dan tidak ada yang kehilangan rating. Developer menulis 2x berlaku di semua graduation live event."],
+      en: ["Graduation night runs 3 times: 31 December at 23:00 UTC, then 1 January at 03:00 and 05:00 UTC", "Those are the countdowns to 2027 for Paris, Rio and New York. Be in the game 10 minutes before, because graduation starts first. You need 10 classes to get called up on stage. There are awards for the top clubs and record holders. Matches and fights stop while it is on, and nobody loses rating. The developer says 2x is on for all of the graduation live events."],
     },
     {
       sampai: "2027-01-01T05:00:00Z",
@@ -53,6 +53,7 @@ export default {
     },
   ],
   ejaan: [
+    { kode: "HAPPYNEWYEARS", id: "YEARS dengan huruf S di belakang", en: "YEARS ends with an S" },
     { kode: "LATECHRISTMAS", id: "LATE lalu CHRISTMAS, huruf besar semua, tanpa spasi", en: "LATE then CHRISTMAS, all capitals, no spaces" },
   ],
   ditolak: t(
@@ -66,7 +67,7 @@ export default {
       kolom: { id: ["Style", "Rarity", "Ciri khasnya", "Sejak"], en: ["Style", "Rarity", "What it does", "Since"] },
       data: {
         id: [
-          ["Peek-a-boo", "Mythic", "Kenai crit untuk menaikkan tahapnya, dari pukulan melompat, lalu hook, sampai dempsey roll", "Class of '26"],
+          ["Peek-a-boo", "Mythic", "Memakai momentum bar. Isi dengan parry, atau menghindar lalu langsung membalas. Makin penuh, makin besar crit-nya. Tahan crit di setengah bar atau lebih untuk dempsey roll", "Class of '26"],
           ["Swagger", "Mythic", "Hindari serangan dan kenai crit tanpa terpukul untuk mengisi 3 bintang. 2 bintang memberi barrage satu tangan, 3 bintang flurry dua tangan", "Update 4"],
           ["Sambo", "Legendary", "Crit-nya grab yang membanting, lalu swing untuk melempar. Pukul penggunanya untuk melepaskan korban", "Update 3"],
           ["Krav Maga", "Legendary", "Crit-nya menjatuhkan siapa pun yang HP-nya 30% atau kurang", "Update 2"],
@@ -76,10 +77,10 @@ export default {
           ["Kune Do", "Epic", "Crit-nya melompat dan menendang lawan jauh ke seberang", "Update 3"],
           ["Taekkyeon", "Epic", "Guard menyapu dan crit dua tendangan", "Update 2"],
           ["Savate", "Rare", "Satu jab diikuti tiga tendangan, dan crit berupa tendangan tinggi", "Class of '26"],
-          ["Brawler", "Common", "Pukulan berat yang lambat, dan crit berupa ayunan besar", "Class of '26"],
+          ["Brawler", "Common", "Pukulan berat, dan crit berupa ayunan besar. Sejak Year of the Goat keduanya keluar lebih cepat, tapi pukulannya sedikit lebih lemah", "Class of '26"],
         ],
         en: [
-          ["Peek-a-boo", "Mythic", "Land its crit to move it up a stage, from a leaping punch to hooks to the dempsey roll", "Class of '26"],
+          ["Peek-a-boo", "Mythic", "Runs on a momentum bar. Fill it with a parry, or slip a hit and punch right back. The fuller it is, the bigger the crit. Hold the crit at half a bar or more to dempsey roll", "Class of '26"],
           ["Swagger", "Mythic", "Dodge and land crits without getting hit to fill 3 stars. 2 stars give a one hand barrage, 3 stars a two hand flurry", "Update 4"],
           ["Sambo", "Legendary", "Its crit is a grab that slams, and a swing throws them. Hit the grappler to break it", "Update 3"],
           ["Krav Maga", "Legendary", "Its crit drops anyone at 30% HP or less", "Update 2"],
@@ -89,7 +90,7 @@ export default {
           ["Kune Do", "Epic", "Its crit leaves the ground and kicks them across the street", "Update 3"],
           ["Taekkyeon", "Epic", "A sweeping guard and a two kick crit", "Update 2"],
           ["Savate", "Rare", "A jab into three kicks, and a high kick for the crit", "Class of '26"],
-          ["Brawler", "Common", "Slow heavy punches and a big swing for the crit", "Class of '26"],
+          ["Brawler", "Common", "Heavy punches and a big swing for the crit. Since Year of the Goat both come out faster, but the punches hit a bit softer", "Class of '26"],
         ],
       },
     },
@@ -126,7 +127,7 @@ export default {
   angka: [
     {
       judul: t("Dasar berkelahi", "Fighting basics"),
-      ket: t("Aturan terbaru sampai update Class of '26.", "The latest rules up to the Class of '26 update."),
+      ket: t("Aturan terbaru sampai update Year of the Goat.", "The latest rules up to the Year of the Goat update."),
       baris: [
         { nama: t("Parry dan block", "Parry and block"), id: "Sejak Class of '26, parry kembali seperti sebelum update 19 Desember, dan hitbox juga kembali seperti dulu. Kalau kamu menahan block saat stun, block-nya langsung naik begitu stun selesai.", en: "Since Class of '26, parrying is back to how it was before the 19 December update, and hitboxes are back to how they used to be. Hold block while you are stunned and it goes up as soon as the stun ends." },
         { nama: "Grab", id: "Angkat tangan, lalu grab orang di depanmu. Grab menembus block yang ditahan, dan parry yang pas menghentikannya. Kalau kamu yang kena, 2 pukulan yang pas waktunya melepaskanmu.", en: "Put your fists up and grab someone in front of you. A grab beats a held block, and a timed parry stops it. If you are the one caught, 2 timed hits break you out." },
@@ -135,6 +136,7 @@ export default {
         { nama: "Adrenaline", id: "Menyala saat 2 orang atau lebih mengeroyokmu. Makin besar damage yang kamu terima, makin besar pemulihannya. Terisi lagi dalam 60 detik.", en: "Kicks in when 2 or more people gang up on you. The more damage you took, the more it heals. It recharges in 60 seconds." },
         { nama: "Grip", id: "Sekarang stat sendiri yang di-roll di halaman pribadi. Sebelum itu semua style memakai grip dasar. Update 5 menambah 5 grip baru.", en: "Now its own stat, rolled on your personal page. Until you roll one, every style uses the basic grip. Update 5 added 5 new ones." },
         { nama: t("Jangkauan dan serangan meleset", "Reach and missed attacks"), id: "Sejak Class of '26, tangan kosong, bat, dan gitar menjangkau jarak yang sama di tiap swing. Flurry atau chained crit yang meleset atau di-block membuatmu terbuka lebih lama.", en: "Since Class of '26, fists, the bat and the guitar reach the same distance on every swing. Missing a flurry or chained crit, or having it blocked, leaves you open for longer." },
+        { nama: "Lao Kuen", id: "Sejak Year of the Goat, tiap crit salinan yang kena menambah 10% kekuatan crit salinanmu, sampai 50%. Bonusnya hilang saat kamu jatuh atau fight-nya selesai, dan tidak berlaku untuk crit salinan Swagger dan Peek-a-boo.", en: "Since Year of the Goat, copied crits hit 10% harder for each one you land, up to 50%. The bonus wears off when you go down or the fight ends, and copied Swagger and Peek-a-boo crits do not get it." },
         { nama: t("Warna pukulan", "Hit colours"), id: "Biru untuk pukulan biasa, merah untuk charged hit, crit, dan counter.", en: "Blue for normal hits, red for charged hits, crits and counters." },
       ],
     },
@@ -181,7 +183,7 @@ export default {
         { nama: "Last bus", id: "Sampai 12 pemain terjebak di desa dengan bus rusak dan satu pelaku. Kerjakan errand untuk memperbaiki bus, cari bukti, gelar sidang di bawah desa, lalu pergi sebelum 20:00. Buka di phone, game table, atau komputer. Teman sekelas mengisi kursi kosong, jadi kamu bisa main sendirian.", en: "Up to 12 of you are stuck in a village with a broken bus and a culprit. Run errands to fix the bus, find evidence, hold court under the town and leave before 20:00. Play it on your phone, at a game table or on a computer. Classmates fill the empty seats, so you can play alone." },
         { nama: "Tennis", id: "Lapangannya di halaman sekolah, untuk 1v1 atau 2v2. Tahan tombol hit untuk bersiap, lalu lepas saat lingkarannya menutup untuk perfect shot. Tombol soft membuat bola jatuh pendek atau lob. Kalau sendirian, seorang murid jadi lawanmu. Voli sekarang hanya di pantai.", en: "The court is in the school yard, for 1v1 or 2v2. Hold hit to get ready and let go as the ring closes for a perfect shot. The soft button drops it short or lobs it. If you are alone, a student takes the other side. Volleyball is only at the beach now." },
         { nama: "Class games", id: "English, history, math, geography, dan Japanese masing-masing punya game sendiri. Music, P.E., dan literature masuk ke jadwal.", en: "English, history, math, geography and Japanese each have their own game. Music, P.E. and literature join the timetable." },
-        { nama: "School clubs", id: "Ada 10 club di app clubs, dari cooking sampai martial arts. Gabung satu, lalu kumpul sepulang kelas pukul 16:30 di dalam game. Hampir semua kegiatan menaikkan guts, brains, heart, style, atau skill, untukmu dan untuk club yang kamu dirikan.", en: "There are 10 clubs in the clubs app, from cooking to martial arts. Join one and meet after class at 16:30 in-game time. Almost anything you do raises guts, brains, heart, style or skill, for you and for the club you founded." },
+        { nama: "School clubs", id: "Ada 10 club di app clubs, dari cooking sampai martial arts. Gabung satu, lalu kumpul sepulang kelas pukul 16:30 di dalam game. Hampir semua kegiatan menaikkan guts, brains, heart, style, atau skill, untukmu dan untuk club yang kamu dirikan. Sejak Year of the Goat kamu bergabung di pintu club-nya, dan reroll-nya lebih sedikit: tidak ada untuk bergabung, 2 untuk stat rank, dan 10 untuk tiap club rank 3 sampai 5.", en: "There are 10 clubs in the clubs app, from cooking to martial arts. Join one and meet after class at 16:30 in-game time. Almost anything you do raises guts, brains, heart, style or skill, for you and for the club you founded. Since Year of the Goat you join at the club's door, and clubs give fewer rerolls: none for joining, 2 for a stat rank and 10 each for club ranks 3 to 5." },
         { nama: "Gardening", id: "Ada 16 tanaman untuk kotak tanam di atap sekolah atau pot di rumah. Goro menjual benihnya, dan paket bunga biasa muncul di atap sekolah. Buat bouquet, hair clip, dan bracelet, atau beri orang bunga untuk menaikkan bond. Buah dan sayur masuk ke dapurmu.", en: "There are 16 plants to grow in the boxes on the school roof or in pots at home. Goro sells the seeds, and packs of common flowers turn up on the school roof. Make bouquets, hair clips and bracelets, or give someone flowers to grow your bond. Fruit and veg go to your kitchen." },
         { nama: "The shrine", id: "Di bukit kota. Lempar ¥5, bunyikan loncengnya, dan dapatkan ramalan hari itu. Ramalan buruk bisa diikat dan ditinggal di raknya. Di stand-nya ada red envelope untuk diisi yen atau reroll, lalu diberikan ke orang lain.", en: "Up on the town hill. Toss ¥5, ring the bell and get your fortune for the day. Tie a bad one to the rack and leave it there. The stand has red envelopes to fill with yen or rerolls and hand to someone." },
         { nama: "Garden flute", id: "Duduk di teras town garden dan mainkan satu dari 6 lagu, sampai 3 pemain sekaligus.", en: "Sit on the porch of the town garden and play one of 6 songs, up to 3 of you at once." },
@@ -193,27 +195,41 @@ export default {
       ket: t("Harga dalam yen yang disebut di catatan update resmi.", "Prices in yen named in the official update logs."),
       baris: [
         { nama: t("Sepeda", "Bike"), id: "¥29.000 di toko Pico.", en: "¥29,000 at Pico's." },
-        { nama: t("Papan selancar", "Surfboard"), id: "¥10.000 di toko Pico. Surfing ditutup selama laut membeku.", en: "¥10,000 at Pico's. Surfing is off while the sea is frozen." },
-        { nama: t("Sepatu ice skating", "Ice skates"), id: "¥2.500 di rak dermaga, dan jadi milikmu selamanya.", en: "¥2,500 at the rack on the dock, and yours to keep." },
+        { nama: t("Papan selancar", "Surfboard"), id: "¥10.000 di toko Pico.", en: "¥10,000 at Pico's." },
+        { nama: "Rc car", id: "Mulai ¥9.000 di toko Yuzu.", en: "From ¥9,000 at Yuzu's shop." },
+        { nama: "Kite", id: "Mulai ¥600 di toko Hachiro.", en: "From ¥600 at Hachiro's shop." },
+        { nama: "Woodwork", id: "¥4.000 untuk memasang woodwork ruangan asli di seluruh rumahmu.", en: "¥4,000 to put the original room's woodwork through your whole home." },
         { nama: "Pet backpack", id: "¥1.500 di cat cafe Kevin.", en: "¥1,500 at Kevin's cat cafe." },
       ],
     },
     {
-      judul: t("Event Natal", "Christmas event"),
-      ket: t("Sejak update 4.5, 14 Desember.", "Since update 4.5, 14 December."),
+      judul: t("Rc car, kite, dan stargazing", "Rc cars, kites and stargazing"),
+      ket: t("Dari catatan update resmi Year of the Goat.", "From the official Year of the Goat update log."),
       baris: [
-        { nama: "Snowflake", id: "Didapat dari bermain, lempar bola salju, membuat snowman, naik sled, masuk kelas, bekerja, dan arcade.", en: "Earned by playing, snowball hits, snowmen, sled rides, class, jobs and the arcade." },
-        { nama: "Christmas shop", id: "Buka present dengan snowflake untuk aksesori musim dingin. Kalau isinya sudah kamu punya, kamu mendapat snowflake. Class of '26 menambah 2 outfit, winter knit dan silent night.", en: "Open presents with snowflakes for winter accessories. If you already own the item, you get snowflakes back. Class of '26 added 2 outfits, winter knit and silent night." },
-        { nama: t("Present gratis", "Free present"), id: "Satu setiap hari, dan makin besar kalau kamu rajin datang.", en: "One every day, and it grows the more days you come back." },
-        { nama: t("Christmas di toko Goro", "Christmas at Goro's"), id: "Pohon, lampu, wreath, dan dekorasi lain untuk apartemen, sampai 3 Januari jam 22.00 WIB. Class of '26 membawa 9 dekorasi, misalnya sofa sudut merah, karpet bintang, dan fairy lights.", en: "A tree, lights, a wreath and other apartment decor, until 3 January at 15:00 UTC. Class of '26 brought 9 pieces, like a red corner sofa, a star rug and fairy lights." },
-        { nama: "Ice rink", id: "Laut di pantai membeku. Shift untuk boost, spasi untuk lompat, tahan Q untuk berputar.", en: "The sea at the beach froze over. Shift to boost, space to jump, hold Q to twirl." },
+        { nama: "Rc car", id: "Toko Yuzu di kota menjual 6 mobil. Ganti roda, ban, wing, motor, klakson, dan catnya, lalu pasang sampai 24 sticker. Kamu juga bisa mencetak kata sendiri.", en: "Yuzu's shop in town sells 6 cars. Change the wheels, tyres, wing, motor, horn and paint, then put on up to 24 stickers. You can print your own words too." },
+        { nama: t("Balapan rc car", "Rc car races"), id: "Mobilnya bisa dikendarai di mana saja, dengan hop, flip, drift, dan boost. Di dirt track dekat sungai, 4 yang tercepat masuk lap board.", en: "You can drive them anywhere, with hops, flips, drifts and boosts. On the dirt track by the river, the 4 fastest go up on the lap board." },
+        { nama: "Kite", id: "Toko Hachiro ada di dekat red bridge, dengan gurita raksasa di atapnya. Ada 8 kite. Pilih kertas, sticker, ekor, dan talinya, atau gambar sendiri.", en: "Hachiro's shop is by the red bridge, with a giant octopus on the roof. There are 8 kites. Pick the paper, stickers, tail and line, or draw on it yourself." },
+        { nama: t("Memutus tali kite", "Cutting a kite loose"), id: "Silangkan talimu dengan tali pemain lain, lalu tangkap kite yang terbang lepas. Pemiliknya selalu mendapat kite-nya kembali.", en: "Cross someone's line with yours, and catch the ones that fly off. The owner always gets theirs back." },
+        { nama: t("Memilih dan menyimpan", "Picking and packing up"), id: "Tahan tombol takedown (X di PC) untuk memilih kite atau mobil milikmu, dan ketuk untuk menyimpannya. Di HP ada tombol toys.", en: "Hold your takedown key (X on PC) to pick a kite or car you own, and tap it to pack up. Phones have a toys button." },
+        { nama: "Stargazing", id: "Ada 7 teleskop: 2 di atap sekolah dan 5 di kota. Langitnya mengikuti langit asli di atas Tokyo, dengan 22 hal untuk ditemukan. Zoom ke salah satunya dan kamu terbang ke sana.", en: "There are 7 telescopes: 2 on the school roof and 5 around town. It is the real sky over Tokyo, with 22 things to find. Zoom in on one and you fly to it." },
+        { nama: "Surfing", id: "Berbelok untuk menambah kecepatan, pump dengan Shift atau tombol pump, dan lompat di mana saja. Lompat lagi di udara untuk 360. Tidak ada game keseimbangan, dan berbelok tidak bisa menjatuhkanmu.", en: "Carve to build speed, pump with Shift or the pump button, and jump anywhere. Jump again in the air for a 360. There is no balance game, and steering cannot throw you off." },
+      ],
+    },
+    {
+      judul: t("Event Natal", "Christmas event"),
+      ket: t("Sudah selesai sejak update Year of the Goat.", "Over since the Year of the Goat update."),
+      baris: [
+        { nama: t("Yang hilang", "What is gone"), id: "Salju dan barang-barang Natal. Pantainya berpasir lagi, dan sekarang turun hujan, bukan salju. Ice rink-nya juga hilang.", en: "The snow and the Christmas stuff. The beach is sand again, and it rains instead of snowing. The ice rink is gone too." },
+        { nama: t("Hadiahmu", "Your prizes"), id: "Hadiah yang kamu menangkan untuk disimpan ada di wardrobe rumahmu, di bagian prizes.", en: "Prizes you won to keep are in your wardrobe at home, under prizes." },
+        { nama: "Snowflake", id: "Sisa snowflake sudah hilang.", en: "Leftover snowflakes are gone." },
       ],
     },
     {
       judul: t("Apartemen dan pet", "Apartments and pets"),
-      ket: t("Apartemenmu ada di kota. Sejak Class of '26, sekolahnya pindah tepat di sebelah kota.", "Your apartment is in the town. Since Class of '26, the school sits right next to it."),
+      ket: t("Apartemenmu ada di kota.", "Your apartment is in the town."),
       baris: [
-        { nama: "Build mode", id: "Tekan BUILD di decorate mode untuk menggambar ruangan, dinding, dan lantai atas sendiri.", en: "Hit BUILD in decorate mode to draw your own rooms, walls and an upstairs." },
+        { nama: "Build mode", id: "Gambar ruangan, dinding, dan lantai atas sendiri. Sejak Year of the Goat, decorate dan build dibuka dari tab home di intercom.", en: "Draw your own rooms, walls and an upstairs. Since Year of the Goat, you decorate and build from the home tab on the intercom." },
+        { nama: t("Batas furnitur", "Furniture limit"), id: "100 barang per rumah, naik dari 60, dan lebih banyak di rumah yang lebih besar. Barang yang tidak muat lagi ada di storage.", en: "100 pieces per home, up from 60, and more in bigger ones. Anything that does not fit anymore is in your storage." },
         { nama: "Roommate", id: "Teman bisa pindah masuk setelah bond kalian rank 10. Paling banyak 6 roommate.", en: "A friend can move in once your bond hits rank 10. Up to 6 roommates." },
         { nama: "Pet", id: "Adopsi shiba, kucing, puppy, bulldog, atau kelinci di lantai atas cat cafe Kevin. Beri makan, minum, dan ajak main di rumah supaya bisa diajari trik.", en: "Adopt a shiba, cat, puppy, bulldog or rabbit upstairs at Kevin's cat cafe. Keep it fed, watered and played with at home to teach it tricks." },
         { nama: t("Alat musik", "Instruments"), id: "Tab music di toko Goro berisi dua gitar, bass, drum kit, stage keyboard, dan home studio. Semuanya bisa dimainkan di rumah.", en: "The music tab at Goro's has two guitars, a bass, a drum kit, a stage keyboard and a home studio, all playable at home." },
@@ -252,6 +268,13 @@ export default {
     en: ["Summarised from the announcements on the", "official Kizuna Discord"],
   },
   update: [
+    { waktu: "2026-12-31T20:02:50Z", besar: true, kode: [], url: "https://discord.com/channels/1534551286375120979/1534551290552516690/1588286332646461441",
+      id: ["Year of the Goat", "Kota baru dibuka di seberang sungai dari sekolah, bersama rc car, kite, dan stargazing. Musim dinginnya selesai, jadi surfing kembali."],
+      en: ["Year of the Goat", "A new town opened across the river from the school, along with rc cars, kites and stargazing. Winter is over, so surfing is back."],
+      rincian: {
+        id: ["Graduation night: 3 kali di pergantian tahun, dengan film, class photo, dan kembang api. 2x berlaku di semua graduation live event", "Map: kota baru dengan red bridge, dan taman akane riverside di tepi air", "Musim dingin: salju, barang Natal, ice rink, dan sisa snowflake sudah hilang", "Rc car: 6 mobil, dengan balapan di dirt track", "Kite: 8 kite yang bisa kamu hias sendiri", "Stargazing: 7 teleskop dan 22 hal untuk ditemukan", "Apartemen: 127 barang baru, 50 di antaranya untuk dapur, dan batasnya jadi 100 barang per rumah", "Musik: star rating di tiap lagu, 10 mod, dan street band", "School club: class trial di debate club, dan reroll dari club lebih sedikit", "Style: Peek-a-boo memakai momentum bar, dan crit salinan Lao Kuen bisa sampai 50% lebih keras", "Fight: pukulan Brawler lebih cepat tapi sedikit lebih lemah, pukulan Oshi-zumo sedikit lebih lemah, dan pukulan pertama Hitman lebih lambat", "Uniform: ichikou (3%) dan night class (2%)", "Penampilan: 16 rambut dan 16 aksesori", "Badge: 15 baru untuk rc car, kite, dan stargazing", "Optimasi: lag spike di seluruh server seharusnya jauh berkurang"],
+        en: ["Graduation night: 3 times at the turn of the year, with a film, a class photo and fireworks. 2x is on for all of the graduation live events", "Map: a new town with a red bridge, and akane riverside, a park by the water", "Winter: the snow, Christmas stuff, ice rink and leftover snowflakes are gone", "Rc cars: 6 cars, with races on the dirt track", "Kites: 8 kites you can decorate yourself", "Stargazing: 7 telescopes and 22 things to find", "Apartments: 127 new pieces, 50 of them for the kitchen, and the limit is now 100 pieces per home", "Music: star ratings on every song, 10 mods and street bands", "School clubs: class trials in the debate club, and clubs give fewer rerolls", "Styles: Peek-a-boo runs on a momentum bar, and Lao Kuen's copied crits can hit up to 50% harder", "Fights: Brawler's punches are faster but a bit softer, Oshi-zumo's punches are a bit softer, and Hitman's first punch is slower", "Uniforms: ichikou (3%) and night class (2%)", "Looks: 16 hairs and 16 accessories", "Badges: 15 new ones for rc cars, kites and stargazing", "Optimization: server-wide lag spikes should be much less severe"],
+      } },
     { waktu: "2026-12-29T13:35:49Z", kode: [], url: "https://discord.com/channels/1534551286375120979/1534697065165361194/1587464159501754370",
       id: ["Jadwal Year of the Goat dan graduation night", "Year of the Goat adalah update terakhir untuk 2026. Sesudah itu graduation night berjalan 3 kali, mengikuti pergantian tahun di Paris, Rio, dan New York. Masuk game 10 menit sebelumnya, dan kamu butuh 10 class untuk dipanggil ke panggung."],
       en: ["Year of the Goat and graduation night schedule", "Year of the Goat is the last update of 2026. After it, graduation night runs 3 times, following midnight in Paris, Rio and New York. Be in the game 10 minutes before, and you need 10 classes to get called up on stage."] },
