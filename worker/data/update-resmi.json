@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T09:35:01.559Z",
+ "updatedAt": "2026-12-31T09:51:54.064Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -5715,7 +5715,22 @@
   ],
   "gov": [
    {
-    "id": "1588122582945763540",
+    "id": "1588130083770470423",
+    "waktu": "2026-12-31T09:30:31.191Z",
+    "url": "https://discord.com/channels/946719263866101821/946719766758973460/1588127203080667228",
+    "jenis": "event",
+    "sampai": "2026-12-31",
+    "judul": {
+     "id": "New Year Countdown Gifts untuk pemain yang login",
+     "en": "New Year Countdown Gifts for players who log in"
+    },
+    "isi": {
+     "id": "Login dari 28 Desember sampai 31 Desember untuk mengambil New Year Countdown Gifts. Mail berlaku 7 hari sejak tanggal dikirim.",
+     "en": "Log in from 28 December to 31 December to claim the New Year Countdown Gifts. Mails are valid for 7 days from the date of distribution."
+    }
+   },
+   {
+    "id": "1588130363568427170",
     "waktu": "2026-12-31T09:02:31.360Z",
     "url": "https://discord.com/channels/946719263866101821/946719766758973460/1588120157358915678",
     "jenis": "update",
@@ -5730,7 +5745,7 @@
     "besar": true
    },
    {
-    "id": "1588122553514197043",
+    "id": "1588130364768125013",
     "waktu": "2026-12-31T09:01:31.176Z",
     "url": "https://discord.com/channels/946719263866101821/946719766758973460/1588119904928931893",
     "jenis": "update",
@@ -17611,7 +17626,11 @@
   "1588122582945763540": "40fee190faa7",
   "1588122623395762219": "3dd47e4d2700",
   "1588122553514197043": "eeb2e5dd8422",
-  "1588127261054970983": "548032fb9606"
+  "1588127261054970983": "548032fb9606",
+  "1588130364768125013": "eeb2e5dd8422",
+  "1588130363568427170": "40fee190faa7",
+  "1588130083770470423": "0d516fd35b3a",
+  "1588131848943444089": "90b540d9b646"
  },
  "grupPada": [
   "2026-12-30T10:07:10.068Z",
