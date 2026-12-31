@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T20:07:14.328Z",
+ "updatedAt": "2026-12-31T20:18:28.357Z",
  "v": 1,
  "versi": 1,
  "temuan": [
@@ -120,6 +120,22 @@
      "jenis": "berubah",
      "kutipan": "Celestial added to Auto-Merge",
      "alasan": "Catatan menulis Auto-Merge bisa membuat Celestial mulai 3 Januari, sekarang fiturnya sudah ditambahkan lebih awal."
+    }
+   ]
+  },
+  {
+   "id": "1588286411197518035",
+   "game": "kizuna",
+   "waktu": "2026-12-31T20:02:50.636Z",
+   "url": "https://discord.com/channels/1534551286375120979/1534551290552516690/1588286332646461441",
+   "poin": [
+    {
+     "no": "angka7.4",
+     "bagian": "Event Natal",
+     "teks": "Christmas di toko Goro: Pohon, lampu, wreath, dan dekorasi lain untuk apartemen, sampai 3 Januari jam 22.00 WIB. Class of '26 membawa 9 dekorasi, misalnya sofa sudut merah, karpet bintang, dan fairy lights.",
+     "jenis": "berubah",
+     "kutipan": "the snow and the christmas stuff are gone",
+     "alasan": "Catatan bilang dekorasi Natal di Goro bisa dibeli sampai 3 Januari 22.00 WIB, tapi pengumuman ini bilang barang Natal sudah hilang."
     }
    ]
   }
@@ -1196,6 +1212,12 @@
   "1588285616948217113": "ffc3f31c1f42",
   "1588284860446023894": "0182098f0ec8",
   "1588285714511114520": "0d6f47319822",
-  "1588285695317771208": "ec947474d2ef"
+  "1588285695317771208": "ec947474d2ef",
+  "1588286411197518035": "1ed6268f1bfa",
+  "1588286450028519466": "e43431fd77a9",
+  "1588286488372842537": "2791fae85eff",
+  "1588286521562104016": "5f592a025cf5",
+  "1588288578461372467": "dd1cfb4bdfb1",
+  "1588285908577427469": "8f9095c2b835"
  }
 }

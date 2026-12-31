@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T20:11:57.591Z",
+ "updatedAt": "2026-12-31T20:18:28.346Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -6679,6 +6679,22 @@
   ],
   "horse-life": [
    {
+    "id": "1588289630897164582",
+    "waktu": "2026-12-31T20:15:57.000Z",
+    "url": "https://www.roblox.com/events/6025135243062411392",
+    "jenis": "event",
+    "sampai": "2027-01-08",
+    "selesai": "2027-01-08T18:00:57.000Z",
+    "judul": {
+     "id": "Winter Event minggu keempat: Reindeer License",
+     "en": "Winter Event week four: Reindeer License"
+    },
+    "isi": {
+     "id": "Minggu keempat sekaligus penutup Winter Event sudah rilis, membawa perluasan island yang terakhir dan teman-teman baru yang bisa ditemui.",
+     "en": "The fourth and final week of the Winter Event is out, bringing the last island expansion and some new friends to meet."
+    }
+   },
+   {
     "id": "1585738835559051138",
     "waktu": "2026-12-24T19:20:00.000Z",
     "url": "https://www.roblox.com/events/7137376703551897873",
@@ -7305,7 +7321,7 @@
    {
     "id": "1588285616948217113",
     "waktu": "2026-12-31T20:00:00.000Z",
-    "url": "https://discord.com/channels/1534551286375120979/1534551290552516690/1588286415765246006",
+    "url": "https://discord.com/channels/1534551286375120979/1534551290552516690/1588287642431258696",
     "jenis": "update",
     "sampai": "2027-01-01",
     "kode": [
@@ -7317,29 +7333,29 @@
      "en": "Year of the Goat"
     },
     "isi": {
-     "id": "Ada kota baru di seberang sungai dari sekolah, lengkap dengan rc cars, kites, dan stargazing. Graduation night berjalan 3 kali di pergantian tahun.",
-     "en": "There is a new town across the river from the school, with rc cars, kites and stargazing. Graduation night runs 3 times at the turn of the year."
+     "id": "Ada kota baru di seberang sungai dari sekolah, lengkap dengan rc cars, kites, dan stargazing. Graduation night berjalan 3 kali di pergantian tahun, dengan 2x di semua graduation live event.",
+     "en": "There is a new town across the river from the school, with rc cars, kites and stargazing. Graduation night runs 3 times at the turn of the year, with 2x on all the graduation live events."
     },
     "rincian": {
      "id": [
       "Graduation night: 3 kali, pada 31 December 2026 23:00 UTC, 1 January 2027 03:00 UTC, dan 1 January 2027 05:00 UTC; masuk game 10 menit sebelumnya, dan dengan 10 class kamu dipanggil ke panggung di gym",
+      "2x: berlaku di semua graduation live event",
       "Map: kota baru di seberang sungai dari sekolah, dengan red bridge dan taman akane riverside",
       "rc cars: toko Yuzu di kota, 6 car mulai ¥9.000, bisa dimodifikasi dan diberi sampai 24 sticker; balapan di dirt track, 4 tercepat masuk lap board",
       "kites: toko Hachiro dekat red bridge, 8 kite mulai ¥600; tali kite lawan bisa diputus dengan menyilangkan talimu",
       "stargazing: 7 telescope, 2 di atap sekolah dan 5 di kota, dengan 22 hal untuk ditemukan di langit",
-      "surfing: kembali, ice rink hilang dan ride dibangun ulang; lompat lagi di udara untuk 360",
       "Home dan musik: 127 piece apartment baru, batas 100 piece per home dari sebelumnya 60; music punya 10 mods dan street bands",
-      "Combat dan looks: peek-a-boo memakai momentum bar, lao kuen bisa menyalin crit, uniform baru ichikou (3%) dan night class (2%); ada banyak perbaikan bug dan optimasi vfx"
+      "Combat dan lainnya: peek-a-boo memakai momentum bar, lao kuen bisa menyalin crit, uniform baru ichikou (3%) dan night class (2%), surfing kembali, serta perbaikan bug dan optimasi vfx"
      ],
      "en": [
-      "Graduation night: 3 times, on 31 December 2026 23:00 UTC, 1 January 2027 03:00 UTC and 1 January 2027 05:00 UTC; be in the game 10 minutes before, and with 10 classes you get called up on stage in the gym",
-      "Map: a whole new town across the river from the school, with a red bridge and akane riverside, a park",
-      "rc cars: Yuzu's shop in town, 6 cars from ¥9,000, customizable with up to 24 stickers; race on the dirt track, the four fastest go on the lap board",
-      "kites: Hachiro's shop by the red bridge, 8 kites from ¥600; cross someone's line to cut their kite loose",
-      "stargazing: 7 telescopes, 2 on the school roof and 5 around town, with 22 things to find in the sky",
-      "surfing: it is back, the ice rink is gone and the ride is rebuilt; jump again in the air for a 360",
-      "Home and music: 127 new apartment pieces, 100 pieces per home instead of 60; music gets 10 mods and street bands",
-      "Combat and looks: peek-a-boo runs on a momentum bar, lao kuen can copy crits, new uniforms ichikou (3%) and night class (2%); plus many bug fixes and vfx optimizations"
+      "Graduation night: 3 times, on 31 December 2026 23:00 UTC, 1 January 2027 03:00 UTC and 1 January 2027 05:00 UTC; join the game 10 minutes before, and with 10 classes you are called up on stage in the gym",
+      "2x: applies on all of the graduation live events",
+      "Map: a new town across the river from the school, with the red bridge and akane riverside park",
+      "rc cars: Yuzu's shop in town, 6 cars from ¥9,000, can be modified and given up to 24 stickers; race on the dirt track, the 4 fastest make the lap board",
+      "kites: Hachiro's shop near the red bridge, 8 kites from ¥600; you can cut an opponent's kite string by crossing your own",
+      "stargazing: 7 telescopes, 2 on the school roof and 5 in town, with 22 things to find in the sky",
+      "Home and music: 127 new apartment pieces, limit of 100 pieces per home up from 60; music has 10 mods and street bands",
+      "Combat and more: peek-a-boo uses a momentum bar, lao kuen can copy crits, new uniforms ichikou (3%) and night class (2%), surfing is back, plus bug fixes and vfx optimisation"
      ]
     },
     "besar": true
@@ -16815,25 +16831,6 @@
  },
  "kodeNyasar": [
   {
-   "id": "1588285695317771208",
-   "waktu": "2026-12-31T20:00:18.685Z",
-   "game": "zombie-castle-defense",
-   "platform": "roblox",
-   "server": "Zombie Castle Defense (event Roblox)",
-   "url": "https://www.roblox.com/events/263891855314387711",
-   "situs": true,
-   "event": true,
-   "cuplikan": "🎆 New Year Event Limited New Year Pass 🎆 Celebrate 2027 at the castle! 🎟️ New Year Pass: get kills in any mode and unlock 16 limited cosmetics and an Limited Weapon Skin bundle 🍀 2x Luck for the first 24 hours 🎁 Code: NEWYEAR Ends January 3!",
-   "kode": [],
-   "kandidat": [],
-   "ragu": [
-    {
-     "code": "NEWYEAR",
-     "alasan": "tertulis di event resmi gamenya di Roblox, belum ada di daftar kode kita"
-    }
-   ]
-  },
-  {
    "id": "1586366775288082459",
    "waktu": "2026-12-26T12:55:12.498Z",
    "game": "restaurant-tycoon-2",
@@ -18712,7 +18709,9 @@
   "1588286411197518035": "1ed6268f1bfa",
   "1588286450028519466": "e43431fd77a9",
   "1588286488372842537": "2791fae85eff",
-  "1588286521562104016": "5f592a025cf5"
+  "1588286521562104016": "5f592a025cf5",
+  "1588289630897164582": "013d80f23d49",
+  "1588288578461372467": "dd1cfb4bdfb1"
  },
  "grupPada": [
   "2026-12-31T10:18:31.856Z",

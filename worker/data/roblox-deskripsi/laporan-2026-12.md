@@ -8797,3 +8797,14 @@ Dibaca 1 deskripsi · 0 kode · 0 kode baru · 0 ragu · ditolak pagar 0 · dile
 
 **Tanpa kode & tanpa catatan (1):** AEGIS (game baru dipantau / potret pertama)
 
+## 2026-12-31 20:17 UTC — API (claude-haiku-5-5)
+Dibaca 1 deskripsi · 1 kode · 1 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **WINTER** · build-a-flying-boat-car — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### build-a-flying-boat-car · 0 pemain
+Versi 2026-12-31 20:13 UTC · game baru dipantau / potret pertama
+Kode:
+- BARU · **WINTER** — hadiah: 500 coins — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+

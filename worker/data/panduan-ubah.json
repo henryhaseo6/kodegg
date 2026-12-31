@@ -2072,6 +2072,59 @@
    "status": "menunggu",
    "kurang": "kalimatnya ikut berubah",
    "pada": "2026-12-31T19:49:37.647Z"
+  },
+  {
+   "id": "45a0373c91",
+   "kunci": [
+    "baris",
+    "What things cost",
+    "Surfboard"
+   ],
+   "bagian": "What things cost",
+   "nama": "Surfboard",
+   "jenis": "berubah",
+   "lama": {
+    "id": "¥10.000 di toko Pico. Surfing ditutup selama laut membeku.",
+    "en": "¥10,000 at Pico's. Surfing is off while the sea is frozen."
+   },
+   "kutipan": "surfing is back ├ the ice rink is gone and the ride is rebuilt.",
+   "alasan": "Surfing sudah dibuka lagi karena es di laut hilang, jadi catatan surfing ditutup dihapus.",
+   "baru": {
+    "id": "¥10.000 di toko Pico.",
+    "en": "¥10,000 at Pico's."
+   },
+   "game": "kizuna",
+   "pesan": "1588286411197518035",
+   "waktu": "2026-12-31T20:02:50.636Z",
+   "url": "https://discord.com/channels/1534551286375120979/1534551290552516690/1588286332646461441",
+   "status": "menunggu",
+   "kurang": "kalimatnya ikut berubah",
+   "pada": "2026-12-31T20:18:50.686Z"
+  },
+  {
+   "id": "03a6c3237e",
+   "kunci": [
+    "baris",
+    "Christmas event",
+    "Ice rink"
+   ],
+   "bagian": "Christmas event",
+   "nama": "Ice rink",
+   "jenis": "hapus",
+   "lama": {
+    "id": "Laut di pantai membeku. Shift untuk boost, spasi untuk lompat, tahan Q untuk berputar.",
+    "en": "The sea at the beach froze over. Shift to boost, space to jump, hold Q to twirl."
+   },
+   "kutipan": "the ice rink is gone and the ride is rebuilt.",
+   "alasan": "Ice rink sudah dihapus dari game.",
+   "baru": null,
+   "game": "kizuna",
+   "pesan": "1588286411197518035",
+   "waktu": "2026-12-31T20:02:50.636Z",
+   "url": "https://discord.com/channels/1534551286375120979/1534551290552516690/1588286332646461441",
+   "status": "menunggu",
+   "kurang": "bukan perubahan angka di satu baris tabel",
+   "pada": "2026-12-31T20:18:50.686Z"
   }
  ],
  "dibaca": {
@@ -3146,6 +3199,11 @@
   "1588285616948217113": "ffc3f31c1f42",
   "1588284860446023894": "0182098f0ec8",
   "1588285714511114520": "0d6f47319822",
-  "1588285695317771208": "ec947474d2ef"
+  "1588285695317771208": "ec947474d2ef",
+  "1588286521562104016": "5f592a025cf5",
+  "1588288578461372467": "dd1cfb4bdfb1",
+  "1588286411197518035": "1ed6268f1bfa",
+  "1588286488372842537": "2791fae85eff",
+  "1588285908577427469": "8f9095c2b835"
  }
 }

@@ -1,93 +1,6 @@
 {
  "v": 1,
  "game": {
-  "roblox:native-southerner": {
-   "nama": "คนใต้เนทีฟ - Native Southerner",
-   "slug": "native-southerner",
-   "pemain": 26881,
-   "jenis": "baru",
-   "sejak": "2026-12-31T17:29:45.133Z",
-   "kode": [
-    {
-     "code": "HNY2027",
-     "reward": "2 meal coupons, 2 drink coupons, 2 Sea ×2 cards and 2 Land ×2 cards (1h each), 5 auto-fishing tickets (2h each), 2-day rentals of a Lv.2 Hua Thong boat and an Angkot van, 5 Golden Sato seed packs and 5 bail cards",
-     "endsAt": "2027-01-14T17:11:36.734Z",
-     "kuota": 3,
-     "kuotaJumlah": 200000,
-     "baru": true,
-     "resmi": true,
-     "s": "a2b57a7e3e",
-     "putusan": "ok"
-    },
-    {
-     "code": "KAPONG",
-     "reward": "2 meal coupons, 2 drink coupons, 2 Sea ×2 cards, 2 Land ×2 cards and 18 auto-fishing tickets (1h each), a 1-day Lv.2 Hua Thong boat rental and 5 bail cards",
-     "endsAt": "2027-01-11T07:14:49.136Z",
-     "kuota": 3,
-     "kuotaJumlah": 200000,
-     "resmi": true,
-     "s": "f23ed454f6",
-     "putusan": "ok"
-    },
-    {
-     "code": "THX60M",
-     "reward": "2 meal coupons, 2 drink coupons, 2 Sea ×2 cards, 2 Land ×2 cards and 12 auto-fishing tickets (1h each), 1-day party speaker and Angkot rentals, 10 bail cards",
-     "endsAt": "2027-01-10T14:57:40.582Z",
-     "kuota": 3,
-     "kuotaJumlah": 200000,
-     "resmi": true,
-     "s": "5183994eb1",
-     "putusan": "ok"
-    },
-    {
-     "code": "THX10M",
-     "reward": "auto-fishing ticket 3 h, Sea ×2 card 2 h, Land ×2 card 2 h, Huatong boat Lv2 12 h, 10 beta seed packs, 5 bail cards, 1 rice coupon & 1 drink coupon",
-     "resmi": true,
-     "s": "53298a238e",
-     "putusan": "ok"
-    },
-    {
-     "code": "THX3M",
-     "reward": "auto-fishing ticket 3 h, Sea ×2 card 2 h, Land ×2 card 2 h, Huatong boat Lv2 6 h, 10 beta seed packs, 1 rice coupon & 1 drink coupon",
-     "resmi": true,
-     "s": "346f607440",
-     "putusan": "ok"
-    },
-    {
-     "code": "THX2M",
-     "reward": "20,000 cash, auto-fishing ticket 6 h, family trike 12 h, 10 beta seed packs, rice & drink coupons ×2",
-     "resmi": true,
-     "s": "079d05bbd0",
-     "putusan": "ok"
-    },
-    {
-     "code": "THX1M",
-     "reward": "15,000 cash, auto-fishing ticket 6 h, Sea ×2 card 2 h, Land ×2 card 2 h, boombox speaker 1 day, 10 beta seed packs",
-     "resmi": true,
-     "s": "d7ed4e9d6e",
-     "putusan": "ok"
-    },
-    {
-     "code": "RELEASE",
-     "reward": "2 auto-fishing tickets (3 h each), Sea ×2 card 2 h, Land ×2 card 2 h, boombox speaker 1 day, 10 beta seed packs",
-     "resmi": true,
-     "s": "d109ffec6c",
-     "putusan": "ok"
-    }
-   ],
-   "titip": [
-    {
-     "code": "HNY2027",
-     "reward": "2 meal coupons, 2 drink coupons, 2 Sea ×2 cards and 2 Land ×2 cards (1h each), 5 auto-fishing tickets (2h each), 2-day rentals of a Lv.2 Hua Thong boat and an Angkot van, 5 Golden Sato seed packs and 5 bail cards",
-     "sejak": "2026-12-31T17:11:36.734Z",
-     "endsAt": "2027-01-14T17:11:36.734Z",
-     "kuota": 3,
-     "kuotaJumlah": 200000,
-     "resmi": true,
-     "date": "2026-12-31T17:11:36.734Z"
-    }
-   ]
-  },
   "roblox:ragdoll-prison": {
    "nama": "Ragdoll Prison",
    "slug": "ragdoll-prison",
@@ -1548,7 +1461,7 @@
   "roblox:volleyballlegends": {
    "nama": "Volleyball Legends",
    "slug": "volleyball-legends",
-   "pemain": 185835,
+   "pemain": 177709,
    "jenis": "baru",
    "sejak": "2026-12-31T19:58:32.929Z",
    "kode": [
@@ -1711,7 +1624,7 @@
   "roblox:toilet-tower-defense": {
    "nama": "Toilet Tower Defense",
    "slug": "toilet-tower-defense",
-   "pemain": 55403,
+   "pemain": 50920,
    "jenis": "baru",
    "sejak": "2026-12-31T19:28:46.119Z",
    "kode": [
@@ -1768,7 +1681,7 @@
   "roblox:driving-empire": {
    "nama": "Driving Empire",
    "slug": "driving-empire",
-   "pemain": 31711,
+   "pemain": 31208,
    "jenis": "baru",
    "sejak": "2026-12-31T19:49:57.404Z",
    "kode": [
@@ -1818,10 +1731,159 @@
     }
    ]
   },
+  "roblox:kizuna": {
+   "nama": "Kizuna",
+   "slug": "kizuna",
+   "pemain": 4305,
+   "jenis": "baru",
+   "sejak": "2026-12-31T20:19:13.776Z",
+   "kode": [
+    {
+     "code": "HAPPYNEWYEARS",
+     "reward": "100 free rerolls",
+     "endsAt": "2027-01-07T21:59:59.000Z",
+     "baru": true,
+     "resmi": true,
+     "s": "01a9e452c2",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "Kizuna #update-logs",
+        "waktu": "2026-12-31T20:02:50.636Z",
+        "url": "https://discord.com/channels/1534551286375120979/1534551290552516690/1588286332646461441",
+        "teks": "||@everyone ||\n# year of the goat\n\n**codes: HAPPYNEWYEARS and LATECHRISTMAS**\n-# └ 100 free rerolls till <t:1799359199:f> and 120 till <t:1798927199:f>, redeem them in the codes page of the menu\n\n## tonight\n\n**[graduation night](<https://kizunahigh.com/board/graduation-night>)**\n-# ├ three times so nobody misses it:…"
+       }
+      ]
+     }
+    },
+    {
+     "code": "LATECHRISTMAS",
+     "reward": "120 Rerolls",
+     "endsAt": "2027-01-07T21:59:59.000Z",
+     "baru": true,
+     "resmi": true,
+     "s": "bf2edd9810",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "Kizuna #update-logs",
+        "waktu": "2026-12-31T20:02:50.636Z",
+        "url": "https://discord.com/channels/1534551286375120979/1534551290552516690/1588286332646461441",
+        "teks": "||@everyone ||\n# year of the goat\n\n**codes: HAPPYNEWYEARS and LATECHRISTMAS**\n-# └ 100 free rerolls till <t:1799359199:f> and 120 till <t:1798927199:f>, redeem them in the codes page of the menu\n\n## tonight\n\n**[graduation night](<https://kizunahigh.com/board/graduation-night>)**\n-# ├ three times so nobody misses it: <t:1798758000:f>,…"
+       },
+       {
+        "asal": "Kizuna #update-logs",
+        "waktu": "2026-12-26T21:46:36.967Z",
+        "url": "https://discord.com/channels/1534551286375120979/1534551290552516690/1586500508443480085",
+        "teks": "those were the old upd codes, new code is **LATECHRISTMAS**"
+       }
+      ]
+     }
+    }
+   ],
+   "titip": [
+    {
+     "code": "HAPPYNEWYEARS",
+     "reward": "100 free rerolls",
+     "sejak": "2026-12-31T20:02:50.636Z",
+     "endsAt": "2027-01-07T21:59:59.000Z",
+     "resmi": true,
+     "date": "2026-12-31T20:02:50.636Z"
+    },
+    {
+     "code": "LATECHRISTMAS",
+     "reward": "120 Rerolls",
+     "sejak": "2026-12-31T20:02:50.636Z",
+     "endsAt": "2027-01-07T21:59:59.000Z",
+     "resmi": true,
+     "date": "2026-12-31T20:02:50.636Z"
+    }
+   ]
+  },
+  "roblox:zombie-castle-defense": {
+   "nama": "Zombie Castle Defense",
+   "slug": "zombie-castle-defense",
+   "pemain": 2456,
+   "jenis": "baru",
+   "sejak": "2026-12-31T20:19:13.776Z",
+   "kode": [
+    {
+     "code": "NEWYEAR",
+     "reward": null,
+     "baru": true,
+     "resmi": true,
+     "s": "096a37da28",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "Grows Offline Studios #announcements",
+        "waktu": "2026-12-31T20:00:52.626Z",
+        "url": "https://discord.com/channels/1411520709942968394/1571231952516944024/1588285837676773550",
+        "teks": "@everyone\n🎆 **HAPPY NEW YEAR! UPDATE IS LIVE!** 🎆\n\n🎟️ **New Year Pass** with 16 limited cosmetics & the **Skyrocket** skin bundle\n👕 **27 new free cosmetics** at the Tailor\n🍀 **2x Luck** until <t:1798833600:f>\n🎁 Code: **NEWYEAR**\n\nSee you in 2027! 🎉"
+       }
+      ]
+     }
+    },
+    {
+     "code": "HOLIDAYS",
+     "reward": null,
+     "resmi": true,
+     "s": "d130e91254",
+     "putusan": "ok"
+    },
+    {
+     "code": "DUNGEONS",
+     "reward": "5 Stat Tokens, 3 Removal Tokens & 500 Gold",
+     "resmi": true,
+     "s": "ccc7cf3c97",
+     "putusan": "ok"
+    },
+    {
+     "code": "OMEGA",
+     "reward": "5 Stat Tokens, 3 Removal Tokens & 500 Gold",
+     "resmi": true,
+     "s": "30b2bad37e",
+     "putusan": "ok"
+    },
+    {
+     "code": "THORNBLOOM",
+     "reward": "5 Stat Tokens, 3 Removal Tokens & 500 Gold",
+     "resmi": true,
+     "s": "e8921fe81e",
+     "putusan": "ok"
+    },
+    {
+     "code": "THANKYOU",
+     "reward": "3 Stat Tokens",
+     "resmi": true,
+     "s": "3f93bd904c",
+     "putusan": "ok"
+    },
+    {
+     "code": "FROSTFANG",
+     "reward": null,
+     "resmi": true,
+     "s": "1327e83b0f",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "code": "NEWYEAR",
+     "reward": "",
+     "sejak": "2026-12-31T20:00:52.626Z",
+     "resmi": true,
+     "date": "2026-12-31T20:00:52.626Z"
+    }
+   ]
+  },
   "roblox:aegis": {
    "nama": "AEGIS",
    "slug": "aegis",
-   "pemain": 2104,
+   "pemain": 2089,
    "jenis": "susulan",
    "sejak": "2026-12-31T20:07:44.404Z",
    "kode": [
