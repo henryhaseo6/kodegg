@@ -1,5 +1,202 @@
 [
   {
+    "platform": "MOBILE",
+    "id": "wos",
+    "name": "Whiteout Survival",
+    "slug": "whiteout-survival",
+    "players": 0,
+    "rank": 1000000000,
+    "newCodes": [
+      {
+        "code": "Bye2026",
+        "reward": "",
+        "date": "2026-12-31T14:24:27.143Z",
+        "firstSeenAt": "2026-12-31T13:01:42.825Z",
+        "endsAt": "2027-01-06T23:59:59.000Z"
+      }
+    ],
+    "activeCount": 2,
+    "fetchedAt": "2026-12-31T15:01:23.242Z",
+    "kodeResmi": [],
+    "allCodes": [
+      "Bye2026",
+      "gogoWOS"
+    ],
+    "displayCodes": [
+      {
+        "code": "Bye2026",
+        "reward": "",
+        "isNew": true,
+        "endsAt": "2027-01-06T23:59:59.000Z"
+      },
+      {
+        "code": "gogoWOS",
+        "reward": "10K Hero XP, 2x Gold Keys, 5x 100 Gems, 20x 5m General Speedup",
+        "isNew": false
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "Bye2026",
+        "reward": "",
+        "isNew": true,
+        "endsAt": "2027-01-06T23:59:59.000Z"
+      },
+      {
+        "code": "gogoWOS",
+        "reward": "10K Hero XP, 2x Gold Keys, 5x 100 Gems, 20x 5m General Speedup",
+        "isNew": false
+      }
+    ]
+  },
+  {
+    "platform": "ROBLOX",
+    "id": "ascendia-online",
+    "name": "Ascendia Online",
+    "displayName": "[🎄XMAS] Ascendia Online",
+    "slug": "ascendia-online",
+    "players": 10177,
+    "redeemNote": null,
+    "alias": null,
+    "rank": 10177,
+    "newCodes": [
+      {
+        "code": "NEWYEARS",
+        "reward": "3x droprates 1 hour + 3x marks 1 hour + 3x xpboost 1 hour",
+        "sejak": "2026-12-31T13:55:40.796Z",
+        "endsAt": "2027-01-03T13:55:40Z",
+        "resmi": true,
+        "date": "2026-12-31T13:55:40.796Z"
+      }
+    ],
+    "activeCount": 10,
+    "fetchedAt": "2026-12-31T15:01:41.978Z",
+    "kodeResmi": [
+      "NEWYEARS",
+      "LASTXMASRESTART",
+      "ZEUSXMAS",
+      "ZeusFix",
+      "500CCU",
+      "400CCU",
+      "Wrath",
+      "FADE",
+      "WhoDecidedThat",
+      "Sunshine"
+    ],
+    "allCodes": [
+      "ZEUSXMAS",
+      "ZeusFix",
+      "LASTXMASRESTART",
+      "ANUBISFIX",
+      "FLOOR3NEW",
+      "ANUBIS",
+      "GOATEDCOMMUNITY",
+      "Sunshine",
+      "WhoDecidedThat",
+      "FADE",
+      "Wrath",
+      "500CCU",
+      "400CCU",
+      "NEWYEARS"
+    ],
+    "displayCodes": [
+      {
+        "code": "NEWYEARS",
+        "reward": "3x droprates 1 hour + 3x marks 1 hour + 3x xpboost 1 hour",
+        "isNew": true,
+        "endsAt": "2027-01-03T13:55:40Z"
+      },
+      {
+        "code": "LASTXMASRESTART",
+        "reward": "10 Race Spins, 10 Lineage Spins, 5 Blessing Spins, 3x Drops for 1 Hour",
+        "isNew": false
+      },
+      {
+        "code": "ZEUSXMAS",
+        "reward": "5 Race Spins, 5 Lineage Spins, 3 Blessing Spins",
+        "isNew": false
+      },
+      {
+        "code": "ZeusFix",
+        "reward": "10 Race Spins, 10 Lineage Spins, 3 Blessing Spins, 3x Drops for 20 Minutes",
+        "isNew": false
+      },
+      {
+        "code": "500CCU",
+        "reward": "10 Race, 10 Lineage & 3 Blessing Spins",
+        "isNew": false
+      },
+      {
+        "code": "400CCU",
+        "reward": "5 Race Spins",
+        "isNew": false
+      },
+      {
+        "code": "Wrath",
+        "reward": "3 Blessing Spins",
+        "isNew": false
+      },
+      {
+        "code": "FADE",
+        "reward": "3x Drop Rate (1 Hour)",
+        "isNew": false
+      },
+      {
+        "code": "WhoDecidedThat",
+        "reward": "2 Blessing Spins",
+        "isNew": false
+      },
+      {
+        "code": "Sunshine",
+        "reward": "5 Race & 5 Lineage Spins",
+        "isNew": false
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "NEWYEARS",
+        "reward": "3x droprates 1 hour + 3x marks 1 hour + 3x xpboost 1 hour",
+        "isNew": true,
+        "endsAt": "2027-01-03T13:55:40Z"
+      },
+      {
+        "code": "LASTXMASRESTART",
+        "reward": "10 Race Spins, 10 Lineage Spins, 5 Blessing Spins, 3x Drops for 1 Hour",
+        "isNew": false
+      },
+      {
+        "code": "ZEUSXMAS",
+        "reward": "5 Race Spins, 5 Lineage Spins, 3 Blessing Spins",
+        "isNew": false
+      },
+      {
+        "code": "ZeusFix",
+        "reward": "10 Race Spins, 10 Lineage Spins, 3 Blessing Spins, 3x Drops for 20 Minutes",
+        "isNew": false
+      },
+      {
+        "code": "500CCU",
+        "reward": "10 Race, 10 Lineage & 3 Blessing Spins",
+        "isNew": false
+      },
+      {
+        "code": "400CCU",
+        "reward": "5 Race Spins",
+        "isNew": false
+      },
+      {
+        "code": "Wrath",
+        "reward": "3 Blessing Spins",
+        "isNew": false
+      },
+      {
+        "code": "FADE",
+        "reward": "3x Drop Rate (1 Hour)",
+        "isNew": false
+      }
+    ]
+  },
+  {
     "platform": "ROBLOX",
     "id": "anime-expeditions",
     "name": "Anime Expeditions",
@@ -269,6 +466,75 @@
       {
         "code": "UPSIDEDOWN",
         "reward": "25 Corrupted Berry",
+        "isNew": false
+      }
+    ]
+  },
+  {
+    "platform": "ROBLOX",
+    "id": "ghoul-re",
+    "name": "GHOUL://RE",
+    "displayName": "[CHRISTMAS] GHOUL:// RE",
+    "slug": "ghoul-re",
+    "players": 597,
+    "redeemNote": null,
+    "alias": null,
+    "rank": 597,
+    "newCodes": [
+      {
+        "code": "killallthebugs",
+        "reward": "",
+        "date": "2026-12-29T16:04:22.066Z",
+        "firstSeenAt": "2026-12-29T17:01:53.578Z"
+      },
+      {
+        "code": "omgomg",
+        "reward": "",
+        "denSejak": "2026-12-31T14:11:09.394Z",
+        "firstSeenAt": "2026-12-31T14:32:50.259Z",
+        "lemah": true,
+        "date": "2026-12-31T14:11:09.394Z"
+      }
+    ],
+    "activeCount": 3,
+    "fetchedAt": "2026-12-31T15:01:41.978Z",
+    "kodeResmi": [],
+    "allCodes": [
+      "killallthebugs",
+      "yonsiupdatesoon",
+      "omgomg"
+    ],
+    "displayCodes": [
+      {
+        "code": "omgomg",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "killallthebugs",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "yonsiupdatesoon",
+        "reward": "250 Ghoul Points",
+        "isNew": false
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "omgomg",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "killallthebugs",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "yonsiupdatesoon",
+        "reward": "250 Ghoul Points",
         "isNew": false
       }
     ]
