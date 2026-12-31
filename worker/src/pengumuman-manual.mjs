@@ -1605,6 +1605,8 @@ export const PENGUMUMAN_MANUAL = [
     // Dua game dari developer yang sama (Star Ocean Studios): kode update biasanya ditulis di judul update-nya, "(CODE: …)". Hadiahnya tak disebut.
     { game: "1-slayer-blade", nama: "+1 Slayer Blade", waktu: "2026-12-31T08:01:47.922Z", teks: "December 31, 2026 Update (CODE: EAD082E)", kode: [{ code: "EAD082E" }] },
     { game: "arise-shadow-hunt", nama: "Arise-Shadow Hunt", waktu: "2026-12-31T08:01:47.922Z", teks: "December 31, 2026 Update (CODE: MNGKD21)", kode: [{ code: "MNGKD21" }] },
+    // Tanda tanyanya bagian dari kode: tertulis begitu di daftar CODES deskripsinya, dan pemilik situs memastikan itu kode (issue #214).
+    { game: "fight-chickens", nama: "Fight Chickens", waktu: "2026-12-31T08:01:47.922Z", teks: "🎁 CODES:\nUPDATE3\nUPDATE2.1\n???UPDATE\nEGGCOMPENSATION\n1MILLIONCHICKEN\nRELEASE", kode: [{ code: "???UPDATE" }] },
   ].map(({ nama, ...e }) => ({ platform: "roblox", server: `${nama} ${AKHIRAN_DESKRIPSI}`, dariTeks: true, ...e })),
 ];
 
