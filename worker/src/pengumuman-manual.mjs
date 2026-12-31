@@ -779,6 +779,10 @@ export const PENGUMUMAN_MANUAL = [
     kode: [{ code: "TempestWitch", reward: "Exquisite Insight Casket x1, Jar of Picrasma Candy (Limited Time) x1, MF Polarization x1, Sharpodonty x10,000" }] },
   // Neverness to Everness — #gift-code: riwayat-nte.mjs.
   ...RIWAYAT_NTE,
+  // Diumumkan dua kali di #social-feed. Pesan kedua (tweet) terpotong sesudah "Annulith ×50", jadi hadiahnya tampil sepertiga. Teks dan tautan
+  // dari pesan pertama yang utuh; jamnya sama persis dengan pesan kedua di feed, supaya entri ini yang menang. 31 Jan 00:00 UTC+8 = 30 Jan 16:00 UTC.
+  { game: "nte", platform: "mobile", waktu: "2026-12-31T16:34:30.096Z", server: "NTE Global Official #social-feed", url: "https://discord.com/channels/1224197061889757204/1224240546734673922/1588225402869121168", dariTeks: true, berlaku: "2027-01-30T16:00:00Z",
+    teks: "Gift for the Road Ahead\n▸Redeem Code: MIRTH\n▸Rewards: Annulith ×50, Fons ×20,000, Senior Hunter Guide ×3\n▸Valid Until: Jan 31, 2027, 0:00 (UTC+8)", kode: [{ code: "MIRTH", reward: "Annulith ×50 · Fons ×20,000 · Senior Hunter Guide ×3" }] },
   // Wuthering Waves — #server-updates dan #game-updates: riwayat-wuwa.mjs.
   ...RIWAYAT_WUWA,
   // GODDESS OF VICTORY: NIKKE — #cd-keys dan #game-news: riwayat-nikke.mjs.
