@@ -5,6 +5,7 @@
 import HapusKredit from "./HapusKredit.astro";
 import { urutanKode } from "../lib/catatan.mjs";
 import { t } from "../lib/i18n.mjs";
+import { hariUbah } from "../lib/time.mjs";
 
 import { isiPanduan as daftarIsi, kelasGame, kelasPaths, menurutSoal, subPaths } from "../lib/halaman-game.mjs";
 
@@ -56,7 +57,7 @@ const langkah = [
   <div class="gp-sh">
     <h2 id="gp-catatan">{id ? `Catatan ${nama}` : `${nama} notes`}</h2>
     <span class="gp-fill"></span>
-    <span class="gp-hint">{id ? "diperbarui " : "updated "}<time datetime={c.diperbarui}>{tgl(c.diperbarui)}</time></span>
+    <span class="gp-hint">{id ? "diperbarui " : "updated "}<time datetime={c.diperbarui} data-kg-t="datey">{hariUbah(c.diperbarui, lang, true)}</time></span>
   </div>
   <div class="ct-isi">
     <p>{c.ringkas[lang]}</p>

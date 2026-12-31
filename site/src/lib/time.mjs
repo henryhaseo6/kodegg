@@ -8,6 +8,7 @@
 //   time   → "21.02 GMT+7"            dt     → "14 Des 03.00 GMT+7"
 //   dtfull → "12 Des 2026 21.02 GMT+7" range → "14 Des 03.00 – 19 Des 02.59 GMT+7"
 //   drange → "14 Des – 19 Des 2026"   (tanggal saja, tanpa label)
+//   date   → "14 Des"                 datey → "14 Des 2026"   (tanggal saja, tanpa label)
 
 const TZ = "Asia/Jakarta";
 export const STATIC_ZONE = "GMT+7";
@@ -28,3 +29,10 @@ export const dateTime = (iso, lang) => `${fD(iso, lang)} ${fT(iso, lang)} ${STAT
 export const dateTimeFull = (iso, lang) => `${fD(iso, lang, true)} ${fT(iso, lang)} ${STATIC_ZONE}`;
 export const range = (a, b, lang) => `${fD(a, lang)} ${fT(a, lang)} – ${fD(b, lang)} ${fT(b, lang)} ${STATIC_ZONE}`;
 export const dateRangeOnly = (a, b, lang) => `${fD(a, lang)} – ${fD(b, lang, true)}`;
+
+/**
+ * Tanggal "diperbarui" tanpa jam, untuk elemen data-kg-t="date" / "datey". Teks statisnya WIB di halaman Indonesia dan
+ * UTC di halaman Inggris (sama dengan TanggalBagian.astro), supaya pengunjung di barat tak melihat tanggal besok.
+ */
+export const hariUbah = (w, lang, tahun = false) =>
+  new Intl.DateTimeFormat(loc(lang), { day: "numeric", month: "short", ...(tahun ? { year: "numeric" } : {}), timeZone: lang === "en" ? "UTC" : TZ }).format(new Date(w));
