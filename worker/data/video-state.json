@@ -1,11 +1,7 @@
 {
  "date": "2026-12-30",
- "todayCount": 20,
+ "todayCount": 21,
  "posted": {
-  "stack-a-butter-squishy:STACK": true,
-  "stack-a-butter-squishy:BUTTER": true,
-  "stack-a-butter-squishy:SQUISHY": true,
-  "throw-a-seed:FROSTY": true,
   "throw-a-seed:STARFALL": true,
   "throw-a-seed:CANDY": true,
   "throw-a-seed:1KFAVORITES": true,
@@ -4001,9 +3997,21 @@
   "anime-final-quest:NAUGHTYORNICE": true,
   "volleyballlegends:BIG_DAY_TOMORROW": true,
   "height-rng:500KMEMBERS": true,
-  "height-rng:7500CCU": true
+  "height-rng:7500CCU": true,
+  "cat-heist:10KCCU": true,
+  "cat-heist:1MVISITS": true,
+  "cat-heist:CHRISTMASCANS": true,
+  "cat-heist:XMASLIVE": true
  },
  "log": [
+  {
+   "at": "2026-12-31T03:18:10.204Z",
+   "game": "cat-heist",
+   "name": "CAT HEIST",
+   "videoId": "X5necroV808",
+   "title": "CAT HEIST Codes (December 2026) 🎁 Kode Terbaru Update 31 Desember 2026 — KodeGG",
+   "mode": "upload"
+  },
   {
    "at": "2026-12-31T00:21:25.702Z",
    "game": "height-rng",
@@ -6395,14 +6403,6 @@
    "name": "Mukbang Students",
    "videoId": "Vk3osIeNzqo",
    "title": "Mukbang Students Codes (December 2026) 🎁 Kode Terbaru Update 26 Desember 2026 — KodeGG",
-   "mode": "upload"
-  },
-  {
-   "at": "2026-12-26T07:21:49.078Z",
-   "game": "twisted",
-   "name": "Twisted",
-   "videoId": "ulsAbugkIWE",
-   "title": "Twisted Codes (December 2026) 🎁 Kode Terbaru Update 26 Desember 2026 — KodeGG",
    "mode": "upload"
   }
  ],
