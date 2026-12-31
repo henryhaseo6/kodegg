@@ -9844,6 +9844,30 @@
    "kode": [],
    "mati": [],
    "ragu": []
+  },
+  "1588049860245065792": {
+   "sidik": "233fdeca1cb3",
+   "versi": 2,
+   "waktu": "2026-12-31T04:31:30.627Z",
+   "kode": [
+    "DISCORD",
+    "PAYDAY",
+    "LUCKYBOOTS",
+    "YETIRAID"
+   ],
+   "hadiah": {
+    "discord": "20 min x2Cash",
+    "payday": "5 min x2Cash",
+    "luckyboots": "5 min 2× Luck",
+    "yetiraid": "2,500 Snowflakes + 5 Yeti wins"
+   },
+   "mati": [],
+   "ragu": [],
+   "tinjau": {
+    "discord": "kode",
+    "payday": "kode",
+    "luckyboots": "kode"
+   }
   }
  }
 }
