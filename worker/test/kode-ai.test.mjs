@@ -212,3 +212,13 @@ test("kode yang cuma terbaca AI tetap dicatat dari pengumumannya walau situs lai
   }
   assert.deepEqual(sengketa(p, ai, kenal("aktif"), t), [], "tak menambah pembacaan ulang");
 });
+
+test("kode entri tangan yang sudah lama tampil lagi kalau developer mengumumkannya ulang", async () => {
+  const { kenalSemua } = await import("../baca-discord.mjs");
+  const now = Date.parse("2026-12-31T09:00:00Z"), manual = (waktu, x = {}) => [{ game: "a", waktu, kode: [{ code: "DISCORD", ...x }] }];
+  const status = (m) => kenalSemua(new Map(), m, now).get("a")?.get("discord") ?? null;
+  assert.equal(status(manual("2026-11-28T23:43:00Z")), null);
+  assert.equal(status(manual("2026-12-20T00:00:00Z")), "manual");
+  assert.equal(status(manual("2026-11-28T23:43:00Z", { endsAt: "2027-01-05T00:00:00Z" })), "manual");
+  assert.equal(status([{ ...manual("2026-11-28T23:43:00Z")[0], mati: true }]), "manual", "yang sudah dinyatakan mati tetap dari tangan");
+});

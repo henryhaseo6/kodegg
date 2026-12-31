@@ -20,6 +20,7 @@ import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { ambilPesan, channelFeed, pemilikServer, teksPesan, kandidatKode, asalPesan, gambarPesan, asalDihapus, idWaktu } from "./src/sources/discord.mjs";
 import { KANAL_ASAL, PETA_SERVER } from "./src/discord-sumber.mjs";
+import { UMUR_MAKS_HARI } from "./src/sources/discord-resmi.mjs";
 import { kembaranTanpaSeru } from "./src/seru-ganda.mjs";
 import { kodeDariPengumuman, kodeTunggal, tingkatKuota, infoKuota, wilayahTeks, giftCardRoblox, KODE_MAKS } from "./src/discord-kode.mjs";
 import { BAHASA_SITUS } from "./src/discord-bahasa.mjs";
@@ -83,10 +84,16 @@ export async function kodeKita(data = DATA) {
   return peta;
 }
 
-/** Kode yang sudah kita punya per game, termasuk yang dimasukkan tangan (pembanding AI: src/kode-ai.mjs). */
-export function kenalSemua(kita, manual = pesanManual()) {
+/**
+ * Kode yang sudah kita punya per game, termasuk yang dimasukkan tangan (pembanding AI: src/kode-ai.mjs).
+ * Entri tangan yang umurnya lewat batas tampil tak dihitung: kalau developer mengumumkan kodenya lagi, pengumuman baru
+ * itulah yang menampilkannya (DISCORD, Build an Army!: entri 28 Nov, diumumkan ulang 31 Des 2026, sempat terbuang).
+ */
+export function kenalSemua(kita, manual = pesanManual(), now = Date.now()) {
   const m = new Map([...kita].map(([g, k]) => [g, new Map(k)]));
   for (const p of manual) for (const k of p.kode ?? []) {
+    const lama = now - Date.parse(p.waktu ?? "") > UMUR_MAKS_HARI * 864e5;
+    if (lama && !p.mati && !p.masihAktif && !k.permanen && !(Date.parse(k.endsAt ?? "") > now)) continue;
     const g = k.game ?? p.game, x = String(k.code).toLowerCase();
     if (!m.has(g)) m.set(g, new Map());
     if (!m.get(g).has(x)) m.get(g).set(x, "manual");

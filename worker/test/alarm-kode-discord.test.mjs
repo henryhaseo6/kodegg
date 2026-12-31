@@ -96,3 +96,13 @@ test("email pengumuman menyertakan tautan gamenya kalau gamenya dikenal", () => 
   assert.ok(body.includes("https://www.roblox.com/games/7/") && body.includes("https://kodegg.com/id/roblox/game-a/"));
   assert.ok(!isiIssue({ p: { ...p, game: null }, alasan: ["x"] }, { roblox }).body.includes("roblox.com"));
 });
+
+test("email 'gamenya belum jelas' tertutup sesudah gamenya dibalas dan kodenya terbaca", () => {
+  const p = { id: "88", waktu: "2026-12-31T04:22:01Z", masuk: "forward", game: null, sebab: "server asalnya (ID 1) belum terdaftar", kode: [{ code: "PAYDAY" }] };
+  const [i] = rencanaCekKode([p], [], { now: Date.parse("2026-12-31T05:00:00Z") });
+  const tutup = (...pesan) => rencanaTutup([{ number: 211, state: "open", body: i.body }], { pesan });
+  assert.deepEqual(tutup(p), []);
+  assert.deepEqual(tutup({ ...p, game: "a", kode: [] }), []);
+  assert.deepEqual(tutup({ ...p, game: "a", ragu: [{ code: "X" }] }), []);
+  assert.deepEqual(tutup({ ...p, game: "a" }), [{ nomor: 211, komentar: "Beres. Kodenya sudah tercatat: `PAYDAY`." }]);
+});

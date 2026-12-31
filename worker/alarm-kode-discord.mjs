@@ -82,7 +82,7 @@ async function main() {
     console.log(`::warning title=Kode perlu dicek manual::${x.title} — issue #${baru.number}`);
   }
   // Yang sudah beres ditutup sendiri (issue #48, 22 Des 2026: dua kodenya sudah dimasukkan tangan).
-  for (const x of rencanaTutup(issues, opsi)) {
+  for (const x of rencanaTutup(issues, { ...opsi, pesan: feed.pesan })) {
     await gh("POST", `/repos/${repo}/issues/${x.nomor}/comments`, { body: x.komentar });
     await gh("PATCH", `/repos/${repo}/issues/${x.nomor}`, { state: "closed", state_reason: "completed" });
     console.log(`alarm cek-kode: issue #${x.nomor} ditutup — ${x.komentar}`);
