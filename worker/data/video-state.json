@@ -1,8 +1,7 @@
 {
  "date": "2026-12-31",
- "todayCount": 49,
+ "todayCount": 50,
  "posted": {
-  "anime-astral-simulator:AUTOENTERGAMEMODE": true,
   "anime-astral-simulator:GAMEBOOSTS": true,
   "anime-astral-simulator:NENHXH": true,
   "anime-astral-simulator:UPDATE13": true,
@@ -4001,9 +4000,18 @@
   "animeadventures:DUNGEONREWORK": true,
   "promo:SPIDERCOLA": true,
   "wos:bye2026": true,
-  "gi:genshin2026radio": true
+  "gi:genshin2026radio": true,
+  "e7:happy2027e7": true
  },
  "log": [
+  {
+   "at": "2026-12-31T19:08:45.061Z",
+   "game": "e7",
+   "name": "Epic Seven",
+   "videoId": "YlymR83gEBU",
+   "title": "Epic Seven Codes (January 2027) 🎁 New Codes — Updated January 1, 2027 | KodeGG",
+   "mode": "upload"
+  },
   {
    "at": "2026-12-31T18:49:04.687Z",
    "game": "gi",
@@ -6397,14 +6405,6 @@
    "name": "The Vampire Legacies 2",
    "videoId": "eP_eMKW5Ed4",
    "title": "The Vampire Legacies 2 Codes (December 2026) 🎁 New Codes — Updated December 27, 2026 | KodeGG",
-   "mode": "upload"
-  },
-  {
-   "at": "2026-12-27T08:48:50.848Z",
-   "game": "1-huss-training",
-   "name": "+1 Huss Training",
-   "videoId": "3fzoXYgo1Nk",
-   "title": "+1 Huss Training Codes (December 2026) 🎁 Kode Terbaru Update 27 Desember 2026 — KodeGG",
    "mode": "upload"
   }
  ],

@@ -1,69 +1,6 @@
 [
   {
     "platform": "MOBILE",
-    "id": "e7",
-    "name": "Epic Seven",
-    "slug": "epic-seven",
-    "players": 0,
-    "rank": 1000000000,
-    "newCodes": [
-      {
-        "code": "HAPPY2027E7",
-        "reward": "MolaGora x10 + Potion of Ascension x1 + Awakening Elixir x1",
-        "date": "2026-12-31T16:25:39.365Z",
-        "firstSeenAt": "2026-12-31T17:23:18.770Z",
-        "endsAt": "2027-03-31T14:59:59.000Z"
-      }
-    ],
-    "activeCount": 3,
-    "fetchedAt": "2026-12-31T18:01:32.100Z",
-    "kodeResmi": [],
-    "allCodes": [
-      "E7_12PSYKE10",
-      "HAPPY2027E7",
-      "K7M2X9"
-    ],
-    "displayCodes": [
-      {
-        "code": "HAPPY2027E7",
-        "reward": "MolaGora x10 + Potion of Ascension x1 + Awakening Elixir x1",
-        "isNew": true,
-        "endsAt": "2027-03-31T14:59:59.000Z"
-      },
-      {
-        "code": "E7_12PSYKE10",
-        "reward": "Leif x15, Epic Equipment Charm x5, Epic Accessory Charm x5, Epic Artifact Charm x5",
-        "isNew": false,
-        "endsAt": "2027-02-11T02:59:00Z"
-      },
-      {
-        "code": "K7M2X9",
-        "reward": "Gold ×500,000",
-        "isNew": false
-      }
-    ],
-    "descCodes": [
-      {
-        "code": "HAPPY2027E7",
-        "reward": "MolaGora x10 + Potion of Ascension x1 + Awakening Elixir x1",
-        "isNew": true,
-        "endsAt": "2027-03-31T14:59:59.000Z"
-      },
-      {
-        "code": "E7_12PSYKE10",
-        "reward": "Leif x15, Epic Equipment Charm x5, Epic Accessory Charm x5, Epic Artifact Charm x5",
-        "isNew": false,
-        "endsAt": "2027-02-11T02:59:00Z"
-      },
-      {
-        "code": "K7M2X9",
-        "reward": "Gold ×500,000",
-        "isNew": false
-      }
-    ]
-  },
-  {
-    "platform": "MOBILE",
     "id": "nte",
     "name": "Neverness to Everness",
     "slug": "neverness-to-everness",
