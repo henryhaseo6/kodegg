@@ -164,11 +164,12 @@
    "update-codes:entri": 0.032834,
    "update-codes:ringkasan": 0.019298,
    "update-codes:periksa": 0.01257,
-   "update-codes:catatan": 0.005239,
-   "update-codes:saring": 0.003875,
+   "update-codes:catatan": 0.009671,
+   "update-codes:saring": 0.006374,
    "discord-cepat:saring": 0.000532,
    "discord-cepat:entri": 0.050512,
-   "discord-cepat:periksa": 0.011464
+   "discord-cepat:periksa": 0.011464,
+   "update-codes:panduan": 0.07509
   }
  }
 }

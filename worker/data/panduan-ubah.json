@@ -1748,10 +1748,66 @@
    "pada": "2026-12-30T05:47:52.397Z",
    "sebab": "ditulis",
    "diputus": "2026-12-30T07:07:24.566Z"
+  },
+  {
+   "id": "87cd182a1e",
+   "kunci": [
+    "baris",
+    "The crew you can hire",
+    "Engineer"
+   ],
+   "bagian": "The crew you can hire",
+   "nama": "Engineer",
+   "jenis": "tambahan",
+   "lama": {
+    "id": "Membuat dan memeriksa section roket di bawah Rhea.",
+    "en": "Builds and inspects rocket sections under Rhea."
+   },
+   "kutipan": "Astronauts: hire them on the CREW tab and they rack, cable and start servers on your space station",
+   "alasan": "Daftar kru belum punya Astronaut, sekarang ada yang bisa direkrut untuk mengurus server di station.",
+   "baru": {
+    "id": "Direkrut lewat tab CREW. Memasang rack, memasang kabel, dan menyalakan server di space station-mu.",
+    "en": "Hired on the CREW tab. They rack, cable and start servers on your space station.",
+    "nama": "Astronaut"
+   },
+   "game": "build-an-ai",
+   "pesan": "1588002894907711572",
+   "waktu": "2026-12-31T01:16:18.987Z",
+   "url": "https://discord.com/channels/1578094177370243194/1578097667895197848/1588002832722825298",
+   "status": "menunggu",
+   "kurang": "bukan perubahan angka di satu baris tabel",
+   "pada": "2026-12-31T02:07:19.808Z"
+  },
+  {
+   "id": "d7be899abd",
+   "kunci": [
+    "baris",
+    "Space Data Center guide",
+    "An A grade for Starmind"
+   ],
+   "bagian": "Space Data Center guide",
+   "nama": "An A grade for Starmind",
+   "jenis": "berubah",
+   "lama": {
+    "id": "Kelihatannya bisa, tapi jarang. Satu layar menunjukkan 6,620 Smarts sesudah Starmind selesai, sedangkan grade B berakhir di 6,600. Huruf A-nya sendiri belum kami lihat.",
+    "en": "It looks possible, but rare. One screen shows 6,620 Smarts after Starmind finished, while a grade B ends at 6,600. We have not seen the letter A itself."
+   },
+   "kutipan": "Gen 10 and 11 can get an A in space now",
+   "alasan": "Tadinya grade A untuk Starmind dibilang jarang dan belum terlihat, sekarang Gen 10 dan 11 resmi bisa dapat A.",
+   "baru": {
+    "id": "Bisa. Gen 10 dan Gen 11 bisa mendapat grade A di luar angkasa. Satu layar menunjukkan 6,620 Smarts sesudah Starmind selesai, sedangkan grade B berakhir di 6,600.",
+    "en": "It is possible. Gen 10 and Gen 11 can get an A in space. One screen shows 6,620 Smarts after Starmind finished, while a grade B ends at 6,600."
+   },
+   "game": "build-an-ai",
+   "pesan": "1588002894907711572",
+   "waktu": "2026-12-31T01:16:18.987Z",
+   "url": "https://discord.com/channels/1578094177370243194/1578097667895197848/1588002832722825298",
+   "status": "menunggu",
+   "kurang": "kalimatnya ikut berubah",
+   "pada": "2026-12-31T02:07:19.808Z"
   }
  ],
  "dibaca": {
-  "1584740936574050340": "6c3ebbaa33e0",
   "1584755529052594246": "981d711e3a10",
   "1584755527747895308": "fd3cd095d796",
   "1584768796051382343": "29abfef453bf",
@@ -2739,6 +2795,8 @@
   "1587983817523175062": "8dea9df42268",
   "1587972299863363726": "025b95da8880",
   "1587972282066669694": "4ff953251029",
-  "1587989658132811969": "6526d869ab1d"
+  "1587989658132811969": "6526d869ab1d",
+  "1588002894907711572": "d948b2cc7b43",
+  "1588004720834904138": "23881367f2b8"
  }
 }

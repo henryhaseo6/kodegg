@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T01:06:57.303Z",
+ "updatedAt": "2026-12-31T02:07:08.309Z",
  "v": 1,
  "versi": 1,
  "temuan": [
@@ -34,10 +34,25 @@
      "alasan": "Catatan menulis rilis akhir Oktober 2026, tapi pesan ini bilang masih beta dan rilisnya dalam sebulan ke depan."
     }
    ]
+  },
+  {
+   "id": "1588002894907711572",
+   "game": "build-an-ai",
+   "waktu": "2026-12-31T01:16:18.987Z",
+   "url": "https://discord.com/channels/1578094177370243194/1578097667895197848/1588002832722825298",
+   "poin": [
+    {
+     "no": "angka16.1",
+     "bagian": "Kru yang bisa kamu rekrut",
+     "teks": "Technician: Mengisi rack di Desert Hall dan mengganti server lama. Tetap bekerja saat kamu offline, dengan gaji penuh. Paling banyak 4.",
+     "jenis": "tambahan",
+     "kutipan": "Astronauts: hire them on the CREW tab and they rack, cable and start servers on your space station",
+     "alasan": "Daftar kru di catatan cuma Technician, Cabler, Recycler, dan Engineer; sekarang ada Astronaut yang bisa memasang rack, kabel, dan menyalakan server di station."
+    }
+   ]
   }
  ],
  "dibaca": {
-  "1584740936574050340": "6c3ebbaa33e0",
   "1584755529052594246": "981d711e3a10",
   "1584755527747895308": "fd3cd095d796",
   "1584768796051382343": "29abfef453bf",
@@ -1025,6 +1040,8 @@
   "1587983817523175062": "8dea9df42268",
   "1587972299863363726": "025b95da8880",
   "1587972282066669694": "4ff953251029",
-  "1587989658132811969": "6526d869ab1d"
+  "1587989658132811969": "6526d869ab1d",
+  "1588002894907711572": "d948b2cc7b43",
+  "1588004720834904138": "23881367f2b8"
  }
 }

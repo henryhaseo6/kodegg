@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-31T01:01:33.671Z",
+  "updatedAt": "2026-12-31T02:01:39.085Z",
   "counts": {
-    "active": 59,
+    "active": 58,
     "archived": 200
   },
   "events": [
@@ -406,30 +406,6 @@
       "rewards": [],
       "source": "HoYoLAB",
       "url": "https://www.hoyolab.com/article/47913171"
-    },
-    {
-      "game": "tot",
-      "gameName": "Tears of Themis",
-      "type": "event",
-      "typeName": null,
-      "title": {
-        "en": "Blazing Reveries",
-        "id": "Blazing Reveries"
-      },
-      "subtitle": "",
-      "desc": {
-        "en": "Beautiful memories engraved in the heart. Blazing Reveries will be available on 2026/12/4 at 11:00 (UTC+9)! ✦ Blazing Reveries Event Period: 2026/12/4 11:00 - 2027/1/8 04:00 (UTC+9) ✦ Regular Reveries",
-        "id": "Beautiful memories engraved in the heart. Blazing Reveries will be available on 2026/12/4 at 11:00 (UTC+9)! ✦ Blazing Reveries Event Period: 2026/12/4 11:00 - 2027/1/8 04:00 (UTC+9) ✦ Regular Reveries"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/11/23/d4fdaa7d3046530a0292b1a699bec3a9_7337530273680509009.png",
-      "startsAt": "2026-12-04T02:00:00.000Z",
-      "endsAt": "2027-01-07T19:00:00.000Z",
-      "postedAt": "2026-12-03T02:00:02.000Z",
-      "characters": [],
-      "weapons": [],
-      "rewards": [],
-      "source": "HoYoLAB",
-      "url": "https://www.hoyolab.com/article/47642224"
     },
     {
       "game": "zzz",
