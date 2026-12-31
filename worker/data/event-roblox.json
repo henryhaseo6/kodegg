@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T02:28:10.761Z",
+ "updatedAt": "2026-12-31T02:38:36.869Z",
  "v": 1,
  "jadwal": {
   "1-anime-destroy-planet": [
@@ -292,14 +292,6 @@
     "judul": "Big Update ?",
     "mulai": "2027-01-02T16:00:12.872Z",
     "akhir": "2027-01-02T16:45:12.872Z"
-   }
-  ],
-  "anime-expeditions": [
-   {
-    "id": "207436515790422617",
-    "judul": "WINTER UPDATE",
-    "mulai": "2026-12-31T02:30:54.561Z",
-    "akhir": "2027-01-23T05:37:54.561Z"
    }
   ],
   "anime-fighters-simulator": [
@@ -2984,8 +2976,8 @@
    {
     "id": "4344081988288905885",
     "judul": "TOKYO NIGHTS 東京ナイト.",
-    "mulai": "2027-01-02T00:00:43.924Z",
-    "akhir": "2027-01-03T03:00:43.924Z"
+    "mulai": "2027-01-02T13:00:43.924Z",
+    "akhir": "2027-01-04T03:00:43.924Z"
    }
   ],
   "tukang-parkir-simulator": [
@@ -3454,6 +3446,14 @@
     "judul": "CHRISTMAS UPDATE PART 2",
     "mulai": "2026-12-17T21:00:40.793Z",
     "akhir": "2027-01-19T08:00:40.793Z"
+   }
+  ],
+  "anime-expeditions": [
+   {
+    "id": "207436515790422617",
+    "judul": "WINTER UPDATE",
+    "mulai": "2026-12-31T02:30:54.561Z",
+    "akhir": "2027-01-23T05:37:54.561Z"
    }
   ],
   "anime-final-quest": [

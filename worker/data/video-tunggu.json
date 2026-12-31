@@ -97,10 +97,111 @@
    "titip": [
     {
      "code": "ANHUITRAVEL",
-     "game": "tot",
-     "gameName": "Tears of Themis",
      "reward": "\"Travel - Anhui's Charm\" Namecard",
+     "date": "2026-12-31T02:17:55.047Z",
+     "firstSeenAt": "2026-12-31T02:22:53.332Z",
      "endsAt": "2026-12-31T11:00:00.000Z"
+    }
+   ]
+  },
+  "roblox:cat-heist": {
+   "nama": "CAT HEIST",
+   "slug": "cat-heist",
+   "pemain": 13232,
+   "jenis": "baru",
+   "sejak": "2026-12-31T02:38:54.279Z",
+   "kode": [
+    {
+     "code": "10KCCU",
+     "reward": "a total of 500 CANS and 6 LIVES (10KCCU + 1MVISITS)",
+     "endsAt": "2027-01-07T23:59:59Z",
+     "baru": true,
+     "resmi": true,
+     "s": "ac34a279fa",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "CAT HEIST (grup Roblox) (dimasukkan manual)",
+        "waktu": "2026-12-30T20:55:41Z",
+        "url": "https://www.roblox.com/communities/35048455/x#!/announcements/56b1d150-a26e-40ac-9555-ac06e524a93b",
+        "teks": "NEW CODES\n10KCCU\n1MVISITS\nThat's a total of 500 CANS and 6 LIVES!\nThe new codes will remain valid until January 7 (UTC)"
+       }
+      ]
+     }
+    },
+    {
+     "code": "1MVISITS",
+     "reward": "a total of 500 CANS and 6 LIVES (10KCCU + 1MVISITS)",
+     "endsAt": "2027-01-07T23:59:59Z",
+     "baru": true,
+     "resmi": true,
+     "s": "2d0b52cc5a",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "CAT HEIST (grup Roblox) (dimasukkan manual)",
+        "waktu": "2026-12-30T20:55:41Z",
+        "url": "https://www.roblox.com/communities/35048455/x#!/announcements/56b1d150-a26e-40ac-9555-ac06e524a93b",
+        "teks": "NEW CODES\n10KCCU\n1MVISITS\nThat's a total of 500 CANS and 6 LIVES!\nThe new codes will remain valid until January 7 (UTC)"
+       }
+      ]
+     }
+    },
+    {
+     "code": "CHRISTMASCANS",
+     "reward": null,
+     "endsAt": "2026-12-31T23:59:59Z",
+     "resmi": true,
+     "s": "56e1d4956c",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "CAT HEIST (grup Roblox) (dimasukkan manual)",
+        "waktu": "2026-12-25T03:00:52Z",
+        "url": "https://www.roblox.com/communities/35048455/x#!/announcements/4762b356-0741-4bfa-9ed5-6a0af850b80b",
+        "teks": "CHRISTMAS CODE DROP\n\"CHRISTMASCANS\"\n\"XMASLIVE\"\nYou can redeem these codes by going to Settings → Redeem in the game!"
+       }
+      ]
+     }
+    },
+    {
+     "code": "XMASLIVE",
+     "reward": null,
+     "endsAt": "2026-12-31T23:59:59Z",
+     "resmi": true,
+     "s": "6ce652b0a1",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "CAT HEIST (grup Roblox) (dimasukkan manual)",
+        "waktu": "2026-12-25T03:00:52Z",
+        "url": "https://www.roblox.com/communities/35048455/x#!/announcements/4762b356-0741-4bfa-9ed5-6a0af850b80b",
+        "teks": "CHRISTMAS CODE DROP\n\"CHRISTMASCANS\"\n\"XMASLIVE\"\nYou can redeem these codes by going to Settings → Redeem in the game!"
+       }
+      ]
+     }
+    }
+   ],
+   "titip": [
+    {
+     "code": "10KCCU",
+     "reward": "a total of 500 CANS and 6 LIVES (10KCCU + 1MVISITS)",
+     "sejak": "2026-12-30T20:55:41.000Z",
+     "endsAt": "2027-01-07T23:59:59Z",
+     "resmi": true,
+     "date": "2026-12-30T20:55:41.000Z"
+    },
+    {
+     "code": "1MVISITS",
+     "reward": "a total of 500 CANS and 6 LIVES (10KCCU + 1MVISITS)",
+     "sejak": "2026-12-30T20:55:41.000Z",
+     "endsAt": "2027-01-07T23:59:59Z",
+     "resmi": true,
+     "date": "2026-12-30T20:55:41.000Z"
     }
    ]
   }
