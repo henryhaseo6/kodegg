@@ -1,9 +1,7 @@
 {
  "date": "2026-12-30",
- "todayCount": 21,
+ "todayCount": 23,
  "posted": {
-  "throw-a-seed:STARFALL": true,
-  "throw-a-seed:CANDY": true,
   "throw-a-seed:1KFAVORITES": true,
   "throw-a-seed:UPDATE": true,
   "throw-a-seed:HYPE": true,
@@ -4001,9 +3999,27 @@
   "cat-heist:10KCCU": true,
   "cat-heist:1MVISITS": true,
   "cat-heist:CHRISTMASCANS": true,
-  "cat-heist:XMASLIVE": true
+  "cat-heist:XMASLIVE": true,
+  "tot:anhuitravel": true,
+  "survive-dr-doom:19KLIKES": true
  },
  "log": [
+  {
+   "at": "2026-12-31T04:22:11.856Z",
+   "game": "survive-dr-doom",
+   "name": "Survive Dr Doom",
+   "videoId": "uO8ebzSF2Tg",
+   "title": "Survive Dr Doom Codes (December 2026) 🎁 New Codes — Updated December 31, 2026 | KodeGG",
+   "mode": "upload"
+  },
+  {
+   "at": "2026-12-31T04:22:11.856Z",
+   "game": "tot",
+   "name": "Tears of Themis",
+   "videoId": "GMimf2CoLlQ",
+   "title": "Tears of Themis Codes (December 2026) 🎁 New Codes — Updated December 31, 2026 | KodeGG",
+   "mode": "upload"
+  },
   {
    "at": "2026-12-31T03:18:10.204Z",
    "game": "cat-heist",
@@ -6387,22 +6403,6 @@
    "name": "Toilet Masters Tower Defense",
    "videoId": "RJovjRgGGYw",
    "title": "Toilet Masters Tower Defense Codes (December 2026) 🎁 Kode Terbaru Update 26 Desember 2026 — KodeGG",
-   "mode": "upload"
-  },
-  {
-   "at": "2026-12-26T09:23:14.065Z",
-   "game": "all-star-tower-defense",
-   "name": "All Star Tower Defense",
-   "videoId": "jV_P1i2u5yo",
-   "title": "All Star Tower Defense Codes (December 2026) 🎁 New Codes — Updated December 26, 2026 | KodeGG",
-   "mode": "upload"
-  },
-  {
-   "at": "2026-12-26T07:21:49.078Z",
-   "game": "mukbang-students",
-   "name": "Mukbang Students",
-   "videoId": "Vk3osIeNzqo",
-   "title": "Mukbang Students Codes (December 2026) 🎁 Kode Terbaru Update 26 Desember 2026 — KodeGG",
    "mode": "upload"
   }
  ],
