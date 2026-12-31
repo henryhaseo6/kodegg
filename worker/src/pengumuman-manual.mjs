@@ -440,6 +440,9 @@ export const PENGUMUMAN_MANUAL = [
     // Batas pertama untuk dua kode lama, batas kedua hanya untuk LATECHRISTMAS (21:47 UTC: "u have 1 hour 13 min to redeem the old upd codes though").
     { waktu: "2026-12-26T21:38:42.771Z", id: "1586498519521431623", teks: "codes: MERRYCHRISTMAS, RIPMYWIFI and LATECHRISTMAS\n70 and 30 free rerolls till <t:1798326000:f>\n120 free rerolls till <t:1798927199:f>, redeem them in the codes page of the menu",
       kode: [{ code: "MERRYCHRISTMAS", reward: "70 Rerolls", endsAt: "2026-12-26T23:00:00Z" }, { code: "RIPMYWIFI", reward: "30 Rerolls", endsAt: "2026-12-26T23:00:00Z" }, { code: "LATECHRISTMAS", reward: "120 Rerolls", endsAt: "2027-01-02T21:59:59Z" }] },
+    // Batas pertama untuk HAPPYNEWYEARS (100), batas kedua untuk LATECHRISTMAS (120, sama dengan pengumuman 26 Des). Bot memakai batas pertama untuk keduanya.
+    { waktu: "2026-12-31T20:02:51Z", id: "1588286332646461441", kanal: "update-logs", teks: "codes: HAPPYNEWYEARS and LATECHRISTMAS\n100 free rerolls till <t:1799359199:f> and 120 till <t:1798927199:f>, redeem them in the codes page of the menu",
+      kode: [{ code: "HAPPYNEWYEARS", reward: "100 Rerolls", endsAt: "2027-01-07T21:59:59Z" }, { code: "LATECHRISTMAS", reward: "120 Rerolls", endsAt: "2027-01-02T21:59:59Z" }] },
   ].map(({ id, kanal = "announcements", ...e }) => ({ game: "kizuna", platform: "roblox", server: `Kizuna #${kanal}`, dariTeks: true,
     url: `https://discord.com/channels/1534551286375120979/${kanal === "announcements" ? "1534697065165361194" : "1534551290552516690"}/${id}`, ...e })),
   // Hanya tercantum di daftar EXPIRED situs resminya; waktunya = tanggal berakhir di sana, bukan tanggal terbit.
