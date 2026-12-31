@@ -19,8 +19,9 @@ export default {
       en: "Which seeds pay off fastest, what each raft level gives you, and how to chase the legendary fish.",
     },
   },
-  diperbarui: "2026-12-29T15:23:00Z",
+  diperbarui: "2026-12-31T15:57:00Z",
   revisi: [
+    { waktu: "2026-12-31T15:57:00Z", di: ["update"], id: "Dibetulkan: event Natal ditutup tengah malam sesudah 31 Desember, bukan pukul 20:00 WIB. Kotak yang belum dibuka tidak hilang.", en: "Corrected: the Christmas event closes at midnight after 31 December, not at 20:00 Thai time. Unopened boxes do not disappear." },
     { waktu: "2026-12-29T15:23:00Z", di: ["panduan"], id: "Ditambah: Jaring Pelangi sekarang bisa dipakai 100 kali sehari dan koinnya bisa disimpan sampai 75.000.", en: "Added: the Rainbow Net now allows 100 draws a day and the coin bag holds up to 75,000." },
     { waktu: "2026-12-28T16:39:00Z", di: ["panduan"], id: "Ditambah: cara main event Pecah Garam, Mesin Emas, Jaring Pelangi, dan timbangan ikan dari update 28 Desember.", en: "Added: how the Salt Smash event, the Gold Machine, the Rainbow Net and the fish scale from the 28 December update work." },
   ],
@@ -30,9 +31,9 @@ export default {
   },
   mendatang: [
     {
-      sampai: "2026-12-31T13:00:00Z",
-      id: ["Southern Christmas sampai 31 Desember, 20:00 WIB", "Selesaikan 3 misi harian, lalu tukar kepingan saljunya dengan 2 Kotak Natal gratis di tab Tukar. Saat pertama kali masuk mulai 25 Desember, kamu juga dapat 500 kepingan salju, cukup untuk 5 kotak. Kotak lama bisa ditukar dengan kotak baru pada 25 Desember, dan tetap bisa dibuka setelah event-nya selesai."],
-      en: ["Southern Christmas runs until 31 December, 20:00 Thai time", "Finish 3 daily quests, then trade the snowflakes for 2 free Christmas Boxes in the Exchange tab. The first time you join from 25 December, you also get 500 snowflakes, enough for 5 boxes. Old boxes can be swapped for new ones on 25 December, and you can still open them after the event ends."],
+      sampai: "2026-12-31T17:00:00Z",
+      id: ["Southern Christmas sampai 31 Desember, tengah malam WIB", "Tukar semua kepingan salju sebelum event-nya tutup. Selesaikan 3 misi harian, lalu tukar kepingan saljunya dengan 2 Kotak Natal gratis di tab Tukar. Saat pertama kali masuk mulai 25 Desember, kamu juga dapat 500 kepingan salju, cukup untuk 5 kotak. Kotak lama bisa ditukar dengan kotak baru pada 25 Desember, dan tetap bisa dibuka setelah event-nya selesai."],
+      en: ["Southern Christmas runs until midnight on 31 December, Thai time", "Trade all your snowflakes before the event closes. Finish 3 daily quests, then trade the snowflakes for 2 free Christmas Boxes in the Exchange tab. The first time you join from 25 December, you also get 500 snowflakes, enough for 5 boxes. Old boxes can be swapped for new ones on 25 December, and you can still open them after the event ends."],
     },
     {
       sampai: "2027-01-04T17:00:00Z",
@@ -177,8 +178,8 @@ export default {
     { waktu: "2026-12-24T17:47:22Z", besar: true, kode: [], url: "https://discord.com/channels/1570993525959565333/1574132486311645345/1585715526083153932", rincian: {
         id: ["Kepingan salju: 500 saat pertama kali masuk mulai 25 Desember, dan 100 cukup untuk 1 Kotak Natal. Yang ada di game tepat tengah malam dapat tambahan 200 dan tiket mancing otomatis 3 jam", "Surat untuk semua pemain: 12 tiket mancing otomatis 1 jam, kartu Laut ×2, kartu Darat ×2, 10 kartu jaminan, serta kupon makan dan minum", "Hoki: x3 sepanjang 25 Desember, atau x5 dengan pass", "Kotak segel es dan Kotak merah Santa: dibuka mulai 25 Desember 06:00 WIB, mundur 6 jam karena bug", "Kotak Pak Daeng: toko baru di ujung pasar ikan. Ada 5 jenis kotak dekorasi rakit dan kotak papan nama rumah, dibeli dengan uang di dalam game. Semua peluangnya terlihat sebelum membeli", "Muatan kendaraan: Family Trike 2 peti ikan dan 6 ikan besar, truk tani 6 ikan besar, pikap Natal 4 peti ikan dan 10 ikan besar", "Rebirth 6 sampai 10: latar, title, dan gerakan baru", "Dekorasi rakit: motif dinding, lantai, dan tirai, 10 barang baru untuk tepi rakit, dan tepi keramba juga bisa dihias", "Lainnya: pikul 2 ikan besar sekaligus, potong sashimi sendiri, minigame borgol lebih mudah, dan ikan di tangan serta kepiting di perangkap tidak hilang saat keluar dari game"],
         en: ["Snowflakes: 500 the first time you join from 25 December, and 100 is enough for 1 Christmas Box. Players in the game right at midnight got 200 more and a 3-hour auto-fishing ticket", "Mail for every player: 12 auto-fishing tickets of 1 hour, a Sea ×2 card, a Land ×2 card, 10 bail cards, and meal and drink coupons", "Luck: x3 all day on 25 December, or x5 with the pass", "Ice-seal box and Santa's red box: open from 25 December, 06:00 Thai time, 6 hours late because of a bug", "Uncle Daeng's Boxes: a new shop at the end of the fish market. It has 5 kinds of raft decor boxes and a house sign box, all for in-game money. Every chance is shown before you buy", "Vehicle loads: Family Trike 2 fish crates and 6 big fish, farm truck 6 big fish, Christmas pickup 4 fish crates and 10 big fish", "Rebirths 6 to 10: new scenes, titles and moves", "Raft decor: wall, floor and curtain patterns, 10 new items for the raft edge, and the cage edges can be decorated too", "Also: carry 2 big fish at once, slice sashimi yourself, an easier handcuff mini-game, and fish in your hands and crabs in traps no longer vanish when you leave the game"] },
-      id: ["Update 25 Desember: hadiah Natal dan Kotak Pak Daeng", "Ada kepingan salju, surat hadiah untuk semua pemain, dan hoki x3 seharian. Event Natalnya sendiri berjalan sampai 31 Desember, 20:00 WIB."],
-      en: ["25 December update: Christmas gifts and Uncle Daeng's Boxes", "It brings snowflakes, gifts by mail for every player and a day of x3 luck. The Christmas event itself runs until 31 December, 20:00 Thai time."] },
+      id: ["Update 25 Desember: hadiah Natal dan Kotak Pak Daeng", "Ada kepingan salju, surat hadiah untuk semua pemain, dan hoki x3 seharian. Event Natalnya sendiri berjalan sampai 31 Desember, tengah malam WIB."],
+      en: ["25 December update: Christmas gifts and Uncle Daeng's Boxes", "It brings snowflakes, gifts by mail for every player and a day of x3 luck. The Christmas event itself runs until midnight on 31 December, Thai time."] },
     { waktu: "2026-12-24T09:05:21Z", kode: [], url: "https://discord.com/channels/1570993525959565333/1574132486311645345/1585584155041996891", rincian: {
         id: ["Cara pakai: berdiri di perahumu sendiri, pakai tiket mancing otomatis, lalu tekan Auto. Fitur ini sudah aktif", "Mematikan: ketuk kartu mancing otomatis di layar, lalu matikan \"Ember penuh → peti perahu\"", "Ember dan peti sama-sama penuh: Auto berhenti dan ada bunyi. Jual ikannya, lalu tekan Auto lagi"],
         en: ["How to use it: stand on your own boat, use an auto-fishing ticket, then press Auto. It is already on", "Turning it off: tap the auto-fishing card on your screen, then switch off \"Bucket full → boat crate\"", "Bucket and crate both full: Auto stops and plays a sound. Sell your fish, then press Auto again"] },
@@ -217,8 +218,8 @@ export default {
       id: ["Update 20 Desember: Golden Durian dan perahu cumi", "Event durian kembali sampai 26 Desember, bersama perahu Lv4 dan satu pulau baru."],
       en: ["20 December update: Golden Durian and squid boat", "The durian event is back until 26 December, along with a Lv4 boat and a new islet."] },
     { waktu: "2026-12-19T15:18:00Z", kode: [],
-      id: ["Misi Natal memberi kepingan salju", "Mulai 19 Desember 20:00 WIB, tiap misi memberi 35 kepingan salju sebagai pengganti kotak, dan 100 kepingan bisa ditukar dengan satu kotak. Kotak Santa berhenti dibagikan, dan sisanya harus dibuka sebelum 26 Desember 20:00 WIB."],
-      en: ["Christmas quests give snowflakes", "From 19 December, 20:00 Thai time, each quest gives 35 snowflakes instead of boxes, and 100 snowflakes trade for one box. Santa Boxes stopped dropping, and any left must be opened before 26 December, 20:00 Thai time."] },
+      id: ["Misi Natal memberi kepingan salju", "Mulai 19 Desember 20:00 WIB, tiap misi memberi 35 kepingan salju sebagai pengganti kotak, dan 100 kepingan bisa ditukar dengan satu kotak. Kotak Santa berhenti dibagikan, dan sisanya bisa dibuka kapan saja."],
+      en: ["Christmas quests give snowflakes", "From 19 December, 20:00 Thai time, each quest gives 35 snowflakes instead of boxes, and 100 snowflakes trade for one box. Santa Boxes stopped dropping, and any left can be opened any day."] },
     { waktu: "2026-12-18T09:20:02Z", kode: ["HIWCODE"],
       id: ["Kode untuk yang lapar kode", "HIWCODE khusus 50.000 pemain pertama, dan hari itu juga hilang dari daftar kode aktif wiki resminya."],
       en: ["A code for the code-hungry", "HIWCODE was for the first 50,000 players only, and left the official wiki's list of active codes the same day."] },
@@ -233,8 +234,8 @@ export default {
     { waktu: "2026-12-12T22:54:00Z", besar: true, kode: ["SANTA", "THX20M"], rincian: {
         id: ["Santa Box: kerjakan apa saja sampai meterannya penuh, lalu buka di pohon Natal kota. Isinya sampai ฿100,000, atau Santa Star senilai ฿1,000,000 yang hanya ada 10 di semua server", "Misi: 3 per hari, dan menyelesaikan ketiganya memberi 2 Christmas Boxes", "Hadiah 2, 3, 5, dan 7 hari: skin senjata, Candy Rod, skin lain, dan Sleigh Bike", "Yang baru: halaman skin 3D, SMG, membawa peti ikan sendiri, dan melihat ke belakang saat naik perahu"],
         en: ["Santa Box: do any job until the meter is full, then open it at the town Christmas tree. It holds up to ฿100,000, or a Santa Star worth ฿1,000,000, with only 10 across all servers", "Quests: 3 a day, and finishing all three gives 2 Christmas Boxes", "Rewards for 2, 3, 5 and 7 days: a weapon skin, the Candy Rod, another skin and the Sleigh Bike", "New: a 3D skin page, an SMG, carrying fish crates yourself, and looking back while boating"] },
-      id: ["Southern Christmas", "Salju turun di laut selatan dan seluruh kota dihias lampu. Event ini gratis untuk semua pemain sampai 31 Desember, 20:00 WIB."],
-      en: ["Southern Christmas", "Snow falls on the southern sea and the whole town is lit up. The event is free for everyone until 31 December, 20:00 Thai time."] },
+      id: ["Southern Christmas", "Salju turun di laut selatan dan seluruh kota dihias lampu. Event ini gratis untuk semua pemain sampai 31 Desember, tengah malam WIB."],
+      en: ["Southern Christmas", "Snow falls on the southern sea and the whole town is lit up. The event is free for everyone until midnight on 31 December, Thai time."] },
     { waktu: "2026-12-11T15:21:00Z", kode: ["THX50K", "THX70K"],
       id: ["Hadiah login hari ke-14", "Hadiah utamanya, truk tani, sempat ditunda sehari karena masalah pengiriman hadiah. Hari ke-14 dihitung dari 29 November, jadi jatuhnya 12 Desember, dan 13 hari sebelumnya harus lengkap."],
       en: ["The day 14 login reward", "The main prize, a farm truck, was delayed by a day because of a problem with sending rewards. Day 14 counts from 29 November, so it fell on 12 December, and the 13 days before it had to be complete."] },
