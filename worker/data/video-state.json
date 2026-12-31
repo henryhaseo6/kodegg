@@ -1,8 +1,7 @@
 {
  "date": "2026-12-31",
- "todayCount": 56,
+ "todayCount": 57,
  "posted": {
-  "anime-astral-simulator:UPDATE14": true,
   "anime-astral-simulator:KARMA": true,
   "anime-astral-simulator:CHAKRA": true,
   "anime-astral-simulator:NINJAEXAM": true,
@@ -4001,9 +4000,18 @@
   "ragdoll-soccer:STADIUM": true,
   "ragdoll-soccer:WELCOMEBACK": true,
   "ragdoll-soccer:GOAT7": true,
-  "native-southerner:HNY2027": true
+  "native-southerner:HNY2027": true,
+  "ragdoll-prison:UPDATE32": true
  },
  "log": [
+  {
+   "at": "2026-12-31T20:20:11.182Z",
+   "game": "ragdoll-prison",
+   "name": "Ragdoll Prison",
+   "videoId": "_BACmeQ6BFE",
+   "title": "Ragdoll Prison Codes (January 2027) 🎁 New Codes — Updated January 1, 2027 | KodeGG",
+   "mode": "upload"
+  },
   {
    "at": "2026-12-31T20:08:40.904Z",
    "game": "native-southerner",
@@ -6397,14 +6405,6 @@
    "name": "Steal an Anime Pack",
    "videoId": "mKd_IjmEKBE",
    "title": "Steal an Anime Pack Codes (December 2026) 🎁 Kode Terbaru Update 27 Desember 2026 — KodeGG",
-   "mode": "upload"
-  },
-  {
-   "at": "2026-12-27T12:21:58.000Z",
-   "game": "survive-dr-doom",
-   "name": "Survive Dr Doom",
-   "videoId": "nb8ucQDsKUQ",
-   "title": "Survive Dr Doom Codes (December 2026) 🎁 New Codes — Updated December 27, 2026 | KodeGG",
    "mode": "upload"
   }
  ],
