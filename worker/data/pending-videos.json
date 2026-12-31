@@ -1,5 +1,55 @@
 [
   {
+    "platform": "MOBILE",
+    "id": "wos",
+    "name": "Whiteout Survival",
+    "slug": "whiteout-survival",
+    "players": 0,
+    "rank": 1000000000,
+    "newCodes": [
+      {
+        "code": "Bye2026",
+        "game": "wos",
+        "gameName": "Whiteout Survival",
+        "reward": "",
+        "endsAt": "2027-01-30T23:59:00.000Z"
+      }
+    ],
+    "activeCount": 2,
+    "fetchedAt": "2026-12-31T13:01:42.825Z",
+    "kodeResmi": [],
+    "allCodes": [
+      "Bye2026",
+      "gogoWOS"
+    ],
+    "displayCodes": [
+      {
+        "code": "Bye2026",
+        "reward": "",
+        "isNew": true,
+        "endsAt": "2027-01-30T23:59:00.000Z"
+      },
+      {
+        "code": "gogoWOS",
+        "reward": "10K Hero XP, 2x Gold Keys, 5x 100 Gems, 20x 5m General Speedup",
+        "isNew": false
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "Bye2026",
+        "reward": "",
+        "isNew": true,
+        "endsAt": "2027-01-30T23:59:00.000Z"
+      },
+      {
+        "code": "gogoWOS",
+        "reward": "10K Hero XP, 2x Gold Keys, 5x 100 Gems, 20x 5m General Speedup",
+        "isNew": false
+      }
+    ]
+  },
+  {
     "platform": "ROBLOX",
     "id": "anime-expeditions",
     "name": "Anime Expeditions",
