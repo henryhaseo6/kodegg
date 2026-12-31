@@ -1,5 +1,52 @@
 [
   {
+    "platform": "ROBLOX",
+    "id": "roblox-promo",
+    "name": "Roblox Promo Codes",
+    "slug": "promo-codes",
+    "players": 0,
+    "isPromo": true,
+    "promoActive": [
+      {
+        "code": "SPIDERCOLA",
+        "reward": "Spider Cola",
+        "sources": [
+          "RoCodes.gg",
+          "Roblox Den"
+        ],
+        "sourceUrls": {
+          "RoCodes.gg": "https://rocodes.gg/promo-codes",
+          "Roblox Den": "https://robloxden.com/promo-codes"
+        },
+        "crossCheck": [
+          "Fossbytes"
+        ],
+        "verified": true,
+        "ujiManualAt": "2026-08-07",
+        "firstSeenAt": "2026-07-22T08:00:46.163Z"
+      }
+    ],
+    "rank": 500000000,
+    "newCodes": [],
+    "activeCount": 1,
+    "fetchedAt": "2026-12-31T17:01:47.884Z",
+    "allMode": true,
+    "displayCodes": [
+      {
+        "code": "SPIDERCOLA",
+        "reward": "Spider Cola",
+        "isNew": false
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "SPIDERCOLA",
+        "reward": "Spider Cola",
+        "isNew": false
+      }
+    ]
+  },
+  {
     "platform": "MOBILE",
     "id": "wos",
     "name": "Whiteout Survival",
