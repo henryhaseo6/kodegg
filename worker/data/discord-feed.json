@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T10:01:06.940Z",
+ "updatedAt": "2027-01-01T11:01:12.479Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -30,11 +30,11 @@
   "1583056298260439101": "1586611602621333596",
   "1583072703068373043": "1588230109809352868",
   "1583100724567609525": "1584285119391338707",
-  "1583708059933614231": "1588230708323950674",
-  "1583710403215630387": "1588493551593857068",
+  "1583708059933614231": "1588506001341161484",
+  "1583710403215630387": "1588510565398216887",
   "1583839939781599292": "1588250400103071879",
   "1584088213268594859": "1588201173624819847",
-  "1584114733475438642": "1588493112026865707",
+  "1584114733475438642": "1588501638014967809",
   "1584467313623699549": "1588262449948131383",
   "1584487925129805874": "1588415372602777754",
   "1584636479571886150": "1588378232355299471",
@@ -43,7 +43,7 @@
   "1585708586577952921": "1588249268123205804",
   "1586003492919709857": "1588139930901684319",
   "1587042077743775836": "1588427498838949990",
-  "1587800388726427859": "1588133348067246121"
+  "1587800388726427859": "1588511298579206287"
  },
  "pesan": [
   {
@@ -2243,241 +2243,6 @@
      "Christmas"
     ]
    }
-  },
-  {
-   "id": "1585998346819076188",
-   "waktu": "2026-12-25T12:31:12.306000+00:00",
-   "game": "kingshot",
-   "platform": "mobile",
-   "server": "Kingshot",
-   "url": "https://discord.com/channels/1260478586188730398/1260536696110448690/1585991161326076106",
-   "channelAsal": "Kingshot #📱▏social_media_feed",
-   "kode": [],
-   "gambar": 1,
-   "kanal": "1584951581517021235",
-   "kandidat": [],
-   "cuplikan": "@here Kingshot just posted a photo here: https://www.facebook.com/photo.php?fbid=122273409650333444&set=a.122128992728333444&type=3 ! 🎄 Merry Christmas! ✨ 🎅 Looks like Santa was scrolling through wish list after all! He left a little Kingshot just posted a photo on Facebook! Po",
-   "ai": true,
-   "gambarSejak": "2026-12-25T12:42:18.156Z",
-   "ocr": {
-    "selesai": true,
-    "versi": 2,
-    "endsAt": "2026-12-29T23:59:59.000Z",
-    "tanpaKode": true,
-    "waktu": "2026-12-25T13:30:36.156Z",
-    "gambar": 1,
-    "jejak": [
-     "KingshO+",
-     "MERRY CHRISTMAS!"
-    ]
-   }
-  },
-  {
-   "id": "1585999955338989599",
-   "waktu": "2026-12-25T12:37:14.248Z",
-   "game": "chop-a-tree-and-grow-an-egg",
-   "platform": "roblox",
-   "server": "Chop a Tree and Grow an Egg",
-   "url": "https://discord.com/channels/1576877261209206834/1576877880351391764/1585999864913727590",
-   "channelAsal": "Chop a Tree and Grow an Egg #announcements",
-   "kode": [],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "I can’t compete with Stripes’s awesome video above, but join us for admin abuse <t:1798203600:R> if you like presents!! Happy holidays everyone!! We hope to see you there! @everyone",
-   "ai": true
-  },
-  {
-   "id": "1586000022107853002",
-   "waktu": "2026-12-25T12:36:08.653Z",
-   "game": "nte",
-   "platform": "mobile",
-   "server": "NTE Global Official",
-   "url": "https://discord.com/channels/1224197061889757204/1224241003209429084/1585999589788622943",
-   "channelAsal": "NTE Global Official #community-events",
-   "kode": [],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "🎄 NTE Discord Holiday Giveaways Are Here! Closing out the year with a week of daily server raffles. Every day during the event, we'll draw 10 lucky Appraisers on the NTE Discord to receive an in-game holiday gift! <#1585995551730696296> 🎁 Schedule Dec 25, 2026 – Dec 31, 2026 1 ",
-   "ai": true,
-   "dihapus": true
-  },
-  {
-   "id": "1586001658415026321",
-   "waktu": "2026-12-25T12:44:21.852000+00:00",
-   "game": "pixel-zombie-arena",
-   "platform": "roblox",
-   "server": "Pixel Zombie Arena",
-   "url": "https://discord.com/channels/1575633135474057227/1575638168730992710/1586001596809093272",
-   "channelAsal": "Pixel Zombie Arena #announcements",
-   "kode": [],
-   "kandidat": [],
-   "cuplikan": "**Update v7.9.2: Balance & Fixes** 🛠️ • Clan Boss: Ultimates now kill every zombie they hit (except the boss), whatever your class • Voidweaver: Dark Star flies over objects and lands where you aim • Titan: pressing Dash right after you land now works • Nyx no longer stays in th"
-  },
-  {
-   "id": "1586003308101894236",
-   "waktu": "2026-12-25T12:50:55.168000+00:00",
-   "jenis": "follow",
-   "game": null,
-   "platform": null,
-   "server": "Road to Area 51 #📢・announcements",
-   "kandidat": []
-  },
-  {
-   "id": "1586003524230058069",
-   "waktu": "2026-12-25T12:51:46.697000+00:00",
-   "jenis": "follow",
-   "game": null,
-   "platform": null,
-   "server": "Road to Area 51 #📝・update-log",
-   "kandidat": []
-  },
-  {
-   "id": "1586004084375425226",
-   "waktu": "2026-12-25T12:54:00.246000+00:00",
-   "game": "nte",
-   "platform": "mobile",
-   "server": "NTE Global Official",
-   "url": "https://discord.com/channels/1224197061889757204/1224241003209429084/1585999589788622943",
-   "channelAsal": "NTE Global Official #📰┆community-events",
-   "kode": [],
-   "gambar": 1,
-   "kanal": "1584487925129805874",
-   "kandidat": [],
-   "cuplikan": "🎄 NTE Discord Holiday Giveaways Are Here! Closing out the year with a week of daily server raffles. Every day during the event, we'll draw 10 lucky Appraisers on the NTE Discord to receive an in-game holiday gift! <#1585995551730696296> 🎁 Schedule Dec 25, 2026 – Dec 31, 2026 1 ",
-   "gambarSejak": "2026-12-25T13:01:23.135Z",
-   "ai": true,
-   "ocr": {
-    "selesai": true,
-    "versi": 2,
-    "endsAt": "2027-01-23T15:59:59.000Z",
-    "tanpaKode": true,
-    "waktu": "2026-12-25T13:30:51.044Z",
-    "gambar": 1,
-    "jejak": [
-     "NTE",
-     "NEVERNESS TOEVERNESS",
-     "NEVER",
-     "SS",
-     "TO",
-     "N",
-     "ESS",
-     "NTE Discord Holiday",
-     "Giveaways Aré Here",
-     "Schedule: Dec 25, 2026 - Dec 31, 2026",
-     "© Hotta Studio, a Perfect World Company.",
-     "777"
-    ]
-   }
-  },
-  {
-   "id": "1586004743522881573",
-   "waktu": "2026-12-25T12:56:37.399000+00:00",
-   "game": "wuwa",
-   "platform": "mobile",
-   "server": "Wuthering Waves Official",
-   "url": "https://discord.com/channels/963760374543450182/996616891802075146/1585992312725446777",
-   "channelAsal": "Wuthering Waves Official #twitter-feed",
-   "kode": [],
-   "kandidat": [],
-   "cuplikan": "Hello Rovers! **Wuthering_Waves** just posted a new Tweet! <a:ChixiaWave:1092659079207473234> <https://twitter.com/Wuthering_Waves/status/2136401574251639178> Wuthering Waves V4.0 Content Submission Event Now Live! Share your experiences and adventures in the new version through "
-  },
-  {
-   "id": "1586004795204968641",
-   "waktu": "2026-12-25T12:56:49.721000+00:00",
-   "game": "wuwa",
-   "platform": "mobile",
-   "server": "Wuthering Waves Official",
-   "url": "https://discord.com/channels/963760374543450182/996616891802075146/1585992314785112156",
-   "channelAsal": "Wuthering Waves Official #twitter-feed",
-   "kode": [],
-   "kandidat": [],
-   "cuplikan": "Hello Rovers! **Wuthering_Waves** just posted a new Tweet! <a:ChixiaWave:1092659079207473234> <https://twitter.com/Wuthering_Waves/status/2136409116365226315> Unwrap Your Surprise! 🎁 It's the season of giving, and everyone's gathered for a little gift exchange! From sweet treats"
-  },
-  {
-   "id": "1586005045898510367",
-   "waktu": "2026-12-25T12:57:49.491000+00:00",
-   "game": "wuwa",
-   "platform": "mobile",
-   "server": "Wuthering Waves Official",
-   "url": "https://discord.com/channels/963760374543450182/996616891802075146/1585992315992940616",
-   "channelAsal": "Wuthering Waves Official #twitter-feed",
-   "kode": [],
-   "kandidat": [],
-   "cuplikan": "Hello Rovers! **Wuthering_Waves** just posted a new Tweet! <a:ChixiaWave:1092659079207473234> <https://twitter.com/Wuthering_Waves/status/2136416681039892728> Notice on the Fix Schedule for the \"Starpaths Intertwined\" Journey Points Calculation Issue Dear Rovers, Following the la"
-  },
-  {
-   "id": "1586006492987785279",
-   "waktu": "2026-12-25T13:03:34.504000+00:00",
-   "jenis": "follow",
-   "game": "practical-basketball",
-   "platform": "roblox",
-   "server": "Practical's Games #announcements",
-   "kandidat": []
-  },
-  {
-   "id": "1586006601339244568",
-   "waktu": "2026-12-25T13:04:00.337000+00:00",
-   "jenis": "follow",
-   "game": "practical-basketball",
-   "platform": "roblox",
-   "server": "Practical's Games #updates",
-   "kandidat": []
-  },
-  {
-   "id": "1586008111657918557",
-   "waktu": "2026-12-25T13:10:00.425000+00:00",
-   "game": "throw-an-egg-into-space",
-   "platform": "roblox",
-   "server": "Throw An Egg Into Space",
-   "url": "https://discord.com/channels/1576959632059138091/1576959633636196359/1586008018930241587",
-   "channelAsal": "Throw An Egg Into Space #「📢」announcements",
-   "kode": [],
-   "kandidat": [],
-   "cuplikan": "🎄 **LIVE EVENT + 2 ADMIN ABUSES** 🎄 Starts <t:1798207200:R>, at <t:1798207200:t> 🤫 Something's going on with the golden egg. not telling you what, you gotta be there 🎁 Stay till the end, there's a gift for everyone Get in early so you don't miss the start! @here"
-  },
-  {
-   "id": "1586008144759492650",
-   "waktu": "2026-12-25T13:10:08.317000+00:00",
-   "game": "throw-an-egg-into-space",
-   "platform": "roblox",
-   "server": "Throw An Egg Into Space",
-   "url": "https://discord.com/channels/1576959632059138091/1576959633636196359/1586008043177513062",
-   "channelAsal": "Throw An Egg Into Space #「📢」announcements",
-   "kode": [],
-   "kandidat": [],
-   "cuplikan": "https://www.roblox.com/games/128516664027669/Throw-An-Egg-Into-Space"
-  },
-  {
-   "id": "1586008167844675595",
-   "waktu": "2026-12-25T13:09:38.317Z",
-   "game": "throw-an-egg-into-space",
-   "platform": "roblox",
-   "server": "Throw An Egg Into Space",
-   "url": "https://discord.com/channels/1576959632059138091/1576959633636196359/1586008018930241587",
-   "channelAsal": "Throw An Egg Into Space #announcements",
-   "kode": [],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "🎄 **LIVE EVENT + 2 ADMIN ABUSES** 🎄 Starts <t:1798207200:R>, at <t:1798207200:t> 🤫 Something's going on with the golden egg. not telling you what, you gotta be there 🎁 Stay till the end, there's a gift for everyone Get in early so you don't miss the start! @here",
-   "dihapus": true
-  },
-  {
-   "id": "1586008230063116309",
-   "waktu": "2026-12-25T12:59:33.566Z",
-   "game": "volleyballlegends",
-   "platform": "roblox",
-   "server": "Volleyball Legends",
-   "url": "https://discord.com/channels/1328110081136398427/1330373891402764338/1586005482420572181",
-   "channelAsal": "Volleyball Legends #codes",
-   "kode": [],
-   "dihapus": true,
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": ""
   },
   {
    "id": "1586008271637184543",
@@ -21427,8 +21192,9 @@
    "url": "https://discord.com/channels/1245702850340978751/1248178957258330173/1588409244804321343",
    "channelAsal": "Infinity Nikki #newsfeed",
    "kode": [],
+   "dihapus": true,
    "kandidat": [],
-   "cuplikan": "♾️ Version 3.1 | \"\"The Music Within\"\" Events The Unison Music Festival draws near, with humans and Croakizarres set to share the stage for their first official performance together. Preparations are in full swing, and excitement is building as different art forms and musical styl"
+   "cuplikan": ""
   },
   {
    "id": "1588411126646050886",
@@ -21559,8 +21325,9 @@
    "url": "https://discord.com/channels/1245702850340978751/1248178957258330173/1588409249204273265",
    "channelAsal": "Infinity Nikki #newsfeed",
    "kode": [],
+   "dihapus": true,
    "kandidat": [],
-   "cuplikan": "Croak Tactics, hone your debating skills, and face off against all kinds of debaters to earn the face decoration \"\"Ribbiting Gaze,\"\" the title \"\"The Deciding Croak,\"\" and growth materials! ❖ While the Version 3.1 event page is open, complete the quest to earn extra Diamonds. Afte"
+   "cuplikan": ""
   },
   {
    "id": "1588420857519280129",
@@ -21726,7 +21493,8 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "♾️ Infinity Nikki Version 3.1 Trailer | The Music Within When strange notes slip into the music festival's ensemble rehearsal, graffiti, ghost stories, and speculation tangle and spread. Follow the scattered clues to uncover the heart that was misread. Drums strike, strings tremb",
-   "ai": true
+   "ai": true,
+   "dihapus": true
   },
   {
    "id": "1588421516088058069",
@@ -22597,7 +22365,8 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "Miraland's 2027 New Year's Resolution After careful consideration, our top goal for the new year has been decided— Wear the ____________ outfit! Stylists, let's hear your ideas—fill in the blank! Maybe it's a style we've never seen in Miraland, a long-awaited new theme, or an ent",
-   "ai": true
+   "ai": true,
+   "dihapus": true
   },
   {
    "id": "1588468076012118039",
@@ -22733,6 +22502,218 @@
    "kode": [],
    "kandidat": [],
    "cuplikan": "@Radio News Hey Timekeeper! New tweet has been posted on the Pirate Radio board. Please check it out! [Quoted](https://twitter.com/Reverse1999_GL/status/2138933283643875358) [@Reverse1999_GL](https://twitter.com/Reverse1999_GL/status/2138590997294846309) The tables are set, and t"
+  },
+  {
+   "id": "1588499359756984505",
+   "waktu": "2027-01-01T10:09:20.257000+00:00",
+   "game": "r1999",
+   "platform": "mobile",
+   "server": "Reverse: 1999",
+   "url": "https://discord.com/channels/928141101846650890/1130791835606982686/1588497290438377594",
+   "channelAsal": "Reverse: 1999 #twitter-feed",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "@Radio News Hey Timekeeper! New tweet has been posted on the Pirate Radio board. Please check it out! [Quoted](https://twitter.com/Reverse1999_GL/status/2138938321653125618) [@Reverse1999_GL](https://twitter.com/Reverse1999_GL/status/2138590997294846309) \"The First Chiming\" New Y",
+   "ai": true
+  },
+  {
+   "id": "1588500068317532231",
+   "waktu": "2027-01-01T10:12:09.191000+00:00",
+   "game": "r1999",
+   "platform": "mobile",
+   "server": "Reverse: 1999",
+   "url": "https://discord.com/channels/928141101846650890/1130791835606982686/1588497294725091350",
+   "channelAsal": "Reverse: 1999 #twitter-feed",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "[▻](https://video.twimg.com/amplify_video/2138224955775148032/vid/avc1/2560x1440/mmEwMUS0nnuC9IWe.mp4)"
+  },
+  {
+   "id": "1588500124768665663",
+   "waktu": "2027-01-01T10:00:17.547Z",
+   "game": "nikki",
+   "platform": "mobile",
+   "server": "Infinity Nikki",
+   "url": "https://discord.com/channels/1245702850340978751/1248178957258330173/1588497083466514508",
+   "channelAsal": "Infinity Nikki #newsfeed",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "🎵 Infinity Nikki Version 3.0 OST is now available! Version 3.0 \"\"Of Yesterday and Tomorrow\"\" brings you 4 albums. Follow the melodies through Cicia and Ceremius: feel the unbridled romance of the City of Art, hear the hymns echoing through a land of miracles, revisit a promise m",
+   "ai": true
+  },
+  {
+   "id": "1588500152849539103",
+   "waktu": "2027-01-01T10:00:18.516Z",
+   "game": "nikki",
+   "platform": "mobile",
+   "server": "Infinity Nikki",
+   "url": "https://discord.com/channels/1245702850340978751/1248178957258330173/1588497087530672300",
+   "channelAsal": "Infinity Nikki #newsfeed",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "The album features 17 original compositions by FoldEcho, Infold Games' in-house music production team. Roll down the windows and let the sea breeze mingle with the music. From the graceful melodies of classical music to the free-spirited romance of jazz, let the tunes accompany y",
+   "ai": true
+  },
+  {
+   "id": "1588500207086084320",
+   "waktu": "2027-01-01T10:01:06.893Z",
+   "game": "r1999",
+   "platform": "mobile",
+   "server": "Reverse: 1999",
+   "url": "https://discord.com/channels/928141101846650890/1130791835606982686/1588497290438377594",
+   "channelAsal": "Reverse: 1999 #twitter-feed",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "<@&1132507262020227103> Hey Timekeeper! New tweet has been posted on the Pirate Radio board. Please check it out! [Quoted](https://twitter.com/Reverse1999_GL/status/2138938321653125618) [@Reverse1999_GL](https://twitter.com/Reverse1999_GL/status/2138590997294846309) \"The First Ch",
+   "dihapus": true
+  },
+  {
+   "id": "1588500234474889321",
+   "waktu": "2027-01-01T10:01:07.915Z",
+   "game": "r1999",
+   "platform": "mobile",
+   "server": "Reverse: 1999",
+   "url": "https://discord.com/channels/928141101846650890/1130791835606982686/1588497294725091350",
+   "channelAsal": "Reverse: 1999 #twitter-feed",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "[▻](https://video.twimg.com/amplify_video/2138224955775148032/vid/avc1/2560x1440/mmEwMUS0nnuC9IWe.mp4)",
+   "dihapus": true
+  },
+  {
+   "id": "1588500274337685655",
+   "waktu": "2027-01-01T10:04:42.531Z",
+   "game": "r1999",
+   "platform": "mobile",
+   "server": "Reverse: 1999",
+   "url": "https://discord.com/channels/928141101846650890/929226112368783431/1588498194889969707",
+   "channelAsal": "Reverse: 1999 #📢announcements",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "# \"The First Chiming\" New Year Fan Creation Special Program is NOW LIVE! Enjoy amazing fan creations from around the world, and don't miss out on special exchange codes. ## > `▶▶▷`https://www.youtube.com/live/HZX3BbSLM3E <@&1132507262020227103><@&1173735978213576814> ▁▁▁▁▁▁▁▁▁▁▁▁",
+   "ai": true,
+   "dihapus": true
+  },
+  {
+   "id": "1588501604816916501",
+   "waktu": "2027-01-01T10:13:17.529Z",
+   "game": "nikki",
+   "platform": "mobile",
+   "server": "Infinity Nikki",
+   "url": "https://discord.com/channels/1245702850340978751/1248178957258330173/1588500354947878953",
+   "channelAsal": "Infinity Nikki #newsfeed",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "🎵 Infinity Nikki Version 3.0 OST is now available! Version 3.0 \"Of Yesterday and Tomorrow\" brings you 4 albums. Follow the melodies through Cicia and Ceremius: feel the unbridled romance of the City of Art, hear the hymns echoing through a land of miracles, revisit a promise mad",
+   "ai": true,
+   "dihapus": true
+  },
+  {
+   "id": "1588501638014967809",
+   "waktu": "2027-01-01T10:13:18.503Z",
+   "game": "nikki",
+   "platform": "mobile",
+   "server": "Infinity Nikki",
+   "url": "https://discord.com/channels/1245702850340978751/1248178957258330173/1588500359033262202",
+   "channelAsal": "Infinity Nikki #newsfeed",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "album features 17 original compositions by FoldEcho, Infold Games' in-house music production team. Roll down the windows and let the sea breeze mingle with the music. From the graceful melodies of classical music to the free-spirited romance of jazz, let the tunes accompany you a",
+   "ai": true,
+   "dihapus": true
+  },
+  {
+   "id": "1588504240576397413",
+   "waktu": "2027-01-01T10:28:43.935000+00:00",
+   "game": "nikki",
+   "platform": "mobile",
+   "server": "Infinity Nikki",
+   "url": "https://discord.com/channels/1245702850340978751/1248178957258330173/1588411006563123273",
+   "channelAsal": "Infinity Nikki #newsfeed",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "♾️ Infinity Nikki Version 3.1 Trailer | The Music Within When strange notes slip into the music festival's ensemble rehearsal, graffiti, ghost stories, and speculation tangle and spread. Follow the scattered clues to uncover the heart that was misread. Drums strike, strings tremb"
+  },
+  {
+   "id": "1588504789485092910",
+   "waktu": "2027-01-01T10:30:54.805000+00:00",
+   "game": "nikki",
+   "platform": "mobile",
+   "server": "Infinity Nikki",
+   "url": "https://discord.com/channels/1245702850340978751/1248178957258330173/1588500354947878953",
+   "channelAsal": "Infinity Nikki #newsfeed",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "🎵 Infinity Nikki Version 3.0 OST is now available! Version 3.0 \"Of Yesterday and Tomorrow\" brings you 4 albums. Follow the melodies through Cicia and Ceremius: feel the unbridled romance of the City of Art, hear the hymns echoing through a land of miracles, revisit a promise mad"
+  },
+  {
+   "id": "1588505048604741685",
+   "waktu": "2027-01-01T10:31:56.584000+00:00",
+   "game": "nikki",
+   "platform": "mobile",
+   "server": "Infinity Nikki",
+   "url": "https://discord.com/channels/1245702850340978751/1248178957258330173/1588466876432777216",
+   "channelAsal": "Infinity Nikki #newsfeed",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "Miraland's 2027 New Year's Resolution After careful consideration, our top goal for the new year has been decided— Wear the ____________ outfit! Stylists, let's hear your ideas—fill in the blank! Maybe it's a style we've never seen in Miraland, a long-awaited new theme, or an ent"
+  },
+  {
+   "id": "1588506001341161484",
+   "waktu": "2027-01-01T10:35:43.734000+00:00",
+   "game": "r1999",
+   "platform": "mobile",
+   "server": "Reverse: 1999",
+   "url": "https://discord.com/channels/928141101846650890/929226112368783431/1588498194889969707",
+   "channelAsal": "Reverse: 1999 #📢announcements",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "# \"The First Chiming\" New Year Fan Creation Special Program is NOW LIVE! Enjoy amazing fan creations from around the world, and don't miss out on special exchange codes. ## > `▶▶▷`https://www.youtube.com/live/HZX3BbSLM3E @Radio News@Community News ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁",
+   "ai": true
+  },
+  {
+   "id": "1588510565398216887",
+   "waktu": "2027-01-01T10:53:51.890000+00:00",
+   "game": "nikki",
+   "platform": "mobile",
+   "server": "Infinity Nikki",
+   "url": "https://discord.com/channels/1245702850340978751/1248178957258330173/1588500359033262202",
+   "channelAsal": "Infinity Nikki #newsfeed",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "album features 17 original compositions by FoldEcho, Infold Games' in-house music production team. Roll down the windows and let the sea breeze mingle with the music. From the graceful melodies of classical music to the free-spirited romance of jazz, let the tunes accompany you a"
+  },
+  {
+   "id": "1588511271026958420",
+   "waktu": "2027-01-01T10:56:40.125000+00:00",
+   "jenis": "follow",
+   "game": null,
+   "platform": null,
+   "server": "SSAMPPONG GAMES #server-announcements",
+   "kandidat": []
+  },
+  {
+   "id": "1588511298579206287",
+   "waktu": "2027-01-01T10:56:46.694000+00:00",
+   "jenis": "follow",
+   "game": null,
+   "platform": null,
+   "server": "SSAMPPONG GAMES #game-announcements",
+   "kandidat": []
   }
  ]
 }

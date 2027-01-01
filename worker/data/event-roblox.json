@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T10:06:50.163Z",
+ "updatedAt": "2027-01-01T11:07:11.562Z",
  "v": 1,
  "jadwal": {
   "1-anime-destroy-planet": [
@@ -680,10 +680,10 @@
   ],
   "build-a-monster-engine": [
    {
-    "id": "8859112449121583747",
-    "judul": "Update 1: Meteor Crash",
-    "mulai": "2027-01-02T00:00:07.708Z",
-    "akhir": "2027-01-05T14:45:07.708Z"
+    "id": "4485230371266495098",
+    "judul": "Update 2: New Land",
+    "mulai": "2027-01-04T00:00:52.446Z",
+    "akhir": "2027-01-07T09:00:52.446Z"
    }
   ],
   "build-a-mosque": [
@@ -738,6 +738,14 @@
     "judul": "New Update!",
     "mulai": "2027-01-02T13:00:41.702Z",
     "akhir": "2027-01-04T13:00:41.702Z"
+   }
+  ],
+  "build-an-engine": [
+   {
+    "id": "3349040364880265865",
+    "judul": "Radial Engine Update",
+    "mulai": "2027-01-02T11:00:00.000Z",
+    "akhir": "2027-01-03T11:00:00.000Z"
    }
   ],
   "build-and-hide-to-survive": [
@@ -1796,6 +1804,14 @@
     "judul": null,
     "mulai": "2027-01-02T19:00:37.278Z",
     "akhir": "2027-01-09T18:00:37.278Z"
+   }
+  ],
+  "knife-duels": [
+   {
+    "id": "9121305745883791957",
+    "judul": "MAP MAP MAP MAP",
+    "mulai": "2027-01-02T18:00:57.074Z",
+    "akhir": "2027-01-03T18:00:57.074Z"
    }
   ],
   "knife-for-animals": [
@@ -3804,16 +3820,16 @@
   ],
   "build-a-monster-engine": [
    {
-    "id": "4648048116503806601",
-    "judul": "New Year Ball Drop",
-    "mulai": "2026-12-31T19:00:06.005Z",
-    "akhir": "2027-01-02T00:00:06.005Z"
-   },
-   {
     "id": "6936951933783638798",
     "judul": "Drive Santa's Sleigh",
     "mulai": "2026-12-25T00:00:33.866Z",
     "akhir": "2027-01-04T00:00:33.866Z"
+   },
+   {
+    "id": "8859112449121583747",
+    "judul": "Update 1: Meteor Crash",
+    "mulai": "2027-01-01T11:00:07.708Z",
+    "akhir": "2027-01-05T14:45:07.708Z"
    }
   ],
   "build-a-mosque": [
@@ -3896,14 +3912,6 @@
     "judul": "UPD + Santa's Workshop",
     "mulai": "2026-12-24T22:33:59.057Z",
     "akhir": "2027-01-08T00:00:59.057Z"
-   }
-  ],
-  "build-an-engine": [
-   {
-    "id": "5585605331962167888",
-    "judul": "New Year's Update",
-    "mulai": "2026-12-31T11:00:00.000Z",
-    "akhir": "2027-01-01T11:00:00.000Z"
    }
   ],
   "build-your-own-idol-group": [
@@ -4061,6 +4069,12 @@
     "id": "5670483892904264460",
     "judul": "Christmas Showcase",
     "mulai": "2026-12-25T06:00:00.000Z",
+    "akhir": "2027-01-04T08:00:00.000Z"
+   },
+   {
+    "id": "3893325245366534764",
+    "judul": "The Winter Vault",
+    "mulai": "2026-12-19T15:00:00.000Z",
     "akhir": "2027-01-04T08:00:00.000Z"
    }
   ],
@@ -6478,14 +6492,6 @@
     "judul": "New Years Update!",
     "mulai": "2026-12-31T17:00:45.752Z",
     "akhir": "2027-01-08T17:00:45.752Z"
-   }
-  ],
-  "super-tag": [
-   {
-    "id": "8077791262457070180",
-    "judul": "Super Tag: Clan Wars",
-    "mulai": "2026-12-18T11:00:54.575Z",
-    "akhir": "2027-01-01T11:00:54.575Z"
    }
   ],
   "superhero-doomsday-survival": [

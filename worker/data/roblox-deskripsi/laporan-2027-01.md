@@ -162,3 +162,17 @@ Kode:
 - **10000LIKES** — hadiah: 5 star spins + 3 growth potions + 2x luck for 30 min — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
 Catatan AI: Baris '15000 likes for a new code!' adalah target like, bukan kode, jadi tidak diambil. Tanda seru di akhir hadiah dibuang sebagai tanda baca.
 
+## 2027-01-01 11:06 UTC — API (claude-haiku-5-5)
+Dibaca 1 deskripsi · 4 kode · 0 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+### Drop An Egg To The Core · 1276 pemain · [deskripsi](https://www.roblox.com/games/126736795799098/)
+Versi 2027-01-01 11:01 UTC · berubah +1/−1 baris
+  + `Welcome to Drop An Egg To Hell!`
+  − `Welcome to Drop An Egg To The Core!`
+Kode:
+- **100LIKES** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **1000LIKES** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **2027** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **DIGDEEP** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+Catatan AI: Empat kode diambil dari daftar ACTIVE CODES tanpa hadiah yang disebutkan per kode. 'next code at 10000 likes' adalah target like, dan 'JOIN OUR GROUP' adalah hadiah grup, keduanya bukan kode.
+

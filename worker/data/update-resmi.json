@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T10:42:00.631Z",
+ "updatedAt": "2027-01-01T11:07:11.553Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -199,6 +199,22 @@
     "isi": {
      "id": "Lawan boss dalam pertarungan bertema Natal untuk memenangkan Christmas pets dan currency eksklusif.",
      "en": "Fight a boss in a Christmas-themed battle to win exclusive Christmas pets and currency."
+    }
+   }
+  ],
+  "1-huss-per-click": [
+   {
+    "id": "1586111592989368068",
+    "waktu": "2026-12-25T20:01:12.297Z",
+    "url": "https://www.roblox.com/communities/384199583/x#!/announcements/4d753fca-4b9e-47ae-a41f-33d848fbc47f",
+    "jenis": "update",
+    "judul": {
+     "id": "Update 5: WORLD 3 bertema winter sudah rilis",
+     "en": "Update 5: the winter-themed WORLD 3 is out"
+    },
+    "isi": {
+     "id": "WORLD 3 membawa stages, balls, dan AFK courts baru, dengan final boss GRANDPA HUSS. Ada pet winter dari Present Egg, serta Glitch Ball skin dan Glitch Dragon pet yang masing-masing hanya 500.",
+     "en": "WORLD 3 brings new stages, balls and AFK courts, with GRANDPA HUSS as the final boss. There are winter pets from the Present Egg, plus the Glitch Ball skin and Glitch Dragon pet, limited to 500 each."
     }
    }
   ],
@@ -1467,6 +1483,21 @@
   ],
   "arrow-a-dragon": [
    {
+    "id": "1588140694836195689",
+    "waktu": "2026-12-31T10:24:07.876Z",
+    "url": "https://www.roblox.com/communities/191691968/x#!/announcements/a59cfe9d-4eeb-47ca-ad48-a5743b829eca",
+    "jenis": "event",
+    "sampai": "2027-01-10",
+    "judul": {
+     "id": "NEW YEAR EVENT: kumpulkan Firework Points untuk event shop",
+     "en": "NEW YEAR EVENT: earn Firework Points for the event shop"
+    },
+    "isi": {
+     "id": "Tangkap dragons dan tembak rockets untuk mendapat Firework Points yang dipakai di event shop. NEW YEAR EVENT berlangsung sampai 10 Januari.",
+     "en": "Catch dragons and shoot the rockets to earn Firework Points for the event shop. The NEW YEAR EVENT runs until 10 January."
+    }
+   },
+   {
     "id": "1588140661801151557",
     "waktu": "2026-12-31T10:24:00.000Z",
     "url": "https://www.roblox.com/events/2458675846947406458",
@@ -1479,6 +1510,20 @@
     "isi": {
      "id": "Ada juga Demon dragon Hadalfang, balloon Jelly Drifter dan Tide Emperor, serta enclosure theme Ocean. Di New Year event, tangkap dragon dan tembak rocket untuk Firework Points sampai 10 Januari.",
      "en": "Also new are the Demon dragon Hadalfang, Jelly Drifter and Tide Emperor balloons, and an Ocean enclosure theme. In the New Year event, catch dragons and shoot rockets for Firework Points until January 10."
+    }
+   },
+   {
+    "id": "1587523454490683141",
+    "waktu": "2026-12-29T17:31:26.310Z",
+    "url": "https://www.roblox.com/communities/191691968/x#!/announcements/d792d52c-6f24-423b-a58f-4d640036ed37",
+    "jenis": "update",
+    "judul": {
+     "id": "14 Demon Dragons hadir di Arrow a Dragon",
+     "en": "14 Demon Dragons arrive in Arrow a Dragon"
+    },
+    "isi": {
+     "id": "Rare Demon Gates bisa terbuka di tiap zone, dan tiap zone punya Demon Dragon sendiri. Gabungkan ke-14 menjadi PANDEMONIUM yang bisa ditunggangi. Ada juga Divine Chest baru dengan 6 Divine arrows.",
+     "en": "Rare Demon Gates can open in every zone, and each zone has its own Demon Dragon. Combine all 14 into PANDEMONIUM, a dragon you can ride. There is also a new Divine Chest with 6 Divine arrows."
     }
    },
    {
@@ -2343,6 +2388,36 @@
     }
    }
   ],
+  "brick-it-up": [
+   {
+    "id": "1587851431418739874",
+    "waktu": "2026-12-30T15:14:42.103Z",
+    "url": "https://www.roblox.com/communities/421482598/x#!/announcements/e92e215a-6384-42b0-8f95-ae4b6cadbda1",
+    "jenis": "update",
+    "judul": {
+     "id": "SANDBOX (v1.0) hadir di BRICK IT UP",
+     "en": "SANDBOX (v1.0) arrives in BRICK IT UP"
+    },
+    "isi": {
+     "id": "Bangun apa saja sendirian atau bersama teman, lalu pasang dengan tangan, brick demi brick. Untuk memainkannya, tekan PLAY di Lobby dan pilih SANDBOX.",
+     "en": "Build anything you want, alone or with friends, then lay it by hand, brick by brick. To play, press PLAY in the Lobby and choose SANDBOX."
+    }
+   },
+   {
+    "id": "1586051224938895254",
+    "waktu": "2026-12-25T16:01:19.432Z",
+    "url": "https://www.roblox.com/communities/421482598/x#!/announcements/6e4c6ea2-b71d-48a3-a975-10e658d2c03e",
+    "jenis": "update",
+    "judul": {
+     "id": "Update 2.0: CHAPTER 2: AZTEC VALLEY dan 10 classes",
+     "en": "Update 2.0: CHAPTER 2: AZTEC VALLEY and 10 classes"
+    },
+    "isi": {
+     "id": "Selesaikan Village untuk membuka AZTEC VALLEY, kota baru untuk dibangun ulang. Ada 10 classes dengan bonus masing-masing, tombol RETURN di Settings untuk mengembalikan lost bricks, cutscenes baru, dan Lobby yang diperbarui.",
+     "en": "Finish Village to unlock AZTEC VALLEY, a new town to rebuild. There are 10 classes with their own bonuses, a RETURN button in Settings that sends lost bricks back to their piles, new cutscenes and an updated Lobby."
+    }
+   }
+  ],
   "bubble-gum-simulator-infinity": [
    {
     "id": "1585733906567884077",
@@ -2427,6 +2502,20 @@
    }
   ],
   "build-a-monster-engine": [
+   {
+    "id": "1588512141693598644",
+    "waktu": "2027-01-01T11:00:07.708Z",
+    "url": "https://www.roblox.com/events/8859112449121583747",
+    "jenis": "update",
+    "judul": {
+     "id": "Update 1: Meteor Crash bawa meteor dan T. rex truck",
+     "en": "Update 1: Meteor Crash brings meteors and the T. rex truck"
+    },
+    "isi": {
+     "id": "Meteor jatuh tiap 15 menit. Tarik keluar dari crater bersama semua pemain di server untuk mendapat big cash dan simpan pecahannya di kendaraanmu, gratis untuk semua. T. rex truck juga hadir, hanya 100 copies.",
+     "en": "A meteor crashes down every 15 minutes. Drag it out of its crater with everyone on your server for big cash and keep a piece on your vehicle, free for everybody. The T. rex truck also arrives, with only 100 copies."
+    }
+   },
    {
     "id": "1588270542640205647",
     "waktu": "2026-12-31T19:00:06.005Z",
@@ -9316,6 +9405,22 @@
     }
    }
   ],
+  "my-kpop-shop": [
+   {
+    "id": "1586116196536562637",
+    "waktu": "2026-12-25T20:19:29.868Z",
+    "url": "https://www.roblox.com/communities/886777899/x#!/announcements/1c731417-1c9a-418f-88d7-07568a6ee878",
+    "jenis": "update",
+    "judul": {
+     "id": "My KPOP Shop buka Second floor dengan Floor 2 machines",
+     "en": "My KPOP Shop opens a Second floor with Floor 2 machines"
+    },
+    "isi": {
+     "id": "Second floor tersedia dari Rebirth 4 seharga $1.000.000, dengan Lucky Draw, Gachapon, dan Plush Claw. Ada juga 2 ground floor expansions, 28 achievements baru, daily missions baru, dan perbaikan bug.",
+     "en": "The Second floor is available from Rebirth 4 for $1,000,000, with Lucky Draw, Gachapon and Plush Claw. There are also 2 ground floor expansions, 28 new achievements, new daily missions and bug fixes."
+    }
+   }
+  ],
   "my-prison": [
    {
     "id": "1582759368914186944",
@@ -15323,6 +15428,20 @@
   ],
   "thrift-off": [
    {
+    "id": "1588346106335841447",
+    "waktu": "2027-01-01T00:00:21.794Z",
+    "url": "https://www.roblox.com/communities/783933330/x#!/announcements/d1d5536f-3950-4fdf-afdf-bcf44c5655fc",
+    "jenis": "update",
+    "judul": {
+     "id": "Thrift Off! siapkan Elite servers, Wishlist, dan themes baru",
+     "en": "Thrift Off! is adding Elite servers, Wishlist and new themes"
+    },
+    "isi": {
+     "id": "Elite servers untuk level 30+ akan punya round 7 min yang lebih panjang. Wishlist memungkinkan kamu menyimpan item dan diberi tahu saat stoknya ada, dan themes baru termasuk 'What's In My Bag'.",
+     "en": "Elite servers for level 30+ will have longer 7 min rounds. Wishlist lets you save pieces and get told when they are in stock, and new themes include 'What's In My Bag'."
+    }
+   },
+   {
     "id": "1587863072931679809",
     "waktu": "2026-12-30T16:00:57.656Z",
     "url": "https://www.roblox.com/events/8297986218539483787",
@@ -15399,6 +15518,22 @@
     "isi": {
      "id": "Pada Christmas Day, admin mengambil alih semua server untuk ronde 2. Pemain bisa mendapat boost dan kejutan sambil melempar coin.",
      "en": "On Christmas Day, the admins take over every server for round 2. Players can get boosts and surprises while throwing coins."
+    }
+   }
+  ],
+  "throw-a-friend-for-monsters": [
+   {
+    "id": "1586422766268827081",
+    "waktu": "2026-12-26T16:37:41.788Z",
+    "url": "https://www.roblox.com/communities/181417342/x#!/announcements/e1f7f078-6179-4560-8383-acbe6a242fcf",
+    "jenis": "update",
+    "judul": {
+     "id": "WORLD 3: DINO WORLD dan PET EVOLUTION hadir",
+     "en": "WORLD 3: DINO WORLD and PET EVOLUTION arrive"
+    },
+    "isi": {
+     "id": "Ada 8 zones baru, 72 dinosaurs, serta ropes dan training pads baru. Lewat EVOLVE, 3 pet yang sama menjadi 1 GOLDEN pet (x1.5 POWER), dan 3 GOLDEN menjadi 1 RAINBOW pet (x2.25 POWER).",
+     "en": "There are 8 new zones, 72 new dinosaurs, and new ropes and training pads. With EVOLVE, 3 of the same pet make 1 GOLDEN pet (x1.5 POWER), and 3 GOLDEN make 1 RAINBOW pet (x2.25 POWER)."
     }
    }
   ],
@@ -17854,17 +17989,6 @@
   }
  ],
  "dibaca": {
-  "1585242177745723473": "f02c3abeb4ad",
-  "1585242208783696026": "5d5f41412ded",
-  "1585242246557597697": "11093646473c",
-  "1585242275359760415": "32b25a2e0c75",
-  "1585244899307946070": "e9561ec4cbf4",
-  "1585244483312820256": "e54cdf335633",
-  "1585244355877412947": "612de6072013",
-  "1585244678385832016": "413ca09f6926",
-  "1585250711984296216": "e4b7b2c91585",
-  "1585251016293744804": "d0054fd36d41",
-  "1585251062128975873": "9ed16bca2c9d",
   "1585253012702498908": "ec3859aa1753",
   "1585264194452717639": "c6c975bb51c0",
   "1585268953113169982": "ae6c5d99ce30",
@@ -18910,9 +19034,6 @@
   "1587032716921151509": "4f1597b9bc32",
   "1587041531100008531": "d194246d44ce",
   "1587041093986549831": "8d9574fa6f9d",
-  "1585250752488542322": "939669504980",
-  "1585250751482040391": "df0eb45033ea",
-  "1585250758947774576": "2ba12fbc16c1",
   "1585353363095035976": "790484406b33",
   "1585354183056564285": "ad1f00450518",
   "1585304124927254719": "dc2518972c91",
@@ -19781,21 +19902,35 @@
   "1588504240576397413": "a02d8c92dcfc",
   "1588505048604741685": "11e4bcc168a1",
   "1588504789485092910": "a40b3990297d",
-  "1588506001341161484": "92c3c457f511"
+  "1588506001341161484": "92c3c457f511",
+  "1588510565398216887": "571a614b4924",
+  "1588252376677688509": "e4d7fb13e0ba",
+  "1588331032053219747": "11e80cafb345",
+  "1586783469542129512": "290343ea340e",
+  "1587611674901966700": "02b37266011a",
+  "1588512141693598644": "ca27df52f995",
+  "1588346106335841447": "1ae8c561bf0e",
+  "1586116196536562637": "aab9886f82b8",
+  "1586111592989368068": "833ff7837974",
+  "1586422766268827081": "1e1226289f95",
+  "1587523454490683141": "0c3107788aa0",
+  "1588140694836195689": "3d75558157dd",
+  "1586051224938895254": "9fd9459c79b0",
+  "1587851431418739874": "d284e564a071"
  },
  "grupPada": [
-  "2026-12-31T10:18:31.856Z",
-  "2026-12-31T10:18:31.857Z",
-  "2026-12-31T10:18:31.858Z",
-  "2026-12-31T10:18:31.859Z",
-  "2026-12-31T10:18:31.860Z",
-  "2026-12-31T10:18:31.861Z",
-  "2026-12-31T10:18:31.862Z",
-  "2026-12-31T10:18:31.863Z",
-  "2026-12-31T10:18:31.864Z",
-  "2026-12-31T10:18:31.865Z",
-  "2026-12-31T10:18:31.866Z",
-  "2026-12-31T10:18:31.867Z"
+  "2027-01-01T11:07:11.545Z",
+  "2027-01-01T11:07:11.546Z",
+  "2027-01-01T11:07:11.547Z",
+  "2027-01-01T11:07:11.548Z",
+  "2027-01-01T11:07:11.549Z",
+  "2027-01-01T11:07:11.550Z",
+  "2027-01-01T11:07:11.551Z",
+  "2027-01-01T11:07:11.552Z",
+  "2027-01-01T11:07:11.553Z",
+  "2027-01-01T11:07:11.554Z",
+  "2027-01-01T11:07:11.555Z",
+  "2027-01-01T11:07:11.556Z"
  ],
  "ditahan": [
   {

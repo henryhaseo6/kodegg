@@ -1,69 +1,67 @@
 {
  "v": 1,
  "game": {
-  "roblox:supes": {
-   "nama": "SUPES",
-   "slug": "supes",
-   "pemain": 3284,
+  "mobile:hi3": {
+   "nama": "Honkai Impact 3rd",
+   "slug": "honkai-impact-3rd",
+   "pemain": 0,
    "jenis": "baru",
-   "sejak": "2026-12-31T22:07:25.100Z",
+   "sejak": "2027-01-01T11:07:28.933Z",
    "kode": [
     {
-     "code": "15KLIKES",
+     "code": "OXXQNLNK3W",
      "reward": null,
+     "endsAt": "2027-01-30T15:59:59.000Z",
      "baru": true,
-     "resmi": true,
-     "s": "94f6903db9",
+     "s": "b7483ff2fd",
+     "bukti": {
+      "sumber": [
+       "YouTube"
+      ],
+      "resmi": []
+     }
+    },
+    {
+     "code": "1Y0YZY4IOR",
+     "reward": "Crystals ×30 · HOHO Vacation Tickets ×8 · Phase Shifter ×1",
+     "s": "4f48e40dcb",
      "putusan": "ok"
     },
     {
-     "code": "NEWYEAR2027",
-     "reward": null,
-     "endsAt": "2027-01-07T21:25:52.245Z",
-     "baru": true,
-     "resmi": true,
-     "s": "6b335d4412",
+     "code": "ZYI8UOJY6Z",
+     "reward": "Crystals ×100",
+     "endsAt": "2027-01-24T15:59:59.000Z",
+     "s": "bcf657ed59",
      "putusan": "ok"
     },
     {
-     "code": "XMAS",
-     "reward": "$20,000, 40 Gems, 3 Rokakaka, 3 Pure V samples, 3 Stabilizers, 6 V vials, 1 Lump of Coal",
-     "resmi": true,
-     "s": "dead0024ee",
+     "code": "JQSMMXE5TO",
+     "reward": "Stamina Potion ×1 · Asterite ×500 · HOHO Vacation Tickets ×4",
+     "endsAt": "2027-01-20T15:59:59.000Z",
+     "s": "6cdd09ffc0",
      "putusan": "ok"
     },
     {
-     "code": "7000LIKES",
-     "reward": "$25,000, 50 Gems, 3 Rokakaka, 4 Pure V samples, 4 Stabilizers, 8 V vials",
-     "resmi": true,
-     "s": "64bfaf5121",
+     "code": "SEEYOU2027",
+     "reward": "Crystals ×60",
+     "s": "e737f80d3f",
      "putusan": "ok"
     },
     {
-     "code": "2500LIKES",
-     "reward": "$15,000, 30 Gems, 2 Rokakaka, 2 Pure V samples, 2 Stabilizers, 4 V vials",
-     "resmi": true,
-     "s": "01b44e8820",
+     "code": "N61QCLK6JK",
+     "reward": "Stamina Potion ×1 · Asterite ×500 · HOHO Vacation Tickets ×4",
+     "endsAt": "2027-01-06T15:59:59.000Z",
+     "s": "8349a0af64",
      "putusan": "ok"
     }
    ],
    "titip": [
     {
-     "code": "NEWYEAR2027",
+     "code": "OXXQNLNK3W",
+     "game": "hi3",
+     "gameName": "Honkai Impact 3rd",
      "reward": "",
-     "denSejak": "2027-01-01T03:27:38.324Z",
-     "firstSeenAt": "2027-01-01T04:01:55.338Z",
-     "endsAt": "2027-01-07T21:25:52.245Z",
-     "resmi": true,
-     "date": "2026-12-31T21:25:52.245Z"
-    },
-    {
-     "code": "15KLIKES",
-     "reward": "",
-     "denSejak": "2027-01-01T03:27:38.324Z",
-     "firstSeenAt": "2027-01-01T04:01:55.338Z",
-     "resmi": true,
-     "date": "2026-12-31T22:01:44.000Z"
+     "endsAt": "2027-01-30T15:59:59.000Z"
     }
    ]
   }

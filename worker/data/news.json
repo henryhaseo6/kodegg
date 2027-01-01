@@ -1,10 +1,26 @@
 {
-  "updatedAt": "2027-01-01T10:01:36.324Z",
+  "updatedAt": "2027-01-01T11:01:41.489Z",
   "counts": {
     "active": 102,
     "archived": 200
   },
   "articles": [
+    {
+      "game": "zzz",
+      "gameName": "Zenless Zone Zero",
+      "title": {
+        "en": "Who would you most like to ride with all the way to the end of this New Year's journey?",
+        "id": "Dalam perjalanan menyambut tahun baru ini, dengan siapa kamu paling ingin naik jeepney sampai akhir?"
+      },
+      "excerpt": {
+        "en": "There are still empty seats on the jeepney— Who would you most like to ride with all the way to the end of this New Year's journey? Thank you @cioccolato_kun for the amazing artwor",
+        "id": "Masih ada kursi kosong di jeepney— Dalam perjalanan menyambut tahun baru ini, dengan siapa kamu paling ingin naik jeepney sampai akhir? Terima kasih @cioccolato_kun untuk karyanya "
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/28/53a758e92e181b0fa467a7d2c688324a_974981408283922.png",
+      "url": "https://www.hoyolab.com/article/48016931",
+      "source": "HoYoLAB",
+      "publishedAt": "2027-01-01T10:30:04.000Z"
+    },
     {
       "game": "gi",
       "gameName": "Genshin Impact",
@@ -580,22 +596,6 @@
       "url": "https://www.hoyolab.com/article/47972807",
       "source": "HoYoLAB",
       "publishedAt": "2026-12-28T12:00:04.000Z"
-    },
-    {
-      "game": "zzz",
-      "gameName": "Zenless Zone Zero",
-      "title": {
-        "en": "SEA Year-End Countdown Series Artwork: Vietnam Edition",
-        "id": "Ilustrasi Seri Hitung Mundur Akhir Tahun SEA: Vietnam"
-      },
-      "excerpt": {
-        "en": "This freshly baked banh mi—who would you like to share the first bite with? 4 Days Until New Year! Thank you @vioarry for the amazing artwork! Redeem Code: SEASUNBRINGER",
-        "id": "Baguette yang baru keluar dari oven ini, dengan siapa kamu ingin berbagi gigitan pertama? 4 Hari Menuju Tahun Baru! Terima kasih @vioarry untuk karyanya yang luar biasa! Redeem Cod"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/26/791879ae0bfe9bee6e3244acdea822c0_5959281091859290598.png",
-      "url": "https://www.hoyolab.com/article/47972081",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-28T10:30:06.000Z"
     },
     {
       "game": "hsr",
