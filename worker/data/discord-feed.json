@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T06:01:09.646Z",
+ "updatedAt": "2027-01-01T06:52:19.700Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -25,7 +25,7 @@
  ],
  "lastIds": {
   "1582806347139907654": "1588135449535185037",
-  "1582830229150499087": "1588254233403072574",
+  "1582830229150499087": "1588444560739278858",
   "1583047144301006979": "1588419560413986912",
   "1583056298260439101": "1586611602621333596",
   "1583072703068373043": "1588230109809352868",
@@ -34,11 +34,11 @@
   "1583710403215630387": "1588424801977110662",
   "1583839939781599292": "1588250400103071879",
   "1584088213268594859": "1588201173624819847",
-  "1584114733475438642": "1588435683884802091",
+  "1584114733475438642": "1588449556297949368",
   "1584467313623699549": "1588262449948131383",
   "1584487925129805874": "1588415372602777754",
   "1584636479571886150": "1588378232355299471",
-  "1584951581517021235": "1588427693316378779",
+  "1584951581517021235": "1588442108413608050",
   "1585613661584494734": "1588311497732259973",
   "1585708586577952921": "1588249268123205804",
   "1586003492919709857": "1588139930901684319",
@@ -2206,18 +2206,6 @@
    "ai": true
   },
   {
-   "id": "1585962825719873608",
-   "waktu": "2026-12-25T10:10:03.416000+00:00",
-   "game": "r1999",
-   "platform": "mobile",
-   "server": "Reverse: 1999",
-   "url": "https://discord.com/channels/928141101846650890/1130791835606982686/1585960476691533919",
-   "channelAsal": "Reverse: 1999 #twitter-feed",
-   "kode": [],
-   "kandidat": [],
-   "cuplikan": "@Radio News Hey Timekeeper! New tweet has been posted on the Pirate Radio board. Please check it out! [Tweeted](https://twitter.com/Reverse1999_GL/status/2136401568400646478) Capture a Caramel Christmas | Snap & Share Giveaway Just 1 day away for the caramel sweetness! Ready to c"
-  },
-  {
    "id": "1585966104671690753",
    "waktu": "2026-12-25T10:23:05.179000+00:00",
    "game": "wos",
@@ -2255,109 +2243,6 @@
      "Christmas"
     ]
    }
-  },
-  {
-   "id": "1585969838264811601",
-   "waktu": "2026-12-25T10:31:38.928Z",
-   "game": "adoptme",
-   "platform": "roblox",
-   "server": "Adopt Me!",
-   "url": "https://discord.com/channels/602275027802652673/602277125105385475/1585968259491045447",
-   "channelAsal": "Adopt Me! #announcements",
-   "kode": [],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "Merry Christmas, happy holidays everyone! It's been a delight to continue working on and growing Adopt Me this year. We're really excited about how we've ended this year, and Dagi and the design crew are thrilled about their plans for next year! Hope you all have a lovely time, a",
-   "ai": true
-  },
-  {
-   "id": "1585974134658179114",
-   "waktu": "2026-12-25T10:54:59.677000+00:00",
-   "game": "nikki",
-   "platform": "mobile",
-   "server": "Infinity Nikki",
-   "url": "https://discord.com/channels/1245702850340978751/1248178957258330173/1585960565690470401",
-   "channelAsal": "Infinity Nikki #newsfeed",
-   "kode": [],
-   "kandidat": [],
-   "cuplikan": "♾️ Whimsical Moments | What's in Nikki's Bag? 👜 Whether Nikki's strolling through Cicia City or exploring Ceremius, she's always got a few trusty items tucked into her bag! What might she be carrying? Everyday must-haves, little treasures, or perhaps something unexpected? 🎀 Wha"
-  },
-  {
-   "id": "1585975701675319438",
-   "waktu": "2026-12-25T11:00:46.302Z",
-   "game": "r1999",
-   "platform": "mobile",
-   "server": "Reverse: 1999",
-   "url": "https://discord.com/channels/928141101846650890/1130791835606982686/1585975588508803195",
-   "channelAsal": "Reverse: 1999 #twitter-feed",
-   "kode": [],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "<@&1132507262020227103> Hey Timekeeper! New tweet has been posted on the Pirate Radio board. Please check it out! [Tweeted](https://twitter.com/Reverse1999_GL/status/2136416677395046483) 🎄 Xmas Special Event · Just One More Sip Before the Xmas party, Drake has been tasked with k",
-   "ai": true,
-   "dihapus": true
-  },
-  {
-   "id": "1585978036237639750",
-   "waktu": "2026-12-25T11:10:29.886000+00:00",
-   "game": "r1999",
-   "platform": "mobile",
-   "server": "Reverse: 1999",
-   "url": "https://discord.com/channels/928141101846650890/1130791835606982686/1585975588508803195",
-   "channelAsal": "Reverse: 1999 #twitter-feed",
-   "kode": [],
-   "kandidat": [],
-   "cuplikan": "@Radio News Hey Timekeeper! New tweet has been posted on the Pirate Radio board. Please check it out! [Tweeted](https://twitter.com/Reverse1999_GL/status/2136416677395046483) 🎄 Xmas Special Event · Just One More Sip Before the Xmas party, Drake has been tasked with keeping an ey"
-  },
-  {
-   "id": "1585980987572101345",
-   "waktu": "2026-12-25T11:22:13.539000+00:00",
-   "jenis": "follow",
-   "game": "skibidi-tower-defense",
-   "platform": "roblox",
-   "server": "Skibidi Tower Defense #「📢」announcements",
-   "kandidat": []
-  },
-  {
-   "id": "1585981056849543283",
-   "waktu": "2026-12-25T11:22:30.056000+00:00",
-   "jenis": "follow",
-   "game": "skibidi-tower-defense",
-   "platform": "roblox",
-   "server": "Skibidi Tower Defense #「📣」sub-news",
-   "kandidat": []
-  },
-  {
-   "id": "1585981162235498652",
-   "waktu": "2026-12-25T11:22:55.182000+00:00",
-   "jenis": "follow",
-   "game": "skibidi-tower-defense",
-   "platform": "roblox",
-   "server": "Skibidi Tower Defense #「💻」update-log",
-   "kandidat": []
-  },
-  {
-   "id": "1585981228279136297",
-   "waktu": "2026-12-25T11:23:10.928000+00:00",
-   "jenis": "follow",
-   "game": "skibidi-tower-defense",
-   "platform": "roblox",
-   "server": "Skibidi Tower Defense #「🎫」codes",
-   "kandidat": []
-  },
-  {
-   "id": "1585984175721152609",
-   "waktu": "2026-12-25T11:34:53.653000+00:00",
-   "game": "zzz",
-   "platform": "mobile",
-   "server": "Zenless Zone Zero Official",
-   "url": "https://discord.com/channels/951972846152859699/951972846807167011/1585975476747509811",
-   "channelAsal": "Zenless Zone Zero Official #announcements",
-   "kode": [],
-   "kandidat": [],
-   "cuplikan": "@Announcement <:Zenless_Zone_Zero_logo:1251425250281783316> Zenless Zone Zero's Official Discord Just Hit One Million Members Worldwide! ### **Dear Proxies,** The official Zenless Zone Zero Discord server has officially surpassed **1,000,000 members worldwide!** 🎉 Thanks to ever"
   },
   {
    "id": "1585989457037889589",
@@ -22479,6 +22364,285 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "HAPPYNEWYEAR",
+   "ai": true
+  },
+  {
+   "id": "1588440327205687359",
+   "waktu": "2027-01-01T06:03:32.040Z",
+   "game": "toilet-tower-defense",
+   "platform": "roblox",
+   "server": "Toilet Tower Defense",
+   "url": "https://discord.com/channels/1130182472924147854/1470326648351096904/1588437501251690681",
+   "channelAsal": "Toilet Tower Defense #value-list-updates",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "✅ Item Updated: Evolved Titan Rewind Clockman Value: N/A -> 200k - 250k Demand: N/A -> 3/10 Stability: N/A -> Slowly Dropping Shiny Value: N/A -> 300k - 350k ✅ Item updated: Time Traveler Clockman Value: N/A -> 50k - 75k Demand: N/A -> 2/10 Stability: N/A -> Slowly Dropping Shiny",
+   "ai": true
+  },
+  {
+   "id": "1588440376895610883",
+   "waktu": "2027-01-01T06:00:48.984Z",
+   "game": "gov",
+   "platform": "mobile",
+   "server": "NIKKE",
+   "url": "https://discord.com/channels/946719263866101821/946719766758973460/1588436817345257596",
+   "channelAsal": "NIKKE #game-news",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "https://twitter.com/NIKKE_en/status/2138877895191970036 【FAIRY TALE'S END PV Commemoration Giveaway】 To commemorate the release of story event FAIRY TALE'S END PV, we’re hosting a giveaway with amazing prizes 🎁 Come join the event for a chance to win official merch! Plus, the Sp",
+   "ai": true,
+   "dihapus": true
+  },
+  {
+   "id": "1588440400215941312",
+   "waktu": "2027-01-01T06:00:50.046Z",
+   "game": "gov",
+   "platform": "mobile",
+   "server": "NIKKE",
+   "url": "https://discord.com/channels/946719263866101821/946719766758973460/1588436821799342231",
+   "channelAsal": "NIKKE #game-news",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "[▻](https://video.twimg.com/amplify_video/2137861254408720384/vid/avc1/1200x1200/irVJqLb-wb6q6mwQ.mp4)",
+   "ai": true,
+   "dihapus": true
+  },
+  {
+   "id": "1588441964821483572",
+   "waktu": "2027-01-01T06:21:16.238000+00:00",
+   "game": "gov",
+   "platform": "mobile",
+   "server": "NIKKE",
+   "url": "https://discord.com/channels/946719263866101821/946719766758973460/1588436817345257596",
+   "channelAsal": "NIKKE #game-news",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "https://twitter.com/NIKKE_en/status/2138877895191970036 【FAIRY TALE'S END PV Commemoration Giveaway】 To commemorate the release of story event FAIRY TALE'S END PV, we’re hosting a giveaway with amazing prizes 🎁 Come join the event for a chance to win official merch! Plus, the Sp"
+  },
+  {
+   "id": "1588442108413608050",
+   "waktu": "2027-01-01T06:21:50.473000+00:00",
+   "game": "gov",
+   "platform": "mobile",
+   "server": "NIKKE",
+   "url": "https://discord.com/channels/946719263866101821/946719766758973460/1588436821799342231",
+   "channelAsal": "NIKKE #game-news",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "[▻](https://video.twimg.com/amplify_video/2137861254408720384/vid/avc1/1200x1200/irVJqLb-wb6q6mwQ.mp4)"
+  },
+  {
+   "id": "1588444331851784353",
+   "waktu": "2027-01-01T06:30:40.582000+00:00",
+   "game": "gi",
+   "platform": "mobile",
+   "server": "Genshin Impact Official",
+   "url": "https://discord.com/channels/522681957373575168/587911855448653825/1588406853614706821",
+   "channelAsal": "Genshin Impact Official #genshin-twitter",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "https://vxtwitter.com/GenshinImpact/status/2138847686442828260 Blooms to Welcome the New Year #GenshinImpact #Xianyun #Ganyu \"Oh, you're here! Master said it's a special day today, so she wanted to do my hair for the occasion. Would you mind waiting just a little longer?\" \"Now, h"
+  },
+  {
+   "id": "1588444560739278858",
+   "waktu": "2027-01-01T06:31:35.153000+00:00",
+   "game": "gi",
+   "platform": "mobile",
+   "server": "Genshin Impact Official",
+   "url": "https://discord.com/channels/522681957373575168/587911855448653825/1588406854483050556",
+   "channelAsal": "Genshin Impact Official #genshin-twitter",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "https://vxtwitter.com/GenshinImpact/status/2138847938474365309 Cutscene Animation: \"The Continuation of Fate\" | Genshin Impact #GenshinImpact #Anastasya #TeyvatVSPhanes #TeamCryoArchon You broke the seal of time and space and witnessed another fate unfold. Now, the Tsaritsa retur"
+  },
+  {
+   "id": "1588446841874288661",
+   "waktu": "2027-01-01T06:21:35.707Z",
+   "game": "wuwa",
+   "platform": "mobile",
+   "server": "Wuthering Waves Official",
+   "url": "https://discord.com/channels/963760374543450182/996616891802075146/1588442046480519311",
+   "channelAsal": "Wuthering Waves Official #twitter-feed",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "Hello Rovers! **Wuthering_Waves** just posted a new Tweet! <a:ChixiaWave:1092659079207473234> <https://twitter.com/Wuthering_Waves/status/2138847684211675608> Wuthering Waves Story Cinematics | Old Dreams in a Haze Until the gunfire screamed past my ears and the bullets tore thro",
+   "ai": true
+  },
+  {
+   "id": "1588446872538849452",
+   "waktu": "2027-01-01T06:21:36.019Z",
+   "game": "wuwa",
+   "platform": "mobile",
+   "server": "Wuthering Waves Official",
+   "url": "https://discord.com/channels/963760374543450182/996616891802075146/1588442047789015225",
+   "channelAsal": "Wuthering Waves Official #twitter-feed",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "Hello Rovers! **Wuthering_Waves** just posted a new Tweet! <a:ChixiaWave:1092659079207473234> <https://twitter.com/Wuthering_Waves/status/2138862801884237853> Wuthering Waves Story Cinematics | Now or Never \"Tell me, are you fond of westerns?\" #NewFederation #ChapteroftheYear #Wu",
+   "ai": true
+  },
+  {
+   "id": "1588447983446528123",
+   "waktu": "2026-12-31T21:14:34.701Z",
+   "game": "build-an-army",
+   "platform": "roblox",
+   "server": "Build An Army",
+   "url": "https://discord.com/channels/1584761099834757211/1588230421811044494/1588304385203769417",
+   "channelAsal": null,
+   "kode": [
+    {
+     "code": "10klikes",
+     "reward": null,
+     "endsAt": null
+    },
+    {
+     "code": "1mvisits",
+     "reward": null,
+     "endsAt": null
+    },
+    {
+     "code": "NEWYEARNEWARMY",
+     "reward": null,
+     "endsAt": null
+    },
+    {
+     "code": "NEWYEAR2027",
+     "reward": null,
+     "endsAt": null
+    },
+    {
+     "code": "release",
+     "reward": null,
+     "endsAt": null
+    },
+    {
+     "code": "flurry",
+     "reward": null,
+     "endsAt": null
+    },
+    {
+     "code": "xmasupd",
+     "reward": null,
+     "endsAt": null
+    },
+    {
+     "code": "luckyboots",
+     "reward": null,
+     "endsAt": null
+    },
+    {
+     "code": "payday",
+     "reward": null,
+     "endsAt": null
+    },
+    {
+     "code": "yetiraid",
+     "reward": null,
+     "endsAt": null
+    },
+    {
+     "code": "adminheist",
+     "reward": null,
+     "endsAt": null
+    },
+    {
+     "code": "newyearmagic",
+     "reward": null,
+     "endsAt": null
+    },
+    {
+     "code": "rollriot",
+     "reward": null,
+     "endsAt": null
+    },
+    {
+     "code": "discord",
+     "reward": null,
+     "endsAt": null
+    }
+   ],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [
+    {
+     "kode": "10klikes",
+     "status": "baru"
+    },
+    {
+     "kode": "release",
+     "status": "baru"
+    },
+    {
+     "kode": "flurry",
+     "status": "baru"
+    },
+    {
+     "kode": "xmasupd",
+     "status": "baru"
+    },
+    {
+     "kode": "1mvisits",
+     "status": "baru"
+    },
+    {
+     "kode": "luckyboots",
+     "status": "baru"
+    },
+    {
+     "kode": "payday",
+     "status": "baru"
+    },
+    {
+     "kode": "yetiraid",
+     "status": "baru"
+    },
+    {
+     "kode": "adminheist",
+     "status": "baru"
+    },
+    {
+     "kode": "newyearmagic",
+     "status": "baru"
+    },
+    {
+     "kode": "rollriot",
+     "status": "baru"
+    },
+    {
+     "kode": "NEWYEARNEWARMY",
+     "status": "baru"
+    },
+    {
+     "kode": "NEWYEAR2027",
+     "status": "baru"
+    }
+   ],
+   "cuplikan": "# 🎁 Current Codes - `10klikes` - `release` - `flurry` - `xmasupd` - `1mvisits` - `luckyboots` - `payday` - `discord` - `yetiraid` - `adminheist` - `newyearmagic` - `rollriot` - `NEWYEARNEWARMY` - `NEWYEAR2027` -# 🛒 To redeem, open the shop and scroll all the way to the bottom.",
+   "ai": true
+  },
+  {
+   "id": "1588449556297949368",
+   "waktu": "2027-01-01T06:50:48.890Z",
+   "game": "gov",
+   "platform": "mobile",
+   "server": "NIKKE",
+   "url": "https://discord.com/channels/946719263866101821/946719766758973460/1588449399862853663",
+   "channelAsal": "NIKKE #game-news",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "https://twitter.com/NIKKE_en/status/2138890474911941001 【January 1 Update Notice】 We conducted an update on January 1, 15:00～16:00(UTC+9). Updated resources will be loaded after you log in to the game again. The update includes the following changes: 1. Fixed an issue where, duri",
    "ai": true
   }
  ]

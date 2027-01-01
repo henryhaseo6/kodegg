@@ -104,6 +104,86 @@
     }
    ]
   },
+  "mobile:afka": {
+   "nama": "AFK Arena",
+   "slug": "afk-arena",
+   "pemain": 0,
+   "jenis": "baru",
+   "sejak": "2027-01-01T05:38:52.540Z",
+   "kode": [
+    {
+     "code": "DON2027classic",
+     "reward": null,
+     "endsAt": "2027-01-30T16:00:00.000Z",
+     "baru": true,
+     "s": "9965eacae1",
+     "putusan": "ok"
+    },
+    {
+     "code": "b4kzm2fbvx",
+     "reward": null,
+     "endsAt": "2027-01-19T16:00:00.000Z",
+     "s": "bc14026d00",
+     "putusan": "ok"
+    },
+    {
+     "code": "goafkxdanmachi",
+     "reward": null,
+     "endsAt": "2027-01-13T23:59:00.000Z",
+     "s": "bcf4c16358",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "code": "DON2027classic",
+     "reward": "",
+     "date": "2027-01-01T05:23:47.279Z",
+     "firstSeenAt": "2027-01-01T05:32:48.488Z",
+     "endsAt": "2027-01-30T16:00:00.000Z"
+    }
+   ]
+  },
+  "mobile:afkac": {
+   "nama": "AFK Arena: Companions",
+   "slug": "afk-arena-companions",
+   "pemain": 0,
+   "jenis": "baru",
+   "sejak": "2027-01-01T05:38:52.540Z",
+   "kode": [
+    {
+     "code": "DON2027companions",
+     "reward": null,
+     "endsAt": "2027-01-30T16:00:00.000Z",
+     "baru": true,
+     "s": "c0b0defb10",
+     "putusan": "ok"
+    },
+    {
+     "code": "b46d96xhmq",
+     "reward": null,
+     "endsAt": "2027-01-19T16:00:00.000Z",
+     "s": "771b352cc1",
+     "putusan": "ok"
+    },
+    {
+     "code": "afkxdanmachigo",
+     "reward": null,
+     "endsAt": "2027-01-13T23:59:00.000Z",
+     "s": "14b17821e1",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "code": "DON2027companions",
+     "reward": "",
+     "date": "2027-01-01T05:23:47.279Z",
+     "firstSeenAt": "2027-01-01T05:32:48.488Z",
+     "endsAt": "2027-01-30T16:00:00.000Z"
+    }
+   ]
+  },
   "roblox:thrift-off": {
    "nama": "Thrift Off!",
    "slug": "thrift-off",
@@ -187,6 +267,97 @@
      "endsAt": "2027-01-01T23:59:59Z",
      "resmi": true,
      "date": "2027-01-01T00:00:21.794Z"
+    }
+   ]
+  },
+  "roblox:practical-basketball": {
+   "nama": "Practical Basketball",
+   "slug": "practical-basketball",
+   "pemain": 50856,
+   "jenis": "baru",
+   "sejak": "2027-01-01T05:57:37.140Z",
+   "kode": [
+    {
+     "code": "HAPPYNEWYEARS",
+     "reward": "15,000 coins",
+     "baru": true,
+     "resmi": true,
+     "s": "04424372ee",
+     "putusan": "ok"
+    },
+    {
+     "code": "PB2027",
+     "reward": "15,000 coins",
+     "baru": true,
+     "resmi": true,
+     "s": "65efda32c5",
+     "putusan": "ok"
+    },
+    {
+     "code": "NEWYEARSDAY",
+     "reward": "25,000 coins",
+     "baru": true,
+     "resmi": true,
+     "s": "7dd99b64f7",
+     "putusan": "ok"
+    },
+    {
+     "code": "PBXMAS2026",
+     "reward": null,
+     "resmi": true,
+     "s": "6a8b3cffbc",
+     "putusan": "ok"
+    },
+    {
+     "code": "XMAS2026",
+     "reward": "30,000 Coins, 100 Tickets, 2x Coins, Badges, Rep (5 Games Each)",
+     "resmi": true,
+     "s": "c7c8b5a123",
+     "putusan": "ok"
+    },
+    {
+     "code": "CHRISTMAS2026",
+     "reward": "15,000 Coins",
+     "resmi": true,
+     "s": "ccc5adc7a2",
+     "putusan": "ok"
+    },
+    {
+     "code": "XMASUPDATE",
+     "reward": "15,000 Coins",
+     "resmi": true,
+     "s": "10e0a45f75",
+     "putusan": "ok"
+    },
+    {
+     "code": "QUICKUPDATE",
+     "reward": "15,000 Coins",
+     "resmi": true,
+     "s": "79549e644d",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "code": "HAPPYNEWYEARS",
+     "reward": "15,000 coins",
+     "sejak": "2027-01-01T05:39:12.042Z",
+     "resmi": true,
+     "date": "2027-01-01T05:39:12.042Z"
+    },
+    {
+     "code": "PB2027",
+     "reward": "15,000 coins",
+     "sejak": "2027-01-01T05:39:12.042Z",
+     "resmi": true,
+     "date": "2027-01-01T05:39:12.042Z"
+    },
+    {
+     "code": "NEWYEARSDAY",
+     "reward": "25,000 coins",
+     "sejak": "2027-01-01T05:39:12.042Z",
+     "resmi": true,
+     "date": "2027-01-01T05:39:12.042Z"
     }
    ]
   },
@@ -1237,6 +1408,64 @@
     }
    ]
   },
+  "roblox:survive-dr-doom": {
+   "nama": "Survive Dr Doom",
+   "slug": "survive-dr-doom",
+   "pemain": 2036,
+   "jenis": "baru",
+   "sejak": "2027-01-01T05:38:52.540Z",
+   "kode": [
+    {
+     "code": "20KLIKES",
+     "reward": "3 Lucky Spins",
+     "baru": true,
+     "resmi": true,
+     "s": "f8a7e82e12",
+     "putusan": "ok"
+    },
+    {
+     "code": "19KLIKES",
+     "reward": "3 Lucky Spins",
+     "baru": true,
+     "resmi": true,
+     "s": "864ee9523b",
+     "putusan": "ok"
+    },
+    {
+     "code": "ODINBROTHERS",
+     "reward": "$5,000 Cash + 2 Lucky Spins + 10 Class Spins + 1 Daily Spin",
+     "endsAt": "2027-01-02T19:00:00.000Z",
+     "resmi": true,
+     "s": "ccd3b56193",
+     "putusan": "ok"
+    },
+    {
+     "code": "UPDATE6-15MIN",
+     "reward": "$5,000 Cash + 3 Lucky Spins + 15 Class Spins + 2 Daily Spins",
+     "endsAt": "2027-01-02T19:00:00.000Z",
+     "resmi": true,
+     "s": "71b8926dc9",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "code": "19KLIKES",
+     "reward": "3 Lucky Spins",
+     "denSejak": "2026-12-31T12:07:31.110Z",
+     "firstSeenAt": "2026-12-31T13:02:03.223Z",
+     "resmi": true,
+     "date": "2026-12-31T02:44:32.968Z"
+    },
+    {
+     "code": "20KLIKES",
+     "reward": "3 Lucky Spins",
+     "sejak": "2027-01-01T05:20:49.546Z",
+     "resmi": true,
+     "date": "2027-01-01T05:20:49.546Z"
+    }
+   ]
+  },
   "roblox:skyfront-military-flight-sim": {
    "nama": "Skyfront: Military Flight Sim",
    "slug": "skyfront-military-flight-sim",
@@ -1272,6 +1501,39 @@
      "firstSeenAt": "2027-01-01T05:02:06.132Z",
      "lemah": true,
      "date": "2027-01-01T04:38:25.336Z"
+    }
+   ]
+  },
+  "roblox:blind-but-dangerous": {
+   "nama": "Blind But Dangerous",
+   "slug": "blind-but-dangerous",
+   "pemain": 1732,
+   "jenis": "baru",
+   "sejak": "2027-01-01T06:11:11.794Z",
+   "kode": [
+    {
+     "code": "HAPPYNEWYEAR",
+     "reward": null,
+     "baru": true,
+     "resmi": true,
+     "s": "81b2134dcf",
+     "putusan": "ok"
+    },
+    {
+     "code": "UPDATEYIPEE",
+     "reward": "1,000 Tix",
+     "resmi": true,
+     "s": "7f90e87bef",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "code": "HAPPYNEWYEAR",
+     "reward": "",
+     "sejak": "2027-01-01T05:47:01.840Z",
+     "resmi": true,
+     "date": "2027-01-01T05:47:01.840Z"
     }
    ]
   },
@@ -2392,380 +2654,446 @@
     }
    ]
   },
-  "mobile:afka": {
-   "nama": "AFK Arena",
-   "slug": "afk-arena",
-   "pemain": 0,
+  "roblox:build-an-army": {
+   "nama": "Build an Army!",
+   "slug": "build-an-army",
+   "pemain": 12378,
    "jenis": "baru",
-   "sejak": "2027-01-01T05:38:52.540Z",
+   "sejak": "2027-01-01T07:06:03.110Z",
    "kode": [
     {
-     "code": "DON2027classic",
+     "code": "NEWYEARNEWARMY",
      "reward": null,
-     "endsAt": "2027-01-30T16:00:00.000Z",
-     "baru": true,
-     "s": "9965eacae1",
-     "bukti": {
-      "sumber": [
-       "Discord resmi"
-      ],
-      "resmi": [
-       {
-        "asal": "AFK Arena #gift-code",
-        "waktu": "2027-01-01T05:23:47.279000+00:00",
-        "url": "https://discord.com/channels/441477431501783060/442959257466568715/1588422185318350991",
-        "teks": "## 💌 Dear Adventurers, as per tradition, we have a special New Year message to all of you from our Producer, Don! \nThank you for being part of Esperia’s journey, here’s a small gift to start the year right!\n\n🎁 Redemption Codes:\nClassic Server: DON2027classic\nCompanions Server: DON2027companions\n\n⏰ Redeem by <t:1801324800:f>. One redemption per ID.\nWe wish you a year full of wonder, victories and countless adventures! 🌟"
-       }
-      ]
-     }
-    },
-    {
-     "code": "b4kzm2fbvx",
-     "reward": null,
-     "endsAt": "2027-01-19T16:00:00.000Z",
-     "s": "bc14026d00",
-     "bukti": {
-      "sumber": [
-       "Discord resmi",
-       "gameguide",
-       "memuplay"
-      ],
-      "resmi": [
-       {
-        "asal": "AFK Arena #gift-code",
-        "waktu": "2026-12-25T06:06:22.644000+00:00",
-        "url": "https://discord.com/channels/441477431501783060/442959257466568715/1585897285525438465",
-        "teks": "## 🎄 Merry Christmas, Adventurers! 🎄\nEsperia is covered in snow, and Selene has a little gift waiting under the tree for you ✨\n\n🎁 CLASSIC: b4kzm2fbvx\n🎁 COMPANIONS: b46d96xhmq\n\nValidity period: <t:1797696000:f> - <t:1800374400:f>\nThank you for spending another year with us. Wishing you a cozy holiday and lucky summons! ❄️"
-       }
-      ]
-     }
-    },
-    {
-     "code": "goafkxdanmachi",
-     "reward": null,
-     "endsAt": "2027-01-13T23:59:00.000Z",
-     "s": "bcf4c16358",
-     "bukti": {
-      "sumber": [
-       "Discord resmi",
-       "gameguide",
-       "memuplay"
-      ],
-      "resmi": [
-       {
-        "asal": "AFK Arena #gift-code",
-        "waktu": "2026-12-22T16:21:03.404000+00:00",
-        "url": "https://discord.com/channels/441477431501783060/442959257466568715/1584963589389688846",
-        "teks": "## [AFK Arena × Is It Wrong to Try to Pick Up Girls in a Dungeon? V] is finally here! 🔥\nHere's a gift code to celebrate together:\nClassic: goafkxdanmachi\nCompanions：afkxdanmachigo"
-       }
-      ]
-     }
-    }
-   ],
-   "titip": [
-    {
-     "code": "DON2027classic",
-     "reward": "",
-     "date": "2027-01-01T05:23:47.279Z",
-     "firstSeenAt": "2027-01-01T05:32:48.488Z",
-     "endsAt": "2027-01-30T16:00:00.000Z"
-    }
-   ]
-  },
-  "mobile:afkac": {
-   "nama": "AFK Arena: Companions",
-   "slug": "afk-arena-companions",
-   "pemain": 0,
-   "jenis": "baru",
-   "sejak": "2027-01-01T05:38:52.540Z",
-   "kode": [
-    {
-     "code": "DON2027companions",
-     "reward": null,
-     "endsAt": "2027-01-30T16:00:00.000Z",
-     "baru": true,
-     "s": "c0b0defb10",
-     "bukti": {
-      "sumber": [
-       "Discord resmi"
-      ],
-      "resmi": []
-     }
-    },
-    {
-     "code": "b46d96xhmq",
-     "reward": null,
-     "endsAt": "2027-01-19T16:00:00.000Z",
-     "s": "771b352cc1",
-     "bukti": {
-      "sumber": [
-       "Discord resmi",
-       "gameguide",
-       "memuplay"
-      ],
-      "resmi": []
-     }
-    },
-    {
-     "code": "afkxdanmachigo",
-     "reward": null,
-     "endsAt": "2027-01-13T23:59:00.000Z",
-     "s": "14b17821e1",
-     "bukti": {
-      "sumber": [
-       "Discord resmi",
-       "gameguide",
-       "memuplay"
-      ],
-      "resmi": []
-     }
-    }
-   ],
-   "titip": [
-    {
-     "code": "DON2027companions",
-     "reward": "",
-     "date": "2027-01-01T05:23:47.279Z",
-     "firstSeenAt": "2027-01-01T05:32:48.488Z",
-     "endsAt": "2027-01-30T16:00:00.000Z"
-    }
-   ]
-  },
-  "roblox:practical-basketball": {
-   "nama": "Practical Basketball",
-   "slug": "practical-basketball",
-   "pemain": 50856,
-   "jenis": "baru",
-   "sejak": "2027-01-01T05:57:37.140Z",
-   "kode": [
-    {
-     "code": "HAPPYNEWYEARS",
-     "reward": "15,000 coins",
      "baru": true,
      "resmi": true,
-     "s": "04424372ee",
+     "s": "9af69dbc45",
      "bukti": {
       "sumber": [],
       "resmi": [
        {
-        "asal": "Practical's Games #announcements",
-        "waktu": "2027-01-01T05:39:12.042Z",
-        "url": "https://discord.com/channels/1060059704925098054/1060071649870884885/1588431377575972980",
-        "teks": "@everyone 🎇 🎆 🎉 \n\nCode:** HAPPYNEWYEARS** - 15,000 coins\nCode:** PB2027** - 15,000 coins\nCode:** NEWYEARSDAY** - 25,000 coins"
+        "asal": "Build An Army",
+        "waktu": "2026-12-31T21:14:34.701Z",
+        "url": "https://discord.com/channels/1584761099834757211/1588230421811044494/1588304385203769417",
+        "teks": "# 🎁 Current Codes\n\n- `10klikes`\n- `release`\n- `flurry`\n- `xmasupd`\n- `1mvisits`\n- `luckyboots`\n- `payday`\n- `discord`\n- `yetiraid`\n- `adminheist`\n- `newyearmagic`\n- `rollriot`\n- `NEWYEARNEWARMY`\n- `NEWYEAR2027`\n-# 🛒 To redeem, open the shop and scroll all the way to the bottom."
        }
       ]
      }
     },
     {
-     "code": "PB2027",
-     "reward": "15,000 coins",
-     "baru": true,
-     "resmi": true,
-     "s": "65efda32c5",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "Practical's Games #announcements",
-        "waktu": "2027-01-01T05:39:12.042Z",
-        "url": "https://discord.com/channels/1060059704925098054/1060071649870884885/1588431377575972980",
-        "teks": "@everyone 🎇 🎆 🎉 \n\nCode:** HAPPYNEWYEARS** - 15,000 coins\nCode:** PB2027** - 15,000 coins\nCode:** NEWYEARSDAY** - 25,000 coins"
-       }
-      ]
-     }
-    },
-    {
-     "code": "NEWYEARSDAY",
-     "reward": "25,000 coins",
-     "baru": true,
-     "resmi": true,
-     "s": "7dd99b64f7",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "Practical's Games #announcements",
-        "waktu": "2027-01-01T05:39:12.042Z",
-        "url": "https://discord.com/channels/1060059704925098054/1060071649870884885/1588431377575972980",
-        "teks": "@everyone 🎇 🎆 🎉 \n\nCode:** HAPPYNEWYEARS** - 15,000 coins\nCode:** PB2027** - 15,000 coins\nCode:** NEWYEARSDAY** - 25,000 coins"
-       }
-      ]
-     }
-    },
-    {
-     "code": "PBXMAS2026",
-     "reward": null,
-     "resmi": true,
-     "s": "6a8b3cffbc",
-     "putusan": "ok"
-    },
-    {
-     "code": "XMAS2026",
-     "reward": "30,000 Coins, 100 Tickets, 2x Coins, Badges, Rep (5 Games Each)",
-     "resmi": true,
-     "s": "c7c8b5a123",
-     "putusan": "ok"
-    },
-    {
-     "code": "CHRISTMAS2026",
-     "reward": "15,000 Coins",
-     "resmi": true,
-     "s": "ccc5adc7a2",
-     "putusan": "ok"
-    },
-    {
-     "code": "XMASUPDATE",
-     "reward": "15,000 Coins",
-     "resmi": true,
-     "s": "10e0a45f75",
-     "putusan": "ok"
-    },
-    {
-     "code": "QUICKUPDATE",
-     "reward": "15,000 Coins",
-     "resmi": true,
-     "s": "79549e644d",
-     "putusan": "ok"
-    }
-   ],
-   "titip": [
-    {
-     "code": "HAPPYNEWYEARS",
-     "reward": "15,000 coins",
-     "sejak": "2027-01-01T05:39:12.042Z",
-     "resmi": true,
-     "date": "2027-01-01T05:39:12.042Z"
-    },
-    {
-     "code": "PB2027",
-     "reward": "15,000 coins",
-     "sejak": "2027-01-01T05:39:12.042Z",
-     "resmi": true,
-     "date": "2027-01-01T05:39:12.042Z"
-    },
-    {
-     "code": "NEWYEARSDAY",
-     "reward": "25,000 coins",
-     "sejak": "2027-01-01T05:39:12.042Z",
-     "resmi": true,
-     "date": "2027-01-01T05:39:12.042Z"
-    }
-   ]
-  },
-  "roblox:survive-dr-doom": {
-   "nama": "Survive Dr Doom",
-   "slug": "survive-dr-doom",
-   "pemain": 2036,
-   "jenis": "baru",
-   "sejak": "2027-01-01T05:38:52.540Z",
-   "kode": [
-    {
-     "code": "20KLIKES",
-     "reward": "3 Lucky Spins",
-     "baru": true,
-     "resmi": true,
-     "s": "f8a7e82e12",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "Survive Dr. Doom #codes",
-        "waktu": "2027-01-01T05:20:49.546Z",
-        "url": "https://discord.com/channels/1579728667465224235/1579749191628882000/1588426753372586029",
-        "teks": "<@&1579747315252592731> 🎉 We hit **20,000 likes**! New code: **`20KLIKES`** — 3 Lucky Spins\n🔑 ACTIVE CODES\n**`ODINBROTHERS`** — $5,000 Cash • 2 Lucky Spins • 10 Class Spins • 1 Daily Spin\n*ends <t:1798916400:R>*\n\n**`UPDATE6-15MIN`** — $5,000 Cash • 3 Lucky Spins • 15 Class Spins • 2 Daily Spins\n*stay 15 min in one server, ends <t…"
-       }
-      ]
-     }
-    },
-    {
-     "code": "19KLIKES",
-     "reward": "3 Lucky Spins",
-     "baru": true,
-     "resmi": true,
-     "s": "864ee9523b",
-     "putusan": "ok"
-    },
-    {
-     "code": "ODINBROTHERS",
-     "reward": "$5,000 Cash + 2 Lucky Spins + 10 Class Spins + 1 Daily Spin",
-     "endsAt": "2027-01-02T19:00:00.000Z",
-     "resmi": true,
-     "s": "ccd3b56193",
-     "putusan": "ok"
-    },
-    {
-     "code": "UPDATE6-15MIN",
-     "reward": "$5,000 Cash + 3 Lucky Spins + 15 Class Spins + 2 Daily Spins",
-     "endsAt": "2027-01-02T19:00:00.000Z",
-     "resmi": true,
-     "s": "71b8926dc9",
-     "putusan": "ok"
-    }
-   ],
-   "titip": [
-    {
-     "code": "19KLIKES",
-     "reward": "3 Lucky Spins",
-     "denSejak": "2026-12-31T12:07:31.110Z",
-     "firstSeenAt": "2026-12-31T13:02:03.223Z",
-     "resmi": true,
-     "date": "2026-12-31T02:44:32.968Z"
-    },
-    {
-     "code": "20KLIKES",
-     "reward": "3 Lucky Spins",
-     "sejak": "2027-01-01T05:20:49.546Z",
-     "resmi": true,
-     "date": "2027-01-01T05:20:49.546Z"
-    }
-   ]
-  },
-  "roblox:blind-but-dangerous": {
-   "nama": "Blind But Dangerous",
-   "slug": "blind-but-dangerous",
-   "pemain": 1732,
-   "jenis": "baru",
-   "sejak": "2027-01-01T06:11:11.794Z",
-   "kode": [
-    {
-     "code": "HAPPYNEWYEAR",
+     "code": "NEWYEAR2027",
      "reward": null,
      "baru": true,
      "resmi": true,
-     "s": "81b2134dcf",
+     "s": "bf8a4d012e",
      "bukti": {
       "sumber": [],
       "resmi": [
        {
-        "asal": "nexus #codes",
-        "waktu": "2027-01-01T05:47:01.840Z",
-        "url": "https://discord.com/channels/1562633089761415239/1562986352641970276/1588433348051599372",
-        "teks": "HAPPYNEWYEAR"
+        "asal": "Build An Army",
+        "waktu": "2026-12-31T21:14:34.701Z",
+        "url": "https://discord.com/channels/1584761099834757211/1588230421811044494/1588304385203769417",
+        "teks": "# 🎁 Current Codes\n\n- `10klikes`\n- `release`\n- `flurry`\n- `xmasupd`\n- `1mvisits`\n- `luckyboots`\n- `payday`\n- `discord`\n- `yetiraid`\n- `adminheist`\n- `newyearmagic`\n- `rollriot`\n- `NEWYEARNEWARMY`\n- `NEWYEAR2027`\n-# 🛒 To redeem, open the shop and scroll all the way to the bottom."
+       }
+      ]
+     }
+    },
+    {
+     "code": "flurry",
+     "reward": null,
+     "baru": true,
+     "resmi": true,
+     "s": "dd965b987f",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "Build An Army",
+        "waktu": "2026-12-31T21:14:34.701Z",
+        "url": "https://discord.com/channels/1584761099834757211/1588230421811044494/1588304385203769417",
+        "teks": "# 🎁 Current Codes\n\n- `10klikes`\n- `release`\n- `flurry`\n- `xmasupd`\n- `1mvisits`\n- `luckyboots`\n- `payday`\n- `discord`\n- `yetiraid`\n- `adminheist`\n- `newyearmagic`\n- `rollriot`\n- `NEWYEARNEWARMY`\n- `NEWYEAR2027`\n-# 🛒 To redeem, open the shop and scroll all the way to the bottom."
+       }
+      ]
+     }
+    },
+    {
+     "code": "adminheist",
+     "reward": null,
+     "baru": true,
+     "resmi": true,
+     "s": "56a42f4313",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "Build An Army",
+        "waktu": "2026-12-31T21:14:34.701Z",
+        "url": "https://discord.com/channels/1584761099834757211/1588230421811044494/1588304385203769417",
+        "teks": "# 🎁 Current Codes\n\n- `10klikes`\n- `release`\n- `flurry`\n- `xmasupd`\n- `1mvisits`\n- `luckyboots`\n- `payday`\n- `discord`\n- `yetiraid`\n- `adminheist`\n- `newyearmagic`\n- `rollriot`\n- `NEWYEARNEWARMY`\n- `NEWYEAR2027`\n-# 🛒 To redeem, open the shop and scroll all the way to the bottom."
+       }
+      ]
+     }
+    },
+    {
+     "code": "newyearmagic",
+     "reward": null,
+     "baru": true,
+     "resmi": true,
+     "s": "890aaf660d",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "Build An Army",
+        "waktu": "2026-12-31T21:14:34.701Z",
+        "url": "https://discord.com/channels/1584761099834757211/1588230421811044494/1588304385203769417",
+        "teks": "# 🎁 Current Codes\n\n- `10klikes`\n- `release`\n- `flurry`\n- `xmasupd`\n- `1mvisits`\n- `luckyboots`\n- `payday`\n- `discord`\n- `yetiraid`\n- `adminheist`\n- `newyearmagic`\n- `rollriot`\n- `NEWYEARNEWARMY`\n- `NEWYEAR2027`\n-# 🛒 To redeem, open the shop and scroll all the way to the bottom."
+       }
+      ]
+     }
+    },
+    {
+     "code": "rollriot",
+     "reward": null,
+     "baru": true,
+     "resmi": true,
+     "s": "ce12051392",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "Build An Army",
+        "waktu": "2026-12-31T21:14:34.701Z",
+        "url": "https://discord.com/channels/1584761099834757211/1588230421811044494/1588304385203769417",
+        "teks": "# 🎁 Current Codes\n\n- `10klikes`\n- `release`\n- `flurry`\n- `xmasupd`\n- `1mvisits`\n- `luckyboots`\n- `payday`\n- `discord`\n- `yetiraid`\n- `adminheist`\n- `newyearmagic`\n- `rollriot`\n- `NEWYEARNEWARMY`\n- `NEWYEAR2027`\n-# 🛒 To redeem, open the shop and scroll all the way to the bottom."
+       }
+      ]
+     }
+    },
+    {
+     "code": "10klikes",
+     "reward": null,
+     "baru": true,
+     "resmi": true,
+     "s": "764565fe2d",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "Build An Army",
+        "waktu": "2026-12-31T21:14:34.701Z",
+        "url": "https://discord.com/channels/1584761099834757211/1588230421811044494/1588304385203769417",
+        "teks": "# 🎁 Current Codes\n\n- `10klikes`\n- `release`\n- `flurry`\n- `xmasupd`\n- `1mvisits`\n- `luckyboots`\n- `payday`\n- `discord`\n- `yetiraid`\n- `adminheist`\n- `newyearmagic`\n- `rollriot`\n- `NEWYEARNEWARMY`\n- `NEWYEAR2027`\n-# 🛒 To redeem, open the shop and scroll all the way to the bottom."
        },
        {
-        "asal": "nexus #announcements",
-        "waktu": "2026-12-31T22:14:48.658Z",
-        "url": "https://discord.com/channels/1562633089761415239/1562635016541044808/1588319543237808200",
-        "teks": "…te AI slop copied my game recently and got as much CCU as me lol, no big deal, i don't care if people make more money than me or whatever, i just wanna make my community happy, the one that follows me and will follow me onto the bus, thanks again!\n\ni'll add a HAPPYNEWYEAR code as soon as i can, check the <#1562986352641970276> channel starting tomorrow to see if it's up!\n\nthank you 1000000000x times (not 1000000000000000x times, let's not get carried away) ❤️\n\n(i'm doing this an hour early cuz i won't be there on time / i'm w/…"
+        "asal": "Guff Inco. #announcements (dimasukkan manual)",
+        "waktu": "2026-12-20T11:06:00Z",
+        "url": "https://discord.com/channels/1569721273779753062/1569722216608825475/1584165184120029225",
+        "teks": "New code: 10KLIKES"
        }
       ]
      }
     },
     {
-     "code": "UPDATEYIPEE",
-     "reward": "1,000 Tix",
+     "code": "1mvisits",
+     "reward": null,
+     "baru": true,
      "resmi": true,
-     "s": "7f90e87bef",
-     "putusan": "ok"
+     "s": "84f932271d",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "Build An Army",
+        "waktu": "2026-12-31T21:14:34.701Z",
+        "url": "https://discord.com/channels/1584761099834757211/1588230421811044494/1588304385203769417",
+        "teks": "# 🎁 Current Codes\n\n- `10klikes`\n- `release`\n- `flurry`\n- `xmasupd`\n- `1mvisits`\n- `luckyboots`\n- `payday`\n- `discord`\n- `yetiraid`\n- `adminheist`\n- `newyearmagic`\n- `rollriot`\n- `NEWYEARNEWARMY`\n- `NEWYEAR2027`\n-# 🛒 To redeem, open the shop and scroll all the way to the bottom."
+       },
+       {
+        "asal": "Guff Inco. #announcements (dimasukkan manual)",
+        "waktu": "2026-12-15T16:02:00Z",
+        "url": "https://discord.com/channels/1569721273779753062/1569722216608825475/1582427678663774349",
+        "teks": "Use code \"1MVISITS\"!"
+       }
+      ]
+     }
+    },
+    {
+     "code": "xmasupd",
+     "reward": "500 snowflakes",
+     "baru": true,
+     "resmi": true,
+     "s": "8d54f99b18",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "Build An Army",
+        "waktu": "2026-12-31T21:14:34.701Z",
+        "url": "https://discord.com/channels/1584761099834757211/1588230421811044494/1588304385203769417",
+        "teks": "# 🎁 Current Codes\n\n- `10klikes`\n- `release`\n- `flurry`\n- `xmasupd`\n- `1mvisits`\n- `luckyboots`\n- `payday`\n- `discord`\n- `yetiraid`\n- `adminheist`\n- `newyearmagic`\n- `rollriot`\n- `NEWYEARNEWARMY`\n- `NEWYEAR2027`\n-# 🛒 To redeem, open the shop and scroll all the way to the bottom."
+       },
+       {
+        "asal": "Guff Inco. #announcements (dimasukkan manual)",
+        "waktu": "2026-12-17T15:17:00Z",
+        "url": "https://discord.com/channels/1569721273779753062/1569722216608825475/1583141151697797212",
+        "teks": "Use code XMASUPD for 500 snowflakes!"
+       }
+      ]
+     }
+    },
+    {
+     "code": "luckyboots",
+     "reward": "5 min 2× Luck",
+     "baru": true,
+     "resmi": true,
+     "s": "1b5da57a66",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "Build An Army",
+        "waktu": "2026-12-31T21:14:34.701Z",
+        "url": "https://discord.com/channels/1584761099834757211/1588230421811044494/1588304385203769417",
+        "teks": "# 🎁 Current Codes\n\n- `10klikes`\n- `release`\n- `flurry`\n- `xmasupd`\n- `1mvisits`\n- `luckyboots`\n- `payday`\n- `discord`\n- `yetiraid`\n- `adminheist`\n- `newyearmagic`\n- `rollriot`\n- `NEWYEARNEWARMY`\n- `NEWYEAR2027`\n-# 🛒 To redeem, open the shop and scroll all the way to the bottom."
+       },
+       {
+        "asal": "Build An Army",
+        "waktu": "2026-12-31T04:22:01.856Z",
+        "url": "https://discord.com/channels/1584761099834757211/1587161313467961446/1588049569302716478",
+        "teks": "…unteer moderators, apply here <#1588046000826622113> \n\n(Also here's some codes that are available everyones been looking for). Invite your friends here for me to drop the rest 🤓 <:Shrug:1286730584139366502> \n\nDISCORD for 20 min x2Cash\nPAYDAY for 5 min x2Cash\nLUCKYBOOTS for 5 min 2× Luck\n||YETIRAID|| for 2,500 Snowflakes + 5 Yeti wins \n\nReact with ❤️ if we should add more codes this update"
+       }
+      ]
+     }
     }
    ],
    "titip": [
     {
-     "code": "HAPPYNEWYEAR",
+     "code": "10klikes",
      "reward": "",
-     "sejak": "2027-01-01T05:47:01.840Z",
+     "sejak": "2026-12-31T21:14:34.701Z",
      "resmi": true,
-     "date": "2027-01-01T05:47:01.840Z"
+     "date": "2026-12-31T21:14:34.701Z"
+    },
+    {
+     "code": "1mvisits",
+     "reward": "",
+     "sejak": "2026-12-31T21:14:34.701Z",
+     "resmi": true,
+     "date": "2026-12-31T21:14:34.701Z"
+    },
+    {
+     "code": "NEWYEARNEWARMY",
+     "reward": "",
+     "sejak": "2026-12-31T21:14:34.701Z",
+     "resmi": true,
+     "date": "2026-12-31T21:14:34.701Z"
+    },
+    {
+     "code": "NEWYEAR2027",
+     "reward": "",
+     "sejak": "2026-12-31T21:14:34.701Z",
+     "resmi": true,
+     "date": "2026-12-31T21:14:34.701Z"
+    },
+    {
+     "code": "flurry",
+     "reward": "",
+     "sejak": "2026-12-31T21:14:34.701Z",
+     "resmi": true,
+     "date": "2026-12-31T21:14:34.701Z"
+    },
+    {
+     "code": "xmasupd",
+     "reward": "500 snowflakes",
+     "sejak": "2026-12-31T21:14:34.701Z",
+     "resmi": true,
+     "date": "2026-12-31T21:14:34.701Z"
+    },
+    {
+     "code": "luckyboots",
+     "reward": "5 min 2× Luck",
+     "sejak": "2026-12-31T21:14:34.701Z",
+     "resmi": true,
+     "date": "2026-12-31T21:14:34.701Z"
+    },
+    {
+     "code": "payday",
+     "reward": "5 min x2Cash",
+     "sejak": "2026-12-31T21:14:34.701Z",
+     "resmi": true,
+     "date": "2026-12-31T21:14:34.701Z"
+    },
+    {
+     "code": "yetiraid",
+     "reward": "2,500 Snowflakes + 5 Yeti wins",
+     "sejak": "2026-12-31T21:14:34.701Z",
+     "resmi": true,
+     "date": "2026-12-31T21:14:34.701Z"
+    },
+    {
+     "code": "adminheist",
+     "reward": "",
+     "sejak": "2026-12-31T21:14:34.701Z",
+     "resmi": true,
+     "date": "2026-12-31T21:14:34.701Z"
+    },
+    {
+     "code": "newyearmagic",
+     "reward": "",
+     "sejak": "2026-12-31T21:14:34.701Z",
+     "resmi": true,
+     "date": "2026-12-31T21:14:34.701Z"
+    },
+    {
+     "code": "rollriot",
+     "reward": "",
+     "sejak": "2026-12-31T21:14:34.701Z",
+     "resmi": true,
+     "date": "2026-12-31T21:14:34.701Z"
+    },
+    {
+     "code": "discord",
+     "reward": "20 min x2Cash",
+     "sejak": "2026-12-31T21:14:34.701Z",
+     "resmi": true,
+     "date": "2026-12-31T21:14:34.701Z"
+    }
+   ]
+  },
+  "roblox:rensselaer-county": {
+   "nama": "Rensselaer County",
+   "slug": "rensselaer-county",
+   "pemain": 2507,
+   "jenis": "baru",
+   "sejak": "2027-01-01T07:06:03.110Z",
+   "kode": [
+    {
+     "code": "NEW26",
+     "reward": "$20,000",
+     "baru": true,
+     "resmi": true,
+     "s": "5b1dfb5249",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "Rensselaer County (event Roblox) (dimasukkan manual)",
+        "waktu": "2027-01-01T06:00:05Z",
+        "url": "https://www.roblox.com/events/5510808442746569490",
+        "teks": "Code NEW26: Redeem for $20,000!"
+       }
+      ]
+     }
+    },
+    {
+     "code": "CHRISTMAS26",
+     "reward": null,
+     "resmi": true,
+     "s": "0cf40b2119",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "resmi": [
+       {
+        "asal": "Rensselaer County (event Roblox) (dimasukkan manual)",
+        "waktu": "2026-12-23T23:30:01Z",
+        "url": "https://www.roblox.com/events/5730040511794905753",
+        "teks": "CODE: CHRISTMAS26"
+       }
+      ]
+     }
+    },
+    {
+     "code": "CEDDY",
+     "reward": "$5,000",
+     "s": "b7588db241",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "$5,000",
+      "resmi": []
+     }
+    }
+   ],
+   "titip": [
+    {
+     "code": "NEW26",
+     "reward": "$20,000",
+     "sejak": "2027-01-01T06:00:05.000Z",
+     "resmi": true,
+     "date": "2027-01-01T06:00:05.000Z"
+    }
+   ]
+  },
+  "roblox:pixel-smash": {
+   "nama": "Pixel Smash",
+   "slug": "pixel-smash",
+   "pemain": 1031,
+   "jenis": "baru",
+   "sejak": "2027-01-01T07:06:03.110Z",
+   "kode": [
+    {
+     "code": "HappyNewYears",
+     "reward": "2,500 coins + 5 free pack",
+     "baru": true,
+     "resmi": true,
+     "s": "1f34859fdc",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "⚔️ Smash your rivals! 🏆 Climb the ranks! 🎁 Unlock 55+ fighters!\n\n🎉CODE: HappyNewYears for 2,500 coins + 5 free pack!\n\nKnock rivals off the stage in fast pixel-art battles! Rack up damage and unleash your Final Smash!\n\n🥊 Unlock 55+ fighters from booster packs\n🌐 Ranked 1v1, 2v2 and Free-for-All\n🏅 Climb from Bronze to Legend\n🤖 VS CPU, Trainin…"
+       }
+      ]
+     }
+    },
+    {
+     "code": "MERRYCHRISTMAS",
+     "reward": "Likely rewards: 5 Packs",
+     "s": "296f9f2a8d",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "Likely rewards: 5 Packs",
+      "resmi": []
+     }
+    },
+    {
+     "code": "5KLIKES",
+     "reward": "Likely rewards: 2 Packs",
+     "s": "e6ae50471b",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "Likely rewards: 2 Packs",
+      "resmi": []
+     }
+    },
+    {
+     "code": "ADVENT",
+     "reward": "Likely rewards: Packs and Coins",
+     "s": "77a932fac8",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "Likely rewards: Packs and Coins",
+      "resmi": []
+     }
+    }
+   ],
+   "titip": [
+    {
+     "code": "HappyNewYears",
+     "reward": "2,500 coins + 5 free pack",
+     "firstSeenAt": "2027-01-01T06:53:03.821Z",
+     "resmi": true,
+     "date": "2027-01-01T06:53:03.821Z"
     }
    ]
   }

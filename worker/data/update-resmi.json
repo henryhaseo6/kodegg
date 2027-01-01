@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T06:21:37.867Z",
+ "updatedAt": "2027-01-01T07:05:33.745Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -6081,6 +6081,32 @@
    }
   ],
   "gov": [
+   {
+    "id": "1588449556297949368",
+    "waktu": "2027-01-01T06:50:48.890Z",
+    "url": "https://discord.com/channels/946719263866101821/946719766758973460/1588449399862853663",
+    "jenis": "update",
+    "judul": {
+     "id": "January 1 Update Notice",
+     "en": "January 1 Update Notice"
+    },
+    "isi": {
+     "id": "Update dilakukan pada 1 Januari pukul 15:00 sampai 16:00 (UTC+9). Resource baru dimuat setelah login ulang ke game.",
+     "en": "An update was conducted on 1 January from 15:00 to 16:00 (UTC+9). Updated resources load after you log in to the game again."
+    },
+    "rincian": {
+     "id": [
+      "Arena: perbaikan efek Skill sebagian Nikke yang hanya tampil di satu sisi saat kedua squad berisi Nikke yang sama, tidak memengaruhi penggunaan Burst Skill",
+      "Outpost: perbaikan tampilan UI di Lost Relics pada tab Outpost di player profile",
+      "Dorothy: Goddess: resolusi Skill Cutscene dan Live Wallpaper ditingkatkan di perangkat mobile"
+     ],
+     "en": [
+      "Arena: fixed the Skill effects of some Nikkes displaying on only one side when both squads contain the same Nikke, with no effect on actual Burst Skill usage",
+      "Outpost: fixed some UI elements in Lost Relics in the Outpost tab on the player profile displaying incorrectly",
+      "Dorothy: Goddess: improved the resolution of the Skill Cutscene and Live Wallpaper on mobile devices"
+     ]
+    }
+   },
    {
     "id": "1588427487363342601",
     "waktu": "2027-01-01T05:04:48.820Z",
@@ -17730,9 +17756,6 @@
   }
  ],
  "dibaca": {
-  "1585181647211601976": "dcfb8bfbe55d",
-  "1585185481644179487": "f8fc6101100e",
-  "1585188157727711364": "09cac1cf10d8",
   "1585192851388764223": "88708c184ad1",
   "1585191945444139078": "adab58da3ce8",
   "1585205320089892806": "4976a648946b",
@@ -19647,7 +19670,14 @@
   "1588432235978035201": "6916ef8759ac",
   "1588436634281216692": "d92dcad048e8",
   "1588440327205687359": "5c4821d2b2f7",
-  "1588440376895610883": "572e5da01733"
+  "1588440376895610883": "572e5da01733",
+  "1588441964821483572": "572e5da01733",
+  "1588444331851784353": "c79418047d4c",
+  "1588444560739278858": "b91751ea96a6",
+  "1588446841874288661": "baead47e7cba",
+  "1588446872538849452": "74f07a44f78e",
+  "1588447983446528123": "be51bd710a86",
+  "1588449556297949368": "5c240a4213ec"
  },
  "grupPada": [
   "2026-12-31T10:18:31.856Z",
