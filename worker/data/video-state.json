@@ -1,8 +1,7 @@
 {
  "date": "2027-01-01",
- "todayCount": 49,
+ "todayCount": 50,
  "posted": {
-  "anime-crusaders:SUNANDMOON": true,
   "anime-crusaders:NIGHTFALL": true,
   "anime-crusaders:HASHIRAS": true,
   "anime-crusaders:FIRSTLIGHT": true,
@@ -4001,9 +4000,18 @@
   "r1999:happynewyear2027": true,
   "r1999:5yrbrf9": true,
   "r1999:1999gift": true,
-  "r1999:gachagaming1999": true
+  "r1999:gachagaming1999": true,
+  "half-punch:HAPPYNEWYEAR2027": true
  },
  "log": [
+  {
+   "at": "2027-01-01T13:21:33.617Z",
+   "game": "half-punch",
+   "name": "Half Punch",
+   "videoId": "LUOx8CfW-0Y",
+   "title": "Half Punch Codes (January 2027) 🎁 New Codes — Updated January 1, 2027 | KodeGG",
+   "mode": "upload"
+  },
   {
    "at": "2027-01-01T12:21:37.306Z",
    "game": "r1999",
@@ -6397,14 +6405,6 @@
    "name": "Honkai Impact 3rd",
    "videoId": "ecyfNhNmVYY",
    "title": "Honkai Impact 3rd Codes (December 2026) 🎁 Kode Terbaru Update 28 Desember 2026 — KodeGG",
-   "mode": "upload"
-  },
-  {
-   "at": "2026-12-27T17:38:21.856Z",
-   "game": "build-an-engine",
-   "name": "Build an engine",
-   "videoId": "0k_l8ZBTpGo",
-   "title": "Build an engine Codes (December 2026) 🎁 New Codes — Updated December 28, 2026 | KodeGG",
    "mode": "upload"
   }
  ],
