@@ -28,7 +28,7 @@ export default {
   },
   gambarMilik: "Highlands St",
   gambarAsal: t("dari halaman dan event resminya di Roblox", "comes from its official Roblox page and events"),
-  diperbarui: "2026-12-31T04:22:00Z",
+  diperbarui: "2027-01-01T06:24:00Z",
   revisi: [
     { waktu: "2026-12-29T23:22:00Z", di: ["panduan"], id: "Dibetulkan: sejak Update 6.5, stun, cengkeraman, dan ragdoll tidak lagi menghentikan jurus Doom. Ditambah: tujuh jurus baru Doom, perubahan God of Stories dan Gamma Titan, serta harga slot class.", en: "Corrected: since Update 6.5, stuns, grabs and ragdolls no longer stop Doom's moves. Added: seven new Doom moves, the God of Stories and Gamma Titan changes, and class slot prices." },
   ],
@@ -51,8 +51,8 @@ export default {
   ejaan: [
     { kode: "ODINBROTHERS", id: "ODIN dan BROTHERS disambung tanpa spasi", en: "ODIN and BROTHERS joined with no space" },
     { kode: "UPDATE6-15MIN", id: "UPDATE6, tanda hubung, lalu 15MIN, tanpa spasi", en: "UPDATE6, a hyphen, then 15MIN, with no spaces" },
+    { kode: "20KLIKES", id: "angka 20, huruf K, lalu LIKES tanpa spasi", en: "the number 20, the letter K, then LIKES with no space" },
     { kode: "19KLIKES", id: "angka 19, huruf K, lalu LIKES tanpa spasi", en: "the number 19, the letter K, then LIKES with no space" },
-    { kode: "18KLIKES", id: "angka 18, huruf K, lalu LIKES tanpa spasi", en: "the number 18, the letter K, then LIKES with no space" },
   ],
   ditolak: t(
     "Kode like di game ini cepat mati: tiap kode berakhir begitu like-nya bertambah 2.000 dari angka di namanya. Sejak Update 6 kamu harus player level 5 dulu untuk menukar kode. UPDATE6-15MIN juga meminta kamu bertahan 15 menit di satu server, dan sebagian kode mengharuskan kamu bergabung dengan grup Roblox-nya.",
@@ -207,8 +207,8 @@ export default {
   lain: [
     {
       soal: "kode",
-      id: ["Kapan kode like berikutnya keluar?", "Developer mengeluarkan kode baru tiap target like tercapai, dan target berikutnya sesudah 19KLIKES adalah 20.000 like. Papan kode resminya menulis batas tiap kode: 18KLIKES berakhir di 20.000 like dan 19KLIKES di 21.000 like. Kami membaca jumlah like-nya tiap jam dan mengarsipkan kode yang sudah lewat batas."],
-      en: ["When does the next like code arrive?", "The developer releases a new code at every like goal, and the next goal after 19KLIKES is 20,000 likes. The official code board lists when each one ends: 18KLIKES at 20,000 likes and 19KLIKES at 21,000 likes. We read the like count every hour and archive codes that are past their limit."],
+      id: ["Kapan kode like berikutnya keluar?", "Developer mengeluarkan kode baru tiap target like tercapai, dan target berikutnya sesudah 20KLIKES adalah 21.000 like. Papan kode resminya menulis batas tiap kode: 19KLIKES berakhir di 21.000 like dan 20KLIKES di 22.000 like. Kami membaca jumlah like-nya tiap jam dan mengarsipkan kode yang sudah lewat batas."],
+      en: ["When does the next like code arrive?", "The developer releases a new code at every like goal, and the next goal after 20KLIKES is 21,000 likes. The official code board lists when each one ends: 19KLIKES at 21,000 likes and 20KLIKES at 22,000 likes. We read the like count every hour and archive codes that are past their limit."],
     },
     {
       id: ["Solstice hilang? Cek inventory class terbatas", "Developer menulis bahwa Solstice masuk ke Limited Classes, bukan ke daftar class biasa. Buka CLASSES di lobby, lalu tekan Limited Classes. Class terbatas tidak memakan slot biasa dan menjadi milikmu selamanya."],
