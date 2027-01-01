@@ -45,6 +45,151 @@
     }
    ]
   },
+  "mobile:gov": {
+   "nama": "Goddess of Victory: NIKKE",
+   "slug": "goddess-of-victory-nikke",
+   "pemain": 0,
+   "jenis": "baru",
+   "sejak": "2027-01-01T01:28:04.913Z",
+   "kode": [
+    {
+     "code": "RebornintoLight",
+     "reward": "1 Recruit Voucher",
+     "baru": true,
+     "s": "a50926cf11",
+     "putusan": "ok"
+    },
+    {
+     "code": "DOROTHY2027GIFT",
+     "reward": "Advanced Recruit Voucher ×2 · Growth Set (24H) ×1",
+     "endsAt": "2027-01-27T14:59:59.000Z",
+     "s": "9b2a5fa37d",
+     "putusan": "ok"
+    },
+    {
+     "code": "GODDESS2027GIFT",
+     "reward": "Advanced Recruit Voucher ×2 · Code Manual Selection Box ×20 · Darling for a Day ×3",
+     "endsAt": "2027-01-27T14:59:59.000Z",
+     "s": "12c941338a",
+     "putusan": "ok"
+    },
+    {
+     "code": "MATIS2027GIFT",
+     "reward": "Advanced Recruit Voucher ×2 · Skill Manual Box ×2",
+     "endsAt": "2027-01-27T14:59:59.000Z",
+     "s": "4544461bb0",
+     "putusan": "ok"
+    },
+    {
+     "code": "EDEN2027GIFT",
+     "reward": "Advanced Recruit Voucher ×2 · Ultra Boost Module ×50",
+     "endsAt": "2027-01-27T14:59:59.000Z",
+     "s": "43b76f5330",
+     "putusan": "ok"
+    },
+    {
+     "code": "COUNTERS2027GIFT",
+     "reward": "Advanced Recruit Voucher ×2 · Burst Manual Box ×2",
+     "endsAt": "2027-01-27T14:59:59.000Z",
+     "s": "6ba28848c0",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "code": "RebornintoLight",
+     "reward": "1 Recruit Voucher",
+     "date": "2027-01-01T01:16:22.067Z",
+     "firstSeenAt": "2027-01-01T01:22:29.155Z"
+    }
+   ]
+  },
+  "roblox:thrift-off": {
+   "nama": "Thrift Off!",
+   "slug": "thrift-off",
+   "pemain": 122801,
+   "jenis": "baru",
+   "sejak": "2027-01-01T02:06:54.608Z",
+   "kode": [
+    {
+     "code": "HAPPY2027",
+     "reward": "2,027 cash",
+     "endsAt": "2027-01-07T23:59:59Z",
+     "baru": true,
+     "resmi": true,
+     "s": "c3091f648d",
+     "putusan": "ok"
+    },
+    {
+     "code": "GOLDENHOUR",
+     "reward": "a full gold party look (top, skirt + heels)",
+     "endsAt": "2027-01-07T23:59:59Z",
+     "baru": true,
+     "resmi": true,
+     "s": "2075639a7f",
+     "putusan": "ok"
+    },
+    {
+     "code": "3WEEKS",
+     "reward": "strawberry cake bag + 1,000 cash",
+     "endsAt": "2027-01-07T23:59:59Z",
+     "baru": true,
+     "resmi": true,
+     "s": "bae43cb7c6",
+     "putusan": "ok"
+    },
+    {
+     "code": "MIDNIGHT",
+     "reward": "1 free restock",
+     "endsAt": "2027-01-01T23:59:59Z",
+     "baru": true,
+     "resmi": true,
+     "s": "6108ba882c",
+     "putusan": "ok"
+    },
+    {
+     "code": "MERRYTHRIFT",
+     "reward": "2000 cash and 4 exclusive pieces",
+     "resmi": true,
+     "s": "08b2eaf2b4",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "code": "HAPPY2027",
+     "reward": "2,027 cash",
+     "sejak": "2027-01-01T00:00:21.794Z",
+     "endsAt": "2027-01-07T23:59:59Z",
+     "resmi": true,
+     "date": "2027-01-01T00:00:21.794Z"
+    },
+    {
+     "code": "GOLDENHOUR",
+     "reward": "a full gold party look (top, skirt + heels)",
+     "sejak": "2027-01-01T00:00:21.794Z",
+     "endsAt": "2027-01-07T23:59:59Z",
+     "resmi": true,
+     "date": "2027-01-01T00:00:21.794Z"
+    },
+    {
+     "code": "3WEEKS",
+     "reward": "strawberry cake bag + 1,000 cash",
+     "sejak": "2027-01-01T00:00:21.794Z",
+     "endsAt": "2027-01-07T23:59:59Z",
+     "resmi": true,
+     "date": "2027-01-01T00:00:21.794Z"
+    },
+    {
+     "code": "MIDNIGHT",
+     "reward": "1 free restock",
+     "sejak": "2027-01-01T00:00:21.794Z",
+     "endsAt": "2027-01-01T23:59:59Z",
+     "resmi": true,
+     "date": "2027-01-01T00:00:21.794Z"
+    }
+   ]
+  },
   "roblox:anime-expeditions": {
    "nama": "Anime Expeditions",
    "slug": "anime-expeditions",
@@ -386,6 +531,47 @@
      "endsAt": "2027-01-07T21:59:59.000Z",
      "resmi": true,
      "date": "2026-12-31T20:02:50.636Z"
+    }
+   ]
+  },
+  "roblox:poem-panic": {
+   "nama": "Poem Panic!",
+   "slug": "poem-panic",
+   "pemain": 2683,
+   "jenis": "baru",
+   "sejak": "2027-01-01T02:06:54.608Z",
+   "kode": [
+    {
+     "code": "15KLikes!!!",
+     "reward": "$100 and 1 hour of 2x Mastery",
+     "baru": true,
+     "resmi": true,
+     "s": "7580075f9f",
+     "putusan": "ok"
+    },
+    {
+     "code": "DreamerDay",
+     "reward": "$150 and 2 hours of 2x Mastery",
+     "baru": true,
+     "resmi": true,
+     "s": "50fe1110d8",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "code": "DreamerDay",
+     "reward": "$150 and 2 hours of 2x Mastery",
+     "firstSeenAt": "2026-12-30T23:01:53.481Z",
+     "resmi": true,
+     "date": "2026-12-30T23:01:53.481Z"
+    },
+    {
+     "code": "15KLikes!!!",
+     "reward": "$100 and 1 hour of 2x Mastery",
+     "firstSeenAt": "2027-01-01T02:01:40.695Z",
+     "resmi": true,
+     "date": "2027-01-01T02:01:40.695Z"
     }
    ]
   },
@@ -1513,253 +1699,6 @@
      "firstSeenAt": "2026-12-31T10:13:02.946Z",
      "fetchedAt": "2026-12-31T10:13:02.946Z",
      "lemah": true
-    }
-   ]
-  },
-  "mobile:gov": {
-   "nama": "Goddess of Victory: NIKKE",
-   "slug": "goddess-of-victory-nikke",
-   "pemain": 0,
-   "jenis": "baru",
-   "sejak": "2027-01-01T01:28:04.913Z",
-   "kode": [
-    {
-     "code": "RebornintoLight",
-     "reward": "1 Recruit Voucher",
-     "baru": true,
-     "s": "a50926cf11",
-     "bukti": {
-      "sumber": [
-       "Discord resmi"
-      ],
-      "hadiahSumber": "1 Recruit Voucher",
-      "resmi": [
-       {
-        "asal": "NIKKE #game-news",
-        "waktu": "2027-01-01T01:16:22.067000+00:00",
-        "url": "https://discord.com/channels/946719263866101821/946719766758973460/1588361317780295863",
-        "teks": "…oject has officially begun!\n\nYou can encounter Dorothy: Goddess in 8 cities around the world, or use the AR event to summon her directly into the real world!\n\nWe've also prepared plenty of exciting rewards for all Commanders!\n1. CD-Key Reward:\nRedeem the code RebornintoLight in-game to receive 1 Recruit Voucher.\n2. AR Event Reward:\nParticipate in the AR event and share it on X.\n20 lucky Commanders will be selected to receive an exclusive Stained Glass Commemorative Standee Set!\n\nEvent Period: Until 21 Jan, 2027, 23:59 (UTC+9)"
-       }
-      ]
-     }
-    },
-    {
-     "code": "DOROTHY2027GIFT",
-     "reward": "Advanced Recruit Voucher ×2 · Growth Set (24H) ×1",
-     "endsAt": "2027-01-27T14:59:59.000Z",
-     "s": "9b2a5fa37d",
-     "putusan": "ok"
-    },
-    {
-     "code": "GODDESS2027GIFT",
-     "reward": "Advanced Recruit Voucher ×2 · Code Manual Selection Box ×20 · Darling for a Day ×3",
-     "endsAt": "2027-01-27T14:59:59.000Z",
-     "s": "12c941338a",
-     "putusan": "ok"
-    },
-    {
-     "code": "MATIS2027GIFT",
-     "reward": "Advanced Recruit Voucher ×2 · Skill Manual Box ×2",
-     "endsAt": "2027-01-27T14:59:59.000Z",
-     "s": "4544461bb0",
-     "putusan": "ok"
-    },
-    {
-     "code": "EDEN2027GIFT",
-     "reward": "Advanced Recruit Voucher ×2 · Ultra Boost Module ×50",
-     "endsAt": "2027-01-27T14:59:59.000Z",
-     "s": "43b76f5330",
-     "putusan": "ok"
-    },
-    {
-     "code": "COUNTERS2027GIFT",
-     "reward": "Advanced Recruit Voucher ×2 · Burst Manual Box ×2",
-     "endsAt": "2027-01-27T14:59:59.000Z",
-     "s": "6ba28848c0",
-     "putusan": "ok"
-    }
-   ],
-   "titip": [
-    {
-     "code": "RebornintoLight",
-     "reward": "1 Recruit Voucher",
-     "date": "2027-01-01T01:16:22.067Z",
-     "firstSeenAt": "2027-01-01T01:22:29.155Z"
-    }
-   ]
-  },
-  "roblox:thrift-off": {
-   "nama": "Thrift Off!",
-   "slug": "thrift-off",
-   "pemain": 122801,
-   "jenis": "baru",
-   "sejak": "2027-01-01T02:06:54.608Z",
-   "kode": [
-    {
-     "code": "HAPPY2027",
-     "reward": "2,027 cash",
-     "endsAt": "2027-01-07T23:59:59Z",
-     "baru": true,
-     "resmi": true,
-     "s": "c3091f648d",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "Thrift Off! (grup Roblox) (dimasukkan manual)",
-        "waktu": "2027-01-01T00:00:21.794Z",
-        "url": "https://www.roblox.com/communities/783933330/x#!/announcements/d1d5536f-3950-4fdf-afdf-bcf44c5655fc",
-        "teks": "Some codes to celebrate, live 00:00 UK time:\nHAPPY2027 - 2,027 cash\nGOLDENHOUR - a full gold party look (top, skirt + heels)\n3WEEKS - strawberry cake bag + 1,000 cash\nMIDNIGHT - 1 free restock, 1st January only! Choose it wisely!\nThe rest are up until the end of 7th January, so don't miss them!"
-       }
-      ]
-     }
-    },
-    {
-     "code": "GOLDENHOUR",
-     "reward": "a full gold party look (top, skirt + heels)",
-     "endsAt": "2027-01-07T23:59:59Z",
-     "baru": true,
-     "resmi": true,
-     "s": "2075639a7f",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "Thrift Off! (grup Roblox) (dimasukkan manual)",
-        "waktu": "2027-01-01T00:00:21.794Z",
-        "url": "https://www.roblox.com/communities/783933330/x#!/announcements/d1d5536f-3950-4fdf-afdf-bcf44c5655fc",
-        "teks": "Some codes to celebrate, live 00:00 UK time:\nHAPPY2027 - 2,027 cash\nGOLDENHOUR - a full gold party look (top, skirt + heels)\n3WEEKS - strawberry cake bag + 1,000 cash\nMIDNIGHT - 1 free restock, 1st January only! Choose it wisely!\nThe rest are up until the end of 7th January, so don't miss them!"
-       }
-      ]
-     }
-    },
-    {
-     "code": "3WEEKS",
-     "reward": "strawberry cake bag + 1,000 cash",
-     "endsAt": "2027-01-07T23:59:59Z",
-     "baru": true,
-     "resmi": true,
-     "s": "bae43cb7c6",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "Thrift Off! (grup Roblox) (dimasukkan manual)",
-        "waktu": "2027-01-01T00:00:21.794Z",
-        "url": "https://www.roblox.com/communities/783933330/x#!/announcements/d1d5536f-3950-4fdf-afdf-bcf44c5655fc",
-        "teks": "Some codes to celebrate, live 00:00 UK time:\nHAPPY2027 - 2,027 cash\nGOLDENHOUR - a full gold party look (top, skirt + heels)\n3WEEKS - strawberry cake bag + 1,000 cash\nMIDNIGHT - 1 free restock, 1st January only! Choose it wisely!\nThe rest are up until the end of 7th January, so don't miss them!"
-       }
-      ]
-     }
-    },
-    {
-     "code": "MIDNIGHT",
-     "reward": "1 free restock",
-     "endsAt": "2027-01-01T23:59:59Z",
-     "baru": true,
-     "resmi": true,
-     "s": "6108ba882c",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "Thrift Off! (grup Roblox) (dimasukkan manual)",
-        "waktu": "2027-01-01T00:00:21.794Z",
-        "url": "https://www.roblox.com/communities/783933330/x#!/announcements/d1d5536f-3950-4fdf-afdf-bcf44c5655fc",
-        "teks": "Some codes to celebrate, live 00:00 UK time:\nHAPPY2027 - 2,027 cash\nGOLDENHOUR - a full gold party look (top, skirt + heels)\n3WEEKS - strawberry cake bag + 1,000 cash\nMIDNIGHT - 1 free restock, 1st January only! Choose it wisely!\nThe rest are up until the end of 7th January, so don't miss them!"
-       }
-      ]
-     }
-    },
-    {
-     "code": "MERRYTHRIFT",
-     "reward": "2000 cash and 4 exclusive pieces",
-     "resmi": true,
-     "s": "08b2eaf2b4",
-     "putusan": "ok"
-    }
-   ],
-   "titip": [
-    {
-     "code": "HAPPY2027",
-     "reward": "2,027 cash",
-     "sejak": "2027-01-01T00:00:21.794Z",
-     "endsAt": "2027-01-07T23:59:59Z",
-     "resmi": true,
-     "date": "2027-01-01T00:00:21.794Z"
-    },
-    {
-     "code": "GOLDENHOUR",
-     "reward": "a full gold party look (top, skirt + heels)",
-     "sejak": "2027-01-01T00:00:21.794Z",
-     "endsAt": "2027-01-07T23:59:59Z",
-     "resmi": true,
-     "date": "2027-01-01T00:00:21.794Z"
-    },
-    {
-     "code": "3WEEKS",
-     "reward": "strawberry cake bag + 1,000 cash",
-     "sejak": "2027-01-01T00:00:21.794Z",
-     "endsAt": "2027-01-07T23:59:59Z",
-     "resmi": true,
-     "date": "2027-01-01T00:00:21.794Z"
-    },
-    {
-     "code": "MIDNIGHT",
-     "reward": "1 free restock",
-     "sejak": "2027-01-01T00:00:21.794Z",
-     "endsAt": "2027-01-01T23:59:59Z",
-     "resmi": true,
-     "date": "2027-01-01T00:00:21.794Z"
-    }
-   ]
-  },
-  "roblox:poem-panic": {
-   "nama": "Poem Panic!",
-   "slug": "poem-panic",
-   "pemain": 2683,
-   "jenis": "baru",
-   "sejak": "2027-01-01T02:06:54.608Z",
-   "kode": [
-    {
-     "code": "15KLikes!!!",
-     "reward": "$100 and 1 hour of 2x Mastery",
-     "baru": true,
-     "resmi": true,
-     "s": "7580075f9f",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "deskripsi game di Roblox",
-        "teks": "Use code \"DreamerDay\" for $150 and 2 hours of 2x Mastery.\nUse code \"15KLikes!!!\" for $100 and 1 hour of 2x Mastery.\n\nWelcome to the literature club!\n\nStudents- Survive and escape the school while trying to delete the killer\n\nKiller- Delete everyone else to obtain your goal of reaching the player\n\nDDLC\nHeavily inspired by Doki Doki Litera…"
-       }
-      ]
-     }
-    },
-    {
-     "code": "DreamerDay",
-     "reward": "$150 and 2 hours of 2x Mastery",
-     "baru": true,
-     "resmi": true,
-     "s": "50fe1110d8",
-     "putusan": "ok"
-    }
-   ],
-   "titip": [
-    {
-     "code": "DreamerDay",
-     "reward": "$150 and 2 hours of 2x Mastery",
-     "firstSeenAt": "2026-12-30T23:01:53.481Z",
-     "resmi": true,
-     "date": "2026-12-30T23:01:53.481Z"
-    },
-    {
-     "code": "15KLikes!!!",
-     "reward": "$100 and 1 hour of 2x Mastery",
-     "firstSeenAt": "2027-01-01T02:01:40.695Z",
-     "resmi": true,
-     "date": "2027-01-01T02:01:40.695Z"
     }
    ]
   }
