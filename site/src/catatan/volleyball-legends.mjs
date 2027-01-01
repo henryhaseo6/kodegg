@@ -4,7 +4,7 @@
 // statistik di situs resminya vbl.gg (dibaca 19 Des 2026, filter bawaan). Nama style, ability, dan mode
 // verbatim. Update 67 (25 Apr 2026) tak ada di salinan Discord, jadi isinya dari event Roblox-nya.
 // TSO = TIMESKIP OKAZU, TSK = TIMESKIP KYAMO, TSH = TIMESKIP HINTO. Harga Robux, nama staf, dan pemenang
-// tak ditulis. Tak ada yang kami uji di dalam game. Ditambah #announcements, #sub-announcements, dan #codes 23 sampai 26 Des 2026, serta event Roblox "AKARI AND JINKO!!!" dan "ENCHO AND HIDARI RETURN". Pengumuman IKASAMA (27 Des 2026) dan event Roblox "HAKKA AND YOGAN" menyusul, lalu Santa dan Elves yang lebih sering datang (#sub-announcements, 28 Des 2026) dan MIKAGE & MAMORI (#announcements, 28 Des 2026). RONIN & THE TWINS dari event Roblox "RONIN AND TWINS" (29 Des 2026). KIJO dari #announcements dan event Roblox "KIJO RETURNS!" (30 Des 2026).
+// tak ditulis. Tak ada yang kami uji di dalam game. Ditambah #announcements, #sub-announcements, dan #codes 23 sampai 26 Des 2026, serta event Roblox "AKARI AND JINKO!!!" dan "ENCHO AND HIDARI RETURN". Pengumuman IKASAMA (27 Des 2026) dan event Roblox "HAKKA AND YOGAN" menyusul, lalu Santa dan Elves yang lebih sering datang (#sub-announcements, 28 Des 2026) dan MIKAGE & MAMORI (#announcements, 28 Des 2026). RONIN & THE TWINS dari event Roblox "RONIN AND TWINS" (29 Des 2026). KIJO dari #announcements dan event Roblox "KIJO RETURNS!" (30 Des 2026). KORUTO dari #announcements dan event Roblox "KORUTO IS BACK!" (1 Jan 2027), COAL MAN dan stok AKARI dari #sub-announcements (31 Des 2026).
 import { topik } from "./voli-topik.mjs";
 
 export default {
@@ -22,9 +22,9 @@ export default {
   },
   gambarMilik: "Volleyball Game Group",
   gambarAsal: { id: "dari Discord resminya", en: "comes from its official Discord" },
-  diperbarui: "2027-01-01T17:28:00Z",
+  diperbarui: "2027-01-01T17:31:00Z",
   revisi: [
-    { waktu: "2027-01-01T17:28:00Z", di: ["panduan"], id: "Ditambah: KORUTO kembali selama 24 jam, sampai 2 Januari, 23.30 WIB.", en: "Added: KORUTO is back for 24 hours, until 2 January, 16:30 UTC." },
+    { waktu: "2027-01-01T17:31:00Z", di: ["panduan"], id: "Ditambah: KORUTO kembali selama 24 jam, sampai 2 Januari, 23.30 WIB, dan COAL MAN dari acara Tahun Baru. Dibetulkan: update mingguan berikutnya 2 Januari, bukan 1 Januari.", en: "Added: KORUTO is back for 24 hours, until 2 January, 16:30 UTC, and COAL MAN from the New Year event. Corrected: the next weekly update is on 2 January, not 1 January." },
     { waktu: "2026-12-30T17:22:00Z", di: ["panduan"], id: "Ditambah: KIJO kembali selama 24 jam, sampai 31 Desember, 23.30 WIB, dengan hadiah harian yang baru.", en: "Added: KIJO is back for 24 hours, until 31 December, 16:30 UTC, with a new daily gift." },
     { waktu: "2026-12-29T17:15:00Z", di: ["panduan"], id: "Ditambah: RONIN dan THE TWINS (AKUTO dan OKURO) kembali selama 24 jam, sampai 30 Desember, 23.30 WIB, dengan hadiah harian yang baru.", en: "Added: RONIN and THE TWINS (AKUTO and OKURO) are back for 24 hours, until 30 December, 16:30 UTC, with a new daily gift." },
     { waktu: "2026-12-29T17:15:00Z", di: ["ikasama"], id: "Dibetulkan: kembalinya RONIN sudah diumumkan. RONIN tersedia sampai 30 Desember, 23.30 WIB.", en: "Corrected: RONIN's return has been announced. RONIN is available until 30 December, 16:30 UTC." },
@@ -45,9 +45,9 @@ export default {
       en: ["KORUTO until 2 January, 16:30 UTC", "This SECRET cowboy spiker is back for only 24 hours. Load 3 rounds, then use your Special in the air to DRAW."],
     },
     {
-      sampai: "2027-01-02T23:59:00Z",
-      id: ["Update 103 pada 2 Januari", "Disebut developer saat mengumumkan KORUTO. Jam dan isinya belum diumumkan."],
-      en: ["Update 103 on 2 January", "The developer mentioned it when announcing KORUTO. The time and contents have not been announced."],
+      sampai: "2027-01-02T16:30:00Z",
+      id: ["Update 103 pada 2 Januari, 23.30 WIB", "Jamnya dari event resminya di Roblox, \"NEXT WEEKLY UPDATE\". Isinya belum diumumkan."],
+      en: ["Update 103 on 2 January, 16:30 UTC", "The time comes from the official Roblox event, \"NEXT WEEKLY UPDATE\". The contents have not been announced."],
     },
     {
       sampai: "2027-01-05T16:30:00Z",
@@ -87,6 +87,7 @@ export default {
         { nama: "MIKAGE & MAMORI", id: "28 sampai 29 Desember, 23.30 WIB. Cuma 24 jam.", en: "28 to 29 December, 16:30 UTC. For 24 hours only." },
         { nama: "RONIN & THE TWINS", id: "29 sampai 30 Desember, 23.30 WIB. Cuma 24 jam.", en: "29 to 30 December, 16:30 UTC. For 24 hours only." },
         { nama: "KIJO", id: "30 sampai 31 Desember, 23.30 WIB. Cuma 24 jam.", en: "30 to 31 December, 16:30 UTC. For 24 hours only." },
+        { nama: "COAL MAN", id: "Dari acara Tahun Baru, tersedia sampai stoknya habis. Stoknya sempat diisi lagi 4k. Peluangnya 1% di normal spin dan 3% di lucky spin, dan pity tidak berpengaruh. Developer belum menulis apakah stoknya masih ada.", en: "From the New Year event, available until stock runs out. It was restocked once with 4k. The chance is 1% on normal spins and 3% on lucky spins, and pity does nothing for him. The developer has not said whether any stock is left." },
         { nama: "KORUTO", id: "1 sampai 2 Januari, 23.30 WIB. Cuma 24 jam.", en: "1 to 2 January, 16:30 UTC. For 24 hours only." },
         { nama: "IKASAMA", kelas: "ikasama", id: "Style EVO baru, 27 Desember sampai 1 Januari, 23.30 WIB.", en: "A brand new EVO style, 27 December to 1 January, 16:30 UTC." },
         { nama: { id: "Hadiah Santa", en: "Santa's gifts" }, id: "Sampai 1 Januari, 12.00 WIB. Ada peluang kecil Santa atau Elves datang di akhir pertandingan Ranked atau Ice Fishing, dan semua pemain di pertandingan itu mendapat hadiah. Santa memberi 100 Lucky Style Spins plus kenang-kenangan, dan Elves sampai 5 Lucky Style Spins. Kadonya dibuka di halaman Misc di inventory.", en: "Until 1 January, 05:00 UTC. There is a small chance that Santa or the Elves turn up at the end of a Ranked or Ice Fishing match, with gifts for every player in it. Santa gives 100 Lucky Style Spins plus a keepsake, and the Elves up to 5 Lucky Style Spins. Open the gifts from the Misc page in your inventory." },
@@ -130,7 +131,7 @@ export default {
         { nama: "YOGAN", id: "27 sampai 28 Desember 2026, selama 24 jam. Sebelumnya 21 November sampai 5 Desember 2026.", en: "27 to 28 December 2026, for 24 hours. Before that, 21 November to 5 December 2026." },
         { nama: "ENCHO", id: "26 sampai 27 Desember 2026, selama 24 jam. Sebelumnya 27 Juni sampai 4 Juli 2026.", en: "26 to 27 December 2026, for 24 hours. Before that, 27 June to 4 July 2026." },
         { nama: "HIDARI", id: "26 sampai 27 Desember 2026, selama 24 jam. Sebelumnya 25 Juli sampai 8 Agustus 2026.", en: "26 to 27 December 2026, for 24 hours. Before that, 25 July to 8 August 2026." },
-        { nama: "AKARI", id: "25 sampai 26 Desember 2026, selama 24 jam. Sebelumnya 2 sampai 9 Mei 2026.", en: "25 to 26 December 2026, for 24 hours. Before that, 2 to 9 May 2026." },
+        { nama: "AKARI", id: "25 sampai 26 Desember 2026, selama 24 jam, lalu stoknya diisi lagi 5k di acara Tahun Baru. Sebelumnya 2 sampai 9 Mei 2026.", en: "25 to 26 December 2026, for 24 hours, then restocked to 5k in the New Year event. Before that, 2 to 9 May 2026." },
         { nama: "JINKO", id: "25 sampai 26 Desember 2026, selama 24 jam. Sebelumnya 3 sampai 17 Oktober 2026.", en: "25 to 26 December 2026, for 24 hours. Before that, 3 to 17 October 2026." },
         { nama: "KAZANA", id: "23 sampai 25 Desember 2026, selama 48 jam. Sebelumnya 16 Mei 2026.", en: "23 to 25 December 2026, for 48 hours. Before that, 16 May 2026." },
         { nama: "TIMESKIP KYAMO", id: "19 sampai 23 Desember 2026. Sebelumnya 26 September sampai 10 Oktober 2026.", en: "19 to 23 December 2026. Before that, 26 September to 10 October 2026." },
@@ -309,7 +310,7 @@ export default {
         { nama: { id: "Peluang hadiah Santa", en: "Santa gift odds" }, id: "Tanpa boost: Small Elf Sack sekitar 1 dari 50 match, Large Elf Sack 1 dari 380, dan Santa's Gift 1 dari 30.000. Peluangnya sama di semua mode Ranked, menang atau kalah.", en: "Without a boost: about 1 in 50 matches for the Small Elf Sack, 1 in 380 for the Large Elf Sack and 1 in 30,000 for Santa's Gift. The odds are the same in every Ranked mode, win or lose." },
         { nama: { id: "Poin, bukan lucky spin", en: "Points instead of lucky spins" }, id: "Di Brasil dan beberapa negara lain, Lucky Style Spins diganti Style Unlock Points sejak April 2026. Kamu mengumpulkan poin untuk membuka style pilihanmu yang sedang tersedia dan lebih langka dari GODLY. Spin dan pity lama diubah otomatis.", en: "In Brazil and some other countries, Lucky Style Spins became Style Unlock Points in April 2026. You collect points to unlock a style of your choice that is currently available and rarer than GODLY. Old spins and pity were converted automatically." },
         { nama: { id: "Style hilang karena bug", en: "Style lost to a bug" }, id: "Buat tiket di server bantuan resminya, dan sertakan bukti video. Menurut beberapa penjawab, screenshot saja biasanya tidak cukup. Tautannya ada di channel #information Discord resminya.", en: "Open a ticket on the official support server and add video proof. According to several helpers, a screenshot alone is usually not enough. The link is in the #information channel of the official Discord." },
-        { nama: { id: "Kode cepat habis", en: "Codes that expire fast" }, id: "Saat acara malam, developer sering membagikan kode yang cuma berlaku 10 menit sampai 1 jam, lalu menghapusnya. Kode update biasanya bertahan sekitar seminggu.", en: "During evening events, the developer often shares codes that last 10 minutes to 1 hour and then deletes them. Update codes usually last about a week." },
+        { nama: { id: "Kode cepat habis", en: "Codes that expire fast" }, id: "Saat acara malam, developer sering membagikan kode yang cuma berlaku 10 menit sampai sekitar 2 jam, lalu menghapusnya. Kode update biasanya bertahan sekitar seminggu.", en: "During evening events, the developer often shares codes that last 10 minutes to about 2 hours and then deletes them. Update codes usually last about a week." },
       ],
     },
     {
@@ -822,8 +823,8 @@ export default {
     },
     {
       soal: "update",
-      id: ["Update biasanya keluar Sabtu malam", "Jamnya 23.30 WIB, atau 22.30 WIB saat Amerika memakai jam musim panas. Update 102 keluar 26 Desember. Update mingguan berikutnya dijadwalkan Jumat, 1 Januari, 23.30 WIB."],
-      en: ["Updates usually arrive on Saturday", "They come out at 16:30 UTC, or 15:30 UTC during US daylight saving time. Update 102 came out on 26 December. The next weekly update is scheduled for Friday, 1 January, 16:30 UTC."],
+      id: ["Update biasanya keluar Sabtu malam", "Jamnya 23.30 WIB, atau 22.30 WIB saat Amerika memakai jam musim panas. Update 102 keluar 26 Desember. Update mingguan berikutnya dijadwalkan Sabtu, 2 Januari, 23.30 WIB."],
+      en: ["Updates usually arrive on Saturday", "They come out at 16:30 UTC, or 15:30 UTC during US daylight saving time. Update 102 came out on 26 December. The next weekly update is scheduled for Saturday, 2 January, 16:30 UTC."],
     },
     {
       id: ["Pilih targetmu sebelum memutar", "Di menu spin kamu bisa memilih style SECRET yang diincar. Mengganti pilihan tidak menghapus pity yang sudah terkumpul. SECRET yang kamu dapat sebelum pity juga ikut dihitung sebagai Coinflip."],

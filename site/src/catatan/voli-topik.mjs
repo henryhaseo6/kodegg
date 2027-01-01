@@ -20,8 +20,8 @@ const ikasama = {
       en: "IKASAMA was available from 27 December 2026 to 1 January 2027, 16:30 UTC. That was his first release, and no return date has been announced. He was not part of the daily Christmas change.",
       foto: [g("poster-ikasama", "Poster resmi IKASAMA", "The official IKASAMA poster")] },
     { nama: n("Peluang dan pity-nya", "Odds and pity"),
-      id: "Selama 27 Desember sampai 1 Januari, IKASAMA satu-satunya EVO yang tersedia, jadi setiap EVO yang didapat pasti dia. Untuk EVO, putar Lucky Style Spins, bukan spin biasa.",
-      en: "From 27 December to 1 January, IKASAMA was the only EVO available, so any EVO rolled was him. For an EVO, use Lucky Style Spins, not regular spins.",
+      id: "Selama 27 Desember sampai 1 Januari, IKASAMA satu-satunya EVO di jadwal resminya. Untuk EVO, putar Lucky Style Spins, bukan spin biasa.",
+      en: "From 27 December to 1 January, IKASAMA was the only EVO on the official schedule. For an EVO, use Lucky Style Spins, not regular spins.",
       butir: {
         id: ["Selama 2X Lucky: peluang 0,5% per lucky spin, dan pasti dapat di spin ke-200.", "Sesudah 2X Lucky selesai: 0,25%, dan pity-nya kembali ke 400.", "Dengan 50 lucky spin selama 2X Lucky, peluangnya sekitar 22%. Dengan 100, sekitar 39%.", "Di bawah level 15, peluangnya tertulis 0%. Simpan spin-mu sampai level itu."],
         en: ["During 2X Lucky: a 0.5% chance per lucky spin, and a guarantee at spin 200.", "After 2X Lucky: 0.25%, and the pity goes back to 400.", "With 50 lucky spins during 2X Lucky you have about a 22% chance. With 100, about 39%.", "Below level 15, the game shows a 0% chance. Save your spins until then."],
@@ -142,8 +142,8 @@ const ikasama = {
       id: "Simpan spin-nya untuk style berikutnya. Kode baru bisa dipakai mulai level 15.",
       en: "Save the spins for the next style. Codes only work from level 15.",
       butir: {
-        id: ["Kode DAILY_RETURNS dan ENCHO_IS_BACK, masing-masing 5 Lucky Style Spins.", "Level Rewards: 1 Lucky Style Spin di level 5, 10, 20, 25, 35, dan 40.", "Kode kilat di Discord resminya saat acara malam. Biasanya cuma berlaku 10 menit sampai 1 jam."],
-        en: ["The codes DAILY_RETURNS and ENCHO_IS_BACK, 5 Lucky Style Spins each.", "Level Rewards: 1 Lucky Style Spin at levels 5, 10, 20, 25, 35 and 40.", "Flash codes on the official Discord during its events. They usually last only 10 minutes to 1 hour."],
+        id: ["Kode DAILY_RETURNS dan ENCHO_IS_BACK, masing-masing 5 Lucky Style Spins, sampai 2 Januari.", "Level Rewards: 1 Lucky Style Spin di level 5, 10, 20, 25, 35, dan 40.", "Kode kilat di Discord resminya saat acara malam. Biasanya cuma berlaku 10 menit sampai sekitar 2 jam."],
+        en: ["The codes DAILY_RETURNS and ENCHO_IS_BACK, 5 Lucky Style Spins each, until 2 January.", "Level Rewards: 1 Lucky Style Spin at levels 5, 10, 20, 25, 35 and 40.", "Flash codes on the official Discord during its events. They usually last only 10 minutes to about 2 hours."],
       } },
   ],
 };
