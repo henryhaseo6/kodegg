@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T17:26:45.203Z",
+ "updatedAt": "2027-01-01T18:05:41.869Z",
  "v": 1,
  "grup": {
   "295182": {
@@ -91,6 +91,9 @@
    "baca": "2027-01-01T17:22:49.879Z",
    "akhir": "2026-12-23T17:48:07.454Z"
   },
+  "3194064": {
+   "baca": "2027-01-01T18:01:47.276Z"
+  },
   "3229308": {
    "baca": "2026-12-31T09:01:27.726Z"
   },
@@ -149,6 +152,10 @@
    ],
    "daftarPada": "2026-12-28T13:01:24.549Z",
    "akhir": "2026-12-28T04:57:00.458Z"
+  },
+  "3765739": {
+   "baca": "2027-01-01T18:01:47.276Z",
+   "akhir": "2026-02-27T20:58:06.293Z"
   },
   "3955051": {
    "baca": "2027-01-01T12:22:42.053Z",
@@ -256,7 +263,7 @@
    "akhir": "2026-12-23T21:59:54.237Z"
   },
   "4500740": {
-   "baca": "2027-01-01T11:12:20.130Z",
+   "baca": "2027-01-01T18:01:47.276Z",
    "akhir": "2026-12-29T08:40:41.217Z",
    "lain": [
     "Extreme Helmet Game"
@@ -288,6 +295,9 @@
   "4698921": {
    "baca": "2026-12-31T09:01:27.726Z",
    "akhir": "2026-09-13T04:17:36.461Z"
+  },
+  "4800422": {
+   "baca": "2027-01-01T18:01:47.276Z"
   },
   "4812298": {
    "baca": "2027-01-01T12:22:42.053Z",
@@ -485,6 +495,9 @@
    "daftarPada": "2026-12-28T14:32:47.834Z",
    "akhir": "2026-12-24T23:47:33.557Z"
   },
+  "6490343": {
+   "baca": "2027-01-01T18:01:47.276Z"
+  },
   "6617290": {
    "baca": "2026-12-31T11:26:05.550Z"
   },
@@ -512,6 +525,10 @@
   },
   "8509669": {
    "baca": "2027-01-01T15:01:23.988Z"
+  },
+  "8605341": {
+   "baca": "2027-01-01T18:01:47.276Z",
+   "akhir": "2026-12-19T03:52:47.444Z"
   },
   "8918098": {
    "baca": "2027-01-01T12:22:42.053Z",
@@ -677,6 +694,13 @@
    "baca": "2027-01-01T11:01:27.805Z",
    "akhir": "2026-12-18T22:00:49.978Z"
   },
+  "12952693": {
+   "baca": "2027-01-01T18:01:47.276Z"
+  },
+  "13105595": {
+   "baca": "2027-01-01T18:01:47.276Z",
+   "akhir": "2026-12-25T15:15:05.155Z"
+  },
   "13632331": {
    "baca": "2027-01-01T09:01:22.050Z",
    "lain": [],
@@ -835,6 +859,15 @@
    "daftarPada": "2026-12-28T09:01:36.791Z",
    "akhir": "2026-12-24T18:28:03.362Z"
   },
+  "17034039": {
+   "baca": "2027-01-01T18:01:47.276Z",
+   "lain": [],
+   "nama": [
+    "Downhill Traffic Biking"
+   ],
+   "daftarPada": "2027-01-01T18:01:47.276Z",
+   "akhir": "2026-12-31T18:38:31.628Z"
+  },
   "17087539": {
    "baca": "2027-01-01T11:01:27.805Z",
    "akhir": "2026-10-04T05:46:34.242Z",
@@ -912,6 +945,9 @@
   "32418371": {
    "baca": "2027-01-01T16:01:24.775Z"
   },
+  "32497330": {
+   "baca": "2027-01-01T18:01:47.276Z"
+  },
   "32740991": {
    "baca": "2027-01-01T08:01:22.102Z"
   },
@@ -935,6 +971,17 @@
    "baca": "2026-12-31T16:33:03.922Z",
    "akhir": "2026-12-01T18:07:19.597Z"
   },
+  "33026353": {
+   "baca": "2027-01-01T18:01:47.276Z",
+   "lain": [
+    "Test Your Mic"
+   ],
+   "nama": [
+    "Test Your Mic"
+   ],
+   "daftarPada": "2027-01-01T18:01:47.276Z",
+   "akhir": "2026-12-31T21:11:12.874Z"
+  },
   "33054943": {
    "baca": "2026-12-31T15:01:23.284Z"
   },
@@ -950,11 +997,19 @@
    "baca": "2027-01-01T14:01:38.262Z",
    "akhir": "2026-12-20T20:23:12.447Z"
   },
+  "33259677": {
+   "baca": "2027-01-01T18:01:47.276Z",
+   "akhir": "2026-12-23T15:05:48.398Z"
+  },
   "33304671": {
    "baca": "2026-12-31T15:01:23.284Z"
   },
   "33397850": {
    "baca": "2027-01-01T17:01:25.303Z"
+  },
+  "33449091": {
+   "baca": "2027-01-01T18:01:47.276Z",
+   "akhir": "2025-12-11T18:02:02.772Z"
   },
   "33493300": {
    "baca": "2027-01-01T11:01:27.805Z",
@@ -965,6 +1020,13 @@
   },
   "33645148": {
    "baca": "2026-12-31T14:01:38.193Z"
+  },
+  "33699224": {
+   "baca": "2027-01-01T18:01:47.276Z",
+   "lain": [],
+   "nama": [],
+   "daftarPada": "2027-01-01T18:01:47.276Z",
+   "akhir": "2026-12-27T18:09:17.919Z"
   },
   "33720745": {
    "baca": "2027-01-01T15:01:23.988Z"
@@ -1047,7 +1109,7 @@
    "akhir": "2026-02-08T14:39:12.552Z"
   },
   "34481840": {
-   "baca": "2027-01-01T17:01:25.303Z",
+   "baca": "2027-01-01T18:01:47.276Z",
    "lain": [
     "Dinosaur Life",
     "[🦧] Jungle Life"
@@ -1258,6 +1320,9 @@
    "baca": "2027-01-01T14:01:38.262Z",
    "akhir": "2026-10-27T21:58:54.195Z"
   },
+  "35819292": {
+   "baca": "2027-01-01T18:01:47.276Z"
+  },
   "35826879": {
    "baca": "2026-12-31T09:01:27.726Z"
   },
@@ -1267,6 +1332,9 @@
   "35878697": {
    "baca": "2027-01-01T17:22:49.879Z",
    "akhir": "2026-12-05T00:01:16.065Z"
+  },
+  "35881183": {
+   "baca": "2027-01-01T18:01:47.276Z"
   },
   "35888785": {
    "baca": "2026-12-31T13:42:31.544Z"
@@ -1300,6 +1368,15 @@
   "36088992": {
    "baca": "2026-12-31T14:32:30.145Z",
    "akhir": "2026-11-15T21:41:21.126Z"
+  },
+  "41864646": {
+   "baca": "2027-01-01T18:01:47.276Z",
+   "lain": [],
+   "nama": [
+    "Guess The Verity"
+   ],
+   "daftarPada": "2027-01-01T18:01:47.276Z",
+   "akhir": "2026-12-26T19:00:20.078Z"
   },
   "43252617": {
    "baca": "2027-01-01T17:22:49.879Z",
@@ -1339,7 +1416,7 @@
    "akhir": "2026-12-19T15:10:57.500Z"
   },
   "55095392": {
-   "baca": "2027-01-01T17:22:49.879Z",
+   "baca": "2027-01-01T18:01:47.276Z",
    "akhir": "2026-12-14T19:01:19.181Z"
   },
   "68667455": {
@@ -1353,7 +1430,7 @@
    "baca": "2027-01-01T16:01:24.775Z"
   },
   "73856425": {
-   "baca": "2027-01-01T17:22:49.879Z",
+   "baca": "2027-01-01T18:01:47.276Z",
    "lain": [],
    "nama": [
     "[UPD🏍️] Simple Wheelie"
@@ -1375,6 +1452,16 @@
   "79000346": {
    "baca": "2026-12-31T16:12:59.011Z",
    "akhir": "2026-07-30T18:10:56.901Z"
+  },
+  "79003607": {
+   "baca": "2027-01-01T18:01:47.276Z",
+   "lain": [],
+   "nama": [
+    "Killer's Playground [BETA]",
+    "RATE MY BUILD!  [TEST]"
+   ],
+   "daftarPada": "2027-01-01T18:01:47.276Z",
+   "akhir": "2026-12-31T21:45:24.291Z"
   },
   "80796429": {
    "baca": "2026-12-31T14:01:38.193Z",
@@ -1408,6 +1495,10 @@
   "91978004": {
    "baca": "2026-12-31T09:22:38.421Z",
    "akhir": "2026-10-27T14:29:44.486Z"
+  },
+  "92032235": {
+   "baca": "2027-01-01T18:01:47.276Z",
+   "akhir": "2026-12-23T19:00:58.153Z"
   },
   "93320823": {
    "baca": "2026-12-31T09:22:38.421Z",
@@ -1552,6 +1643,9 @@
    "daftarPada": "2027-01-01T17:01:25.303Z",
    "akhir": "2027-01-01T14:44:23.966Z"
   },
+  "206710124": {
+   "baca": "2027-01-01T18:01:47.276Z"
+  },
   "210457967": {
    "baca": "2027-01-01T16:01:24.775Z",
    "akhir": "2026-12-28T16:18:05.177Z",
@@ -1574,6 +1668,9 @@
   "227736174": {
    "baca": "2027-01-01T11:12:20.130Z",
    "akhir": "2026-12-02T17:47:43.672Z"
+  },
+  "229375011": {
+   "baca": "2027-01-01T18:01:47.276Z"
   },
   "229583675": {
    "baca": "2026-12-31T13:42:31.544Z",
@@ -1703,7 +1800,7 @@
    "baca": "2026-12-31T09:22:38.421Z"
   },
   "332868682": {
-   "baca": "2027-01-01T07:52:15.424Z",
+   "baca": "2027-01-01T18:01:47.276Z",
    "akhir": "2026-12-29T19:02:01.753Z",
    "lain": [],
    "nama": [],
@@ -1783,6 +1880,13 @@
    "baca": "2026-12-31T11:26:05.550Z",
    "akhir": "2026-11-22T15:29:25.685Z"
   },
+  "407506657": {
+   "baca": "2027-01-01T18:01:47.276Z",
+   "lain": [],
+   "nama": [],
+   "daftarPada": "2027-01-01T18:01:47.276Z",
+   "akhir": "2026-12-31T14:17:45.555Z"
+  },
   "415288814": {
    "baca": "2027-01-01T08:52:18.893Z",
    "lain": [],
@@ -1828,6 +1932,9 @@
    "nama": [],
    "daftarPada": "2026-12-28T10:01:30.531Z",
    "akhir": "2026-12-24T14:41:07.054Z"
+  },
+  "454248238": {
+   "baca": "2027-01-01T18:01:47.276Z"
   },
   "461748520": {
    "baca": "2027-01-01T08:01:22.102Z",
@@ -1977,6 +2084,9 @@
    "daftarPada": "2026-12-30T18:22:12.064Z",
    "akhir": "2026-12-28T13:46:03.982Z"
   },
+  "561990553": {
+   "baca": "2027-01-01T18:01:47.276Z"
+  },
   "565789989": {
    "baca": "2027-01-01T11:12:20.130Z",
    "lain": [
@@ -2061,6 +2171,10 @@
    "daftarPada": "2026-12-28T09:01:36.791Z",
    "akhir": "2026-12-23T18:45:59.264Z"
   },
+  "594010146": {
+   "baca": "2027-01-01T18:01:47.276Z",
+   "akhir": "2026-10-16T10:58:21.886Z"
+  },
   "597522028": {
    "baca": "2027-01-01T17:22:49.879Z",
    "lain": [],
@@ -2097,6 +2211,9 @@
    "daftarPada": "2026-12-28T14:01:21.564Z",
    "akhir": "2026-12-27T19:14:32.216Z"
   },
+  "639876171": {
+   "baca": "2027-01-01T18:01:47.276Z"
+  },
   "641107200": {
    "baca": "2027-01-01T10:01:22.481Z",
    "akhir": "2026-12-28T19:54:55.317Z",
@@ -2131,7 +2248,7 @@
    "baca": "2027-01-01T03:01:44.111Z"
   },
   "665836232": {
-   "baca": "2027-01-01T17:22:49.879Z",
+   "baca": "2027-01-01T18:01:47.276Z",
    "lain": [],
    "nama": [
     "Latitude - Testing",
@@ -2294,12 +2411,15 @@
    "baca": "2026-12-31T14:01:38.193Z"
   },
   "860795869": {
-   "baca": "2027-01-01T17:01:25.303Z",
+   "baca": "2027-01-01T18:01:47.276Z",
    "akhir": "2026-12-06T02:00:15.762Z"
   },
   "861815326": {
    "baca": "2027-01-01T08:01:22.102Z",
    "akhir": "2026-12-21T00:48:44.048Z"
+  },
+  "868511538": {
+   "baca": "2027-01-01T18:01:47.276Z"
   },
   "874427664": {
    "baca": "2026-12-31T11:42:02.169Z",
@@ -2419,7 +2539,7 @@
    "akhir": "2026-12-26T11:59:34.465Z"
   },
   "985464105": {
-   "baca": "2027-01-01T17:22:49.879Z",
+   "baca": "2027-01-01T18:01:47.276Z",
    "lain": [],
    "nama": [],
    "daftarPada": "2026-12-30T00:01:28.765Z",
@@ -2489,6 +2609,10 @@
    "daftarPada": "2026-12-28T14:32:47.834Z",
    "akhir": "2026-12-24T22:10:03.045Z"
   },
+  "1034205759": {
+   "baca": "2027-01-01T18:01:47.276Z",
+   "akhir": "2026-12-03T15:11:46.284Z"
+  },
   "1046524169": {
    "baca": "2026-12-31T10:12:44.481Z",
    "akhir": "2026-11-18T13:51:36.726Z"
@@ -2520,6 +2644,10 @@
   "1074557114": {
    "baca": "2027-01-01T14:01:38.262Z",
    "akhir": "2026-10-03T19:29:50.079Z"
+  },
+  "1078766618": {
+   "baca": "2027-01-01T18:01:47.276Z",
+   "akhir": "2026-12-12T17:25:49.665Z"
   },
   "1084602234": {
    "baca": "2027-01-01T17:01:25.303Z",
@@ -3614,6 +3742,27 @@
   },
   {
    "p": {
+    "id": "1588265113629085556",
+    "waktu": "2026-12-31T18:38:31.628Z",
+    "game": "motorcycle-mayhem",
+    "platform": "roblox",
+    "server": "❄️ [WINTER] Motorcycle Mayhem (grup Roblox)",
+    "situs": true,
+    "grup": true,
+    "url": "https://www.roblox.com/communities/17034039/x#!/announcements/405cefdf-f989-4746-8159-aede19e442b1",
+    "cuplikan": "🏍️ CLUBS & PRESTIGE UPDATE IS HERE! RIDE WITH YOUR CREW! 🏍️ 🎆 v3.3 CLUBS UPDATE is LIVE! 🎆 🆕 NEW ▪ Motorcycle Clubs: start your own or join one, up to 30 riders! ▪ Club tags in chat, custom club logos & club leaderboards ▪ PRESTIGE: hit level 100 and climb from Veteran to Immortal! ▪ New Lifeti",
+    "kode": [
+     {
+      "code": "YOURCODE",
+      "reward": "in-game perks",
+      "endsAt": null
+     }
+    ]
+   },
+   "teks": "🏍️ CLUBS & PRESTIGE UPDATE IS HERE! RIDE WITH YOUR CREW! 🏍️\n🎆 v3.3 CLUBS UPDATE is LIVE! 🎆\n🆕 NEW\n▪ Motorcycle Clubs: start your own or join one, up to 30 riders!\n▪ Club tags in chat, custom club logos & club leaderboards\n▪ PRESTIGE: hit level 100 and climb from Veteran to Immortal!\n▪ New Lifetime XP leaderboard\n▪ Kickstands & license plates on every bike\n▪ Busier, faster traffic + harder-hitting close calls\n▪ Way fewer pop-ups & a cleaner screen on mobile\n▪ Christmas Calendar still running, grab the Drag 1800!\n🎁 USE CODE: \"YOURCODE\" for in-game perks! 🎁"
+  },
+  {
+   "p": {
     "id": "1587926047826764471",
     "waktu": "2026-12-30T20:11:12.041Z",
     "game": "musket-defender",
@@ -4073,7 +4222,7 @@
     "waktu": "2027-01-01T16:01:19.455Z",
     "game": "savannah-life",
     "platform": "roblox",
-    "server": "[🐾] Savannah Life (grup Roblox)",
+    "server": "[🐾 MEERKAT] Savannah Life (grup Roblox)",
     "situs": true,
     "grup": true,
     "url": "https://www.roblox.com/communities/34481840/x#!/announcements/afad9dc8-4c5d-4de6-abb3-cf69facd343e",
@@ -4165,6 +4314,22 @@
   },
   {
    "p": {
+    "id": "1588199489242524307",
+    "waktu": "2026-12-31T14:17:45.555Z",
+    "game": "stay-alive",
+    "platform": "roblox",
+    "server": "🎄 STAY ALIVE [XMAS] (grup Roblox)",
+    "situs": true,
+    "grup": true,
+    "url": "https://www.roblox.com/communities/407506657/x#!/announcements/b00aed70-b2c2-4b5a-b2be-5dc16858fff1",
+    "cuplikan": "MONSTER VOTING It's time to choose the NEXT MONSTER coming to the game CANDIDATES: Monster RAT — FNAC 3 Ennard -- FNAF Nosey the Rabbit — TikTok Spring Bonnie -- Into The Pit Each monster will have its own unique behavior and mechanics, not just a different appearance. Vote for your favorite! Your c",
+    "kode": [],
+    "cumaKode": true
+   },
+   "teks": "MONSTER VOTING\nIt's time to choose the NEXT MONSTER coming to the game\n\nCANDIDATES:\nMonster RAT — FNAC 3\nEnnard -- FNAF\nNosey the Rabbit — TikTok\nSpring Bonnie -- Into The Pit\n\nEach monster will have its own unique behavior and mechanics, not just a different appearance.\nVote for your favorite! Your choice matters."
+  },
+  {
+   "p": {
     "id": "1587142606935046137",
     "waktu": "2026-12-28T16:18:05.177Z",
     "game": "steal-a-wild-horse",
@@ -4177,6 +4342,22 @@
     "kode": []
    },
    "teks": "🚀 3 NEW ZONES + 16 NEW HORSES 🚀\n🏝️ Zone 31: Treasure Cove\n🔥 Zone 32: The Underworld\n🛸 Zone 33: Starwreck Station\n\n🤫 5 new Secrets"
+  },
+  {
+   "p": {
+    "id": "1586458662338393677",
+    "waktu": "2026-12-26T19:00:20.078Z",
+    "game": "survive-dr-doom",
+    "platform": "roblox",
+    "server": "Survive Dr Doom (grup Roblox)",
+    "situs": true,
+    "grup": true,
+    "url": "https://www.roblox.com/communities/41864646/x#!/announcements/0d9cc18c-624d-4fd9-86fe-d465bc61354b",
+    "cuplikan": "🚨SURVIVE DR DOOM UPDATE! ⚡ODIN BROTHERS UPDATE 2 New Classes! (Odin Force Thor and God Of Stories Loki). New Asgard Map! New Exclusive Skin Crates Dr Strange and Ultron Reworks Added the Incursion Event AND MORE! Play now - https://www.roblox.com/games/96834120797459/Survive-Dr-Doom",
+    "kode": [],
+    "cumaKode": true
+   },
+   "teks": "🚨SURVIVE DR DOOM UPDATE!\n⚡ODIN BROTHERS UPDATE\n2 New Classes! (Odin Force Thor and God Of Stories Loki).\nNew Asgard Map!\nNew Exclusive Skin Crates\nDr Strange and Ultron Reworks\nAdded the Incursion Event\nAND MORE!\n\nPlay now - https://www.roblox.com/games/96834120797459/Survive-Dr-Doom"
   },
   {
    "p": {
@@ -4195,6 +4376,28 @@
   },
   {
    "p": {
+    "id": "1588312142946281421",
+    "waktu": "2026-12-31T21:45:24.291Z",
+    "game": "the-phone",
+    "platform": "roblox",
+    "server": "THE PHONE 📞[SEASON 2] (grup Roblox)",
+    "situs": true,
+    "grup": true,
+    "url": "https://www.roblox.com/communities/79003607/x#!/announcements/18924324-3cce-4878-a113-d700ee839ef5",
+    "cuplikan": "NEW YEAR, NEW SEASON HAPPY NEW YEAR, CALLERS! The countdown to 2027 is officially here, and we're celebrating BIG!! Join us TONIGHT at 11:00PM CST as we ring in the New Year together and kick off SEASON 2 OF THE PHONE! ADMIN ABUSE – You already know what time it is. 2027 COUNTDOWN – Celebrate the Ne",
+    "kode": [
+     {
+      "code": "THEPHONE2027",
+      "reward": null,
+      "endsAt": "2027-01-01T09:45:24.291Z"
+     }
+    ],
+    "cumaKode": true
+   },
+   "teks": "NEW YEAR, NEW SEASON\nHAPPY NEW YEAR, CALLERS!\n\nThe countdown to 2027 is officially here, and we're celebrating BIG!! Join us TONIGHT at 11:00PM CST as we ring in the New Year together and kick off SEASON 2 OF THE PHONE!\n\nADMIN ABUSE – You already know what time it is.\n2027 COUNTDOWN – Celebrate the New Year with the community.\nSEASON 2 CELEBRATION – A brand-new year and a new season!\n\nNEW YEAR CODE: THEPHONE2027\nWe're dropping an exclusive code to celebrate the occasion!\nRedeem THEPHONE2027 for:\nAn exclusive New Year's chair\nAn exclusive New Year's title\nIMPORTANT: This code will ONLY be active for 12 HOURS!\nCode availability:\nDecember 31 – 11:00 PM CST\nJanuary 1 – 11:00 AM CST\nOnce the time is up, the code expires so make sure you claim your rewards before they're gone!\nThank you to everyone who has supported THE PHONE and Zynapse Studios. We couldn't have made it here without all of you our callers.\nHere's to 2027, Season 2, and everything we have planned for you guys next.\n\nSEE YOU TONIGHT, CALLERS!"
+  },
+  {
+   "p": {
     "id": "1586971207881354938",
     "waktu": "2026-12-28T04:57:00.458Z",
     "game": "the-wild-west",
@@ -4207,6 +4410,22 @@
     "kode": []
    },
    "teks": "Update 4.6: Frozen Knights is live!\nMERRY CHRISTMAS! The day has come, The Horned Judge has broken free from his frozen imprisonment and reclaimed his castle of terror!\n\nWorst of all, Santa is missing! The valiant cowboys of Bronze City must venture forth and siege the gates of Krampus's castle and discover the truth behind what happened to Santa. Be warned, Krampus is not alone, his castle is guarded by an army of Goblins and evil-doers!\n\nThere's plenty of gifts to rescue and rewards to be given, happy hunting!"
+  },
+  {
+   "p": {
+    "id": "1586808206578729958",
+    "waktu": "2026-12-27T18:09:17.919Z",
+    "game": "the-woods",
+    "platform": "roblox",
+    "server": "The Woods (grup Roblox)",
+    "situs": true,
+    "grup": true,
+    "url": "https://www.roblox.com/communities/33699224/x#!/announcements/7a92e8f0-0656-4450-a400-8594a33e5119",
+    "cuplikan": "QoLs & FIXES!!! Hello everyone! - We posted an update covering and fixing almost everything ingame. We also add a bunch of new QoLs to the game. - Check it out at: https://www.roblox.com/games/74839905851803/The-Woods#!/about - Thank you!",
+    "kode": [],
+    "cumaKode": true
+   },
+   "teks": "QoLs & FIXES!!!\nHello everyone!\n-\nWe posted an update covering and fixing almost everything ingame. We also add a bunch of new QoLs to the game.\n-\nCheck it out at: https://www.roblox.com/games/74839905851803/The-Woods#!/about\n-\nThank you!"
   },
   {
    "p": {
