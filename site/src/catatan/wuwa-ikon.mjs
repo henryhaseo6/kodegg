@@ -9,6 +9,8 @@ export const KELUARGA = [
   ...["Mech Core", "Exoswarm Core", "Warborn Core", "Autopuppet Kernel", "Howler Core", "Carved Crystal"].map((k) => [k, TINGKAT, (t) => `${t} ${k}`]),
   ["Polarizer", ["Broken Wing", "Monowing", "Polywing", "Layered Wing"], (t) => `${t} Polarizer`],
   ["String", ["Spliced", "Broken", "Solidified", "Melodic"], (t) => `${t} String`],
+  ["Whisperin Core", TINGKAT, (t) => `${t} Whisperin Core`],
+  ["Helix", ["Lento", "Adagio", "Andante", "Presto"], (t) => `${t} Helix`],
   ["Etched Stone", ["Rain", "Drizzle", "Shower", "Storm"], (t) => `${t}-Etched Stone`],
 ];
 export const SENJATA = [
@@ -17,11 +19,12 @@ export const SENJATA = [
   "Endless Collapse", "Forged Dwarf Star", "Stringmaster", "Glint of Clouds", "Frostburn", "Blazing Brilliance",
   "Azure Oath", "Emerald Sentence", "Lumingloss", "Fables of Wisdom",
   "Blooming Jadehaven", "Lethean Elegy", "Waltz in Masquerade", "Unspoken Rue", "Red Spring",
+  "Stellar Symphony", "Variation", "Call of the Abyss", "Rectifier of Voyager", "Rectifier#25", "Comet Flare",
 ];
 export const ECHO = [
   "Polemos", "Hyvatia", "Voidwing Moth", "Nameless Explorer", "Impermanence Heron", "Reactor Husk", "Fallacy of No Return", "Sigillum", "Inferno Rider",
   "Reminiscence: Denia", "Calamity Effigy", "Reminiscence: Threnodian - Voidborne Construct",
-  "Thousand-Puppet Pavilion", "Nightmare: Crownless", "Reminiscence: Suhsin the Inevitable", "Nightmare: Tempest Mephis",
+  "Thousand-Puppet Pavilion", "Nightmare: Crownless", "Reminiscence: Suhsin the Inevitable", "Nightmare: Tempest Mephis", "Bell-Borne Geochelone",
 ];
 export const SONATA = [
   "Thorns of Ambition", "Pact of Neonlight Leap", "Reel of Spliced Memories", "Moonlit Clouds", "Halo of Starry Radiance", "Rejuvenating Glow", "Trailblazing Star",
@@ -30,7 +33,7 @@ export const SONATA = [
 ];
 export const BAHAN = [
   "Cagebreaker's Slough", "Blood and Marrow", "To Tomorrow", "Burning Judgment", "Gemini Spore", "The Netherworld's Stare", "Our Choice", "Moss Amber", "Gold in Memory",
-  "Dream of Stars", "We Who Question", "Forged Empyrean's Sigh", "Blade Blossom", "Redbell", "Solidarity's Loneflame", "Cloudperch Seed", "Skyward Glazed Heart", "Bloom of Hearkening", "Remnant of the Wheel", "Miasmic Branch", ...KELUARGA.flatMap(([, t, f]) => t.map(f)),
+  "Dream of Stars", "We Who Question", "Forged Empyrean's Sigh", "Blade Blossom", "Redbell", "Solidarity's Loneflame", "Cloudperch Seed", "Skyward Glazed Heart", "Bloom of Hearkening", "Remnant of the Wheel", "Miasmic Branch", "Topological Confinement", "Nova", "Sentinel's Dagger", ...KELUARGA.flatMap(([, t, f]) => t.map(f)),
   "Shell Credit", "Astrite", "Radiant Tide", "Forging Tide", "Lustrous Tide", "Waveplate", "Waveplate Crystal", "Premium Tuner", "Premium Sealed Tube",
 ];
 export const slug = (s) => s.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");

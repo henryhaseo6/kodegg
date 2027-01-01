@@ -6,7 +6,7 @@ const w = (halaman, kelas, nama, ket, en) => ({ nama, oleh: { id: "komunitas wik
 
 export const sumberTopik = [
   // Anna
-  d("1586616575476371486", ["anna", "aemeath"], "2026-12", "Anna All-Round Build Guide", "WW Echoes", "build, senjata, dan tim Anna di versi 4.0", "Anna's build, weapons and teams in version 4.0"),
+  d("1586616575476371486", ["anna", "aemeath", "shorekeeper"], "2026-12", "Anna All-Round Build Guide", "WW Echoes", "build, senjata, dan tim Anna di versi 4.0", "Anna's build, weapons and teams in version 4.0"),
   d("1585734966657155112", ["anna", "aemeath"], "2026-12", "Anna Guide 4.0", "Alex & Noela Gaming", "perbandingan DMG tim", "a DMG comparison of her teams"),
   d("1584817281458774129", ["anna"], "2026-12", "Anna Build Recommendation 4.0", "Haruyuki Noheka", "build dan rotasi", "build and rotations"),
   d("1586248648918966272", ["anna", "hiyuki"], "2026-12", "F2P AoE Team Guide", "RoseZayd", "tim tanpa karakter limited selain Anna", "a team with no other limited characters"),
@@ -20,7 +20,7 @@ export const sumberTopik = [
   w("Mornye/Combat", ["mornye"], "Mornye/Combat", "angka skill dan Resonance Chain", "skill and Resonance Chain numbers"),
   // Aemeath
   d("1470673489320087654", ["aemeath"], "2026-02", "Aemeath All-Round Build Guide", "WW Echoes", "build dan kedua modenya, versi 3.1", "her build and both modes, from version 3.1"),
-  d("1471105978983514142", ["aemeath", "mornye"], "2026-07", "Aemeath Q&A and Full Maths", "Kanen", "tabel DPS tim, senjata, dan stat", "DPS tables for teams, weapons and stats"),
+  d("1471105978983514142", ["aemeath", "mornye", "shorekeeper"], "2026-07", "Aemeath Q&A and Full Maths", "Kanen", "tabel DPS tim, senjata, dan stat", "DPS tables for teams, weapons and stats"),
   d("1507697083417886730", ["aemeath", "denia"], "2026-05", "Denia Build Infographic Guide", "WW Echoes", "tim Fusion Burst dengan Denia dan Chisa", "the Fusion Burst team with Denia and Chisa"),
   d("1468805331688751391", ["aemeath"], "2026-02", "Aemeath Build Recommendation 3.1", "Haruyuki Noheka", "build dan cara mempercepat rotasi", "build and ways to speed up the rotation"),
   d("1468895717572608011", ["aemeath"], "2026-02", "Aemeath Build and Teams Guide", "Camellya's Flower", "tim, termasuk yang murah", "teams, budget ones included"),
@@ -82,6 +82,20 @@ export const sumberTopik = [
   { nama: "Profile Reveal: Suoming", oleh: { id: "Kuro Games", en: "Kuro Games" }, url: "https://wutheringwaves.kurogames.com/en/main/news/detail/5644", id: "penjelasan resmi skill, Unison, dan Seal Master", en: "the official explanation of her skills, Unison and Seal Master", kelas: ["suoming"], khusus: true },
   w("Unspoken_Rue", ["suoming"], "Unspoken Rue", "efek senjatanya", "what the weapon does"),
   w("Sanhua/Combat", ["suoming"], "Sanhua/Combat", "buff untuk tim murahnya", "the buff for her cheap team"),
+  // Shorekeeper
+  d("1410462517490221198", ["shorekeeper"], "2025-08", "Augusta, Carlotta & Shorekeeper Pull and Build Guide 2.6", "WW Echoes", "cara kerja medannya, target stat, dan Resonance Chain", "how her field works, stat targets and Resonance Chain"),
+  d("1411751224948166756", ["shorekeeper"], "2025-08", "The Shorekeeper General Guide Infographic", "Mafo, Shuhei, Awa", "target stat, substat, dan bahan", "stat targets, substats and materials"),
+  d("1411220812186255422", ["shorekeeper"], "2025-08", "The Shorekeeper Build Recommendation 2.6", "Haruyuki Noheka", "pilihan senjata, set Echo, dan total bahan", "weapon options, Echo sets and material totals"),
+  d("1354830732895326349", ["shorekeeper"], "2025-03", "Cantarella, Camellya, Shorekeeper & Aero Rover Infographics", "Alex & Noela Gaming", "susunan Echo dan urutan skill", "Echo setups and skill order"),
+  d("1291960815435649094", ["shorekeeper"], "2024-10", "Versatile Healer & CRIT Booster! Shorekeeper Full Build Guide", "WW Echoes", "hitungan Energy Regen dan tim hemat", "Energy Regen math and budget teams"),
+  d("1291958621248422012", ["shorekeeper"], "2024-10", "Shorekeeper Echo Set Rejuvenating Glow Farming Route", "WUWA Guide", "tempat mencari Echo-nya", "where to farm her Echoes"),
+  { nama: "Profile Reveal: Shorekeeper", oleh: { id: "Kuro Games", en: "Kuro Games" }, url: "https://wutheringwaves.kurogames.com/en/main/news/detail/1419", id: "penjelasan resmi skill dan Stellarealm", en: "the official explanation of her skills and the Stellarealm", kelas: ["shorekeeper"], khusus: true },
+  { nama: "Till the Sea Turns Clear", oleh: { id: "Kuro Games", en: "Kuro Games" }, url: "https://wutheringwaves.kurogames.com/en/main/news/detail/3171", id: "tanggal banner terakhirnya", en: "the dates of her last banner", kelas: ["shorekeeper"], khusus: true },
+  { nama: "Resonator Review: Shorekeeper", oleh: { id: "Kuro Games", en: "Kuro Games" }, url: "https://wutheringwaves.kurogames.com/en/main/news/detail/3132", id: "Echo, senjata, dan tim yang disarankan Kuro Games", en: "the Echoes, weapons and teams Kuro Games recommends", kelas: ["shorekeeper"], khusus: true },
+  w("Shorekeeper/Combat", ["shorekeeper"], "Shorekeeper/Combat", "angka skill dan Resonance Chain", "skill and Resonance Chain numbers"),
+  w("Fallacy_of_No_Return/Echo", ["shorekeeper"], "Fallacy of No Return/Echo", "efek Echo utamanya", "what her main Echo does"),
+  w("Stellar_Symphony", ["shorekeeper"], "Stellar Symphony", "efek senjatanya", "what the weapon does"),
+  w("Starpath_Reverbs_II", ["shorekeeper"], "Starpath Reverbs II", "karakter di banner Reverb terakhir", "who was on the latest Reverb banner"),
   // Game of Fate
   d("1588238206334410883", ["game-of-fate"], "2026-12", "Quick Game of Fate Guide (Dice Event)", "xris", "cara memakai preset Ensemble, dengan video", "how to use the Ensemble preset, with videos"),
   d("1585542081634504815", ["game-of-fate"], "2026-12", "(4.0) Square Up: Game of Fate (Dice Event) Quick Guide", "WiseSam", "urutan lawan dan build Elixir", "who to fight first, and an Elixir build"),
@@ -101,7 +115,7 @@ export const sumberTopik = [
   w("Data_Bank", ["beginner"], "Data Bank", "peluang Echo tiap level", "Echo rates at each level"),
   w("Waveplate", ["beginner"], "Waveplate", "pemulihan dan pemakaiannya", "how they refill and what they cost"),
   // Ikon di semua halaman topik (wuwa-ikon.mjs)
-  w("Wuthering_Waves_Wiki", ["anna", "mornye", "aemeath", "denia", "qingxiao", "hiyuki", "yangyang-xuanling", "hsin", "suoming", "game-of-fate", "endstate-matrix", "beginner"], "Wuthering Waves Wiki", "ikon senjata, Echo, dan bahan, karya Kuro Games", "weapon, Echo and material icons, artwork by Kuro Games"),
+  w("Wuthering_Waves_Wiki", ["anna", "mornye", "aemeath", "denia", "qingxiao", "hiyuki", "yangyang-xuanling", "hsin", "suoming", "shorekeeper", "game-of-fate", "endstate-matrix", "beginner"], "Wuthering Waves Wiki", "ikon senjata, Echo, dan bahan, karya Kuro Games", "weapon, Echo and material icons, artwork by Kuro Games"),
   // Semua versi
   w("Version", ["versions"], "Version", "daftar versi dan tanggalnya", "a list of versions and dates"),
   { nama: "Wuthering Waves News", oleh: { id: "Kuro Games", en: "Kuro Games" }, url: "https://wutheringwaves.kurogames.com/en/main/news", id: "catatan update resmi tiap versi", en: "the official patch notes for each version", kelas: ["versions", "beginner"], khusus: true },
