@@ -130,95 +130,24 @@
    "titip": [
     {
      "code": "TheFirstChiming",
-     "game": "r1999",
-     "gameName": "Reverse: 1999",
      "reward": "Clear Drop×90 and more",
+     "date": "2027-01-01T11:10:13.196Z",
+     "firstSeenAt": "2027-01-01T11:12:20.098Z",
      "endsAt": "2027-01-03T10:00:00.000Z"
     },
     {
      "code": "CheersToCreators",
-     "game": "r1999",
-     "gameName": "Reverse: 1999",
      "reward": "Clear Drop×90 and more",
+     "date": "2027-01-01T11:10:13.196Z",
+     "firstSeenAt": "2027-01-01T11:12:20.098Z",
      "endsAt": "2027-01-03T10:00:00.000Z"
     },
     {
      "code": "HappyNewYear2027",
-     "game": "r1999",
-     "gameName": "Reverse: 1999",
      "reward": "Clear Drop×90 and more",
+     "date": "2027-01-01T11:10:13.196Z",
+     "firstSeenAt": "2027-01-01T11:12:20.098Z",
      "endsAt": "2027-01-03T10:00:00.000Z"
-    }
-   ]
-  },
-  "mobile:hi3": {
-   "nama": "Honkai Impact 3rd",
-   "slug": "honkai-impact-3rd",
-   "pemain": 0,
-   "jenis": "baru",
-   "sejak": "2027-01-01T11:07:28.933Z",
-   "kode": [
-    {
-     "code": "OXXQNLNK3W",
-     "reward": null,
-     "endsAt": "2027-01-30T15:59:59.000Z",
-     "baru": true,
-     "s": "b7483ff2fd",
-     "bukti": {
-      "sumber": [
-       "YouTube"
-      ],
-      "resmi": []
-     }
-    },
-    {
-     "code": "1Y0YZY4IOR",
-     "reward": "Crystals ×30 · HOHO Vacation Tickets ×8 · Phase Shifter ×1",
-     "baru": true,
-     "s": "4f48e40dcb",
-     "putusan": "ok"
-    },
-    {
-     "code": "ZYI8UOJY6Z",
-     "reward": "Crystals ×100",
-     "endsAt": "2027-01-24T15:59:59.000Z",
-     "s": "bcf657ed59",
-     "putusan": "ok"
-    },
-    {
-     "code": "JQSMMXE5TO",
-     "reward": "Stamina Potion ×1 · Asterite ×500 · HOHO Vacation Tickets ×4",
-     "endsAt": "2027-01-20T15:59:59.000Z",
-     "s": "6cdd09ffc0",
-     "putusan": "ok"
-    },
-    {
-     "code": "SEEYOU2027",
-     "reward": "Crystals ×60",
-     "s": "e737f80d3f",
-     "putusan": "ok"
-    },
-    {
-     "code": "N61QCLK6JK",
-     "reward": "Stamina Potion ×1 · Asterite ×500 · HOHO Vacation Tickets ×4",
-     "endsAt": "2027-01-06T15:59:59.000Z",
-     "s": "8349a0af64",
-     "putusan": "ok"
-    }
-   ],
-   "titip": [
-    {
-     "code": "OXXQNLNK3W",
-     "reward": "",
-     "date": "2027-01-01T11:00:25.000Z",
-     "firstSeenAt": "2027-01-01T11:01:27.753Z",
-     "endsAt": "2027-01-30T15:59:59.000Z"
-    },
-    {
-     "code": "1Y0YZY4IOR",
-     "reward": "Crystals ×30 · HOHO Vacation Tickets ×8 · Phase Shifter ×1",
-     "date": "2026-12-30T13:04:27.112Z",
-     "firstSeenAt": "2026-12-30T13:32:31.266Z"
     }
    ]
   }

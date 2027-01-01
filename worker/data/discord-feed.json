@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T11:12:09.083Z",
+ "updatedAt": "2027-01-01T11:22:21.507Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -26,7 +26,7 @@
  "lastIds": {
   "1582806347139907654": "1588135449535185037",
   "1582830229150499087": "1588512457696219238",
-  "1583047144301006979": "1588419560413986912",
+  "1583047144301006979": "1588515375719518291",
   "1583056298260439101": "1586611602621333596",
   "1583072703068373043": "1588230109809352868",
   "1583100724567609525": "1584285119391338707",
@@ -22742,6 +22742,33 @@
    "kandidat": [],
    "cuplikan": "@Radio News Hey Timekeeper! New tweet has been posted on the Pirate Radio board. Please check it out! [Tweeted](https://twitter.com/Reverse1999_GL/status/2138953982756163609) We've got the exchange codes from \"The First Chiming\" New Year Fan Creation Special Program for you! Ente",
    "ai": true
+  },
+  {
+   "id": "1588515375719518291",
+   "waktu": "2027-01-01T11:12:58.760000+00:00",
+   "game": "zzz",
+   "platform": "mobile",
+   "server": "Zenless Zone Zero Official",
+   "url": "https://discord.com/channels/951972846152859699/972767979752275988/1588505417519079566",
+   "channelAsal": "Zenless Zone Zero Official #twitter-feed",
+   "kode": [
+    {
+     "code": "SEASUNBRINGER",
+     "reward": null,
+     "endsAt": null
+    }
+   ],
+   "gambar": 1,
+   "kanal": "1583047144301006979",
+   "kandidat": [
+    {
+     "kode": "SEASUNBRINGER",
+     "status": "aktif"
+    }
+   ],
+   "cuplikan": "https://vxtwitter.com/ZZZ_EN/status/2138945830857920885 There are still empty seats on the jeepney— Who would you most like to ride with all the way to the end of this New Year's journey? Thank you @cioccolato_kun for the amazing artwork! #ZZZSEAYearEnd #Sunbringer #zenlesszoneze",
+   "ai": true,
+   "gambarSejak": "2027-01-01T11:22:21.464Z"
   }
  ]
 }
