@@ -389,6 +389,22 @@ export const LANGKAH_MANUAL = {
       "Type the code, then press Redeem",
     ],
   },
+  // Letak tab Codes, kolom "Enter code", dan tombol REDEEM dari screenshot menu Settings di Discord resminya; pengumumannya menulis
+  // "Settings → Redeem". Tombol M dari daftar tombol di layar PC, 1 Jan 2027.
+  "cat-heist": {
+    id: [
+      "Jalankan CAT HEIST di Roblox",
+      "Buka Settings lewat ikon gerigi di kiri atas, atau tekan M di PC",
+      "Pilih tab Codes, yang paling kanan",
+      "Ketik kodenya di kolom Enter code, lalu tekan REDEEM",
+    ],
+    en: [
+      "Launch CAT HEIST on Roblox",
+      "Open Settings with the gear icon at the top left, or press M on PC",
+      "Select the Codes tab, the last one on the right",
+      "Type the code into the Enter code box, then press REDEEM",
+    ],
+  },
   // Papan Codes di lobby dari screenshot pemain di Discord resminya, jalan lewat update log dari wiki komunitasnya, 31 Des 2026.
   "doomsday-defense": {
     id: [
