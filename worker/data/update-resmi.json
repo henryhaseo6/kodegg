@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T12:13:54.455Z",
+ "updatedAt": "2027-01-01T12:21:49.181Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -8838,6 +8838,36 @@
    }
   ],
   "mlbb": [
+   {
+    "id": "1588531468433498152",
+    "waktu": "2027-01-01T12:15:17.346Z",
+    "url": "https://discord.com/channels/342452785658331137/499431303482179584/1588531056485867631",
+    "jenis": "event",
+    "judul": {
+     "id": "January StarLight",
+     "en": "January StarLight"
+    },
+    "isi": {
+     "id": "January StarLight sudah tersedia dengan harga 300 Diamonds, berisi skin eksklusif Lukas \"Wildfang Reckoner\" dan 300 Crystals of Aurora.",
+     "en": "January StarLight is available for 300 Diamonds, with the exclusive Lukas \"Wildfang Reckoner\" skin and 300 Crystals of Aurora."
+    },
+    "rincian": {
+     "id": [
+      "Weekly free: StarLight Member bisa memilih kombinasi sendiri sekali per minggu dari lebih dari 100 hero gratis mingguan dan lebih dari 200 skin gratis mingguan",
+      "Lukas \"Jadethorn Reckoner\": Painted Skin yang terbuka dengan menaikkan level StarLight",
+      "Lukas \"Starfury Reckoner\": Painted Skin January StarLight Perks, member cukup menambah 100 Diamonds untuk membukanya",
+      "StarLight Chest: dijamin dapat StarLight Card dalam 50 draw, dengan peluang mendapat Premium StarLight Card",
+      "Radiant Kits: StarLight: didapat dengan membeli StarLight Membership"
+     ],
+     "en": [
+      "Weekly free: StarLight Members can choose their own combination once per week from over 100 weekly free heroes and more than 200 weekly free skins",
+      "Lukas \"Jadethorn Reckoner\": Painted Skin unlocked by upgrading your StarLight level",
+      "Lukas \"Starfury Reckoner\": January StarLight Perks Painted Skin, which members can unlock by spending an additional 100 Diamonds",
+      "StarLight Chest: a StarLight Card is guaranteed within 50 draws, with a chance to get a Premium StarLight Card",
+      "Radiant Kits: StarLight: obtained by purchasing StarLight Membership"
+     ]
+    }
+   },
    {
     "id": "1588071005308321917",
     "waktu": "2026-12-31T04:15:07.245Z",
@@ -19969,7 +19999,9 @@
   "1588526559302516898": "1a33183d08a5",
   "1588529061049667594": "5f956d3e33ba",
   "1588529003373924504": "299d096f57d5",
-  "1588527264151225749": "77e87f797dbe"
+  "1588527264151225749": "77e87f797dbe",
+  "1588530647071326421": "8ee04749a8fa",
+  "1588531468433498152": "9a4e2a1842b7"
  },
  "grupPada": [
   "2027-01-01T11:07:11.545Z",
