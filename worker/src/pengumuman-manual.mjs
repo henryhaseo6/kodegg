@@ -300,6 +300,11 @@ export const PENGUMUMAN_MANUAL = [
   // mengulangnya pada 15 Des. Hadiahnya tidak disebut.
   { game: "the-phone", platform: "roblox", waktu: "2026-12-13T21:50:00Z", server: "Zynapse Studio (jawaban pemilik server)", dariTeks: true, matikanSumber: true,
     teks: "10KLIKES Is the only active code at the moment, you can find it in lobby", kode: [{ code: "10KLIKES" }] },
+  // #updates 31 Des 2026: "ONLY be active for 12 HOURS" dihitung bot dari jam pesannya (habis 09:18 UTC), padahal jamnya ditulis:
+  // 11 PM CST sampai 11 AM CST = 1 Jan 05:00 sampai 17:00 UTC. Jamnya sama persis dengan pesannya supaya entri ini yang dipakai.
+  { game: "the-phone", platform: "roblox", waktu: "2026-12-31T21:18:47.604Z", server: "Zynapse Studio #updates", url: "https://discord.com/channels/1531160030081191958/1569614313881341963/1588305445955576001", dariTeks: true,
+    teks: "NEW YEAR CODE: THEPHONE2027\nRedeem THEPHONE2027 for:\n- An exclusive New Year's chair\n- An exclusive New Year's title\nIMPORTANT: This code will ONLY be active for 12 HOURS!\nCode availability:\nDecember 31 – 11:00 PM CST\nJanuary 1 – 11:00 AM CST",
+    kode: [{ code: "THEPHONE2027", reward: "An exclusive New Year's chair + An exclusive New Year's title", endsAt: "2027-01-01T17:00:00Z" }] },
   // 4KLIKES cuma ada di Den dan baru kita catat 14 Des, sesudah jawaban di atas, jadi tak kena matikanSumber: dimatikan langsung.
   { game: "the-phone", platform: "roblox", waktu: "2026-12-13T21:50:00Z", server: "Zynapse Studio (jawaban pemilik server)", dariTeks: true, mati: true,
     teks: "10KLIKES Is the only active code at the moment", kode: [{ code: "4KLIKES" }] },

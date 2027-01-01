@@ -424,16 +424,20 @@ test("Blind But Dangerous: 22 kode resmi ada di riwayat update, tiga masih aktif
   for (const u of c.update) if (u.rincian) u.rincian.id.forEach((r, i) => assert.equal(n(r), n(u.rincian.en[i]), r));
 });
 
-test("THE PHONE: kode resmi ada di riwayat update, cuma 10KLIKES yang masih aktif menurut pemilik server, dan angkanya sama di dua bahasa", async () => {
+test("THE PHONE: kode resmi ada di riwayat update, cuma 10KLIKES dan kode 12 jam THEPHONE2027 yang aktif, dan angkanya sama di dua bahasa", async () => {
   const { existsSync } = await import("node:fs");
   const { pesanManual } = await import("../../worker/src/pengumuman-manual.mjs");
   const { kodeDiscord } = await import("../../worker/src/sources/discord-resmi.mjs");
   const id = "the-phone", c = Object.fromEntries(semuaCatatan())[id], manual = pesanManual().filter((p) => p.game === id);
   const resmi = manual.flatMap((p) => p.kode.map((k) => k.code));
-  assert.equal(resmi.length, 10);
+  assert.equal(resmi.length, 11);
   assert.deepEqual(c.update.flatMap((u) => u.kode).sort(), resmi.filter((k) => k !== "4KLIKES").sort());
   const { aktif, mati } = kodeDiscord({ pesan: [] }, { platform: "roblox", now: Date.parse("2026-12-22T00:00:00Z"), manual });
-  assert.deepEqual(aktif.get(id).map((k) => k.code), ["10KLIKES"]);
+  assert.deepEqual(aktif.get(id).map((k) => k.code).sort(), ["10KLIKES", "THEPHONE2027"]);
+  // THEPHONE2027: 31 Des 11 PM sampai 1 Jan 11 AM CST, jadi habis 17:00 UTC.
+  const pada = (now) => kodeDiscord({ pesan: [] }, { platform: "roblox", now: Date.parse(now), manual }).aktif.get(id).map((k) => k.code);
+  assert.ok(pada("2027-01-01T16:59:00Z").includes("THEPHONE2027"));
+  assert.ok(!pada("2027-01-01T17:01:00Z").includes("THEPHONE2027"));
   assert.equal(mati.length, 9);
   for (const e of c.ejaan) assert.ok(resmi.includes(e.kode), e.kode);
   for (const u of c.update) if (u.gambar) assert.ok(existsSync(new URL(`../public${u.gambar.src}`, import.meta.url)), u.gambar.src);
