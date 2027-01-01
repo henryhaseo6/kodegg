@@ -230,7 +230,7 @@ export const topik = [
         [t("Class Str", "Str classes"), t("Warrior, Berserker, Brawler, Devourer", "Warrior, Berserker, Brawler, Devourer")],
         [t("Class Dex", "Dex classes"), t("Ranger, Rogue, Mistwalker, Stormslinger", "Ranger, Rogue, Mistwalker, Stormslinger")],
         [t("Class Int", "Int classes"), t("Wizard, Gravewarden, Bard, Visionary", "Wizard, Gravewarden, Bard, Visionary")],
-        [t("Class Faith", "Faith classes"), t("Priest, Paladin, Warlock, Occultist", "Priest, Paladin, Warlock, Occultist")],
+        [t("Class Faith", "Faith classes"), t("Priest, Warlock, Occultist, Paladin (bersama Con atau Str)", "Priest, Warlock, Occultist, Paladin (with Con or Str)")],
       ],
     },
   },

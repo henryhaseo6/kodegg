@@ -250,11 +250,11 @@ export const bard = {
       butir: {
         id: [
           "Mana-mu harus cukup untuk semua target. Kalau kurang, bar berikutnya tidak bisa diklik.",
-          "Pada 1 Januari beberapa pemain melaporkan cara ini tidak selalu jalan. Ada yang bilang cuma Echoing Affliction yang pasti berhasil, dan ada yang mendengar bahwa mercenary dan summon tidak bisa dipilih.",
+          "Pada 1 Januari beberapa pemain melaporkan cara ini tidak selalu jalan. Seorang penulis build bilang cuma Echoing Affliction yang pasti berhasil, dan mendengar bahwa mercenary dan summon tidak bisa dipilih. Dua pemain lain memakai cara ini: klik lagunya, klik bar HP teman, lalu klik lagunya sekali lagi. Salah satunya bilang semua lagu jalan.",
         ],
         en: [
           "You need enough mana for every target. If you are short, you can't click the next bar.",
-          "On 1 January some players reported that this doesn't always work. One says only Echoing Affliction works reliably, and has heard that mercenaries and summons can't be picked.",
+          "On 1 January some players reported that this doesn't always work. One build's author says only Echoing Affliction works reliably, and has heard that mercenaries and summons can't be picked. Two other players do it this way: click the song, click the health bars, then click the song again. One of them says every song worked.",
         ],
       },
     },

@@ -82,7 +82,7 @@ export const STAT_BARU = {
     ["Strength sekarang memberi 3,25% damage per poin, dulu 3%. Crit damage-nya turun dari 1% ke 0,75%.", "Strength now gives 3.25% damage per point, up from 3%. Its crit damage fell from 1% to 0.75%."],
   ], "str"),
   devourer: baris(...SISA, [
-    ["Penulis salah satu build menyarankan ini sesudah update: 2:1 Str dan Con sampai 35 Str, lalu 1:2 Str dan Con.", "One build's author suggests this since the update: 2:1 Str and Con until 35 Str, then 1:2 Str and Con."],
+    ["Penulis salah satu build menyarankan ini sesudah update: kejar 35 Str dulu, baru Con.", "One build's author suggests this since the update: get to 35 Str first, then Con."],
     STR15, STR35, CON15,
     ["Dex sekarang memberi 0,5% crit chance per poin, dulu 0,3%. Untuk Inferno kamu butuh lebih sedikit Dex supaya apinya sering crit.", "Dex now gives 0.5% crit chance per point, up from 0.3%. For Inferno you need less Dex to make the fire crit often."],
   ], "str", "con"),
