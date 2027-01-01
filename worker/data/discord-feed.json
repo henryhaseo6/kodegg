@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T12:22:28.994Z",
+ "updatedAt": "2027-01-01T13:01:05.470Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -34,11 +34,11 @@
   "1583710403215630387": "1588521182154596473",
   "1583839939781599292": "1588250400103071879",
   "1584088213268594859": "1588201173624819847",
-  "1584114733475438642": "1588531563761770550",
+  "1584114733475438642": "1588535985115897897",
   "1584467313623699549": "1588530647071326421",
   "1584487925129805874": "1588415372602777754",
-  "1584636479571886150": "1588378232355299471",
-  "1584951581517021235": "1588486732335030445",
+  "1584636479571886150": "1588540569515462739",
+  "1584951581517021235": "1588533151851094046",
   "1585613661584494734": "1588311497732259973",
   "1585708586577952921": "1588249268123205804",
   "1586003492919709857": "1588139930901684319",
@@ -2437,66 +2437,6 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "XMASUPDATE",
-   "ai": true
-  },
-  {
-   "id": "1586051598801698877",
-   "waktu": "2026-12-25T16:01:05.163Z",
-   "game": "grimwilds",
-   "platform": "roblox",
-   "server": "Grimwilds",
-   "url": "https://discord.com/channels/1487106852025270385/1487107095747629077/1586051165089697933",
-   "channelAsal": "Grimwilds #announcement",
-   "kode": [],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "@everyone Live Event in the lobby at 6pm EST (IT GIVES FREE REWARDS)",
-   "ai": true
-  },
-  {
-   "id": "1586051647283659043",
-   "waktu": "2026-12-25T16:02:18.380Z",
-   "game": "grimwilds",
-   "platform": "roblox",
-   "server": "Grimwilds",
-   "url": "https://discord.com/channels/1487106852025270385/1487107095747629077/1586051472183918593",
-   "channelAsal": "Grimwilds #announcement",
-   "kode": [],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "<t:1798239600:t>",
-   "ai": true
-  },
-  {
-   "id": "1586060970810155062",
-   "waktu": "2026-12-25T16:09:12.526Z",
-   "game": "grimwilds",
-   "platform": "roblox",
-   "server": "Grimwilds",
-   "url": "https://discord.com/channels/1487106852025270385/1487107095747629077/1586053209238151393",
-   "channelAsal": "Grimwilds #announcement",
-   "kode": [],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "@everyone Going to run it 3 times so all timezoness have access to it <t:1798218000:t> <t:1798239600:t> <t:1798261140:t>",
-   "ai": true
-  },
-  {
-   "id": "1586061007636275352",
-   "waktu": "2026-12-25T16:22:28.601Z",
-   "game": "grimwilds",
-   "platform": "roblox",
-   "server": "Grimwilds",
-   "url": "https://discord.com/channels/1487106852025270385/1487107095747629077/1586056548218703942",
-   "channelAsal": "Grimwilds #announcement",
-   "kode": [],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "Its not in fortnite btw",
    "ai": true
   },
   {
@@ -21294,7 +21234,8 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "Hello Rovers! **Wuthering Waves** just posted a new video! <:JinhsiHeart:1322342872782999553> https://www.youtube.com/watch?v=YTeo4fZQgSw Wuthering Waves Story Cinematics | Old Dreams in a Haze Until the gunfire screamed past my ears and the bullets tore through my ideals... and ",
-   "ai": true
+   "ai": true,
+   "dihapus": true
   },
   {
    "id": "1588421764289925233",
@@ -21309,7 +21250,8 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "Hello Rovers! **Wuthering Waves** just posted a new video! <:JinhsiHeart:1322342872782999553> https://www.youtube.com/watch?v=W620bRo9-3k Wuthering Waves Story Cinematics | Now or Never \"Tell me, are you fond of westerns?\" ✦Download Wuthering Waves for free!✦ https://wuwa.kurogam",
-   "ai": true
+   "ai": true,
+   "dihapus": true
   },
   {
    "id": "1588421829674926223",
@@ -22745,7 +22687,8 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "@here Kingshot just posted a photo here: https://www.facebook.com/photo.php?fbid=122274184748333444&set=a.122128992728333444&type=3 ! 📢 Extra Gems and daily goodies await! Discover two new reward events at the Kingshot Official Store! Kingshot just posted a photo on Facebook! Po",
-   "ai": true
+   "ai": true,
+   "dihapus": true
   },
   {
    "id": "1588529003373924504",
@@ -22830,6 +22773,57 @@
    "kandidat": [],
    "cuplikan": "# 🎟️ NEW REDEEM CODE: **CODE : HAPPYNEWYEAR2027 ** ** Reward : 1x Ultra Token ** <@&1580908034077622272> ** Also Next Update is Huge, 2x New Maps, Emotes , Gears , Cosmetics , Grab Nerf, Damage rework , Much More, I hope u guys will Love it ❤️ , Happy New Year, Half Punch Will R",
    "dihapus": true
+  },
+  {
+   "id": "1588533151851094046",
+   "waktu": "2027-01-01T12:23:36.920000+00:00",
+   "game": "kingshot",
+   "platform": "mobile",
+   "server": "Kingshot",
+   "url": "https://discord.com/channels/1260478586188730398/1260536696110448690/1588527870916034701",
+   "channelAsal": "Kingshot #📱▏social_media_feed",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "@here Kingshot just posted a photo here: https://www.facebook.com/photo.php?fbid=122274184748333444&set=a.122128992728333444&type=3 ! 📢 Extra Gems and daily goodies await! Discover two new reward events at the Kingshot Official Store! Kingshot just posted a photo on Facebook! Po"
+  },
+  {
+   "id": "1588535985115897897",
+   "waktu": "2027-01-01T12:30:10.346Z",
+   "game": "mlbb",
+   "platform": "mobile",
+   "server": "Mobile Legends: Bang Bang",
+   "url": "https://discord.com/channels/342452785658331137/499431303482179584/1588534801999073445",
+   "channelAsal": "Mobile Legends: Bang Bang #official-news",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "The January Exquisite Collection event is now live! The brand-new Collector skin Ixia \"Gilded Warden\" is also available! Limited-Time Offer: From 01/01 to 01/31, join the event for 50% OFF on your first 1X Draw per day using Diamonds or Crystals of Aurora. Head to the Shop for ex",
+   "ai": true
+  },
+  {
+   "id": "1588540539953876994",
+   "waktu": "2027-01-01T12:52:58.381000+00:00",
+   "game": "wuwa",
+   "platform": "mobile",
+   "server": "Wuthering Waves Official",
+   "url": "https://discord.com/channels/963760374543450182/966212676533510175/1588421636183556146",
+   "channelAsal": "Wuthering Waves Official #youtube-feed",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "Hello Rovers! **Wuthering Waves** just posted a new video! <:JinhsiHeart:1322342872782999553> https://www.youtube.com/watch?v=W620bRo9-3k Wuthering Waves Story Cinematics | Now or Never \"Tell me, are you fond of westerns?\" ✦Download Wuthering Waves for free!✦ https://wuwa.kurogam"
+  },
+  {
+   "id": "1588540569515462739",
+   "waktu": "2027-01-01T12:53:05.429000+00:00",
+   "game": "wuwa",
+   "platform": "mobile",
+   "server": "Wuthering Waves Official",
+   "url": "https://discord.com/channels/963760374543450182/966212676533510175/1588406587284922508",
+   "channelAsal": "Wuthering Waves Official #youtube-feed",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "Hello Rovers! **Wuthering Waves** just posted a new video! <:JinhsiHeart:1322342872782999553> https://www.youtube.com/watch?v=YTeo4fZQgSw Wuthering Waves Story Cinematics | Old Dreams in a Haze Until the gunfire screamed past my ears and the bullets tore through my ideals... and "
   }
  ]
 }
