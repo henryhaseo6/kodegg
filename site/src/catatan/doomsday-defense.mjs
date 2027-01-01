@@ -25,8 +25,11 @@ export default {
   },
   gambarMilik: "Doomsday Defense",
   gambarAsal: t("dari halaman resminya di Roblox, serta screenshot pemain di Discord resminya", "comes from its official Roblox page and player screenshots on its official Discord"),
-  diperbarui: "2026-12-31T20:16:00Z",
+  diperbarui: "2027-01-01T03:23:00Z",
   revisi: [
+    { waktu: "2027-01-01T03:23:00Z", di: ["panduan", "superior", "beginner", "update"],
+      id: "Dibetulkan: Martial Prodigy sekarang pasti di clear ke-30, bukan ke-50. HP di Billionaire's Trial dan Cosmic Trial turun, unit lama tidak lagi dilemahkan di Billionaire's Trial, dan leveling lebih cepat.",
+      en: "Corrected: Martial Prodigy is now guaranteed on clear 30, not 50. Enemies in the Billionaire's Trial and Cosmic Trial have less HP, older units are no longer weakened in the Billionaire's Trial, and leveling is faster." },
     { waktu: "2026-12-31T20:16:00Z", di: ["panduan", "superior"],
       id: "Diperbarui: unit terbaik untuk pemula memakai daftar 31 Desember. Red Comrade masuk A, Smoke Acrobat dan Phase Thief masuk B, sedangkan Stone Titan dan Crimson Merc turun dari B ke C.",
       en: "Updated: the best units for beginners now follow the 31 December list. Red Comrade enters in A, Smoke Acrobat and Phase Thief in B, while Stone Titan and Crimson Merc drop from B to C." },
@@ -119,7 +122,7 @@ export default {
       ),
       baris: [
         { nama: t("10 unit baru", "10 new units"), kelas: "superior", id: "Tujuan akhirnya Billionaire (Superior), unit Multiversal yang bisa menguatkan seluruh tim. Untuk mencapainya kamu butuh hampir semua unit baru lainnya.", en: "The end goal is Billionaire (Superior), a Multiversal that can boost your whole team. To get him you need almost all of the other new units." },
-        { nama: "Ring Temple", kelas: "superior", id: "Map kedua Boss Rush, dengan peluang 2% untuk Martial Prodigy, unit Secret baru. Pasti di clear ke-50.", en: "The second Boss Rush map, with a 2% chance at Martial Prodigy, a new Secret. Guaranteed on clear 50." },
+        { nama: "Ring Temple", kelas: "superior", id: "Map kedua Boss Rush, dengan peluang 2% untuk Martial Prodigy, unit Secret baru. Pasti di clear ke-30.", en: "The second Boss Rush map, with a 2% chance at Martial Prodigy, a new Secret. Guaranteed on clear 30." },
         { nama: "Cosmic Essence", kelas: "superior", id: "Setiap evolusi menjadi Multiversal kini memakai satu. Sumbernya Cosmic Trial, bukan lagi trial di menu Quests.", en: "Every evolution into a Multiversal now takes one. It comes from the Cosmic Trial, no longer from the trials in the Quests menu." },
         { nama: t("Tim lamamu mungkin ditolak", "Your old team may be refused"), kelas: "traits-teams", id: "Bentuk biasa dan bentuk evolusi dari unit yang sama tidak bisa lagi ada di satu tim. Ini mengenai semua orang yang memakai Omega Protocol bersama Mech Overlord.", en: "The basic and evolved form of the same unit can't be in one team anymore. This hits everyone who used Omega Protocol together with Mech Overlord." },
         { nama: t("Pity trait dihitung per unit", "Trait pity is counted per unit"), kelas: "traits-teams", id: "Pity lamamu tersimpan dan bisa diberikan ke satu unit, kata satu pemain. Tunggu sampai kamu yakin unit yang mana.", en: "Your old pity is saved and can go to one unit, says one player. Wait until you are sure which one." },
@@ -236,6 +239,13 @@ export default {
     en: ["Summarised from the announcements on the", "official Doomsday Defense Discord"],
   },
   update: [
+    { waktu: "2026-12-31T22:13:43Z", kode: [], url: "https://discord.com/channels/1580292175906869372/1580407051983786115/1588319266883633316",
+      id: ["Update 3 dibuat lebih ringan", "Developer meminta maaf karena Update 3 terlalu banyak grind. Yang sudah mengejar Martial Prodigy atau Superior mendapat gem dan reroll gratis saat masuk. Kodenya APOLOGIES."],
+      en: ["Update 3 made less grindy", "The developer apologised because Update 3 was too grindy. Players who already grinded for Martial Prodigy or Superior get free gems and rerolls when they join. The code is APOLOGIES."],
+      rincian: {
+        id: ["Billionaire's Trial: HP boss turun sekitar 20% dan HP musuh 25%, unit baru memberi damage lebih besar, dan unit lain tidak dilemahkan lagi", "Cosmic Trial: semua HP turun 25%", "Leveling: jauh lebih cepat, karena fuse, makanan, dan XP Scroll memberi lebih banyak XP", "Gem: lebih banyak dari stage, Ring Temple, dan kedua trial", "Martial Prodigy: pasti di kemenangan ke-30, dulu ke-50", "Quest Ring Temple: dipotong jadi setengah"],
+        en: ["Billionaire's Trial: about 20% less boss HP and 25% less enemy HP, new units deal more damage, and your other units are no longer nerfed", "Cosmic Trial: 25% less HP on everything", "Leveling: a lot faster, because fusing, food and XP Scrolls give more XP", "Gems: more from stages, the Ring Temple and the trials", "Martial Prodigy: guaranteed at 30 wins, down from 50", "Ring Temple quests: cut in half"],
+      } },
     { waktu: "2026-12-30T17:28:00Z", kode: ["6KCCU"],
       id: ["Patch cincin dan hadiah event", "Patch kecil 26 menit sesudah Update 3."],
       en: ["Ring and event reward patch", "A small patch 26 minutes after Update 3."],

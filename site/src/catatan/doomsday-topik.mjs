@@ -416,8 +416,8 @@ const raidsFarming = {
       id: "Beli semua makanan di toko gold setiap stoknya terisi. Pemain menyebut stoknya kembali tiap 3 jam, dan memborong semuanya cukup untuk membawa satu unit dari level 1 ke sekitar 42 sampai 50.",
       en: "Buy all the food in the gold shop every time it restocks. Players say that is every 3 hours, and buying everything takes one unit from level 1 to about 42 to 50.",
       butir: {
-        id: ["Fuse, tombol baru di bawah Feed: korbankan unit lain untuk XP. Satu pemain bilang 3 sampai 4 Deceiver cukup untuk satu Mythic.", "Nyalakan Auto Sell untuk unit di bawah Mythic supaya gold-nya terus masuk.", "Sambil menunggu, ulang raid. Unit yang ikut bermain mendapat 650 Unit XP di Dustfall District Stage 5 dan 730 di Stage 6."],
-        en: ["Fuse, a new button under Feed: turn other units into XP. One player says 3 to 4 Deceivers are enough for one Mythic.", "Turn on Auto Sell for units below Mythic so gold keeps coming in.", "While you wait, repeat raids. The units you bring earn 650 Unit XP on Dustfall District Stage 5 and 730 on Stage 6."],
+        id: ["Fuse, tombol baru di bawah Feed: korbankan unit lain untuk XP. Satu pemain bilang 3 sampai 4 Deceiver cukup untuk satu Mythic.", "Nyalakan Auto Sell untuk unit di bawah Mythic supaya gold-nya terus masuk.", "Sambil menunggu, ulang raid. Unit yang ikut bermain mendapat 650 Unit XP di Dustfall District Stage 5 dan 730 di Stage 6.", "Sesudah Update 3, developer menaikkan XP dari Fuse, makanan, dan XP Scroll. Hitungan pemain di atas lebih tua dari itu, jadi sekarang kamu butuh lebih sedikit."],
+        en: ["Fuse, a new button under Feed: turn other units into XP. One player says 3 to 4 Deceivers are enough for one Mythic.", "Turn on Auto Sell for units below Mythic so gold keeps coming in.", "While you wait, repeat raids. The units you bring earn 650 Unit XP on Dustfall District Stage 5 and 730 on Stage 6.", "After Update 3 the developer raised the XP from Fuse, food and XP Scrolls. The players' figures above are older than that, so you now need less."],
       } },
     { nama: n("Macro bawaan game", "The built-in macro"),
       id: "Game ini punya perekam macro sendiri di dalam match. Rekam satu kemenangan, lalu nyalakan Auto Replay supaya stage itu diulang otomatis.",
@@ -444,7 +444,7 @@ export const topik = [
     kartu: n("Unit Update 3, Lost Ring, dan trial Superior", "Update 3 units, Lost Rings and Superior's trial"),
     ringkas: n("Cara mendapat Martial Prodigy, 10 Lost Ring, Blind Justice, Cosmic Essence, dan Superior di Doomsday Defense.", "How to get Martial Prodigy, the 10 Lost Rings, Blind Justice, Cosmic Essence and Superior in Doomsday Defense."),
     utama: { posisi: 50, id: "New Year's Crate", en: "The New Year's Crate" },
-    fakta: [[n("Martial Prodigy", "Martial Prodigy"), n("2%, pasti di clear ke-50", "2%, guaranteed on clear 50")], [n("Cosmic Essence", "Cosmic Essence"), n("1 tiap 3 Cosmic Trial", "1 per 3 Cosmic Trials")], [n("Trial Superior", "Superior's trial"), n("6 quest", "6 quests")]],
+    fakta: [[n("Martial Prodigy", "Martial Prodigy"), n("2%, pasti di clear ke-30", "2%, guaranteed on clear 30")], [n("Cosmic Essence", "Cosmic Essence"), n("1 tiap 3 Cosmic Trial", "1 per 3 Cosmic Trials")], [n("Trial Superior", "Superior's trial"), n("6 quest", "6 quests")]],
   }),
   halaman("evolutions", "Evolutions", evolutions, {
     judul: n("Semua evolusi Doomsday Defense", "All Doomsday Defense evolutions"),
