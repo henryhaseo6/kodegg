@@ -26,15 +26,15 @@ export const reroll = {
 
 export const ujian = {
   judul: t("Ujian subclass: tempat dan aturannya", "Subclass trials: where they are and how they work"),
-  ket: t("Berlaku untuk keenam subclass. Langkah tiap ujian ada di bagian berikutnya. Dari pemain, 27 dan 28 Desember, sebelum New Beginnings merombak sebagian tempatnya.", "This applies to all six subclasses. The steps for each trial are in the next section. From players, 27 and 28 December, before New Beginnings remade some of these places."),
+  ket: t("Berlaku untuk kedelapan subclass. Langkah tiap ujian ada di bagian berikutnya. Dari pemain, ditambah kartu resmi untuk Occultist dan Visionary, diperbarui sesudah New Beginnings.", "This applies to all eight subclasses. The steps for each trial are in the next section. From players, plus the official cards for the Occultist and the Visionary, updated after New Beginnings."),
   baris: [
     {
       nama: t("Tempat tiap ujian", "Where each trial is"),
-      id: "Tiga ada di Grimwood (area pertama) dan tiga di Hollow Below.",
-      en: "Three are in the Grimwood (the first area) and three in the Hollow Below.",
+      id: "Empat ada di Grimwood (area pertama) dan empat di Hollow Below.",
+      en: "Four are in the Grimwood (the first area) and four in the Hollow Below.",
       butir: {
-        id: ["Berserker: Red Cairn, Grimwood, sesudah camp kedua", "Mistwalker: Pale Hedge, Grimwood", "Devourer: Hedgewood, Grimwood", "Paladin: Saintsmire, Hollow", "Stormslinger: The Stormbreak, Hollow", "Soulwarden: dulu Sunken Barrow, Hollow. Class-nya sudah diganti Grave Warden, dan Barrow King sudah dihapus"],
-        en: ["Berserker: Red Cairn, Grimwood, after the second camp", "Mistwalker: Pale Hedge, Grimwood", "Devourer: Hedgewood, Grimwood", "Paladin: Saintsmire, Hollow", "Stormslinger: The Stormbreak, Hollow", "Soulwarden: formerly Sunken Barrow, Hollow. The Grave Warden replaced the class, and the Barrow King is gone"],
+        id: ["Berserker: Red Cairn, Grimwood, sesudah camp kedua", "Mistwalker: Pale Hedge, Grimwood", "Devourer: Hedgewood, Grimwood", "Visionary: Painted House, Grimwood", "Paladin: Saintsmire, Hollow", "Stormslinger: The Stormbreak, Hollow", "Gravewarden: Sunken Yard, Hollow (dulu Sunken Barrow)", "Occultist: Sealed Level, Hollow"],
+        en: ["Berserker: Red Cairn, Grimwood, after the second camp", "Mistwalker: Pale Hedge, Grimwood", "Devourer: Hedgewood, Grimwood", "Visionary: Painted House, Grimwood", "Paladin: Saintsmire, Hollow", "Stormslinger: The Stormbreak, Hollow", "Gravewarden: Sunken Yard, Hollow (formerly the Sunken Barrow)", "Occultist: the Sealed Level, Hollow"],
       },
       foto: [g("trial-roads", "Kartu jalan bertanda TRIAL: The Saintsmire dan The Stormbreak", "Road cards marked TRIAL: The Saintsmire and The Stormbreak", true)],
     },

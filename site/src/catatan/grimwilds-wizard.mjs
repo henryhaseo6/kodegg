@@ -188,8 +188,8 @@ export const boss = {
     },
     {
       nama: "Oriel",
-      id: "Boss pertama di akhir zona pertama. Sable, saudaranya, menyusul di fight yang sama. Serangan areanya sering menghabisi summon Soulwarden dan pemain dengan HP kecil. Paladin paling mudah mengalahkannya.",
-      en: "The first boss at the end of the first zone. Sable, his brother, follows in the same fight. Oriel's area attacks often wipe out a Soulwarden's summons and anyone with little health. A Paladin has the easiest time here.",
+      id: "Boss pertama di akhir zona pertama. Sable, saudaranya, menyusul di fight yang sama. Serangan areanya sering menghabisi pemain dengan HP kecil. Paladin paling mudah mengalahkannya.",
+      en: "The first boss at the end of the first zone. Sable, his brother, follows in the same fight. Oriel's area attacks often take out anyone with little health. A Paladin has the easiest time here.",
       butir: {
         id: [
           "Dia dibantu Grim Huntsman, yang memanggil seekor serigala.",
@@ -366,7 +366,7 @@ export const belanja = {
       },
       foto: [g("oath-hollow-crown", "Oath of the Hollow Crown", "Oath of the Hollow Crown"), g("oath-blood", "Oath of Blood sesudah Christmas Update", "Oath of Blood after the Christmas Update")],
     },
-    { nama: t("Batas crit", "Crit caps"), id: "Di atas 100%, tambahan crit damage makin sedikit nilainya dan tidak pernah mencapai 175%. Crit chance juga menyusut nilainya di atas sekitar 35%, dan pemain menyebut batas akhirnya 55%. Dari Emerald Ring serta boon saja biasanya sudah cukup, jadi 10 Dex sudah banyak untuk hampir semua class.", en: "Past 100%, extra crit damage counts for less and never reaches 175%. Crit chance also counts for less above about 35%, and players put the final limit at 55%. Emerald Rings and boons usually get you there, so 10 Dex is plenty for almost every class." },
+    { nama: t("Batas crit", "Crit caps"), id: "Di atas 100%, tambahan crit damage makin sedikit nilainya dan tidak pernah mencapai 175%. Crit chance di atas 30% juga dihitung lebih sedikit dan tidak pernah mencapai 55%, menurut kartu stat di dalam game. Sejak New Beginnings tiap poin Dex memberi 0,5% crit chance, dulu 0,3%, jadi kamu butuh lebih sedikit Dex.", en: "Past 100%, extra crit damage counts for less and never reaches 175%. Crit chance past 30% counts for less too and never reaches 55%, according to the in-game stat card. Since New Beginnings each point of Dex gives 0.5% crit chance, up from 0.3%, so you need less Dex." },
     {
       nama: "Vow",
       id: "Vow menaikkan Dread. Isi tiap vow ada di panduan umum. Pilihan ini dari seorang pemain Stormslinger, 22 Desember, dan dia menyebutnya pendapat pribadi.",
@@ -396,7 +396,7 @@ export const belanja = {
 
 export const subclass = {
   judul: t("Cara membuka subclass", "How to unlock the subclasses"),
-  ket: t("Menurut pemain: naikkan class dasarnya ke level 25, beli quest-nya di toko Rune (1.000 Rune untuk tiap subclass), lalu kalahkan boss-nya dalam satu run Dread 25. Syarat ini dari pemain, bukan dari developer, dan ditulis sebelum New Beginnings merombak Red Cairn, Pale Hedge, dan Saintsmire.", "According to players: get the base class to level 25, buy the quest in the Rune shop (1,000 Runes for each subclass), then beat its boss on a Dread 25 run. These requirements come from players, not from the developer, and were written before New Beginnings remade the Red Cairn, the Pale Hedge and the Saintsmire."),
+  ket: t("Menurut pemain: naikkan class dasarnya ke level 25, beli quest-nya di toko Rune (1.000 Rune untuk tiap subclass), lalu kalahkan boss-nya dalam satu run Dread 25. Untuk Occultist dan Visionary syaratnya dari developer, sisanya dari pemain. New Beginnings merombak Red Cairn, Pale Hedge, dan Saintsmire, jadi pertarungan di sana bisa berbeda dari langkah di bawah.", "According to players: get the base class to level 25, buy the quest in the Rune shop (1,000 Runes for each subclass), then beat its boss on a Dread 25 run. For the Occultist and the Visionary the requirements come from the developer, the rest from players. New Beginnings remade the Red Cairn, the Pale Hedge and the Saintsmire, so the fights there may differ from the steps below."),
   baris: [
     {
       nama: "Devourer (Brawler)",
@@ -420,7 +420,9 @@ export const subclass = {
         ],
       },
     },
-    { nama: "Soulwarden (Wizard)", kelas: "soulwarden", id: "Class ini sudah diganti Grave Warden, dan boss ujiannya, Barrow King, sudah dihapus dan diganti boss baru. Developer belum menulis cara membuka Grave Warden.", en: "The Grave Warden has replaced this class, and its trial boss, the Barrow King, was removed and replaced with a new one. The developer has not said how to unlock the Grave Warden." },
+    { nama: "Gravewarden (Wizard)", kelas: "gravewarden", id: "Butuh Wizard level 25, quest-nya dari toko Rune, dan run di Dread 25 atau lebih. Ujiannya di Sunken Yard, Hollow Below. Boss lamanya, Barrow King, sudah diganti boss baru yang menurut pemain sangat sulit, jadi bawa tim. Soulwarden milikmu otomatis menjadi Gravewarden.", en: "You need a level 25 Wizard, its quest from the Rune shop and a run on Dread 25 or higher. The trial is the Sunken Yard in the Hollow Below. Its old boss, the Barrow King, was replaced by a new one that players call very hard, so bring a team. If you owned the Soulwarden, it turned into the Gravewarden automatically." },
+    { nama: "Occultist (Warlock)", kelas: "occultist", id: "Butuh Warlock level 25, The Sealed Summons, dan run di Dread 25 atau lebih. Di Sealed Level di Hollow Below kamu membangunkan tiga demon lewat tiga ruangan, lalu melawan semuanya di altar. Developer tidak menyarankan solo. Tiap ruangan dijelaskan di halaman Occultist.", en: "You need a level 25 Warlock, The Sealed Summons and a run on Dread 25 or higher. In the Sealed Level in the Hollow Below you wake three demons in three rooms, then fight them all at the altar. The developer does not recommend it solo. Each room is explained on the Occultist page." },
+    { nama: "Visionary (Bard)", kelas: "visionary", id: "Butuh Bard level 25, The Painted Summons (1.000 Rune), dan run di Dread 25 atau lebih. Di Painted House di Grimwood, kumpulkan cat merah, kuning, dan biru, lalu kalahkan pelukisnya. Ia kabur dua kali. Langkah dan gambarnya ada di halaman Visionary.", en: "You need a level 25 Bard, The Painted Summons (1,000 Runes) and a run on Dread 25 or higher. In the Painted House in Grimwood, collect the red, yellow and blue paint, then beat the painter. He runs off twice. The steps and pictures are on the Visionary page." },
     {
       nama: "Stormslinger (Ranger)",
       kelas: "stormslinger",

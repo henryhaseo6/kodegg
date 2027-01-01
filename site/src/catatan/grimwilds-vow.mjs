@@ -136,12 +136,12 @@ export const vow = {
         id: [
           "Stormslinger solo Dread 84: ganti Gilded Hunt dengan Thornhide II dan III, karena elite yang punya Dread affix terlalu berat. Yang pertama dilepas adalah Sharpened Fangs dan Bloodscent.",
           "Neqris (Ranger): lepas Bloodscent dan Grimwood Fog, isi dengan vow Eclipse.",
-          "Soulwarden Dread 80: tanpa Spoiled Supplies dan Troll's Toll.",
+          "Dread 80, dari pemain Soulwarden sebelum class itu diganti: tanpa Spoiled Supplies dan Troll's Toll.",
         ],
         en: [
           "Stormslinger, solo Dread 84: swap Gilded Hunt for Thornhide II and III, because elites with Dread affixes are too much. The first ones to drop are Sharpened Fangs and Bloodscent.",
           "Neqris (Ranger): drop Bloodscent and Grimwood Fog, and fill up with Eclipse vows.",
-          "Soulwarden at Dread 80: no Spoiled Supplies and no Troll's Toll.",
+          "Dread 80, from a Soulwarden player before that class was replaced: no Spoiled Supplies and no Troll's Toll.",
         ],
       },
     },

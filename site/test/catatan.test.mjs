@@ -210,8 +210,10 @@ test("Grimwilds: angka di Panduan sama di dua bahasa, termasuk perubahan Christm
   }
   // Satu bagian build per class, dan tiap build bilang apa yang berubah sesudah ditulis.
   const build = c.angka.filter((t) => t.soal === "kelas");
-  assert.deepEqual(build.map((t) => t.judul.en.split(" build")[0]), ["Warrior", "Rogue", "Mistwalker", "Berserker", "Paladin", "Ranger", "Stormslinger", "Wizard", "Soulwarden", "Priest", "Bard", "Brawler", "Devourer"]);
-  for (const t of build) assert.deepEqual(t.baris.filter((b) => b.nama.en === "Since the Christmas Update" || b.nama.en === "Race").length, 2, t.judul.en);
+  assert.deepEqual(build.map((t) => t.judul.en.split(" build")[0]), ["Warrior", "Rogue", "Mistwalker", "Berserker", "Paladin", "Ranger", "Stormslinger", "Wizard", "Gravewarden", "Priest", "Bard", "Visionary", "Warlock", "Occultist", "Brawler", "Devourer"]);
+  // Keempat class dari New Beginnings ditulis sesudah update itu, jadi tidak punya bagian "Since the Christmas Update".
+  const baru = ["gravewarden", "visionary", "warlock", "occultist"];
+  for (const t of build.filter((x) => !baru.includes(x.kelas.slug))) assert.deepEqual(t.baris.filter((b) => b.nama.en === "Since the Christmas Update" || b.nama.en === "Race").length, 2, t.judul.en);
   assert.match(baris("Stormslinger build", "Since the Christmas Update").en, /half mana/);
   const stat = c.angka.find((t) => t.judul.en === "Recommended stats for each class").baris;
   assert.deepEqual(stat.map((b) => b.nama), build.map((t) => t.kelas.nama), "ringkasan stat memuat class yang sama");
@@ -1084,6 +1086,16 @@ test("Wuthering Waves: ikon halaman topik ada berkasnya, dipakai semua, jumlahny
   // "Tacet Discords" bukan senjata Discord, dan tingkat bahan mengikuti keluarga yang disebut.
   assert.deepEqual(Object.keys(ikonTeks("Mech Core: Tacet Discords, LF ×29 and FF ×61. About 3 Shell Credits.")), ["Shell Credit", "LF", "FF"]);
   assert.equal(ikonTeks("Exoswarm Core: LF ×29").LF.nama, "LF Exoswarm Core");
+});
+
+test("Grimwilds: ikon skill di halaman class ada berkasnya, semuanya dipakai, dan jumlahnya pas dengan butirnya", async () => {
+  const { IKON, berkasIkon } = await import("../src/catatan/grimwilds-ikon.mjs"), sharp = (await import("sharp")).default, { readdirSync } = await import("node:fs");
+  const D = new URL("../public/assets/catatan/grimwilds-ikon/", import.meta.url), baris = catatanGame("grimwilds").angka.filter((a) => a.soal === "kelas").flatMap((a) => a.baris);
+  for (const b of baris) if (b.ikonButir) { assert.equal(b.ikonButir.length, b.butir.en.length, b.nama.en ?? b.nama); assert.ok(b.ikonButir.every((x) => x.length === 1), `${b.nama.en ?? b.nama}: tiap butir punya ikon`); }
+  const berkas = readdirSync(D).sort();
+  assert.deepEqual(berkas, IKON.map(berkasIkon).sort(), "semua ikon ada berkasnya");
+  assert.deepEqual([...new Set(baris.flatMap((b) => [...(b.pajang ?? []), ...(b.ikonButir ?? []).flat()]).map((x) => x.src.split("/").at(-1)))].sort(), berkas, "tak ada ikon yatim");
+  for (const x of berkas) { const m = await sharp(new URL(x, D).pathname).metadata(); assert.ok(m.width >= 42 && m.height >= 42, `${x}: ${m.width}x${m.height}`); }
 });
 
 test("Epic Seven: delapan halaman topik, tautannya ada, gambarnya pas, angkanya sama di dua bahasa", async () => {

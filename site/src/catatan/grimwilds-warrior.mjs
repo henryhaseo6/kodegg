@@ -589,13 +589,13 @@ export const warrior = {
       butir: {
         id: [
           "Untuk Warrior DPS, SinonPFS lebih suka Paladin, Rogue, dan Bard.",
-          "Untuk Warrior tank: Priest, Soulwarden, dan satu DPS. SinonPFS menghindari Stormslinger dan Berserker di sini.",
+          "Untuk Warrior tank: Priest dan satu DPS. Saran aslinya juga menyebut Soulwarden, yang sekarang menjadi Gravewarden. SinonPFS menghindari Stormslinger dan Berserker di sini.",
           "Pakai Defensive Strike kalau temanmu ditandai. Di turn berikutnya Taunt masih aktif, jadi Guard dan panen mana dari semua serangan itu.",
           "Trollhide Bulwark hampir wajib di party, supaya serangan datang ke kamu.",
         ],
         en: [
           "For a DPS Warrior, SinonPFS prefers Paladin, Rogue and Bard.",
-          "For a tank Warrior: Priest, Soulwarden and one DPS. SinonPFS avoids Stormslinger and Berserker here.",
+          "For a tank Warrior: a Priest and one DPS. The original advice also named the Soulwarden, which is now the Gravewarden. SinonPFS avoids Stormslinger and Berserker here.",
           "Use Defensive Strike when an ally is marked. On the next turn the Taunt is still active, so Guard and collect mana from all those attacks.",
           "Trollhide Bulwark is close to required in a party, so the attacks come to you.",
         ],
