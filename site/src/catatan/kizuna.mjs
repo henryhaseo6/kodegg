@@ -268,7 +268,7 @@ export default {
     en: ["Summarised from the announcements on the", "official Kizuna Discord"],
   },
   update: [
-    { waktu: "2026-12-31T20:02:50Z", besar: true, kode: [], url: "https://discord.com/channels/1534551286375120979/1534551290552516690/1588286332646461441",
+    { waktu: "2026-12-31T20:02:50Z", besar: true, kode: ["HAPPYNEWYEARS"], url: "https://discord.com/channels/1534551286375120979/1534551290552516690/1588286332646461441",
       id: ["Year of the Goat", "Kota baru dibuka di seberang sungai dari sekolah, bersama rc car, kite, dan stargazing. Musim dinginnya selesai, jadi surfing kembali."],
       en: ["Year of the Goat", "A new town opened across the river from the school, along with rc cars, kites and stargazing. Winter is over, so surfing is back."],
       rincian: {
