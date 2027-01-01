@@ -19,6 +19,7 @@
 // 1 Jan 2027: New Beginnings dan patch sesudahnya dari empat pesan #updates.
 // 1 Jan 2027 (siang UTC): halaman Warlock, Occultist, Visionary, dan Gravewarden (pengganti Soulwarden) dari #builds dan #questions sesudah
 // update itu, plus kartu resmi developer. Build kedua belas class lain lebih tua dari New Beginnings.
+// 1 Jan 2027 (sore UTC): patch 07:54 UTC di semua halaman yang kena, dan isi baru Gravewarden, Warlock, dan Occultist dari ekspor sampai 08:30 UTC.
 import { kartuStat } from "./grimwilds-stat-baru.mjs";
 import { g } from "./grimwilds-gambar.mjs";
 import { kelas, topik } from "./grimwilds-kelas.mjs";
@@ -40,9 +41,19 @@ export default {
       en: "Builds for 16 classes with skill trees, boons, gear and skill orders, including the Warlock, plus every subclass unlock.",
     },
   },
-  diperbarui: "2027-01-01T06:52:00Z",
+  diperbarui: "2027-01-01T08:52:00Z",
   // Penjelasan singkat untuk "Riwayat perubahan" di halamannya. `waktu` sama dengan `diperbarui` waktu editannya.
   revisi: [
+    { waktu: "2027-01-01T08:52:00Z", di: ["update"], id: "Ditambah: patch 1 Januari 2027 pukul 14.54 WIB, dengan Ground Pound yang baru, heal untuk Gravewarden, dan Arachnid Matriarch yang lebih lemah.", en: "Added: the patch of 1 January 2027 at 07:54 UTC, with the new Ground Pound, healing for the Gravewarden and a weaker Arachnid Matriarch." },
+    { waktu: "2027-01-01T08:52:00Z", di: ["gravewarden"], id: "Ditambah: build Black King dari musictheloves, cara bertahan sejak patch kedua, dan solo Dread 60. Dibetulkan: angka Mourning Guard, dan knight tidak lagi memberi lifesteal.", en: "Added: the Black King build by musictheloves, how to survive since the second patch, and a solo Dread 60 clear. Corrected: the Mourning Guard numbers, and knights no longer give lifesteal." },
+    { waktu: "2027-01-01T08:52:00Z", di: ["warlock"], id: "Ditambah: build Malice solo dari pairocoolducks dan dk1O3, teks keystone Never Silent, dan dua boon. Dibetulkan: nama boon Stubborn Dark.", en: "Added: the solo Malice build by pairocoolducks and dk1O3, the Never Silent keystone text and two boons. Corrected: the name of the Stubborn Dark boon." },
+    { waktu: "2027-01-01T08:52:00Z", di: ["occultist"], id: "Ditambah: aturan Humanity dan semua skill dari halaman class di dalam game, keenam pact, skill tree pertama, dan gambar ujiannya. Menggantikan laporan pemain yang lama.", en: "Added: the Humanity rules and every skill from the in-game class page, all six pacts, the first skill tree and pictures of the trial. These replace the older player reports." },
+    { waktu: "2027-01-01T08:52:00Z", di: ["brawler"], id: "Ditambah: Ground Pound, Earthshaker, dan Shake It Off sejak patch 1 Januari 2027.", en: "Added: Ground Pound, Earthshaker and Shake It Off since the 1 January 2027 patch." },
+    { waktu: "2027-01-01T08:52:00Z", di: ["rogue"], id: "Ditambah: sejak patch 1 Januari 2027, Backstab dari Stealth yang membunuh membuat build Coiled jalan lagi di turn yang sama.", en: "Added: since the 1 January 2027 patch, a Backstab from Stealth that kills lets a Coiled build go again." },
+    { waktu: "2027-01-01T08:52:00Z", di: ["mistwalker"], id: "Dibetulkan: Riposte sekarang menambah 400 threat, bukan 100, sejak patch 1 Januari 2027.", en: "Corrected: Riposte now adds 400 threat instead of 100, since the 1 January 2027 patch." },
+    { waktu: "2027-01-01T08:52:00Z", di: ["paladin"], id: "Dibetulkan: Dread Ward cuma menghapus separuh Holy Flame sejak patch 1 Januari 2027, tidak lagi semuanya.", en: "Corrected: Dread Ward only removes half of Holy Flame since the 1 January 2027 patch, no longer all of it." },
+    { waktu: "2027-01-01T08:52:00Z", di: ["stats"], id: "Ditambah: pembagian poin untuk Malice solo, dan heal Gravewarden yang sekarang naik dengan Int.", en: "Added: how to split points for solo Malice, and the Gravewarden's healing, which now grows with Int." },
+    { waktu: "2027-01-01T08:52:00Z", di: ["panduan"], id: "Ditambah: dua gear dari Arachnid Matriarch dan cara melewati fase Black Sun. Dibetulkan: Dread Ward dan HP Matriarch sesudah patch 1 Januari 2027.", en: "Added: two pieces of Arachnid Matriarch gear and how to get through the Black Sun phase. Corrected: Dread Ward and the Matriarch's health after the 1 January 2027 patch." },
     { waktu: "2027-01-01T06:52:00Z", di: ["races"], id: "Ditambah: halaman Ras, dengan peluang tiap ras, kelima varian Dustwing, ketiga varian Masquerader, dan Revenant yang baru.", en: "Added: the Race page, with the odds of every race, all five Dustwing variants, the three Masquerader variants and the new Revenant." },
     { waktu: "2027-01-01T06:52:00Z", di: ["stats"], id: "Ditambah: halaman Stat, dengan isi kelima stat, passive di 15 dan 35 poin, batas crit, dan pembagian poin untuk ke-16 class.", en: "Added: the Stat page, with what all five stats do, the passives at 15 and 35 points, the crit caps and how to split points on all 16 classes." },
     { waktu: "2027-01-01T06:52:00Z", di: ["bard"], id: "Ditambah: build support penuh dari 1 Januari, dan laporan pemain soal memilih beberapa teman sekaligus.", en: "Added: a full support build from 1 January, and player reports about targeting several allies at once." },
@@ -123,8 +134,8 @@ export default {
     {
       judul: { id: "Yang berubah di New Beginnings", en: "What changed in New Beginnings" },
       ket: {
-        id: "Dari pengumuman resmi update New Beginnings dan patch beberapa jam sesudahnya. Halaman Warlock, Occultist, Visionary, dan Gravewarden ditulis sesudah update ini. Kedua belas class lain ditulis sebelumnya, jadi cocokkan angkanya dengan yang kamu lihat di dalam game.",
-        en: "From the official announcements of the New Beginnings update and the patch a few hours later. The Warlock, Occultist, Visionary and Gravewarden pages were written after this update. The other twelve classes are older, so compare their numbers with what you see in the game.",
+        id: "Dari pengumuman resmi update New Beginnings dan dua patch di hari yang sama. Halaman Warlock, Occultist, Visionary, dan Gravewarden ditulis sesudah update ini. Kedua belas class lain ditulis sebelumnya, jadi cocokkan angkanya dengan yang kamu lihat di dalam game.",
+        en: "From the official announcements of the New Beginnings update and the two patches that followed the same day. The Warlock, Occultist, Visionary and Gravewarden pages were written after this update. The other twelve classes are older, so compare their numbers with what you see in the game.",
       },
       baris: [
         { nama: "Warlock", kelas: "warlock", id: "Class dasar baru, langsung bisa dimainkan. Ia memakai bayangan untuk bertahan dan chant untuk mengutuk musuh.", en: "A new base class you can play right away. It uses shadows to survive and chants to curse enemies." },
@@ -142,7 +153,7 @@ export default {
           foto: kartuStat,
         },
         { nama: { id: "Faith dan heal", en: "Faith and healing" }, id: "Faith healing 2% → 2,4% per poin. Heal dengan jumlah tetap dari skill tree, Oath, boon, dan gear sekarang ikut naik dengan Faith. Heal dari ras tidak.", en: "Faith healing 2% → 2.4% per point. Set-amount heals from skill trees, Oaths, boons and gear now grow with Faith. Race heals do not." },
-        { nama: "Dread Ward", id: "Sekarang cuma memotong Mark, Witchburn, dan Bleed jadi separuh. Dulu semuanya dihapus.", en: "It now only halves Marks, Witchburn and Bleed. It used to clear them." },
+        { nama: "Dread Ward", id: "Sekarang cuma memotong Mark, Witchburn, Bleed, dan Holy Flame jadi separuh. Dulu semuanya dihapus.", en: "It now only halves Marks, Witchburn, Bleed and Holy Flame. It used to clear them." },
         {
           nama: { id: "Dread affix dan boon", en: "Dread affixes and boons" },
           id: "Dua affix sudah diganti, dan tiga boon bekerja dengan cara baru.",
@@ -179,8 +190,55 @@ export default {
           id: "Banyak pertarungan dibuat ulang, jadi tips boss lama di panduan ini bisa sudah tidak cocok.",
           en: "Many fights were remade, so older boss tips in this guide may no longer fit.",
           butir: {
-            id: ["Arachnid Matriarch: gua dan pertarungan baru, dengan enam drop.", "The Undercoil dan Magister Vael: ada fase Black Sun, di mana satu hero membawa satu-satunya cahaya.", "The Saintsmire dan the Knell: map, gather, dan pertarungan baru.", "The Red Cairn: arena dan kru baru, dan Hrolf sekarang boss penuh.", "The Pale Hedge dibuat ulang dengan Lost Fencers, dan The Troll's Toll dibuat ulang dari nol.", "Wounded Elk: pertarungan baru.", "Barrow King: dihapus dan diganti boss yang sama sekali baru."],
-            en: ["Arachnid Matriarch: a new cave and fight, with six drops.", "The Undercoil and Magister Vael: a new Black Sun phase where one hero carries the only light.", "The Saintsmire and the Knell: a new map, gather and boss fight.", "The Red Cairn: a new arena and crew, and Hrolf is now a full boss.", "The Pale Hedge was remade with Lost Fencers, and The Troll's Toll was redone from scratch.", "Wounded Elk: a new fight.", "Barrow King: removed and replaced with an entirely new boss."],
+            id: ["Arachnid Matriarch: gua dan pertarungan baru, dengan enam drop. HP-nya turun 220 → 150 di patch kedua.", "The Undercoil dan Magister Vael: ada fase Black Sun, di mana satu hero membawa satu-satunya cahaya.", "The Saintsmire dan the Knell: map, gather, dan pertarungan baru.", "The Red Cairn: arena dan kru baru, dan Hrolf sekarang boss penuh.", "The Pale Hedge dibuat ulang dengan Lost Fencers, dan The Troll's Toll dibuat ulang dari nol.", "Wounded Elk: pertarungan baru.", "Barrow King: dihapus dan diganti boss yang sama sekali baru."],
+            en: ["Arachnid Matriarch: a new cave and fight, with six drops. The second patch cut its health 220 → 150.", "The Undercoil and Magister Vael: a new Black Sun phase where one hero carries the only light.", "The Saintsmire and the Knell: a new map, gather and boss fight.", "The Red Cairn: a new arena and crew, and Hrolf is now a full boss.", "The Pale Hedge was remade with Lost Fencers, and The Troll's Toll was redone from scratch.", "Wounded Elk: a new fight.", "Barrow King: removed and replaced with an entirely new boss."],
+          },
+        },
+        {
+          nama: { id: "Gear dari Arachnid Matriarch", en: "Arachnid Matriarch gear" },
+          id: "Dua gear-nya sudah terlihat di screenshot pemain. Angkanya dari kartu item.",
+          en: "Two pieces have shown up in player screenshots so far. The numbers are from the item cards.",
+          butir: {
+            id: [
+              "Shroud of Old Silk (armor Rare, tier III): +4% healing, +4% magic damage, +12 max HP, dan +8 max mana. Tiap turn-mu menambah satu lapis sutra, sampai 3.",
+              "Lapisan itu memotong serangan berikutnya 5% per lapis, lalu lepas. Di 3 lapis, penyerangnya juga terkena Webbed selama 1 turn.",
+              "The Matriarch's Needle (longsword Paladin, Rare, tier III): 14 base damage, +3% holy damage, dan +4 max HP.",
+              "Needle menandai musuh yang paling banyak melukai party. Di Zeal, pukulan pertamamu ke musuh itu menambah 2 Holy Flame. Di Aegis, serangan berikutnya 15% lebih lemah.",
+              "Needle bisa di-craft dari 500 Gold, 4 Iron, 2 Poison Sac, dan 1 Mother's Silk Gland.",
+              "Shroud di gambar adalah versi Dreadforged. Baris Grudgebreaker di kartunya memotong 10% damage dari musuh yang punya Dread affix.",
+            ],
+            en: [
+              "Shroud of Old Silk (Rare armor, tier III): +4% healing, +4% magic damage, +12 max health and +8 max mana. Each of your turns winds on a layer of silk, up to 3.",
+              "The next hit on you deals 5% less damage for each layer and tears them off. At 3 layers, the attacker is also Webbed for 1 turn.",
+              "The Matriarch's Needle (Paladin longsword, Rare, tier III): 14 base damage, +3% holy damage and +4 max health.",
+              "The Needle marks the enemy that hurt your party most. In Zeal, your first hit on it sets 2 more Holy Flame. In Aegis, its next attack deals 15% less damage.",
+              "You can craft the Needle from 500 Gold, 4 Iron, 2 Poison Sacs and 1 Mother's Silk Gland.",
+              "The Shroud in the picture is a Dreadforged copy. The Grudgebreaker line on its card cuts damage from enemies with a Dread affix by 10%.",
+            ],
+          },
+          foto: [g("matriarch-fight", "Arachnid Matriarch di guanya yang baru", "The Arachnid Matriarch in its new cave", true), g("matriarch-shroud", "Shroud of Old Silk", "Shroud of Old Silk", 300), g("matriarch-needle", "The Matriarch's Needle", "The Matriarch's Needle", 420)],
+        },
+        {
+          nama: { id: "Fase Black Sun Magister Vael (Dread 45+)", en: "Magister Vael's Black Sun phase (Dread 45+)" },
+          id: "Banyak pemain mandek di fase lentera ini. Langkahnya dirangkum dari jawaban mereka di Discord.",
+          en: "Many players get stuck on this lantern phase. The steps are put together from their answers on Discord.",
+          langkah: {
+            id: [
+              "Ambil lenteranya dan bawa ke salah satu dari tiga rantai. Lentera membuatmu lambat, jadi pilih rantai yang dekat dengan pilar yang masih berdiri.",
+              "Hindari serangan di jalan. Kalau kena, lenteranya jatuh dan harus kamu ambil lagi.",
+              "Berlindung di balik pilar setiap kali Vael memakai ultimate.",
+              "Di rantai, tetap berdiri di dalam lingkaran sambil memegang lentera sampai rantainya putus. Kalau kamu keluar, progresnya mungkin mulai lagi dari awal, kata pemain yang menang.",
+              "Ulangi sampai ketiga rantai putus.",
+              "Sesudah itu, lempar lenteranya ke Vael dari depan. Kamu pasti kena satu serangan saat itu, kata seorang pemain.",
+            ],
+            en: [
+              "Pick up the lantern and carry it to one of the three chains. The lantern slows you down, so choose a chain close to a pillar that is still standing.",
+              "Dodge attacks on the way. If you get hit, you drop the lantern and have to pick it up again.",
+              "Hide behind a pillar whenever Vael uses his ultimate.",
+              "At the chain, stay inside the circle and keep holding the lantern until the chain breaks. If you step out, the progress may start over, says a player who won.",
+              "Repeat until all three chains are broken.",
+              "Then throw the lantern at Vael from the front. You will take one hit when you do, says one player.",
+            ],
           },
         },
         { nama: { id: "Fitur lain", en: "Other features" }, id: "Fishing dirombak total. Stewpot berisi 84 makanan yang efeknya bertahan sepanjang satu zone. Arachnophobia mode mengubah laba-laba jadi bebek.", en: "Fishing was reworked entirely. The Stewpot has 84 meals that last the whole zone. Arachnophobia mode turns spiders into ducks." },
@@ -359,6 +417,9 @@ export default {
       { nama: "DPS Priest", kelas: ["priest"], oleh: "otoerqotoroyo", waktu: "2026-12", url: "https://discord.com/channels/1487106852025270385/1582674624557228072", id: "Priest yang menyerang tapi tetap bisa menyembuhkan", en: "an attacking Priest that can still heal" },
       { nama: "Healing Priest", kelas: ["priest"], oleh: "girolon", waktu: "2026-12", url: "https://discord.com/channels/1487106852025270385/1577403650098073752", id: "Priest penyembuh, dengan urutan boon dan gear", en: "healing Priest with boon and gear order" },
       { nama: "warlock 2027", kelas: ["warlock", "occultist"], oleh: "kkinouee", waktu: "2026-12", url: "https://discord.com/channels/1487106852025270385/1588335201371562195", id: "Warlock solo dengan bayangan, skill tree dan kesembilan oath-nya", en: "a solo shadow Warlock with its skill tree and all nine oaths" },
+      { nama: "Warlock malice build", kelas: ["warlock"], oleh: "pairocoolducks", waktu: "2027-01", url: "https://discord.com/channels/1487106852025270385/1588446631966285956", id: "Malice solo sampai Dread 20 dengan 0 Con", en: "solo Malice up to Dread 20 with 0 Con" },
+      { nama: "Malice Warlock Solo", kelas: ["warlock"], oleh: "dk1O3", waktu: "2027-01", url: "https://discord.com/channels/1487106852025270385/1588438073421733918", id: "Malice solo dengan lifesteal secepatnya", en: "solo Malice with lifesteal as early as possible" },
+      { nama: "Gravewarden Build (THE BLACK KING)", kelas: ["gravewarden"], oleh: "musictheloves", waktu: "2027-01", url: "https://discord.com/channels/1487106852025270385/1588432197168406682", id: "satu pukulan besar Black King, dengan gear dan boon", en: "one huge Black King hit, with gear and boons" },
       { nama: "The vision for visionary.", kelas: ["visionary"], oleh: "Humphrey", waktu: "2026-12", url: "https://discord.com/channels/1487106852025270385/1588338924374331633", id: "Visionary hybrid, dari pemain yang mencobanya sebelum rilis", en: "a hybrid Visionary by a player who tried it before release" },
       { nama: "Gravewarden 101", kelas: ["gravewarden"], oleh: "NAVlGATOR", waktu: "2026-12", url: "https://discord.com/channels/1487106852025270385/1588342634416570568", id: "semua knight dan general Gravewarden, dengan urutan skill tree", en: "every Gravewarden knight and general, with a skill tree order" },
       { nama: "Berserker 102", kelas: ["berserker"], oleh: "kapk77", waktu: "2026-12", url: "https://discord.com/channels/1487106852025270385/1579698371436879943", id: "Berserker solo dan party", en: "solo and party Berserker" },
@@ -381,6 +442,13 @@ export default {
     en: ["Summarised from the announcements on the", "official Grimwilds Discord"],
   },
   update: [
+    { waktu: "2027-01-01T07:54:17Z", kode: [], url: "https://discord.com/channels/1487106852025270385/1581342366084767794/1588465375392309249",
+      id: ["Ground Pound baru dan heal untuk Gravewarden", "Patch kedua sesudah New Beginnings, lima jam sesudah yang pertama. Brawler dapat jawaban untuk kelompok musuh, dan Gravewarden punya heal sendiri. Tanpa kode baru."],
+      en: ["A new Ground Pound and healing for the Gravewarden", "The second patch after New Beginnings, five hours after the first. The Brawler gets an answer to groups, and the Gravewarden has its own healing. No new code."],
+      rincian: {
+        id: ["Brawler, Ground Pound: menghabiskan semua Momentum, damage dasar 6,5 → 10, ditambah 1,5 per Momentum", "Brawler, Ground Pound: menghabiskan 3 Momentum atau lebih memberi Daze ke semua yang kena, dan tetap mengisi 1 Momentum per musuh", "Brawler, Earthshaker: Ground Pound selalu memberi Daze", "Brawler, Shake It Off: menghabiskan 3 Momentum atau lebih menyembuhkan 6% per Momentum dari damage yang kamu terima sejak heal terakhirnya, 30% di 5 Momentum", "Rogue, Coiled Strike: kalau Backstab dari Stealth membunuh, kamu tetap di Stealth, stack-mu tidak hilang, dan kamu jalan lagi", "Mistwalker, Riposte: threat 100 → 400", "Gravewarden, Soul Pull: menyembuhkanmu 5% max HP", "Gravewarden, Soul Thread: menyembuhkan teman terlemah 5% max HP", "Gravewarden, Wisps: tiap cakaran menyembuhkanmu 1%", "Gravewarden: ketiga heal itu naik dengan Int, dan knight tidak lagi memberimu lifesteal", "Mourning Guard, Raise: party menerima 15% → 25% lebih sedikit damage", "Mourning Guard, Halberd Cut: 3 → 4 damage, dan melemahkan 10% → 20%", "Mourning Guard, Vigil: serangan berikutnya 30% → 50% lebih lemah, balasannya 5 → 10, mana 8 → 6", "Arachnid Matriarch: HP 220 → 150", "Dread Ward: cuma menghapus separuh Holy Flame, bukan semuanya", "Perbaikan: kamera lebih baik di fight Omen of Death, dan tidak lagi berada di balik dinding di fight pohon penyihir", "Perbaikan: kepala Murkwyrm melepasmu waktu tenggelam", "Perbaikan: Coiled sekarang menampilkan bonus yang benar, 20% per stack, bukan 25%"],
+        en: ["Brawler, Ground Pound: spends all your Momentum, base damage 6.5 → 10, plus 1.5 per Momentum", "Brawler, Ground Pound: spending 3 or more Momentum Dazes everyone it hits, and it still builds 1 Momentum per enemy hit", "Brawler, Earthshaker: Ground Pound now always Dazes", "Brawler, Shake It Off: spending 3 or more Momentum heals 6% per Momentum of the damage you took since its last heal, 30% at 5 Momentum", "Rogue, Coiled Strike: if a Backstab from Stealth kills, you stay in Stealth, keep your stacks and go again", "Mistwalker, Riposte: threat 100 → 400", "Gravewarden, Soul Pull: heals you for 5% of your max health", "Gravewarden, Soul Thread: heals your weakest teammate for 5% of their max health", "Gravewarden, Wisps: each claw heals you for 1%", "Gravewarden: all three heals grow with Intelligence, and minions no longer give you lifesteal", "Mourning Guard, Raise: the party takes 15% → 25% less damage", "Mourning Guard, Halberd Cut: 3 → 4 damage, and weakens by 10% → 20%", "Mourning Guard, Vigil: the next hit is 30% → 50% weaker, strikes back for 5 → 10, mana 8 → 6", "Arachnid Matriarch: health 220 → 150", "Dread Ward: only removes half of Holy Flame instead of all of it", "Fixed: a better camera in the Omen of Death fight, and it no longer ends up behind a wall in the witch tree fight", "Fixed: Murkwyrm heads let go of you when they sink", "Fixed: Coiled shows the right bonus, 20% per stack instead of 25%"],
+      } },
     { waktu: "2027-01-01T02:37:06Z", diumumkan: "2027-01-01T02:35:14Z", kode: [], url: "https://discord.com/channels/1487106852025270385/1581342366084767794/1588385081326829780",
       id: ["General Grave Warden dan heal diperkuat", "Patch beberapa jam sesudah New Beginnings. Kodenya NewYears, tanpa batas waktu."],
       en: ["Stronger Grave Warden generals and healing", "A patch a few hours after New Beginnings. The code is NewYears, with no end date."],

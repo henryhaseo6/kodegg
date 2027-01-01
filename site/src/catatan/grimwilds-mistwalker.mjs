@@ -606,18 +606,18 @@ export const mistwalker = {
       butir: {
         id: [
           "Pasang Haunt ke musuh yang paling berbahaya, dan jaga Mist tetap tebal.",
-          "Riposte jarang terpicu karena musuh menyerang orang lain. Pakai terutama untuk crit damage dari Oath of the Salle.",
+          "Sebelum patch 1 Januari 2027 Riposte jarang terpicu di party, karena musuh menyerang orang lain. Sekarang Riposte menambah 400 threat, bukan 100, supaya musuh lebih sering memilih kamu. Di party besar, pastikan kamu siap menerima serangan itu.",
           "Hindari teman yang memakai taunt. Priest dan Paladin tanpa taunt cocok, dan duo dengan Stormslinger menamatkan Dread 84 sebelum Christmas Update.",
-          "Berdua, Rogue adalah teman yang baik: Riposte menambah 100 threat ke kamu, sedangkan Stealth menurunkan threat Rogue sebesar 35.",
+          "Berdua, Rogue adalah teman yang baik: Riposte menambah 400 threat ke kamu, sedangkan Stealth menurunkan threat Rogue sebesar 35.",
           "Shrouding untuk menarik teman dari serangan mematikan. Wide Shroud membuatnya lebih murah.",
           "Satu jenis Wyrmkin saja per party, karena dua cuaca yang berbeda cuma bekerja setengahnya.",
           "Tree party Didi tetap memakai Fencer's Rhythm. Shepherd of Mist di kanan adalah pilihan support, dan jarang dipakai.",
         ],
         en: [
           "Put Haunt on the most dangerous enemy, and keep the Mist thick.",
-          "Riposte seldom goes off because enemies attack someone else. Use it mainly for the crit damage from the Oath of the Salle.",
+          "Before the 1 January 2027 patch Riposte seldom went off in a party, because enemies attacked someone else. It now adds 400 threat instead of 100, so enemies should pick you more often. In a big party, make sure you are ready to take those attacks.",
           "Avoid allies who taunt. A Priest and a Paladin without taunt fit well, and a duo with a Stormslinger cleared Dread 84 before the Christmas Update.",
-          "As a duo, a Rogue is a good partner: Riposte adds 100 threat to you, while Stealth lowers the Rogue's by 35.",
+          "As a duo, a Rogue is a good partner: Riposte adds 400 threat to you, while Stealth lowers the Rogue's by 35.",
           "Use Shrouding to pull an ally out of a deadly attack. Wide Shroud makes it cheaper.",
           "Bring only one kind of Wyrmkin per party, because two different weathers each work at half strength.",
           "Didi's party tree still uses Fencer's Rhythm. Shepherd of Mist on the right is the support option, and few people use it.",
