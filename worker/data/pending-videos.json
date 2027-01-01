@@ -538,6 +538,296 @@
   },
   {
     "platform": "ROBLOX",
+    "id": "basketballzero",
+    "name": "Basketball Zero",
+    "displayName": "[🎆NEW YEARS] Basketball: Zero",
+    "slug": "basketball-zero",
+    "players": 6215,
+    "redeemNote": {
+      "en": "To claim codes in Basketball: Zero, you must join the Current. community.",
+      "links": [
+        {
+          "label": "Current.",
+          "url": "https://www.roblox.com/communities/34852864/Current#!/about"
+        }
+      ],
+      "kind": "syarat"
+    },
+    "alias": null,
+    "rank": 6215,
+    "newCodes": [
+      {
+        "code": "15happynewyears",
+        "reward": "",
+        "denSejak": "2027-01-01T21:38:12.168Z",
+        "firstSeenAt": "2027-01-01T23:01:45.453Z",
+        "lemah": true,
+        "date": "2027-01-01T21:38:12.168Z"
+      },
+      {
+        "code": "happynewyears",
+        "reward": "",
+        "denSejak": "2027-01-01T21:38:12.168Z",
+        "firstSeenAt": "2027-01-01T23:01:45.453Z",
+        "lemah": true,
+        "date": "2027-01-01T21:38:12.168Z"
+      }
+    ],
+    "activeCount": 9,
+    "fetchedAt": "2027-01-01T23:01:45.453Z",
+    "kodeResmi": [],
+    "allCodes": [
+      "15GRINCH",
+      "WINTERPASS",
+      "15WINTERPASS",
+      "GHOUL",
+      "15GHOUL",
+      "15LUH",
+      "15FALL",
+      "15happynewyears",
+      "happynewyears",
+      "Grinch"
+    ],
+    "displayCodes": [
+      {
+        "code": "15happynewyears",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "happynewyears",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "15GRINCH",
+        "reward": "20 Lucky Spins, 50,000 Cash",
+        "isNew": false
+      },
+      {
+        "code": "WINTERPASS",
+        "reward": "10 Lucky Spins, 10,000 Cash",
+        "isNew": false
+      },
+      {
+        "code": "15WINTERPASS",
+        "reward": "10 Lucky Spins, 50,000 Cash",
+        "isNew": false
+      },
+      {
+        "code": "GHOUL",
+        "reward": "10 Lucky Spins, 10,000 Cash",
+        "isNew": false
+      },
+      {
+        "code": "15GHOUL",
+        "reward": "10 Lucky Spins, 50,000 Cash",
+        "isNew": false
+      },
+      {
+        "code": "15LUH",
+        "reward": "10 Lucky Spins, 50,000 Cash",
+        "isNew": false
+      },
+      {
+        "code": "15FALL",
+        "reward": "50K, 10 Lucky Spins",
+        "isNew": false
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "15happynewyears",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "happynewyears",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "15GRINCH",
+        "reward": "20 Lucky Spins, 50,000 Cash",
+        "isNew": false
+      },
+      {
+        "code": "WINTERPASS",
+        "reward": "10 Lucky Spins, 10,000 Cash",
+        "isNew": false
+      },
+      {
+        "code": "15WINTERPASS",
+        "reward": "10 Lucky Spins, 50,000 Cash",
+        "isNew": false
+      },
+      {
+        "code": "GHOUL",
+        "reward": "10 Lucky Spins, 10,000 Cash",
+        "isNew": false
+      },
+      {
+        "code": "15GHOUL",
+        "reward": "10 Lucky Spins, 50,000 Cash",
+        "isNew": false
+      }
+    ]
+  },
+  {
+    "platform": "ROBLOX",
+    "id": "anime-expeditions",
+    "name": "Anime Expeditions",
+    "displayName": "[UPDATE 6.0❄️] Anime Expeditions",
+    "slug": "anime-expeditions",
+    "players": 5481,
+    "redeemNote": {
+      "en": "To use codes in Anime Expeditions, you must first reach Level 25.",
+      "links": [],
+      "kind": "syarat"
+    },
+    "alias": null,
+    "rank": 5481,
+    "newCodes": [
+      {
+        "code": "letitsnow",
+        "reward": "100 Trait RR",
+        "date": "2026-12-31T15:55:14.729Z",
+        "firstSeenAt": "2026-12-31T16:01:47.779Z"
+      },
+      {
+        "code": "staygoldsunshine",
+        "reward": "500 Snowflakes, 50 Trait RR",
+        "date": "2026-12-31T15:55:14.115Z",
+        "denSejak": "2026-12-31T10:56:54.524Z",
+        "firstSeenAt": "2026-12-31T11:01:42.840Z"
+      },
+      {
+        "code": "winterishere",
+        "reward": "100 Trait RR, 20 Equipment RR, 20 Stat RR",
+        "date": "2026-12-31T15:55:13.263Z",
+        "denSejak": "2026-12-31T10:56:54.524Z",
+        "firstSeenAt": "2026-12-31T11:01:42.840Z"
+      },
+      {
+        "code": "happynewyear",
+        "reward": "250 Trait Crystals and 500 Snowflakes",
+        "denSejak": "2027-01-01T22:59:26.110Z",
+        "firstSeenAt": "2027-01-01T23:01:45.453Z",
+        "date": "2027-01-01T22:59:26.110Z"
+      }
+    ],
+    "activeCount": 10,
+    "fetchedAt": "2027-01-01T23:01:45.453Z",
+    "kodeResmi": [],
+    "allCodes": [
+      "letitsnow",
+      "staygoldsunshine",
+      "winterishere",
+      "Winterbreak",
+      "animeexpectations",
+      "sorryforrestarting",
+      "sevengardens",
+      "levelzero",
+      "happyhalloween",
+      "happynewyear"
+    ],
+    "displayCodes": [
+      {
+        "code": "happynewyear",
+        "reward": "250 Trait Crystals and 500 Snowflakes",
+        "isNew": true
+      },
+      {
+        "code": "letitsnow",
+        "reward": "100 Trait RR",
+        "isNew": true
+      },
+      {
+        "code": "staygoldsunshine",
+        "reward": "500 Snowflakes, 50 Trait RR",
+        "isNew": true
+      },
+      {
+        "code": "winterishere",
+        "reward": "100 Trait RR, 20 Equipment RR, 20 Stat RR",
+        "isNew": true
+      },
+      {
+        "code": "Winterbreak",
+        "reward": "150 Trait RRs",
+        "isNew": false
+      },
+      {
+        "code": "animeexpectations",
+        "reward": "150 Trait RRs",
+        "isNew": false
+      },
+      {
+        "code": "sorryforrestarting",
+        "reward": "200 Trait Crystals",
+        "isNew": false
+      },
+      {
+        "code": "sevengardens",
+        "reward": "50 Trait Crystals",
+        "isNew": false
+      },
+      {
+        "code": "levelzero",
+        "reward": "100 Trait Crystals and 2,500 Gems",
+        "isNew": false
+      },
+      {
+        "code": "happyhalloween",
+        "reward": "750 Candy Corns, 150 Trait Crystals, 20 Equipment Rerolls, 10 Equipment Locks, and 10 Stat Locks",
+        "isNew": false
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "happynewyear",
+        "reward": "250 Trait Crystals and 500 Snowflakes",
+        "isNew": true
+      },
+      {
+        "code": "letitsnow",
+        "reward": "100 Trait RR",
+        "isNew": true
+      },
+      {
+        "code": "staygoldsunshine",
+        "reward": "500 Snowflakes, 50 Trait RR",
+        "isNew": true
+      },
+      {
+        "code": "winterishere",
+        "reward": "100 Trait RR, 20 Equipment RR, 20 Stat RR",
+        "isNew": true
+      },
+      {
+        "code": "Winterbreak",
+        "reward": "150 Trait RRs",
+        "isNew": false
+      },
+      {
+        "code": "animeexpectations",
+        "reward": "150 Trait RRs",
+        "isNew": false
+      },
+      {
+        "code": "sorryforrestarting",
+        "reward": "200 Trait Crystals",
+        "isNew": false
+      },
+      {
+        "code": "sevengardens",
+        "reward": "50 Trait Crystals",
+        "isNew": false
+      }
+    ]
+  },
+  {
+    "platform": "ROBLOX",
     "id": "facecard-makeup-showdown",
     "name": "Facecard: Makeup Showdown",
     "displayName": "[❄️] Facecard: Makeup Showdown",
