@@ -621,6 +621,222 @@
   },
   {
     "platform": "ROBLOX",
+    "id": "shinobi-origins",
+    "name": "Shinobi Origins",
+    "displayName": "[CHRISTMAS🎄] Shinobi Origins",
+    "slug": "shinobi-origins",
+    "players": 6529,
+    "redeemNote": {
+      "en": "You must join the Anime Core Studio group on Roblox. Since Update 1, codes only work for its members.",
+      "id": "Kamu harus bergabung dengan grup Roblox Anime Core Studio. Sejak Update 1, kode hanya bisa dipakai anggotanya.",
+      "links": [
+        {
+          "label": "Anime Core Studio",
+          "url": "https://www.roblox.com/communities/175661976"
+        }
+      ]
+    },
+    "alias": null,
+    "rank": 6529,
+    "newCodes": [
+      {
+        "code": "90KLIKES",
+        "reward": "70 spins",
+        "sejak": "2026-12-31T22:00:21.237Z",
+        "endsAt": "2027-01-02T22:00:21.237Z",
+        "resmi": true,
+        "date": "2026-12-31T22:00:21.237Z"
+      },
+      {
+        "code": "HAPPYNEWYEAR",
+        "reward": "100 Spins · 1 Hour of 2x Luck · 1 Hour of 2x Drops · Kuromu Chakra x3 · Stat Reset x1 · Skill Tree Reset x1 · 2x Mastery for 30 Minutes",
+        "sejak": "2027-01-01T03:00:07.399Z",
+        "endsAt": "2027-01-03T03:00:07.399Z",
+        "resmi": true,
+        "date": "2027-01-01T03:00:07.399Z"
+      }
+    ],
+    "activeCount": 37,
+    "fetchedAt": "2027-01-01T05:13:03.556Z",
+    "kodeResmi": [
+      "HAPPYNEWYEAR",
+      "90KLIKES",
+      "700KVISITS",
+      "100KMEMBERS",
+      "CANDYSHUTDOWN",
+      "SNOWY",
+      "MERRYCHRISTMAS",
+      "SNOWNOW",
+      "ICEKINGANDSANTA",
+      "LOVEYALL",
+      "10MVISITS",
+      "SHUTDOWNAGAIN",
+      "BUGFIX",
+      "THELASTSHUTDOWN",
+      "SUZANOAWAITED",
+      "UPDATE1",
+      "SANDVILLAGE",
+      "SRRYFORSHUTDOWN",
+      "SWALLOWLOVEU",
+      "1MGROUPMEMBERS",
+      "100KFAVORITES",
+      "10KLIKES",
+      "2MVISITS",
+      "1MVISITS",
+      "50KFAVORITES",
+      "550VISITS",
+      "LASTSHUTDOWN",
+      "400KVISITS",
+      "ALLBUGFIXES",
+      "BUGFIXES",
+      "SHUTDOWNSORRY",
+      "RELEASE",
+      "SHINOBI",
+      "SORRYFORSHUTDOWN",
+      "SORRYFORDELAY",
+      "STATSRESET",
+      "RESETTREE"
+    ],
+    "allCodes": [
+      "THELASTSHUTDOWN",
+      "SUZANOAWAITED",
+      "UPDATE1",
+      "SANDVILLAGE",
+      "SRRYFORSHUTDOWN",
+      "SWALLOWLOVEU",
+      "1MGROUPMEMBERS",
+      "100KFAVORITES",
+      "10KLIKES",
+      "2MVISITS",
+      "1MVISITS",
+      "50KFAVORITES",
+      "RELEASE",
+      "SHINOBI",
+      "SORRYFORSHUTDOWN",
+      "SORRYFORDELAY",
+      "STATSRESET",
+      "RESETTREE",
+      "550VISITS",
+      "LASTSHUTDOWN",
+      "400KVISITS",
+      "ALLBUGFIXES",
+      "BUGFIXES",
+      "SHUTDOWNSORRY",
+      "BUGFIX",
+      "10MVISITS",
+      "SNOWY",
+      "MERRYCHRISTMAS",
+      "SNOWNOW",
+      "ICEKINGANDSANTA",
+      "LOVEYALL",
+      "700KVISITS",
+      "100KMEMBERS",
+      "CANDYSHUTDOWN",
+      "HAPPYNEWYEAR",
+      "90KLIKES",
+      "SHUTDOWNAGAIN"
+    ],
+    "displayCodes": [
+      {
+        "code": "HAPPYNEWYEAR",
+        "reward": "100 Spins · 1 Hour of 2x Luck · 1 Hour of 2x Drops · Kuromu Chakra x3 · Stat Reset x1 · Skill Tree Reset x1 · 2x Mastery for 30 Minutes",
+        "isNew": true,
+        "endsAt": "2027-01-03T03:00:07.399Z"
+      },
+      {
+        "code": "90KLIKES",
+        "reward": "70 spins",
+        "isNew": true,
+        "endsAt": "2027-01-02T22:00:21.237Z"
+      },
+      {
+        "code": "700KVISITS",
+        "reward": "50 SPINS + 2X LUCK 30 MINS + 1 Hour 2x drop (yes 30 min added to you guys) + Kuromu Chakra + 15K CANDY CANES",
+        "isNew": false
+      },
+      {
+        "code": "100KMEMBERS",
+        "reward": "100 Spins + 15 Min of 2x Luck + 15 Min of 2x Drops + 10,000 Candy Canes",
+        "isNew": false
+      },
+      {
+        "code": "CANDYSHUTDOWN",
+        "reward": "30 Spins + 15 Min 2x Drop + 15K Candy + 1 Stat reset",
+        "isNew": false
+      },
+      {
+        "code": "SNOWY",
+        "reward": "1x Skill Tree Reset + 1x Stat Reset (your points) + 25,000 Candy Canes",
+        "isNew": false
+      },
+      {
+        "code": "MERRYCHRISTMAS",
+        "reward": "100 SPINS + 15 MIN 2X LUCK",
+        "isNew": false
+      },
+      {
+        "code": "SNOWNOW",
+        "reward": "30 SPINS",
+        "isNew": false
+      },
+      {
+        "code": "ICEKINGANDSANTA",
+        "reward": "2X DROP - 3 HOURS",
+        "isNew": false
+      },
+      {
+        "code": "LOVEYALL",
+        "reward": "2X XP 20 MINUTES",
+        "isNew": false
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "HAPPYNEWYEAR",
+        "reward": "100 Spins · 1 Hour of 2x Luck · 1 Hour of 2x Drops · Kuromu Chakra x3 · Stat Reset x1 · Skill Tree Reset x1 · 2x Mastery for 30 Minutes",
+        "isNew": true,
+        "endsAt": "2027-01-03T03:00:07.399Z"
+      },
+      {
+        "code": "90KLIKES",
+        "reward": "70 spins",
+        "isNew": true,
+        "endsAt": "2027-01-02T22:00:21.237Z"
+      },
+      {
+        "code": "700KVISITS",
+        "reward": "50 SPINS + 2X LUCK 30 MINS + 1 Hour 2x drop (yes 30 min added to you guys) + Kuromu Chakra + 15K CANDY CANES",
+        "isNew": false
+      },
+      {
+        "code": "100KMEMBERS",
+        "reward": "100 Spins + 15 Min of 2x Luck + 15 Min of 2x Drops + 10,000 Candy Canes",
+        "isNew": false
+      },
+      {
+        "code": "CANDYSHUTDOWN",
+        "reward": "30 Spins + 15 Min 2x Drop + 15K Candy + 1 Stat reset",
+        "isNew": false
+      },
+      {
+        "code": "SNOWY",
+        "reward": "1x Skill Tree Reset + 1x Stat Reset (your points) + 25,000 Candy Canes",
+        "isNew": false
+      },
+      {
+        "code": "MERRYCHRISTMAS",
+        "reward": "100 SPINS + 15 MIN 2X LUCK",
+        "isNew": false
+      },
+      {
+        "code": "SNOWNOW",
+        "reward": "30 SPINS",
+        "isNew": false
+      }
+    ]
+  },
+  {
+    "platform": "ROBLOX",
     "id": "anime-expeditions",
     "name": "Anime Expeditions",
     "displayName": "[UPDATE 6.0❄️] Anime Expeditions",
@@ -1773,6 +1989,151 @@
   },
   {
     "platform": "ROBLOX",
+    "id": "skyfront-military-flight-sim",
+    "name": "Skyfront: Military Flight Sim",
+    "displayName": "[❄️] Skyfront: Military Flight Sim",
+    "slug": "skyfront-military-flight-sim",
+    "players": 1867,
+    "redeemNote": null,
+    "alias": null,
+    "rank": 1867,
+    "newCodes": [
+      {
+        "code": "2027",
+        "reward": "",
+        "denSejak": "2027-01-01T04:38:25.336Z",
+        "firstSeenAt": "2027-01-01T05:02:06.132Z",
+        "lemah": true,
+        "date": "2027-01-01T04:38:25.336Z"
+      }
+    ],
+    "activeCount": 5,
+    "fetchedAt": "2027-01-01T05:13:03.556Z",
+    "kodeResmi": [
+      "XMAS",
+      "NUKE"
+    ],
+    "allCodes": [
+      "2027",
+      "LOWPASS",
+      "XMAS",
+      "NUKE",
+      "SKYFRONT"
+    ],
+    "displayCodes": [
+      {
+        "code": "2027",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "XMAS",
+        "reward": "$20,000 + 500 XP",
+        "isNew": false
+      },
+      {
+        "code": "NUKE",
+        "reward": "$20,000 + 500 XP",
+        "isNew": false
+      },
+      {
+        "code": "LOWPASS",
+        "reward": "",
+        "isNew": false
+      },
+      {
+        "code": "SKYFRONT",
+        "reward": "",
+        "isNew": false
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "2027",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "XMAS",
+        "reward": "$20,000 + 500 XP",
+        "isNew": false
+      },
+      {
+        "code": "NUKE",
+        "reward": "$20,000 + 500 XP",
+        "isNew": false
+      },
+      {
+        "code": "LOWPASS",
+        "reward": "",
+        "isNew": false
+      },
+      {
+        "code": "SKYFRONT",
+        "reward": "",
+        "isNew": false
+      }
+    ]
+  },
+  {
+    "platform": "ROBLOX",
+    "id": "the-phone",
+    "name": "THE PHONE",
+    "displayName": "THE PHONE 📞",
+    "slug": "the-phone",
+    "players": 1696,
+    "redeemNote": null,
+    "alias": null,
+    "rank": 1696,
+    "newCodes": [
+      {
+        "code": "THEPHONE2027",
+        "reward": "An exclusive New Year's chair + An exclusive New Year's title",
+        "sejak": "2026-12-31T21:18:47.604Z",
+        "endsAt": "2027-01-01T17:00:00Z",
+        "resmi": true,
+        "date": "2026-12-31T21:18:47.604Z"
+      }
+    ],
+    "activeCount": 2,
+    "fetchedAt": "2027-01-01T05:13:03.556Z",
+    "kodeResmi": [
+      "THEPHONE2027",
+      "10KLIKES"
+    ],
+    "allCodes": [
+      "THEPHONE2027",
+      "10KLIKES"
+    ],
+    "displayCodes": [
+      {
+        "code": "THEPHONE2027",
+        "reward": "An exclusive New Year's chair + An exclusive New Year's title",
+        "isNew": true,
+        "endsAt": "2027-01-01T17:00:00Z"
+      },
+      {
+        "code": "10KLIKES",
+        "reward": "",
+        "isNew": false
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "THEPHONE2027",
+        "reward": "An exclusive New Year's chair + An exclusive New Year's title",
+        "isNew": true,
+        "endsAt": "2027-01-01T17:00:00Z"
+      },
+      {
+        "code": "10KLIKES",
+        "reward": "",
+        "isNew": false
+      }
+    ]
+  },
+  {
+    "platform": "ROBLOX",
     "id": "land-or-die",
     "name": "Land or Die",
     "displayName": "Land or Die!🎄",
@@ -2241,6 +2602,107 @@
   },
   {
     "platform": "ROBLOX",
+    "id": "bus-explorer-indonesia",
+    "name": "Bus Explorer Indonesia",
+    "displayName": "Bus Explorer Indonesia",
+    "slug": "bus-explorer-indonesia",
+    "players": 880,
+    "redeemNote": null,
+    "alias": null,
+    "rank": 880,
+    "newCodes": [
+      {
+        "code": "PATCH30",
+        "reward": "",
+        "sejak": "2027-01-01T04:01:55.338Z",
+        "endsAt": "2027-01-27T16:59:59Z",
+        "resmi": true,
+        "date": "2027-01-01T04:01:55.338Z"
+      },
+      {
+        "code": "7900LIKE",
+        "reward": "",
+        "sejak": "2027-01-01T04:01:55.338Z",
+        "endsAt": "2027-01-27T16:59:59Z",
+        "resmi": true,
+        "date": "2027-01-01T04:01:55.338Z"
+      },
+      {
+        "code": "CHRISTMAS26",
+        "reward": "",
+        "sejak": "2027-01-01T04:01:55.338Z",
+        "endsAt": "2027-01-10T16:59:59Z",
+        "resmi": true,
+        "date": "2027-01-01T04:01:55.338Z"
+      }
+    ],
+    "activeCount": 4,
+    "fetchedAt": "2027-01-01T05:13:03.556Z",
+    "kodeResmi": [
+      "WELCOME",
+      "PATCH30",
+      "7900LIKE",
+      "CHRISTMAS26"
+    ],
+    "allCodes": [
+      "WELCOME",
+      "PATCH30",
+      "7900LIKE",
+      "CHRISTMAS26"
+    ],
+    "displayCodes": [
+      {
+        "code": "PATCH30",
+        "reward": "",
+        "isNew": true,
+        "endsAt": "2027-01-27T16:59:59Z"
+      },
+      {
+        "code": "7900LIKE",
+        "reward": "",
+        "isNew": true,
+        "endsAt": "2027-01-27T16:59:59Z"
+      },
+      {
+        "code": "CHRISTMAS26",
+        "reward": "",
+        "isNew": true,
+        "endsAt": "2027-01-10T16:59:59Z"
+      },
+      {
+        "code": "WELCOME",
+        "reward": "150M RP",
+        "isNew": false
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "PATCH30",
+        "reward": "",
+        "isNew": true,
+        "endsAt": "2027-01-27T16:59:59Z"
+      },
+      {
+        "code": "7900LIKE",
+        "reward": "",
+        "isNew": true,
+        "endsAt": "2027-01-27T16:59:59Z"
+      },
+      {
+        "code": "CHRISTMAS26",
+        "reward": "",
+        "isNew": true,
+        "endsAt": "2027-01-10T16:59:59Z"
+      },
+      {
+        "code": "WELCOME",
+        "reward": "150M RP",
+        "isNew": false
+      }
+    ]
+  },
+  {
+    "platform": "ROBLOX",
     "id": "unread",
     "name": "Unread",
     "displayName": "[🎆] Unread [DETECTIVE MYSTERY]",
@@ -2672,6 +3134,122 @@
       {
         "code": "yonsiupdatesoon",
         "reward": "250 Ghoul Points",
+        "isNew": false
+      }
+    ]
+  },
+  {
+    "platform": "ROBLOX",
+    "id": "ninja-time",
+    "name": "Ninja Time",
+    "displayName": "[Christmas🎄] Ninja Time",
+    "slug": "ninja-time",
+    "players": 490,
+    "redeemNote": null,
+    "alias": null,
+    "rank": 490,
+    "newCodes": [
+      {
+        "game": "ninja-time",
+        "gameName": "Ninja Time",
+        "source": "RoCodes.gg",
+        "sources": [
+          "RoCodes.gg"
+        ],
+        "sourceUrls": {
+          "RoCodes.gg": "https://rocodes.gg/codes/ninja-time"
+        },
+        "code": "HappyNewYearsEve!",
+        "date": "2027-01-01T04:11:23.566Z",
+        "verified": false,
+        "firstSeenAt": "2027-01-01T05:02:06.132Z",
+        "fetchedAt": "2027-01-01T05:02:06.132Z",
+        "reward": "100 Spins"
+      }
+    ],
+    "activeCount": 7,
+    "fetchedAt": "2027-01-01T05:13:03.556Z",
+    "kodeResmi": [],
+    "allCodes": [
+      "HappyNewYearsEve!",
+      "TragedyOfShuraku!",
+      "RinneganReworkSoon!",
+      "OneTailsChakraMode!",
+      "OneTailsStage2",
+      "HappyHolidays!",
+      "Onto2027!"
+    ],
+    "displayCodes": [
+      {
+        "code": "HappyNewYearsEve!",
+        "reward": "100 Spins",
+        "isNew": true
+      },
+      {
+        "code": "TragedyOfShuraku!",
+        "reward": "15 Spins",
+        "isNew": false
+      },
+      {
+        "code": "RinneganReworkSoon!",
+        "reward": "15 Spins",
+        "isNew": false
+      },
+      {
+        "code": "OneTailsChakraMode!",
+        "reward": "20 Spins",
+        "isNew": false
+      },
+      {
+        "code": "OneTailsStage2",
+        "reward": "15 Spins",
+        "isNew": false
+      },
+      {
+        "code": "HappyHolidays!",
+        "reward": "25 Spins",
+        "isNew": false
+      },
+      {
+        "code": "Onto2027!",
+        "reward": "25 Spins",
+        "isNew": false
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "HappyNewYearsEve!",
+        "reward": "100 Spins",
+        "isNew": true
+      },
+      {
+        "code": "TragedyOfShuraku!",
+        "reward": "15 Spins",
+        "isNew": false
+      },
+      {
+        "code": "RinneganReworkSoon!",
+        "reward": "15 Spins",
+        "isNew": false
+      },
+      {
+        "code": "OneTailsChakraMode!",
+        "reward": "20 Spins",
+        "isNew": false
+      },
+      {
+        "code": "OneTailsStage2",
+        "reward": "15 Spins",
+        "isNew": false
+      },
+      {
+        "code": "HappyHolidays!",
+        "reward": "25 Spins",
+        "isNew": false
+      },
+      {
+        "code": "Onto2027!",
+        "reward": "25 Spins",
         "isNew": false
       }
     ]
