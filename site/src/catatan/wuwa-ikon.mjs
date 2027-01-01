@@ -26,13 +26,14 @@ export const SENJATA = [
   "Moongazer's Sigil", "Verity's Handle", "Aether Strike", "Stonard",
   "Spectrum Blaster", "Static Mist", "Phasic Homogenizer", "The Last Dance", "Solar Flame", "Relativistic Jet",
   "Daybreaker's Spine", "Pulsation Bracer", "Celestial Spiral", "Abyss Surges", "Blazing Justice", "Hollow Mirage",
+  "Firstlight's Herald",
 ];
 export const ECHO = [
   "Polemos", "Hyvatia", "Voidwing Moth", "Nameless Explorer", "Impermanence Heron", "Reactor Husk", "Fallacy of No Return", "Sigillum", "Inferno Rider",
   "Reminiscence: Denia", "Calamity Effigy", "Reminiscence: Threnodian - Voidborne Construct",
   "Thousand-Puppet Pavilion", "Nightmare: Crownless", "Reminiscence: Suhsin the Inevitable", "Nightmare: Tempest Mephis", "Bell-Borne Geochelone",
   "Myriad Snare: Rustfire Chassis", "The False Sovereign", "Porcelain Picket", "Stone Picket", "Kernel Puppet: Grief", "Kernel Puppet: Fright",
-  "Lady of the Sea", "Twin Nova: Nebulous Cannon",
+  "Lady of the Sea", "Twin Nova: Nebulous Cannon", "Forbidden Bastion",
 ];
 export const SONATA = [
   "Thorns of Ambition", "Pact of Neonlight Leap", "Reel of Spliced Memories", "Moonlit Clouds", "Halo of Starry Radiance", "Rejuvenating Glow", "Trailblazing Star",
@@ -41,7 +42,7 @@ export const SONATA = [
   "Lamp of Nether Road", "Crown of Valor", "Gusts of Welkin", "Windward Pilgrimage", "Rite of Gilded Revelation", "Celestial Light",
 ];
 export const BAHAN = [
-  "Suncoveter's Reach", "Rimewisp", "Dreamless Feather", "Edelschnee",
+  "Suncoveter's Reach", "Rimewisp", "Dreamless Feather", "Edelschnee", "Flowborne Dream",
   "Cagebreaker's Slough", "Blood and Marrow", "To Tomorrow", "Burning Judgment", "Gemini Spore", "The Netherworld's Stare", "Our Choice", "Moss Amber", "Gold in Memory",
   "Dream of Stars", "We Who Question", "Forged Empyrean's Sigh", "Blade Blossom", "Redbell", "Solidarity's Loneflame", "Cloudperch Seed", "Skyward Glazed Heart", "Bloom of Hearkening", "Remnant of the Wheel", "Miasmic Branch", "Topological Confinement", "Nova", "Sentinel's Dagger", "Abyssal Husk", "Sliverglow Bloom", "Polygon Core", "Cadence Seed", ...KELUARGA.flatMap(([, t, f]) => t.map(f)),
   "Shell Credit", "Astrite", "Radiant Tide", "Forging Tide", "Lustrous Tide", "Waveplate", "Waveplate Crystal", "Premium Tuner", "Premium Sealed Tube",
@@ -51,7 +52,8 @@ export const slug = (s) => s.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/
  * Ikon senjata dan Echo untuk halaman Jingran (Thousandfold Deliverance, Thunderflare Dominion, Verdant Summit, Rustfire Chassis, The False Sovereign, dua Picket, dua Kernel Puppet) dipotong dari gambar di pengumuman resmi Kuro Games; baris pertama di bawah belum punya gambar resmi yang bisa dipotong.
  * Ikon untuk halaman Iuno (empat senjata, Lady of the Sea, Crown of Valor, Gusts of Welkin, Windward Pilgrimage, dan empat bahan) juga dipotong dari pengumuman resminya (5557 dan 3071).
  * Ikon untuk halaman Lynae: senjata, Suncoveter's Reach, Rimewisp, dan Dreamless Feather dari Resonator Review-nya (5616), Phasic Homogenizer dari 3790, Rite of Gilded Revelation dari 5044, dan empat tingkat Combustor dari gambar bahan WW Echoes di Discord resminya.
- * Ikon untuk halaman Luuk Herssen: tiga senjata dan Edelschnee dari Resonator Review-nya (5044), Waveworn Shard dan Exoswarm Pendant dari gambar bahan WW Echoes, dan Twin Nova: Nebulous Cannon dari screenshot pemain di Discord resminya. */
+ * Ikon untuk halaman Luuk Herssen: tiga senjata dan Edelschnee dari Resonator Review-nya (5044), Waveworn Shard dan Exoswarm Pendant dari gambar bahan WW Echoes, dan Twin Nova: Nebulous Cannon dari screenshot pemain di Discord resminya.
+ * Ikon untuk halaman Suisui: Firstlight's Herald dan Flowborne Dream dari Resonator Review-nya (5811), Forbidden Bastion dari gambar Echo WW Echoes di Discord resminya. */
 export const TANPA = [
   "Lustrous Razor", "Aureate Zenith", "Autumntrace", "Lamp of Nether Road",
   "The Last Dance", "Celestial Light",

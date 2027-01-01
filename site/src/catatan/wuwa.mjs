@@ -353,8 +353,9 @@ export default {
       "Sierra Buffalo's areas, the 4.0 events and rewards, pity rules, the Mechsuit, character builds, and when new codes appear.",
     ),
   },
-  diperbarui: "2027-01-01T15:42:00Z",
+  diperbarui: "2027-01-01T17:04:00Z",
   revisi: [
+    { waktu: "2027-01-01T17:04:00Z", di: ["panduan"], id: "Ditambah: halaman Suisui, berisi rotasi mudah, kenapa Energy Regen 260%, cara kerja heal-nya, tim dengan Hiyuki, Xuanling, dan Hsin, senjata murah, Echo, dan Resonance Chain.", en: "Added: a page for Suisui, with her easy rotation, why 260% Energy Regen matters, how her healing works, teams with Hiyuki, Xuanling and Hsin, cheap weapons, Echoes and Resonance Chain." },
     { waktu: "2027-01-01T15:42:00Z", di: ["panduan"], id: "Ditambah: halaman Luuk Herssen, berisi apakah dia masih layak dipakai, rotasi mudah dan alasannya, tim dengan Denia, Lynae, dan Sanhua, senjata pengganti, Echo, dan Resonance Chain.", en: "Added: a page for Luuk Herssen, with whether he is still worth using, his easy rotation and why it works, teams with Denia, Lynae and Sanhua, other weapons, Echoes and Resonance Chain." },
     { waktu: "2027-01-01T14:25:00Z", di: ["panduan"], id: "Ditambah di halaman Mornye: urutan main tiap tim, waktu Tune Break, Echo sementara, Endstate Matrix, dan banner berikutnya. Dikoreksi: Reactor Husk memberi 10% Energy Regen, jadi dengan Discord kamu butuh 24,2% dari substat.", en: "Added to the Mornye page: turn order for each team, Tune Break timing, temporary Echoes, Endstate Matrix and future banners. Corrected: Reactor Husk gives 10% Energy Regen, so with Discord you need 24.2% from substats." },
     { waktu: "2027-01-01T14:05:00Z", di: ["panduan"], id: "Ditambah: halaman Lynae, berisi rotasi mudah, cara memilih Tune Rupture atau Tune Strain, tim dengan Mornye, pengganti, senjata murah, Echo, dan Resonance Chain.", en: "Added: a page for Lynae, with the easy rotation, how to choose Tune Rupture or Tune Strain, teams with Mornye, replacements, cheap weapons, Echoes and Resonance Chain." },
@@ -608,7 +609,7 @@ export default {
     },
     {
       judul: t("Build karakter versi 4.0", "Character builds in version 4.0"),
-      ket: t("Ringkasan empat belas karakter yang sedang atau segera dapat banner, dan yang banyak ditanyakan. Build lengkap, rotasi, dan timnya ada di halaman masing-masing.", "A short look at fourteen characters who are on banner now or soon, or who players ask about most. Full builds, rotations and teams are on their own pages."),
+      ket: t("Ringkasan lima belas karakter yang sedang atau segera dapat banner, dan yang banyak ditanyakan. Build lengkap, rotasi, dan timnya ada di halaman masing-masing.", "A short look at fifteen characters who are on banner now or soon, or who players ask about most. Full builds, rotations and teams are on their own pages."),
       baris: [
         { nama: "Anna", kelas: "anna", id: "Sub-DPS Fusion untuk Aemeath, Suoming, dan Camellya. Pilih mode Tune yang sama dengan DPS utamamu. Senjata standar Cosmic Ripples sudah cukup.", en: "A Fusion sub-DPS for Aemeath, Suoming and Camellya. Match her Tune mode to your main DPS. The standard weapon Cosmic Ripples is enough." },
         { nama: "Mornye", kelas: "mornye", id: "Healer untuk tim Tune Rupture dan Tune Strain. Kejar Energy Regen 260%, dan pakai senjata 4★ Discord kalau tidak punya senjata khasnya.", en: "The healer for Tune Rupture and Tune Strain teams. Aim for 260% Energy Regen, and use the 4★ weapon Discord if you lack her signature." },
@@ -624,6 +625,7 @@ export default {
         { nama: "Iuno", kelas: "iuno", id: "Support Aero untuk Jingran dan Augusta, atau DPS utama bersama Lynae dan Mornye. Belum punya tanggal kembali. Sebagai support, senjata 4★ Aether Strike sudah cukup. Pakai Crown of Valor ×3 dengan set Aero ×2.", en: "An Aero support for Jingran and Augusta, or a main DPS with Lynae and Mornye. She has no return date yet. As a support, the 4★ weapon Aether Strike is enough. Use Crown of Valor ×3 with an Aero set ×2." },
         { nama: "Lynae", kelas: "lynae", id: "Sub-DPS Spectro untuk Aemeath, Qingxiao, Luuk Herssen, dan banyak DPS lain, paling kuat bersama Mornye. Belum punya tanggal kembali. Pakai Spectrum Blaster atau Static Mist, dengan Pact of Neonlight Leap ×5.", en: "A Spectro sub-DPS for Aemeath, Qingxiao, Luuk Herssen and many others, at her best with Mornye. She has no return date yet. Use Spectrum Blaster or Static Mist, with Pact of Neonlight Leap ×5." },
         { nama: "Luuk Herssen", kelas: "luuk-herssen", id: "DPS utama Spectro untuk tim Tune Strain, paling kuat bersama Denia dan Mornye. Belum punya tanggal kembali. Pakai Daybreaker's Spine atau Pulsation Bracer, dengan Rite of Gilded Revelation ×5.", en: "A Spectro main DPS for Tune Strain teams, at his best with Denia and Mornye. He has no return date yet. Use Daybreaker's Spine or Pulsation Bracer, with Rite of Gilded Revelation ×5." },
+        { nama: "Suisui", kelas: "suisui", id: "Healer Glacio untuk tim Negative Status, paling kuat bersama Hiyuki atau Yangyang: Xuanling. Belum punya tanggal kembali. Kejar Energy Regen 260%. Senjata 4★ Variation sudah cukup.", en: "A Glacio healer for Negative Status teams, at her best with Hiyuki or Yangyang: Xuanling. She has no return date yet. Aim for 260% Energy Regen. The 4★ weapon Variation is enough." },
       ],
     },
     {
