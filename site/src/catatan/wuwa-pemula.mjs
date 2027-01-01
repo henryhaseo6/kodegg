@@ -24,7 +24,7 @@ const isi = {
         ["New Voyage Login: hadiah login harian.", "New Voyage Login: rewards for logging in each day."],
         ["A New Voyage: hadiah untuk tiap kenaikan Union Level.", "A New Voyage: rewards as your Union Level goes up."],
         ["New Voyage Goals dan Gifts of New Adventure: hadiah dari target, Main Quest, dan Companion Story.", "New Voyage Goals and Gifts of New Adventure: rewards from goals, Main Quests and Companion Stories."],
-        ["New Voyage Aid: satu-satunya yang berbatas waktu. Isinya karakter pinjaman, bonus Union EXP, dan New Voyage Convene, banner tempat kamu memilih satu karakter limited lama seperti Iuno atau Phrolova. Beberapa pemain menyarankan melewatkannya kalau kamu tidak suka karakternya.", "New Voyage Aid: the only one with a time limit. It lends you a character, boosts Union EXP and opens New Voyage Convene, a banner where you choose one older limited character such as Iuno or Phrolova. Several players suggest skipping it unless you like the character."],
+        ["New Voyage Aid: satu-satunya yang berbatas waktu. Isinya karakter pinjaman, bonus Union EXP, dan New Voyage Convene, banner tempat kamu memilih satu karakter limited lama. Menurut dua pemain, pilihannya Cartethyia, Ciaccona, Zani, Phoebe, Augusta, Iuno, Phrolova, atau Brant. Beberapa pemain menyarankan melewatkannya kalau kamu tidak suka karakternya.", "New Voyage Aid: the only one with a time limit. It lends you a character, boosts Union EXP and opens New Voyage Convene, a banner where you choose one older limited character. Two players list the choices as Cartethyia, Ciaccona, Zani, Phoebe, Augusta, Iuno, Phrolova or Brant. Several players suggest skipping it unless you like the character."],
         ["Menurut pemain di Discord resminya, dari sini kamu juga mendapat Verina gratis serta pilihan karakter dan senjata 5★ standar. Untuk karakternya, mereka paling sering menyarankan Verina lagi.", "Players on the official Discord say these events also give you a free Verina and a choice of standard 5★ character and weapon. For the character, they most often suggest Verina again."],
       ],
     }),
@@ -41,6 +41,7 @@ const isi = {
         ["DPS utama: paling lama di lapangan dan memberi DMG terbesar. Rawat dia lebih dulu.", "Main DPS: on the field longest and deals the most DMG. Build them first."],
         ["Sub-DPS: masuk sebentar, memberi DMG, lalu memperkuat karakter berikutnya.", "Sub-DPS: comes in briefly, deals DMG, then buffs the next character."],
         ["Support: menyembuhkan dan memperkuat seluruh tim. Biasanya cukup dengan Energy Regen.", "Support: heals and buffs the whole team. Energy Regen is usually all they need."],
+        ["Attribute-nya tidak harus sama. Cocokkan cara kerjanya, misalnya mode Tune atau Negative Status yang sama. Pengecualiannya tim yang seluruh anggotanya Fusion bersama Lupa.", "Their Attributes do not have to match. Match how they work instead, such as the same Tune mode or Negative Status. The exception is an all-Fusion team with Lupa."],
       ],
     }),
     b("Cara bertarung yang perlu dikuasai", "The combat basics that matter", "Bertukar karakter pada waktu yang tepat lebih penting daripada menekan tombol cepat.", "Swapping at the right time matters more than pressing buttons quickly.", {
@@ -63,6 +64,7 @@ const isi = {
       butir: [
         ["Kumpulkan sekitar 130 sampai 160 Convene sebelum mulai, kalau kamu harus mendapatkannya. Itu saran satu pemain, dan 160 adalah batas terburuknya.", "Save around 130 to 160 Convenes before you start if you must have someone. That is one player's advice, and 160 is the worst case."],
         ["Lihat temannya juga. Aemeath misalnya, jauh lebih lemah tanpa Mornye, Anna, atau Lynae.", "Check their partners too. Aemeath, for example, is far weaker without Mornye, Anna or Lynae."],
+        ["Mengincar karakter yang tidak ada di banner, misalnya Shorekeeper? Akun baru tidak bisa mendapatkannya sekarang. Jadwal rerun baru diketahui dari siaran pratinjau versi berikutnya.", "Want someone who is not on a banner, such as Shorekeeper? New accounts cannot get her right now. Reruns are only announced in the preview stream for the next version."],
         ["Karakter dulu, senjata belakangan. Ini berlaku untuk hampir semua karakter.", "Character first, weapon later. That holds for almost everyone."],
         ["Resonance Chain tidak wajib. Satu karakter baru lebih berguna daripada duplikat.", "You do not need Resonance Chains. A new character helps more than a duplicate."],
       ],
@@ -179,7 +181,8 @@ const isi = {
       butir: [
         ["Tower of Adversity: zona awalnya cukup dengan satu tim yang rapi. Hazard Zone, yang hadiahnya kembali tiap siklus, butuh lebih dari satu.", "Tower of Adversity: one solid team handles the early zones. Hazard Zone, where rewards come back each cycle, needs more than one."],
         ["Whimpering Wastes: tiap tantangan butuh dua tim berbeda. Musuhnya banyak sekaligus, jadi pilih DPS yang serangannya lebar.", "Whimpering Wastes: each challenge needs two separate teams. There are many enemies at once, so bring DPS with wide attacks."],
-        ["Endstate Matrix: paling berat, dan baru terbuka sesudah hasil bagus di dua mode tadi.", "Endstate Matrix: the hardest, and it only opens after good results in the other two."],
+        ["Endstate Matrix: paling berat. Terbuka sesudah minimal 24 Crest di satu fase Tower of Adversity dan 3.500 poin di satu fase Respawning Waters: Torrents (Whimpering Wastes).", "Endstate Matrix: the hardest. It opens after at least 24 Crests in one Tower of Adversity phase and 3,500 points in one phase of Respawning Waters: Torrents (Whimpering Wastes)."],
+        ["Dua tim tidak bisa memakai senjata yang sama di Endstate Matrix, menurut 3 pemain. Satu di antaranya bilang Whimpering Wastes juga begitu, dan satu lagi bilang Tower of Adversity membolehkannya.", "Two teams cannot share a weapon in Endstate Matrix, according to 3 players. One of them says the same about Whimpering Wastes, and another says Tower of Adversity allows it."],
         ["Selesaikan satu tim dulu, lalu mulai tim kedua.", "Finish one team before you start a second."],
       ],
     }),
@@ -192,16 +195,17 @@ const isi = {
     b("Kembali main: apa yang dikerjakan dulu", "Returning: what to do first", "Klaim hadiahnya dulu, baru pikirkan banner.", "Claim your rewards first, then think about banners.", {
       langkah: [
         ["Belum login lagi? Terima dulu undangan Journey with Friends dari teman di Discord resminya, sampai 8 Januari 2027. Syaratnya sama dengan Reprise of Tides di bawah.", "Have not logged back in yet? Accept a friend's Journey with Friends invitation on the official Discord first, until 8 January 2027. It has the same requirements as Reprise of Tides below."],
-        ["Klaim Radiant Tide ×10 dari mail, lalu login 7 hari untuk Gifts of Wilderness sebelum 1 Februari 2027: Radiant Tide ×5 dan Lustrous Tide ×5.", "Claim Radiant Tide ×10 from your mail, then log in on 7 days for Gifts of Wilderness before 1 February 2027: Radiant Tide ×5 and Lustrous Tide ×5."],
-        ["Buka Reprise of Tides. Syaratnya Union Level 8 dan minimal 30 hari tidak login. Event ini berjalan 14 hari.", "Open Reprise of Tides. You need Union Level 8 and at least 30 days away. It runs for 14 days."],
+        ["Klaim Radiant Tide ×10 dari mail, lalu login 7 hari untuk Gifts of Wilderness sebelum 1 Februari 2027: Radiant Tide ×5 dan Lustrous Tide ×5. Menurut panduan nek, Radiant Tide-nya keluar di hari ke-3 (×2) dan hari ke-7 (×3).", "Claim Radiant Tide ×10 from your mail, then log in on 7 days for Gifts of Wilderness before 1 February 2027: Radiant Tide ×5 and Lustrous Tide ×5. According to the guide by nek, the Radiant Tides come on day 3 (×2) and day 7 (×3)."],
+        ["Buka Reprise of Tides. Syaratnya Union Level 8, minimal 30 hari tidak login, dan minimal 30 hari sejak terakhir kali kamu mengaktifkan event ini. Event ini berjalan 14 hari.", "Open Reprise of Tides. You need Union Level 8, at least 30 days away, and at least 30 days since you last activated this event. It runs for 14 days."],
         ["Pinjam karakter dari event itu. Di versi 4.0 pilihannya Carlotta, Cantarella, Cartethyia, Lupa, dan Phrolova.", "Borrow a character from that event. In version 4.0 the choices are Carlotta, Cantarella, Cartethyia, Lupa and Phrolova."],
         ["Ulangi Skill Training untuk karakter yang tombolnya sudah kamu lupa.", "Redo Skill Training for characters whose buttons you have forgotten."],
         ["Cek Convene Records. Mungkin 5★ berikutnya sudah dijamin.", "Check Convene Records. Your next 5★ may already be guaranteed."],
       ],
     }),
-    b("Kembali main: karakter lama masih bisa dipakai?", "Returning: are your old characters still good?", "Untuk cerita dan eksplorasi, ya. Untuk konten sulit, lengkapi satu tim lama sebelum mengejar tim baru.", "For the story and exploring, yes. For harder content, complete one old team before you chase a new one.", {
+    b("Kembali main: karakter lama masih bisa dipakai?", "Returning: are your old characters still good?", "Untuk cerita dan eksplorasi, ya. Untuk Tower of Adversity, lengkapi satu tim lama sebelum mengejar tim baru.", "For the story and exploring, yes. For Tower of Adversity, complete one old team before you chase a new one.", {
       butir: [
         ["Shorekeeper dan Verina masih support yang bagus untuk banyak tim.", "Shorekeeper and Verina are still good supports in many teams."],
+        ["DPS dari versi 1.x dan 2.x bisa kewalahan di Whimpering Wastes, terutama di lantai terakhir. Enam pemain bilang begitu kepada pemain yang dua tim lamanya sudah lengkap: karakternya sudah tua atau kurang cocok untuk mode ini. Lantai sebelumnya masih bisa kamu coba.", "DPS from versions 1.x and 2.x can struggle in Whimpering Wastes, above all on the last floor. Six players said so to someone with two complete old teams: the characters are old or do not suit this mode. The floors before it are still worth trying."],
         ["Punya Aemeath dan Lynae? Mornye melengkapi timnya. Punya Hiyuki? Cari teman seperti Suisui dulu.", "You have Aemeath and Lynae? Mornye completes the team. You have Hiyuki? Look for a partner like Suisui first."],
         ["Cek ulang Sonata-nya. Set baru bermunculan sejak versi 2.0, dan set lama belum tentu masih yang terbaik.", "Check their Sonata again. New sets have kept coming since version 2.0, and your old one may no longer be the best."],
         ["Kelebihan bahan skill bisa ditukar menjadi jenis lain, tapi dua banding satu. Jadi jangan asal menumpuk.", "You can convert spare skill materials into other types, but at two for one. Do not stockpile at random."],

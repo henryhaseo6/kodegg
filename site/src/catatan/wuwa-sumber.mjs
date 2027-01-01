@@ -50,7 +50,13 @@ export const sumberTopik = [
   d("1499268455550156800", ["hiyuki"], "2026-04", "Hiyuki Build Recommendation 3.3", "Haruyuki Noheka", "target stat dan urutan skill", "stat targets and skill order"),
   d("1499310886488113252", ["hiyuki"], "2026-04", "Hiyuki Material & Farming Route", "WW Echoes", "bahan dan rute mengambilnya", "materials and a route to collect them"),
   w("Hiyuki/Combat", ["hiyuki"], "Hiyuki/Combat", "angka skill dan Resonance Chain", "skill and Resonance Chain numbers"),
+  // Game of Fate
+  d("1588238206334410883", ["game-of-fate"], "2026-12", "Quick Game of Fate Guide (Dice Event)", "xris", "cara memakai preset Ensemble, dengan video", "how to use the Ensemble preset, with videos"),
+  d("1585542081634504815", ["game-of-fate"], "2026-12", "(4.0) Square Up: Game of Fate (Dice Event) Quick Guide", "WiseSam", "urutan lawan dan build Elixir", "who to fight first, and an Elixir build"),
+  d("1585800480355913740", ["game-of-fate"], "2026-12", "Square Up: Game of Fate - Deep Combo Build Guide", "MurderManTX", "build combo panjang", "a long-combo build"),
+  { nama: "Square Up: Game of Fate", oleh: { id: "Kuro Games", en: "Kuro Games" }, url: "https://wutheringwaves.kurogames.com/en/main/news/detail/6043", id: "pengumuman resmi eventnya", en: "the official event notice", kelas: ["game-of-fate"], khusus: true },
   // Pemula
+  d("1588206942994829524", ["beginner"], "2026-12", "Wuthering Waves 4.0 | The Returning Rover Guide", "nek", "tujuh hari pertama setelah kembali", "your first seven days after coming back"),
   d("1587741323912286239", ["beginner"], "2026-12", "WuWa 4.0: Tips for Returning Players", "PeaceWalKer", "yang dikerjakan dulu setelah kembali", "what to do first after coming back"),
   d("1587326393468059809", ["beginner"], "2026-12", "Pulling Strategy and Resource Management 4.0", "WiseSam", "urutan memakai Waveplate dan bahan", "how to prioritise Waveplates and materials"),
   d("1585210382576779396", ["beginner"], "2026-12", "Check This Before Spending Your Astrites 4.0", "Setsuna", "cara membaca pity sebelum Convene", "how to read your pity before you Convene"),
@@ -58,7 +64,7 @@ export const sumberTopik = [
   w("Data_Bank", ["beginner"], "Data Bank", "peluang Echo tiap level", "Echo rates at each level"),
   w("Waveplate", ["beginner"], "Waveplate", "pemulihan dan pemakaiannya", "how they refill and what they cost"),
   // Ikon di semua halaman topik (wuwa-ikon.mjs)
-  w("Wuthering_Waves_Wiki", ["anna", "mornye", "aemeath", "denia", "qingxiao", "hiyuki", "beginner"], "Wuthering Waves Wiki", "ikon senjata, Echo, dan bahan, karya Kuro Games", "weapon, Echo and material icons, artwork by Kuro Games"),
+  w("Wuthering_Waves_Wiki", ["anna", "mornye", "aemeath", "denia", "qingxiao", "hiyuki", "game-of-fate", "beginner"], "Wuthering Waves Wiki", "ikon senjata, Echo, dan bahan, karya Kuro Games", "weapon, Echo and material icons, artwork by Kuro Games"),
   // Semua versi
   w("Version", ["versions"], "Version", "daftar versi dan tanggalnya", "a list of versions and dates"),
   { nama: "Wuthering Waves News", oleh: { id: "Kuro Games", en: "Kuro Games" }, url: "https://wutheringwaves.kurogames.com/en/main/news", id: "catatan update resmi tiap versi", en: "the official patch notes for each version", kelas: ["versions", "beginner"], khusus: true },

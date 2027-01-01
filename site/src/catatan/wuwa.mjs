@@ -353,8 +353,9 @@ export default {
       "Sierra Buffalo's areas, the 4.0 events and rewards, pity rules, the Mechsuit, character builds, and when new codes appear.",
     ),
   },
-  diperbarui: "2026-12-31T19:35:00Z",
+  diperbarui: "2027-01-01T07:47:00Z",
   revisi: [
+    { waktu: "2027-01-01T07:47:00Z", di: ["panduan"], id: "Ditambah: halaman event dadu Square Up: Game of Fate, berisi tabel skor, urutan lawan, dan empat build pemain.", en: "Added: a page for the dice event Square Up: Game of Fate, with the scoring table, who to fight first and four player builds." },
     { waktu: "2026-12-31T19:35:00Z", di: ["panduan"], id: "Ditambah: delapan halaman topik, yaitu Anna, Mornye, Aemeath, Denia, Qingxiao, Hiyuki, semua versi, dan panduan pemula. Halaman karakter berisi build, rotasi, tim, bahan, dan animasi skill resmi.", en: "Added: eight topic pages for Anna, Mornye, Aemeath, Denia, Qingxiao, Hiyuki, all versions and beginners. The character pages have builds, rotations, teams, materials and official skill clips." },
   ],
   kelas: {
@@ -494,7 +495,7 @@ export default {
       ket: t("Dari patch notes dan kalender event resminya. Jam di bawah ini untuk server SEA, dalam WIB. UL berarti Union Level.", "From the official patch notes and event calendar. All times are server time. UL means Union Level."),
       baris: [
         { nama: "Gifts of Wilderness", id: "Sampai 1 Februari, 02.59. UL 8. Login tujuh hari: Radiant Tide ×5 dan Lustrous Tide ×5.", en: "Until 1 February, 03:59. UL 8. Seven days of logging in: Radiant Tide ×5 and Lustrous Tide ×5." },
-        { nama: "Square Up: Game of Fate", id: "Sampai 1 Februari, 10.59. UL 14, sesudah sampai di Old Eden atau meninggalkan Buffalo Rock. Astrite ×1.200, livery Mechsuit First Light, dan Phantom: Wreck Shark. Sesudah itu eventnya jadi permanen, tapi hadiah terbatasnya hilang.", en: "Until 1 February, 11:59. UL 14, after reaching Old Eden or leaving Buffalo Rock. Astrite ×1,200, the Mechsuit livery First Light, and Phantom: Wreck Shark. It then becomes permanent, without the limited-time rewards." },
+        { nama: "Square Up: Game of Fate", kelas: "game-of-fate", id: "Sampai 1 Februari, 10.59. UL 14, sesudah sampai di Old Eden atau meninggalkan Buffalo Rock. Astrite ×1.200 dan Phantom: Wreck Shark. Sesudah itu eventnya jadi permanen tanpa hadiah terbatasnya, tapi livery Mechsuit First Light tetap bisa didapat.", en: "Until 1 February, 11:59. UL 14, after reaching Old Eden or leaving Buffalo Rock. Astrite ×1,200 and Phantom: Wreck Shark. It then becomes permanent without the limited-time rewards, but you can still earn the Mechsuit livery First Light." },
         { nama: "New Federation: An Invitation", id: "Sampai 1 Februari, 10.59. UL 14. Lanjutkan Main Quest Rustbone's Plaint untuk Astrite sampai ×300.", en: "Until 1 February, 11:59. UL 14. Progress through the Main Quest Rustbone's Plaint for up to Astrite ×300." },
         { nama: "Traces of the Past", id: "31 Desember, 03.00 sampai 14 Januari, 02.59. UL 8, sesudah sampai di Old Eden. Dua foto per hari: tebak tempatnya di peta sampai skor 100, lalu potret ulang di sana. Astrite ×400.", en: "31 December, 04:00 to 14 January, 03:59. UL 8, after reaching Old Eden. Two photos a day: guess the spot on the map until you score 100, then recreate the shot there. Astrite ×400." },
         { nama: "Bountiful Crescendo", id: "7 Januari, 03.00 sampai 14 Januari, 02.59. UL 14. Hadiah dobel dari Simulation dan Forgery Challenge.", en: "7 January, 04:00 to 14 January, 03:59. UL 14. Double rewards from Simulation and Forgery Challenges." },

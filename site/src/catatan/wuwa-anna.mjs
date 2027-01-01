@@ -95,7 +95,7 @@ const isi = {
         ["Set ini tidak bekerja di mode Tune Rupture, karena syarat keduanya tidak pernah terpenuhi.", "This set does nothing in Tune Rupture mode, because the second condition is never met."],
       ],
     }),
-    b("Echo untuk mode Tune Rupture", "Echoes for Tune Rupture", "Panduan pemain terbelah antara dua set, dan belum ada yang menunjukkan hitungan perbandingannya. Pakai saja set yang substat-nya sudah bagus di akunmu.", "Player guides are split between two sets, and nobody has shown numbers comparing them. Use whichever one already has good substats on your account.", {
+    b("Echo untuk mode Tune Rupture", "Echoes for Tune Rupture", "Panduan pemain terbelah antara dua set, dan belum ada yang menunjukkan hitungan perbandingannya. Di chat Discord resminya, 6 pemain memilih Pact of Neonlight Leap. Kalau Echo Reel of Spliced Memories-mu sudah bagus, itu tetap bisa dipakai.", "Player guides are split between two sets, and nobody has shown numbers comparing them. In the official Discord chat, 6 players pick Pact of Neonlight Leap. If you already have good Reel of Spliced Memories Echoes, those still work.", {
       ikon: "awal",
       butir: [
         ["Pact of Neonlight Leap ×5 dengan Hyvatia, susunan 4-3-3-1-1. Outro Skill menaikkan ATK karakter berikutnya 15%, ditambah sampai 15% lagi mengikuti Tune Break Boost, selama 15 detik. Set Lynae bisa dipindah ke Anna.", "Pact of Neonlight Leap ×5 with Hyvatia, 4-3-3-1-1. The Outro Skill raises the next character's ATK by 15%, plus up to 15% more based on Tune Break Boost, for 15 seconds. You can move Lynae's set over to Anna."],
@@ -106,7 +106,7 @@ const isi = {
     }),
     b("Main stat, substat, dan target", "Main stats, substats and targets", "Dahulukan Crit. Rate dan Crit. DMG. Targetnya di bawah ini gabungan dari beberapa panduan, jadi anggap sebagai tujuan akhir, bukan syarat untuk mulai memakainya.", "Put Crit. Rate and Crit. DMG first. The targets below combine several guides, so treat them as a long-term goal rather than a requirement to start using her.", {
       butir: [
-        ["COST 4: Crit. Rate atau Crit. DMG, mana yang masih kurang.", "COST 4: Crit. Rate or Crit. DMG, whichever you lack."],
+        ["COST 4: Crit. Rate atau Crit. DMG, mana yang masih kurang. Patokan pemain: Crit. DMG kalau senjatanya memberi Crit. Rate (misalnya Nightmare's Desire), Crit. Rate kalau senjatanya memberi ATK (misalnya Cosmic Ripples).", "COST 4: Crit. Rate or Crit. DMG, whichever you lack. Players go by this: Crit. DMG if your weapon gives Crit. Rate (such as Nightmare's Desire), Crit. Rate if it gives ATK (such as Cosmic Ripples)."],
         ["COST 3: Fusion DMG Bonus di keduanya. ATK% hampir sama bagusnya, selisihnya cuma sekitar 0,5% menurut satu panduan.", "COST 3: Fusion DMG Bonus on both. ATK% is almost as good, only about 0.5% behind in one guide."],
         ["COST 1: ATK% di keduanya.", "COST 1: ATK% on both."],
         ["Substat: Crit. Rate dan Crit. DMG, lalu ATK%, Basic Attack DMG Bonus, Energy Regen, dan ATK.", "Substats: Crit. Rate and Crit. DMG, then ATK%, Basic Attack DMG Bonus, Energy Regen and flat ATK."],
