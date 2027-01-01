@@ -6,6 +6,10 @@
 // Dibaca worker/baca-grup.mjs, disimpan di data/grup-roblox.json, lalu baca-update.mjs meringkasnya lewat jalur
 // yang sama dengan event Roblox. Kode di teksnya yang belum kita punya jadi email cek-kode, tak dipasang otomatis.
 //
+// Sejak 1 Jan 2027 grup milik game yang Discord-nya terdaftar ikut dibaca, tapi cuma untuk KODE (`cumaKode`): server yang
+// terdaftar belum tentu post-nya sampai ke kita (harus lewat Follow atau Forward), dan dulu mendaftarkan CAT HEIST berarti
+// kehilangan grup yang membawa kodenya. Update-nya tetap dari Discord, jadi tak dobel dan tak memakai AI.
+//
 // Batas Roblox: 10 permintaan per menit (x-ratelimit-limit: 10;w=60), jadi satu grup tiap 6,5 detik, bergiliran.
 import { kodeDariPengumuman } from "./discord-kode.mjs";
 import { SERVER_RESMI } from "./discord-sumber.mjs";
@@ -32,11 +36,11 @@ export function teksGrup(isi) {
 
 const gameDiscord = new Set(Object.values(SERVER_RESMI).flatMap((s) => [s.game, ...(s.games ?? [])]).filter(Boolean));
 
-/** Game per grup yang dipantau: cukup ramai, masih ada, dan Discord-nya tak kita baca. Murni. */
-export function kandidatGrup(games, { discord = gameDiscord, min = MIN_PUNCAK } = {}) {
+/** Game per grup yang dipantau: cukup ramai dan masih ada. Murni. */
+export function kandidatGrup(games, { min = MIN_PUNCAK } = {}) {
   const per = new Map();
   for (const [id, g] of Object.entries(games ?? {})) {
-    if (!g.grup || g.hilangSejak || discord.has(id) || (g.peak7 ?? g.players ?? 0) < min) continue;
+    if (!g.grup || g.hilangSejak || (g.peak7 ?? g.players ?? 0) < min) continue;
     if (!per.has(g.grup)) per.set(g.grup, { grup: g.grup, puncak: 0, diperbarui: 0, games: [] });
     const x = per.get(g.grup);
     x.games.push({ id, nama: g.rawName ?? g.name, universeId: g.universeId, placeId: g.rootPlaceId ?? g.placeId ?? null });
@@ -92,7 +96,8 @@ export function gameUntuk(teks, games, lain = []) {
 
 /** Jawaban API satu grup → pesan siap diringkas (≤7 hari) dan waktu pengumuman terakhirnya. Murni. */
 export function uraiGrup(k, data, { lain = [], nama = [], now = Date.now() } = {}) {
-  const pesan = [];
+  const pesan = [], kita = new Set(k.games.map((g) => rata(g.nama)));
+  lain = lain.filter((n) => !kita.has(rata(n))); // simpanan lama bisa memuat game yang sekarang ikut dipantau
   let akhir = null, asing = 0;
   for (const a of data ?? []) {
     const t = Date.parse(a.createdAt ?? "");
@@ -114,8 +119,8 @@ export function uraiGrup(k, data, { lain = [], nama = [], now = Date.now() } = {
  * Baca grup giliran run ini, pelan. Ditolak (429) dua kali beruntun atau waktunya habis → sisanya run berikutnya.
  * @param {{grup?:object, pesan?:object[]}} lama  isi data/grup-roblox.json
  */
-export async function bacaGrup(games, lama, { now = Date.now(), ambil = fetch, jeda = JEDA_MS, waktu = WAKTU_MS, jam = Date.now, tidur = (ms) => new Promise((r) => setTimeout(r, ms)), discord, min } = {}) {
-  const kandidat = kandidatGrup(games, { ...(discord ? { discord } : {}), ...(min != null ? { min } : {}) }), dipantau = new Map(kandidat.map((k) => [String(k.grup), k]));
+export async function bacaGrup(games, lama, { now = Date.now(), ambil = fetch, jeda = JEDA_MS, waktu = WAKTU_MS, jam = Date.now, tidur = (ms) => new Promise((r) => setTimeout(r, ms)), discord = gameDiscord, min } = {}) {
+  const kandidat = kandidatGrup(games, min != null ? { min } : {}), dipantau = new Map(kandidat.map((k) => [String(k.grup), k]));
   const antre = giliranGrup(kandidat, lama?.grup, now), grup = {}, mulai = jam(), log = [], dibacaKini = new Set();
   for (const [id, s] of Object.entries(lama?.grup ?? {})) if (dipantau.has(id)) grup[id] = s;
   const baru = [];
@@ -150,6 +155,7 @@ export async function bacaGrup(games, lama, { now = Date.now(), ambil = fetch, j
   // Grup yang dibaca run ini memakai isi barunya (editan & hapusan ikut); yang lain memakai simpanannya.
   const milik = (p) => /communities\/(\d+)/.exec(p.url ?? "")?.[1];
   const pesan = [...baru, ...(lama?.pesan ?? []).filter(({ p }) => !dibacaKini.has(milik(p)) && dipantau.has(milik(p)) && now - Date.parse(p.waktu) <= UMUR_BACA_HARI * HARI)]
+    .map(({ p: { cumaKode: _, ...p }, teks }) => ({ p: { ...p, ...(discord.has(p.game) ? { cumaKode: true } : {}) }, teks }))
     .sort((a, b) => a.p.game.localeCompare(b.p.game) || b.p.waktu.localeCompare(a.p.waktu));
   log.push(`Grup Roblox: ${dibaca} dari ${antre.length} grup giliran dibaca (${kandidat.length} dipantau), ${gagal} gagal, ${pesan.length} pengumuman ≤${UMUR_BACA_HARI} hari${asing ? `, ${asing} tentang game lain dilewati` : ""}`);
   return { grup, pesan, dibaca, gagal, log };
