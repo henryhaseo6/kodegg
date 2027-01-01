@@ -1,39 +1,6 @@
 {
  "v": 1,
  "game": {
-  "roblox:young-street-ontario": {
-   "nama": "Young Street Ontario",
-   "slug": "young-street-ontario",
-   "pemain": 5643,
-   "jenis": "baru",
-   "sejak": "2027-01-01T18:16:32.443Z",
-   "kode": [
-    {
-     "code": "210KLIKES",
-     "reward": null,
-     "baru": true,
-     "resmi": true,
-     "s": "fd6967cbd0",
-     "putusan": "ok"
-    },
-    {
-     "code": "200KLIKES",
-     "reward": null,
-     "resmi": true,
-     "s": "e8af938dcf",
-     "putusan": "ok"
-    }
-   ],
-   "titip": [
-    {
-     "code": "210KLIKES",
-     "reward": "",
-     "firstSeenAt": "2027-01-01T18:02:07.713Z",
-     "resmi": true,
-     "date": "2027-01-01T18:02:07.713Z"
-    }
-   ]
-  },
   "roblox:get-a-grip": {
    "nama": "Get A Grip",
    "slug": "get-a-grip",
@@ -163,18 +130,16 @@
   "roblox:criminal-simulator": {
    "nama": "Criminal Simulator",
    "slug": "criminal-simulator",
-   "pemain": 14441,
+   "pemain": 14495,
    "jenis": "baru",
    "sejak": "2027-01-01T18:16:32.443Z",
    "kode": [
     {
      "code": "MAFIA",
      "reward": "+1 level",
-     "kuota": 1,
-     "kuotaJumlah": 9999,
      "baru": true,
      "resmi": true,
-     "s": "e33b7a5ef8",
+     "s": "1364dbb4ee",
      "bukti": {
       "sumber": [],
       "resmi": [
@@ -182,7 +147,28 @@
         "asal": "Criminal Simulator (grup Roblox) (dimasukkan manual)",
         "waktu": "2027-01-01T14:44:23.966Z",
         "url": "https://www.roblox.com/communities/206554150/x#!/announcements/c77d9062-3bd7-4647-8c9e-a8dbe626c5ef",
-        "teks": "use code MAFIA for +1 level and code ROBBER for 1 free god mode (9999 uses)\n\nworking codes:\nCHRISTMAS - 1 god mode\nMINING - +1 level\nRAIN - +1 level\nHEIST - $1250\nISLAND - $1000\nCITY - $1000\nPOLICE - $1500"
+        "teks": "use code MAFIA for +1 level\n\nworking codes:\nCHRISTMAS - 1 god mode\nMINING - +1 level\nRAIN - +1 level\nHEIST - $1250\nISLAND - $1000\nCITY - $1000\nPOLICE - $1500"
+       }
+      ]
+     }
+    },
+    {
+     "code": "HEIST",
+     "reward": "$1250",
+     "baru": true,
+     "resmi": true,
+     "s": "75f373bf3b",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "1,250 Cash",
+      "resmi": [
+       {
+        "asal": "Criminal Simulator (grup Roblox) (dimasukkan manual)",
+        "waktu": "2027-01-01T14:44:23.966Z",
+        "url": "https://www.roblox.com/communities/206554150/x#!/announcements/c77d9062-3bd7-4647-8c9e-a8dbe626c5ef",
+        "teks": "use code MAFIA for +1 level\n\nworking codes:\nCHRISTMAS - 1 god mode\nMINING - +1 level\nRAIN - +1 level\nHEIST - $1250\nISLAND - $1000\nCITY - $1000\nPOLICE - $1500"
        }
       ]
      }
@@ -202,30 +188,7 @@
         "asal": "Criminal Simulator (grup Roblox) (dimasukkan manual)",
         "waktu": "2027-01-01T14:44:23.966Z",
         "url": "https://www.roblox.com/communities/206554150/x#!/announcements/c77d9062-3bd7-4647-8c9e-a8dbe626c5ef",
-        "teks": "use code MAFIA for +1 level and code ROBBER for 1 free god mode (9999 uses)\n\nworking codes:\nCHRISTMAS - 1 god mode\nMINING - +1 level\nRAIN - +1 level\nHEIST - $1250\nISLAND - $1000\nCITY - $1000\nPOLICE - $1500"
-       }
-      ]
-     }
-    },
-    {
-     "code": "HEIST",
-     "reward": "$1250",
-     "kuota": 1,
-     "kuotaJumlah": 9999,
-     "baru": true,
-     "resmi": true,
-     "s": "cf13b6c198",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "1,250 Cash",
-      "resmi": [
-       {
-        "asal": "Criminal Simulator (grup Roblox) (dimasukkan manual)",
-        "waktu": "2027-01-01T14:44:23.966Z",
-        "url": "https://www.roblox.com/communities/206554150/x#!/announcements/c77d9062-3bd7-4647-8c9e-a8dbe626c5ef",
-        "teks": "use code MAFIA for +1 level and code ROBBER for 1 free god mode (9999 uses)\n\nworking codes:\nCHRISTMAS - 1 god mode\nMINING - +1 level\nRAIN - +1 level\nHEIST - $1250\nISLAND - $1000\nCITY - $1000\nPOLICE - $1500"
+        "teks": "code ROBBER for 1 free god mode (9999 uses)"
        }
       ]
      }
@@ -233,11 +196,9 @@
     {
      "code": "ISLAND",
      "reward": "$1000",
-     "kuota": 1,
-     "kuotaJumlah": 9999,
      "baru": true,
      "resmi": true,
-     "s": "ce5af0d56a",
+     "s": "d8df0c4c59",
      "bukti": {
       "sumber": [
        "Roblox Den"
@@ -248,7 +209,7 @@
         "asal": "Criminal Simulator (grup Roblox) (dimasukkan manual)",
         "waktu": "2027-01-01T14:44:23.966Z",
         "url": "https://www.roblox.com/communities/206554150/x#!/announcements/c77d9062-3bd7-4647-8c9e-a8dbe626c5ef",
-        "teks": "use code MAFIA for +1 level and code ROBBER for 1 free god mode (9999 uses)\n\nworking codes:\nCHRISTMAS - 1 god mode\nMINING - +1 level\nRAIN - +1 level\nHEIST - $1250\nISLAND - $1000\nCITY - $1000\nPOLICE - $1500"
+        "teks": "use code MAFIA for +1 level\n\nworking codes:\nCHRISTMAS - 1 god mode\nMINING - +1 level\nRAIN - +1 level\nHEIST - $1250\nISLAND - $1000\nCITY - $1000\nPOLICE - $1500"
        }
       ]
      }
@@ -256,11 +217,9 @@
     {
      "code": "CITY",
      "reward": "$1000",
-     "kuota": 1,
-     "kuotaJumlah": 9999,
      "baru": true,
      "resmi": true,
-     "s": "077c245961",
+     "s": "5f596b8292",
      "bukti": {
       "sumber": [
        "Roblox Den"
@@ -271,7 +230,7 @@
         "asal": "Criminal Simulator (grup Roblox) (dimasukkan manual)",
         "waktu": "2027-01-01T14:44:23.966Z",
         "url": "https://www.roblox.com/communities/206554150/x#!/announcements/c77d9062-3bd7-4647-8c9e-a8dbe626c5ef",
-        "teks": "use code MAFIA for +1 level and code ROBBER for 1 free god mode (9999 uses)\n\nworking codes:\nCHRISTMAS - 1 god mode\nMINING - +1 level\nRAIN - +1 level\nHEIST - $1250\nISLAND - $1000\nCITY - $1000\nPOLICE - $1500"
+        "teks": "use code MAFIA for +1 level\n\nworking codes:\nCHRISTMAS - 1 god mode\nMINING - +1 level\nRAIN - +1 level\nHEIST - $1250\nISLAND - $1000\nCITY - $1000\nPOLICE - $1500"
        },
        {
         "asal": "deskripsi game di Roblox",
@@ -283,11 +242,9 @@
     {
      "code": "POLICE",
      "reward": "$1500",
-     "kuota": 1,
-     "kuotaJumlah": 9999,
      "baru": true,
      "resmi": true,
-     "s": "2fc3745347",
+     "s": "89ea5030b2",
      "bukti": {
       "sumber": [
        "Roblox Den"
@@ -298,7 +255,7 @@
         "asal": "Criminal Simulator (grup Roblox) (dimasukkan manual)",
         "waktu": "2027-01-01T14:44:23.966Z",
         "url": "https://www.roblox.com/communities/206554150/x#!/announcements/c77d9062-3bd7-4647-8c9e-a8dbe626c5ef",
-        "teks": "use code MAFIA for +1 level and code ROBBER for 1 free god mode (9999 uses)\n\nworking codes:\nCHRISTMAS - 1 god mode\nMINING - +1 level\nRAIN - +1 level\nHEIST - $1250\nISLAND - $1000\nCITY - $1000\nPOLICE - $1500"
+        "teks": "use code MAFIA for +1 level\n\nworking codes:\nCHRISTMAS - 1 god mode\nMINING - +1 level\nRAIN - +1 level\nHEIST - $1250\nISLAND - $1000\nCITY - $1000\nPOLICE - $1500"
        },
        {
         "asal": "deskripsi game di Roblox",
@@ -310,10 +267,8 @@
     {
      "code": "CHRISTMAS",
      "reward": "1 god mode",
-     "kuota": 1,
-     "kuotaJumlah": 9999,
      "resmi": true,
-     "s": "7d7dd941d0",
+     "s": "8895ac95b5",
      "bukti": {
       "sumber": [
        "Roblox Den"
@@ -324,7 +279,7 @@
         "asal": "Criminal Simulator (grup Roblox) (dimasukkan manual)",
         "waktu": "2027-01-01T14:44:23.966Z",
         "url": "https://www.roblox.com/communities/206554150/x#!/announcements/c77d9062-3bd7-4647-8c9e-a8dbe626c5ef",
-        "teks": "use code MAFIA for +1 level and code ROBBER for 1 free god mode (9999 uses)\n\nworking codes:\nCHRISTMAS - 1 god mode\nMINING - +1 level\nRAIN - +1 level\nHEIST - $1250\nISLAND - $1000\nCITY - $1000\nPOLICE - $1500"
+        "teks": "use code MAFIA for +1 level\n\nworking codes:\nCHRISTMAS - 1 god mode\nMINING - +1 level\nRAIN - +1 level\nHEIST - $1250\nISLAND - $1000\nCITY - $1000\nPOLICE - $1500"
        }
       ]
      }
@@ -332,10 +287,8 @@
     {
      "code": "MINING",
      "reward": "+1 level",
-     "kuota": 1,
-     "kuotaJumlah": 9999,
      "resmi": true,
-     "s": "c540ce08b2",
+     "s": "8eff9445c0",
      "bukti": {
       "sumber": [
        "Roblox Den"
@@ -346,7 +299,7 @@
         "asal": "Criminal Simulator (grup Roblox) (dimasukkan manual)",
         "waktu": "2027-01-01T14:44:23.966Z",
         "url": "https://www.roblox.com/communities/206554150/x#!/announcements/c77d9062-3bd7-4647-8c9e-a8dbe626c5ef",
-        "teks": "use code MAFIA for +1 level and code ROBBER for 1 free god mode (9999 uses)\n\nworking codes:\nCHRISTMAS - 1 god mode\nMINING - +1 level\nRAIN - +1 level\nHEIST - $1250\nISLAND - $1000\nCITY - $1000\nPOLICE - $1500"
+        "teks": "use code MAFIA for +1 level\n\nworking codes:\nCHRISTMAS - 1 god mode\nMINING - +1 level\nRAIN - +1 level\nHEIST - $1250\nISLAND - $1000\nCITY - $1000\nPOLICE - $1500"
        }
       ]
      }
@@ -354,10 +307,8 @@
     {
      "code": "RAIN",
      "reward": "+1 level",
-     "kuota": 1,
-     "kuotaJumlah": 9999,
      "resmi": true,
-     "s": "4ea6813c76",
+     "s": "babd44ba72",
      "bukti": {
       "sumber": [
        "Roblox Den"
@@ -368,7 +319,7 @@
         "asal": "Criminal Simulator (grup Roblox) (dimasukkan manual)",
         "waktu": "2027-01-01T14:44:23.966Z",
         "url": "https://www.roblox.com/communities/206554150/x#!/announcements/c77d9062-3bd7-4647-8c9e-a8dbe626c5ef",
-        "teks": "use code MAFIA for +1 level and code ROBBER for 1 free god mode (9999 uses)\n\nworking codes:\nCHRISTMAS - 1 god mode\nMINING - +1 level\nRAIN - +1 level\nHEIST - $1250\nISLAND - $1000\nCITY - $1000\nPOLICE - $1500"
+        "teks": "use code MAFIA for +1 level\n\nworking codes:\nCHRISTMAS - 1 god mode\nMINING - +1 level\nRAIN - +1 level\nHEIST - $1250\nISLAND - $1000\nCITY - $1000\nPOLICE - $1500"
        }
       ]
      }
@@ -379,10 +330,41 @@
      "code": "MAFIA",
      "reward": "+1 level",
      "sejak": "2027-01-01T14:44:23.966Z",
-     "kuota": 1,
-     "kuotaJumlah": 9999,
      "resmi": true,
      "date": "2027-01-01T14:44:23.966Z"
+    },
+    {
+     "code": "HEIST",
+     "reward": "$1250",
+     "sejak": "2027-01-01T14:44:23.966Z",
+     "resmi": true,
+     "date": "2027-01-01T14:44:23.966Z",
+     "firstSeenAt": "2026-11-26T21:02:49.082Z"
+    },
+    {
+     "code": "ISLAND",
+     "reward": "$1000",
+     "sejak": "2027-01-01T14:44:23.966Z",
+     "resmi": true,
+     "date": "2027-01-01T14:44:23.966Z",
+     "firstSeenAt": "2026-11-16T05:02:59.443Z"
+    },
+    {
+     "code": "CITY",
+     "reward": "$1000",
+     "sejak": "2027-01-01T14:44:23.966Z",
+     "resmi": true,
+     "date": "2027-01-01T14:44:23.966Z",
+     "firstSeenAt": "2026-11-06T05:01:44.550Z"
+    },
+    {
+     "code": "POLICE",
+     "reward": "$1500",
+     "sejak": "2027-01-01T14:44:23.966Z",
+     "resmi": true,
+     "date": "2027-01-01T14:44:23.966Z",
+     "firstSeenAt": "2026-11-05T00:02:11.663Z",
+     "bulk": true
     },
     {
      "code": "ROBBER",
@@ -392,47 +374,6 @@
      "kuotaJumlah": 9999,
      "resmi": true,
      "date": "2027-01-01T14:44:23.966Z"
-    },
-    {
-     "code": "HEIST",
-     "reward": "$1250",
-     "sejak": "2027-01-01T14:44:23.966Z",
-     "kuota": 1,
-     "kuotaJumlah": 9999,
-     "resmi": true,
-     "date": "2027-01-01T14:44:23.966Z",
-     "firstSeenAt": "2026-11-26T21:02:49.082Z"
-    },
-    {
-     "code": "ISLAND",
-     "reward": "$1000",
-     "sejak": "2027-01-01T14:44:23.966Z",
-     "kuota": 1,
-     "kuotaJumlah": 9999,
-     "resmi": true,
-     "date": "2027-01-01T14:44:23.966Z",
-     "firstSeenAt": "2026-11-16T05:02:59.443Z"
-    },
-    {
-     "code": "CITY",
-     "reward": "$1000",
-     "sejak": "2027-01-01T14:44:23.966Z",
-     "kuota": 1,
-     "kuotaJumlah": 9999,
-     "resmi": true,
-     "date": "2027-01-01T14:44:23.966Z",
-     "firstSeenAt": "2026-11-06T05:01:44.550Z"
-    },
-    {
-     "code": "POLICE",
-     "reward": "$1500",
-     "sejak": "2027-01-01T14:44:23.966Z",
-     "kuota": 1,
-     "kuotaJumlah": 9999,
-     "resmi": true,
-     "date": "2027-01-01T14:44:23.966Z",
-     "firstSeenAt": "2026-11-05T00:02:11.663Z",
-     "bulk": true
     }
    ]
   }

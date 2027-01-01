@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T18:36:18.675Z",
+ "updatedAt": "2027-01-01T18:56:39.965Z",
  "v": 1,
  "jadwal": {
   "1-anime-destroy-planet": [
@@ -212,6 +212,12 @@
     "judul": "NEXT UPDATE",
     "mulai": "2027-01-03T06:00:40.206Z",
     "akhir": "2027-01-10T05:45:40.206Z"
+   },
+   {
+    "id": "2505677987645620784",
+    "judul": "NEXT UPDATE",
+    "mulai": "2027-01-10T06:00:51.113Z",
+    "akhir": "2027-01-17T05:45:51.113Z"
    }
   ],
   "adoptme": [
@@ -587,7 +593,7 @@
     "id": "3995376342037299794",
     "judul": "New Year's Event!",
     "mulai": "2027-01-01T19:00:16.145Z",
-    "akhir": "2027-01-08T19:00:16.145Z"
+    "akhir": "2027-01-08T19:10:16.145Z"
    }
   ],
   "build-a-ball": [
@@ -769,8 +775,8 @@
   "carolina-leaners": [
    {
     "id": "6373094155641553546",
-    "judul": "WEEKLY UPDATE",
-    "mulai": "2027-01-01T20:00:50.885Z",
+    "judul": "CUSTOMIZATION OVERHAUL",
+    "mulai": "2027-01-01T23:00:50.885Z",
     "akhir": "2027-01-07T20:00:50.885Z"
    }
   ],
@@ -2147,9 +2153,15 @@
   "plants-vs-brainrots": [
    {
     "id": "4385322819792274006",
-    "judul": "NEXT UPDATE",
+    "judul": "TORNADO",
     "mulai": "2027-01-02T23:00:26.341Z",
     "akhir": "2027-01-09T22:45:26.341Z"
+   },
+   {
+    "id": "5287232605356425808",
+    "judul": "NEXT UPDATE",
+    "mulai": "2027-01-09T23:00:37.215Z",
+    "akhir": "2027-01-16T22:45:37.215Z"
    }
   ],
   "poem-panic": [
