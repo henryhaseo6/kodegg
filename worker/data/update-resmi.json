@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T16:06:54.365Z",
+ "updatedAt": "2027-01-01T16:11:37.419Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -15897,6 +15897,21 @@
   ],
   "tlon": [
    {
+    "id": "1588590006157713501",
+    "waktu": "2027-01-01T16:01:04.773Z",
+    "url": "https://discord.com/channels/961211379472293908/961501958223577178/1588587878512861195",
+    "jenis": "event",
+    "sampai": "2027-01-05",
+    "judul": {
+     "id": "Chorisia kembali",
+     "en": "Chorisia is back"
+    },
+    "isi": {
+     "id": "Event Chorisia berlangsung dari 2 Januari 2027 pukul 05:00 sampai 5 Januari 2027 pukul 23:59 (waktu server). Event tidak berlaku untuk semua server.",
+     "en": "The Chorisia event runs from 2 January 2027 at 05:00 to 5 January 2027 at 23:59 (server time). The event does not apply to all servers."
+    }
+   },
+   {
     "id": "1588230708323950674",
     "waktu": "2026-12-31T16:01:09.155Z",
     "url": "https://discord.com/channels/961211379472293908/961501958223577178/1588225509026955297",
@@ -20082,7 +20097,11 @@
   "1588587606836131835": "3e578b109d36",
   "1588587289435578400": "ed97581c19ed",
   "1588587143113084959": "564b7d0fb916",
-  "1588588927421075484": "0818dc266de0"
+  "1588588927421075484": "0818dc266de0",
+  "1588590243823616135": "564b7d0fb916",
+  "1588590381765754901": "ed97581c19ed",
+  "1588588657173070003": "8db4059c928e",
+  "1588590006157713501": "34772f3bc97a"
  },
  "grupPada": [
   "2027-01-01T11:07:11.545Z",
