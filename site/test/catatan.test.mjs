@@ -1007,7 +1007,7 @@ test("Chop a Tree: lima halaman topik, tiap gambar dipakai dan ukurannya benar, 
 
 test("CAT HEIST: enam halaman topik, tautannya ada, gambarnya pas, rumus cans-nya cocok, angkanya sama di dua bahasa", async () => {
   const c = catatanGame("cat-heist"), topik = c.angka.filter((a) => a.soal === "kelas"), slug = topik.map((a) => a.kelas.slug);
-  const { gambarTopik } = await import("../src/catatan/cat-heist-topik.mjs"), sharp = (await import("sharp")).default;
+  const { gambarTopik, HARGA_EMOTE } = await import("../src/catatan/cat-heist-topik.mjs"), sharp = (await import("sharp")).default;
   assert.deepEqual(slug, ["walkthrough", "cats", "griny", "weapons", "badges", "cans"]);
   for (const a of topik) assert.ok(a.baris.length >= 10, a.kelas.slug);
   const n = (s) => (s.match(/\d[\d.,:]*\d|\d/g) ?? []).map((x) => x.replace(/[.,:]/g, "")).sort().join(" ");
@@ -1025,6 +1025,12 @@ test("CAT HEIST: enam halaman topik, tautannya ada, gambarnya pas, rumus cans-ny
   // Total di tabel contoh = (cans + 30) x bonus waktu x pass, dibulatkan: rumus yang ditulis di halaman cans.
   const run = c.tabel.find((x) => x.judul.en.startsWith("Sample runs")).data;
   for (const [, cans, bonus, pass, total] of run) assert.equal(Math.round((Number(cans) + 30) * Number(bonus.slice(1)) * (/2x/.test(pass) ? 2 : 1) * (/VIP/.test(pass) ? 1.2 : 1)), Number(total), total);
+  // Harga toko di tabel sama dengan yang di halaman topik, dan jumlahnya cocok dengan baris "How many cans does everything cost?".
+  const angka = (s) => Number(String(s).replace(/\D/g, "")), tabel = (x) => c.tabel.find((y) => y.judul.en.startsWith(x)).data.en, jumlah = (d) => d.reduce((a, x) => a + angka(x[1]), 0);
+  for (const [nama, harga] of [...tabel("All cats"), ...tabel("All weapons")]) { const b = baris.find((x) => typeof x.nama === "string" && x.nama.replace(/ \(.*/, "") === nama && x.butir); assert.equal(angka(b.butir.en.at(-1)), angka(harga), nama); }
+  const semua = baris.find((x) => x.nama.en === "How many cans does everything cost?"), bagian = [jumlah(tabel("All cats")), jumlah(tabel("All weapons")), Object.values(HARGA_EMOTE).reduce((a, x) => a + x, 0)];
+  assert.deepEqual(semua.butir.en.map((x) => angka(x.split(": ")[1])), bagian);
+  assert.equal(angka(semua.en.split(" cans")[0]), bagian.reduce((a, x) => a + x, 0));
   const { readdirSync } = await import("node:fs"), dir = new URL("../public/assets/catatan/cat-heist/", import.meta.url);
   const ikon = baris.flatMap((b) => [...(b.pajang ?? []), ...(b.ikonButir ?? []).flat()]).map((x) => x.src.split("/").at(-1));
   assert.deepEqual([...new Set([...foto.map((f) => f.src.split("/").at(-1)), ...ikon, ...slug.flatMap((x) => [`atas-${x}.webp`, `kartu-${x}.webp`])])].sort(), readdirSync(dir).sort(), "tak ada gambar yatim");
