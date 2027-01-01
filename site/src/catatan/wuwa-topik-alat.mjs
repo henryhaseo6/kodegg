@@ -22,6 +22,7 @@ const KLIP = {
   "shorekeeper-skill": [386, 214], "shorekeeper-stellarealm": [386, 214], "shorekeeper-illation": [386, 214], "shorekeeper-discernment": [386, 214], "shorekeeper-dodge": [386, 214],
   "jingran-soul-raid": [386, 212], "jingran-stardome": [386, 214], "jingran-liberation": [386, 212], "jingran-skill": [386, 214], "jingran-intro": [386, 212],
   "iuno-lunar-cycle": [440, 248], "iuno-moon-domain": [440, 248], "iuno-skill": [440, 246], "iuno-moonbow": [440, 248], "iuno-outro": [440, 248], "iuno-liberation": [440, 248],
+  "lynae-spark": [440, 298], "lynae-leap": [440, 298], "lynae-liberation": [440, 298], "lynae-additive": [440, 298], "lynae-intro": [440, 298], "lynae-outro": [440, 298],
 };
 export const animasi = Object.keys(KLIP);
 export const n = (id, en) => ({ id, en });
@@ -38,7 +39,7 @@ export const LAYAR = {
 };
 export const layar = (nama, id, en) => ({ src: `${G}/${nama}.webp`, lebar: LAYAR[nama][0], tinggi: LAYAR[nama][1], id, en, penuh: LAYAR[nama][2] });
 /** Senjata khas, dari gambar banner resminya: [nama, tinggi gambar]. */
-export const SENJATA_BESAR = { "Nightmare's Desire": 464, "Everbright Polestar": 400, "Starfield Calibrator": 400, Frostburn: 400, "Forged Dwarf Star": 450, "Glint of Clouds": 400, "Azure Oath": 360, "Blooming Jadehaven": 432, "Unspoken Rue": 400, "Stellar Symphony": 432, "Thousandfold Deliverance": 335, "Moongazer's Sigil": 466 };
+export const SENJATA_BESAR = { "Nightmare's Desire": 464, "Everbright Polestar": 400, "Starfield Calibrator": 400, Frostburn: 400, "Forged Dwarf Star": 450, "Glint of Clouds": 400, "Azure Oath": 360, "Blooming Jadehaven": 432, "Unspoken Rue": 400, "Stellar Symphony": 432, "Thousandfold Deliverance": 335, "Moongazer's Sigil": 466, "Spectrum Blaster": 433 };
 export const senjata = (nama, id, en) => ({ src: `${G}/senjata-${slug(nama.replace("'", ""))}.webp`, lebar: 640, tinggi: SENJATA_BESAR[nama], id, en, penuh: 440 });
 
 const gambar = (nama) => (GAMBAR.includes(nama) ? { src: `${I}/${slug(nama)}.webp`, nama } : NAMA.includes(nama) && potret(nama) ? { src: potret(nama), nama, potret: true } : null);
