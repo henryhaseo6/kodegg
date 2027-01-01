@@ -1,4 +1,36 @@
 {
  "v": 1,
- "game": {}
+ "game": {
+  "roblox:jujutsu-civilization": {
+   "nama": "Jujutsu Civilization",
+   "slug": "jujutsu-civilization",
+   "pemain": 4392,
+   "jenis": "baru",
+   "sejak": "2027-01-01T16:07:12.020Z",
+   "kode": [
+    {
+     "code": "UPDATE3!",
+     "reward": null,
+     "baru": true,
+     "s": "6d6fa92fc1",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "resmi": []
+     }
+    }
+   ],
+   "titip": [
+    {
+     "code": "UPDATE3!",
+     "reward": "",
+     "denSejak": "2027-01-01T02:38:49.316Z",
+     "firstSeenAt": "2027-01-01T16:01:41.146Z",
+     "lemah": true,
+     "date": "2027-01-01T02:38:49.316Z"
+    }
+   ]
+  }
+ }
 }

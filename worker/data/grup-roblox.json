@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T15:05:18.561Z",
+ "updatedAt": "2027-01-01T16:05:15.477Z",
  "v": 1,
  "grup": {
   "25": {
@@ -37,6 +37,13 @@
   "2764998": {
    "baca": "2026-12-31T10:12:44.481Z",
    "akhir": "2026-10-26T16:02:25.101Z"
+  },
+  "2801805": {
+   "baca": "2027-01-01T16:01:24.775Z"
+  },
+  "2894777": {
+   "baca": "2027-01-01T16:01:24.775Z",
+   "akhir": "2026-12-19T03:02:52.407Z"
   },
   "2919215": {
    "baca": "2027-01-01T11:12:20.130Z",
@@ -87,6 +94,23 @@
   "3315676": {
    "baca": "2026-12-31T16:33:03.922Z",
    "akhir": "2026-05-15T05:37:31.365Z"
+  },
+  "3385385": {
+   "baca": "2027-01-01T16:01:24.775Z",
+   "lain": [
+    "Strucid",
+    "Strucid Mobile"
+   ],
+   "nama": [
+    "Lawless [Beta] [SALE!]",
+    "Strucid",
+    "Strucid Mobile",
+    "[Alpha] Infection",
+    "[CHAPTER 1] Strucid",
+    "NEW! Zombie Rampage 🔥"
+   ],
+   "daftarPada": "2027-01-01T16:01:24.775Z",
+   "akhir": "2026-12-26T00:36:50.871Z"
   },
   "3409233": {
    "baca": "2026-12-31T16:42:26.649Z",
@@ -621,8 +645,23 @@
   "12249805": {
    "baca": "2026-12-31T15:01:23.284Z"
   },
+  "12255003": {
+   "baca": "2027-01-01T16:01:24.775Z",
+   "akhir": "2026-12-24T16:06:14.411Z"
+  },
+  "12563021": {
+   "baca": "2027-01-01T16:01:24.775Z",
+   "akhir": "2026-12-11T20:02:27.060Z"
+  },
   "12564376": {
    "baca": "2026-12-31T11:42:02.169Z"
+  },
+  "12832037": {
+   "baca": "2027-01-01T16:01:24.775Z",
+   "tertutup": true
+  },
+  "12836673": {
+   "baca": "2027-01-01T16:01:24.775Z"
   },
   "12851171": {
    "baca": "2027-01-01T11:01:27.805Z",
@@ -768,6 +807,10 @@
    "baca": "2027-01-01T11:01:27.805Z",
    "akhir": "2026-12-05T20:28:36.078Z"
   },
+  "16762062": {
+   "baca": "2027-01-01T16:01:24.775Z",
+   "akhir": "2026-11-12T05:34:09.248Z"
+  },
   "16790592": {
    "baca": "2027-01-01T08:52:18.893Z",
    "lain": [],
@@ -842,6 +885,9 @@
    "baca": "2027-01-01T13:01:19.426Z",
    "akhir": "2026-12-20T06:45:18.895Z"
   },
+  "32418371": {
+   "baca": "2027-01-01T16:01:24.775Z"
+  },
   "32740991": {
    "baca": "2027-01-01T08:01:22.102Z"
   },
@@ -895,6 +941,10 @@
   "33723433": {
    "baca": "2026-12-31T16:42:26.649Z"
   },
+  "33751825": {
+   "baca": "2027-01-01T16:01:24.775Z",
+   "akhir": "2026-12-19T22:55:53.020Z"
+  },
   "33807855": {
    "baca": "2027-01-01T15:01:23.988Z",
    "akhir": "2026-12-05T18:54:59.065Z"
@@ -910,7 +960,7 @@
    "akhir": "2026-12-31T15:41:10.416Z"
   },
   "33907384": {
-   "baca": "2027-01-01T12:22:42.053Z",
+   "baca": "2027-01-01T16:01:24.775Z",
    "lain": [],
    "nama": [],
    "daftarPada": "2026-12-30T21:01:45.604Z",
@@ -994,7 +1044,7 @@
    "akhir": "2026-12-29T16:01:26.060Z"
   },
   "34492682": {
-   "baca": "2027-01-01T11:01:27.805Z",
+   "baca": "2027-01-01T16:01:24.775Z",
    "akhir": "2026-12-05T12:03:34.834Z"
   },
   "34644452": {
@@ -1067,6 +1117,9 @@
   "34929966": {
    "baca": "2027-01-01T11:01:27.805Z",
    "akhir": "2026-12-04T17:11:04.429Z"
+  },
+  "34931713": {
+   "baca": "2027-01-01T16:01:24.775Z"
   },
   "34970628": {
    "baca": "2027-01-01T11:22:36.404Z",
@@ -1228,7 +1281,7 @@
    "akhir": "2026-12-30T08:29:48.064Z"
   },
   "50866685": {
-   "baca": "2027-01-01T14:01:38.262Z",
+   "baca": "2027-01-01T16:01:24.775Z",
    "akhir": "2026-12-30T17:05:33.129Z",
    "lain": [],
    "nama": [],
@@ -1256,8 +1309,11 @@
    "daftarPada": "2026-12-28T13:01:24.549Z",
    "akhir": "2026-12-27T07:52:12.309Z"
   },
+  "71662262": {
+   "baca": "2027-01-01T16:01:24.775Z"
+  },
   "73856425": {
-   "baca": "2027-01-01T15:01:23.988Z",
+   "baca": "2027-01-01T16:01:24.775Z",
    "lain": [],
    "nama": [
     "[UPD🏍️] Simple Wheelie"
@@ -1350,7 +1406,7 @@
    "akhir": "2026-12-15T06:02:43.595Z"
   },
   "138882555": {
-   "baca": "2027-01-01T14:01:38.262Z",
+   "baca": "2027-01-01T16:01:24.775Z",
    "akhir": "2026-12-20T00:34:06.549Z"
   },
   "150958400": {
@@ -1446,7 +1502,7 @@
    "akhir": "2026-10-02T22:36:17.481Z"
   },
   "210457967": {
-   "baca": "2027-01-01T11:01:27.805Z",
+   "baca": "2027-01-01T16:01:24.775Z",
    "akhir": "2026-12-28T16:18:05.177Z",
    "lain": [],
    "nama": [
@@ -1517,7 +1573,7 @@
    "akhir": "2026-12-28T02:15:03.915Z"
   },
   "289825101": {
-   "baca": "2027-01-01T11:32:50.473Z",
+   "baca": "2027-01-01T16:01:24.775Z",
    "lain": [
     "Logo for Huang Baddies!",
     "[UPD] Logo For Animals 🦖 [Keyboard] ",
@@ -1549,7 +1605,7 @@
    "akhir": "2026-12-27T15:25:58.884Z"
   },
   "289921005": {
-   "baca": "2027-01-01T14:01:38.262Z",
+   "baca": "2027-01-01T16:01:24.775Z",
    "akhir": "2026-12-16T10:31:55.183Z"
   },
   "295243602": {
@@ -1557,7 +1613,7 @@
    "akhir": "2026-12-18T21:31:29.594Z"
   },
   "305006599": {
-   "baca": "2027-01-01T15:01:23.988Z",
+   "baca": "2027-01-01T16:01:24.775Z",
    "lain": [],
    "nama": [],
    "daftarPada": "2027-01-01T15:01:23.988Z",
@@ -1642,13 +1698,13 @@
    "akhir": "2026-12-03T23:36:20.725Z"
   },
   "384199583": {
-   "baca": "2027-01-01T13:01:19.426Z",
+   "baca": "2027-01-01T16:01:24.775Z",
    "lain": [],
    "nama": [
     "[W2🔥] +1 Firepower Per Click"
    ],
    "daftarPada": "2026-12-28T10:01:30.531Z",
-   "akhir": "2026-12-25T20:01:12.297Z"
+   "akhir": "2027-01-01T15:41:15.803Z"
   },
   "384610607": {
    "baca": "2027-01-01T10:01:22.481Z",
@@ -1704,7 +1760,7 @@
    "baca": "2026-12-30T21:01:45.604Z"
   },
   "446405201": {
-   "baca": "2027-01-01T11:01:27.805Z",
+   "baca": "2027-01-01T16:01:24.775Z",
    "lain": [],
    "nama": [],
    "daftarPada": "2026-12-28T10:01:30.531Z",
@@ -1798,6 +1854,10 @@
    "baca": "2026-12-31T14:32:30.145Z",
    "akhir": "2026-10-16T06:35:22.982Z"
   },
+  "522637919": {
+   "baca": "2027-01-01T16:01:24.775Z",
+   "akhir": "2026-10-31T19:00:14.653Z"
+  },
   "528251375": {
    "baca": "2027-01-01T08:01:22.102Z",
    "lain": [],
@@ -1830,7 +1890,7 @@
    "akhir": "2026-11-29T16:00:12.449Z"
   },
   "551939287": {
-   "baca": "2027-01-01T15:01:23.988Z",
+   "baca": "2027-01-01T16:01:24.775Z",
    "lain": [],
    "nama": [],
    "daftarPada": "2026-12-30T18:22:12.064Z",
@@ -1921,11 +1981,15 @@
    "akhir": "2026-12-23T18:45:59.264Z"
   },
   "597522028": {
-   "baca": "2027-01-01T14:01:38.262Z",
+   "baca": "2027-01-01T16:01:24.775Z",
    "lain": [],
    "nama": [],
    "daftarPada": "2027-01-01T14:01:38.262Z",
    "akhir": "2027-01-01T03:45:42.855Z"
+  },
+  "605494132": {
+   "baca": "2027-01-01T16:01:24.775Z",
+   "akhir": "2026-12-23T16:29:02.139Z"
   },
   "611551889": {
    "baca": "2026-12-31T10:12:44.481Z"
@@ -1983,7 +2047,7 @@
    "baca": "2027-01-01T03:01:44.111Z"
   },
   "665836232": {
-   "baca": "2027-01-01T15:01:23.988Z",
+   "baca": "2027-01-01T16:01:24.775Z",
    "lain": [],
    "nama": [
     "Latitude - Testing",
@@ -2135,7 +2199,7 @@
    "akhir": "2026-10-22T12:50:54.121Z"
   },
   "834589855": {
-   "baca": "2027-01-01T14:01:38.262Z",
+   "baca": "2027-01-01T16:01:24.775Z",
    "lain": [],
    "nama": [
     "🔨 Build and Survive 2!"
@@ -2225,7 +2289,7 @@
    "akhir": "2026-12-19T19:46:24.434Z"
   },
   "932945830": {
-   "baca": "2027-01-01T12:01:25.947Z",
+   "baca": "2027-01-01T16:01:24.775Z",
    "akhir": "2026-12-31T09:39:12.502Z",
    "lain": [],
    "nama": [],
@@ -2249,8 +2313,11 @@
    "daftarPada": "2026-12-28T11:01:26.632Z",
    "akhir": "2026-12-26T17:48:32.630Z"
   },
+  "979356871": {
+   "baca": "2027-01-01T16:01:24.775Z"
+  },
   "982021085": {
-   "baca": "2027-01-01T11:12:20.130Z",
+   "baca": "2027-01-01T16:01:24.775Z",
    "lain": [],
    "nama": [],
    "daftarPada": "2026-12-28T09:01:36.791Z",
@@ -2317,7 +2384,7 @@
    "akhir": "2026-12-20T02:30:36.009Z"
   },
   "1028968958": {
-   "baca": "2027-01-01T10:01:22.481Z",
+   "baca": "2027-01-01T16:01:24.775Z",
    "lain": [],
    "nama": [],
    "daftarPada": "2026-12-28T14:32:47.834Z",
@@ -2332,7 +2399,7 @@
    "akhir": "2026-12-03T20:42:41.415Z"
   },
   "1054104087": {
-   "baca": "2027-01-01T11:12:20.130Z",
+   "baca": "2027-01-01T16:01:24.775Z",
    "lain": [
     "👽 Alien Evolution "
    ],
@@ -2365,6 +2432,10 @@
    "daftarPada": "2026-12-28T12:16:08.722Z",
    "akhir": "2026-12-26T19:25:23.872Z"
   },
+  "1096489084": {
+   "baca": "2027-01-01T16:01:24.775Z",
+   "akhir": "2026-11-29T21:26:10.677Z"
+  },
   "1102401090": {
    "baca": "2027-01-01T11:01:27.805Z",
    "akhir": "2026-12-13T10:47:57.360Z"
@@ -2395,6 +2466,21 @@
   }
  },
  "pesan": [
+  {
+   "p": {
+    "id": "1588582891611992646",
+    "waktu": "2027-01-01T15:41:15.803Z",
+    "game": "1-huss-per-click",
+    "platform": "roblox",
+    "server": "+1 Huss Per Click (grup Roblox)",
+    "situs": true,
+    "grup": true,
+    "url": "https://www.roblox.com/communities/384199583/x#!/announcements/a129625e-012e-4732-8f76-786390ee6f11",
+    "cuplikan": "ADMIN ABUSE! Be ready for Admin Abuse, its starting in 20 minutes!!!",
+    "kode": []
+   },
+   "teks": "ADMIN ABUSE!\nBe ready for Admin Abuse, its starting in 20 minutes!!!"
+  },
   {
    "p": {
     "id": "1586111592989368068",
@@ -2631,27 +2717,6 @@
     "kode": []
    },
    "teks": "🧱SANDBOX for BRICK IT UP is here! (v1.0)\nBuild anything you want, on your own or with friends. Then lay it by hand, brick by brick!\n\n📱🖥️🎮 We did our best to make building comfortable on phone, PC and controller. If something feels off on your device, let us know!\n\n▶️ In the Lobby, press PLAY and choose SANDBOX\n\nThis is the very first version and we'll keep improving it. Tell us what to add next! 💬\nhttps://www.roblox.com/games/132378255645364/Brick-It-Up"
-  },
-  {
-   "p": {
-    "id": "1586051224938895254",
-    "waktu": "2026-12-25T16:01:19.432Z",
-    "game": "brick-it-up",
-    "platform": "roblox",
-    "server": "Brick It Up [SANDBOX] (grup Roblox)",
-    "situs": true,
-    "grup": true,
-    "url": "https://www.roblox.com/communities/421482598/x#!/announcements/6e4c6ea2-b71d-48a3-a975-10e658d2c03e",
-    "cuplikan": "🧱 BRICK IT UP UPDATE 2.0 IS HERE! 🌴 CHAPTER 2: AZTEC VALLEY! A whole new town to rebuild. Finish Village to unlock it! 👷 CLASSES! 10 classes with their own bonuses. Pick yours in the Lobby! 🔄 LOST BRICKS: open Settings, press RETURN, and all lost bricks go back to their piles. 🎬 New cutscenes ✨",
-    "kode": [
-     {
-      "code": "BESTBUILDERS",
-      "reward": "100 gems",
-      "endsAt": null
-     }
-    ]
-   },
-   "teks": "🧱 BRICK IT UP UPDATE 2.0 IS HERE!\n🌴 CHAPTER 2: AZTEC VALLEY! A whole new town to rebuild. Finish Village to unlock it!\n👷 CLASSES! 10 classes with their own bonuses. Pick yours in the Lobby!\n🔄 LOST BRICKS: open Settings, press RETURN, and all lost bricks go back to their piles.\n🎬 New cutscenes\n✨ Updated Lobby\n🎁 Use code BESTBUILDERS in the Shop for 100 gems!\nThank @everyone for playing, builders! 💛"
   },
   {
    "p": {
@@ -3105,32 +3170,6 @@
   },
   {
    "p": {
-    "id": "1586050891663693651",
-    "waktu": "2026-12-25T15:59:59.973Z",
-    "game": "eat-1-million-cookies",
-    "platform": "roblox",
-    "server": "[🎅] Eat 1 Million Cookies 🍪 (grup Roblox)",
-    "situs": true,
-    "grup": true,
-    "url": "https://www.roblox.com/communities/900029013/x#!/announcements/1d8ef0de-1ff6-4d6c-9095-eb43f9a1d0e1",
-    "cuplikan": "MERRY CHRISTMAS, HAVE THIS GIFT 🎁 🎄 Christmas Events END January 2nd ⭐ 3X ADMIN HOURS ALL WEEKEND: Live countdown in-game! 🎅 Santa is MISSING! Talk to the elves in spawn to find him! 🌌 NEW Void Class, the best class yet! - Think you can roll it? ❓ CHAPTER 2 JANUARY 2nd, ARE YOU READY?! 🎁 Use co",
-    "kode": [
-     {
-      "code": "SANTA",
-      "reward": null,
-      "endsAt": null
-     },
-     {
-      "code": "10MVISITS",
-      "reward": null,
-      "endsAt": null
-     }
-    ]
-   },
-   "teks": "MERRY CHRISTMAS, HAVE THIS GIFT 🎁\n🎄 Christmas Events END January 2nd\n⭐ 3X ADMIN HOURS ALL WEEKEND: Live countdown in-game!\n🎅 Santa is MISSING! Talk to the elves in spawn to find him!\n🌌 NEW Void Class, the best class yet! - Think you can roll it?\n❓ CHAPTER 2 JANUARY 2nd, ARE YOU READY?!\n\n🎁 Use code \"SANTA\" & \"10MVISITS\" in the Shop for a GIFT!\n👇 PLAY BELOW 👇"
-  },
-  {
-   "p": {
     "id": "1587806066640191304",
     "waktu": "2026-12-30T12:14:26.297Z",
     "game": "emergency-emden",
@@ -3280,21 +3319,6 @@
     "kode": []
    },
    "teks": "Highway Racing - Update 6 BIKESSS🏍️\n🎄 Christmas is coming to an end, and as a gift from our developers, you're getting one last awesome update for 2026!\n\n🔥 WHAT'S NEW?\n🏍️ MOTORCYCLES - Hit the streets with the new bikes!\n🏆 RANKED RACES - Compete against others and earn your rank!\n💎 BLACK MARKET - Spend your diamonds on rare, exclusive cars!\n🚗 WIDE BODY KITS - Give your cars an aggressive new look!\n🎨 CAR WRAPS - Customize your cars with wraps!\n💸 FREE 2X CASH BOOST - Enjoy double cash for 5 minutes!\n🔧 FIXES & IMPROVEMENTS - Bug fixes and quality of life add-ons!\n\n🏁 PLAY UPDATE 6 NOW!\n\nHave fun racing with the new bikes!"
-  },
-  {
-   "p": {
-    "id": "1586045664151165811",
-    "waktu": "2026-12-25T15:39:13.637Z",
-    "game": "hyper-goal",
-    "platform": "roblox",
-    "server": "Hyper Goal (grup Roblox)",
-    "situs": true,
-    "grup": true,
-    "url": "https://www.roblox.com/communities/664494600/x#!/announcements/42af4c27-8715-4db1-828f-fc94eaac8b92",
-    "cuplikan": "MASSIVE UPDATE TODAY 8PM This one will be huge, implemented all community feedback, added a ton of QOL and improved the entire game MASSIVELY… Don’t miss it! Also tomorrow an admin abuse to celebrate!",
-    "kode": []
-   },
-   "teks": "MASSIVE UPDATE TODAY 8PM\nThis one will be huge, implemented all community feedback, added a ton of QOL and improved the entire game MASSIVELY… Don’t miss it! \n\nAlso tomorrow an admin abuse to celebrate!"
   },
   {
    "p": {

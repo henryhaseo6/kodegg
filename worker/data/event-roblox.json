@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T15:15:22.263Z",
+ "updatedAt": "2027-01-01T16:06:54.372Z",
  "v": 1,
  "jadwal": {
   "1-anime-destroy-planet": [
@@ -78,14 +78,6 @@
     "judul": "ADMIN ABUSE + NEW YEARS",
     "mulai": "2027-01-02T20:00:06.129Z",
     "akhir": "2027-01-02T21:00:06.129Z"
-   }
-  ],
-  "1-huss-per-click": [
-   {
-    "id": "3734133576768291403",
-    "judul": "UPDATE 6 + ADMIN ABUSE",
-    "mulai": "2027-01-01T16:00:11.699Z",
-    "akhir": "2027-01-03T13:00:11.699Z"
    }
   ],
   "1-huss-training": [
@@ -204,6 +196,14 @@
     "akhir": "2027-01-03T17:00:31.441Z"
    }
   ],
+  "1-venom-evolution": [
+   {
+    "id": "4643130804487193155",
+    "judul": "UPDATE 12 + NEW YEAR",
+    "mulai": "2027-01-03T14:00:44.086Z",
+    "akhir": "2027-01-10T14:00:44.086Z"
+   }
+  ],
   "1-xenomorph-evolution": [
    {
     "id": "1605770778633175822",
@@ -238,12 +238,6 @@
   ],
   "adoptme": [
    {
-    "id": "3621668788004586090",
-    "judul": "1.2x Bonus Weekend!",
-    "mulai": "2027-01-01T16:05:14.852Z",
-    "akhir": "2027-01-04T15:45:14.852Z"
-   },
-   {
     "id": "500010686104077067",
     "judul": "ADOPT ME ADMIN ABUSE!",
     "mulai": "2027-01-02T17:00:57.334Z",
@@ -254,6 +248,12 @@
     "judul": "ADOPT ME NEW UPDATE!",
     "mulai": "2027-01-04T16:05:14.852Z",
     "akhir": "2027-01-08T15:45:14.852Z"
+   },
+   {
+    "id": "7956066632560935575",
+    "judul": "ADOPT ME 2D TUESDAY!",
+    "mulai": "2027-01-05T00:00:14.852Z",
+    "akhir": "2027-01-05T01:00:14.852Z"
    }
   ],
   "adventure-time-rpg": [
@@ -308,14 +308,6 @@
     "judul": "Update 6.5",
     "mulai": "2027-01-10T02:00:34.609Z",
     "akhir": "2027-01-23T05:40:34.609Z"
-   }
-  ],
-  "anime-fighters-simulator": [
-   {
-    "id": "5581280095783486076",
-    "judul": "NEW YEAR UPDATE",
-    "mulai": "2027-01-01T16:00:51.334Z",
-    "akhir": "2027-01-04T16:00:51.334Z"
    }
   ],
   "anime-fighting-simulator-kdmf": [
@@ -423,12 +415,6 @@
    }
   ],
   "arm-wrestle-simulator": [
-   {
-    "id": "2542535694226686624",
-    "judul": "Happy New Years Event",
-    "mulai": "2027-01-01T16:00:15.541Z",
-    "akhir": "2027-01-09T15:55:15.541Z"
-   },
    {
     "id": "2130242022473335427",
     "judul": "Cops vs Robbers",
@@ -619,12 +605,6 @@
    }
   ],
   "brainrot-card-battles": [
-   {
-    "id": "6512389423137686171",
-    "judul": "NEW YEAR UPDATE",
-    "mulai": "2027-01-01T16:00:00.000Z",
-    "akhir": "2027-01-05T08:00:00.000Z"
-   },
    {
     "id": "4148826451512263314",
     "judul": "ADMIN ABUSE",
@@ -902,8 +882,8 @@
    {
     "id": "5618354781729981030",
     "judul": "DUNGEONS",
-    "mulai": "2027-01-01T21:00:28.252Z",
-    "akhir": "2027-01-08T21:00:28.252Z"
+    "mulai": "2027-01-02T21:00:28.252Z",
+    "akhir": "2027-01-09T21:00:28.252Z"
    }
   ],
   "catch-and-tame": [
@@ -1110,12 +1090,6 @@
   ],
   "detective-duck": [
    {
-    "id": "358941670062031448",
-    "judul": "X2 QUACKS FRIDAY",
-    "mulai": "2027-01-01T16:00:00.000Z",
-    "akhir": "2027-01-02T02:00:00.000Z"
-   },
-   {
     "id": "3959394647387800152",
     "judul": "TRADER WEDNESDAY",
     "mulai": "2027-01-06T16:00:00.000Z",
@@ -1126,6 +1100,12 @@
     "judul": "X2 QUACKS FRIDAY",
     "mulai": "2027-01-08T16:00:00.000Z",
     "akhir": "2027-01-09T02:00:00.000Z"
+   },
+   {
+    "id": "8247888443990999603",
+    "judul": "[PIZZERIA] WEEKLY CASE",
+    "mulai": "2027-01-09T16:00:01.657Z",
+    "akhir": "2027-01-10T16:00:01.657Z"
    }
   ],
   "dig-into-secrets": [
@@ -1242,7 +1222,7 @@
    {
     "id": "5973283503001961112",
     "judul": "NEW UPDATE",
-    "mulai": "2027-01-02T18:00:32.307Z",
+    "mulai": "2027-01-03T18:00:32.307Z",
     "akhir": "2027-01-06T09:00:32.307Z"
    }
   ],
@@ -1395,7 +1375,7 @@
   "fish-for-space-animals": [
    {
     "id": "373153367207314081",
-    "judul": "AA + SAND WORM + ZONES",
+    "judul": "AA + SAND WORM + UPDATES",
     "mulai": "2027-01-02T15:00:58.081Z",
     "akhir": "2027-01-05T15:00:58.081Z"
    }
@@ -2510,14 +2490,6 @@
     "akhir": "2027-01-02T18:00:53.169Z"
    }
   ],
-  "run-a-farm": [
-   {
-    "id": "737314613697315599",
-    "judul": "Forever Update!",
-    "mulai": "2027-01-01T16:00:57.070Z",
-    "akhir": "2027-01-08T16:00:57.070Z"
-   }
-  ],
   "run-a-paris-cafe": [
    {
     "id": "2482673949215949460",
@@ -2568,14 +2540,6 @@
     "judul": "THE GANG WARS UPDATE",
     "mulai": "2027-01-09T17:00:57.862Z",
     "akhir": "2027-01-11T17:00:57.862Z"
-   }
-  ],
-  "savannah-life": [
-   {
-    "id": "5437199331501409042",
-    "judul": "Meerkat",
-    "mulai": "2027-01-01T16:00:00.000Z",
-    "akhir": "2027-01-08T16:00:00.000Z"
    }
   ],
   "scp-architect-x": [
@@ -3232,6 +3196,14 @@
     "akhir": "2027-01-01T18:00:00.000Z"
    }
   ],
+  "1-huss-per-click": [
+   {
+    "id": "3734133576768291403",
+    "judul": "UPDATE 6 + ADMIN ABUSE",
+    "mulai": "2027-01-01T16:00:11.699Z",
+    "akhir": "2027-01-03T13:00:11.699Z"
+   }
+  ],
   "1-huss-training": [
    {
     "id": "7096417296589128258",
@@ -3402,10 +3374,10 @@
   ],
   "adoptme": [
    {
-    "id": "3103746525229089417",
-    "judul": "ADOPT ME NEW UPDATE!",
-    "mulai": "2026-12-24T16:05:22.818Z",
-    "akhir": "2027-01-01T15:45:22.818Z"
+    "id": "3621668788004586090",
+    "judul": "1.2x Bonus Weekend!",
+    "mulai": "2027-01-01T16:05:14.852Z",
+    "akhir": "2027-01-04T15:45:14.852Z"
    }
   ],
   "adventure-time-rpg": [
@@ -3460,6 +3432,14 @@
     "judul": "WINTER UPDATE",
     "mulai": "2026-12-31T02:30:54.561Z",
     "akhir": "2027-01-23T05:37:54.561Z"
+   }
+  ],
+  "anime-fighters-simulator": [
+   {
+    "id": "5581280095783486076",
+    "judul": "NEW YEAR UPDATE",
+    "mulai": "2027-01-01T16:00:51.334Z",
+    "akhir": "2027-01-04T16:00:51.334Z"
    }
   ],
   "anime-nexus-rng-x": [
@@ -3544,6 +3524,12 @@
     "judul": "Christmas Event Part 5",
     "mulai": "2026-12-26T16:00:07.126Z",
     "akhir": "2027-01-02T16:00:07.126Z"
+   },
+   {
+    "id": "2542535694226686624",
+    "judul": "Happy New Years Event",
+    "mulai": "2027-01-01T16:00:15.541Z",
+    "akhir": "2027-01-09T15:55:15.541Z"
    }
   ],
   "arrow-a-dragon": [
@@ -3734,6 +3720,14 @@
     "judul": "XMAS Battlepass",
     "mulai": "2026-12-09T02:48:00.155Z",
     "akhir": "2027-01-05T20:00:00.155Z"
+   }
+  ],
+  "brainrot-card-battles": [
+   {
+    "id": "6512389423137686171",
+    "judul": "NEW YEAR UPDATE",
+    "mulai": "2027-01-01T16:00:00.000Z",
+    "akhir": "2027-01-05T08:00:00.000Z"
    }
   ],
   "brainrot-tower-defense": [
@@ -4260,6 +4254,14 @@
     "judul": "UPDATE + ADMIN ABUSE",
     "mulai": "2026-12-26T19:00:54.808Z",
     "akhir": "2027-01-02T19:00:54.808Z"
+   }
+  ],
+  "detective-duck": [
+   {
+    "id": "358941670062031448",
+    "judul": "X2 QUACKS FRIDAY",
+    "mulai": "2027-01-01T16:00:00.000Z",
+    "akhir": "2027-01-02T02:00:00.000Z"
    }
   ],
   "dinosaur-simulator": [
@@ -5048,14 +5050,6 @@
     "akhir": "2027-01-04T13:00:57.173Z"
    }
   ],
-  "jungle-life": [
-   {
-    "id": "7055630523357594197",
-    "judul": "Orangutan",
-    "mulai": "2026-12-25T16:00:00.000Z",
-    "akhir": "2027-01-01T16:00:00.000Z"
-   }
-  ],
   "junk-mechanics": [
    {
     "id": "3868513494712320658",
@@ -5216,14 +5210,6 @@
     "judul": "NEW YEARS UPDATE",
     "mulai": "2027-01-01T15:00:43.001Z",
     "akhir": "2027-01-08T15:00:43.001Z"
-   }
-  ],
-  "military-tycoon": [
-   {
-    "id": "7420983313631937208",
-    "judul": "PROJECT A UPDATE!",
-    "mulai": "2026-12-30T16:00:50.347Z",
-    "akhir": "2027-01-01T16:00:50.347Z"
    }
   ],
   "mini-city-tycoon": [
@@ -6058,6 +6044,14 @@
     "akhir": "2027-01-04T23:59:00.000Z"
    }
   ],
+  "run-a-farm": [
+   {
+    "id": "737314613697315599",
+    "judul": "Forever Update!",
+    "mulai": "2027-01-01T16:00:57.070Z",
+    "akhir": "2027-01-08T16:00:57.070Z"
+   }
+  ],
   "run-a-paris-cafe": [
    {
     "id": "6047738730471621207",
@@ -6118,6 +6112,14 @@
     "akhir": "2027-01-30T20:00:18.905Z"
    }
   ],
+  "savannah-life": [
+   {
+    "id": "5437199331501409042",
+    "judul": "Meerkat",
+    "mulai": "2027-01-01T16:00:00.000Z",
+    "akhir": "2027-01-08T16:00:00.000Z"
+   }
+  ],
   "scoped": [
    {
     "id": "128660674265088658",
@@ -6162,20 +6164,6 @@
     "judul": "SB2 Christmas Update",
     "mulai": "2026-12-19T00:05:12.345Z",
     "akhir": "2027-01-08T22:34:12.345Z"
-   }
-  ],
-  "shrek-in-the-backrooms": [
-   {
-    "id": "6542376432350397010",
-    "judul": "Shrekmas!",
-    "mulai": "2026-12-25T17:00:33.862Z",
-    "akhir": "2027-01-01T16:00:33.862Z"
-   },
-   {
-    "id": "758225227571397208",
-    "judul": "10 Days of Shrekmas!",
-    "mulai": "2026-12-16T14:00:33.862Z",
-    "akhir": "2027-01-01T16:00:33.862Z"
    }
   ],
   "silly-simon-says": [
