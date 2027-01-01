@@ -217,6 +217,7 @@ export default {
     },
     {
       judul: t("Event Natal", "Christmas event"),
+      selesai: "2026-12-31T20:02:50Z",
       ket: t("Sudah selesai sejak update Year of the Goat.", "Over since the Year of the Goat update."),
       baris: [
         { nama: t("Yang hilang", "What is gone"), id: "Salju dan barang-barang Natal. Pantainya berpasir lagi, dan sekarang turun hujan, bukan salju. Ice rink-nya juga hilang.", en: "The snow and the Christmas stuff. The beach is sand again, and it rains instead of snowing. The ice rink is gone too." },

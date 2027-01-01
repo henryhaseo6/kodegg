@@ -120,6 +120,7 @@ export default {
     },
     {
       judul: t("Santa's Wish dan Peppermint", "Santa's Wish and Peppermints"),
+      selesai: "2027-01-09T17:00:00Z",
       ket: t("Aturan dari pengumuman resmi 12 sampai 24 Desember 2026.", "Rules from the official posts of 12 to 24 December 2026."),
       baris: [
         { nama: "Santa's Wish", id: "Permintaan ditutup sebelum 27 Desember. Isinya hampir semua fishing rod ditambah 2 enchant.", en: "Wishes closed before 27 December. You could ask for almost any fishing rod plus 2 enchants." },

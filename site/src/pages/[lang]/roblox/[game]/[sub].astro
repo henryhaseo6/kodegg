@@ -2,20 +2,22 @@
 // /{lang}/roblox/{slug}/{update|panduan|hero} untuk game yang catatannya punya `halaman` (lib/halaman-game.mjs).
 import { existsSync } from "node:fs";
 import HalamanGame from "../../../../components/HalamanGame.astro";
+import HalamanLog from "../../../../components/HalamanLog.astro";
 import { LANGS } from "../../../../lib/i18n.mjs";
-import { punyaHalaman, SUB, subGame } from "../../../../lib/halaman-game.mjs";
+import { LOG, punyaHalaman, SUB, subGame } from "../../../../lib/halaman-game.mjs";
 import { loadRobloxCatalog, loadRobloxGame } from "../../../../lib/roblox.mjs";
 import { robloxHome } from "../../../../lib/routes.mjs";
 
 export async function getStaticPaths() {
   const games = (await loadRobloxCatalog()).filter((g) => punyaHalaman(g.id));
-  return LANGS.flatMap((lang) => games.flatMap((g) => subGame(g.id).map((key) => ({ params: { lang, game: g.slug, sub: SUB[key][lang] }, props: { key } }))));
+  return LANGS.flatMap((lang) => games.flatMap((g) => [...subGame(g.id), "log"].map((key) => ({ params: { lang, game: g.slug, sub: (SUB[key] ?? LOG)[lang] }, props: { key } }))));
 }
 const { lang, game: slug } = Astro.params;
 const g = await loadRobloxGame(slug);
 const tercatat = [...(g.resmi ?? []), ...(g.lain ?? [])].filter((c) => c.code);
 const kode = g.hilangSejak ? [] : tercatat; // game tutup: semua kodenya mati, jadi dicoret di riwayat update
 const og = existsSync(`public/assets/og/roblox/${g.id}.png`) ? `/assets/og/roblox/${g.id}.png` : "/assets/og/roblox-hub.png";
+const game = { id: g.id, nama: g.name, ikon: g.icon, dasar: `roblox/${slug}`, tag: "ROBLOX", roblox: true, tutup: g.hilangSejak, ...(g.hilangSejak && { jumlahKode: tercatat.length + g.archive.length }), og, jejak: [{ label: "Roblox", href: robloxHome(lang) }] };
 ---
 
-<HalamanGame lang={lang} sub={Astro.props.key} kode={kode} game={{ id: g.id, nama: g.name, ikon: g.icon, dasar: `roblox/${slug}`, tag: "ROBLOX", roblox: true, tutup: g.hilangSejak, ...(g.hilangSejak && { jumlahKode: tercatat.length + g.archive.length }), og, jejak: [{ label: "Roblox", href: robloxHome(lang) }] }} />
+{Astro.props.key === "log" ? <HalamanLog lang={lang} kode={kode} game={game} /> : <HalamanGame lang={lang} sub={Astro.props.key} kode={kode} game={game} />}

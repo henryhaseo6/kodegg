@@ -105,6 +105,7 @@ export default {
     },
     {
       judul: t("Christmas Pass gratis, sampai 6 Januari", "The free Christmas Pass, until 6 January"),
+      selesai: "2027-01-06T13:00:00Z",
       ket: t("Event Natalnya berjalan sejak 1 Desember 2026. Halaman event Roblox-nya menulis akhir 6 Januari, 13.00 UTC.", "The Christmas event has been running since 1 December 2026. Its Roblox event page lists the end as 6 January, 13:00 UTC."),
       baris: [
         { nama: t("Cara memulainya", "How to start"), id: "Datangi Santa di sebelah pohon Natal di lobby. Pass-nya gratis. Kamu naik level dengan mengumpulkan kado dari musuh yang kamu bunuh, di mode apa pun.", en: "Go to Santa next to the Christmas tree in the lobby. The pass is free. You level it up by collecting gifts from the enemies you kill, in any mode.",

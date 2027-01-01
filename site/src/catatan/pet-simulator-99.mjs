@@ -300,6 +300,7 @@ export default {
   angka: [
     {
       judul: t("Save Christmas: cara main event sled", "Save Christmas: how the sled event works"),
+      selesai: "2027-01-02T17:00:00Z",
       ket: t("Dari catatan resmi Update 108, 27 Desember 2026.", "From the official notes of Update 108, 26 December 2026."),
       baris: [
         { nama: "Night Sled", id: "Ambil sled di Santa's Workshop, lalu selamatkan sebanyak mungkin pet dalam satu run. Tiap Night sedikit lebih sulit.", en: "Grab a sled in Santa's Workshop and save as many pets as you can in a single run. Each Night gets a little tougher." },

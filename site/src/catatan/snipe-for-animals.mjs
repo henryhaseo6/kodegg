@@ -75,7 +75,8 @@ export default {
       ],
     },
     {
-      judul: t("Candy Cane Drive dan hadiahnya (sudah selesai)", "The Candy Cane Drive and its rewards (ended)"),
+      judul: t("Candy Cane Drive dan hadiahnya", "The Candy Cane Drive and its rewards"),
+      selesai: "2026-12-27T14:29:00Z",
       ket: t("Dari pengumuman 25 Desember 2026. Semua server mengumpulkan bersama selama 48 jam, dan event Natalnya sudah berakhir. Pengumuman Golden Week tidak menyebut hasil akhirnya.", "From the 25 December 2026 announcement. All servers collected together for 48 hours, and the Christmas event is over. The Golden Week announcement does not mention the final result."),
       baris: [
         { nama: t("Targetnya", "The goal"), id: "10 miliar Candy Cane dari semua server.", en: "10 billion Candy Canes across all servers." },
@@ -85,7 +86,8 @@ export default {
       ],
     },
     {
-      judul: t("Cara mengumpulkan Candy Cane di event Natal (sudah selesai)", "How Candy Canes were collected at Christmas (ended)"),
+      judul: t("Cara mengumpulkan Candy Cane di event Natal", "How Candy Canes were collected at Christmas"),
+      selesai: "2026-12-27T14:29:00Z",
       ket: t("Mata uang event Natal. Sejak Golden Week, Candy Cane di tambang goblin diganti GOLD. Dari catatan Update 3, 4, dan pengumuman 25 Desember.", "The Christmas event currency. Since Golden Week, the Candy Canes in the goblins' mine are replaced with GOLD. From the notes of Update 3 and 4 and the 25 December announcement."),
       baris: [
         { nama: "Arena Portal", id: "Tiap musuh yang dikalahkan memberi Candy Cane. Pengumuman 25 Desember menulis Gun Game: masuk lewat portal di spawn tiap 30 menit.", en: "Every enemy defeated gave Candy Canes. The 25 December announcement listed a Gun Game: enter the portal at spawn every 30 minutes." },
@@ -97,6 +99,7 @@ export default {
     },
     {
       judul: t("Christmas Presents dan Skin Shop di event Natal", "Christmas Presents and the Skin Shop at Christmas"),
+      selesai: "2026-12-27T14:29:00Z",
       ket: t("Dari pengumuman 25 Desember 2026. Event Natalnya sudah berakhir, dan pengumuman Golden Week tidak menyebut keduanya.", "From the 25 December 2026 announcement. The Christmas event is over, and the Golden Week announcement mentions neither."),
       baris: [
         { nama: "Christmas Presents", id: "Present berkedip yang muncul di berbagai stage. Yang menembaknya mendapat hadiah gratis, antara lain Lucky Snipe, Mystery Egg, Aurora Egg, Rainbow Egg, dan Christmas Egg.", en: "Flashing presents that appeared across the stages. Sniping them gave free rewards, including Lucky Snipes, Mystery Eggs, Aurora Eggs, Rainbow Eggs and Christmas Eggs." },
@@ -107,6 +110,7 @@ export default {
     },
     {
       judul: t("Isi Arena Portal di event Natal", "Inside the Arena Portal at Christmas"),
+      selesai: "2026-12-27T14:29:00Z",
       ket: t("Dari catatan Update 3, 12 Desember 2026. Pengumuman Golden Week tidak menyebut portal ini lagi.", "From the Update 3 notes, 12 December 2026. The Golden Week announcement no longer mentions this portal."),
       baris: [
         { nama: t("Musuhnya", "The enemies"), id: "Goblin, gingerbread man, present mimic, dan snowman jahat. Dilawan bersama satu server.", en: "Goblins, gingerbread men, present mimics and evil snowmen. You fought them with your whole server." },
@@ -117,6 +121,7 @@ export default {
     },
     {
       judul: t("Telur dan hewan Natal", "Christmas eggs and animals"),
+      selesai: "2026-12-27T14:29:00Z",
       ket: t("Dari catatan Update 3 dan 4. Event Natalnya sudah berakhir.", "From the notes of Update 3 and 4. The Christmas event is over."),
       baris: [
         { nama: "Aurora Egg", id: "6 hewan, dari Aurora Hare sampai Aurora Dragon. Selama event didapat dari Candy Cane Shop atau Christmas Pass.", en: "6 animals, from the Aurora Hare to the Aurora Dragon. During the event it came from the Candy Cane Shop or the Christmas Pass." },

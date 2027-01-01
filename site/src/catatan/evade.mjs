@@ -155,6 +155,7 @@ export default {
   angka: [
     {
       judul: t("Winter Event 2026", "Winter Event 2026"),
+      selesai: "2027-01-18T23:00:00Z",
       ket: t("Berjalan sampai 18 Januari 2027. Dari pengumuman resmi 18 sampai 25 Desember.", "Runs until 18 January 2027. From the official announcements of 18 to 25 December."),
       baris: [
         { nama: "Stars", id: "Muncul di sekitar map. Dipakai untuk membeli kosmetik musim dingin di battlepass.", en: "Spawn around the map. Spend them on Winter cosmetics in the battlepass." },

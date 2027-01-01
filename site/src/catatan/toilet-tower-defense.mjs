@@ -147,6 +147,7 @@ export default {
   angka: [
     {
       judul: t("Mode event Rewind", "Rewind event modes"),
+      selesai: "2027-01-16T18:00:00Z",
       ket: t("Dari update 26 Desember. Masuk lewat portal Rewind di lobby. Event-nya berakhir 16 Januari waktu New York.", "From the 26 December update. Enter through the Rewind portal in the lobby. The event ends on 16 January, New York time."),
       baris: [
         { nama: "Easter 2024", id: "Easy, 10 wave.", en: "Easy, 10 waves." },
@@ -181,6 +182,7 @@ export default {
     },
     {
       judul: t("Crate dan Christmas Pass", "Christmas crates and pass"),
+      selesai: "2027-01-07T05:00:00Z",
       ket: t("Presents dipakai di Christmas Shop. Peluang isi dua crate ini tidak diumumkan. Event Natal berakhir 6 Januari.", "Presents are spent in the Christmas Shop. The chances in these two crates were not announced. The Christmas event ends on 6 January."),
       baris: [
         { nama: "Snow Crate", id: "100 Presents. Isinya Jolly Cameraman, Festive Speakerman, Snowboard Cameraman, Snowglobe TV Man, atau Titan Yeti TV Man (Ultimate).", en: "100 Presents. Holds Jolly Cameraman, Festive Speakerman, Snowboard Cameraman, Snowglobe TV Man or Titan Yeti TV Man (Ultimate)." },
@@ -192,6 +194,7 @@ export default {
     },
     {
       judul: t("Quest pohon Natal", "Christmas tree quests"),
+      selesai: "2027-01-07T05:00:00Z",
       ket: t("Quest dari Elf Camerawoman ini sudah berakhir 25 Desember. Hadiah yang sudah kamu dapat masih bisa dibuka sampai event Natal berakhir pada 6 Januari.", "These quests from the Elf Camerawoman ended on 25 December. Gifts you already earned can still be opened until the Christmas event ends on 6 January."),
       baris: [
         { nama: t("Hadiah", "Gifts"), id: "Tiap quest yang kamu selesaikan menaruh satu hadiah di bawah pohon.", en: "Every quest you finished put one gift under the tree." },

@@ -14,6 +14,7 @@ export const halaman = (slug, nama, bagian, kelas) => ({
 
 const krampus = {
   judul: n("Krampus dan event Natal", "Krampus and the Christmas event"),
+  selesai: "2027-01-04T05:00:00Z",
   ket: n(
     "Jadwal dan aturan dasarnya dari catatan resmi 24 dan 25 Desember 2026. Angka Krampus dari wiki komunitas, dan cara farming dari pemain di Discord resminya.",
     "The schedule and basic rules come from the official notes of 24 and 25 December 2026. Krampus numbers come from the community wiki, and farming tips from players on the official Discord.",

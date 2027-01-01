@@ -65,6 +65,7 @@ export default {
   angka: [
     {
       judul: t("Season 4: Wolf Moon", "Season 4: Wolf Moon"),
+      selesai: "2027-01-29T00:00:00Z",
       ket: t("1 sampai 29 Januari 2027, dari pengumuman Discord dan event resminya di Roblox.", "1 to 29 January 2027, from the Discord announcements and its official Roblox event."),
       baris: [
         { nama: "Werewolf", id: "Class Legendary baru. Kamu bertarung sebagai manusia, lalu berubah jadi werewolf dengan health lebih banyak. Serangannya lompatan, cakaran, dan shadow wolves. Bisa dicoba di Class Trial.", en: "A new Legendary class. You fight as a human, then turn into a werewolf with more health. It leaps, claws and calls shadow wolves. You can try it in a Class Trial." },
@@ -170,6 +171,7 @@ export default {
     },
     {
       judul: t("Season 3: Deep Freeze", "Season 3: Deep Freeze"),
+      selesai: "2027-01-01T00:00:00Z",
       ket: t("Sudah selesai. Season ini berjalan dari 4 Desember 2026 sampai 1 Januari 2027.", "Now over. This season ran from 4 December 2026 to 1 January 2027."),
       baris: [
         { nama: "Season Pass", id: "40 tier, lalu 60 hadiah bonus gratis untuk semua pemain.", en: "40 tiers, then 60 bonus rewards that are free for everyone." },

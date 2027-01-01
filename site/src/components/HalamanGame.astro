@@ -10,6 +10,7 @@ import AdSlot from "./AdSlot.astro";
 import CopyScript from "./CopyScript.astro";
 import KotakAngka from "./KotakAngka.astro";
 import GambarAtas from "./GambarAtas.astro";
+import ArsipEvent from "./ArsipEvent.astro";
 import GameTutup from "./GameTutup.astro";
 import HeroGame from "./HeroGame.astro";
 import IsiBaris from "./IsiBaris.astro";
@@ -20,7 +21,7 @@ import TabelAngka from "./TabelAngka.astro";
 import TabGame from "./TabGame.astro";
 import VideoResmi from "./VideoResmi.astro";
 import "../styles/gamepage.css";
-import { isiPanduan as daftarIsi, jangkar, jangkarKelas, kelasGame, kelasPaths, kelompokEvent, menurutSoal, riwayatGame, subGame, subPaths, tandaUpdate, topikSamping } from "../lib/halaman-game.mjs";
+import { isiPanduan as daftarIsi, JANGKAR_ARSIP, jangkar, jangkarKelas, kelasGame, kelasPaths, kelompokEvent, menurutSoal, riwayatGame, subGame, subPaths, sudahSelesai, tandaUpdate, topikSamping } from "../lib/halaman-game.mjs";
 import { catatanGame, tanggalGame } from "../lib/catatan.mjs";
 import { bannerUpdate } from "../lib/banner-event.mjs";
 import BolehSalin from "./BolehSalin.astro";
@@ -56,10 +57,15 @@ const mendatang = (game.tutup ? [] : [c.mendatang ?? []].flat()).filter((m) => D
 const tahun = (u) => new Date(u.waktu).getUTCFullYear();
 const perTahun = [...new Set(riwayat.map(tahun))].map((t) => [t, riwayat.filter((u) => tahun(u) === t)]);
 
-const angka = menurutSoal(c.angka, "panduan"), kiat = menurutSoal(c.lain, "panduan"), soalUpdate = menurutSoal(c.lain, "update");
+// Event yang sudah selesai (`selesai` di catatannya) pindah ke arsip di bawah (ArsipEvent.astro).
+const jalan = (x) => !sudahSelesai(x), arsip = (x) => sudahSelesai(x);
+const tabel = (c.tabel ?? []).filter(jalan), angka = menurutSoal(c.angka, "panduan").filter(jalan), kiat = menurutSoal(c.lain, "panduan").filter(jalan), soalUpdate = menurutSoal(c.lain, "update");
+const kelasJalan = kelasGame(c).filter(jalan), samping = topikSamping(c).filter(jalan);
+const selesai = { tabel: (c.tabel ?? []).filter(arsip), angka: menurutSoal(c.angka, "panduan").filter(arsip), kiat: menurutSoal(c.lain, "panduan").filter(arsip), kelas: kelasGame(c).filter(arsip) };
 const isiPanduan = [
-  ...daftarIsi(c, lang),
+  ...daftarIsi(c, lang).filter((x) => !x.selesai),
   c.panduan && { j: "player-guides", h: c.panduan.judul?.[lang] ?? (id ? "Panduan dari pemain" : "Guides by players") },
+  Object.values(selesai).some((x) => x.length) && { j: JANGKAR_ARSIP, h: id ? "Event yang sudah selesai" : "Past events" },
 ].filter(Boolean);
 
 // Terakhir diperbarui: tulisan tangan, atau perubahan dari pengumuman developer (lib/panduan-ubah.mjs).
@@ -221,13 +227,13 @@ const JENIS = { update: "UPDATE", jadwal: id ? "JADWAL" : "SCHEDULE", event: "EV
                 <section id={jangkarKelas(c)}>
                   <h2>{c.kelas.judul[lang]}</h2>
                   <p>{c.kelas.ket[lang]}</p>
-                  <KartuKelas lang={lang} dasar={game.dasar} kelas={kelasGame(c).filter((a) => !topikSamping(c).includes(a))} penanda />
+                  <KartuKelas lang={lang} dasar={game.dasar} kelas={kelasJalan.filter((a) => !samping.includes(a))} penanda />
                 </section>
               )}
-              {topikSamping(c).length > 0 && (
+              {samping.length > 0 && (
                 <section id="topic-guides">
                   <h2>{id ? "Panduan per topik" : "Guides by topic"}</h2>
-                  <KartuKelas lang={lang} dasar={game.dasar} kelas={topikSamping(c)} penanda />
+                  <KartuKelas lang={lang} dasar={game.dasar} kelas={samping} penanda />
                 </section>
               )}
               <nav class="hg-lompat" aria-label={id ? "Isi halaman" : "On this page"}>
@@ -253,7 +259,7 @@ const JENIS = { update: "UPDATE", jadwal: id ? "JADWAL" : "SCHEDULE", event: "EV
                   {c.tier.bawah && <p>{c.tier.bawah[lang]}</p>}
                 </section>
               )}
-              {(c.tabel ?? []).map((x) => (
+              {tabel.map((x) => (
                 <section id={jangkar(x.judul.en)}><h2>{x.judul[lang]}</h2><TanggalBagian lang={lang} cap={cap.tabel(x)} /><p>{x.ket[lang]}</p><TabelAngka lang={lang} tabel={x} /></section>
               ))}
               {angka.map((a) => (
@@ -282,6 +288,7 @@ const JENIS = { update: "UPDATE", jadwal: id ? "JADWAL" : "SCHEDULE", event: "EV
                   <HapusKredit lang={lang} />
                 </section>
               )}
+              {isiPanduan.some((x) => x.j === JANGKAR_ARSIP) && <ArsipEvent lang={lang} dasar={game.dasar} cap={cap} {...selesai} />}
               <BolehSalin lang={lang} />
             </>
           )}
