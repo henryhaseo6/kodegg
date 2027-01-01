@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T16:31:32.837Z",
+ "updatedAt": "2027-01-01T16:51:50.863Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -16865,6 +16865,21 @@
   ],
   "volleyballlegends": [
    {
+    "id": "1588598803244650618",
+    "waktu": "2027-01-01T16:30:34.868Z",
+    "url": "https://discord.com/channels/1328110081136398427/1328110082226913470/1588595302829654238",
+    "jenis": "event",
+    "sampai": "2027-01-02",
+    "judul": {
+     "id": "SHERIFF KORUTO Returns",
+     "en": "SHERIFF KORUTO Returns"
+    },
+    "isi": {
+     "id": "SHERIFF KORUTO kembali selama 24 jam saja, sampai 2 Januari 2027 pukul 16:30 UTC.",
+     "en": "SHERIFF KORUTO is back for 24 hours only, until 2 January 2027 16:30 UTC."
+    }
+   },
+   {
     "id": "1588232806436495556",
     "waktu": "2026-12-31T16:30:08.993Z",
     "url": "https://discord.com/channels/1328110081136398427/1358889836098093180/1588257129503129662",
@@ -20102,7 +20117,8 @@
   "1588590381765754901": "ed97581c19ed",
   "1588588657173070003": "8db4059c928e",
   "1588590006157713501": "34772f3bc97a",
-  "1588593393901117514": "833ee15d4fa7"
+  "1588593393901117514": "833ee15d4fa7",
+  "1588598803244650618": "b1c461a7407f"
  },
  "grupPada": [
   "2027-01-01T11:07:11.545Z",
