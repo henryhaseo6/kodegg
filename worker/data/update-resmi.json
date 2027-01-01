@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T16:51:50.863Z",
+ "updatedAt": "2027-01-01T17:07:29.540Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -315,6 +315,22 @@
    }
   ],
   "1-power-per-click": [
+   {
+    "id": "1588602945228988584",
+    "waktu": "2027-01-01T17:00:56.958Z",
+    "url": "https://www.roblox.com/events/620811458680324768",
+    "jenis": "event",
+    "sampai": "2027-01-15",
+    "selesai": "2027-01-15T16:00:56.958Z",
+    "judul": {
+     "id": "ADMIN ABUSE dengan HIPPO raksasa dan WORLD 19",
+     "en": "ADMIN ABUSE with a giant HIPPO and WORLD 19"
+    },
+    "isi": {
+     "id": "Mulai 1 Januari pukul 6 PM CET, HIPPO berjatuhan dari langit dan menghancurkan wall pemain. WORLD 19 dibuka di akhir acara.",
+     "en": "Starting January 1 at 6 PM CET, HIPPOS fall from the sky and smash your walls. WORLD 19 opens at the end of the event."
+    }
+   },
    {
     "id": "1586066033733759261",
     "waktu": "2026-12-25T17:00:10.124Z",
@@ -7570,6 +7586,22 @@
   ],
   "imposters-and-roles": [
    {
+    "id": "1588602869005944106",
+    "waktu": "2027-01-01T17:00:38.785Z",
+    "url": "https://www.roblox.com/events/1740812513825653346",
+    "jenis": "event",
+    "sampai": "2027-01-29",
+    "selesai": "2027-01-29T17:00:38.785Z",
+    "judul": {
+     "id": "Map baru Mira Plus dijadwalkan rilis 1 Januari 2027",
+     "en": "New map Mira Plus is set for release on January 1, 2027"
+    },
+    "isi": {
+     "id": "Berlokasi di kantor di atas awan tanpa fog, map ini punya room, sabotage, dan mekanik unik, Sky Rail, sistem vents baru, serta tempat khusus yang membuat dead body jatuh ke abyss.",
+     "en": "Set in an office above the clouds with no fog, it has unique rooms, sabotages and mechanics, Sky Rail, a new vents system and special spots where dead bodies drop into the abyss."
+    }
+   },
+   {
     "id": "1584129656964375370",
     "waktu": "2026-12-20T08:45:41.926Z",
     "url": "https://www.roblox.com/events/5459270171281719907",
@@ -13497,6 +13529,20 @@
   ],
   "slap-battles": [
    {
+    "id": "1588602846642311770",
+    "waktu": "2027-01-01T17:00:33.453Z",
+    "url": "https://www.roblox.com/events/6294599465410101840",
+    "jenis": "update",
+    "judul": {
+     "id": "Goat Update menghadirkan glove baru",
+     "en": "Goat Update brings a new glove"
+    },
+    "isi": {
+     "id": "Menyambut 2027 sebagai Year of the Goat, update ini membawa glove baru untuk dicoba beserta beberapa perubahan lain.",
+     "en": "Marking 2027 as the Year of the Goat, this update brings a new glove to try out along with some other changes."
+    }
+   },
+   {
     "id": "1583529400380312268",
     "waktu": "2026-12-18T17:00:29.604Z",
     "url": "https://www.roblox.com/events/4399705717253210808",
@@ -15801,6 +15847,20 @@
    }
   ],
   "throw-powers-for-superheroes": [
+   {
+    "id": "1588602830570079289",
+    "waktu": "2027-01-01T17:00:29.621Z",
+    "url": "https://www.roblox.com/events/5221740484990468729",
+    "jenis": "update",
+    "judul": {
+     "id": "INVASION PT. 2: dua area baru dan QUEST SYSTEM",
+     "en": "INVASION PT. 2: two new areas and a QUEST SYSTEM"
+    },
+    "isi": {
+     "id": "Ada juga dua RARITIES baru, perbaikan bug, perubahan QOL, dan dukungan console yang dirombak.",
+     "en": "It also has two new RARITIES, bug fixes, QOL changes, and revamped console support."
+    }
+   },
    {
     "id": "1586066001769582980",
     "waktu": "2026-12-25T17:00:02.503Z",
@@ -18158,6 +18218,25 @@
  },
  "kodeNyasar": [
   {
+   "id": "1588568581330552193",
+   "waktu": "2027-01-01T14:44:23.966Z",
+   "game": "criminal-simulator",
+   "platform": "roblox",
+   "server": "[🖼️MUSEUM] Criminal Simulator 💰 (grup Roblox)",
+   "url": "https://www.roblox.com/communities/206554150/x#!/announcements/c77d9062-3bd7-4647-8c9e-a8dbe626c5ef",
+   "situs": true,
+   "grup": true,
+   "cuplikan": "Suburbs and Museum Heist New Map and Heist - Suburbs and Museum Heist 🖼️ Rob the Museum and Steal the Mona Lisa with increased security New Suburbs Map for Level 25 players Rob the Mansion in the Suburbs for the Museum Plans! New types of security to bypass (drones, shutters, motion sensors, etc) L",
+   "kode": [],
+   "kandidat": [],
+   "ragu": [
+    {
+     "code": "MAFIA",
+     "alasan": "tertulis di pengumuman grup Roblox resmi developernya, belum ada di daftar kode kita"
+    }
+   ]
+  },
+  {
    "id": "1586366775288082459",
    "waktu": "2026-12-26T12:55:12.498Z",
    "game": "restaurant-tycoon-2",
@@ -18175,16 +18254,28 @@
      "alasan": "tertulis di pengumuman grup Roblox resmi developernya, belum ada di daftar kode kita"
     }
    ]
+  },
+  {
+   "id": "1588587940094437073",
+   "waktu": "2027-01-01T16:01:19.455Z",
+   "game": "savannah-life",
+   "platform": "roblox",
+   "server": "[🐾] Savannah Life (grup Roblox)",
+   "url": "https://www.roblox.com/communities/34481840/x#!/announcements/afad9dc8-4c5d-4de6-abb3-cf69facd343e",
+   "situs": true,
+   "grup": true,
+   "cuplikan": "🐾 The Meerkat is here! Dig your own den The Meerkat is out now in Savannah Life, and you can dig dens! 🕳️ Dig tunnels and chambers with your friends and hide when a leopard comes 🐾 Knock enemies back with the Claw Swipe 🦡 The Warthog, Porcupine, Hyena and African Wild Dog can dig too 🎁 Use code",
+   "kode": [],
+   "kandidat": [],
+   "ragu": [
+    {
+     "code": "LOOKOUT",
+     "alasan": "tertulis di pengumuman grup Roblox resmi developernya, belum ada di daftar kode kita"
+    }
+   ]
   }
  ],
  "dibaca": {
-  "1585337537164214423": "9b15d95543a0",
-  "1585337483338588301": "693e4f0fed51",
-  "1585335080686562119": "3d49285d51ab",
-  "1585333721148481049": "78082bbfe7aa",
-  "1585341365330742184": "8f049dfacb0d",
-  "1585341215540173050": "4d38e981dc50",
-  "1585341482787807243": "a7acf4c62598",
   "1585346631585331407": "6612a94f47ff",
   "1585352780757986357": "f23698785119",
   "1585363589097726207": "e548df6ea956",
@@ -19183,7 +19274,6 @@
   "1585367976105038326": "366cb99b78b5",
   "1586224842741437198": "61676afa99b4",
   "1585722941239829309": "3657d703858e",
-  "1585341232162224436": "b6328b0e150f",
   "1585503180518307555": "1fa58642be16",
   "1587026461259206787": "cfb65ff8d06c",
   "1587026489533145252": "0a20284860e4",
@@ -19355,13 +19445,11 @@
   "1587354900289949729": "cd53247aee94",
   "1587361064100692120": "cd53247aee94",
   "1586443478631329740": "31d129a13f36",
-  "1585341255435941594": "891fa135dfcc",
   "1586066070300064520": "21e346c18424",
   "1586066001769582980": "b4ef59811cc6",
   "1585416713011611334": "39ec4c7ae75d",
   "1586050988757558299": "e11d1c4cefac",
   "1585779128567908508": "1431be610187",
-  "1585341342497534920": "b145e64e3021",
   "1587374373617016916": "9bf65f790dbb",
   "1587374374573310023": "3639f2eaca00",
   "1585416803445058900": "f5d166a4b0e1",
@@ -20118,7 +20206,14 @@
   "1588588657173070003": "8db4059c928e",
   "1588590006157713501": "34772f3bc97a",
   "1588593393901117514": "833ee15d4fa7",
-  "1588598803244650618": "b1c461a7407f"
+  "1588598803244650618": "b1c461a7407f",
+  "1588602909254800548": "bc589d797f99",
+  "1588595210870257034": "b7e398a7cbb3",
+  "1588602846642311770": "c849723c7c64",
+  "1588602869005944106": "41c82e0295b8",
+  "1588602945228988584": "41a333246ac3",
+  "1588602830570079289": "229510f592fb",
+  "1588595179626389440": "7a836655ac30"
  },
  "grupPada": [
   "2027-01-01T11:07:11.545Z",
