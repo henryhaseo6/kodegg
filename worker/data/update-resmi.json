@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T12:36:14.840Z",
+ "updatedAt": "2027-01-01T12:41:54.036Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -8838,6 +8838,37 @@
    }
   ],
   "mlbb": [
+   {
+    "id": "1588535985115897897",
+    "waktu": "2027-01-01T12:30:10.346Z",
+    "url": "https://discord.com/channels/342452785658331137/499431303482179584/1588534801999073445",
+    "jenis": "event",
+    "sampai": "2027-01-31",
+    "judul": {
+     "id": "January Exquisite Collection",
+     "en": "January Exquisite Collection"
+    },
+    "isi": {
+     "id": "Event January Exquisite Collection berlangsung 1 sampai 31 Januari, dengan Collector skin baru Ixia \"Gilded Warden\" dan diskon 50% untuk 1X Draw pertama tiap hari.",
+     "en": "The January Exquisite Collection event runs from 1 to 31 January, with the new Collector skin Ixia \"Gilded Warden\" and 50% OFF your first 1X Draw each day."
+    },
+    "rincian": {
+     "id": [
+      "Draw: 50% OFF untuk 1X Draw pertama per hari dengan Diamonds atau Crystals of Aurora",
+      "Shop: diskon 10% untuk Collector skin baru (harga normal kembali saat muncul lagi berikutnya) dan 20% untuk Luckybox skin yang kembali",
+      "StarLight: aktifkan StarLight Membership dengan 300 Diamonds untuk langsung dapat 300 Crystals of Aurora dan 2 Lightborn Keys, diklaim lewat event Premium Supply",
+      "Collector skin kembali: Vexana \"The Sun Empress\", Gusion \"Night Owl\", Granger \"Agent Z\", dan Khufra \"Volcanic Overlord\" untuk waktu terbatas",
+      "Luckybox skin kembali: Chang'e \"Lunar Magic\", Claude \"Mecha Dragon\", Alice \"Wizardry Teacher\", dan banyak lagi masuk draw pool untuk waktu terbatas"
+     ],
+     "en": [
+      "Draw: 50% OFF your first 1X Draw per day using Diamonds or Crystals of Aurora",
+      "Shop: 10% OFF the new Collector skin (regular price will be restored upon next return) and 20% OFF returning Luckybox skins",
+      "StarLight: activate StarLight Membership for 300 Diamonds to instantly receive 300 Crystals of Aurora and 2 Lightborn Keys, claimed via the Premium Supply event",
+      "Returning Collector skins: Vexana \"The Sun Empress\", Gusion \"Night Owl\", Granger \"Agent Z\", and Khufra \"Volcanic Overlord\" for a limited time",
+      "Returning Luckybox skins: Chang'e \"Lunar Magic\", Claude \"Mecha Dragon\", Alice \"Wizardry Teacher\", and many more joined the draw pool for a limited time"
+     ]
+    }
+   },
    {
     "id": "1588531468433498152",
     "waktu": "2027-01-01T12:15:17.346Z",
@@ -20001,7 +20032,9 @@
   "1588529003373924504": "299d096f57d5",
   "1588527264151225749": "77e87f797dbe",
   "1588530647071326421": "8ee04749a8fa",
-  "1588531468433498152": "9a4e2a1842b7"
+  "1588531468433498152": "9a4e2a1842b7",
+  "1588533151851094046": "cbfaf4909fc8",
+  "1588535985115897897": "0eeacb3305e3"
  },
  "grupPada": [
   "2027-01-01T11:07:11.545Z",
