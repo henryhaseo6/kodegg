@@ -135,8 +135,8 @@ export default {
   gambarMilik: "Lilith Games",
   gambarAsal: t("dari Discord resminya", "comes from its official Discord"),
   ringkas: t(
-    "Companions adalah versi AFK Arena yang lebih ringan, dengan kode sendiri. Tiga kode resminya sekarang untuk Thanksgiving, kolaborasi, dan Natal. Tukar di halaman resmi dengan UID kamu, satu kali per akun.",
-    "Companions is the lighter version of AFK Arena, with its own codes. Its three official codes right now are for Thanksgiving, the collaboration and Christmas. Redeem them on the official page with your UID, once per account.",
+    "Companions adalah versi AFK Arena yang lebih ringan, dengan kode sendiri. Tiga kode resminya sekarang untuk kolaborasi, Natal, dan Tahun Baru. Tukar di halaman resmi dengan UID kamu, satu kali per akun.",
+    "Companions is the lighter version of AFK Arena, with its own codes. Its three official codes right now are for the collaboration, Christmas and New Year. Redeem them on the official page with your UID, once per account.",
   ),
   mendatang: [
     {
@@ -221,10 +221,10 @@ export default {
     {
       soal: "kode",
       judul: t("Cara kode Companions bekerja", "How Companions codes work"),
-      ket: t("Dari pengumuman kode di Discord resmi, November dan Desember 2026.", "From the code announcements on the official Discord, November and December 2026."),
+      ket: t("Dari pengumuman kode di Discord resmi, November 2026 sampai Januari 2027.", "From the code announcements on the official Discord, November 2026 to January 2027."),
       baris: [
         b(["Dua game, dua kode", "Two games, two codes"], "Pengumuman kode berisi satu kode untuk Classic dan satu untuk Companions. Kode yang salah versi akan ditolak.", "Code announcements carry one code for Classic and one for Companions. A code for the wrong version is rejected."),
-        b(["Kapan keluar", "When they appear"], "Di hari besar dan kolaborasi: Halloween, Thanksgiving, kolaborasi 22 Desember, lalu Natal.", "On holidays and with collaborations: Halloween, Thanksgiving, the collaboration on 22 December, then Christmas."),
+        b(["Kapan keluar", "When they appear"], "Di hari besar dan kolaborasi: Halloween, Thanksgiving, kolaborasi 22 Desember, Natal, lalu Tahun Baru.", "On holidays and with collaborations: Halloween, Thanksgiving, the collaboration on 22 December, Christmas, then New Year."),
         b(["Terlalu banyak percobaan", "Too many attempts"], "Seorang pemain mendapat pesan \"too many attempts\" sesudah satu kode. Tunggu dulu sebelum mencoba lagi.", "One player got the message \"too many attempts\" after a single code. Wait a while before you try again."),
       ],
     },

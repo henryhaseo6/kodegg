@@ -133,8 +133,8 @@ export default {
   gambarMilik: "Lilith Games",
   gambarAsal: t("dari Discord resminya", "comes from its official Discord"),
   ringkas: t(
-    "AFK Arena punya dua versi dengan kode terpisah, Classic dan Companions. Halaman ini untuk Classic: tiga kode resminya untuk Thanksgiving, kolaborasi, dan Natal. Tukar di halaman resmi dengan UID kamu, satu kali per akun.",
-    "AFK Arena has two versions with separate codes, Classic and Companions. This page is for Classic: its three official codes are for Thanksgiving, the collaboration and Christmas. Redeem them on the official page with your UID, once per account.",
+    "AFK Arena punya dua versi dengan kode terpisah, Classic dan Companions. Halaman ini untuk Classic: tiga kode resminya untuk kolaborasi, Natal, dan Tahun Baru. Tukar di halaman resmi dengan UID kamu, satu kali per akun.",
+    "AFK Arena has two versions with separate codes, Classic and Companions. This page is for Classic: its three official codes are for the collaboration, Christmas and New Year. Redeem them on the official page with your UID, once per account.",
   ),
   mendatang: [
     {
@@ -207,11 +207,11 @@ export default {
     {
       soal: "kode",
       judul: t("Cara kode AFK Arena bekerja", "How AFK Arena codes work"),
-      ket: t("Dari pengumuman kode di Discord resmi, November dan Desember 2026.", "From the code announcements on the official Discord, November and December 2026."),
+      ket: t("Dari pengumuman kode di Discord resmi, November 2026 sampai Januari 2027.", "From the code announcements on the official Discord, November 2026 to January 2027."),
       baris: [
         b(["Dua game, dua kode", "Two games, two codes"], "Pengumuman kode berisi satu kode untuk Classic dan satu untuk Companions. Kode yang salah versi akan ditolak.", "Code announcements carry one code for Classic and one for Companions. A code for the wrong version is rejected."),
-        b(["Kapan keluar", "When they appear"], "Di hari besar dan kolaborasi: Halloween, Thanksgiving, kolaborasi 22 Desember, lalu Natal.", "On holidays and with collaborations: Halloween, Thanksgiving, the collaboration on 22 December, then Christmas."),
-        b(["Berapa lama", "How long they last"], "Kode Thanksgiving berlaku sekitar 6 minggu dan kode Natal sekitar 1 bulan.", "The Thanksgiving code lasts about 6 weeks and the Christmas code about 1 month."),
+        b(["Kapan keluar", "When they appear"], "Di hari besar dan kolaborasi: Halloween, Thanksgiving, kolaborasi 22 Desember, Natal, lalu Tahun Baru.", "On holidays and with collaborations: Halloween, Thanksgiving, the collaboration on 22 December, Christmas, then New Year."),
+        b(["Berapa lama", "How long they last"], "Kode Thanksgiving berlaku sekitar 6 minggu. Kode Natal dan Tahun Baru sekitar 1 bulan.", "The Thanksgiving code lasts about 6 weeks. The Christmas and New Year codes last about 1 month."),
       ],
     },
   ],
