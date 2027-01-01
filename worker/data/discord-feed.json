@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T18:01:32.350Z",
+ "updatedAt": "2027-01-01T18:21:59.308Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -34,7 +34,7 @@
   "1583710403215630387": "1588521182154596473",
   "1583839939781599292": "1588250400103071879",
   "1584088213268594859": "1588576024218701887",
-  "1584114733475438642": "1588606172112494794",
+  "1584114733475438642": "1588622378194440378",
   "1584467313623699549": "1588530647071326421",
   "1584487925129805874": "1588415372602777754",
   "1584636479571886150": "1588552454226710743",
@@ -2699,21 +2699,6 @@
     }
    ],
    "cuplikan": "Merry Christmas everyone!! 🎄 , use code `Christmas` for 4 **MYTHIC** Hype Packs!! -# redeem hype packs in the Shop ||<@&1579718606944735334>||",
-   "ai": true
-  },
-  {
-   "id": "1586100834754891969",
-   "waktu": "2026-12-25T19:17:29.750Z",
-   "game": "ascendia-online",
-   "platform": "roblox",
-   "server": "Ascendia Online",
-   "url": "https://discord.com/channels/1571014994550849537/1571795957987934249/1586100593229959319",
-   "channelAsal": "Ascendia Online #announcements",
-   "kode": [],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "for codes im leaving that to plat",
    "ai": true
   },
   {
@@ -22808,6 +22793,48 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "- APARTMENTS",
+   "ai": true
+  },
+  {
+   "id": "1588619561564119162",
+   "waktu": "2027-01-01T17:57:40.385Z",
+   "game": null,
+   "platform": "roblox",
+   "server": "Vikings Community",
+   "url": "https://discord.com/channels/445330765891371040/565265744133226504/1588617220236386487",
+   "channelAsal": "Vikings Community #announcements",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "sebab": "server Vikings Community menaungi beberapa game dan pesan ini tak menyebut yang mana",
+   "kandidat": [
+    {
+     "kode": "year2027",
+     "status": "baru"
+    }
+   ],
+   "cuplikan": "new code: year2027",
+   "ragu": [
+    {
+     "code": "year2027",
+     "alasan": "game (mode) kode tak jelas"
+    }
+   ],
+   "ai": true
+  },
+  {
+   "id": "1588622378194440378",
+   "waktu": "2027-01-01T18:17:54.952Z",
+   "game": "skibidi-tower-defense",
+   "platform": "roblox",
+   "server": "Skibidi Tower Defense",
+   "url": "https://discord.com/channels/1178626048821313586/1178627714748522536/1588622314499608606",
+   "channelAsal": "Skibidi Tower Defense #announcements",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "@everyone THE UPDATE IS OUT! https://www.roblox.com/games/15444929588/Skibidi-Tower-Defense",
    "ai": true
   }
  ]
