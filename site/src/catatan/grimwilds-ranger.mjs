@@ -18,13 +18,13 @@ export const ranger = {
         id: [
           "Quick Shot, Fall Back, dan Arrow Rain memasang Mark, paling banyak 3 per musuh.",
           "Aimed Shot dan Marked for Death menghabiskan Mark itu untuk damage besar. Pakai keduanya cuma waktu Mark-nya penuh.",
-          "Boss membuang semua efek buruk di beberapa titik HP, termasuk Mark. Habiskan Mark sebelum titik itu, jangan disimpan.",
+          "Boss membuang efek buruk di beberapa titik HP, dan sejak New Beginnings Mark-mu tinggal separuh di sana. Habiskan Mark sebelum titik itu, jangan disimpan.",
           "Arrow Rain terbuka di level 6 dan Marked for Death di level 8 dalam satu run, jadi bagian hutan memang terasa paling berat.",
         ],
         en: [
           "Quick Shot, Fall Back and Arrow Rain put Marks on enemies, up to 3 on each.",
           "Aimed Shot and Marked for Death spend those Marks for big damage. Only use them when the Marks are full.",
-          "Bosses clear every harmful effect at certain points of their health, Marks included. Spend your Marks before that instead of saving them.",
+          "Bosses clear harmful effects at certain points of their health, and since New Beginnings your Marks are halved there. Spend your Marks before that instead of saving them.",
           "Arrow Rain opens at level 6 and Marked for Death at level 8 within a run, so the forest is the hardest part.",
         ],
       },
@@ -227,8 +227,8 @@ export const ranger = {
     },
     {
       nama: t("Lawan boss di Dread 50 ke atas", "Bosses from Dread 50"),
-      id: "Mulai Dread 50, boss memasang ward waktu HP-nya sekitar 66% dan 33%, dan ward itu menghapus Mark-mu. Habiskan Mark sebelum titik ward berikutnya.",
-      en: "From Dread 50, bosses put up a ward at around 66% and 33% health, and it clears your Marks. Spend your Marks before the next ward point.",
+      id: "Mulai Dread 50, boss memasang ward waktu HP-nya sekitar 66% dan 33%, dan sejak New Beginnings ward itu memotong Mark-mu jadi separuh, tidak lagi menghapus semuanya. Habiskan Mark sebelum titik ward berikutnya.",
+      en: "From Dread 50, bosses put up a ward at around 66% and 33% health, and since New Beginnings it halves your Marks instead of clearing them. Spend your Marks before the next ward point.",
       butir: {
         id: [
           "Pembukaan Neqris: Fall Back dengan Parting Shot (dua panah), Arrow Rain, Aimed Shot, supaya boss sampai ke titik ward-nya di turn 3. Lalu ulangi.",

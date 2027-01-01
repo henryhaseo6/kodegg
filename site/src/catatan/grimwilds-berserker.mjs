@@ -63,13 +63,13 @@ export const berserker = {
           "Pukulanmu melunasi Blood Debt sebesar 25% dari damage-nya, atau 35% dengan node Repayment. Bloodthirst menghapusnya.",
           "Kalau Blood Debt besar tapi damage atau lifesteal-mu kecil, kamu bisa mati satu turn kemudian. Perhatikan angka minusnya sebelum mengakhiri turn.",
           "Cooldown Bloodletting tidak berjalan? Cek Poison. Di 3 tumpukan atau lebih, skill dengan cooldown terpanjang berhenti menghitung.",
-          "Sejak 21 Desember, musuh Tithing tidak bisa mencuri Bloodraged lagi. Keluhan lama soal ini sudah tidak berlaku.",
+          "Sejak 21 Desember, musuh Tithing tidak bisa mencuri Bloodraged lagi. Sejak New Beginnings, affix itu juga sudah diganti Padded.",
         ],
         en: [
           "Your hits pay off Blood Debt with 25% of their damage, or 35% with the Repayment node. Bloodthirst clears it.",
           "With a large Blood Debt and too little damage or lifesteal you can die one turn later. Look at the minus number before you end your turn.",
           "Bloodletting's cooldown not moving? Check for Poison. At 3 stacks or more, the skill with your longest cooldown stops counting down.",
-          "Since 21 December, Tithing enemies can't steal Bloodraged any more. Older complaints about this no longer apply.",
+          "Since 21 December, Tithing enemies can't steal Bloodraged any more. Since New Beginnings, Padded has replaced that affix too.",
         ],
       },
     },
@@ -528,7 +528,7 @@ export const berserker = {
       en: "Before you use Wrathfall, look at the status icons on the boss. If there is a reflect, wait. One Dread 84 run ended with 6,000 damage from the player's own Wrathfall.",
       butir: {
         id: [
-          "Hollow: bunuh dulu musuh dengan sifat Taxing dan Blighting. Sifatnya tertulis di dekat nama musuh. Tithing mengambil satu buff atau 6 mana, jadi dengan Hrolf's Torc mereka bisa menunggu.",
+          "Hollow: bunuh dulu musuh dengan sifat Taxing dan Blighting. Sifatnya tertulis di dekat nama musuh.",
           "Lebih dari 3 musuh tipe damage: Bloodletting di turn 1, bertahan sampai bar Rage setengah penuh, lalu bunuh satu.",
           "Goblin King: lawan menjelang boss terakhir zona pertama. Bunuh brew goblin sampai diganti pot goblin, biarkan pot goblin hidup, dan suruh satu orang mencuri mahkotanya.",
           "Yeti: hancurkan bola saljunya dengan Earthsplitter. Setiap bola memukul 49 damage.",
@@ -537,7 +537,7 @@ export const berserker = {
           "Cuaca Fading Light mengurangi lifesteal dan healing cukup banyak. Main lebih hati-hati waktu ini muncul.",
         ],
         en: [
-          "The Hollow: first kill enemies with the Taxing and Blighting traits. The trait is written next to the enemy name. Tithing ones take one buff or 6 mana, so with Hrolf's Torc they can wait.",
+          "The Hollow: first kill enemies with the Taxing and Blighting traits. The trait is written next to the enemy name.",
           "More than 3 damage-type enemies: Bloodletting on turn 1, survive until your Rage bar is half full, then kill one.",
           "Goblin King: fight it shortly before the last boss of the first zone. Kill brew goblins until pot goblins replace them, leave the pot goblins alive, and have one person steal the crown.",
           "Yeti: destroy its snowballs with Earthsplitter. Each one hits for 49 damage.",
@@ -618,8 +618,8 @@ export const berserker = {
     },
     {
       nama: t("Cara membuka Berserker", "How to unlock the Berserker"),
-      id: "Berserker adalah subclass Warrior. Kamu membukanya lewat ujian di event Red Cairn, yang muncul satu kali per run.",
-      en: "The Berserker is a Warrior subclass. You unlock it through a trial at the Red Cairn event, which appears once per run.",
+      id: "Berserker adalah subclass Warrior. Kamu membukanya lewat ujian di event Red Cairn, yang muncul satu kali per run. New Beginnings memberi Red Cairn arena dan kru baru, jadi langkah di bawah bisa sudah berubah.",
+      en: "The Berserker is a Warrior subclass. You unlock it through a trial at the Red Cairn event, which appears once per run. New Beginnings gave the Red Cairn a new arena and crew, so the steps below may have changed.",
       langkah: {
         id: [
           "Naikkan Warrior ke level 25, lalu beli The Red Summons seharga 1.000 Rune di Runekeeper.",

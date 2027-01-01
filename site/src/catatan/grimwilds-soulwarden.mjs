@@ -5,10 +5,37 @@ import { g, t } from "./grimwilds-gambar.mjs";
 export const soulwarden = {
   judul: t("Build Soulwarden", "Soulwarden build"),
   ket: t(
-    "Subclass Wizard yang bertarung lewat dua summon, Soul Knight dan Heavy Bow Marksman. Dasarnya Soulwarden 101 karya sailzers (6 Desember), diperbarui dengan jawaban penulisnya dan pemain senior di utas yang sama sampai 27 Desember, termasuk urutan skill tree baru dari penulisnya, 19 Desember.",
-    "The Wizard subclass that fights through two summons, the Soul Knight and the Heavy Bow Marksman. Based on sailzers's Soulwarden 101 (6 December), brought up to date with answers from the author and veteran players in the same thread until 27 December, including the author's new skill tree order from 19 December.",
+    "Sejak New Beginnings, class ini diganti Grave Warden. Build di bawah adalah build Soulwarden lama. Subclass Wizard yang bertarung lewat dua summon, Soul Knight dan Heavy Bow Marksman. Dasarnya Soulwarden 101 karya sailzers (6 Desember), diperbarui dengan jawaban penulisnya dan pemain senior di utas yang sama sampai 27 Desember, termasuk urutan skill tree baru dari penulisnya, 19 Desember.",
+    "Since New Beginnings, the Grave Warden has replaced this class. The build below is the old Soulwarden build. The Wizard subclass that fights through two summons, the Soul Knight and the Heavy Bow Marksman. Based on sailzers's Soulwarden 101 (6 December), brought up to date with answers from the author and veteran players in the same thread until 27 December, including the author's new skill tree order from 19 December.",
   ),
   baris: [
+    {
+      nama: t("Grave Warden, pengganti Soulwarden", "The Grave Warden, which replaced the Soulwarden"),
+      id: "Developer menyebut class baru ini memakai knight dan general. Angkanya dari patch beberapa jam sesudah New Beginnings. Skill tree dan build-nya belum ada di sini.",
+      en: "The developer describes a class with knights and generals. The numbers are from the patch a few hours after New Beginnings. We don't have its skill tree or a build yet.",
+      butir: {
+        id: [
+          "General bertahan 5 turn, dulu 3. Ia punya tempat sendiri, jadi kamu bisa memanggil 2 knight lagi waktu general ada di lapangan.",
+          "Order Burst: mengakhiri general lebih awal untuk satu pukulan besar. Damage-nya 5, dua kali lipat tiap turn ia di lapangan, sampai 40. Knight sampai 8.",
+          "Black King: Lift sekarang gratis, dulu 5 mana, dan jatuhannya dari ketinggian penuh selalu crit.",
+          "Prince: Skewer 6 → 18 dan Impale 8 → 26.",
+          "Pale Queen: Soul Glaive 5 → 16, dan Pale Blessing menambah damage party 20% → 30%.",
+          "Shield Pale Queen: Soul Glaive dari angka tetap 5 jadi 20% max HP, Pale Blessing dan kedatangannya 10% → 15%. Semuanya naik dengan Intelligence.",
+          "Execution: bonus damage-nya jalan di HP 50% atau kurang, dulu di bawah 30%. Death Sentence dan Chop juga menghitung tepat 50%.",
+          "Quest yang terkunci untuk Soulwarden sekarang dihitung untuk Grave Warden.",
+        ],
+        en: [
+          "Generals stay 5 turns, up from 3. They have their own spot, so you can raise 2 more knights while one is out.",
+          "Burst order: ends a general's stay early for one big hit. It deals 5 damage, doubled each turn he was out, up to 40. Knights go up to 8.",
+          "Black King: Lift is now free, it used to cost 5 mana, and his drop from full height always crits.",
+          "Prince: Skewer 6 → 18 and Impale 8 → 26.",
+          "Pale Queen: Soul Glaive 5 → 16, and Pale Blessing adds party damage 20% → 30%.",
+          "Pale Queen's shields: Soul Glaive goes from a flat 5 to 20% of max health, Pale Blessing and her arrival 10% → 15%. All of them grow with Intelligence.",
+          "Execution: its bonus damage works at 50% health or less, it used to be under 30%. Death Sentence and Chop also count at exactly 50%.",
+          "Quests locked to the Soulwarden now count for the Grave Warden.",
+        ],
+      },
+    },
     {
       nama: t("Cara kerjanya", "How it works"),
       id: "Seranganmu menempelkan Soul Chain di musuh, dan summon-mu memanfaatkannya.",
@@ -459,8 +486,8 @@ export const soulwarden = {
     },
     {
       nama: t("Cara membukanya", "How to unlock it"),
-      id: "Kamu butuh Wizard level 25, quest The Barrow Summons seharga 1.000 Rune dari toko Rune, dan run di Dread 25. Tanpa quest itu, boss-nya tidak muncul.",
-      en: "You need a level 25 Wizard, the quest The Barrow Summons from the Rune shop for 1,000 Runes, and a Dread 25 run. Without the quest the boss does not appear.",
+      id: "Ini cara lama, sebelum New Beginnings menghapus Barrow King. Cara membuka Grave Warden belum ditulis developer. Dulu kamu butuh Wizard level 25, quest The Barrow Summons seharga 1.000 Rune dari toko Rune, dan run di Dread 25. Tanpa quest itu, boss-nya tidak muncul.",
+      en: "This is the old way, from before New Beginnings removed the Barrow King. The developer has not said how to unlock the Grave Warden. You used to need a level 25 Wizard, the quest The Barrow Summons from the Rune shop for 1,000 Runes, and a Dread 25 run. Without the quest the boss does not appear.",
       langkah: {
         id: [
           "Capai Hollow, lalu cari Sunken Barrow di peta. Titik itu tidak selalu muncul, jadi mungkin perlu beberapa run.",

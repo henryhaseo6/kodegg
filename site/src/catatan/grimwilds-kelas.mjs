@@ -109,9 +109,9 @@ export const kelas = [
   }),
   halaman("Soulwarden", soulwarden, {
     asal: "Wizard",
-    kartu: t("Bertarung lewat dua summon yang bisa digabung.", "Fights through two summons that can merge."),
+    kartu: t("Sudah diganti Grave Warden. Ini build lamanya.", "Replaced by the Grave Warden. This is the old build."),
     topik: t("Skill Tree, Ult & Boon", "Skill Tree, Ult & Boons"),
-    ringkas: t("Build Soulwarden: urutan skill tree, cara memakai ult di turn pertama, stat, boon, oath, heirloom, dan gear.", "The Soulwarden build: skill tree order, using the ult on turn one, stats, boons, oaths, heirloom and gear."),
+    ringkas: t("Soulwarden diganti Grave Warden. Angka general-nya, plus build Soulwarden lama: skill tree, stat, boon, dan oath.", "Grave Warden replaced Soulwarden. Its general numbers, plus the old Soulwarden build: skill tree, stats, boons and oaths."),
     solo: t("Lemah di awal. Mulai sekitar Dread 45-50 kamu butuh Two Graves dan banyak Con.", "Weak early on. From about Dread 45 to 50 you need Two Graves and plenty of Con."),
     party: t("Penyerang kedua yang mengurangi damage ke tim. Partner terbaiknya Paladin, lalu Priest.", "A second attacker who cuts the team's damage taken. The best partner is Paladin, then Priest."),
     ras: t("Cerythian atau Runemend untuk bertahan, Hellsworn untuk damage. Jangan Kitsune.", "Cerythian or Runemend to survive, Hellsworn for damage. Not Kitsune."),

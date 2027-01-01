@@ -62,7 +62,7 @@ export const mistwalker = {
       en: "The targets solo players use at Dread 60 and up. Most failed runs in the threads ended for lack of lifesteal, so go through this list before you enter the Hollow.",
       langkah: {
         id: [
-          "Pilih vow dengan hati-hati: lepas Thornhide, Sharpened Fangs, dan vow yang membuat musuh mencuri buff atau mana.",
+          "Pilih vow dengan hati-hati: lepas Thornhide dan Sharpened Fangs.",
           "Tiga camp pertama: tandai Sharp Reply, Drain Touch, Thin Air, dan Cold Hands, lalu Wisp Blade di Deck of Fortune.",
           "Ambil Oath of the Tithe selama lifesteal-mu masih kecil. Pindah ke Hollow Crown saat lifesteal dan boon sudah bagus.",
           "Sebelum Hollow, punya minimal 25 Con, sekitar 130 HP, dan lifesteal 6 sampai 8%.",
@@ -71,7 +71,7 @@ export const mistwalker = {
           "Simpan Enshrouded untuk serangan yang bisa membunuhmu sekali pukul. Jangan memakainya sebagai langkah rutin.",
         ],
         en: [
-          "Choose your vows with care: leave off Thornhide, Sharpened Fangs, and any vow that lets enemies steal buffs or mana.",
+          "Choose your vows with care: leave off Thornhide and Sharpened Fangs.",
           "First three camps: mark Sharp Reply, Drain Touch, Thin Air and Cold Hands, then Wisp Blade at the Deck of Fortune.",
           "Take the Oath of the Tithe while your lifesteal is low. Switch to Hollow Crown once your lifesteal and boons are good.",
           "Before the Hollow, have at least 25 Con, about 130 health, and 6 to 8% lifesteal.",
@@ -323,7 +323,7 @@ export const mistwalker = {
           "Lifesteal masih kecil: Oath of the Tithe. Bayar 6% max HP sebelum bertindak, dan tiap Mark memberi +3% damage dan 1,5% lifesteal, sampai 3 Mark. Membayarnya tidak mengakhiri giliran.",
           "Lifesteal dan boon sudah bagus: Oath of the Hollow Crown. Musuh terbesar menerima 30% damage lebih dan menyembuhkanmu 8% saat tumbang, tapi pukulannya 25% lebih sakit. Beli dulu di Runekeeper seharga 350 Runes.",
           "Awal run: Oath of the Torrent. Cocok karena kamu bisa memakai beberapa langkah dalam satu turn.",
-          "Banyak musuh Tithing: Oath of the Sun, karena ward-nya menahan pencurian buff. Ward itu dipotong 21 Desember. Di kartu 28 Desember: 15% dari penyembuhan, atau 30% di siang hari.",
+          "Oath of the Sun dulu dipilih untuk menahan musuh Tithing, tapi affix itu sudah diganti Padded. Ward-nya dipotong 21 Desember. Di kartu 28 Desember: 15% dari penyembuhan, atau 30% di siang hari.",
           "Punya potion mana: Oath of the Apothecary, urutan ketiga di daftar kzuda.",
           "Darurat di awal: Oath of the Rampart untuk bertahan, atau Oath of the Unyielding melawan efek buruk.",
         ],
@@ -331,7 +331,7 @@ export const mistwalker = {
           "Low lifesteal: Oath of the Tithe. Pay 6% of max health before you act, and each Mark gives +3% damage and 1.5% lifesteal, up to 3 Marks. Paying does not end your turn.",
           "Good lifesteal and boons: Oath of the Hollow Crown. The biggest enemy takes 30% more damage and heals you 8% when it falls, but it hits 25% harder. Buy it from the Runekeeper for 350 Runes first.",
           "Early in a run: Oath of the Torrent. It fits because you can use several moves in one turn.",
-          "Many Tithing enemies: Oath of the Sun, because its ward stops them stealing buffs. That ward was cut on 21 December. On a card from 28 December it is 15% of the healing, or 30% by day.",
+          "Oath of the Sun used to be the answer to Tithing enemies, but Padded has replaced that affix. Its ward was cut on 21 December. On a card from 28 December it is 15% of the healing, or 30% by day.",
           "You carry mana potions: Oath of the Apothecary, third on kzuda's list.",
           "Early emergency: Oath of the Rampart to stay alive, or Oath of the Unyielding against harmful effects.",
         ],
@@ -519,7 +519,6 @@ export const mistwalker = {
       en: "Riposte does not answer everything. Big area attacks and some enemies need another reply:",
       butir: {
         id: [
-          "Musuh Tithing: pukulan pertamanya tiap turn mengambil satu buff atau 6 mana, termasuk Riposte. Bunuh lebih dulu, dan semuanya kembali. Ward menahannya.",
           "Vael: rune storm tidak bisa dibalas. Pakai Enshrouded. Hati-hati dengan Pale Requiem, karena seorang pemain mati oleh pantulan 300 damage.",
           "Undercoil: baca petunjuk di kiri bawah. Jangan menyerang saat matanya muncul, Guard saat ia bersiap menyerang, dan simpan Enshrouded untuk serangan ekor atau racun yang menumpuk. Bawa antivenom.",
           "Krampus: habisi tangan kirinya dulu. Simpan Enshrouded untuk serangan saat ia memakanmu.",
@@ -527,7 +526,6 @@ export const mistwalker = {
           "Boss dari sekitar Dread 50 memasang ward yang menghapus Haunt. Jangan pasang Haunt tepat sebelum HP boss turun ke batas itu.",
         ],
         en: [
-          "Tithing enemies: their first hit each turn takes one buff or 6 mana, and that includes Riposte. Kill them first and everything comes back. A ward stops it.",
           "Vael: the rune storm can't be countered. Use Enshrouded. Be careful with Pale Requiem, because one player died to 300 reflected damage.",
           "Undercoil: read the hint at the bottom left. Do not attack while the eyes are out, Guard when it winds up, and save Enshrouded for the tail attack or a pile of poison. Bring antivenom.",
           "Krampus: finish off the left hand first. Save Enshrouded for the attack where he eats you.",
@@ -535,7 +533,6 @@ export const mistwalker = {
           "From about Dread 50, bosses raise a ward that wipes Haunt. Do not place Haunt right before the boss's health drops to that point.",
         ],
       },
-      foto: [g("mistwalker-tithing", "Affix Tithing: pukulan pertamanya tiap turn mengambil satu buff atau 6 mana", "The Tithing affix: its first hit each turn takes one buff or 6 mana")],
     },
     {
       nama: t("Build solo dibandingkan", "The solo builds compared"),
@@ -568,7 +565,7 @@ export const mistwalker = {
       en: "Vows raise your Dread, and choosing them well often decides more than your build. On 26 December ari shared a video of a Dread 84 run with the solo build, which we have not watched, but says the guide itself is meant for XP and for playing as a duo. Another player's result screen from the same day shows Dread 80 solo in 1:45:48.",
       butir: {
         id: [
-          "Hindari: Thornhide, Sharpened Fangs, Stirred Depths, dan vow yang mencuri buff atau mana. Kalau terpaksa, ambil rank rendah.",
+          "Hindari: Thornhide, Sharpened Fangs, dan Stirred Depths. Kalau terpaksa, ambil rank rendah.",
           "Kalau musuh memukul terlalu sakit, lepas Bloodscent, Gilded Hunt, atau Elder Wilds II.",
           "Relatif aman: Shift Change, Grizzled Wilds, dan kebanyakan vow camp dan persediaan. Grimwood Fog dan Deeper Woods diperdebatkan: beberapa pemain mengambilnya, kzuda menyarankan menghindarinya.",
           "Rute yang bagus di Hollow: Tithe Hold, Ossarch, dan mimic di Lost Delver. Jangan masuk Tithe Hold dengan HP rendah, karena boss-nya pernah memukul 230.",
@@ -576,7 +573,7 @@ export const mistwalker = {
           "Lama run di layar hasil: 46 menit untuk Dread 70 yang cepat, dan antara 1 jam 19 menit sampai hampir 2 jam untuk Dread 84. ari menekankan bahwa Dread 84 solo lebih banyak soal keberuntungan dan tidak bisa dibuat stabil.",
         ],
         en: [
-          "Avoid: Thornhide, Sharpened Fangs, Stirred Depths, and vows that steal buffs or mana. If you must take one, take a low rank.",
+          "Avoid: Thornhide, Sharpened Fangs and Stirred Depths. If you must take one, take a low rank.",
           "If enemies hit too hard, drop Bloodscent, Gilded Hunt or Elder Wilds II.",
           "Fairly safe: Shift Change, Grizzled Wilds, and most of the camp and supply vows. Grimwood Fog and Deeper Woods are disputed: some players take them, kzuda advises against both.",
           "Good stops in the Hollow: the Tithe Hold, the Ossarch, and the mimic at the Lost Delver. Do not enter the Tithe Hold with low health, because its boss has hit for 230.",
@@ -591,13 +588,13 @@ export const mistwalker = {
       en: "kzuda's advice, 26 December.",
       butir: {
         id: [
-          "Old Grudges paling buruk, karena membawa affix Tithing. Musuh dengan affix itu mencuri buff-mu, termasuk Riposte.",
+          "Old Grudges dulu paling buruk karena affix Tithing mencuri buff-mu, termasuk Riposte. Sejak New Beginnings, Tithing sudah diganti Padded.",
           "Lepas juga Gilded Hunt, Swarming Wilds, Grimwood Fog, dan Deeper Woods.",
           "Ambil Elder Wilds, Deep Oath, dan Waning Light. Thornhide I dan Sharpened Fangs I masih aman.",
           "Untuk rute, ari melewati Hexmaw dan ekspedisi Rootwarren, karena dua-duanya makan waktu.",
         ],
         en: [
-          "Old Grudges is the worst one, because it brings the Tithing affix. Those enemies steal your buffs, Riposte included.",
+          "Old Grudges used to be the worst one, because the Tithing affix stole your buffs, Riposte included. Since New Beginnings, Padded has replaced Tithing.",
           "Leave out Gilded Hunt, Swarming Wilds, Grimwood Fog and Deeper Woods too.",
           "Take Elder Wilds, Deep Oath and Waning Light. Thornhide I and Sharpened Fangs I are fine.",
           "For the route, ari skips Hexmaw and the Rootwarren expedition, because both take too long.",
@@ -678,8 +675,8 @@ export const mistwalker = {
     },
     {
       nama: t("Membuka Mistwalker", "Unlocking Mistwalker"),
-      id: "Kamu butuh Rogue level 25 dan quest-nya. Dalam satu run Dread 25 atau lebih, kumpulkan 15 dodge dan critical hit. Sesudah itu Pale Hedge bisa muncul di Grimwood. Video langkah demi langkahnya ada di daftar panduan pemain di bawah. Tips untuk labirinnya:",
-      en: "You need a level 25 Rogue and the quest. In a single run at Dread 25 or higher, land 15 dodges and critical hits. After that the Pale Hedge can appear in the Grimwood. A step-by-step video is in the list of player guides below. Tips for the maze:",
+      id: "Kamu butuh Rogue level 25 dan quest-nya. Dalam satu run Dread 25 atau lebih, kumpulkan 15 dodge dan critical hit. Sesudah itu Pale Hedge bisa muncul di Grimwood. Video langkah demi langkahnya ada di daftar panduan pemain di bawah. New Beginnings membuat ulang Pale Hedge, jadi tips labirin ini bisa sudah berubah:",
+      en: "You need a level 25 Rogue and the quest. In a single run at Dread 25 or higher, land 15 dodges and critical hits. After that the Pale Hedge can appear in the Grimwood. A step-by-step video is in the list of player guides below. New Beginnings remade the Pale Hedge, so these maze tips may have changed:",
       butir: {
         id: [
           "Tiga pemain bilang dodge dan crit dihitung bersama, satu pemain bilang masing-masing 15. Kalau Pale Hedge belum muncul, teruskan sampai keduanya 15.",

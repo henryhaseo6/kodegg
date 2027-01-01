@@ -39,14 +39,14 @@ export const priest = {
       butir: {
         id: [
           "Mend (15 mana, 5 lebih murah di Mercy dengan node-nya): heal utama, sekaligus mengisi Bless.",
-          "Radiance (25 mana): di Mercy menyembuhkan semua teman sebesar 7% HP maksimal mereka, ditambah 0,15% per poin Faith. Di Wrath damage-nya lebih besar dan musuh kena Seared 2 turn. Pakai sesering mungkin, karena dengan node Blinding Radiance musuh jadi buta dan itu bisa menyelamatkan run.",
+          "Radiance (25 mana): di Mercy menyembuhkan semua teman sebesar 7% HP maksimal mereka (angka sebelum New Beginnings), ditambah bonus dari Faith. Di Wrath damage-nya lebih besar dan musuh kena Seared 2 turn. Pakai sesering mungkin, karena dengan node Blinding Radiance musuh jadi buta dan itu bisa menyelamatkan run.",
           "Bless (5 mana per Blessing): 20% damage lebih, dan satu efek buruk hilang. Bisa satu untuk tiap teman, atau ditumpuk ke satu orang yang mau memukul besar: tiap tambahan memberi 10% lagi, tapi masa berlakunya memendek. Satu Blessing bertahan 3 turn, dua 2 turn, tiga 1 turn.",
           "Condemn (15 mana): pengisi kalau tidak ada yang perlu disembuhkan.",
           "Dawnbreak (terbuka di level 8): simpan untuk waktu ada teman yang hampir mati.",
         ],
         en: [
           "Mend (15 mana, 5 cheaper in Mercy with the right node): your main heal, which also charges Bless.",
-          "Radiance (25 mana): in Mercy it heals every ally for 7% of their max health, plus 0.15% per point of Faith. In Wrath it hits harder and leaves enemies Seared for 2 turns. Use it as often as you can, because the Blinding Radiance node makes enemies blind, and that can save a run.",
+          "Radiance (25 mana): in Mercy it heals every ally for 7% of their max health (the number from before New Beginnings), plus a bonus from Faith. In Wrath it hits harder and leaves enemies Seared for 2 turns. Use it as often as you can, because the Blinding Radiance node makes enemies blind, and that can save a run.",
           "Bless (5 mana per Blessing): 20% more damage, and one harmful effect is removed. Put one on each ally, or stack them on whoever is about to hit big: each extra one adds 10%, but they run out sooner. One Blessing lasts 3 turns, two last 2 turns, three last 1 turn.",
           "Condemn (15 mana): a filler when nobody needs healing.",
           "Dawnbreak (opens at level 8): save it for the moment an ally is about to die.",
@@ -477,6 +477,27 @@ export const priest = {
           "Raising only Faith without any Con, then dying from low health.",
           "Using Dawnbreak too early.",
           "Playing DPS at high Dread before level 25 or before every oath is open.",
+        ],
+      },
+    },
+    {
+      nama: t("Sejak New Beginnings", "Since New Beginnings"),
+      id: "Dari patch resmi beberapa jam sesudah New Beginnings:",
+      en: "From the official patch a few hours after New Beginnings:",
+      butir: {
+        id: [
+          "Heal Mend 20% → 23%.",
+          "Heal Dawnbreak 2,5% → 3,5% per turn.",
+          "Heal Condemn di Mercy 2% → 3%.",
+          "Faith healing 2% → 2,4% per poin.",
+          "Heal dengan jumlah tetap dari skill tree, Oath, boon, dan gear ikut naik dengan Faith. Heal dari ras tidak.",
+        ],
+        en: [
+          "Mend heal 20% → 23%.",
+          "Dawnbreak heal 2.5% → 3.5% per turn.",
+          "Condemn heal in Mercy 2% → 3%.",
+          "Faith healing 2% → 2.4% per point.",
+          "Set-amount heals from skill trees, Oaths, boons and gear now grow with Faith. Race heals do not.",
         ],
       },
     },

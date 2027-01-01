@@ -414,14 +414,14 @@ export const devourer = {
         id: [
           "Menekan Devour the Flame di tengah fight tanpa Undying Pyre. Hexflame padam dan stack-mu habis.",
           "Memakai Great Kindling waktu stack belum penuh.",
-          "Menahan stack terlalu lama. Mulai sekitar Dread 50, boss memasang ward di kisaran 66% dan 33% HP yang menghapus semua Witchburn. Pakai Great Kindling tepat sebelum itu. Sampai 26 Desember belum ada yang menemukan cara mencegahnya.",
+          "Menahan stack terlalu lama. Mulai sekitar Dread 50, boss memasang ward di kisaran 66% dan 33% HP yang sejak New Beginnings memotong Witchburn jadi separuh. Dulu semuanya dihapus. Pakai Great Kindling tepat sebelum itu.",
           "Bermain sebagai tank atau healer. Build lama itu jauh lebih lemah sesudah rework, dan cuma sedikit boon yang membagi penyembuhanmu ke teman. Kata R_ooya1 jangan diandalkan, karena yang dibagi cuma 25%.",
           "Memakai skill tree atau poin Faith dari sebelum 21 Desember.",
         ],
         en: [
           "Pressing Devour the Flame in the middle of a fight without Undying Pyre. Hexflame goes out and your stacks are gone.",
           "Using Great Kindling before the stacks are full.",
-          "Holding stacks too long. From about Dread 50, bosses raise a ward at around 66% and 33% health that wipes all Witchburn. Use Great Kindling just before that. As of 26 December, nobody has found a way to prevent it.",
+          "Holding stacks too long. From about Dread 50, bosses raise a ward at around 66% and 33% health that halves your Witchburn since New Beginnings. It used to wipe all of it. Use Great Kindling just before that.",
           "Playing it as a tank or healer. Those old builds are far weaker since the rework, and only a few boons share your healing with allies. R_ooya1 says not to rely on them, because they pass on just 25%.",
           "Using a skill tree or Faith points from before 21 December.",
         ],
