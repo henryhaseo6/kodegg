@@ -353,8 +353,9 @@ export default {
       "Sierra Buffalo's areas, the 4.0 events and rewards, pity rules, the Mechsuit, character builds, and when new codes appear.",
     ),
   },
-  diperbarui: "2027-01-01T08:15:00Z",
+  diperbarui: "2027-01-01T09:00:00Z",
   revisi: [
+    { waktu: "2027-01-01T09:00:00Z", di: ["panduan"], id: "Ditambah: halaman Yangyang: Xuanling, berisi rotasi mudah, tim dengan dan tanpa Chisa, senjata, Echo, dan substat yang tidak berguna untuknya.", en: "Added: a page for Yangyang: Xuanling, with the easy rotation, teams with and without Chisa, weapons, Echoes and the substats that do nothing for her." },
     { waktu: "2027-01-01T08:15:00Z", di: ["panduan"], id: "Ditambah: halaman Endstate Matrix 4.0 dengan tim untuk tiap musuh, Power Circuit, dan cara membuka skin senjatanya. Dikoreksi: Computational Support memakai Resonator 5★ limited milikmu, bukan hanya lima nama yang kami tulis sebelumnya.", en: "Added: an Endstate Matrix 4.0 page with teams for each enemy, Power Circuits and how to unlock the weapon skin. Corrected: Computational Support uses limited 5★ Resonators you own, not just the five names we listed before." },
     { waktu: "2027-01-01T07:47:00Z", di: ["panduan"], id: "Ditambah: halaman event dadu Square Up: Game of Fate, berisi tabel skor, urutan lawan, dan empat build pemain.", en: "Added: a page for the dice event Square Up: Game of Fate, with the scoring table, who to fight first and four player builds." },
     { waktu: "2026-12-31T19:35:00Z", di: ["panduan"], id: "Ditambah: delapan halaman topik, yaitu Anna, Mornye, Aemeath, Denia, Qingxiao, Hiyuki, semua versi, dan panduan pemula. Halaman karakter berisi build, rotasi, tim, bahan, dan animasi skill resmi.", en: "Added: eight topic pages for Anna, Mornye, Aemeath, Denia, Qingxiao, Hiyuki, all versions and beginners. The character pages have builds, rotations, teams, materials and official skill clips." },
@@ -599,7 +600,7 @@ export default {
     },
     {
       judul: t("Build karakter versi 4.0", "Character builds in version 4.0"),
-      ket: t("Ringkasan enam karakter yang sedang atau segera dapat banner, dan yang banyak ditanyakan. Build lengkap, rotasi, dan timnya ada di halaman masing-masing.", "A short look at six characters who are on banner now or soon, or who players ask about most. Full builds, rotations and teams are on their own pages."),
+      ket: t("Ringkasan tujuh karakter yang sedang atau segera dapat banner, dan yang banyak ditanyakan. Build lengkap, rotasi, dan timnya ada di halaman masing-masing.", "A short look at seven characters who are on banner now or soon, or who players ask about most. Full builds, rotations and teams are on their own pages."),
       baris: [
         { nama: "Anna", kelas: "anna", id: "Sub-DPS Fusion untuk Aemeath, Suoming, dan Camellya. Pilih mode Tune yang sama dengan DPS utamamu. Senjata standar Cosmic Ripples sudah cukup.", en: "A Fusion sub-DPS for Aemeath, Suoming and Camellya. Match her Tune mode to your main DPS. The standard weapon Cosmic Ripples is enough." },
         { nama: "Mornye", kelas: "mornye", id: "Healer untuk tim Tune Rupture dan Tune Strain. Kejar Energy Regen 260%, dan pakai senjata 4★ Discord kalau tidak punya senjata khasnya.", en: "The healer for Tune Rupture and Tune Strain teams. Aim for 260% Energy Regen, and use the 4★ weapon Discord if you lack her signature." },
@@ -607,6 +608,7 @@ export default {
         { nama: "Denia", kelas: "denia", id: "Sub-DPS Fusion yang kembali 14 Januari. Mode Tune Strain untuk Qingxiao dan Luuk Herssen, mode Fusion Burst untuk Aemeath. Senjata khasnya tidak wajib.", en: "A Fusion sub-DPS who returns on 14 January. Use Tune Strain mode for Qingxiao and Luuk Herssen, and Fusion Burst mode for Aemeath. You can skip her signature weapon." },
         { nama: "Qingxiao", kelas: "qingxiao", id: "DPS utama Aero yang kembali 14 Januari. Siapkan Mornye, ditambah Denia atau Lynae di mode Tune Strain. Tanpa mereka, sebagian besar bonusnya tidak jalan.", en: "An Aero main DPS who returns on 14 January. Have Mornye ready, plus Denia or Lynae in Tune Strain mode. Without them, most of her bonuses never kick in." },
         { nama: "Hiyuki", kelas: "hiyuki", id: "DPS utama Glacio yang sedang tidak ada di banner. Tim terbaiknya Lucilla dan Suisui, dan Sanhua pilihan murahnya. Cukup 75% Crit. Rate, karena set Echo-nya menambah sisanya.", en: "A Glacio main DPS who is not on a banner right now. Her best team is Lucilla and Suisui, with Sanhua as the budget pick. 75% Crit. Rate is enough, because her Echo set adds the rest." },
+        { nama: "Yangyang: Xuanling", kelas: "yangyang-xuanling", id: "DPS utama Havoc yang juga sedang tidak ada di banner. Chisa adalah teman terpentingnya, lalu Suisui. Mortefi dan Verina cukup untuk tim murah, dan Emerald of Genesis cukup untuk senjata.", en: "A Havoc main DPS who is not on a banner right now either. Chisa is her most important partner, then Suisui. Mortefi and Verina make a good budget team, and Emerald of Genesis is enough as a weapon." },
       ],
     },
     {
