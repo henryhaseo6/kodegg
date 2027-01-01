@@ -1,1 +1,82 @@
-[]
+[
+  {
+    "platform": "ROBLOX",
+    "id": "throw-powers-for-superheroes",
+    "name": "Throw Powers for Superheroes",
+    "displayName": "Throw Powers for Superheroes",
+    "slug": "throw-powers-for-superheroes",
+    "players": 25407,
+    "redeemNote": null,
+    "alias": null,
+    "rank": 25407,
+    "newCodes": [
+      {
+        "code": "INVASION2",
+        "reward": "",
+        "firstSeenAt": "2027-01-01T17:01:47.980Z",
+        "resmi": true,
+        "date": "2027-01-01T17:01:47.980Z"
+      },
+      {
+        "code": "LANTERNxSYMBIOTE",
+        "reward": "",
+        "firstSeenAt": "2027-01-01T17:01:47.980Z",
+        "resmi": true,
+        "date": "2027-01-01T17:01:47.980Z"
+      },
+      {
+        "code": "DUNGEONISCOMING",
+        "reward": "",
+        "firstSeenAt": "2027-01-01T17:01:47.980Z",
+        "resmi": true,
+        "date": "2027-01-01T17:01:47.980Z"
+      }
+    ],
+    "activeCount": 3,
+    "fetchedAt": "2027-01-01T17:01:47.980Z",
+    "kodeResmi": [
+      "INVASION2",
+      "LANTERNxSYMBIOTE",
+      "DUNGEONISCOMING"
+    ],
+    "allCodes": [
+      "INVASION2",
+      "LANTERNxSYMBIOTE",
+      "DUNGEONISCOMING"
+    ],
+    "displayCodes": [
+      {
+        "code": "INVASION2",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "LANTERNxSYMBIOTE",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "DUNGEONISCOMING",
+        "reward": "",
+        "isNew": true
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "INVASION2",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "LANTERNxSYMBIOTE",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "DUNGEONISCOMING",
+        "reward": "",
+        "isNew": true
+      }
+    ]
+  }
+]
