@@ -1,1 +1,104 @@
-[]
+[
+  {
+    "platform": "ROBLOX",
+    "id": "supes",
+    "name": "SUPES",
+    "displayName": "SUPES [BOMBSITE + STORM]",
+    "slug": "supes",
+    "players": 3284,
+    "redeemNote": null,
+    "alias": null,
+    "rank": 3284,
+    "newCodes": [
+      {
+        "code": "NEWYEAR2027",
+        "reward": "",
+        "denSejak": "2027-01-01T03:27:38.324Z",
+        "firstSeenAt": "2027-01-01T04:01:55.338Z",
+        "endsAt": "2027-01-07T21:25:52.245Z",
+        "resmi": true,
+        "date": "2026-12-31T21:25:52.245Z"
+      },
+      {
+        "code": "15KLIKES",
+        "reward": "",
+        "denSejak": "2027-01-01T03:27:38.324Z",
+        "firstSeenAt": "2027-01-01T04:01:55.338Z",
+        "resmi": true,
+        "date": "2026-12-31T22:01:44.000Z"
+      }
+    ],
+    "activeCount": 8,
+    "fetchedAt": "2027-01-01T09:01:39.142Z",
+    "kodeResmi": [
+      "15KLIKES",
+      "NEWYEAR2027",
+      "XMAS",
+      "7000LIKES",
+      "2500LIKES"
+    ],
+    "allCodes": [
+      "NEWYEAR2027",
+      "15KLIKES",
+      "XMAS",
+      "7000LIKES",
+      "2500LIKES"
+    ],
+    "displayCodes": [
+      {
+        "code": "15KLIKES",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "NEWYEAR2027",
+        "reward": "",
+        "isNew": true,
+        "endsAt": "2027-01-07T21:25:52.245Z"
+      },
+      {
+        "code": "XMAS",
+        "reward": "$20,000, 40 Gems, 3 Rokakaka, 3 Pure V samples, 3 Stabilizers, 6 V vials, 1 Lump of Coal",
+        "isNew": false
+      },
+      {
+        "code": "7000LIKES",
+        "reward": "$25,000, 50 Gems, 3 Rokakaka, 4 Pure V samples, 4 Stabilizers, 8 V vials",
+        "isNew": false
+      },
+      {
+        "code": "2500LIKES",
+        "reward": "$15,000, 30 Gems, 2 Rokakaka, 2 Pure V samples, 2 Stabilizers, 4 V vials",
+        "isNew": false
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "15KLIKES",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "NEWYEAR2027",
+        "reward": "",
+        "isNew": true,
+        "endsAt": "2027-01-07T21:25:52.245Z"
+      },
+      {
+        "code": "XMAS",
+        "reward": "$20,000, 40 Gems, 3 Rokakaka, 3 Pure V samples, 3 Stabilizers, 6 V vials, 1 Lump of Coal",
+        "isNew": false
+      },
+      {
+        "code": "7000LIKES",
+        "reward": "$25,000, 50 Gems, 3 Rokakaka, 4 Pure V samples, 4 Stabilizers, 8 V vials",
+        "isNew": false
+      },
+      {
+        "code": "2500LIKES",
+        "reward": "$15,000, 30 Gems, 2 Rokakaka, 2 Pure V samples, 2 Stabilizers, 4 V vials",
+        "isNew": false
+      }
+    ]
+  }
+]

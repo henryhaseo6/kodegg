@@ -1,10 +1,7 @@
 {
  "date": "2027-01-01",
- "todayCount": 44,
+ "todayCount": 46,
  "posted": {
-  "catch-and-tame:FESTIVESEASON": true,
-  "anime-crusaders:SlAYERUPDATESOON": true,
-  "hi3:zbl0w0qi8t": true,
   "hi3:flavor1": true,
   "hi3:flavor2": true,
   "hi3:flavor3": true,
@@ -4001,9 +3998,28 @@
   "cyberpsychosis:DOGTAGS": true,
   "cyberpsychosis:JOLLY": true,
   "cyberpsychosis:AGEFIX": true,
-  "cyberpsychosis:15KLIKES": true
+  "cyberpsychosis:15KLIKES": true,
+  "meme-defense:NEWYEAR": true,
+  "meme-defense:THANKSFOR25KLIKES": true,
+  "anime-expeditions:letitsnow": true
  },
  "log": [
+  {
+   "at": "2027-01-01T09:22:58.492Z",
+   "game": "anime-expeditions",
+   "name": "Anime Expeditions",
+   "videoId": "fK4Dplg5Nec",
+   "title": "Anime Expeditions Codes (January 2027) 🎁 New Codes — Updated January 1, 2027 | KodeGG",
+   "mode": "upload"
+  },
+  {
+   "at": "2027-01-01T09:22:58.492Z",
+   "game": "meme-defense",
+   "name": "Meme Defense",
+   "videoId": "gentWnumgCw",
+   "title": "Meme Defense Codes (January 2027) 🎁 New Codes — Updated January 1, 2027 | KodeGG",
+   "mode": "upload"
+  },
   {
    "at": "2027-01-01T08:59:14.497Z",
    "game": "cyberpsychosis",
@@ -6389,22 +6405,6 @@
    "name": "Fish It",
    "videoId": "jpvzUaK8f7w",
    "title": "Fish It Codes (December 2026) 🎁 Kode Terbaru Update 28 Desember 2026 — KodeGG",
-   "mode": "upload"
-  },
-  {
-   "at": "2026-12-27T16:56:31.481Z",
-   "game": "twisted",
-   "name": "Twisted",
-   "videoId": "iUop8Oeu5QA",
-   "title": "Twisted Codes (December 2026) 🎁 Kode Terbaru Update 27 Desember 2026 — KodeGG",
-   "mode": "upload"
-  },
-  {
-   "at": "2026-12-27T16:56:31.481Z",
-   "game": "tukang-parkir-simulator",
-   "name": "Tukang Parkir Simulator",
-   "videoId": "qKDN2r_Qa8Q",
-   "title": "Tukang Parkir Simulator Codes (December 2026) 🎁 New Codes — Updated December 27, 2026 | KodeGG",
    "mode": "upload"
   }
  ],
