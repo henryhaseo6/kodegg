@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T02:31:36.969Z",
+ "updatedAt": "2027-01-01T03:12:45.664Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -4301,6 +4301,20 @@
   ],
   "doomsday-defense": [
    {
+    "id": "1588390479702007849",
+    "waktu": "2026-12-31T22:13:42.770Z",
+    "url": "https://discord.com/channels/1580292175906869372/1580407051983786115/1588319266883633316",
+    "jenis": "update",
+    "judul": {
+     "id": "Billionaires Trial dan Cosmic Trial dipermudah, leveling lebih cepat",
+     "en": "Billionaires Trial and Cosmic Trial made easier, faster leveling"
+    },
+    "isi": {
+     "id": "HP boss Billionaires Trial turun sekitar 20% (musuh 25%), semua HP di Cosmic Trial turun 25%, dan leveling lebih cepat. Martial Prodigy pasti didapat pada 30 wins, bukan 50, quest Ring Temple dipangkas setengah, dan gems bertambah.",
+     "en": "Billionaires Trial boss HP is down about 20% (enemies 25%), everything in Cosmic Trial has 25% less HP, and leveling is faster. Martial Prodigy is guaranteed at 30 wins instead of 50, Ring Temple quests are halved, and gem gains are up."
+    }
+   },
+   {
     "id": "1587885102095147139",
     "waktu": "2026-12-30T17:28:16.708Z",
     "url": "https://discord.com/channels/1580292175906869372/1584247412925538344/1587885047107686521",
@@ -6038,6 +6052,29 @@
   ],
   "gov": [
    {
+    "id": "1588393634259148893",
+    "waktu": "2027-01-01T03:00:48.581Z",
+    "url": "https://discord.com/channels/946719263866101821/946719766758973460/1588391517171749069",
+    "jenis": "event",
+    "sampai": "2027-01-03",
+    "judul": {
+     "id": "Co-Op Battle: Chatterbox",
+     "en": "Co-Op Battle: Chatterbox"
+    },
+    "isi": {
+     "id": "Co-Op battle sudah dimulai dengan musuh Chatterbox dan berlangsung sampai 3 Januari 2027 pukul 23:59 (UTC+9).",
+     "en": "The Co-Op battle has started with Chatterbox as the enemy and runs until 3 January 2027, 23:59 (UTC+9)."
+    },
+    "rincian": {
+     "id": [
+      "Akses: masuk lewat Lobby → Event → Coordinated Operation"
+     ],
+     "en": [
+      "Access: join via Lobby → Event → Coordinated Operation"
+     ]
+    }
+   },
+   {
     "id": "1588365233506750466",
     "waktu": "2027-01-01T01:00:48.485Z",
     "url": "https://discord.com/channels/946719263866101821/946719766758973460/1588361317780295863",
@@ -6356,19 +6393,79 @@
   ],
   "grimwilds": [
    {
-    "id": "1588023528257618061",
-    "waktu": "2026-12-30T22:51:59.495Z",
-    "url": "https://discord.com/channels/1487106852025270385/1487107095747629077/1587966512180764794",
-    "jenis": "jadwal",
-    "sampai": "2026-12-31",
+    "id": "1588390823123230753",
+    "waktu": "2027-01-01T02:35:14.156Z",
+    "url": "https://discord.com/channels/1487106852025270385/1581342366084767794/1588385271538384897",
+    "jenis": "update",
     "judul": {
-     "id": "Jadwal rilis update besar",
-     "en": "Large update release schedule"
+     "id": "Balance Gravewarden dan healing",
+     "en": "Gravewarden and healing balance"
     },
     "isi": {
-     "id": "Update besar dirilis pada 31 Desember 2026 pukul 22:00 UTC.",
-     "en": "A large update releases on 31 December 2026 at 22:00 UTC."
+     "id": "Generals Gravewarden sekarang tinggal 5 turn, Visionary dapat armor sendiri, dan heal dari Faith dinaikkan.",
+     "en": "Gravewarden generals now stay 5 turns, the Visionary gets its own armor, and Faith healing was increased."
+    },
+    "rincian": {
+     "id": [
+      "General: Visionary punya armor set Woad, Ochre, Azurite, dan Cinnabar dengan passive masing-masing, dan ada order Burst baru untuk generals",
+      "GraveWarden: generals tinggal 3 turn jadi 5, Prince Skewer 6 jadi 18 dan Impale 8 jadi 26",
+      "Occultist: Othrak's Arm, Issith's Tail, dan Noum's Tendrils 15 mana jadi 10, The Reaver 40 mana jadi 30",
+      "Healing: Faith healing 2% jadi 2.4% per point, heal dengan jumlah tetap dari skill tree, Oaths, boon, dan gear sekarang ikut naik dengan Faith",
+      "Paladin dan Priest: Consecrate 3.5% jadi 4.5% per turn, Oath of Arms 6% jadi 7.5%, Final Judgement 6% jadi 8%, Mend 20% jadi 23%",
+      "Snake Dread 45: matahari tidak lagi muncul setelah semua stone habis",
+      "Bug: banyak perbaikan, termasuk Painted House yang membuat party terjebak di white canvas room dan buff yang sekarang sampai ke minion Gravewarden"
+     ],
+     "en": [
+      "General: Visionary has Woad, Ochre, Azurite and Cinnabar armor sets with their own passives, and generals have a new Burst order",
+      "GraveWarden: generals stay 3 turns → 5, Prince: Skewer 6 → 18 and Impale 8 → 26",
+      "Occultist: Othrak's Arm, Issith's Tail and Noum's Tendrils 15 mana → 10, The Reaver 40 mana → 30",
+      "Healing: Faith healing 2% → 2.4% per point, set-amount heals from skill trees, Oaths, boons and gear now grow with Faith",
+      "Paladin and Priest: Consecrate 3.5% → 4.5% per turn, Oath of Arms 6% → 7.5%, Final Judgement 6% → 8%, Mend 20% → 23%",
+      "Snake Dread 45: the sun no longer comes out once every stone is gone",
+      "Bugs: many fixes, including Painted House leaving the party stuck in the white canvas room and buffs now reaching Gravewarden minions"
+     ]
     }
+   },
+   {
+    "id": "1588023528257618061",
+    "waktu": "2026-12-30T22:51:59.495Z",
+    "url": "https://discord.com/channels/1487106852025270385/1581342366084767794/1588319458236301429",
+    "jenis": "update",
+    "sampai": "2026-12-31",
+    "kode": [
+     "NEWBEGINNINGS"
+    ],
+    "judul": {
+     "id": "New Beginnings",
+     "en": "New Beginnings"
+    },
+    "isi": {
+     "id": "Warlock, Occultist, dan Visionary jadi class baru, Grave Warden menggantikan Soulwarden, dan sistem stat point dirombak.",
+     "en": "Warlock, Occultist and Visionary are new classes, Grave Warden replaces the Soulwarden, and stat points were reworked."
+    },
+    "rincian": {
+     "id": [
+      "Class: Warlock, Occultist, dan Visionary baru, Grave Warden menggantikan Soulwarden",
+      "Race: Dustwing (Epic moth, 5 variant) dan Masquerader (Epic puppet, 3 variant), Revenant dirombak dengan look baru dan kit Stolen Life baru",
+      "Boss: Arachnid Matriarch dengan cave baru, Wounded Elk fight baru, Barrow King dihapus dan diganti boss baru, The Undercoil dan Magister Vael dapat model baru serta fase Black Sun",
+      "Map: The Saintsmire and the Knell punya map, gather, dan boss fight baru, hampir semua creature di Hollow Below dapat model dan fight baru",
+      "Gear: weapon, armor, dan craftable gear untuk Warlock dan Occultist, brush baru untuk Visionary, enam drop dari Arachnid Matriarch",
+      "Stat point: setiap move sekarang scale dengan satu main stat, stat lain menguatkannya setengah dari rate-nya, dan 15 serta 35 point di satu stat masing-masing membuka passive",
+      "Menu dan QOL: level up screen baru, Stewpot 84 meals, Fishing dirombak, Leader mode, Arachnophobia mode, mercenary bermain lebih pintar",
+      "Dread: Padded menggantikan Tithing, Vengeful baru menggantikan Shrouded, dan Vengeful lama jadi Grudge"
+     ],
+     "en": [
+      "Classes: new Warlock, Occultist and Visionary, Grave Warden replaces the Soulwarden",
+      "Races: Dustwing (Epic moth, 5 variants) and Masquerader (Epic puppet, 3 variants), Revenant reworked with new looks and a new Stolen Life kit",
+      "Bosses: Arachnid Matriarch with a new cave, a new Wounded Elk fight, Barrow King removed and replaced by a new boss, The Undercoil and Magister Vael get new models and a Black Sun phase",
+      "Maps: The Saintsmire and the Knell has a new map, gather and boss fight, nearly every creature in Hollow Below has a new model and fight",
+      "Gear: weapons, armor and craftable gear for the Warlock and Occultist, new brushes for the Visionary, six drops from the Arachnid Matriarch",
+      "Stat points: every move now scales with a main stat, other stats boost it at half their rate, and 15 and 35 points in a stat each unlock a passive",
+      "Menus and QOL: new level up screen, Stewpot with 84 meals, Fishing reworked, Leader mode, Arachnophobia mode, smarter mercenaries",
+      "Dread: Padded replaces Tithing, a new Vengeful replaces Shrouded, and the old Vengeful is now Grudge"
+     ]
+    },
+    "besar": true
    },
    {
     "id": "1586211492028747839",
@@ -19120,7 +19217,20 @@
   "1588375132777218099": "0389121600df",
   "1588378640490434586": "f545068f0c4d",
   "1588381408089608192": "56cf58b68aa1",
-  "1588382722211188749": "a3dddfd8041a"
+  "1588382722211188749": "a3dddfd8041a",
+  "1588392513591312499": "eac435e6ff2d",
+  "1588390406473908297": "7aa106172aec",
+  "1588390962646876334": "0161b8c93217",
+  "1588390479702007849": "3abcd6b58113",
+  "1588393634259148893": "14098a1deb60",
+  "1588390110502723615": "eae036617b69",
+  "1588390702252032051": "15a7303e5a1e",
+  "1588390823123230753": "723bda6d0725",
+  "1588390849778032692": "c339f84cc3d8",
+  "1588390769322893374": "812a72c9c26b",
+  "1588390793826148446": "7bf4484bf201",
+  "1588391143182303235": "790a3837a252",
+  "1588390551034535937": "2802e2ed01da"
  },
  "grupPada": [
   "2026-12-31T10:18:31.856Z",
