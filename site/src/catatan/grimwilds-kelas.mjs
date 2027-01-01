@@ -185,7 +185,7 @@ export const kelas = [
     ringkas: t("Build Brawler: skill tree, stat, urutan skill, boon, gear, dan cara mengalahkan Ember Eater sendirian.", "The Brawler build: skill tree, stats, skill order, boons, gear and how to beat the Ember Eater alone."),
     solo: t("Paling enak berdua atau bertiga. Kalau tetap solo, tambah Con.", "Plays best in a group of two or three. If you go solo, add more Con."),
     party: t("Damage ke satu musuh. Lemah di pertarungan panjang dan lawan kelompok.", "Damage to a single enemy. Weak in long fights and against groups."),
-    ras: t("Hellsworn. Revenant untuk melawan Ember Eater sendirian.", "Hellsworn. Revenant for the solo fight against the Ember Eater."),
+    ras: t("Hellsworn. Revenant dulu disarankan untuk Ember Eater solo, sebelum kit-nya diganti.", "Hellsworn. Revenant was the pick for a solo Ember Eater before its kit changed."),
     heirloom: t("Loaded Wraps (level 10) supaya lebih mudah memberi Daze, Sparring Pads (level 18) untuk party.", "Loaded Wraps (level 10) to Daze more easily, Sparring Pads (level 18) for a party."),
   }),
   halaman("Devourer", devourer, {
@@ -207,9 +207,9 @@ export const topik = [
     kelas: {
       slug: "races", nama: "Races", judul: t("Panduan Ras Grimwilds", "Grimwilds Race Guide"), gambar: "/assets/catatan/grimwilds/kelas-races.webp",
       utama: { src: "/assets/catatan/grimwilds/atas-races.webp", lebar: 768, tinggi: 432, posisi: 50, ...t("Lambang Revenant di kartu rasnya", "The Revenant emblem on its race card") },
-      kartu: t("Peluang, ras untuk tiap class, dan isi semua varian.", "Odds, picks for each class and what every variant does."),
+      kartu: t("Peluang tiap ras, ras pilihan pemain, dan isi varian yang baru.", "The odds, the races players pick and what the new variants do."),
       topik: t("Peluang & Varian", "Odds & Variants"),
-      ringkas: t("Peluang tiap ras, ras terbaik untuk tiap class, dan isi varian Dustwing, Masquerader, dan Revenant.", "The odds of every race, the best race for each class, and the Dustwing, Masquerader and Revenant variants."),
+      ringkas: t("Peluang tiap ras, ras yang paling disarankan pemain, dan isi varian Dustwing, Masquerader, dan Revenant.", "The odds of every race, the races players recommend most, and the Dustwing, Masquerader and Revenant variants."),
       fakta: [
         [t("Bertahan", "Survival"), t("Kitsune", "Kitsune")],
         [t("Damage", "Damage"), t("Hellsworn, terutama dengan healer", "Hellsworn, mostly with a healer")],

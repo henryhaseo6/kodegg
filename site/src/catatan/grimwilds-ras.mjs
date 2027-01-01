@@ -33,7 +33,7 @@ export const wyrmkin = [
       butir: {
         id: [
           "Cinderscale: 0,6 fire damage ke semua musuh. Tempest: peluang Burning. Dulu sering disarankan untuk class penyerang, tapi bonus damage tetapnya sudah hilang.",
-          "Rimescale: semua musuh memberi 6% damage lebih sedikit, jadi 18% di kekuatan 3. Tempest: peluang Chilled. Menarik untuk bertahan, tapi belum ada yang membandingkannya.",
+          "Rimescale: semua musuh memberi 6% damage lebih sedikit, jadi 18% di kekuatan 3. Tempest: peluang Chilled. Menarik untuk bertahan: seorang pemain Gravewarden mengganti Jadescale-nya dengan ini.",
           "Venomscale: peluang Poison dan heal musuh turun 10%. Tempest: dua stack sekaligus, Poison dua kali lebih sakit, dan musuh tidak bisa di-heal.",
           "Stormscale: petir 1 damage ke satu musuh acak. Tempest: dua petir dengan peluang Shocked. Kurang cocok untuk Stormslinger, yang sudah memberi Shocked sendiri.",
           "Shadowscale: serangan musuh 4% lebih sering meleset, dan party dapat 2% dodge. Tempest: peluang Blinded. Dipakai Mistwalker, terutama untuk solo.",
@@ -43,7 +43,7 @@ export const wyrmkin = [
         ],
         en: [
           "Cinderscale: 0.6 fire damage to every enemy. Tempest: a chance of Burning. It used to be a common pick for damage classes, but its flat damage bonus is gone.",
-          "Rimescale: every enemy deals 6% less damage, so 18% at strength 3. Tempest: a chance of Chilled. Attractive for survival, but nobody has compared it yet.",
+          "Rimescale: every enemy deals 6% less damage, so 18% at strength 3. Tempest: a chance of Chilled. Attractive for survival: one Gravewarden player swapped their Jadescale for it.",
           "Venomscale: a chance of Poison, and enemy healing is cut by 10%. Tempest: two stacks at a time, Poison hits twice as hard, and enemies can't be healed.",
           "Stormscale: a bolt for 1 damage on one random enemy. Tempest: two bolts with a chance of Shocked. A poor fit for the Stormslinger, who already applies Shocked.",
           "Shadowscale: enemy attacks miss 4% more often, and the party gains 2% dodge. Tempest: a chance of Blinded. Used by Mistwalkers, mainly for solo.",

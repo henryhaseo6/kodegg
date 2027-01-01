@@ -40,9 +40,14 @@ export default {
       en: "Builds for 16 classes with skill trees, boons, gear and skill orders, including the Warlock, plus every subclass unlock.",
     },
   },
-  diperbarui: "2027-01-01T06:31:00Z",
+  diperbarui: "2027-01-01T06:48:00Z",
   // Penjelasan singkat untuk "Riwayat perubahan" di halamannya. `waktu` sama dengan `diperbarui` waktu editannya.
   revisi: [
+    { waktu: "2027-01-01T06:48:00Z", di: ["races"], id: "Ditambah: halaman Ras, dengan peluang tiap ras, kelima varian Dustwing, ketiga varian Masquerader, dan Revenant yang baru.", en: "Added: the Race page, with the odds of every race, all five Dustwing variants, the three Masquerader variants and the new Revenant." },
+    { waktu: "2027-01-01T06:48:00Z", di: ["stats"], id: "Ditambah: halaman Stat, dengan isi kelima stat, passive di 15 dan 35 poin, batas crit, dan pembagian poin untuk ke-16 class.", en: "Added: the Stat page, with what all five stats do, the passives at 15 and 35 points, the crit caps and how to split points on all 16 classes." },
+    { waktu: "2027-01-01T06:48:00Z", di: ["bard"], id: "Ditambah: build support penuh dari 1 Januari, dan laporan pemain soal memilih beberapa teman sekaligus.", en: "Added: a full support build from 1 January, and player reports about targeting several allies at once." },
+    { waktu: "2027-01-01T06:48:00Z", di: ["brawler"], id: "Ditambah: build satu pukulan Haymaker dari 31 Desember. Dibetulkan: Revenant untuk Ember Eater solo adalah saran dari sebelum kit-nya diganti.", en: "Added: a one-hit Haymaker build from 31 December. Corrected: Revenant for a solo Ember Eater is advice from before its kit changed." },
+    { waktu: "2027-01-01T06:48:00Z", di: ["panduan"], id: "Ditambah: panduan per topik, yaitu Ras dan Stat.", en: "Added: guides by topic, for races and stats." },
     { waktu: "2027-01-01T06:31:00Z", di: ["panduan"], id: "Ditambah: halaman Warlock, Occultist, Visionary, dan Gravewarden, aturan stat baru, dan isi New Beginnings. Dibetulkan: kini ada delapan ujian subclass, Dread Ward cuma memotong Mark, Witchburn, dan Bleed jadi separuh, dan Barrow King sudah dihapus.", en: "Added: pages for the Warlock, Occultist, Visionary and Gravewarden, the new stat rules and what New Beginnings changed. Corrected: there are now eight subclass trials, Dread Ward only halves Marks, Witchburn and Bleed, and the Barrow King is gone." },
     { waktu: "2027-01-01T06:31:00Z", di: ["update"], id: "Ditambah: New Beginnings dan patch sesudahnya, dengan gear baru, kedua quest di Runekeeper, model monster, dan angka ketiga general Gravewarden.", en: "Added: New Beginnings and the patch after it, with new gear, the two Runekeeper quests, monster models and the numbers for all three Gravewarden generals." },
     { waktu: "2027-01-01T06:31:00Z", di: ["gravewarden"], id: "Halaman baru, menggantikan halaman Soulwarden. Build Soulwarden yang lama dibuang karena skill-nya sudah tidak ada.", en: "A new page that replaces the Soulwarden page. The old Soulwarden build is gone because its skills no longer exist." },
