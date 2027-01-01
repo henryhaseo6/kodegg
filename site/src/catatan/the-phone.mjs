@@ -13,8 +13,8 @@ export default {
   halaman: {
     topik: t("Event, Map & Kursi", "Events, Maps & Chairs"),
     update: t(
-      "Semua update THE PHONE: On Hold, Séance, event Natal, Season 1, Invasion, dan kode yang dirilis bersamanya.",
-      "Every THE PHONE update: On Hold, Séance, the Christmas event, Season 1, Invasion, and the codes released with them.",
+      "Semua update THE PHONE: Season 2, On Hold, Séance, event Natal, Season 1, Invasion, dan kode yang dirilis bersamanya.",
+      "Every THE PHONE update: Season 2, On Hold, Séance, the Christmas event, Season 1, Invasion, and the codes released with them.",
     ),
     panduan: t(
       "Cara kerja tiap event, map, pilihan SPLIT atau HANG UP, cara mengumpulkan coins, dan kursi gratis di THE PHONE.",
@@ -23,7 +23,10 @@ export default {
   },
   gambarMilik: "Zynapse Studio",
   gambarAsal: t("dari Discord dan halaman resminya di Roblox", "comes from its Discord and official Roblox page"),
-  diperbarui: "2027-01-01T04:20:00Z",
+  diperbarui: "2027-01-01T06:24:00Z",
+  revisi: [
+    { waktu: "2027-01-01T06:24:00Z", di: ["update"], id: "Dibetulkan: update Season 2 dijadwalkan pukul 13.00 WIB, bukan 12.00 WIB, dan admin abuse di malam Tahun Baru dibatalkan.", en: "Corrected: the Season 2 update was scheduled for 06:00 UTC, not 05:00 UTC, and the New Year admin abuse was cancelled." },
+  ],
   ringkas: t(
     "THE PHONE adalah game bertahan hidup di Roblox dari Zynapse Studio. Pemain duduk melingkar mengelilingi telepon, dan setiap kali telepon berdering ada minigame yang bisa menyingkirkan seseorang. Satu pertandingan diikuti paling banyak 18 pemain, dan yang tersingkir menonton sebagai hantu. Kodenya biasanya memberi coins, yang dipakai untuk kursi, pose, dan dance.",
     "THE PHONE is a Roblox survival game by Zynapse Studio. Players sit in a circle around a telephone, and every time it rings a minigame can knock someone out. A match holds up to 18 players, and anyone eliminated watches as a ghost. Its codes usually give coins, which you spend on chairs, poses and dances.",
@@ -31,13 +34,8 @@ export default {
   mendatang: [
     {
       sampai: "2027-01-01T17:00:00Z",
-      id: ["Season 2 dan kode 12 jam, mulai 1 Januari pukul 12.00 WIB", "Kode THEPHONE2027 cuma bisa ditukar sejak jam itu sampai 2 Januari pukul 00.00 WIB. Hadiahnya kursi dan judul khusus Tahun Baru."],
-      en: ["Season 2 and a 12-hour code, from 1 January at 05:00 UTC", "The code THEPHONE2027 only works from then until 17:00 UTC. It gives an exclusive New Year's chair and title."],
-    },
-    {
-      sampai: "2027-01-01T05:55:00Z",
-      id: ["Update Natal sampai 1 Januari pukul 12.55 WIB", "Lobby Natal dan hadiah gratis tiap hari. Jadwalnya dari event resmi di Roblox."],
-      en: ["Christmas update until 1 January, 05:55 UTC", "The Christmas lobby and a free gift every day. The dates come from the official Roblox event."],
+      id: ["Kode THEPHONE2027 sampai 2 Januari pukul 00.00 WIB", "Developer memundurkan kode ini dan update Season 2 sejam, ke 1 Januari pukul 13.00 WIB. Batas akhirnya dari pengumuman pertama dan belum diubah, jadi tukar sebelum jam itu. Hadiahnya kursi dan judul khusus Tahun Baru."],
+      en: ["Code THEPHONE2027 until 1 January, 17:00 UTC", "The developer delayed this code and the Season 2 update by an hour, to 06:00 UTC on 1 January. The end time comes from the first announcement and has not been changed, so redeem it before then. It gives an exclusive New Year's chair and title."],
     },
     {
       sampai: "2027-01-03T01:00:00Z",
@@ -54,8 +52,8 @@ export default {
     { kode: "10KLIKES", id: "angka 10, huruf K, lalu LIKES, tanpa spasi", en: "the number 10, the letter K, then LIKES, no spaces" },
   ],
   ditolak: t(
-    "THEPHONE2027 cuma berlaku 12 jam, dari 1 Januari pukul 12.00 WIB sampai 2 Januari pukul 00.00 WIB. Untuk kode yang lebih lama, pemilik server menulis pada pertengahan Desember bahwa 10KLIKES satu-satunya yang masih bisa dipakai, jadi 8KLIKES, 4KLIKES, 3KLIKES, dan BLACKFRIDAY sudah mati.",
-    "THEPHONE2027 only works for 12 hours, on 1 January from 05:00 to 17:00 UTC. As for older codes, the server owner wrote in mid-December that 10KLIKES was the only one still working, so 8KLIKES, 4KLIKES, 3KLIKES and BLACKFRIDAY are dead.",
+    "THEPHONE2027 cuma berlaku sebentar: dijadwalkan keluar 1 Januari pukul 13.00 WIB, dan menurut pengumuman pertamanya berakhir 2 Januari pukul 00.00 WIB. Untuk kode yang lebih lama, pemilik server menulis pada pertengahan Desember bahwa 10KLIKES satu-satunya yang masih bisa dipakai, jadi 8KLIKES, 4KLIKES, 3KLIKES, dan BLACKFRIDAY sudah mati.",
+    "THEPHONE2027 only works for a short time: it was due out at 06:00 UTC on 1 January, and the first announcement says it ends at 17:00 UTC that day. As for older codes, the server owner wrote in mid-December that 10KLIKES was the only one still working, so 8KLIKES, 4KLIKES, 3KLIKES and BLACKFRIDAY are dead.",
   ),
   angka: [
     {
@@ -165,12 +163,13 @@ export default {
     en: ["Summarised from the announcements on the", "official Zynapse Studio Discord"],
   },
   update: [
-    { waktu: "2026-12-31T21:18:00Z", besar: true, kode: ["THEPHONE2027"],
-      id: ["Season 2 dan perayaan Tahun Baru", "Season 2 dimulai 1 Januari pukul 12.00 WIB, bersama hitung mundur ke 2027 dan admin abuse. Halaman event resminya di Roblox mencantumkan season ini sampai 1 Maret."],
-      en: ["Season 2 and the New Year celebration", "Season 2 starts on 1 January at 05:00 UTC, with a countdown to 2027 and admin abuse. The official Roblox event page lists this season until 1 March."],
+    // diumumkan = pengumuman jam baru dan batalnya admin abuse; isi Season 2 di rincian dari event resminya di Roblox.
+    { waktu: "2026-12-31T21:18:00Z", diumumkan: "2027-01-01T05:10:42Z", besar: true, kode: ["THEPHONE2027"],
+      id: ["Season 2 dan perayaan Tahun Baru", "Updatenya dijadwalkan 1 Januari pukul 13.00 WIB, sejam lebih lambat dari rencana awal. Admin abuse dibatalkan karena masalah mendadak di gamenya. Halaman event resminya di Roblox mencantumkan season ini sampai 1 Maret."],
+      en: ["Season 2 and the New Year celebration", "The update was scheduled for 1 January at 06:00 UTC, an hour later than first planned. The admin abuse was cancelled because of last-minute issues with the game. The official Roblox event page lists this season until 1 March."],
       rincian: {
-        id: ["Kode: THEPHONE2027 memberi kursi dan judul khusus Tahun Baru, dan cuma berlaku 12 jam"],
-        en: ["Code: THEPHONE2027 gives an exclusive New Year's chair and title, and only works for 12 hours"],
+        id: ["Event: event baru", "Lobby: lobby baru", "Kursi: Mythic Chairs baru", "Map: perombakan map baru", "Kode: THEPHONE2027 memberi kursi dan judul khusus Tahun Baru, dan cuma berlaku sebentar"],
+        en: ["Events: new events", "Lobby: a new lobby", "Chairs: new Mythic Chairs", "Maps: new map reworks", "Code: THEPHONE2027 gives an exclusive New Year's chair and title, and only works for a short time"],
       } },
     { waktu: "2026-12-17T23:08:00Z", besar: true, kode: [],
       id: ["Event On Hold", "Lomba ke telepon ala lampu merah, lampu hijau, plus bilik telepon baru di lobby."],
