@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T18:42:16.213Z",
+ "updatedAt": "2027-01-01T19:01:07.239Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -40,7 +40,7 @@
   "1584636479571886150": "1588552454226710743",
   "1584951581517021235": "1588533151851094046",
   "1585613661584494734": "1588311497732259973",
-  "1585708586577952921": "1588628211149971578",
+  "1585708586577952921": "1588628754303950954",
   "1586003492919709857": "1588139930901684319",
   "1587042077743775836": "1588427498838949990",
   "1587800388726427859": "1588511298579206287"
@@ -2870,30 +2870,6 @@
    ],
    "cuplikan": "Another code: XMAS for X3 drop for 1 hour!!!",
    "ai": true
-  },
-  {
-   "id": "1586163542992752709",
-   "waktu": "2026-12-25T23:27:38.143000+00:00",
-   "game": "bee-swarm-simulator",
-   "platform": "roblox",
-   "server": "Bee Swarm Simulator",
-   "url": "https://discord.com/channels/427553293862961153/427560506832715796/1586077100136202331",
-   "channelAsal": "Bee Swarm Simulator #game-news",
-   "kode": [],
-   "kandidat": [],
-   "cuplikan": "In servers version 628+, you can claim Spirit Bear's Galentines quest (will be invisible if you go to an older server but still active). Also, the bug with Sun Bear's old quests causing NPCs to not give quests is fixed there."
-  },
-  {
-   "id": "1586173842806546498",
-   "waktu": "2026-12-26T00:08:33.810000+00:00",
-   "game": "pixel-zombie-arena",
-   "platform": "roblox",
-   "server": "Pixel Zombie Arena",
-   "url": "https://discord.com/channels/1575633135474057227/1575638168730992710/1586173802801270969",
-   "channelAsal": "Pixel Zombie Arena #announcements",
-   "kode": [],
-   "kandidat": [],
-   "cuplikan": "@Events Ping # 🎉 Weekend Event: 2x Season XP! It's the **Season 3 Final Weekend**! You earn **2x Season XP** from every run and from quests, so it's the best time to finish your Season Pass. ⏰ Now until **Monday, Dec 28, 08:00 UTC** (<t:1798444800:f> your time) 🏁 Season 3 ends "
   },
   {
    "id": "1586179010361167962",
@@ -22809,12 +22785,11 @@
    "url": "https://discord.com/channels/1178626048821313586/1178627714748522536/1588627273542541514",
    "channelAsal": "Skibidi Tower Defense #announcements",
    "kode": [],
-   "gambar": 1,
    "kanal": "1584114733475438642",
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "",
-   "gambarSejak": "2027-01-01T18:42:16.151Z"
+   "dihapus": true
   },
   {
    "id": "1588627566045036737",
@@ -22829,7 +22804,8 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "Will include: PvP, many new units, huge QOL, and the great rework!",
-   "ai": true
+   "ai": true,
+   "dihapus": true
   },
   {
    "id": "1588628211149971578",
@@ -22842,6 +22818,30 @@
    "kode": [],
    "kandidat": [],
    "cuplikan": "@everyone https://www.roblox.com/events/1713981065336586868 SIGN UP FOR THE NEXT UPDATE: CLOCKWORK 2 | THE BIGGEST UPDATE IN THE GAME'S HISTORY!"
+  },
+  {
+   "id": "1588628732229189837",
+   "waktu": "2027-01-01T18:43:25.058000+00:00",
+   "game": "skibidi-tower-defense",
+   "platform": "roblox",
+   "server": "Skibidi Tower Defense",
+   "url": "https://discord.com/channels/1178626048821313586/1178627714748522536/1588627273542541514",
+   "channelAsal": "Skibidi Tower Defense #「📢」announcements",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": ""
+  },
+  {
+   "id": "1588628754303950954",
+   "waktu": "2027-01-01T18:43:30.321000+00:00",
+   "game": "skibidi-tower-defense",
+   "platform": "roblox",
+   "server": "Skibidi Tower Defense",
+   "url": "https://discord.com/channels/1178626048821313586/1178627714748522536/1588627507274326028",
+   "channelAsal": "Skibidi Tower Defense #「📢」announcements",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "Will include: PvP, many new units, huge QOL, and the great rework!"
   }
  ]
 }
