@@ -15,18 +15,21 @@ export const SENJATA = [
   "Nightmare's Desire", "Whispers of Sirens", "Cosmic Ripples", "Rime-Draped Sprouts", "Radiant Dawn", "Augment", "Starfield Calibrator", "Discord",
   "Broadblade#41", "Broadblade of Voyager", "Radiance Cleaver", "Dauntless Evernight", "Everbright Polestar", "Emerald of Genesis", "Feather Edge",
   "Endless Collapse", "Forged Dwarf Star", "Stringmaster", "Glint of Clouds", "Frostburn", "Blazing Brilliance",
+  "Azure Oath", "Emerald Sentence", "Lumingloss", "Fables of Wisdom",
 ];
 export const ECHO = [
   "Polemos", "Hyvatia", "Voidwing Moth", "Nameless Explorer", "Impermanence Heron", "Reactor Husk", "Fallacy of No Return", "Sigillum", "Inferno Rider",
   "Reminiscence: Denia", "Calamity Effigy", "Reminiscence: Threnodian - Voidborne Construct",
+  "Thousand-Puppet Pavilion", "Nightmare: Crownless",
 ];
 export const SONATA = [
   "Thorns of Ambition", "Pact of Neonlight Leap", "Reel of Spliced Memories", "Moonlit Clouds", "Halo of Starry Radiance", "Rejuvenating Glow", "Trailblazing Star",
   "Molten Rift", "Chromatic Foam", "Heart of Evil's Purge", "Sierra Gale", "Wishes of Quiet Snowfall", "Lingering Tunes",
+  "Song of Feathered Trace", "Havoc Eclipse",
 ];
 export const BAHAN = [
   "Cagebreaker's Slough", "Blood and Marrow", "To Tomorrow", "Burning Judgment", "Gemini Spore", "The Netherworld's Stare", "Our Choice", "Moss Amber", "Gold in Memory",
-  "Dream of Stars", "We Who Question", "Forged Empyrean's Sigh", "Blade Blossom", "Redbell", ...KELUARGA.flatMap(([, t, f]) => t.map(f)),
+  "Dream of Stars", "We Who Question", "Forged Empyrean's Sigh", "Blade Blossom", "Redbell", "Solidarity's Loneflame", "Cloudperch Seed", "Skyward Glazed Heart", ...KELUARGA.flatMap(([, t, f]) => t.map(f)),
   "Shell Credit", "Astrite", "Radiant Tide", "Forging Tide", "Lustrous Tide", "Waveplate", "Waveplate Crystal", "Premium Tuner", "Premium Sealed Tube",
 ];
 export const slug = (s) => s.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
