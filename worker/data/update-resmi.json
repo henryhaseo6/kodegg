@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T22:07:23.787Z",
+ "updatedAt": "2027-01-01T23:07:01.102Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -9626,6 +9626,22 @@
   ],
   "murderers-vs-sheriffs": [
    {
+    "id": "1588693309672137015",
+    "waktu": "2027-01-01T23:00:01.520Z",
+    "url": "https://www.roblox.com/events/2470828867819012754",
+    "jenis": "event",
+    "sampai": "2027-01-04",
+    "selesai": "2027-01-04T04:55:01.520Z",
+    "judul": {
+     "id": "X2 SNOWFLAKE WEEKEND",
+     "en": "X2 SNOWFLAKE WEEKEND"
+    },
+    "isi": {
+     "id": "Pemain mendapat x2 Snowflakes untuk menutup holiday event, dan bonus ini hanya berlaku satu akhir pekan.",
+     "en": "Players earn x2 Snowflakes to finish off the holiday event, available for one weekend only."
+    }
+   },
+   {
     "id": "1588134761753457321",
     "waktu": "2026-12-31T10:00:33.319Z",
     "url": "https://www.roblox.com/events/2318243577490178609",
@@ -18372,6 +18388,20 @@
   ],
   "young-street-ontario": [
    {
+    "id": "1588617845292864345",
+    "waktu": "2027-01-01T18:00:09.410Z",
+    "url": "https://www.roblox.com/events/4449283004377989792",
+    "jenis": "update",
+    "judul": {
+     "id": "Update Tahun Baru: 7 supercar, lokasi rumah, dan firework",
+     "en": "New Year's Update: 7 supercars, house locations and fireworks"
+    },
+    "isi": {
+     "id": "Ada banyak lokasi rumah baru di map, convertible roof, firework RP props, camera app, dan balapan buatan sendiri lewat RP menu. Mod di customization shop cukup dibeli sekali per kendaraan, lalu bisa diganti gratis.",
+     "en": "There are loads of new house locations on the map, convertible roofs, firework RP props, a camera app and self-hosted races from the RP menu. Customization shop mods are bought once per vehicle, then switched for free."
+    }
+   },
+   {
     "id": "1586487729255136693",
     "waktu": "2026-12-26T20:55:50.171Z",
     "url": "https://www.roblox.com/events/9206390313992716916",
@@ -18702,10 +18732,28 @@
      "alasan": "tertulis di pengumuman grup Roblox resmi developernya, belum ada di daftar kode kita"
     }
    ]
+  },
+  {
+   "id": "1588681615344013332",
+   "waktu": "2027-01-01T22:13:33.375Z",
+   "game": "runaways",
+   "platform": "roblox",
+   "server": "[🎁] RUNAWAYS [beta] (grup Roblox)",
+   "url": "https://www.roblox.com/communities/32943081/x#!/announcements/0871352f-7999-4366-862d-8ec07d36a819",
+   "situs": true,
+   "grup": true,
+   "cuplikan": "FIREWORKS + QOL 🎆 HAPPY NEW YEAR CRIMINALS!! 🥳 New year, same crimes 😎 🎆 FIREWORKS: Now sold at the pawn shop! Light one up and try not to aim it at your friends. 🎉 ADMIN PARTY: We added a LOT of new stuff for the admin parties, come see it on Sunday! ⚙️ SETTINGS MENU: Change your music and sou",
+   "kode": [],
+   "kandidat": [],
+   "ragu": [
+    {
+     "code": "NEWYEAR",
+     "alasan": "tertulis di pengumuman grup Roblox resmi developernya, belum ada di daftar kode kita"
+    }
+   ]
   }
  ],
  "dibaca": {
-  "1585431812506060572": "299b0e5ae712",
   "1585434196678156308": "d44f33f06ade",
   "1585441527994523774": "0b58378d9b18",
   "1585443987584450754": "d8c34190b3de",
@@ -19023,7 +19071,6 @@
   "1585902055355056170": "e2d3a6054662",
   "1585902086795690179": "517a7090d497",
   "1585901836643082312": "aa13abc65332",
-  "1585432046539754680": "81799dae24a7",
   "1585897380249630065": "e714af5ee535",
   "1585899896832248834": "37bbb926fe52",
   "1585507635434817061": "77e469163ff1",
@@ -20610,7 +20657,7 @@
   "1588595179626389440": "7a836655ac30",
   "1588606126415679590": "cc96499f7dac",
   "1588618016328317677": "cf2bb84c80a3",
-  "1588617845292864345": "6249ae2d8d4f",
+  "1588617845292864345": "63f100ee2141",
   "1588621692220630276": "1d48165d8e8f",
   "1588610373186916408": "2c90077cb94d",
   "1588617952705045996": "b7dd46f7eb38",
@@ -20654,7 +20701,10 @@
   "1588672114129387142": "98d07698aaa7",
   "1588678401547191632": "de1fdfdea95f",
   "1588678222756458627": "f14f7e860425",
-  "1588678262749295548": "a1c14758bb5a"
+  "1588678262749295548": "a1c14758bb5a",
+  "1588693303296038232": "c6b5d04de1e7",
+  "1588693309672137015": "7fb52f3bd4ae",
+  "1588693233507237918": "90ed95c7ef59"
  },
  "grupPada": [
   "2027-01-01T11:07:11.545Z",

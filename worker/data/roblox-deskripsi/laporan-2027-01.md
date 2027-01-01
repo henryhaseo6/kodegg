@@ -508,3 +508,17 @@ Versi 2027-01-01 22:01 UTC · berubah +4/−5 baris
 Kode: tidak ada
 Catatan AI: Deskripsi tidak mencantumkan kode redeem.
 
+## 2027-01-01 23:06 UTC — API (claude-haiku-5-5)
+Dibaca 3 deskripsi · 1 kode · 0 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+### Corsa Legends · 1329 pemain · [deskripsi](https://www.roblox.com/games/122720857080780/)
+Versi 2027-01-01 23:01 UTC · berubah +1/−2 baris
+  + `🚗 Collect over 100+ different detailed cars and trims.`
+  − `🚗 Collect over 80 different detailed cars and trims.`
+  − `This game is still in ALPHA, so expect BUGS. Any feedback is appreciated.`
+Kode:
+- **150K** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+Catatan AI: 150K diambil karena diumumkan sebagai kode setelah target 150,000 likes tercapai. Target 160,000 likes bukan kode dan tidak dicatat.
+
+**Tanpa kode & tanpa catatan (2):** Asylum Life (berubah +1/−1 baris) · Kalye (game baru dipantau / potret pertama)
+

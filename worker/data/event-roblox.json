@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T22:07:23.796Z",
+ "updatedAt": "2027-01-01T23:07:01.111Z",
  "v": 1,
  "jadwal": {
   "1-anime-destroy-planet": [
@@ -752,7 +752,7 @@
    {
     "id": "6373094155641553546",
     "judul": "CUSTOMIZATION OVERHAUL",
-    "mulai": "2027-01-01T23:00:50.885Z",
+    "mulai": "2027-01-02T00:00:50.885Z",
     "akhir": "2027-01-07T20:00:50.885Z"
    }
   ],
@@ -1114,14 +1114,6 @@
     "judul": "TRADING PLAZA",
     "mulai": "2027-01-02T17:00:28.178Z",
     "akhir": "2027-01-02T23:00:28.178Z"
-   }
-  ],
-  "drive-world": [
-   {
-    "id": "5480539126004580917",
-    "judul": "Upcoming Update",
-    "mulai": "2027-01-01T23:00:59.497Z",
-    "akhir": "2027-01-08T22:30:59.497Z"
    }
   ],
   "drop-an-egg-to-the-core": [
@@ -1568,6 +1560,14 @@
     "akhir": "2027-01-11T18:00:21.783Z"
    }
   ],
+  "immortality-incremental": [
+   {
+    "id": "7554686030794850957",
+    "judul": "WORLD 12 PT 2",
+    "mulai": "2027-01-02T17:00:29.475Z",
+    "akhir": "2027-01-03T17:00:29.475Z"
+   }
+  ],
   "inazuma-strikers": [
    {
     "id": "8612067643947614987",
@@ -1841,12 +1841,6 @@
    }
   ],
   "murderers-vs-sheriffs": [
-   {
-    "id": "2470828867819012754",
-    "judul": "X2 SNOWFLAKE WEEKEND",
-    "mulai": "2027-01-01T23:00:01.520Z",
-    "akhir": "2027-01-04T04:55:01.520Z"
-   },
    {
     "id": "836179853443681",
     "judul": "Yearfall Weekly Bundle",
@@ -2464,7 +2458,7 @@
    {
     "id": "805255522350662265",
     "judul": "TOP OF THE SKY",
-    "mulai": "2027-01-01T22:10:58.413Z",
+    "mulai": "2027-01-02T16:00:58.413Z",
     "akhir": "2027-01-09T22:52:58.413Z"
    },
    {
@@ -2483,12 +2477,6 @@
    }
   ],
   "slop-tower-defense": [
-   {
-    "id": "6453163927871292059",
-    "judul": null,
-    "mulai": "2027-01-01T23:00:14.126Z",
-    "akhir": "2027-01-02T00:00:14.126Z"
-   },
    {
     "id": "7635192577324614297",
     "judul": "Slop Descent Update",
@@ -2748,13 +2736,15 @@
     "akhir": "2027-01-14T02:55:47.850Z"
    }
   ],
-  "titan-tower-defense": [
+  "tiny-snipers": [
    {
-    "id": "3102281022740103459",
-    "judul": "[ 2X] Weekend",
-    "mulai": "2027-01-01T23:00:00.000Z",
-    "akhir": "2027-01-03T23:00:00.000Z"
-   },
+    "id": "5390668030015570706",
+    "judul": "SEASON 3",
+    "mulai": "2027-01-08T16:00:37.927Z",
+    "akhir": "2027-01-15T16:00:37.927Z"
+   }
+  ],
+  "titan-tower-defense": [
    {
     "id": "8986174799936094859",
     "judul": "Invasion Update",
@@ -2931,9 +2921,15 @@
   "young-street-ontario": [
    {
     "id": "5596677403450671886",
-    "judul": "Next Week's Update!",
+    "judul": "This Week's Update!",
     "mulai": "2027-01-08T20:00:32.220Z",
     "akhir": "2027-01-15T20:00:32.220Z"
+   },
+   {
+    "id": "6675275136735773357",
+    "judul": "Future Update!",
+    "mulai": "2027-01-15T20:00:19.598Z",
+    "akhir": "2027-01-22T20:00:19.598Z"
    }
   ],
   "zombie-air-force": [
@@ -3116,14 +3112,6 @@
     "judul": "North Pole Delivery",
     "mulai": "2026-12-19T14:00:35.249Z",
     "akhir": "2027-01-03T14:00:35.249Z"
-   }
-  ],
-  "1-stickman-evolution": [
-   {
-    "id": "326953984585761401",
-    "judul": "Christmas UPD + World 6",
-    "mulai": "2026-12-23T23:00:11.039Z",
-    "akhir": "2027-01-01T23:00:11.039Z"
    }
   ],
   "1-sword-loot-monarch": [
@@ -4266,6 +4254,14 @@
     "akhir": "2027-01-02T18:00:50.188Z"
    }
   ],
+  "drive-world": [
+   {
+    "id": "5480539126004580917",
+    "judul": "Upcoming Update",
+    "mulai": "2027-01-01T23:00:59.497Z",
+    "akhir": "2027-01-08T22:30:59.497Z"
+   }
+  ],
   "drop-an-egg-to-the-core": [
    {
     "id": "485926245652103766",
@@ -4330,12 +4326,6 @@
   ],
   "elemental-magic-arena": [
    {
-    "id": "149390020969103",
-    "judul": "Free Firework Element",
-    "mulai": "2026-12-30T23:00:29.603Z",
-    "akhir": "2027-01-01T22:55:29.603Z"
-   },
-   {
     "id": "3180037930406249043",
     "judul": "Winter Event Part 1",
     "mulai": "2026-12-18T14:00:00.000Z",
@@ -4376,12 +4366,6 @@
   ],
   "evade": [
    {
-    "id": "4348324777335849617",
-    "judul": "Lovely Set",
-    "mulai": "2026-12-18T23:00:01.191Z",
-    "akhir": "2027-01-01T23:00:01.191Z"
-   },
-   {
     "id": "4403229958875513617",
     "judul": "LIVE EVENT",
     "mulai": "2026-12-31T10:00:19.241Z",
@@ -4392,14 +4376,12 @@
     "judul": "Winter Event",
     "mulai": "2026-12-18T23:00:22.979Z",
     "akhir": "2027-01-18T23:00:22.979Z"
-   }
-  ],
-  "evil-crawling-things": [
+   },
    {
-    "id": "5317596877701644938",
-    "judul": "CHRISTMAS UPDATE",
-    "mulai": "2026-12-04T23:00:20.287Z",
-    "akhir": "2027-01-01T23:00:20.287Z"
+    "id": "8192208631947723345",
+    "judul": "Borealis Set",
+    "mulai": "2026-12-18T23:00:44.660Z",
+    "akhir": "2027-01-18T23:00:44.660Z"
    }
   ],
   "evomon": [
@@ -5162,6 +5144,12 @@
     "judul": "Aurora Bundle + Gift!",
     "mulai": "2026-12-26T21:00:18.502Z",
     "akhir": "2027-01-02T21:00:18.502Z"
+   },
+   {
+    "id": "2470828867819012754",
+    "judul": "X2 SNOWFLAKE WEEKEND",
+    "mulai": "2027-01-01T23:00:01.520Z",
+    "akhir": "2027-01-04T04:55:01.520Z"
    }
   ],
   "musket-defender": [
@@ -5176,14 +5164,6 @@
     "judul": "The Battle Update",
     "mulai": "2026-12-31T18:45:29.712Z",
     "akhir": "2027-01-14T07:46:29.712Z"
-   }
-  ],
-  "my-anime-mine": [
-   {
-    "id": "8647658293266874996",
-    "judul": "Update 16",
-    "mulai": "2026-12-26T23:00:34.587Z",
-    "akhir": "2027-01-01T23:00:34.587Z"
    }
   ],
   "my-kpop-shop": [
@@ -5542,14 +5522,6 @@
     "judul": "Miracle at District 20",
     "mulai": "2026-12-29T23:00:59.007Z",
     "akhir": "2027-01-12T23:00:59.007Z"
-   }
-  ],
-  "project-smash": [
-   {
-    "id": "4664147185236050698",
-    "judul": "Christmas Update",
-    "mulai": "2026-12-05T02:00:00.391Z",
-    "akhir": "2027-01-01T23:00:00.391Z"
    }
   ],
   "project-souls": [
@@ -6542,6 +6514,14 @@
     "judul": "SNOWBALL FIGHT",
     "mulai": "2026-12-18T16:00:53.603Z",
     "akhir": "2027-01-08T16:00:53.603Z"
+   }
+  ],
+  "titan-tower-defense": [
+   {
+    "id": "3102281022740103459",
+    "judul": "[ 2X] Weekend",
+    "mulai": "2027-01-01T23:00:00.000Z",
+    "akhir": "2027-01-03T23:00:00.000Z"
    }
   ],
   "titans-ultra-boss-rush": [

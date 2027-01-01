@@ -274,6 +274,92 @@
     }
    ]
   },
+  "roblox:skibidi-tower-defense": {
+   "nama": "Skibidi Tower Defense",
+   "slug": "skibidi-tower-defense",
+   "pemain": 7489,
+   "jenis": "baru",
+   "sejak": "2027-01-01T21:35:26.909Z",
+   "kode": [
+    {
+     "code": "SORRYFORDELAY",
+     "reward": "2,000 Coins",
+     "endsAt": "2027-01-02T23:59:59.000Z",
+     "baru": true,
+     "resmi": true,
+     "s": "6607e182dd",
+     "putusan": "ok"
+    },
+    {
+     "code": "HAPPY2027",
+     "reward": "500 Fireworks",
+     "endsAt": "2027-01-08T23:59:59.000Z",
+     "baru": true,
+     "resmi": true,
+     "s": "b1d3056d69",
+     "putusan": "ok"
+    },
+    {
+     "code": "SORRYFORTHENERFS",
+     "reward": "1,000 Fireworks",
+     "endsAt": "2027-01-08T23:59:59.000Z",
+     "baru": true,
+     "resmi": true,
+     "s": "fc42ca7cb3",
+     "putusan": "ok"
+    },
+    {
+     "code": "CLOCKWORK2",
+     "reward": "1,000 Gems",
+     "endsAt": "2027-01-15T23:59:59.000Z",
+     "baru": true,
+     "resmi": true,
+     "s": "c44f678165",
+     "putusan": "ok"
+    },
+    {
+     "code": "superbased",
+     "reward": "1000 Snowflakes",
+     "resmi": true,
+     "s": "2de646fa4c",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "code": "SORRYFORDELAY",
+     "reward": "2,000 Coins",
+     "sejak": "2027-01-01T21:09:54.974Z",
+     "endsAt": "2027-01-02T23:59:59.000Z",
+     "resmi": true,
+     "date": "2027-01-01T21:09:54.974Z"
+    },
+    {
+     "code": "HAPPY2027",
+     "reward": "500 Fireworks",
+     "sejak": "2027-01-01T21:09:54.974Z",
+     "endsAt": "2027-01-08T23:59:59.000Z",
+     "resmi": true,
+     "date": "2027-01-01T21:09:54.974Z"
+    },
+    {
+     "code": "SORRYFORTHENERFS",
+     "reward": "1,000 Fireworks",
+     "sejak": "2027-01-01T21:09:54.974Z",
+     "endsAt": "2027-01-08T23:59:59.000Z",
+     "resmi": true,
+     "date": "2027-01-01T21:09:54.974Z"
+    },
+    {
+     "code": "CLOCKWORK2",
+     "reward": "1,000 Gems",
+     "sejak": "2027-01-01T21:09:54.974Z",
+     "endsAt": "2027-01-15T23:59:59.000Z",
+     "resmi": true,
+     "date": "2027-01-01T21:09:54.974Z"
+    }
+   ]
+  },
   "roblox:facecard-makeup-showdown": {
    "nama": "Facecard: Makeup Showdown",
    "slug": "facecard-makeup-showdown",
@@ -338,6 +424,145 @@
     }
    ]
   },
+  "roblox:my-kpop-shop": {
+   "nama": "My KPOP Shop",
+   "slug": "my-kpop-shop",
+   "pemain": 4896,
+   "jenis": "baru",
+   "sejak": "2027-01-01T21:15:52.160Z",
+   "kode": [
+    {
+     "code": "HAPPY2027",
+     "reward": "2X 30M LUCK",
+     "baru": true,
+     "resmi": true,
+     "s": "24777f60b4",
+     "putusan": "ok"
+    },
+    {
+     "code": "KPOPSHOP",
+     "reward": "$150 Cash",
+     "resmi": true,
+     "s": "737587ed0f",
+     "putusan": "ok"
+    },
+    {
+     "code": "250LIKES",
+     "reward": "2x Cash for 30m",
+     "resmi": true,
+     "s": "874364e76a",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "code": "HAPPY2027",
+     "reward": "2X 30M LUCK",
+     "sejak": "2027-01-01T19:09:43.456Z",
+     "resmi": true,
+     "date": "2027-01-01T19:09:43.456Z"
+    }
+   ]
+  },
+  "roblox:jujutsu-ragdoll": {
+   "nama": "Jujutsu Ragdoll",
+   "slug": "jujutsu-ragdoll",
+   "pemain": 4170,
+   "jenis": "baru",
+   "sejak": "2027-01-01T22:07:39.411Z",
+   "kode": [
+    {
+     "code": "RAIDS",
+     "reward": "$500 + 2x XP & cash, 15 min",
+     "baru": true,
+     "resmi": true,
+     "s": "10d01a4713",
+     "putusan": "ok"
+    },
+    {
+     "code": "NEWYEAR2027",
+     "reward": "Firework weapon",
+     "baru": true,
+     "resmi": true,
+     "s": "2adb9401f6",
+     "putusan": "ok"
+    },
+    {
+     "code": "SKYBREAKER",
+     "reward": "$400 + 2x XP & cash, 15 min",
+     "baru": true,
+     "resmi": true,
+     "s": "2258e50bf7",
+     "putusan": "ok"
+    },
+    {
+     "code": "HIREDHUNTER",
+     "reward": "$500, 2x XP and 2x Cash for (15 Minutes)",
+     "resmi": true,
+     "s": "f51ed74b76",
+     "putusan": "ok"
+    },
+    {
+     "code": "STRAWDOLL",
+     "reward": "$600",
+     "s": "90707377c7",
+     "putusan": "ok"
+    },
+    {
+     "code": "LIVINGVOLCANO",
+     "reward": "$400, 2x XP and 2x Cash for (15 Minutes)",
+     "s": "3efc2d1d85",
+     "putusan": "ok"
+    },
+    {
+     "code": "TENSHADOWS",
+     "reward": "$500 Cash and 15 Min Double KOs",
+     "s": "7b998d59bb",
+     "putusan": "ok"
+    },
+    {
+     "code": "OLDERBROTHER",
+     "reward": "600 Cash",
+     "s": "9308fcd2ae",
+     "putusan": "ok"
+    },
+    {
+     "code": "CHRISTMAS",
+     "reward": "400 Cash and 15 Min Double KOs",
+     "s": "6ff9c48295",
+     "putusan": "ok"
+    },
+    {
+     "code": "2MVISITS",
+     "reward": "$400 Cash and 15 Min Double KOs",
+     "s": "e035f4c5eb",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "code": "RAIDS",
+     "reward": "$500 + 2x XP & cash, 15 min",
+     "firstSeenAt": "2027-01-01T22:01:51.597Z",
+     "resmi": true,
+     "date": "2027-01-01T22:01:51.597Z"
+    },
+    {
+     "code": "NEWYEAR2027",
+     "reward": "Firework weapon",
+     "firstSeenAt": "2027-01-01T22:01:51.597Z",
+     "resmi": true,
+     "date": "2027-01-01T22:01:51.597Z"
+    },
+    {
+     "code": "SKYBREAKER",
+     "reward": "$400 + 2x XP & cash, 15 min",
+     "firstSeenAt": "2027-01-01T22:01:51.597Z",
+     "resmi": true,
+     "date": "2027-01-01T22:01:51.597Z"
+    }
+   ]
+  },
   "roblox:project-delta": {
    "nama": "Project Delta",
    "slug": "project-delta",
@@ -375,6 +600,104 @@
      "sejak": "2027-01-01T17:57:40.385Z",
      "resmi": true,
      "date": "2027-01-01T17:57:40.385Z"
+    }
+   ]
+  },
+  "roblox:slayers-2": {
+   "nama": "Slayers 2",
+   "slug": "slayers-2",
+   "pemain": 2970,
+   "jenis": "baru",
+   "sejak": "2027-01-01T22:07:39.411Z",
+   "kode": [
+    {
+     "code": "HAPPYNEWYEAR",
+     "reward": null,
+     "baru": true,
+     "s": "81b2134dcf",
+     "putusan": "ok"
+    },
+    {
+     "code": "NEWYEAR2027",
+     "reward": null,
+     "baru": true,
+     "s": "bf8a4d012e",
+     "putusan": "ok"
+    },
+    {
+     "code": "FRESHSTART",
+     "reward": null,
+     "baru": true,
+     "s": "25a04c7ede",
+     "putusan": "ok"
+    },
+    {
+     "code": "WINTERSPINS",
+     "reward": "100 Spins",
+     "s": "ee3a9dde74",
+     "putusan": "ok"
+    },
+    {
+     "code": "WINTERREFORGE",
+     "reward": "1 Weapon Transfer Ticket",
+     "s": "062aa64c79",
+     "putusan": "ok"
+    },
+    {
+     "code": "WINTERRACE",
+     "reward": "Race Reset",
+     "s": "7801084a80",
+     "putusan": "ok"
+    },
+    {
+     "code": "WINTERORE",
+     "reward": "25 Ores",
+     "s": "3ae0335658",
+     "putusan": "ok"
+    },
+    {
+     "code": "WINTERCUSTOM",
+     "reward": "5 Customization Tickets",
+     "s": "d194ee2d9f",
+     "putusan": "ok"
+    },
+    {
+     "code": "WINTERBREATHING",
+     "reward": "Breathing reset",
+     "s": "02ea1dea32",
+     "putusan": "ok"
+    },
+    {
+     "code": "WINTERBDA",
+     "reward": "Demon Art Reset",
+     "s": "b4506b87d0",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "code": "HAPPYNEWYEAR",
+     "reward": "",
+     "denSejak": "2027-01-01T20:02:45.803Z",
+     "firstSeenAt": "2027-01-01T22:01:51.597Z",
+     "lemah": true,
+     "date": "2027-01-01T20:02:45.803Z"
+    },
+    {
+     "code": "NEWYEAR2027",
+     "reward": "",
+     "denSejak": "2027-01-01T20:02:45.803Z",
+     "firstSeenAt": "2027-01-01T22:01:51.597Z",
+     "lemah": true,
+     "date": "2027-01-01T20:02:45.803Z"
+    },
+    {
+     "code": "FRESHSTART",
+     "reward": "",
+     "denSejak": "2027-01-01T20:02:45.803Z",
+     "firstSeenAt": "2027-01-01T22:01:51.597Z",
+     "lemah": true,
+     "date": "2027-01-01T20:02:45.803Z"
     }
    ]
   },
@@ -590,390 +913,18 @@
     }
    ]
   },
-  "roblox:skibidi-tower-defense": {
-   "nama": "Skibidi Tower Defense",
-   "slug": "skibidi-tower-defense",
-   "pemain": 7489,
+  "roblox:basketballzero": {
+   "nama": "Basketball Zero",
+   "slug": "basketball-zero",
+   "pemain": 6215,
    "jenis": "baru",
-   "sejak": "2027-01-01T21:35:26.909Z",
+   "sejak": "2027-01-01T23:07:20.826Z",
    "kode": [
     {
-     "code": "SORRYFORDELAY",
-     "reward": "2,000 Coins",
-     "endsAt": "2027-01-02T23:59:59.000Z",
-     "baru": true,
-     "resmi": true,
-     "s": "6607e182dd",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "Skibidi Tower Defense #「📣」sub-news",
-        "waktu": "2027-01-01T21:09:54.974000+00:00",
-        "url": "https://discord.com/channels/1178626048821313586/1182757236687245362/1588664070515589133",
-        "teks": "…event at Upgraded Titan Clockman in the lobby\n> - Content Creator title for our partners\n> - PATCHES page in the update log\n> - In matches: auto ability, auto upgrade, upgrade all, damage tracker, buff range preview, auto replay and restart\n\n**🎁 Codes**\n> - `SORRYFORDELAY` 2,000 Coins (ends January 2)\n> - `HAPPY2027` 500 Fireworks (ends January 8)\n> - `SORRYFORTHENERFS` 1,000 Fireworks (ends January 8)\n> - `CLOCKWORK2` 1,000 Gems (ends January 15)\n> - You need 5 wins to redeem codes.\n\n**🔧 Fixes**\n> - Story select no longer op…"
-       }
-      ]
-     }
-    },
-    {
-     "code": "HAPPY2027",
-     "reward": "500 Fireworks",
-     "endsAt": "2027-01-08T23:59:59.000Z",
-     "baru": true,
-     "resmi": true,
-     "s": "b1d3056d69",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "Skibidi Tower Defense #「📣」sub-news",
-        "waktu": "2027-01-01T21:09:54.974000+00:00",
-        "url": "https://discord.com/channels/1178626048821313586/1182757236687245362/1588664070515589133",
-        "teks": "…Content Creator title for our partners\n> - PATCHES page in the update log\n> - In matches: auto ability, auto upgrade, upgrade all, damage tracker, buff range preview, auto replay and restart\n\n**🎁 Codes**\n> - `SORRYFORDELAY` 2,000 Coins (ends January 2)\n> - `HAPPY2027` 500 Fireworks (ends January 8)\n> - `SORRYFORTHENERFS` 1,000 Fireworks (ends January 8)\n> - `CLOCKWORK2` 1,000 Gems (ends January 15)\n> - You need 5 wins to redeem codes.\n\n**🔧 Fixes**\n> - Story select no longer opens when you walk next to a pad\n> - The party…"
-       }
-      ]
-     }
-    },
-    {
-     "code": "SORRYFORTHENERFS",
-     "reward": "1,000 Fireworks",
-     "endsAt": "2027-01-08T23:59:59.000Z",
-     "baru": true,
-     "resmi": true,
-     "s": "fc42ca7cb3",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "Skibidi Tower Defense #「📣」sub-news",
-        "waktu": "2027-01-01T21:09:54.974000+00:00",
-        "url": "https://discord.com/channels/1178626048821313586/1182757236687245362/1588664070515589133",
-        "teks": "…CHES page in the update log\n> - In matches: auto ability, auto upgrade, upgrade all, damage tracker, buff range preview, auto replay and restart\n\n**🎁 Codes**\n> - `SORRYFORDELAY` 2,000 Coins (ends January 2)\n> - `HAPPY2027` 500 Fireworks (ends January 8)\n> - `SORRYFORTHENERFS` 1,000 Fireworks (ends January 8)\n> - `CLOCKWORK2` 1,000 Gems (ends January 15)\n> - You need 5 wins to redeem codes.\n\n**🔧 Fixes**\n> - Story select no longer opens when you walk next to a pad\n> - The party window always loads\n> - Lobby teleporters take you to…"
-       }
-      ]
-     }
-    },
-    {
-     "code": "CLOCKWORK2",
-     "reward": "1,000 Gems",
-     "endsAt": "2027-01-15T23:59:59.000Z",
-     "baru": true,
-     "resmi": true,
-     "s": "c44f678165",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "Skibidi Tower Defense #「📣」sub-news",
-        "waktu": "2027-01-01T21:09:54.974000+00:00",
-        "url": "https://discord.com/channels/1178626048821313586/1182757236687245362/1588664070515589133",
-        "teks": "…, auto upgrade, upgrade all, damage tracker, buff range preview, auto replay and restart\n\n**🎁 Codes**\n> - `SORRYFORDELAY` 2,000 Coins (ends January 2)\n> - `HAPPY2027` 500 Fireworks (ends January 8)\n> - `SORRYFORTHENERFS` 1,000 Fireworks (ends January 8)\n> - `CLOCKWORK2` 1,000 Gems (ends January 15)\n> - You need 5 wins to redeem codes.\n\n**🔧 Fixes**\n> - Story select no longer opens when you walk next to a pad\n> - The party window always loads\n> - Lobby teleporters take you to the right place\n> - The Santa morph no longer get…"
-       }
-      ]
-     }
-    },
-    {
-     "code": "superbased",
-     "reward": "1000 Snowflakes",
-     "resmi": true,
-     "s": "2de646fa4c",
-     "putusan": "ok"
-    }
-   ],
-   "titip": [
-    {
-     "code": "SORRYFORDELAY",
-     "reward": "2,000 Coins",
-     "sejak": "2027-01-01T21:09:54.974Z",
-     "endsAt": "2027-01-02T23:59:59.000Z",
-     "resmi": true,
-     "date": "2027-01-01T21:09:54.974Z"
-    },
-    {
-     "code": "HAPPY2027",
-     "reward": "500 Fireworks",
-     "sejak": "2027-01-01T21:09:54.974Z",
-     "endsAt": "2027-01-08T23:59:59.000Z",
-     "resmi": true,
-     "date": "2027-01-01T21:09:54.974Z"
-    },
-    {
-     "code": "SORRYFORTHENERFS",
-     "reward": "1,000 Fireworks",
-     "sejak": "2027-01-01T21:09:54.974Z",
-     "endsAt": "2027-01-08T23:59:59.000Z",
-     "resmi": true,
-     "date": "2027-01-01T21:09:54.974Z"
-    },
-    {
-     "code": "CLOCKWORK2",
-     "reward": "1,000 Gems",
-     "sejak": "2027-01-01T21:09:54.974Z",
-     "endsAt": "2027-01-15T23:59:59.000Z",
-     "resmi": true,
-     "date": "2027-01-01T21:09:54.974Z"
-    }
-   ]
-  },
-  "roblox:my-kpop-shop": {
-   "nama": "My KPOP Shop",
-   "slug": "my-kpop-shop",
-   "pemain": 4896,
-   "jenis": "baru",
-   "sejak": "2027-01-01T21:15:52.160Z",
-   "kode": [
-    {
-     "code": "HAPPY2027",
-     "reward": "2X 30M LUCK",
-     "baru": true,
-     "resmi": true,
-     "s": "24777f60b4",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "My KPOP Shop (grup Roblox) (dimasukkan manual)",
-        "waktu": "2027-01-01T19:09:43.456Z",
-        "url": "https://www.roblox.com/communities/886777899/x#!/announcements/7895dd3a-1a2a-40a2-a1cb-292ab803b9f6",
-        "teks": "UPDATE IS LIVE!\nCODE: HAPPY2027 FOR 2X 30M LUCK"
-       }
-      ]
-     }
-    },
-    {
-     "code": "KPOPSHOP",
-     "reward": "$150 Cash",
-     "resmi": true,
-     "s": "737587ed0f",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "$150 Cash",
-      "resmi": [
-       {
-        "asal": "My KPOP Shop (deskripsi game di Roblox) (dimasukkan manual)",
-        "waktu": "2026-12-15T16:02:52.273Z",
-        "teks": "Code: KPOPSHOP for $150\n250LIKES for 2x Cash for 30m!"
-       },
-       {
-        "asal": "deskripsi game di Roblox",
-        "teks": "…te and theme your store after your favorite group\n🤝 Co-op: invite a friend to work in your shop!\n⭐ Level up to unlock new products and furniture\n🏆 Daily rewards, offline earnings and sales rankings\n\n👯 +10% earnings for each friend on your server!\n🎟️ Code: KPOPSHOP for $150\n250LIKES for 2x Cash for 30m!\n\nMusic: bubble_lofi, gnablofi, itsyu (YT)\n👍 New updates weekly! Leave a like and fav to support the game!"
-       }
-      ]
-     }
-    },
-    {
-     "code": "250LIKES",
-     "reward": "2x Cash for 30m",
-     "resmi": true,
-     "s": "874364e76a",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "2x Money Boost (1 Hour)",
-      "resmi": [
-       {
-        "asal": "My KPOP Shop (deskripsi game di Roblox) (dimasukkan manual)",
-        "waktu": "2026-12-15T16:02:52.273Z",
-        "teks": "Code: KPOPSHOP for $150\n250LIKES for 2x Cash for 30m!"
-       },
-       {
-        "asal": "deskripsi game di Roblox",
-        "teks": "…store after your favorite group\n🤝 Co-op: invite a friend to work in your shop!\n⭐ Level up to unlock new products and furniture\n🏆 Daily rewards, offline earnings and sales rankings\n\n👯 +10% earnings for each friend on your server!\n🎟️ Code: KPOPSHOP for $150\n250LIKES for 2x Cash for 30m!\n\nMusic: bubble_lofi, gnablofi, itsyu (YT)\n👍 New updates weekly! Leave a like and fav to support the game!"
-       }
-      ]
-     }
-    }
-   ],
-   "titip": [
-    {
-     "code": "HAPPY2027",
-     "reward": "2X 30M LUCK",
-     "sejak": "2027-01-01T19:09:43.456Z",
-     "resmi": true,
-     "date": "2027-01-01T19:09:43.456Z"
-    }
-   ]
-  },
-  "roblox:jujutsu-ragdoll": {
-   "nama": "Jujutsu Ragdoll",
-   "slug": "jujutsu-ragdoll",
-   "pemain": 4170,
-   "jenis": "baru",
-   "sejak": "2027-01-01T22:07:39.411Z",
-   "kode": [
-    {
-     "code": "RAIDS",
-     "reward": "$500 + 2x XP & cash, 15 min",
-     "baru": true,
-     "resmi": true,
-     "s": "10d01a4713",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "deskripsi game di Roblox",
-        "teks": "🩸 JUJUTSU RAGDOLL 🩸\n\n🎟️ CODES (🎁 Rewards → CODES)\nRAIDS : $500 + 2x XP & cash, 15 min\nNEWYEAR2027 : Firework weapon\nSKYBREAKER : $400 + 2x XP & cash, 15 min\nHIREDHUNTER : $500 + 2x XP & cash, 15 min\n\n🔥 NEW UPDATE: RAIDS\n🪓 3 raid weapons: Crow Axe, Veiled Glaive, Broken Tri-Staff\n👼 ANGEL\n👔 THE SALARYMAN(3,000 K…"
-       }
-      ]
-     }
-    },
-    {
-     "code": "NEWYEAR2027",
-     "reward": "Firework weapon",
-     "baru": true,
-     "resmi": true,
-     "s": "2adb9401f6",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "deskripsi game di Roblox",
-        "teks": "🩸 JUJUTSU RAGDOLL 🩸\n\n🎟️ CODES (🎁 Rewards → CODES)\nRAIDS : $500 + 2x XP & cash, 15 min\nNEWYEAR2027 : Firework weapon\nSKYBREAKER : $400 + 2x XP & cash, 15 min\nHIREDHUNTER : $500 + 2x XP & cash, 15 min\n\n🔥 NEW UPDATE: RAIDS\n🪓 3 raid weapons: Crow Axe, Veiled Glaive, Broken Tri-Staff\n👼 ANGEL\n👔 THE SALARYMAN(3,000 KOs)\n🌌 SKY BREAKER(10,000 KOs)\n🎆 New Year…"
-       }
-      ]
-     }
-    },
-    {
-     "code": "SKYBREAKER",
-     "reward": "$400 + 2x XP & cash, 15 min",
-     "baru": true,
-     "resmi": true,
-     "s": "2258e50bf7",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "deskripsi game di Roblox",
-        "teks": "🩸 JUJUTSU RAGDOLL 🩸\n\n🎟️ CODES (🎁 Rewards → CODES)\nRAIDS : $500 + 2x XP & cash, 15 min\nNEWYEAR2027 : Firework weapon\nSKYBREAKER : $400 + 2x XP & cash, 15 min\nHIREDHUNTER : $500 + 2x XP & cash, 15 min\n\n🔥 NEW UPDATE: RAIDS\n🪓 3 raid weapons: Crow Axe, Veiled Glaive, Broken Tri-Staff\n👼 ANGEL\n👔 THE SALARYMAN(3,000 KOs)\n🌌 SKY BREAKER(10,000 KOs)\n🎆 New Year item: the Firework Gun\n\n💥 R…"
-       }
-      ]
-     }
-    },
-    {
-     "code": "HIREDHUNTER",
-     "reward": "$500, 2x XP and 2x Cash for (15 Minutes)",
-     "resmi": true,
-     "s": "f51ed74b76",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "$500, 2x XP and 2x Cash for (15 Minutes)",
-      "resmi": [
-       {
-        "asal": "deskripsi game di Roblox",
-        "teks": "🩸 JUJUTSU RAGDOLL 🩸\n\n🎟️ CODES (🎁 Rewards → CODES)\nRAIDS : $500 + 2x XP & cash, 15 min\nNEWYEAR2027 : Firework weapon\nSKYBREAKER : $400 + 2x XP & cash, 15 min\nHIREDHUNTER : $500 + 2x XP & cash, 15 min\n\n🔥 NEW UPDATE: RAIDS\n🪓 3 raid weapons: Crow Axe, Veiled Glaive, Broken Tri-Staff\n👼 ANGEL\n👔 THE SALARYMAN(3,000 KOs)\n🌌 SKY BREAKER(10,000 KOs)\n🎆 New Year item: the Firework Gun\n\n💥 Real ragdoll physics: dummies fly and smash…"
-       }
-      ]
-     }
-    },
-    {
-     "code": "STRAWDOLL",
-     "reward": "$600",
-     "s": "90707377c7",
-     "putusan": "ok"
-    },
-    {
-     "code": "LIVINGVOLCANO",
-     "reward": "$400, 2x XP and 2x Cash for (15 Minutes)",
-     "s": "3efc2d1d85",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "$400, 2x XP and 2x Cash for (15 Minutes)",
-      "resmi": []
-     }
-    },
-    {
-     "code": "TENSHADOWS",
-     "reward": "$500 Cash and 15 Min Double KOs",
-     "s": "7b998d59bb",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "$500 Cash and 15 Min Double KOs",
-      "resmi": []
-     }
-    },
-    {
-     "code": "OLDERBROTHER",
-     "reward": "600 Cash",
-     "s": "9308fcd2ae",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "600 Cash",
-      "resmi": []
-     }
-    },
-    {
-     "code": "CHRISTMAS",
-     "reward": "400 Cash and 15 Min Double KOs",
-     "s": "6ff9c48295",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "400 Cash and 15 Min Double KOs",
-      "resmi": []
-     }
-    },
-    {
-     "code": "2MVISITS",
-     "reward": "$400 Cash and 15 Min Double KOs",
-     "s": "e035f4c5eb",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "$400 Cash and 15 Min Double KOs",
-      "resmi": []
-     }
-    }
-   ],
-   "titip": [
-    {
-     "code": "RAIDS",
-     "reward": "$500 + 2x XP & cash, 15 min",
-     "firstSeenAt": "2027-01-01T22:01:51.597Z",
-     "resmi": true,
-     "date": "2027-01-01T22:01:51.597Z"
-    },
-    {
-     "code": "NEWYEAR2027",
-     "reward": "Firework weapon",
-     "firstSeenAt": "2027-01-01T22:01:51.597Z",
-     "resmi": true,
-     "date": "2027-01-01T22:01:51.597Z"
-    },
-    {
-     "code": "SKYBREAKER",
-     "reward": "$400 + 2x XP & cash, 15 min",
-     "firstSeenAt": "2027-01-01T22:01:51.597Z",
-     "resmi": true,
-     "date": "2027-01-01T22:01:51.597Z"
-    }
-   ]
-  },
-  "roblox:slayers-2": {
-   "nama": "Slayers 2",
-   "slug": "slayers-2",
-   "pemain": 2970,
-   "jenis": "baru",
-   "sejak": "2027-01-01T22:07:39.411Z",
-   "kode": [
-    {
-     "code": "HAPPYNEWYEAR",
+     "code": "15happynewyears",
      "reward": null,
      "baru": true,
-     "s": "81b2134dcf",
+     "s": "4fd1ed3aed",
      "bukti": {
       "sumber": [
        "Roblox Den"
@@ -982,10 +933,10 @@
      }
     },
     {
-     "code": "NEWYEAR2027",
+     "code": "happynewyears",
      "reward": null,
      "baru": true,
-     "s": "bf8a4d012e",
+     "s": "5e72ab7964",
      "bukti": {
       "sumber": [
        "Roblox Den"
@@ -994,96 +945,352 @@
      }
     },
     {
-     "code": "FRESHSTART",
-     "reward": null,
-     "baru": true,
-     "s": "25a04c7ede",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "resmi": []
-     }
-    },
-    {
-     "code": "WINTERSPINS",
-     "reward": "100 Spins",
-     "s": "ee3a9dde74",
-     "putusan": "ok"
-    },
-    {
-     "code": "WINTERREFORGE",
-     "reward": "1 Weapon Transfer Ticket",
-     "s": "062aa64c79",
-     "putusan": "ok"
-    },
-    {
-     "code": "WINTERRACE",
-     "reward": "Race Reset",
-     "s": "7801084a80",
-     "putusan": "ok"
-    },
-    {
-     "code": "WINTERORE",
-     "reward": "25 Ores",
-     "s": "3ae0335658",
-     "putusan": "ok"
-    },
-    {
-     "code": "WINTERCUSTOM",
-     "reward": "5 Customization Tickets",
-     "s": "d194ee2d9f",
+     "code": "GRINCH",
+     "reward": "10 Lucky Spins, 10,000 Cash",
+     "s": "2d0be0b2cc",
      "bukti": {
       "sumber": [
        "RoCodes.gg"
       ],
-      "hadiahSumber": "5 Customization Tickets",
+      "hadiahSumber": "10 Lucky Spins and 10,000",
       "resmi": []
      }
     },
     {
-     "code": "WINTERBREATHING",
-     "reward": "Breathing reset",
-     "s": "02ea1dea32",
+     "code": "15GRINCH",
+     "reward": "20 Lucky Spins, 50,000 Cash",
+     "s": "01e60ce9cd",
      "bukti": {
       "sumber": [
        "RoCodes.gg"
       ],
-      "hadiahSumber": "Breathing reset",
+      "hadiahSumber": "20 Lucky Spins, 50,000 Cash",
       "resmi": []
      }
     },
     {
-     "code": "WINTERBDA",
-     "reward": "Demon Art Reset",
-     "s": "b4506b87d0",
+     "code": "WINTERPASS",
+     "reward": "10 Lucky Spins, 10,000 Cash",
+     "s": "f9d3537ecb",
+     "putusan": "ok"
+    },
+    {
+     "code": "15WINTERPASS",
+     "reward": "10 Lucky Spins, 50,000 Cash",
+     "s": "bdac92e2d8",
+     "putusan": "ok"
+    },
+    {
+     "code": "GHOUL",
+     "reward": "10 Lucky Spins, 10,000 Cash",
+     "s": "dee37f20f9",
+     "putusan": "ok"
+    },
+    {
+     "code": "15GHOUL",
+     "reward": "10 Lucky Spins, 50,000 Cash",
+     "s": "64f224a966",
+     "putusan": "ok"
+    },
+    {
+     "code": "15LUH",
+     "reward": "10 Lucky Spins, 50,000 Cash",
+     "s": "b6bdb536b7",
+     "putusan": "ok"
+    },
+    {
+     "code": "15FALL",
+     "reward": "50K, 10 Lucky Spins",
+     "s": "216d6a5643",
      "putusan": "ok"
     }
    ],
    "titip": [
     {
-     "code": "HAPPYNEWYEAR",
+     "code": "15happynewyears",
      "reward": "",
-     "denSejak": "2027-01-01T20:02:45.803Z",
-     "firstSeenAt": "2027-01-01T22:01:51.597Z",
+     "denSejak": "2027-01-01T21:38:12.168Z",
+     "firstSeenAt": "2027-01-01T23:01:45.453Z",
      "lemah": true,
-     "date": "2027-01-01T20:02:45.803Z"
+     "date": "2027-01-01T21:38:12.168Z"
     },
     {
-     "code": "NEWYEAR2027",
+     "code": "happynewyears",
      "reward": "",
-     "denSejak": "2027-01-01T20:02:45.803Z",
-     "firstSeenAt": "2027-01-01T22:01:51.597Z",
+     "denSejak": "2027-01-01T21:38:12.168Z",
+     "firstSeenAt": "2027-01-01T23:01:45.453Z",
      "lemah": true,
-     "date": "2027-01-01T20:02:45.803Z"
+     "date": "2027-01-01T21:38:12.168Z"
+    }
+   ]
+  },
+  "roblox:anime-expeditions": {
+   "nama": "Anime Expeditions",
+   "slug": "anime-expeditions",
+   "pemain": 5481,
+   "jenis": "baru",
+   "sejak": "2027-01-01T23:07:20.826Z",
+   "kode": [
+    {
+     "code": "happynewyear",
+     "reward": "250 Trait Crystals and 500 Snowflakes",
+     "baru": true,
+     "s": "af684a4676",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "250 Trait Crystals and 500 Snowflakes",
+      "resmi": []
+     }
     },
     {
-     "code": "FRESHSTART",
-     "reward": "",
-     "denSejak": "2027-01-01T20:02:45.803Z",
-     "firstSeenAt": "2027-01-01T22:01:51.597Z",
-     "lemah": true,
-     "date": "2027-01-01T20:02:45.803Z"
+     "code": "letitsnow",
+     "reward": "100 Trait RR",
+     "baru": true,
+     "s": "e7a846bb1e",
+     "putusan": "ok"
+    },
+    {
+     "code": "staygoldsunshine",
+     "reward": "500 Snowflakes, 50 Trait RR",
+     "baru": true,
+     "s": "198e344f04",
+     "putusan": "ok"
+    },
+    {
+     "code": "winterishere",
+     "reward": "100 Trait RR, 20 Equipment RR, 20 Stat RR",
+     "baru": true,
+     "s": "259c31fa1b",
+     "putusan": "ok"
+    },
+    {
+     "code": "Winterbreak",
+     "reward": "150 Trait RRs",
+     "s": "741c20be86",
+     "putusan": "ok"
+    },
+    {
+     "code": "animeexpectations",
+     "reward": "150 Trait RRs",
+     "s": "ecd9009fd3",
+     "putusan": "ok"
+    },
+    {
+     "code": "sorryforrestarting",
+     "reward": "200 Trait Crystals",
+     "s": "31163b8cf6",
+     "putusan": "ok"
+    },
+    {
+     "code": "sevengardens",
+     "reward": "50 Trait Crystals",
+     "s": "54d6e400ca",
+     "putusan": "ok"
+    },
+    {
+     "code": "levelzero",
+     "reward": "100 Trait Crystals and 2,500 Gems",
+     "s": "05e60dafd8",
+     "putusan": "ok"
+    },
+    {
+     "code": "happyhalloween",
+     "reward": "750 Candy Corns, 150 Trait Crystals, 20 Equipment Rerolls, 10 Equipment Locks, and 10 Stat Locks",
+     "s": "f348b3bfc2",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "code": "letitsnow",
+     "reward": "100 Trait RR",
+     "date": "2026-12-31T15:55:14.729Z",
+     "firstSeenAt": "2026-12-31T16:01:47.779Z"
+    },
+    {
+     "code": "staygoldsunshine",
+     "reward": "500 Snowflakes, 50 Trait RR",
+     "date": "2026-12-31T15:55:14.115Z",
+     "denSejak": "2026-12-31T10:56:54.524Z",
+     "firstSeenAt": "2026-12-31T11:01:42.840Z"
+    },
+    {
+     "code": "winterishere",
+     "reward": "100 Trait RR, 20 Equipment RR, 20 Stat RR",
+     "date": "2026-12-31T15:55:13.263Z",
+     "denSejak": "2026-12-31T10:56:54.524Z",
+     "firstSeenAt": "2026-12-31T11:01:42.840Z"
+    },
+    {
+     "code": "happynewyear",
+     "reward": "250 Trait Crystals and 500 Snowflakes",
+     "denSejak": "2027-01-01T22:59:26.110Z",
+     "firstSeenAt": "2027-01-01T23:01:45.453Z",
+     "date": "2027-01-01T22:59:26.110Z"
+    }
+   ]
+  },
+  "roblox:mogwarts": {
+   "nama": "MogWarts",
+   "slug": "mogwarts",
+   "pemain": 9672,
+   "jenis": "susulan",
+   "sejak": "2027-01-01T23:07:20.826Z",
+   "kode": [
+    {
+     "code": "RELEASE",
+     "reward": null,
+     "resmi": true,
+     "s": "be100323b2",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "…layer in the school!\n\nCan you go from a Sub 5 to TRUE ADAM or GIGASTACY? 👑\n\n👍 LIKE + FAVORITE for more updates!\n🎁 Join our group for FREE Auto Train, a daily chest & more rewards!\n👥 Invite your friends for +10% training speed per friend!\n\n🎟️ ACTIVE CODES\nRELEASE\nSNOWDAY\nNEWYEARS\n13kccu\n\nNobody is safe from getting mogged. 💀"
+       }
+      ]
+     }
+    },
+    {
+     "code": "SNOWDAY",
+     "reward": null,
+     "resmi": true,
+     "s": "d5bd67e9f1",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "…the school!\n\nCan you go from a Sub 5 to TRUE ADAM or GIGASTACY? 👑\n\n👍 LIKE + FAVORITE for more updates!\n🎁 Join our group for FREE Auto Train, a daily chest & more rewards!\n👥 Invite your friends for +10% training speed per friend!\n\n🎟️ ACTIVE CODES\nRELEASE\nSNOWDAY\nNEWYEARS\n13kccu\n\nNobody is safe from getting mogged. 💀"
+       }
+      ]
+     }
+    },
+    {
+     "code": "NEWYEARS",
+     "reward": null,
+     "resmi": true,
+     "s": "729b5bb4e4",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "…ool!\n\nCan you go from a Sub 5 to TRUE ADAM or GIGASTACY? 👑\n\n👍 LIKE + FAVORITE for more updates!\n🎁 Join our group for FREE Auto Train, a daily chest & more rewards!\n👥 Invite your friends for +10% training speed per friend!\n\n🎟️ ACTIVE CODES\nRELEASE\nSNOWDAY\nNEWYEARS\n13kccu\n\nNobody is safe from getting mogged. 💀"
+       }
+      ]
+     }
+    },
+    {
+     "code": "13kccu",
+     "reward": null,
+     "resmi": true,
+     "s": "ff26235208",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "…you go from a Sub 5 to TRUE ADAM or GIGASTACY? 👑\n\n👍 LIKE + FAVORITE for more updates!\n🎁 Join our group for FREE Auto Train, a daily chest & more rewards!\n👥 Invite your friends for +10% training speed per friend!\n\n🎟️ ACTIVE CODES\nRELEASE\nSNOWDAY\nNEWYEARS\n13kccu\n\nNobody is safe from getting mogged. 💀"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "roblox:anime-pixel-awakening": {
+   "nama": "Anime Pixel Awakening",
+   "slug": "anime-pixel-awakening",
+   "pemain": 5360,
+   "jenis": "susulan",
+   "sejak": "2027-01-01T23:07:20.826Z",
+   "kode": [
+    {
+     "code": "300KVISITS",
+     "reward": null,
+     "resmi": true,
+     "s": "c75b5426ec",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "🎟️ CODES: 300KVISITS, 250KVISITS, 200KVISITS\n🎄 CHRISTMAS CODE: MERRYCHRISTMAS\n🎁 60 FREE SUMMONS + a guaranteed MYTHIC when you join!\n⚔️ Summon anime fighters\n🔥 Awaken them into new forms\n💤 Earn even while OFFLINE\n🎄 CHRISTMAS EVENT: raids, Portals + a special banner. Ends Jan…"
+       }
+      ]
+     }
+    },
+    {
+     "code": "250KVISITS",
+     "reward": null,
+     "resmi": true,
+     "s": "4a2769f99a",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "🎟️ CODES: 300KVISITS, 250KVISITS, 200KVISITS\n🎄 CHRISTMAS CODE: MERRYCHRISTMAS\n🎁 60 FREE SUMMONS + a guaranteed MYTHIC when you join!\n⚔️ Summon anime fighters\n🔥 Awaken them into new forms\n💤 Earn even while OFFLINE\n🎄 CHRISTMAS EVENT: raids, Portals + a special banner. Ends Jan 9!\n⭐ 200+ f…"
+       }
+      ]
+     }
+    },
+    {
+     "code": "200KVISITS",
+     "reward": null,
+     "resmi": true,
+     "s": "4af3fef1ad",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "🎟️ CODES: 300KVISITS, 250KVISITS, 200KVISITS\n🎄 CHRISTMAS CODE: MERRYCHRISTMAS\n🎁 60 FREE SUMMONS + a guaranteed MYTHIC when you join!\n⚔️ Summon anime fighters\n🔥 Awaken them into new forms\n💤 Earn even while OFFLINE\n🎄 CHRISTMAS EVENT: raids, Portals + a special banner. Ends Jan 9!\n⭐ 200+ forms to coll…"
+       }
+      ]
+     }
+    },
+    {
+     "code": "MERRYCHRISTMAS",
+     "reward": null,
+     "resmi": true,
+     "s": "86b9348cdf",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "🎟️ CODES: 300KVISITS, 250KVISITS, 200KVISITS\n🎄 CHRISTMAS CODE: MERRYCHRISTMAS\n🎁 60 FREE SUMMONS + a guaranteed MYTHIC when you join!\n⚔️ Summon anime fighters\n🔥 Awaken them into new forms\n💤 Earn even while OFFLINE\n🎄 CHRISTMAS EVENT: raids, Portals + a special banner. Ends Jan 9!\n⭐ 200+ forms to collect, up to 9★ DIVINE\n🎴 FREE x10 s…"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "roblox:only-let-humans-in": {
+   "nama": "Only Let Humans In",
+   "slug": "only-let-humans-in",
+   "pemain": 2900,
+   "jenis": "susulan",
+   "sejak": "2027-01-01T23:07:20.826Z",
+   "kode": [
+    {
+     "code": "CHAPTER2",
+     "reward": null,
+     "resmi": true,
+     "s": "a6f66e856b",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "…e the doors. The Operator is coming\n- Watch out for the Copycat: it looks just like your friend\n- Ride with up to 5 friends\n\nModes: Escape (50 to 1), The Long Way (100 to 1), Endless , MEGA and Hardcore.\nAnd Chapter 2.\nJoin our group for a free revive!\nCODES: CHAPTER2"
+       }
+      ]
+     }
     }
    ]
   }

@@ -1,5 +1,26 @@
 {
-  "generatedAt": "2027-01-01T22:01:51.597Z",
+  "generatedAt": "2027-01-01T23:01:45.453Z",
   "codes": [],
-  "bulkGames": []
+  "bulkGames": [
+    {
+      "game": "kalye",
+      "count": 22,
+      "fresh": []
+    },
+    {
+      "game": "mogwarts",
+      "count": 0,
+      "fresh": []
+    },
+    {
+      "game": "anime-pixel-awakening",
+      "count": 0,
+      "fresh": []
+    },
+    {
+      "game": "only-let-humans-in",
+      "count": 0,
+      "fresh": []
+    }
+  ]
 }

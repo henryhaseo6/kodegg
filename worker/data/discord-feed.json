@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T22:01:08.940Z",
+ "updatedAt": "2027-01-01T23:01:09.686Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -32,7 +32,7 @@
   "1583100724567609525": "1584285119391338707",
   "1583708059933614231": "1588590006157713501",
   "1583710403215630387": "1588521182154596473",
-  "1583839939781599292": "1588676786474979481",
+  "1583839939781599292": "1588693233507237918",
   "1584088213268594859": "1588576024218701887",
   "1584114733475438642": "1588659715221491835",
   "1584467313623699549": "1588530647071326421",
@@ -3101,21 +3101,6 @@
     }
    ],
    "cuplikan": "@everyone Code: **PBXMAS2026**",
-   "ai": true
-  },
-  {
-   "id": "1586212654794547282",
-   "waktu": "2026-12-25T21:05:00.360Z",
-   "game": "shinobi-origins",
-   "platform": "roblox",
-   "server": "Shinobi Origins",
-   "url": "https://discord.com/channels/1572328438461890660/1572407869205385388/1586127649049288905",
-   "channelAsal": "Shinobi Origins #announcements",
-   "kode": [],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "SHUTDOWN IN 10 MINUTES (for optimization purposes) AND NEW CODE IS COMING!!!!!!! @here",
    "ai": true
   },
   {
@@ -22878,6 +22863,18 @@
    "kode": [],
    "kandidat": [],
    "cuplikan": "@Sneak peak ping 2 hours left. https://discord.gg/trenchdecay?event=1586502236270231643"
+  },
+  {
+   "id": "1588693233507237918",
+   "waktu": "2027-01-01T22:59:43.361000+00:00",
+   "game": "trench-decay",
+   "platform": "roblox",
+   "server": "TRENCH: DECAY",
+   "url": "https://discord.com/channels/1435354354533273663/1435356607021191370/1588693086253350912",
+   "channelAsal": "TRENCH: DECAY #📢・announcements",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "@Sneak peak ping One hour left. Sign up while you still can. https://discord.gg/trenchdecay?event=1586502236270231643"
   }
  ]
 }
