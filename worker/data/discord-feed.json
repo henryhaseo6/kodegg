@@ -21749,7 +21749,13 @@
    "kandidat": [],
    "cuplikan": "REBORNINTOLIGHT",
    "gambarSejak": "2027-01-01T03:01:13.364Z",
-   "ai": true
+   "ai": true,
+   "ocr": {
+    "selesai": true,
+    "versi": 2,
+    "waktu": "2027-01-01T03:16:47.683Z",
+    "gambar": 1
+   }
   },
   {
    "id": "1588390110502723615",
