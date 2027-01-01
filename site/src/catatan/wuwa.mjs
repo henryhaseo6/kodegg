@@ -353,8 +353,9 @@ export default {
       "Sierra Buffalo's areas, the 4.0 events and rewards, pity rules, the Mechsuit, character builds, and when new codes appear.",
     ),
   },
-  diperbarui: "2027-01-01T19:42:00Z",
+  diperbarui: "2027-01-01T20:20:00Z",
   revisi: [
+    { waktu: "2027-01-01T20:20:00Z", di: ["panduan"], id: "Ditambah: halaman Lucilla, berisi cara mengenai Perfect Focus, pilihan mode untuk Hiyuki atau tim Echo Skill, rotasi mudah, urutan giliran timnya, senjata pengganti, Echo untuk tiap mode, dan Resonance Chain.", en: "Added: a page for Lucilla, with how to hit Perfect Focus, which mode to use for Hiyuki or Echo Skill teams, the easy rotation, team turn orders, substitute weapons, Echoes for each mode and Resonance Chain." },
     { waktu: "2027-01-01T19:42:00Z", di: ["panduan"], id: "Ditambah: halaman Lily, berisi rotasi mudah, alasan target Energy Regen 260%, tim Unison dan Echo Skill, perbandingan dengan Shorekeeper, senjata pengganti, Echo, dan Resonance Chain.", en: "Added: a page for Lily, with her easy rotation, why the target is 260% Energy Regen, Unison and Echo Skill teams, a comparison with Shorekeeper, substitute weapons, Echoes and Resonance Chain." },
     { waktu: "2027-01-01T18:12:00Z", di: ["panduan"], id: "Ditambah: halaman Chisa, berisi rotasi mudah, cara kerja gergajinya, tim dengan Xuanling, Hiyuki, Aemeath, dan Cartethyia, tim murah, senjata pengganti, Echo, dan Resonance Chain.", en: "Added: a page for Chisa, with her easy rotation, how her chainsaw works, teams with Xuanling, Hiyuki, Aemeath and Cartethyia, budget teams, substitute weapons, Echoes and Resonance Chain." },
     { waktu: "2027-01-01T17:04:00Z", di: ["panduan"], id: "Ditambah: halaman Suisui, berisi rotasi mudah, kenapa Energy Regen 260%, cara kerja heal-nya, tim dengan Hiyuki, Xuanling, dan Hsin, senjata murah, Echo, dan Resonance Chain.", en: "Added: a page for Suisui, with her easy rotation, why 260% Energy Regen matters, how her healing works, teams with Hiyuki, Xuanling and Hsin, cheap weapons, Echoes and Resonance Chain." },
@@ -611,7 +612,7 @@ export default {
     },
     {
       judul: t("Build karakter versi 4.0", "Character builds in version 4.0"),
-      ket: t("Ringkasan tujuh belas karakter yang sedang atau segera dapat banner, dan yang banyak ditanyakan. Build lengkap, rotasi, dan timnya ada di halaman masing-masing.", "A short look at seventeen characters who are on banner now or soon, or who players ask about most. Full builds, rotations and teams are on their own pages."),
+      ket: t("Ringkasan delapan belas karakter yang sedang atau segera dapat banner, dan yang banyak ditanyakan. Build lengkap, rotasi, dan timnya ada di halaman masing-masing.", "A short look at eighteen characters who are on banner now or soon, or who players ask about most. Full builds, rotations and teams are on their own pages."),
       baris: [
         { nama: "Anna", kelas: "anna", id: "Sub-DPS Fusion untuk Aemeath, Suoming, dan Camellya. Pilih mode Tune yang sama dengan DPS utamamu. Senjata standar Cosmic Ripples sudah cukup.", en: "A Fusion sub-DPS for Aemeath, Suoming and Camellya. Match her Tune mode to your main DPS. The standard weapon Cosmic Ripples is enough." },
         { nama: "Mornye", kelas: "mornye", id: "Healer untuk tim Tune Rupture dan Tune Strain. Kejar Energy Regen 260%, dan pakai senjata 4★ Discord kalau tidak punya senjata khasnya.", en: "The healer for Tune Rupture and Tune Strain teams. Aim for 260% Energy Regen, and use the 4★ weapon Discord if you lack her signature." },
@@ -630,6 +631,7 @@ export default {
         { nama: "Suisui", kelas: "suisui", id: "Healer Glacio untuk tim Negative Status, paling kuat bersama Hiyuki atau Yangyang: Xuanling. Belum punya tanggal kembali. Kejar Energy Regen 260%. Senjata 4★ Variation sudah cukup.", en: "A Glacio healer for Negative Status teams, at her best with Hiyuki or Yangyang: Xuanling. She has no return date yet. Aim for 260% Energy Regen. The 4★ weapon Variation is enough." },
         { nama: "Chisa", kelas: "chisa", id: "Support Havoc untuk tim Negative Status: heal, Shield, dan DEF musuh yang diabaikan. Teman terpenting Yangyang: Xuanling. Belum punya tanggal kembali. Kumokiri yang terbaik, tapi Lustrous Razor sudah cukup.", en: "A Havoc support for Negative Status teams: healing, a Shield and ignored enemy DEF. The most important partner for Yangyang: Xuanling. She has no return date yet. Kumokiri is her best weapon, but Lustrous Razor is enough." },
         { nama: "Lily", kelas: "lily", id: "Healer dan support Spectro untuk tim Unison (Hsin, Suoming, Jinhsi) dan Echo Skill (Sigrika, Galbrena). Belum punya tanggal kembali. Kejar Energy Regen 260%. Lullaby yang terbaik, tapi Cadenza sudah cukup.", en: "A Spectro healer and support for Unison teams (Hsin, Suoming, Jinhsi) and Echo Skill teams (Sigrika, Galbrena). She has no return date yet. Aim for 260% Energy Regen. Lullaby is the best weapon, but Cadenza is enough." },
+        { nama: "Lucilla", kelas: "lucilla", id: "Support dan sub-DPS Glacio untuk Hiyuki atau DPS Echo Skill (Sigrika, Galbrena, Phrolova). Belum punya tanggal kembali. Pilih mode yang tepat sebelum bertarung. Freeze Frame yang terbaik, tapi Cosmic Ripples sudah cukup.", en: "A Glacio support and sub-DPS for Hiyuki or an Echo Skill DPS (Sigrika, Galbrena, Phrolova). She has no return date yet. Choose the right mode before the fight. Freeze Frame is the best weapon, but Cosmic Ripples is enough." },
       ],
     },
     {
