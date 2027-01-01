@@ -300,7 +300,7 @@ export const warrior = {
       butir: {
         id: [
           "Cleaving Arc: tebasan tambahan Whirlwind lebih murah 3 mana, sampai paling rendah 5. Ambil dua kali. Lebih dari itu percuma karena sudah kena batas.",
-          "Battle Rhythm: tiap tebasan Whirlwind mengembalikan 1, 2, atau 3 mana.",
+          "Battle Rhythm: sejak New Beginnings, setiap putaran ketiga memberi 25%, 50%, atau 75% damage lebih besar. Mana-nya sudah tidak ada.",
           "Deep Well (+24% mana maksimal) dan Sawtooth (+12% untuk tiap tebasan sesudah yang pertama).",
           "Thickened Skin (+18% HP maksimal) dan Iron Grip (+9% block chance).",
           "Steady Hands (Guard mengembalikan 9 mana) dan Catch Your Breath (12 mana di awal fight).",
@@ -309,7 +309,7 @@ export const warrior = {
         ],
         en: [
           "Cleaving Arc: extra Whirlwind slashes cost 3 less mana, down to 5. Take it twice. More than that is wasted, because of the limit.",
-          "Battle Rhythm: each Whirlwind slash gives back 1, 2 or 3 mana.",
+          "Battle Rhythm: since New Beginnings, every third spin deals 25%, 50% or 75% more damage. It no longer gives mana.",
           "Deep Well (+24% max mana) and Sawtooth (+12% on every slash after the first).",
           "Thickened Skin (+18% max health) and Iron Grip (+9% block chance).",
           "Steady Hands (Guard restores 9 mana) and Catch Your Breath (12 mana at the start of a fight).",
@@ -319,7 +319,7 @@ export const warrior = {
       },
       foto: [
         g("warrior-cleaving-arc", "Cleaving Arc, boon terpenting", "Cleaving Arc, the most important boon"),
-        g("warrior-battle-rhythm", "Battle Rhythm di tiga rank", "Battle Rhythm at its three ranks"),
+        g("warrior-battle-rhythm", "Battle Rhythm di tiga rank, sebelum New Beginnings", "Battle Rhythm at its three ranks, before New Beginnings"),
       ],
     },
     {
@@ -360,14 +360,14 @@ export const warrior = {
           "Lantern of Vael: skill dibayar dengan HP, bukan mana. Menurut SinonPFS ini Bargain terbaik untuk kebanyakan build.",
           "Drowned Oath: +10% crit chance dan +30% crit damage. Harganya dodge separuh, dan 10% damage lebih yang kamu terima dalam keadaan tertentu. Syaratnya terpotong di gambar, jadi baca kartunya. Kata mewtwo1690 tetap layak, karena Warrior mengandalkan block.",
           "Spendthrift: jangan untuk build Whirlwind dengan mana besar. Biaya skill turun 40%, tapi regen mana ikut turun 40% dan tebasan tambahan tidak ikut lebih murah.",
-          "Whirling Edge (class level 20): Whirlwind mendapat 10% crit chance, dan tiap crit mengembalikan 3 mana. Pancing dengan Honed Strike dan Cleaving Arc.",
+          "Whirling Edge (class level 20): Whirlwind mendapat 10% crit chance, dan sejak New Beginnings tiap putaran yang crit memberi +5% crit damage untuk Whirlwind itu, sampai +30%. Mana-nya sudah tidak ada. Pancing dengan Honed Strike dan Cleaving Arc.",
           "Heavy Hand dan Shatterguard memancing satu boon lagi di class level 20. Kata seorang pemain, isinya Charged Strike pasti crit ke musuh Vulnerable.",
         ],
         en: [
           "Lantern of Vael: you pay for skills with health instead of mana. SinonPFS calls it the best Bargain for most builds.",
           "Drowned Oath: +10% crit chance and +30% crit damage. The price is halved dodge, and 10% more damage taken in a certain situation. The condition is cut off in the pictures, so read the card. mewtwo1690 still finds it worth it, because a Warrior relies on blocking.",
           "Spendthrift: not for a Whirlwind build with a big mana bar. Skill costs drop 40%, but mana regen also drops 40% and the extra slashes don't get cheaper.",
-          "Whirling Edge (class level 20): Whirlwind gets 10% crit chance, and each crit gives back 3 mana. Lead into it with Honed Strike and Cleaving Arc.",
+          "Whirling Edge (class level 20): Whirlwind gets 10% crit chance, and since New Beginnings each spin that crits gives +5% crit damage for that Whirlwind, up to +30%. It no longer gives mana. Lead into it with Honed Strike and Cleaving Arc.",
           "Heavy Hand and Shatterguard lead to one more boon at class level 20. One player says it makes Charged Strike always crit Vulnerable enemies.",
         ],
       },

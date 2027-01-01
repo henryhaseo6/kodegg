@@ -175,7 +175,7 @@ export const wizard = {
 /** Berlaku untuk semua class. */
 export const boss = {
   judul: t("Tips tiap boss dari pemain", "Boss tips from players"),
-  ket: t("Dikumpulkan dari obrolan 12 utas build, 19 sampai 27 Desember. Ini pengalaman pemain, bukan catatan developer.", "Collected from the chat in 12 build threads, 19 to 27 December. These are players' experiences, not developer notes."),
+  ket: t("Dikumpulkan dari obrolan 12 utas build, 19 sampai 27 Desember. Ini pengalaman pemain, bukan catatan developer. New Beginnings membuat ulang banyak boss, jadi sebagian tips ini bisa sudah tidak cocok.", "Collected from the chat in 12 build threads, 19 to 27 December. These are players' experiences, not developer notes. New Beginnings remade many bosses, so some of these tips may no longer fit."),
   baris: [
     {
       nama: t("Heart Tree, sebelum Oriel", "The Heart Tree, before Oriel"),
@@ -325,7 +325,7 @@ export const boss = {
         g("krampus-bell-5", "Satu lonceng selesai", "One bell done"),
       ],
     },
-    { nama: "Dread Ward", id: "Mulai sekitar Dread 50, boss memasang ward di kisaran 66% dan 33% HP. Dua pemain lain menyebut tiap 25%. Ward itu menghapus semua debuff, termasuk Witchburn, Soul Chain, dan Haunt. Habiskan stack-mu tepat sebelum batas itu, dan simpan Piercing Strikes, boon yang membuat pukulan fisikmu mengabaikan 25% ward dan block.", en: "From about Dread 50, bosses raise a ward at around 66% and 33% health. Two other players say every 25%. It wipes every debuff, including Witchburn, Soul Chains and Haunt. Spend your stacks just before that point, and keep Piercing Strikes, a boon that makes your physical hits ignore 25% of wards and block." },
+    { nama: "Dread Ward", id: "Mulai sekitar Dread 50, boss memasang ward di kisaran 66% dan 33% HP. Dua pemain lain menyebut tiap 25%. Sejak New Beginnings, ward itu cuma memotong Mark, Witchburn, dan Bleed jadi separuh. Debuff lain seperti Haunt tidak disebut developer, dan dulu ikut terhapus. Habiskan stack-mu tepat sebelum batas itu, dan simpan Piercing Strikes, boon yang membuat pukulan fisikmu mengabaikan 25% ward dan block.", en: "From about Dread 50, bosses raise a ward at around 66% and 33% health. Two other players say every 25%. Since New Beginnings it only halves Marks, Witchburn and Bleed. The developer does not mention other debuffs such as Haunt, which it used to wipe. Spend your stacks just before that point, and keep Piercing Strikes, a boon that makes your physical hits ignore 25% of wards and block." },
   ],
 };
 
@@ -396,7 +396,7 @@ export const belanja = {
 
 export const subclass = {
   judul: t("Cara membuka subclass", "How to unlock the subclasses"),
-  ket: t("Menurut pemain: naikkan class dasarnya ke level 25, beli quest-nya di toko Rune (1.000 Rune untuk tiap subclass), lalu kalahkan boss-nya dalam satu run Dread 25. Syarat ini dari pemain, bukan dari developer.", "According to players: get the base class to level 25, buy the quest in the Rune shop (1,000 Runes for each subclass), then beat its boss on a Dread 25 run. These requirements come from players, not from the developer."),
+  ket: t("Menurut pemain: naikkan class dasarnya ke level 25, beli quest-nya di toko Rune (1.000 Rune untuk tiap subclass), lalu kalahkan boss-nya dalam satu run Dread 25. Syarat ini dari pemain, bukan dari developer, dan ditulis sebelum New Beginnings merombak Red Cairn, Pale Hedge, dan Saintsmire.", "According to players: get the base class to level 25, buy the quest in the Rune shop (1,000 Runes for each subclass), then beat its boss on a Dread 25 run. These requirements come from players, not from the developer, and were written before New Beginnings remade the Red Cairn, the Pale Hedge and the Saintsmire."),
   baris: [
     {
       nama: "Devourer (Brawler)",
@@ -420,7 +420,7 @@ export const subclass = {
         ],
       },
     },
-    { nama: "Soulwarden (Wizard)", kelas: "soulwarden", id: "Capai Hollow, lalu kalahkan Barrow King di Sunken Barrow. Titik itu tidak selalu muncul di peta. Pertarungannya termasuk mudah.", en: "Reach the Hollow, then beat the Barrow King at the Sunken Barrow. That stop does not always appear on the map. The fight itself is fairly easy." },
+    { nama: "Soulwarden (Wizard)", kelas: "soulwarden", id: "Class ini sudah diganti Grave Warden, dan boss ujiannya, Barrow King, sudah dihapus dan diganti boss baru. Developer belum menulis cara membuka Grave Warden.", en: "The Grave Warden has replaced this class, and its trial boss, the Barrow King, was removed and replaced with a new one. The developer has not said how to unlock the Grave Warden." },
     {
       nama: "Stormslinger (Ranger)",
       kelas: "stormslinger",

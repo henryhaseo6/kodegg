@@ -481,6 +481,27 @@ export const priest = {
       },
     },
     {
+      nama: t("Sejak New Beginnings", "Since New Beginnings"),
+      id: "Dari patch resmi beberapa jam sesudah New Beginnings:",
+      en: "From the official patch a few hours after New Beginnings:",
+      butir: {
+        id: [
+          "Heal Mend 20% → 23%.",
+          "Heal Dawnbreak 2,5% → 3,5% per turn.",
+          "Heal Condemn di Mercy 2% → 3%.",
+          "Faith healing 2% → 2,4% per poin.",
+          "Heal dengan jumlah tetap dari skill tree, Oath, boon, dan gear ikut naik dengan Faith. Heal dari ras tidak.",
+        ],
+        en: [
+          "Mend heal 20% → 23%.",
+          "Dawnbreak heal 2.5% → 3.5% per turn.",
+          "Condemn heal in Mercy 2% → 3%.",
+          "Faith healing 2% → 2.4% per point.",
+          "Set-amount heals from skill trees, Oaths, boons and gear now grow with Faith. Race heals do not.",
+        ],
+      },
+    },
+    {
       nama: t("Sejak Christmas Update", "Since the Christmas Update"),
       id: "Sisi damage paling banyak berubah:",
       en: "The damage side changed the most:",

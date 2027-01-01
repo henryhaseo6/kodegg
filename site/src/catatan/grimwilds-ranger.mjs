@@ -227,8 +227,8 @@ export const ranger = {
     },
     {
       nama: t("Lawan boss di Dread 50 ke atas", "Bosses from Dread 50"),
-      id: "Mulai Dread 50, boss memasang ward waktu HP-nya sekitar 66% dan 33%, dan ward itu menghapus Mark-mu. Habiskan Mark sebelum titik ward berikutnya.",
-      en: "From Dread 50, bosses put up a ward at around 66% and 33% health, and it clears your Marks. Spend your Marks before the next ward point.",
+      id: "Mulai Dread 50, boss memasang ward waktu HP-nya sekitar 66% dan 33%, dan sejak New Beginnings ward itu memotong Mark-mu jadi separuh, tidak lagi menghapus semuanya. Habiskan Mark sebelum titik ward berikutnya.",
+      en: "From Dread 50, bosses put up a ward at around 66% and 33% health, and since New Beginnings it halves your Marks instead of clearing them. Spend your Marks before the next ward point.",
       butir: {
         id: [
           "Pembukaan Neqris: Fall Back dengan Parting Shot (dua panah), Arrow Rain, Aimed Shot, supaya boss sampai ke titik ward-nya di turn 3. Lalu ulangi.",

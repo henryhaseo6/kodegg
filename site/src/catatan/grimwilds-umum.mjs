@@ -26,15 +26,15 @@ export const reroll = {
 
 export const ujian = {
   judul: t("Ujian subclass: tempat dan aturannya", "Subclass trials: where they are and how they work"),
-  ket: t("Berlaku untuk keenam subclass. Langkah tiap ujian ada di bagian berikutnya. Dari pemain, 27 dan 28 Desember.", "This applies to all six subclasses. The steps for each trial are in the next section. From players, 27 and 28 December."),
+  ket: t("Berlaku untuk keenam subclass. Langkah tiap ujian ada di bagian berikutnya. Dari pemain, 27 dan 28 Desember, sebelum New Beginnings merombak sebagian tempatnya.", "This applies to all six subclasses. The steps for each trial are in the next section. From players, 27 and 28 December, before New Beginnings remade some of these places."),
   baris: [
     {
       nama: t("Tempat tiap ujian", "Where each trial is"),
       id: "Tiga ada di Grimwood (area pertama) dan tiga di Hollow Below.",
       en: "Three are in the Grimwood (the first area) and three in the Hollow Below.",
       butir: {
-        id: ["Berserker: Red Cairn, Grimwood, sesudah camp kedua", "Mistwalker: Pale Hedge, Grimwood", "Devourer: Hedgewood, Grimwood", "Paladin: Saintsmire, Hollow", "Stormslinger: The Stormbreak, Hollow", "Soulwarden: Sunken Barrow, Hollow. Paling sering disebut termudah"],
-        en: ["Berserker: Red Cairn, Grimwood, after the second camp", "Mistwalker: Pale Hedge, Grimwood", "Devourer: Hedgewood, Grimwood", "Paladin: Saintsmire, Hollow", "Stormslinger: The Stormbreak, Hollow", "Soulwarden: Sunken Barrow, Hollow. Most often called the easiest"],
+        id: ["Berserker: Red Cairn, Grimwood, sesudah camp kedua", "Mistwalker: Pale Hedge, Grimwood", "Devourer: Hedgewood, Grimwood", "Paladin: Saintsmire, Hollow", "Stormslinger: The Stormbreak, Hollow", "Soulwarden: dulu Sunken Barrow, Hollow. Class-nya sudah diganti Grave Warden, dan Barrow King sudah dihapus"],
+        en: ["Berserker: Red Cairn, Grimwood, after the second camp", "Mistwalker: Pale Hedge, Grimwood", "Devourer: Hedgewood, Grimwood", "Paladin: Saintsmire, Hollow", "Stormslinger: The Stormbreak, Hollow", "Soulwarden: formerly Sunken Barrow, Hollow. The Grave Warden replaced the class, and the Barrow King is gone"],
       },
       foto: [g("trial-roads", "Kartu jalan bertanda TRIAL: The Saintsmire dan The Stormbreak", "Road cards marked TRIAL: The Saintsmire and The Stormbreak", true)],
     },
@@ -105,7 +105,7 @@ export const berikutnya = {
   judul: t("Yang akan datang: Zone 3 dan gaya monster baru", "What's next: Zone 3 and the new mob style"),
   ket: t("Bocoran dari developer, 28 Desember. Semua modelnya belum final, dan tanggal rilisnya belum disebut.", "Sneak peeks from the developer, 27 December. None of the models are final, and there is no release date yet."),
   baris: [
-    { nama: t("Gaya monster baru", "The new mob style"), id: "Developer mengadakan polling untuk mengganti monster kotak-kotak dengan model yang lebih halus, karena gerakan dan desainnya bisa lebih bagus. Zone 3 sudah dikerjakan dengan gaya baru itu.", en: "The developer ran a poll on replacing the blocky mobs with smoother models, because they allow better animations and designs. Zone 3 is already being made in the new style.", foto: [g("mob-style-wolf", "Serigala: gaya lama di kiri, gaya baru di kanan", "The wolf: old style on the left, new style on the right", true), g("mob-style-undercoil", "Undercoil: gaya lama di kiri, gaya baru di kanan", "The Undercoil: old style on the left, new style on the right", true)] },
+    { nama: t("Gaya monster baru", "The new mob style"), id: "Developer mengadakan polling untuk mengganti monster kotak-kotak dengan model yang lebih halus, karena gerakan dan desainnya bisa lebih bagus. Zone 3 sudah dikerjakan dengan gaya baru itu. Di New Beginnings, hampir semua makhluk di Hollow Below dan banyak musuh di Grimwood juga sudah mendapat model baru.", en: "The developer ran a poll on replacing the blocky mobs with smoother models, because they allow better animations and designs. Zone 3 is already being made in the new style. In New Beginnings, nearly every creature in the Hollow Below and many enemies in the Grimwood got new models too.", foto: [g("mob-style-wolf", "Serigala: gaya lama di kiri, gaya baru di kanan", "The wolf: old style on the left, new style on the right", true), g("mob-style-undercoil", "Undercoil: gaya lama di kiri, gaya baru di kanan", "The Undercoil: old style on the left, new style on the right", true)] },
     { nama: t("Boss rahasia", "A secret boss"), id: "Developer cuma menyebutnya boss rahasia yang akan segera datang. Gambarnya memperlihatkan gurita raksasa di geladak kapal, dengan pajangan ikan dan kail di sekelilingnya.", en: "The developer only calls it a secret boss coming soon. The picture shows a giant octopus on a ship's deck, surrounded by mounted fish and hooks.", foto: [g("secret-boss", "Bocoran resmi boss rahasia: gurita raksasa di geladak kapal", "Official sneak peek of the secret boss: a giant octopus on a ship's deck", true)] },
   ],
 };
