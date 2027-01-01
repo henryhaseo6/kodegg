@@ -139,7 +139,7 @@ const isi = {
       pajang: ["Suoming", "Camellya", "Anna", "Mornye", "Shorekeeper", "Suisui"],
       butir: [
         ["Urutannya sama: healer dulu, lalu Anna, lalu DPS utama.", "The order stays the same: healer first, then Anna, then the main DPS."],
-        ["Selesaikan giliran Suoming dalam 14 detik. Sesudah itu buff Anna mulai habis.", "Finish Suoming's turn within 14 seconds. After that Anna's buffs start to run out."],
+        ["Selesaikan giliran Suoming dalam 16 detik. Sesudah itu buff Anna habis.", "Finish Suoming's turn within 16 seconds. After that Anna's buffs run out."],
         ["Camellya: sesudah Intro Skill, terus pakai Basic Attack, lalu Enhanced Resonance Skill, lalu Basic Attack lagi.", "Camellya: after her Intro Skill keep using Basic Attack, then the Enhanced Resonance Skill, then Basic Attack again."],
         ["Per versi 4.0 belum ada DPS utama yang dirancang khusus untuk Tune Concord. Suoming dan Camellya cocok karena buff Basic Attack-nya.", "As of Version 4.0 no main DPS is designed specifically for Tune Concord. Suoming and Camellya fit because of the Basic Attack buff."],
       ],

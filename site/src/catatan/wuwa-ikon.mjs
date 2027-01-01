@@ -6,7 +6,7 @@ import { NAMA, potret } from "./wuwa-karakter.mjs";
 const TINGKAT = ["LF", "MF", "HF", "FF"];
 /** Bahan bertingkat: [nama keluarga, tingkat dari yang terendah, nama lengkap satu tingkat]. */
 export const KELUARGA = [
-  ...["Mech Core", "Exoswarm Core", "Warborn Core", "Autopuppet Kernel", "Carved Crystal"].map((k) => [k, TINGKAT, (t) => `${t} ${k}`]),
+  ...["Mech Core", "Exoswarm Core", "Warborn Core", "Autopuppet Kernel", "Howler Core", "Carved Crystal"].map((k) => [k, TINGKAT, (t) => `${t} ${k}`]),
   ["Polarizer", ["Broken Wing", "Monowing", "Polywing", "Layered Wing"], (t) => `${t} Polarizer`],
   ["String", ["Spliced", "Broken", "Solidified", "Melodic"], (t) => `${t} String`],
   ["Etched Stone", ["Rain", "Drizzle", "Shower", "Storm"], (t) => `${t}-Etched Stone`],
@@ -16,7 +16,7 @@ export const SENJATA = [
   "Broadblade#41", "Broadblade of Voyager", "Radiance Cleaver", "Dauntless Evernight", "Everbright Polestar", "Emerald of Genesis", "Feather Edge",
   "Endless Collapse", "Forged Dwarf Star", "Stringmaster", "Glint of Clouds", "Frostburn", "Blazing Brilliance",
   "Azure Oath", "Emerald Sentence", "Lumingloss", "Fables of Wisdom",
-  "Blooming Jadehaven", "Lethean Elegy", "Waltz in Masquerade",
+  "Blooming Jadehaven", "Lethean Elegy", "Waltz in Masquerade", "Unspoken Rue", "Red Spring",
 ];
 export const ECHO = [
   "Polemos", "Hyvatia", "Voidwing Moth", "Nameless Explorer", "Impermanence Heron", "Reactor Husk", "Fallacy of No Return", "Sigillum", "Inferno Rider",
@@ -30,7 +30,7 @@ export const SONATA = [
 ];
 export const BAHAN = [
   "Cagebreaker's Slough", "Blood and Marrow", "To Tomorrow", "Burning Judgment", "Gemini Spore", "The Netherworld's Stare", "Our Choice", "Moss Amber", "Gold in Memory",
-  "Dream of Stars", "We Who Question", "Forged Empyrean's Sigh", "Blade Blossom", "Redbell", "Solidarity's Loneflame", "Cloudperch Seed", "Skyward Glazed Heart", "Bloom of Hearkening", "Remnant of the Wheel", ...KELUARGA.flatMap(([, t, f]) => t.map(f)),
+  "Dream of Stars", "We Who Question", "Forged Empyrean's Sigh", "Blade Blossom", "Redbell", "Solidarity's Loneflame", "Cloudperch Seed", "Skyward Glazed Heart", "Bloom of Hearkening", "Remnant of the Wheel", "Miasmic Branch", ...KELUARGA.flatMap(([, t, f]) => t.map(f)),
   "Shell Credit", "Astrite", "Radiant Tide", "Forging Tide", "Lustrous Tide", "Waveplate", "Waveplate Crystal", "Premium Tuner", "Premium Sealed Tube",
 ];
 export const slug = (s) => s.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
