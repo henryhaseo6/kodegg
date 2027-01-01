@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T03:14:26.902Z",
+ "updatedAt": "2027-01-01T03:21:44.875Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -11222,6 +11222,35 @@
   ],
   "r1999": [
    {
+    "id": "1588394472394330279",
+    "waktu": "2027-01-01T03:01:03.405Z",
+    "url": "https://discord.com/channels/928141101846650890/1130791835606982686/1588391579347849301",
+    "jenis": "event",
+    "sampai": "2027-01-22",
+    "judul": {
+     "id": "From the Lake's Heart",
+     "en": "From the Lake's Heart"
+    },
+    "isi": {
+     "id": "Banner Limited Rerun Selection ini berlaku dari 1 Januari 2027 pukul 05:00 sampai 22 Januari 2027 pukul 04:59 (UTC-5). Kamu bisa memilih satu 6★ limited lama untuk RATE UP.",
+     "en": "This Limited Rerun Selection Banner runs from 1 January 2027 at 05:00 until 22 January 2027 at 04:59 (UTC-5). You can pick one past 6★ limited character for RATE UP."
+    },
+    "rincian": {
+     "id": [
+      "6★: Jiu Niangzi, Anjo Nala, Lucy, Liang Yue, Nautika",
+      "Pilihan: karakter yang dipilih bisa diganti kapan saja",
+      "Guarantee: dihitung terpisah dan tidak dibagi dengan summon sejenis atau event lain",
+      "Setelah event: hitungan guarantee dihapus dan tidak berlanjut ke event lain"
+     ],
+     "en": [
+      "6★: Jiu Niangzi, Anjo Nala, Lucy, Liang Yue, Nautika",
+      "Selection: the selected character can be changed at any time",
+      "Guarantee: counted independently and not shared with similar or other summoning events",
+      "After the event: the guaranteed count is cleared and does not carry over to other events"
+     ]
+    }
+   },
+   {
     "id": "1588138345765142654",
     "waktu": "2026-12-31T10:00:45.260Z",
     "url": "https://discord.com/channels/928141101846650890/1130791835606982686/1588134811837534321",
@@ -19315,7 +19344,18 @@
   "1588391537769717851": "663c8cec6d34",
   "1588390150046613535": "d7e9be70c86d",
   "1588390176286183497": "cdc710484865",
-  "1588390203695956150": "42d54a2f441d"
+  "1588390203695956150": "42d54a2f441d",
+  "1588391748713840643": "c347718b1360",
+  "1588391615821647974": "a78df46277f0",
+  "1588392282292355083": "aefe8adc0ecb",
+  "1588392318497591297": "78f040da3326",
+  "1588391902464573581": "8ce07b09e5cb",
+  "1588392007662043239": "82c2b1fe90f1",
+  "1588392756139790337": "9cec6225069b",
+  "1588392490212392975": "f47c28852fde",
+  "1588394472394330279": "b9ea06841c63",
+  "1588392347652063414": "86bcf9146e16",
+  "1588392628918161469": "b2c7ed3184c9"
  },
  "grupPada": [
   "2026-12-31T10:18:31.856Z",
