@@ -1,5 +1,77 @@
 [
   {
+    "platform": "MOBILE",
+    "id": "kingshot",
+    "name": "Kingshot",
+    "slug": "kingshot",
+    "players": 0,
+    "rank": 1000000000,
+    "newCodes": [
+      {
+        "code": "LUCKY27",
+        "reward": "",
+        "date": "2027-01-01T00:27:32.752Z",
+        "firstSeenAt": "2027-01-01T00:42:06.382Z",
+        "endsAt": "2027-01-04T23:59:59.000Z"
+      }
+    ],
+    "activeCount": 4,
+    "fetchedAt": "2027-01-01T01:01:20.385Z",
+    "kodeResmi": [],
+    "allCodes": [
+      "LUCKY27",
+      "FORTHEKINGDOM",
+      "KS27TGS",
+      "VIP777"
+    ],
+    "displayCodes": [
+      {
+        "code": "LUCKY27",
+        "reward": "",
+        "isNew": true,
+        "endsAt": "2027-01-04T23:59:59.000Z"
+      },
+      {
+        "code": "FORTHEKINGDOM",
+        "reward": "",
+        "isNew": false
+      },
+      {
+        "code": "KS27TGS",
+        "reward": "",
+        "isNew": false
+      },
+      {
+        "code": "VIP777",
+        "reward": "2x Gold Key, 2x Mythic Conquest Skill Book, 200x Diamonds, 2x Mythic Expedition Skill Manual",
+        "isNew": false
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "LUCKY27",
+        "reward": "",
+        "isNew": true,
+        "endsAt": "2027-01-04T23:59:59.000Z"
+      },
+      {
+        "code": "FORTHEKINGDOM",
+        "reward": "",
+        "isNew": false
+      },
+      {
+        "code": "KS27TGS",
+        "reward": "",
+        "isNew": false
+      },
+      {
+        "code": "VIP777",
+        "reward": "2x Gold Key, 2x Mythic Conquest Skill Book, 200x Diamonds, 2x Mythic Expedition Skill Manual",
+        "isNew": false
+      }
+    ]
+  },
+  {
     "platform": "ROBLOX",
     "id": "anime-expeditions",
     "name": "Anime Expeditions",
@@ -259,6 +331,66 @@
       {
         "code": "WeirdBlox",
         "reward": "Weirdblox Trophy, the Weirdblox Poster, and the Weirdblox Statue",
+        "isNew": false
+      }
+    ]
+  },
+  {
+    "platform": "ROBLOX",
+    "id": "pixel-zombie-arena",
+    "name": "Pixel Zombie Arena",
+    "displayName": "[🐺SEASON 4] Pixel Zombie Arena🧟",
+    "slug": "pixel-zombie-arena",
+    "players": 5988,
+    "redeemNote": null,
+    "alias": null,
+    "rank": 5988,
+    "newCodes": [
+      {
+        "code": "WEREWOLF",
+        "reward": "a free Wolf Crate + 100 Wool",
+        "sejak": "2027-01-01T00:01:33.530Z",
+        "resmi": true,
+        "date": "2027-01-01T00:01:33.530Z"
+      }
+    ],
+    "activeCount": 2,
+    "fetchedAt": "2027-01-01T01:01:43.039Z",
+    "kodeResmi": [
+      "WEREWOLF",
+      "COZYSHELTER"
+    ],
+    "allCodes": [
+      "COZYSHELTER",
+      "CINDERDRAGON",
+      "PHARAOH",
+      "FROST",
+      "SEASON3",
+      "GINGERBREAD",
+      "SURVIVOR",
+      "WEREWOLF"
+    ],
+    "displayCodes": [
+      {
+        "code": "WEREWOLF",
+        "reward": "a free Wolf Crate + 100 Wool",
+        "isNew": true
+      },
+      {
+        "code": "COZYSHELTER",
+        "reward": "300 Clan Tokens",
+        "isNew": false
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "WEREWOLF",
+        "reward": "a free Wolf Crate + 100 Wool",
+        "isNew": true
+      },
+      {
+        "code": "COZYSHELTER",
+        "reward": "300 Clan Tokens",
         "isNew": false
       }
     ]
