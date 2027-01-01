@@ -205,3 +205,13 @@ Kode:
 - BARU · **ASCEND** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
 Catatan AI: Kode 'REALM & ASCEND' dipecah menjadi dua kode terpisah karena pemisah '&'. Hadiah tidak disebutkan di deskripsi.
 
+## 2027-01-01 15:15 UTC — API (claude-haiku-5-5)
+Dibaca 1 deskripsi · 0 kode · 0 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+### Throw An Egg Into Space · 52350 pemain · [deskripsi](https://www.roblox.com/games/128516664027669/)
+Versi 2027-01-01 15:01 UTC · berubah +0/−2 baris
+  − `🎁 Join our community server for exclusive codes & giveaways`
+  − `👍 LIke the game for more codes!`
+Kode: tidak ada
+Catatan AI: Deskripsi hanya berisi cara bermain dan ajakan, tidak ada kode yang diumumkan.
+
