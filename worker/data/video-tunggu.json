@@ -1,6 +1,156 @@
 {
  "v": 1,
  "game": {
+  "mobile:r1999": {
+   "nama": "Reverse: 1999",
+   "slug": "reverse-1999",
+   "pemain": 0,
+   "jenis": "baru",
+   "sejak": "2027-01-01T11:17:45.156Z",
+   "kode": [
+    {
+     "code": "TheFirstChiming",
+     "reward": "Clear Drop×90 and more",
+     "endsAt": "2027-01-03T10:00:00.000Z",
+     "baru": true,
+     "s": "2788f1e494",
+     "bukti": {
+      "sumber": [
+       "Discord resmi"
+      ],
+      "hadiahSumber": "Clear Drop×90 and more",
+      "resmi": [
+       {
+        "asal": "Reverse: 1999 #twitter-feed",
+        "waktu": "2027-01-01T11:10:13.196000+00:00",
+        "url": "https://discord.com/channels/928141101846650890/1130791835606982686/1588512889470328977",
+        "teks": "…e check it out!\n[Tweeted](https://twitter.com/Reverse1999_GL/status/2138953982756163609)\nWe've got the exchange codes from \"The First Chiming\" New Year Fan Creation Special Program for you! Enter all three codes to get Clear Drop×90 and more!\n\n▼Exchange Codes\nTheFirstChiming\nCheersToCreators\nHappyNewYear2027\n\n▼Notes  \n1. All rewards are limited to one redemption per accountꓸ\n2. Expiration Time: 2027-01-03 05:00 (UTC-5)\n\n#Reverse1999 #TheFirstChiming"
+       },
+       {
+        "asal": "Reverse: 1999 #twitter-feed",
+        "waktu": "2027-01-01T10:09:20.257000+00:00",
+        "url": "https://discord.com/channels/928141101846650890/1130791835606982686/1588497290438377594",
+        "teks": "…ing fan creations from around the world, and don't miss out on special exchange codes.\n\nWatch Now:\nYouTube: https://www.youtube.com/live/HZX3BbSLM3E\nTwitch: https://www.twitch.tv/reverse1999official\n\n[#Reverse1999](<https://twitter.com/hashtag/Reverse1999>) [#TheFirstChiming](<https://twitter.com/hashtag/TheFirstChiming>)\nLive Chat AirPods Giveaway | New Year Fan Creation Special Program Live Wallpaper\n\nJoin us to celebrate the New Year with amazing fan creations and share your New Year's wishes in the live chat for a chance to w…"
+       }
+      ]
+     }
+    },
+    {
+     "code": "CheersToCreators",
+     "reward": "Clear Drop×90 and more",
+     "endsAt": "2027-01-03T10:00:00.000Z",
+     "baru": true,
+     "s": "eefb212500",
+     "bukti": {
+      "sumber": [
+       "Discord resmi"
+      ],
+      "hadiahSumber": "Clear Drop×90 and more",
+      "resmi": [
+       {
+        "asal": "Reverse: 1999 #twitter-feed",
+        "waktu": "2027-01-01T11:10:13.196000+00:00",
+        "url": "https://discord.com/channels/928141101846650890/1130791835606982686/1588512889470328977",
+        "teks": "…[Tweeted](https://twitter.com/Reverse1999_GL/status/2138953982756163609)\nWe've got the exchange codes from \"The First Chiming\" New Year Fan Creation Special Program for you! Enter all three codes to get Clear Drop×90 and more!\n\n▼Exchange Codes\nTheFirstChiming\nCheersToCreators\nHappyNewYear2027\n\n▼Notes  \n1. All rewards are limited to one redemption per accountꓸ\n2. Expiration Time: 2027-01-03 05:00 (UTC-5)\n\n#Reverse1999 #TheFirstChiming"
+       }
+      ]
+     }
+    },
+    {
+     "code": "HappyNewYear2027",
+     "reward": "Clear Drop×90 and more",
+     "endsAt": "2027-01-03T10:00:00.000Z",
+     "baru": true,
+     "s": "31d807402f",
+     "bukti": {
+      "sumber": [
+       "Discord resmi"
+      ],
+      "hadiahSumber": "Clear Drop×90 and more",
+      "resmi": [
+       {
+        "asal": "Reverse: 1999 #twitter-feed",
+        "waktu": "2027-01-01T11:10:13.196000+00:00",
+        "url": "https://discord.com/channels/928141101846650890/1130791835606982686/1588512889470328977",
+        "teks": "…/twitter.com/Reverse1999_GL/status/2138953982756163609)\nWe've got the exchange codes from \"The First Chiming\" New Year Fan Creation Special Program for you! Enter all three codes to get Clear Drop×90 and more!\n\n▼Exchange Codes\nTheFirstChiming\nCheersToCreators\nHappyNewYear2027\n\n▼Notes  \n1. All rewards are limited to one redemption per accountꓸ\n2. Expiration Time: 2027-01-03 05:00 (UTC-5)\n\n#Reverse1999 #TheFirstChiming"
+       }
+      ]
+     }
+    },
+    {
+     "code": "LegendoftheGrail",
+     "reward": "Clear Drop ×30 · Fine Insight Package ×2 · Enlighten III ×3 · Sharpodonty ×20000",
+     "endsAt": "2027-01-26T04:59:59.000Z",
+     "s": "a1713f7711",
+     "bukti": {
+      "sumber": [
+       "wiki"
+      ],
+      "hadiahSumber": "Clear Drop ×30 · Fine Insight Package ×2 · Enlighten III ×3 · Sharpodonty ×20000",
+      "resmi": []
+     }
+    },
+    {
+     "code": "5YRBRF9",
+     "reward": "Dust ×19,999 · Sharpodonty ×19,999 · Fine Insight Package ×3",
+     "s": "47ba750496",
+     "bukti": {
+      "sumber": [
+       "wiki"
+      ],
+      "hadiahSumber": "Dust ×19,999 · Sharpodonty ×19,999 · Fine Insight Package ×3",
+      "resmi": []
+     }
+    },
+    {
+     "code": "1999GIFT",
+     "reward": "Clear Drop ×50 · Dust ×19,999",
+     "s": "66c295d91d",
+     "bukti": {
+      "sumber": [
+       "wiki"
+      ],
+      "hadiahSumber": "Clear Drop ×50 · Dust ×19,999",
+      "resmi": []
+     }
+    },
+    {
+     "code": "GachaGaming1999",
+     "reward": "Picrasma Candy ×1 · Fine Insight Casket ×1 · Enlighten II ×5 · Dust ×15000 · Moment of Dissonance ×3",
+     "s": "11b60fe0cf",
+     "bukti": {
+      "sumber": [
+       "wiki"
+      ],
+      "hadiahSumber": "Picrasma Candy ×1 · Fine Insight Casket ×1 · Enlighten II ×5 · Dust ×15000 · Moment of Dissonance ×3",
+      "resmi": []
+     }
+    }
+   ],
+   "titip": [
+    {
+     "code": "TheFirstChiming",
+     "game": "r1999",
+     "gameName": "Reverse: 1999",
+     "reward": "Clear Drop×90 and more",
+     "endsAt": "2027-01-03T10:00:00.000Z"
+    },
+    {
+     "code": "CheersToCreators",
+     "game": "r1999",
+     "gameName": "Reverse: 1999",
+     "reward": "Clear Drop×90 and more",
+     "endsAt": "2027-01-03T10:00:00.000Z"
+    },
+    {
+     "code": "HappyNewYear2027",
+     "game": "r1999",
+     "gameName": "Reverse: 1999",
+     "reward": "Clear Drop×90 and more",
+     "endsAt": "2027-01-03T10:00:00.000Z"
+    }
+   ]
+  },
   "mobile:hi3": {
    "nama": "Honkai Impact 3rd",
    "slug": "honkai-impact-3rd",
@@ -24,6 +174,7 @@
     {
      "code": "1Y0YZY4IOR",
      "reward": "Crystals ×30 · HOHO Vacation Tickets ×8 · Phase Shifter ×1",
+     "baru": true,
      "s": "4f48e40dcb",
      "putusan": "ok"
     },
@@ -58,10 +209,16 @@
    "titip": [
     {
      "code": "OXXQNLNK3W",
-     "game": "hi3",
-     "gameName": "Honkai Impact 3rd",
      "reward": "",
+     "date": "2027-01-01T11:00:25.000Z",
+     "firstSeenAt": "2027-01-01T11:01:27.753Z",
      "endsAt": "2027-01-30T15:59:59.000Z"
+    },
+    {
+     "code": "1Y0YZY4IOR",
+     "reward": "Crystals ×30 · HOHO Vacation Tickets ×8 · Phase Shifter ×1",
+     "date": "2026-12-30T13:04:27.112Z",
+     "firstSeenAt": "2026-12-30T13:32:31.266Z"
     }
    ]
   }
