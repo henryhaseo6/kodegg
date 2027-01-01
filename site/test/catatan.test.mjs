@@ -1050,7 +1050,7 @@ test("Sword x Staff: dua belas halaman topik, tautannya ada, gambarnya pas, angk
 test("Wuthering Waves: halaman topik, gambar dan animasinya pas, angkanya sama di dua bahasa", async () => {
   const c = catatanGame("wuwa"), topik = c.angka.filter((a) => a.soal === "kelas"), slug = topik.map((a) => a.kelas.slug);
   const { LAYAR, SENJATA_BESAR, animasi, senjata } = await import("../src/catatan/wuwa-topik-alat.mjs"), sharp = (await import("sharp")).default;
-  assert.deepEqual(slug, ["anna", "mornye", "aemeath", "denia", "qingxiao", "hiyuki", "yangyang-xuanling", "game-of-fate", "endstate-matrix", "versions", "beginner"]);
+  assert.deepEqual(slug, ["anna", "mornye", "aemeath", "denia", "qingxiao", "hiyuki", "yangyang-xuanling", "hsin", "game-of-fate", "endstate-matrix", "versions", "beginner"]);
   for (const a of topik) assert.ok(a.baris.length >= 10, a.kelas.slug);
   const baris = topik.flatMap((a) => a.baris), foto = baris.flatMap((b) => b.foto ?? []), video = foto.filter((f) => f.video);
   for (const b of c.angka.flatMap((a) => a.baris)) if (b.kelas) assert.ok(slug.includes(b.kelas), b.nama.en ?? b.nama);
