@@ -14,7 +14,7 @@ const KLIP = {
   "aemeath-skill": [508, 344], "aemeath-forte": [508, 344], "aemeath-liberation": [508, 344],
   "denia-final-stagecraft": [506, 276], "denia-erosion": [506, 280], "denia-final-breakdown": [506, 276], "denia-banish": [506, 276],
   "qingxiao-heavy": [560, 308], "qingxiao-transcendence": [520, 286], "qingxiao-reckoning": [520, 286], "qingxiao-liberation": [560, 308],
-  "dadu-main": [428, 240], "dadu-first-light": [504, 282],
+  "dadu-main": [428, 240], "dadu-first-light": [504, 282], "matriks-skin": [500, 400],
   "hiyuki-splinter": [560, 302], "hiyuki-inward": [506, 276], "hiyuki-blade": [506, 276], "hiyuki-iai": [506, 280],
 };
 export const animasi = Object.keys(KLIP);
@@ -23,12 +23,14 @@ export const n = (id, en) => ({ id, en });
 export const v = (nama, id, en) => ({ src: `${G}/${nama}.webp`, video: `${G}/${nama}.mp4`, lebar: KLIP[nama][0], tinggi: KLIP[nama][1], id, en, penuh: KLIP[nama][0] });
 /** Key art satu versi, gambar yang sama dengan halaman Update. */
 export const seni = (berkas, id, en) => ({ src: `/assets/catatan/wuwa/${berkas}.webp`, lebar: 768, tinggi: 432, id, en, penuh: 480 });
-/** Potongan layar event dadu (wuwa-dadu.mjs), dari gambar yang dibagikan pemain di Discord resminya, tanpa nama dan User ID: [lebar, tinggi, paling lebar tampil]. */
+/** Potongan layar game untuk event dadu (wuwa-dadu.mjs) dan Endstate Matrix (wuwa-matrix.mjs), dari gambar yang dibagikan pemain di Discord resminya, tanpa nama dan User ID: [lebar, tinggi, paling lebar tampil]. */
 export const LAYAR = {
-  skor: [420, 575, 300], "skor-ensemble": [420, 600, 300], pasangan: [480, 452, 340], "fate-level": [760, 386, 620], resound: [560, 457, 440], "deep-combo": [560, 447, 440],
-  "preset-ensemble": [640, 173, 560], "preset-elixir": [640, 170, 560], startrace: [420, 363, 300], "rose-salt": [420, 294, 300], upheaval: [640, 258, 520],
+  "dadu-skor": [420, 575, 300], "dadu-skor-ensemble": [420, 600, 300], "dadu-pasangan": [480, 452, 340], "dadu-fate-level": [760, 386, 620], "dadu-resound": [560, 457, 440], "dadu-deep-combo": [560, 447, 440],
+  "dadu-preset-ensemble": [640, 173, 560], "dadu-preset-elixir": [640, 170, 560], "dadu-startrace": [420, 363, 300], "dadu-rose-salt": [420, 294, 300], "dadu-upheaval": [640, 258, 520],
+  "matriks-hasil": [760, 323, 680], "matriks-musuh": [560, 127, 560], "matriks-tugas": [700, 381, 620], "matriks-hadiah": [760, 65, 680], "matriks-support": [560, 477, 440],
+  "matriks-tune": [420, 652, 300], "matriks-vigor": [432, 388, 360], "matriks-panah": [426, 252, 360],
 };
-export const layar = (nama, id, en) => ({ src: `${G}/dadu-${nama}.webp`, lebar: LAYAR[nama][0], tinggi: LAYAR[nama][1], id, en, penuh: LAYAR[nama][2] });
+export const layar = (nama, id, en) => ({ src: `${G}/${nama}.webp`, lebar: LAYAR[nama][0], tinggi: LAYAR[nama][1], id, en, penuh: LAYAR[nama][2] });
 /** Senjata khas, dari gambar banner resminya: [nama, tinggi gambar]. */
 export const SENJATA_BESAR = { "Nightmare's Desire": 464, "Everbright Polestar": 400, "Starfield Calibrator": 400, Frostburn: 400, "Forged Dwarf Star": 450, "Glint of Clouds": 400 };
 export const senjata = (nama, id, en) => ({ src: `${G}/senjata-${slug(nama.replace("'", ""))}.webp`, lebar: 640, tinggi: SENJATA_BESAR[nama], id, en, penuh: 440 });

@@ -44,8 +44,8 @@ const isi = {
         ["Dengan Emblem of Ensemble, straight cukup 3 Square berurutan: 600. Untuk 4, 5, dan 6 Square nilainya 750, 900, dan 1.250.", "With the Emblem of Ensemble, 3 Squares in a row already make a straight, worth 600. For 4, 5 and 6 Squares it is 750, 900 and 1,250."],
       ],
       foto: [
-        layar("skor", "Tabel skor di salah satu build, dari layar game pemain", "The scoring table of one build, from a player's game screen"),
-        layar("skor-ensemble", "Tabel skor dengan Emblem of Ensemble, dari layar game pemain", "The scoring table with the Emblem of Ensemble, from a player's game screen"),
+        layar("dadu-skor", "Tabel skor di salah satu build, dari layar game pemain", "The scoring table of one build, from a player's game screen"),
+        layar("dadu-skor-ensemble", "Tabel skor dengan Emblem of Ensemble, dari layar game pemain", "The scoring table with the Emblem of Ensemble, from a player's game screen"),
       ],
     }),
     b("Kenapa Square-nya tidak bisa dipilih?", "Why can't I select these Squares?", "Biasanya karena angkanya belum membentuk skor di tabelmu. Pertanyaan ini berulang kali muncul di Discord resminya.", "Usually because they do not form a score in your table yet. This comes up again and again on the official Discord.", {
@@ -55,7 +55,7 @@ const isi = {
         ["Emblem of Ensemble mencari angka berurutan, jadi tiga angka 2 tidak bisa dipakai.", "The Emblem of Ensemble looks for numbers in a row, so three 2s do not work."],
         ["Warna merah di sekitar Square berarti pilihanmu belum sah.", "A red glow around your Squares means the selection is not valid yet."],
       ],
-      foto: [layar("pasangan", "Lemparan 3, 4, 4, 6 dengan build pasangan: simpan kedua angka 4", "A roll of 3, 4, 4, 6 with a pair build: keep the two 4s")],
+      foto: [layar("dadu-pasangan", "Lemparan 3, 4, 4, 6 dengan build pasangan: simpan kedua angka 4", "A roll of 3, 4, 4, 6 with a pair build: keep the two 4s")],
     }),
     b("Reroll atau berhenti?", "Reroll or stop?", "Skor baru menjadi DMG saat kamu menekan End. Kalau lemparan berikutnya tidak punya Square yang bernilai, giliranmu gagal, jadi Reroll selalu taruhan.", "Your score only becomes damage when you press End. If the next roll has no Square that scores, your turn fails, so every Reroll is a gamble.", {
       butir: [
@@ -72,7 +72,7 @@ const isi = {
         ["Kembali ke lawan biasa. Menurut satu panduan, kemenangan pertama atas tiap lawan memberi Astrite.", "Go back to the regular opponents. One guide says your first win against each of them gives Astrite."],
         ["Hard Mode paling akhir, sesudah build-mu lengkap.", "Leave Hard Mode for last, once your build is complete."],
       ],
-      foto: [layar("fate-level", "Yang didapat di Fate Level 6, dari layar game pemain", "What Fate Level 6 gives you, from a player's game screen")],
+      foto: [layar("dadu-fate-level", "Yang didapat di Fate Level 6, dari layar game pemain", "What Fate Level 6 gives you, from a player's game screen")],
     }),
     b("Build untuk awal permainan", "What to use at the start", "Pakai preset yang disarankan game. Pembuat panduan xris menamatkan event ini dengan preset, tapi dua pemain lain tetap macet di lawan akhir.", "Use the preset the game recommends. Guide author xris cleared the event with presets, but two other players still got stuck on a late opponent.", {
       butir: [
@@ -89,7 +89,7 @@ const isi = {
         ["Emblem ini tidak menghitung tiga atau empat angka kembar, menurut satu pemain.", "According to one player, this emblem does not count three or four of a kind."],
         ["Susunan di gambar: Goldvein Square, Obsidian Square ×2, Gunmetal Square ×2, dan Ebony Square. Pemainnya bilang ini mirip preset bawaan.", "The setup in the picture: Goldvein Square, Obsidian Square ×2, Gunmetal Square ×2 and Ebony Square. Its owner says it is close to the default preset."],
       ],
-      foto: [layar("resound", "Build pasangan seorang pemain dengan Emblem of Resound", "One player's pair build with the Emblem of Resound")],
+      foto: [layar("dadu-resound", "Build pasangan seorang pemain dengan Emblem of Resound", "One player's pair build with the Emblem of Resound")],
     }),
     b("Emblem of Ensemble: build straight", "Emblem of Ensemble: the straight build", "Panduan xris memakai preset ini untuk menamatkan seluruh event, dan hampir selalu menang di percobaan pertama.", "The guide by xris uses this preset to clear the whole event, nearly always on the first try.", {
       butir: [
@@ -100,9 +100,9 @@ const isi = {
         ["Terus Reroll selama masih banyak Square. Panduannya mengakui ini kadang gagal, tapi satu putaran bagus bisa langsung menghabisi lawan.", "Keep using Reroll while you have plenty of Squares. The guide admits this sometimes fails, but one good turn can finish an opponent outright."],
       ],
       foto: [
-        layar("preset-ensemble", "Preset Emblem of Ensemble", "The Emblem of Ensemble preset"),
-        layar("startrace", "Efek Startrace Square", "What the Startrace Square does"),
-        layar("rose-salt", "Efek Rose Salt Square I", "What Rose Salt Square I does"),
+        layar("dadu-preset-ensemble", "Preset Emblem of Ensemble", "The Emblem of Ensemble preset"),
+        layar("dadu-startrace", "Efek Startrace Square", "What the Startrace Square does"),
+        layar("dadu-rose-salt", "Efek Rose Salt Square I", "What Rose Salt Square I does"),
       ],
     }),
     b("Emblem of Elixir: build yang lebih aman", "Emblem of Elixir: a safer build", "Dari panduan WiseSam. Elixir memberi lebih banyak Square yang bisa disimpan, jadi giliranmu lebih jarang gagal. DMG langsungnya tetap masuk walau giliran itu gagal.", "From the guide by WiseSam. Elixir gives you more Squares you can keep, so your turn fails less often. Its direct damage still lands even if the turn fails.", {
@@ -113,7 +113,7 @@ const isi = {
         ["Curio-nya menaikkan skor 5%, menaikkan skor dua giliran pertama 10%, dan memberi 150 poin saat kamu mendapat 2 Elixir dalam satu giliran.", "The Curios raise your score by 5%, raise your first two turns by 10%, and give 150 points when you get 2 Elixir in one turn."],
         ["Kumpulkan dulu Fate Level 6 atau 7 sebelum mengejar semua bagiannya.", "Reach Fate Level 6 or 7 before you chase all of its parts."],
       ],
-      foto: [layar("preset-elixir", "Susunan Elixir dari panduan WiseSam", "The Elixir setup from WiseSam's guide")],
+      foto: [layar("dadu-preset-elixir", "Susunan Elixir dari panduan WiseSam", "The Elixir setup from WiseSam's guide")],
     }),
     b("Build combo panjang dengan Elixir", "A long-combo build with Elixir", "Dari panduan MurderManTX. Tujuannya menghabiskan seluruh papan berkali-kali dalam satu giliran.", "From the guide by MurderManTX. The goal is to clear the whole board several times in one turn.", {
       butir: [
@@ -122,7 +122,7 @@ const isi = {
         ["Simpan satu angka 1, satu angka 5, atau satu Elixir, lalu Reroll sampai seluruh papan bisa disimpan.", "Keep a single 1, a single 5 or one Elixir, then Reroll until you can keep the whole board."],
         ["Mau memakai emblem lain? Beli Forest Square kedua dari Curated Collections Owner di Old Eden.", "Want to use another emblem? Buy a second Forest Square from the Curated Collections Owner in Old Eden."],
       ],
-      foto: [layar("deep-combo", "Susunan combo panjang dari panduan MurderManTX", "The long-combo setup from MurderManTX's guide")],
+      foto: [layar("dadu-deep-combo", "Susunan combo panjang dari panduan MurderManTX", "The long-combo setup from MurderManTX's guide")],
     }),
     b("Kalah terus dari satu lawan?", "Stuck on one opponent?", "Baca Environment Effects di kiri atas dulu. Aturan tambahan itu bisa mematikan strategimu, jadi siapkan dua build.", "Read the Environment Effects at the top left first. Those extra rules can shut down your strategy, so keep two builds ready.", {
       butir: [
@@ -131,7 +131,7 @@ const isi = {
         ["Efek lain membatasi Square yang boleh disimpan menjadi 4. Build yang butuh papan penuh tidak cocok di situ.", "Another effect limits you to keeping 4 Squares. Builds that need the full board do not fit there."],
         ["Manfred: lawan yang paling sering dikeluhkan. Satu pemain menyebut combo di giliran awal sebagai kuncinya, jadi ulangi saja kalau awalnya jelek.", "Manfred: the opponent people complain about most. One player says an early combo decides it, so just try again after a bad start."],
       ],
-      foto: [layar("upheaval", "Upheaval IV, salah satu Environment Effects", "Upheaval IV, one of the Environment Effects")],
+      foto: [layar("dadu-upheaval", "Upheaval IV, salah satu Environment Effects", "Upheaval IV, one of the Environment Effects")],
     }),
     b("Duel dan Old Bottle Cap", "Duels and Old Bottle Caps", "Duel memakai taruhan. Menang memberi Old Bottle Cap milik lawan, dan kalah mengurangi punyamu.", "Duels have a stake. Winning gives you your opponent's Old Bottle Caps, and losing takes some of yours.", {
       butir: [

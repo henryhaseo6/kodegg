@@ -10,7 +10,7 @@ export const sumberTopik = [
   d("1585734966657155112", ["anna", "aemeath"], "2026-12", "Anna Guide 4.0", "Alex & Noela Gaming", "perbandingan DMG tim", "a DMG comparison of her teams"),
   d("1584817281458774129", ["anna"], "2026-12", "Anna Build Recommendation 4.0", "Haruyuki Noheka", "build dan rotasi", "build and rotations"),
   d("1586248648918966272", ["anna", "hiyuki"], "2026-12", "F2P AoE Team Guide", "RoseZayd", "tim tanpa karakter limited selain Anna", "a team with no other limited characters"),
-  d("1588129329928343644", ["anna", "aemeath"], "2026-12", "Endstate Matrix 4.0 Summary", "WiseSam", "musuh dan buff Endstate Matrix fase ini", "this phase's Endstate Matrix enemies and buffs"),
+  d("1588129329928343644", ["anna", "aemeath", "endstate-matrix"], "2026-12", "Endstate Matrix 4.0 Summary", "WiseSam", "musuh dan buff Endstate Matrix fase ini", "this phase's Endstate Matrix enemies and buffs"),
   // Mornye
   d("1463039790999146578", ["mornye"], "2026-01", "Mornye All-Round Build Guide", "WW Echoes", "build, senjata, dan rotasi versi 3.0", "build, weapons and rotation from version 3.0"),
   d("1501503912320958514", ["mornye"], "2026-05", "Mornye Build Recommendation 3.3", "Haruyuki Noheka", "build dan rotasi", "build and rotation"),
@@ -55,6 +55,11 @@ export const sumberTopik = [
   d("1585542081634504815", ["game-of-fate"], "2026-12", "(4.0) Square Up: Game of Fate (Dice Event) Quick Guide", "WiseSam", "urutan lawan dan build Elixir", "who to fight first, and an Elixir build"),
   d("1585800480355913740", ["game-of-fate"], "2026-12", "Square Up: Game of Fate - Deep Combo Build Guide", "MurderManTX", "build combo panjang", "a long-combo build"),
   { nama: "Square Up: Game of Fate", oleh: { id: "Kuro Games", en: "Kuro Games" }, url: "https://wutheringwaves.kurogames.com/en/main/news/detail/6043", id: "pengumuman resmi eventnya", en: "the official event notice", kelas: ["game-of-fate"], khusus: true },
+  // Endstate Matrix
+  d("1535028190186180769", ["endstate-matrix"], "2026-08", "Matrix: Endstate, Version 3.5", "JesusXGR", "aturan Vigor, Echo, dan Demo Resonators", "the rules for Vigor, Echoes and Demo Resonators"),
+  d("1557586188167028786", ["endstate-matrix"], "2026-10", "Endstate Matrix Slop Team Guide 3.7", "quan", "skor tim Demo dan karakter 4★", "scores from Demo teams and 4★ characters"),
+  { nama: "Endstate Matrix: Nightmare's End", oleh: { id: "Kuro Games", en: "Kuro Games" }, url: "https://wutheringwaves.kurogames.com/en/main/news/detail/5956", id: "pengumuman resmi siklus ini", en: "the official notice for this cycle", kelas: ["endstate-matrix"], khusus: true },
+  w("Endstate_Matrix", ["endstate-matrix"], "Endstate Matrix", "aturan dasar mode ini", "the basic rules of this mode"),
   // Pemula
   d("1588206942994829524", ["beginner"], "2026-12", "Wuthering Waves 4.0 | The Returning Rover Guide", "nek", "tujuh hari pertama setelah kembali", "your first seven days after coming back"),
   d("1587741323912286239", ["beginner"], "2026-12", "WuWa 4.0: Tips for Returning Players", "PeaceWalKer", "yang dikerjakan dulu setelah kembali", "what to do first after coming back"),
@@ -64,7 +69,7 @@ export const sumberTopik = [
   w("Data_Bank", ["beginner"], "Data Bank", "peluang Echo tiap level", "Echo rates at each level"),
   w("Waveplate", ["beginner"], "Waveplate", "pemulihan dan pemakaiannya", "how they refill and what they cost"),
   // Ikon di semua halaman topik (wuwa-ikon.mjs)
-  w("Wuthering_Waves_Wiki", ["anna", "mornye", "aemeath", "denia", "qingxiao", "hiyuki", "game-of-fate", "beginner"], "Wuthering Waves Wiki", "ikon senjata, Echo, dan bahan, karya Kuro Games", "weapon, Echo and material icons, artwork by Kuro Games"),
+  w("Wuthering_Waves_Wiki", ["anna", "mornye", "aemeath", "denia", "qingxiao", "hiyuki", "game-of-fate", "endstate-matrix", "beginner"], "Wuthering Waves Wiki", "ikon senjata, Echo, dan bahan, karya Kuro Games", "weapon, Echo and material icons, artwork by Kuro Games"),
   // Semua versi
   w("Version", ["versions"], "Version", "daftar versi dan tanggalnya", "a list of versions and dates"),
   { nama: "Wuthering Waves News", oleh: { id: "Kuro Games", en: "Kuro Games" }, url: "https://wutheringwaves.kurogames.com/en/main/news", id: "catatan update resmi tiap versi", en: "the official patch notes for each version", kelas: ["versions", "beginner"], khusus: true },

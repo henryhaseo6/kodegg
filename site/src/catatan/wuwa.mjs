@@ -353,8 +353,9 @@ export default {
       "Sierra Buffalo's areas, the 4.0 events and rewards, pity rules, the Mechsuit, character builds, and when new codes appear.",
     ),
   },
-  diperbarui: "2027-01-01T07:47:00Z",
+  diperbarui: "2027-01-01T08:15:00Z",
   revisi: [
+    { waktu: "2027-01-01T08:15:00Z", di: ["panduan"], id: "Ditambah: halaman Endstate Matrix 4.0 dengan tim untuk tiap musuh, Power Circuit, dan cara membuka skin senjatanya. Dikoreksi: Computational Support memakai Resonator 5★ limited milikmu, bukan hanya lima nama yang kami tulis sebelumnya.", en: "Added: an Endstate Matrix 4.0 page with teams for each enemy, Power Circuits and how to unlock the weapon skin. Corrected: Computational Support uses limited 5★ Resonators you own, not just the five names we listed before." },
     { waktu: "2027-01-01T07:47:00Z", di: ["panduan"], id: "Ditambah: halaman event dadu Square Up: Game of Fate, berisi tabel skor, urutan lawan, dan empat build pemain.", en: "Added: a page for the dice event Square Up: Game of Fate, with the scoring table, who to fight first and four player builds." },
     { waktu: "2026-12-31T19:35:00Z", di: ["panduan"], id: "Ditambah: delapan halaman topik, yaitu Anna, Mornye, Aemeath, Denia, Qingxiao, Hiyuki, semua versi, dan panduan pemula. Halaman karakter berisi build, rotasi, tim, bahan, dan animasi skill resmi.", en: "Added: eight topic pages for Anna, Mornye, Aemeath, Denia, Qingxiao, Hiyuki, all versions and beginners. The character pages have builds, rotations, teams, materials and official skill clips." },
   ],
@@ -586,13 +587,14 @@ export default {
     },
     {
       judul: t("Endstate Matrix: Nightmare's End", "Endstate Matrix: Nightmare's End"),
-      ket: t("Siklus ketiga, versi 4.0 sampai 4.4, dalam lima fase. Dari pengumuman resminya.", "The third cycle, versions 4.0 to 4.4, in five phases. From the official notice."),
+      ket: t("Siklus ketiga, versi 4.0 sampai 4.4, dalam lima fase. Dari pengumuman resminya dan layar game pemain.", "The third cycle, versions 4.0 to 4.4, in five phases. From the official notice and players' game screens."),
       baris: [
+        { nama: t("Tim dan musuhnya", "Teams and enemies"), kelas: "endstate-matrix", id: "Siapa yang cocok melawan tiap musuh, Power Circuit mana yang dipilih, dan berapa tim untuk tiap hadiah.", en: "Who to bring against each enemy, which Power Circuit to pick, and how many teams each reward takes." },
         { nama: t("Syarat", "Requirements"), id: "Minimal 24 Crest di satu fase Hazard Zone (Tower of Adversity), dan 3.500 poin di satu fase Respawning Waters: Torrents (Whimpering Wastes), sejak versi 3.2.", en: "At least 24 Crests in one Hazard Zone phase (Tower of Adversity), and 3,500 points in one Respawning Waters: Torrents phase (Whimpering Wastes), any time since version 3.2." },
         { nama: "Stability Accords", id: "Maksimal tiga tim. Menyelesaikannya membuka Singularity Expansion.", en: "Up to three teams. Clearing it unlocks Singularity Expansion." },
         { nama: "Singularity Expansion", id: "Jumlah tim bebas. Dengan 56.000 poin, Stability Accords di fase berikutnya bisa dilewati.", en: "Any number of teams. At 56,000 points you can skip Stability Accords in the next phase." },
-        { nama: "Computational Support", id: "Tiga 5★ tertentu dengan Vigor penuh membuat musuh menerima DMG 45% lebih besar, dua kali per fase. Di fase ini pilihannya Carlotta, Cantarella, Cartethyia, Lupa, dan Phrolova.", en: "Three specific 5★ with full Vigor make enemies take 45% more DMG, twice per phase. This phase's choices are Carlotta, Cantarella, Cartethyia, Lupa and Phrolova." },
-        { nama: t("Hadiah", "Rewards"), id: "Termasuk Astrite ×400 dari hadiah tahap.", en: "Including Astrite ×400 from stage rewards." },
+        { nama: "Computational Support", id: "Korbankan tiga Resonator 5★ limited milikmu yang Vigor-nya penuh, dan musuh menerima DMG 45% lebih besar. Jatahnya dua kali per fase.", en: "Give up three limited 5★ Resonators you own with full Vigor, and enemies take 45% more DMG. You can do this twice per phase." },
+        { nama: t("Hadiah", "Rewards"), id: "Astrite ×400 tiap fase, dan skin senjata Yesterday No More untuk 800 Encrypted Data selama siklusnya.", en: "Astrite ×400 each phase, and the Yesterday No More weapon skin for 800 Encrypted Data over the cycle." },
       ],
     },
     {
