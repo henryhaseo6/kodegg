@@ -439,7 +439,7 @@
    }
   },
   "roblox:anime-expeditions": {
-   "pada": "2027-01-01T09:21:31.641Z",
+   "pada": "2027-01-01T23:21:43.850Z",
    "ok": [
     "ecd9009fd3",
     "741c20be86",
@@ -451,7 +451,8 @@
     "d1d618ff3c",
     "e7a846bb1e",
     "198e344f04",
-    "259c31fa1b"
+    "259c31fa1b",
+    "af684a4676"
    ],
    "tahan": {}
   },
@@ -536,6 +537,16 @@
     "c446f9953e",
     "aeeb94ab31",
     "cc7e3f14f4"
+   ],
+   "tahan": {}
+  },
+  "roblox:anime-pixel-awakening": {
+   "pada": "2027-01-01T23:21:43.850Z",
+   "ok": [
+    "c75b5426ec",
+    "4a2769f99a",
+    "4af3fef1ad",
+    "86b9348cdf"
    ],
    "tahan": {}
   },
@@ -765,7 +776,7 @@
    "tahan": {}
   },
   "roblox:basketballzero": {
-   "pada": "2026-12-26T02:27:02.073Z",
+   "pada": "2027-01-01T23:21:43.850Z",
    "ok": [
     "db6af260ce",
     "ad5b9ec9b9",
@@ -774,9 +785,14 @@
     "dee37f20f9",
     "64f224a966",
     "b6bdb536b7",
-    "216d6a5643"
+    "216d6a5643",
+    "4fd1ed3aed",
+    "5e72ab7964",
+    "01e60ce9cd"
    ],
-   "tahan": {}
+   "tahan": {
+    "2d0be0b2cc": "GRINCH"
+   }
   },
   "roblox:be-a-basketball-manager": {
    "pada": "2026-12-29T03:21:27.978Z",
@@ -2483,6 +2499,16 @@
     "ab8b969342": "DataRecover"
    }
   },
+  "roblox:mogwarts": {
+   "pada": "2027-01-01T23:21:43.850Z",
+   "ok": [
+    "be100323b2",
+    "d5bd67e9f1",
+    "729b5bb4e4",
+    "ff26235208"
+   ],
+   "tahan": {}
+  },
   "roblox:mojave-valley": {
    "pada": "2026-12-31T10:23:11.438Z",
    "ok": [
@@ -2697,6 +2723,13 @@
    "tahan": {
     "eada5132c1": "KINGLOUIE"
    }
+  },
+  "roblox:only-let-humans-in": {
+   "pada": "2027-01-01T23:21:43.850Z",
+   "ok": [
+    "a6f66e856b"
+   ],
+   "tahan": {}
   },
   "roblox:operation-z-day": {
    "pada": "2026-12-27T16:55:45.008Z",
