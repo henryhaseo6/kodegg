@@ -1,14 +1,14 @@
 // Build Warlock untuk halaman panduan Grimwilds (class baru, 31 Des 2026). Bahan: utas #builds "warlock 2027" karya kkinouee dan jawaban pemain
-// di bawahnya sampai 1 Jan 2027 05:36 UTC, pertanyaan di #questions, dan teks kartu di screenshot pemain. Efek dikutip dari kartunya.
-// Teks lengkap False Self, kedua chant, The Long Dark, dan kedua keystone belum terlihat: isinya dari kartu lain yang menyebutnya dan dari pemain.
+// di bawahnya, utas build Malice milik pairocoolducks dan dk1O3, semuanya sampai 1 Jan 2027 08:30 UTC, pertanyaan di #questions, dan teks kartu di screenshot pemain. Efek dikutip dari kartunya.
+// Teks lengkap False Self, kedua chant, The Long Dark, dan keystone Crowd of Shadows belum terlihat: isinya dari kartu lain yang menyebutnya dan dari pemain.
 import { g, t } from "./grimwilds-gambar.mjs";
 import { b } from "./grimwilds-ikon.mjs";
 
 export const warlock = {
   judul: t("Build Warlock", "Warlock build"),
   ket: t(
-    "Warlock adalah class dasar baru dari update New Beginnings, jadi kamu bisa memakainya tanpa quest. Ia menyamarkan hero dengan bayangan dan mengutuk musuh lewat chant. Build di sini berdasarkan panduan kkinouee dan jawaban pemain di Discord resmi pada hari pertama, jadi masih bisa berubah.",
-    "The Warlock is a new base class from the New Beginnings update, so you can play it without a quest. It hides heroes behind shadows and curses enemies with chants. This build is based on kkinouee's guide and player answers on the official Discord from the first day, so it can still change.",
+    "Warlock adalah class dasar baru dari update New Beginnings, jadi kamu bisa memakainya tanpa quest. Ia menyamarkan hero dengan bayangan dan mengutuk musuh lewat chant. Build di sini dari panduan kkinouee, pairocoolducks, dan dk1O3 serta jawaban pemain di Discord resmi pada hari pertama, jadi masih bisa berubah.",
+    "The Warlock is a new base class from the New Beginnings update, so you can play it without a quest. It hides heroes behind shadows and curses enemies with chants. The builds come from guides by kkinouee, pairocoolducks and dk1O3 plus player answers on the official Discord from the first day, so they can still change.",
   ),
   baris: [
     b("Pilih build dulu: bayangan atau chant", "Pick a build first: shadows or chants",
@@ -16,7 +16,7 @@ export const warlock = {
       pajang: ["Dark Bolt", "False Self", "Turn Loose", "Chant of Malice", "Chant of Ruin", "The Long Dark"],
       butir: [
         ["Bayangan (Many Shadows): untuk solo dan satu musuh. Kamu sulit dikenai, dan Dark Bolt menembak lebih banyak selama bayanganmu ada.", "Shadows (Many Shadows): for solo play and single targets. You are hard to hit, and Dark Bolt fires more while your shadow is out."],
-        ["Chant (Dark Voice): untuk party dan kelompok musuh. Chant of Malice menambah damage ke musuh yang terus dipukul, jadi paling terasa kalau banyak yang menyerang.", "Chants (Dark Voice): for parties and groups. Chant of Malice adds damage to enemies that keep getting hit, so it pays off most when many heroes attack."],
+        ["Chant (Dark Voice): untuk party dan kelompok musuh. Chant of Malice menambah damage ke musuh yang terus dipukul, jadi paling terasa kalau banyak yang menyerang. Dua pemain juga memakainya solo.", "Chants (Dark Voice): for parties and groups. Chant of Malice adds damage to enemies that keep getting hit, so it pays off most when many heroes attack. Two players also use it solo."],
         ["Baru mulai? Seorang pemain menyarankan Malice sampai sekitar level 20, lalu pindah ke bayangan, karena False Self lemah di level rendah.", "Just starting? One player suggests Malice until about level 20, then switching to shadows, because False Self is weak at low levels."],
       ],
       foto: g("warlock-hall", "Warlock di ruang class-nya, gambar dari developer", "The Warlock in its class hall, a picture by the developer", true),
@@ -51,8 +51,10 @@ export const warlock = {
         ["Pukulan knight milik Gravewarden tidak memicu Malice, kata seorang pemain.", "Hits from a Gravewarden's knights don't trigger Malice, one player says."],
         ["Biasanya cuma satu chant yang bisa berjalan. Boon Two Voices membuat Malice dan Ruin jalan bersamaan.", "Normally only one chant can run. The Two Voices boon lets Malice and Ruin run at the same time."],
         ["Selama chant berjalan, tombolnya berubah jadi Shout dan gratis. Tekan lagi untuk memukul musuh dengan chant itu. Dengan heirloom Knotted Cord, Shout juga mengembalikan mana sesuai lamanya chant berjalan.", "While a chant is running, its button turns into Shout and is free. Press it again to hit enemies with that chant. With the Knotted Cord heirloom, a Shout also gives back mana based on how long the chant ran."],
+        ["Waktu kamu memakai Shout, chant-nya berhenti. Keystone Never Silent mengubah itu: chant turun ke kekuatan turn pertamanya dan terus berjalan. Gantinya, kamu cuma bisa punya 1 bayangan, bukan 2.", "A Shout normally ends the chant. The Never Silent keystone changes that: the chant drops back to its first turn and keeps going. In return you can only keep 1 shadow out instead of 2."],
         ["Malice lebih bagus untuk damage. Ruin dipakai untuk debuff dan, dengan boon Something Back, untuk menyembuhkan.", "Malice is better for damage. Ruin is for debuffs and, with the Something Back boon, for healing."],
       ],
+      foto: g("warlock-never-silent", "Kartu keystone Never Silent", "The Never Silent keystone card", 380),
     }),
     b("Urutan skill solo", "Skill order when playing solo",
       "Untuk build bayangan. Simpan mana supaya False Self selalu siap begitu cooldown-nya habis.", "For the shadow build. Keep mana ready so you can cast False Self as soon as its cooldown ends.", {
@@ -63,6 +65,23 @@ export const warlock = {
         ["Pakai Turn Loose kalau ada dua bayangan atau lebih, atau untuk menghabisi musuh yang hampir mati.", "Use Turn Loose when you have two or more shadows, or to finish an enemy that is almost dead."],
         ["Ulangi False Self. Pakai The Long Dark kalau mananya cukup.", "Cast False Self again. Use The Long Dark when you have the mana."],
       ],
+    }),
+    b("Build Malice solo", "The solo Malice build",
+      "Dua penulis membuat build yang hampir sama: satu kutukan, lalu Dark Bolt terus-menerus. pairocoolducks menamatkan Dread 20 sendirian dengan 0 Con. dk1O3 baru mengujinya di Dread rendah.", "Two authors made nearly the same build: one curse, then Dark Bolt over and over. pairocoolducks cleared Dread 20 alone with 0 Con. dk1O3 has only tested it at low Dread.", {
+      langkah: [
+        ["Turn 1: Guard atau Dark Bolt, untuk mengisi mana.", "Turn 1: Guard or Dark Bolt, to build mana."],
+        ["Turn 2: Chant of Malice ke musuh yang mau dihabisi.", "Turn 2: Chant of Malice on the enemy you want dead."],
+        ["Turn 3 dan seterusnya: Dark Bolt saja.", "Turn 3 and on: nothing but Dark Bolt."],
+      ],
+      butir: [
+        ["Dapatkan lifesteal secepatnya. dk1O3 menyebut Drain Touch wajib, karena tanpa itu kamu cepat mati.", "Get lifesteal as early as you can. dk1O3 calls Drain Touch a must-have, because without it you die fast."],
+        ["Kedua penulis tidak memakai False Self. Bayangannya hilang sesudah satu pukulan dan cooldown-nya panjang.", "Neither author uses False Self. Its shadow is gone after one hit and the cooldown is long."],
+        ["Stat pairocoolducks: hanya Faith, 49 poin di akhir run. Untuk pemain lain disarankan tetap mengambil sedikit Con.", "pairocoolducks's stats: only Faith, 49 points by the end. Other players are still advised to take some Con."],
+        ["Stat dk1O3: Con dulu, lalu 1:1 Con dan Faith.", "dk1O3's stats: Con first, then 1:1 Con and Faith."],
+        ["Shrine oath: pairocoolducks biasanya memakai Oath of the Apothecary, dk1O3 menyarankan Oath of the Sun kalau kamu punya lifesteal.", "Shrine oath: pairocoolducks mainly takes Oath of the Apothecary, dk1O3 suggests Oath of the Sun once you have lifesteal."],
+        ["Heirloom pairocoolducks: yang kedua, Knotted Cord, supaya Shout bisa mengisi mana.", "pairocoolducks's heirloom: the second one, Knotted Cord, so a Shout can refill mana."],
+      ],
+      foto: [g("warlock-tree-malice-solo", "Skill tree pairocoolducks, 20 poin di Dread 20: cabang Malice, Ruin, dan Shouts", "pairocoolducks's skill tree, 20 points at Dread 20: the Malice, Ruin and Shouts branches", true), g("warlock-malice-notables", "Ketujuh node penting di tree itu", "The seven notables in that tree", 300)],
     }),
     b("Urutan skill di party", "Skill order in a party",
       "Untuk build chant. Tugasmu membuat semua orang memukul lebih keras.", "For the chant build. Your job is to make everyone hit harder.", {
@@ -104,7 +123,7 @@ export const warlock = {
       ],
       langkah: [
         ["Ambil cabang Malice di kiri dulu sampai ke ujungnya.", "Take the Malice branch on the left first, all the way to its end."],
-        ["Keystone Never Silent di kiri atas butuh sekitar 15 poin di sisi Dark Voice. kkinouee menyarankannya untuk party, tapi pemain di gambar ini tidak mengambilnya dan seorang pemain lain menganggapnya biasa saja.", "The Never Silent keystone at the upper left needs about 15 points on the Dark Voice side. kkinouee suggests it for parties, but the player in this picture did not take it and another player finds it unimpressive."],
+        ["Keystone Never Silent di kiri atas butuh sekitar 15 poin di sisi Dark Voice. kkinouee menyarankannya untuk party, dan pairocoolducks memakainya untuk solo. Pemain di gambar ini tidak mengambilnya, dan seorang pemain lain menganggapnya biasa saja.", "The Never Silent keystone at the upper left needs about 15 points on the Dark Voice side. kkinouee suggests it for parties and pairocoolducks uses it solo. The player in this picture did not take it, and another player finds it unimpressive."],
         ["Mau memakai Ruin juga? Lanjut ke cabang Ruin dan ambil Worn Down.", "Want to use Ruin as well? Continue into the Ruin branch and take Worn Down."],
         ["Sisa poinnya bisa ke cabang Turn Loose di kanan atas, seperti di gambar. Node Same Hand ada di cabang itu.", "Spend what is left on the Turn Loose branch at the upper right, as in the picture. The Same Hand node is in that branch."],
       ],
@@ -134,9 +153,12 @@ export const warlock = {
         ["Quick Change (Common): waktu bayangan meledak, ada peluang 15% cooldown False Self berkurang 1 turn.", "Quick Change (Common): when a shadow bursts, there is a 15% chance to take 1 turn off False Self's cooldown."],
         ["Something Back (Common): Shout dari Ruin menyembuhkan teman dengan HP terendah, 1% max HP untuk tiap musuh yang kena.", "Something Back (Common): Ruin's Shout heals the ally lowest on health for 1% of their max health for each enemy it hits."],
         ["Opportunist (Rare): +15% damage ke musuh yang punya efek buruk apa pun.", "Opportunist (Rare): +15% damage to enemies with any harmful effect."],
-        ["Stubborn Shadow (Rare): bayanganmu punya peluang 35% untuk tetap berdiri, kata seorang pemain. Cocok untuk build bayangan.", "Stubborn Shadow (Rare): your shadow has a 35% chance to stay, one player says. Good for the shadow build."],
+        ["Stubborn Dark (Rare): bayangan yang kena pukul punya peluang 35% untuk tetap berdiri. Cocok untuk build bayangan.", "Stubborn Dark (Rare): a shadow that gets hit has a 35% chance to stay standing. Good for the shadow build."],
+        ["Spreading Word (Rare): Malice juga melilit musuh di sebelah targetnya, dengan kekuatan turn pertama. Kedua penulis build Malice memilihnya.", "Spreading Word (Rare): Malice also winds round the enemy beside its target, at first-turn strength. Both Malice authors pick it."],
+        ["Full Stop (Rare): Shout dari Malice yang sudah berkekuatan penuh membuat targetnya Vulnerable selama 2 turn.", "Full Stop (Rare): a full-strength Malice Shout leaves its target Vulnerable for 2 turns."],
         ["Pile On (Common): seranganmu memberi 3% lebih banyak damage untuk tiap efek buruk di musuh, paling banyak 3 efek.", "Pile On (Common): your attacks deal 3% more damage for each harmful effect on the enemy, counting up to 3."],
       ],
+      foto: [g("warlock-spreading-word", "Kartu Spreading Word", "The Spreading Word card", 240), g("warlock-full-stop", "Kartu Full Stop", "The Full Stop card", 240)],
     }),
     b("Wand dan gear", "Wands and gear",
       "Warlock memakai wand. Cari yang menambah unholy damage dan max HP. Dua wand ini yang sudah terlihat di screenshot pemain.", "The Warlock uses wands. Look for unholy damage and max health. These are the two wands seen in player screenshots.", {
@@ -179,7 +201,7 @@ export const warlock = {
       "Dari channel questions dan builds di hari pertama.", "From the questions and builds channels on the first day.", {
       butir: [
         ["Faith atau Int? Faith. Lihat bagian bawah kartu skill-mu: tertulis Devout 100%, dan Devout naik dengan Faith.", "Faith or Int? Faith. Look at the bottom of your skill cards: they say Devout 100%, and Devout grows with Faith."],
-        ["Apakah holy damage menguatkan Warlock? Skill-nya unholy. Pakai gear yang tertulis unholy damage, seperti kedua wand di atas.", "Does holy damage help the Warlock? Its skills are unholy. Use gear that says unholy damage, like the two wands above."],
+        ["Apakah holy damage menguatkan Warlock? Skill-nya unholy. Pakai gear yang tertulis unholy damage, seperti kedua wand di atas. Pemain belum sepakat: satu penulis build bilang cincin holy tetap dihitung, yang lain menghindarinya.", "Does holy damage help the Warlock? Its skills are unholy. Use gear that says unholy damage, like the two wands above. Players disagree: one build's author says holy rings still count, another avoids them."],
         ["Warlock perlu dibuka? Tidak, ini class dasar. Yang harus dibuka cuma subclass-nya, Occultist.", "Do you need to unlock the Warlock? No, it is a base class. Only its subclass, the Occultist, has to be unlocked."],
         ["Kenapa bayanganku cepat hilang? Satu pukulan cukup untuk meledakkannya. Ambil Crowd of Shadows dan Walks Beside You supaya selalu ada gantinya.", "Why does my shadow vanish so fast? One hit is enough to burst it. Take Crowd of Shadows and Walks Beside You so you always have another."],
       ],
