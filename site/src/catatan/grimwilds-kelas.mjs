@@ -163,7 +163,7 @@ export const kelas = [
   halaman("Warlock", warlock, {
     kartu: t("Bersembunyi di balik bayangan dan mengutuk musuh lewat chant.", "Hides behind shadows and curses enemies with chants."),
     topik: t("Bayangan & Chant", "Shadows & Chants"),
-    ringkas: t("Build Warlock bayangan dan chant, solo dan party: semua skill, skill tree, urutan skill, stat, oath, boon, heirloom, dan gear.", "Warlock builds for shadows and chants: every skill, skill trees, skill order, stats, oaths, boons, heirlooms and gear."),
+    ringkas: t("Build Warlock bayangan dan chant: semua skill, skill tree, urutan skill, stat, oath, boon, heirloom, dan gear.", "Warlock builds for shadows and chants: every skill, skill trees, skill order, stats, oaths, boons, heirlooms and gear."),
     solo: t("Build bayangan, atau Malice dengan lifesteal. Lemah di awal, lalu jauh lebih kuat sesudah boon-nya terkumpul.", "The shadow build, or Malice with lifesteal. Weak early on, then much stronger once you have the boons."),
     party: t("Build chant, sebagai penyerang kedua yang melemahkan musuh.", "The chant build, as a second attacker who weakens enemies."),
     ras: t("Hellsworn untuk damage, Kitsune untuk bertahan.", "Hellsworn for damage, Kitsune to survive."),
