@@ -353,8 +353,9 @@ export default {
       "Sierra Buffalo's areas, the 4.0 events and rewards, pity rules, the Mechsuit, character builds, and when new codes appear.",
     ),
   },
-  diperbarui: "2027-01-01T14:05:00Z",
+  diperbarui: "2027-01-01T14:25:00Z",
   revisi: [
+    { waktu: "2027-01-01T14:25:00Z", di: ["panduan"], id: "Ditambah di halaman Mornye: urutan main tiap tim, waktu Tune Break, Echo sementara, Endstate Matrix, dan banner berikutnya. Dikoreksi: Reactor Husk memberi 10% Energy Regen, jadi dengan Discord kamu butuh 24,2% dari substat.", en: "Added to the Mornye page: turn order for each team, Tune Break timing, temporary Echoes, Endstate Matrix and future banners. Corrected: Reactor Husk gives 10% Energy Regen, so with Discord you need 24.2% from substats." },
     { waktu: "2027-01-01T14:05:00Z", di: ["panduan"], id: "Ditambah: halaman Lynae, berisi rotasi mudah, cara memilih Tune Rupture atau Tune Strain, tim dengan Mornye, pengganti, senjata murah, Echo, dan Resonance Chain.", en: "Added: a page for Lynae, with the easy rotation, how to choose Tune Rupture or Tune Strain, teams with Mornye, replacements, cheap weapons, Echoes and Resonance Chain." },
     { waktu: "2027-01-01T13:35:00Z", di: ["panduan"], id: "Ditambah: halaman Iuno, berisi cara memilih peran support atau DPS utama, rotasi mudah, tim untuk Jingran, Augusta, dan Lynae, senjata murah, Echo, dan Resonance Chain.", en: "Added: a page for Iuno, with how to choose between support and main DPS, the easy rotation, teams for Jingran, Augusta and Lynae, cheap weapons, Echoes and Resonance Chain." },
     { waktu: "2027-01-01T12:45:00Z", di: ["panduan"], id: "Ditambah: halaman Jingran, berisi apakah dia layak ditunggu, rotasi mudah dan alasannya, cara mencapai 50.000 HP, tim Iuno dan tim murah, senjata pengganti, dan Echo.", en: "Added: a page for Jingran, with whether he is worth waiting for, his easy rotation and why it works, how to reach 50,000 HP, the Iuno team and a cheap team, other weapons and Echoes." },

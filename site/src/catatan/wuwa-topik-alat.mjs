@@ -10,7 +10,7 @@ const G = "/assets/catatan/wuwa-topik", I = "/assets/catatan/wuwa-ikon";
 /** Animasi skill: [lebar, tinggi]. Tiap nama punya <nama>.mp4 dan <nama>.webp (gambar awalnya). */
 const KLIP = {
   "anna-pyre": [560, 304], "anna-eclipse": [560, 304], "anna-thorncage": [560, 304], "anna-crescent": [560, 304],
-  "mornye-intro": [560, 380], "mornye-forte": [548, 372], "mornye-skill": [560, 380], "mornye-liberation": [560, 380],
+  "mornye-intro": [560, 380], "mornye-forte": [548, 372], "mornye-skill": [560, 380], "mornye-liberation": [560, 380], "mornye-basic": [560, 380], "mornye-meriam": [560, 380], "mornye-outro": [560, 380],
   "aemeath-skill": [508, 344], "aemeath-forte": [508, 344], "aemeath-liberation": [508, 344],
   "denia-final-stagecraft": [506, 276], "denia-erosion": [506, 280], "denia-final-breakdown": [506, 276], "denia-banish": [506, 276],
   "qingxiao-heavy": [560, 308], "qingxiao-transcendence": [520, 286], "qingxiao-reckoning": [520, 286], "qingxiao-liberation": [560, 308],
@@ -30,12 +30,13 @@ export const n = (id, en) => ({ id, en });
 export const v = (nama, id, en) => ({ src: `${G}/${nama}.webp`, video: `${G}/${nama}.mp4`, lebar: KLIP[nama][0], tinggi: KLIP[nama][1], id, en, penuh: KLIP[nama][0] });
 /** Key art satu versi, gambar yang sama dengan halaman Update. */
 export const seni = (berkas, id, en) => ({ src: `/assets/catatan/wuwa/${berkas}.webp`, lebar: 768, tinggi: 432, id, en, penuh: 480 });
-/** Potongan layar game untuk event dadu (wuwa-dadu.mjs) dan Endstate Matrix (wuwa-matrix.mjs), dari gambar yang dibagikan pemain di Discord resminya, tanpa nama dan User ID: [lebar, tinggi, paling lebar tampil]. */
+/** Potongan layar game untuk event dadu (wuwa-dadu.mjs) dan Endstate Matrix (wuwa-matrix.mjs), dari gambar yang dibagikan pemain di Discord resminya, tanpa nama dan User ID. "mornye-foto" dari Resonator Review resminya (6026): [lebar, tinggi, paling lebar tampil]. */
 export const LAYAR = {
   "dadu-skor": [420, 575, 300], "dadu-skor-ensemble": [420, 600, 300], "dadu-pasangan": [480, 452, 340], "dadu-fate-level": [760, 386, 620], "dadu-resound": [560, 457, 440], "dadu-deep-combo": [560, 447, 440],
   "dadu-preset-ensemble": [640, 173, 560], "dadu-preset-elixir": [640, 170, 560], "dadu-startrace": [420, 363, 300], "dadu-rose-salt": [420, 294, 300], "dadu-upheaval": [640, 258, 520],
   "matriks-hasil": [760, 323, 680], "matriks-musuh": [560, 127, 560], "matriks-tugas": [700, 381, 620], "matriks-hadiah": [760, 65, 680], "matriks-support": [560, 477, 440],
   "matriks-tune": [420, 652, 300], "matriks-vigor": [432, 388, 360], "matriks-panah": [426, 252, 360],
+  "mornye-foto": [760, 401, 560],
 };
 export const layar = (nama, id, en) => ({ src: `${G}/${nama}.webp`, lebar: LAYAR[nama][0], tinggi: LAYAR[nama][1], id, en, penuh: LAYAR[nama][2] });
 /** Senjata khas, dari gambar banner resminya: [nama, tinggi gambar]. */

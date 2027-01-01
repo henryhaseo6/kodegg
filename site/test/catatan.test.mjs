@@ -1096,7 +1096,7 @@ test("Wuthering Waves: halaman topik, gambar dan animasinya pas, angkanya sama d
   assert.ok(!foto.some((f) => /Lucy|Rebecca/.test(f.en)));
   assert.deepEqual(readdirSync(berkas("/assets/catatan/wuwa-topik/")).sort(), [...animasi.flatMap((x) => [`${x}.mp4`, `${x}.webp`]), ...Object.keys(SENJATA_BESAR).map((x) => senjata(x, "", "").src.split("/").at(-1)), ...Object.keys(LAYAR).map((x) => `${x}.webp`), ...slug.flatMap((x) => [`atas-${x}.webp`, `kartu-${x}.webp`])].sort(), "tak ada gambar yatim");
   assert.equal(new Set(foto.filter((f) => f.src.includes("/senjata-")).map((f) => f.src)).size, Object.keys(SENJATA_BESAR).length);
-  assert.equal(new Set(foto.filter((f) => !f.video && /\/(dadu|matriks)-/.test(f.src)).map((f) => f.src)).size, Object.keys(LAYAR).length);
+  assert.equal(new Set(foto.filter((f) => !f.video && /\/(dadu|matriks)-|\/mornye-foto/.test(f.src)).map((f) => f.src)).size, Object.keys(LAYAR).length);
 });
 
 test("Wuthering Waves: ikon halaman topik ada berkasnya, dipakai semua, jumlahnya pas dengan butirnya, dan tidak memajang karakter kolaborasi", async () => {
