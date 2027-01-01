@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T05:57:20.517Z",
+ "updatedAt": "2027-01-01T07:05:33.757Z",
  "v": 1,
  "versi": 1,
  "temuan": [
@@ -50,91 +50,9 @@
      "alasan": "Catatan bilang Bon ganti target tiap 3 detik, tapi pengumuman ini menyebut sekarang Bon fokus satu target selama 6 detik."
     }
    ]
-  },
-  {
-   "id": "1588390702252032051",
-   "game": "grimwilds",
-   "waktu": "2026-12-31T22:14:28.392Z",
-   "url": "https://discord.com/channels/1487106852025270385/1581342366084767794/1588319458236301429",
-   "poin": [
-    {
-     "no": "angka10.ket",
-     "bagian": "Build Soulwarden",
-     "teks": "Subclass Wizard yang bertarung lewat dua summon, Soul Knight dan Heavy Bow Marksman. Dasarnya Soulwarden 101 karya sailzers (6 Desember), diperbarui dengan jawaban penulisnya dan pemain senior di utas yang sama sampai 27 Desember, termasuk urutan skill tree baru dari penulisnya, 19 Desember.",
-     "jenis": "berubah",
-     "kutipan": "Grave Warden: replaces the Soulwarden.",
-     "alasan": "Catatan masih menyebut Soulwarden sebagai class yang aktif, padahal pengumuman ini menggantinya dengan Grave Warden."
-    },
-    {
-     "no": "angka8.25",
-     "bagian": "Build Stormslinger",
-     "teks": "Kelemahan yang perlu diingat: Tidak ada skill yang bisa menarget musuh Shrouded, cuma counter Live Wire yang mengenainya. Pukulan pertama tiap turn dari musuh dengan Tithing mengambil satu buff atau 6 mana, dan semuanya kembali kalau musuh itu mati. Lintah menghabiskan lifesteal-mu. Hindari keduanya di awal. Waktu melawan boss pembuka class ini, putuskan langkahmu sebelum giliranmu tiba: menunggu sekitar 3 detik saja bisa membuatmu langsung mati.",
-     "jenis": "berubah",
-     "kutipan": "A new Vengeful replaces Shrouded.",
-     "alasan": "Catatan bilang musuh Shrouded cuma bisa kena counter Live Wire, tapi affix Shrouded sekarang sudah diganti Vengeful."
-    },
-    {
-     "no": "angka22.12",
-     "bagian": "Tips tiap boss dari pemain",
-     "teks": "Dread Ward: Mulai sekitar Dread 50, boss memasang ward di kisaran 66% dan 33% HP. Dua pemain lain menyebut tiap 25%. Ward itu menghapus semua debuff, termasuk Witchburn, Soul Chain, dan Haunt. Habiskan stack-mu tepat sebelum batas itu, dan simpan Piercing Strikes, boon yang membuat pukulan fisikmu mengabaikan 25% ward dan block.",
-     "jenis": "berubah",
-     "kutipan": "Dread Ward now halves Marks and Witchburn instead of clearing them",
-     "alasan": "Catatan bilang Dread Ward menghapus debuff seperti Witchburn, tapi sekarang Dread Ward cuma memotong separuh Witchburn."
-    },
-    {
-     "no": "angka26.2",
-     "bagian": "Cara membuka subclass",
-     "teks": "Soulwarden (Wizard): Capai Hollow, lalu kalahkan Barrow King di Sunken Barrow. Titik itu tidak selalu muncul di peta. Pertarungannya termasuk mudah.",
-     "jenis": "berubah",
-     "kutipan": "Barrow King: has been removed and replaced with an entirely new boss/encounter",
-     "alasan": "Catatan menyuruh kalahkan Barrow King untuk membuka Soulwarden, padahal Barrow King sudah dihapus dan diganti encounter baru."
-    }
-   ]
-  },
-  {
-   "id": "1588390823123230753",
-   "game": "grimwilds",
-   "waktu": "2027-01-01T02:35:14.156Z",
-   "url": "https://discord.com/channels/1487106852025270385/1581342366084767794/1588385081326829780",
-   "poin": [
-    {
-     "no": "angka22.12",
-     "bagian": "Tips tiap boss dari pemain",
-     "teks": "Dread Ward: Mulai sekitar Dread 50, boss memasang ward di kisaran 66% dan 33% HP. Dua pemain lain menyebut tiap 25%. Ward itu menghapus semua debuff, termasuk Witchburn, Soul Chain, dan Haunt. Habiskan stack-mu tepat sebelum batas itu, dan simpan Piercing Strikes, boon yang membuat pukulan fisikmu mengabaikan 25% ward dan block.",
-     "jenis": "berubah",
-     "kutipan": "Dread Ward only halves Bleed stacks instead of clearing them",
-     "alasan": "Catatan bilang Dread Ward menghapus semua debuff, termasuk Bleed, tapi sekarang Bleed cuma dipotong separuh stack-nya."
-    }
-   ]
-  },
-  {
-   "id": "1588425120953663580",
-   "game": "the-phone",
-   "waktu": "2027-01-01T05:10:42.418Z",
-   "url": "https://discord.com/channels/1531160030081191958/1569594057108226089/1588424206893187267",
-   "poin": [
-    {
-     "no": "mendatang1",
-     "bagian": "Yang akan datang",
-     "teks": "Season 2 dan kode 12 jam, mulai 1 Januari pukul 12.00 WIB — Kode THEPHONE2027 cuma bisa ditukar sejak jam itu sampai 2 Januari pukul 00.00 WIB. Hadiahnya kursi dan judul khusus Tahun Baru.",
-     "jenis": "berubah",
-     "kutipan": "The update will still be out 1 January 2027 06:00 UTC",
-     "alasan": "Catatan bilang Season 2 dan kode mulai 1 Januari pukul 12.00 WIB, tapi pengumuman ini menyebut update keluar 06:00 UTC, yaitu 13.00 WIB."
-    },
-    {
-     "no": "ditolak",
-     "bagian": "Kalau kodenya ditolak",
-     "teks": "THEPHONE2027 cuma berlaku 12 jam, dari 1 Januari pukul 12.00 WIB sampai 2 Januari pukul 00.00 WIB. Untuk kode yang lebih lama, pemilik server menulis pada pertengahan Desember bahwa 10KLIKES satu-satunya yang masih bisa dipakai, jadi 8KLIKES, 4KLIKES, 3KLIKES, dan BLACKFRIDAY sudah mati.",
-     "jenis": "berubah",
-     "kutipan": "everyone will still get the code and update at Midnight CST",
-     "alasan": "Catatan bilang kode THEPHONE2027 mulai 1 Januari pukul 12.00 WIB, sedangkan pengumuman ini menyebut kode dibagikan tengah malam CST, yaitu 13.00 WIB."
-    }
-   ]
   }
  ],
  "dibaca": {
-  "1585185481644179487": "f8fc6101100e",
-  "1585188157727711364": "09cac1cf10d8",
   "1585204459670343681": "f908473491d1",
   "1585206459942043730": "274a42878b91",
   "1585215208341766176": "939669504980",
@@ -1251,6 +1169,14 @@
   "1588425120953663580": "12143a406e80",
   "1588432326235529278": "b0df5f3a6ab0",
   "1588432351048765491": "52819955d876",
-  "1588432235978035201": "6916ef8759ac"
+  "1588432235978035201": "6916ef8759ac",
+  "1588447983446528123": "be51bd710a86",
+  "1588444331851784353": "c79418047d4c",
+  "1588444560739278858": "b91751ea96a6",
+  "1588441964821483572": "572e5da01733",
+  "1588449556297949368": "5c240a4213ec",
+  "1588440327205687359": "5c4821d2b2f7",
+  "1588446841874288661": "baead47e7cba",
+  "1588446872538849452": "74f07a44f78e"
  }
 }

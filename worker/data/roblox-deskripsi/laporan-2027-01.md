@@ -98,3 +98,17 @@ Kode:
 - **KennyClaus** — hadiah: 1K Snowballs, 5 Lucky Spins — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
 Catatan AI: Kelima kode diambil dari daftar CODES dengan format KODE: hadiah.
 
+## 2027-01-01 07:05 UTC — API (claude-haiku-5-5)
+Dibaca 1 deskripsi · 1 kode · 1 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **HappyNewYears** · Pixel Smash — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### Pixel Smash · 1031 pemain · [deskripsi](https://www.roblox.com/games/136156773542124/)
+Versi 2027-01-01 06:53 UTC · berubah +1/−2 baris
+  + `🎉CODE: HappyNewYears for 2,500 coins + 5 free pack!`
+  − `🎉CODE: 5KLIKES for 1,500 coins + 2 free pack!`
+  − `🎉CODE: MERRYCHRISTMAS for 3,500 coins + 5 free pack!`
+Kode:
+- BARU · **HappyNewYears** — hadiah: 2,500 coins + 5 free pack — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
