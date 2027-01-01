@@ -6,6 +6,7 @@
 // 28 Des 2026: event Pecah Garam, Mesin Emas, Jaring Pelangi, dan hotfix-nya dari #update-pembaruan; cara mainnya (balut garam, panggang) dari bagian Thailand di pengumuman kode KAPONG.
 // 1 Jan 2027 (jam Thailand): update Tahun Baru, gacha Paus Kecil, dan Jaring Pelangi yang diubah, dari #update-pembaruan (31 Des 16.22 dan 17.55 UTC, rinciannya dari
 // bagian Thailand), serta event resminya di Roblox. Kalimat developer soal Robux di gacha tidak ditulis.
+// 1 Jan 2027 11.57 UTC: ikan Pulau Hati Zamrud, hias perahu, mesin bensin koin, dan lumba-lumba pink dari #update-pembaruan (rinciannya dari bagian Thailand).
 // Jam Thailand = WIB (UTC+7). Gambar & peta milik developer tak diunggah.
 
 export default {
@@ -21,8 +22,9 @@ export default {
       en: "Which seeds pay off fastest, what each raft level gives you, and how to chase the legendary fish.",
     },
   },
-  diperbarui: "2027-01-01T05:27:00Z",
+  diperbarui: "2027-01-01T12:23:00Z",
   revisi: [
+    { waktu: "2027-01-01T12:23:00Z", di: ["panduan"], id: "Ditambah: 14 ikan baru di Pulau Hati Zamrud, cara menghias perahu, mesin bensin koin, dan lumba-lumba pink.", en: "Added: 14 new fish at Emerald Heart Isle, how to decorate your boat, the coin fuel kiosk, and the pink dolphin." },
     { waktu: "2027-01-01T05:27:00Z", di: ["panduan", "update"], id: "Ditambah: gacha Paus Kecil, Pulau Hati Zamrud, tuk-tuk, dan isi Jaring Pelangi yang diubah pada 1 Januari.", en: "Added: the Little Whale Gacha, Emerald Heart Isle, the tuk-tuk, and the Rainbow Net prizes changed on 1 January." },
     { waktu: "2026-12-31T15:57:00Z", di: ["update"], id: "Dibetulkan: event Natal ditutup tengah malam sesudah 31 Desember, bukan pukul 20:00 WIB. Kotak yang belum dibuka tidak hilang.", en: "Corrected: the Christmas event closes at midnight after 31 December, not at 20:00 Thai time. Unopened boxes do not disappear." },
     { waktu: "2026-12-29T15:23:00Z", di: ["panduan"], id: "Ditambah: Jaring Pelangi sekarang bisa dipakai 100 kali sehari dan koinnya bisa disimpan sampai 75.000.", en: "Added: the Rainbow Net now allows 100 draws a day and the coin bag holds up to 75,000." },
@@ -33,11 +35,6 @@ export default {
     en: "Native Southerner (คนใต้เนทีฟ) is a Thai-made Roblox game about life in a sea village: fishing, growing durians, trading, and upgrading your raft. After a beta on 22–27 November, it officially opened on 29 November 2026. The developer often gives out codes when visits or player counts hit a new milestone, and recent announcements also come in English.",
   },
   mendatang: [
-    {
-      sampai: "2027-01-02T17:00:00Z",
-      id: ["Hias perahu, 2 Januari", "Menurut developer, perahu Hua Thong dan เรือพีท bisa dihias penuh mulai hari itu. Jamnya tidak disebut."],
-      en: ["Boat decorating, 2 January", "The developer says the Hua Thong boat and the เรือพีท can be fully decorated from that day. No time was given."],
-    },
     {
       sampai: "2027-01-04T17:00:00Z",
       id: ["Event Pecah Garam sampai akhir 4 Januari", "Pancing ikan di laut, pecahkan garamnya, dan semoga dapat ikan emas. Tempatnya terlihat di peta."],
@@ -70,8 +67,11 @@ export default {
         { nama: { id: "Tiket & kartu ×2", en: "Tickets & ×2 cards" }, id: "Hadiahnya tersimpan di tas, dan waktunya baru jalan saat dipakai. Setelah itu waktunya terus jalan walaupun kamu keluar dari game. Jadi tukar kodenya sekarang, lalu pakai saat siap main lama.", en: "They stay in your bag, and the timer starts when you use them. After that it keeps running even if you leave the game. So redeem the code now and use the items when you can play for a while." },
         { nama: { id: "Kartu Darat & Laut", en: "Land & Sea cards" }, id: "Kartu Darat ×2 menggandakan harga jual durian, buah, getah karet, dan sayur. Kartu Laut ×2 untuk semua ikan dan kepiting.", en: "The Land ×2 card doubles what you earn from durians, fruit, rubber, and vegetables. The Sea ×2 card does the same for all fish and crabs." },
         { nama: { id: "Misi isi bensin", en: "Fuel quest" }, id: "Isi minimal 1 liter di pom bensin. Kalau tangki hampir penuh, jalan dulu sebentar. Botol bensin belum terhitung.", en: "Put in at least 1 liter at a pump. If your tank is almost full, drive around first. Fuel bottles don't count yet." },
-        { nama: { id: "Perahu cumi", en: "Squid boat" }, id: "Perahu Lv4 untuk menangkap cumi pada malam hari. Petinya muat 65 ekor, dan bisa mengikat 12 ikan besar. Syaratnya Lahir Kembali 1 kali dan rakit Lv5.", en: "A Lv4 boat for catching squid at night. Its crate holds 65, and it can tie up 12 big fish. You need 1 rebirth and a Lv5 raft." },
-        { nama: { id: "Pulau Hati Zamrud", en: "Emerald Heart Isle" }, id: "Pulau baru sejak update Tahun Baru, dengan pantai pasir, titik pandang, dan tempat foto. Kamu sudah bisa memancing di sana, tapi ikan baru dan halaman buku ikannya menyusul di update berikutnya.", en: "A new island since the New Year update, with a sandy beach, a viewpoint and a photo spot. You can already fish there, but its new fish and fish book page come in the next update." },
+        { nama: { id: "Perahu cumi", en: "Squid boat" }, id: "Perahu Lv4 untuk menangkap cumi pada malam hari. Petinya muat 65 ekor, dan bisa mengikat 12 ikan besar. Syaratnya Lahir Kembali 1 kali dan rakit Lv5. Jaringnya sekarang naik sendiri, tapi kalau kamu tarik sendiri cuminya sedikit lebih banyak.", en: "A Lv4 boat for catching squid at night. Its crate holds 65, and it can tie up 12 big fish. You need 1 rebirth and a Lv5 raft. The net now comes up by itself, but pulling it yourself gives a little more squid." },
+        { nama: { id: "Hias perahu", en: "Decorating your boat" }, id: "Bawa perahumu ke bengkel perahu untuk mengganti mesin, memasang komponen, dan memilih warna. Perahunya jadi lebih cepat.", en: "Take your boat to the boat yard to change the engine, fit parts and pick colours. It makes the boat faster." },
+        { nama: { id: "Mesin bensin koin", en: "Coin fuel kiosk" }, id: "Ada di sebelah kantor polisi. Pilih jumlah uang, ambil selang, lalu isi sendiri.", en: "It is next to the police station. Pick an amount, grab the hose and fill up." },
+        { nama: { id: "Lumba-lumba pink", en: "Pink dolphin" }, id: "Kalau ia berenang mendekati perahumu, pemilik perahu dapat hoki tambahan selama ia ada di sana.", en: "When it swims up to your boat, the boat's owner gets extra luck while it stays." },
+        { nama: { id: "Pulau Hati Zamrud", en: "Emerald Heart Isle" }, id: "Pulau baru sejak update Tahun Baru, dengan pantai pasir, titik pandang, dan tempat foto. Di sana ada 14 ikan baru dengan halaman sendiri di buku ikan, dan bisa dipancing sendiri atau dengan tiket auto. Kalau ada perahu parkir di pintu masuknya, terobos saja.", en: "A new island since the New Year update, with a sandy beach, a viewpoint and a photo spot. It has 14 new fish with their own page in the fish book, and you can catch them yourself or with an auto-fishing ticket. If a boat is parked at the entrance, just sail through it." },
         { nama: { id: "Tuk-tuk", en: "Tuk-tuk" }, id: "Hadiah login hari ke-14, dan jadi milikmu selamanya. Truk tani sekarang bisa dibeli di bengkel.", en: "The login reward for 14 days, and it is yours for good. The farm truck can now be bought at the garage." },
       ],
     },
@@ -186,6 +186,11 @@ export default {
     en: ["Summarised from the news and update channels on the", "official Native Southerner Discord"],
   },
   update: [
+    { waktu: "2027-01-01T11:57:04Z", besar: true, kode: [], url: "https://discord.com/channels/1570993525959565333/1574132486311645345/1588526474296696863", rincian: {
+        id: ["Pulau Hati Zamrud: 14 ikan baru dengan halaman sendiri di buku ikan, dan perahu yang parkir di pintu masuk bisa ditembus", "Bengkel perahu: mesin, komponen, dan warna baru. Perahu jadi lebih cepat, dan suara tiap mesin berbeda", "Mesin bensin koin: di sebelah kantor polisi, isi sendiri sesuai jumlah uang yang dipilih", "Lumba-lumba pink: pemilik perahu yang didekatinya dapat hoki tambahan", "Perahu cumi: jaringnya naik sendiri, tapi menariknya sendiri memberi sedikit lebih banyak cumi", "Pecah Garam: semua pemain melihat peringkat aslinya", "Perbaikan: tidak bisa masuk sesudah rakit yang penuh hiasan naik ke Lv9. Kalau macet di layar memuat data, game sekarang menyuruhmu masuk lagi. Kotak Natal yang tersisa bisa dibuka dari tas"],
+        en: ["Emerald Heart Isle: 14 new fish with their own page in the fish book, and boats parked at the entrance no longer block you", "Boat yard: new engines, parts and colours. Your boat gets faster, and each engine sounds different", "Coin fuel kiosk: next to the police station, fill up yourself for the amount you pick", "Pink dolphin: the owner of the boat it swims up to gets extra luck", "Squid boat: the net comes up by itself, but pulling it yourself gives a little more squid", "Salt Smash: every player sees their real rank", "Fixed: not being able to join after a heavily decorated raft went up to Lv9. If you get stuck on the loading screen, the game now lets you rejoin. Leftover Christmas boxes open from your bag"] },
+      id: ["Update 1 Januari: ikan baru dan hias perahu", "Ikan Pulau Hati Zamrud yang dijanjikan di update Tahun Baru sudah masuk, dan perahu sekarang bisa dihias."],
+      en: ["1 January update: new fish and boat decorating", "The Emerald Heart Isle fish promised in the New Year update are in, and boats can now be decorated."] },
     { waktu: "2026-12-31T17:55:18Z", besar: true, kode: [], url: "https://discord.com/channels/1570993525959565333/1574132486311645345/1588254236741992603", rincian: {
         id: ["Kapsul: 1 untuk 20 menit online, 2 dari tiap misi harian, dan 3 di tiap jam hadiah pukul 12:00, 17:00, dan 19:00", "Jaring Pelangi: pakan ikan berkurang, ada jaminan untuk hiasan rakit, baju, dan skin senjata, serta 14 hadiah bermodel baru. Ini versi terakhirnya, sampai 31 Januari", "Kotak Surat: hadiah Tahun Baru", "Hoki: x3 sepanjang 1 Januari", "Kendaraan: tuk-tuk permanen untuk login 14 hari, dan truk tani dijual di bengkel", "Perbaikan: memakai dan melepas barang dari Jaring Pelangi, gapura yang menghalangi jalan ke rakit Lv11 sampai Lv15, dan tombol ponsel yang bergeser atau hilang"],
         en: ["Capsules: 1 for 20 minutes online, 2 from each daily mission, and 3 at each gift hour at 12:00, 17:00 and 19:00 Thai time", "Rainbow Net: less fish feed, a guarantee for raft decor, outfits and gun skins, and 14 remodelled prizes. This is its final version, until 31 January", "Mailbox: a New Year gift", "Luck: x3 all day on 1 January", "Vehicles: a permanent tuk-tuk for logging in 14 days, and the farm truck is sold at the garage", "Fixed: putting on and taking off items from the Rainbow Net, archways blocking the way to Lv11 to Lv15 rafts, and phone buttons that moved or vanished"] },
