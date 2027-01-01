@@ -1,84 +1,6 @@
 {
  "v": 1,
  "game": {
-  "mobile:r1999": {
-   "nama": "Reverse: 1999",
-   "slug": "reverse-1999",
-   "pemain": 0,
-   "jenis": "baru",
-   "sejak": "2027-01-01T17:08:03.514Z",
-   "kode": [
-    {
-     "code": "SilverJubilee",
-     "reward": "Clear Drop ×30 · Jar of Picrasma Candy ×1 · Sharpodonty ×20000 · Enlighten II ×10",
-     "endsAt": "2027-01-09T04:59:59.000Z",
-     "baru": true,
-     "s": "5702c7e692",
-     "bukti": {
-      "sumber": [
-       "wiki"
-      ],
-      "hadiahSumber": "Clear Drop ×30 · Jar of Picrasma Candy ×1 · Sharpodonty ×20000 · Enlighten II ×10",
-      "resmi": []
-     }
-    },
-    {
-     "code": "TheFirstChiming",
-     "reward": "a total of Clear Drop×90 and more (all three codes)",
-     "endsAt": "2027-01-03T10:00:00Z",
-     "s": "4f767b82e3",
-     "putusan": "ok"
-    },
-    {
-     "code": "CheersToCreators",
-     "reward": "a total of Clear Drop×90 and more (all three codes)",
-     "endsAt": "2027-01-03T10:00:00Z",
-     "s": "e6b87c0242",
-     "putusan": "ok"
-    },
-    {
-     "code": "HappyNewYear2027",
-     "reward": "a total of Clear Drop×90 and more (all three codes)",
-     "endsAt": "2027-01-03T10:00:00Z",
-     "s": "aa3169601f",
-     "putusan": "ok"
-    },
-    {
-     "code": "LegendoftheGrail",
-     "reward": "Clear Drop ×30 · Fine Insight Package ×2 · Enlighten III ×3 · Sharpodonty ×20000",
-     "endsAt": "2027-01-26T04:59:59.000Z",
-     "s": "a1713f7711",
-     "putusan": "ok"
-    },
-    {
-     "code": "5YRBRF9",
-     "reward": "Dust ×19,999 · Sharpodonty ×19,999 · Fine Insight Package ×3",
-     "s": "47ba750496",
-     "putusan": "ok"
-    },
-    {
-     "code": "1999GIFT",
-     "reward": "Clear Drop ×50 · Dust ×19,999",
-     "s": "66c295d91d",
-     "putusan": "ok"
-    },
-    {
-     "code": "GachaGaming1999",
-     "reward": "Picrasma Candy ×1 · Fine Insight Casket ×1 · Enlighten II ×5 · Dust ×15000 · Moment of Dissonance ×3",
-     "s": "11b60fe0cf",
-     "putusan": "ok"
-    }
-   ],
-   "titip": [
-    {
-     "code": "SilverJubilee",
-     "game": "r1999",
-     "gameName": "Reverse: 1999",
-     "reward": "Clear Drop ×30 · Jar of Picrasma Candy ×1 · Sharpodonty ×20000 · Enlighten II ×10",
-     "endsAt": "2027-01-09T04:59:59.000Z"
-    }
-   ]
-  },
   "roblox:throw-powers-for-superheroes": {
    "nama": "Throw Powers for Superheroes",
    "slug": "throw-powers-for-superheroes",
@@ -92,15 +14,7 @@
      "baru": true,
      "resmi": true,
      "s": "bb032c5957",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "deskripsi game di Roblox",
-        "teks": "⚡ Welcome to Throw Powers for Heroes!\n\nCodes: INVASION2; LANTERNxSYMBIOTE; DUNGEONISCOMING.\n\nHow to Play:\n💥 Throw powers as far as you can\n🦸 Attract and collect heroes from different zones\n💰 Earn money from your heroes\n🔥 Buy stronger powers to attract rarer heroes\n💪 Train on training bars to gain Throw Power…"
-       }
-      ]
-     }
+     "putusan": "ok"
     },
     {
      "code": "LANTERNxSYMBIOTE",
@@ -108,15 +22,7 @@
      "baru": true,
      "resmi": true,
      "s": "3879bbbcdd",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "deskripsi game di Roblox",
-        "teks": "⚡ Welcome to Throw Powers for Heroes!\n\nCodes: INVASION2; LANTERNxSYMBIOTE; DUNGEONISCOMING.\n\nHow to Play:\n💥 Throw powers as far as you can\n🦸 Attract and collect heroes from different zones\n💰 Earn money from your heroes\n🔥 Buy stronger powers to attract rarer heroes\n💪 Train on training bars to gain Throw Power\n🌌 Reach new zones…"
-       }
-      ]
-     }
+     "putusan": "ok"
     },
     {
      "code": "DUNGEONISCOMING",
@@ -124,15 +30,7 @@
      "baru": true,
      "resmi": true,
      "s": "cfd9973ed7",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "deskripsi game di Roblox",
-        "teks": "⚡ Welcome to Throw Powers for Heroes!\n\nCodes: INVASION2; LANTERNxSYMBIOTE; DUNGEONISCOMING.\n\nHow to Play:\n💥 Throw powers as far as you can\n🦸 Attract and collect heroes from different zones\n💰 Earn money from your heroes\n🔥 Buy stronger powers to attract rarer heroes\n💪 Train on training bars to gain Throw Power\n🌌 Reach new zones with stronger an…"
-       }
-      ]
-     }
+     "putusan": "ok"
     }
    ],
    "titip": [
@@ -159,68 +57,241 @@
     }
    ]
   },
-  "roblox:rise-piece": {
-   "nama": "Rise Piece",
-   "slug": "rise-piece",
-   "pemain": 2194,
-   "jenis": "susulan",
-   "sejak": "2027-01-01T17:08:03.514Z",
+  "roblox:get-a-grip": {
+   "nama": "Get A Grip",
+   "slug": "get-a-grip",
+   "pemain": 3049,
+   "jenis": "baru",
+   "sejak": "2027-01-01T17:28:43.176Z",
    "kode": [
     {
-     "code": "500CCU",
+     "code": "APARTMENTS",
+     "reward": "1,000 Cash",
+     "baru": true,
+     "resmi": true,
+     "s": "e1cf91849c",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "Intermediate Studios #codes",
+        "waktu": "2027-01-01T17:11:30.335Z",
+        "url": "https://discord.com/channels/962331206509281310/1564579651710619688/1588605601804713985",
+        "teks": "- APARTMENTS"
+       },
+       {
+        "asal": "Intermediate Studios #game-updates",
+        "waktu": "2027-01-01T17:11:01.778Z",
+        "url": "https://discord.com/channels/962331206509281310/1560314485917614150/1588605482027974677",
+        "teks": "# APARTMENTS UPDATE [ 01.01.2027 ]\n\nHappy New Year from the Get A Grip team!\nThis update is all about apartments. Buy your own place, furnish it how you want and let your friends in.\n\n## New Content\n### [ Apartments ]\n`- Apartment near spawn for 15,000 Cash, house in the…"
+       }
+      ]
+     }
+    },
+    {
+     "code": "CHRISTMAS",
+     "reward": "1,000 Cash",
+     "resmi": true,
+     "s": "47abd8ea88",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "Intermediate Studios #game-updates (dimasukkan manual)",
+        "waktu": "2026-12-23T23:54:25Z",
+        "url": "https://discord.com/channels/962331206509281310/1560314485917614150/1585445508200009809",
+        "teks": "Christmas Update Part 2\n`CHRISTMAS` - 1,000 Cash"
+       },
+       {
+        "asal": "Intermediate Studios #game-updates",
+        "waktu": "2027-01-01T17:11:01.778Z",
+        "url": "https://discord.com/channels/962331206509281310/1560314485917614150/1588605482027974677",
+        "teks": "…# [ Bunkers ]\n`- Reworked bunkers with more space, new rooms and new crate spots`\n`- Second bunker: bolt cutters for the main door, crowbar for the vent`\n\n## Changes\n### [ World ]\n`- Day and night are longer, 10 minutes each`\n`- New sunrise and sunset`\n`- The Christmas train is gone until next winter`\n### [ Trains & Trams ]\n`- Trams have doors now`\n`- Many trains show where they are going`\n`- Train doors move and sound more realistic`\n### [ Items ]\n`- PU-1, PU-2 and PU-4 work in G mode`\n`- New PU-2 animations`\n`- Your headl…"
+       }
+      ]
+     }
+    }
+   ],
+   "titip": [
+    {
+     "code": "APARTMENTS",
+     "reward": "1,000 Cash",
+     "sejak": "2027-01-01T17:11:30.335Z",
+     "resmi": true,
+     "date": "2027-01-01T17:11:30.335Z"
+    }
+   ]
+  },
+  "roblox:tr-legacy": {
+   "nama": "TR Legacy",
+   "slug": "tr-legacy",
+   "pemain": 1685,
+   "jenis": "baru",
+   "sejak": "2027-01-01T17:28:43.176Z",
+   "kode": [
+    {
+     "code": "JAWDROP130K",
      "reward": null,
-     "s": "c68a5a3747",
+     "baru": true,
+     "resmi": true,
+     "s": "d68536aa35",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "…Explore a detailed open world\n📦Complete delivery jobs for cash\n🏆Earn badges & climb leaderboards\n💰Build your collection and progress\n👥Ride and race with friends\n🌧️Dynamic weather, night riding & more\n\nJoin the group to get 30% extra cash!\n\nCurrent code : JAWDROP130K\n🎁 Next code at 135,000 Likes!\n\nControls:\n• V — Toggle Camera\n• Shift — Handbrake\n• Q / E — Shift Down / Up\n• M — Toggle Transmission\n• Shift + P — Custom Freecam\n• T — Wheelie\n\nReleased : July 11th, 2026"
+       }
+      ]
+     }
+    },
+    {
+     "code": "MAMAMIA120K",
+     "reward": null,
+     "s": "5df0da6298",
      "bukti": {
       "sumber": [
-       "Roblox Den"
+       "RoCodes.gg"
       ],
       "resmi": []
      }
     },
     {
-     "code": "ShadowV2Limited",
+     "code": "GASSTATION",
      "reward": null,
-     "s": "3cf76699e0",
+     "s": "327a990c9f",
      "bukti": {
       "sumber": [
-       "Roblox Den"
+       "RoCodes.gg"
       ],
       "resmi": []
      }
     },
     {
-     "code": "Update10",
-     "reward": "100,000 Zenis and 200 Trait Rerolls",
-     "s": "eeedc75c9e",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "100,000 Zenis and 200 Trait Rerolls",
-      "resmi": []
-     }
-    },
-    {
-     "code": "500kVisits",
+     "code": "BTTRBURNOUTS",
      "reward": null,
-     "s": "06e065f384",
+     "s": "6f6a4e5a7a",
      "bukti": {
       "sumber": [
-       "Roblox Den"
+       "RoCodes.gg"
       ],
       "resmi": []
      }
     },
     {
-     "code": "ShadowRerun",
+     "code": "ABSOLUTELYNUTS70M",
      "reward": null,
-     "s": "56c53df630",
+     "s": "7749edf3fd",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "resmi": []
+     }
+    },
+    {
+     "code": "YOUGUYS6M",
+     "reward": null,
+     "s": "597a851282",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "resmi": []
+     }
+    },
+    {
+     "code": "NOWAY115K",
+     "reward": "60K RM and 1.5K XP",
+     "s": "06dc3919b6",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg",
+       "Roblox Den"
+      ],
+      "hadiahSumber": "60K RM and 1.5K XP",
+      "resmi": []
+     }
+    },
+    {
+     "code": "TRLEGACYOFFICIAL",
+     "reward": "1.5x Cash Boost (15 Minutes)",
+     "s": "275c485a49",
      "bukti": {
       "sumber": [
        "Roblox Den"
       ],
+      "hadiahSumber": "1.5x Cash Boost (15 Minutes)",
       "resmi": []
      }
+    },
+    {
+     "code": "SHADOW2",
+     "reward": "1.5x Cash Boost (15 Minutes)",
+     "s": "c09db2957e",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "1.5x Cash Boost (15 Minutes)",
+      "resmi": []
+     }
+    }
+   ],
+   "titip": [
+    {
+     "code": "JAWDROP130K",
+     "reward": "",
+     "firstSeenAt": "2027-01-01T17:23:13.031Z",
+     "resmi": true,
+     "date": "2027-01-01T17:23:13.031Z"
+    }
+   ]
+  },
+  "roblox:tukang-parkir-simulator": {
+   "nama": "Tukang Parkir Simulator",
+   "slug": "tukang-parkir-simulator",
+   "pemain": 623,
+   "jenis": "baru",
+   "sejak": "2027-01-01T17:28:43.176Z",
+   "kode": [
+    {
+     "code": "2099",
+     "reward": null,
+     "baru": true,
+     "resmi": true,
+     "s": "4258bc9aed",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "🚀 ZONE 8 IS NOW OUT: Jakarta 2099!\n\n🤑 NEW CODE : 2099 🤑\n\n🆕 LATEST UPDATE\n🌆 Jakarta 2099: a future city above the clouds\n🛸 16 new vehicles, and some of them can fly\n🤖 A new story with Jeka: 7 missions\n🌕 4 city events, including the Rocket to the Moon\n🔧 New vehicle mods: lights, body ki…"
+       }
+      ]
+     }
+    },
+    {
+     "code": "PULAUSULTAN",
+     "reward": "Free RP",
+     "s": "0c7d683185",
+     "bukti": {
+      "sumber": [
+       "Beebom",
+       "Techwiser"
+      ],
+      "hadiahSumber": "Free RP",
+      "resmi": []
+     }
+    }
+   ],
+   "titip": [
+    {
+     "code": "2099",
+     "reward": "",
+     "firstSeenAt": "2027-01-01T17:23:13.031Z",
+     "resmi": true,
+     "date": "2027-01-01T17:23:13.031Z"
     }
    ]
   }

@@ -11893,6 +11893,33 @@
    "kode": [],
    "mati": [],
    "ragu": []
+  },
+  "1588606126415679590": {
+   "sidik": "f8a8732910b7",
+   "versi": 2,
+   "waktu": "2027-01-01T17:21:27.111Z",
+   "kode": [
+    "APARTMENTS"
+   ],
+   "hadiah": {
+    "apartments": "1,000 Cash"
+   },
+   "mati": [],
+   "ragu": []
+  },
+  "1588606172112494794": {
+   "sidik": "84c6c7ffc9b0",
+   "versi": 2,
+   "waktu": "2027-01-01T17:21:27.111Z",
+   "kode": [
+    "APARTMENTS"
+   ],
+   "hadiah": {},
+   "mati": [],
+   "ragu": [],
+   "tinjau": {
+    "apartments": "kode"
+   }
   }
  }
 }

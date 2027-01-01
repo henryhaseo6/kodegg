@@ -1,8 +1,7 @@
 {
  "date": "2027-01-01",
- "todayCount": 51,
+ "todayCount": 52,
  "posted": {
-  "anime-crusaders:HASHIRAS": true,
   "anime-crusaders:FIRSTLIGHT": true,
   "anime-dimensions:CHRISTMASPART1": true,
   "anime-dimensions:HALLOWEEN2026": true,
@@ -4001,9 +4000,18 @@
   "r1999:1999gift": true,
   "r1999:gachagaming1999": true,
   "half-punch:HAPPYNEWYEAR2027": true,
-  "jujutsu-civilization:UPDATE3!": true
+  "jujutsu-civilization:UPDATE3!": true,
+  "r1999:silverjubilee": true
  },
  "log": [
+  {
+   "at": "2027-01-01T17:22:19.845Z",
+   "game": "r1999",
+   "name": "Reverse: 1999",
+   "videoId": "otTvPeFjmJo",
+   "title": "Reverse: 1999 Codes (January 2027) 🎁 New Codes — Updated January 2, 2027 | KodeGG",
+   "mode": "upload"
+  },
   {
    "at": "2027-01-01T16:33:09.908Z",
    "game": "jujutsu-civilization",
@@ -6397,14 +6405,6 @@
    "name": "Volleyball Legends",
    "videoId": "u4QuQ8dtbBY",
    "title": "Volleyball Legends Codes (December 2026) 🎁 Kode Terbaru Update 28 Desember 2026 — KodeGG",
-   "mode": "upload"
-  },
-  {
-   "at": "2026-12-28T08:07:43.122Z",
-   "game": "gi",
-   "name": "Genshin Impact",
-   "videoId": "yrr6wDWx4-M",
-   "title": "Genshin Impact Codes (December 2026) 🎁 Kode Terbaru Update 28 Desember 2026 — KodeGG",
    "mode": "upload"
   }
  ],
