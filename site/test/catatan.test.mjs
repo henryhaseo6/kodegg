@@ -1869,3 +1869,39 @@ test("Volleyball Legends: 5 halaman topik lengkap, gambarnya benar, dan angkanya
   const n = (s) => (s.replace(/\d\d[.:]\d\d (?:WIB|UTC)/g, "").match(/\d[\d.,]*\d|\d/g) ?? []).map((x) => x.replace(/[.,]/g, "")).sort().join(" ");
   for (const b of topik.flatMap((t) => t.baris)) for (const [id, en] of [[b.id, b.en], ...["butir", "langkah"].flatMap((k) => (b[k]?.id ?? []).map((x, i) => [x, b[k].en[i]]))]) assert.equal(n(id), n(en), id);
 });
+
+test("Bee Swarm Simulator: empat halaman topik, tiap gambar dipakai dan ukurannya benar, susunan combo cocok dengan SUSUNAN, angkanya sama di dua bahasa", async () => {
+  const { readdirSync } = await import("node:fs"), sharp = (await import("sharp")).default;
+  const { SUSUNAN } = await import("../src/catatan/bee-swarm-susunan.mjs"), { TAK_PEKA_HURUF } = await import("../src/lib/robloxSteps.mjs");
+  const c = catatanGame("bee-swarm-simulator"), topik = c.angka.filter((a) => a.soal === "kelas"), slug = topik.map((a) => a.kelas.slug);
+  assert.deepEqual(slug, ["beesmas", "hive-combos", "anomalies", "beginner"]);
+  for (const a of topik) assert.ok(a.baris.length >= 10, a.kelas.slug);
+  for (const b of c.angka.flatMap((a) => a.baris)) if (b.kelas) assert.ok(slug.includes(b.kelas), b.kelas);
+  const baris = c.angka.flatMap((a) => a.baris), foto = baris.flatMap((b) => b.foto ?? []), pajang = baris.flatMap((b) => b.pajang ?? []);
+  const pakai = new Set([...foto.map((f) => f.src), ...pajang.map((p) => p.src).filter((x) => !x.includes("/bee-swarm-ikon/")), ...topik.flatMap((a) => [a.kelas.gambar, a.kelas.utama.src])]);
+  const ada = readdirSync(new URL("../public/assets/catatan/bee-swarm-simulator/", import.meta.url)).map((f) => `/assets/catatan/bee-swarm-simulator/${f}`);
+  assert.deepEqual([...pakai].sort(), ada.sort());
+  for (const f of [...foto, ...topik.map((a) => a.kelas.utama), ...topik.map((a) => ({ src: a.kelas.gambar, lebar: 480, tinggi: 270 }))]) {
+    const m = await sharp(new URL(`../public${f.src}`, import.meta.url).pathname).metadata();
+    assert.deepEqual([m.width, m.height], [f.lebar, f.tinggi], f.src);
+  }
+  for (const f of foto.filter((x) => /combo-(?!daftar)/.test(x.src))) assert.ok(SUSUNAN[f.src.match(/combo-(.+)\.webp/)[1]], f.src);
+  // Ikon dari wiki: tiap berkas 96 px dan dipakai (halaman atau gambar susunan), tiap nama punya berkas, dan kuncinya ada di kedua bahasa. Yang pendek tidak menempel di nama yang lebih panjang.
+  const { BEE, FIELD, ITEM, NPC, slug: sl } = await import("../src/catatan/bee-swarm-ikon.mjs"), { ikonTeks } = await import("../src/catatan/bee-swarm-alat.mjs"), I = new URL("../public/assets/catatan/bee-swarm-ikon/", import.meta.url), berkas = readdirSync(I).sort();
+  const pakaiIkon = new Set([...Object.values(SUSUNAN).flat().map((x) => `${sl(x[2].replace(/^G /, ""))}-bee.webp`), ...baris.flatMap((b) => [...(b.pajang ?? []), ...(b.ikonTeks ?? []).flatMap(Object.values)]).filter((x) => x.src.includes("/bee-swarm-ikon/")).map((x) => x.src.split("/").at(-1))]);
+  assert.deepEqual([...pakaiIkon].sort(), berkas);
+  assert.deepEqual([...BEE.map((x) => `${x} Bee`), ...ITEM, ...NPC, ...FIELD].map((x) => `${sl(x)}.webp`).sort(), berkas);
+  for (const x of berkas) { const m = await sharp(new URL(x, I).pathname).metadata(); assert.deepEqual([m.width, m.height], [96, 96], x); }
+  for (const b of baris) if (b.ikonTeks) assert.equal(b.ikonTeks.length, b.butir.en.length);
+  assert.deepEqual(Object.keys(ikonTeks("Blue Team Go! (Bucko, Cool): 3 Star Treat, 1 Blueberry.", "Blue Team Go! (Bucko, Cool): 3 Star Treats, 2 Blueberries.")), ["Star Treat", "Blueberry", "Blueberries", "Bucko", "Cool"]);
+  assert.deepEqual(ikonTeks("Basic Squad (5 Basic).", "Basic Squad (5 Basic)."), {});
+  assert.ok(TAK_PEKA_HURUF.has("bee-swarm-simulator")); // "tidak berpengaruh" di kotak kode ditolak harus cocok dengan halaman kodenya
+  const n = (s) => (s.match(/\d[\d.,]*\d|\d/g) ?? []).map((x) => x.replace(/[.,]/g, "")).sort().join(" ");
+  for (const f of foto) assert.equal(n(f.id), n(f.en), f.en);
+  for (const t of c.angka) for (const b of t.baris) {
+    assert.equal(n(b.id), n(b.en), b.nama.en ?? b.nama);
+    for (const l of [b.butir, b.langkah]) { assert.equal(l?.id.length, l?.en.length); (l?.id ?? []).forEach((x, i) => assert.equal(n(x), n(l.en[i]), x)); }
+  }
+  for (const u of c.update) { assert.equal(n(u.id[1]), n(u.en[1]), u.id[0]); if (u.rincian) u.rincian.id.forEach((r, i) => assert.equal(n(r), n(u.rincian.en[i]), r)); }
+  for (const t of c.tabel) t.data.en.forEach((r, i) => r.forEach((x, k) => assert.equal(n(t.data.id[i][k]), n(x), x)));
+});
