@@ -297,6 +297,330 @@
   },
   {
     "platform": "ROBLOX",
+    "id": "road-to-area-51",
+    "name": "Road to Area 51",
+    "displayName": "🎆Road to Area 51",
+    "slug": "road-to-area-51",
+    "players": 44103,
+    "redeemNote": {
+      "en": "You must join the Road to Area 51 group on Roblox to redeem codes. If a new code fails, try a new server.",
+      "id": "Kamu harus bergabung dengan grup Roblox Road to Area 51 dulu. Kalau kode baru ditolak, coba masuk ke server yang baru.",
+      "links": [
+        {
+          "label": "Road to Area 51",
+          "url": "https://www.roblox.com/communities/51718762"
+        }
+      ]
+    },
+    "alias": null,
+    "rank": 44103,
+    "newCodes": [
+      {
+        "code": "HAPPY2027",
+        "reward": "",
+        "sejak": "2026-12-31T22:03:17.551Z",
+        "resmi": true,
+        "date": "2026-12-31T22:03:17.551Z"
+      },
+      {
+        "code": "COUNTDOWN",
+        "reward": "",
+        "sejak": "2026-12-31T22:03:17.551Z",
+        "resmi": true,
+        "date": "2026-12-31T22:03:17.551Z"
+      },
+      {
+        "code": "NYEPLATE",
+        "reward": "",
+        "sejak": "2026-12-31T22:03:17.551Z",
+        "resmi": true,
+        "date": "2026-12-31T22:03:17.551Z"
+      },
+      {
+        "code": "NYEGLOW",
+        "reward": "",
+        "sejak": "2026-12-31T22:03:17.551Z",
+        "resmi": true,
+        "date": "2026-12-31T22:03:17.551Z"
+      },
+      {
+        "code": "200M",
+        "reward": "",
+        "sejak": "2026-12-31T22:03:17.551Z",
+        "resmi": true,
+        "date": "2026-12-31T22:03:17.551Z"
+      }
+    ],
+    "activeCount": 16,
+    "fetchedAt": "2027-01-01T03:02:05.420Z",
+    "kodeResmi": [
+      "HAPPY2027",
+      "COUNTDOWN",
+      "NYEPLATE",
+      "NYEGLOW",
+      "200M",
+      "MERRYXMAS",
+      "NORTHPOLE",
+      "XMASFLAG",
+      "XMASPT1",
+      "HAPPYXMAS",
+      "100M",
+      "100KLAUNCH",
+      "THANKYOU",
+      "UPD51"
+    ],
+    "allCodes": [
+      "MERRYXMAS",
+      "NORTHPOLE",
+      "XMASSNOW",
+      "XMASPT1",
+      "XMASFLAG",
+      "XMASSMOKE",
+      "HAPPYXMAS",
+      "100M",
+      "100KLAUNCH",
+      "THANKYOU",
+      "UPD51",
+      "HAPPY2027",
+      "COUNTDOWN",
+      "NYEPLATE",
+      "NYEGLOW",
+      "200M"
+    ],
+    "displayCodes": [
+      {
+        "code": "HAPPY2027",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "COUNTDOWN",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "NYEPLATE",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "NYEGLOW",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "200M",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "MERRYXMAS",
+        "reward": "Stamps",
+        "isNew": false
+      },
+      {
+        "code": "NORTHPOLE",
+        "reward": "Stamps",
+        "isNew": false
+      },
+      {
+        "code": "XMASFLAG",
+        "reward": "Flag",
+        "isNew": false
+      },
+      {
+        "code": "XMASPT1",
+        "reward": "50 Stamps",
+        "isNew": false
+      },
+      {
+        "code": "HAPPYXMAS",
+        "reward": "25 Stamps",
+        "isNew": false
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "HAPPY2027",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "COUNTDOWN",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "NYEPLATE",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "NYEGLOW",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "200M",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "MERRYXMAS",
+        "reward": "Stamps",
+        "isNew": false
+      },
+      {
+        "code": "NORTHPOLE",
+        "reward": "Stamps",
+        "isNew": false
+      },
+      {
+        "code": "XMASFLAG",
+        "reward": "Flag",
+        "isNew": false
+      }
+    ]
+  },
+  {
+    "platform": "ROBLOX",
+    "id": "grimwilds",
+    "name": "Grimwilds",
+    "displayName": "[❄️UPD] Grimwilds",
+    "slug": "grimwilds",
+    "players": 14670,
+    "redeemNote": {
+      "en": "To use codes in Grimwilds, you must first join the Grimwilds Roblox Community and reach global level 8.",
+      "links": [
+        {
+          "label": "Grimwilds Roblox Community",
+          "url": "https://www.roblox.com/communities/16762062/Goated-Industries#!/about"
+        }
+      ],
+      "kind": "syarat"
+    },
+    "alias": null,
+    "rank": 14670,
+    "newCodes": [
+      {
+        "code": "NEWBEGINNINGS",
+        "reward": "",
+        "sejak": "2026-12-31T22:14:28.392Z",
+        "endsAt": "2027-01-07T22:14:28.392Z",
+        "resmi": true,
+        "date": "2026-12-31T22:14:28.392Z"
+      },
+      {
+        "code": "NewYears",
+        "reward": "",
+        "sejak": "2027-01-01T02:37:05.753Z",
+        "resmi": true,
+        "date": "2027-01-01T02:37:05.753Z"
+      }
+    ],
+    "activeCount": 7,
+    "fetchedAt": "2027-01-01T03:02:05.420Z",
+    "kodeResmi": [
+      "NewYears",
+      "NEWBEGINNINGS",
+      "50KLIKES",
+      "20kccubonus",
+      "Christmas",
+      "GRIMSMAS",
+      "RELEASE"
+    ],
+    "allCodes": [
+      "50KLIKES",
+      "20kccubonus",
+      "Christmas",
+      "35KLIKES",
+      "GRIMSMAS",
+      "25KLIKES",
+      "RELEASE",
+      "NewYears",
+      "NEWBEGINNINGS"
+    ],
+    "displayCodes": [
+      {
+        "code": "NewYears",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "NEWBEGINNINGS",
+        "reward": "",
+        "isNew": true,
+        "endsAt": "2027-01-07T22:14:28.392Z"
+      },
+      {
+        "code": "50KLIKES",
+        "reward": "Free rewards (level 8 required)",
+        "isNew": false,
+        "endsAt": "2027-01-03T18:46:58.498Z"
+      },
+      {
+        "code": "20kccubonus",
+        "reward": "5 Race Rerolls and 5 Variant Rerolls",
+        "isNew": false
+      },
+      {
+        "code": "Christmas",
+        "reward": "Race Rerolls and Variant Rerolls",
+        "isNew": false
+      },
+      {
+        "code": "GRIMSMAS",
+        "reward": "Race Rerolls and Variant Rerolls",
+        "isNew": false
+      },
+      {
+        "code": "RELEASE",
+        "reward": "12 Race Rerolls and 7 Variant Rerolls",
+        "isNew": false
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "NewYears",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "NEWBEGINNINGS",
+        "reward": "",
+        "isNew": true,
+        "endsAt": "2027-01-07T22:14:28.392Z"
+      },
+      {
+        "code": "50KLIKES",
+        "reward": "Free rewards (level 8 required)",
+        "isNew": false,
+        "endsAt": "2027-01-03T18:46:58.498Z"
+      },
+      {
+        "code": "20kccubonus",
+        "reward": "5 Race Rerolls and 5 Variant Rerolls",
+        "isNew": false
+      },
+      {
+        "code": "Christmas",
+        "reward": "Race Rerolls and Variant Rerolls",
+        "isNew": false
+      },
+      {
+        "code": "GRIMSMAS",
+        "reward": "Race Rerolls and Variant Rerolls",
+        "isNew": false
+      },
+      {
+        "code": "RELEASE",
+        "reward": "12 Race Rerolls and 7 Variant Rerolls",
+        "isNew": false
+      }
+    ]
+  },
+  {
+    "platform": "ROBLOX",
     "id": "anime-expeditions",
     "name": "Anime Expeditions",
     "displayName": "[UPDATE 6.0❄️] Anime Expeditions",
@@ -615,6 +939,188 @@
       {
         "code": "COZYSHELTER",
         "reward": "300 Clan Tokens",
+        "isNew": false
+      }
+    ]
+  },
+  {
+    "platform": "ROBLOX",
+    "id": "doomsday-defense",
+    "name": "Doomsday Defense",
+    "displayName": "[🎉UPD 3🤖] Doomsday Defense",
+    "slug": "doomsday-defense",
+    "players": 4695,
+    "redeemNote": null,
+    "alias": null,
+    "rank": 4695,
+    "newCodes": [
+      {
+        "code": "4KCCU",
+        "reward": "10 Trait Rerolls + 2,000 Gems",
+        "sejak": "2026-12-30T17:11:16.632Z",
+        "resmi": true,
+        "date": "2026-12-30T17:02:58.057Z",
+        "firstSeenAt": "2026-12-31T10:13:02.946Z",
+        "srcNew": true
+      },
+      {
+        "code": "5KCCU",
+        "reward": "15 Trait Rerolls + 3,000 New Year Coins + 10 Stat Cubes",
+        "sejak": "2026-12-30T17:11:16.632Z",
+        "resmi": true,
+        "date": "2026-12-30T17:02:58.057Z",
+        "firstSeenAt": "2026-12-31T10:13:02.946Z",
+        "srcNew": true
+      },
+      {
+        "code": "SUPERIOR",
+        "reward": "10 Trait Rerolls + 5 Curse Tokens + 50 New Year Stamps",
+        "sejak": "2026-12-30T17:11:16.632Z",
+        "resmi": true,
+        "date": "2026-12-30T17:02:58.057Z",
+        "firstSeenAt": "2026-12-31T10:13:02.946Z",
+        "srcNew": true
+      },
+      {
+        "code": "6KCCU",
+        "reward": "15 Trait Rerolls, 3,000 Gems, and 3,000 New Year Coins",
+        "sejak": "2026-12-30T17:27:44.287Z",
+        "resmi": true,
+        "date": "2026-12-30T17:27:44.000Z",
+        "firstSeenAt": "2026-12-31T10:13:02.946Z",
+        "srcNew": true
+      },
+      {
+        "code": "APOLOGIES",
+        "reward": "50 rerolls + 10k gems + 250 xp scrolls",
+        "sejak": "2026-12-31T22:13:42.770Z",
+        "resmi": true,
+        "date": "2026-12-31T22:13:42.770Z"
+      }
+    ],
+    "activeCount": 11,
+    "fetchedAt": "2027-01-01T03:02:05.420Z",
+    "kodeResmi": [
+      "APOLOGIES",
+      "6KCCU",
+      "4KCCU",
+      "5KCCU",
+      "SUPERIOR",
+      "2kCCU",
+      "1kCCU",
+      "Christmas!",
+      "2x!",
+      "ChristmasSoon!",
+      "PATCH"
+    ],
+    "allCodes": [
+      "6KCCU",
+      "4KCCU",
+      "5KCCU",
+      "SUPERIOR",
+      "2kCCU",
+      "Christmas!",
+      "1kCCU",
+      "2x!",
+      "PATCH",
+      "NEWLOBBY",
+      "AllAges",
+      "UpdateOne",
+      "DoIwannaknow",
+      "ChristmasSoon!",
+      "APOLOGIES"
+    ],
+    "displayCodes": [
+      {
+        "code": "APOLOGIES",
+        "reward": "50 rerolls + 10k gems + 250 xp scrolls",
+        "isNew": true
+      },
+      {
+        "code": "6KCCU",
+        "reward": "15 Trait Rerolls, 3,000 Gems, and 3,000 New Year Coins",
+        "isNew": true
+      },
+      {
+        "code": "4KCCU",
+        "reward": "10 Trait Rerolls + 2,000 Gems",
+        "isNew": true
+      },
+      {
+        "code": "5KCCU",
+        "reward": "15 Trait Rerolls + 3,000 New Year Coins + 10 Stat Cubes",
+        "isNew": true
+      },
+      {
+        "code": "SUPERIOR",
+        "reward": "10 Trait Rerolls + 5 Curse Tokens + 50 New Year Stamps",
+        "isNew": true
+      },
+      {
+        "code": "2kCCU",
+        "reward": "15 Trait Rerolls, 5,000 Winter Coins, and 10 Curse Tokens",
+        "isNew": false
+      },
+      {
+        "code": "1kCCU",
+        "reward": "10 Trait Rerolls and 1,000 Gems",
+        "isNew": false
+      },
+      {
+        "code": "Christmas!",
+        "reward": "15 Trait Rerolls, 10,000 Winter Coins, and 1,000 Gems",
+        "isNew": false
+      },
+      {
+        "code": "2x!",
+        "reward": "10 Trait Rerolls, 10,000 Winter Coins, and 10 Stat Cubes",
+        "isNew": false
+      },
+      {
+        "code": "ChristmasSoon!",
+        "reward": "8 Trait Rerolls, 8 Stat Cubes, and 800 Gems",
+        "isNew": false
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "APOLOGIES",
+        "reward": "50 rerolls + 10k gems + 250 xp scrolls",
+        "isNew": true
+      },
+      {
+        "code": "6KCCU",
+        "reward": "15 Trait Rerolls, 3,000 Gems, and 3,000 New Year Coins",
+        "isNew": true
+      },
+      {
+        "code": "4KCCU",
+        "reward": "10 Trait Rerolls + 2,000 Gems",
+        "isNew": true
+      },
+      {
+        "code": "5KCCU",
+        "reward": "15 Trait Rerolls + 3,000 New Year Coins + 10 Stat Cubes",
+        "isNew": true
+      },
+      {
+        "code": "SUPERIOR",
+        "reward": "10 Trait Rerolls + 5 Curse Tokens + 50 New Year Stamps",
+        "isNew": true
+      },
+      {
+        "code": "2kCCU",
+        "reward": "15 Trait Rerolls, 5,000 Winter Coins, and 10 Curse Tokens",
+        "isNew": false
+      },
+      {
+        "code": "1kCCU",
+        "reward": "10 Trait Rerolls and 1,000 Gems",
+        "isNew": false
+      },
+      {
+        "code": "Christmas!",
+        "reward": "15 Trait Rerolls, 10,000 Winter Coins, and 1,000 Gems",
         "isNew": false
       }
     ]
@@ -1652,6 +2158,84 @@
         "code": "NEWYEAR2027",
         "reward": "",
         "isNew": true
+      }
+    ]
+  },
+  {
+    "platform": "ROBLOX",
+    "id": "run-a-sari-sari-store",
+    "name": "Run a Sari-Sari Store",
+    "displayName": "[🎄] Run a Sari-Sari Store!",
+    "slug": "run-a-sari-sari-store",
+    "players": 993,
+    "redeemNote": null,
+    "alias": null,
+    "rank": 993,
+    "newCodes": [
+      {
+        "code": "HAPPY2027",
+        "reward": "",
+        "firstSeenAt": "2027-01-01T03:02:05.420Z",
+        "resmi": true,
+        "date": "2027-01-01T03:02:05.420Z"
+      }
+    ],
+    "activeCount": 4,
+    "fetchedAt": "2027-01-01T03:02:05.420Z",
+    "kodeResmi": [
+      "HAPPY2027",
+      "NEWYEAR",
+      "29MVISITS",
+      "1150KMEMBERS"
+    ],
+    "allCodes": [
+      "HAPPY2027",
+      "NEWYEAR",
+      "29MVISITS",
+      "1150KMEMBERS"
+    ],
+    "displayCodes": [
+      {
+        "code": "HAPPY2027",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "NEWYEAR",
+        "reward": "",
+        "isNew": false
+      },
+      {
+        "code": "29MVISITS",
+        "reward": "",
+        "isNew": false
+      },
+      {
+        "code": "1150KMEMBERS",
+        "reward": "",
+        "isNew": false
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "HAPPY2027",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "NEWYEAR",
+        "reward": "",
+        "isNew": false
+      },
+      {
+        "code": "29MVISITS",
+        "reward": "",
+        "isNew": false
+      },
+      {
+        "code": "1150KMEMBERS",
+        "reward": "",
+        "isNew": false
       }
     ]
   },
