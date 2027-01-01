@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T21:15:26.673Z",
+ "updatedAt": "2027-01-01T21:35:07.349Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -3953,6 +3953,22 @@
    }
   ],
   "creatures-of-sonaria": [
+   {
+    "id": "1588670855381056387",
+    "waktu": "2027-01-01T21:30:48.000Z",
+    "url": "https://www.roblox.com/events/6741445676770263618",
+    "jenis": "event",
+    "sampai": "2027-01-04",
+    "selesai": "2027-01-04T21:30:48.000Z",
+    "judul": {
+     "id": "Season Three hadir dengan species baru untuk dibuka",
+     "en": "Season Three arrives with new species to unlock"
+    },
+    "isi": {
+     "id": "Selesaikan season missions & tasks untuk mendapat season points dan membuka species baru serta kosmetik seperti Palettes, Materials, dan Nest & Slot Skins. Ada juga Redesign untuk species lama.",
+     "en": "Complete season missions & tasks to earn season points and unlock new species and cosmetics such as Palettes, Materials, and Nest & Slot Skins. An old species also gets a Redesign."
+    }
+   },
    {
     "id": "1585930322313583008",
     "waktu": "2026-12-25T08:00:54.000Z",
@@ -20615,7 +20631,8 @@
   "1588663156900202978": "a120489ade14",
   "1588640587157445883": "d9329979f09b",
   "1588664442290334844": "899a054cab2d",
-  "1588663155251440083": "2071efa0fc65"
+  "1588663155251440083": "2071efa0fc65",
+  "1588670855381056387": "d15a92ccd482"
  },
  "grupPada": [
   "2027-01-01T11:07:11.545Z",

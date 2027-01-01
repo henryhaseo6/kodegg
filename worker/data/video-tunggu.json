@@ -590,10 +590,136 @@
     }
    ]
   },
+  "roblox:skibidi-tower-defense": {
+   "nama": "Skibidi Tower Defense",
+   "slug": "skibidi-tower-defense",
+   "pemain": 7763,
+   "jenis": "baru",
+   "sejak": "2027-01-01T21:35:26.909Z",
+   "kode": [
+    {
+     "code": "SORRYFORDELAY",
+     "reward": "2,000 Coins",
+     "endsAt": "2027-01-02T23:59:59.000Z",
+     "baru": true,
+     "resmi": true,
+     "s": "6607e182dd",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "Skibidi Tower Defense #「📣」sub-news",
+        "waktu": "2027-01-01T21:09:54.974000+00:00",
+        "url": "https://discord.com/channels/1178626048821313586/1182757236687245362/1588664070515589133",
+        "teks": "…event at Upgraded Titan Clockman in the lobby\n> - Content Creator title for our partners\n> - PATCHES page in the update log\n> - In matches: auto ability, auto upgrade, upgrade all, damage tracker, buff range preview, auto replay and restart\n\n**🎁 Codes**\n> - `SORRYFORDELAY` 2,000 Coins (ends January 2)\n> - `HAPPY2027` 500 Fireworks (ends January 8)\n> - `SORRYFORTHENERFS` 1,000 Fireworks (ends January 8)\n> - `CLOCKWORK2` 1,000 Gems (ends January 15)\n> - You need 5 wins to redeem codes.\n\n**🔧 Fixes**\n> - Story select no longer op…"
+       }
+      ]
+     }
+    },
+    {
+     "code": "HAPPY2027",
+     "reward": "500 Fireworks",
+     "endsAt": "2027-01-08T23:59:59.000Z",
+     "baru": true,
+     "resmi": true,
+     "s": "b1d3056d69",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "Skibidi Tower Defense #「📣」sub-news",
+        "waktu": "2027-01-01T21:09:54.974000+00:00",
+        "url": "https://discord.com/channels/1178626048821313586/1182757236687245362/1588664070515589133",
+        "teks": "…Content Creator title for our partners\n> - PATCHES page in the update log\n> - In matches: auto ability, auto upgrade, upgrade all, damage tracker, buff range preview, auto replay and restart\n\n**🎁 Codes**\n> - `SORRYFORDELAY` 2,000 Coins (ends January 2)\n> - `HAPPY2027` 500 Fireworks (ends January 8)\n> - `SORRYFORTHENERFS` 1,000 Fireworks (ends January 8)\n> - `CLOCKWORK2` 1,000 Gems (ends January 15)\n> - You need 5 wins to redeem codes.\n\n**🔧 Fixes**\n> - Story select no longer opens when you walk next to a pad\n> - The party…"
+       }
+      ]
+     }
+    },
+    {
+     "code": "SORRYFORTHENERFS",
+     "reward": "1,000 Fireworks",
+     "endsAt": "2027-01-08T23:59:59.000Z",
+     "baru": true,
+     "resmi": true,
+     "s": "fc42ca7cb3",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "Skibidi Tower Defense #「📣」sub-news",
+        "waktu": "2027-01-01T21:09:54.974000+00:00",
+        "url": "https://discord.com/channels/1178626048821313586/1182757236687245362/1588664070515589133",
+        "teks": "…CHES page in the update log\n> - In matches: auto ability, auto upgrade, upgrade all, damage tracker, buff range preview, auto replay and restart\n\n**🎁 Codes**\n> - `SORRYFORDELAY` 2,000 Coins (ends January 2)\n> - `HAPPY2027` 500 Fireworks (ends January 8)\n> - `SORRYFORTHENERFS` 1,000 Fireworks (ends January 8)\n> - `CLOCKWORK2` 1,000 Gems (ends January 15)\n> - You need 5 wins to redeem codes.\n\n**🔧 Fixes**\n> - Story select no longer opens when you walk next to a pad\n> - The party window always loads\n> - Lobby teleporters take you to…"
+       }
+      ]
+     }
+    },
+    {
+     "code": "CLOCKWORK2",
+     "reward": "1,000 Gems",
+     "endsAt": "2027-01-15T23:59:59.000Z",
+     "baru": true,
+     "resmi": true,
+     "s": "c44f678165",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "Skibidi Tower Defense #「📣」sub-news",
+        "waktu": "2027-01-01T21:09:54.974000+00:00",
+        "url": "https://discord.com/channels/1178626048821313586/1182757236687245362/1588664070515589133",
+        "teks": "…, auto upgrade, upgrade all, damage tracker, buff range preview, auto replay and restart\n\n**🎁 Codes**\n> - `SORRYFORDELAY` 2,000 Coins (ends January 2)\n> - `HAPPY2027` 500 Fireworks (ends January 8)\n> - `SORRYFORTHENERFS` 1,000 Fireworks (ends January 8)\n> - `CLOCKWORK2` 1,000 Gems (ends January 15)\n> - You need 5 wins to redeem codes.\n\n**🔧 Fixes**\n> - Story select no longer opens when you walk next to a pad\n> - The party window always loads\n> - Lobby teleporters take you to the right place\n> - The Santa morph no longer get…"
+       }
+      ]
+     }
+    },
+    {
+     "code": "superbased",
+     "reward": "1000 Snowflakes",
+     "resmi": true,
+     "s": "2de646fa4c",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "code": "SORRYFORDELAY",
+     "reward": "2,000 Coins",
+     "sejak": "2027-01-01T21:09:54.974Z",
+     "endsAt": "2027-01-02T23:59:59.000Z",
+     "resmi": true,
+     "date": "2027-01-01T21:09:54.974Z"
+    },
+    {
+     "code": "HAPPY2027",
+     "reward": "500 Fireworks",
+     "sejak": "2027-01-01T21:09:54.974Z",
+     "endsAt": "2027-01-08T23:59:59.000Z",
+     "resmi": true,
+     "date": "2027-01-01T21:09:54.974Z"
+    },
+    {
+     "code": "SORRYFORTHENERFS",
+     "reward": "1,000 Fireworks",
+     "sejak": "2027-01-01T21:09:54.974Z",
+     "endsAt": "2027-01-08T23:59:59.000Z",
+     "resmi": true,
+     "date": "2027-01-01T21:09:54.974Z"
+    },
+    {
+     "code": "CLOCKWORK2",
+     "reward": "1,000 Gems",
+     "sejak": "2027-01-01T21:09:54.974Z",
+     "endsAt": "2027-01-15T23:59:59.000Z",
+     "resmi": true,
+     "date": "2027-01-01T21:09:54.974Z"
+    }
+   ]
+  },
   "roblox:my-kpop-shop": {
    "nama": "My KPOP Shop",
    "slug": "my-kpop-shop",
-   "pemain": 5069,
+   "pemain": 4977,
    "jenis": "baru",
    "sejak": "2027-01-01T21:15:52.160Z",
    "kode": [

@@ -1671,6 +1671,8 @@ export const PENGUMUMAN_MANUAL = [
     { game: "ragdoll-craft-sandbox", nama: "Ragdoll Craft Sandbox", waktu: "2026-12-13T03:06:35Z", teks: "Use code 2.5KLIKES for 1,250 free coins and 2KLIKES for 1,000!", kode: [{ code: "2KLIKES", reward: "1,000 free coins" }] },
     // Dicocokkan dengan teks utuh deskripsinya 27 Des 2026. Situs pencatat menulis "2 Coins for (30 Minutes)".
     { game: "toilet-masters-tower-defense", nama: "Toilet Masters Tower Defense", waktu: "2026-12-26T12:02:00.856Z", teks: "Code UPDATE10 in the Shop: 150 Coins and x2 Coins for 30 minutes!", kode: [{ code: "UPDATE10", reward: "150 Coins and x2 Coins for 30 minutes" }] },
+    // Dicocokkan dengan teks utuh deskripsinya 1 Jan 2027. Situs pencatat menulis "2x Money Boost (1 Hour)". `waktu` = pertama kali teks ini tersimpan bot.
+    { game: "my-kpop-shop", nama: "My KPOP Shop", waktu: "2026-12-15T16:02:52.273Z", teks: "Code: KPOPSHOP for $150\n250LIKES for 2x Cash for 30m!", kode: [{ code: "250LIKES", reward: "2x Cash for 30m" }] },
     // Jam dan zona waktunya tak disebut: dianggap sampai akhir 26 Des UTC. Hadiah rincinya dari situs pencatat.
     { game: "block-tower", nama: "Block Tower", waktu: "2026-12-25T19:42:55Z", berlaku: "2026-12-26T23:59:59Z", teks: "Use code MERRYCHRISTMAS for an exclusive skin and coins.\nValid until the 26th.", kode: [{ code: "MERRYCHRISTMAS", reward: "Gingerbread Skin and 500 Coins" }] },
     // Baru bisa ditukar mulai 3 Jan 16:00 UTC, jadi syaratnya ikut ditulis di hadiahnya. "only 48 hours" dihitung dari jam mulai itu.

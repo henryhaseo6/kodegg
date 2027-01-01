@@ -41,9 +41,10 @@ export default {
       en: "Builds for 16 classes with skill trees, boons, gear and skill orders, including the Warlock, plus every subclass unlock.",
     },
   },
-  diperbarui: "2027-01-01T08:52:00Z",
+  diperbarui: "2027-01-01T21:22:00Z",
   // Penjelasan singkat untuk "Riwayat perubahan" di halamannya. `waktu` sama dengan `diperbarui` waktu editannya.
   revisi: [
+    { waktu: "2027-01-01T21:22:00Z", di: ["panduan"], id: "Ditambah: patch ketiga sesudah New Beginnings membuat fase lentera Magister Vael di Dread 45+ lebih mudah.", en: "Added: the third patch after New Beginnings made Magister Vael's lantern phase easier at Dread 45+." },
     { waktu: "2027-01-01T08:52:00Z", di: ["update"], id: "Ditambah: patch 1 Januari 2027 pukul 14.54 WIB, dengan Ground Pound yang baru, heal untuk Gravewarden, dan Arachnid Matriarch yang lebih lemah.", en: "Added: the patch of 1 January 2027 at 07:54 UTC, with the new Ground Pound, healing for the Gravewarden and a weaker Arachnid Matriarch." },
     { waktu: "2027-01-01T08:52:00Z", di: ["gravewarden"], id: "Ditambah: build Black King dari musictheloves, cara bertahan sejak patch kedua, dan solo Dread 60. Dibetulkan: angka Mourning Guard, dan knight tidak lagi memberi lifesteal.", en: "Added: the Black King build by musictheloves, how to survive since the second patch, and a solo Dread 60 clear. Corrected: the Mourning Guard numbers, and knights no longer give lifesteal." },
     { waktu: "2027-01-01T08:52:00Z", di: ["warlock"], id: "Ditambah: build Malice solo dari pairocoolducks dan dk1O3, teks keystone Never Silent, dan dua boon. Dibetulkan: nama boon Stubborn Dark.", en: "Added: the solo Malice build by pairocoolducks and dk1O3, the Never Silent keystone text and two boons. Corrected: the name of the Stubborn Dark boon." },
@@ -91,9 +92,10 @@ export default {
       en: ["Next update, around 7 January", "After New Beginnings the developer wrote to expect another decently sized update in a week, because some content was held off. There is no exact time yet."],
     },
     {
-      sampai: "2027-01-04T23:00:00Z",
-      id: ["Event Natal, sampai 5 Januari", "Berjalan sejak 22 Desember. Menurut jadwal resminya di Roblox, event ini berakhir 5 Januari pukul 06.00 WIB. Mulai dengan bicara ke Lucien di lobby."],
-      en: ["Christmas event, until 4 January", "Running since 21 December. The official Roblox schedule has it ending on 4 January at 23:00 UTC. Start by talking to Lucien in the lobby."],
+      // Diperpanjang di #announcement 1 Jan 2027 20:44 UTC: "extended by 1 week after the fourth". Jamnya tak disebut; batas ini = jadwal Roblox yang lama (4 Jan 23:00 UTC) + 7 hari.
+      sampai: "2027-01-11T23:00:00Z",
+      id: ["Event Natal, diperpanjang seminggu", "Berjalan sejak 22 Desember. Jadwal awalnya di Roblox berakhir 5 Januari pukul 06.00 WIB, lalu developer memperpanjangnya 1 minggu. Jadi event ini berjalan sampai sekitar 12 Januari, tapi jam berakhirnya belum disebut. Mulai dengan bicara ke Lucien di lobby."],
+      en: ["Christmas event, extended by a week", "Running since 21 December. The original Roblox schedule ended on 4 January at 23:00 UTC, and the developer then extended the event by 1 week. That means it runs until about 11 January, but no exact end time has been given. Start by talking to Lucien in the lobby."],
     },
     {
       sampai: "2027-01-11T23:59:00Z",
@@ -220,8 +222,8 @@ export default {
         },
         {
           nama: { id: "Fase Black Sun Magister Vael (Dread 45+)", en: "Magister Vael's Black Sun phase (Dread 45+)" },
-          id: "Banyak pemain mandek di fase lentera ini. Langkahnya dirangkum dari jawaban mereka di Discord.",
-          en: "Many players get stuck on this lantern phase. The steps are put together from their answers on Discord.",
+          id: "Banyak pemain mandek di fase lentera ini. Langkahnya dirangkum dari jawaban mereka di Discord, sebelum patch ketiga sesudah New Beginnings membuatnya lebih mudah: serangannya lebih sedikit, damage-nya lebih kecil, waktu bersembunyi dari matahari lebih lama, rantainya terbakar sedikit lebih cepat, dan summon tidak lagi tinggal di arena selama fase ini.",
+          en: "Many players get stuck on this lantern phase. The steps are put together from their answers on Discord, from before the third patch after New Beginnings made it easier: fewer attacks, less damage, more time to hide from the sun, chains that burn a little faster, and summons that no longer stay in the arena during this phase.",
           langkah: {
             id: [
               "Ambil lenteranya dan bawa ke salah satu dari tiga rantai. Lentera membuatmu lambat, jadi pilih rantai yang dekat dengan pilar yang masih berdiri.",
