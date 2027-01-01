@@ -1,61 +1,6 @@
 [
   {
     "platform": "ROBLOX",
-    "id": "young-street-ontario",
-    "name": "Young Street Ontario",
-    "displayName": "(🎉 NEW YEARS UPDATE) Young Street, Ontario RP",
-    "slug": "young-street-ontario",
-    "players": 5643,
-    "redeemNote": null,
-    "alias": null,
-    "rank": 5643,
-    "newCodes": [
-      {
-        "code": "210KLIKES",
-        "reward": "",
-        "firstSeenAt": "2027-01-01T18:02:07.713Z",
-        "resmi": true,
-        "date": "2027-01-01T18:02:07.713Z"
-      }
-    ],
-    "activeCount": 2,
-    "fetchedAt": "2027-01-01T18:02:07.713Z",
-    "kodeResmi": [
-      "210KLIKES",
-      "200KLIKES"
-    ],
-    "allCodes": [
-      "200klikes",
-      "210KLIKES",
-      "200KLIKES"
-    ],
-    "displayCodes": [
-      {
-        "code": "210KLIKES",
-        "reward": "",
-        "isNew": true
-      },
-      {
-        "code": "200KLIKES",
-        "reward": "",
-        "isNew": false
-      }
-    ],
-    "descCodes": [
-      {
-        "code": "210KLIKES",
-        "reward": "",
-        "isNew": true
-      },
-      {
-        "code": "200KLIKES",
-        "reward": "",
-        "isNew": false
-      }
-    ]
-  },
-  {
-    "platform": "ROBLOX",
     "id": "get-a-grip",
     "name": "Get A Grip",
     "displayName": "Get A Grip [BETA]",
