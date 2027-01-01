@@ -49,8 +49,19 @@ const tgl = (iso) => new Date(iso).toLocaleDateString(id ? "id-ID" : "en-GB", { 
   .ae summary::-webkit-details-marker { display: none; }
   .ae summary::after { content: "+"; position: absolute; right: 16px; top: 11px; font-family: var(--mono); font-weight: 700; color: var(--tautan); }
   .ae details[open] > summary::after { content: "\2212"; }
-  .ae summary h3 { margin: 0; }
+  .ae h2 { margin: 24px 0 10px; font-family: "Space Grotesk", sans-serif; font-size: 22px; line-height: 1.3; color: #fff; }
+  .ae summary h3 { margin: 0; font-family: "Space Grotesk", sans-serif; font-size: 17px; line-height: 1.35; color: #fff; }
   .ae summary span { font-size: 14px; color: var(--muted); }
   .ae details > div { padding: 2px 16px 14px; }
-  @media (max-width: 760px) { .ae summary { padding-left: 12px; } .ae details > div { padding: 2px 12px 12px; } }
+  /* Sama dengan tabel di HalamanGame.astro. */
+  .ae table { width: 100%; border-collapse: collapse; }
+  .ae th, .ae td { padding: 10px 0; border-top: 1px solid var(--line); text-align: left; vertical-align: top; }
+  .ae th { width: 200px; padding-right: 18px; font-weight: 700; color: var(--txt); }
+  @media (max-width: 760px) {
+    .ae summary { padding-left: 12px; }
+    .ae details > div { padding: 2px 12px 12px; }
+    .ae th, .ae td { display: block; width: auto; padding-right: 0; }
+    .ae td { padding-top: 0; border-top: 0; }
+    .ae th { padding-bottom: 2px; }
+  }
 </style>
