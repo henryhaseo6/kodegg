@@ -10,7 +10,7 @@ export const sumberTopik = [
   d("1585734966657155112", ["anna", "aemeath"], "2026-12", "Anna Guide 4.0", "Alex & Noela Gaming", "perbandingan DMG tim", "a DMG comparison of her teams"),
   d("1584817281458774129", ["anna"], "2026-12", "Anna Build Recommendation 4.0", "Haruyuki Noheka", "build dan rotasi", "build and rotations"),
   d("1586248648918966272", ["anna", "hiyuki"], "2026-12", "F2P AoE Team Guide", "RoseZayd", "tim tanpa karakter limited selain Anna", "a team with no other limited characters"),
-  d("1588129329928343644", ["anna", "aemeath", "lynae", "luuk-herssen", "suisui", "chisa", "endstate-matrix"], "2026-12", "Endstate Matrix 4.0 Summary", "WiseSam", "musuh dan buff Endstate Matrix fase ini", "this phase's Endstate Matrix enemies and buffs"),
+  d("1588129329928343644", ["anna", "aemeath", "lynae", "luuk-herssen", "suisui", "chisa", "lily", "endstate-matrix"], "2026-12", "Endstate Matrix 4.0 Summary", "WiseSam", "musuh dan buff Endstate Matrix fase ini", "this phase's Endstate Matrix enemies and buffs"),
   // Mornye
   d("1463039790999146578", ["mornye"], "2026-01", "Mornye All-Round Build Guide", "WW Echoes", "build, senjata, dan rotasi versi 3.0", "build, weapons and rotation from version 3.0"),
   d("1501503912320958514", ["mornye"], "2026-05", "Mornye Build Recommendation 3.3", "Haruyuki Noheka", "build dan rotasi", "build and rotation"),
@@ -72,7 +72,7 @@ export const sumberTopik = [
   d("1564499370257420338", ["hsin", "suoming"], "2026-10", "Suoming All-Round Build Guide", "WW Echoes", "rotasi Hsin, Suoming, dan Shorekeeper, dan build Suoming", "the Hsin, Suoming and Shorekeeper rotation, and Suoming's build"),
   d("1556550671694823474", ["hsin"], "2026-10", "Hsin All-Round Build Guide", "WW Echoes", "build, rotasi Jinhsi, dan rotasi Electro Flare, versi 3.7", "build, Jinhsi rotation and Electro Flare rotation, from version 3.7"),
   d("1555107901599653928", ["hsin"], "2026-10", "Hsin Build Infographic Guide", "WW Echoes", "senjata dan set Echo teman setimnya", "weapons and Echo sets for her teammates"),
-  d("1572098395844116551", ["hsin"], "2026-11", "Lily All-Round Build Guide", "WW Echoes", "tim Hsin, Suoming, dan Lily, versi 3.8", "the Hsin, Suoming and Lily team, from version 3.8"),
+  d("1572098395844116551", ["hsin", "lily"], "2026-11", "Lily All-Round Build Guide", "WW Echoes", "tim Hsin, Suoming, dan Lily, versi 3.8", "the Hsin, Suoming and Lily team, from version 3.8"),
   d("1558160626650714143", ["hsin"], "2026-10", "Hsin Q&A and Full Maths", "Kanen", "hitungan senjata, skill, dan Resonance Chain", "weapon, skill and Resonance Chain figures"),
   d("1554764796241518642", ["hsin"], "2026-09", "Hsin Guide", "Alex & Noela Gaming", "rotasi dua mode dan pilihan tim", "rotations for both modes and team options"),
   d("1554696590021763112", ["hsin"], "2026-09", "Hsin Build Recommendation", "Haruyuki Noheka", "target stat, tim, dan Resonance Chain", "stat targets, teams and Resonance Chain"),
@@ -101,7 +101,7 @@ export const sumberTopik = [
   { nama: "Till the Sea Turns Clear", oleh: { id: "Kuro Games", en: "Kuro Games" }, url: "https://wutheringwaves.kurogames.com/en/main/news/detail/3171", id: "tanggal banner terakhirnya", en: "the dates of her last banner", kelas: ["shorekeeper"], khusus: true },
   { nama: "Resonator Review: Shorekeeper", oleh: { id: "Kuro Games", en: "Kuro Games" }, url: "https://wutheringwaves.kurogames.com/en/main/news/detail/3132", id: "Echo, senjata, dan tim yang disarankan Kuro Games", en: "the Echoes, weapons and teams Kuro Games recommends", kelas: ["shorekeeper"], khusus: true },
   w("Shorekeeper/Combat", ["shorekeeper"], "Shorekeeper/Combat", "angka skill dan Resonance Chain", "skill and Resonance Chain numbers"),
-  w("Fallacy_of_No_Return/Echo", ["shorekeeper", "suisui", "chisa"], "Fallacy of No Return/Echo", "efek Echo utamanya", "what her main Echo does"),
+  w("Fallacy_of_No_Return/Echo", ["shorekeeper", "suisui", "chisa", "lily"], "Fallacy of No Return/Echo", "efek Echo utamanya", "what her main Echo does"),
   w("Stellar_Symphony", ["shorekeeper"], "Stellar Symphony", "efek senjatanya", "what the weapon does"),
   w("Starpath_Reverbs_II", ["shorekeeper"], "Starpath Reverbs II", "karakter di banner Reverb terakhir", "who was on the latest Reverb banner"),
   // Jingran
@@ -191,7 +191,7 @@ export const sumberTopik = [
   w("Variation", ["suisui"], "Variation", "efek senjatanya", "what the weapon does"),
   w("Call_of_the_Abyss", ["suisui"], "Call of the Abyss", "efek senjatanya", "what the weapon does"),
   w("Song_of_Feathered_Trace", ["suisui"], "Song of Feathered Trace", "efek set-nya", "what the set does"),
-  w("Rejuvenating_Glow", ["suisui", "chisa"], "Rejuvenating Glow", "efek set sementaranya", "what the starter set does"),
+  w("Rejuvenating_Glow", ["suisui", "chisa", "lily"], "Rejuvenating Glow", "efek set sementaranya", "what the starter set does"),
   w("Flowborne_Dream", ["suisui"], "Flowborne Dream", "tempat dan harganya", "where to find it and what it costs"),
   // Chisa
   d("1554701138815746048", ["chisa"], "2026-09", "Hsin & Chisa & Iuno Pull and Build Guide", "WW Echoes", "target stat, urutan senjata dan skill, dan siapa yang perlu menariknya", "stat targets, weapon and skill order, and who should pull her"),
@@ -215,6 +215,20 @@ export const sumberTopik = [
   w("Thread_of_Severed_Fate", ["chisa"], "Thread of Severed Fate", "efek set dan Echo-nya", "the set effect and its Echoes"),
   w("Reminiscence:_Threnodian_-_Leviathan", ["chisa"], "Reminiscence: Threnodian - Leviathan", "efek Echo utamanya", "what her main Echo does"),
   w("Summer_Flower", ["chisa"], "Summer Flower", "tempat dan harganya", "where to find it and what it costs"),
+  // Lily
+  d("1570325899407007815", ["lily"], "2026-11", "[V3.8] Lily & Sigrika & Qiuyuan Pull and Build Guide", "WW Echoes", "layak ditarik atau tidak, target stat, dan senjata", "whether to pull, stat targets and weapons"),
+  d("1570272884796948632", ["lily"], "2026-11", "[Version 3.8] Lily Build Recommendation", "Haruyuki Noheka", "Echo, urutan skill, dan tim di luar Unison dan Echo Skill", "Echoes, skill order and teams beyond Unison and Echo Skill"),
+  d("1570640156614987866", ["lily"], "2026-11", "\"Lily\" Build Infographic Guide", "WW Echoes", "urutan giliran empat timnya", "turn order for her four teams"),
+  d("1572957976245837955", ["lily"], "2026-12", "[version 3.8] rotation cards", "rolang", "rotasi mudahnya, tim Sigrika, dan soal bar ungu", "the easy rotation, the Sigrika team, and the purple gauge tip"),
+  d("1570318699502764154", ["lily"], "2026-11", "[V3.8] Lily Character/Skill Ascension Material & Farming Route", "WW Echoes", "jumlah dan tempat bahannya", "material amounts and where to get them"),
+  { nama: "Profile Reveal: Lily", oleh: { id: "Kuro Games", en: "Kuro Games" }, url: "https://wutheringwaves.kurogames.com/en/main/news/detail/5725", id: "penjelasan resmi skill-nya", en: "the official explanation of her skills", kelas: ["lily"], khusus: true },
+  w("Lily/Combat", ["lily"], "Lily/Combat", "angka skill dan Resonance Chain", "skill and Resonance Chain numbers"),
+  w("Lullaby", ["lily"], "Lullaby", "efek senjata khasnya", "what her signature weapon does"),
+  w("Cadenza", ["lily"], "Cadenza", "efek dan asalnya", "what it does and where it comes from"),
+  w("Static_Mist", ["lily"], "Static Mist", "efek senjatanya", "what the weapon does"),
+  w("Flower_of_Tinged_Yearning", ["lily"], "Flower of Tinged Yearning", "efek set dan Echo-nya", "the set effect and its Echoes"),
+  w("Formrender/Echo", ["lily"], "Formrender", "efek Echo utamanya", "what her main Echo does"),
+  w("Reverie_Lily", ["lily"], "Reverie Lily", "tempat dan harganya", "where to find it and what it costs"),
   // Game of Fate
   d("1588238206334410883", ["game-of-fate"], "2026-12", "Quick Game of Fate Guide (Dice Event)", "xris", "cara memakai preset Ensemble, dengan video", "how to use the Ensemble preset, with videos"),
   d("1585542081634504815", ["game-of-fate"], "2026-12", "(4.0) Square Up: Game of Fate (Dice Event) Quick Guide", "WiseSam", "urutan lawan dan build Elixir", "who to fight first, and an Elixir build"),
@@ -234,7 +248,7 @@ export const sumberTopik = [
   w("Data_Bank", ["beginner"], "Data Bank", "peluang Echo tiap level", "Echo rates at each level"),
   w("Waveplate", ["beginner"], "Waveplate", "pemulihan dan pemakaiannya", "how they refill and what they cost"),
   // Ikon di semua halaman topik (wuwa-ikon.mjs)
-  w("Wuthering_Waves_Wiki", ["anna", "mornye", "aemeath", "denia", "qingxiao", "hiyuki", "yangyang-xuanling", "hsin", "suoming", "shorekeeper", "jingran", "iuno", "lynae", "luuk-herssen", "suisui", "chisa", "game-of-fate", "endstate-matrix", "beginner"], "Wuthering Waves Wiki", "ikon senjata, Echo, dan bahan, karya Kuro Games", "weapon, Echo and material icons, artwork by Kuro Games"),
+  w("Wuthering_Waves_Wiki", ["anna", "mornye", "aemeath", "denia", "qingxiao", "hiyuki", "yangyang-xuanling", "hsin", "suoming", "shorekeeper", "jingran", "iuno", "lynae", "luuk-herssen", "suisui", "chisa", "lily", "game-of-fate", "endstate-matrix", "beginner"], "Wuthering Waves Wiki", "ikon senjata, Echo, dan bahan, karya Kuro Games", "weapon, Echo and material icons, artwork by Kuro Games"),
   // Semua versi
   w("Version", ["versions"], "Version", "daftar versi dan tanggalnya", "a list of versions and dates"),
   { nama: "Wuthering Waves News", oleh: { id: "Kuro Games", en: "Kuro Games" }, url: "https://wutheringwaves.kurogames.com/en/main/news", id: "catatan update resmi tiap versi", en: "the official patch notes for each version", kelas: ["versions", "beginner"], khusus: true },

@@ -26,25 +26,25 @@ export const SENJATA = [
   "Moongazer's Sigil", "Verity's Handle", "Aether Strike", "Stonard",
   "Spectrum Blaster", "Static Mist", "Phasic Homogenizer", "The Last Dance", "Solar Flame", "Relativistic Jet",
   "Daybreaker's Spine", "Pulsation Bracer", "Celestial Spiral", "Abyss Surges", "Blazing Justice", "Hollow Mirage",
-  "Firstlight's Herald", "Kumokiri", "Wildfire Mark", "Meditations on Mercy",
+  "Firstlight's Herald", "Kumokiri", "Wildfire Mark", "Meditations on Mercy", "Lullaby", "Cadenza",
 ];
 export const ECHO = [
   "Polemos", "Hyvatia", "Voidwing Moth", "Nameless Explorer", "Impermanence Heron", "Reactor Husk", "Fallacy of No Return", "Sigillum", "Inferno Rider",
   "Reminiscence: Denia", "Calamity Effigy", "Reminiscence: Threnodian - Voidborne Construct",
   "Thousand-Puppet Pavilion", "Nightmare: Crownless", "Reminiscence: Suhsin the Inevitable", "Nightmare: Tempest Mephis", "Bell-Borne Geochelone",
   "Myriad Snare: Rustfire Chassis", "The False Sovereign", "Porcelain Picket", "Stone Picket", "Kernel Puppet: Grief", "Kernel Puppet: Fright",
-  "Lady of the Sea", "Twin Nova: Nebulous Cannon", "Forbidden Bastion", "Reminiscence: Threnodian - Leviathan",
+  "Lady of the Sea", "Twin Nova: Nebulous Cannon", "Forbidden Bastion", "Reminiscence: Threnodian - Leviathan", "Formrender", "Skywatch Lancer",
 ];
 export const SONATA = [
   "Thorns of Ambition", "Pact of Neonlight Leap", "Reel of Spliced Memories", "Moonlit Clouds", "Halo of Starry Radiance", "Rejuvenating Glow", "Trailblazing Star",
   "Molten Rift", "Chromatic Foam", "Heart of Evil's Purge", "Sierra Gale", "Wishes of Quiet Snowfall", "Lingering Tunes",
   "Song of Feathered Trace", "Havoc Eclipse", "Heart of Sworn Vigil", "Void Thunder", "Flash of Electric Reflection",
-  "Lamp of Nether Road", "Crown of Valor", "Gusts of Welkin", "Windward Pilgrimage", "Rite of Gilded Revelation", "Celestial Light", "Thread of Severed Fate", "Midnight Veil",
+  "Lamp of Nether Road", "Crown of Valor", "Gusts of Welkin", "Windward Pilgrimage", "Rite of Gilded Revelation", "Celestial Light", "Thread of Severed Fate", "Midnight Veil", "Flower of Tinged Yearning",
 ];
 export const BAHAN = [
   "Suncoveter's Reach", "Rimewisp", "Dreamless Feather", "Edelschnee", "Flowborne Dream",
   "Cagebreaker's Slough", "Blood and Marrow", "To Tomorrow", "Burning Judgment", "Gemini Spore", "The Netherworld's Stare", "Our Choice", "Moss Amber", "Gold in Memory",
-  "Dream of Stars", "We Who Question", "Forged Empyrean's Sigh", "Blade Blossom", "Redbell", "Solidarity's Loneflame", "Cloudperch Seed", "Skyward Glazed Heart", "Bloom of Hearkening", "Remnant of the Wheel", "Miasmic Branch", "Topological Confinement", "Nova", "Sentinel's Dagger", "Abyssal Husk", "Sliverglow Bloom", "Polygon Core", "Cadence Seed", "Summer Flower", "Waveworn Residue", "When Irises Bloom", ...KELUARGA.flatMap(([, t, f]) => t.map(f)),
+  "Dream of Stars", "We Who Question", "Forged Empyrean's Sigh", "Blade Blossom", "Redbell", "Solidarity's Loneflame", "Cloudperch Seed", "Skyward Glazed Heart", "Bloom of Hearkening", "Remnant of the Wheel", "Miasmic Branch", "Topological Confinement", "Nova", "Sentinel's Dagger", "Abyssal Husk", "Sliverglow Bloom", "Polygon Core", "Cadence Seed", "Summer Flower", "Waveworn Residue", "When Irises Bloom", "Reverie Lily", ...KELUARGA.flatMap(([, t, f]) => t.map(f)),
   "Shell Credit", "Astrite", "Radiant Tide", "Forging Tide", "Lustrous Tide", "Waveplate", "Waveplate Crystal", "Premium Tuner", "Premium Sealed Tube",
 ];
 export const slug = (s) => s.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
@@ -54,7 +54,8 @@ export const slug = (s) => s.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/
  * Ikon untuk halaman Lynae: senjata, Suncoveter's Reach, Rimewisp, dan Dreamless Feather dari Resonator Review-nya (5616), Phasic Homogenizer dari 3790, Rite of Gilded Revelation dari 5044, dan empat tingkat Combustor dari gambar bahan WW Echoes di Discord resminya.
  * Ikon untuk halaman Luuk Herssen: tiga senjata dan Edelschnee dari Resonator Review-nya (5044), Waveworn Shard dan Exoswarm Pendant dari gambar bahan WW Echoes, dan Twin Nova: Nebulous Cannon dari screenshot pemain di Discord resminya.
  * Ikon untuk halaman Suisui: Firstlight's Herald dan Flowborne Dream dari Resonator Review-nya (5811), Forbidden Bastion dari gambar Echo WW Echoes di Discord resminya.
- * Ikon untuk halaman Chisa: senjata, dua Sonata, dan tiga bahan dari Resonator Review-nya (5498); Wildfire Mark, Aureate Zenith, dan Leviathan dari gambar build WW Echoes di Discord resminya. */
+ * Ikon untuk halaman Chisa: senjata, dua Sonata, dan tiga bahan dari Resonator Review-nya (5498); Wildfire Mark, Aureate Zenith, dan Leviathan dari gambar build WW Echoes di Discord resminya.
+ * Ikon untuk halaman Lily: Reverie Lily dari profil resminya (5725); dua senjata, dua Echo, dan Sonatanya dari gambar build WW Echoes dan Haruyuki Noheka di Discord resminya. */
 export const TANPA = [
   "Lamp of Nether Road",
   "The Last Dance", "Celestial Light",
