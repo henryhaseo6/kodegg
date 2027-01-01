@@ -2963,7 +2963,7 @@
   "roblox:roll-for-cars": {
    "nama": "Roll for Cars",
    "slug": "roll-for-cars",
-   "pemain": 10873,
+   "pemain": 10757,
    "jenis": "baru",
    "sejak": "2027-01-01T07:57:53.731Z",
    "kode": [
@@ -3066,6 +3066,37 @@
      "endsAt": "2027-01-08T07:41:19.000Z",
      "resmi": true,
      "date": "2027-01-01T07:40:38.856Z"
+    }
+   ]
+  },
+  "roblox:car-driving-indonesia": {
+   "nama": "Car Driving Indonesia",
+   "slug": "car-driving-indonesia",
+   "pemain": 6459,
+   "jenis": "baru",
+   "sejak": "2027-01-01T08:07:16.218Z",
+   "kode": [
+    {
+     "code": "HALLOWEEN26",
+     "reward": "350 Million RP",
+     "baru": true,
+     "s": "73b890e97e",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "350 Million RP",
+      "resmi": []
+     }
+    }
+   ],
+   "titip": [
+    {
+     "code": "HALLOWEEN26",
+     "reward": "350 Million RP",
+     "denSejak": "2027-01-01T01:01:11.384Z",
+     "firstSeenAt": "2027-01-01T08:01:37.681Z",
+     "date": "2027-01-01T01:01:11.384Z"
     }
    ]
   }
