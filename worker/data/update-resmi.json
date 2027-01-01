@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T03:31:32.916Z",
+ "updatedAt": "2027-01-01T03:36:08.858Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -6067,6 +6067,29 @@
    }
   ],
   "gov": [
+   {
+    "id": "1588397295576158259",
+    "waktu": "2027-01-01T03:00:48.581Z",
+    "url": "https://discord.com/channels/946719263866101821/946719766758973460/1588391517171749069",
+    "jenis": "event",
+    "sampai": "2027-01-03",
+    "judul": {
+     "id": "Co-Op Battle: Chatterbox",
+     "en": "Co-Op Battle: Chatterbox"
+    },
+    "isi": {
+     "id": "Co-Op battle sudah dimulai dengan musuh Chatterbox dan berlangsung sampai 3 Januari 2027 pukul 23:59 (UTC+9).",
+     "en": "The Co-Op battle has started with Chatterbox as the enemy and runs until 3 January 2027, 23:59 (UTC+9)."
+    },
+    "rincian": {
+     "id": [
+      "Akses: masuk lewat Lobby → Event → Coordinated Operation"
+     ],
+     "en": [
+      "Access: join via Lobby → Event → Coordinated Operation"
+     ]
+    }
+   },
    {
     "id": "1588397295576158259",
     "waktu": "2027-01-01T03:00:48.581Z",

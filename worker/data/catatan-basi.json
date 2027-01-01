@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T03:14:26.912Z",
+ "updatedAt": "2027-01-01T03:36:08.894Z",
  "v": 1,
  "versi": 1,
  "temuan": [
@@ -48,6 +48,22 @@
      "jenis": "berubah",
      "kutipan": "Bon currently focuses on one target for 6 seconds, ignoring everyone else.",
      "alasan": "Catatan bilang Bon ganti target tiap 3 detik, tapi pengumuman ini menyebut sekarang Bon fokus satu target selama 6 detik."
+    }
+   ]
+  },
+  {
+   "id": "1588392756139790337",
+   "game": "the-phone",
+   "waktu": "2026-12-31T21:18:47.604Z",
+   "url": "https://discord.com/channels/1531160030081191958/1569614313881341963/1588305445955576001",
+   "poin": [
+    {
+     "no": "ditolak",
+     "bagian": "Kalau kodenya ditolak",
+     "teks": "Developer hanya menyisakan satu kode aktif. Pada pertengahan Desember pemilik server menulis bahwa 10KLIKES satu-satunya yang masih bisa dipakai, jadi 8KLIKES, 4KLIKES, 3KLIKES, dan BLACKFRIDAY sudah mati.",
+     "jenis": "berubah",
+     "kutipan": "Redeem `THEPHONE2027` for:",
+     "alasan": "Catatan bilang cuma 10KLIKES yang masih aktif, tapi pesan ini membagikan kode baru THEPHONE2027 yang juga bisa ditukar."
     }
    ]
   },
@@ -106,14 +122,25 @@
      "alasan": "Catatan bilang Dread Ward menghapus semua debuff, termasuk Bleed, tapi sekarang Bleed cuma dipotong separuh stack-nya."
     }
    ]
+  },
+  {
+   "id": "1588392007662043239",
+   "game": "supes",
+   "waktu": "2027-01-01T03:02:45.523Z",
+   "url": null,
+   "poin": [
+    {
+     "no": "lain2",
+     "bagian": "Kapan kode berikutnya keluar?",
+     "teks": "Saat gamenya mencapai 25.000 like, menurut deskripsi resminya di Roblox. Kode juga sering datang bersama update besar, seperti CHRISTMAS dan BOMBSITE.",
+     "jenis": "berubah",
+     "kutipan": "Ok like goal code is 15KLIKES",
+     "alasan": "Catatan bilang kode berikutnya keluar di 25.000 like, tapi pengumuman ini menyebut kode 15KLIKES keluar di 15k like."
+    }
+   ]
   }
  ],
  "dibaca": {
-  "1585133646267031595": "5c4c64b19d36",
-  "1585134142222241846": "c338c717bd45",
-  "1585135106052325491": "38705c1cb021",
-  "1585135487004446772": "25a6d80bccd3",
-  "1585138559784845414": "c47de87cfd5a",
   "1585148358522314874": "f6cccba76ecc",
   "1585147709789053000": "b4ead65af24c",
   "1585168081397874901": "dac288a54f6a",
@@ -1192,6 +1219,17 @@
   "1588390110502723615": "eae036617b69",
   "1588390150046613535": "d7e9be70c86d",
   "1588390176286183497": "cdc710484865",
-  "1588390203695956150": "42d54a2f441d"
+  "1588390203695956150": "42d54a2f441d",
+  "1588393634259148893": "14098a1deb60",
+  "1588392282292355083": "aefe8adc0ecb",
+  "1588392318497591297": "78f040da3326",
+  "1588392347652063414": "86bcf9146e16",
+  "1588394472394330279": "b9ea06841c63",
+  "1588391748713840643": "c347718b1360",
+  "1588391615821647974": "a78df46277f0",
+  "1588392007662043239": "82c2b1fe90f1",
+  "1588392756139790337": "9cec6225069b",
+  "1588392490212392975": "f47c28852fde",
+  "1588392628918161469": "b2c7ed3184c9"
  }
 }
