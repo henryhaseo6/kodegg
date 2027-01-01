@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T08:01:09.569Z",
+ "updatedAt": "2027-01-01T08:52:07.276Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -34,11 +34,11 @@
   "1583710403215630387": "1588424801977110662",
   "1583839939781599292": "1588250400103071879",
   "1584088213268594859": "1588201173624819847",
-  "1584114733475438642": "1588463725193592923",
+  "1584114733475438642": "1588478629174575225",
   "1584467313623699549": "1588262449948131383",
   "1584487925129805874": "1588415372602777754",
   "1584636479571886150": "1588378232355299471",
-  "1584951581517021235": "1588453209389662414",
+  "1584951581517021235": "1588475991792296143",
   "1585613661584494734": "1588311497732259973",
   "1585708586577952921": "1588249268123205804",
   "1586003492919709857": "1588139930901684319",
@@ -2243,70 +2243,6 @@
      "Christmas"
     ]
    }
-  },
-  {
-   "id": "1585991400414257294",
-   "waktu": "2026-12-25T12:02:39.151Z",
-   "game": "kingshot",
-   "platform": "mobile",
-   "server": "Kingshot",
-   "url": "https://discord.com/channels/1260478586188730398/1260536696110448690/1585991161326076106",
-   "channelAsal": "Kingshot #📱▏social_media_feed",
-   "kode": [],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "@here Kingshot just posted a photo here: https://www.facebook.com/photo.php?fbid=122273409650333444&set=a.122128992728333444&type=3 ! 🎄 Merry Christmas! ✨ 🎅 Looks like Santa was scrolling through wish list after all! He left a little Kingshot just posted a photo on Facebook! Po",
-   "ai": true,
-   "dihapus": true
-  },
-  {
-   "id": "1585994721267028081",
-   "waktu": "2026-12-25T12:07:13.666Z",
-   "game": "wuwa",
-   "platform": "mobile",
-   "server": "Wuthering Waves Official",
-   "url": "https://discord.com/channels/963760374543450182/996616891802075146/1585992312725446777",
-   "channelAsal": "Wuthering Waves Official #twitter-feed",
-   "kode": [],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "Hello Rovers! **Wuthering_Waves** just posted a new Tweet! <a:ChixiaWave:1092659079207473234> <https://twitter.com/Wuthering_Waves/status/2136401574251639178> Wuthering Waves V4.0 Content Submission Event Now Live! Share your experiences and adventures in the new version through ",
-   "ai": true,
-   "dihapus": true
-  },
-  {
-   "id": "1585995109449867286",
-   "waktu": "2026-12-25T12:07:14.157Z",
-   "game": "wuwa",
-   "platform": "mobile",
-   "server": "Wuthering Waves Official",
-   "url": "https://discord.com/channels/963760374543450182/996616891802075146/1585992314785112156",
-   "channelAsal": "Wuthering Waves Official #twitter-feed",
-   "kode": [],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "Hello Rovers! **Wuthering_Waves** just posted a new Tweet! <a:ChixiaWave:1092659079207473234> <https://twitter.com/Wuthering_Waves/status/2136409116365226315> Unwrap Your Surprise! 🎁 It's the season of giving, and everyone's gathered for a little gift exchange! From sweet treats",
-   "ai": true,
-   "dihapus": true
-  },
-  {
-   "id": "1585995111521587294",
-   "waktu": "2026-12-25T12:07:14.445Z",
-   "game": "wuwa",
-   "platform": "mobile",
-   "server": "Wuthering Waves Official",
-   "url": "https://discord.com/channels/963760374543450182/996616891802075146/1585992315992940616",
-   "channelAsal": "Wuthering Waves Official #twitter-feed",
-   "kode": [],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "Hello Rovers! **Wuthering_Waves** just posted a new Tweet! <a:ChixiaWave:1092659079207473234> <https://twitter.com/Wuthering_Waves/status/2136416681039892728> Notice on the Fix Schedule for the \"Starpaths Intertwined\" Journey Points Calculation Issue Dear Rovers, Following the la",
-   "ai": true,
-   "dihapus": true
   },
   {
    "id": "1585995381643419710",
@@ -22718,6 +22654,90 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "**Happy New Year, everyone! 🎉** Thank you for being part of our community. Wishing you all happiness, success and lots of rare cars in 2027! ❤️ **New Code:** **HAPPYNEWYEAR** - 1x New Year Container Expires on: <t:1799394079:s> @everyone",
+   "ai": true
+  },
+  {
+   "id": "1588467192004083733",
+   "waktu": "2027-01-01T07:54:17.753Z",
+   "game": "grimwilds",
+   "platform": "roblox",
+   "server": "Grimwilds",
+   "url": "https://discord.com/channels/1487106852025270385/1581342366084767794/1588465375392309249",
+   "channelAsal": "Grimwilds #updates",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "Brawler: - Ground Pound reworked: spends all your Momentum. Base damage 6.5 → 10, plus 1.5 per Momentum - Spending 3+ Momentum on it Dazes everyone it hits. It still builds 1 Momentum per enemy hit - Earthshaker: Ground Pound now always Dazes - Shake It Off reworked: spending 3+ ",
+   "ai": true
+  },
+  {
+   "id": "1588467973230825544",
+   "waktu": "2027-01-01T08:00:15.629Z",
+   "game": "nikki",
+   "platform": "mobile",
+   "server": "Infinity Nikki",
+   "url": "https://discord.com/channels/1245702850340978751/1248178957258330173/1588466876432777216",
+   "channelAsal": "Infinity Nikki #newsfeed",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "Miraland's 2027 New Year's Resolution After careful consideration, our top goal for the new year has been decided— Wear the ____________ outfit! Stylists, let's hear your ideas—fill in the blank! Maybe it's a style we've never seen in Miraland, a long-awaited new theme, or an ent",
+   "ai": true
+  },
+  {
+   "id": "1588468076012118039",
+   "waktu": "2027-01-01T08:00:49.148Z",
+   "game": "gov",
+   "platform": "mobile",
+   "server": "NIKKE",
+   "url": "https://discord.com/channels/946719263866101821/946719766758973460/1588467017021792403",
+   "channelAsal": "NIKKE #game-news",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "https://twitter.com/NIKKE_en/status/2138908098274418935 <:neort:875080101035917332>https://twitter.com/NIKKE_en/status/2128066654525374665 【Birthday Event Starts!】 With the arrival of 2027, the Birthday Event is now underway! 🎉 The event is triggered when Commanders who have inp",
+   "ai": true,
+   "dihapus": true
+  },
+  {
+   "id": "1588475991792296143",
+   "waktu": "2027-01-01T08:36:28.900000+00:00",
+   "game": "gov",
+   "platform": "mobile",
+   "server": "NIKKE",
+   "url": "https://discord.com/channels/946719263866101821/946719766758973460/1588467017021792403",
+   "channelAsal": "NIKKE #game-news",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "https://twitter.com/NIKKE_en/status/2138908098274418935 <:neort:875080101035917332>https://twitter.com/NIKKE_en/status/2128066654525374665 【Birthday Event Starts!】 With the arrival of 2027, the Birthday Event is now underway! 🎉 The event is triggered when Commanders who have inp"
+  },
+  {
+   "id": "1588478629174575225",
+   "waktu": "2027-01-01T08:26:04.433Z",
+   "game": "meme-defense",
+   "platform": "roblox",
+   "server": "Meme Defense",
+   "url": "https://discord.com/channels/1290114207462854737/1393715304827195513/1588473372587851910",
+   "channelAsal": null,
+   "kode": [
+    {
+     "code": "NEWYEAR",
+     "reward": "500 gems + 3 trait shards",
+     "endsAt": "2027-01-04T08:26:04.433Z"
+    },
+    {
+     "code": "THANKSFOR25KLIKES",
+     "reward": "1k gems + 15 trait shards",
+     "endsAt": "2027-01-03T08:26:04.433Z"
+    }
+   ],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "`NEWYEAR` - 500 gems, 3 trait shards (level req 5) - expires in 3 days `THANKSFOR25KLIKES` - 1k gems, 15 trait shards (level req 15) - expires in 2 days",
    "ai": true
   }
  ]

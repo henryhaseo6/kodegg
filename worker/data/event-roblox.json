@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T08:07:00.843Z",
+ "updatedAt": "2027-01-01T08:57:36.014Z",
  "v": 1,
  "jadwal": {
   "1-anime-destroy-planet": [
@@ -1062,6 +1062,14 @@
     "judul": "Update 13",
     "mulai": "2027-01-03T18:00:15.762Z",
     "akhir": "2027-01-10T18:00:15.762Z"
+   }
+  ],
+  "destroy-planets-for-powers": [
+   {
+    "id": "3346298947384771191",
+    "judul": "MUI GOKU + AA",
+    "mulai": "2027-01-02T14:00:15.845Z",
+    "akhir": "2027-01-04T14:00:15.845Z"
    }
   ],
   "detective-duck": [
@@ -5450,14 +5458,6 @@
     "judul": "December Update",
     "mulai": "2026-12-06T01:00:38.613Z",
     "akhir": "2027-01-10T01:00:38.613Z"
-   }
-  ],
-  "parkour-fighting-game": [
-   {
-    "id": "5118248278347088469",
-    "judul": "NEW YEAR FIREWORKS SHOW!",
-    "mulai": "2026-12-31T18:50:10.379Z",
-    "akhir": "2027-01-01T08:10:10.379Z"
    }
   ],
   "penny-to-billionaire": [

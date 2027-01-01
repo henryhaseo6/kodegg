@@ -1,1947 +1,6 @@
 {
  "v": 1,
  "game": {
-  "mobile:kingshot": {
-   "nama": "Kingshot",
-   "slug": "kingshot",
-   "pemain": 0,
-   "jenis": "baru",
-   "sejak": "2027-01-01T00:51:30.983Z",
-   "kode": [
-    {
-     "code": "LUCKY27",
-     "reward": null,
-     "endsAt": "2027-01-04T23:59:59.000Z",
-     "baru": true,
-     "s": "59c4759b8c",
-     "putusan": "ok"
-    },
-    {
-     "code": "FORTHEKINGDOM",
-     "reward": null,
-     "s": "761f4fb079",
-     "putusan": "ok"
-    },
-    {
-     "code": "KS27TGS",
-     "reward": null,
-     "s": "a5f1b36cf6",
-     "putusan": "ok"
-    },
-    {
-     "code": "VIP777",
-     "reward": "2x Gold Key, 2x Mythic Conquest Skill Book, 200x Diamonds, 2x Mythic Expedition Skill Manual",
-     "s": "417d53ee5a",
-     "putusan": "ok"
-    }
-   ],
-   "titip": [
-    {
-     "code": "LUCKY27",
-     "reward": "",
-     "date": "2027-01-01T00:27:32.752Z",
-     "firstSeenAt": "2027-01-01T00:42:06.382Z",
-     "endsAt": "2027-01-04T23:59:59.000Z"
-    }
-   ]
-  },
-  "mobile:gov": {
-   "nama": "Goddess of Victory: NIKKE",
-   "slug": "goddess-of-victory-nikke",
-   "pemain": 0,
-   "jenis": "baru",
-   "sejak": "2027-01-01T01:28:04.913Z",
-   "kode": [
-    {
-     "code": "RebornintoLight",
-     "reward": "1 Recruit Voucher",
-     "baru": true,
-     "s": "a50926cf11",
-     "putusan": "ok"
-    },
-    {
-     "code": "DOROTHY2027GIFT",
-     "reward": "Advanced Recruit Voucher ×2 · Growth Set (24H) ×1",
-     "endsAt": "2027-01-27T14:59:59.000Z",
-     "s": "9b2a5fa37d",
-     "putusan": "ok"
-    },
-    {
-     "code": "GODDESS2027GIFT",
-     "reward": "Advanced Recruit Voucher ×2 · Code Manual Selection Box ×20 · Darling for a Day ×3",
-     "endsAt": "2027-01-27T14:59:59.000Z",
-     "s": "12c941338a",
-     "putusan": "ok"
-    },
-    {
-     "code": "MATIS2027GIFT",
-     "reward": "Advanced Recruit Voucher ×2 · Skill Manual Box ×2",
-     "endsAt": "2027-01-27T14:59:59.000Z",
-     "s": "4544461bb0",
-     "putusan": "ok"
-    },
-    {
-     "code": "EDEN2027GIFT",
-     "reward": "Advanced Recruit Voucher ×2 · Ultra Boost Module ×50",
-     "endsAt": "2027-01-27T14:59:59.000Z",
-     "s": "43b76f5330",
-     "putusan": "ok"
-    },
-    {
-     "code": "COUNTERS2027GIFT",
-     "reward": "Advanced Recruit Voucher ×2 · Burst Manual Box ×2",
-     "endsAt": "2027-01-27T14:59:59.000Z",
-     "s": "6ba28848c0",
-     "putusan": "ok"
-    }
-   ],
-   "titip": [
-    {
-     "code": "RebornintoLight",
-     "reward": "1 Recruit Voucher",
-     "date": "2027-01-01T01:16:22.067Z",
-     "firstSeenAt": "2027-01-01T01:22:29.155Z"
-    }
-   ]
-  },
-  "mobile:afka": {
-   "nama": "AFK Arena",
-   "slug": "afk-arena",
-   "pemain": 0,
-   "jenis": "baru",
-   "sejak": "2027-01-01T05:38:52.540Z",
-   "kode": [
-    {
-     "code": "DON2027classic",
-     "reward": null,
-     "endsAt": "2027-01-30T16:00:00.000Z",
-     "baru": true,
-     "s": "9965eacae1",
-     "putusan": "ok"
-    },
-    {
-     "code": "b4kzm2fbvx",
-     "reward": null,
-     "endsAt": "2027-01-19T16:00:00.000Z",
-     "s": "bc14026d00",
-     "putusan": "ok"
-    },
-    {
-     "code": "goafkxdanmachi",
-     "reward": null,
-     "endsAt": "2027-01-13T23:59:00.000Z",
-     "s": "bcf4c16358",
-     "putusan": "ok"
-    }
-   ],
-   "titip": [
-    {
-     "code": "DON2027classic",
-     "reward": "",
-     "date": "2027-01-01T05:23:47.279Z",
-     "firstSeenAt": "2027-01-01T05:32:48.488Z",
-     "endsAt": "2027-01-30T16:00:00.000Z"
-    }
-   ]
-  },
-  "mobile:afkac": {
-   "nama": "AFK Arena: Companions",
-   "slug": "afk-arena-companions",
-   "pemain": 0,
-   "jenis": "baru",
-   "sejak": "2027-01-01T05:38:52.540Z",
-   "kode": [
-    {
-     "code": "DON2027companions",
-     "reward": null,
-     "endsAt": "2027-01-30T16:00:00.000Z",
-     "baru": true,
-     "s": "c0b0defb10",
-     "putusan": "ok"
-    },
-    {
-     "code": "b46d96xhmq",
-     "reward": null,
-     "endsAt": "2027-01-19T16:00:00.000Z",
-     "s": "771b352cc1",
-     "putusan": "ok"
-    },
-    {
-     "code": "afkxdanmachigo",
-     "reward": null,
-     "endsAt": "2027-01-13T23:59:00.000Z",
-     "s": "14b17821e1",
-     "putusan": "ok"
-    }
-   ],
-   "titip": [
-    {
-     "code": "DON2027companions",
-     "reward": "",
-     "date": "2027-01-01T05:23:47.279Z",
-     "firstSeenAt": "2027-01-01T05:32:48.488Z",
-     "endsAt": "2027-01-30T16:00:00.000Z"
-    }
-   ]
-  },
-  "roblox:thrift-off": {
-   "nama": "Thrift Off!",
-   "slug": "thrift-off",
-   "pemain": 122801,
-   "jenis": "baru",
-   "sejak": "2027-01-01T02:06:54.608Z",
-   "kode": [
-    {
-     "code": "HAPPY2027",
-     "reward": "2,027 cash",
-     "endsAt": "2027-01-07T23:59:59Z",
-     "baru": true,
-     "resmi": true,
-     "s": "c3091f648d",
-     "putusan": "ok"
-    },
-    {
-     "code": "GOLDENHOUR",
-     "reward": "a full gold party look (top, skirt + heels)",
-     "endsAt": "2027-01-07T23:59:59Z",
-     "baru": true,
-     "resmi": true,
-     "s": "2075639a7f",
-     "putusan": "ok"
-    },
-    {
-     "code": "3WEEKS",
-     "reward": "strawberry cake bag + 1,000 cash",
-     "endsAt": "2027-01-07T23:59:59Z",
-     "baru": true,
-     "resmi": true,
-     "s": "bae43cb7c6",
-     "putusan": "ok"
-    },
-    {
-     "code": "MIDNIGHT",
-     "reward": "1 free restock",
-     "endsAt": "2027-01-01T23:59:59Z",
-     "baru": true,
-     "resmi": true,
-     "s": "6108ba882c",
-     "putusan": "ok"
-    },
-    {
-     "code": "MERRYTHRIFT",
-     "reward": "2000 cash and 4 exclusive pieces",
-     "resmi": true,
-     "s": "08b2eaf2b4",
-     "putusan": "ok"
-    }
-   ],
-   "titip": [
-    {
-     "code": "HAPPY2027",
-     "reward": "2,027 cash",
-     "sejak": "2027-01-01T00:00:21.794Z",
-     "endsAt": "2027-01-07T23:59:59Z",
-     "resmi": true,
-     "date": "2027-01-01T00:00:21.794Z"
-    },
-    {
-     "code": "GOLDENHOUR",
-     "reward": "a full gold party look (top, skirt + heels)",
-     "sejak": "2027-01-01T00:00:21.794Z",
-     "endsAt": "2027-01-07T23:59:59Z",
-     "resmi": true,
-     "date": "2027-01-01T00:00:21.794Z"
-    },
-    {
-     "code": "3WEEKS",
-     "reward": "strawberry cake bag + 1,000 cash",
-     "sejak": "2027-01-01T00:00:21.794Z",
-     "endsAt": "2027-01-07T23:59:59Z",
-     "resmi": true,
-     "date": "2027-01-01T00:00:21.794Z"
-    },
-    {
-     "code": "MIDNIGHT",
-     "reward": "1 free restock",
-     "sejak": "2027-01-01T00:00:21.794Z",
-     "endsAt": "2027-01-01T23:59:59Z",
-     "resmi": true,
-     "date": "2027-01-01T00:00:21.794Z"
-    }
-   ]
-  },
-  "roblox:practical-basketball": {
-   "nama": "Practical Basketball",
-   "slug": "practical-basketball",
-   "pemain": 50856,
-   "jenis": "baru",
-   "sejak": "2027-01-01T05:57:37.140Z",
-   "kode": [
-    {
-     "code": "HAPPYNEWYEARS",
-     "reward": "15,000 coins",
-     "baru": true,
-     "resmi": true,
-     "s": "04424372ee",
-     "putusan": "ok"
-    },
-    {
-     "code": "PB2027",
-     "reward": "15,000 coins",
-     "baru": true,
-     "resmi": true,
-     "s": "65efda32c5",
-     "putusan": "ok"
-    },
-    {
-     "code": "NEWYEARSDAY",
-     "reward": "25,000 coins",
-     "baru": true,
-     "resmi": true,
-     "s": "7dd99b64f7",
-     "putusan": "ok"
-    },
-    {
-     "code": "PBXMAS2026",
-     "reward": null,
-     "resmi": true,
-     "s": "6a8b3cffbc",
-     "putusan": "ok"
-    },
-    {
-     "code": "XMAS2026",
-     "reward": "30,000 Coins, 100 Tickets, 2x Coins, Badges, Rep (5 Games Each)",
-     "resmi": true,
-     "s": "c7c8b5a123",
-     "putusan": "ok"
-    },
-    {
-     "code": "CHRISTMAS2026",
-     "reward": "15,000 Coins",
-     "resmi": true,
-     "s": "ccc5adc7a2",
-     "putusan": "ok"
-    },
-    {
-     "code": "XMASUPDATE",
-     "reward": "15,000 Coins",
-     "resmi": true,
-     "s": "10e0a45f75",
-     "putusan": "ok"
-    },
-    {
-     "code": "QUICKUPDATE",
-     "reward": "15,000 Coins",
-     "resmi": true,
-     "s": "79549e644d",
-     "putusan": "ok"
-    }
-   ],
-   "titip": [
-    {
-     "code": "HAPPYNEWYEARS",
-     "reward": "15,000 coins",
-     "sejak": "2027-01-01T05:39:12.042Z",
-     "resmi": true,
-     "date": "2027-01-01T05:39:12.042Z"
-    },
-    {
-     "code": "PB2027",
-     "reward": "15,000 coins",
-     "sejak": "2027-01-01T05:39:12.042Z",
-     "resmi": true,
-     "date": "2027-01-01T05:39:12.042Z"
-    },
-    {
-     "code": "NEWYEARSDAY",
-     "reward": "25,000 coins",
-     "sejak": "2027-01-01T05:39:12.042Z",
-     "resmi": true,
-     "date": "2027-01-01T05:39:12.042Z"
-    }
-   ]
-  },
-  "roblox:road-to-area-51": {
-   "nama": "Road to Area 51",
-   "slug": "road-to-area-51",
-   "pemain": 44103,
-   "jenis": "baru",
-   "sejak": "2027-01-01T03:15:42.045Z",
-   "kode": [
-    {
-     "code": "HAPPY2027",
-     "reward": null,
-     "baru": true,
-     "resmi": true,
-     "s": "58ee899037",
-     "putusan": "ok"
-    },
-    {
-     "code": "COUNTDOWN",
-     "reward": null,
-     "baru": true,
-     "resmi": true,
-     "s": "fc4d8d9b1a",
-     "putusan": "ok"
-    },
-    {
-     "code": "NYEPLATE",
-     "reward": null,
-     "baru": true,
-     "resmi": true,
-     "s": "1dca7b6a07",
-     "putusan": "ok"
-    },
-    {
-     "code": "NYEGLOW",
-     "reward": null,
-     "baru": true,
-     "resmi": true,
-     "s": "8b544dbb44",
-     "putusan": "ok"
-    },
-    {
-     "code": "200M",
-     "reward": null,
-     "baru": true,
-     "resmi": true,
-     "s": "a3055ec883",
-     "putusan": "ok"
-    },
-    {
-     "code": "MERRYXMAS",
-     "reward": "Stamps",
-     "resmi": true,
-     "s": "36b70605ef",
-     "putusan": "ok"
-    },
-    {
-     "code": "NORTHPOLE",
-     "reward": "Stamps",
-     "resmi": true,
-     "s": "22900f310e",
-     "putusan": "ok"
-    },
-    {
-     "code": "XMASFLAG",
-     "reward": "Flag",
-     "resmi": true,
-     "s": "b2a777d685",
-     "putusan": "ok"
-    },
-    {
-     "code": "XMASPT1",
-     "reward": "50 Stamps",
-     "resmi": true,
-     "s": "84061e94f3",
-     "putusan": "ok"
-    },
-    {
-     "code": "HAPPYXMAS",
-     "reward": "25 Stamps",
-     "resmi": true,
-     "s": "13ec7d5501",
-     "putusan": "ok"
-    }
-   ],
-   "titip": [
-    {
-     "code": "HAPPY2027",
-     "reward": "",
-     "sejak": "2026-12-31T22:03:17.551Z",
-     "resmi": true,
-     "date": "2026-12-31T22:03:17.551Z"
-    },
-    {
-     "code": "COUNTDOWN",
-     "reward": "",
-     "sejak": "2026-12-31T22:03:17.551Z",
-     "resmi": true,
-     "date": "2026-12-31T22:03:17.551Z"
-    },
-    {
-     "code": "NYEPLATE",
-     "reward": "",
-     "sejak": "2026-12-31T22:03:17.551Z",
-     "resmi": true,
-     "date": "2026-12-31T22:03:17.551Z"
-    },
-    {
-     "code": "NYEGLOW",
-     "reward": "",
-     "sejak": "2026-12-31T22:03:17.551Z",
-     "resmi": true,
-     "date": "2026-12-31T22:03:17.551Z"
-    },
-    {
-     "code": "200M",
-     "reward": "",
-     "sejak": "2026-12-31T22:03:17.551Z",
-     "resmi": true,
-     "date": "2026-12-31T22:03:17.551Z"
-    }
-   ]
-  },
-  "roblox:grimwilds": {
-   "nama": "Grimwilds",
-   "slug": "grimwilds",
-   "pemain": 14670,
-   "jenis": "baru",
-   "sejak": "2027-01-01T03:15:42.045Z",
-   "kode": [
-    {
-     "code": "NewYears",
-     "reward": null,
-     "baru": true,
-     "resmi": true,
-     "s": "1198065b69",
-     "putusan": "ok"
-    },
-    {
-     "code": "NEWBEGINNINGS",
-     "reward": null,
-     "endsAt": "2027-01-07T22:14:28.392Z",
-     "baru": true,
-     "resmi": true,
-     "s": "7f79471ea0",
-     "putusan": "ok"
-    },
-    {
-     "code": "50KLIKES",
-     "reward": "Free rewards (level 8 required)",
-     "endsAt": "2027-01-03T18:46:58.498Z",
-     "resmi": true,
-     "s": "5b0ce0eb76",
-     "putusan": "ok"
-    },
-    {
-     "code": "20kccubonus",
-     "reward": "5 Race Rerolls and 5 Variant Rerolls",
-     "resmi": true,
-     "s": "2c8fd49de5",
-     "putusan": "ok"
-    },
-    {
-     "code": "Christmas",
-     "reward": "Race Rerolls and Variant Rerolls",
-     "resmi": true,
-     "s": "6d9837a176",
-     "putusan": "ok"
-    },
-    {
-     "code": "GRIMSMAS",
-     "reward": "Race Rerolls and Variant Rerolls",
-     "resmi": true,
-     "s": "3ec9766568",
-     "putusan": "ok"
-    },
-    {
-     "code": "RELEASE",
-     "reward": "12 Race Rerolls and 7 Variant Rerolls",
-     "resmi": true,
-     "s": "f5b7e00f59",
-     "putusan": "ok"
-    }
-   ],
-   "titip": [
-    {
-     "code": "NEWBEGINNINGS",
-     "reward": "",
-     "sejak": "2026-12-31T22:14:28.392Z",
-     "endsAt": "2027-01-07T22:14:28.392Z",
-     "resmi": true,
-     "date": "2026-12-31T22:14:28.392Z"
-    },
-    {
-     "code": "NewYears",
-     "reward": "",
-     "sejak": "2027-01-01T02:37:05.753Z",
-     "resmi": true,
-     "date": "2027-01-01T02:37:05.753Z"
-    }
-   ]
-  },
-  "roblox:build-an-army": {
-   "nama": "Build an Army!",
-   "slug": "build-an-army",
-   "pemain": 12663,
-   "jenis": "baru",
-   "sejak": "2027-01-01T07:06:03.110Z",
-   "kode": [
-    {
-     "code": "NEWYEARNEWARMY",
-     "reward": null,
-     "baru": true,
-     "resmi": true,
-     "s": "9af69dbc45",
-     "putusan": "ok"
-    },
-    {
-     "code": "NEWYEAR2027",
-     "reward": null,
-     "baru": true,
-     "resmi": true,
-     "s": "bf8a4d012e",
-     "putusan": "ok"
-    },
-    {
-     "code": "flurry",
-     "reward": null,
-     "baru": true,
-     "resmi": true,
-     "s": "dd965b987f",
-     "putusan": "ok"
-    },
-    {
-     "code": "adminheist",
-     "reward": null,
-     "baru": true,
-     "resmi": true,
-     "s": "56a42f4313",
-     "putusan": "ok"
-    },
-    {
-     "code": "newyearmagic",
-     "reward": null,
-     "baru": true,
-     "resmi": true,
-     "s": "890aaf660d",
-     "putusan": "ok"
-    },
-    {
-     "code": "rollriot",
-     "reward": null,
-     "baru": true,
-     "resmi": true,
-     "s": "ce12051392",
-     "putusan": "ok"
-    },
-    {
-     "code": "10klikes",
-     "reward": null,
-     "baru": true,
-     "resmi": true,
-     "s": "764565fe2d",
-     "putusan": "ok"
-    },
-    {
-     "code": "1mvisits",
-     "reward": null,
-     "baru": true,
-     "resmi": true,
-     "s": "84f932271d",
-     "putusan": "ok"
-    },
-    {
-     "code": "xmasupd",
-     "reward": "500 snowflakes",
-     "baru": true,
-     "resmi": true,
-     "s": "8d54f99b18",
-     "putusan": "ok"
-    },
-    {
-     "code": "luckyboots",
-     "reward": "5 min 2× Luck",
-     "baru": true,
-     "resmi": true,
-     "s": "1b5da57a66",
-     "putusan": "ok"
-    }
-   ],
-   "titip": [
-    {
-     "code": "10klikes",
-     "reward": "",
-     "sejak": "2026-12-31T21:14:34.701Z",
-     "resmi": true,
-     "date": "2026-12-31T21:14:34.701Z"
-    },
-    {
-     "code": "1mvisits",
-     "reward": "",
-     "sejak": "2026-12-31T21:14:34.701Z",
-     "resmi": true,
-     "date": "2026-12-31T21:14:34.701Z"
-    },
-    {
-     "code": "NEWYEARNEWARMY",
-     "reward": "",
-     "sejak": "2026-12-31T21:14:34.701Z",
-     "resmi": true,
-     "date": "2026-12-31T21:14:34.701Z"
-    },
-    {
-     "code": "NEWYEAR2027",
-     "reward": "",
-     "sejak": "2026-12-31T21:14:34.701Z",
-     "resmi": true,
-     "date": "2026-12-31T21:14:34.701Z"
-    },
-    {
-     "code": "flurry",
-     "reward": "",
-     "sejak": "2026-12-31T21:14:34.701Z",
-     "resmi": true,
-     "date": "2026-12-31T21:14:34.701Z"
-    },
-    {
-     "code": "xmasupd",
-     "reward": "500 snowflakes",
-     "sejak": "2026-12-31T21:14:34.701Z",
-     "resmi": true,
-     "date": "2026-12-31T21:14:34.701Z"
-    },
-    {
-     "code": "luckyboots",
-     "reward": "5 min 2× Luck",
-     "sejak": "2026-12-31T21:14:34.701Z",
-     "resmi": true,
-     "date": "2026-12-31T21:14:34.701Z"
-    },
-    {
-     "code": "payday",
-     "reward": "5 min x2Cash",
-     "sejak": "2026-12-31T21:14:34.701Z",
-     "resmi": true,
-     "date": "2026-12-31T21:14:34.701Z"
-    },
-    {
-     "code": "yetiraid",
-     "reward": "2,500 Snowflakes + 5 Yeti wins",
-     "sejak": "2026-12-31T21:14:34.701Z",
-     "resmi": true,
-     "date": "2026-12-31T21:14:34.701Z"
-    },
-    {
-     "code": "adminheist",
-     "reward": "",
-     "sejak": "2026-12-31T21:14:34.701Z",
-     "resmi": true,
-     "date": "2026-12-31T21:14:34.701Z"
-    },
-    {
-     "code": "newyearmagic",
-     "reward": "",
-     "sejak": "2026-12-31T21:14:34.701Z",
-     "resmi": true,
-     "date": "2026-12-31T21:14:34.701Z"
-    },
-    {
-     "code": "rollriot",
-     "reward": "",
-     "sejak": "2026-12-31T21:14:34.701Z",
-     "resmi": true,
-     "date": "2026-12-31T21:14:34.701Z"
-    },
-    {
-     "code": "discord",
-     "reward": "20 min x2Cash",
-     "sejak": "2026-12-31T21:14:34.701Z",
-     "resmi": true,
-     "date": "2026-12-31T21:14:34.701Z"
-    }
-   ]
-  },
-  "roblox:shinobi-origins": {
-   "nama": "Shinobi Origins",
-   "slug": "shinobi-origins",
-   "pemain": 6529,
-   "jenis": "baru",
-   "sejak": "2027-01-01T03:36:58.084Z",
-   "kode": [
-    {
-     "code": "HAPPYNEWYEAR",
-     "reward": "100 Spins · 1 Hour of 2x Luck · 1 Hour of 2x Drops · Kuromu Chakra x3 · Stat Reset x1 · Skill Tree Reset x1 · 2x Mastery for 30 Minutes",
-     "endsAt": "2027-01-03T03:00:07.399Z",
-     "baru": true,
-     "resmi": true,
-     "s": "de31688301",
-     "putusan": "ok"
-    },
-    {
-     "code": "90KLIKES",
-     "reward": "70 spins",
-     "endsAt": "2027-01-02T22:00:21.237Z",
-     "baru": true,
-     "resmi": true,
-     "s": "bc169b121d",
-     "putusan": "ok"
-    },
-    {
-     "code": "700KVISITS",
-     "reward": "50 SPINS + 2X LUCK 30 MINS + 1 Hour 2x drop (yes 30 min added to you guys) + Kuromu Chakra + 15K CANDY CANES",
-     "resmi": true,
-     "s": "56e847be4e",
-     "putusan": "ok"
-    },
-    {
-     "code": "100KMEMBERS",
-     "reward": "100 Spins + 15 Min of 2x Luck + 15 Min of 2x Drops + 10,000 Candy Canes",
-     "resmi": true,
-     "s": "d6ce82bd0c",
-     "putusan": "ok"
-    },
-    {
-     "code": "CANDYSHUTDOWN",
-     "reward": "30 Spins + 15 Min 2x Drop + 15K Candy + 1 Stat reset",
-     "resmi": true,
-     "s": "d93c8175a7",
-     "putusan": "ok"
-    },
-    {
-     "code": "SNOWY",
-     "reward": "1x Skill Tree Reset + 1x Stat Reset (your points) + 25,000 Candy Canes",
-     "resmi": true,
-     "s": "63dabde8a2",
-     "putusan": "ok"
-    },
-    {
-     "code": "MERRYCHRISTMAS",
-     "reward": "100 SPINS + 15 MIN 2X LUCK",
-     "resmi": true,
-     "s": "7769d59599",
-     "putusan": "ok"
-    },
-    {
-     "code": "SNOWNOW",
-     "reward": "30 SPINS",
-     "resmi": true,
-     "s": "bb6293875b",
-     "putusan": "ok"
-    },
-    {
-     "code": "ICEKINGANDSANTA",
-     "reward": "2X DROP - 3 HOURS",
-     "resmi": true,
-     "s": "f57d697983",
-     "putusan": "ok"
-    },
-    {
-     "code": "LOVEYALL",
-     "reward": "2X XP 20 MINUTES",
-     "resmi": true,
-     "s": "fe16788759",
-     "putusan": "ok"
-    }
-   ],
-   "titip": [
-    {
-     "code": "90KLIKES",
-     "reward": "70 spins",
-     "sejak": "2026-12-31T22:00:21.237Z",
-     "endsAt": "2027-01-02T22:00:21.237Z",
-     "resmi": true,
-     "date": "2026-12-31T22:00:21.237Z"
-    },
-    {
-     "code": "HAPPYNEWYEAR",
-     "reward": "100 Spins · 1 Hour of 2x Luck · 1 Hour of 2x Drops · Kuromu Chakra x3 · Stat Reset x1 · Skill Tree Reset x1 · 2x Mastery for 30 Minutes",
-     "sejak": "2027-01-01T03:00:07.399Z",
-     "endsAt": "2027-01-03T03:00:07.399Z",
-     "resmi": true,
-     "date": "2027-01-01T03:00:07.399Z"
-    }
-   ]
-  },
-  "roblox:anime-expeditions": {
-   "nama": "Anime Expeditions",
-   "slug": "anime-expeditions",
-   "pemain": 6240,
-   "jenis": "baru",
-   "sejak": "2026-12-31T11:06:49.418Z",
-   "kode": [
-    {
-     "code": "winterishere",
-     "reward": "100 Trait Crystals, 20 Equipment Rerolls and 20 Stat Rerolls",
-     "baru": true,
-     "s": "020865d765",
-     "putusan": "ok"
-    },
-    {
-     "code": "staygoldsunshine",
-     "reward": "500 Snowflakes and 50 Trait Crystals",
-     "baru": true,
-     "s": "d1d618ff3c",
-     "putusan": "ok"
-    },
-    {
-     "code": "Winterbreak",
-     "reward": "150 Trait RRs",
-     "s": "741c20be86",
-     "putusan": "ok"
-    },
-    {
-     "code": "animeexpectations",
-     "reward": "150 Trait RRs",
-     "s": "ecd9009fd3",
-     "putusan": "ok"
-    },
-    {
-     "code": "sorryforrestarting",
-     "reward": "200 Trait Crystals",
-     "s": "31163b8cf6",
-     "putusan": "ok"
-    },
-    {
-     "code": "sevengardens",
-     "reward": "50 Trait Crystals",
-     "s": "54d6e400ca",
-     "putusan": "ok"
-    },
-    {
-     "code": "levelzero",
-     "reward": "100 Trait Crystals and 2,500 Gems",
-     "s": "05e60dafd8",
-     "putusan": "ok"
-    },
-    {
-     "code": "happyhalloween",
-     "reward": "750 Candy Corns, 150 Trait Crystals, 20 Equipment Rerolls, 10 Equipment Locks, and 10 Stat Locks",
-     "s": "f348b3bfc2",
-     "putusan": "ok"
-    }
-   ],
-   "titip": [
-    {
-     "code": "winterishere",
-     "reward": "100 Trait Crystals, 20 Equipment Rerolls and 20 Stat Rerolls",
-     "denSejak": "2026-12-31T10:56:54.524Z",
-     "firstSeenAt": "2026-12-31T11:01:42.840Z",
-     "date": "2026-12-31T10:56:54.524Z"
-    },
-    {
-     "code": "staygoldsunshine",
-     "reward": "500 Snowflakes and 50 Trait Crystals",
-     "denSejak": "2026-12-31T10:56:54.524Z",
-     "firstSeenAt": "2026-12-31T11:01:42.840Z",
-     "date": "2026-12-31T10:56:54.524Z"
-    }
-   ]
-  },
-  "roblox:restaurant-tycoon-3": {
-   "nama": "Restaurant Tycoon 3",
-   "slug": "restaurant-tycoon-3",
-   "pemain": 6007,
-   "jenis": "baru",
-   "sejak": "2026-12-31T18:13:22.650Z",
-   "kode": [
-    {
-     "code": "newfood2027",
-     "reward": "10 free Diamonds",
-     "baru": true,
-     "resmi": true,
-     "s": "9f084bb3bd",
-     "putusan": "ok"
-    },
-    {
-     "code": "ultrawdj",
-     "reward": "10 free Diamonds",
-     "resmi": true,
-     "s": "f317ea2fec",
-     "putusan": "ok"
-    },
-    {
-     "code": "strikeapose",
-     "reward": "free 1-hour Custom Statues trial",
-     "resmi": true,
-     "s": "d9aa0243a6",
-     "putusan": "ok"
-    },
-    {
-     "code": "moneymoneymoney",
-     "reward": "auto collect gamepass free trial",
-     "resmi": true,
-     "s": "adb4adaebc",
-     "putusan": "ok"
-    },
-    {
-     "code": "UltrawEats",
-     "reward": "1 Ultraw Poster, 1 Ultraw Statue and 1 Ultraw Trophy",
-     "resmi": true,
-     "s": "1fe7b8c01f",
-     "putusan": "ok"
-    },
-    {
-     "code": "presents2026",
-     "reward": "250 Snowflakes",
-     "s": "da6a727ba2",
-     "putusan": "ok"
-    },
-    {
-     "code": "Seniac",
-     "reward": "Seniac Trophy, the Seniac Poster, and the Seniac Statue",
-     "s": "27d54924b6",
-     "putusan": "ok"
-    },
-    {
-     "code": "WeirdBlox",
-     "reward": "Weirdblox Trophy, the Weirdblox Poster, and the Weirdblox Statue",
-     "s": "33e576a191",
-     "putusan": "ok"
-    },
-    {
-     "code": "SANTY22",
-     "reward": "Santy22 Trophy, the Santy22 Poster, and the Santy22 Statue",
-     "s": "22f1b998fb",
-     "putusan": "ok"
-    },
-    {
-     "code": "01",
-     "reward": "janisjanis01 Trophy, the janisjanis01 Poster, and the janisjanis01 Statue",
-     "s": "1835229495",
-     "putusan": "ok"
-    }
-   ],
-   "titip": [
-    {
-     "code": "newfood2027",
-     "reward": "10 free Diamonds",
-     "sejak": "2026-12-31T18:00:22.179Z",
-     "resmi": true,
-     "date": "2026-12-31T18:00:22.179Z"
-    }
-   ]
-  },
-  "roblox:pixel-zombie-arena": {
-   "nama": "Pixel Zombie Arena",
-   "slug": "pixel-zombie-arena",
-   "pemain": 5988,
-   "jenis": "baru",
-   "sejak": "2027-01-01T00:34:27.703Z",
-   "kode": [
-    {
-     "code": "WEREWOLF",
-     "reward": "a free Wolf Crate + 100 Wool",
-     "baru": true,
-     "resmi": true,
-     "s": "f156325d9c",
-     "putusan": "ok"
-    },
-    {
-     "code": "COZYSHELTER",
-     "reward": "300 Clan Tokens",
-     "resmi": true,
-     "s": "3caa0c838b",
-     "putusan": "ok"
-    }
-   ],
-   "titip": [
-    {
-     "code": "WEREWOLF",
-     "reward": "a free Wolf Crate + 100 Wool",
-     "sejak": "2027-01-01T00:01:33.530Z",
-     "resmi": true,
-     "date": "2027-01-01T00:01:33.530Z"
-    }
-   ]
-  },
-  "roblox:dont-get-tagged": {
-   "nama": "DON'T GET TAGGED!",
-   "slug": "dont-get-tagged",
-   "pemain": 5627,
-   "jenis": "baru",
-   "sejak": "2027-01-01T07:13:15.780Z",
-   "kode": [
-    {
-     "code": "XMAS26",
-     "reward": null,
-     "baru": true,
-     "s": "2b2ac39339",
-     "putusan": "ok"
-    },
-    {
-     "code": "CATCHVFX",
-     "reward": null,
-     "baru": true,
-     "s": "978e93d206",
-     "putusan": "ok"
-    }
-   ],
-   "titip": [
-    {
-     "code": "XMAS26",
-     "reward": "",
-     "denSejak": "2027-01-01T02:33:48.729Z",
-     "firstSeenAt": "2027-01-01T07:07:47.880Z",
-     "bulk": true,
-     "date": "2027-01-01T02:33:48.729Z"
-    },
-    {
-     "code": "CATCHVFX",
-     "reward": "",
-     "denSejak": "2027-01-01T02:33:48.729Z",
-     "firstSeenAt": "2027-01-01T07:07:47.880Z",
-     "bulk": true,
-     "date": "2027-01-01T02:33:48.729Z"
-    }
-   ]
-  },
-  "roblox:doomsday-defense": {
-   "nama": "Doomsday Defense",
-   "slug": "doomsday-defense",
-   "pemain": 4695,
-   "jenis": "baru",
-   "sejak": "2027-01-01T03:15:42.045Z",
-   "kode": [
-    {
-     "code": "APOLOGIES",
-     "reward": "50 rerolls + 10k gems + 250 xp scrolls",
-     "baru": true,
-     "resmi": true,
-     "s": "6728b6b82d",
-     "putusan": "ok"
-    },
-    {
-     "code": "6KCCU",
-     "reward": "15 Trait Rerolls, 3,000 Gems, and 3,000 New Year Coins",
-     "baru": true,
-     "resmi": true,
-     "s": "a01696b698",
-     "putusan": "ok"
-    },
-    {
-     "code": "4KCCU",
-     "reward": "10 Trait Rerolls + 2,000 Gems",
-     "baru": true,
-     "resmi": true,
-     "s": "8c5dffb205",
-     "putusan": "ok"
-    },
-    {
-     "code": "5KCCU",
-     "reward": "15 Trait Rerolls + 3,000 New Year Coins + 10 Stat Cubes",
-     "baru": true,
-     "resmi": true,
-     "s": "13c21536d3",
-     "putusan": "ok"
-    },
-    {
-     "code": "SUPERIOR",
-     "reward": "10 Trait Rerolls + 5 Curse Tokens + 50 New Year Stamps",
-     "baru": true,
-     "resmi": true,
-     "s": "0a4f81bd53",
-     "putusan": "ok"
-    },
-    {
-     "code": "2kCCU",
-     "reward": "15 Trait Rerolls, 5,000 Winter Coins, and 10 Curse Tokens",
-     "resmi": true,
-     "s": "199f818e06",
-     "putusan": "ok"
-    },
-    {
-     "code": "1kCCU",
-     "reward": "10 Trait Rerolls and 1,000 Gems",
-     "resmi": true,
-     "s": "81ea90070d",
-     "putusan": "ok"
-    },
-    {
-     "code": "Christmas!",
-     "reward": "15 Trait Rerolls, 10,000 Winter Coins, and 1,000 Gems",
-     "resmi": true,
-     "s": "f4986d4b6f",
-     "putusan": "ok"
-    },
-    {
-     "code": "2x!",
-     "reward": "10 Trait Rerolls, 10,000 Winter Coins, and 10 Stat Cubes",
-     "resmi": true,
-     "s": "72b3a157d2",
-     "putusan": "ok"
-    },
-    {
-     "code": "ChristmasSoon!",
-     "reward": "8 Trait Rerolls, 8 Stat Cubes, and 800 Gems",
-     "resmi": true,
-     "s": "5350074865",
-     "putusan": "ok"
-    }
-   ],
-   "titip": [
-    {
-     "code": "4KCCU",
-     "reward": "10 Trait Rerolls + 2,000 Gems",
-     "sejak": "2026-12-30T17:11:16.632Z",
-     "resmi": true,
-     "date": "2026-12-30T17:02:58.057Z",
-     "firstSeenAt": "2026-12-31T10:13:02.946Z",
-     "srcNew": true
-    },
-    {
-     "code": "5KCCU",
-     "reward": "15 Trait Rerolls + 3,000 New Year Coins + 10 Stat Cubes",
-     "sejak": "2026-12-30T17:11:16.632Z",
-     "resmi": true,
-     "date": "2026-12-30T17:02:58.057Z",
-     "firstSeenAt": "2026-12-31T10:13:02.946Z",
-     "srcNew": true
-    },
-    {
-     "code": "SUPERIOR",
-     "reward": "10 Trait Rerolls + 5 Curse Tokens + 50 New Year Stamps",
-     "sejak": "2026-12-30T17:11:16.632Z",
-     "resmi": true,
-     "date": "2026-12-30T17:02:58.057Z",
-     "firstSeenAt": "2026-12-31T10:13:02.946Z",
-     "srcNew": true
-    },
-    {
-     "code": "6KCCU",
-     "reward": "15 Trait Rerolls, 3,000 Gems, and 3,000 New Year Coins",
-     "sejak": "2026-12-30T17:27:44.287Z",
-     "resmi": true,
-     "date": "2026-12-30T17:27:44.000Z",
-     "firstSeenAt": "2026-12-31T10:13:02.946Z",
-     "srcNew": true
-    },
-    {
-     "code": "APOLOGIES",
-     "reward": "50 rerolls + 10k gems + 250 xp scrolls",
-     "sejak": "2026-12-31T22:13:42.770Z",
-     "resmi": true,
-     "date": "2026-12-31T22:13:42.770Z"
-    }
-   ]
-  },
-  "roblox:death-ball": {
-   "nama": "Death Ball",
-   "slug": "death-ball",
-   "pemain": 4508,
-   "jenis": "baru",
-   "sejak": "2026-12-31T18:13:22.650Z",
-   "kode": [
-    {
-     "code": "NYE",
-     "reward": null,
-     "baru": true,
-     "s": "1ddee5ebf1",
-     "putusan": "ok"
-    },
-    {
-     "code": "PARTY",
-     "reward": null,
-     "baru": true,
-     "s": "4d532774a3",
-     "putusan": "ok"
-    },
-    {
-     "code": "MERRYXMAS",
-     "reward": null,
-     "s": "4046582f9a",
-     "putusan": "ok"
-    },
-    {
-     "code": "STOCKING",
-     "reward": null,
-     "s": "6aa4392b54",
-     "putusan": "ok"
-    },
-    {
-     "code": "PRESENT",
-     "reward": null,
-     "s": "76c535837b",
-     "putusan": "ok"
-    },
-    {
-     "code": "LUCIA",
-     "reward": null,
-     "s": "011b388ece",
-     "putusan": "ok"
-    },
-    {
-     "code": "AAINCOMING",
-     "reward": null,
-     "s": "bdbff0bd01",
-     "putusan": "ok"
-    },
-    {
-     "code": "MULTIUNBOX",
-     "reward": null,
-     "s": "f1c5b10262",
-     "putusan": "ok"
-    }
-   ],
-   "titip": [
-    {
-     "code": "NYE",
-     "reward": "",
-     "denSejak": "2026-12-30T02:12:56.403Z",
-     "firstSeenAt": "2026-12-31T18:02:01.746Z",
-     "lemah": true,
-     "date": "2026-12-30T02:12:56.403Z"
-    },
-    {
-     "code": "PARTY",
-     "reward": "",
-     "denSejak": "2026-12-30T02:12:56.403Z",
-     "firstSeenAt": "2026-12-31T18:02:01.746Z",
-     "lemah": true,
-     "date": "2026-12-30T02:12:56.403Z"
-    }
-   ]
-  },
-  "roblox:supes": {
-   "nama": "SUPES",
-   "slug": "supes",
-   "pemain": 4117,
-   "jenis": "baru",
-   "sejak": "2026-12-31T22:07:25.100Z",
-   "kode": [
-    {
-     "code": "NEWYEAR2027",
-     "reward": null,
-     "baru": true,
-     "resmi": true,
-     "s": "bf8a4d012e",
-     "putusan": "ok"
-    },
-    {
-     "code": "XMAS",
-     "reward": "$20,000, 40 Gems, 3 Rokakaka, 3 Pure V samples, 3 Stabilizers, 6 V vials, 1 Lump of Coal",
-     "resmi": true,
-     "s": "dead0024ee",
-     "putusan": "ok"
-    },
-    {
-     "code": "7000LIKES",
-     "reward": "$25,000, 50 Gems, 3 Rokakaka, 4 Pure V samples, 4 Stabilizers, 8 V vials",
-     "resmi": true,
-     "s": "64bfaf5121",
-     "putusan": "ok"
-    },
-    {
-     "code": "2500LIKES",
-     "reward": "$15,000, 30 Gems, 2 Rokakaka, 2 Pure V samples, 2 Stabilizers, 4 V vials",
-     "resmi": true,
-     "s": "01b44e8820",
-     "putusan": "ok"
-    }
-   ],
-   "titip": [
-    {
-     "code": "NEWYEAR2027",
-     "reward": "",
-     "firstSeenAt": "2026-12-31T22:01:44.865Z",
-     "resmi": true,
-     "date": "2026-12-31T22:01:44.865Z"
-    }
-   ]
-  },
-  "roblox:kizuna": {
-   "nama": "Kizuna",
-   "slug": "kizuna",
-   "pemain": 3352,
-   "jenis": "baru",
-   "sejak": "2026-12-31T20:19:13.776Z",
-   "kode": [
-    {
-     "code": "HAPPYNEWYEARS",
-     "reward": "100 free rerolls",
-     "endsAt": "2027-01-07T21:59:59.000Z",
-     "baru": true,
-     "resmi": true,
-     "s": "01a9e452c2",
-     "putusan": "ok"
-    }
-   ],
-   "titip": [
-    {
-     "code": "HAPPYNEWYEARS",
-     "reward": "100 free rerolls",
-     "sejak": "2026-12-31T20:02:50.636Z",
-     "endsAt": "2027-01-07T21:59:59.000Z",
-     "resmi": true,
-     "date": "2026-12-31T20:02:50.636Z"
-    }
-   ]
-  },
-  "roblox:poem-panic": {
-   "nama": "Poem Panic!",
-   "slug": "poem-panic",
-   "pemain": 2683,
-   "jenis": "baru",
-   "sejak": "2027-01-01T02:06:54.608Z",
-   "kode": [
-    {
-     "code": "15KLikes!!!",
-     "reward": "$100 and 1 hour of 2x Mastery",
-     "baru": true,
-     "resmi": true,
-     "s": "7580075f9f",
-     "putusan": "ok"
-    },
-    {
-     "code": "DreamerDay",
-     "reward": "$150 and 2 hours of 2x Mastery",
-     "baru": true,
-     "resmi": true,
-     "s": "50fe1110d8",
-     "putusan": "ok"
-    }
-   ],
-   "titip": [
-    {
-     "code": "DreamerDay",
-     "reward": "$150 and 2 hours of 2x Mastery",
-     "firstSeenAt": "2026-12-30T23:01:53.481Z",
-     "resmi": true,
-     "date": "2026-12-30T23:01:53.481Z"
-    },
-    {
-     "code": "15KLikes!!!",
-     "reward": "$100 and 1 hour of 2x Mastery",
-     "firstSeenAt": "2027-01-01T02:01:40.695Z",
-     "resmi": true,
-     "date": "2027-01-01T02:01:40.695Z"
-    }
-   ]
-  },
-  "roblox:jujutsu-zero": {
-   "nama": "Jujutsu Zero",
-   "slug": "jujutsu-zero",
-   "pemain": 2673,
-   "jenis": "baru",
-   "sejak": "2026-12-31T16:08:05.823Z",
-   "kode": [
-    {
-     "code": "thisupdateissodelayedsorryyy",
-     "reward": "500 Snowflakes, 25 Jolly Crates",
-     "baru": true,
-     "s": "868327bfdd",
-     "putusan": "ok"
-    },
-    {
-     "code": "xmasstuffwows",
-     "reward": "5000 Cursed Crystals, 500 Snowflakes",
-     "baru": true,
-     "s": "8e77c271c1",
-     "putusan": "ok"
-    },
-    {
-     "code": "thisisNOTtheanni",
-     "reward": "5000 Cursed Crystals",
-     "baru": true,
-     "s": "b95d00f721",
-     "putusan": "ok"
-    },
-    {
-     "code": "XMAS_lowklatetho",
-     "reward": "1500 Cursed Crystals, 500 Snowflakes",
-     "baru": true,
-     "resmi": true,
-     "s": "186ccbfd72",
-     "putusan": "ok"
-    },
-    {
-     "code": "1YearP1",
-     "reward": "5000 CC",
-     "baru": true,
-     "s": "1d06b2dec3",
-     "putusan": "ok"
-    }
-   ],
-   "titip": [
-    {
-     "game": "jujutsu-zero",
-     "gameName": "Jujutsu Zero",
-     "source": "RoCodes.gg",
-     "sources": [
-      "RoCodes.gg"
-     ],
-     "sourceUrls": {
-      "RoCodes.gg": "https://rocodes.gg/codes/jujutsu-zero"
-     },
-     "code": "thisupdateissodelayedsorryyy",
-     "reward": "500 Snowflakes, 25 Jolly Crates",
-     "date": "2026-12-31T15:53:14.407Z",
-     "endsAt": null,
-     "verified": true,
-     "firstSeenAt": "2026-12-31T16:01:47.779Z",
-     "fetchedAt": "2026-12-31T16:01:47.779Z"
-    },
-    {
-     "game": "jujutsu-zero",
-     "gameName": "Jujutsu Zero",
-     "source": "RoCodes.gg",
-     "sources": [
-      "RoCodes.gg"
-     ],
-     "sourceUrls": {
-      "RoCodes.gg": "https://rocodes.gg/codes/jujutsu-zero"
-     },
-     "code": "XMAS_lowklatetho",
-     "reward": "1500 Cursed Crystals, 500 Snowflakes",
-     "date": "2026-12-29T23:01:47.666Z",
-     "endsAt": null,
-     "verified": true,
-     "firstSeenAt": "2026-12-31T16:01:47.779Z",
-     "fetchedAt": "2026-12-31T16:01:47.779Z",
-     "resmi": true
-    },
-    {
-     "game": "jujutsu-zero",
-     "gameName": "Jujutsu Zero",
-     "source": "RoCodes.gg",
-     "sources": [
-      "RoCodes.gg"
-     ],
-     "sourceUrls": {
-      "RoCodes.gg": "https://rocodes.gg/codes/jujutsu-zero"
-     },
-     "code": "xmasstuffwows",
-     "reward": "5000 Cursed Crystals, 500 Snowflakes",
-     "date": "2026-12-31T15:53:13.260Z",
-     "endsAt": null,
-     "verified": true,
-     "firstSeenAt": "2026-12-31T16:01:47.779Z",
-     "fetchedAt": "2026-12-31T16:01:47.779Z"
-    },
-    {
-     "game": "jujutsu-zero",
-     "gameName": "Jujutsu Zero",
-     "source": "RoCodes.gg",
-     "sources": [
-      "RoCodes.gg"
-     ],
-     "sourceUrls": {
-      "RoCodes.gg": "https://rocodes.gg/codes/jujutsu-zero"
-     },
-     "code": "thisisNOTtheanni",
-     "reward": "5000 Cursed Crystals",
-     "date": "2026-12-31T15:52:53.927Z",
-     "endsAt": null,
-     "verified": true,
-     "firstSeenAt": "2026-12-31T16:01:47.779Z",
-     "fetchedAt": "2026-12-31T16:01:47.779Z"
-    },
-    {
-     "game": "jujutsu-zero",
-     "gameName": "Jujutsu Zero",
-     "source": "RoCodes.gg",
-     "sources": [
-      "RoCodes.gg"
-     ],
-     "sourceUrls": {
-      "RoCodes.gg": "https://rocodes.gg/codes/jujutsu-zero"
-     },
-     "code": "1YearP1",
-     "reward": "5000 CC",
-     "date": "2026-12-31T15:52:51.570Z",
-     "endsAt": null,
-     "verified": true,
-     "firstSeenAt": "2026-12-31T16:01:47.779Z",
-     "fetchedAt": "2026-12-31T16:01:47.779Z"
-    }
-   ]
-  },
-  "roblox:rensselaer-county": {
-   "nama": "Rensselaer County",
-   "slug": "rensselaer-county",
-   "pemain": 2489,
-   "jenis": "baru",
-   "sejak": "2027-01-01T07:06:03.110Z",
-   "kode": [
-    {
-     "code": "NEW26",
-     "reward": "$20,000",
-     "baru": true,
-     "resmi": true,
-     "s": "5b1dfb5249",
-     "putusan": "ok"
-    },
-    {
-     "code": "CHRISTMAS26",
-     "reward": null,
-     "resmi": true,
-     "s": "0cf40b2119",
-     "putusan": "ok"
-    },
-    {
-     "code": "CEDDY",
-     "reward": "$5,000",
-     "s": "b7588db241",
-     "putusan": "ok"
-    }
-   ],
-   "titip": [
-    {
-     "code": "NEW26",
-     "reward": "$20,000",
-     "sejak": "2027-01-01T06:00:05.000Z",
-     "resmi": true,
-     "date": "2027-01-01T06:00:05.000Z"
-    }
-   ]
-  },
-  "roblox:zombie-castle-defense": {
-   "nama": "Zombie Castle Defense",
-   "slug": "zombie-castle-defense",
-   "pemain": 2456,
-   "jenis": "baru",
-   "sejak": "2026-12-31T20:19:13.776Z",
-   "kode": [
-    {
-     "code": "NEWYEAR",
-     "reward": null,
-     "baru": true,
-     "resmi": true,
-     "s": "096a37da28",
-     "putusan": "ok"
-    },
-    {
-     "code": "HOLIDAYS",
-     "reward": null,
-     "resmi": true,
-     "s": "d130e91254",
-     "putusan": "ok"
-    },
-    {
-     "code": "DUNGEONS",
-     "reward": "5 Stat Tokens, 3 Removal Tokens & 500 Gold",
-     "resmi": true,
-     "s": "ccc7cf3c97",
-     "putusan": "ok"
-    },
-    {
-     "code": "OMEGA",
-     "reward": "5 Stat Tokens, 3 Removal Tokens & 500 Gold",
-     "resmi": true,
-     "s": "30b2bad37e",
-     "putusan": "ok"
-    },
-    {
-     "code": "THORNBLOOM",
-     "reward": "5 Stat Tokens, 3 Removal Tokens & 500 Gold",
-     "resmi": true,
-     "s": "e8921fe81e",
-     "putusan": "ok"
-    },
-    {
-     "code": "THANKYOU",
-     "reward": "3 Stat Tokens",
-     "resmi": true,
-     "s": "3f93bd904c",
-     "putusan": "ok"
-    },
-    {
-     "code": "FROSTFANG",
-     "reward": null,
-     "resmi": true,
-     "s": "1327e83b0f",
-     "putusan": "ok"
-    }
-   ],
-   "titip": [
-    {
-     "code": "NEWYEAR",
-     "reward": "",
-     "sejak": "2026-12-31T20:00:52.626Z",
-     "resmi": true,
-     "date": "2026-12-31T20:00:52.626Z"
-    }
-   ]
-  },
-  "roblox:ishin": {
-   "nama": "Ishin",
-   "slug": "ishin",
-   "pemain": 2284,
-   "jenis": "baru",
-   "sejak": "2026-12-31T18:48:09.063Z",
-   "kode": [
-    {
-     "code": "NEWYEARS",
-     "reward": null,
-     "baru": true,
-     "resmi": true,
-     "s": "729b5bb4e4",
-     "putusan": "ok"
-    }
-   ],
-   "titip": [
-    {
-     "code": "NEWYEARS",
-     "reward": "",
-     "sejak": "2026-12-31T16:52:19.969Z",
-     "resmi": true,
-     "date": "2026-12-31T16:52:19.969Z"
-    }
-   ]
-  },
-  "roblox:survive-dr-doom": {
-   "nama": "Survive Dr Doom",
-   "slug": "survive-dr-doom",
-   "pemain": 2036,
-   "jenis": "baru",
-   "sejak": "2027-01-01T05:38:52.540Z",
-   "kode": [
-    {
-     "code": "20KLIKES",
-     "reward": "3 Lucky Spins",
-     "baru": true,
-     "resmi": true,
-     "s": "f8a7e82e12",
-     "putusan": "ok"
-    },
-    {
-     "code": "19KLIKES",
-     "reward": "3 Lucky Spins",
-     "baru": true,
-     "resmi": true,
-     "s": "864ee9523b",
-     "putusan": "ok"
-    },
-    {
-     "code": "ODINBROTHERS",
-     "reward": "$5,000 Cash + 2 Lucky Spins + 10 Class Spins + 1 Daily Spin",
-     "endsAt": "2027-01-02T19:00:00.000Z",
-     "resmi": true,
-     "s": "ccd3b56193",
-     "putusan": "ok"
-    },
-    {
-     "code": "UPDATE6-15MIN",
-     "reward": "$5,000 Cash + 3 Lucky Spins + 15 Class Spins + 2 Daily Spins",
-     "endsAt": "2027-01-02T19:00:00.000Z",
-     "resmi": true,
-     "s": "71b8926dc9",
-     "putusan": "ok"
-    }
-   ],
-   "titip": [
-    {
-     "code": "19KLIKES",
-     "reward": "3 Lucky Spins",
-     "denSejak": "2026-12-31T12:07:31.110Z",
-     "firstSeenAt": "2026-12-31T13:02:03.223Z",
-     "resmi": true,
-     "date": "2026-12-31T02:44:32.968Z"
-    },
-    {
-     "code": "20KLIKES",
-     "reward": "3 Lucky Spins",
-     "sejak": "2027-01-01T05:20:49.546Z",
-     "resmi": true,
-     "date": "2027-01-01T05:20:49.546Z"
-    }
-   ]
-  },
-  "roblox:skyfront-military-flight-sim": {
-   "nama": "Skyfront: Military Flight Sim",
-   "slug": "skyfront-military-flight-sim",
-   "pemain": 1867,
-   "jenis": "baru",
-   "sejak": "2027-01-01T05:08:34.389Z",
-   "kode": [
-    {
-     "code": "2027",
-     "reward": null,
-     "baru": true,
-     "s": "4db1c84cc6",
-     "putusan": "ok"
-    },
-    {
-     "code": "LOWPASS",
-     "reward": null,
-     "s": "aeb6e63164",
-     "putusan": "ok"
-    },
-    {
-     "code": "SKYFRONT",
-     "reward": null,
-     "s": "c7467ac3bd",
-     "putusan": "ok"
-    }
-   ],
-   "titip": [
-    {
-     "code": "2027",
-     "reward": "",
-     "denSejak": "2027-01-01T04:38:25.336Z",
-     "firstSeenAt": "2027-01-01T05:02:06.132Z",
-     "lemah": true,
-     "date": "2027-01-01T04:38:25.336Z"
-    }
-   ]
-  },
-  "roblox:blind-but-dangerous": {
-   "nama": "Blind But Dangerous",
-   "slug": "blind-but-dangerous",
-   "pemain": 1732,
-   "jenis": "baru",
-   "sejak": "2027-01-01T06:11:11.794Z",
-   "kode": [
-    {
-     "code": "HAPPYNEWYEAR",
-     "reward": null,
-     "baru": true,
-     "resmi": true,
-     "s": "81b2134dcf",
-     "putusan": "ok"
-    },
-    {
-     "code": "UPDATEYIPEE",
-     "reward": "1,000 Tix",
-     "resmi": true,
-     "s": "7f90e87bef",
-     "putusan": "ok"
-    }
-   ],
-   "titip": [
-    {
-     "code": "HAPPYNEWYEAR",
-     "reward": "",
-     "sejak": "2027-01-01T05:47:01.840Z",
-     "resmi": true,
-     "date": "2027-01-01T05:47:01.840Z"
-    }
-   ]
-  },
-  "roblox:the-phone": {
-   "nama": "THE PHONE",
-   "slug": "the-phone",
-   "pemain": 1696,
-   "jenis": "baru",
-   "sejak": "2027-01-01T03:36:58.084Z",
-   "kode": [
-    {
-     "code": "THEPHONE2027",
-     "reward": "An exclusive New Year's chair + An exclusive New Year's title",
-     "endsAt": "2027-01-01T17:00:00Z",
-     "baru": true,
-     "resmi": true,
-     "s": "57800b1cff",
-     "putusan": "ok"
-    },
-    {
-     "code": "10KLIKES",
-     "reward": null,
-     "resmi": true,
-     "s": "4b126d1abf",
-     "putusan": "ok"
-    }
-   ],
-   "titip": [
-    {
-     "code": "THEPHONE2027",
-     "reward": "An exclusive New Year's chair + An exclusive New Year's title",
-     "sejak": "2026-12-31T21:18:47.604Z",
-     "endsAt": "2027-01-01T17:00:00Z",
-     "resmi": true,
-     "date": "2026-12-31T21:18:47.604Z"
-    }
-   ]
-  },
-  "roblox:land-or-die": {
-   "nama": "Land or Die",
-   "slug": "land-or-die",
-   "pemain": 1637,
-   "jenis": "baru",
-   "sejak": "2026-12-31T16:48:09.262Z",
-   "kode": [
-    {
-     "code": "3MILLION",
-     "reward": "1000 Miles",
-     "baru": true,
-     "s": "8eddbc1987",
-     "putusan": "ok"
-    },
-    {
-     "code": "BACONAIRFORCE",
-     "reward": "1000 Miles",
-     "baru": true,
-     "s": "7da92a7c62",
-     "putusan": "ok"
-    },
-    {
-     "code": "BOO",
-     "reward": "2,300 Miles",
-     "s": "1a07f10e1e",
-     "putusan": "ok"
-    },
-    {
-     "code": "CANDY",
-     "reward": "50 Candy",
-     "s": "8e89b441e4",
-     "putusan": "ok"
-    },
-    {
-     "code": "FIRSTOFFICERFAIZ",
-     "reward": "500 Miles",
-     "s": "b89aa0758e",
-     "putusan": "ok"
-    },
-    {
-     "code": "WELCOMEABOARD",
-     "reward": "350 Miles",
-     "s": "f8a81cc7be",
-     "putusan": "ok"
-    }
-   ],
-   "titip": [
-    {
-     "code": "3MILLION",
-     "reward": "1000 Miles",
-     "denSejak": "2026-12-31T14:04:28.390Z",
-     "firstSeenAt": "2026-12-31T16:42:47.888Z",
-     "date": "2026-12-31T14:04:28.390Z"
-    },
-    {
-     "code": "BACONAIRFORCE",
-     "reward": "1000 Miles",
-     "denSejak": "2026-12-31T14:04:28.390Z",
-     "firstSeenAt": "2026-12-31T16:42:47.888Z",
-     "date": "2026-12-31T14:04:28.390Z"
-    }
-   ]
-  },
-  "roblox:car-crushers-2": {
-   "nama": "Car Crushers 2",
-   "slug": "car-crushers-2",
-   "pemain": 1589,
-   "jenis": "baru",
-   "sejak": "2026-12-31T16:08:05.823Z",
-   "kode": [
-    {
-     "code": "LAUNCHINTO2027",
-     "reward": null,
-     "baru": true,
-     "resmi": true,
-     "s": "9e30486350",
-     "putusan": "ok"
-    },
-    {
-     "code": "GIFTHUNT2026",
-     "reward": "Free Rewards",
-     "resmi": true,
-     "s": "8a9ece9916",
-     "putusan": "ok"
-    },
-    {
-     "code": "XMASPART1",
-     "reward": null,
-     "s": "2ed1965b1b",
-     "putusan": "ok"
-    },
-    {
-     "code": "HITTHEORBS",
-     "reward": "2.4k Cash",
-     "s": "dc4a7ec198",
-     "putusan": "ok"
-    }
-   ],
-   "titip": [
-    {
-     "code": "LAUNCHINTO2027",
-     "reward": "",
-     "firstSeenAt": "2026-12-31T16:01:47.779Z",
-     "resmi": true,
-     "date": "2026-12-31T16:01:47.779Z"
-    }
-   ]
-  },
   "roblox:phonk-slap": {
    "nama": "Phonk Slap",
    "slug": "phonk-slap",
@@ -2960,143 +1019,285 @@
     }
    ]
   },
-  "roblox:roll-for-cars": {
-   "nama": "Roll for Cars",
-   "slug": "roll-for-cars",
-   "pemain": 10757,
+  "roblox:meme-defense": {
+   "nama": "Meme Defense",
+   "slug": "meme-defense",
+   "pemain": 19348,
    "jenis": "baru",
-   "sejak": "2027-01-01T07:57:53.731Z",
+   "sejak": "2027-01-01T08:58:24.772Z",
    "kode": [
     {
-     "code": "HAPPYNEWYEAR",
-     "reward": "1x New Year Container",
-     "endsAt": "2027-01-08T07:41:19.000Z",
+     "code": "NEWYEAR",
+     "reward": "500 gems + 3 trait shards. level req 5",
+     "endsAt": "2027-01-04T08:26:04.433Z",
      "baru": true,
      "resmi": true,
-     "s": "da8ece60ab",
+     "s": "2b53f80a99",
      "bukti": {
       "sumber": [],
       "resmi": [
        {
-        "asal": "Roll for Cars #codes",
-        "waktu": "2027-01-01T07:40:38.856Z",
-        "url": "https://discord.com/channels/1561382357146144938/1578862621753479369/1588461940689080371",
-        "teks": "**Happy New Year, everyone! 🎉**\n\nThank you for being part of our community. Wishing you all happiness, success and lots of rare cars in 2027! ❤️\n\n**New Code:**\n\n**HAPPYNEWYEAR** - 1x New Year Container\n\nExpires on: <t:1799394079:s>\n\n@everyone"
+        "asal": "Meme Defense",
+        "waktu": "2027-01-01T08:26:04.433Z",
+        "url": "https://discord.com/channels/1290114207462854737/1393715304827195513/1588473372587851910",
+        "teks": "`NEWYEAR` - 500 gems, 3 trait shards (level req 5) - expires in 3 days\n`THANKSFOR25KLIKES` - 1k gems, 15 trait shards (level req 15) - expires in 2 days"
        }
       ]
      }
     },
     {
-     "code": "HESOYAM",
-     "reward": "Christmas Container",
+     "code": "THANKSFOR25KLIKES",
+     "reward": "1k gems + 15 trait shards. level req 15",
+     "endsAt": "2027-01-03T08:26:04.433Z",
      "baru": true,
-     "s": "b8b758b408",
-     "putusan": "ok"
-    },
-    {
-     "code": "ROCKETMAN",
-     "reward": "Christmas Container",
-     "baru": true,
-     "s": "93bfcf822b",
-     "putusan": "ok"
-    },
-    {
-     "code": "UPDATE291",
-     "reward": "20 min cash",
-     "endsAt": "2027-01-01T17:30:00.000Z",
      "resmi": true,
-     "s": "bbb8f4ba66",
-     "putusan": "ok"
-    },
-    {
-     "code": "REALCODEUPDATE291",
-     "reward": "1x Christmas Container",
-     "endsAt": "2027-01-01T17:30:00.000Z",
-     "resmi": true,
-     "s": "7b0df3c6cd",
-     "putusan": "ok"
-    },
-    {
-     "code": "250KMEMBERS",
-     "reward": "20 mins x3 cash boost",
-     "endsAt": "2027-01-01T17:30:00.000Z",
-     "resmi": true,
-     "s": "845ecd0524",
-     "putusan": "ok"
-    },
-    {
-     "code": "22MVISITS",
-     "reward": "5X cash for 10 mins",
-     "endsAt": "2027-01-02T18:30:00.000Z",
-     "resmi": true,
-     "s": "82e75ca34e",
-     "putusan": "ok"
-    },
-    {
-     "code": "UPDATE2POINT7",
-     "reward": "2x cash 10 Mins",
-     "resmi": true,
-     "s": "04dfc00a2c",
-     "putusan": "ok"
-    },
-    {
-     "code": "AUTOMERGE",
-     "reward": "2x Garage 20 Min",
-     "s": "c0b66cbc81",
-     "putusan": "tahan"
-    }
-   ],
-   "titip": [
-    {
-     "code": "HESOYAM",
-     "reward": "Christmas Container",
-     "date": "2026-12-31T15:55:33.722Z",
-     "firstSeenAt": "2026-12-31T16:01:47.779Z"
-    },
-    {
-     "code": "ROCKETMAN",
-     "reward": "Christmas Container",
-     "date": "2026-12-31T15:55:32.702Z",
-     "firstSeenAt": "2026-12-31T16:01:47.779Z"
-    },
-    {
-     "code": "HAPPYNEWYEAR",
-     "reward": "1x New Year Container",
-     "sejak": "2027-01-01T07:40:38.856Z",
-     "endsAt": "2027-01-08T07:41:19.000Z",
-     "resmi": true,
-     "date": "2027-01-01T07:40:38.856Z"
-    }
-   ]
-  },
-  "roblox:car-driving-indonesia": {
-   "nama": "Car Driving Indonesia",
-   "slug": "car-driving-indonesia",
-   "pemain": 6459,
-   "jenis": "baru",
-   "sejak": "2027-01-01T08:07:16.218Z",
-   "kode": [
-    {
-     "code": "HALLOWEEN26",
-     "reward": "350 Million RP",
-     "baru": true,
-     "s": "73b890e97e",
+     "s": "c65794bd11",
      "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "350 Million RP",
-      "resmi": []
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "Meme Defense",
+        "waktu": "2027-01-01T08:26:04.433Z",
+        "url": "https://discord.com/channels/1290114207462854737/1393715304827195513/1588473372587851910",
+        "teks": "`NEWYEAR` - 500 gems, 3 trait shards (level req 5) - expires in 3 days\n`THANKSFOR25KLIKES` - 1k gems, 15 trait shards (level req 15) - expires in 2 days"
+       }
+      ]
      }
     }
    ],
    "titip": [
     {
-     "code": "HALLOWEEN26",
-     "reward": "350 Million RP",
-     "denSejak": "2027-01-01T01:01:11.384Z",
-     "firstSeenAt": "2027-01-01T08:01:37.681Z",
-     "date": "2027-01-01T01:01:11.384Z"
+     "code": "NEWYEAR",
+     "reward": "500 gems + 3 trait shards. level req 5",
+     "sejak": "2027-01-01T08:26:04.433Z",
+     "endsAt": "2027-01-04T08:26:04.433Z",
+     "resmi": true,
+     "date": "2027-01-01T08:26:04.433Z"
+    },
+    {
+     "code": "THANKSFOR25KLIKES",
+     "reward": "1k gems + 15 trait shards. level req 15",
+     "sejak": "2027-01-01T08:26:04.433Z",
+     "endsAt": "2027-01-03T08:26:04.433Z",
+     "resmi": true,
+     "date": "2027-01-01T08:26:04.433Z"
+    }
+   ]
+  },
+  "roblox:anime-expeditions": {
+   "nama": "Anime Expeditions",
+   "slug": "anime-expeditions",
+   "pemain": 5776,
+   "jenis": "baru",
+   "sejak": "2026-12-31T11:06:49.418Z",
+   "kode": [
+    {
+     "code": "letitsnow",
+     "reward": "100 Trait RR",
+     "baru": true,
+     "s": "e7a846bb1e",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "100 Trait RR",
+      "resmi": []
+     }
+    },
+    {
+     "code": "staygoldsunshine",
+     "reward": "500 Snowflakes, 50 Trait RR",
+     "baru": true,
+     "s": "198e344f04",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg",
+       "Roblox Den"
+      ],
+      "hadiahSumber": "500 Snowflakes, 50 Trait RR",
+      "resmi": []
+     }
+    },
+    {
+     "code": "winterishere",
+     "reward": "100 Trait RR, 20 Equipment RR, 20 Stat RR",
+     "baru": true,
+     "s": "259c31fa1b",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg",
+       "Roblox Den"
+      ],
+      "hadiahSumber": "100 Trait RR, 20 Equipment RR, 20 Stat RR",
+      "resmi": []
+     }
+    },
+    {
+     "code": "Winterbreak",
+     "reward": "150 Trait RRs",
+     "s": "741c20be86",
+     "putusan": "ok"
+    },
+    {
+     "code": "animeexpectations",
+     "reward": "150 Trait RRs",
+     "s": "ecd9009fd3",
+     "putusan": "ok"
+    },
+    {
+     "code": "sorryforrestarting",
+     "reward": "200 Trait Crystals",
+     "s": "31163b8cf6",
+     "putusan": "ok"
+    },
+    {
+     "code": "sevengardens",
+     "reward": "50 Trait Crystals",
+     "s": "54d6e400ca",
+     "putusan": "ok"
+    },
+    {
+     "code": "levelzero",
+     "reward": "100 Trait Crystals and 2,500 Gems",
+     "s": "05e60dafd8",
+     "putusan": "ok"
+    },
+    {
+     "code": "happyhalloween",
+     "reward": "750 Candy Corns, 150 Trait Crystals, 20 Equipment Rerolls, 10 Equipment Locks, and 10 Stat Locks",
+     "s": "f348b3bfc2",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "code": "letitsnow",
+     "reward": "100 Trait RR",
+     "date": "2026-12-31T15:55:14.729Z",
+     "firstSeenAt": "2026-12-31T16:01:47.779Z"
+    },
+    {
+     "code": "staygoldsunshine",
+     "reward": "500 Snowflakes, 50 Trait RR",
+     "date": "2026-12-31T15:55:14.115Z",
+     "denSejak": "2026-12-31T10:56:54.524Z",
+     "firstSeenAt": "2026-12-31T11:01:42.840Z"
+    },
+    {
+     "code": "winterishere",
+     "reward": "100 Trait RR, 20 Equipment RR, 20 Stat RR",
+     "date": "2026-12-31T15:55:13.263Z",
+     "denSejak": "2026-12-31T10:56:54.524Z",
+     "firstSeenAt": "2026-12-31T11:01:42.840Z"
+    }
+   ]
+  },
+  "roblox:supes": {
+   "nama": "SUPES",
+   "slug": "supes",
+   "pemain": 3294,
+   "jenis": "baru",
+   "sejak": "2026-12-31T22:07:25.100Z",
+   "kode": [
+    {
+     "code": "15KLIKES",
+     "reward": null,
+     "baru": true,
+     "resmi": true,
+     "s": "94f6903db9",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "resmi": [
+       {
+        "asal": "SUPES",
+        "waktu": "2027-01-01T03:02:45.523000+00:00",
+        "teks": "GOOOOOOOOO\noh yea 15k likes code dropping in a sec too\nOk like goal code is 15KLIKES\n\nNext goal is 25k likes THX\nChristmas event and winter map will be ending a few days after the new update so make sure to get whatever u need\nNew update should be on the weekend, saturday or sunday ill lyk"
+       },
+       {
+        "asal": "SUPES (deskripsi resmi di Roblox) (dimasukkan manual)",
+        "waktu": "2026-12-31T22:01:44Z",
+        "url": "https://www.roblox.com/games/83200528182906/",
+        "teks": "NEW CODES: NEWYEAR2027, 15KLIKES\nNew Code @ 25K LIKES (Previous: 15KLIKES)"
+       },
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "🎆 NEW CODES: NEWYEAR2027, 15KLIKES\nNew Code @ 25K LIKES (Previous: 15KLIKES)\n\nNEW UPDATE: Bomb Site & Storm powers, Vigil Express Train Heist, Raid Sub-Level 4, Prestige I-V, Gene Lab & Christmas Event!\n\nPowers are obtained by using Serum V\n\n<< WELCOME TO SUPES, This is a open world fighting g…"
+       }
+      ]
+     }
+    },
+    {
+     "code": "NEWYEAR2027",
+     "reward": null,
+     "endsAt": "2027-01-07T21:25:52.245Z",
+     "baru": true,
+     "resmi": true,
+     "s": "6b335d4412",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "resmi": [
+       {
+        "asal": "SUPES #announcements",
+        "waktu": "2026-12-31T21:25:52.245Z",
+        "url": "https://discord.com/channels/1571873730735382548/1574083738915315712/1588307227029147840",
+        "teks": "@everyone happy new year, NEW CODE `NEWYEAR2027` (expires in 7 days)"
+       },
+       {
+        "asal": "SUPES (deskripsi resmi di Roblox) (dimasukkan manual)",
+        "waktu": "2026-12-31T22:01:44Z",
+        "url": "https://www.roblox.com/games/83200528182906/",
+        "teks": "NEW CODES: NEWYEAR2027, 15KLIKES\nNew Code @ 25K LIKES (Previous: 15KLIKES)"
+       },
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "🎆 NEW CODES: NEWYEAR2027, 15KLIKES\nNew Code @ 25K LIKES (Previous: 15KLIKES)\n\nNEW UPDATE: Bomb Site & Storm powers, Vigil Express Train Heist, Raid Sub-Level 4, Prestige I-V, Gene Lab & Christmas Event!\n\nPowers are obtained by using Serum V\n\n<< WELCOME TO SUPES, This is a open world…"
+       }
+      ]
+     }
+    },
+    {
+     "code": "XMAS",
+     "reward": "$20,000, 40 Gems, 3 Rokakaka, 3 Pure V samples, 3 Stabilizers, 6 V vials, 1 Lump of Coal",
+     "resmi": true,
+     "s": "dead0024ee",
+     "putusan": "ok"
+    },
+    {
+     "code": "7000LIKES",
+     "reward": "$25,000, 50 Gems, 3 Rokakaka, 4 Pure V samples, 4 Stabilizers, 8 V vials",
+     "resmi": true,
+     "s": "64bfaf5121",
+     "putusan": "ok"
+    },
+    {
+     "code": "2500LIKES",
+     "reward": "$15,000, 30 Gems, 2 Rokakaka, 2 Pure V samples, 2 Stabilizers, 4 V vials",
+     "resmi": true,
+     "s": "01b44e8820",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "code": "NEWYEAR2027",
+     "reward": "",
+     "denSejak": "2027-01-01T03:27:38.324Z",
+     "firstSeenAt": "2027-01-01T04:01:55.338Z",
+     "endsAt": "2027-01-07T21:25:52.245Z",
+     "resmi": true,
+     "date": "2026-12-31T21:25:52.245Z"
+    },
+    {
+     "code": "15KLIKES",
+     "reward": "",
+     "denSejak": "2027-01-01T03:27:38.324Z",
+     "firstSeenAt": "2027-01-01T04:01:55.338Z",
+     "resmi": true,
+     "date": "2026-12-31T22:01:44.000Z"
     }
    ]
   }
