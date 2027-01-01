@@ -7,7 +7,7 @@
 // perlu DISCORD_BOT_TOKEN & DISCORD_FEED_CHANNEL; belum ada channelnya → cukup dari feed) +
 // situs resmi game (src/situs-resmi.mjs, keadaannya di data/situs-resmi.json) + event resmi game
 // Roblox (src/event-roblox.mjs; jadwal yang akan datang di data/event-roblox.json) + pengumuman grup
-// Roblox developernya (data/grup-roblox.json dari baca-grup.mjs, untuk game yang Discord-nya tak kita baca).
+// Roblox developernya (data/grup-roblox.json dari baca-grup.mjs; game yang Discord-nya terdaftar cuma diambil kodenya).
 // JALUR CEPAT (`--cepat`, 20 Des 2026): dijalankan discord-cepat.yml tiap 10 menit. Cuma pengumuman
 // Discord; situs resmi, event Roblox, kode nyasar, dan cek catatan tetap urusan run tiap jam.
 //   --cepat --hitung   cuma menghitung pengumuman yang belum diringkas (tanpa API, tanpa menulis)
@@ -212,7 +212,8 @@ async function main() {
     cepat ? { log: [], pesan: [], temuan: [], sumber: pantauLama.sumber } : bacaHalaman(pantauLama, { sumber: { ...PANTAU, ...dokumenCatatan(catatan, (g) => (GAMES[g] ? "mobile" : "roblox")) } }),
   ]);
   // Jalur cepat tak ikut: pengumuman grup cuma dibaca sekali per jam.
-  const dariGrup = cepat ? [] : ((await bacaJson("grup-roblox.json", { pesan: [] })).pesan ?? []);
+  // `cumaKode` (Discord-nya terdaftar): hanya untuk mencari kode, tak diringkas dan tak dibandingkan dengan catatan.
+  const grupSemua = cepat ? [] : ((await bacaJson("grup-roblox.json", { pesan: [] })).pesan ?? []), dariGrup = grupSemua.filter(({ p }) => !p.cumaKode);
   for (const l of [...dariSitus.log, ...dariEvent.log, ...dariHalaman.log]) console.log(l);
   const semua = [...feed.pesan.map((p) => ({ p, teks: teks[p.id] ?? p.cuplikan ?? "" })), ...dariUpdate, ...dariSitus.pesan, ...dariEvent.pesan, ...dariGrup];
   const dihapus = new Set(semua.filter(({ p }) => p.dihapus).map(({ p }) => p.id));
@@ -221,10 +222,10 @@ async function main() {
   Object.assign(lama, { update: waris.update, dibaca: waris.dibaca });
   if (dipindah.length) console.log(`Kabar dipindah ke salinan barunya: ${dipindah.map((u) => `${u.id} → ${waris.pindah.get(u.id)}`).join(", ")}`);
   // Artikel situs dibuka sekali saja, jadi kode yang ditemukan di sana diingat sampai kita punya kodenya.
-  const situsDulu = (lama.kodeNyasar ?? []).filter((x) => x.situs && Date.now() - Date.parse(x.waktu) <= UMUR_BACA_HARI * 864e5 && ![...dariSitus.pesan, ...dariEvent.pesan, ...dariGrup].some(({ p }) => p.id === x.id)).map((x) => ({ ...x, kode: x.ragu.map(({ code }) => ({ code })) }));
+  const situsDulu = (lama.kodeNyasar ?? []).filter((x) => x.situs && Date.now() - Date.parse(x.waktu) <= UMUR_BACA_HARI * 864e5 && ![...dariSitus.pesan, ...dariEvent.pesan, ...grupSemua].some(({ p }) => p.id === x.id)).map((x) => ({ ...x, kode: x.ragu.map(({ code }) => ({ code })) }));
   // Kode yang sudah tayang dari deskripsi gamenya (kode-ai.json) tak tercatat di `kita`.
   const deskripsi = Object.entries((await bacaJson(resolve(DIR_DESKRIPSI(DATA), "kode-ai.json"), {})).hasil ?? {}).map(([game, h]) => ({ game, kode: [...(h.kode ?? []).map((k) => ({ code: k.kode })), ...(h.hapus ?? []).map((k) => ({ code: k.kode, mati: true, waktu: k.dihapus ?? h.versi }))] }));
-  const nyasar = kodeNyasar([...dariUpdate, ...dariSitus.pesan, ...dariEvent.pesan, ...dariGrup].map((x) => x.p).concat(situsDulu), kita, { feed: [...feed.pesan, ...pesanManual(), ...deskripsi] });
+  const nyasar = kodeNyasar([...dariUpdate, ...dariSitus.pesan, ...dariEvent.pesan, ...grupSemua].map((x) => x.p).concat(situsDulu), kita, { feed: [...feed.pesan, ...pesanManual(), ...deskripsi] });
   // Event Roblox sesudah yang lain, dari game yang paling ramai (urutan bacaEvent).
   const urutan = new Map(dariEvent.pesan.map(({ p }, i) => [p.id, i]));
   const semuaCalon = pilihCalon(semua, lama.dibaca), calonEvent = semuaCalon.filter((x) => urutan.has(x.id)).sort((a, b) => urutan.get(a.id) - urutan.get(b.id));

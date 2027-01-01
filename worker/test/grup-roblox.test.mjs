@@ -15,10 +15,29 @@ test("teks pengumuman: baris-baris dokumen slate, potongan sebaris disambung, is
   assert.equal(teksGrup(null), "");
 });
 
-test("yang dipantau: game ramai tanpa Discord, satu entri per grup", () => {
+test("yang dipantau: game ramai, satu entri per grup", () => {
   const g = { a: { grup: 9, peak7: 5000, name: "A", universeId: 1 }, b: { grup: 9, peak7: 3000, name: "B", universeId: 2 }, sepi: { grup: 8, peak7: 100 }, dc: { grup: 7, peak7: 9000 }, tutup: { grup: 6, peak7: 9000, hilangSejak: "x" }, orang: { peak7: 9000 } };
-  const k = kandidatGrup(g, { discord: new Set(["dc"]) });
-  assert.deepEqual(k.map((x) => [x.grup, x.puncak, x.games.map((y) => y.id)]), [[9, 5000, ["a", "b"]]]);
+  const k = kandidatGrup(g);
+  assert.deepEqual(k.map((x) => [x.grup, x.puncak, x.games.map((y) => y.id)]), [[9, 5000, ["a", "b"]], [7, 9000, ["dc"]]]);
+});
+
+// 1 Jan 2027: mendaftarkan Discord CAT HEIST hampir menghentikan pembacaan grup yang membawa kode 10KCCU dan 1MVISITS.
+test("game yang Discord-nya terdaftar: grupnya tetap dibaca, tapi cuma untuk kode", async () => {
+  const games = { cat: { grup: 7, peak7: 9000, name: "CAT HEIST", universeId: 1 }, seed: { grup: 8, peak7: 5000, name: "Pull a Seed", universeId: 2 } };
+  const tulis = (id) => post(id, "2026-12-28T05:00:00Z", "10K CCU!", "Use code 10KCCU for free cans"), dulu = { p: { id: "1", game: "cat", waktu: "2026-12-27T00:00:00.000Z", url: "https://www.roblox.com/communities/9/x#!/announcements/z", kode: [] }, teks: "x" };
+  const ambil = async (u) => ({ ok: true, status: 200, json: async () => ({ data: u.includes("gamesV2") ? [] : [tulis(`p${/groups\/(\d+)/.exec(u)[1]}`)] }) }), jalan = (discord, lama = {}) => bacaGrup(games, lama, { now: NOW, discord, tidur: async () => {}, ambil });
+  const r = await jalan(new Set(["cat"]));
+  assert.deepEqual(r.pesan.map(({ p }) => [p.game, p.cumaKode ?? false, p.kode.map((k) => k.code)]), [["cat", true, ["10KCCU"]], ["seed", false, ["10KCCU"]]]);
+  assert.deepEqual(kodeNyasar(r.pesan.map((x) => x.p), new Map(), { now: NOW }).map((x) => x.game), ["cat", "seed"]);
+  // Simpanan ikut aturan yang berlaku sekarang, ke dua arah, walau grupnya tak dibaca run ini.
+  const simpan = { grup: { 7: { baca: new Date(NOW).toISOString() }, 8: { baca: new Date(NOW).toISOString() } }, pesan: r.pesan };
+  assert.deepEqual((await jalan(new Set(["seed"]), simpan)).pesan.map(({ p }) => [p.game, p.cumaKode ?? false]), [["cat", false], ["seed", true]]);
+  assert.equal((await jalan(new Set(), { ...simpan, pesan: [dulu] })).pesan.length, 0);
+});
+
+test("game yang baru ikut dipantau tak lagi dianggap game lain di grupnya", () => {
+  const p = [post("aa", "2026-12-28T05:00:00Z", "Pull a Seed update", "isi")], tree = { id: "tree", nama: "Tree Life", universeId: 2 };
+  assert.equal(uraiGrup({ grup: 1, games: [seed, tree] }, p, { lain: ["Pull a Seed"], nama: ["Pull a Seed"], now: NOW }).pesan[0]?.p.game, "pull-a-seed");
 });
 
 test("giliran: game yang baru diperbarui dulu, lalu yang belum pernah dibaca; grup sepi jarang dibaca", () => {
