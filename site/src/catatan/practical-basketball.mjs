@@ -34,7 +34,7 @@ export default {
   },
   gambarMilik: "Practical's Games",
   gambarAsal: t("dari halaman resminya di Roblox", "comes from its official Roblox page"),
-  diperbarui: "2026-12-25T13:55:00Z",
+  diperbarui: "2027-01-01T15:25:00Z",
   ringkas: t(
     "Practical Basketball adalah game basket di Roblox dari Practical's Games, rilis penuh 30 Oktober 2026 walau developernya masih menyebutnya alpha. Kamu membuat pemain sendiri, memilih tinggi, atribut, badge, dan takeover, lalu bertanding di Park, Rec, Blacktop, atau League. Kode memberi Coins, Tickets, dan boost 2x.",
     "Practical Basketball is a Roblox basketball game by Practical's Games. It fully released on 30 October 2026, though the developer still calls it an alpha. You build your own player, pick a height, attributes, badges and a takeover, then play in the Park, Rec, Blacktop or a League. Codes give Coins, Tickets and 2x boosts.",
@@ -375,6 +375,15 @@ export default {
     en: ["Summarised from the announcements on the", "official Practical's Games Discord"],
   },
   update: [
+    // Kode Tahun Barunya dibaca bot dari Discord, jadi tidak ditulis di `kode` (isinya dicocokkan tes dengan entri manual).
+    // Dari roadmap-nya, Stage / Ante Up sengaja tidak ditulis: namanya terdengar seperti taruhan, dan developer menulisnya masih tergantung aturan Roblox.
+    { waktu: "2027-01-01T05:02:00Z", kode: [], url: "https://discord.com/channels/1060059704925098054/1060071649870884885/1588421965750865930",
+      id: ["Roadmap baru dan tiga kode Tahun Baru", "Developer menjanjikan mode baru, sisi kompetitif yang lebih luas, dan event rutin, tanpa tanggal. Tiga kode barunya HAPPYNEWYEARS, PB2027, dan NEWYEARSDAY."],
+      en: ["A new roadmap and three New Year codes", "The developer promises new game modes, a bigger competitive side and recurring events, with no dates yet. The three new codes are HAPPYNEWYEARS, PB2027 and NEWYEARSDAY."],
+      rincian: {
+        id: ["Mode dan kompetisi: In Game Tournaments, Crews, My Team, Pro Am, League Mode, dan Arcade", "Tempat: Public Gym Revamp dan Workout Facility", "Event: Recurring Events di samping event musiman", "Perbaikan yang diutamakan: konsistensi gameplay, balancing, performa, dan matchmaking"],
+        en: ["Modes and competition: In Game Tournaments, Crews, My Team, Pro Am, League Mode and Arcade", "Places: Public Gym Revamp and Workout Facility", "Events: Recurring Events alongside the seasonal ones", "Fixes in focus: gameplay consistency, balancing, performance and matchmaking"],
+      } },
     { waktu: "2026-12-25T04:20:00Z", kode: ["XMAS2026"],
       id: ["Kode Natal XMAS2026", "Kode terbesar sejauh ini, dan Santa ikut menjatuhkan hadiah di Plaza berbagai server."],
       en: ["Christmas code XMAS2026", "The biggest code so far, and Santa also dropped presents in the Plaza across servers."] },
