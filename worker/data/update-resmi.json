@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T05:07:30.931Z",
+ "updatedAt": "2027-01-01T05:11:49.823Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -6081,6 +6081,20 @@
    }
   ],
   "gov": [
+   {
+    "id": "1588422760462287012",
+    "waktu": "2027-01-01T05:04:48.820Z",
+    "url": "https://discord.com/channels/946719263866101821/946719766758973460/1588422723795943446",
+    "jenis": "event",
+    "judul": {
+     "id": "Hadiah Tahun Baru 2027",
+     "en": "New Year 2027 Rewards"
+    },
+    "isi": {
+     "id": "Hadiah eksklusif Tahun Baru dikirim lewat mail di dalam game pada 1 Januari 2027. Mail berlaku 7 hari sejak tanggal dikirim.",
+     "en": "New Year's exclusive rewards are delivered via in-game mail on 1 January 2027. The mail is valid for 7 days from the date of distribution."
+    }
+   },
    {
     "id": "1588411350584135834",
     "waktu": "2027-01-01T04:01:48.628Z",
@@ -19574,7 +19588,11 @@
   "1588421413075685520": "a02d8c92dcfc",
   "1588421690567540040": "fc98370da495",
   "1588421829674926223": "419edddcc0f5",
-  "1588420924863021310": "56ad14cd6194"
+  "1588420924863021310": "56ad14cd6194",
+  "1588422284496871446": "a6e2e7c761de",
+  "1588422509152178421": "6a160ed7b0a7",
+  "1588421926064492655": "c7c04212938d",
+  "1588422760462287012": "effbaf996667"
  },
  "grupPada": [
   "2026-12-31T10:18:31.856Z",
