@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T11:07:11.562Z",
+ "updatedAt": "2027-01-01T12:13:54.463Z",
  "v": 1,
  "jadwal": {
   "1-anime-destroy-planet": [
@@ -148,6 +148,12 @@
     "judul": "ADMIN ABUSE + WORLD 19!!",
     "mulai": "2027-01-01T17:00:56.958Z",
     "akhir": "2027-01-15T16:00:56.958Z"
+   },
+   {
+    "id": "9117551085943390836",
+    "judul": "ADMIN ABUSE + WORLD 20!!",
+    "mulai": "2027-01-09T17:00:23.989Z",
+    "akhir": "2027-01-23T16:00:23.989Z"
    }
   ],
   "1-shadow-army": [
@@ -389,7 +395,7 @@
     "id": "5253570930803339",
     "judul": "GYM 2 + STORY",
     "mulai": "2027-01-02T17:00:17.512Z",
-    "akhir": "2027-01-02T18:00:17.512Z"
+    "akhir": "2027-01-07T18:00:17.512Z"
    }
   ],
   "anomaly-cafe": [
@@ -654,6 +660,14 @@
     "judul": "New Year's Event!",
     "mulai": "2027-01-01T19:00:16.145Z",
     "akhir": "2027-01-08T19:00:16.145Z"
+   }
+  ],
+  "build-a-ball": [
+   {
+    "id": "6595052805136974604",
+    "judul": "THE SECRET OF BALLS",
+    "mulai": "2027-01-15T08:00:54.787Z",
+    "akhir": "2027-01-22T08:00:54.787Z"
    }
   ],
   "build-a-base-and-steal": [
@@ -1406,14 +1420,6 @@
     "akhir": "2027-01-15T23:27:37.962Z"
    }
   ],
-  "flashpoint-worlds-collide": [
-   {
-    "id": "1514997802950459664",
-    "judul": "2X WEEKEND",
-    "mulai": "2027-01-01T12:00:00.000Z",
-    "akhir": "2027-01-04T06:00:00.000Z"
-   }
-  ],
   "flat-the-mountain": [
    {
     "id": "8812215060997997156",
@@ -1496,6 +1502,18 @@
     "judul": "New Year's Event",
     "mulai": "2027-01-01T13:00:18.799Z",
     "akhir": "2027-01-08T18:00:18.799Z"
+   },
+   {
+    "id": "4511491286836052637",
+    "judul": "x2 Candy Canes Event",
+    "mulai": "2027-01-02T12:00:32.331Z",
+    "akhir": "2027-01-02T18:00:32.331Z"
+   },
+   {
+    "id": "8292710675246088815",
+    "judul": "Next Week Event",
+    "mulai": "2027-01-09T13:00:32.331Z",
+    "akhir": "2027-01-15T18:00:32.331Z"
    }
   ],
   "get-tall-and-fall": [
@@ -2792,12 +2810,6 @@
   ],
   "steal-a-dumpling": [
    {
-    "id": "2756762457058968224",
-    "judul": "Huge Rush",
-    "mulai": "2027-01-01T12:00:13.183Z",
-    "akhir": "2027-01-01T13:00:13.183Z"
-   },
-   {
     "id": "8161317305391907469",
     "judul": "Huge Rush",
     "mulai": "2027-01-02T12:00:41.484Z",
@@ -3800,6 +3812,12 @@
     "judul": "CHRISTMAS PRESENTS AND",
     "mulai": "2026-12-22T08:00:29.381Z",
     "akhir": "2027-01-02T00:00:29.381Z"
+   },
+   {
+    "id": "1688019345778803338",
+    "judul": "SWORD MASTER ISLAND",
+    "mulai": "2027-01-01T08:00:57.529Z",
+    "akhir": "2027-01-08T08:00:57.529Z"
    }
   ],
   "build-a-beehive": [
@@ -4008,14 +4026,6 @@
     "judul": "HOLIDAY UPDATE PT. 2",
     "mulai": "2026-12-26T02:45:29.564Z",
     "akhir": "2027-01-01T20:00:29.564Z"
-   }
-  ],
-  "catch-a-monster": [
-   {
-    "id": "5395361925081203343",
-    "judul": "Christmas Update",
-    "mulai": "2026-12-25T03:00:25.244Z",
-    "akhir": "2027-01-01T12:00:25.244Z"
    }
   ],
   "catch-and-ride-a-sandworm": [
@@ -4626,6 +4636,14 @@
     "judul": "ATLANTIS PART 1",
     "mulai": "2026-12-26T16:25:38.513Z",
     "akhir": "2027-01-02T16:30:38.513Z"
+   }
+  ],
+  "flashpoint-worlds-collide": [
+   {
+    "id": "1514997802950459664",
+    "judul": "2X WEEKEND",
+    "mulai": "2027-01-01T12:00:00.000Z",
+    "akhir": "2027-01-04T06:00:00.000Z"
    }
   ],
   "flat-the-mountain": [
@@ -5270,14 +5288,6 @@
     "akhir": "2027-01-01T20:00:34.678Z"
    }
   ],
-  "murder-infinite": [
-   {
-    "id": "7110266365048652371",
-    "judul": "Warlord + Clan Battle",
-    "mulai": "2026-12-26T16:00:00.000Z",
-    "akhir": "2027-01-23T16:00:00.000Z"
-   }
-  ],
   "murder-mittens": [
    {
     "id": "1802701851173454387",
@@ -5309,12 +5319,6 @@
    }
   ],
   "murderers-vs-sheriffs": [
-   {
-    "id": "2318243577490178609",
-    "judul": "NEW YEAR'S BALL DROP",
-    "mulai": "2026-12-31T10:00:33.319Z",
-    "akhir": "2027-01-01T12:00:33.319Z"
-   },
    {
     "id": "1565478778285720171",
     "judul": "Aurora Bundle + Gift!",
@@ -5908,12 +5912,6 @@
   ],
   "reincarnated": [
    {
-    "id": "9123869914743046794",
-    "judul": "New Year",
-    "mulai": "2026-12-31T09:30:45.013Z",
-    "akhir": "2027-01-01T12:00:45.013Z"
-   },
-   {
     "id": "1821598100136002314",
     "judul": "Winter",
     "mulai": "2026-12-04T20:00:47.117Z",
@@ -6396,6 +6394,14 @@
     "judul": "Revamp + XMAS",
     "mulai": "2026-12-15T02:35:11.226Z",
     "akhir": "2027-01-01T21:08:11.226Z"
+   }
+  ],
+  "steal-a-dumpling": [
+   {
+    "id": "2756762457058968224",
+    "judul": "Huge Rush",
+    "mulai": "2027-01-01T12:00:13.183Z",
+    "akhir": "2027-01-01T13:00:13.183Z"
    }
   ],
   "steal-a-wild-horse": [

@@ -2400,6 +2400,34 @@
    "pada": "2027-01-01T08:57:52.310Z",
    "sebab": "ditulis",
    "diputus": "2027-01-01T10:07:03.464Z"
+  },
+  {
+   "id": "f6b74bfc86",
+   "kunci": [
+    "baris",
+    "Quick guide",
+    "Emerald Heart Isle"
+   ],
+   "bagian": "Quick guide",
+   "nama": "Emerald Heart Isle",
+   "jenis": "berubah",
+   "lama": {
+    "id": "Pulau baru sejak update Tahun Baru, dengan pantai pasir, titik pandang, dan tempat foto. Kamu sudah bisa memancing di sana, tapi ikan baru dan halaman buku ikannya menyusul di update berikutnya.",
+    "en": "A new island since the New Year update, with a sandy beach, a viewpoint and a photo spot. You can already fish there, but its new fish and fish book page come in the next update."
+   },
+   "kutipan": "Emerald Heart: 14 new fish with their own page in the fish book.",
+   "alasan": "Tadinya ikan baru dan halaman buku ikan Emerald Heart Isle menyusul, sekarang sudah ada 14 ikan baru dengan halaman sendiri.",
+   "baru": {
+    "id": "Pulau baru sejak update Tahun Baru, dengan pantai pasir, titik pandang, dan tempat foto. Kamu bisa memancing di sana, dan ada 14 ikan baru dengan halaman sendiri di buku ikan.",
+    "en": "A new island since the New Year update, with a sandy beach, a viewpoint and a photo spot. You can fish there, and it has 14 new fish with their own page in the fish book."
+   },
+   "game": "native-southerner",
+   "pesan": "1588526559302516898",
+   "waktu": "2027-01-01T11:57:04.867Z",
+   "url": "https://discord.com/channels/1570993525959565333/1574132486311645345/1588526474296696863",
+   "status": "menunggu",
+   "kurang": "kalimatnya ikut berubah",
+   "pada": "2027-01-01T12:14:01.055Z"
   }
  ],
  "dibaca": {
@@ -3530,6 +3558,8 @@
   "1588515375719518291": "552d5460de28",
   "1588519852908482642": "b667dc22b7c1",
   "1588520149403566091": "d2892dbf352a",
-  "1588520984023924873": "613b08c7dc56"
+  "1588520984023924873": "613b08c7dc56",
+  "1588526559302516898": "1a33183d08a5",
+  "1588525735037898834": "436e344a1a99"
  }
 }
