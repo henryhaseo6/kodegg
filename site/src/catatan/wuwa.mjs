@@ -353,8 +353,9 @@ export default {
       "Sierra Buffalo's areas, the 4.0 events and rewards, pity rules, the Mechsuit, character builds, and when new codes appear.",
     ),
   },
-  diperbarui: "2027-01-01T13:35:00Z",
+  diperbarui: "2027-01-01T14:05:00Z",
   revisi: [
+    { waktu: "2027-01-01T14:05:00Z", di: ["panduan"], id: "Ditambah: halaman Lynae, berisi rotasi mudah, cara memilih Tune Rupture atau Tune Strain, tim dengan Mornye, pengganti, senjata murah, Echo, dan Resonance Chain.", en: "Added: a page for Lynae, with the easy rotation, how to choose Tune Rupture or Tune Strain, teams with Mornye, replacements, cheap weapons, Echoes and Resonance Chain." },
     { waktu: "2027-01-01T13:35:00Z", di: ["panduan"], id: "Ditambah: halaman Iuno, berisi cara memilih peran support atau DPS utama, rotasi mudah, tim untuk Jingran, Augusta, dan Lynae, senjata murah, Echo, dan Resonance Chain.", en: "Added: a page for Iuno, with how to choose between support and main DPS, the easy rotation, teams for Jingran, Augusta and Lynae, cheap weapons, Echoes and Resonance Chain." },
     { waktu: "2027-01-01T12:45:00Z", di: ["panduan"], id: "Ditambah: halaman Jingran, berisi apakah dia layak ditunggu, rotasi mudah dan alasannya, cara mencapai 50.000 HP, tim Iuno dan tim murah, senjata pengganti, dan Echo.", en: "Added: a page for Jingran, with whether he is worth waiting for, his easy rotation and why it works, how to reach 50,000 HP, the Iuno team and a cheap team, other weapons and Echoes." },
     { waktu: "2027-01-01T12:00:00Z", di: ["panduan"], id: "Ditambah: halaman Shorekeeper, berisi apakah dia bisa didapat sekarang, healer pengganti, rotasi mudah dan cepat, cara mencapai Energy Regen 250%, senjata gratis, Echo, dan tim.", en: "Added: a page for Shorekeeper, with whether you can get her now, replacement healers, an easy and a faster rotation, how to reach 250% Energy Regen, free weapons, Echoes and teams." },
@@ -605,7 +606,7 @@ export default {
     },
     {
       judul: t("Build karakter versi 4.0", "Character builds in version 4.0"),
-      ket: t("Ringkasan dua belas karakter yang sedang atau segera dapat banner, dan yang banyak ditanyakan. Build lengkap, rotasi, dan timnya ada di halaman masing-masing.", "A short look at twelve characters who are on banner now or soon, or who players ask about most. Full builds, rotations and teams are on their own pages."),
+      ket: t("Ringkasan tiga belas karakter yang sedang atau segera dapat banner, dan yang banyak ditanyakan. Build lengkap, rotasi, dan timnya ada di halaman masing-masing.", "A short look at thirteen characters who are on banner now or soon, or who players ask about most. Full builds, rotations and teams are on their own pages."),
       baris: [
         { nama: "Anna", kelas: "anna", id: "Sub-DPS Fusion untuk Aemeath, Suoming, dan Camellya. Pilih mode Tune yang sama dengan DPS utamamu. Senjata standar Cosmic Ripples sudah cukup.", en: "A Fusion sub-DPS for Aemeath, Suoming and Camellya. Match her Tune mode to your main DPS. The standard weapon Cosmic Ripples is enough." },
         { nama: "Mornye", kelas: "mornye", id: "Healer untuk tim Tune Rupture dan Tune Strain. Kejar Energy Regen 260%, dan pakai senjata 4★ Discord kalau tidak punya senjata khasnya.", en: "The healer for Tune Rupture and Tune Strain teams. Aim for 260% Energy Regen, and use the 4★ weapon Discord if you lack her signature." },
@@ -619,6 +620,7 @@ export default {
         { nama: "Shorekeeper", kelas: "shorekeeper", id: "Healer Spectro untuk hampir semua tim, tapi belum punya tanggal kembali. Kejar Energy Regen 240% dan pakai Variation. Tidak punya dia? Mulai dengan Verina, atau Mornye kalau DPS utamamu memakai Tune Rupture.", en: "A Spectro healer for almost any team, with no return date yet. Aim for 240% Energy Regen and use Variation. Do not have her? Start with Verina, or Mornye if your main DPS uses Tune Rupture." },
         { nama: "Jingran", kelas: "jingran", id: "DPS utama Fusion yang mengandalkan HP, tapi belum punya tanggal kembali. Kejar 50.000 HP dengan senjata khasnya, dan pasangkan dengan Iuno dan Shorekeeper. Belum punya Iuno? Pakai Mortefi.", en: "A Fusion main DPS who relies on HP, with no return date yet. Aim for 50,000 HP with his signature weapon, and pair him with Iuno and Shorekeeper. No Iuno yet? Use Mortefi." },
         { nama: "Iuno", kelas: "iuno", id: "Support Aero untuk Jingran dan Augusta, atau DPS utama bersama Lynae dan Mornye. Belum punya tanggal kembali. Sebagai support, senjata 4★ Aether Strike sudah cukup. Pakai Crown of Valor ×3 dengan set Aero ×2.", en: "An Aero support for Jingran and Augusta, or a main DPS with Lynae and Mornye. She has no return date yet. As a support, the 4★ weapon Aether Strike is enough. Use Crown of Valor ×3 with an Aero set ×2." },
+        { nama: "Lynae", kelas: "lynae", id: "Sub-DPS Spectro untuk Aemeath, Qingxiao, Luuk Herssen, dan banyak DPS lain, paling kuat bersama Mornye. Belum punya tanggal kembali. Pakai Spectrum Blaster atau Static Mist, dengan Pact of Neonlight Leap ×5.", en: "A Spectro sub-DPS for Aemeath, Qingxiao, Luuk Herssen and many others, at her best with Mornye. She has no return date yet. Use Spectrum Blaster or Static Mist, with Pact of Neonlight Leap ×5." },
       ],
     },
     {

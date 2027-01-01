@@ -10,7 +10,7 @@ export const sumberTopik = [
   d("1585734966657155112", ["anna", "aemeath"], "2026-12", "Anna Guide 4.0", "Alex & Noela Gaming", "perbandingan DMG tim", "a DMG comparison of her teams"),
   d("1584817281458774129", ["anna"], "2026-12", "Anna Build Recommendation 4.0", "Haruyuki Noheka", "build dan rotasi", "build and rotations"),
   d("1586248648918966272", ["anna", "hiyuki"], "2026-12", "F2P AoE Team Guide", "RoseZayd", "tim tanpa karakter limited selain Anna", "a team with no other limited characters"),
-  d("1588129329928343644", ["anna", "aemeath", "endstate-matrix"], "2026-12", "Endstate Matrix 4.0 Summary", "WiseSam", "musuh dan buff Endstate Matrix fase ini", "this phase's Endstate Matrix enemies and buffs"),
+  d("1588129329928343644", ["anna", "aemeath", "lynae", "endstate-matrix"], "2026-12", "Endstate Matrix 4.0 Summary", "WiseSam", "musuh dan buff Endstate Matrix fase ini", "this phase's Endstate Matrix enemies and buffs"),
   // Mornye
   d("1463039790999146578", ["mornye"], "2026-01", "Mornye All-Round Build Guide", "WW Echoes", "build, senjata, dan rotasi versi 3.0", "build, weapons and rotation from version 3.0"),
   d("1501503912320958514", ["mornye"], "2026-05", "Mornye Build Recommendation 3.3", "Haruyuki Noheka", "build dan rotasi", "build and rotation"),
@@ -20,7 +20,7 @@ export const sumberTopik = [
   w("Mornye/Combat", ["mornye"], "Mornye/Combat", "angka skill dan Resonance Chain", "skill and Resonance Chain numbers"),
   // Aemeath
   d("1470673489320087654", ["aemeath"], "2026-02", "Aemeath All-Round Build Guide", "WW Echoes", "build dan kedua modenya, versi 3.1", "her build and both modes, from version 3.1"),
-  d("1471105978983514142", ["aemeath", "mornye", "shorekeeper"], "2026-07", "Aemeath Q&A and Full Maths", "Kanen", "tabel DPS tim, senjata, dan stat", "DPS tables for teams, weapons and stats"),
+  d("1471105978983514142", ["aemeath", "mornye", "shorekeeper", "lynae"], "2026-07", "Aemeath Q&A and Full Maths", "Kanen", "tabel DPS tim, senjata, dan stat", "DPS tables for teams, weapons and stats"),
   d("1507697083417886730", ["aemeath", "denia"], "2026-05", "Denia Build Infographic Guide", "WW Echoes", "tim Fusion Burst dengan Denia dan Chisa", "the Fusion Burst team with Denia and Chisa"),
   d("1468805331688751391", ["aemeath"], "2026-02", "Aemeath Build Recommendation 3.1", "Haruyuki Noheka", "build dan cara mempercepat rotasi", "build and ways to speed up the rotation"),
   d("1468895717572608011", ["aemeath"], "2026-02", "Aemeath Build and Teams Guide", "Camellya's Flower", "tim, termasuk yang murah", "teams, budget ones included"),
@@ -129,9 +129,25 @@ export const sumberTopik = [
   w("Moongazer's_Sigil", ["iuno"], "Moongazer's Sigil", "efek senjatanya", "what the weapon does"),
   w("Crown_of_Valor", ["iuno"], "Crown of Valor", "efek set-nya", "what the set does"),
   w("Lady_of_the_Sea/Echo", ["iuno"], "Lady of the Sea/Echo", "efek Echo utamanya", "what her main Echo does"),
-  w("Lynae/Combat", ["iuno"], "Lynae/Combat", "bonus yang dia berikan", "the bonuses she gives"),
+  w("Lynae/Combat", ["iuno", "lynae"], "Lynae/Combat", "efek bonusnya, angka skill, dan Resonance Chain", "what her bonuses do, skill numbers and Resonance Chain"),
   w("Jianxin/Combat", ["iuno"], "Jianxin/Combat", "bonus yang dia berikan", "the bonus she gives"),
   w("Ciaccona/Combat", ["iuno"], "Ciaccona/Combat", "bonus Aero DMG dari medannya", "the Aero DMG bonus from her field"),
+  // Lynae
+  d("1562667753398214676", ["lynae"], "2026-10", "Suoming & Lucilla & Lynae Pull and Build Guide", "WW Echoes", "target stat, Echo, dan senjata atau Resonance Chain dulu", "stat targets, Echoes, and weapon or Resonance Chain first"),
+  d("1455449942993670175", ["lynae"], "2025-12", "First Off-Tune Character, Versatile Support! Lynae All-Round Build Guide", "WW Echoes", "cara kerja skill-nya, dan rotasi tanpa Intro Skill", "how her skills work, and the rotation without Intro Skill"),
+  d("1453986037536784518", ["lynae"], "2025-12", "\"Lynae\" Build Infographic Guide", "WW Echoes", "anggota tim yang cocok", "team members who fit"),
+  d("1456264456547074088", ["lynae"], "2026-01", "LYNAE SUBDPS/DPS Q&A + QUICK GUIDE, BUILD & FULL MATHS", "Kanen", "hitungan senjata, skill, dan Resonance Chain", "weapon, skill and Resonance Chain figures"),
+  d("1461291042656485398", ["lynae"], "2026-01", "Full Resonator Guides for 3.0: Best Echoes, Teams, Weapons and Calcs", "Alex & Noela Gaming", "hitungan DMG tim, dan Lynae sebagai DPS utama", "team damage figures, and Lynae as main DPS"),
+  d("1490956291282043023", ["lynae"], "2026-04", "Lynae Build Recommendation", "Haruyuki Noheka", "target stat yang lebih ringan, Echo sementara, dan urutan skill", "easier stat targets, starter Echoes and skill order"),
+  d("1544057069236260956", ["lynae"], "2026-09", "Rotation Guides for Version 3.x", "rolang", "rotasi mudah di tim Aemeath dan Hiyuki", "the easy rotation on Aemeath and Hiyuki teams"),
+  d("1542144055738105958", ["lynae"], "2026-09", "Qingxiao and some though", "Flareinvain", "perbandingan Lynae dan Denia", "Lynae compared with Denia"),
+  d("1453640580319154349", ["lynae"], "2025-12", "Lynae Character/Skill Ascension Material & Farming Route", "WW Echoes", "rute Rimewisp dan tempat bahan lainnya", "the Rimewisp route and where to get the rest"),
+  d("1453804321740161045", ["lynae"], "2025-12", "New Standard Weapons", "ŤΔ𝓷к𝔻𝓪𝒹є𝔫𝕜", "siapa yang cocok memakai Phasic Homogenizer", "who can use Phasic Homogenizer"),
+  { nama: "Resonator Review: Lynae", oleh: { id: "Kuro Games", en: "Kuro Games" }, url: "https://wutheringwaves.kurogames.com/en/main/news/detail/5616", id: "Echo, senjata, dan tim yang disarankan Kuro Games", en: "the Echoes, weapons and teams Kuro Games recommends", kelas: ["lynae"], khusus: true },
+  { nama: "Profile Reveal: Lynae", oleh: { id: "Kuro Games", en: "Kuro Games" }, url: "https://wutheringwaves.kurogames.com/en/main/news/detail/3842", id: "penjelasan resmi skill dan modenya", en: "the official explanation of her skills and modes", kelas: ["lynae"], khusus: true },
+  w("Spectrum_Blaster", ["lynae"], "Spectrum Blaster", "efek senjatanya", "what the weapon does"),
+  w("Pact_of_Neonlight_Leap", ["lynae"], "Pact of Neonlight Leap", "efek set-nya", "what the set does"),
+  w("Hyvatia/Echo", ["lynae"], "Hyvatia/Echo", "efek Echo utamanya", "what her main Echo does"),
   // Game of Fate
   d("1588238206334410883", ["game-of-fate"], "2026-12", "Quick Game of Fate Guide (Dice Event)", "xris", "cara memakai preset Ensemble, dengan video", "how to use the Ensemble preset, with videos"),
   d("1585542081634504815", ["game-of-fate"], "2026-12", "(4.0) Square Up: Game of Fate (Dice Event) Quick Guide", "WiseSam", "urutan lawan dan build Elixir", "who to fight first, and an Elixir build"),
@@ -151,7 +167,7 @@ export const sumberTopik = [
   w("Data_Bank", ["beginner"], "Data Bank", "peluang Echo tiap level", "Echo rates at each level"),
   w("Waveplate", ["beginner"], "Waveplate", "pemulihan dan pemakaiannya", "how they refill and what they cost"),
   // Ikon di semua halaman topik (wuwa-ikon.mjs)
-  w("Wuthering_Waves_Wiki", ["anna", "mornye", "aemeath", "denia", "qingxiao", "hiyuki", "yangyang-xuanling", "hsin", "suoming", "shorekeeper", "jingran", "iuno", "game-of-fate", "endstate-matrix", "beginner"], "Wuthering Waves Wiki", "ikon senjata, Echo, dan bahan, karya Kuro Games", "weapon, Echo and material icons, artwork by Kuro Games"),
+  w("Wuthering_Waves_Wiki", ["anna", "mornye", "aemeath", "denia", "qingxiao", "hiyuki", "yangyang-xuanling", "hsin", "suoming", "shorekeeper", "jingran", "iuno", "lynae", "game-of-fate", "endstate-matrix", "beginner"], "Wuthering Waves Wiki", "ikon senjata, Echo, dan bahan, karya Kuro Games", "weapon, Echo and material icons, artwork by Kuro Games"),
   // Semua versi
   w("Version", ["versions"], "Version", "daftar versi dan tanggalnya", "a list of versions and dates"),
   { nama: "Wuthering Waves News", oleh: { id: "Kuro Games", en: "Kuro Games" }, url: "https://wutheringwaves.kurogames.com/en/main/news", id: "catatan update resmi tiap versi", en: "the official patch notes for each version", kelas: ["versions", "beginner"], khusus: true },
