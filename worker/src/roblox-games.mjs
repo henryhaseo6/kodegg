@@ -184,6 +184,13 @@ export const ROBLOX_HOWTO_PIN = {
 // kalimat penghubungnya saja; nama akun/developer TIDAK diterjemahkan.
 // Keyed by game id.
 export const ROBLOX_REDEEM_NOTE = {
+  // RoCodes menulis semua kodenya butuh grup. Halaman Codes di wiki (27 Des 2026), yang ditunjuk Discord resminya sebagai daftar semua kode, hanya menandai
+  // 15MMembers, ClubBean, dan GumdropsForScience "Exclusive to club members".
+  "bee-swarm-simulator": {
+    en: "15MMembers and ClubBean only work for members of the Bee Swarm Simulator Club group on Roblox. Join the group before you redeem them. The other codes work without it.",
+    id: "15MMembers dan ClubBean cuma bisa ditukar anggota grup Roblox Bee Swarm Simulator Club. Bergabung dulu dengan grupnya sebelum menukar dua kode itu. Kode lainnya tidak butuh grup.",
+    links: [{ label: "Bee Swarm Simulator Club", url: "https://www.roblox.com/communities/3982592" }],
+  },
   // Dari catatan RoCodes, yang cuma berbahasa Inggris.
   volleyballlegends: {
     en: "You must be at least level 15 in the game before you can use codes.",

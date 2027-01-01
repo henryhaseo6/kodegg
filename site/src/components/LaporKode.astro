@@ -11,8 +11,10 @@ interface Props {
   /** Path game tanpa bahasa: "game/genshin-impact" / "roblox/blox-fruits". */
   g: string;
   rbx?: boolean;
+  /** Kode game ini tak peka huruf besar-kecil (TAK_PEKA_HURUF, lib/robloxSteps.mjs). */
+  takPeka?: boolean;
 }
-const { lang, g, rbx = false } = Astro.props;
+const { lang, g, rbx = false, takPeka = false } = Astro.props;
 const id = lang === "id";
 const idInput = `lk-in-${g.replace(/[^a-z0-9]/g, "-")}`;
 ---
@@ -57,7 +59,7 @@ const idInput = `lk-in-${g.replace(/[^a-z0-9]/g, "-")}`;
       {id
         ? "Kode tampil setelah dikonfirmasi beberapa pemain dari jaringan berbeda. Hanya kode, tanpa link atau komentar."
         : "Codes appear once several players on different networks confirm them. Codes only, no links or comments."}
-      {rbx && (id ? " Kode Roblox peka huruf besar/kecil." : " Roblox codes are case-sensitive.")}
+      {rbx && !takPeka && (id ? " Kode Roblox peka huruf besar/kecil." : " Roblox codes are case-sensitive.")}
     </p>
   </form>
 </section>
