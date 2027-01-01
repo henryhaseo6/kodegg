@@ -25,8 +25,11 @@ export default {
   },
   gambarMilik: "Doomsday Defense",
   gambarAsal: t("dari halaman resminya di Roblox, serta screenshot pemain di Discord resminya", "comes from its official Roblox page and player screenshots on its official Discord"),
-  diperbarui: "2026-12-31T20:16:00Z",
+  diperbarui: "2027-01-01T03:23:00Z",
   revisi: [
+    { waktu: "2027-01-01T03:23:00Z", di: ["panduan", "superior", "beginner", "raids-farming", "update"],
+      id: "Dibetulkan: Martial Prodigy sekarang pasti di clear ke-30, bukan ke-50. HP di Billionaire's Trial dan Cosmic Trial turun, unit lama tidak lagi dilemahkan di Billionaire's Trial, dan leveling lebih cepat.",
+      en: "Corrected: Martial Prodigy is now guaranteed on clear 30, not 50. Enemies in the Billionaire's Trial and Cosmic Trial have less HP, older units are no longer weakened in the Billionaire's Trial, and leveling is faster." },
     { waktu: "2026-12-31T20:16:00Z", di: ["panduan", "superior"],
       id: "Diperbarui: unit terbaik untuk pemula memakai daftar 31 Desember. Red Comrade masuk A, Smoke Acrobat dan Phase Thief masuk B, sedangkan Stone Titan dan Crimson Merc turun dari B ke C.",
       en: "Updated: the best units for beginners now follow the 31 December list. Red Comrade enters in A, Smoke Acrobat and Phase Thief in B, while Stone Titan and Crimson Merc drop from B to C." },
@@ -119,7 +122,7 @@ export default {
       ),
       baris: [
         { nama: t("10 unit baru", "10 new units"), kelas: "superior", id: "Tujuan akhirnya Billionaire (Superior), unit Multiversal yang bisa menguatkan seluruh tim. Untuk mencapainya kamu butuh hampir semua unit baru lainnya.", en: "The end goal is Billionaire (Superior), a Multiversal that can boost your whole team. To get him you need almost all of the other new units." },
-        { nama: "Ring Temple", kelas: "superior", id: "Map kedua Boss Rush, dengan peluang 2% untuk Martial Prodigy, unit Secret baru. Pasti di clear ke-50.", en: "The second Boss Rush map, with a 2% chance at Martial Prodigy, a new Secret. Guaranteed on clear 50." },
+        { nama: "Ring Temple", kelas: "superior", id: "Map kedua Boss Rush, dengan peluang 2% untuk Martial Prodigy, unit Secret baru. Pasti di clear ke-30.", en: "The second Boss Rush map, with a 2% chance at Martial Prodigy, a new Secret. Guaranteed on clear 30." },
         { nama: "Cosmic Essence", kelas: "superior", id: "Setiap evolusi menjadi Multiversal kini memakai satu. Sumbernya Cosmic Trial, bukan lagi trial di menu Quests.", en: "Every evolution into a Multiversal now takes one. It comes from the Cosmic Trial, no longer from the trials in the Quests menu." },
         { nama: t("Tim lamamu mungkin ditolak", "Your old team may be refused"), kelas: "traits-teams", id: "Bentuk biasa dan bentuk evolusi dari unit yang sama tidak bisa lagi ada di satu tim. Ini mengenai semua orang yang memakai Omega Protocol bersama Mech Overlord.", en: "The basic and evolved form of the same unit can't be in one team anymore. This hits everyone who used Omega Protocol together with Mech Overlord." },
         { nama: t("Pity trait dihitung per unit", "Trait pity is counted per unit"), kelas: "traits-teams", id: "Pity lamamu tersimpan dan bisa diberikan ke satu unit, kata satu pemain. Tunggu sampai kamu yakin unit yang mana.", en: "Your old pity is saved and can go to one unit, says one player. Wait until you are sure which one." },
@@ -137,7 +140,7 @@ export default {
       baris: [
         { nama: t("Tukar kode dan ambil hadiah gratis", "Redeem codes and collect the free rewards"), kelas: "beginner", id: "Mulai dari kode, daily login, quest Guidebook, dan NPC Event Host di lobby. Itu modal gem dan Trait Reroll pertamamu.", en: "Start with codes, the daily login, the Guidebook quests and the Event Host NPC in the lobby. That is your first stock of gems and Trait Rerolls." },
         { nama: t("Pilih Golden Guardian di Selection Banner", "Pick Golden Guardian on the Selection Banner"), kelas: "beginner", id: "Unit ini teratas di daftar pemula resmi dan bisa dievolusi dari world pertama. Guidebook hanya menampilkannya, tidak memberikannya.", en: "This unit tops the official beginner list, and its evolution item drops in the first world. The Guidebook only shows him, it does not give him to you." },
-        { nama: t("Selesaikan story di Normal lalu Hard", "Clear the story on Normal, then Hard"), id: "Clear pertama tiap act memberi bonus gem, dan clear berikutnya tetap memberi 50 gem. Sesudah 6 act di satu map, Legend Stage-nya terbuka, tempat item evolusi jatuh.", en: "The first clear of each act pays bonus gems, and every later clear still pays 50. After the 6 acts of a map, its Legend Stages open, which is where evolution items drop." },
+        { nama: t("Selesaikan story di Normal lalu Hard", "Clear the story on Normal, then Hard"), id: "Clear pertama tiap act memberi bonus gem, dan clear berikutnya memberi 50 gem waktu Update 3 rilis. Sesudah itu gem dari stage dinaikkan, tanpa angka resmi. Sesudah 6 act di satu map, Legend Stage-nya terbuka, tempat item evolusi jatuh.", en: "The first clear of each act pays bonus gems, and every later clear paid 50 when Update 3 launched. Gems from stages have been raised since, with no official number. After the 6 acts of a map, its Legend Stages open, which is where evolution items drop." },
         { nama: t("Evolusikan Web Slinger", "Evolve Web Slinger"), kelas: "evolutions", id: "Secret pertama yang paling mudah. Trial-nya cukup tiga act story, dan ia memperlambat musuh.", en: "The easiest first Secret. Its trial is just three story acts, and it slows enemies." },
         { nama: t("Lanjut ke raid", "Move on to raids"), kelas: "raids-farming", id: "Raid memberi gem, bahan, dan Trait Reroll. Beli Raid Totem dulu sebelum item lain di tokonya.", en: "Raids pay gems, materials and Trait Rerolls. Buy the Raid Totems before anything else in the raid shop." },
         { nama: t("Tahan Trait Reroll", "Hold your Trait Rerolls"), kelas: "traits-teams", id: "Simpan untuk unit yang akan kamu pakai lama, terutama Mech Overlord dan Metal Overlord. Farm cukup dengan Fortune.", en: "Save them for units you will keep, mainly Mech Overlord and Metal Overlord. Fortune is enough for farms." },
@@ -236,6 +239,13 @@ export default {
     en: ["Summarised from the announcements on the", "official Doomsday Defense Discord"],
   },
   update: [
+    { waktu: "2026-12-31T22:13:43Z", kode: [], url: "https://discord.com/channels/1580292175906869372/1580407051983786115/1588319266883633316",
+      id: ["Update 3 dibuat lebih ringan", "Developer meminta maaf karena Update 3 terlalu banyak grind. Yang sudah mengejar Martial Prodigy atau Superior mendapat gem dan reroll gratis saat masuk. Kodenya APOLOGIES."],
+      en: ["Update 3 made less grindy", "The developer apologised because Update 3 was too grindy. Players who already grinded for Martial Prodigy or Superior get free gems and rerolls when they join. The code is APOLOGIES."],
+      rincian: {
+        id: ["Billionaire's Trial: HP boss turun sekitar 20% dan HP musuh 25%, unit baru memberi damage lebih besar, dan unit lain tidak dilemahkan lagi", "Cosmic Trial: semua HP turun 25%", "Leveling: jauh lebih cepat, karena fuse, makanan, dan XP Scroll memberi lebih banyak XP", "Gem: lebih banyak dari stage, Ring Temple, dan kedua trial", "Martial Prodigy: pasti di kemenangan ke-30, dulu ke-50", "Quest Ring Temple: dipotong jadi setengah"],
+        en: ["Billionaire's Trial: about 20% less boss HP and 25% less enemy HP, new units deal more damage, and your other units are no longer nerfed", "Cosmic Trial: 25% less HP on everything", "Leveling: a lot faster, because fusing, food and XP Scrolls give more XP", "Gems: more from stages, the Ring Temple and the trials", "Martial Prodigy: guaranteed at 30 wins, down from 50", "Ring Temple quests: cut in half"],
+      } },
     { waktu: "2026-12-30T17:28:00Z", kode: ["6KCCU"],
       id: ["Patch cincin dan hadiah event", "Patch kecil 26 menit sesudah Update 3."],
       en: ["Ring and event reward patch", "A small patch 26 minutes after Update 3."],
