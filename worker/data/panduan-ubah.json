@@ -2135,6 +2135,115 @@
    "pada": "2026-12-31T20:18:50.686Z",
    "sebab": "ditulis",
    "diputus": "2026-12-31T21:12:55.067Z"
+  },
+  {
+   "id": "35e17dea6a",
+   "kunci": [
+    "baris",
+    "The new units and modes of Update 3",
+    "Martial Prodigy: the new Secret"
+   ],
+   "bagian": "The new units and modes of Update 3",
+   "nama": "Martial Prodigy: the new Secret",
+   "jenis": "berubah",
+   "lama": {
+    "id": "Unit ini hanya jatuh dari clear penuh Ring Temple: 2%, pasti di clear ke-50. Dengan 8 menit per clear, pity itu memakan hampir 7 jam.",
+    "en": "This unit only drops from full Ring Temple clears: 2%, guaranteed on clear 50. At 8 minutes per clear, that pity takes almost 7 hours."
+   },
+   "kutipan": "martial prodigy is guaranteed at 30 wins instead of 50",
+   "alasan": "Pity Martial Prodigy turun dari clear ke-50 jadi ke-30, jadi hitungan waktu 7 jam ikut dibuang.",
+   "baru": {
+    "id": "Unit ini hanya jatuh dari clear penuh Ring Temple: 2%, pasti di clear ke-30.",
+    "en": "This unit only drops from full Ring Temple clears: 2%, guaranteed on clear 30."
+   },
+   "game": "doomsday-defense",
+   "pesan": "1588390479702007849",
+   "waktu": "2026-12-31T22:13:42.770Z",
+   "url": "https://discord.com/channels/1580292175906869372/1580407051983786115/1588319266883633316",
+   "status": "menunggu",
+   "kurang": "kalimatnya ikut berubah",
+   "pada": "2027-01-01T03:15:01.786Z"
+  },
+  {
+   "id": "7b88d5f181",
+   "kunci": [
+    "baris",
+    "Update 3 in short",
+    "Ring Temple"
+   ],
+   "bagian": "Update 3 in short",
+   "nama": "Ring Temple",
+   "jenis": "berubah",
+   "lama": {
+    "id": "Map kedua Boss Rush, dengan peluang 2% untuk Martial Prodigy, unit Secret baru. Pasti di clear ke-50.",
+    "en": "The second Boss Rush map, with a 2% chance at Martial Prodigy, a new Secret. Guaranteed on clear 50."
+   },
+   "kutipan": "martial prodigy is guaranteed at 30 wins instead of 50",
+   "alasan": "Jaminan Martial Prodigy berubah dari clear ke-50 jadi clear ke-30.",
+   "baru": {
+    "id": "Map kedua Boss Rush, dengan peluang 2% untuk Martial Prodigy, unit Secret baru. Pasti di clear ke-30.",
+    "en": "The second Boss Rush map, with a 2% chance at Martial Prodigy, a new Secret. Guaranteed on clear 30."
+   },
+   "game": "doomsday-defense",
+   "pesan": "1588390479702007849",
+   "waktu": "2026-12-31T22:13:42.770Z",
+   "url": "https://discord.com/channels/1580292175906869372/1580407051983786115/1588319266883633316",
+   "status": "menunggu",
+   "kurang": "baris itu tak menyebut namanya",
+   "pada": "2027-01-01T03:15:01.786Z"
+  },
+  {
+   "id": "775558b45b",
+   "kunci": [
+    "baris",
+    "Ranger build (archer)",
+    "Bosses from Dread 50"
+   ],
+   "bagian": "Ranger build (archer)",
+   "nama": "Bosses from Dread 50",
+   "jenis": "berubah",
+   "lama": {
+    "id": "Mulai Dread 50, boss memasang ward waktu HP-nya sekitar 66% dan 33%, dan ward itu menghapus Mark-mu. Habiskan Mark sebelum titik ward berikutnya.",
+    "en": "From Dread 50, bosses put up a ward at around 66% and 33% health, and it clears your Marks. Spend your Marks before the next ward point."
+   },
+   "kutipan": "Dread Ward now halves Marks and Witchburn instead of clearing them",
+   "alasan": "Ward boss dulu menghapus Mark, sekarang cuma memotongnya jadi separuh.",
+   "baru": {
+    "id": "Mulai Dread 50, boss memasang ward waktu HP-nya sekitar 66% dan 33%, dan ward itu memotong Mark-mu jadi separuh. Habiskan Mark sebelum titik ward berikutnya.",
+    "en": "From Dread 50, bosses put up a ward at around 66% and 33% health, and it halves your Marks. Spend your Marks before the next ward point."
+   },
+   "game": "grimwilds",
+   "pesan": "1588390702252032051",
+   "waktu": "2026-12-31T22:14:28.392Z",
+   "url": "https://discord.com/channels/1487106852025270385/1581342366084767794/1588319458236301429",
+   "status": "menunggu",
+   "kurang": "kalimatnya ikut berubah",
+   "pada": "2027-01-01T03:15:01.786Z"
+  },
+  {
+   "id": "e9bf1c6406",
+   "kunci": [
+    "baris",
+    "What each vow does",
+    "The affix players fear most: Tithing"
+   ],
+   "bagian": "What each vow does",
+   "nama": "The affix players fear most: Tithing",
+   "jenis": "hapus",
+   "lama": {
+    "id": "Pukulan pertamanya tiap turn mengambil satu buff-mu, atau 6 mana. Semuanya kembali kalau musuh itu kalah, dan ia memberi 25% bonus XP dan gold. Pemain Soulwarden dan Stormslinger solo paling sering mengeluhkannya, jadi kalahkan musuh ini lebih dulu.",
+    "en": "Its first hit each turn takes one of your buffs, or 6 mana. You get everything back when that enemy dies, and it pays 25% bonus XP and gold. Solo Soulwarden and Stormslinger players complain about it most, so kill this enemy first."
+   },
+   "kutipan": "Padded replaces Tithing",
+   "alasan": "Affix Tithing diganti Padded, jadi baris yang menerangkan Tithing sudah tidak berlaku.",
+   "baru": null,
+   "game": "grimwilds",
+   "pesan": "1588390702252032051",
+   "waktu": "2026-12-31T22:14:28.392Z",
+   "url": "https://discord.com/channels/1487106852025270385/1581342366084767794/1588319458236301429",
+   "status": "menunggu",
+   "kurang": "bukan perubahan angka di satu baris tabel",
+   "pada": "2027-01-01T03:15:01.786Z"
   }
  ],
  "dibaca": {
@@ -3222,6 +3331,21 @@
   "1588365233506750466": "d44f7ca7d925",
   "1588375132777218099": "0389121600df",
   "1588381408089608192": "56cf58b68aa1",
-  "1588378640490434586": "f545068f0c4d"
+  "1588378640490434586": "f545068f0c4d",
+  "1588391143182303235": "790a3837a252",
+  "1588390406473908297": "7aa106172aec",
+  "1588390962646876334": "0161b8c93217",
+  "1588390551034535937": "2802e2ed01da",
+  "1588390479702007849": "3abcd6b58113",
+  "1588382722211188749": "a3dddfd8041a",
+  "1588390769322893374": "812a72c9c26b",
+  "1588390793826148446": "7bf4484bf201",
+  "1588390702252032051": "15a7303e5a1e",
+  "1588390823123230753": "723bda6d0725",
+  "1588390849778032692": "c339f84cc3d8",
+  "1588390110502723615": "eae036617b69",
+  "1588390150046613535": "d7e9be70c86d",
+  "1588390176286183497": "cdc710484865",
+  "1588390203695956150": "42d54a2f441d"
  }
 }
