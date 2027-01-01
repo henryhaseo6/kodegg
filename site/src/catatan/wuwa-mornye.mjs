@@ -12,7 +12,7 @@ const isi = {
     b("Perlu tarik Mornye?", "Should you pull Mornye?", "Lihat DPS utamamu. Mornye paling berharga di tim Tune Rupture dan Tune Strain, dan biasa saja di luar itu. Bannernya, Distant May the Starlights Be, berakhir 14 Januari 2027.", "Look at your main DPS. Mornye is most valuable in Tune Rupture and Tune Strain teams, and ordinary outside them. Her banner, Distant May the Starlights Be, ends on 14 January 2027.", {
       butir: [
         ["Tarik kalau kamu punya atau mengincar Qingxiao atau Luuk Herssen. Keduanya memakai Tune Strain, dan belum ada healer lain untuk itu.", "Pull if you own or want Qingxiao or Luuk Herssen. Both use Tune Strain, and no other healer covers it yet."],
-        ["Tarik kalau Aemeath-mu masih ditemani Verina atau Shorekeeper.", "Pull if your Aemeath still plays with Verina or Shorekeeper."],
+        ["Aemeath-mu masih ditemani Verina atau Shorekeeper? Mornye menaikkan DMG-nya sekarang juga. Tapi kalau cuma Aemeath alasannya, kamu juga bisa menunggu Lucielle dulu.", "Does your Aemeath still play with Verina or Shorekeeper? Mornye raises her DMG right away. But if Aemeath is your only reason, you can also wait for Lucielle first."],
         ["Tunggu Lucielle kalau rencanamu tim Tune Concord. Mornye tidak punya respons Tune Concord.", "Wait for Lucielle if you plan a Tune Concord team. Mornye has no Tune Concord response."],
         ["Lewati kalau tim utamamu memakai efek seperti Aero Erosion atau Spectro Frazzle, misalnya Cartethyia dan Zani.", "Skip if your main team runs on effects like Aero Erosion or Spectro Frazzle, such as Cartethyia and Zani."],
       ],
@@ -107,7 +107,7 @@ const isi = {
     }),
     b("Main stat, substat, dan target", "Main stats, substats and targets", "Kejar Energy Regen dulu sampai 260%, baru DEF.", "Get Energy Regen to 260% first, then DEF.", {
       butir: [
-        ["COST 4: DEF%. Healing Bonus kalau timmu sering mati, Crit. DMG kalau kamu ingin DMG-nya lebih besar.", "COST 4: DEF%. Healing Bonus if your team keeps dying, Crit. DMG if you want more of her own DMG."],
+        ["COST 4: DEF%. Menurut pemain, panduan di dalam game menyarankan Healing Bonus, tapi 5 pemain tetap memilih DEF%. Pilih Healing Bonus kalau timmu sering mati, Crit. DMG kalau kamu ingin DMG-nya lebih besar.", "COST 4: DEF%. Players say the in-game guide suggests Healing Bonus, but 5 players still pick DEF%. Take Healing Bonus if your team keeps dying, Crit. DMG if you want more of her own DMG."],
         ["COST 3: Energy Regen di keduanya. COST 1: DEF% di keduanya.", "COST 3: Energy Regen on both. COST 1: DEF% on both."],
         ["Substat: Energy Regen sampai 260%, lalu DEF%, Resonance Liberation DMG Bonus, dan Crit. DMG.", "Substats: Energy Regen up to 260%, then DEF%, Resonance Liberation DMG Bonus and Crit. DMG."],
         ["Target dari panduan 4.0: Energy Regen 260% dan DEF 3.200. Kartu build lain sudah puas dengan DEF 2.500.", "Targets from the 4.0 guide: 260% Energy Regen and 3,200 DEF. Another build card is happy with 2,500 DEF."],
@@ -153,7 +153,7 @@ const isi = {
       butir: [
         ["Punya Qingxiao atau Luuk Herssen: ambil Mornye. Peran resmi Lucielle tidak menyebut Tune Strain.", "You have Qingxiao or Luuk Herssen: get Mornye. Lucielle's official roles do not mention Tune Strain."],
         ["Mau tim Tune Concord: tunggu Lucielle.", "You want a Tune Concord team: wait for Lucielle."],
-        ["Hanya punya Aemeath: Mornye sudah cocok dengannya sekarang. Peran resmi Lucielle juga mencakup Tune Rupture, jadi kalau tidak buru-buru, cek lagi menjelang 14 Januari, siapa tahu detailnya sudah keluar.", "You only have Aemeath: Mornye already works with her now. Lucielle's official roles also include Tune Rupture, so if you are in no hurry, check again shortly before 14 January in case her details are out."],
+        ["Hanya punya Aemeath: Mornye sudah cocok dengannya sekarang, tapi peran resmi Lucielle juga mencakup Tune Rupture. Di chat sekitar Tahun Baru, lebih banyak pemain menyarankan menabung untuk Lucielle. Sambil menunggu, Shorekeeper bisa mengisi tempatnya. Cek lagi menjelang 14 Januari, siapa tahu detail Lucielle sudah keluar.", "You only have Aemeath: Mornye already works with her now, but Lucielle's official roles also include Tune Rupture. In chat around New Year, more players suggested saving for Lucielle. Shorekeeper can hold the spot while you wait. Check again shortly before 14 January in case Lucielle's details are out."],
       ],
     }),
     b("Resonance Chain mana yang layak", "Which Resonance Chain is worth it", "Tanpa Resonance Chain sudah cukup. Kalau punya Astrite lebih, ambil yang pertama sebelum senjata khasnya.", "None is needed. If you have Astrite to spare, take the first one before her signature weapon.", {

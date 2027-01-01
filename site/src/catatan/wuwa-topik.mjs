@@ -6,6 +6,7 @@ import { denia } from "./wuwa-denia.mjs";
 import { qingxiao } from "./wuwa-qingxiao.mjs";
 import { hiyuki } from "./wuwa-hiyuki.mjs";
 import { versi } from "./wuwa-versi.mjs";
+import { dadu } from "./wuwa-dadu.mjs";
 import { pemula } from "./wuwa-pemula.mjs";
 
-export const topik = [anna, mornye, aemeath, denia, qingxiao, hiyuki, versi, pemula];
+export const topik = [anna, mornye, aemeath, denia, qingxiao, hiyuki, dadu, versi, pemula];

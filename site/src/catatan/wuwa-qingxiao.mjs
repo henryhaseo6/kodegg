@@ -14,7 +14,7 @@ const isi = {
         ["Tarik kalau kamu punya Mornye, ditambah Denia atau Lynae, dan belum punya DPS utama Tune Strain.", "Pull if you own Mornye plus Denia or Lynae, and have no Tune Strain main DPS yet."],
         ["Tarik kalau kamu punya Denia, tapi tidak punya Aemeath atau Luuk Herssen untuk memakainya.", "Pull if you own Denia but have neither Aemeath nor Luuk Herssen to use her with."],
         ["Lewati kalau kamu tidak punya Mornye, Denia, atau Lynae. Menarik tiga karakter sekaligus terlalu berat tanpa top up.", "Skip if you own none of Mornye, Denia and Lynae. Pulling a whole team of three is too much for free players."],
-        ["Lewati kalau Luuk Herssen sudah mengisi tim itu. Keduanya berebut teman yang sama.", "Skip if Luuk Herssen already fills that team. They compete for the same partners."],
+        ["Lewati kalau Luuk Herssen atau Aemeath sudah memakai Mornye dan Lynae-mu. Mereka berebut teman yang sama.", "Skip if Luuk Herssen or Aemeath already uses your Mornye and Lynae. They compete for the same partners."],
       ],
     }),
     b("Qingxiao atau Lucielle?", "Qingxiao or Lucielle?", "Banner keduanya mulai bersamaan, tapi tugasnya berbeda. Per 31 Desember, angka skill Lucielle belum diumumkan.", "Their banners start together, but they do different jobs. As of 31 December, Lucielle's skill numbers are not out yet.", {
