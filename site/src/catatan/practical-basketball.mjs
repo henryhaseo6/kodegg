@@ -309,6 +309,7 @@ export default {
     },
     {
       judul: t("Event Natal", "Christmas event"),
+      selesai: "2027-01-01T17:00:00Z",
       ket: t(
         "Dari pengumuman resmi 19 dan 25 Desember 2026. Eventnya selesai awal Januari 2027.",
         "From the official announcements of 19 and 25 December 2026. The event ends in early January 2027.",

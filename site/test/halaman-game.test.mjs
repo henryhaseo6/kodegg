@@ -90,6 +90,22 @@ test("halaman Hero hanya untuk game yang punya datanya, dan penanda tautannya ta
   }
 });
 
+test("event yang sudah selesai pindah ke arsip begitu waktunya lewat, dan tanggalnya sah", () => {
+  const s = (en, selesai) => ({ judul: { id: en, en }, ket: { id: "k", en: "k" }, baris: [], ...(selesai && { selesai }) });
+  const c = { angka: [s("Natal", "2026-12-27T00:00:00Z"), s("Dasar")], lain: [] }, lewat = Date.parse("2026-12-28T00:00:00Z"), belum = Date.parse("2026-12-26T00:00:00Z");
+  assert.deepEqual(isiPanduan(c, "id", belum).map((x) => x.h), ["Natal", "Dasar"]);
+  assert.deepEqual(isiPanduan(c, "id", lewat), [{ j: "dasar", h: "Dasar" }, { j: "natal", h: "Natal (sudah selesai)", selesai: true }]);
+  assert.equal(isiPanduan(c, "en", lewat)[1].h, "Natal (ended)");
+  let n = 0;
+  for (const [id, x] of semuaCatatan()) for (const a of [x.angka, x.tabel, x.lain].flat()) if (a?.selesai) {
+    n++;
+    assert.match(a.selesai, /^20\d\d-\d\d-\d\dT\d\d:\d\d:\d\dZ$/, id);
+    assert.ok(["panduan", "kelas"].includes(a.soal ?? "panduan"), `${id}: arsip event cuma ada di halaman Panduan`);
+    assert.doesNotMatch(a.judul?.en ?? a.en[0], /\(ended\)/, `${id}: tanda selesainya otomatis`);
+  }
+  assert.ok(n >= 20);
+});
+
 test("tabel angka: lebarnya sama dengan judul kolomnya di dua bahasa", () => {
   for (const [id, c] of semuaCatatan()) for (const t of c.tabel ?? []) {
     assert.equal(t.kolom.id.length, t.kolom.en.length, `${id} ${t.judul.en}`);

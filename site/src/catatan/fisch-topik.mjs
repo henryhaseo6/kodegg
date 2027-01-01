@@ -26,6 +26,7 @@ const halaman = (slug, nama, bagian, kelas) => ({
 
 const meadow = {
   judul: n("Dari lentera sampai Yuletide Relic", "From the lantern to the Yuletide Relic"),
+  selesai: "2027-01-09T17:00:00Z",
   ket: n(
     "Aturan event dari pengumuman resmi 24 Desember 2026. Kondisi dan berat ikan dari wiki resmi Fisch. Letak pecahan dan daftar ikan dicocokkan dengan panduan pemain, sampai 28 Desember 2026.",
     "Event rules come from the official 24 December 2026 post. Fish conditions and weights come from the official Fisch wiki. Piece spots and the fish list were checked against player guides, up to 28 December 2026.",

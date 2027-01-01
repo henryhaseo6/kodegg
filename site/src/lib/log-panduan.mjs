@@ -3,13 +3,13 @@
 //
 // Tak ada yang perlu ditulis tangan: daftarnya dari perbandingan yang sama dengan tanggal per bagian (jejak-panduan.mjs).
 // Dicatat tiap jam oleh worker/jejak-panduan.mjs ke worker/data/log-panduan.json; editan yang belum tercatat dihitung
-// waktu situs dibangun. Yang boleh ditulis tangan cuma penjelasannya, `revisi` di src/catatan/<game>.mjs:
+// waktu situs dibangun. Semuanya disimpan, tak ada yang dibuang (1 Jan 2027, permintaan pemilik: "semacam database"):
+// halaman panduan cuma menampilkan yang terbaru, lengkapnya di /riwayat/ (HalamanLog.astro). Yang boleh ditulis tangan cuma penjelasannya, `revisi` di src/catatan/<game>.mjs:
 //   revisi: [{ waktu: <sama dengan `diperbarui` waktu editannya>, di: ["panduan", "paladin"], id: "…", en: "…" }]
 import { existsSync, readFileSync } from "node:fs";
 import { resolve } from "node:path";
 import { bagianCatatan, jejakBaru, polos, semuaJejak, sidik } from "./jejak-panduan.mjs";
 
-export const MAKS_ACARA = 40;
 const daftar = (x) => [x ?? []].flat();
 const menit = (iso) => new Date(iso).toISOString().slice(0, 16) + "Z";
 
@@ -18,6 +18,32 @@ export function perubahanCatatan(jejak, c) {
   if (!jejak || !(Date.parse(c.diperbarui) > Date.parse(jejak.d))) return [];
   const { b } = jejakBaru(jejak, c);
   return bagianCatatan(c).flatMap((x) => { const v = b[sidik(x.kunci)]; return v?.[1] === c.diperbarui ? [{ ...x, j: v[2] === "baru" ? "+" : "~" }] : []; });
+}
+
+/**
+ * Judul semua bagian, supaya yang dihapus nanti masih bisa disebut namanya (jejak cuma menyimpan sidiknya):
+ * [[hal, judul ID, judul EN, { <sidik kunci>: 0 (pengantar atau bagian tanpa baris) | [baris ID, baris EN] }]]. Murni.
+ */
+export function namaBagian(c) {
+  const out = new Map();
+  for (const x of bagianCatatan(c)) {
+    if (x.hal === "kode") continue;
+    const k = `${x.hal}|${x.bagian[1]}`;
+    if (!out.has(k)) out.set(k, [x.hal, ...x.bagian, {}]);
+    out.get(k)[3][sidik(x.kunci)] = x.baris ?? 0;
+  }
+  return [...out.values()];
+}
+
+/** Bagian yang benar-benar dihapus sejak jejak terakhir. Yang isinya masih ada di tempat lain (pindah halaman, ganti judul) tidak dihitung. Murni. */
+export function perubahanHapus(nama, jejak, c) {
+  if (!nama || !jejak || !(Date.parse(c.diperbarui) > Date.parse(jejak.d))) return [];
+  const kini = bagianCatatan(c), kunci = new Set(kini.map((x) => sidik(x.kunci))), isi = new Set(kini.map((x) => sidik(polos(x.isi))));
+  return nama.flatMap(([hal, id, en, b]) => {
+    const semua = Object.entries(b), hilang = semua.filter(([k]) => !kunci.has(k) && !isi.has(jejak.b[k]?.[0]));
+    if (hilang.length === semua.length) return [{ j: "-", hal, bagian: [id, en], baris: null }];
+    return hilang.filter(([, r]) => r).map(([, r]) => ({ j: "-", hal, bagian: [id, en], baris: r }));
+  });
 }
 
 /**
@@ -35,7 +61,7 @@ export function perubahanUpdate(lama, riwayat) {
   return { u, ubah };
 }
 
-/** Satu kali perubahan: { w, h: { <hal>: [[ "+"|"~", judul ID, judul EN, [[ "+"|"~", baris ID, baris EN ]]? ]] } }. Bagian yang seluruhnya baru tak merinci barisnya. Murni. */
+/** Satu kali perubahan: { w, h: { <hal>: [[ "+"|"~"|"-", judul ID, judul EN, [[ "+"|"~"|"-", baris ID, baris EN ]]? ]] } }. Bagian yang seluruhnya baru tak merinci barisnya. Murni. */
 export function susunAcara(w, ubah) {
   const h = {};
   for (const x of ubah) {
@@ -44,7 +70,7 @@ export function susunAcara(w, ubah) {
     let b = isi.find((y) => y.en === x.bagian[1]);
     if (!b) isi.push((b = { j: "~", id: x.bagian[0], en: x.bagian[1], r: [] }));
     if (x.baris) b.r.push([x.j, ...x.baris]);
-    else if (x.j === "+") b.j = "+";
+    else if (x.j !== "~") b.j = x.j;
   }
   return { w: menit(w), h: Object.fromEntries(Object.entries(h).map(([k, isi]) => [k, isi.map((b) => [b.j, b.id, b.en, ...(b.j === "~" && b.r.length ? [b.r] : [])])])) };
 }
@@ -54,7 +80,7 @@ export function tambahAcara(log, acara) {
   if (!Object.keys(acara.h).length) return log;
   const sama = log.find((x) => x.w === acara.w), sisa = log.filter((x) => x !== sama), h = { ...sama?.h };
   for (const [k, isi] of Object.entries(acara.h)) h[k] = [...(h[k] ?? []).filter((a) => !isi.some((b) => b[2] === a[2])), ...isi];
-  return [...sisa, { w: acara.w, h }].sort((a, b) => (a.w < b.w ? 1 : -1)).slice(0, MAKS_ACARA);
+  return [...sisa, { w: acara.w, h }].sort((a, b) => (a.w < b.w ? 1 : -1));
 }
 
 /** Perubahan yang ditempelkan bot dari pengumuman developer (lib/panduan-ubah.mjs), dalam bentuk yang sama. Murni. */
@@ -74,11 +100,12 @@ export function perubahanBot(c, u) {
 export function logBaru(lama, { c, jejak, riwayat, bot = [], kini }) {
   const { u, ubah } = perubahanUpdate(lama?.u ?? null, riwayat);
   for (const b of bot) u[`b${b.id}`] = "1";
-  if (!lama) return { t: menit(c.diperbarui), u, a: [] };
+  const n = namaBagian(c);
+  if (!lama) return { t: menit(c.diperbarui), u, a: [], n };
   const dicatat = jejak && Date.parse(c.diperbarui) > Date.parse(jejak.d); // sama dengan jejak-panduan: tanpa `diperbarui` baru = cuma dirapikan
-  let a = tambahAcara(lama.a, susunAcara(c.diperbarui, dicatat ? [...perubahanCatatan(jejak, c), ...ubah.filter((x) => !x.otomatis)] : []));
+  let a = tambahAcara(lama.a, susunAcara(c.diperbarui, dicatat ? [...perubahanCatatan(jejak, c), ...perubahanHapus(lama.n, jejak, c), ...ubah.filter((x) => !x.otomatis)] : []));
   a = tambahAcara(a, susunAcara(kini, [...ubah.filter((x) => x.otomatis), ...bot.filter((b) => !lama.u[`b${b.id}`]).map((b) => perubahanBot(c, b)).filter(Boolean)]));
-  return { t: lama.t, u, a };
+  return { t: lama.t, u, a, n };
 }
 
 let simpanan;
@@ -95,7 +122,7 @@ export function semuaLog() {
  */
 export function logGame(id, c, riwayat, { log = semuaLog()[id] ?? null, jejak = semuaJejak()[id] ?? null } = {}) {
   const tulis = riwayat.filter((x) => !x.otomatis), dicatat = log && jejak && Date.parse(c.diperbarui) > Date.parse(jejak.d);
-  const a = dicatat ? tambahAcara(log.a, susunAcara(c.diperbarui, [...perubahanCatatan(jejak, c), ...perubahanUpdate(log.u, tulis).ubah])) : (log?.a ?? []);
+  const a = dicatat ? tambahAcara(log.a, susunAcara(c.diperbarui, [...perubahanCatatan(jejak, c), ...perubahanHapus(log.n, jejak, c), ...perubahanUpdate(log.u, tulis).ubah])) : (log?.a ?? []);
   return { terbit: log?.t ?? null, acara: a, revisi: daftar(c.revisi) };
 }
 
@@ -124,5 +151,12 @@ export function logHalaman({ acara, revisi }, hal, lang, topik = []) {
   const punya = hal === "panduan" ? [hal, ...topik] : [hal], out = new Map();
   for (const x of acara) { const isi = punya.filter((k) => x.h[k]).map((k) => [k, x.h[k]]); if (isi.length) out.set(x.w, { w: x.w, ket: null, isi }); }
   for (const r of revisi) if (r.di.includes(hal)) { const w = menit(r.waktu); out.set(w, { isi: [], ...out.get(w), w, ket: r[lang] }); }
+  return [...out.values()].sort((a, b) => (a.w < b.w ? 1 : -1));
+}
+
+/** Seluruh perubahan satu game untuk halaman /riwayat/, terbaru dulu: [{ w, ket: [{ di, teks }], isi: [[hal, bagian[]]] }]. Murni. */
+export function logLengkap({ acara, revisi }, lang) {
+  const out = new Map(acara.map((x) => [x.w, { w: x.w, ket: [], isi: Object.entries(x.h) }]));
+  for (const r of revisi) { const w = menit(r.waktu); if (!out.has(w)) out.set(w, { w, ket: [], isi: [] }); out.get(w).ket.push({ di: r.di, teks: r[lang] }); }
   return [...out.values()].sort((a, b) => (a.w < b.w ? 1 : -1));
 }

@@ -302,6 +302,7 @@ export default {
     },
     {
       judul: "New Year Update",
+      selesai: "2027-01-04T08:00:00Z",
       ket: t("Barang dan event tahun baru dari update 31 Desember 2026. Barangnya hilang 4 Januari 2027 pukul 15.00 WIB, sedangkan event-nya selesai lebih dulu.", "New Year items and events from the 31 December 2026 update. The items leave on 4 January 2027 at 08:00 UTC, while the events end sooner."),
       baris: [
         { nama: "Fireworks stand", id: "Ada di luar tempatmu, dan dibayar dengan Cash. Isinya Roman candle, Night Barrage (kotak berisi 25 tembakan), Confetti cannon, dan 2027 shell yang menulis 2027 di langit.", en: "It stands outside your place and takes Cash. It sells Roman candles, Night Barrage (a box of 25 shots), Confetti cannons and a 2027 shell that writes 2027 in the sky.", foto: [g("fireworks", "Seorang pemain menatanya sendiri di atas pallet: 2027 shell, Night Barrage, Confetti cannon, dan Roman candle", "A player stacked these on pallets: 2027 shells, Night Barrage, Confetti cannons and Roman candles")] },
@@ -315,6 +316,7 @@ export default {
     },
     {
       judul: "Santa's Workshop",
+      selesai: "2027-01-08T00:00:00Z",
       ket: t("Event Natal sampai 7 Januari 2027. Jawaban lost letters dan angka tiap mesin ada di halaman khususnya.", "The Christmas event, open until 7 January 2027. Lost letter answers and machine numbers are on its own page."),
       baris: [
         { nama: t("Cara masuk", "How to get in"), kelas: "santas-workshop", id: "Selesaikan AI model pertamamu, lalu lewat pintu merah di jalan atau tekan H.", en: "Finish your first AI model, then go through the red door on the street or press H." },

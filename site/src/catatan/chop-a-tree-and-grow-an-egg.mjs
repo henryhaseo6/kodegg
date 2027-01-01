@@ -44,8 +44,9 @@ export default {
   },
   gambarMilik: "CloudyHouse Studio",
   gambarAsal: t("dari halaman Roblox dan Discord resminya", "comes from its Roblox page and official Discord"),
-  diperbarui: "2026-12-30T07:29:00Z",
+  diperbarui: "2027-01-01T10:07:00Z",
   revisi: [
+    { waktu: "2027-01-01T10:07:00Z", di: ["panduan"], id: "Panduan event Save the Snowman dikembalikan. Event-nya sudah selesai, jadi tempatnya di bagian Event yang sudah selesai.", en: "The Save the Snowman guide is back. The event is over, so it now sits under Past events." },
     { waktu: "2026-12-30T07:29:00Z", di: ["panduan"], id: "Ditambah: lima halaman topik (mutation, telur, Strength, Primal Titan, Points), tabel 29 zona, dan pengali Glitched, Nebula, dan Candy Cane. Cara menyelesaikan Save the Snowman dilepas karena event-nya selesai.", en: "Added: five topic pages (mutations, eggs, Strength, Primal Titans, Points), a table of 29 zones, and the Glitched, Nebula and Candy Cane multipliers. The Save the Snowman steps are gone because that event is over." },
   ],
   ringkas: t(
@@ -206,6 +207,16 @@ export default {
         { nama: "Hide others' pets", id: "Menyembunyikan pet pemain lain.", en: "Hides other players' pets." },
         { nama: "Pet alerts", id: "Mematikan pengumuman pet langka. Kabarnya tetap ada di tab Pets di chat.", en: "Turns off rare pet announcements. They still show in the Pets chat tab." },
         { nama: "Legacy lighting", id: "Mengembalikan pencahayaan sebelum 15 Desember.", en: "Brings back the lighting from before 15 December." },
+      ],
+    },
+    {
+      judul: t("Cara menyelesaikan Save the Snowman", "How to finish Save the Snowman"),
+      selesai: "2026-12-26T13:00:00Z",
+      ket: t("Dari update 25 Desember 2026. Event 24 jam ini berakhir 26 Desember jam 20.00 WIB.", "From the 25 December 2026 update. This 24-hour event ended on 26 December at 13:00 UTC."),
+      baris: [
+        { nama: t("1. Kumpulkan Snow", "1. Collect Snow"), id: "Tebang Snowy Trees di semua zona. Pohon yang bercahaya memberi Snow tambahan.", en: "Chop Snowy Trees across every zone. Glowing trees grant extra Snow." },
+        { nama: t("2. Susun Puddles", "2. Rebuild Puddles"), id: "Ada 6 bagian tubuh. Hadiahnya antara lain 2x Strength Potion baru, Cash, dan Void Chestnut.", en: "He has 6 body parts. Rewards include new 2x Strength Potions, Cash and a Void Chestnut." },
+        { nama: t("3. Hadiah akhirnya", "3. The final reward"), id: "Jolly Chestnut, yang memberi mutation Jolly senilai 75x Cash.", en: "The Jolly Chestnut, which grants the Jolly mutation worth 75x Cash." },
       ],
     },
   ],

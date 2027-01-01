@@ -206,6 +206,7 @@ export default {
     },
     {
       judul: { id: "Canes di Winter Event", en: "Canes in the Winter Event" },
+      selesai: "2027-01-03T17:00:00Z",
       ket: { id: "Canes per titan menurut difficulty, dari dokumen resmi 20 Desember. Titan bertopi elf muncul dengan peluang 20%. Yang bertopi Santa 4%, dan nilainya 3 kali lipat.", en: "Canes per titan by difficulty, from the official document of 20 December. Elf hat titans have a 20% chance to spawn. Santa hat titans have 4%, and they are worth 3 times as much." },
       tautan: { url: { id: DOK.natal, en: DOK.natal }, id: "Baca dokumennya", en: "Read the document" },
       baris: [

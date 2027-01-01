@@ -1,0 +1,56 @@
+---
+// EVENT YANG SUDAH SELESAI di bawah halaman Panduan (1 Jan 2027, permintaan pemilik): panduan event lama tidak dihapus,
+// tapi pindah ke sini dan dilipat, jadi halamannya tetap enak dibaca dan isinya tetap bisa dicari.
+// Isinya dari bagian yang `selesai`-nya sudah lewat (lib/halaman-game.mjs, `sudahSelesai`), yang terakhir selesai dulu.
+import IsiBaris from "./IsiBaris.astro";
+import KartuKelas from "./KartuKelas.astro";
+import TabelAngka from "./TabelAngka.astro";
+import TanggalBagian from "./TanggalBagian.astro";
+import { JANGKAR_ARSIP, jangkar, kelasPaths } from "../lib/halaman-game.mjs";
+interface Props { lang: "id" | "en"; dasar: string; /** tanggalGame(id) */ cap: any; tabel: any[]; angka: any[]; kiat: any[]; /** Halaman topik yang event-nya selesai. */ kelas: any[] }
+const { lang, dasar, cap, tabel, angka, kiat, kelas } = Astro.props;
+const id = lang === "id", baru = (a, b) => Date.parse(b.selesai) - Date.parse(a.selesai);
+const semua = [
+  ...tabel.map((x) => ({ jenis: "tabel", x, h: x.judul, cap: cap.tabel(x) })),
+  ...angka.map((x) => ({ jenis: "angka", x, h: x.judul, cap: cap.bagian(x) })),
+  ...kiat.map((x) => ({ jenis: "kiat", x, h: { id: x.id[0], en: x.en[0] }, cap: cap.lain(x) })),
+].sort((a, b) => baru(a.x, b.x));
+const tgl = (iso) => new Date(iso).toLocaleDateString(id ? "id-ID" : "en-GB", { timeZone: id ? "Asia/Jakarta" : "UTC", day: "numeric", month: "short", year: "numeric" });
+---
+
+<section id={JANGKAR_ARSIP} class="ae">
+  <h2>{id ? "Event yang sudah selesai" : "Past events"}</h2>
+  <p>{id ? "Event di bawah ini sudah tidak berjalan. Panduannya tetap disimpan, siapa tahu event-nya kembali atau kamu butuh datanya." : "The events below are no longer running. Their guides stay here in case an event returns or you need the details."}</p>
+  {kelas.length > 0 && <KartuKelas lang={lang} dasar={dasar} kelas={[...kelas].sort(baru)} penanda />}
+  {semua.map(({ jenis, x, h, cap: c }) => (
+    <details id={jangkar(h.en)}>
+      <summary><h3>{h[lang]}</h3><span>{id ? "Selesai" : "Ended"}{" "}<time datetime={x.selesai} data-kg-t="datey">{tgl(x.selesai)}</time></span></summary>
+      <div>
+        <TanggalBagian lang={lang} cap={c} />
+        {jenis === "kiat" ? <p>{x[lang][1]}</p> : <p>{x.ket[lang]}{x.tautan && <>{" "}<a href={x.tautan.url[lang]} target="_blank" rel="noopener nofollow">{x.tautan[lang]}</a>.</>}</p>}
+        {jenis === "tabel" && <TabelAngka lang={lang} tabel={x} />}
+        {jenis === "angka" && <table><tbody>{x.baris.map((b) => <tr><th scope="row">{b.kelas ? <a href={kelasPaths(dasar, b.kelas)[lang]}>{b.nama[lang] ?? b.nama}</a> : b.nama[lang] ?? b.nama}</th><td><IsiBaris lang={lang} b={b} /></td></tr>)}</tbody></table>}
+      </div>
+    </details>
+  ))}
+</section>
+
+<script>
+  // Tautan ke satu event (#nama-event) membuka lipatannya.
+  const buka = () => { const d = location.hash.length > 1 && document.getElementById(decodeURIComponent(location.hash.slice(1))); if (d instanceof HTMLDetailsElement && !d.open) { d.open = true; d.scrollIntoView(); } };
+  buka();
+  addEventListener("hashchange", buka);
+</script>
+
+<style>
+  .ae { margin-top: 44px; padding-top: 2px; border-top: 1px solid var(--line3); }
+  .ae details { margin: 12px 0 0; border: 1px solid var(--line3); background: var(--surface); scroll-margin-top: 76px; }
+  .ae summary { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 14px; padding: 12px 44px 12px 16px; cursor: pointer; list-style: none; position: relative; }
+  .ae summary::-webkit-details-marker { display: none; }
+  .ae summary::after { content: "+"; position: absolute; right: 16px; top: 11px; font-family: var(--mono); font-weight: 700; color: var(--tautan); }
+  .ae details[open] > summary::after { content: "\2212"; }
+  .ae summary h3 { margin: 0; }
+  .ae summary span { font-size: 14px; color: var(--muted); }
+  .ae details > div { padding: 2px 16px 14px; }
+  @media (max-width: 760px) { .ae summary { padding-left: 12px; } .ae details > div { padding: 2px 12px 12px; } }
+</style>

@@ -377,6 +377,7 @@ export default {
     },
     {
       judul: t("Tantangan event Natal", "Christmas event challenges"),
+      selesai: "2027-01-01T21:43:00Z",
       ket: t(`Semuanya dari badge Christmas Crash dan Christmas Pass, ${TANGGAL.id}.`, `All from the Christmas Crash and Christmas Pass badges, ${TANGGAL.en}.`),
       baris: baris([
         [t("Main Christmas Crash sekali", "Play Christmas Crash once"), 7675],
