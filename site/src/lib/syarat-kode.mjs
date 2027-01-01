@@ -8,6 +8,7 @@ const POLA = [
   [/^requires roblox plus subscription$/i, () => "Perlu langganan Roblox Plus"],
   [/^(?:only works|can only be redeemed) on new servers$/i, () => "Hanya bisa dipakai di server baru"],
   [/^(?:you must |must |this code requires you to )?(?:first )?join (?:the )?(.+?)(?: first)?$/i, (m) => `Perlu bergabung dengan ${m[1]}`],
+  [/^(?:you must )?be in the group "([^"]+)"(?: to redeem this code)?\.?$/i, (m) => `Perlu bergabung dengan grup Roblox ${m[1]}`],
   [/^(?:you must )?follow (\S+) (?:in|on) roblox$/i, (m) => `Perlu follow ${m[1]} di Roblox`],
   [/^(?:you must )?(?:have )?rebirth (?:at least once)$/i, () => "Perlu rebirth minimal sekali"],
   [/^(?:you must )?rebirth (\d[\d,]*)(?:x| times?)$/i, (m) => `Perlu rebirth ${m[1]} kali`],

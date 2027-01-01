@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T18:16:09.292Z",
+ "updatedAt": "2027-01-01T18:56:39.967Z",
  "v": 1,
  "versi": 1,
  "temuan": [
@@ -50,27 +50,9 @@
      "alasan": "Catatan bilang Bon ganti target tiap 3 detik, tapi pengumuman ini menyebut sekarang Bon fokus satu target selama 6 detik."
     }
    ]
-  },
-  {
-   "id": "1588606126415679590",
-   "game": "get-a-grip",
-   "waktu": "2027-01-01T17:11:01.778Z",
-   "url": "https://discord.com/channels/962331206509281310/1560314485917614150/1588605482027974677",
-   "poin": [
-    {
-     "no": "angka6.2",
-     "bagian": "Tombol yang berguna di PC",
-     "teks": "C: Keluarkan crowbar.",
-     "jenis": "berubah",
-     "kutipan": "Crouch: press C, or the crouch button on phones.",
-     "alasan": "Catatan bilang tombol C untuk mengeluarkan crowbar, sedangkan pengumuman ini bilang C dipakai untuk crouch."
-    }
-   ]
   }
  ],
  "dibaca": {
-  "1585365511183663315": "e548df6ea956",
-  "1585363668747550896": "70bd1173380f",
   "1585391818957262952": "6e753631d88f",
   "1585391900544729220": "5e5585defbab",
   "1585392023202955417": "586956a879a7",
@@ -1198,6 +1180,9 @@
   "1588606126415679590": "cc96499f7dac",
   "1588621692220630276": "1d48165d8e8f",
   "1588617923705476212": "c8b9574e5f96",
-  "1588612813658979494": "e7eb4fa92ba3"
+  "1588612813658979494": "e7eb4fa92ba3",
+  "1588624274904580314": "003ec7b64d86",
+  "1588628211149971578": "c2b1c1dc5d19",
+  "1588627566045036737": "c68390fba7b4"
  }
 }

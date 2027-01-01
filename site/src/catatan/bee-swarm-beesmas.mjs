@@ -1,7 +1,7 @@
 // Bee Swarm Simulator: halaman Beesmas 2026 (/panduan/beesmas/). Syarat quest, hadiah, harga katalog, dan cooldown dari wiki game-nya (halaman tiap NPC tab 2026,
 // Gift Boxes/2026, Bee Bear's Catalog/2026, Present/2026, Snowbear; dibaca 1 Jan 2027). Jadwal aura dan peluncuran dari #game-news di Discord resminya.
 // Syarat Polar Bear, Honey Bee, dan Gummy Bear belum ada di wiki per 1 Jan 2027: dibaca dari tampilan quest di dalam game (quest-*.webp). Stick Bug dan Bee Bear belum lengkap di mana pun.
-// Tanggal akhir event belum diumumkan.
+// Tanggal akhir event: hitung mundur di dalam game (screenshot 1 Jan 2027 17.38 UTC), bisa diperpanjang Onett.
 // Tak ada yang diuji di dalam game.
 import { b, g, n } from "./bee-swarm-alat.mjs";
 
@@ -22,7 +22,7 @@ export const beesmas = {
       ],
       foto: [g("gift-box", "Flamingo Gift Box bergaris di area awal", "The striped Flamingo Gift Box in the starting area")],
     }),
-    b("Aura x2 di 2 dan 3 Januari", "The x2 aura on 2 and 3 January", "Onett mengumumkan aura x2 Pollen dan Convert Rate untuk Sabtu dan Minggu ini. Aura ini berlaku untuk semua orang di waktu yang sama, jadi tidak bisa disimpan seperti Honeyday biasa. Jam mulainya belum disebut.", "Onett announced an aura of x2 Pollen and Convert Rate for this Saturday and Sunday. It runs for everyone at the same time, so you can't save it like a normal Honeyday. No start time was given.", {
+    b("Aura x2 di 2 dan 3 Januari", "The x2 aura on 2 and 3 January", "Onett mengumumkan aura x2 Pollen dan Convert Rate untuk Sabtu dan Minggu ini. Aura ini berlaku untuk semua orang di waktu yang sama, jadi tidak bisa disimpan seperti Honeyday biasa. Hitung mundurnya di dalam game berakhir pada 4 Januari.", "Onett announced an aura of x2 Pollen and Convert Rate for this Saturday and Sunday. It runs for everyone at the same time, so you can't save it like a normal Honeyday. The in-game timer ends on 4 January.", {
       butir: [
         ["Simpan quest yang meminta pollen dalam jumlah besar untuk dua hari itu, misalnya milik Bucko Bee, Riley Bee, dan Dapper Bear.", "Keep the quests that want a lot of pollen for those two days, such as Bucko Bee's, Riley Bee's and Dapper Bear's."],
         ["Sampai saat itu ada aura x1,25 Pollen dan Convert Rate, yang aktif sejak 26 Desember selama seminggu.", "Until then there is an aura of x1.25 Pollen and Convert Rate, active since 26 December for a week."],
@@ -209,11 +209,13 @@ export const beesmas = {
         ["Di bawah ramp menuju Onett, di 30 Bee Zone: 1 Rune Shard.", "Under the ramp leading to Onett, in the 30 Bee Zone: 1 Rune Shard."],
       ],
     }),
-    b("Kapan Beesmas berakhir?", "When does Beesmas end?", "Tanggalnya belum diumumkan per 1 Januari 2027. Sebagai gambaran, Beesmas sebelumnya berjalan dari 25 Desember 2025 sampai 8 Juni 2026, dan quest terakhir Bee Bear baru keluar 23 April.", "No date has been announced as of 1 January 2027. For comparison, the last Beesmas ran from 25 December 2025 to 8 June 2026, and Bee Bear's final quests only came out on 23 April.", {
+    b("Kapan Beesmas berakhir?", "When does Beesmas end?", "Hitung mundur di dalam game berakhir pada 1 Maret 2027. Itu belum tentu akhirnya: Onett sudah beberapa kali memperpanjang Beesmas di tahun-tahun sebelumnya.", "The in-game timer runs out on 1 March 2027. That may not be the real end: Onett has extended Beesmas several times in earlier years.", {
       butir: [
+        ["Sebagai gambaran, Beesmas sebelumnya berjalan dari 25 Desember 2025 sampai 8 Juni 2026, dan quest terakhir Bee Bear baru keluar 23 April.", "For comparison, the last Beesmas ran from 25 December 2025 to 8 June 2026, and Bee Bear's final quests only came out on 23 April."],
         ["Jangan menganggap tahun ini pasti sama panjangnya. Dahulukan yang hanya ada selama event: Snowflake, Ornament, dan Gift Box.", "Don't count on this year being just as long. Put the event-only things first: Snowflakes, Ornaments and Gift Boxes."],
         ["Quest Bee Bear dirilis bertahap. Waktu event mulai 25 Desember, Onett menulis baru ada 3, dan sisanya menyusul. Per 1 Januari pemain masih melaporkan 3.", "Bee Bear's quests come out in parts. When the event started on 25 December, Onett wrote that there were only 3, with more to follow. As of 1 January players still report 3."],
       ],
+      foto: [g("beesmas-timer", "Hitung mundur Beesmas (hari, jam, menit, detik) dan Honeyday Blessing pada 1 Januari", "The Beesmas timer (days, hours, minutes, seconds) and the Honeyday Blessing on 1 January")],
     }),
   ],
 };

@@ -1,542 +1,6 @@
 {
  "v": 1,
  "game": {
-  "roblox:throw-powers-for-superheroes": {
-   "nama": "Throw Powers for Superheroes",
-   "slug": "throw-powers-for-superheroes",
-   "pemain": 18341,
-   "jenis": "baru",
-   "sejak": "2027-01-01T17:08:03.514Z",
-   "kode": [
-    {
-     "code": "INVASION2",
-     "reward": null,
-     "baru": true,
-     "resmi": true,
-     "s": "bb032c5957",
-     "putusan": "ok"
-    },
-    {
-     "code": "LANTERNxSYMBIOTE",
-     "reward": null,
-     "baru": true,
-     "resmi": true,
-     "s": "3879bbbcdd",
-     "putusan": "ok"
-    },
-    {
-     "code": "DUNGEONISCOMING",
-     "reward": null,
-     "baru": true,
-     "resmi": true,
-     "s": "cfd9973ed7",
-     "putusan": "ok"
-    }
-   ],
-   "titip": [
-    {
-     "code": "INVASION2",
-     "reward": "",
-     "firstSeenAt": "2027-01-01T17:01:47.980Z",
-     "resmi": true,
-     "date": "2027-01-01T17:01:47.980Z"
-    },
-    {
-     "code": "LANTERNxSYMBIOTE",
-     "reward": "",
-     "firstSeenAt": "2027-01-01T17:01:47.980Z",
-     "resmi": true,
-     "date": "2027-01-01T17:01:47.980Z"
-    },
-    {
-     "code": "DUNGEONISCOMING",
-     "reward": "",
-     "firstSeenAt": "2027-01-01T17:01:47.980Z",
-     "resmi": true,
-     "date": "2027-01-01T17:01:47.980Z"
-    }
-   ]
-  },
-  "roblox:criminal-simulator": {
-   "nama": "Criminal Simulator",
-   "slug": "criminal-simulator",
-   "pemain": 14350,
-   "jenis": "baru",
-   "sejak": "2027-01-01T18:16:32.443Z",
-   "kode": [
-    {
-     "code": "MAFIA",
-     "reward": "+1 level",
-     "kuota": 1,
-     "kuotaJumlah": 9999,
-     "baru": true,
-     "resmi": true,
-     "s": "e33b7a5ef8",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "Criminal Simulator (grup Roblox) (dimasukkan manual)",
-        "waktu": "2027-01-01T14:44:23.966Z",
-        "url": "https://www.roblox.com/communities/206554150/x#!/announcements/c77d9062-3bd7-4647-8c9e-a8dbe626c5ef",
-        "teks": "use code MAFIA for +1 level and code ROBBER for 1 free god mode (9999 uses)\n\nworking codes:\nCHRISTMAS - 1 god mode\nMINING - +1 level\nRAIN - +1 level\nHEIST - $1250\nISLAND - $1000\nCITY - $1000\nPOLICE - $1500"
-       }
-      ]
-     }
-    },
-    {
-     "code": "ROBBER",
-     "reward": "1 free god mode",
-     "kuota": 1,
-     "kuotaJumlah": 9999,
-     "baru": true,
-     "resmi": true,
-     "s": "c7eb2a42e6",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "Criminal Simulator (grup Roblox) (dimasukkan manual)",
-        "waktu": "2027-01-01T14:44:23.966Z",
-        "url": "https://www.roblox.com/communities/206554150/x#!/announcements/c77d9062-3bd7-4647-8c9e-a8dbe626c5ef",
-        "teks": "use code MAFIA for +1 level and code ROBBER for 1 free god mode (9999 uses)\n\nworking codes:\nCHRISTMAS - 1 god mode\nMINING - +1 level\nRAIN - +1 level\nHEIST - $1250\nISLAND - $1000\nCITY - $1000\nPOLICE - $1500"
-       }
-      ]
-     }
-    },
-    {
-     "code": "HEIST",
-     "reward": "$1250",
-     "kuota": 1,
-     "kuotaJumlah": 9999,
-     "baru": true,
-     "resmi": true,
-     "s": "cf13b6c198",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "1,250 Cash",
-      "resmi": [
-       {
-        "asal": "Criminal Simulator (grup Roblox) (dimasukkan manual)",
-        "waktu": "2027-01-01T14:44:23.966Z",
-        "url": "https://www.roblox.com/communities/206554150/x#!/announcements/c77d9062-3bd7-4647-8c9e-a8dbe626c5ef",
-        "teks": "use code MAFIA for +1 level and code ROBBER for 1 free god mode (9999 uses)\n\nworking codes:\nCHRISTMAS - 1 god mode\nMINING - +1 level\nRAIN - +1 level\nHEIST - $1250\nISLAND - $1000\nCITY - $1000\nPOLICE - $1500"
-       }
-      ]
-     }
-    },
-    {
-     "code": "ISLAND",
-     "reward": "$1000",
-     "kuota": 1,
-     "kuotaJumlah": 9999,
-     "baru": true,
-     "resmi": true,
-     "s": "ce5af0d56a",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "1,000 Cash",
-      "resmi": [
-       {
-        "asal": "Criminal Simulator (grup Roblox) (dimasukkan manual)",
-        "waktu": "2027-01-01T14:44:23.966Z",
-        "url": "https://www.roblox.com/communities/206554150/x#!/announcements/c77d9062-3bd7-4647-8c9e-a8dbe626c5ef",
-        "teks": "use code MAFIA for +1 level and code ROBBER for 1 free god mode (9999 uses)\n\nworking codes:\nCHRISTMAS - 1 god mode\nMINING - +1 level\nRAIN - +1 level\nHEIST - $1250\nISLAND - $1000\nCITY - $1000\nPOLICE - $1500"
-       }
-      ]
-     }
-    },
-    {
-     "code": "CITY",
-     "reward": "$1000",
-     "kuota": 1,
-     "kuotaJumlah": 9999,
-     "baru": true,
-     "resmi": true,
-     "s": "077c245961",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "1,000 Cash",
-      "resmi": [
-       {
-        "asal": "Criminal Simulator (grup Roblox) (dimasukkan manual)",
-        "waktu": "2027-01-01T14:44:23.966Z",
-        "url": "https://www.roblox.com/communities/206554150/x#!/announcements/c77d9062-3bd7-4647-8c9e-a8dbe626c5ef",
-        "teks": "use code MAFIA for +1 level and code ROBBER for 1 free god mode (9999 uses)\n\nworking codes:\nCHRISTMAS - 1 god mode\nMINING - +1 level\nRAIN - +1 level\nHEIST - $1250\nISLAND - $1000\nCITY - $1000\nPOLICE - $1500"
-       },
-       {
-        "asal": "deskripsi game di Roblox",
-        "teks": "Rob the city at night with your crew, Sneak past residents, Outrun the police and their dogs, and sell your loot before the deadline.\n\nPay off the debt or face the sniper...\n\n\nPlay with friends! Supports 1-4 players."
-       }
-      ]
-     }
-    },
-    {
-     "code": "POLICE",
-     "reward": "$1500",
-     "kuota": 1,
-     "kuotaJumlah": 9999,
-     "baru": true,
-     "resmi": true,
-     "s": "2fc3745347",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "500 Cash",
-      "resmi": [
-       {
-        "asal": "Criminal Simulator (grup Roblox) (dimasukkan manual)",
-        "waktu": "2027-01-01T14:44:23.966Z",
-        "url": "https://www.roblox.com/communities/206554150/x#!/announcements/c77d9062-3bd7-4647-8c9e-a8dbe626c5ef",
-        "teks": "use code MAFIA for +1 level and code ROBBER for 1 free god mode (9999 uses)\n\nworking codes:\nCHRISTMAS - 1 god mode\nMINING - +1 level\nRAIN - +1 level\nHEIST - $1250\nISLAND - $1000\nCITY - $1000\nPOLICE - $1500"
-       },
-       {
-        "asal": "deskripsi game di Roblox",
-        "teks": "Rob the city at night with your crew, Sneak past residents, Outrun the police and their dogs, and sell your loot before the deadline.\n\nPay off the debt or face the sniper...\n\n\nPlay with friends! Supports 1-4 players."
-       }
-      ]
-     }
-    },
-    {
-     "code": "CHRISTMAS",
-     "reward": "1 god mode",
-     "kuota": 1,
-     "kuotaJumlah": 9999,
-     "resmi": true,
-     "s": "7d7dd941d0",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "1 God Mode Use",
-      "resmi": [
-       {
-        "asal": "Criminal Simulator (grup Roblox) (dimasukkan manual)",
-        "waktu": "2027-01-01T14:44:23.966Z",
-        "url": "https://www.roblox.com/communities/206554150/x#!/announcements/c77d9062-3bd7-4647-8c9e-a8dbe626c5ef",
-        "teks": "use code MAFIA for +1 level and code ROBBER for 1 free god mode (9999 uses)\n\nworking codes:\nCHRISTMAS - 1 god mode\nMINING - +1 level\nRAIN - +1 level\nHEIST - $1250\nISLAND - $1000\nCITY - $1000\nPOLICE - $1500"
-       }
-      ]
-     }
-    },
-    {
-     "code": "MINING",
-     "reward": "+1 level",
-     "kuota": 1,
-     "kuotaJumlah": 9999,
-     "resmi": true,
-     "s": "c540ce08b2",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "1 Level",
-      "resmi": [
-       {
-        "asal": "Criminal Simulator (grup Roblox) (dimasukkan manual)",
-        "waktu": "2027-01-01T14:44:23.966Z",
-        "url": "https://www.roblox.com/communities/206554150/x#!/announcements/c77d9062-3bd7-4647-8c9e-a8dbe626c5ef",
-        "teks": "use code MAFIA for +1 level and code ROBBER for 1 free god mode (9999 uses)\n\nworking codes:\nCHRISTMAS - 1 god mode\nMINING - +1 level\nRAIN - +1 level\nHEIST - $1250\nISLAND - $1000\nCITY - $1000\nPOLICE - $1500"
-       }
-      ]
-     }
-    },
-    {
-     "code": "RAIN",
-     "reward": "+1 level",
-     "kuota": 1,
-     "kuotaJumlah": 9999,
-     "resmi": true,
-     "s": "4ea6813c76",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "level Up",
-      "resmi": [
-       {
-        "asal": "Criminal Simulator (grup Roblox) (dimasukkan manual)",
-        "waktu": "2027-01-01T14:44:23.966Z",
-        "url": "https://www.roblox.com/communities/206554150/x#!/announcements/c77d9062-3bd7-4647-8c9e-a8dbe626c5ef",
-        "teks": "use code MAFIA for +1 level and code ROBBER for 1 free god mode (9999 uses)\n\nworking codes:\nCHRISTMAS - 1 god mode\nMINING - +1 level\nRAIN - +1 level\nHEIST - $1250\nISLAND - $1000\nCITY - $1000\nPOLICE - $1500"
-       }
-      ]
-     }
-    }
-   ],
-   "titip": [
-    {
-     "code": "MAFIA",
-     "reward": "+1 level",
-     "sejak": "2027-01-01T14:44:23.966Z",
-     "kuota": 1,
-     "kuotaJumlah": 9999,
-     "resmi": true,
-     "date": "2027-01-01T14:44:23.966Z"
-    },
-    {
-     "code": "ROBBER",
-     "reward": "1 free god mode",
-     "sejak": "2027-01-01T14:44:23.966Z",
-     "kuota": 1,
-     "kuotaJumlah": 9999,
-     "resmi": true,
-     "date": "2027-01-01T14:44:23.966Z"
-    },
-    {
-     "code": "HEIST",
-     "reward": "$1250",
-     "sejak": "2027-01-01T14:44:23.966Z",
-     "kuota": 1,
-     "kuotaJumlah": 9999,
-     "resmi": true,
-     "date": "2027-01-01T14:44:23.966Z",
-     "firstSeenAt": "2026-11-26T21:02:49.082Z"
-    },
-    {
-     "code": "ISLAND",
-     "reward": "$1000",
-     "sejak": "2027-01-01T14:44:23.966Z",
-     "kuota": 1,
-     "kuotaJumlah": 9999,
-     "resmi": true,
-     "date": "2027-01-01T14:44:23.966Z",
-     "firstSeenAt": "2026-11-16T05:02:59.443Z"
-    },
-    {
-     "code": "CITY",
-     "reward": "$1000",
-     "sejak": "2027-01-01T14:44:23.966Z",
-     "kuota": 1,
-     "kuotaJumlah": 9999,
-     "resmi": true,
-     "date": "2027-01-01T14:44:23.966Z",
-     "firstSeenAt": "2026-11-06T05:01:44.550Z"
-    },
-    {
-     "code": "POLICE",
-     "reward": "$1500",
-     "sejak": "2027-01-01T14:44:23.966Z",
-     "kuota": 1,
-     "kuotaJumlah": 9999,
-     "resmi": true,
-     "date": "2027-01-01T14:44:23.966Z",
-     "firstSeenAt": "2026-11-05T00:02:11.663Z",
-     "bulk": true
-    }
-   ]
-  },
-  "roblox:savannah-life": {
-   "nama": "Savannah Life",
-   "slug": "savannah-life",
-   "pemain": 9043,
-   "jenis": "baru",
-   "sejak": "2027-01-01T18:16:32.443Z",
-   "kode": [
-    {
-     "code": "LOOKOUT",
-     "reward": "free coins",
-     "baru": true,
-     "resmi": true,
-     "s": "6e0e32fe5d",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "Savannah Life (grup Roblox) (dimasukkan manual)",
-        "waktu": "2027-01-01T16:01:19.455Z",
-        "url": "https://www.roblox.com/communities/34481840/x#!/announcements/afad9dc8-4c5d-4de6-abb3-cf69facd343e",
-        "teks": "Use code LOOKOUT for free coins!"
-       }
-      ]
-     }
-    },
-    {
-     "code": "SCAVENGER",
-     "reward": "350 Coins",
-     "s": "55d47f6499",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg",
-       "Roblox Den"
-      ],
-      "hadiahSumber": "350 Coins",
-      "resmi": []
-     }
-    },
-    {
-     "code": "SPIKY",
-     "reward": "400 Coins",
-     "s": "51fa001efc",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg",
-       "Roblox Den"
-      ],
-      "hadiahSumber": "400 Coins",
-      "resmi": []
-     }
-    },
-    {
-     "code": "CARRY",
-     "reward": "Coins",
-     "s": "322bb4d567",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg",
-       "Roblox Den"
-      ],
-      "hadiahSumber": "Coins",
-      "resmi": []
-     }
-    }
-   ],
-   "titip": [
-    {
-     "code": "LOOKOUT",
-     "reward": "free coins",
-     "sejak": "2027-01-01T16:01:19.455Z",
-     "resmi": true,
-     "date": "2027-01-01T16:01:19.455Z"
-    }
-   ]
-  },
-  "roblox:young-street-ontario": {
-   "nama": "Young Street Ontario",
-   "slug": "young-street-ontario",
-   "pemain": 5643,
-   "jenis": "baru",
-   "sejak": "2027-01-01T18:16:32.443Z",
-   "kode": [
-    {
-     "code": "210KLIKES",
-     "reward": null,
-     "baru": true,
-     "resmi": true,
-     "s": "fd6967cbd0",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "deskripsi game di Roblox",
-        "teks": "✨ Next code at 220000 Likes! (New codes will be added in content updates)\n✨ Current Active Codes: \"200KLIKES\" & \"210KLIKES\"\n\n🌍 Welcome to Young Street, Ontario, also known as YSO! Inspired by the real Yonge Street in Ontario, Canada, YSO is a detailed driving and role-playing game where you can explore the map, drive and customize vehicles, work different jobs, drift, race and m…"
-       }
-      ]
-     }
-    },
-    {
-     "code": "200KLIKES",
-     "reward": null,
-     "resmi": true,
-     "s": "e8af938dcf",
-     "putusan": "ok"
-    },
-    {
-     "code": "190klikes",
-     "reward": null,
-     "s": "991f6c3758",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg"
-      ],
-      "resmi": []
-     }
-    },
-    {
-     "code": "180klikes",
-     "reward": null,
-     "s": "897266b179",
-     "putusan": "tahan"
-    },
-    {
-     "code": "170klikes",
-     "reward": null,
-     "s": "d0ce401fed",
-     "putusan": "tahan"
-    }
-   ],
-   "titip": [
-    {
-     "code": "210KLIKES",
-     "reward": "",
-     "firstSeenAt": "2027-01-01T18:02:07.713Z",
-     "resmi": true,
-     "date": "2027-01-01T18:02:07.713Z"
-    }
-   ]
-  },
-  "roblox:get-a-grip": {
-   "nama": "Get A Grip",
-   "slug": "get-a-grip",
-   "pemain": 2979,
-   "jenis": "baru",
-   "sejak": "2027-01-01T17:28:43.176Z",
-   "kode": [
-    {
-     "code": "APARTMENTS",
-     "reward": "1,000 Cash",
-     "baru": true,
-     "resmi": true,
-     "s": "e1cf91849c",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "Intermediate Studios #codes",
-        "waktu": "2027-01-01T17:11:30.335Z",
-        "url": "https://discord.com/channels/962331206509281310/1564579651710619688/1588605601804713985",
-        "teks": "- APARTMENTS"
-       },
-       {
-        "asal": "Intermediate Studios #game-updates",
-        "waktu": "2027-01-01T17:11:01.778Z",
-        "url": "https://discord.com/channels/962331206509281310/1560314485917614150/1588605482027974677",
-        "teks": "# APARTMENTS UPDATE [ 01.01.2027 ]\n\nHappy New Year from the Get A Grip team!\nThis update is all about apartments. Buy your own place, furnish it how you want and let your friends in.\n\n## New Content\n### [ Apartments ]\n`- Apartment near spawn for 15,000 Cash, house in the…"
-       }
-      ]
-     }
-    },
-    {
-     "code": "CHRISTMAS",
-     "reward": "1,000 Cash",
-     "resmi": true,
-     "s": "47abd8ea88",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "Intermediate Studios #game-updates (dimasukkan manual)",
-        "waktu": "2026-12-23T23:54:25Z",
-        "url": "https://discord.com/channels/962331206509281310/1560314485917614150/1585445508200009809",
-        "teks": "Christmas Update Part 2\n`CHRISTMAS` - 1,000 Cash"
-       },
-       {
-        "asal": "Intermediate Studios #game-updates",
-        "waktu": "2027-01-01T17:11:01.778Z",
-        "url": "https://discord.com/channels/962331206509281310/1560314485917614150/1588605482027974677",
-        "teks": "…# [ Bunkers ]\n`- Reworked bunkers with more space, new rooms and new crate spots`\n`- Second bunker: bolt cutters for the main door, crowbar for the vent`\n\n## Changes\n### [ World ]\n`- Day and night are longer, 10 minutes each`\n`- New sunrise and sunset`\n`- The Christmas train is gone until next winter`\n### [ Trains & Trams ]\n`- Trams have doors now`\n`- Many trains show where they are going`\n`- Train doors move and sound more realistic`\n### [ Items ]\n`- PU-1, PU-2 and PU-4 work in G mode`\n`- New PU-2 animations`\n`- Your headl…"
-       }
-      ]
-     }
-    }
-   ],
-   "titip": [
-    {
-     "code": "APARTMENTS",
-     "reward": "1,000 Cash",
-     "sejak": "2027-01-01T17:11:30.335Z",
-     "resmi": true,
-     "date": "2027-01-01T17:11:30.335Z"
-    }
-   ]
-  },
   "roblox:tr-legacy": {
    "nama": "TR Legacy",
    "slug": "tr-legacy",
@@ -550,107 +14,55 @@
      "baru": true,
      "resmi": true,
      "s": "d68536aa35",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "deskripsi game di Roblox",
-        "teks": "…Explore a detailed open world\n📦Complete delivery jobs for cash\n🏆Earn badges & climb leaderboards\n💰Build your collection and progress\n👥Ride and race with friends\n🌧️Dynamic weather, night riding & more\n\nJoin the group to get 30% extra cash!\n\nCurrent code : JAWDROP130K\n🎁 Next code at 135,000 Likes!\n\nControls:\n• V — Toggle Camera\n• Shift — Handbrake\n• Q / E — Shift Down / Up\n• M — Toggle Transmission\n• Shift + P — Custom Freecam\n• T — Wheelie\n\nReleased : July 11th, 2026"
-       }
-      ]
-     }
+     "putusan": "ok"
     },
     {
      "code": "MAMAMIA120K",
      "reward": null,
      "s": "5df0da6298",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg"
-      ],
-      "resmi": []
-     }
+     "putusan": "ok"
     },
     {
      "code": "GASSTATION",
      "reward": null,
      "s": "327a990c9f",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg"
-      ],
-      "resmi": []
-     }
+     "putusan": "ok"
     },
     {
      "code": "BTTRBURNOUTS",
      "reward": null,
      "s": "6f6a4e5a7a",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg"
-      ],
-      "resmi": []
-     }
+     "putusan": "ok"
     },
     {
      "code": "ABSOLUTELYNUTS70M",
      "reward": null,
      "s": "7749edf3fd",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg"
-      ],
-      "resmi": []
-     }
+     "putusan": "ok"
     },
     {
      "code": "YOUGUYS6M",
      "reward": null,
      "s": "597a851282",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg"
-      ],
-      "resmi": []
-     }
+     "putusan": "ok"
     },
     {
      "code": "NOWAY115K",
      "reward": "60K RM and 1.5K XP",
      "s": "06dc3919b6",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg",
-       "Roblox Den"
-      ],
-      "hadiahSumber": "60K RM and 1.5K XP",
-      "resmi": []
-     }
+     "putusan": "ok"
     },
     {
      "code": "TRLEGACYOFFICIAL",
      "reward": "1.5x Cash Boost (15 Minutes)",
      "s": "275c485a49",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "1.5x Cash Boost (15 Minutes)",
-      "resmi": []
-     }
+     "putusan": "ok"
     },
     {
      "code": "SHADOW2",
      "reward": "1.5x Cash Boost (15 Minutes)",
      "s": "c09db2957e",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "1.5x Cash Boost (15 Minutes)",
-      "resmi": []
-     }
+     "putusan": "ok"
     }
    ],
    "titip": [
@@ -676,15 +88,7 @@
      "baru": true,
      "resmi": true,
      "s": "4258bc9aed",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "deskripsi game di Roblox",
-        "teks": "🚀 ZONE 8 IS NOW OUT: Jakarta 2099!\n\n🤑 NEW CODE : 2099 🤑\n\n🆕 LATEST UPDATE\n🌆 Jakarta 2099: a future city above the clouds\n🛸 16 new vehicles, and some of them can fly\n🤖 A new story with Jeka: 7 missions\n🌕 4 city events, including the Rocket to the Moon\n🔧 New vehicle mods: lights, body ki…"
-       }
-      ]
-     }
+     "putusan": "ok"
     }
    ],
    "titip": [
@@ -694,6 +98,349 @@
      "firstSeenAt": "2027-01-01T17:23:13.031Z",
      "resmi": true,
      "date": "2027-01-01T17:23:13.031Z"
+    }
+   ]
+  },
+  "roblox:criminal-simulator": {
+   "nama": "Criminal Simulator",
+   "slug": "criminal-simulator",
+   "pemain": 14417,
+   "jenis": "baru",
+   "sejak": "2027-01-01T18:16:32.443Z",
+   "kode": [
+    {
+     "code": "MAFIA",
+     "reward": "+1 level",
+     "baru": true,
+     "resmi": true,
+     "s": "1364dbb4ee",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "Criminal Simulator (grup Roblox) (dimasukkan manual)",
+        "waktu": "2027-01-01T14:44:23.966Z",
+        "url": "https://www.roblox.com/communities/206554150/x#!/announcements/c77d9062-3bd7-4647-8c9e-a8dbe626c5ef",
+        "teks": "use code MAFIA for +1 level\n\nworking codes:\nCHRISTMAS - 1 god mode\nMINING - +1 level\nRAIN - +1 level\nHEIST - $1250\nISLAND - $1000\nCITY - $1000\nPOLICE - $1500"
+       }
+      ]
+     }
+    },
+    {
+     "code": "HEIST",
+     "reward": "$1250",
+     "baru": true,
+     "resmi": true,
+     "s": "75f373bf3b",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "1,250 Cash",
+      "resmi": [
+       {
+        "asal": "Criminal Simulator (grup Roblox) (dimasukkan manual)",
+        "waktu": "2027-01-01T14:44:23.966Z",
+        "url": "https://www.roblox.com/communities/206554150/x#!/announcements/c77d9062-3bd7-4647-8c9e-a8dbe626c5ef",
+        "teks": "use code MAFIA for +1 level\n\nworking codes:\nCHRISTMAS - 1 god mode\nMINING - +1 level\nRAIN - +1 level\nHEIST - $1250\nISLAND - $1000\nCITY - $1000\nPOLICE - $1500"
+       }
+      ]
+     }
+    },
+    {
+     "code": "ROBBER",
+     "reward": "1 free god mode",
+     "kuota": 1,
+     "kuotaJumlah": 9999,
+     "baru": true,
+     "resmi": true,
+     "s": "c7eb2a42e6",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "Criminal Simulator (grup Roblox) (dimasukkan manual)",
+        "waktu": "2027-01-01T14:44:23.966Z",
+        "url": "https://www.roblox.com/communities/206554150/x#!/announcements/c77d9062-3bd7-4647-8c9e-a8dbe626c5ef",
+        "teks": "code ROBBER for 1 free god mode (9999 uses)"
+       }
+      ]
+     }
+    },
+    {
+     "code": "ISLAND",
+     "reward": "$1000",
+     "baru": true,
+     "resmi": true,
+     "s": "d8df0c4c59",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "1,000 Cash",
+      "resmi": [
+       {
+        "asal": "Criminal Simulator (grup Roblox) (dimasukkan manual)",
+        "waktu": "2027-01-01T14:44:23.966Z",
+        "url": "https://www.roblox.com/communities/206554150/x#!/announcements/c77d9062-3bd7-4647-8c9e-a8dbe626c5ef",
+        "teks": "use code MAFIA for +1 level\n\nworking codes:\nCHRISTMAS - 1 god mode\nMINING - +1 level\nRAIN - +1 level\nHEIST - $1250\nISLAND - $1000\nCITY - $1000\nPOLICE - $1500"
+       }
+      ]
+     }
+    },
+    {
+     "code": "CITY",
+     "reward": "$1000",
+     "baru": true,
+     "resmi": true,
+     "s": "5f596b8292",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "1,000 Cash",
+      "resmi": [
+       {
+        "asal": "Criminal Simulator (grup Roblox) (dimasukkan manual)",
+        "waktu": "2027-01-01T14:44:23.966Z",
+        "url": "https://www.roblox.com/communities/206554150/x#!/announcements/c77d9062-3bd7-4647-8c9e-a8dbe626c5ef",
+        "teks": "use code MAFIA for +1 level\n\nworking codes:\nCHRISTMAS - 1 god mode\nMINING - +1 level\nRAIN - +1 level\nHEIST - $1250\nISLAND - $1000\nCITY - $1000\nPOLICE - $1500"
+       },
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "Rob the city at night with your crew, Sneak past residents, Outrun the police and their dogs, and sell your loot before the deadline.\n\nPay off the debt or face the sniper...\n\n\nPlay with friends! Supports 1-4 players."
+       }
+      ]
+     }
+    },
+    {
+     "code": "POLICE",
+     "reward": "$1500",
+     "baru": true,
+     "resmi": true,
+     "s": "89ea5030b2",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "500 Cash",
+      "resmi": [
+       {
+        "asal": "Criminal Simulator (grup Roblox) (dimasukkan manual)",
+        "waktu": "2027-01-01T14:44:23.966Z",
+        "url": "https://www.roblox.com/communities/206554150/x#!/announcements/c77d9062-3bd7-4647-8c9e-a8dbe626c5ef",
+        "teks": "use code MAFIA for +1 level\n\nworking codes:\nCHRISTMAS - 1 god mode\nMINING - +1 level\nRAIN - +1 level\nHEIST - $1250\nISLAND - $1000\nCITY - $1000\nPOLICE - $1500"
+       },
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "Rob the city at night with your crew, Sneak past residents, Outrun the police and their dogs, and sell your loot before the deadline.\n\nPay off the debt or face the sniper...\n\n\nPlay with friends! Supports 1-4 players."
+       }
+      ]
+     }
+    },
+    {
+     "code": "CHRISTMAS",
+     "reward": "1 god mode",
+     "resmi": true,
+     "s": "8895ac95b5",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "1 God Mode Use",
+      "resmi": [
+       {
+        "asal": "Criminal Simulator (grup Roblox) (dimasukkan manual)",
+        "waktu": "2027-01-01T14:44:23.966Z",
+        "url": "https://www.roblox.com/communities/206554150/x#!/announcements/c77d9062-3bd7-4647-8c9e-a8dbe626c5ef",
+        "teks": "use code MAFIA for +1 level\n\nworking codes:\nCHRISTMAS - 1 god mode\nMINING - +1 level\nRAIN - +1 level\nHEIST - $1250\nISLAND - $1000\nCITY - $1000\nPOLICE - $1500"
+       }
+      ]
+     }
+    },
+    {
+     "code": "MINING",
+     "reward": "+1 level",
+     "resmi": true,
+     "s": "8eff9445c0",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "1 Level",
+      "resmi": [
+       {
+        "asal": "Criminal Simulator (grup Roblox) (dimasukkan manual)",
+        "waktu": "2027-01-01T14:44:23.966Z",
+        "url": "https://www.roblox.com/communities/206554150/x#!/announcements/c77d9062-3bd7-4647-8c9e-a8dbe626c5ef",
+        "teks": "use code MAFIA for +1 level\n\nworking codes:\nCHRISTMAS - 1 god mode\nMINING - +1 level\nRAIN - +1 level\nHEIST - $1250\nISLAND - $1000\nCITY - $1000\nPOLICE - $1500"
+       }
+      ]
+     }
+    },
+    {
+     "code": "RAIN",
+     "reward": "+1 level",
+     "resmi": true,
+     "s": "babd44ba72",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "level Up",
+      "resmi": [
+       {
+        "asal": "Criminal Simulator (grup Roblox) (dimasukkan manual)",
+        "waktu": "2027-01-01T14:44:23.966Z",
+        "url": "https://www.roblox.com/communities/206554150/x#!/announcements/c77d9062-3bd7-4647-8c9e-a8dbe626c5ef",
+        "teks": "use code MAFIA for +1 level\n\nworking codes:\nCHRISTMAS - 1 god mode\nMINING - +1 level\nRAIN - +1 level\nHEIST - $1250\nISLAND - $1000\nCITY - $1000\nPOLICE - $1500"
+       }
+      ]
+     }
+    }
+   ],
+   "titip": [
+    {
+     "code": "MAFIA",
+     "reward": "+1 level",
+     "sejak": "2027-01-01T14:44:23.966Z",
+     "resmi": true,
+     "date": "2027-01-01T14:44:23.966Z"
+    },
+    {
+     "code": "HEIST",
+     "reward": "$1250",
+     "sejak": "2027-01-01T14:44:23.966Z",
+     "resmi": true,
+     "date": "2027-01-01T14:44:23.966Z",
+     "firstSeenAt": "2026-11-26T21:02:49.082Z"
+    },
+    {
+     "code": "ISLAND",
+     "reward": "$1000",
+     "sejak": "2027-01-01T14:44:23.966Z",
+     "resmi": true,
+     "date": "2027-01-01T14:44:23.966Z",
+     "firstSeenAt": "2026-11-16T05:02:59.443Z"
+    },
+    {
+     "code": "CITY",
+     "reward": "$1000",
+     "sejak": "2027-01-01T14:44:23.966Z",
+     "resmi": true,
+     "date": "2027-01-01T14:44:23.966Z",
+     "firstSeenAt": "2026-11-06T05:01:44.550Z"
+    },
+    {
+     "code": "POLICE",
+     "reward": "$1500",
+     "sejak": "2027-01-01T14:44:23.966Z",
+     "resmi": true,
+     "date": "2027-01-01T14:44:23.966Z",
+     "firstSeenAt": "2026-11-05T00:02:11.663Z",
+     "bulk": true
+    },
+    {
+     "code": "ROBBER",
+     "reward": "1 free god mode",
+     "sejak": "2027-01-01T14:44:23.966Z",
+     "kuota": 1,
+     "kuotaJumlah": 9999,
+     "resmi": true,
+     "date": "2027-01-01T14:44:23.966Z"
+    }
+   ]
+  },
+  "roblox:saber-simulator": {
+   "nama": "Saber Simulator",
+   "slug": "saber-simulator",
+   "pemain": 1586,
+   "jenis": "baru",
+   "sejak": "2027-01-01T19:07:11.262Z",
+   "kode": [
+    {
+     "code": "NEWYEARNEWME27",
+     "reward": null,
+     "baru": true,
+     "resmi": true,
+     "s": "c906170303",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "…📈 Try to get to the top of the leaderboards!\n\nChange Log 🛠️\n🎄 Winter Event Final 🎇\n🪙 Enchant Weekend (50% more enchant tokens)\n🥚 New Event Egg & Pets (New Years)\n👥 New Classes (Blizzard Wolf & Midnight Regent)\n⚔️ New Sabers (Chrono Blade)\n🎁 New code \"NEWYEARNEWME27\" \nTo see more detailed information, go to the #change-logs channel in our community!\n\nJoin the group HD Games. for an in-game reward:\n💰 20% Extra Coins\n⚡ Chat Tag\n👑 Name Tag \n\nMade by HD Games"
+       }
+      ]
+     }
+    },
+    {
+     "code": "WEEKUNTILXMAS",
+     "reward": null,
+     "s": "d9b40c2a72",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "resmi": []
+     }
+    },
+    {
+     "code": "HAPPYHOLIDAYS26",
+     "reward": null,
+     "s": "47235483c6",
+     "putusan": "ok"
+    },
+    {
+     "code": "DASHINGSNOW",
+     "reward": null,
+     "s": "8ffe329674",
+     "putusan": "ok"
+    },
+    {
+     "code": "HOLIDAY26",
+     "reward": null,
+     "s": "b586dbbf06",
+     "putusan": "ok"
+    },
+    {
+     "code": "TURKEYTURKEY",
+     "reward": "20 Void Charms, 40 Shiny Charms and 30 Rainbow Charms",
+     "s": "8fd444833b",
+     "putusan": "ok"
+    },
+    {
+     "code": "FRIDAYTHE13TH",
+     "reward": "35 Void Charms",
+     "s": "538c216938",
+     "putusan": "ok"
+    },
+    {
+     "code": "LEAVESSS",
+     "reward": "26 Void Charms, 26 Shiny Charms and 26 Rainbow Charms",
+     "s": "db278b04c4",
+     "putusan": "ok"
+    },
+    {
+     "code": "BALLOON",
+     "reward": "31 Shiny Charms, 31 Rainbow Charms and 31 Void Charms",
+     "s": "985bd0c668",
+     "putusan": "ok"
+    },
+    {
+     "code": "HAUNTEDHOUSE31",
+     "reward": "31 Shiny, Rainbow, and Void Charms",
+     "s": "74d5f2a70b",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "code": "NEWYEARNEWME27",
+     "reward": "",
+     "firstSeenAt": "2027-01-01T19:01:44.156Z",
+     "resmi": true,
+     "date": "2027-01-01T19:01:44.156Z"
     }
    ]
   }

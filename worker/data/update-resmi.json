@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T18:16:09.283Z",
+ "updatedAt": "2027-01-01T19:06:59.217Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -851,6 +851,20 @@
    }
   ],
   "anime-champions-x": [
+   {
+    "id": "1588632905318649524",
+    "waktu": "2027-01-01T19:00:00.000Z",
+    "url": "https://www.roblox.com/events/8595771194976895536",
+    "jenis": "update",
+    "judul": {
+     "id": "Update 3.5 Soul City akan bawa World baru dan Champions baru",
+     "en": "Update 3.5 Soul City will bring a new World and new Champions"
+    },
+    "isi": {
+     "id": "Soul City, kota yang melayang di atas awan, akan menjadi World baru. Update ini juga membawa map kedua, Champions baru, dan banner baru.",
+     "en": "Soul City, a city floating above the clouds, will be the new World. The update also brings a second map, new Champions, and a new banner."
+    }
+   },
    {
     "id": "1585897380249630065",
     "waktu": "2026-12-25T05:50:00.000Z",
@@ -2513,6 +2527,22 @@
    }
   ],
   "bubble-gum-simulator-infinity": [
+   {
+    "id": "1588632973035519847",
+    "waktu": "2027-01-01T19:00:16.145Z",
+    "url": "https://www.roblox.com/events/3995376342037299794",
+    "jenis": "event",
+    "sampai": "2027-01-08",
+    "selesai": "2027-01-08T19:10:16.145Z",
+    "judul": {
+     "id": "New Year's Event hadir dengan New Year's Egg dan 4 Secret Pets",
+     "en": "New Year's Event brings a New Year's Egg and 4 Secret Pets"
+    },
+    "isi": {
+     "id": "Ada juga Alien Season Pass, Enchant Combos, dan Infinite Track Perk Rebirths yang bisa ditumpuk tanpa batas. Poin untuk memaksimalkan Season Perks dikurangi lebih dari 50%.",
+     "en": "Also included are the Alien Season Pass, Enchant Combos, and infinitely stackable Infinite Track Perk Rebirths. Points needed to max out Season Perks are reduced by over 50%."
+    }
+   },
    {
     "id": "1585733906567884077",
     "waktu": "2026-12-24T19:00:24.837Z",
@@ -9601,6 +9631,20 @@
   ],
   "my-kpop-shop": [
    {
+    "id": "1588632994892108667",
+    "waktu": "2027-01-01T19:00:21.356Z",
+    "url": "https://www.roblox.com/events/5663997916191261330",
+    "jenis": "update",
+    "judul": {
+     "id": "Update Themes and Customization: tema dan kustomisasi bertambah",
+     "en": "Themes and Customization update brings more themes and options"
+    },
+    "isi": {
+     "id": "Update ini membawa lebih banyak tema, opsi kustomisasi, peningkatan, dan perbaikan. Belum ada grup baru kali ini, tetapi grup tambahan akan menyusul.",
+     "en": "This update adds more themes, more customization, improvements and fixes. There are no new groups this time, but more are on the way."
+    }
+   },
+   {
     "id": "1586116196536562637",
     "waktu": "2026-12-25T20:19:29.868Z",
     "url": "https://www.roblox.com/communities/886777899/x#!/announcements/1c731417-1c9a-418f-88d7-07568a6ee878",
@@ -11328,6 +11372,20 @@
    }
   ],
   "portals": [
+   {
+    "id": "1588633092032151996",
+    "waktu": "2027-01-01T19:00:44.516Z",
+    "url": "https://www.roblox.com/events/5411460123260486295",
+    "jenis": "update",
+    "judul": {
+     "id": "PORTALS Update 0.5 fokus pada personalisasi dan kustomisasi",
+     "en": "PORTALS Update 0.5 focuses on personalization and customization"
+    },
+    "isi": {
+     "id": "Update 0.5 menghadirkan cara baru untuk mempersonalisasi pengalaman bermain, dengan lebih banyak kustomisasi dan kontrol, disertai konten baru dan peningkatan di seluruh game.",
+     "en": "Update 0.5 adds new ways to personalize your experience, with more customization and control, alongside fresh content and improvements across the game."
+    }
+   },
    {
     "id": "1587217434707604184",
     "waktu": "2026-12-28T21:15:25.508Z",
@@ -15972,6 +16030,20 @@
   ],
   "tiny-skies": [
    {
+    "id": "1588552463261533646",
+    "waktu": "2027-01-01T13:40:21.119Z",
+    "url": "https://www.roblox.com/events/4714864112925016698",
+    "jenis": "update",
+    "judul": {
+     "id": "New Year Update: 26 pesawat WW2 baru dan remodel 9 helikopter",
+     "en": "New Year Update: 26 new WW2 planes and 9 remodelled helicopters"
+    },
+    "isi": {
+     "id": "Pesawat baru mencakup P-38L, Typhoon, La-7, dan B-29. Ada juga night vision goggles, nukes gratis untuk semua bomber di Free Flight, dan 2 slot bomber bersama per tim di Escalation.",
+     "en": "New planes include the P-38L, Typhoon, La-7, and B-29. There are also night vision goggles, free nukes for every bomber in Free Flight, and 2 shared bomber slots per team in Escalation."
+    }
+   },
+   {
     "id": "1584578713789095028",
     "waktu": "2026-12-21T14:30:05.416Z",
     "url": "https://www.roblox.com/events/2202611769936052837",
@@ -18312,11 +18384,49 @@
  },
  "kodeNyasar": [
   {
+   "id": "1588552463261533646",
+   "waktu": "2027-01-01T13:40:21.119Z",
+   "game": "tiny-skies",
+   "platform": "roblox",
+   "server": "Tiny Skies (event Roblox)",
+   "url": "https://www.roblox.com/events/4714864112925016698",
+   "situs": true,
+   "event": true,
+   "cuplikan": "New Year Update New content and visuals The New Year Update is here! Take off in 26 new WW2 planes, fly all 9 remodelled helicopters and see the world with a whole new look. 🎁 Use code HOLIDAY for 10,000 free credits (CODES tab in the hangar, once per player) ✈️ 13 new WW2 fighters, including the P",
+   "kode": [],
+   "kandidat": [],
+   "ragu": [
+    {
+     "code": "HOLIDAY",
+     "alasan": "tertulis di event resmi gamenya di Roblox, belum ada di daftar kode kita"
+    }
+   ]
+  },
+  {
+   "id": "1588403373626108977",
+   "waktu": "2027-01-01T03:47:55.380Z",
+   "game": "facecard-makeup-showdown",
+   "platform": "roblox",
+   "server": "[❄️] Facecard: Makeup Showdown (grup Roblox)",
+   "url": "https://www.roblox.com/communities/672339572/x#!/announcements/778b12f5-cd56-4839-a394-a3fa99d9663f",
+   "situs": true,
+   "grup": true,
+   "cuplikan": "🎉Happy New Year use Code \"2027\" for 2027$ and 2 Spotlight Reactions✨ expires in a week",
+   "kode": [],
+   "kandidat": [],
+   "ragu": [
+    {
+     "code": "2027",
+     "alasan": "tertulis di pengumuman grup Roblox resmi developernya, belum ada di daftar kode kita"
+    }
+   ]
+  },
+  {
    "id": "1588265113629085556",
    "waktu": "2026-12-31T18:38:31.628Z",
    "game": "motorcycle-mayhem",
    "platform": "roblox",
-   "server": "❄️ [WINTER] Motorcycle Mayhem (grup Roblox)",
+   "server": "❄️ [CLUBS] Motorcycle Mayhem (grup Roblox)",
    "url": "https://www.roblox.com/communities/17034039/x#!/announcements/405cefdf-f989-4746-8159-aede19e442b1",
    "situs": true,
    "grup": true,
@@ -18351,12 +18461,6 @@
   }
  ],
  "dibaca": {
-  "1585346631585331407": "6612a94f47ff",
-  "1585352780757986357": "f23698785119",
-  "1585363589097726207": "e548df6ea956",
-  "1585363668747550896": "70bd1173380f",
-  "1585363864781788850": "9e40ea144c00",
-  "1585371483654760295": "391d0020e046",
   "1585386568645458834": "042f7d5aff67",
   "1585386579022112983": "9db935357d8b",
   "1585386756055144716": "f5b8d5c0d865",
@@ -19346,7 +19450,6 @@
   "1585787743840877970": "689f8af33d65",
   "1586058031635643925": "9e69e84c7ecb",
   "1586519340302856112": "4d71176c255b",
-  "1585367976105038326": "366cb99b78b5",
   "1586224842741437198": "61676afa99b4",
   "1585722941239829309": "3657d703858e",
   "1585503180518307555": "1fa58642be16",
@@ -19356,11 +19459,8 @@
   "1587032716921151509": "4f1597b9bc32",
   "1587041531100008531": "d194246d44ce",
   "1587041093986549831": "8d9574fa6f9d",
-  "1585353363095035976": "790484406b33",
-  "1585354183056564285": "ad1f00450518",
   "1585552200271142965": "3fec2518630b",
   "1585552230298423349": "20ccc77c37b6",
-  "1585365511183663315": "e548df6ea956",
   "1585533062534664276": "e5585f07f07c",
   "1585527353755435082": "037f3151e4bb",
   "1585526620784033815": "094a92acc2ec",
@@ -19542,7 +19642,6 @@
   "1585725763431190516": "f206910c159a",
   "1586423096398433109": "8d2ab2157c84",
   "1586089678946892725": "c422eb0f4cb8",
-  "1585367888226406660": "04eeddb7b8d2",
   "1587400024533377065": "8eb8c4679dec",
   "1587399868010201169": "22174d066c91",
   "1587400525358432389": "1eddb643c015",
@@ -20298,7 +20397,19 @@
   "1588617884500788152": "73647d1dd03f",
   "1588617805824369891": "9bff34657110",
   "1588612813658979494": "e7eb4fa92ba3",
-  "1588617923705476212": "c8b9574e5f96"
+  "1588617923705476212": "c8b9574e5f96",
+  "1588624274904580314": "003ec7b64d86",
+  "1588627316362186985": "c2b1c1dc5d19",
+  "1588627566045036737": "c68390fba7b4",
+  "1588628211149971578": "c2b1c1dc5d19",
+  "1588628754303950954": "c68390fba7b4",
+  "1588633020327053603": "8f92db72cb06",
+  "1588632916102648612": "ae67ede94f81",
+  "1588633092032151996": "2039f2fd61e9",
+  "1588632973035519847": "c6e36fa4de30",
+  "1588632905318649524": "8bd5e01eb91e",
+  "1588552463261533646": "7edf66cd7b03",
+  "1588632994892108667": "b91bb9305311"
  },
  "grupPada": [
   "2027-01-01T11:07:11.545Z",
