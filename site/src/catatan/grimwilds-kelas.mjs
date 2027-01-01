@@ -6,6 +6,7 @@ import { bard } from "./grimwilds-bard.mjs";
 import { berserker } from "./grimwilds-berserker.mjs";
 import { brawler, devourer } from "./grimwilds-devourer.mjs";
 import { gravewarden } from "./grimwilds-gravewarden.mjs";
+import { ras } from "./grimwilds-halaman-ras.mjs";
 import { mistwalker } from "./grimwilds-mistwalker.mjs";
 import { occultist } from "./grimwilds-occultist.mjs";
 import { paladin } from "./grimwilds-paladin.mjs";
@@ -196,4 +197,24 @@ export const kelas = [
     ras: t("Hellsworn kalau ada Priest atau tim besar, Kitsune atau Cerythian untuk solo dan berdua.", "Hellsworn with a Priest or a bigger team, Kitsune or Cerythian for solo and duo."),
     heirloom: t("Bellows Charm (level 10) atau Coven Ember (level 18), tergantung skill tree-mu.", "Bellows Charm (level 10) or Coven Ember (level 18), depending on your skill tree."),
   }),
+];
+
+/** Halaman topik di samping halaman class: punya `judul` dan `fakta`, tidak ikut tabel stat atau daftar class. */
+export const topik = [
+  {
+    ...ras, soal: "kelas",
+    kelas: {
+      slug: "races", nama: "Races", judul: t("Panduan Ras Grimwilds", "Grimwilds Race Guide"), gambar: "/assets/catatan/grimwilds/kelas-races.webp",
+      utama: { src: "/assets/catatan/grimwilds/atas-races.webp", lebar: 768, tinggi: 432, posisi: 50, ...t("Lambang Revenant di kartu rasnya", "The Revenant emblem on its race card") },
+      kartu: t("Peluang, ras untuk tiap class, dan isi semua varian.", "Odds, picks for each class and what every variant does."),
+      topik: t("Peluang & Varian", "Odds & Variants"),
+      ringkas: t("Peluang tiap ras, ras terbaik untuk tiap class, dan isi varian Dustwing, Masquerader, dan Revenant.", "The odds of every race, the best race for each class, and the Dustwing, Masquerader and Revenant variants."),
+      fakta: [
+        [t("Bertahan", "Survival"), t("Kitsune", "Kitsune")],
+        [t("Damage", "Damage"), t("Hellsworn, terutama dengan healer", "Hellsworn, mostly with a healer")],
+        [t("Tank & support", "Tank & support"), t("Runeborn (Runemend atau Runeward), lalu Cerythian", "Runeborn (Runemend or Runeward), then Cerythian")],
+        [t("Ras baru", "New races"), t("Dustwing dan Masquerader, keduanya Epic", "Dustwing and Masquerader, both Epic")],
+      ],
+    },
+  },
 ];

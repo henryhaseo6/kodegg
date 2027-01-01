@@ -21,7 +21,7 @@
 // update itu, plus kartu resmi developer. Build kedua belas class lain lebih tua dari New Beginnings.
 import { kartuStat } from "./grimwilds-stat-baru.mjs";
 import { g } from "./grimwilds-gambar.mjs";
-import { kelas } from "./grimwilds-kelas.mjs";
+import { kelas, topik } from "./grimwilds-kelas.mjs";
 import { wyrmkin } from "./grimwilds-ras.mjs";
 import { berikutnya, istilah, rasPerClass, reroll, ujian } from "./grimwilds-umum.mjs";
 import { party, seal, vow } from "./grimwilds-vow.mjs";
@@ -207,6 +207,7 @@ export default {
       ],
     },
     ...kelas,
+    ...topik,
     rasPerClass(kelas),
     {
       judul: { id: "Ras yang paling sering disarankan", en: "Most recommended races" },

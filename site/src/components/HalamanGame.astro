@@ -20,7 +20,7 @@ import TabelAngka from "./TabelAngka.astro";
 import TabGame from "./TabGame.astro";
 import VideoResmi from "./VideoResmi.astro";
 import "../styles/gamepage.css";
-import { isiPanduan as daftarIsi, jangkar, jangkarKelas, kelasGame, kelasPaths, kelompokEvent, menurutSoal, riwayatGame, subGame, subPaths, tandaUpdate } from "../lib/halaman-game.mjs";
+import { isiPanduan as daftarIsi, jangkar, jangkarKelas, kelasGame, kelasPaths, kelompokEvent, menurutSoal, riwayatGame, subGame, subPaths, tandaUpdate, topikSamping } from "../lib/halaman-game.mjs";
 import { catatanGame, tanggalGame } from "../lib/catatan.mjs";
 import { bannerUpdate } from "../lib/banner-event.mjs";
 import BolehSalin from "./BolehSalin.astro";
@@ -221,7 +221,13 @@ const JENIS = { update: "UPDATE", jadwal: id ? "JADWAL" : "SCHEDULE", event: "EV
                 <section id={jangkarKelas(c)}>
                   <h2>{c.kelas.judul[lang]}</h2>
                   <p>{c.kelas.ket[lang]}</p>
-                  <KartuKelas lang={lang} dasar={game.dasar} kelas={kelasGame(c)} penanda />
+                  <KartuKelas lang={lang} dasar={game.dasar} kelas={kelasGame(c).filter((a) => !topikSamping(c).includes(a))} penanda />
+                </section>
+              )}
+              {topikSamping(c).length > 0 && (
+                <section id="topic-guides">
+                  <h2>{id ? "Panduan per topik" : "Guides by topic"}</h2>
+                  <KartuKelas lang={lang} dasar={game.dasar} kelas={topikSamping(c)} penanda />
                 </section>
               )}
               <nav class="hg-lompat" aria-label={id ? "Isi halaman" : "On this page"}>
