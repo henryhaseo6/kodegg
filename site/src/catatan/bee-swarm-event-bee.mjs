@@ -169,7 +169,7 @@ export const eventBees = {
         ["Wealth Clock tiap jam: 1, 2, 3, 4, lalu terus 5 tiket.", "The Wealth Clock every hour: 1, 2, 3, 4, then 5 tickets each time."],
         ["King Beetle 5 dan Tunnel Bear 10, selalu. Tangkapan ke-25 Commando Chick memberi 100.", "King Beetle 5 and Tunnel Bear 10, every time. Your 25th Commando Chick capture pays 100."],
         ["Ticket Planter: selalu 10 atau lebih kalau tumbuh penuh. Ticket Voucher: 100.", "Ticket Planter: always 10 or more when fully grown. Ticket Voucher: 100."],
-        ["Kode tersembunyi 38217, Bopmaster, Crawlers, dan Roof: 5 tiket per kode.", "The hidden codes 38217, Bopmaster, Crawlers and Roof: 5 tickets each."],
+        ["Kode 38217, Bopmaster, Connoisseur, Crawlers, Roof, dan Wax: 5 tiket per kode.", "The codes 38217, Bopmaster, Connoisseur, Crawlers, Roof and Wax: 5 tickets each."],
       ],
     }),
     b("Tiket gratis yang tergeletak di peta", "Free tickets lying on the map", "Token ini hanya bisa diambil sekali. Glider sangat membantu untuk beberapa di antaranya.", "You can take each of these tokens once. A Glider helps a lot with some of them.", {

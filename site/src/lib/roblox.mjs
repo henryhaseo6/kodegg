@@ -18,6 +18,7 @@ import { kodeDiscord, pengumumanPertama, batasSemuaMati, matiBersama, SUMBER as 
 import { dariDeskripsiGame } from "../../../worker/src/pengumuman-manual.mjs";
 import { hadiahSamar } from "../../../worker/src/discord-kode.mjs";
 import { hadiahTanpaCatatan, pisahSyarat } from "../../../worker/src/hadiah-den.mjs";
+import { hidupDariArsip } from "../../../worker/src/uji-vonis.mjs";
 import { ROBLOX_REDEEM_NOTE } from "../../../worker/src/roblox-games.mjs";
 import { RGENRES, HUB_MIN_GAMES } from "./robloxGenres.mjs";
 import { hilangMassal, nasibHilang } from "./hilang.mjs";
@@ -26,6 +27,7 @@ const CACHE = process.env.KODEGG_ROBLOX ?? resolve(process.cwd(), "../worker/dat
 const DATA_DIR = dirname(CACHE);
 // Folder ikut jadi kunci memo: berkas arsip ditulis lewat rename atomik, jadi
 // mtime foldernya berubah tiap kali isinya ditulis ulang (`astro dev`).
+const UJI = resolve(DATA_DIR, "uji-lapangan.json"); // kode yang dicoba langsung di dalam game
 const ARSIP = [CACHE, resolve(DATA_DIR, DIR_ARSIP)];
 
 const ICON_DIR = "/assets/roblox";
@@ -131,18 +133,31 @@ export const readRobloxActive = async () => (await read()).active ?? [];
 /** Semua kode arsip Roblox, format lama maupun baru. Berkas arsip yang
  * didaftarkan tapi hilang = build gagal (sengaja: lebih baik situs lama tetap
  * tayang daripada ribuan halaman terbit tanpa arsip). */
-export const readRobloxArchive = memoOnFiles(ARSIP, async () => {
-  const raw = await read();
+const arsipMentah = memoOnFiles(ARSIP, async () => {
+  const raw = await readJson(CACHE).catch(() => ({}));
   const daftar = berkasArsip(raw);
   if (daftar === null) return raw.archive ?? [];
   const bagian = await Promise.all(daftar.map((rel) => readJson(resolve(DATA_DIR, rel))));
   return bagian.flatMap((b) => b.archive ?? []);
 });
+// Kode arsip yang terbukti masih jalan di dalam game (uji-vonis.mjs): pindah ke daftar aktif.
+const hidupTeruji = memoOnFiles([...ARSIP, UJI], async () => {
+  const memo = await readJson(UJI).catch(() => null);
+  if (!memo) return [];
+  const raw = await readJson(CACHE).catch(() => ({}));
+  const aktif = new Set((raw.active ?? []).map((c) => `${c.game}:${String(c.code).toLowerCase()}`));
+  return hidupDariArsip(await arsipMentah(), memo, raw.games ?? {}).filter((c) => !aktif.has(`${c.game}:${String(c.code).toLowerCase()}`));
+});
+export const readRobloxArchive = memoOnFiles([...ARSIP, UJI], async () => {
+  const keluar = new Set((await hidupTeruji()).map((c) => `${c.game}:${c.asalArsip}`));
+  const semua = await arsipMentah();
+  return keluar.size ? semua.filter((c) => !keluar.has(`${c.game}:${c.code}`)) : semua;
+});
 
 // Arsip dikelompokkan per game SEKALI per build — halaman game (2.500+) cukup
 // mengambil miliknya, bukan menyaring puluhan ribu kode tiap halaman. Urutan
 // entri dalam satu game sama dengan urutan di berkas.
-const arsipPerGame = memoOnFiles(ARSIP, async () => {
+const arsipPerGame = memoOnFiles([...ARSIP, UJI], async () => {
   const per = Object.create(null);
   for (const c of await readRobloxArchive()) (per[c.game] ??= []).push(c);
   return per;
@@ -229,7 +244,7 @@ const lengkapiResmi = (c, pertama) => {
   const akhir = Date.parse(r.endsAt ?? ""), dicatat = Date.parse(c.expiredAt ?? "");
   return { ...c, ...(c.status === "expired" && dicatat - akhir > 0 && dicatat - akhir <= 30 * 864e5 ? { expiredAt: r.endsAt } : {}), ...(telat > 0 && telat <= 30 * 864e5 ? { date: r.date } : {}), ...(c.reward || !r.reward ? {} : { reward: r.reward }) };
 };
-const bacaCache = memoOnFiles([CACHE, FEED_DISCORD, VOTE_KUOTA, LIKE], async () => {
+const bacaCache = memoOnFiles([...ARSIP, UJI, FEED_DISCORD, VOTE_KUOTA, LIKE], async () => {
   let raw;
   try {
     raw = await readJson(CACHE);
@@ -237,8 +252,9 @@ const bacaCache = memoOnFiles([CACHE, FEED_DISCORD, VOTE_KUOTA, LIKE], async () 
     return { updatedAt: null, active: [], archive: [], games: {} };
   }
   const { mati } = await matiResmi();
-  const active = (raw.active ?? []).filter((c) => !mati(c));
-  if (active.length === (raw.active ?? []).length) return raw;
+  const teruji = (await hidupTeruji()).filter((c) => !mati(c));
+  const active = [...(raw.active ?? []).filter((c) => !mati(c)), ...teruji];
+  if (!teruji.length && active.length === (raw.active ?? []).length) return raw;
   const keluar = (raw.active ?? []).length - active.length;
   return { ...raw, active, ...(raw.counts ? { counts: { ...raw.counts, active: Math.max(0, (raw.counts.active ?? active.length + keluar) - keluar) } } : {}) };
 });
