@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T21:01:05.486Z",
+ "updatedAt": "2027-01-01T21:22:01.510Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -40,7 +40,7 @@
   "1584636479571886150": "1588552454226710743",
   "1584951581517021235": "1588533151851094046",
   "1585613661584494734": "1588311497732259973",
-  "1585708586577952921": "1588640186332618954",
+  "1585708586577952921": "1588665599842717747",
   "1586003492919709857": "1588139930901684319",
   "1587042077743775836": "1588427498838949990",
   "1587800388726427859": "1588655905065537592"
@@ -3052,21 +3052,6 @@
    "ai": true
   },
   {
-   "id": "1586212160487301182",
-   "waktu": "2026-12-25T23:07:02.694Z",
-   "game": "practical-basketball",
-   "platform": "roblox",
-   "server": "Practical's Games",
-   "url": "https://discord.com/channels/1060059704925098054/1060071649870884885/1586158361144197223",
-   "channelAsal": "Practical's Games #announcements",
-   "kode": [],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "@everyone Santa is dropping presents in the plaza across all servers in the next 5 minutes",
-   "ai": true
-  },
-  {
    "id": "1586212466210119854",
    "waktu": "2026-12-26T02:42:02.347000+00:00",
    "game": "practical-basketball",
@@ -3116,21 +3101,6 @@
     }
    ],
    "cuplikan": "@everyone Code: **PBXMAS2026**",
-   "ai": true
-  },
-  {
-   "id": "1586212576314921013",
-   "waktu": "2026-12-25T20:09:24.663Z",
-   "game": "ragdoll-soccer",
-   "platform": "roblox",
-   "server": "Ragdoll Soccer",
-   "url": "https://discord.com/channels/1567118206815051927/1567261147118440499/1586113658122014867",
-   "channelAsal": "Ragdoll Soccer #sub-announcements",
-   "kode": [],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "The balls barely bouncing off of the wall is a bug that randomly started happening, I'm working on fixing",
    "ai": true
   },
   {
@@ -22836,6 +22806,81 @@
    "kandidat": [],
    "cuplikan": "Christmas event will be extended by 1 week after the fourth",
    "ai": true
+  },
+  {
+   "id": "1588665598739484697",
+   "waktu": "2027-01-01T21:09:54.719000+00:00",
+   "game": "skibidi-tower-defense",
+   "platform": "roblox",
+   "server": "Skibidi Tower Defense",
+   "url": "https://discord.com/channels/1178626048821313586/1182757236687245362/1588664124580298876",
+   "channelAsal": "Skibidi Tower Defense #「📣」sub-news",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "^servers restarting shortly"
+  },
+  {
+   "id": "1588665599809159315",
+   "waktu": "2027-01-01T21:09:54.974000+00:00",
+   "game": "skibidi-tower-defense",
+   "platform": "roblox",
+   "server": "Skibidi Tower Defense",
+   "url": "https://discord.com/channels/1178626048821313586/1182757236687245362/1588664070515589133",
+   "channelAsal": "Skibidi Tower Defense #「📣」sub-news",
+   "kode": [
+    {
+     "code": "SORRYFORDELAY",
+     "reward": "2,000 Coins",
+     "endsAt": "2027-01-02T23:59:59.000Z"
+    },
+    {
+     "code": "HAPPY2027",
+     "reward": "500 Fireworks",
+     "endsAt": "2027-01-08T23:59:59.000Z"
+    },
+    {
+     "code": "SORRYFORTHENERFS",
+     "reward": "1,000 Fireworks",
+     "endsAt": "2027-01-08T23:59:59.000Z"
+    },
+    {
+     "code": "CLOCKWORK2",
+     "reward": "1,000 Gems",
+     "endsAt": "2027-01-15T23:59:59.000Z"
+    }
+   ],
+   "kandidat": [
+    {
+     "kode": "SORRYFORDELAY",
+     "status": "baru"
+    },
+    {
+     "kode": "HAPPY2027",
+     "status": "baru"
+    },
+    {
+     "kode": "SORRYFORTHENERFS",
+     "status": "baru"
+    },
+    {
+     "kode": "CLOCKWORK2",
+     "status": "baru"
+    }
+   ],
+   "cuplikan": "@News Notified **HERBERT'S VISION 0.2** **WE HEARD YOU!** There were a few overcorrections in the latest balance patch (this won't happen in the future!), so we've made some adjustments. **⚖️ Balancing** > **Astro Prototype Titan Speakerman:** > - Reverted a few changes/nerfs > -",
+   "ai": true
+  },
+  {
+   "id": "1588665599842717747",
+   "waktu": "2027-01-01T21:09:54.982000+00:00",
+   "game": "skibidi-tower-defense",
+   "platform": "roblox",
+   "server": "Skibidi Tower Defense",
+   "url": "https://discord.com/channels/1178626048821313586/1182757236687245362/1588664892997640374",
+   "channelAsal": "Skibidi Tower Defense #「📣」sub-news",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "https://www.roblox.com/games/15444929588/Skibidi-Tower-Defense"
   }
  ]
 }
