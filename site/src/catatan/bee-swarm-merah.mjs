@@ -10,7 +10,7 @@ export const merah = {
     "When you're ready for red, the bees and gear you can't do without, and why your first boost may disappoint. Also: whether a white hive is worth it. Numbers come from the wiki, setups from players on the official Discord, as of 1 January 2027.",
   ),
   baris: [
-    b("Kapan kamu siap untuk hive merah", "When you're ready for a red hive", "Jauh lebih lambat daripada biru. Pemain di Discord resminya kebanyakan menyebut tiga syarat sekaligus. Kalau satu belum ada, tetaplah biru atau campuran.", "Much later than for blue. Most players on the official Discord name three conditions at once. If one is missing, stay blue or mixed.", {
+    b("Kapan kamu siap untuk hive merah", "When you're ready for a red hive", "Jauh lebih lambat daripada biru. Di Discord resminya ada tiga syarat yang terus disebut. Kalau satu belum ada, tetaplah biru atau campuran.", "Much later than for blue. Three conditions come up again and again on the official Discord. If one is missing, stay blue or mixed.", {
       kelas: "blue-hive",
       butir: [
         ["Dark Scythe sudah dibuat. Sembilan pemain: jangan pindah tanpa ini.", "The Dark Scythe is crafted. Nine players say not to switch without it."],
@@ -58,7 +58,7 @@ export const merah = {
         ["Gifted memberi +3% Super-Crit Chance untuk seluruh hive. Treat favorit: Sunflower Seed.", "Gifted gives the whole hive +3% Super-Crit Chance. Favourite treat: Sunflower Seed."],
       ],
     }),
-    b("Vector Bee: segitiga di atas mark", "Vector Bee: triangles over marks", "Pollen Mark+ memberi +50% pollen selama kamu berdiri di dalamnya, sampai 3 stack. Triangulate mengambil semua token di dalam segitiga antara kamu, bee-nya, dan token itu.", "Pollen Mark+ gives +50% pollen while you stand in it, up to 3 stacks. Triangulate collects every token inside a triangle between you, the bee and the token.", {
+    b("Vector Bee: segitiga di atas mark", "Vector Bee: triangles over marks", "Pollen Mark+ memberi +50% pollen selama kamu berdiri di dalamnya, sampai 3 stack. Triangulate membuat segitiga antara kamu, bee-nya, dan token itu, lalu mengambil token kemampuan dan pollen dari semua bunga di dalamnya.", "Pollen Mark+ gives +50% pollen while you stand in it, up to 3 stacks. Triangulate draws a triangle between you, the bee and the token, then collects the ability tokens and pollen from every flower inside.", {
       pajang: ["Vector Bee", "Sunflower Seed"],
       butir: [
         ["Tiap mark di dalam segitiga menambah 50% pollen.", "Each mark inside the triangle adds 50% pollen."],
@@ -96,7 +96,7 @@ export const merah = {
         ["Scythe, 3.500.000 Honey: x2 dari bunga merah, dan satu api tiap 20 ayunan.", "Scythe, 3,500,000 Honey: x2 from red flowers and a flame every 20 swings."],
         ["Red Port-O-Hive, 12.500.000 Honey, 2 Red Extract, 2 Soft Wax: +10% Red Pollen dan kapasitas 400.000.", "Red Port-O-Hive, 12,500,000 Honey, 2 Red Extracts, 2 Soft Wax: +10% Red Pollen and 400,000 capacity."],
         ["Riley Guard, 30.000.000 Honey, 10 Red Extract, 100 Strawberry, 5 Glue, 25 Stinger: +35% Red Pollen dan +8% Critical Chance.", "Riley Guard, 30,000,000 Honey, 10 Red Extracts, 100 Strawberries, 5 Glue, 25 Stingers: +35% Red Pollen and +8% Critical Chance."],
-        ["Crimson Guard, 200.000.000 Honey, 100 Red Extract, 100 Stinger, 50 Oil, 25 Glitter: +50% Red Pollen dan +10% Critical Chance.", "Crimson Guard, 200,000,000 Honey, 100 Red Extracts, 100 Stingers, 50 Oil, 25 Glitter: +50% Red Pollen and +10% Critical Chance."],
+        ["Crimson Guard, 200.000.000 Honey, 100 Red Extract, 100 Stinger, 50 Oil, 25 Glitter: +50% Red Pollen dan +10% Critical Chance. Dijual di ruang belakang Badge Bearer's Guild.", "Crimson Guard, 200,000,000 Honey, 100 Red Extracts, 100 Stingers, 50 Oil, 25 Glitter: +50% Red Pollen and +10% Critical Chance. Sold in the back room of the Badge Bearer's Guild."],
       ],
     }),
     b("Star Amulet untuk hive merah", "The Star Amulet for a red hive", "Scorching Star adalah passive yang kamu butuhkan, dan Star Saw pasangannya yang paling disukai. Kebalikan dari biru, di sini Instant Conversion bagus.", "Scorching Star is the passive you need, and Star Saw is its favourite partner. Unlike in a blue hive, Instant Conversion is a good line here.", {
@@ -117,7 +117,7 @@ export const merah = {
       ],
       foto: [g("merah-combo", "Hive merah level 19 dan 20 dengan lima Hive Combo", "A red hive at levels 19 and 20 with five Hive Combos", 340)],
     }),
-    b("Digital Bee: peningkatan besar untuk merah", "Digital Bee: the big upgrade for red", "Dia menyalin token kemampuan, dan makin banyak Drive yang kamu berikan, makin kuat efeknya. Batasnya 500 dari tiap jenis.", "It duplicates ability tokens, and the more Drives you give it, the stronger the effect. The limit is 500 of each type.", {
+    b("Digital Bee: peningkatan besar untuk merah", "Digital Bee: the big upgrade for red", "Dia menyalin token kemampuan, dan tiap Drive membuatnya lebih kuat untuk selamanya, sampai 500 dari tiap jenis. Drive hanya bisa dipakai selama Robo Bear Challenge, dan Digital Bee harus aktif saat itu. Jadi simpan Drive-mu sampai kamu punya bee ini.", "It duplicates ability tokens, and every Drive makes it stronger for good, up to 500 of each type. Drives only work during the Robo Bear Challenge, and Digital Bee has to be active at that moment. So save your Drives until you own it.", {
       kelas: "event-bees",
       pajang: ["Digital Bee", "White Drive", "Red Drive", "Glitched Drive", "Blue Drive"],
       butir: [

@@ -57,7 +57,7 @@ export const eventBees = {
     b("Festive Bee: hadiah untuk seluruh server", "Festive Bee: gifts for the whole server", "Festive Gift memberi treat, Honey, dan buff ke semua pemain, termasuk kamu. Honey Mark-nya menambah Convert Rate x1,25 selama kamu berdiri di dalamnya.", "Festive Gift hands treats, Honey and a buff to every player, you included. Its Honey Mark adds x1.25 Convert Rate while you stand inside it.", {
       pajang: ["Festive Bee"],
       butir: [
-        ["Mengumpulkan 40 pollen per 4 detik, paling banyak di antara Event Bee dari Ticket Tent di level 1.", "Collects 40 pollen in 4 seconds, which ties it for the most of the Ticket Tent bees at level 1."],
+        ["Mengumpulkan 40 pollen per 4 detik. Di level 1 itu yang terbanyak di antara bee dari Ticket Tent, sama dengan Photon Bee.", "Collects 40 pollen in 4 seconds. At level 1 that's the most of the Ticket Tent bees, tied with Photon Bee."],
         ["Gifted: x1,25 Convert Rate di hive, dan hadiahnya lebih langka.", "Gifted: x1.25 Convert Rate at the hive, and its gifts get rarer."],
         ["Bee merah, jadi cocok untuk hive merah.", "It's a red bee, so it fits a red hive."],
         ["Suka Mountain Top Field, Mushroom Field, dan Pine Tree Forest, tidak suka Blue Flower Field.", "Likes the Mountain Top Field, Mushroom Field and Pine Tree Forest, dislikes the Blue Flower Field."],
@@ -80,7 +80,7 @@ export const eventBees = {
         ["Keduanya punya 7 Attack, lumayan untuk melawan boss.", "Both have 7 Attack, which is decent for boss fights."],
       ],
     }),
-    b("Vicious Bee: cara mengumpulkan 250 Stinger", "Vicious Bee: how to get 250 Stingers", "Dia punya 9 Attack dasar, dan Impale-nya memberi kerusakan 5% dari darah musuh saat itu per duri. Untuk boss, tidak ada Event Bee lain yang seberguna ini.", "It has 9 base Attack, and each spike of its Impale deals 5% of an enemy's current health. For bosses, no other Event Bee is this useful.", {
+    b("Vicious Bee: cara mengumpulkan 250 Stinger", "Vicious Bee: how to get 250 Stingers", "Dia punya 9 Attack dasar, dan tiap duri Impale memberi kerusakan 5% dari darah musuh saat itu. Di atas 1.000 kerusakannya dikurangi, dan duri berikutnya ke musuh yang sama lebih lemah. Ini bee untuk mob dan boss.", "It has 9 base Attack, and each spike of its Impale deals 5% of an enemy's current health. Above 1,000 the damage is reduced, and further spikes on the same enemy are weaker. This is your bee for mobs and bosses.", {
       pajang: ["Vicious Bee", "Stinger", "Translator"],
       butir: [
         ["Kalahkan Rogue Vicious Bee di malam hari: 1 sampai 4 Stinger, ditambah 5 untuk yang pertama tiap hari.", "Beat Rogue Vicious Bees at night: 1 to 4 Stingers, plus 5 for your first one each day."],
@@ -94,7 +94,7 @@ export const eventBees = {
       pajang: ["Gummy Bee", "Gumdrops"],
       butir: [
         ["Harganya 2.500 Gumdrops. Jangan habiskan Gumdrops-mu di field sebelum itu.", "It costs 2,500 Gumdrops, so don't burn through your Gumdrops before that."],
-        ["Mengubah 700 Honey per 4 detik di level 1, lebih banyak daripada Event Bee lain di halaman ini per kali kerja.", "It makes 700 Honey in 4 seconds at level 1, more per trip than the other Event Bees on this page."],
+        ["Di level 1 dia mengubah 700 pollen menjadi Honey per 4 detik, lebih banyak per kali kerja daripada Event Bee lain di level 1.", "At level 1 it turns 700 pollen into Honey in 4 seconds, more per trip than the other Event Bees at level 1."],
         ["Gifted: +5% Honey Per Pollen, berlaku untuk hampir semua yang kamu kumpulkan.", "Gifted: +5% Honey Per Pollen, which applies to nearly everything you collect."],
         ["Suka Pineapple Patch, Mountain Top Field, dan Stump Field, tidak suka Pumpkin Patch.", "Likes the Pineapple Patch, Mountain Top Field and Stump Field, dislikes the Pumpkin Patch."],
       ],
@@ -102,9 +102,9 @@ export const eventBees = {
     b("Windy Bee langkah demi langkah", "Windy Bee step by step", "Butuh 35 bee, karena Spirit Bear dan Wind Shrine ada di balik Windy Bee Gate. Ini rute yang panjang, jadi mulai dari favor sambil mengerjakan quest-nya.", "You need 35 bees, because Spirit Bear and the Wind Shrine are behind the Windy Bee Gate. It's a long road, so build up favor while you work on the quests.", {
       pajang: ["Windy Bee", "Spirit Bear"],
       langkah: [
-        ["Selesaikan 10 quest Spirit Bear. Hadiah quest ke-10 adalah satu Spirit Petal.", "Finish 10 of Spirit Bear's quests. The 10th one pays a Spirit Petal."],
+        ["Kerjakan quest Spirit Bear. Quest ke-10, ke-20, dan ke-30 memberi satu Spirit Petal. Enam pemain menyimpan yang terakhir untuk Windy Bee.", "Work through Spirit Bear's quests. Numbers 10, 20 and 30 each pay a Spirit Petal. Six players keep the last one for Windy Bee."],
         ["Sementara itu, sumbangkan item ke Wind Shrine, paling cepat sekali per jam. Setiap sumbangan menaikkan favor, juga sebelum kamu punya petal.", "Meanwhile, donate items to the Wind Shrine, at most once an hour. Every donation raises your favor, even before you have a petal."],
-        ["Sumbangkan Spirit Petal. Ini syaratnya, tanpa itu Windy Bee tidak akan menjawab.", "Donate the Spirit Petal. This is the key step: without it, Windy Bee never answers."],
+        ["Sumbangkan satu Spirit Petal. Tanpa itu Windy Bee tidak akan menjawab. Hati-hati: kamu cuma mendapat 3, dan Petal Belt serta Petal Wand juga butuh masing-masing satu.", "Donate a Spirit Petal. Without one, Windy Bee never answers. Careful: you only ever get 3, and the Petal Belt and Petal Wand need one each too."],
         ["Kumpulkan Cloud Vial, paling mudah dari Wild Windy Bee. Kamu bisa menyimpan 10.", "Collect Cloud Vials, most easily from Wild Windy Bee. You can hold 10."],
         ["Sumbangkan Cloud Vial. Setiap kali ada peluang mendapat telurnya, dan favor yang tinggi menaikkannya.", "Donate Cloud Vials. Each one has a chance to give the egg, and high favor improves it."],
       ],
@@ -147,6 +147,7 @@ export const eventBees = {
     b("Cara mendapat Star Treat tanpa membeli", "Free ways to get a Star Treat", "Beberapa quest panjang pasti memberi satu. Kamu toh mengerjakannya, jadi hitung ini dalam rencanamu.", "Several long quest lines always give one. You'll be doing them anyway, so count them in your plan.", {
       butir: [
         ["Selesaikan semua quest Mother Bear, semua quest Panda Bear, dan semua quest Onett: masing-masing satu.", "Finish all of Mother Bear's quests, all of Panda Bear's and all of Onett's: one each."],
+        ["Selama Beesmas 2026, katalog Bee Bear juga menjualnya: 10.000 Snowflake.", "During Beesmas 2026, Bee Bear's Catalog sells one too: 10,000 Snowflakes."],
         ["Tangkap Commando Chick 100 kali.", "Capture Commando Chick 100 times."],
         ["Selesaikan 750 quest Brown Bear, lalu satu lagi tiap 500 quest.", "Finish 750 of Brown Bear's quests, then one more every 500 quests."],
         ["Mondo Chick, Coconut Crab, dan Festive Planter bisa menjatuhkannya, tapi sangat jarang.", "Mondo Chick, Coconut Crab and the Festive Planter can drop one, but very rarely."],
@@ -158,7 +159,7 @@ export const eventBees = {
         ["Peluang totalnya: 50 buah sekitar 39%, 100 buah sekitar 63%.", "Your total odds: about 39% after 50 of them, about 63% after 100."],
         ["200 buah sekitar 87%. Tidak pernah 100%.", "About 87% after 200. It never reaches 100%."],
         ["Tiap buah juga menambah 250 bond, jadi tidak ada yang terbuang.", "Each one also adds 250 bond, so nothing is wasted."],
-        ["Gingerbread House milik Mother Bear memberi satu untuk tiap 2 jam bermain.", "Mother Bear's Gingerbread House gives one for every 2 hours you play."],
+        ["Sesudah quest Beesmas Mother Bear selesai, Gingerbread House memberi satu untuk tiap 2 jam bermain.", "Once you finish Mother Bear's Beesmas quest, the Gingerbread House gives one for every 2 hours you play."],
       ],
     }),
     b("Cara tercepat mengumpulkan tiket", "The fastest ways to collect tickets", "Enam bee dari Ticket Tent total 2.500 tiket. Sebagian besar datang sendiri kalau kamu rutin mengerjakan ini.", "The six Ticket Tent bees cost 2,500 tickets in total. Most of that comes by itself if you keep up with these.", {
@@ -181,7 +182,7 @@ export const eventBees = {
         ["Di terowongan di belakang Coconut Dispenser, Coconut Cave: 5 tiket.", "In the tunnel behind the Coconut Dispenser in the Coconut Cave: 5 tickets."],
       ],
     }),
-    b("Kesalahan yang sering terjadi", "Common mistakes", "Semuanya menghabiskan tiket untuk sesuatu yang bisa kamu dapat dengan cara lain.", "They all spend tickets on things you can get another way.", {
+    b("Kesalahan yang sering terjadi", "Common mistakes", "Semuanya menghabiskan tiket atau bahan yang nanti kamu butuhkan.", "Each of these costs you tickets or materials you'll miss later.", {
       butir: [
         ["Membeli telur dengan tiket sebelum semua Event Bee ada. Diamond Egg 400 tiket hampir seharga Tabby Bee.", "Buying eggs with tickets before you own the Event Bees. A Diamond Egg at 400 tickets is nearly the price of Tabby Bee."],
         ["Memakai Star Treat untuk bee yang sudah Gifted. Kamu cuma mendapat 1.000 bond.", "Using a Star Treat on a bee that is already Gifted. All you get is 1,000 bond."],

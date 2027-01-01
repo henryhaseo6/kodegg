@@ -25,7 +25,7 @@ export default {
   },
   gambarMilik: "Onett",
   gambarAsal: t("dari halaman resminya di Roblox, serta screenshot pemain di Discord resminya", "comes from its official Roblox page and player screenshots on its official Discord"),
-  diperbarui: "2027-01-01T08:43:00Z",
+  diperbarui: "2027-01-01T09:13:00Z",
   ringkas: t(
     "Bee Swarm Simulator adalah game buatan Onett di Roblox. Kamu menetaskan bee, mengumpulkan pollen di field, mengubahnya jadi Honey, lalu membuka area dan quest baru. Sejak 25 Desember 2026 ada Beesmas 2026, 204 Hive Combo, dan tiga Anomaly.",
     "Bee Swarm Simulator is a Roblox game made by Onett. You hatch bees, collect pollen in fields, turn it into Honey, then unlock new areas and quests. Since 25 December 2026 it has Beesmas 2026, 204 Hive Combos and three Anomalies.",

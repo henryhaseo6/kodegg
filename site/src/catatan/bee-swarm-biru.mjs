@@ -10,7 +10,7 @@ export const biru = {
     "When to go blue, which bees to use and drop, what gear to buy first and what to do when your bag fills too fast. Numbers come from the wiki, hive setups from players on the official Discord, as of 1 January 2027.",
   ),
   baris: [
-    b("Kapan pindah ke hive biru", "When to go blue", "Sesudah kamu punya Supreme Star Amulet. Ini jawaban yang paling sering muncul, dari sekitar delapan pemain. Sebelum itu hive campuran lebih baik, karena amulet-nya sendiri meminta 40 jenis bee Gifted.", "Once you own the Supreme Star Amulet. That's the most common answer, from about eight players. Before that a mixed hive works better, because the amulet itself asks for 40 types of Gifted bees.", {
+    b("Kapan pindah ke hive biru", "When to go blue", "Sesudah kamu punya Supreme Star Amulet. Ini jawaban yang paling sering muncul di Discord resminya. Sebelum itu hive campuran lebih baik, karena amulet-nya sendiri meminta 40 jenis bee Gifted.", "Once you own the Supreme Star Amulet. That's the most common answer on the official Discord. Before that a mixed hive works better, because the amulet itself asks for 40 types of Gifted bees.", {
       kelas: "beginner",
       butir: [
         ["Kenapa biru dulu: menurut enam pemain, warna ini paling murah, paling mudah dimainkan, dan tidak butuh amulet yang sempurna.", "Why blue first: six players call it the cheapest colour, the easiest to play and the one that doesn't need a perfect amulet."],
@@ -50,12 +50,12 @@ export const biru = {
         ["Ubah satu atau dua bee, lalu coba lagi satu sesi. Mengganti banyak sekaligus membuatmu tidak tahu apa yang membantu.", "Change one or two bees, then play another session. If you swap many at once, you won't know what helped."],
       ],
     }),
-    b("Buoyant Bee: kapasitas dan balon", "Buoyant Bee: capacity and balloons", "Ini inti hive biru. Dia menambah isi balon di field-mu dan memanggil balon baru, dan dia mengubah pollen dari balon tiga kali lebih cepat.", "This is the heart of a blue hive. It fills the balloons on your field, summons new ones, and converts pollen from balloons at three times its normal amount.", {
+    b("Buoyant Bee: kapasitas dan balon", "Buoyant Bee: capacity and balloons", "Ini inti hive biru. Dia menambah isi balon di field-mu dan memanggil balon baru, dan pollen dari balon diubahnya tiga kali lipat dari jumlah biasanya.", "This is the heart of a blue hive. It fills the balloons on your field, summons new ones, and converts pollen from balloons at three times its normal amount.", {
       pajang: ["Buoyant Bee", "Blueberry"],
       butir: [
         ["Satu yang Gifted sudah memberi x1,2 Capacity untuk seluruh hive.", "A single Gifted one already gives the whole hive x1.2 Capacity."],
         ["Yang Gifted juga bisa memanggil Gold Balloon: kapasitasnya dua kali lipat.", "Gifted ones can also summon a Gold Balloon with twice the capacity."],
-        ["Surprise Party memanggil Gold Balloon untuk semua pemain, paling cepat tiap 8 menit.", "Surprise Party summons Gold Balloons for every player, at most once every 8 minutes."],
+        ["Yang Gifted juga punya Surprise Party: Gold Balloon untuk semua pemain, paling cepat tiap 8 menit.", "Gifted ones also have Surprise Party, which summons Gold Balloons for every player, at most once every 8 minutes."],
         ["Treat favorit: Blueberry. Suka Blue Flower, Bamboo, Mountain Top, dan Coconut Field.", "Favourite treat: Blueberry. Likes the Blue Flower, Bamboo, Mountain Top and Coconut Fields."],
       ],
     }),
@@ -92,6 +92,8 @@ export const biru = {
       kelas: "hive-combos",
       butir: [
         ["Emboldening Song adalah yang termudah kalau kamu sudah punya Buoyant Bee.", "Emboldening Song is the easiest once you have a Buoyant Bee."],
+        ["Hyper Pop butuh Stubborn, Tadpole, dan Music Bee yang Gifted.", "Hyper Pop needs a Gifted Stubborn, Tadpole and Music Bee."],
+        ["Furry Friends butuh Bear Bee. Belum punya? Lewati saja combo ini.", "Furry Friends needs a Bear Bee. Don't own one? Skip this combo."],
         ["Hitung dulu: combo dengan tiga bee yang toh ada di hive-mu hampir tidak ada ruginya.", "Count first: a combo made of three bees you already use costs you almost nothing."],
       ],
     }),
@@ -121,6 +123,7 @@ export const biru = {
         ["Diamond Mask: 5.000.000.000 Honey, 250 Blue Extract, 150 Oil, 100 Glitter, 5 Diamond Egg, 1 Comforting Vial.", "Diamond Mask: 5,000,000,000 Honey, 250 Blue Extracts, 150 Oil, 100 Glitter, 5 Diamond Eggs, 1 Comforting Vial."],
         ["Diamond Mask memberi x3 Capacity, x1,5 Blue Pollen, dan x1,5 Bubble Pollen.", "The Diamond Mask gives x3 Capacity, x1.5 Blue Pollen and x1.5 Bubble Pollen."],
         ["Ruangannya ada di dekat akhir Cloud Obby. Dengan Glider kamu bisa melewati sebagian besar rintangannya.", "Its room is near the end of the Cloud Obby. With a Glider you can skip most of the course."],
+        ["Di dalamnya ada pijakan bulan yang hanya padat di malam hari, dan hanya kalau kamu punya Moon Amulet. Dengan Glider dan kecepatan yang cukup, kamu bisa terbang melewatinya.", "Inside are moon platforms that are only solid at night, and only if you have a Moon Amulet. With a Glider and enough speed you can fly past them."],
       ],
     }),
     b("Alat lain yang khusus biru", "Other gear made for blue", "Yang murah ini bisa kamu beli jauh sebelum Diamond Mask, dan sebagian tetap berguna di hive campuran.", "You can buy these cheaper pieces long before the Diamond Mask, and some of them help a mixed hive too.", {
@@ -128,7 +131,7 @@ export const biru = {
         ["Bubble Wand, 3.500.000 Honey: x2 dari bunga biru, dan satu bubble tiap 10 ayunan.", "Bubble Wand, 3,500,000 Honey: x2 from blue flowers and a bubble every 10 swings."],
         ["Blue Port-O-Hive, 12.500.000 Honey, 2 Blue Extract, 2 Soft Wax: +10% Blue Pollen dan kapasitas 400.000.", "Blue Port-O-Hive, 12,500,000 Honey, 2 Blue Extracts, 2 Soft Wax: +10% Blue Pollen and 400,000 capacity."],
         ["Bucko Guard, 30.000.000 Honey, 10 Blue Extract, 100 Blueberry, 5 Glue, 75 Moon Charm: +35% Blue Pollen.", "Bucko Guard, 30,000,000 Honey, 10 Blue Extracts, 100 Blueberries, 5 Glue, 75 Moon Charms: +35% Blue Pollen."],
-        ["Cobalt Guard, 200.000.000 Honey, 100 Blue Extract, 100 Stinger, 50 Enzymes, 25 Glitter: +50% Blue Pollen.", "Cobalt Guard, 200,000,000 Honey, 100 Blue Extracts, 100 Stingers, 50 Enzymes, 25 Glitter: +50% Blue Pollen."],
+        ["Cobalt Guard, 200.000.000 Honey, 100 Blue Extract, 100 Stinger, 50 Enzymes, 25 Glitter: +50% Blue Pollen. Dijual di ruang belakang Badge Bearer's Guild, butuh 15 badge, salah satunya Ace.", "Cobalt Guard, 200,000,000 Honey, 100 Blue Extracts, 100 Stingers, 50 Enzymes, 25 Glitter: +50% Blue Pollen. Sold in the back room of the Badge Bearer's Guild, which needs 15 badges, one of them Ace."],
       ],
     }),
     b("Sesudah Diamond Mask: belt, tas, dan sepatu", "After the Diamond Mask: belt, bag and boots", "Enam pemain menaruh Petal Belt sebelum Petal Wand untuk biru, dan sebagian melewati wand-nya sama sekali. Satu pemain memilih wand dulu.", "Six players put the Petal Belt before the Petal Wand for blue, and some skip the wand completely. One player prefers the wand first.", {

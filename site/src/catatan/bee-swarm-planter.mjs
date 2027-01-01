@@ -67,7 +67,7 @@ export const planters = {
         ["Blue Clay dihindari bee merah, Red Clay dihindari bee biru. Pilih sesuai warna hive-mu.", "Red bees avoid the Blue Clay Planter, blue bees avoid the Red Clay Planter. Pick the one that fits your hive."],
       ],
     }),
-    b("Kenapa planter-mu makin lambat", "Why your planters keep getting slower", "Setiap panen membuat field itu lelah, paling sedikit 1 jam dan paling banyak 48 jam. Di field yang lelah, planter berikutnya tumbuh lebih lambat. Tandanya: planter-nya cokelat, bukan hijau.", "Every harvest wears the field out, by at least 1 hour and at most 48. In a worn field the next planter grows more slowly. You can tell by the colour: the planter looks brown instead of green.", {
+    b("Kenapa planter-mu makin lambat", "Why your planters keep getting slower", "Setiap panen membuat field itu lelah, paling sedikit 1 jam. Lelahnya menumpuk sampai paling banyak 48 jam. Di field yang lelah, planter berikutnya tumbuh lebih lambat. Tandanya: planter-nya cokelat, bukan hijau.", "Every harvest wears the field out by at least 1 hour. The wear adds up, to 48 hours at most. In a worn field the next planter grows more slowly. You can tell by the colour: the planter looks brown instead of green.", {
       butir: [
         ["Pindahkan planter ke field lain sesudah tiap panen.", "Move your planter to another field after every harvest."],
         ["Tiap jenis Nectar ada di minimal tiga field, jadi kamu bisa berganti tanpa kehilangan jenisnya.", "Every Nectar type comes from at least three fields, so you can rotate without losing the type."],
@@ -85,10 +85,10 @@ export const planters = {
     }),
     b("Apa yang diberikan tiap Nectar", "What each Nectar does", "Angka pertama berlaku saat buff hampir habis, angka kedua saat penuh 24 jam. Semua jenis juga memberi x1,01 sampai x1,05 Honey Per Pollen.", "The first number applies when the buff is nearly gone, the second at a full 24 hours. Every type also gives x1.01 to x1.05 Honey Per Pollen.", {
       butir: [
-        ["Comforting: x1,1 sampai x1,5 Blue Pollen, dan x1,1 sampai x2 Convert Rate di hive.", "Comforting: x1.1 to x1.5 Blue Pollen and x1.1 to x2 Convert Rate at the hive."],
+        ["Comforting: x1,1 sampai x1,5 Blue Pollen, x1,1 sampai x2 Convert Rate di hive, dan x1,2 sampai x2 Convert Rate untuk bee tanpa warna.", "Comforting: x1.1 to x1.5 Blue Pollen, x1.1 to x2 Convert Rate at the hive and x1.2 to x2 Convert Rate for colourless bees."],
         ["Motivating: x1,1 sampai x1,5 Blue Pollen dan Convert Rate, serta +1% sampai +5% Bee Ability Rate.", "Motivating: x1.1 to x1.5 Blue Pollen and Convert Rate, plus +1% to +5% Bee Ability Rate."],
-        ["Satisfying: x1,2 sampai x2 White Pollen, dan x1,05 sampai x1,5 Honey di hive.", "Satisfying: x1.2 to x2 White Pollen and x1.05 to x1.5 Honey at the hive."],
-        ["Refreshing: x1,1 sampai x1,5 Red Pollen, dan +5% sampai +20% Unique Instant Conversion.", "Refreshing: x1.1 to x1.5 Red Pollen and +5% to +20% Unique Instant Conversion."],
+        ["Satisfying: x1,2 sampai x2 White Pollen dan Red Convert Rate, serta x1,05 sampai x1,5 Honey di hive.", "Satisfying: x1.2 to x2 White Pollen and Red Convert Rate, plus x1.05 to x1.5 Honey at the hive."],
+        ["Refreshing: x1,1 sampai x1,5 Red Pollen, x1,2 sampai x2 Blue Convert Rate, dan +5% sampai +20% Unique Instant Conversion.", "Refreshing: x1.1 to x1.5 Red Pollen, x1.2 to x2 Blue Convert Rate and +5% to +20% Unique Instant Conversion."],
         ["Invigorating: x1,1 sampai x1,5 Red Pollen dan Convert Rate, serta x1,02 sampai x1,1 Bee Attack.", "Invigorating: x1.1 to x1.5 Red Pollen and Convert Rate, plus x1.02 to x1.1 Bee Attack."],
       ],
     }),
@@ -140,7 +140,7 @@ export const planters = {
         ["10 Glue: Candy di Stump Field, 3 kali berturut-turut. Tiap 1 minggu.", "10 Glue: Candy in the Stump Field, 3 times in a row. Every 1 week."],
         ["10 Micro-Converter atau lebih: Blue Clay di Spider Field.", "10 or more Micro-Converters: Blue Clay in the Spider Field."],
         ["25 Neonberry: Pesticide di Stump, lalu Mountain Top, lalu Coconut Field. Tiap 1 minggu.", "25 Neonberries: Pesticide in the Stump, then Mountain Top, then Coconut Field. Every 1 week."],
-        ["1 atau 2 Loaded Dice: Tacky di Mountain Top Field. Tiap 1 bulan.", "1 or 2 Loaded Dice: Tacky in the Mountain Top Field. Every 1 month."],
+        ["Minimal 1 Loaded Dice: Tacky di Mountain Top Field. Tiap 1 bulan.", "At least 1 Loaded Dice: Tacky in the Mountain Top Field. Every 1 month."],
         ["1 sampai 5 Oil: Paper di Sunflower Field. 1 sampai 7 Enzymes: Paper di Pineapple Patch.", "1 to 5 Oil: Paper in the Sunflower Field. 1 to 7 Enzymes: Paper in the Pineapple Patch."],
       ],
     }),
@@ -152,15 +152,15 @@ export const planters = {
         ["Red Clay: Swirled di Sunflower Field, Caustic di Clover Field.", "Red Clay: Swirled in the Sunflower Field, Caustic in the Clover Field."],
         ["Blue Clay: Swirled di Spider Field, Caustic di Clover Field.", "Blue Clay: Swirled in the Spider Field, Caustic in the Clover Field."],
         ["Tacky: Swirled di Pumpkin Patch, Caustic di Bamboo Field.", "Tacky: Swirled in the Pumpkin Patch, Caustic in the Bamboo Field."],
-        ["Tiap pasangan bisa diulang sesudah sekitar satu bulan.", "Each pair can be repeated after about a month."],
+        ["Tiap pasangan bisa diulang sesudah sekitar satu bulan. Untuk Candy, wiki juga menyebut 36 hari, jadi lebih aman menunggu selama itu.", "Each pair can be repeated after about a month. For Candy the wiki also mentions 36 days, so wait that long to be safe."],
       ],
     }),
     b("Rantai 100 Extract dan hadiah besar lain", "The 100 Extract chains and other big rewards", "Untuk pemilik planter mahal. Urutan field-nya harus tepat.", "For owners of the expensive planters. The order of the fields matters.", {
       butir: [
         ["100 Blue Extract: Hydroponic di Blue Flower, Bamboo, Pine Tree, lalu Stump. Tiap 1 bulan.", "100 Blue Extracts: Hydroponic in Blue Flower, Bamboo, Pine Tree, then Stump. Every 1 month."],
         ["100 Red Extract: Heat-Treated di Mushroom, Strawberry, Rose, lalu Pepper. Tiap 1 bulan.", "100 Red Extracts: Heat-Treated in Mushroom, Strawberry, Rose, then Pepper. Every 1 month."],
-        ["100 Oil: Hydroponic 3 kali berturut-turut di Sunflower Field.", "100 Oil: Hydroponic 3 times in a row in the Sunflower Field."],
-        ["100 Enzymes: Heat-Treated 3 kali berturut-turut di Pineapple Patch.", "100 Enzymes: Heat-Treated 3 times in a row in the Pineapple Patch."],
+        ["100 Oil: Hydroponic 3 kali berturut-turut di Sunflower Field. Tiap 1 bulan.", "100 Oil: Hydroponic 3 times in a row in the Sunflower Field. Every 1 month."],
+        ["100 Enzymes: Heat-Treated 3 kali berturut-turut di Pineapple Patch. Tiap 1 bulan.", "100 Enzymes: Heat-Treated 3 times in a row in the Pineapple Patch. Every 1 month."],
         ["1 Loaded Dice sekitar tiap 22 jam: Hydroponic di Blue Flower Field, atau Heat-Treated di Mushroom Field.", "1 Loaded Dice about every 22 hours: Hydroponic in the Blue Flower Field, or Heat-Treated in the Mushroom Field."],
         ["10 Super Smoothie: The Planter Of Plenty di Bamboo Field. Tiap 1 bulan.", "10 Super Smoothies: The Planter Of Plenty in the Bamboo Field. Every 1 month."],
       ],

@@ -52,7 +52,8 @@ export const bosses = {
         ["Kemenangan pertama: 100 Treat, 5 tiket, dan 1 sampai 5 Royal Jelly.", "First win: 100 Treats, 5 tickets and 1 to 5 Royal Jellies."],
         ["Sesudahnya selalu ada 3 Royal Jelly, 5 Gumdrops, 5 tiket, dan Moon Charm.", "After that you always get 3 Royal Jellies, 5 Gumdrops, 5 tickets and Moon Charms."],
         ["Yang langka: Star Jelly, Night Bell, Gold Egg, dan Diamond Egg.", "Rare drops: Star Jelly, Night Bell, Gold Egg and Diamond Egg."],
-        ["Amulet-nya bisa memberi bonus pollen untuk field tertentu, Convert Rate, atau Bee Attack.", "The amulet can give bonus pollen in certain fields, Convert Rate or Bee Attack."],
+        ["Amulet-nya bisa memberi bonus pollen untuk field tertentu, Convert Rate, atau Bee Attack. Sejak update 25 Desember ada stat baru, misalnya Max Blue Boost Stacks di gambar.", "The amulet can give bonus pollen in certain fields, Convert Rate or Bee Attack. Since the 25 December update there are new stats, such as the Max Blue Boost Stacks in the picture."],
+        ["King Beetle dan Tunnel Bear ikut diubah di update itu. Wiki belum menulis rinciannya, jadi pertarungan dan hadiahnya bisa sedikit berbeda dari halaman ini.", "King Beetle and Tunnel Bear changed in that update too. The wiki doesn't have the details yet, so their fights and rewards may differ a little from this page."],
       ],
       foto: [g("amulet-king-beetle", "King Beetle Amulet yang bagus untuk hive biru", "A King Beetle Amulet that suits a blue hive")],
     }),
@@ -102,7 +103,7 @@ export const bosses = {
         ["Sesudah sekitar 12 detik dia masuk ke telur selama kira-kira 22 detik. Tunggu, lalu serang lagi.", "After about 12 seconds it hides in its egg for roughly 22 seconds. Wait, then attack again."],
       ],
     }),
-    b("Hadiah Commando Chick per jumlah tangkapan", "Commando Chick rewards by capture count", "Setiap tangkapan membuatnya lebih kuat, tapi kerusakanmu tersimpan kalau kamu pergi. Hadiah besarnya datang di jumlah tangkapan tertentu, jadi cicil saja.", "Every capture makes it stronger, but your damage is saved when you leave. The big prizes come at set capture counts, so chip away at it.", {
+    b("Hadiah Commando Chick per jumlah tangkapan", "Commando Chick rewards by capture count", "Makin banyak tangkapanmu, makin kuat dia, tapi kerusakanmu tersimpan kalau kamu pergi. Hadiah besarnya datang di jumlah tangkapan tertentu, jadi cicil saja.", "It gets stronger as your captures add up, but your damage is saved when you leave. The big prizes come at set capture counts, so chip away at it.", {
       pajang: ["Gold Egg", "Star Jelly", "Ticket", "Stinger", "Mythic Egg", "Star Treat", "Commander Bee"],
       butir: [
         ["Tangkapan ke-5: Glue. Ke-10: Gold Egg. Ke-15: Star Jelly.", "5th capture: Glue. 10th: a Gold Egg. 15th: a Star Jelly."],
@@ -169,6 +170,7 @@ export const bosses = {
         ["Lonceng angin di Wind Shrine bergerak terus kalau dia ada di peta.", "The chimes on the Wind Shrine keep moving while it's on the map."],
         ["Kamu punya 3 menit untuk menemukan awannya, lalu 5 menit untuk mengejarnya.", "You have 3 minutes to find the cloud, then 5 minutes to chase it."],
         ["Darahnya 500 di level 1, 6.500 di level 5, dan 25.250 di level 10.", "It has 500 health at level 1, 6,500 at level 5 and 25,250 at level 10."],
+        ["Tornadonya memberi kerusakan tiap 0,5 detik, makin besar kalau kamu makin dekat.", "Its tornadoes deal damage every 0.5 seconds, more the closer you are."],
         ["Persegi merah berarti embusan angin. Tidak ada kerusakan, tapi kamu terlempar keluar.", "A red rectangle means a gust of wind. It deals no damage but throws you out of the field."],
         ["Ikuti dulu ke field berikutnya, baru ambil hadiahnya. Tokennya bertahan cukup lama.", "Follow it to the next field first and pick up the loot later. The tokens last quite a while."],
         ["Di sini Cloud Vial paling mudah didapat, item yang kamu butuhkan untuk Windy Bee-mu sendiri.", "This is the easiest place to get Cloud Vials, the item you need for a Windy Bee of your own."],
