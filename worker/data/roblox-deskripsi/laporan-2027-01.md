@@ -61,3 +61,40 @@ Kode:
 Ragu: PATCH30, 7900LIKE, CHRISTMAS26
 Catatan AI: PATCH30, 7900LIKE, dan CHRISTMAS26 diberi label Expired, tetapi tanggalnya (27/01/2027 dan 10/01/2027) belum lewat dari 1 Jan 2027, sehingga label dan tanggal bertentangan dan kode ini masuk ragu. Tidak ada hadiah yang disebut untuk kode mana pun.
 
+## 2027-01-01 05:38 UTC — API (claude-haiku-5-5)
+Dibaca 1 deskripsi · 5 kode · 0 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+### 8-Ball X · 9 pemain · [deskripsi](https://www.roblox.com/games/105423512432229/)
+Versi 2027-01-01 05:33 UTC · berubah +12/−13 baris
+  + `🎆 8-BALL X NEW YEAR UPDATE 🎆`
+  + `• Midnight ball drop in YOUR time zone`
+  + `• New Year's Bundle: cue, ball, effect, title, 2,027 Coins & 27 Spins`
+  + `• Featured Skills change hourly`
+  + `• Less lag, faster joins & matchmaking fixes`
+  + `• Christmas banner, bundle & event prizes`
+  + `QOLUpdate: 10K Coins, 10 Skill + 5 Lucky Spins`
+  + `GOODvsEVIL: 500 Snowballs, 5K Coins, 10 Skill + 2 Lucky Spins`
+  + `NEWMAP: 300 Snowballs, 3 Event Tickets, 10K Coins, 20 Skill Spins`
+  + `MerryXMax: 1K Snowballs, 5 Lucky Spins`
+  + `KennyClaus: 1K Snowballs, 5 Lucky Spins`
+  + `📱 PC, mobile, tablet & console`
+  − `🎄 8-BALL X CHRISTMAS UPDATE 🎄`
+  − `• Unlock trails & event prizes`
+  − `• Christmas banner + Snowball currency`
+  − `• Ends Jan 7`
+  − `🏠 LOBBY`
+  − `• New Map (WIP)`
+  − `• Christmas decor & new Summon circle`
+  − `QOLUpdate — 10,000 Coins, 10 Skill Spins, 5 Lucky Spins`
+  − `GOODvsEVIL — 500 Snowballs, 5,000 Coins, 10 Skill Spins, 2 Lucky Spins`
+  − `NEWMAP — 300 Snowballs, 3 Event Tickets, 10,000 Coins, 20 Skill Spins`
+  − `MerryXMax — 1,000 Snowballs, 5 Lucky Spins`
+  − `KennyClaus — 1,000 Snowballs, 5 Lucky Spins`
+Kode:
+- **QOLUpdate** — hadiah: 10K Coins, 10 Skill + 5 Lucky Spins — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **GOODvsEVIL** — hadiah: 500 Snowballs, 5K Coins, 10 Skill + 2 Lucky Spins — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **NEWMAP** — hadiah: 300 Snowballs, 3 Event Tickets, 10K Coins, 20 Skill Spins — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **MerryXMax** — hadiah: 1K Snowballs, 5 Lucky Spins — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **KennyClaus** — hadiah: 1K Snowballs, 5 Lucky Spins — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+Catatan AI: Kelima kode diambil dari daftar CODES dengan format KODE: hadiah.
+

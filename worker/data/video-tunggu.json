@@ -390,6 +390,107 @@
     }
    ]
   },
+  "roblox:shinobi-origins": {
+   "nama": "Shinobi Origins",
+   "slug": "shinobi-origins",
+   "pemain": 6529,
+   "jenis": "baru",
+   "sejak": "2027-01-01T03:36:58.084Z",
+   "kode": [
+    {
+     "code": "HAPPYNEWYEAR",
+     "reward": "100 Spins · 1 Hour of 2x Luck · 1 Hour of 2x Drops · Kuromu Chakra x3 · Stat Reset x1 · Skill Tree Reset x1 · 2x Mastery for 30 Minutes",
+     "endsAt": "2027-01-03T03:00:07.399Z",
+     "baru": true,
+     "resmi": true,
+     "s": "de31688301",
+     "putusan": "ok"
+    },
+    {
+     "code": "90KLIKES",
+     "reward": "70 spins",
+     "endsAt": "2027-01-02T22:00:21.237Z",
+     "baru": true,
+     "resmi": true,
+     "s": "bc169b121d",
+     "putusan": "ok"
+    },
+    {
+     "code": "700KVISITS",
+     "reward": "50 SPINS + 2X LUCK 30 MINS + 1 Hour 2x drop (yes 30 min added to you guys) + Kuromu Chakra + 15K CANDY CANES",
+     "resmi": true,
+     "s": "56e847be4e",
+     "putusan": "ok"
+    },
+    {
+     "code": "100KMEMBERS",
+     "reward": "100 Spins + 15 Min of 2x Luck + 15 Min of 2x Drops + 10,000 Candy Canes",
+     "resmi": true,
+     "s": "d6ce82bd0c",
+     "putusan": "ok"
+    },
+    {
+     "code": "CANDYSHUTDOWN",
+     "reward": "30 Spins + 15 Min 2x Drop + 15K Candy + 1 Stat reset",
+     "resmi": true,
+     "s": "d93c8175a7",
+     "putusan": "ok"
+    },
+    {
+     "code": "SNOWY",
+     "reward": "1x Skill Tree Reset + 1x Stat Reset (your points) + 25,000 Candy Canes",
+     "resmi": true,
+     "s": "63dabde8a2",
+     "putusan": "ok"
+    },
+    {
+     "code": "MERRYCHRISTMAS",
+     "reward": "100 SPINS + 15 MIN 2X LUCK",
+     "resmi": true,
+     "s": "7769d59599",
+     "putusan": "ok"
+    },
+    {
+     "code": "SNOWNOW",
+     "reward": "30 SPINS",
+     "resmi": true,
+     "s": "bb6293875b",
+     "putusan": "ok"
+    },
+    {
+     "code": "ICEKINGANDSANTA",
+     "reward": "2X DROP - 3 HOURS",
+     "resmi": true,
+     "s": "f57d697983",
+     "putusan": "ok"
+    },
+    {
+     "code": "LOVEYALL",
+     "reward": "2X XP 20 MINUTES",
+     "resmi": true,
+     "s": "fe16788759",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "code": "90KLIKES",
+     "reward": "70 spins",
+     "sejak": "2026-12-31T22:00:21.237Z",
+     "endsAt": "2027-01-02T22:00:21.237Z",
+     "resmi": true,
+     "date": "2026-12-31T22:00:21.237Z"
+    },
+    {
+     "code": "HAPPYNEWYEAR",
+     "reward": "100 Spins · 1 Hour of 2x Luck · 1 Hour of 2x Drops · Kuromu Chakra x3 · Stat Reset x1 · Skill Tree Reset x1 · 2x Mastery for 30 Minutes",
+     "sejak": "2027-01-01T03:00:07.399Z",
+     "endsAt": "2027-01-03T03:00:07.399Z",
+     "resmi": true,
+     "date": "2027-01-01T03:00:07.399Z"
+    }
+   ]
+  },
   "roblox:anime-expeditions": {
    "nama": "Anime Expeditions",
    "slug": "anime-expeditions",
@@ -1136,6 +1237,79 @@
     }
    ]
   },
+  "roblox:skyfront-military-flight-sim": {
+   "nama": "Skyfront: Military Flight Sim",
+   "slug": "skyfront-military-flight-sim",
+   "pemain": 1867,
+   "jenis": "baru",
+   "sejak": "2027-01-01T05:08:34.389Z",
+   "kode": [
+    {
+     "code": "2027",
+     "reward": null,
+     "baru": true,
+     "s": "4db1c84cc6",
+     "putusan": "ok"
+    },
+    {
+     "code": "LOWPASS",
+     "reward": null,
+     "s": "aeb6e63164",
+     "putusan": "ok"
+    },
+    {
+     "code": "SKYFRONT",
+     "reward": null,
+     "s": "c7467ac3bd",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "code": "2027",
+     "reward": "",
+     "denSejak": "2027-01-01T04:38:25.336Z",
+     "firstSeenAt": "2027-01-01T05:02:06.132Z",
+     "lemah": true,
+     "date": "2027-01-01T04:38:25.336Z"
+    }
+   ]
+  },
+  "roblox:the-phone": {
+   "nama": "THE PHONE",
+   "slug": "the-phone",
+   "pemain": 1696,
+   "jenis": "baru",
+   "sejak": "2027-01-01T03:36:58.084Z",
+   "kode": [
+    {
+     "code": "THEPHONE2027",
+     "reward": "An exclusive New Year's chair + An exclusive New Year's title",
+     "endsAt": "2027-01-01T17:00:00Z",
+     "baru": true,
+     "resmi": true,
+     "s": "57800b1cff",
+     "putusan": "ok"
+    },
+    {
+     "code": "10KLIKES",
+     "reward": null,
+     "resmi": true,
+     "s": "4b126d1abf",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "code": "THEPHONE2027",
+     "reward": "An exclusive New Year's chair + An exclusive New Year's title",
+     "sejak": "2026-12-31T21:18:47.604Z",
+     "endsAt": "2027-01-01T17:00:00Z",
+     "resmi": true,
+     "date": "2026-12-31T21:18:47.604Z"
+    }
+   ]
+  },
   "roblox:land-or-die": {
    "nama": "Land or Die",
    "slug": "land-or-die",
@@ -1421,6 +1595,75 @@
     }
    ]
   },
+  "roblox:bus-explorer-indonesia": {
+   "nama": "Bus Explorer Indonesia",
+   "slug": "bus-explorer-indonesia",
+   "pemain": 880,
+   "jenis": "baru",
+   "sejak": "2027-01-01T04:07:22.871Z",
+   "kode": [
+    {
+     "code": "PATCH30",
+     "reward": null,
+     "endsAt": "2027-01-27T16:59:59Z",
+     "baru": true,
+     "resmi": true,
+     "s": "4049269d00",
+     "putusan": "ok"
+    },
+    {
+     "code": "7900LIKE",
+     "reward": null,
+     "endsAt": "2027-01-27T16:59:59Z",
+     "baru": true,
+     "resmi": true,
+     "s": "b148c21cbe",
+     "putusan": "ok"
+    },
+    {
+     "code": "CHRISTMAS26",
+     "reward": null,
+     "endsAt": "2027-01-10T16:59:59Z",
+     "baru": true,
+     "resmi": true,
+     "s": "c59f172734",
+     "putusan": "ok"
+    },
+    {
+     "code": "WELCOME",
+     "reward": "150M RP",
+     "resmi": true,
+     "s": "56454c667e",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "code": "PATCH30",
+     "reward": "",
+     "sejak": "2027-01-01T04:01:55.338Z",
+     "endsAt": "2027-01-27T16:59:59Z",
+     "resmi": true,
+     "date": "2027-01-01T04:01:55.338Z"
+    },
+    {
+     "code": "7900LIKE",
+     "reward": "",
+     "sejak": "2027-01-01T04:01:55.338Z",
+     "endsAt": "2027-01-27T16:59:59Z",
+     "resmi": true,
+     "date": "2027-01-01T04:01:55.338Z"
+    },
+    {
+     "code": "CHRISTMAS26",
+     "reward": "",
+     "sejak": "2027-01-01T04:01:55.338Z",
+     "endsAt": "2027-01-10T16:59:59Z",
+     "resmi": true,
+     "date": "2027-01-01T04:01:55.338Z"
+    }
+   ]
+  },
   "roblox:unread": {
    "nama": "Unread",
    "slug": "unread",
@@ -1692,6 +1935,77 @@
      "firstSeenAt": "2026-12-31T14:32:50.259Z",
      "lemah": true,
      "date": "2026-12-31T14:11:09.394Z"
+    }
+   ]
+  },
+  "roblox:ninja-time": {
+   "nama": "Ninja Time",
+   "slug": "ninja-time",
+   "pemain": 490,
+   "jenis": "baru",
+   "sejak": "2027-01-01T05:08:34.389Z",
+   "kode": [
+    {
+     "code": "HappyNewYearsEve!",
+     "reward": "100 Spins",
+     "baru": true,
+     "s": "94506233a3",
+     "putusan": "ok"
+    },
+    {
+     "code": "TragedyOfShuraku!",
+     "reward": "15 Spins",
+     "s": "8e2fd94c47",
+     "putusan": "ok"
+    },
+    {
+     "code": "RinneganReworkSoon!",
+     "reward": "15 Spins",
+     "s": "0abcd1c43e",
+     "putusan": "ok"
+    },
+    {
+     "code": "OneTailsChakraMode!",
+     "reward": "20 Spins",
+     "s": "1fa0a12141",
+     "putusan": "ok"
+    },
+    {
+     "code": "OneTailsStage2",
+     "reward": "15 Spins",
+     "s": "ca52673dc5",
+     "putusan": "ok"
+    },
+    {
+     "code": "HappyHolidays!",
+     "reward": "25 Spins",
+     "s": "c372109422",
+     "putusan": "ok"
+    },
+    {
+     "code": "Onto2027!",
+     "reward": "25 Spins",
+     "s": "d672a85936",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "game": "ninja-time",
+     "gameName": "Ninja Time",
+     "source": "RoCodes.gg",
+     "sources": [
+      "RoCodes.gg"
+     ],
+     "sourceUrls": {
+      "RoCodes.gg": "https://rocodes.gg/codes/ninja-time"
+     },
+     "code": "HappyNewYearsEve!",
+     "date": "2027-01-01T04:11:23.566Z",
+     "verified": false,
+     "firstSeenAt": "2027-01-01T05:02:06.132Z",
+     "fetchedAt": "2027-01-01T05:02:06.132Z",
+     "reward": "100 Spins"
     }
    ]
   },
@@ -2078,507 +2392,210 @@
     }
    ]
   },
-  "roblox:shinobi-origins": {
-   "nama": "Shinobi Origins",
-   "slug": "shinobi-origins",
-   "pemain": 6529,
+  "mobile:afka": {
+   "nama": "AFK Arena",
+   "slug": "afk-arena",
+   "pemain": 0,
    "jenis": "baru",
-   "sejak": "2027-01-01T03:36:58.084Z",
+   "sejak": "2027-01-01T05:38:52.540Z",
    "kode": [
     {
-     "code": "HAPPYNEWYEAR",
-     "reward": "100 Spins · 1 Hour of 2x Luck · 1 Hour of 2x Drops · Kuromu Chakra x3 · Stat Reset x1 · Skill Tree Reset x1 · 2x Mastery for 30 Minutes",
-     "endsAt": "2027-01-03T03:00:07.399Z",
+     "code": "DON2027classic",
+     "reward": null,
+     "endsAt": "2027-01-30T16:00:00.000Z",
      "baru": true,
-     "resmi": true,
-     "s": "de31688301",
+     "s": "9965eacae1",
      "bukti": {
-      "sumber": [],
+      "sumber": [
+       "Discord resmi"
+      ],
       "resmi": [
        {
-        "asal": "Shinobi Origins #announcements",
-        "waktu": "2027-01-01T03:00:07.399Z",
-        "url": "https://discord.com/channels/1572328438461890660/1572407869205385388/1588391344441786493",
-        "teks": "…and countless achievements. We have so much more planned for the future, and we can't wait to share what's coming next with you!\n\n## 🎁 NEW YEAR GIFT ・ FREE REWARDS!\n\nTo celebrate the new year, we've prepared a special gift for everyone!\n\n🎟️ **REDEEM CODE: `HAPPYNEWYEAR`**\n\n**🎊 YOUR REWARDS:**\n- 🎰 +100 Spins\n- 🍀 +1 Hour of 2x Luck\n- 💰 +1 Hour of 2x Drops\n- 🔮 Kuromu Chakra x3\n- 🔄 Stat Reset x1\n- 🌳 Skill Tree Reset x1\n- ⚡ 2x Mastery for 30 Minutes\n\n**2 DAYS ONLY!**\n\nMake sure to redeem your code and claim everything!\n\nT…"
+        "asal": "AFK Arena #gift-code",
+        "waktu": "2027-01-01T05:23:47.279000+00:00",
+        "url": "https://discord.com/channels/441477431501783060/442959257466568715/1588422185318350991",
+        "teks": "## 💌 Dear Adventurers, as per tradition, we have a special New Year message to all of you from our Producer, Don! \nThank you for being part of Esperia’s journey, here’s a small gift to start the year right!\n\n🎁 Redemption Codes:\nClassic Server: DON2027classic\nCompanions Server: DON2027companions\n\n⏰ Redeem by <t:1801324800:f>. One redemption per ID.\nWe wish you a year full of wonder, victories and countless adventures! 🌟"
        }
       ]
      }
     },
     {
-     "code": "90KLIKES",
-     "reward": "70 spins",
-     "endsAt": "2027-01-02T22:00:21.237Z",
-     "baru": true,
-     "resmi": true,
-     "s": "bc169b121d",
+     "code": "b4kzm2fbvx",
+     "reward": null,
+     "endsAt": "2027-01-19T16:00:00.000Z",
+     "s": "bc14026d00",
      "bukti": {
-      "sumber": [],
+      "sumber": [
+       "Discord resmi",
+       "gameguide",
+       "memuplay"
+      ],
       "resmi": [
        {
-        "asal": "Shinobi Origins #codes",
-        "waktu": "2026-12-31T22:00:21.237Z",
-        "url": "https://discord.com/channels/1572328438461890660/1572445218983383040/1588315905010438176",
-        "teks": "<@&1573915974573232249> \n\n**90KLIKES** - 70 spins\n\n2 days to claim."
-       },
-       {
-        "asal": "Shinobi Origins #codes",
-        "waktu": "2026-12-28T23:10:25.143Z",
-        "url": "https://discord.com/channels/1572328438461890660/1572445218983383040/1587246373873520652",
-        "teks": "<@&1573915974573232249> \n\nWE REACHED 20M VISITS! THANK YOU GUYS ❤️ \n\n**20MVISITS**\n\n3 HOUR 2X DROP:\n\n2 DAYS TO CLAIM. \n\n**Next Meta: 30MVISITS / 1MFAVORITES / 90KLIKES**"
+        "asal": "AFK Arena #gift-code",
+        "waktu": "2026-12-25T06:06:22.644000+00:00",
+        "url": "https://discord.com/channels/441477431501783060/442959257466568715/1585897285525438465",
+        "teks": "## 🎄 Merry Christmas, Adventurers! 🎄\nEsperia is covered in snow, and Selene has a little gift waiting under the tree for you ✨\n\n🎁 CLASSIC: b4kzm2fbvx\n🎁 COMPANIONS: b46d96xhmq\n\nValidity period: <t:1797696000:f> - <t:1800374400:f>\nThank you for spending another year with us. Wishing you a cozy holiday and lucky summons! ❄️"
        }
       ]
      }
     },
     {
-     "code": "700KVISITS",
-     "reward": "50 SPINS + 2X LUCK 30 MINS + 1 Hour 2x drop (yes 30 min added to you guys) + Kuromu Chakra + 15K CANDY CANES",
-     "resmi": true,
-     "s": "56e847be4e",
-     "putusan": "ok"
-    },
-    {
-     "code": "100KMEMBERS",
-     "reward": "100 Spins + 15 Min of 2x Luck + 15 Min of 2x Drops + 10,000 Candy Canes",
-     "resmi": true,
-     "s": "d6ce82bd0c",
-     "putusan": "ok"
-    },
-    {
-     "code": "CANDYSHUTDOWN",
-     "reward": "30 Spins + 15 Min 2x Drop + 15K Candy + 1 Stat reset",
-     "resmi": true,
-     "s": "d93c8175a7",
-     "putusan": "ok"
-    },
-    {
-     "code": "SNOWY",
-     "reward": "1x Skill Tree Reset + 1x Stat Reset (your points) + 25,000 Candy Canes",
-     "resmi": true,
-     "s": "63dabde8a2",
-     "putusan": "ok"
-    },
-    {
-     "code": "MERRYCHRISTMAS",
-     "reward": "100 SPINS + 15 MIN 2X LUCK",
-     "resmi": true,
-     "s": "7769d59599",
-     "putusan": "ok"
-    },
-    {
-     "code": "SNOWNOW",
-     "reward": "30 SPINS",
-     "resmi": true,
-     "s": "bb6293875b",
-     "putusan": "ok"
-    },
-    {
-     "code": "ICEKINGANDSANTA",
-     "reward": "2X DROP - 3 HOURS",
-     "resmi": true,
-     "s": "f57d697983",
-     "putusan": "ok"
-    },
-    {
-     "code": "LOVEYALL",
-     "reward": "2X XP 20 MINUTES",
-     "resmi": true,
-     "s": "fe16788759",
-     "putusan": "ok"
+     "code": "goafkxdanmachi",
+     "reward": null,
+     "endsAt": "2027-01-13T23:59:00.000Z",
+     "s": "bcf4c16358",
+     "bukti": {
+      "sumber": [
+       "Discord resmi",
+       "gameguide",
+       "memuplay"
+      ],
+      "resmi": [
+       {
+        "asal": "AFK Arena #gift-code",
+        "waktu": "2026-12-22T16:21:03.404000+00:00",
+        "url": "https://discord.com/channels/441477431501783060/442959257466568715/1584963589389688846",
+        "teks": "## [AFK Arena × Is It Wrong to Try to Pick Up Girls in a Dungeon? V] is finally here! 🔥\nHere's a gift code to celebrate together:\nClassic: goafkxdanmachi\nCompanions：afkxdanmachigo"
+       }
+      ]
+     }
     }
    ],
    "titip": [
     {
-     "code": "90KLIKES",
-     "reward": "70 spins",
-     "sejak": "2026-12-31T22:00:21.237Z",
-     "endsAt": "2027-01-02T22:00:21.237Z",
-     "resmi": true,
-     "date": "2026-12-31T22:00:21.237Z"
-    },
-    {
-     "code": "HAPPYNEWYEAR",
-     "reward": "100 Spins · 1 Hour of 2x Luck · 1 Hour of 2x Drops · Kuromu Chakra x3 · Stat Reset x1 · Skill Tree Reset x1 · 2x Mastery for 30 Minutes",
-     "sejak": "2027-01-01T03:00:07.399Z",
-     "endsAt": "2027-01-03T03:00:07.399Z",
-     "resmi": true,
-     "date": "2027-01-01T03:00:07.399Z"
+     "code": "DON2027classic",
+     "game": "afka",
+     "gameName": "AFK Arena",
+     "reward": "",
+     "endsAt": "2027-01-30T16:00:00.000Z"
     }
    ]
   },
-  "roblox:skyfront-military-flight-sim": {
-   "nama": "Skyfront: Military Flight Sim",
-   "slug": "skyfront-military-flight-sim",
-   "pemain": 1867,
+  "mobile:afkac": {
+   "nama": "AFK Arena: Companions",
+   "slug": "afk-arena-companions",
+   "pemain": 0,
    "jenis": "baru",
-   "sejak": "2027-01-01T05:08:34.389Z",
+   "sejak": "2027-01-01T05:38:52.540Z",
    "kode": [
     {
-     "code": "2027",
+     "code": "DON2027companions",
      "reward": null,
+     "endsAt": "2027-01-30T16:00:00.000Z",
      "baru": true,
-     "s": "4db1c84cc6",
+     "s": "c0b0defb10",
      "bukti": {
       "sumber": [
-       "Roblox Den"
+       "Discord resmi"
       ],
       "resmi": []
      }
     },
     {
-     "code": "XMAS",
-     "reward": "$20,000 + 500 XP",
-     "resmi": true,
-     "s": "bb5ae9300b",
-     "putusan": "tahan"
-    },
-    {
-     "code": "NUKE",
-     "reward": "$20,000 + 500 XP",
-     "resmi": true,
-     "s": "01c079138e",
-     "putusan": "tahan"
-    },
-    {
-     "code": "LOWPASS",
+     "code": "b46d96xhmq",
      "reward": null,
-     "s": "aeb6e63164",
-     "putusan": "ok"
+     "endsAt": "2027-01-19T16:00:00.000Z",
+     "s": "771b352cc1",
+     "bukti": {
+      "sumber": [
+       "Discord resmi",
+       "gameguide",
+       "memuplay"
+      ],
+      "resmi": []
+     }
     },
     {
-     "code": "SKYFRONT",
+     "code": "afkxdanmachigo",
      "reward": null,
-     "s": "c7467ac3bd",
-     "putusan": "ok"
+     "endsAt": "2027-01-13T23:59:00.000Z",
+     "s": "14b17821e1",
+     "bukti": {
+      "sumber": [
+       "Discord resmi",
+       "gameguide",
+       "memuplay"
+      ],
+      "resmi": []
+     }
     }
    ],
    "titip": [
     {
-     "code": "2027",
+     "code": "DON2027companions",
+     "game": "afkac",
+     "gameName": "AFK Arena: Companions",
      "reward": "",
-     "denSejak": "2027-01-01T04:38:25.336Z",
-     "firstSeenAt": "2027-01-01T05:02:06.132Z",
-     "lemah": true,
-     "date": "2027-01-01T04:38:25.336Z"
+     "endsAt": "2027-01-30T16:00:00.000Z"
     }
    ]
   },
-  "roblox:the-phone": {
-   "nama": "THE PHONE",
-   "slug": "the-phone",
-   "pemain": 1696,
+  "roblox:survive-dr-doom": {
+   "nama": "Survive Dr Doom",
+   "slug": "survive-dr-doom",
+   "pemain": 2193,
    "jenis": "baru",
-   "sejak": "2027-01-01T03:36:58.084Z",
+   "sejak": "2027-01-01T05:38:52.540Z",
    "kode": [
     {
-     "code": "THEPHONE2027",
-     "reward": "An exclusive New Year's chair + An exclusive New Year's title",
-     "endsAt": "2027-01-01T17:00:00Z",
+     "code": "20KLIKES",
+     "reward": "3 Lucky Spins",
      "baru": true,
      "resmi": true,
-     "s": "57800b1cff",
+     "s": "f8a7e82e12",
      "bukti": {
       "sumber": [],
       "resmi": [
        {
-        "asal": "Zynapse Studio #updates",
-        "waktu": "2026-12-31T21:18:47.604Z",
-        "url": "https://discord.com/channels/1531160030081191958/1569614313881341963/1588305445955576001",
-        "teks": "…and kick off **SEASON 2 OF THE PHONE!**\n\nExpect:\n- **ADMIN ABUSE** – You already know what time it is. 😈 \n- **2027 COUNTDOWN** – Celebrate the New Year with the community.\n- **SEASON 2 CELEBRATION** – A brand-new year and a new season!\n\n**🎁 NEW YEAR CODE: `THEPHONE2027`**\n\nWe're dropping an exclusive code to celebrate the occasion!\n\nRedeem `THEPHONE2027` for:\n- An exclusive New Year's chair\n- An exclusive New Year's title\n\n**IMPORTANT:** This code will ONLY be active for 12 HOURS!\n\n**Code availability:**\nDecember 31 – 11:00…\n[batas waktu/kuota di pesan yang sama] Once the time is up, the code expires so make sure you claim your rewards before they're gone!"
+        "asal": "Survive Dr. Doom #codes",
+        "waktu": "2027-01-01T05:20:49.546Z",
+        "url": "https://discord.com/channels/1579728667465224235/1579749191628882000/1588426753372586029",
+        "teks": "<@&1579747315252592731> 🎉 We hit **20,000 likes**! New code: **`20KLIKES`** — 3 Lucky Spins\n🔑 ACTIVE CODES\n**`ODINBROTHERS`** — $5,000 Cash • 2 Lucky Spins • 10 Class Spins • 1 Daily Spin\n*ends <t:1798916400:R>*\n\n**`UPDATE6-15MIN`** — $5,000 Cash • 3 Lucky Spins • 15 Class Spins • 2 Daily Spins\n*stay 15 min in one server, ends <t…"
        }
       ]
      }
     },
     {
-     "code": "10KLIKES",
-     "reward": null,
-     "resmi": true,
-     "s": "4b126d1abf",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "Zynapse Studio (jawaban pemilik server) (dimasukkan manual)",
-        "waktu": "2026-12-13T21:50:00Z",
-        "teks": "10KLIKES Is the only active code at the moment, you can find it in lobby"
-       },
-       {
-        "asal": "Zynapse Studio (jawaban pemilik server) (dimasukkan manual, kodenya ditandai mati)",
-        "waktu": "2026-12-13T21:50:00Z",
-        "teks": "10KLIKES Is the only active code at the moment"
-       }
-      ]
-     }
-    }
-   ],
-   "titip": [
-    {
-     "code": "THEPHONE2027",
-     "reward": "An exclusive New Year's chair + An exclusive New Year's title",
-     "sejak": "2026-12-31T21:18:47.604Z",
-     "endsAt": "2027-01-01T17:00:00Z",
-     "resmi": true,
-     "date": "2026-12-31T21:18:47.604Z"
-    }
-   ]
-  },
-  "roblox:bus-explorer-indonesia": {
-   "nama": "Bus Explorer Indonesia",
-   "slug": "bus-explorer-indonesia",
-   "pemain": 880,
-   "jenis": "baru",
-   "sejak": "2027-01-01T04:07:22.871Z",
-   "kode": [
-    {
-     "code": "PATCH30",
-     "reward": null,
-     "endsAt": "2027-01-27T16:59:59Z",
+     "code": "19KLIKES",
+     "reward": "3 Lucky Spins",
      "baru": true,
      "resmi": true,
-     "s": "4049269d00",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "Bus Explorer Indonesia (deskripsi game di Roblox) (dimasukkan manual)",
-        "waktu": "2027-01-01T04:01:55.338Z",
-        "teks": "Redeem Code :\n- WELCOME\n- PATCH30 (Expired 27/01/2027)\n- 7900LIKE (Expired 27/01/2027)\n- CHRISTMAS26 (Expired 10/01/2027)"
-       },
-       {
-        "asal": "deskripsi game di Roblox",
-        "teks": "Welcome to Bus Explorer Indonesia!\nBecome a bus driver, purchase your own vehicles, build and customize your bus, explore cities across Indonesia, and much more.\n\nRedeem Code : \n- WELCOME \n- PATCH30 (Expired 27/01/2027)\n- 7900LIKE (Expired 27/01/2027)\n- CHRISTMAS26 (Expired 10/01/2027)\n\nChangelog\nv 1.4\n- Added CHRISTMAS EVENT (IN CENTRAL JAVA)\n- Added new bus\n- Added new livery\n\nThe game is still in development. If you find a bug, please report them in o…"
-       }
-      ]
-     }
-    },
-    {
-     "code": "7900LIKE",
-     "reward": null,
-     "endsAt": "2027-01-27T16:59:59Z",
-     "baru": true,
-     "resmi": true,
-     "s": "b148c21cbe",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "Bus Explorer Indonesia (deskripsi game di Roblox) (dimasukkan manual)",
-        "waktu": "2027-01-01T04:01:55.338Z",
-        "teks": "Redeem Code :\n- WELCOME\n- PATCH30 (Expired 27/01/2027)\n- 7900LIKE (Expired 27/01/2027)\n- CHRISTMAS26 (Expired 10/01/2027)"
-       },
-       {
-        "asal": "deskripsi game di Roblox",
-        "teks": "Welcome to Bus Explorer Indonesia!\nBecome a bus driver, purchase your own vehicles, build and customize your bus, explore cities across Indonesia, and much more.\n\nRedeem Code : \n- WELCOME \n- PATCH30 (Expired 27/01/2027)\n- 7900LIKE (Expired 27/01/2027)\n- CHRISTMAS26 (Expired 10/01/2027)\n\nChangelog\nv 1.4\n- Added CHRISTMAS EVENT (IN CENTRAL JAVA)\n- Added new bus\n- Added new livery\n\nThe game is still in development. If you find a bug, please report them in our community group."
-       }
-      ]
-     }
-    },
-    {
-     "code": "CHRISTMAS26",
-     "reward": null,
-     "endsAt": "2027-01-10T16:59:59Z",
-     "baru": true,
-     "resmi": true,
-     "s": "c59f172734",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "Bus Explorer Indonesia (deskripsi game di Roblox) (dimasukkan manual)",
-        "waktu": "2027-01-01T04:01:55.338Z",
-        "teks": "Redeem Code :\n- WELCOME\n- PATCH30 (Expired 27/01/2027)\n- 7900LIKE (Expired 27/01/2027)\n- CHRISTMAS26 (Expired 10/01/2027)"
-       },
-       {
-        "asal": "deskripsi game di Roblox",
-        "teks": "Welcome to Bus Explorer Indonesia!\nBecome a bus driver, purchase your own vehicles, build and customize your bus, explore cities across Indonesia, and much more.\n\nRedeem Code : \n- WELCOME \n- PATCH30 (Expired 27/01/2027)\n- 7900LIKE (Expired 27/01/2027)\n- CHRISTMAS26 (Expired 10/01/2027)\n\nChangelog\nv 1.4\n- Added CHRISTMAS EVENT (IN CENTRAL JAVA)\n- Added new bus\n- Added new livery\n\nThe game is still in development. If you find a bug, please report them in our community group."
-       }
-      ]
-     }
-    },
-    {
-     "code": "WELCOME",
-     "reward": "150M RP",
-     "resmi": true,
-     "s": "56454c667e",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "150M RP",
-      "resmi": [
-       {
-        "asal": "Bus Explorer Indonesia (deskripsi game di Roblox) (dimasukkan manual)",
-        "waktu": "2027-01-01T04:01:55.338Z",
-        "teks": "Redeem Code :\n- WELCOME\n- PATCH30 (Expired 27/01/2027)\n- 7900LIKE (Expired 27/01/2027)\n- CHRISTMAS26 (Expired 10/01/2027)"
-       },
-       {
-        "asal": "deskripsi game di Roblox",
-        "teks": "Welcome to Bus Explorer Indonesia!\nBecome a bus driver, purchase your own vehicles, build and customize your bus, explore cities across Indonesia, and much more.\n\nRedeem Code : \n- WELCOME \n- PATCH30 (Expired 27/01/2027)\n- 7900LIKE (Expired 27/01/2027)\n- CHRISTMAS26 (…"
-       }
-      ]
-     }
-    },
-    {
-     "code": "PATCH29",
-     "reward": "150M RP",
-     "s": "c61d38d4b4",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "150M RP",
-      "resmi": []
-     }
-    },
-    {
-     "code": "7400LIKE",
-     "reward": "200M RP",
-     "s": "caa192e537",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "200M RP",
-      "resmi": []
-     }
-    }
-   ],
-   "titip": [
-    {
-     "code": "PATCH30",
-     "reward": "",
-     "sejak": "2027-01-01T04:01:55.338Z",
-     "endsAt": "2027-01-27T16:59:59Z",
-     "resmi": true,
-     "date": "2027-01-01T04:01:55.338Z"
-    },
-    {
-     "code": "7900LIKE",
-     "reward": "",
-     "sejak": "2027-01-01T04:01:55.338Z",
-     "endsAt": "2027-01-27T16:59:59Z",
-     "resmi": true,
-     "date": "2027-01-01T04:01:55.338Z"
-    },
-    {
-     "code": "CHRISTMAS26",
-     "reward": "",
-     "sejak": "2027-01-01T04:01:55.338Z",
-     "endsAt": "2027-01-10T16:59:59Z",
-     "resmi": true,
-     "date": "2027-01-01T04:01:55.338Z"
-    }
-   ]
-  },
-  "roblox:ninja-time": {
-   "nama": "Ninja Time",
-   "slug": "ninja-time",
-   "pemain": 490,
-   "jenis": "baru",
-   "sejak": "2027-01-01T05:08:34.389Z",
-   "kode": [
-    {
-     "code": "HappyNewYearsEve!",
-     "reward": "100 Spins",
-     "baru": true,
-     "s": "94506233a3",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg"
-      ],
-      "hadiahSumber": "100 Spins",
-      "resmi": []
-     }
-    },
-    {
-     "code": "TragedyOfShuraku!",
-     "reward": "15 Spins",
-     "s": "8e2fd94c47",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg"
-      ],
-      "hadiahSumber": "15 Spins",
-      "resmi": []
-     }
-    },
-    {
-     "code": "RinneganReworkSoon!",
-     "reward": "15 Spins",
-     "s": "0abcd1c43e",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg"
-      ],
-      "hadiahSumber": "15 Spins",
-      "resmi": []
-     }
-    },
-    {
-     "code": "OneTailsChakraMode!",
-     "reward": "20 Spins",
-     "s": "1fa0a12141",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg"
-      ],
-      "hadiahSumber": "20 Spins",
-      "resmi": []
-     }
-    },
-    {
-     "code": "OneTailsStage2",
-     "reward": "15 Spins",
-     "s": "ca52673dc5",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg"
-      ],
-      "hadiahSumber": "15 Spins",
-      "resmi": []
-     }
-    },
-    {
-     "code": "500KMilestoneAchieved",
-     "reward": "25 Spins",
-     "s": "79ceb83ceb",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg"
-      ],
-      "hadiahSumber": "25 Spins",
-      "resmi": []
-     }
-    },
-    {
-     "code": "HappyHolidays!",
-     "reward": "25 Spins",
-     "s": "c372109422",
+     "s": "864ee9523b",
      "putusan": "ok"
     },
     {
-     "code": "Onto2027!",
-     "reward": "25 Spins",
-     "s": "d672a85936",
+     "code": "ODINBROTHERS",
+     "reward": "$5,000 Cash + 2 Lucky Spins + 10 Class Spins + 1 Daily Spin",
+     "endsAt": "2027-01-02T19:00:00.000Z",
+     "resmi": true,
+     "s": "ccd3b56193",
+     "putusan": "ok"
+    },
+    {
+     "code": "UPDATE6-15MIN",
+     "reward": "$5,000 Cash + 3 Lucky Spins + 15 Class Spins + 2 Daily Spins",
+     "endsAt": "2027-01-02T19:00:00.000Z",
+     "resmi": true,
+     "s": "71b8926dc9",
      "putusan": "ok"
     }
    ],
    "titip": [
     {
-     "game": "ninja-time",
-     "gameName": "Ninja Time",
-     "source": "RoCodes.gg",
-     "sources": [
-      "RoCodes.gg"
-     ],
-     "sourceUrls": {
-      "RoCodes.gg": "https://rocodes.gg/codes/ninja-time"
-     },
-     "code": "HappyNewYearsEve!",
-     "date": "2027-01-01T04:11:23.566Z",
-     "verified": false,
-     "firstSeenAt": "2027-01-01T05:02:06.132Z",
-     "fetchedAt": "2027-01-01T05:02:06.132Z",
-     "reward": "100 Spins"
+     "code": "19KLIKES",
+     "reward": "3 Lucky Spins",
+     "denSejak": "2026-12-31T12:07:31.110Z",
+     "firstSeenAt": "2026-12-31T13:02:03.223Z",
+     "resmi": true,
+     "date": "2026-12-31T02:44:32.968Z"
+    },
+    {
+     "code": "20KLIKES",
+     "reward": "3 Lucky Spins",
+     "sejak": "2027-01-01T05:20:49.546Z",
+     "resmi": true,
+     "date": "2027-01-01T05:20:49.546Z"
     }
    ]
   }

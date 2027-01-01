@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T05:17:55.316Z",
+ "updatedAt": "2027-01-01T05:38:11.380Z",
  "v": 1,
  "versi": 1,
  "temuan": [
@@ -122,11 +122,33 @@
      "alasan": "Catatan bilang update Tahun Baru belum ada jamnya, sekarang developer menyebut sekitar jam 8 sampai 10 malam EST tanggal 1 Januari."
     }
    ]
+  },
+  {
+   "id": "1588425120953663580",
+   "game": "the-phone",
+   "waktu": "2027-01-01T05:10:42.418Z",
+   "url": "https://discord.com/channels/1531160030081191958/1569594057108226089/1588424206893187267",
+   "poin": [
+    {
+     "no": "mendatang1",
+     "bagian": "Yang akan datang",
+     "teks": "Season 2 dan kode 12 jam, mulai 1 Januari pukul 12.00 WIB — Kode THEPHONE2027 cuma bisa ditukar sejak jam itu sampai 2 Januari pukul 00.00 WIB. Hadiahnya kursi dan judul khusus Tahun Baru.",
+     "jenis": "berubah",
+     "kutipan": "The update will still be out 1 January 2027 06:00 UTC",
+     "alasan": "Catatan bilang Season 2 dan kode mulai 1 Januari pukul 12.00 WIB, tapi pengumuman ini menyebut update keluar 06:00 UTC, yaitu 13.00 WIB."
+    },
+    {
+     "no": "ditolak",
+     "bagian": "Kalau kodenya ditolak",
+     "teks": "THEPHONE2027 cuma berlaku 12 jam, dari 1 Januari pukul 12.00 WIB sampai 2 Januari pukul 00.00 WIB. Untuk kode yang lebih lama, pemilik server menulis pada pertengahan Desember bahwa 10KLIKES satu-satunya yang masih bisa dipakai, jadi 8KLIKES, 4KLIKES, 3KLIKES, dan BLACKFRIDAY sudah mati.",
+     "jenis": "berubah",
+     "kutipan": "everyone will still get the code and update at Midnight CST",
+     "alasan": "Catatan bilang kode THEPHONE2027 mulai 1 Januari pukul 12.00 WIB, sedangkan pengumuman ini menyebut kode dibagikan tengah malam CST, yaitu 13.00 WIB."
+    }
+   ]
   }
  ],
  "dibaca": {
-  "1585168081397874901": "dac288a54f6a",
-  "1585167947532476429": "c3cd92b33f7b",
   "1585185481644179487": "f8fc6101100e",
   "1585188157727711364": "09cac1cf10d8",
   "1585204459670343681": "f908473491d1",
@@ -1238,6 +1260,10 @@
   "1588422509152178421": "6a160ed7b0a7",
   "1588422760462287012": "effbaf996667",
   "1588422284496871446": "a6e2e7c761de",
-  "1588421926064492655": "c7c04212938d"
+  "1588421926064492655": "c7c04212938d",
+  "1588427498838949990": "b00a0b03c58a",
+  "1588424801977110662": "1fd6c47864bc",
+  "1588428545158549646": "5cfd7d29ad03",
+  "1588425120953663580": "12143a406e80"
  }
 }

@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T05:12:38.730Z",
+ "updatedAt": "2027-01-01T05:32:35.251Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -31,18 +31,18 @@
   "1583072703068373043": "1588230109809352868",
   "1583100724567609525": "1584285119391338707",
   "1583708059933614231": "1588230708323950674",
-  "1583710403215630387": "1588419619272527946",
+  "1583710403215630387": "1588424801977110662",
   "1583839939781599292": "1588250400103071879",
   "1584088213268594859": "1588201173624819847",
-  "1584114733475438642": "1588422760462287012",
+  "1584114733475438642": "1588428545158549646",
   "1584467313623699549": "1588262449948131383",
   "1584487925129805874": "1588415372602777754",
   "1584636479571886150": "1588378232355299471",
-  "1584951581517021235": "1588411350584135834",
+  "1584951581517021235": "1588427693316378779",
   "1585613661584494734": "1588311497732259973",
   "1585708586577952921": "1588249268123205804",
   "1586003492919709857": "1588139930901684319",
-  "1587042077743775836": "1588422509152178421",
+  "1587042077743775836": "1588427498838949990",
   "1587800388726427859": "1588133348067246121"
  },
  "pesan": [
@@ -2204,64 +2204,6 @@
    "kandidat": [],
    "cuplikan": "Use code CHRISTMAS (active today only) for 500 coins. Thank you all for playing! We have really good updates on the way. Ragdoll Weekend League starts on Saturday 👀",
    "ai": true
-  },
-  {
-   "id": "1585958958810792089",
-   "waktu": "2026-12-25T09:54:41.473000+00:00",
-   "jenis": "follow",
-   "game": "escape-huss-valley",
-   "platform": "roblox",
-   "server": "Huss Valley #📢│announcements",
-   "kandidat": []
-  },
-  {
-   "id": "1585958998820134975",
-   "waktu": "2026-12-25T09:54:51.012000+00:00",
-   "jenis": "follow",
-   "game": "escape-huss-valley",
-   "platform": "roblox",
-   "server": "Huss Valley #📣│sub-announcements",
-   "kandidat": []
-  },
-  {
-   "id": "1585959064410792008",
-   "waktu": "2026-12-25T09:55:06.650000+00:00",
-   "jenis": "follow",
-   "game": "escape-huss-valley",
-   "platform": "roblox",
-   "server": "Huss Valley #🛠│game-updates",
-   "kandidat": []
-  },
-  {
-   "id": "1585960596405489725",
-   "waktu": "2026-12-25T10:00:16.558Z",
-   "game": "mechanic-legends-wffi",
-   "platform": "roblox",
-   "server": "Mechanic Legends",
-   "url": "https://discord.com/channels/1491314257126756352/1502177517770117251/1585960364258885643",
-   "channelAsal": "Mechanic Legends #announcements",
-   "kode": [],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "# **Merry Christmas!** @everyone 🧑‍🎄 - The Takumi Tenrai Circuit is available for a **LIMITED TIME** in the exclusive shop - This is a holiday special, don't miss out! 🎁 - Get your cash ready for the Christmas Exclusive Auction this <t:1798333200:F> this auction will be full o",
-   "ai": true
-  },
-  {
-   "id": "1585960664810135696",
-   "waktu": "2026-12-25T10:00:43.364Z",
-   "game": "r1999",
-   "platform": "mobile",
-   "server": "Reverse: 1999",
-   "url": "https://discord.com/channels/928141101846650890/1130791835606982686/1585960476691533919",
-   "channelAsal": "Reverse: 1999 #twitter-feed",
-   "kode": [],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "<@&1132507262020227103> Hey Timekeeper! New tweet has been posted on the Pirate Radio board. Please check it out! [Tweeted](https://twitter.com/Reverse1999_GL/status/2136401568400646478) Capture a Caramel Christmas | Snap & Share Giveaway Just 1 day away for the caramel sweetness",
-   "ai": true,
-   "dihapus": true
   },
   {
    "id": "1585961532909686886",
@@ -22177,7 +22119,8 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "<@&1132507262020227103> Hey Timekeeper! New tweet has been posted on the Pirate Radio board. Please check it out! [Tweeted](https://twitter.com/Reverse1999_GL/status/2138862792530854377) A Wish in Winter's Verse | New Year Special A page turns anew, where tender wish lie— May bri",
-   "ai": true
+   "ai": true,
+   "dihapus": true
   },
   {
    "id": "1588422284496871446",
@@ -22202,74 +22145,13 @@
    "server": "AFK Arena",
    "url": "https://discord.com/channels/441477431501783060/442959257466568715/1588422185318350991",
    "channelAsal": "AFK Arena #gift-code",
-   "kode": [
-    {
-     "code": "DON2027classic",
-     "reward": null,
-     "endsAt": "2027-01-30T16:00:00.000Z"
-    },
-    {
-     "code": "DON2027companions",
-     "reward": null,
-     "endsAt": "2027-01-30T16:00:00.000Z"
-    }
-   ],
-   "gambar": 4,
+   "kode": [],
    "kanal": "1584114733475438642",
    "masuk": "forward",
-   "sebab": "server AFK Arena menaungi beberapa game dan pesan ini menyebut lebih dari satu",
    "kandidat": [],
    "cuplikan": "## 💌 Dear Adventurers, as per tradition, we have a special New Year message to all of you from our Producer, Don! Thank you for being part of Esperia’s journey, here’s a small gift to start the year right! 🎁 Redemption Codes: Classic Server: DON2027classic Companions Server: DO",
    "ai": true,
-   "gambarSejak": "2027-01-01T05:12:38.685Z",
-   "ocr": {
-    "selesai": true,
-    "versi": 2,
-    "waktu": "2027-01-01T05:19:18.476Z",
-    "gambar": 4,
-    "jejak": [
-     "ARENA",
-     "2026",
-     "7 YEARS",
-     "+TOGETHER",
-     "+ Letter from Don +",
-     "Dear Adventurers:",
-     "It's hard to believe it's already the end of another year.",
-     "Writing to you around this time has become one of my",
-     "most meaningful annual rituals.",
-     "In last year's letter,I talked about keeping things fresh.",
-     "This year, we tried quite a few new ideas.",
-     "JALOK",
-     "ARENA",
-     "This year, we tried quite a few new ideas. For example,",
-     "we introduced new mechanics toIllusoryJourney and",
-     "Abyssal Expedition on Classic, while Companions",
-     "introduced guild activities such as Great Pursuit and",
-     "Voyage of Secrets.",
-     "Butas AFK Arena offers more ways to play, we've also",
-     "been thinking about how to keep things fresh without",
-     "adding to yourburden.Often, that sense of discovery",
-     "you're looking for can comefrom the heroes and modes",
-     "you already know so well.",
-     "This is why we introduced Faction Hunt:",
-     "We've been delighted to see you experimenting with",
-     "formations for Four Faction heroes again",
-     "01",
-     "As for the Cursed Realm boss changes you mentioned in",
-     "player interviews, we're considering how to balance your",
-     "existing investment inhero development with the fun of",
-     "new challenges.",
-     "Thisyear, wereceivedmany suggestions throughour",
-     "monthly FAQ and player interviews. These helped us make",
-     "steady improvements to shop offerings, daily activities,",
-     "access to hero development resources, and social",
-     "features. Of course, we didn't get everything right. After",
-     "the Guild Camp renovation, for example, some daily tasks",
-     "actually became more cumbersome, sowepromptly",
-     "adjusted them based on your feedback.",
-     "+ 02 +"
-    ]
-   }
+   "dihapus": true
   },
   {
    "id": "1588422509152178421",
@@ -22290,7 +22172,7 @@
    "platform": "mobile",
    "server": "AFK Arena",
    "url": "https://discord.com/channels/441477431501783060/1297847339347607613/1588422200220848210",
-   "channelAsal": null,
+   "channelAsal": "AFK Arena #hero-profile",
    "kode": [],
    "kanal": "1584114733475438642",
    "masuk": "forward",
@@ -22311,6 +22193,139 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "https://twitter.com/NIKKE_en/status/2138863704360010228 【GODDESS OF VICTORY: NIKKE Producer's New Year Greetings 2027】 As 2026 comes to a close, NIKKE enters its fifth year 🎉 Director Yoo HyungSuk and the Dev team have prepared a special New Year's message for all Commanders ✨ I",
+   "ai": true,
+   "dihapus": true
+  },
+  {
+   "id": "1588424801977110662",
+   "waktu": "2027-01-01T05:13:04.297000+00:00",
+   "game": "r1999",
+   "platform": "mobile",
+   "server": "Reverse: 1999",
+   "url": "https://discord.com/channels/928141101846650890/1130791835606982686/1588421784296886323",
+   "channelAsal": "Reverse: 1999 #twitter-feed",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "@Radio News Hey Timekeeper! New tweet has been posted on the Pirate Radio board. Please check it out! [Tweeted](https://twitter.com/Reverse1999_GL/status/2138862792530854377) A Wish in Winter's Verse | New Year Special A page turns anew, where tender wish lie— May brighter days g"
+  },
+  {
+   "id": "1588425120953663580",
+   "waktu": "2027-01-01T05:10:42.418Z",
+   "game": "the-phone",
+   "platform": "roblox",
+   "server": "Zynapse Studio",
+   "url": "https://discord.com/channels/1531160030081191958/1569594057108226089/1588424206893187267",
+   "channelAsal": "Zynapse Studio #announcements",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "Hi! @everyone The update will still be out <t:1798783200:f> !! Unfortunately I am having to cancel the admin abuse event due to last minute issues with the game, But everyone will still get the code and update at Midnight CST !!!",
+   "ai": true
+  },
+  {
+   "id": "1588427487363342601",
+   "waktu": "2027-01-01T05:23:44.543000+00:00",
+   "game": "gov",
+   "platform": "mobile",
+   "server": "NIKKE",
+   "url": "https://discord.com/channels/946719263866101821/946719766758973460/1588422723795943446",
+   "channelAsal": "NIKKE #game-news",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "https://twitter.com/NIKKE_en/status/2138863704360010228 【GODDESS OF VICTORY: NIKKE Producer's New Year Greetings 2027】 As 2026 comes to a close, NIKKE enters its fifth year 🎉 Director Yoo HyungSuk and the Dev team have prepared a special New Year's message for all Commanders ✨ I"
+  },
+  {
+   "id": "1588427498838949990",
+   "waktu": "2027-01-01T05:23:47.279000+00:00",
+   "game": "afka",
+   "platform": "mobile",
+   "server": "AFK Arena",
+   "url": "https://discord.com/channels/441477431501783060/442959257466568715/1588422185318350991",
+   "channelAsal": "AFK Arena #gift-code",
+   "kode": [
+    {
+     "code": "DON2027classic",
+     "reward": null,
+     "endsAt": "2027-01-30T16:00:00.000Z"
+    },
+    {
+     "code": "DON2027companions",
+     "reward": null,
+     "endsAt": "2027-01-30T16:00:00.000Z",
+     "game": "afkac"
+    }
+   ],
+   "gambar": 4,
+   "kanal": "1587042077743775836",
+   "kandidat": [],
+   "cuplikan": "## 💌 Dear Adventurers, as per tradition, we have a special New Year message to all of you from our Producer, Don! Thank you for being part of Esperia’s journey, here’s a small gift to start the year right! 🎁 Redemption Codes: Classic Server: DON2027classic Companions Server: DO",
+   "ai": true,
+   "gambarSejak": "2027-01-01T05:32:35.212Z"
+  },
+  {
+   "id": "1588427693316378779",
+   "waktu": "2027-01-01T05:24:33.646000+00:00",
+   "game": "gov",
+   "platform": "mobile",
+   "server": "NIKKE",
+   "url": "https://discord.com/channels/946719263866101821/946719766758973460/1588422728073871520",
+   "channelAsal": "NIKKE #game-news",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "[▻](https://video.twimg.com/amplify_video/2138846398774992896/vid/avc1/1920x1080/Vg7iuJnY4ygUypai.mp4)"
+  },
+  {
+   "id": "1588428545158549646",
+   "waktu": "2027-01-01T05:20:49.546Z",
+   "game": "survive-dr-doom",
+   "platform": "roblox",
+   "server": "Survive Dr. Doom",
+   "url": "https://discord.com/channels/1579728667465224235/1579749191628882000/1588426753372586029",
+   "channelAsal": "Survive Dr. Doom #codes",
+   "kode": [
+    {
+     "code": "20KLIKES",
+     "reward": "3 Lucky Spins",
+     "endsAt": null
+    },
+    {
+     "code": "ODINBROTHERS",
+     "reward": "$5,000 Cash + 2 Lucky Spins + 10 Class Spins + 1 Daily Spin",
+     "endsAt": "2027-01-02T19:00:00.000Z"
+    },
+    {
+     "code": "UPDATE6-15MIN",
+     "reward": "$5,000 Cash + 3 Lucky Spins + 15 Class Spins + 2 Daily Spins",
+     "endsAt": null
+    },
+    {
+     "code": "19KLIKES",
+     "reward": "3 Lucky Spins",
+     "endsAt": null
+    }
+   ],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [
+    {
+     "kode": "20KLIKES",
+     "status": "baru"
+    },
+    {
+     "kode": "ODINBROTHERS",
+     "status": "aktif"
+    },
+    {
+     "kode": "UPDATE6-15MIN",
+     "status": "aktif"
+    },
+    {
+     "kode": "19KLIKES",
+     "status": "aktif"
+    }
+   ],
+   "cuplikan": "<@&1579747315252592731> 🎉 We hit **20,000 likes**! New code: **`20KLIKES`** — 3 Lucky Spins 🔑 ACTIVE CODES **`ODINBROTHERS`** — $5,000 Cash • 2 Lucky Spins • 10 Class Spins • 1 Daily Spin *ends <t:1798916400:R>* **`UPDATE6-15MIN`** — $5,000 Cash • 3 Lucky Spins • 15 Class Spins",
    "ai": true
   }
  ]
