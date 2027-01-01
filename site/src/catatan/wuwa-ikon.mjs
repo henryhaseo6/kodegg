@@ -21,29 +21,32 @@ export const SENJATA = [
   "Blooming Jadehaven", "Lethean Elegy", "Waltz in Masquerade", "Unspoken Rue", "Red Spring",
   "Stellar Symphony", "Variation", "Call of the Abyss", "Rectifier of Voyager", "Rectifier#25", "Comet Flare",
   "Thousandfold Deliverance", "Thunderflare Dominion", "Verdant Summit", "Lustrous Razor", "Aureate Zenith", "Autumntrace",
+  "Moongazer's Sigil", "Verity's Handle", "Aether Strike", "Stonard",
 ];
 export const ECHO = [
   "Polemos", "Hyvatia", "Voidwing Moth", "Nameless Explorer", "Impermanence Heron", "Reactor Husk", "Fallacy of No Return", "Sigillum", "Inferno Rider",
   "Reminiscence: Denia", "Calamity Effigy", "Reminiscence: Threnodian - Voidborne Construct",
   "Thousand-Puppet Pavilion", "Nightmare: Crownless", "Reminiscence: Suhsin the Inevitable", "Nightmare: Tempest Mephis", "Bell-Borne Geochelone",
   "Myriad Snare: Rustfire Chassis", "The False Sovereign", "Porcelain Picket", "Stone Picket", "Kernel Puppet: Grief", "Kernel Puppet: Fright",
+  "Lady of the Sea",
 ];
 export const SONATA = [
   "Thorns of Ambition", "Pact of Neonlight Leap", "Reel of Spliced Memories", "Moonlit Clouds", "Halo of Starry Radiance", "Rejuvenating Glow", "Trailblazing Star",
   "Molten Rift", "Chromatic Foam", "Heart of Evil's Purge", "Sierra Gale", "Wishes of Quiet Snowfall", "Lingering Tunes",
   "Song of Feathered Trace", "Havoc Eclipse", "Heart of Sworn Vigil", "Void Thunder", "Flash of Electric Reflection",
-  "Lamp of Nether Road", "Crown of Valor",
+  "Lamp of Nether Road", "Crown of Valor", "Gusts of Welkin", "Windward Pilgrimage",
 ];
 export const BAHAN = [
   "Cagebreaker's Slough", "Blood and Marrow", "To Tomorrow", "Burning Judgment", "Gemini Spore", "The Netherworld's Stare", "Our Choice", "Moss Amber", "Gold in Memory",
-  "Dream of Stars", "We Who Question", "Forged Empyrean's Sigh", "Blade Blossom", "Redbell", "Solidarity's Loneflame", "Cloudperch Seed", "Skyward Glazed Heart", "Bloom of Hearkening", "Remnant of the Wheel", "Miasmic Branch", "Topological Confinement", "Nova", "Sentinel's Dagger", ...KELUARGA.flatMap(([, t, f]) => t.map(f)),
+  "Dream of Stars", "We Who Question", "Forged Empyrean's Sigh", "Blade Blossom", "Redbell", "Solidarity's Loneflame", "Cloudperch Seed", "Skyward Glazed Heart", "Bloom of Hearkening", "Remnant of the Wheel", "Miasmic Branch", "Topological Confinement", "Nova", "Sentinel's Dagger", "Abyssal Husk", "Sliverglow Bloom", "Polygon Core", "Cadence Seed", ...KELUARGA.flatMap(([, t, f]) => t.map(f)),
   "Shell Credit", "Astrite", "Radiant Tide", "Forging Tide", "Lustrous Tide", "Waveplate", "Waveplate Crystal", "Premium Tuner", "Premium Sealed Tube",
 ];
 export const slug = (s) => s.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 /** Yang belum ada gambarnya: item baru 4.0 yang wikinya belum punya halamannya (dicek 1 Jan 2027). Nightmare's Desire dipotong dari gambar banner resminya, Bloom of Hearkening dari profil resmi Hsin (5492), karena gambar di wikinya bunga lain.
- * Ikon senjata dan Echo untuk halaman Jingran (Thousandfold Deliverance, Thunderflare Dominion, Verdant Summit, Rustfire Chassis, The False Sovereign, dua Picket, dua Kernel Puppet) dipotong dari gambar di pengumuman resmi Kuro Games; baris pertama di bawah belum punya gambar resmi yang bisa dipotong. */
+ * Ikon senjata dan Echo untuk halaman Jingran (Thousandfold Deliverance, Thunderflare Dominion, Verdant Summit, Rustfire Chassis, The False Sovereign, dua Picket, dua Kernel Puppet) dipotong dari gambar di pengumuman resmi Kuro Games; baris pertama di bawah belum punya gambar resmi yang bisa dipotong.
+ * Ikon untuk halaman Iuno (empat senjata, Lady of the Sea, Crown of Valor, Gusts of Welkin, Windward Pilgrimage, dan empat bahan) juga dipotong dari pengumuman resminya (5557 dan 3071). */
 export const TANPA = [
-  "Lustrous Razor", "Aureate Zenith", "Autumntrace", "Lamp of Nether Road", "Crown of Valor",
+  "Lustrous Razor", "Aureate Zenith", "Autumntrace", "Lamp of Nether Road",
   "Polemos", "Thorns of Ambition", "Cagebreaker's Slough", "Blood and Marrow", "To Tomorrow", "Waveplate Crystal",
   ...KELUARGA.filter(([k]) => ["Warborn Core", "Etched Stone"].includes(k)).flatMap(([, t, f]) => t.map(f)),
 ];
