@@ -362,6 +362,18 @@
    "/assets/atas/the-woods-update.webp": 0
   }
  },
+ "bee-swarm-simulator": {
+  "update": {
+   "src": "/assets/atas/bee-swarm-simulator-update.webp",
+   "lebar": 768,
+   "tinggi": 432,
+   "asal": "roblox badge Hive Combo (84654849607372, 137150023400537, 76163177090890, 86215490991381, 127411603683863), disusun KodeGG",
+   "ket": { "id": "Lima badge Hive Combo", "en": "The five Hive Combo badges" }
+  },
+  "posisi": {
+   "/assets/galeri/bee-swarm-simulator.webp": 50
+  }
+ },
  "doomsday-defense": {
   "update": {
    "src": "/assets/atas/doomsday-defense-update.webp",

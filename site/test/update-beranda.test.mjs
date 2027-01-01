@@ -37,8 +37,8 @@ test("gambar baris: milik update-nya dulu, lalu galeri, artwork panduan, dan gam
   assert.equal(gambarBaris("gov", { ...x, gambar: { src: "/a.webp" } }), "/a.webp");
   assert.equal(gambarBaris("fish-it", x), "/assets/galeri/fish-it.webp");
   assert.equal(gambarBaris("gov", x), "/assets/catatan/nikke-atas.webp");
-  assert.equal(gambarBaris("bee-swarm-simulator", x), "/assets/kode/bee-swarm-simulator.webp");
-  for (const g of ["gov", "mlbb", "wuwa", "gi", "bee-swarm-simulator"]) assert.ok(existsSync(`public${gambarBaris(g, x)}`), g);
+  assert.equal(gambarBaris("1-gun-forge", x), "/assets/kode/1-gun-forge.webp");
+  for (const g of ["gov", "mlbb", "wuwa", "gi", "bee-swarm-simulator", "1-gun-forge"]) assert.ok(existsSync(`public${gambarBaris(g, x)}`), g);
   assert.equal(gambarBaris("game-tanpa-gambar", x), null);
 });
 
