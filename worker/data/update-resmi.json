@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T01:06:28.422Z",
+ "updatedAt": "2027-01-01T01:21:41.210Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -6037,6 +6037,38 @@
    }
   ],
   "gov": [
+   {
+    "id": "1588365233506750466",
+    "waktu": "2027-01-01T01:00:48.485Z",
+    "url": "https://discord.com/channels/946719263866101821/946719766758973460/1588361317780295863",
+    "jenis": "event",
+    "sampai": "2027-01-21",
+    "kode": [
+     "RebornintoLight"
+    ],
+    "judul": {
+     "id": "Reborn into Light",
+     "en": "Reborn into Light"
+    },
+    "isi": {
+     "id": "Proyek stained glass global dibuka bersama rekrutmen Dorothy: Goddess, dan berlangsung sampai 21 Januari 2027 pukul 23:59 (UTC+9).",
+     "en": "The global stained glass project opens alongside the Dorothy: Goddess recruitment and runs until 21 January 2027, 23:59 (UTC+9)."
+    },
+    "rincian": {
+     "id": [
+      "Lokasi: Dorothy: Goddess bisa ditemui di 8 kota di seluruh dunia",
+      "AR event: Dorothy: Goddess bisa dipanggil langsung ke dunia nyata lewat AR event",
+      "Hadiah CD-Key: redeem kode di dalam game untuk mendapat 1 Recruit Voucher",
+      "Hadiah AR event: ikut AR event dan bagikan di X, 20 Commander terpilih mendapat Stained Glass Commemorative Standee Set"
+     ],
+     "en": [
+      "Locations: Dorothy: Goddess can be found in 8 cities around the world",
+      "AR event: Dorothy: Goddess can be summoned directly into the real world through the AR event",
+      "CD-Key reward: redeem the code in-game to receive 1 Recruit Voucher",
+      "AR event reward: take part in the AR event and share it on X, and 20 selected Commanders receive a Stained Glass Commemorative Standee Set"
+     ]
+    }
+   },
    {
     "id": "1588219554901786799",
     "waktu": "2026-12-31T15:10:43.103Z",
@@ -19085,7 +19117,8 @@
   "1588352947069259921": "ec7fe7714089",
   "1588361305122307528": "c609887f9961",
   "1588240322508170222": "af27244b540c",
-  "1588232881661524915": "38286124f14f"
+  "1588232881661524915": "38286124f14f",
+  "1588365233506750466": "d44f7ca7d925"
  },
  "grupPada": [
   "2026-12-31T10:18:31.856Z",
