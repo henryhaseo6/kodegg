@@ -37,7 +37,7 @@ export const sumberTopik = [
   // Qingxiao
   d("1541638272994775090", ["qingxiao"], "2026-08", "Qingxiao All-Round Build Guide", "WW Echoes", "build, rotasi mudah, dan bahan", "build, easy rotation and materials"),
   d("1540405174810706021", ["qingxiao"], "2026-08", "Qingxiao Q&A and Full Maths", "Kanen", "hitungan senjata, skill, dan Resonance Chain", "weapon, skill and Resonance Chain figures"),
-  d("1541752622925619251", ["qingxiao"], "2026-08", "Qingxiao and Jingran", "Alex & Noela Gaming", "build 4-4-1-1-1 dan hitungan Resonance Chain", "the 4-4-1-1-1 build and Resonance Chain figures"),
+  d("1541752622925619251", ["qingxiao", "jingran"], "2026-08", "Qingxiao and Jingran", "Alex & Noela Gaming", "build 4-4-1-1-1 dan hitungan Resonance Chain", "the 4-4-1-1-1 build and Resonance Chain figures"),
   d("1539999134734618715", ["denia", "qingxiao"], "2026-08", "3.6 Featured Convenes!", "A Silent Grantbeat For You.", "saran siapa yang perlu menarik mereka", "advice on who should pull them"),
   d("1539842681239375944", ["qingxiao"], "2026-08", "Qingxiao Build Recommendation 3.6", "Haruyuki Noheka", "build, tim murah, dan urutan skill", "build, budget teams and skill order"),
   d("1539833615527976960", ["qingxiao"], "2026-08", "Qingxiao Material & Farming Route", "WW Echoes", "bahan dan rute mengambilnya", "materials and a route to collect them"),
@@ -96,6 +96,22 @@ export const sumberTopik = [
   w("Fallacy_of_No_Return/Echo", ["shorekeeper"], "Fallacy of No Return/Echo", "efek Echo utamanya", "what her main Echo does"),
   w("Stellar_Symphony", ["shorekeeper"], "Stellar Symphony", "efek senjatanya", "what the weapon does"),
   w("Starpath_Reverbs_II", ["shorekeeper"], "Starpath Reverbs II", "karakter di banner Reverb terakhir", "who was on the latest Reverb banner"),
+  // Jingran
+  d("1549251949965090896", ["jingran"], "2026-09", "Jingran All-Round Build Guide", "WW Echoes", "rotasi, hitungan HP, target stat, dan Resonance Chain", "the rotation, HP math, stat targets and Resonance Chain"),
+  d("1547803942379982899", ["jingran"], "2026-09", "\"Jingran\" Build Infographic Guide", "WW Echoes", "Echo Iuno, anggota tim, dan senjata atau Resonance Chain dulu", "Iuno's Echoes, team members, and weapon or Resonance Chain first"),
+  d("1547461938705858692", ["jingran"], "2026-09", "Jingran & Hiyuki & Mornye Pull and Build Guide", "WW Echoes", "build dan target stat", "the build and stat targets"),
+  d("1547671208311525376", ["jingran"], "2026-09", "JINGRAN Q&A + Quick Guide, Build & Full Maths", "Kanen", "hitungan senjata, Resonance Chain, dan urutan skill", "weapon, Resonance Chain and skill order figures"),
+  d("1547432435506221176", ["jingran"], "2026-09", "Jingran Build Recommendation", "Haruyuki Noheka", "pilihan senjata dan Echo, tim, dan total bahan", "weapon and Echo options, teams and material totals"),
+  d("1551452453533126656", ["jingran"], "2026-09", "jingran rotation guides", "rolang", "kartu rotasi dengan Iuno atau Lupa, dan tempat Tune Break", "rotation cards with Iuno or Lupa, and where Tune Break fits"),
+  d("1551280446204289075", ["jingran"], "2026-09", "The Rotation Vault", "TheCollector | Le Fish", "rotasi dengan Echo Skill di awal", "the rotation with Echo Skill first"),
+  d("1539999134734618715", ["jingran"], "2026-09", "3.6 Featured Convenes! Who Should You Pull?", "A Silent Grantbeat For You.", "kenapa senjata khasnya penting", "why his signature weapon matters"),
+  d("1547456078634164234", ["jingran"], "2026-09", "Jingran Ascension Material & Farming Route", "WW Echoes", "rute Cloudperch Seed dan Whisperin Core", "the Cloudperch Seed and Whisperin Core routes"),
+  { nama: "Profile Reveal: Jingran", oleh: { id: "Kuro Games", en: "Kuro Games" }, url: "https://wutheringwaves.kurogames.com/en/main/news/detail/5399", id: "penjelasan resmi skill dan wujudnya", en: "the official explanation of his skills and states", kelas: ["jingran"], khusus: true },
+  { nama: "Version 3.6 Update Content", oleh: { id: "Kuro Games", en: "Kuro Games" }, url: "https://wutheringwaves.kurogames.com/en/main/news/detail/5310", id: "tanggal banner dan senjatanya", en: "the dates of his banner and weapon", kelas: ["jingran"], khusus: true },
+  w("Jingran/Combat", ["jingran"], "Jingran/Combat", "angka skill dan Resonance Chain", "skill and Resonance Chain numbers"),
+  w("Thousandfold_Deliverance", ["jingran"], "Thousandfold Deliverance", "efek senjatanya", "what the weapon does"),
+  w("Lamp_of_Nether_Road", ["jingran"], "Lamp of Nether Road", "efek set dan daftar Echo-nya", "the set effect and its Echoes"),
+  w("Iuno/Combat", ["jingran"], "Iuno/Combat", "efek buff dan Shield-nya", "what her buffs and Shields do"),
   // Game of Fate
   d("1588238206334410883", ["game-of-fate"], "2026-12", "Quick Game of Fate Guide (Dice Event)", "xris", "cara memakai preset Ensemble, dengan video", "how to use the Ensemble preset, with videos"),
   d("1585542081634504815", ["game-of-fate"], "2026-12", "(4.0) Square Up: Game of Fate (Dice Event) Quick Guide", "WiseSam", "urutan lawan dan build Elixir", "who to fight first, and an Elixir build"),
@@ -115,7 +131,7 @@ export const sumberTopik = [
   w("Data_Bank", ["beginner"], "Data Bank", "peluang Echo tiap level", "Echo rates at each level"),
   w("Waveplate", ["beginner"], "Waveplate", "pemulihan dan pemakaiannya", "how they refill and what they cost"),
   // Ikon di semua halaman topik (wuwa-ikon.mjs)
-  w("Wuthering_Waves_Wiki", ["anna", "mornye", "aemeath", "denia", "qingxiao", "hiyuki", "yangyang-xuanling", "hsin", "suoming", "shorekeeper", "game-of-fate", "endstate-matrix", "beginner"], "Wuthering Waves Wiki", "ikon senjata, Echo, dan bahan, karya Kuro Games", "weapon, Echo and material icons, artwork by Kuro Games"),
+  w("Wuthering_Waves_Wiki", ["anna", "mornye", "aemeath", "denia", "qingxiao", "hiyuki", "yangyang-xuanling", "hsin", "suoming", "shorekeeper", "jingran", "game-of-fate", "endstate-matrix", "beginner"], "Wuthering Waves Wiki", "ikon senjata, Echo, dan bahan, karya Kuro Games", "weapon, Echo and material icons, artwork by Kuro Games"),
   // Semua versi
   w("Version", ["versions"], "Version", "daftar versi dan tanggalnya", "a list of versions and dates"),
   { nama: "Wuthering Waves News", oleh: { id: "Kuro Games", en: "Kuro Games" }, url: "https://wutheringwaves.kurogames.com/en/main/news", id: "catatan update resmi tiap versi", en: "the official patch notes for each version", kelas: ["versions", "beginner"], khusus: true },

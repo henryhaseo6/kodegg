@@ -353,8 +353,9 @@ export default {
       "Sierra Buffalo's areas, the 4.0 events and rewards, pity rules, the Mechsuit, character builds, and when new codes appear.",
     ),
   },
-  diperbarui: "2027-01-01T12:00:00Z",
+  diperbarui: "2027-01-01T12:45:00Z",
   revisi: [
+    { waktu: "2027-01-01T12:45:00Z", di: ["panduan"], id: "Ditambah: halaman Jingran, berisi apakah dia layak ditunggu, rotasi mudah dan alasannya, cara mencapai 50.000 HP, tim Iuno dan tim murah, senjata pengganti, dan Echo.", en: "Added: a page for Jingran, with whether he is worth waiting for, his easy rotation and why it works, how to reach 50,000 HP, the Iuno team and a cheap team, other weapons and Echoes." },
     { waktu: "2027-01-01T12:00:00Z", di: ["panduan"], id: "Ditambah: halaman Shorekeeper, berisi apakah dia bisa didapat sekarang, healer pengganti, rotasi mudah dan cepat, cara mencapai Energy Regen 250%, senjata gratis, Echo, dan tim.", en: "Added: a page for Shorekeeper, with whether you can get her now, replacement healers, an easy and a faster rotation, how to reach 250% Energy Regen, free weapons, Echoes and teams." },
     { waktu: "2027-01-01T10:30:00Z", di: ["panduan"], id: "Ditambah: halaman Suoming, berisi cara memilih peran sub-DPS atau DPS utama, rotasi dengan Anna, Hsin, dan Jinhsi, tim murah, senjata, dan Echo. Dikoreksi: buff Outro Skill Anna berjalan 16 detik, bukan 14.", en: "Added: a page for Suoming, with how to choose between sub-DPS and main DPS, rotations with Anna, Hsin and Jinhsi, a cheap team, weapons and Echoes. Corrected: Anna's Outro Skill buffs last 16 seconds, not 14." },
     { waktu: "2027-01-01T09:20:00Z", di: ["panduan"], id: "Ditambah: halaman Hsin, berisi cara memilih mode Unison atau Electro Flare, rotasi tiap mode, tim gratis dengan Electro Rover, senjata, dan Echo.", en: "Added: a page for Hsin, with how to choose between Unison and Electro Flare mode, a rotation for each, a free team with Electro Rover, weapons and Echoes." },
@@ -603,7 +604,7 @@ export default {
     },
     {
       judul: t("Build karakter versi 4.0", "Character builds in version 4.0"),
-      ket: t("Ringkasan sepuluh karakter yang sedang atau segera dapat banner, dan yang banyak ditanyakan. Build lengkap, rotasi, dan timnya ada di halaman masing-masing.", "A short look at ten characters who are on banner now or soon, or who players ask about most. Full builds, rotations and teams are on their own pages."),
+      ket: t("Ringkasan sebelas karakter yang sedang atau segera dapat banner, dan yang banyak ditanyakan. Build lengkap, rotasi, dan timnya ada di halaman masing-masing.", "A short look at eleven characters who are on banner now or soon, or who players ask about most. Full builds, rotations and teams are on their own pages."),
       baris: [
         { nama: "Anna", kelas: "anna", id: "Sub-DPS Fusion untuk Aemeath, Suoming, dan Camellya. Pilih mode Tune yang sama dengan DPS utamamu. Senjata standar Cosmic Ripples sudah cukup.", en: "A Fusion sub-DPS for Aemeath, Suoming and Camellya. Match her Tune mode to your main DPS. The standard weapon Cosmic Ripples is enough." },
         { nama: "Mornye", kelas: "mornye", id: "Healer untuk tim Tune Rupture dan Tune Strain. Kejar Energy Regen 260%, dan pakai senjata 4★ Discord kalau tidak punya senjata khasnya.", en: "The healer for Tune Rupture and Tune Strain teams. Aim for 260% Energy Regen, and use the 4★ weapon Discord if you lack her signature." },
@@ -615,6 +616,7 @@ export default {
         { nama: "Hsin", kelas: "hsin", id: "DPS utama Electro yang belum punya tanggal kembali. Pakai mode Unison bersama Suoming, atau Electro Flare bersama Electro Rover dan Buling untuk tim gratis. Dahulukan Blooming Jadehaven, karena dengan senjata standar DMG-nya turun jauh.", en: "An Electro main DPS with no return date yet. Use Unison mode with Suoming, or Electro Flare with Electro Rover and Buling for a free team. Get Blooming Jadehaven first, because her damage drops a lot with a standard weapon." },
         { nama: "Suoming", kelas: "suoming", id: "Sub-DPS Unison untuk Hsin dan Jinhsi, atau DPS utama Electro bersama Anna di mode Tune Concord. Belum punya tanggal kembali. Senjata standar Emerald of Genesis sudah cukup, dan Sanhua jadi teman murahnya.", en: "A Unison sub-DPS for Hsin and Jinhsi, or an Electro main DPS with Anna in Tune Concord mode. She has no return date yet. The standard weapon Emerald of Genesis is enough, and Sanhua is her cheap partner." },
         { nama: "Shorekeeper", kelas: "shorekeeper", id: "Healer Spectro untuk hampir semua tim, tapi belum punya tanggal kembali. Kejar Energy Regen 240% dan pakai Variation. Tidak punya dia? Mulai dengan Verina, atau Mornye kalau DPS utamamu memakai Tune Rupture.", en: "A Spectro healer for almost any team, with no return date yet. Aim for 240% Energy Regen and use Variation. Do not have her? Start with Verina, or Mornye if your main DPS uses Tune Rupture." },
+        { nama: "Jingran", kelas: "jingran", id: "DPS utama Fusion yang mengandalkan HP, tapi belum punya tanggal kembali. Kejar 50.000 HP dengan senjata khasnya, dan pasangkan dengan Iuno dan Shorekeeper. Belum punya Iuno? Pakai Mortefi.", en: "A Fusion main DPS who relies on HP, with no return date yet. Aim for 50,000 HP with his signature weapon, and pair him with Iuno and Shorekeeper. No Iuno yet? Use Mortefi." },
       ],
     },
     {
