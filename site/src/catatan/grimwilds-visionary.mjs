@@ -28,7 +28,7 @@ export const visionary = {
         ["Bawa ketiganya ke lukisan besar di aula utama, lalu interact dengan lukisan itu.", "Bring all three to the large painting in the great hall, then interact with it."],
         ["Pelukisnya keluar dari lukisan dan fight dimulai. Pemain menyebut namanya Ambrosio.", "The painter climbs out of the painting and the fight starts. Players call him Ambrosio."],
       ],
-      foto: [g("visionary-paint-red", "Cat merah", "Red paint", 150), g("visionary-paint-yellow", "Cat kuning", "Yellow paint", 190), g("visionary-paint-blue", "Cat biru", "Blue paint", 170)],
+      foto: [g("visionary-paint-red", "Cat merah", "Red paint", 150), g("visionary-paint-yellow", "Cat kuning", "Yellow paint", 190), g("visionary-paint-blue", "Cat biru", "Blue paint", 170), g("visionary-portrait", "Lukisan besar di aula yang harus kamu selesaikan", "The large portrait in the great hall that you have to finish", 560)],
     }),
     b("Mengalahkan pelukisnya", "Beating the painter",
       "Ia kabur dua kali di tengah fight. Kejar cepat, karena ia menyembuhkan diri di dalam lukisan.", "He runs away twice during the fight. Chase him quickly, because he heals inside a painting.", {

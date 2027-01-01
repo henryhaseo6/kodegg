@@ -19,6 +19,7 @@
 // 1 Jan 2027: New Beginnings dan patch sesudahnya dari empat pesan #updates.
 // 1 Jan 2027 (siang UTC): halaman Warlock, Occultist, Visionary, dan Gravewarden (pengganti Soulwarden) dari #builds dan #questions sesudah
 // update itu, plus kartu resmi developer. Build kedua belas class lain lebih tua dari New Beginnings.
+import { kartuStat } from "./grimwilds-stat-baru.mjs";
 import { g } from "./grimwilds-gambar.mjs";
 import { kelas } from "./grimwilds-kelas.mjs";
 import { wyrmkin } from "./grimwilds-ras.mjs";
@@ -42,14 +43,14 @@ export default {
   diperbarui: "2027-01-01T06:20:00Z",
   // Penjelasan singkat untuk "Riwayat perubahan" di halamannya. `waktu` sama dengan `diperbarui` waktu editannya.
   revisi: [
-    { waktu: "2027-01-01T06:20:00Z", di: ["panduan"], id: "Ditambah: halaman Warlock, Occultist, Visionary, dan Gravewarden, lengkap dengan cara membukanya. Dibetulkan: kini ada delapan ujian subclass, dan crit chance mulai dihitung lebih sedikit di atas 30%, bukan 35%.", en: "Added: pages for the Warlock, Occultist, Visionary and Gravewarden, including how to unlock them. Corrected: there are now eight subclass trials, and crit chance counts for less past 30%, not 35%." },
-    { waktu: "2027-01-01T06:20:00Z", di: ["update"], id: "New Beginnings dan patch sesudahnya ditulis lebih lengkap: gear baru, kedua quest di Runekeeper, model monster, dan angka ketiga general Gravewarden.", en: "New Beginnings and the patch after it are now more complete: new gear, the two Runekeeper quests, monster models and the numbers for all three Gravewarden generals." },
+    { waktu: "2027-01-01T06:20:00Z", di: ["panduan"], id: "Ditambah: halaman Warlock, Occultist, Visionary, dan Gravewarden, aturan stat baru, dan isi New Beginnings. Dibetulkan: kini ada delapan ujian subclass, Dread Ward cuma memotong debuff jadi separuh, dan Barrow King sudah dihapus.", en: "Added: pages for the Warlock, Occultist, Visionary and Gravewarden, the new stat rules and what New Beginnings changed. Corrected: there are now eight subclass trials, Dread Ward only halves debuffs, and the Barrow King is gone." },
+    { waktu: "2027-01-01T06:20:00Z", di: ["update"], id: "Ditambah: New Beginnings dan patch sesudahnya, dengan gear baru, kedua quest di Runekeeper, model monster, dan angka ketiga general Gravewarden.", en: "Added: New Beginnings and the patch after it, with new gear, the two Runekeeper quests, monster models and the numbers for all three Gravewarden generals." },
     { waktu: "2027-01-01T06:20:00Z", di: ["gravewarden"], id: "Halaman baru, menggantikan halaman Soulwarden. Build Soulwarden yang lama dibuang karena skill-nya sudah tidak ada.", en: "A new page that replaces the Soulwarden page. The old Soulwarden build is gone because its skills no longer exist." },
-    { waktu: "2027-01-01T03:27:00Z", di: ["panduan", "update"], id: "Ditambah: isi update New Beginnings, dari 3 class baru sampai aturan stat yang baru. Dibetulkan: Dread Ward cuma memotong Mark, Witchburn, dan Bleed jadi separuh, affix Tithing dan Shrouded sudah diganti, dan Barrow King dihapus.", en: "Added: what New Beginnings changed, from 3 new classes to the new stat rules. Corrected: Dread Ward only halves Marks, Witchburn and Bleed, the Tithing and Shrouded affixes were replaced, and the Barrow King is gone." },
-    { waktu: "2027-01-01T03:27:00Z", di: ["paladin", "priest"], id: "Ditambah: angka heal baru dari patch sesudah New Beginnings, yang naik untuk Paladin dan Priest.", en: "Added: the new healing numbers from the patch after New Beginnings, which went up for the Paladin and the Priest." },
-    { waktu: "2027-01-01T03:27:00Z", di: ["ranger", "devourer"], id: "Dibetulkan: sejak New Beginnings, Dread Ward cuma memotong Mark dan Witchburn jadi separuh, tidak lagi menghapus semuanya.", en: "Corrected: since New Beginnings, Dread Ward only halves Marks and Witchburn instead of clearing them." },
-    { waktu: "2027-01-01T03:27:00Z", di: ["mistwalker", "stormslinger", "berserker"], id: "Dibetulkan: saran melawan affix Tithing dibuang atau ditandai, karena sejak New Beginnings affix itu diganti Padded.", en: "Corrected: advice against the Tithing affix is gone or marked as old, because Padded replaced it in New Beginnings." },
-    { waktu: "2027-01-01T03:27:00Z", di: ["warrior", "rogue"], id: "Dibetulkan: Battle Rhythm dan Whirling Edge tidak lagi memberi mana, dan Killing Edge cuma memberi 3 mana di crit pertama tiap skill.", en: "Corrected: Battle Rhythm and Whirling Edge no longer give mana, and Killing Edge only gives 3 mana on the first crit of each skill." },
+    { waktu: "2027-01-01T06:20:00Z", di: ["paladin", "priest"], id: "Ditambah: angka heal baru dari patch sesudah New Beginnings, yang naik untuk Paladin dan Priest. Ditambah: passive stat baru di 15 dan 35 poin.", en: "Added: the new healing numbers from the patch after New Beginnings, which went up for the Paladin and the Priest. Added: the new stat passives at 15 and 35 points." },
+    { waktu: "2027-01-01T06:20:00Z", di: ["ranger", "devourer"], id: "Dibetulkan: sejak New Beginnings, Dread Ward cuma memotong Mark dan Witchburn jadi separuh, tidak lagi menghapus semuanya. Ditambah: passive stat baru di 15 dan 35 poin.", en: "Corrected: since New Beginnings, Dread Ward only halves Marks and Witchburn instead of clearing them. Added: the new stat passives at 15 and 35 points." },
+    { waktu: "2027-01-01T06:20:00Z", di: ["mistwalker", "stormslinger", "berserker"], id: "Dibetulkan: saran melawan affix Tithing dibuang atau ditandai, karena sejak New Beginnings affix itu diganti Padded. Ditambah: passive stat baru di 15 dan 35 poin.", en: "Corrected: advice against the Tithing affix is gone or marked as old, because Padded replaced it in New Beginnings. Added: the new stat passives at 15 and 35 points." },
+    { waktu: "2027-01-01T06:20:00Z", di: ["warrior", "rogue"], id: "Dibetulkan: Battle Rhythm dan Whirling Edge tidak lagi memberi mana, dan Killing Edge cuma memberi 3 mana di crit pertama tiap skill. Ditambah: passive stat baru di 15 dan 35 poin.", en: "Corrected: Battle Rhythm and Whirling Edge no longer give mana, and Killing Edge only gives 3 mana on the first crit of each skill. Added: the new stat passives at 15 and 35 points." },
+    { waktu: "2027-01-01T06:20:00Z", di: ["wizard", "bard", "brawler"], id: "Ditambah: aturan stat baru dari New Beginnings, dengan passive di 15 dan 35 poin.", en: "Added: the new stat rules from New Beginnings, with the passives at 15 and 35 points." },
     { waktu: "2026-12-28T05:16:00Z", di: ["panduan"], id: "Lima bagian baru dari pertanyaan yang paling sering muncul di Discord. Dibetulkan: Paladin butuh Warrior level 15 juga, Berserker cuma butuh sekitar 300 damage, dan subclass terbuka begitu boss ujiannya kalah.", en: "Five new parts based on the questions players ask most on Discord. Corrected: Paladin also needs Warrior level 15, Berserker only needs about 300 damage, and a subclass unlocks as soon as you beat its trial boss." },
     { waktu: "2026-12-28T05:16:00Z", di: ["update"], id: "Catatan The Christmas Update ditulis lengkap, dan polling gaya monster serta gambar Zone 3 ditambahkan.", en: "The Christmas Update notes are now complete, and the mob style poll and Zone 3 pictures were added." },
     { waktu: "2026-12-28T05:16:00Z", di: ["paladin"], id: "Dibetulkan: Paladin butuh Priest level 25 dan Warrior level 15. Ditambah: Ser Halvard harus tetap hidup di ujiannya.", en: "Corrected: Paladin needs Priest level 25 and Warrior level 15. Added: Ser Halvard has to survive the trial." },
@@ -132,6 +133,7 @@ export default {
             id: ["Strength: damage 3% → 3,25% per poin, dan crit damage 1% → 0,75%.", "Dexterity: damage 2,25% → 2,75%, crit chance 0,3% → 0,5%, ditambah 0,5% crit damage. Dex tidak lagi menambah initiative.", "Faith: tiap poin membuat buff dan debuff-mu 0,5% lebih kuat.", "15 dan 35 poin di satu stat masing-masing membuka satu passive. Poin dari skill tree ikut dihitung.", "Sebagian skill Paladin dan Stormslinger memakai dua stat."],
             en: ["Strength: damage 3% → 3.25% per point, and crit damage 1% → 0.75%.", "Dexterity: damage 2.25% → 2.75%, crit chance 0.3% → 0.5%, plus a new 0.5% crit damage. Dex no longer adds initiative.", "Faith: each point makes your buffs and debuffs 0.5% stronger.", "15 and 35 points in a stat each unlock a passive. Points from the skill tree count.", "Some Paladin and Stormslinger moves scale with two stats."],
           },
+          foto: kartuStat,
         },
         { nama: { id: "Faith dan heal", en: "Faith and healing" }, id: "Faith healing 2% → 2,4% per poin. Heal dengan jumlah tetap dari skill tree, Oath, boon, dan gear sekarang ikut naik dengan Faith. Heal dari ras tidak.", en: "Faith healing 2% → 2.4% per point. Set-amount heals from skill trees, Oaths, boons and gear now grow with Faith. Race heals do not." },
         { nama: "Dread Ward", id: "Sekarang cuma memotong Mark, Witchburn, dan Bleed jadi separuh. Dulu semuanya dihapus.", en: "It now only halves Marks, Witchburn and Bleed. It used to clear them." },
@@ -144,7 +146,28 @@ export default {
             en: ["Padded replaces Tithing.", "A new Vengeful replaces Shrouded. The old Vengeful is now called Grudge.", "Battle Rhythm: it was 1/2/3 mana per spin, now every third spin deals 25/50/75% more damage.", "Whirling Edge: crits no longer refund 3 mana. Each spin that crits gives +5% crit damage for that Whirlwind, up to +30%.", "Killing Edge: 3 mana only on the first crit of each skill, it used to be on every crit."],
           },
         },
-        { nama: { id: "Ras", en: "Races" }, id: "Dua ras Epic baru: Dustwing dengan 5 varian dan Masquerader dengan 3 varian. Revenant mendapat tampilan baru dan kit Stolen Life yang baru, jadi penjelasan lama tentang Revenant bisa sudah tidak cocok.", en: "Two new Epic races: Dustwing with 5 variants and Masquerader with 3 variants. The Revenant got new looks and a new Stolen Life kit, so older notes about it may no longer fit." },
+        { nama: { id: "Ras", en: "Races" }, id: "Dua ras Epic baru: Dustwing dengan 5 varian dan Masquerader dengan 3 varian.", en: "Two new Epic races: Dustwing with 5 variants and Masquerader with 3 variants." },
+        {
+          nama: { id: "Revenant yang baru", en: "The new Revenant" },
+          id: "Tampilan dan kit-nya diganti. Kedua varian yang kami lihat punya Stolen Life: 20% damage-mu disimpan, sampai 30% max HP, dan kosong lagi sesudah tiap fight. Isi kartunya:",
+          en: "New looks and a new kit. Both variants we have seen have Stolen Life: 20% of the damage you deal is stored, up to 30% of your max health, and it empties after each fight. From the cards:",
+          butir: {
+            id: [
+              "Experiment: simpanannya bernama Charge. Skill Discharge menghabiskannya untuk memukul semua musuh sebesar Charge-mu, dengan peluang 50% memberi Shocked.",
+              "Experiment: sekali per zone, pukulan mematikan menyisakan 15% HP ditambah Charge-mu. Selama Charge penuh, kamu menerima 8% lebih sedikit damage.",
+              "Vengeful: sekali per zone kamu bangkit dengan 1 HP dan tidak bisa mati selama 2 turn. Damage-mu naik 20% sampai 50% sesuai isi simpanannya.",
+              "Vengeful: bunuh musuh dalam 2 turn itu untuk sembuh. Kalau tidak, kamu mati. Selama simpanannya penuh, damage-mu naik 12%.",
+              "Kartunya menulis ras ini cocok untuk Warrior dan Brawler.",
+            ],
+            en: [
+              "Experiment: the store is called Charge. The Discharge move spends it to hit every enemy for the amount of your Charge, with a 50% chance to leave them Shocked.",
+              "Experiment: once per zone, a lethal hit leaves you at 15% health plus your Charge. While your Charge is full you take 8% less damage.",
+              "Vengeful: once per zone you come back with 1 health and can't die for 2 turns. Your damage goes up by 20% to 50%, depending on how much you stored.",
+              "Vengeful: kill something within those 2 turns to heal. If you don't, you die. While the store is full you deal 12% more damage.",
+              "The card says this race favours the Warrior and the Brawler.",
+            ],
+          },
+        },
         {
           nama: { id: "Boss dan encounter", en: "Bosses and encounters" },
           id: "Banyak pertarungan dibuat ulang, jadi tips boss lama di panduan ini bisa sudah tidak cocok.",

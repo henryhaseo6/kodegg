@@ -612,7 +612,7 @@ export const brawler = {
         id: [
           "Dia menunggu di Hedgewood, di Grimwood. Temui dia sebelum ultimate-mu, Limitbreaker, terbuka. ashergaming11 masih level 7 di run itu, dengan 12 Str, 14 Con, dan 105 HP.",
           "Habisi secepat mungkin. Kalau fight-nya berlarut, serangan palunya akan membunuhmu.",
-          "Siapkan Deck of Fortune dan ras Revenant, yang bisa bangkit sekali per zona. Lifesteal membantu, tapi tidak wajib.",
+          "Siapkan Deck of Fortune dan ras Revenant, yang bisa bangkit sekali per zona. Sejak New Beginnings varian Vengeful harus membunuh musuh dalam 2 turn sesudah bangkit, kalau tidak kamu tetap mati. Saran ini ditulis sebelum perubahan itu. Lifesteal membantu, tapi tidak wajib.",
           "Cari Stubborn: peluang 8% menepis efek buruk. Api Ember Eater termasuk efek buruk, dan heal-nya datang dari situ.",
           "Jangan pilih vow yang menambah damage musuh. Kalau mau membawa potion, ganti Spoiled Supplies dengan Troll's Toll.",
           "Sesudah menang, tekan V dan pastikan Devourer sudah terbuka. Banyak pemain bilang run-nya tidak perlu ditamatkan. ashergaming11 lebih hati-hati dan mengakhiri run dari api unggun.",
@@ -621,7 +621,7 @@ export const brawler = {
         en: [
           "It waits at the Hedgewood in the Grimwood. Meet it before your ultimate, Limitbreaker, opens. ashergaming11 was still level 7 in that run, with 12 Str, 14 Con and 105 health.",
           "Finish it as fast as you can. If the fight drags on, its hammer attack will kill you.",
-          "Bring the Deck of Fortune and the Revenant race, which can revive once per zone. Lifesteal helps, but you don't need it.",
+          "Bring the Deck of Fortune and the Revenant race, which can revive once per zone. Since New Beginnings the Vengeful variant must kill something within 2 turns of reviving or you still die. This advice was written before that change. Lifesteal helps, but you don't need it.",
           "Look for Stubborn: an 8% chance to shrug off a harmful effect. The Ember Eater's flames are one, and it heals from them.",
           "Don't take vows that raise enemy damage. If you want to carry potions, swap Spoiled Supplies for Troll's Toll.",
           "After you win, press V and check that the Devourer is unlocked. Many players say you don't have to finish the run. ashergaming11 plays it safe and ends the run from the campfire.",

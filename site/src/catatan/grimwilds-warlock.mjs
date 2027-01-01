@@ -19,6 +19,7 @@ export const warlock = {
         ["Chant (Dark Voice): untuk party dan kelompok musuh. Chant of Malice menambah damage ke musuh yang terus dipukul, jadi paling terasa kalau banyak yang menyerang.", "Chants (Dark Voice): for parties and groups. Chant of Malice adds damage to enemies that keep getting hit, so it pays off most when many heroes attack."],
         ["Baru mulai? Seorang pemain menyarankan Malice sampai sekitar level 20, lalu pindah ke bayangan, karena False Self lemah di level rendah.", "Just starting? One player suggests Malice until about level 20, then switching to shadows, because False Self is weak at low levels."],
       ],
+      foto: g("warlock-hall", "Warlock di ruang class-nya, gambar dari developer", "The Warlock in its class hall, a picture by the developer", true),
     }),
     b("Fungsi tiap skill", "What each skill does",
       "Biaya mana dan angkanya dari kartu di dalam game. Semua damage Warlock bertipe unholy dan naik dengan Faith.", "Mana costs and numbers are from the in-game cards. All Warlock damage is unholy and grows with Faith.", {

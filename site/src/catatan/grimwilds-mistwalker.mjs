@@ -302,7 +302,7 @@ export const mistwalker = {
           "Shadowscale Wyrmkin untuk solo: selama cuaca Eclipse, musuh meleset 4% lebih sering dan timmu dapat 2% dodge untuk tiap tingkat kekuatannya.",
           "Jadescale Wyrmkin untuk party: Gale memberi dodge dan sedikit damage angin yang bisa menghabisi musuh Deathless.",
           "Corvin: Bleed-nya juga menghabisi musuh Deathless. Seorang pemain menamatkan Dread 70 solo dengan ras ini.",
-          "Revenant: kzuda menyukainya untuk solo karena bisa hidup lagi. ari menilainya lemah, karena lifesteal membuat HP-mu selalu penuh.",
+          "Revenant: kzuda menyukainya untuk solo karena bisa hidup lagi. ari menilainya lemah, karena lifesteal membuat HP-mu selalu penuh. Keduanya menulis sebelum kit ras ini diganti di New Beginnings.",
         ],
         en: [
           "Kitsune: the safest pick for solo.",
@@ -310,7 +310,7 @@ export const mistwalker = {
           "Shadowscale Wyrmkin for solo: during its Eclipse weather, enemies miss 4% more often and your side gains 2% dodge for each level of strength.",
           "Jadescale Wyrmkin for parties: Gale gives dodge and a little wind damage that can finish off Deathless enemies.",
           "Corvin: its Bleed finishes Deathless enemies too. One player cleared Dread 70 solo with it.",
-          "Revenant: kzuda likes it for solo because it can revive. ari rates it poorly, because lifesteal keeps your health full anyway.",
+          "Revenant: kzuda likes it for solo because it can revive. ari rates it poorly, because lifesteal keeps your health full anyway. Both wrote that before New Beginnings replaced this race's kit.",
         ],
       },
     },

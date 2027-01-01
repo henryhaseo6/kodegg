@@ -12,6 +12,7 @@ import { paladin } from "./grimwilds-paladin.mjs";
 import { priest } from "./grimwilds-priest.mjs";
 import { ranger } from "./grimwilds-ranger.mjs";
 import { rogue } from "./grimwilds-rogue.mjs";
+import { STAT_BARU } from "./grimwilds-stat-baru.mjs";
 import { stormslinger } from "./grimwilds-stormslinger.mjs";
 import { visionary } from "./grimwilds-visionary.mjs";
 import { warlock } from "./grimwilds-warlock.mjs";
@@ -36,8 +37,10 @@ const utama = (nama) => ({
 
 /** Bagian build satu class + data halamannya. `asal` = class yang harus dimainkan dulu untuk membuka subclass ini. */
 const halaman = (nama, bagian, kelas) => {
-  const slug = nama.toLowerCase();
-  return { ...bagian, soal: "kelas", kelas: { slug, nama, gambar: `/assets/catatan/grimwilds/kelas-${slug}.webp`, utama: utama(nama), ...kelas } };
+  const slug = nama.toLowerCase(), baru = STAT_BARU[slug], baris = [...bagian.baris];
+  // Aturan stat baru disisipkan tepat sesudah bagian stat class itu (Berserker: sesudah stat party).
+  if (baru) baris.splice(baris.findLastIndex((x) => /^(Party: s|S)tats$/.test(x.nama.en ?? x.nama)) + 1, 0, baru);
+  return { ...bagian, baris, soal: "kelas", kelas: { slug, nama, gambar: `/assets/catatan/grimwilds/kelas-${slug}.webp`, utama: utama(nama), ...kelas } };
 };
 
 export const kelas = [
@@ -149,7 +152,7 @@ export const kelas = [
     asal: "Bard",
     kartu: t("Pelukis yang mencampur warna untuk memukul, ward, dan heal.", "A painter who mixes colors to attack, ward and heal."),
     topik: t("Unlock & Warna", "Unlock & Color Mixes"),
-    ringkas: t("Panduan Visionary: cara membuka Painted House, keenam campuran warna, skill tree hybrid, oath, boon, dan armor.", "The Visionary guide: how to unlock it in the Painted House, all six color mixes, the hybrid skill tree, oaths, boons and armor."),
+    ringkas: t("Panduan Visionary: cara membuka Painted House, keenam campuran warna, skill tree hybrid, oath, boon, dan armor.", "The Visionary guide: how to unlock it in the Painted House, all six color mixes, the hybrid skill tree, oaths and boons."),
     solo: t("Belum ada bukti solo di Dread tinggi.", "No proof of a high Dread solo clear yet."),
     party: t("Support hybrid untuk slot ketiga. Ward dan heal-nya bekerja saat itu juga.", "A hybrid support for the third slot. Its wards and heals work right away."),
     ras: t("Runemend, lalu Kitsune.", "Runemend, then Kitsune."),
@@ -168,7 +171,7 @@ export const kelas = [
     asal: "Warlock",
     kartu: t("Nuke besar dengan risiko: kehabisan Humanity, kamu jadi musuh.", "Huge nukes at a risk: run out of Humanity and you turn."),
     topik: t("Cara Unlock", "Unlock & Humanity"),
-    ringkas: t("Panduan Occultist: cara membuka Sealed Level, ketiga demon, fight di altar, Humanity, skill, dan persiapannya.", "The Occultist guide: how to unlock it in the Sealed Level, the three demons, the altar fight, Humanity, skills and preparation."),
+    ringkas: t("Panduan Occultist: cara membuka Sealed Level, ketiga demon, fight di altar, Humanity, skill, dan persiapannya.", "The Occultist guide: how to unlock it in the Sealed Level, the three demons, the altar fight, Humanity and its skills."),
     solo: t("Beberapa pemain menyebutnya class solo, karena tak ada teman yang kena waktu kamu berubah.", "Some players call it a solo class, because no ally gets hurt when you turn."),
     party: t("DPS dengan pertahanan tipis. Bawa penyembuh, atau Visionary.", "A damage dealer with thin defense. Bring a healer, or a Visionary."),
     ras: t("Belum teruji. Pemain menyarankan Hellsworn atau Kitsune.", "Not tested yet. Players suggest Hellsworn or Kitsune."),

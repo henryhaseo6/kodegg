@@ -100,13 +100,13 @@ export const berserker = {
         id: [
           "Hellsworn: sekitar 20% damage tambahan menurut M4NRR. kapk77 bahkan menyebutnya wajib.",
           "Kitsune: damage lebih kecil, tapi bisa menghapus debuff. Beberapa pemain solo lebih suka ras ini.",
-          "Revenant: varian Vengeful menambah damage sampai 15% dan mengurangi damage yang diterima sampai 15% waktu HP-mu 10% atau kurang.",
+          "Revenant: kit-nya diganti di New Beginnings. Varian Vengeful menyimpan 20% damage-mu sebagai Stolen Life, dan memberi 12% damage selama simpanannya penuh. Bonus lamanya waktu HP-mu rendah sudah tidak tertulis di kartunya.",
           "Wyrmkin: dipakai untuk menamatkan Dread 70 pada 25 Desember. Tanpa Hellsworn kamu cuma lebih bergantung pada boon.",
         ],
         en: [
           "Hellsworn: about 20% extra damage according to M4NRR. kapk77 even calls it a requirement.",
           "Kitsune: less damage, but it can clear debuffs. Some solo players prefer it.",
-          "Revenant: the Vengeful variant adds up to 15% damage and cuts the damage you take by up to 15% when your health is at 10% or less.",
+          "Revenant: New Beginnings replaced its kit. The Vengeful variant stores 20% of your damage as Stolen Life and gives 12% damage while the store is full. Its old bonus at low health is no longer on the card.",
           "Wyrmkin: used for a Dread 70 clear on 25 December. Without Hellsworn you simply depend more on your boons.",
         ],
       },

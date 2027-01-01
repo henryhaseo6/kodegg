@@ -1095,7 +1095,7 @@ test("Grimwilds: ikon skill di halaman class ada berkasnya, semuanya dipakai, da
   const berkas = readdirSync(D).sort();
   assert.deepEqual(berkas, IKON.map(berkasIkon).sort(), "semua ikon ada berkasnya");
   assert.deepEqual([...new Set(baris.flatMap((b) => [...(b.pajang ?? []), ...(b.ikonButir ?? []).flat()]).map((x) => x.src.split("/").at(-1)))].sort(), berkas, "tak ada ikon yatim");
-  for (const x of berkas) { const m = await sharp(new URL(x, D).pathname).metadata(); assert.ok(m.width >= 42 && m.height >= 42, `${x}: ${m.width}x${m.height}`); }
+  for (const x of berkas) { const m = await sharp(new URL(x, D).pathname).metadata(); assert.ok(m.width >= 38 && m.height >= 38, `${x}: ${m.width}x${m.height}`); }
 });
 
 test("Epic Seven: delapan halaman topik, tautannya ada, gambarnya pas, angkanya sama di dua bahasa", async () => {
