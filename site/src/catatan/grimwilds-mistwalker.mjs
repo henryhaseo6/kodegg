@@ -62,7 +62,7 @@ export const mistwalker = {
       en: "The targets solo players use at Dread 60 and up. Most failed runs in the threads ended for lack of lifesteal, so go through this list before you enter the Hollow.",
       langkah: {
         id: [
-          "Pilih vow dengan hati-hati: lepas Thornhide, Sharpened Fangs, dan vow yang membuat musuh mencuri buff atau mana.",
+          "Pilih vow dengan hati-hati: lepas Thornhide dan Sharpened Fangs.",
           "Tiga camp pertama: tandai Sharp Reply, Drain Touch, Thin Air, dan Cold Hands, lalu Wisp Blade di Deck of Fortune.",
           "Ambil Oath of the Tithe selama lifesteal-mu masih kecil. Pindah ke Hollow Crown saat lifesteal dan boon sudah bagus.",
           "Sebelum Hollow, punya minimal 25 Con, sekitar 130 HP, dan lifesteal 6 sampai 8%.",
@@ -71,7 +71,7 @@ export const mistwalker = {
           "Simpan Enshrouded untuk serangan yang bisa membunuhmu sekali pukul. Jangan memakainya sebagai langkah rutin.",
         ],
         en: [
-          "Choose your vows with care: leave off Thornhide, Sharpened Fangs, and any vow that lets enemies steal buffs or mana.",
+          "Choose your vows with care: leave off Thornhide and Sharpened Fangs.",
           "First three camps: mark Sharp Reply, Drain Touch, Thin Air and Cold Hands, then Wisp Blade at the Deck of Fortune.",
           "Take the Oath of the Tithe while your lifesteal is low. Switch to Hollow Crown once your lifesteal and boons are good.",
           "Before the Hollow, have at least 25 Con, about 130 health, and 6 to 8% lifesteal.",
@@ -565,7 +565,7 @@ export const mistwalker = {
       en: "Vows raise your Dread, and choosing them well often decides more than your build. On 26 December ari shared a video of a Dread 84 run with the solo build, which we have not watched, but says the guide itself is meant for XP and for playing as a duo. Another player's result screen from the same day shows Dread 80 solo in 1:45:48.",
       butir: {
         id: [
-          "Hindari: Thornhide, Sharpened Fangs, Stirred Depths, dan vow yang mencuri buff atau mana. Kalau terpaksa, ambil rank rendah.",
+          "Hindari: Thornhide, Sharpened Fangs, dan Stirred Depths. Kalau terpaksa, ambil rank rendah.",
           "Kalau musuh memukul terlalu sakit, lepas Bloodscent, Gilded Hunt, atau Elder Wilds II.",
           "Relatif aman: Shift Change, Grizzled Wilds, dan kebanyakan vow camp dan persediaan. Grimwood Fog dan Deeper Woods diperdebatkan: beberapa pemain mengambilnya, kzuda menyarankan menghindarinya.",
           "Rute yang bagus di Hollow: Tithe Hold, Ossarch, dan mimic di Lost Delver. Jangan masuk Tithe Hold dengan HP rendah, karena boss-nya pernah memukul 230.",
@@ -573,7 +573,7 @@ export const mistwalker = {
           "Lama run di layar hasil: 46 menit untuk Dread 70 yang cepat, dan antara 1 jam 19 menit sampai hampir 2 jam untuk Dread 84. ari menekankan bahwa Dread 84 solo lebih banyak soal keberuntungan dan tidak bisa dibuat stabil.",
         ],
         en: [
-          "Avoid: Thornhide, Sharpened Fangs, Stirred Depths, and vows that steal buffs or mana. If you must take one, take a low rank.",
+          "Avoid: Thornhide, Sharpened Fangs and Stirred Depths. If you must take one, take a low rank.",
           "If enemies hit too hard, drop Bloodscent, Gilded Hunt or Elder Wilds II.",
           "Fairly safe: Shift Change, Grizzled Wilds, and most of the camp and supply vows. Grimwood Fog and Deeper Woods are disputed: some players take them, kzuda advises against both.",
           "Good stops in the Hollow: the Tithe Hold, the Ossarch, and the mimic at the Lost Delver. Do not enter the Tithe Hold with low health, because its boss has hit for 230.",

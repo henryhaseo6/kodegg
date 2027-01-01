@@ -44,14 +44,14 @@ export const paladin = {
         id: [
           "Zeal untuk menyerang: skill holy-mu memasang Holy Flame, dan skill penutup meledakkannya.",
           "Aegis untuk bertahan: musuh lebih sering mengincarmu, damage yang kamu terima turun, dan skill-mu menyembuhkan tim.",
-          "Pindah ke Aegis langsung menyembuhkan orang yang paling terluka di tim, bisa teman atau kamu sendiri, sebesar 6% HP maksimalnya, ditambah 0,3% untuk setiap poin Faith-mu.",
+          "Pindah ke Aegis langsung menyembuhkan orang yang paling terluka di tim, bisa teman atau kamu sendiri, sebesar 6% HP maksimalnya, ditambah bonus dari Faith-mu. Angka 6% ini dari sebelum New Beginnings.",
           "Warna pedangnya menunjukkan stance: emas berarti Zeal, perak berarti Aegis. Angka Threat-mu 100 di Zeal dan 200 di Aegis.",
           "Teruslah berpindah, apa pun peranmu. Heal, ward, dan bonus damage keluar waktu kamu berpindah, bukan waktu diam di satu stance.",
         ],
         en: [
           "Zeal is for attacking: your holy skills put Holy Flame on enemies, and your finishers set it off.",
           "Aegis is for defending: enemies target you more often, you take less damage, and your skills heal the team.",
-          "Switching to Aegis at once heals whoever is most wounded in the team, an ally or yourself, for 6% of their max health, plus 0.3% for each point of your Faith.",
+          "Switching to Aegis at once heals whoever is most wounded in the team, an ally or yourself, for 6% of their max health, plus a bonus from your Faith. The 6% is from before New Beginnings.",
           "The colour of the sword shows your stance: gold means Zeal, silver means Aegis. Your Threat reads 100 in Zeal and 200 in Aegis.",
           "Keep switching, whatever your role. The heal, the ward and the damage bonus come from the switch, not from sitting in one stance.",
         ],
