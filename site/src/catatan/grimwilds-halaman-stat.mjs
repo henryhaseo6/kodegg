@@ -210,19 +210,19 @@ export const stat = {
       butir: {
         id: [
           "Wizard: Int sampai 100 mana, 15 Con, 10 Dex, lalu 2:1 Int dan Con. Sejak update, satu penulis build bilang Dex boleh dilewati.",
-          "Gravewarden: 15 Int dulu, lalu 2:1 Int dan Con. Build burst memakai 2:1 Con dan Int.",
+          "Gravewarden: 15 Int dulu, lalu 2:1 Int dan Con. Build burst dan build Black King memakai 2:1 Con dan Int. Sejak patch 1 Januari, heal-nya juga naik dengan Int.",
           "Bard: 20 Int dulu, lalu Con dan Int seimbang. Satu penulis build menyarankan 2:1 Int dan Con pada 1 Januari.",
           "Priest: healer 20 Faith, 20 Con, sisanya Faith. DPS 9 atau 19 Con, lalu hanya Faith.",
           "Paladin: tank 10 Faith dengan Priest atau 15 tanpa Priest, sisanya Con. DPS solo di Dread tinggi: 35 Con, lalu Faith.",
-          "Warlock: 2:1 Faith dan Con. Mulai Occultist dengan pembagian yang sama.",
+          "Warlock: 2:1 Faith dan Con. Untuk Malice solo, satu penulis build memakai Con dulu, lalu 1:1. Mulai Occultist dengan 2:1 yang sama.",
         ],
         en: [
           "Wizard: Int until 100 mana, 15 Con, 10 Dex, then 2:1 Int and Con. Since the update, one build's author says you can skip the Dex.",
-          "Gravewarden: 15 Int first, then 2:1 Int and Con. The burst build runs 2:1 Con and Int.",
+          "Gravewarden: 15 Int first, then 2:1 Int and Con. The burst and Black King builds run 2:1 Con and Int. Since the 1 January patch, its healing grows with Int too.",
           "Bard: 20 Int first, then Con and Int evenly. One build's author suggested 2:1 Int and Con on 1 January.",
           "Priest: as a healer 20 Faith, 20 Con, the rest into Faith. As DPS 9 or 19 Con, then only Faith.",
           "Paladin: as a tank 10 Faith with a Priest or 15 without one, the rest into Con. Solo DPS at high Dread: 35 Con, then Faith.",
-          "Warlock: 2:1 Faith and Con. Start the Occultist with the same split.",
+          "Warlock: 2:1 Faith and Con. For solo Malice, one build's author takes Con first, then 1:1. Start the Occultist with the same 2:1 split.",
         ],
       },
     },

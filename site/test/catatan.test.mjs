@@ -1870,11 +1870,11 @@ test("Volleyball Legends: 5 halaman topik lengkap, gambarnya benar, dan angkanya
   for (const b of topik.flatMap((t) => t.baris)) for (const [id, en] of [[b.id, b.en], ...["butir", "langkah"].flatMap((k) => (b[k]?.id ?? []).map((x, i) => [x, b[k].en[i]]))]) assert.equal(n(id), n(en), id);
 });
 
-test("Bee Swarm Simulator: empat halaman topik, tiap gambar dipakai dan ukurannya benar, susunan combo cocok dengan SUSUNAN, angkanya sama di dua bahasa", async () => {
+test("Bee Swarm Simulator: sembilan halaman topik, tiap gambar dipakai dan ukurannya benar, susunan combo cocok dengan SUSUNAN, angkanya sama di dua bahasa", async () => {
   const { readdirSync } = await import("node:fs"), sharp = (await import("sharp")).default;
   const { SUSUNAN } = await import("../src/catatan/bee-swarm-susunan.mjs"), { TAK_PEKA_HURUF } = await import("../src/lib/robloxSteps.mjs");
   const c = catatanGame("bee-swarm-simulator"), topik = c.angka.filter((a) => a.soal === "kelas"), slug = topik.map((a) => a.kelas.slug);
-  assert.deepEqual(slug, ["beesmas", "hive-combos", "anomalies", "beginner"]);
+  assert.deepEqual(slug, ["beesmas", "hive-combos", "anomalies", "beginner", "bosses", "event-bees", "planters-nectar", "blue-hive", "red-hive"]);
   for (const a of topik) assert.ok(a.baris.length >= 10, a.kelas.slug);
   for (const b of c.angka.flatMap((a) => a.baris)) if (b.kelas) assert.ok(slug.includes(b.kelas), b.kelas);
   const baris = c.angka.flatMap((a) => a.baris), foto = baris.flatMap((b) => b.foto ?? []), pajang = baris.flatMap((b) => b.pajang ?? []);

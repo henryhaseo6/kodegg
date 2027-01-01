@@ -105,7 +105,8 @@ export const BATAS_BESAR = 10;
 
 /**
  * Kapan panduannya terakhir berubah BESAR (28 Des 2026, untuk "Panduan terbaru" di beranda): halaman topik atau class
- * baru, atau sedikitnya BATAS_BESAR baris/bagian ditambah atau diubah sekali jalan. Entri halaman Update tak dihitung.
+ * baru, atau sedikitnya BATAS_BESAR baris/bagian DITAMBAH sekali jalan. Baris lama yang cuma disesuaikan sesudah patch tidak
+ * dihitung (1 Jan 2027: Kizuna, Ragdoll Soccer, Area 51 naik karena itu), begitu juga entri halaman Update.
  * Belum pernah: waktu catatannya mulai dicatat. Murni.
  * @param {{ terbit: string|null, acara: object[] }} log  hasil logGame
  */
@@ -113,7 +114,7 @@ export function ubahBesar({ terbit, acara }) {
   const besar = ({ h }) => {
     const isi = Object.entries(h).filter(([k]) => k !== "update");
     return isi.some(([k, b]) => !HAL_TETAP.includes(k) && b.some((x) => x[0] === "+"))
-      || isi.flatMap(([, b]) => b).reduce((n, x) => n + (x[3]?.length ?? 1), 0) >= BATAS_BESAR;
+      || isi.flatMap(([, b]) => b).reduce((n, x) => n + (x[3]?.filter((y) => y[0] === "+").length ?? (x[0] === "+" ? 1 : 0)), 0) >= BATAS_BESAR;
   };
   return acara.find(besar)?.w ?? terbit;
 }

@@ -13,19 +13,19 @@ const NEWS = "https://discord.com/channels/427553293862961153/427560506832715796
 
 export default {
   halaman: {
-    topik: t("Beesmas, Hive Combo & Anomaly", "Beesmas, Hive Combos & Anomalies"),
+    topik: t("Beesmas, Boss & Warna Hive", "Beesmas, Bosses & Hive Colours"),
     update: t(
       "Update Bee Swarm Simulator terbaru: Beesmas 2026, 204 Hive Combo, Anomaly, aura x2, dan riwayat update sebelumnya.",
       "The latest Bee Swarm Simulator updates: Beesmas 2026, 204 Hive Combos, Anomalies, the x2 aura and earlier updates.",
     ),
     panduan: t(
-      "Panduan Bee Swarm Simulator: Beesmas 2026, Hive Combo, Anomaly, rute pemula, harga slot, dan kode tersembunyi.",
-      "Bee Swarm Simulator guide: Beesmas 2026, Hive Combos, Anomalies, beginner route, slot prices and hidden codes.",
+      "Panduan Bee Swarm Simulator: Beesmas 2026, Hive Combo, rute pemula, boss, Event Bee, planter, serta hive biru dan merah.",
+      "Bee Swarm Simulator guide: Beesmas 2026, Hive Combos, beginner route, bosses, Event Bees, planters, blue and red hives.",
     ),
   },
   gambarMilik: "Onett",
   gambarAsal: t("dari halaman resminya di Roblox, serta screenshot pemain di Discord resminya", "comes from its official Roblox page and player screenshots on its official Discord"),
-  diperbarui: "2027-01-01T08:43:00Z",
+  diperbarui: "2027-01-01T09:13:00Z",
   ringkas: t(
     "Bee Swarm Simulator adalah game buatan Onett di Roblox. Kamu menetaskan bee, mengumpulkan pollen di field, mengubahnya jadi Honey, lalu membuka area dan quest baru. Sejak 25 Desember 2026 ada Beesmas 2026, 204 Hive Combo, dan tiga Anomaly.",
     "Bee Swarm Simulator is a Roblox game made by Onett. You hatch bees, collect pollen in fields, turn it into Honey, then unlock new areas and quests. Since 25 December 2026 it has Beesmas 2026, 204 Hive Combos and three Anomalies.",
@@ -133,24 +133,24 @@ export default {
       judul: t("Jadwal boss dan mob", "Boss and mob timers"),
       ket: t("Gifted Vicious Bee memotong waktu tunggu mob sebesar 15%, kecuali Mondo Chick.", "A Gifted Vicious Bee cuts mob respawn times by 15%, except for Mondo Chick."),
       baris: [
-        { nama: "King Beetle", id: "Level 7, 2.500 darah, kembali tiap 24 jam. Peluang 1 banding 7 memberi King Beetle Amulet.", en: "Level 7, 2,500 health, back every 24 hours. It has a 1 in 7 chance to drop a King Beetle Amulet." },
-        { nama: "Tunnel Bear", id: "Level 9, 10.000 darah, kembali tiap 48 jam. Sentuhannya langsung mematikan, jadi terus bergerak maju.", en: "Level 9, 10,000 health, back every 48 hours. One touch kills you, so keep moving forward." },
-        { nama: "Stump Snail", id: "Level 6, 30.000.000 darah, kembali tiap 96 jam. Kerusakanmu tersimpan di antara sesi.", en: "Level 6, 30,000,000 health, back every 96 hours. Your damage is saved between sessions." },
-        { nama: "Coconut Crab", id: "Level 12, 250.000 darah, kembali tiap 36 jam. Dua pemain menyarankan bee level 11 atau 12 dulu.", en: "Level 12, 250,000 health, back every 36 hours. Two players suggest bees at level 11 or 12 first." },
-        { nama: "Mondo Chick", id: "Level 8, 300.000 darah, muncul tiap awal jam di Mountain Top Field. Semua orang di server menyerangnya bersama.", en: "Level 8, 300,000 health, spawns on the hour at the Mountain Top Field. Everyone on the server fights it together." },
-        { nama: "Commando Chick", id: "Levelnya naik mengikuti jumlah tangkapanmu, dan ia kembali tiap 30 menit. Tangkapan ke-50 memberi Mythic Egg.", en: "Its level rises with your captures, and it is back every 30 minutes. The 50th capture drops a Mythic Egg." },
+        { nama: "King Beetle", kelas: "bosses", id: "Level 7, 2.500 darah, kembali tiap 24 jam. Peluang 1 banding 7 memberi King Beetle Amulet.", en: "Level 7, 2,500 health, back every 24 hours. It has a 1 in 7 chance to drop a King Beetle Amulet." },
+        { nama: "Tunnel Bear", kelas: "bosses", id: "Level 9, 10.000 darah, kembali tiap 48 jam. Sentuhannya langsung mematikan, jadi terus bergerak maju.", en: "Level 9, 10,000 health, back every 48 hours. One touch kills you, so keep moving forward." },
+        { nama: "Stump Snail", kelas: "bosses", id: "Level 6, 30.000.000 darah, kembali tiap 96 jam. Kerusakanmu tersimpan di antara sesi.", en: "Level 6, 30,000,000 health, back every 96 hours. Your damage is saved between sessions." },
+        { nama: "Coconut Crab", kelas: "bosses", id: "Level 12, 250.000 darah, kembali tiap 36 jam. Dua pemain menyarankan bee level 11 atau 12 dulu.", en: "Level 12, 250,000 health, back every 36 hours. Two players suggest bees at level 11 or 12 first." },
+        { nama: "Mondo Chick", kelas: "bosses", id: "Level 8, 300.000 darah, muncul tiap awal jam di Mountain Top Field. Semua orang di server menyerangnya bersama.", en: "Level 8, 300,000 health, spawns on the hour at the Mountain Top Field. Everyone on the server fights it together." },
+        { nama: "Commando Chick", kelas: "bosses", id: "Levelnya naik mengikuti jumlah tangkapanmu, dan ia kembali tiap 30 menit. Tangkapan ke-50 memberi Mythic Egg.", en: "Its level rises with your captures, and it is back every 30 minutes. The 50th capture drops a Mythic Egg." },
       ],
     },
     {
       judul: t("Bonus Gifted dari Event Bee", "Gifted bonuses from Event Bees"),
       ket: t("Berlaku untuk seluruh hive. Pakai ini untuk memilih siapa yang mendapat Star Treat.", "These apply to your whole hive. Use them to decide who gets your Star Treat."),
       baris: [
-        { nama: "Tabby Bee", kelas: "beginner", id: "+50% Critical Power. Pilihan pertama menurut wiki dan kebanyakan pemain.", en: "+50% Critical Power. The first pick according to the wiki and most players." },
-        { nama: "Vicious Bee", id: "Mob kembali 15% lebih cepat. Cocok kalau kamu sedang mengejar quest Polar Bear.", en: "Mobs respawn 15% faster. A good fit while you work on Polar Bear's quests." },
-        { nama: "Photon Bee", id: "+5% Instant Conversion.", en: "+5% Instant Conversion." },
-        { nama: "Festive Bee", id: "x1,25 Convert Rate di hive.", en: "x1.25 Convert Rate at the hive." },
-        { nama: "Puppy Bee", id: "+20% Bond dari treat. Menguntungkan saat kamu mulai menaikkan semua bee ke level 15 dan lebih.", en: "+20% Bond from treats. It pays off once you start raising all your bees to level 15 and up." },
-        { nama: t("Cobalt dan Crimson Bee", "Cobalt and Crimson Bee"), id: "Masing-masing +15% Instant Blue Conversion dan +15% Instant Red Conversion. Tunggu sampai hive-mu satu warna.", en: "+15% Instant Blue Conversion and +15% Instant Red Conversion. Wait until your hive is one colour." },
+        { nama: "Tabby Bee", kelas: "event-bees", id: "+50% Critical Power. Pilihan pertama menurut wiki dan kebanyakan pemain.", en: "+50% Critical Power. The first pick according to the wiki and most players." },
+        { nama: "Vicious Bee", kelas: "event-bees", id: "Mob kembali 15% lebih cepat. Cocok kalau kamu sedang mengejar quest Polar Bear.", en: "Mobs respawn 15% faster. A good fit while you work on Polar Bear's quests." },
+        { nama: "Photon Bee", kelas: "event-bees", id: "+5% Instant Conversion.", en: "+5% Instant Conversion." },
+        { nama: "Festive Bee", kelas: "event-bees", id: "x1,25 Convert Rate di hive.", en: "x1.25 Convert Rate at the hive." },
+        { nama: "Puppy Bee", kelas: "event-bees", id: "+20% Bond dari treat. Menguntungkan saat kamu mulai menaikkan semua bee ke level 15 dan lebih.", en: "+20% Bond from treats. It pays off once you start raising all your bees to level 15 and up." },
+        { nama: t("Cobalt dan Crimson Bee", "Cobalt and Crimson Bee"), kelas: "event-bees", id: "Masing-masing +15% Instant Blue Conversion dan +15% Instant Red Conversion. Tunggu sampai hive-mu satu warna.", en: "+15% Instant Blue Conversion and +15% Instant Red Conversion. Wait until your hive is one colour." },
       ],
     },
     {
@@ -169,10 +169,15 @@ export default {
   panduan: {
     ket: t("Wiki ini disebut di Discord resminya dan ditulis oleh komunitas. Berbahasa Inggris, dan isi update baru masih dilengkapi.", "This wiki is named on the official Discord and written by the community. Its pages on the new update are still being filled in."),
     daftar: [
-      { nama: "Bee Swarm Simulator Wiki", oleh: t("komunitas", "the community"), waktu: "2027-01", url: `${WIKI}/Bee_Swarm_Simulator_Wiki`, kelas: ["beesmas", "hive-combos", "anomalies", "beginner"], id: "angka, quest, item, dan ikon di halaman ini", en: "the numbers, quests, items and icons on this page" },
+      { nama: "Bee Swarm Simulator Wiki", oleh: t("komunitas", "the community"), waktu: "2027-01", url: `${WIKI}/Bee_Swarm_Simulator_Wiki`, kelas: ["beesmas", "hive-combos", "anomalies", "beginner", "bosses", "event-bees", "planters-nectar", "blue-hive", "red-hive"], id: "angka, quest, item, dan ikon di halaman ini", en: "the numbers, quests, items and icons on this page" },
       { nama: "Hive Combo", oleh: t("komunitas", "the community"), waktu: "2027-01", url: `${WIKI}/Hive_Combo`, kelas: ["hive-combos", "anomalies"], id: "daftar lengkap 204 combo", en: "the full list of 204 combos" },
       { nama: "Anomaly", oleh: t("komunitas", "the community"), waktu: "2026-12", url: `${WIKI}/Anomaly`, kelas: ["anomalies"], id: "hadiah tiap rank", en: "the rewards of every rank" },
       { nama: "Beesmas", oleh: t("komunitas", "the community"), waktu: "2027-01", url: `${WIKI}/Beesmas`, kelas: ["beesmas"], id: "quest, Gift Box, dan katalognya", en: "its quests, Gift Boxes and catalog" },
+      { nama: "Mobs", oleh: t("komunitas", "the community"), waktu: "2026-12", url: `${WIKI}/Mobs`, kelas: ["bosses"], id: "level, darah, dan waktu kembali tiap mob", en: "level, health and respawn time of every mob" },
+      { nama: "Event Bees", oleh: t("komunitas", "the community"), waktu: "2026-12", url: `${WIKI}/Bees/Event`, kelas: ["event-bees"], id: "statistik dan kemampuan tiap Event Bee", en: "the stats and abilities of every Event Bee" },
+      { nama: "Planter", oleh: t("komunitas", "the community"), waktu: "2026-12", url: `${WIKI}/Planter`, kelas: ["planters-nectar"], id: "hadiah tiap planter di tiap field", en: "what each planter drops in each field" },
+      { nama: "Passive Abilities", oleh: t("komunitas", "the community"), waktu: "2026-12", url: `${WIKI}/Passive_Abilities`, kelas: ["blue-hive", "red-hive"], id: "Pop Star, Scorching Star, dan passive lainnya", en: "Pop Star, Scorching Star and the other passives" },
+      { nama: "Nectar", oleh: t("komunitas", "the community"), waktu: "2026-12", url: `${WIKI}/Nectar`, kelas: ["planters-nectar"], id: "bonus tiap jenis Nectar", en: "the bonuses of every Nectar type" },
     ],
   },
   lain: [

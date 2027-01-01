@@ -58,7 +58,7 @@ export const rogue = {
         id: [
           "Cabang Ambush di kiri: Twist the Knife dan Cheap Shot (1 dan 2).",
           "Cabang Veil di kiri atas: Shadowstep dan Vanishing Act (3 dan 4).",
-          "Keystone Coiled Strike (5). Tiap giliran menunggu di Stealth menambah 20% damage, sampai 3 kali. Gantinya, Stealth tidak lagi memberi dodge.",
+          "Keystone Coiled Strike (5). Tiap giliran menunggu di Stealth menambah 20% damage, sampai 3 kali. Gantinya, Stealth tidak lagi memberi dodge. Sejak patch 1 Januari 2027, kalau Backstab dari Stealth membunuh musuh, kamu tetap di Stealth, stack-mu tidak hilang, dan kamu dapat giliran lagi.",
           "Ujung cabang Hemorrhage: Exsanguinate (6).",
           "Cabang Bloodscent: Blood Scent dan Serrated Knives (7 dan 8).",
           "Cabang Wayfarer sampai Ash Reading (9).",
@@ -66,7 +66,7 @@ export const rogue = {
         en: [
           "The Ambush branch on the left: Twist the Knife and Cheap Shot (1 and 2).",
           "The Veil branch at the top left: Shadowstep and Vanishing Act (3 and 4).",
-          "The Coiled Strike keystone (5). Each turn you wait in Stealth adds 20% damage, up to 3 times. In return, Stealth no longer gives dodge.",
+          "The Coiled Strike keystone (5). Each turn you wait in Stealth adds 20% damage, up to 3 times. In return, Stealth no longer gives dodge. Since the 1 January 2027 patch, a Backstab from Stealth that kills keeps you in Stealth with your stacks, and you go again.",
           "The end of the Hemorrhage branch: Exsanguinate (6).",
           "The Bloodscent branch: Blood Scent and Serrated Knives (7 and 8).",
           "The Wayfarer branch up to Ash Reading (9).",
