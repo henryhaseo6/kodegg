@@ -94,8 +94,8 @@ const clan = (n) => t(`Clan peringkat 1 di ${n}`, `The #1 clan in the ${n}`);
 export const GARGANTUAN = {
   judul: t("Semua Gargantuan dari event, Desember 2025 sampai sekarang", "Every event Gargantuan since December 2025"),
   ket: t(
-    "Dari catatan Update 72 sampai 108. Gargantuan yang hanya ada di paket berbayar atau dibagikan saat Admin Abuse tidak dimasukkan. Sebagian besar event-nya sudah selesai.",
-    "From the notes of Updates 72 to 108. Gargantuans found only in paid packs or handed out during Admin Abuse are left out. Most of these events have ended.",
+    "Dari catatan Update 72 sampai 108. Gargantuan yang hanya ada di paket berbayar atau dibagikan saat Admin Abuse tidak dimasukkan. Gargantuan Party Crown Goat dari Update 109 ada di bagian New Year Show. Sebagian besar event-nya sudah selesai.",
+    "From the notes of Updates 72 to 108. Gargantuans found only in paid packs or handed out during Admin Abuse are left out. The Gargantuan Party Crown Goat from Update 109 is in the New Year Show section. Most of these events have ended.",
   ),
   kolom: { id: ["Gargantuan", "Update", "Cara mendapatnya waktu itu"], en: ["Gargantuan", "Update", "How it was obtained"] },
   ikon,
@@ -134,7 +134,7 @@ export const GARGANTUAN = {
 
 export const TITANIC = {
   judul: t("Titanic dari event sejak Oktober 2026", "Event Titanics since October 2026"),
-  ket: t("Dari catatan Update 96 sampai 108, yang terbaru di atas. Titanic dari paket berbayar tidak dimasukkan.", "From the notes of Updates 96 to 108, newest first. Titanics from paid packs are left out."),
+  ket: t("Dari catatan Update 96 sampai 108, yang terbaru di atas. Dua Titanic Party Crown dari Update 109 ada di bagian New Year Show. Titanic dari paket berbayar tidak dimasukkan.", "From the notes of Updates 96 to 108, newest first. The two Party Crown Titanics from Update 109 are in the New Year Show section. Titanics from paid packs are left out."),
   kolom: { id: ["Titanic", "Update", "Cara mendapatnya"], en: ["Titanic", "Update", "How to get it"] },
   ikon,
   data: dua([
