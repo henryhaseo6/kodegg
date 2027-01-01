@@ -22823,7 +22823,24 @@
    "kandidat": [],
    "cuplikan": "@everyone ## 🇹🇭 แจ้งเรื่องเข้าเกมแล้วเด้ง 267 01/01/2027 ใครที่กดเข้าเกมแล้วเด้งออก ขึ้นรหัส 267 น่าจะมาจากระบบเข้าเกมในอัปเดตคืนนี้ มือถือกับไอแพดโดนเยอะสุด เราปิดส่วนนั้นแล้ว ลองเข้าใหม่ตามนี้ได้เลยครับ 1. ปิดแอป Roblox แล้วรอ 2 นาที 2. ปิดแอปอื่น ถ้าเน็ตช้าให้ใช้ Wi-Fi 3. เข",
    "gambarSejak": "2027-01-01T14:01:14.277Z",
-   "ai": true
+   "ai": true,
+   "ocr": {
+    "selesai": true,
+    "versi": 2,
+    "tanpaKode": true,
+    "waktu": "2027-01-01T14:08:53.409Z",
+    "gambar": 1,
+    "jejak": [
+     "AMUiN",
+     "NATIVE SOUTHERNER",
+     "267",
+     "Roblo",
+     "Close Roblox and wait 2 minutes",
+     "Close other apps, use Wi-Fi if it is slow",
+     "Join again and let it finish loading",
+     "267"
+    ]
+   }
   }
  ]
 }
