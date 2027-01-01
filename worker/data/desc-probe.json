@@ -30542,7 +30542,7 @@
   "bang": {
    "tulis": "Bang",
    "pertama": 1792123484547,
-   "terakhir": "2026-12-21"
+   "terakhir": "2027-01-01"
   },
   "magma": {
    "tulis": "Magma",
@@ -106197,7 +106197,7 @@
   "bang": {
    "tulis": "Bang",
    "pertama": 1794967555632,
-   "terakhir": "2026-12-21"
+   "terakhir": "2027-01-01"
   },
   "bare": {
    "tulis": "Bare",
@@ -116975,6 +116975,11 @@
   "mods": {
    "tulis": "mods",
    "pertama": 1798398376998,
+   "terakhir": "2027-01-01"
+  },
+  "bang": {
+   "tulis": "Bang",
+   "pertama": 1798797960355,
    "terakhir": "2027-01-01"
   }
  },

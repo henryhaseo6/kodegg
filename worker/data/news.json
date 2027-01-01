@@ -1,10 +1,26 @@
 {
-  "updatedAt": "2027-01-01T09:01:35.351Z",
+  "updatedAt": "2027-01-01T10:01:36.324Z",
   "counts": {
-    "active": 103,
+    "active": 102,
     "archived": 200
   },
   "articles": [
+    {
+      "game": "gi",
+      "gameName": "Genshin Impact",
+      "title": {
+        "en": "Cutscene Animation: \"Born of Love\" | Genshin Impact",
+        "id": "Adegan Animasi \"Terlahir dari Cinta\" | Genshin Impact"
+      },
+      "excerpt": {
+        "en": "Drawing on the power and authority of a Descender, the Tsaritsa lifted the curse that bound the hilichurls. \"Let children born of love suffer this world's agonies no longer.\"",
+        "id": "Dengan kekuatan dan kedudukan Descender, Tsaritsa membatalkan kutukan yang menyelimuti para Hilichurl. \"Jangan biarkan anak-anak yang terlahir dari cinta menanggung penderitaan dun"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/31/0/8aef32c92dfbf0aeb270d4dd2c21cc86_21093598501745705.jpeg",
+      "url": "https://www.hoyolab.com/article/48016650",
+      "source": "HoYoLAB",
+      "publishedAt": "2027-01-01T10:00:04.000Z"
+    },
     {
       "game": "zzz",
       "gameName": "Zenless Zone Zero",
@@ -582,22 +598,6 @@
       "publishedAt": "2026-12-28T10:30:06.000Z"
     },
     {
-      "game": "gi",
-      "gameName": "Genshin Impact",
-      "title": {
-        "en": "\"Winter Funfair Frolic\" Is Coming Soon!",
-        "id": "\"Winter Funfair Frolic\" Is Coming Soon!"
-      },
-      "excerpt": {
-        "en": "Hello Travelers, the \"Winter Funfair Frolic\" event will be available on December 28~ Complete Warm Winter Missions to obtain the exclusive \"Angry Stomp\" action, winter-themed bubbl",
-        "id": "Hello Travelers, the \"Winter Funfair Frolic\" event will be available on December 28~ Complete Warm Winter Missions to obtain the exclusive \"Angry Stomp\" action, winter-themed bubbl"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/25/ac91d9d6859d1203af780011c8d9d782_4076892111565900621.jpg",
-      "url": "https://www.hoyolab.com/article/47961980",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-27T10:00:04.000Z"
-    },
-    {
       "game": "hsr",
       "gameName": "Honkai: Star Rail",
       "title": {
@@ -758,22 +758,6 @@
       "publishedAt": "2026-12-23T06:05:04.000Z"
     },
     {
-      "game": "tot",
-      "gameName": "Tears of Themis",
-      "title": {
-        "en": "✦Tears of Themis × Anhui Travel ✦ Collab Special Reward",
-        "id": "✦Tears of Themis × Anhui Travel ✦ Collab Special Reward"
-      },
-      "excerpt": {
-        "en": "Let's wander freely where mountains meet the waters. On 2026/12/31 11:00（UTC+9）, DAVIS will release a redemption code on Tears of Themis Official X account for collab-limited \"Trav",
-        "id": "Let's wander freely where mountains meet the waters. On 2026/12/31 11:00（UTC+9）, DAVIS will release a redemption code on Tears of Themis Official X account for collab-limited \"Trav"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/22/2cb6fede78b342303da55b425e4b2e53_5870879245607031715.jpg",
-      "url": "https://www.hoyolab.com/article/47913649",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-23T04:00:06.000Z"
-    },
-    {
       "game": "hsr",
       "gameName": "Honkai: Star Rail",
       "title": {
@@ -786,6 +770,22 @@
       },
       "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/21/b44ef4354aa7d8e9bbd51b6b561454d2_5322580988937759890.jpg",
       "url": "https://www.hoyolab.com/article/47913650",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-23T04:00:06.000Z"
+    },
+    {
+      "game": "tot",
+      "gameName": "Tears of Themis",
+      "title": {
+        "en": "✦Tears of Themis × Anhui Travel ✦ Collab Special Reward",
+        "id": "✦Tears of Themis × Anhui Travel ✦ Collab Special Reward"
+      },
+      "excerpt": {
+        "en": "Let's wander freely where mountains meet the waters. On 2026/12/31 11:00（UTC+9）, DAVIS will release a redemption code on Tears of Themis Official X account for collab-limited \"Trav",
+        "id": "Let's wander freely where mountains meet the waters. On 2026/12/31 11:00（UTC+9）, DAVIS will release a redemption code on Tears of Themis Official X account for collab-limited \"Trav"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/22/2cb6fede78b342303da55b425e4b2e53_5870879245607031715.jpg",
+      "url": "https://www.hoyolab.com/article/47913649",
       "source": "HoYoLAB",
       "publishedAt": "2026-12-23T04:00:06.000Z"
     },
@@ -1636,7 +1636,9 @@
       "url": "https://www.hoyolab.com/article/47654715",
       "source": "HoYoLAB",
       "publishedAt": "2026-12-04T03:31:32.000Z"
-    },
+    }
+  ],
+  "archive": [
     {
       "game": "zzz",
       "gameName": "Zenless Zone Zero",
@@ -1651,10 +1653,9 @@
       "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/02/7519fb11d551f379b7d9ebd34af0eca9_3888412369098851966.png",
       "url": "https://www.hoyolab.com/article/47633104",
       "source": "HoYoLAB",
-      "publishedAt": "2026-12-02T09:22:01.000Z"
-    }
-  ],
-  "archive": [
+      "publishedAt": "2026-12-02T09:22:01.000Z",
+      "archivedAt": "2027-01-01T10:01:36.324Z"
+    },
     {
       "game": "zzz",
       "gameName": "Zenless Zone Zero",
@@ -5037,23 +5038,6 @@
       "source": "Wuthering Waves",
       "publishedAt": "2026-07-15T09:48:36.000Z",
       "archivedAt": "2026-08-14T10:04:09.986Z"
-    },
-    {
-      "game": "wuwa",
-      "gameName": "Wuthering Waves",
-      "title": {
-        "en": "New Challenge Cycle for \"Endstate Matrix\" Coming Soon!",
-        "id": "New Challenge Cycle for \"Endstate Matrix\" Coming Soon!"
-      },
-      "excerpt": {
-        "en": "After the Version 3.5 update, Endstate Matrix will enter its second Challenge Cycle, Adversity Vanguard. The challenge rules and rewards will also be updated. Rovers, come check ou",
-        "id": "After the Version 3.5 update, Endstate Matrix will enter its second Challenge Cycle, Adversity Vanguard. The challenge rules and rewards will also be updated. Rovers, come check ou"
-      },
-      "image": "https://hw-media-cdn-mingchao.kurogame.com/object/1784044800000/x3n1n795dvmzdgtqw5-1784095729088.jpg",
-      "url": "https://wutheringwaves.kurogames.com/en/main/news/detail/5150",
-      "source": "Wuthering Waves",
-      "publishedAt": "2026-07-15T06:14:00.000Z",
-      "archivedAt": "2026-08-14T08:06:37.794Z"
     }
   ]
 }

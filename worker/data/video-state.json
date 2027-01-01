@@ -1,8 +1,7 @@
 {
  "date": "2027-01-01",
- "todayCount": 46,
+ "todayCount": 47,
  "posted": {
-  "hi3:flavor1": true,
   "hi3:flavor2": true,
   "hi3:flavor3": true,
   "hi3:flavor4": true,
@@ -4001,9 +4000,18 @@
   "cyberpsychosis:15KLIKES": true,
   "meme-defense:NEWYEAR": true,
   "meme-defense:THANKSFOR25KLIKES": true,
-  "anime-expeditions:letitsnow": true
+  "anime-expeditions:letitsnow": true,
+  "supes:15KLIKES": true
  },
  "log": [
+  {
+   "at": "2027-01-01T10:07:56.555Z",
+   "game": "supes",
+   "name": "SUPES",
+   "videoId": "Cuhn89qDkwM",
+   "title": "SUPES Codes (January 2027) 🎁 New Codes — Updated January 1, 2027 | KodeGG",
+   "mode": "upload"
+  },
   {
    "at": "2027-01-01T09:22:58.492Z",
    "game": "anime-expeditions",
@@ -6397,14 +6405,6 @@
    "name": "Hypershot",
    "videoId": "pZQW1SJqqz8",
    "title": "Hypershot Codes (December 2026) 🎁 Kode Terbaru Update 28 Desember 2026 — KodeGG",
-   "mode": "upload"
-  },
-  {
-   "at": "2026-12-27T17:28:52.255Z",
-   "game": "fish-it",
-   "name": "Fish It",
-   "videoId": "jpvzUaK8f7w",
-   "title": "Fish It Codes (December 2026) 🎁 Kode Terbaru Update 28 Desember 2026 — KodeGG",
    "mode": "upload"
   }
  ],
