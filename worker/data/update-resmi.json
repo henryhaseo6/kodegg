@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T11:41:24.008Z",
+ "updatedAt": "2027-01-01T12:12:11.530Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -8885,7 +8885,7 @@
    {
     "id": "1587470607598096500",
     "waktu": "2026-12-28T16:00:33.712Z",
-    "url": "https://discord.com/channels/342452785658331137/499431303482179584/1588044192771219609",
+    "url": "https://discord.com/channels/342452785658331137/499431303482179584/1588527263387754547",
     "jenis": "update",
     "sampai": "2027-02-07",
     "judul": {
@@ -8893,29 +8893,23 @@
      "en": "M8 Pass"
     },
     "isi": {
-     "id": "M8 Pass berlangsung 1 Januari sampai 7 Februari. Di Level 45 kamu mendapat Alpha \"Nazar Sentinel\" gratis, dan membeli pass langsung memberi Freya \"Ardent Blaze\".",
-     "en": "The M8 Pass runs from 1 January to 7 February. At Level 45 you get Alpha \"Nazar Sentinel\" for free, and buying the pass gives Freya \"Ardent Blaze\" right away."
+     "id": "M8 Pass sudah tersedia dan berlangsung 1 Januari sampai 7 Februari. Di Level 45 kamu mendapat Alpha \"Nazar Sentinel\" gratis, dan membeli Pass langsung memberi Freya \"Ardent Blaze\".",
+     "en": "The M8 Pass is now available and runs from 1 January to 7 February. At Level 45 you get Alpha \"Nazar Sentinel\" for free, and buying the Pass instantly unlocks Freya \"Ardent Blaze\"."
     },
     "rincian": {
      "id": [
-      "Alpha \"Nazar Sentinel\": skin baru, gratis di Level 45",
-      "Freya \"Blaze of Dawn\": terbuka di Pass Level 75",
-      "Tukar skin: dengan harga lebih tinggi, skin Epic dan Prime M8 Freya bisa ditukar dengan set skin Epic dan Prime dari M4 atau M5 pilihanmu",
-      "Freya Figurine: hadiah eksklusif M8, didapat di Level 150",
-      "Hadiah lain: ada hadiah eksklusif M8 lainnya dengan total nilai lebih dari 20.000 Diamonds",
-      "Growth Funds: 3 fund dibeli terpisah dengan Diamonds, hadiahnya didapat saat mencapai level Pass yang disyaratkan",
-      "Upgraded Rebate Fund: semua Diamonds yang dipakai membelinya kembali, plus bonus M8 Pass EXP",
-      "Banner of Morale Fund: total Banner of Morale ×14 dan M8 Card Token ×6. Lucky Gift Fund: total Lucky Gift Token ×700 dan M8 Card Token ×6"
+      "Freya \"Ardent Blaze\": skin EPIC eksklusif M8, langsung terbuka setelah membeli Pass",
+      "Freya \"Blaze of Dawn\": skin PRIME eksklusif M8, terbuka di Pass Level 75",
+      "Eksklusif M8 lainnya: Freya Figurine, Blaze of Dawn Killing Notification, dan Blaze of Dawn Recall Effect",
+      "Tukar skin: dengan membayar lebih, kedua skin Freya eksklusif M8 (EPIC dan PRIME) bisa ditukar dengan pasangan eksklusif turnamen dari M4 atau M5",
+      "Pilihan tukar: berlaku langsung setelah pembelian dan tidak bisa diubah"
      ],
      "en": [
-      "Alpha \"Nazar Sentinel\": a new skin, free at Level 45",
-      "Freya \"Blaze of Dawn\": unlocked at Pass Level 75",
-      "Skin exchange: for a higher price, the M8 Freya Epic and Prime skins can be exchanged for your choice of the Epic and Prime skin set from M4 or M5",
-      "Freya Figurine: an M8 exclusive reward, earned at Level 150",
-      "Other rewards: more M8 exclusive rewards with a total value of over 20,000 Diamonds",
-      "Growth Funds: 3 funds are bought separately with Diamonds, and rewards are earned at the required Pass levels",
-      "Upgraded Rebate Fund: all Diamonds spent on it are returned, plus bonus M8 Pass EXP",
-      "Banner of Morale Fund: Banner of Morale ×14 and M8 Card Token ×6 in total. Lucky Gift Fund: Lucky Gift Token ×700 and M8 Card Token ×6 in total"
+      "Freya \"Ardent Blaze\": M8-exclusive EPIC skin, unlocked instantly when you buy the Pass",
+      "Freya \"Blaze of Dawn\": M8-exclusive PRIME skin, unlocked at Pass Level 75",
+      "More M8 exclusives: Freya Figurine, Blaze of Dawn Killing Notification, and Blaze of Dawn Recall Effect",
+      "Skin swap: by paying more, both M8-exclusive Freya skins (EPIC and PRIME) can be swapped for the matching tournament-exclusive pair from M4 or M5",
+      "Swap choice: takes effect immediately after purchase and can't be changed"
      ]
     }
    },
@@ -9454,6 +9448,41 @@
    }
   ],
   "native-southerner": [
+   {
+    "id": "1588526559302516898",
+    "waktu": "2027-01-01T11:57:04.867Z",
+    "url": "https://discord.com/channels/1570993525959565333/1574132486311645345/1588526474296696863",
+    "jenis": "update",
+    "judul": {
+     "id": "Update 01/01/2027",
+     "en": "Update 01/01/2027"
+    },
+    "isi": {
+     "id": "Emerald Heart menambah 14 ikan baru dengan halaman sendiri di Buku Ikan, dan bengkel perahu punya mesin, komponen, serta warna baru yang membuat perahu lebih cepat.",
+     "en": "Emerald Heart gets 14 new fish with their own page in the fish book, and the boat yard has new engines, parts and colours that make your boat faster."
+    },
+    "rincian": {
+     "id": [
+      "Emerald Heart: 14 ikan baru dengan halaman sendiri di Buku Ikan, dan perahu yang parkir di pintu masuk bisa ditembus",
+      "Bengkel perahu: mesin, komponen, dan warna baru, perahu jadi lebih cepat",
+      "Mesin bensin koin: di sebelah kantor polisi, pilih jumlah uang, ambil selang, lalu isi sendiri",
+      "Pink dolphin: saat mendekati perahu, pemilik perahu dapat hoki tambahan selama ia ada",
+      "Perahu cumi: jaring naik sendiri, dan kalau ditarik sendiri dapat cumi sedikit lebih banyak",
+      "Salt Smash: semua orang melihat peringkat aslinya",
+      "Perbaikan: tidak bisa masuk setelah rakit penuh hiasan naik ke level 9, macet saat memuat kini bisa masuk lagi, dan kotak Natal bisa dibuka dari tas"
+     ],
+     "en": [
+      "Emerald Heart: 14 new fish with their own page in the fish book, and boats parked at the entrance no longer block you",
+      "Boat yard: new engines, parts and colours, and your boat gets faster",
+      "Coin fuel kiosk: next to the police station, pick an amount, grab the hose and fill up",
+      "Pink dolphin: when it swims up to your boat, the boat's owner gets extra luck while it stays",
+      "Squid boat: the net now comes up by itself, and pulling it yourself gives a little more squid",
+      "Salt Smash: everyone sees their real rank",
+      "Fixed: could not join after upgrading a heavily decorated raft to level 9, getting stuck on loading now lets you rejoin, and Christmas boxes open from your bag"
+     ]
+    },
+    "besar": true
+   },
    {
     "id": "1588231388585525310",
     "waktu": "2026-12-31T16:22:47.785Z",
@@ -10479,28 +10508,35 @@
    {
     "id": "1587823032876138549",
     "waktu": "2026-12-29T20:35:36.276Z",
-    "url": "https://discord.com/channels/349051257702580224/371150675393904640/1587569801406980158",
+    "url": "https://discord.com/channels/349051257702580224/371150675393904640/1588248129927643218",
     "jenis": "event",
+    "sampai": "2027-01-03",
     "judul": {
      "id": "Live event malam tahun baru",
      "en": "New Year's Eve live event"
     },
     "isi": {
-     "id": "Live event malam Tahun Baru berlangsung 1 Januari 2027 pukul 00.00 WIB, bukan hari Sabtu, dengan giveaway dari admin dan pet Party Crown baru.",
-     "en": "The New Year's Eve live event runs on 31 December 2026 at 17:00 UTC, not on Saturday, with admin giveaways and new Party Crown pets."
+     "id": "Live event tahun baru 2027 berlangsung 3 hari di PLAZA, dimulai 31 Desember 2026 pukul 17:00 UTC, dengan loot gratis, FREE 2027 GIFTS, dan FIREWORK CANNON.",
+     "en": "The 2027 New Year's live event runs for 3 days in the PLAZA, starting 31 December 2026 at 17:00 UTC, with free loot, FREE 2027 GIFTS and a FIREWORK CANNON."
     },
     "rincian": {
      "id": [
-      "Waktu: update dimulai 1 Januari 2027 pukul 00.00 WIB, bukan hari Sabtu",
+      "Jadwal 31 Desember: 31 Desember 2026 pukul 17:00 UTC, 1 Januari 2027 pukul 00:00 UTC, dan 1 Januari 2027 pukul 05:00 UTC",
+      "Jadwal 1 Januari: 1 Januari 2027 pukul 10:00 UTC, 1 Januari 2027 pukul 17:00 UTC, dan 2 Januari 2027 pukul 00:00 UTC",
+      "Jadwal 2 Januari: 2 Januari 2027 pukul 10:00 UTC, 2 Januari 2027 pukul 17:00 UTC, dan 3 Januari 2027 pukul 00:00 UTC",
+      "Hadiah: main untuk loot gratis, dengan kesempatan mendapat HUGES, TITANICS, dan GARGS",
+      "FIREWORK CANNON: tembakkan FIREWORK CANNON di PLAZA",
       "Giveaway: ada ADMIN ABUSE giveaways",
-      "Pet baru: Party Crown pets",
-      "Durasi: 3 hari PARTY"
+      "Pet baru: Party Crown pets"
      ],
      "en": [
-      "Time: the update is on 31 December 2026 at 17:00 UTC, not on Saturday",
-      "Giveaways: ADMIN ABUSE giveaways",
-      "New pets: Party Crown pets",
-      "Duration: 3 days of PARTY"
+      "31 December schedule: 31 December 2026 at 17:00 UTC, 1 January 2027 at 00:00 UTC and 1 January 2027 at 05:00 UTC",
+      "1 January schedule: 1 January 2027 at 10:00 UTC, 1 January 2027 at 17:00 UTC and 2 January 2027 at 00:00 UTC",
+      "2 January schedule: 2 January 2027 at 10:00 UTC, 2 January 2027 at 17:00 UTC and 3 January 2027 at 00:00 UTC",
+      "Rewards: play for free loot, with a chance to win HUGES, TITANICS and GARGS",
+      "FIREWORK CANNON: blast the FIREWORK CANNON in the PLAZA",
+      "Giveaways: there are ADMIN ABUSE giveaways",
+      "New pets: Party Crown pets"
      ]
     }
    },
@@ -17493,7 +17529,7 @@
    {
     "id": "1585628264234360934",
     "waktu": "2026-12-24T12:00:03.644Z",
-    "url": "https://discord.com/channels/963760374543450182/966212301747261452/1585628121216983184",
+    "url": "https://discord.com/channels/963760374543450182/966212301747261452/1588527232454893668",
     "jenis": "event",
     "sampai": "2027-01-08",
     "judul": {
@@ -17501,23 +17537,27 @@
      "en": "Buffalo Rock Alliance | Better Together"
     },
     "isi": {
-     "id": "Round 1 Bounties berlangsung sampai 29 Desember 2026 pukul 15:59 UTC, dan Journey with Friends sampai 8 Januari 2027 pukul 15:59 UTC.",
-     "en": "Round 1 Bounties run until 29 December 2026 15:59 UTC, and Journey with Friends runs until 8 January 2027 15:59 UTC."
+     "id": "Round 2 Bounties berlangsung 1 Januari 2027 pukul 12:00 UTC sampai 8 Januari 2027 pukul 15:59 UTC, dengan empat bounty baru.",
+     "en": "Round 2 Bounties run from 1 January 2027 12:00 UTC until 8 January 2027 15:59 UTC, with four new bounties."
     },
     "rincian": {
      "id": [
-      "Bounty: selesaikan bounty untuk mendapat Bounty Points dan membuka hadiah komunitas, termasuk Nintendo Switch 2 dan PlayStation 5 Pro",
-      "Journey with Friends: berhasil bergabung tim memberi 10 Bounty Points untuk masing-masing (sekali per pemain)",
+      "Round 2: ada empat bounty baru, tiga di antaranya terinspirasi dari komunitas",
+      "Bounty: selesaikan satu bounty Round 2 yang valid untuk kesempatan memenangkan Gift Card $20, dan buka hadiah komunitas bersama pemain lain, termasuk Nintendo Switch 2 dan PlayStation 5 Pro",
+      "Round 1: bounty Round 1 yang belum selesai masih bisa dikerjakan untuk mendapat Bounty Points",
+      "Journey with Friends: berhasil bergabung tim memberi 10 Bounty Points untuk masing-masing (sekali per pemain), berlangsung sampai 8 Januari 2027 pukul 15:59 UTC",
       "Hadiah: jika keduanya mencapai 60 Bounty Points secara individu, masing-masing mendapat Astrite ×20",
       "Rover kembali: bisa mengundang satu teman lagi yang memenuhi syarat untuk tambahan Astrite ×20 setelah mencapai milestone yang sama",
       "Syarat teman: minimal Union Level 8 dan tidak login ke game selama sedikitnya 30 hari berturut-turut saat menerima undangan, dan undangan harus diterima sebelum login kembali"
      ],
      "en": [
-      "Bounties: complete bounties to earn Bounty Points and unlock community prizes, including Nintendo Switch 2 and PlayStation 5 Pro",
-      "Journey with Friends: successfully teaming up gives 10 Bounty Points each (once per player)",
+      "Round 2: four new bounties, three of them inspired by the community",
+      "Bounties: complete one valid Round 2 bounty for a chance to win a $20 Gift Card, and unlock community prizes with other players, including Nintendo Switch 2 and PlayStation 5 Pro",
+      "Round 1: unfinished Round 1 bounties can still be completed to earn Bounty Points",
+      "Journey with Friends: successfully teaming up gives 10 Bounty Points to each player (once per player), running until 8 January 2027 15:59 UTC",
       "Reward: if both reach 60 Bounty Points individually, each gets Astrite ×20",
-      "Returning Rovers: can invite one more eligible friend for an additional Astrite ×20 after reaching the same milestone together",
-      "Friend requirements: Union Level 8 or above and no login for at least 30 consecutive days when accepting the invitation, and the invitation must be accepted before logging back in"
+      "Returning Rover: can invite one more eligible friend for an extra Astrite ×20 after reaching the same milestone",
+      "Friend requirements: at least Union Level 8 and not logged in for at least 30 consecutive days when accepting the invite, and the invite must be accepted before logging back in"
      ]
     }
    },
@@ -19922,7 +19962,13 @@
   "1588515375719518291": "552d5460de28",
   "1588519852908482642": "b667dc22b7c1",
   "1588520149403566091": "d2892dbf352a",
-  "1588520984023924873": "613b08c7dc56"
+  "1588520984023924873": "613b08c7dc56",
+  "1588526918636933292": "9794a8cdc4f8",
+  "1588528944519323801": "cbfaf4909fc8",
+  "1588525735037898834": "436e344a1a99",
+  "1588526559302516898": "1a33183d08a5",
+  "1588529061049667594": "5f956d3e33ba",
+  "1588529003373924504": "299d096f57d5"
  },
  "grupPada": [
   "2027-01-01T11:07:11.545Z",
