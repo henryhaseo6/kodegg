@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T00:01:06.661Z",
+ "updatedAt": "2027-01-01T00:21:58.480Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -36,7 +36,7 @@
   "1584088213268594859": "1588201173624819847",
   "1584114733475438642": "1588288578461372467",
   "1584467313623699549": "1588262449948131383",
-  "1584487925129805874": "1588233901581668425",
+  "1584487925129805874": "1588346407218319363",
   "1584636479571886150": "1588240159605002372",
   "1584951581517021235": "1588219554901786799",
   "1585613661584494734": "1588311497732259973",
@@ -21823,6 +21823,30 @@
     }
    ],
    "cuplikan": "# NEW YEAR'S FIREWORKS CODE CAR - HAPPYNEWYEAR2027 🎆 Hey @everyone, we wanted to thank all of our players one last time before this year comes to an end. Whether it's already 2027 for you or you're still counting down the hours until midnight, we wish you all a **Happy New Year!",
+   "ai": true
+  },
+  {
+   "id": "1588346407218319363",
+   "waktu": "2027-01-01T00:01:33.530000+00:00",
+   "game": "pixel-zombie-arena",
+   "platform": "roblox",
+   "server": "Pixel Zombie Arena",
+   "url": "https://discord.com/channels/1575633135474057227/1575638168730992710/1588346240381354017",
+   "channelAsal": "Pixel Zombie Arena #announcements",
+   "kode": [
+    {
+     "code": "WEREWOLF",
+     "reward": "a free Wolf Crate + 100 Wool",
+     "endsAt": null
+    }
+   ],
+   "kandidat": [
+    {
+     "kode": "WEREWOLF",
+     "status": "baru"
+    }
+   ],
+   "cuplikan": "@Updates Ping **Season 4: Wolf Moon is here!** 🐺🌕 • New Legendary class: the **Werewolf**. Fight as a human, then burst into a wolf! Level up its Mastery to unlock new wolf looks. It's the rarest prize in the Wolf Crate • New event: **Save the Sheep!** Guard the ranch from zomb",
    "ai": true
   }
  ]

@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2027-01-01T00:01:33.661Z",
+  "updatedAt": "2027-01-01T00:22:22.439Z",
   "counts": {
-    "active": 103,
+    "active": 102,
     "archived": 200
   },
   "articles": [
@@ -1636,7 +1636,9 @@
       "url": "https://www.hoyolab.com/article/47633104",
       "source": "HoYoLAB",
       "publishedAt": "2026-12-02T09:22:01.000Z"
-    },
+    }
+  ],
+  "archive": [
     {
       "game": "zzz",
       "gameName": "Zenless Zone Zero",
@@ -1651,10 +1653,9 @@
       "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/02/a4844a7383592f90ab0681e2fe02f557_5421478461094809639.png",
       "url": "https://www.hoyolab.com/article/47628017",
       "source": "HoYoLAB",
-      "publishedAt": "2026-12-02T00:21:46.000Z"
-    }
-  ],
-  "archive": [
+      "publishedAt": "2026-12-02T00:21:46.000Z",
+      "archivedAt": "2027-01-01T00:22:22.439Z"
+    },
     {
       "game": "zzz",
       "gameName": "Zenless Zone Zero",
@@ -5037,23 +5038,6 @@
       "source": "Wuthering Waves",
       "publishedAt": "2026-07-15T06:14:00.000Z",
       "archivedAt": "2026-08-14T08:06:37.794Z"
-    },
-    {
-      "game": "hsr",
-      "gameName": "Honkai: Star Rail",
-      "title": {
-        "en": "Version 4.4 \"In Ravages Does the Whistle Sound\" Update Details",
-        "id": "Penjelasan Update Versi 4.4 \"Gema Peluit di Ambang Kesunyian\""
-      },
-      "excerpt": {
-        "en": "The Navigator charts a course to the apocalypse. A mournful whistle howls, and only those of the Trailblaze can find a path to survival across the realm of death... Hello, Trailbla",
-        "id": "Navigator memetakan rute menuju akhir zaman. Suara peluit yang memilukan bergema, hanya mereka yang merintis yang dapat menemukan jalan keselamatan untuk melintasi alam kematian .."
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/07/14/e6bbe20462ed080d16dc051673ccc861_3314182042426724288.png",
-      "url": "https://www.hoyolab.com/article/45851903",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-07-14T23:00:05.000Z",
-      "archivedAt": "2026-08-13T23:03:51.670Z"
     }
   ]
 }

@@ -1438,6 +1438,66 @@
      "lemah": true
     }
    ]
+  },
+  "roblox:pixel-zombie-arena": {
+   "nama": "Pixel Zombie Arena",
+   "slug": "pixel-zombie-arena",
+   "pemain": 5957,
+   "jenis": "baru",
+   "sejak": "2027-01-01T00:34:27.703Z",
+   "kode": [
+    {
+     "code": "WEREWOLF",
+     "reward": "a free Wolf Crate + 100 Wool",
+     "baru": true,
+     "resmi": true,
+     "s": "f156325d9c",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "Pixel Zombie Arena #announcements",
+        "waktu": "2027-01-01T00:01:33.530000+00:00",
+        "url": "https://discord.com/channels/1575633135474057227/1575638168730992710/1588346240381354017",
+        "teks": "@Updates Ping\n**Season 4: Wolf Moon is here!** 🐺🌕\n• New Legendary class: the **Werewolf**. Fight as a human, then burst into a wolf! Level up its Mastery to unlock new wolf looks. It's the rarest prize in the Wolf Crate\n• New event: **Save the Sheep!** Guard the ranch from zombie wolves and spend your Wool in the event shop (until Jan 29)\n• **Ev…"
+       },
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "🐺 NOW LIVE: SEASON 4 WOLF MOON! New Werewolf class, guns and pets!\n\n🧟 Zombies are climbing onto the rooftops. Hold the line!\n\n👥 Team up in a squad of up to 4, or play solo\n🎖️ Pick from 20 classes: a ninja, a giant robot, a combat medic and now a werewolf\n💎 Grab diamonds mid-fight to buy bigger guns…"
+       }
+      ]
+     }
+    },
+    {
+     "code": "COZYSHELTER",
+     "reward": "300 Clan Tokens",
+     "resmi": true,
+     "s": "3caa0c838b",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "300 Clan Tokens",
+      "resmi": [
+       {
+        "asal": "Pixel Zombie Arena #announcements (dimasukkan manual)",
+        "waktu": "2026-12-19T11:19:00Z",
+        "url": "https://discord.com/channels/1575633135474057227/1575638168730992710/1583805917617586311",
+        "teks": "Code COZYSHELTER = 300 Clan Tokens (once per account)."
+       }
+      ]
+     }
+    }
+   ],
+   "titip": [
+    {
+     "code": "WEREWOLF",
+     "reward": "a free Wolf Crate + 100 Wool",
+     "sejak": "2027-01-01T00:01:33.530Z",
+     "resmi": true,
+     "date": "2027-01-01T00:01:33.530Z"
+    }
+   ]
   }
  }
 }
