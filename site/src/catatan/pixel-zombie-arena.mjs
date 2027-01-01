@@ -3,6 +3,9 @@
 // ditambah pengumuman Discord 24 sampai 26 Des 2026 (v7.8.6, pohon Natal, Clan Boss Nyx, dan akhir pekan terakhir Season 3),
 // Auto Skills (28 Des 2026, 00.51 UTC), dan class Wildcard (28 Des, 11.30 UTC), beserta screenshot clan, quest, dan Settings di dalamnya, serta deskripsi dan event resminya di Roblox (API publik).
 //
+// 1 Jan 2027: Season 4 dari dua pengumuman Discord (00.00 dan 01.55 UTC) dan teks event resminya di Roblox ("Season 4 Wolf Moon"). Kode WEREWOLF dan SHEEP
+// dibaca bot dari Discord.
+//
 // Angka yang berubah di update berikutnya memakai yang terbaru: Saved Runs (v7.1 lalu 15 Des), Dragon Slayer +50% (v6.7),
 // checkpoint tiap 50 step (6.4). Sengaja TIDAK ditulis: harga Robux, clan yang dihukum, dan nama pemain.
 // Tak ada yang diuji di dalam game.
@@ -11,18 +14,19 @@ const t = (id, en) => ({ id, en });
 export default {
   // Halaman /update/ dan /panduan/ (lib/halaman-game.mjs).
   halaman: {
-    topik: t("Clan, Raid, Reforge & Gift Tower", "Clans, Raids, Reforge & Gift Tower"),
+    topik: t("Season 4, Clan, Raid & Reforge", "Season 4, Clans, Raids & Reforge"),
     update: t(
-      "Semua update Pixel Zombie Arena sejak v4.3: Weapon Reforge, Season 3, Clan, dan raid Thornhorn, beserta 7 kode resminya.",
-      "Every Pixel Zombie Arena update since v4.3: Weapon Reforge, Season 3, Clans and the Thornhorn raid, with all 7 codes.",
+      "Semua update Pixel Zombie Arena sejak v4.3: Season 4, Weapon Reforge, Clan, dan raid Thornhorn, beserta kode resminya.",
+      "Every Pixel Zombie Arena update since v4.3: Season 4, Weapon Reforge, Clans and the Thornhorn raid, with the official codes.",
     ),
     panduan: t(
-      "Syarat dan hadiah clan, Clan Boss, tiga raid, Weapon Reforge, Gift Tower, crate yang pasti dapat class, dan wave 100+.",
-      "Clan rules and rewards, the Clan Boss, all three raids, Weapon Reforge, the Gift Tower, crate guarantees and wave 100+.",
+      "Season 4 dan Save the Sheep, syarat dan hadiah clan, Clan Boss, tiga raid, Weapon Reforge, dan wave 100+.",
+      "Season 4 and Save the Sheep, clan rules and rewards, the Clan Boss, all three raids, Weapon Reforge and wave 100+.",
     ),
   },
-  diperbarui: "2026-12-28T16:39:00Z",
+  diperbarui: "2027-01-01T05:27:00Z",
   revisi: [
+    { waktu: "2027-01-01T05:27:00Z", di: ["panduan"], id: "Ditambah: Season 4 Wolf Moon, dengan class Werewolf, mode Save the Sheep, dan Wolf Crate. Dibetulkan: kode FROST sudah tidak berlaku.", en: "Added: Season 4 Wolf Moon, with the Werewolf class, the Save the Sheep mode and the Wolf Crate. Corrected: the code FROST no longer works." },
     { waktu: "2026-12-28T16:39:00Z", di: ["panduan"], id: "Ditambah: class Epic Wildcard dari Mystery Merchant, harganya, dan cara kerja kartunya.", en: "Added: the Epic class Wildcard from the Mystery Merchant, its price, and how its cards work." },
   ],
   ringkas: t(
@@ -31,19 +35,14 @@ export default {
   ),
   mendatang: [
     {
-      sampai: "2027-01-01T00:00:00Z",
-      id: ["20 kado pohon Natal, sampai 1 Januari pukul 07.00 WIB", "Bintang di puncaknya sudah menyala. Kunjungi camp selama pohonnya masih berdiri untuk mendapat semuanya: crate, egg, boost, dan 7 tampilan khusus Natal."],
-      en: ["20 Christmas tree gifts, until 1 January at 00:00 UTC", "The star on top is lit. Visit camp while the tree is still up to get them all: crates, eggs, boosts and 7 Christmas-only looks."],
+      sampai: "2027-01-15T23:59:00Z",
+      id: ["Save the Sheep: Hard 8 Januari, Nightmare 15 Januari", "Dua tingkat kesulitan berikutnya di mode solo Season 4. Developer tidak menyebut jamnya."],
+      en: ["Save the Sheep: Hard on 8 January, Nightmare on 15 January", "The next two difficulties of the Season 4 solo mode. The developer gave no time."],
     },
     {
-      sampai: "2027-01-01T00:00:00Z",
-      id: ["Enam kode dan Season 3 habis 1 Januari, 07.00 WIB", "Gift Tower dan event Natal berakhir di waktu yang sama. Tukarkan kodenya dan buka crate-mu sebelum itu."],
-      en: ["Six codes and Season 3 end on 1 January, 00:00 UTC", "The Gift Tower and the Christmas event end at the same time. Redeem your codes and open your crates before then."],
-    },
-    {
-      sampai: "2027-01-04T00:00:00Z",
-      id: ["Season 4: Wolf Moon mulai 1 Januari, 07.00 WIB", "Itu jadwal event resminya di Roblox, sampai 29 Januari pukul 07.00 WIB."],
-      en: ["Season 4: Wolf Moon starts on 1 January, 00:00 UTC", "That is the schedule of its official Roblox event, which runs until 29 January at 00:00 UTC."],
+      sampai: "2027-01-29T00:00:00Z",
+      id: ["Season 4 sampai 29 Januari, 07.00 WIB", "Jamnya dari event resminya di Roblox. Belanjakan Wool di event shop sebelum itu."],
+      en: ["Season 4 runs until 29 January, 00:00 UTC", "The time comes from its official Roblox event. Spend your Wool in the event shop before then."],
     },
   ],
   ejaan: [
@@ -65,6 +64,21 @@ export default {
   ],
   angka: [
     {
+      judul: t("Season 4: Wolf Moon", "Season 4: Wolf Moon"),
+      ket: t("1 sampai 29 Januari 2027, dari pengumuman Discord dan event resminya di Roblox.", "1 to 29 January 2027, from the Discord announcements and its official Roblox event."),
+      baris: [
+        { nama: "Werewolf", id: "Class Legendary baru. Kamu bertarung sebagai manusia, lalu berubah jadi werewolf dengan health lebih banyak. Serangannya lompatan, cakaran, dan shadow wolves. Bisa dicoba di Class Trial.", en: "A new Legendary class. You fight as a human, then turn into a werewolf with more health. It leaps, claws and calls shadow wolves. You can try it in a Class Trial." },
+        { nama: t("Tampilan serigala", "Wolf looks"), id: "Naikkan Mastery Werewolf untuk membuka tampilan baru.", en: "Level up the Werewolf's Mastery to unlock new ones." },
+        { nama: "Wolf Crate", id: "Werewolf adalah hadiah paling langkanya. Ada juga 4 senjata baru, seperti Fleece Shotgun dan Silver Bullet.", en: "The Werewolf is its rarest prize. It also holds 4 new guns, like the Fleece Shotgun and the Silver Bullet." },
+        { nama: "Save the Sheep", id: "Mode solo side-scrolling. Jaga ranch dari zombie wolf, dan pilih card baru di tiap run.", en: "A solo side-scrolling mode. Guard the ranch from zombie wolves, and pick new cards every run." },
+        { nama: "Wool", id: "Didapat dari Save the Sheep, lalu dibelanjakan di event shop.", en: "Earned in Save the Sheep, then spent in the event shop." },
+        { nama: t("Hadiah tidak masuk?", "Rewards missing?"), id: "Sebagian match tidak terhitung sesudah koneksi putus sebentar. Developer sudah memperbaikinya, dan match baru terhitung lagi.", en: "Some matches did not count after a short connection drop. The developer has fixed it, and new matches count again." },
+        { nama: "Wolf Star Egg", id: "5 pet baru: Fluffy Lamb, Black Sheep, Border Collie, Lucky Ram, dan Alpha Wolf.", en: "5 new pets: Fluffy Lamb, Black Sheep, Border Collie, Lucky Ram and Alpha Wolf." },
+        { nama: "Season Pass", id: "40 tier, dengan shepherd outfit, Wolf Star Egg, dan lainnya.", en: "40 tiers, with a shepherd outfit, Wolf Star Eggs and more." },
+        { nama: t("Perubahan map", "Map changes"), id: "Rooftops sekarang satu loop besar, Cargo Ship punya harbor, dan kereta menurunkan zombie di Subway.", en: "Rooftops is now one big loop, Cargo Ship has a harbor, and trains drop off zombies in Subway." },
+      ],
+    },
+    {
       judul: t("Clan: syarat dan cara naik level", "Clans: requirements and how to level up"),
       ket: t("Dibuka 11 Desember 2026. Cari Clan Keeper di camp.", "Opened on 11 December 2026. Look for the Clan Keeper at camp."),
       baris: [
@@ -83,6 +97,7 @@ export default {
       ket: t("Satu boss untuk seluruh clan sepanjang minggu. Direset tiap Jumat pukul 07.00 WIB, dan sejak 25 Desember 2026 bossnya berganti tiap minggu.", "One boss shared by the whole clan all week. It resets every Friday at 00:00 UTC, and since 25 December 2026 the boss changes every week."),
       baris: [
         { nama: "Nyx, the Void Witch", id: "Boss untuk minggu yang dimulai 25 Desember 2026. Nyx punya 3 form, dan damage clan-mu memunculkan form berikutnya. Boss pertama, sejak 11 Desember, adalah Cinder Dragon.", en: "The boss for the week starting 25 December 2026. Nyx has 3 forms, and your clan's damage brings out the next one. The first boss, from 11 December, was the Cinder Dragon." },
+        { nama: "Cinder Dragon", id: "Kembali bersama Season 4, dengan hadiah baru seperti Golden Dragon Skull.", en: "Back with Season 4, with new rewards like a Golden Dragon Skull." },
         { nama: t("Tiap run", "Each run"), id: "2 menit, dengan 6 anggota clan paling banyak.", en: "2 minutes, with up to 6 clan members." },
         { nama: t("Jatah harian", "Daily runs"), id: "3 run gratis, ditambah 3 lagi seharga 50 Clan Tokens per run. Latihan selalu gratis dan tidak dihitung.", en: "3 free runs, plus 3 more for 50 Clan Tokens each. Practice is always free and does not count." },
         { nama: t("Batas damage", "Damage limit"), id: "Satu run menghitung sampai 200M damage, naik dari 100M di v7.8.5.", en: "One run counts up to 200M damage, up from 100M since v7.8.5." },
@@ -124,7 +139,7 @@ export default {
       judul: t("Class yang pasti didapat dari crate", "Classes you are guaranteed to get from crates"),
       ket: t("Sejak v6.2, crate ke-100 dari jenis yang sama pasti memberi class-nya.", "Since v6.2, your 100th crate of one kind always gives its class."),
       baris: [
-        { nama: "Frost Crate", id: "Frostbreaker. Kode FROST memberi 1 Frost Crate.", en: "Frostbreaker. The code FROST gives 1 Frost Crate." },
+        { nama: "Frost Crate", id: "Frostbreaker. Kode FROST yang memberi crate ini sudah habis.", en: "Frostbreaker. The code FROST, which gave this crate, has expired." },
         { nama: "Forest Crate", id: "Spirit Hunter, yang diperkuat berkali-kali sejak rilis 15 Desember.", en: "Spirit Hunter, which has been buffed several times since its release on 15 December." },
         { nama: t("Crate lainnya", "Other crates"), id: "Necro, Dojo, Kraken, dan Lab Crate juga punya jaminan ini.", en: "Necro, Dojo, Kraken and Lab Crates have the same guarantee." },
       ],
@@ -143,7 +158,7 @@ export default {
     },
     {
       judul: t("Gift Tower", "Gift Tower"),
-      ket: t("Temui Event Host di camp. Berakhir 1 Januari 2027 pukul 07.00 WIB.", "Talk to the Event Host at camp. Ends on 1 January 2027 at 00:00 UTC."),
+      ket: t("Sudah berakhir pada 1 Januari 2027 pukul 07.00 WIB. Ini cara kerjanya selama event.", "It ended on 1 January 2027 at 00:00 UTC. This is how it worked during the event."),
       baris: [
         { nama: "Checkpoint", id: "Tiap 50 step sampai step 400. Di atas itu tidak ada lagi.", en: "Every 50 steps up to step 400. There are none above that." },
         { nama: t("Mode Hard", "Hard mode"), id: "Terbuka di step 200. Tekan tombol Hard yang merah di Event Host.", en: "Opens at step 200. Press the red Hard button at the Event Host." },
@@ -155,7 +170,7 @@ export default {
     },
     {
       judul: t("Season 3: Deep Freeze", "Season 3: Deep Freeze"),
-      ket: t("4 Desember 2026 sampai 1 Januari 2027. Bonus 2x Season XP di akhir pekan terakhirnya selesai 28 Desember.", "4 December 2026 to 1 January 2027. The 2x Season XP bonus on its final weekend ended on 28 December."),
+      ket: t("Sudah selesai. Season ini berjalan dari 4 Desember 2026 sampai 1 Januari 2027.", "Now over. This season ran from 4 December 2026 to 1 January 2027."),
       baris: [
         { nama: "Season Pass", id: "40 tier, lalu 60 hadiah bonus gratis untuk semua pemain.", en: "40 tiers, then 60 bonus rewards that are free for everyone." },
         { nama: "Frostbreaker", id: "Class Legendary dengan Frozen Orb dan Frost Wyrm. Ultimate-nya membekukan semua zombie di map.", en: "A Legendary class with a Frozen Orb and a Frost Wyrm. Its Ultimate freezes every zombie on the map." },
@@ -201,8 +216,8 @@ export default {
   ],
   lain: [
     {
-      id: ["Akun yang tidak bisa mendapat crate", "Di sebagian akun, Roblox tidak mengizinkan pembelian crate. Kode FROST memberi Money di akun seperti itu, sedangkan crate dari bermain tetap masuk ke tasmu."],
-      en: ["Accounts that cannot get crates", "On some accounts Roblox does not allow buying crates. The code FROST gives Money there, while crates you earn by playing still go to your bag."],
+      id: ["Akun yang tidak bisa mendapat crate", "Di sebagian akun, Roblox tidak mengizinkan pembelian crate. Crate dari bermain tetap masuk ke tasmu."],
+      en: ["Accounts that cannot get crates", "On some accounts Roblox does not allow buying crates. Crates you earn by playing still go to your bag."],
     },
     {
       id: ["Emote Thumbs Up", "Kumpulkan 5 jempol dari pemain lain untuk membukanya. Flower Steps terbuka di 10 jempol dan Star Halo di 25. Kamu bisa memberi 10 jempol per hari."],
