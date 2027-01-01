@@ -1701,6 +1701,561 @@
      "lemah": true
     }
    ]
+  },
+  "roblox:road-to-area-51": {
+   "nama": "Road to Area 51",
+   "slug": "road-to-area-51",
+   "pemain": 44103,
+   "jenis": "baru",
+   "sejak": "2027-01-01T03:15:42.045Z",
+   "kode": [
+    {
+     "code": "HAPPY2027",
+     "reward": null,
+     "baru": true,
+     "resmi": true,
+     "s": "58ee899037",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "Road to Area 51 #announcements",
+        "waktu": "2026-12-31T22:03:17.551Z",
+        "url": "https://discord.com/channels/1575963981313474720/1575966903778672691/1588316644525220063",
+        "teks": "…SHOW AND STAMP RAIN**\n\nLive now is **2X Stamps** for all of New Year's Weekend\n**Free Crate** giveaway **every hour** until midnight EST tonight, right when it hits New Year's!\n\nWe have some codes for you guys to say thank you for all of the support so far!\n\nHAPPY2027\nCOUNTDOWN\n200M\nNYEPLATE\nNYEGLOW\n\n@everyone"
+       }
+      ]
+     }
+    },
+    {
+     "code": "COUNTDOWN",
+     "reward": null,
+     "baru": true,
+     "resmi": true,
+     "s": "fc4d8d9b1a",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "Road to Area 51 #announcements",
+        "waktu": "2026-12-31T22:03:17.551Z",
+        "url": "https://discord.com/channels/1575963981313474720/1575966903778672691/1588316644525220063",
+        "teks": "…STAMP RAIN**\n\nLive now is **2X Stamps** for all of New Year's Weekend\n**Free Crate** giveaway **every hour** until midnight EST tonight, right when it hits New Year's!\n\nWe have some codes for you guys to say thank you for all of the support so far!\n\nHAPPY2027\nCOUNTDOWN\n200M\nNYEPLATE\nNYEGLOW\n\n@everyone"
+       }
+      ]
+     }
+    },
+    {
+     "code": "NYEPLATE",
+     "reward": null,
+     "baru": true,
+     "resmi": true,
+     "s": "1dca7b6a07",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "Road to Area 51 #announcements",
+        "waktu": "2026-12-31T22:03:17.551Z",
+        "url": "https://discord.com/channels/1575963981313474720/1575966903778672691/1588316644525220063",
+        "teks": "…ive now is **2X Stamps** for all of New Year's Weekend\n**Free Crate** giveaway **every hour** until midnight EST tonight, right when it hits New Year's!\n\nWe have some codes for you guys to say thank you for all of the support so far!\n\nHAPPY2027\nCOUNTDOWN\n200M\nNYEPLATE\nNYEGLOW\n\n@everyone"
+       }
+      ]
+     }
+    },
+    {
+     "code": "NYEGLOW",
+     "reward": null,
+     "baru": true,
+     "resmi": true,
+     "s": "8b544dbb44",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "Road to Area 51 #announcements",
+        "waktu": "2026-12-31T22:03:17.551Z",
+        "url": "https://discord.com/channels/1575963981313474720/1575966903778672691/1588316644525220063",
+        "teks": "…s **2X Stamps** for all of New Year's Weekend\n**Free Crate** giveaway **every hour** until midnight EST tonight, right when it hits New Year's!\n\nWe have some codes for you guys to say thank you for all of the support so far!\n\nHAPPY2027\nCOUNTDOWN\n200M\nNYEPLATE\nNYEGLOW\n\n@everyone"
+       }
+      ]
+     }
+    },
+    {
+     "code": "200M",
+     "reward": null,
+     "baru": true,
+     "resmi": true,
+     "s": "a3055ec883",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "Road to Area 51 #announcements",
+        "waktu": "2026-12-31T22:03:17.551Z",
+        "url": "https://discord.com/channels/1575963981313474720/1575966903778672691/1588316644525220063",
+        "teks": "…**\n\nLive now is **2X Stamps** for all of New Year's Weekend\n**Free Crate** giveaway **every hour** until midnight EST tonight, right when it hits New Year's!\n\nWe have some codes for you guys to say thank you for all of the support so far!\n\nHAPPY2027\nCOUNTDOWN\n200M\nNYEPLATE\nNYEGLOW\n\n@everyone"
+       }
+      ]
+     }
+    },
+    {
+     "code": "MERRYXMAS",
+     "reward": "Stamps",
+     "resmi": true,
+     "s": "36b70605ef",
+     "putusan": "ok"
+    },
+    {
+     "code": "NORTHPOLE",
+     "reward": "Stamps",
+     "resmi": true,
+     "s": "22900f310e",
+     "putusan": "ok"
+    },
+    {
+     "code": "XMASFLAG",
+     "reward": "Flag",
+     "resmi": true,
+     "s": "b2a777d685",
+     "putusan": "ok"
+    },
+    {
+     "code": "XMASPT1",
+     "reward": "50 Stamps",
+     "resmi": true,
+     "s": "84061e94f3",
+     "putusan": "ok"
+    },
+    {
+     "code": "HAPPYXMAS",
+     "reward": "25 Stamps",
+     "resmi": true,
+     "s": "13ec7d5501",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "code": "HAPPY2027",
+     "reward": "",
+     "sejak": "2026-12-31T22:03:17.551Z",
+     "resmi": true,
+     "date": "2026-12-31T22:03:17.551Z"
+    },
+    {
+     "code": "COUNTDOWN",
+     "reward": "",
+     "sejak": "2026-12-31T22:03:17.551Z",
+     "resmi": true,
+     "date": "2026-12-31T22:03:17.551Z"
+    },
+    {
+     "code": "NYEPLATE",
+     "reward": "",
+     "sejak": "2026-12-31T22:03:17.551Z",
+     "resmi": true,
+     "date": "2026-12-31T22:03:17.551Z"
+    },
+    {
+     "code": "NYEGLOW",
+     "reward": "",
+     "sejak": "2026-12-31T22:03:17.551Z",
+     "resmi": true,
+     "date": "2026-12-31T22:03:17.551Z"
+    },
+    {
+     "code": "200M",
+     "reward": "",
+     "sejak": "2026-12-31T22:03:17.551Z",
+     "resmi": true,
+     "date": "2026-12-31T22:03:17.551Z"
+    }
+   ]
+  },
+  "roblox:grimwilds": {
+   "nama": "Grimwilds",
+   "slug": "grimwilds",
+   "pemain": 14670,
+   "jenis": "baru",
+   "sejak": "2027-01-01T03:15:42.045Z",
+   "kode": [
+    {
+     "code": "NewYears",
+     "reward": null,
+     "baru": true,
+     "resmi": true,
+     "s": "1198065b69",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "Grimwilds #updates",
+        "waktu": "2027-01-01T02:37:05.753Z",
+        "url": "https://discord.com/channels/1487106852025270385/1581342366084767794/1588385549398446234",
+        "teks": "- Code NewYears\n@everyone"
+       }
+      ]
+     }
+    },
+    {
+     "code": "NEWBEGINNINGS",
+     "reward": null,
+     "endsAt": "2027-01-07T22:14:28.392Z",
+     "baru": true,
+     "resmi": true,
+     "s": "7f79471ea0",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "Grimwilds #updates",
+        "waktu": "2026-12-31T22:14:28.392Z",
+        "url": "https://discord.com/channels/1487106852025270385/1581342366084767794/1588319458236301429",
+        "teks": "…**Dexterity:** 2.25% → 2.75% damage, crit chance 0.3% → 0.5%, new +0.5% crit damage, no more initiative\n- **Faith:** each point makes your buffs and debuffs 0.5% stronger\n- 15 and 35 points in a stat each unlock a passive. Skill tree points count\n\nUse code: **NEWBEGINNINGS** (lasts 1 week)"
+       }
+      ]
+     }
+    },
+    {
+     "code": "50KLIKES",
+     "reward": "Free rewards (level 8 required)",
+     "endsAt": "2027-01-03T18:46:58.498Z",
+     "resmi": true,
+     "s": "5b0ce0eb76",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "Free rewards (level 8 required)",
+      "resmi": [
+       {
+        "asal": "Grimwilds #announcement",
+        "waktu": "2026-12-27T18:46:58.498Z",
+        "url": "https://discord.com/channels/1487106852025270385/1487107095747629077/1586817688133701906",
+        "teks": "Code: **50KLIKES** (lasts 7 days)\nNext code at 65K likes!"
+       }
+      ]
+     }
+    },
+    {
+     "code": "20kccubonus",
+     "reward": "5 Race Rerolls and 5 Variant Rerolls",
+     "resmi": true,
+     "s": "2c8fd49de5",
+     "putusan": "ok"
+    },
+    {
+     "code": "Christmas",
+     "reward": "Race Rerolls and Variant Rerolls",
+     "resmi": true,
+     "s": "6d9837a176",
+     "putusan": "ok"
+    },
+    {
+     "code": "GRIMSMAS",
+     "reward": "Race Rerolls and Variant Rerolls",
+     "resmi": true,
+     "s": "3ec9766568",
+     "putusan": "ok"
+    },
+    {
+     "code": "RELEASE",
+     "reward": "12 Race Rerolls and 7 Variant Rerolls",
+     "resmi": true,
+     "s": "f5b7e00f59",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "code": "NEWBEGINNINGS",
+     "reward": "",
+     "sejak": "2026-12-31T22:14:28.392Z",
+     "endsAt": "2027-01-07T22:14:28.392Z",
+     "resmi": true,
+     "date": "2026-12-31T22:14:28.392Z"
+    },
+    {
+     "code": "NewYears",
+     "reward": "",
+     "sejak": "2027-01-01T02:37:05.753Z",
+     "resmi": true,
+     "date": "2027-01-01T02:37:05.753Z"
+    }
+   ]
+  },
+  "roblox:doomsday-defense": {
+   "nama": "Doomsday Defense",
+   "slug": "doomsday-defense",
+   "pemain": 4695,
+   "jenis": "baru",
+   "sejak": "2027-01-01T03:15:42.045Z",
+   "kode": [
+    {
+     "code": "APOLOGIES",
+     "reward": "50 rerolls + 10k gems + 250 xp scrolls",
+     "baru": true,
+     "resmi": true,
+     "s": "6728b6b82d",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "Doomsday Defense #annoucements",
+        "waktu": "2026-12-31T22:13:42.770Z",
+        "url": "https://discord.com/channels/1580292175906869372/1580407051983786115/1588319266883633316",
+        "teks": "…ything has 25% less hp\n- leveling is a lot faster. fusing, food and xp scrolls all give way more xp\n- more gems from stages, ring temple and the trials\n- martial prodigy is guaranteed at 30 wins instead of 50\n- the ring temple quests are cut in half\n\nuse code APOLOGIES for 50 rerolls, 10k gems and 250 xp scrolls\n\ni want this game to last a long time, and i cant do that without yall. ty for sticking with it and telling me what needs to be better\n@everyone"
+       }
+      ]
+     }
+    },
+    {
+     "code": "6KCCU",
+     "reward": "15 Trait Rerolls, 3,000 Gems, and 3,000 New Year Coins",
+     "baru": true,
+     "resmi": true,
+     "s": "a01696b698",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "15 Trait Rerolls, 3,000 Gems, and 3,000 New Year Coins",
+      "resmi": [
+       {
+        "asal": "Doomsday Defense #codes",
+        "waktu": "2026-12-30T17:27:44.287Z",
+        "url": "https://discord.com/channels/1580292175906869372/1580407034581491712/1587884911124156431",
+        "teks": "6KCCU"
+       }
+      ]
+     }
+    },
+    {
+     "code": "4KCCU",
+     "reward": "10 Trait Rerolls + 2,000 Gems",
+     "baru": true,
+     "resmi": true,
+     "s": "8c5dffb205",
+     "putusan": "ok"
+    },
+    {
+     "code": "5KCCU",
+     "reward": "15 Trait Rerolls + 3,000 New Year Coins + 10 Stat Cubes",
+     "baru": true,
+     "resmi": true,
+     "s": "13c21536d3",
+     "putusan": "ok"
+    },
+    {
+     "code": "SUPERIOR",
+     "reward": "10 Trait Rerolls + 5 Curse Tokens + 50 New Year Stamps",
+     "baru": true,
+     "resmi": true,
+     "s": "0a4f81bd53",
+     "putusan": "ok"
+    },
+    {
+     "code": "2kCCU",
+     "reward": "15 Trait Rerolls, 5,000 Winter Coins, and 10 Curse Tokens",
+     "resmi": true,
+     "s": "199f818e06",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "15 Trait Rerolls, 5,000 Winter Coins, and 10 Curse Tokens",
+      "resmi": [
+       {
+        "asal": "Doomsday Defense #codes (dimasukkan manual)",
+        "waktu": "2026-12-23T23:38:52Z",
+        "url": "https://discord.com/channels/1580292175906869372/1580407034581491712/1585441597812646110",
+        "teks": "2kCCU"
+       }
+      ]
+     }
+    },
+    {
+     "code": "1kCCU",
+     "reward": "10 Trait Rerolls and 1,000 Gems",
+     "resmi": true,
+     "s": "81ea90070d",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "10 Trait Rerolls and 1,000 Gems",
+      "resmi": [
+       {
+        "asal": "Doomsday Defense #codes (dimasukkan manual)",
+        "waktu": "2026-12-23T17:06:57Z",
+        "url": "https://discord.com/channels/1580292175906869372/1580407034581491712/1585342964798857289",
+        "teks": "1kCCU"
+       }
+      ]
+     }
+    },
+    {
+     "code": "Christmas!",
+     "reward": "15 Trait Rerolls, 10,000 Winter Coins, and 1,000 Gems",
+     "resmi": true,
+     "s": "f4986d4b6f",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "15 Trait Rerolls, 10,000 Winter Coins, and 1,000 Gems",
+      "resmi": [
+       {
+        "asal": "Doomsday Defense #codes (dimasukkan manual)",
+        "waktu": "2026-12-23T17:00:53Z",
+        "url": "https://discord.com/channels/1580292175906869372/1580407034581491712/1585341439670227198",
+        "teks": "Christmas!\n2x!"
+       }
+      ]
+     }
+    },
+    {
+     "code": "2x!",
+     "reward": "10 Trait Rerolls, 10,000 Winter Coins, and 10 Stat Cubes",
+     "resmi": true,
+     "s": "72b3a157d2",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "10 Trait Rerolls, 10,000 Winter Coins, and 10 Stat Cubes",
+      "resmi": [
+       {
+        "asal": "Doomsday Defense #codes (dimasukkan manual)",
+        "waktu": "2026-12-23T17:00:53Z",
+        "url": "https://discord.com/channels/1580292175906869372/1580407034581491712/1585341439670227198",
+        "teks": "Christmas!\n2x!"
+       }
+      ]
+     }
+    },
+    {
+     "code": "ChristmasSoon!",
+     "reward": "8 Trait Rerolls, 8 Stat Cubes, and 800 Gems",
+     "resmi": true,
+     "s": "5350074865",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "8 Trait Rerolls, 8 Stat Cubes, and 800 Gems",
+      "resmi": [
+       {
+        "asal": "Doomsday Defense #codes (dimasukkan manual)",
+        "waktu": "2026-12-20T17:37:12Z",
+        "url": "https://discord.com/channels/1580292175906869372/1580407034581491712/1584263413755027478",
+        "teks": "ChristmasSoon!\nPATCH"
+       }
+      ]
+     }
+    }
+   ],
+   "titip": [
+    {
+     "code": "4KCCU",
+     "reward": "10 Trait Rerolls + 2,000 Gems",
+     "sejak": "2026-12-30T17:11:16.632Z",
+     "resmi": true,
+     "date": "2026-12-30T17:02:58.057Z",
+     "firstSeenAt": "2026-12-31T10:13:02.946Z",
+     "srcNew": true
+    },
+    {
+     "code": "5KCCU",
+     "reward": "15 Trait Rerolls + 3,000 New Year Coins + 10 Stat Cubes",
+     "sejak": "2026-12-30T17:11:16.632Z",
+     "resmi": true,
+     "date": "2026-12-30T17:02:58.057Z",
+     "firstSeenAt": "2026-12-31T10:13:02.946Z",
+     "srcNew": true
+    },
+    {
+     "code": "SUPERIOR",
+     "reward": "10 Trait Rerolls + 5 Curse Tokens + 50 New Year Stamps",
+     "sejak": "2026-12-30T17:11:16.632Z",
+     "resmi": true,
+     "date": "2026-12-30T17:02:58.057Z",
+     "firstSeenAt": "2026-12-31T10:13:02.946Z",
+     "srcNew": true
+    },
+    {
+     "code": "6KCCU",
+     "reward": "15 Trait Rerolls, 3,000 Gems, and 3,000 New Year Coins",
+     "sejak": "2026-12-30T17:27:44.287Z",
+     "resmi": true,
+     "date": "2026-12-30T17:27:44.000Z",
+     "firstSeenAt": "2026-12-31T10:13:02.946Z",
+     "srcNew": true
+    },
+    {
+     "code": "APOLOGIES",
+     "reward": "50 rerolls + 10k gems + 250 xp scrolls",
+     "sejak": "2026-12-31T22:13:42.770Z",
+     "resmi": true,
+     "date": "2026-12-31T22:13:42.770Z"
+    }
+   ]
+  },
+  "roblox:run-a-sari-sari-store": {
+   "nama": "Run a Sari-Sari Store",
+   "slug": "run-a-sari-sari-store",
+   "pemain": 993,
+   "jenis": "baru",
+   "sejak": "2027-01-01T03:15:42.045Z",
+   "kode": [
+    {
+     "code": "HAPPY2027",
+     "reward": null,
+     "baru": true,
+     "resmi": true,
+     "s": "58ee899037",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "…fight Glimmerhorn, the narwhal under the ice, and earn Frost Crystals for the Frost Shop!\n\n🇵🇭 Experience the life of a Filipino store owner\n💵 Sell products, serve customers, and grow your business\n🏪 Upgrade your store and unlock new things\n\n🎁 Free Codes:\nHAPPY2027\nNEWYEAR\n29MVISITS\n1150KMEMBERS\n\n⚠️ Bugs may occur."
+       }
+      ]
+     }
+    },
+    {
+     "code": "NEWYEAR",
+     "reward": null,
+     "resmi": true,
+     "s": "096a37da28",
+     "putusan": "ok"
+    },
+    {
+     "code": "29MVISITS",
+     "reward": null,
+     "resmi": true,
+     "s": "eb12f5edb6",
+     "putusan": "ok"
+    },
+    {
+     "code": "1150KMEMBERS",
+     "reward": null,
+     "resmi": true,
+     "s": "c3b64283eb",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "code": "HAPPY2027",
+     "reward": "",
+     "firstSeenAt": "2027-01-01T03:02:05.420Z",
+     "resmi": true,
+     "date": "2027-01-01T03:02:05.420Z"
+    }
+   ]
   }
  }
 }

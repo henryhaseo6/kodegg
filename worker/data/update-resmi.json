@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T03:12:45.664Z",
+ "updatedAt": "2027-01-01T03:14:26.902Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -2407,6 +2407,22 @@
     "isi": {
      "id": "Update Echo menghadirkan mutasi baru yang bisa di-roll dan Guild Hall yang didesain ulang. The Fracture memuat kilatan terang, tetapi efeknya bisa disembunyikan dengan boost tetap aktif.",
      "en": "The Echo update adds a new mutation to roll and a redesigned Guild Hall. The Fracture contains bright flashes, but the effects can be hidden while keeping the boosts."
+    }
+   }
+  ],
+  "build-a-mech": [
+   {
+    "id": "1588383816149174070",
+    "waktu": "2027-01-01T02:30:12.514Z",
+    "url": "https://www.roblox.com/events/9063046111771624074",
+    "jenis": "update",
+    "judul": {
+     "id": "SECRET BUNKER dan SUBMERSIBLE MECHS",
+     "en": "SECRET BUNKER and SUBMERSIBLE MECHS"
+    },
+    "isi": {
+     "id": "Naik elevator turun ke secret bunker untuk membuat aquatic mechs, bertarung di underwater arenas baru, memajang koleksi mech, dan mengumpulkan koleksi langka.",
+     "en": "Take an elevator down to your secret bunker to build aquatic mechs, fight in new underwater arenas, display your mech collections, and collect rare trophies."
     }
    }
   ],
@@ -6429,6 +6445,41 @@
    {
     "id": "1588023528257618061",
     "waktu": "2026-12-30T22:51:59.495Z",
+    "url": "https://discord.com/channels/1487106852025270385/1487107095747629077/1587966512180764794",
+    "jenis": "jadwal",
+    "sampai": "2026-12-31",
+    "judul": {
+     "id": "Balance Gravewarden dan healing",
+     "en": "Gravewarden and healing balance"
+    },
+    "isi": {
+     "id": "Generals Gravewarden sekarang tinggal 5 turn, Visionary dapat armor sendiri, dan heal dari Faith dinaikkan.",
+     "en": "Gravewarden generals now stay 5 turns, the Visionary gets its own armor, and Faith healing was increased."
+    },
+    "rincian": {
+     "id": [
+      "General: Visionary punya armor set Woad, Ochre, Azurite, dan Cinnabar dengan passive masing-masing, dan ada order Burst baru untuk generals",
+      "GraveWarden: generals tinggal 3 turn jadi 5, Prince Skewer 6 jadi 18 dan Impale 8 jadi 26",
+      "Occultist: Othrak's Arm, Issith's Tail, dan Noum's Tendrils 15 mana jadi 10, The Reaver 40 mana jadi 30",
+      "Healing: Faith healing 2% jadi 2.4% per point, heal dengan jumlah tetap dari skill tree, Oaths, boon, dan gear sekarang ikut naik dengan Faith",
+      "Paladin dan Priest: Consecrate 3.5% jadi 4.5% per turn, Oath of Arms 6% jadi 7.5%, Final Judgement 6% jadi 8%, Mend 20% jadi 23%",
+      "Snake Dread 45: matahari tidak lagi muncul setelah semua stone habis",
+      "Bug: banyak perbaikan, termasuk Painted House yang membuat party terjebak di white canvas room dan buff yang sekarang sampai ke minion Gravewarden"
+     ],
+     "en": [
+      "General: Visionary has Woad, Ochre, Azurite and Cinnabar armor sets with their own passives, and generals have a new Burst order",
+      "GraveWarden: generals stay 3 turns → 5, Prince: Skewer 6 → 18 and Impale 8 → 26",
+      "Occultist: Othrak's Arm, Issith's Tail and Noum's Tendrils 15 mana → 10, The Reaver 40 mana → 30",
+      "Healing: Faith healing 2% → 2.4% per point, set-amount heals from skill trees, Oaths, boons and gear now grow with Faith",
+      "Paladin and Priest: Consecrate 3.5% → 4.5% per turn, Oath of Arms 6% → 7.5%, Final Judgement 6% → 8%, Mend 20% → 23%",
+      "Snake Dread 45: the sun no longer comes out once every stone is gone",
+      "Bugs: many fixes, including Painted House leaving the party stuck in the white canvas room and buffs now reaching Gravewarden minions"
+     ]
+    }
+   },
+   {
+    "id": "1588023528257618061",
+    "waktu": "2026-12-30T22:51:59.495Z",
     "url": "https://discord.com/channels/1487106852025270385/1581342366084767794/1588319458236301429",
     "jenis": "update",
     "sampai": "2026-12-31",
@@ -7574,6 +7625,34 @@
    }
   ],
   "kizuna": [
+   {
+    "id": "1588390203695956150",
+    "waktu": "2026-12-31T22:35:27.593Z",
+    "url": "https://discord.com/channels/1534551286375120979/1534697065165361194/1588324739707969659",
+    "jenis": "update",
+    "sampai": "2027-01-01",
+    "kode": [
+     "SORRYFORLAG"
+    ],
+    "judul": {
+     "id": "Hotfix optimasi",
+     "en": "Optimization hotfix"
+    },
+    "isi": {
+     "id": "Hotfix optimasi sudah masuk dan game bisa dimainkan lagi setelah lag tadi. Kalau masih lag, coba masuk ulang.",
+     "en": "The optimization hotfix is in and the game is playable again after the earlier lag. If you still lag, rejoin."
+    },
+    "rincian": {
+     "id": [
+      "2x reroll: berlaku dari 31 Desember 2026 22:52 UTC sampai 1 Januari 2027 00:52 UTC",
+      "Mulai: 2x reroll dimulai bersama graduation pertama, dan setiap pack yang dibeli atau dihadiahkan memberi dua kali lipat"
+     ],
+     "en": [
+      "2x rerolls: from 31 December 2026 22:52 UTC to 1 January 2027 00:52 UTC",
+      "Start: 2x rerolls begin with the first graduation, and every pack you buy or gift gives double"
+     ]
+    }
+   },
    {
     "id": "1588285616948217113",
     "waktu": "2026-12-31T20:00:00.000Z",
@@ -19230,7 +19309,13 @@
   "1588390769322893374": "812a72c9c26b",
   "1588390793826148446": "7bf4484bf201",
   "1588391143182303235": "790a3837a252",
-  "1588390551034535937": "2802e2ed01da"
+  "1588390551034535937": "2802e2ed01da",
+  "1588383816149174070": "70512e5cd1d0",
+  "1588391569734635675": "f1f1b1cb8ded",
+  "1588391537769717851": "663c8cec6d34",
+  "1588390150046613535": "d7e9be70c86d",
+  "1588390176286183497": "cdc710484865",
+  "1588390203695956150": "42d54a2f441d"
  },
  "grupPada": [
   "2026-12-31T10:18:31.856Z",

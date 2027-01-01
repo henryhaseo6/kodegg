@@ -28,3 +28,23 @@ Kode:
 Ragu: 15KLikes
 Catatan AI: Kode 15KLikes!!! disalin dengan tanda seru di belakang karena menempel langsung pada kode di tempat kode diumumkan. Versi tanpa tanda seru dimasukkan ke ragu.
 
+## 2027-01-01 03:13 UTC — API (claude-haiku-5-5)
+Dibaca 1 deskripsi · 4 kode · 1 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **HAPPY2027** · Run a Sari-Sari Store — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### Run a Sari-Sari Store · 993 pemain · [deskripsi](https://www.roblox.com/games/104178853788462/)
+Versi 2027-01-01 03:02 UTC · berubah +3/−2 baris
+  + `🎆 HAPPY NEW YEAR 2027! Thank you for celebrating with us! The New Year event continues until January 10: earn Lucky Coins, fight the Firewo`
+  + `🎄 CHRISTMAS (until January 5): Skate on the giant Ice Skating Rink, fight Glimmerhorn, the narwhal under the ice, and earn Frost Crystals f`
+  + `HAPPY2027`
+  − `🎆 NEW YEAR EVENT: Earn the new Lucky Coins, count down to midnight for a huge fireworks show and a New Year gift, fight the Firework Golem,`
+  − `🎄 CHRISTMAS: Skate on the giant Ice Skating Rink, fight Glimmerhorn, the narwhal under the ice, earn Frost Crystals for the Frost Shop, and`
+Kode:
+- BARU · **HAPPY2027** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **NEWYEAR** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **29MVISITS** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **1150KMEMBERS** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+Catatan AI: Empat kode diambil dari daftar di bawah '🎁 Free Codes:'. Hadiah tidak disebutkan di deskripsi, jadi kolom hadiah dikosongkan.
+
