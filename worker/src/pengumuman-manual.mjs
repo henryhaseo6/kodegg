@@ -74,6 +74,12 @@ export const PENGUMUMAN_MANUAL = [
   // #codes 28 Des 2026: "2 DAYS TO CLAIM" tak terbaca otomatis, jadi kodenya tayang tanpa tanggal berakhir. Jamnya sama persis dengan pesannya supaya entri ini yang dipakai.
   { game: "shinobi-origins", platform: "roblox", waktu: "2026-12-28T23:10:25.143Z", server: "Shinobi Origins #codes", url: "https://discord.com/channels/1572328438461890660/1572445218983383040/1587246373873520652", dariTeks: true,
     teks: "WE REACHED 20M VISITS! THANK YOU GUYS ❤️\n\n20MVISITS\n\n3 HOUR 2X DROP:\n\n2 DAYS TO CLAIM.\n\nNext Meta: 30MVISITS / 1MFAVORITES / 90KLIKES", kode: [{ code: "20MVISITS", reward: "3 HOUR 2X DROP", endsAt: "2026-12-30T23:10:25.143Z" }] },
+  // #codes 31 Des 2026 dan #announcements 1 Jan 2027: "2 days to claim" dan "2 DAYS ONLY!" tak terbaca otomatis. Dihitung 48 jam dari jam pesannya; developer tak menulis jam akhirnya.
+  { game: "shinobi-origins", platform: "roblox", waktu: "2026-12-31T22:00:21.237Z", server: "Shinobi Origins #codes", url: "https://discord.com/channels/1572328438461890660/1572445218983383040/1588315905010438176", dariTeks: true,
+    teks: "90KLIKES - 70 spins\n\n2 days to claim.", kode: [{ code: "90KLIKES", reward: "70 spins", endsAt: "2027-01-02T22:00:21.237Z" }] },
+  { game: "shinobi-origins", platform: "roblox", waktu: "2027-01-01T03:00:07.399Z", server: "Shinobi Origins #announcements", url: "https://discord.com/channels/1572328438461890660/1572407869205385388/1588391344441786493", dariTeks: true,
+    teks: "REDEEM CODE: HAPPYNEWYEAR\n\nYOUR REWARDS:\n- +100 Spins\n- +1 Hour of 2x Luck\n- +1 Hour of 2x Drops\n- Kuromu Chakra x3\n- Stat Reset x1\n- Skill Tree Reset x1\n- 2x Mastery for 30 Minutes\n\n2 DAYS ONLY!",
+    kode: [{ code: "HAPPYNEWYEAR", reward: "100 Spins · 1 Hour of 2x Luck · 1 Hour of 2x Drops · Kuromu Chakra x3 · Stat Reset x1 · Skill Tree Reset x1 · 2x Mastery for 30 Minutes", endsAt: "2027-01-03T03:00:07.399Z" }] },
   // Adopt Me! — #announcements, semua kode yang pernah diumumkan di sana (ekspor pemilik situs 20 Des 2026).
   // Batas waktunya ditulis "8PDT/11EDT/16BST" = 15:00 UTC. PROUDFROG: "until the Summer Event starts".
   { game: "adoptme", platform: "roblox", waktu: "2024-05-24T15:00:42Z", server: "Adopt Me! #announcements", url: "https://discord.com/channels/602275027802652673/602277125105385475/1243579437539393636", dariTeks: true,
@@ -1641,6 +1647,10 @@ export const PENGUMUMAN_MANUAL = [
     { game: "arise-shadow-hunt", nama: "Arise-Shadow Hunt", waktu: "2026-12-31T08:01:47.922Z", teks: "December 31, 2026 Update (CODE: MNGKD21)", kode: [{ code: "MNGKD21" }] },
     // Tanda tanyanya bagian dari kode: tertulis begitu di daftar CODES deskripsinya, dan pemilik situs memastikan itu kode (issue #214).
     { game: "fight-chickens", nama: "Fight Chickens", waktu: "2026-12-31T08:01:47.922Z", teks: "🎁 CODES:\nUPDATE3\nUPDATE2.1\n???UPDATE\nEGGCOMPENSATION\n1MILLIONCHICKEN\nRELEASE", kode: [{ code: "???UPDATE" }] },
+    // "(Expired 27/01/2027)" di belakang kodenya = tanggal habisnya (hari/bulan/tahun), bukan tanda sudah mati: tanggalnya masih di depan waktu dibaca 1 Jan 2027.
+    // Jam dan zona waktunya tak disebut: dianggap sampai akhir harinya WIB (game Indonesia), supaya tanggal yang tampil sama. Hadiahnya juga tak disebut. WELCOME di daftar yang sama sudah dibaca bot.
+    { game: "bus-explorer-indonesia", nama: "Bus Explorer Indonesia", waktu: "2027-01-01T04:01:55.338Z", teks: "Redeem Code :\n- WELCOME\n- PATCH30 (Expired 27/01/2027)\n- 7900LIKE (Expired 27/01/2027)\n- CHRISTMAS26 (Expired 10/01/2027)",
+      kode: [{ code: "PATCH30", endsAt: "2027-01-27T16:59:59Z" }, { code: "7900LIKE", endsAt: "2027-01-27T16:59:59Z" }, { code: "CHRISTMAS26", endsAt: "2027-01-10T16:59:59Z" }] },
   ].map(({ nama, ...e }) => ({ platform: "roblox", server: `${nama} ${AKHIRAN_DESKRIPSI}`, dariTeks: true, ...e })),
 ];
 
