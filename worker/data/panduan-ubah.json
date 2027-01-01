@@ -2430,6 +2430,59 @@
    "pada": "2027-01-01T12:14:01.055Z",
    "sebab": "ditutup",
    "diputus": "2027-01-01T12:36:40.486Z"
+  },
+  {
+   "id": "ac143e0e66",
+   "kunci": [
+    "baris",
+    "Bunkers and sewers",
+    "Second bunker"
+   ],
+   "bagian": "Bunkers and sewers",
+   "nama": "Second bunker",
+   "jenis": "berubah",
+   "lama": {
+    "id": "Butuh crowbar atau bolt cutters. Di dalamnya ada Pipe of Death yang harus dirangkak dan engkol penyaring udara.",
+    "en": "You need a crowbar or bolt cutters. Inside are the Pipe of Death, which you crawl through, and an air-filter crank."
+   },
+   "kutipan": "Second bunker: bolt cutters for the main door, crowbar for the vent",
+   "alasan": "Syarat bunker kedua berubah dari crowbar atau bolt cutters jadi bolt cutters untuk pintu utama dan crowbar untuk ventilasi.",
+   "baru": {
+    "id": "Butuh bolt cutters untuk pintu utama dan crowbar untuk ventilasi. Di dalamnya ada Pipe of Death yang harus dirangkak dan engkol penyaring udara.",
+    "en": "You need bolt cutters for the main door and a crowbar for the vent. Inside are the Pipe of Death, which you crawl through, and an air-filter crank."
+   },
+   "game": "get-a-grip",
+   "pesan": "1588606126415679590",
+   "waktu": "2027-01-01T17:11:01.778Z",
+   "url": "https://discord.com/channels/962331206509281310/1560314485917614150/1588605482027974677",
+   "status": "menunggu",
+   "kurang": "kalimatnya ikut berubah",
+   "pada": "2027-01-01T17:28:17.175Z"
+  },
+  {
+   "id": "f34017b0f8",
+   "kunci": [
+    "baris",
+    "Christmas event 2026",
+    "Christmas train"
+   ],
+   "bagian": "Christmas event 2026",
+   "nama": "Christmas train",
+   "jenis": "hapus",
+   "lama": {
+    "id": "Mulai melintas di rel sejak 24 Desember.",
+    "en": "On the tracks since 24 December."
+   },
+   "kutipan": "The Christmas train is gone until next winter",
+   "alasan": "Kereta Natal sudah dihapus dari game, jadi tidak lagi melintas di rel.",
+   "baru": null,
+   "game": "get-a-grip",
+   "pesan": "1588606126415679590",
+   "waktu": "2027-01-01T17:11:01.778Z",
+   "url": "https://discord.com/channels/962331206509281310/1560314485917614150/1588605482027974677",
+   "status": "menunggu",
+   "kurang": "bukan perubahan angka di satu baris tabel",
+   "pada": "2027-01-01T17:28:17.175Z"
   }
  ],
  "dibaca": {
@@ -3557,6 +3610,7 @@
   "1588588657173070003": "8db4059c928e",
   "1588590006157713501": "34772f3bc97a",
   "1588595179626389440": "7a836655ac30",
-  "1588598803244650618": "b1c461a7407f"
+  "1588598803244650618": "b1c461a7407f",
+  "1588606126415679590": "cc96499f7dac"
  }
 }

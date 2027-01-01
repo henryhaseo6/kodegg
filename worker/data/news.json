@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T17:01:38.833Z",
+  "updatedAt": "2027-01-01T17:23:03.569Z",
   "counts": {
     "active": 102,
     "archived": 200
@@ -70,22 +70,6 @@
       "publishedAt": "2027-01-01T04:10:07.000Z"
     },
     {
-      "game": "gi",
-      "gameName": "Genshin Impact",
-      "title": {
-        "en": "Cutscene Animation: \"The Continuation of Fate\" | Genshin Impact",
-        "id": "Adegan Animasi \"Kelanjutan dari Takdir\" | Genshin Impact"
-      },
-      "excerpt": {
-        "en": "You broke the seal of time and space and witnessed another fate unfold. Now, the Tsaritsa returns to write the next verse in the song of defiance.",
-        "id": "Setelah memecahkan segel waktu dan ruang, kalian menyaksikan sebuah takdir yang \"lain\". Dengan kembalinya Tsaritsa, nyanyian perlawanan pun berkumandang lagi."
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/31/0/eefe1bdac81b2fe7af23b68784d70a17_4988357644645208866.jpeg",
-      "url": "https://www.hoyolab.com/article/48012679",
-      "source": "HoYoLAB",
-      "publishedAt": "2027-01-01T04:00:06.000Z"
-    },
-    {
       "game": "zzz",
       "gameName": "Zenless Zone Zero",
       "title": {
@@ -98,6 +82,22 @@
       },
       "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/31/0/d1a96f00506fb418bb738111d5d0be28_4209278649419130857.jpeg",
       "url": "https://www.hoyolab.com/article/48012680",
+      "source": "HoYoLAB",
+      "publishedAt": "2027-01-01T04:00:06.000Z"
+    },
+    {
+      "game": "gi",
+      "gameName": "Genshin Impact",
+      "title": {
+        "en": "Cutscene Animation: \"The Continuation of Fate\" | Genshin Impact",
+        "id": "Adegan Animasi \"Kelanjutan dari Takdir\" | Genshin Impact"
+      },
+      "excerpt": {
+        "en": "You broke the seal of time and space and witnessed another fate unfold. Now, the Tsaritsa returns to write the next verse in the song of defiance.",
+        "id": "Setelah memecahkan segel waktu dan ruang, kalian menyaksikan sebuah takdir yang \"lain\". Dengan kembalinya Tsaritsa, nyanyian perlawanan pun berkumandang lagi."
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/31/0/eefe1bdac81b2fe7af23b68784d70a17_4988357644645208866.jpeg",
+      "url": "https://www.hoyolab.com/article/48012679",
       "source": "HoYoLAB",
       "publishedAt": "2027-01-01T04:00:06.000Z"
     },

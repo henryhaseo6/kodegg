@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T17:07:29.554Z",
+ "updatedAt": "2027-01-01T17:28:07.538Z",
  "v": 1,
  "versi": 1,
  "temuan": [
@@ -80,6 +80,22 @@
      "jenis": "berubah",
      "kutipan": "Sheriff KORUTO is back in town for 24 hours only!",
      "alasan": "Catatan cuma mencatat KORUTO rilis 28 November sampai 12 Desember 2026, sekarang kembali selama 24 jam sampai 2 Januari 2027 16:30 UTC."
+    }
+   ]
+  },
+  {
+   "id": "1588606126415679590",
+   "game": "get-a-grip",
+   "waktu": "2027-01-01T17:11:01.778Z",
+   "url": "https://discord.com/channels/962331206509281310/1560314485917614150/1588605482027974677",
+   "poin": [
+    {
+     "no": "angka6.2",
+     "bagian": "Tombol yang berguna di PC",
+     "teks": "C: Keluarkan crowbar.",
+     "jenis": "berubah",
+     "kutipan": "Crouch: press C, or the crouch button on phones.",
+     "alasan": "Catatan bilang tombol C untuk mengeluarkan crowbar, sedangkan pengumuman ini bilang C dipakai untuk crouch."
     }
    ]
   }
@@ -1210,6 +1226,7 @@
   "1588588657173070003": "8db4059c928e",
   "1588590006157713501": "34772f3bc97a",
   "1588595179626389440": "7a836655ac30",
-  "1588598803244650618": "b1c461a7407f"
+  "1588598803244650618": "b1c461a7407f",
+  "1588606126415679590": "cc96499f7dac"
  }
 }

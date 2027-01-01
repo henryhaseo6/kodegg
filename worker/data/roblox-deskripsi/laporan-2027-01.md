@@ -269,3 +269,50 @@ Catatan AI: Tiga kode dipisah ';' setelah label Codes:, dan titik di akhir dafta
 
 **Tanpa kode & tanpa catatan (2):** Evade (berubah +0/−1 baris) · Rise Piece (game baru dipantau / potret pertama)
 
+## 2027-01-01 17:27 UTC — API (claude-haiku-5-5)
+Dibaca 3 deskripsi · 3 kode · 3 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **WORLD16** · +1 Shadow Army — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **JAWDROP130K** · TR Legacy — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **2099** · Tukang Parkir Simulator — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### +1 Shadow Army · 441 pemain · [deskripsi](https://www.roblox.com/games/136585124998723/)
+Versi 2027-01-01 17:23 UTC · berubah +1/−1 baris
+  + `🎁 CODES: WORLD16`
+  − `🎁 CODES: WORLD1RESTART2, WORLD12, SORRYFORRESTART, WORLD13, WORLD14, WORLD15`
+Kode:
+- BARU · **WORLD16** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### TR Legacy · 1685 pemain · [deskripsi](https://www.roblox.com/games/127089247654125/)
+Versi 2027-01-01 17:23 UTC · berubah +2/−2 baris
+  + `Current code : JAWDROP130K`
+  + `🎁 Next code at 135,000 Likes!`
+  − `Current code : WOWZERS125K`
+  − `🎁 Next code at 130,000 Likes!`
+Kode:
+- BARU · **JAWDROP130K** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+Catatan AI: Hadiah tidak disebut untuk kode ini. Target 135,000 Likes bukan kode dan tidak diambil.
+
+### Tukang Parkir Simulator · 623 pemain · [deskripsi](https://www.roblox.com/games/106431382581460/)
+Versi 2027-01-01 17:23 UTC · berubah +9/−8 baris
+  + `🚀 ZONE 8 IS NOW OUT: Jakarta 2099!`
+  + `🤑 NEW CODE : 2099 🤑`
+  + `🌆 Jakarta 2099: a future city above the clouds`
+  + `🛸 16 new vehicles, and some of them can fly`
+  + `🤖 A new story with Jeka: 7 missions`
+  + `🌕 4 city events, including the Rocket to the Moon`
+  + `🔧 New vehicle mods: lights, body kits, accessories`
+  + `🏁 Every vehicle can now race`
+  + `🏠 Buy a house, from a small boarding room to a lakeside palace.`
+  − `🏝️ ZONE 7 IS NOW OUT!: Sultan Island`
+  − `🤑 NEW CODE : PULAUSULTAN 🤑`
+  − `🚤 Sultan Island: park yachts and helicopters`
+  − `🏁 Racing: Circuit and Drag Race`
+  − `🔧 Vehicle mods: paint, wheels, accessories`
+  − `🗺️ New maps in zones 1-6`
+  − `🏠 Buy a house, from a small boarding room to a luxury mansion.`
+  − `📖 Help the locals in story quests with Bang Ucup, Mak Ijah, and friends.`
+Kode:
+- BARU · **2099** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
