@@ -2007,7 +2007,7 @@
         "date": "2027-01-01T04:38:25.336Z"
       }
     ],
-    "activeCount": 5,
+    "activeCount": 3,
     "fetchedAt": "2027-01-01T05:13:03.556Z",
     "kodeResmi": [
       "XMAS",
@@ -2016,8 +2016,6 @@
     "allCodes": [
       "2027",
       "LOWPASS",
-      "XMAS",
-      "NUKE",
       "SKYFRONT"
     ],
     "displayCodes": [
@@ -2025,16 +2023,6 @@
         "code": "2027",
         "reward": "",
         "isNew": true
-      },
-      {
-        "code": "XMAS",
-        "reward": "$20,000 + 500 XP",
-        "isNew": false
-      },
-      {
-        "code": "NUKE",
-        "reward": "$20,000 + 500 XP",
-        "isNew": false
       },
       {
         "code": "LOWPASS",
@@ -2052,16 +2040,6 @@
         "code": "2027",
         "reward": "",
         "isNew": true
-      },
-      {
-        "code": "XMAS",
-        "reward": "$20,000 + 500 XP",
-        "isNew": false
-      },
-      {
-        "code": "NUKE",
-        "reward": "$20,000 + 500 XP",
-        "isNew": false
       },
       {
         "code": "LOWPASS",
