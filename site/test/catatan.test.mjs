@@ -534,8 +534,10 @@ test("Reverse: 1999: kode resminya ada di riwayat, tabel versinya urut, dan angk
   const { pesanManual } = await import("../../worker/src/pengumuman-manual.mjs");
   const id = "r1999", c = Object.fromEntries(semuaCatatan())[id];
   const resmi = pesanManual().filter((p) => p.game === id).flatMap((p) => p.kode);
-  assert.equal(resmi.length, 16);
-  assert.ok(resmi.every((k) => k.endsAt && Date.parse(k.endsAt) < Date.parse("2026-12-21")), "semuanya sudah habis");
+  assert.equal(resmi.length, 19);
+  // Tiga kode siaran The First Chiming (1 Jan 2027); 16 kode yang lebih lama sudah habis semua.
+  const chiming = resmi.filter((k) => !(k.endsAt && Date.parse(k.endsAt) < Date.parse("2026-12-21")));
+  assert.deepEqual(chiming.map((k) => [k.code, k.endsAt]), ["TheFirstChiming", "CheersToCreators", "HappyNewYear2027"].map((x) => [x, "2027-01-03T10:00:00Z"]));
   assert.deepEqual(c.update.flatMap((u) => u.kode).sort(), resmi.map((k) => k.code).sort());
   // Gambar rilis: tiap versi kecuali 1.1, berkasnya ada dan ukurannya benar, dan tak ada berkas yatim.
   const { readdirSync, readFileSync } = await import("node:fs"), dir = new URL("../public/assets/catatan/r1999/", import.meta.url);

@@ -49,12 +49,12 @@ export const VERSI = [
 ];
 /** Kode dan catatan tambahan untuk entri update, menurut tanggal rilisnya. */
 const TAMBAH = {
-  "2026-12-17": { kode: ["1217CarnivalUnveiled", "CodeofChivalry", "TempestWitch", "LilyainHotPursuit", "GunsNDrake", "MysteryBoxCamelot"], besar: true,
+  "2026-12-17": { kode: ["TheFirstChiming", "CheersToCreators", "HappyNewYear2027", "1217CarnivalUnveiled", "CodeofChivalry", "TempestWitch", "LilyainHotPursuit", "GunsNDrake", "MysteryBoxCamelot"], besar: true,
     id: "Versi Mystery Box Carnival dengan 40 summon gratis, cerita utama baru, dan dua karakter 6★.",
     en: "The Mystery Box Carnival version, with 40 free summons, a new main story chapter and two 6★ characters.",
     rincian: {
-      id: ["Karakter: Huntsworn Lilya (Carnival Limited) dan Drake", "Summon: 40 gratis dari login dan event", "Clear Drop: 3310 dari cerita utama dan event", "Karakter gratis: satu 6★ yang belum kamu punya, dan satu 6★ Euphoria pilihanmu", "Sistem baru: Corner of the Otherworld"],
-      en: ["Characters: Huntsworn Lilya (Carnival Limited) and Drake", "Summons: 40 free from logins and events", "Clear Drops: 3310 from the main story and events", "Free characters: a 6★ you do not own yet, and a 6★ Euphoria of your choice", "New system: Corner of the Otherworld"],
+      id: ["Karakter: Huntsworn Lilya (Carnival Limited) dan Drake", "Summon: 40 gratis dari login dan event", "Clear Drop: 3310 dari cerita utama dan event", "Karakter gratis: satu 6★ yang belum kamu punya, dan satu 6★ Euphoria pilihanmu", "Sistem baru: Corner of the Otherworld", "Siaran The First Chiming: tiga kode dengan total 90 Clear Drop dan hadiah lain, sampai 3 Januari"],
+      en: ["Characters: Huntsworn Lilya (Carnival Limited) and Drake", "Summons: 40 free from logins and events", "Clear Drops: 3310 from the main story and events", "Free characters: a 6★ you do not own yet, and a 6★ Euphoria of your choice", "New system: Corner of the Otherworld", "The First Chiming stream: three codes for a total of 90 Clear Drops and more, until 3 January"],
     } },
   "2026-11-05": { besar: true, id: "Petualangan di pulau Ephaistonos, dengan Hedone dan Narcissus sebagai karakter baru.", en: "An adventure on the island of Ephaistonos, with Hedone and Narcissus as the new characters." },
   "2026-09-24": { besar: true, id: "Datang bersama banner pemula yang diperbarui: 30 summon gratis dengan jaminan satu karakter 6★.", en: "It came with an updated beginner banner: 30 free summons with one guaranteed 6★ character.",
@@ -113,7 +113,7 @@ export default {
       "Version 4.0 banners, teams for seven limited characters, how to play 17 teams, and over 200 free summons for new players.",
     ),
   },
-  diperbarui: "2026-12-30T09:18:00Z",
+  diperbarui: "2027-01-01T11:28:00Z",
   revisi: [
     { waktu: "2026-12-30T09:18:00Z", di: ["panduan"], id: "Dua halaman topik baru: tim untuk tujuh karakter limited, dan urutan kartu 17 tim. Ditambah event web Natal, hitung mundur tahun baru, dan panduan farming versi 4.0.", en: "Two new topic pages: teams for the seven limited characters, and card orders for 17 teams. Also added: the Christmas web event, the New Year countdown and the version 4.0 farming guide." },
   ],

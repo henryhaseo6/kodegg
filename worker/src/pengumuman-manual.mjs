@@ -802,6 +802,11 @@ export const PENGUMUMAN_MANUAL = [
   { game: "r1999", platform: "mobile", waktu: "2026-12-16T10:00:00Z", server: "Reverse: 1999 #announcements", url: "https://discord.com/channels/928141101846650890/929226112368783431/1582698841419812934", dariTeks: true, berlaku: "2026-12-18T04:59:59Z",
     teks: "Giftcode: TempestWitch",
     kode: [{ code: "TempestWitch", reward: "Exquisite Insight Casket x1, Jar of Picrasma Candy (Limited Time) x1, MF Polarization x1, Sharpodonty x10,000" }] },
+  // Clear Drop×90 itu jumlah untuk ketiga kode ("Enter all three codes to get …"); bagian tiap kode tak disebut. Bot menulisnya seolah tiap kode memberi 90.
+  // Kode dan tanggal dari bot sudah benar: 3 Jan 05:00 (UTC-5) = 10:00 UTC. `waktu` = jam pesan terusan di feed, sengaja sama persis supaya entri ini yang menang.
+  { game: "r1999", platform: "mobile", waktu: "2027-01-01T11:10:13.196Z", server: "Reverse: 1999 #twitter-feed", url: "https://discord.com/channels/928141101846650890/1130791835606982686/1588512889470328977", dariTeks: true, berlaku: "2027-01-03T10:00:00Z",
+    teks: "Enter all three codes to get Clear Drop×90 and more!\n\n▼Exchange Codes\nTheFirstChiming\nCheersToCreators\nHappyNewYear2027\n\nExpiration Time: 2027-01-03 05:00 (UTC-5)",
+    kode: ["TheFirstChiming", "CheersToCreators", "HappyNewYear2027"].map((code) => ({ code, reward: "a total of Clear Drop×90 and more (all three codes)" })) },
   // Neverness to Everness — #gift-code: riwayat-nte.mjs.
   ...RIWAYAT_NTE,
   // Diumumkan dua kali di #social-feed. Pesan kedua (tweet) terpotong sesudah "Annulith ×50", jadi hadiahnya tampil sepertiga. Teks dan tautan
