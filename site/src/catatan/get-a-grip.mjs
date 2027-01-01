@@ -1,6 +1,7 @@
 // Catatan KodeGG untuk Get A Grip (Roblox, grup Intermediate Studios 33026353). Bahan: #game-updates, #codes, dan #announcements Discord
 // resminya (14 Okt sampai 23 Des 2026, diekspor pemilik situs 24 Des 2026; kodenya di worker/src/pengumuman-manual.mjs), serta deskripsi,
-// badge, dan event resminya di Roblox (API publik, 24 Des 2026).
+// badge, dan event resminya di Roblox (API publik, 24 Des 2026). Apartments Update dari #game-updates, 1 Jan 2027 17:11 UTC; entri Update-nya
+// ditulis bot.
 //
 // Harga yang dipakai selalu yang terakhir disebut: isi ulang peluru dari 2.000 (6 Nov) menjadi 1.000 Cash (4 Des); PU-1 dari gamepass menjadi
 // 2.500 Cash (24 Des). Hadiah streak: catatan 29 Nov menyebut 7, 14, dan 30 hari (Cash dan peluru), judul dan badge 7, 30, dan 100 hari.
@@ -23,18 +24,15 @@ export default {
   },
   gambarMilik: "Intermediate Studios",
   gambarAsal: t("dari halaman dan event resminya di Roblox", "comes from its official Roblox page and event"),
-  diperbarui: "2026-12-24T09:37:00Z",
+  diperbarui: "2027-01-01T18:24:00Z",
+  revisi: [
+    { waktu: "2027-01-01T18:24:00Z", di: ["panduan"], id: "Dibetulkan: bunker kedua butuh bolt cutters untuk pintu utama dan crowbar untuk ventilasi, dan tombol C sekarang untuk jongkok. Ditambah: harga apartment dan rumah, Carabiner, dan letak Industrial Area.", en: "Corrected: the second bunker needs bolt cutters for the main door and a crowbar for the vent, and the C key is now for crouching. Added: apartment and house prices, the Carabiner and where the Industrial Area is." },
+  ],
   ringkas: t(
     "Get A Grip adalah game memanjat dunia terbuka di Roblox dari Intermediate Studios. Kamu menjelajahi Redcliff City dengan memanjat gedung, menumpang kereta dan bus, mengantar pesanan, dan mencari scrap di bunker. Gamenya rilis 14 Oktober 2026, masih beta, dan sudah dikunjungi lebih dari 11 juta kali.",
     "Get A Grip is an open-world climbing game on Roblox by Intermediate Studios. You explore Redcliff City by scaling buildings, riding trains and buses, making deliveries and looking for scrap in bunkers. It was released on 14 October 2026, is still in beta, and has passed 11 million visits.",
   ),
-  mendatang: [
-    {
-      sampai: "2026-12-31T12:00:00Z",
-      id: ["Streak yang hilang bisa kembali", "Streak Daily Quests kamu putus gara-gara quest Sapsan yang rusak? Masuk ke game sebelum 31 Desember pukul 19.00 WIB, dan streak-nya dikembalikan."],
-      en: ["Get your lost streak back", "Did the broken Sapsan quest end your Daily Quests streak? Join the game before 31 December, 12:00 UTC, and it will be restored."],
-    },
-  ],
+  mendatang: [],
   ejaan: [],
   ditolak: t(
     "Kode Get A Grip biasanya cuma bertahan sampai update besar berikutnya, sekitar seminggu. Jadi tukar secepatnya, dan salin huruf besarnya apa adanya.",
@@ -43,13 +41,13 @@ export default {
   tabel: [
     {
       judul: t("Harga alat dan barang", "Tool and item prices"),
-      ket: t("Dalam Cash, menurut catatan update resmi sampai 24 Desember. Harganya bisa berubah.", "In Cash, from the official update notes up to 24 December. Prices can change."),
+      ket: t("Dalam Cash, menurut catatan update resmi sampai 2 Januari. Harganya bisa berubah.", "In Cash, from the official update notes up to 1 January. Prices can change."),
       kolom: { id: ["Barang", "Harga", "Kegunaan"], en: ["Item", "Price", "What it does"] },
       data: {
         id: [
           ["Crowbar", "1.000", "Mencongkel ventilasi dan pintu. Punya 3 poin durability, dan tiap congkelan berpeluang 1 dari 4 memakai satu poin"],
           ["Rusty Bolt Cutters", "2.500", "Memotong gembok. Punya 5 poin durability, dengan peluang aus 10% tiap potongan"],
-          ["PU-1", "2.500", "Pistol suar. Di shop sejak 24 Desember"],
+          ["PU-1", "2.500", "Pistol suar. Di shop sejak Christmas Update Part 2"],
           ["Peluru PU-1 atau PU-4", "1.000", "Sekali isi: 5 untuk PU-1, 4 untuk PU-4"],
           ["Backpack", "1.500", "Muat 9 scrap"],
           ["Action camera", "10.000", "Merekam dengan autofokus, dari sudut pandang pertama atau ketiga"],
@@ -62,7 +60,7 @@ export default {
         en: [
           ["Crowbar", "1,000", "Pries open vents and doors. It has 3 durability points, and each pry has a 1 in 4 chance to use one"],
           ["Rusty Bolt Cutters", "2,500", "Cuts padlocks. 5 durability points, with a 10% chance to wear per cut"],
-          ["PU-1", "2,500", "A flare gun. In the shop since 24 December"],
+          ["PU-1", "2,500", "A flare gun. In the shop since Christmas Update Part 2"],
           ["PU-1 or PU-4 ammo", "1,000", "One refill gives 5 for the PU-1 or 4 for the PU-4"],
           ["Backpack", "1,500", "Holds 9 scrap"],
           ["Action camera", "10,000", "Films with autofocus, in first or third person"],
@@ -76,25 +74,25 @@ export default {
     },
     {
       judul: t("Kereta di Redcliff City", "Trains in Redcliff City"),
-      ket: t("Yang disebut di catatan update resmi, 14 Oktober sampai 24 Desember.", "Named in the official update notes, 14 October to 24 December."),
+      ket: t("Yang disebut di catatan update resmi, 14 Oktober sampai 2 Januari.", "Named in the official update notes, 14 October to 1 January."),
       kolom: { id: ["Kereta", "Yang diketahui"], en: ["Train", "What is known"] },
       data: {
         id: [
           ["Sapsan", "Kereta cepat, sampai 250. Pasti muncul paling lambat setelah 8 kereta, kadang dua rangkaian tergandeng"],
           ["Ivolga (EGE2Tv)", "Sampai 160 dan berhenti di semua stasiun. Pintunya terbuka, dan kamu bisa berjalan di dalamnya"],
-          ["EP2D dan EP2DM", "EP2D melaju sampai 160. Bagian dalam keduanya bisa dimasuki sejak 11 Desember, dengan tiket"],
+          ["EP2D dan EP2DM", "EP2D melaju sampai 160. Bagian dalam keduanya bisa dimasuki sejak Christmas Update, dengan tiket"],
           ["Lastochka", "Hanya berhenti di Profiksskaya, Main Station, dan ZTI"],
           ["ED4M dan ED4MK", "ED4M hadir sejak Oktober, varian ED4MK menyusul 21 November"],
-          ["Finist (ES104)", "Kereta terbaru, sejak 24 Desember"],
+          ["Finist (ES104)", "Kereta terbaru, sejak Christmas Update Part 2"],
           ["2TE10V", "Kereta barang di Track 3. Lokomotifnya melepas gandengan, memutar, lalu menyambung lagi sebelum kembali"],
         ],
         en: [
           ["Sapsan", "A fast train, up to 250. Guaranteed within 8 trains, and sometimes two units run coupled"],
           ["Ivolga (EGE2Tv)", "Up to 160 and stops at every station. Its doors open and you can walk around inside"],
-          ["EP2D and EP2DM", "The EP2D runs at up to 160. You can go inside both since 11 December, with a ticket"],
+          ["EP2D and EP2DM", "The EP2D runs at up to 160. You can go inside both since the Christmas Update, with a ticket"],
           ["Lastochka", "Only stops at Profiksskaya, Main Station and ZTI"],
           ["ED4M and ED4MK", "The ED4M arrived in October, the ED4MK variant on 21 November"],
-          ["Finist (ES104)", "The newest train, since 24 December"],
+          ["Finist (ES104)", "The newest train, since Christmas Update Part 2"],
           ["2TE10V", "A freight train on Track 3. Its locomotive uncouples, drives around the train and couples again before heading back"],
         ],
       },
@@ -109,12 +107,23 @@ export default {
         { nama: "Scrap", id: "Cari di bunker, rumah kosong, dan pabrik, lalu jual ke Scrap Buyer. Dealer juga membeli scrap yang sedang kamu pegang.", en: "Look in bunkers, abandoned houses and the factory, then sell it to the Scrap Buyer. The dealer also buys the scrap you are holding." },
         { nama: "Daily Quests", id: "Ada 3 quest tiap hari. Selesaikan semuanya untuk tambahan 250 Cash.", en: "There are 3 quests every day. Finish them all for an extra 250 Cash." },
         { nama: "Streak", id: "Hadiah Cash dan peluru di hari ke-7, 14, dan 30. Gelar menunggu di hari ke-7, 30, dan 100.", en: "Cash and ammo on days 7, 14 and 30. Titles wait on days 7, 30 and 100." },
-        { nama: "Tutorial", id: "Menyelesaikannya sekarang memberi hadiah.", en: "Finishing it now gives a reward." },
+        { nama: "Tutorial", id: "Sejak Christmas Update, menyelesaikannya memberi hadiah. Isinya dirombak total di Apartments Update.", en: "Since the Christmas Update, finishing it gives a reward. It was fully reworked in the Apartments Update." },
+      ],
+    },
+    {
+      judul: t("Apartment dan rumah", "Apartments and houses"),
+      ket: t("Dari Apartments Update, 2 Januari.", "From the Apartments Update, 1 January."),
+      baris: [
+        { nama: t("Apartment dekat spawn", "Apartment near spawn"), id: "15.000 Cash. Bayar sekali, lalu jadi milikmu.", en: "15,000 Cash. You pay once and keep it." },
+        { nama: t("Rumah di desa", "House in the village"), id: "20.000 Cash, juga sekali bayar.", en: "20,000 Cash, also paid once." },
+        { nama: t("Perabot", "Furniture"), id: "Beli di furniture shop dan taruh sesukamu. Isi ruanganmu tersimpan, dengan 2 save slot.", en: "Buy it in the furniture shop and put it where you want. Your room is saved, with 2 save slots." },
+        { nama: t("Tamu", "Visitors"), id: "Teman bisa menekan bel di pintu masuk, dan kamu yang menentukan siapa boleh masuk.", en: "Friends can ring at the entrance, and you decide who comes in." },
+        { nama: "Boombox", id: "Musikmu terdengar sampai ke luar lewat dinding.", en: "People outside hear your music through the walls." },
       ],
     },
     {
       judul: t("Tiket kereta dan bus", "Train and bus tickets"),
-      ket: t("Dibeli di mesin tiket stasiun sejak 4 Desember. Satu tiket berlaku juga di bus.", "Sold at ticket machines in stations since 4 December. The same ticket works on buses."),
+      ket: t("Dibeli di mesin tiket stasiun sejak 5 Desember. Satu tiket berlaku juga di bus.", "Sold at ticket machines in stations since 4 December. The same ticket works on buses."),
       baris: [
         { nama: "Single ride", id: "150 Cash.", en: "150 Cash." },
         { nama: "Day pass", id: "1.000 Cash.", en: "1,000 Cash." },
@@ -125,7 +134,7 @@ export default {
     },
     {
       judul: t("Petugas stasiun", "Station guards"),
-      ket: t("Berjaga di stasiun tertentu sejak 4 Desember.", "On duty at selected stations since 4 December."),
+      ket: t("Berjaga di stasiun tertentu sejak 5 Desember.", "On duty at selected stations since 4 December."),
       baris: [
         { nama: t("Yang memancing mereka", "What sets them off"), id: "Turun ke rel atau menumpang di luar kereta.", en: "Going on the tracks or surfing trains." },
         { nama: t("Kalau tertangkap", "If you get caught"), id: "Kamu membayar denda.", en: "You pay a fine." },
@@ -135,24 +144,24 @@ export default {
     },
     {
       judul: t("Bunker dan saluran bawah tanah", "Bunkers and sewers"),
-      ket: t("Tempat mencari scrap dan masker langka.", "Where to look for scrap and rare masks."),
+      ket: t("Tempat mencari scrap dan masker langka. Sejak Apartments Update bunkernya lebih luas, dengan ruangan dan titik peti baru.", "Where to look for scrap and rare masks. Since the Apartments Update the bunkers have more space, new rooms and new crate spots."),
       baris: [
         { nama: "Sewer Gate", id: "Di Deep Sewers. Terbuka tiap 15 menit selama 5 menit, dengan alarm dan lampu peringatan.", en: "In the Deep Sewers. It opens every 15 minutes and stays open for 5 minutes, with alarms and warning lights." },
-        { nama: "Gold rings", id: "Bisa muncul saat gerbang itu terbuka, sejak 24 Desember.", en: "Can appear when that gate opens, since 24 December." },
+        { nama: "Gold rings", id: "Bisa muncul saat gerbang itu terbuka, sejak Christmas Update Part 2.", en: "Can appear when that gate opens, since Christmas Update Part 2." },
         { nama: t("Jalan keluar", "The way out"), id: "Pintu keluar barunya membawamu naik lewat lubang got acak.", en: "The new exit takes you up through a random manhole." },
-        { nama: t("Bunker kedua", "Second bunker"), id: "Butuh crowbar atau bolt cutters. Di dalamnya ada Pipe of Death yang harus dirangkak dan engkol penyaring udara.", en: "You need a crowbar or bolt cutters. Inside are the Pipe of Death, which you crawl through, and an air-filter crank." },
+        { nama: t("Bunker kedua", "Second bunker"), id: "Butuh bolt cutters untuk pintu utama dan crowbar untuk ventilasi. Di dalamnya ada Pipe of Death yang harus dirangkak dan engkol penyaring udara.", en: "You need bolt cutters for the main door and a crowbar for the vent. Inside are the Pipe of Death, which you crawl through, and an air-filter crank." },
         { nama: "GP-5", id: "Masker dari peti bunker, peluang 3%.", en: "A mask from bunker crates, 3% chance." },
         { nama: "GP-7", id: "Peluang 1,5%, dan harga jualnya 25% lebih tinggi daripada GP-5.", en: "1.5% chance, and it sells for 25% more than the GP-5." },
       ],
     },
     {
       judul: t("Event Natal 2026", "Christmas event 2026"),
-      ket: t("Berjalan sejak 11 Desember. Tanggal berakhirnya belum diumumkan.", "Running since 11 December. No end date has been announced."),
+      ket: t("Berjalan sejak 12 Desember. Tanggal berakhirnya belum diumumkan.", "Running since 11 December. No end date has been announced."),
       baris: [
         { nama: "Hot Cocoa Hunt", id: "Temukan 5 cangkir hot cocoa di map untuk gelar terbatas Christmas 2026.", en: "Find 5 cups of hot cocoa around the map for the limited Christmas 2026 title." },
         { nama: t("Hadiah saat masuk", "Gift when you join"), id: "Pilih satu emote yang belum kamu punya, atau 1.000 Cash.", en: "Pick an emote you do not have yet, or 1,000 Cash." },
         { nama: t("Bola salju", "Snowballs"), id: "Ambil salju dan lempar ke pemain lain. Sedikit sakit, tapi tidak bisa membunuh.", en: "Pick up snow and throw it at others. It hurts a little but cannot kill." },
-        { nama: t("Kereta Natal", "Christmas train"), id: "Mulai melintas di rel sejak 24 Desember.", en: "On the tracks since 24 December." },
+        { nama: t("Kereta Natal", "Christmas train"), id: "Melintas sejak Christmas Update Part 2 sampai Apartments Update. Menurut developer, keretanya baru kembali musim dingin berikutnya.", en: "Ran from Christmas Update Part 2 until the Apartments Update. The developers say it is gone until next winter." },
       ],
     },
     {
@@ -160,8 +169,10 @@ export default {
       ket: t("Hanya tombol yang disebut di catatan update resmi.", "Only keys named in the official update notes."),
       baris: [
         { nama: "M", id: "Buka peta. Ada juga aplikasi Map gratis di HP.", en: "Opens the map. There is also a free Map app on the phone." },
-        { nama: "C", id: "Keluarkan crowbar.", en: "Takes out the crowbar." },
-        { nama: "F", id: "Nyalakan headlamp.", en: "Turns on the headlamp." },
+        { nama: "C", id: "Jongkok. Di Settings kamu bisa memilih ditahan atau toggle. Jongkok sambil lari untuk slide.", en: "Crouches. Choose hold or toggle in the settings. Crouch while you sprint to slide." },
+        { nama: "X", id: "Pasang Carabiner, tali yang menahanmu saat terpeleset, juga di kereta dan bus.", en: "Clips the Carabiner, a rope that catches you when you slip, also on trains and buses." },
+        { nama: "Space", id: "Di sistem memanjat baru: menarik badanmu ke tepian atau melewati pagar.", en: "With the new climbing: pulls you up a ledge or over a fence." },
+        { nama: "F", id: "Nyalakan headlamp. Tombol ini juga menyalakan dan mematikan lantern di pinggangmu.", en: "Turns on the headlamp. It also turns the lantern on your hip on and off." },
         { nama: "T", id: "Cek sisa peluru PU-1.", en: "Checks your PU-1 ammo." },
         { nama: "B", id: "Buka emote. Ganti halamannya dengan roda mouse.", en: "Opens emotes. Switch pages with the mouse wheel." },
         { nama: "Shift / Ctrl", id: "Shift untuk lari, Ctrl untuk shift lock.", en: "Shift to sprint, Ctrl for shift lock." },
@@ -192,8 +203,12 @@ export default {
       en: ["When do new codes come out?", "Nearly every big update brings one, usually on a Friday evening UTC. The developers have also given extra codes as an apology for late updates or server trouble."],
     },
     {
-      id: ["Bagaimana mencoba sistem memanjat yang baru?", "Buka Menu, Settings, lalu Gameplay, dan nyalakan. Sistemnya belum selesai, jadi cara memanjat lama tetap dipakai sampai kamu menggantinya."],
-      en: ["How do I try the new climbing system?", "Open Menu, Settings, then Gameplay, and turn it on. It is still in progress, so the old climbing stays until you switch."],
+      id: ["Bagaimana mencoba sistem memanjat yang baru?", "Buka Menu, Settings, lalu Gameplay, dan nyalakan. Cara memanjat lama tetap dipakai sampai kamu menggantinya. Dengan sistem baru, tekan Space untuk naik ke tepian atau melewati pagar."],
+      en: ["How do I try the new climbing system?", "Open Menu, Settings, then Gameplay, and turn it on. The old climbing stays until you switch. With the new one, press Space to pull yourself up a ledge or go over a fence."],
+    },
+    {
+      id: ["Di mana Industrial Area?", "Di stasiun terakhir kereta barang. Area besar untuk dijelajahi ini hadir di Apartments Update."],
+      en: ["Where is the Industrial Area?", "At the last station of the freight train. This big area to explore arrived in the Apartments Update."],
     },
     {
       id: ["Apa beda PU-1, PU-2, dan PU-4?", "Ketiganya menembakkan suar. PU-1 dijual di shop dengan Cash. PU-2 punya dua laras, memakai peluru PU-1, dan gratis untuk pemilik pass PU-1. PU-4 menembakkan empat suar berwarna sekali isi."],
