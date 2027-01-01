@@ -10,9 +10,10 @@ import { hsin } from "./wuwa-hsin.mjs";
 import { suoming } from "./wuwa-suoming.mjs";
 import { shorekeeper } from "./wuwa-shorekeeper.mjs";
 import { jingran } from "./wuwa-jingran.mjs";
+import { iuno } from "./wuwa-iuno.mjs";
 import { versi } from "./wuwa-versi.mjs";
 import { dadu } from "./wuwa-dadu.mjs";
 import { matriks } from "./wuwa-matrix.mjs";
 import { pemula } from "./wuwa-pemula.mjs";
 
-export const topik = [anna, mornye, aemeath, denia, qingxiao, hiyuki, xuanling, hsin, suoming, shorekeeper, jingran, dadu, matriks, versi, pemula];
+export const topik = [anna, mornye, aemeath, denia, qingxiao, hiyuki, xuanling, hsin, suoming, shorekeeper, jingran, iuno, dadu, matriks, versi, pemula];
