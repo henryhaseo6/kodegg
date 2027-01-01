@@ -1035,6 +1035,19 @@
    ],
    "tahan": {}
   },
+  "roblox:bus-explorer-indonesia": {
+   "pada": "2027-01-01T05:21:34.026Z",
+   "ok": [
+    "4049269d00",
+    "b148c21cbe",
+    "c59f172734",
+    "56454c667e"
+   ],
+   "tahan": {
+    "c61d38d4b4": "PATCH29",
+    "caa192e537": "7400LIKE"
+   }
+  },
   "roblox:cabin-crew-simulator": {
    "pada": "2026-12-25T10:22:37.978Z",
    "ok": [
@@ -2528,12 +2541,19 @@
    "tahan": {}
   },
   "roblox:ninja-time": {
-   "pada": "2026-12-27T17:11:37.171Z",
+   "pada": "2027-01-01T05:21:34.026Z",
    "ok": [
     "c372109422",
-    "d672a85936"
+    "d672a85936",
+    "94506233a3",
+    "8e2fd94c47",
+    "0abcd1c43e",
+    "1fa0a12141",
+    "ca52673dc5"
    ],
-   "tahan": {}
+   "tahan": {
+    "79ceb83ceb": "500KMilestoneAchieved"
+   }
   },
   "roblox:noob-incremental": {
    "pada": "2026-12-29T23:20:54.568Z",
@@ -3114,7 +3134,7 @@
    "tahan": {}
   },
   "roblox:shinobi-origins": {
-   "pada": "2026-12-29T04:20:32.441Z",
+   "pada": "2027-01-01T05:21:34.026Z",
    "ok": [
     "63dabde8a2",
     "7769d59599",
@@ -3129,7 +3149,9 @@
     "d93c8175a7",
     "d6ce82bd0c",
     "56e847be4e",
-    "7825eadcfe"
+    "7825eadcfe",
+    "de31688301",
+    "bc169b121d"
    ],
    "tahan": {}
   },
@@ -3162,15 +3184,15 @@
    }
   },
   "roblox:skyfront-military-flight-sim": {
-   "pada": "2026-12-26T13:24:55.645Z",
+   "pada": "2027-01-01T05:21:34.026Z",
    "ok": [
     "aeb6e63164",
-    "c7467ac3bd"
+    "c7467ac3bd",
+    "4db1c84cc6",
+    "bb5ae9300b",
+    "01c079138e"
    ],
-   "tahan": {
-    "bb5ae9300b": "XMAS",
-    "01c079138e": "NUKE"
-   }
+   "tahan": {}
   },
   "roblox:slap-volleyball": {
    "pada": "2026-12-27T05:21:06.039Z",
@@ -3469,6 +3491,14 @@
     "7cd0b4b204",
     "66a904827d",
     "b2dfdb68f8"
+   ],
+   "tahan": {}
+  },
+  "roblox:the-phone": {
+   "pada": "2027-01-01T05:21:34.026Z",
+   "ok": [
+    "57800b1cff",
+    "4b126d1abf"
    ],
    "tahan": {}
   },
