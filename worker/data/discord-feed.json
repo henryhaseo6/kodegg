@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T11:32:29.610Z",
+ "updatedAt": "2027-01-01T11:39:56.080Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -31,7 +31,7 @@
   "1583072703068373043": "1588230109809352868",
   "1583100724567609525": "1584285119391338707",
   "1583708059933614231": "1588506001341161484",
-  "1583710403215630387": "1588514681293906041",
+  "1583710403215630387": "1588521182154596473",
   "1583839939781599292": "1588250400103071879",
   "1584088213268594859": "1588201173624819847",
   "1584114733475438642": "1588520149403566091",
@@ -2330,30 +2330,6 @@
    "kandidat": [],
    "cuplikan": "# 🎟️ NEW REDEEM CODE: ** CHRISTMAS ** **Rewards : 1x Ultra Token** <@&1580908034077622272>",
    "ai": true
-  },
-  {
-   "id": "1586017828580888658",
-   "waktu": "2026-12-25T13:45:14.452Z",
-   "game": "chop-a-tree-and-grow-an-egg",
-   "platform": "roblox",
-   "server": "Chop a Tree and Grow an Egg",
-   "url": "https://discord.com/channels/1576877261209206834/1576877890530975805/1586016978529820764",
-   "channelAsal": "Chop a Tree and Grow an Egg #updates",
-   "kode": [],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "# 🎄 GALAXY GRAVEYARD & SAVE THE SNOWMAN UPDATE @everyone 🎅 **MERRY CHRISTMAS EVERYONE!** ❤️ 🔎 **WHAT'S NEW?** 🌌 **(NEW ZONE) GALAXY GRAVEYARD** > Explore Galaxy Graveyard, a mysterious new zone beyond Quantum Core! > Discover the new Gravity Papaya fruit and evolve your Quant",
-   "ai": true
-  },
-  {
-   "id": "1586019191775830027",
-   "waktu": "2026-12-25T13:54:02.131000+00:00",
-   "jenis": "follow",
-   "game": "jujutsu-shenanigans",
-   "platform": "roblox",
-   "server": "the z's #updates",
-   "kandidat": []
   },
   {
    "id": "1586019471787823148",
@@ -22809,7 +22785,32 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "<@&1132507262020227103> Hey Timekeeper! New tweet has been posted on the Pirate Radio board. Please check it out! [Tweeted](https://twitter.com/Reverse1999_GL/status/2138960936593502660) The First Chiming | New Year Fan Creation Special Program Thank you for joining us for this N",
-   "ai": true
+   "ai": true,
+   "dihapus": true
+  },
+  {
+   "id": "1588520984023924873",
+   "waktu": "2027-01-01T11:35:15.884000+00:00",
+   "game": "r1999",
+   "platform": "mobile",
+   "server": "Reverse: 1999",
+   "url": "https://discord.com/channels/928141101846650890/1130791835606982686/1588519935624216751",
+   "channelAsal": "Reverse: 1999 #twitter-feed",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "@Radio News Hey Timekeeper! New tweet has been posted on the Pirate Radio board. Please check it out! [Tweeted](https://twitter.com/Reverse1999_GL/status/2138960936593502660) The First Chiming | New Year Fan Creation Special Program Thank you for joining us for this New Year's ce"
+  },
+  {
+   "id": "1588521182154596473",
+   "waktu": "2027-01-01T11:36:03.122000+00:00",
+   "game": "r1999",
+   "platform": "mobile",
+   "server": "Reverse: 1999",
+   "url": "https://discord.com/channels/928141101846650890/1130791835606982686/1588519939680116749",
+   "channelAsal": "Reverse: 1999 #twitter-feed",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "[▻](https://video.twimg.com/amplify_video/2138952949313552384/vid/avc1/1920x1080/uPzsJCnRXVqzqVne.mp4)"
   }
  ]
 }
