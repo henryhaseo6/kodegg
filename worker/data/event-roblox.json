@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T17:28:07.536Z",
+ "updatedAt": "2027-01-01T18:16:09.291Z",
  "v": 1,
  "jadwal": {
   "1-anime-destroy-planet": [
@@ -50,14 +50,6 @@
     "akhir": "2027-01-09T11:00:29.985Z"
    }
   ],
-  "1-drain-water-for-treasure": [
-   {
-    "id": "3742297801818768138",
-    "judul": "WORLD 9 EXPANSION + AA",
-    "mulai": "2027-01-01T18:00:18.758Z",
-    "akhir": "2027-01-08T17:55:18.758Z"
-   }
-  ],
   "1-gun-forge": [
    {
     "id": "8864149797756601103",
@@ -84,7 +76,7 @@
    {
     "id": "8147324967325925986",
     "judul": "UPDATE 6",
-    "mulai": "2027-01-02T14:00:34.200Z",
+    "mulai": "2027-01-03T14:00:34.200Z",
     "akhir": "2027-01-16T14:00:34.200Z"
    }
   ],
@@ -140,14 +132,6 @@
     "judul": "ADMIN ABUSE + WORLD 20!!",
     "mulai": "2027-01-09T17:00:23.989Z",
     "akhir": "2027-01-23T16:00:23.989Z"
-   }
-  ],
-  "1-shadow-army": [
-   {
-    "id": "8181711458910995117",
-    "judul": "World 16",
-    "mulai": "2027-01-01T18:00:35.207Z",
-    "akhir": "2027-01-08T18:00:35.207Z"
    }
   ],
   "1-solo-hunter-evolution": [
@@ -478,14 +462,6 @@
     "akhir": "2027-01-16T04:55:37.966Z"
    }
   ],
-  "basketballzero": [
-   {
-    "id": "8640867729418617492",
-    "judul": "New Years Style + More",
-    "mulai": "2027-01-01T17:30:27.921Z",
-    "akhir": "2027-01-04T18:19:27.921Z"
-   }
-  ],
   "battle-for-dream-island-again": [
    {
     "id": "2540831131362787942",
@@ -518,28 +494,12 @@
     "akhir": "2027-01-16T15:00:38.063Z"
    }
   ],
-  "become-a-striker": [
-   {
-    "id": "5260954486540730980",
-    "judul": "TRAITS+ UPDATE!",
-    "mulai": "2027-01-01T18:00:00.000Z",
-    "akhir": "2027-01-04T18:00:00.000Z"
-   }
-  ],
   "bladeball": [
    {
     "id": "4394750240861848210",
     "judul": "OG BLADE BALL",
     "mulai": "2027-01-02T17:00:58.207Z",
     "akhir": "2027-01-02T18:00:58.207Z"
-   }
-  ],
-  "blair": [
-   {
-    "id": "3892382289155457635",
-    "judul": "January's Hunt",
-    "mulai": "2027-01-01T18:00:35.019Z",
-    "akhir": "2027-01-21T18:00:35.019Z"
    }
   ],
   "blast-through-buildings": [
@@ -950,7 +910,7 @@
    {
     "id": "8347638162463523435",
     "judul": "NEW YEAR UPDATE",
-    "mulai": "2027-01-02T15:00:06.671Z",
+    "mulai": "2027-01-03T18:00:06.671Z",
     "akhir": "2027-01-08T18:00:06.671Z"
    }
   ],
@@ -1192,14 +1152,6 @@
     "judul": "TRADING PLAZA",
     "mulai": "2027-01-02T17:00:28.178Z",
     "akhir": "2027-01-02T23:00:28.178Z"
-   }
-  ],
-  "drive-a-kukirin": [
-   {
-    "id": "544820389845533335",
-    "judul": "2 Scooters + Rideouts",
-    "mulai": "2027-01-01T18:00:50.188Z",
-    "akhir": "2027-01-02T18:00:50.188Z"
    }
   ],
   "drive-world": [
@@ -2124,7 +2076,7 @@
    {
     "id": "5327733675920589587",
     "judul": "BIG UPDATE?!?",
-    "mulai": "2027-01-03T01:00:38.051Z",
+    "mulai": "2027-01-02T01:00:38.051Z",
     "akhir": "2027-01-07T08:06:38.051Z"
    }
   ],
@@ -2554,14 +2506,6 @@
     "akhir": "2027-01-09T18:30:33.789Z"
    }
   ],
-  "secure-the-hospital": [
-   {
-    "id": "5625258970257162891",
-    "judul": "NEXT UPDATE+ ADMIN ABUSE",
-    "mulai": "2027-01-01T18:00:00.000Z",
-    "akhir": "2027-01-02T04:00:00.000Z"
-   }
-  ],
   "sell-fries": [
    {
     "id": "2621436452040475198",
@@ -2594,6 +2538,14 @@
     "akhir": "2027-01-03T17:00:21.125Z"
    }
   ],
+  "simple-drift": [
+   {
+    "id": "4849213357118587508",
+    "judul": "NEW MAP + NEW CARS",
+    "mulai": "2027-01-09T14:00:05.229Z",
+    "akhir": "2027-01-11T04:59:05.229Z"
+   }
+  ],
   "skibi-defense": [
    {
     "id": "6438332111083668021",
@@ -2610,19 +2562,11 @@
     "akhir": "2027-01-28T10:00:21.934Z"
    }
   ],
-  "skibidi-tower-defense": [
-   {
-    "id": "9219515394109342480",
-    "judul": "NEW YEARS UPDATE",
-    "mulai": "2027-01-01T18:00:28.105Z",
-    "akhir": "2027-01-08T18:00:28.105Z"
-   }
-  ],
   "skyfront-military-flight-sim": [
    {
     "id": "805255522350662265",
     "judul": "TOP OF THE SKY",
-    "mulai": "2027-01-01T19:00:58.413Z",
+    "mulai": "2027-01-01T20:00:58.413Z",
     "akhir": "2027-01-09T22:52:58.413Z"
    },
    {
@@ -2868,12 +2812,6 @@
   ],
   "the-woods": [
    {
-    "id": "4723829517785891469",
-    "judul": "UPDATE 2.0 + ADMIN ABUSE",
-    "mulai": "2027-01-01T17:57:09.775Z",
-    "akhir": "2027-01-08T18:57:09.775Z"
-   },
-   {
     "id": "6180109263954903822",
     "judul": "UPDATE 3.0 + ADMIN ABUSE",
     "mulai": "2027-01-08T18:00:33.553Z",
@@ -3102,12 +3040,6 @@
   ],
   "young-street-ontario": [
    {
-    "id": "4449283004377989792",
-    "judul": "NEW YEAR'S UPDATE!",
-    "mulai": "2027-01-01T18:00:09.410Z",
-    "akhir": "2027-01-08T20:00:09.410Z"
-   },
-   {
     "id": "5596677403450671886",
     "judul": "Next Week's Update!",
     "mulai": "2027-01-08T20:00:32.220Z",
@@ -3148,12 +3080,12 @@
     "akhir": "2027-01-20T02:02:24.403Z"
    }
   ],
-  "1-gun-forge": [
+  "1-drain-water-for-treasure": [
    {
-    "id": "5918630225522066007",
-    "judul": "HUGE CHRISTMAS UPDATE!",
-    "mulai": "2026-12-25T17:00:00.000Z",
-    "akhir": "2027-01-01T18:00:00.000Z"
+    "id": "3742297801818768138",
+    "judul": "WORLD 9 EXPANSION + AA",
+    "mulai": "2027-01-01T18:00:18.758Z",
+    "akhir": "2027-01-08T17:55:18.758Z"
    }
   ],
   "1-huss-per-click": [
@@ -3236,6 +3168,14 @@
     "judul": "Winter Is Coming!",
     "mulai": "2026-12-11T19:00:43.667Z",
     "akhir": "2027-01-06T18:00:43.667Z"
+   }
+  ],
+  "1-shadow-army": [
+   {
+    "id": "8181711458910995117",
+    "judul": "World 16",
+    "mulai": "2027-01-01T17:45:35.207Z",
+    "akhir": "2027-01-08T18:00:35.207Z"
    }
   ],
   "1-skill-point-legends": [
@@ -3582,6 +3522,14 @@
     "akhir": "2027-01-17T00:00:14.597Z"
    }
   ],
+  "basketballzero": [
+   {
+    "id": "8640867729418617492",
+    "judul": "New Years Style + More",
+    "mulai": "2027-01-01T17:30:27.921Z",
+    "akhir": "2027-01-04T18:19:27.921Z"
+   }
+  ],
   "be-a-basketball-manager": [
    {
     "id": "6936579127686333067",
@@ -3604,6 +3552,14 @@
     "judul": "PT2 + Admin Abuse",
     "mulai": "2026-12-26T15:00:35.315Z",
     "akhir": "2027-01-02T15:00:35.315Z"
+   }
+  ],
+  "become-a-striker": [
+   {
+    "id": "5260954486540730980",
+    "judul": "TRAITS+ UPDATE!",
+    "mulai": "2027-01-01T18:00:00.000Z",
+    "akhir": "2027-01-04T18:00:00.000Z"
    }
   ],
   "bento-off": [
@@ -3640,6 +3596,14 @@
     "judul": "BUNGEE GUM + WINTER",
     "mulai": "2026-12-29T20:15:14.034Z",
     "akhir": "2027-01-02T22:15:14.034Z"
+   }
+  ],
+  "blair": [
+   {
+    "id": "3892382289155457635",
+    "judul": "January's Hunt",
+    "mulai": "2027-01-01T18:00:35.019Z",
+    "akhir": "2027-01-21T18:00:35.019Z"
    }
   ],
   "blox-cards-tcg": [
@@ -4362,12 +4326,12 @@
     "akhir": "2027-01-16T13:00:22.431Z"
    }
   ],
-  "driving-empire": [
+  "drive-a-kukirin": [
    {
-    "id": "7599672171323064989",
-    "judul": "WINTERFEST 2026",
-    "mulai": "2026-12-23T18:00:58.637Z",
-    "akhir": "2027-01-01T18:00:58.637Z"
+    "id": "544820389845533335",
+    "judul": "2 Scooters + Rideouts",
+    "mulai": "2027-01-01T18:00:50.188Z",
+    "akhir": "2027-01-02T18:00:50.188Z"
    }
   ],
   "drop-an-egg-to-the-core": [
@@ -4476,14 +4440,6 @@
     "judul": "Christmas Update!",
     "mulai": "2026-12-12T18:30:35.663Z",
     "akhir": "2027-01-04T18:00:35.663Z"
-   }
-  ],
-  "escape-huss-valley": [
-   {
-    "id": "3683816774115132066",
-    "judul": "New Years Event",
-    "mulai": "2026-12-29T20:00:11.152Z",
-    "akhir": "2027-01-01T18:00:11.152Z"
    }
   ],
   "evade": [
@@ -6108,6 +6064,14 @@
     "akhir": "2027-01-02T18:30:35.514Z"
    }
   ],
+  "secure-the-hospital": [
+   {
+    "id": "5625258970257162891",
+    "judul": "NEXT UPDATE+ ADMIN ABUSE",
+    "mulai": "2027-01-01T18:00:00.000Z",
+    "akhir": "2027-01-02T04:00:00.000Z"
+   }
+  ],
   "sf-bike": [
    {
     "id": "5998409956412490323",
@@ -6174,20 +6138,20 @@
     "akhir": "2027-01-07T10:00:21.934Z"
    }
   ],
+  "skibidi-tower-defense": [
+   {
+    "id": "9219515394109342480",
+    "judul": "NEW YEARS UPDATE",
+    "mulai": "2027-01-01T18:00:28.105Z",
+    "akhir": "2027-01-08T18:00:28.105Z"
+   }
+  ],
   "sky-fighters": [
    {
     "id": "4238918516455113354",
     "judul": "CHRISTMAS IS COMING!",
     "mulai": "2026-12-24T01:10:15.971Z",
     "akhir": "2027-01-24T01:10:15.971Z"
-   }
-  ],
-  "skyfront-military-flight-sim": [
-   {
-    "id": "927723946304996113",
-    "judul": "WINTER UPDATE PART 2",
-    "mulai": "2026-12-24T18:20:35.495Z",
-    "akhir": "2027-01-09T01:01:35.495Z"
    }
   ],
   "slap-battles": [
@@ -6394,12 +6358,6 @@
   ],
   "strongman-simulator": [
    {
-    "id": "6073944260944724559",
-    "judul": "ADMIN ABUSE",
-    "mulai": "2027-01-01T17:00:48.381Z",
-    "akhir": "2027-01-01T18:00:48.381Z"
-   },
-   {
     "id": "7753185042517590668",
     "judul": "Christmas 2026 Phase 2",
     "mulai": "2026-12-14T09:41:56.234Z",
@@ -6574,6 +6532,14 @@
     "judul": "The Wild West 4.6",
     "mulai": "2026-12-28T06:00:00.358Z",
     "akhir": "2027-01-29T07:55:00.358Z"
+   }
+  ],
+  "the-woods": [
+   {
+    "id": "4723829517785891469",
+    "judul": "UPDATE 2.0 + ADMIN ABUSE",
+    "mulai": "2027-01-01T17:40:09.775Z",
+    "akhir": "2027-01-08T18:57:09.775Z"
    }
   ],
   "thrift-off": [
@@ -6860,16 +6826,10 @@
   ],
   "young-street-ontario": [
    {
-    "id": "1190007905884176946",
-    "judul": "NEW CHRISTMAS EVENT!",
-    "mulai": "2026-12-18T20:00:03.442Z",
-    "akhir": "2027-01-01T18:00:03.442Z"
-   },
-   {
-    "id": "9206390313992716916",
-    "judul": "HOUSE REVAMP UPDATE!",
-    "mulai": "2026-12-26T20:55:50.171Z",
-    "akhir": "2027-01-01T18:00:50.171Z"
+    "id": "4449283004377989792",
+    "judul": "NEW YEAR'S UPDATE!",
+    "mulai": "2027-01-01T18:00:09.410Z",
+    "akhir": "2027-01-08T20:00:09.410Z"
    }
   ],
   "zombie-castle-defense": [
