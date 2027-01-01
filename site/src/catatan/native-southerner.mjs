@@ -4,6 +4,8 @@
 // 22 Des 2026: update 21 dan 22 Des dari Discord resminya, angka Rebirth dari halaman /wiki/rebirth/ (dibaca hari itu).
 // 25 Des 2026 (jam Thailand): update Natal; jeda Rebirth 7 sampai 10 dan syarat hari mainnya mengikuti pengumuman 00.49, bukan wiki yang masih 22 Des.
 // 28 Des 2026: event Pecah Garam, Mesin Emas, Jaring Pelangi, dan hotfix-nya dari #update-pembaruan; cara mainnya (balut garam, panggang) dari bagian Thailand di pengumuman kode KAPONG.
+// 1 Jan 2027 (jam Thailand): update Tahun Baru, gacha Paus Kecil, dan Jaring Pelangi yang diubah, dari #update-pembaruan (31 Des 16.22 dan 17.55 UTC, rinciannya dari
+// bagian Thailand), serta event resminya di Roblox. Kalimat developer soal Robux di gacha tidak ditulis.
 // Jam Thailand = WIB (UTC+7). Gambar & peta milik developer tak diunggah.
 
 export default {
@@ -19,8 +21,9 @@ export default {
       en: "Which seeds pay off fastest, what each raft level gives you, and how to chase the legendary fish.",
     },
   },
-  diperbarui: "2026-12-31T15:57:00Z",
+  diperbarui: "2027-01-01T05:27:00Z",
   revisi: [
+    { waktu: "2027-01-01T05:27:00Z", di: ["panduan", "update"], id: "Ditambah: gacha Paus Kecil, Pulau Hati Zamrud, tuk-tuk, dan isi Jaring Pelangi yang diubah pada 1 Januari.", en: "Added: the Little Whale Gacha, Emerald Heart Isle, the tuk-tuk, and the Rainbow Net prizes changed on 1 January." },
     { waktu: "2026-12-31T15:57:00Z", di: ["update"], id: "Dibetulkan: event Natal ditutup tengah malam sesudah 31 Desember, bukan pukul 20:00 WIB. Kotak yang belum dibuka tidak hilang.", en: "Corrected: the Christmas event closes at midnight after 31 December, not at 20:00 Thai time. Unopened boxes do not disappear." },
     { waktu: "2026-12-29T15:23:00Z", di: ["panduan"], id: "Ditambah: Jaring Pelangi sekarang bisa dipakai 100 kali sehari dan koinnya bisa disimpan sampai 75.000.", en: "Added: the Rainbow Net now allows 100 draws a day and the coin bag holds up to 75,000." },
     { waktu: "2026-12-28T16:39:00Z", di: ["panduan"], id: "Ditambah: cara main event Pecah Garam, Mesin Emas, Jaring Pelangi, dan timbangan ikan dari update 28 Desember.", en: "Added: how the Salt Smash event, the Gold Machine, the Rainbow Net and the fish scale from the 28 December update work." },
@@ -31,14 +34,24 @@ export default {
   },
   mendatang: [
     {
-      sampai: "2026-12-31T17:00:00Z",
-      id: ["Southern Christmas sampai akhir 31 Desember WIB", "Tukar semua kepingan salju sebelum event-nya tutup. Selesaikan 3 misi harian, lalu tukar kepingan saljunya dengan 2 Kotak Natal gratis di tab Tukar. Saat pertama kali masuk mulai 25 Desember, kamu juga dapat 500 kepingan salju, cukup untuk 5 kotak. Kotak lama bisa ditukar dengan kotak baru pada 25 Desember, dan tetap bisa dibuka setelah event-nya selesai."],
-      en: ["Southern Christmas runs until the end of 31 December, Thai time", "Trade all your snowflakes before the event closes. Finish 3 daily quests, then trade the snowflakes for 2 free Christmas Boxes in the Exchange tab. The first time you join from 25 December, you also get 500 snowflakes, enough for 5 boxes. Old boxes can be swapped for new ones on 25 December, and you can still open them after the event ends."],
+      sampai: "2027-01-02T17:00:00Z",
+      id: ["Hias perahu Hua Thong, 2 Januari", "Developer menulis perahunya bisa dihias penuh mulai hari itu, tanpa menyebut jamnya."],
+      en: ["Hua Thong boat decorating, 2 January", "The developer wrote that the boat can be fully decorated from that day, without giving a time."],
     },
     {
       sampai: "2027-01-04T17:00:00Z",
       id: ["Event Pecah Garam sampai akhir 4 Januari", "Pancing ikan di laut, pecahkan garamnya, dan semoga dapat ikan emas. Tempatnya terlihat di peta."],
       en: ["Salt Smash runs until the end of 4 January, Thai time", "Catch fish at sea, smash the salt, and hope for a golden one. The map shows where to go."],
+    },
+    {
+      sampai: "2027-01-08T17:00:00Z",
+      id: ["Gacha Paus Kecil gratis sampai 8 Januari", "Kumpulkan kapsul dari waktu online, misi, dan jam hadiah. Kapsul bisa dibuka dan poinnya bisa ditukar sampai tengah malam 9 Januari."],
+      en: ["The Little Whale Gacha is free until 8 January", "Collect capsules from time online, missions and the gift hours. You can open them and trade your points until midnight on 9 January, Thai time."],
+    },
+    {
+      sampai: "2027-01-31T17:00:00Z",
+      id: ["Jaring Pelangi sampai 31 Januari", "Developer menulis ini versi terakhirnya."],
+      en: ["The Rainbow Net stays until 31 January, Thai time", "The developer says this is its final version."],
     },
   ],
   ejaan: [],
@@ -58,11 +71,25 @@ export default {
         { nama: { id: "Kartu Darat & Laut", en: "Land & Sea cards" }, id: "Kartu Darat ×2 menggandakan harga jual durian, buah, getah karet, dan sayur. Kartu Laut ×2 untuk semua ikan dan kepiting.", en: "The Land ×2 card doubles what you earn from durians, fruit, rubber, and vegetables. The Sea ×2 card does the same for all fish and crabs." },
         { nama: { id: "Misi isi bensin", en: "Fuel quest" }, id: "Isi minimal 1 liter di pom bensin. Kalau tangki hampir penuh, jalan dulu sebentar. Botol bensin belum terhitung.", en: "Put in at least 1 liter at a pump. If your tank is almost full, drive around first. Fuel bottles don't count yet." },
         { nama: { id: "Perahu cumi", en: "Squid boat" }, id: "Perahu Lv4 untuk menangkap cumi pada malam hari. Petinya muat 65 ekor, dan bisa mengikat 12 ikan besar. Syaratnya Lahir Kembali 1 kali dan rakit Lv5.", en: "A Lv4 boat for catching squid at night. Its crate holds 65, and it can tie up 12 big fish. You need 1 rebirth and a Lv5 raft." },
+        { nama: { id: "Pulau Hati Zamrud", en: "Emerald Heart Isle" }, id: "Pulau baru sejak update Tahun Baru, dengan pantai pasir, titik pandang, dan tempat foto. Kamu sudah bisa memancing di sana, tapi ikan baru dan halaman buku ikannya menyusul di update berikutnya.", en: "A new island since the New Year update, with a sandy beach, a viewpoint and a photo spot. You can already fish there, but its new fish and fish book page come in the next update." },
+        { nama: { id: "Tuk-tuk", en: "Tuk-tuk" }, id: "Hadiah login hari ke-14, dan jadi milikmu selamanya. Truk tani sekarang bisa dibeli di bengkel.", en: "The login reward for 14 days, and it is yours for good. The farm truck can now be bought at the garage." },
+      ],
+    },
+    {
+      judul: { id: "Gacha Paus Kecil", en: "The Little Whale Gacha" },
+      ket: { id: "Dari update 1 Januari 2027. Jam di bagian ini WIB, sama dengan waktu Thailand.", en: "From the update of 1 January 2027. Times in this section are Thai time (UTC+7)." },
+      baris: [
+        { nama: { id: "Tempatnya", en: "Where it is" }, id: "Tekan tombol Paus Kecil (วาฬน้อย) di menu, atau datangi pausnya di ujung pasar ikan.", en: "Press the Little Whale (วาฬน้อย) button in the menu, or go to the whale at the end of the fish market." },
+        { nama: { id: "Waktu online", en: "Time online" }, id: "1 kapsul tiap genap 20 menit online.", en: "1 capsule for a full 20 minutes online." },
+        { nama: { id: "Misi harian", en: "Daily missions" }, id: "10 misi sehari, masing-masing 2 kapsul. Misinya berganti tiap tengah malam.", en: "10 missions a day, 2 capsules each. They change at midnight." },
+        { nama: { id: "Jam hadiah", en: "Gift hours" }, id: "Masuk pada pukul 12:00, 17:00, dan 19:00 untuk 3 kapsul tiap sesi. Datang dalam setengah jam pertama.", en: "Be in the game at 12:00, 17:00 and 19:00 for 3 capsules each time. Come within the first half hour." },
+        { nama: { id: "Isi kapsul", en: "What is inside" }, id: "Joran, ransel, topi, paus kecil yang melayang mengikutimu, dan hiasan rakit. Semua hadiah besarnya punya jaminan, dan peluangnya terlihat di halaman gacha.", en: "Rods, backpacks, hats, a little whale that floats after you, and raft decor. Every big prize has a guarantee, and the odds show on the gacha page." },
+        { nama: { id: "Poin", en: "Points" }, id: "Tiap kapsul yang dibuka memberi 1 poin. Tukar dengan skin kendaraan, kotak Tahun Baru, kartu jaminan, atau kupon makan dan minum.", en: "Every capsule you open gives 1 point. Trade points for vehicle skins, New Year boxes, bail cards, or meal and drink coupons." },
       ],
     },
     {
       judul: { id: "Pecah Garam, Mesin Emas, dan Jaring Pelangi", en: "Salt Smash, the Gold Machine and the Rainbow Net" },
-      ket: { id: "Dari update dan hotfix 28 Desember 2026, serta perubahan 29 Desember. Event Pecah Garam berjalan sampai akhir 4 Januari.", en: "From the update and hotfix of 28 December 2026, plus a change on 29 December. The Salt Smash event runs until the end of 4 January, Thai time." },
+      ket: { id: "Dari update dan hotfix 28 Desember 2026, serta perubahan 29 Desember dan 1 Januari. Event Pecah Garam berjalan sampai akhir 4 Januari.", en: "From the update and hotfix of 28 December 2026, plus changes on 29 December and 1 January. The Salt Smash event runs until the end of 4 January, Thai time." },
       baris: [
         { nama: { id: "Cara main Pecah Garam", en: "How Salt Smash works" }, id: "Pancing ikan kapong di laut, balut dengan garam, panggang, lalu pecahkan garamnya. Kalau beruntung, isinya kapong emas.", en: "Catch kapong at sea, coat the fish in salt, bake it, then smash the salt. With luck there is a golden one inside." },
         { nama: { id: "Ke mana perginya", en: "Where to go" }, id: "Buka peta. Di sana terlihat tempat memancing serta tempat membakar dan memecahkan garam.", en: "Open the map. It shows where to fish and where to bake and smash." },
@@ -70,7 +97,9 @@ export default {
         { nama: { id: "Mesin Emas", en: "The Gold Machine" }, id: "Ada di arkade dekat dermaga. Main sebentar, lalu putar gratis sekali sehari. Putaran berikutnya memakai uang di dalam game, dan harganya terlihat lebih dulu. Hadiahnya papan nama rakit, gelar, skin, atau kotak hiasan.", en: "It is in the arcade by the pier. Play for a while, then spin free once a day. More spins cost in-game money, and the price shows first. It gives a raft sign, a title, skins or a decor box." },
         { nama: { id: "Jaring Pelangi", en: "The Rainbow Net" }, id: "Ada di sebelah Mesin Emas. Beri ikan, kepiting, atau buah pelangi untuk mendapat koin undian, dan percobaan pertamanya gratis. Hadiahnya Kereta Poni, joran pelangi, skin, dan hiasan rakit. Beberapa negara tidak bisa ikut undiannya.", en: "It is next to the Gold Machine. Feed it a rainbow fish, crab or fruit to get coins for a draw, and the first try is free. Prizes are the Pony cart, rainbow rods, skins and raft decor. Some countries cannot draw." },
         { nama: { id: "Yang diterima Jaring Pelangi", en: "What the Rainbow Net takes" }, id: "Sejak hotfix, ikan pelangi dari pancing auto dan durian pelangi dari pohon di samping kantor polisi juga bisa. Kalau barangnya di kendaraan, parkir di depan mesin dan masukkan semuanya sekaligus.", en: "Since the hotfix, rainbow fish from auto fishing and rainbow durians from the trees by the police station count too. If the items are on your vehicle, park in front and put them all in at once." },
-        { nama: { id: "Batas harian Jaring Pelangi", en: "Rainbow Net daily limit" }, id: "100 kali sehari, sebelumnya 40. Koin bisa disimpan sampai 75.000, sebelumnya 40.000. Peluang tiap hadiah tetap sama.", en: "100 draws a day, up from 40. Your coin bag holds 75,000, up from 40,000. The chance for each prize is the same as before." },
+        { nama: { id: "Batas harian Jaring Pelangi", en: "Rainbow Net daily limit" }, id: "100 kali sehari, sebelumnya 40. Koin bisa disimpan sampai 75.000, sebelumnya 40.000.", en: "100 draws a day, up from 40. Your coin bag holds 75,000, up from 40,000." },
+        { nama: { id: "Hadiah Jaring Pelangi sejak 1 Januari", en: "Rainbow Net prizes since 1 January" }, id: "Pakan ikan lebih jarang keluar. Gantinya koin yang kembali, makanan, minuman, dan kartu jaminan. Hiasan rakit, baju, dan skin senjata sekarang punya jaminan, tapi joran dan Kereta Poni tidak.", en: "Fish feed comes up less often. In its place you get coins back, food, drinks and bail cards. Raft decor, outfits and gun skins now have a guarantee, but rods and the Pony cart do not." },
+        { nama: { id: "14 hadiah model baru", en: "14 remodelled prizes" }, id: "Kalau kamu sudah punya versi lamanya, modelnya langsung diganti.", en: "If you already own the old version, it is swapped for you." },
         { nama: { id: "Timbangan ikan", en: "Fish scale" }, id: "Parkir di timbangan, atau hentikan perahu di dermaga, lalu jual seluruh muatan sekaligus.", en: "Park on the scale, or stop your boat at the pier, and sell the whole load at once." },
       ],
     },
@@ -156,6 +185,28 @@ export default {
     en: ["Summarised from the news and update channels on the", "official Native Southerner Discord"],
   },
   update: [
+    { waktu: "2026-12-31T17:55:18Z", besar: true, kode: [], url: "https://discord.com/channels/1570993525959565333/1574132486311645345/1588254236741992603", rincian: {
+        id: ["Kapsul: 1 tiap 20 menit online, 2 dari tiap misi harian, dan 3 di tiap jam hadiah pukul 12:00, 17:00, dan 19:00", "Jaring Pelangi: pakan ikan berkurang, ada jaminan untuk hiasan rakit, baju, dan skin senjata, serta 14 hadiah bermodel baru. Ini versi terakhirnya, sampai 31 Januari", "Kotak Surat: hadiah Tahun Baru", "Hoki: x3 sepanjang 1 Januari", "Kendaraan: tuk-tuk permanen untuk login 14 hari, dan truk tani dijual di bengkel", "Perbaikan: memakai dan melepas barang dari Jaring Pelangi, gapura yang menghalangi jalan ke rakit Lv11 sampai Lv15, dan tombol ponsel yang bergeser atau hilang"],
+        en: ["Capsules: 1 for every 20 minutes online, 2 from each daily mission, and 3 at each gift hour at 12:00, 17:00 and 19:00 Thai time", "Rainbow Net: less fish feed, a guarantee for raft decor, outfits and gun skins, and 14 remodelled prizes. This is its final version, until 31 January", "Mailbox: a New Year gift", "Luck: x3 all day on 1 January", "Vehicles: a permanent tuk-tuk for logging in 14 days, and the farm truck is sold at the garage", "Fixed: putting on and taking off items from the Rainbow Net, archways blocking the way to Lv11 to Lv15 rafts, and phone buttons that moved or vanished"] },
+      id: ["Update 1 Januari: gacha Paus Kecil", "Gacha gratis sampai 8 Januari dengan joran, ransel, topi, dan hiasan rakit. Isi Jaring Pelangi juga dibetulkan sesudah banyak pemain cuma mendapat pakan ikan."],
+      en: ["1 January update: the Little Whale Gacha", "A free gacha until 8 January with rods, backpacks, hats and raft decor. The Rainbow Net was also fixed after players kept getting fish feed."] },
+    { waktu: "2026-12-31T17:11:36Z", kode: ["HNY2027"], url: "https://discord.com/channels/1570993525959565333/1576843229330935899/1588243240778207346",
+      id: ["Kode HNY2027 untuk Tahun Baru", "Untuk 200.000 pemain pertama, dan berlaku 14 hari kalau kuotanya belum habis. Isinya antara lain 5 tiket mancing otomatis 2 jam, serta sewa perahu Hua Thong Lv.2 dan Angkot masing-masing 2 hari."],
+      en: ["The HNY2027 code for the New Year", "For the first 200,000 players, and valid for 14 days unless it runs out first. It includes 5 auto-fishing tickets of 2 hours each, plus 2-day rentals of a Lv.2 Hua Thong boat and an Angkot."] },
+    { waktu: "2026-12-31T16:22:47Z", besar: true, kode: [], url: "https://discord.com/channels/1570993525959565333/1574132486311645345/1588230955875704926", rincian: {
+        id: ["Tuk-tuk: untuk yang bermain 14 hari", "Kotak Surat: kembang api untuk semua pemain, bisa dinyalakan sampai malam 1 Januari", "Jaring Pelangi: 14 hadiah bermodel baru", "Pecah Garam: sekarang ada tulang istimewa", "Rakit: lebih lega, karena tiang lampu dan gazebo bawaannya dilepas", "Perbaikan: kotak Natal, skin senjata, dan segel es bisa dibuka dari tas, avatar kecil tidak tenggelam, tombol ponsel tidak bergeser, dan bubu bisa ditarik dari perahu"],
+        en: ["Tuk-tuk: for playing 14 days", "Mailbox: fireworks for every player, which you can light until the night of 1 January", "Rainbow Net: 14 remodelled prizes", "Salt Smash: now has special bones", "Rafts: roomier, because the built-in lamp posts and pavilion were taken off", "Fixed: Christmas, weapon skin and ice-seal boxes open from your bag, small avatars float, phone buttons stay in place, and traps can be pulled from the boat"] },
+      id: ["Update Tahun Baru: Pulau Hati Zamrud", "Pulau barunya sudah dibuka, tapi ikan baru dan halaman buku ikannya menyusul di update berikutnya."],
+      en: ["New Year update: Emerald Heart Isle", "The new island is open, but its new fish and fish book page come in the next update."] },
+    { waktu: "2026-12-31T16:00:02Z", kode: [], url: "https://www.roblox.com/events/6224274535938654986",
+      id: ["Event New Year 2027 at Sea", "Berjalan sampai 8 Januari. Pertunjukan tengah malamnya cuma diputar sekali, pada malam 31 Desember."],
+      en: ["The New Year 2027 at Sea event", "It runs until 8 January. The midnight show played only once, on the night of 31 December."] },
+    { waktu: "2026-12-31T14:46:25Z", kode: [],
+      id: ["Event Natal ditutup", "Event-nya tutup tengah malam sesudah 31 Desember, waktu Thailand. Kepingan salju tidak bisa ditukar lagi, tapi kotak yang belum dibuka tetap bisa dibuka kapan saja."],
+      en: ["The Christmas event closes", "It closed at midnight after 31 December, Thai time. Snowflakes can no longer be traded, but unopened boxes can still be opened any time."] },
+    { waktu: "2026-12-29T08:59:32Z", kode: [],
+      id: ["Jaring Pelangi: 100 kali sehari", "Batas hariannya naik dari 40 jadi 100 kali, dan koin bisa disimpan sampai 75.000, dari 40.000."],
+      en: ["Rainbow Net: 100 draws a day", "The daily limit went from 40 to 100 draws, and the coin bag holds 75,000, up from 40,000."] },
     { waktu: "2026-12-28T15:43:35Z", kode: [], url: "https://discord.com/channels/1570993525959565333/1574132486311645345/1587133928173477972", rincian: {
         id: ["Jaring Pelangi: ikan pelangi yang tadinya dibilang tidak ada sekarang bisa dimasukkan, begitu juga ikan pelangi dari pancing auto dan durian pelangi dari pohon di samping kantor polisi", "Barang pelangi di kendaraan: parkir di depan mesin, lalu masukkan semuanya", "Punya bintang: mesinnya tetap bisa dipakai, tapi kalau sedang dikejar polisi, kabur dulu", "Pecah Garam: memancing saat ember penuh lalu menang tapi tidak dapat ikan sudah diperbaiki", "Pancing auto: memang dapat ikan event, dan tulisan yang salah di game sudah diperbaiki. Di beberapa negara harus memancing sendiri", "Peta: menunjukkan tempat memancing serta tempat membakar dan memecahkan garam", "Mesin Emas: harga terlihat sebelum putar, dan selalu bertanya sebelum uang dipotong"],
         en: ["Rainbow Net: it now takes rainbow fish it used to say you did not have, as well as rainbow fish from auto fishing and rainbow durians from the trees by the police station", "Rainbow items on a vehicle: park in front of the machine and put them all in", "Stars on you: you can still use the machine, but if the police are chasing you, get away first", "Salt Smash: fishing with a full bucket, winning the fight and getting no fish is fixed", "Auto fishing: it does bring up event fish, and the wrong text in the game was corrected. In some countries you have to catch them yourself", "Map: it shows where to fish and where to bake and smash", "Gold Machine: it shows the price before you spin and always asks before taking your money"] },
