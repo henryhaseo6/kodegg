@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T11:22:21.507Z",
+ "updatedAt": "2027-01-01T11:32:29.610Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -34,7 +34,7 @@
   "1583710403215630387": "1588514681293906041",
   "1583839939781599292": "1588250400103071879",
   "1584088213268594859": "1588201173624819847",
-  "1584114733475438642": "1588514345749319815",
+  "1584114733475438642": "1588520149403566091",
   "1584467313623699549": "1588262449948131383",
   "1584487925129805874": "1588415372602777754",
   "1584636479571886150": "1588378232355299471",
@@ -2308,37 +2308,6 @@
     }
    ],
    "cuplikan": "@here Merry Christmas! 🎁 Gift Code: `SANTAHEARD` 📅 Valid Until: December 29, 23:59 (UTC+0) 🔗 Redeem on Website: https://ks-giftcode.centurygame.com/ 🕹️ Check All available codes: https://kingshotwiki.com/giftcodes/ 🎯 Kingshot Official Store: https://store.centurygames.com/ki",
-   "ai": true
-  },
-  {
-   "id": "1586017440431739032",
-   "waktu": "2026-12-25T13:37:56.796Z",
-   "game": "wos",
-   "platform": "mobile",
-   "server": "Whiteout Survival",
-   "url": "https://discord.com/channels/973157270554804264/973163367118282802/1586015142867632188",
-   "channelAsal": "Whiteout Survival #📱social_media_feed",
-   "kode": [],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "@here There is a new post on Facebook: https://www.facebook.com/photo.php?fbid=1170263618951102&set=a.244977714813035&type=3 Clarification Regarding Rumors of State of Power Gameplay Changes We have recently noticed rumors c Clarification Regarding Rumors of State of Power Gamepl",
-   "ai": true,
-   "dihapus": true
-  },
-  {
-   "id": "1586017679905394850",
-   "waktu": "2026-12-25T13:44:45.058Z",
-   "game": "snipe-for-animals",
-   "platform": "roblox",
-   "server": "Snipe For Animals",
-   "url": "https://discord.com/channels/1573670144268574863/1573674628704894986/1586016855242579989",
-   "channelAsal": "Snipe For Animals #announcements",
-   "kode": [],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "# 🎄 CHRISTMAS UPDATE — CANDY CANE DRIVE (12/25/2026) @everyone ### 🎁 MERRY CHRISTMAS EVERYONE! We've got some Christmas presents for you all! ❤️ ### 🍬 (NEW) CANDY CANE DRIVE > Work together across **ALL SERVERS** to collect **10 BILLION Candy Canes** in just **48 HOURS!** > 🎅",
    "ai": true
   },
   {
@@ -22779,6 +22748,38 @@
      "COOKIES"
     ]
    }
+  },
+  {
+   "id": "1588519852908482642",
+   "waktu": "2027-01-01T11:30:24.684Z",
+   "game": "r1999",
+   "platform": "mobile",
+   "server": "Reverse: 1999",
+   "url": "https://discord.com/channels/928141101846650890/1173565046035578940/1588519762642870334",
+   "channelAsal": "Reverse: 1999 #📢community-news",
+   "kode": [],
+   "gambar": 1,
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "# Headonion Special Edition 415 — New Issue! **`Giftcode Included`** ## Happy new year, Timekeepers!:tada: Head to the event channel for the latest updates on this issue's content. Feel free to share your thoughts and comments via the event channel! We'll be giving away USD 10 to",
+   "ai": true,
+   "gambarSejak": "2027-01-01T11:32:29.564Z"
+  },
+  {
+   "id": "1588520149403566091",
+   "waktu": "2027-01-01T11:31:05.926Z",
+   "game": "r1999",
+   "platform": "mobile",
+   "server": "Reverse: 1999",
+   "url": "https://discord.com/channels/928141101846650890/1130791835606982686/1588519935624216751",
+   "channelAsal": "Reverse: 1999 #twitter-feed",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "<@&1132507262020227103> Hey Timekeeper! New tweet has been posted on the Pirate Radio board. Please check it out! [Tweeted](https://twitter.com/Reverse1999_GL/status/2138960936593502660) The First Chiming | New Year Fan Creation Special Program Thank you for joining us for this N",
+   "ai": true
   }
  ]
 }
