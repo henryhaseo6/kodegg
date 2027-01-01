@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T08:07:00.844Z",
+ "updatedAt": "2027-01-01T08:57:36.026Z",
  "v": 1,
  "versi": 1,
  "temuan": [
@@ -50,12 +50,25 @@
      "alasan": "Catatan bilang Bon ganti target tiap 3 detik, tapi pengumuman ini menyebut sekarang Bon fokus satu target selama 6 detik."
     }
    ]
+  },
+  {
+   "id": "1588467192004083733",
+   "game": "grimwilds",
+   "waktu": "2027-01-01T07:54:17.753Z",
+   "url": "https://discord.com/channels/1487106852025270385/1581342366084767794/1588465375392309249",
+   "poin": [
+    {
+     "no": "angka1.7",
+     "bagian": "Yang berubah di New Beginnings",
+     "teks": "Dread Ward: Sekarang cuma memotong Mark, Witchburn, dan Bleed jadi separuh. Dulu semuanya dihapus.",
+     "jenis": "berubah",
+     "kutipan": "Dread Ward only removes half of Holy Flame instead of all of it",
+     "alasan": "Catatan bilang Dread Ward cuma memotong Mark, Witchburn, dan Bleed jadi separuh, sekarang Holy Flame juga cuma dipotong separuh."
+    }
+   ]
   }
  ],
  "dibaca": {
-  "1585215208341766176": "939669504980",
-  "1585215241271382169": "df0eb45033ea",
-  "1585215278642626571": "2ba12fbc16c1",
   "1585227067086209025": "3415d98575fe",
   "1585225147651068027": "cd89f2d19e84",
   "1585229672923398147": "021d47f16cb8",
@@ -1177,6 +1190,10 @@
   "1588446841874288661": "baead47e7cba",
   "1588446872538849452": "74f07a44f78e",
   "1588463725193592923": "1e64a264f92b",
-  "1588466959824423327": "dca80bb5fc5d"
+  "1588466959824423327": "dca80bb5fc5d",
+  "1588475991792296143": "a460f8f553a7",
+  "1588467192004083733": "9ec7a5aeb9df",
+  "1588478629174575225": "a177cfabf144",
+  "1588467973230825544": "11e4bcc168a1"
  }
 }
