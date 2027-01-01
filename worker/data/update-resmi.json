@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T20:31:41.893Z",
+ "updatedAt": "2027-01-01T20:41:41.896Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -6831,6 +6831,34 @@
    }
   ],
   "grimwilds": [
+   {
+    "id": "1588656870761963623",
+    "waktu": "2027-01-01T20:28:20.308Z",
+    "url": "https://discord.com/channels/1487106852025270385/1581342366084767794/1588655136421449852",
+    "jenis": "update",
+    "judul": {
+     "id": "Perbaikan Undercoil Dread 45+ dan level up",
+     "en": "Dread 45+ Undercoil changes and level up screen"
+    },
+    "isi": {
+     "id": "Fase lantern Magister Vael di Undercoil Dread 45+ dibuat lebih mudah. Layar level up sekarang bisa ditutup dengan klik atau tap di mana saja.",
+     "en": "Magister Vael's lantern phase in the Dread 45+ Undercoil is easier. You can now click or tap anywhere to close the level up screen."
+    },
+    "rincian": {
+     "id": [
+      "Magister Vael: serangan di fase lantern lebih sedikit, damage lebih kecil, dan waktu bersembunyi dari matahari lebih lama",
+      "Chains: terbakar sedikit lebih cepat",
+      "Summons: tidak lagi tinggal di arena selama fase ini",
+      "QOL: klik atau tap di mana saja untuk menutup layar level up"
+     ],
+     "en": [
+      "Magister Vael: the lantern phase has fewer attacks, less damage and more time to hide from the sun",
+      "Chains: burn a little faster",
+      "Summons: no longer stay in the arena during this phase",
+      "QOL: click or tap anywhere to close the level up screen"
+     ]
+    }
+   },
    {
     "id": "1588467192004083733",
     "waktu": "2027-01-01T07:54:17.753Z",
@@ -20479,7 +20507,8 @@
   "1588652503178936382": "a27bacbad512",
   "1588653570264277188": "bf5ec761c316",
   "1588653859205812235": "3b0fb53c8362",
-  "1588655240213823609": "9a2394a912df"
+  "1588655240213823609": "9a2394a912df",
+  "1588656870761963623": "cbb3aafb173e"
  },
  "grupPada": [
   "2027-01-01T11:07:11.545Z",
