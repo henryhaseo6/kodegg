@@ -247,6 +247,16 @@ export const bard = {
           "Double-click the last bar to play the song.",
         ],
       },
+      butir: {
+        id: [
+          "Mana-mu harus cukup untuk semua target. Kalau kurang, bar berikutnya tidak bisa diklik.",
+          "Pada 1 Januari beberapa pemain melaporkan cara ini tidak selalu jalan. Ada yang bilang cuma Echoing Affliction yang pasti berhasil, dan ada yang mendengar bahwa mercenary dan summon tidak bisa dipilih.",
+        ],
+        en: [
+          "You need enough mana for every target. If you are short, you can't click the next bar.",
+          "On 1 January some players reported that this doesn't always work. One says only Echoing Affliction works reliably, and has heard that mercenaries and summons can't be picked.",
+        ],
+      },
     },
     {
       nama: t("Stat", "Stats"),
@@ -318,6 +328,32 @@ export const bard = {
         g("bard-first-nodes", "Empat node pertama yang disarankan: Battle Rhythm, Long Echo, satu di Drumhead, satu di Warm Strings", "The four nodes to get first: Battle Rhythm, Long Echo, one on Drumhead, one on Warm Strings", true),
         g("bard-long-echo", "Node Long Echo di skill tree", "The Long Echo node in the skill tree"),
       ],
+    },
+    {
+      nama: t("Build support penuh, 1 Januari", "Full support build, 1 January"),
+      id: "Build ini dibagikan foxykid215 sesudah New Beginnings. Katanya 90% support, jadi tidak cocok untuk solo.",
+      en: "foxykid215 shared this build after New Beginnings. The author calls it 90% support, so it is not for solo play.",
+      langkah: {
+        id: ["Long Echo.", "Hardened Beat.", "Rallying Anthem, bersama Warm Chord.", "Standing Ovation dan Shared Breath.", "Sesudah itu, node mana pun yang kamu suka."],
+        en: ["Long Echo.", "Hardened Beat.", "Rallying Anthem, together with Warm Chord.", "Standing Ovation and Shared Breath.", "After that, any node you like."],
+      },
+      butir: {
+        id: [
+          "Stat: sekitar 2:1 Int dan Con.",
+          "Boon: Ostinato (Rare), lalu Chorus Line dan Sustain Pedal (Legendary). Untuk Common, ambil HP, dodge, atau block.",
+          "Ras: penulisnya memakai Wyrmkin varian Jadescale. Menurutnya Kitsune, Dustwing, Runemend, dan Cerythian juga cocok.",
+          "Buka dengan Echoing Chord. Kalau temanmu masih bersiap, lanjut ke Strum, Focus, atau skill ras untuk menghemat mana.",
+          "Rising Anthem dipakai sesudah temanmu selesai bersiap, karena buff-nya dihitung per turn.",
+        ],
+        en: [
+          "Stats: about 2:1 Int and Con.",
+          "Boons: Ostinato (Rare), then Chorus Line and Sustain Pedal (Legendary). For Commons, take health, dodge or block.",
+          "Race: the author runs a Wyrmkin with the Jadescale variant, and says Kitsune, Dustwing, Runemend and Cerythian fit as well.",
+          "Open with Echoing Chord. If your allies are still setting up, go on with Strum, Focus or your race move to save mana.",
+          "Use Rising Anthem after your allies have finished setting up, because its buff is counted in turns.",
+        ],
+      },
+      foto: [g("bard-tree-support", "Skill tree support penuh dari foxykid215, dengan 9 oath terisi", "foxykid215's full support skill tree, with all 9 oaths sworn", true)],
     },
     {
       nama: t("Dua keystone", "The two keystones"),

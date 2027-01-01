@@ -21,6 +21,8 @@ const UKURAN = {
   "bard-skills-flute": [716, 157],
   "bard-skills-lute": [716, 167],
   "bard-tree-order": [990, 725],
+  "bard-tree-support": [892, 654],
+  "brawler-tree-haymaker": [996, 733],
   "berserker-boons-legendary": [655, 515],
   "berserker-boons-rare": [1000, 489],
   "berserker-boons-relic": [800, 402],
