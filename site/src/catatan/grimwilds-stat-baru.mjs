@@ -27,7 +27,7 @@ const SISA = ["Saran stat di atas ditulis sebelum aturan ini. Poin dari skill tr
 // Ranger, Rogue, Stormslinger, dan Mistwalker pindah dari Str ke Dex; bagian stat di halamannya sudah ditulis ulang.
 const DEXKELAS = ["Kenapa sekarang Dex, dan apa yang kamu dapat di 15 dan 35 poin. Poin dari skill tree ikut dihitung.", "Why it is Dex now, and what you get at 15 and 35 points. Points from the skill tree count."];
 const DEXNAIK = ["Dex sekarang memberi 2,75% damage per poin, dulu 2,25%, ditambah 0,5% crit chance, 0,5% crit damage, dan 0,2% dodge.", "Dex now gives 2.75% damage per point, up from 2.25%, plus 0.5% crit chance, 0.5% crit damage and 0.2% dodge."];
-const SETENGAH = ["Tiap skill punya satu stat utama. Stat lain cuma dihitung setengah. Cek Scales With di kartu skill-mu: Finesse berarti Dex, Power berarti Str.", "Every skill has one main stat. Other stats only count for half. Check Scales With on your skill card: Finesse means Dex, Power means Str."];
+const SETENGAH = ["Hampir tiap skill punya satu stat utama. Stat lain cuma dihitung setengah. Cek Scales With di kartu skill-mu: Finesse berarti Dex, Power berarti Str.", "Almost every skill has one main stat. Other stats only count for half. Check Scales With on your skill card: Finesse means Dex, Power means Str."];
 const DEX15 = ["15 Dex, Never Still: crit memotong cooldown terpanjangmu 1 turn, paling sering sekali tiap 3 turn. Final move tidak dihitung.", "15 Dex, Never Still: a crit takes 1 turn off your longest cooldown, at most once every 3 turns. Final moves don't count."];
 const DEX35 = ["35 Dex, And Again: sekali tiap fight, membunuh musuh dengan crit memberimu giliran lagi.", "35 Dex, And Again: once a fight, killing an enemy with a crit lets you act again right away."];
 
@@ -59,7 +59,7 @@ export const STAT_BARU = {
     ["Dex tidak lagi menambah initiative.", "Dex no longer adds initiative."],
   ], "dex", "int"),
   wizard: baris(...SISA, [
-    ["Penulis salah satu build menulis bahwa Dex sekarang boleh dilewati, karena Dex tidak lagi menambah initiative.", "One build's author writes that you can skip Dex now, because Dex no longer adds initiative."],
+    ["Penulis salah satu build menulis bahwa Dex sekarang boleh dilewati dengan stat yang baru. Dex juga tidak lagi menambah initiative.", "One build's author writes that you can skip Dex now with the new stats. Dex also no longer adds initiative."],
     INT15, INT35,
     ["Clear Head cocok untuk class yang menabung mana: kamu bisa Focus dan tetap menyerang di turn yang sama.", "Clear Head suits a class that saves mana: you can Focus and still attack on the same turn."],
     ["Int memberi 2% magic damage, 2 max mana, dan 1,5% mana regen per poin.", "Int gives 2% magic damage, 2 max mana and 1.5% mana regen per point."],
