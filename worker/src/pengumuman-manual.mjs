@@ -1606,6 +1606,8 @@ export const PENGUMUMAN_MANUAL = [
     { game: "build-a-muay-thai-gym", nama: "Build a Muay Thai Gym", event: "4376836102525420085", waktu: "2026-12-29T08:15:17Z", berlaku: "2027-01-03T16:59:59Z", teks: "เตะส่งปีเก่า 31 ธ.ค. – 3 ม.ค. (เวลาไทย)\nโค้ด NEWYEARMUAY2027 รับเงินบาทฟรี ใช้ได้ 29 ธ.ค. – 3 ม.ค.", kode: [{ code: "NEWYEARMUAY2027", reward: "free Baht" }] },
     // Dicocokkan dengan teks utuh event-nya 31 Des 2026: event-nya sampai 3 Jan 19:00 UTC. Hadiahnya cuma ditulis "free rewards", tanggal berakhir kodenya tak disebut.
     { game: "ragdoll-prison", nama: "Ragdoll Prison", event: "2284907914951000643", waktu: "2026-12-31T17:50:14.978Z", teks: "Use code UPDATE32 in Settings for free rewards.", kode: [{ code: "UPDATE32" }] },
+    // Dicocokkan dengan teks utuh event-nya 1 Jan 2027: event-nya sampai 31 Mar 15:09 UTC, tanggal berakhir kodenya tak disebut.
+    { game: "tiny-skies", nama: "Tiny Skies", event: "4714864112925016698", waktu: "2027-01-01T13:40:21.119Z", teks: "Use code HOLIDAY for 10,000 free credits (CODES tab in the hangar, once per player)", kode: [{ code: "HOLIDAY", reward: "10,000 free credits" }] },
   ].map(({ nama, event, ...e }) => ({ platform: "roblox", server: `${nama} (event Roblox)`, url: `https://www.roblox.com/events/${event}`, dariTeks: true, ...e })),
   // Pengumuman resmi di grup Roblox developernya, dibaca 28 Des 2026 (src/grup-roblox.mjs). Tanggal berakhir kodenya tak disebut, kecuali yang diberi `berlaku`.
   ...[
