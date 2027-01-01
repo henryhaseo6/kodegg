@@ -1657,6 +1657,8 @@ export const PENGUMUMAN_MANUAL = [
     { game: "savannah-life", nama: "Savannah Life", grup: "34481840", post: "afad9dc8-4c5d-4de6-abb3-cf69facd343e", waktu: "2027-01-01T16:01:19.455Z", teks: "Use code LOOKOUT for free coins!", kode: [{ code: "LOOKOUT", reward: "free coins" }] },
     // "expires in a week" dihitung 7 hari dari jam pengumumannya.
     { game: "facecard-makeup-showdown", nama: "Facecard: Makeup Showdown", grup: "672339572", post: "778b12f5-cd56-4839-a394-a3fa99d9663f", waktu: "2027-01-01T03:47:55.380Z", berlaku: "2027-01-08T03:47:55Z", teks: 'use Code "2027" for 2027$ and 2 Spotlight Reactions\nexpires in a week', kode: [{ code: "2027", reward: "2027$ and 2 Spotlight Reactions" }] },
+    // Tanpa batas waktu untuk kodenya: "WINTER EVENT ENDS JANUARY 5" di pengumuman yang sama cuma untuk event Snowflakes-nya.
+    { game: "my-kpop-shop", nama: "My KPOP Shop", grup: "886777899", post: "7895dd3a-1a2a-40a2-a1cb-292ab803b9f6", waktu: "2027-01-01T19:09:43.456Z", teks: "UPDATE IS LIVE!\nCODE: HAPPY2027 FOR 2X 30M LUCK", kode: [{ code: "HAPPY2027", reward: "2X 30M LUCK" }] },
     { game: "ishin", nama: "Ishin", grup: "125172787", post: "7113548c-5261-4498-9094-a78a8be5b593", waktu: "2026-12-31T16:52:19.969Z", teks: "HAPPY NEW YEAR\nCODE: NEWYEARS", kode: [{ code: "NEWYEARS" }] },
     // Den menulisnya "100million"; ejaan resminya huruf besar.
     { game: "sail-and-sink-simulator", nama: "Sail and Sink Simulator", grup: "32500444", post: "88a3cd99-2c04-4435-917a-e0e5231e119e", waktu: "2026-11-23T20:18:24Z", teks: "As a little thank you, I added a new code: 100MILLION\nFeel free to redeem it for a bonus reward!", kode: [{ code: "100MILLION" }] },
