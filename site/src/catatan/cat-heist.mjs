@@ -5,8 +5,8 @@
 //
 // Yang berubah ditulis versi terakhirnya: sejak update 28 Des loker tidak selalu aman, map tidak bisa di-reset, dan run teman tidak bisa
 // disusul. Wiki buatan penggemar saling bertentangan, jadi tidak dipakai. Sengaja TIDAK ditulis: harga Robux, glitch, nama pemain.
-// Tak ada yang diuji di dalam game.
-import { topik, g, KUCING, SENJATA, CANS, NYAWA } from "./cat-heist-topik.mjs";
+// Harga toko, emote, hadiah harian, dan menu room dari screenshot kami sendiri, 1 Jan 2027. Lainnya tak diuji di dalam game.
+import { topik, g, KUCING, SENJATA, EMOTE, HARGA_EMOTE, CANS, NYAWA } from "./cat-heist-topik.mjs";
 const t = (id, en) => ({ id, en });
 const ikon = (peta) => (nama) => peta[nama]?.src ?? null;
 /** [waktu, cans ditemukan, bonus waktu, pass, total] dari layar akhir run. */
@@ -29,8 +29,11 @@ export default {
     ),
   },
   gambarMilik: "SSAMPPONG GAMES",
-  gambarAsal: t("dari halaman Roblox dan Discord resminya", "comes from its Roblox page and official Discord"),
-  diperbarui: "2027-01-01T12:20:00Z",
+  gambarAsal: t("dari halaman Roblox dan Discord resminya, serta dari dalam gamenya", "comes from its Roblox page, its official Discord and the game itself"),
+  diperbarui: "2027-01-01T17:41:00Z",
+  revisi: [
+    { waktu: "2027-01-01T17:41:00Z", di: ["panduan", "cats", "weapons", "cans"], id: "Semua harga di toko sekarang lengkap, termasuk 2 kucing yang sebelumnya belum tercatat, Silver dan Smiley. Jolly ternyata emote, bukan kucing. Hadiah harian gratis dan 12 emote juga ditambahkan.", en: "Every shop price is now listed, including 2 cats we were missing details for, Silver and Smiley. Jolly turned out to be an emote, not a cat. The free daily reward and all 12 emotes were added too." },
+  ],
   ringkas: t(
     "CAT HEIST adalah game horor co-op di Roblox dari SSAMPPONG GAMES, yang dikerjakan satu orang. Kamu dan sampai empat kucing lain menyusup ke gudang anjing, mencuri makanan kaleng, lalu kabur dari Griny. Rilis 22 Desember 2026, dan menembus 1 juta kunjungan delapan hari kemudian. Kodenya memberi cans dan nyawa.",
     "CAT HEIST is a co-op horror game on Roblox by SSAMPPONG GAMES, a one-person studio. You and up to four other cats break into the dogs' warehouse, steal canned food and escape from Griny. It launched on 22 December 2026 and passed 1 million visits eight days later. Its codes give cans and lives.",
@@ -64,20 +67,33 @@ export default {
   tabel: [
     {
       judul: t("Semua kucing: kemampuan dan harga", "All cats: abilities and prices"),
-      ket: t("Kemampuan disalin dari toko, kecuali milik Bean, yang dikutip seorang pemain. Tanda – berarti kami belum melihatnya. Harga dalam cans; yang Ginger dan Bean dari masing-masing satu pemain.", "Abilities are copied from the shop, except Bean's, which a player quoted. A – means we have not seen it. Prices are in cans; those for Ginger and Bean each come from one player."),
+      ket: t("Disalin dari tab Skin di toko, 1 Januari 2027. Harga dalam cans.", "Copied from the Skin tab in the shop, 1 January 2027. Prices are in cans."),
       kolom: { id: ["Kucing", "Harga", "Kemampuan"], en: ["Cat", "Price", "Ability"] },
       data: {
-        id: [["Tabby", "Gratis", "Tidak ada, kucing awal"], ["Ginger", "400", "Searches drawers faster, Finds more cans"], ["Grumpy", "–", "Runs longer before tiring"], ["Owlet", "1.000", "Spots nearby keys and cans"], ["Snow", "–", "Climbs walls faster, Crawls faster"], ["Bean", "2.500", "Lolos dari Griny sekali tiap ronde"], ["Silver", "–", "–"], ["Jolly", "–", "–"]],
-        en: [["Tabby", "Free", "None, your starter cat"], ["Ginger", "400", "Searches drawers faster, Finds more cans"], ["Grumpy", "–", "Runs longer before tiring"], ["Owlet", "1,000", "Spots nearby keys and cans"], ["Snow", "–", "Climbs walls faster, Crawls faster"], ["Bean", "2,500", "Escapes Griny once per round"], ["Silver", "–", "–"], ["Jolly", "–", "–"]],
+        id: [["Tabby", "Gratis", "No special ability"], ["Ginger", "400", "Searches drawers faster, Finds more cans"], ["Grumpy", "600", "Runs longer before tiring"], ["Silver", "900", "Quieter footsteps"], ["Owlet", "1.000", "Spots nearby keys and cans"], ["Smiley", "1.300", "Revives teammates faster, Steadier breath while hiding"], ["Snow", "1.600", "Climbs walls faster, Crawls faster"], ["Bean", "2.500", "Escapes Griny's grip once per round"]],
+        en: [["Tabby", "Free", "No special ability"], ["Ginger", "400", "Searches drawers faster, Finds more cans"], ["Grumpy", "600", "Runs longer before tiring"], ["Silver", "900", "Quieter footsteps"], ["Owlet", "1,000", "Spots nearby keys and cans"], ["Smiley", "1,300", "Revives teammates faster, Steadier breath while hiding"], ["Snow", "1,600", "Climbs walls faster, Crawls faster"], ["Bean", "2,500", "Escapes Griny's grip once per round"]],
       },
       ikon: { url: ikon(KUCING), kolom: [0] },
     },
     {
-      judul: t("Semua senjata: peluru dan tembakan", "All weapons: ammo and shots needed"),
-      ket: t("Magazine dari toko. Kolom lainnya adalah jumlah tembakan untuk mengusir Griny, dari catatan satu pemain. Harga yang sudah kami lihat cuma AK-47, 1.200 cans.", "Magazine sizes are from the shop. The other columns show how many shots drive Griny off, from one player's notes. The only price we have seen is the AK-47, 1,200 cans."),
-      kolom: { id: ["Senjata", "Magazine", "Solo", "Berdua", "Bertiga"], en: ["Gun", "Magazine", "Solo", "Duo", "Trio"] },
-      data: [["Glock", "7", "4", "7", "14"], ["Thompson", "30", "5", "5", "9"], ["Remington 870", "6", "1", "1", "2"], ["AK-47", "30", "4", "7", "8"], ["Hunting rifle", "5", "1", "2", "2"]],
+      judul: t("Semua senjata: harga, peluru, dan tembakan", "All weapons: prices, ammo and shots needed"),
+      ket: t("Harga dalam cans dan magazine dari toko, 1 Januari 2027. Tiga kolom terakhir adalah jumlah tembakan untuk mengusir Griny, dari catatan satu pemain.", "Prices in cans and magazine sizes are from the shop, 1 January 2027. The last three columns show how many shots drive Griny off, from one player's notes."),
+      kolom: { id: ["Senjata", "Harga", "Magazine", "Solo", "Berdua", "Bertiga"], en: ["Gun", "Price", "Magazine", "Solo", "Duo", "Trio"] },
+      data: {
+        id: [["Glock", "Gratis", "7", "4", "7", "14"], ["Thompson", "300", "30", "5", "5", "9"], ["Remington 870", "700", "6", "1", "1", "2"], ["AK-47", "1.200", "30", "4", "7", "8"], ["Hunting Rifle", "1.800", "5", "1", "2", "2"]],
+        en: [["Glock", "Free", "7", "4", "7", "14"], ["Thompson", "300", "30", "5", "5", "9"], ["Remington 870", "700", "6", "1", "1", "2"], ["AK-47", "1,200", "30", "4", "7", "8"], ["Hunting Rifle", "1,800", "5", "1", "2", "2"]],
+      },
       ikon: { url: ikon(SENJATA), kolom: [0] },
+    },
+    {
+      judul: t("Semua emote dan harganya", "All emotes and their prices"),
+      ket: t("Dari tab Emote di toko, 1 Januari 2027. Harga dalam cans.", "From the Emote tab in the shop, 1 January 2027. Prices are in cans."),
+      kolom: { id: ["Emote", "Harga"], en: ["Emote", "Price"] },
+      data: {
+        id: Object.entries(HARGA_EMOTE).map(([x, h]) => [x, h ? h.toLocaleString("id-ID") : "Gratis"]),
+        en: Object.entries(HARGA_EMOTE).map(([x, h]) => [x, h ? h.toLocaleString("en-US") : "Free"]),
+      },
+      ikon: { url: ikon(EMOTE), kolom: [0] },
     },
     {
       judul: t("Contoh hasil run: waktu dan cans", "Sample runs: time and cans"),
@@ -90,13 +106,14 @@ export default {
     ...topik,
     {
       judul: t("Jawaban cepat", "Quick answers"),
-      ket: t("Pertanyaan yang sering muncul di Discord resminya, ditambah satu soal loker sejak update 28 Desember.", "Common questions from the official Discord, plus one about lockers since the 28 December update."),
+      ket: t("Pertanyaan yang sering muncul di Discord resminya, ditambah soal loker sejak update 28 Desember dan hadiah hariannya.", "Common questions from the official Discord, plus lockers since the 28 December update and the daily reward."),
       baris: [
         { nama: t("Di mana kuncinya?", "Where are the keys?"), id: "Di laci, lemari arsip, dan loker, tetapi tempatnya diacak tiap run. Temukan vault dulu, karena sebelum itu laci tidak bisa dibuka.", en: "In drawers, file cabinets and lockers, but the spots are random every run. Find the vault first, because drawers stay shut until then.", kelas: "walkthrough" },
-        { nama: t("Kucing mana yang harus kubeli dulu?", "Which cat should I buy first?"), id: "Ginger, karena menemukan lebih banyak cans di tiap run.", en: "Ginger, because it finds more cans in every run.", kelas: "cats" },
+        { nama: t("Kucing mana yang harus kubeli dulu?", "Which cat should I buy first?"), id: "Ginger, 400 cans, karena menemukan lebih banyak cans di tiap run.", en: "Ginger, 400 cans, because it finds more cans in every run.", kelas: "cats" },
         { nama: t("Apakah loker masih aman?", "Are lockers still safe?"), id: "Cuma kalau Griny tidak melihatmu masuk. Kalau dia melihatnya, ada peluang 30 sampai 60% kamu ditarik keluar.", en: "Only if Griny does not see you get in. If it does, there is a 30 to 60% chance that it pulls you out.", kelas: "griny" },
         { nama: t("Bisakah Griny dibunuh?", "Can Griny be killed?"), id: "Bisa, tetapi dia kembali sesudah 1 menit. Senjata yang paling sering disarankan AK-47.", en: "Yes, but it comes back after 1 minute. The AK-47 is the gun suggested most.", kelas: "weapons" },
         { nama: t("Bagaimana cara mendapat The Pied Piper?", "How do I get The Pied Piper?"), id: "Buat lima makhluk kecil mengikutimu sekaligus selama listrik padam.", en: "Get five small creatures to follow you at once during a blackout.", kelas: "badges" },
+        { nama: t("Ada hadiah harian?", "Is there a daily reward?"), id: "Ada, 100 cans dan 2 nyawa tiap hari, gratis. Ambil di SHOP, tab Robux, bagian Daily, sesudah bergabung ke grup Roblox-nya.", en: "Yes, 100 cans and 2 lives every day, for free. Claim it in the SHOP, Robux tab, under Daily, after joining the Roblox group.", kelas: "cans" },
         { nama: t("Kenapa cans-ku sedikit?", "Why do I get so few cans?"), id: "Bonus waktunya turun sesudah sekitar 10 menit, tetapi yang paling menentukan adalah jumlah laci yang kamu buka.", en: "The time bonus drops after about 10 minutes, but what counts most is how many drawers you open.", kelas: "cans" },
       ],
     },
@@ -118,7 +135,7 @@ export default {
       judul: t("Cara kerja nyawa dan bangkit", "How lives and reviving work"),
       ket: t("Gamenya sendiri hampir tidak menjelaskan ini, jadi kami susun dari jawaban pemain dan teks di layar.", "The game hardly explains this, so we pieced it together from player answers and on-screen text."),
       baris: [
-        { nama: t("Minimal 3 nyawa tiap run", "At least 3 lives every run"), id: "Kamu selalu mulai dengan 3 nyawa, walau simpananmu kosong. Nyawa dari kode atau pembelian adalah tambahan.", en: "You always start with 3 lives, even if you have none saved. Lives from codes or purchases come on top.", pajang: [NYAWA] },
+        { nama: t("Minimal 3 nyawa tiap run", "At least 3 lives every run"), id: "Kamu selalu mulai dengan 3 nyawa, walau simpananmu kosong. Nyawa dari kode, hadiah harian, atau pembelian adalah tambahan.", en: "You always start with 3 lives, even if you have none saved. Lives from codes, the daily reward or purchases come on top.", pajang: [NYAWA] },
         { nama: t("Membangkitkan teman memakai nyawamu", "Reviving a friend uses your life"), id: "Dekati temanmu yang tumbang dan tekan tombol Revive. Angka di dalam kurung adalah sisa nyawamu sendiri.", en: "Walk up to a downed friend and press the Revive button. The number in brackets is how many lives you have left.",
           foto: [g("bangkitkan", "Tulisan Revive (Lives: 1) di kucing yang tumbang, di PlayStation.", "The Revive (Lives: 1) prompt on a downed cat, on PlayStation.")] },
         { nama: t("Nyawa tidak dibagi", "Lives are not shared"), id: "Tiap pemain punya jumlahnya sendiri. Kalau nyawamu habis, cuma teman yang masih bisa membangkitkanmu yang menolong.", en: "Every player has their own. When yours are gone, only a friend who can revive you will help." },
