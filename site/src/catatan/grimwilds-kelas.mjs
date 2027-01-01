@@ -7,6 +7,7 @@ import { berserker } from "./grimwilds-berserker.mjs";
 import { brawler, devourer } from "./grimwilds-devourer.mjs";
 import { gravewarden } from "./grimwilds-gravewarden.mjs";
 import { ras } from "./grimwilds-halaman-ras.mjs";
+import { stat } from "./grimwilds-halaman-stat.mjs";
 import { mistwalker } from "./grimwilds-mistwalker.mjs";
 import { occultist } from "./grimwilds-occultist.mjs";
 import { paladin } from "./grimwilds-paladin.mjs";
@@ -214,6 +215,22 @@ export const topik = [
         [t("Damage", "Damage"), t("Hellsworn, terutama dengan healer", "Hellsworn, mostly with a healer")],
         [t("Tank & support", "Tank & support"), t("Runeborn (Runemend atau Runeward), lalu Cerythian", "Runeborn (Runemend or Runeward), then Cerythian")],
         [t("Ras baru", "New races"), t("Dustwing dan Masquerader, keduanya Epic", "Dustwing and Masquerader, both Epic")],
+      ],
+    },
+  },
+  {
+    ...stat, soal: "kelas",
+    kelas: {
+      slug: "stats", nama: "Stats", judul: t("Panduan Stat Grimwilds", "Grimwilds Stat Guide"), gambar: "/assets/catatan/grimwilds/kelas-stats.webp",
+      utama: { src: "/assets/catatan/grimwilds/atas-stats.webp", lebar: 768, tinggi: 432, posisi: 30, ...t("Serigala gaya baru, gambar resmi dari developer", "The new-style wolf, official developer art") },
+      kartu: t("Isi kelima stat, batas crit, dan poin untuk tiap class.", "What all five stats do, the crit caps and points per class."),
+      topik: t("Semua 16 Class", "All 16 Classes"),
+      ringkas: t("Isi kelima stat sesudah New Beginnings, passive di 15 dan 35 poin, batas crit, dan stat untuk 16 class.", "All five stats after New Beginnings, the passives at 15 and 35 points, crit caps and stats for 16 classes."),
+      fakta: [
+        [t("Class Str", "Str classes"), t("Warrior, Berserker, Brawler, Devourer", "Warrior, Berserker, Brawler, Devourer")],
+        [t("Class Dex", "Dex classes"), t("Ranger, Rogue, Mistwalker, Stormslinger", "Ranger, Rogue, Mistwalker, Stormslinger")],
+        [t("Class Int", "Int classes"), t("Wizard, Gravewarden, Bard, Visionary", "Wizard, Gravewarden, Bard, Visionary")],
+        [t("Class Faith", "Faith classes"), t("Priest, Paladin, Warlock, Occultist", "Priest, Paladin, Warlock, Occultist")],
       ],
     },
   },

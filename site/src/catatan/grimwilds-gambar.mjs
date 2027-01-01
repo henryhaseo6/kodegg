@@ -346,6 +346,7 @@ const UKURAN = {
   "warlock-fools-baton": [396, 470],
   "warlock-heartwood-wand": [398, 470],
   "crit-chance-cap": [334, 292],
+  "stat-overview": [400, 180],
   "ras-dustwing-hearthmoth": [470, 390],
   "ras-dustwing-lantern": [480, 388],
   "ras-dustwing-luna": [384, 330],
