@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T19:06:59.217Z",
+ "updatedAt": "2027-01-01T20:07:40.648Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -3517,6 +3517,22 @@
     }
    }
   ],
+  "climb-keyboard-dumpling-tower": [
+   {
+    "id": "1587817571305194026",
+    "waktu": "2026-12-30T13:00:09.223Z",
+    "url": "https://www.roblox.com/events/2858706614010118758",
+    "jenis": "update",
+    "judul": {
+     "id": "World 2 bertema Winter dibuka dengan 14 Winter dumplings baru",
+     "en": "Winter-themed World 2 opens with 14 new Winter dumplings"
+    },
+    "isi": {
+     "id": "Masuk lewat portal di spawn untuk mencari 24 gingerbreads tersembunyi, membuka Gingerbread dan Winter Crates, serta mencoba chocolate obby dan plaza baru. World 1 tetap bisa dimainkan.",
+     "en": "Enter through the portal at spawn to find 24 hidden gingerbreads, open Gingerbread and Winter Crates, and try the chocolate obby and new plaza. World 1 is still playable."
+    }
+   }
+  ],
   "clover-retribution": [
    {
     "id": "1586458621985412642",
@@ -3987,6 +4003,22 @@
    }
   ],
   "dandy-s-world": [
+   {
+    "id": "1588648254827225872",
+    "waktu": "2027-01-01T20:00:59.608Z",
+    "url": "https://www.roblox.com/events/5983547496828371576",
+    "jenis": "event",
+    "sampai": "2027-01-08",
+    "selesai": "2027-01-08T20:00:59.608Z",
+    "judul": {
+     "id": "Kesempatan terakhir untuk hadiah Calendar dan 4 Christmas Toons",
+     "en": "Last chance for Calendar rewards and the 4 Christmas Toons"
+    },
+    "isi": {
+     "id": "Klaim hadiah Calendar berupa skins, stickers, dan profile print. Ini juga kesempatan terakhir untuk membuka 4 Christmas Toons sebelum kesempatannya berakhir.",
+     "en": "Claim your Calendar skins, stickers, and profile print rewards. This is also the last chance to unlock the 4 Christmas Toons before the opportunity ends."
+    }
+   },
    {
     "id": "1585569841538932872",
     "waktu": "2026-12-23T20:06:32.771Z",
@@ -7397,6 +7429,24 @@
     }
    }
   ],
+  "hoop-jam": [
+   {
+    "id": "1588648038682343165",
+    "waktu": "2027-01-01T20:00:08.075Z",
+    "url": "https://www.roblox.com/events/7531631345859166799",
+    "jenis": "event",
+    "sampai": "2027-04-01",
+    "selesai": "2027-04-01T17:00:08.075Z",
+    "judul": {
+     "id": "Showtime Pass hadir dengan 22 emote baru",
+     "en": "Showtime Pass arrives with 22 new emotes"
+    },
+    "isi": {
+     "id": "Showtime Pass berlangsung 1 Januari sampai 1 April. Ada juga Gear Pack baru berisi gaya pemain seperti arm sleeves, headbands, wristbands, tights, dan tattoos.",
+     "en": "Showtime Pass runs from 1 January to 1 April. There is also a new Gear Pack with player styles such as arm sleeves, headbands, wristbands, tights, and tattoos."
+    }
+   }
+  ],
   "horse-life": [
    {
     "id": "1588289630897164582",
@@ -7792,6 +7842,20 @@
    }
   ],
   "jujutsu-infinite": [
+   {
+    "id": "1588640483130169137",
+    "waktu": "2027-01-01T19:30:06.691Z",
+    "url": "https://www.roblox.com/events/2558342330866336400",
+    "jenis": "update",
+    "judul": {
+     "id": "Sky Manipulation dan quest storyline baru akan ditambahkan",
+     "en": "Sky Manipulation and a new storyline quest are coming"
+    },
+    "isi": {
+     "id": "Sky Manipulation akan masuk ke innate pool sehingga bisa digunakan pemain. Game ini juga akan mendapat satu quest storyline tambahan.",
+     "en": "Sky Manipulation will join the innate pool for players to use. The game will also get another storyline quest."
+    }
+   },
    {
     "id": "1585741380205758273",
     "waktu": "2026-12-24T19:30:06.691Z",
@@ -10500,6 +10564,20 @@
    }
   ],
   "off-roading-epic": [
+   {
+    "id": "1588648017219597638",
+    "waktu": "2027-01-01T20:00:02.958Z",
+    "url": "https://www.roblox.com/events/1258920939733779024",
+    "jenis": "update",
+    "judul": {
+     "id": "Opsi snowplow baru untuk 3 pickup",
+     "en": "New snowplow option for 3 pickups"
+    },
+    "isi": {
+     "id": "Tiga pickup kini mendapat opsi snowplow baru, disertai tambahan lain dalam update ini.",
+     "en": "Three pickups now have a new snowplow option, along with other additions in this update."
+    }
+   },
    {
     "id": "1585811993100284945",
     "waktu": "2026-12-25T00:10:42.117Z",
@@ -18384,44 +18462,6 @@
  },
  "kodeNyasar": [
   {
-   "id": "1588552463261533646",
-   "waktu": "2027-01-01T13:40:21.119Z",
-   "game": "tiny-skies",
-   "platform": "roblox",
-   "server": "Tiny Skies (event Roblox)",
-   "url": "https://www.roblox.com/events/4714864112925016698",
-   "situs": true,
-   "event": true,
-   "cuplikan": "New Year Update New content and visuals The New Year Update is here! Take off in 26 new WW2 planes, fly all 9 remodelled helicopters and see the world with a whole new look. 🎁 Use code HOLIDAY for 10,000 free credits (CODES tab in the hangar, once per player) ✈️ 13 new WW2 fighters, including the P",
-   "kode": [],
-   "kandidat": [],
-   "ragu": [
-    {
-     "code": "HOLIDAY",
-     "alasan": "tertulis di event resmi gamenya di Roblox, belum ada di daftar kode kita"
-    }
-   ]
-  },
-  {
-   "id": "1588403373626108977",
-   "waktu": "2027-01-01T03:47:55.380Z",
-   "game": "facecard-makeup-showdown",
-   "platform": "roblox",
-   "server": "[❄️] Facecard: Makeup Showdown (grup Roblox)",
-   "url": "https://www.roblox.com/communities/672339572/x#!/announcements/778b12f5-cd56-4839-a394-a3fa99d9663f",
-   "situs": true,
-   "grup": true,
-   "cuplikan": "🎉Happy New Year use Code \"2027\" for 2027$ and 2 Spotlight Reactions✨ expires in a week",
-   "kode": [],
-   "kandidat": [],
-   "ragu": [
-    {
-     "code": "2027",
-     "alasan": "tertulis di pengumuman grup Roblox resmi developernya, belum ada di daftar kode kita"
-    }
-   ]
-  },
-  {
    "id": "1588265113629085556",
    "waktu": "2026-12-31T18:38:31.628Z",
    "game": "motorcycle-mayhem",
@@ -18436,6 +18476,25 @@
    "ragu": [
     {
      "code": "YOURCODE",
+     "alasan": "tertulis di pengumuman grup Roblox resmi developernya, belum ada di daftar kode kita"
+    }
+   ]
+  },
+  {
+   "id": "1588635352511265203",
+   "waktu": "2027-01-01T19:09:43.456Z",
+   "game": "my-kpop-shop",
+   "platform": "roblox",
+   "server": "[❄️] My KPOP Shop! (grup Roblox)",
+   "url": "https://www.roblox.com/communities/886777899/x#!/announcements/7895dd3a-1a2a-40a2-a1cb-292ab803b9f6",
+   "situs": true,
+   "grup": true,
+   "cuplikan": "🎉 UPDATE IS LIVE! 🎉 🏰 9 NEW THEMES in the Deco Shop 🔁 PRO HUB 🎨 MY DESIGNS Save your favorite frames and stickers and use them on other photocards 🏆 3 PLATE TEAMS ❄️ WINTER EVENT ENDS JANUARY 5 Spend your Snowflakes in Santa's workshop before they melt! ✨ ALSO NEW • 17 plants for your store an",
+   "kode": [],
+   "kandidat": [],
+   "ragu": [
+    {
+     "code": "HAPPY2027",
      "alasan": "tertulis di pengumuman grup Roblox resmi developernya, belum ada di daftar kode kita"
     }
    ]
@@ -19848,7 +19907,7 @@
   "1587813214047961091": "7297fefd13a7",
   "1587814010705809493": "dfa47a12343b",
   "1587817623998863720": "d08c04b562fd",
-  "1587817571305194026": "7890c39662c0",
+  "1587817571305194026": "00aee86defef",
   "1587817580218458104": "aa106cb67f19",
   "1587802632020999956": "a0a952f9a661",
   "1587817574505582297": "d0cdfdc288e2",
@@ -20409,7 +20468,13 @@
   "1588632973035519847": "c6e36fa4de30",
   "1588632905318649524": "8bd5e01eb91e",
   "1588552463261533646": "7edf66cd7b03",
-  "1588632994892108667": "b91bb9305311"
+  "1588632994892108667": "b91bb9305311",
+  "1588648254827225872": "f29b056a955d",
+  "1588640483130169137": "9fceab8409f4",
+  "1588648017219597638": "9a99b40be1a6",
+  "1588648038682343165": "a3b985902692",
+  "1588648095975997643": "038523c792bb",
+  "1588648249601032376": "f86e204712b0"
  },
  "grupPada": [
   "2027-01-01T11:07:11.545Z",

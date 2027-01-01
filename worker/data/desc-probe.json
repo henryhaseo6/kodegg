@@ -8459,7 +8459,7 @@
   "wonderland": {
    "tulis": "wonderland",
    "pertama": 1794009960515,
-   "terakhir": "2026-12-24"
+   "terakhir": "2027-01-01"
   },
   "pretty": {
    "tulis": "pretty",
@@ -11685,6 +11685,41 @@
   "giftbox": {
    "tulis": "Giftbox",
    "pertama": 1798139123375,
+   "terakhir": "2027-01-01"
+  },
+  "celebrating": {
+   "tulis": "celebrating",
+   "pertama": 1798834001024,
+   "terakhir": "2027-01-01"
+  },
+  "annual": {
+   "tulis": "Annual",
+   "pertama": 1798834001024,
+   "terakhir": "2027-01-01"
+  },
+  "stacked": {
+   "tulis": "stacked",
+   "pertama": 1798834001024,
+   "terakhir": "2027-01-01"
+  },
+  "infinitely": {
+   "tulis": "infinitely",
+   "pertama": 1798834001024,
+   "terakhir": "2027-01-01"
+  },
+  "rebirthing": {
+   "tulis": "Rebirthing",
+   "pertama": 1798834001024,
+   "terakhir": "2027-01-01"
+  },
+  "provides": {
+   "tulis": "provides",
+   "pertama": 1798834001024,
+   "terakhir": "2027-01-01"
+  },
+  "quantity": {
+   "tulis": "Quantity",
+   "pertama": 1798834001024,
    "terakhir": "2027-01-01"
   }
  },
@@ -27475,7 +27510,7 @@
   "enabled": {
    "tulis": "enabled",
    "pertama": 1785997647571,
-   "terakhir": "2026-12-24",
+   "terakhir": "2027-01-01",
    "awal": true
   },
   "starting": {
@@ -33799,7 +33834,7 @@
   "certain": {
    "tulis": "certain",
    "pertama": 1785997647571,
-   "terakhir": "2026-12-17",
+   "terakhir": "2027-01-01",
    "awal": true
   },
   "amount": {
@@ -40992,7 +41027,7 @@
   "certain": {
    "tulis": "certain",
    "pertama": 1797469582611,
-   "terakhir": "2026-12-17"
+   "terakhir": "2027-01-01"
   },
   "enable": {
    "tulis": "enable",
@@ -54625,7 +54660,7 @@
   "certain": {
    "tulis": "Certain",
    "pertama": 1785997647571,
-   "terakhir": "2026-12-17",
+   "terakhir": "2027-01-01",
    "awal": true
   },
   "accordance": {
@@ -67897,7 +67932,7 @@
   "enabled": {
    "tulis": "enabled",
    "pertama": 1786695454025,
-   "terakhir": "2026-12-24"
+   "terakhir": "2027-01-01"
   },
   "august": {
    "tulis": "August",
@@ -73124,7 +73159,7 @@
   "wonderland": {
    "tulis": "Wonderland",
    "pertama": 1787144935969,
-   "terakhir": "2026-12-24"
+   "terakhir": "2027-01-01"
   },
   "paradise": {
    "tulis": "paradise",
@@ -84711,7 +84746,7 @@
   "enabled": {
    "tulis": "ENABLED",
    "pertama": 1790348705799,
-   "terakhir": "2026-12-24"
+   "terakhir": "2027-01-01"
   },
   "sorryforbug": {
    "tulis": "SORRYFORBUG",
@@ -90906,7 +90941,7 @@
   "bell": {
    "tulis": "bell",
    "pertama": 1792742643976,
-   "terakhir": "2026-12-19"
+   "terakhir": "2027-01-01"
   },
   "paddle": {
    "tulis": "paddle",
@@ -92304,7 +92339,7 @@
   "bell": {
    "tulis": "bell",
    "pertama": 1792717488655,
-   "terakhir": "2026-12-19"
+   "terakhir": "2027-01-01"
   },
   "grid": {
    "tulis": "Grid",
@@ -98073,7 +98108,7 @@
   "wonderland": {
    "tulis": "Wonderland",
    "pertama": 1796256436072,
-   "terakhir": "2026-12-24"
+   "terakhir": "2027-01-01"
   }
  },
  "criminal-simulator": {
@@ -113972,6 +114007,11 @@
    "tulis": "drawers",
    "pertama": 1798268754950,
    "terakhir": "2026-12-31"
+  },
+  "bell": {
+   "tulis": "bell",
+   "pertama": 1798834001024,
+   "terakhir": "2027-01-01"
   }
  },
  "roblox-ohio": {
