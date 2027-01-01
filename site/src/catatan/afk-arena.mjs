@@ -24,6 +24,8 @@ const versi = (waktu, url, kunci, judul, ket, { kode = [], id = [], en = [], bes
 const kecil = { besar: false };
 
 const UPDATE = [
+  versi("2027-01-01T05:02:40Z", "442959257466568715/1588422185318350991", null, ["Kode Tahun Baru 2027", "New Year 2027 code"],
+    ["Kode untuk Classic berlaku sampai 30 Januari 2027, sekali per ID. Kode Companions berbeda.", "The code for Classic works until 30 January 2027, once per ID. Companions has a different code."], { kode: ["DON2027classic"], besar: false }),
   versi("2026-12-25T05:49:00Z", null, null, ["Kode Natal", "Christmas code"],
     ["Kode Natal untuk Classic berlaku sampai 19 Januari 2027. Companions punya kode sendiri, dan keduanya tidak bisa ditukar silang.", "The Christmas code for Classic works until 19 January 2027. Companions has its own code, and the two are not interchangeable."], { kode: ["b4kzm2fbvx"], besar: false }),
   versi("2026-12-23T19:47:00Z", "551555695305293868/1585388649946554451", "singnis", ["Singnis, Fatebender", "Singnis, Fatebender"],
@@ -127,7 +129,7 @@ export default {
     update: t("Hero, kolaborasi, dan perubahan resmi AFK Arena Classic sejak Maret 2026, dari Dracula sampai Singnis.", "Official AFK Arena Classic heroes, collaborations and changes since March 2026, from Dracula to Singnis."),
     panduan: t("Hero pertama, wishlist, Time Emblem, tim campaign, dan kesalahan yang merusak akun baru.", "First heroes, wishlist, Time Emblems, campaign teams and the mistakes that ruin new accounts."),
   },
-  diperbarui: "2026-12-30T05:31:00Z",
+  diperbarui: "2027-01-01T05:27:00Z",
   gambarMilik: "Lilith Games",
   gambarAsal: t("dari Discord resminya", "comes from its official Discord"),
   ringkas: t(
@@ -136,14 +138,14 @@ export default {
   ),
   mendatang: [
     {
-      sampai: "2026-12-31T15:59:00Z",
-      id: ["Kode Thanksgiving habis 31 Desember", "A7F3HZIR3Q berhenti berlaku pukul 22.59 WIB."],
-      en: ["The Thanksgiving code ends on 31 December", "A7F3HZIR3Q stops working at 15:59 UTC."],
-    },
-    {
       sampai: "2027-01-19T16:00:00Z",
       id: ["Kode Natal berlaku sampai 19 Januari", "b4kzm2fbvx berhenti berlaku pukul 23.00 WIB."],
       en: ["The Christmas code works until 19 January", "b4kzm2fbvx stops working at 16:00 UTC."],
+    },
+    {
+      sampai: "2027-01-30T16:00:00Z",
+      id: ["Kode Tahun Baru berlaku sampai 30 Januari", "DON2027classic berhenti berlaku pukul 23.00 WIB."],
+      en: ["The New Year code works until 30 January", "DON2027classic stops working at 16:00 UTC."],
     },
   ],
   ejaan: [],

@@ -867,6 +867,13 @@ export const PENGUMUMAN_MANUAL = [
     teks: "[AFK Arena × Is It Wrong to Try to Pick Up Girls in a Dungeon? V] is finally here!\nHere's a gift code to celebrate together:\nClassic: goafkxdanmachi\nCompanions：afkxdanmachigo",
     kode: [{ code: "goafkxdanmachi" }, { code: "afkxdanmachigo", game: "afkac" }],
   },
+  // Kode Tahun Baru 2027: satu pesan untuk dua game ("Classic Server" / "Companions Server"), jadi bot menahannya. Jamnya sama persis dengan pesannya.
+  {
+    game: "afka", platform: "mobile", waktu: "2027-01-01T05:02:40.437Z", server: "AFK Arena #gift-code", dariTeks: true,
+    url: "https://discord.com/channels/441477431501783060/442959257466568715/1588422185318350991",
+    teks: "Dear Adventurers, as per tradition, we have a special New Year message to all of you from our Producer, Don!\nThank you for being part of Esperia’s journey, here’s a small gift to start the year right!\n\nRedemption Codes:\nClassic Server: DON2027classic\nCompanions Server: DON2027companions\n\nRedeem by <t:1801324800:f>. One redemption per ID.",
+    kode: [{ code: "DON2027classic", endsAt: "2027-01-30T16:00:00Z" }, { code: "DON2027companions", game: "afkac", endsAt: "2027-01-30T16:00:00Z" }],
+  },
   // Trench Decay — open playtest Verfall 2.0. Bot membaca kodenya tanpa kuota: batas 300 orang cuma tertulis di
   // pengumuman sebelumnya, 22 Des 14:41 UTC ("I will be releasing a code, where the first 300 people will be able to then play the game!").
   // Berakhir bersama playtest-nya: 22 Des 16:05 UTC developer menulis "I will leave it open for 24 hours!".
