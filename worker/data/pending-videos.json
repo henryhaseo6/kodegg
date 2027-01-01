@@ -1,6 +1,185 @@
 [
   {
     "platform": "ROBLOX",
+    "id": "criminal-simulator",
+    "name": "Criminal Simulator",
+    "displayName": "[🖼️MUSEUM] Criminal Simulator 💰",
+    "slug": "criminal-simulator",
+    "players": 14417,
+    "redeemNote": null,
+    "alias": null,
+    "rank": 14417,
+    "newCodes": [
+      {
+        "code": "MAFIA",
+        "reward": "+1 level",
+        "sejak": "2027-01-01T14:44:23.966Z",
+        "resmi": true,
+        "date": "2027-01-01T14:44:23.966Z"
+      },
+      {
+        "code": "HEIST",
+        "reward": "$1250",
+        "sejak": "2027-01-01T14:44:23.966Z",
+        "resmi": true,
+        "date": "2027-01-01T14:44:23.966Z",
+        "firstSeenAt": "2026-11-26T21:02:49.082Z"
+      },
+      {
+        "code": "ISLAND",
+        "reward": "$1000",
+        "sejak": "2027-01-01T14:44:23.966Z",
+        "resmi": true,
+        "date": "2027-01-01T14:44:23.966Z",
+        "firstSeenAt": "2026-11-16T05:02:59.443Z"
+      },
+      {
+        "code": "CITY",
+        "reward": "$1000",
+        "sejak": "2027-01-01T14:44:23.966Z",
+        "resmi": true,
+        "date": "2027-01-01T14:44:23.966Z",
+        "firstSeenAt": "2026-11-06T05:01:44.550Z"
+      },
+      {
+        "code": "POLICE",
+        "reward": "$1500",
+        "sejak": "2027-01-01T14:44:23.966Z",
+        "resmi": true,
+        "date": "2027-01-01T14:44:23.966Z",
+        "firstSeenAt": "2026-11-05T00:02:11.663Z",
+        "bulk": true
+      },
+      {
+        "code": "ROBBER",
+        "reward": "1 free god mode",
+        "sejak": "2027-01-01T14:44:23.966Z",
+        "kuota": 1,
+        "kuotaJumlah": 9999,
+        "resmi": true,
+        "date": "2027-01-01T14:44:23.966Z"
+      }
+    ],
+    "activeCount": 9,
+    "fetchedAt": "2027-01-01T19:01:44.156Z",
+    "kodeResmi": [
+      "MAFIA",
+      "CHRISTMAS",
+      "MINING",
+      "RAIN",
+      "HEIST",
+      "ISLAND",
+      "CITY",
+      "POLICE",
+      "ROBBER"
+    ],
+    "allCodes": [
+      "HEIST",
+      "ISLAND",
+      "CITY",
+      "POLICE",
+      "MAFIA",
+      "CHRISTMAS",
+      "MINING",
+      "RAIN",
+      "ROBBER"
+    ],
+    "displayCodes": [
+      {
+        "code": "MAFIA",
+        "reward": "+1 level",
+        "isNew": true
+      },
+      {
+        "code": "HEIST",
+        "reward": "$1250",
+        "isNew": true
+      },
+      {
+        "code": "ROBBER",
+        "reward": "1 free god mode",
+        "isNew": true,
+        "kuota": 1,
+        "kuotaJumlah": 9999
+      },
+      {
+        "code": "ISLAND",
+        "reward": "$1000",
+        "isNew": true
+      },
+      {
+        "code": "CITY",
+        "reward": "$1000",
+        "isNew": true
+      },
+      {
+        "code": "POLICE",
+        "reward": "$1500",
+        "isNew": true
+      },
+      {
+        "code": "CHRISTMAS",
+        "reward": "1 god mode",
+        "isNew": false
+      },
+      {
+        "code": "MINING",
+        "reward": "+1 level",
+        "isNew": false
+      },
+      {
+        "code": "RAIN",
+        "reward": "+1 level",
+        "isNew": false
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "MAFIA",
+        "reward": "+1 level",
+        "isNew": true
+      },
+      {
+        "code": "HEIST",
+        "reward": "$1250",
+        "isNew": true
+      },
+      {
+        "code": "ROBBER",
+        "reward": "1 free god mode",
+        "isNew": true,
+        "kuota": 1,
+        "kuotaJumlah": 9999
+      },
+      {
+        "code": "ISLAND",
+        "reward": "$1000",
+        "isNew": true
+      },
+      {
+        "code": "CITY",
+        "reward": "$1000",
+        "isNew": true
+      },
+      {
+        "code": "POLICE",
+        "reward": "$1500",
+        "isNew": true
+      },
+      {
+        "code": "CHRISTMAS",
+        "reward": "1 god mode",
+        "isNew": false
+      },
+      {
+        "code": "MINING",
+        "reward": "+1 level",
+        "isNew": false
+      }
+    ]
+  },
+  {
+    "platform": "ROBLOX",
     "id": "tr-legacy",
     "name": "TR Legacy",
     "displayName": "TR Legacy",
@@ -120,6 +299,150 @@
       {
         "code": "TRLEGACYOFFICIAL",
         "reward": "1.5x Cash Boost (15 Minutes)",
+        "isNew": false
+      }
+    ]
+  },
+  {
+    "platform": "ROBLOX",
+    "id": "saber-simulator",
+    "name": "Saber Simulator",
+    "displayName": "[🎇] Saber Simulator",
+    "slug": "saber-simulator",
+    "players": 1586,
+    "redeemNote": null,
+    "alias": null,
+    "rank": 1586,
+    "newCodes": [
+      {
+        "code": "NEWYEARNEWME27",
+        "reward": "",
+        "firstSeenAt": "2027-01-01T19:01:44.156Z",
+        "resmi": true,
+        "date": "2027-01-01T19:01:44.156Z"
+      }
+    ],
+    "activeCount": 23,
+    "fetchedAt": "2027-01-01T19:01:44.156Z",
+    "kodeResmi": [
+      "NEWYEARNEWME27"
+    ],
+    "allCodes": [
+      "WEEKUNTILXMAS",
+      "HAPPYHOLIDAYS26",
+      "DASHINGSNOW",
+      "HOLIDAY26",
+      "TURKEYTURKEY",
+      "FRIDAYTHE13TH",
+      "LEAVESSS",
+      "BALLOON",
+      "HAUNTEDHOUSE31",
+      "JACKOLANTERN",
+      "HALLOWEEN26",
+      "SPOOKYSZN",
+      "FALL26",
+      "RAIN",
+      "600M",
+      "NEWYEAR26",
+      "FIREWORKS",
+      "SUNNY",
+      "MASTER3395",
+      "ASTRO",
+      "ZARCO",
+      "JS",
+      "NEWYEARNEWME27"
+    ],
+    "displayCodes": [
+      {
+        "code": "NEWYEARNEWME27",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "WEEKUNTILXMAS",
+        "reward": "",
+        "isNew": false
+      },
+      {
+        "code": "HAPPYHOLIDAYS26",
+        "reward": "",
+        "isNew": false
+      },
+      {
+        "code": "DASHINGSNOW",
+        "reward": "",
+        "isNew": false
+      },
+      {
+        "code": "HOLIDAY26",
+        "reward": "",
+        "isNew": false
+      },
+      {
+        "code": "TURKEYTURKEY",
+        "reward": "20 Void Charms, 40 Shiny Charms and 30 Rainbow Charms",
+        "isNew": false
+      },
+      {
+        "code": "FRIDAYTHE13TH",
+        "reward": "35 Void Charms",
+        "isNew": false
+      },
+      {
+        "code": "LEAVESSS",
+        "reward": "26 Void Charms, 26 Shiny Charms and 26 Rainbow Charms",
+        "isNew": false
+      },
+      {
+        "code": "BALLOON",
+        "reward": "31 Shiny Charms, 31 Rainbow Charms and 31 Void Charms",
+        "isNew": false
+      },
+      {
+        "code": "HAUNTEDHOUSE31",
+        "reward": "31 Shiny, Rainbow, and Void Charms",
+        "isNew": false
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "NEWYEARNEWME27",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "WEEKUNTILXMAS",
+        "reward": "",
+        "isNew": false
+      },
+      {
+        "code": "HAPPYHOLIDAYS26",
+        "reward": "",
+        "isNew": false
+      },
+      {
+        "code": "DASHINGSNOW",
+        "reward": "",
+        "isNew": false
+      },
+      {
+        "code": "HOLIDAY26",
+        "reward": "",
+        "isNew": false
+      },
+      {
+        "code": "TURKEYTURKEY",
+        "reward": "20 Void Charms, 40 Shiny Charms and 30 Rainbow Charms",
+        "isNew": false
+      },
+      {
+        "code": "FRIDAYTHE13TH",
+        "reward": "35 Void Charms",
+        "isNew": false
+      },
+      {
+        "code": "LEAVESSS",
+        "reward": "26 Void Charms, 26 Shiny Charms and 26 Rainbow Charms",
         "isNew": false
       }
     ]
