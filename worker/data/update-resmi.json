@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T01:21:41.210Z",
+ "updatedAt": "2027-01-01T02:06:42.453Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -10164,15 +10164,19 @@
    {
     "id": "1588346014925589519",
     "waktu": "2027-01-01T00:00:00.000Z",
-    "url": "https://www.roblox.com/events/5727266511989637773",
+    "url": "https://discord.com/channels/1575633135474057227/1575638168730992710/1588375104243507271",
     "jenis": "update",
+    "sampai": "2027-01-29",
+    "kode": [
+     "SHEEP"
+    ],
     "judul": {
      "id": "Season 4 Wolf Moon",
      "en": "Season 4 Wolf Moon"
     },
     "isi": {
      "id": "Season 4 berjalan 28 hari dengan class Legendary baru Werewolf dan mode solo baru Save the Sheep. Ada juga Wolf Crate, Wolf Star Egg, dan Season Pass 40 tier.",
-     "en": "Season 4 runs for 28 days with a new Legendary class, Werewolf, and a new solo mode, Save the Sheep. It also adds the Wolf Crate, the Wolf Star Egg and a 40-tier Season Pass."
+     "en": "Season 4 runs for 28 days with the new Legendary class Werewolf and the new solo mode Save the Sheep. It also brings the Wolf Crate, Wolf Star Egg and a 40-tier Season Pass."
     },
     "rincian": {
      "id": [
@@ -10181,15 +10185,17 @@
       "Save the Sheep: Hard dibuka 8 Januari, Nightmare dibuka 15 Januari",
       "Wolf Crate: 4 gun baru, termasuk Fleece Shotgun dan Silver Bullet",
       "Wolf Star Egg: 5 pet baru, yaitu Fluffy Lamb, Black Sheep, Border Collie, Lucky Ram, dan Alpha Wolf",
-      "Season Pass: 40 tier dengan shepherd outfit, Wolf Star Eggs, dan lainnya"
+      "Season Pass: 40 tier dengan shepherd outfit, Wolf Star Eggs, dan lainnya",
+      "Perbaikan: Save the Sheep sudah diperbaiki, match yang tidak terhitung setelah koneksi putus sebentar kini terhitung lagi untuk match baru"
      ],
      "en": [
-      "Werewolf: a new Legendary class that hunts as a human, then transforms into a werewolf with more health; try it in a Class Trial, and it is the rarest prize in Wolf Crates",
-      "Save the Sheep: a new solo side-scrolling mode, pick new cards every run and earn Wool for the event shop",
-      "Save the Sheep: Hard opens 8 January and Nightmare opens 15 January",
-      "Wolf Crate: 4 new guns, including the Fleece Shotgun and the Silver Bullet",
-      "Wolf Star Egg: 5 new pets, Fluffy Lamb, Black Sheep, Border Collie, Lucky Ram and Alpha Wolf",
-      "Season Pass: 40 tiers with a shepherd outfit, Wolf Star Eggs and more"
+      "Werewolf: new Legendary class, hunt as a human then turn into a werewolf with more health; can be tried in the Class Trial and is the rarest prize in Wolf Crates",
+      "Save the Sheep: new side-scrolling solo mode, pick a new card each run and collect Wool for the event shop",
+      "Save the Sheep: Hard unlocks on 8 January, Nightmare unlocks on 15 January",
+      "Wolf Crate: 4 new guns, including the Fleece Shotgun and Silver Bullet",
+      "Wolf Star Egg: 5 new pets, which are Fluffy Lamb, Black Sheep, Border Collie, Lucky Ram and Alpha Wolf",
+      "Season Pass: 40 tiers with a shepherd outfit, Wolf Star Eggs and more",
+      "Fix: Save the Sheep is fixed, matches that did not count after a short connection drop now count again for new matches"
      ]
     },
     "besar": true
@@ -16539,6 +16545,22 @@
   ],
   "world-zero": [
    {
+    "id": "1588315815936036621",
+    "waktu": "2026-12-31T22:00:00.000Z",
+    "url": "https://www.roblox.com/events/3608986242997026966",
+    "jenis": "event",
+    "sampai": "2027-01-08",
+    "selesai": "2027-01-08T22:00:00.000Z",
+    "judul": {
+     "id": "Christmas Event Week 4: Insane Mode Klaus",
+     "en": "Christmas Event Week 4: Insane Mode Klaus"
+    },
+    "isi": {
+     "id": "Minggu ke-4 Christmas Event menghadirkan pertarungan Insane Mode melawan Klaus.",
+     "en": "The fourth week of the Christmas Event brings an Insane Mode fight against Klaus."
+    }
+   },
+   {
     "id": "1586141488742830066",
     "waktu": "2026-12-25T22:00:00.000Z",
     "url": "https://www.roblox.com/events/8779852495032418831",
@@ -17213,29 +17235,6 @@
      "alasan": "tertulis di pengumuman grup Roblox resmi developernya, belum ada di daftar kode kita"
     }
    ]
-  },
-  {
-   "id": "1588346106335841447",
-   "waktu": "2027-01-01T00:00:21.794Z",
-   "game": "thrift-off",
-   "platform": "roblox",
-   "server": "Thrift Off! (grup Roblox)",
-   "url": "https://www.roblox.com/communities/783933330/x#!/announcements/d1d5536f-3950-4fdf-afdf-bcf44c5655fc",
-   "situs": true,
-   "grup": true,
-   "cuplikan": "Happy New Year! 🎆 ✨ Hey thrifters! HAPPY NEW YEAR 🎉 Wherever you are in the world! It's also Thrift Off's 3 week anniversary today! Thank you so much for all the looks, the love and the feedback <3 And congrats to the contest winners! ❄️ Some codes to celebrate, live 00:00 UK time: 🎆 HAPPY2027 - ",
-   "kode": [],
-   "kandidat": [],
-   "ragu": [
-    {
-     "code": "HAPPY2027",
-     "alasan": "tertulis di pengumuman grup Roblox resmi developernya, belum ada di daftar kode kita"
-    },
-    {
-     "code": "3WEEKS",
-     "alasan": "tertulis di pengumuman grup Roblox resmi developernya, belum ada di daftar kode kita"
-    }
-   ]
   }
  ],
  "dibaca": {
@@ -17281,7 +17280,6 @@
   "1585188157727711364": "09cac1cf10d8",
   "1585192851388764223": "88708c184ad1",
   "1585191945444139078": "adab58da3ce8",
-  "1585116077200515544": "7c06c19278a7",
   "1585205320089892806": "4976a648946b",
   "1585204459670343681": "f908473491d1",
   "1585206459942043730": "274a42878b91",
@@ -19118,7 +19116,9 @@
   "1588361305122307528": "c609887f9961",
   "1588240322508170222": "af27244b540c",
   "1588232881661524915": "38286124f14f",
-  "1588365233506750466": "d44f7ca7d925"
+  "1588365233506750466": "d44f7ca7d925",
+  "1588315815936036621": "0b21a7872134",
+  "1588375132777218099": "0389121600df"
  },
  "grupPada": [
   "2026-12-31T10:18:31.856Z",

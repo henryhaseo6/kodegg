@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T01:22:15.564Z",
+ "updatedAt": "2027-01-01T02:01:05.379Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -36,7 +36,7 @@
   "1584088213268594859": "1588201173624819847",
   "1584114733475438642": "1588288578461372467",
   "1584467313623699549": "1588262449948131383",
-  "1584487925129805874": "1588346407218319363",
+  "1584487925129805874": "1588375132777218099",
   "1584636479571886150": "1588240159605002372",
   "1584951581517021235": "1588365233506750466",
   "1585613661584494734": "1588311497732259973",
@@ -21934,6 +21934,30 @@
      "CPROXIMA BETA PTE LTD. CSHIFT UP CORP."
     ]
    }
+  },
+  {
+   "id": "1588375132777218099",
+   "waktu": "2027-01-01T01:55:42.237000+00:00",
+   "game": "pixel-zombie-arena",
+   "platform": "roblox",
+   "server": "Pixel Zombie Arena",
+   "url": "https://discord.com/channels/1575633135474057227/1575638168730992710/1588375104243507271",
+   "channelAsal": "Pixel Zombie Arena #announcements",
+   "kode": [
+    {
+     "code": "SHEEP",
+     "reward": "Wolf Crate + 200 Wool",
+     "endsAt": "2027-01-29T23:59:59.000Z"
+    }
+   ],
+   "kandidat": [
+    {
+     "kode": "SHEEP",
+     "status": "baru"
+    }
+   ],
+   "cuplikan": "**Save the Sheep! is fixed** 🐑 Some matches didn't count after a short connection drop, so the rewards never came. New matches count again! Sorry about that! Use code **SHEEP** for a Wolf Crate and 200 Wool (until Jan 29).",
+   "ai": true
   }
  ]
 }

@@ -1582,9 +1582,184 @@
    "titip": [
     {
      "code": "RebornintoLight",
-     "game": "gov",
-     "gameName": "Goddess of Victory: NIKKE",
-     "reward": "1 Recruit Voucher"
+     "reward": "1 Recruit Voucher",
+     "date": "2027-01-01T01:16:22.067Z",
+     "firstSeenAt": "2027-01-01T01:22:29.155Z"
+    }
+   ]
+  },
+  "roblox:thrift-off": {
+   "nama": "Thrift Off!",
+   "slug": "thrift-off",
+   "pemain": 122801,
+   "jenis": "baru",
+   "sejak": "2027-01-01T02:06:54.608Z",
+   "kode": [
+    {
+     "code": "HAPPY2027",
+     "reward": "2,027 cash",
+     "endsAt": "2027-01-07T23:59:59Z",
+     "baru": true,
+     "resmi": true,
+     "s": "c3091f648d",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "Thrift Off! (grup Roblox) (dimasukkan manual)",
+        "waktu": "2027-01-01T00:00:21.794Z",
+        "url": "https://www.roblox.com/communities/783933330/x#!/announcements/d1d5536f-3950-4fdf-afdf-bcf44c5655fc",
+        "teks": "Some codes to celebrate, live 00:00 UK time:\nHAPPY2027 - 2,027 cash\nGOLDENHOUR - a full gold party look (top, skirt + heels)\n3WEEKS - strawberry cake bag + 1,000 cash\nMIDNIGHT - 1 free restock, 1st January only! Choose it wisely!\nThe rest are up until the end of 7th January, so don't miss them!"
+       }
+      ]
+     }
+    },
+    {
+     "code": "GOLDENHOUR",
+     "reward": "a full gold party look (top, skirt + heels)",
+     "endsAt": "2027-01-07T23:59:59Z",
+     "baru": true,
+     "resmi": true,
+     "s": "2075639a7f",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "Thrift Off! (grup Roblox) (dimasukkan manual)",
+        "waktu": "2027-01-01T00:00:21.794Z",
+        "url": "https://www.roblox.com/communities/783933330/x#!/announcements/d1d5536f-3950-4fdf-afdf-bcf44c5655fc",
+        "teks": "Some codes to celebrate, live 00:00 UK time:\nHAPPY2027 - 2,027 cash\nGOLDENHOUR - a full gold party look (top, skirt + heels)\n3WEEKS - strawberry cake bag + 1,000 cash\nMIDNIGHT - 1 free restock, 1st January only! Choose it wisely!\nThe rest are up until the end of 7th January, so don't miss them!"
+       }
+      ]
+     }
+    },
+    {
+     "code": "3WEEKS",
+     "reward": "strawberry cake bag + 1,000 cash",
+     "endsAt": "2027-01-07T23:59:59Z",
+     "baru": true,
+     "resmi": true,
+     "s": "bae43cb7c6",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "Thrift Off! (grup Roblox) (dimasukkan manual)",
+        "waktu": "2027-01-01T00:00:21.794Z",
+        "url": "https://www.roblox.com/communities/783933330/x#!/announcements/d1d5536f-3950-4fdf-afdf-bcf44c5655fc",
+        "teks": "Some codes to celebrate, live 00:00 UK time:\nHAPPY2027 - 2,027 cash\nGOLDENHOUR - a full gold party look (top, skirt + heels)\n3WEEKS - strawberry cake bag + 1,000 cash\nMIDNIGHT - 1 free restock, 1st January only! Choose it wisely!\nThe rest are up until the end of 7th January, so don't miss them!"
+       }
+      ]
+     }
+    },
+    {
+     "code": "MIDNIGHT",
+     "reward": "1 free restock",
+     "endsAt": "2027-01-01T23:59:59Z",
+     "baru": true,
+     "resmi": true,
+     "s": "6108ba882c",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "Thrift Off! (grup Roblox) (dimasukkan manual)",
+        "waktu": "2027-01-01T00:00:21.794Z",
+        "url": "https://www.roblox.com/communities/783933330/x#!/announcements/d1d5536f-3950-4fdf-afdf-bcf44c5655fc",
+        "teks": "Some codes to celebrate, live 00:00 UK time:\nHAPPY2027 - 2,027 cash\nGOLDENHOUR - a full gold party look (top, skirt + heels)\n3WEEKS - strawberry cake bag + 1,000 cash\nMIDNIGHT - 1 free restock, 1st January only! Choose it wisely!\nThe rest are up until the end of 7th January, so don't miss them!"
+       }
+      ]
+     }
+    },
+    {
+     "code": "MERRYTHRIFT",
+     "reward": "2000 cash and 4 exclusive pieces",
+     "resmi": true,
+     "s": "08b2eaf2b4",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "code": "HAPPY2027",
+     "reward": "2,027 cash",
+     "sejak": "2027-01-01T00:00:21.794Z",
+     "endsAt": "2027-01-07T23:59:59Z",
+     "resmi": true,
+     "date": "2027-01-01T00:00:21.794Z"
+    },
+    {
+     "code": "GOLDENHOUR",
+     "reward": "a full gold party look (top, skirt + heels)",
+     "sejak": "2027-01-01T00:00:21.794Z",
+     "endsAt": "2027-01-07T23:59:59Z",
+     "resmi": true,
+     "date": "2027-01-01T00:00:21.794Z"
+    },
+    {
+     "code": "3WEEKS",
+     "reward": "strawberry cake bag + 1,000 cash",
+     "sejak": "2027-01-01T00:00:21.794Z",
+     "endsAt": "2027-01-07T23:59:59Z",
+     "resmi": true,
+     "date": "2027-01-01T00:00:21.794Z"
+    },
+    {
+     "code": "MIDNIGHT",
+     "reward": "1 free restock",
+     "sejak": "2027-01-01T00:00:21.794Z",
+     "endsAt": "2027-01-01T23:59:59Z",
+     "resmi": true,
+     "date": "2027-01-01T00:00:21.794Z"
+    }
+   ]
+  },
+  "roblox:poem-panic": {
+   "nama": "Poem Panic!",
+   "slug": "poem-panic",
+   "pemain": 2683,
+   "jenis": "baru",
+   "sejak": "2027-01-01T02:06:54.608Z",
+   "kode": [
+    {
+     "code": "15KLikes!!!",
+     "reward": "$100 and 1 hour of 2x Mastery",
+     "baru": true,
+     "resmi": true,
+     "s": "7580075f9f",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "Use code \"DreamerDay\" for $150 and 2 hours of 2x Mastery.\nUse code \"15KLikes!!!\" for $100 and 1 hour of 2x Mastery.\n\nWelcome to the literature club!\n\nStudents- Survive and escape the school while trying to delete the killer\n\nKiller- Delete everyone else to obtain your goal of reaching the player\n\nDDLC\nHeavily inspired by Doki Doki Litera…"
+       }
+      ]
+     }
+    },
+    {
+     "code": "DreamerDay",
+     "reward": "$150 and 2 hours of 2x Mastery",
+     "baru": true,
+     "resmi": true,
+     "s": "50fe1110d8",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "code": "DreamerDay",
+     "reward": "$150 and 2 hours of 2x Mastery",
+     "firstSeenAt": "2026-12-30T23:01:53.481Z",
+     "resmi": true,
+     "date": "2026-12-30T23:01:53.481Z"
+    },
+    {
+     "code": "15KLikes!!!",
+     "reward": "$100 and 1 hour of 2x Mastery",
+     "firstSeenAt": "2027-01-01T02:01:40.695Z",
+     "resmi": true,
+     "date": "2027-01-01T02:01:40.695Z"
     }
    ]
   }
