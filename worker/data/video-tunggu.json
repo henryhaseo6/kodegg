@@ -1454,7 +1454,8 @@
      "s": "59c4759b8c",
      "bukti": {
       "sumber": [
-       "Discord resmi"
+       "Discord resmi",
+       "kingshotredeem"
       ],
       "resmi": [
        {
@@ -1488,9 +1489,9 @@
    "titip": [
     {
      "code": "LUCKY27",
-     "game": "kingshot",
-     "gameName": "Kingshot",
      "reward": "",
+     "date": "2027-01-01T00:27:32.752Z",
+     "firstSeenAt": "2027-01-01T00:42:06.382Z",
      "endsAt": "2027-01-04T23:59:59.000Z"
     }
    ]
@@ -1498,7 +1499,7 @@
   "roblox:pixel-zombie-arena": {
    "nama": "Pixel Zombie Arena",
    "slug": "pixel-zombie-arena",
-   "pemain": 6037,
+   "pemain": 5988,
    "jenis": "baru",
    "sejak": "2027-01-01T00:34:27.703Z",
    "kode": [

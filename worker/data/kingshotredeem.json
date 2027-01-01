@@ -1,7 +1,12 @@
 {
- "dicoba": "2027-01-01T00:01:20.414Z",
+ "dicoba": "2027-01-01T01:01:20.504Z",
  "gagal": null,
  "kartu": [
+  {
+   "code": "LUCKY27",
+   "status": "active",
+   "terakhir": "2027-01-01T00:08:00.000Z"
+  },
   {
    "code": "EVENT104",
    "status": "active",
@@ -133,5 +138,5 @@
    "terakhir": "2026-10-12T12:01:00.000Z"
   }
  ],
- "dibaca": "2027-01-01T00:01:20.414Z"
+ "dibaca": "2027-01-01T01:01:20.504Z"
 }

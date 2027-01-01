@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T00:51:18.695Z",
+ "updatedAt": "2027-01-01T01:06:28.422Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -11308,6 +11308,20 @@
   ],
   "ragdoll-restaurant": [
    {
+    "id": "1588361305122307528",
+    "waktu": "2027-01-01T01:00:45.467Z",
+    "url": "https://www.roblox.com/events/5359779191453778556",
+    "jenis": "update",
+    "judul": {
+     "id": "UPDATE #5: quest, item, dan kendaraan baru",
+     "en": "UPDATE #5: new quest, items and vehicle"
+    },
+    "isi": {
+     "id": "Ada 2 item baru yang bisa dibuka, dengan quest untuk membuka salah satunya, serta kendaraan baru. Update ini juga membawa berbagai perubahan QOL dan perbaikan bug.",
+     "en": "There are 2 new items to unlock, with a quest to unlock one of them, plus a new vehicle. The update also brings various QOL changes and bug fixes."
+    }
+   },
+   {
     "id": "1585416713011611334",
     "waktu": "2026-12-23T22:00:00.000Z",
     "url": "https://www.roblox.com/events/1535678858217521761",
@@ -14568,6 +14582,22 @@
   ],
   "the-morgue-shift": [
    {
+    "id": "1588240322508170222",
+    "waktu": "2026-12-31T17:00:00.964Z",
+    "url": "https://www.roblox.com/events/720043231410258573",
+    "jenis": "event",
+    "sampai": "2026-12-31",
+    "selesai": "2026-12-31T17:30:00.964Z",
+    "judul": {
+     "id": "NEW YEAR 2027: OP skin limited gratis",
+     "en": "NEW YEAR 2027: free limited OP skin"
+    },
+    "isi": {
+     "id": "Perayaan 2027 di The Morgue Shift menghadirkan OP skin limited gratis yang membantu gameplay.",
+     "en": "The 2027 celebration in The Morgue Shift offers a free limited OP skin that helps your gameplay."
+    }
+   },
+   {
     "id": "1586383194873111950",
     "waktu": "2026-12-26T14:00:27.232Z",
     "url": "https://www.roblox.com/events/2680339024134144591",
@@ -14692,6 +14722,24 @@
     "isi": {
      "id": "Menswear floor, hair dan makeup baru, 38 background, serta fitur report untuk look yang kasar sudah hadir. Yang akan menyusul antara lain Duo mode, Elite servers untuk Level 30+, dan Wishlist.",
      "en": "A Menswear floor, new hair and makeup, 38 backgrounds and reporting for rude looks are now in. Coming later are features including Duo mode, Elite servers for Level 30+ and a Wishlist."
+    }
+   }
+  ],
+  "thriftandflip-resell-tycoon": [
+   {
+    "id": "1588232881661524915",
+    "waktu": "2026-12-31T16:30:26.928Z",
+    "url": "https://www.roblox.com/events/313163636382237263",
+    "jenis": "event",
+    "sampai": "2027-01-02",
+    "selesai": "2027-01-02T22:59:26.928Z",
+    "judul": {
+     "id": "New Year 2027 Fireworks: x2 CASH saat tengah malam",
+     "en": "New Year 2027 Fireworks: x2 CASH at your midnight"
+    },
+    "isi": {
+     "id": "Main antara 12 AM dan 1 AM waktu lokalmu untuk mendapat x2 CASH selama 20 menit, sekali per pemain. Fireworks muncul di atas Thrift Store tiap jam penuh selagi 2027 tiba di berbagai belahan dunia.",
+     "en": "Play between 12 AM and 1 AM your local time to get x2 CASH for 20 minutes, once per player. Fireworks appear over the Thrift Store every full hour as 2027 arrives around the world."
     }
    }
   ],
@@ -19034,7 +19082,10 @@
   "1588343498343418626": "56a7e329dfa4",
   "1588346014925589519": "40f1ed889bfa",
   "1588353409394807048": "c0ebba36c476",
-  "1588352947069259921": "ec7fe7714089"
+  "1588352947069259921": "ec7fe7714089",
+  "1588361305122307528": "c609887f9961",
+  "1588240322508170222": "af27244b540c",
+  "1588232881661524915": "38286124f14f"
  },
  "grupPada": [
   "2026-12-31T10:18:31.856Z",
