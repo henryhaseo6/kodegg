@@ -11430,6 +11430,41 @@
    "hadiah": {},
    "mati": [],
    "ragu": []
+  },
+  "1588427498838949990": {
+   "sidik": "f36dae8cf8c5",
+   "versi": 2,
+   "waktu": "2027-01-01T05:31:28.102Z",
+   "kode": [
+    "DON2027classic",
+    "DON2027companions"
+   ],
+   "hadiah": {},
+   "mati": [],
+   "ragu": [],
+   "tinjau": {
+    "don2027classic": "kode",
+    "don2027companions": "kode"
+   }
+  },
+  "1588428545158549646": {
+   "sidik": "5b4df3e248d6",
+   "versi": 2,
+   "waktu": "2027-01-01T05:31:28.102Z",
+   "kode": [
+    "20KLIKES",
+    "ODINBROTHERS",
+    "UPDATE6-15MIN",
+    "19KLIKES"
+   ],
+   "hadiah": {
+    "20klikes": "3 Lucky Spins",
+    "odinbrothers": "$5,000 Cash + 2 Lucky Spins + 10 Class Spins + 1 Daily Spin",
+    "update6-15min": "$5,000 Cash + 3 Lucky Spins + 15 Class Spins + 2 Daily Spins",
+    "19klikes": "3 Lucky Spins"
+   },
+   "mati": [],
+   "ragu": []
   }
  }
 }
