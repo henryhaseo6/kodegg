@@ -104,7 +104,7 @@ export const vow = {
         id: [
           "Branded I (+2, seal 25): setiap elite punya satu Dread affix. Tingkat II (+2, seal 40): dua affix.",
           "The Hunt Grows I (+2, seal 25): Pursuer mulai 2 jalur di belakangmu, bukan 3. Tingkat II (+2, seal 45): ia datang dengan satu Dread affix.",
-          "Old Grudges I (+2, seal 30): affix yang bisa keluar bertambah Tithing, Defiant, Tolling, dan Adaptive. Tingkat II (+1, seal 45): ditambah Deathless.",
+          "Old Grudges I (+2, seal 30): affix yang bisa keluar bertambah Padded (dulu Tithing), Defiant, Tolling, dan Adaptive. Tingkat II (+1, seal 45): ditambah Deathless.",
           "Marked Pack I (+3, seal 35): 1 dari 4 musuh biasa mendapat Dread affix.",
           "Shadow Heir (+3, seal 60): waktu elite kalah, musuh terkuat yang tersisa mengambil Dread affix-nya.",
           "Black Sun II (+1, seal 60): pertarungan siang juga membawa cuaca Eclipse, separuh dari waktunya.",
@@ -113,7 +113,7 @@ export const vow = {
         en: [
           "Branded I (+2, seal 25): every elite carries a Dread affix. Rank II (+2, seal 40): two affixes.",
           "The Hunt Grows I (+2, seal 25): the Pursuer starts 2 roads behind you, not 3. Rank II (+2, seal 45): it joins with a Dread affix.",
-          "Old Grudges I (+2, seal 30): affixes can also roll Tithing, Defiant, Tolling and Adaptive. Rank II (+1, seal 45): Deathless as well.",
+          "Old Grudges I (+2, seal 30): affixes can also roll Padded (formerly Tithing), Defiant, Tolling and Adaptive. Rank II (+1, seal 45): Deathless as well.",
           "Marked Pack I (+3, seal 35): 1 in 4 regular enemies rolls a Dread affix.",
           "Shadow Heir (+3, seal 60): when an elite falls, the strongest enemy left takes its Dread affixes.",
           "Black Sun II (+1, seal 60): day fights bring an Eclipse weather half the time too.",
@@ -123,10 +123,10 @@ export const vow = {
       foto: [g("vow-eclipse", "Cabang The Eclipse. Angka di segelnya adalah seal yang harus sudah dipecahkan", "The Eclipse branch. The number on each seal is the one you must have broken")],
     },
     {
-      nama: t("Affix yang paling ditakuti: Tithing", "The affix players fear most: Tithing"),
-      id: "Pukulan pertamanya tiap turn mengambil satu buff-mu, atau 6 mana. Semuanya kembali kalau musuh itu kalah, dan ia memberi 25% bonus XP dan gold. Pemain Soulwarden dan Stormslinger solo paling sering mengeluhkannya, jadi kalahkan musuh ini lebih dulu.",
-      en: "Its first hit each turn takes one of your buffs, or 6 mana. You get everything back when that enemy dies, and it pays 25% bonus XP and gold. Solo Soulwarden and Stormslinger players complain about it most, so kill this enemy first.",
-      foto: [g("affix-tithing", "Teks affix Tithing", "The Tithing affix text")],
+      nama: t("Tithing dan Shrouded sudah diganti", "Tithing and Shrouded were replaced"),
+      id: "Di New Beginnings, Padded menggantikan Tithing, affix pencuri buff yang dulu paling sering dikeluhkan. Vengeful yang baru menggantikan Shrouded, dan Vengeful yang lama sekarang bernama Grudge. Developer belum menulis efek Padded dan Vengeful yang baru, jadi baca teksnya di dekat nama musuh.",
+      en: "In New Beginnings, Padded replaced Tithing, the buff-stealing affix players used to complain about most. A new Vengeful replaced Shrouded, and the old Vengeful is now called Grudge. The developer has not described what Padded and the new Vengeful do, so read the text next to the enemy's name.",
+      foto: [g("affix-tithing", "Tithing, affix lama yang sudah diganti Padded", "Tithing, the old affix that Padded replaced")],
     },
     {
       nama: t("Vow yang dilepas di Dread tinggi", "Vows to drop at high Dread"),
@@ -136,12 +136,12 @@ export const vow = {
         id: [
           "Stormslinger solo Dread 84: ganti Gilded Hunt dengan Thornhide II dan III, karena elite yang punya Dread affix terlalu berat. Yang pertama dilepas adalah Sharpened Fangs dan Bloodscent.",
           "Neqris (Ranger): lepas Bloodscent dan Grimwood Fog, isi dengan vow Eclipse.",
-          "Soulwarden Dread 80: tanpa Spoiled Supplies dan Troll's Toll.",
+          "Dread 80, dari pemain Soulwarden sebelum class itu diganti: tanpa Spoiled Supplies dan Troll's Toll.",
         ],
         en: [
           "Stormslinger, solo Dread 84: swap Gilded Hunt for Thornhide II and III, because elites with Dread affixes are too much. The first ones to drop are Sharpened Fangs and Bloodscent.",
           "Neqris (Ranger): drop Bloodscent and Grimwood Fog, and fill up with Eclipse vows.",
-          "Soulwarden at Dread 80: no Spoiled Supplies and no Troll's Toll.",
+          "Dread 80, from a Soulwarden player before that class was replaced: no Spoiled Supplies and no Troll's Toll.",
         ],
       },
     },
@@ -180,8 +180,8 @@ export const party = {
   baris: [
     {
       nama: "Leader mode",
-      id: "Tombol di layar party, di sebelah Leave. Kalau dinyalakan, cuma host yang memilih jalur dan keputusan lain, jadi tidak perlu menunggu semua orang memilih. Seorang host bilang run-nya jadi kira-kira empat kali lebih cepat.",
-      en: "A button on the party screen, next to Leave. With it on, only the host picks the road and other choices, so nobody has to wait for everyone to vote. One host says it makes runs about four times faster.",
+      id: "Tombol di layar party, di sebelah Leave. Kalau dinyalakan, cuma host yang memilih jalur dan keputusan lain, jadi tidak perlu menunggu semua orang memilih. Seorang host bilang run-nya jadi kira-kira empat kali lebih cepat. Sejak New Beginnings, pemimpin bisa menyerahkan perannya ke pemain lain di camp.",
+      en: "A button on the party screen, next to Leave. With it on, only the host picks the road and other choices, so nobody has to wait for everyone to vote. One host says it makes runs about four times faster. Since New Beginnings, the leader can hand the lead to someone else at camp.",
       foto: [g("leader-mode", "Tombol Leader mode di layar party", "The Leader mode button on the party screen")],
     },
     {

@@ -5,29 +5,42 @@
 import { bard } from "./grimwilds-bard.mjs";
 import { berserker } from "./grimwilds-berserker.mjs";
 import { brawler, devourer } from "./grimwilds-devourer.mjs";
+import { gravewarden } from "./grimwilds-gravewarden.mjs";
 import { mistwalker } from "./grimwilds-mistwalker.mjs";
+import { occultist } from "./grimwilds-occultist.mjs";
 import { paladin } from "./grimwilds-paladin.mjs";
 import { priest } from "./grimwilds-priest.mjs";
 import { ranger } from "./grimwilds-ranger.mjs";
 import { rogue } from "./grimwilds-rogue.mjs";
-import { soulwarden } from "./grimwilds-soulwarden.mjs";
+import { STAT_BARU } from "./grimwilds-stat-baru.mjs";
 import { stormslinger } from "./grimwilds-stormslinger.mjs";
+import { visionary } from "./grimwilds-visionary.mjs";
+import { warlock } from "./grimwilds-warlock.mjs";
 import { warrior } from "./grimwilds-warrior.mjs";
 import { wizard } from "./grimwilds-wizard.mjs";
 import { t } from "./grimwilds-gambar.mjs";
 
 // Gambar utama halamannya atas-<class>.webp (16:9, di belakang judul): potret dari layar "Choose Your Class" kalau ada screenshotnya,
 // selain itu bagian tengah skill tree. Begitu ada potret baru: ganti berkasnya dan tambahkan class-nya di sini.
-const POTRET = new Set(["Paladin", "Soulwarden", "Devourer", "Bard"]);
+const POTRET = new Set(["Paladin", "Devourer", "Bard"]);
+// Class dari New Beginnings: gambar resmi atau screenshot di ruang class-nya, dengan keterangannya sendiri.
+const KHUSUS = {
+  Warlock: [25, t("Gambar resmi Warlock dari update New Beginnings", "Official Warlock art from the New Beginnings update")],
+  Gravewarden: [40, t("Gravewarden di ruang class-nya, dikelilingi para knight", "The Gravewarden in its class hall, surrounded by knights")],
+  Occultist: [45, t("Warlock, class dasar untuk Occultist", "The Warlock, base class of the Occultist")],
+  Visionary: [50, t("Lukisan di Painted House, tempat ujiannya", "The portrait in the Painted House trial")],
+};
 const utama = (nama) => ({
-  src: `/assets/catatan/grimwilds/atas-${nama.toLowerCase()}.webp`, lebar: 768, tinggi: 432, posisi: POTRET.has(nama) ? 15 : 50,
-  ...(POTRET.has(nama) ? t(`${nama} di layar pilih class`, `The ${nama} on the class selection screen`) : t(`Skill tree ${nama}`, `The ${nama} skill tree`)),
+  src: `/assets/catatan/grimwilds/atas-${nama.toLowerCase()}.webp`, lebar: 768, tinggi: 432, posisi: KHUSUS[nama]?.[0] ?? (POTRET.has(nama) ? 15 : 50),
+  ...(KHUSUS[nama]?.[1] ?? (POTRET.has(nama) ? t(`${nama} di layar pilih class`, `The ${nama} on the class selection screen`) : t(`Skill tree ${nama}`, `The ${nama} skill tree`))),
 });
 
 /** Bagian build satu class + data halamannya. `asal` = class yang harus dimainkan dulu untuk membuka subclass ini. */
 const halaman = (nama, bagian, kelas) => {
-  const slug = nama.toLowerCase();
-  return { ...bagian, soal: "kelas", kelas: { slug, nama, gambar: `/assets/catatan/grimwilds/kelas-${slug}.webp`, utama: utama(nama), ...kelas } };
+  const slug = nama.toLowerCase(), baru = STAT_BARU[slug], baris = [...bagian.baris];
+  // Aturan stat baru disisipkan tepat sesudah bagian stat class itu (Berserker: sesudah stat party).
+  if (baru) baris.splice(baris.findLastIndex((x) => /^(Party: s|S)tats$/.test(x.nama.en ?? x.nama)) + 1, 0, baru);
+  return { ...bagian, baris, soal: "kelas", kelas: { slug, nama, gambar: `/assets/catatan/grimwilds/kelas-${slug}.webp`, utama: utama(nama), ...kelas } };
 };
 
 export const kelas = [
@@ -107,15 +120,15 @@ export const kelas = [
     ras: t("Hellsworn, Corvin, atau Runeborn untuk damage. Cerythian atau Kitsune untuk bertahan.", "Hellsworn, Corvin or Runeborn for damage. Cerythian or Kitsune to survive."),
     heirloom: t("Ley-Bound Codex (level 25), yang paling mudah dan paling populer.", "Ley-Bound Codex (level 25), the easiest and most popular pick."),
   }),
-  halaman("Soulwarden", soulwarden, {
+  halaman("Gravewarden", gravewarden, {
     asal: "Wizard",
-    kartu: t("Bertarung lewat dua summon yang bisa digabung.", "Fights through two summons that can merge."),
-    topik: t("Skill Tree, Ult & Boon", "Skill Tree, Ult & Boons"),
-    ringkas: t("Build Soulwarden: urutan skill tree, cara memakai ult di turn pertama, stat, boon, oath, heirloom, dan gear.", "The Soulwarden build: skill tree order, using the ult on turn one, stats, boons, oaths, heirloom and gear."),
-    solo: t("Lemah di awal. Mulai sekitar Dread 45-50 kamu butuh Two Graves dan banyak Con.", "Weak early on. From about Dread 45 to 50 you need Two Graves and plenty of Con."),
-    party: t("Penyerang kedua yang mengurangi damage ke tim. Partner terbaiknya Paladin, lalu Priest.", "A second attacker who cuts the team's damage taken. The best partner is Paladin, then Priest."),
-    ras: t("Cerythian atau Runemend untuk bertahan, Hellsworn untuk damage. Jangan Kitsune.", "Cerythian or Runemend to survive, Hellsworn for damage. Not Kitsune."),
-    heirloom: t("Coffin Nail (level 25), kenaikan damage terbesar class ini.", "Coffin Nail (level 25), the biggest damage jump this class gets."),
+    kartu: t("Memanggil knight, lalu menggabungkannya jadi general raksasa.", "Raises knights, then fuses them into a giant general."),
+    topik: t("Knight, General & Burst", "Knights, Generals & Burst"),
+    ringkas: t("Build Gravewarden sesudah patch: keenam knight, tiga general, urutan skill, skill tree, oath, boon, dan gear.", "The Gravewarden build after the patch: six knights, three generals, skill order, skill tree, oaths, boons and gear."),
+    solo: t("Bisa dengan build burst, tapi kamu cepat mati. Satu pemain menamatkan Dread 40 sendirian.", "Works with the burst build, but you die fast. One player cleared Dread 40 alone."),
+    party: t("Satu pukulan raksasa dari Black King. Ajak Priest atau Paladin dan pemberi Vulnerable.", "One giant hit from the Black King. Bring a Priest or Paladin and someone who applies Vulnerable."),
+    ras: t("Hellsworn untuk damage. Cerythian atau Runeborn untuk bertahan.", "Hellsworn for damage. Cerythian or Runeborn to survive."),
+    heirloom: t("Coffin Nail (level 25): burst knight selalu crit.", "Coffin Nail (level 25): your knights' bursts always crit."),
   }),
   halaman("Priest", priest, {
     kartu: t("Penyembuh utama tim, dengan build DPS sebagai pilihan.", "The team's main healer, with a DPS build as an option."),
@@ -134,6 +147,35 @@ export const kelas = [
     party: t("Support. Paladin partner terbaik, dan penyerang dengan satu pukulan besar paling diuntungkan.", "Support. Paladin is the best partner, and attackers with one big hit gain the most."),
     ras: t("Runemend, lalu Kitsune atau Cerythian.", "Runemend, then Kitsune or Cerythian."),
     heirloom: t("Tuning Fork, yang pertama di daftar.", "Tuning Fork, the first in the list."),
+  }),
+  halaman("Visionary", visionary, {
+    asal: "Bard",
+    kartu: t("Pelukis yang mencampur warna untuk memukul, ward, dan heal.", "A painter who mixes colors to attack, ward and heal."),
+    topik: t("Unlock & Warna", "Unlock & Color Mixes"),
+    ringkas: t("Panduan Visionary: cara membuka Painted House, keenam campuran warna, skill tree hybrid, oath, dan boon.", "The Visionary guide: how to unlock it in the Painted House, all six color mixes, the hybrid skill tree, oaths and boons."),
+    solo: t("Belum ada bukti solo di Dread tinggi.", "No proof of a high Dread solo clear yet."),
+    party: t("Support hybrid untuk slot ketiga. Ward dan heal-nya bekerja saat itu juga.", "A hybrid support for the third slot. Its wards and heals work right away."),
+    ras: t("Runemend, lalu Kitsune.", "Runemend, then Kitsune."),
+    heirloom: t("Palette Knife (level 25) adalah satu-satunya yang sudah kami lihat.", "The Palette Knife (level 25) is the only one we have seen so far."),
+  }),
+  halaman("Warlock", warlock, {
+    kartu: t("Bersembunyi di balik bayangan dan mengutuk musuh lewat chant.", "Hides behind shadows and curses enemies with chants."),
+    topik: t("Bayangan & Chant", "Shadows & Chants"),
+    ringkas: t("Dua build Warlock, bayangan dan chant: semua skill, skill tree, urutan skill, stat, oath, boon, heirloom, dan gear.", "Two Warlock builds, shadows and chants: every skill, skill trees, skill order, stats, oaths, boons, heirlooms and gear."),
+    solo: t("Build bayangan. Lemah di awal, tapi sulit mati sesudah keystone dan boon-nya terkumpul.", "The shadow build. Weak early on, but hard to kill once you have its keystone and boons."),
+    party: t("Build chant, sebagai penyerang kedua yang melemahkan musuh.", "The chant build, as a second attacker who weakens enemies."),
+    ras: t("Hellsworn untuk damage, Kitsune untuk bertahan.", "Hellsworn for damage, Kitsune to survive."),
+    heirloom: t("Paper Silhouette (level 25) untuk bayangan, Knotted Cord (level 18) untuk chant.", "Paper Silhouette (level 25) for shadows, Knotted Cord (level 18) for chants."),
+  }),
+  halaman("Occultist", occultist, {
+    asal: "Warlock",
+    kartu: t("Nuke besar dengan risiko: kehabisan Humanity, kamu jadi musuh.", "Huge nukes at a risk: run out of Humanity and you turn."),
+    topik: t("Cara Unlock", "Unlock & Humanity"),
+    ringkas: t("Panduan Occultist: cara membuka Sealed Level, ketiga demon, fight di altar, Humanity, skill, dan persiapannya.", "The Occultist guide: how to unlock it in the Sealed Level, the three demons, the altar fight, Humanity and its skills."),
+    solo: t("Beberapa pemain menyebutnya class solo, karena tak ada teman yang kena waktu kamu berubah.", "Some players call it a solo class, because no ally gets hurt when you turn."),
+    party: t("DPS dengan pertahanan tipis. Bawa penyembuh, atau Visionary.", "A damage dealer with thin defense. Bring a healer, or a Visionary."),
+    ras: t("Belum teruji. Pemain menyarankan Hellsworn atau Kitsune.", "Not tested yet. Players suggest Hellsworn or Kitsune."),
+    heirloom: t("Belum ada yang memperlihatkan heirloom-nya.", "Nobody has shown its heirlooms yet."),
   }),
   halaman("Brawler", brawler, {
     kartu: t("Menabung Momentum untuk satu pukulan, Haymaker.", "Builds Momentum for one punch, Haymaker."),

@@ -13,9 +13,13 @@
 // 26 Des 2026 (siang UTC): Warrior jadi class ke-13, dan semua class lain diperbarui dari ekspor ketiga (41.312 pesan
 // di 41 utas, sampai 26 Des), termasuk panduan solo Dread 84 milik SecLiQ. Satu modul per class.
 // 26 Des 2026 (sore UTC): tiap class dapat halaman sendiri (grimwilds-kelas.mjs). Halaman Panduan tinggal kartu
-// ke-13 class dan bagian yang berlaku untuk semuanya.
+// ke-16 class dan bagian yang berlaku untuk semuanya.
 // 28 Des 2026: jawaban pertanyaan umum dari 20.478 pesan #questions (grimwilds-umum.mjs), koreksi 11 class dari #builds,
 // dan polling gaya monster + Zone 3 dari channel resmi. Gambar polling dari stok gambar, sisanya potongan kartu di dalam game.
+// 1 Jan 2027: New Beginnings dan patch sesudahnya dari empat pesan #updates.
+// 1 Jan 2027 (siang UTC): halaman Warlock, Occultist, Visionary, dan Gravewarden (pengganti Soulwarden) dari #builds dan #questions sesudah
+// update itu, plus kartu resmi developer. Build kedua belas class lain lebih tua dari New Beginnings.
+import { kartuStat } from "./grimwilds-stat-baru.mjs";
 import { g } from "./grimwilds-gambar.mjs";
 import { kelas } from "./grimwilds-kelas.mjs";
 import { wyrmkin } from "./grimwilds-ras.mjs";
@@ -29,16 +33,25 @@ export default {
     topik: { id: "Build, Stat & Gear per Class", en: "Class Builds, Stats & Gear" },
     update: {
       id: "Update Grimwilds sejak masa tes sampai sekarang: class baru, boss yang dirombak, perubahan angka, dan kodenya. Diringkas dari pengumuman resminya.",
-      en: "Grimwilds updates from the test phase until now: the new class, reworked bosses, balance changes and codes. Summarised from the official announcements.",
+      en: "Grimwilds updates from the test phase until now: new classes, reworked bosses, balance changes and codes. Summarised from the official announcements.",
     },
     panduan: {
-      id: "Build lengkap 13 class dengan gambar skill tree, boon, gear, dan urutan skill, plus tips boss dan cara buka subclass.",
-      en: "Full builds for 13 classes with skill tree screenshots, boons, gear and skill orders, plus boss tips and subclass unlocks.",
+      id: "Build 16 class dengan gambar skill tree, boon, gear, dan urutan skill, termasuk Warlock, plus cara buka tiap subclass.",
+      en: "Builds for 16 classes with skill trees, boons, gear and skill orders, including the Warlock, plus every subclass unlock.",
     },
   },
-  diperbarui: "2026-12-31T05:24:00Z",
+  diperbarui: "2027-01-01T06:31:00Z",
   // Penjelasan singkat untuk "Riwayat perubahan" di halamannya. `waktu` sama dengan `diperbarui` waktu editannya.
   revisi: [
+    { waktu: "2027-01-01T06:31:00Z", di: ["panduan"], id: "Ditambah: halaman Warlock, Occultist, Visionary, dan Gravewarden, aturan stat baru, dan isi New Beginnings. Dibetulkan: kini ada delapan ujian subclass, Dread Ward cuma memotong Mark, Witchburn, dan Bleed jadi separuh, dan Barrow King sudah dihapus.", en: "Added: pages for the Warlock, Occultist, Visionary and Gravewarden, the new stat rules and what New Beginnings changed. Corrected: there are now eight subclass trials, Dread Ward only halves Marks, Witchburn and Bleed, and the Barrow King is gone." },
+    { waktu: "2027-01-01T06:31:00Z", di: ["update"], id: "Ditambah: New Beginnings dan patch sesudahnya, dengan gear baru, kedua quest di Runekeeper, model monster, dan angka ketiga general Gravewarden.", en: "Added: New Beginnings and the patch after it, with new gear, the two Runekeeper quests, monster models and the numbers for all three Gravewarden generals." },
+    { waktu: "2027-01-01T06:31:00Z", di: ["gravewarden"], id: "Halaman baru, menggantikan halaman Soulwarden. Build Soulwarden yang lama dibuang karena skill-nya sudah tidak ada.", en: "A new page that replaces the Soulwarden page. The old Soulwarden build is gone because its skills no longer exist." },
+    { waktu: "2027-01-01T06:31:00Z", di: ["paladin", "priest"], id: "Dibetulkan: boon heal yang hilang di New Beginnings, seperti Swift Mending dan Mutual Aid, tidak lagi disarankan. Ditambah: angka heal dari patch sesudahnya, dan passive stat di 15 dan 35 poin.", en: "Corrected: healing boons that disappeared in New Beginnings, such as Swift Mending and Mutual Aid, are no longer recommended. Added: the healing numbers from the patch after it, and the stat passives at 15 and 35 points." },
+    { waktu: "2027-01-01T06:31:00Z", di: ["devourer"], id: "Dibetulkan: sejak New Beginnings, Dread Ward cuma memotong Mark dan Witchburn jadi separuh, tidak lagi menghapus semuanya. Ditambah: passive stat baru di 15 dan 35 poin.", en: "Corrected: since New Beginnings, Dread Ward only halves Marks and Witchburn instead of clearing them. Added: the new stat passives at 15 and 35 points." },
+    { waktu: "2027-01-01T06:31:00Z", di: ["berserker"], id: "Dibetulkan: saran melawan affix Tithing dibuang atau ditandai, karena sejak New Beginnings affix itu diganti Padded. Ditambah: passive stat baru di 15 dan 35 poin.", en: "Corrected: advice against the Tithing affix is gone or marked as old, because Padded replaced it in New Beginnings. Added: the new stat passives at 15 and 35 points." },
+    { waktu: "2027-01-01T06:31:00Z", di: ["ranger", "rogue", "mistwalker", "stormslinger"], id: "Dibetulkan: sejak New Beginnings damage class ini naik dengan Dex, bukan lagi Str, jadi semua saran stat-nya diganti. Ditambah: passive stat di 15 dan 35 poin, dan boon serta affix yang berubah.", en: "Corrected: since New Beginnings this class's damage grows with Dex instead of Str, so all stat advice was changed. Added: the stat passives at 15 and 35 points, and the boons and affixes that changed." },
+    { waktu: "2027-01-01T06:31:00Z", di: ["warrior"], id: "Dibetulkan: Battle Rhythm dan Whirling Edge tidak lagi memberi mana, dan Killing Edge cuma memberi 3 mana di crit pertama tiap skill. Ditambah: passive stat baru di 15 dan 35 poin.", en: "Corrected: Battle Rhythm and Whirling Edge no longer give mana, and Killing Edge only gives 3 mana on the first crit of each skill. Added: the new stat passives at 15 and 35 points." },
+    { waktu: "2027-01-01T06:31:00Z", di: ["wizard", "bard", "brawler"], id: "Ditambah: aturan stat baru dari New Beginnings, dengan passive di 15 dan 35 poin.", en: "Added: the new stat rules from New Beginnings, with the passives at 15 and 35 points." },
     { waktu: "2026-12-28T05:16:00Z", di: ["panduan"], id: "Lima bagian baru dari pertanyaan yang paling sering muncul di Discord. Dibetulkan: Paladin butuh Warrior level 15 juga, Berserker cuma butuh sekitar 300 damage, dan subclass terbuka begitu boss ujiannya kalah.", en: "Five new parts based on the questions players ask most on Discord. Corrected: Paladin also needs Warrior level 15, Berserker only needs about 300 damage, and a subclass unlocks as soon as you beat its trial boss." },
     { waktu: "2026-12-28T05:16:00Z", di: ["update"], id: "Catatan The Christmas Update ditulis lengkap, dan polling gaya monster serta gambar Zone 3 ditambahkan.", en: "The Christmas Update notes are now complete, and the mob style poll and Zone 3 pictures were added." },
     { waktu: "2026-12-28T05:16:00Z", di: ["paladin"], id: "Dibetulkan: Paladin butuh Priest level 25 dan Warrior level 15. Ditambah: Ser Halvard harus tetap hidup di ujiannya.", en: "Corrected: Paladin needs Priest level 25 and Warrior level 15. Added: Ser Halvard has to survive the trial." },
@@ -52,14 +65,14 @@ export default {
     en: "The screenshots on this page were taken by players and shared on the official Grimwilds Discord. The game art belongs to Goated Industries. Tap a picture to see it at full size.",
   },
   ringkas: {
-    id: "Grimwilds adalah roguelike turn-based di Roblox dari Goated Industries, bisa dimainkan sampai empat orang. Gamenya rilis 12 Desember 2026, dan developer sudah membagikan lima belas kode sampai 28 Desember. Yang berbatas waktu bertahan 2 jam sampai 7 hari, jadi tukar kode baru secepatnya.",
-    en: "Grimwilds is a turn-based roguelike on Roblox by Goated Industries for up to four players. It launched on 12 December 2026, and the developer had shared fifteen codes by 27 December. The time-limited ones last between 2 hours and 7 days, so redeem new codes quickly.",
+    id: "Grimwilds adalah roguelike turn-based di Roblox dari Goated Industries, bisa dimainkan sampai empat orang. Gamenya rilis 12 Desember 2026, dan developer sudah membagikan delapan belas kode sampai 1 Januari. Yang berbatas waktu bertahan 2 jam sampai 7 hari, jadi tukar kode baru secepatnya.",
+    en: "Grimwilds is a turn-based roguelike on Roblox by Goated Industries for up to four players. It launched on 12 December 2026, and the developer had shared eighteen codes by 1 January. The time-limited ones last between 2 hours and 7 days, so redeem new codes quickly.",
   },
   mendatang: [
     {
-      sampai: "2026-12-31T22:00:00Z",
-      id: ["Update besar, 1 Januari 05.00 WIB", "Developer menyebut boss baru dan boss yang diperbarui, 3 class baru, dan perombakan fishing."],
-      en: ["Large update, 31 December 22:00 UTC", "The developer lists new and updated bosses, 3 new classes and a fishing overhaul."],
+      sampai: "2027-01-07T22:20:00Z",
+      id: ["Update berikutnya, sekitar 8 Januari", "Sesudah New Beginnings, developer menulis bahwa update lain yang lumayan besar menyusul dalam seminggu, karena sebagian isinya ditunda. Jamnya belum disebut."],
+      en: ["Next update, around 7 January", "After New Beginnings the developer wrote to expect another decently sized update in a week, because some content was held off. There is no exact time yet."],
     },
     {
       sampai: "2027-01-04T23:00:00Z",
@@ -78,6 +91,8 @@ export default {
     },
   ],
   ejaan: [
+    { kode: "NewYears", id: "N dan Y besar, sisanya huruf kecil, tanpa spasi", en: "capital N and Y, the rest lowercase, no space" },
+    { kode: "NEWBEGINNINGS", id: "semuanya huruf besar dan disambung: NEW lalu BEGINNINGS", en: "all capitals and one word: NEW, then BEGINNINGS" },
     { kode: "20kccubonus", id: "semuanya huruf kecil: angka 20, kccu, lalu bonus", en: "all lowercase: the number 20, kccu, then bonus" },
     { kode: "Christmas", id: "C besar, sisanya huruf kecil", en: "capital C, the rest lowercase" },
     { kode: "GRIMSMAS", id: "GRIM lalu SMAS, bukan XMAS", en: "GRIM, then SMAS, not XMAS" },
@@ -101,23 +116,92 @@ export default {
   },
   angka: [
     {
+      judul: { id: "Yang berubah di New Beginnings", en: "What changed in New Beginnings" },
+      ket: {
+        id: "Dari pengumuman resmi update New Beginnings dan patch beberapa jam sesudahnya. Halaman Warlock, Occultist, Visionary, dan Gravewarden ditulis sesudah update ini. Kedua belas class lain ditulis sebelumnya, jadi cocokkan angkanya dengan yang kamu lihat di dalam game.",
+        en: "From the official announcements of the New Beginnings update and the patch a few hours later. The Warlock, Occultist, Visionary and Gravewarden pages were written after this update. The other twelve classes are older, so compare their numbers with what you see in the game.",
+      },
+      baris: [
+        { nama: "Warlock", kelas: "warlock", id: "Class dasar baru, langsung bisa dimainkan. Ia memakai bayangan untuk bertahan dan chant untuk mengutuk musuh.", en: "A new base class you can play right away. It uses shadows to survive and chants to curse enemies." },
+        { nama: "Occultist", kelas: "occultist", id: "Subclass Warlock. Beli The Sealed Summons di Runekeeper, lalu cari Sealed Level di Hollow Below.", en: "The Warlock's subclass. Buy The Sealed Summons at the Runekeeper, then find the Sealed Level in the Hollow Below." },
+        { nama: "Visionary", kelas: "visionary", id: "Subclass Bard. Beli The Painted Summons di Runekeeper, lalu cari Painted House di Grimwood.", en: "The Bard's subclass. Buy The Painted Summons at the Runekeeper, then find the Painted House in Grimwood." },
+        { nama: "Gravewarden", kelas: "gravewarden", id: "Subclass Wizard yang menggantikan Soulwarden. Pemilik Soulwarden menyimpan level-nya, dan Rune untuk oath serta heirloom-nya dikembalikan.", en: "The Wizard subclass that replaces the Soulwarden. Soulwarden owners kept their level, and the Runes for its oaths and heirlooms were refunded." },
+        {
+          nama: { id: "Aturan stat yang baru", en: "The new stat rules" },
+          id: "Setiap skill sekarang punya satu stat utama. Stat lain tetap menguatkannya, tapi setengahnya saja.",
+          en: "Every move now scales with one main stat. Your other stats still boost it, but at half their rate.",
+          butir: {
+            id: ["Strength: damage 3% → 3,25% per poin, dan crit damage 1% → 0,75%.", "Dexterity: damage 2,25% → 2,75%, crit chance 0,3% → 0,5%, ditambah 0,5% crit damage. Dex tidak lagi menambah initiative.", "Faith: tiap poin membuat buff dan debuff-mu 0,5% lebih kuat.", "15 dan 35 poin di satu stat masing-masing membuka satu passive. Poin dari skill tree ikut dihitung.", "Sebagian skill Paladin dan Stormslinger memakai dua stat.", "Ranger, Rogue, Mistwalker, dan Stormslinger sekarang class Dex. Kalau build lamamu mengisi Str, pindahkan poin itu ke Dex."],
+            en: ["Strength: damage 3% → 3.25% per point, and crit damage 1% → 0.75%.", "Dexterity: damage 2.25% → 2.75%, crit chance 0.3% → 0.5%, plus a new 0.5% crit damage. Dex no longer adds initiative.", "Faith: each point makes your buffs and debuffs 0.5% stronger.", "15 and 35 points in a stat each unlock a passive. Points from the skill tree count.", "Some Paladin and Stormslinger moves scale with two stats.", "The Ranger, Rogue, Mistwalker and Stormslinger are Dex classes now. If your old build put points into Str, move them to Dex."],
+          },
+          foto: kartuStat,
+        },
+        { nama: { id: "Faith dan heal", en: "Faith and healing" }, id: "Faith healing 2% → 2,4% per poin. Heal dengan jumlah tetap dari skill tree, Oath, boon, dan gear sekarang ikut naik dengan Faith. Heal dari ras tidak.", en: "Faith healing 2% → 2.4% per point. Set-amount heals from skill trees, Oaths, boons and gear now grow with Faith. Race heals do not." },
+        { nama: "Dread Ward", id: "Sekarang cuma memotong Mark, Witchburn, dan Bleed jadi separuh. Dulu semuanya dihapus.", en: "It now only halves Marks, Witchburn and Bleed. It used to clear them." },
+        {
+          nama: { id: "Dread affix dan boon", en: "Dread affixes and boons" },
+          id: "Dua affix sudah diganti, dan tiga boon bekerja dengan cara baru.",
+          en: "Two affixes were replaced, and three boons work in a new way.",
+          butir: {
+            id: ["Padded menggantikan Tithing.", "Vengeful yang baru menggantikan Shrouded. Vengeful yang lama sekarang bernama Grudge.", "Battle Rhythm: dulu 1/2/3 mana per putaran, sekarang setiap putaran ketiga memberi 25/50/75% damage lebih besar.", "Whirling Edge: crit tidak lagi mengembalikan 3 mana. Tiap putaran yang crit memberi +5% crit damage untuk Whirlwind itu, sampai +30%.", "Killing Edge: 3 mana cuma di crit pertama tiap skill, dulu di setiap crit."],
+            en: ["Padded replaces Tithing.", "A new Vengeful replaces Shrouded. The old Vengeful is now called Grudge.", "Battle Rhythm: it was 1/2/3 mana per spin, now every third spin deals 25/50/75% more damage.", "Whirling Edge: crits no longer refund 3 mana. Each spin that crits gives +5% crit damage for that Whirlwind, up to +30%.", "Killing Edge: 3 mana only on the first crit of each skill, it used to be on every crit."],
+          },
+        },
+        { nama: { id: "Ras", en: "Races" }, id: "Dua ras Epic baru: Dustwing dengan 5 varian dan Masquerader dengan 3 varian.", en: "Two new Epic races: Dustwing with 5 variants and Masquerader with 3 variants." },
+        {
+          nama: { id: "Revenant yang baru", en: "The new Revenant" },
+          id: "Tampilan dan kit-nya diganti. Kedua varian yang kami lihat punya Stolen Life: 20% damage-mu disimpan, sampai 30% max HP, dan kosong lagi sesudah tiap fight. Isi kartunya:",
+          en: "New looks and a new kit. Both variants we have seen have Stolen Life: 20% of the damage you deal is stored, up to 30% of your max health, and it empties after each fight. From the cards:",
+          butir: {
+            id: [
+              "Experiment: simpanannya bernama Charge. Skill Discharge menghabiskannya untuk memukul semua musuh sebesar Charge-mu, dengan peluang 50% memberi Shocked.",
+              "Experiment: sekali per zone, pukulan mematikan menyisakan 15% HP ditambah Charge-mu. Selama Charge penuh, kamu menerima 8% lebih sedikit damage.",
+              "Vengeful: sekali per zone kamu bangkit dengan 1 HP dan tidak bisa mati selama 2 turn. Damage-mu naik 20% sampai 50% sesuai isi simpanannya.",
+              "Vengeful: bunuh musuh dalam 2 turn itu untuk sembuh. Kalau tidak, kamu mati. Selama simpanannya penuh, damage-mu naik 12%.",
+              "Kartunya menulis ras ini cocok untuk Warrior dan Brawler.",
+            ],
+            en: [
+              "Experiment: the store is called Charge. The Discharge move spends it to hit every enemy for the amount of your Charge, with a 50% chance to leave them Shocked.",
+              "Experiment: once per zone, a lethal hit leaves you at 15% health plus your Charge. While your Charge is full you take 8% less damage.",
+              "Vengeful: once per zone you come back with 1 health and can't die for 2 turns. Your damage goes up by 20% to 50%, depending on how much you stored.",
+              "Vengeful: kill something within those 2 turns to heal. If you don't, you die. While the store is full you deal 12% more damage.",
+              "The card says this race favours the Warrior and the Brawler.",
+            ],
+          },
+        },
+        {
+          nama: { id: "Boss dan encounter", en: "Bosses and encounters" },
+          id: "Banyak pertarungan dibuat ulang, jadi tips boss lama di panduan ini bisa sudah tidak cocok.",
+          en: "Many fights were remade, so older boss tips in this guide may no longer fit.",
+          butir: {
+            id: ["Arachnid Matriarch: gua dan pertarungan baru, dengan enam drop.", "The Undercoil dan Magister Vael: ada fase Black Sun, di mana satu hero membawa satu-satunya cahaya.", "The Saintsmire dan the Knell: map, gather, dan pertarungan baru.", "The Red Cairn: arena dan kru baru, dan Hrolf sekarang boss penuh.", "The Pale Hedge dibuat ulang dengan Lost Fencers, dan The Troll's Toll dibuat ulang dari nol.", "Wounded Elk: pertarungan baru.", "Barrow King: dihapus dan diganti boss yang sama sekali baru."],
+            en: ["Arachnid Matriarch: a new cave and fight, with six drops.", "The Undercoil and Magister Vael: a new Black Sun phase where one hero carries the only light.", "The Saintsmire and the Knell: a new map, gather and boss fight.", "The Red Cairn: a new arena and crew, and Hrolf is now a full boss.", "The Pale Hedge was remade with Lost Fencers, and The Troll's Toll was redone from scratch.", "Wounded Elk: a new fight.", "Barrow King: removed and replaced with an entirely new boss."],
+          },
+        },
+        { nama: { id: "Fitur lain", en: "Other features" }, id: "Fishing dirombak total. Stewpot berisi 84 makanan yang efeknya bertahan sepanjang satu zone. Arachnophobia mode mengubah laba-laba jadi bebek.", en: "Fishing was reworked entirely. The Stewpot has 84 meals that last the whole zone. Arachnophobia mode turns spiders into ducks." },
+      ],
+    },
+    {
       judul: { id: "Stat yang disarankan per class", en: "Recommended stats for each class" },
       ket: {
-        id: "Versi singkatnya, dari build pemain di channel builds Discord resminya. Build lengkap dan nama penulisnya ada di halaman tiap class. Rasio 2:1 berarti dua poin ke stat pertama untuk setiap satu poin ke stat kedua. Sejak 16 Desember, Con di atas 20 menambah HP lebih sedikit, sedangkan sebagian build ini lebih tua dari itu.",
-        en: "The short version, from player builds in the official Discord's builds channel. The full build and its author are on the page for each class. A 2:1 ratio means two points in the first stat for every point in the second. Since 16 December, Con above 20 adds less health, and some of these builds are older than that.",
+        id: "Versi singkatnya, dari build pemain di channel builds Discord resminya. Build lengkap dan nama penulisnya ada di halaman tiap class. Rasio 2:1 berarti dua poin ke stat pertama untuk setiap satu poin ke stat kedua. Sejak 16 Desember, Con di atas 20 menambah HP lebih sedikit, sedangkan sebagian build ini lebih tua dari itu. Keempat class dari New Beginnings sudah mengikuti aturan stat yang baru. Begitu juga Rogue, Mistwalker, Ranger, dan Stormslinger. Class lain ditulis sebelum itu.",
+        en: "The short version, from player builds in the official Discord's builds channel. The full build and its author are on the page for each class. A 2:1 ratio means two points in the first stat for every point in the second. Since 16 December, Con above 20 adds less health, and some of these builds are older than that. The four classes from New Beginnings already follow the new stat rules. So do the Rogue, Mistwalker, Ranger and Stormslinger. The other classes were written before them.",
       },
       baris: [
         { nama: "Warrior", kelas: "warrior", id: "9-12 Con dulu, lalu 2:1 Str dan Con. Mulai Dread 60, 1:1.", en: "9 to 12 Con first, then 2:1 Str and Con. From Dread 60, 1:1." },
-        { nama: "Rogue", kelas: "rogue", id: "10 Dex, lalu 2:1 Str dan Con sampai 120-130 HP, sisanya Str.", en: "10 Dex, then 2:1 Str and Con until 120 to 130 HP, the rest into Str." },
-        { nama: "Mistwalker", kelas: "mistwalker", id: "Solo 20 Con, lalu 2:1 Con dan Str. Untuk damage atau party 6-10 Dex, lalu 2:1 Str dan Con.", en: "Solo 20 Con, then 2:1 Con and Str. For damage or a party 6 to 10 Dex, then 2:1 Str and Con." },
+        { nama: "Rogue", kelas: "rogue", id: "2:1 Dex dan Con. Sejak update ini Str tidak lagi dipakai.", en: "2:1 Dex and Con. Since this update Str is no longer used." },
+        { nama: "Mistwalker", kelas: "mistwalker", id: "15 Con, 15 Dex, lalu 2:1 Con dan Dex di Dread tinggi, atau kebalikannya di Dread rendah.", en: "15 Con, 15 Dex, then 2:1 Con and Dex at high Dread, or the reverse at low Dread." },
         { nama: "Berserker", kelas: "berserker", id: "Solo 2:1 Str dan Con di hutan, lalu semuanya Con di Hollow. Party dengan Priest atau Paladin, 10:1 Str dan Con.", en: "Solo 2:1 Str and Con in the forest, then everything into Con in the Hollow. In a party with a Priest or Paladin, 10:1 Str and Con." },
         { nama: "Paladin", kelas: "paladin", id: "Tank 10 Faith dengan Priest atau 15 tanpa Priest, sisanya Con. DPS solo di Dread tinggi: 35 Con, lalu Faith.", en: "Tank 10 Faith with a Priest or 15 without one, the rest into Con. Solo DPS at high Dread: 35 Con, then Faith." },
-        { nama: "Ranger", kelas: "ranger", id: "Party 2:1 Str dan Con, solo 2:1 Con dan Str. Jangan isi Dex.", en: "In a party 2:1 Str and Con, solo 2:1 Con and Str. No Dex." },
-        { nama: "Stormslinger", kelas: "stormslinger", id: "Fisik: 10 Dex, lalu 2:1 Con dan Str sampai 18-20 Con, sisanya Str. Hybrid: 10 Dex, lalu 3 Str, 1 Con, 2 Int, berulang.", en: "Physical: 10 Dex, then 2:1 Con and Str until 18 to 20 Con, the rest into Str. Hybrid: 10 Dex, then 3 Str, 1 Con, 2 Int, repeated." },
+        { nama: "Ranger", kelas: "ranger", id: "Party 2:1 Dex dan Con, solo 2:1 Con dan Dex. Dex menggantikan Str sejak update ini.", en: "In a party 2:1 Dex and Con, solo 2:1 Con and Dex. Dex replaced Str with this update." },
+        { nama: "Stormslinger", kelas: "stormslinger", id: "Physical: 15-20 Con, sisanya Dex. Hybrid: 10 Dex, lalu 3 Dex, 1 Con, 2 Int, berulang. Dex menggantikan Str sejak update ini.", en: "Physical: 15 to 20 Con, the rest into Dex. Hybrid: 10 Dex, then 3 Dex, 1 Con, 2 Int, repeated. Dex replaced Str with this update." },
         { nama: "Wizard", kelas: "wizard", id: "Int sampai 100 mana, 15 Con, 10 Dex, lalu 2:1 Int dan Con.", en: "Int until 100 mana, 15 Con, 10 Dex, then 2:1 Int and Con." },
-        { nama: "Soulwarden", kelas: "soulwarden", id: "2:1 Con dan Int sampai sekitar 30 Con, sisanya Int.", en: "2:1 Con and Int until about 30 Con, the rest into Int." },
+        { nama: "Gravewarden", kelas: "gravewarden", id: "15 Int dulu, lalu 2:1 Int dan Con. Untuk build burst, penulis panduannya sekarang memakai 2:1 Con dan Int.", en: "15 Int first, then 2:1 Int and Con. For the burst build, the guide's author now runs 2:1 Con and Int." },
         { nama: "Priest", kelas: "priest", id: "Healer 20 Faith, lalu 20 Con, sisanya Faith. DPS 9 atau 19 Con, lalu hanya Faith.", en: "Healer 20 Faith, then 20 Con, the rest into Faith. DPS 9 or 19 Con, then only Faith." },
         { nama: "Bard", kelas: "bard", id: "Con dan Int seimbang, 1:1. Kejar 20 Int dulu.", en: "Con and Int evenly, 1:1. Reach 20 Int first." },
+        { nama: "Visionary", kelas: "visionary", id: "Belum ada angka pasti. Con lebih banyak dari biasanya, sisanya ke Int, yang menguatkan ward, heal, dan damage, kata seorang tester.", en: "No firm numbers yet. More Con than usual, the rest into Int, which strengthens wards, heals and damage, says one tester." },
+        { nama: "Warlock", kelas: "warlock", id: "2:1 Faith dan Con. Seorang pemain membaliknya mulai Dread 50.", en: "2:1 Faith and Con. One player flips it from Dread 50 on." },
+        { nama: "Occultist", kelas: "occultist", id: "Belum teruji. Mulai dari 2:1 Faith dan Con seperti Warlock.", en: "Not tested yet. Start from 2:1 Faith and Con, like the Warlock." },
         { nama: "Brawler", kelas: "brawler", id: "2:1 Str dan Con sampai sekitar 12 Con, sisanya Str. Solo 2:1 Con dan Str.", en: "2:1 Str and Con until about 12 Con, the rest into Str. Solo 2:1 Con and Str." },
         { nama: "Devourer", kelas: "devourer", id: "Di hutan 2:1 Str dan Con, di Hollow 2:1 Con dan Str. Tanpa Faith.", en: "In the forest 2:1 Str and Con, in the Hollow 2:1 Con and Str. No Faith." },
       ],
@@ -128,7 +212,7 @@ export default {
       judul: { id: "Ras yang paling sering disarankan", en: "Most recommended races" },
       ket: { id: "Dihitung dari 22 build yang ditulis sebelum Christmas Update, ditambah saran dari utas yang lebih baru. Beberapa penulis bilang ras tidak terlalu berpengaruh sampai Dread tinggi.", en: "Counted across 22 builds written before the Christmas Update, plus advice from newer threads. Several authors say race matters little until high Dread." },
       baris: [
-        { nama: "Kitsune", id: "11 build. Punya skill penyembuh dan pengurang damage, jadi cocok untuk hampir semua class. Tidak cocok untuk Soulwarden. Sejak Christmas Update, Moon Veil menyembuhkan 5% max HP dan tidak bisa diperkuat lagi.", en: "11 builds. It brings a heal and damage reduction, so it suits almost every class. It does not work with Soulwarden. Since the Christmas Update, Moon Veil heals 5% of max health and nothing can boost it anymore." },
+        { nama: "Kitsune", id: "11 build. Punya skill penyembuh dan pengurang damage, jadi cocok untuk hampir semua class. Sejak Christmas Update, Moon Veil menyembuhkan 5% max HP dan tidak bisa diperkuat lagi.", en: "11 builds. It brings a heal and damage reduction, so it suits almost every class. Since the Christmas Update, Moon Veil heals 5% of max health and nothing can boost it anymore." },
         { nama: "Hellsworn", id: "8 build, terutama untuk class penyerang: Berserker, Ranger, Rogue, Stormslinger, dan Warrior.", en: "8 builds, mostly for attackers: Berserker, Ranger, Rogue, Stormslinger and Warrior." },
         { nama: "Runemend", id: "5 build. Varian Runeborn yang menyembuhkan party 3% max HP dan membuat buff-mu 10% lebih kuat. Dipilih Priest, Paladin, dan Bard.", en: "5 builds. A Runeborn variant that heals the party for 3% of max health and makes your buffs 10% stronger. Picked by Priest, Paladin and Bard." },
         { nama: "Corvin", id: "5 build, untuk Rogue, Ranger, Mistwalker, dan Stormslinger. Varian Goose paling sering disebut.", en: "5 builds, for Rogue, Ranger, Mistwalker and Stormslinger. The Goose variant is named most." },
@@ -159,7 +243,7 @@ export default {
         { nama: "Encore", id: "Legendary, 8 build. Masuk daftar teratas Wizard, Priest, Paladin, dan Stormslinger.", en: "Legendary, 8 builds. A top pick for Wizard, Priest, Paladin and Stormslinger." },
         { nama: "Wicked Edge", id: "Common, 6 build. Menambah crit damage.", en: "Common, 6 builds. Adds crit damage." },
         { nama: "Opportunist, Riptide, Blightcaller", id: "Rare, masing-masing 5 build. Menurut zutokaka tambahan damage-nya 15%, 15%, dan 10%.", en: "Rare, 5 builds each. According to zutokaka they add 15%, 15% and 10% damage." },
-        { nama: "Font of Life", id: "Legendary, 5 build, semuanya Priest atau Paladin. Sejak Christmas Update, 30% overhealing dialirkan ke teman yang paling terluka. Sebelumnya boon ini menambah penyembuhan dan ward 25%.", en: "Legendary, 5 builds, all Priest or Paladin. Since the Christmas Update, 30% of overhealing goes to your most wounded ally. Before that, it added 25% to healing and wards." },
+        { nama: "Font of Life", id: "Legendary, dulu di 5 build, semuanya Priest atau Paladin. Sejak New Beginnings boon ini sudah tidak ada, kata pemain. Sebelumnya 30% overhealing dialirkan ke teman yang paling terluka.", en: "Legendary, used to be in 5 builds, all Priest or Paladin. Players say it is gone since New Beginnings. Before that, 30% of overhealing went to your most wounded ally." },
         { nama: "Oath of Blood", id: "Oath Shrine, 5 build. Dulu menukar HP dengan mana. Sejak Christmas Update, tiap kill mengembalikan 15% max mana, tapi Focus memberi 25% lebih sedikit.", en: "Oath Shrine, 5 builds. It used to pay health for mana. Since the Christmas Update, kills restore 15% of your max mana, but Focus gives 25% less." },
         { nama: { id: "Boon khusus Hollow", en: "Boons only in the Hollow" }, id: "Outmatched memberi +2%, +4%, atau +6% damage untuk tiap level target di atas level run-mu, sampai 3 level. Prospector's Pick memberi +10%, +20%, atau +30% damage ke musuh yang Warded, Shelled, atau sedang Guard. Dua-duanya Common dan cuma muncul di Hollow.", en: "Outmatched gives +2%, +4% or +6% damage for each level the target is above your run level, up to 3 levels. Prospector's Pick gives +10%, +20% or +30% damage to enemies that are Warded, Shelled or Guarding. Both are Common and only show up in the Hollow.", foto: [g("boon-outmatched", "Outmatched di Reliquary", "Outmatched in the Reliquary"), g("boon-prospectors-pick", "Prospector's Pick di Reliquary", "Prospector's Pick in the Reliquary")] },
       ],
@@ -203,8 +287,8 @@ export default {
   lain: [
     {
       soal: "kode",
-      id: ["Berapa lama kodenya berlaku", "8KLIKES dan 12KLIKES cuma 3 hari, 16KLIKES, 20KLIKES, 25KLIKES, dan 1MVISITS 4 hari, 35KLIKES dan 50KLIKES 7 hari, dan SMALLFIX habis dalam 2 jam. RELEASE, HOTFIX1, 5KLIKES, GRIMSMAS, Christmas, dan 20kccubonus diumumkan tanpa batas waktu."],
-      en: ["How long codes last", "8KLIKES and 12KLIKES lasted only 3 days, 16KLIKES, 20KLIKES, 25KLIKES and 1MVISITS 4 days, 35KLIKES and 50KLIKES last 7 days, and SMALLFIX was gone after 2 hours. RELEASE, HOTFIX1, 5KLIKES, GRIMSMAS, Christmas and 20kccubonus were announced without an end date."],
+      id: ["Berapa lama kodenya berlaku", "8KLIKES dan 12KLIKES cuma 3 hari, 16KLIKES, 20KLIKES, 25KLIKES, dan 1MVISITS 4 hari, 35KLIKES, 50KLIKES, dan NEWBEGINNINGS 7 hari, SORRYFORPING 12 jam, dan SMALLFIX habis dalam 2 jam. NEWBEGINNINGS berakhir 8 Januari sekitar 05.14 WIB. RELEASE, HOTFIX1, 5KLIKES, GRIMSMAS, Christmas, 20kccubonus, dan NewYears diumumkan tanpa batas waktu."],
+      en: ["How long codes last", "8KLIKES and 12KLIKES lasted only 3 days, 16KLIKES, 20KLIKES, 25KLIKES and 1MVISITS 4 days, 35KLIKES, 50KLIKES and NEWBEGINNINGS last 7 days, SORRYFORPING lasted 12 hours, and SMALLFIX was gone after 2 hours. NEWBEGINNINGS ends on 7 January at about 22:14 UTC. RELEASE, HOTFIX1, 5KLIKES, GRIMSMAS, Christmas, 20kccubonus and NewYears were announced without an end date."],
     },
     {
       soal: "kode",
@@ -266,7 +350,9 @@ export default {
       { nama: "Bard build", kelas: ["bard"], oleh: "ire7687", waktu: "2026-12", url: "https://discord.com/channels/1487106852025270385/1582567032652832818", id: "Bard support untuk party dengan Paladin", en: "support Bard for a party with a Paladin" },
       { nama: "DPS Priest", kelas: ["priest"], oleh: "otoerqotoroyo", waktu: "2026-12", url: "https://discord.com/channels/1487106852025270385/1582674624557228072", id: "Priest yang menyerang tapi tetap bisa menyembuhkan", en: "an attacking Priest that can still heal" },
       { nama: "Healing Priest", kelas: ["priest"], oleh: "girolon", waktu: "2026-12", url: "https://discord.com/channels/1487106852025270385/1577403650098073752", id: "Priest penyembuh, dengan urutan boon dan gear", en: "healing Priest with boon and gear order" },
-      { nama: "Soulwarden 101", kelas: ["soulwarden"], oleh: "sailzers", waktu: "2026-12", url: "https://discord.com/channels/1487106852025270385/1579107100280496208", id: "Soulwarden yang memakai ult di turn pertama", en: "Soulwarden that uses its ult on turn one" },
+      { nama: "warlock 2027", kelas: ["warlock", "occultist"], oleh: "kkinouee", waktu: "2026-12", url: "https://discord.com/channels/1487106852025270385/1588335201371562195", id: "Warlock solo dengan bayangan, skill tree dan kesembilan oath-nya", en: "a solo shadow Warlock with its skill tree and all nine oaths" },
+      { nama: "The vision for visionary.", kelas: ["visionary"], oleh: "Humphrey", waktu: "2026-12", url: "https://discord.com/channels/1487106852025270385/1588338924374331633", id: "Visionary hybrid, dari pemain yang mencobanya sebelum rilis", en: "a hybrid Visionary by a player who tried it before release" },
+      { nama: "Gravewarden 101", kelas: ["gravewarden"], oleh: "NAVlGATOR", waktu: "2026-12", url: "https://discord.com/channels/1487106852025270385/1588342634416570568", id: "semua knight dan general Gravewarden, dengan urutan skill tree", en: "every Gravewarden knight and general, with a skill tree order" },
       { nama: "Berserker 102", kelas: ["berserker"], oleh: "kapk77", waktu: "2026-12", url: "https://discord.com/channels/1487106852025270385/1579698371436879943", id: "Berserker solo dan party", en: "solo and party Berserker" },
       { nama: "Party Berserker", kelas: ["berserker"], oleh: "M4NRR", waktu: "2026-12", url: "https://discord.com/channels/1487106852025270385/1583114300011053056", id: "Berserker semua Str yang bergantung pada Priest", en: "an all-Str Berserker that relies on a Priest" },
       { nama: "Rogue guide", kelas: ["rogue"], oleh: "Aleccx07", waktu: "2026-11", url: "https://discord.com/channels/1487106852025270385/1576292783906619472", id: "Rogue crit, dengan gear dari Forest sampai Hollow", en: "crit Rogue with gear from the Forest to the Hollow" },
@@ -287,6 +373,20 @@ export default {
     en: ["Summarised from the announcements on the", "official Grimwilds Discord"],
   },
   update: [
+    { waktu: "2027-01-01T02:37:06Z", diumumkan: "2027-01-01T02:35:14Z", kode: [], url: "https://discord.com/channels/1487106852025270385/1581342366084767794/1588385081326829780",
+      id: ["General Grave Warden dan heal diperkuat", "Patch beberapa jam sesudah New Beginnings. Kodenya NewYears, tanpa batas waktu."],
+      en: ["Stronger Grave Warden generals and healing", "A patch a few hours after New Beginnings. The code is NewYears, with no end date."],
+      rincian: {
+        id: ["Grave Warden: general bertahan 5 turn, dulu 3, dan punya tempat sendiri, jadi kamu bisa memanggil 2 knight lagi", "Order Burst: akhiri general lebih awal untuk satu pukulan besar, sampai 40 damage", "Black King: Lift gratis, dulu 5 mana, dan jatuhan dari ketinggian penuh selalu crit", "The Prince: Skewer 6 → 18 dan Impale 8 → 26", "Pale Queen: Soul Glaive 5 → 16, dan Pale Blessing menambah damage tim 30%, dulu 20%", "Knight: Execution sekarang berlaku mulai 50% HP, dulu 30%", "Visionary: armor sendiri, yaitu set Woad, Ochre, Azurite, dan Cinnabar", "Occultist: Othrak's Arm, Issith's Tail, dan Noum's Tendrils 15 → 10 mana, The Reaver 40 → 30 mana", "Faith healing: 2% → 2,4% per poin, dan heal berjumlah tetap ikut naik dengan Faith", "Paladin: heal Consecrate 3,5% → 4,5% per turn, Oath of Arms 6% → 7,5%, Final Judgement 6% → 8%", "Priest: heal Mend 20% → 23%, Dawnbreak 2,5% → 3,5% per turn, Condemn (Mercy) 2% → 3%", "Dread Ward: Bleed cuma dipotong separuh, tidak lagi dihapus", "Snake Dread 45: matahari tidak lagi muncul sesudah semua batunya habis", "Painted House: party tidak lagi terjebak di ruang kanvas putih", "Fishing di lobby: sekarang jalan di HP"],
+        en: ["Grave Warden: generals stay 5 turns, up from 3, and have their own spot, so you can raise 2 more knights", "Burst order: end a general's stay early for one big hit, up to 40 damage", "Black King: Lift is free, down from 5 mana, and a drop from full height always crits", "The Prince: Skewer 6 → 18 and Impale 8 → 26", "Pale Queen: Soul Glaive 5 → 16, and Pale Blessing adds 30% party damage, up from 20%", "Knights: Execution now works from 50% health, up from 30%", "Visionary: its own armor, the Woad, Ochre, Azurite and Cinnabar sets", "Occultist: Othrak's Arm, Issith's Tail and Noum's Tendrils 15 → 10 mana, The Reaver 40 → 30 mana", "Faith healing: 2% → 2.4% per point, and set-amount heals now grow with Faith", "Paladin: Consecrate heal 3.5% → 4.5% per turn, Oath of Arms 6% → 7.5%, Final Judgement 6% → 8%", "Priest: Mend heal 20% → 23%, Dawnbreak 2.5% → 3.5% per turn, Condemn (Mercy) 2% → 3%", "Dread Ward: only halves Bleed stacks instead of clearing them", "Snake Dread 45: the sun no longer comes out once every stone is gone", "Painted House: no longer leaves your party stuck in the white canvas room", "Fishing in the lobby: now works on phones"],
+      } },
+    { waktu: "2026-12-31T22:14:28Z", besar: true, kode: [], url: "https://discord.com/channels/1487106852025270385/1581342366084767794/1588319458236301429",
+      id: ["New Beginnings", "Tiga class baru, Soulwarden menjadi Grave Warden, dua ras baru, banyak boss yang dibuat ulang, dan aturan stat yang baru. Kodenya NEWBEGINNINGS, berlaku 1 minggu."],
+      en: ["New Beginnings", "Three new classes, the Soulwarden becomes the Grave Warden, two new races, many remade bosses and new stat rules. The code is NEWBEGINNINGS, which lasts 1 week."],
+      rincian: {
+        id: ["Class: Warlock, Occultist, dan Visionary baru, dan Grave Warden menggantikan Soulwarden", "Ras: Dustwing dengan 5 varian, Masquerader dengan 3 varian, dan Revenant dirombak", "Arachnid Matriarch: gua dan pertarungan baru, dengan enam drop", "Barrow King: dihapus dan diganti boss yang sama sekali baru", "The Undercoil dan Magister Vael: fase Black Sun yang baru", "The Saintsmire dan the Knell: map, gather, dan boss fight baru", "The Red Cairn: arena baru, dan Hrolf jadi boss penuh", "The Pale Hedge dan The Troll's Toll: dibuat ulang", "Hollow Below: hampir semua makhluknya punya model dan pertarungan baru", "Stat point: dirombak, dan 15 serta 35 poin di satu stat membuka passive", "Dread affix: Padded menggantikan Tithing, dan Vengeful yang baru menggantikan Shrouded", "Dread Ward: memotong Mark dan Witchburn jadi separuh, tidak lagi menghapusnya", "Gear: senjata, armor, dan gear craft untuk Warlock dan Occultist, dan brush baru untuk Visionary", "Runekeeper: The Sealed Summons membuka jalan ke Occultist, The Painted Summons ke Visionary", "Model baru: Murkwyrm, Thornseer, Chasmjaw, Hollow Mimic, Lockjaw, Blood Moon Wolf, dan Peanut", "Mercenary: bermain lebih pintar, termasuk kapan harus menghidupkan teman", "Stewpot: 84 makanan yang bertahan sepanjang zone", "Fishing: dirombak total", "Arachnophobia mode: laba-laba jadi bebek", "Leader mode: pemimpin bisa menyerahkan perannya di camp", "Shop: dua bundle baru bertema update ini"],
+        en: ["Classes: new Warlock, Occultist and Visionary, and the Grave Warden replaces the Soulwarden", "Races: Dustwing with 5 variants, Masquerader with 3 variants, and a reworked Revenant", "Arachnid Matriarch: a new cave and a new fight, with six drops", "Barrow King: removed and replaced with an entirely new boss", "The Undercoil and Magister Vael: a new Black Sun phase", "The Saintsmire and the Knell: a new map, gather and boss fight", "The Red Cairn: a new arena, and Hrolf is now a full boss", "The Pale Hedge and The Troll's Toll: remade", "Hollow Below: nearly every creature has a new model and a new fight", "Stat points: reworked, and 15 and 35 points in a stat each unlock a passive", "Dread affixes: Padded replaces Tithing, and a new Vengeful replaces Shrouded", "Dread Ward: halves Marks and Witchburn instead of clearing them", "Gear: weapons, armor and craftable gear for the Warlock and Occultist, and new brushes for the Visionary", "Runekeeper: The Sealed Summons leads to the Occultist, The Painted Summons to the Visionary", "New models: Murkwyrm, Thornseer, Chasmjaw, Hollow Mimic, Lockjaw, Blood Moon Wolf and Peanut", "Mercenaries: play smarter, including when to revive", "Stewpot: 84 meals that last the whole zone", "Fishing: reworked entirely", "Arachnophobia mode: turns spiders into ducks", "Leader mode: the leader can hand the lead to someone else at camp", "Shop: two new bundles themed on this update"],
+      } },
     { waktu: "2026-12-27T21:04:30Z", diumumkan: "2026-12-27T21:51:39Z", kode: [], url: "https://discord.com/channels/1487106852025270385/1586843144534757611/1586852299064737802",
       id: ["Polling gaya monster baru dan bocoran Zone 3", "Developer bertanya apakah monsternya boleh ganti gaya, dari kotak-kotak ke model yang lebih halus. Zone 3 mulai dikerjakan beberapa minggu sebelumnya dengan gaya baru itu, dan modelnya belum final."],
       en: ["New mob style poll and a first look at Zone 3", "The developer asked players whether mobs can move from the blocky look to smoother models. Work on Zone 3 started a couple of weeks earlier in that new style, and none of the models are final."],

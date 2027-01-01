@@ -168,22 +168,22 @@ export const devourer = {
     },
     {
       nama: t("Stat", "Stats"),
-      id: "Damage-mu cuma dari Str, tapi Hexflame membakar HP-mu sendiri. Jadi jumlah Con tergantung siapa yang menyembuhkanmu.",
-      en: "Your damage comes from Str alone, but Hexflame burns your own health. So how much Con you need depends on who heals you.",
+      id: "Damage-mu terutama dari Str, tapi Hexflame membakar HP-mu sendiri. Jadi jumlah Con tergantung siapa yang menyembuhkanmu.",
+      en: "Your damage comes mostly from Str, but Hexflame burns your own health. So how much Con you need depends on who heals you.",
       butir: {
         id: [
           "Aman: di hutan 2 Str untuk setiap 1 Con. Di Hollow dibalik, 1 Str untuk setiap 2 Con.",
           "Selalu dengan Priest: 10 Con, sisanya Str.",
           "Paling agresif: 5 Str untuk setiap 1 Con. Seorang pemain menamatkan Dread 50 di party begini, dengan 198 HP. Pemain itu tidak menyarankannya untuk solo atau Dread 84.",
           "Inferno: tambahkan sekitar 10 Dex supaya apinya lebih sering crit, tapi baru sesudah kamu punya Oath of the Ember (Dread 40). Sebelum itu apinya tidak bisa crit.",
-          "Jangan isi Faith sama sekali. Sesudah rework, class ini tidak memakainya lagi.",
+          "Jangan dahulukan Faith. Stat utama class ini Str, dan stat lain cuma dihitung setengahnya.",
         ],
         en: [
           "Safe: 2 Str for every 1 Con in the forest. In the Hollow, reverse it to 1 Str for every 2 Con.",
           "Always with a Priest: 10 Con, the rest into Str.",
           "Most aggressive: 5 Str for every 1 Con. One player cleared Dread 50 in a party this way, with 198 health. They don't recommend it for solo or Dread 84.",
           "Inferno: add about 10 Dex so the fire crits more often, but only once you have Oath of the Ember (Dread 40). Before that the fire can't crit.",
-          "Put nothing into Faith. Since the rework, the class no longer uses it.",
+          "Don't put Faith first. This class's main stat is Str, and other stats only count at half rate.",
         ],
       },
     },
@@ -269,7 +269,7 @@ export const devourer = {
           "Drain Touch (Rare) kalau solo atau belum punya lifesteal.",
           "Relic: Spreading Hex.",
           "Legendary: pertama Free Hexcraft, yang membuat Pyre Sweep dan Witchbrand gratis selama Hexflame. Pemain sering menyebutnya Free Hexmancy. Lalu Undying Pyre supaya kamu tidak mati oleh api sendiri, dan Encore untuk satu skill gratis di awal fight.",
-          "Yang dibakar: boon penyembuh teman seperti Font of Life, dan apa pun yang cuma memperkuat Devour the Flame.",
+          "Yang dibakar: boon penyembuh teman, dan apa pun yang cuma memperkuat Devour the Flame.",
         ],
         en: [
           "Common: Tinder up to rank 3 first, then Kindler's Grip (Great Kindling +10% per rank, up to +30%), Sawtooth, Warmed Up. Slow Burn for Inferno.",
@@ -278,7 +278,7 @@ export const devourer = {
           "Drain Touch (Rare) when solo or without lifesteal.",
           "Relic: Spreading Hex.",
           "Legendary: first Free Hexcraft, which makes Pyre Sweep and Witchbrand free during Hexflame. Players often call it Free Hexmancy. Then Undying Pyre so your own fire doesn't kill you, and Encore for one free skill at the start of a fight.",
-          "Burn these: boons that heal allies, such as Font of Life, and anything that only improves Devour the Flame.",
+          "Burn these: boons that heal allies, and anything that only improves Devour the Flame.",
         ],
       },
       foto: [
@@ -414,14 +414,14 @@ export const devourer = {
         id: [
           "Menekan Devour the Flame di tengah fight tanpa Undying Pyre. Hexflame padam dan stack-mu habis.",
           "Memakai Great Kindling waktu stack belum penuh.",
-          "Menahan stack terlalu lama. Mulai sekitar Dread 50, boss memasang ward di kisaran 66% dan 33% HP yang menghapus semua Witchburn. Pakai Great Kindling tepat sebelum itu. Sampai 26 Desember belum ada yang menemukan cara mencegahnya.",
+          "Menahan stack terlalu lama. Mulai sekitar Dread 50, boss memasang ward di kisaran 66% dan 33% HP yang sejak New Beginnings memotong Witchburn jadi separuh. Dulu semuanya dihapus. Pakai Great Kindling tepat sebelum itu.",
           "Bermain sebagai tank atau healer. Build lama itu jauh lebih lemah sesudah rework, dan cuma sedikit boon yang membagi penyembuhanmu ke teman. Kata R_ooya1 jangan diandalkan, karena yang dibagi cuma 25%.",
           "Memakai skill tree atau poin Faith dari sebelum 21 Desember.",
         ],
         en: [
           "Pressing Devour the Flame in the middle of a fight without Undying Pyre. Hexflame goes out and your stacks are gone.",
           "Using Great Kindling before the stacks are full.",
-          "Holding stacks too long. From about Dread 50, bosses raise a ward at around 66% and 33% health that wipes all Witchburn. Use Great Kindling just before that. As of 26 December, nobody has found a way to prevent it.",
+          "Holding stacks too long. From about Dread 50, bosses raise a ward at around 66% and 33% health that halves your Witchburn since New Beginnings. It used to wipe all of it. Use Great Kindling just before that.",
           "Playing it as a tank or healer. Those old builds are far weaker since the rework, and only a few boons share your healing with allies. R_ooya1 says not to rely on them, because they pass on just 25%.",
           "Using a skill tree or Faith points from before 21 December.",
         ],
@@ -508,7 +508,7 @@ export const brawler = {
       id: "Hellsworn paling disarankan. Sesudahnya Wyrmkin, Runeborn, Revenant, dan Felari. Untuk solo lawan Ember Eater, pakai Revenant.",
       en: "Hellsworn is the top pick. After that Wyrmkin, Runeborn, Revenant and Felari. For the solo fight against the Ember Eater, use Revenant.",
     },
-    { nama: t("Stat", "Stats"), id: "2 Str untuk setiap 1 Con sampai sekitar 12 Con, sisanya Str, kalau ada tank lain atau Priest yang bagus di timmu. Di akhir run, ashergaming11 ingin punya 12 sampai 20 Con. Kalau solo, balik jadi 1 Str untuk setiap 2 Con. Dex tidak perlu. ashergaming11 menyebutnya stat jebakan pada 24 Desember. Usahakan punya minimal 9 Con sebelum Oriel.", en: "2 Str for every 1 Con until about 12 Con, the rest into Str, if your team has another tank or a good Priest. By the end of a run, ashergaming11 wants 12 to 20 Con. For solo, reverse it to 1 Str for every 2 Con. You don't need Dex. ashergaming11 called it a bait stat on 24 December. Try to have at least 9 Con before Oriel." },
+    { nama: t("Stat", "Stats"), id: "2 Str untuk setiap 1 Con sampai sekitar 12 Con, sisanya Str, kalau ada tank lain atau Priest yang bagus di timmu. Di akhir run, ashergaming11 ingin punya 12 sampai 20 Con. Kalau solo, balik jadi 1 Str untuk setiap 2 Con. Dex dulu disebut stat jebakan oleh ashergaming11 pada 24 Desember. Sejak New Beginnings, Slip Counter naik dengan Dex, dan seorang pemain menyarankan 15 Dex. Usahakan punya minimal 9 Con sebelum Oriel.", en: "2 Str for every 1 Con until about 12 Con, the rest into Str, if your team has another tank or a good Priest. By the end of a run, ashergaming11 wants 12 to 20 Con. For solo, reverse it to 1 Str for every 2 Con. ashergaming11 called Dex a bait stat on 24 December. Since New Beginnings, Slip Counter scales with Dex, and one player suggests 15 Dex. Try to have at least 9 Con before Oriel." },
     {
       nama: t("Urutan skill lawan musuh biasa", "Skill order in normal fights"),
       id: "Kalau kamu yang sedang diincar, dahulukan Slip Counter.",
@@ -612,7 +612,7 @@ export const brawler = {
         id: [
           "Dia menunggu di Hedgewood, di Grimwood. Temui dia sebelum ultimate-mu, Limitbreaker, terbuka. ashergaming11 masih level 7 di run itu, dengan 12 Str, 14 Con, dan 105 HP.",
           "Habisi secepat mungkin. Kalau fight-nya berlarut, serangan palunya akan membunuhmu.",
-          "Siapkan Deck of Fortune dan ras Revenant, yang bisa bangkit sekali per zona. Lifesteal membantu, tapi tidak wajib.",
+          "Siapkan Deck of Fortune dan ras Revenant, yang bisa bangkit sekali per zona. Sejak New Beginnings varian Vengeful harus membunuh musuh dalam 2 turn sesudah bangkit, kalau tidak kamu tetap mati. Saran ini ditulis sebelum perubahan itu. Lifesteal membantu, tapi tidak wajib.",
           "Cari Stubborn: peluang 8% menepis efek buruk. Api Ember Eater termasuk efek buruk, dan heal-nya datang dari situ.",
           "Jangan pilih vow yang menambah damage musuh. Kalau mau membawa potion, ganti Spoiled Supplies dengan Troll's Toll.",
           "Sesudah menang, tekan V dan pastikan Devourer sudah terbuka. Banyak pemain bilang run-nya tidak perlu ditamatkan. ashergaming11 lebih hati-hati dan mengakhiri run dari api unggun.",
@@ -621,7 +621,7 @@ export const brawler = {
         en: [
           "It waits at the Hedgewood in the Grimwood. Meet it before your ultimate, Limitbreaker, opens. ashergaming11 was still level 7 in that run, with 12 Str, 14 Con and 105 health.",
           "Finish it as fast as you can. If the fight drags on, its hammer attack will kill you.",
-          "Bring the Deck of Fortune and the Revenant race, which can revive once per zone. Lifesteal helps, but you don't need it.",
+          "Bring the Deck of Fortune and the Revenant race, which can revive once per zone. Since New Beginnings the Vengeful variant must kill something within 2 turns of reviving or you still die. This advice was written before that change. Lifesteal helps, but you don't need it.",
           "Look for Stubborn: an 8% chance to shrug off a harmful effect. The Ember Eater's flames are one, and it heals from them.",
           "Don't take vows that raise enemy damage. If you want to carry potions, swap Spoiled Supplies for Troll's Toll.",
           "After you win, press V and check that the Devourer is unlocked. Many players say you don't have to finish the run. ashergaming11 plays it safe and ends the run from the campfire.",
