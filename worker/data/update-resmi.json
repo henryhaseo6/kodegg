@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T07:57:39.602Z",
+ "updatedAt": "2027-01-01T08:07:00.837Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -3677,6 +3677,22 @@
    }
   ],
   "crazy-8-ball": [
+   {
+    "id": "1588346014925202446",
+    "waktu": "2027-01-01T00:00:00.000Z",
+    "url": "https://www.roblox.com/events/4473077065517761279",
+    "jenis": "event",
+    "sampai": "2027-01-09",
+    "selesai": "2027-01-09T02:00:00.000Z",
+    "judul": {
+     "id": "New Year's Cup gratis untuk 8 pemain dengan gifts",
+     "en": "Free 8-player New Year's Cup with gifts"
+    },
+    "isi": {
+     "id": "Menang tiga match memberi title 2027 Champion. Gifts didapat walau kalah di ronde pertama, bisa di-trade atau dibuka untuk peluang cue Fire Goat, Year of the Goat, New Year 2027, serta Midnight table dan ball set.",
+     "en": "Win three matches for the 2027 Champion title. You earn gifts even if you lose in round one; trade them or open one for a chance at Fire Goat, Year of the Goat and New Year 2027 cues, plus the Midnight table and ball set."
+    }
+   },
    {
     "id": "1586201886720951966",
     "waktu": "2026-12-26T02:00:00.000Z",
@@ -9142,6 +9158,21 @@
    }
   ],
   "musket-defender": [
+   {
+    "id": "1588467054393722334",
+    "waktu": "2027-01-01T08:00:58.058Z",
+    "url": "https://www.roblox.com/events/700526828781175449",
+    "jenis": "event",
+    "sampai": "2027-01-03",
+    "judul": {
+     "id": "2x Money Weekend: money ganda dari undead dan wave",
+     "en": "2x Money Weekend: double money from undead and waves"
+    },
+    "isi": {
+     "id": "Pada 1-3 Januari, Jumat sampai Minggu, semua pemain mendapat 2x money. Setiap undead dan setiap wave memberi bayaran dua kali lipat.",
+     "en": "From January 1-3, Friday to Sunday, everyone earns 2x money. Every undead and every wave pays double."
+    }
+   },
    {
     "id": "1587926047826764471",
     "waktu": "2026-12-30T20:11:12.041Z",
@@ -17756,8 +17787,6 @@
   }
  ],
  "dibaca": {
-  "1585205320089892806": "4976a648946b",
-  "1585206459942043730": "274a42878b91",
   "1585215208341766176": "939669504980",
   "1585215241271382169": "df0eb45033ea",
   "1585215278642626571": "2ba12fbc16c1",
@@ -19676,7 +19705,10 @@
   "1588447983446528123": "be51bd710a86",
   "1588449556297949368": "5c240a4213ec",
   "1588453209389662414": "5c240a4213ec",
-  "1588463725193592923": "1e64a264f92b"
+  "1588463725193592923": "1e64a264f92b",
+  "1588467054393722334": "443d88ceb06b",
+  "1588346014925202446": "462c99c44dd8",
+  "1588466959824423327": "dca80bb5fc5d"
  },
  "grupPada": [
   "2026-12-31T10:18:31.856Z",
