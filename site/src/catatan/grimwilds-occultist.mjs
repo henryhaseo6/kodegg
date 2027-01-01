@@ -51,7 +51,7 @@ export const occultist = {
     b("Ruangan 3: Othrak dan tiga pilar", "Room 3: Othrak and the three pillars",
       "Lengan Othrak menyerang dari bawah waktu kamu bergerak. Manfaatkan itu.", "Othrak's arm attacks from below when you move. Use that against it.", {
       langkah: [
-        ["Berdiri di dekat salah satu pilar dan pancing lengannya menyerang.", "Stand near one of the pillars and bait the arm into attacking."],
+        ["Bergeraklah di dekat salah satu pilar. Lengannya cuma menyerang waktu kamu bergerak.", "Keep moving near one of the pillars. The arm only attacks while you move."],
         ["Menghindar supaya serangannya mengenai pilar.", "Move out of the way so the attack hits the pillar."],
         ["Ulangi sampai ketiga pilar kena.", "Repeat until all three pillars have been hit."],
         ["Lengannya masih muncul sesekali sesudah itu, sama seperti mata Noum.", "The arm still shows up now and then afterwards, just like Noum's eyes."],
@@ -69,7 +69,7 @@ export const occultist = {
       "Occultist adalah DPS. Ia mengejar satu pukulan besar, bukan menolong tim.", "The Occultist is a damage dealer. It goes for one huge hit, not for helping the team.", {
       butir: [
         ["Cocok untuk kamu yang suka menghitung kapan harus memakai kekuatan besar.", "It suits you if you like planning when to use big power."],
-        ["Pemain yang mencobanya menyebutnya glass cannon: damage tinggi, pertahanan tipis.", "Players who tried it call it a glass cannon: high damage, thin defense."],
+        ["Seorang pemain yang baru membaca skill-nya menyebutnya glass cannon: damage tinggi, pertahanan tipis.", "One player who had only read its skills calls it a glass cannon: high damage, thin defense."],
         ["Jangan pilih class ini untuk menyembuhkan. Kata seorang pemain, ia kebalikan dari Priest.", "Don't pick it to heal. One player calls it the complete opposite of a Priest."],
       ],
     }),
@@ -79,7 +79,7 @@ export const occultist = {
         ["Skill-skill kuatmu memakai Humanity. Tiap skill punya sekitar tiga versi.", "Your strong skills use up Humanity. Each skill has about three versions."],
         ["Bar itu berlaku untuk seluruh run, bukan cuma satu fight.", "The bar lasts for the whole run, not just one fight."],
         ["Kalau habis, kamu berubah jadi makhluk buas yang melawan timmu sendiri, sekitar 3 turn.", "When it runs out, you turn into a beast that fights your own team, for about 3 turns."],
-        ["Humanity bisa didapat kembali, kata seorang tester. Caranya belum dijelaskan.", "You can get Humanity back, one tester says. They did not explain how."],
+        ["Humanity kabarnya bisa didapat kembali. Seorang tester mendengarnya dari temannya dan belum mencobanya sendiri. Caranya belum dijelaskan.", "Humanity can reportedly be regained. One tester heard it from a friend and has not tried it. Nobody has explained how."],
       ],
     }),
     b("Skill yang sudah diketahui", "Skills known so far",
@@ -89,7 +89,7 @@ export const occultist = {
         ["Issith's Tail: 15 → 10 mana.", "Issith's Tail: 15 → 10 mana."],
         ["Noum's Tendrils: 15 → 10 mana.", "Noum's Tendrils: 15 → 10 mana."],
         ["The Reaver: 40 → 30 mana.", "The Reaver: 40 → 30 mana."],
-        ["Satu skill di screenshot pemain gratis mananya: ia mengangkat satu musuh dan meremukkannya untuk 70 unholy damage dasar, lalu menyembuhkanmu 25% dari damage itu. Namanya tidak terlihat.", "One skill in a player's screenshot costs no mana: it snatches up an enemy and crushes it for 70 base unholy damage, then heals you for 25% of it. Its name is not visible."],
+        ["Satu skill di screenshot pemain gratis mananya: ia mengangkat satu musuh dan meremukkannya untuk 70 unholy damage dasar, lalu menyembuhkanmu 25% dari damage itu. Kartunya juga menyebut sebuah syarat, tapi syarat itu dan nama skill-nya terpotong di screenshot.", "One skill in a player's screenshot costs no mana: it snatches up an enemy and crushes it for 70 base unholy damage, then heals you for 25% of it. The card also names a condition, but that condition and the name of the skill are cut off in the screenshot."],
       ],
       foto: g("occultist-heavy-move", "Kartu skill 70 unholy damage dari screenshot seorang pemain", "The card of the 70 unholy damage skill, from a player's screenshot", 344),
     }),

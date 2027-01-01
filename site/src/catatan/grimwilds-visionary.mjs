@@ -76,7 +76,7 @@ export const visionary = {
     b("Sketch, Frame, Splatter, dan Masterpiece", "Sketch, Frame, Splatter and Masterpiece",
       "Empat skill ini terbuka di dalam run, di level yang tertulis.", "These four skills unlock during a run, at the levels shown.", {
       butir: [
-        ["Sketch (level 3): gambar kamu atau teman yang menahan pukulan berikutnya, lalu meledak dengan campuran terakhirmu.", "Sketch (level 3): a drawing of you or an ally that takes the next hit, then bursts with your last mix."],
+        ["Sketch (level 3): gambar kamu atau teman yang menahan pukulan berikutnya, lalu meledak dengan campuran terakhirmu. Kata seorang tester, ia menahan damage senilai sekitar 20% max HP-mu.", "Sketch (level 3): a drawing of you or an ally that takes the next hit, then bursts with your last mix. One tester says it absorbs damage worth about 20% of your max health."],
         ["Frame (level 4): membekukan efek yang sedang aktif. Pakai ke teman untuk menahan buff, atau ke musuh untuk menahan debuff.", "Frame (level 4): freezes active effects. Use it on an ally to hold buffs, or on an enemy to hold debuffs."],
         ["Splatter (level 6): melempar campuranmu ke area.", "Splatter (level 6): throws your mix over an area."],
         ["Masterpiece (level 8): merah memberi damage area, biru memberi ward, kuning memberi 20 mana dan mengurangi semua cooldown 1 turn. Kalau dua warna seri, keduanya keluar dengan kekuatan 60%.", "Masterpiece (level 8): red deals area damage, blue gives wards, yellow gives 20 mana and takes 1 turn off every cooldown. If two colors tie, you get both at 60% strength."],
@@ -96,7 +96,7 @@ export const visionary = {
       "Belum ada angka pasti dari pemain yang memainkannya sejak aturan stat baru.", "There are no firm numbers yet from players under the new stat rules.", {
       butir: [
         ["Naikkan Con lebih banyak daripada class lain. Boon Finishing menghitung Ward dari max HP, dan Humphrey juga menyebut HP besar berguna untuk ward.", "Take more Con than on other classes. The Finishing boon bases its Ward on max health, and Humphrey also says high health helps your wards."],
-        ["Cek baris Scales With di kartu skill-mu untuk stat utamanya, lalu isi stat itu dengan sisa poinnya.", "Check the Scales With line on your skill cards for the main stat, then put the rest of your points there."],
+        ["Int menguatkan ward, heal, dan damage, kata seorang tester yang memainkannya. Tanpa Int, ward untuk teman dengan 200 HP cuma 20. Isi sisa poinnya ke Int.", "Int strengthens your wards, heals and damage, says a tester who played it. With no Int, a ward on an ally with 200 health is only 20. Put the rest of your points into Int."],
         ["15 dan 35 poin di satu stat membuka passive. Poin dari skill tree juga dihitung.", "15 and 35 points in one stat unlock a passive. Points from the skill tree count too."],
       ],
     }),
@@ -106,7 +106,7 @@ export const visionary = {
         ["Kejar node contrast, yang ikonnya setengah terang setengah gelap. Ada di ujung cabang Red dan Purple, dan menurut Humphrey juga di Green.", "Go for the contrast nodes, the ones with a half-light, half-dark icon. They sit at the ends of the Red and Purple branches, and Humphrey marks one in Green as well."],
         ["Node ini memberi hadiah kalau kamu bergantian menyerang dan membantu, jadi cocok dengan gaya hybrid.", "They reward you for switching between attacking and helping, which fits a hybrid style."],
         ["Ambil juga sebagian cabang Blue supaya ward-mu kuat.", "Take part of the Blue branch too, for stronger wards."],
-        ["Bright Spot di cabang Yellow layak dipertimbangkan: Highlight tidak lagi memakai turn-mu.", "Bright Spot in the Yellow branch is worth a look: Highlight no longer uses your turn."],
+        ["Ambil Bright Spot di cabang Yellow: Highlight tidak lagi memakai turn-mu. Seorang tester menyebutnya node terpenting.", "Take Bright Spot in the Yellow branch: Highlight no longer uses your turn. One tester calls it the most important node."],
       ],
       foto: [g("visionary-tree", "Skill tree hybrid milik Humphrey", "Humphrey's hybrid skill tree", true), g("visionary-bright-spot", "Node Bright Spot", "The Bright Spot node")],
     }),
@@ -128,7 +128,7 @@ export const visionary = {
         ["Empty the Jar (Legendary): Splatter memakai semua Ink. Tiap Ink di atas biayanya menambah 20% kekuatan, sampai setara campuran penuh. Pasangannya Back Light.", "Empty the Jar (Legendary): Splatter uses all your Ink. Each Ink past its cost adds 20% to its strength, up to a full-strength mix. It pairs with Back Light."],
         ["Brushwork (Rare): Brush juga menambah 1 dab warna yang paling sering kamu pakai.", "Brushwork (Rare): Brush also adds 1 dab of your most used color."],
         ["Detailed Study (Rare): Sketch meledak dengan campuran musuh dan campuran teman terakhirmu sekaligus.", "Detailed Study (Rare): Sketch bursts with both your last enemy mix and your last ally mix."],
-        ["Finishing (Common): waktu kanvasmu penuh, kamu mendapat Ward senilai 9% max HP.", "Finishing (Common): when your canvas fills, you're Warded for 9% of your max health."],
+        ["Finishing (Common): waktu kanvasmu penuh, kamu mendapat Ward senilai 9% max HP di level 3, level tertingginya.", "Finishing (Common): when your canvas fills, you're Warded for 9% of your max health at level 3, its highest level."],
       ],
       foto: [g("visionary-fine-copies", "Boon Fine Copies", "The Fine Copies boon", 240), g("visionary-empty-the-jar", "Boon Empty the Jar", "The Empty the Jar boon", 240), g("visionary-rares", "Boon Brushwork dan Detailed Study", "The Brushwork and Detailed Study boons", 340), g("visionary-finishing", "Boon Finishing", "The Finishing boon", 240)],
     }),

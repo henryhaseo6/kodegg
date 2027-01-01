@@ -24,6 +24,13 @@ const FTH35 = ["35 Faith, Lasting Word: buff dan debuff yang habis bertahan 1 tu
 const baris = (id, en, butir, ...foto) => b("Stat sesudah New Beginnings", "Stats since New Beginnings", id, en, { butir, foto: foto.map((k) => kartu[k]) });
 const SISA = ["Saran stat di atas ditulis sebelum aturan ini. Poin dari skill tree ikut dihitung ke batas 15 dan 35.", "The stat advice above was written before these rules. Points from the skill tree count toward 15 and 35."];
 
+// Ranger, Rogue, Stormslinger, dan Mistwalker pindah dari Str ke Dex; bagian stat di halamannya sudah ditulis ulang.
+const DEXKELAS = ["Kenapa sekarang Dex, dan apa yang kamu dapat di 15 dan 35 poin. Poin dari skill tree ikut dihitung.", "Why it is Dex now, and what you get at 15 and 35 points. Points from the skill tree count."];
+const DEXNAIK = ["Dex sekarang memberi 2,75% damage per poin, dulu 2,25%, ditambah 0,5% crit chance, 0,5% crit damage, dan 0,2% dodge.", "Dex now gives 2.75% damage per point, up from 2.25%, plus 0.5% crit chance, 0.5% crit damage and 0.2% dodge."];
+const SETENGAH = ["Tiap skill punya satu stat utama. Stat lain cuma dihitung setengah. Cek Scales With di kartu skill-mu: Finesse berarti Dex, Power berarti Str.", "Every skill has one main stat. Other stats only count for half. Check Scales With on your skill card: Finesse means Dex, Power means Str."];
+const DEX15 = ["15 Dex, Never Still: crit memotong cooldown terpanjangmu 1 turn, paling sering sekali tiap 3 turn. Final move tidak dihitung.", "15 Dex, Never Still: a crit takes 1 turn off your longest cooldown, at most once every 3 turns. Final moves don't count."];
+const DEX35 = ["35 Dex, And Again: sekali tiap fight, membunuh musuh dengan crit memberimu giliran lagi.", "35 Dex, And Again: once a fight, killing an enemy with a crit lets you act again right away."];
+
 /** slug class: bagian yang disisipkan sesudah bagian stat-nya. */
 export const STAT_BARU = {
   warrior: baris(...SISA, [
@@ -32,21 +39,11 @@ export const STAT_BARU = {
     ["Strength sekarang memberi 3,25% damage per poin, dulu 3%, tapi crit damage-nya turun dari 1% ke 0,75%.", "Strength now gives 3.25% damage per point, up from 3%, but its crit damage fell from 1% to 0.75%."],
     CON35,
   ], "str", "con"),
-  rogue: baris(...SISA, [
-    ["Dex jadi jauh lebih berguna: 2,75% damage per poin, dulu 2,25%, ditambah 0,5% crit chance dan 0,5% crit damage.", "Dex got much better: 2.75% damage per point, up from 2.25%, plus 0.5% crit chance and 0.5% crit damage."],
-    ["Lihat Scales With di kartu skill-mu. Stat utama skill itu dihitung penuh, stat lain cuma setengahnya.", "Check Scales With on your skill cards. A skill's main stat counts in full, other stats at half their rate."],
-    ["15 Dex, Never Still: crit memotong cooldown terpanjangmu 1 turn, paling sering sekali tiap 3 turn. Final move tidak dihitung.", "15 Dex, Never Still: a crit takes 1 turn off your longest cooldown, at most once every 3 turns. Final moves don't count."],
-    ["35 Dex, And Again: sekali tiap fight, membunuh musuh dengan crit memberimu giliran lagi.", "35 Dex, And Again: once a fight, killing an enemy with a crit lets you act again right away."],
-    STR15,
-  ], "dex", "str"),
-  mistwalker: baris(...SISA, [
-    CON15, CON35,
-    ["Con tinggi sudah jadi inti build di atas, jadi kedua passive ini datang sendiri di run yang panjang.", "High Con is already the core of the builds above, so both passives come on their own in a long run."],
-    ["Dex masih memberi 0,2% dodge per poin, dan sekarang juga 0,5% crit chance dan 0,5% crit damage.", "Dex still gives 0.2% dodge per point, and now also 0.5% crit chance and 0.5% crit damage."],
-  ], "con", "dex"),
+  rogue: baris(...DEXKELAS, [DEXNAIK, SETENGAH, DEX15, DEX35, CON15], "dex", "con"),
+  mistwalker: baris(...DEXKELAS, [DEXNAIK, SETENGAH, DEX15, DEX35, CON15, CON35], "dex", "con"),
   berserker: baris(...SISA, [
     STR15, STR35,
-    ["Di party, build dengan hampir semua poin di Str mencapai 35 dengan mudah. Kelebihan damage dari pukulan besar tidak lagi terbuang.", "In a party, a build with almost everything in Str reaches 35 easily. The extra damage from a big hit is no longer wasted."],
+    ["Di party, build dengan hampir semua poin di Str mencapai 35 dengan mudah. Separuh kelebihan damage dari pukulan besar lalu pindah ke musuh berikutnya.", "In a party, a build with almost everything in Str reaches 35 easily. Half of the extra damage from a big hit then carries on to the next enemy."],
     ["Crit damage dari Str turun dari 1% ke 0,75% per poin, jadi gear crit damage lebih berharga.", "Crit damage from Str fell from 1% to 0.75% per point, so crit damage on gear matters more."],
     CON15,
   ], "str", "con"),
@@ -55,19 +52,14 @@ export const STAT_BARU = {
     ["Heal dari Faith naik dari 2% ke 2,4% per poin, dan heal berjumlah tetap dari skill tree, oath, boon, serta gear ikut naik dengan Faith.", "Healing from Faith went from 2% to 2.4% per point, and set-amount heals from the skill tree, oaths, boons and gear now grow with Faith."],
     FTH15, CON15, CON35,
   ], "fth", "con"),
-  ranger: baris(...SISA, [
-    ["Dex sekarang memberi 2,75% damage, 0,5% crit chance, dan 0,5% crit damage per poin. Saran lama untuk melewatinya belum diuji ulang.", "Dex now gives 2.75% damage, 0.5% crit chance and 0.5% crit damage per point. The old advice to skip it has not been tested again."],
-    ["Lihat Scales With di kartu skill-mu. Stat utama dihitung penuh, stat lain cuma setengahnya.", "Check Scales With on your skill cards. The main stat counts in full, other stats at half their rate."],
-    STR15,
-    ["15 Dex, Never Still: crit memotong cooldown terpanjangmu 1 turn, paling sering sekali tiap 3 turn. Final move tidak dihitung.", "15 Dex, Never Still: a crit takes 1 turn off your longest cooldown, at most once every 3 turns. Final moves don't count."],
-    CON15,
-  ], "str", "dex"),
-  stormslinger: baris(...SISA, [
-    ["Sebagian skill Stormslinger sekarang naik dengan dua stat. Lihat Scales With di kartunya sebelum memilih physical atau hybrid.", "Some Stormslinger skills now scale with two stats. Look at Scales With on the card before you choose physical or hybrid."],
-    ["Dex tidak lagi menambah initiative, tapi memberi 0,5% crit chance dan 0,5% crit damage per poin.", "Dex no longer adds initiative, but gives 0.5% crit chance and 0.5% crit damage per point."],
-    STR15, STR35, INT15,
-  ], "str", "int"),
+  ranger: baris(...DEXKELAS, [DEXNAIK, SETENGAH, DEX15, DEX35, CON15], "dex", "con"),
+  stormslinger: baris(...DEXKELAS, [
+    DEXNAIK, SETENGAH, DEX15, DEX35,
+    ["Sebagian skill Stormslinger naik dengan dua stat, menurut catatan resminya. Untuk hybrid, 15 Int juga memberi Clear Head: sekali tiap fight, Focus tidak memakai turn-mu.", "Some Stormslinger skills grow with two stats, according to the official notes. For hybrid, 15 Int also gives Clear Head: once a fight, Focus doesn't use your turn."],
+    ["Dex tidak lagi menambah initiative.", "Dex no longer adds initiative."],
+  ], "dex", "int"),
   wizard: baris(...SISA, [
+    ["Penulis salah satu build menulis bahwa Dex sekarang boleh dilewati, karena Dex tidak lagi menambah initiative.", "One build's author writes that you can skip Dex now, because Dex no longer adds initiative."],
     INT15, INT35,
     ["Clear Head cocok untuk class yang menabung mana: kamu bisa Focus dan tetap menyerang di turn yang sama.", "Clear Head suits a class that saves mana: you can Focus and still attack on the same turn."],
     ["Int memberi 2% magic damage, 2 max mana, dan 1,5% mana regen per poin.", "Int gives 2% magic damage, 2 max mana and 1.5% mana regen per point."],
@@ -78,6 +70,7 @@ export const STAT_BARU = {
     ["Heal berjumlah tetap dari skill tree, oath, boon, dan gear juga naik dengan Faith. Heal dari ras tidak.", "Set-amount heals from the skill tree, oaths, boons and gear grow with Faith too. Heals from races don't."],
   ], "fth"),
   bard: baris(...SISA, [
+    ["Penulis salah satu build menyarankan 2:1 Int dan Con pada 1 Januari.", "One build's author recommended 2:1 Int and Con on 1 January."],
     INT15, INT35,
     ["Saran 20 Int di atas sudah melewati batas 15, jadi kamu mendapat Clear Head dengan sendirinya.", "The 20 Int suggested above is already past 15, so you get Clear Head along the way."],
     ["Faith juga menguatkan buff dan debuff, 0,5% per poin. Belum ada pemain yang menunjukkan bahwa itu lebih baik daripada Int untuk Bard.", "Faith also strengthens buffs and debuffs, 0.5% per point. No player has shown yet that it beats Int on a Bard."],
@@ -89,6 +82,7 @@ export const STAT_BARU = {
     ["Strength sekarang memberi 3,25% damage per poin, dulu 3%. Crit damage-nya turun dari 1% ke 0,75%.", "Strength now gives 3.25% damage per point, up from 3%. Its crit damage fell from 1% to 0.75%."],
   ], "str"),
   devourer: baris(...SISA, [
+    ["Penulis salah satu build menyarankan ini sesudah update: 2:1 Str dan Con sampai 35 Str, lalu 1:2 Str dan Con.", "One build's author suggests this since the update: 2:1 Str and Con until 35 Str, then 1:2 Str and Con."],
     STR15, STR35, CON15,
     ["Dex sekarang memberi 0,5% crit chance per poin, dulu 0,3%. Untuk Inferno kamu butuh lebih sedikit Dex supaya apinya sering crit.", "Dex now gives 0.5% crit chance per point, up from 0.3%. For Inferno you need less Dex to make the fire crit often."],
   ], "str", "con"),

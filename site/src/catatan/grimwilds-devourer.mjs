@@ -168,22 +168,22 @@ export const devourer = {
     },
     {
       nama: t("Stat", "Stats"),
-      id: "Damage-mu cuma dari Str, tapi Hexflame membakar HP-mu sendiri. Jadi jumlah Con tergantung siapa yang menyembuhkanmu.",
-      en: "Your damage comes from Str alone, but Hexflame burns your own health. So how much Con you need depends on who heals you.",
+      id: "Damage-mu terutama dari Str, tapi Hexflame membakar HP-mu sendiri. Jadi jumlah Con tergantung siapa yang menyembuhkanmu.",
+      en: "Your damage comes mostly from Str, but Hexflame burns your own health. So how much Con you need depends on who heals you.",
       butir: {
         id: [
           "Aman: di hutan 2 Str untuk setiap 1 Con. Di Hollow dibalik, 1 Str untuk setiap 2 Con.",
           "Selalu dengan Priest: 10 Con, sisanya Str.",
           "Paling agresif: 5 Str untuk setiap 1 Con. Seorang pemain menamatkan Dread 50 di party begini, dengan 198 HP. Pemain itu tidak menyarankannya untuk solo atau Dread 84.",
           "Inferno: tambahkan sekitar 10 Dex supaya apinya lebih sering crit, tapi baru sesudah kamu punya Oath of the Ember (Dread 40). Sebelum itu apinya tidak bisa crit.",
-          "Jangan isi Faith sama sekali. Sesudah rework, class ini tidak memakainya lagi.",
+          "Jangan dahulukan Faith. Stat utama class ini Str, dan stat lain cuma dihitung setengahnya.",
         ],
         en: [
           "Safe: 2 Str for every 1 Con in the forest. In the Hollow, reverse it to 1 Str for every 2 Con.",
           "Always with a Priest: 10 Con, the rest into Str.",
           "Most aggressive: 5 Str for every 1 Con. One player cleared Dread 50 in a party this way, with 198 health. They don't recommend it for solo or Dread 84.",
           "Inferno: add about 10 Dex so the fire crits more often, but only once you have Oath of the Ember (Dread 40). Before that the fire can't crit.",
-          "Put nothing into Faith. Since the rework, the class no longer uses it.",
+          "Don't put Faith first. This class's main stat is Str, and other stats only count at half rate.",
         ],
       },
     },
@@ -269,7 +269,7 @@ export const devourer = {
           "Drain Touch (Rare) kalau solo atau belum punya lifesteal.",
           "Relic: Spreading Hex.",
           "Legendary: pertama Free Hexcraft, yang membuat Pyre Sweep dan Witchbrand gratis selama Hexflame. Pemain sering menyebutnya Free Hexmancy. Lalu Undying Pyre supaya kamu tidak mati oleh api sendiri, dan Encore untuk satu skill gratis di awal fight.",
-          "Yang dibakar: boon penyembuh teman seperti Font of Life, dan apa pun yang cuma memperkuat Devour the Flame.",
+          "Yang dibakar: boon penyembuh teman, dan apa pun yang cuma memperkuat Devour the Flame.",
         ],
         en: [
           "Common: Tinder up to rank 3 first, then Kindler's Grip (Great Kindling +10% per rank, up to +30%), Sawtooth, Warmed Up. Slow Burn for Inferno.",
@@ -278,7 +278,7 @@ export const devourer = {
           "Drain Touch (Rare) when solo or without lifesteal.",
           "Relic: Spreading Hex.",
           "Legendary: first Free Hexcraft, which makes Pyre Sweep and Witchbrand free during Hexflame. Players often call it Free Hexmancy. Then Undying Pyre so your own fire doesn't kill you, and Encore for one free skill at the start of a fight.",
-          "Burn these: boons that heal allies, such as Font of Life, and anything that only improves Devour the Flame.",
+          "Burn these: boons that heal allies, and anything that only improves Devour the Flame.",
         ],
       },
       foto: [
@@ -508,7 +508,7 @@ export const brawler = {
       id: "Hellsworn paling disarankan. Sesudahnya Wyrmkin, Runeborn, Revenant, dan Felari. Untuk solo lawan Ember Eater, pakai Revenant.",
       en: "Hellsworn is the top pick. After that Wyrmkin, Runeborn, Revenant and Felari. For the solo fight against the Ember Eater, use Revenant.",
     },
-    { nama: t("Stat", "Stats"), id: "2 Str untuk setiap 1 Con sampai sekitar 12 Con, sisanya Str, kalau ada tank lain atau Priest yang bagus di timmu. Di akhir run, ashergaming11 ingin punya 12 sampai 20 Con. Kalau solo, balik jadi 1 Str untuk setiap 2 Con. Dex tidak perlu. ashergaming11 menyebutnya stat jebakan pada 24 Desember. Usahakan punya minimal 9 Con sebelum Oriel.", en: "2 Str for every 1 Con until about 12 Con, the rest into Str, if your team has another tank or a good Priest. By the end of a run, ashergaming11 wants 12 to 20 Con. For solo, reverse it to 1 Str for every 2 Con. You don't need Dex. ashergaming11 called it a bait stat on 24 December. Try to have at least 9 Con before Oriel." },
+    { nama: t("Stat", "Stats"), id: "2 Str untuk setiap 1 Con sampai sekitar 12 Con, sisanya Str, kalau ada tank lain atau Priest yang bagus di timmu. Di akhir run, ashergaming11 ingin punya 12 sampai 20 Con. Kalau solo, balik jadi 1 Str untuk setiap 2 Con. Dex dulu disebut stat jebakan oleh ashergaming11 pada 24 Desember. Sejak New Beginnings, Slip Counter naik dengan Dex, dan seorang pemain menyarankan 15 Dex. Usahakan punya minimal 9 Con sebelum Oriel.", en: "2 Str for every 1 Con until about 12 Con, the rest into Str, if your team has another tank or a good Priest. By the end of a run, ashergaming11 wants 12 to 20 Con. For solo, reverse it to 1 Str for every 2 Con. ashergaming11 called Dex a bait stat on 24 December. Since New Beginnings, Slip Counter scales with Dex, and one player suggests 15 Dex. Try to have at least 9 Con before Oriel." },
     {
       nama: t("Urutan skill lawan musuh biasa", "Skill order in normal fights"),
       id: "Kalau kamu yang sedang diincar, dahulukan Slip Counter.",

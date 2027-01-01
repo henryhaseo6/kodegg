@@ -40,7 +40,7 @@ export const stormslinger = {
         id: [
           "Twin Shot (gratis): cuma pengisi di level awal.",
           "Live Wire (10 mana): reload, lalu seluruh party jadi Charged selama 1 turn. Musuh pertama yang memukulmu, atau yang serangannya kamu hindari, disambar petir, dan kamu langsung dapat giliran lagi. Damage petirnya naik dari 4 ke 6 di Christmas Update.",
-          "Arc Round (15 mana): 12 magic damage, melompat ke musuh lain sebesar 75%, dan 15% lebih keras per Discharge. Skill ini mengikuti magic 100% dan physical 60%.",
+          "Arc Round (15 mana): 12 magic damage, melompat ke musuh lain sebesar 75%, dan 15% lebih keras per Discharge. Sejak New Beginnings, skill ini naik 60% dengan Arcane (Int) dan 40% dengan Finesse (Dex).",
           "Fan the Hammer (15 mana, terbuka di level 8): menembakkan sisa pelurumu sekaligus. Damage utama build physical.",
           "Dengan node Hammer Down, Fan the Hammer juga membuat seluruh party Charged. Selang-seling dengan Live Wire, kamu bisa sering dapat giliran tambahan.",
           "Thunderclap (25 mana, atau 30 dengan heirloom Tin Weathervane): 8 magic damage ke semua musuh dan memundurkan giliran mereka. Damage-nya kecil, jadi pakai kalau giliran yang kamu butuhkan.",
@@ -50,7 +50,7 @@ export const stormslinger = {
         en: [
           "Twin Shot (free): just a filler for early levels.",
           "Live Wire (10 mana): you reload and leave the whole party Charged for 1 turn. The first enemy to hit you, or that you dodge, is struck by lightning, and you get to act right after it. The lightning's damage rose from 4 to 6 in the Christmas Update.",
-          "Arc Round (15 mana): 12 magic damage, arcing to another enemy for 75%, and 15% harder per Discharge. It scales 100% with magic and 60% with physical.",
+          "Arc Round (15 mana): 12 magic damage, arcing to another enemy for 75%, and 15% harder per Discharge. Since New Beginnings, it scales 60% with Arcane (Int) and 40% with Finesse (Dex).",
           "Fan the Hammer (15 mana, opens at level 8): fires the rounds you have left in one go. The main damage of the physical build.",
           "With the Hammer Down node, Fan the Hammer leaves the whole party Charged too. Alternate it with Live Wire and you get extra turns often.",
           "Thunderclap (25 mana, or 30 with the Tin Weathervane heirloom): 8 magic damage to every enemy, and it pushes their turns back. The damage is low, so use it when you need the turns.",
@@ -73,15 +73,15 @@ export const stormslinger = {
       butir: {
         id: [
           "Physical: total damage paling tinggi dan paling disarankan untuk solo. Puncaknya baru terasa sesudah skill tree-nya penuh.",
-          "Hybrid (Str dan Int, tanpa keystone): Live Wire dan Arc Round ikut memukul keras, jadi damage-nya lebih merata. Paling kuat di party, waktu musuh menyerang banyak orang. Build lengkapnya ada di bagian Hybrid di bawah.",
-          "Health: Str semua, HP dari gear dan boon, lalu bertahan lewat lifesteal. Dipakai penulisnya untuk run yang lebih aman.",
+          "Hybrid (Dex dan Int, tanpa keystone): Live Wire dan Arc Round ikut memukul keras, jadi damage-nya lebih merata. Paling kuat di party, waktu musuh menyerang banyak orang. Build lengkapnya ada di bagian Hybrid di bawah.",
+          "Health: Dex semua, HP dari gear dan boon, lalu bertahan lewat lifesteal. Dipakai penulisnya untuk run yang lebih aman.",
           "Kapan pindah ke hybrid masih diperdebatkan. Yang mencobanya di level 17 merasa lemah dan baru puas di level 31. Yang lain bilang awal permainannya justru mudah, karena Arc Round terbuka cepat.",
           "Magic penuh masih diperdebatkan. BootTheSnoot menyebutnya tidak efisien dan menyarankan berhenti di hybrid, tapi sesudah Fan the Hammer dilemahkan ada pemain yang lebih suka magic di Dread tinggi. Build-nya ada di bawah.",
         ],
         en: [
           "Physical: the highest total damage and the usual advice for solo. It only peaks once the skill tree is full.",
-          "Hybrid (Str and Int, no keystone): Live Wire and Arc Round hit hard as well, so the damage is spread more evenly. Strongest in a party, when enemies attack many people. The full build is in the Hybrid sections below.",
-          "Health: all Str, with health from gear and boons, staying alive through lifesteal. Its author uses it for safer runs.",
+          "Hybrid (Dex and Int, no keystone): Live Wire and Arc Round hit hard as well, so the damage is spread more evenly. Strongest in a party, when enemies attack many people. The full build is in the Hybrid sections below.",
+          "Health: all Dex, with health from gear and boons, staying alive through lifesteal. Its author uses it for safer runs.",
           "When to move to hybrid is still debated. A player who tried it at level 17 found it weak and was only happy at level 31. Others say the early game is easy, because Arc Round opens so soon.",
           "Full magic is still debated. BootTheSnoot calls it inefficient and says to stop at hybrid, but since Fan the Hammer was weakened one player prefers magic at high Dread. That build is further down.",
         ],
@@ -134,22 +134,24 @@ export const stormslinger = {
     },
     {
       nama: t("Stat", "Stats"),
-      id: "Untuk physical dan health, tujuan akhirnya sama: cukup Con supaya tidak mati, sisanya Str. Yang berbeda cuma mana yang diisi duluan. Stat hybrid ada di bagiannya sendiri.",
-      en: "For physical and health the end point is the same: enough Con to stay alive, the rest into Str. Players only differ on which comes first. Hybrid stats have their own section.",
+      id: "Sejak New Beginnings Stormslinger adalah class Dex. Untuk physical dan health, tujuan akhirnya sama: cukup Con supaya tidak mati, sisanya Dex. Stat hybrid ada di bagiannya sendiri.",
+      en: "Since New Beginnings the Stormslinger is a Dex class. For physical and health the end point is the same: enough Con to stay alive, the rest into Dex. Hybrid stats have their own section.",
       butir: {
         id: [
-          "Physical, urutan ire7687 (disunting 22 Desember): 10 Dex, lalu 2 Con untuk setiap 1 Str sampai 18-20 Con, sesudah itu semuanya ke Str. Aman untuk pemula, karena zone pertama yang paling sering membunuh.",
-          "Physical, urutan yang lebih agresif: 2 Str untuk setiap 1 Con di party. Untuk solo atau Dread tinggi, 1:1.",
-          "Health: sekitar 10 Con, sisanya Str. Kalau solo, 15 Con.",
+          "Sesudah update, dari penulis build satu stat di bawah: 10 sampai 15 Con, sisanya Dex.",
+          "Physical, versi terbaru dari ire7687: 15-20 Con dulu, sesudah itu semuanya ke Dex. Con boleh naik sampai 25. Aman untuk pemula, karena zone pertama yang paling sering membunuh.",
+          "Physical, urutan yang lebih agresif, dari sebelum update dengan Dex di tempat Str: 2 Dex untuk setiap 1 Con di party. Untuk solo atau Dread tinggi, 1:1.",
+          "Health: sekitar 10 Con, sisanya Dex. Kalau solo, 15 Con.",
           "HP yang dikejar: 150-170 sebelum Hollow, dan di atas 200 untuk Undercoil.",
-          "Dex diperdebatkan. Seorang pemain dan penulis build health menyarankan jangan sama sekali, karena gear saja sudah cukup untuk mencapai batas crit dan dodge.",
+          "Panduan yang menyuruh melewati Dex ditulis sebelum 31 Desember. Saran itu sudah tidak berlaku.",
         ],
         en: [
-          "Physical, in ire7687's order (edited 22 December): 10 Dex, then 2 Con for every 1 Str until 18 to 20 Con, and everything into Str after that. Safe for beginners, because the first zone kills most runs.",
-          "Physical, the more aggressive order: 2 Str for every 1 Con in a party. For solo or high Dread, 1:1.",
-          "Health: about 10 Con, the rest into Str. For solo, 15 Con.",
+          "After the update, from the author of the one-stat build below: 10 to 15 Con, the rest into Dex.",
+          "Physical, the latest version from ire7687: 15 to 20 Con first, and everything into Dex after that. Con can go up to 25. Safe for beginners, because the first zone kills most runs.",
+          "Physical, the more aggressive order, from before the update with Dex in place of Str: 2 Dex for every 1 Con in a party. For solo or high Dread, 1:1.",
+          "Health: about 10 Con, the rest into Dex. For solo, 15 Con.",
           "Health to aim for: 150 to 170 before the Hollow, and above 200 for Undercoil.",
-          "Dex is disputed. The health build's author and another player say never to touch it, because gear alone gets you to the crit and dodge caps.",
+          "Guides that tell you to skip Dex were written before 31 December. That advice no longer holds.",
         ],
       },
     },
@@ -285,12 +287,12 @@ export const stormslinger = {
       ],
     },
     {
-      nama: t("Build Strength penuh yang tamat Dread 84 sendirian", "The all-Strength build that cleared Dread 84 alone"),
+      nama: t("Build satu stat yang tamat Dread 84 sendirian", "The one-stat build that cleared Dread 84 alone"),
       id: "Dibagikan seorang pemain pada 27 Desember, bersama layar hasil run-nya: Dread 84 solo dalam 43 turn dan 1 jam 27 menit, dengan pukulan terbesar 282 dari Arc Round.",
       en: "Shared by one player on 27 December together with the result screen: Dread 84 solo in 43 turns and 1 hour 27 minutes, with a biggest hit of 282 from Arc Round.",
       butir: {
         id: [
-          "Stat: 10 sampai 15 Con, sisanya Str. Tanpa Dex. Kalau gear-mu belum ada, mulai 1:1 Con dan Str.",
+          "Stat: 10 sampai 15 Con, sisanya Dex, kata penulisnya sesudah update. Waktu run itu sisanya masih Str. Kalau gear-mu belum ada, mulai 1:1 Con dan stat damage-mu.",
           "Oath: Vigor, Quickdraw, Grounding Wire, Iron, Gun, Last Spark, Endless Sky, Smoking Barrel, Iron Sights. Smoking Barrel membuat cooldown Fan the Hammer jadi 1 turn.",
           "Boon yang ditandai: Catch Your Breath III, lifesteal II, Twin Fates, Thickened Skin III, Piercing Strikes, Spell Sap.",
           "Gear: The Unworthy Crown atau helm Courier, armor dan kalung Courier, 2 Veinglass Earring, 2 Emerald Ring, senjata Epic, dan jubah yang menambah max HP.",
@@ -298,7 +300,7 @@ export const stormslinger = {
           "Encounter yang dihindari di Dread 84: Goblin Fort, Rootwarren karena terlalu lama, Tithe Hold, Lure Pools, dan Silt Beds. Jangan pakai Arc Round ke Wraith.",
         ],
         en: [
-          "Stats: 10 to 15 Con, the rest into Str. No Dex. Without gear, start with Con and Str 1:1.",
+          "Stats: 10 to 15 Con, the rest into Dex, says the author since the update. In the run itself the rest was still Str. Without gear, start with Con and your damage stat 1:1.",
           "Oaths: Vigor, Quickdraw, Grounding Wire, Iron, Gun, Last Spark, Endless Sky, Smoking Barrel, Iron Sights. Smoking Barrel brings Fan the Hammer down to a 1-turn cooldown.",
           "Boons to mark: Catch Your Breath III, lifesteal II, Twin Fates, Thickened Skin III, Piercing Strikes, Spell Sap.",
           "Gear: The Unworthy Crown or a Courier helmet, Courier armour and necklace, 2 Veinglass Earrings, 2 Emerald Rings, an Epic weapon and a cape with max health.",
@@ -307,7 +309,7 @@ export const stormslinger = {
         ],
       },
       foto: [
-        g("stormslinger-tree-strength", "Tree build Strength penuh. Nomor 12 sampai 18 muncul dua kali karena salah ketik. Yang sudah dipastikan penulisnya: cabang Arc di kanan (18 sampai 23) diambil paling akhir", "The all-Strength tree. Numbers 12 to 18 appear twice by mistake. The author has only confirmed that the Arc branch on the right (18 to 23) comes last", true),
+        g("stormslinger-tree-strength", "Tree build satu stat. Nomor 12 sampai 18 muncul dua kali karena salah ketik. Yang sudah dipastikan penulisnya: cabang Arc di kanan (18 sampai 23) diambil paling akhir", "The one-stat tree. Numbers 12 to 18 appear twice by mistake. The author has only confirmed that the Arc branch on the right (18 to 23) comes last", true),
         g("unworthy-crown", "The Unworthy Crown", "The Unworthy Crown"),
       ],
     },
@@ -335,18 +337,18 @@ export const stormslinger = {
     },
     {
       nama: t("Hybrid: untuk siapa", "Hybrid: who it suits"),
-      id: "Build ini membagi poin ke Str dan Int. Fan the Hammer sedikit lebih lemah, tapi counter Live Wire dan Arc Round jadi sumber damage yang sama pentingnya. Dari utas hybrid ire7687 (disunting 24 Desember), build hybrid BootTheSnoot, dan obrolannya sampai 26 Desember.",
-      en: "This build splits its points between Str and Int. Fan the Hammer gets a little weaker, but Live Wire's counter and Arc Round become just as important. From ire7687's hybrid thread (edited 24 December), BootTheSnoot's hybrid build and the talk up to 26 December.",
+      id: "Build ini membagi poin ke Dex dan Int. Fan the Hammer sedikit lebih lemah, tapi counter Live Wire dan Arc Round jadi sumber damage yang sama pentingnya. Dari utas hybrid ire7687 (disunting 24 Desember), build BootTheSnoot, dan obrolannya sampai 26 Desember. ire7687 sudah mengganti Str dengan Dex di stat-nya.",
+      en: "This build splits its points between Dex and Int. Fan the Hammer gets a little weaker, but Live Wire's counter and Arc Round become just as important. From ire7687's hybrid thread (edited 24 December), BootTheSnoot's build and the talk up to 26 December. ire7687 has since replaced Str with Dex in the stats.",
       butir: {
         id: [
           "Cocok kalau kamu bermain di party atau berdua dengan Mistwalker, sudah punya Oath of the Gun, dan ingin rotasi yang lebih bervariasi.",
-          "Kurang cocok kalau kamu solo dan mudah mati: Str, Int, dan Con berebut poin yang sama. ire7687 menyarankan physical untuk solo.",
+          "Kurang cocok kalau kamu solo dan mudah mati: Dex, Int, dan Con berebut poin yang sama. ire7687 menyarankan physical untuk solo.",
           "Solo tetap bisa. Satu pemain menamatkan Dread 84 sendirian dengan hybrid, 25 Desember.",
           "Damage yang wajar menurut BootTheSnoot: Arc Round 200-400 per hit, dengan rekor 800. Seorang pemain Dread 40 mengakhiri run dengan 64 ribu damage, terbanyak di timnya.",
         ],
         en: [
           "Good if you play in a party or as a duo with a Mistwalker, already have Oath of the Gun, and want a more varied rotation.",
-          "Less good if you play solo and die easily: Str, Int and Con compete for the same points. ire7687 recommends physical for solo.",
+          "Less good if you play solo and die easily: Dex, Int and Con compete for the same points. ire7687 recommends physical for solo.",
           "Solo is still possible. One player cleared Dread 84 alone with hybrid on 25 December.",
           "Normal damage according to BootTheSnoot: Arc Round for 200 to 400 a hit, with a record of 800. One Dread 40 player finished with 64 thousand damage, the most in their team.",
         ],
@@ -394,13 +396,13 @@ export const stormslinger = {
       en: "Might, Thunder, Grounding Wire, Ruin, Oath of the Gun, Last Spark, Draw, Oath of the Live Line, Oath of the Storm King. Only V, VIII and IX differ from physical:",
       butir: {
         id: [
-          "V, Oath of the Gun (Dread 25): tiap tembakan Twin Shot dan Fan the Hammer dapat 1 magic damage. Ini wajib. Tanpa oath ini, Int-mu tidak menambah apa pun ke Fan the Hammer.",
+          "V, Oath of the Gun (Dread 25): tiap tembakan Twin Shot dan Fan the Hammer dapat 1 magic damage. Ini wajib. Tanpa oath ini, Int-mu cuma menguatkan Fan the Hammer dengan setengah nilainya.",
           "VIII, Oath of the Live Line: Live Wire jadi gratis. Smoking Barrel tidak perlu, karena di rotasi hybrid Fan the Hammer memang cuma keluar tiap dua turn.",
           "IX, Oath of the Storm King (Dread 60): petir dari Stormbringer bisa crit.",
           "VII hampir tidak berpengaruh, kata ire7687. Draw sedikit membantu menghabisi musuh di awal.",
         ],
         en: [
-          "V, Oath of the Gun (Dread 25): every Twin Shot and Fan the Hammer shot gains 1 magic damage. This one is a must. Without it your Int adds nothing to Fan the Hammer.",
+          "V, Oath of the Gun (Dread 25): every Twin Shot and Fan the Hammer shot gains 1 magic damage. This one is a must. Without it your Int only strengthens Fan the Hammer at half its rate.",
           "VIII, Oath of the Live Line: Live Wire becomes free. You don't need Smoking Barrel, because the hybrid rotation only uses Fan the Hammer every two turns anyway.",
           "IX, Oath of the Storm King (Dread 60): the lightning from Stormbringer can crit.",
           "VII hardly matters, says ire7687. Draw helps a little to finish off enemies early on.",
@@ -413,27 +415,29 @@ export const stormslinger = {
       en: "ire7687 and BootTheSnoot use the same pattern, and you repeat it until the run ends:",
       langkah: {
         id: [
-          "10 Dex dulu. Boleh dilewati, karena skill tree juga memberi sedikit Dex.",
+          "10 Dex dulu.",
           "8-10 Con kalau kamu mudah mati. Ini juga pilihan.",
-          "Level-up pertama: 3 poin ke Str.",
+          "Level-up pertama: 3 poin lagi ke Dex.",
           "Level-up berikutnya: 1 poin ke Con dan 2 poin ke Int. Lalu kembali ke langkah 3.",
         ],
         en: [
-          "10 Dex first. You can skip this, because the skill tree gives a little Dex as well.",
+          "10 Dex first.",
           "8 to 10 Con if you die easily. This is optional too.",
-          "First level-up: 3 points into Str.",
+          "First level-up: 3 more points into Dex.",
           "Next level-up: 1 point into Con and 2 points into Int. Then go back to step 3.",
         ],
       },
       butir: {
         id: [
-          "Di party dengan healer, satu pemain Dread 60 memakai Str dan Int 1:1 tanpa Con tambahan.",
-          "Solo: pemain yang menamatkan Dread 84 punya 10 Con di zone pertama dan 20 Con di Hollow, dengan 2 Str untuk setiap 1 Int.",
+          "Di party dengan healer, satu pemain Dread 60 memakai Str dan Int 1:1 tanpa Con tambahan. Itu sebelum update, jadi sekarang pakai Dex.",
+          "Solo: pemain yang menamatkan Dread 84 punya 10 Con di zone pertama dan 20 Con di Hollow, dengan 2 Str untuk setiap 1 Int. Sekarang Dex menggantikan Str.",
+          "Sesudah update pendapatnya terbagi. Seorang pemain bilang hybrid sudah mati, yang lain masih lebih suka hybrid di party penuh Dread 84.",
           "Jangan ambil tawaran +30% damage dengan bayaran 35% max HP. Seorang pemain cuma punya 108 HP di level 17 karena itu, padahal biasanya sekitar 160.",
         ],
         en: [
-          "In a party with a healer, one Dread 60 player runs Str and Int 1:1 without extra Con.",
-          "Solo: the player who cleared Dread 84 had 10 Con in the first zone and 20 Con in the Hollow, with 2 Str for every 1 Int.",
+          "In a party with a healer, one Dread 60 player ran Str and Int 1:1 without extra Con. That was before the update, so use Dex now.",
+          "Solo: the player who cleared Dread 84 had 10 Con in the first zone and 20 Con in the Hollow, with 2 Str for every 1 Int. Dex now takes the place of Str.",
+          "Opinions are split since the update. One player says hybrid is dead, another still prefers it in a full party at Dread 84.",
           "Don't take the deal that gives +30% damage for 35% of your max health. It left one player with only 108 health at level 17, when about 160 is normal.",
         ],
       },
@@ -595,14 +599,14 @@ export const stormslinger = {
       en: "The steps to reach the boss are in the main guide, under How to unlock the subclasses. For the fight itself, players suggest:",
       butir: {
         id: [
-          "Solo: hampir semua poin ke Con, 20 sampai 23 waktu kamu tiba, dan cuma 5 sampai 10 Str. Damage-nya datang dari boon.",
+          "Solo: hampir semua poin ke Con, 20 sampai 23 waktu kamu tiba, dan cuma 5 sampai 10 ke stat damage. Damage-nya datang dari boon.",
           "Jangan memakai vow yang menaikkan damage musuh di run itu.",
           "Kitsune atau Revenant paling aman untuk solo. Boon Dueling Step membantu: +40% crit chance sesudah kamu dodge.",
           "Kumpulkan 3 Mark, lalu habiskan boss-nya secepat mungkin.",
           "Berdua dengan Priest jauh lebih mudah.",
         ],
         en: [
-          "Solo: almost every point into Con, 20 to 23 by the time you arrive, and only 5 to 10 Str. The damage comes from boons.",
+          "Solo: almost every point into Con, 20 to 23 by the time you arrive, and only 5 to 10 in your damage stat. The damage comes from boons.",
           "Don't use vows that raise enemy damage on that run.",
           "Kitsune or Revenant are the safest for solo. The Dueling Step boon helps: +40% crit chance after you dodge.",
           "Build up 3 Marks, then finish the boss as fast as you can.",

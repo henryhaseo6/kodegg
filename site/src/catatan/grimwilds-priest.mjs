@@ -92,7 +92,7 @@ export const priest = {
           "Mending: Quiet Mercy membuat Mend lebih murah di Mercy, Lingering Grace membuatnya terus menyembuhkan 2 turn lagi, dan Saving Grace menyelamatkan teman yang seharusnya mati, sekali per camp.",
           "Afterglow: ambil Lightbearer dan Reflected Glow untuk ward, lalu Devotion supaya mana-mu tidak habis.",
           "Satu node Scourge untuk 15% heal, dan Aegis di cabang Blessing supaya Bless mengurangi 15% damage.",
-          "Conviction (Chains): heal naik sampai 30% selama kamu tetap di Mercy.",
+          "Conviction (Chains): dulu heal naik sampai 30% selama kamu tetap di Mercy. Menurut dua pemain, sejak New Beginnings kamu mengisi sebuah bar, yang lalu memberi heal besar ke teman paling terluka. Cek kartu di game.",
           "Poin sisa: Vigil (Focus menyembuhkan semua teman 3% HP), atau Absolution (15 mana kembali waktu musuh yang kamu Condemn mati).",
         ],
         en: [
@@ -101,7 +101,7 @@ export const priest = {
           "Mending: Quiet Mercy makes Mend cheaper in Mercy, Lingering Grace keeps it healing for 2 more turns, and Saving Grace saves an ally who would have died, once per camp.",
           "Afterglow: take Lightbearer and Reflected Glow for ward, then Devotion so you don't run out of mana.",
           "One Scourge node for 15% healing, and Aegis in the Blessing branch so Bless cuts damage by 15%.",
-          "Conviction (Chains): up to 30% more healing as long as you stay in Mercy.",
+          "Conviction (Chains): it used to give up to 30% more healing as long as you stayed in Mercy. Two players say that since New Beginnings you fill a bar instead, which then gives a big heal to your most wounded ally. Check the card in the game.",
           "Spare points: Vigil (Focus heals every ally for 3% of their health), or Absolution (15 mana back when an enemy you Condemned dies).",
         ],
       },
@@ -162,13 +162,13 @@ export const priest = {
       butir: {
         id: [
           "Rotasi: Mend, Radiance, lalu debuff seperti Condemn. Kalau Blessing sudah siap: Bless, Mend, Radiance.",
-          "Common: Tender Mercies tiga kali, Mutual Aid, Bedside Manner. Rare: Brimming, Lingering Care, Shared Light, Purge.",
+          "Rare: Shared Light dan Purge. Menurut penulisnya, Tender Mercies, Mutual Aid, Bedside Manner, Brimming, dan Lingering Care sudah hilang sejak New Beginnings.",
           "Legendary: Choir setiap kali muncul, lalu Everlasting Glow. Relic: Psalm of the Deep, lalu Wildgrowth, Rootpulse, atau Lifewell.",
           "Shrine of Oaths: Oath of the Sun cuma di hutan, sesudahnya Torrent, Tithe, lalu Apothecary.",
         ],
         en: [
           "Rotation: Mend, Radiance, then a debuff such as Condemn. When your Blessings are ready: Bless, Mend, Radiance.",
-          "Common: Tender Mercies three times, Mutual Aid, Bedside Manner. Rare: Brimming, Lingering Care, Shared Light, Purge.",
+          "Rare: Shared Light and Purge. According to the author, Tender Mercies, Mutual Aid, Bedside Manner, Brimming and Lingering Care are gone since New Beginnings.",
           "Legendary: Choir whenever you see it, then Everlasting Glow. Relic: Psalm of the Deep, then Wildgrowth, Rootpulse or Lifewell.",
           "Shrine of Oaths: Oath of the Sun only in the forest, after that Torrent, Tithe, then Apothecary.",
         ],
@@ -224,18 +224,18 @@ export const priest = {
       butir: {
         id: [
           "Relic: Psalm of the Deep, kata ketiganya. Jangan ambil Twin Aspect, karena berlawanan dengan Conviction.",
-          "Legendary: Twofold Light, Encore, Font of Life, Choir, Everlasting Glow. Arch Priest menaruh Choir paling atas, lalu Everlasting Glow, yang memberi ward besar.",
-          "Rare: Shared Light, Purifying Touch, Lingering Care, Purge, Judging Light, Cleansing Fire. Brimming dan Abiding Light juga bagus.",
-          "Common untuk heal: Tender Mercies, Mutual Aid, Brighter Glow, Benediction, Fervent Blessing, Steady Faith.",
+          "Legendary: Twofold Light, Encore, Choir, Everlasting Glow. Font of Life sudah tidak ada, kata pemain. Arch Priest menaruh Choir paling atas, lalu Everlasting Glow, yang memberi ward besar.",
+          "Rare: Shared Light, Purge, Judging Light, Cleansing Fire. Abiding Light juga bagus. Menurut pemain, Purifying Touch, Lingering Care, dan Brimming sudah tidak ada sejak New Beginnings.",
+          "Common untuk heal: Brighter Glow, Benediction, Fervent Blessing, Steady Faith. Tender Mercies dan Mutual Aid sudah dihapus.",
           "Common lain: Searing Light, lalu yang menambah HP seperti Thickened Skin dan Stonehide.",
           "Lewati di build healer: Even Scales, Turning Tides, Hallowed Ground, Wrathful Eye, Harsh Light.",
           "Dread Relic: Vow Ring atau Crown of Thorns supaya lebih tahan, Grave Wax supaya debuff-mu lebih lama.",
         ],
         en: [
           "Relic: Psalm of the Deep, all three agree. Don't take Twin Aspect, because it works against Conviction.",
-          "Legendary: Twofold Light, Encore, Font of Life, Choir, Everlasting Glow. Arch Priest puts Choir at the top, then Everlasting Glow, which gives a lot of ward.",
-          "Rare: Shared Light, Purifying Touch, Lingering Care, Purge, Judging Light, Cleansing Fire. Brimming and Abiding Light are good too.",
-          "Common for healing: Tender Mercies, Mutual Aid, Brighter Glow, Benediction, Fervent Blessing, Steady Faith.",
+          "Legendary: Twofold Light, Encore, Choir, Everlasting Glow. Font of Life is gone, players say. Arch Priest puts Choir at the top, then Everlasting Glow, which gives a lot of ward.",
+          "Rare: Shared Light, Purge, Judging Light, Cleansing Fire. Abiding Light is good too. Players say Purifying Touch, Lingering Care and Brimming are gone since New Beginnings.",
+          "Common for healing: Brighter Glow, Benediction, Fervent Blessing, Steady Faith. Tender Mercies and Mutual Aid were removed.",
           "Other Commons: Searing Light, then health boons such as Thickened Skin and Stonehide.",
           "Skip in a healing build: Even Scales, Turning Tides, Hallowed Ground, Wrathful Eye, Harsh Light.",
           "Dread Relic: Vow Ring or Crown of Thorns to be sturdier, Grave Wax to make your debuffs last longer.",
@@ -344,7 +344,7 @@ export const priest = {
         id: [
           "Oath: Vigor, Mercy, Wide Mercy, Iron, Judgment, Unbroken Faith, Brand, Penance, Zenith.",
           "Tree: keystone Wrathful Light, cabang Tempo sampai habis, Chains, Dawnfire, node pertama Scourge, Mending, dan Aegis di cabang Blessing.",
-          "Boon heal secukupnya: Abiding Light, Shared Light, Mutual Aid, Brimming. Legendary heal seperti Font of Life boleh dilewati.",
+          "Boon heal secukupnya: Abiding Light dan Shared Light. Mutual Aid sudah dihapus, dan menurut pemain Brimming serta Font of Life juga.",
           "Tandai Unbound Chains di camp. Legendary ini merantai semua musuh sekaligus.",
           "Boon damage: penulisnya sengaja tidak membagikan daftar sesudah update. Di daftar lamanya ada Turning Tides, Twin Aspect, Psalm of the Deep, Choir, dan Wrathful Eye. Twin Aspect sejak itu dilemahkan.",
           "Rare baru dengan syarat, seperti Grim Tally atau Blightcaller, menambah lebih banyak daripada Common yang sama untuk kedua kalinya.",
@@ -354,7 +354,7 @@ export const priest = {
         en: [
           "Oaths: Vigor, Mercy, Wide Mercy, Iron, Judgment, Unbroken Faith, Brand, Penance, Zenith.",
           "Tree: the Wrathful Light keystone, the whole Tempo branch, Chains, Dawnfire, the first Scourge node, Mending, and Aegis in the Blessing branch.",
-          "Just enough healing boons: Abiding Light, Shared Light, Mutual Aid, Brimming. You can skip Legendary healing boons such as Font of Life.",
+          "Just enough healing boons: Abiding Light and Shared Light. Mutual Aid was removed, and players say Brimming and Font of Life were too.",
           "Mark Unbound Chains at camp. This Legendary chains every enemy at once.",
           "Damage boons: the author chose not to share a list since the update. The older list has Turning Tides, Twin Aspect, Psalm of the Deep, Choir and Wrathful Eye. Twin Aspect has been weakened since.",
           "A new Rare with a condition, such as Grim Tally or Blightcaller, adds more than a second copy of the same Common.",
@@ -509,7 +509,7 @@ export const priest = {
         id: [
           "Twin Aspect: pukulan kedua Radiance turun dari 100% ke 50% damage.",
           "Shared Light turun dari 40% ke 25%.",
-          "Font of Life sekarang mengalirkan 30% heal yang berlebih ke teman yang paling terluka.",
+          "Font of Life mengalirkan 30% heal yang berlebih ke teman yang paling terluka. Sejak New Beginnings boon ini sudah tidak ada, kata pemain.",
           "Kindled Ring membuat Radiance versi Wrath 5 mana lebih murah, bukan memotong cooldown.",
           "Even Scales: skill berikutnya sesudah pindah aspect 15% lebih kuat, menggantikan heal dari Smite.",
           "Condemn versi Wrath cuma menyimpan damage dari pukulan langsung.",
@@ -518,7 +518,7 @@ export const priest = {
         en: [
           "Twin Aspect: the second Radiance hit dropped from 100% to 50% damage.",
           "Shared Light dropped from 40% to 25%.",
-          "Font of Life now passes 30% of overhealing to your most wounded ally.",
+          "Font of Life passed 30% of overhealing to your most wounded ally. Players say this boon is gone since New Beginnings.",
           "Kindled Ring makes Wrath Radiance cost 5 less mana instead of cutting its cooldown.",
           "Even Scales: your next spell after changing aspect is 15% stronger, replacing the healing from Smite.",
           "Wrath Condemn only stores damage from direct hits.",

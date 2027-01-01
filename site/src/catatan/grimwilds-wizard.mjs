@@ -287,8 +287,8 @@ export const boss = {
       id: "Bagian sulitnya adalah minigame menghindari peluru. Mulai Dread 45 ada gelombang kedua.",
       en: "The hard part is the bullet-dodging minigame. From Dread 45 there is a second set.",
       butir: {
-        id: ["Jauhkan kamera dan lihat lurus ke bawah, supaya kamu tidak terkena dari belakang.", "Berdiri di titik yang bercahaya sampai pecah, lalu pindah ke titik berikutnya. Kalau semuanya pecah, Vael kena stun.", "Kalau terlalu lama, matahari hitamnya meledak dan membunuh semua orang.", "Lompati tongkat yang menyapu lantai."],
-        en: ["Zoom out and look straight down, so nothing hits you from behind.", "Stand in the lit spot until it breaks, then move to the next one. When all of them are broken, Vael is stunned.", "If you take too long, the black sun explodes and kills everyone.", "Jump over the rods that sweep the floor."],
+        id: ["Jauhkan kamera dan lihat lurus ke bawah, supaya kamu tidak terkena dari belakang.", "Berdiri di titik yang bercahaya sampai pecah, lalu pindah ke titik berikutnya. Kalau semuanya pecah, Vael kena stun.", "Kalau terlalu lama, matahari hitamnya meledak dan membunuh semua orang.", "Lompati tongkat yang menyapu lantai.", "Fase Black Sun dari New Beginnings: satu hero membawa satu-satunya cahaya, jadi tetap di dekatnya.", "Catatan patch 1 Januari untuk ular ini di Dread 45: mataharinya tidak lagi muncul sesudah semua batu habis."],
+        en: ["Zoom out and look straight down, so nothing hits you from behind.", "Stand in the lit spot until it breaks, then move to the next one. When all of them are broken, Vael is stunned.", "If you take too long, the black sun explodes and kills everyone.", "Jump over the rods that sweep the floor.", "The Black Sun phase from New Beginnings: one hero carries the only light, so stay close to them.", "The 1 January patch note for this snake at Dread 45: the sun no longer comes out once every stone is gone."],
       },
     },
     {
@@ -366,7 +366,7 @@ export const belanja = {
       },
       foto: [g("oath-hollow-crown", "Oath of the Hollow Crown", "Oath of the Hollow Crown"), g("oath-blood", "Oath of Blood sesudah Christmas Update", "Oath of Blood after the Christmas Update")],
     },
-    { nama: t("Batas crit", "Crit caps"), id: "Di atas 100%, tambahan crit damage makin sedikit nilainya dan tidak pernah mencapai 175%. Crit chance di atas 30% juga dihitung lebih sedikit dan tidak pernah mencapai 55%, menurut kartu stat di dalam game. Sejak New Beginnings tiap poin Dex memberi 0,5% crit chance, dulu 0,3%, jadi kamu butuh lebih sedikit Dex.", en: "Past 100%, extra crit damage counts for less and never reaches 175%. Crit chance past 30% counts for less too and never reaches 55%, according to the in-game stat card. Since New Beginnings each point of Dex gives 0.5% crit chance, up from 0.3%, so you need less Dex." },
+    { nama: t("Batas crit", "Crit caps"), id: "Di atas 100%, tambahan crit damage makin sedikit nilainya dan tidak pernah mencapai 175%. Crit chance di atas 30% juga dihitung lebih sedikit dan tidak pernah mencapai 55%, menurut kartu stat di dalam game. Sejak New Beginnings tiap poin Dex memberi 0,5% crit chance, dulu 0,3%, jadi kamu butuh lebih sedikit Dex.", en: "Past 100%, extra crit damage counts for less and never reaches 175%. Crit chance past 30% counts for less too and never reaches 55%, according to the in-game stat card. Since New Beginnings each point of Dex gives 0.5% crit chance, up from 0.3%, so you need less Dex.", foto: [g("crit-chance-cap", "Kartu Critical Chance di dalam game", "The in-game Critical Chance card", 300)] },
     {
       nama: "Vow",
       id: "Vow menaikkan Dread. Isi tiap vow ada di panduan umum. Pilihan ini dari seorang pemain Stormslinger, 22 Desember, dan dia menyebutnya pendapat pribadi.",

@@ -48,8 +48,9 @@ export const warlock = {
       "Chant terus berjalan sendiri sesudah kamu memakainya. Kamu tidak perlu mengulangnya tiap turn.", "A chant keeps running on its own after you cast it. You don't need to cast it again every turn.", {
       butir: [
         ["Pasang Chant of Malice di musuh, lalu pukul musuh itu terus dengan Dark Bolt. Karena itu Malice lebih terasa di party.", "Put Chant of Malice on an enemy, then keep hitting that enemy with Dark Bolt. That is why Malice pays off more in a party."],
+        ["Pukulan knight milik Gravewarden tidak memicu Malice, kata seorang pemain.", "Hits from a Gravewarden's knights don't trigger Malice, one player says."],
         ["Biasanya cuma satu chant yang bisa berjalan. Boon Two Voices membuat Malice dan Ruin jalan bersamaan.", "Normally only one chant can run. The Two Voices boon lets Malice and Ruin run at the same time."],
-        ["Banyak node, boon, dan heirloom menyebut Shout dari sebuah chant. Shout memukul musuh, dan dengan heirloom Knotted Cord ia mengembalikan mana sesuai lamanya chant berjalan.", "Many nodes, boons and heirlooms mention a chant's Shout. A Shout hits enemies, and with the Knotted Cord heirloom it gives back mana based on how long the chant ran."],
+        ["Selama chant berjalan, tombolnya berubah jadi Shout dan gratis. Tekan lagi untuk memukul musuh dengan chant itu. Dengan heirloom Knotted Cord, Shout juga mengembalikan mana sesuai lamanya chant berjalan.", "While a chant is running, its button turns into Shout and is free. Press it again to hit enemies with that chant. With the Knotted Cord heirloom, a Shout also gives back mana based on how long the chant ran."],
         ["Malice lebih bagus untuk damage. Ruin dipakai untuk debuff dan, dengan boon Something Back, untuk menyembuhkan.", "Malice is better for damage. Ruin is for debuffs and, with the Something Back boon, for healing."],
       ],
     }),
@@ -68,7 +69,7 @@ export const warlock = {
       langkah: [
         ["Pakai Focus kalau mana awalmu tidak cukup untuk dua chant.", "Use Focus if your starting mana is too low for two chants."],
         ["Pasang Chant of Malice di musuh yang akan dipukul seluruh tim.", "Put Chant of Malice on the enemy the whole team will attack."],
-        ["Tambahkan Chant of Ruin kalau kamu punya boon Two Voices.", "Add Chant of Ruin if you have the Two Voices boon."],
+        ["Tambahkan Chant of Ruin kalau kamu punya boon Two Voices. Urutan seorang pemain: Dark Bolt, Malice, Dark Bolt, Ruin, lalu Dark Bolt terus.", "Add Chant of Ruin if you have the Two Voices boon. One player's order: Dark Bolt, Malice, Dark Bolt, Ruin, then only Dark Bolt."],
         ["Serang terus dengan Dark Bolt supaya Malice terus terpicu.", "Keep attacking with Dark Bolt so Malice keeps triggering."],
         ["Beri False Self ke teman yang paling sering diserang.", "Give False Self to the ally who gets attacked the most."],
       ],
@@ -80,15 +81,15 @@ export const warlock = {
         ["Seorang pemain membaliknya jadi 2 Con untuk setiap 1 Faith mulai Dread 50.", "One player flips that to 2 Con for every 1 Faith from Dread 50 on."],
         ["15 Faith membuka Spread the Word: buff atau debuff pertamamu di tiap fight juga mengenai target kedua dengan setengah kekuatan.", "15 Faith unlocks Spread the Word: the first buff or debuff you use each fight also lands on a second target at half strength."],
         ["35 Faith membuka Lasting Word: buff dan debuff yang habis bertahan 1 turn lagi dengan setengah kekuatan.", "35 Faith unlocks Lasting Word: buffs and debuffs that run out stay 1 more turn at half strength."],
-        ["Jangan isi Strength. Int cuma menambah mana, dan kebanyakan pemain melewatinya.", "Put nothing into Strength. Int only adds mana, and most players skip it."],
+        ["Jangan isi Strength. Int menambah mana, dan 15 Int membuka Clear Head: sekali tiap fight, Focus tidak memakai turn-mu. Lebih dari itu belum perlu.", "Put nothing into Strength. Int adds mana, and 15 Int unlocks Clear Head: once a fight, Focus doesn't use your turn. You don't need more than that yet."],
       ],
     }),
     b("Skill tree build bayangan", "Skill tree for the shadow build",
-      "Tree milik kkinouee untuk solo, dengan kesembilan oath-nya. Hampir semuanya ada di sisi kanan.", "kkinouee's solo tree with all nine oaths. Nearly everything is on the right side.", {
+      "Tree milik kkinouee untuk solo, dengan kesembilan oath-nya. Lebih dari separuhnya ada di sisi kanan.", "kkinouee's solo tree with all nine oaths. More than half of it is on the right side.", {
       pajang: ["Longer They Wait", "Same Hand"],
       langkah: [
-        ["Ambil jalan ke kanan bawah sampai keystone Crowd of Shadows. Kejar ini dulu: tanpa keystone ini bayanganmu terlalu sedikit.", "Go down and right to the Crowd of Shadows keystone. Rush it first: without it you have too few shadows."],
-        ["Lanjut ke cabang False Self di kanan, termasuk Longer They Wait.", "Continue into the False Self branch on the right, including Longer They Wait."],
+        ["Isi dulu cabang False Self di kanan, termasuk Longer They Wait. Keystone Crowd of Shadows baru terbuka sesudah sekitar 15 poin di sisi Many Shadows. Ambil begitu bisa, karena tanpa keystone ini bayanganmu terlalu sedikit.", "Fill the False Self branch on the right first, including Longer They Wait. The Crowd of Shadows keystone only opens after about 15 points on the Many Shadows side. Take it as soon as you can, because without it you have too few shadows."],
+        ["Ambil keystone Crowd of Shadows di kanan bawah begitu syarat poinnya terpenuhi.", "Take the Crowd of Shadows keystone at the lower right once you meet its point requirement."],
         ["Naik ke cabang Turn Loose di kanan atas dan ambil Same Hand.", "Move up to the Turn Loose branch at the upper right and take Same Hand."],
         ["Sesudah itu baru cabang The Long Dark di kanan bawah, cabang Shouts di atas, dan ujung bawah cabang Ruin di kiri atas.", "Only then take The Long Dark branch at the lower right, the Shouts branch at the top and the lower end of the Ruin branch at the upper left."],
       ],
@@ -103,7 +104,7 @@ export const warlock = {
       ],
       langkah: [
         ["Ambil cabang Malice di kiri dulu sampai ke ujungnya.", "Take the Malice branch on the left first, all the way to its end."],
-        ["Ambil keystone Never Silent di kiri atas.", "Take the Never Silent keystone at the upper left."],
+        ["Keystone Never Silent di kiri atas butuh sekitar 15 poin di sisi Dark Voice. kkinouee menyarankannya untuk party, tapi pemain di gambar ini tidak mengambilnya dan seorang pemain lain menganggapnya biasa saja.", "The Never Silent keystone at the upper left needs about 15 points on the Dark Voice side. kkinouee suggests it for parties, but the player in this picture did not take it and another player finds it unimpressive."],
         ["Mau memakai Ruin juga? Lanjut ke cabang Ruin dan ambil Worn Down.", "Want to use Ruin as well? Continue into the Ruin branch and take Worn Down."],
         ["Sisa poinnya bisa ke cabang Turn Loose di kanan atas, seperti di gambar. Node Same Hand ada di cabang itu.", "Spend what is left on the Turn Loose branch at the upper right, as in the picture. The Same Hand node is in that branch."],
       ],
@@ -118,7 +119,7 @@ export const warlock = {
       ],
     }),
     b("Boon Legendary", "Legendary boons",
-      "Kelasnya sangat bergantung pada tiga boon ini. Kalau salah satunya muncul, ambil.", "The class leans heavily on these three boons. If one shows up, take it.", {
+      "Class ini sangat bergantung pada tiga boon ini. Kalau salah satunya muncul, ambil.", "The class leans heavily on these three boons. If one shows up, take it.", {
       butir: [
         ["Walks Beside You: satu bayangan tambahan selalu berdiri di sampingmu. Kalau meledak, ia kembali di awal turn-mu berikutnya. Terbaik untuk build bayangan.", "Walks Beside You: one extra shadow always stands beside you. If it bursts, it's back at the start of your next turn. Best for the shadow build."],
         ["Two Voices: Malice dan Ruin bisa berjalan bersamaan. Untuk build chant.", "Two Voices: Malice and Ruin can run at the same time. For the chant build."],
@@ -129,10 +130,12 @@ export const warlock = {
     b("Boon Common dan Rare", "Common and Rare boons",
       "Ambil yang cocok dengan build-mu. Angkanya dari kartu di tingkat yang terlihat di screenshot.", "Take the ones that fit your build. The numbers are from cards at the level shown in the screenshots.", {
       butir: [
-        ["Thick Dark (Common): False Self memberi hero-nya Ward senilai 6% max HP. Kata seorang pemain, bayangan dari Walks Beside You tidak ikut memberi Ward.", "Thick Dark (Common): False Self Wards its hero for 6% of their max health. One player says the shadow from Walks Beside You gives no Ward."],
+        ["Thick Dark (Common): False Self memberi hero-nya Ward senilai 6% max HP di level 3, level tertingginya. Kata seorang pemain, bayangan dari Walks Beside You tidak ikut memberi Ward.", "Thick Dark (Common): False Self Wards its hero for 6% of their max health at level 3, its highest level. One player says the shadow from Walks Beside You gives no Ward."],
         ["Quick Change (Common): waktu bayangan meledak, ada peluang 15% cooldown False Self berkurang 1 turn.", "Quick Change (Common): when a shadow bursts, there is a 15% chance to take 1 turn off False Self's cooldown."],
         ["Something Back (Common): Shout dari Ruin menyembuhkan teman dengan HP terendah, 1% max HP untuk tiap musuh yang kena.", "Something Back (Common): Ruin's Shout heals the ally lowest on health for 1% of their max health for each enemy it hits."],
         ["Opportunist (Rare): +15% damage ke musuh yang punya efek buruk apa pun.", "Opportunist (Rare): +15% damage to enemies with any harmful effect."],
+        ["Stubborn Shadow (Rare): bayanganmu punya peluang 35% untuk tetap berdiri, kata seorang pemain. Cocok untuk build bayangan.", "Stubborn Shadow (Rare): your shadow has a 35% chance to stay, one player says. Good for the shadow build."],
+        ["Pile On (Common): seranganmu memberi 3% lebih banyak damage untuk tiap efek buruk di musuh, paling banyak 3 efek.", "Pile On (Common): your attacks deal 3% more damage for each harmful effect on the enemy, counting up to 3."],
       ],
     }),
     b("Wand dan gear", "Wands and gear",
@@ -158,7 +161,7 @@ export const warlock = {
       butir: [
         ["Hellsworn: pilihan pertama untuk damage.", "Hellsworn: the first pick for damage."],
         ["Kitsune: untuk solo, karena ada heal dan pengurang damage.", "Kitsune: for solo play, because it brings a heal and damage reduction."],
-        ["Corvin: kalau kamu belum punya ras Mythic. Penulisnya sendiri belum yakin.", "Corvin: if you don't have a Mythic race yet. The author is not sure about it either."],
+        ["Corvin: mungkin bagus, kata kkinouee, tapi belum yakin. Pemain lain menyarankan Corvin atau Runeborn kalau kamu belum punya Kitsune.", "Corvin: might be good, says kkinouee, without being sure. Another player suggests Corvin or Runeborn if you don't have Kitsune."],
       ],
     }),
     b("Solo atau party", "Solo or party",
@@ -184,7 +187,7 @@ export const warlock = {
     b("Kesalahan yang sering terjadi", "Common mistakes",
       "Tiga hal yang paling sering membuat class ini terasa lemah.", "Three things that most often make this class feel weak.", {
       butir: [
-        ["Memakai chant ulang tiap turn. Cukup sekali, lalu serang dengan Dark Bolt.", "Casting the chant again every turn. Once is enough, then attack with Dark Bolt."],
+        ["Menekan tombol chant lagi tepat sesudah memakainya. Tekanan kedua adalah Shout, dan chant yang baru berjalan belum sempat tumbuh. Serang dulu dengan Dark Bolt.", "Pressing the chant button again right after casting it. The second press is the Shout, and a fresh chant has had no time to grow. Attack with Dark Bolt first."],
         ["Memakai Turn Loose dengan satu bayangan yang baru dipasang. Damage-nya cuma 9 dasar, dan perlindunganmu hilang.", "Using Turn Loose with one fresh shadow. It deals only 9 base damage, and you lose your protection."],
         ["Membagi poin ke kedua sisi skill tree sejak awal. Selesaikan satu keystone dulu.", "Splitting points between both sides of the skill tree early. Finish one keystone first."],
       ],

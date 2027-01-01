@@ -27,7 +27,7 @@ export const gravewarden = {
         ["Beli quest Gravewarden di toko Rune.", "Buy the Gravewarden quest in the Rune shop."],
         ["Mainkan run Dread 25 atau lebih sebagai Wizard.", "Play a run at Dread 25 or higher as a Wizard."],
         ["Cari Sunken Yard di pilihan jalan. Dulu namanya Sunken Barrow.", "Look for the Sunken Yard among the roads. It used to be called the Sunken Barrow."],
-        ["Kalahkan boss barunya, pengganti Barrow King. Bawa tim: pemain menyebutnya sangat sulit, dengan lebih dari 100 damage per serangan di Dread 25.", "Beat the new boss that replaced the Barrow King. Bring a team: players call it very hard, with over 100 damage per attack at Dread 25."],
+        ["Kalahkan boss barunya, pengganti Barrow King. Bawa tim: seorang pemain menyebutnya sangat sulit, dengan lebih dari 100 damage per serangan di Dread 25.", "Beat the new boss that replaced the Barrow King. Bring a team: one player calls it extremely hard, with over 100 damage per attack at Dread 25."],
       ],
     }),
     b("Cara kerjanya", "How it works",
@@ -122,7 +122,7 @@ export const gravewarden = {
       langkah: [
         ["Turn 1: panggil Iron Reaper dan Chained Beast, lalu Focus.", "Turn 1: raise Iron Reaper and Chained Beast, then Focus."],
         ["Turn 2: pakai Grave Union. Black King datang dengan pedang di tingkat 2.", "Turn 2: use Grave Union. The Black King arrives with his sword at height 2."],
-        ["Turn 3: panggil Blind Marksman dan Headsman, lalu pasang Wisps di boss.", "Turn 3: raise Blind Marksman and Headsman, then put Wisps on the boss."],
+        ["Turn 3: panggil Blind Marksman dan Headsman. Ini butuh keystone No Rest for the Dead, yang membuat satu Raise tiap turn tidak memakai turn-mu. Wisps bisa menyusul di turn 4.", "Turn 3: raise Blind Marksman and Headsman. This needs the No Rest for the Dead keystone, which lets one Raise each turn not use your turn. Wisps can follow on turn 4."],
         ["Pakai Lift satu kali supaya pedangnya di tingkat 3.", "Use Lift once to bring the sword to height 3."],
         ["Turn 4 atau 5: perintahkan Let It Fall sewaktu boss kena Vulnerable.", "Turn 4 or 5: order Let It Fall while the boss is Vulnerable."],
       ],
@@ -213,7 +213,7 @@ export const gravewarden = {
       ],
     }),
     b("Solo atau party", "Solo or party",
-      "Kuat di kedua-duanya, tapi kamu penyerang dengan satu pukulan besar, bukan damage terus-menerus.", "Good at both, but you deal one huge hit rather than steady damage.", {
+      "Lebih kuat di party. Solo bisa, tapi beberapa pemain bilang class ini cepat mati sendirian. Damage-mu datang dari satu pukulan besar, bukan terus-menerus.", "Stronger in a party. Solo is possible, but several players say this class dies fast alone. Your damage comes from one huge hit, not steadily.", {
       butir: [
         ["Party: ajak Priest atau Paladin, dan siapa pun yang memberi Vulnerable sebelum Let It Fall. Satu tim berempat menamatkan Dread 45 dengan Gravewarden sebagai pemberi damage terbesar.", "Party: bring a Priest or Paladin, and anyone who applies Vulnerable before Let It Fall. One team of four cleared Dread 45 with the Gravewarden dealing the most damage."],
         ["Solo: seorang pemain menamatkan Dread 40 sendirian dengan build burst, bahkan sebelum patch. Belum ada bukti solo di atas itu.", "Solo: one player cleared Dread 40 alone with a burst build, even before the patch. Nobody has shown a higher solo clear yet."],
@@ -227,14 +227,15 @@ export const gravewarden = {
         ["Kenapa knight-ku diam? Pilih perintah di kartunya dan pastikan mana-mu cukup.", "Why do my knights stand still? Pick an order on their cards and make sure you have enough mana."],
         ["Apakah Open Grave membangkitkan boss? Tidak. Hantu boss cuma menyerang sampai dua musuh lain untuk 8 damage.", "Does Open Grave raise bosses? No. A boss's ghost only hits up to two other enemies for 8."],
         ["Berapa knight sekaligus? Satu depan, satu belakang, dan satu general. Musuh yang bangkit tidak dihitung.", "How many knights at once? One in front, one in the back and one general. Risen enemies come on top."],
-        ["Masih perlu mana potion? Tidak, kata NAVlGATOR. Soul Pull dan Focus sudah cukup.", "Do I still need mana potions? No, says NAVlGATOR. Soul Pull and Focus are enough."],
+        ["Masih perlu mana potion? Tidak kalau kamu punya boon Catch Your Breath, kata NAVlGATOR, karena Soul Pull dan Iron Reaper mengembalikan mana. Untuk solo NAVlGATOR tetap menyarankan Oath of the Apothecary, karena moth mencuri mana.", "Do I still need mana potions? Not if you have the Catch Your Breath boon, says NAVlGATOR, because Soul Pull and Iron Reaper give mana back. For solo play NAVlGATOR still advises Oath of the Apothecary, because moths steal mana."],
       ],
     }),
     b("Kesalahan yang sering terjadi", "Common mistakes",
       "Yang paling sering muncul di channel builds.", "The ones that come up most in the builds channel.", {
       butir: [
-        ["Memakai Death Bargain tepat sesudah Grave Union. General-mu meledak sebelum pedangnya jatuh. Pakai cuma kalau ia tinggal 2 turn lagi.", "Using Death Bargain right after Grave Union. Your general bursts before the sword falls. Use it only when he has 2 turns left."],
+        ["Memakai Death Bargain terlalu awal. Sesudah 2 turn semua yang berdiri meledak, termasuk general-mu. Pakai cuma kalau Let It Fall pasti jatuh dalam 2 turn itu.", "Using Death Bargain too early. After 2 turns everyone who is out bursts, your general included. Use it only when Let It Fall is sure to land within those 2 turns."],
         ["Mengganti knight di turn pertamanya. Burst-nya cuma 1.", "Replacing a knight on his first turn. His burst is only 1."],
+        ["Membiarkan Wickmoth hidup di Hollow Below. Mereka mencuri mana, dan tanpa mana knight-mu diam dan Grave Union tidak bisa dipakai. Seorang pemain kalah solo karena ini.", "Leaving Wickmoths alive in the Hollow Below. They steal mana, and without mana your knights stand still and you can't use Grave Union. One player lost a solo run to this."],
         ["Menghabiskan mana sendiri, sehingga kedua knight tidak bisa bergerak.", "Spending all your mana yourself, so both knights can't act."],
         ["Mengira knight melindungimu. Musuh tetap menyerang kamu, jadi bawa heal atau ward.", "Expecting knights to protect you. Enemies still attack you, so bring healing or wards."],
       ],

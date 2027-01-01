@@ -88,7 +88,7 @@ export const ranger = {
       butir: {
         id: [
           "Exposed: musuh dengan Mark penuh tidak bisa dodge atau block, jadi tembakan besarmu pasti kena.",
-          "Steady Aim, pasif bawaan class ini: 15% crit chance lebih ke musuh yang kamu tembak di turn sebelumnya. Tembak dulu target yang mau dihabisi. Ini salah satu alasan banyak pemain tidak menaruh poin di Dex.",
+          "Steady Aim, pasif bawaan class ini: 15% crit chance lebih ke musuh yang kamu tembak di turn sebelumnya. Tembak dulu target yang mau dihabisi.",
           "Sesudah Arrow Rain, cuma musuh paling kanan yang dihitung sebagai musuh yang kamu tembak.",
           "Survivalist: pertama kali HP-mu turun di bawah setengah, kamu jadi Evasive dan pulih 14% HP, ditambah 0,3% per poin Dex. Ini satu-satunya heal bawaan class ini, dan cuma jalan di dalam fight.",
           "Wayfarer (bawah): draft pertama sesudah tiap dua camp pasti berisi kartu Rare atau lebih tinggi, dan kartu yang kamu bakar diganti kartu dengan rarity yang sama atau lebih tinggi. Neqris mengambilnya karena Ranger butuh banyak boon tertentu.",
@@ -98,7 +98,7 @@ export const ranger = {
         ],
         en: [
           "Exposed: enemies with full Marks can't dodge or block, so your big shots always land.",
-          "Steady Aim, a passive every Ranger already has: 15% more crit chance against the enemy you shot on your last turn. Shoot the target you want to kill one turn earlier. It is one reason many players put no points into Dex.",
+          "Steady Aim, a passive every Ranger already has: 15% more crit chance against the enemy you shot on your last turn. Shoot the target you want to kill one turn earlier.",
           "After Arrow Rain, only the enemy furthest to the right counts as the one you shot.",
           "Survivalist: the first time you drop below half health, you become Evasive and heal 14% of your health, plus 0.3% per point of Dex. It is the only healing built into the class, and it only works inside a fight.",
           "Wayfarer (bottom): the first draft after every other camp always has a Rare or better card, and a card you burn is replaced with one of the same rarity or better. Neqris takes it because Ranger needs many specific boons.",
@@ -159,27 +159,28 @@ export const ranger = {
     { nama: t("Ras", "Race"), id: "Kitsune untuk solo, Hellsworn untuk damage di party. Tanpa ras Mythic, Corvin paling bagus: 20% damage lebih ke musuh di bawah setengah HP. Pilih varian Goose untuk party, Gobblevein untuk solo karena sedikit menyembuhkan. Sesudah itu Felari, Feyborn, atau Human.", en: "Kitsune for solo, Hellsworn for damage in a party. Without a Mythic race, Corvin is best: 20% more damage to enemies below half health. Take the Goose variant for parties, Gobblevein for solo because it heals a little. After those, Felari, Feyborn or Human." },
     {
       nama: t("Stat", "Stats"),
-      id: "Jangan taruh poin di Dex. 5 Dex yang terlihat di screenshot pemain datang dari skill tree. Bagi poinnya ke Str dan Con, tergantung cara mainmu:",
-      en: "Never put points into Dex. The 5 Dex you see in players' screenshots comes from the skill tree. Split your points between Str and Con, depending on how you play:",
+      id: "Sejak New Beginnings Ranger adalah class Dex. Hampir semua skill-nya naik dengan Finesse, yaitu Dex, dan Str cuma dihitung setengah. Kata penulis salah satu build, cuma Bear Trap yang masih naik dengan Str. Bagi poinnya ke Dex dan Con:",
+      en: "Since New Beginnings the Ranger is a Dex class. Almost all of its skills grow with Finesse, which is Dex, and Str only counts for half. One build's author says only Bear Trap still grows with Str. Split your points between Dex and Con:",
       butir: {
         id: [
-          "Party: 2 Str untuk setiap 1 Con.",
-          "Solo: 2 Con untuk setiap 1 Str. Pemain yang menamatkan Dread 60 solo tanggal 22 Desember punya hampir 200 HP dan cuma sekitar 8 Str.",
+          "Party, dari panduan Ranger yang sudah diperbarui: 2 Dex untuk setiap 1 Con, sampai kamu punya 8-12 Con sebelum Sable dan Oriel.",
+          "Di Dread 84 dengan 2 pemain atau lebih, penulisnya naik sampai 15-20 Con sebelum Undercoil dan Vael.",
+          "Solo: lebih banyak Con daripada Dex, misalnya 2 Con untuk setiap 1 Dex. Pemain yang menamatkan Dread 60 solo tanggal 22 Desember punya hampir 200 HP.",
           "Patokan HP dari Neqris: tidak ada satu crit pun yang langsung membunuhmu. Pemain lain mengejar 100 HP di boss pertama, lalu 150 sampai 200 di boss terakhir mulai Dread 40.",
-          "Contoh untuk party di Dread 84, level 17: 31 Str, 18 Con, 5 Dex, dengan 228 HP.",
+          "Panduan dan screenshot sebelum 31 Desember masih memakai Str. Jangan ditiru untuk stat-nya.",
           "Di atas 20 Con, tiap poinnya menambah HP lebih sedikit.",
           "Crit damage di atas sekitar 138% cuma dihitung kira-kira setengahnya. Dodge mulai dipotong di 25% dan berhenti di 50%.",
         ],
         en: [
-          "Party: 2 Str for every 1 Con.",
-          "Solo: 2 Con for every 1 Str. The player who cleared Dread 60 solo on 22 December had almost 200 health and only about 8 Str.",
+          "Party, from the updated Ranger guide: 2 Dex for every 1 Con, until you have 8 to 12 Con before Sable and Oriel.",
+          "At Dread 84 with 2 or more players, its author goes up to 15 to 20 Con before Undercoil and Vael.",
+          "Solo: more Con than Dex, for example 2 Con for every 1 Dex. The player who cleared Dread 60 solo on 22 December had almost 200 health.",
           "Neqris's rule for health: no single crit may kill you. Another player aims for 100 health at the first boss, then 150 to 200 at the last one from Dread 40.",
-          "An example for a party at Dread 84, level 17: 31 Str, 18 Con, 5 Dex, with 228 health.",
+          "Guides and screenshots from before 31 December still use Str. Don't copy their stats.",
           "Above 20, each point of Con adds less health.",
           "Crit damage beyond about 138% counts for roughly half. Dodge softens at 25% and stops at 50%.",
         ],
       },
-      foto: [g("stat-strength", "Yang didapat dari satu poin Strength", "What one point of Strength gives"), g("stat-dexterity", "Yang didapat dari satu poin Dexterity", "What one point of Dexterity gives")],
     },
     {
       nama: t("Urutan skill", "Skill order"),
@@ -246,12 +247,12 @@ export const ranger = {
       foto: [g("wyrmtooth-charm", "Wyrmtooth Charm dari Murkwyrm di Hollow", "Wyrmtooth Charm from the Murkwyrm in the Hollow")],
     },
     {
-      nama: t("Pilihan lain: Strength penuh dengan dua tombol", "Another option: all Strength with two buttons"),
-      id: "Dibagikan 27 Desember oleh pemain yang sama dengan build Strength Stormslinger. Di tree yang penuh, cooldown Aimed Shot dan Arrow Rain sama-sama 1 turn, jadi kamu tinggal bergantian memakai keduanya, ditambah ult.",
-      en: "Shared on 27 December by the player behind the all-Strength Stormslinger build. With a full tree, Aimed Shot and Arrow Rain both have a 1-turn cooldown, so you simply alternate them and add the ult.",
+      nama: t("Pilihan lain: satu stat penuh dengan dua tombol", "Another option: all in one stat with two buttons"),
+      id: "Dibagikan 27 Desember oleh pemain yang sama dengan build satu stat Stormslinger, waktu stat-nya masih Str. Di tree yang penuh, cooldown Aimed Shot dan Arrow Rain sama-sama 1 turn, jadi kamu tinggal bergantian memakai keduanya, ditambah ult.",
+      en: "Shared on 27 December by the player behind the one-stat Stormslinger build, when that stat was still Str. With a full tree, Aimed Shot and Arrow Rain both have a 1-turn cooldown, so you simply alternate them and add the ult.",
       butir: {
         id: [
-          "Stat: 10 sampai 15 Con, sisanya Str. Ras apa pun boleh.",
+          "Stat: 10 sampai 15 Con, sisanya Dex. Ras apa pun boleh.",
           "Oath: Vigor, Fleet, Piercing Shot, Iron, Hawk, Patient Hunter, Bead, Squall, Endless Quiver.",
           "Keystone-nya Single Quarry, yang justru dilewati kebanyakan pemain lain.",
           "Heirloom Fletcher's Satchel, Veinglass Earring, 2 Emerald Ring atau satu diganti Gloom-Eye, kalung Wyrmtooth Charm, dan jubah yang menambah max HP.",
@@ -259,7 +260,7 @@ export const ranger = {
           "Untuk mulai, penulisnya dan seorang pemain lain menyarankan sisi kanan tree dulu demi Arrow Rain. Neqris tetap menyarankan sisi kiri.",
         ],
         en: [
-          "Stats: 10 to 15 Con, the rest into Str. Any race works.",
+          "Stats: 10 to 15 Con, the rest into Dex. Any race works.",
           "Oaths: Vigor, Fleet, Piercing Shot, Iron, Hawk, Patient Hunter, Bead, Squall, Endless Quiver.",
           "It takes the Single Quarry keystone, which most other players skip.",
           "The Fletcher's Satchel heirloom, Veinglass Earrings, 2 Emerald Rings or one of them swapped for a Gloom-Eye, the Wyrmtooth Charm necklace and a cape with max health.",
@@ -268,7 +269,7 @@ export const ranger = {
         ],
       },
       foto: [
-        g("ranger-tree-single-quarry", "Tree Strength penuh dengan keystone Single Quarry menyala", "The all-Strength tree with the Single Quarry keystone lit", true),
+        g("ranger-tree-single-quarry", "Tree build ini dari 27 Desember, dengan keystone Single Quarry menyala", "The tree for this build from 27 December, with the Single Quarry keystone lit", true),
       ],
     },
     {
@@ -440,8 +441,8 @@ export const ranger = {
       id: "Yang paling sering dikoreksi di utasnya:",
       en: "What gets corrected most in the thread:",
       butir: {
-        id: ["Tidak pernah membuka quiver, lalu heran damage-nya kecil.", "Menembakkan Aimed Shot di turn 2 padahal musuhnya tidak mati.", "Menaruh poin di Dex sampai 15.", "Mengandalkan dodge. Build dengan dodge hampir 50% pun tetap sering kena."],
-        en: ["Never opening the quiver, then wondering why the damage is low.", "Firing Aimed Shot on turn 2 when it doesn't kill.", "Putting points into Dex up to 15.", "Relying on dodge. Even builds with almost 50% dodge still get hit a lot."],
+        id: ["Tidak pernah membuka quiver, lalu heran damage-nya kecil.", "Menembakkan Aimed Shot di turn 2 padahal musuhnya tidak mati.", "Masih menaruh poin di Str seperti di panduan lama.", "Mengandalkan dodge. Build dengan dodge hampir 50% pun tetap sering kena."],
+        en: ["Never opening the quiver, then wondering why the damage is low.", "Firing Aimed Shot on turn 2 when it doesn't kill.", "Still putting points into Str, as older guides say.", "Relying on dodge. Even builds with almost 50% dodge still get hit a lot."],
       },
     },
     {
