@@ -1202,6 +1202,8 @@ export const PENGUMUMAN_MANUAL = [
   // mencatat HALLOWEEN2026. `masihAktif`: halaman Den yang dibuka di browser hari itu masih mencatat
   // FREE, plsfix, dan xmas2026 ACTIVE; jumlah hadiah ketiganya juga dari sana, pengumumannya tak menyebutnya.
   ...[
+    // Gamenya tak disebut. Project Delta satu-satunya game publik Vikings Studio per 1 Jan 2027, dan semua kode lama di channel ini miliknya. Hadiahnya tak disebut.
+    { waktu: "2027-01-01T17:57:40.385Z", url: "https://discord.com/channels/445330765891371040/565265744133226504/1588617220236386487", teks: "new code: year2027", kode: [{ code: "year2027" }] },
     { waktu: "2026-12-11T21:25:00Z", masihAktif: "2026-12-19T10:37:00Z", teks: "wipe is now out and a bit of extra content is coming in a few days\nnew code: xmas2026", kode: [{ code: "xmas2026", reward: "200 Delta Bux" }] },
     { waktu: "2026-10-09T11:34:00Z", teks: "0.62 (Free delta bux: halloween2026)\ncode: halloween2026", kode: [{ code: "halloween2026", reward: "Free delta bux" }] },
     { waktu: "2026-08-21T18:51:00Z", masihAktif: "2026-12-19T10:37:00Z", teks: "codes for free deltabux:\n\nFREE\nplsfix", kode: [{ code: "FREE", reward: "200 Delta Bux" }, { code: "plsfix", reward: "200 Delta Bux" }] },
@@ -1604,6 +1606,8 @@ export const PENGUMUMAN_MANUAL = [
     { game: "build-a-muay-thai-gym", nama: "Build a Muay Thai Gym", event: "4376836102525420085", waktu: "2026-12-29T08:15:17Z", berlaku: "2027-01-03T16:59:59Z", teks: "เตะส่งปีเก่า 31 ธ.ค. – 3 ม.ค. (เวลาไทย)\nโค้ด NEWYEARMUAY2027 รับเงินบาทฟรี ใช้ได้ 29 ธ.ค. – 3 ม.ค.", kode: [{ code: "NEWYEARMUAY2027", reward: "free Baht" }] },
     // Dicocokkan dengan teks utuh event-nya 31 Des 2026: event-nya sampai 3 Jan 19:00 UTC. Hadiahnya cuma ditulis "free rewards", tanggal berakhir kodenya tak disebut.
     { game: "ragdoll-prison", nama: "Ragdoll Prison", event: "2284907914951000643", waktu: "2026-12-31T17:50:14.978Z", teks: "Use code UPDATE32 in Settings for free rewards.", kode: [{ code: "UPDATE32" }] },
+    // Dicocokkan dengan teks utuh event-nya 1 Jan 2027: event-nya sampai 31 Mar 15:09 UTC, tanggal berakhir kodenya tak disebut.
+    { game: "tiny-skies", nama: "Tiny Skies", event: "4714864112925016698", waktu: "2027-01-01T13:40:21.119Z", teks: "Use code HOLIDAY for 10,000 free credits (CODES tab in the hangar, once per player)", kode: [{ code: "HOLIDAY", reward: "10,000 free credits" }] },
   ].map(({ nama, event, ...e }) => ({ platform: "roblox", server: `${nama} (event Roblox)`, url: `https://www.roblox.com/events/${event}`, dariTeks: true, ...e })),
   // Pengumuman resmi di grup Roblox developernya, dibaca 28 Des 2026 (src/grup-roblox.mjs). Tanggal berakhir kodenya tak disebut, kecuali yang diberi `berlaku`.
   ...[
@@ -1651,6 +1655,8 @@ export const PENGUMUMAN_MANUAL = [
     { game: "criminal-simulator", nama: "Criminal Simulator", grup: "206554150", post: "c77d9062-3bd7-4647-8c9e-a8dbe626c5ef", waktu: "2027-01-01T14:44:23.966Z", masihAktif: "2027-01-01T14:44:23.966Z", teks: "use code MAFIA for +1 level\n\nworking codes:\nCHRISTMAS - 1 god mode\nMINING - +1 level\nRAIN - +1 level\nHEIST - $1250\nISLAND - $1000\nCITY - $1000\nPOLICE - $1500", kode: [{ code: "MAFIA", reward: "+1 level" }, { code: "CHRISTMAS", reward: "1 god mode" }, { code: "MINING", reward: "+1 level" }, { code: "RAIN", reward: "+1 level" }, { code: "HEIST", reward: "$1250" }, { code: "ISLAND", reward: "$1000" }, { code: "CITY", reward: "$1000" }, { code: "POLICE", reward: "$1500" }] },
     { game: "criminal-simulator", nama: "Criminal Simulator", grup: "206554150", post: "c77d9062-3bd7-4647-8c9e-a8dbe626c5ef", waktu: "2027-01-01T14:44:23.966Z", masihAktif: "2027-01-01T14:44:23.966Z", teks: "code ROBBER for 1 free god mode (9999 uses)", kode: [{ code: "ROBBER", reward: "1 free god mode", batas: 9999 }] },
     { game: "savannah-life", nama: "Savannah Life", grup: "34481840", post: "afad9dc8-4c5d-4de6-abb3-cf69facd343e", waktu: "2027-01-01T16:01:19.455Z", teks: "Use code LOOKOUT for free coins!", kode: [{ code: "LOOKOUT", reward: "free coins" }] },
+    // "expires in a week" dihitung 7 hari dari jam pengumumannya.
+    { game: "facecard-makeup-showdown", nama: "Facecard: Makeup Showdown", grup: "672339572", post: "778b12f5-cd56-4839-a394-a3fa99d9663f", waktu: "2027-01-01T03:47:55.380Z", berlaku: "2027-01-08T03:47:55Z", teks: 'use Code "2027" for 2027$ and 2 Spotlight Reactions\nexpires in a week', kode: [{ code: "2027", reward: "2027$ and 2 Spotlight Reactions" }] },
     { game: "ishin", nama: "Ishin", grup: "125172787", post: "7113548c-5261-4498-9094-a78a8be5b593", waktu: "2026-12-31T16:52:19.969Z", teks: "HAPPY NEW YEAR\nCODE: NEWYEARS", kode: [{ code: "NEWYEARS" }] },
     // Den menulisnya "100million"; ejaan resminya huruf besar.
     { game: "sail-and-sink-simulator", nama: "Sail and Sink Simulator", grup: "32500444", post: "88a3cd99-2c04-4435-917a-e0e5231e119e", waktu: "2026-11-23T20:18:24Z", teks: "As a little thank you, I added a new code: 100MILLION\nFeel free to redeem it for a bonus reward!", kode: [{ code: "100MILLION" }] },
