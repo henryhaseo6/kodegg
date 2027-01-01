@@ -50,6 +50,16 @@ export const sumberTopik = [
   d("1499268455550156800", ["hiyuki"], "2026-04", "Hiyuki Build Recommendation 3.3", "Haruyuki Noheka", "target stat dan urutan skill", "stat targets and skill order"),
   d("1499310886488113252", ["hiyuki"], "2026-04", "Hiyuki Material & Farming Route", "WW Echoes", "bahan dan rute mengambilnya", "materials and a route to collect them"),
   w("Hiyuki/Combat", ["hiyuki"], "Hiyuki/Combat", "angka skill dan Resonance Chain", "skill and Resonance Chain numbers"),
+  // Yangyang: Xuanling
+  d("1526789208876781648", ["yangyang-xuanling"], "2026-07", "Yangyang: Xuanling All-Round Build Guide", "WW Echoes", "build, rotasi mudah, dan tim, versi 3.5", "build, easy rotation and teams, from version 3.5"),
+  d("1526697877085229196", ["yangyang-xuanling"], "2026-07", "Yangyang: Xuanling Q&A and Full Maths", "Kanen", "hitungan senjata, skill, dan Resonance Chain", "weapon, skill and Resonance Chain figures"),
+  d("1525108137596682281", ["yangyang-xuanling"], "2026-07", "Yangyang: Xuanling 3.5 Resonator Guide", "Alex & Noela Gaming", "rotasi dua Feather dan pilihan tim", "the two Feather rotation and team options"),
+  d("1524975870987604139", ["yangyang-xuanling"], "2026-07", "Yangyang: Xuanling Build Recommendation 3.5", "Haruyuki Noheka", "target stat, tim murah, dan urutan skill", "stat targets, budget team and skill order"),
+  d("1525005407670501459", ["yangyang-xuanling"], "2026-07", "Yangyang: Xuanling Material & Farming Route", "WW Echoes", "bahan dan rute mengambilnya", "materials and a route to collect them"),
+  { nama: "Resonator Review: Yangyang: Xuanling", oleh: { id: "Kuro Games", en: "Kuro Games" }, url: "https://wutheringwaves.kurogames.com/en/main/news/detail/5810", id: "rekomendasi resmi Echo, senjata, dan tim", en: "the official Echo, weapon and team recommendations", kelas: ["yangyang-xuanling"], khusus: true },
+  w("Yangyang:_Xuanling/Combat", ["yangyang-xuanling"], "Yangyang: Xuanling/Combat", "angka skill dan Resonance Chain", "skill and Resonance Chain numbers"),
+  w("Chisa/Combat", ["yangyang-xuanling"], "Chisa/Combat", "Havoc Bane dan batas tumpukannya", "Havoc Bane and its stack limit"),
+  w("Suisui/Combat", ["yangyang-xuanling"], "Suisui/Combat", "buff yang diberikannya ke tim", "the buffs she gives the team"),
   // Game of Fate
   d("1588238206334410883", ["game-of-fate"], "2026-12", "Quick Game of Fate Guide (Dice Event)", "xris", "cara memakai preset Ensemble, dengan video", "how to use the Ensemble preset, with videos"),
   d("1585542081634504815", ["game-of-fate"], "2026-12", "(4.0) Square Up: Game of Fate (Dice Event) Quick Guide", "WiseSam", "urutan lawan dan build Elixir", "who to fight first, and an Elixir build"),
@@ -69,7 +79,7 @@ export const sumberTopik = [
   w("Data_Bank", ["beginner"], "Data Bank", "peluang Echo tiap level", "Echo rates at each level"),
   w("Waveplate", ["beginner"], "Waveplate", "pemulihan dan pemakaiannya", "how they refill and what they cost"),
   // Ikon di semua halaman topik (wuwa-ikon.mjs)
-  w("Wuthering_Waves_Wiki", ["anna", "mornye", "aemeath", "denia", "qingxiao", "hiyuki", "game-of-fate", "endstate-matrix", "beginner"], "Wuthering Waves Wiki", "ikon senjata, Echo, dan bahan, karya Kuro Games", "weapon, Echo and material icons, artwork by Kuro Games"),
+  w("Wuthering_Waves_Wiki", ["anna", "mornye", "aemeath", "denia", "qingxiao", "hiyuki", "yangyang-xuanling", "game-of-fate", "endstate-matrix", "beginner"], "Wuthering Waves Wiki", "ikon senjata, Echo, dan bahan, karya Kuro Games", "weapon, Echo and material icons, artwork by Kuro Games"),
   // Semua versi
   w("Version", ["versions"], "Version", "daftar versi dan tanggalnya", "a list of versions and dates"),
   { nama: "Wuthering Waves News", oleh: { id: "Kuro Games", en: "Kuro Games" }, url: "https://wutheringwaves.kurogames.com/en/main/news", id: "catatan update resmi tiap versi", en: "the official patch notes for each version", kelas: ["versions", "beginner"], khusus: true },
