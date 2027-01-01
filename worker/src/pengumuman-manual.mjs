@@ -197,7 +197,7 @@ export const PENGUMUMAN_MANUAL = [
   // #game-announcements. Pertama ditulis CatHeist dan ThankYouForPlaying, lalu huruf besar semua; tanpa batas waktu. Kode lainnya
   // dari grup Roblox-nya, di bawah.
   { game: "cat-heist", platform: "roblox", waktu: "2026-12-24T01:10:43Z", server: "SSAMPPONG GAMES #heist-chat", url: "https://discord.com/channels/1584964518705111112/1584980266139787487/1585464710222970976", dariTeks: true,
-    teks: "You can get extra lives and cans by using the codes CatHeist and ThankYouForPlaying", kode: [{ code: "CATHEIST", reward: "extra lives and cans (CATHEIST + THANKYOUFORPLAYING)" }, { code: "THANKYOUFORPLAYING", reward: "extra lives and cans (CATHEIST + THANKYOUFORPLAYING)" }] },
+    teks: "You can get extra lives and cans by using the codes CatHeist and ThankYouForPlaying", kode: [{ code: "CATHEIST", reward: "extra lives and cans" }, { code: "THANKYOUFORPLAYING", reward: "extra lives and cans" }] },
   // Snipe For Animals — semua kode di #codes (ekspor pemilik situs 21 Des 2026). Developer mengedit pesannya jadi "(EXPIRED)"
   // begitu kodenya mati. `berlaku`: 24 jam dan 1 jam dari teksnya, selain itu jam pesannya diedit. LUCKYY111, LUCKYY123,
   // BOTH123, dan RAINBOWEGG123 di situs lain tak pernah ada di channel ini.

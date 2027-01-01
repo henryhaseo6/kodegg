@@ -30,7 +30,7 @@ export default {
   },
   gambarMilik: "SSAMPPONG GAMES",
   gambarAsal: t("dari halaman Roblox dan Discord resminya", "comes from its Roblox page and official Discord"),
-  diperbarui: "2027-01-01T12:30:00Z",
+  diperbarui: "2027-01-01T12:20:00Z",
   ringkas: t(
     "CAT HEIST adalah game horor co-op di Roblox dari SSAMPPONG GAMES, yang dikerjakan satu orang. Kamu dan sampai empat kucing lain menyusup ke gudang anjing, mencuri makanan kaleng, lalu kabur dari Griny. Rilis 22 Desember 2026, dan menembus 1 juta kunjungan delapan hari kemudian. Kodenya memberi cans dan nyawa.",
     "CAT HEIST is a co-op horror game on Roblox by SSAMPPONG GAMES, a one-person studio. You and up to four other cats break into the dogs' warehouse, steal canned food and escape from Griny. It launched on 22 December 2026 and passed 1 million visits eight days later. Its codes give cans and lives.",
@@ -38,8 +38,8 @@ export default {
   mendatang: [
     {
       sampai: "2027-01-11T00:00:00Z",
-      id: ["Mode Easy dan Nightmare paling cepat minggu depan", "Pada 31 Desember developer bilang keduanya kemungkinan besar keluar minggu depan, bersama kustomisasi karakter. Itu perkiraan, bukan janji. Nightmare lebih gelap dan memberi lebih banyak cans."],
-      en: ["Easy and Nightmare mode, next week at the earliest", "On 31 December the developer said both will most likely come next week, together with character customization. That is an estimate, not a promise. Nightmare is darker and pays more cans."],
+      id: ["Mode Easy dan Nightmare kemungkinan besar di minggu 4 Januari", "Pada 31 Desember developer bilang keduanya kemungkinan besar keluar minggu depannya, bersama kustomisasi karakter. Itu perkiraan, bukan janji. Nightmare lebih gelap dan memberi lebih banyak cans."],
+      en: ["Easy and Nightmare mode, most likely in the week of 4 January", "On 31 December the developer said both will most likely come the following week, together with character customization. That is an estimate, not a promise. Nightmare is darker and pays more cans."],
     },
     {
       sampai: "2027-04-01T00:00:00Z",
@@ -53,8 +53,8 @@ export default {
     { kode: "THANKYOUFORPLAYING", id: "empat kata disambung tanpa spasi", en: "four words joined without spaces" },
   ],
   ditolak: t(
-    "Tiap kode cuma bisa ditukar sekali per akun. Kode yang dibagikan pemain di chat lobby sering palsu: pakai yang ada di halaman ini, yang semuanya dari developer.",
-    "Each code works once per account. Codes that players post in the lobby chat are often fake: use the ones on this page, which all come from the developer.",
+    "Tiap kode cuma bisa ditukar sekali per akun. Kode yang ditulis orang di chat lobby bisa saja karangan: pakai yang ada di halaman ini, yang semuanya dari developer.",
+    "Each code works once per account. Codes posted in the lobby chat can be made up: use the ones on this page, which all come from the developer.",
   ),
   kelas: {
     topik: true,
@@ -64,11 +64,11 @@ export default {
   tabel: [
     {
       judul: t("Semua kucing: kemampuan dan harga", "All cats: abilities and prices"),
-      ket: t("Kemampuan disalin dari toko. Tanda – berarti kami belum melihatnya. Harga Ginger dan Bean dari masing-masing satu pemain.", "Abilities are copied from the shop. A – means we have not seen it. The Ginger and Bean prices each come from one player."),
-      kolom: { id: ["Kucing", "Kemampuan", "Harga (cans)"], en: ["Cat", "Ability", "Price (cans)"] },
+      ket: t("Kemampuan disalin dari toko, kecuali milik Bean, yang dikutip seorang pemain. Tanda – berarti kami belum melihatnya. Harga dalam cans; yang Ginger dan Bean dari masing-masing satu pemain.", "Abilities are copied from the shop, except Bean's, which a player quoted. A – means we have not seen it. Prices are in cans; those for Ginger and Bean each come from one player."),
+      kolom: { id: ["Kucing", "Harga", "Kemampuan"], en: ["Cat", "Price", "Ability"] },
       data: {
-        id: [["Tabby", "Tidak ada, kucing awal", "Gratis"], ["Ginger", "Searches drawers faster, Finds more cans", "400"], ["Grumpy", "Runs longer before tiring", "–"], ["Owlet", "Spots nearby keys and cans", "1.000"], ["Snow", "Climbs walls faster, Crawls faster", "–"], ["Bean", "Lolos dari Griny sekali tiap ronde", "2.500"], ["Silver", "–", "–"], ["Jolly", "–", "–"]],
-        en: [["Tabby", "None, your starter cat", "Free"], ["Ginger", "Searches drawers faster, Finds more cans", "400"], ["Grumpy", "Runs longer before tiring", "–"], ["Owlet", "Spots nearby keys and cans", "1,000"], ["Snow", "Climbs walls faster, Crawls faster", "–"], ["Bean", "Escapes Griny once per round", "2,500"], ["Silver", "–", "–"], ["Jolly", "–", "–"]],
+        id: [["Tabby", "Gratis", "Tidak ada, kucing awal"], ["Ginger", "400", "Searches drawers faster, Finds more cans"], ["Grumpy", "–", "Runs longer before tiring"], ["Owlet", "1.000", "Spots nearby keys and cans"], ["Snow", "–", "Climbs walls faster, Crawls faster"], ["Bean", "2.500", "Lolos dari Griny sekali tiap ronde"], ["Silver", "–", "–"], ["Jolly", "–", "–"]],
+        en: [["Tabby", "Free", "None, your starter cat"], ["Ginger", "400", "Searches drawers faster, Finds more cans"], ["Grumpy", "–", "Runs longer before tiring"], ["Owlet", "1,000", "Spots nearby keys and cans"], ["Snow", "–", "Climbs walls faster, Crawls faster"], ["Bean", "2,500", "Escapes Griny once per round"], ["Silver", "–", "–"], ["Jolly", "–", "–"]],
       },
       ikon: { url: ikon(KUCING), kolom: [0] },
     },
@@ -81,7 +81,7 @@ export default {
     },
     {
       judul: t("Contoh hasil run: waktu dan cans", "Sample runs: time and cans"),
-      ket: t("Dari layar akhir yang dibagikan pemain di Discord resminya. Totalnya selalu (cans + 30) x bonus waktu, lalu dikalikan pass.", "From end screens players shared on the official Discord. The total is always (cans + 30) x time bonus, then multiplied by the passes."),
+      ket: t("Dari layar akhir yang dibagikan pemain di Discord resminya. Di semua baris ini totalnya (cans + 30) x bonus waktu, lalu dikalikan pass.", "From end screens players shared on the official Discord. In all of these rows the total is (cans + 30) x time bonus, then multiplied by the passes."),
       kolom: { id: ["Waktu", "Cans ditemukan", "Bonus waktu", "Pass", "Total"], en: ["Time", "Cans found", "Time bonus", "Passes", "Total"] },
       data: RUN,
     },
@@ -90,12 +90,12 @@ export default {
     ...topik,
     {
       judul: t("Jawaban cepat", "Quick answers"),
-      ket: t("Pertanyaan yang paling sering muncul di Discord resminya, 29 Desember 2026 sampai 1 Januari 2027.", "The questions asked most on the official Discord from 29 December 2026 to 1 January 2027."),
+      ket: t("Pertanyaan yang sering muncul di Discord resminya, ditambah satu soal loker sejak update 28 Desember.", "Common questions from the official Discord, plus one about lockers since the 28 December update."),
       baris: [
         { nama: t("Di mana kuncinya?", "Where are the keys?"), id: "Di laci, lemari arsip, dan loker, tetapi tempatnya diacak tiap run. Temukan vault dulu, karena sebelum itu laci tidak bisa dibuka.", en: "In drawers, file cabinets and lockers, but the spots are random every run. Find the vault first, because drawers stay shut until then.", kelas: "walkthrough" },
         { nama: t("Kucing mana yang harus kubeli dulu?", "Which cat should I buy first?"), id: "Ginger, karena menemukan lebih banyak cans di tiap run.", en: "Ginger, because it finds more cans in every run.", kelas: "cats" },
         { nama: t("Apakah loker masih aman?", "Are lockers still safe?"), id: "Cuma kalau Griny tidak melihatmu masuk. Kalau dia melihatnya, ada peluang 30 sampai 60% kamu ditarik keluar.", en: "Only if Griny does not see you get in. If it does, there is a 30 to 60% chance that it pulls you out.", kelas: "griny" },
-        { nama: t("Bisakah Griny dibunuh?", "Can Griny be killed?"), id: "Bisa, tetapi dia kembali sesudah 1 menit. Kebanyakan pemain memakai AK-47.", en: "Yes, but it comes back after 1 minute. Most players use the AK-47.", kelas: "weapons" },
+        { nama: t("Bisakah Griny dibunuh?", "Can Griny be killed?"), id: "Bisa, tetapi dia kembali sesudah 1 menit. Senjata yang paling sering disarankan AK-47.", en: "Yes, but it comes back after 1 minute. The AK-47 is the gun suggested most.", kelas: "weapons" },
         { nama: t("Bagaimana cara mendapat The Pied Piper?", "How do I get The Pied Piper?"), id: "Buat lima makhluk kecil mengikutimu sekaligus selama listrik padam.", en: "Get five small creatures to follow you at once during a blackout.", kelas: "badges" },
         { nama: t("Kenapa cans-ku sedikit?", "Why do I get so few cans?"), id: "Bonus waktunya turun sesudah sekitar 10 menit, tetapi yang paling menentukan adalah jumlah laci yang kamu buka.", en: "The time bonus drops after about 10 minutes, but what counts most is how many drawers you open.", kelas: "cans" },
       ],
@@ -136,14 +136,14 @@ export default {
         { nama: t("Sembunyi saat sedang dilihat", "Hiding while it is watching"), id: "Dulu itu aman, sekarang tidak lagi. Hilang dulu dari pandangannya.", en: "That used to be safe, but not any more. Get out of its sight first.", kelas: "griny" },
         { nama: t("Membuka laci sebelum vault", "Opening drawers before the vault"), id: "Laci belum bisa digeledah di tahap itu. Cari pintu vault dulu.", en: "They cannot be searched at that point. Look for the vault door first." },
         { nama: t("Berdiri di jalur Griny yang kabur", "Standing in Griny's way as it flees"), id: "Kamu tidak dibunuh lagi, tetapi terpental, dan itu bisa memisahkanmu dari tim.", en: "It no longer grabs you, but you get knocked aside, and that can split you from your team." },
-        { nama: t("Percaya kode di chat lobby", "Trusting codes in the lobby chat"), id: "Banyak yang palsu. Kode asli diumumkan developer di Discord dan kami catat di halaman kodenya.", en: "Many are fake. Real codes come from the developer on Discord, and we list them on the codes page." },
+        { nama: t("Percaya kode di chat lobby", "Trusting codes in the lobby chat"), id: "Ada yang menyebar kode karangan di sana. Kode asli diumumkan developer di Discord dan kami catat di halaman kodenya.", en: "Some are made up. Real codes come from the developer on Discord, and we list them on the codes page." },
       ],
     },
     {
       judul: t("Bug yang masih dilaporkan", "Bugs players still report"),
       ket: t("Per 1 Januari 2027. Laporkan lewat tiket di Discord resminya.", "As of 1 January 2027. You can report them with a ticket on the official Discord."),
       baris: [
-        { nama: t("Tidak bisa maju saat dikejar", "Stuck during the chase"), id: "Tombol maju kadang berhenti bekerja. Update 28 Desember menangani beberapa penyebabnya, tetapi pemain masih melaporkannya tanggal 31.", en: "The forward key sometimes stops working. The 28 December update addressed some causes, but players still reported it on the 31st." },
+        { nama: t("Tidak bisa maju saat dikejar", "Stuck during the chase"), id: "Tombol maju kadang berhenti bekerja. Update 28 Desember menangani beberapa penyebabnya, tetapi seorang pemain masih melaporkannya tanggal 31.", en: "The forward key sometimes stops working. The 28 December update addressed some causes, but one player still reported it on the 31st." },
         { nama: t("Kunci di tempat aneh", "Keys in odd places"), id: "Coba dulu memanjat ke sisi lain. Yang terlihat di dalam tangga biasanya masih bisa diambil.", en: "Try climbing to the other side first. The one that shows inside the stairs can usually be reached.", kelas: "walkthrough" },
         { nama: t("Koneksi putus", "Lost connection"), id: "Anggota party bisa masuk lagi ke run yang sama. Seorang pemain solo kehilangan run-nya saat terputus.", en: "Party members can rejoin the same run. One solo player lost the run after a disconnect." },
       ],
@@ -159,7 +159,7 @@ export default {
     ket: t("Video yang kami pakai untuk memeriksa urutan objective, jumlah kunci, dan cara mendapat badge.", "The videos we used to check the order of objectives, the number of keys and how to get the badges."),
     daftar: [
       { nama: "ALL BADGES in CAT HEIST [Horror] Roblox", oleh: "codeshunterx4", waktu: "2027-01", url: "https://www.youtube.com/watch?v=AY9iGFTf8a4", id: "video yang memperlihatkan 12 badge satu per satu", en: "a video that shows 12 of the badges one by one", kelas: ["badges"] },
-      { nama: "Roblox CAT HEIST [Horror] Full Walkthrough", oleh: "codeshunterx4", waktu: "2026-12", url: "https://www.youtube.com/watch?v=DSQekZLbCzc", id: "satu run penuh tanpa potongan, dengan 3 kunci", en: "one complete run with 3 keys", kelas: ["walkthrough", "weapons"] },
+      { nama: "Roblox CAT HEIST [Horror] Full Walkthrough", oleh: "codeshunterx4", waktu: "2026-12", url: "https://www.youtube.com/watch?v=DSQekZLbCzc", id: "satu run dari awal sampai layar akhir", en: "one run from the start to the end screen", kelas: ["walkthrough", "weapons"] },
       { nama: "ROBLOX - CAT HEIST - [Full Walkthrough]", oleh: "TheKacperosEN", waktu: "2026-12", url: "https://www.youtube.com/watch?v=tsIrdGyHIfw", id: "walkthrough lain dengan map yang berbeda", en: "another walkthrough on a different map", kelas: ["walkthrough"] },
       { nama: "We Played As CATS In A Roblox Horror Game", oleh: "Mitty", waktu: "2026-12", url: "https://www.youtube.com/watch?v=HAZr5cjg7x4", id: "run berempat dengan 5 kunci", en: "a four-player run with 5 keys", kelas: ["walkthrough"] },
     ],
@@ -173,11 +173,11 @@ export default {
   // Entri 31 dan 26 Des dari tulisan developer di #heist-chat dan #general, bukan dari channel pengumuman.
   update: [
     { waktu: "2026-12-31T05:02:00Z", kode: [],
-      id: ["Cuplikan mode Nightmare", "Di obrolan Discord, developer menulis bahwa Easy dan Nightmare kemungkinan besar keluar minggu depan. Belum ada tanggal pasti."],
-      en: ["First look at Nightmare mode", "In the Discord chat, the developer wrote that Easy and Nightmare will most likely come out next week. There is no fixed date."],
+      id: ["Cuplikan mode Nightmare", "Di obrolan Discord, developer menulis bahwa Easy dan Nightmare kemungkinan besar keluar minggu depannya. Belum ada tanggal pasti."],
+      en: ["First look at Nightmare mode", "In the Discord chat, the developer wrote that Easy and Nightmare will most likely come out the following week. There is no fixed date."],
       rincian: {
-        id: ["Nightmare: lebih banyak cans, dan gambarnya jauh lebih gelap. Developer bilang masih terlalu sulit dan akan dipermudah", "Kustomisasi karakter: direncanakan bersama kedua mode itu", "Papan peringkat: cans, speedrun, dan donasi, bersama Nightmare"],
-        en: ["Nightmare: more cans, and the preview is much darker. The developer says it is still too hard and will be toned down", "Character customization: planned together with both modes", "Leaderboards: cans, speedruns and donations, together with Nightmare"],
+        id: ["Nightmare: lebih banyak cans, dan gambarnya jauh lebih gelap. Developer bilang masih terlalu sulit dan akan dipermudah", "Kustomisasi karakter: direncanakan bersama kedua mode itu", "Papan peringkat: cans, speedrun, dan donasi, bersama Nightmare. Ini ditulis sehari sebelumnya"],
+        en: ["Nightmare: more cans, and the preview is much darker. The developer says it is still too hard and will be toned down", "Character customization: planned together with both modes", "Leaderboards: cans, speedruns and donations, together with Nightmare. This was written a day earlier"],
       } },
     { waktu: "2026-12-30T20:45:00Z", besar: true, kode: ["10KCCU", "1MVISITS"], url: "https://discord.com/channels/1584964518705111112/1584981745382588566/1587934701706940477",
       id: ["10K pemain sekaligus & 1 juta kunjungan", "Dua kode baru, bersama-sama 500 cans dan 6 nyawa, berlaku sampai 7 Januari (UTC). Kedua kode Natal berakhir 31 Desember (UTC)."],
