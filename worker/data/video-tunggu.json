@@ -2081,7 +2081,7 @@
   "roblox:shinobi-origins": {
    "nama": "Shinobi Origins",
    "slug": "shinobi-origins",
-   "pemain": 6449,
+   "pemain": 6529,
    "jenis": "baru",
    "sejak": "2027-01-01T03:36:58.084Z",
    "kode": [
@@ -2208,7 +2208,7 @@
   "roblox:skyfront-military-flight-sim": {
    "nama": "Skyfront: Military Flight Sim",
    "slug": "skyfront-military-flight-sim",
-   "pemain": 1763,
+   "pemain": 1867,
    "jenis": "baru",
    "sejak": "2027-01-01T05:08:34.389Z",
    "kode": [
@@ -2265,7 +2265,7 @@
   "roblox:the-phone": {
    "nama": "THE PHONE",
    "slug": "the-phone",
-   "pemain": 1672,
+   "pemain": 1696,
    "jenis": "baru",
    "sejak": "2027-01-01T03:36:58.084Z",
    "kode": [
@@ -2324,7 +2324,7 @@
   "roblox:bus-explorer-indonesia": {
    "nama": "Bus Explorer Indonesia",
    "slug": "bus-explorer-indonesia",
-   "pemain": 904,
+   "pemain": 880,
    "jenis": "baru",
    "sejak": "2027-01-01T04:07:22.871Z",
    "kode": [
@@ -2472,7 +2472,7 @@
   "roblox:ninja-time": {
    "nama": "Ninja Time",
    "slug": "ninja-time",
-   "pemain": 484,
+   "pemain": 490,
    "jenis": "baru",
    "sejak": "2027-01-01T05:08:34.389Z",
    "kode": [
@@ -2574,12 +2574,11 @@
       "RoCodes.gg": "https://rocodes.gg/codes/ninja-time"
      },
      "code": "HappyNewYearsEve!",
-     "reward": "100 Spins",
      "date": "2027-01-01T04:11:23.566Z",
-     "endsAt": null,
      "verified": false,
      "firstSeenAt": "2027-01-01T05:02:06.132Z",
-     "fetchedAt": "2027-01-01T05:02:06.132Z"
+     "fetchedAt": "2027-01-01T05:02:06.132Z",
+     "reward": "100 Spins"
     }
    ]
   }
