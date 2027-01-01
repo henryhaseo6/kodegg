@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T05:38:11.380Z",
+ "updatedAt": "2027-01-01T05:57:20.517Z",
  "v": 1,
  "versi": 1,
  "temuan": [
@@ -104,22 +104,6 @@
      "jenis": "berubah",
      "kutipan": "Dread Ward only halves Bleed stacks instead of clearing them",
      "alasan": "Catatan bilang Dread Ward menghapus semua debuff, termasuk Bleed, tapi sekarang Bleed cuma dipotong separuh stack-nya."
-    }
-   ]
-  },
-  {
-   "id": "1588421829674926223",
-   "game": "project-bikelife",
-   "waktu": "2027-01-01T05:00:50.188Z",
-   "url": "https://discord.com/channels/1515766175471112323/1515766176171561050/1588421722900799672",
-   "poin": [
-    {
-     "no": "mendatang2",
-     "bagian": "Yang akan datang",
-     "teks": "Update Tahun Baru, 1 Januari 2027 — Developer memasang tanggalnya di nama game, tanpa jam. Belanjakan Candy Canes sebelum itu, karena pemain memperkirakan event Natal ikut berakhir.",
-     "jenis": "berubah",
-     "kutipan": "dropping on January 1st, around 8–10 PM EST.",
-     "alasan": "Catatan bilang update Tahun Baru belum ada jamnya, sekarang developer menyebut sekitar jam 8 sampai 10 malam EST tanggal 1 Januari."
     }
    ]
   },
@@ -1264,6 +1248,9 @@
   "1588427498838949990": "b00a0b03c58a",
   "1588424801977110662": "1fd6c47864bc",
   "1588428545158549646": "5cfd7d29ad03",
-  "1588425120953663580": "12143a406e80"
+  "1588425120953663580": "12143a406e80",
+  "1588432326235529278": "b0df5f3a6ab0",
+  "1588432351048765491": "52819955d876",
+  "1588432235978035201": "6916ef8759ac"
  }
 }
