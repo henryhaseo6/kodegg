@@ -181,3 +181,27 @@ Dibaca 1 deskripsi · 0 kode · 0 kode baru · 0 ragu · ditolak pagar 0 · dile
 
 **Tanpa kode & tanpa catatan (1):** Build Your WaterPark (berubah +0/−2 baris)
 
+## 2027-01-01 14:06 UTC — API (claude-haiku-5-5)
+Dibaca 2 deskripsi · 2 kode · 1 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **ASCEND** · Spear and Hatch — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+
+### Garden Tower Defense · 11981 pemain · [deskripsi](https://www.roblox.com/games/108533757090220/)
+Versi 2027-01-01 14:01 UTC · berubah +1/−1 baris
+  + `January 1st - 🎉 New Years Event, Garden Rewind, Hardcore Mode, Speed Run Leaderboards, 41 Units and MORE!`
+  − `December 25th - 🎁 Christmas Gift Hunt, Christmas Day FREE UNIT CHANCE, Secret Santa Mystery Unit, 12 NEW Units, PvP Mode Season 14 and MORE`
+Kode: tidak ada
+Catatan AI: Tidak ada kode yang diumumkan. 'UPDATE AT 1.5M LIKES' adalah target like, bukan kode.
+
+### Spear and Hatch · 28656 pemain · [deskripsi](https://www.roblox.com/games/110001648522881/)
+Versi 2027-01-01 14:01 UTC · berubah +2/−2 baris
+  + `⚠️ This is the original and only official version of Spear and Hatch, developed by Mythvail Studios. Beware of unofficial copies.`
+  + `🎁 NEW CODES: REALM & ASCEND`
+  − `🎁 NEW CODES: REALM & UPDATE6`
+  − `🌌 THE CORRUPTION UPDATE — REALM II IS LIVE!`
+Kode:
+- **REALM** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- BARU · **ASCEND** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+Catatan AI: Kode 'REALM & ASCEND' dipecah menjadi dua kode terpisah karena pemisah '&'. Hadiah tidak disebutkan di deskripsi.
+

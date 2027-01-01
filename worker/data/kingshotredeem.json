@@ -1,5 +1,5 @@
 {
- "dicoba": "2027-01-01T12:22:42.080Z",
+ "dicoba": "2027-01-01T14:01:38.328Z",
  "gagal": null,
  "kartu": [
   {
@@ -16,11 +16,6 @@
    "code": "KS2027",
    "status": "active",
    "terakhir": "2026-12-31T14:13:00.000Z"
-  },
-  {
-   "code": "SAUL1228",
-   "status": "active",
-   "terakhir": "2026-12-29T12:33:00.000Z"
   },
   {
    "code": "SANTAHEARD",
@@ -76,6 +71,11 @@
    "code": "EXPLORETHEWORLD",
    "status": "expired",
    "terakhir": "2026-10-09T15:54:00.000Z"
+  },
+  {
+   "code": "SAUL1228",
+   "status": "unknown",
+   "terakhir": "2026-12-29T12:33:00.000Z"
   },
   {
    "code": "GOBBLE",
@@ -138,5 +138,5 @@
    "terakhir": "2026-10-12T12:01:00.000Z"
   }
  ],
- "dibaca": "2027-01-01T12:22:42.080Z"
+ "dibaca": "2027-01-01T14:01:38.328Z"
 }

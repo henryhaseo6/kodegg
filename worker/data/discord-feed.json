@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T13:01:05.470Z",
+ "updatedAt": "2027-01-01T14:01:14.323Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -34,10 +34,10 @@
   "1583710403215630387": "1588521182154596473",
   "1583839939781599292": "1588250400103071879",
   "1584088213268594859": "1588201173624819847",
-  "1584114733475438642": "1588535985115897897",
+  "1584114733475438642": "1588556290819621034",
   "1584467313623699549": "1588530647071326421",
   "1584487925129805874": "1588415372602777754",
-  "1584636479571886150": "1588540569515462739",
+  "1584636479571886150": "1588552454226710743",
   "1584951581517021235": "1588533151851094046",
   "1585613661584494734": "1588311497732259973",
   "1585708586577952921": "1588249268123205804",
@@ -2440,111 +2440,6 @@
    "ai": true
   },
   {
-   "id": "1586061051621806132",
-   "waktu": "2026-12-25T16:34:17.270Z",
-   "game": "grimwilds",
-   "platform": "roblox",
-   "server": "Grimwilds",
-   "url": "https://discord.com/channels/1487106852025270385/1487107095747629077/1586059520591790202",
-   "channelAsal": "Grimwilds #announcement",
-   "kode": [],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "Attending all 3 gives you rewards each time",
-   "ai": true
-  },
-  {
-   "id": "1586061179447681188",
-   "waktu": "2026-12-25T16:30:57.362Z",
-   "game": "get-a-grip",
-   "platform": "roblox",
-   "server": "Intermediate Studios",
-   "url": "https://discord.com/channels/962331206509281310/1092027939169763369/1586058682117128203",
-   "channelAsal": "Intermediate Studios #announcements",
-   "kode": [],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "@here hi so I'm back after my leave/vacation. I'll be hosting gamenights again Merry Christmas (I forgot to tell you guys that I was going to be busy)",
-   "ai": true
-  },
-  {
-   "id": "1586061251325333708",
-   "waktu": "2026-12-25T16:10:15.762Z",
-   "game": "supes",
-   "platform": "roblox",
-   "server": "SUPES",
-   "url": "https://discord.com/channels/1571873730735382548/1574084819233677433/1586053474469023788",
-   "channelAsal": "SUPES #sub-announcements",
-   "kode": [],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "bombsights new skill gonna be done soon but im still waiting on chupel cause hes sick asf",
-   "ai": true
-  },
-  {
-   "id": "1586061282551930911",
-   "waktu": "2026-12-25T16:11:21.995Z",
-   "game": "supes",
-   "platform": "roblox",
-   "server": "SUPES",
-   "url": "https://discord.com/channels/1571873730735382548/1574084819233677433/1586053752270622782",
-   "channelAsal": "SUPES #sub-announcements",
-   "kode": [],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "ill drop it with the next patch prob and then i gotta focus on the update",
-   "ai": true
-  },
-  {
-   "id": "1586061335735828521",
-   "waktu": "2026-12-25T16:33:32.085Z",
-   "game": "supes",
-   "platform": "roblox",
-   "server": "SUPES",
-   "url": "https://discord.com/channels/1571873730735382548/1574085233471398028/1586059331072163871",
-   "channelAsal": "SUPES #updates",
-   "kode": [],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "ok water damage got nerfed hard now u need to be in water for more than 30 seconds to get it and u take a lot less damage overall from water now",
-   "ai": true
-  },
-  {
-   "id": "1586061370305282119",
-   "waktu": "2026-12-25T16:33:53.308Z",
-   "game": "supes",
-   "platform": "roblox",
-   "server": "SUPES",
-   "url": "https://discord.com/channels/1571873730735382548/1574085233471398028/1586059420087881850",
-   "channelAsal": "SUPES #updates",
-   "kode": [],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "also shield cybernetic should be unnerfed",
-   "ai": true
-  },
-  {
-   "id": "1586061438575972374",
-   "waktu": "2026-12-25T16:19:46.990Z",
-   "game": "volleyballlegends",
-   "platform": "roblox",
-   "server": "Volleyball Legends",
-   "url": "https://discord.com/channels/1328110081136398427/1328110082226913470/1586055870372905163",
-   "channelAsal": "Volleyball Legends #announcements",
-   "kode": [],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "# 🎄 AKARI + JINKO ARE BACK! @everyone **AKARI** and **JINKO** have returned for **24 hours only**! Get them before <t:1798302600:F> (<t:1798302600:R>) ## SANTA & THE ELVES IN RANKED At the end of a **ranked** or **Ice Fishing** match, there's a small chance the elves or Santa wi",
-   "ai": true
-  },
-  {
    "id": "1586061496461561887",
    "waktu": "2026-12-25T16:28:29.296Z",
    "game": "voxel-wars",
@@ -2606,54 +2501,6 @@
    "kandidat": [],
    "cuplikan": "<@&1331080233956147200> FINE! USE CODE YOU_ALREADY_GOT_25_LUCKY_SPINS EXPIRES in <t:1798217670:R>",
    "ai": true
-  },
-  {
-   "id": "1586062720975773807",
-   "waktu": "2026-12-25T16:46:39.938Z",
-   "game": "ascendia-online",
-   "platform": "roblox",
-   "server": "Ascendia Online",
-   "url": "https://discord.com/channels/1571014994550849537/1571795957987934249/1586062635567153306",
-   "channelAsal": "Ascendia Online #announcements",
-   "kode": [],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "For anyone who may be confused this is 2 hours before the update :) or so what Iby stated when he gave me the timestamp ❤️",
-   "ai": true
-  },
-  {
-   "id": "1586062788910907475",
-   "waktu": "2026-12-25T16:47:00.509Z",
-   "game": "ascendia-online",
-   "platform": "roblox",
-   "server": "Ascendia Online",
-   "url": "https://discord.com/channels/1571014994550849537/1571795957987934249/1586062721848442913",
-   "channelAsal": "Ascendia Online #announcements",
-   "kode": [],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "And no dev is in the q and a",
-   "ai": true
-  },
-  {
-   "id": "1586064007314276505",
-   "waktu": "2026-12-25T16:52:06.988000+00:00",
-   "jenis": "follow",
-   "game": "afka",
-   "platform": "mobile",
-   "server": "AFK Arena #dev-corner",
-   "kandidat": []
-  },
-  {
-   "id": "1586064016109998173",
-   "waktu": "2026-12-25T16:52:09.085000+00:00",
-   "jenis": "follow",
-   "game": "afka",
-   "platform": "mobile",
-   "server": "AFK Arena #hero-profile",
-   "kandidat": []
   },
   {
    "id": "1586067256004321483",
@@ -21098,7 +20945,8 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "Hello Rovers! **WW_devteam** just posted a new Tweet! <a:ChixiaWave:1092659079207473234> <https://twitter.com/WW_devteam/status/2138832612974272629> Wuthering Waves Official Comic Series | Secret Tunes—New Federation [Anna] \"A little crowded in here, isn't it? I'll have another r",
-   "ai": true
+   "ai": true,
+   "dihapus": true
   },
   {
    "id": "1588421229876879433",
@@ -21779,7 +21627,8 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "Hello Rovers! **Wuthering_Waves** just posted a new Tweet! <a:ChixiaWave:1092659079207473234> <https://twitter.com/Wuthering_Waves/status/2138847684211675608> Wuthering Waves Story Cinematics | Old Dreams in a Haze Until the gunfire screamed past my ears and the bullets tore thro",
-   "ai": true
+   "ai": true,
+   "dihapus": true
   },
   {
    "id": "1588446872538849452",
@@ -21794,7 +21643,8 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "Hello Rovers! **Wuthering_Waves** just posted a new Tweet! <a:ChixiaWave:1092659079207473234> <https://twitter.com/Wuthering_Waves/status/2138862801884237853> Wuthering Waves Story Cinematics | Now or Never \"Tell me, are you fond of westerns?\" #NewFederation #ChapteroftheYear #Wu",
-   "ai": true
+   "ai": true,
+   "dihapus": true
   },
   {
    "id": "1588447983446528123",
@@ -22718,7 +22568,8 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "The M8 Pass is now available! From 01/01 to 02/07, take part in the event and level up your Pass to get the new SPECIAL skin Alpha \"Nazar Sentinel\" and exclusive items like the M8 Glory Avatar Border and M8 Glory Spawn Effect for FREE! Buy the Pass to instantly unlock the M8-excl",
-   "ai": true
+   "ai": true,
+   "dihapus": true
   },
   {
    "id": "1588530647071326421",
@@ -22757,7 +22608,8 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "January StarLight is officially available! For only 300 Diamonds, you can get the exclusive Lukas \"Wildfang Reckoner\" skin and 300 Crystals of Aurora! StarLight Members can enjoy more flexible weekly free privileges - choose your own combination once per week from over 100 weekly",
-   "ai": true
+   "ai": true,
+   "dihapus": true
   },
   {
    "id": "1588531563761770550",
@@ -22799,7 +22651,8 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "The January Exquisite Collection event is now live! The brand-new Collector skin Ixia \"Gilded Warden\" is also available! Limited-Time Offer: From 01/01 to 01/31, join the event for 50% OFF on your first 1X Draw per day using Diamonds or Crystals of Aurora. Head to the Shop for ex",
-   "ai": true
+   "ai": true,
+   "dihapus": true
   },
   {
    "id": "1588540539953876994",
@@ -22824,6 +22677,153 @@
    "kode": [],
    "kandidat": [],
    "cuplikan": "Hello Rovers! **Wuthering Waves** just posted a new video! <:JinhsiHeart:1322342872782999553> https://www.youtube.com/watch?v=YTeo4fZQgSw Wuthering Waves Story Cinematics | Old Dreams in a Haze Until the gunfire screamed past my ears and the bullets tore through my ideals... and "
+  },
+  {
+   "id": "1588543892889010177",
+   "waktu": "2027-01-01T13:06:17.783000+00:00",
+   "game": "wuwa",
+   "platform": "mobile",
+   "server": "Wuthering Waves Official",
+   "url": "https://discord.com/channels/963760374543450182/996616891802075146/1588409579031760927",
+   "channelAsal": "Wuthering Waves Official #twitter-feed",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "Hello Rovers! **WW_devteam** just posted a new Tweet! <a:ChixiaWave:1092659079207473234> <https://twitter.com/WW_devteam/status/2138832612974272629> Wuthering Waves Official Comic Series | Secret Tunes—New Federation [Anna] \"A little crowded in here, isn't it? I'll have another r"
+  },
+  {
+   "id": "1588543893593391331",
+   "waktu": "2027-01-01T13:06:17.951000+00:00",
+   "game": "wuwa",
+   "platform": "mobile",
+   "server": "Wuthering Waves Official",
+   "url": "https://discord.com/channels/963760374543450182/996616891802075146/1588442046480519311",
+   "channelAsal": "Wuthering Waves Official #twitter-feed",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "Hello Rovers! **Wuthering_Waves** just posted a new Tweet! <a:ChixiaWave:1092659079207473234> <https://twitter.com/Wuthering_Waves/status/2138847684211675608> Wuthering Waves Story Cinematics | Old Dreams in a Haze Until the gunfire screamed past my ears and the bullets tore thro"
+  },
+  {
+   "id": "1588543894222803097",
+   "waktu": "2027-01-01T13:06:18.101000+00:00",
+   "game": "wuwa",
+   "platform": "mobile",
+   "server": "Wuthering Waves Official",
+   "url": "https://discord.com/channels/963760374543450182/996616891802075146/1588442047789015225",
+   "channelAsal": "Wuthering Waves Official #twitter-feed",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "Hello Rovers! **Wuthering_Waves** just posted a new Tweet! <a:ChixiaWave:1092659079207473234> <https://twitter.com/Wuthering_Waves/status/2138862801884237853> Wuthering Waves Story Cinematics | Now or Never \"Tell me, are you fond of westerns?\" #NewFederation #ChapteroftheYear #Wu"
+  },
+  {
+   "id": "1588545098961125418",
+   "waktu": "2027-01-01T13:03:35.686Z",
+   "game": "half-punch",
+   "platform": "roblox",
+   "server": "Half Punch",
+   "url": "https://discord.com/channels/1579919080624754788/1585784820246782042/1588543213004787853",
+   "channelAsal": null,
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "** <@&1580909018443153428> Next Update is Huge , There gonna be alot of different stuff , So i hope u guys make videos and make it reach Public , Dm me for extra information So u can prepare ur content **",
+   "ai": true
+  },
+  {
+   "id": "1588549268904476772",
+   "waktu": "2027-01-01T13:27:39.525000+00:00",
+   "game": "mlbb",
+   "platform": "mobile",
+   "server": "Mobile Legends: Bang Bang",
+   "url": "https://discord.com/channels/342452785658331137/499431303482179584/1588534801999073445",
+   "channelAsal": "Mobile Legends: Bang Bang #official-news",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "The January Exquisite Collection event is now live! The brand-new Collector skin Ixia \"Gilded Warden\" is also available! Limited-Time Offer: From 01/01 to 01/31, join the event for 50% OFF on your first 1X Draw per day using Diamonds or Crystals of Aurora. Head to the Shop for ex"
+  },
+  {
+   "id": "1588549286768021517",
+   "waktu": "2027-01-01T13:27:43.784000+00:00",
+   "game": "mlbb",
+   "platform": "mobile",
+   "server": "Mobile Legends: Bang Bang",
+   "url": "https://discord.com/channels/342452785658331137/499431303482179584/1588527263387754547",
+   "channelAsal": "Mobile Legends: Bang Bang #official-news",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "The M8 Pass is now available! From 01/01 to 02/07, take part in the event and level up your Pass to get the new SPECIAL skin Alpha \"Nazar Sentinel\" and exclusive items like the M8 Glory Avatar Border and M8 Glory Spawn Effect for FREE! Buy the Pass to instantly unlock the M8-excl"
+  },
+  {
+   "id": "1588549364886806590",
+   "waktu": "2027-01-01T13:28:02.409000+00:00",
+   "game": "mlbb",
+   "platform": "mobile",
+   "server": "Mobile Legends: Bang Bang",
+   "url": "https://discord.com/channels/342452785658331137/499431303482179584/1588531056485867631",
+   "channelAsal": "Mobile Legends: Bang Bang #official-news",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "January StarLight is officially available! For only 300 Diamonds, you can get the exclusive Lukas \"Wildfang Reckoner\" skin and 300 Crystals of Aurora! StarLight Members can enjoy more flexible weekly free privileges - choose your own combination once per week from over 100 weekly"
+  },
+  {
+   "id": "1588552454226710743",
+   "waktu": "2027-01-01T13:40:18.965000+00:00",
+   "game": "stay-alive",
+   "platform": "roblox",
+   "server": "STAY ALIVE",
+   "url": "https://discord.com/channels/710812797025386516/1547251322674348163/1588552438544081069",
+   "channelAsal": "LARPers lair #「📢」announcements",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "Well, the main place has been updated. Time to move on to Hunter Mode"
+  },
+  {
+   "id": "1588555333842767923",
+   "waktu": "2027-01-01T13:40:15.226Z",
+   "game": "stay-alive",
+   "platform": "roblox",
+   "server": "STAY ALIVE",
+   "url": "https://discord.com/channels/710812797025386516/1547251322674348163/1588552438544081069",
+   "channelAsal": "STAY ALIVE #announcements",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "Well, the main place has been updated. Time to move on to Hunter Mode",
+   "dihapus": true
+  },
+  {
+   "id": "1588555410548465745",
+   "waktu": "2027-01-01T13:37:57.867Z",
+   "game": "wos",
+   "platform": "mobile",
+   "server": "Whiteout Survival",
+   "url": "https://discord.com/channels/973157270554804264/973163367118282802/1588551862418669641",
+   "channelAsal": "Whiteout Survival #📱social_media_feed",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "@here There is a new post on Facebook: https://www.facebook.com/photo.php?fbid=1177758878201576&set=a.244977714813035&type=3 Happy New Year, Chiefs! 🎆 Your January calendar is here—save it and kick off 2027 with WOS! 📅✨ == Happy New Year, Chiefs! 🎆 Your January calendar is her",
+   "ai": true
+  },
+  {
+   "id": "1588556290819621034",
+   "waktu": "2027-01-01T13:55:09.057Z",
+   "game": "native-southerner",
+   "platform": "roblox",
+   "server": "คนใต้เนทีฟ",
+   "url": "https://discord.com/channels/1570993525959565333/1571175711040077875/1588556187543146587",
+   "channelAsal": "คนใต้เนทีฟ #📢ประกาศ-news-berita",
+   "kode": [],
+   "bahasa": "th",
+   "gambar": 1,
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "@everyone ## 🇹🇭 แจ้งเรื่องเข้าเกมแล้วเด้ง 267 01/01/2027 ใครที่กดเข้าเกมแล้วเด้งออก ขึ้นรหัส 267 น่าจะมาจากระบบเข้าเกมในอัปเดตคืนนี้ มือถือกับไอแพดโดนเยอะสุด เราปิดส่วนนั้นแล้ว ลองเข้าใหม่ตามนี้ได้เลยครับ 1. ปิดแอป Roblox แล้วรอ 2 นาที 2. ปิดแอปอื่น ถ้าเน็ตช้าให้ใช้ Wi-Fi 3. เข",
+   "gambarSejak": "2027-01-01T14:01:14.277Z",
+   "ai": true
   }
  ]
 }
