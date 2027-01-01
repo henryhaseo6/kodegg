@@ -45,7 +45,7 @@ export default {
   },
   gambarMilik: "bird game okey",
   gambarAsal: t("dari halaman resminya di Roblox", "comes from its official Roblox page"),
-  diperbarui: "2027-01-01T04:15:00Z",
+  diperbarui: "2027-01-01T04:20:00Z",
   revisi: [
     { waktu: "2026-12-28T16:39:00Z", di: ["powers"], id: "Ditambah: semua power terbang bisa membawa anggota crew, dan Spider bisa berayun ke pemain yang terbang atau menghentikan kereta di level maksimal.", en: "Added: every flying power can carry crewmates, and Spider can swing onto flying players or stop trains at max level." },
     { waktu: "2026-12-28T16:39:00Z", di: ["missions"], id: "Ditambah: Spider level maksimal bisa menghentikan kereta Vigil Express.", en: "Added: a max level Spider can stop the Vigil Express train." },
@@ -57,8 +57,8 @@ export default {
   mendatang: [
     {
       sampai: "2027-01-04T08:00:00Z",
-      id: ["Update berikutnya datang 2 atau 3 Januari", "Halaman event resminya di Roblox memasang 2 Januari pukul 23.05 WIB, tapi developer menulis update-nya keluar Sabtu atau Minggu dan akan memberi kabar lagi. Isinya bukan cuma satu power baru. Ada juga sesuatu yang pada dasarnya mirip power."],
-      en: ["The next update arrives on 2 or 3 January", "The official Roblox event page lists 2 January at 16:05 UTC, but the developer wrote that it comes out on Saturday or Sunday and will confirm later. It is more than one new power. It also brings something that is basically like a power."],
+      id: ["Update berikutnya kemungkinan 2 atau 3 Januari", "Halaman event resminya di Roblox memasang 2 Januari pukul 23.05 WIB, tapi developer menulis update-nya seharusnya keluar Sabtu atau Minggu dan akan memberi kabar lagi. Isinya bukan cuma satu power baru. Ada juga sesuatu yang pada dasarnya mirip power."],
+      en: ["The next update is expected on 2 or 3 January", "The official Roblox event page lists 2 January at 16:05 UTC, but the developer wrote that it should be out on Saturday or Sunday and will confirm later. It is more than one new power. It also brings something that is basically like a power."],
     },
     {
       sampai: "2027-01-10T00:00:00Z",

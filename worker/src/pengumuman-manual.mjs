@@ -1648,9 +1648,9 @@ export const PENGUMUMAN_MANUAL = [
     // Tanda tanyanya bagian dari kode: tertulis begitu di daftar CODES deskripsinya, dan pemilik situs memastikan itu kode (issue #214).
     { game: "fight-chickens", nama: "Fight Chickens", waktu: "2026-12-31T08:01:47.922Z", teks: "🎁 CODES:\nUPDATE3\nUPDATE2.1\n???UPDATE\nEGGCOMPENSATION\n1MILLIONCHICKEN\nRELEASE", kode: [{ code: "???UPDATE" }] },
     // "(Expired 27/01/2027)" di belakang kodenya = tanggal habisnya (hari/bulan/tahun), bukan tanda sudah mati: tanggalnya masih di depan waktu dibaca 1 Jan 2027.
-    // Jam dan zona waktunya tak disebut: dianggap sampai akhir harinya UTC. Hadiahnya juga tak disebut. WELCOME di daftar yang sama sudah dibaca bot.
+    // Jam dan zona waktunya tak disebut: dianggap sampai akhir harinya WIB (game Indonesia), supaya tanggal yang tampil sama. Hadiahnya juga tak disebut. WELCOME di daftar yang sama sudah dibaca bot.
     { game: "bus-explorer-indonesia", nama: "Bus Explorer Indonesia", waktu: "2027-01-01T04:01:55.338Z", teks: "Redeem Code :\n- WELCOME\n- PATCH30 (Expired 27/01/2027)\n- 7900LIKE (Expired 27/01/2027)\n- CHRISTMAS26 (Expired 10/01/2027)",
-      kode: [{ code: "PATCH30", endsAt: "2027-01-27T23:59:59Z" }, { code: "7900LIKE", endsAt: "2027-01-27T23:59:59Z" }, { code: "CHRISTMAS26", endsAt: "2027-01-10T23:59:59Z" }] },
+      kode: [{ code: "PATCH30", endsAt: "2027-01-27T16:59:59Z" }, { code: "7900LIKE", endsAt: "2027-01-27T16:59:59Z" }, { code: "CHRISTMAS26", endsAt: "2027-01-10T16:59:59Z" }] },
   ].map(({ nama, ...e }) => ({ platform: "roblox", server: `${nama} ${AKHIRAN_DESKRIPSI}`, dariTeks: true, ...e })),
 ];
 

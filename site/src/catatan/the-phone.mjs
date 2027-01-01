@@ -23,10 +23,10 @@ export default {
   },
   gambarMilik: "Zynapse Studio",
   gambarAsal: t("dari Discord dan halaman resminya di Roblox", "comes from its Discord and official Roblox page"),
-  diperbarui: "2027-01-01T04:15:00Z",
+  diperbarui: "2027-01-01T04:20:00Z",
   ringkas: t(
-    "THE PHONE adalah game bertahan hidup di Roblox dari Zynapse Studio. Pemain duduk melingkar mengelilingi telepon, dan setiap kali telepon berdering ada minigame yang bisa menyingkirkan seseorang. Satu pertandingan diikuti paling banyak 18 pemain, dan yang tersingkir menonton sebagai hantu. Kodenya memberi coins, yang dipakai untuk kursi, pose, dan dance.",
-    "THE PHONE is a Roblox survival game by Zynapse Studio. Players sit in a circle around a telephone, and every time it rings a minigame can knock someone out. A match holds up to 18 players, and anyone eliminated watches as a ghost. Its codes give coins, which you spend on chairs, poses and dances.",
+    "THE PHONE adalah game bertahan hidup di Roblox dari Zynapse Studio. Pemain duduk melingkar mengelilingi telepon, dan setiap kali telepon berdering ada minigame yang bisa menyingkirkan seseorang. Satu pertandingan diikuti paling banyak 18 pemain, dan yang tersingkir menonton sebagai hantu. Kodenya biasanya memberi coins, yang dipakai untuk kursi, pose, dan dance.",
+    "THE PHONE is a Roblox survival game by Zynapse Studio. Players sit in a circle around a telephone, and every time it rings a minigame can knock someone out. A match holds up to 18 players, and anyone eliminated watches as a ghost. Its codes usually give coins, which you spend on chairs, poses and dances.",
   ),
   mendatang: [
     {
