@@ -593,7 +593,7 @@
   "roblox:skibidi-tower-defense": {
    "nama": "Skibidi Tower Defense",
    "slug": "skibidi-tower-defense",
-   "pemain": 7763,
+   "pemain": 7489,
    "jenis": "baru",
    "sejak": "2027-01-01T21:35:26.909Z",
    "kode": [
@@ -719,7 +719,7 @@
   "roblox:my-kpop-shop": {
    "nama": "My KPOP Shop",
    "slug": "my-kpop-shop",
-   "pemain": 4977,
+   "pemain": 4896,
    "jenis": "baru",
    "sejak": "2027-01-01T21:15:52.160Z",
    "kode": [
@@ -753,6 +753,11 @@
       "hadiahSumber": "$150 Cash",
       "resmi": [
        {
+        "asal": "My KPOP Shop (deskripsi game di Roblox) (dimasukkan manual)",
+        "waktu": "2026-12-15T16:02:52.273Z",
+        "teks": "Code: KPOPSHOP for $150\n250LIKES for 2x Cash for 30m!"
+       },
+       {
         "asal": "deskripsi game di Roblox",
         "teks": "…te and theme your store after your favorite group\n🤝 Co-op: invite a friend to work in your shop!\n⭐ Level up to unlock new products and furniture\n🏆 Daily rewards, offline earnings and sales rankings\n\n👯 +10% earnings for each friend on your server!\n🎟️ Code: KPOPSHOP for $150\n250LIKES for 2x Cash for 30m!\n\nMusic: bubble_lofi, gnablofi, itsyu (YT)\n👍 New updates weekly! Leave a like and fav to support the game!"
        }
@@ -761,15 +766,20 @@
     },
     {
      "code": "250LIKES",
-     "reward": "2x Money Boost (1 Hour)",
+     "reward": "2x Cash for 30m",
      "resmi": true,
-     "s": "787de1cc4f",
+     "s": "874364e76a",
      "bukti": {
       "sumber": [
        "Roblox Den"
       ],
       "hadiahSumber": "2x Money Boost (1 Hour)",
       "resmi": [
+       {
+        "asal": "My KPOP Shop (deskripsi game di Roblox) (dimasukkan manual)",
+        "waktu": "2026-12-15T16:02:52.273Z",
+        "teks": "Code: KPOPSHOP for $150\n250LIKES for 2x Cash for 30m!"
+       },
        {
         "asal": "deskripsi game di Roblox",
         "teks": "…store after your favorite group\n🤝 Co-op: invite a friend to work in your shop!\n⭐ Level up to unlock new products and furniture\n🏆 Daily rewards, offline earnings and sales rankings\n\n👯 +10% earnings for each friend on your server!\n🎟️ Code: KPOPSHOP for $150\n250LIKES for 2x Cash for 30m!\n\nMusic: bubble_lofi, gnablofi, itsyu (YT)\n👍 New updates weekly! Leave a like and fav to support the game!"
@@ -785,6 +795,295 @@
      "sejak": "2027-01-01T19:09:43.456Z",
      "resmi": true,
      "date": "2027-01-01T19:09:43.456Z"
+    }
+   ]
+  },
+  "roblox:jujutsu-ragdoll": {
+   "nama": "Jujutsu Ragdoll",
+   "slug": "jujutsu-ragdoll",
+   "pemain": 4170,
+   "jenis": "baru",
+   "sejak": "2027-01-01T22:07:39.411Z",
+   "kode": [
+    {
+     "code": "RAIDS",
+     "reward": "$500 + 2x XP & cash, 15 min",
+     "baru": true,
+     "resmi": true,
+     "s": "10d01a4713",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "🩸 JUJUTSU RAGDOLL 🩸\n\n🎟️ CODES (🎁 Rewards → CODES)\nRAIDS : $500 + 2x XP & cash, 15 min\nNEWYEAR2027 : Firework weapon\nSKYBREAKER : $400 + 2x XP & cash, 15 min\nHIREDHUNTER : $500 + 2x XP & cash, 15 min\n\n🔥 NEW UPDATE: RAIDS\n🪓 3 raid weapons: Crow Axe, Veiled Glaive, Broken Tri-Staff\n👼 ANGEL\n👔 THE SALARYMAN(3,000 K…"
+       }
+      ]
+     }
+    },
+    {
+     "code": "NEWYEAR2027",
+     "reward": "Firework weapon",
+     "baru": true,
+     "resmi": true,
+     "s": "2adb9401f6",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "🩸 JUJUTSU RAGDOLL 🩸\n\n🎟️ CODES (🎁 Rewards → CODES)\nRAIDS : $500 + 2x XP & cash, 15 min\nNEWYEAR2027 : Firework weapon\nSKYBREAKER : $400 + 2x XP & cash, 15 min\nHIREDHUNTER : $500 + 2x XP & cash, 15 min\n\n🔥 NEW UPDATE: RAIDS\n🪓 3 raid weapons: Crow Axe, Veiled Glaive, Broken Tri-Staff\n👼 ANGEL\n👔 THE SALARYMAN(3,000 KOs)\n🌌 SKY BREAKER(10,000 KOs)\n🎆 New Year…"
+       }
+      ]
+     }
+    },
+    {
+     "code": "SKYBREAKER",
+     "reward": "$400 + 2x XP & cash, 15 min",
+     "baru": true,
+     "resmi": true,
+     "s": "2258e50bf7",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "🩸 JUJUTSU RAGDOLL 🩸\n\n🎟️ CODES (🎁 Rewards → CODES)\nRAIDS : $500 + 2x XP & cash, 15 min\nNEWYEAR2027 : Firework weapon\nSKYBREAKER : $400 + 2x XP & cash, 15 min\nHIREDHUNTER : $500 + 2x XP & cash, 15 min\n\n🔥 NEW UPDATE: RAIDS\n🪓 3 raid weapons: Crow Axe, Veiled Glaive, Broken Tri-Staff\n👼 ANGEL\n👔 THE SALARYMAN(3,000 KOs)\n🌌 SKY BREAKER(10,000 KOs)\n🎆 New Year item: the Firework Gun\n\n💥 R…"
+       }
+      ]
+     }
+    },
+    {
+     "code": "HIREDHUNTER",
+     "reward": "$500, 2x XP and 2x Cash for (15 Minutes)",
+     "resmi": true,
+     "s": "f51ed74b76",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "$500, 2x XP and 2x Cash for (15 Minutes)",
+      "resmi": [
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "🩸 JUJUTSU RAGDOLL 🩸\n\n🎟️ CODES (🎁 Rewards → CODES)\nRAIDS : $500 + 2x XP & cash, 15 min\nNEWYEAR2027 : Firework weapon\nSKYBREAKER : $400 + 2x XP & cash, 15 min\nHIREDHUNTER : $500 + 2x XP & cash, 15 min\n\n🔥 NEW UPDATE: RAIDS\n🪓 3 raid weapons: Crow Axe, Veiled Glaive, Broken Tri-Staff\n👼 ANGEL\n👔 THE SALARYMAN(3,000 KOs)\n🌌 SKY BREAKER(10,000 KOs)\n🎆 New Year item: the Firework Gun\n\n💥 Real ragdoll physics: dummies fly and smash…"
+       }
+      ]
+     }
+    },
+    {
+     "code": "STRAWDOLL",
+     "reward": "$600",
+     "s": "90707377c7",
+     "putusan": "ok"
+    },
+    {
+     "code": "LIVINGVOLCANO",
+     "reward": "$400, 2x XP and 2x Cash for (15 Minutes)",
+     "s": "3efc2d1d85",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "$400, 2x XP and 2x Cash for (15 Minutes)",
+      "resmi": []
+     }
+    },
+    {
+     "code": "TENSHADOWS",
+     "reward": "$500 Cash and 15 Min Double KOs",
+     "s": "7b998d59bb",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "$500 Cash and 15 Min Double KOs",
+      "resmi": []
+     }
+    },
+    {
+     "code": "OLDERBROTHER",
+     "reward": "600 Cash",
+     "s": "9308fcd2ae",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "600 Cash",
+      "resmi": []
+     }
+    },
+    {
+     "code": "CHRISTMAS",
+     "reward": "400 Cash and 15 Min Double KOs",
+     "s": "6ff9c48295",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "400 Cash and 15 Min Double KOs",
+      "resmi": []
+     }
+    },
+    {
+     "code": "2MVISITS",
+     "reward": "$400 Cash and 15 Min Double KOs",
+     "s": "e035f4c5eb",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "$400 Cash and 15 Min Double KOs",
+      "resmi": []
+     }
+    }
+   ],
+   "titip": [
+    {
+     "code": "RAIDS",
+     "reward": "$500 + 2x XP & cash, 15 min",
+     "firstSeenAt": "2027-01-01T22:01:51.597Z",
+     "resmi": true,
+     "date": "2027-01-01T22:01:51.597Z"
+    },
+    {
+     "code": "NEWYEAR2027",
+     "reward": "Firework weapon",
+     "firstSeenAt": "2027-01-01T22:01:51.597Z",
+     "resmi": true,
+     "date": "2027-01-01T22:01:51.597Z"
+    },
+    {
+     "code": "SKYBREAKER",
+     "reward": "$400 + 2x XP & cash, 15 min",
+     "firstSeenAt": "2027-01-01T22:01:51.597Z",
+     "resmi": true,
+     "date": "2027-01-01T22:01:51.597Z"
+    }
+   ]
+  },
+  "roblox:slayers-2": {
+   "nama": "Slayers 2",
+   "slug": "slayers-2",
+   "pemain": 2970,
+   "jenis": "baru",
+   "sejak": "2027-01-01T22:07:39.411Z",
+   "kode": [
+    {
+     "code": "HAPPYNEWYEAR",
+     "reward": null,
+     "baru": true,
+     "s": "81b2134dcf",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "resmi": []
+     }
+    },
+    {
+     "code": "NEWYEAR2027",
+     "reward": null,
+     "baru": true,
+     "s": "bf8a4d012e",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "resmi": []
+     }
+    },
+    {
+     "code": "FRESHSTART",
+     "reward": null,
+     "baru": true,
+     "s": "25a04c7ede",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "resmi": []
+     }
+    },
+    {
+     "code": "WINTERSPINS",
+     "reward": "100 Spins",
+     "s": "ee3a9dde74",
+     "putusan": "ok"
+    },
+    {
+     "code": "WINTERREFORGE",
+     "reward": "1 Weapon Transfer Ticket",
+     "s": "062aa64c79",
+     "putusan": "ok"
+    },
+    {
+     "code": "WINTERRACE",
+     "reward": "Race Reset",
+     "s": "7801084a80",
+     "putusan": "ok"
+    },
+    {
+     "code": "WINTERORE",
+     "reward": "25 Ores",
+     "s": "3ae0335658",
+     "putusan": "ok"
+    },
+    {
+     "code": "WINTERCUSTOM",
+     "reward": "5 Customization Tickets",
+     "s": "d194ee2d9f",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "5 Customization Tickets",
+      "resmi": []
+     }
+    },
+    {
+     "code": "WINTERBREATHING",
+     "reward": "Breathing reset",
+     "s": "02ea1dea32",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "Breathing reset",
+      "resmi": []
+     }
+    },
+    {
+     "code": "WINTERBDA",
+     "reward": "Demon Art Reset",
+     "s": "b4506b87d0",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "code": "HAPPYNEWYEAR",
+     "reward": "",
+     "denSejak": "2027-01-01T20:02:45.803Z",
+     "firstSeenAt": "2027-01-01T22:01:51.597Z",
+     "lemah": true,
+     "date": "2027-01-01T20:02:45.803Z"
+    },
+    {
+     "code": "NEWYEAR2027",
+     "reward": "",
+     "denSejak": "2027-01-01T20:02:45.803Z",
+     "firstSeenAt": "2027-01-01T22:01:51.597Z",
+     "lemah": true,
+     "date": "2027-01-01T20:02:45.803Z"
+    },
+    {
+     "code": "FRESHSTART",
+     "reward": "",
+     "denSejak": "2027-01-01T20:02:45.803Z",
+     "firstSeenAt": "2027-01-01T22:01:51.597Z",
+     "lemah": true,
+     "date": "2027-01-01T20:02:45.803Z"
     }
    ]
   }

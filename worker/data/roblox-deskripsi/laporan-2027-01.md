@@ -411,3 +411,100 @@ Catatan AI: Ajakan 'join Drift and Have Fun!' adalah nama grup, bukan kode.
 
 **Tanpa kode & tanpa catatan (3):** Dig the Desert (berubah +9/−7 baris) · Dragon Adventures (berubah +1/−1 baris) · Greenville (berubah +2/−2 baris)
 
+## 2027-01-01 22:07 UTC — API (claude-haiku-5-5)
+Dibaca 6 deskripsi · 13 kode · 12 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **300KVISITS** · anime-pixel-awakening — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **250KVISITS** · anime-pixel-awakening — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **200KVISITS** · anime-pixel-awakening — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **MERRYCHRISTMAS** · anime-pixel-awakening — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **RAIDS** · Jujutsu Ragdoll — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **NEWYEAR2027** · Jujutsu Ragdoll — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **SKYBREAKER** · Jujutsu Ragdoll — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **RELEASE** · mogwarts — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **SNOWDAY** · mogwarts — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **NEWYEARS** · mogwarts — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **13kccu** · mogwarts — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **CHAPTER2** · only-let-humans-in — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### anime-pixel-awakening · 0 pemain
+Versi 2027-01-01 22:01 UTC · game baru dipantau / potret pertama
+Kode:
+- BARU · **300KVISITS** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **250KVISITS** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **200KVISITS** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **MERRYCHRISTMAS** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+Catatan AI: 300KVISITS, 250KVISITS, dan 200KVISITS diambil karena dicantumkan di baris berlabel CODES, meski bentuknya mirip target kunjungan. Hadiah untuk kode tidak disebut secara spesifik.
+
+### Asylum Life · 5597 pemain · [deskripsi](https://www.roblox.com/games/132352755769957/)
+Versi 2027-01-01 22:01 UTC · berubah +4/−4 baris
+  + `❗ Update | Januart 1st, 2027 ❗`
+  + `🔹 Nordic Pack!`
+  + `🔹 New Monthly Gacha!`
+  + `🔹 New Year Ball Drop`
+  − `❗ Update | December 25th, 2026 ❗`
+  − `🔹 Santa Changes!`
+  − `🔹 Christmas Shop!`
+  − `🔹 Anomalous Santa Gacha!`
+Kode: tidak ada
+Catatan AI: Deskripsi tidak mencantumkan kode redeem.
+
+### Jujutsu Ragdoll · 4170 pemain · [deskripsi](https://www.roblox.com/games/73856467901047/)
+Versi 2027-01-01 22:01 UTC · berubah +10/−11 baris
+  + `RAIDS : $500 + 2x XP & cash, 15 min`
+  + `NEWYEAR2027 : Firework weapon`
+  + `SKYBREAKER : $400 + 2x XP & cash, 15 min`
+  + `🔥 NEW UPDATE: RAIDS`
+  + `🪓 3 raid weapons: Crow Axe, Veiled Glaive, Broken Tri-Staff`
+  + `👼 ANGEL`
+  + `👔 THE SALARYMAN(3,000 KOs)`
+  + `🌌 SKY BREAKER(10,000 KOs)`
+  + `🎆 New Year item: the Firework Gun`
+  + `👊 24 fighters and 15 weapons`
+  − `STRAWDOLL : $600`
+  − `LIVINGVOLCANO : $400 + 2x XP & cash, 15 min`
+  − `STRONGEST : $500 + 2x XP & cash, 15 min`
+  − `🔥 NEW UPDATE: 3 NEW FIGHTERS`
+  − `⛓️ HIRED HUNTER: a blade on a chain and a silent step`
+  − `🔨 STRAW DOLL: hammer, nails and Resonance (Early Access)`
+  − `🌋 LIVING VOLCANO: lava, firebugs and a giant meteor (Early Access)`
+  − `🌀 BLACK HOLE and SWITCHER are out for everyone`
+  − `💰 More cash from bosses and the Night Parade`
+  − `🎁 Day 2 gift: the TEN SHADOWS fighter`
+  − `👊 21 fighters, plus weapons like the tri-staff and cleaver`
+Kode:
+- BARU · **RAIDS** — hadiah: $500 + 2x XP & cash, 15 min — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **NEWYEAR2027** — hadiah: Firework weapon — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **SKYBREAKER** — hadiah: $400 + 2x XP & cash, 15 min — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **HIREDHUNTER** — hadiah: $500 + 2x XP & cash, 15 min — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+
+### mogwarts · 0 pemain
+Versi 2027-01-01 22:01 UTC · game baru dipantau / potret pertama
+Kode:
+- BARU · **RELEASE** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **SNOWDAY** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **NEWYEARS** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **13kccu** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+Catatan AI: Kode diambil dari daftar ACTIVE CODES. Hadiah tidak disebut untuk kode-kode tersebut.
+
+### only-let-humans-in · 0 pemain
+Versi 2027-01-01 22:01 UTC · game baru dipantau / potret pertama
+Kode:
+- BARU · **CHAPTER2** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+Catatan AI: Kode diambil dari baris CODES. Hadiah untuk kode tidak disebut.
+
+### The Presentation Experience · 3584 pemain · [deskripsi](https://www.roblox.com/games/7772810845/)
+Versi 2027-01-01 22:01 UTC · berubah +4/−5 baris
+  + `Update 145:`
+  + `🐦 New Robux action: Pigeon attack`
+  + `❄️ New action: Throw mega snowball`
+  + `🤹 New action: Juggle`
+  − `Update 144:`
+  − `🔥 New Robux action: Go to nether for 1 minute`
+  − `🔥 New Robux action: Bring everyone to nether for 1 minute`
+  − `🏀 New action: Huss huss huss`
+  − `🟦 New action Blue Gigabart`
+Kode: tidak ada
+Catatan AI: Deskripsi tidak mencantumkan kode redeem.
+

@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T21:22:01.510Z",
+ "updatedAt": "2027-01-01T22:01:08.940Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -32,7 +32,7 @@
   "1583100724567609525": "1584285119391338707",
   "1583708059933614231": "1588590006157713501",
   "1583710403215630387": "1588521182154596473",
-  "1583839939781599292": "1588250400103071879",
+  "1583839939781599292": "1588676786474979481",
   "1584088213268594859": "1588576024218701887",
   "1584114733475438642": "1588659715221491835",
   "1584467313623699549": "1588530647071326421",
@@ -3101,21 +3101,6 @@
     }
    ],
    "cuplikan": "@everyone Code: **PBXMAS2026**",
-   "ai": true
-  },
-  {
-   "id": "1586212603334762617",
-   "waktu": "2026-12-25T22:20:51.146Z",
-   "game": "ragdoll-soccer",
-   "platform": "roblox",
-   "server": "Ragdoll Soccer",
-   "url": "https://discord.com/channels/1567118206815051927/1567261147118440499/1586146736429072545",
-   "channelAsal": "Ragdoll Soccer #sub-announcements",
-   "kode": [],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "^ Fixed. MANY badly needed gameplay improvements are otw 🫡 <:shocked:1581783531355643984>",
    "ai": true
   },
   {
@@ -22881,6 +22866,18 @@
    "kode": [],
    "kandidat": [],
    "cuplikan": "https://www.roblox.com/games/15444929588/Skibidi-Tower-Defense"
+  },
+  {
+   "id": "1588676786474979481",
+   "waktu": "2027-01-01T21:54:22.083000+00:00",
+   "game": "trench-decay",
+   "platform": "roblox",
+   "server": "TRENCH: DECAY",
+   "url": "https://discord.com/channels/1435354354533273663/1435356607021191370/1588676509126885446",
+   "channelAsal": "TRENCH: DECAY #📢・announcements",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "@Sneak peak ping 2 hours left. https://discord.gg/trenchdecay?event=1586502236270231643"
   }
  ]
 }
