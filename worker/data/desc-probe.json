@@ -10038,6 +10038,16 @@
    "tulis": "NORTH",
    "pertama": 1798401973668,
    "terakhir": "2027-01-01"
+  },
+  "vector": {
+   "tulis": "VECTOR",
+   "pertama": 1798838076636,
+   "terakhir": "2027-01-01"
+  },
+  "1200hp": {
+   "tulis": "1200HP",
+   "pertama": 1798838076636,
+   "terakhir": "2027-01-01"
   }
  },
  "lurking-giants": {
@@ -55133,7 +55143,7 @@
   "loose": {
    "tulis": "loose",
    "pertama": 1795824453344,
-   "terakhir": "2026-12-28"
+   "terakhir": "2027-01-01"
   },
   "corn": {
    "tulis": "corn",
@@ -75665,7 +75675,7 @@
   "trader": {
    "tulis": "trader",
    "pertama": 1791839076364,
-   "terakhir": "2026-12-21"
+   "terakhir": "2027-01-01"
   },
   "millions": {
    "tulis": "MILLIONS",
@@ -88104,7 +88114,7 @@
   "layer": {
    "tulis": "layer",
    "pertama": 1796440082010,
-   "terakhir": "2026-12-29"
+   "terakhir": "2027-01-01"
   },
   "uses": {
    "tulis": "uses",
@@ -92404,7 +92414,7 @@
   "trader": {
    "tulis": "Trader",
    "pertama": 1792717488655,
-   "terakhir": "2026-12-21"
+   "terakhir": "2027-01-01"
   },
   "tapes": {
    "tulis": "tapes",
@@ -95541,7 +95551,7 @@
   "layer": {
    "tulis": "layer",
    "pertama": 1793365494790,
-   "terakhir": "2026-12-29"
+   "terakhir": "2027-01-01"
   },
   "hides": {
    "tulis": "hides",
@@ -97772,6 +97782,27 @@
   "snowflake": {
    "tulis": "SNOWFLAKE",
    "pertama": 1796097976214,
+   "terakhir": "2027-01-01"
+  },
+  "showtime": {
+   "tulis": "SHOWTIME",
+   "pertama": 1798838076636,
+   "terakhir": "2027-01-01",
+   "sudahPunya": true
+  },
+  "sleeves": {
+   "tulis": "sleeves",
+   "pertama": 1798838076636,
+   "terakhir": "2027-01-01"
+  },
+  "headbands": {
+   "tulis": "headbands",
+   "pertama": 1798838076636,
+   "terakhir": "2027-01-01"
+  },
+  "tights": {
+   "tulis": "tights",
+   "pertama": 1798838076636,
    "terakhir": "2027-01-01"
   }
  },
@@ -101877,7 +101908,7 @@
   "trader": {
    "tulis": "trader",
    "pertama": 1794488793255,
-   "terakhir": "2026-12-21"
+   "terakhir": "2027-01-01"
   }
  },
  "dont-splash": {
@@ -107635,7 +107666,7 @@
   "liebherr996litronic": {
    "tulis": "liebherr996litronic",
    "pertama": 1797941555034,
-   "terakhir": "2026-12-24"
+   "terakhir": "2027-01-01"
   },
   "attribution": {
    "tulis": "Attribution",
@@ -107730,6 +107761,11 @@
   "mercedesiarz_2025": {
    "tulis": "Mercedesiarz_2025",
    "pertama": 1798639571011,
+   "terakhir": "2027-01-01"
+  },
+  "trophy": {
+   "tulis": "Trophy",
+   "pertama": 1798838076636,
    "terakhir": "2027-01-01"
   }
  },
@@ -119341,7 +119377,7 @@
   "loose": {
    "tulis": "loose",
    "pertama": 1798173434636,
-   "terakhir": "2026-12-28"
+   "terakhir": "2027-01-01"
   },
   "canyon": {
    "tulis": "canyon",
@@ -120746,6 +120782,11 @@
    "tulis": "pranks",
    "pertama": 1798455969113,
    "terakhir": "2027-01-01"
+  },
+  "loose": {
+   "tulis": "loose",
+   "pertama": 1798838076636,
+   "terakhir": "2027-01-01"
   }
  },
  "strafe-fps": {
@@ -120968,6 +121009,11 @@
   "angel": {
    "tulis": "Angel",
    "pertama": 1798538784614,
+   "terakhir": "2027-01-01"
+  },
+  "layer": {
+   "tulis": "layer",
+   "pertama": 1798838076636,
    "terakhir": "2027-01-01"
   }
  },

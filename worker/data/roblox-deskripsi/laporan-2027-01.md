@@ -382,3 +382,32 @@ Catatan AI: 'NEXT CODE AT 1500 LIKES' adalah target like, bukan kode.
 
 **Tanpa kode & tanpa catatan (2):** Anime Champions X (berubah +2/−2 baris) · Bubble Gum Simulator INFINITY (berubah +8/−10 baris)
 
+## 2027-01-01 21:15 UTC — API (claude-haiku-5-5)
+Dibaca 5 deskripsi · 2 kode · 1 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **SHOWTIME** · HOOP JAM! — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+
+### HOOP JAM! · 388 pemain · [deskripsi](https://www.roblox.com/games/79970262052360/)
+Versi 2027-01-01 21:01 UTC · berubah +5/−3 baris
+  + `🎪 NEW SEASON: SHOWTIME PASS! Level up for new rewards!`
+  + `🕺 NEW EMOTES: play one after your 2s, 3s and dunks!`
+  + `🎽 NEW GEAR PACKS: sleeves, headbands, tattoos, tights and more!`
+  + `🎁 NEW CODE: SHOWTIME for a free premium card pack!`
+  + `Keyboard: WASD - Move • Space - Shoot/Dunk • E - Pass/Steal • Shift - Sprint • R - Dribble/Shove`
+  − `🎄 CHRISTMAS EVENT! New SANTA PASS, light the hall's tree with every server for GIFTS, and the new ICE ARENA!`
+  − `🎁 FREE CODES: CHRISTMAS for a premium card pack, SNOWFLAKE for an All-Star ticket!`
+  − `Keyboard: WASD - Move • Space - Shoot/Dunk • F - Pass/Steal • Shift - Sprint • R - Dribble/Shove`
+Kode:
+- BARU · **SHOWTIME** — hadiah: free premium card pack — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **WELCOME** — hadiah: free reward — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+
+### Simple Drift · 2419 pemain · [deskripsi](https://www.roblox.com/games/72708474319092/)
+Versi 2027-01-01 21:01 UTC · berubah +1/−1 baris
+  + `The Boneyard uses "Low Poly Airliner" by maurogsw, "Airliner engine" by Ghossts and "Mobile construction light tower" by cfigueroaq. The E36`
+  − `The Boneyard uses "Low Poly Airliner" by maurogsw, "Airliner engine" by Ghossts and "Mobile construction light tower" by cfigueroaq. The E36`
+Kode: tidak ada
+Catatan AI: Ajakan 'join Drift and Have Fun!' adalah nama grup, bukan kode.
+
+**Tanpa kode & tanpa catatan (3):** Dig the Desert (berubah +9/−7 baris) · Dragon Adventures (berubah +1/−1 baris) · Greenville (berubah +2/−2 baris)
+

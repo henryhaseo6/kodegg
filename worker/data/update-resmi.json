@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T21:11:51.763Z",
+ "updatedAt": "2027-01-01T21:15:26.673Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -3242,6 +3242,20 @@
   ],
   "card-chronicles": [
    {
+    "id": "1588663155251440083",
+    "waktu": "2027-01-01T21:00:12.146Z",
+    "url": "https://www.roblox.com/events/4784185578921001586",
+    "jenis": "update",
+    "judul": {
+     "id": "Update 0.5: World Boss Lion's Sin of Pride",
+     "en": "Update 0.5: World Boss Lion's Sin of Pride"
+    },
+    "isi": {
+     "id": "Ada Weather Enshrouding Veil, 11 end game card baru, 5 mini-boss, 3 questline Card Evolutions, Auras, Custom Nameplates, Power Adjuster, menu baru, dan banyak perbaikan bug.",
+     "en": "Adds the Enshrouding Veil weather, 11 new end game cards, 5 mini-bosses, 3 Card Evolutions questlines, Auras, Custom Nameplates, Power Adjuster, new menus and many bug fixes."
+    }
+   },
+   {
     "id": "1585764247185569015",
     "waktu": "2026-12-24T21:00:58.604Z",
     "url": "https://www.roblox.com/events/2266538190139687505",
@@ -4607,6 +4621,22 @@
    }
   ],
   "dragon-adventures": [
+   {
+    "id": "1588663156900202978",
+    "waktu": "2027-01-01T21:00:12.539Z",
+    "url": "https://www.roblox.com/events/6468389892331274837",
+    "jenis": "event",
+    "sampai": "2027-01-02",
+    "selesai": "2027-01-02T21:00:12.539Z",
+    "judul": {
+     "id": "Winter Week 4: minggu terakhir Winter Wonderland",
+     "en": "Winter Week 4: final week of Winter Wonderland"
+    },
+    "isi": {
+     "id": "Merge lab dibuka dan ada tambahan winter goodies. Keempat event dragon tersedia, dan winter goodies perlu dikumpulkan sebelum event berakhir.",
+     "en": "The merge lab opens and more goodies arrive. All 4 event dragons are available, and winter goodies need to be gathered before the event ends."
+    }
+   },
    {
     "id": "1586096374809340877",
     "waktu": "2026-12-25T19:00:44.000Z",
@@ -6814,6 +6844,20 @@
   ],
   "greenville": [
    {
+    "id": "1588663340208262763",
+    "waktu": "2027-01-01T21:00:56.243Z",
+    "url": "https://www.roblox.com/events/1928219836360557143",
+    "jenis": "update",
+    "judul": {
+     "id": "New Year's Update: mobil baru Vector W8 twin-turbo",
+     "en": "New Year's Update: new Vector W8 twin-turbo car"
+    },
+    "isi": {
+     "id": "Perayaan New Year di Greenville menghadirkan mobil-mobil baru, dan pemain bisa mendapatkan Vector W8 twin-turbo.",
+     "en": "Greenville's New Year celebration brings new cars, and players can get the Vector W8 twin-turbo."
+    }
+   },
+   {
     "id": "1586126490557955643",
     "waktu": "2026-12-25T21:00:24.154Z",
     "url": "https://www.roblox.com/events/7294560295754793617",
@@ -7287,6 +7331,22 @@
   ],
   "guild-wars": [
    {
+    "id": "1588640587157445883",
+    "waktu": "2027-01-01T19:30:31.493Z",
+    "url": "https://www.roblox.com/events/6953410129981211403",
+    "jenis": "event",
+    "sampai": "2027-01-02",
+    "selesai": "2027-01-02T00:00:31.493Z",
+    "judul": {
+     "id": "New Year 2027 Event: New Year show dan x2 MONEY & LUCK",
+     "en": "New Year 2027 Event: New Year show and x2 MONEY & LUCK"
+    },
+    "isi": {
+     "id": "Pemain yang menonton New Year show saat event dimulai mendapat free cash. x2 MONEY & LUCK berlaku selama 36 jam.",
+     "en": "Players who watch the New Year show when the event starts get free cash. x2 MONEY & LUCK lasts for 36 hours."
+    }
+   },
+   {
     "id": "1588278264978406734",
     "waktu": "2026-12-31T19:30:47.154Z",
     "url": "https://www.roblox.com/events/7528678976582189823",
@@ -7476,6 +7536,22 @@
    }
   ],
   "horse-life": [
+   {
+    "id": "1588664442290334844",
+    "waktu": "2027-01-01T21:05:19.000Z",
+    "url": "https://www.roblox.com/events/8373612186265452826",
+    "jenis": "event",
+    "sampai": "2027-02-05",
+    "selesai": "2027-02-05T22:00:19.000Z",
+    "judul": {
+     "id": "JANUARY MAILBOX: Firework Kirin dan pet Pawper",
+     "en": "JANUARY MAILBOX: Firework Kirin and the Pawper pet"
+    },
+    "isi": {
+     "id": "Hadiah bulanan bertema New Year dan fireworks berisi subspecies Firework Kirin, pet Pawper, New Year mutation potions, dan beberapa accessories eksklusif.",
+     "en": "Monthly rewards themed around New Year and fireworks include the Firework Kirin subspecies, the Pawper pet, New Year mutation potions, and some exclusive accessories."
+    }
+   },
    {
     "id": "1588289630897164582",
     "waktu": "2026-12-31T20:15:57.000Z",
@@ -18551,25 +18627,6 @@
    ]
   },
   {
-   "id": "1588635352511265203",
-   "waktu": "2027-01-01T19:09:43.456Z",
-   "game": "my-kpop-shop",
-   "platform": "roblox",
-   "server": "[❄️] My KPOP Shop! (grup Roblox)",
-   "url": "https://www.roblox.com/communities/886777899/x#!/announcements/7895dd3a-1a2a-40a2-a1cb-292ab803b9f6",
-   "situs": true,
-   "grup": true,
-   "cuplikan": "🎉 UPDATE IS LIVE! 🎉 🏰 9 NEW THEMES in the Deco Shop 🔁 PRO HUB 🎨 MY DESIGNS Save your favorite frames and stickers and use them on other photocards 🏆 3 PLATE TEAMS ❄️ WINTER EVENT ENDS JANUARY 5 Spend your Snowflakes in Santa's workshop before they melt! ✨ ALSO NEW • 17 plants for your store an",
-   "kode": [],
-   "kandidat": [],
-   "ragu": [
-    {
-     "code": "HAPPY2027",
-     "alasan": "tertulis di pengumuman grup Roblox resmi developernya, belum ada di daftar kode kita"
-    }
-   ]
-  },
-  {
    "id": "1586366775288082459",
    "waktu": "2026-12-26T12:55:12.498Z",
    "game": "restaurant-tycoon-2",
@@ -20552,7 +20609,13 @@
   "1588655240213823609": "9a2394a912df",
   "1588656870761963623": "cbb3aafb173e",
   "1588659715221491835": "1c33121d55a5",
-  "1588665599809159315": "8f761d5e10df"
+  "1588665599809159315": "8f761d5e10df",
+  "1588595219593789445": "548c3fcc9de6",
+  "1588663340208262763": "1e05f2216d6a",
+  "1588663156900202978": "a120489ade14",
+  "1588640587157445883": "d9329979f09b",
+  "1588664442290334844": "899a054cab2d",
+  "1588663155251440083": "2071efa0fc65"
  },
  "grupPada": [
   "2027-01-01T11:07:11.545Z",
