@@ -101,7 +101,7 @@ const isi = {
       butir: [
         ["Tune Rupture: untuk Aemeath, dan untuk kebanyakan DPS lain yang tidak punya mode sendiri.", "Tune Rupture: for Aemeath, and for most other DPS characters without a mode of their own."],
         ["Tune Strain: kalau DPS utamamu Qingxiao, Luuk Herssen, atau Denia.", "Tune Strain: if your main DPS is Qingxiao, Luuk Herssen or Denia."],
-        ["Semua anggota yang punya mode harus memakai mode yang sama. Cek juga Mornye.", "Everyone on the team who has a mode must use the same one. Check Mornye too."],
+        ["Semua anggota yang punya mode harus memakai mode yang sama. Mornye tidak perlu diatur, karena dia merespons keduanya.", "Everyone on the team who has a mode must use the same one. Mornye needs no setting, because she responds to both."],
       ],
     }),
     b("Apa bedanya kedua mode itu?", "What is the difference between the two modes?", "Serangannya memberi tanda Shifting ke musuh selama 25 detik. Saat seseorang memakai Tune Break, tanda itu berubah jadi Interfered, dan di situ bonusnya keluar.", "Her attacks put a Shifting mark on enemies for 25 seconds. When someone uses Tune Break, that mark turns into Interfered, and that is when the bonus pays off.", {
