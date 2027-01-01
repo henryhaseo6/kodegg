@@ -27,8 +27,8 @@ const POTRET = new Set(["Paladin", "Devourer", "Bard"]);
 const KHUSUS = {
   Warlock: [25, t("Gambar resmi Warlock dari update New Beginnings", "Official Warlock art from the New Beginnings update")],
   Gravewarden: [40, t("Gravewarden di ruang class-nya, dikelilingi para knight", "The Gravewarden in its class hall, surrounded by knights")],
-  Occultist: [45, t("Warlock, class yang harus kamu naikkan dulu untuk membuka Occultist", "The Warlock, the class you have to level first to unlock the Occultist")],
-  Visionary: [50, t("Lukisan di Painted House, tempat ujian Visionary", "The portrait in the Painted House, where the Visionary trial takes place")],
+  Occultist: [45, t("Warlock, class dasar untuk Occultist", "The Warlock, base class of the Occultist")],
+  Visionary: [50, t("Lukisan di Painted House, tempat ujiannya", "The portrait in the Painted House trial")],
 };
 const utama = (nama) => ({
   src: `/assets/catatan/grimwilds/atas-${nama.toLowerCase()}.webp`, lebar: 768, tinggi: 432, posisi: KHUSUS[nama]?.[0] ?? (POTRET.has(nama) ? 15 : 50),
