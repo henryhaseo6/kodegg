@@ -1,7 +1,7 @@
 // Alat bantu halaman topik Wuthering Waves (/panduan/<slug>/): teks dua bahasa, baris, gambar, animasi skill, dan kepala halamannya.
 // Gambar kepala, kartu, dan animasinya karya Kuro Games, dari pengumuman karakter di situs resminya (wutheringwaves.kurogames.com). Animasinya dipotong dari GIF
 // skill resmi ke bagian yang bergerak, lalu diubah ke MP4 tanpa suara (libx264, lebar 352-560 px). Lucy dan Rebecca (kolaborasi) tidak digambar.
-// Gambar senjata khas (senjata-*.webp): dari pengumuman banner senjatanya (6027, 5830, 5332, 5318, 5310, 5056, 3274, 3178; Blooming Jadehaven dan Unspoken Rue lewat wiki komunitasnya), dipotong tanpa logo dan tulisan.
+// Gambar senjata khas (senjata-*.webp): dari pengumuman banner senjatanya (6027, 5830, 5332, 5318, 5310, 5056, 3623, 3274, 3178; Blooming Jadehaven dan Unspoken Rue lewat wiki komunitasnya), dipotong tanpa logo dan tulisan.
 // Ikon di daftar, di dalam teks, dan di deretan gambar: namanya dicocokkan dengan wuwa-ikon.mjs dan daftar Resonator, jadi teksnya tidak ditulis dua kali.
 import { GAMBAR, KELUARGA, NAMA, SENJATA, potret, slug } from "./wuwa-ikon.mjs";
 import { KOLAB } from "./wuwa-karakter.mjs";
@@ -25,6 +25,7 @@ const KLIP = {
   "lynae-spark": [440, 298], "lynae-leap": [440, 298], "lynae-liberation": [440, 298], "lynae-additive": [440, 298], "lynae-intro": [440, 298], "lynae-outro": [440, 298],
   "luuk-basic": [560, 380], "luuk-aureole": [560, 380], "luuk-aureole-akhir": [560, 380], "luuk-gavel": [560, 380], "luuk-hover": [560, 380], "luuk-intro": [560, 380], "luuk-liberation": [560, 380],
   "suisui-basic": [520, 288], "suisui-awakening": [520, 286], "suisui-drizzle": [520, 286], "suisui-dodge": [520, 286], "suisui-swallow": [520, 286], "suisui-intro": [560, 308], "suisui-liberation": [560, 308], "suisui-outro": [560, 308],
+  "chisa-normal": [560, 330], "chisa-skill": [560, 330], "chisa-liberation": [560, 330], "chisa-forte": [560, 330], "chisa-intro": [560, 326], "chisa-outro": [560, 324],
 };
 export const animasi = Object.keys(KLIP);
 export const n = (id, en) => ({ id, en });
@@ -42,7 +43,7 @@ export const LAYAR = {
 };
 export const layar = (nama, id, en) => ({ src: `${G}/${nama}.webp`, lebar: LAYAR[nama][0], tinggi: LAYAR[nama][1], id, en, penuh: LAYAR[nama][2] });
 /** Senjata khas, dari gambar banner resminya: [nama, tinggi gambar]. */
-export const SENJATA_BESAR = { "Nightmare's Desire": 464, "Everbright Polestar": 400, "Starfield Calibrator": 400, Frostburn: 400, "Forged Dwarf Star": 450, "Glint of Clouds": 400, "Azure Oath": 360, "Blooming Jadehaven": 432, "Unspoken Rue": 400, "Stellar Symphony": 432, "Thousandfold Deliverance": 335, "Moongazer's Sigil": 466, "Spectrum Blaster": 433, "Daybreaker's Spine": 423, "Firstlight's Herald": 439 };
+export const SENJATA_BESAR = { "Nightmare's Desire": 464, "Everbright Polestar": 400, "Starfield Calibrator": 400, Frostburn: 400, "Forged Dwarf Star": 450, "Glint of Clouds": 400, "Azure Oath": 360, "Blooming Jadehaven": 432, "Unspoken Rue": 400, "Stellar Symphony": 432, "Thousandfold Deliverance": 335, "Moongazer's Sigil": 466, "Spectrum Blaster": 433, "Daybreaker's Spine": 423, "Firstlight's Herald": 439, Kumokiri: 420 };
 export const senjata = (nama, id, en) => ({ src: `${G}/senjata-${slug(nama.replace("'", ""))}.webp`, lebar: 640, tinggi: SENJATA_BESAR[nama], id, en, penuh: 440 });
 
 const gambar = (nama) => (GAMBAR.includes(nama) ? { src: `${I}/${slug(nama)}.webp`, nama } : NAMA.includes(nama) && potret(nama) ? { src: potret(nama), nama, potret: true } : null);
