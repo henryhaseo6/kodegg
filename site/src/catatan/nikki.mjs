@@ -35,14 +35,14 @@ export default {
   gambarAtas: { src: "/assets/catatan/nikki-atas.webp", besar: "/assets/catatan/nikki-atas-1200.webp", lebar: 768, tinggi: 353 },
   gambarMilik: "Infold",
   ringkas: {
-    id: "Infinity Nikki adalah game open-world berdandan dari Infold Games untuk Android, iOS, PC, Mac, dan PS5. Versi 3.1, The Music Within, rilis 5 Januari 2027 (UTC-7) dengan outfit 5-star baru Nighttime Encore. Delapan kode dari ulang tahun Nikki dan versi 3.0 sudah berakhir 31 Desember.",
-    en: "Infinity Nikki is an open-world dress-up game by Infold Games for Android, iOS, PC, Mac and PS5. Version 3.1, The Music Within, launches on 5 January 2027 (UTC-7) with the new 5-star outfit Nighttime Encore. The eight codes from Nikki's birthday and version 3.0 ended on 31 December.",
+    id: "Infinity Nikki adalah game open-world berdandan dari Infold Games untuk Android, iOS, PC, Mac, dan PS5. Versi 3.1, The Music Within, rilis 5 Januari 2027 (UTC-7) dengan outfit 5-star baru Nighttime Encore. Delapan kode dari ulang tahun Nikki dan versi 3.0 sudah berakhir 31 Desember, tapi masih ada kode lain yang aktif.",
+    en: "Infinity Nikki is an open-world dress-up game by Infold Games for Android, iOS, PC, Mac and PS5. Version 3.1, The Music Within, launches on 5 January 2027 (UTC-7) with the new 5-star outfit Nighttime Encore. The eight codes from Nikki's birthday and version 3.0 ended on 31 December, but other codes are still active.",
   },
   mendatang: [
     {
       sampai: "2027-01-05T19:49:00Z",
-      id: ["Dreamwoven New Year", "Event tahun baru mulai 28 Desember jam 03.00 WIB. Hadiah Diamonds-nya baru bisa diklaim setelah jam 00.00 waktu server tanggal 1 Januari."],
-      en: ["Dreamwoven New Year", "The New Year event starts on 27 December at 20:00 UTC. Its Diamonds can be claimed after 00:00 server time on 1 January."],
+      id: ["Dreamwoven New Year", "Event tahun baru ini berakhir 6 Januari jam 02.49 WIB. Hadiah Diamonds-nya sudah bisa diklaim sejak jam 00.00 waktu server tanggal 1 Januari."],
+      en: ["Dreamwoven New Year", "This New Year event ends on 5 January at 19:49 UTC. Its Diamonds have been claimable since 00:00 server time on 1 January."],
     },
     {
       sampai: "2027-01-05T19:49:00Z",
@@ -249,8 +249,8 @@ export default {
     },
     {
       soal: "kode",
-      id: ["Dua kode berlaku sampai 2027", "MOMOWISHESNIKKILISTENS berakhir 24 Juli 2027 dan EYESONTHEGOLDENFEAST berakhir 9 Agustus 2027. Hadiah EYESONTHEGOLDENFEAST adalah headwear Flavorful Moments, bukan Diamonds."],
-      en: ["Two codes last until 2027", "MOMOWISHESNIKKILISTENS ends on 24 July 2027 and EYESONTHEGOLDENFEAST on 9 August 2027. EYESONTHEGOLDENFEAST gives the headwear Flavorful Moments, not Diamonds."],
+      id: ["Dua kode berlaku sampai pertengahan 2027", "MOMOWISHESNIKKILISTENS berakhir 24 Juli 2027 dan EYESONTHEGOLDENFEAST berakhir 9 Agustus 2027. Hadiah EYESONTHEGOLDENFEAST adalah headwear Flavorful Moments, bukan Diamonds."],
+      en: ["Two codes last until mid-2027", "MOMOWISHESNIKKILISTENS ends on 24 July 2027 and EYESONTHEGOLDENFEAST on 9 August 2027. EYESONTHEGOLDENFEAST gives the headwear Flavorful Moments, not Diamonds."],
     },
     {
       soal: "update",
