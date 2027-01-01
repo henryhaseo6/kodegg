@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T05:17:55.303Z",
+ "updatedAt": "2027-01-01T05:22:12.731Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -15054,6 +15054,21 @@
   ],
   "the-phone": [
    {
+    "id": "1588425120953663580",
+    "waktu": "2027-01-01T05:10:42.418Z",
+    "url": "https://discord.com/channels/1531160030081191958/1569594057108226089/1588424206893187267",
+    "jenis": "event",
+    "sampai": "2027-01-01",
+    "judul": {
+     "id": "Admin abuse event dibatalkan, update tetap rilis",
+     "en": "Admin abuse event cancelled, update still coming"
+    },
+    "isi": {
+     "id": "Admin abuse event dibatalkan karena masalah mendadak pada game. Update tetap dijadwalkan pada 1 Januari 2027.",
+     "en": "The admin abuse event has been cancelled due to last-minute issues with the game. The update is still scheduled for 1 January 2027."
+    }
+   },
+   {
     "id": "1588421690567540040",
     "waktu": "2027-01-01T05:00:42.479Z",
     "url": "https://www.roblox.com/events/2366743547499119235",
@@ -19590,7 +19605,9 @@
   "1588422284496871446": "a6e2e7c761de",
   "1588422509152178421": "6a160ed7b0a7",
   "1588421926064492655": "c7c04212938d",
-  "1588422760462287012": "effbaf996667"
+  "1588422760462287012": "effbaf996667",
+  "1588425120953663580": "12143a406e80",
+  "1588424801977110662": "1fd6c47864bc"
  },
  "grupPada": [
   "2026-12-31T10:18:31.856Z",
