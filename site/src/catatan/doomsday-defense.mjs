@@ -27,7 +27,7 @@ export default {
   gambarAsal: t("dari halaman resminya di Roblox, serta screenshot pemain di Discord resminya", "comes from its official Roblox page and player screenshots on its official Discord"),
   diperbarui: "2027-01-01T03:23:00Z",
   revisi: [
-    { waktu: "2027-01-01T03:23:00Z", di: ["panduan", "superior", "beginner", "update"],
+    { waktu: "2027-01-01T03:23:00Z", di: ["panduan", "superior", "beginner", "raids-farming", "update"],
       id: "Dibetulkan: Martial Prodigy sekarang pasti di clear ke-30, bukan ke-50. HP di Billionaire's Trial dan Cosmic Trial turun, unit lama tidak lagi dilemahkan di Billionaire's Trial, dan leveling lebih cepat.",
       en: "Corrected: Martial Prodigy is now guaranteed on clear 30, not 50. Enemies in the Billionaire's Trial and Cosmic Trial have less HP, older units are no longer weakened in the Billionaire's Trial, and leveling is faster." },
     { waktu: "2026-12-31T20:16:00Z", di: ["panduan", "superior"],
