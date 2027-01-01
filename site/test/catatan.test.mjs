@@ -1050,7 +1050,7 @@ test("Sword x Staff: dua belas halaman topik, tautannya ada, gambarnya pas, angk
 test("Wuthering Waves: halaman topik, gambar dan animasinya pas, angkanya sama di dua bahasa", async () => {
   const c = catatanGame("wuwa"), topik = c.angka.filter((a) => a.soal === "kelas"), slug = topik.map((a) => a.kelas.slug);
   const { LAYAR, SENJATA_BESAR, animasi, senjata } = await import("../src/catatan/wuwa-topik-alat.mjs"), sharp = (await import("sharp")).default;
-  assert.deepEqual(slug, ["anna", "mornye", "aemeath", "denia", "qingxiao", "hiyuki", "game-of-fate", "versions", "beginner"]);
+  assert.deepEqual(slug, ["anna", "mornye", "aemeath", "denia", "qingxiao", "hiyuki", "game-of-fate", "endstate-matrix", "versions", "beginner"]);
   for (const a of topik) assert.ok(a.baris.length >= 10, a.kelas.slug);
   const baris = topik.flatMap((a) => a.baris), foto = baris.flatMap((b) => b.foto ?? []), video = foto.filter((f) => f.video);
   for (const b of c.angka.flatMap((a) => a.baris)) if (b.kelas) assert.ok(slug.includes(b.kelas), b.nama.en ?? b.nama);
@@ -1066,9 +1066,9 @@ test("Wuthering Waves: halaman topik, gambar dan animasinya pas, angkanya sama d
   for (const f of video) { const isi = readFileSync(berkas(f.video)); assert.equal(isi.toString("latin1", 4, 8), "ftyp", f.video); assert.ok(isi.length < 400 * 1024, f.video); assert.ok(isi.indexOf("moov") < isi.indexOf("mdat"), f.video); assert.equal(f.src, f.video.replace(".mp4", ".webp")); }
   // Resonator kolaborasi tidak digambar.
   assert.ok(!foto.some((f) => /Lucy|Rebecca/.test(f.en)));
-  assert.deepEqual(readdirSync(berkas("/assets/catatan/wuwa-topik/")).sort(), [...animasi.flatMap((x) => [`${x}.mp4`, `${x}.webp`]), ...Object.keys(SENJATA_BESAR).map((x) => senjata(x, "", "").src.split("/").at(-1)), ...Object.keys(LAYAR).map((x) => `dadu-${x}.webp`), ...slug.flatMap((x) => [`atas-${x}.webp`, `kartu-${x}.webp`])].sort(), "tak ada gambar yatim");
+  assert.deepEqual(readdirSync(berkas("/assets/catatan/wuwa-topik/")).sort(), [...animasi.flatMap((x) => [`${x}.mp4`, `${x}.webp`]), ...Object.keys(SENJATA_BESAR).map((x) => senjata(x, "", "").src.split("/").at(-1)), ...Object.keys(LAYAR).map((x) => `${x}.webp`), ...slug.flatMap((x) => [`atas-${x}.webp`, `kartu-${x}.webp`])].sort(), "tak ada gambar yatim");
   assert.equal(new Set(foto.filter((f) => f.src.includes("/senjata-")).map((f) => f.src)).size, Object.keys(SENJATA_BESAR).length);
-  assert.equal(new Set(foto.filter((f) => !f.video && f.src.includes("/dadu-")).map((f) => f.src)).size, Object.keys(LAYAR).length);
+  assert.equal(new Set(foto.filter((f) => !f.video && /\/(dadu|matriks)-/.test(f.src)).map((f) => f.src)).size, Object.keys(LAYAR).length);
 });
 
 test("Wuthering Waves: ikon halaman topik ada berkasnya, dipakai semua, jumlahnya pas dengan butirnya, dan tidak memajang karakter kolaborasi", async () => {
