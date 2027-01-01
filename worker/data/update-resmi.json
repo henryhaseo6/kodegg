@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T04:07:10.554Z",
+ "updatedAt": "2027-01-01T04:22:09.540Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -6082,6 +6082,31 @@
   ],
   "gov": [
    {
+    "id": "1588411350584135834",
+    "waktu": "2027-01-01T04:01:48.628Z",
+    "url": "https://discord.com/channels/946719263866101821/946719766758973460/1588406868521525351",
+    "jenis": "event",
+    "sampai": "2027-01-03",
+    "judul": {
+     "id": "New Year’s Gift",
+     "en": "New Year’s Gift"
+    },
+    "isi": {
+     "id": "Login ke game dari 1 sampai 3 Januari untuk mengambil hadiah New Year’s Gift. Hadiah dikirim ke mailbox tiap hari pukul 11:00 (UTC+9).",
+     "en": "Log in to the game from 1 to 3 January to claim the New Year’s gifts. Rewards are sent to the in-game mailbox daily at 11:00 (UTC+9)."
+    },
+    "rincian": {
+     "id": [
+      "Masa berlaku: mail berlaku 7 hari sejak tanggal dikirim",
+      "Pengiriman: hadiah bisa terlambat sampai"
+     ],
+     "en": [
+      "Validity: mails are valid for 7 days from the date of distribution",
+      "Delivery: rewards may arrive late"
+     ]
+    }
+   },
+   {
     "id": "1588397295576158259",
     "waktu": "2027-01-01T03:00:48.581Z",
     "url": "https://discord.com/channels/946719263866101821/946719766758973460/1588391517171749069",
@@ -9542,6 +9567,35 @@
    }
   ],
   "nikki": [
+   {
+    "id": "1588411732471054477",
+    "waktu": "2027-01-01T04:13:15.184Z",
+    "url": "https://discord.com/channels/1245702850340978751/1248178957258330173/1588409748145971282",
+    "jenis": "event",
+    "judul": {
+     "id": "Quest dan gameplay event Version 3.1 \"The Music Within\"",
+     "en": "Version 3.1 \"The Music Within\" event quests and gameplay"
+    },
+    "isi": {
+     "id": "Ada Setting the Record Straight, Backstage Notes, A Page of Wonders, Day & Night Rogue Mission, dan Move to the Beat. Hadiahnya antara lain Diamonds dan growth materials.",
+     "en": "The lineup includes Setting the Record Straight, Backstage Notes, A Page of Wonders, Day & Night Rogue Mission, and Move to the Beat. Rewards include Diamonds and growth materials."
+    }
+   },
+   {
+    "id": "1588411126646050886",
+    "waktu": "2027-01-01T04:01:15.166Z",
+    "url": "https://discord.com/channels/1245702850340978751/1248178957258330173/1588406728171462798",
+    "jenis": "jadwal",
+    "sampai": "2027-01-05",
+    "judul": {
+     "id": "Version 3.1 \"The Music Within\" rilis 5 Januari",
+     "en": "Version 3.1 \"The Music Within\" launches January 5"
+    },
+    "isi": {
+     "id": "Rilis global 5 Januari (UTC-7). Limited-Time Resonance \"Ride the Rhythm\" segera dibuka dengan outfit 5-star Nighttime Encore; semua bagiannya kecuali makeup bisa berganti detail antara Starlight Form dan Nightshadow Form.",
+     "en": "Global launch is January 5 (UTC-7). The Limited-Time Resonance \"Ride the Rhythm\" opens soon with the 5-star outfit Nighttime Encore; all pieces except makeup can switch details between Starlight Form and Nightshadow Form."
+    }
+   },
    {
     "id": "1587492762545295524",
     "waktu": "2026-12-29T15:07:52.447Z",
@@ -19370,7 +19424,11 @@
   "1588392628918161469": "b2c7ed3184c9",
   "1588397295576158259": "14098a1deb60",
   "1588398889524924529": "777f772f8f44",
-  "1588274349323834059": "b620a7cef85d"
+  "1588274349323834059": "b620a7cef85d",
+  "1588410922932764869": "b71fb4a9b14e",
+  "1588411126646050886": "7ca0428494b4",
+  "1588411732471054477": "b8d15d723b6a",
+  "1588411350584135834": "3ace0170a973"
  },
  "grupPada": [
   "2026-12-31T10:18:31.856Z",
