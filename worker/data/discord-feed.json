@@ -21850,7 +21850,17 @@
    "kandidat": [],
    "cuplikan": "Only one K",
    "ai": true,
-   "gambarSejak": "2027-01-01T03:22:28.139Z"
+   "gambarSejak": "2027-01-01T03:22:28.139Z",
+   "ocr": {
+    "selesai": true,
+    "versi": 2,
+    "tanpaKode": true,
+    "waktu": "2027-01-01T03:38:07.984Z",
+    "gambar": 1,
+    "jejak": [
+     "89K+"
+    ]
+   }
   },
   {
    "id": "1588391748713840643",
