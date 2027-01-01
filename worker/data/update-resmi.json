@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T20:51:44.429Z",
+ "updatedAt": "2027-01-01T21:11:51.763Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -13770,6 +13770,48 @@
   ],
   "skibidi-tower-defense": [
    {
+    "id": "1588665599809159315",
+    "waktu": "2027-01-01T21:03:50.362Z",
+    "url": "https://discord.com/channels/1178626048821313586/1182757236687245362/1588664070515589133",
+    "jenis": "update",
+    "kode": [
+     "SORRYFORDELAY",
+     "HAPPY2027",
+     "SORRYFORTHENERFS",
+     "CLOCKWORK2"
+    ],
+    "judul": {
+     "id": "HERBERT'S VISION 0.2",
+     "en": "HERBERT'S VISION 0.2"
+    },
+    "isi": {
+     "id": "Beberapa perubahan balance yang terlalu berat dikoreksi, ada fitur baru di dalam match, dan sejumlah bug diperbaiki.",
+     "en": "Several overcorrected balance changes are adjusted, new in-match features are added, and a number of bugs are fixed."
+    },
+    "rincian": {
+     "id": [
+      "Astro Prototype Titan Speakerman: sebagian nerf dikembalikan, DPS 100k jadi 130k",
+      "Astro Upgraded Titan Cameraman: DPS 75k jadi 100k",
+      "Reindeer Speakerman: damage boost kembali",
+      "Upgraded Cinema Titan: total cost $23.875 jadi $19.100, hypnosis 1.5x jadi 1.75x",
+      "Frozen Cameraman: total cost $36.500 jadi $30.000",
+      "Baru: pendaftaran event Clockwork di Upgraded Titan Clockman di lobby, title Content Creator, dan halaman PATCHES di update log",
+      "Di match: auto ability, auto upgrade, upgrade all, damage tracker, buff range preview, auto replay dan restart",
+      "Bug: story select, jendela party, teleporter lobby, morph Santa, tabrakan di gem cracks, dan karakter tersangkut saat jatuh dari map diperbaiki"
+     ],
+     "en": [
+      "Astro Prototype Titan Speakerman: some nerfs reverted, DPS 100k to 130k",
+      "Astro Upgraded Titan Cameraman: DPS 75k to 100k",
+      "Reindeer Speakerman: damage boost is back",
+      "Upgraded Cinema Titan: total cost $23,875 to $19,100, hypnosis 1.5x to 1.75x",
+      "Frozen Cameraman: total cost $36,500 to $30,000",
+      "New: Clockwork event sign-up at Upgraded Titan Clockman in the lobby, the Content Creator title, and a PATCHES page in the update log",
+      "In matches: auto ability, auto upgrade, upgrade all, damage tracker, buff range preview, auto replay and restart",
+      "Fixes: story select, party window, lobby teleporters, Santa morph, gem crack collisions, and getting stuck after falling out of the map"
+     ]
+    }
+   },
+   {
     "id": "1588617923705476212",
     "waktu": "2027-01-01T18:00:28.105Z",
     "url": "https://www.roblox.com/events/9219515394109342480",
@@ -20509,7 +20551,8 @@
   "1588653859205812235": "3b0fb53c8362",
   "1588655240213823609": "9a2394a912df",
   "1588656870761963623": "cbb3aafb173e",
-  "1588659715221491835": "1c33121d55a5"
+  "1588659715221491835": "1c33121d55a5",
+  "1588665599809159315": "8f761d5e10df"
  },
  "grupPada": [
   "2027-01-01T11:07:11.545Z",
