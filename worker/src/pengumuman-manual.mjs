@@ -1202,6 +1202,8 @@ export const PENGUMUMAN_MANUAL = [
   // mencatat HALLOWEEN2026. `masihAktif`: halaman Den yang dibuka di browser hari itu masih mencatat
   // FREE, plsfix, dan xmas2026 ACTIVE; jumlah hadiah ketiganya juga dari sana, pengumumannya tak menyebutnya.
   ...[
+    // Gamenya tak disebut. Project Delta satu-satunya game publik Vikings Studio per 1 Jan 2027, dan semua kode lama di channel ini miliknya. Hadiahnya tak disebut.
+    { waktu: "2027-01-01T17:57:40.385Z", url: "https://discord.com/channels/445330765891371040/565265744133226504/1588617220236386487", teks: "new code: year2027", kode: [{ code: "year2027" }] },
     { waktu: "2026-12-11T21:25:00Z", masihAktif: "2026-12-19T10:37:00Z", teks: "wipe is now out and a bit of extra content is coming in a few days\nnew code: xmas2026", kode: [{ code: "xmas2026", reward: "200 Delta Bux" }] },
     { waktu: "2026-10-09T11:34:00Z", teks: "0.62 (Free delta bux: halloween2026)\ncode: halloween2026", kode: [{ code: "halloween2026", reward: "Free delta bux" }] },
     { waktu: "2026-08-21T18:51:00Z", masihAktif: "2026-12-19T10:37:00Z", teks: "codes for free deltabux:\n\nFREE\nplsfix", kode: [{ code: "FREE", reward: "200 Delta Bux" }, { code: "plsfix", reward: "200 Delta Bux" }] },
