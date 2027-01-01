@@ -408,6 +408,136 @@
   },
   {
     "platform": "ROBLOX",
+    "id": "skibidi-tower-defense",
+    "name": "Skibidi Tower Defense",
+    "displayName": "[🎉NEW YEARS] Skibidi Tower Defense",
+    "slug": "skibidi-tower-defense",
+    "players": 7489,
+    "redeemNote": {
+      "en": "You need at least 5 wins before you can redeem codes.",
+      "id": "Kamu harus menang minimal 5 kali dulu sebelum bisa menukar kode."
+    },
+    "alias": null,
+    "rank": 7489,
+    "newCodes": [
+      {
+        "code": "SORRYFORDELAY",
+        "reward": "2,000 Coins",
+        "sejak": "2027-01-01T21:09:54.974Z",
+        "endsAt": "2027-01-02T23:59:59.000Z",
+        "resmi": true,
+        "date": "2027-01-01T21:09:54.974Z"
+      },
+      {
+        "code": "HAPPY2027",
+        "reward": "500 Fireworks",
+        "sejak": "2027-01-01T21:09:54.974Z",
+        "endsAt": "2027-01-08T23:59:59.000Z",
+        "resmi": true,
+        "date": "2027-01-01T21:09:54.974Z"
+      },
+      {
+        "code": "SORRYFORTHENERFS",
+        "reward": "1,000 Fireworks",
+        "sejak": "2027-01-01T21:09:54.974Z",
+        "endsAt": "2027-01-08T23:59:59.000Z",
+        "resmi": true,
+        "date": "2027-01-01T21:09:54.974Z"
+      },
+      {
+        "code": "CLOCKWORK2",
+        "reward": "1,000 Gems",
+        "sejak": "2027-01-01T21:09:54.974Z",
+        "endsAt": "2027-01-15T23:59:59.000Z",
+        "resmi": true,
+        "date": "2027-01-01T21:09:54.974Z"
+      }
+    ],
+    "activeCount": 9,
+    "fetchedAt": "2027-01-01T22:01:51.597Z",
+    "kodeResmi": [
+      "SORRYFORDELAY",
+      "HAPPY2027",
+      "SORRYFORTHENERFS",
+      "CLOCKWORK2",
+      "superbased"
+    ],
+    "allCodes": [
+      "SORRY",
+      "2KREACTIONS",
+      "StrainOnTop",
+      "CHRISTMASHYPE",
+      "SORRYFORDELAY",
+      "HAPPY2027",
+      "SORRYFORTHENERFS",
+      "CLOCKWORK2",
+      "superbased"
+    ],
+    "displayCodes": [
+      {
+        "code": "SORRYFORDELAY",
+        "reward": "2,000 Coins",
+        "isNew": true,
+        "endsAt": "2027-01-02T23:59:59.000Z"
+      },
+      {
+        "code": "HAPPY2027",
+        "reward": "500 Fireworks",
+        "isNew": true,
+        "endsAt": "2027-01-08T23:59:59.000Z"
+      },
+      {
+        "code": "SORRYFORTHENERFS",
+        "reward": "1,000 Fireworks",
+        "isNew": true,
+        "endsAt": "2027-01-08T23:59:59.000Z"
+      },
+      {
+        "code": "CLOCKWORK2",
+        "reward": "1,000 Gems",
+        "isNew": true,
+        "endsAt": "2027-01-15T23:59:59.000Z"
+      },
+      {
+        "code": "superbased",
+        "reward": "1000 Snowflakes",
+        "isNew": false
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "SORRYFORDELAY",
+        "reward": "2,000 Coins",
+        "isNew": true,
+        "endsAt": "2027-01-02T23:59:59.000Z"
+      },
+      {
+        "code": "HAPPY2027",
+        "reward": "500 Fireworks",
+        "isNew": true,
+        "endsAt": "2027-01-08T23:59:59.000Z"
+      },
+      {
+        "code": "SORRYFORTHENERFS",
+        "reward": "1,000 Fireworks",
+        "isNew": true,
+        "endsAt": "2027-01-08T23:59:59.000Z"
+      },
+      {
+        "code": "CLOCKWORK2",
+        "reward": "1,000 Gems",
+        "isNew": true,
+        "endsAt": "2027-01-15T23:59:59.000Z"
+      },
+      {
+        "code": "superbased",
+        "reward": "1000 Snowflakes",
+        "isNew": false
+      }
+    ]
+  },
+  {
+    "platform": "ROBLOX",
     "id": "facecard-makeup-showdown",
     "name": "Facecard: Makeup Showdown",
     "displayName": "[❄️] Facecard: Makeup Showdown",
@@ -519,6 +649,228 @@
   },
   {
     "platform": "ROBLOX",
+    "id": "my-kpop-shop",
+    "name": "My KPOP Shop",
+    "displayName": "[❄️] My KPOP Shop!",
+    "slug": "my-kpop-shop",
+    "players": 4896,
+    "redeemNote": null,
+    "alias": null,
+    "rank": 4896,
+    "newCodes": [
+      {
+        "code": "HAPPY2027",
+        "reward": "2X 30M LUCK",
+        "sejak": "2027-01-01T19:09:43.456Z",
+        "resmi": true,
+        "date": "2027-01-01T19:09:43.456Z"
+      }
+    ],
+    "activeCount": 3,
+    "fetchedAt": "2027-01-01T22:01:51.597Z",
+    "kodeResmi": [
+      "HAPPY2027",
+      "KPOPSHOP",
+      "250LIKES"
+    ],
+    "allCodes": [
+      "250LIKES",
+      "KPOPSHOP",
+      "HAPPY2027"
+    ],
+    "displayCodes": [
+      {
+        "code": "HAPPY2027",
+        "reward": "2X 30M LUCK",
+        "isNew": true
+      },
+      {
+        "code": "KPOPSHOP",
+        "reward": "$150 Cash",
+        "isNew": false
+      },
+      {
+        "code": "250LIKES",
+        "reward": "2x Cash for 30m",
+        "isNew": false
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "HAPPY2027",
+        "reward": "2X 30M LUCK",
+        "isNew": true
+      },
+      {
+        "code": "KPOPSHOP",
+        "reward": "$150 Cash",
+        "isNew": false
+      },
+      {
+        "code": "250LIKES",
+        "reward": "2x Cash for 30m",
+        "isNew": false
+      }
+    ]
+  },
+  {
+    "platform": "ROBLOX",
+    "id": "jujutsu-ragdoll",
+    "name": "Jujutsu Ragdoll",
+    "displayName": "[RAIDS] Jujutsu Ragdoll 🩸",
+    "slug": "jujutsu-ragdoll",
+    "players": 4170,
+    "redeemNote": null,
+    "alias": null,
+    "rank": 4170,
+    "newCodes": [
+      {
+        "code": "RAIDS",
+        "reward": "$500 + 2x XP & cash, 15 min",
+        "firstSeenAt": "2027-01-01T22:01:51.597Z",
+        "resmi": true,
+        "date": "2027-01-01T22:01:51.597Z"
+      },
+      {
+        "code": "NEWYEAR2027",
+        "reward": "Firework weapon",
+        "firstSeenAt": "2027-01-01T22:01:51.597Z",
+        "resmi": true,
+        "date": "2027-01-01T22:01:51.597Z"
+      },
+      {
+        "code": "SKYBREAKER",
+        "reward": "$400 + 2x XP & cash, 15 min",
+        "firstSeenAt": "2027-01-01T22:01:51.597Z",
+        "resmi": true,
+        "date": "2027-01-01T22:01:51.597Z"
+      }
+    ],
+    "activeCount": 18,
+    "fetchedAt": "2027-01-01T22:01:51.597Z",
+    "kodeResmi": [
+      "RAIDS",
+      "NEWYEAR2027",
+      "SKYBREAKER",
+      "HIREDHUNTER"
+    ],
+    "allCodes": [
+      "HIREDHUNTER",
+      "STRAWDOLL",
+      "LIVINGVOLCANO",
+      "STRONGEST",
+      "ABSOLUTEZERO",
+      "SWITCHER",
+      "DELAY",
+      "TENSHADOWS",
+      "OLDERBROTHER",
+      "CHRISTMAS",
+      "2MVISITS",
+      "CURSEDKING",
+      "PERFECTION",
+      "MULTIPLAYER",
+      "300KVISITS",
+      "RAIDS",
+      "NEWYEAR2027",
+      "SKYBREAKER"
+    ],
+    "displayCodes": [
+      {
+        "code": "RAIDS",
+        "reward": "$500 + 2x XP & cash, 15 min",
+        "isNew": true
+      },
+      {
+        "code": "NEWYEAR2027",
+        "reward": "Firework weapon",
+        "isNew": true
+      },
+      {
+        "code": "SKYBREAKER",
+        "reward": "$400 + 2x XP & cash, 15 min",
+        "isNew": true
+      },
+      {
+        "code": "HIREDHUNTER",
+        "reward": "$500, 2x XP and 2x Cash for (15 Minutes)",
+        "isNew": false
+      },
+      {
+        "code": "STRAWDOLL",
+        "reward": "$600",
+        "isNew": false
+      },
+      {
+        "code": "LIVINGVOLCANO",
+        "reward": "$400, 2x XP and 2x Cash for (15 Minutes)",
+        "isNew": false
+      },
+      {
+        "code": "TENSHADOWS",
+        "reward": "$500 Cash and 15 Min Double KOs",
+        "isNew": false
+      },
+      {
+        "code": "OLDERBROTHER",
+        "reward": "600 Cash",
+        "isNew": false
+      },
+      {
+        "code": "CHRISTMAS",
+        "reward": "400 Cash and 15 Min Double KOs",
+        "isNew": false
+      },
+      {
+        "code": "2MVISITS",
+        "reward": "$400 Cash and 15 Min Double KOs",
+        "isNew": false
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "RAIDS",
+        "reward": "$500 + 2x XP & cash, 15 min",
+        "isNew": true
+      },
+      {
+        "code": "NEWYEAR2027",
+        "reward": "Firework weapon",
+        "isNew": true
+      },
+      {
+        "code": "SKYBREAKER",
+        "reward": "$400 + 2x XP & cash, 15 min",
+        "isNew": true
+      },
+      {
+        "code": "HIREDHUNTER",
+        "reward": "$500, 2x XP and 2x Cash for (15 Minutes)",
+        "isNew": false
+      },
+      {
+        "code": "STRAWDOLL",
+        "reward": "$600",
+        "isNew": false
+      },
+      {
+        "code": "LIVINGVOLCANO",
+        "reward": "$400, 2x XP and 2x Cash for (15 Minutes)",
+        "isNew": false
+      },
+      {
+        "code": "TENSHADOWS",
+        "reward": "$500 Cash and 15 Min Double KOs",
+        "isNew": false
+      },
+      {
+        "code": "OLDERBROTHER",
+        "reward": "600 Cash",
+        "isNew": false
+      }
+    ]
+  },
+  {
+    "platform": "ROBLOX",
     "id": "project-delta",
     "name": "Project Delta",
     "displayName": "Project Delta",
@@ -580,6 +932,171 @@
       {
         "code": "FREE",
         "reward": "200 Delta Bux",
+        "isNew": false
+      }
+    ]
+  },
+  {
+    "platform": "ROBLOX",
+    "id": "slayers-2",
+    "name": "Slayers 2",
+    "displayName": "[❄️ WINTER PT. 1] Project Slayers 2",
+    "slug": "slayers-2",
+    "players": 2970,
+    "redeemNote": null,
+    "alias": null,
+    "rank": 2970,
+    "newCodes": [
+      {
+        "code": "HAPPYNEWYEAR",
+        "reward": "",
+        "denSejak": "2027-01-01T20:02:45.803Z",
+        "firstSeenAt": "2027-01-01T22:01:51.597Z",
+        "lemah": true,
+        "date": "2027-01-01T20:02:45.803Z"
+      },
+      {
+        "code": "NEWYEAR2027",
+        "reward": "",
+        "denSejak": "2027-01-01T20:02:45.803Z",
+        "firstSeenAt": "2027-01-01T22:01:51.597Z",
+        "lemah": true,
+        "date": "2027-01-01T20:02:45.803Z"
+      },
+      {
+        "code": "FRESHSTART",
+        "reward": "",
+        "denSejak": "2027-01-01T20:02:45.803Z",
+        "firstSeenAt": "2027-01-01T22:01:51.597Z",
+        "lemah": true,
+        "date": "2027-01-01T20:02:45.803Z"
+      }
+    ],
+    "activeCount": 29,
+    "fetchedAt": "2027-01-01T22:01:51.597Z",
+    "kodeResmi": [],
+    "allCodes": [
+      "WINTERSPINS",
+      "WINTERREFORGE",
+      "WINTERRACE",
+      "WINTERORE",
+      "WINTERCUSTOM",
+      "WINTERBREATHING",
+      "WINTERBDA",
+      "MERRYCHRISTMAS",
+      "CHRISTMASORE",
+      "CHRISTMASGIFT",
+      "Update1DoubleExp",
+      "Update1DoubleMastery",
+      "Update1DoubleWen",
+      "Update1Evilartreset",
+      "Update1RaceReset",
+      "Update1Reforge",
+      "Update1Breathingreset",
+      "PreUpdateStatpointreset",
+      "PreUpdateRaceReset",
+      "PreUpdateEvilartreset",
+      "PreUpdateBreathingreset",
+      "PreUpdate2XExp",
+      "PreUpdate2XMastery",
+      "PreUpdate2XWen",
+      "HAPPYNEWYEAR",
+      "NEWYEAR2027",
+      "FRESHSTART",
+      "Update1Reforge2",
+      "Update1Reforge3"
+    ],
+    "displayCodes": [
+      {
+        "code": "HAPPYNEWYEAR",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "NEWYEAR2027",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "FRESHSTART",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "WINTERSPINS",
+        "reward": "100 Spins",
+        "isNew": false
+      },
+      {
+        "code": "WINTERREFORGE",
+        "reward": "1 Weapon Transfer Ticket",
+        "isNew": false
+      },
+      {
+        "code": "WINTERRACE",
+        "reward": "Race Reset",
+        "isNew": false
+      },
+      {
+        "code": "WINTERORE",
+        "reward": "25 Ores",
+        "isNew": false
+      },
+      {
+        "code": "WINTERCUSTOM",
+        "reward": "5 Customization Tickets",
+        "isNew": false
+      },
+      {
+        "code": "WINTERBREATHING",
+        "reward": "Breathing reset",
+        "isNew": false
+      },
+      {
+        "code": "WINTERBDA",
+        "reward": "Demon Art Reset",
+        "isNew": false
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "HAPPYNEWYEAR",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "NEWYEAR2027",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "FRESHSTART",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "WINTERSPINS",
+        "reward": "100 Spins",
+        "isNew": false
+      },
+      {
+        "code": "WINTERREFORGE",
+        "reward": "1 Weapon Transfer Ticket",
+        "isNew": false
+      },
+      {
+        "code": "WINTERRACE",
+        "reward": "Race Reset",
+        "isNew": false
+      },
+      {
+        "code": "WINTERORE",
+        "reward": "25 Ores",
+        "isNew": false
+      },
+      {
+        "code": "WINTERCUSTOM",
+        "reward": "5 Customization Tickets",
         "isNew": false
       }
     ]
