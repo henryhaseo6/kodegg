@@ -900,6 +900,238 @@
   },
   {
     "platform": "ROBLOX",
+    "id": "build-an-army",
+    "name": "Build an Army!",
+    "displayName": "[❄️] Build an Army!",
+    "slug": "build-an-army",
+    "players": 12663,
+    "redeemNote": null,
+    "alias": null,
+    "rank": 12663,
+    "newCodes": [
+      {
+        "code": "10klikes",
+        "reward": "",
+        "sejak": "2026-12-31T21:14:34.701Z",
+        "resmi": true,
+        "date": "2026-12-31T21:14:34.701Z"
+      },
+      {
+        "code": "1mvisits",
+        "reward": "",
+        "sejak": "2026-12-31T21:14:34.701Z",
+        "resmi": true,
+        "date": "2026-12-31T21:14:34.701Z"
+      },
+      {
+        "code": "NEWYEARNEWARMY",
+        "reward": "",
+        "sejak": "2026-12-31T21:14:34.701Z",
+        "resmi": true,
+        "date": "2026-12-31T21:14:34.701Z"
+      },
+      {
+        "code": "NEWYEAR2027",
+        "reward": "",
+        "sejak": "2026-12-31T21:14:34.701Z",
+        "resmi": true,
+        "date": "2026-12-31T21:14:34.701Z"
+      },
+      {
+        "code": "flurry",
+        "reward": "",
+        "sejak": "2026-12-31T21:14:34.701Z",
+        "resmi": true,
+        "date": "2026-12-31T21:14:34.701Z"
+      },
+      {
+        "code": "xmasupd",
+        "reward": "500 snowflakes",
+        "sejak": "2026-12-31T21:14:34.701Z",
+        "resmi": true,
+        "date": "2026-12-31T21:14:34.701Z"
+      },
+      {
+        "code": "luckyboots",
+        "reward": "5 min 2× Luck",
+        "sejak": "2026-12-31T21:14:34.701Z",
+        "resmi": true,
+        "date": "2026-12-31T21:14:34.701Z"
+      },
+      {
+        "code": "payday",
+        "reward": "5 min x2Cash",
+        "sejak": "2026-12-31T21:14:34.701Z",
+        "resmi": true,
+        "date": "2026-12-31T21:14:34.701Z"
+      },
+      {
+        "code": "yetiraid",
+        "reward": "2,500 Snowflakes + 5 Yeti wins",
+        "sejak": "2026-12-31T21:14:34.701Z",
+        "resmi": true,
+        "date": "2026-12-31T21:14:34.701Z"
+      },
+      {
+        "code": "adminheist",
+        "reward": "",
+        "sejak": "2026-12-31T21:14:34.701Z",
+        "resmi": true,
+        "date": "2026-12-31T21:14:34.701Z"
+      },
+      {
+        "code": "newyearmagic",
+        "reward": "",
+        "sejak": "2026-12-31T21:14:34.701Z",
+        "resmi": true,
+        "date": "2026-12-31T21:14:34.701Z"
+      },
+      {
+        "code": "rollriot",
+        "reward": "",
+        "sejak": "2026-12-31T21:14:34.701Z",
+        "resmi": true,
+        "date": "2026-12-31T21:14:34.701Z"
+      },
+      {
+        "code": "discord",
+        "reward": "20 min x2Cash",
+        "sejak": "2026-12-31T21:14:34.701Z",
+        "resmi": true,
+        "date": "2026-12-31T21:14:34.701Z"
+      }
+    ],
+    "activeCount": 14,
+    "fetchedAt": "2027-01-01T07:07:47.880Z",
+    "kodeResmi": [
+      "10klikes",
+      "1mvisits",
+      "NEWYEARNEWARMY",
+      "NEWYEAR2027",
+      "flurry",
+      "xmasupd",
+      "luckyboots",
+      "payday",
+      "yetiraid",
+      "adminheist",
+      "newyearmagic",
+      "rollriot",
+      "discord",
+      "RELEASE"
+    ],
+    "allCodes": [
+      "10klikes",
+      "1mvisits",
+      "NEWYEARNEWARMY",
+      "NEWYEAR2027",
+      "flurry",
+      "xmasupd",
+      "luckyboots",
+      "payday",
+      "yetiraid",
+      "adminheist",
+      "newyearmagic",
+      "rollriot",
+      "discord",
+      "RELEASE"
+    ],
+    "displayCodes": [
+      {
+        "code": "NEWYEARNEWARMY",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "NEWYEAR2027",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "flurry",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "adminheist",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "newyearmagic",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "rollriot",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "10klikes",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "1mvisits",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "xmasupd",
+        "reward": "500 snowflakes",
+        "isNew": true
+      },
+      {
+        "code": "luckyboots",
+        "reward": "5 min 2× Luck",
+        "isNew": true
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "NEWYEARNEWARMY",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "NEWYEAR2027",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "flurry",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "adminheist",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "newyearmagic",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "rollriot",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "10klikes",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "1mvisits",
+        "reward": "",
+        "isNew": true
+      }
+    ]
+  },
+  {
+    "platform": "ROBLOX",
     "id": "shinobi-origins",
     "name": "Shinobi Origins",
     "displayName": "[CHRISTMAS🎄] Shinobi Origins",
@@ -1435,6 +1667,66 @@
         "code": "COZYSHELTER",
         "reward": "300 Clan Tokens",
         "isNew": false
+      }
+    ]
+  },
+  {
+    "platform": "ROBLOX",
+    "id": "dont-get-tagged",
+    "name": "DON'T GET TAGGED!",
+    "displayName": "[❄️] DON'T GET TAGGED! [RANKED]",
+    "slug": "dont-get-tagged",
+    "players": 5627,
+    "redeemNote": null,
+    "alias": null,
+    "rank": 5627,
+    "newCodes": [
+      {
+        "code": "XMAS26",
+        "reward": "",
+        "denSejak": "2027-01-01T02:33:48.729Z",
+        "firstSeenAt": "2027-01-01T07:07:47.880Z",
+        "bulk": true,
+        "date": "2027-01-01T02:33:48.729Z"
+      },
+      {
+        "code": "CATCHVFX",
+        "reward": "",
+        "denSejak": "2027-01-01T02:33:48.729Z",
+        "firstSeenAt": "2027-01-01T07:07:47.880Z",
+        "bulk": true,
+        "date": "2027-01-01T02:33:48.729Z"
+      }
+    ],
+    "activeCount": 2,
+    "fetchedAt": "2027-01-01T07:07:47.880Z",
+    "kodeResmi": [],
+    "allCodes": [
+      "XMAS26",
+      "CATCHVFX"
+    ],
+    "displayCodes": [
+      {
+        "code": "XMAS26",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "CATCHVFX",
+        "reward": "",
+        "isNew": true
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "XMAS26",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "CATCHVFX",
+        "reward": "",
+        "isNew": true
       }
     ]
   },
@@ -2098,6 +2390,71 @@
         "code": "1YearP1",
         "reward": "5000 CC",
         "isNew": true
+      }
+    ]
+  },
+  {
+    "platform": "ROBLOX",
+    "id": "rensselaer-county",
+    "name": "Rensselaer County",
+    "displayName": "[🎁] Rensselaer County RP",
+    "slug": "rensselaer-county",
+    "players": 2489,
+    "redeemNote": null,
+    "alias": null,
+    "rank": 2489,
+    "newCodes": [
+      {
+        "code": "NEW26",
+        "reward": "$20,000",
+        "sejak": "2027-01-01T06:00:05.000Z",
+        "resmi": true,
+        "date": "2027-01-01T06:00:05.000Z"
+      }
+    ],
+    "activeCount": 3,
+    "fetchedAt": "2027-01-01T07:07:47.880Z",
+    "kodeResmi": [
+      "NEW26",
+      "CHRISTMAS26"
+    ],
+    "allCodes": [
+      "CHRISTMAS26",
+      "CEDDY",
+      "NEW26"
+    ],
+    "displayCodes": [
+      {
+        "code": "NEW26",
+        "reward": "$20,000",
+        "isNew": true
+      },
+      {
+        "code": "CHRISTMAS26",
+        "reward": "",
+        "isNew": false
+      },
+      {
+        "code": "CEDDY",
+        "reward": "$5,000",
+        "isNew": false
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "NEW26",
+        "reward": "$20,000",
+        "isNew": true
+      },
+      {
+        "code": "CHRISTMAS26",
+        "reward": "",
+        "isNew": false
+      },
+      {
+        "code": "CEDDY",
+        "reward": "$5,000",
+        "isNew": false
       }
     ]
   },
@@ -3017,6 +3374,81 @@
       {
         "code": "1150KMEMBERS",
         "reward": "",
+        "isNew": false
+      }
+    ]
+  },
+  {
+    "platform": "ROBLOX",
+    "id": "pixel-smash",
+    "name": "Pixel Smash",
+    "displayName": "Pixel Smash",
+    "slug": "pixel-smash",
+    "players": 975,
+    "redeemNote": null,
+    "alias": null,
+    "rank": 975,
+    "newCodes": [
+      {
+        "code": "HappyNewYears",
+        "reward": "2,500 coins + 5 free pack",
+        "firstSeenAt": "2027-01-01T06:53:03.821Z",
+        "resmi": true,
+        "date": "2027-01-01T06:53:03.821Z"
+      }
+    ],
+    "activeCount": 4,
+    "fetchedAt": "2027-01-01T07:07:47.880Z",
+    "kodeResmi": [
+      "HappyNewYears"
+    ],
+    "allCodes": [
+      "MERRYCHRISTMAS",
+      "5KLIKES",
+      "ADVENT",
+      "HappyNewYears"
+    ],
+    "displayCodes": [
+      {
+        "code": "HappyNewYears",
+        "reward": "2,500 coins + 5 free pack",
+        "isNew": true
+      },
+      {
+        "code": "MERRYCHRISTMAS",
+        "reward": "Likely rewards: 5 Packs",
+        "isNew": false
+      },
+      {
+        "code": "5KLIKES",
+        "reward": "Likely rewards: 2 Packs",
+        "isNew": false
+      },
+      {
+        "code": "ADVENT",
+        "reward": "Likely rewards: Packs and Coins",
+        "isNew": false
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "HappyNewYears",
+        "reward": "2,500 coins + 5 free pack",
+        "isNew": true
+      },
+      {
+        "code": "MERRYCHRISTMAS",
+        "reward": "Likely rewards: 5 Packs",
+        "isNew": false
+      },
+      {
+        "code": "5KLIKES",
+        "reward": "Likely rewards: 2 Packs",
+        "isNew": false
+      },
+      {
+        "code": "ADVENT",
+        "reward": "Likely rewards: Packs and Coins",
         "isNew": false
       }
     ]
