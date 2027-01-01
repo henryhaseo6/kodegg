@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T08:07:00.837Z",
+ "updatedAt": "2027-01-01T08:11:48.769Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -6098,6 +6098,37 @@
   ],
   "gov": [
    {
+    "id": "1588468076012118039",
+    "waktu": "2027-01-01T08:00:49.148Z",
+    "url": "https://discord.com/channels/946719263866101821/946719766758973460/1588467017021792403",
+    "jenis": "update",
+    "judul": {
+     "id": "Birthday Event",
+     "en": "Birthday Event"
+    },
+    "isi": {
+     "id": "Fitur Set Birthday untuk mendaftarkan ulang tahun sudah tersedia, dan Birthday Event berjalan mulai 1 Januari 2027.",
+     "en": "The Set Birthday feature for registering your birthday is now available, and the Birthday Event runs starting 1 January 2027."
+    },
+    "rincian": {
+     "id": [
+      "Cara kerja: event aktif saat Commander yang sudah mengisi ulang tahun login pada hari ulang tahunnya",
+      "Hadiah: birthday cake dari karakter yang dipilih sebagai birthday event character",
+      "Akses: Lobby Screen → Sub Menu → Set Birthday",
+      "Syarat: Clear Campaign Stage 2-1",
+      "Privasi: ulang tahun yang didaftarkan tidak terlihat oleh Commander lain"
+     ],
+     "en": [
+      "How it works: the event triggers when a Commander who has entered their birthday logs in on that day",
+      "Reward: a birthday cake from the character you select as your birthday event character",
+      "Access: Lobby Screen → Sub Menu → Set Birthday",
+      "Requirement: Clear Campaign Stage 2-1",
+      "Privacy: your registered birthday is not visible to other Commanders"
+     ]
+    },
+    "besar": true
+   },
+   {
     "id": "1588453209389662414",
     "waktu": "2027-01-01T06:50:48.890Z",
     "url": "https://discord.com/channels/946719263866101821/946719766758973460/1588449399862853663",
@@ -6526,6 +6557,42 @@
    }
   ],
   "grimwilds": [
+   {
+    "id": "1588467192004083733",
+    "waktu": "2027-01-01T07:54:17.753Z",
+    "url": "https://discord.com/channels/1487106852025270385/1581342366084767794/1588465375392309249",
+    "jenis": "update",
+    "judul": {
+     "id": "Rework Brawler dan heal Gravewarden",
+     "en": "Brawler rework and Gravewarden healing"
+    },
+    "isi": {
+     "id": "Ground Pound dan Shake It Off milik Brawler dirombak, dan Gravewarden mendapat heal dari Soul Pull, Soul Thread, dan Wisp claw.",
+     "en": "Brawler's Ground Pound and Shake It Off are reworked, and Gravewarden gains healing from Soul Pull, Soul Thread and Wisp claws."
+    },
+    "rincian": {
+     "id": [
+      "Brawler: Ground Pound memakai semua Momentum, damage 6,5 → 10 ditambah 1,5 per Momentum, dan 3+ Momentum membuat semua yang kena Daze",
+      "Earthshaker: Ground Pound sekarang selalu Daze",
+      "Shake It Off: memakai 3+ Momentum menyembuhkan 6% damage yang kamu terima sejak heal terakhir, per Momentum (30% di 5)",
+      "Rogue: dengan Coiled Strike, kalau Backstab dari Stealth membunuh, kamu tetap di Stealth, stack tetap, dan bisa menyerang lagi",
+      "Mistwalker: Riposte threat 100 → 400",
+      "Gravewarden heal: Soul Pull 5% max health, Soul Thread 5% max hp teman terlemah, tiap Wisp claw 1%, semuanya naik dengan Intelligence, dan minion tidak lagi memberi lifesteal",
+      "Mourning Guard: Raise membuat party menerima damage 15% → 25% lebih sedikit, Halberd Cut 3 → 4 damage dan melemahkan 10% → 20%, Vigil melemahkan hit berikutnya 30% → 50% dan membalas 5 → 10, mana 8 → 6",
+      "Enemy: Arachnid Matriarch health 220 → 150, dan Dread Ward hanya menghapus separuh Holy Flame, tidak semuanya"
+     ],
+     "en": [
+      "Brawler: Ground Pound spends all your Momentum, damage 6.5 → 10 plus 1.5 per Momentum, and 3+ Momentum Dazes everyone it hits",
+      "Earthshaker: Ground Pound now always Dazes",
+      "Shake It Off: spending 3+ Momentum heals 6% of the damage you took since its last heal, per Momentum (30% at 5)",
+      "Rogue: with Coiled Strike, if a Backstab from Stealth kills, you stay in Stealth, keep your stacks and can go again",
+      "Mistwalker: Riposte threat 100 → 400",
+      "Gravewarden healing: Soul Pull heals 5% of max health, Soul Thread heals the weakest teammate for 5% of their max hp, each Wisp claw heals 1%, all grow with Intelligence, and minions no longer give lifesteal",
+      "Mourning Guard: Raise makes the party take 15% → 25% less damage, Halberd Cut 3 → 4 damage and weakens by 10% → 20%, Vigil makes the next hit 30% → 50% weaker and strikes back for 5 → 10, mana 8 → 6",
+      "Enemies: Arachnid Matriarch health 220 → 150, and Dread Ward only removes half of Holy Flame instead of all of it"
+     ]
+    }
+   },
    {
     "id": "1588390823123230753",
     "waktu": "2027-01-01T02:35:14.156Z",
@@ -19708,7 +19775,10 @@
   "1588463725193592923": "1e64a264f92b",
   "1588467054393722334": "443d88ceb06b",
   "1588346014925202446": "462c99c44dd8",
-  "1588466959824423327": "dca80bb5fc5d"
+  "1588466959824423327": "dca80bb5fc5d",
+  "1588468076012118039": "a460f8f553a7",
+  "1588467192004083733": "9ec7a5aeb9df",
+  "1588467973230825544": "11e4bcc168a1"
  },
  "grupPada": [
   "2026-12-31T10:18:31.856Z",
