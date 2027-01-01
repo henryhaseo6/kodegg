@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T16:06:54.373Z",
+ "updatedAt": "2027-01-01T17:07:29.554Z",
  "v": 1,
  "versi": 1,
  "temuan": [
@@ -50,13 +50,41 @@
      "alasan": "Catatan bilang Bon ganti target tiap 3 detik, tapi pengumuman ini menyebut sekarang Bon fokus satu target selama 6 detik."
     }
    ]
+  },
+  {
+   "id": "1588595179626389440",
+   "game": "volleyballlegends",
+   "waktu": "2027-01-01T16:30:05.494Z",
+   "url": "https://www.roblox.com/events/3797233550976221834",
+   "poin": [
+    {
+     "no": "angka8.17",
+     "bagian": "Kapan tiap style terakhir kembali",
+     "teks": "KORUTO: 28 November sampai 12 Desember 2026, rilis pertamanya.",
+     "jenis": "berubah",
+     "kutipan": "KORUTO IS BACK!",
+     "alasan": "Catatan cuma mencatat KORUTO rilis 28 November sampai 12 Desember 2026, sekarang kembali lagi selama 24 jam, mulai 1 Januari 2027."
+    }
+   ]
+  },
+  {
+   "id": "1588598803244650618",
+   "game": "volleyballlegends",
+   "waktu": "2027-01-01T16:30:34.868Z",
+   "url": "https://discord.com/channels/1328110081136398427/1328110082226913470/1588595302829654238",
+   "poin": [
+    {
+     "no": "angka8.17",
+     "bagian": "Kapan tiap style terakhir kembali",
+     "teks": "KORUTO: 28 November sampai 12 Desember 2026, rilis pertamanya.",
+     "jenis": "berubah",
+     "kutipan": "Sheriff KORUTO is back in town for 24 hours only!",
+     "alasan": "Catatan cuma mencatat KORUTO rilis 28 November sampai 12 Desember 2026, sekarang kembali selama 24 jam sampai 2 Januari 2027 16:30 UTC."
+    }
+   ]
   }
  ],
  "dibaca": {
-  "1585337483338588301": "693e4f0fed51",
-  "1585337537164214423": "9b15d95543a0",
-  "1585333721148481049": "78082bbfe7aa",
-  "1585341482787807243": "a7acf4c62598",
   "1585365511183663315": "e548df6ea956",
   "1585363668747550896": "70bd1173380f",
   "1585391818957262952": "6e753631d88f",
@@ -1177,6 +1205,11 @@
   "1588555410548465745": "a94aea3e1a57",
   "1588588927421075484": "0818dc266de0",
   "1588587143113084959": "564b7d0fb916",
-  "1588587289435578400": "ed97581c19ed"
+  "1588587289435578400": "ed97581c19ed",
+  "1588593393901117514": "833ee15d4fa7",
+  "1588588657173070003": "8db4059c928e",
+  "1588590006157713501": "34772f3bc97a",
+  "1588595179626389440": "7a836655ac30",
+  "1588598803244650618": "b1c461a7407f"
  }
 }
