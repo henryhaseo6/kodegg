@@ -1,6 +1,234 @@
 [
   {
     "platform": "ROBLOX",
+    "id": "cat-heist",
+    "name": "CAT HEIST",
+    "displayName": "CAT HEIST [Horror] [BETA]",
+    "slug": "cat-heist",
+    "players": 22846,
+    "redeemNote": null,
+    "alias": null,
+    "rank": 22846,
+    "newCodes": [
+      {
+        "code": "10KCCU",
+        "reward": "a total of 500 CANS and 6 LIVES (10KCCU + 1MVISITS)",
+        "sejak": "2026-12-30T20:55:41.000Z",
+        "endsAt": "2027-01-07T23:59:59Z",
+        "resmi": true,
+        "date": "2026-12-30T20:55:41.000Z"
+      },
+      {
+        "code": "1MVISITS",
+        "reward": "a total of 500 CANS and 6 LIVES (10KCCU + 1MVISITS)",
+        "sejak": "2026-12-30T20:55:41.000Z",
+        "endsAt": "2027-01-07T23:59:59Z",
+        "resmi": true,
+        "date": "2026-12-30T20:55:41.000Z"
+      },
+      {
+        "code": "20KCCU",
+        "reward": "",
+        "sejak": "2027-01-01T19:42:01.148Z",
+        "resmi": true,
+        "date": "2027-01-01T19:42:01.148Z"
+      }
+    ],
+    "activeCount": 5,
+    "fetchedAt": "2027-01-01T20:01:59.076Z",
+    "kodeResmi": [
+      "20KCCU",
+      "10KCCU",
+      "1MVISITS",
+      "CATHEIST",
+      "THANKYOUFORPLAYING"
+    ],
+    "allCodes": [
+      "20KCCU",
+      "10KCCU",
+      "1MVISITS",
+      "CATHEIST",
+      "THANKYOUFORPLAYING"
+    ],
+    "displayCodes": [
+      {
+        "code": "20KCCU",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "10KCCU",
+        "reward": "a total of 500 CANS and 6 LIVES (10KCCU + 1MVISITS)",
+        "isNew": true,
+        "endsAt": "2027-01-07T23:59:59Z"
+      },
+      {
+        "code": "1MVISITS",
+        "reward": "a total of 500 CANS and 6 LIVES (10KCCU + 1MVISITS)",
+        "isNew": true,
+        "endsAt": "2027-01-07T23:59:59Z"
+      },
+      {
+        "code": "CATHEIST",
+        "reward": "extra lives and cans",
+        "isNew": false
+      },
+      {
+        "code": "THANKYOUFORPLAYING",
+        "reward": "extra lives and cans",
+        "isNew": false
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "20KCCU",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "10KCCU",
+        "reward": "a total of 500 CANS and 6 LIVES (10KCCU + 1MVISITS)",
+        "isNew": true,
+        "endsAt": "2027-01-07T23:59:59Z"
+      },
+      {
+        "code": "1MVISITS",
+        "reward": "a total of 500 CANS and 6 LIVES (10KCCU + 1MVISITS)",
+        "isNew": true,
+        "endsAt": "2027-01-07T23:59:59Z"
+      },
+      {
+        "code": "CATHEIST",
+        "reward": "extra lives and cans",
+        "isNew": false
+      },
+      {
+        "code": "THANKYOUFORPLAYING",
+        "reward": "extra lives and cans",
+        "isNew": false
+      }
+    ]
+  },
+  {
+    "platform": "ROBLOX",
+    "id": "universal-tower-defense-z",
+    "name": "Universal Tower Defense Z",
+    "displayName": "[🎆UPDATE🎉] Universal Tower Defense X",
+    "slug": "universal-tower-defense-z",
+    "players": 19389,
+    "redeemNote": null,
+    "alias": null,
+    "rank": 19389,
+    "newCodes": [
+      {
+        "code": "240kInterestedAinz!",
+        "reward": "",
+        "denSejak": "2027-01-01T19:55:25.776Z",
+        "firstSeenAt": "2027-01-01T20:01:59.076Z",
+        "lemah": true,
+        "date": "2027-01-01T19:55:25.776Z"
+      }
+    ],
+    "activeCount": 8,
+    "fetchedAt": "2027-01-01T20:01:59.076Z",
+    "kodeResmi": [],
+    "allCodes": [
+      "NewLooks!",
+      "LastChanceUniversalBanner!",
+      "UPDATESOON",
+      "UniversalComeback!!",
+      "THANKYOUFORWAITING",
+      "WeLoveUTDZ!",
+      "240kInterestedAinz!",
+      "DemonicCyborgEvolved"
+    ],
+    "displayCodes": [
+      {
+        "code": "240kInterestedAinz!",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "NewLooks!",
+        "reward": "100 Trait Rerolls",
+        "isNew": false
+      },
+      {
+        "code": "LastChanceUniversalBanner!",
+        "reward": "100K Universal Gems Part 1, 100K Universal Gems Part 2",
+        "isNew": false
+      },
+      {
+        "code": "UPDATESOON",
+        "reward": "20k Gems, 25 Trait Rerolls",
+        "isNew": false
+      },
+      {
+        "code": "UniversalComeback!!",
+        "reward": "200 Trait Rerolls",
+        "isNew": false
+      },
+      {
+        "code": "THANKYOUFORWAITING",
+        "reward": "50 Stat Locks, 25 Trait Rerolls, 50 Stat Rerolls",
+        "isNew": false
+      },
+      {
+        "code": "DemonicCyborgEvolved",
+        "reward": "5K Gems and 25 Trait Rerolls",
+        "isNew": false
+      },
+      {
+        "code": "WeLoveUTDZ!",
+        "reward": "Fern & Evo Items, 12 Mythic Etherealization Shards, Kenpachi Evo",
+        "isNew": false
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "240kInterestedAinz!",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "NewLooks!",
+        "reward": "100 Trait Rerolls",
+        "isNew": false
+      },
+      {
+        "code": "LastChanceUniversalBanner!",
+        "reward": "100K Universal Gems Part 1, 100K Universal Gems Part 2",
+        "isNew": false
+      },
+      {
+        "code": "UPDATESOON",
+        "reward": "20k Gems, 25 Trait Rerolls",
+        "isNew": false
+      },
+      {
+        "code": "UniversalComeback!!",
+        "reward": "200 Trait Rerolls",
+        "isNew": false
+      },
+      {
+        "code": "THANKYOUFORWAITING",
+        "reward": "50 Stat Locks, 25 Trait Rerolls, 50 Stat Rerolls",
+        "isNew": false
+      },
+      {
+        "code": "DemonicCyborgEvolved",
+        "reward": "5K Gems and 25 Trait Rerolls",
+        "isNew": false
+      },
+      {
+        "code": "WeLoveUTDZ!",
+        "reward": "Fern & Evo Items, 12 Mythic Etherealization Shards, Kenpachi Evo",
+        "isNew": false
+      }
+    ]
+  },
+  {
+    "platform": "ROBLOX",
     "id": "criminal-simulator",
     "name": "Criminal Simulator",
     "displayName": "[🖼️MUSEUM] Criminal Simulator 💰",
@@ -174,6 +402,237 @@
       {
         "code": "MINING",
         "reward": "+1 level",
+        "isNew": false
+      }
+    ]
+  },
+  {
+    "platform": "ROBLOX",
+    "id": "facecard-makeup-showdown",
+    "name": "Facecard: Makeup Showdown",
+    "displayName": "[❄️] Facecard: Makeup Showdown",
+    "slug": "facecard-makeup-showdown",
+    "players": 4901,
+    "redeemNote": null,
+    "alias": null,
+    "rank": 4901,
+    "newCodes": [
+      {
+        "code": "2027",
+        "reward": "2027$ and 2 Spotlight Reactions",
+        "sejak": "2027-01-01T03:47:55.380Z",
+        "endsAt": "2027-01-08T03:47:55Z",
+        "resmi": true,
+        "date": "2027-01-01T03:47:55.380Z"
+      }
+    ],
+    "activeCount": 7,
+    "fetchedAt": "2027-01-01T20:01:59.076Z",
+    "kodeResmi": [
+      "2027"
+    ],
+    "allCodes": [
+      "THANKSGIVING26",
+      "FirstTo50M",
+      "1MFACES",
+      "10M",
+      "DidItBetter",
+      "1MVisits",
+      "2027"
+    ],
+    "displayCodes": [
+      {
+        "code": "2027",
+        "reward": "2027$ and 2 Spotlight Reactions",
+        "isNew": true,
+        "endsAt": "2027-01-08T03:47:55Z"
+      },
+      {
+        "code": "THANKSGIVING26",
+        "reward": "Turkey Hat",
+        "isNew": false
+      },
+      {
+        "code": "FirstTo50M",
+        "reward": "$1,000 Cashback and 3 of Every Reaction",
+        "isNew": false
+      },
+      {
+        "code": "1MFACES",
+        "reward": "$1,000 Cash and 3 of Every Reaction",
+        "isNew": false
+      },
+      {
+        "code": "10M",
+        "reward": "Dramatic Doll Lashes",
+        "isNew": false
+      },
+      {
+        "code": "DidItBetter",
+        "reward": "Homeless Smile Pose and Holding It Pose",
+        "isNew": false
+      },
+      {
+        "code": "1MVisits",
+        "reward": "1,000 Cash",
+        "isNew": false
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "2027",
+        "reward": "2027$ and 2 Spotlight Reactions",
+        "isNew": true,
+        "endsAt": "2027-01-08T03:47:55Z"
+      },
+      {
+        "code": "THANKSGIVING26",
+        "reward": "Turkey Hat",
+        "isNew": false
+      },
+      {
+        "code": "FirstTo50M",
+        "reward": "$1,000 Cashback and 3 of Every Reaction",
+        "isNew": false
+      },
+      {
+        "code": "1MFACES",
+        "reward": "$1,000 Cash and 3 of Every Reaction",
+        "isNew": false
+      },
+      {
+        "code": "10M",
+        "reward": "Dramatic Doll Lashes",
+        "isNew": false
+      },
+      {
+        "code": "DidItBetter",
+        "reward": "Homeless Smile Pose and Holding It Pose",
+        "isNew": false
+      },
+      {
+        "code": "1MVisits",
+        "reward": "1,000 Cash",
+        "isNew": false
+      }
+    ]
+  },
+  {
+    "platform": "ROBLOX",
+    "id": "project-delta",
+    "name": "Project Delta",
+    "displayName": "Project Delta",
+    "slug": "project-delta",
+    "players": 3377,
+    "redeemNote": null,
+    "alias": null,
+    "rank": 3377,
+    "newCodes": [
+      {
+        "code": "year2027",
+        "reward": "",
+        "sejak": "2027-01-01T17:57:40.385Z",
+        "resmi": true,
+        "date": "2027-01-01T17:57:40.385Z"
+      }
+    ],
+    "activeCount": 3,
+    "fetchedAt": "2027-01-01T20:01:59.076Z",
+    "kodeResmi": [
+      "year2027",
+      "xmas2026",
+      "FREE",
+      "plsfix"
+    ],
+    "allCodes": [
+      "FREE",
+      "year2027",
+      "xmas2026"
+    ],
+    "displayCodes": [
+      {
+        "code": "year2027",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "xmas2026",
+        "reward": "200 Delta Bux",
+        "isNew": false
+      },
+      {
+        "code": "FREE",
+        "reward": "200 Delta Bux",
+        "isNew": false
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "year2027",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "xmas2026",
+        "reward": "200 Delta Bux",
+        "isNew": false
+      },
+      {
+        "code": "FREE",
+        "reward": "200 Delta Bux",
+        "isNew": false
+      }
+    ]
+  },
+  {
+    "platform": "ROBLOX",
+    "id": "tiny-skies",
+    "name": "Tiny Skies",
+    "displayName": "[☢️ Nukes] Tiny Skies✈️",
+    "slug": "tiny-skies",
+    "players": 2346,
+    "redeemNote": null,
+    "alias": null,
+    "rank": 2346,
+    "newCodes": [
+      {
+        "code": "HOLIDAY",
+        "reward": "10,000 free credits",
+        "sejak": "2027-01-01T13:40:21.119Z",
+        "resmi": true,
+        "date": "2027-01-01T13:40:21.119Z"
+      }
+    ],
+    "activeCount": 2,
+    "fetchedAt": "2027-01-01T20:01:59.076Z",
+    "kodeResmi": [
+      "HOLIDAY"
+    ],
+    "allCodes": [
+      "WELCOME",
+      "HOLIDAY"
+    ],
+    "displayCodes": [
+      {
+        "code": "HOLIDAY",
+        "reward": "10,000 free credits",
+        "isNew": true
+      },
+      {
+        "code": "WELCOME",
+        "reward": "1,000 Credits",
+        "isNew": false
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "HOLIDAY",
+        "reward": "10,000 free credits",
+        "isNew": true
+      },
+      {
+        "code": "WELCOME",
+        "reward": "1,000 Credits",
         "isNew": false
       }
     ]

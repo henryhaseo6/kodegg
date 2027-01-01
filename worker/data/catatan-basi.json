@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T18:56:39.967Z",
+ "updatedAt": "2027-01-01T21:15:26.685Z",
  "v": 1,
  "versi": 1,
  "temuan": [
@@ -50,14 +50,25 @@
      "alasan": "Catatan bilang Bon ganti target tiap 3 detik, tapi pengumuman ini menyebut sekarang Bon fokus satu target selama 6 detik."
     }
    ]
+  },
+  {
+   "id": "1588659715221491835",
+   "game": "grimwilds",
+   "waktu": "2027-01-01T20:44:28.613Z",
+   "url": "https://discord.com/channels/1487106852025270385/1487107095747629077/1588659197787115653",
+   "poin": [
+    {
+     "no": "mendatang2",
+     "bagian": "Yang akan datang",
+     "teks": "Event Natal, sampai 5 Januari — Berjalan sejak 22 Desember. Menurut jadwal resminya di Roblox, event ini berakhir 5 Januari pukul 06.00 WIB. Mulai dengan bicara ke Lucien di lobby.",
+     "jenis": "berubah",
+     "kutipan": "Christmas event will be extended by 1 week after the fourth",
+     "alasan": "Catatan tulis event Natal berakhir 5 Januari, sedangkan pengumuman baru menyebut event diperpanjang 1 minggu setelah tanggal 4."
+    }
+   ]
   }
  ],
  "dibaca": {
-  "1585391818957262952": "6e753631d88f",
-  "1585391900544729220": "5e5585defbab",
-  "1585392023202955417": "586956a879a7",
-  "1585392055658741832": "667ff9b34ab0",
-  "1585392088034578643": "1a786ec88c58",
   "1585441527994523774": "0b58378d9b18",
   "1585443987584450754": "d2b52482da4a",
   "1585446999619492736": "4df671c9c6e0",
@@ -1183,6 +1194,15 @@
   "1588612813658979494": "e7eb4fa92ba3",
   "1588624274904580314": "003ec7b64d86",
   "1588628211149971578": "c2b1c1dc5d19",
-  "1588627566045036737": "c68390fba7b4"
+  "1588627566045036737": "c68390fba7b4",
+  "1588648095975997643": "038523c792bb",
+  "1588648249601032376": "f86e204712b0",
+  "1588653570264277188": "bf5ec761c316",
+  "1588653859205812235": "3b0fb53c8362",
+  "1588656870761963623": "cbb3aafb173e",
+  "1588659715221491835": "1c33121d55a5",
+  "1588652503178936382": "a27bacbad512",
+  "1588655240213823609": "9a2394a912df",
+  "1588648354190205059": "ba7c8d71a1b8"
  }
 }
