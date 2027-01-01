@@ -51,6 +51,7 @@ export default {
   angka: [
     {
       judul: t("Event Natal: Candy Canes dan Holiday Pass", "Christmas Event: Candy Canes and the Holiday Pass"),
+      selesai: "2026-12-31T17:00:00Z",
       ket: t("Dari pengumuman 22 sampai 28 Desember. Candy Canes adalah mata uang event ini.", "From the announcements of 22 to 27 December. Candy Canes are the event currency."),
       baris: [
         { nama: "Christmas Tree Run", id: "Ambil Roof Rack gratis dari Tree Clerk, cari pohon di map, lalu bawa pulang di atap mobil. Pohon di sekitar kota 60 Candy Canes, pohon berlampu di perbukitan 350, dan pohon emas di pegunungan 900.", en: "Grab a free Roof Rack from the Tree Clerk, find a tree on your map and drive it back on your roof. Trees around town pay 60 Candy Canes, lit trees in the hills 350, and golden trees in the mountains 900." },

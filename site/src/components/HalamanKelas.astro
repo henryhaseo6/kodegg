@@ -22,7 +22,7 @@ import RiwayatUbah from "./RiwayatUbah.astro";
 import TanggalBagian from "./TanggalBagian.astro";
 import TabGame from "./TabGame.astro";
 import "../styles/gamepage.css";
-import { isiKelas, jangkar, kelasGame, kelasPaths, menurutSoal, riwayatGame, subGame, subPaths, topikSamping } from "../lib/halaman-game.mjs";
+import { isiKelas, jangkar, kelasGame, kelasPaths, menurutSoal, riwayatGame, subGame, subPaths, sudahSelesai, topikSamping } from "../lib/halaman-game.mjs";
 import { catatanGame, tanggalGame } from "../lib/catatan.mjs";
 import { judulPas } from "../lib/judul.mjs";
 
@@ -55,14 +55,16 @@ const desc = judulPas([`${k.ringkas[lang]} ${id ? "Diperbarui" : "Updated"} ${tg
 // Topik di samping halaman class (Races) tidak punya stat, dan punya daftar kartunya sendiri.
 const samping = topikSamping(c), perClass = semua.filter((a) => !samping.includes(a)), daftarTopik = topik && !samping.length ? semua : samping;
 const lain = [[id ? "Topik lain" : "Other topics", daftarTopik], [topik ? (id ? "Build per class" : "Class builds") : id ? "Build class lain" : "Other class builds", topik && !samping.length ? [] : perClass]]
-  .map(([h, x]) => [h, x.filter((a) => a !== bagian)]).filter(([, x]) => x.length);
+  .map(([h, x]) => [h, x.filter((a) => a !== bagian && !sudahSelesai(a))]).filter(([, x]) => x.length);
 if (!topik) lain.reverse();
+const usai = semua.filter((a) => a !== bagian && sudahSelesai(a));
+if (usai.length) lain.push([id ? "Event yang sudah selesai" : "Past events", usai]);
 const tabelStat = topik ? null : menurutSoal(c.angka, "panduan").find((a) => perClass.every((k) => a.baris.some((b) => b.kelas === k.kelas.slug))), stat = tabelStat?.baris.find((b) => b.kelas === slug);
 const fakta = k.fakta ? k.fakta.map(([nama, x]) => [nama[lang], x]) : [["Solo", k.solo], ["Party", k.party], [id ? "Stat" : "Stats", stat], [id ? "Ras" : "Race", k.ras], ["Heirloom", k.heirloom]].filter(([, x]) => x);
 const asal = k.asal && semua.find((a) => a.kelas.nama === k.asal), turunan = semua.filter((a) => a.kelas.asal === k.nama);
 const dariPemain = (c.panduan?.daftar ?? []).filter((p) => (p.kelas ?? []).includes(slug));
 // Bagian Panduan yang berlaku untuk semua class (boss, belanja, ras, …) ditautkan di bawah, tak disalin ke 13 halaman.
-const umum = menurutSoal(c.angka, "panduan").filter((a) => a !== tabelStat).map((a) => ({ href: `${panduan}#${jangkar(a.judul.en)}`, h: a.judul[lang] }));
+const umum = menurutSoal(c.angka, "panduan").filter((a) => a !== tabelStat && !sudahSelesai(a)).map((a) => ({ href: `${panduan}#${jangkar(a.judul.en)}`, h: a.judul[lang] }));
 
 const jejak = [...game.jejak, { label: N, href: kodePath }, { label: id ? "Panduan" : "Guide", href: panduan }];
 const jsonLd = [
@@ -90,6 +92,7 @@ const jsonLd = [
     <div class="gp-body">
       <div class="gp-main">
         <div class="hk-isi">
+          {sudahSelesai(bagian) && <p class="hk-usai"><b>{id ? "Event ini sudah selesai." : "This event has ended."}</b>{" "}{id ? "Berakhir" : "It ended on"}{" "}<time datetime={bagian.selesai} data-kg-t="datey">{tgl(bagian.selesai, "short")}</time>. {id ? "Panduannya disimpan sebagai arsip, siapa tahu event-nya kembali." : "We keep the guide as an archive in case it returns."}</p>}
           <p class="hk-awal">{bagian.ket[lang]}</p>
           <RiwayatUbah lang={lang} id={game.id} dasar={game.dasar} hal={slug} />
           <dl class="hk-fakta">
@@ -153,6 +156,7 @@ const jsonLd = [
   .hk-isi a { color: var(--tautan); }
   .hk-isi p { margin: 0 0 14px; }
   .hk-awal { font-size: 17px; color: var(--txt); }
+  .hk-isi .hk-usai { padding: 10px 14px; border: 1px solid var(--warn); color: var(--txt); }
   .hk-isi h2 { margin: 34px 0 10px; font-family: "Space Grotesk", sans-serif; font-size: 22px; line-height: 1.3; color: #fff; }
   .hk-isi [id] { scroll-margin-top: 76px; }
   .hk-fakta { margin: 18px 0; border: 1px solid var(--line3); background: var(--surface); }

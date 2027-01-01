@@ -255,6 +255,7 @@ export default {
     ...topikBaru,
     {
       judul: t("Event Natal 2026", "Christmas event 2026"),
+      selesai: "2027-01-04T05:00:00Z",
       ket: t("Dari catatan Update 31, 24 Desember. Kotak hadiah, toko candy, dan candy dari pengantaran berasal dari blog resmi 16 Desember, dan jadwal buah gratis dari patch Hari Natal.", "From the Update 31 notes of 24 December. Gift boxes, the candy shop and candy for deliveries come from the official blog of 16 December, and the free fruit schedule from the Christmas Day patch."),
       baris: [
         { nama: "Delivery", id: "Turun lewat cerobong di Christmas Island untuk mengantar hadiah, paling banyak 8 tiap jam. Stoknya terisi lagi tiap jam, di tanda 00:30. Menurut blog resmi, tiap pengantaran memberi candy.", en: "Go down the chimneys on Christmas Island to deliver gifts, up to 8 an hour. They restock at the 00:30 mark of each hour. The official blog says every delivery earns candy." },

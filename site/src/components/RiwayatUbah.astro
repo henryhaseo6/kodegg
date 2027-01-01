@@ -1,13 +1,13 @@
 ---
 // Riwayat perubahan satu halaman, tertutup sampai ditekan (lib/log-panduan.mjs). Sama di semua game: datanya dari
 // perbandingan isi catatan, penjelasannya (kalau ada) dari `revisi` di src/catatan/<game>.mjs.
-import { isiKelas, jangkar, kelasGame, kelasPaths, riwayatGame, tandaUpdate } from "../lib/halaman-game.mjs";
+import { isiKelas, jangkar, kelasGame, kelasPaths, logPaths, riwayatGame, tandaUpdate } from "../lib/halaman-game.mjs";
 import { catatanAsli, catatanGame } from "../lib/catatan.mjs";
 import { logGame, logHalaman } from "../lib/log-panduan.mjs";
 
 interface Props { lang: "id" | "en"; id: string; dasar: string; /** "panduan", "update", "event", "karakter", "hero", atau slug halaman per topik */ hal: string }
 const { lang, id: gameId, dasar, hal } = Astro.props;
-const id = lang === "id", TAMPIL = 20, MAKS = 12;
+const id = lang === "id", TAMPIL = 5, MAKS = 12; // yang lebih lama ada di halaman /riwayat/ (HalamanLog.astro)
 const c = catatanGame(gameId), riwayat = await riwayatGame(gameId), topik = kelasGame(c), kelas = topik.find((a) => a.kelas.slug === hal);
 const log = logGame(gameId, catatanAsli(gameId), riwayat);
 const semua = logHalaman(log, hal, lang, hal === "panduan" ? topik.map((a) => a.kelas.slug) : []);
@@ -30,20 +30,21 @@ else {
 const no = id ? 1 : 2;
 /** [{ label, isi: [{ nama, href?, rinci? }], sisa }] untuk satu waktu. */
 const baris = (x) => {
-  const milik = x.isi.find(([k]) => k === hal)?.[1] ?? [], lain = x.isi.filter(([k]) => k !== hal), out = { "+": [], "~": [] };
+  const milik = x.isi.find(([k]) => k === hal)?.[1] ?? [], lain = x.isi.filter(([k]) => k !== hal), out = { "+": [], "~": [], "-": [] };
   for (const b of milik) {
     if (kelas) {
-      if (b[0] === "+") out["+"].push({ nama: id ? "Seluruh halaman ini" : "This whole page" });
+      if (b[0] !== "~") out[b[0]].push({ nama: id ? "Seluruh halaman ini" : "This whole page" });
       else if (!b[3]) out["~"].push({ nama: id ? "Pengantarnya" : "The introduction" });
       for (const r of b[3] ?? []) out[r[0]].push({ nama: r[no], href: di.get(r[2]) });
     } else {
-      const r = b[3] ?? [], baru = r.length > 0 && r.every((y) => y[0] === "+");
-      out[b[0]].push({ nama: b[no], href: di.get(b[2]), ...(r.length && { rinci: `${baru ? (id ? "tambahan " : "added ") : ""}${r.slice(0, 5).map((y) => y[no]).join(", ")}${r.length > 5 ? (id ? `, dan ${r.length - 5} lainnya` : ` and ${r.length - 5} more`) : ""}` }) });
+      const r = (b[3] ?? []).filter((y) => y[0] !== "-"), baru = r.length > 0 && r.every((y) => y[0] === "+"), hapus = (b[3] ?? []).filter((y) => y[0] === "-");
+      if (hapus.length) out["-"].push({ nama: `${hapus.map((y) => y[no]).join(", ")} (${b[no]})` });
+      if (r.length || !hapus.length) out[b[0]].push({ nama: b[no], href: di.get(b[2]), ...(r.length && { rinci: `${baru ? (id ? "tambahan " : "added ") : ""}${r.slice(0, 5).map((y) => y[no]).join(", ")}${r.length > 5 ? (id ? `, dan ${r.length - 5} lainnya` : ` and ${r.length - 5} more`) : ""}` }) });
     }
   }
   const potong = (label, isi, maks = MAKS) => isi.length > 0 && { label, isi: isi.slice(0, maks), sisa: Math.max(0, isi.length - maks) };
   return [
-    potong(id ? "Ditambah" : "Added", out["+"]), potong(id ? "Diperbarui" : "Updated", out["~"]),
+    potong(id ? "Ditambah" : "Added", out["+"]), potong(id ? "Diperbarui" : "Updated", out["~"]), potong(id ? "Dihapus" : "Removed", out["-"]),
     potong(id ? (c.kelas?.topik ? "Halaman topik" : "Halaman class") : c.kelas?.topik ? "Topic pages" : "Class pages", lain.map(([k, [b]]) => ({ nama: b[no], href: topik.some((a) => a.kelas.slug === k) ? kelasPaths(dasar, k)[lang] : undefined })), 30),
   ].filter(Boolean);
 };
@@ -65,6 +66,7 @@ const baris = (x) => {
         </li>
       ))}
     </ol>
+    <p class="ru-awal"><a href={logPaths(dasar)[lang]}>{id ? "Riwayat perubahan lengkap" : "Full change log"}</a>{semua.length > TAMPIL && (id ? `, termasuk ${semua.length - TAMPIL} perubahan halaman ini yang lebih lama` : `, including ${semua.length - TAMPIL} older ${semua.length - TAMPIL === 1 ? "change" : "changes"} to this page`)}.</p>
     {log.terbit && <p class="ru-awal">{id ? "Panduan game ini terbit" : "This game's guide went up on"}{" "}<time datetime={log.terbit}>{hari(log.terbit)}</time>.</p>}
   </details>
 )}

@@ -83,6 +83,7 @@ export default {
     },
     {
       judul: { id: "Winter Cavern dan boss Yeti", en: "The Winter Cavern and the Yeti boss" },
+      selesai: "2027-01-10T02:00:00Z",
       ket: { id: "Tambahan pulau Natal dari update 20 Desember 2026.", en: "The Christmas island expansion from the 20 December 2026 update." },
       baris: [
         { nama: { id: "Cara masuk", en: "How to get in" }, id: "Bicara dengan Conductor di stasiun, lalu kejar Golden Ticket yang tertiup angin keliling desa. Sesudah itu Christmas Train terbuka, dan kamu bisa kembali kapan saja.", en: "Talk to the Conductor at the station, then chase the Golden Ticket the wind blows around the village. That unlocks the Christmas Train, and you can ride back any time." },
@@ -96,6 +97,7 @@ export default {
     },
     {
       judul: { id: "Santa's Workshop dan kegiatan Natal terbaru", en: "Santa's Workshop and the newest Christmas activities" },
+      selesai: "2027-01-10T02:00:00Z",
       ket: { id: "Dari update Christmas Part 3.", en: "From the Christmas Part 3 update." },
       baris: [
         { nama: "Santa's Workshop", id: "Pemberhentian baru di Christmas Train. Terowongan setelah Yeti's Cavern terkunci, jadi bicara dengan Conductor di sana, lalu pancing Workshop Key untuk membuka jalannya.", en: "A new stop on the Christmas Train. The tunnel past Yeti's Cavern is locked, so talk to the Conductor there, then fish up the Workshop Key to open the way." },

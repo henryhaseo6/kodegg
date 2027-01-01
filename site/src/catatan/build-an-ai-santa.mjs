@@ -5,6 +5,7 @@ import { g, t } from "./build-an-ai-gambar.mjs";
 
 export const santa = {
   judul: t("Panduan Santa's Workshop", "Santa's Workshop guide"),
+  selesai: "2027-01-08T00:00:00Z",
   ket: t(
     "Data center kedua di North Pole untuk event Natal: urutan upgrade, jawaban lost letters, syarat tiap bell, dan isi Santa's shop. Angkanya dari layar game di screenshot pemain, 24 sampai 31 Desember 2026.",
     "A second data center at the North Pole for the Christmas event: upgrade order, lost letter answers, what each bell needs, and what Santa's shop sells. The numbers come from game screens in player screenshots, 24 to 31 December 2026.",

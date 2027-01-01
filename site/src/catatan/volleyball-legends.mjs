@@ -85,6 +85,7 @@ export default {
     ...topik,
     {
       judul: { id: "Jadwal event Natal 2026", en: "Christmas 2026 schedule" },
+      selesai: "2027-01-05T16:30:00Z",
       ket: { id: "Dari pengumuman resminya sejak Update 101, event resminya di Roblox, dan halaman depan situs resminya, vbl.gg. Jamnya sudah diubah ke WIB.", en: "From the official announcements since Update 101, the official Roblox events and the front page of the official site, vbl.gg." },
       baris: [
         { nama: "TIMESKIP KYAMO & TIMESKIP HINTO", id: "Sampai 23 Desember, 23.30 WIB.", en: "Until 23 December, 16:30 UTC." },
