@@ -2081,7 +2081,7 @@
   "roblox:shinobi-origins": {
    "nama": "Shinobi Origins",
    "slug": "shinobi-origins",
-   "pemain": 6750,
+   "pemain": 6731,
    "jenis": "baru",
    "sejak": "2027-01-01T03:36:58.084Z",
    "kode": [
@@ -2204,7 +2204,7 @@
   "roblox:the-phone": {
    "nama": "THE PHONE",
    "slug": "the-phone",
-   "pemain": 2090,
+   "pemain": 2067,
    "jenis": "baru",
    "sejak": "2027-01-01T03:36:58.084Z",
    "kode": [
@@ -2257,6 +2257,57 @@
      "endsAt": "2027-01-01T09:18:47.604Z",
      "resmi": true,
      "date": "2026-12-31T21:18:47.604Z"
+    }
+   ]
+  },
+  "roblox:bus-explorer-indonesia": {
+   "nama": "Bus Explorer Indonesia",
+   "slug": "bus-explorer-indonesia",
+   "pemain": 2042,
+   "jenis": "susulan",
+   "sejak": "2027-01-01T04:07:22.871Z",
+   "kode": [
+    {
+     "code": "WELCOME",
+     "reward": "150M RP",
+     "resmi": true,
+     "s": "56454c667e",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "150M RP",
+      "resmi": [
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "Welcome to Bus Explorer Indonesia!\nBecome a bus driver, purchase your own vehicles, build and customize your bus, explore cities across Indonesia, and much more.\n\nRedeem Code : \n- WELCOME \n- PATCH30 (Expired 27/01/2027)\n- 7900LIKE (Expired 27/01/2027)\n- CHRISTMAS26 (…"
+       }
+      ]
+     }
+    },
+    {
+     "code": "PATCH29",
+     "reward": "150M RP",
+     "s": "c61d38d4b4",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "150M RP",
+      "resmi": []
+     }
+    },
+    {
+     "code": "7400LIKE",
+     "reward": "200M RP",
+     "s": "caa192e537",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "200M RP",
+      "resmi": []
+     }
     }
    ]
   }

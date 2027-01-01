@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T03:36:08.877Z",
+ "updatedAt": "2027-01-01T04:07:10.560Z",
  "v": 1,
  "jadwal": {
   "1-anime-destroy-planet": [
@@ -1591,8 +1591,8 @@
   "half-punch": [
    {
     "id": "7511840335302099516",
-    "judul": null,
-    "mulai": "2027-01-02T19:00:42.650Z",
+    "judul": "NEW MAP + GEARS",
+    "mulai": "2027-01-02T18:00:42.650Z",
     "akhir": "2027-01-09T19:00:42.650Z"
    }
   ],
@@ -2944,10 +2944,10 @@
   ],
   "survive-zombie-arena": [
    {
-    "id": "6419054503502414455",
-    "judul": "NEW YEAR",
-    "mulai": "2027-01-01T18:00:08.910Z",
-    "akhir": "2027-01-09T18:13:08.910Z"
+    "id": "5924904229224448781",
+    "judul": null,
+    "mulai": "2027-01-09T18:00:00.000Z",
+    "akhir": "2027-01-16T18:00:00.000Z"
    }
   ],
   "the-forge": [
@@ -2972,6 +2972,12 @@
     "judul": "THE PHONE [SEASON 2]",
     "mulai": "2027-01-01T05:00:42.479Z",
     "akhir": "2027-03-01T05:55:42.479Z"
+   },
+   {
+    "id": "5511461236973372178",
+    "judul": "NEW YEARS + ADMIN ABUSE",
+    "mulai": "2027-01-01T05:00:44.855Z",
+    "akhir": "2027-01-01T06:00:44.855Z"
    }
   ],
   "the-woods": [
@@ -3132,14 +3138,6 @@
     "judul": "HAPPY NEW YEARS!!",
     "mulai": "2027-01-01T20:00:11.389Z",
     "akhir": "2027-01-02T10:00:11.389Z"
-   }
-  ],
-  "untitled-boxing-game": [
-   {
-    "id": "2057006289915085426",
-    "judul": "IRONFIST REWORK",
-    "mulai": "2027-01-01T04:00:58.453Z",
-    "akhir": "2027-01-08T02:00:58.453Z"
    }
   ],
   "untitled-wheelie-game": [
@@ -3420,14 +3418,6 @@
     "judul": "CHAPTER 2",
     "mulai": "2026-12-26T22:00:13.740Z",
     "akhir": "2027-01-02T16:00:13.740Z"
-   }
-  ],
-  "30-floors-up": [
-   {
-    "id": "6703194709401141858",
-    "judul": "CHRISTMAS UPDATE",
-    "mulai": "2026-12-04T21:30:06.174Z",
-    "akhir": "2027-01-01T04:00:06.174Z"
    }
   ],
   "a-dusty-trip": [
@@ -4382,12 +4372,6 @@
   ],
   "dodge-or-die": [
    {
-    "id": "930117989932597806",
-    "judul": "Snowman Boss Fight",
-    "mulai": "2026-12-20T00:00:20.153Z",
-    "akhir": "2027-01-01T04:00:20.153Z"
-   },
-   {
     "id": "2309398426277773967",
     "judul": "Battle Pass Season 4",
     "mulai": "2026-12-27T15:01:26.411Z",
@@ -4540,6 +4524,12 @@
     "judul": "Magma Element",
     "mulai": "2026-12-30T23:00:40.125Z",
     "akhir": "2027-01-05T15:00:40.125Z"
+   },
+   {
+    "id": "1428136921508479626",
+    "judul": "Christmas Update – Part 2",
+    "mulai": "2026-12-31T19:15:13.589Z",
+    "akhir": "2027-01-06T15:00:13.589Z"
    }
   ],
   "elemental-dungeons": [
@@ -4913,12 +4903,6 @@
    }
   ],
   "heist": [
-   {
-    "id": "826681591792271992",
-    "judul": "CHRISTMAS UPDATE!",
-    "mulai": "2026-12-25T17:00:54.062Z",
-    "akhir": "2027-01-01T04:00:54.062Z"
-   },
    {
     "id": "1580711532015256217",
     "judul": "WINTER!",
@@ -5312,14 +5296,6 @@
     "akhir": "2027-01-08T20:00:45.236Z"
    }
   ],
-  "magic-school-rp": [
-   {
-    "id": "2992535379168592553",
-    "judul": "The Demonkin Realm",
-    "mulai": "2026-12-23T02:05:22.837Z",
-    "akhir": "2027-01-01T04:00:22.837Z"
-   }
-  ],
   "make-soaps": [
    {
     "id": "7846757918641881873",
@@ -5562,14 +5538,6 @@
     "judul": "SEASON 3: COLD SNAP",
     "mulai": "2026-12-18T23:15:43.677Z",
     "akhir": "2027-01-04T04:55:43.677Z"
-   }
-  ],
-  "night-rider": [
-   {
-    "id": "7956547631317123684",
-    "judul": "WINTER EVENT WEEK 5",
-    "mulai": "2026-12-27T17:00:17.335Z",
-    "akhir": "2027-01-01T04:03:17.335Z"
    }
   ],
   "noob-experiment-warzone": [
@@ -6766,6 +6734,14 @@
     "akhir": "2027-01-02T15:00:14.579Z"
    }
   ],
+  "survive-zombie-arena": [
+   {
+    "id": "6419054503502414455",
+    "judul": "NEW YEAR",
+    "mulai": "2027-01-01T03:05:00.000Z",
+    "akhir": "2027-01-09T18:13:08.910Z"
+   }
+  ],
   "sword-hunter": [
    {
     "id": "4610848645483463255",
@@ -6812,14 +6788,6 @@
     "judul": "Christmas Trials is BACK!",
     "mulai": "2026-12-01T03:20:21.433Z",
     "akhir": "2027-01-01T06:55:21.433Z"
-   }
-  ],
-  "the-phone": [
-   {
-    "id": "3274676778322494071",
-    "judul": "CHRISTMAS UPDATE",
-    "mulai": "2026-12-03T22:45:28.680Z",
-    "akhir": "2027-01-01T05:55:28.680Z"
    }
   ],
   "the-vampire-legacies-2": [
@@ -7034,6 +7002,12 @@
     "judul": "UBGmas",
     "mulai": "2026-12-17T18:00:27.088Z",
     "akhir": "2027-01-02T22:00:27.088Z"
+   },
+   {
+    "id": "2057006289915085426",
+    "judul": "IRONFIST REWORK",
+    "mulai": "2027-01-01T04:00:58.453Z",
+    "akhir": "2027-01-08T02:00:58.453Z"
    }
   ],
   "untitled-tag-game-recode": [

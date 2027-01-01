@@ -1,10 +1,58 @@
 {
-  "updatedAt": "2027-01-01T03:22:52.599Z",
+  "updatedAt": "2027-01-01T04:01:54.499Z",
   "counts": {
-    "active": 102,
+    "active": 103,
     "archived": 200
   },
   "articles": [
+    {
+      "game": "zzz",
+      "gameName": "Zenless Zone Zero",
+      "title": {
+        "en": "Fresh Start 丨 Manifesting New Wishes",
+        "id": "Dimulai dari Awal | Mewujudkan Harapan Baru"
+      },
+      "excerpt": {
+        "en": "\"If I remember correctly... everyone's performance review should be completed by now, right?\" \"It's the first day of the new year, Eldreda! Even if it's not for work, we can still ",
+        "id": "\"Seingatku... evaluasi kinerja semua orang harusnya sudah selesai, kan?\" \"Ini hari pertama tahun baru, Eldreda. Bahkan kalau bukan untuk urusan kerja, kita tetap bisa mengadakan pe"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/31/0/d1a96f00506fb418bb738111d5d0be28_4209278649419130857.jpeg",
+      "url": "https://www.hoyolab.com/article/48012680",
+      "source": "HoYoLAB",
+      "publishedAt": "2027-01-01T04:00:06.000Z"
+    },
+    {
+      "game": "gi",
+      "gameName": "Genshin Impact",
+      "title": {
+        "en": "Cutscene Animation: \"The Continuation of Fate\" | Genshin Impact",
+        "id": "Adegan Animasi \"Kelanjutan dari Takdir\" | Genshin Impact"
+      },
+      "excerpt": {
+        "en": "You broke the seal of time and space and witnessed another fate unfold. Now, the Tsaritsa returns to write the next verse in the song of defiance.",
+        "id": "Setelah memecahkan segel waktu dan ruang, kalian menyaksikan sebuah takdir yang \"lain\". Dengan kembalinya Tsaritsa, nyanyian perlawanan pun berkumandang lagi."
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/31/0/eefe1bdac81b2fe7af23b68784d70a17_4988357644645208866.jpeg",
+      "url": "https://www.hoyolab.com/article/48012679",
+      "source": "HoYoLAB",
+      "publishedAt": "2027-01-01T04:00:06.000Z"
+    },
+    {
+      "game": "zzz",
+      "gameName": "Zenless Zone Zero",
+      "title": {
+        "en": "ZZZ Jan 2027 Calendar Wallpaper",
+        "id": "Kalender Wallpaper ZZZ Januari 2027"
+      },
+      "excerpt": {
+        "en": "\"Happy New Year! And... long time no see, New Eridu.\" \"We've been through many unforgettable moments in the past year together. This year, I hope everyone will be able to set your ",
+        "id": "\"Selamat Tahun Baru! Dan... sudah lama tidak berjumpa, New Eridu.\" \"Tahun lalu, kita bersama-sama melewati banyak momen tak terlupakan. Tahun ini, semoga kita semua terus melangkah"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/31/0/7e9255afa8858445d781c4579485895c_5948201069422361925.jpeg",
+      "url": "https://www.hoyolab.com/article/48012451",
+      "source": "HoYoLAB",
+      "publishedAt": "2027-01-01T03:30:05.000Z"
+    },
     {
       "game": "hsr",
       "gameName": "Honkai: Star Rail",
@@ -534,38 +582,6 @@
       "publishedAt": "2026-12-28T10:00:04.000Z"
     },
     {
-      "game": "zzz",
-      "gameName": "Zenless Zone Zero",
-      "title": {
-        "en": "Agent Mechanics Intro | Kafka",
-        "id": "Pengenalan Mekanisme Agen | Kafka"
-      },
-      "excerpt": {
-        "en": "The update is almost complete... Combat-related information for Agent Kafka has been recorded in the database. Key content analysis complete. Please take a look. \"Ready? It's time ",
-        "id": "Update akan segera selesai... Informasi terkait pertarungan dari Agen Kafka telah dicatat di database. Analisis informasi krusial telah selesai. Silakan diperiksa! \"Sudah siap? Saa"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/25/0/599b8cd1044a820807e8231238b384a7_197074221717255599.png",
-      "url": "https://www.hoyolab.com/article/47969531",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-28T04:30:08.000Z"
-    },
-    {
-      "game": "zzz",
-      "gameName": "Zenless Zone Zero",
-      "title": {
-        "en": "Kafka Character Demo - \"Spy the Spider\" | Zenless Zone Zero",
-        "id": "Demo Karakter Kafka \"Jejak Sang Laba-Laba\" | Zenless Zone Zero"
-      },
-      "excerpt": {
-        "en": "\"An opening that stands apart from any other, a plot twist that's gorgeously executed, and a contrast that's flawlessly subtle yet powerful — if this were a play, it'd have every l",
-        "id": "\"Pembukaan yang begitu unik, perubahan alur yang begitu memukau, dan kontras yang halus tapi kuat. Kalau ini sebuah drama pendek, para penonton pasti akan terpikat!\" \"Tapi... ke ma"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/28/6422099915c6e62c5f8ccb1c05c8744e_8112475305885606282.png",
-      "url": "https://www.hoyolab.com/article/47969320",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-28T04:00:05.000Z"
-    },
-    {
       "game": "gi",
       "gameName": "Genshin Impact",
       "title": {
@@ -742,22 +758,6 @@
       "publishedAt": "2026-12-23T06:05:04.000Z"
     },
     {
-      "game": "tot",
-      "gameName": "Tears of Themis",
-      "title": {
-        "en": "✦Tears of Themis × Anhui Travel ✦ Collab Special Reward",
-        "id": "✦Tears of Themis × Anhui Travel ✦ Collab Special Reward"
-      },
-      "excerpt": {
-        "en": "Let's wander freely where mountains meet the waters. On 2026/12/31 11:00（UTC+9）, DAVIS will release a redemption code on Tears of Themis Official X account for collab-limited \"Trav",
-        "id": "Let's wander freely where mountains meet the waters. On 2026/12/31 11:00（UTC+9）, DAVIS will release a redemption code on Tears of Themis Official X account for collab-limited \"Trav"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/22/2cb6fede78b342303da55b425e4b2e53_5870879245607031715.jpg",
-      "url": "https://www.hoyolab.com/article/47913649",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-23T04:00:06.000Z"
-    },
-    {
       "game": "hsr",
       "gameName": "Honkai: Star Rail",
       "title": {
@@ -770,6 +770,22 @@
       },
       "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/21/b44ef4354aa7d8e9bbd51b6b561454d2_5322580988937759890.jpg",
       "url": "https://www.hoyolab.com/article/47913650",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-23T04:00:06.000Z"
+    },
+    {
+      "game": "tot",
+      "gameName": "Tears of Themis",
+      "title": {
+        "en": "✦Tears of Themis × Anhui Travel ✦ Collab Special Reward",
+        "id": "✦Tears of Themis × Anhui Travel ✦ Collab Special Reward"
+      },
+      "excerpt": {
+        "en": "Let's wander freely where mountains meet the waters. On 2026/12/31 11:00（UTC+9）, DAVIS will release a redemption code on Tears of Themis Official X account for collab-limited \"Trav",
+        "id": "Let's wander freely where mountains meet the waters. On 2026/12/31 11:00（UTC+9）, DAVIS will release a redemption code on Tears of Themis Official X account for collab-limited \"Trav"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/22/2cb6fede78b342303da55b425e4b2e53_5870879245607031715.jpg",
+      "url": "https://www.hoyolab.com/article/47913649",
       "source": "HoYoLAB",
       "publishedAt": "2026-12-23T04:00:06.000Z"
     },

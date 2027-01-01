@@ -48,3 +48,16 @@ Kode:
 - **1150KMEMBERS** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
 Catatan AI: Empat kode diambil dari daftar di bawah '🎁 Free Codes:'. Hadiah tidak disebutkan di deskripsi, jadi kolom hadiah dikosongkan.
 
+## 2027-01-01 04:06 UTC — API (claude-haiku-5-5)
+Dibaca 1 deskripsi · 1 kode · 1 kode baru · 3 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **WELCOME** · Bus Explorer Indonesia — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+
+### Bus Explorer Indonesia · 2042 pemain · [deskripsi](https://www.roblox.com/games/116365546508507/)
+Versi 2027-01-01 04:01 UTC · game baru dipantau / potret pertama
+Kode:
+- BARU · **WELCOME** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+Ragu: PATCH30, 7900LIKE, CHRISTMAS26
+Catatan AI: PATCH30, 7900LIKE, dan CHRISTMAS26 diberi label Expired, tetapi tanggalnya (27/01/2027 dan 10/01/2027) belum lewat dari 1 Jan 2027, sehingga label dan tanggal bertentangan dan kode ini masuk ragu. Tidak ada hadiah yang disebut untuk kode mana pun.
+
