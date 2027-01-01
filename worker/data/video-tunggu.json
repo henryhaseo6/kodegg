@@ -1,6 +1,50 @@
 {
  "v": 1,
  "game": {
+  "mobile:kingshot": {
+   "nama": "Kingshot",
+   "slug": "kingshot",
+   "pemain": 0,
+   "jenis": "baru",
+   "sejak": "2027-01-01T00:51:30.983Z",
+   "kode": [
+    {
+     "code": "LUCKY27",
+     "reward": null,
+     "endsAt": "2027-01-04T23:59:59.000Z",
+     "baru": true,
+     "s": "59c4759b8c",
+     "putusan": "ok"
+    },
+    {
+     "code": "FORTHEKINGDOM",
+     "reward": null,
+     "s": "761f4fb079",
+     "putusan": "ok"
+    },
+    {
+     "code": "KS27TGS",
+     "reward": null,
+     "s": "a5f1b36cf6",
+     "putusan": "ok"
+    },
+    {
+     "code": "VIP777",
+     "reward": "2x Gold Key, 2x Mythic Conquest Skill Book, 200x Diamonds, 2x Mythic Expedition Skill Manual",
+     "s": "417d53ee5a",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "code": "LUCKY27",
+     "reward": "",
+     "date": "2027-01-01T00:27:32.752Z",
+     "firstSeenAt": "2027-01-01T00:42:06.382Z",
+     "endsAt": "2027-01-04T23:59:59.000Z"
+    }
+   ]
+  },
   "roblox:anime-expeditions": {
    "nama": "Anime Expeditions",
    "slug": "anime-expeditions",
@@ -157,6 +201,39 @@
      "sejak": "2026-12-31T18:00:22.179Z",
      "resmi": true,
      "date": "2026-12-31T18:00:22.179Z"
+    }
+   ]
+  },
+  "roblox:pixel-zombie-arena": {
+   "nama": "Pixel Zombie Arena",
+   "slug": "pixel-zombie-arena",
+   "pemain": 5988,
+   "jenis": "baru",
+   "sejak": "2027-01-01T00:34:27.703Z",
+   "kode": [
+    {
+     "code": "WEREWOLF",
+     "reward": "a free Wolf Crate + 100 Wool",
+     "baru": true,
+     "resmi": true,
+     "s": "f156325d9c",
+     "putusan": "ok"
+    },
+    {
+     "code": "COZYSHELTER",
+     "reward": "300 Clan Tokens",
+     "resmi": true,
+     "s": "3caa0c838b",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "code": "WEREWOLF",
+     "reward": "a free Wolf Crate + 100 Wool",
+     "sejak": "2027-01-01T00:01:33.530Z",
+     "resmi": true,
+     "date": "2027-01-01T00:01:33.530Z"
     }
    ]
   },
@@ -1439,120 +1516,75 @@
     }
    ]
   },
-  "mobile:kingshot": {
-   "nama": "Kingshot",
-   "slug": "kingshot",
+  "mobile:gov": {
+   "nama": "Goddess of Victory: NIKKE",
+   "slug": "goddess-of-victory-nikke",
    "pemain": 0,
    "jenis": "baru",
-   "sejak": "2027-01-01T00:51:30.983Z",
+   "sejak": "2027-01-01T01:28:04.913Z",
    "kode": [
     {
-     "code": "LUCKY27",
-     "reward": null,
-     "endsAt": "2027-01-04T23:59:59.000Z",
+     "code": "RebornintoLight",
+     "reward": "1 Recruit Voucher",
      "baru": true,
-     "s": "59c4759b8c",
+     "s": "a50926cf11",
      "bukti": {
       "sumber": [
-       "Discord resmi",
-       "kingshotredeem"
+       "Discord resmi"
       ],
+      "hadiahSumber": "1 Recruit Voucher",
       "resmi": [
        {
-        "asal": "Kingshot #📱▏social_media_feed",
-        "waktu": "2027-01-01T00:27:32.752000+00:00",
-        "url": "https://discord.com/channels/1260478586188730398/1260536696110448690/1588346841400090748",
-        "teks": "…f reasons to smile in 202\nKingshot just posted a photo on Facebook!\nPost Message\n🎆 Happy New Year! \n\n✨Wishing you good company, new adventures, and plenty of reasons to smile in 2027!\n\n💕 Ready to unwrap your first Kingshot gift of the year?🙌\n\n🎁 Gift code: LUCKY27\n📅 Valid Until: January 04, 23:59 (UTC+0) \n🔗 Redeem Here: ks-giftcode.centurygame.com \n✨ All Available Codes: https://kingshotwiki.com/giftcodes/\n\n======⬇⬇⬇======\n🛒 Official Store: https://store.centurygames.com/kingshot?code=aacf49817d\n💬 Discord: https://…"
+        "asal": "NIKKE #game-news",
+        "waktu": "2027-01-01T01:16:22.067000+00:00",
+        "url": "https://discord.com/channels/946719263866101821/946719766758973460/1588361317780295863",
+        "teks": "…oject has officially begun!\n\nYou can encounter Dorothy: Goddess in 8 cities around the world, or use the AR event to summon her directly into the real world!\n\nWe've also prepared plenty of exciting rewards for all Commanders!\n1. CD-Key Reward:\nRedeem the code RebornintoLight in-game to receive 1 Recruit Voucher.\n2. AR Event Reward:\nParticipate in the AR event and share it on X.\n20 lucky Commanders will be selected to receive an exclusive Stained Glass Commemorative Standee Set!\n\nEvent Period: Until 21 Jan, 2027, 23:59 (UTC+9)"
        }
       ]
      }
     },
     {
-     "code": "FORTHEKINGDOM",
-     "reward": null,
-     "s": "761f4fb079",
+     "code": "DOROTHY2027GIFT",
+     "reward": "Advanced Recruit Voucher ×2 · Growth Set (24H) ×1",
+     "endsAt": "2027-01-27T14:59:59.000Z",
+     "s": "9b2a5fa37d",
      "putusan": "ok"
     },
     {
-     "code": "KS27TGS",
-     "reward": null,
-     "s": "a5f1b36cf6",
+     "code": "GODDESS2027GIFT",
+     "reward": "Advanced Recruit Voucher ×2 · Code Manual Selection Box ×20 · Darling for a Day ×3",
+     "endsAt": "2027-01-27T14:59:59.000Z",
+     "s": "12c941338a",
      "putusan": "ok"
     },
     {
-     "code": "VIP777",
-     "reward": "2x Gold Key, 2x Mythic Conquest Skill Book, 200x Diamonds, 2x Mythic Expedition Skill Manual",
-     "s": "417d53ee5a",
+     "code": "MATIS2027GIFT",
+     "reward": "Advanced Recruit Voucher ×2 · Skill Manual Box ×2",
+     "endsAt": "2027-01-27T14:59:59.000Z",
+     "s": "4544461bb0",
+     "putusan": "ok"
+    },
+    {
+     "code": "EDEN2027GIFT",
+     "reward": "Advanced Recruit Voucher ×2 · Ultra Boost Module ×50",
+     "endsAt": "2027-01-27T14:59:59.000Z",
+     "s": "43b76f5330",
+     "putusan": "ok"
+    },
+    {
+     "code": "COUNTERS2027GIFT",
+     "reward": "Advanced Recruit Voucher ×2 · Burst Manual Box ×2",
+     "endsAt": "2027-01-27T14:59:59.000Z",
+     "s": "6ba28848c0",
      "putusan": "ok"
     }
    ],
    "titip": [
     {
-     "code": "LUCKY27",
-     "reward": "",
-     "date": "2027-01-01T00:27:32.752Z",
-     "firstSeenAt": "2027-01-01T00:42:06.382Z",
-     "endsAt": "2027-01-04T23:59:59.000Z"
-    }
-   ]
-  },
-  "roblox:pixel-zombie-arena": {
-   "nama": "Pixel Zombie Arena",
-   "slug": "pixel-zombie-arena",
-   "pemain": 5988,
-   "jenis": "baru",
-   "sejak": "2027-01-01T00:34:27.703Z",
-   "kode": [
-    {
-     "code": "WEREWOLF",
-     "reward": "a free Wolf Crate + 100 Wool",
-     "baru": true,
-     "resmi": true,
-     "s": "f156325d9c",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "Pixel Zombie Arena #announcements",
-        "waktu": "2027-01-01T00:01:33.530000+00:00",
-        "url": "https://discord.com/channels/1575633135474057227/1575638168730992710/1588346240381354017",
-        "teks": "@Updates Ping\n**Season 4: Wolf Moon is here!** 🐺🌕\n• New Legendary class: the **Werewolf**. Fight as a human, then burst into a wolf! Level up its Mastery to unlock new wolf looks. It's the rarest prize in the Wolf Crate\n• New event: **Save the Sheep!** Guard the ranch from zombie wolves and spend your Wool in the event shop (until Jan 29)\n• **Ev…"
-       },
-       {
-        "asal": "deskripsi game di Roblox",
-        "teks": "🐺 NOW LIVE: SEASON 4 WOLF MOON! New Werewolf class, guns and pets!\n\n🧟 Zombies are climbing onto the rooftops. Hold the line!\n\n👥 Team up in a squad of up to 4, or play solo\n🎖️ Pick from 20 classes: a ninja, a giant robot, a combat medic and now a werewolf\n💎 Grab diamonds mid-fight to buy bigger guns…"
-       }
-      ]
-     }
-    },
-    {
-     "code": "COZYSHELTER",
-     "reward": "300 Clan Tokens",
-     "resmi": true,
-     "s": "3caa0c838b",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg"
-      ],
-      "hadiahSumber": "300 Clan Tokens",
-      "resmi": [
-       {
-        "asal": "Pixel Zombie Arena #announcements (dimasukkan manual)",
-        "waktu": "2026-12-19T11:19:00Z",
-        "url": "https://discord.com/channels/1575633135474057227/1575638168730992710/1583805917617586311",
-        "teks": "Code COZYSHELTER = 300 Clan Tokens (once per account)."
-       }
-      ]
-     }
-    }
-   ],
-   "titip": [
-    {
-     "code": "WEREWOLF",
-     "reward": "a free Wolf Crate + 100 Wool",
-     "sejak": "2027-01-01T00:01:33.530Z",
-     "resmi": true,
-     "date": "2027-01-01T00:01:33.530Z"
+     "code": "RebornintoLight",
+     "game": "gov",
+     "gameName": "Goddess of Victory: NIKKE",
+     "reward": "1 Recruit Voucher"
     }
    ]
   }

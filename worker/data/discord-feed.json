@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T01:01:05.758Z",
+ "updatedAt": "2027-01-01T01:22:15.564Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -38,7 +38,7 @@
   "1584467313623699549": "1588262449948131383",
   "1584487925129805874": "1588346407218319363",
   "1584636479571886150": "1588240159605002372",
-  "1584951581517021235": "1588353409394807048",
+  "1584951581517021235": "1588365233506750466",
   "1585613661584494734": "1588311497732259973",
   "1585708586577952921": "1588249268123205804",
   "1586003492919709857": "1588139930901684319",
@@ -21883,6 +21883,28 @@
    "kode": [],
    "kandidat": [],
    "cuplikan": "https://twitter.com/NIKKE_en/status/2138787300008149440 【NIKKE Calendar】 Happy New Year, Commander! ✨ To kick off the new year, here's our first calendar of 2027, a gift just for you! 🎁 Just as a new future awaits the Ark and the Goddess Squad, may your journey ahead be filled w"
+  },
+  {
+   "id": "1588365233506750466",
+   "waktu": "2027-01-01T01:16:22.067000+00:00",
+   "game": "gov",
+   "platform": "mobile",
+   "server": "NIKKE",
+   "url": "https://discord.com/channels/946719263866101821/946719766758973460/1588361317780295863",
+   "channelAsal": "NIKKE #game-news",
+   "kode": [
+    {
+     "code": "RebornintoLight",
+     "reward": "1 Recruit Voucher",
+     "endsAt": null
+    }
+   ],
+   "gambar": 1,
+   "kanal": "1584951581517021235",
+   "kandidat": [],
+   "cuplikan": "https://twitter.com/NIKKE_en/status/2138802398860857419 【Reborn into Light】 Commanders, Dorothy: Goddess's recruitment goes live, our global stained glass project has officially begun! You can encounter Dorothy: Goddess in 8 cities around the world, or use the AR event to summon ",
+   "ai": true,
+   "gambarSejak": "2027-01-01T01:22:15.508Z"
   }
  ]
 }
