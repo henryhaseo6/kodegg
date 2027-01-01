@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T04:51:34.503Z",
+ "updatedAt": "2027-01-01T05:07:30.931Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -9570,15 +9570,27 @@
    {
     "id": "1588411732471054477",
     "waktu": "2027-01-01T04:13:15.184Z",
-    "url": "https://discord.com/channels/1245702850340978751/1248178957258330173/1588409748145971282",
-    "jenis": "event",
+    "url": "https://discord.com/channels/1245702850340978751/1248178957258330173/1588409249204273265",
+    "jenis": "update",
     "judul": {
-     "id": "Quest dan gameplay event Version 3.1 \"The Music Within\"",
-     "en": "Version 3.1 \"The Music Within\" event quests and gameplay"
+     "id": "Event Version 3.1 \"The Music Within\"",
+     "en": "Version 3.1 \"The Music Within\" Events"
     },
     "isi": {
-     "id": "Ada Setting the Record Straight, Backstage Notes, A Page of Wonders, Day & Night Rogue Mission, dan Move to the Beat. Hadiahnya antara lain Diamonds dan growth materials.",
-     "en": "The lineup includes Setting the Record Straight, Backstage Notes, A Page of Wonders, Day & Night Rogue Mission, and Move to the Beat. Rewards include Diamonds and growth materials."
+     "id": "Ada Setting the Record Straight, Backstage Notes, A Page of Wonders, Day & Night Rogue Mission, Move to the Beat, dan Croak Tactics. Hadiahnya antara lain Diamonds dan growth materials.",
+     "en": "Events include Setting the Record Straight, Backstage Notes, A Page of Wonders, Day & Night Rogue Mission, Move to the Beat, and Croak Tactics. Rewards include Diamonds and growth materials."
+    },
+    "rincian": {
+     "id": [
+      "Croak Tactics: lawan berbagai debater untuk mendapat face decoration \"Ribbiting Gaze\", title \"The Deciding Croak\", dan growth materials",
+      "Diamonds: selama halaman event Version 3.1 terbuka, selesaikan quest untuk mendapat Diamonds tambahan",
+      "Croakinote: setelah Version 3.1 berakhir, halaman event ditutup, dan Croakinote dari quest \"Croak-tastic Debate\" bisa dipasang untuk lanjut bermain di Cicia"
+     ],
+     "en": [
+      "Croak Tactics: face off against all kinds of debaters to earn the face decoration \"Ribbiting Gaze\", the title \"The Deciding Croak\", and growth materials",
+      "Diamonds: while the Version 3.1 event page is open, complete the quest to earn extra Diamonds",
+      "Croakinote: after Version 3.1 ends the event page closes, and the Croakinote from the quest \"Croak-tastic Debate\" can be equipped to keep playing in Cicia"
+     ]
     }
    },
    {
@@ -11017,6 +11029,36 @@
     }
    }
   ],
+  "project-bikelife": [
+   {
+    "id": "1588421829674926223",
+    "waktu": "2027-01-01T05:00:50.188Z",
+    "url": "https://discord.com/channels/1515766175471112323/1515766176171561050/1588421722900799672",
+    "jenis": "jadwal",
+    "judul": {
+     "id": "NEW YEAR'S UPDATE",
+     "en": "NEW YEAR'S UPDATE"
+    },
+    "isi": {
+     "id": "NEW YEAR'S UPDATE dijadwalkan rilis pada 1 Januari sekitar pukul 8-10 PM EST, dengan sekitar 10 motor baru.",
+     "en": "The NEW YEAR'S UPDATE is scheduled to drop on January 1 around 8-10 PM EST, with around 10 new bikes."
+    },
+    "rincian": {
+     "id": [
+      "Waktu: 1 Januari, sekitar pukul 8-10 PM EST",
+      "Fitur: lebih dari 20 fitur, perbaikan, dan peningkatan",
+      "Motor: sekitar 10 motor baru",
+      "Konten lain: masih banyak yang belum diumumkan"
+     ],
+     "en": [
+      "Time: January 1, around 8-10 PM EST",
+      "Features: over 20 new features, fixes, and improvements",
+      "Bikes: around 10 new bikes",
+      "More content: a lot more that hasn't been revealed yet"
+     ]
+    }
+   }
+  ],
   "project-delta": [
    {
     "id": "1587458714984521821",
@@ -11545,6 +11587,22 @@
      "en": "Fight through the vault rooms to rescue Santa's stolen Gift Vault. Beat the boss to earn exclusive Christmas rewards."
     },
     "selesai": "2027-01-09T12:30:02.962Z"
+   }
+  ],
+  "ragdoll-boxing-3d": [
+   {
+    "id": "1588420437149636302",
+    "waktu": "2027-01-01T04:55:43.641Z",
+    "url": "https://www.roblox.com/events/933391287688757809",
+    "jenis": "update",
+    "judul": {
+     "id": "Season 2 membawa CHAOS RING, KO effects, dan trails baru",
+     "en": "Season 2 brings CHAOS RING, new KO effects and new trails"
+    },
+    "isi": {
+     "id": "Isi Season 2 mencakup CHAOS RING, KO effects baru, trails baru, dan revamp.",
+     "en": "Season 2 includes CHAOS RING, new KO effects, new trails and a revamp."
+    }
    }
   ],
   "ragdoll-craft-sandbox": [
@@ -14782,6 +14840,22 @@
     "besar": true
    }
   ],
+  "survive-the-killer": [
+   {
+    "id": "1588421687627078343",
+    "waktu": "2027-01-01T05:00:41.778Z",
+    "url": "https://www.roblox.com/events/8420013874914394724",
+    "jenis": "update",
+    "judul": {
+     "id": "Monthly Leaderboards segera hadir dengan hadiah artifact slycer",
+     "en": "Monthly Leaderboards are coming with artifact slycer rewards"
+    },
+    "isi": {
+     "id": "Setiap bulan, 100 pemain teratas berdasarkan XP yang diperoleh akan mendapat 1 dari 4 artifact slycer eksklusif: 1st place, 2nd place, 3rd place, atau top 100 slycer.",
+     "en": "Each month, the top 100 players by XP earned will receive 1 of 4 exclusive artifact slycers: 1st place, 2nd place, 3rd place, or top 100 slycer."
+    }
+   }
+  ],
   "survive-the-night": [
    {
     "id": "1583865301111286882",
@@ -14962,6 +15036,37 @@
      "en": "Help Santa give gifts to the bodies and entities in the morgue. Helping Santa gives you the chance to win the UGC."
     },
     "selesai": "2026-12-31T14:00:15.550Z"
+   }
+  ],
+  "the-phone": [
+   {
+    "id": "1588421690567540040",
+    "waktu": "2027-01-01T05:00:42.479Z",
+    "url": "https://www.roblox.com/events/2366743547499119235",
+    "jenis": "update",
+    "judul": {
+     "id": "THE PHONE [SEASON 2]",
+     "en": "THE PHONE [SEASON 2]"
+    },
+    "isi": {
+     "id": "Season 2 sudah rilis dengan event baru, lobby baru, dan Mythic Chair baru, plus map yang dirombak.",
+     "en": "Season 2 is out with new events, a new lobby, new Mythic Chairs, and reworked maps."
+    },
+    "rincian": {
+     "id": [
+      "Events: event baru",
+      "Lobby: lobby baru",
+      "Chairs: Mythic Chairs baru",
+      "Map: New Map Reworks"
+     ],
+     "en": [
+      "Events: new events",
+      "Lobby: a new lobby",
+      "Chairs: new Mythic Chairs",
+      "Map: New Map Reworks"
+     ]
+    },
+    "besar": true
    }
   ],
   "the-portal": [
@@ -17562,12 +17667,6 @@
   }
  ],
  "dibaca": {
-  "1585147625299247105": "f6cccba76ecc",
-  "1585147709789053000": "b4ead65af24c",
-  "1585148618128498730": "9d1163104546",
-  "1585149766306631721": "ec4b1dc4501a",
-  "1585148177844281437": "e8510111ecd5",
-  "1585150273616220213": "3a604c44bc62",
   "1585162459868696631": "45b232843674",
   "1585163636408848527": "46974f7d1545",
   "1585169639128825927": "a9244533604e",
@@ -18647,7 +18746,6 @@
   "1587032716921151509": "4f1597b9bc32",
   "1587041531100008531": "d194246d44ce",
   "1587041093986549831": "8d9574fa6f9d",
-  "1585157071589085186": "b4ead65af24c",
   "1585232633582059705": "274a42878b91",
   "1585250752488542322": "939669504980",
   "1585250751482040391": "df0eb45033ea",
@@ -18738,7 +18836,6 @@
   "1587023757698928746": "e3dc658038d4",
   "1587044819010592819": "1fa1e41dcf31",
   "1587037511983697961": "4f1597b9bc32",
-  "1585148358522314874": "f6cccba76ecc",
   "1587047253602869399": "43d988199676",
   "1587047458407029482": "e209fc60a403",
   "1587047096287236220": "3cd2b7a4d0d3",
@@ -19461,7 +19558,23 @@
   "1588415372602777754": "6bce27339bd3",
   "1588416438706905263": "1472cf808ba6",
   "1588418967519891516": "e8cda3183f57",
-  "1588417430324252783": "46faf2532107"
+  "1588417430324252783": "46faf2532107",
+  "1588421556764589794": "8f05a5ba4387",
+  "1588421551001324559": "462fe184985a",
+  "1588421687627078343": "8e4417c1cdb8",
+  "1588420437149636302": "9916f9aaa963",
+  "1588420857519280129": "e129140822f3",
+  "1588421615383879871": "9812737ab7bf",
+  "1588421177875894495": "f20078e8138c",
+  "1588421764289925233": "313e647f70e8",
+  "1588419560413986912": "1ec64e80f776",
+  "1588414113196579776": "eeac0753f2e8",
+  "1588419619272527946": "4e253db4dee4",
+  "1588419615673819211": "038a9d6c284c",
+  "1588421413075685520": "a02d8c92dcfc",
+  "1588421690567540040": "fc98370da495",
+  "1588421829674926223": "419edddcc0f5",
+  "1588420924863021310": "56ad14cd6194"
  },
  "grupPada": [
   "2026-12-31T10:18:31.856Z",

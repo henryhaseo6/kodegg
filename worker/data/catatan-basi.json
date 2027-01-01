@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T04:07:10.562Z",
+ "updatedAt": "2027-01-01T05:07:30.940Z",
  "v": 1,
  "versi": 1,
  "temuan": [
@@ -48,22 +48,6 @@
      "jenis": "berubah",
      "kutipan": "Bon currently focuses on one target for 6 seconds, ignoring everyone else.",
      "alasan": "Catatan bilang Bon ganti target tiap 3 detik, tapi pengumuman ini menyebut sekarang Bon fokus satu target selama 6 detik."
-    }
-   ]
-  },
-  {
-   "id": "1588392756139790337",
-   "game": "the-phone",
-   "waktu": "2026-12-31T21:18:47.604Z",
-   "url": "https://discord.com/channels/1531160030081191958/1569614313881341963/1588305445955576001",
-   "poin": [
-    {
-     "no": "ditolak",
-     "bagian": "Kalau kodenya ditolak",
-     "teks": "Developer hanya menyisakan satu kode aktif. Pada pertengahan Desember pemilik server menulis bahwa 10KLIKES satu-satunya yang masih bisa dipakai, jadi 8KLIKES, 4KLIKES, 3KLIKES, dan BLACKFRIDAY sudah mati.",
-     "jenis": "berubah",
-     "kutipan": "Redeem `THEPHONE2027` for:",
-     "alasan": "Catatan bilang cuma 10KLIKES yang masih aktif, tapi pesan ini membagikan kode baru THEPHONE2027 yang juga bisa ditukar."
     }
    ]
   },
@@ -124,25 +108,23 @@
    ]
   },
   {
-   "id": "1588392007662043239",
-   "game": "supes",
-   "waktu": "2027-01-01T03:02:45.523Z",
-   "url": null,
+   "id": "1588421829674926223",
+   "game": "project-bikelife",
+   "waktu": "2027-01-01T05:00:50.188Z",
+   "url": "https://discord.com/channels/1515766175471112323/1515766176171561050/1588421722900799672",
    "poin": [
     {
-     "no": "lain2",
-     "bagian": "Kapan kode berikutnya keluar?",
-     "teks": "Saat gamenya mencapai 25.000 like, menurut deskripsi resminya di Roblox. Kode juga sering datang bersama update besar, seperti CHRISTMAS dan BOMBSITE.",
+     "no": "mendatang2",
+     "bagian": "Yang akan datang",
+     "teks": "Update Tahun Baru, 1 Januari 2027 — Developer memasang tanggalnya di nama game, tanpa jam. Belanjakan Candy Canes sebelum itu, karena pemain memperkirakan event Natal ikut berakhir.",
      "jenis": "berubah",
-     "kutipan": "Ok like goal code is 15KLIKES",
-     "alasan": "Catatan bilang kode berikutnya keluar di 25.000 like, tapi pengumuman ini menyebut kode 15KLIKES keluar di 15k like."
+     "kutipan": "dropping on January 1st, around 8–10 PM EST.",
+     "alasan": "Catatan bilang update Tahun Baru belum ada jamnya, sekarang developer menyebut sekitar jam 8 sampai 10 malam EST tanggal 1 Januari."
     }
    ]
   }
  ],
  "dibaca": {
-  "1585148358522314874": "f6cccba76ecc",
-  "1585147709789053000": "b4ead65af24c",
   "1585168081397874901": "dac288a54f6a",
   "1585167947532476429": "c3cd92b33f7b",
   "1585185481644179487": "f8fc6101100e",
@@ -1231,6 +1213,27 @@
   "1588392756139790337": "9cec6225069b",
   "1588392490212392975": "f47c28852fde",
   "1588392628918161469": "b2c7ed3184c9",
-  "1588398889524924529": "777f772f8f44"
+  "1588398889524924529": "777f772f8f44",
+  "1588411350584135834": "3ace0170a973",
+  "1588420924863021310": "56ad14cd6194",
+  "1585961532909686886": "d314268208c1",
+  "1588411126646050886": "7ca0428494b4",
+  "1588410922932764869": "b71fb4a9b14e",
+  "1588419619272527946": "4e253db4dee4",
+  "1588411732471054477": "b8d15d723b6a",
+  "1588419615673819211": "038a9d6c284c",
+  "1588421413075685520": "a02d8c92dcfc",
+  "1588415372602777754": "6bce27339bd3",
+  "1588421829674926223": "419edddcc0f5",
+  "1588421690567540040": "fc98370da495",
+  "1588414113196579776": "eeac0753f2e8",
+  "1588421615383879871": "9812737ab7bf",
+  "1588421177875894495": "f20078e8138c",
+  "1588421764289925233": "313e647f70e8",
+  "1588416438094274631": "a261203beb25",
+  "1588416438706905263": "1472cf808ba6",
+  "1588417430324252783": "46faf2532107",
+  "1588418967519891516": "e8cda3183f57",
+  "1588419560413986912": "1ec64e80f776"
  }
 }

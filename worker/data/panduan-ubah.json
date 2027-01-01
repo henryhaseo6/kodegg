@@ -2248,11 +2248,65 @@
    "status": "menunggu",
    "kurang": "bukan perubahan angka di satu baris tabel",
    "pada": "2027-01-01T03:15:01.786Z"
+  },
+  {
+   "id": "5cd911cedb",
+   "kunci": [
+    "baris",
+    "The next update",
+    "Date"
+   ],
+   "bagian": "The next update",
+   "nama": "Date",
+   "jenis": "berubah",
+   "lama": {
+    "id": "1 Januari 2027. Developer mengubah nama game di Roblox untuk menunjukkannya, tapi tidak menyebut jam. Beberapa update sebelumnya pernah mundur, jadi siapkan diri untuk itu.",
+    "en": "1 January 2027. The developer changed the game's name on Roblox to show it, but gave no time. Earlier updates have been delayed, so be ready for that."
+   },
+   "kutipan": "BIG NEW YEAR'S UPDATE dropping on January 1st, around 8–10 PM EST.",
+   "alasan": "Developer sekarang menyebut jam rilisnya, sekitar 8–10 malam EST, padahal panduan bilang belum ada jam.",
+   "baru": {
+    "id": "1 Januari 2027. Developer mengubah nama game di Roblox untuk menunjukkannya, dan menyebut jamnya sekitar pukul 8–10 malam EST. Beberapa update sebelumnya pernah mundur, jadi siapkan diri untuk itu.",
+    "en": "1 January 2027. The developer changed the game's name on Roblox to show it, and said it would drop around 8–10 PM EST. Earlier updates have been delayed, so be ready for that."
+   },
+   "game": "project-bikelife",
+   "pesan": "1588421829674926223",
+   "waktu": "2027-01-01T05:00:50.188Z",
+   "url": "https://discord.com/channels/1515766175471112323/1515766176171561050/1588421722900799672",
+   "status": "menunggu",
+   "kurang": "kalimatnya ikut berubah",
+   "pada": "2027-01-01T05:08:00.448Z"
+  },
+  {
+   "id": "42d5f416a6",
+   "kunci": [
+    "baris",
+    "The next update",
+    "What to expect"
+   ],
+   "bagian": "The next update",
+   "nama": "What to expect",
+   "jenis": "berubah",
+   "lama": {
+    "id": "Developer belum menerbitkan daftar isinya. Ini yang disebut di chat:",
+    "en": "The developer has not published a list yet. This is what came up in chat:"
+   },
+   "kutipan": "Over 20 new features, fixes, and improvements",
+   "alasan": "Developer sudah memberi gambaran isi update (lebih dari 20 fitur dan sekitar 10 motor), bukan lagi tanpa keterangan.",
+   "baru": {
+    "id": "Developer belum menerbitkan daftar rincinya, hanya menyebut lebih dari 20 fitur, perbaikan, dan peningkatan, serta sekitar 10 motor baru. Ini yang disebut di chat:",
+    "en": "The developer has not published a detailed list yet, only saying over 20 features, fixes and improvements and around 10 new bikes. This is what came up in chat:"
+   },
+   "game": "project-bikelife",
+   "pesan": "1588421829674926223",
+   "waktu": "2027-01-01T05:00:50.188Z",
+   "url": "https://discord.com/channels/1515766175471112323/1515766176171561050/1588421722900799672",
+   "status": "menunggu",
+   "kurang": "kalimatnya ikut berubah",
+   "pada": "2027-01-01T05:08:00.448Z"
   }
  ],
  "dibaca": {
-  "1585148358522314874": "f6cccba76ecc",
-  "1585147709789053000": "b4ead65af24c",
   "1585168081397874901": "dac288a54f6a",
   "1585167947532476429": "c3cd92b33f7b",
   "1585185481644179487": "f8fc6101100e",
@@ -3340,6 +3394,27 @@
   "1588392756139790337": "9cec6225069b",
   "1588392490212392975": "f47c28852fde",
   "1588392628918161469": "b2c7ed3184c9",
-  "1588398889524924529": "777f772f8f44"
+  "1588398889524924529": "777f772f8f44",
+  "1588411350584135834": "3ace0170a973",
+  "1588420924863021310": "56ad14cd6194",
+  "1585961532909686886": "d314268208c1",
+  "1588411126646050886": "7ca0428494b4",
+  "1588410922932764869": "b71fb4a9b14e",
+  "1588419619272527946": "4e253db4dee4",
+  "1588411732471054477": "b8d15d723b6a",
+  "1588419615673819211": "038a9d6c284c",
+  "1588421413075685520": "a02d8c92dcfc",
+  "1588415372602777754": "6bce27339bd3",
+  "1588421829674926223": "419edddcc0f5",
+  "1588421690567540040": "fc98370da495",
+  "1588414113196579776": "eeac0753f2e8",
+  "1588421615383879871": "9812737ab7bf",
+  "1588421177875894495": "f20078e8138c",
+  "1588421764289925233": "313e647f70e8",
+  "1588416438094274631": "a261203beb25",
+  "1588416438706905263": "1472cf808ba6",
+  "1588417430324252783": "46faf2532107",
+  "1588418967519891516": "e8cda3183f57",
+  "1588419560413986912": "1ec64e80f776"
  }
 }

@@ -1,10 +1,42 @@
 {
-  "updatedAt": "2027-01-01T04:01:54.499Z",
+  "updatedAt": "2027-01-01T05:02:05.007Z",
   "counts": {
     "active": 103,
     "archived": 200
   },
   "articles": [
+    {
+      "game": "zzz",
+      "gameName": "Zenless Zone Zero",
+      "title": {
+        "en": "Happy Birthday Qingyi | All Dolled Up",
+        "id": "Selamat Ulang Tahun, Qingyi | Tampil Menawan"
+      },
+      "excerpt": {
+        "en": "\"I had to pull the birthday girl card just to get Zhu Yuan to take a single day off.\" \"But she didn't sit still for even half a minute. Next thing I knew, she'd roped Seth and the ",
+        "id": "\"Aku sampai harus memakai alasan kalau ini hari ulang tahunku supaya Zhu Yuan mau mengambil cuti sehari saja.\" \"Ternyata dia malah tidak bisa diam, dia langsung mengajak Seth dan y"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/31/0/a5211ed7f1a2b928939f62f7675ea1ce_4066684507180471084.png",
+      "url": "https://www.hoyolab.com/article/48012930",
+      "source": "HoYoLAB",
+      "publishedAt": "2027-01-01T04:15:07.000Z"
+    },
+    {
+      "game": "zzz",
+      "gameName": "Zenless Zone Zero",
+      "title": {
+        "en": "The Finality of the Day | Version 3.4 Content Preview (Phase II)",
+        "id": "Senjakala Hari Itu | Preview Konten Versi 3.4 (Tahap 2)"
+      },
+      "excerpt": {
+        "en": "Hey there, Proxies! Phase II of Version 3.4 is now live! S-Rank Agents Kafka (Electric - Anomaly) and Alice (Physical - Anomaly), along with S-Rank W-Engines Requiem Araneae (Anoma",
+        "id": "Halo, Proxy! Versi 3.4 tahap 2 sudah dimulai! Agen Tier-S Kafka (Electric - Anomaly) & Alice (Physical - Anomaly) serta W-Engine Tier-S Requiem Araneae (Anomaly) & Practiced Perfec"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/31/0/5df5d6aa3e524c885860b02f4161d2b0_2277282529044837963.png",
+      "url": "https://www.hoyolab.com/article/48012833",
+      "source": "HoYoLAB",
+      "publishedAt": "2027-01-01T04:10:07.000Z"
+    },
     {
       "game": "zzz",
       "gameName": "Zenless Zone Zero",
@@ -550,38 +582,6 @@
       "publishedAt": "2026-12-28T10:30:06.000Z"
     },
     {
-      "game": "zzz",
-      "gameName": "Zenless Zone Zero",
-      "title": {
-        "en": "Wallpaper Share | Robin & Kafka Theme Wallpapers",
-        "id": "Berbagi Wallpaper | Wallpaper Bertema Robin & Kafka"
-      },
-      "excerpt": {
-        "en": "Hey Proxies! Today, we're bringing you Robin and Kafka-themed wallpapers! Ehn na nu-neh, welcome, new friends! Feel free to download & use them! ▼ More Wallpapers https://hoyo.link",
-        "id": "Hari ini kami membawakan wallpaper bertema Robin & Kafka untuk para Proxy! Ehn-ne, selamat datang teman-teman baru! Jangan lupa untuk mengunduh & menggunakannya ya~ ▼ Wallpaper Lai"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/28/0/9afec3f43bfebdfce1260de71d3887e1_6395913483601010818.jpeg",
-      "url": "https://www.hoyolab.com/article/47971953",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-28T10:15:08.000Z"
-    },
-    {
-      "game": "zzz",
-      "gameName": "Zenless Zone Zero",
-      "title": {
-        "en": "Requiem Araneae W-Engine Showcase Video",
-        "id": "Requiem Araneae W-Engine Showcase Video"
-      },
-      "excerpt": {
-        "en": "The \"Requiem Araneae\" Signal Search event is about to begin! From 2027/01/01 12:00 (server time) – 2027/01/21 14:59 (server time), reception rate for the limited S-Rank W-Engine Re",
-        "id": "The \"Requiem Araneae\" Signal Search event is about to begin! From 2027/01/01 12:00 (server time) – 2027/01/21 14:59 (server time), reception rate for the limited S-Rank W-Engine Re"
-      },
-      "image": "https://vod-static.hoyolab.com/4/2026-12-28/transcoded/142136414357199310848_captions.0000000.jpg",
-      "url": "https://www.hoyolab.com/article/47971839",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-28T10:00:04.000Z"
-    },
-    {
       "game": "gi",
       "gameName": "Genshin Impact",
       "title": {
@@ -758,22 +758,6 @@
       "publishedAt": "2026-12-23T06:05:04.000Z"
     },
     {
-      "game": "hsr",
-      "gameName": "Honkai: Star Rail",
-      "title": {
-        "en": "\"Event With Rewards\" Honkai: Star Rail × Zenless Zone Zero Collaboration Strategy Discussion Event",
-        "id": "[Event Berhadiah] Event Diskusi Panduan Strategi Kolaborasi \"Honkai: Star Rail\" × \"Zenless Zone Zero\""
-      },
-      "excerpt": {
-        "en": "Traveler from the Film Reel The phantom of Finality returns once more, and destiny's coercion follows like a shadow. Deep within the anomaly, a traveler from another cosmos eagerly",
-        "id": "Pengembara dari Rol Film Bayangan Finality muncul kembali, ancaman takdir terus membayangi. Jauh di dalam anomali tersebut, seorang pengembara dari alam semesta lain menantikan ked"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/21/b44ef4354aa7d8e9bbd51b6b561454d2_5322580988937759890.jpg",
-      "url": "https://www.hoyolab.com/article/47913650",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-23T04:00:06.000Z"
-    },
-    {
       "game": "tot",
       "gameName": "Tears of Themis",
       "title": {
@@ -786,6 +770,22 @@
       },
       "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/22/2cb6fede78b342303da55b425e4b2e53_5870879245607031715.jpg",
       "url": "https://www.hoyolab.com/article/47913649",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-23T04:00:06.000Z"
+    },
+    {
+      "game": "hsr",
+      "gameName": "Honkai: Star Rail",
+      "title": {
+        "en": "\"Event With Rewards\" Honkai: Star Rail × Zenless Zone Zero Collaboration Strategy Discussion Event",
+        "id": "[Event Berhadiah] Event Diskusi Panduan Strategi Kolaborasi \"Honkai: Star Rail\" × \"Zenless Zone Zero\""
+      },
+      "excerpt": {
+        "en": "Traveler from the Film Reel The phantom of Finality returns once more, and destiny's coercion follows like a shadow. Deep within the anomaly, a traveler from another cosmos eagerly",
+        "id": "Pengembara dari Rol Film Bayangan Finality muncul kembali, ancaman takdir terus membayangi. Jauh di dalam anomali tersebut, seorang pengembara dari alam semesta lain menantikan ked"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/21/b44ef4354aa7d8e9bbd51b6b561454d2_5322580988937759890.jpg",
+      "url": "https://www.hoyolab.com/article/47913650",
       "source": "HoYoLAB",
       "publishedAt": "2026-12-23T04:00:06.000Z"
     },
