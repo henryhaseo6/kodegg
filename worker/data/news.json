@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T07:07:36.858Z",
+  "updatedAt": "2027-01-01T07:52:27.978Z",
   "counts": {
     "active": 103,
     "archived": 200
@@ -38,22 +38,6 @@
       "publishedAt": "2027-01-01T04:10:07.000Z"
     },
     {
-      "game": "gi",
-      "gameName": "Genshin Impact",
-      "title": {
-        "en": "Cutscene Animation: \"The Continuation of Fate\" | Genshin Impact",
-        "id": "Adegan Animasi \"Kelanjutan dari Takdir\" | Genshin Impact"
-      },
-      "excerpt": {
-        "en": "You broke the seal of time and space and witnessed another fate unfold. Now, the Tsaritsa returns to write the next verse in the song of defiance.",
-        "id": "Setelah memecahkan segel waktu dan ruang, kalian menyaksikan sebuah takdir yang \"lain\". Dengan kembalinya Tsaritsa, nyanyian perlawanan pun berkumandang lagi."
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/31/0/eefe1bdac81b2fe7af23b68784d70a17_4988357644645208866.jpeg",
-      "url": "https://www.hoyolab.com/article/48012679",
-      "source": "HoYoLAB",
-      "publishedAt": "2027-01-01T04:00:06.000Z"
-    },
-    {
       "game": "zzz",
       "gameName": "Zenless Zone Zero",
       "title": {
@@ -66,6 +50,22 @@
       },
       "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/31/0/d1a96f00506fb418bb738111d5d0be28_4209278649419130857.jpeg",
       "url": "https://www.hoyolab.com/article/48012680",
+      "source": "HoYoLAB",
+      "publishedAt": "2027-01-01T04:00:06.000Z"
+    },
+    {
+      "game": "gi",
+      "gameName": "Genshin Impact",
+      "title": {
+        "en": "Cutscene Animation: \"The Continuation of Fate\" | Genshin Impact",
+        "id": "Adegan Animasi \"Kelanjutan dari Takdir\" | Genshin Impact"
+      },
+      "excerpt": {
+        "en": "You broke the seal of time and space and witnessed another fate unfold. Now, the Tsaritsa returns to write the next verse in the song of defiance.",
+        "id": "Setelah memecahkan segel waktu dan ruang, kalian menyaksikan sebuah takdir yang \"lain\". Dengan kembalinya Tsaritsa, nyanyian perlawanan pun berkumandang lagi."
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/31/0/eefe1bdac81b2fe7af23b68784d70a17_4988357644645208866.jpeg",
+      "url": "https://www.hoyolab.com/article/48012679",
       "source": "HoYoLAB",
       "publishedAt": "2027-01-01T04:00:06.000Z"
     },
@@ -758,22 +758,6 @@
       "publishedAt": "2026-12-23T06:05:04.000Z"
     },
     {
-      "game": "hsr",
-      "gameName": "Honkai: Star Rail",
-      "title": {
-        "en": "\"Event With Rewards\" Honkai: Star Rail × Zenless Zone Zero Collaboration Strategy Discussion Event",
-        "id": "[Event Berhadiah] Event Diskusi Panduan Strategi Kolaborasi \"Honkai: Star Rail\" × \"Zenless Zone Zero\""
-      },
-      "excerpt": {
-        "en": "Traveler from the Film Reel The phantom of Finality returns once more, and destiny's coercion follows like a shadow. Deep within the anomaly, a traveler from another cosmos eagerly",
-        "id": "Pengembara dari Rol Film Bayangan Finality muncul kembali, ancaman takdir terus membayangi. Jauh di dalam anomali tersebut, seorang pengembara dari alam semesta lain menantikan ked"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/21/b44ef4354aa7d8e9bbd51b6b561454d2_5322580988937759890.jpg",
-      "url": "https://www.hoyolab.com/article/47913650",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-23T04:00:06.000Z"
-    },
-    {
       "game": "tot",
       "gameName": "Tears of Themis",
       "title": {
@@ -786,6 +770,22 @@
       },
       "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/22/2cb6fede78b342303da55b425e4b2e53_5870879245607031715.jpg",
       "url": "https://www.hoyolab.com/article/47913649",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-23T04:00:06.000Z"
+    },
+    {
+      "game": "hsr",
+      "gameName": "Honkai: Star Rail",
+      "title": {
+        "en": "\"Event With Rewards\" Honkai: Star Rail × Zenless Zone Zero Collaboration Strategy Discussion Event",
+        "id": "[Event Berhadiah] Event Diskusi Panduan Strategi Kolaborasi \"Honkai: Star Rail\" × \"Zenless Zone Zero\""
+      },
+      "excerpt": {
+        "en": "Traveler from the Film Reel The phantom of Finality returns once more, and destiny's coercion follows like a shadow. Deep within the anomaly, a traveler from another cosmos eagerly",
+        "id": "Pengembara dari Rol Film Bayangan Finality muncul kembali, ancaman takdir terus membayangi. Jauh di dalam anomali tersebut, seorang pengembara dari alam semesta lain menantikan ked"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/21/b44ef4354aa7d8e9bbd51b6b561454d2_5322580988937759890.jpg",
+      "url": "https://www.hoyolab.com/article/47913650",
       "source": "HoYoLAB",
       "publishedAt": "2026-12-23T04:00:06.000Z"
     },
