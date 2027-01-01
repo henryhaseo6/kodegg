@@ -107,7 +107,7 @@ export default {
         { nama: "Scrap", id: "Cari di bunker, rumah kosong, dan pabrik, lalu jual ke Scrap Buyer. Dealer juga membeli scrap yang sedang kamu pegang.", en: "Look in bunkers, abandoned houses and the factory, then sell it to the Scrap Buyer. The dealer also buys the scrap you are holding." },
         { nama: "Daily Quests", id: "Ada 3 quest tiap hari. Selesaikan semuanya untuk tambahan 250 Cash.", en: "There are 3 quests every day. Finish them all for an extra 250 Cash." },
         { nama: "Streak", id: "Hadiah Cash dan peluru di hari ke-7, 14, dan 30. Gelar menunggu di hari ke-7, 30, dan 100.", en: "Cash and ammo on days 7, 14 and 30. Titles wait on days 7, 30 and 100." },
-        { nama: "Tutorial", id: "Dirombak total di Apartments Update. Menyelesaikannya memberi hadiah.", en: "Fully reworked in the Apartments Update. Finishing it gives a reward." },
+        { nama: "Tutorial", id: "Sejak Christmas Update, menyelesaikannya memberi hadiah. Isinya dirombak total di Apartments Update.", en: "Since the Christmas Update, finishing it gives a reward. It was fully reworked in the Apartments Update." },
       ],
     },
     {
@@ -116,7 +116,7 @@ export default {
       baris: [
         { nama: t("Apartment dekat spawn", "Apartment near spawn"), id: "15.000 Cash. Bayar sekali, lalu jadi milikmu.", en: "15,000 Cash. You pay once and keep it." },
         { nama: t("Rumah di desa", "House in the village"), id: "20.000 Cash, juga sekali bayar.", en: "20,000 Cash, also paid once." },
-        { nama: t("Perabot", "Furniture"), id: "Beli di furniture shop dan taruh di mana saja. Isi ruanganmu tersimpan, dengan 2 save slot.", en: "Buy it in the furniture shop and put it where you want. Your room is saved, with 2 save slots." },
+        { nama: t("Perabot", "Furniture"), id: "Beli di furniture shop dan taruh sesukamu. Isi ruanganmu tersimpan, dengan 2 save slot.", en: "Buy it in the furniture shop and put it where you want. Your room is saved, with 2 save slots." },
         { nama: t("Tamu", "Visitors"), id: "Teman bisa menekan bel di pintu masuk, dan kamu yang menentukan siapa boleh masuk.", en: "Friends can ring at the entrance, and you decide who comes in." },
         { nama: "Boombox", id: "Musikmu terdengar sampai ke luar lewat dinding.", en: "People outside hear your music through the walls." },
       ],
