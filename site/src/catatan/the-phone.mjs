@@ -165,7 +165,7 @@ export default {
     en: ["Summarised from the announcements on the", "official Zynapse Studio Discord"],
   },
   update: [
-    { waktu: "2026-12-31T21:18:00Z", besar: true, kode: [],
+    { waktu: "2026-12-31T21:18:00Z", besar: true, kode: ["THEPHONE2027"],
       id: ["Season 2 dan perayaan Tahun Baru", "Season 2 dimulai 1 Januari pukul 12.00 WIB, bersama hitung mundur ke 2027 dan admin abuse. Halaman event resminya di Roblox mencantumkan season ini sampai 1 Maret."],
       en: ["Season 2 and the New Year celebration", "Season 2 starts on 1 January at 05:00 UTC, with a countdown to 2027 and admin abuse. The official Roblox event page lists this season until 1 March."],
       rincian: {
