@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T06:52:19.700Z",
+ "updatedAt": "2027-01-01T07:07:04.317Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -34,11 +34,11 @@
   "1583710403215630387": "1588424801977110662",
   "1583839939781599292": "1588250400103071879",
   "1584088213268594859": "1588201173624819847",
-  "1584114733475438642": "1588449556297949368",
+  "1584114733475438642": "1588451910858575912",
   "1584467313623699549": "1588262449948131383",
   "1584487925129805874": "1588415372602777754",
   "1584636479571886150": "1588378232355299471",
-  "1584951581517021235": "1588442108413608050",
+  "1584951581517021235": "1588453209389662414",
   "1585613661584494734": "1588311497732259973",
   "1585708586577952921": "1588249268123205804",
   "1586003492919709857": "1588139930901684319",
@@ -2243,30 +2243,6 @@
      "Christmas"
     ]
    }
-  },
-  {
-   "id": "1585989457037889589",
-   "waktu": "2026-12-25T11:55:52.817000+00:00",
-   "game": "zzz",
-   "platform": "mobile",
-   "server": "Zenless Zone Zero Official",
-   "url": "https://discord.com/channels/951972846152859699/972767979752275988/1585976218472153138",
-   "channelAsal": "Zenless Zone Zero Official #twitter-feed",
-   "kode": [],
-   "kandidat": [],
-   "cuplikan": "https://vxtwitter.com/ZZZ_EN/status/2136416666019889458 Zenless Zone Zero's Official Discord Just Hit One Million Members Worldwide! Dear Proxies, The official Zenless Zone Zero Discord server has officially surpassed 1,000,000 members worldwide! Thanks to every Proxy for your co"
-  },
-  {
-   "id": "1585989457448796285",
-   "waktu": "2026-12-25T11:55:52.915000+00:00",
-   "game": "zzz",
-   "platform": "mobile",
-   "server": "Zenless Zone Zero Official",
-   "url": "https://discord.com/channels/951972846152859699/972767979752275988/1585962358944305213",
-   "channelAsal": "Zenless Zone Zero Official #twitter-feed",
-   "kode": [],
-   "kandidat": [],
-   "cuplikan": "https://vxtwitter.com/ZZZ_EN/status/2136401616911933839 The Finality of the Day | Video Archive Sharing The Version 3.4 Video Archive wallpapers are now available to download! Feel free to download & use them, Proxies! ▼ More Wallpapers https://hoyo.link/Q5YnMBaGa —Welcome to New"
   },
   {
    "id": "1585991400414257294",
@@ -22643,7 +22619,37 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "https://twitter.com/NIKKE_en/status/2138890474911941001 【January 1 Update Notice】 We conducted an update on January 1, 15:00～16:00(UTC+9). Updated resources will be loaded after you log in to the game again. The update includes the following changes: 1. Fixed an issue where, duri",
+   "ai": true,
+   "dihapus": true
+  },
+  {
+   "id": "1588451910858575912",
+   "waktu": "2026-12-31T04:03:51.024Z",
+   "game": "gtales",
+   "platform": "mobile",
+   "server": "Guardian Tales Official",
+   "url": "https://discord.com/channels/685074259910852633/685130472224849932/1588044994021949566",
+   "channelAsal": "Guardian Tales Official #news",
+   "kode": [],
+   "gambar": 1,
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "<@&791691824838213692>",
+   "gambarSejak": "2027-01-01T07:07:04.261Z",
    "ai": true
+  },
+  {
+   "id": "1588453209389662414",
+   "waktu": "2027-01-01T07:05:57.152000+00:00",
+   "game": "gov",
+   "platform": "mobile",
+   "server": "NIKKE",
+   "url": "https://discord.com/channels/946719263866101821/946719766758973460/1588449399862853663",
+   "channelAsal": "NIKKE #game-news",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "https://twitter.com/NIKKE_en/status/2138890474911941001 【January 1 Update Notice】 We conducted an update on January 1, 15:00～16:00(UTC+9). Updated resources will be loaded after you log in to the game again. The update includes the following changes: 1. Fixed an issue where, duri"
   }
  ]
 }
