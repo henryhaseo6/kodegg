@@ -6,7 +6,7 @@ import { SUSUNAN } from "./bee-swarm-susunan.mjs";
 /** Bee tanpa kata "Bee": yang dipakai susunan combo, ditambah yang disebut di teks. */
 export const BEE = [...new Set([
   ...Object.values(SUSUNAN).flat().map((x) => x[2].replace(/^G /, "")),
-  "Tabby", "Photon", "Festive", "Puppy", "Cobalt", "Crimson", "Vicious", "Bear", "Gummy", "Honey", "Bucko", "Riley", "Ninja", "Carpenter", "Commander", "Windy",
+  "Tabby", "Photon", "Festive", "Puppy", "Cobalt", "Crimson", "Vicious", "Bear", "Gummy", "Honey", "Bucko", "Riley", "Ninja", "Carpenter", "Commander", "Windy", "Digital", "Shy", "Vector", "Fuzzy",
 ])].sort();
 export const ITEM = [
   "Ticket", "Royal Jelly", "Star Jelly", "Gumdrops", "Gingerbread Bear", "Snowflake", "Slot-Swapper", "Rune Shard", "Ticket Voucher", "Present", "Translator",
@@ -17,6 +17,9 @@ export const ITEM = [
   "Gifted Gold Egg", "Gifted Mythic Egg", "Turpentine", "Pink Balloon", "White Balloon", "Black Balloon", "Comforting Vial", "Invigorating Vial",
   "Nectar Shower Vial", "Offline Voucher", "Festive Bean", "Cog", "Snow Tiara", "Pinecone", "Thumbtack", "Icicles",
   "Gingerbread House", "Diamond Mask", "Petal Belt", "Porcelain Dipper", "Parachute", "Glider",
+  "Paper Planter", "Plastic Planter", "Candy Planter", "Blue Clay Planter", "Red Clay Planter", "Tacky Planter", "Pesticide Planter", "Heat-Treated Planter", "Hydroponic Planter",
+  "Petal Planter", "The Planter Of Plenty", "Cloud Vial", "Satisfying Vial", "Refreshing Vial", "Spirit Petal", "Night Bell", "Tropical Drink",
+  "Red Drive", "Blue Drive", "White Drive", "Glitched Drive", "Fire Mask", "Demon Mask", "Gummy Mask", "Bubble Mask", "Tide Popper", "Dark Scythe", "Gummyballer", "Clippers",
 ];
 export const NPC = [
   "Black Bear", "Mother Bear", "Brown Bear", "Panda Bear", "Science Bear", "Dapper Bear", "Polar Bear", "Spirit Bear", "Robo Bear", "Gummy Bear", "Bee Bear", "Onett", "Snowbear", "Stick Bug",

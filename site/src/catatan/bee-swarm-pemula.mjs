@@ -100,6 +100,7 @@ export const pemula = {
       foto: [g("red-cannon", "Red Cannon di depan Ticket Tent", "The Red Cannon in front of the Ticket Tent")],
     }),
     b("Tiket: beli Tabby Bee dulu", "Tickets: buy Tabby Bee first", "Ticket Tent ada di belakang Red Cannon. Wiki dan enam pemain sepakat soal yang pertama, karena stack Tabby Love permanen, sampai 1.000: makin cepat mulai, makin cepat penuh.", "The Ticket Tent is behind the Red Cannon. The wiki and six players agree on the first buy, because Tabby Love stacks are permanent, up to 1,000: the sooner you start, the sooner you max it out.", {
+      kelas: "event-bees",
       pajang: ["Tabby Bee", "Photon Bee", "Festive Bee", "Puppy Bee", "Cobalt Bee", "Crimson Bee", "Vicious Bee"],
       butir: [
         ["Tabby, Photon, Festive, dan Puppy Bee masing-masing 500 tiket. Cobalt dan Crimson 250.", "Tabby, Photon, Festive and Puppy Bee cost 500 tickets each. Cobalt and Crimson cost 250."],
@@ -144,6 +145,7 @@ export const pemula = {
       foto: [g("star-hall", "Star Hall: Supreme Star Amulet minta 10 miliar Honey", "The Star Hall: a Supreme Star Amulet wants 10 billion Honey"), g("eggs", "Teks tiap telur di dalam game", "What each egg says in the game")],
     }),
     b("Biru, merah, atau campuran?", "Blue, red or mixed?", "Tetap campuran sampai Supreme Star Amulet. Ini nasihat yang paling sering diulang, oleh sekitar 18 pemain.", "Stay mixed until the Supreme Star Amulet. It is the advice repeated most often, by around 18 players.", {
+      kelas: "blue-hive",
       butir: [
         ["Dengan hive satu warna, quest Black Bear dan Spirit Bear jadi lambat, karena keduanya minta semua warna.", "A one-colour hive makes Black Bear's and Spirit Bear's quests slow, because they ask for every colour."],
         ["Sesudahnya, biru paling sering disarankan sebagai warna pertama: lebih murah dan lebih mudah dimainkan.", "After that, blue is the usual first colour: cheaper and easier to play."],
@@ -162,6 +164,7 @@ export const pemula = {
       foto: [g("diamond-mask", "Stat Diamond Mask di dalam game", "The Diamond Mask's stats in the game")],
     }),
     b("Mob pertama dan boss", "First mobs and bosses", "Bee-mu menyerang sendiri. Yang menentukan adalah levelnya: satu level di bawah mob berarti separuh serangan meleset, dua level di bawah tinggal seperempat yang kena.", "Your bees attack on their own. Level decides it: one level below the mob and half the attacks miss, two levels below and only a quarter hit.", {
+      kelas: "bosses",
       butir: [
         ["King Beetle (level 7): lewat dinding tembus di Blue Flower Field. Kemenangan pertama memberi 1.000.000 Honey.", "King Beetle (level 7): through the see-through wall in the Blue Flower Field. The first win pays 1,000,000 Honey."],
         ["Tunnel Bear (level 9): di White Tunnel, bawah Instant Converter. Kemenangan pertama pasti memberi telur Gifted.", "Tunnel Bear (level 9): in the White Tunnel under the Instant Converter. The first win guarantees a Gifted egg."],
