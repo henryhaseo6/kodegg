@@ -2534,7 +2534,7 @@
   "roblox:practical-basketball": {
    "nama": "Practical Basketball",
    "slug": "practical-basketball",
-   "pemain": 50898,
+   "pemain": 50856,
    "jenis": "baru",
    "sejak": "2027-01-01T05:57:37.140Z",
    "kode": [
@@ -2655,7 +2655,7 @@
   "roblox:survive-dr-doom": {
    "nama": "Survive Dr Doom",
    "slug": "survive-dr-doom",
-   "pemain": 2191,
+   "pemain": 2036,
    "jenis": "baru",
    "sejak": "2027-01-01T05:38:52.540Z",
    "kode": [
@@ -2717,6 +2717,55 @@
      "sejak": "2027-01-01T05:20:49.546Z",
      "resmi": true,
      "date": "2027-01-01T05:20:49.546Z"
+    }
+   ]
+  },
+  "roblox:blind-but-dangerous": {
+   "nama": "Blind But Dangerous",
+   "slug": "blind-but-dangerous",
+   "pemain": 1732,
+   "jenis": "baru",
+   "sejak": "2027-01-01T06:11:11.794Z",
+   "kode": [
+    {
+     "code": "HAPPYNEWYEAR",
+     "reward": null,
+     "baru": true,
+     "resmi": true,
+     "s": "81b2134dcf",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "nexus #codes",
+        "waktu": "2027-01-01T05:47:01.840Z",
+        "url": "https://discord.com/channels/1562633089761415239/1562986352641970276/1588433348051599372",
+        "teks": "HAPPYNEWYEAR"
+       },
+       {
+        "asal": "nexus #announcements",
+        "waktu": "2026-12-31T22:14:48.658Z",
+        "url": "https://discord.com/channels/1562633089761415239/1562635016541044808/1588319543237808200",
+        "teks": "…te AI slop copied my game recently and got as much CCU as me lol, no big deal, i don't care if people make more money than me or whatever, i just wanna make my community happy, the one that follows me and will follow me onto the bus, thanks again!\n\ni'll add a HAPPYNEWYEAR code as soon as i can, check the <#1562986352641970276> channel starting tomorrow to see if it's up!\n\nthank you 1000000000x times (not 1000000000000000x times, let's not get carried away) ❤️\n\n(i'm doing this an hour early cuz i won't be there on time / i'm w/…"
+       }
+      ]
+     }
+    },
+    {
+     "code": "UPDATEYIPEE",
+     "reward": "1,000 Tix",
+     "resmi": true,
+     "s": "7f90e87bef",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "code": "HAPPYNEWYEAR",
+     "reward": "",
+     "sejak": "2027-01-01T05:47:01.840Z",
+     "resmi": true,
+     "date": "2027-01-01T05:47:01.840Z"
     }
    ]
   }

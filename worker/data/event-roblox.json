@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T05:07:30.939Z",
+ "updatedAt": "2027-01-01T06:11:00.875Z",
  "v": 1,
  "jadwal": {
   "1-anime-destroy-planet": [
@@ -689,15 +689,9 @@
   "build-a-monster-engine": [
    {
     "id": "8859112449121583747",
-    "judul": "Meteor Crash",
+    "judul": "Update 1: Meteor Crash",
     "mulai": "2027-01-02T00:00:07.708Z",
-    "akhir": "2027-01-04T14:45:07.708Z"
-   },
-   {
-    "id": "6448991039870075489",
-    "judul": "Rescue the Train",
-    "mulai": "2027-01-04T15:00:19.985Z",
-    "akhir": "2027-01-10T09:00:19.985Z"
+    "akhir": "2027-01-05T14:45:07.708Z"
    }
   ],
   "build-a-mosque": [
@@ -948,7 +942,7 @@
    {
     "id": "8347638162463523435",
     "judul": "NEW YEAR UPDATE",
-    "mulai": "2027-01-01T11:00:06.671Z",
+    "mulai": "2027-01-02T15:00:06.671Z",
     "akhir": "2027-01-08T18:00:06.671Z"
    }
   ],
@@ -1452,15 +1446,9 @@
   ],
   "forgotten": [
    {
-    "id": "3637125911043768978",
-    "judul": "Fright before Doomsday II",
-    "mulai": "2027-01-01T09:00:04.596Z",
-    "akhir": "2027-01-16T10:00:04.596Z"
-   },
-   {
     "id": "2382388530193236642",
     "judul": "Fright before Doomsday II",
-    "mulai": "2027-01-01T09:00:04.596Z",
+    "mulai": "2027-01-02T09:00:04.596Z",
     "akhir": "2027-01-16T10:00:04.596Z"
    }
   ],
@@ -3654,14 +3642,6 @@
     "akhir": "2027-01-02T22:15:14.034Z"
    }
   ],
-  "bladeball": [
-   {
-    "id": "8713775700607369880",
-    "judul": "NEW YEARS SPECIAL",
-    "mulai": "2027-01-01T05:00:20.367Z",
-    "akhir": "2027-01-01T06:00:20.367Z"
-   }
-  ],
   "blair": [
    {
     "id": "2466295776513491572",
@@ -4498,14 +4478,6 @@
     "akhir": "2027-01-03T22:55:57.494Z"
    }
   ],
-  "emergency-response-liberty-county": [
-   {
-    "id": "3300818221038436951",
-    "judul": "HOLIDAY UPDATE!",
-    "mulai": "2026-12-23T20:00:06.874Z",
-    "akhir": "2027-01-01T06:00:06.874Z"
-   }
-  ],
   "encounters-smash-battles": [
    {
     "id": "1369611206253478584",
@@ -4760,14 +4732,6 @@
     "judul": "Dungeons Update!",
     "mulai": "2026-12-25T14:00:54.290Z",
     "akhir": "2027-01-01T14:35:54.290Z"
-   }
-  ],
-  "grow-every-bite-2": [
-   {
-    "id": "6545326858322444984",
-    "judul": "Winter Event",
-    "mulai": "2026-12-18T16:30:47.139Z",
-    "akhir": "2027-01-01T06:00:47.139Z"
    }
   ],
   "growagarden": [
@@ -5976,6 +5940,14 @@
     "judul": "Christmas",
     "mulai": "2026-12-25T14:00:55.603Z",
     "akhir": "2027-01-08T20:00:55.603Z"
+   }
+  ],
+  "rensselaer-county": [
+   {
+    "id": "5510808442746569490",
+    "judul": "[CODE] Happy New Years!",
+    "mulai": "2027-01-01T06:00:05.338Z",
+    "akhir": "2027-01-04T05:00:05.338Z"
    }
   ],
   "retrostudio": [

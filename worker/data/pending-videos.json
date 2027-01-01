@@ -173,6 +173,136 @@
     ]
   },
   {
+    "platform": "MOBILE",
+    "id": "afka",
+    "name": "AFK Arena",
+    "slug": "afk-arena",
+    "players": 0,
+    "rank": 1000000000,
+    "newCodes": [
+      {
+        "code": "DON2027classic",
+        "reward": "",
+        "date": "2027-01-01T05:23:47.279Z",
+        "firstSeenAt": "2027-01-01T05:32:48.488Z",
+        "endsAt": "2027-01-30T16:00:00.000Z"
+      }
+    ],
+    "activeCount": 3,
+    "fetchedAt": "2027-01-01T06:01:27.120Z",
+    "kodeResmi": [],
+    "allCodes": [
+      "goafkxdanmachi",
+      "b4kzm2fbvx",
+      "DON2027classic"
+    ],
+    "displayCodes": [
+      {
+        "code": "DON2027classic",
+        "reward": "",
+        "isNew": true,
+        "endsAt": "2027-01-30T16:00:00.000Z"
+      },
+      {
+        "code": "b4kzm2fbvx",
+        "reward": "",
+        "isNew": false,
+        "endsAt": "2027-01-19T16:00:00.000Z"
+      },
+      {
+        "code": "goafkxdanmachi",
+        "reward": "",
+        "isNew": false,
+        "endsAt": "2027-01-13T23:59:00.000Z"
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "DON2027classic",
+        "reward": "",
+        "isNew": true,
+        "endsAt": "2027-01-30T16:00:00.000Z"
+      },
+      {
+        "code": "b4kzm2fbvx",
+        "reward": "",
+        "isNew": false,
+        "endsAt": "2027-01-19T16:00:00.000Z"
+      },
+      {
+        "code": "goafkxdanmachi",
+        "reward": "",
+        "isNew": false,
+        "endsAt": "2027-01-13T23:59:00.000Z"
+      }
+    ]
+  },
+  {
+    "platform": "MOBILE",
+    "id": "afkac",
+    "name": "AFK Arena: Companions",
+    "slug": "afk-arena-companions",
+    "players": 0,
+    "rank": 1000000000,
+    "newCodes": [
+      {
+        "code": "DON2027companions",
+        "reward": "",
+        "date": "2027-01-01T05:23:47.279Z",
+        "firstSeenAt": "2027-01-01T05:32:48.488Z",
+        "endsAt": "2027-01-30T16:00:00.000Z"
+      }
+    ],
+    "activeCount": 3,
+    "fetchedAt": "2027-01-01T06:01:27.120Z",
+    "kodeResmi": [],
+    "allCodes": [
+      "afkxdanmachigo",
+      "b46d96xhmq",
+      "DON2027companions"
+    ],
+    "displayCodes": [
+      {
+        "code": "DON2027companions",
+        "reward": "",
+        "isNew": true,
+        "endsAt": "2027-01-30T16:00:00.000Z"
+      },
+      {
+        "code": "b46d96xhmq",
+        "reward": "",
+        "isNew": false,
+        "endsAt": "2027-01-19T16:00:00.000Z"
+      },
+      {
+        "code": "afkxdanmachigo",
+        "reward": "",
+        "isNew": false,
+        "endsAt": "2027-01-13T23:59:00.000Z"
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "DON2027companions",
+        "reward": "",
+        "isNew": true,
+        "endsAt": "2027-01-30T16:00:00.000Z"
+      },
+      {
+        "code": "b46d96xhmq",
+        "reward": "",
+        "isNew": false,
+        "endsAt": "2027-01-19T16:00:00.000Z"
+      },
+      {
+        "code": "afkxdanmachigo",
+        "reward": "",
+        "isNew": false,
+        "endsAt": "2027-01-13T23:59:00.000Z"
+      }
+    ]
+  },
+  {
     "platform": "ROBLOX",
     "id": "thrift-off",
     "name": "Thrift Off!",
@@ -291,6 +421,155 @@
       {
         "code": "MERRYTHRIFT",
         "reward": "2000 cash and 4 exclusive pieces",
+        "isNew": false
+      }
+    ]
+  },
+  {
+    "platform": "ROBLOX",
+    "id": "practical-basketball",
+    "name": "Practical Basketball",
+    "displayName": "[CHRISTMAS!] Practical Basketball",
+    "slug": "practical-basketball",
+    "players": 50856,
+    "redeemNote": {
+      "en": "You must join the Practical's Games group on Roblox and like the game. If a new code fails, enter a new server or your Private Gym.",
+      "id": "Kamu harus bergabung dengan grup Roblox Practical's Games dan memberi like pada gamenya. Kalau kode baru ditolak, masuk ke server baru atau Private Gym milikmu.",
+      "links": [
+        {
+          "label": "Practical's Games",
+          "url": "https://www.roblox.com/communities/16701350"
+        }
+      ]
+    },
+    "alias": null,
+    "rank": 50856,
+    "newCodes": [
+      {
+        "code": "HAPPYNEWYEARS",
+        "reward": "15,000 coins",
+        "sejak": "2027-01-01T05:39:12.042Z",
+        "resmi": true,
+        "date": "2027-01-01T05:39:12.042Z"
+      },
+      {
+        "code": "PB2027",
+        "reward": "15,000 coins",
+        "sejak": "2027-01-01T05:39:12.042Z",
+        "resmi": true,
+        "date": "2027-01-01T05:39:12.042Z"
+      },
+      {
+        "code": "NEWYEARSDAY",
+        "reward": "25,000 coins",
+        "sejak": "2027-01-01T05:39:12.042Z",
+        "resmi": true,
+        "date": "2027-01-01T05:39:12.042Z"
+      }
+    ],
+    "activeCount": 8,
+    "fetchedAt": "2027-01-01T06:01:42.384Z",
+    "kodeResmi": [
+      "HAPPYNEWYEARS",
+      "PB2027",
+      "NEWYEARSDAY",
+      "PBXMAS2026",
+      "XMAS2026",
+      "CHRISTMAS2026",
+      "XMASUPDATE",
+      "QUICKUPDATE"
+    ],
+    "allCodes": [
+      "XMASUPDATE",
+      "PBXMAS2026",
+      "CHRISTMAS2026",
+      "QUICKUPDATE",
+      "HAPPYNEWYEARS",
+      "PB2027",
+      "NEWYEARSDAY",
+      "XMAS2026"
+    ],
+    "displayCodes": [
+      {
+        "code": "HAPPYNEWYEARS",
+        "reward": "15,000 coins",
+        "isNew": true
+      },
+      {
+        "code": "PB2027",
+        "reward": "15,000 coins",
+        "isNew": true
+      },
+      {
+        "code": "NEWYEARSDAY",
+        "reward": "25,000 coins",
+        "isNew": true
+      },
+      {
+        "code": "PBXMAS2026",
+        "reward": "",
+        "isNew": false
+      },
+      {
+        "code": "XMAS2026",
+        "reward": "30,000 Coins, 100 Tickets, 2x Coins, Badges, Rep (5 Games Each)",
+        "isNew": false
+      },
+      {
+        "code": "CHRISTMAS2026",
+        "reward": "15,000 Coins",
+        "isNew": false
+      },
+      {
+        "code": "XMASUPDATE",
+        "reward": "15,000 Coins",
+        "isNew": false
+      },
+      {
+        "code": "QUICKUPDATE",
+        "reward": "15,000 Coins",
+        "isNew": false
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "HAPPYNEWYEARS",
+        "reward": "15,000 coins",
+        "isNew": true
+      },
+      {
+        "code": "PB2027",
+        "reward": "15,000 coins",
+        "isNew": true
+      },
+      {
+        "code": "NEWYEARSDAY",
+        "reward": "25,000 coins",
+        "isNew": true
+      },
+      {
+        "code": "PBXMAS2026",
+        "reward": "",
+        "isNew": false
+      },
+      {
+        "code": "XMAS2026",
+        "reward": "30,000 Coins, 100 Tickets, 2x Coins, Badges, Rep (5 Games Each)",
+        "isNew": false
+      },
+      {
+        "code": "CHRISTMAS2026",
+        "reward": "15,000 Coins",
+        "isNew": false
+      },
+      {
+        "code": "XMASUPDATE",
+        "reward": "15,000 Coins",
+        "isNew": false
+      },
+      {
+        "code": "QUICKUPDATE",
+        "reward": "15,000 Coins",
         "isNew": false
       }
     ]
@@ -1989,6 +2268,107 @@
   },
   {
     "platform": "ROBLOX",
+    "id": "survive-dr-doom",
+    "name": "Survive Dr Doom",
+    "displayName": "Survive Dr Doom",
+    "slug": "survive-dr-doom",
+    "players": 2036,
+    "redeemNote": {
+      "en": "Press CODES in the lobby and type a code in. You must be level 5 to redeem codes. Some codes need you to be in our Roblox group.",
+      "id": "Tekan CODES di lobby, lalu ketik kodenya. Kamu harus level 5 dulu untuk menukar kode. Sebagian kode mengharuskan kamu bergabung dengan grup Roblox-nya.",
+      "links": [
+        {
+          "label": "Highlands St",
+          "url": "https://www.roblox.com/communities/41864646"
+        }
+      ]
+    },
+    "alias": null,
+    "rank": 2036,
+    "newCodes": [
+      {
+        "code": "19KLIKES",
+        "reward": "3 Lucky Spins",
+        "denSejak": "2026-12-31T12:07:31.110Z",
+        "firstSeenAt": "2026-12-31T13:02:03.223Z",
+        "resmi": true,
+        "date": "2026-12-31T02:44:32.968Z"
+      },
+      {
+        "code": "20KLIKES",
+        "reward": "3 Lucky Spins",
+        "sejak": "2027-01-01T05:20:49.546Z",
+        "resmi": true,
+        "date": "2027-01-01T05:20:49.546Z"
+      }
+    ],
+    "activeCount": 4,
+    "fetchedAt": "2027-01-01T06:01:42.384Z",
+    "kodeResmi": [
+      "20KLIKES",
+      "19KLIKES",
+      "ODINBROTHERS",
+      "UPDATE6-15MIN"
+    ],
+    "allCodes": [
+      "19KLIKES",
+      "18KLIKES",
+      "17KLIKES",
+      "ODINBROTHERS",
+      "UPDATE6-15MIN",
+      "20KLIKES"
+    ],
+    "displayCodes": [
+      {
+        "code": "20KLIKES",
+        "reward": "3 Lucky Spins",
+        "isNew": true
+      },
+      {
+        "code": "19KLIKES",
+        "reward": "3 Lucky Spins",
+        "isNew": true
+      },
+      {
+        "code": "ODINBROTHERS",
+        "reward": "$5,000 Cash + 2 Lucky Spins + 10 Class Spins + 1 Daily Spin",
+        "isNew": false,
+        "endsAt": "2027-01-02T19:00:00.000Z"
+      },
+      {
+        "code": "UPDATE6-15MIN",
+        "reward": "$5,000 Cash + 3 Lucky Spins + 15 Class Spins + 2 Daily Spins",
+        "isNew": false,
+        "endsAt": "2027-01-02T19:00:00.000Z"
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "20KLIKES",
+        "reward": "3 Lucky Spins",
+        "isNew": true
+      },
+      {
+        "code": "19KLIKES",
+        "reward": "3 Lucky Spins",
+        "isNew": true
+      },
+      {
+        "code": "ODINBROTHERS",
+        "reward": "$5,000 Cash + 2 Lucky Spins + 10 Class Spins + 1 Daily Spin",
+        "isNew": false,
+        "endsAt": "2027-01-02T19:00:00.000Z"
+      },
+      {
+        "code": "UPDATE6-15MIN",
+        "reward": "$5,000 Cash + 3 Lucky Spins + 15 Class Spins + 2 Daily Spins",
+        "isNew": false,
+        "endsAt": "2027-01-02T19:00:00.000Z"
+      }
+    ]
+  },
+  {
+    "platform": "ROBLOX",
     "id": "skyfront-military-flight-sim",
     "name": "Skyfront: Military Flight Sim",
     "displayName": "[❄️] Skyfront: Military Flight Sim",
@@ -2049,6 +2429,69 @@
       {
         "code": "SKYFRONT",
         "reward": "",
+        "isNew": false
+      }
+    ]
+  },
+  {
+    "platform": "ROBLOX",
+    "id": "blind-but-dangerous",
+    "name": "Blind But Dangerous",
+    "displayName": "[ 🎄XMAS ] blind but dangerous",
+    "slug": "blind-but-dangerous",
+    "players": 1732,
+    "redeemNote": {
+      "en": "To use codes in blind but dangerous, you must first join the nεхus Roblox Community",
+      "links": [
+        {
+          "label": "nεхus Roblox Community",
+          "url": "https://www.roblox.com/communities/13105595/n-us#!/about"
+        }
+      ],
+      "kind": "syarat"
+    },
+    "alias": null,
+    "rank": 1732,
+    "newCodes": [
+      {
+        "code": "HAPPYNEWYEAR",
+        "reward": "",
+        "sejak": "2027-01-01T05:47:01.840Z",
+        "resmi": true,
+        "date": "2027-01-01T05:47:01.840Z"
+      }
+    ],
+    "activeCount": 2,
+    "fetchedAt": "2027-01-01T06:01:42.384Z",
+    "kodeResmi": [
+      "HAPPYNEWYEAR",
+      "UPDATEYIPEE"
+    ],
+    "allCodes": [
+      "HAPPYNEWYEAR",
+      "UPDATEYIPEE"
+    ],
+    "displayCodes": [
+      {
+        "code": "HAPPYNEWYEAR",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "UPDATEYIPEE",
+        "reward": "1,000 Tix",
+        "isNew": false
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "HAPPYNEWYEAR",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "UPDATEYIPEE",
+        "reward": "1,000 Tix",
         "isNew": false
       }
     ]

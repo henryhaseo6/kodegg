@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T05:57:20.504Z",
+ "updatedAt": "2027-01-01T06:21:37.867Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -12006,6 +12006,20 @@
   ],
   "rensselaer-county": [
    {
+    "id": "1588436634281216692",
+    "waktu": "2027-01-01T06:00:05.338Z",
+    "url": "https://www.roblox.com/events/5510808442746569490",
+    "jenis": "update",
+    "judul": {
+     "id": "Patch kecil tahun baru menghadirkan Yearly Recap",
+     "en": "Small New Year patch adds Yearly Recap"
+    },
+    "isi": {
+     "id": "Pemain kini bisa melihat rangkuman satu tahun mereka di RC lewat fitur rekap tersebut.",
+     "en": "Players can now see their year on RC wrapped up through the new recap feature."
+    }
+   },
+   {
     "id": "1585439368259713392",
     "waktu": "2026-12-23T23:30:01.432Z",
     "url": "https://www.roblox.com/events/5730040511794905753",
@@ -19630,7 +19644,10 @@
   "1588432211009347645": "a6e2e7c761de",
   "1588432326235529278": "b0df5f3a6ab0",
   "1588432351048765491": "52819955d876",
-  "1588432235978035201": "6916ef8759ac"
+  "1588432235978035201": "6916ef8759ac",
+  "1588436634281216692": "d92dcad048e8",
+  "1588440327205687359": "5c4821d2b2f7",
+  "1588440376895610883": "572e5da01733"
  },
  "grupPada": [
   "2026-12-31T10:18:31.856Z",

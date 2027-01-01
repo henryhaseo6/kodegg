@@ -1,6 +1,24 @@
 {
  "v": 1,
  "game": {
+  "mobile:afka": {
+   "pada": "2027-01-01T06:23:47.244Z",
+   "ok": [
+    "9965eacae1",
+    "bc14026d00",
+    "bcf4c16358"
+   ],
+   "tahan": {}
+  },
+  "mobile:afkac": {
+   "pada": "2027-01-01T06:23:47.244Z",
+   "ok": [
+    "c0b0defb10",
+    "771b352cc1",
+    "14b17821e1"
+   ],
+   "tahan": {}
+  },
   "mobile:e7": {
    "pada": "2026-12-31T18:24:07.053Z",
    "ok": [
@@ -802,14 +820,15 @@
    "tahan": {}
   },
   "roblox:blind-but-dangerous": {
-   "pada": "2026-12-31T10:23:11.438Z",
+   "pada": "2027-01-01T06:23:47.244Z",
    "ok": [
     "589f6d896a",
     "9a649c7c47",
     "7f90e87bef",
     "7597b50661",
     "fa5c688aa9",
-    "d40bdd4476"
+    "d40bdd4476",
+    "81b2134dcf"
    ],
    "tahan": {
     "bdd013377b": "32klikes"
@@ -2742,13 +2761,16 @@
    "tahan": {}
   },
   "roblox:practical-basketball": {
-   "pada": "2026-12-26T03:22:37.253Z",
+   "pada": "2027-01-01T06:23:47.244Z",
    "ok": [
     "c7c8b5a123",
     "ccc5adc7a2",
     "10e0a45f75",
     "79549e644d",
-    "6a8b3cffbc"
+    "6a8b3cffbc",
+    "04424372ee",
+    "65efda32c5",
+    "7dd99b64f7"
    ],
    "tahan": {}
   },
@@ -3418,7 +3440,7 @@
    "tahan": {}
   },
   "roblox:survive-dr-doom": {
-   "pada": "2026-12-31T04:21:38.038Z",
+   "pada": "2027-01-01T06:23:47.244Z",
    "ok": [
     "5354a75d60",
     "df3ff2e44e",
@@ -3433,7 +3455,8 @@
     "a2e283361d",
     "6ceaf330ab",
     "bb49c9f974",
-    "864ee9523b"
+    "864ee9523b",
+    "f8a7e82e12"
    ],
    "tahan": {
     "6353c311bb": "12KLIKES",
