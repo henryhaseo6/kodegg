@@ -193,6 +193,11 @@ export const PENGUMUMAN_MANUAL = [
     teks: "NEW CODE: BOB (x5 Strength + x2 Cash for 20 min)", kode: [{ code: "BOB", reward: "x5 Strength + x2 Cash for 20 minutes" }] },
   { game: "chop-a-tree-and-grow-an-egg", platform: "roblox", waktu: "2026-12-19T15:11:24Z", server: "Chop a Tree and Grow an Egg #announcements", url: "https://discord.com/channels/1576877261209206834/1576877880351391764/1583864334776279042", dariTeks: true,
     teks: "CODE: `CHRISTMAS` → x3 Strength + x3 Cash for 10 min!", kode: [{ code: "CHRISTMAS", reward: "x3 Strength + x3 Cash for 10 minutes" }] },
+  // CAT HEIST — dua kode yang cuma ditulis developer di obrolan (ekspor pemilik situs 1 Jan 2027), dengan akun yang juga menulis
+  // #game-announcements. Pertama ditulis CatHeist dan ThankYouForPlaying, lalu huruf besar semua; tanpa batas waktu. Kode lainnya
+  // dari grup Roblox-nya, di bawah.
+  { game: "cat-heist", platform: "roblox", waktu: "2026-12-24T01:10:43Z", server: "SSAMPPONG GAMES #heist-chat", url: "https://discord.com/channels/1584964518705111112/1584980266139787487/1585464710222970976", dariTeks: true,
+    teks: "You can get extra lives and cans by using the codes CatHeist and ThankYouForPlaying", kode: [{ code: "CATHEIST", reward: "extra lives and cans" }, { code: "THANKYOUFORPLAYING", reward: "extra lives and cans" }] },
   // Snipe For Animals — semua kode di #codes (ekspor pemilik situs 21 Des 2026). Developer mengedit pesannya jadi "(EXPIRED)"
   // begitu kodenya mati. `berlaku`: 24 jam dan 1 jam dari teksnya, selain itu jam pesannya diedit. LUCKYY111, LUCKYY123,
   // BOTH123, dan RAINBOWEGG123 di situs lain tak pernah ada di channel ini.

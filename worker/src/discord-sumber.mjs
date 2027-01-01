@@ -195,6 +195,9 @@ export const SERVER_RESMI = [
   // Chop a Tree and Grow an Egg (21 Des 2026): #announcements menaut place 86473586185495 dan event Roblox
   // 7903856595881296500, dan event itu memang milik game ini di API Roblox. Undangannya dari artikel Beebom, guild-nya sama.
   { guildId: "1576877261209206834", game: "chop-a-tree-and-grow-an-egg", platform: "roblox", server: "Chop a Tree and Grow an Egg", invite: "https://discord.gg/JcaRBhhFWg" },
+  // CAT HEIST (1 Jan 2027): #game-announcements menaut place 89701210885295, dan nama servernya, SSAMPPONG GAMES, sama dengan grup
+  // Roblox 35048455 yang memiliki gamenya. Undangannya permanen, dari pemilik situs.
+  { guildId: "1584964518705111112", game: "cat-heist", platform: "roblox", server: "SSAMPPONG GAMES", invite: "https://discord.gg/tWU4tDmAqf" },
   // Snipe For Animals (21 Des 2026): #official-links menaut place 134649509355224, grup Roblox 943135088, dan undangan ini.
   { guildId: "1573670144268574863", game: "snipe-for-animals", platform: "roblox", server: "Snipe For Animals", invite: "https://discord.gg/sS3RrxhbMz" },
   // Build an AI (21 Des 2026): pengumuman updatenya cocok dengan event resmi gamenya di Roblox sampai ke menitnya

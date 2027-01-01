@@ -1005,6 +1005,32 @@ test("Chop a Tree: lima halaman topik, tiap gambar dipakai dan ukurannya benar, 
   for (const b of baris) for (const l of [b.butir, b.langkah]) { assert.equal(l?.id.length, l?.en.length); (l?.id ?? []).forEach((x, i) => assert.equal(n(x), n(l.en[i]), x)); }
 });
 
+test("CAT HEIST: enam halaman topik, tautannya ada, gambarnya pas, rumus cans-nya cocok, angkanya sama di dua bahasa", async () => {
+  const c = catatanGame("cat-heist"), topik = c.angka.filter((a) => a.soal === "kelas"), slug = topik.map((a) => a.kelas.slug);
+  const { gambarTopik } = await import("../src/catatan/cat-heist-topik.mjs"), sharp = (await import("sharp")).default;
+  assert.deepEqual(slug, ["walkthrough", "cats", "griny", "weapons", "badges", "cans"]);
+  for (const a of topik) assert.ok(a.baris.length >= 10, a.kelas.slug);
+  const n = (s) => (s.match(/\d[\d.,:]*\d|\d/g) ?? []).map((x) => x.replace(/[.,:]/g, "")).sort().join(" ");
+  const baris = c.angka.flatMap((a) => a.baris), foto = baris.flatMap((b) => b.foto ?? []);
+  for (const b of baris) {
+    if (b.kelas) assert.ok(slug.includes(b.kelas), b.nama.en ?? b.nama);
+    assert.equal(n(b.id), n(b.en), b.nama.en ?? b.nama);
+    for (const l of [b.butir, b.langkah]) { assert.equal(l?.id.length, l?.en.length); (l?.id ?? []).forEach((x, i) => assert.equal(n(x), n(l.en[i]), x)); }
+    if (b.ikonButir) assert.equal(b.ikonButir.length, b.butir.en.length, b.nama.en ?? b.nama);
+  }
+  for (const f of foto) assert.equal(n(f.id), n(f.en), f.en);
+  const ukuran = async (src) => { const m = await sharp(new URL(`../public${src}`, import.meta.url).pathname).metadata(); return [m.width, m.height]; };
+  for (const f of foto) assert.deepEqual(await ukuran(f.src), [f.lebar, f.tinggi], f.src);
+  for (const a of topik) { assert.deepEqual(await ukuran(a.kelas.utama.src), [768, 432]); assert.deepEqual(await ukuran(a.kelas.gambar), [480, 270]); }
+  // Total di tabel contoh = (cans + 30) x bonus waktu x pass, dibulatkan: rumus yang ditulis di halaman cans.
+  const run = c.tabel.find((x) => x.judul.en.startsWith("Sample runs")).data;
+  for (const [, cans, bonus, pass, total] of run) assert.equal(Math.round((Number(cans) + 30) * Number(bonus.slice(1)) * (/2x/.test(pass) ? 2 : 1) * (/VIP/.test(pass) ? 1.2 : 1)), Number(total), total);
+  const { readdirSync } = await import("node:fs"), dir = new URL("../public/assets/catatan/cat-heist/", import.meta.url);
+  const ikon = baris.flatMap((b) => [...(b.pajang ?? []), ...(b.ikonButir ?? []).flat()]).map((x) => x.src.split("/").at(-1));
+  assert.deepEqual([...new Set([...foto.map((f) => f.src.split("/").at(-1)), ...ikon, ...slug.flatMap((x) => [`atas-${x}.webp`, `kartu-${x}.webp`])])].sort(), readdirSync(dir).sort(), "tak ada gambar yatim");
+  assert.equal(new Set(foto.map((f) => f.src)).size, gambarTopik.length);
+});
+
 test("Reverse: 1999: dua halaman topik, tautannya ada, gambarnya pas, angkanya sama di dua bahasa", async () => {
   const c = catatanGame("r1999"), topik = c.angka.filter((a) => a.soal === "kelas"), slug = topik.map((a) => a.kelas.slug);
   const { gambarTopik } = await import("../src/catatan/reverse-1999-topik.mjs"), sharp = (await import("sharp")).default;
