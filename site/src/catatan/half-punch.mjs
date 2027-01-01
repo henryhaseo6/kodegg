@@ -10,12 +10,17 @@
 const t = (id, en) => ({ id, en });
 
 export default {
-  diperbarui: "2026-12-26T20:26:00Z",
+  diperbarui: "2027-01-01T15:25:00Z",
   ringkas: t(
     "Half Punch adalah game bertarung berbasis fisika di Roblox dari The Big G Studio, terinspirasi dari Half Sword. Gamenya dibuat 26 Oktober 2026 dan sudah dikunjungi 152 juta kali. Kodenya memberi token: X2 Token menggandakan pendapatanmu, dan Ultra Token bisa dipakai untuk upgrade apa saja.",
     "Half Punch is a physics-based fighting game on Roblox by The Big G Studio, inspired by Half Sword. The game was created on 26 October 2026 and has passed 152 million visits. Its codes give tokens: X2 Tokens double your earnings, and an Ultra Token can be used for any upgrade.",
   ),
   mendatang: [
+    {
+      sampai: "2027-01-02T19:00:00Z",
+      id: ["Update berikutnya 3 Januari, 02.00 WIB", "Developer menjanjikan dua map baru, emote, gear, dan kosmetik. Grab dilemahkan dengan cooldown lebih lama, dan damage dirombak."],
+      en: ["The next update is on 2 January at 19:00 UTC", "The developer promises two new maps, emotes, gears and cosmetics. Grab gets a nerf with a longer cooldown, and damage is reworked."],
+    },
     {
       sampai: "2027-01-10T19:00:00Z",
       id: ["Event musim dingin sampai 11 Januari 02.00 WIB", "Holiday Pass dan Christmas Shop berakhir bersamaan, menurut event resminya di Roblox."],
@@ -46,7 +51,7 @@ export default {
       judul: t("Token untuk upgrade", "Tokens for upgrades"),
       ket: t("Diubah di Update 3, 19 Desember 2026.", "Changed in Update 3, 19 December 2026."),
       baris: [
-        { nama: "Ultra Token", id: "Token baru yang bisa dipakai untuk upgrade apa saja. Kode GWENISTHEGOAT, CHRISTMAS, dan SECRETLAB masing-masing memberi 1.", en: "A new token that works for any upgrade. The codes GWENISTHEGOAT, CHRISTMAS and SECRETLAB give 1 each." },
+        { nama: "Ultra Token", id: "Token baru yang bisa dipakai untuk upgrade apa saja. Kode GWENISTHEGOAT, CHRISTMAS, SECRETLAB, dan HAPPYNEWYEAR2027 masing-masing memberi 1.", en: "A new token that works for any upgrade. The codes GWENISTHEGOAT, CHRISTMAS, SECRETLAB and HAPPYNEWYEAR2027 give 1 each." },
         { nama: "Premium Token", id: "Sekarang hanya bisa menaikkan upgrade sampai Level 8.", en: "Now only raises an upgrade up to Level 8." },
       ],
     },
