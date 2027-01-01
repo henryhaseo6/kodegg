@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T05:57:20.504Z",
+ "updatedAt": "2027-01-01T06:11:00.867Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -11672,12 +11672,12 @@
     "sampai": "2027-01-08",
     "selesai": "2027-01-08T00:00:23.434Z",
     "judul": {
-     "id": "New Year 2027: 5 quest dan 3 gloves baru",
-     "en": "New Year 2027: 5 quests and 3 new gloves"
+     "id": "Event New Year 2027: selesaikan quest untuk 3 gloves baru",
+     "en": "New Year 2027 event: complete quests for 3 new gloves"
     },
     "isi": {
-     "id": "Quest berakhir 8 Januari 00:00 UTC, dengan gloves MIRROR GOLD, CONFETTI GLASS, dan GOLD BALLOON di antara hadiahnya. Mulai 31 Desember 10:00 UTC, countdown tiap jam memberi 20 snowflakes. Double cash dan XP tiap Sabtu dan Minggu mulai 2 Januari.",
-     "en": "Quests end January 8, 00:00 UTC, with MIRROR GOLD, CONFETTI GLASS and GOLD BALLOON gloves among the rewards. From December 31, 10:00 UTC, hourly countdowns give 20 snowflakes. Double cash and XP every Saturday and Sunday from January 2."
+     "id": "Quest berakhir 8 Januari 00:00 UTC, sedangkan gloves dan entrance bisa diklaim mulai 1 Januari 00:00 UTC. Mulai 2 Januari, cash dan XP dari fight berlipat ganda setiap Sabtu dan Minggu.",
+     "en": "Quests end on January 8, 00:00 UTC, while the gloves and entrance are claimable from January 1, 00:00 UTC. From January 2, fights give double cash and XP every Saturday and Sunday."
     }
    }
   ],
@@ -12005,6 +12005,20 @@
    }
   ],
   "rensselaer-county": [
+   {
+    "id": "1588436634281216692",
+    "waktu": "2027-01-01T06:00:05.338Z",
+    "url": "https://www.roblox.com/events/5510808442746569490",
+    "jenis": "update",
+    "judul": {
+     "id": "Patch kecil tahun baru menghadirkan Yearly Recap",
+     "en": "Small New Year patch adds Yearly Recap"
+    },
+    "isi": {
+     "id": "Pemain kini bisa melihat rangkuman satu tahun mereka di RC lewat fitur rekap tersebut.",
+     "en": "Players can now see their year on RC wrapped up through the new recap feature."
+    }
+   },
    {
     "id": "1585439368259713392",
     "waktu": "2026-12-23T23:30:01.432Z",
@@ -17696,6 +17710,25 @@
  },
  "kodeNyasar": [
   {
+   "id": "1588436634281216692",
+   "waktu": "2027-01-01T06:00:05.338Z",
+   "game": "rensselaer-county",
+   "platform": "roblox",
+   "server": "Rensselaer County (event Roblox)",
+   "url": "https://www.roblox.com/events/5510808442746569490",
+   "situs": true,
+   "event": true,
+   "cuplikan": "[CODE] Happy New Years! Recap/Wrapped! Hello everyone! As every year comes to a close, we take a moment to give thanks, reflect, and look ahead. Rensels- Rennsl-... Rensselaer County started as a small car RP game by a kid (@threeseries lol) and his friends, who all shared an eye for cars and a big ",
+   "kode": [],
+   "kandidat": [],
+   "ragu": [
+    {
+     "code": "NEW26",
+     "alasan": "tertulis di event resmi gamenya di Roblox, belum ada di daftar kode kita"
+    }
+   ]
+  },
+  {
    "id": "1586366775288082459",
    "waktu": "2026-12-26T12:55:12.498Z",
    "game": "restaurant-tycoon-2",
@@ -19250,7 +19283,7 @@
   "1587885023787360318": "48a454895e18",
   "1587893190609167835": "509ff762bb1b",
   "1587893184871458655": "972ca7f0171a",
-  "1587749683186106509": "c33213d1e2a1",
+  "1587749683186106509": "f1da30d051e1",
   "1587896334105706591": "6f0982ca2dd5",
   "1587893786929926186": "a51815638c99",
   "1587893818412507249": "b3f53a625771",
@@ -19630,7 +19663,8 @@
   "1588432211009347645": "a6e2e7c761de",
   "1588432326235529278": "b0df5f3a6ab0",
   "1588432351048765491": "52819955d876",
-  "1588432235978035201": "6916ef8759ac"
+  "1588432235978035201": "6916ef8759ac",
+  "1588436634281216692": "d92dcad048e8"
  },
  "grupPada": [
   "2026-12-31T10:18:31.856Z",
