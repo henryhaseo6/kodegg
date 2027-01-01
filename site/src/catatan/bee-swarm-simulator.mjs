@@ -3,9 +3,11 @@
 // Halaman topiknya di bee-swarm-topik.mjs, gambar susunan combo dari site/scripts/gambar-combo.mjs.
 //
 // Kode: wiki (27 Des 2026) menulis FOURtunate berakhir 25 Des 2026, serta kode tidak peka huruf besar-kecil dan boleh memakai spasi.
-// Tahun lalu: Beesmas 25 Des 2025 sampai 8 Jun 2026. Akhir Beesmas 2026 belum diumumkan: cek #game-news sebelum menulis tanggal.
+// Tahun lalu: Beesmas 25 Des 2025 sampai 8 Jun 2026. Akhir Beesmas 2026 belum diumumkan di #game-news; hitung mundur di dalam game
+// pada 1 Jan 2027 17:38:52 UTC menunjukkan 58:12:21:08 = 1 Mar 2027 06.00 UTC (Honeyday Blessing 2:12:21:07 = 4 Jan 06.00 UTC). Onett biasa memperpanjangnya.
+// Lima kode dicoba pemilik situs di dalam game 1 Jan 2027: worker/data/uji-lapangan.json.
 // Aura x2 berlaku 2 dan 3 Jan 2027: sesudah itu ubah bagian "Yang sedang berlangsung" dan baris aura di halaman Beesmas.
-import { n } from "./bee-swarm-alat.mjs";
+import { g, n } from "./bee-swarm-alat.mjs";
 import { topik } from "./bee-swarm-topik.mjs";
 const t = n;
 const WIKI = "https://bee-swarm-simulator.fandom.com/wiki";
@@ -25,26 +27,30 @@ export default {
   },
   gambarMilik: "Onett",
   gambarAsal: t("dari halaman resminya di Roblox, serta screenshot pemain di Discord resminya", "comes from its official Roblox page and player screenshots on its official Discord"),
-  diperbarui: "2027-01-01T09:13:00Z",
+  diperbarui: "2027-01-01T17:56:00Z",
+  revisi: [
+    { waktu: "2027-01-01T17:56:00Z", di: ["panduan"], id: "Kode tersembunyi dicoba langsung di dalam game: Connoisseur dan Wax masih jalan, fourtunate sudah habis.", en: "Hidden codes tried in the game: Connoisseur and Wax still work, fourtunate has expired." },
+    { waktu: "2027-01-01T17:56:00Z", di: ["beesmas"], id: "Akhir Beesmas menurut hitung mundur di dalam game: 1 Maret 2027.", en: "End of Beesmas according to the in-game timer: 1 March 2027." },
+  ],
   ringkas: t(
     "Bee Swarm Simulator adalah game buatan Onett di Roblox. Kamu menetaskan bee, mengumpulkan pollen di field, mengubahnya jadi Honey, lalu membuka area dan quest baru. Sejak 25 Desember 2026 ada Beesmas 2026, 204 Hive Combo, dan tiga Anomaly.",
     "Bee Swarm Simulator is a Roblox game made by Onett. You hatch bees, collect pollen in fields, turn it into Honey, then unlock new areas and quests. Since 25 December 2026 it has Beesmas 2026, 204 Hive Combos and three Anomalies.",
   ),
   mendatang: [
     {
-      sampai: "2027-01-04T12:00:00Z",
-      id: ["Aura x2 Pollen dan Convert Rate, 2 dan 3 Januari", "Onett mengumumkan aura ini untuk Sabtu dan Minggu, serentak untuk semua pemain. Jam mulainya belum disebut. Simpan quest pollen besar untuk dua hari itu."],
-      en: ["x2 Pollen and Convert Rate aura, 2 and 3 January", "Onett announced this aura for Saturday and Sunday, for all players at once. No start time was given. Save your big pollen quests for those two days."],
+      sampai: "2027-01-04T06:00:00Z",
+      id: ["Aura x2 Pollen dan Convert Rate, 2 dan 3 Januari", "Onett mengumumkan aura ini untuk Sabtu dan Minggu, serentak untuk semua pemain. Hitung mundur di dalam game berakhir 4 Januari pukul 13.00 WIB. Simpan quest pollen besar untuk dua hari itu."],
+      en: ["x2 Pollen and Convert Rate aura, 2 and 3 January", "Onett announced this aura for Saturday and Sunday, for all players at once. The in-game timer ends on 4 January at 06:00 UTC. Save your big pollen quests for those two days."],
     },
   ],
   ejaan: [],
   kreditGambar: t(
-    "Gambar game dan ikonnya karya Onett. Ikonnya diambil dari wiki Bee Swarm Simulator, dan screenshot-nya dibagikan pemain di Discord resminya. Ketuk screenshot untuk ukuran penuh.",
-    "The game art and icons are by Onett. The icons come from the Bee Swarm Simulator wiki, and the screenshots were shared by players on the official Discord. Tap a screenshot to see it at full size.",
+    "Gambar game dan ikonnya karya Onett. Ikonnya diambil dari wiki Bee Swarm Simulator, dan screenshot-nya dari pemain di Discord resminya atau dari KodeGG sendiri. Ketuk screenshot untuk ukuran penuh.",
+    "The game art and icons are by Onett. The icons come from the Bee Swarm Simulator wiki, and the screenshots are from players on the official Discord or from KodeGG itself. Tap a screenshot to see it at full size.",
   ),
   ditolak: t(
-    "Sebagian kode hanya untuk anggota grup Roblox Bee Swarm Simulator Club. Bergabung ke grup itu dulu, lalu coba lagi. Huruf besar-kecil tidak berpengaruh di game ini. Wiki game-nya mencatat fourtunate sudah berakhir pada 25 Desember 2026.",
-    "Some codes only work for members of the Bee Swarm Simulator Club group on Roblox. Join it, then try again. Capital letters make no difference in this game. The game's wiki says fourtunate ended on 25 December 2026.",
+    "Sebagian kode hanya untuk anggota grup Roblox Bee Swarm Simulator Club. Bergabung ke grup itu dulu, lalu coba lagi. Huruf besar-kecil tidak berpengaruh di game ini. Kode fourtunate sudah habis: kami mencobanya pada 1 Januari 2027.",
+    "Some codes only work for members of the Bee Swarm Simulator Club group on Roblox. Join it, then try again. Capital letters make no difference in this game. fourtunate has expired: we tried it on 1 January 2027.",
   ),
   tabel: [
     {
@@ -115,10 +121,12 @@ export default {
     {
       judul: t("Kode yang tersembunyi di dalam game", "Codes hidden inside the game"),
       ket: t(
-        "Onett menaruh beberapa kode di peta, bukan di Discord. Hadiahnya kecil, tapi kode ini sudah bertahan bertahun-tahun. Daftarnya dari wiki game-nya, per 27 Desember 2026. Untuk Connoisseur, Wax, dan GumdropsForScience, sebagian situs lain menulisnya sudah mati.",
-        "Onett placed some codes on the map instead of on Discord. The rewards are small, but these codes have lasted for years. The list comes from the game's wiki, as of 27 December 2026. Some other sites list Connoisseur, Wax and GumdropsForScience as expired.",
+        "Onett menaruh beberapa kode di peta, bukan di Discord. Hadiahnya kecil, tapi kode ini sudah bertahan bertahun-tahun. Daftarnya dari wiki game-nya, per 27 Desember 2026. Connoisseur dan Wax masih jalan waktu kami coba pada 1 Januari 2027, walau sebagian situs lain menulisnya sudah mati.",
+        "Onett placed some codes on the map instead of on Discord. The rewards are small, but these codes have lasted for years. The list comes from the game's wiki, as of 27 December 2026. Connoisseur and Wax still worked when we tried them on 1 January 2027, even though some other sites list them as expired.",
       ),
       baris: [
+        { nama: t("Cara menukarnya", "How to redeem them"), id: "Tekan ikon gerigi di kiri atas. Kotak Promo Codes ada di bagian paling atas System Menu: ketik kodenya, lalu tekan Redeem.", en: "Press the gear icon in the top left. The Promo Codes box is at the very top of the System Menu: type the code, then press Redeem.",
+          foto: [g("promo-codes", "Kotak Promo Codes. KodeGG di sini cuma contoh tulisan, bukan kode", "The Promo Codes box. KodeGG is only sample text here, not a code")] },
         { nama: "38217", id: "Angka di tas Onett, di balik gerbang 30 bee. Hadiahnya 5 tiket.", en: "The number on Onett's bag, behind the 30-bee gate. It gives 5 Tickets." },
         { nama: "Bopmaster", id: "Disebut Panda Bear di dialog penutupnya. Hadiahnya 5 tiket.", en: "Panda Bear says it in his closing dialogue. It gives 5 Tickets." },
         { nama: "Connoisseur", id: "Petunjuk \"Black Bear's Title\" di belakang Instant Converter. Hadiahnya 5 tiket.", en: "The clue \"Black Bear's Title\" behind the Instant Converter. It gives 5 Tickets." },
@@ -126,7 +134,8 @@ export default {
         { nama: "Roof", id: "Tertulis di atap Red HQ, dekat sabit raksasa. Hadiahnya 5 tiket.", en: "Written on the roof of the Red HQ, near the giant scythe. It gives 5 Tickets." },
         { nama: "Wax", id: "Tertulis di salah satu gambar thumbnail game ini. Hadiahnya 5 tiket dan 5.000 Honey.", en: "Written in one of the game's thumbnail images. It gives 5 Tickets and 5,000 Honey." },
         { nama: "BeesBuzz123", id: "Diberi tahu Spirit Bear sesudah quest QR Quest. Hadiahnya 1 Cloud Vial, 5 Bitterberry, dan 10 Gumdrops.", en: "Spirit Bear tells you after her QR Quest. It gives 1 Cloud Vial, 5 Bitterberries and 10 Gumdrops." },
-        { nama: "GumdropsForScience", id: "Disebut Science Bear saat quest Testing Teamwork. Hanya untuk anggota Bee Swarm Simulator Club, hadiahnya 15 Gumdrops.", en: "Science Bear mentions it during Testing Teamwork. For members of the Bee Swarm Simulator Club only, and it gives 15 Gumdrops." },
+        { nama: "GumdropsForScience", id: "Disebut Science Bear saat quest Testing Teamwork. Hanya untuk anggota Bee Swarm Simulator Club, hadiahnya 15 Gumdrops.", en: "Science Bear mentions it during Testing Teamwork. For members of the Bee Swarm Simulator Club only, and it gives 15 Gumdrops.",
+          foto: [g("kode-grup", "Pesan ini berarti kodenya masih aktif, tapi kamu belum bergabung dengan grupnya", "This message means the code is still active, but you haven't joined the group yet", true)] },
       ],
     },
     {
@@ -157,7 +166,7 @@ export default {
       judul: t("Pertanyaan yang sering muncul", "Common questions"),
       ket: t("Diambil dari pertanyaan yang berulang di Discord resminya.", "Taken from questions that keep coming back on the official Discord."),
       baris: [
-        { nama: t("Kapan Beesmas berakhir?", "When does Beesmas end?"), kelas: "beesmas", id: "Belum ada tanggal resmi. Beesmas sebelumnya selesai pada 8 Juni 2026, tapi itu bukan jaminan untuk tahun ini.", en: "There's no official date. The previous Beesmas ended on 8 June 2026, but that is no promise for this one." },
+        { nama: t("Kapan Beesmas berakhir?", "When does Beesmas end?"), kelas: "beesmas", id: "Hitung mundur di dalam game berakhir pada 1 Maret 2027. Onett bisa memperpanjangnya: Beesmas sebelumnya baru selesai 8 Juni 2026.", en: "The in-game timer runs out on 1 March 2027. Onett may extend it: the previous Beesmas only ended on 8 June 2026." },
         { nama: t("Kapan quest Bee Bear berikutnya?", "When do the next Bee Bear quests come?"), id: "Belum diumumkan. Di musim lalu quest-nya keluar dalam tiga gelombang: 27 Desember, 16 Januari, dan 23 April.", en: "Not announced. Last season they came in three waves: 27 December, 16 January and 23 April." },
         { nama: t("Bisakah satu bee dipakai di dua combo?", "Can one bee be in two combos?"), kelas: "hive-combos", id: "Tidak. Tiap bee hanya dihitung untuk satu combo.", en: "No. Each bee counts for one combo only." },
         { nama: t("Kenapa goo tidak bisa critical?", "Why doesn't goo crit?"), id: "Memang begitu sejak Mei 2018, kata Onett pada 30 Desember, dan tidak ada yang diubah. Keterangannya akan ditambahkan di System stats.", en: "It has worked that way since May 2018, Onett said on 30 December, and nothing was changed. A note will be added to the System stats." },
