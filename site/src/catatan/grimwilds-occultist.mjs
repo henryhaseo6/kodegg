@@ -1,6 +1,6 @@
 // Halaman Occultist untuk panduan Grimwilds (subclass baru Warlock, 31 Des 2026). Bahan: kartu resmi developer di Trello (1 Jan 2027 00:15 UTC),
 // catatan patch New Beginnings dan 1 Jan 2027 02:35 UTC, halaman class di dalam game, serta pesan dan screenshot pemain di Discord resminya.
-// Sampai 1 Jan 08:30 UTC belum ada build yang teruji: skill tree di sini milik satu pemain yang membuka semuanya, dan heirloom-nya belum terlihat.
+// Sampai 1 Jan 08:30 UTC belum ada build yang teruji: skill tree di sini milik satu pemain dengan 35 poin dan sembilan oath, dan heirloom-nya belum terlihat.
 import { g, t } from "./grimwilds-gambar.mjs";
 import { b } from "./grimwilds-ikon.mjs";
 
@@ -69,19 +69,19 @@ export const occultist = {
       foto: g("occultist-trial", "Fight di altar melawan Issith, Noum, dan Othrak", "The altar fight against Issith, Noum and Othrak", true),
     }),
     b("Pilihan pact sesudah menang", "The pacts you choose after winning",
-      "Tiap demon menawarkan dua kartu dan kamu mengambil satu. Tiap pact memberi kekuatan dengan harga, dan sesudahnya terlihat sebagai Bargain di daftar boon.", "Each demon offers two cards and you take one. Every pact gives power at a cost, and it then shows up as a Bargain in your boon list.", {
+      "Tiap demon menawarkan dua kartu dan kamu mengambil satu. Keenam kartu ini menguatkan skill Warlock-mu dengan sebuah harga. Ini bukan skill demon milik Occultist yang memakai Humanity.", "Each demon offers two cards and you take one. All six strengthen your Warlock skills at a cost. They are not the Occultist's demon skills that spend Humanity.", {
       butir: [
         ["The Fist After: sesudah Turn Loose, sebuah tinju memukul sampai 3 musuh untuk 6 damage, ditambah 3 per bayangan. Harganya: block-mu menahan 25% lebih sedikit.", "The Fist After: after Turn Loose, a fist hits up to 3 enemies for 6, plus 3 per shadow. The cost: your blocks stop 25% less."],
         ["Thrown by His Hand: tiap Dark Bolt ketiga memberi damage dua kali dan memecahkan Ward dulu. Harganya: max HP turun 10%.", "Thrown by His Hand: every third Dark Bolt deals double and breaks Ward first. The cost: 10% less max health."],
         ["Swallowed Blow: pukulan ke bayangan False Self menyembuhkan hero-nya 30% dari damage itu. Harganya: camp menyembuhkanmu 25% lebih sedikit.", "Swallowed Blow: hits on a False Self shadow heal its hero for 30% of the damage. The cost: camps heal you 25% less."],
         ["First Bite: bayangan dari The Long Dark menerima pukulan pertama untuk hero-nya. Harganya: kamu bergerak terakhir di ronde pertama tiap fight.", "First Bite: shadows from The Long Dark take the first hit meant for their hero. The cost: you act last in every first round."],
         ["It Guesses Wrong: tiap Chant of Malice mengalihkan satu serangan ke bayangan. Harganya: satu kartu boon di tiap pilihan tertutup.", "It Guesses Wrong: each Chant of Malice turns one attack onto the shadow. The cost: one boon card in each draft is face down."],
-        ["Say a Name: tiap turn, Chant of Ruin memukul satu musuh yang disebut namanya dua kali. Harganya: potion dan makanan menyembuhkanmu 30% lebih sedikit.", "Say a Name: each turn, Chant of Ruin hits one named enemy twice. The cost: potions and meals heal you 30% less."],
+        ["Say a Name: tiap turn, Chant of Ruin memukul dua kali satu musuh yang disebut namanya. Harganya: potion dan makanan menyembuhkanmu 30% lebih sedikit.", "Say a Name: each turn, Chant of Ruin hits one named enemy twice. The cost: potions and meals heal you 30% less."],
       ],
       foto: g("occultist-pacts", "Dua pact dari Othrak", "Othrak's two pacts", true),
     }),
     b("Peran dan gaya bermain", "Role and playstyle",
-      "Occultist adalah DPS. Ia mengejar satu pukulan besar, bukan menolong tim.", "The Occultist is a damage dealer. It goes for one huge hit, not for helping the team.", {
+      "Occultist terutama DPS, tapi ritualnya juga bisa mendukung tim.", "The Occultist is mainly a damage dealer, but its rituals can support the team too.", {
       butir: [
         ["Kamu punya dua cara bermain: menumbuhkan anggota tubuh ketiga demon untuk bertarung dari dekat, atau memulai ritual lambat yang memanggil mereka langsung.", "You have two ways to fight: grow the three devils' limbs and fight up close, or start slow rituals that call them up in person."],
         ["Kata seorang pemain, anggota tubuh itu untuk damage, sedangkan ritual biasanya untuk mendukung tim.", "One player says the limbs are for damage, while the rituals are usually support."],
@@ -123,7 +123,7 @@ export const occultist = {
       foto: g("occultist-splintered", "Kartu debuff Splintered", "The Splintered debuff card", 300),
     }),
     b("Skill tree yang sudah terlihat", "The skill tree so far",
-      "Tree ini milik satu pemain dengan 35 poin dan semua segel terbuka. Ini gambaran isi tree, bukan build yang sudah teruji.", "This tree belongs to one player with 35 points and every seal open. It shows what the tree holds, it is not a tested build.", {
+      "Tree ini milik satu pemain dengan 35 poin dan kesembilan oath. Ini gambaran isi tree, bukan build yang sudah teruji.", "This tree belongs to one player with 35 points and all nine oaths. It shows what the tree holds, it is not a tested build.", {
       butir: [
         ["Sisi kiri, Devilskin, menguatkan anggota tubuh demon. Keystone-nya Two Skins, dan pemain ini mengambilnya.", "The left side, Devilskin, strengthens the devils' limbs. Its keystone is Two Skins, which this player took."],
         ["Sisi kanan, Devilcaller, menguatkan ritual. Keystone-nya Congregation, yang tidak diambil di gambar ini.", "The right side, Devilcaller, strengthens the rituals. Its keystone is Congregation, which is not taken in this picture."],
@@ -164,7 +164,7 @@ export const occultist = {
       butir: [
         ["Kenapa Occultist tidak ada di daftar class? Karena ini subclass. Kamu harus membukanya lewat Warlock.", "Why is the Occultist not in the class list? Because it is a subclass. You unlock it through the Warlock."],
         ["Ujiannya di Grimwood atau Hollow? Di Hollow Below. Yang di Grimwood adalah ujian Visionary.", "Is the trial in Grimwood or the Hollow? In the Hollow Below. The one in Grimwood is the Visionary's trial."],
-        ["Occultist DPS atau support? DPS.", "Is the Occultist DPS or support? DPS."],
+        ["Occultist DPS atau support? Terutama DPS. Ritualnya bisa mendukung tim.", "Is the Occultist DPS or support? Mainly DPS. Its rituals can support the team."],
         ["Apakah Warlock-nya boleh di bawah level 25? Tidak. Kartu resminya meminta level 25.", "Can the Warlock be below level 25? No. The official card asks for level 25."],
       ],
     }),

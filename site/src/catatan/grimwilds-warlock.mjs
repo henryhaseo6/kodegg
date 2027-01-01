@@ -73,15 +73,18 @@ export const warlock = {
         ["Turn 2: Chant of Malice ke musuh yang mau dihabisi.", "Turn 2: Chant of Malice on the enemy you want dead."],
         ["Turn 3 dan seterusnya: Dark Bolt saja.", "Turn 3 and on: nothing but Dark Bolt."],
       ],
+      foto: [g("warlock-tree-malice-solo", "Skill tree pairocoolducks, 20 poin di Dread 20: cabang Malice, Ruin, dan Shouts", "pairocoolducks's skill tree, 20 points at Dread 20: the Malice, Ruin and Shouts branches", true), g("warlock-malice-notables", "Ketujuh node penting di tree itu", "The seven notables in that tree", 300)],
+    }),
+    b("Stat, boon, dan oath Malice solo", "Stats, boons and oaths for solo Malice",
+      "Kedua penulis sepakat soal lifesteal, tapi membagi stat dengan cara berbeda.", "Both authors agree on lifesteal but split their stats differently.", {
       butir: [
         ["Dapatkan lifesteal secepatnya. dk1O3 menyebut Drain Touch wajib, karena tanpa itu kamu cepat mati.", "Get lifesteal as early as you can. dk1O3 calls Drain Touch a must-have, because without it you die fast."],
-        ["Kedua penulis tidak memakai False Self. Bayangannya hilang sesudah satu pukulan dan cooldown-nya panjang.", "Neither author uses False Self. Its shadow is gone after one hit and the cooldown is long."],
-        ["Stat pairocoolducks: hanya Faith, 49 poin di akhir run. Untuk pemain lain disarankan tetap mengambil sedikit Con.", "pairocoolducks's stats: only Faith, 49 points by the end. Other players are still advised to take some Con."],
+        ["Kedua penulis tidak memakai False Self. Kata dk1O3, bayangannya hilang sesudah satu pukulan dan cooldown-nya panjang. pairocoolducks lebih memilih lifesteal.", "Neither author uses False Self. dk1O3 says the shadow is gone after one hit and the cooldown is long. pairocoolducks prefers lifesteal."],
+        ["Stat pairocoolducks: hanya Faith, sampai 49 Faith di level 20. Untuk pemain lain disarankan tetap mengambil sedikit Con.", "pairocoolducks's stats: only Faith, up to 49 Faith at level 20. Other players are still advised to take some Con."],
         ["Stat dk1O3: Con dulu, lalu 1:1 Con dan Faith.", "dk1O3's stats: Con first, then 1:1 Con and Faith."],
         ["Shrine oath: pairocoolducks biasanya memakai Oath of the Apothecary, dk1O3 menyarankan Oath of the Sun kalau kamu punya lifesteal.", "Shrine oath: pairocoolducks mainly takes Oath of the Apothecary, dk1O3 suggests Oath of the Sun once you have lifesteal."],
         ["Heirloom pairocoolducks: yang kedua, Knotted Cord, supaya Shout bisa mengisi mana.", "pairocoolducks's heirloom: the second one, Knotted Cord, so a Shout can refill mana."],
       ],
-      foto: [g("warlock-tree-malice-solo", "Skill tree pairocoolducks, 20 poin di Dread 20: cabang Malice, Ruin, dan Shouts", "pairocoolducks's skill tree, 20 points at Dread 20: the Malice, Ruin and Shouts branches", true), g("warlock-malice-notables", "Ketujuh node penting di tree itu", "The seven notables in that tree", 300)],
     }),
     b("Urutan skill di party", "Skill order in a party",
       "Untuk build chant. Tugasmu membuat semua orang memukul lebih keras.", "For the chant build. Your job is to make everyone hit harder.", {

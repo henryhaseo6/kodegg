@@ -15,7 +15,7 @@ export const gravewarden = {
       "Class-mu berubah otomatis dan level-nya tetap.", "Your class changes automatically and keeps its level.", {
       butir: [
         ["Rune untuk Oath dan heirloom Soulwarden dikembalikan. Skill point-mu juga bisa dibagi ulang.", "The Runes you spent on Soulwarden Oaths and heirlooms are refunded. You can spend your skill points again too."],
-        ["Jangan pakai pembagian stat lama, 2 Con untuk 1 Int. Knight sekarang tidak punya HP, jadi Con tidak membuat mereka lebih kuat.", "Don't reuse the old 2 Con to 1 Int split. Knights no longer have health, so Con does not make them tougher."],
+        ["Con tidak lagi membuat knight lebih kuat, karena mereka tidak punya HP. Build burst dan Black King di bawah tetap memakai 2 Con untuk 1 Int, tapi untuk HP-mu sendiri.", "Con no longer makes your knights tougher, because they have no health. The burst and Black King builds below still use 2 Con for every 1 Int, but for your own health."],
         ["Soul Chains, Soulforce, Ghostly Armament, dan Soul Imbue sudah tidak ada.", "Soul Chains, Soulforce, Ghostly Armament and Soul Imbue are gone."],
         ["Quest yang dulu khusus Soulwarden sekarang dihitung untuk Gravewarden.", "Quests locked to the Soulwarden now count for the Gravewarden."],
       ],
@@ -140,13 +140,17 @@ export const gravewarden = {
         ["Pakai Death Bargain, lalu jatuhkan pedang Black King dari tingkat tertinggi. Dua hal inilah yang paling penting.", "Use Death Bargain, then drop the Black King's sword from full height. These two things matter most."],
         ["Habisi musuh yang tersisa dengan burst.", "Clean up whatever is left with a burst."],
       ],
+      foto: g("gravewarden-tree-king", "Skill tree musictheloves dengan kesembilan oath", "musictheloves' skill tree with all nine oaths", true),
+    }),
+    b("Tree, oath, dan heirloom build Black King", "Tree, oaths and heirloom for the Black King build",
+      "Pilihan musictheloves untuk build di atas. Gear dan boon-nya ada di bagian Gear dan Boon.", "musictheloves' picks for the build above. The gear and boons are in the Gear and Boons sections.", {
       butir: [
+        ["Heirloom: Coffin Nail, supaya pukulan besar dan burst-nya selalu crit. Mourner's Bell tidak berguna di build ini, karena cuma menguatkan knight, bukan general.", "Heirloom: Coffin Nail, so the big hit and the bursts always crit. Mourner's Bell does nothing for this build, because it only strengthens knights, not generals."],
         ["Shrine oath: Oath of the Sun, untuk ward-nya.", "Shrine oath: Oath of the Sun, for its ward."],
         ["Tree-nya mengisi lima cabang: Court, Graves, Bursts, Bargains, dan Wayfarer, dengan keystone No Rest for the Dead.", "The tree fills five branches: Court, Graves, Bursts, Bargains and Wayfarer, with the No Rest for the Dead keystone."],
         ["Oath I sampai IX: Might, First Watch, Extra Bite, Ruin, Long Rope, Thick Walls, Handshake, Roster, dan Second Crown.", "Oaths I to IX: Might, First Watch, Extra Bite, Ruin, Long Rope, Thick Walls, Handshake, Roster and Second Crown."],
         ["Hati-hati dengan relic yang membuat Grave Union tidak memakai turn. Kata penulisnya, kadang general pergi sebelum sempat memukul.", "Be careful with the relic that lets Grave Union not use your turn. The author says it sometimes ends the general before he can strike."],
       ],
-      foto: g("gravewarden-tree-king", "Skill tree musictheloves dengan kesembilan oath", "musictheloves' skill tree with all nine oaths", true),
     }),
     b("Cara bertahan hidup sejak patch kedua", "Staying alive since the second patch",
       "Lifesteal dari knight sudah hilang. Heal dan ward-mu sekarang datang dari sini.", "Lifesteal through your knights is gone. Your healing and wards now come from these.", {
@@ -206,7 +210,7 @@ export const gravewarden = {
         ["Sesudah itu yang paling sering disebut: 2 Int untuk setiap 1 Con.", "After that, the split players name most is 2 Int for every 1 Con."],
         ["NAVlGATOR belakangan memakai kebalikannya, 2 Con untuk 1 Int, karena satu node mengubah 20% max HP menjadi damage burst tambahan.", "NAVlGATOR later runs the opposite, 2 Con for every 1 Int, because one node turns 20% of max health into extra burst damage."],
         ["musictheloves juga memakai 2 Con untuk 1 Int, berhenti di 15 sampai 20 Int, lalu semuanya Con. Di akhir run HP-nya sekitar 200.", "musictheloves also runs 2 Con for every 1 Int, stops at 15 to 20 Int, then puts everything into Con. That gives about 200 health by the end of a run."],
-        ["Sejak patch kedua, Int juga menguatkan heal Soul Pull, Soul Thread, dan Wisps. Kedua saran di atas ditulis sebelum itu.", "Since the second patch, Int also strengthens the heals of Soul Pull, Soul Thread and Wisps. Both splits above were written before that."],
+        ["Sejak patch kedua, Int juga menguatkan heal Soul Pull, Soul Thread, dan Wisps. Semua saran di atas ditulis sebelum itu.", "Since the second patch, Int also strengthens the heals of Soul Pull, Soul Thread and Wisps. All the splits above were written before that."],
         ["Lewati stat crit. Magic damage lebih berguna, kata seorang pemain.", "Skip crit stats. Magic damage is more useful, one player says."],
       ],
       foto: g("intelligence-passives", "Passive Intelligence di 15 dan 35 poin", "The Intelligence passives at 15 and 35 points", 374),
@@ -254,7 +258,7 @@ export const gravewarden = {
       butir: [
         ["Party: ajak Priest atau Paladin, dan siapa pun yang memberi Vulnerable sebelum Let It Fall. Satu tim berempat menamatkan Dread 45 dengan Gravewarden sebagai pemberi damage terbesar.", "Party: bring a Priest or Paladin, and anyone who applies Vulnerable before Let It Fall. One team of four cleared Dread 45 with the Gravewarden dealing the most damage."],
         ["Solo: seorang pemain menamatkan Dread 60 sendirian dalam 1 jam 38 menit, tanpa jatuh sekali pun. Dia memakai 15 Con, 30 Int, ras Kitsune, heirloom Mourner's Bell, Wisps, dan dua boon ward. Run itu dimulai sebelum patch kedua.", "Solo: one player cleared Dread 60 alone in 1 hour 38 minutes without falling once. They used 15 Con, 30 Int, the Kitsune race, the Mourner's Bell heirloom, Wisps and two ward boons. That run started before the second patch."],
-        ["Trik dari pemain yang sama: ganti knight di turn terakhirnya, supaya burst-nya keluar dengan kekuatan penuh.", "A trick from the same player: replace a knight on his last turn, so his burst goes off at full strength."],
+        ["Pemain itu bilang hampir tidak punya lifesteal di run tersebut, jadi hilangnya lifesteal dari knight di patch kedua tidak banyak mengubah caranya.", "The player says they had almost no lifesteal in that run, so losing lifesteal through knights in the second patch changes little for this approach."],
         ["Pukulan terbesar yang terlihat di Discord: 7.580 damage dari Let It Fall.", "The biggest hit shown on Discord: 7,580 damage from Let It Fall."],
       ],
       foto: [g("gravewarden-dread-60", "Hasil run solo itu: 49 turn, 82 musuh, 6 boss", "The result of that solo run: 49 turns, 82 enemies, 6 guardians", 290), g("gravewarden-dread-60-seal", "Segel Dread 60 dari run yang sama", "The Dread 60 seal from the same run", 290)],
