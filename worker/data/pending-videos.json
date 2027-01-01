@@ -72,6 +72,230 @@
     ]
   },
   {
+    "platform": "MOBILE",
+    "id": "gov",
+    "name": "Goddess of Victory: NIKKE",
+    "slug": "goddess-of-victory-nikke",
+    "players": 0,
+    "rank": 1000000000,
+    "newCodes": [
+      {
+        "code": "RebornintoLight",
+        "reward": "1 Recruit Voucher",
+        "date": "2027-01-01T01:16:22.067Z",
+        "firstSeenAt": "2027-01-01T01:22:29.155Z"
+      }
+    ],
+    "activeCount": 6,
+    "fetchedAt": "2027-01-01T02:01:21.445Z",
+    "kodeResmi": [],
+    "allCodes": [
+      "COUNTERS2027GIFT",
+      "EDEN2027GIFT",
+      "MATIS2027GIFT",
+      "GODDESS2027GIFT",
+      "DOROTHY2027GIFT",
+      "RebornintoLight"
+    ],
+    "displayCodes": [
+      {
+        "code": "RebornintoLight",
+        "reward": "1 Recruit Voucher",
+        "isNew": true
+      },
+      {
+        "code": "DOROTHY2027GIFT",
+        "reward": "Advanced Recruit Voucher ×2 · Growth Set (24H) ×1",
+        "isNew": false,
+        "endsAt": "2027-01-27T14:59:59.000Z"
+      },
+      {
+        "code": "GODDESS2027GIFT",
+        "reward": "Advanced Recruit Voucher ×2 · Code Manual Selection Box ×20 · Darling for a Day ×3",
+        "isNew": false,
+        "endsAt": "2027-01-27T14:59:59.000Z"
+      },
+      {
+        "code": "MATIS2027GIFT",
+        "reward": "Advanced Recruit Voucher ×2 · Skill Manual Box ×2",
+        "isNew": false,
+        "endsAt": "2027-01-27T14:59:59.000Z"
+      },
+      {
+        "code": "EDEN2027GIFT",
+        "reward": "Advanced Recruit Voucher ×2 · Ultra Boost Module ×50",
+        "isNew": false,
+        "endsAt": "2027-01-27T14:59:59.000Z"
+      },
+      {
+        "code": "COUNTERS2027GIFT",
+        "reward": "Advanced Recruit Voucher ×2 · Burst Manual Box ×2",
+        "isNew": false,
+        "endsAt": "2027-01-27T14:59:59.000Z"
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "RebornintoLight",
+        "reward": "1 Recruit Voucher",
+        "isNew": true
+      },
+      {
+        "code": "DOROTHY2027GIFT",
+        "reward": "Advanced Recruit Voucher ×2 · Growth Set (24H) ×1",
+        "isNew": false,
+        "endsAt": "2027-01-27T14:59:59.000Z"
+      },
+      {
+        "code": "GODDESS2027GIFT",
+        "reward": "Advanced Recruit Voucher ×2 · Code Manual Selection Box ×20 · Darling for a Day ×3",
+        "isNew": false,
+        "endsAt": "2027-01-27T14:59:59.000Z"
+      },
+      {
+        "code": "MATIS2027GIFT",
+        "reward": "Advanced Recruit Voucher ×2 · Skill Manual Box ×2",
+        "isNew": false,
+        "endsAt": "2027-01-27T14:59:59.000Z"
+      },
+      {
+        "code": "EDEN2027GIFT",
+        "reward": "Advanced Recruit Voucher ×2 · Ultra Boost Module ×50",
+        "isNew": false,
+        "endsAt": "2027-01-27T14:59:59.000Z"
+      },
+      {
+        "code": "COUNTERS2027GIFT",
+        "reward": "Advanced Recruit Voucher ×2 · Burst Manual Box ×2",
+        "isNew": false,
+        "endsAt": "2027-01-27T14:59:59.000Z"
+      }
+    ]
+  },
+  {
+    "platform": "ROBLOX",
+    "id": "thrift-off",
+    "name": "Thrift Off!",
+    "displayName": "Thrift Off!",
+    "slug": "thrift-off",
+    "players": 122801,
+    "redeemNote": null,
+    "alias": null,
+    "rank": 122801,
+    "newCodes": [
+      {
+        "code": "HAPPY2027",
+        "reward": "2,027 cash",
+        "sejak": "2027-01-01T00:00:21.794Z",
+        "endsAt": "2027-01-07T23:59:59Z",
+        "resmi": true,
+        "date": "2027-01-01T00:00:21.794Z"
+      },
+      {
+        "code": "GOLDENHOUR",
+        "reward": "a full gold party look (top, skirt + heels)",
+        "sejak": "2027-01-01T00:00:21.794Z",
+        "endsAt": "2027-01-07T23:59:59Z",
+        "resmi": true,
+        "date": "2027-01-01T00:00:21.794Z"
+      },
+      {
+        "code": "3WEEKS",
+        "reward": "strawberry cake bag + 1,000 cash",
+        "sejak": "2027-01-01T00:00:21.794Z",
+        "endsAt": "2027-01-07T23:59:59Z",
+        "resmi": true,
+        "date": "2027-01-01T00:00:21.794Z"
+      },
+      {
+        "code": "MIDNIGHT",
+        "reward": "1 free restock",
+        "sejak": "2027-01-01T00:00:21.794Z",
+        "endsAt": "2027-01-01T23:59:59Z",
+        "resmi": true,
+        "date": "2027-01-01T00:00:21.794Z"
+      }
+    ],
+    "activeCount": 5,
+    "fetchedAt": "2027-01-01T02:01:40.695Z",
+    "kodeResmi": [
+      "HAPPY2027",
+      "GOLDENHOUR",
+      "3WEEKS",
+      "MIDNIGHT",
+      "MERRYTHRIFT"
+    ],
+    "allCodes": [
+      "MERRYTHRIFT",
+      "HAPPY2027",
+      "GOLDENHOUR",
+      "3WEEKS",
+      "MIDNIGHT"
+    ],
+    "displayCodes": [
+      {
+        "code": "HAPPY2027",
+        "reward": "2,027 cash",
+        "isNew": true,
+        "endsAt": "2027-01-07T23:59:59Z"
+      },
+      {
+        "code": "GOLDENHOUR",
+        "reward": "a full gold party look (top, skirt + heels)",
+        "isNew": true,
+        "endsAt": "2027-01-07T23:59:59Z"
+      },
+      {
+        "code": "3WEEKS",
+        "reward": "strawberry cake bag + 1,000 cash",
+        "isNew": true,
+        "endsAt": "2027-01-07T23:59:59Z"
+      },
+      {
+        "code": "MIDNIGHT",
+        "reward": "1 free restock",
+        "isNew": true,
+        "endsAt": "2027-01-01T23:59:59Z"
+      },
+      {
+        "code": "MERRYTHRIFT",
+        "reward": "2000 cash and 4 exclusive pieces",
+        "isNew": false
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "HAPPY2027",
+        "reward": "2,027 cash",
+        "isNew": true,
+        "endsAt": "2027-01-07T23:59:59Z"
+      },
+      {
+        "code": "GOLDENHOUR",
+        "reward": "a full gold party look (top, skirt + heels)",
+        "isNew": true,
+        "endsAt": "2027-01-07T23:59:59Z"
+      },
+      {
+        "code": "3WEEKS",
+        "reward": "strawberry cake bag + 1,000 cash",
+        "isNew": true,
+        "endsAt": "2027-01-07T23:59:59Z"
+      },
+      {
+        "code": "MIDNIGHT",
+        "reward": "1 free restock",
+        "isNew": true,
+        "endsAt": "2027-01-01T23:59:59Z"
+      },
+      {
+        "code": "MERRYTHRIFT",
+        "reward": "2000 cash and 4 exclusive pieces",
+        "isNew": false
+      }
+    ]
+  },
+  {
     "platform": "ROBLOX",
     "id": "anime-expeditions",
     "name": "Anime Expeditions",
@@ -642,6 +866,67 @@
         "reward": "100 free rerolls",
         "isNew": true,
         "endsAt": "2027-01-07T21:59:59.000Z"
+      }
+    ]
+  },
+  {
+    "platform": "ROBLOX",
+    "id": "poem-panic",
+    "name": "Poem Panic!",
+    "displayName": "[💙] Poem Panic!",
+    "slug": "poem-panic",
+    "players": 2683,
+    "redeemNote": null,
+    "alias": null,
+    "rank": 2683,
+    "newCodes": [
+      {
+        "code": "DreamerDay",
+        "reward": "$150 and 2 hours of 2x Mastery",
+        "firstSeenAt": "2026-12-30T23:01:53.481Z",
+        "resmi": true,
+        "date": "2026-12-30T23:01:53.481Z"
+      },
+      {
+        "code": "15KLikes!!!",
+        "reward": "$100 and 1 hour of 2x Mastery",
+        "firstSeenAt": "2027-01-01T02:01:40.695Z",
+        "resmi": true,
+        "date": "2027-01-01T02:01:40.695Z"
+      }
+    ],
+    "activeCount": 2,
+    "fetchedAt": "2027-01-01T02:01:40.695Z",
+    "kodeResmi": [
+      "15KLikes!!!",
+      "DreamerDay"
+    ],
+    "allCodes": [
+      "15KLikes!!!",
+      "DreamerDay"
+    ],
+    "displayCodes": [
+      {
+        "code": "15KLikes!!!",
+        "reward": "$100 and 1 hour of 2x Mastery",
+        "isNew": true
+      },
+      {
+        "code": "DreamerDay",
+        "reward": "$150 and 2 hours of 2x Mastery",
+        "isNew": true
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "15KLikes!!!",
+        "reward": "$100 and 1 hour of 2x Mastery",
+        "isNew": true
+      },
+      {
+        "code": "DreamerDay",
+        "reward": "$150 and 2 hours of 2x Mastery",
+        "isNew": true
       }
     ]
   },
