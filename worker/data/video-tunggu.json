@@ -1439,10 +1439,66 @@
     }
    ]
   },
+  "mobile:kingshot": {
+   "nama": "Kingshot",
+   "slug": "kingshot",
+   "pemain": 0,
+   "jenis": "baru",
+   "sejak": "2027-01-01T00:51:30.983Z",
+   "kode": [
+    {
+     "code": "LUCKY27",
+     "reward": null,
+     "endsAt": "2027-01-04T23:59:59.000Z",
+     "baru": true,
+     "s": "59c4759b8c",
+     "bukti": {
+      "sumber": [
+       "Discord resmi"
+      ],
+      "resmi": [
+       {
+        "asal": "Kingshot #📱▏social_media_feed",
+        "waktu": "2027-01-01T00:27:32.752000+00:00",
+        "url": "https://discord.com/channels/1260478586188730398/1260536696110448690/1588346841400090748",
+        "teks": "…f reasons to smile in 202\nKingshot just posted a photo on Facebook!\nPost Message\n🎆 Happy New Year! \n\n✨Wishing you good company, new adventures, and plenty of reasons to smile in 2027!\n\n💕 Ready to unwrap your first Kingshot gift of the year?🙌\n\n🎁 Gift code: LUCKY27\n📅 Valid Until: January 04, 23:59 (UTC+0) \n🔗 Redeem Here: ks-giftcode.centurygame.com \n✨ All Available Codes: https://kingshotwiki.com/giftcodes/\n\n======⬇⬇⬇======\n🛒 Official Store: https://store.centurygames.com/kingshot?code=aacf49817d\n💬 Discord: https://…"
+       }
+      ]
+     }
+    },
+    {
+     "code": "FORTHEKINGDOM",
+     "reward": null,
+     "s": "761f4fb079",
+     "putusan": "ok"
+    },
+    {
+     "code": "KS27TGS",
+     "reward": null,
+     "s": "a5f1b36cf6",
+     "putusan": "ok"
+    },
+    {
+     "code": "VIP777",
+     "reward": "2x Gold Key, 2x Mythic Conquest Skill Book, 200x Diamonds, 2x Mythic Expedition Skill Manual",
+     "s": "417d53ee5a",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "code": "LUCKY27",
+     "game": "kingshot",
+     "gameName": "Kingshot",
+     "reward": "",
+     "endsAt": "2027-01-04T23:59:59.000Z"
+    }
+   ]
+  },
   "roblox:pixel-zombie-arena": {
    "nama": "Pixel Zombie Arena",
    "slug": "pixel-zombie-arena",
-   "pemain": 5957,
+   "pemain": 6037,
    "jenis": "baru",
    "sejak": "2027-01-01T00:34:27.703Z",
    "kode": [

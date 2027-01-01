@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T00:21:58.480Z",
+ "updatedAt": "2027-01-01T00:41:55.534Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -38,7 +38,7 @@
   "1584467313623699549": "1588262449948131383",
   "1584487925129805874": "1588346407218319363",
   "1584636479571886150": "1588240159605002372",
-  "1584951581517021235": "1588219554901786799",
+  "1584951581517021235": "1588353409394807048",
   "1585613661584494734": "1588311497732259973",
   "1585708586577952921": "1588249268123205804",
   "1586003492919709857": "1588139930901684319",
@@ -2039,21 +2039,6 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "## New codes for you to enjoy this Christmas! 🎁 **MERRYCHRISTMAS** - 100 SPINS + 15 MIN 2X LUCK **SNOWNOW **- 30 SPINS **ICEKINGANDSANTA** - 2X DROP - 3 HOURS **LOVEYALL** - 2X XP 20 MINUTES <@&1573915974573232249>",
-   "ai": true
-  },
-  {
-   "id": "1585860947849777255",
-   "waktu": "2026-12-25T03:22:10.441Z",
-   "game": "the-phone",
-   "platform": "roblox",
-   "server": "Zynapse Studio",
-   "url": "https://discord.com/channels/1531160030081191958/1569594057108226089/1585860178623078482",
-   "channelAsal": "Zynapse Studio #announcements",
-   "kode": [],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "800 of you <@&1569606566682828830> <@&1576472008894578768> !!!!",
    "ai": true
   },
   {
@@ -21848,6 +21833,45 @@
    ],
    "cuplikan": "@Updates Ping **Season 4: Wolf Moon is here!** 🐺🌕 • New Legendary class: the **Werewolf**. Fight as a human, then burst into a wolf! Level up its Mastery to unlock new wolf looks. It's the rarest prize in the Wolf Crate • New event: **Save the Sheep!** Guard the ranch from zomb",
    "ai": true
+  },
+  {
+   "id": "1588352947069259921",
+   "waktu": "2027-01-01T00:27:32.752000+00:00",
+   "game": "kingshot",
+   "platform": "mobile",
+   "server": "Kingshot",
+   "url": "https://discord.com/channels/1260478586188730398/1260536696110448690/1588346841400090748",
+   "channelAsal": "Kingshot #📱▏social_media_feed",
+   "kode": [
+    {
+     "code": "LUCKY27",
+     "reward": null,
+     "endsAt": "2027-01-04T23:59:59.000Z"
+    }
+   ],
+   "gambar": 1,
+   "kanal": "1584951581517021235",
+   "kandidat": [
+    {
+     "kode": "LUCKY27",
+     "status": "baru"
+    }
+   ],
+   "cuplikan": "@here Kingshot just posted a photo here: https://www.facebook.com/photo.php?fbid=122274132638333444&set=a.122128992728333444&type=3 ! 🎆 Happy New Year! ✨Wishing you good company, new adventures, and plenty of reasons to smile in 202 Kingshot just posted a photo on Facebook! Post",
+   "ai": true,
+   "gambarSejak": "2027-01-01T00:41:55.497Z"
+  },
+  {
+   "id": "1588353409394807048",
+   "waktu": "2027-01-01T00:29:22.979000+00:00",
+   "game": "gov",
+   "platform": "mobile",
+   "server": "NIKKE",
+   "url": "https://discord.com/channels/946719263866101821/946719766758973460/1588346216138154291",
+   "channelAsal": "NIKKE #game-news",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "https://twitter.com/NIKKE_en/status/2138787300008149440 【NIKKE Calendar】 Happy New Year, Commander! ✨ To kick off the new year, here's our first calendar of 2027, a gift just for you! 🎁 Just as a new future awaits the Ark and the Goddess Squad, may your journey ahead be filled w"
   }
  ]
 }
