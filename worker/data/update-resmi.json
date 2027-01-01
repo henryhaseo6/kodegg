@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T04:41:36.796Z",
+ "updatedAt": "2027-01-01T04:51:34.503Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -17333,6 +17333,34 @@
   ],
   "zzz": [
    {
+    "id": "1588418967519891516",
+    "waktu": "2027-01-01T04:13:18.034Z",
+    "url": "https://discord.com/channels/951972846152859699/972767979752275988/1588409760099737620",
+    "jenis": "update",
+    "judul": {
+     "id": "Version 3.4 Phase II",
+     "en": "Version 3.4 Phase II"
+    },
+    "isi": {
+     "id": "Phase II dari Version 3.4 sudah rilis. S-Rank Agent Kafka dan Alice serta S-Rank W-Engine Requiem Araneae dan Practiced Perfection tersedia di limited-time channels.",
+     "en": "Phase II of Version 3.4 is now live. S-Rank Agents Kafka and Alice, along with S-Rank W-Engines Requiem Araneae and Practiced Perfection, are available in the limited-time channels."
+    },
+    "rincian": {
+     "id": [
+      "Agent: Kafka (Electric - Anomaly) dan Alice (Physical - Anomaly)",
+      "W-Engine: Requiem Araneae (Anomaly) dan Practiced Perfection (Anomaly)",
+      "Check-in event: Surprises Are on the Way",
+      "Event terbatas: Snap! Tracking Hot Topics!"
+     ],
+     "en": [
+      "Agents: Kafka (Electric - Anomaly) and Alice (Physical - Anomaly)",
+      "W-Engines: Requiem Araneae (Anomaly) and Practiced Perfection (Anomaly)",
+      "Check-in event: Surprises Are on the Way",
+      "Limited-time event: Snap! Tracking Hot Topics!"
+     ]
+    }
+   },
+   {
     "id": "1587815786397962314",
     "waktu": "2026-12-30T12:18:10.273Z",
     "url": "https://discord.com/channels/951972846152859699/972767979752275988/1587807006062936257",
@@ -19431,7 +19459,9 @@
   "1588411350584135834": "3ace0170a973",
   "1588416438094274631": "a261203beb25",
   "1588415372602777754": "6bce27339bd3",
-  "1588416438706905263": "1472cf808ba6"
+  "1588416438706905263": "1472cf808ba6",
+  "1588418967519891516": "e8cda3183f57",
+  "1588417430324252783": "46faf2532107"
  },
  "grupPada": [
   "2026-12-31T10:18:31.856Z",
