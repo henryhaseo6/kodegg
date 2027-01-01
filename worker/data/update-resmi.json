@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T23:06:52.402Z",
+ "updatedAt": "2027-01-01T00:11:46.743Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -10046,6 +10046,43 @@
   ],
   "pixel-zombie-arena": [
    {
+    "id": "1588346407218319363",
+    "waktu": "2027-01-01T00:00:53.753Z",
+    "url": "https://discord.com/channels/1575633135474057227/1575638168730992710/1588346240381354017",
+    "jenis": "update",
+    "sampai": "2027-01-29",
+    "kode": [
+     "WEREWOLF"
+    ],
+    "judul": {
+     "id": "Season 4: Wolf Moon",
+     "en": "Season 4: Wolf Moon"
+    },
+    "isi": {
+     "id": "Class Legendary baru Werewolf dan event Save the Sheep hadir bersama 4 gun baru, 5 pet baru, dan Season Pass baru. Event Save the Sheep berlangsung sampai 29 Januari.",
+     "en": "The new Legendary class Werewolf and the Save the Sheep event arrive with 4 new guns, 5 new pets and a new Season Pass. Save the Sheep runs until 29 January."
+    },
+    "rincian": {
+     "id": [
+      "Werewolf: class Legendary baru, bertarung sebagai manusia lalu berubah jadi wolf; naikkan Mastery untuk membuka wolf look baru",
+      "Wolf Crate: Werewolf adalah hadiah paling langka di dalamnya",
+      "Save the Sheep: jaga ranch dari zombie wolf dan belanjakan Wool di event shop sampai 29 Januari",
+      "Map: Rooftops menjadi satu loop besar, Cargo Ship punya harbor, dan train menurunkan zombie di Subway",
+      "Konten baru: 4 gun baru, 5 pet baru, dan Season Pass baru",
+      "Clans: Cinder Dragon kembali dengan hadiah baru seperti Golden Dragon Skull"
+     ],
+     "en": [
+      "Werewolf: a new Legendary class, fight as a human then burst into a wolf; level up its Mastery to unlock new wolf looks",
+      "Wolf Crate: the Werewolf is the rarest prize inside",
+      "Save the Sheep: guard the ranch from zombie wolves and spend your Wool in the event shop until 29 January",
+      "Maps: Rooftops is one big loop, Cargo Ship has a harbor, and trains drop off zombies in Subway",
+      "New content: 4 new guns, 5 new pets and a new Season Pass",
+      "Clans: the Cinder Dragon is back with new rewards like a Golden Dragon Skull"
+     ]
+    },
+    "besar": true
+   },
+   {
     "id": "1587810788310130691",
     "waktu": "2026-12-30T12:32:44.361Z",
     "url": "https://discord.com/channels/1575633135474057227/1575638168730992710/1587810672253861889",
@@ -18890,7 +18927,8 @@
   "1588330995281562400": "746ee862c46e",
   "1588225234967626083": "d3b6c24e8816",
   "1588329819840888228": "55bdd3b1a7e0",
-  "1588331103524606804": "1f6fcba14f3b"
+  "1588331103524606804": "1f6fcba14f3b",
+  "1588346407218319363": "60e231a83533"
  },
  "grupPada": [
   "2026-12-31T10:18:31.856Z",

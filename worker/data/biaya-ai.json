@@ -175,7 +175,10 @@
    "update-codes:kode": 0.030484
   },
   "2027-01-01": {
-   "discord-cepat:kode": 0.008596
+   "discord-cepat:kode": 0.008596,
+   "discord-cepat:saring": 0.000184,
+   "discord-cepat:entri": 0.01777,
+   "discord-cepat:periksa": 0.00745
   }
  }
 }
