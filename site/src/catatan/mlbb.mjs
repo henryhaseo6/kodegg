@@ -179,7 +179,7 @@ export default {
       "Current hero win and ban rates, Dori's skills, patch 2.2.38 numbers, Friend Fest dates and Bang Bang Mode.",
     ),
   },
-  diperbarui: "2026-12-26T20:26:00Z",
+  diperbarui: "2027-01-01T15:25:00Z",
   gambarAtas: { src: "/assets/catatan/mlbb-atas.webp", besar: "/assets/catatan/mlbb-atas-1200.webp", lebar: 768, tinggi: 432 },
   gambarMilik: "Moonton",
   gambarAsal: t("dari Discord dan situs resminya", "comes from its official Discord and website"),
@@ -189,24 +189,9 @@ export default {
   ),
   mendatang: [
     {
-      sampai: "2026-12-31T00:00:00Z",
-      id: ["Battle Privileges sampai 30 Desember", "Pada 27 Desember kamu mendapat Double Star-raising Points dan Double Protection Points, masing-masing satu kali. Dari 28 sampai 30 Desember, semua hero dan 100 skin bisa dicoba gratis."],
-      en: ["Battle Privileges until 30 December", "On 27 December you get Double Star-raising Points and Double Protection Points, once each. From 28 to 30 December, all heroes and 100 skins are free to try."],
-    },
-    {
-      sampai: "2027-01-01T00:00:00Z",
-      id: ["Event Follow M8 sampai 31 Desember", "Tiap hari kamu membagikannya, kamu mendapat 10 Guess Coins. Sesudah membagikannya di 5 hari, ada 2 Banners of Morale."],
-      en: ["The M8 Follow event ends on 31 December", "Each day you share it, you get 10 Guess Coins. Once you have shared on 5 days, you get 2 Banners of Morale."],
-    },
-    {
       sampai: "2027-01-07T00:00:00Z",
       id: ["Bang Bang Mode Challenge sampai 6 Januari", "Mode Arcade 5v5 baru ini sudah dibuka. Misinya memberi hadiah dan Friend Coins, yang bisa ditukar dengan skin."],
       en: ["Bang Bang Mode Challenge ends on 6 January", "The new 5v5 Arcade mode is live. Its tasks give rewards and Friend Coins, which you can trade for a skin."],
-    },
-    {
-      sampai: "2027-01-01T00:00:00Z",
-      id: ["Overdrive menyusul 31 Desember", "Aturan kedua Mode Bang Bang, dengan Cooldown yang jauh lebih pendek."],
-      en: ["Overdrive follows on 31 December", "The second rule set for Bang Bang Mode, with much shorter cooldowns."],
     },
     {
       sampai: "2027-01-05T00:00:00Z",
@@ -220,8 +205,13 @@ export default {
     },
     {
       sampai: "2027-01-24T00:00:00Z",
-      id: ["M8 World Championship di Istanbul, 2 sampai 23 Januari", "Swiss Stage 3 sampai 10 Januari, Knockout Stage 14 sampai 19 Januari, dan Grand Finals 23 Januari. Event di dalam gamenya mulai 1 Januari, dan Level 45 M8 Pass memberi Alpha \"Nazar Sentinel\" gratis."],
-      en: ["The M8 World Championship in Istanbul, 2 to 23 January", "Swiss Stage 3 to 10 January, Knockout Stage 14 to 19 January, and Grand Finals on 23 January. The in-game events start on 1 January, and Level 45 of the M8 Pass gives Alpha \"Nazar Sentinel\" for free."],
+      id: ["M8 World Championship di Istanbul, 2 sampai 23 Januari", "Swiss Stage 3 sampai 10 Januari, Knockout Stage 14 sampai 19 Januari, dan Grand Finals 23 Januari."],
+      en: ["The M8 World Championship in Istanbul, 2 to 23 January", "Swiss Stage 3 to 10 January, Knockout Stage 14 to 19 January, and Grand Finals on 23 January."],
+    },
+    {
+      sampai: "2027-02-08T00:00:00Z",
+      id: ["M8 Pass sampai 7 Februari", "Naikkan level Pass-nya untuk hadiah gratis: skin SPECIAL Alpha \"Nazar Sentinel\" di Level 45, M8 Glory Avatar Border, dan M8 Glory Spawn Effect."],
+      en: ["The M8 Pass runs until 7 February", "Level up the Pass for free rewards: the SPECIAL skin Alpha \"Nazar Sentinel\" at Level 45, the M8 Glory Avatar Border and the M8 Glory Spawn Effect."],
     },
   ],
   ejaan: [],
