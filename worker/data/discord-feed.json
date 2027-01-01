@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T05:32:35.251Z",
+ "updatedAt": "2027-01-01T05:52:02.779Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -34,7 +34,7 @@
   "1583710403215630387": "1588424801977110662",
   "1583839939781599292": "1588250400103071879",
   "1584088213268594859": "1588201173624819847",
-  "1584114733475438642": "1588428545158549646",
+  "1584114733475438642": "1588432351048765491",
   "1584467313623699549": "1588262449948131383",
   "1584487925129805874": "1588415372602777754",
   "1584636479571886150": "1588378232355299471",
@@ -2204,34 +2204,6 @@
    "kandidat": [],
    "cuplikan": "Use code CHRISTMAS (active today only) for 500 coins. Thank you all for playing! We have really good updates on the way. Ragdoll Weekend League starts on Saturday 👀",
    "ai": true
-  },
-  {
-   "id": "1585961532909686886",
-   "waktu": "2026-12-25T10:04:55.186000+00:00",
-   "game": "nikki",
-   "platform": "mobile",
-   "server": "Infinity Nikki",
-   "url": "https://discord.com/channels/1245702850340978751/1248178957258330173/1585945469044133961",
-   "channelAsal": "Infinity Nikki #newsfeed",
-   "kode": [],
-   "kandidat": [],
-   "cuplikan": "The Version 3.0 theme song for Infinity Nikki, \"Cicia, Take the Stage!\" is now available! 🎵 Cicia, Take the Stage! Performed by Grace Kinstler What kind of story would the voice in your heart tell if it could become a melody? In Cicia, every voice is free to shine, and everyone "
-  },
-  {
-   "id": "1585961892902338581",
-   "waktu": "2026-12-25T10:01:04.583Z",
-   "game": "nikki",
-   "platform": "mobile",
-   "server": "Infinity Nikki",
-   "url": "https://discord.com/channels/1245702850340978751/1248178957258330173/1585960565690470401",
-   "channelAsal": "Infinity Nikki #newsfeed",
-   "kode": [],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "♾️ Whimsical Moments | What's in Nikki's Bag? 👜 Whether Nikki's strolling through Cicia City or exploring Ceremius, she's always got a few trusty items tucked into her bag! What might she be carrying? Everyday must-haves, little treasures, or perhaps something unexpected? 🎀 Wha",
-   "ai": true,
-   "dihapus": true
   },
   {
    "id": "1585962825719873608",
@@ -22131,11 +22103,11 @@
    "url": "https://discord.com/channels/1060059704925098054/1060071649870884885/1588421965750865930",
    "channelAsal": "Practical's Games #announcements",
    "kode": [],
+   "dihapus": true,
    "kanal": "1584114733475438642",
    "masuk": "forward",
    "kandidat": [],
-   "cuplikan": "Hi @everyone and happy New Years, we wanted to give you guys an update on what we're focusing on and what we have planned for Practical Basketball moving forward. **Content** We have several major content updates planned and want to give players more to look forward to outside of",
-   "ai": true
+   "cuplikan": ""
   },
   {
    "id": "1588422503804698876",
@@ -22375,6 +22347,118 @@
    ],
    "cuplikan": "<@&1579747315252592731> 🎉 We hit **20,000 likes**! New code: **`20KLIKES`** — 3 Lucky Spins 🔑 ACTIVE CODES **`ODINBROTHERS`** — $5,000 Cash • 2 Lucky Spins • 10 Class Spins • 1 Daily Spin *ends <t:1798916400:R>* **`UPDATE6-15MIN`** — $5,000 Cash • 3 Lucky Spins • 15 Class Spins",
    "ai": true
+  },
+  {
+   "id": "1588432211009347645",
+   "waktu": "2027-01-01T05:01:48.088Z",
+   "game": "practical-basketball",
+   "platform": "roblox",
+   "server": "Practical's Games",
+   "url": "https://discord.com/channels/1060059704925098054/1060071649870884885/1588421965750865930",
+   "channelAsal": "Practical's Games #announcements",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "Hi @everyone and happy New Years, we wanted to give you guys an update on what we're focusing on and what we have planned for Practical Basketball moving forward. **Content** We have several major content updates planned and want to give players more to look forward to outside of",
+   "ai": true
+  },
+  {
+   "id": "1588432235978035201",
+   "waktu": "2027-01-01T05:39:12.042Z",
+   "game": "practical-basketball",
+   "platform": "roblox",
+   "server": "Practical's Games",
+   "url": "https://discord.com/channels/1060059704925098054/1060071649870884885/1588431377575972980",
+   "channelAsal": "Practical's Games #announcements",
+   "kode": [
+    {
+     "code": "HAPPYNEWYEARS",
+     "reward": "15,000 coins",
+     "endsAt": null
+    },
+    {
+     "code": "PB2027",
+     "reward": "15,000 coins",
+     "endsAt": null
+    },
+    {
+     "code": "NEWYEARSDAY",
+     "reward": "25,000 coins",
+     "endsAt": null
+    }
+   ],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [
+    {
+     "kode": "HAPPYNEWYEARS",
+     "status": "baru"
+    },
+    {
+     "kode": "PB2027",
+     "status": "baru"
+    },
+    {
+     "kode": "NEWYEARSDAY",
+     "status": "baru"
+    }
+   ],
+   "cuplikan": "@everyone 🎇 🎆 🎉 Code:** HAPPYNEWYEARS** - 15,000 coins Code:** PB2027** - 15,000 coins Code:** NEWYEARSDAY** - 25,000 coins",
+   "ai": true
+  },
+  {
+   "id": "1588432326235529278",
+   "waktu": "2027-01-01T05:39:06.465Z",
+   "game": "e7",
+   "platform": "mobile",
+   "server": "Epic 7 Official Discord",
+   "url": "https://discord.com/channels/595385354908073984/1343814708133761053/1588431354184597575",
+   "channelAsal": null,
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "Heirs, **Epic7_Global** just posted a new Tweet! Take a look! <:ArkyHappy:763922921755508746> <https://twitter.com/Epic7_Global/status/2138832597728076027> ❤️ Happy New Year, Heirs! 🐑 Find more image resolutions below! 🔗 2027 New Year Illustration https://t.co/h3GYBivN54 https:",
+   "ai": true
+  },
+  {
+   "id": "1588432351048765491",
+   "waktu": "2027-01-01T05:39:06.802Z",
+   "game": "e7",
+   "platform": "mobile",
+   "server": "Epic 7 Official Discord",
+   "url": "https://discord.com/channels/595385354908073984/1343814708133761053/1588431355597824061",
+   "channelAsal": null,
+   "kode": [
+    {
+     "code": "HAPPY2027E7",
+     "reward": null,
+     "endsAt": "2027-03-31T23:59:59.000Z"
+    }
+   ],
+   "gambar": 1,
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [
+    {
+     "kode": "HAPPY2027E7",
+     "status": "aktif"
+    }
+   ],
+   "cuplikan": "Heirs, **Epic7_Global** just posted a new Tweet! Take a look! <:ArkyHappy:763922921755508746> <https://twitter.com/Epic7_Global/status/2138832618921849246> 📮 New Year’s greetings from 「Developer’s Express Mail」 have arrived! 🎉 We look forward to another year with you in 2027, H",
+   "ai": true,
+   "gambarSejak": "2027-01-01T05:52:02.734Z",
+   "ocr": {
+    "selesai": true,
+    "versi": 2,
+    "waktu": "2027-01-01T05:58:42.609Z",
+    "gambar": 1,
+    "jejak": [
+     "EipicTgivtir",
+     "Hello, Heirs."
+    ]
+   }
   }
  ]
 }

@@ -2465,9 +2465,9 @@
    "titip": [
     {
      "code": "DON2027classic",
-     "game": "afka",
-     "gameName": "AFK Arena",
      "reward": "",
+     "date": "2027-01-01T05:23:47.279Z",
+     "firstSeenAt": "2027-01-01T05:32:48.488Z",
      "endsAt": "2027-01-30T16:00:00.000Z"
     }
    ]
@@ -2524,17 +2524,138 @@
    "titip": [
     {
      "code": "DON2027companions",
-     "game": "afkac",
-     "gameName": "AFK Arena: Companions",
      "reward": "",
+     "date": "2027-01-01T05:23:47.279Z",
+     "firstSeenAt": "2027-01-01T05:32:48.488Z",
      "endsAt": "2027-01-30T16:00:00.000Z"
+    }
+   ]
+  },
+  "roblox:practical-basketball": {
+   "nama": "Practical Basketball",
+   "slug": "practical-basketball",
+   "pemain": 50898,
+   "jenis": "baru",
+   "sejak": "2027-01-01T05:57:37.140Z",
+   "kode": [
+    {
+     "code": "HAPPYNEWYEARS",
+     "reward": "15,000 coins",
+     "baru": true,
+     "resmi": true,
+     "s": "04424372ee",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "Practical's Games #announcements",
+        "waktu": "2027-01-01T05:39:12.042Z",
+        "url": "https://discord.com/channels/1060059704925098054/1060071649870884885/1588431377575972980",
+        "teks": "@everyone 🎇 🎆 🎉 \n\nCode:** HAPPYNEWYEARS** - 15,000 coins\nCode:** PB2027** - 15,000 coins\nCode:** NEWYEARSDAY** - 25,000 coins"
+       }
+      ]
+     }
+    },
+    {
+     "code": "PB2027",
+     "reward": "15,000 coins",
+     "baru": true,
+     "resmi": true,
+     "s": "65efda32c5",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "Practical's Games #announcements",
+        "waktu": "2027-01-01T05:39:12.042Z",
+        "url": "https://discord.com/channels/1060059704925098054/1060071649870884885/1588431377575972980",
+        "teks": "@everyone 🎇 🎆 🎉 \n\nCode:** HAPPYNEWYEARS** - 15,000 coins\nCode:** PB2027** - 15,000 coins\nCode:** NEWYEARSDAY** - 25,000 coins"
+       }
+      ]
+     }
+    },
+    {
+     "code": "NEWYEARSDAY",
+     "reward": "25,000 coins",
+     "baru": true,
+     "resmi": true,
+     "s": "7dd99b64f7",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "Practical's Games #announcements",
+        "waktu": "2027-01-01T05:39:12.042Z",
+        "url": "https://discord.com/channels/1060059704925098054/1060071649870884885/1588431377575972980",
+        "teks": "@everyone 🎇 🎆 🎉 \n\nCode:** HAPPYNEWYEARS** - 15,000 coins\nCode:** PB2027** - 15,000 coins\nCode:** NEWYEARSDAY** - 25,000 coins"
+       }
+      ]
+     }
+    },
+    {
+     "code": "PBXMAS2026",
+     "reward": null,
+     "resmi": true,
+     "s": "6a8b3cffbc",
+     "putusan": "ok"
+    },
+    {
+     "code": "XMAS2026",
+     "reward": "30,000 Coins, 100 Tickets, 2x Coins, Badges, Rep (5 Games Each)",
+     "resmi": true,
+     "s": "c7c8b5a123",
+     "putusan": "ok"
+    },
+    {
+     "code": "CHRISTMAS2026",
+     "reward": "15,000 Coins",
+     "resmi": true,
+     "s": "ccc5adc7a2",
+     "putusan": "ok"
+    },
+    {
+     "code": "XMASUPDATE",
+     "reward": "15,000 Coins",
+     "resmi": true,
+     "s": "10e0a45f75",
+     "putusan": "ok"
+    },
+    {
+     "code": "QUICKUPDATE",
+     "reward": "15,000 Coins",
+     "resmi": true,
+     "s": "79549e644d",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "code": "HAPPYNEWYEARS",
+     "reward": "15,000 coins",
+     "sejak": "2027-01-01T05:39:12.042Z",
+     "resmi": true,
+     "date": "2027-01-01T05:39:12.042Z"
+    },
+    {
+     "code": "PB2027",
+     "reward": "15,000 coins",
+     "sejak": "2027-01-01T05:39:12.042Z",
+     "resmi": true,
+     "date": "2027-01-01T05:39:12.042Z"
+    },
+    {
+     "code": "NEWYEARSDAY",
+     "reward": "25,000 coins",
+     "sejak": "2027-01-01T05:39:12.042Z",
+     "resmi": true,
+     "date": "2027-01-01T05:39:12.042Z"
     }
    ]
   },
   "roblox:survive-dr-doom": {
    "nama": "Survive Dr Doom",
    "slug": "survive-dr-doom",
-   "pemain": 2193,
+   "pemain": 2191,
    "jenis": "baru",
    "sejak": "2027-01-01T05:38:52.540Z",
    "kode": [
