@@ -145,7 +145,7 @@ test("halaman per class: alamat, judul, ringkasan, kartu, dan tautan antarhalama
       for (const l of ["id", "en"]) {
         assert.ok(k.ringkas[l].length <= 125, `${di} ${l}: ${k.ringkas[l].length} huruf`); // meta description bersama tanggalnya
         assert.ok(k.kartu[l].length <= 65, `${di} ${l}: ${k.kartu[l].length} huruf`);
-        for (const x of c.kelas.topik ? [k.judul, k.topik, ...k.fakta.flat()] : [k.topik, k.solo, k.party, k.ras, k.heirloom]) assert.ok(x[l].trim(), di);
+        for (const x of c.kelas.topik || k.judul ? [k.judul, k.topik, ...k.fakta.flat()] : [k.topik, k.solo, k.party, k.ras, k.heirloom]) assert.ok(x[l].trim(), di);
       }
       assert.deepEqual(isiKelas(a, "id").map((x) => x.j), isiKelas(a, "en").map((x) => x.j), di);
       assert.ok(isiKelas(a, "en").every((x) => !["isi-halaman", "player-guides", "main"].includes(x.j)), di);

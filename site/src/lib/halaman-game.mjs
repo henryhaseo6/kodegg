@@ -76,6 +76,8 @@ export const kelompokEvent = (c) => c.event.kelompok.map((k) => ({ ...k, bagian:
  * dan perubahan panduan dari bot; data halamannya ada di `kelas` bagian itu (src/catatan/grimwilds-kelas.mjs).
  */
 export const kelasGame = (c) => menurutSoal(c?.angka, "kelas");
+/** Halaman topik di game yang juga punya halaman per class (Grimwilds: Races). Kosong kalau semua halamannya memang per topik. */
+export const topikSamping = (c) => (c?.kelas?.topik ? [] : kelasGame(c).filter((a) => a.kelas.judul));
 export const JANGKAR_KELAS = "class-builds";
 /** Penanda bagian kartunya di Panduan. `c.kelas.topik: true` = halamannya per topik, bukan build per class (Build an AI). */
 export const jangkarKelas = (c) => (c.kelas?.topik ? "topic-guides" : JANGKAR_KELAS);

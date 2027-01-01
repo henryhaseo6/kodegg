@@ -6,6 +6,8 @@ import { bard } from "./grimwilds-bard.mjs";
 import { berserker } from "./grimwilds-berserker.mjs";
 import { brawler, devourer } from "./grimwilds-devourer.mjs";
 import { gravewarden } from "./grimwilds-gravewarden.mjs";
+import { ras } from "./grimwilds-halaman-ras.mjs";
+import { stat } from "./grimwilds-halaman-stat.mjs";
 import { mistwalker } from "./grimwilds-mistwalker.mjs";
 import { occultist } from "./grimwilds-occultist.mjs";
 import { paladin } from "./grimwilds-paladin.mjs";
@@ -183,7 +185,7 @@ export const kelas = [
     ringkas: t("Build Brawler: skill tree, stat, urutan skill, boon, gear, dan cara mengalahkan Ember Eater sendirian.", "The Brawler build: skill tree, stats, skill order, boons, gear and how to beat the Ember Eater alone."),
     solo: t("Paling enak berdua atau bertiga. Kalau tetap solo, tambah Con.", "Plays best in a group of two or three. If you go solo, add more Con."),
     party: t("Damage ke satu musuh. Lemah di pertarungan panjang dan lawan kelompok.", "Damage to a single enemy. Weak in long fights and against groups."),
-    ras: t("Hellsworn. Revenant untuk melawan Ember Eater sendirian.", "Hellsworn. Revenant for the solo fight against the Ember Eater."),
+    ras: t("Hellsworn. Revenant dulu disarankan untuk Ember Eater solo, sebelum kit-nya diganti.", "Hellsworn. Revenant was the pick for a solo Ember Eater before its kit changed."),
     heirloom: t("Loaded Wraps (level 10) supaya lebih mudah memberi Daze, Sparring Pads (level 18) untuk party.", "Loaded Wraps (level 10) to Daze more easily, Sparring Pads (level 18) for a party."),
   }),
   halaman("Devourer", devourer, {
@@ -196,4 +198,40 @@ export const kelas = [
     ras: t("Hellsworn kalau ada Priest atau tim besar, Kitsune atau Cerythian untuk solo dan berdua.", "Hellsworn with a Priest or a bigger team, Kitsune or Cerythian for solo and duo."),
     heirloom: t("Bellows Charm (level 10) atau Coven Ember (level 18), tergantung skill tree-mu.", "Bellows Charm (level 10) or Coven Ember (level 18), depending on your skill tree."),
   }),
+];
+
+/** Halaman topik di samping halaman class: punya `judul` dan `fakta`, tidak ikut tabel stat atau daftar class. */
+export const topik = [
+  {
+    ...ras, soal: "kelas",
+    kelas: {
+      slug: "races", nama: "Races", judul: t("Panduan Ras Grimwilds", "Grimwilds Race Guide"), gambar: "/assets/catatan/grimwilds/kelas-races.webp",
+      utama: { src: "/assets/catatan/grimwilds/atas-races.webp", lebar: 768, tinggi: 432, posisi: 50, ...t("Lambang Revenant di kartu rasnya", "The Revenant emblem on its race card") },
+      kartu: t("Peluang tiap ras, ras pilihan pemain, dan isi varian yang baru.", "The odds, the races players pick and what the new variants do."),
+      topik: t("Peluang & Varian", "Odds & Variants"),
+      ringkas: t("Peluang tiap ras, ras yang paling disarankan pemain, dan isi varian Dustwing, Masquerader, dan Revenant.", "The odds of every race, the races players recommend most, and the Dustwing, Masquerader and Revenant variants."),
+      fakta: [
+        [t("Bertahan", "Survival"), t("Kitsune", "Kitsune")],
+        [t("Damage", "Damage"), t("Hellsworn, terutama dengan healer", "Hellsworn, mostly with a healer")],
+        [t("Tank & support", "Tank & support"), t("Runeborn (Runemend atau Runeward), lalu Cerythian", "Runeborn (Runemend or Runeward), then Cerythian")],
+        [t("Ras baru", "New races"), t("Dustwing dan Masquerader, keduanya Epic", "Dustwing and Masquerader, both Epic")],
+      ],
+    },
+  },
+  {
+    ...stat, soal: "kelas",
+    kelas: {
+      slug: "stats", nama: "Stats", judul: t("Panduan Stat Grimwilds", "Grimwilds Stat Guide"), gambar: "/assets/catatan/grimwilds/kelas-stats.webp",
+      utama: { src: "/assets/catatan/grimwilds/atas-stats.webp", lebar: 768, tinggi: 432, posisi: 30, ...t("Serigala gaya baru, gambar resmi dari developer", "The new-style wolf, official developer art") },
+      kartu: t("Isi kelima stat, batas crit, dan poin untuk tiap class.", "What all five stats do, the crit caps and points per class."),
+      topik: t("Semua 16 Class", "All 16 Classes"),
+      ringkas: t("Isi kelima stat sesudah New Beginnings, passive di 15 dan 35 poin, batas crit, dan stat untuk 16 class.", "All five stats after New Beginnings, the passives at 15 and 35 points, crit caps and stats for 16 classes."),
+      fakta: [
+        [t("Class Str", "Str classes"), t("Warrior, Berserker, Brawler, Devourer", "Warrior, Berserker, Brawler, Devourer")],
+        [t("Class Dex", "Dex classes"), t("Ranger, Rogue, Mistwalker, Stormslinger", "Ranger, Rogue, Mistwalker, Stormslinger")],
+        [t("Class Int", "Int classes"), t("Wizard, Gravewarden, Bard, Visionary", "Wizard, Gravewarden, Bard, Visionary")],
+        [t("Class Faith", "Faith classes"), t("Priest, Warlock, Occultist, Paladin (bersama Con atau Str)", "Priest, Warlock, Occultist, Paladin (with Con or Str)")],
+      ],
+    },
+  },
 ];

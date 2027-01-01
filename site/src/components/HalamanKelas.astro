@@ -22,7 +22,7 @@ import RiwayatUbah from "./RiwayatUbah.astro";
 import TanggalBagian from "./TanggalBagian.astro";
 import TabGame from "./TabGame.astro";
 import "../styles/gamepage.css";
-import { isiKelas, jangkar, kelasGame, kelasPaths, menurutSoal, riwayatGame, subGame, subPaths } from "../lib/halaman-game.mjs";
+import { isiKelas, jangkar, kelasGame, kelasPaths, menurutSoal, riwayatGame, subGame, subPaths, topikSamping } from "../lib/halaman-game.mjs";
 import { catatanGame, tanggalGame } from "../lib/catatan.mjs";
 import { judulPas } from "../lib/judul.mjs";
 
@@ -52,7 +52,12 @@ const title = judulPas([`${h1}: ${k.topik[lang]} | KodeGG`, `${h1}: ${k.topik[la
 const desc = judulPas([`${k.ringkas[lang]} ${id ? "Diperbarui" : "Updated"} ${tgl(ubah, "long")}.`, k.ringkas[lang]], 160);
 
 // Tabel lain boleh ikut menautkan beberapa class (mis. "What changed in …"); tabel stat yang memuat semua class.
-const tabelStat = topik ? null : menurutSoal(c.angka, "panduan").find((a) => semua.every((k) => a.baris.some((b) => b.kelas === k.kelas.slug))), stat = tabelStat?.baris.find((b) => b.kelas === slug);
+// Topik di samping halaman class (Races) tidak punya stat, dan punya daftar kartunya sendiri.
+const samping = topikSamping(c), perClass = semua.filter((a) => !samping.includes(a)), daftarTopik = topik && !samping.length ? semua : samping;
+const lain = [[id ? "Topik lain" : "Other topics", daftarTopik], [topik ? (id ? "Build per class" : "Class builds") : id ? "Build class lain" : "Other class builds", topik && !samping.length ? [] : perClass]]
+  .map(([h, x]) => [h, x.filter((a) => a !== bagian)]).filter(([, x]) => x.length);
+if (!topik) lain.reverse();
+const tabelStat = topik ? null : menurutSoal(c.angka, "panduan").find((a) => perClass.every((k) => a.baris.some((b) => b.kelas === k.kelas.slug))), stat = tabelStat?.baris.find((b) => b.kelas === slug);
 const fakta = k.fakta ? k.fakta.map(([nama, x]) => [nama[lang], x]) : [["Solo", k.solo], ["Party", k.party], [id ? "Stat" : "Stats", stat], [id ? "Ras" : "Race", k.ras], ["Heirloom", k.heirloom]].filter(([, x]) => x);
 const asal = k.asal && semua.find((a) => a.kelas.nama === k.asal), turunan = semua.filter((a) => a.kelas.asal === k.nama);
 const dariPemain = (c.panduan?.daftar ?? []).filter((p) => (p.kelas ?? []).includes(slug));
@@ -116,10 +121,10 @@ const jsonLd = [
             <h2>{topik ? (id ? `Bagian lain di panduan ${N}` : `More in the ${N} guide`) : id ? "Berlaku untuk semua class" : "For every class"}</h2>
             <ul class="hk-daftar">{umum.map((x) => <li><a href={x.href}>{x.h}</a></li>)}</ul>
           </section>
-          {semua.length > 1 && <section>
-            <h2>{topik ? (id ? "Topik lain" : "Other topics") : id ? "Build class lain" : "Other class builds"}</h2>
-            <KartuKelas lang={lang} dasar={game.dasar} kelas={semua.filter((a) => a !== bagian)} />
-          </section>}
+          {lain.map(([h, x]) => <section>
+            <h2>{h}</h2>
+            <KartuKelas lang={lang} dasar={game.dasar} kelas={x} />
+          </section>)}
           <BolehSalin lang={lang} />
           <a class="hk-naik" href="#isi-halaman">{id ? "Daftar isi" : "Contents"}</a>
           </div>

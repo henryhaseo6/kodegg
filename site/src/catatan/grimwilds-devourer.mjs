@@ -504,6 +504,28 @@ export const brawler = {
       ],
     },
     {
+      nama: t("Build satu pukulan Haymaker, 31 Desember", "One-hit Haymaker build, 31 December"),
+      id: "O_Pinguim0 membagikan build ini tidak lama sesudah New Beginnings, jadi pengalamannya sebagian besar dari sebelum update. Screenshot-nya menunjukkan satu Haymaker sebesar 5.045 damage.",
+      en: "O_Pinguim0 shared this build shortly after New Beginnings, so most of the experience behind it is from before the update. The author's screenshot shows a single Haymaker for 5,045 damage.",
+      butir: {
+        id: [
+          "Stat: 3:1 Str dan Con di party, tergantung timnya. Solo 2:1, atau kebalikannya.",
+          "Boon Legendary: Champion dan Prizefighter.",
+          "Boon Rare: Tight Guard, Combo Breaker, dan Showboat. Drain Touch untuk bertahan, karena pukulan besar menyembuhkan banyak HP.",
+          "Corner Man dan Counter Rhythm membantu mengisi Momentum lebih cepat.",
+          "Gear: kejar crit chance. Penulisnya memakai set Alpha, Emerald Ring, dan helm dengan crit tertinggi. Armor-nya set Moonlit di akhir run.",
+        ],
+        en: [
+          "Stats: 3:1 Str and Con in a party, depending on the team. Solo 2:1, or the reverse.",
+          "Legendary boons: Champion and Prizefighter.",
+          "Rare boons: Tight Guard, Combo Breaker and Showboat. Drain Touch to survive, because big hits heal a lot of health.",
+          "Corner Man and Counter Rhythm help you build Momentum faster.",
+          "Gear: go for crit chance. The author wears the Alpha set, Emerald Rings and the helmet with the most crit. The armour is the Moonlit set late in a run.",
+        ],
+      },
+      foto: [g("brawler-tree-haymaker", "Skill tree O_Pinguim0, dengan 9 oath terisi", "O_Pinguim0's skill tree, with all 9 oaths sworn", true)],
+    },
+    {
       nama: t("Ras", "Race"),
       id: "Hellsworn paling disarankan. Sesudahnya Wyrmkin, Runeborn, Revenant, dan Felari. Untuk solo lawan Ember Eater, pakai Revenant.",
       en: "Hellsworn is the top pick. After that Wyrmkin, Runeborn, Revenant and Felari. For the solo fight against the Ember Eater, use Revenant.",

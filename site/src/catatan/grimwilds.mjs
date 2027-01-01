@@ -21,7 +21,7 @@
 // update itu, plus kartu resmi developer. Build kedua belas class lain lebih tua dari New Beginnings.
 import { kartuStat } from "./grimwilds-stat-baru.mjs";
 import { g } from "./grimwilds-gambar.mjs";
-import { kelas } from "./grimwilds-kelas.mjs";
+import { kelas, topik } from "./grimwilds-kelas.mjs";
 import { wyrmkin } from "./grimwilds-ras.mjs";
 import { berikutnya, istilah, rasPerClass, reroll, ujian } from "./grimwilds-umum.mjs";
 import { party, seal, vow } from "./grimwilds-vow.mjs";
@@ -40,9 +40,14 @@ export default {
       en: "Builds for 16 classes with skill trees, boons, gear and skill orders, including the Warlock, plus every subclass unlock.",
     },
   },
-  diperbarui: "2027-01-01T06:31:00Z",
+  diperbarui: "2027-01-01T06:52:00Z",
   // Penjelasan singkat untuk "Riwayat perubahan" di halamannya. `waktu` sama dengan `diperbarui` waktu editannya.
   revisi: [
+    { waktu: "2027-01-01T06:52:00Z", di: ["races"], id: "Ditambah: halaman Ras, dengan peluang tiap ras, kelima varian Dustwing, ketiga varian Masquerader, dan Revenant yang baru.", en: "Added: the Race page, with the odds of every race, all five Dustwing variants, the three Masquerader variants and the new Revenant." },
+    { waktu: "2027-01-01T06:52:00Z", di: ["stats"], id: "Ditambah: halaman Stat, dengan isi kelima stat, passive di 15 dan 35 poin, batas crit, dan pembagian poin untuk ke-16 class.", en: "Added: the Stat page, with what all five stats do, the passives at 15 and 35 points, the crit caps and how to split points on all 16 classes." },
+    { waktu: "2027-01-01T06:52:00Z", di: ["bard"], id: "Ditambah: build support penuh dari 1 Januari, dan laporan pemain soal memilih beberapa teman sekaligus.", en: "Added: a full support build from 1 January, and player reports about targeting several allies at once." },
+    { waktu: "2027-01-01T06:52:00Z", di: ["devourer"], id: "Dibetulkan: saran sesudah update adalah 35 Str dulu, baru Con, tanpa rasio tertentu.", en: "Corrected: the advice since the update is 35 Str first, then Con, without a set ratio." },
+    { waktu: "2027-01-01T06:52:00Z", di: ["brawler"], id: "Ditambah: build satu pukulan Haymaker dari 31 Desember. Dibetulkan: Revenant untuk Ember Eater solo adalah saran dari sebelum kit-nya diganti.", en: "Added: a one-hit Haymaker build from 31 December. Corrected: Revenant for a solo Ember Eater is advice from before its kit changed." },
     { waktu: "2027-01-01T06:31:00Z", di: ["panduan"], id: "Ditambah: halaman Warlock, Occultist, Visionary, dan Gravewarden, aturan stat baru, dan isi New Beginnings. Dibetulkan: kini ada delapan ujian subclass, Dread Ward cuma memotong Mark, Witchburn, dan Bleed jadi separuh, dan Barrow King sudah dihapus.", en: "Added: pages for the Warlock, Occultist, Visionary and Gravewarden, the new stat rules and what New Beginnings changed. Corrected: there are now eight subclass trials, Dread Ward only halves Marks, Witchburn and Bleed, and the Barrow King is gone." },
     { waktu: "2027-01-01T06:31:00Z", di: ["update"], id: "Ditambah: New Beginnings dan patch sesudahnya, dengan gear baru, kedua quest di Runekeeper, model monster, dan angka ketiga general Gravewarden.", en: "Added: New Beginnings and the patch after it, with new gear, the two Runekeeper quests, monster models and the numbers for all three Gravewarden generals." },
     { waktu: "2027-01-01T06:31:00Z", di: ["gravewarden"], id: "Halaman baru, menggantikan halaman Soulwarden. Build Soulwarden yang lama dibuang karena skill-nya sudah tidak ada.", en: "A new page that replaces the Soulwarden page. The old Soulwarden build is gone because its skills no longer exist." },
@@ -207,6 +212,7 @@ export default {
       ],
     },
     ...kelas,
+    ...topik,
     rasPerClass(kelas),
     {
       judul: { id: "Ras yang paling sering disarankan", en: "Most recommended races" },
@@ -339,6 +345,7 @@ export default {
       { nama: "Paladin Tank", kelas: ["paladin"], oleh: "Kyluvia", waktu: "2026-12", url: "https://discord.com/channels/1487106852025270385/1582281916361744384", id: "Paladin tank dengan Taunt dan heal", en: "a tank Paladin with Taunt and healing" },
       { nama: "Solo Brawler vs Ember Eater", kelas: ["brawler", "devourer"], oleh: "ashergaming11", waktu: "2026-12", url: "https://discord.com/channels/1487106852025270385/1585910478645891192", id: "cara membuka Devourer tanpa bantuan", en: "how to unlock the Devourer without help" },
       { nama: "Laced Turkish Kebab Devourer", kelas: ["devourer"], oleh: "R_ooya1", waktu: "2026-12", url: "https://discord.com/channels/1487106852025270385/1584903222256992348", id: "Devourer versi baru, dengan gambar skill tree tiap jalur", en: "the reworked Devourer, with skill tree pictures for each path" },
+      { nama: "Brawler nuke single target build", kelas: ["brawler"], oleh: "O_Pinguim0", waktu: "2026-12", url: "https://discord.com/channels/1487106852025270385/1588322006204551311", id: "Brawler dengan satu Haymaker besar", en: "a Brawler built around one big Haymaker" },
       { nama: "To All Brawler Mains", kelas: ["brawler"], oleh: "TheYgents", waktu: "2026-12", url: "https://discord.com/channels/1487106852025270385/1585137941179801651", id: "Brawler dengan urutan skill tree bernomor", en: "Brawler with a numbered skill tree order" },
       { nama: "For the Wanna Be Brawlers", kelas: ["brawler"], oleh: "ashergaming11", waktu: "2026-12", url: "https://discord.com/channels/1487106852025270385/1584852062791802880", id: "Brawler untuk pemula, sampai membuka Devourer", en: "Brawler for beginners, up to unlocking the Devourer" },
       { nama: "Ranger/Archer 103", kelas: ["ranger"], oleh: "Neqris", waktu: "2026-12", url: "https://discord.com/channels/1487106852025270385/1583378400507334756", id: "panduan Ranger paling lengkap, dari level awal sampai gear akhir", en: "the most complete Ranger guide, from early levels to end-game gear" },
@@ -347,6 +354,7 @@ export default {
       { nama: "Stormslinger Sustain DPS", kelas: ["stormslinger"], oleh: "BootTheSnoot", waktu: "2026-12", url: "https://discord.com/channels/1487106852025270385/1583196883067867157", id: "Stormslinger yang tahan lama, ditulis sesudah patch 16 Desember", en: "a durable Stormslinger, written after the 16 December patch" },
       { nama: "Solo Mistwalker", kelas: ["mistwalker"], oleh: "SlumpedGod", waktu: "2026-12", url: "https://discord.com/channels/1487106852025270385/1582939343775993966", id: "Mistwalker solo dengan block dan dodge tinggi", en: "solo Mistwalker built around block and dodge" },
       { nama: "Aurafarming Mistwalker", kelas: ["mistwalker"], oleh: "kzuda", waktu: "2026-12", url: "https://discord.com/channels/1487106852025270385/1582702704105496617", id: "Mistwalker dodge dan cara mengisi mist penuh di turn pertama", en: "dodge Mistwalker and how to fill your mist on turn one" },
+      { nama: "Full Support Bard build", kelas: ["bard"], oleh: "foxykid215", waktu: "2027-01", url: "https://discord.com/channels/1487106852025270385/1588353061645062396", id: "Bard support penuh sesudah New Beginnings", en: "a full support Bard after New Beginnings" },
       { nama: "Bard build", kelas: ["bard"], oleh: "ire7687", waktu: "2026-12", url: "https://discord.com/channels/1487106852025270385/1582567032652832818", id: "Bard support untuk party dengan Paladin", en: "support Bard for a party with a Paladin" },
       { nama: "DPS Priest", kelas: ["priest"], oleh: "otoerqotoroyo", waktu: "2026-12", url: "https://discord.com/channels/1487106852025270385/1582674624557228072", id: "Priest yang menyerang tapi tetap bisa menyembuhkan", en: "an attacking Priest that can still heal" },
       { nama: "Healing Priest", kelas: ["priest"], oleh: "girolon", waktu: "2026-12", url: "https://discord.com/channels/1487106852025270385/1577403650098073752", id: "Priest penyembuh, dengan urutan boon dan gear", en: "healing Priest with boon and gear order" },

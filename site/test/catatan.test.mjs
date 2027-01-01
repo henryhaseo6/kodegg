@@ -209,7 +209,9 @@ test("Grimwilds: angka di Panduan sama di dua bahasa, termasuk perubahan Christm
     u.rincian?.id.forEach((x, i) => assert.equal(n(x), n(u.rincian.en[i]), x));
   }
   // Satu bagian build per class, dan tiap build bilang apa yang berubah sesudah ditulis.
-  const build = c.angka.filter((t) => t.soal === "kelas");
+  const build = c.angka.filter((t) => t.soal === "kelas" && !t.kelas.judul), samping = c.angka.filter((t) => t.kelas?.judul);
+  assert.deepEqual(samping.map((t) => t.kelas.slug), ["races", "stats"]);
+  for (const t of samping) assert.ok(t.baris.length >= 10, t.kelas.slug);
   assert.deepEqual(build.map((t) => t.judul.en.split(" build")[0]), ["Warrior", "Rogue", "Mistwalker", "Berserker", "Paladin", "Ranger", "Stormslinger", "Wizard", "Gravewarden", "Priest", "Bard", "Visionary", "Warlock", "Occultist", "Brawler", "Devourer"]);
   // Keempat class dari New Beginnings ditulis sesudah update itu, jadi tidak punya bagian "Since the Christmas Update".
   const baru = ["gravewarden", "visionary", "warlock", "occultist"];
