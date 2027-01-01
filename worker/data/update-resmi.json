@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T00:11:46.743Z",
+ "updatedAt": "2027-01-01T00:11:31.399Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -1266,6 +1266,21 @@
    }
   ],
   "ant-evolution": [
+   {
+    "id": "1588344845087732611",
+    "waktu": "2026-12-31T23:55:21.089Z",
+    "url": "https://www.roblox.com/events/2690738157898564366",
+    "jenis": "event",
+    "sampai": "2027-01-04",
+    "judul": {
+     "id": "Admin abuse Tahun Baru dengan hitung mundur ke 2027",
+     "en": "New Year admin abuse with a countdown to 2027"
+    },
+    "isi": {
+     "id": "Acara hitung mundur ini menghadirkan admin abuse, fireworks, giveaways, dan luck. Battle pass season 2 hadir pada 4 Januari.",
+     "en": "The countdown brings admin abuse, fireworks, giveaways and luck. Battle pass season 2 drops on 4 January."
+    }
+   },
    {
     "id": "1585959078785341783",
     "waktu": "2026-12-25T09:55:10.077Z",
@@ -2791,6 +2806,22 @@
   ],
   "build-an-army": [
    {
+    "id": "1588342354002968757",
+    "waktu": "2026-12-31T23:45:27.168Z",
+    "url": "https://www.roblox.com/events/6740825360862151247",
+    "jenis": "event",
+    "sampai": "2027-01-01",
+    "selesai": "2027-01-01T02:00:27.168Z",
+    "judul": {
+     "id": "New Year's Ball Drop: hadiah untuk satu server tiap dua jam",
+     "en": "New Year's Ball Drop: server-wide rewards every two hours"
+    },
+    "isi": {
+     "id": "Bola jatuh setiap dua jam dan membawa hadiah acak untuk seluruh server. Event ini hanya berlangsung untuk waktu terbatas.",
+     "en": "The ball drops every two hours, bringing random rewards for the entire server. The event runs for a limited time only."
+    }
+   },
+   {
     "id": "1586005614361075916",
     "waktu": "2026-12-25T13:00:05.023Z",
     "url": "https://www.roblox.com/events/3596443238491357758",
@@ -3290,6 +3321,22 @@
    }
   ],
   "club-roblox": [
+   {
+    "id": "1588343498343418626",
+    "waktu": "2026-12-31T23:50:00.000Z",
+    "url": "https://www.roblox.com/events/4456318734321189445",
+    "jenis": "event",
+    "sampai": "2027-01-02",
+    "selesai": "2027-01-02T08:05:00.000Z",
+    "judul": {
+     "id": "New Year Fireworks di Town plaza menyambut 2027",
+     "en": "New Year Fireworks at the Town plaza welcome 2027"
+    },
+    "isi": {
+     "id": "Mulai tengah malam UTC saat masuk 2027, pertunjukan diulang tiap jam; yang terakhir 2 Januari pukul 08:00 UTC. 2027 Firework dan 2027 Mega Firework hanya dijual selama pertunjukan.",
+     "en": "Starting at midnight UTC as 2027 begins, the show repeats every hour, with the last on 2 January at 08:00 UTC. 2027 Firework and 2027 Mega Firework are sold only during shows."
+    }
+   },
    {
     "id": "1585899896832248834",
     "waktu": "2026-12-25T06:00:00.000Z",
@@ -10078,6 +10125,39 @@
       "Maps: Rooftops is one big loop, Cargo Ship has a harbor, and trains drop off zombies in Subway",
       "New content: 4 new guns, 5 new pets and a new Season Pass",
       "Clans: the Cinder Dragon is back with new rewards like a Golden Dragon Skull"
+     ]
+    },
+    "besar": true
+   },
+   {
+    "id": "1588346014925589519",
+    "waktu": "2027-01-01T00:00:00.000Z",
+    "url": "https://www.roblox.com/events/5727266511989637773",
+    "jenis": "update",
+    "judul": {
+     "id": "Season 4 Wolf Moon",
+     "en": "Season 4 Wolf Moon"
+    },
+    "isi": {
+     "id": "Season 4 berjalan 28 hari dengan class Legendary baru Werewolf dan mode solo baru Save the Sheep. Ada juga Wolf Crate, Wolf Star Egg, dan Season Pass 40 tier.",
+     "en": "Season 4 runs for 28 days with a new Legendary class, Werewolf, and a new solo mode, Save the Sheep. It also adds the Wolf Crate, the Wolf Star Egg and a 40-tier Season Pass."
+    },
+    "rincian": {
+     "id": [
+      "Werewolf: class Legendary baru, berburu sebagai manusia lalu berubah jadi werewolf dengan health lebih banyak; bisa dicoba di Class Trial dan jadi hadiah paling langka di Wolf Crates",
+      "Save the Sheep: mode solo side-scrolling baru, pilih card baru tiap run dan kumpulkan Wool untuk event shop",
+      "Save the Sheep: Hard dibuka 8 Januari, Nightmare dibuka 15 Januari",
+      "Wolf Crate: 4 gun baru, termasuk Fleece Shotgun dan Silver Bullet",
+      "Wolf Star Egg: 5 pet baru, yaitu Fluffy Lamb, Black Sheep, Border Collie, Lucky Ram, dan Alpha Wolf",
+      "Season Pass: 40 tier dengan shepherd outfit, Wolf Star Eggs, dan lainnya"
+     ],
+     "en": [
+      "Werewolf: a new Legendary class that hunts as a human, then transforms into a werewolf with more health; try it in a Class Trial, and it is the rarest prize in Wolf Crates",
+      "Save the Sheep: a new solo side-scrolling mode, pick new cards every run and earn Wool for the event shop",
+      "Save the Sheep: Hard opens 8 January and Nightmare opens 15 January",
+      "Wolf Crate: 4 new guns, including the Fleece Shotgun and the Silver Bullet",
+      "Wolf Star Egg: 5 new pets, Fluffy Lamb, Black Sheep, Border Collie, Lucky Ram and Alpha Wolf",
+      "Season Pass: 40 tiers with a shepherd outfit, Wolf Star Eggs and more"
      ]
     },
     "besar": true
@@ -18928,7 +19008,12 @@
   "1588225234967626083": "d3b6c24e8816",
   "1588329819840888228": "55bdd3b1a7e0",
   "1588331103524606804": "1f6fcba14f3b",
-  "1588346407218319363": "60e231a83533"
+  "1588346407218319363": "60e231a83533",
+  "1588346028871766284": "8a4fd4756479",
+  "1588342354002968757": "70f23d7f313d",
+  "1588344845087732611": "b8540a8b8b7a",
+  "1588343498343418626": "56a7e329dfa4",
+  "1588346014925589519": "40f1ed889bfa"
  },
  "grupPada": [
   "2026-12-31T10:18:31.856Z",
