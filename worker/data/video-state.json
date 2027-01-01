@@ -1,8 +1,7 @@
 {
  "date": "2027-01-01",
- "todayCount": 50,
+ "todayCount": 51,
  "posted": {
-  "anime-crusaders:NIGHTFALL": true,
   "anime-crusaders:HASHIRAS": true,
   "anime-crusaders:FIRSTLIGHT": true,
   "anime-dimensions:CHRISTMASPART1": true,
@@ -4001,9 +4000,18 @@
   "r1999:5yrbrf9": true,
   "r1999:1999gift": true,
   "r1999:gachagaming1999": true,
-  "half-punch:HAPPYNEWYEAR2027": true
+  "half-punch:HAPPYNEWYEAR2027": true,
+  "jujutsu-civilization:UPDATE3!": true
  },
  "log": [
+  {
+   "at": "2027-01-01T16:33:09.908Z",
+   "game": "jujutsu-civilization",
+   "name": "Jujutsu Civilization",
+   "videoId": "yr2mZZ689rE",
+   "title": "Jujutsu Civilization Codes (January 2027) 🎁 New Codes — Updated January 1, 2027 | KodeGG",
+   "mode": "upload"
+  },
   {
    "at": "2027-01-01T13:21:33.617Z",
    "game": "half-punch",
@@ -6397,14 +6405,6 @@
    "name": "Genshin Impact",
    "videoId": "yrr6wDWx4-M",
    "title": "Genshin Impact Codes (December 2026) 🎁 Kode Terbaru Update 28 Desember 2026 — KodeGG",
-   "mode": "upload"
-  },
-  {
-   "at": "2026-12-28T08:07:43.122Z",
-   "game": "hi3",
-   "name": "Honkai Impact 3rd",
-   "videoId": "ecyfNhNmVYY",
-   "title": "Honkai Impact 3rd Codes (December 2026) 🎁 Kode Terbaru Update 28 Desember 2026 — KodeGG",
    "mode": "upload"
   }
  ],

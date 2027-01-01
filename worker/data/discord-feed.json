@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T15:01:08.486Z",
+ "updatedAt": "2027-01-01T16:01:08.237Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -33,8 +33,8 @@
   "1583708059933614231": "1588506001341161484",
   "1583710403215630387": "1588521182154596473",
   "1583839939781599292": "1588250400103071879",
-  "1584088213268594859": "1588201173624819847",
-  "1584114733475438642": "1588556290819621034",
+  "1584088213268594859": "1588576024218701887",
+  "1584114733475438642": "1588587289435578400",
   "1584467313623699549": "1588530647071326421",
   "1584487925129805874": "1588415372602777754",
   "1584636479571886150": "1588552454226710743",
@@ -2503,37 +2503,6 @@
    "ai": true
   },
   {
-   "id": "1586067256004321483",
-   "waktu": "2026-12-25T17:04:18.982Z",
-   "game": "ability-craft",
-   "platform": "roblox",
-   "server": "Ability Craft",
-   "url": "https://discord.com/channels/1574625832016678944/1579629444715515935/1586067077519642871",
-   "channelAsal": "Ability Craft #server-announcements",
-   "kode": [],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "<@&1579718513826865232> I should point something out regarding the Moderator Application here clearly: # DO NOT USE AI IN YOUR MODERATOR APPLICATION!!! We know whether it's AI or not, and doing so will leave you staff blacklisted. Heck, we've already found one that was made by AI",
-   "ai": true
-  },
-  {
-   "id": "1586074771177865429",
-   "waktu": "2026-12-25T17:30:16.991Z",
-   "game": "mlbb",
-   "platform": "mobile",
-   "server": "Mobile Legends: Bang Bang",
-   "url": "https://discord.com/channels/342452785658331137/499431303482179584/1586073612283019374",
-   "channelAsal": "Mobile Legends: Bang Bang #official-news",
-   "kode": [],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "The January StarLight exclusive skin - Lukas \"Wildfang Reckoner\" will be available on 01/01! The exclusive Trail Effect and Sacred Statue will also make their debut! Tap the video to check out more about StarLight Membership! https://youtu.be/xkrWnw4v9L0 <:b9:853296952643944652> ",
-   "ai": true,
-   "dihapus": true
-  },
-  {
    "id": "1586075908673114183",
    "waktu": "2026-12-25T17:28:49.081Z",
    "game": "volleyballlegends",
@@ -2575,21 +2544,6 @@
    "ai": true
   },
   {
-   "id": "1586081705909813290",
-   "waktu": "2026-12-25T17:48:32.304Z",
-   "game": "toilet-tower-defense",
-   "platform": "roblox",
-   "server": "Toilet Tower Defense",
-   "url": "https://discord.com/channels/1130182472924147854/1130183265513394176/1586078206358851769",
-   "channelAsal": "Toilet Tower Defense #announcements",
-   "kode": [],
-   "dihapus": true,
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": ""
-  },
-  {
    "id": "1586081770309160961",
    "waktu": "2026-12-25T18:02:06.328Z",
    "game": "volleyballlegends",
@@ -2628,21 +2582,6 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "# NEW CODES UPDATE_101 = 5 Lucky Style Spins MERRY_CHRISTMAS = 5 Lucky Style Spins LEAD_FEET_IS_BACK = 5 Lucky Ability Spins SPINS_TEST_CODE = 5 Normal Style Spins PLEASE_GIMME_AKARI = 3 Lucky Style Spins",
-   "ai": true
-  },
-  {
-   "id": "1586086161536000082",
-   "waktu": "2026-12-25T18:19:39.786Z",
-   "game": "voxel-wars",
-   "platform": "roblox",
-   "server": "Voxel Wars",
-   "url": "https://discord.com/channels/1568452897853677630/1568453075440635954/1586086039146201250",
-   "channelAsal": "Voxel Wars #announcements",
-   "kode": [],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "Merry Christmas everyone! 🎄 A new Voxel Wars update just dropped, live now! ❄️ **What's new:** - New map: Brinewell - New ocean wave system - New weapon class: Carbines, with five guns: ZK-205, QL-192, BC-10, SW-553 and MC-68 - New jet: VF-18, a two seater attack jet - A Battle ",
    "ai": true
   },
   {
@@ -22805,7 +22744,8 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "@here There is a new post on Facebook: https://www.facebook.com/photo.php?fbid=1177758878201576&set=a.244977714813035&type=3 Happy New Year, Chiefs! 🎆 Your January calendar is here—save it and kick off 2027 with WOS! 📅✨ == Happy New Year, Chiefs! 🎆 Your January calendar is her",
-   "ai": true
+   "ai": true,
+   "dihapus": true
   },
   {
    "id": "1588556290819621034",
@@ -22841,6 +22781,63 @@
      "267"
     ]
    }
+  },
+  {
+   "id": "1588576024218701887",
+   "waktu": "2027-01-01T15:13:58.489000+00:00",
+   "game": "wos",
+   "platform": "mobile",
+   "server": "Whiteout Survival",
+   "url": "https://discord.com/channels/973157270554804264/973163367118282802/1588551862418669641",
+   "channelAsal": "Whiteout Survival #📱social_media_feed",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "@here There is a new post on Facebook: https://www.facebook.com/photo.php?fbid=1177758878201576&set=a.244977714813035&type=3 Happy New Year, Chiefs! 🎆 Your January calendar is here—save it and kick off 2027 with WOS! 📅✨ == Happy New Year, Chiefs! 🎆 Your January calendar is her"
+  },
+  {
+   "id": "1588587143113084959",
+   "waktu": "2027-01-01T15:57:36.604Z",
+   "game": "skibidi-tower-defense",
+   "platform": "roblox",
+   "server": "Skibidi Tower Defense",
+   "url": "https://discord.com/channels/1178626048821313586/1178627714748522536/1588587005389049966",
+   "channelAsal": "Skibidi Tower Defense #announcements",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "@everyone SEE YOU <t:1798826400:R> | <t:1798826400:t>",
+   "ai": true
+  },
+  {
+   "id": "1588587261883060287",
+   "waktu": "2027-01-01T15:57:41.953Z",
+   "game": "skibidi-tower-defense",
+   "platform": "roblox",
+   "server": "Skibidi Tower Defense",
+   "url": "https://discord.com/channels/1178626048821313586/1178627714748522536/1588587027824250900",
+   "channelAsal": "Skibidi Tower Defense #announcements",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "https://www.roblox.com/events/9219515394109342480",
+   "ai": true
+  },
+  {
+   "id": "1588587289435578400",
+   "waktu": "2027-01-01T15:57:58.131Z",
+   "game": "skibidi-tower-defense",
+   "platform": "roblox",
+   "server": "Skibidi Tower Defense",
+   "url": "https://discord.com/channels/1178626048821313586/1178627714748522536/1588587095679832105",
+   "channelAsal": "Skibidi Tower Defense #announcements",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "HUGE QOL COMING TODAY!",
+   "ai": true
   }
  ]
 }

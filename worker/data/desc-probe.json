@@ -23030,7 +23030,7 @@
   "celebrations": {
    "tulis": "celebrations",
    "pertama": 1785997647571,
-   "terakhir": "2026-12-26",
+   "terakhir": "2027-01-01",
    "awal": true
   },
   "increasing": {
@@ -50664,6 +50664,26 @@
   "collars": {
    "tulis": "collars",
    "pertama": 1797955487092,
+   "terakhir": "2027-01-01"
+  },
+  "meerkat": {
+   "tulis": "Meerkat",
+   "pertama": 1798819566574,
+   "terakhir": "2027-01-01"
+  },
+  "claw": {
+   "tulis": "Claw",
+   "pertama": 1798819566574,
+   "terakhir": "2027-01-01"
+  },
+  "swipe": {
+   "tulis": "Swipe",
+   "pertama": 1798819566574,
+   "terakhir": "2027-01-01"
+  },
+  "chambers": {
+   "tulis": "chambers",
+   "pertama": 1798819566574,
    "terakhir": "2027-01-01"
   }
  },
@@ -100085,6 +100105,11 @@
    "tulis": "shinies",
    "pertama": 1798359392361,
    "terakhir": "2026-12-27"
+  },
+  "celebrations": {
+   "tulis": "celebrations",
+   "pertama": 1798819566574,
+   "terakhir": "2027-01-01"
   }
  },
  "green-peak": {
@@ -100315,7 +100340,7 @@
   "celebrations": {
    "tulis": "celebrations",
    "pertama": 1794143123442,
-   "terakhir": "2026-12-26"
+   "terakhir": "2027-01-01"
   },
   "countries": {
    "tulis": "countries",
