@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-02T04:22:06.131Z",
+ "updatedAt": "2027-01-02T04:32:19.846Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -10388,6 +10388,20 @@
    }
   ],
   "nikki": [
+   {
+    "id": "1588775255592144917",
+    "waktu": "2027-01-02T04:21:22.917Z",
+    "url": "https://discord.com/channels/1245702850340978751/1248178957258330173/1588774181712035993",
+    "jenis": "update",
+    "judul": {
+     "id": "Outfit Nighttime Encore membawa ability Starlit Duet",
+     "en": "Nighttime Encore outfit brings the Starlit Duet ability"
+    },
+    "isi": {
+     "id": "Melengkapi outfit ini membuka ability Starlit Duet. Dalam state Twinlight, Revelry Soundfield: Starlight memberi hadiah tambahan saat mengumpulkan di open world, sedangkan Revelry Soundfield: Nightshadow saat memurnikan Esselings.",
+     "en": "Completing the outfit unlocks the Starlit Duet ability. In the Twinlight state, Revelry Soundfield: Starlight grants an extra reward when collecting in the open world, while Revelry Soundfield: Nightshadow does so when purifying Esselings."
+    }
+   },
    {
     "id": "1588411732471054477",
     "waktu": "2027-01-01T04:13:15.184Z",
@@ -20955,7 +20969,10 @@
   "1588771559449825341": "f24a60b9e1a8",
   "1588771781941010504": "9391a6580b62",
   "1588771810076524678": "99154a7b637b",
-  "1588771746411188287": "c4c176c64b18"
+  "1588771746411188287": "c4c176c64b18",
+  "1588775286814547989": "c05d9327260e",
+  "1588775255592144917": "51704bf27990",
+  "1588775340245909557": "02d40a17b6c6"
  },
  "grupPada": [
   "2027-01-01T11:07:11.545Z",
