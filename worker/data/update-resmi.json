@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-02T14:31:38.856Z",
+ "updatedAt": "2027-01-02T14:42:11.940Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -9599,6 +9599,23 @@
     }
    }
   ],
+  "mighty-omega": [
+   {
+    "id": "1588929037093576705",
+    "waktu": "2027-01-02T14:28:43.186Z",
+    "url": "https://discord.com/channels/717443910598656121/828041876766195742/1588927023278198878",
+    "jenis": "jadwal",
+    "sampai": "2027-01-03",
+    "judul": {
+     "id": "Hari terakhir unban wave dan stat transfer",
+     "en": "Last day for unban wave and stat transfer"
+    },
+    "isi": {
+     "id": "Tiket untuk unban wave dan stat transfer yang dikirim sesudah 3 Januari 2027 tidak akan diterima dan langsung ditutup.",
+     "en": "Tickets for the unban wave and stat transfer sent after 3 January 2027 will not be accepted and will be closed right away."
+    }
+   }
+  ],
   "military-tycoon": [
    {
     "id": "1587863042275555694",
@@ -9692,6 +9709,32 @@
    }
   ],
   "mlbb": [
+   {
+    "id": "1588928908043096164",
+    "waktu": "2027-01-02T14:30:04.665Z",
+    "url": "https://discord.com/channels/342452785658331137/499431303482179584/1588927365025767634",
+    "jenis": "update",
+    "judul": {
+     "id": "Skin juara M7 dan M7 Champion Skin Pass",
+     "en": "M7 champion skins and the M7 Champion Skin Pass"
+    },
+    "isi": {
+     "id": "M7 Champion Skin Pass dengan Lapu-Lapu \"Aurora Gaming PH\" sudah tersedia, begitu juga Grock \"Colossus of Light\", skin M7 Champion FMVP Exclusive.",
+     "en": "The M7 Champion Skin Pass with Lapu-Lapu \"Aurora Gaming PH\" is now available, and so is Grock \"Colossus of Light\", the M7 Champion FMVP Exclusive skin."
+    },
+    "rincian": {
+     "id": [
+      "Shining Pass: berisi M7 Champion Skin Lapu-Lapu \"Aurora Gaming PH\", exclusive Avatar Border, exclusive Battle Emote, dan Guess Coins",
+      "Aurora Pass: berisi Recall Effect, Spawn Effect, Elimination Effect, dan Crystal of Aurora",
+      "Grock \"Colossus of Light\": skin M7 Champion FMVP Exclusive yang kini sudah tersedia"
+     ],
+     "en": [
+      "Shining Pass: includes the M7 Champion Skin Lapu-Lapu \"Aurora Gaming PH\", an exclusive Avatar Border, an exclusive Battle Emote, and Guess Coins",
+      "Aurora Pass: also includes a Recall Effect, Spawn Effect, Elimination Effect, and Crystal of Aurora",
+      "Grock \"Colossus of Light\": the M7 Champion FMVP Exclusive skin, now available"
+     ]
+    }
+   },
    {
     "id": "1588549268904476772",
     "waktu": "2027-01-01T12:30:10.346Z",
@@ -21864,7 +21907,11 @@
   "1588921961613273862": "5d2e9370d3da",
   "1588923388137701407": "02d1e2cf5f6b",
   "1588924236003549247": "c3eadb32b6f7",
-  "1588926148065362057": "863411877ac0"
+  "1588926148065362057": "863411877ac0",
+  "1588928769534722331": "1030874c1eeb",
+  "1588929037093576705": "0ba60fba5151",
+  "1588928908043096164": "219222afcb19",
+  "1588928937529180244": "cc4563cbbafd"
  },
  "grupPada": [
   "2027-01-02T11:59:50.926Z",
