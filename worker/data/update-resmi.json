@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-02T04:42:01.954Z",
+ "updatedAt": "2027-01-02T04:52:00.870Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -10391,7 +10391,7 @@
    {
     "id": "1588776933678653562",
     "waktu": "2027-01-02T04:30:22.877Z",
-    "url": "https://discord.com/channels/1245702850340978751/1248178957258330173/1588776446468423831",
+    "url": "https://discord.com/channels/1245702850340978751/1248178957258330173/1588778963269062746",
     "jenis": "update",
     "sampai": "2027-01-27",
     "judul": {
@@ -10400,20 +10400,22 @@
     },
     "isi": {
      "id": "Outfit Colorful Heart (Main Attribute: Fresh) membuka ability Starlight Strike: Whimsicality dan tersedia lewat Resonance \"Ride the Rhythm\" sampai 27 Januari 2027 pukul 12:49 (UTC-7).",
-     "en": "The Colorful Heart outfit (Main Attribute: Fresh) unlocks the ability Starlight Strike: Whimsicality and is available through the \"Ride the Rhythm\" Resonance until 27 January 2027, 12:49 (UTC-7)."
+     "en": "The Colorful Heart outfit (Main Attribute: Fresh) unlocks the ability Starlight Strike: Whimsicality and is available through the Resonance \"Ride the Rhythm\" until 27 January 2027 at 12:49 (UTC-7)."
     },
     "rincian": {
      "id": [
       "Waktu: mulai setelah update Version 3.1 pada 5 Januari 2027 dan berakhir 27 Januari 2027 pukul 12:49 (UTC-7)",
       "Evolusi: Colorful Heart bisa dievolusi menjadi Colorful Heart: Reverie, dan setelah glow up penuh menjadi Colorful Heart: Resolve",
+      "Ability: lengkapi outfit untuk membuka Starlight Strike: Whimsicality, Nikki memanggil punching bag lalu melancarkan rentetan pukulan",
       "Resonance: pakai Rhythm Exclusive Revelation Gems, Limited-Time Revelation Crystals, atau Revelation Crystals di \"Ride the Rhythm\"",
       "Jaminan: setiap 10 Resonance pasti dapat satu piece 4-star atau lebih"
      ],
      "en": [
-      "Timing: starts after the Version 3.1 update on 5 January 2027 and ends 27 January 2027, 12:49 (UTC-7)",
-      "Evolution: Colorful Heart can be evolved into Colorful Heart: Reverie, and into Colorful Heart: Resolve after a full glow up",
-      "Resonance: use Rhythm Exclusive Revelation Gems, Limited-Time Revelation Crystals or Revelation Crystals in \"Ride the Rhythm\"",
-      "Guarantee: every 10 Resonances guarantees one 4-star or higher piece"
+      "Timing: starts after the Version 3.1 update on 5 January 2027 and ends 27 January 2027 at 12:49 (UTC-7)",
+      "Evolution: Colorful Heart can be evolved into Colorful Heart: Reverie, and fully glowed up into Colorful Heart: Resolve",
+      "Ability: complete the outfit to unlock Starlight Strike: Whimsicality, where Nikki summons a punching bag and unleashes a flurry of punches",
+      "Resonance: use Rhythm Exclusive Revelation Gems, Limited-Time Revelation Crystals, or Revelation Crystals in \"Ride the Rhythm\"",
+      "Guarantee: every 10 Resonance guarantees one piece of 4-star or higher"
      ]
     }
    },
@@ -21009,7 +21011,8 @@
   "1588778397562048602": "51704bf27990",
   "1588778284877881388": "c05d9327260e",
   "1588777103862796372": "f97c6e678799",
-  "1588776933678653562": "c673ba64ce31"
+  "1588776933678653562": "c673ba64ce31",
+  "1588781616132661359": "71591deeb6f8"
  },
  "grupPada": [
   "2027-01-01T11:07:11.545Z",
