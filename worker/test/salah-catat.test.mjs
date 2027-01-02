@@ -68,6 +68,18 @@ test("tulisan tombol \"Copy\" yang ikut tersalin: dibuang kalau kode aslinya dik
   assert.deepEqual(buangSalahCatat([{ game: "x", code: "ACopy" }, { game: "x", code: "A" }]).map((c) => c.code), ["A"]);
 });
 
+test("label \"NEW\" yang ikut tersimpan di Roblox Den: dibuang dari kodenya, ejaan asli yang berakhiran NEW tetap", () => {
+  const den = (code, lain = {}) => ({ game: "drag-an-egg", code, source: "Roblox Den", sources: ["Roblox Den"], ...lain });
+  const d = [den("CHRONOREX NEW", { firstSeenAt: "2027-01-02T05:02:16.888Z" }), den("2MIL NEW"), den("COSMETICSNEW"), den("NEW"), den("WORLD2 NEW"), den("BRAND NEW", { sources: ["RoCodes.gg", "Roblox Den"] })];
+  const bersih = buangSalahCatat(d, [den("world2")]);
+  assert.deepEqual(bersih.map((c) => c.code), ["CHRONOREX", "2MIL", "COSMETICSNEW", "NEW", "BRAND NEW"]);
+  assert.equal(bersih[0].firstSeenAt, "2027-01-02T05:02:16.888Z");
+  // Entri lama dan yang baru ditarik bertemu di ejaan yang sama.
+  assert.deepEqual(buangSalahCatat([den("CHRONOREX NEW"), den("CHRONOREX")]).map((c) => c.code), ["CHRONOREX"]);
+  // Tanpa keterangan sumber: tak disentuh.
+  assert.deepEqual(buangSalahCatat([{ game: "x", code: "A NEW" }]).map((c) => c.code), ["A NEW"]);
+});
+
 test("Mobile Legends: hadiah milik Adventure dikosongkan tanpa membuang kodenya, dan kode AFK Journey yang nyasar dibuang", () => {
   const h = "1000 Diamonds and ten Miracle Summon Scrolls";
   const d = [{ game: "mlbb", code: "se237hey1", reward: h }, { game: "mlbb", code: "ada", reward: "100 Diamonds" }, { game: "lain", code: "x", reward: h }, { game: "mlbb", code: "E8BESLBQZLZUD" }, { game: "afkj", code: "E8BESLBQZLZUD" }];
