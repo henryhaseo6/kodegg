@@ -59,6 +59,18 @@ jobs:
           cache: npm
           cache-dependency-path: site/package-lock.json
 
+      # Kartu pratinjau tautan (1.500 gambar, ±210 MB) dari build sebelumnya. Yang bahannya tak berubah dipakai
+      # ulang oleh gen-og.mjs; simpanan hilang atau gagal diambil = semuanya digambar lagi, situs tetap benar.
+      - name: Ambil kartu pratinjau yang tersimpan
+        continue-on-error: true
+        uses: actions/cache/restore@v5
+        with:
+          path: |
+            site/public/assets/og/roblox
+            site/.og-sidik.json
+          key: kartu-og-${{ runner.os }}-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: kartu-og-${{ runner.os }}-
+
       # Pengumuman Discord dari menit-menit terakhir ikut tayang walau belum di-commit bot.
       - name: Baca feed Discord resmi
         env:
@@ -68,6 +80,7 @@ jobs:
 
       # Sama dengan perintah build Cloudflare: tarik kode/katalog/berita/event, lalu Astro.
       - name: Bangun situs
+        id: bangun
         env:
           KODEGG_PROXY: ${{ vars.KODEGG_PROXY || secrets.KODEGG_PROXY }}
           KODEGG_PROXY_KEY: ${{ secrets.KODEGG_PROXY_KEY }}
@@ -117,6 +130,18 @@ jobs:
       - name: Pastikan sudah tampil di kodegg.com
         if: steps.unggah.outputs.terunggah == '1' && env.CABANG == 'main'
         run: bash .github/skrip/tunggu-deploy.sh "$SHA" 18 10 || echo "::warning::unggahan selesai tapi build-id situs belum berubah"
+
+      # Disimpan sesudah situs tampil supaya tak menunda kode baru, dan hanya bila yang digambar sudah menumpuk:
+      # satu dua kartu lebih cepat digambar lagi daripada menyimpan ulang semuanya.
+      - name: Simpan kartu pratinjau untuk build berikutnya
+        if: env.CABANG == 'main' && steps.bangun.outputs.og_digambar >= 20
+        continue-on-error: true
+        uses: actions/cache/save@v5
+        with:
+          path: |
+            site/public/assets/og/roblox
+            site/.og-sidik.json
+          key: kartu-og-${{ runner.os }}-${{ github.run_id }}-${{ github.run_attempt }}
 
       # Catatan, halaman Update & Panduan, dan kode resmi yang dimasukkan dari Discord tak lewat jalur "kode baru"
       # (push-notify.yml), jadi dulu Bing tak pernah dikabari. Tak pernah menggagalkan deploy.

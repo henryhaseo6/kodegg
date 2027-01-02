@@ -1,34 +1,34 @@
 // Orkestrasi build produksi — lintas-platform (Windows lokal & Linux Cloudflare).
 //
-// 1. Tarik kode terbaru → worker/data/codes.json. Bila SEMUA sumber gagal
-//    (worker exit != 0), JANGAN gagalkan build — pakai codes.json terakhir yang
-//    ter-commit, biar deploy tetap jalan dengan data terakhir yang diketahui.
-// 2. Install deps situs & build SSG.
+// 1. Tarik data terbaru (kode, katalog, berita, event) dan pasang dependensi situs, semuanya
+//    berbarengan (2 Jan 2027: 30 → ±10 detik). Aman karena tiap penarik hanya membaca dan menulis
+//    berkasnya sendiri di worker/data/. Bila satu penarik gagal, build TIDAK gagal — situs memakai
+//    data terakhir yang ter-commit, biar deploy tetap jalan.
+// 2. Build SSG.
 
-import { execSync } from "node:child_process";
+import { execSync, spawn } from "node:child_process";
 
-const run = (cmd, opts = {}) => execSync(cmd, { stdio: "inherit", ...opts });
+/** Keluaran dikumpulkan lalu dicetak utuh saat selesai, supaya log yang berbarengan tak bercampur. */
+function jalan(cmd, opts = {}) {
+  return new Promise((selesai, gagal) => {
+    const mulai = Date.now(), p = spawn(cmd, { shell: true, stdio: ["ignore", "pipe", "pipe"], ...opts }), keluar = [];
+    for (const s of [p.stdout, p.stderr]) s.on("data", (d) => keluar.push(d));
+    p.on("error", gagal);
+    p.on("close", (kode) => {
+      console.log(`\n> ${cmd} (${((Date.now() - mulai) / 1000).toFixed(1)} dtk)\n${Buffer.concat(keluar)}`);
+      kode === 0 ? selesai() : gagal(new Error(`${cmd} keluar dengan kode ${kode}`));
+    });
+  });
+}
+const tarik = (nama, berkas, data) =>
+  jalan(`node worker/${berkas}`).catch(() => console.warn(`\n⚠ worker ${nama} gagal — lanjut build dengan ${data} terakhir.\n`));
 
-try {
-  run("node worker/fetch-codes.mjs");
-} catch {
-  console.warn("\n⚠ worker kode gagal — lanjut build dengan codes.json terakhir.\n");
-}
-try {
-  run("node worker/fetch-catalog.mjs");
-} catch {
-  console.warn("\n⚠ worker katalog gagal — lanjut build dengan games.json terakhir.\n");
-}
-try {
-  run("node worker/fetch-news.mjs");
-} catch {
-  console.warn("\n⚠ worker berita gagal — lanjut build dengan news.json terakhir.\n");
-}
-try {
-  run("node worker/fetch-events.mjs");
-} catch {
-  console.warn("\n⚠ worker event gagal — lanjut build dengan events.json terakhir.\n");
-}
+await Promise.all([
+  jalan("npm install", { cwd: "site" }), // gagal = build berhenti
+  tarik("kode", "fetch-codes.mjs", "codes.json"),
+  tarik("katalog", "fetch-catalog.mjs", "games.json"),
+  tarik("berita", "fetch-news.mjs", "news.json"),
+  tarik("event", "fetch-events.mjs", "events.json"),
+]);
 
-run("npm install", { cwd: "site" });
-run("npm run build", { cwd: "site" });
+execSync("npm run build", { cwd: "site", stdio: "inherit" });
