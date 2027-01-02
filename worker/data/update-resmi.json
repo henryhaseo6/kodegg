@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-02T02:11:55.036Z",
+ "updatedAt": "2027-01-02T02:21:39.100Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -8235,6 +8235,32 @@
    }
   ],
   "kingshot": [
+   {
+    "id": "1588742755671089334",
+    "waktu": "2027-01-02T02:00:52.405Z",
+    "url": "https://discord.com/channels/1260478586188730398/1260536696110448690/1588738821581971467",
+    "jenis": "update",
+    "judul": {
+     "id": "Kingdom Progress Optimization 13 Januari",
+     "en": "Kingdom Progress Optimization, 13 January"
+    },
+    "isi": {
+     "id": "Pada 13 Januari 2027 (UTC), progres Kingdoms 1936~1993 disamakan dengan Kingdoms 1994~2050. Ini bukan Kingdom Merger.",
+     "en": "On 13 January 2027 (UTC), the progression of Kingdoms 1936~1993 will be aligned with Kingdoms 1994~2050. This is not a Kingdom Merger."
+    },
+    "rincian": {
+     "id": [
+      "Tujuan: kingdom di progres yang sama mengikuti event dan konten berikutnya dengan tempo yang sama",
+      "Neighboring Kingdom Leaderboards: Kingdoms 1936~2050 masuk ke satu neighboring kingdom group",
+      "Calendar: sebagian event yang sudah tampil bisa disesuaikan dengan jadwal progres baru, jadi cek event yang tersedia di dalam game setelah optimisasi selesai"
+     ],
+     "en": [
+      "Purpose: kingdoms at the same progression take part in later events and gameplay content at a unified pace",
+      "Neighboring Kingdom Leaderboards: Kingdoms 1936~2050 will be grouped into the same neighboring kingdom group",
+      "Calendar: some events already shown may be adjusted to the new progress schedule, so check the events available in the game after the optimization is completed"
+     ]
+    }
+   },
    {
     "id": "1588169325800464416",
     "waktu": "2026-12-31T12:02:37.385Z",
@@ -20790,7 +20816,8 @@
   "1588723661882310190": "f40abbf4ffde",
   "1588735040333383565": "155deab23c09",
   "1588741069343031348": "1d4c330078dd",
-  "1588739391977816139": "16f2da2934eb"
+  "1588739391977816139": "16f2da2934eb",
+  "1588742755671089334": "e5e7f2d20464"
  },
  "grupPada": [
   "2027-01-01T11:07:11.545Z",
