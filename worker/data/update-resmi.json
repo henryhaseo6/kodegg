@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-02T07:06:50.770Z",
+ "updatedAt": "2027-01-02T08:07:15.981Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -5814,6 +5814,36 @@
   ],
   "fbi-raid-defense": [
    {
+    "id": "1588816860874203277",
+    "waktu": "2027-01-02T07:10:58.422Z",
+    "url": "https://www.roblox.com/events/9077975418897826443",
+    "jenis": "update",
+    "judul": {
+     "id": "8 star wave baru dengan attack helicopter dan Jetpack agents",
+     "en": "New 8 star wave with an attack helicopter and Jetpack agents"
+    },
+    "isi": {
+     "id": "Wave tersulit dari FBI sejauh ini hadir lewat 8 star wave. Tambahannya mencakup attack helicopter baru dan Jetpack agents.",
+     "en": "The 8 star wave is the FBI's hardest wave yet. The additions include a new attack helicopter and Jetpack agents."
+    }
+   },
+   {
+    "id": "1588816724324448044",
+    "waktu": "2027-01-02T07:10:25.866Z",
+    "url": "https://www.roblox.com/events/3825824674208678537",
+    "jenis": "event",
+    "sampai": "2027-01-16",
+    "selesai": "2027-01-16T02:00:25.866Z",
+    "judul": {
+     "id": "2027 New Years Event membawa reward eksklusif terbatas",
+     "en": "2027 New Years Event brings limited time exclusive rewards"
+    },
+    "isi": {
+     "id": "Ada reward eksklusif baru dengan waktu terbatas untuk merayakan tahun baru.",
+     "en": "New exclusive rewards are available for a limited time to celebrate the new year."
+    }
+   },
+   {
     "id": "1585854709745892741",
     "waktu": "2026-12-25T03:00:26.559Z",
     "url": "https://www.roblox.com/events/6704075446987915936",
@@ -9515,6 +9545,22 @@
       "M6-exclusive skin: returning for a limited time",
       "Eudora \"Lightning's Advent\": new ELITE skin"
      ]
+    }
+   }
+  ],
+  "mogwarts": [
+   {
+    "id": "1588678352817444906",
+    "waktu": "2027-01-01T22:00:35.528Z",
+    "url": "https://www.roblox.com/events/613112172060476173",
+    "jenis": "update",
+    "judul": {
+     "id": "Update 6 Rise of the Rune Dragon: Rune Dragon dan map baru",
+     "en": "Update 6 Rise of the Rune Dragon: Rune Dragon and a new map"
+    },
+    "isi": {
+     "id": "Rune Dragon memberi 3x Mog Coins dan 2.5x training. Ada aura baru dan yang dirombak (Blood Moon, Neon Rush, Toxic Gale), map baru, zone progress signs, scoreboard Mog Battle baru, serta UI yang dirombak.",
+     "en": "Rune Dragon gives 3x Mog Coins and 2.5x training. There are new and revamped auras (Blood Moon, Neon Rush, Toxic Gale), a new map, zone progress signs, a new Mog Battle scoreboard, and a revamped UI."
     }
    }
   ],
@@ -19175,8 +19221,6 @@
   }
  ],
  "dibaca": {
-  "1585554405959909259": "fd7426fe7c42",
-  "1585567847689305170": "5d1301d3eeb4",
   "1585569841538932872": "bdb06c049789",
   "1585583422703800422": "bc2333c4b5a5",
   "1585584531400822866": "aeb32445523c",
@@ -21145,7 +21189,14 @@
   "1588803479491846224": "7c8c9bc61e96",
   "1588805904365527102": "d39069cfc19a",
   "1588806021936316597": "34676a6a92f5",
-  "1588648011386259405": "2e7888d072ce"
+  "1588648011386259405": "2e7888d072ce",
+  "1588829322335597374": "430c8b4ebf55",
+  "1588678352817444906": "152b0e6103d3",
+  "1588816860874203277": "63c6db835bf0",
+  "1588816724324448044": "fc7edc7fc440",
+  "1588827840110137427": "484dd42a0052",
+  "1588828847464255569": "e6148efbd0cb",
+  "1588828857404751954": "8b06d68e4f4c"
  },
  "grupPada": [
   "2027-01-01T11:07:11.545Z",

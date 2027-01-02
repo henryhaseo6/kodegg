@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-02T07:01:17.350Z",
+ "updatedAt": "2027-01-02T08:01:17.324Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -34,13 +34,13 @@
   "1583710403215630387": "1588803755955196198",
   "1583839939781599292": "1588709795169312949",
   "1584088213268594859": "1588576024218701887",
-  "1584114733475438642": "1588799244330864691",
+  "1584114733475438642": "1588828080200486954",
   "1584467313623699549": "1588530647071326421",
   "1584487925129805874": "1588789453655121993",
   "1584636479571886150": "1588552454226710743",
   "1584951581517021235": "1588783435147771938",
   "1585613661584494734": "1588311497732259973",
-  "1585708586577952921": "1588665599842717747",
+  "1585708586577952921": "1588828857404751954",
   "1586003492919709857": "1588139930901684319",
   "1587042077743775836": "1588427498838949990",
   "1587800388726427859": "1588655905065537592"
@@ -3300,42 +3300,6 @@
    "kandidat": [],
    "cuplikan": "``BOOM`` ``ROCKET`` ``FIREWORKS`` ``SPARKLER``",
    "ai": true
-  },
-  {
-   "id": "1586409393417887848",
-   "waktu": "2026-12-26T15:44:33.452000+00:00",
-   "game": "wuwa",
-   "platform": "mobile",
-   "server": "Wuthering Waves Official",
-   "url": "https://discord.com/channels/963760374543450182/966212676533510175/1586337965158703225",
-   "channelAsal": "Wuthering Waves Official #youtube-feed",
-   "kode": [],
-   "kandidat": [],
-   "cuplikan": "Hello Rovers! **Wuthering Waves** just posted a new video! <:JinhsiHeart:1322342872782999553> https://www.youtube.com/watch?v=PVIWbT80RyA Midnight Podcast | Anna Pour another glass, and keep me company. Until dawn, I will remain by your side through the long night. ✦Download Wuth"
-  },
-  {
-   "id": "1586410775595978794",
-   "waktu": "2026-12-26T15:50:02.989000+00:00",
-   "game": "wuwa",
-   "platform": "mobile",
-   "server": "Wuthering Waves Official",
-   "url": "https://discord.com/channels/963760374543450182/996616891802075146/1586373660992868515",
-   "channelAsal": "Wuthering Waves Official #twitter-feed",
-   "kode": [],
-   "kandidat": [],
-   "cuplikan": "Hello Rovers! **Wuthering_Waves** just posted a new Tweet! <a:ChixiaWave:1092659079207473234> <https://twitter.com/Wuthering_Waves/status/2136779069567930491> Midnight Podcast | Anna Pour another glass, and keep me company. Until dawn, I will remain by your side through the long "
-  },
-  {
-   "id": "1586411718219923487",
-   "waktu": "2026-12-26T15:53:47.728000+00:00",
-   "game": "mlbb",
-   "platform": "mobile",
-   "server": "Mobile Legends: Bang Bang",
-   "url": "https://discord.com/channels/342452785658331137/499431303482179584/1586316655821070469",
-   "channelAsal": "Mobile Legends: Bang Bang #official-news",
-   "kode": [],
-   "kandidat": [],
-   "cuplikan": "December StarLight is ending soon! Don't miss your last chance! For only 300 Diamonds, you can get the exclusive StarLight skin - Suyou \"Frostblade Duelist\"! Complete StarLight Tasks and level up to unlock the Painted Skin Suyou \"Primoblade Duelist\". In addition, StarLight Member"
   },
   {
    "id": "1586413631795626047",
@@ -22993,6 +22957,71 @@
    "kode": [],
    "kandidat": [],
    "cuplikan": "https://vxtwitter.com/GenshinImpact/status/2139212590622429346 Mortal Bound, Legend Forged — Notes on Varka #GenshinImpact #Varka #TeyvatVSPhanes #TeamCryoArchon Varka, the Knight of Boreas, has always made it his duty to protect the peace of Mondstadt. Now, having returned from "
+  },
+  {
+   "id": "1588827840110137427",
+   "waktu": "2027-01-02T07:50:52.599Z",
+   "game": "nte",
+   "platform": "mobile",
+   "server": "NTE Global Official",
+   "url": "https://discord.com/channels/1224197061889757204/1224241271481040936/1588826902779531275",
+   "channelAsal": "NTE Global Official #gift-code",
+   "kode": [
+    {
+     "code": "MIRTH",
+     "reward": null,
+     "endsAt": "2027-01-30T15:59:00.000Z"
+    }
+   ],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [
+    {
+     "kode": "MIRTH",
+     "status": "aktif"
+    }
+   ],
+   "cuplikan": "`MIRTH` - <:Annulith:1496424845146193950> x50, <:SeniorHunterGuide:1496425899321589811> x3, <:Fons:1499352073073070200> x20000 Available until <t:1801324740:s> -# How to Redeem: > In-game Menu (ESC) -> (...) -> Redeem Code -# <@&1584822706744860816>",
+   "ai": true
+  },
+  {
+   "id": "1588828080200486954",
+   "waktu": "2027-01-02T07:55:18.019Z",
+   "game": "skibidi-tower-defense",
+   "platform": "roblox",
+   "server": "Skibidi Tower Defense",
+   "url": "https://discord.com/channels/1178626048821313586/1178627714748522536/1588828016031572069",
+   "channelAsal": "Skibidi Tower Defense #announcements",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "# ⚖️ Balancing Team applications are **OPEN**! Think a unit is too strong, too weak or too expensive? Help us fix it! We're looking for players who know **Skibidi Tower Defense** inside out to help us balance units, bosses and new updates. **What we're looking for** > • You play ",
+   "dihapus": true
+  },
+  {
+   "id": "1588828847464255569",
+   "waktu": "2027-01-02T07:58:36.248000+00:00",
+   "game": "skibidi-tower-defense",
+   "platform": "roblox",
+   "server": "Skibidi Tower Defense",
+   "url": "https://discord.com/channels/1178626048821313586/1178627714748522536/1588828016031572069",
+   "channelAsal": "Skibidi Tower Defense #「📢」announcements",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "# ⚖️ Balancing Team applications are **OPEN**! Think a unit is too strong, too weak or too expensive? Help us fix it! We're looking for players who know **Skibidi Tower Defense** inside out to help us balance units, bosses and new updates. **What we're looking for** > • You play "
+  },
+  {
+   "id": "1588828857404751954",
+   "waktu": "2027-01-02T07:58:38.618000+00:00",
+   "game": "skibidi-tower-defense",
+   "platform": "roblox",
+   "server": "Skibidi Tower Defense",
+   "url": "https://discord.com/channels/1178626048821313586/1178627714748522536/1588828147778854923",
+   "channelAsal": "Skibidi Tower Defense #「📢」announcements",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "Spread the word to your friends that balancing team applications are HERE!"
   }
  ]
 }

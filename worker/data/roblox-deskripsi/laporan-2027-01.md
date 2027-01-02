@@ -718,3 +718,38 @@ Versi 2027-01-02 07:01 UTC · berubah +1/−1 baris
 Kode: tidak ada
 Catatan AI: Deskripsi hanya menyebut tab CODES dan ajakan untuk like game, tanpa menuliskan kode yang bisa diketik.
 
+## 2027-01-02 08:06 UTC — API (claude-haiku-5-5)
+Dibaca 4 deskripsi · 12 kode · 2 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **3KLIKES** · Ragdoll Craft Sandbox — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **40M** · TV Defense — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### Ragdoll Craft Sandbox · 494 pemain · [deskripsi](https://www.roblox.com/games/116857176249940/)
+Versi 2027-01-02 08:01 UTC · berubah +1/−1 baris
+  + `🎁 Use code 3KLIKES for 1,500 free coins and 2.5KLIKES for 1,250! New code at 3.5K likes!`
+  − `🎁 Use code 2.5KLIKES for 1,250 free coins and 2KLIKES for 1,000! New code at 3K likes!`
+Kode:
+- BARU · **3KLIKES** — hadiah: 1,500 free coins — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **2.5KLIKES** — hadiah: 1,250 — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+Catatan AI: 3.5K likes pada 'New code at 3.5K likes!' adalah target like, bukan kode. 2.5KLIKES diambil karena disebut dalam kalimat 'Use code' yang sama.
+
+### TV Defense · 249 pemain · [deskripsi](https://www.roblox.com/games/14809035044/)
+Versi 2027-01-02 08:01 UTC · berubah +1/−1 baris
+  + `40M - 40 Red Crystals`
+  − `10MVISITS - 10 Red Crystal s`
+Kode:
+- **BATTLEPASS10** — hadiah: 1900 Coins — ada di ARSIP (expired) di sumber → tidak tampil
+- **BACKROOMCOMEBACK** — hadiah: 500 Gems — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **SCPCOMEBACK** — hadiah: 2000 Coins — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **THEBLOOP** — hadiah: 10 Red Crystals — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **COMEBACK** — hadiah: 1900 Coins — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **NEWYEAR2025** — hadiah: 500 Gems — ada di ARSIP (expired) di sumber → tidak tampil
+- **MEOWDEV** — hadiah: 1900 Coins — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **CLASSIC** — hadiah: 10 Red Crystals — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **EP80** — hadiah: 20 Red Crystals — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- BARU · **40M** — hadiah: 40 Red Crystals — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+Catatan AI: Semua kode berada di bawah judul '--- Codes ---' dengan format 'KODE - hadiah' dan tidak ada tanda kedaluwarsa. NEWYEAR2025 ikut diambil karena tidak ditandai kedaluwarsa, meski namanya tahun 2025.
+
+**Tanpa kode & tanpa catatan (2):** Bee Swarm Simulator (berubah +3/−0 baris) · Murder Mystery DUELS (berubah +1/−2 baris)
+
