@@ -16,3 +16,7 @@ test("undangan yang bertanggal habis tak ditaut lagi sesudah tanggalnya", () => 
   assert.ok(undanganResmi("survive-dr-doom", Date.parse("2027-01-10T23:59:00Z")));
   assert.equal(undanganResmi("survive-dr-doom", Date.parse("2027-01-11T00:00:00Z")), null);
 });
+
+test("Build an Army! menaut server barunya, bukan server lama studionya", () => {
+  assert.equal(undanganResmi("build-an-army"), "https://discord.gg/grZ6MGnSfE");
+});

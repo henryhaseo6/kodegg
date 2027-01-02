@@ -160,18 +160,49 @@
    "discord-cepat:kode": 0.164036
   },
   "2026-12-31": {
-   "update-codes:deskripsi": 0.003061,
-   "update-codes:entri": 0.069964,
-   "update-codes:ringkasan": 0.046338,
-   "update-codes:periksa": 0.030156,
-   "update-codes:catatan": 0.0622,
-   "update-codes:saring": 0.046181,
-   "discord-cepat:saring": 0.007991,
-   "discord-cepat:entri": 0.370825,
-   "discord-cepat:periksa": 0.090252,
-   "update-codes:panduan": 0.215314,
-   "discord-cepat:kode": 0.077688,
-   "discord-cepat:ringkasan": 0.059942
+   "update-codes:deskripsi": 0.017389,
+   "update-codes:entri": 0.472106,
+   "update-codes:ringkasan": 0.504958,
+   "update-codes:periksa": 0.274104,
+   "update-codes:catatan": 0.205689,
+   "update-codes:saring": 0.147414,
+   "discord-cepat:saring": 0.023337,
+   "discord-cepat:entri": 1.261962,
+   "discord-cepat:periksa": 0.339182,
+   "update-codes:panduan": 1.071932,
+   "discord-cepat:kode": 0.381032,
+   "discord-cepat:ringkasan": 0.170716,
+   "update-codes:kode": 0.030484
+  },
+  "2027-01-01": {
+   "discord-cepat:kode": 0.32158,
+   "discord-cepat:saring": 0.017576,
+   "discord-cepat:entri": 1.178326,
+   "discord-cepat:periksa": 0.269774,
+   "update-codes:deskripsi": 0.018838,
+   "update-codes:entri": 0.450263,
+   "update-codes:ringkasan": 0.532456,
+   "update-codes:periksa": 0.238022,
+   "update-codes:catatan": 0.158591,
+   "update-codes:saring": 0.118073,
+   "update-codes:panduan": 1.198348,
+   "update-codes:kode": 0.094548,
+   "discord-cepat:ringkasan": 0.11818
+  },
+  "2027-01-02": {
+   "discord-cepat:saring": 0.008821,
+   "discord-cepat:entri": 0.662405,
+   "discord-cepat:periksa": 0.199732,
+   "update-codes:deskripsi": 0.008005,
+   "update-codes:ringkasan": 0.107912,
+   "update-codes:periksa": 0.059854,
+   "update-codes:catatan": 0.076119,
+   "update-codes:saring": 0.056606,
+   "discord-cepat:kode": 0.101572,
+   "discord-cepat:ringkasan": 0.03141,
+   "update-codes:kode": 0.020236,
+   "update-codes:panduan": 0.314922,
+   "update-codes:entri": 0.102948
   }
  }
 }

@@ -1,13 +1,14 @@
 // Halaman "Santa's Workshop" di panduan Build an AI: event Natal 24 Desember 2026 sampai 7 Januari 2027.
 // Bahan: #announcements resmi 24 dan 26 Desember, serta layar game di screenshot pemain dari #community-help Discord
-// resminya (24 sampai 26 Desember 2026). Jam UTC dihitung dari timer di layar. Hitungan kami sendiri disebut di teksnya.
+// resminya (24 sampai 31 Desember 2026). Jam UTC dihitung dari timer di layar. Hitungan kami sendiri disebut di teksnya.
 import { g, t } from "./build-an-ai-gambar.mjs";
 
 export const santa = {
   judul: t("Panduan Santa's Workshop", "Santa's Workshop guide"),
+  selesai: "2027-01-08T00:00:00Z",
   ket: t(
-    "Data center kedua di North Pole untuk event Natal: urutan upgrade, jawaban lost letters, syarat tiap bell, dan isi Santa's shop. Angkanya dari layar game di screenshot pemain, 24 sampai 28 Desember 2026.",
-    "A second data center at the North Pole for the Christmas event: upgrade order, lost letter answers, what each bell needs, and what Santa's shop sells. The numbers come from game screens in player screenshots, 24 to 28 December 2026.",
+    "Data center kedua di North Pole untuk event Natal: urutan upgrade, jawaban lost letters, syarat tiap bell, dan isi Santa's shop. Angkanya dari layar game di screenshot pemain, 24 sampai 31 Desember 2026.",
+    "A second data center at the North Pole for the Christmas event: upgrade order, lost letter answers, what each bell needs, and what Santa's shop sells. The numbers come from game screens in player screenshots, 24 to 31 December 2026.",
   ),
   baris: [
     {
@@ -16,15 +17,13 @@ export const santa = {
       en: "The workshop closes on 8 January 2027 at 00:00 UTC. We worked out the times in this list from timers on game screens.",
       butir: {
         id: [
-          "27 Desember, 00:00 UTC: server Corbel E8 Candy Cane hilang dari Santa's shop.",
-          "2 Januari, 00:00 UTC: Santa's Sack hilang dari Santa's shop.",
+          "2 Januari, 00:00 UTC: server Corbel E8 Midnight Gold dan Santa's Sack hilang dari Santa's shop.",
           "5 Januari, 00:00 UTC: LAST PUSH mulai. Isinya belum diketahui. Di layar seorang pemain, baris ini menggantikan EXTRA ELVES, yang tadinya tertulis untuk 29 Desember dan akan mempercepat hall 1 sampai 3.",
           "8 Januari, 00:00 UTC: workshop tutup.",
           "Bell masih bisa dibunyikan selama 7 hari sesudahnya, jadi sampai 15 Januari.",
         ],
         en: [
-          "27 December, 00:00 UTC: the Corbel E8 Candy Cane server leaves Santa's shop.",
-          "2 January, 00:00 UTC: Santa's Sack leaves Santa's shop.",
+          "2 January, 00:00 UTC: the Corbel E8 Midnight Gold server and Santa's Sack leave Santa's shop.",
           "5 January, 00:00 UTC: LAST PUSH starts. What it does is not known yet. On one player's screen this line has replaced EXTRA ELVES, which was listed for 29 December and would have sped up halls 1 to 3.",
           "8 January, 00:00 UTC: the workshop closes.",
           "Bells can still be rung for 7 days after that, so until 15 January.",
@@ -85,20 +84,42 @@ export const santa = {
           "List Room: terbuka di 32K gift. Mesinnya List Checker, dengan 4 bay. Bell di 8M gift.",
           "Sorting Floor: terbuka di 8M gift. Mesinnya Gift Matcher, dengan 6 bay. Bell di 290M gift.",
           "Sleigh Hall: terbuka di 290M gift. Bell di 2.2B gift.",
-          "Pemain tercepat yang kami lihat sampai di Sorting Floor sekitar 6 jam sesudah event dibuka. Jumlah tertinggi yang disebut pemain: sekitar 900M dan 1B gift, pada 28 Desember.",
+          "Per 31 Desember beberapa pemain sudah menyelesaikan keempat bell. Papan hadiahnya menulis DONE di semua bell, dan kami tidak melihat hall kelima.",
         ],
         en: [
           "Mailroom: open from the start. Its machine is the Letter Reader. Bell at 32K gifts.",
           "List Room: opens at 32K gifts. Its machine is the List Checker, with 4 bays. Bell at 8M gifts.",
           "Sorting Floor: opens at 8M gifts. Its machine is the Gift Matcher, with 6 bays. Bell at 290M gifts.",
           "Sleigh Hall: opens at 290M gifts. Bell at 2.2B gifts.",
-          "The fastest player we saw reached the Sorting Floor about 6 hours after the event opened. The highest totals players mention are about 900M and 1B gifts, on 28 December.",
+          "As of 31 December several players have finished all four bells. Their prize board says DONE on every bell, and we have not seen a fifth hall.",
         ],
       },
       foto: [
         g("santa-list-room", "List Room dengan 4 mesin, dan pintu ke Sorting Floor", "The List Room with 4 machines and the door to the Sorting Floor", true),
         g("santa-sorting-floor", "Sorting Floor, hall ketiga", "The Sorting Floor, the third hall", true),
       ],
+    },
+    {
+      nama: t("Di dalam Sleigh Hall", "Inside the Sleigh Hall"),
+      id: "Hall terakhir ini berisi kereta Santa, bell emas, dan mesin dengan bola kaca di atasnya. Targetnya 2.2B gift, dan di situ juga Santa's AI mulai jalan.",
+      en: "This last hall holds Santa's sleigh, a golden bell and machines with a glass globe on top. The target is 2.2B gifts, which is also when Santa's AI goes live.",
+      butir: {
+        id: [
+          "Mesinnya berlipat dua di level 50, seperti di hall lain. Tulisannya: \"Machines double at level 50.\"",
+          "Rekrut elf Skid (220M Cheer) untuk membuat seluruh hall dua kali lebih cepat.",
+          "Siapkan banyak Cheer: seorang pemain bilang satu mesin butuh hampir 400M untuk sampai level 50. Kemungkinan besar maksudnya hall ini.",
+          "Dua contoh dari layar pemain: 1.29B gift dengan +218K per menit, dan 1.41B gift dengan +310K per menit.",
+          "Dari 1.29B dengan 218K per menit, sisanya butuh kira-kira 70 jam menurut hitungan kami. Jadi jangan tunda upgrade-nya.",
+        ],
+        en: [
+          "Its machines double at level 50, as in the other halls. The sign says \"Machines double at level 50.\"",
+          "Hire the elf Skid (220M Cheer) to make the whole hall twice as fast.",
+          "Save up Cheer: one player says a machine needs almost 400M to reach level 50. They most likely mean this hall.",
+          "Two examples from players' screens: 1.29B gifts at +218K a minute, and 1.41B gifts at +310K a minute.",
+          "From 1.29B at 218K a minute, the rest takes about 70 hours by our count. So do not put off the upgrades.",
+        ],
+      },
+      foto: [g("sleigh-machines", "Mesin di Sleigh Hall, di level 35", "Machines in the Sleigh Hall, at level 35")],
     },
     {
       nama: t("Memesan dan memasang mesin", "Ordering and placing a machine"),
@@ -318,20 +339,24 @@ export const santa = {
           "Mailroom (32K gift): 2 gulung Emberline Elf Lantern string lights dan Cash 10 menit.",
           "List Room (8M gift): 2 kartu Varro Evergreen 8800 dan Cash 20 menit.",
           "Sorting Floor (290M gift): 1 server Corbel E8 Evergreen siap pakai dan Cash 30 menit.",
-          "Sleigh Hall (2.2B gift): The Nice List bernomor, 1 server, dan Cash 60 menit.",
+          "Sleigh Hall (2.2B gift): The Nice List bernomor, 1 server Corbel E8 Evergreen lagi, dan Cash 60 menit. Jadi totalnya kamu mendapat 2 server Evergreen, kata beberapa pemain.",
+          "The Nice List hanya pajangan, kata beberapa pemain. Isinya nomormu dan namamu, dan bisa kamu gulingkan ke tempat lain.",
           "Papannya menulis \"Prizes fit the building you have when you ring the bell.\" Jadi versi hadiahnya mengikuti gedungmu saat itu. Menunda bell belum tentu aman: seorang pemain bilang gamenya meminta bell dibunyikan dulu sebelum lanjut.",
         ],
         en: [
           "Mailroom (32K gifts): 2 reels of Emberline Elf Lantern string lights and 10 minutes of Cash.",
           "List Room (8M gifts): 2 Varro Evergreen 8800 cards and 20 minutes of Cash.",
           "Sorting Floor (290M gifts): 1 ready-built Corbel E8 Evergreen server and 30 minutes of Cash.",
-          "Sleigh Hall (2.2B gifts): The Nice List, numbered, 1 server and 60 minutes of Cash.",
+          "Sleigh Hall (2.2B gifts): The Nice List, numbered, 1 more Corbel E8 Evergreen server and 60 minutes of Cash. That makes 2 Evergreen servers in all, several players say.",
+          "The Nice List is only a decoration, several players say. It carries your number and name, and you can roll it to another spot.",
           "The board says \"Prizes fit the building you have when you ring the bell.\" So you get the version for the building you own at that moment. Holding a bell back may not be safe: one player says the game asks for it before you can move on.",
         ],
       },
       foto: [
         g("santa-prizes", "Tab PRIZES: empat bell dan delapan stocking", "The PRIZES tab: four bells and eight stockings", true),
         g("santa-evergreen", "Dua kartu Varro Evergreen 8800", "Two Varro Evergreen 8800 cards"),
+        g("bells-done", "Keempat bell selesai: semuanya bertuliskan DONE", "All four bells finished: every one says DONE"),
+        g("nice-list", "Santa's Sack di kiri dan The Nice List di kanan", "Santa's Sack on the left and The Nice List on the right"),
       ],
     },
     {
@@ -375,40 +400,43 @@ export const santa = {
       foto: [g("santa-roundabout", "Bundaran tempat Santa berhenti", "The roundabout where Santa stops")],
     },
     {
-      nama: "Corbel E8 Gingerbread",
-      id: "Pengganti Candy Cane di Santa's shop sejak 27 Desember. Batasnya dihitung terpisah.",
-      en: "It took the place of the Candy Cane in Santa's shop on 27 December, and its limit is counted separately.",
+      nama: "Corbel E8 Midnight Gold",
+      id: "Server eksklusif Santa yang dijual sejak 30 Desember, sampai 2 Januari pukul 00:00 UTC (jam tujuh pagi WIB). Isinya 8 kartu Varro Midnight Gold 8800.",
+      en: "Santa's exclusive server since 30 December, on sale until 2 January at 00:00 UTC. It comes with 8 Varro Midnight Gold 8800 cards.",
       butir: {
         id: [
-          "Paling banyak 32, dan Candy Cane yang sudah kamu punya tidak ikut dihitung.",
-          "Harganya ikut pendapatanmu. Seorang pemain dengan pendapatan $18.6B per menit melihat harga hampir $100B.",
-          "Pendapatannya naik sedikit sesudah membeli satu, kata pemain yang sama.",
+          "Compute-nya 70.400 TF, sedangkan E8 dengan 8 Varro Ember 6400 punya 51.200 TF.",
+          "Satu per kunjungan, paling banyak 32. Server dari penjualan sebelumnya tidak ikut dihitung.",
+          "Harganya 5 menit pendapatanmu. Seorang pemain di akhir game melihat $99.5B.",
+          "Kalau pendapatanmu masih kecil, ada harga terendah: satu layar menunjukkan $721M.",
+          "Tertulis \"Sells for $0\", jadi servernya untuk dipakai dan tidak bisa dijual lagi.",
         ],
         en: [
-          "32 at most, and the Candy Cane servers you already own do not count towards it.",
-          "The price follows your income. One player who earns $18.6B a minute saw a price of almost $100B.",
-          "Their income went up a little after buying one, the same player says.",
+          "It has 70,400 TF of compute, against 51,200 TF for an E8 with 8 Varro Ember 6400 cards.",
+          "One per visit, 32 at most. Servers from the earlier sales do not count towards that.",
+          "It costs 5 minutes of your income. One late-game player saw $99.5B.",
+          "There is a lowest price if your income is still small: one screen shows $721M.",
+          "It says \"Sells for $0\", so it is for using and cannot be sold on.",
         ],
       },
+      foto: [g("midnight-gold", "Corbel E8 Midnight Gold di Santa's Ledger. Lingkaran merah dari pemain", "The Corbel E8 Midnight Gold in Santa's Ledger. The red circle is the player's")],
     },
     {
-      nama: "Corbel E8 Candy Cane",
-      id: "Server siap pakai dengan 8 kartu Varro Candy Cane 8800. Compute-nya 70.400 TF, sedangkan E8 dengan 8 Varro Ember 6400 punya 51.200 TF. Penjualannya berakhir 27 Desember pukul 00:00 UTC (jam tujuh pagi WIB).",
-      en: "A ready-built server with 8 Varro Candy Cane 8800 cards. It has 70,400 TF of compute, against 51,200 TF for an E8 with 8 Varro Ember 6400 cards. Its sale ended on 27 December at 00:00 UTC.",
+      nama: t("Server Santa yang sudah tidak dijual", "Santa's servers no longer on sale"),
+      id: "Dua server sebelumnya sudah berakhir. Yang sudah kamu beli tetap milikmu.",
+      en: "Two earlier servers have come and gone. The ones you bought stay yours.",
       butir: {
         id: [
-          "Harganya waktu itu 5 menit pendapatanmu, jadi berbeda untuk tiap pemain.",
-          "Satu per kunjungan, paling banyak 32 untuk versi E8. Versi yang lebih kecil punya batas sendiri: seorang pemain melihat 4 untuk N4. Tiap server bernomor.",
+          "Corbel E8 Candy Cane: dijual sampai 27 Desember pukul 00:00 UTC. Compute-nya juga 70.400 TF, dengan 8 kartu Varro Candy Cane 8800.",
+          "Corbel E8 Gingerbread: dijual sejak 27 Desember, lalu diganti Midnight Gold pada 30 Desember.",
+          "Masing-masing punya batas sendiri, 32 untuk versi E8. Versi kecil lebih sedikit: seorang pemain melihat 4 untuk N4.",
           "Kamu mendapat versi yang cocok dengan gedungmu, misalnya kartu Candy Cane 55 atau 550 di gedung yang lebih kecil.",
-          "Servernya tidak ada di tiap kunjungan. Ledger-nya menulis kapan dijual lagi.",
-          "Tertulis \"Sells for $0\", jadi servernya untuk dipakai, bukan dijual lagi.",
         ],
         en: [
-          "It cost 5 minutes of your income, so the price differed per player.",
-          "One per visit, 32 at most for the E8 version. Smaller versions have their own limit: one player saw 4 for the N4. Each server is numbered.",
-          "You get the version that fits your building, such as Candy Cane 55 or 550 cards in a smaller one.",
-          "It was not in the sack on every visit. The ledger said when it would be back.",
-          "It says \"Sells for $0\", so it is for using, not for selling on.",
+          "Corbel E8 Candy Cane: sold until 27 December at 00:00 UTC. It also has 70,400 TF, with 8 Varro Candy Cane 8800 cards.",
+          "Corbel E8 Gingerbread: sold from 27 December, then replaced by Midnight Gold on 30 December.",
+          "Each had its own limit, 32 for the E8 version. Smaller versions had fewer: one player saw 4 for the N4.",
+          "You got the version that fit your building, such as Candy Cane 55 or 550 cards in a smaller one.",
         ],
       },
       foto: [g("santa-candy-cane", "Halaman Corbel E8 Candy Cane di Santa's Ledger", "The Corbel E8 Candy Cane page in Santa's Ledger")],
@@ -495,18 +523,18 @@ export const santa = {
     },
     {
       nama: t("Yang belum kami ketahui", "What we do not know yet"),
-      id: "Dua pemain sudah jauh melewati 290M gift, jadi Sleigh Hall mestinya terbuka untuk mereka. Tapi belum ada yang membagikan layarnya.",
-      en: "Two players are well past 290M gifts, so the Sleigh Hall should be open for them. But nobody has shared a screen of it yet.",
+      id: "Belum ada jawabannya di layar game atau obrolan yang kami baca, per 31 Desember.",
+      en: "Neither the game screens nor the chat we read had an answer, as of 31 December.",
       butir: {
         id: [
           "Nama dan harga mesin di Sleigh Hall.",
-          "Kegunaan The Nice List selain sebagai barang bernomor.",
+          "Isi LAST PUSH. Seorang pemain menduga elf bekerja dua kali lebih cepat lagi, tapi itu belum terbukti.",
           "Isi stocking 40M, 600M, 1.1B, dan 1.65B. Dari yang 120M, seorang pemain mendapat Cash.",
           "Harga Pip, Gaffer, Gold Stamps, Bigger Pot, dan Express Post.",
         ],
         en: [
           "The name and price of the machine in the Sleigh Hall.",
-          "What The Nice List does beyond being a numbered item.",
+          "What LAST PUSH does. One player expects the elves to work twice as fast again, but that is unconfirmed.",
           "What the 40M, 600M, 1.1B and 1.65B stockings hold. One player got Cash from the 120M one.",
           "The prices of Pip, Gaffer, Gold Stamps, Bigger Pot and Express Post.",
         ],

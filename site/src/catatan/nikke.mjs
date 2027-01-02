@@ -11,6 +11,15 @@ const seni = (berkas, versi) => gambar(berkas, `Gambar resmi NIKKE untuk versi $
 
 const UPDATE = [
   {
+    waktu: "2026-12-31T09:03:00Z", besar: true, kode: [], url: A + "1588120157358915678", gambar: seni("fairytale", "FAIRY TALE'S END"),
+    id: ["FAIRY TALE'S END", "Goddess Squad akhirnya masuk ke Ark, dan Ark menyiapkan pesta penyambutan untuk mereka."],
+    en: ["FAIRY TALE'S END", "The Goddess Squad finally enters the Ark, and the Ark has a welcome reception ready for them."],
+    rincian: {
+      id: ["SSR Pilgrim baru: Dorothy: Goddess (Supporter, SMG), dengan Pick Up Recruitment sendiri", "Story event ber-voice penuh sampai 21 Januari", "Kembali: Snow White: Heavy Arms di New Year's Special Recruit, 1 sampai 22 Januari (UTC+9)", "Kostum terbatas Goddess of Victory untuk Dorothy: Goddess, dan enam kostum limited yang kembali, 1 sampai 22 Januari (UTC+9)", "Mode Raid Rush sampai 28 Januari, dengan hadiah achievement, Union Rank, dan login", "Kompensasi maintenance: Gem ×300"],
+      en: ["New Pilgrim SSR: Dorothy: Goddess (Supporter, SMG), with her own Pick Up Recruitment", "Fully voiced story event until 21 January", "Returning: Snow White: Heavy Arms in the New Year's Special Recruit, 1 to 22 January (UTC+9)", "Limited costume Goddess of Victory for Dorothy: Goddess, and six returning limited costumes, 1 to 22 January (UTC+9)", "The Raid Rush mode until 28 January, with achievement, Union Rank and login rewards", "Maintenance compensation: Gem ×300"],
+    },
+  },
+  {
     waktu: "2026-12-28T08:05:00Z", kode: [], url: A + "1587018514756141161",
     id: ["Maintenance 31 Desember, siapkan ruang kosong 18 GB", "Maintenance dan update versinya berjalan 31 Desember, dijadwalkan 7 jam. Lamanya masih bisa berubah."],
     en: ["Maintenance on 31 December, with 18 GB of space needed", "Maintenance and the version update run on 31 December and are scheduled to take 7 hours. The actual length may vary."],
@@ -24,12 +33,12 @@ const UPDATE = [
     id: ["New Year Countdown Gift: hadiah lewat mail tiap hari", "Dari 28 sampai 31 Desember, login ke game untuk menerima New Year Greeting Mails dan mengambil hadiahnya."],
     en: ["New Year Countdown Gift: a gift by mail every day", "From 28 to 31 December, log in to receive New Year Greeting Mails and claim your gifts."],
     rincian: {
-      id: ["Mail dikirim sekali sehari di dalam game, dan bisa terlambat"],
-      en: ["Mail goes out once a day in the game, and may arrive late"],
+      id: ["Mail dikirim sekali sehari di dalam game, dan bisa terlambat", "Tiap mail berlaku 7 hari sejak dikirim"],
+      en: ["Mail goes out once a day in the game, and may arrive late", "Each mail is valid for 7 days from the date it is sent"],
     },
   },
   {
-    waktu: "2026-12-27T10:53:00Z", kode: ["DOROTHY2027GIFT", "MATIS2027GIFT", "EDEN2027GIFT", "COUNTERS2027GIFT", "GODDESS2027GIFT"], url: A + "1586691321500794901", gambar: seni("fairytale", "FAIRY TALE'S END"),
+    waktu: "2026-12-27T10:53:00Z", kode: ["DOROTHY2027GIFT", "MATIS2027GIFT", "EDEN2027GIFT", "COUNTERS2027GIFT", "GODDESS2027GIFT"], url: A + "1586691321500794901",
     id: ["Livestream Tahun Baru: lima kode dan Dorothy: Goddess", "Livestream-nya memperkenalkan Dorothy: Goddess dan event FAIRY TALE'S END yang rilis 31 Desember. Tiap kodenya berisi Advanced Recruit Voucher ×2 plus hadiah lain, dan berlaku sampai 27 Januari."],
     en: ["New Year livestream: five codes and Dorothy: Goddess", "The stream introduced Dorothy: Goddess and the FAIRY TALE'S END event, out on 31 December. Each code holds Advanced Recruit Voucher ×2 plus other rewards, and works until 27 January."],
     rincian: {
@@ -292,38 +301,20 @@ export default {
       "The NIKKE event schedule, when new codes appear, Recruit and Mileage rules, the level 160 wall, and Anomaly Interception.",
     ),
   },
-  diperbarui: "2026-12-30T15:23:00Z",
+  diperbarui: "2026-12-31T15:57:00Z",
   revisi: [
+    { waktu: "2026-12-31T15:57:00Z", di: ["panduan"], id: "Ditambah: jadwal versi FAIRY TALE'S END, dengan banner, event cerita, dan Raid Rush.", en: "Added: the schedule for the FAIRY TALE'S END version, with its banners, story event and Raid Rush." },
+    { waktu: "2026-12-31T15:57:00Z", di: ["update"], id: "Ditambah: isi versi FAIRY TALE'S END yang rilis 31 Desember.", en: "Added: what came with the FAIRY TALE'S END version, released on 31 December." },
     { waktu: "2026-12-30T05:25:00Z", di: ["panduan"], id: "Ditambah: Snow White: Heavy Arms dipastikan kembali di New Year's Special Recruit, bersama enam kostum limited, sampai 22 Januari.", en: "Added: Snow White: Heavy Arms is confirmed to return in the New Year's Special Recruit, along with six limited costumes, until 22 January." },
     { waktu: "2026-12-28T09:24:00Z", di: ["update"], id: "Ditambah: jam maintenance 31 Desember, hadiah mail Tahun Baru tiap hari, dan update PC Launcher.", en: "Added: the 31 December maintenance hours, the daily New Year mail gifts, and the PC Launcher update." },
   ],
   gambarAtas: { src: "/assets/catatan/nikke-atas.webp", besar: "/assets/catatan/nikke-atas-1200.webp", lebar: 768, tinggi: 432 },
   gambarMilik: "SHIFT UP",
   ringkas: t(
-    "GODDESS OF VICTORY: NIKKE adalah RPG tembak-menembak dari SHIFT UP, dibuka 4 November 2022. Versi baru datang tiap dua sampai tiga minggu, dan yang sekarang adalah A.C.P.U.! HO HO HOLD IT!. Kode paling berharga keluar dari livestream besar, dan livestream Tahun Baru 27 Desember memberi lima kode baru.",
-    "GODDESS OF VICTORY: NIKKE is a shooter RPG by SHIFT UP that launched on 4 November 2022. A new version arrives every two to three weeks, and the current one is A.C.P.U.! HO HO HOLD IT!. The most valuable codes come from the big livestreams, and the New Year stream on 27 December gave five new ones.",
+    "GODDESS OF VICTORY: NIKKE adalah RPG tembak-menembak dari SHIFT UP, dibuka 4 November 2022. Versi baru datang tiap dua sampai tiga minggu, dan yang sekarang adalah FAIRY TALE'S END. Kode paling berharga keluar dari livestream besar, dan livestream Tahun Baru 27 Desember memberi lima kode baru.",
+    "GODDESS OF VICTORY: NIKKE is a shooter RPG by SHIFT UP that launched on 4 November 2022. A new version arrives every two to three weeks, and the current one is FAIRY TALE'S END. The most valuable codes come from the big livestreams, and the New Year stream on 27 December gave five new ones.",
   ),
   mendatang: [
-    {
-      sampai: "2026-12-30T19:59:00Z",
-      id: ["A.C.P.U.! HO HO HOLD IT! berakhir 31 Desember", "Cerita, MECHA PATROL DRIFT, dan login Christmas Village Map selesai pukul 02.59 WIB."],
-      en: ["A.C.P.U.! HO HO HOLD IT! ends on 31 December", "The story event, MECHA PATROL DRIFT and the Christmas Village Map login event close at 04:59 (UTC+9)."],
-    },
-    {
-      sampai: "2026-12-31T09:00:00Z",
-      id: ["Maintenance 31 Desember, 09.00 sampai 16.00 WIB", "Untuk update versi berikutnya. Siapkan ruang kosong 18 GB di HP, atau 25 GB untuk pemain baru. Lamanya masih bisa berubah."],
-      en: ["Maintenance on 31 December, 11:00 to 18:00 (UTC+9)", "For the next version update. Keep 18 GB free on your phone, or 25 GB for new players. The actual length may vary."],
-    },
-    {
-      sampai: "2026-12-31T14:59:00Z",
-      id: ["New Year Countdown Gift, 28 sampai 31 Desember", "Login untuk mengambil hadiah dari New Year Greeting Mails. Mail dikirim tiap hari pukul 09.00 WIB dan bisa terlambat."],
-      en: ["New Year Countdown Gift, 28 to 31 December", "Log in to claim gifts from New Year Greeting Mails. Mail goes out daily at 11:00 (UTC+9) and may arrive late."],
-    },
-    {
-      sampai: "2026-12-31T14:59:00Z",
-      id: ["Banner Quiry: Blind Rudolph sampai 31 Desember", "Selesai pukul 21.59 WIB, 19 jam sesudah event ceritanya."],
-      en: ["The Quiry: Blind Rudolph banner ends on 31 December", "It closes at 23:59 (UTC+9), 19 hours after the story event."],
-    },
     {
       sampai: "2027-01-03T14:59:00Z",
       id: ["Voting Players' Choice Award sampai 3 Januari", "Pilih karya favoritmu di 4th Anniversary Global Creator Contest dan dapatkan Recruit Voucher. Selesai pukul 21.59 WIB. Tautan voting-nya ada di thread postingan X resmi NIKKE."],
@@ -391,14 +382,13 @@ export default {
   angka: [
     {
       judul: t("Jadwal versi sekarang", "Current version schedule"),
-      ket: t("A.C.P.U.! HO HO HOLD IT!, dari poster dan pengumuman resminya. Jam sudah dalam WIB.", "A.C.P.U.! HO HO HOLD IT!, from the official poster and notices. Times are in UTC+9."),
+      ket: t("FAIRY TALE'S END, dari pengumuman resminya. Jam sudah dalam WIB.", "FAIRY TALE'S END, from the official notices. Times are in UTC+9."),
       baris: [
-        { nama: "Bready: Santa Stollen", id: "Sampai 24 Desember, 02.59.", en: "Until 24 December, 04:59." },
-        { nama: "Diesel: Winter Sweets, Brid: Silent Track", id: "Kembali sampai 24 Desember, 02.59.", en: "Rerun until 24 December, 04:59." },
-        { nama: "Quiry: Blind Rudolph", id: "Sampai 31 Desember, 21.59.", en: "Until 31 December, 23:59." },
-        { nama: "Full Burst Day", id: "26 Desember, 03.00 sampai 28 Desember, 02.59.", en: "26 December, 05:00 to 28 December, 04:59." },
-        { nama: "MECHA PATROL DRIFT", id: "Mini game, sampai 31 Desember, 02.59.", en: "Mini game, until 31 December, 04:59." },
-        { nama: "Christmas Village Map", id: "Login 21 hari, sampai 31 Desember, 02.59.", en: "21-day login event, until 31 December, 04:59." },
+        { nama: "FAIRY TALE'S END", id: "Event cerita, sampai 21 Januari, 02.59.", en: "Story event, until 21 January, 04:59." },
+        { nama: "Dorothy: Goddess", id: "SSR baru, Pick Up Recruitment-nya sudah dibuka.", en: "New SSR, and her Pick Up Recruitment is open." },
+        { nama: "Snow White: Heavy Arms", id: "Kembali 31 Desember, 22.00 sampai 22 Januari, 02.59.", en: "Rerun from 1 January, 00:00 to 22 January, 04:59." },
+        { nama: "Dorothy: Goddess - Goddess of Victory", id: "Kostum di Costume Gacha, 31 Desember, 22.00 sampai 22 Januari, 02.59.", en: "Costume in the Costume Gacha, 1 January, 00:00 to 22 January, 04:59." },
+        { nama: "Raid Rush", id: "Sampai 28 Januari, 02.59.", en: "Until 28 January, 04:59." },
         { nama: "COZY ROZY X-MAS", id: "Login 21 hari, sampai 5 Januari, 02.59.", en: "21-day login event, until 5 January, 04:59." },
         { nama: "Players' Choice Award", id: "Voting berhadiah Recruit Voucher, sampai 3 Januari, 21.59.", en: "Vote for Recruit Vouchers, until 3 January, 23:59." },
         { nama: "NIKKE Creator Festival", id: "Untuk kreator, sampai 20 Januari, 21.59.", en: "For creators, until 20 January, 23:59." },
@@ -433,7 +423,7 @@ export default {
       judul: t("Kapan Nikke limited kembali", "When limited Nikkes return"),
       ket: t("Pola dari banner sebelumnya, bukan janji resmi.", "A pattern from past banners, not an official promise."),
       baris: [
-        { nama: t("Musim dingin", "Winter"), id: "Kembali sekali di musim dingin berikutnya, seperti Diesel: Winter Sweets dan Brid: Silent Track bulan ini.", en: "They return once the following winter, like Diesel: Winter Sweets and Brid: Silent Track this month." },
+        { nama: t("Musim dingin", "Winter"), id: "Kembali sekali di musim dingin berikutnya, seperti Diesel: Winter Sweets dan Brid: Silent Track pada Desember 2026.", en: "They return once the following winter, like Diesel: Winter Sweets and Brid: Silent Track in December 2026." },
         { nama: t("Musim panas", "Summer"), id: "Kembali sekali di musim panas berikutnya, seperti Dorothy: Serendipity dan Elegg: Boom and Shock pada Juli 2026.", en: "They return once the following summer, like Dorothy: Serendipity and Elegg: Boom and Shock in July 2026." },
         { nama: t("Tahun Baru", "New Year"), id: "Kembali di Tahun Baru berikutnya. Rapi: Red Hood kembali 1 sampai 22 Januari 2026, dan Snow White: Heavy Arms 1 sampai 22 Januari 2027 (UTC+9).", en: "They return the following New Year. Rapi: Red Hood came back from 1 to 22 January 2026, and Snow White: Heavy Arms returns from 1 to 22 January 2027 (UTC+9)." },
         { nama: "Limited Select Recruit", id: "Tempat Nikke limited yang lebih lama. Versi musim panas ada pada Juni 2026, dan versi musim dingin pada September 2026.", en: "Where older limited Nikkes come back. The summer ones were in June 2026, and the winter ones in September 2026." },

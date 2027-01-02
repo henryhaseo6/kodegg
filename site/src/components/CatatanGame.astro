@@ -5,16 +5,17 @@
 import HapusKredit from "./HapusKredit.astro";
 import { urutanKode } from "../lib/catatan.mjs";
 import { t } from "../lib/i18n.mjs";
+import { hariUbah } from "../lib/time.mjs";
 
-import { isiPanduan as daftarIsi, kelasGame, kelasPaths, menurutSoal, subPaths } from "../lib/halaman-game.mjs";
+import { isiPanduan as daftarIsi, kelasGame, kelasPaths, menurutSoal, subPaths, sudahSelesai } from "../lib/halaman-game.mjs";
 
 /** `riwayat` terisi = game ini punya halaman /update/ dan /panduan/: di sini cukup yang soal kode. */
 interface Props { lang: "id" | "en"; nama: string; catatan: any; kode: any[]; riwayat?: any[] | null; dasar?: string; /** Game sudah tutup: tanpa ajakan menukar kode. */ tutup?: boolean }
 const { lang, nama, catatan: c, kode, riwayat = null, dasar = "", tutup = false } = Astro.props;
 const angka = riwayat ? menurutSoal(c.angka, "kode") : [c.angka ?? []].flat();
 const lain = riwayat ? menurutSoal(c.lain, "kode") : c.lain;
-const isiPanduan = riwayat ? daftarIsi(c, lang).slice(0, 6) : [];
-const kelas = riwayat ? kelasGame(c) : [];
+const isiPanduan = riwayat ? daftarIsi(c, lang).filter((x) => !x.selesai).slice(0, 6) : [];
+const kelas = riwayat ? kelasGame(c).filter((a) => !sudahSelesai(a)) : [];
 const id = lang === "id";
 const tr = t(lang);
 const tgl = (iso) => new Date(iso).toLocaleDateString(id ? "id-ID" : "en-GB", { day: "numeric", month: "short", year: "numeric", timeZone: "Asia/Jakarta" });
@@ -56,7 +57,7 @@ const langkah = [
   <div class="gp-sh">
     <h2 id="gp-catatan">{id ? `Catatan ${nama}` : `${nama} notes`}</h2>
     <span class="gp-fill"></span>
-    <span class="gp-hint">{id ? "diperbarui " : "updated "}<time datetime={c.diperbarui}>{tgl(c.diperbarui)}</time></span>
+    <span class="gp-hint">{id ? "diperbarui " : "updated "}<time datetime={c.diperbarui} data-kg-t="datey">{hariUbah(c.diperbarui, lang, true)}</time></span>
   </div>
   <div class="ct-isi">
     <p>{c.ringkas[lang]}</p>
@@ -190,7 +191,7 @@ const langkah = [
         <h3>{c.panduan.judul?.[lang] ?? (id ? "Panduan dari pemain" : "Guides by players")}</h3>
         <p>{c.panduan.ket[lang]}</p>
         <ul>
-          {c.panduan.daftar.map((p) => (
+          {c.panduan.daftar.filter((p) => !p.khusus).map((p) => (
             <li>
               <a href={p.url} target="_blank" rel="noopener nofollow">{p.nama}</a>{" "}
               {id ? "oleh" : "by"} {p.oleh[lang] ?? p.oleh}{p.waktu && <>, <time datetime={p.waktu}>{new Date(`${p.waktu}-15T00:00:00Z`).toLocaleDateString(id ? "id-ID" : "en-GB", { month: "short", year: "numeric" })}</time></>}: {p[lang]}.

@@ -16,12 +16,13 @@ import KotakAngka from "./KotakAngka.astro";
 import GambarAtas from "./GambarAtas.astro";
 import GameTutup from "./GameTutup.astro";
 import IsiBaris from "./IsiBaris.astro";
+import TeksIkon from "./TeksIkon.astro";
 import KartuKelas from "./KartuKelas.astro";
 import RiwayatUbah from "./RiwayatUbah.astro";
 import TanggalBagian from "./TanggalBagian.astro";
 import TabGame from "./TabGame.astro";
 import "../styles/gamepage.css";
-import { isiKelas, jangkar, kelasGame, kelasPaths, menurutSoal, riwayatGame, subGame, subPaths } from "../lib/halaman-game.mjs";
+import { isiKelas, jangkar, kelasGame, kelasPaths, menurutSoal, riwayatGame, subGame, subPaths, sudahSelesai, topikSamping } from "../lib/halaman-game.mjs";
 import { catatanGame, tanggalGame } from "../lib/catatan.mjs";
 import { judulPas } from "../lib/judul.mjs";
 
@@ -35,6 +36,8 @@ const { lang, kelas: slug, game, kode } = Astro.props;
 const id = lang === "id";
 const c = catatanGame(game.id), cap = tanggalGame(game.id), semua = kelasGame(c), bagian = semua.find((a) => a.kelas.slug === slug), k = bagian.kelas;
 const isi = isiKelas(bagian, lang);
+// Subclass yang menjelaskan cara membukanya sendiri tidak perlu mengirim pembaca ke panduan utama.
+const buka = isi.find((x) => /unlock/i.test(x.b.nama.en ?? x.b.nama));
 const riwayat = await riwayatGame(game.id);
 const paths = kelasPaths(game.dasar, slug), panduan = subPaths(game.dasar, "panduan")[lang], kodePath = `/${lang}/${game.dasar}/`;
 const site = Astro.site.href.replace(/\/$/, "");
@@ -48,12 +51,20 @@ const h1 = k.judul?.[lang] ?? (id ? `Build ${k.nama} ${N}` : `${N} ${k.nama} Bui
 const title = judulPas([`${h1}: ${k.topik[lang]} | KodeGG`, `${h1}: ${k.topik[lang]}`, `${h1} | KodeGG`, h1]);
 const desc = judulPas([`${k.ringkas[lang]} ${id ? "Diperbarui" : "Updated"} ${tgl(ubah, "long")}.`, k.ringkas[lang]], 160);
 
-const tabelStat = topik ? null : menurutSoal(c.angka, "panduan").find((a) => a.baris.some((b) => b.kelas === slug)), stat = tabelStat?.baris.find((b) => b.kelas === slug);
+// Tabel lain boleh ikut menautkan beberapa class (mis. "What changed in …"); tabel stat yang memuat semua class.
+// Topik di samping halaman class (Races) tidak punya stat, dan punya daftar kartunya sendiri.
+const samping = topikSamping(c), perClass = semua.filter((a) => !samping.includes(a)), daftarTopik = topik && !samping.length ? semua : samping;
+const lain = [[id ? "Topik lain" : "Other topics", daftarTopik], [topik ? (id ? "Build per class" : "Class builds") : id ? "Build class lain" : "Other class builds", topik && !samping.length ? [] : perClass]]
+  .map(([h, x]) => [h, x.filter((a) => a !== bagian && !sudahSelesai(a))]).filter(([, x]) => x.length);
+if (!topik) lain.reverse();
+const usai = semua.filter((a) => a !== bagian && sudahSelesai(a));
+if (usai.length) lain.push([id ? "Event yang sudah selesai" : "Past events", usai]);
+const tabelStat = topik ? null : menurutSoal(c.angka, "panduan").find((a) => perClass.every((k) => a.baris.some((b) => b.kelas === k.kelas.slug))), stat = tabelStat?.baris.find((b) => b.kelas === slug);
 const fakta = k.fakta ? k.fakta.map(([nama, x]) => [nama[lang], x]) : [["Solo", k.solo], ["Party", k.party], [id ? "Stat" : "Stats", stat], [id ? "Ras" : "Race", k.ras], ["Heirloom", k.heirloom]].filter(([, x]) => x);
 const asal = k.asal && semua.find((a) => a.kelas.nama === k.asal), turunan = semua.filter((a) => a.kelas.asal === k.nama);
 const dariPemain = (c.panduan?.daftar ?? []).filter((p) => (p.kelas ?? []).includes(slug));
 // Bagian Panduan yang berlaku untuk semua class (boss, belanja, ras, …) ditautkan di bawah, tak disalin ke 13 halaman.
-const umum = menurutSoal(c.angka, "panduan").filter((a) => a !== tabelStat).map((a) => ({ href: `${panduan}#${jangkar(a.judul.en)}`, h: a.judul[lang] }));
+const umum = menurutSoal(c.angka, "panduan").filter((a) => a !== tabelStat && !sudahSelesai(a)).map((a) => ({ href: `${panduan}#${jangkar(a.judul.en)}`, h: a.judul[lang] }));
 
 const jejak = [...game.jejak, { label: N, href: kodePath }, { label: id ? "Panduan" : "Guide", href: panduan }];
 const jsonLd = [
@@ -81,12 +92,13 @@ const jsonLd = [
     <div class="gp-body">
       <div class="gp-main">
         <div class="hk-isi">
+          {sudahSelesai(bagian) && <p class="hk-usai"><b>{id ? "Event ini sudah selesai." : "This event has ended."}</b>{" "}{id ? "Berakhir" : "It ended on"}{" "}<time datetime={bagian.selesai} data-kg-t="datey">{tgl(bagian.selesai, "short")}</time>. {id ? "Panduannya disimpan sebagai arsip, siapa tahu event-nya kembali." : "We keep the guide as an archive in case it returns."}</p>}
           <p class="hk-awal">{bagian.ket[lang]}</p>
           <RiwayatUbah lang={lang} id={game.id} dasar={game.dasar} hal={slug} />
           <dl class="hk-fakta">
-            {fakta.map(([nama, x]) => <div><dt>{nama}</dt><dd>{x[lang]}</dd></div>)}
+            {fakta.map(([nama, x], i) => <div><dt>{nama}</dt><dd><TeksIkon teks={x[lang]} ikon={k.ikonFakta?.[i]} /></dd></div>)}
           </dl>
-          {asal && <p>{id ? "Subclass dari" : "A subclass of"}{" "}<a href={kelasPaths(game.dasar, asal.kelas.slug)[lang]}>{asal.kelas.nama}</a>. {id ? "Cara membukanya ada di" : "How to unlock it is in"}{" "}<a href={`${panduan}#how-to-unlock-the-subclasses`}>{id ? "panduan utama" : "the main guide"}</a>.</p>}
+          {asal && <p>{id ? "Subclass dari" : "A subclass of"}{" "}<a href={kelasPaths(game.dasar, asal.kelas.slug)[lang]}>{asal.kelas.nama}</a>. {id ? "Cara membukanya ada di" : (buka ? "How to unlock it is on" : "How to unlock it is in")}{" "}<a href={buka ? `#${buka.j}` : `${panduan}#how-to-unlock-the-subclasses`}>{buka ? (id ? "halaman ini" : "this page") : id ? "panduan utama" : "the main guide"}</a>.</p>}
           {turunan.length > 0 && <p>{id ? "Subclass-nya" : "Its subclass is"}{" "}{turunan.map((a) => <a href={kelasPaths(game.dasar, a.kelas.slug)[lang]}>{a.kelas.nama}</a>)}.</p>}
 
           <nav id="isi-halaman" class="hk-lompat" aria-label={id ? "Isi halaman" : "On this page"}>
@@ -112,10 +124,10 @@ const jsonLd = [
             <h2>{topik ? (id ? `Bagian lain di panduan ${N}` : `More in the ${N} guide`) : id ? "Berlaku untuk semua class" : "For every class"}</h2>
             <ul class="hk-daftar">{umum.map((x) => <li><a href={x.href}>{x.h}</a></li>)}</ul>
           </section>
-          {semua.length > 1 && <section>
-            <h2>{topik ? (id ? "Topik lain" : "Other topics") : id ? "Build class lain" : "Other class builds"}</h2>
-            <KartuKelas lang={lang} dasar={game.dasar} kelas={semua.filter((a) => a !== bagian)} />
-          </section>}
+          {lain.map(([h, x]) => <section>
+            <h2>{h}</h2>
+            <KartuKelas lang={lang} dasar={game.dasar} kelas={x} />
+          </section>)}
           <BolehSalin lang={lang} />
           <a class="hk-naik" href="#isi-halaman">{id ? "Daftar isi" : "Contents"}</a>
           </div>
@@ -144,6 +156,7 @@ const jsonLd = [
   .hk-isi a { color: var(--tautan); }
   .hk-isi p { margin: 0 0 14px; }
   .hk-awal { font-size: 17px; color: var(--txt); }
+  .hk-isi .hk-usai { padding: 10px 14px; border: 1px solid var(--warn); color: var(--txt); }
   .hk-isi h2 { margin: 34px 0 10px; font-family: "Space Grotesk", sans-serif; font-size: 22px; line-height: 1.3; color: #fff; }
   .hk-isi [id] { scroll-margin-top: 76px; }
   .hk-fakta { margin: 18px 0; border: 1px solid var(--line3); background: var(--surface); }

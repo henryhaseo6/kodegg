@@ -35,7 +35,9 @@ const MILIK_GAME_LAIN = {
   // Kode Treasure Quest (Luck Potion & Speed Potion), diumumkan 5 Jul 2024 di #codes Nosniy Games yang juga dipakai RIVALS (24 Des 2026).
   rivals: ["SUMMERRR", "WRATH"],
   // Diumumkan developer untuk Jungle Life (https://www.roblox.com/events/7055630523357594197), dicatat Roblox Den di Ocean Life (26 Des 2026).
-  "ocean-life": ["KINGLOUIE"],
+  // LOOKOUT: diumumkan untuk Savannah Life ("The Meerkat is out now in Savannah Life ... Use code LOOKOUT for free coins!", grup NOYO
+  // Productions, 1 Jan 2027 16:01 UTC), developer yang sama; dicatat Roblox Den di Ocean Life (2 Jan 2027).
+  "ocean-life": ["KINGLOUIE", "LOOKOUT"],
   "restaurant-tycoon-3": ["builder26", "BikeRide", "Bugs2026", "christmasmiracle"],
   "restaurant-tycoon-2": ["UltrawEats", "grass99", "horse2026", "vip123", "heart5", "gift123", "snowball", "bacon", "thanks5", "outrage", "spotlight", "birthday", "spook1", "10million", "RT3", "EarlyBird"],
 };
@@ -60,12 +62,17 @@ const BUKAN_HADIAH = /^celebrate\b/i;
 // Pengunjung Roblox Den mengirim kode hasil salin-tempel bersama tulisan tombolnya: "PROUDFROG" + "Copy"
 // (20 Des 2026: 60 dari 49.709 entri, semuanya salah). Yang aslinya sudah dikenal dibuang, sisanya dirapikan.
 const TOMBOL = /^(.*[^\s])Copy$/;
+// Label "NEW" ikut tersimpan di kodenya: "CHRONOREX NEW" dan "2MIL NEW" di Drag An Egg (2 Jan 2027, satu-satunya dua di semua data dan
+// arsip). Hanya yang dipisah spasi dan cuma dicatat Den: COSMETICSNEW dan FLOOR3NEW memang ejaan aslinya.
+const LABEL_BARU = /^(.*\S)\s+NEW$/;
+const cumaDen = (c) => (c.sources ?? [c.source]).every((s) => s === "Roblox Den");
+const kodeBersih = (c) => TOMBOL.exec(c.code)?.[1] ?? (cumaDen(c) ? LABEL_BARU.exec(c.code)?.[1] : undefined);
 const kunci = (c) => `${c.game}:${String(c.code).toLowerCase()}`;
 function tanpaTombol(daftar, dikenal) {
-  if (!daftar.some((c) => TOMBOL.test(c.code))) return daftar;
+  if (!daftar.some(kodeBersih)) return daftar;
   const ada = new Set([...daftar, ...dikenal].map(kunci));
   return daftar.flatMap((c) => {
-    const code = TOMBOL.exec(c.code)?.[1];
+    const code = kodeBersih(c);
     if (!code) return [c];
     const k = kunci({ game: c.game, code });
     if (ada.has(k)) return [];
@@ -74,7 +81,7 @@ function tanpaTombol(daftar, dikenal) {
   });
 }
 
-/** Murni: daftar tanpa entri salah catat; hadiah yang bukan hadiah dikosongkan. `dikenal` = entri lain (mis. arsip) pembanding "…Copy". */
+/** Murni: daftar tanpa entri salah catat; hadiah yang bukan hadiah dikosongkan. `dikenal` = entri lain (mis. arsip) pembanding "…Copy" dan "… NEW". */
 export const buangSalahCatat = (daftar, dikenal = []) =>
   tanpaTombol(daftar ?? [], dikenal ?? [])
     .filter((c) => !dariGameLain(c) && !KUNCI.has(`${c.game}:${c.code}`) && !KUNCI_LAIN.has(`${c.game}:${String(c.code).toLowerCase()}`))

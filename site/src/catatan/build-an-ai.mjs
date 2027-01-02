@@ -8,8 +8,8 @@
 // Sengaja TIDAK ditulis: harga Robux, Cash Pack, dan obrolan pribadi pemain. Tak ada yang diuji di dalam game.
 //
 // 26 Des 2026 (malam UTC): halaman per topik (build-an-ai-{santa,awal,gurun,latih,roket,luncur,station}.mjs) dari screenshot dan klip pemain di
-// #community-help, ekspor pemilik situs (28 Des 2026: 9.962 pesan lagi, 27-28 Des). Bug Fix Update = #announcements, 29 Des 2026 03.13 UTC. New Year Update = #announcements, 31 Des 2026 01.16 UTC, dan jam selesainya dari event resminya di Roblox. Mekanismenya sama dengan halaman per class Grimwilds, dengan `kelas.topik`.
-import { t } from "./build-an-ai-gambar.mjs";
+// #community-help, ekspor pemilik situs (28 Des 2026: 9.962 pesan lagi, 27-28 Des). Bug Fix Update = #announcements, 29 Des 2026 03.13 UTC. New Year Update = #announcements, 31 Des 2026 01.16 UTC, dan jam selesainya dari event resminya di Roblox. #community-help 28 sampai 31 Des 2026 (diekspor pemilik situs, 31 Des 2026) dan angka publik Roblox 31 Des 2026. Mekanismenya sama dengan halaman per class Grimwilds, dengan `kelas.topik`.
+import { g, t } from "./build-an-ai-gambar.mjs";
 import { awal } from "./build-an-ai-awal.mjs";
 import { gurun } from "./build-an-ai-gurun.mjs";
 import { latih } from "./build-an-ai-latih.mjs";
@@ -28,17 +28,24 @@ export default {
   halaman: {
     topik: t("Space Data Center, Rocket Program & Grade A", "Space Data Center, Rocket Program & Grade A"),
     update: t(
-      "Semua update Build an AI sejak Desember 2026: Big Warehouse, Desert Site, Rocket Program, dan Space Data Center, lengkap dengan kodenya.",
-      "Every Build an AI update since December 2026: the Big Warehouse, Desert Site, Rocket Program and Space Data Center, with codes.",
+      "Semua update Build an AI sejak Desember 2026: Big Warehouse, Desert Site, Rocket Program, Space Data Center, dan New Year Update, lengkap dengan kodenya.",
+      "Every Build an AI update since December 2026: the Big Warehouse, Desert Site, Rocket Program, Space Data Center and New Year Update, with codes.",
     ),
     panduan: t(
       "Dari PC pertama sampai Desert Hall, cara mendapat grade A, membuat roket, dan membangun Space Data Center.",
       "From your first PC to the Desert Hall, how to get an A grade, build the rocket and set up your Space Data Center.",
     ),
   },
-  diperbarui: "2026-12-31T02:22:00Z",
+  diperbarui: "2026-12-31T08:51:00Z",
   // Penjelasan di "Riwayat perubahan" (lib/log-panduan.mjs); waktu = diperbarui editannya.
   revisi: [
+    { waktu: "2026-12-31T08:51:00Z", di: ["panduan"], id: "Ditambah: bagian New Year Update, dengan isi fireworks stand, jam midnight show, dan cara mendapat 2027 plaque. Angka Astronaut juga dilengkapi.", en: "Added: a New Year Update section with the fireworks stand, the midnight show times and how to get the 2027 plaque. The Astronaut numbers are in too." },
+    { waktu: "2026-12-31T08:51:00Z", di: ["space-station"], id: "Ditambah: harga dan upah Astronaut, dan pendapatan station penuh. Dibetulkan: station penuh butuh 6 truss, bukan 7, dan grade A di Gen 10 dan 11 sudah terlihat di layar pemain.", en: "Added: Astronaut prices and wages, and what a full station earns. Corrected: a full station takes 6 trusses, not 7, and players' screens now show an A on Gen 10 and 11." },
+    { waktu: "2026-12-31T08:51:00Z", di: ["training"], id: "Ditambah: angka grade A dan demand cap untuk Gen 10 dan 11, cara menghitung lama training, dan cara menemukan gangguan lebih cepat.", en: "Added: A grade numbers and demand caps for Gen 10 and 11, how to work out training time, and how to find the fault faster." },
+    { waktu: "2026-12-31T08:51:00Z", di: ["launch"], id: "Dibetulkan: angka booster bisa mencapai 100, dan mengabaikan contract klien tidak kena denda. Ditambah: hasil bersih penerbangan yang penuh pallet klien.", en: "Corrected: the booster number can reach 100, and ignoring a client contract costs no fee. Added: what a flight full of client pallets leaves you." },
+    { waktu: "2026-12-31T08:51:00Z", di: ["rocket"], id: "Ditambah: harga dan waktu tiap tahap launch range, upah engineer, dan resep aman dari seorang pemain.", en: "Added: the price and time of every launch range stage, engineer wages and one player's safe recipe." },
+    { waktu: "2026-12-31T08:51:00Z", di: ["santas-workshop"], id: "Ditambah: isi Sleigh Hall, kegunaan The Nice List, server dari bell keempat, dan Corbel E8 Midnight Gold, yang dijual sampai 2 Januari.", en: "Added: a look inside the Sleigh Hall, what The Nice List is for, the fourth bell's server, and the Corbel E8 Midnight Gold, on sale until 2 January." },
+    { waktu: "2026-12-31T08:51:00Z", di: ["desert-hall"], id: "Ditambah: jumlah dan upah Astronaut, lama kerja Technician per rack, dan urutan memesan pekerjaan listrik.", en: "Added: the number and wages of Astronauts, how long a Technician takes per rack, and when to order the electrical jobs." },
     { waktu: "2026-12-31T02:22:00Z", di: ["space-station"], id: "Dibetulkan: sejak New Year Update, Astronaut bisa memasang rack, kabel, dan menyalakan server di station, dan developer bilang Gen 10 dan 11 bisa mendapat grade A.", en: "Corrected: since the New Year Update, Astronauts can rack, cable and start servers on the station, and the developers say Gen 10 and 11 can get an A." },
     { waktu: "2026-12-31T02:22:00Z", di: ["training"], id: "Ditambah: menurut New Year Update, 2x Cash dan 2x Compute sekarang tetap dihitung saat kamu pergi, dan Gen 10 dan 11 bisa mendapat grade A.", en: "Added: according to the New Year Update, 2x Cash and 2x Compute now count while you are away, and Gen 10 and 11 can get an A." },
     { waktu: "2026-12-31T02:22:00Z", di: ["panduan", "desert-hall"], id: "Ditambah: Astronaut, kru baru untuk space station-mu.", en: "Added: Astronauts, a new kind of crew for your space station." },
@@ -51,8 +58,8 @@ export default {
     { waktu: "2026-12-28T05:54:00Z", di: ["rocket"], id: "Ditambah: racikan roket yang sering dibagikan pemain, yang membuat Glider memuat 8 pallet, dan arti Proven 50 %.", en: "Added: the rocket build many players share, which lets the Glider carry 8 pallets, and what Proven 50 % means." },
   ],
   ringkas: t(
-    "Build an AI adalah tycoon di Roblox tentang merakit komputer di garasi, melatih AI, lalu membesarkannya sampai jadi data center. Gamenya dibuat 14 November 2026 dan sudah dikunjungi 58 juta kali. Kodenya memberi GPU Crate, boost Cash atau training, dan patung avatarmu sendiri.",
-    "Build an AI is a Roblox tycoon where you put together a computer in your garage, train an AI, then grow it into a data center. The game was created on 14 November 2026 and has passed 58 million visits. Its codes give GPU Crates, Cash or training boosts, and a statue of your own avatar.",
+    "Build an AI adalah tycoon di Roblox tentang merakit komputer di garasi, melatih AI, lalu membesarkannya sampai jadi data center. Gamenya dibuat 14 November 2026 dan sudah dikunjungi 63 juta kali. Kodenya memberi GPU Crate, boost Cash atau training, dan patung avatarmu sendiri.",
+    "Build an AI is a Roblox tycoon where you put together a computer in your garage, train an AI, then grow it into a data center. The game was created on 14 November 2026 and has passed 63 million visits. Its codes give GPU Crates, Cash or training boosts, and a statue of your own avatar.",
   ),
   mendatang: [
     {
@@ -62,8 +69,8 @@ export default {
     },
     {
       sampai: "2027-01-02T00:00:00Z",
-      id: ["Santa's shop sampai 1 Januari", "Santa berhenti di bundaran baru di jalan selama 5 menit dari tiap 10 menit, dengan part eksklusif bernomor. Sejak 26 Desember dia juga berhenti di gurun. Sejak 27 Desember dia menjual server Corbel E8 Gingerbread, pengganti Candy Cane."],
-      en: ["Santa's shop until 1 January", "Santa stops at the new roundabout on the street for 5 minutes out of every 10, with exclusive numbered parts. Since 26 December he stops in the desert too. Since 27 December he sells the Corbel E8 Gingerbread server in place of the Candy Cane."],
+      id: ["Santa's shop sampai 1 Januari", "Santa berhenti di bundaran baru di jalan selama 5 menit dari tiap 10 menit, dengan part eksklusif bernomor. Sejak 26 Desember dia juga berhenti di gurun. Sejak 30 Desember dia menjual server Corbel E8 Midnight Gold."],
+      en: ["Santa's shop until 1 January", "Santa stops at the new roundabout on the street for 5 minutes out of every 10, with exclusive numbered parts. Since 26 December he stops in the desert too. Since 30 December he sells the Corbel E8 Midnight Gold server."],
     },
     {
       sampai: "2027-01-04T23:59:00Z",
@@ -99,7 +106,7 @@ export default {
       topik: t("Lost Letters, Elf & Bell", "Lost Letters, Elves & Bells"),
       kartu: t("Jawaban lost letters, urutan upgrade, dan hadiah bell.", "Lost letter answers, upgrade order and bell prizes."),
       ringkas: t("Jawaban 29 lost letters, urutan upgrade mesin, tiap elf, syarat empat bell, dan isi Santa's shop.", "Answers to 29 lost letters, the machine upgrade order, every elf, what the four bells need, and Santa's shop."),
-      utama: { posisi: 50, ...t("Mailroom di Santa's Workshop", "The Mailroom in Santa's Workshop") },
+      utama: { posisi: 85, ...t("Kereta Santa di Sleigh Hall", "Santa's sleigh in the Sleigh Hall") },
       fakta: [
         [t("Terbuka", "Open"), t("Sampai 8 Januari 2027, 07.00 WIB", "Until 8 January 2027, 00:00 UTC")],
         [t("Syarat", "Needs"), t("AI model pertamamu selesai", "Your first finished AI model")],
@@ -112,7 +119,7 @@ export default {
       topik: t("PC Pertama, City Loft & Server", "First PC, City Loft & Servers"),
       kartu: t("PC pertama, loft yang kepanasan, dan rack pertama.", "First PC, an overheating loft and your first racks."),
       ringkas: t("Merakit PC pertama, mendinginkan City loft, belanjaan server Corbel N4, kabel network, dan Row B.", "Building the first PC, cooling the City loft, the Corbel N4 parts list, network wiring and Row B."),
-      utama: { posisi: 45, ...t("Meja garage dengan PC pertama", "The garage bench with the first PC") },
+      utama: { posisi: 40, ...t("PC pertama di garage, dari gambar official gamenya", "The first PC in the garage, from the game's official art") },
       fakta: [
         [t("Garage", "Garage"), t("3,600 W, sampai 7,800 W", "3,600 W, up to 7,800 W")],
         [t("City loft", "City loft"), t("$25,000, 14,400 W", "$25,000, 14,400 W")],
@@ -125,7 +132,7 @@ export default {
       topik: t("Fiber, Technician & Pod", "Fiber, Technicians & Pods"),
       kartu: t("Big Warehouse, Desert Hall, fiber, dan kru.", "Big Warehouse, Desert Hall, fiber and crew."),
       ringkas: t("Biaya tiap pod, membangun Desert Hall, memasang fiber, harga Corbel A8 dan E8, dan memakai Technician.", "What each pod costs, building the Desert Hall, laying fiber, Corbel A8 and E8 prices, and using Technicians."),
-      utama: { posisi: 20, ...t("Desert Hall dari luar", "The Desert Hall from outside") },
+      utama: { posisi: 40, ...t("Lorong server, dari gambar official gamenya", "A server aisle, from the game's official art") },
       fakta: [
         [t("Big Warehouse", "Big Warehouse"), t("$120M atau $200M, 60 bay", "$120M or $200M, 60 bays")],
         [t("Lahan gurun", "Desert land"), t("$10B, sesudah Gen 7", "$10B, after Gen 7")],
@@ -138,7 +145,7 @@ export default {
       topik: t("Grade A, Demand Full & Contract", "Grade A, Demand Full & Contracts"),
       kartu: t("Grade A, demand full, contract, dan co-op.", "Grade A, demand full, contracts and co-op."),
       ringkas: t("Cara mendapat grade A, arti \"demand full\", pendapatan tiap tahap, contract, offline, dan main bareng teman.", "How to get an A grade, what \"demand full\" means, income at each stage, contracts, offline and co-op."),
-      utama: { posisi: 0, ...t("Training Study Buddy menjelang selesai", "Study Buddy close to the end of training") },
+      utama: { posisi: 45, ...t("Hasil training dengan grade S, dari gambar official gamenya", "A training result with an S grade, from the game's official art") },
       fakta: [
         [t("AI model", "AI models"), t("11, dari Chatterbox sampai Galaxy Brain", "11, from Chatterbox to Galaxy Brain")],
         [t("Grade A", "Grade A"), t("Ditentukan di 2 menit terakhir", "Decided in the last 2 minutes")],
@@ -164,25 +171,25 @@ export default {
       topik: t("Memuat Cargo & Landing Pad", "Load Cargo & Landing Pad"),
       kartu: t("Muat cargo, luncurkan, dan daratkan booster.", "Load cargo, launch and land the booster."),
       ringkas: t("Cara memuat cargo, membaca papan LAUNCH, membangun dan memperbaiki landing pad, dan refurbish booster.", "How to load cargo, read the LAUNCH panel, build and repair the landing pad, and refurbish the booster."),
-      utama: { posisi: 75, ...t("Roket sesudah lepas landas", "The rocket after lift-off") },
+      utama: { posisi: 60, ...t("Booster yang sudah mendarat", "A booster that has landed") },
       fakta: [
         [t("Muatan", "Capacity"), t("8 pallet dengan desain standar, 5 dengan Glider", "8 pallets with the standard designs, 5 with the Glider")],
         [t("Propellant", "Propellant"), t("$10B sekali terbang dengan desain standar", "$10B a launch with the standard designs")],
-        [t("Mendarat", "Landing"), t("Mulai dari 60, paling tinggi 98 dari 100", "Starts at 60, 98 in 100 at best")],
+        [t("Mendarat", "Landing"), t("Mulai dari 60 dari 100, lalu naik lewat latihan dan desain", "Starts at 60 in 100, then rises with practice and designs")],
         [t("Lama terbang", "Flight time"), t("Kurang dari 2 menit", "Under 2 minutes")],
       ],
     }),
     halaman("space-station", "Space Data Center", station, {
       judul: t("Panduan Space Data Center Build an AI", "Build an AI Space Data Center Guide"),
-      topik: t("Core Kit, Z8 & Starmind", "Core Kit, Z8 & Starmind"),
+      topik: t("Core Kit, Astronaut & Starmind", "Core Kit, Astronauts & Starmind"),
       kartu: t("Kirim core kit, pasang Corbel Z8, dan latih Starmind.", "Send the core kit, rack Corbel Z8 and train Starmind."),
-      ringkas: t("Isi core kit, cara naik ke station, kebutuhan tiap can, harga part, Corbel Z8, dan melatih Starmind.", "What the core kit holds, how to reach the station, what each can needs, part prices, Corbel Z8 and Starmind."),
+      ringkas: t("Isi core kit, cara naik ke station, kebutuhan tiap can, harga part, Corbel Z8, Astronaut, dan melatih Starmind.", "What the core kit holds, how to reach the station, what each can needs, part prices, Corbel Z8, Astronauts and Starmind."),
       utama: { posisi: 0, ...t("Solar wing dan radiator di orbit", "Solar wings and radiators in orbit") },
       fakta: [
         [t("Core kit", "Core kit"), t("$81B, 8 pallet, satu penerbangan", "$81B, 8 pallets, one flight")],
         [t("Satu can", "One can"), t("3 server module, 3 solar wing, 2 radiator, 32 server", "3 server modules, 3 solar wings, 2 radiators, 32 servers")],
         [t("Ukuran penuh", "Full size"), t("6 can dan 192 server", "6 cans and 192 servers")],
-        [t("AI model", "AI model"), t("Starmind (Gen 10)", "Starmind (Gen 10)")],
+        [t("AI model", "AI model"), t("Starmind (Gen 10) dan Galaxy Brain (Gen 11)", "Starmind (Gen 10) and Galaxy Brain (Gen 11)")],
       ],
     }),
     {
@@ -225,14 +232,15 @@ export default {
     },
     {
       judul: t("Data center di luar angkasa", "Your data center in space"),
-      ket: t("Dari catatan update 26 Desember 2026.", "From the 26 December 2026 update notes."),
+      ket: t("Dari catatan update 26 dan 31 Desember 2026, dilengkapi screenshot pemain.", "From the 26 and 31 December 2026 update notes, filled in with player screenshots."),
       baris: [
         { nama: "Station", kelas: "space-station", id: "Dimulai dari core kit, yang harus kamu kirim sendiri. Tiap penerbangan sesudahnya membuat station-mu makin besar.", en: "It starts with the core kit, which you have to send up yourself. Every flight after that makes your station bigger." },
         { nama: "Crew capsule", id: "Muncul sesudah core kit sampai di orbit. Naik kapsul ini dari launch range untuk pergi ke station dan berjalan di dalamnya.", en: "It appears once the core kit is in orbit. Ride it up from your launch range to visit the station and walk around inside." },
         { nama: "Solar wing", id: "Buka dengan tangan. Di orbit semua dayamu berasal dari matahari.", en: "Open them by hand. In orbit all your power comes from the sun." },
         { nama: "Radiator", id: "Buka dengan tangan juga. Panas hanya bisa keluar lewat radiator.", en: "Open these by hand too. Heat only leaves through radiators." },
         { nama: "Corbel Z8", id: "Server baru yang hanya jalan di luar angkasa. Kirim dengan roket, pasang di rack, lalu colokkan.", en: "A new server that only runs in space. Fly them up, rack them and plug them in." },
-        { nama: "Starmind (Gen 10)", id: "AI model yang hanya bisa dilatih di orbit.", en: "An AI model that only trains in orbit." },
+        { nama: "Astronaut", kelas: "space-station", id: "Memasang server di station untukmu. Paling banyak 2 orang, dan mereka hanya bekerja selama kamu ada di station.", en: "Fits the servers on the station for you. 2 at most, and they only work while you are on the station." },
+        { nama: "Starmind (Gen 10)", kelas: "space-station", id: "AI model yang hanya bisa dilatih di orbit. Sesudahnya ada Galaxy Brain (Gen 11), yang membayar 2 kali lipat.", en: "An AI model that only trains in orbit. After it comes Galaxy Brain (Gen 11), which pays 2 times as much." },
         { nama: t("Kalau penerbangannya gagal", "If a flight is lost"), id: "Cargo-nya ikut hilang, dan laporannya menjelaskan penyebabnya.", en: "Its cargo is lost too, and the report tells you why." },
       ],
     },
@@ -240,7 +248,7 @@ export default {
       judul: t("Perkiraan biaya dan waktu membuat roket", "What a rocket costs in cash and time"),
       ket: t("Dari satu pemain yang menyelesaikannya. Angkamu akan berbeda menurut engineer dan supplier yang kamu pilih.", "From one player who finished it. Yours will differ depending on the engineers and suppliers you choose."),
       baris: [
-        { nama: t("Lahan dan bangunan", "Land and building"), id: "323,5B: lahan 50B, rancangan 2,5B, dan 6 tahap bangunan 271B.", en: "323.5B: 50B for the land, 2.5B for the plans and 271B for the 6 building stages." },
+        { nama: t("Lahan dan bangunan", "Land and building"), kelas: "rocket", id: "323,5B: lahan 50B, rancangan 2,5B, dan 6 tahap bangunan 271B. Dengan kru kecil lebih murah, lihat harga tiap tahapnya.", en: "323.5B: 50B for the land, 2.5B for the plans and 271B for the 6 building stages. A small crew costs less, see the price of each stage." },
         { nama: t("Engineer", "Engineers"), id: "33,5B, termasuk Rhea 5B.", en: "33.5B, including 5B for Rhea." },
         { nama: t("Roketnya", "The rocket"), id: "370,7B, sudah termasuk bahan baku dan perbaikan sekitar 30B.", en: "370.7B, with materials and about 30B of repairs included." },
         { nama: "Total", id: "Sekitar 728B. Panduan aslinya menulis 930B, karena bahan bakunya terhitung dua kali.", en: "About 728B. The original guide says 930B because it counts the materials twice." },
@@ -289,11 +297,26 @@ export default {
         { nama: "Cabler", kelas: "desert-hall", id: "Memasang semua kabel rack, kecuali fiber drum. Kalau pod power, coolant loop, atau fiber belum siap, rack-nya dilewati dan alasannya disebut.", en: "Plugs in every rack cable, except the fiber drum. If pod power, the coolant loop or fiber is not ready, the rack is skipped and they say why." },
         { nama: "Recycler", id: "Membuang kardus dan kemasan kosong.", en: "Clears away empty boxes and packaging." },
         { nama: "Engineer", id: "Membuat dan memeriksa section roket di bawah Rhea.", en: "Builds and inspects rocket sections under Rhea." },
-        { nama: "Astronaut", kelas: "space-station", id: "Memasang rack, kabel, dan menyalakan server di space station-mu. Baru sejak New Year Update.", en: "Racks, cables and starts servers on your space station. New since the New Year Update." },
+        { nama: "Astronaut", kelas: "space-station", id: "Memasang server di space station-mu, sejak New Year Update. Rekrutnya mulai $5B, dan upahnya $75M sampai $125M per server. Paling banyak 2.", en: "Fits servers on your space station, since the New Year Update. Hiring starts at $5B, and wages are $75M to $125M a server. 2 at most." },
+      ],
+    },
+    {
+      judul: "New Year Update",
+      selesai: "2027-01-04T08:00:00Z",
+      ket: t("Barang dan event tahun baru dari update 31 Desember 2026. Barangnya hilang 4 Januari 2027 pukul 15.00 WIB, sedangkan event-nya selesai lebih dulu.", "New Year items and events from the 31 December 2026 update. The items leave on 4 January 2027 at 08:00 UTC, while the events end sooner."),
+      baris: [
+        { nama: "Fireworks stand", id: "Ada di luar tempatmu, dan dibayar dengan Cash. Isinya Roman candle, Night Barrage (kotak berisi 25 tembakan), Confetti cannon, dan 2027 shell yang menulis 2027 di langit.", en: "It stands outside your place and takes Cash. It sells Roman candles, Night Barrage (a box of 25 shots), Confetti cannons and a 2027 shell that writes 2027 in the sky.", foto: [g("fireworks", "Seorang pemain menatanya sendiri di atas pallet: 2027 shell, Night Barrage, Confetti cannon, dan Roman candle", "A player stacked these on pallets: 2027 shells, Night Barrage, Confetti cannons and Roman candles")] },
+        { nama: t("Menyalakan kembang api", "Setting off fireworks"), id: "Taruh di bawah langit terbuka, lalu tahan tombolnya untuk menyalakan sumbunya.", en: "Put it down under open sky, then hold the button to light the fuse." },
+        { nama: t("Jangan pesan terlalu banyak", "Do not order too many"), id: "Pesanan besar datang sebagai kardus lepas, tanpa pallet. Seorang pemain yang memesan 2.000 menyarankan paling banyak 100 sekali pesan.", en: "Big orders arrive as loose boxes, without a pallet. One player who ordered 2,000 suggests 100 at most in one go." },
+        { nama: "Midnight show", id: "Ada 27 pertunjukan, satu untuk tiap tengah malam di dunia. Yang pertama 31 Desember pukul 17.00 WIB, lalu tiap jam. Menurut hitungan kami yang terakhir 1 Januari pukul 19.00 WIB.", en: "There are 27 shows, one for every midnight around the world. The first is on 31 December at 10:00 UTC, then one every hour. By our count the last is on 1 January at 12:00 UTC." },
+        { nama: "2027 plaque", id: "Gratis bersama kembang api: selesaikan AI model pertamamu, lalu main pada 31 Desember atau 1 Januari.", en: "Free, together with fireworks: finish your first AI model, then play on 31 December or 1 January." },
+        { nama: "New Year Crate & Pack", id: "Berisi server 2027, midnight gold rack, dan frame dua lantai dengan 12 graphics card. Empat server bertumpuk membentuk angka 2027.", en: "They hold 2027 servers, midnight gold racks and a two-story frame with 12 graphics cards. Four servers stacked together spell 2027.", foto: [g("servers-2027", "Empat server 2027 di satu rack", "Four 2027 servers in one rack")] },
+        { nama: t("Dekorasi", "Decorations"), id: "Disco ball raksasa untuk langit-langit, dan topi pesta untuk semua pemain.", en: "A giant disco ball for the ceiling, and party hats for every player." },
       ],
     },
     {
       judul: "Santa's Workshop",
+      selesai: "2027-01-08T00:00:00Z",
       ket: t("Event Natal sampai 7 Januari 2027. Jawaban lost letters dan angka tiap mesin ada di halaman khususnya.", "The Christmas event, open until 7 January 2027. Lost letter answers and machine numbers are on its own page."),
       baris: [
         { nama: t("Cara masuk", "How to get in"), kelas: "santas-workshop", id: "Selesaikan AI model pertamamu, lalu lewat pintu merah di jalan atau tekan H.", en: "Finish your first AI model, then go through the red door on the street or press H." },

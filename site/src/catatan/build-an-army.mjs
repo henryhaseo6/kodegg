@@ -8,16 +8,16 @@
 const t = (id, en) => ({ id, en });
 
 export default {
-  diperbarui: "2026-12-21T08:30:00Z",
+  diperbarui: "2026-12-31T09:16:00Z",
   ringkas: t(
     "Build an Army! adalah game Roblox dari studio Guff Inco. Kamu roll untuk mendapat pasukan dan kendaraan langka, menyusunnya jadi pasukan besar, lalu maju sejauh mungkin ke wilayah musuh. Gamenya rilis 26 November 2026 dan sudah dikunjungi 4,7 juta kali.",
     "Build an Army! is a Roblox game by the studio Guff Inco. You roll for rare troops and vehicles, build them into a big army, then march as far as you can into enemy territory. It was released on 26 November 2026 and has passed 4.7 million visits.",
   ),
   mendatang: [
     {
-      sampai: "2026-12-26T14:00:00Z",
-      id: ["Update berikutnya 26 Desember, 20.00 WIB", "Developer menjanjikan banyak konten dan fitur baru. Kode baru sering keluar bersama update."],
-      en: ["The next update lands on 26 December, 13:00 UTC", "The developer promises a lot of new content and features. New codes often come out with an update."],
+      sampai: "2027-01-02T14:00:00Z",
+      id: ["Update berikutnya 2 Januari, 20.00 WIB", "Menurut jadwal resminya di Roblox: zona baru, pasukan baru, pertarungan boss baru, dan Admin Abuse."],
+      en: ["The next update lands on 2 January, 13:00 UTC", "Its official Roblox event lists new zones, new troops, new boss battles and an Admin Abuse."],
     },
   ],
   ejaan: [
@@ -51,8 +51,8 @@ export default {
   ],
   lain: [
     {
-      id: ["Hati-hati Discord palsu", "Pada 10 Desember developer memperingatkan bahwa gamenya sempat menautkan server Discord palsu. Server aslinya bernama Guff Inco., dan tautannya ada di halaman ini."],
-      en: ["Beware of the fake Discord", "On 10 December the developer warned that the game had briefly linked to a fake Discord server. The real one is called Guff Inco., and it is linked on this page."],
+      id: ["Discord resminya pindah", "Sejak 30 Desember 2026 gamenya punya server sendiri bernama Build An Army, diumumkan di server lamanya, Guff Inco. Masuk lewat tautan di halaman ini, karena pada 10 Desember developer sempat memperingatkan soal server palsu."],
+      en: ["The official Discord has moved", "Since 30 December 2026 the game has its own server called Build An Army, announced on its old server, Guff Inco. Join through the link on this page, because on 10 December the developer warned about a fake server."],
     },
   ],
   gambar: [],

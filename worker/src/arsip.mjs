@@ -121,7 +121,9 @@ export function petaKanal(semua, server = []) {
     const s = server.find((x) => x.game === g.id || (x.mode ?? x.modeKotak)?.some((m) => m.game === g.id));
     for (const [cs, c] of Object.entries(g.channel)) if (!cs.startsWith("id-") && cs !== "lainnya") for (const k of c.kanal ?? []) {
       const khusus = (s?.mode || s?.modeKotak) && [slug(g.nama), g.id].some((n) => cs.includes(n));
-      out[k] = { ...(s ? { guildId: s.guildId } : {}), nama: c.nama, ...(khusus ? { game: g.id } : {}) };
+      // Satu game bisa punya dua server (Build an Army! pindah server): server dari tautan postingannya lebih tepat.
+      const guildId = (c.post ?? []).map((p) => String(p.url ?? "").match(new RegExp(`/channels/(\\d+)/${k}/`))?.[1]).find(Boolean) ?? s?.guildId;
+      out[k] = { ...(guildId ? { guildId } : {}), nama: c.nama, ...(khusus ? { game: g.id } : {}) };
     }
   }
   return Object.fromEntries(Object.entries(out).sort(([a], [b]) => (a < b ? -1 : 1)));

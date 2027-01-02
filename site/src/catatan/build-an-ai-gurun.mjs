@@ -1,13 +1,13 @@
 // Halaman "Desert Hall & Crew" di panduan Build an AI: Big Warehouse (Hall 9), lahan gurun, fiber, dan kru.
-// Bahan: layar game di screenshot pemain dan obrolan #community-help Discord resminya, 20 sampai 26 Desember 2026, serta
+// Bahan: layar game di screenshot pemain dan obrolan #community-help Discord resminya, 17 sampai 31 Desember 2026, serta
 // #announcements. Harga liquid loop di gurun dan gaji Recycler belum terlihat di layar mana pun, dan disebut begitu.
 import { g, t } from "./build-an-ai-gambar.mjs";
 
 export const gurun = {
   judul: t("Panduan Big Warehouse, Desert Hall, dan kru", "Big Warehouse, Desert Hall and crew guide"),
   ket: t(
-    "Listrik dan liquid loop tiap pod, membangun Desert Hall, memasang fiber, dan memakai Technician. Angkanya dari layar game di screenshot pemain, 17 sampai 26 Desember 2026.",
-    "Power and liquid loops for each pod, building the Desert Hall, laying fiber and using Technicians. The numbers come from game screens in player screenshots, 17 to 26 December 2026.",
+    "Listrik dan liquid loop tiap pod, membangun Desert Hall, memasang fiber, dan memakai Technician. Angkanya dari layar game di screenshot pemain, 17 sampai 31 Desember 2026.",
+    "Power and liquid loops for each pod, building the Desert Hall, laying fiber and using Technicians. The numbers come from game screens in player screenshots, 17 to 31 December 2026.",
   ),
   baris: [
     {
@@ -16,12 +16,12 @@ export const gurun = {
       en: "The Browser calls it Hall 9. It has 60 bays in 3 pods, 6 rows, and 1,000,000 W of power.",
       butir: {
         id: [
-          "Harganya $200M di semua laporan sebelum Rocket Program Update (19 Desember). Sejak itu sebagian save membayar $120M dan sebagian lagi tetap $200M. Seorang pemain bilang harganya berbeda dengan teman yang mulai di hari yang sama. Kami belum menemukan penyebabnya.",
+          "Harganya $200M di semua laporan sebelum Rocket Program Update (19 Desember). Sejak itu sebagian save membayar $120M dan sebagian lagi tetap $200M. Seorang pemain bilang harganya berbeda dengan teman yang mulai di hari yang sama. Bedanya masih ada pada 30 Desember, dan kami belum menemukan penyebabnya.",
           "Rack lamamu ikut pindah ke pod 1. Colokkan lagi Rack cord dan kabel network-nya.",
           "AC dan kipas lama tidak berguna lagi, karena gedung ini memakai chiller di atap.",
         ],
         en: [
-          "It cost $200M in every report before the Rocket Program Update (19 December). Since then some saves pay $120M and others still $200M. One player says a friend who started on the same day pays the other price. We have not found the reason.",
+          "It cost $200M in every report before the Rocket Program Update (19 December). Since then some saves pay $120M and others still $200M. One player says a friend who started on the same day pays the other price. The difference was still there on 30 December, and we have not found the reason.",
           "Your old racks move into pod 1. Plug their Rack cords and network leads back in.",
           "Old ACs and fans are no use here, because this building uses roof chillers.",
         ],
@@ -181,11 +181,13 @@ export const gurun = {
           "Pod 1 $500M, pod 2 $1B, pod 3 $1.5B.",
           "Tiga pekerjaan berikutnya di daftar itu $2B, $2.5B, dan $3B. Dari urutannya, itu pod 4 sampai 6.",
           "Tiap pod juga butuh liquid loop. Harganya di gurun belum kami lihat.",
+          "Pesan pekerjaan listriknya lebih dulu karena lama, dan isi rack dengan A8 sambil menunggu, saran seorang pemain.",
         ],
         en: [
           "Pod 1 $500M, pod 2 $1B, pod 3 $1.5B.",
           "The next three jobs on the list are $2B, $2.5B and $3B. By their order these are pods 4 to 6.",
           "Each pod also needs a liquid loop. We have not seen the desert price yet.",
+          "Order the electrical jobs first because they take long, and fill racks with A8s while you wait, one player suggests.",
         ],
       },
       foto: [g("desert-pods", "Wiring pod 1 sampai 3 di Desert Hall", "Pod 1 to 3 wiring in the Desert Hall", true)],
@@ -274,14 +276,14 @@ export const gurun = {
           "Cabler, paling banyak 2: memasang kabel di rack yang kamu taruh sendiri. Menurut kebanyakan pemain, dia tidak memasang fiber drum.",
           "Recycler, paling banyak 2: membuang kardus kosong.",
           "Engineer, paling banyak 12: membuat roket.",
-          "Astronaut, sejak New Year Update: memasang rack, kabel, dan menyalakan server di space station-mu. Gaji dan jumlah maksimalnya belum kami ketahui.",
+          "Astronaut, paling banyak 2: memasang server di space station-mu, dengan upah $75M sampai $125M per server. Rinciannya ada di halaman Space Data Center.",
         ],
         en: [
           "Technician, 4 at most: buys, installs and switches on complete racks. Only works in the Desert Hall.",
           "Cabler, 2 at most: plugs in the racks you place yourself. Most players say they do not lay the fiber drum.",
           "Recycler, 2 at most: clears away empty boxes.",
           "Engineer, 12 at most: builds the rocket.",
-          "Astronaut, since the New Year Update: racks, cables and starts servers on your space station. We do not know the wages or the maximum number yet.",
+          "Astronaut, 2 at most: fits servers on your space station, for $75M to $125M a server. The details are on the Space Data Center page.",
         ],
       },
       foto: [g("cablers", "Cabler di tab CREW", "Cablers on the CREW tab", true)],
@@ -296,6 +298,7 @@ export const gurun = {
           "Technician Thrifty: $1.5M per menit.",
           "Technician Pro: $2.5M per menit, bekerja 50% lebih cepat.",
           "Cabler: $250K per kabel, atau $187.5K untuk Thrifty.",
+          "Satu rack butuh kira-kira 8 menit, kata seorang pemain.",
           "Pro lebih murah per rack daripada yang biasa menurut hitungan kami, karena selesai lebih cepat.",
         ],
         en: [
@@ -303,6 +306,7 @@ export const gurun = {
           "Thrifty Technicians: $1.5M a minute.",
           "Pro Technicians: $2.5M a minute, working 50% faster.",
           "Cablers: $250K a cable, or $187.5K for Thrifty.",
+          "One rack takes about 8 minutes, one player says.",
           "By our count a Pro costs less per rack than a Steady one, because the job is done sooner.",
         ],
       },
@@ -339,14 +343,14 @@ export const gurun = {
           "Belum ada pesanan di WORK ORDERS.",
           "Kamu melihatnya di Big Warehouse. Dia hanya bekerja di Desert Hall.",
           "Row-nya belum punya wiring, liquid loop, atau fiber.",
-          "Masih diam: pindah server. Itu berhasil untuk beberapa pemain, walau tidak semua.",
+          "Masih diam: pindah server, atau masuk ke private server. Itu berhasil untuk beberapa pemain, walau tidak semua.",
           "Terakhir, batalkan pesanannya dan pesan lagi. Uangnya kembali, kata seorang pemain.",
         ],
         en: [
           "There is no order in WORK ORDERS.",
           "You are looking at them in the Big Warehouse. They only work in the Desert Hall.",
           "The row is missing its wiring, liquid loop or fiber.",
-          "Still nothing: switch servers. That worked for several players, though not for all.",
+          "Still nothing: switch servers, or join a private server. That worked for several players, though not for all.",
           "Last, cancel the order and place it again. The money comes back, one player says.",
         ],
       },

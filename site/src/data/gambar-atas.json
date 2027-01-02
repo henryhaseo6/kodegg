@@ -1,4 +1,24 @@
 {
+ "cat-heist": {
+  "update": {
+   "src": "/assets/atas/cat-heist-update.webp",
+   "lebar": 768,
+   "tinggi": 432,
+   "asal": "roblox:124293205727084"
+  }
+ },
+ "build-an-ai": {
+  "update": {
+   "src": "/assets/atas/build-an-ai-update.webp",
+   "lebar": 768,
+   "tinggi": 432,
+   "asal": "roblox:94047251687786 (event New Year 2027)"
+  },
+  "lewati": [
+   "/assets/event/build-an-ai/4748815754741285456.webp",
+   "/assets/event/build-an-ai/2615039577427149468.webp"
+  ]
+ },
  "grimwilds": {
   "update": {
    "src": "/assets/atas/grimwilds-update.webp",
@@ -348,6 +368,18 @@
   "posisi": {
    "/assets/galeri/the-woods.webp": 0,
    "/assets/atas/the-woods-update.webp": 0
+  }
+ },
+ "bee-swarm-simulator": {
+  "update": {
+   "src": "/assets/atas/bee-swarm-simulator-update.webp",
+   "lebar": 768,
+   "tinggi": 432,
+   "asal": "roblox badge Hive Combo (84654849607372, 137150023400537, 76163177090890, 86215490991381, 127411603683863), disusun KodeGG",
+   "ket": { "id": "Lima badge Hive Combo", "en": "The five Hive Combo badges" }
+  },
+  "posisi": {
+   "/assets/galeri/bee-swarm-simulator.webp": 50
   }
  },
  "doomsday-defense": {

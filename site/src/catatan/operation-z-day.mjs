@@ -148,6 +148,7 @@ export default {
     },
     {
       judul: t("Slay Bells: event Natal", "Slay Bells: the Christmas event"),
+      selesai: "2027-01-03T23:00:00Z",
       ket: t("Dari pengumuman 12 Desember 2026 dan event resminya di Roblox.", "From the announcement of 12 December 2026 and the official Roblox event."),
       baris: [
         { nama: t("Cara dapat bells", "How to earn bells"), id: "Dari misi, raid, The Gauntlet, dan daily quest.", en: "From missions, raids, The Gauntlet and daily quests." },
@@ -158,6 +159,7 @@ export default {
     },
     {
       judul: t("Golden Presents dan senjata Natal", "Golden Presents and the holiday guns"),
+      selesai: "2027-01-03T23:00:00Z",
       ket: t("Mulai 19 Desember 2026. Raid North Pole menyusul 24 Desember, dan berakhir bersama event shop.", "Started on 19 December 2026. The North Pole Raid followed on 24 December and ends together with the event shop."),
       baris: [
         { nama: t("Tempat mencarinya", "Where to find them"), id: "Misi, raid, The Gauntlet, dan reward track. Barang ini langka.", en: "Missions, raids, The Gauntlet and the reward track. They are rare." },

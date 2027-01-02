@@ -1,10 +1,282 @@
 {
-  "updatedAt": "2026-12-31T07:01:41.509Z",
+  "updatedAt": "2027-01-02T09:01:50.058Z",
   "counts": {
-    "active": 105,
+    "active": 103,
     "archived": 200
   },
   "articles": [
+    {
+      "game": "gi",
+      "gameName": "Genshin Impact",
+      "title": {
+        "en": "Mortal Bound, Legend Forged — Notes on Varka",
+        "id": "Terlahir sebagai Manusia Biasa, Dikenang sebagai Legenda - Fakta tentang Varka"
+      },
+      "excerpt": {
+        "en": "Varka, the Knight of Boreas, has always made it his duty to protect the peace of Mondstadt. Now, having returned from the snowstorms of the far north, he seems to have found a new ",
+        "id": "Knight of Boreas Varka selalu menjadikan menjaga ketenangan Mondstadt sebagai kewajibannya. Setelah kembali dari badai salju di perbatasan utara, sepertinya ia kini punya jawaban b"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/30/0/c50d6b6533b0846f9893974e38a4795d_8503559963503579434.jpeg",
+      "url": "https://www.hoyolab.com/article/48025897",
+      "source": "HoYoLAB",
+      "publishedAt": "2027-01-02T04:10:05.000Z"
+    },
+    {
+      "game": "gi",
+      "gameName": "Genshin Impact",
+      "title": {
+        "en": "Cutscene Animation: \"Matrix of Eternally Transcendent Algorithms\" | Genshin Impact",
+        "id": "Adegan Animasi \"Matrix of Eternally Transcendent Algorithms\" | Genshin Impact"
+      },
+      "excerpt": {
+        "en": "The Heavenly Principles' final defense system, the Matrix of Eternally Transcendent Algorithms, has been activated.",
+        "id": "Mekanisme pertahanan terakhir Prinsip Langit, Matrix of Eternally Transcendent Algorithms, telah diaktifkan."
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/31/0/dc60479623ffbbb0bf82d2e1a8c10203_1102708614523307119.jpeg",
+      "url": "https://www.hoyolab.com/article/48025823",
+      "source": "HoYoLAB",
+      "publishedAt": "2027-01-02T04:00:04.000Z"
+    },
+    {
+      "game": "zzz",
+      "gameName": "Zenless Zone Zero",
+      "title": {
+        "en": "Who would you most like to ride with all the way to the end of this New Year's journey?",
+        "id": "Dalam perjalanan menyambut tahun baru ini, dengan siapa kamu paling ingin naik jeepney sampai akhir?"
+      },
+      "excerpt": {
+        "en": "There are still empty seats on the jeepney— Who would you most like to ride with all the way to the end of this New Year's journey? Thank you @cioccolato_kun for the amazing artwor",
+        "id": "Masih ada kursi kosong di jeepney— Dalam perjalanan menyambut tahun baru ini, dengan siapa kamu paling ingin naik jeepney sampai akhir? Terima kasih @cioccolato_kun untuk karyanya "
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/28/53a758e92e181b0fa467a7d2c688324a_974981408283922.png",
+      "url": "https://www.hoyolab.com/article/48016931",
+      "source": "HoYoLAB",
+      "publishedAt": "2027-01-01T10:30:04.000Z"
+    },
+    {
+      "game": "gi",
+      "gameName": "Genshin Impact",
+      "title": {
+        "en": "Cutscene Animation: \"Born of Love\" | Genshin Impact",
+        "id": "Adegan Animasi \"Terlahir dari Cinta\" | Genshin Impact"
+      },
+      "excerpt": {
+        "en": "Drawing on the power and authority of a Descender, the Tsaritsa lifted the curse that bound the hilichurls. \"Let children born of love suffer this world's agonies no longer.\"",
+        "id": "Dengan kekuatan dan kedudukan Descender, Tsaritsa membatalkan kutukan yang menyelimuti para Hilichurl. \"Jangan biarkan anak-anak yang terlahir dari cinta menanggung penderitaan dun"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/31/0/8aef32c92dfbf0aeb270d4dd2c21cc86_21093598501745705.jpeg",
+      "url": "https://www.hoyolab.com/article/48016650",
+      "source": "HoYoLAB",
+      "publishedAt": "2027-01-01T10:00:04.000Z"
+    },
+    {
+      "game": "zzz",
+      "gameName": "Zenless Zone Zero",
+      "title": {
+        "en": "Happy Birthday Qingyi | All Dolled Up",
+        "id": "Selamat Ulang Tahun, Qingyi | Tampil Menawan"
+      },
+      "excerpt": {
+        "en": "\"I had to pull the birthday girl card just to get Zhu Yuan to take a single day off.\" \"But she didn't sit still for even half a minute. Next thing I knew, she'd roped Seth and the ",
+        "id": "\"Aku sampai harus memakai alasan kalau ini hari ulang tahunku supaya Zhu Yuan mau mengambil cuti sehari saja.\" \"Ternyata dia malah tidak bisa diam, dia langsung mengajak Seth dan y"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/31/0/a5211ed7f1a2b928939f62f7675ea1ce_4066684507180471084.png",
+      "url": "https://www.hoyolab.com/article/48012930",
+      "source": "HoYoLAB",
+      "publishedAt": "2027-01-01T04:15:07.000Z"
+    },
+    {
+      "game": "zzz",
+      "gameName": "Zenless Zone Zero",
+      "title": {
+        "en": "The Finality of the Day | Version 3.4 Content Preview (Phase II)",
+        "id": "Senjakala Hari Itu | Preview Konten Versi 3.4 (Tahap 2)"
+      },
+      "excerpt": {
+        "en": "Hey there, Proxies! Phase II of Version 3.4 is now live! S-Rank Agents Kafka (Electric - Anomaly) and Alice (Physical - Anomaly), along with S-Rank W-Engines Requiem Araneae (Anoma",
+        "id": "Halo, Proxy! Versi 3.4 tahap 2 sudah dimulai! Agen Tier-S Kafka (Electric - Anomaly) & Alice (Physical - Anomaly) serta W-Engine Tier-S Requiem Araneae (Anomaly) & Practiced Perfec"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/31/0/5df5d6aa3e524c885860b02f4161d2b0_2277282529044837963.png",
+      "url": "https://www.hoyolab.com/article/48012833",
+      "source": "HoYoLAB",
+      "publishedAt": "2027-01-01T04:10:07.000Z"
+    },
+    {
+      "game": "zzz",
+      "gameName": "Zenless Zone Zero",
+      "title": {
+        "en": "Fresh Start 丨 Manifesting New Wishes",
+        "id": "Dimulai dari Awal | Mewujudkan Harapan Baru"
+      },
+      "excerpt": {
+        "en": "\"If I remember correctly... everyone's performance review should be completed by now, right?\" \"It's the first day of the new year, Eldreda! Even if it's not for work, we can still ",
+        "id": "\"Seingatku... evaluasi kinerja semua orang harusnya sudah selesai, kan?\" \"Ini hari pertama tahun baru, Eldreda. Bahkan kalau bukan untuk urusan kerja, kita tetap bisa mengadakan pe"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/31/0/d1a96f00506fb418bb738111d5d0be28_4209278649419130857.jpeg",
+      "url": "https://www.hoyolab.com/article/48012680",
+      "source": "HoYoLAB",
+      "publishedAt": "2027-01-01T04:00:06.000Z"
+    },
+    {
+      "game": "gi",
+      "gameName": "Genshin Impact",
+      "title": {
+        "en": "Cutscene Animation: \"The Continuation of Fate\" | Genshin Impact",
+        "id": "Adegan Animasi \"Kelanjutan dari Takdir\" | Genshin Impact"
+      },
+      "excerpt": {
+        "en": "You broke the seal of time and space and witnessed another fate unfold. Now, the Tsaritsa returns to write the next verse in the song of defiance.",
+        "id": "Setelah memecahkan segel waktu dan ruang, kalian menyaksikan sebuah takdir yang \"lain\". Dengan kembalinya Tsaritsa, nyanyian perlawanan pun berkumandang lagi."
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/31/0/eefe1bdac81b2fe7af23b68784d70a17_4988357644645208866.jpeg",
+      "url": "https://www.hoyolab.com/article/48012679",
+      "source": "HoYoLAB",
+      "publishedAt": "2027-01-01T04:00:06.000Z"
+    },
+    {
+      "game": "zzz",
+      "gameName": "Zenless Zone Zero",
+      "title": {
+        "en": "ZZZ Jan 2027 Calendar Wallpaper",
+        "id": "Kalender Wallpaper ZZZ Januari 2027"
+      },
+      "excerpt": {
+        "en": "\"Happy New Year! And... long time no see, New Eridu.\" \"We've been through many unforgettable moments in the past year together. This year, I hope everyone will be able to set your ",
+        "id": "\"Selamat Tahun Baru! Dan... sudah lama tidak berjumpa, New Eridu.\" \"Tahun lalu, kita bersama-sama melewati banyak momen tak terlupakan. Tahun ini, semoga kita semua terus melangkah"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/31/0/7e9255afa8858445d781c4579485895c_5948201069422361925.jpeg",
+      "url": "https://www.hoyolab.com/article/48012451",
+      "source": "HoYoLAB",
+      "publishedAt": "2027-01-01T03:30:05.000Z"
+    },
+    {
+      "game": "hsr",
+      "gameName": "Honkai: Star Rail",
+      "title": {
+        "en": "Stellar Photography | Astral Express Livestream Returns",
+        "id": "Foto Perjalanan Antarbintang | Live Streaming Astral Express Hadir Kembali"
+      },
+      "excerpt": {
+        "en": "Share this moment with everyone and set forth together in laughter and smiles. The Astral Express livestream returns! \"Thanks for the likes and support, everyone! Presenting this n",
+        "id": "Bagikan momen ini ke semua orang, dan melangkahlah bersama dengan penuh tawa. Live streaming Astral Express hadir kembali! \"Terima kasih sudah menyukai dan memberi dukungan, semuan"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/31/97c1e0fa854c1795c9f7409f3c170fe5_3108962659765758715.jpg",
+      "url": "https://www.hoyolab.com/article/48006264",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-31T16:00:06.000Z"
+    },
+    {
+      "game": "tot",
+      "gameName": "Tears of Themis",
+      "title": {
+        "en": "✦Birthday System Update✦",
+        "id": "✦Birthday System Update✦"
+      },
+      "excerpt": {
+        "en": "Receive an exclusive birthday surprise and share romantic moments together. Starting 2027/1/1 at 00:00, the Birthday System has been updated! Brand-new voiced story content is now ",
+        "id": "Receive an exclusive birthday surprise and share romantic moments together. Starting 2027/1/1 at 00:00, the Birthday System has been updated! Brand-new voiced story content is now "
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/28/1685a185039bf95fa39065c6268ad45d_5760762819324924663.jpg",
+      "url": "https://www.hoyolab.com/article/48002815",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-31T11:00:04.000Z"
+    },
+    {
+      "game": "zzz",
+      "gameName": "Zenless Zone Zero",
+      "title": {
+        "en": "This one, this one, and this one—I want them all!",
+        "id": "Ilustrasi Seri Hitung Mundur Akhir Tahun SEA: Indonesia"
+      },
+      "excerpt": {
+        "en": "This one, this one, and this one—I want them all! Thank you @ericx_gasi for the amazing artwork! Redeem Code: SEASUNBRINGER",
+        "id": "Yang ini, yang ini, dan yang ini—aku mau semuanya! Terima kasih @ericx_gasi untuk karyanya yang luar biasa! Redeem Code: SEASUNBRINGER"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/30/129919c2c7cca4c48df23ef688b1bc5e_7474914875075984552.png",
+      "url": "https://www.hoyolab.com/article/48002525",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-31T10:30:03.000Z"
+    },
+    {
+      "game": "gi",
+      "gameName": "Genshin Impact",
+      "title": {
+        "en": "Story Teaser: What Cannot Be Remembered | Genshin Impact",
+        "id": "Teaser Kisah: Tak Terkenang Lagi | Genshin Impact"
+      },
+      "excerpt": {
+        "en": "In all that remains of the Third Descender, you find the memories he kept hidden. Frozen in time were not only his regrets and his love, but also the hope he fought so hard to leav",
+        "id": "Di dalam jasad terakhir Descender Ketiga, kamu melihat kenangan yang ia sembunyikan. Yang terbekukan di dalamnya bukan hanya penyesalan dan cinta, tapi juga harapan yang dia tingga"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/31/0/2af8938cf772e2454f476bc2e8444f57_8769891625727484424.jpeg",
+      "url": "https://www.hoyolab.com/article/48002343",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-31T10:10:04.000Z"
+    },
+    {
+      "game": "gi",
+      "gameName": "Genshin Impact",
+      "title": {
+        "en": "Story Teaser: ...Be Remembered | Genshin Impact",
+        "id": "Teaser Kisah: ...Terkenang Lagi | Genshin Impact"
+      },
+      "excerpt": {
+        "en": "In all that remains of... you find the memories... kept hidden...",
+        "id": "Di dalam jasad terakhir ... , kamu melihat kenangan yang ... sembunyikan."
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/31/0/6714d9c35360c66958b47c15fc628b6a_1641579786292243435.jpeg",
+      "url": "https://www.hoyolab.com/article/48002247",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-31T10:00:04.000Z"
+    },
+    {
+      "game": "gi",
+      "gameName": "Genshin Impact",
+      "title": {
+        "en": "Notice Regarding Recent Enforcement Actions Against the Unauthorized Use of Third-Party Tools",
+        "id": "Pengumuman Penanganan atas Pelanggaran Penggunaan Alat Pihak Ketiga Baru-baru Ini"
+      },
+      "excerpt": {
+        "en": "Dear Travelers, The unauthorized use of third-party tools to modify game data and obtain in-game rewards through illegitimate means has been an ongoing issue, seriously undermining",
+        "id": "Dear Traveler, Untuk waktu yang cukup lama, di dalam game terus ada sebagian Traveler yang melanggar aturan dengan menggunakan alat pihak ketiga untuk mengubah data game dan memper"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/31/05c288b456815fbaf6aeb54f362f4f9f_8810996530269266940.png",
+      "url": "https://www.hoyolab.com/article/48001694",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-31T09:00:03.000Z"
+    },
+    {
+      "game": "gi",
+      "gameName": "Genshin Impact",
+      "title": {
+        "en": "\"The World She Loves\" Version 7.3 Events Preview - Phase II",
+        "id": "Preview Event Versi 7.3 - Tahap 2 \"Dunia yang Ia Cintai\""
+      },
+      "excerpt": {
+        "en": "Hello Traveler! Let's take a look at the latest events! The \"The Wind's Refrain, the Flower's Name\" event, the limited-time reward event for the \"The World She Loves\" Archon Quest,",
+        "id": "Halo, Traveler semua! Yuk kita lihat sama-sama event apa saja yang sedang berlangsung akhir-akhir ini! Event \"Senandung Angin dan Nama Bunga\", event hadiah terbatas Quest Archon \"D"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/30/0/e6f4f31b769ea3b2763035b543c14bd7_2951055437546546715.jpeg",
+      "url": "https://www.hoyolab.com/article/48001275",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-31T08:10:06.000Z"
+    },
+    {
+      "game": "gi",
+      "gameName": "Genshin Impact",
+      "title": {
+        "en": "Version 7.3 Event Wishes Notice - Phase II",
+        "id": "Pengumuman Event Permohonan Versi 7.3: Edisi 2"
+      },
+      "excerpt": {
+        "en": "Event Wish \"Angel's Reverie\" - Boosted Drop Rate for \"Clamor Within\" Nicole (Pyro)! Travelers, stock up on weapons and characters in the event wish to make your party stronger in c",
+        "id": "Event Permohonan \"Lamunan Mimpi Malaikat\": Persentase Perolehan \"Clamor Within\" Nicole (Pyro) Meningkat! Dapatkan Senjata dan Karakter di Event Permohonan untuk membuat party menja"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/30/0/ece2ef24d8ec9009f7ac8773d68aa19d_8133929795143351274.jpeg",
+      "url": "https://www.hoyolab.com/article/48001187",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-31T08:00:06.000Z"
+    },
     {
       "game": "zzz",
       "gameName": "Zenless Zone Zero",
@@ -214,6 +486,22 @@
       "publishedAt": "2026-12-30T04:00:03.000Z"
     },
     {
+      "game": "wuwa",
+      "gameName": "Wuthering Waves",
+      "title": {
+        "en": "Version 4.0 Story Cinematics Wallpaper",
+        "id": "Version 4.0 Story Cinematics Wallpaper"
+      },
+      "excerpt": {
+        "en": "\"War's got no good in it, and peace ain't something you throw away.\"",
+        "id": "\"War's got no good in it, and peace ain't something you throw away.\""
+      },
+      "image": "https://hw-media-cdn-mingchao.kurogame.com/object/1798560000000/qmvnb2n5166ht1wve8-1798598743364.jpg",
+      "url": "https://wutheringwaves.kurogames.com/en/main/news/detail/6094",
+      "source": "Wuthering Waves",
+      "publishedAt": "2026-12-30T02:49:30.000Z"
+    },
+    {
       "game": "zzz",
       "gameName": "Zenless Zone Zero",
       "title": {
@@ -294,38 +582,6 @@
       "publishedAt": "2026-12-29T04:00:07.000Z"
     },
     {
-      "game": "gi",
-      "gameName": "Genshin Impact",
-      "title": {
-        "en": "\"The Wind's Refrain, the Flower's Name\" Event: Take Part to Obtain the Event-Exclusive Weapon \"Blazing Lionfang\" (Claymore)",
-        "id": "Event \"Senandung Angin dan Nama Bunga \": Ikuti dan Dapatkan Senjata Eksklusif Event, Blazing Lionfang (Claymore)"
-      },
-      "excerpt": {
-        "en": "〓Event Rewards〓 〓Event Duration〓 〓Eligibility〓 Adventure Rank 20 or above Complete Archon Quest Prologue: Act III \"Song of the Dragon and Freedom\" ※ Complete the Archon Quest Chapt",
-        "id": "〓 Hadiah Event 〓 〓 Waktu Event 〓 〓 Syarat Partisipasi 〓 Rank Adventure Lv. 20 ke atas Telah menyelesaikan Quest Archon Prolog: Bag. III \"Lagu Naga dan Kebebasan\" ※ Selesaikan Quest"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/25/8ade88efb017b5cdf1ed4ec78af4aba7_5416471410696703039.jpg",
-      "url": "https://www.hoyolab.com/article/47979385",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-29T04:00:07.000Z"
-    },
-    {
-      "game": "gi",
-      "gameName": "Genshin Impact",
-      "title": {
-        "en": "Anastasya Animated Music Video - \"And the Snow Falls\" | Genshin Impact",
-        "id": "Video Musik Animasi Anastasya - \"Turunnya Salju\" | Genshin Impact"
-      },
-      "excerpt": {
-        "en": "This special EP, \"And the Snow Falls,\" was produced by the HOYO-MiX music team and features vocals by polnalyubvi.",
-        "id": "Mini album spesial \"Turunnya Salju\" diciptakan oleh tim HOYO-MiX dan dinyanyikan oleh penyanyi polnalyubvi."
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/29/7b4ca0ee4e4fb08da2ad88419c1ea559_8604095351000033734.jpg",
-      "url": "https://www.hoyolab.com/article/47979384",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-29T04:00:06.000Z"
-    },
-    {
       "game": "tot",
       "gameName": "Tears of Themis",
       "title": {
@@ -358,118 +614,6 @@
       "publishedAt": "2026-12-28T12:00:04.000Z"
     },
     {
-      "game": "zzz",
-      "gameName": "Zenless Zone Zero",
-      "title": {
-        "en": "SEA Year-End Countdown Series Artwork: Vietnam Edition",
-        "id": "Ilustrasi Seri Hitung Mundur Akhir Tahun SEA: Vietnam"
-      },
-      "excerpt": {
-        "en": "This freshly baked banh mi—who would you like to share the first bite with? 4 Days Until New Year! Thank you @vioarry for the amazing artwork! Redeem Code: SEASUNBRINGER",
-        "id": "Baguette yang baru keluar dari oven ini, dengan siapa kamu ingin berbagi gigitan pertama? 4 Hari Menuju Tahun Baru! Terima kasih @vioarry untuk karyanya yang luar biasa! Redeem Cod"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/26/791879ae0bfe9bee6e3244acdea822c0_5959281091859290598.png",
-      "url": "https://www.hoyolab.com/article/47972081",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-28T10:30:06.000Z"
-    },
-    {
-      "game": "zzz",
-      "gameName": "Zenless Zone Zero",
-      "title": {
-        "en": "Wallpaper Share | Robin & Kafka Theme Wallpapers",
-        "id": "Berbagi Wallpaper | Wallpaper Bertema Robin & Kafka"
-      },
-      "excerpt": {
-        "en": "Hey Proxies! Today, we're bringing you Robin and Kafka-themed wallpapers! Ehn na nu-neh, welcome, new friends! Feel free to download & use them! ▼ More Wallpapers https://hoyo.link",
-        "id": "Hari ini kami membawakan wallpaper bertema Robin & Kafka untuk para Proxy! Ehn-ne, selamat datang teman-teman baru! Jangan lupa untuk mengunduh & menggunakannya ya~ ▼ Wallpaper Lai"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/28/0/9afec3f43bfebdfce1260de71d3887e1_6395913483601010818.jpeg",
-      "url": "https://www.hoyolab.com/article/47971953",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-28T10:15:08.000Z"
-    },
-    {
-      "game": "zzz",
-      "gameName": "Zenless Zone Zero",
-      "title": {
-        "en": "Requiem Araneae W-Engine Showcase Video",
-        "id": "Requiem Araneae W-Engine Showcase Video"
-      },
-      "excerpt": {
-        "en": "The \"Requiem Araneae\" Signal Search event is about to begin! From 2027/01/01 12:00 (server time) – 2027/01/21 14:59 (server time), reception rate for the limited S-Rank W-Engine Re",
-        "id": "The \"Requiem Araneae\" Signal Search event is about to begin! From 2027/01/01 12:00 (server time) – 2027/01/21 14:59 (server time), reception rate for the limited S-Rank W-Engine Re"
-      },
-      "image": "https://vod-static.hoyolab.com/4/2026-12-28/transcoded/142136414357199310848_captions.0000000.jpg",
-      "url": "https://www.hoyolab.com/article/47971839",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-28T10:00:04.000Z"
-    },
-    {
-      "game": "zzz",
-      "gameName": "Zenless Zone Zero",
-      "title": {
-        "en": "Agent Mechanics Intro | Kafka",
-        "id": "Pengenalan Mekanisme Agen | Kafka"
-      },
-      "excerpt": {
-        "en": "The update is almost complete... Combat-related information for Agent Kafka has been recorded in the database. Key content analysis complete. Please take a look. \"Ready? It's time ",
-        "id": "Update akan segera selesai... Informasi terkait pertarungan dari Agen Kafka telah dicatat di database. Analisis informasi krusial telah selesai. Silakan diperiksa! \"Sudah siap? Saa"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/25/0/599b8cd1044a820807e8231238b384a7_197074221717255599.png",
-      "url": "https://www.hoyolab.com/article/47969531",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-28T04:30:08.000Z"
-    },
-    {
-      "game": "zzz",
-      "gameName": "Zenless Zone Zero",
-      "title": {
-        "en": "Kafka Character Demo - \"Spy the Spider\" | Zenless Zone Zero",
-        "id": "Demo Karakter Kafka \"Jejak Sang Laba-Laba\" | Zenless Zone Zero"
-      },
-      "excerpt": {
-        "en": "\"An opening that stands apart from any other, a plot twist that's gorgeously executed, and a contrast that's flawlessly subtle yet powerful — if this were a play, it'd have every l",
-        "id": "\"Pembukaan yang begitu unik, perubahan alur yang begitu memukau, dan kontras yang halus tapi kuat. Kalau ini sebuah drama pendek, para penonton pasti akan terpikat!\" \"Tapi... ke ma"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/28/6422099915c6e62c5f8ccb1c05c8744e_8112475305885606282.png",
-      "url": "https://www.hoyolab.com/article/47969320",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-28T04:00:05.000Z"
-    },
-    {
-      "game": "zzz",
-      "gameName": "Zenless Zone Zero",
-      "title": {
-        "en": "SEA Year-End Countdown Series Artwork: Malaysia Edition",
-        "id": "Ilustrasi Seri Hitung Mundur Akhir Tahun SEA: Malaysia"
-      },
-      "excerpt": {
-        "en": "I opened this durian myself—want to give it a try? 5 Days Until New Year! Thank you @ArtofMiin for the amazing artwork! Redeem Code: SEASUNBRINGER",
-        "id": "Durian ini kubuka sendiri, mau coba? 5 Hari Menuju Tahun Baru! Terima kasih @ArtofMiin untuk karyanya yang luar biasa! Redeem Code: SEASUNBRINGER"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/26/9d1891aa4733d188147d141c456c6ffd_5166162664244157865.png",
-      "url": "https://www.hoyolab.com/article/47962195",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-27T10:30:06.000Z"
-    },
-    {
-      "game": "gi",
-      "gameName": "Genshin Impact",
-      "title": {
-        "en": "\"Winter Funfair Frolic\" Is Coming Soon!",
-        "id": "\"Winter Funfair Frolic\" Is Coming Soon!"
-      },
-      "excerpt": {
-        "en": "Hello Travelers, the \"Winter Funfair Frolic\" event will be available on December 28~ Complete Warm Winter Missions to obtain the exclusive \"Angry Stomp\" action, winter-themed bubbl",
-        "id": "Hello Travelers, the \"Winter Funfair Frolic\" event will be available on December 28~ Complete Warm Winter Missions to obtain the exclusive \"Angry Stomp\" action, winter-themed bubbl"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/25/ac91d9d6859d1203af780011c8d9d782_4076892111565900621.jpg",
-      "url": "https://www.hoyolab.com/article/47961980",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-27T10:00:04.000Z"
-    },
-    {
       "game": "hsr",
       "gameName": "Honkai: Star Rail",
       "title": {
@@ -484,22 +628,6 @@
       "url": "https://www.hoyolab.com/article/47950055",
       "source": "HoYoLAB",
       "publishedAt": "2026-12-26T04:00:06.000Z"
-    },
-    {
-      "game": "gi",
-      "gameName": "Genshin Impact",
-      "title": {
-        "en": "Looking Ahead: The Journey Continues",
-        "id": "Melihat ke Depan: Perjalanan Akan Terus Berlanjut"
-      },
-      "excerpt": {
-        "en": "The battle against the Heavenly Principles has drawn to a close for now, and you and your twin are preparing to set out together... But before you set out, there are still distant ",
-        "id": "Pertarungan melawan Prinsip Langit telah berakhir, dan perjalananmu bersama saudara kembarmu kini memasuki tahap persiapan .... Dan sebelum berangkat, Teyvat juga masih punya tempa"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/25/0/8178ab396bf7f8aba92f61ab036eeaf3_2245606387858218126.jpeg",
-      "url": "https://www.hoyolab.com/article/47950053",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-26T04:00:05.000Z"
     },
     {
       "game": "hsr",
@@ -566,22 +694,6 @@
       "publishedAt": "2026-12-24T06:00:07.000Z"
     },
     {
-      "game": "gi",
-      "gameName": "Genshin Impact",
-      "title": {
-        "en": "The Secret to Becoming a Better Maid? Never Stop Learning!",
-        "id": "Jadilah Pelayan yang Lebih Baik. Jangan Pernah Berhenti Berlatih!"
-      },
-      "excerpt": {
-        "en": "As Head Maid of Zapolyarny Palace, Danica has her hands full keeping the palace spotless and orderly, handling a mountain of daily duties, and training aspiring maids. This time, s",
-        "id": "Sebagai Kepala Pelayan istana, Danica tidak hanya harus menjaga kebersihan dan ketertiban Zapolyarny Palace serta menangani berbagai urusan sehari-hari yang rumit, tetapi juga perl"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/23/50224b689adf5c82b853f2ddeeafc091_4904234167968721149.jpg",
-      "url": "https://www.hoyolab.com/article/47927318",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-24T04:00:03.000Z"
-    },
-    {
       "game": "tot",
       "gameName": "Tears of Themis",
       "title": {
@@ -630,22 +742,6 @@
       "publishedAt": "2026-12-24T03:00:02.000Z"
     },
     {
-      "game": "gi",
-      "gameName": "Genshin Impact",
-      "title": {
-        "en": "\"Team Cryo Archon\" Offline Event Recap! 📸",
-        "id": "Foto-foto Event Offline \"Team Cryo Archon\" Sudah Hadir! 📸"
-      },
-      "excerpt": {
-        "en": "〓\"Team Cryo Archon\" In-Game Photo Taking Event Winners Announcement🏆〓 See the full list of winners here: https://hoyo.link/pKgI8L8nk Winners, please complete the Google Form by Ja",
-        "id": "〓 Pengumuman Pemenang Event Tangkapan Layar Online \"Team Cryo Archon\" 🏆 〓 Berikut adalah para pemenang event online-nya: https://hoyo.link/pKgI8L8nk Mohon para pemenang untuk meng"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/23/3518f714eba106be008fa03fb20ee665_5358629555173737700.jpg",
-      "url": "https://www.hoyolab.com/article/47926823",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-24T03:00:02.000Z"
-    },
-    {
       "game": "hsr",
       "gameName": "Honkai: Star Rail",
       "title": {
@@ -678,22 +774,6 @@
       "publishedAt": "2026-12-23T06:05:04.000Z"
     },
     {
-      "game": "hsr",
-      "gameName": "Honkai: Star Rail",
-      "title": {
-        "en": "\"Event With Rewards\" Honkai: Star Rail × Zenless Zone Zero Collaboration Strategy Discussion Event",
-        "id": "[Event Berhadiah] Event Diskusi Panduan Strategi Kolaborasi \"Honkai: Star Rail\" × \"Zenless Zone Zero\""
-      },
-      "excerpt": {
-        "en": "Traveler from the Film Reel The phantom of Finality returns once more, and destiny's coercion follows like a shadow. Deep within the anomaly, a traveler from another cosmos eagerly",
-        "id": "Pengembara dari Rol Film Bayangan Finality muncul kembali, ancaman takdir terus membayangi. Jauh di dalam anomali tersebut, seorang pengembara dari alam semesta lain menantikan ked"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/21/b44ef4354aa7d8e9bbd51b6b561454d2_5322580988937759890.jpg",
-      "url": "https://www.hoyolab.com/article/47913650",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-23T04:00:06.000Z"
-    },
-    {
       "game": "tot",
       "gameName": "Tears of Themis",
       "title": {
@@ -713,6 +793,22 @@
       "game": "hsr",
       "gameName": "Honkai: Star Rail",
       "title": {
+        "en": "\"Event With Rewards\" Honkai: Star Rail × Zenless Zone Zero Collaboration Strategy Discussion Event",
+        "id": "[Event Berhadiah] Event Diskusi Panduan Strategi Kolaborasi \"Honkai: Star Rail\" × \"Zenless Zone Zero\""
+      },
+      "excerpt": {
+        "en": "Traveler from the Film Reel The phantom of Finality returns once more, and destiny's coercion follows like a shadow. Deep within the anomaly, a traveler from another cosmos eagerly",
+        "id": "Pengembara dari Rol Film Bayangan Finality muncul kembali, ancaman takdir terus membayangi. Jauh di dalam anomali tersebut, seorang pengembara dari alam semesta lain menantikan ked"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/21/b44ef4354aa7d8e9bbd51b6b561454d2_5322580988937759890.jpg",
+      "url": "https://www.hoyolab.com/article/47913650",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-23T04:00:06.000Z"
+    },
+    {
+      "game": "hsr",
+      "gameName": "Honkai: Star Rail",
+      "title": {
         "en": "Version 4.8 \"Traveler from the Film Reel\" Update Details",
         "id": "Penjelasan Update Versi 4.8 \"Pengembara dari Rol Film\""
       },
@@ -724,22 +820,6 @@
       "url": "https://www.hoyolab.com/article/47911800",
       "source": "HoYoLAB",
       "publishedAt": "2026-12-22T23:00:06.000Z"
-    },
-    {
-      "game": "gi",
-      "gameName": "Genshin Impact",
-      "title": {
-        "en": "Cares Forgotten Amidst the Board",
-        "id": "Di Tengah Papan Permainan Segala Beban Terlupakan"
-      },
-      "excerpt": {
-        "en": "\"I hear that after young Qingping rose to the first rank, she became so absorbed in the 'Book of Forgetting Worries' that she has lost far more than she has won. Yet in my view, sh",
-        "id": "\"Kudengar setelah Qingping naik ke peringkat satu, dia jadi lebih sering kalah daripada menang karena terlalu terlena pada Buku Pelupa Lara. Tapi menurutku, justru itulah jalannya "
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/22/05b446e758243a1c75c91c57180c6b3a_3279831299318036084.jpg",
-      "url": "https://www.hoyolab.com/article/47905815",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-22T10:03:06.000Z"
     },
     {
       "game": "wuwa",
@@ -1174,22 +1254,6 @@
       "publishedAt": "2026-12-18T08:09:57.000Z"
     },
     {
-      "game": "hsr",
-      "gameName": "Honkai: Star Rail",
-      "title": {
-        "en": "Keeping Up With Star Rail — Astra Yao: She's Astra, with an Astral Voice | Honkai: Star Rail",
-        "id": "Mendekati Star Rail — Astra Yao: Astra, dengan Suara Astral | Honkai: Star Rail"
-      },
-      "excerpt": {
-        "en": "Legend has it that on the final day of creating the cosmos, God declared, \"Let there be astral music!\" And so, Astra Yao was born. ※ The stats displayed in the combat demo is for r",
-        "id": "Legenda mengatakan bahwa pada hari terakhir penciptaan alam semesta, dewa berfirman, \"Jadilah musik astral!\" Maka lahirlah Astra Yao. ※ Nilai spesifik yang ditampilkan dalam demons"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/17/0/3563bfce4e8eaa579ce74ba4ddc2df1e_6529997423280846410.jpeg",
-      "url": "https://www.hoyolab.com/article/47838673",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-17T04:00:03.000Z"
-    },
-    {
       "game": "wuwa",
       "gameName": "Wuthering Waves",
       "title": {
@@ -1588,7 +1652,9 @@
       "url": "https://www.hoyolab.com/article/47654715",
       "source": "HoYoLAB",
       "publishedAt": "2026-12-04T03:31:32.000Z"
-    },
+    }
+  ],
+  "archive": [
     {
       "game": "zzz",
       "gameName": "Zenless Zone Zero",
@@ -1603,7 +1669,8 @@
       "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/02/7519fb11d551f379b7d9ebd34af0eca9_3888412369098851966.png",
       "url": "https://www.hoyolab.com/article/47633104",
       "source": "HoYoLAB",
-      "publishedAt": "2026-12-02T09:22:01.000Z"
+      "publishedAt": "2026-12-02T09:22:01.000Z",
+      "archivedAt": "2027-01-01T10:01:36.324Z"
     },
     {
       "game": "zzz",
@@ -1619,7 +1686,8 @@
       "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/02/a4844a7383592f90ab0681e2fe02f557_5421478461094809639.png",
       "url": "https://www.hoyolab.com/article/47628017",
       "source": "HoYoLAB",
-      "publishedAt": "2026-12-02T00:21:46.000Z"
+      "publishedAt": "2026-12-02T00:21:46.000Z",
+      "archivedAt": "2027-01-01T00:22:22.439Z"
     },
     {
       "game": "zzz",
@@ -1635,7 +1703,8 @@
       "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/01/0/5060f1b942be55814769dd3373f4bab2_7666577259089913543.jpeg",
       "url": "https://www.hoyolab.com/article/47627486",
       "source": "HoYoLAB",
-      "publishedAt": "2026-12-01T23:00:05.000Z"
+      "publishedAt": "2026-12-01T23:00:05.000Z",
+      "archivedAt": "2026-12-31T23:01:29.975Z"
     },
     {
       "game": "zzz",
@@ -1651,7 +1720,8 @@
       "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/01/0/d6405b25f091f1729dc37beb8d9f3a37_6379422666207765763.png",
       "url": "https://www.hoyolab.com/article/47620030",
       "source": "HoYoLAB",
-      "publishedAt": "2026-12-01T08:30:05.000Z"
+      "publishedAt": "2026-12-01T08:30:05.000Z",
+      "archivedAt": "2026-12-31T09:01:42.188Z"
     },
     {
       "game": "zzz",
@@ -1667,7 +1737,8 @@
       "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/01/0/e1efced75c7b7a2cf438028b15a33c5a_9000534188733689107.jpeg",
       "url": "https://www.hoyolab.com/article/47619957",
       "source": "HoYoLAB",
-      "publishedAt": "2026-12-01T08:20:04.000Z"
+      "publishedAt": "2026-12-01T08:20:04.000Z",
+      "archivedAt": "2026-12-31T09:01:42.188Z"
     },
     {
       "game": "zzz",
@@ -1683,10 +1754,9 @@
       "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/01/0/83b6c8bbbd10ac7007b8210138f4d935_4999218967417305182.png",
       "url": "https://www.hoyolab.com/article/47619881",
       "source": "HoYoLAB",
-      "publishedAt": "2026-12-01T08:10:03.000Z"
-    }
-  ],
-  "archive": [
+      "publishedAt": "2026-12-01T08:10:03.000Z",
+      "archivedAt": "2026-12-31T09:01:42.188Z"
+    },
     {
       "game": "hsr",
       "gameName": "Honkai: Star Rail",
@@ -4984,108 +5054,6 @@
       "source": "Wuthering Waves",
       "publishedAt": "2026-07-15T09:48:36.000Z",
       "archivedAt": "2026-08-14T10:04:09.986Z"
-    },
-    {
-      "game": "wuwa",
-      "gameName": "Wuthering Waves",
-      "title": {
-        "en": "New Challenge Cycle for \"Endstate Matrix\" Coming Soon!",
-        "id": "New Challenge Cycle for \"Endstate Matrix\" Coming Soon!"
-      },
-      "excerpt": {
-        "en": "After the Version 3.5 update, Endstate Matrix will enter its second Challenge Cycle, Adversity Vanguard. The challenge rules and rewards will also be updated. Rovers, come check ou",
-        "id": "After the Version 3.5 update, Endstate Matrix will enter its second Challenge Cycle, Adversity Vanguard. The challenge rules and rewards will also be updated. Rovers, come check ou"
-      },
-      "image": "https://hw-media-cdn-mingchao.kurogame.com/object/1784044800000/x3n1n795dvmzdgtqw5-1784095729088.jpg",
-      "url": "https://wutheringwaves.kurogames.com/en/main/news/detail/5150",
-      "source": "Wuthering Waves",
-      "publishedAt": "2026-07-15T06:14:00.000Z",
-      "archivedAt": "2026-08-14T08:06:37.794Z"
-    },
-    {
-      "game": "hsr",
-      "gameName": "Honkai: Star Rail",
-      "title": {
-        "en": "Version 4.4 \"In Ravages Does the Whistle Sound\" Update Details",
-        "id": "Penjelasan Update Versi 4.4 \"Gema Peluit di Ambang Kesunyian\""
-      },
-      "excerpt": {
-        "en": "The Navigator charts a course to the apocalypse. A mournful whistle howls, and only those of the Trailblaze can find a path to survival across the realm of death... Hello, Trailbla",
-        "id": "Navigator memetakan rute menuju akhir zaman. Suara peluit yang memilukan bergema, hanya mereka yang merintis yang dapat menemukan jalan keselamatan untuk melintasi alam kematian .."
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/07/14/e6bbe20462ed080d16dc051673ccc861_3314182042426724288.png",
-      "url": "https://www.hoyolab.com/article/45851903",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-07-14T23:00:05.000Z",
-      "archivedAt": "2026-08-13T23:03:51.670Z"
-    },
-    {
-      "game": "hsr",
-      "gameName": "Honkai: Star Rail",
-      "title": {
-        "en": "Version 4.4 Event Warp: Phase I",
-        "id": "Event Warp Versi 4.4 (Tahap I)"
-      },
-      "excerpt": {
-        "en": "Hello, Trailblazers! ▌\"Ad Astra Nova\" and \"Brilliant Fixation: A Star That Lights the Night\" Event Warps ● During the \"Ad Astra Nova\" Character Event Warp, the drop rates of the li",
-        "id": "Halo, Trailblazer! ▌Event Warp \"Fajar Perintisan Bintang\" dan \"Fiksasi Brilian: A Star That Lights the Night\" ● Selama event Warp Karakter \"Fajar Perintisan Bintang\" berlangsung, p"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/07/13/bb2f4587858937d2d5ce45d7baa6d2b9_4514235875515648757.png",
-      "url": "https://www.hoyolab.com/article/45842578",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-07-14T03:00:08.000Z",
-      "archivedAt": "2026-08-13T03:03:29.553Z"
-    },
-    {
-      "game": "hsr",
-      "gameName": "Honkai: Star Rail",
-      "title": {
-        "en": "Version 4.4 Update and Maintenance Notice",
-        "id": "Pengumuman Update dan Maintenance Versi 4.4"
-      },
-      "excerpt": {
-        "en": "Hello, Trailblazers! The Version 4.4 pre-installation begins at 2026/07/13 14:00 (UTC+8). Trailblazers can download some resources in advance, allowing for faster game access after",
-        "id": "Halo, Trailblazer! Pra-unduh Versi 4.4 dimulai pada 2026/07/13 14:00 (UTC+8), Trailblazer dapat mengunduh sebagian sumber data lebih awal agar dapat masuk ke dalam game dengan lebi"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/07/10/92489c5956aae5609c9b7bcd7e9f8e6f_2428408202700121987.png",
-      "url": "https://www.hoyolab.com/article/45832917",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-07-13T06:00:05.000Z",
-      "archivedAt": "2026-08-12T06:02:41.059Z"
-    },
-    {
-      "game": "hsr",
-      "gameName": "Honkai: Star Rail",
-      "title": {
-        "en": "\"Currency Wars: Zero-Sum Game\" Season Expansion Details V4.4",
-        "id": "Penjelasan Ekspansi Musim Versi 4.4 \"Perang Mata Uang: Permainan Zero-Sum\""
-      },
-      "excerpt": {
-        "en": "After the Version 4.4 update, \"Currency Wars: Zero-Sum Game\" welcomes a season expansion! Mortenax Blade and Himeko • Nova will come on board as new employees, entering Currency Wa",
-        "id": "Setelah update Versi 4.4, \"Perang Mata Uang: Permainan Zero-Sum\" akan menyambut ekspansi musim! Mortenax Blade dan Himeko • Nova, kedua karakter ini akan hadir sebagai staf baru da"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/07/10/75fce86e94716beab48035441c5415b0_6267362300949700022.png",
-      "url": "https://www.hoyolab.com/article/45832086",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-07-13T04:00:05.000Z",
-      "archivedAt": "2026-08-12T04:03:32.530Z"
-    },
-    {
-      "game": "hi3",
-      "gameName": "Honkai Impact 3rd",
-      "title": {
-        "en": "[Wallpaper] A Rose in a Curtsy | Wallpaper Download",
-        "id": "[Wallpaper] Sekuntum Mawar Penghormatan | Bagi-Bagi Wallpaper"
-      },
-      "excerpt": {
-        "en": "Cherish the beauty that blooms for only a fleeting instant, and those enchanted by its light, even as dusk slips quietly into the night, and time bids its farewell. Ai-chan hopes y",
-        "id": "Cintailah keindahan yang mekar hanya untuk sesaat, dan mereka yang terpesona oleh cahayanya, bahkan saat senja perlahan berganti malam, dan waktu mengucapkan selamat tinggal terakh"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/07/02/79572e30b549528f70e262343718ac65_8293212553597546058.png",
-      "url": "https://www.hoyolab.com/article/45831697",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-07-13T03:00:09.000Z",
-      "archivedAt": "2026-08-12T03:02:35.982Z"
     }
   ]
 }

@@ -48,7 +48,7 @@ import { RGENRE_LABEL, genreHubPath } from "../../../lib/robloxGenres.mjs";
 import { archiveDeathDate } from "../../../lib/codes.mjs";
 import { robloxGamePaths, robloxHome, route } from "../../../lib/routes.mjs";
 import { monthYear } from "../../../lib/seo.mjs";
-import { langkahRedeem, LANGKAH_STANDAR } from "../../../lib/robloxSteps.mjs";
+import { langkahRedeem, LANGKAH_STANDAR, TAK_PEKA_HURUF } from "../../../lib/robloxSteps.mjs";
 import { ytPlaylistUrl } from "../../../lib/ytPlaylists.mjs";
 
 export async function getStaticPaths() {
@@ -129,6 +129,11 @@ const redeemStd = LANGKAH_STANDAR;
 // situs ini yang bisa diklaim orang lain, dan menyalinnya membuat pembaca
 // Indonesia disuguhi instruksi berbahasa Inggris. Lihat lib/robloxSteps.mjs.
 const redeemSteps = langkahRedeem(g.name, Array.isArray(g.howTo) ? g.howTo : [], redeemStd, g.id ?? slug);
+// Sebagian kecil game tak peka huruf: kalimat "salin persis" diganti.
+const takPeka = TAK_PEKA_HURUF.has(g.id ?? slug);
+const catatanHuruf = takPeka
+  ? (id ? "Di game ini huruf besar-kecil tidak berpengaruh." : "Capital letters don't matter in this game.")
+  : id ? "Kode Roblox umumnya case-sensitive — salin persis." : "Roblox codes are usually case-sensitive — copy exactly.";
 
 const gname = g.name;
 // Judul H1 kode. EN "{name} Codes" (grammar benar utk kode-musik: "X Music
@@ -181,7 +186,7 @@ const faqs = g.hilangSejak ? [
     q: id ? `Bagaimana cara redeem kode ${gname}?` : `How do I redeem ${gname} codes?`,
     a: (g.redeemNote ? (g.redeemNote[lang] ?? g.redeemNote.en) + " " : "") +
       (id ? "Di dalam game: " : "In-game: ") + redeemSteps[lang].join(" → ") + ". " +
-      (id ? "Kode Roblox umumnya case-sensitive — salin persis." : "Roblox codes are usually case-sensitive — copy exactly."),
+      catatanHuruf,
   },
   {
     q: id ? `Ada berapa kode ${gname} yang aktif sekarang?` : `How many ${gname} codes are active now?`,
@@ -192,8 +197,8 @@ const faqs = g.hilangSejak ? [
   {
     q: id ? `Kenapa kode ${gname} tidak bisa dipakai?` : `Why isn't my ${gname} code working?`,
     a: id
-      ? "Biasanya karena kodenya sudah kedaluwarsa, kamu sudah pernah menukarnya, atau ada salah ketik/kapitalisasi (kode Roblox case-sensitive)."
-      : "Usually because the code has expired, you've already redeemed it, or there's a typo/wrong capitalization (Roblox codes are case-sensitive).",
+      ? takPeka ? "Biasanya karena kodenya sudah kedaluwarsa, kamu sudah pernah menukarnya, atau ada salah ketik." : "Biasanya karena kodenya sudah kedaluwarsa, kamu sudah pernah menukarnya, atau ada salah ketik/kapitalisasi (kode Roblox case-sensitive)."
+      : takPeka ? "Usually because the code has expired, you've already redeemed it, or there's a typo." : "Usually because the code has expired, you've already redeemed it, or there's a typo/wrong capitalization (Roblox codes are case-sensitive).",
   },
   {
     q: id ? `Seberapa sering kode ${gname} diperbarui di KodeGG?` : `How often are ${gname} codes updated on KodeGG?`,
@@ -348,7 +353,7 @@ const genre = genreHubs.length
               <span class="gp-done" data-done-count data-total={semuaKode.length}>0/{semuaKode.length} {id ? "sudah ditukar" : "redeemed"}</span>
             )}
             <span class="gp-fill"></span>
-            {semuaKode.length > 0 && <span class="gp-hint">{id ? "kode Roblox case-sensitive — salin persis" : "Roblox codes are case-sensitive — copy exactly"}</span>}
+            {semuaKode.length > 0 && <span class="gp-hint">{takPeka ? (id ? "huruf besar-kecil tidak berpengaruh" : "capital letters don't matter") : id ? "kode Roblox case-sensitive — salin persis" : "Roblox codes are case-sensitive — copy exactly"}</span>}
             {semuaKode.length > 0 && (
               <button
                 class="kg-btn-acc"
@@ -390,7 +395,7 @@ const genre = genreHubs.length
           )}
           <nav data-code-pager class="kp-pager" aria-label="Pagination"></nav>
           <a class="gp-more" href={robloxHome(lang)}>{id ? "semua game Roblox →" : "all Roblox games →"}</a>
-          <LaporKode lang={lang} g={`roblox/${slug}`} rbx />
+          <LaporKode lang={lang} g={`roblox/${slug}`} rbx takPeka={takPeka} />
         </section>}
 
         <AdSlot kind="inline" lang={lang} iklan={iklan} />
@@ -442,7 +447,7 @@ const genre = genreHubs.length
           <h2 class="gp-lbl">{g.hilangSejak ? (id ? `Cara redeem dulu, saat ${g.name} masih buka` : `How codes were redeemed while ${g.name} was open`) : id ? `Cara redeem kode ${g.name}` : `How to redeem ${g.name} codes`}</h2>
           {g.redeemNote && <SyaratRedeem lang={lang} catatan={g.redeemNote} tempat={semuaKode.length > 0 ? "samping" : "tetap"} />}
           <ol>{redeemSteps[lang].map((x) => <li>{x}</li>)}</ol>
-          <p class="gp-note">{id ? "Kode Roblox umumnya case-sensitive — salin persis." : "Roblox codes are usually case-sensitive — copy exactly."}</p>
+          <p class="gp-note">{catatanHuruf}</p>
         </section>
         <section class="gp-blk">
           <span class="gp-lbl">{id ? "Sumber data" : "Data sources"}</span>

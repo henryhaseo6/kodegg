@@ -7,6 +7,7 @@
 // teratas = jam pengumumannya di Discord, batas untuk menyembunyikan ringkasan otomatis update yang sama. Untuk memperbarui: baca
 // post/pet-simulator-99-update-<n berikutnya>, tambah satu entri (pindahkan `diumumkan`), dan ganti tabel EVENT/HADIAH.
 // Update 108: `diumumkan` = jam mulai event Roblox-nya.
+// Update 109 (31 Des 2026, hari Kamis) sudah dibaca dan masuk Panduan, tapi entri Update-nya belum ditulis: butuh gambar resminya, dan tesnya mewajibkan hari Sabtu.
 // Sengaja TIDAK ditulis: Forever Pack dan paket Robux lain, giveaway, harga, Admin Abuse, nama pemain dan staf. Tak ada yang
 // diuji di dalam game.
 import { EVENT, EVENT_LAMA, GARGANTUAN, HADIAH, TITANIC } from "./pet-simulator-99-tabel.mjs";
@@ -254,8 +255,8 @@ export default {
   halaman: {
     topik: t("Event, Luck & Pet Langka", "Events, Luck & Rare Pets"),
     update: t(
-      "Semua update Pet Simulator 99 tahun 2026, dari Lucky Raid sampai Save Christmas, dari catatan resmi BIG Games.",
-      "Every Pet Simulator 99 update of 2026, from Lucky Raid to Save Christmas, from the official BIG Games notes.",
+      "Update Pet Simulator 99 tahun 2026, dari Lucky Raid sampai Save Christmas, dari catatan resmi BIG Games.",
+      "Pet Simulator 99 updates of 2026, from Lucky Raid to Save Christmas, from the official BIG Games notes.",
     ),
     panduan: t(
       "Cara mendapat Huge, Titanic, dan Gargantuan, sumber Luck event Natal, hadiah leaderboard, dan aturan kode.",
@@ -264,16 +265,19 @@ export default {
   },
   gambarMilik: "BIG Games",
   gambarAsal: t("dari situs resmi BIG Games", "comes from the official BIG Games website"),
-  diperbarui: "2026-12-30T15:23:00Z",
+  diperbarui: "2027-01-01T15:25:00Z",
+  revisi: [
+    { waktu: "2027-01-01T15:25:00Z", di: ["panduan"], id: "Ditambah: cara ikut New Year Show di Party Plaza, pet Party Crown dan asalnya, serta peringatan trade baru dari Update 109.", en: "Added: how to join the New Year Show in the Party Plaza, the Party Crown pets and where they come from, and the new trade warnings from Update 109." },
+  ],
   ringkas: t(
-    "Pet Simulator 99 adalah game koleksi pet di Roblox dari BIG Games. Kamu memecah koin, membuka telur, dan membangun tim dari 3.000 lebih pet. Update baru biasanya terbit tiap Sabtu, dan sejak Desember 2023 sudah ada 108. Event Natalnya masih berjalan, sekarang dengan Save Christmas: kejar Evil Santa menuruni gunung dengan sled.",
-    "Pet Simulator 99 is a pet collecting game on Roblox by BIG Games. You break coins, hatch eggs and build a team from more than 3,000 pets. A new update usually comes out every Saturday, and there have been 108 since December 2023. Its Christmas event is still running, now with Save Christmas: chase Evil Santa down the mountain on a sled.",
+    "Pet Simulator 99 adalah game koleksi pet di Roblox dari BIG Games. Kamu memecah koin, membuka telur, dan membangun tim dari 3.000 lebih pet. Update baru biasanya terbit tiap Sabtu, dan sejak Desember 2023 sudah ada 109. Yang terbaru, Update 109, membawa New Year Show di Trading Plaza selama 3 hari. Save Christmas dan Night Sled juga masih ada.",
+    "Pet Simulator 99 is a pet collecting game on Roblox by BIG Games. You break coins, hatch eggs and build a team from more than 3,000 pets. A new update usually comes out every Saturday, and there have been 109 since December 2023. The newest, Update 109, brings the New Year Show to the Trading Plaza for 3 days. Save Christmas and the Night Sled are still here too.",
   ),
   mendatang: [
     {
-      sampai: "2026-12-31T17:00:00Z",
-      id: ["Update Tahun Baru, 1 Januari pukul 00.00 WIB", "Kali ini update-nya tidak keluar hari Sabtu. Developer menjanjikan live event, pet Party Crown baru, dan pesta selama 3 hari."],
-      en: ["The New Year's Eve update, 31 December at 17:00 UTC", "This time the update does not come out on Saturday. The developers promise a live event, new Party Crown pets and 3 days of party."],
+      sampai: "2027-01-03T00:00:00Z",
+      id: ["New Year Show terakhir, 3 Januari pukul 07.00 WIB", "Lima show terakhirnya: 2 Januari pukul 00.00, 07.00, dan 17.00, lalu 3 Januari pukul 00.00 dan 07.00 WIB. Semua yang hadir di Trading Plaza mendapat 2027 New Year's Gift gratis."],
+      en: ["The last New Year Show, 3 January at 00:00 UTC", "The final five shows: 1 January at 17:00, 2 January at 00:00, 10:00 and 17:00, and 3 January at 00:00 UTC. Everyone at a show in the Trading Plaza gets a 2027 New Year's Gift for free."],
     },
     {
       sampai: "2027-01-02T17:00:00Z",
@@ -285,21 +289,32 @@ export default {
       id: ["Natal di PSX Classic sampai 9 Januari, 00.00 WIB", "Menurut event resminya di Roblox. Isinya Candy Cane, Christmas Quests, dan Gingerbread Chest."],
       en: ["Christmas in PSX Classic until 8 January, 17:00 UTC", "According to its official Roblox event. It has Candy Canes, Christmas Quests and the Gingerbread Chest."],
     },
-    {
-      sampai: "2027-01-01T00:00:00Z",
-      id: ["Giftsplosion di Roblox sampai 31 Desember", "Untuk Holiday Badge, roll 100 pet di Christmas RNG, beli satu upgrade, buka Peppermint Factory, lalu pekerjakan satu pet di station. Kamu juga mendapat 5 Lucky Dice."],
-      en: ["Giftsplosion on Roblox until 31 December", "For the Holiday Badge, roll 100 pets in Christmas RNG, buy an upgrade, unlock the Peppermint Factory and put a pet to work at a station. You also get 5 Lucky Dice."],
-    },
   ],
   ejaan: [],
   ditolak: t(
-    "Menurut FAQ resminya, Pet Simulator 99 hanya punya dua jenis kode: merch code yang datang bersama barang resmi BIG Games, dan promo code dari kampanye bersama kreator. Tidak ada kode di catatan Update 72 sampai 108. Situs yang menjanjikan kode pet atau diamond gratis bukan milik BIG Games, jadi jangan pernah mengetik password atau mengunduh apa pun demi kode.",
-    "According to the official FAQ, Pet Simulator 99 only has two kinds of codes: merch codes that come with official BIG Games merch, and promo codes from campaigns with creators. The notes of Updates 72 to 108 contain no codes. Sites that promise free codes for pets or diamonds do not belong to BIG Games, so never type your password or download anything to get a code.",
+    "Menurut FAQ resminya, Pet Simulator 99 hanya punya dua jenis kode: merch code yang datang bersama barang resmi BIG Games, dan promo code dari kampanye bersama kreator. Tidak ada kode di catatan Update 72 sampai 109. Situs yang menjanjikan kode pet atau diamond gratis bukan milik BIG Games, jadi jangan pernah mengetik password atau mengunduh apa pun demi kode.",
+    "According to the official FAQ, Pet Simulator 99 only has two kinds of codes: merch codes that come with official BIG Games merch, and promo codes from campaigns with creators. The notes of Updates 72 to 109 contain no codes. Sites that promise free codes for pets or diamonds do not belong to BIG Games, so never type your password or download anything to get a code.",
   ),
   tabel: [EVENT, HADIAH, EVENT_LAMA, GARGANTUAN, TITANIC],
   angka: [
     {
+      judul: t("New Year Show di Party Plaza", "The New Year Show in the Party Plaza"),
+      selesai: "2027-01-03T02:00:00Z",
+      ket: t("Dari catatan resmi Update 109, 1 Januari 2027. Tanggal show mengikuti waktu Central di Amerika: hari pertama 31 Desember, hari kedua 1 Januari, hari ketiga 2 Januari.", "From the official notes of Update 109, 31 December 2026. Show dates follow US Central Time: day one is 31 December, day two 1 January and day three 2 January."),
+      baris: [
+        { nama: t("Cara masuk", "How to join"), id: "Tekan New Year's Event. Semua orang bisa masuk Party Plaza tanpa membuka apa pun dulu, selama waktu terbatas.", en: "Tap New Year's Event. Anyone can get into the Party Plaza with nothing to unlock first, for a limited time." },
+        { nama: t("Isi show", "What happens"), id: "Main game untuk loot gratis dan Diamonds. Tiap show memberi Huge, Titanic, dan Gargantuan.", en: "Play games for free loot and Diamonds. Every show gives out Huges, Titanics and Gargantuans." },
+        { nama: "Ball Drop", id: "Hitung mundur di tiap show. Pilih Lucky Tile sebelum waktunya habis. Saat bolanya jatuh, ada hujan Diamonds dan semua orang mendapat gift.", en: "The countdown at every show. Pick your Lucky Tile before time runs out. When the ball drops, Diamonds rain and everyone gets a gift." },
+        { nama: "2027 New Year's Gift", id: "Gratis untuk semua yang hadir di New Year Show. Bisa berisi Huge Party Crown Capybara, Titanic Party Crown Unicorn, atau Gargantuan, dan di sini juga ada New Year 2027 Booth dan Hoverboard.", en: "Free for everyone at a New Year Show. It can hold the Huge Party Crown Capybara, the Titanic Party Crown Unicorn or a Gargantuan, and it is also where you find the New Year 2027 Booth and Hoverboard." },
+        { nama: "Gargantuan Party Crown Goat", id: "Menangkan di show, atau temukan di gift.", en: "Win it at a show, or find it in a gift." },
+        { nama: "Titanic Party Crown Bat", id: "Dari New Year Show.", en: "From the New Year Show." },
+        { nama: t("Huge tiap hari", "A Huge for each day"), id: "Huge Party Crown Ladybug di hari pertama, Elephant di hari kedua, dan Frog di hari ketiga.", en: "The Huge Party Crown Ladybug on day one, the Elephant on day two and the Frog on day three." },
+        { nama: "Party Plaza", id: "Nama Trading Plaza selama event. Tidak ada pajak booth, dan Diamond Party lebih murah.", en: "What the Trading Plaza is called during the event. There is no booth tax, and Diamond Parties cost less." },
+      ],
+    },
+    {
       judul: t("Save Christmas: cara main event sled", "Save Christmas: how the sled event works"),
+      selesai: "2027-01-02T17:00:00Z",
       ket: t("Dari catatan resmi Update 108, 27 Desember 2026.", "From the official notes of Update 108, 26 December 2026."),
       baris: [
         { nama: "Night Sled", id: "Ambil sled di Santa's Workshop, lalu selamatkan sebanyak mungkin pet dalam satu run. Tiap Night sedikit lebih sulit.", en: "Grab a sled in Santa's Workshop and save as many pets as you can in a single run. Each Night gets a little tougher." },
@@ -404,8 +419,11 @@ export default {
     },
     {
       judul: t("Keamanan akun dan trade", "Account safety and trading"),
-      ket: t("Dari FAQ resmi dan Update 100.", "From the official FAQ and Update 100."),
+      ket: t("Dari FAQ resmi, Update 100, dan Update 109.", "From the official FAQ, Update 100 and Update 109."),
       baris: [
+        { nama: t("Peringatan saat trade", "Trade warnings"), id: "Sejak Update 109, item menyala hijau atau merah, dan kamu diberi peringatan plus beberapa detik untuk berpikir kalau akan rugi. Ada juga peringatan untuk nama tiruan, akun yang baru dibuat, dan refund palsu.", en: "Since Update 109, items flash green or red, and you get a warning plus a few seconds to think if you are about to lose out. There are also warnings for copycat names, brand-new accounts and fake refunds." },
+        { nama: t("Peringatan di booth", "Booth warnings"), id: "Booth memperingatkanmu sebelum menjual terlalu murah atau membayar terlalu mahal.", en: "Booths warn you before you sell too cheap or pay too much." },
+        { nama: t("Papan Looking For", "Looking For sign"), id: "Sedang mencari satu pet? Angkat papan Looking For. Pemain lain bisa mengetuknya untuk trade denganmu.", en: "Hunting for a pet? Hold up a Looking For sign. Other players can tap it to trade with you." },
         { nama: "Security PIN", id: "Pasang di Settings untuk mengunci semua Huge, Titanic, dan Gargantuan. Kalau lupa, reset butuh 3 sampai 14 hari. Staf tidak pernah meminta PIN-mu.", en: "Set it in Settings to lock every Huge, Titanic and Gargantuan. If you forget it, a reset takes 3 to 14 days. Staff never ask for your PIN." },
         { nama: t("Tertipu saat trade", "Scammed in a trade"), id: "Item tidak bisa dikembalikan. Rekam trade-mu, lalu laporkan penipunya lewat tiket di Discord resmi dengan video.", en: "Items cannot be returned. Record your trades, then report the scammer through a ticket on the official Discord with the video." },
         { nama: t("Trade percaya dulu", "Trust trades"), id: "Trade yang memintamu menyerahkan item lebih dulu tidak bisa ditindak staf.", en: "Staff cannot act on trades where you hand items over first." },

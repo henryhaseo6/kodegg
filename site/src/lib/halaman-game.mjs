@@ -67,6 +67,18 @@ export const jangkar = (s) => s.toLowerCase().normalize("NFKD").replace(/[^a-z0-
  */
 export const menurutSoal = (daftar, soal) => [daftar ?? []].flat().filter((x) => (x.soal ?? "panduan") === soal);
 
+/**
+ * EVENT YANG SUDAH SELESAI (1 Jan 2027, permintaan pemilik): panduannya tidak dihapus. Bagian `angka`, `tabel`, `lain`, atau
+ * `kelas` dengan `selesai: "<ISO akhir event>"` pindah sendiri ke arsip di bawah halaman Panduan begitu waktunya lewat,
+ * jadi boleh diisi sejak event-nya masih jalan.
+ */
+export const sudahSelesai = (x, now = Date.now()) => Boolean(x?.selesai) && Date.parse(x.selesai) <= now;
+export const JANGKAR_ARSIP = "past-events";
+
+/** Halaman riwayat lengkap satu game: /id/roblox/x/riwayat/ dan /en/roblox/x/changelog/. Tak diindeks: isinya daftar perubahan. */
+export const LOG = { id: "riwayat", en: "changelog" };
+export const logPaths = (dasar) => ({ id: `/id/${dasar}/${LOG.id}/`, en: `/en/${dasar}/${LOG.en}/` });
+
 /** Isi halaman Event per kelompok: [{ kunci, judul, bagian: angka[] }]. Bagiannya tetap di `angka`, jadi ikut dijaga alarm catatan basi. */
 export const kelompokEvent = (c) => c.event.kelompok.map((k) => ({ ...k, bagian: menurutSoal(c.angka, "event").filter((a) => a.grup === k.kunci) }));
 
@@ -76,6 +88,8 @@ export const kelompokEvent = (c) => c.event.kelompok.map((k) => ({ ...k, bagian:
  * dan perubahan panduan dari bot; data halamannya ada di `kelas` bagian itu (src/catatan/grimwilds-kelas.mjs).
  */
 export const kelasGame = (c) => menurutSoal(c?.angka, "kelas");
+/** Halaman topik di game yang juga punya halaman per class (Grimwilds: Races). Kosong kalau semua halamannya memang per topik. */
+export const topikSamping = (c) => (c?.kelas?.topik ? [] : kelasGame(c).filter((a) => a.kelas.judul));
 export const JANGKAR_KELAS = "class-builds";
 /** Penanda bagian kartunya di Panduan. `c.kelas.topik: true` = halamannya per topik, bukan build per class (Build an AI). */
 export const jangkarKelas = (c) => (c.kelas?.topik ? "topic-guides" : JANGKAR_KELAS);
@@ -93,10 +107,12 @@ export function isiKelas(bagian, lang) {
   });
 }
 
-/** Daftar isi halaman Panduan, urut seperti tampilannya: [{ j: penanda, h: judul }]. */
-export const isiPanduan = (c, lang) => [
+/** Daftar isi halaman Panduan, urut seperti tampilannya: [{ j: penanda, h: judul, selesai? }]. Arsip event di paling bawah. */
+export const isiPanduan = (c, lang, now = Date.now()) => [false, true].flatMap((arsip) => bagianPanduan(c, lang, now).filter((x) => x.selesai === arsip)
+  .map(({ selesai, ...x }) => (selesai ? { ...x, h: `${x.h} (${lang === "id" ? "sudah selesai" : "ended"})`, selesai } : x)));
+const bagianPanduan = (c, lang, now) => [
   c.kelas && { j: jangkarKelas(c), h: c.kelas.judul[lang] },
   c.tier && { j: jangkar(c.tier.judul.en), h: c.tier.judul[lang] },
-  ...[...(c.tabel ?? []), ...menurutSoal(c.angka, "panduan")].map((a) => ({ j: jangkar(a.judul.en), h: a.judul[lang] })),
-  ...menurutSoal(c.lain, "panduan").map((x) => ({ j: jangkar(x.en[0]), h: x[lang][0] })),
-].filter(Boolean);
+  ...[...(c.tabel ?? []), ...menurutSoal(c.angka, "panduan")].map((a) => ({ j: jangkar(a.judul.en), h: a.judul[lang], selesai: sudahSelesai(a, now) })),
+  ...menurutSoal(c.lain, "panduan").map((x) => ({ j: jangkar(x.en[0]), h: x[lang][0], selesai: sudahSelesai(x, now) })),
+].filter(Boolean).map((x) => ({ selesai: false, ...x }));

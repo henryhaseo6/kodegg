@@ -12,6 +12,7 @@ test("pola yang dikenal diterjemahkan, sisanya kalimat aslinya", () => {
     ["For level 12,500+ only", "Perlu minimal level 12,500"],
     ["You must have 8 Gym Badges to use this code", "Perlu 8 Gym Badges"],
     ["To use this code, you must at least have 50K Rolls", "Perlu minimal 50K Rolls"],
+    ['You must be in the group "Bee Swarm Simulator Club" to redeem this code.', "Perlu bergabung dengan grup Roblox Bee Swarm Simulator Club"],
     ["You must follow dj_ayden500 on Roblox to claim this code", "Perlu follow dj_ayden500 di Roblox"],
     ["You must have rolled at least once to claim this code", "Perlu sudah roll minimal sekali"],
     ["Only Roblox Premium subscribers can redeem this code", "Khusus pelanggan Roblox Premium"],

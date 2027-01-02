@@ -129,6 +129,7 @@ const locale = lang === "id" ? "id_ID" : "en_US";
           if (kind === "dtfull") return fD(a, true) + " " + fT(a) + " " + tz(a);
           if (kind === "range" && b) return dt(a) + " – " + dt(b) + " " + tz(b);
           if (kind === "date") return fD(a);
+          if (kind === "datey") return fD(a, true);
           if (kind === "drange" && b) return fD(a) + " – " + fD(b, true);
           return null;
         }

@@ -115,12 +115,15 @@ test("dua run menyimpan riwayat bersamaan: hasil rebase yang rusak tak pernah te
   git(a, "add", "-A"); git(a, "commit", "-q", "-m", "awal"); git(a, "push", "-q", "-u", "origin", "main"); git(dir, "clone", "-q", jauh, b);
   const simpan = (cwd) => { const r = spawnSync("bash", [join(AKAR, ".github/skrip/commit-data.sh"), "video"], { cwd, env, encoding: "utf8" }); assert.equal(r.status, 0, r.stdout + r.stderr); return r.stdout; };
 
-  tulis(a, "video-state.json", s(1500, []), 1); tulis(a, "kuota-yt.json", { hari: "2026-12-27", panggilan: { a: 1, b: 9 } }, 1); simpan(a);
-  tulis(b, "video-state.json", s(1500, ["baru1", "baru2", "baru3", "baru4"]), 2); tulis(b, "kuota-yt.json", { hari: "2026-12-27", panggilan: { a: 7 } }, 2);
+  // Penolakan YouTube terbaru yang menang, walaupun angkanya lebih tinggi (batas lama 46 dulu selalu kembali).
+  const plafon = (nilai, at) => ({ plafon: { nilai, jam: 24, at } });
+  tulis(a, "video-state.json", { ...s(1500, []), ...plafon(46, "2026-12-25T00:00:00.000Z") }, 1); tulis(a, "kuota-yt.json", { hari: "2026-12-27", panggilan: { a: 1, b: 9 } }, 1); simpan(a);
+  tulis(b, "video-state.json", { ...s(1500, ["baru1", "baru2", "baru3", "baru4"]), ...plafon(104, "2026-12-27T00:00:00.000Z") }, 2); tulis(b, "kuota-yt.json", { hari: "2026-12-27", panggilan: { a: 7 } }, 2);
   const keluaran = simpan(b);
   assert.match(keluaran, /percobaan 2/, "run kedua harus melewati rebase");
   const akhir = JSON.parse(git(jauh, "show", `main:${D}/video-state.json`));
   assert.equal(Object.keys(akhir.posted).length, 1504);
+  assert.equal(akhir.plafon.nilai, 104);
   assert.deepEqual([akhir.todayCount, akhir.log.length, akhir.log[0].game], [35, 300, "baru4"]);
   assert.deepEqual(JSON.parse(git(jauh, "show", `main:${D}/kuota-yt.json`)).panggilan, { a: 7, b: 9 });
   assert.equal(git(b, "status", "--short"), "");

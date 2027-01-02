@@ -88,3 +88,21 @@ test("issue ditutup sendiri kalau semua kodenya tercatat atau pengumumannya dima
   assert.deepEqual(tutup(desk(10, "2500likes"), desk(11, "5000likes"), { number: 12, state: "open", body: "tulisan orang" }, { number: 13, state: "open", body: null }), [10]);
   assert.deepEqual(rencanaTutup([issue(14, ragu("j", "SATU"))]), [], "data kode tak terbaca → tak ada yang ditutup");
 });
+
+test("email pengumuman menyertakan tautan gamenya kalau gamenya dikenal", () => {
+  const p = { id: "9", game: "a", server: "A", url: "https://discord.com/channels/1/2/3", waktu: "2026-12-31T00:00:00Z" };
+  const roblox = { games: { a: { name: "A", slug: "game-a", rootPlaceId: 7 } }, active: [{ game: "a", code: "X" }] };
+  const { body } = isiIssue({ p, alasan: ["x"] }, { roblox });
+  assert.ok(body.includes("https://www.roblox.com/games/7/") && body.includes("https://kodegg.com/id/roblox/game-a/"));
+  assert.ok(!isiIssue({ p: { ...p, game: null }, alasan: ["x"] }, { roblox }).body.includes("roblox.com"));
+});
+
+test("email 'gamenya belum jelas' tertutup sesudah gamenya dibalas dan kodenya terbaca", () => {
+  const p = { id: "88", waktu: "2026-12-31T04:22:01Z", masuk: "forward", game: null, sebab: "server asalnya (ID 1) belum terdaftar", kode: [{ code: "PAYDAY" }] };
+  const [i] = rencanaCekKode([p], [], { now: Date.parse("2026-12-31T05:00:00Z") });
+  const tutup = (...pesan) => rencanaTutup([{ number: 211, state: "open", body: i.body }], { pesan });
+  assert.deepEqual(tutup(p), []);
+  assert.deepEqual(tutup({ ...p, game: "a", kode: [] }), []);
+  assert.deepEqual(tutup({ ...p, game: "a", ragu: [{ code: "X" }] }), []);
+  assert.deepEqual(tutup({ ...p, game: "a" }), [{ nomor: 211, komentar: "Beres. Kodenya sudah tercatat: `PAYDAY`." }]);
+});

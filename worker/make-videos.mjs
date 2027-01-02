@@ -17,7 +17,7 @@ import { UNIT_PER_VIDEO, unitSisa, sisaPlaylist, PLAYLIST_HARIAN, ringkas as rin
 import { gameSlug } from "./src/games.mjs";
 import { bacaRoblox, bacaArsip } from "./src/roblox-store.mjs";
 import { simpanPending, buangPending, semuaPending, siapDicoba, tundaPending } from "./video/pending-thumbs.mjs";
-import { saringSusulan } from "./video/susulan.mjs";
+import { gelombangLanjut, saringSusulan } from "./video/susulan.mjs";
 import { pilahIzin, segarkanMobile, segarkanRoblox, susunAntrean, titipan, titipanPromo, titipanSemua } from "./video/antre-cek.mjs";
 import { pembuatBukti } from "./video/bukti-kode.mjs";
 import { PENGUMUMAN_MANUAL } from "./src/pengumuman-manual.mjs";
@@ -28,6 +28,7 @@ import { petaVote } from "./src/vote-kuota.mjs";
 import { kodeDiscordUntukVideo, infoKodeDiscord, infoDariAktif, perkayaKeterangan } from "./video/kode-discord.mjs";
 import { kodeDeskripsiUntukVideo, kodeSusulan } from "./video/kode-deskripsi.mjs";
 import { norm, umurKode, recency, terbaruDulu, pilihTampil } from "./video/urutan-kode.mjs";
+import { catatTolak, sisaSlot } from "./video/batas-upload.mjs";
 import { rapikanCatatan, bacaRiwayat, tulisRiwayat, RiwayatRusak } from "./video/catatan-unggah.mjs";
 import { pembacaHalaman, samakanKode, benarBaru, jumlahAktif } from "./video/halaman-game.mjs";
 import { ROBLOX_BAHASA_ID } from "./src/roblox-games.mjs";
@@ -126,67 +127,12 @@ const SUSULAN_ANTRE = 10; // game susulan yang dititipkan ke editor sekaligus
 // banyak yang layak terbit sehari), bukan konsekuensi otomatis dari kuota yang
 // ternyata lebih longgar.
 //
-// DINAIKKAN 57 → 75 pada 16 Agu 2026 atas permintaan pemilik kanal, DAN karena
-// pembagian kerjanya berubah: angka ini sekarang jaring pengaman, bukan
-// pengatur utama. Yang mengatur adalah REM UNIT di bawah — dan rem itu baru
-// bisa dipercaya setelah UNIT_PER_VIDEO diperbaiki dari 103 (jumlah teoretis)
-// ke 150 (terukur: 7.323 unit untuk 49 video, 15 Agu).
-//
-// Efeknya: pada hari yang overhead-nya berat, rem berhenti di ~63 video; pada
-// hari yang ringan, ia boleh sampai 75. Sebelumnya 57 dipatok rata untuk
-// dua-duanya, jadi hari ringan kehilangan jatah yang sebenarnya ada.
-//
-// Batas KERAS tetap 100 upload/hari dari Google Cloud (bukan kuota unit), dan
-// 75 sengaja di bawahnya — upload manual & perawatan juga memakai jatah itu. Batas kerasnya tetap 100 upload/hari.
-const MAX_PER_DAY = Number(process.env.VIDEO_MAX_PER_DAY || 75);
-// PLAFON YANG DIPELAJARI SENDIRI — rem KETIGA, dan satu-satunya yang mengukur
-// batas yang benar.
-//
-// MAX_PER_DAY dan rem unit sama-sama menakar KUOTA API: unit/hari (10.000) dan
-// "Video Uploads per day" (100) di Google Cloud. Keduanya masih longgar 19-20
-// Agu 2026 — konsol menunjukkan 27% terpakai, puncak 30 hari 82 — tapi upload
-// tetap ditolak:
-//
-//   The user has exceeded the number of videos they may upload.
-//
-// Itu `uploadLimitExceeded`: batas per-CHANNEL milik YouTube, bukan kuota
-// project. Besarnya tidak diumumkan, tidak muncul di konsol mana pun, dan
-// BERUBAH — kanal ini pernah menerima 80 video/hari, lalu 19 Agu berhenti di
-// 21. Karena tak bisa dibaca, satu-satunya cara mengetahuinya adalah dari
-// penolakan itu sendiri: berapa yang LOLOS sebelum ditolak = plafon hari itu.
-//
-// Tanpa ini setiap video di atas plafon tetap dirender penuh (TTS + ffmpeg +
-// unggah, ~1,5 menit) baru ditolak, tiap jam, dengan game yang sama.
-//
-// Naik-turunnya sengaja tak simetris (AIMD, seperti kontrol kongesti):
-//   TURUN seketika & tepat — ke jumlah yang benar-benar lolos, tanpa menebak.
-//   NAIK pelan & hanya sebagai percobaan — +25%/hari, dan HANYA kalau plafon
-//   kemarin benar-benar habis terpakai. Hari sepi tak membuktikan apa-apa:
-//   10 video yang lolos dari 10 yang ada bukan berarti plafonnya 10.
-// Begitu percobaannya menyentuh MAX_PER_DAY, plafon dilepas — kanal dianggap
-// pulih dan rem lama yang memegang kendali lagi.
-const PLAFON_MIN = 5;           // jangan pernah mengunci diri sampai nol upload
-const PLAFON_NAIK = 1.25;       // 21 → 27 → 34 → 43 → 54 → 68 → lepas (±6 hari)
-const PLAFON_JEDA_JAM = 3;      // sesudah ditolak, boleh 1 video percobaan tiap 3 jam
-/** Plafon yang berlaku hari ini: hasil belajar, dibatasi jaring pengaman lama. */
-function batasHarian(state) {
-  const n = state.plafon?.nilai;
-  // `Number.isFinite`, bukan sekadar `n ?`: plafon 0 itu ANGKA SAH (ditolak
-  // sebelum satu pun lolos) tapi falsy, dan cek falsy diam-diam mengembalikannya
-  // ke 75 — plafon terketat justru jadi paling longgar. PLAFON_MIN yang menjaga
-  // agar nol tak mengunci kanal, bukan kebetulan tipe data.
-  return Number.isFinite(n) ? Math.min(MAX_PER_DAY, Math.max(PLAFON_MIN, n)) : MAX_PER_DAY;
-}
-/** Plafon untuk hari BARU. Dipanggil sebelum todayCount direset — angka kemarin
- *  itulah buktinya. Mengembalikan null = plafon dilepas (kembali ke MAX_PER_DAY). */
-function plafonBesok(state) {
-  const p = state.plafon;
-  if (!Number.isFinite(p?.nilai)) return null;
-  // Belum habis terpakai → tak ada bukti baru, plafonnya dibiarkan apa adanya.
-  if (state.todayCount < batasHarian(state)) return p;
-  const naik = Math.ceil(p.nilai * PLAFON_NAIK);
-  return naik >= MAX_PER_DAY ? null : { nilai: naik, pada: state.date, sebab: "percobaan naik" };
-}
+// 75 → 90 pada 2 Jan 2027 atas permintaan pemilik kanal: biar KUOTA API yang menentukan, angka ini cuma
+// jaring pengaman di bawah batas keras Google (100 upload/hari). Yang mengatur adalah rem unit di bawah:
+// 26 Des sampai 1 Jan terpakai 117-173 unit per video, jadi hasilnya sekitar 57-83 video sehari.
+const MAX_PER_DAY = Number(process.env.VIDEO_MAX_PER_DAY || 90);
+// Batas channel YouTube (jendela 24 jam) dan sisa slot: video/batas-upload.mjs.
+const slotSekarang = (state, now) => sisaSlot(state, { maksHari: MAX_PER_DAY, now });
 // Batas RENDER/run: sisanya antre ke run berikutnya. Dulu 8 utk hemat menit
 // Actions (repo private); kini repo PUBLIC → menit unlimited, jadi dinaikkan ke
 // 15 agar kode baru lebih cepat jadi video (catch-up lebih gesit). Total upload
@@ -1088,7 +1034,7 @@ async function buildBacklog(state, batas) {
       // duplikat (A Dusty Trip, Build A Boat For Treasure, My Avatar, Realistic
       // Street Soccer, Tower Defense Simulator).
       allCodes: [...new Set([...pilih.tandai, ...active.flatMap((c) => (c.ejaan ? [c.code, c.ejaan] : [c.code]))])],
-      allMode: true, backlog: true, kodeResmi: active.filter((c) => c.resmi).map((c) => c.code),
+      picu: pilih.picu, allMode: true, backlog: true, kodeResmi: active.filter((c) => c.resmi).map((c) => c.code),
       // SENGAJA TANPA tandaiBaru — video borongan TIDAK BOLEH memasang badge/[NEW]
       // (keputusan 12 Agu 2026). Alasannya bukan estetika: game borongan justru
       // yang baru MASUK pantauan kita, jadi kode lamanya berulang kali ber-firstSeen
@@ -1236,8 +1182,7 @@ async function main() {
   // tersimpan bisa lebih DEPAN dari hari PT — kalau direset juga, counter jadi
   // 0 persis di jendela yang kuotanya justru sedang habis. Lebih aman kurang
   // pakai daripada gagal berulang.
-  // Plafon dihitung SEBELUM counter direset: buktinya justru angka kemarin.
-  if (hariKuota > state.date) { state.plafon = plafonBesok(state); state.date = hariKuota; state.todayCount = 0; }
+  if (hariKuota > state.date) { state.date = hariKuota; state.todayCount = 0; }
 
   // Mode --check: tentukan ADA kerja video/playlist tanpa render/upload/deps berat.
   // Dipakai CI utk melewati install deps video (canvas/ffmpeg/edge-tts) & render
@@ -1260,7 +1205,7 @@ async function main() {
     // Susulan WAJIB ikut dihitung. Tanpa ini CI menyimpulkan "tak ada kerja" lalu
     // melewati install deps video — dan itu terjadi justru di malam sepi, yaitu
     // malam yang kuotanya paling banyak tersisa dan paling butuh borongan.
-    const bl = !BACKLOG_OFF && jamPT(now) >= BACKLOG_HOUR_PT && batasHarian(state) - state.todayCount > 0
+    const bl = !BACKLOG_OFF && jamPT(now) >= BACKLOG_HOUR_PT && slotSekarang(state, now).slot > 0
       ? (await kumpulkanSusulan(state, RENDER_MAX, siap)).siap.length : 0;
     const kerja = siap.length + pp + bl;
     console.log(`cek video: ${kerja} unit (video ${siap.length}, antri-pl ${pp}, susulan ${bl}; menunggu editor ${tunggu.length})`);
@@ -1350,24 +1295,11 @@ async function main() {
   const tanpaPlaylist = []; // VIDEO_SKIP_PLAYLIST: dibuatkan playlist manual
   const kumpulan = await kumpulkanKandidat(state, now);
   const candidates = kumpulan.siap;
-  let remaining = batasHarian(state) - state.todayCount;
-  // Plafon habis, tapi harinya masih panjang. Batas channel YouTube itu jendela
-  // BERGULIR, bukan penanggalan — yang ditolak pukul 06:00 sering diterima lagi
-  // beberapa jam kemudian. Menutup sisa hari sepenuhnya berarti merelakan 18 jam
-  // hanya karena satu penolakan pagi. Jadi tiap PLAFON_JEDA_JAM dibuka SATU slot
-  // percobaan: cukup untuk menemukan bahwa jendelanya sudah bergeser, dan kalau
-  // ternyata belum, ongkosnya satu render tiap 3 jam — bukan tiap jam.
-  if (remaining <= 0 && state.plafon?.at) {
-    const jamSejak = (now - new Date(state.plafon.at)) / 3600e3;
-    if (jamSejak >= PLAFON_JEDA_JAM) {
-      remaining = 1;
-      console.log(`plafon channel (${batasHarian(state)}) sudah habis — 1 slot percobaan (${jamSejak.toFixed(1)} jam sejak ditolak)`);
-    } else {
-      console.log(`plafon channel (${batasHarian(state)}) sudah habis — percobaan berikutnya ${(PLAFON_JEDA_JAM - jamSejak).toFixed(1)} jam lagi`);
-    }
-  } else if (state.plafon?.nilai) {
-    console.log(`plafon channel dipelajari: ${batasHarian(state)}/hari (${state.plafon.sebab}, ${state.plafon.pada}) — terpakai ${state.todayCount}`);
-  }
+  // Jatah 24 jam habis karena ditolak: harinya masih panjang dan jendelanya bergulir, jadi tiap 3 jam dibuka
+  // satu slot percobaan. Kalau ternyata belum bergeser, ongkosnya cuma satu render.
+  const jatahUpload = slotSekarang(state, now);
+  let remaining = jatahUpload.slot;
+  console.log(`batas channel: ${jatahUpload.pakai}/${jatahUpload.batas} video dalam 24 jam terakhir${state.plafon?.jam === 24 ? ` (pernah ditolak ${state.plafon.at})` : ""}${jatahUpload.percobaan ? " → 1 slot percobaan" : ""}`);
   // REM KEDUA: UNIT, bukan cuma hitungan video.
   //
   // MAX_PER_DAY menghitung VIDEO dan diam-diam berasumsi hari ini cuma berisi
@@ -1391,7 +1323,7 @@ async function main() {
   // menjumlah ke angka pertama. Ditulis eksplisit "dari" supaya tak terbaca
   // sebagai penjumlahan yang meleset.
   if (TUNGGU_EDITOR) console.log(`cek editor: ${kumpulan.tunggu.length} video menunggu diperiksa${kumpulan.tunggu.length ? ` (${kumpulan.tunggu.slice(0, 8).map((c) => c.name).join(", ")})` : ""}, ${kumpulan.batal.length} ditahan`);
-  console.log(`kandidat: ${candidates.length} perlu video (dari ${kumpulan.jumlahPending} antrean + ${kumpulan.jumlahFresh} terdeteksi; sisanya sudah divideokan${TUNGGU_EDITOR ? " atau menunggu editor" : ""}) | slot upload hari ini: ${Math.max(0, remaining)}/${batasHarian(state)}`);
+  console.log(`kandidat: ${candidates.length} perlu video (dari ${kumpulan.jumlahPending} antrean + ${kumpulan.jumlahFresh} terdeteksi; sisanya sudah divideokan${TUNGGU_EDITOR ? " atau menunggu editor" : ""}) | slot upload hari ini: ${Math.max(0, remaining)}/${MAX_PER_DAY}`);
   // BORONGAN SUSULAN di jam terakhir sebelum kuota reset. Ditaruh SETELAH sort
   // supaya selalu di buntut: kode baru tak boleh kalah oleh susulan, betapa pun
   // ramai game-nya. Slot yang diisi = sisa kuota hari ini, dipotong RENDER_MAX.
@@ -1459,8 +1391,8 @@ async function main() {
   //
   // Sekarang: render satu gelombang, periksa sisa kuota, susun ulang daftar
   // borongan, lanjut sampai kuota habis. Daftarnya memang diturunkan ulang tiap
-  // kali (bukan diantrikan), jadi gelombang berikutnya otomatis tak mengulang
-  // yang barusan — tandanya sudah ditulis ke state tiap video selesai.
+  // kali (bukan diantrikan). Yang barusan terbit tak terulang karena dua hal:
+  // tandanya di state, dan daftar `terpakai` di bawah.
   //
   // Tiga rem, dan ketiganya perlu:
   //   kuota    — tujuan utamanya; berhenti tepat saat habis
@@ -1470,6 +1402,7 @@ async function main() {
   const MENIT_MAX = Number(process.env.VIDEO_MAX_MENIT || 40);
   const mulaiMs = Date.now();
   let gelombang = 1;
+  const terpakai = [...candidates]; // game yang sudah dipilih run ini tak boleh terpilih lagi (gelombangLanjut)
   let sudahRender = 0; // laju render dihitung darinya → ukuran gelombang berikutnya
   while (picks.length) {
   for (const c of picks) {
@@ -1662,9 +1595,8 @@ async function main() {
           // lain (token, jaringan, kuota unit) tidak — menyetel plafon dari itu
           // justru mengunci kanal gara-gara gangguan yang tak ada hubungannya.
           if (/exceeded the number of videos|uploadLimitExceeded/i.test(e.message)) {
-            const lolos = Math.max(PLAFON_MIN, state.todayCount);
-            state.plafon = { nilai: lolos, pada: state.date, sebab: "ditolak YouTube", at: now.toISOString() };
-            console.log(`  ↳ batas upload channel: ${state.todayCount} video lolos hari ini → plafon disetel ${lolos}`);
+            state.plafon = catatTolak(state, now);
+            console.log(`  ↳ batas upload channel: ${state.plafon.nilai} video lolos dalam 24 jam terakhir, itu jadi batasnya`);
           }
           remaining = 0; requeue.push(c); quotaManual = true;
           simpanManual("upload gagal");
@@ -1721,7 +1653,7 @@ async function main() {
       })();
       const muatSebelumReset = Math.max(0, Math.floor((kePT00 - perVideo) / Math.max(0.2, perVideo)));
       const jatah = Math.min(remaining, RENDER_MAX, muatWaktu, muatSebelumReset);
-      const lanjut = jatah > 0 ? (await kumpulkanSusulan(state, jatah, kumpulan.tunggu)).siap : [];
+      const lanjut = jatah > 0 ? await gelombangLanjut(terpakai, async (sudah) => (await kumpulkanSusulan(state, jatah, [...sudah, ...kumpulan.tunggu])).siap) : [];
       if (lanjut.length) {
         gelombang += 1;
         picks = lanjut;
@@ -1751,7 +1683,7 @@ async function main() {
   // menyuruh mencari berkas yang tak pernah ada di runner. Terlihat 5 Agu 2026.
   const manual = state.log.filter((l) => l.mode === "manual" && l.at?.slice(0, 10) === today
     && l.file && existsSync(resolve(OUTDIR, l.file))).length;
-  console.log(`\nselesai — ${state.todayCount}/${batasHarian(state)} upload otomatis hari ini${manual ? `, ${manual} video nunggu upload manual (_video-out/)` : ""}.`);
+  console.log(`\nselesai — ${state.todayCount}/${MAX_PER_DAY} upload otomatis hari ini${manual ? `, ${manual} video nunggu upload manual (_video-out/)` : ""}.`);
   // Rincian panggilan API run ini + akumulasi hari PT. Dicetak SELALU, bukan cuma
   // saat mepet: angka inilah yang selama ini cuma bisa dibaca dari konsol Google
   // sehari kemudian — dan karena itu tiap penyetelan MAX_PER_DAY jadi tebak-tebakan.

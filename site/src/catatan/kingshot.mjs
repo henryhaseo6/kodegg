@@ -29,7 +29,10 @@ export default {
       "Town Center, Governor Gear and Charm costs, the kingdom timeline, troop formations and Truegold priorities.",
     ),
   },
-  diperbarui: "2026-12-31T05:24:00Z",
+  diperbarui: "2026-12-31T15:57:00Z",
+  revisi: [
+    { waktu: "2026-12-31T15:57:00Z", di: ["event"], id: "Ditambah: 11 grup kingdom untuk Kingdom Transfer 3 sampai 9 Januari.", en: "Added: the 11 kingdom groups for the 3 to 9 January Kingdom Transfer." },
+  ],
   gambarAtas: { src: "/assets/catatan/kingshot-atas.webp", besar: "/assets/catatan/kingshot-atas-1200.webp", lebar: 768, tinggi: 432 },
   gambarMilik: "Century Games",
   ringkas: t(
@@ -37,21 +40,6 @@ export default {
     "Kingshot is a medieval survival strategy game from Century Games, the maker of Whiteout Survival. You build a town, recruit heroes and fight for the throne with an Alliance. The developer shares codes on the official Discord and Facebook page, and they are short-lived: usually only about 4 days. This page has 101 official codes on record since April 2025.",
   ),
   mendatang: [
-    {
-      sampai: "2026-12-26T00:00:00Z",
-      id: ["Kode Natal", "Tahun lalu developer membagikan kode Natal pada 25 Desember jam 12.02 UTC, yaitu 19.02 WIB."],
-      en: ["Christmas code", "Last year the developer shared a Christmas code on 25 December at 12:02 UTC."],
-    },
-    {
-      sampai: "2026-12-28T23:59:59Z",
-      id: ["Event musim dingin", "Berjalan 22 sampai 28 Desember. Selesaikan misi untuk Wish Box, lalu nyalakan satu baris atau kolom di Winter Wishes untuk Winter Credits."],
-      en: ["Winter event", "Runs from 22 to 28 December. Complete missions for Wish Boxes, then light up a row or column in Winter Wishes to earn Winter Credits."],
-    },
-    {
-      sampai: "2026-12-29T23:59:59Z",
-      id: ["Winter Gift Shop tutup 29 Desember", "Tokonya tutup 23.59 UTC, sehari setelah event selesai. Habiskan Winter Credits sebelum itu."],
-      en: ["Winter Gift Shop closes on 29 December", "The shop closes at 23:59 UTC, one day after the event ends. Spend your Winter Credits before then."],
-    },
     {
       sampai: "2027-01-02T00:00:00Z",
       id: ["Kode Tahun Baru", "Tahun lalu kodenya keluar 31 Desember pukul 09.01 WIB."],
@@ -74,8 +62,8 @@ export default {
     },
     {
       sampai: "2027-01-09T23:59:59Z",
-      id: ["Kingdom Transfer berikutnya, 3 sampai 9 Januari (UTC)", "Daftar grup kingdom biasanya diumumkan 2 atau 3 hari sebelum event dibuka."],
-      en: ["Next Kingdom Transfer, 3 to 9 January (UTC)", "The kingdom groups are usually announced 2 or 3 days before the event opens."],
+      id: ["Kingdom Transfer berikutnya, 3 sampai 9 Januari (UTC)", "Kamu cuma bisa pindah ke kingdom di grup yang sama. Daftar 11 grupnya ada di halaman Event."],
+      en: ["Next Kingdom Transfer, 3 to 9 January (UTC)", "You can only move to a kingdom in the same group. The Events page lists all 11 groups."],
     },
   ],
   ejaan: [],
@@ -351,6 +339,20 @@ export default {
     en: ["Summarised from the update notes on the", "official Kingshot Discord"],
   },
   update: [
+    {
+      waktu: "2026-12-31T12:03:00Z", kode: [],
+      id: ["Kingdom Transfer 3 sampai 9 Januari", "Event-nya berjalan 7 hari dalam tiga fase, dan kamu cuma bisa pindah ke kingdom di grup yang sama."],
+      en: ["Kingdom Transfer, 3 to 9 January", "The event lasts 7 days in three phases, and you can only move to a kingdom in the same group."],
+      rincian: {
+        id: ["Grup 1: Kingdom 1 sampai 235", "Grup 2: Kingdom 236 sampai 758", "Grup 3: Kingdom 759 sampai 927", "Grup 4: Kingdom 928 sampai 1221", "Grup 5: Kingdom 1222 sampai 1558", "Grup 6: Kingdom 1559 sampai 1689", "Grup 7: Kingdom 1690 sampai 1935", "Grup 8: Kingdom 1936 sampai 2168", "Grup 9: Kingdom 2169 sampai 2295", "Grup 10: Kingdom 2296 sampai 2347", "Grup 11: Kingdom 2348 sampai 2428"],
+        en: ["Group 1: Kingdoms 1 to 235", "Group 2: Kingdoms 236 to 758", "Group 3: Kingdoms 759 to 927", "Group 4: Kingdoms 928 to 1221", "Group 5: Kingdoms 1222 to 1558", "Group 6: Kingdoms 1559 to 1689", "Group 7: Kingdoms 1690 to 1935", "Group 8: Kingdoms 1936 to 2168", "Group 9: Kingdoms 2169 to 2295", "Group 10: Kingdoms 2296 to 2347", "Group 11: Kingdoms 2348 to 2428"],
+      },
+    },
+    {
+      waktu: "2026-12-31T02:01:00Z", kode: [],
+      id: ["New Year Celebration", "Berjalan 1 sampai 7 Januari (UTC) di kingdom yang memenuhi syarat, untuk Town Center Lv. 6 ke atas. Cocokkan four-leaf clover di Wow Spree untuk Wow Coins, lalu tukar di New Year’s Convoy."],
+      en: ["New Year Celebration", "Runs from 1 to 7 January (UTC) in eligible Kingdoms, for Town Center Lv. 6 and above. Match four-leaf clovers in Wow Spree for Wow Coins, then trade them in New Year’s Convoy."],
+    },
     {
       waktu: "2026-12-22T12:00:00Z", kode: [],
       id: ["Master baru: Maia", "Maia, Master untuk Tri-Alliance Clash, bisa ditemui mulai 4 Januari 2027 di Kingdom 1 sampai 1221. Kingdom lain menyusul bertahap."],

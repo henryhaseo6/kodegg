@@ -9,7 +9,7 @@ const Tag = href ? "a" : "div";
 
 <Tag class:list={["ubin-angka", nada, { teks: teks || daftar }]} href={href} title={ket}>
   <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d={IKON[ikon]}></path></svg>
-  <span><b>{daftar ? daftar.map((x, i) => <>{i > 0 && ", "}{x.href ? <a href={x.href}>{x.label}</a> : x.label}</>) : waktu ? <time datetime={waktu}>{n}</time> : n}</b>{" "}<small>{label}</small></span>
+  <span><b>{daftar ? daftar.map((x, i) => <>{i > 0 && ", "}{x.href ? <a href={x.href}>{x.label}</a> : x.label}</>) : waktu ? <time datetime={waktu} data-kg-t="datey">{n}</time> : n}</b>{" "}<small>{label}</small></span>
 </Tag>
 
 <style is:global>

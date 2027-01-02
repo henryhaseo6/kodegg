@@ -63,7 +63,7 @@ import { RIWAYAT_VOLI } from "./riwayat-volleyball.mjs";
 import { RIWAYAT_ULTRAW } from "./riwayat-ultraw.mjs";
 import { RIWAYAT_RIVALS } from "./riwayat-rivals.mjs";
 import { RIWAYAT_DRIVING_EMPIRE } from "./riwayat-driving-empire.mjs";
-import { RIWAYAT_FISCH } from "./riwayat-fisch.mjs";
+import { RIWAYAT_FISCH, VONIS_WIKI_FISCH } from "./riwayat-fisch.mjs";
 import { RIWAYAT_MIGHTY } from "./riwayat-mighty.mjs";
 
 const AKHIRAN_DESKRIPSI = "(deskripsi game di Roblox)";
@@ -74,6 +74,12 @@ export const PENGUMUMAN_MANUAL = [
   // #codes 28 Des 2026: "2 DAYS TO CLAIM" tak terbaca otomatis, jadi kodenya tayang tanpa tanggal berakhir. Jamnya sama persis dengan pesannya supaya entri ini yang dipakai.
   { game: "shinobi-origins", platform: "roblox", waktu: "2026-12-28T23:10:25.143Z", server: "Shinobi Origins #codes", url: "https://discord.com/channels/1572328438461890660/1572445218983383040/1587246373873520652", dariTeks: true,
     teks: "WE REACHED 20M VISITS! THANK YOU GUYS ❤️\n\n20MVISITS\n\n3 HOUR 2X DROP:\n\n2 DAYS TO CLAIM.\n\nNext Meta: 30MVISITS / 1MFAVORITES / 90KLIKES", kode: [{ code: "20MVISITS", reward: "3 HOUR 2X DROP", endsAt: "2026-12-30T23:10:25.143Z" }] },
+  // #codes 31 Des 2026 dan #announcements 1 Jan 2027: "2 days to claim" dan "2 DAYS ONLY!" tak terbaca otomatis. Dihitung 48 jam dari jam pesannya; developer tak menulis jam akhirnya.
+  { game: "shinobi-origins", platform: "roblox", waktu: "2026-12-31T22:00:21.237Z", server: "Shinobi Origins #codes", url: "https://discord.com/channels/1572328438461890660/1572445218983383040/1588315905010438176", dariTeks: true,
+    teks: "90KLIKES - 70 spins\n\n2 days to claim.", kode: [{ code: "90KLIKES", reward: "70 spins", endsAt: "2027-01-02T22:00:21.237Z" }] },
+  { game: "shinobi-origins", platform: "roblox", waktu: "2027-01-01T03:00:07.399Z", server: "Shinobi Origins #announcements", url: "https://discord.com/channels/1572328438461890660/1572407869205385388/1588391344441786493", dariTeks: true,
+    teks: "REDEEM CODE: HAPPYNEWYEAR\n\nYOUR REWARDS:\n- +100 Spins\n- +1 Hour of 2x Luck\n- +1 Hour of 2x Drops\n- Kuromu Chakra x3\n- Stat Reset x1\n- Skill Tree Reset x1\n- 2x Mastery for 30 Minutes\n\n2 DAYS ONLY!",
+    kode: [{ code: "HAPPYNEWYEAR", reward: "100 Spins · 1 Hour of 2x Luck · 1 Hour of 2x Drops · Kuromu Chakra x3 · Stat Reset x1 · Skill Tree Reset x1 · 2x Mastery for 30 Minutes", endsAt: "2027-01-03T03:00:07.399Z" }] },
   // Adopt Me! — #announcements, semua kode yang pernah diumumkan di sana (ekspor pemilik situs 20 Des 2026).
   // Batas waktunya ditulis "8PDT/11EDT/16BST" = 15:00 UTC. PROUDFROG: "until the Summer Event starts".
   { game: "adoptme", platform: "roblox", waktu: "2024-05-24T15:00:42Z", server: "Adopt Me! #announcements", url: "https://discord.com/channels/602275027802652673/602277125105385475/1243579437539393636", dariTeks: true,
@@ -153,6 +159,10 @@ export const PENGUMUMAN_MANUAL = [
   // 29 Des: kode dua menit (1798566487 = 17.48.07 UTC). Bot membaca hadiahnya tanpa batas waktunya, jadi tampil aktif sesudah habis.
   { game: "volleyballlegends", platform: "roblox", waktu: "2026-12-29T17:46:11Z", server: "Volleyball Legends #sub-announcements", url: "https://discord.com/channels/1328110081136398427/1358889836098093180/1587527163903475804", dariTeks: true,
     teks: "no rush with this one\nTAKE_YOUR_TIME\n1 lucky style spin, EXPIRES <t:1798566487:R>", kode: [{ code: "TAKE_YOUR_TIME", reward: "1 lucky style spin", endsAt: "2026-12-29T17:48:07Z" }] },
+  // NEW_YEAR_SLOT, 31 Des: #announcements 16.30 UTC juga memuat batas New Year Bundle (9 Jan 16.30 UTC), dan bot menempelkannya ke kodenya. Daftar #codes
+  // semula memakai stempel yang salah (1798700400, sudah lewat), lalu dibetulkan developer di daftar 18.24.11 UTC: 1798786800 = 1 Jan 07.00 UTC.
+  { game: "volleyballlegends", platform: "roblox", waktu: "2026-12-31T18:24:12Z", server: "Volleyball Legends #codes", url: "https://discord.com/channels/1328110081136398427/1330373891402764338/1588261504501944390", dariTeks: true,
+    teks: "NEW_YEAR_SLOT = 1 Style Slot (Must be level 15+ **ingame**, expires on <t:1798786800:f> <- already in your timezone)", kode: [{ code: "NEW_YEAR_SLOT", reward: "1 Style Slot", endsAt: "2027-01-01T07:00:00Z" }] },
   // Dua update sebelumnya, dari #announcements (copasan yang sama). Kode Update 1–98: riwayat-volleyball.mjs.
   // Dua kode 25 Des yang cuma sekali tertulis di #codes: KEEP_ON_SPINNING (17.28 UTC) sudah tak ada di daftar 18.02 dan sesudahnya,
   // PLEASE_GIMME_AKARI (18.02 UTC) tak ada di daftar 18.34 sampai 19.46. Per 29 Des pesannya sudah dihapus dari #codes, jadi mati.
@@ -183,6 +193,14 @@ export const PENGUMUMAN_MANUAL = [
     teks: "NEW CODE: BOB (x5 Strength + x2 Cash for 20 min)", kode: [{ code: "BOB", reward: "x5 Strength + x2 Cash for 20 minutes" }] },
   { game: "chop-a-tree-and-grow-an-egg", platform: "roblox", waktu: "2026-12-19T15:11:24Z", server: "Chop a Tree and Grow an Egg #announcements", url: "https://discord.com/channels/1576877261209206834/1576877880351391764/1583864334776279042", dariTeks: true,
     teks: "CODE: `CHRISTMAS` → x3 Strength + x3 Cash for 10 min!", kode: [{ code: "CHRISTMAS", reward: "x3 Strength + x3 Cash for 10 minutes" }] },
+  // CAT HEIST — dua kode yang cuma ditulis developer di obrolan (ekspor pemilik situs 1 Jan 2027), dengan akun yang juga menulis
+  // #game-announcements. Pertama ditulis CatHeist dan ThankYouForPlaying, lalu huruf besar semua; tanpa batas waktu. Kode lainnya
+  // dari grup Roblox-nya, di bawah.
+  { game: "cat-heist", platform: "roblox", waktu: "2026-12-24T01:10:43Z", server: "SSAMPPONG GAMES #heist-chat", url: "https://discord.com/channels/1584964518705111112/1584980266139787487/1585464710222970976", dariTeks: true,
+    teks: "You can get extra lives and cans by using the codes CatHeist and ThankYouForPlaying", kode: [{ code: "CATHEIST", reward: "extra lives and cans" }, { code: "THANKYOUFORPLAYING", reward: "extra lives and cans" }] },
+  // Batas 20KCCU ditulis di pesan susulannya (1 Jan 20:00 UTC), jadi bot mencatatnya tanpa tanggal. Jamnya tak disebut: dianggap sampai akhir 9 Januari UTC. Hadiahnya juga tak disebut.
+  { game: "cat-heist", platform: "roblox", waktu: "2027-01-01T19:42:01Z", server: "SSAMPPONG GAMES #game-announcements", url: "https://discord.com/channels/1584964518705111112/1584981745382588566/1588643479779680399", dariTeks: true, berlaku: "2027-01-09T23:59:59Z",
+    teks: "NEW CODE\n20KCCU\nThe new code will remain valid until January 9 (UTC)", kode: [{ code: "20KCCU" }] },
   // Snipe For Animals — semua kode di #codes (ekspor pemilik situs 21 Des 2026). Developer mengedit pesannya jadi "(EXPIRED)"
   // begitu kodenya mati. `berlaku`: 24 jam dan 1 jam dari teksnya, selain itu jam pesannya diedit. LUCKYY111, LUCKYY123,
   // BOTH123, dan RAINBOWEGG123 di situs lain tak pernah ada di channel ini.
@@ -203,6 +221,9 @@ export const PENGUMUMAN_MANUAL = [
   // Bot membaca hadiahnya cuma "5 min". Jamnya persis sama dengan pesan di feed, supaya entri ini yang menang.
   { game: "snipe-for-animals", platform: "roblox", waktu: "2026-12-22T00:23:37.604Z", server: "Snipe For Animals #codes", url: "https://discord.com/channels/1573670144268574863/1576250868943290388/1584728082130935869", dariTeks: true,
     teks: "FREE 2X MONEY\n`GUNDRIP` → 2x Money for 5 min!", kode: [{ code: "GUNDRIP", reward: "2x Money for 5 minutes" }] },
+  // "24H" di judulnya = masa berlaku kodenya, seperti "24 HRS CODE" (CRIMSON) dan "1HR" (100KCCU) di atas. Bot tak membacanya. Jamnya sama persis dengan pesan di feed.
+  { game: "snipe-for-animals", platform: "roblox", waktu: "2026-12-31T16:15:41.281Z", server: "Snipe For Animals #codes", url: "https://discord.com/channels/1573670144268574863/1576250868943290388/1588229166988398633", dariTeks: true, berlaku: "2027-01-01T16:15:41Z",
+    teks: "24H FREE MYSTERY EGG\n`NEWYEAR` → Mystery Egg!", kode: [{ code: "NEWYEAR", reward: "Mystery Egg" }] },
   // Build an AI — #announcements (ekspor pemilik situs 21 Des 2026). Tak satu pun menulis batas waktu. Untuk boost 2x
   // developer tak menyebut lamanya. DESERT dan SANDSTORM dibiarkan kosong supaya hadiah dari situs lain tetap tampil. GARAGE dan
   // OVERCLOCK ditulis di sini karena Roblox Den menulisnya "2 Cash" dan "2 Training"; "10 minutes"-nya dari situs pencatat (dua situs sama).
@@ -287,6 +308,11 @@ export const PENGUMUMAN_MANUAL = [
   // mengulangnya pada 15 Des. Hadiahnya tidak disebut.
   { game: "the-phone", platform: "roblox", waktu: "2026-12-13T21:50:00Z", server: "Zynapse Studio (jawaban pemilik server)", dariTeks: true, matikanSumber: true,
     teks: "10KLIKES Is the only active code at the moment, you can find it in lobby", kode: [{ code: "10KLIKES" }] },
+  // #updates 31 Des 2026: "ONLY be active for 12 HOURS" dihitung bot dari jam pesannya (habis 09:18 UTC), padahal jamnya ditulis:
+  // 11 PM CST sampai 11 AM CST = 1 Jan 05:00 sampai 17:00 UTC. Jamnya sama persis dengan pesannya supaya entri ini yang dipakai.
+  { game: "the-phone", platform: "roblox", waktu: "2026-12-31T21:18:47.604Z", server: "Zynapse Studio #updates", url: "https://discord.com/channels/1531160030081191958/1569614313881341963/1588305445955576001", dariTeks: true,
+    teks: "NEW YEAR CODE: THEPHONE2027\nRedeem THEPHONE2027 for:\n- An exclusive New Year's chair\n- An exclusive New Year's title\nIMPORTANT: This code will ONLY be active for 12 HOURS!\nCode availability:\nDecember 31 – 11:00 PM CST\nJanuary 1 – 11:00 AM CST",
+    kode: [{ code: "THEPHONE2027", reward: "An exclusive New Year's chair + An exclusive New Year's title", endsAt: "2027-01-01T17:00:00Z" }] },
   // 4KLIKES cuma ada di Den dan baru kita catat 14 Des, sesudah jawaban di atas, jadi tak kena matikanSumber: dimatikan langsung.
   { game: "the-phone", platform: "roblox", waktu: "2026-12-13T21:50:00Z", server: "Zynapse Studio (jawaban pemilik server)", dariTeks: true, mati: true,
     teks: "10KLIKES Is the only active code at the moment", kode: [{ code: "4KLIKES" }] },
@@ -433,6 +459,9 @@ export const PENGUMUMAN_MANUAL = [
     // Batas pertama untuk dua kode lama, batas kedua hanya untuk LATECHRISTMAS (21:47 UTC: "u have 1 hour 13 min to redeem the old upd codes though").
     { waktu: "2026-12-26T21:38:42.771Z", id: "1586498519521431623", teks: "codes: MERRYCHRISTMAS, RIPMYWIFI and LATECHRISTMAS\n70 and 30 free rerolls till <t:1798326000:f>\n120 free rerolls till <t:1798927199:f>, redeem them in the codes page of the menu",
       kode: [{ code: "MERRYCHRISTMAS", reward: "70 Rerolls", endsAt: "2026-12-26T23:00:00Z" }, { code: "RIPMYWIFI", reward: "30 Rerolls", endsAt: "2026-12-26T23:00:00Z" }, { code: "LATECHRISTMAS", reward: "120 Rerolls", endsAt: "2027-01-02T21:59:59Z" }] },
+    // Batas pertama untuk HAPPYNEWYEARS (100), batas kedua untuk LATECHRISTMAS (120, sama dengan pengumuman 26 Des). Bot memakai batas pertama untuk keduanya.
+    { waktu: "2026-12-31T20:02:51Z", id: "1588286332646461441", kanal: "update-logs", teks: "codes: HAPPYNEWYEARS and LATECHRISTMAS\n100 free rerolls till <t:1799359199:f> and 120 till <t:1798927199:f>, redeem them in the codes page of the menu",
+      kode: [{ code: "HAPPYNEWYEARS", reward: "100 Rerolls", endsAt: "2027-01-07T21:59:59Z" }, { code: "LATECHRISTMAS", reward: "120 Rerolls", endsAt: "2027-01-02T21:59:59Z" }] },
   ].map(({ id, kanal = "announcements", ...e }) => ({ game: "kizuna", platform: "roblox", server: `Kizuna #${kanal}`, dariTeks: true,
     url: `https://discord.com/channels/1534551286375120979/${kanal === "announcements" ? "1534697065165361194" : "1534551290552516690"}/${id}`, ...e })),
   // Hanya tercantum di daftar EXPIRED situs resminya; waktunya = tanggal berakhir di sana, bukan tanggal terbit.
@@ -646,6 +675,10 @@ export const PENGUMUMAN_MANUAL = [
   // Hadiah kode SUPES dari kartu "Codes" di Trello resminya (file ekspor dari pemilik situs, 27 Des 2026).
   { game: "supes", platform: "roblox", waktu: "2026-12-24T19:46:00Z", server: "SUPES #updates", url: null, dariTeks: true,
     teks: "USE CODE BOMBSITE AND XMAS", kode: [{ code: "XMAS", reward: "$20,000, 40 Gems, 3 Rokakaka, 3 Pure V samples, 3 Stabilizers, 6 V vials, 1 Lump of Coal" }] },
+  // 15KLIKES dari deskripsi resmi di Roblox (berubah 31 Des 22.01 UTC). "Previous" = kode target like yang terakhir dibuka, bukan kode mati:
+  // kodenya sendiri ada di baris NEW CODES. Hadiahnya tidak disebut. NEWYEAR2027 di baris yang sama sudah dibaca bot.
+  { game: "supes", platform: "roblox", waktu: "2026-12-31T22:01:44Z", server: "SUPES (deskripsi resmi di Roblox)", url: "https://www.roblox.com/games/83200528182906/", dariTeks: true,
+    teks: "NEW CODES: NEWYEAR2027, 15KLIKES\nNew Code @ 25K LIKES (Previous: 15KLIKES)", kode: [{ code: "15KLIKES" }] },
   // BOMBSITE (diumumkan 24 Des 19.46 UTC): di #questions dan #general, tujuh pemain berbeda melapor "expired" sejak 25 Des 10.48 UTC,
   // terakhir 27 Des 00.44; cuma satu bilang masih bisa (25 Des 13.08). Ekspor pemilik situs 27 Des. XMAS masih disebut jalan, dibiarkan.
   { game: "supes", platform: "roblox", waktu: "2026-12-27T00:44:00Z", server: "SUPES #questions (laporan pemain)", url: null, dariTeks: true, mati: true,
@@ -777,8 +810,17 @@ export const PENGUMUMAN_MANUAL = [
   { game: "r1999", platform: "mobile", waktu: "2026-12-16T10:00:00Z", server: "Reverse: 1999 #announcements", url: "https://discord.com/channels/928141101846650890/929226112368783431/1582698841419812934", dariTeks: true, berlaku: "2026-12-18T04:59:59Z",
     teks: "Giftcode: TempestWitch",
     kode: [{ code: "TempestWitch", reward: "Exquisite Insight Casket x1, Jar of Picrasma Candy (Limited Time) x1, MF Polarization x1, Sharpodonty x10,000" }] },
+  // Clear Drop×90 itu jumlah untuk ketiga kode ("Enter all three codes to get …"); bagian tiap kode tak disebut. Bot menulisnya seolah tiap kode memberi 90.
+  // Kode dan tanggal dari bot sudah benar: 3 Jan 05:00 (UTC-5) = 10:00 UTC. `waktu` = jam pesan terusan di feed, sengaja sama persis supaya entri ini yang menang.
+  { game: "r1999", platform: "mobile", waktu: "2027-01-01T11:10:13.196Z", server: "Reverse: 1999 #twitter-feed", url: "https://discord.com/channels/928141101846650890/1130791835606982686/1588512889470328977", dariTeks: true, berlaku: "2027-01-03T10:00:00Z",
+    teks: "Enter all three codes to get Clear Drop×90 and more!\n\n▼Exchange Codes\nTheFirstChiming\nCheersToCreators\nHappyNewYear2027\n\nExpiration Time: 2027-01-03 05:00 (UTC-5)",
+    kode: ["TheFirstChiming", "CheersToCreators", "HappyNewYear2027"].map((code) => ({ code, reward: "a total of Clear Drop×90 and more (all three codes)" })) },
   // Neverness to Everness — #gift-code: riwayat-nte.mjs.
   ...RIWAYAT_NTE,
+  // Diumumkan dua kali di #social-feed. Pesan kedua (tweet) terpotong sesudah "Annulith ×50", jadi hadiahnya tampil sepertiga. Teks dan tautan
+  // dari pesan pertama yang utuh; jamnya sama persis dengan pesan kedua di feed, supaya entri ini yang menang. 31 Jan 00:00 UTC+8 = 30 Jan 16:00 UTC.
+  { game: "nte", platform: "mobile", waktu: "2026-12-31T16:34:30.096Z", server: "NTE Global Official #social-feed", url: "https://discord.com/channels/1224197061889757204/1224240546734673922/1588225402869121168", dariTeks: true, berlaku: "2027-01-30T16:00:00Z",
+    teks: "Gift for the Road Ahead\n▸Redeem Code: MIRTH\n▸Rewards: Annulith ×50, Fons ×20,000, Senior Hunter Guide ×3\n▸Valid Until: Jan 31, 2027, 0:00 (UTC+8)", kode: [{ code: "MIRTH", reward: "Annulith ×50 · Fons ×20,000 · Senior Hunter Guide ×3" }] },
   // Wuthering Waves — #server-updates dan #game-updates: riwayat-wuwa.mjs.
   ...RIWAYAT_WUWA,
   // GODDESS OF VICTORY: NIKKE — #cd-keys dan #game-news: riwayat-nikke.mjs.
@@ -837,6 +879,13 @@ export const PENGUMUMAN_MANUAL = [
     url: "https://discord.com/channels/441477431501783060/442959257466568715/1584963589389688846",
     teks: "[AFK Arena × Is It Wrong to Try to Pick Up Girls in a Dungeon? V] is finally here!\nHere's a gift code to celebrate together:\nClassic: goafkxdanmachi\nCompanions：afkxdanmachigo",
     kode: [{ code: "goafkxdanmachi" }, { code: "afkxdanmachigo", game: "afkac" }],
+  },
+  // Kode Tahun Baru 2027: satu pesan untuk dua game ("Classic Server" / "Companions Server"), jadi bot menahannya. Jamnya sama persis dengan pesannya.
+  {
+    game: "afka", platform: "mobile", waktu: "2027-01-01T05:02:40.437Z", server: "AFK Arena #gift-code", dariTeks: true,
+    url: "https://discord.com/channels/441477431501783060/442959257466568715/1588422185318350991",
+    teks: "Dear Adventurers, as per tradition, we have a special New Year message to all of you from our Producer, Don!\nThank you for being part of Esperia’s journey, here’s a small gift to start the year right!\n\nRedemption Codes:\nClassic Server: DON2027classic\nCompanions Server: DON2027companions\n\nRedeem by <t:1801324800:f>. One redemption per ID.",
+    kode: [{ code: "DON2027classic", endsAt: "2027-01-30T16:00:00Z" }, { code: "DON2027companions", game: "afkac", endsAt: "2027-01-30T16:00:00Z" }],
   },
   // Trench Decay — open playtest Verfall 2.0. Bot membaca kodenya tanpa kuota: batas 300 orang cuma tertulis di
   // pengumuman sebelumnya, 22 Des 14:41 UTC ("I will be releasing a code, where the first 300 people will be able to then play the game!").
@@ -907,6 +956,10 @@ export const PENGUMUMAN_MANUAL = [
     teks: "โค้ด: SORRY แทนคำขอโทษ\nได้รับ\nตั๋วกระสุนฟรี 3 ใบ\nบัตรประกันตัว 10 ใบ\nมี 10,000 สิทธิ์\nใช้ได้คนละ 1 ครั้ง · หมดเขต 18 ธ.ค. ตี 5",
     kode: [{ code: "SORRY", reward: "3 free ammo tickets, 10 bail cards" }] },
   ...[
+    // Bot melewatkan hadiah dan masa berlaku 14 harinya ("14 วันนับจากเปิดโค้ด"). Jamnya sama dengan pesan di feed, supaya entri ini yang menang.
+    { waktu: "2026-12-31T17:11:36.734Z", id: "1588243240778207346", dariTeks: true,
+      teks: "Happy New Year! Code HNY2027 for the first 200,000 players!\n2 meal coupons, 2 drink coupons, 2 Sea ×2 cards and 2 Land ×2 cards (1h each), 5 auto-fishing tickets (2h each), 2-day rentals of a Lv.2 Hua Thong boat and an Angkot van, 5 Golden Sato seed packs and 5 bail cards.\nRedeem in-game • 14 days • Once per account",
+      kode: [{ code: "HNY2027", reward: "2 meal coupons, 2 drink coupons, 2 Sea ×2 cards and 2 Land ×2 cards (1h each), 5 auto-fishing tickets (2h each), 2-day rentals of a Lv.2 Hua Thong boat and an Angkot van, 5 Golden Sato seed packs and 5 bail cards", endsAt: "2027-01-14T17:11:36.734Z", batas: 200000 }] },
     // Bot melewatkan masa berlaku 14 harinya. Jamnya sama dengan pesan di feed, supaya entri ini yang menang.
     { waktu: "2026-12-28T07:14:49.136Z", id: "1587005889230020689", dariTeks: true,
       teks: "🐟 Salt Smash Event! Code `KAPONG` for the first 200,000 players!\n🎁 2 meal coupons, 2 drink coupons, 2 Sea ×2 cards, 2 Land ×2 cards and 18 auto-fishing tickets (1h each), a 1-day Lv.2 Hua Thong boat rental and 5 bail cards.\n⏳ Redeem in-game • 14 days • Once per account",
@@ -1130,6 +1183,7 @@ export const PENGUMUMAN_MANUAL = [
   // Driving Empire (Roblox): seluruh kode sejak 2021 dari #announcements, #updates, dan #changelog (ekspor pemilik situs 24 Des 2026).
   ...RIWAYAT_DRIVING_EMPIRE,
   ...RIWAYAT_FISCH,
+  ...VONIS_WIKI_FISCH,
   ...RIWAYAT_MIGHTY,
   // Ragdoll Soccer (Roblox) — #codes channel teks biasa (tak bisa di-Follow). Admin:
   // "I will be deleting expired codes from this list now, so any code you ever see
@@ -1152,6 +1206,8 @@ export const PENGUMUMAN_MANUAL = [
   // mencatat HALLOWEEN2026. `masihAktif`: halaman Den yang dibuka di browser hari itu masih mencatat
   // FREE, plsfix, dan xmas2026 ACTIVE; jumlah hadiah ketiganya juga dari sana, pengumumannya tak menyebutnya.
   ...[
+    // Gamenya tak disebut. Project Delta satu-satunya game publik Vikings Studio per 1 Jan 2027, dan semua kode lama di channel ini miliknya. Hadiahnya tak disebut.
+    { waktu: "2027-01-01T17:57:40.385Z", url: "https://discord.com/channels/445330765891371040/565265744133226504/1588617220236386487", teks: "new code: year2027", kode: [{ code: "year2027" }] },
     { waktu: "2026-12-11T21:25:00Z", masihAktif: "2026-12-19T10:37:00Z", teks: "wipe is now out and a bit of extra content is coming in a few days\nnew code: xmas2026", kode: [{ code: "xmas2026", reward: "200 Delta Bux" }] },
     { waktu: "2026-10-09T11:34:00Z", teks: "0.62 (Free delta bux: halloween2026)\ncode: halloween2026", kode: [{ code: "halloween2026", reward: "Free delta bux" }] },
     { waktu: "2026-08-21T18:51:00Z", masihAktif: "2026-12-19T10:37:00Z", teks: "codes for free deltabux:\n\nFREE\nplsfix", kode: [{ code: "FREE", reward: "200 Delta Bux" }, { code: "plsfix", reward: "200 Delta Bux" }] },
@@ -1287,11 +1343,13 @@ export const PENGUMUMAN_MANUAL = [
   })),
   // The Legend of Neverland — #random-giveaway, sebelum Follow tersambung (screenshot
   // pemilik situs 18 Des 2026: 42 pengumuman berkode di #important, #official-news,
-  // #event, #random-giveaway, Sep 2022–Nov 2026). Yang masih berlaku GOBBLE26 dan XMAS2026 (forward 24 Des 2026);
+  // #event, #random-giveaway, Sep 2022–Nov 2026). Yang masih berlaku GOBBLE26, XMAS2026 (forward 24 Des 2026), dan NY2027 (31 Des);
   // EERIE26 dicatat supaya vonis matinya resmi (s.d. 30 Nov). Sisanya sudah lewat
   // tanggalnya, atau tanpa tanggal dan >30 hari (BLKWHT, DYE0709, B1W1DYE, TLON4th,
   // DELPHIN) — format-formatnya jadi tes (discord-kode.test.mjs).
   ...[
+    { waktu: "2026-12-31T10:00:28Z", id: "1588134740911726633",
+      teks: "Happy New Year 2027, Adventurers! @everyone\n\nAs a brand-new year of adventure begins, we’ve prepared a little New Year gift for you!\nUse the gift code below to claim your present in The Legend of Neverland!\n\nGift Code: **NY2027**\n\nThank you for being part of our journey through Cabala. Wishing you amazing luck and joy in 2027!\n\nNotes:\n1. The redeem code will expire on 15th January, 2027. Remember to use it before then!\n2. Redeem the code via Settings → Redeem Code.\n3. The code is case sensitive." },
     { waktu: "2026-12-24T10:00:27Z", id: "1585598022333497494",
       teks: "Merry Christmas 2026, Adventurers! @everyone\n\nUse the gift code below to claim your present in The Legend of Neverland!\n\nGift Code: **XMAS2026**\n\nNotes:\n1. The redeem code will expire on 31st December, 2026. Remember to use it before then!\n2. Redeem the code via Settings → Redeem Code.\n3. The code is case sensitive." },
     { waktu: "2026-11-26T10:00:08Z", id: "1575451083403165736",
@@ -1422,7 +1480,10 @@ export const PENGUMUMAN_MANUAL = [
   // dengan huruf besar; ejaan pengumumannya dipertahankan. Subaru, Rework, FLOOR3HYPE, dan TUSKDUNGEON tak
   // tercantum lagi di bagian mana pun → `cek` (MUNGKIN HABIS), bukan mati.
   // 25 Des 07.31 UTC: kedua kode sudah terbaca bot, tapi "these codes last 1 week" di akhir pesannya terlewat.
+  // 31 Des 13.55 UTC: sama, "lasts for 3 days" di akhir pesan NEWYEARS terlewat.
   ...[
+    { waktu: "2026-12-31T13:55:40Z", kanal: "announcements", url: "https://discord.com/channels/1571014994550849537/1571795957987934249/1588193932800430081", berlaku: "2027-01-03T13:55:40Z",
+      teks: "Happy New Years!\n\nCode: NEWYEARS\n(3x droprates 1 hour)\n(3x marks 1 hour)\n(3x xpboost 1 hour)\n\n(Minimum Level 100; lasts for 3 days)", kode: [{ code: "NEWYEARS", reward: "3x droprates 1 hour + 3x marks 1 hour + 3x xpboost 1 hour" }] },
     { waktu: "2026-12-25T07:31:46Z", kanal: "announcements", url: "https://discord.com/channels/1571014994550849537/1571795957987934249/1585922990745591850", berlaku: "2027-01-01T07:31:46Z",
       teks: "CODES\nXMAS - 25 Race Spins\nUPDATESOON - 5 Race Spins + 2 Blessing Spins\n(More codes on Update; these codes last 1 week)", kode: [{ code: "XMAS", reward: "25 Race Spins" }, { code: "UPDATESOON", reward: "5 Race Spins + 2 Blessing Spins" }] },
     { waktu: "2026-12-22T14:54:14Z", kanal: "codes", url: "https://discord.com/channels/1571014994550849537/1576350805097844777/1584947177304621087",
@@ -1518,6 +1579,8 @@ export const PENGUMUMAN_MANUAL = [
     { game: "grand-blue", nama: "Grand Blue", event: "6341004849963991693", waktu: "2026-12-08T21:00:14Z", mati: true, teks: "Use code LetItSnow for 1,000 Celestial Coins, 25 Trait Rerolls, 10 Race Rerolls, a Fruit Chest, a Gold present and a Gold Christmas present. It works until December 15.", kode: [{ code: "LetItSnow", reward: "1,000 Celestial Coins, 25 Trait Rerolls, 10 Race Rerolls, a Fruit Chest, a Gold present and a Gold Christmas present" }] },
     // Dicocokkan dengan teks utuh event-nya 24 Des 2026: hadiah dan tanggal berakhir kodenya tak disebut.
     { game: "rensselaer-county", nama: "Rensselaer County", event: "5730040511794905753", waktu: "2026-12-23T23:30:01Z", teks: "CODE: CHRISTMAS26", kode: [{ code: "CHRISTMAS26" }] },
+    // Dicocokkan dengan teks utuh event-nya 1 Jan 2027: tanggal berakhir kodenya tak disebut.
+    { game: "rensselaer-county", nama: "Rensselaer County", event: "5510808442746569490", waktu: "2027-01-01T06:00:05Z", teks: "Code NEW26: Redeem for $20,000!", kode: [{ code: "NEW26", reward: "$20,000" }] },
     { game: "monster-forest", nama: "Monster Forest", event: "8191226136871699092", waktu: "2026-12-24T09:50:05Z", teks: "December 24, 2026 Update (CODE: 2026Christmas)", kode: [{ code: "2026Christmas" }] },
     // Dicocokkan dengan teks utuh event-nya 25 Des 2026: hadiah dan tanggal berakhir kodenya tak disebut.
     // Hadiahnya dari pengumuman grup resminya 25 Des 2026: "special code XMAS for a FREE boost!"; di event-nya tak disebut.
@@ -1545,6 +1608,12 @@ export const PENGUMUMAN_MANUAL = [
     { game: "decorate-a-cake", nama: "Decorate a Cake", event: "3647139256316592737", waktu: "2026-12-29T20:00:59Z", teks: "GOODBYE CHRISTMAS!\nCode RUDOLPH", kode: [{ code: "RUDOLPH" }] },
     // Teks Thai: "kode NEWYEARMUAY2027, dapat uang Baht gratis, bisa dipakai 29 Des – 3 Jan", waktu Thailand (UTC+7). Jamnya tak disebut: dianggap sampai akhir 3 Januari di sana.
     { game: "build-a-muay-thai-gym", nama: "Build a Muay Thai Gym", event: "4376836102525420085", waktu: "2026-12-29T08:15:17Z", berlaku: "2027-01-03T16:59:59Z", teks: "เตะส่งปีเก่า 31 ธ.ค. – 3 ม.ค. (เวลาไทย)\nโค้ด NEWYEARMUAY2027 รับเงินบาทฟรี ใช้ได้ 29 ธ.ค. – 3 ม.ค.", kode: [{ code: "NEWYEARMUAY2027", reward: "free Baht" }] },
+    // Dicocokkan dengan teks utuh event-nya 31 Des 2026: event-nya sampai 3 Jan 19:00 UTC. Hadiahnya cuma ditulis "free rewards", tanggal berakhir kodenya tak disebut.
+    { game: "ragdoll-prison", nama: "Ragdoll Prison", event: "2284907914951000643", waktu: "2026-12-31T17:50:14.978Z", teks: "Use code UPDATE32 in Settings for free rewards.", kode: [{ code: "UPDATE32" }] },
+    // Dicocokkan dengan teks utuh event-nya 1 Jan 2027: event-nya sampai 31 Mar 15:09 UTC, tanggal berakhir kodenya tak disebut.
+    { game: "tiny-skies", nama: "Tiny Skies", event: "4714864112925016698", waktu: "2027-01-01T13:40:21.119Z", teks: "Use code HOLIDAY for 10,000 free credits (CODES tab in the hangar, once per player)", kode: [{ code: "HOLIDAY", reward: "10,000 free credits" }] },
+    // Dicocokkan dengan teks utuh event-nya 2 Jan 2027: event-nya sampai 29 Jan 17:00 UTC, hadiah dan tanggal berakhir kodenya tak disebut.
+    { game: "imposters-and-roles", nama: "Imposters & Roles", event: "1740812513825653346", waktu: "2027-01-01T17:00:38.785Z", teks: "Also, the new code: MIRAPLUS", kode: [{ code: "MIRAPLUS" }] },
   ].map(({ nama, event, ...e }) => ({ platform: "roblox", server: `${nama} (event Roblox)`, url: `https://www.roblox.com/events/${event}`, dariTeks: true, ...e })),
   // Pengumuman resmi di grup Roblox developernya, dibaca 28 Des 2026 (src/grup-roblox.mjs). Tanggal berakhir kodenya tak disebut, kecuali yang diberi `berlaku`.
   ...[
@@ -1571,6 +1640,8 @@ export const PENGUMUMAN_MANUAL = [
     { game: "cave-casualties", nama: "Cave Casualties", grup: "34181675", post: "9eace0a3-9797-4868-9d06-8fea453a2130", waktu: "2026-12-05T16:26:16Z", berlaku: "2026-12-10T16:26:16Z", teks: "CODE: CYBERPSYCHO = 1,500 coins + flamey + flag + 3 adrenaline + 2 trait rolls (5 days only!)", kode: [{ code: "CYBERPSYCHO", reward: "1,500 coins + flamey + flag + 3 adrenaline + 2 trait rolls" }] },
     { game: "cave-casualties", nama: "Cave Casualties", grup: "34181675", post: "76e663f7-0e4f-4ac8-9131-a1a619f1ce77", waktu: "2026-11-28T22:57:45Z", berlaku: "2026-12-03T22:57:45Z", teks: "CODE:LORELORE\nGet 25 permanent stash slots, 600 coins, and 1 free trait roll! Available for 5 days only", kode: [{ code: "LORELORE", reward: "25 permanent stash slots, 600 coins, and 1 free trait roll" }] },
     { game: "thrift-off", nama: "Thrift Off!", grup: "783933330", post: "d038124b-2203-49f7-92ec-d8ad7eb70e9c", waktu: "2026-12-25T00:44:36Z", teks: "New Code!\nEnter code: MERRYTHRIFT to get 2000 cash and 4 exclusive pieces!\nEnter the code in the 'rewards' panel under the 'codes' tab!", kode: [{ code: "MERRYTHRIFT", reward: "2000 cash and 4 exclusive pieces" }] },
+    // Batasnya ditulis tanpa jam, tapi kodenya aktif "00:00 UK time" dan waktu Inggris di bulan Januari = UTC: dianggap sampai akhir harinya UTC. MIDNIGHT cuma 1 Januari, tiga lainnya sampai akhir 7 Januari.
+    { game: "thrift-off", nama: "Thrift Off!", grup: "783933330", post: "d1d5536f-3950-4fdf-afdf-bcf44c5655fc", waktu: "2027-01-01T00:00:21.794Z", berlaku: "2027-01-07T23:59:59Z", teks: "Some codes to celebrate, live 00:00 UK time:\nHAPPY2027 - 2,027 cash\nGOLDENHOUR - a full gold party look (top, skirt + heels)\n3WEEKS - strawberry cake bag + 1,000 cash\nMIDNIGHT - 1 free restock, 1st January only! Choose it wisely!\nThe rest are up until the end of 7th January, so don't miss them!", kode: [{ code: "HAPPY2027", reward: "2,027 cash" }, { code: "GOLDENHOUR", reward: "a full gold party look (top, skirt + heels)" }, { code: "3WEEKS", reward: "strawberry cake bag + 1,000 cash" }, { code: "MIDNIGHT", reward: "1 free restock", endsAt: "2027-01-01T23:59:59Z" }] },
     // Sejak 30 Des 22:39 UTC deskripsi gamenya menulis "Old codes: LUCKY, PULL". Developer tak menyebutnya mati, jadi CEK DULU, bukan arsip.
     { game: "pull-a-seed", nama: "Pull a Seed", grup: "528251375", post: "be0e4b90-5eb6-4963-a79d-dc9cd6d29e4b", waktu: "2026-12-26T16:22:44Z", teks: "UPDATE 2 NOTES\nUse code PULL for a free Lucky Pull!", kode: [{ code: "PULL", reward: "Lucky Pull", cek: true }] },
     // CAT HEIST, bukan "Heist" dari Heist Development (halaman `heist`). Hadiahnya tak disebut; kotaknya di Settings → Redeem.
@@ -1582,6 +1653,29 @@ export const PENGUMUMAN_MANUAL = [
     // Jamnya tak disebut: dianggap sampai akhir 31 Des UTC.
     { game: "sail-and-sink-simulator", nama: "Sail and Sink Simulator", grup: "32500444", post: "46317de1-991a-4c78-abad-e1804849f516", waktu: "2026-12-24T16:00:28Z", berlaku: "2026-12-31T23:59:59Z", teks: "Use code MERRYCHRISTMAS to receive 200 ANCHORS\nAvailable until December 31st", kode: [{ code: "MERRYCHRISTMAS", reward: "200 ANCHORS" }] },
     { game: "sail-and-sink-simulator", nama: "Sail and Sink Simulator", grup: "32500444", post: "8188869a-1276-4ffb-9eca-c2a45a762072", waktu: "2026-12-19T15:00:09Z", teks: "Redeem code FOURFUNNELS for 150 Anchors!", kode: [{ code: "FOURFUNNELS", reward: "150 Anchors" }] },
+    // Tanpa batas waktu untuk kodenya: "Gone on January 3" di pengumuman yang sama cuma untuk Limited Slap-nya.
+    { game: "phonk-slap", nama: "Phonk Slap", grup: "7081325", post: "aa1b5992-bc6d-4118-be33-43bffa8d1d9b", waktu: "2026-12-31T09:12:27.568Z", teks: "Code: TWELVECHIMES (10 Spins + 2 Lucky Spins)\nHappy New Year!", kode: [{ code: "TWELVECHIMES", reward: "10 Spins + 2 Lucky Spins" }] },
+    // "9999 uses" di sini kuota ROBBER, sepola dengan kode lama game ini ("Limited to 500 uses!"). Satu pengumuman ditulis sebagai dua entri,
+    // karena jalur video membaca kuota dari teks entrinya dan menempelkannya ke semua kode di entri itu.
+    // Situs pencatat menulis POLICE 500 Cash; developer menulis $1500.
+    { game: "criminal-simulator", nama: "Criminal Simulator", grup: "206554150", post: "c77d9062-3bd7-4647-8c9e-a8dbe626c5ef", waktu: "2027-01-01T14:44:23.966Z", masihAktif: "2027-01-01T14:44:23.966Z", teks: "use code MAFIA for +1 level\n\nworking codes:\nCHRISTMAS - 1 god mode\nMINING - +1 level\nRAIN - +1 level\nHEIST - $1250\nISLAND - $1000\nCITY - $1000\nPOLICE - $1500", kode: [{ code: "MAFIA", reward: "+1 level" }, { code: "CHRISTMAS", reward: "1 god mode" }, { code: "MINING", reward: "+1 level" }, { code: "RAIN", reward: "+1 level" }, { code: "HEIST", reward: "$1250" }, { code: "ISLAND", reward: "$1000" }, { code: "CITY", reward: "$1000" }, { code: "POLICE", reward: "$1500" }] },
+    { game: "criminal-simulator", nama: "Criminal Simulator", grup: "206554150", post: "c77d9062-3bd7-4647-8c9e-a8dbe626c5ef", waktu: "2027-01-01T14:44:23.966Z", masihAktif: "2027-01-01T14:44:23.966Z", teks: "code ROBBER for 1 free god mode (9999 uses)", kode: [{ code: "ROBBER", reward: "1 free god mode", batas: 9999 }] },
+    { game: "savannah-life", nama: "Savannah Life", grup: "34481840", post: "afad9dc8-4c5d-4de6-abb3-cf69facd343e", waktu: "2027-01-01T16:01:19.455Z", teks: "Use code LOOKOUT for free coins!", kode: [{ code: "LOOKOUT", reward: "free coins" }] },
+    // "expires in a week" dihitung 7 hari dari jam pengumumannya.
+    { game: "facecard-makeup-showdown", nama: "Facecard: Makeup Showdown", grup: "672339572", post: "778b12f5-cd56-4839-a394-a3fa99d9663f", waktu: "2027-01-01T03:47:55.380Z", berlaku: "2027-01-08T03:47:55Z", teks: 'use Code "2027" for 2027$ and 2 Spotlight Reactions\nexpires in a week', kode: [{ code: "2027", reward: "2027$ and 2 Spotlight Reactions" }] },
+    // Tanpa batas waktu untuk kodenya: "WINTER EVENT ENDS JANUARY 5" di pengumuman yang sama cuma untuk event Snowflakes-nya.
+    { game: "my-kpop-shop", nama: "My KPOP Shop", grup: "886777899", post: "7895dd3a-1a2a-40a2-a1cb-292ab803b9f6", waktu: "2027-01-01T19:09:43.456Z", teks: "UPDATE IS LIVE!\nCODE: HAPPY2027 FOR 2X 30M LUCK", kode: [{ code: "HAPPY2027", reward: "2X 30M LUCK" }] },
+    { game: "runaways", nama: "RUNAWAYS", grup: "32943081", post: "0871352f-7999-4366-862d-8ec07d36a819", waktu: "2027-01-01T22:13:33.375Z", teks: "SPECIAL CODE: NEWYEAR for 6,000 Credz", kode: [{ code: "NEWYEAR", reward: "6,000 Credz" }] },
+    { game: "climb-keyboard-dumpling-tower", nama: "Climb Keyboard Dumpling Tower", grup: "1102401090", post: "baa4cb5f-bbed-49a9-87de-bcc34919f85c", waktu: "2027-01-01T20:34:03.475Z", teks: "Code NEWYEAR2027 = FREE Classic World Crate!", kode: [{ code: "NEWYEAR2027", reward: "FREE Classic World Crate" }] },
+    // Keempat pengumuman ini masing-masing membawa satu kode di kalimat terakhirnya; hadiahnya sama.
+    { game: "kalye", nama: "Kalye", grup: "35789213", post: "a40e7fcd-0ca0-477f-b964-db05443a4a99", waktu: "2027-01-01T06:01:54.128Z", teks: "City Redesign and Ledge Grabs\nCode AKYAT: ₱5,000 and 2 rerolls.", kode: [{ code: "AKYAT", reward: "₱5,000 and 2 rerolls" }] },
+    { game: "kalye", nama: "Kalye", grup: "35789213", post: "1467e4e8-440f-4b1e-8f5e-47bce58691d2", waktu: "2026-12-29T11:15:50.176Z", teks: "City Makeover and Rumble Mat\nCode PASYAL: ₱5,000 and 2 rerolls.", kode: [{ code: "PASYAL", reward: "₱5,000 and 2 rerolls" }] },
+    { game: "kalye", nama: "Kalye", grup: "35789213", post: "95b081b3-1ad3-4f29-9fe4-d0d6f7ced978", waktu: "2026-12-27T17:43:56.864Z", teks: "Gang Flags and Smoother Fights\nCode WATAWAT: ₱5,000 and 2 rerolls.", kode: [{ code: "WATAWAT", reward: "₱5,000 and 2 rerolls" }] },
+    { game: "kalye", nama: "Kalye", grup: "35789213", post: "c5fb12a2-5d89-46f2-b349-7a485771323e", waktu: "2026-12-26T10:16:37.593Z", teks: "Combat Rework and New Finishers\nCode SUGOD: ₱5,000 and 2 rerolls.", kode: [{ code: "SUGOD", reward: "₱5,000 and 2 rerolls" }] },
+    // Beebom sejak 28 Des mencatat "SORRYFORDELAY!" (pakai tanda seru, 200 Christmas Shards). Hadiahnya lain, jadi kemungkinan kode lain,
+    // tapi situs menyatukan keduanya karena tanda baca diabaikan. Yang dipakai ejaan dan hadiah resminya.
+    { game: "anime-brawlers-simulator", nama: "Anime Brawlers Simulator", grup: "683639274", post: "e4baf9e3-ce1a-4535-bb3f-e1331a83cb39", waktu: "2027-01-02T02:13:39.859Z", teks: "Nihility Update is Out!\nCode: SORRYFORDELAY\n1,500 Christmas Shards + potions!", kode: [{ code: "SORRYFORDELAY", reward: "1,500 Christmas Shards + potions" }] },
+    { game: "ishin", nama: "Ishin", grup: "125172787", post: "7113548c-5261-4498-9094-a78a8be5b593", waktu: "2026-12-31T16:52:19.969Z", teks: "HAPPY NEW YEAR\nCODE: NEWYEARS", kode: [{ code: "NEWYEARS" }] },
     // Den menulisnya "100million"; ejaan resminya huruf besar.
     { game: "sail-and-sink-simulator", nama: "Sail and Sink Simulator", grup: "32500444", post: "88a3cd99-2c04-4435-917a-e0e5231e119e", waktu: "2026-11-23T20:18:24Z", teks: "As a little thank you, I added a new code: 100MILLION\nFeel free to redeem it for a bonus reward!", kode: [{ code: "100MILLION" }] },
   ].map(({ nama, grup, post, ...e }) => ({ platform: "roblox", server: `${nama} (grup Roblox)`, url: `https://www.roblox.com/communities/${grup}/x#!/announcements/${post}`, dariTeks: true, ...e })),
@@ -1593,6 +1687,8 @@ export const PENGUMUMAN_MANUAL = [
     { game: "ragdoll-craft-sandbox", nama: "Ragdoll Craft Sandbox", waktu: "2026-12-13T03:06:35Z", teks: "Use code 2.5KLIKES for 1,250 free coins and 2KLIKES for 1,000!", kode: [{ code: "2KLIKES", reward: "1,000 free coins" }] },
     // Dicocokkan dengan teks utuh deskripsinya 27 Des 2026. Situs pencatat menulis "2 Coins for (30 Minutes)".
     { game: "toilet-masters-tower-defense", nama: "Toilet Masters Tower Defense", waktu: "2026-12-26T12:02:00.856Z", teks: "Code UPDATE10 in the Shop: 150 Coins and x2 Coins for 30 minutes!", kode: [{ code: "UPDATE10", reward: "150 Coins and x2 Coins for 30 minutes" }] },
+    // Dicocokkan dengan teks utuh deskripsinya 1 Jan 2027. Situs pencatat menulis "2x Money Boost (1 Hour)". `waktu` = pertama kali teks ini tersimpan bot.
+    { game: "my-kpop-shop", nama: "My KPOP Shop", waktu: "2026-12-15T16:02:52.273Z", teks: "Code: KPOPSHOP for $150\n250LIKES for 2x Cash for 30m!", kode: [{ code: "250LIKES", reward: "2x Cash for 30m" }] },
     // Jam dan zona waktunya tak disebut: dianggap sampai akhir 26 Des UTC. Hadiah rincinya dari situs pencatat.
     { game: "block-tower", nama: "Block Tower", waktu: "2026-12-25T19:42:55Z", berlaku: "2026-12-26T23:59:59Z", teks: "Use code MERRYCHRISTMAS for an exclusive skin and coins.\nValid until the 26th.", kode: [{ code: "MERRYCHRISTMAS", reward: "Gingerbread Skin and 500 Coins" }] },
     // Baru bisa ditukar mulai 3 Jan 16:00 UTC, jadi syaratnya ikut ditulis di hadiahnya. "only 48 hours" dihitung dari jam mulai itu.
@@ -1602,6 +1698,15 @@ export const PENGUMUMAN_MANUAL = [
     { game: "build-a-moto-garage", nama: "Build a Moto Garage", waktu: "2026-12-28T22:01:44.458Z", teks: "Kryg Studio members only — 150KMOTEROS", kode: [{ code: "150KMOTEROS", reward: "Kryg Studio members only" }] },
     // "Dec 11–25" kemungkinan besar masa berlakunya, tapi bisa juga cuma periode peluncurannya: deskripsinya masih memajang kedua kode 30 Des 2026. Jadi tidak dinyatakan mati; periodenya ditulis di tempat hadiah supaya terlihat di baris kodenya. `waktu` = pertama kali terbaca bot.
     { game: "build-a-muay-thai-gym", nama: "Build a Muay Thai Gym", waktu: "2026-12-23T14:01:53.287Z", teks: "FREE Launch Codes (Dec 11–25):\nRELEASE2026 — FREE 2x Luck Potion\nMUAYTHAI2026 — Starter Baht, Fame & Training Manual", kode: [{ code: "RELEASE2026", reward: "FREE 2x Luck Potion (Dec 11–25)" }, { code: "MUAYTHAI2026", reward: "Starter Baht, Fame & Training Manual (Dec 11–25)" }] },
+    // Dua game dari developer yang sama (Star Ocean Studios): kode update biasanya ditulis di judul update-nya, "(CODE: …)". Hadiahnya tak disebut.
+    { game: "1-slayer-blade", nama: "+1 Slayer Blade", waktu: "2026-12-31T08:01:47.922Z", teks: "December 31, 2026 Update (CODE: EAD082E)", kode: [{ code: "EAD082E" }] },
+    { game: "arise-shadow-hunt", nama: "Arise-Shadow Hunt", waktu: "2026-12-31T08:01:47.922Z", teks: "December 31, 2026 Update (CODE: MNGKD21)", kode: [{ code: "MNGKD21" }] },
+    // Tanda tanyanya bagian dari kode: tertulis begitu di daftar CODES deskripsinya, dan pemilik situs memastikan itu kode (issue #214).
+    { game: "fight-chickens", nama: "Fight Chickens", waktu: "2026-12-31T08:01:47.922Z", teks: "🎁 CODES:\nUPDATE3\nUPDATE2.1\n???UPDATE\nEGGCOMPENSATION\n1MILLIONCHICKEN\nRELEASE", kode: [{ code: "???UPDATE" }] },
+    // "(Expired 27/01/2027)" di belakang kodenya = tanggal habisnya (hari/bulan/tahun), bukan tanda sudah mati: tanggalnya masih di depan waktu dibaca 1 Jan 2027.
+    // Jam dan zona waktunya tak disebut: dianggap sampai akhir harinya WIB (game Indonesia), supaya tanggal yang tampil sama. Hadiahnya juga tak disebut. WELCOME di daftar yang sama sudah dibaca bot.
+    { game: "bus-explorer-indonesia", nama: "Bus Explorer Indonesia", waktu: "2027-01-01T04:01:55.338Z", teks: "Redeem Code :\n- WELCOME\n- PATCH30 (Expired 27/01/2027)\n- 7900LIKE (Expired 27/01/2027)\n- CHRISTMAS26 (Expired 10/01/2027)",
+      kode: [{ code: "PATCH30", endsAt: "2027-01-27T16:59:59Z" }, { code: "7900LIKE", endsAt: "2027-01-27T16:59:59Z" }, { code: "CHRISTMAS26", endsAt: "2027-01-10T16:59:59Z" }] },
   ].map(({ nama, ...e }) => ({ platform: "roblox", server: `${nama} ${AKHIRAN_DESKRIPSI}`, dariTeks: true, ...e })),
 ];
 

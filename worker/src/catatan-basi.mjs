@@ -23,7 +23,7 @@ const daftar = (x) => (x == null ? [] : Array.isArray(x) ? x : [x]);
  * "akan datang" yang tanggalnya sudah lewat (hilang sendiri dari halaman).
  */
 export function poinCatatan(c, now = Date.now()) {
-  const out = [];
+  const out = [], usai = (x) => Date.parse(x.selesai) <= now; // event yang sudah selesai (arsip) tak perlu dicocokkan lagi
   const tambah = (no, bagian, ...isi) => { const teks = isi.map(teksId).filter(Boolean).join(": "); if (teks) out.push({ no, bagian, teks }); };
   tambah("ringkas", "Ringkasan", c.ringkas);
   daftar(c.mendatang).forEach((m, i) => { if (!(Date.parse(m.sampai) <= now)) tambah(`mendatang${i + 1}`, "Yang akan datang", m.id); });
@@ -35,11 +35,12 @@ export function poinCatatan(c, now = Date.now()) {
     tambah(`${no}.bawah`, bagian, t.bawah);
   });
   daftar(c.angka).forEach((a, n) => {
+    if (usai(a)) return;
     const bagian = teksId(a.judul) || "Angka", no = `angka${n + 1}`;
     tambah(`${no}.ket`, bagian, a.ket);
     daftar(a.baris).forEach((b, i) => tambah(`${no}.${i + 1}`, bagian, b.nama, b.id));
   });
-  daftar(c.lain).forEach((l, i) => tambah(`lain${i + 1}`, teksId(daftar(l.id)[0]) || "Lainnya", daftar(l.id).slice(1)));
+  daftar(c.lain).forEach((l, i) => usai(l) || tambah(`lain${i + 1}`, teksId(daftar(l.id)[0]) || "Lainnya", daftar(l.id).slice(1)));
   return out;
 }
 

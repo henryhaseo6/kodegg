@@ -94,7 +94,13 @@ export const ROBLOX_NAME_OVERRIDE = {
 // Game yang videonya TETAP berbahasa utama Indonesia walau VIDEO_BAHASA=en (17 Des
 // 2026): game buatan/bertema Indonesia yang dicari dengan kueri Indonesia ("kode
 // redeem ontel purwodadi terbaru" = kata kunci YouTube teratas 28 hari s.d. 16 Des).
-export const ROBLOX_BAHASA_ID = new Set(["onthel-purwodadi", "car-driving-indonesia"]);
+// Tujuh terakhir ditambah 31 Des 2026 dari uji bahasa YouTube (terbit 18-29 Des):
+// sekitar 60-99% tayangan video dengan penonton terbanyaknya datang dari Indonesia.
+export const ROBLOX_BAHASA_ID = new Set([
+  "onthel-purwodadi", "car-driving-indonesia",
+  "drag-drive-simulator", "malam-sama-opah", "train-your-pigeons", "fish-it", "roblox-go-fishing",
+  "pentolan", "tukang-parkir-simulator",
+]);
 
 // Judul playlist YouTube yang DIPERTAHANKAN saat nama game diganti lewat override
 // di atas. Video masuk playlist lewat judul "<nama> — Kode Redeem" (video/upload.mjs
@@ -178,6 +184,14 @@ export const ROBLOX_HOWTO_PIN = {
 // kalimat penghubungnya saja; nama akun/developer TIDAK diterjemahkan.
 // Keyed by game id.
 export const ROBLOX_REDEEM_NOTE = {
+  // RoCodes menulis semua kodenya butuh grup. Halaman Codes di wiki (27 Des 2026), yang ditunjuk Discord resminya sebagai daftar semua kode, hanya menandai
+  // 15MMembers, ClubBean, dan GumdropsForScience "Exclusive to club members". ThreeBeeVee juga: dicoba di dalam game 1 Jan 2027,
+  // "You must be in the group "Bee Swarm Simulator Club" to redeem this code."
+  "bee-swarm-simulator": {
+    en: "15MMembers, ClubBean, ThreeBeeVee and GumdropsForScience only work for members of the Bee Swarm Simulator Club group on Roblox. Join the group before you redeem them. The other codes work without it.",
+    id: "15MMembers, ClubBean, ThreeBeeVee, dan GumdropsForScience cuma bisa ditukar anggota grup Roblox Bee Swarm Simulator Club. Bergabung dulu dengan grupnya sebelum menukar empat kode itu. Kode lainnya tidak butuh grup.",
+    links: [{ label: "Bee Swarm Simulator Club", url: "https://www.roblox.com/communities/3982592" }],
+  },
   // Dari catatan RoCodes, yang cuma berbahasa Inggris.
   volleyballlegends: {
     en: "You must be at least level 15 in the game before you can use codes.",

@@ -37,7 +37,7 @@ export const mistwalker = {
         id: [
           "Sampai level 16 atau 17, main di party atau bawa mercenary Priest dengan peran support dan jalur healing. Ia bergerak sendiri, dan klik tengah pada musuh menandai targetnya.",
           "Ambil node Con dulu di skill tree. Begitu poinmu cukup, reset dan kejar Fencer's Rhythm.",
-          "Isi stat 20 Con, lalu 15 Str, lalu Con lagi.",
+          "Isi stat 15 Con, lalu 15 Dex, lalu lebih banyak Con daripada Dex.",
           "Di camp, bangun Shrine of Oaths dan Deck of Fortune dulu, lalu Lectern, lalu Trophy Rack.",
           "Buat Iron Studs secepatnya, dan langsung craft apa pun begitu bahannya ada. Cincin toko seharga 90 gold cukup untuk mengisi slot kosong.",
           "Di setiap pertarungan, pakai Riposte lalu Guard di turn yang sama. Counter keluar saat kamu dodge maupun saat kamu block.",
@@ -47,7 +47,7 @@ export const mistwalker = {
         en: [
           "Until level 16 or 17, play in a party or bring a Priest mercenary set to support with the healing path. It acts on its own, and a middle click on an enemy marks its target.",
           "Take Con nodes in the skill tree first. Once you have enough points, reset and go for Fencer's Rhythm.",
-          "Put your stats into 20 Con, then 15 Str, then Con again.",
+          "Put your stats into 15 Con, then 15 Dex, then more Con than Dex.",
           "At camp, build the Shrine of Oaths and the Deck of Fortune first, then the Lectern, then the Trophy Rack.",
           "Craft Iron Studs as soon as you can, and craft anything else the moment you have the materials. Shop rings for 90 gold are fine to fill empty slots.",
           "In every fight, use Riposte and then Guard in the same turn. The counter goes off when you dodge and also when you block.",
@@ -62,7 +62,7 @@ export const mistwalker = {
       en: "The targets solo players use at Dread 60 and up. Most failed runs in the threads ended for lack of lifesteal, so go through this list before you enter the Hollow.",
       langkah: {
         id: [
-          "Pilih vow dengan hati-hati: lepas Thornhide, Sharpened Fangs, dan vow yang membuat musuh mencuri buff atau mana.",
+          "Pilih vow dengan hati-hati: lepas Thornhide dan Sharpened Fangs.",
           "Tiga camp pertama: tandai Sharp Reply, Drain Touch, Thin Air, dan Cold Hands, lalu Wisp Blade di Deck of Fortune.",
           "Ambil Oath of the Tithe selama lifesteal-mu masih kecil. Pindah ke Hollow Crown saat lifesteal dan boon sudah bagus.",
           "Sebelum Hollow, punya minimal 25 Con, sekitar 130 HP, dan lifesteal 6 sampai 8%.",
@@ -71,7 +71,7 @@ export const mistwalker = {
           "Simpan Enshrouded untuk serangan yang bisa membunuhmu sekali pukul. Jangan memakainya sebagai langkah rutin.",
         ],
         en: [
-          "Choose your vows with care: leave off Thornhide, Sharpened Fangs, and any vow that lets enemies steal buffs or mana.",
+          "Choose your vows with care: leave off Thornhide and Sharpened Fangs.",
           "First three camps: mark Sharp Reply, Drain Touch, Thin Air and Cold Hands, then Wisp Blade at the Deck of Fortune.",
           "Take the Oath of the Tithe while your lifesteal is low. Switch to Hollow Crown once your lifesteal and boons are good.",
           "Before the Hollow, have at least 25 Con, about 130 health, and 6 to 8% lifesteal.",
@@ -221,28 +221,26 @@ export const mistwalker = {
     },
     {
       nama: t("Stat", "Stats"),
-      id: "Con dan Str adalah stat utamamu. Con memberi HP dan block, dan block juga memicu Riposte. Sejak 16 Desember, Con di atas 20 menambah HP lebih sedikit. Pembagian dari tiap panduan:",
-      en: "Con and Str are your main stats. Con gives health and block, and a block sets off Riposte too. Since 16 December, Con above 20 adds less health. The spread from each guide:",
+      id: "Con dan Dex adalah stat utamamu. Sejak New Beginnings skill Mistwalker naik dengan Dex, dan Str cuma dihitung setengah. Con memberi HP dan block, dan block juga memicu Riposte. Con di atas 20 menambah HP lebih sedikit. Yang bertanda Dulu ditulis sebelum update dan kami ubah dari Str ke Dex:",
+      en: "Con and Dex are your main stats. Since New Beginnings the Mistwalker's skills grow with Dex, and Str only counts for half. Con gives health and block, and a block sets off Riposte too. Con above 20 adds less health. Lines marked Earlier predate the update, and we changed Str to Dex in them:",
       butir: {
         id: [
-          "Pemula (kzuda): 20 Con, 15 Str, lalu Con lagi.",
-          "Solo stabil (ari): 20 Con, lalu 1 Str untuk tiap 2 Con. Belakangan ari menulis bahwa Str hampir tidak perlu: dahulukan HP, dengan target sekitar 200 di akhir Hollow. Untuk mencari XP saja, 1 Str untuk tiap 1 Con. Di Dread 84 hampir semua poinnya ke Con: 9 Str, 45 Con, 5 Dex.",
-          "Solo damage (SlumpedGod): 2 Str untuk tiap 1 Con, minimal 15-20 Str, Con paling banyak 33, tanpa Dex. Kebalikannya, 1 Str untuk 2 Con, juga bisa.",
-          "Seimbang (DevNature): 10 Dex dan 10 Str, lalu Con, minimal 24 Con.",
-          "Damage atau party (Didi): 6-10 Dex, lalu 2 Str untuk tiap 1 Con.",
-          "Menurut ras (kzuda): Kitsune 20 Con, 20 Str, sisanya Con. Hellsworn 15 Con, 20 Str, Con sampai 24, 29, atau 39, sisanya Str.",
-          "Di party (kzuda): 20 Con kalau tidak ada Paladin atau Priest, 10 Con kalau ada. Lalu 20 Str, 24 Con, dan sisanya Str.",
-          "Dex paling banyak 10. Empat poin Dex cuma menambah 0,8% dodge.",
+          "Sesudah update, dari penulis salah satu build: 15 Con, 15 Dex, lalu 2:1. Langsung mengejar 35 Dex tidak sepadan, katanya.",
+          "Seorang pemain lain merincinya: 2 Con untuk tiap 1 Dex di Dread tinggi, dan kebalikannya di Dread rendah.",
+          "Dulu, pemula (kzuda): 20 Con, 15 Dex, lalu Con lagi.",
+          "Solo stabil, versi terbaru dari panduan ari: 1 Dex untuk tiap 2 Con kalau mengejar Dread, atau 1 Dex untuk tiap 1 Con kalau mencari Rune dan XP. Target HP-nya dulu sekitar 200 di akhir Hollow.",
+          "Dulu, damage solo atau party (SlumpedGod dan Didi): 2 Dex untuk tiap 1 Con. SlumpedGod membatasi Con di 33.",
+          "Dulu, menurut ras (kzuda): Kitsune 20 Con, 20 Dex, sisanya Con. Hellsworn 15 Con, 20 Dex, Con sampai 24, 29, atau 39, sisanya Dex.",
+          "Dulu, di party (kzuda): 20 Con kalau tidak ada Paladin atau Priest, 10 Con kalau ada. Lalu 20 Dex, 24 Con, dan sisanya Dex.",
         ],
         en: [
-          "Beginner (kzuda): 20 Con, 15 Str, then Con again.",
-          "Stable solo (ari): 20 Con, then 1 Str for every 2 Con. More recently ari wrote that Str is hardly needed: put health first and aim for about 200 by the end of the Hollow. Just for XP, 1 Str for every 1 Con. At Dread 84 nearly all points went into Con: 9 Str, 45 Con, 5 Dex.",
-          "Damage solo (SlumpedGod): 2 Str for every 1 Con, at least 15 to 20 Str, at most 33 Con, no Dex. The reverse, 1 Str for 2 Con, works too.",
-          "Balanced (DevNature): 10 Dex and 10 Str, then Con, at least 24 Con.",
-          "Damage or party (Didi): 6 to 10 Dex, then 2 Str for every 1 Con.",
-          "By race (kzuda): Kitsune 20 Con, 20 Str, the rest Con. Hellsworn 15 Con, 20 Str, Con up to 24, 29 or 39, the rest Str.",
-          "In a party (kzuda): 20 Con without a Paladin or Priest, 10 Con with one. Then 20 Str, 24 Con, and the rest Str.",
-          "No more than 10 Dex. Four points of Dex add only 0.8% dodge.",
+          "After the update, from one build's author: 15 Con, 15 Dex, then 2:1. Rushing 35 Dex isn't worth it, the author says.",
+          "Another player spells it out: 2 Con for every 1 Dex at high Dread, and the reverse at low Dread.",
+          "Earlier, beginner (kzuda): 20 Con, 15 Dex, then Con again.",
+          "Stable solo, the latest version of ari's guide: 1 Dex for every 2 Con when pushing Dread, or 1 Dex for every 1 Con when farming Runes and XP. The health target used to be about 200 by the end of the Hollow.",
+          "Earlier, damage solo or in a party (SlumpedGod and Didi): 2 Dex for every 1 Con. SlumpedGod capped Con at 33.",
+          "Earlier, by race (kzuda): Kitsune 20 Con, 20 Dex, the rest Con. Hellsworn 15 Con, 20 Dex, Con up to 24, 29 or 39, the rest Dex.",
+          "Earlier, in a party (kzuda): 20 Con without a Paladin or Priest, 10 Con with one. Then 20 Dex, 24 Con, and the rest Dex.",
         ],
       },
     },
@@ -263,8 +261,8 @@ export const mistwalker = {
     },
     {
       nama: t("Contoh stat di akhir run", "Example of late-run stats"),
-      id: "Layar seorang pemain dari utas ari, 26 Desember: 10 Str, 39 Con, 4 Dex, 225 max HP, 48,5% dodge, dan 32,8% block.",
-      en: "One player's screen from ari's thread, 26 December: 10 Str, 39 Con, 4 Dex, 225 max health, 48.5% dodge and 32.8% block.",
+      id: "Layar seorang pemain dari utas ari, 26 Desember, jadi sebelum aturan stat yang baru: 10 Str, 39 Con, 4 Dex, 225 max HP, 48,5% dodge, dan 32,8% block.",
+      en: "One player's screen from ari's thread, 26 December, so before the new stat rules: 10 Str, 39 Con, 4 Dex, 225 max health, 48.5% dodge and 32.8% block.",
       foto: [
         g("mistwalker-stats", "Stat build yang mengutamakan Con", "The stats of a build that puts Con first"),
       ],
@@ -302,7 +300,7 @@ export const mistwalker = {
           "Shadowscale Wyrmkin untuk solo: selama cuaca Eclipse, musuh meleset 4% lebih sering dan timmu dapat 2% dodge untuk tiap tingkat kekuatannya.",
           "Jadescale Wyrmkin untuk party: Gale memberi dodge dan sedikit damage angin yang bisa menghabisi musuh Deathless.",
           "Corvin: Bleed-nya juga menghabisi musuh Deathless. Seorang pemain menamatkan Dread 70 solo dengan ras ini.",
-          "Revenant: kzuda menyukainya untuk solo karena bisa hidup lagi. ari menilainya lemah, karena lifesteal membuat HP-mu selalu penuh.",
+          "Revenant: kzuda menyukainya untuk solo karena bisa hidup lagi. ari menilainya lemah, karena lifesteal membuat HP-mu selalu penuh. Keduanya menulis sebelum kit ras ini diganti di New Beginnings.",
         ],
         en: [
           "Kitsune: the safest pick for solo.",
@@ -310,7 +308,7 @@ export const mistwalker = {
           "Shadowscale Wyrmkin for solo: during its Eclipse weather, enemies miss 4% more often and your side gains 2% dodge for each level of strength.",
           "Jadescale Wyrmkin for parties: Gale gives dodge and a little wind damage that can finish off Deathless enemies.",
           "Corvin: its Bleed finishes Deathless enemies too. One player cleared Dread 70 solo with it.",
-          "Revenant: kzuda likes it for solo because it can revive. ari rates it poorly, because lifesteal keeps your health full anyway.",
+          "Revenant: kzuda likes it for solo because it can revive. ari rates it poorly, because lifesteal keeps your health full anyway. Both wrote that before New Beginnings replaced this race's kit.",
         ],
       },
     },
@@ -323,7 +321,7 @@ export const mistwalker = {
           "Lifesteal masih kecil: Oath of the Tithe. Bayar 6% max HP sebelum bertindak, dan tiap Mark memberi +3% damage dan 1,5% lifesteal, sampai 3 Mark. Membayarnya tidak mengakhiri giliran.",
           "Lifesteal dan boon sudah bagus: Oath of the Hollow Crown. Musuh terbesar menerima 30% damage lebih dan menyembuhkanmu 8% saat tumbang, tapi pukulannya 25% lebih sakit. Beli dulu di Runekeeper seharga 350 Runes.",
           "Awal run: Oath of the Torrent. Cocok karena kamu bisa memakai beberapa langkah dalam satu turn.",
-          "Banyak musuh Tithing: Oath of the Sun, karena ward-nya menahan pencurian buff. Ward itu dipotong 21 Desember. Di kartu 28 Desember: 15% dari penyembuhan, atau 30% di siang hari.",
+          "Oath of the Sun dulu dipilih untuk menahan musuh Tithing, tapi affix itu sudah diganti Padded. Ward-nya dipotong 21 Desember. Di kartu 28 Desember: 15% dari penyembuhan, atau 30% di siang hari.",
           "Punya potion mana: Oath of the Apothecary, urutan ketiga di daftar kzuda.",
           "Darurat di awal: Oath of the Rampart untuk bertahan, atau Oath of the Unyielding melawan efek buruk.",
         ],
@@ -331,7 +329,7 @@ export const mistwalker = {
           "Low lifesteal: Oath of the Tithe. Pay 6% of max health before you act, and each Mark gives +3% damage and 1.5% lifesteal, up to 3 Marks. Paying does not end your turn.",
           "Good lifesteal and boons: Oath of the Hollow Crown. The biggest enemy takes 30% more damage and heals you 8% when it falls, but it hits 25% harder. Buy it from the Runekeeper for 350 Runes first.",
           "Early in a run: Oath of the Torrent. It fits because you can use several moves in one turn.",
-          "Many Tithing enemies: Oath of the Sun, because its ward stops them stealing buffs. That ward was cut on 21 December. On a card from 28 December it is 15% of the healing, or 30% by day.",
+          "Oath of the Sun used to be the answer to Tithing enemies, but Padded has replaced that affix. Its ward was cut on 21 December. On a card from 28 December it is 15% of the healing, or 30% by day.",
           "You carry mana potions: Oath of the Apothecary, third on kzuda's list.",
           "Early emergency: Oath of the Rampart to stay alive, or Oath of the Unyielding against harmful effects.",
         ],
@@ -519,7 +517,6 @@ export const mistwalker = {
       en: "Riposte does not answer everything. Big area attacks and some enemies need another reply:",
       butir: {
         id: [
-          "Musuh Tithing: pukulan pertamanya tiap turn mengambil satu buff atau 6 mana, termasuk Riposte. Bunuh lebih dulu, dan semuanya kembali. Ward menahannya.",
           "Vael: rune storm tidak bisa dibalas. Pakai Enshrouded. Hati-hati dengan Pale Requiem, karena seorang pemain mati oleh pantulan 300 damage.",
           "Undercoil: baca petunjuk di kiri bawah. Jangan menyerang saat matanya muncul, Guard saat ia bersiap menyerang, dan simpan Enshrouded untuk serangan ekor atau racun yang menumpuk. Bawa antivenom.",
           "Krampus: habisi tangan kirinya dulu. Simpan Enshrouded untuk serangan saat ia memakanmu.",
@@ -527,7 +524,6 @@ export const mistwalker = {
           "Boss dari sekitar Dread 50 memasang ward yang menghapus Haunt. Jangan pasang Haunt tepat sebelum HP boss turun ke batas itu.",
         ],
         en: [
-          "Tithing enemies: their first hit each turn takes one buff or 6 mana, and that includes Riposte. Kill them first and everything comes back. A ward stops it.",
           "Vael: the rune storm can't be countered. Use Enshrouded. Be careful with Pale Requiem, because one player died to 300 reflected damage.",
           "Undercoil: read the hint at the bottom left. Do not attack while the eyes are out, Guard when it winds up, and save Enshrouded for the tail attack or a pile of poison. Bring antivenom.",
           "Krampus: finish off the left hand first. Save Enshrouded for the attack where he eats you.",
@@ -535,7 +531,6 @@ export const mistwalker = {
           "From about Dread 50, bosses raise a ward that wipes Haunt. Do not place Haunt right before the boss's health drops to that point.",
         ],
       },
-      foto: [g("mistwalker-tithing", "Affix Tithing: pukulan pertamanya tiap turn mengambil satu buff atau 6 mana", "The Tithing affix: its first hit each turn takes one buff or 6 mana")],
     },
     {
       nama: t("Build solo dibandingkan", "The solo builds compared"),
@@ -546,18 +541,18 @@ export const mistwalker = {
           "Sama: Fencer's Rhythm, Riposte lalu Guard, Wisp Blade dengan Waltz of Blades, dan lifesteal dari Drain Touch dan Hollowheart Charm.",
           "Sama di tree DevNature, ari, dan Didi: Dread Seal III, V, VI, VII, dan VIII. Emerald Ring juga umum, dan build-nya tidak bergantung pada Pale Requiem.",
           "ari, paling stabil: Con dulu, banyak Guard, cabang Wayfarer untuk membakar boon. Cocok kalau kamu sering mati.",
-          "SlumpedGod, block dan dodge: Str dulu, tanpa Dex dan tanpa heirloom. Block 40%-nya memakai Vow Ring sebelum dilemahkan, jadi sekarang lebih sulit dicapai.",
+          "SlumpedGod, block dan dodge: stat damage dulu, tanpa heirloom. Block 40%-nya memakai Vow Ring sebelum dilemahkan, jadi sekarang lebih sulit dicapai.",
           "DevNature, untuk mulai: 10 Dex, Con minimal 24, seal untuk HP. Penulisnya menamatkan Dread 70 dengan cara ini.",
-          "Didi dan kiobipower123, damage: 2 Str untuk tiap 1 Con. Didi menambah Dex dan memilih seal damage. Cocok kalau kamu sudah hafal serangan boss.",
+          "Didi dan kiobipower123, damage: 2 poin stat damage untuk tiap 1 Con. Didi memilih seal damage. Cocok kalau kamu sudah hafal serangan boss.",
           "Wisp Blade: kzuda, SlumpedGod, dan Didi menganggapnya wajib. DevNature dan ari mendahulukan lifesteal, dan ada penulis yang bilang run tetap bisa selesai tanpanya.",
         ],
         en: [
           "Shared: Fencer's Rhythm, Riposte then Guard, Wisp Blade with Waltz of Blades, and lifesteal from Drain Touch and the Hollowheart Charm.",
           "Shared by the trees of DevNature, ari and Didi: Dread Seals III, V, VI, VII and VIII. Emerald Rings are common too, and the builds do not rely on Pale Requiem.",
           "ari, the most stable: Con first, a lot of Guard, the Wayfarer branch for burning boons. Good if you die often.",
-          "SlumpedGod, block and dodge: Str first, no Dex and no heirloom. The 40% block used the Vow Ring before it was weakened, so it is harder to reach now.",
+          "SlumpedGod, block and dodge: the damage stat first, no heirloom. The 40% block used the Vow Ring before it was weakened, so it is harder to reach now.",
           "DevNature, to get started: 10 Dex, at least 24 Con, seals for health. The author cleared Dread 70 this way.",
-          "Didi and kiobipower123, damage: 2 Str for every 1 Con. Didi adds Dex and picks the damage seals. Good once you know the boss attacks by heart.",
+          "Didi and kiobipower123, damage: 2 points in the damage stat for every 1 Con. Didi picks the damage seals. Good once you know the boss attacks by heart.",
           "Wisp Blade: kzuda, SlumpedGod and Didi treat it as a must. DevNature and ari put lifesteal first, and one author says a run can be finished without it.",
         ],
       },
@@ -568,7 +563,7 @@ export const mistwalker = {
       en: "Vows raise your Dread, and choosing them well often decides more than your build. On 26 December ari shared a video of a Dread 84 run with the solo build, which we have not watched, but says the guide itself is meant for XP and for playing as a duo. Another player's result screen from the same day shows Dread 80 solo in 1:45:48.",
       butir: {
         id: [
-          "Hindari: Thornhide, Sharpened Fangs, Stirred Depths, dan vow yang mencuri buff atau mana. Kalau terpaksa, ambil rank rendah.",
+          "Hindari: Thornhide, Sharpened Fangs, dan Stirred Depths. Kalau terpaksa, ambil rank rendah.",
           "Kalau musuh memukul terlalu sakit, lepas Bloodscent, Gilded Hunt, atau Elder Wilds II.",
           "Relatif aman: Shift Change, Grizzled Wilds, dan kebanyakan vow camp dan persediaan. Grimwood Fog dan Deeper Woods diperdebatkan: beberapa pemain mengambilnya, kzuda menyarankan menghindarinya.",
           "Rute yang bagus di Hollow: Tithe Hold, Ossarch, dan mimic di Lost Delver. Jangan masuk Tithe Hold dengan HP rendah, karena boss-nya pernah memukul 230.",
@@ -576,7 +571,7 @@ export const mistwalker = {
           "Lama run di layar hasil: 46 menit untuk Dread 70 yang cepat, dan antara 1 jam 19 menit sampai hampir 2 jam untuk Dread 84. ari menekankan bahwa Dread 84 solo lebih banyak soal keberuntungan dan tidak bisa dibuat stabil.",
         ],
         en: [
-          "Avoid: Thornhide, Sharpened Fangs, Stirred Depths, and vows that steal buffs or mana. If you must take one, take a low rank.",
+          "Avoid: Thornhide, Sharpened Fangs and Stirred Depths. If you must take one, take a low rank.",
           "If enemies hit too hard, drop Bloodscent, Gilded Hunt or Elder Wilds II.",
           "Fairly safe: Shift Change, Grizzled Wilds, and most of the camp and supply vows. Grimwood Fog and Deeper Woods are disputed: some players take them, kzuda advises against both.",
           "Good stops in the Hollow: the Tithe Hold, the Ossarch, and the mimic at the Lost Delver. Do not enter the Tithe Hold with low health, because its boss has hit for 230.",
@@ -591,13 +586,13 @@ export const mistwalker = {
       en: "kzuda's advice, 26 December.",
       butir: {
         id: [
-          "Old Grudges paling buruk, karena membawa affix Tithing. Musuh dengan affix itu mencuri buff-mu, termasuk Riposte.",
+          "Old Grudges dulu paling buruk karena affix Tithing mencuri buff-mu, termasuk Riposte. Sejak New Beginnings, Tithing sudah diganti Padded.",
           "Lepas juga Gilded Hunt, Swarming Wilds, Grimwood Fog, dan Deeper Woods.",
           "Ambil Elder Wilds, Deep Oath, dan Waning Light. Thornhide I dan Sharpened Fangs I masih aman.",
           "Untuk rute, ari melewati Hexmaw dan ekspedisi Rootwarren, karena dua-duanya makan waktu.",
         ],
         en: [
-          "Old Grudges is the worst one, because it brings the Tithing affix. Those enemies steal your buffs, Riposte included.",
+          "Old Grudges used to be the worst one, because the Tithing affix stole your buffs, Riposte included. Since New Beginnings, Padded has replaced Tithing.",
           "Leave out Gilded Hunt, Swarming Wilds, Grimwood Fog and Deeper Woods too.",
           "Take Elder Wilds, Deep Oath and Waning Light. Thornhide I and Sharpened Fangs I are fine.",
           "For the route, ari skips Hexmaw and the Rootwarren expedition, because both take too long.",
@@ -611,18 +606,18 @@ export const mistwalker = {
       butir: {
         id: [
           "Pasang Haunt ke musuh yang paling berbahaya, dan jaga Mist tetap tebal.",
-          "Riposte jarang terpicu karena musuh menyerang orang lain. Pakai terutama untuk crit damage dari Oath of the Salle.",
+          "Sebelum patch 1 Januari 2027 Riposte jarang terpicu di party, karena musuh menyerang orang lain. Sekarang Riposte menambah 400 threat, bukan 100, supaya musuh lebih sering memilih kamu. Di party besar, pastikan kamu siap menerima serangan itu.",
           "Hindari teman yang memakai taunt. Priest dan Paladin tanpa taunt cocok, dan duo dengan Stormslinger menamatkan Dread 84 sebelum Christmas Update.",
-          "Berdua, Rogue adalah teman yang baik: Riposte menambah 100 threat ke kamu, sedangkan Stealth menurunkan threat Rogue sebesar 35.",
+          "Berdua, Rogue adalah teman yang baik: Riposte menambah 400 threat ke kamu, sedangkan Stealth menurunkan threat Rogue sebesar 35.",
           "Shrouding untuk menarik teman dari serangan mematikan. Wide Shroud membuatnya lebih murah.",
           "Satu jenis Wyrmkin saja per party, karena dua cuaca yang berbeda cuma bekerja setengahnya.",
           "Tree party Didi tetap memakai Fencer's Rhythm. Shepherd of Mist di kanan adalah pilihan support, dan jarang dipakai.",
         ],
         en: [
           "Put Haunt on the most dangerous enemy, and keep the Mist thick.",
-          "Riposte seldom goes off because enemies attack someone else. Use it mainly for the crit damage from the Oath of the Salle.",
+          "Before the 1 January 2027 patch Riposte seldom went off in a party, because enemies attacked someone else. It now adds 400 threat instead of 100, so enemies should pick you more often. In a big party, make sure you are ready to take those attacks.",
           "Avoid allies who taunt. A Priest and a Paladin without taunt fit well, and a duo with a Stormslinger cleared Dread 84 before the Christmas Update.",
-          "As a duo, a Rogue is a good partner: Riposte adds 100 threat to you, while Stealth lowers the Rogue's by 35.",
+          "As a duo, a Rogue is a good partner: Riposte adds 400 threat to you, while Stealth lowers the Rogue's by 35.",
           "Use Shrouding to pull an ally out of a deadly attack. Wide Shroud makes it cheaper.",
           "Bring only one kind of Wyrmkin per party, because two different weathers each work at half strength.",
           "Didi's party tree still uses Fencer's Rhythm. Shepherd of Mist on the right is the support option, and few people use it.",
@@ -638,7 +633,7 @@ export const mistwalker = {
         id: [
           "Masuk Hollow tanpa lifesteal. Ini penyebab kematian yang paling sering diceritakan.",
           "Menghabiskan Mist untuk Pale Requiem tanpa Pale Certainty.",
-          "Mengisi Dex lalu Str tanpa Con.",
+          "Menaruh semua poin ke stat damage tanpa Con.",
           "Memakai Riposte untuk rune storm Vael. Pakai Enshrouded.",
           "Mencoba menandai Cold Hands atau Thin Air sebelum skill Haunt atau Flicker terbuka.",
           "Mengikuti panduan dari sebelum 21 Desember, misalnya Oath of Blood di turn pertama atau Vow Ring untuk block 40%.",
@@ -646,7 +641,7 @@ export const mistwalker = {
         en: [
           "Entering the Hollow without lifesteal. It is the cause of death people describe most.",
           "Spending all your Mist on Pale Requiem without Pale Certainty.",
-          "Putting points into Dex and then Str, with no Con.",
+          "Putting every point into your damage stat, with no Con.",
           "Using Riposte against Vael's rune storm. Use Enshrouded.",
           "Trying to mark Cold Hands or Thin Air before the Haunt or Flicker skill is unlocked.",
           "Following guides from before 21 December, such as Oath of Blood on the first turn or the Vow Ring for 40% block.",
@@ -678,8 +673,8 @@ export const mistwalker = {
     },
     {
       nama: t("Membuka Mistwalker", "Unlocking Mistwalker"),
-      id: "Kamu butuh Rogue level 25 dan quest-nya. Dalam satu run Dread 25 atau lebih, kumpulkan 15 dodge dan critical hit. Sesudah itu Pale Hedge bisa muncul di Grimwood. Video langkah demi langkahnya ada di daftar panduan pemain di bawah. Tips untuk labirinnya:",
-      en: "You need a level 25 Rogue and the quest. In a single run at Dread 25 or higher, land 15 dodges and critical hits. After that the Pale Hedge can appear in the Grimwood. A step-by-step video is in the list of player guides below. Tips for the maze:",
+      id: "Kamu butuh Rogue level 25 dan quest-nya. Dalam satu run Dread 25 atau lebih, kumpulkan 15 dodge dan critical hit. Sesudah itu Pale Hedge bisa muncul di Grimwood. Video langkah demi langkahnya ada di daftar panduan pemain di bawah. New Beginnings membuat ulang Pale Hedge, jadi tips labirin ini bisa sudah berubah:",
+      en: "You need a level 25 Rogue and the quest. In a single run at Dread 25 or higher, land 15 dodges and critical hits. After that the Pale Hedge can appear in the Grimwood. A step-by-step video is in the list of player guides below. New Beginnings remade the Pale Hedge, so these maze tips may have changed:",
       butir: {
         id: [
           "Tiga pemain bilang dodge dan crit dihitung bersama, satu pemain bilang masing-masing 15. Kalau Pale Hedge belum muncul, teruskan sampai keduanya 15.",

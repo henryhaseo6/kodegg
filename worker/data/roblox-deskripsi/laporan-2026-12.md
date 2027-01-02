@@ -8470,3 +8470,417 @@ Versi 2026-12-31 06:01 UTC · game baru dipantau / potret pertama
 Kode: tidak ada
 Catatan AI: Deskripsi tidak menyebut kode redeem apa pun.
 
+## 2026-12-31 08:07 UTC — API (claude-haiku-5-5)
+Dibaca 5 deskripsi · 14 kode · 14 kode baru · 3 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **UPDATE3** · fight-chickens — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **UPDATE2.1** · fight-chickens — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **EGGCOMPENSATION** · fight-chickens — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **1MILLIONCHICKEN** · fight-chickens — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **RELEASE** · fight-chickens — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **MERRYXMAS** · Sword Hunter — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **XMASGEAR** · Sword Hunter — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **XMASBONUS** · Sword Hunter — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **XMASGIFT** · Sword Hunter — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **BANANA** · Sword Hunter — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **CHADTANA** · Sword Hunter — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **ALIEN** · Sword Hunter — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **POSEIDON** · Sword Hunter — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **SUPPLYPACK** · Sword Hunter — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### +1 Slayer Blade · 63 pemain · [deskripsi](https://www.roblox.com/games/15744137588/)
+Versi 2026-12-31 08:01 UTC · berubah +4/−8 baris
+  + `December 31, 2026 Update (CODE: EAD082E)`
+  + `1.Guild Leader Transfer feature`
+  + `2.Exchange item description display`
+  + `3.Auto-equip pet gear`
+  − `Update Preview – December 24, 2026`
+  − `Christmas Event: new weapons, new equipment, new fruits, new mounts`
+  − `Increased Holiday Buffs`
+  − `Left-side UI optimization; Dragon Ball, gacha, and other bug fixes`
+  − `World 7 and World 13 Machines: added higher-tier accessories`
+  − `Price optimization for various machine items`
+  − `Preview for December 31 or January 7:`
+  − `Higher-tier tower climb and related machines, pet equipment`
+Kode: tidak ada
+Ragu: EAD082E
+Catatan AI: Teks 'CODE: EAD082E' ada di judul update, bukan di daftar kode redeem, sehingga belum jelas apakah bisa diketik. Kode 'welcome', 'updascension', dan 'GladGame' termasuk kode lama. '1000 likes' dan '2000 likes' adalah target like, bukan kode.
+
+### Arise-Shadow Hunt · 181 pemain · [deskripsi](https://www.roblox.com/games/115317601829407/)
+Versi 2026-12-31 08:01 UTC · berubah +6/−3 baris
+  + `December 31, 2026 Update (CODE: MNGKD21)`
+  + `1.New Map 23`
+  + `2.Map 22 Ascension Tower`
+  + `3.New Season Pass`
+  + `4.Guild Leader Transfer feature`
+  + `5.Exchange item stat display, pet effect hide option`
+  − `December 24, 2026 Update (CODE: 233Kp69)`
+  − `Christmas Event: 2 new fruits, 3 new heroes, 2 new mounts, 2 new weapons`
+  − `Holiday Multiplier: ATK, Gold, and Accessory Luck +50%`
+Kode: tidak ada
+Ragu: MNGKD21
+Catatan AI: Teks 'CODE: MNGKD21' ada di judul update, bukan di daftar kode redeem, sehingga belum jelas apakah bisa diketik.
+
+### fight-chickens · 0 pemain
+Versi 2026-12-31 08:01 UTC · game baru dipantau / potret pertama
+Kode:
+- BARU · **UPDATE3** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **UPDATE2.1** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **EGGCOMPENSATION** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **1MILLIONCHICKEN** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **RELEASE** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+Ragu: ???UPDATE
+Catatan AI: '???UPDATE' mengandung tanda tanya yang kemungkinan placeholder atau salah ketik, sehingga tidak diambil sebagai kode dan tidak ditebak. Hadiah tidak disebut dalam deskripsi.
+
+### Sword Hunter · 230 pemain · [deskripsi](https://www.roblox.com/games/124641526243488/)
+Versi 2026-12-31 08:01 UTC · berubah +2/−2 baris
+  + `🎆 Ring in the New Year with exciting surprises, special rewards, and a brand-new Season Pass!`
+  + `🎁 Codes:   MERRYXMAS, XMASGEAR, XMASBONUS, XMASGIFT, BANANA, CHADTANA, ALIEN, POSEIDON, SUPPLYPACK`
+  − `🎄 Celebrate Christmas with new festive pets, a flying mount, and exclusive Season Pass rewards!`
+  − `🎁 Codes:  SEASON2, BUGFIX, HUNTERSUPPLY, SUPPLYDROP, LOOTBOOST, WORLD3, WORLDBOSS, SWORDBOOST`
+Kode:
+- BARU · **MERRYXMAS** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **XMASGEAR** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **XMASBONUS** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **XMASGIFT** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **BANANA** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **CHADTANA** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **ALIEN** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **POSEIDON** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **SUPPLYPACK** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+Catatan AI: Hadiah tidak disebut untuk setiap kode dalam deskripsi.
+
+**Tanpa kode & tanpa catatan (1):** GUILD WARS (game baru dipantau / potret pertama)
+
+## 2026-12-31 09:13 UTC — API (claude-haiku-5-5)
+Dibaca 1 deskripsi · 4 kode · 0 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+### Skibidi Masters Tower Defense · 472 pemain · [deskripsi](https://www.roblox.com/games/15111895255/)
+Versi 2026-12-31 09:01 UTC · berubah +7/−7 baris
+  + `🎄 THE STOLEN CHRISTMAS: 5 acts and Endless on a new Christmas map!`
+  + `🔥 22 NEW UNITS: Each one fights in its own way!`
+  + `❄️ CHRISTMAS SKILL TREE: 75 skills and 15 new Christmas traits!`
+  + `🎁 12 DAYS OF GIFTS: The last gift is a unit!`
+  + `🎂 BIRTHDAY PARTY: Pop balloons in any match to get a Birthday Box!`
+  + `✨ BRAND-NEW LOOK: Every window, button and icon is redrawn!`
+  + `🎁 NEW CODE unlocks at 180,000 LIKES!`
+  − `⚔️ ARMADA RAID: Face Astro Toilets in new raid!`
+  − `💥 TITAN SPEAKERMAN 3.0: The legendary titan returns, stronger than ever!`
+  − `💯 EXECUTIONER SPEAKERMAN: A deadly new elite unit!`
+  − `🔥 15 NEW UNITS: Discover 15 brand-new units ready to join your squad!`
+  − `🛡️ ALLIANCES: Create or join an Alliance, team up with friends and grow together!`
+  − `⭐ SKILL TREE: Unlock permanent upgrades and customize your progression`
+  − `🎁 NEW CODE unlocks at 175,000 LIKES!`
+Kode:
+- **FREETRAIT** — TERKONFIRMASI — sumber lain menulisnya freetrait → Kode resmi, freetrait jadi ejaan lain
+- **POTIONS** — TERKONFIRMASI — sumber lain menulisnya potions → Kode resmi, potions jadi ejaan lain
+- **TRADEPLAZA** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **50MVISITS** — ada di ARSIP (expired) di sumber → tidak tampil
+Catatan AI: NEW CODE di 180,000 LIKES adalah target like, bukan kode. Hadiah tidak disebutkan untuk kode mana pun.
+
+## 2026-12-31 11:06 UTC — API (claude-haiku-5-5)
+Dibaca 1 deskripsi · 0 kode · 0 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Tanpa kode & tanpa catatan (1):** Restaurant Tycoon 3 (berubah +1/−1 baris)
+
+## 2026-12-31 13:47 UTC — API (claude-haiku-5-5)
+Dibaca 2 deskripsi · 2 kode · 1 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **BESTBUILDERS** · brick-it-up — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### brick-it-up · 0 pemain
+Versi 2026-12-31 13:42 UTC · game baru dipantau / potret pertama
+Kode:
+- BARU · **BESTBUILDERS** — hadiah: 100 gems — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### Dream Car Collection · 713 pemain · [deskripsi](https://www.roblox.com/games/76841016201110/)
+Versi 2026-12-31 13:42 UTC · berubah +1/−1 baris
+  + `🔥UPDATE 12 -> 10 NEW CARS!`
+  − `🔥UPDATE 12 -> 10 NEW CARS + CRATE!`
+Kode:
+- **LARP** — hadiah: a luck boost — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+Catatan AI: Kata ALPHA di '[ALPHA]' adalah label status game, bukan kode, sehingga tidak dicatat.
+
+## 2026-12-31 15:12 UTC — API (claude-haiku-5-5)
+Dibaca 2 deskripsi · 0 kode · 0 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+### Anime Mysterious · 2 pemain · [deskripsi](https://www.roblox.com/games/117949143041402/)
+Versi 2026-12-31 15:01 UTC · berubah +1/−1 baris
+  + `In this game, you will be able to summon powerful anime units, build your strategy, and defend against waves of enemies. We are continuously`
+  − `In this game, you will be able to summon powerful anime units, build your strategy, and defend against waves of enemies.. We are continuousl`
+Kode: tidak ada
+Catatan AI: Deskripsi hanya berisi sambutan komunitas dan tautan Roblox Community, tidak ada kode redeem.
+
+### Gnomes! · 311 pemain · [deskripsi](https://www.roblox.com/games/103331563595376/)
+Versi 2026-12-31 15:01 UTC · berubah +1/−13 baris
+  + `############################################################################################################################################`
+  − `🍄 Welcome to GNOMES! [Steal & Escape]`
+  − `Sneak into the house, grab as much loot as you can, and escape before the Homeowner catches you! 🏃💨`
+  − `🏠 Break into the house`
+  − `💰 Steal valuable items`
+  − `🤝 Team up with other Gnomes`
+  − `🛠️ Unlock useful tools & upgrades`
+  − `🎯 Complete quests and earn rewards`
+  − `😱 Don’t get caught!`
+  − `🎁 FREE CODE: RELEASE! → 125 Coins`
+  − `Can you become the ultimate Gnome Thief?`
+  − `⭐ Favorite the game and 👍 Like for future updates!`
+  − `💬 Join our Discord for update news, new codes, sneak peeks & more!`
+Kode: tidak ada
+Catatan AI: Deskripsi hanya berisi deretan tanda pagar tanpa kode atau hadiah.
+
+## 2026-12-31 16:07 UTC — API (claude-haiku-5-5)
+Dibaca 6 deskripsi · 6 kode · 2 kode baru · 1 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **LAUNCHINTO2027** · Car Crushers 2 — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **RELEASE!** · Gnomes! — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+
+### Car Crushers 2 · 1589 pemain · [deskripsi](https://www.roblox.com/games/654732683/)
+Versi 2026-12-31 16:01 UTC · berubah +13/−11 baris
+  + `Latest Update:`
+  + `🎉 Added New Year's event`
+  + `🛞 New Exclusive Firework Rim & Mega Firework Gear`
+  + `💰 Added Code 'LAUNCHINTO2027'`
+  + `Update 93 (Christmas Updates):`
+  + `🏗️ 7 New Vehicles (New Top tier 4)`
+  + `🎅 Interactive story with Santa`
+  + `🎯 Christmas event with Crusher Gamemode, Target Attack & Gift Rain`
+  + `💥 New Gamepass: Titan Mode`
+  + `❄️ Facility Winter + Ice Races`
+  + `💰 Playtime rewards`
+  + `➕ More in event desc!`
+  − `Update 93 Part 2:`
+  − `🏗️ 4 New Vehicles (Including Top tier 4 w/ functional arms)`
+  − `🎯 Christmas Part 2 event with Crusher Gamemode, Target Attack Mountain & Gift Rain`
+  − `🎁 Hidden Tunnel Gift & Forcefield Gift`
+  − `💰 Daily Playtime rewards`
+  − `➕ Much more in event desc!`
+  − `Update 93 Part 1:`
+  − `☢️ 3 New Vehicles`
+  − `🎅 Interactive story with Santa to get the first of 5 Christmas Gifts this year`
+  − `❄️ Facility Winter overhaul + Ice Races`
+  − `💥 New Gamepass: Titan Mode (Pound/stomp the ground to damage cars)`
+Kode:
+- BARU · **LAUNCHINTO2027** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **GIFTHUNT2026** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+Catatan AI: Hadiah untuk kedua kode tidak disebutkan di deskripsi.
+
+### Gnomes! · 336 pemain · [deskripsi](https://www.roblox.com/games/103331563595376/)
+Versi 2026-12-31 16:01 UTC · berubah +13/−1 baris
+  + `🍄 Welcome to GNOMES! [Steal & Escape]`
+  + `Sneak into the house, grab as much loot as you can, and escape before the Homeowner catches you! 🏃💨`
+  + `🏠 Break into the house`
+  + `💰 Steal valuable items`
+  + `🤝 Team up with other Gnomes`
+  + `🛠️ Unlock useful tools & upgrades`
+  + `🎯 Complete quests and earn rewards`
+  + `😱 Don’t get caught!`
+  + `🎁 FREE CODE: RELEASE! → 125 Coins`
+  + `Can you become the ultimate Gnome Thief?`
+  + `⭐ Favorite the game and 👍 Like for future updates!`
+  + `💬 Join our Discord for update news, new codes, sneak peeks & more!`
+  − `############################################################################################################################################`
+Kode:
+- BARU · **RELEASE!** — hadiah: 125 Coins — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+Ragu: RELEASE
+Catatan AI: Tanda seru di belakang RELEASE ditempel langsung pada kode di tempat kode diumumkan, jadi disalin sebagai RELEASE!. Versi tanpa ! dimasukkan ke ragu.
+
+### Cat Battles · 4689 pemain · [deskripsi](https://www.roblox.com/games/130906410042392/)
+Versi 2026-12-31 16:01 UTC · berubah +1/−0 baris
+  + `🆕 HAPPY NEW YEAR! New cats arrive Saturday, January 2 at 11 AM Eastern.`
+Kode:
+- **RELEASE** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **NEWGAME** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **CATS** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+Catatan AI: Deskripsi hanya menyebut koin gratis secara umum untuk semua kode, sehingga hadiah per kode dikosongkan.
+
+**Tanpa kode & tanpa catatan (3):** Anime Mysterious (berubah +1/−1 baris) · Ophelia (berubah +2/−2 baris) · Royale High (berubah +1/−1 baris)
+
+## 2026-12-31 16:18 UTC — API (claude-haiku-5-5)
+Dibaca 1 deskripsi · 2 kode · 0 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+### Tiny Snipers · 4164 pemain · [deskripsi](https://www.roblox.com/games/76740361051685/)
+Versi 2026-12-31 16:13 UTC · berubah +2/−2 baris
+  + `🎆 NEW YEAR UPDATE: The Corner Shop map, free 2027 banner, Snowball Fight, Present Hunt`
+  + `🗺️ 10 maps`
+  − `🎄 CHRISTMAS UPDATE: Construction Site map, Snowball Fight, Candy Canes, Present Hunt`
+  − `🗺️ 9 maps`
+Kode:
+- **TINYSNIPERS** — hadiah: 500 Coins, case — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **THANKYOU** — hadiah: 250 Coins; level 5+ — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+Catatan AI: THANKYOU memakai syarat level 5+ di dalam tanda kurung; hadiah disalin apa adanya tanpa mengubah isi kurung.
+
+## 2026-12-31 16:47 UTC — API (claude-haiku-5-5)
+Dibaca 1 deskripsi · 0 kode · 0 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+### Elevator of Fun · 3192 pemain · [deskripsi](https://www.roblox.com/games/18156286285/)
+Versi 2026-12-31 16:42 UTC · berubah +1/−0 baris
+  + `•  There are benefits for Roblox Plus players.`
+Kode: tidak ada
+Catatan AI: Deskripsi tidak mengumumkan kode redeem; hanya ajakan like, fitur VIP server, dan daftar inspirasi game.
+
+## 2026-12-31 17:06 UTC — API (claude-haiku-5-5)
+Dibaca 1 deskripsi · 0 kode · 0 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+### Horse Life · 2264 pemain · [deskripsi](https://www.roblox.com/games/15696848933/)
+Versi 2026-12-31 17:01 UTC · berubah +1/−1 baris
+  + `📆 Winter event week 3 + NEW HORSE!`
+  − `📆 Winter event week 2!`
+Kode: tidak ada
+Catatan AI: Deskripsi tidak menyebut kode redeem apa pun; tidak ada kata code, codes, atau tabel kode-hadiah.
+
+## 2026-12-31 18:12 UTC — API (claude-haiku-5-5)
+Dibaca 4 deskripsi · 2 kode · 2 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **FREEPET** · 1-slash-per-click — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **HOLIDAYCUP** · keeper-clash-soccer-free-kicks-1v1 — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### 1-slash-per-click · 0 pemain
+Versi 2026-12-31 18:02 UTC · game baru dipantau / potret pertama
+Kode:
+- BARU · **FREEPET** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### keeper-clash-soccer-free-kicks-1v1 · 0 pemain
+Versi 2026-12-31 18:02 UTC · game baru dipantau / potret pertama
+Kode:
+- BARU · **HOLIDAYCUP** — hadiah: +750 Coins & +5 Cash — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+**Tanpa kode & tanpa catatan (2):** Garden Tower Defense (berubah +1/−1 baris) · Murder Duels (berubah +0/−1 baris)
+
+## 2026-12-31 18:47 UTC — API (claude-haiku-5-5)
+Dibaca 1 deskripsi · 2 kode · 2 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **NEWYEAR** · Unread — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **HELLO2027** · Unread — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### Unread · 741 pemain · [deskripsi](https://www.roblox.com/games/101359896195601/)
+Versi 2026-12-31 18:33 UTC · berubah +4/−3 baris
+  + `🎆 NEW YEAR UPDATE 🎆`
+  + `18 New Cases`
+  + `7 Interactive Cases`
+  + `CODE: NEWYEAR & HELLO2027 [MORE IN COMMUNITY CHANNEL]`
+  − `❄️ WINTER UPDATE ❄️`
+  − `40 New Cases`
+  − `CODE: SNOWDAY & CASECLOSED [MORE IN COMMUNITY CHANNEL]`
+Kode:
+- BARU · **NEWYEAR** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **HELLO2027** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+Catatan AI: Kode diambil dari baris 'CODE: NEWYEAR & HELLO2027'; pemisah '&' dipecah menjadi dua kode. Hadiah tidak disebut.
+
+## 2026-12-31 19:06 UTC — API (claude-haiku-5-5)
+Dibaca 1 deskripsi · 3 kode · 3 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **SANTA** · build-a-monster-engine — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **RELEASE** · build-a-monster-engine — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **DUCK** · build-a-monster-engine — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### build-a-monster-engine · 0 pemain
+Versi 2026-12-31 19:01 UTC · game baru dipantau / potret pertama
+Kode:
+- BARU · **SANTA** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **RELEASE** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **DUCK** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+## 2026-12-31 19:18 UTC — API (claude-haiku-5-5)
+Dibaca 2 deskripsi · 0 kode · 0 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Tanpa kode & tanpa catatan (2):** Battle for Dream Island Again (berubah +1/−1 baris) · Toilet Tower Defense (berubah +4/−4 baris)
+
+## 2026-12-31 20:06 UTC — API (claude-haiku-5-5)
+Dibaca 1 deskripsi · 0 kode · 0 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Tanpa kode & tanpa catatan (1):** AEGIS (game baru dipantau / potret pertama)
+
+## 2026-12-31 20:17 UTC — API (claude-haiku-5-5)
+Dibaca 1 deskripsi · 1 kode · 1 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **WINTER** · build-a-flying-boat-car — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### build-a-flying-boat-car · 0 pemain
+Versi 2026-12-31 20:13 UTC · game baru dipantau / potret pertama
+Kode:
+- BARU · **WINTER** — hadiah: 500 coins — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+## 2026-12-31 21:12 UTC — API (claude-haiku-5-5)
+Dibaca 2 deskripsi · 4 kode · 1 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **NEWYEAR2027** · Ragdoll Fight Club — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### project-throttle · 0 pemain
+Versi 2026-12-31 21:01 UTC · game baru dipantau / potret pertama
+Kode: tidak ada
+Catatan AI: Deskripsi hanya menyebut [CODES IN THE SERVER] tanpa menuliskan kode apa pun, sehingga tidak ada kode yang bisa dicatat.
+
+### Ragdoll Fight Club · 732 pemain · [deskripsi](https://www.roblox.com/games/136097043034947/)
+Versi 2026-12-31 21:01 UTC · berubah +2/−2 baris
+  + `NEWYEAR2027: $2000 cash / 1MVISIT: $1500 / RAGDOLL: $1000 / WINTERXMAS: $1000`
+  + `• Daily and weekly missions`
+  − `RAGDOLL: $1000 cash / WINTERXMAS: $1000 cash / 1MVISIT: $1500 CASH`
+  − `• Tournaments, daily and weekly missions`
+Kode:
+- BARU · **NEWYEAR2027** — hadiah: $2000 cash — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **1MVISIT** — hadiah: $1500 — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **RAGDOLL** — hadiah: $1000 — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **WINTERXMAS** — hadiah: $1000 — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+
+## 2026-12-31 22:06 UTC — API (claude-haiku-5-5)
+Dibaca 1 deskripsi · 1 kode · 1 kode baru · 1 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **NEWYEAR2027** · SUPES — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### SUPES · 4117 pemain · [deskripsi](https://www.roblox.com/games/83200528182906/)
+Versi 2026-12-31 22:01 UTC · berubah +2/−2 baris
+  + `🎆 NEW CODES: NEWYEAR2027, 15KLIKES`
+  + `New Code @ 25K LIKES (Previous: 15KLIKES)`
+  − `🎄 NEW CODE: XMAS`
+  − `New Code @ 15000 LIKES (Previous: 7000LIKES)`
+Kode:
+- BARU · **NEWYEAR2027** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+Ragu: 15KLIKES
+Catatan AI: 15KLIKES ada di daftar NEW CODES, tetapi juga ditulis sebagai (Previous: 15KLIKES), sehingga statusnya bertentangan. 25K LIKES adalah target like, bukan kode. Tidak ada hadiah yang disebut untuk kode.
+
+## 2026-12-31 23:06 UTC — API (claude-haiku-5-5)
+Dibaca 3 deskripsi · 1 kode · 1 kode baru · 1 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **HAPPYNEWYEARS!** · Pixel Odyssey — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### Pixel Odyssey · 436 pemain · [deskripsi](https://www.roblox.com/games/85497205535559/)
+Versi 2026-12-31 23:01 UTC · berubah +9/−15 baris
+  + `🎆 UPDATE 16: ACTS 51-100 ARE OUT!`
+  + `Use code "HAPPYNEWYEARS!" for 10 free rerolls and 3 Second Winds`
+  + `Time your strikes, braceincoming attacks, and dodge at the last possible moment. A single mistake can cost you everything.`
+  + `Venture into an unforgiving world alone or with up to three friends. Master your class, uncover hidden evolutions, and challenge the gods th`
+  + `> 13 distinct classes with Super and Ultra evolutions`
+  + `> 500+ enemies and 100+ bosses`
+  + `> 1000+ items and 60+ gear sets`
+  + `💻 | All Devices`
+  + `Inspired by Terraria, The Calamity Mod, Wrath of the Gods, and Pixel Lineage. If you enjoy our game, we highly recommend trying Terraria!`
+  − `Time your strikes, block incoming attacks, and dodge at the last possible moment. A single mistake can cost you an entire run.`
+  − `Venture into an unforgiving world alone or alongside up to three friends. Master your class, uncover hidden evolutions, and challenge the go`
+  − `> 14+ distinct classes with Super and Ultra evolutions`
+  − `> 50 Acts, 260+ enemies, and 50+ bosses`
+  − `> 700+ items and 60+ gear sets`
+  − `> 1,589 stars across Constellation and Umbra`
+  − `> 15+ races and 50+ pets`
+  − `> The Godspire, an endless tower of escalating difficulty`
+  − `> Guilds, duels, and trading`
+  − `Solo & Co-op | PC & Mobile`
+  − `CODES`
+  − `TYSMFOR10KLIKES! — 5 rerolls`
+Kode:
+- BARU · **HAPPYNEWYEARS!** — hadiah: 10 free rerolls and 3 Second Winds — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+Ragu: HAPPYNEWYEARS
+Catatan AI: Kode disalin dengan tanda seru karena menempel langsung di dalam kutipan pada tempat kode diumumkan; versi tanpa tanda seru dicatat di ragu.
+
+**Tanpa kode & tanpa catatan (2):** Creatures of Sonaria (berubah +4/−4 baris) · Sonic Speed Simulator (berubah +1/−0 baris)
+

@@ -195,6 +195,9 @@ export const SERVER_RESMI = [
   // Chop a Tree and Grow an Egg (21 Des 2026): #announcements menaut place 86473586185495 dan event Roblox
   // 7903856595881296500, dan event itu memang milik game ini di API Roblox. Undangannya dari artikel Beebom, guild-nya sama.
   { guildId: "1576877261209206834", game: "chop-a-tree-and-grow-an-egg", platform: "roblox", server: "Chop a Tree and Grow an Egg", invite: "https://discord.gg/JcaRBhhFWg" },
+  // CAT HEIST (1 Jan 2027): #game-announcements menaut place 89701210885295, dan nama servernya, SSAMPPONG GAMES, sama dengan grup
+  // Roblox 35048455 yang memiliki gamenya. Undangannya permanen, dari pemilik situs.
+  { guildId: "1584964518705111112", game: "cat-heist", platform: "roblox", server: "SSAMPPONG GAMES", invite: "https://discord.gg/tWU4tDmAqf" },
   // Snipe For Animals (21 Des 2026): #official-links menaut place 134649509355224, grup Roblox 943135088, dan undangan ini.
   { guildId: "1573670144268574863", game: "snipe-for-animals", platform: "roblox", server: "Snipe For Animals", invite: "https://discord.gg/sS3RrxhbMz" },
   // Build an AI (21 Des 2026): pengumuman updatenya cocok dengan event resmi gamenya di Roblox sampai ke menitnya
@@ -266,7 +269,12 @@ export const SERVER_RESMI = [
   // Build an Army! (21 Des 2026): server studionya, Guff Inco. Tautan ini dipasang developer di Social Links halaman Roblox
   // gamenya ("JOIN FOR CODES!", screenshot pemilik situs), dan #announcements menaut place 85665362410523. Servernya juga
   // dipakai game mereka yang lain (Build a Snowman), jadi kode dari sini harus dicek milik game yang mana.
-  { guildId: "1569721273779753062", game: "build-an-army", platform: "roblox", server: "Guff Inco.", invite: "https://discord.gg/uyVDZz5txh" },
+  // 30 Des 2026: #announcements Guff Inco. memindahkan Build an Army! ke server sendiri ("There is a new discord server for build
+  // an army!", grZ6MGnSfE = "Build An Army", 1.157 anggota, permanen). Server lamanya dipakai game baru mereka ("That game will
+  // stay with this server"), yang namanya belum diumumkan: pesan yang tak menyebut Build an Army tak lagi dianggap miliknya.
+  // Server barunya harus di atas supaya tautan itu yang tampil di halaman gamenya.
+  { guildId: "1584761099834757211", game: "build-an-army", platform: "roblox", server: "Build An Army", invite: "https://discord.gg/grZ6MGnSfE" },
+  { guildId: "1569721273779753062", game: "guff-inco-game-baru", platform: "roblox", server: "Guff Inco.", invite: "https://discord.gg/uyVDZz5txh", mode: [{ game: "build-an-army", kata: "build\\s*an\\s*army" }] },
   // Operation Z-Day (21 Des 2026): server jCaffie, pembuat gamenya. Tautannya ada di Social Links halaman Roblox gamenya
   // (screenshot pemilik situs), dan deskripsi servernya menyebut Operation Z-Day. Pengumuman sebelum 24 Nov 2026 milik game lamanya.
   { guildId: "741281919135907991", game: "operation-z-day", platform: "roblox", server: "jCaffie's Games", invite: "https://discord.gg/jcaffie" },

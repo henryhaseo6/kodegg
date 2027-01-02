@@ -62,3 +62,19 @@ export function saringSusulan(susulan, kandidat) {
     return !kunci.has(idKey(c)) && !(s && kunci.has(s));
   });
 }
+
+/**
+ * Gelombang susulan berikutnya, tanpa game yang sudah dipilih di run ini.
+ *
+ * Penjaga terakhir, tak bergantung pada `state.posted`: catatan itu ditulis per kode, dan satu kode yang
+ * tak tertandai sudah cukup membuat gamenya terpilih lagi di setiap gelombang (30 Des 2026: 14 video
+ * Roll Knights to Fight dalam 30 menit). Game yang gagal dirender juga tak diulang; besok ia muncul lagi.
+ *
+ * @param {Array<object>} terpakai  semua kandidat yang sudah dipilih run ini; hasilnya DITAMBAHKAN ke sini
+ * @param {(terpakai: Array<object>) => Promise<Array<object>>} ambil  penyusun daftar susulan
+ */
+export async function gelombangLanjut(terpakai, ambil) {
+  const lanjut = saringSusulan(await ambil(terpakai), terpakai);
+  terpakai.push(...lanjut);
+  return lanjut;
+}

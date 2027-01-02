@@ -116,6 +116,7 @@ export default {
     },
     {
       judul: { id: "Event Pixelmas dan hadiahnya", en: "The Pixelmas event and its rewards" },
+      selesai: "2027-01-02T23:59:00Z",
       ket: { id: "Dari 19 Desember sampai 2 Januari, dengan tambahan pada 25 Desember. Kebanyakan berputar di sekitar Frost Shards.", en: "From 19 December to 2 January, with additions on 25 December. Most of it revolves around Frost Shards." },
       baris: [
         { nama: "Krampus Raid", id: "Raid terbatas dengan tingkat Normal, Nightmare, dan Blizzard. Memberi Ore, XP Scrolls, dan Frost Shards, dengan peluang Secret Weapon Glacier Leash.", en: "A limited raid on Normal, Nightmare and Blizzard. It gives Ore, XP Scrolls and Frost Shards, with a chance at the Secret Weapon Glacier Leash." },

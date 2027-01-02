@@ -1,0 +1,15 @@
+---
+// Teks dengan ikon kecil di depan nama item (`ikon` = { nama: { src, potret } }), dipakai baris panduan dan tabel ringkas halaman topik.
+interface Props { teks: string; ikon?: Record<string, { src: string; potret?: boolean }> }
+const { teks, ikon = {} } = Astro.props;
+const nama = Object.keys(ikon).sort((a, b) => b.length - a.length);
+const bagian = nama.length ? teks.split(new RegExp(`(?<![\\p{L}\\p{N}])(${nama.map((x) => x.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join("|")})(?!(?!s(?![\\p{L}\\p{N}]))[\\p{L}\\p{N}])`, "u")) : [teks];
+---
+
+{bagian.map((x, i) => i % 2 ? <><span class="ti"><img src={ikon[x].src} alt="" width="26" height="26" loading="lazy" decoding="async" class:list={{ potret: ikon[x].potret }} />{x.split(" ")[0]}</span>{x.slice(x.split(" ")[0].length)}</> : x)}
+
+<style>
+  .ti { white-space: nowrap; } /* ikonnya tidak tertinggal di ujung baris */
+  .ti img { width: 26px; height: 26px; margin-right: 4px; vertical-align: -7px; object-fit: contain; }
+  .ti img.potret { border-radius: 50%; background: var(--surface2, #1d2533); }
+</style>

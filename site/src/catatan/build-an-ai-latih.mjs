@@ -1,13 +1,13 @@
 // Halaman "Training & Income" di panduan Build an AI: sebelas AI model, grade A, demand cap, contract, offline, co-op.
-// Bahan: layar game di screenshot pemain dan obrolan #community-help Discord resminya, 20 sampai 26 Desember 2026, serta
+// Bahan: layar game di screenshot pemain dan obrolan #community-help Discord resminya, 17 sampai 31 Desember 2026, serta
 // #announcements. Hitungan kami sendiri disebut di teksnya. Training AI tidak punya pilihan tempo: Careful/Steady/Rush milik roket.
 import { g, t } from "./build-an-ai-gambar.mjs";
 
 export const latih = {
   judul: t("Panduan training dan pendapatan", "Training and income guide"),
   ket: t(
-    "Cara melatih AI model berikutnya, mendapat grade A, menembus \"demand full\", memilih contract, dan main bareng teman. Angkanya dari layar game di screenshot pemain, 17 sampai 27 Desember 2026.",
-    "How to train the next AI model, get an A grade, get past \"demand full\", pick contracts and play with friends. The numbers come from game screens in player screenshots, 17 to 27 December 2026.",
+    "Cara melatih AI model berikutnya, mendapat grade A, menembus \"demand full\", memilih contract, dan main bareng teman. Angkanya dari layar game di screenshot pemain, 17 sampai 31 Desember 2026.",
+    "How to train the next AI model, get an A grade, get past \"demand full\", pick contracts and play with friends. The numbers come from game screens in player screenshots, 17 to 31 December 2026.",
   ),
   baris: [
     {
@@ -44,8 +44,8 @@ export const latih = {
           "Gen 7 Frontier: Smarts 5,500, demand cap $192M per menit. Big Warehouse yang penuh belum mencapainya.",
           "Gen 8 Hivemind: Smarts 5,880, bayaran $66 per TF, demand cap sekitar $1.06B per menit (A sekitar $1.16B). Dilatih di desert site.",
           "Gen 9 Omnimind: Smarts 5,980 (A 6,000), bayaran $72 per TF, demand cap $2.1B per menit (A $2.3B).",
-          "Gen 10 Starmind: Smarts 6,600 (6,620 di satu layar, kemungkinan A), bayaran $78 per TF. Hanya bisa dilatih di orbit, lihat halaman Space Data Center.",
-          "Gen 11 Galaxy Brain: Smarts 6,900, bayaran kira-kira $156 per TF menurut hitungan kami.",
+          "Gen 10 Starmind: Smarts 6,600 (A 6,620), bayaran $78 per TF (A $85.80), demand cap kira-kira $10B per menit kata seorang pemain. Hanya bisa dilatih di orbit, lihat halaman Space Data Center.",
+          "Gen 11 Galaxy Brain: Smarts 6,900 (A 6,920), bayaran $156 per TF (A kira-kira $171), demand cap $20.2B per menit (A $22.3B) kata seorang pemain. Ini AI model terakhir untuk saat ini.",
         ],
         en: [
           "Gen 1 Chatterbox, Gen 2 Study Buddy (an A ends at 1,390), Gen 3 Coder (demand cap $18,000 a minute, A $19,800).",
@@ -55,11 +55,11 @@ export const latih = {
           "Gen 7 Frontier: 5,500 Smarts, demand cap $192M a minute. A full Big Warehouse does not reach it.",
           "Gen 8 Hivemind: 5,880 Smarts, pays $66 per TF, demand cap about $1.06B a minute (A about $1.16B). Trains at the desert site.",
           "Gen 9 Omnimind: 5,980 Smarts (A 6,000), pays $72 per TF, demand cap $2.1B a minute (A $2.3B).",
-          "Gen 10 Starmind: 6,600 Smarts (6,620 on one screen, most likely an A), pays $78 per TF. Trains only in orbit, see the Space Data Center page.",
-          "Gen 11 Galaxy Brain: 6,900 Smarts, pays about $156 per TF by our count.",
+          "Gen 10 Starmind: 6,600 Smarts (A 6,620), pays $78 per TF (A $85.80), demand cap about $10B a minute, one player says. Trains only in orbit, see the Space Data Center page.",
+          "Gen 11 Galaxy Brain: 6,900 Smarts (A 6,920), pays $156 per TF (A about $171), demand cap $20.2B a minute (A $22.3B), one player says. It is the last AI model for now.",
         ],
       },
-      foto: [g("top-models", "Tangga Top models, sebelum update 26 Desember", "The Top models ladder, before the 26 December update")],
+      foto: [g("top-models", "Top models: Galaxy Brain grade B di 6,900, tepat di bawah Old Man Nebula", "Top models: a grade B Galaxy Brain at 6,900, right below Old Man Nebula")],
     },
     {
       nama: t("Cara melatih AI berikutnya", "How to train the next AI"),
@@ -95,19 +95,23 @@ export const latih = {
           "Gen 7 dengan sekitar 3M TF: masih sekitar 2 jam lagi di tengah jalan.",
           "Gen 8 dengan Desert Hall yang hampir penuh: sekitar 3 jam, kata seorang pemain. Hanya dengan Big Warehouse, pemain lain butuh 27 jam.",
           "Gen 9 dengan 18.6M TF: 8 jam 57 menit. Dengan 27.6M TF: 6 jam 3 menit.",
+          "Gen 11 dengan 77.3M TF: 12 jam 57 menit.",
+          "Hitung sendiri, menurut hitungan kami dari layar-layar itu: bagi 167M dengan TF-mu untuk Gen 9, atau 1,000M untuk Gen 11. Hasilnya dalam jam.",
         ],
         en: [
           "Gen 7 with about 3M TF: about 2 hours still to go partway through.",
           "Gen 8 with a nearly full Desert Hall: about 3 hours, one player says. With only the Big Warehouse, another needed 27 hours.",
           "Gen 9 with 18.6M TF: 8 hours 57 minutes. With 27.6M TF: 6 hours 3 minutes.",
+          "Gen 11 with 77.3M TF: 12 hours 57 minutes.",
+          "To work out yours, by our count from those screens: divide 167M by your TF for Gen 9, or 1,000M for Gen 11. The answer is in hours.",
         ],
       },
       foto: [g("run-in-progress", "Training Gen 6 Researcher di 18.4%", "Gen 6 Researcher training at 18.4%")],
     },
     {
       nama: t("Cara mendapat grade A", "How to get an A grade"),
-      id: "Hasil biasa adalah B. Di akhir training muncul satu gangguan, dan memperbaikinya tepat waktu mengubah B jadi A. Pemain mengalaminya di Gen awal maupun akhir, jadi latihlah sejak awal. Gen 10 dan 11 juga bisa mendapat A sejak New Year Update, kata developer. Lihat halaman Space Data Center.",
-      en: "The normal result is a B. One fault appears at the end of training, and fixing it in time turns the B into an A. Players met it on early and late gens alike, so practise from the start. Gen 10 and 11 can get an A too since the New Year Update, the developers say. See the Space Data Center page.",
+      id: "Hasil biasa adalah B. Di akhir training muncul satu gangguan, dan memperbaikinya tepat waktu mengubah B jadi A. Pemain mengalaminya di Gen awal maupun akhir, jadi latihlah sejak awal. Gen 10 dan 11 juga bisa mendapat A, lihat halaman Space Data Center.",
+      en: "The normal result is a B. One fault appears at the end of training, and fixing it in time turns the B into an A. Players met it on early and late gens alike, so practise from the start. Gen 10 and 11 can get an A too, see the Space Data Center page.",
       langkah: {
         id: [
           "Masuk ke game sekitar 5 menit sebelum training selesai.",
@@ -125,6 +129,24 @@ export const latih = {
         ],
       },
       foto: [g("final-stretch", "FINAL STRETCH dengan gangguan POWER BLIP dan sisa waktunya", "FINAL STRETCH with a POWER BLIP fault and the time left")],
+    },
+    {
+      nama: t("Menemukan gangguannya lebih cepat", "Finding the fault faster"),
+      id: "30 detik itu singkat di gedung besar, dan Terminal tidak selalu menulis gangguannya. Tips ini dari pemain di Discord resminya.",
+      en: "30 seconds is short in a big building, and the Terminal does not always name the fault. These tips come from players on the official Discord.",
+      butir: {
+        id: [
+          "Di Desert Hall, perhatikan panel listrik di HUD, yang berisi baris A sampai L. Baris yang tiba-tiba mati adalah tempat gangguannya.",
+          "Kabel yang lepas ditandai, tapi breaker yang turun tidak. Kalau tidak ada tanda apa pun, periksa breaker di electric room.",
+          "Jangan pindah gedung sesudah hitungannya mencapai 2 menit. Menurut seorang pemain, gangguannya muncul di tempat kamu berada saat itu.",
+        ],
+        en: [
+          "In the Desert Hall, watch the power panel on the HUD, with rows A to L. The row that suddenly goes dark is where the fault is.",
+          "A loose cable is highlighted, but a tripped breaker is not. If nothing is marked, check the breakers in the electric room.",
+          "Do not change buildings once the timer reaches 2 minutes. One player says the fault appears wherever you are at that moment.",
+        ],
+      },
+      foto: [g("power-panel", "Panel listrik Desert Hall di HUD, dengan baris A sampai L", "The Desert Hall's power panel on the HUD, with rows A to L")],
     },
     {
       nama: t("Yang membuat grade A gagal", "What costs you the A"),
@@ -153,12 +175,14 @@ export const latih = {
         id: [
           "Di Gen 9, IDEAS jadi 100, bukan 98. Sebagian contract menulis \"Needs IDEAS 100\" dan hanya terbuka untuk grade A.",
           "Di Gen 9, Smarts jadi 6,000, bukan 5,980.",
-          "Deskripsi gamenya menyebut grade S, tapi kami belum melihat pemain yang mendapatkannya.",
+          "Di Gen 11, A membuatmu melewati Old Man Nebula (6,910 Smarts) ke posisi 1 di Top models. Dengan B kamu berhenti di posisi 2.",
+          "Deskripsi gamenya menyebut grade S, tapi beberapa pemain bilang S belum bisa didapat. Kami juga belum melihatnya.",
         ],
         en: [
           "On Gen 9, IDEAS becomes 100 instead of 98. Some contracts say \"Needs IDEAS 100\" and only open with an A.",
           "On Gen 9, Smarts becomes 6,000 instead of 5,980.",
-          "The game description mentions an S grade, but we have not seen a player who got one.",
+          "On Gen 11, an A takes you past Old Man Nebula (6,910 Smarts) to number 1 in Top models. With a B you stop at number 2.",
+          "The game description mentions an S grade, but several players say you cannot get one yet. We have not seen one either.",
         ],
       },
       foto: [g("contract-ideas", "Contract yang butuh IDEAS 100", "A contract that needs IDEAS 100")],
@@ -199,6 +223,7 @@ export const latih = {
           "Big Warehouse penuh, Gen 7: sekitar 184M per menit (A 203M). Dengan dua rack di Desert Hall kamu mencapai batasnya, 192M.",
           "Desert Hall, Gen 8: sekitar 1.06B per menit (A 1.16B), tercapai di sekitar 16M TF menurut hitungan kami.",
           "Desert Hall penuh E8 ditambah Big Warehouse yang penuh, Gen 9: 1.9B per menit (A 2.1B). Hall-nya saja sekitar 1.8B. Tanpa server di station compute-mu belum mencapai demand cap, jadi \"demand full\" tidak muncul.",
+          "Semua gedung dan station penuh, Gen 10: sedikit di bawah $10B per menit (A sekitar $10.9B). Gen 11: $19.8B per menit (A $21.7B). Tanpa boost, demand cap Gen 11 tidak tercapai.",
         ],
         en: [
           "Gen 3 Coder: $18,000 a minute (A $19,800), in the City loft and the Small Warehouse alike.",
@@ -208,6 +233,7 @@ export const latih = {
           "Full Big Warehouse, Gen 7: about 184M a minute (A 203M). Two racks in the Desert Hall take you to the limit, 192M.",
           "Desert Hall, Gen 8: about 1.06B a minute (A 1.16B), reached at around 16M TF by our count.",
           "Desert Hall full of E8 plus a full Big Warehouse, Gen 9: 1.9B a minute (A 2.1B). The hall alone gives about 1.8B. Without servers on the station you do not reach the demand cap, so \"demand full\" does not appear.",
+          "Every building and the station full, Gen 10: just under $10B a minute (A about $10.9B). Gen 11: $19.8B a minute (A $21.7B). Without a boost you do not reach the Gen 11 demand cap.",
         ],
       },
     },
@@ -264,6 +290,7 @@ export const latih = {
           "Demand sudah penuh dan masih banyak compute menganggur: contract jadi tambahan bersih. Kalau tulisan \"demand full\" hilang sesudah kamu menekan Sign, contract itu ikut mengambil pendapatan biasa. Dua pemain di Small Warehouse mengalaminya.",
           "Demand belum penuh: contract pendek dan yang butuh IDEAS 100 memberi bonus per menit paling besar di tawaran yang kami lihat.",
           "Satu tawaran 4 jam yang kami lihat hanya memberi bonus $17.4M per menit, sedangkan yang 15 menit $99.5M. Pakai yang 4 jam sebelum offline, karena dibayar penuh saat kamu pergi.",
+          "Dengan station penuh, bayarannya ikut besar. Di satu layar, contract selama 1 jam meminjam 30% compute dan membayar $489B. Compute yang dipinjam tidak menghasilkan uang selama itu, jadi untungnya lebih kecil.",
           "Contract juga memperlambat training, kata dua pemain.",
           "Contract bisa dihentikan dengan Drop. Kami belum tahu apa yang hilang kalau kamu menekannya.",
         ],
@@ -271,6 +298,7 @@ export const latih = {
           "Demand is full and you have plenty of spare compute: a contract is pure extra. If \"demand full\" disappears after you sign, the contract is also taking normal income. It happened to two players in the Small Warehouse.",
           "Demand is not full: short contracts and those that need IDEAS 100 had the biggest bonus per minute in the offers we saw.",
           "The one 4-hour offer we saw gave a bonus of only $17.4M a minute, against $99.5M for a 15-minute one. Use 4-hour ones before you go offline, because they pay in full while you are away.",
+          "With a full station the pay grows too. On one screen, contracts lasting 1 hour borrowed 30% of the compute and paid $489B. The borrowed compute earns nothing meanwhile, so the real gain is smaller.",
           "Contracts also slow down training, two players say.",
           "You can stop a contract with Drop. We do not know yet what you lose if you press it.",
         ],
@@ -283,14 +311,14 @@ export const latih = {
       butir: {
         id: [
           "Isi kedua slot dengan contract 4 jam, karena contract tetap dibayar penuh.",
-          "Jangan tinggalkan pekerjaan kru yang panjang kalau uangmu pas-pasan, karena kru yang bekerja digaji penuh. Seorang pemain rugi $21.8B dalam 47 menit karena gaji.",
+          "Jangan tinggalkan pekerjaan kru yang panjang kalau uangmu pas-pasan, karena kru yang bekerja digaji penuh. Seorang pemain rugi $21.8B dalam 47 menit karena gaji, dan pemain lain rugi kira-kira $100B selama pergi.",
           "Training, pembangunan, dan pekerjaan kru tetap jalan saat kamu offline.",
           "Pause training kalau selesainya saat kamu tidur dan kamu mengejar grade A.",
           "Hitung paling banyak 8 jam training offline. Seorang pemain mengujinya: sesudah 12 jam pergi, waktunya hanya berkurang 8 jam. Pemain lain yang sering membantu bilang hal yang sama. Dua pemain tidak setuju, tapi tanpa bukti yang jelas.",
         ],
         en: [
           "Fill both slots with 4-hour contracts, because contracts still pay in full.",
-          "Do not leave long crew jobs running if money is tight, because working crew are paid in full. One player lost $21.8B in 47 minutes to wages.",
+          "Do not leave long crew jobs running if money is tight, because working crew are paid in full. One player lost $21.8B in 47 minutes to wages, and another lost about $100B while away.",
           "Training, building and crew work go on while you are offline.",
           "Pause training if it would end while you sleep and you want the A.",
           "Count on 8 hours of offline training at most. One player tested it: after 12 hours away, only 8 hours had come off the timer. Another regular helper says the same. Two players disagree, but without clear proof.",
@@ -385,12 +413,12 @@ export const latih = {
       en: "Neither the game screens nor the chat we read had an answer.",
       butir: {
         id: [
-          "Demand cap untuk Gen 1, 2, 10, dan 11.",
+          "Demand cap untuk Gen 1 dan 2.",
           "Cara memakai waktu \"Banked\" di jendela Skip ahead.",
           "Apakah boost 2x harus aktif saat contract ditandatangani atau saat bayarannya diambil.",
         ],
         en: [
-          "The demand caps of Gen 1, 2, 10 and 11.",
+          "The demand caps of Gen 1 and 2.",
           "How to spend \"Banked\" time in the Skip ahead window.",
           "Whether a 2x boost has to be active when you sign a contract or when you collect it.",
         ],

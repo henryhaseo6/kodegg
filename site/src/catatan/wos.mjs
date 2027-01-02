@@ -29,7 +29,7 @@ export default {
       en: "Furnace and Chief Gear costs, the server timeline, troop ratios, a daily routine and State Transfer.",
     },
   },
-  diperbarui: "2026-12-31T04:23:00Z",
+  diperbarui: "2026-12-31T14:22:00Z",
   revisi: [{
     waktu: "2026-12-31T04:23:00Z", di: ["panduan"],
     id: "Ditambah: daftar 21 grup untuk State Transfer 3 sampai 9 Januari 2027.",
@@ -47,24 +47,19 @@ export default {
   gambarAtas: { src: "/assets/catatan/wos-atas.webp", lebar: 768, tinggi: 432 },
   gambarMilik: "Century Games",
   ringkas: {
-    id: "Whiteout Survival adalah game strategi online dari Century Games tentang membangun kota di dunia yang membeku. Kodenya dibagikan developer di Discord dan Facebook resmi, paling sering saat hari raya, dan umurnya pendek: dalam setahun terakhir biasanya hanya berlaku sekitar 4 hari. Sejak Juni 2022 tercatat 224 kode resmi di halaman ini.",
-    en: "Whiteout Survival is an online strategy game by Century Games about building a city in a frozen world. The developer shares codes on the official Discord and Facebook page, mostly around holidays, and they are short-lived: over the past year they usually lasted only about 4 days. This page has 224 official codes on record since June 2022.",
+    id: "Whiteout Survival adalah game strategi online dari Century Games tentang membangun kota di dunia yang membeku. Kodenya dibagikan developer di Discord dan Facebook resmi, paling sering saat hari raya, dan umurnya pendek: dalam setahun terakhir biasanya hanya berlaku sekitar 4 hari. Sejak Juni 2022 tercatat 226 kode resmi di halaman ini.",
+    en: "Whiteout Survival is an online strategy game by Century Games about building a city in a frozen world. The developer shares codes on the official Discord and Facebook page, mostly around holidays, and they are short-lived: over the past year they usually lasted only about 4 days. This page has 226 official codes on record since June 2022.",
   },
   mendatang: [
-    {
-      sampai: "2026-12-26T00:00:00Z",
-      id: ["Kode Natal", "Empat tahun berturut-turut developer membagikan kode Natal pada 25 Desember, selalu antara jam 19.00 dan 19.45 WIB."],
-      en: ["Christmas code", "The developer has shared a Christmas code on 25 December four years in a row, always between 12:00 and 12:45 UTC."],
-    },
     {
       sampai: "2026-12-31T23:59:00Z",
       id: ["Voting Avatar Frame ulang tahun ke-4", "Pengiriman karya ditutup 21 Desember. Tim seni gamenya memilih lima finalis, lalu pemain memberi suara pada 26 sampai 31 Desember. Pemenangnya diumumkan 1 sampai 5 Januari."],
       en: ["Fourth anniversary Avatar Frame vote", "Entries closed on 21 December. The art team picks five finalists, then players vote from 26 to 31 December. Winners are announced between 1 and 5 January."],
     },
     {
-      sampai: "2027-01-03T00:00:00Z",
-      id: ["Kode Tahun Baru", "Dalam empat pergantian tahun terakhir selalu ada kode baru antara 31 Desember dan 2 Januari."],
-      en: ["New Year code", "Over the last four New Years there has always been a new code between 31 December and 2 January."],
+      sampai: "2027-01-06T23:59:59Z",
+      id: ["Kode akhir tahun Bye2026, sampai 7 Januari, 06.59 WIB", "Dibagikan developer pada 31 Desember. Huruf besarnya cuma B, dan isi hadiahnya tidak disebut."],
+      en: ["Year-end code Bye2026, until 6 January, 23:59 UTC", "The developer shared it on 31 December. Only the B is a capital, and the rewards were not listed."],
     },
     {
       sampai: "2027-01-04T23:59:59Z",
@@ -101,9 +96,9 @@ export default {
     {
       soal: "kode",
       judul: { id: "Kapan kode baru biasanya keluar", en: "When new codes usually come out" },
-      ket: { id: "Dari 224 pengumuman kode resmi sejak Juni 2022. Ini pola tahun-tahun sebelumnya, bukan janji developer. Kode yang ditulis di sini sudah kedaluwarsa.", en: "Based on 224 official code announcements since June 2022. This is the pattern of past years, not a promise from the developer. The codes named here have expired." },
+      ket: { id: "Dari 226 pengumuman kode resmi sejak Juni 2022. Ini pola tahun-tahun sebelumnya, bukan janji developer. Bye2026 berlaku sampai 7 Januari 2027, 06.59 WIB. Kode lain yang ditulis di sini sudah kedaluwarsa.", en: "Based on 226 official code announcements since June 2022. This is the pattern of past years, not a promise from the developer. Bye2026 is valid until 6 January 2027, 23:59 UTC. The other codes named here have expired." },
       baris: [
-        { nama: { id: "Tahun Baru", en: "New Year" }, id: "Setiap tahun, 31 Desember sampai 2 Januari: Byebye2022, WOS24HNY, Happy25, Byebye2025.", en: "Every year, between 31 December and 2 January: Byebye2022, WOS24HNY, Happy25, Byebye2025." },
+        { nama: { id: "Tahun Baru", en: "New Year" }, id: "Setiap tahun, 31 Desember sampai 2 Januari: Byebye2022, WOS24HNY, Happy25, Byebye2025, Bye2026.", en: "Every year, between 31 December and 2 January: Byebye2022, WOS24HNY, Happy25, Byebye2025, Bye2026." },
         { nama: { id: "Imlek", en: "Lunar New Year" }, id: "Setiap tahun, akhir Januari atau Februari: HappyCNY2023, 9c5x2R, YearofSnake, YearoftheHorse.", en: "Every year, in late January or February: HappyCNY2023, 9c5x2R, YearofSnake, YearoftheHorse." },
         { nama: "Valentine", id: "Setiap tahun, 14 Februari: sweetheart, 4D8W6k, ILoveU, VDay2026.", en: "Every year, on 14 February: sweetheart, 4D8W6k, ILoveU, VDay2026." },
         { nama: { id: "Ulang tahun game", en: "Game anniversary" }, id: "Setiap tahun, awal Maret: 1stANNIVWOS, 2ndAnniversary, WOSHappyBirthday.", en: "Every year, in early March: 1stANNIVWOS, 2ndAnniversary, WOSHappyBirthday." },
@@ -115,7 +110,7 @@ export default {
         { nama: { id: "Hari Ibu & Hari Ayah", en: "Mother's & Father's Day" }, id: "Setiap tahun, Mei dan Juni: BestMom, WOSFD25, LoveMom2026, GreatDad26.", en: "Every year, in May and June: BestMom, WOSFD25, LoveMom2026, GreatDad26." },
         { nama: "Halloween", id: "Setiap tahun, 31 Oktober: Halloween, Spooky2023, Spooky24, TrickorTreat25, SpookySeason26.", en: "Every year, on 31 October: Halloween, Spooky2023, Spooky24, TrickorTreat25, SpookySeason26." },
         { nama: "Thanksgiving", id: "Setiap tahun di akhir November: feastseason, ThxgivingD23, Turkey2024, Feast25, THANKYOU26.", en: "Every year in late November: feastseason, ThxgivingD23, Turkey2024, Feast25, THANKYOU26." },
-        { nama: { id: "Natal", en: "Christmas" }, id: "Setiap tahun, 25 Desember: Xmas2022, WOSXMAS2023, Xmas2YOU, WOSXMAS2025.", en: "Every year, on 25 December: Xmas2022, WOSXMAS2023, Xmas2YOU, WOSXMAS2025." },
+        { nama: { id: "Natal", en: "Christmas" }, id: "Setiap tahun, 25 Desember: Xmas2022, WOSXMAS2023, Xmas2YOU, WOSXMAS2025, HappyXmas26.", en: "Every year, on 25 December: Xmas2022, WOSXMAS2023, Xmas2YOU, WOSXMAS2025, HappyXmas26." },
       ],
     },
     {

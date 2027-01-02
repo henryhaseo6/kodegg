@@ -26,13 +26,17 @@ export const UMUR_LIKE = {
   "survive-dr-doom": { universeId: 10774961084, langkah: 500, mulai: 500, hidup: 2000 },
 };
 
-/** Kunci "game:kode huruf kecil" semua kode like yang batasnya sudah lewat menurut data/like-roblox.json. Murni. */
-export function kodeLikeHabis(data, aturan = UMUR_LIKE) {
+/**
+ * Kunci "game:kode huruf kecil" semua kode like yang batasnya sudah lewat menurut data/like-roblox.json. Murni.
+ * Game KODE_LIKE tak punya `hidup`: kode lamanya mati begitu yang baru keluar, jadi umurnya satu `langkah`
+ * (33.119 like → 32.5K ke bawah mati, 33KLIKES masih berlaku).
+ */
+export function kodeLikeHabis(data, aturan = { ...KODE_LIKE, ...UMUR_LIKE }) {
   const habis = new Set();
   for (const [id, a] of Object.entries(aturan)) {
     const like = data?.game?.[id]?.like;
     if (!Number.isInteger(like)) continue;
-    for (let n = a.mulai; n + a.hidup <= like; n += a.langkah) for (const k of new Set([tulisKodeLike(n), `${n / 1000}KLIKES`])) habis.add(`${id}:${k.toLowerCase()}`);
+    for (let n = a.mulai; n + (a.hidup ?? a.langkah) <= like; n += a.langkah) for (const k of new Set([tulisKodeLike(n), `${n / 1000}KLIKES`])) habis.add(`${id}:${k.toLowerCase()}`);
   }
   return habis;
 }

@@ -68,16 +68,16 @@ export function kodeDeskripsiUntukVideo({ ai, terkini, aktifPer = {}, arsipPer =
  *
  * @param {{aktif: object[], resmi?: object[], sudah: (code: string) => boolean, pernahVideo?: boolean, ragu?: (code: string) => boolean}} o
  *   `aktif` = kode sumber yang sudah bersih dari CEK DULU; `ragu` = kode yang sumbernya tandai CEK DULU
- * @returns {{kode: object[], tandai: string[]} | null} null = tak perlu video.
- *   `tandai` = semua ejaan yang ditandai "sudah divideokan".
+ * @returns {{kode: object[], tandai: string[], picu: string[]} | null} null = tak perlu video.
+ *   `tandai` = semua ejaan yang ditandai "sudah divideokan"; `picu` = kode yang membuat videonya perlu.
  */
 export function kodeSusulan({ aktif, resmi = [], sudah, pernahVideo = false, ragu = () => false }) {
   const ada = new Set(aktif.map((c) => String(c.code).toLowerCase()));
   const tambahan = resmi.filter((c) => !ragu(c.code) && !(c.ejaan && ragu(c.ejaan))
     && !ada.has(c.code.toLowerCase()) && !(c.ejaan && ada.has(c.ejaan.toLowerCase())));
-  const picu = aktif.some((c) => !sudah(c.code))
-    || (!pernahVideo && tambahan.some((c) => !sudah(c.code) && !(c.ejaan && sudah(c.ejaan))));
-  if (!picu) return null;
+  const picu = [...aktif.filter((c) => !sudah(c.code)),
+    ...(pernahVideo ? [] : tambahan.filter((c) => !sudah(c.code) && !(c.ejaan && sudah(c.ejaan))))].map((c) => c.code);
+  if (!picu.length) return null;
   const kode = [...aktif, ...tambahan];
-  return { kode, tandai: kode.flatMap((c) => (c.ejaan ? [c.code, c.ejaan] : [c.code])) };
+  return { kode, tandai: kode.flatMap((c) => (c.ejaan ? [c.code, c.ejaan] : [c.code])), picu };
 }

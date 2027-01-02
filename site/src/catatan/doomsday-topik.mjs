@@ -116,8 +116,8 @@ const evolutions = {
       },
       foto: [g("trial-metal", "Quest 5 sampai 8", "Quests 5 to 8")] },
     { nama: n("Mech Overlord: Omega Protocol", "Mech Overlord: Omega Protocol"),
-      id: "Pemain menyebutnya Ultron, dan bentuk ini berada di urutan pertama tier list 28 Desember. Trial-nya 9 quest. Realm Walker meminta lantai 50 di Infinite Realms, gerbang tersendiri di lobby, bukan tab Infinite di menu Play.",
-      en: "Players call him Ultron, and this form is listed first on the 28 December tier list. The trial has 9 quests. Realm Walker asks for floor 50 in Infinite Realms, a separate gate in the lobby, not the Infinite tab in the Play menu.",
+      id: "Pemain menyebutnya Ultron, dan bentuk ini masuk Top 3 di tier list 31 Desember. Trial-nya 9 quest. Realm Walker meminta lantai 50 di Infinite Realms, gerbang tersendiri di lobby, bukan tab Infinite di menu Play.",
+      en: "Players call him Ultron, and this form is in the Top 3 of the 31 December tier list. The trial has 9 quests. Realm Walker asks for floor 50 in Infinite Realms, a separate gate in the lobby, not the Infinite tab in the Play menu.",
       butir: {
         id: ["Dapatkan Mech Overlord, Eternal Colossus, Iron Vanguard, dan Quantum Empress.", "Data Purge: jual 3 unit Mythic. Pakai salinan yang tidak kamu butuhkan.", "Menangkan Boss Rush 10 kali dan 100 stage di mode apa pun.", "15.000 kill dengan Mech Overlord.", "Lantai 50 memakan sekitar 90 menit sampai 2 jam. Satu pemain menembus semuanya dengan tiga Phantom Maiden yang di-upgrade otomatis."],
         en: ["Obtain Mech Overlord, Eternal Colossus, Iron Vanguard and Quantum Empress.", "Data Purge: delete 3 Mythic units. Use copies you don't need.", "Beat Boss Rush 10 times and win 100 stages in any mode.", "15,000 kills with Mech Overlord.", "Floor 50 takes about 90 minutes to 2 hours. One player cleared it all with three Phantom Maidens on auto upgrade."],
@@ -312,8 +312,8 @@ const traitsTeams = {
       id: "Unit kuat mahal saat ditaruh, God Emperor bahkan 2.500. Bawa satu starter murah supaya wave pertama tidak bocor, lalu bangun farm.",
       en: "Strong units are expensive to place, God Emperor costs 2,500. Bring one cheap starter so the first waves don't leak, then build your farms.",
       butir: {
-        id: ["Phantom Maiden (Quantum Empress): 600.", "Primal Genius (Apex Predator): 600.", "Storm Bringer yang belum dievolusi: 500.", "Billionaire (Iron Vanguard) juga masuk daftar starter di tier list 28 Desember."],
-        en: ["Phantom Maiden (Quantum Empress): 600.", "Primal Genius (Apex Predator): 600.", "Storm Bringer before evolving: 500.", "Billionaire (Iron Vanguard) is also among the starters on the 28 December tier list."],
+        id: ["Phantom Maiden (Quantum Empress): 600.", "Primal Genius (Apex Predator): 600.", "Storm Bringer yang belum dievolusi: 500.", "Billionaire (Iron Vanguard) juga masuk daftar starter di tier list 31 Desember."],
+        en: ["Phantom Maiden (Quantum Empress): 600.", "Primal Genius (Apex Predator): 600.", "Storm Bringer before evolving: 500.", "Billionaire (Iron Vanguard) is also among the starters on the 31 December tier list."],
       } },
   ],
 };
@@ -416,8 +416,8 @@ const raidsFarming = {
       id: "Beli semua makanan di toko gold setiap stoknya terisi. Pemain menyebut stoknya kembali tiap 3 jam, dan memborong semuanya cukup untuk membawa satu unit dari level 1 ke sekitar 42 sampai 50.",
       en: "Buy all the food in the gold shop every time it restocks. Players say that is every 3 hours, and buying everything takes one unit from level 1 to about 42 to 50.",
       butir: {
-        id: ["Fuse, tombol baru di bawah Feed: korbankan unit lain untuk XP. Satu pemain bilang 3 sampai 4 Deceiver cukup untuk satu Mythic.", "Nyalakan Auto Sell untuk unit di bawah Mythic supaya gold-nya terus masuk.", "Sambil menunggu, ulang raid. Unit yang ikut bermain mendapat 650 Unit XP di Dustfall District Stage 5 dan 730 di Stage 6."],
-        en: ["Fuse, a new button under Feed: turn other units into XP. One player says 3 to 4 Deceivers are enough for one Mythic.", "Turn on Auto Sell for units below Mythic so gold keeps coming in.", "While you wait, repeat raids. The units you bring earn 650 Unit XP on Dustfall District Stage 5 and 730 on Stage 6."],
+        id: ["Fuse, tombol baru di bawah Feed: korbankan unit lain untuk XP. Satu pemain bilang 3 sampai 4 Deceiver cukup untuk satu Mythic.", "Nyalakan Auto Sell untuk unit di bawah Mythic supaya gold-nya terus masuk.", "Sambil menunggu, ulang raid. Unit yang ikut bermain mendapat 650 Unit XP di Dustfall District Stage 5 dan 730 di Stage 6.", "Sesudah Update 3, developer menaikkan XP dari Fuse, makanan, dan XP Scroll. Hitungan pemain di atas lebih tua dari itu, jadi sekarang kamu butuh lebih sedikit."],
+        en: ["Fuse, a new button under Feed: turn other units into XP. One player says 3 to 4 Deceivers are enough for one Mythic.", "Turn on Auto Sell for units below Mythic so gold keeps coming in.", "While you wait, repeat raids. The units you bring earn 650 Unit XP on Dustfall District Stage 5 and 730 on Stage 6.", "After Update 3 the developer raised the XP from Fuse, food and XP Scrolls. The players' figures above are older than that, so you now need less."],
       } },
     { nama: n("Macro bawaan game", "The built-in macro"),
       id: "Game ini punya perekam macro sendiri di dalam match. Rekam satu kemenangan, lalu nyalakan Auto Replay supaya stage itu diulang otomatis.",
@@ -444,7 +444,7 @@ export const topik = [
     kartu: n("Unit Update 3, Lost Ring, dan trial Superior", "Update 3 units, Lost Rings and Superior's trial"),
     ringkas: n("Cara mendapat Martial Prodigy, 10 Lost Ring, Blind Justice, Cosmic Essence, dan Superior di Doomsday Defense.", "How to get Martial Prodigy, the 10 Lost Rings, Blind Justice, Cosmic Essence and Superior in Doomsday Defense."),
     utama: { posisi: 50, id: "New Year's Crate", en: "The New Year's Crate" },
-    fakta: [[n("Martial Prodigy", "Martial Prodigy"), n("2%, pasti di clear ke-50", "2%, guaranteed on clear 50")], [n("Cosmic Essence", "Cosmic Essence"), n("1 tiap 3 Cosmic Trial", "1 per 3 Cosmic Trials")], [n("Trial Superior", "Superior's trial"), n("6 quest", "6 quests")]],
+    fakta: [[n("Martial Prodigy", "Martial Prodigy"), n("2%, pasti di clear ke-30", "2%, guaranteed on clear 30")], [n("Cosmic Essence", "Cosmic Essence"), n("1 tiap 3 Cosmic Trial", "1 per 3 Cosmic Trials")], [n("Trial Superior", "Superior's trial"), n("6 quest", "6 quests")]],
   }),
   halaman("evolutions", "Evolutions", evolutions, {
     judul: n("Semua evolusi Doomsday Defense", "All Doomsday Defense evolutions"),

@@ -3,7 +3,7 @@
 // daftar badge dan event resminya di Roblox (API publik, 24 sampai 26 Des 2026), serta potret unit dari situs resminya, toilettowerdefense.com.
 //
 // Nilai trading diisi "Value List Contributors" di server resmi, bukan developer: selalu tulis tanggalnya. Tabelnya memuat unit bernilai
-// tertinggi yang diperbarui 19–29 Des 2026; perbarui sekaligus dari #value-list-updates, jangan satu-satu. Pesan 29 Des 14.37 UTC sudah masuk.
+// tertinggi yang diperbarui 19–31 Des 2026; perbarui sekaligus dari #value-list-updates, jangan satu-satu. Pesan 31 Des 13.24 UTC sudah masuk.
 // Sengaja TIDAK ditulis: harga Robux, jumlah akun yang diblokir, nama staf, dan "New code: Rimzula. Use to feel sadness" (7 Des 2026,
 // ditulis seorang anggota tim, tanpa hadiah). Angka DPS dari situs resminya juga tidak dipakai: dari sebelum Rebalance Update.
 // Tak ada yang diuji di dalam game.
@@ -35,7 +35,7 @@ export default {
   },
   gambarMilik: "Telanthric Development",
   gambarAsal: t("dari event resminya di Roblox dan situs resminya", "comes from its official Roblox events and website"),
-  diperbarui: "2026-12-29T15:23:00Z",
+  diperbarui: "2026-12-31T15:57:00Z",
   ringkas: t(
     "Toilet Tower Defense adalah tower defense dari Telanthric di Roblox: pasang Cameraman, Speakerman, dan TV Man untuk menahan gelombang toilet. Update dan kode rutin kembali sejak November 2026, setelah sekitar 3 tahun tanpa kode. Kodenya memberi boost, biasanya 2x luck untuk summon.",
     "Toilet Tower Defense is a Roblox tower defense game by Telanthric: place Cameramen, Speakermen and TV Men to hold back waves of toilets. Regular updates and codes returned in November 2026 after about 3 years without codes. Codes give boosts, usually 2x luck for summons.",
@@ -89,18 +89,25 @@ export default {
         ["Upgraded Titan Drilldragon", "2m–2.5m", tgl(21)],
         ["Komodo Titan Speakerman", "1.5m–2m", tgl(25)],
         ["Chrono Clockman", "1.5m", tgl(25)],
-        ["Jeffrey", "1m", tgl(21)],
         ["Sinister Titan Clockman", "750k–800k", tgl(23)],
-        ["Puppet Master TV", "750k", tgl(21)],
+        ["Titan Cryo Clock Striker", "700k–800k", tgl(31)],
+        ["Jeffrey", "750k", tgl(31)],
+        ["Titan Meat ball", "750k", tgl(31)],
+        ["Chief Clockman", "700k", tgl(31)],
         ["Engineer Speakerman", "650k–700k", tgl(25)],
         ["Futuristic G-Man", "600k–650k", tgl(21)],
         ["Spider TV", "600k", tgl(21)],
+        ["Puppet Master TV", "600k", tgl(31)],
         ["Titan Forcefield Man", "500k–550k", tgl(21)],
         ["Clone Titan TV Man", "500k", tgl(26)],
         ["Plasma Titan Cameraman", "500k", tgl(21)],
+        ["Titan Abomination", "500k", tgl(31)],
         ["Titan Krampus", "400k–425k", tgl(26)],
+        ["Golden Future Large Clockman", "400k", tgl(31)],
+        ["Titan Glacier Tv Man", "350k–400k", tgl(31)],
         ["Titan Mafia Toilet", "350k", tgl(21)],
         ["Angelic Guardian", "300k–350k", tgl(21)],
+        ["Scientist Cameraman 1337", "250k–300k", tgl(31)],
         ["Titan Clockmaker", "225k–235k", tgl(29)],
         ["Large Forcefield Cameraman", "200k–215k", tgl(29)],
         ["Owner Cameraman", "185k–200k", tgl(29)],
@@ -140,6 +147,7 @@ export default {
   angka: [
     {
       judul: t("Mode event Rewind", "Rewind event modes"),
+      selesai: "2027-01-16T18:00:00Z",
       ket: t("Dari update 26 Desember. Masuk lewat portal Rewind di lobby. Event-nya berakhir 16 Januari waktu New York.", "From the 26 December update. Enter through the Rewind portal in the lobby. The event ends on 16 January, New York time."),
       baris: [
         { nama: "Easter 2024", id: "Easy, 10 wave.", en: "Easy, 10 waves." },
@@ -174,6 +182,7 @@ export default {
     },
     {
       judul: t("Crate dan Christmas Pass", "Christmas crates and pass"),
+      selesai: "2027-01-07T05:00:00Z",
       ket: t("Presents dipakai di Christmas Shop. Peluang isi dua crate ini tidak diumumkan. Event Natal berakhir 6 Januari.", "Presents are spent in the Christmas Shop. The chances in these two crates were not announced. The Christmas event ends on 6 January."),
       baris: [
         { nama: "Snow Crate", id: "100 Presents. Isinya Jolly Cameraman, Festive Speakerman, Snowboard Cameraman, Snowglobe TV Man, atau Titan Yeti TV Man (Ultimate).", en: "100 Presents. Holds Jolly Cameraman, Festive Speakerman, Snowboard Cameraman, Snowglobe TV Man or Titan Yeti TV Man (Ultimate)." },
@@ -185,6 +194,7 @@ export default {
     },
     {
       judul: t("Quest pohon Natal", "Christmas tree quests"),
+      selesai: "2027-01-07T05:00:00Z",
       ket: t("Quest dari Elf Camerawoman ini sudah berakhir 25 Desember. Hadiah yang sudah kamu dapat masih bisa dibuka sampai event Natal berakhir pada 6 Januari.", "These quests from the Elf Camerawoman ended on 25 December. Gifts you already earned can still be opened until the Christmas event ends on 6 January."),
       baris: [
         { nama: t("Hadiah", "Gifts"), id: "Tiap quest yang kamu selesaikan menaruh satu hadiah di bawah pohon.", en: "Every quest you finished put one gift under the tree." },

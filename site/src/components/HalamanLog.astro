@@ -1,0 +1,111 @@
+---
+// Riwayat perubahan lengkap satu game: /id/{dasar}/riwayat/ dan /en/{dasar}/changelog/ (lib/log-panduan.mjs, `logLengkap`).
+// Halaman panduannya cuma menampilkan yang terbaru (RiwayatUbah.astro). Tidak diindeks dan tanpa iklan: isinya daftar, bukan tulisan.
+import Base from "../layouts/Base.astro";
+import Header from "./Header.astro";
+import Footer from "./Footer.astro";
+import Breadcrumb from "./Breadcrumb.astro";
+import TabGame from "./TabGame.astro";
+import KotakAngka from "./KotakAngka.astro";
+import "../styles/gamepage.css";
+import { kelasGame, kelasPaths, logPaths, riwayatGame, subGame, subPaths } from "../lib/halaman-game.mjs";
+import { catatanAsli, catatanGame } from "../lib/catatan.mjs";
+import { logGame, logLengkap } from "../lib/log-panduan.mjs";
+
+interface Props {
+  lang: "id" | "en";
+  /** Sama dengan `game` di HalamanGame.astro. */
+  game: { id: string; nama: string; ikon: string; dasar: string; tag: string; jejak: { label: string; href: string }[]; og: string; roblox?: boolean; tutup?: string | null; jumlahKode?: number };
+  kode: any[];
+}
+const { lang, game, kode } = Astro.props;
+const id = lang === "id", N = game.nama, no = id ? 1 : 2;
+const c = catatanGame(game.id), riwayat = await riwayatGame(game.id), kelas = kelasGame(c), sub = subGame(game.id);
+const log = logGame(game.id, catatanAsli(game.id), riwayat), semua = logLengkap(log, lang);
+const paths = logPaths(game.dasar), panduan = subPaths(game.dasar, "panduan")[lang], kodePath = `/${lang}/${game.dasar}/`;
+
+const zona = { timeZone: id ? "Asia/Jakarta" : "UTC" }, lokal = id ? "id-ID" : "en-GB";
+const hari = (iso, month = "short") => new Date(iso).toLocaleDateString(lokal, { ...zona, day: "numeric", month, year: "numeric" });
+const jam = (iso) => `${hari(iso)}, ${new Date(iso).toLocaleTimeString(lokal, { ...zona, hour: "2-digit", minute: "2-digit", hour12: false })} ${id ? "WIB" : "UTC"}`;
+const bulan = (iso) => new Date(iso).toLocaleDateString(lokal, { ...zona, month: "long", year: "numeric" });
+// Per bulan: bulan terbaru terbuka, sisanya ditekan dulu, jadi tetap ringan dibaca waktu catatannya sudah bertahun-tahun.
+const perBulan = [...new Set(semua.map((x) => bulan(x.w)))].map((b) => [b, semua.filter((x) => bulan(x.w) === b)]);
+
+const NAMA = { update: id ? "Halaman Update" : "Updates page", panduan: id ? "Panduan utama" : "Main guide", event: id ? "Halaman Event" : "Events page", hero: id ? "Halaman Hero" : "Heroes page", karakter: id ? "Halaman Karakter" : "Characters page" };
+/** Nama dan tautan satu halaman. Yang halamannya sudah tak ada tetap disebut namanya. */
+const halaman = (hal, isi) => {
+  const k = kelas.find((a) => a.kelas.slug === hal);
+  return k ? { nama: k.kelas.nama, href: kelasPaths(game.dasar, hal)[lang] } : NAMA[hal] ? { nama: NAMA[hal], href: sub.includes(hal) ? subPaths(game.dasar, hal)[lang] : undefined } : { nama: isi[0]?.[no] ?? hal };
+};
+const LABEL = { "+": id ? "Ditambah" : "Added", "~": id ? "Diperbarui" : "Updated", "-": id ? "Dihapus" : "Removed" };
+/** [[label, "nama (rincian), nama"]] untuk satu halaman dalam satu perubahan. */
+const baris = (hal, isi) => {
+  const topik = !(hal in NAMA), out = { "+": [], "~": [], "-": [] };
+  for (const [j, , , r] of isi) if (topik && !r) out[j].push(j === "~" ? (id ? "pengantarnya" : "the introduction") : id ? "seluruh halaman" : "the whole page");
+  for (const b of isi) {
+    if (topik) { for (const y of b[3] ?? []) out[y[0]].push(y[no]); continue; }
+    if (!b[3]) { out[b[0]].push(b[no]); continue; }
+    for (const j of ["+", "~", "-"]) { const r = b[3].filter((y) => y[0] === j); if (r.length) out[j].push(`${b[no]} (${r.map((y) => y[no]).join(", ")})`); }
+  }
+  return Object.entries(out).filter(([, x]) => x.length).map(([j, x]) => [LABEL[j], x.join("; ")]);
+};
+const h1 = id ? `Riwayat Perubahan Panduan ${N}` : `${N} Guide Change Log`;
+const desc = id ? `Semua perubahan panduan ${N} di KodeGG: bagian yang ditambah, diperbarui, dan dihapus, beserta waktunya.` : `Every change to the ${N} guide on KodeGG: parts that were added, updated and removed, and when.`;
+---
+
+<Base lang={lang} title={`${h1} | KodeGG`} description={desc} paths={paths} ogImage={game.og} noindex>
+  <Header lang={lang} active={null} paths={paths} />
+  <Breadcrumb lang={lang} items={[...game.jejak, { label: N, href: kodePath }, { label: id ? "Panduan" : "Guide", href: panduan }, { label: id ? "Riwayat" : "Change log" }]} />
+  <main id="main" class:list={["gp", "hl", { "gp-rbx": game.roblox }]}>
+    <section class="gp-hero">
+      {game.ikon && <img class="gp-cover" src={game.ikon} alt="" width="60" height="60" />}
+      <div class="gp-ttl">
+        <h1>{h1}</h1>
+        <KotakAngka jenis={game.roblox ? "roblox" : "mobile"} isi={[{ n: String(semua.length), label: id ? "perubahan" : semua.length === 1 ? "change" : "changes", ikon: "waktu", teks: true }]} />
+      </div>
+    </section>
+    <TabGame lang={lang} dasar={game.dasar} aktif="riwayat" kode={game.jumlahKode ?? kode.length} update={riwayat.length} sub={sub} />
+    <div class="hl-isi">
+      <p>{id ? "Semua perubahan di panduan game ini, terbaru di atas. Panduan event yang sudah selesai tidak dihapus, tapi dipindah ke bagian" : "Every change to this game's guide, newest first. Guides for finished events are not deleted. They move to the"}{" "}<a href={panduan}>{id ? "Event yang sudah selesai" : "Past events"}</a>{id ? " di halaman panduannya." : " section of the guide."}</p>
+      {perBulan.map(([b, isi], i) => (
+        <details open={i === 0}>
+          <summary><h2>{b}</h2><span>{isi.length} {id ? "perubahan" : isi.length === 1 ? "change" : "changes"}</span></summary>
+          <ol>{isi.map((x) => (
+            <li>
+              <time datetime={x.w}>{jam(x.w)}</time>
+              {x.ket.map((k) => <p class="hl-ket">{k.teks}</p>)}
+              {x.isi.map(([hal, y]) => { const h = halaman(hal, y); return (
+                <div><b>{h.href ? <a href={h.href}>{h.nama}</a> : h.nama}</b><ul>{baris(hal, y).map(([l, t]) => <li><span>{l}:</span>{" "}{t}</li>)}</ul></div>
+              ); })}
+            </li>
+          ))}</ol>
+        </details>
+      ))}
+      {log.terbit && <p class="hl-awal">{id ? "Panduan game ini terbit" : "This game's guide went up on"}{" "}<time datetime={log.terbit}>{hari(log.terbit, "long")}</time>.</p>}
+    </div>
+  </main>
+  <Footer lang={lang} updatedAt={semua[0]?.w ?? log.terbit} />
+</Base>
+
+<style>
+  .hl-isi { max-width: 860px; padding: 22px 20px 40px; font-family: "Satoshi", system-ui, sans-serif; font-size: 15px; line-height: 1.6; color: #b7c1cd; --tautan: var(--acc2); }
+  .gp-rbx .hl-isi { --tautan: var(--rbx); }
+  .hl-isi a { color: var(--tautan); }
+  .hl-isi p { margin: 0 0 16px; }
+  .hl-isi details { margin: 0 0 14px; border: 1px solid var(--line3); background: var(--surface); }
+  .hl-isi summary { display: flex; align-items: baseline; gap: 12px; padding: 11px 16px; cursor: pointer; list-style: none; }
+  .hl-isi summary::-webkit-details-marker { display: none; }
+  .hl-isi summary::after { content: "+"; margin-left: auto; font-family: var(--mono); font-weight: 700; color: var(--tautan); }
+  .hl-isi details[open] summary::after { content: "\2212"; }
+  .hl-isi h2 { margin: 0; font-family: "Space Grotesk", sans-serif; font-size: 18px; color: #fff; }
+  .hl-isi summary span { font-size: 14px; color: var(--muted); }
+  .hl-isi ol, .hl-isi ul { margin: 0; padding: 0; list-style: none; }
+  .hl-isi ol > li { padding: 13px 16px; border-top: 1px solid var(--line3); overflow-wrap: anywhere; }
+  .hl-isi ol time { font-weight: 700; color: #fff; }
+  .hl-isi .hl-ket { margin: 4px 0 0; color: var(--txt); }
+  .hl-isi ol div { margin-top: 8px; }
+  .hl-isi ol b { color: var(--txt); }
+  .hl-isi ul span { font-weight: 700; color: var(--txt); }
+  .hl-isi .hl-awal { margin: 18px 0 0; color: var(--muted); }
+  @media (max-width: 760px) { .hl-isi { padding: 18px 14px 28px; } .hl-isi ol > li, .hl-isi summary { padding-left: 12px; padding-right: 12px; } }
+</style>

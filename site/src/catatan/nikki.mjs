@@ -30,29 +30,37 @@ export default {
       en: "Which 5-star outfits have had a rerun, how Resonance works, the 3.0 weapons and the phone specs.",
     },
   },
-  diperbarui: "2026-12-19T07:45:00Z",
+  diperbarui: "2027-01-02T05:25:00Z",
+  revisi: [
+    { waktu: "2027-01-02T05:25:00Z", di: ["panduan"], id: "Ditambah: Rainfall & Blossoms akan rerun di versi 3.1. Dibetulkan: Epiphany Crystal juga berlaku di banner rerun itu, dan Lingering Crystal juga di banner rerun 4-star.", en: "Added: Rainfall & Blossoms gets a rerun in version 3.1. Corrected: Epiphany Crystals also work on that rerun banner, and Lingering Crystals also work on 4-star rerun banners." },
+  ],
   // Gambar utama dari App Store (21 Des 2026).
   gambarAtas: { src: "/assets/catatan/nikki-atas.webp", besar: "/assets/catatan/nikki-atas-1200.webp", lebar: 768, tinggi: 353 },
   gambarMilik: "Infold",
   ringkas: {
-    id: "Infinity Nikki adalah game open-world berdandan dari Infold Games untuk Android, iOS, PC, Mac, dan PS5. Delapan kode dari pengumuman ulang tahun Nikki dan versi 3.0 berakhir bersamaan pada 31 Desember jam 22.59 WIB. Kalau ditukar semuanya, totalnya 1.698 Diamonds.",
-    en: "Infinity Nikki is an open-world dress-up game by Infold Games for Android, iOS, PC, Mac and PS5. Eight codes announced around Nikki's birthday and version 3.0 all end on 31 December at 15:59 UTC. Redeeming all of them gives 1,698 Diamonds in total.",
+    id: "Infinity Nikki adalah game open-world berdandan dari Infold Games untuk Android, iOS, PC, Mac, dan PS5. Versi 3.1, The Music Within, rilis 5 Januari 2027 (UTC-7) dengan outfit 5-star baru Nighttime Encore. Delapan kode dari ulang tahun Nikki dan versi 3.0 sudah berakhir 31 Desember, tapi masih ada kode lain yang aktif.",
+    en: "Infinity Nikki is an open-world dress-up game by Infold Games for Android, iOS, PC, Mac and PS5. Version 3.1, The Music Within, launches on 5 January 2027 (UTC-7) with the new 5-star outfit Nighttime Encore. The eight codes from Nikki's birthday and version 3.0 ended on 31 December, but other codes are still active.",
   },
   mendatang: [
     {
-      sampai: "2026-12-26T10:59:00Z",
-      id: ["Super Escalation", "Materi di Realm of Escalation jadi dua kali lipat, paling banyak untuk 120 Vital Energy per hari. Berakhir 26 Desember jam 03.59 waktu server."],
-      en: ["Super Escalation", "Materials in the Realm of Escalation are doubled, for up to 120 Vital Energy a day. It ends on 26 December at 03:59 server time."],
-    },
-    {
       sampai: "2027-01-05T19:49:00Z",
-      id: ["Dreamwoven New Year", "Event tahun baru mulai 28 Desember jam 03.00 WIB. Hadiah Diamonds-nya baru bisa diklaim setelah jam 00.00 waktu server tanggal 1 Januari."],
-      en: ["Dreamwoven New Year", "The New Year event starts on 27 December at 20:00 UTC. Its Diamonds can be claimed after 00:00 server time on 1 January."],
+      id: ["Dreamwoven New Year", "Event tahun baru ini berakhir 6 Januari jam 02.49 WIB. Hadiah Diamonds-nya sudah bisa diklaim sejak jam 00.00 waktu server tanggal 1 Januari."],
+      en: ["Dreamwoven New Year", "This New Year event ends on 5 January at 19:49 UTC. Its Diamonds have been claimable since 00:00 server time on 1 January."],
     },
     {
       sampai: "2027-01-05T19:49:00Z",
       id: ["Versi 3.0 berakhir", "Semua banner versi 3.0, rerun Echoed Dreams, dan Alison's Travel Shop ditutup 6 Januari 2027 jam 02.49 WIB."],
       en: ["Version 3.0 ends", "Every 3.0 banner, the Echoed Dreams rerun and Alison's Travel Shop close on 5 January 2027 at 19:49 UTC."],
+    },
+    {
+      sampai: "2027-01-06T06:59:00Z",
+      id: ["Versi 3.1, The Music Within, rilis 5 Januari (UTC-7)", "Limited-Time Resonance Ride the Rhythm membawa outfit 5-star Nighttime Encore. Semua piece-nya kecuali makeup bisa berganti detail antara Starlight Form dan Nightshadow Form. Event-nya antara lain Setting the Record Straight, A Page of Wonders, dan Day & Night Rogue Mission. Ride the Rhythm selesai 28 Januari jam 02.49 WIB."],
+      en: ["Version 3.1, The Music Within, launches on 5 January (UTC-7)", "The Limited-Time Resonance Ride the Rhythm brings the 5-star outfit Nighttime Encore. All of its pieces except makeup can switch details between Starlight Form and Nightshadow Form. Events include Setting the Record Straight, A Page of Wonders and Day & Night Rogue Mission. Ride the Rhythm ends on 27 January at 19:49 UTC."],
+    },
+    {
+      sampai: "2027-01-19T01:59:00Z",
+      id: ["Rerun Rainfall & Blossoms sampai 19 Januari, 08.59 WIB", "Lewat Resonance Blossom on the Breeze, mulai sesudah update versi 3.1 pada 5 Januari (UTC-7). Outfit 4-star Grains of Yesterday juga ada di sana. Dua outfit 4-star lain, Starry Nocturne dan Formless Truth, rerun di jadwal yang sama lewat Starbound Road dan Unshrouded Splendor. Hitungan Resonance lamamu dilanjutkan."],
+      en: ["Rainfall & Blossoms rerun until 19 January, 01:59 UTC", "In the Resonance Blossom on the Breeze, starting after the version 3.1 update on 5 January (UTC-7). The 4-star outfit Grains of Yesterday is there too. Two other 4-star outfits, Starry Nocturne and Formless Truth, rerun on the same schedule in Starbound Road and Unshrouded Splendor. Your earlier Resonance count carries over."],
     },
   ],
   ejaan: [
@@ -67,8 +75,8 @@ export default {
     {
       judul: { id: "Outfit 5-star yang sudah pernah rerun", en: "5-star outfits that have had a rerun" },
       ket: {
-        id: "Sampai versi 3.0 ada 11 outfit yang kembali, masing-masing sekali, dan selalu di paruh kedua versi. Sejak 2026 jaraknya sekitar 12 sampai 20 bulan dari debutnya.",
-        en: "Up to version 3.0, 11 outfits have returned, once each and always in the second half of a version. Since 2026 the gap has been about 12 to 20 months after the debut.",
+        id: "Sampai versi 3.0 ada 11 outfit yang kembali, masing-masing sekali, dan selalu di paruh kedua versi. Sejak 2026 jaraknya sekitar 12 sampai 20 bulan dari debutnya. Di versi 3.1, rerun-nya mulai bersama versi itu.",
+        en: "Up to version 3.0, 11 outfits have returned, once each and always in the second half of a version. Since 2026 the gap has been about 12 to 20 months after the debut. In version 3.1 the rerun starts with the version itself.",
       },
       baris: [
         { nama: "Echoed Dreams", id: "Debut 1.9, rerun 3.0 (masih berjalan). Ability: Dance of Verses.", en: "Debut 1.9, rerun 3.0 (running now). Ability: Dance of Verses." },
@@ -87,15 +95,15 @@ export default {
     {
       judul: { id: "Outfit 5-star yang belum pernah rerun", en: "5-star outfits with no rerun yet" },
       ket: {
-        id: "Ada 22 outfit dari versi sebelum 3.0 yang belum kembali. Urut dari yang paling lama menunggu. Developer belum mengumumkan jadwal rerun berikutnya.",
-        en: "22 outfits from versions before 3.0 have not returned. Listed from the longest wait. The developer has not announced the next rerun.",
+        id: "Ada 22 outfit dari versi sebelum 3.0 yang belum kembali. Urut dari yang paling lama menunggu. Yang kembali berikutnya Rainfall & Blossoms, mulai versi 3.1.",
+        en: "22 outfits from versions before 3.0 have not returned. Listed from the longest wait. The next to return is Rainfall & Blossoms, from version 3.1.",
       },
       baris: [
         { nama: "Crimson Feather", id: "Versi 1.5, April 2025. Default: Winged Hover.", en: "Version 1.5, April 2025. Default: Winged Hover." },
         { nama: "Snowy Ballad", id: "Versi 1.5, April 2025. Default: Water Walking.", en: "Version 1.5, April 2025. Default: Water Walking." },
         { nama: "Tide of Tears", id: "Versi 1.7, Juli 2025. Tidal Lament: World Rhythms.", en: "Version 1.7, July 2025. Tidal Lament: World Rhythms." },
         { nama: "Clouded Loong", id: "Versi 1.8, Juli 2025. Default: Roaming Loong.", en: "Version 1.8, July 2025. Default: Roaming Loong." },
-        { nama: "Rainfall & Blossoms", id: "Versi 1.10, September 2025. Floral Message: Floating.", en: "Version 1.10, September 2025. Floral Message: Floating." },
+        { nama: "Rainfall & Blossoms", id: "Versi 1.10, September 2025. Floral Message: Floating. Rerun di versi 3.1, mulai 5 Januari (UTC-7).", en: "Version 1.10, September 2025. Floral Message: Floating. Rerun in version 3.1, from 5 January (UTC-7)." },
         { nama: "Nameless, Selfless", id: "Versi 1.11, Oktober 2025. Candlelit Echoes.", en: "Version 1.11, October 2025. Candlelit Echoes." },
         { nama: "Born Flawless", id: "Versi 2.0, November 2025. Astral Tides: Archery.", en: "Version 2.0, November 2025. Astral Tides: Archery." },
         { nama: "Forest Ripple", id: "Versi 2.1, Januari 2026. Flourish Walk.", en: "Version 2.1, January 2026. Flourish Walk." },
@@ -124,8 +132,8 @@ export default {
         { nama: { id: "Hadiah 160 dan 230 kali", en: "160 and 230 attempts" }, id: "160 kali memberi dekorasi atau dance move khas banner itu. 230 kali memberi Ocean's Glowing Gift Box, isinya item Heartshine dan material Radiance atau Illusory Dance.", en: "160 attempts gives the banner's own decoration or dance move. 230 attempts gives Ocean's Glowing Gift Box with a Heartshine item and a Radiance or Illusory Dance material." },
         { nama: { id: "Hitungan saat rerun", en: "Counts during a rerun" }, id: "Jumlah Resonance dari banner pertamanya dilanjutkan, bukan mulai dari nol. Jadi hadiah 160 kali bisa langsung diklaim kalau dulu sudah tercapai.", en: "The number of attempts from the first banner carries over instead of starting at zero. If you already reached 160 back then, you can claim that reward right away." },
         { nama: "Star Crown", id: "Jenis baru di 3.0. Where Stars Shine Again memberi satu piece tambahan di 50, 110, 200, dan 240 kali. Lewat Ocean's Blessing kamu memilih satu piece yang pasti keluar di 5 perolehan Star Crown pertama.", en: "A new type in 3.0. Where Stars Shine Again gives one extra piece at 50, 110, 200 and 240 attempts. With Ocean's Blessing you pick one piece that you will get for the first 5 Star Crown drops." },
-        { nama: "Epiphany Crystal", id: "Hanya bisa dipakai di banner 4-star terbatas. Yang belum terpakai tidak hangus.", en: "Can only be used on limited 4-star banners. Unused ones do not expire." },
-        { nama: "Lingering Crystal", id: "Ada sejak 16 Desember 2026, hanya untuk banner rerun 5-star dan Star Crown.", en: "Available since 16 December 2026, only for 5-star and Star Crown rerun banners." },
+        { nama: "Epiphany Crystal", id: "Untuk banner 4-star terbatas. Di versi 3.1 juga bisa dipakai di banner rerun Blossom on the Breeze. Yang belum terpakai tidak hangus.", en: "For limited 4-star banners. In version 3.1 they also work on the Blossom on the Breeze rerun banner. Unused ones do not expire." },
+        { nama: "Lingering Crystal", id: "Ada sejak 16 Desember 2026, untuk banner rerun 5-star dan Star Crown. Di versi 3.1 juga bisa dipakai di banner rerun 4-star Starbound Road dan Unshrouded Splendor.", en: "Available since 16 December 2026, for 5-star and Star Crown rerun banners. In version 3.1 they also work on the 4-star rerun banners Starbound Road and Unshrouded Splendor." },
         { nama: { id: "Jumlah piece", en: "Number of pieces" }, id: "Sesudah masukan pemain di versi 1.5, developer berjanji satu outfit 5-star tidak akan punya lebih dari 11 piece.", en: "After player feedback in version 1.5, the developer promised that a 5-star outfit will never have more than 11 pieces." },
       ],
     },
@@ -249,8 +257,8 @@ export default {
     },
     {
       soal: "kode",
-      id: ["Dua kode berlaku sampai 2027", "MOMOWISHESNIKKILISTENS berakhir 24 Juli 2027 dan EYESONTHEGOLDENFEAST berakhir 9 Agustus 2027. Hadiah EYESONTHEGOLDENFEAST adalah headwear Flavorful Moments, bukan Diamonds."],
-      en: ["Two codes last until 2027", "MOMOWISHESNIKKILISTENS ends on 24 July 2027 and EYESONTHEGOLDENFEAST on 9 August 2027. EYESONTHEGOLDENFEAST gives the headwear Flavorful Moments, not Diamonds."],
+      id: ["Dua kode berlaku sampai pertengahan 2027", "MOMOWISHESNIKKILISTENS berakhir 24 Juli 2027 dan EYESONTHEGOLDENFEAST berakhir 9 Agustus 2027. Hadiah EYESONTHEGOLDENFEAST adalah headwear Flavorful Moments, bukan Diamonds."],
+      en: ["Two codes last until mid-2027", "MOMOWISHESNIKKILISTENS ends on 24 July 2027 and EYESONTHEGOLDENFEAST on 9 August 2027. EYESONTHEGOLDENFEAST gives the headwear Flavorful Moments, not Diamonds."],
     },
     {
       soal: "update",

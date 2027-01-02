@@ -1,4 +1,146 @@
 {
  "v": 1,
- "game": {}
+ "game": {
+  "roblox:tukang-parkir-simulator": {
+   "nama": "Tukang Parkir Simulator",
+   "slug": "tukang-parkir-simulator",
+   "pemain": 485,
+   "jenis": "baru",
+   "sejak": "2027-01-01T17:28:43.176Z",
+   "kode": [
+    {
+     "code": "2099",
+     "reward": null,
+     "baru": true,
+     "resmi": true,
+     "s": "4258bc9aed",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "code": "2099",
+     "reward": "",
+     "firstSeenAt": "2027-01-01T17:23:13.031Z",
+     "resmi": true,
+     "date": "2027-01-01T17:23:13.031Z"
+    }
+   ]
+  },
+  "roblox:get-a-grip": {
+   "nama": "Get A Grip",
+   "slug": "get-a-grip",
+   "pemain": 352,
+   "jenis": "baru",
+   "sejak": "2027-01-02T05:09:33.693Z",
+   "kode": [
+    {
+     "code": "NEWYEAR",
+     "reward": "2,500 Cash + 8 PU rounds + 5 firework rockets",
+     "baru": true,
+     "resmi": true,
+     "s": "cadf929069",
+     "putusan": "ok"
+    },
+    {
+     "code": "APARTMENTS",
+     "reward": "1,000 Cash",
+     "baru": true,
+     "resmi": true,
+     "s": "e1cf91849c",
+     "putusan": "ok"
+    },
+    {
+     "code": "CHRISTMAS",
+     "reward": "1,000 Cash",
+     "resmi": true,
+     "s": "47abd8ea88",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "code": "APARTMENTS",
+     "reward": "1,000 Cash",
+     "sejak": "2027-01-01T17:11:30.335Z",
+     "resmi": true,
+     "date": "2027-01-01T17:11:30.335Z"
+    },
+    {
+     "code": "NEWYEAR",
+     "reward": "2,500 Cash + 8 PU rounds + 5 firework rockets",
+     "sejak": "2027-01-02T04:58:35.636Z",
+     "resmi": true,
+     "date": "2027-01-02T04:58:35.636Z"
+    }
+   ]
+  },
+  "roblox:survive-dr-doom": {
+   "nama": "Survive Dr Doom",
+   "slug": "survive-dr-doom",
+   "pemain": 1814,
+   "jenis": "baru",
+   "sejak": "2027-01-02T08:28:27.949Z",
+   "kode": [
+    {
+     "code": "21KLIKES",
+     "reward": "3 Lucky Spins",
+     "baru": true,
+     "resmi": true,
+     "s": "0c51dd8fe3",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "Survive Dr. Doom #codes",
+        "waktu": "2027-01-02T08:20:00.581Z",
+        "url": "https://discord.com/channels/1579728667465224235/1579749191628882000/1588834234347425926",
+        "teks": "<@&1579747315252592731> 🎉 We hit **21,000 likes**! New code: **`21KLIKES`** — 3 Lucky Spins\n🔑 ACTIVE CODES\n**`ODINBROTHERS`** — $5,000 Cash • 2 Lucky Spins • 10 Class Spins • 1 Daily Spin\n*ends <t:1798916400:R>*\n\n**`UPDATE6-15MIN`** — $5,000 Cash • 3 Lucky Spins • 15 Class Spins • 2 Daily Spins\n*stay 15 min in one server, ends <t…"
+       }
+      ]
+     }
+    },
+    {
+     "code": "20KLIKES",
+     "reward": "3 Lucky Spins",
+     "baru": true,
+     "resmi": true,
+     "s": "f8a7e82e12",
+     "putusan": "ok"
+    },
+    {
+     "code": "ODINBROTHERS",
+     "reward": "$5,000 Cash + 2 Lucky Spins + 10 Class Spins + 1 Daily Spin",
+     "endsAt": "2027-01-02T19:00:00.000Z",
+     "resmi": true,
+     "s": "ccd3b56193",
+     "putusan": "ok"
+    },
+    {
+     "code": "UPDATE6-15MIN",
+     "reward": "$5,000 Cash + 3 Lucky Spins + 15 Class Spins + 2 Daily Spins",
+     "endsAt": "2027-01-02T19:00:00.000Z",
+     "resmi": true,
+     "s": "71b8926dc9",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "code": "21KLIKES",
+     "reward": "3 Lucky Spins",
+     "sejak": "2027-01-02T08:20:00.581Z",
+     "resmi": true,
+     "date": "2027-01-02T08:20:00.581Z"
+    },
+    {
+     "code": "20KLIKES",
+     "reward": "3 Lucky Spins",
+     "sejak": "2027-01-02T08:20:00.581Z",
+     "resmi": true,
+     "date": "2027-01-02T08:20:00.581Z"
+    }
+   ]
+  }
+ }
 }

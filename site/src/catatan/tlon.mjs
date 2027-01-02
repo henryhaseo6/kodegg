@@ -19,13 +19,13 @@ export default {
       en: "Which features open at which level, how the classes differ, and which Flower Fairies are in the Link Pools.",
     },
   },
-  diperbarui: "2026-12-28T05:23:00Z",
+  diperbarui: "2026-12-31T10:24:00Z",
   // Gambar utama dari App Store (21 Des 2026).
   gambarAtas: { src: "/assets/catatan/tlon-atas.webp", besar: "/assets/catatan/tlon-atas-1200.webp", lebar: 768, tinggi: 355 },
   gambarMilik: "ArkGames",
   ringkas: {
-    id: "The Legend of Neverland adalah MMORPG bergaya anime dari ArkGames, dengan Flower Fairy sebagai teman bertarung. Kodenya dibagikan developer di Discord resmi versi Global, paling sering saat hari raya, dan isinya biasanya dye, Sapphires, atau kartu link. Sejak September 2022 tercatat 107 kode resmi di halaman ini.",
-    en: "The Legend of Neverland is an anime-style MMORPG by ArkGames where Flower Fairies fight alongside you. The developer shares codes on the official Discord of the Global version, mostly around holidays, and they usually give dyes, Sapphires or link cards. This page has 107 official codes on record since September 2022.",
+    id: "The Legend of Neverland adalah MMORPG bergaya anime dari ArkGames, dengan Flower Fairy sebagai teman bertarung. Kodenya dibagikan developer di Discord resmi versi Global, paling sering saat hari raya, dan isinya biasanya dye, Sapphires, atau kartu link. Sejak September 2022 tercatat 108 kode resmi di halaman ini.",
+    en: "The Legend of Neverland is an anime-style MMORPG by ArkGames where Flower Fairies fight alongside you. The developer shares codes on the official Discord of the Global version, mostly around holidays, and they usually give dyes, Sapphires or link cards. This page has 108 official codes on record since September 2022.",
   },
   mendatang: [
     {
@@ -63,9 +63,9 @@ export default {
       en: ["Redeem the Christmas code before 31 December ends", "The four earlier Christmas codes were valid until 31 January, but XMAS2026 only lasts until 31 December 2026. GOBBLE26 from Thanksgiving runs out on the same day."],
     },
     {
-      sampai: "2027-01-02T00:00:00Z",
-      id: ["Kode Tahun Baru", "Sejak 2023 selalu ada kode baru pada 31 Desember atau 1 Januari. Keempat kode Tahun Baru sebelumnya berlaku sampai 31 Januari, tapi yang baru bisa lebih singkat, seperti kode Natal tahun ini."],
-      en: ["New Year code", "Every year since 2023 there has been a new code on 31 December or 1 January. The four earlier New Year codes were valid until 31 January, but the next one may be shorter, like this year's Christmas code."],
+      sampai: "2027-01-16T00:00:00Z",
+      id: ["Tukar kode Tahun Baru NY2027 sampai 15 Januari", "Kodenya keluar 31 Desember 2026. Keempat kode Tahun Baru sebelumnya berlaku sampai 31 Januari, tapi yang ini cuma sampai 15 Januari 2027."],
+      en: ["Redeem the New Year code NY2027 by 15 January", "It came out on 31 December 2026. The four earlier New Year codes were valid until 31 January, but this one only lasts until 15 January 2027."],
     },
     {
       sampai: "2026-12-28T02:00:00Z",
@@ -74,6 +74,7 @@ export default {
     },
   ],
   ejaan: [
+    { kode: "NY2027", id: "huruf besar semua, diikuti angka 2027", en: "all capitals, followed by the number 2027" },
     { kode: "XMAS2026", id: "huruf besar semua, diikuti angka 2026", en: "all capitals, followed by the number 2026" },
     { kode: "GOBBLE26", id: "huruf besar semua, diikuti angka 26", en: "all capitals, followed by the number 26" },
   ],
@@ -127,9 +128,9 @@ export default {
     {
       soal: "kode",
       judul: { id: "Kapan kode baru biasanya keluar", en: "When new codes usually come out" },
-      ket: { id: "Dari 107 pengumuman kode sejak September 2022. Ini pola tahun-tahun sebelumnya, bukan janji developer. Kode yang ditulis di sini sudah kedaluwarsa, kecuali yang ada di daftar aktif di atas.", en: "Based on 107 code announcements since September 2022. This is the pattern of past years, not a promise from the developer. The codes named here have expired, unless they are in the active list above." },
+      ket: { id: "Dari 108 pengumuman kode sejak September 2022. Ini pola tahun-tahun sebelumnya, bukan janji developer. Kode yang ditulis di sini sudah kedaluwarsa, kecuali yang ada di daftar aktif di atas.", en: "Based on 108 code announcements since September 2022. This is the pattern of past years, not a promise from the developer. The codes named here have expired, unless they are in the active list above." },
       baris: [
-        { nama: { id: "Tahun Baru", en: "New Year" }, id: "Setiap tahun, 31 Desember atau 1 Januari: Year2023, Hi2024, NY2025, HNY2026.", en: "Every year, on 31 December or 1 January: Year2023, Hi2024, NY2025, HNY2026." },
+        { nama: { id: "Tahun Baru", en: "New Year" }, id: "Setiap tahun, 31 Desember atau 1 Januari: Year2023, Hi2024, NY2025, HNY2026, NY2027.", en: "Every year, on 31 December or 1 January: Year2023, Hi2024, NY2025, HNY2026, NY2027." },
         { nama: "Valentine", id: "Setiap tahun, 14 Februari: Love2023, LOVE4U, VLTN2025, AMORE26.", en: "Every year, on 14 February: Love2023, LOVE4U, VLTN2025, AMORE26." },
         { nama: { id: "Hari Perempuan", en: "Women's Day" }, id: "Setiap tahun, 8 Maret: Holi2023, HEROINES, QUEENLY, SHE2026.", en: "Every year, on 8 March: Holi2023, HEROINES, QUEENLY, SHE2026." },
         { nama: { id: "Paskah", en: "Easter" }, id: "Setiap tahun, akhir Maret sampai April: EASTER23, Bunnies, EASTRAY, B1W1DYE.", en: "Every year, between late March and April: EASTER23, Bunnies, EASTRAY, B1W1DYE." },
@@ -268,8 +269,8 @@ export default {
   lain: [
     {
       soal: "kode",
-      id: ["Berapa lama kodenya berlaku", "Dari 91 kode yang masa berlakunya ditulis developer, 79 berakhir di akhir bulan, dan separuhnya bertahan lebih dari 30 hari. Kode kolaborasi lebih singkat: OVERLORD, OreRebe, dan bclover habis dalam 6 sampai 7 hari."],
-      en: ["How long codes last", "Of the 91 codes with an official end date, 79 ended at the end of a month, and half lasted more than 30 days. Collaboration codes are shorter: OVERLORD, OreRebe and bclover ran out within 6 to 7 days."],
+      id: ["Berapa lama kodenya berlaku", "Dari 92 kode yang masa berlakunya ditulis developer, 79 berakhir di akhir bulan, dan separuhnya bertahan lebih dari 30 hari. Kode kolaborasi lebih singkat: OVERLORD, OreRebe, dan bclover habis dalam 6 sampai 7 hari."],
+      en: ["How long codes last", "Of the 92 codes with an official end date, 79 ended at the end of a month, and half lasted more than 30 days. Collaboration codes are shorter: OVERLORD, OreRebe and bclover ran out within 6 to 7 days."],
     },
     {
       soal: "kode",

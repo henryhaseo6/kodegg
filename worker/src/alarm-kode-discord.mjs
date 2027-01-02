@@ -12,7 +12,7 @@
 // Satu issue per pengumuman, tak pernah dibuka ulang (penanda di body). Ditutup sendiri begitu semua
 // kodenya tercatat atau pengumumannya dimasukkan tangan (`rencanaTutup`).
 
-import { inti } from "./alarm-deskripsi.mjs";
+import { inti, tautanGame } from "./alarm-deskripsi.mjs";
 import { bukanKode, kataUmum } from "./discord-kode.mjs";
 import { cocokDikenal } from "./discord-ocr.mjs";
 import { tanpaIsi } from "./kotak-masuk.mjs";
@@ -91,16 +91,19 @@ export function perluCek(pesan, now = Date.now(), dikenal = null, tangan = null,
 }
 
 /** Judul & isi issue untuk satu pengumuman. */
-export function isiIssue({ p, alasan }, { mention = null, runUrl = null, teks = null } = {}) {
+export function isiIssue({ p, alasan }, { mention = null, runUrl = null, teks = null, roblox = null } = {}) {
   const nama = p.server ?? p.channelAsal ?? p.game ?? "Discord";
   const kanal = p.channelAsal?.includes("#") ? `#${p.channelAsal.split("#").at(-1)}` : "";
   const lolos = (p.kode ?? []).map((k) => `\`${k.code}\`${k.game && k.game !== p.game ? ` (${k.game})` : ""}`);
+  const tautan = p.game && roblox?.games?.[p.game] ? tautanGame(p.game, { roblox }) : null;
   const baris = [
     penanda(p.id),
     "Bot belum bisa membaca kode dari pengumuman resmi ini dengan yakin — tolong cek manual.",
     "",
     `**Pengumuman:** ${p.url ?? (p.masuk ? "tempelan di #kotak-masuk" : "(tautan tak ada)")}`,
     `**Server:** ${nama}${kanal && !nama.includes(kanal) ? ` ${kanal}` : ""} · game KodeGG: \`${p.game ?? "?"}\``,
+    ...(tautan?.roblox ? [`**Gamenya di Roblox:** ${tautan.roblox}`] : []),
+    ...(tautan?.halaman ? [`**Halaman di KodeGG:** ${tautan.halaman}`] : []),
     `**Terbit:** ${p.waktu ?? "?"} (UTC)`,
     `**Kode yang sudah lolos:** ${lolos.length ? lolos.join(", ") : "belum ada"}`,
     "",
@@ -140,7 +143,9 @@ export function rencanaCekKode(pesan, issues, { now = Date.now(), maks = 5, dike
  * kode apa yang terlewat. Issue yang dibuka lagi oleh orang tak ditutup bot. Murni.
  * @returns {{ nomor: number, komentar: string }[]}
  */
-export function rencanaTutup(issues, { dikenal = null, tangan = null, aktif = null } = {}) {
+export function rencanaTutup(issues, { dikenal = null, tangan = null, aktif = null, pesan = null } = {}) {
+  // Pengumuman yang gamenya sudah diketahui (dibalas pemilik situs di #kotak-masuk, atau servernya didaftarkan) dan tak ada lagi yang ditahan.
+  const jelas = new Map((pesan ?? []).filter((p) => p.game && !p.ragu?.length).map((p) => [String(p.id), p]));
   const hasil = [];
   for (const i of issues ?? []) {
     if (i.state !== "open" || i.state_reason === "reopened") continue;
@@ -156,9 +161,10 @@ export function rencanaTutup(issues, { dikenal = null, tangan = null, aktif = nu
     const ambil = (re) => re.exec(body)?.[1] ?? null;
     const game = ambil(/game KodeGG: `([^`]+)`/);
     const cat = catatanPesan({ game, url: ambil(/^\*\*Pengumuman:\*\* (\S+)/m), waktu: ambil(/^\*\*Terbit:\*\* (\S+)/m) }, { dikenal, tangan });
-    const disebut = [];
+    const disebut = [], kini = jelas.get(ambil(/<!-- kodegg-cek-kode:([^ ]+) -->/));
     const beres = alasan.every((a) => {
       const satu = /^- kode `([^`]+)` — (.*)$/.exec(a), banyak = /^- kandidat kode baru (.+) terlihat, tapi/.exec(a);
+      if (kini?.kode?.length && a.startsWith("- gamenya belum jelas:")) { disebut.push(...kini.kode.map((k) => k.code)); return true; }
       if (!satu && !banyak) return cat.tangan;
       // "tercatat MATI … ditulis lagi": ada di arsip justru masalahnya, jadi harus aktif lagi atau dimasukkan tangan.
       const milik = satu ? [satu[1]] : [...banyak[1].matchAll(/`([^`]+)`/g)].map((x) => x[1]), mati = /^tercatat MATI/.test(satu?.[2] ?? "");

@@ -45,7 +45,7 @@ export default {
   },
   gambarMilik: "bird game okey",
   gambarAsal: t("dari halaman resminya di Roblox", "comes from its official Roblox page"),
-  diperbarui: "2026-12-28T16:39:00Z",
+  diperbarui: "2027-01-01T04:20:00Z",
   revisi: [
     { waktu: "2026-12-28T16:39:00Z", di: ["powers"], id: "Ditambah: semua power terbang bisa membawa anggota crew, dan Spider bisa berayun ke pemain yang terbang atau menghentikan kereta di level maksimal.", en: "Added: every flying power can carry crewmates, and Spider can swing onto flying players or stop trains at max level." },
     { waktu: "2026-12-28T16:39:00Z", di: ["missions"], id: "Ditambah: Spider level maksimal bisa menghentikan kereta Vigil Express.", en: "Added: a max level Spider can stop the Vigil Express train." },
@@ -56,9 +56,14 @@ export default {
   ),
   mendatang: [
     {
-      sampai: "2027-01-02T16:05:00Z",
-      id: ["Update berikutnya dijadwalkan 2 Januari", "Kata developer isinya bukan cuma satu power baru. Ada juga sesuatu yang pada dasarnya mirip power."],
-      en: ["The next update is planned for 2 January", "The developer says it is more than one new power. It also brings something that is basically like a power."],
+      sampai: "2027-01-04T08:00:00Z",
+      id: ["Update berikutnya kemungkinan 2 atau 3 Januari", "Halaman event resminya di Roblox memasang 2 Januari pukul 23.05 WIB, tapi developer menulis update-nya seharusnya keluar Sabtu atau Minggu dan akan memberi kabar lagi. Isinya bukan cuma satu power baru. Ada juga sesuatu yang pada dasarnya mirip power."],
+      en: ["The next update is expected on 2 or 3 January", "The official Roblox event page lists 2 January at 16:05 UTC, but the developer wrote that it should be out on Saturday or Sunday and will confirm later. It is more than one new power. It also brings something that is basically like a power."],
+    },
+    {
+      sampai: "2027-01-10T00:00:00Z",
+      id: ["Event Natal dan map musim dingin segera berakhir", "Keduanya selesai beberapa hari sesudah update berikutnya. Ambil dulu barang Natal yang kamu perlukan. Tanggal pastinya belum disebut."],
+      en: ["The Christmas event and winter map end soon", "Both end a few days after the next update. Get the Christmas items you need before then. There is no exact date yet."],
     },
     {
       sampai: "2027-02-01T00:00:00Z",
@@ -286,8 +291,8 @@ export default {
     },
     {
       soal: "kode",
-      id: ["Kapan kode berikutnya keluar?", "Saat gamenya mencapai 15.000 like, menurut deskripsi resminya di Roblox. Kode juga sering datang bersama update besar, seperti CHRISTMAS dan BOMBSITE."],
-      en: ["When is the next code?", "When the game reaches 15,000 likes, according to its official Roblox description. Codes also tend to arrive with big updates, like CHRISTMAS and BOMBSITE."],
+      id: ["Kapan kode berikutnya keluar?", "Saat gamenya mencapai 25.000 like, menurut deskripsi resminya di Roblox. Kode juga sering datang bersama update besar, seperti CHRISTMAS dan BOMBSITE."],
+      en: ["When is the next code?", "When the game reaches 25,000 likes, according to its official Roblox description. Codes also tend to arrive with big updates, like CHRISTMAS and BOMBSITE."],
     },
     {
       id: ["Apa saja yang bisa di-trade?", "Hampir semuanya sejak 19 Desember: outfit, mask, snowmobile, barang event, serum, token, dan crate. Yang tetap tidak bisa adalah barang dari kode. Gamepass juga bisa. Menurut pemain, kirim dulu gamepass itu sebagai gift ke dirimu sendiri, lalu masukkan ke trade."],
@@ -378,8 +383,8 @@ export default {
         en: ["Powers: Bomb Site (legendary, from Serum V and V-1) and Storm (an epic on Telekinesis' tier)", "V-1: 30% Homelander (the Patriot), 40% Soldier Boy, 30% Bomb Site", "Serum V: a legendary pity at 50 rolls", "Prestige: ranks, skins, badges I to V, and affinity rolls", "Genetics lab: Upheaval for Telekinesis and Uproot for Homelander", "Cybernetics: sandevistan, gorilla arms and a speedster heart, with cheaper repairs", "Heists: Vigil Express and Raid Sub-Level 4", "Wanted: up to 6 stars, with SWAT, roadblocks and the option to pay cops off", "Abilities: A-Train's ground drag and Jumper's teleporting M1s, both at mastery 3", "Dying: a 3-minute grace after a player kills you", "Performance: FPS, memory and loading were optimized, and many console problems were fixed"],
       } },
     { waktu: "2026-12-21T22:55:00Z", kode: ["7000LIKES"],
-      id: ["Kode 7.000 like", "Target berikutnya 15.000 like."],
-      en: ["Code for 7,000 likes", "The next goal is 15,000 likes."] },
+      id: ["Kode 7.000 like", "Target sesudahnya dipasang di 15.000 like."],
+      en: ["Code for 7,000 likes", "The goal after it was set at 15,000 likes."] },
     { waktu: "2026-12-20T18:08:00Z", kode: ["ROKA"],
       id: ["Homelander diperkuat", "Developer tidak ingin dia kalah dari Soldier Boy, yang diperkuat beberapa jam sebelumnya."],
       en: ["Homelander buffed", "The developer did not want him below Soldier Boy, who was buffed a few hours earlier."],

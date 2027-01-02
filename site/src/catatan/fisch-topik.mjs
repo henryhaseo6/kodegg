@@ -1,24 +1,29 @@
-// Halaman topik Fisch: Merrylight Meadow, Rod of the Nevermoor, rod quest lain, enchant & relic, serta uang & level.
-// Bahan: pengumuman resmi di Discord (sampai 26 Des 2026), jawaban pemain di channel #fisch Discord resminya (sampai 28 Des 2026), dan
-// angka rod, ikan, serta relic dari wiki resminya (fischipedia.org, dibaca 28 Des 2026). Isi wiki berlisensi CC BY-NC-SA: yang dipakai
+// Halaman topik Fisch: New Year Nessie (isinya di fisch-nessie.mjs), Merrylight Meadow, Rod of the Nevermoor, rod quest lain, enchant & relic, serta uang & level.
+// Bahan: pengumuman resmi di Discord (sampai 26 Des 2026), jawaban pemain di channel #fisch Discord resminya (sampai 2 Jan 2027), dan
+// angka rod, ikan, serta relic dari wiki resminya (fischipedia.org, dibaca 28 Des 2026, ikan Meadow 2 Jan 2027). Isi wiki berlisensi CC BY-NC-SA: yang dipakai
 // cuma faktanya, ditulis ulang dan ditaut, tanpa menyalin teks, tabel, atau gambarnya. Syarat quest Yorick dan Sno, letak Lantern Piece,
 // dan daftar ikan Meadow tidak ada di sana; semuanya dicocokkan di dua sampai tiga panduan lain dan jawaban pemain.
 // Saran pemain ditulis sebagai saran, dan yang bertentangan ditulis dua-duanya. Peluang yang tidak diumumkan tidak dikira-kira.
 // Sengaja tidak ditulis: cara memakai bug (misalnya melewati beban Yorick dengan keluar-masuk server) dan harga Robux.
 // Tak ada yang diuji di dalam game.
+import { IKON_NESSIE, UKURAN_NESSIE, nessie } from "./fisch-nessie.mjs";
+
 const n = (id, en) => ({ id, en });
 const G = "/assets/catatan/fisch";
 const UKURAN = {
   "rod-black-fairy": [420, 747], "rod-divinity": [230, 436], "rod-nevermoor": [240, 432], "rod-halibut": [242, 436], "rod-lullaby": [340, 590],
   "sub-zero": [960, 263], "sub-zero-crested": [960, 213], firefly: [209, 218], relics: [275, 68],
+  "twinkling-shark": [415, 725], "lampu-meadow": [990, 300],
+  "yorick-greed": [1080, 180], "nevermoor-mutasi": [659, 408], "nevermoor-orkestra": [575, 488],
 };
 // Gambar event resmi yang juga dipakai di halaman Update.
 const RESMI = { everturn: 1, olympus: 1, mariana: 1, companions: 1, aquarium: 1, drylands: 1 };
-export const g = (nama, id, en) => {
+export const g = (nama, id, en, penuh) => {
   const [lebar, tinggi] = RESMI[nama] ? [768, 432] : UKURAN[nama];
-  return { src: `${G}/${nama}.webp`, lebar, tinggi, id, en, ...(lebar > 768 ? { penuh: true } : {}) };
+  return { src: `${G}/${nama}.webp`, lebar, tinggi, id, en, ...(penuh || lebar > 768 ? { penuh: penuh ?? true } : {}) };
 };
-export const gambarTopik = [...Object.keys(UKURAN), ...Object.keys(RESMI)];
+export const gambarTopik = [...Object.keys(UKURAN), ...Object.keys(RESMI), ...Object.keys(UKURAN_NESSIE)];
+export const ikonTopik = IKON_NESSIE;
 const halaman = (slug, nama, bagian, kelas) => ({
   ...bagian, soal: "kelas",
   kelas: { slug, nama, gambar: `${G}/kartu-${slug}.webp`, ...kelas, utama: { src: `${G}/atas-${slug}.webp`, lebar: 768, tinggi: 432, ...kelas.utama } },
@@ -26,9 +31,10 @@ const halaman = (slug, nama, bagian, kelas) => ({
 
 const meadow = {
   judul: n("Dari lentera sampai Yuletide Relic", "From the lantern to the Yuletide Relic"),
+  selesai: "2027-01-09T17:00:00Z",
   ket: n(
-    "Aturan event dari pengumuman resmi 24 Desember 2026. Kondisi dan berat ikan dari wiki resmi Fisch. Letak pecahan dan daftar ikan dicocokkan dengan panduan pemain, sampai 28 Desember 2026.",
-    "Event rules come from the official 24 December 2026 post. Fish conditions and weights come from the official Fisch wiki. Piece spots and the fish list were checked against player guides, up to 28 December 2026.",
+    "Aturan event dari pengumuman resmi 24 Desember 2026. Kondisi, berat, dan peluang ikan dari wiki resmi Fisch. Letak pecahan dan daftar ikan dicocokkan dengan panduan pemain, sampai 2 Januari 2027.",
+    "Event rules come from the official 24 December 2026 post. Fish conditions, weights and odds come from the official Fisch wiki. Piece spots and the fish list were checked against player guides, up to 2 January 2027.",
   ),
   baris: [
     { nama: n("Sebelum mulai", "Before you start"),
@@ -61,20 +67,22 @@ const meadow = {
       } },
     { nama: n("Selalu gelap, tapi jamnya tetap jalan", "Always dark, but the clock still runs"),
       id: "Langit di Meadow tidak pernah terang, tetapi siang dan malam di game tetap berganti. Lihat ikon matahari atau bulan sebelum memilih ikan. Twinkling Shark lebih suka siang, sedangkan Merrylight Whale lebih suka malam.",
-      en: "The sky over the Meadow never brightens, but the game's day and night still change. Check the sun or moon icon before you pick a target. The Twinkling Shark prefers day, while the Merrylight Whale prefers night." },
+      en: "The sky over the Meadow never brightens, but the game's day and night still change. Check the sun or moon icon before you pick a target. The Twinkling Shark prefers day, while the Merrylight Whale prefers night.",
+      foto: [g("lampu-meadow", "Pohon berlampu di Merrylight Meadow", "Lit trees in Merrylight Meadow")] },
     { nama: "Merrylight Whale",
-      id: "Paling sering muncul di Ornament Pond. Kondisi terbaiknya Clear, malam, dan Northstar Bait. Beratnya biasanya 16.000 sampai 21.000 kg, dan progress saat menariknya turun 90%, jadi pertarungannya lama.",
-      en: "Most common in the Ornament Pond. It prefers Clear, night and Northstar Bait. It usually weighs 16,000 to 21,000 kg and cuts your progress speed by 90%, so the fight takes a while.",
+      id: "Paling sering muncul di Ornament Pond. Kondisi terbaiknya Clear, malam, dan Northstar Bait. Beratnya biasanya 16.000 sampai 21.000 kg dengan nilai jual rata-rata sekitar 35.000 C$. Progress saat menariknya turun 90%, jadi pertarungannya lama.",
+      en: "Most common in the Ornament Pond. It prefers Clear, night and Northstar Bait. It usually weighs 16,000 to 21,000 kg and sells for about C$35,000 on average. Your progress speed is cut by 90%, so the fight takes a while.",
       butir: {
         id: ["Rod Fischmas tidak wajib untuk ikan ini, kata dua pemain.", "Kehabisan Northstar Bait? Seorang pemain memakai Sapphire Krill.", "Jangan langsung dijual. Santa menerimanya untuk Yuletide Relic."],
         en: ["You don't need a Fischmas rod for it, two players say.", "Out of Northstar Bait? One player uses Sapphire Krill.", "Don't sell it right away. Santa takes it for a Yuletide Relic."],
       } },
     { nama: "Twinkling Shark",
-      id: "Ikan ini kadang menggantikan Northstar Shark di Meadow. Jadi yang kamu buru sebenarnya Northstar Shark, yang di sini muncul dua kali lebih sering. Memakai rod Fischmas apa pun menaikkan peluangnya, menurut pengumuman resmi.",
-      en: "This fish sometimes replaces a Northstar Shark in the Meadow. So you are really hunting Northstar Sharks, which show up twice as often here. Any Fischmas rod improves the odds, according to the official post.",
+      id: "Ikan ini kadang menggantikan Northstar Shark di Meadow. Jadi yang kamu buru sebenarnya Northstar Shark, yang di sini muncul dua kali lebih sering. Menurut wiki resminya, peluang pergantiannya 20%, atau 40% kalau kamu memakai rod Fischmas apa pun.",
+      foto: [g("twinkling-shark", "Kartu bestiary Twinkling Shark", "The Twinkling Shark bestiary card")],
+      en: "This fish sometimes replaces a Northstar Shark in the Meadow. So you are really hunting Northstar Sharks, which show up twice as often here. According to the official wiki, the chance of a swap is 20%, or 40% with any Fischmas rod.",
       butir: {
-        id: ["Kondisi terbaik: Clear, siang, Northstar Bait.", "Jangan pakai Cookie Caster: batasnya cuma 200 kg, sedangkan rata-rata Twinkling Shark 16.000 kg. Milk Rod dan Santa's Wishkeeper dari quest Santa tidak punya batas berat.", "Peluangnya tidak diumumkan. Satu pemain mengira 1 dari 5, pemain lain menangkap sekitar 30 Northstar Shark tanpa hasil.", "Bestiary atau quest Meadow lain tidak perlu selesai dulu, kata satu pemain."],
-        en: ["Best conditions: Clear, day, Northstar Bait.", "Skip the Cookie Caster: it only holds 200 kg, and the average Twinkling Shark is 16,000 kg. The Milk Rod and Santa's Wishkeeper from Santa's quests have no weight limit.", "The odds were never announced. One player thinks 1 in 5, another caught about 30 Northstar Sharks without one.", "You don't have to finish the Meadow bestiary or its other quests first, one player says."],
+        id: ["Kondisi terbaik: Clear, siang, Northstar Bait.", "Jangan pakai Cookie Caster: batasnya cuma 200 kg, sedangkan rata-rata Twinkling Shark 16.000 kg. Milk Rod dan Santa's Wishkeeper dari quest Santa tidak punya batas berat.", "Nilai jual rata-ratanya sekitar 56.000 C$, menurut wiki. Mutasi dan ukuran besar membuatnya jauh lebih mahal.", "Di mana memancingnya? Sebagian besar pemain yang menjawab menyarankan sungai. Seorang pemain bilang tempatnya tidak berpengaruh, dan belum ada yang mengukur bedanya.", "Hasil tiap pemain sangat berbeda, jadi jangan berkecil hati kalau beberapa Northstar Shark pertama tidak berubah.", "Bestiary atau quest Meadow lain tidak perlu selesai dulu, kata satu pemain."],
+        en: ["Best conditions: Clear, day, Northstar Bait.", "Skip the Cookie Caster: it only holds 200 kg, and the average Twinkling Shark is 16,000 kg. The Milk Rod and Santa's Wishkeeper from Santa's quests have no weight limit.", "Its average sale value is about C$56,000, according to the wiki. Mutations and a big size make it worth far more.", "Where to fish? Most players who answer recommend the river. One player says the spot doesn't matter, and nobody has measured the difference.", "Results vary a lot from player to player, so don't give up if the first few Northstar Sharks don't swap.", "You don't have to finish the Meadow bestiary or its other quests first, one player says."],
       } },
     { nama: "Fairylight Line",
       id: "Harganya 6.000 Peppermint di Lamplighter's Cottage. Rod ini punya 85% Lure Speed, 140% Luck, 0,1 Control, 20% Resilience, dan batas 50.000 kg. Peluang mutasi Merrylit (8x) 25%.",
@@ -84,11 +92,11 @@ const meadow = {
         en: ["Between 6 and 8 bulbs appear while you reel. One lights up every 1.25 seconds as long as the fish stays inside your bar.", "All bulbs lit: +25% progress and a better Merrylit chance.", "Its weight limit is enough for the Meadow's whale and sharks, but not for a hydra."],
       } },
     { nama: "Santa's Relic Exchange",
-      id: "Penukaran ini buka sejak 25 Desember dan jumlahnya tidak dibatasi. Menurut beberapa pemain, 1 Twinkling Shark atau 3 Merrylight Whale ditukar dengan 1 Yuletide Relic.",
-      en: "The exchange has been open since 25 December and has no limit. Several players say 1 Twinkling Shark or 3 Merrylight Whales get you 1 Yuletide Relic.",
+      id: "Penukaran ini buka sejak 25 Desember dan jumlahnya tidak dibatasi. Banyak pemain memastikan kursnya: 1 Twinkling Shark atau 3 Merrylight Whale untuk 1 Yuletide Relic.",
+      en: "The exchange has been open since 25 December and has no limit. Many players confirm the rate: 1 Twinkling Shark or 3 Merrylight Whales for 1 Yuletide Relic.",
       butir: {
-        id: ["Yuletide Relic tidak dijual dengan Peppermint, kata seorang pemain.", "Enchant yang menggandakan ikan membantu, saran dua pemain.", "Sebagai affix Keeperbound, Yuletide menambah 7% berat ikan, 5% Forced Progress Speed, dan 10% peluang mutasi Fischmas."],
-        en: ["The Yuletide Relic isn't sold for Peppermints, one player says.", "Enchants that duplicate fish help, two players advise.", "As a Keeperbound affix, Yuletide adds 7% fish weight, 5% Forced Progress Speed and a 10% chance for a Fischmas mutation."],
+        id: ["Hati-hati: Santa juga mengambil ikan yang sudah difavoritkan, kata seorang pemain. Simpan dulu yang tidak mau kamu tukar.", "Yuletide Relic tidak dijual dengan Peppermint, kata seorang pemain.", "Enchant yang menggandakan ikan membantu, saran dua pemain.", "Sebagai affix Keeperbound, Yuletide menambah 7% berat ikan, 5% Forced Progress Speed, dan 10% peluang mutasi Fischmas."],
+        en: ["Careful: Santa takes favorited fish as well, one player says. Put away the ones you don't want to trade first.", "The Yuletide Relic isn't sold for Peppermints, one player says.", "Enchants that duplicate fish help, two players advise.", "As a Keeperbound affix, Yuletide adds 7% fish weight, 5% Forced Progress Speed and a 10% chance for a Fischmas mutation."],
       },
       foto: [g("relics", "Northstar dan Yuletide Relic di inventory", "Northstar and Yuletide Relics in an inventory")] },
     { nama: n("Dapat Peppermint lebih cepat", "Earning Peppermints faster"),
@@ -124,8 +132,8 @@ const meadow = {
 const nevermoor = {
   judul: n("Quest Yorick, langkah demi langkah", "Yorick's questline, step by step"),
   ket: n(
-    "Jawaban teka-teki dicocokkan di dua sampai tiga panduan pemain dan dengan jawaban di Discord resminya. Stat rod dari wiki resmi Fisch, sampai 28 Desember 2026.",
-    "Riddle answers were checked across two to three player guides and against answers on the official Discord. Rod stats come from the official Fisch wiki, up to 28 December 2026.",
+    "Jawaban teka-teki dicocokkan di dua sampai tiga panduan pemain dan dengan jawaban di Discord resminya, sampai 2 Januari 2027. Stat rod dari wiki resmi Fisch.",
+    "Riddle answers were checked across two to three player guides and against answers on the official Discord, up to 2 January 2027. Rod stats come from the official Fisch wiki.",
   ),
   baris: [
     { nama: n("Ringkasan questnya", "The questline at a glance"),
@@ -147,9 +155,10 @@ const nevermoor = {
       id: "Yorick ada di bagian belakang Frozen Furnace (GPS 20250, -41, 6895). Kalau ia bilang kamu belum terbukti menyukai lingkungan ini, bestiary-mu yang kurang. Lebih dari 10 orang menanyakan hal ini di chat.",
       en: "Yorick waits at the back of the Frozen Furnace (GPS 20250, -41, 6895). If he says you have not proven yourself to be fond of this environment, your bestiary is the problem. More than 10 people asked about this in chat.",
       butir: {
-        id: ["Selesaikan bestiary Northern Expedition 100%. Pemain dengan 98% masih ditolak.", "Dua pemain menyebut Boreal Pines juga harus 100%.", "Bawa paling banyak dua rod dengan enchant Greed. Tiga pemain menyebut batas ini, jadi hapus enchant dari sisanya.", "Pakai Inferno Gloves, Multi-Explorer Suit, tangki oksigen, dan rod hangat."],
-        en: ["Finish the Northern Expedition bestiary to 100%. A player at 98% was still turned down.", "Two players say Boreal Pines has to be at 100% too.", "Carry at most two rods with the Greed enchant. Three players mention this limit, so disenchant the rest.", "Wear the Inferno Gloves, the Multi-Explorer Suit and an oxygen tank, and use a warm rod."],
-      } },
+        id: ["Selesaikan bestiary Northern Expedition 100%. Pemain dengan 98% masih ditolak.", "Bestiary Boreal Pines juga harus 100%, kata beberapa pemain.", "Pesan \"Greed's roots traverse your body\" berarti rod dengan enchant Greed terlalu banyak. Bawa paling banyak dua, dan hapus enchant dari sisanya.", "Pakai Inferno Gloves, Multi-Explorer Suit, tangki oksigen, dan rod hangat."],
+        en: ["Finish the Northern Expedition bestiary to 100%. A player at 98% was still turned down.", "The Boreal Pines bestiary has to be at 100% too, several players say.", "The message \"Greed's roots traverse your body\" means you have too many rods with the Greed enchant. Carry at most two and disenchant the rest.", "Wear the Inferno Gloves, the Multi-Explorer Suit and an oxygen tank, and use a warm rod."],
+      },
+      foto: [g("yorick-greed", "Pesan Yorick kalau rod dengan enchant Greed terlalu banyak", "What Yorick says when you carry too many Greed rods")] },
     { nama: n("Rod yang dihitung hangat", "Rods that count as warm"),
       id: "Developer menambahkan rod di bawah ini pada 26 Desember. Magma Rod gratis dari Orc juga hangat menurut dua panduan, begitu pula rod dengan enchant Calor Vitae.",
       en: "The developers added the rods below on 26 December. Two guides also list the free Magma Rod from Orc as warm, and so is a rod with the Calor Vitae enchant.",
@@ -182,16 +191,18 @@ const nevermoor = {
       id: "Tangkap 10 Nevermoor Chunk, masing-masing dengan mutasi berbeda. Pecahkan es dengan Drill di Frozen Furnace, lalu pancing saat Rain, malam, dan Winter dengan Ice Flakes. Mutasi dan rod yang biasa dipakai:",
       en: "Catch 10 Nevermoor Chunks, each with a different mutation. Break the ice with the Drill in the Frozen Furnace, then fish in Rain, at night, in Winter with Ice Flakes. The mutations and the usual rods:",
       butir: {
-        id: ["Luminous: Luminous Rod. Tidal: Rod of the Forgotten Fang.", "Mourned: Tidemourner. Glacial: Frostbane Rod, tetapi peluangnya cuma 1% dan rodnya hanya dijual saat admin event Snowstorm atau Icestorm.", "Sacratus: Onirifalx. Luminescent: Luminescent Oath.", "Stormy: Wind Elemental Rod di mode Water. Abyssal: Abyssal Specter Rod atau Rod of the Depths.", "Atlantean: Trident Rod. Blue Moon: rod apa pun saat Blue Moon."],
-        en: ["Luminous: Luminous Rod. Tidal: Rod of the Forgotten Fang.", "Mourned: Tidemourner. Glacial: Frostbane Rod, though the chance is only 1% and it is only sold during the Snowstorm or Icestorm admin events.", "Sacratus: Onirifalx. Luminescent: Luminescent Oath.", "Stormy: Wind Elemental Rod in Water mode. Abyssal: Abyssal Specter Rod or Rod of the Depths.", "Atlantean: Trident Rod. Blue Moon: any rod during a Blue Moon."],
-      } },
+        id: ["Luminous: Luminous Rod. Tidal: Rod of the Forgotten Fang.", "Mourned: Tidemourner. Glacial: Cryolash dari Boreal Pines, 25% menurut pemain yang sudah menyelesaikan quest ini. Frostbane Rod cuma 1% dan hanya dijual saat admin event Snowstorm atau Icestorm.", "Sacratus: Onirifalx. Luminescent: Luminescent Oath.", "Stormy: Wind Elemental Rod di mode Water. Abyssal: Abyssal Specter Rod atau Rod of the Depths.", "Atlantean: Trident Rod. Blue Moon: rod apa pun saat Blue Moon."],
+        en: ["Luminous: Luminous Rod. Tidal: Rod of the Forgotten Fang.", "Mourned: Tidemourner. Glacial: the Cryolash from Boreal Pines, 25% according to a player who finished this quest. The Frostbane Rod only has 1% and is only sold during the Snowstorm or Icestorm admin events.", "Sacratus: Onirifalx. Luminescent: Luminescent Oath.", "Stormy: Wind Elemental Rod in Water mode. Abyssal: Abyssal Specter Rod or Rod of the Depths.", "Atlantean: Trident Rod. Blue Moon: any rod during a Blue Moon."],
+      },
+      foto: [g("nevermoor-mutasi", "Daftar mutasi di quest log", "The mutation list in the quest log", 480)] },
     { nama: "Orchestra of Icy Hierarchy",
-      id: "Sembilan teka-teki, masing-masing satu ikan dengan mutasi tertentu:",
-      en: "Nine riddles, each asking for one fish with a set mutation:",
+      id: "Sembilan teka-teki, masing-masing satu ikan dengan mutasi tertentu. Urutan jawaban ini sama dengan quest log di gambar:",
+      en: "Nine riddles, each asking for one fish with a set mutation. The answers follow the order of the quest log in the picture:",
       langkah: {
         id: ["Freezing Shroom yang Shiny atau Sparkling, dengan Celestial, Galaxy, atau Nova. Snowburrow, Snowcap Island.", "Purified Gloamfin Gar. Snowcap Island saat Blue Moon.", "Sea Raven dengan Decayed atau Husk. Crimson Cavern.", "Hollow Pike dengan mutasi es, misalnya Frozen. Hades' Underworld of Indefinite.", "Frostbite Iceberg Isopod. Challenger's Deep.", "Adumbral Shark dengan Magical, Sovereign, atau Empyrean. Enchanted Crevice.", "Celestial Koi dengan Blue Moon atau Moon-Kissed. Sunken Depths.", "Nova Frostwyrm. Boreal Pines, saat Frostwyrm Hunt.", "Abyssborn Monstrosity dengan Hades' Curse. Cursed Isle."],
         en: ["A Shiny or Sparkling Freezing Shroom with Celestial, Galaxy or Nova. Snowburrow, Snowcap Island.", "A Purified Gloamfin Gar. Snowcap Island during a Blue Moon.", "A Sea Raven with Decayed or Husk. Crimson Cavern.", "A Hollow Pike with an ice mutation, such as Frozen. Hades' Underworld of Indefinite.", "A Frostbite Iceberg Isopod. Challenger's Deep.", "An Adumbral Shark with Magical, Sovereign or Empyrean. Enchanted Crevice.", "A Celestial Koi with Blue Moon or Moon-Kissed. Sunken Depths.", "A Nova Frostwyrm. Boreal Pines, during a Frostwyrm Hunt.", "An Abyssborn Monstrosity with Hades' Curse. Cursed Isle."],
-      } },
+      },
+      foto: [g("nevermoor-orkestra", "Kesembilan teka-teki di quest log", "All nine riddles in the quest log", 560)] },
     { nama: n("Mutasi yang paling merepotkan", "The awkward mutations"),
       id: "Beberapa mutasi di daftar itu jauh lebih mudah dengan alat yang tepat. Angka peluangnya dari satu panduan pemain.",
       en: "Some mutations on that list are much easier with the right tool. The percentages come from one player guide.",
@@ -210,18 +221,18 @@ const nevermoor = {
       id: "Selama Fischmas 3, Jollyfrost Hydra bisa muncul menggantikan Permafrost Hydra. Dua pemain mengeluh terus mendapat Jollyfrost saat mengerjakan quest ini, jadi tampaknya ikan itu tidak dihitung. Siapkan Eternal Flame cadangan, atau ikut hunt yang dipanggil pemain lain di server.",
       en: "During Fischmas 3, the Jollyfrost Hydra can take the Permafrost Hydra's place. Two players complain about getting Jollyfrosts while on this quest, so it doesn't seem to count. Keep spare Eternal Flames, or join a hunt that someone else in the server summons." },
     { nama: n("Rodnya masih terkunci: beban Yorick", "The rod is still restricted: Yorick's burden"),
-      id: "Rod yang baru jadi hanya bisa dipakai di Frozen Furnace. Untuk membukanya, bawa 5 Nevermoor Chunk ke Yorick. Semua aksesorimu dilepas, kamu mati sekali dan kembali ke Moosewood, lalu berjalan sangat pelan sampai bebannya diletakkan.",
-      en: "A freshly crafted rod only works in the Frozen Furnace. To unlock it, bring 5 Nevermoor Chunks to Yorick. He strips your accessories, you die once and return to Moosewood, then walk very slowly until the burden is laid down.",
+      id: "Rod yang baru jadi hanya bisa dipakai di Frozen Furnace. Untuk membukanya, bawa 5 Nevermoor Chunk ke Yorick. Semua aksesorimu dilepas, dan kamu berjalan sangat pelan sampai bebannya diletakkan. Jangan sampai mati di jalan: sekarang bebannya langsung kembali ke Yorick.",
+      en: "A freshly crafted rod only works in the Frozen Furnace. To unlock it, bring 5 Nevermoor Chunks to Yorick. He strips your accessories, and you walk very slowly until the burden is laid down. Don't die on the way: the burden now goes straight back to Yorick.",
       butir: {
-        id: ["Tujuannya Heart of Ice di Northern Expedition, dekat tempat Heaven's Rod (GPS 19986, 906, 5453).", "Winter Boots mengurangi lambatnya, menurut satu panduan.", "Pasang lagi perlengkapan tahan dingin secepatnya, dan beristirahatlah di penginapan Glacial Grotto, saran satu pemain.", "Kalau mati di jalan, bebannya kembali ke Yorick, kata dua pemain."],
-        en: ["The goal is the Heart of Ice in the Northern Expedition, near the Heaven's Rod spot (GPS 19986, 906, 5453).", "Winter Boots make you less slow, according to one guide.", "Put your cold gear back on quickly and rest at the Glacial Grotto inn, one player advises.", "If you die on the way, the burden goes back to Yorick, two players say."],
+        id: ["Tujuannya Heart of Ice di Northern Expedition, dekat tempat Heaven's Rod (GPS 19986, 906, 5453).", "Membeku sebelum keluar gua adalah masalah yang paling sering. Begitu beban diterima, langsung pasang lagi Intermediate Oxygen Tank, Winter Cloak, dan Winter Boots.", "Winter Boots juga mengurangi lambatnya, menurut satu panduan.", "Beristirahatlah di penginapan Glacial Grotto, saran satu pemain.", "Video lama menunjukkan beban yang tetap ada sesudah mati. Sejak akhir Desember, banyak pemain kehilangan bebannya saat mati."],
+        en: ["The goal is the Heart of Ice in the Northern Expedition, near the Heaven's Rod spot (GPS 19986, 906, 5453).", "Freezing before you leave the cave is the most common problem. As soon as you accept the burden, put the Intermediate Oxygen Tank, Winter Cloak and Winter Boots back on.", "Winter Boots also make you less slow, according to one guide.", "Rest at the Glacial Grotto inn, one player advises.", "Older videos show the burden staying on after you die. Since late December, many players have lost it by dying."],
       } },
     { nama: n("Sesudahnya: Horatio dan Sub-Zero", "Afterwards: Horatio and Sub-Zero"),
-      id: "Horatio memberi quest lanjutan. Ia meminta Nevermoor yang di-enchant Chronos dan Cryogenic, kata satu pemain. Hadiahnya Sub-Zero Relic, bahan enchant terbaik untuk rod ini.",
-      en: "Horatio has a follow-up quest. He wants a Nevermoor enchanted with Chronos and Cryogenic, one player says. The reward is a Sub-Zero Relic, the key to this rod's best enchant.",
+      id: "Sesudah quest Yorick, Horatio memintamu menangkap Permafrost Hydra. Hadiahnya Reliquia Caloris Vivi, relic untuk enchant kedua Calor Vitae yang membuat rod dihitung hangat, kata pemain. Sub-Zero Relic datang dari rangkaian quest lain. Pemain menyebut Dr. Isbert dan Keeper Warden.",
+      en: "After Yorick's quest, Horatio asks you to catch a Permafrost Hydra. The reward is the Reliquia Caloris Vivi, a relic for the secondary enchant Calor Vitae, which makes a rod count as warm, players say. The Sub-Zero Relic comes from a different questline. Players name Dr. Isbert and the Keeper Warden.",
       butir: {
-        id: ["Dengan Sub-Zero, semua stat dasar Nevermoor dikali 1,2.", "Mutasinya menjadi Dry Ice 50%, Nevermoor 35%, dan Blue Ice 15%.", "Bahan pilar dan pesan errornya ada di halaman Enchants & Relics."],
-        en: ["With Sub-Zero, every base stat of Nevermoor is multiplied by 1.2.", "Its mutations become Dry Ice 50%, Nevermoor 35% and Blue Ice 15%.", "The pillar items and the error message are covered on the Enchants & Relics page."],
+        id: ["Dengan Sub-Zero, semua stat dasar Nevermoor dikali 1,2.", "Mutasinya menjadi Dry Ice 50%, Nevermoor 35%, dan Blue Ice 15%.", "Bahan pilar dan pesan errornya ada di halaman Enchants & Relics.", "Sebelum Sub-Zero bisa dipasang, Nevermoor-mu harus sudah punya Chronos dan Cryogenic, kata beberapa pemain.", "Simpan rod ini: Nevermoor dibutuhkan untuk Masterline Rod, kata beberapa pemain."],
+        en: ["With Sub-Zero, every base stat of Nevermoor is multiplied by 1.2.", "Its mutations become Dry Ice 50%, Nevermoor 35% and Blue Ice 15%.", "The pillar items and the error message are covered on the Enchants & Relics page.", "Before you can apply Sub-Zero, your Nevermoor needs both Chronos and Cryogenic, several players say.", "Keep this rod: you need Nevermoor for the Masterline Rod, several players say."],
       } },
     { nama: n("Apakah sepadan?", "Is it worth it?"),
       id: "Nevermoor punya 120% Lure Speed, 280% Luck, 0,12 Control, dan +75% berat ikan. Pemain yang menjawab di Discord menyebutnya salah satu rod permanen terbaik untuk uang, bersama Olympian Godbreaker. Soal apakah ia mengalahkan Black Fairy dan Halibut Harpoon, jawabannya terbagi.",
@@ -399,8 +410,8 @@ const enchants = {
       id: "Kalau muncul \"Your rod is missing something the relic needs to hold on to\", isi pilarnya salah. Sub-Zero Relic butuh tiga bahan es khusus, bukan relic biasa.",
       en: "If you see \"Your rod is missing something the relic needs to hold on to\", the pillars are filled wrong. The Sub-Zero Relic needs three special ice items, not ordinary relics.",
       butir: {
-        id: ["Pilar Enchant: Glacial Ice.", "Pilar Exalted: Dry Ice.", "Pilar Cosmic: Nevermoor Chunk.", "Ice biasa dan Packed Ice tidak diterima.", "Satu pemain bilang quest \"Enchant Nevermoor with Sub-Zero\" harus aktif dulu."],
-        en: ["Enchant pillar: Glacial Ice.", "Exalted pillar: Dry Ice.", "Cosmic pillar: Nevermoor Chunk.", "Ordinary Ice and Packed Ice are not accepted.", "One player says the quest \"Enchant Nevermoor with Sub-Zero\" has to be active first."],
+        id: ["Pilar Enchant: Glacial Ice.", "Pilar Exalted: Dry Ice.", "Pilar Cosmic: Nevermoor Chunk.", "Ice biasa dan Packed Ice tidak diterima.", "Pilarnya sudah benar? Nevermoor-mu juga harus sudah punya Chronos dan Cryogenic, kata beberapa pemain.", "Satu pemain bilang quest \"Enchant Nevermoor with Sub-Zero\" harus aktif dulu."],
+        en: ["Enchant pillar: Glacial Ice.", "Exalted pillar: Dry Ice.", "Cosmic pillar: Nevermoor Chunk.", "Ordinary Ice and Packed Ice are not accepted.", "Pillars already right? Your Nevermoor also needs Chronos and Cryogenic on it first, several players say.", "One player says the quest \"Enchant Nevermoor with Sub-Zero\" has to be active first."],
       },
       foto: [g("sub-zero-crested", "Sub-Zero: 1,1x berat akhir, +32% mutasi Nevermoor, +32% berat ikan", "Sub-Zero: 1.1x final weight, +32% Nevermoor mutations, +32% fish weight")] },
     { nama: n("Starforged atau Sub-Zero di Halibut?", "Starforged or Sub-Zero on Halibut?"),
@@ -542,6 +553,14 @@ const money = {
 };
 
 export const topik = [
+  halaman("new-year-nessie", "New Year Nessie", nessie, {
+    judul: n("New Year Nessie di Fisch", "New Year Nessie in Fisch"),
+    topik: n("7 Quest Boomer & Cara Menangkapnya", "Boomer's 7 Quests & How to Catch Her"),
+    kartu: n("Tujuh quest Boomer, letak tube dan banner, dan peluang Nessie", "Boomer's seven quests, tube and banner spots and Nessie's odds"),
+    ringkas: n("Cara mendapat New Year Nessie di Fisch: tujuh quest Boomer, letak 6 Launch Tube dan 8 banner, serta buff Celebration.", "How to get the New Years Nessie in Fisch: Boomer's seven quests, all 6 Launch Tubes and 8 banners, and the Celebration buff."),
+    utama: { posisi: 64, id: "New Year Nessie di langit malam Moosewood", en: "The New Year Nessie in the night sky over Moosewood" },
+    fakta: [[n("Syarat", "Needed"), n("Tujuh quest Boomer", "Boomer's seven quests")], [n("Tempat", "Where"), n("Air mana pun, lebih baik Clear dan malam", "Any water, best when Clear and night")], [n("Bait", "Bait"), n("Bebas, tidak ada bait favorit", "Any, no preferred bait")], [n("Sampai", "Until"), n("10 Januari 00.00 WIB", "9 January, 17:00 UTC")]],
+  }),
   halaman("merrylight-meadow", "Merrylight Meadow", meadow, {
     judul: n("Merrylight Meadow di Fisch", "Merrylight Meadow in Fisch"),
     topik: n("Bestiary, Lantern & Twinkling Shark", "Bestiary, Lantern & Twinkling Shark"),

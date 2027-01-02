@@ -369,7 +369,42 @@ export const LANGKAH_STANDAR = {
   ],
 };
 
+// Game Roblox yang kodenya TIDAK peka huruf besar-kecil (kebanyakan game peka). Hanya yang ada buktinya:
+//   bee-swarm-simulator: "They are not case-sensitive", halaman Codes di wiki yang ditunjuk Discord resminya (27 Des 2026).
+export const TAK_PEKA_HURUF = new Set(["bee-swarm-simulator"]);
+
 export const LANGKAH_MANUAL = {
+  // Menu System dan letak kolomnya dari wiki yang ditunjuk Discord resminya (Codes, 27 Des 2026; System Page, 31 Des 2026).
+  "bee-swarm-simulator": {
+    id: [
+      "Jalankan Bee Swarm Simulator di Roblox",
+      "Tekan ikon gerigi di kiri atas untuk membuka menu System",
+      "Cari kolom Promo Codes di bagian paling atas",
+      "Ketik kodenya, lalu tekan Redeem",
+    ],
+    en: [
+      "Launch Bee Swarm Simulator on Roblox",
+      "Press the gear icon at the top left to open the System menu",
+      "Find the Promo Codes box at the very top",
+      "Type the code, then press Redeem",
+    ],
+  },
+  // Letak tab Codes, kolom "Enter code", dan tombol REDEEM dari screenshot menu Settings di Discord resminya; pengumumannya menulis
+  // "Settings → Redeem". Tombol M dari daftar tombol di layar PC, 1 Jan 2027.
+  "cat-heist": {
+    id: [
+      "Jalankan CAT HEIST di Roblox",
+      "Buka Settings lewat ikon gerigi di kiri atas, atau tekan M di PC",
+      "Pilih tab Codes, yang paling kanan",
+      "Ketik kodenya di kolom Enter code, lalu tekan REDEEM",
+    ],
+    en: [
+      "Launch CAT HEIST on Roblox",
+      "Open Settings with the gear icon at the top left, or press M on PC",
+      "Select the Codes tab, the last one on the right",
+      "Type the code into the Enter code box, then press REDEEM",
+    ],
+  },
   // Papan Codes di lobby dari screenshot pemain di Discord resminya, jalan lewat update log dari wiki komunitasnya, 31 Des 2026.
   "doomsday-defense": {
     id: [

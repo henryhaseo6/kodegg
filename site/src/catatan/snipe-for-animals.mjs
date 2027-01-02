@@ -2,7 +2,7 @@
 // #official-links Discord resminya (21 Nov sampai 19 Des 2026, diekspor pemilik situs 21 Des 2026; kodenya di
 // worker/src/pengumuman-manual.mjs), serta deskripsi, event, dan badge resminya di Roblox (API publik, 21 Des 2026).
 // Ditambah #sub-announcements 23 Des, Candy Cane Drive dari #announcements 25 Des, serta Golden Week dari #announcements 27 Des
-// dan event resminya di Roblox (27 Des 2026), dan dua kode di #codes 26 Des. Bagian Natal dibiarkan sebagai arsip, ditandai sudah selesai.
+// dan event resminya di Roblox (27 Des 2026), dan kode di #codes 26 dan 31 Des. Bagian Natal dibiarkan sebagai arsip, ditandai sudah selesai.
 //
 // Yang sudah selesai ditulis sebagai sudah selesai: Golden Sun digantikan Blizzard (Update 2), dan Frost Machine pergi 19 Des.
 // Nama hewan, senjata, telur, stage, dan rarity verbatim. "8 AM New York time" = 13.00 UTC di musim dingin = 20.00 WIB.
@@ -31,10 +31,10 @@ export default {
       "Golden Chest and Goblin Gold Mine times, Goblin Shop, Gold Eggs, Daily Quests, mutations, stages and the Christmas archive.",
     ),
   },
-  diperbarui: "2026-12-28T16:39:00Z",
+  diperbarui: "2026-12-31T17:27:00Z",
   ringkas: t(
-    "Snipe For Animals adalah simulator di Roblox dari Marde Studios. Kamu menembak hewan dari sejauh mungkin, menaruhnya di pen untuk menghasilkan uang, lalu membeli senjata yang lebih bagus. Gamenya dibuat 14 November 2026 dan sudah dikunjungi 335 juta kali. Kodenya memberi boost singkat atau Lucky Snipe, dan kebanyakan cepat mati.",
-    "Snipe For Animals is a Roblox simulator by Marde Studios. You snipe animals from as far away as you can, keep them in your pen to earn money, then buy better guns. The game was created on 14 November 2026 and has passed 335 million visits. Its codes give a short boost or a Lucky Snipe, and most of them expire quickly.",
+    "Snipe For Animals adalah simulator di Roblox dari Marde Studios. Kamu menembak hewan dari sejauh mungkin, menaruhnya di pen untuk menghasilkan uang, lalu membeli senjata yang lebih bagus. Gamenya dibuat 14 November 2026 dan sudah dikunjungi 335 juta kali. Kodenya memberi boost singkat, Lucky Snipe, atau Mystery Egg, dan kebanyakan cepat mati.",
+    "Snipe For Animals is a Roblox simulator by Marde Studios. You snipe animals from as far away as you can, keep them in your pen to earn money, then buy better guns. The game was created on 14 November 2026 and has passed 335 million visits. Its codes give a short boost, a Lucky Snipe or a Mystery Egg, and most of them expire quickly.",
   ),
   mendatang: [
     {
@@ -75,7 +75,8 @@ export default {
       ],
     },
     {
-      judul: t("Candy Cane Drive dan hadiahnya (sudah selesai)", "The Candy Cane Drive and its rewards (ended)"),
+      judul: t("Candy Cane Drive dan hadiahnya", "The Candy Cane Drive and its rewards"),
+      selesai: "2026-12-27T14:29:00Z",
       ket: t("Dari pengumuman 25 Desember 2026. Semua server mengumpulkan bersama selama 48 jam, dan event Natalnya sudah berakhir. Pengumuman Golden Week tidak menyebut hasil akhirnya.", "From the 25 December 2026 announcement. All servers collected together for 48 hours, and the Christmas event is over. The Golden Week announcement does not mention the final result."),
       baris: [
         { nama: t("Targetnya", "The goal"), id: "10 miliar Candy Cane dari semua server.", en: "10 billion Candy Canes across all servers." },
@@ -85,7 +86,8 @@ export default {
       ],
     },
     {
-      judul: t("Cara mengumpulkan Candy Cane di event Natal (sudah selesai)", "How Candy Canes were collected at Christmas (ended)"),
+      judul: t("Cara mengumpulkan Candy Cane di event Natal", "How Candy Canes were collected at Christmas"),
+      selesai: "2026-12-27T14:29:00Z",
       ket: t("Mata uang event Natal. Sejak Golden Week, Candy Cane di tambang goblin diganti GOLD. Dari catatan Update 3, 4, dan pengumuman 25 Desember.", "The Christmas event currency. Since Golden Week, the Candy Canes in the goblins' mine are replaced with GOLD. From the notes of Update 3 and 4 and the 25 December announcement."),
       baris: [
         { nama: "Arena Portal", id: "Tiap musuh yang dikalahkan memberi Candy Cane. Pengumuman 25 Desember menulis Gun Game: masuk lewat portal di spawn tiap 30 menit.", en: "Every enemy defeated gave Candy Canes. The 25 December announcement listed a Gun Game: enter the portal at spawn every 30 minutes." },
@@ -97,6 +99,7 @@ export default {
     },
     {
       judul: t("Christmas Presents dan Skin Shop di event Natal", "Christmas Presents and the Skin Shop at Christmas"),
+      selesai: "2026-12-27T14:29:00Z",
       ket: t("Dari pengumuman 25 Desember 2026. Event Natalnya sudah berakhir, dan pengumuman Golden Week tidak menyebut keduanya.", "From the 25 December 2026 announcement. The Christmas event is over, and the Golden Week announcement mentions neither."),
       baris: [
         { nama: "Christmas Presents", id: "Present berkedip yang muncul di berbagai stage. Yang menembaknya mendapat hadiah gratis, antara lain Lucky Snipe, Mystery Egg, Aurora Egg, Rainbow Egg, dan Christmas Egg.", en: "Flashing presents that appeared across the stages. Sniping them gave free rewards, including Lucky Snipes, Mystery Eggs, Aurora Eggs, Rainbow Eggs and Christmas Eggs." },
@@ -107,6 +110,7 @@ export default {
     },
     {
       judul: t("Isi Arena Portal di event Natal", "Inside the Arena Portal at Christmas"),
+      selesai: "2026-12-27T14:29:00Z",
       ket: t("Dari catatan Update 3, 12 Desember 2026. Pengumuman Golden Week tidak menyebut portal ini lagi.", "From the Update 3 notes, 12 December 2026. The Golden Week announcement no longer mentions this portal."),
       baris: [
         { nama: t("Musuhnya", "The enemies"), id: "Goblin, gingerbread man, present mimic, dan snowman jahat. Dilawan bersama satu server.", en: "Goblins, gingerbread men, present mimics and evil snowmen. You fought them with your whole server." },
@@ -117,6 +121,7 @@ export default {
     },
     {
       judul: t("Telur dan hewan Natal", "Christmas eggs and animals"),
+      selesai: "2026-12-27T14:29:00Z",
       ket: t("Dari catatan Update 3 dan 4. Event Natalnya sudah berakhir.", "From the notes of Update 3 and 4. The Christmas event is over."),
       baris: [
         { nama: "Aurora Egg", id: "6 hewan, dari Aurora Hare sampai Aurora Dragon. Selama event didapat dari Candy Cane Shop atau Christmas Pass.", en: "6 animals, from the Aurora Hare to the Aurora Dragon. During the event it came from the Candy Cane Shop or the Christmas Pass." },
@@ -178,6 +183,9 @@ export default {
     en: ["Summarised from the announcements on the", "official Snipe For Animals Discord"],
   },
   update: [
+    { waktu: "2026-12-31T16:15:00Z", kode: ["NEWYEAR"], url: "https://discord.com/channels/1573670144268574863/1576250868943290388/1588229166988398633",
+      id: ["Kode NEWYEAR dan TIMELESS", "NEWYEAR memberi Mystery Egg dan berlaku 24 jam, sampai 1 Januari pukul 23.15 WIB. TIMELESS memberi 2x Money selama 5 menit, dan developer tidak menulis batas waktunya."],
+      en: ["The NEWYEAR and TIMELESS codes", "NEWYEAR gives a Mystery Egg and lasts 24 hours, until 1 January at 16:15 UTC. TIMELESS gives 2x Money for 5 minutes, and the developer did not give an end date."] },
     { waktu: "2026-12-27T14:29:00Z", besar: true, kode: [], url: "https://discord.com/channels/1573670144268574863/1573674628704894986/1586752920219815937",
       id: ["The Golden Week Update", "Natal selesai dan para Goblin mengambil alih, dengan Golden Chest, Goblin Gold Mine, dan Gold Eggs."],
       en: ["The Golden Week Update", "Christmas is over and the Goblins have taken over, with the Golden Chest, the Goblin Gold Mine and Gold Eggs."],
