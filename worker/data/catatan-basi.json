@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-02T16:18:23.729Z",
+ "updatedAt": "2027-01-02T16:29:00.358Z",
  "v": 1,
  "versi": 1,
  "temuan": [
@@ -64,6 +64,22 @@
      "jenis": "berubah",
      "kutipan": "For Ragdoll Weekend League, clubs play up to 15 matches over one weekend to climb the table.",
      "alasan": "Catatan sekarang menyebut klub yang menang 15-0 boleh lanjut sampai 30 pertandingan, sedangkan pengumuman ini hanya menyebut sampai 15."
+    }
+   ]
+  },
+  {
+   "id": "1588953148708740767",
+   "game": "pull-a-seed",
+   "waktu": "2027-01-02T16:12:31.974Z",
+   "url": "https://www.roblox.com/communities/528251375/x#!/announcements/f266056f-a082-419c-a5cc-f2f822d99568",
+   "poin": [
+    {
+     "no": "angka2.1",
+     "bagian": "Kecepatan tumbuh tiap ember",
+     "teks": "Ember gratis: 5x sampai 25x",
+     "jenis": "berubah",
+     "kutipan": "35x Water Bucket for F2P",
+     "alasan": "Catatan bilang ember gratis maksimal 25x, tapi pengumuman ini menyebut Water Bucket untuk F2P sampai 35x."
     }
    ]
   }
@@ -1243,6 +1259,9 @@
   "1588951334576408309": "29f3d9cf4783",
   "1588951058275635282": "57257d52761b",
   "1588952250884038808": "5dd3b18077e6",
-  "1588950514039529707": "59d1fe95a5d7"
+  "1588950514039529707": "59d1fe95a5d7",
+  "1588953148708740767": "9b5a59ea2d6e",
+  "1588954756863500453": "96594c96212b",
+  "1588955271697408182": "c03f4924190b"
  }
 }

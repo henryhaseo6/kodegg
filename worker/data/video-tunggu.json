@@ -4,7 +4,7 @@
   "roblox:anime-pixel-legends": {
    "nama": "Anime Pixel Legends",
    "slug": "anime-pixel-legends",
-   "pemain": 499527,
+   "pemain": 546205,
    "jenis": "baru",
    "sejak": "2027-01-02T16:09:08.541Z",
    "kode": [
@@ -83,115 +83,51 @@
     }
    ]
   },
-  "roblox:draw-to-score": {
-   "nama": "Draw to Score!",
-   "slug": "draw-to-score",
-   "pemain": 2706,
+  "roblox:superhero-doomsday-survival": {
+   "nama": "Superhero Doomsday Survival",
+   "slug": "superhero-doomsday-survival",
+   "pemain": 8360,
    "jenis": "baru",
-   "sejak": "2027-01-02T14:49:16.103Z",
+   "sejak": "2027-01-02T16:29:39.607Z",
    "kode": [
     {
-     "code": "7.5KLIKES",
-     "reward": "FREE LUCKY SPINS",
+     "code": "5000LIKES",
+     "reward": null,
      "baru": true,
      "resmi": true,
-     "s": "a58d15d059",
+     "s": "982c50ecfc",
      "bukti": {
       "sumber": [],
       "resmi": [
        {
         "asal": "deskripsi game di Roblox",
-        "teks": "NEW CODE AT 10000 LIKES! 💥\nUSE CODES ”7.5KLIKES”, ”ABILITIES” & \"NEWYEAR\" FOR FREE LUCKY SPINS!\nFREE GIFT FOR LIKING, FAVOURITING AND JOINING OUR GROUP!\n\n- Online 1v1, 2v2 and ranked matches!\n- Unique footballer styles!\n- Ball skins & goal explosions!\n\n⚽ Draw your own shots and bend the ball into the net!…"
+        "teks": "🚀 UPDATE 2.0 IS HERE!\n🦸 3 new heroes: GAUNTLET, CARDS and RINGS\n🏰 New map: STEELFALL\n♾️ New game mode: ENDLESS\n✨ New skins, bosses, hero upgrades and max level 120\n\nCODES:\n- 5000LIKES\n- 1MVISITS\n\n🌆 The world is ending. Your squad is the last line of defense! 🛡️\n\n🦸 Pick from 22 unique heroes: lasers, thunder hammers, shields, fire, silk, cosmic power and more. Each one has its own abilities and an epic ultimate! ⚡\n\n🤖 Survive brutal wave…"
        }
       ]
      }
     },
     {
-     "code": "ABILITIES",
-     "reward": "FREE LUCKY SPINS",
-     "baru": true,
+     "code": "1MVISITS",
+     "reward": null,
      "resmi": true,
-     "s": "336aa8e55c",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "deskripsi game di Roblox",
-        "teks": "NEW CODE AT 10000 LIKES! 💥\nUSE CODES ”7.5KLIKES”, ”ABILITIES” & \"NEWYEAR\" FOR FREE LUCKY SPINS!\nFREE GIFT FOR LIKING, FAVOURITING AND JOINING OUR GROUP!\n\n- Online 1v1, 2v2 and ranked matches!\n- Unique footballer styles!\n- Ball skins & goal explosions!\n\n⚽ Draw your own shots and bend the ball into the net!  \n🥅 Take tur…"
-       }
-      ]
-     }
-    },
-    {
-     "code": "NEWYEAR",
-     "reward": "FREE LUCKY SPINS",
-     "baru": true,
-     "resmi": true,
-     "s": "120e3b294a",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "deskripsi game di Roblox",
-        "teks": "NEW CODE AT 10000 LIKES! 💥\nUSE CODES ”7.5KLIKES”, ”ABILITIES” & \"NEWYEAR\" FOR FREE LUCKY SPINS!\nFREE GIFT FOR LIKING, FAVOURITING AND JOINING OUR GROUP!\n\n- Online 1v1, 2v2 and ranked matches!\n- Unique footballer styles!\n- Ball skins & goal explosions!\n\n⚽ Draw your own shots and bend the ball into the net!  \n🥅 Take turns shooting…"
-       }
-      ]
-     }
-    },
-    {
-     "code": "6KLIKES",
-     "reward": "Likely rewards: 5 Lucky Spins and 5,000 Cash",
-     "resmi": true,
-     "s": "c6e02ab386",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "Likely rewards: 5 Lucky Spins and 5,000 Cash",
-      "resmi": [
-       {
-        "asal": "Draw to Score! (deskripsi game di Roblox) (dimasukkan manual)",
-        "waktu": "2026-12-30T15:01:44.703Z",
-        "teks": "USE CODE ”6KLIKES” & ”2V2” FOR FREE LUCKY SPINS!"
-       }
-      ]
-     }
-    },
-    {
-     "code": "2V2",
-     "reward": "Likely rewards: 4 Lucky Spins",
-     "s": "1f82bcc209",
+     "s": "01709ecf95",
      "putusan": "ok"
     }
    ],
    "titip": [
     {
-     "code": "7.5KLIKES",
-     "reward": "FREE LUCKY SPINS",
-     "firstSeenAt": "2027-01-02T16:02:26.188Z",
+     "code": "5000LIKES",
+     "reward": "",
+     "firstSeenAt": "2027-01-02T16:23:40.147Z",
      "resmi": true,
-     "date": "2027-01-02T16:02:26.188Z"
-    },
-    {
-     "code": "ABILITIES",
-     "reward": "FREE LUCKY SPINS",
-     "firstSeenAt": "2027-01-02T14:43:21.430Z",
-     "resmi": true,
-     "date": "2027-01-02T14:43:21.430Z"
-    },
-    {
-     "code": "NEWYEAR",
-     "reward": "FREE LUCKY SPINS",
-     "firstSeenAt": "2027-01-02T14:43:21.430Z",
-     "resmi": true,
-     "date": "2027-01-02T14:43:21.430Z"
+     "date": "2027-01-02T16:23:40.147Z"
     }
    ]
   },
   "roblox:arise-crossover": {
    "nama": "Arise Crossover",
    "slug": "arise-crossover",
-   "pemain": 2610,
+   "pemain": 2578,
    "jenis": "baru",
    "sejak": "2027-01-02T16:09:08.541Z",
    "kode": [
@@ -340,6 +276,254 @@
      "firstSeenAt": "2027-01-02T16:02:26.188Z",
      "resmi": true,
      "date": "2027-01-02T15:00:00.000Z"
+    }
+   ]
+  },
+  "roblox:draw-to-score": {
+   "nama": "Draw to Score!",
+   "slug": "draw-to-score",
+   "pemain": 2448,
+   "jenis": "baru",
+   "sejak": "2027-01-02T14:49:16.103Z",
+   "kode": [
+    {
+     "code": "7.5KLIKES",
+     "reward": "FREE LUCKY SPINS",
+     "baru": true,
+     "resmi": true,
+     "s": "a58d15d059",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "NEW CODE AT 10000 LIKES! 💥\nUSE CODES ”7.5KLIKES”, ”ABILITIES” & \"NEWYEAR\" FOR FREE LUCKY SPINS!\nFREE GIFT FOR LIKING, FAVOURITING AND JOINING OUR GROUP!\n\n- Online 1v1, 2v2 and ranked matches!\n- Unique footballer styles!\n- Ball skins & goal explosions!\n\n⚽ Draw your own shots and bend the ball into the net!…"
+       }
+      ]
+     }
+    },
+    {
+     "code": "ABILITIES",
+     "reward": "FREE LUCKY SPINS",
+     "baru": true,
+     "resmi": true,
+     "s": "336aa8e55c",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "NEW CODE AT 10000 LIKES! 💥\nUSE CODES ”7.5KLIKES”, ”ABILITIES” & \"NEWYEAR\" FOR FREE LUCKY SPINS!\nFREE GIFT FOR LIKING, FAVOURITING AND JOINING OUR GROUP!\n\n- Online 1v1, 2v2 and ranked matches!\n- Unique footballer styles!\n- Ball skins & goal explosions!\n\n⚽ Draw your own shots and bend the ball into the net!  \n🥅 Take tur…"
+       }
+      ]
+     }
+    },
+    {
+     "code": "NEWYEAR",
+     "reward": "FREE LUCKY SPINS",
+     "baru": true,
+     "resmi": true,
+     "s": "120e3b294a",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "NEW CODE AT 10000 LIKES! 💥\nUSE CODES ”7.5KLIKES”, ”ABILITIES” & \"NEWYEAR\" FOR FREE LUCKY SPINS!\nFREE GIFT FOR LIKING, FAVOURITING AND JOINING OUR GROUP!\n\n- Online 1v1, 2v2 and ranked matches!\n- Unique footballer styles!\n- Ball skins & goal explosions!\n\n⚽ Draw your own shots and bend the ball into the net!  \n🥅 Take turns shooting…"
+       }
+      ]
+     }
+    },
+    {
+     "code": "6KLIKES",
+     "reward": "Likely rewards: 5 Lucky Spins and 5,000 Cash",
+     "resmi": true,
+     "s": "c6e02ab386",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "Likely rewards: 5 Lucky Spins and 5,000 Cash",
+      "resmi": [
+       {
+        "asal": "Draw to Score! (deskripsi game di Roblox) (dimasukkan manual)",
+        "waktu": "2026-12-30T15:01:44.703Z",
+        "teks": "USE CODE ”6KLIKES” & ”2V2” FOR FREE LUCKY SPINS!"
+       }
+      ]
+     }
+    },
+    {
+     "code": "2V2",
+     "reward": "Likely rewards: 4 Lucky Spins",
+     "s": "1f82bcc209",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "code": "7.5KLIKES",
+     "reward": "FREE LUCKY SPINS",
+     "firstSeenAt": "2027-01-02T16:02:26.188Z",
+     "resmi": true,
+     "date": "2027-01-02T16:02:26.188Z"
+    },
+    {
+     "code": "ABILITIES",
+     "reward": "FREE LUCKY SPINS",
+     "firstSeenAt": "2027-01-02T14:43:21.430Z",
+     "resmi": true,
+     "date": "2027-01-02T14:43:21.430Z"
+    },
+    {
+     "code": "NEWYEAR",
+     "reward": "FREE LUCKY SPINS",
+     "firstSeenAt": "2027-01-02T14:43:21.430Z",
+     "resmi": true,
+     "date": "2027-01-02T14:43:21.430Z"
+    }
+   ]
+  },
+  "roblox:trench-decay": {
+   "nama": "Trench Decay",
+   "slug": "trench-decay",
+   "pemain": 1026,
+   "jenis": "baru",
+   "sejak": "2027-01-02T16:29:39.607Z",
+   "kode": [
+    {
+     "code": "NEWYEARDAY",
+     "reward": null,
+     "endsAt": "2027-01-05T16:20:58.134Z",
+     "baru": true,
+     "resmi": true,
+     "s": "c6f6be9088",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "TRENCH: DECAY #📝・update-log",
+        "waktu": "2027-01-02T16:20:58.134000+00:00",
+        "url": "https://discord.com/channels/1435354354533273663/1522788650843373638/1588954866439684146",
+        "teks": "…show as Anointed, not Issued\n- Pass accessories now change color\n***- New Order gas masks remade, full length and with balaclavas***\n\n**MENUS & CODES**\n- Chaplain's Story can be opened again\n- EXIT in the loadout takes you straight back to the deploy sheet\n- NEWYEARDAY now works as well as NEWYEARSDAY\n\n**DEAD MAN'S HAND**\n- Fixed the cards locking you out of everything except equipping and reloading\n\n**NEW: VICTOR TITLES**\nFight for a region before it falls and earn its title, 300 medals and 25 supply tokens. You have 3 day…"
+       }
+      ]
+     }
+    },
+    {
+     "code": "NEWYEARSDAY",
+     "reward": "The Midnight Watch",
+     "endsAt": "2027-01-05T16:20:58.134Z",
+     "baru": true,
+     "resmi": true,
+     "s": "ac36b4e40b",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "TRENCH: DECAY #📝・update-log",
+        "waktu": "2027-01-02T16:20:58.134000+00:00",
+        "url": "https://discord.com/channels/1435354354533273663/1522788650843373638/1588954866439684146",
+        "teks": "…Pass accessories now change color\n***- New Order gas masks remade, full length and with balaclavas***\n\n**MENUS & CODES**\n- Chaplain's Story can be opened again\n- EXIT in the loadout takes you straight back to the deploy sheet\n- NEWYEARDAY now works as well as NEWYEARSDAY\n\n**DEAD MAN'S HAND**\n- Fixed the cards locking you out of everything except equipping and reloading\n\n**NEW: VICTOR TITLES**\nFight for a region before it falls and earn its title, 300 medals and 25 supply tokens. You have 3 days to claim at the War Table. Miss…"
+       },
+       {
+        "asal": "TRENCH: DECAY",
+        "waktu": "2027-01-02T00:00:44.267Z",
+        "url": "https://discord.com/channels/1435354354533273663/1514007778140618883/1588708588459925525",
+        "teks": "New Code Batch: React with ✅ to verify with <@853327905357561948> !\n\nNEWYEARSDAY\tThe Midnight Watch, for New Years!\nANEWWAR\t2,000 medals\nASPLENDIDPASS\t30 supply tokens"
+       }
+      ]
+     }
+    },
+    {
+     "code": "ANEWWAR",
+     "reward": "2,000 medals",
+     "baru": true,
+     "resmi": true,
+     "s": "30cd9a8501",
+     "putusan": "ok"
+    },
+    {
+     "code": "ASPLENDIDPASS",
+     "reward": "30 supply tokens",
+     "baru": true,
+     "resmi": true,
+     "s": "94ac9ec654",
+     "putusan": "ok"
+    },
+    {
+     "code": "MERRYCHRISTMAS",
+     "reward": "2500 medals + 1000 snowflakes",
+     "resmi": true,
+     "s": "0f49bb618d",
+     "putusan": "tahan"
+    },
+    {
+     "code": "VERFALLAGAIN",
+     "reward": null,
+     "resmi": true,
+     "s": "a1a08043f8",
+     "putusan": "ok"
+    },
+    {
+     "code": "ATRIBUTETOTHEWEST",
+     "reward": "free war bond to get his iconic outfit from The Good, The Bad, and The Ugly",
+     "resmi": true,
+     "s": "eae50f7a32",
+     "putusan": "ok"
+    },
+    {
+     "code": "SANTASNICELIST",
+     "reward": "+1 gift open",
+     "resmi": true,
+     "s": "ae1db887db",
+     "putusan": "ok"
+    },
+    {
+     "code": "DONTOPENTOOSOON",
+     "reward": "+1 gift open",
+     "resmi": true,
+     "s": "8a979bfffe",
+     "putusan": "ok"
+    },
+    {
+     "code": "MEDALSFORCHRISTMAS",
+     "reward": "2,000 medals",
+     "resmi": true,
+     "s": "1265cf960c",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "code": "ANEWWAR",
+     "reward": "2,000 medals",
+     "sejak": "2027-01-02T00:00:44.267Z",
+     "resmi": true,
+     "date": "2027-01-02T00:00:44.267Z"
+    },
+    {
+     "code": "ASPLENDIDPASS",
+     "reward": "30 supply tokens",
+     "sejak": "2027-01-02T00:00:44.267Z",
+     "resmi": true,
+     "date": "2027-01-02T00:00:44.267Z"
+    },
+    {
+     "code": "NEWYEARDAY",
+     "reward": "",
+     "sejak": "2027-01-02T16:20:58.134Z",
+     "endsAt": "2027-01-05T16:20:58.134Z",
+     "resmi": true,
+     "date": "2027-01-02T16:20:58.134Z"
+    },
+    {
+     "code": "NEWYEARSDAY",
+     "reward": "The Midnight Watch",
+     "sejak": "2027-01-02T16:20:58.134Z",
+     "endsAt": "2027-01-05T16:20:58.134Z",
+     "resmi": true,
+     "date": "2027-01-02T16:20:58.134Z"
     }
    ]
   }

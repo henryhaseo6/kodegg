@@ -1101,3 +1101,74 @@ Kode:
 - **CATS** — hadiah: free coins — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
 Catatan AI: Hadiah diambil dari kalimat 'Redeem them for free coins' dan berlaku untuk ketiga kode.
 
+## 2027-01-02 16:28 UTC — API (claude-haiku-5-5)
+Dibaca 3 deskripsi · 11 kode · 1 kode baru · 1 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **5000LIKES** · Superhero Doomsday Survival — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### Fish For Space Animals · 1943 pemain · [deskripsi](https://www.roblox.com/games/98084707306045/)
+Versi 2027-01-02 16:23 UTC · berubah +10/−8 baris
+  + `🚨 SAND WORM UPDATE + FUSE MACHINE OUT NOW!`
+  + `🎣 Cast into SPACE! Catch INFINITE-SIZE beasts!`
+  + `💰 Your Pond earns cash EVEN WHILE OFFLINE!`
+  + `🐍 NEW: Giant Sand Worm Boss + Fuse Machine!`
+  + `🌌 Unlock 28 Space Zones & 240+ Rare Beasts!`
+  + `✨ Hunt Rainbow, Void, Water & INFINITE Mutations!`
+  + `🦈 Hourly Boss Fights, Titans & UFO Events!`
+  + `🎁 FREE CODES:`
+  + `👍 Like the game for new codes!`
+  + `🎮 Mobile • Tablet • PC • Console`
+  − `🚀 Launch your rod into deep space and reel in 244 cosmic beasts!`
+  − `🎁 LIMITED CODES:`
+  − `💪 Train Strength to cast through 28 cosmic zones`
+  − `🐋 Catch animals from Common to Transcendent`
+  − `✨ Hunt Gold, Rainbow, Void & Water mutations — up to INFINITE size`
+  − `💰 Fill your Pond to earn passive cash while you fish`
+  − `🦈 Hunt TITANS & UFOs and team up to fight the MEGALODON every hour!`
+  − `🎮 Mobile, Tablet, PC & Console`
+Kode:
+- **UFO** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **WORLDCAST** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **NOVA** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **MEGALODON** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **HUNT** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **RAINBOW** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **RELEASE** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+
+### Poem Panic! · 3004 pemain · [deskripsi](https://www.roblox.com/games/70421790868070/)
+Versi 2027-01-02 16:23 UTC · berubah +1/−0 baris
+  + `Next code at 25k likes!`
+Kode:
+- **DreamerDay** — hadiah: $150 and 2 hours of 2x Mastery — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **15KLikes!!!** — hadiah: $100 and 1 hour of 2x Mastery — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+Ragu: 15KLikes
+Catatan AI: Tanda seru di belakang '15KLikes!!!' disalin karena menempel langsung ke kode di tempat kode diumumkan; versi tanpa tanda seru masuk ragu. 'Next code at 25k likes' adalah target like, bukan kode.
+
+### Superhero Doomsday Survival · 8360 pemain · [deskripsi](https://www.roblox.com/games/74102227094730/)
+Versi 2027-01-02 16:23 UTC · berubah +9/−13 baris
+  + `🚀 UPDATE 2.0 IS HERE!`
+  + `🦸 3 new heroes: GAUNTLET, CARDS and RINGS`
+  + `🏰 New map: STEELFALL`
+  + `♾️ New game mode: ENDLESS`
+  + `✨ New skins, bosses, hero upgrades and max level 120`
+  + `- 5000LIKES`
+  + `🦸 Pick from 22 unique heroes: lasers, thunder hammers, shields, fire, silk, cosmic power and more. Each one has its own abilities and an ep`
+  + `🤖 Survive brutal waves, deadly mini-bosses and a giant final boss on 5 maps: 🏙️ War City, 🪐 Titan, ☁️ Skybreak, ⛩️ Sunspire and 🏰 Steelf`
+  + `🔧 Earn Scrap mid-run to power up, then spend 💰 coins in the Lobby to recruit new heroes and upgrade them up to Tier 9!`
+  − `🚀 UPDATE 1.0 IS HERE!`
+  − `🦸 3 new heroes: Arcanist, Zenith and RUIN`
+  − `⛩️ New map: Sunspire`
+  − `🌀 New game mode: INCURSION`
+  − `✨ New skins, enemies, bosses and menus`
+  − `- 100LIKES`
+  − `- RELEASE`
+  − `- 10KVISITS`
+  − `- 500LIKES`
+  − `NEXT CODE AT 5,000 LIKES!!`
+  − `🦸 Pick from 19 unique heroes: lasers, thunder hammers, shields, fire, silk, cosmic power and more. Each one has its own abilities and an ep`
+  − `🤖 Survive 12 brutal waves, deadly mini-bosses and a giant final boss on 4 maps: 🏙️ War City, 🪐 Titan, ☁️ Skybreak and ⛩️ Sunspire.`
+Kode:
+- BARU · **5000LIKES** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **1MVISITS** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+

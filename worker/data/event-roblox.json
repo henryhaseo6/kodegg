@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-02T16:18:23.718Z",
+ "updatedAt": "2027-01-02T16:29:00.351Z",
  "v": 1,
  "jadwal": {
   "1-anime-destroy-planet": [
@@ -378,6 +378,14 @@
     "judul": "UPDATE 6.0 FATE",
     "mulai": "2027-01-03T02:30:09.303Z",
     "akhir": "2027-01-03T04:30:09.303Z"
+   }
+  ],
+  "anime-pixel-legends": [
+   {
+    "id": "4223330055094403723",
+    "judul": "New Banner!",
+    "mulai": "2027-01-09T16:00:00.934Z",
+    "akhir": "2027-01-23T16:00:00.934Z"
    }
   ],
   "anime-ragdoll": [
@@ -1232,16 +1240,16 @@
   ],
   "fishies": [
    {
-    "id": "7709174144946012834",
-    "judul": "ATLANTIS PART 2",
-    "mulai": "2027-01-02T16:25:38.513Z",
-    "akhir": "2027-01-09T16:30:38.513Z"
-   },
-   {
     "id": "7238942983438074487",
     "judul": "NEXT EVENT!",
     "mulai": "2027-01-09T16:25:38.513Z",
     "akhir": "2027-01-16T16:30:38.513Z"
+   },
+   {
+    "id": "4553192213456224853",
+    "judul": "NEXT EVENT PART 2!",
+    "mulai": "2027-01-16T16:25:53.963Z",
+    "akhir": "2027-01-23T16:30:53.963Z"
    }
   ],
   "fix-a-phone": [
@@ -2550,6 +2558,14 @@
     "judul": "Space + New Combat System",
     "mulai": "2027-01-02T20:00:06.538Z",
     "akhir": "2027-01-09T19:00:06.538Z"
+   }
+  ],
+  "supes": [
+   {
+    "id": "3788260485638521430",
+    "judul": "NEW UPDATE",
+    "mulai": "2027-01-03T22:05:19.451Z",
+    "akhir": "2027-01-03T22:25:19.451Z"
    }
   ],
   "survive-a-psycho": [
@@ -4564,6 +4580,12 @@
     "judul": "ATLANTIS PART 1",
     "mulai": "2026-12-26T16:25:38.513Z",
     "akhir": "2027-01-02T16:30:38.513Z"
+   },
+   {
+    "id": "7709174144946012834",
+    "judul": "ATLANTIS PART 2",
+    "mulai": "2027-01-02T16:25:38.513Z",
+    "akhir": "2027-01-09T16:30:38.513Z"
    }
   ],
   "flashpoint-worlds-collide": [
@@ -6456,14 +6478,6 @@
     "judul": "Season 3!",
     "mulai": "2026-12-25T03:00:25.119Z",
     "akhir": "2027-01-07T00:00:25.119Z"
-   }
-  ],
-  "supes": [
-   {
-    "id": "3788260485638521430",
-    "judul": "NEW UPDATE",
-    "mulai": "2027-01-02T16:05:19.451Z",
-    "akhir": "2027-01-03T22:05:19.451Z"
    }
   ],
   "survive-a-million-monkeys": [
