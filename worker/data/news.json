@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T01:01:37.563Z",
+  "updatedAt": "2027-01-02T02:01:46.410Z",
   "counts": {
     "active": 102,
     "archived": 200
@@ -70,22 +70,6 @@
       "publishedAt": "2027-01-01T04:10:07.000Z"
     },
     {
-      "game": "gi",
-      "gameName": "Genshin Impact",
-      "title": {
-        "en": "Cutscene Animation: \"The Continuation of Fate\" | Genshin Impact",
-        "id": "Adegan Animasi \"Kelanjutan dari Takdir\" | Genshin Impact"
-      },
-      "excerpt": {
-        "en": "You broke the seal of time and space and witnessed another fate unfold. Now, the Tsaritsa returns to write the next verse in the song of defiance.",
-        "id": "Setelah memecahkan segel waktu dan ruang, kalian menyaksikan sebuah takdir yang \"lain\". Dengan kembalinya Tsaritsa, nyanyian perlawanan pun berkumandang lagi."
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/31/0/eefe1bdac81b2fe7af23b68784d70a17_4988357644645208866.jpeg",
-      "url": "https://www.hoyolab.com/article/48012679",
-      "source": "HoYoLAB",
-      "publishedAt": "2027-01-01T04:00:06.000Z"
-    },
-    {
       "game": "zzz",
       "gameName": "Zenless Zone Zero",
       "title": {
@@ -98,6 +82,22 @@
       },
       "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/31/0/d1a96f00506fb418bb738111d5d0be28_4209278649419130857.jpeg",
       "url": "https://www.hoyolab.com/article/48012680",
+      "source": "HoYoLAB",
+      "publishedAt": "2027-01-01T04:00:06.000Z"
+    },
+    {
+      "game": "gi",
+      "gameName": "Genshin Impact",
+      "title": {
+        "en": "Cutscene Animation: \"The Continuation of Fate\" | Genshin Impact",
+        "id": "Adegan Animasi \"Kelanjutan dari Takdir\" | Genshin Impact"
+      },
+      "excerpt": {
+        "en": "You broke the seal of time and space and witnessed another fate unfold. Now, the Tsaritsa returns to write the next verse in the song of defiance.",
+        "id": "Setelah memecahkan segel waktu dan ruang, kalian menyaksikan sebuah takdir yang \"lain\". Dengan kembalinya Tsaritsa, nyanyian perlawanan pun berkumandang lagi."
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/31/0/eefe1bdac81b2fe7af23b68784d70a17_4988357644645208866.jpeg",
+      "url": "https://www.hoyolab.com/article/48012679",
       "source": "HoYoLAB",
       "publishedAt": "2027-01-01T04:00:06.000Z"
     },
@@ -518,22 +518,6 @@
       "publishedAt": "2026-12-29T04:05:08.000Z"
     },
     {
-      "game": "gi",
-      "gameName": "Genshin Impact",
-      "title": {
-        "en": "\"The Wind's Refrain, the Flower's Name\" Event: Take Part to Obtain the Event-Exclusive Weapon \"Blazing Lionfang\" (Claymore)",
-        "id": "Event \"Senandung Angin dan Nama Bunga \": Ikuti dan Dapatkan Senjata Eksklusif Event, Blazing Lionfang (Claymore)"
-      },
-      "excerpt": {
-        "en": "〓Event Rewards〓 〓Event Duration〓 〓Eligibility〓 Adventure Rank 20 or above Complete Archon Quest Prologue: Act III \"Song of the Dragon and Freedom\" ※ Complete the Archon Quest Chapt",
-        "id": "〓 Hadiah Event 〓 〓 Waktu Event 〓 〓 Syarat Partisipasi 〓 Rank Adventure Lv. 20 ke atas Telah menyelesaikan Quest Archon Prolog: Bag. III \"Lagu Naga dan Kebebasan\" ※ Selesaikan Quest"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/25/8ade88efb017b5cdf1ed4ec78af4aba7_5416471410696703039.jpg",
-      "url": "https://www.hoyolab.com/article/47979385",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-29T04:00:07.000Z"
-    },
-    {
       "game": "hsr",
       "gameName": "Honkai: Star Rail",
       "title": {
@@ -546,6 +530,22 @@
       },
       "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/28/eec263684f938e3922b5544f2fca5437_4116608337556180415.jpg",
       "url": "https://www.hoyolab.com/article/47979386",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-29T04:00:07.000Z"
+    },
+    {
+      "game": "gi",
+      "gameName": "Genshin Impact",
+      "title": {
+        "en": "\"The Wind's Refrain, the Flower's Name\" Event: Take Part to Obtain the Event-Exclusive Weapon \"Blazing Lionfang\" (Claymore)",
+        "id": "Event \"Senandung Angin dan Nama Bunga \": Ikuti dan Dapatkan Senjata Eksklusif Event, Blazing Lionfang (Claymore)"
+      },
+      "excerpt": {
+        "en": "〓Event Rewards〓 〓Event Duration〓 〓Eligibility〓 Adventure Rank 20 or above Complete Archon Quest Prologue: Act III \"Song of the Dragon and Freedom\" ※ Complete the Archon Quest Chapt",
+        "id": "〓 Hadiah Event 〓 〓 Waktu Event 〓 〓 Syarat Partisipasi 〓 Rank Adventure Lv. 20 ke atas Telah menyelesaikan Quest Archon Prolog: Bag. III \"Lagu Naga dan Kebebasan\" ※ Selesaikan Quest"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/25/8ade88efb017b5cdf1ed4ec78af4aba7_5416471410696703039.jpg",
+      "url": "https://www.hoyolab.com/article/47979385",
       "source": "HoYoLAB",
       "publishedAt": "2026-12-29T04:00:07.000Z"
     },

@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-02T01:06:50.001Z",
+ "updatedAt": "2027-01-02T02:06:41.828Z",
  "v": 1,
  "jadwal": {
   "1-anime-destroy-planet": [
@@ -756,10 +756,10 @@
   ],
   "carolina-leaners": [
    {
-    "id": "6373094155641553546",
-    "judul": "CUSTOMIZATION OVERHAUL",
-    "mulai": "2027-01-02T01:30:50.885Z",
-    "akhir": "2027-01-07T20:00:50.885Z"
+    "id": "2217711441671225978",
+    "judul": "WEEKLY UPDATE",
+    "mulai": "2027-01-08T20:00:30.788Z",
+    "akhir": "2027-01-15T19:55:30.788Z"
    }
   ],
   "cars-overboard": [
@@ -774,6 +774,14 @@
     "judul": "ADMIN ABUSE",
     "mulai": "2027-01-16T00:00:35.372Z",
     "akhir": "2027-01-17T08:00:35.372Z"
+   }
+  ],
+  "case-paradise": [
+   {
+    "id": "6981886210904031906",
+    "judul": "NEW YEARS CASE",
+    "mulai": "2027-01-02T21:00:20.494Z",
+    "akhir": "2027-01-04T01:29:20.494Z"
    }
   ],
   "case-simulator-rng": [
@@ -805,12 +813,6 @@
    }
   ],
   "catch-a-monster": [
-   {
-    "id": "4799599728128033394",
-    "judul": "Admin abuse",
-    "mulai": "2027-01-02T02:00:02.073Z",
-    "akhir": "2027-01-02T04:00:02.073Z"
-   },
    {
     "id": "8856087075232023120",
     "judul": "New Island",
@@ -1935,9 +1937,15 @@
   "off-roading-epic": [
    {
     "id": "920028383052694100",
-    "judul": "Future Update",
+    "judul": "Next Update",
     "mulai": "2027-01-08T20:00:32.592Z",
     "akhir": "2027-01-15T20:00:32.592Z"
+   },
+   {
+    "id": "9046605775759344188",
+    "judul": "Future Update",
+    "mulai": "2027-01-15T20:00:08.426Z",
+    "akhir": "2027-01-22T20:00:08.426Z"
    }
   ],
   "okishima1336": [
@@ -2690,14 +2698,6 @@
     "judul": "New Update",
     "mulai": "2027-01-08T15:00:32.109Z",
     "akhir": "2027-01-15T15:00:32.109Z"
-   }
-  ],
-  "the-mall-game": [
-   {
-    "id": "7056648724268843675",
-    "judul": null,
-    "mulai": "2027-01-02T01:30:04.805Z",
-    "akhir": "2027-01-02T05:55:04.805Z"
    }
   ],
   "the-woods": [
@@ -3560,6 +3560,14 @@
     "akhir": "2027-01-05T23:55:02.503Z"
    }
   ],
+  "bombanana": [
+   {
+    "id": "3003672678895845971",
+    "judul": "NEW YEARS UPDATE!",
+    "mulai": "2027-01-01T18:25:59.637Z",
+    "akhir": "2027-01-06T17:25:59.637Z"
+   }
+  ],
   "boxing-beta": [
    {
     "id": "8817896284370371179",
@@ -3844,12 +3852,28 @@
     "akhir": "2027-01-04T04:00:12.146Z"
    }
   ],
+  "carolina-leaners": [
+   {
+    "id": "6373094155641553546",
+    "judul": "CUSTOMIZATION OVERHAUL",
+    "mulai": "2027-01-02T01:45:50.885Z",
+    "akhir": "2027-01-07T20:00:50.885Z"
+   }
+  ],
   "cars-overboard": [
    {
     "id": "1956180385882833679",
     "judul": "ADMIN ABUSE",
     "mulai": "2027-01-02T00:00:27.220Z",
     "akhir": "2027-01-03T08:00:27.220Z"
+   }
+  ],
+  "catch-a-monster": [
+   {
+    "id": "4799599728128033394",
+    "judul": "Admin abuse",
+    "mulai": "2027-01-02T02:00:02.073Z",
+    "akhir": "2027-01-02T04:00:02.073Z"
    }
   ],
   "catch-and-ride-a-sandworm": [
@@ -4116,14 +4140,6 @@
     "judul": "UPDATE + ADMIN ABUSE",
     "mulai": "2026-12-26T19:00:54.808Z",
     "akhir": "2027-01-02T19:00:54.808Z"
-   }
-  ],
-  "detective-duck": [
-   {
-    "id": "358941670062031448",
-    "judul": "X2 QUACKS FRIDAY",
-    "mulai": "2027-01-01T16:00:00.000Z",
-    "akhir": "2027-01-02T02:00:00.000Z"
    }
   ],
   "disaster-island": [
@@ -5514,14 +5530,6 @@
     "judul": "Christmas 2026",
     "mulai": "2026-12-01T09:00:31.245Z",
     "akhir": "2027-01-04T09:00:31.245Z"
-   }
-  ],
-  "prodigy-drift": [
-   {
-    "id": "2142198624659046991",
-    "judul": "CHRISTMAS EVENT",
-    "mulai": "2026-12-21T19:35:08.890Z",
-    "akhir": "2027-01-02T02:00:08.890Z"
    }
   ],
   "project-mirror-labyrinth": [

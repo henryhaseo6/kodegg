@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-02T01:06:49.992Z",
+ "updatedAt": "2027-01-02T02:06:41.820Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -3285,6 +3285,20 @@
    }
   ],
   "carolina-leaners": [
+   {
+    "id": "1588735040333383565",
+    "waktu": "2027-01-02T01:45:50.885Z",
+    "url": "https://www.roblox.com/events/6373094155641553546",
+    "jenis": "update",
+    "judul": {
+     "id": "Customization Overhaul membawa 100+ wheels dan opsi modifikasi",
+     "en": "Customization Overhaul brings 100+ wheels and modification options"
+    },
+    "isi": {
+     "id": "Tersedia alur kustomisasi baru, Paint Everything, Active Suspension baru, Starlights Update, Tunes, dan Exhaust Modifications.",
+     "en": "It includes a new customization flow, Paint Everything, a new Active Suspension, Starlights Update, Tunes, and Exhaust Modifications."
+    }
+   },
    {
     "id": "1586213335341763483",
     "waktu": "2026-12-26T02:45:29.564Z",
@@ -18762,63 +18776,6 @@
  },
  "kodeNyasar": [
   {
-   "id": "1588656575768629753",
-   "waktu": "2027-01-01T20:34:03.475Z",
-   "game": "climb-keyboard-dumpling-tower",
-   "platform": "roblox",
-   "server": "Climb Keyboard Dumpling Tower 🥟 Cute Squishy ASMR (grup Roblox)",
-   "url": "https://www.roblox.com/communities/1102401090/x#!/announcements/baa4cb5f-bbed-49a9-87de-bcc34919f85c",
-   "situs": true,
-   "grup": true,
-   "cuplikan": "🎆 Happy New Year! World 2 Is Out! ❄️ Happy New Year! 🥳 We wish you a cozy 2027 full of joy, good friends, and sweet adventures! Thank you for playing Climb Keyboard Dumpling Tower! 💖 🎟️ Code NEWYEAR2027 = FREE Classic World Crate! 👍 Next code at 12,000 likes! ❄️ World 2 is out! Tap the Portal a",
-   "kode": [],
-   "kandidat": [],
-   "ragu": [
-    {
-     "code": "NEWYEAR2027",
-     "alasan": "tertulis di pengumuman grup Roblox resmi developernya, belum ada di daftar kode kita"
-    }
-   ]
-  },
-  {
-   "id": "1587428931093480886",
-   "waktu": "2026-12-29T11:15:50.176Z",
-   "game": "kalye",
-   "platform": "roblox",
-   "server": "Kalye [BETA] (grup Roblox)",
-   "url": "https://www.roblox.com/communities/35789213/x#!/announcements/1467e4e8-440f-4b1e-8f5e-47bce58691d2",
-   "situs": true,
-   "grup": true,
-   "cuplikan": "City Makeover and Rumble Mat The city has a new police station, and the boxing gym and hospital have new layouts! Try the gym's new Rumble Mat, where anyone standing on it can fight anyone else on it. The leaderboards at the hospital moved to San Jose Park, controller players can now choose their ow",
-   "kode": [],
-   "kandidat": [],
-   "ragu": [
-    {
-     "code": "PASYAL",
-     "alasan": "tertulis di pengumuman grup Roblox resmi developernya, belum ada di daftar kode kita"
-    }
-   ]
-  },
-  {
-   "id": "1586801826811842571",
-   "waktu": "2026-12-27T17:43:56.864Z",
-   "game": "kalye",
-   "platform": "roblox",
-   "server": "Kalye [BETA] (grup Roblox)",
-   "url": "https://www.roblox.com/communities/35789213/x#!/announcements/95b081b3-1ad3-4f29-9fe4-d0d6f7ced978",
-   "situs": true,
-   "grup": true,
-   "cuplikan": "Gang Flags and Smoother Fights Carry your gang's flag, raise it in a war cry and plant it in the ground, but watch out: rivals can tear it down! Everyone also gets a free whiteboard to write on and hold up. Fights are smoother, with opponents jumping around much less when you hit them, and we fixed ",
-   "kode": [],
-   "kandidat": [],
-   "ragu": [
-    {
-     "code": "WATAWAT",
-     "alasan": "tertulis di pengumuman grup Roblox resmi developernya, belum ada di daftar kode kita"
-    }
-   ]
-  },
-  {
    "id": "1588265113629085556",
    "waktu": "2026-12-31T18:38:31.628Z",
    "game": "motorcycle-mayhem",
@@ -18858,9 +18815,6 @@
   }
  ],
  "dibaca": {
-  "1585464279006576644": "7ae116ee9452",
-  "1585477353214981002": "48017b907b78",
-  "1585477196301986733": "6664169f6cba",
   "1585481774274715825": "de23b3ebdab9",
   "1585487029242957845": "7b61d3c425b6",
   "1585486710123397152": "d553cdbf56ba",
@@ -20805,7 +20759,8 @@
   "1588708593459471497": "ff5a6f06bb45",
   "1588708649830717874": "050821ab620f",
   "1588708515827149842": "26ba0ba3ba4f",
-  "1588723661882310190": "f40abbf4ffde"
+  "1588723661882310190": "f40abbf4ffde",
+  "1588735040333383565": "155deab23c09"
  },
  "grupPada": [
   "2027-01-01T11:07:11.545Z",
