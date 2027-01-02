@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-02T06:31:43.868Z",
+ "updatedAt": "2027-01-02T07:06:50.770Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -1136,6 +1136,22 @@
     "isi": {
      "id": "Ada konten baru di Christmas Update #2, termasuk konten eksklusif yang hanya untuk Christmas.",
      "en": "Christmas Update #2 has new content, including exclusive content that is only for Christmas."
+    }
+   }
+  ],
+  "anime-pixel-awakening": [
+   {
+    "id": "1588648011386259405",
+    "waktu": "2027-01-01T20:00:01.567Z",
+    "url": "https://www.roblox.com/events/3800444574088954418",
+    "jenis": "update",
+    "judul": {
+     "id": "Update 3: Battle Pass pertama dan PvP Arena",
+     "en": "Update 3: First Battle Pass and PvP Arena"
+    },
+    "isi": {
+     "id": "Battle Pass pertama hadir dengan menampilkan Shadow. Di PvP Arena, pemain bisa menyusun tim, melawan tim pemain lain, dan naik peringkat.",
+     "en": "The first Battle Pass arrives, starring Shadow. In the PvP Arena, players can build teams, battle other players' teams and climb the ranks."
     }
    }
   ],
@@ -19156,36 +19172,10 @@
      "alasan": "tertulis di pengumuman grup Roblox resmi developernya, belum ada di daftar kode kita"
     }
    ]
-  },
-  {
-   "id": "1588602869005944106",
-   "waktu": "2027-01-01T17:00:38.785Z",
-   "game": "imposters-and-roles",
-   "platform": "roblox",
-   "server": "Imposters & Roles (event Roblox)",
-   "url": "https://www.roblox.com/events/1740812513825653346",
-   "situs": true,
-   "event": true,
-   "cuplikan": "☁️ NEW MAP: MIRA PLUS ☁️ Click Join Event! 📢 Hey Imposters! The first of the 2 new maps is finally live: Mira Plus! ☁️ Completely new location: the office beyond the clouds, on the top of the skyscrapers! ☀️ No fog modificator: clear skies and clear view! 🔥 Unique rooms, sabotages and mechanics: n",
-   "kode": [],
-   "kandidat": [],
-   "ragu": [
-    {
-     "code": "MIRAPLUS",
-     "alasan": "tertulis di event resmi gamenya di Roblox, belum ada di daftar kode kita"
-    }
-   ]
   }
  ],
  "dibaca": {
-  "1585538524495745119": "396fb30710c7",
-  "1585537562871649347": "086d3b9d8829",
-  "1585542281283239950": "8ca2a0277a55",
-  "1585552610155437990": "23f41d442531",
-  "1585552667613464161": "b6fcedf0270a",
   "1585554405959909259": "fd7426fe7c42",
-  "1585552099301654609": "277f183d18a2",
-  "1585553174138191993": "3e7ca7529315",
   "1585567847689305170": "5d1301d3eeb4",
   "1585569841538932872": "bdb06c049789",
   "1585583422703800422": "bc2333c4b5a5",
@@ -19258,7 +19248,6 @@
   "1585673626819080651": "c2f7b1651310",
   "1585673482254761927": "a301c842d70a",
   "1585673632892932809": "2e0a3e66bdf4",
-  "1585547677369074583": "51bbfa4c45d7",
   "1585673463895729619": "d22dc55bb06e",
   "1585595415125089744": "05edb14fb37a",
   "1585665854669255431": "05e4a9305fbe",
@@ -20114,12 +20103,6 @@
   "1587032716921151509": "4f1597b9bc32",
   "1587041531100008531": "d194246d44ce",
   "1587041093986549831": "8d9574fa6f9d",
-  "1585552200271142965": "3fec2518630b",
-  "1585552230298423349": "20ccc77c37b6",
-  "1585533062534664276": "e5585f07f07c",
-  "1585527353755435082": "037f3151e4bb",
-  "1585526620784033815": "094a92acc2ec",
-  "1585526641583456361": "1ec963194a34",
   "1585657703882293350": "f4dd1e5ce035",
   "1585633607408680971": "e7739e66ddca",
   "1585643469064634481": "9c052674ecae",
@@ -21161,7 +21144,8 @@
   "1588803755955196198": "c60a9074596a",
   "1588803479491846224": "7c8c9bc61e96",
   "1588805904365527102": "d39069cfc19a",
-  "1588806021936316597": "34676a6a92f5"
+  "1588806021936316597": "34676a6a92f5",
+  "1588648011386259405": "2e7888d072ce"
  },
  "grupPada": [
   "2027-01-01T11:07:11.545Z",

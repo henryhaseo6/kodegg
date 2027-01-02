@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2027-01-02T06:01:49.210Z",
+  "updatedAt": "2027-01-02T07:01:44.315Z",
   "counts": {
-    "active": 102,
+    "active": 103,
     "archived": 200
   },
   "articles": [
@@ -484,6 +484,22 @@
       "url": "https://www.hoyolab.com/article/47989075",
       "source": "HoYoLAB",
       "publishedAt": "2026-12-30T04:00:03.000Z"
+    },
+    {
+      "game": "wuwa",
+      "gameName": "Wuthering Waves",
+      "title": {
+        "en": "Version 4.0 Story Cinematics Wallpaper",
+        "id": "Version 4.0 Story Cinematics Wallpaper"
+      },
+      "excerpt": {
+        "en": "\"War's got no good in it, and peace ain't something you throw away.\"",
+        "id": "\"War's got no good in it, and peace ain't something you throw away.\""
+      },
+      "image": "https://hw-media-cdn-mingchao.kurogame.com/object/1798560000000/qmvnb2n5166ht1wve8-1798598743364.jpg",
+      "url": "https://wutheringwaves.kurogames.com/en/main/news/detail/6094",
+      "source": "Wuthering Waves",
+      "publishedAt": "2026-12-30T02:49:30.000Z"
     },
     {
       "game": "zzz",
