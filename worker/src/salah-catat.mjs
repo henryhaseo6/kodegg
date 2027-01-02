@@ -60,12 +60,17 @@ const BUKAN_HADIAH = /^celebrate\b/i;
 // Pengunjung Roblox Den mengirim kode hasil salin-tempel bersama tulisan tombolnya: "PROUDFROG" + "Copy"
 // (20 Des 2026: 60 dari 49.709 entri, semuanya salah). Yang aslinya sudah dikenal dibuang, sisanya dirapikan.
 const TOMBOL = /^(.*[^\s])Copy$/;
+// Label "NEW" ikut tersimpan di kodenya: "CHRONOREX NEW" dan "2MIL NEW" di Drag An Egg (2 Jan 2027, satu-satunya dua di semua data dan
+// arsip). Hanya yang dipisah spasi dan cuma dicatat Den: COSMETICSNEW dan FLOOR3NEW memang ejaan aslinya.
+const LABEL_BARU = /^(.*\S)\s+NEW$/;
+const cumaDen = (c) => (c.sources ?? [c.source]).every((s) => s === "Roblox Den");
+const kodeBersih = (c) => TOMBOL.exec(c.code)?.[1] ?? (cumaDen(c) ? LABEL_BARU.exec(c.code)?.[1] : undefined);
 const kunci = (c) => `${c.game}:${String(c.code).toLowerCase()}`;
 function tanpaTombol(daftar, dikenal) {
-  if (!daftar.some((c) => TOMBOL.test(c.code))) return daftar;
+  if (!daftar.some(kodeBersih)) return daftar;
   const ada = new Set([...daftar, ...dikenal].map(kunci));
   return daftar.flatMap((c) => {
-    const code = TOMBOL.exec(c.code)?.[1];
+    const code = kodeBersih(c);
     if (!code) return [c];
     const k = kunci({ game: c.game, code });
     if (ada.has(k)) return [];
@@ -74,7 +79,7 @@ function tanpaTombol(daftar, dikenal) {
   });
 }
 
-/** Murni: daftar tanpa entri salah catat; hadiah yang bukan hadiah dikosongkan. `dikenal` = entri lain (mis. arsip) pembanding "…Copy". */
+/** Murni: daftar tanpa entri salah catat; hadiah yang bukan hadiah dikosongkan. `dikenal` = entri lain (mis. arsip) pembanding "…Copy" dan "… NEW". */
 export const buangSalahCatat = (daftar, dikenal = []) =>
   tanpaTombol(daftar ?? [], dikenal ?? [])
     .filter((c) => !dariGameLain(c) && !KUNCI.has(`${c.game}:${c.code}`) && !KUNCI_LAIN.has(`${c.game}:${String(c.code).toLowerCase()}`))
