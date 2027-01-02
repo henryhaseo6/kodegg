@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-02T04:12:16.217Z",
+ "updatedAt": "2027-01-02T04:22:06.131Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -10417,37 +10417,37 @@
    {
     "id": "1588411126646050886",
     "waktu": "2027-01-01T04:01:15.166Z",
-    "url": "https://discord.com/channels/1245702850340978751/1248178957258330173/1588769144478638141",
+    "url": "https://discord.com/channels/1245702850340978751/1248178957258330173/1588771661744963656",
     "jenis": "update",
-    "sampai": "2027-01-05",
+    "sampai": "2027-01-27",
     "judul": {
      "id": "Version 3.1 \"The Music Within\"",
      "en": "Version 3.1 \"The Music Within\""
     },
     "isi": {
-     "id": "Version 3.1 \"The Music Within\" rilis global 5 Januari 2027 (UTC-7) dengan outfit 5-star Nighttime Encore lewat Limited-Time Resonance \"Ride the Rhythm\". Semua bagian outfit kecuali makeup bisa berganti detail antara Starlight Form dan Nightshadow Form.",
-     "en": "Version 3.1 \"The Music Within\" launches globally on January 5, 2027 (UTC-7) with the 5-star outfit Nighttime Encore in the Limited-Time Resonance \"Ride the Rhythm\". All pieces except makeup can switch details between Starlight Form and Nightshadow Form."
+     "id": "Version 3.1 \"The Music Within\" rilis global 5 Januari 2027 (UTC-7) dengan outfit 5-star Nighttime Encore lewat Limited-Time Resonance \"Ride the Rhythm\" sampai 27 Januari 2027 pukul 12:49 (UTC-7).",
+     "en": "Version 3.1 \"The Music Within\" launches globally on January 5, 2027 (UTC-7) with the 5-star outfit Nighttime Encore through the Limited-Time Resonance \"Ride the Rhythm\", running until January 27, 2027, 12:49 (UTC-7)."
     },
     "rincian": {
      "id": [
       "Atribut: Main Attribute outfit Nighttime Encore adalah Sweet",
-      "Outfit Ability: Starlit Duet membuat Nikki masuk ke state Twinlight dengan dua energi terpisah, Starlight dan Nightshadow, yang bisa dipakai untuk mengaktifkan Revelry Soundfield",
+      "Outfit Ability: Starlit Duet aktif setelah outfit lengkap, dan semua bagian outfit kecuali makeup bisa berganti detail antara Starlight Form dan Nightshadow Form",
+      "Starlit Duet: membuat Nikki masuk ke state Twinlight dengan dua energi, Starlight dan Nightshadow, untuk mengaktifkan Revelry Soundfield",
       "Revelry Soundfield: Starlight: mengumpulkan di open world memberi reward tambahan; Revelry Soundfield: Nightshadow: memurnikan Esselings memberi reward tambahan",
       "Batasan: Starlit Duet tidak bisa dipakai di indoor stage, dungeon, atau boss challenge",
-      "Decoration: Soundfield Tempest bisa didapat setelah mencapai 160 Resonances di \"Ride the Rhythm\"",
-      "Evolution Stage 1: membuka pose Heartstrings in Harmony",
-      "Evolution Stage 2: membuka Framed Moment item Into the Melody, dan Soundfield Tempest: Radiance lewat Blazing Wave Heartchime: Soundfield Tempest",
-      "Evolution Stage 3: membuka Watch Until Dawn: Makeup, idle animation baru, beberapa pose, special effect yang lebih kuat, dan alternative details untuk beberapa bagian"
+      "Evolusi: Nighttime Encore: Moon Stealer (Stage 1), Fire Robber (Stage 2), Dream Seizer (Stage 3), dan Star Catcher setelah glow up penuh",
+      "Resonance: tiap 10 Resonance dapat satu piece 4-star atau lebih, tiap 20 Resonance dapat satu piece 5-star, dan Ocean's Blessing bisa dipakai sekali untuk memilih 1 piece",
+      "Decoration: Soundfield Tempest bisa didapat setelah mencapai 160 Resonance di \"Ride the Rhythm\""
      ],
      "en": [
-      "Attribute: the Main Attribute of the outfit Nighttime Encore is Sweet",
-      "Outfit Ability: Starlit Duet puts Nikki in the Twinlight state with two independent energies, Starlight and Nightshadow, which can be consumed to activate a Revelry Soundfield",
-      "Revelry Soundfield: Starlight: collecting in the open world grants an extra reward; Revelry Soundfield: Nightshadow: purifying Esselings grants an extra reward",
+      "Attribute: the Main Attribute of the Nighttime Encore outfit is Sweet",
+      "Outfit Ability: Starlit Duet unlocks once the outfit is complete, and all pieces except makeup can switch details between Starlight Form and Nightshadow Form",
+      "Starlit Duet: puts Nikki in the Twinlight state with two energies, Starlight and Nightshadow, used to activate Revelry Soundfield",
+      "Revelry Soundfield: Starlight: gathering in the open world gives extra rewards; Revelry Soundfield: Nightshadow: purifying Esselings gives extra rewards",
       "Limits: Starlit Duet cannot be used in indoor stages, dungeons, or boss challenges",
-      "Decoration: Soundfield Tempest is available after reaching 160 Resonances in \"Ride the Rhythm\"",
-      "Evolution Stage 1: unlocks the pose Heartstrings in Harmony",
-      "Evolution Stage 2: unlocks the Framed Moment item Into the Melody, and Soundfield Tempest: Radiance through Blazing Wave Heartchime: Soundfield Tempest",
-      "Evolution Stage 3: unlocks Watch Until Dawn: Makeup, a new idle animation, multiple poses, enhanced special effects, and more alternative details for certain pieces"
+      "Evolution: Nighttime Encore: Moon Stealer (Stage 1), Fire Robber (Stage 2), Dream Seizer (Stage 3), and Star Catcher after a full glow up",
+      "Resonance: every 10 Resonances guarantees a 4-star or higher piece, every 20 guarantees a 5-star piece, and Ocean's Blessing can be used once to select 1 piece",
+      "Decoration: Soundfield Tempest can be claimed after reaching 160 Resonance attempts in \"Ride the Rhythm\""
      ]
     },
     "besar": true
@@ -20952,7 +20952,10 @@
   "1588771364117020763": "cdc2b15509b5",
   "1588771614567432335": "edfc7fb0d7e0",
   "1588771658372485263": "fab744e67cbd",
-  "1588771559449825341": "f24a60b9e1a8"
+  "1588771559449825341": "f24a60b9e1a8",
+  "1588771781941010504": "9391a6580b62",
+  "1588771810076524678": "99154a7b637b",
+  "1588771746411188287": "c4c176c64b18"
  },
  "grupPada": [
   "2027-01-01T11:07:11.545Z",
