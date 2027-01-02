@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-02T15:13:15.065Z",
+ "updatedAt": "2027-01-02T15:31:53.773Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -3185,6 +3185,20 @@
    }
   ],
   "build-an-army": [
+   {
+    "id": "1588941234703958208",
+    "waktu": "2027-01-02T15:23:12.432Z",
+    "url": "https://discord.com/channels/1584761099834757211/1587161313467961446/1588940735489773720",
+    "jenis": "update",
+    "judul": {
+     "id": "Patch Wizard Event: buff untuk Wizard dan reward event",
+     "en": "Wizard Event patch: buffs for Wizards and event rewards"
+    },
+    "isi": {
+     "id": "Delapan Crown Shop Wizards di-buff, harga Crown Shop turun, dan Crowns dari battle naik. Ada boost 2× Crowns sampai 2 Januari 2027 17:00 UTC. Rejoin server agar perubahan berlaku.",
+     "en": "All eight Crown Shop Wizards are buffed, Crown Shop prices are lower, and battles earn more Crowns. A 2× Crowns boost runs until 2 January 2027 17:00 UTC. Rejoin the server to apply the changes."
+    }
+   },
    {
     "id": "1588911115826499618",
     "waktu": "2027-01-02T13:20:35.204Z",
@@ -22162,7 +22176,8 @@
   "1588934895835604669": "382d44b06818",
   "1588934958318752008": "b3aa0338e257",
   "1588934986483623892": "b3471caa20d4",
-  "1588934956695603469": "e1bb6963d37f"
+  "1588934956695603469": "e1bb6963d37f",
+  "1588941234703958208": "debdd394296a"
  },
  "grupPada": [
   "2027-01-02T11:59:50.926Z",
