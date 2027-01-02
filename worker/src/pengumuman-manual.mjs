@@ -264,11 +264,21 @@ export const PENGUMUMAN_MANUAL = [
     teks: "CODE:\nWOW500LIKES!", kode: [{ code: "WOW500LIKES!" }] },
   { game: "the-woods", platform: "roblox", waktu: "2026-12-12T18:39:29Z", server: "The Woods #announcements", url: "https://discord.com/channels/1563026875016544287/1563044810145931364/1581379988836323450", dariTeks: true, mati: true,
     teks: "UPD CODES:\n\nUPD2WOOO!\nSORRY4_2SHUTDOWNS!", kode: [{ code: "UPD2WOOO!" }, { code: "SORRY4_2SHUTDOWNS!" }] },
-  { game: "the-woods", platform: "roblox", waktu: "2026-12-24T17:00:43Z", server: "The Woods #codes", url: "https://discord.com/channels/1563026875016544287/1579264971148234752/1585703785747980360", dariTeks: true,
+  { game: "the-woods", platform: "roblox", waktu: "2026-12-24T17:00:43Z", server: "The Woods #codes", url: "https://discord.com/channels/1563026875016544287/1579264971148234752/1585703785747980360", dariTeks: true, masihAktif: "2027-01-01T18:00:00Z",
     teks: "NEW CODES\n2K6K - 2,000 Credits + Color Crate + Gun Skin Crate\nXMAS - 1,500 Credits + Color Crate + Gun Skin Crate\nTELEKINESIS - 1,000 Credits + Gun Skin Crate\nRedeem in Menu > Codes",
-    kode: [{ code: "2K6K", reward: "2,000 Credits + Color Crate + Gun Skin Crate" }, { code: "XMAS", reward: "1,500 Credits + Color Crate + Gun Skin Crate" }, { code: "TELEKINESIS", reward: "1,000 Credits + Gun Skin Crate" }] },
-  { game: "the-woods", platform: "roblox", waktu: "2026-12-24T17:45:31Z", server: "The Woods #announcements", url: "https://discord.com/channels/1563026875016544287/1563044810145931364/1585715058447614268", dariTeks: true,
-    teks: "New Code: 3k and this is the final one", kode: [{ code: "3k" }] },
+    kode: [{ code: "2K6K", reward: "2,000 Credits + Color Crate + Gun Skin Crate" }, { code: "XMAS", reward: "1,500 Credits + Color Crate + Gun Skin Crate", endsAt: "2027-01-03T23:59:59Z" }, { code: "TELEKINESIS", reward: "1,000 Credits + Gun Skin Crate" }] },
+  { game: "the-woods", platform: "roblox", waktu: "2026-12-24T17:45:31Z", server: "The Woods #announcements", url: "https://discord.com/channels/1563026875016544287/1563044810145931364/1585715058447614268", dariTeks: true, masihAktif: "2027-01-01T18:00:00Z",
+    teks: "New Code: 3k and this is the final one", kode: [{ code: "3k", reward: "1,000 credits" }] },
+  // Update 5 (1 Jan 2027). Hadiah dan daftar kode aktif dari wiki Fandom yang diumumkan resmi di #game-wiki 1 Jan: semua kode
+  // 24 Des masih tercantum aktif, XMAS "Expires January 3, 2027". NEWYEARS tidak ada di wiki, tapi #codes mengulangnya 1 Jan 18.24 UTC.
+  { game: "the-woods", platform: "roblox", waktu: "2027-01-01T17:40:54Z", server: "The Woods #codes", url: "https://discord.com/channels/1563026875016544287/1579264971148234752/1588612865827274753", dariTeks: true,
+    teks: "NEW CODES\n5KLIKES: thank you for 5,000 likes!\nMAGNETISM: for this update.\nNext code at 8K likes!",
+    kode: [{ code: "5KLIKES", reward: "2,000 credits + Gun Skin Crate + Color Crate" }, { code: "MAGNETISM", reward: "1,500 credits + Gun Skin Crate + Color Crate" }] },
+  { game: "the-woods", platform: "roblox", waktu: "2027-01-01T18:24:00Z", server: "The Woods #codes", url: "https://discord.com/channels/1563026875016544287/1579264971148234752/1588624014191104053", dariTeks: true,
+    teks: "Also New Year code is NEWYEARS", kode: [{ code: "NEWYEARS" }] },
+  // 3KLIKES cuma ada di wiki resmi itu (halaman Codes, 1 Jan 16.52 UTC).
+  { game: "the-woods", platform: "roblox", waktu: "2027-01-01T16:52:32Z", server: "The Woods official wiki", url: "https://the-woods-roblox.fandom.com/wiki/Codes", dariTeks: true,
+    teks: "Active codes: 3KLIKES 1,000 credits", kode: [{ code: "3KLIKES", reward: "1,000 credits" }] },
   // Roll for Cars — "Code Master List" di #codes (ekspor pemilik situs 21 Des 2026). Satu pesan, dua masa berlaku: empat kode
   // tanpa batas waktu, dan delapan kode Admin Abuse 24 jam (acaranya 20 Des 15.00 UTC, daftarnya ditulis 15.47).
   // `cek: true` pada empat kode tanpa batas waktu: 21 Des sekitar 19.10 UTC daftar itu ditulis ulang dan
