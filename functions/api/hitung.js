@@ -8,16 +8,41 @@
 //   POST /api/hitung { e: [["salin", "roblox/fisch"], ["beranda", "trend>roblox/fisch"], …] }
 //   Kunjungan dari luar situs: ["masuk", "www.google.com"]; negaranya ditambahkan di
 //   sini dari Cloudflare, jadi yang tersimpan "google>US" (sumber-kunjungan.mjs).
+//   Saat halaman ditinggalkan ikut dikirim (boleh tanpa `e`), lihat hitung-halaman.mjs:
+//     h: ["/en/roblox/fisch/guide/", asli, baca, g50, g90, detik, hp]
 //   → { ok, n } (n = kejadian yang tercatat; kejadian tak sah dibuang diam-diam)
 //   GET /api/hitung?populer=1 → { ok, game: ["roblox/fisch", …] } urutan game yang paling banyak
 //   dibuka & dicari 7 hari terakhir, dan `panduan`: urutan game yang panduannya paling banyak
 //   dibuka. TANPA angkanya (dibaca bot: worker/baca-populer.mjs)
 
 import { pastikanSkema, catat, saring, urutanPopuler, urutanPanduan, JENIS_GAME } from "../../worker/src/hitung-core.mjs";
+import { BATAS, bacaTulis, bobotRinci, catatHalaman, jalurSah, saringHalaman, tambahTulis } from "../../worker/src/hitung-halaman.mjs";
 import { gameSah } from "../../worker/src/laporan-core.mjs";
 import { muatIndeks, tolakLintasSitus } from "../../worker/src/cf-bersama.mjs";
 
 const jawab = (obj, status = 200) => new Response(JSON.stringify(obj), { status, headers: { "content-type": "application/json; charset=utf-8" } });
+
+// Bot yang mengaku bot. "CUBOT" itu merek HP.
+const BOT = /(?<!cu)bot\b|crawl|spider|slurp|headless|lighthouse/i;
+
+// Daftar game dan alamat halaman yang benar-benar ada, dari build yang sama. Diingat per isolate.
+let daftar = null;
+async function muatDaftar(env, url) {
+  const { game: indeks } = await muatIndeks(env, url); // di-memo 10 menit di sana
+  if (daftar?.indeks === indeks) return daftar;
+  const game = gameSah(indeks);
+  if (!game.size) return { game: null, jalur: null };
+  let jalur = null;
+  try {
+    const r = await env.ASSETS.fetch(new URL("/hitung-hal.json", url));
+    if (r.ok) jalur = jalurSah({ game, hal: new Set((await r.json()).h) });
+  } catch {
+    /* tanpa daftar halaman: rincian tak dicatat, hitungan dasar tetap */
+  }
+  const baru = { indeks, game, jalur };
+  if (jalur) daftar = baru;
+  return baru;
+}
 
 export async function onRequestGet({ request, env }) {
   if (!env.DB) return jawab({ ok: false, alasan: "db" }, 503);
@@ -44,18 +69,29 @@ export async function onRequestPost({ request, env }) {
   } catch {
     return jawab({ ok: false, alasan: "json" }, 400);
   }
-  // Daftar game asli (indeks Cari Cepat, di-memo 10 menit per isolate). Bila
-  // gagal dimuat, tetap mencatat — dengan jatah kunci untuk semua jenis.
-  let game = null;
+  if (BOT.test(request.headers.get("user-agent") ?? "")) return jawab({ ok: true, n: 0 });
+  // Daftar game asli (indeks Cari Cepat). Bila gagal dimuat, tetap mencatat — dengan
+  // jatah kunci untuk semua jenis, dan tanpa rincian.
+  let game = null, jalur = null;
   try {
-    game = gameSah((await muatIndeks(env, request.url)).game);
-    if (!game.size) game = null;
+    ({ game, jalur } = await muatDaftar(env, request.url));
   } catch {
     /* tanpa indeks */
   }
-  const peta = saring(b?.e, { gameSah: game, negara: request.cf?.country ?? request.headers.get("cf-ipcountry") });
+  const hal = saringHalaman(b?.h, jalur);
+  const peta = b?.h && b.e === undefined ? new Map() : saring(b?.e, { gameSah: game, jalur, negara: request.cf?.country ?? request.headers.get("cf-ipcountry") });
   if (!peta) return jawab({ ok: false, alasan: "e" }, 400);
-  if (!peta.size) return jawab({ ok: true, n: 0 });
+  if (!peta.size && !hal) return jawab({ ok: true, n: 0 });
   await pastikanSkema(env.DB);
-  return jawab({ ok: true, n: await catat(env.DB, peta, Date.now(), { tanpaBatas: game ? JENIS_GAME : [] }) });
+  // Rem harian: jatah tulis D1 dipakai bersama suara & laporan kode (hitung-halaman.mjs).
+  const hariIni = await bacaTulis(env.DB);
+  if (hariIni >= BATAS.semua) return jawab({ ok: true, n: 0 });
+  const bobot = bobotRinci(hariIni), tulis = { n: 0 };
+  let n = await catat(env.DB, peta, Date.now(), { tanpaBatas: game ? JENIS_GAME : [], bobot, tulis });
+  if (hal && bobot) {
+    tulis.n += await catatHalaman(env.DB, hal, Date.now(), bobot);
+    n++;
+  }
+  await tambahTulis(env.DB, tulis.n);
+  return jawab({ ok: true, n });
 }

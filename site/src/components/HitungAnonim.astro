@@ -2,8 +2,14 @@
 // Penghitung anonim pemakaian situs — pasangan functions/api/hitung.js (Des
 // 2026). Yang dihitung & alasannya: worker/src/hitung-core.mjs. Hanya jenis
 // kejadian + kunci (mis. "salin", "roblox/fisch"; untuk kunjungan dari luar,
-// NAMA situs asalnya saja, bukan alamat lengkap); tanpa ID perangkat, IP,
-// cookie, atau penyimpanan apa pun di browser. Lihat halaman Privasi.
+// NAMA situs asalnya saja, bukan alamat lengkap); tanpa ID perangkat, IP, atau
+// cookie. Satu-satunya yang disimpan di browser adalah pilihan TIDAK mau dihitung
+// (tombol di halaman Privasi). Lihat halaman Privasi.
+//
+// Sejak Jan 2027 juga per halaman: dibuka orang sungguhan (ada sentuhan/gerakan,
+// bukan browser yang dijalankan program), berapa detik dilihat, sampai mana
+// digulir, dari halaman mana, dan bagian apa yang diklik. Arti tiap angka:
+// worker/src/hitung-halaman.mjs.
 //
 // Kejadian dikumpulkan lalu dikirim sekaligus (maks 4 detik kemudian, atau saat
 // halaman ditinggalkan — fetch keepalive tetap terkirim walau pindah halaman).
@@ -12,25 +18,39 @@
 ---
 
 <script>
+  import { TAK_DIHITUNG } from "../lib/tak-dihitung.mjs";
+
   type Kejadian = [string, string];
   const PROD = import.meta.env.PROD;
+  /** Pengunjung ini memilih tak dihitung (halaman Privasi). */
+  const DIAM = (() => {
+    try {
+      return localStorage.getItem(TAK_DIHITUNG) === "1";
+    } catch {
+      return false;
+    }
+  })();
   const antrian: Kejadian[] = [];
   const sudah = new Set<string>(); // satu kejadian identik dihitung sekali per halaman
   let timer = 0;
 
-  function kirim() {
+  /** @param pergi halaman sedang ditinggalkan: catatan kunjungannya (`h`) ikut dikirim. */
+  function kirim(pergi = false) {
     clearTimeout(timer);
     timer = 0;
-    while (antrian.length) {
+    let h = pergi ? catatanHalaman() : null;
+    while (antrian.length || h) {
       const e = antrian.splice(0, 20);
+      const isi = { ...(e.length ? { e } : {}), ...(h ? { h } : {}) };
+      h = null;
       if (!PROD) {
-        ((window as any).__kgHitungLog ??= []).push(...e);
+        ((window as any).__kgHitungLog ??= []).push(isi);
         continue;
       }
       fetch("/api/hitung", {
         method: "POST",
         headers: { "content-type": "application/json" },
-        body: JSON.stringify({ e }),
+        body: JSON.stringify(isi),
         keepalive: true,
       }).catch(() => {});
     }
@@ -38,7 +58,7 @@
 
   /** Catat satu kejadian. `unik` = penanda tambahan supaya klik berulang pada hal yang sama tak dihitung dobel. */
   function hitung(jenis: string, kunci: string, unik = "") {
-    if (!kunci) return;
+    if (DIAM || !kunci) return;
     const tanda = `${jenis}|${kunci}|${unik}`;
     if (sudah.has(tanda)) return;
     sudah.add(tanda);
@@ -47,8 +67,8 @@
     else if (!timer) timer = window.setTimeout(kirim, 4000);
   }
   (window as any).kgHitung = hitung;
-  addEventListener("pagehide", kirim);
-  document.addEventListener("visibilitychange", () => document.visibilityState === "hidden" && kirim());
+  addEventListener("pagehide", () => kirim(true));
+  document.addEventListener("visibilitychange", () => document.visibilityState === "hidden" && kirim(true));
 
   /** "/id/roblox/fisch/" → "roblox/fisch"; luar situs → "luar:host". */
   function tujuan(href: string): string {
@@ -91,9 +111,12 @@
   }
 
   // ---------- Halaman game yang dibuka (untuk "Game populer" di beranda) ----------
-  const GAME = /^(game|roblox)\/[a-z0-9-]+/.exec(tujuan(location.href))?.[0];
+  const gameDari = (t: string) => /^(game|roblox)\/[a-z0-9-]+/.exec(t)?.[0];
+  const GAME = gameDari(tujuan(location.href));
   const NAV = performance.getEntriesByType("navigation")[0] as PerformanceNavigationTiming | undefined;
-  if (GAME && !navigator.webdriver && NAV?.type !== "reload" && NAV?.type !== "back_forward") {
+  /** Halaman ini benar-benar dibuka sekarang: bukan muat ulang, bukan tombol kembali, bukan program. */
+  const DIBUKA = !navigator.webdriver && NAV?.type !== "reload" && NAV?.type !== "back_forward";
+  if (GAME && DIBUKA) {
     const buka = () => {
       hitung("buka", GAME);
       if (/^(game|roblox)\/[a-z0-9-]+\/(panduan|guide)(\/|$)/.test(tujuan(location.href))) hitung("panduan", GAME); // "Panduan terpopuler"
@@ -101,6 +124,102 @@
     if ((document as any).prerendering) document.addEventListener("prerenderingchange", buka, { once: true });
     else buka();
   }
+
+  // ---------- Kunjungan halaman ini: orang sungguhan, lama dilihat, sampai mana ----------
+  let asli = false; // sudah ada gerakan orang
+  let aktif = 0; // ms dilihat
+  let sejak = document.visibilityState === "visible" ? performance.now() : 0; // 0 = sedang tak terlihat
+  let bawah = 0; // titik terbawah yang pernah terlihat (px dari atas halaman)
+  let jauh = 0; // bagian isi utama yang sudah terlihat, 0–1
+  let terkirim = [0, 0, 0, 0, 0, 0]; // asli, baca, g50, g90, detik, hp (KOLOM di hitung-halaman.mjs)
+  let kiriman = 0;
+
+  /** Tambahkan waktu sejak gerakan terakhir. Diam lebih dari semenit = ditinggal, tak dihitung. */
+  function jalan() {
+    if (!sejak) return;
+    const kini = performance.now();
+    aktif += Math.min(kini - sejak, 60_000);
+    sejak = kini;
+  }
+  const lihat = () => (bawah = Math.max(bawah, scrollY + innerHeight));
+
+  /** Yang BERTAMBAH sejak kiriman terakhir, atau null bila tak ada yang berarti. */
+  function catatanHalaman(): (string | number)[] | null {
+    if (!asli || kiriman >= 6) return null;
+    jalan();
+    const r = document.querySelector("main")?.getBoundingClientRect();
+    if (r?.height) jauh = Math.max(jauh, (bawah - (r.top + scrollY)) / r.height);
+    const detik = Math.min(1800, Math.round(aktif / 1000));
+    const hp = kiriman ? terkirim[5] : +matchMedia("(pointer: coarse)").matches; // ditentukan sekali
+    const kini = [1, +(detik >= 30), +(jauh >= 0.5), +(jauh >= 0.9), detik, hp];
+    const beda = kini.map((v, i) => v - terkirim[i]);
+    if (!beda.slice(0, 4).some(Boolean) && beda[4] < 5) return null;
+    terkirim = kini;
+    kiriman++;
+    return [location.pathname, ...beda];
+  }
+
+  if (DIBUKA && !DIAM) {
+    const gerak = (ev: Event) => {
+      if (!ev.isTrusted || !sejak) return;
+      if (asli && performance.now() - sejak < 1000) return; // gerak mouse datang puluhan kali per detik
+      jalan();
+      if (asli) return;
+      asli = true;
+      lihat();
+      if (ASAL) {
+        hitung("masuk-asli", ASAL);
+        hitung("masuk-hal", `${ASAL}>${location.pathname}`);
+      } else if (document.referrer) {
+        const dari = new URL(document.referrer);
+        if (dari.origin === location.origin) hitung("pindah", `${dari.pathname}>${location.pathname}`);
+      }
+    };
+    for (const jenis of ["pointerdown", "pointermove", "touchstart", "wheel", "keydown"]) addEventListener(jenis, gerak, { passive: true, capture: true });
+    // Gulir saja bukan tanda orang: program juga bisa menggulir.
+    addEventListener("scroll", () => (lihat(), jalan()), { passive: true });
+    const tampil = () => {
+      if (document.visibilityState === "visible") sejak ||= performance.now();
+      else {
+        jalan();
+        sejak = 0;
+      }
+    };
+    document.addEventListener("visibilitychange", tampil);
+    addEventListener("pageshow", tampil); // kembali lewat tombol back: halaman yang sama dilanjutkan
+  }
+
+  // ---------- Klik di halaman GAME, per bagian ----------
+  /** Bagian yang diklik (BAGIAN di hitung-halaman.mjs). "" = tak dicatat di sini; pindah halaman sudah tercatat di halaman tujuannya. */
+  function bagianGame(a: HTMLAnchorElement): string {
+    if (a.hasAttribute("data-copy")) return "tukar"; // TUKAR ↗ ke situs resmi game mobile
+    const u = new URL(a.href, location.href);
+    if (!/^https?:$/.test(u.protocol)) return "";
+    if (u.origin === location.origin) {
+      if (u.pathname === location.pathname) return u.hash && a.closest("main") ? "isi" : ""; // daftar isi
+      const g = gameDari(tujuan(a.href));
+      return g && g !== GAME && !/^roblox\/(genre|promo-codes|codes-this-week)$/.test(g) ? "game-lain" : "";
+    }
+    const h = u.hostname.replace(/^www\./, "");
+    if (/^(wa\.me|t\.me|api\.whatsapp\.com)$/.test(h) || /\/(sharer|share|intent)\b/.test(u.pathname)) return "bagikan";
+    if (h === "discord.gg" || (h === "discord.com" && u.pathname.startsWith("/invite/"))) return "discord"; // tautan pesan = sumber, bukan ajakan gabung
+    if ((h === "roblox.com" && u.pathname.startsWith("/games/")) || /^(play\.google\.com|apps\.apple\.com)$/.test(h)) return "mainkan";
+    if (/(^|\.)youtube\.com$|^youtu\.be$/.test(h)) return "youtube";
+    return "luar";
+  }
+  document.addEventListener(
+    "click",
+    (ev) => {
+      const a = (ev.target as Element).closest?.("a[href]") as HTMLAnchorElement | null;
+      if (!a) return;
+      // Di daftar kode, gamenya ada di kartunya.
+      const kartu = (a.closest("[data-code-card][data-href]") as HTMLElement | null)?.dataset.href;
+      const game = GAME ?? (kartu && a.hasAttribute("data-copy") ? gameDari(tujuan(kartu)) : undefined);
+      const bagian = game && bagianGame(a);
+      if (bagian) hitung("klik", `${game}>${bagian}`);
+    },
+    true,
+  );
 
   // ---------- Klik di BERANDA, per bagian ----------
   const BERANDA = /^\/(id|en)\/?$/.test(location.pathname);

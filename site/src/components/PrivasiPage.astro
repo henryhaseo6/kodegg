@@ -8,10 +8,10 @@ import { route, langPaths } from "../lib/routes.mjs";
 const { lang } = Astro.props;
 const id = lang === "id";
 
-const effective = id ? "Berlaku sejak Juli 2026 · diperbarui Desember 2026" : "Effective July 2026 · updated December 2026";
+const effective = id ? "Berlaku sejak Juli 2026 · diperbarui Januari 2027" : "Effective July 2026 · updated January 2027";
 const sections = id
   ? [
-      { h: "Ringkasan", p: "KodeGG tidak memungut data pribadi, tidak memakai akun, dan tidak melacak aktivitasmu. Kami hanya menyimpan yang benar-benar diperlukan agar fitur berjalan — dijelaskan di bawah." },
+      { h: "Ringkasan", p: "KodeGG tidak memungut data pribadi, tidak memakai akun, dan tidak membuat catatan tentang siapa kamu. Kami hanya menyimpan yang benar-benar diperlukan agar fitur berjalan — dijelaskan di bawah." },
       { h: "Notifikasi push", p: "Kalau kamu mengaktifkan notifikasi (ikon lonceng), browser membuat “push subscription” berisi alamat endpoint + kunci enkripsi. Kami menyimpannya di server (Cloudflare KV) bersama daftar game dan jenis notifikasi yang kamu pilih (kode baru dan/atau pengingat event yang mau berakhir), semata-mata untuk mengirim pemberitahuan itu. Matikan notifikasi kapan saja lewat ikon lonceng — subscription-mu langsung dihapus. Data ini tidak mengidentifikasi dirimu ke kami." },
       { h: "Penyimpanan lokal", p: "Game favorit dan preferensi notifikasi disimpan di browser-mu sendiri (localStorage), tidak dikirim ke kami — kecuali daftar game & jenis notifikasi pilihanmu yang ikut terkirim saat kamu mengaktifkan notifikasi (lihat di atas). Kalau kamu memakai KodeGG sebagai aplikasi, bahasa yang terakhir kamu pilih juga disimpan di sana supaya aplikasi dibuka lagi dalam bahasa itu; pilihan ini tidak dikirim ke kami. Menghapus data situs di browser akan menghapusnya." },
       { h: "Analitik ringkas (tanpa cookie)", p: "Kami memakai Cloudflare Web Analytics untuk melihat jumlah kunjungan & halaman populer secara agregat — TANPA cookie, tanpa sidik jari perangkat, dan tanpa data yang mengidentifikasi kamu. Tidak ada Google Analytics, pixel iklan, atau pelacak yang membangun profil pengguna. Kami tidak menjual data apa pun." },
@@ -19,13 +19,17 @@ const sections = id
       { h: "Lapor kode baru", p: "Kalau kamu melaporkan kode (atau menekan ✓ / ✕ di kode laporan komunitas), kami menyimpan kode yang kamu ketik, game-nya, waktu laporan, ID perangkat acak yang sama, dan sidik IP yang sudah di-hash satu arah — IP aslinya tidak disimpan. Sidik itu dipakai membatasi jumlah laporan per jam dan memastikan kode baru tampil hanya bila dilaporkan dari beberapa jaringan berbeda. Yang ditampilkan ke pengunjung lain hanya kodenya dan jumlah konfirmasi (14 hari terakhir); siapa pelapornya tidak pernah ditampilkan." },
       { h: "Riwayat kontribusi", p: "Setiap ✓ / ✕ dan laporan kode yang kami terima juga dicatat di riwayat internal, termasuk saat kamu mengganti atau mencabutnya, dengan ID perangkat acak dan sidik IP ber-hash yang sama (tanpa IP asli). Riwayat ini tidak pernah ditampilkan ke publik. Kami memakainya untuk menilai mutu laporan, menjaga situs dari penyalahgunaan, dan supaya kontribusi dari browser-mu bisa dipindah ke akun kalau suatu hari fitur akun tersedia. Riwayat disimpan selama fitur komunitas berjalan. Statistik \"Kontribusi kamu\" di halaman Saya dihitung di browser-mu sendiri dari data lokal. Ingin riwayatmu dihapus? Kirim ID perangkatmu (di penyimpanan lokal browser, dengan nama kodegg:dev) ke email di bawah." },
       { h: "Hitungan pemakaian aplikasi", p: "Kalau kamu membuka KodeGG sebagai aplikasi (dipasang ke layar utama), kami menambah hitungan harian anonim: berapa kali aplikasi dibuka, berapa perangkat yang membukanya hari itu, dan berapa kali aplikasi dipasang. Yang tersimpan hanya angka per hari — tanpa ID perangkat, IP, atau halaman yang kamu buka. Penanda \"sudah dihitung hari ini\" disimpan di perangkatmu sendiri. Di browser biasa tidak ada yang dikirim." },
-      { h: "Hitungan pemakaian situs (anonim)", p: "Untuk tahu bagian situs mana yang berguna, kami menghitung beberapa kejadian sebagai angka per hari: tombol SALIN yang ditekan (per game), tautan di beranda yang diklik (per bagian), halaman game dan panduan yang dibuka (per game, untuk menyusun daftar Game populer dan Panduan terpopuler), hasil Cari Cepat yang dipilih, dan teks pencarian yang tidak menemukan apa pun (dipotong 40 huruf), supaya kami tahu game apa yang belum ada. Untuk kunjungan yang datang dari luar, kami juga menghitung nama situs atau aplikasi asalnya (misalnya Google, bukan alamat lengkap atau kata kuncinya), negara koneksinya (dari Cloudflare), dan apakah ada kode yang disalin di halaman itu. Yang tersimpan hanya angkanya, misalnya \"15 Des · SALIN · Blox Fruits · 37\" atau \"24 Des · Google · Indonesia · 52\": tanpa ID perangkat, IP, cookie, atau apa pun yang bisa menghubungkannya ke kamu." },
+      { h: "Hitungan pemakaian situs (anonim)", tombol: true, p: [
+        "Untuk tahu bagian situs mana yang berguna, kami menghitung beberapa kejadian sebagai angka per hari: tombol SALIN yang ditekan (per game), tautan di beranda yang diklik (per bagian), tautan di halaman game yang diklik (per jenis, misalnya tombol Discord atau daftar isi), halaman game dan panduan yang dibuka (per game, untuk menyusun daftar Game populer dan Panduan terpopuler), hasil Cari Cepat yang dipilih, dan teks pencarian yang tidak menemukan apa pun (dipotong 40 huruf), supaya kami tahu game apa yang belum ada.",
+        "Per halaman, kami juga menjumlahkan berapa kali halaman itu dibuka orang sungguhan (bukan program), berapa detik dilihat, sampai mana digulir, apakah layarnya layar sentuh, dan perpindahan dari satu halaman KodeGG ke halaman berikutnya. Untuk kunjungan yang datang dari luar, kami menghitung nama situs atau aplikasi asalnya (misalnya Google, bukan alamat lengkap atau kata kuncinya), halaman pertama yang dibuka, negara koneksinya (dari Cloudflare), dan apakah ada kode yang disalin di halaman itu.",
+        "Yang tersimpan hanya jumlahnya, misalnya \"15 Des · SALIN · Blox Fruits · 37\" atau \"2 Jan · panduan Fisch · dibuka 40 kali · dilihat 5.200 detik\": tanpa ID perangkat, IP, cookie, atau apa pun yang bisa menghubungkannya ke kamu. Kunjunganmu dari halaman ke halaman tidak disambung menjadi satu riwayat. Kalau kamu tetap tidak mau ikut dihitung, tekan tombol di bawah. Pilihan itu disimpan di browser ini saja.",
+      ] },
       { h: "Bahasa halaman depan", p: "Saat kamu membuka kodegg.com tanpa alamat halaman, kami membaca negara asal koneksimu (dari Cloudflare) dan bahasa browser-mu untuk memilih versi Indonesia atau Inggris. Pilihan itu tidak kami catat." },
       { h: "Pihak ketiga", p: "Gambar cover game dimuat dari CDN Apple, dan font dari penyedia web font. Pengiriman notifikasi push melewati layanan push browser-mu (mis. Google/Mozilla/Apple) sesuai standar web — kami tidak mengontrol kebijakan mereka." },
       { h: "Kontak", p: "Ada pertanyaan soal privasi atau ingin datamu dihapus? Email support@kodegg.com." },
     ]
   : [
-      { h: "Overview", p: "KodeGG collects no personal data, uses no accounts, and doesn't track your activity. We store only what's strictly needed for features to work — explained below." },
+      { h: "Overview", p: "KodeGG collects no personal data, uses no accounts, and keeps no record of who you are. We store only what's strictly needed for features to work — explained below." },
       { h: "Push notifications", p: "If you enable notifications (the bell icon), your browser creates a “push subscription” containing an endpoint address + encryption keys. We store it on our server (Cloudflare KV) along with the games and notification types you selected (new codes and/or reminders for events about to end), solely to send those notifications. Turn notifications off anytime via the bell — your subscription is deleted immediately. This data doesn't identify you to us." },
       { h: "Local storage", p: "Your favorite games and notification preferences are kept in your own browser (localStorage), not sent to us — except the games and notification types you pick, which are sent when you enable notifications (see above). If you use KodeGG as an app, the language you last picked is also kept there so the app opens in it next time; it is not sent to us. Clearing site data in your browser removes them." },
       { h: "Lightweight analytics (cookieless)", p: "We use Cloudflare Web Analytics to see aggregate visit counts & popular pages — with NO cookies, no device fingerprinting, and no data that identifies you. There's no Google Analytics, ad pixels, or profile-building trackers. We don't sell any data." },
@@ -33,7 +37,11 @@ const sections = id
       { h: "Reporting new codes", p: "If you report a code (or tap ✓ / ✕ on a community-reported code), we store the code you typed, the game, the time, the same random device ID, and a one-way hashed IP fingerprint — your actual IP is not stored. The fingerprint is used to limit reports per hour and to make sure a new code only appears once it's reported from several different networks. Other visitors only see the code and its confirmation counts (last 14 days); who reported it is never shown." },
       { h: "Contribution history", p: "Every ✓ / ✕ and code report we accept is also written to an internal history, including when you change or withdraw it, with the same random device ID and hashed IP fingerprint (never your actual IP). This history is never shown publicly. We use it to judge report quality, protect the site from abuse, and so your contributions from this browser can be moved to an account if accounts are ever added. It is kept for as long as the community features run. The \"Your contributions\" stats on the Me page are calculated in your own browser from local data. Want your history deleted? Send us your device ID (in your browser's local storage, named kodegg:dev) at the email below." },
       { h: "App usage counts", p: "If you open KodeGG as an app (installed to your home screen), we add to an anonymous daily count: how many times the app was opened, how many devices opened it that day, and how many times it was installed. Only per-day numbers are stored — no device ID, IP, or pages you view. The \"already counted today\" marker is kept on your own device. Nothing is sent when you use a regular browser." },
-      { h: "Anonymous site usage counts", p: "To learn which parts of the site are useful, we count a few events as per-day numbers: COPY buttons pressed (per game), homepage links clicked (per section), game and guide pages opened (per game, to build the Popular games and Most popular guides lists), Quick Search results chosen, and search text that found nothing (cut to 40 characters) so we know which games are missing. For visits that come from outside the site, we also count the name of the site or app you came from (for example Google, never the full address or your search terms), the country of your connection (from Cloudflare), and whether a code was copied on that page. Only the numbers are stored, for example \"15 Dec · COPY · Blox Fruits · 37\" or \"24 Dec · Google · Indonesia · 52\": no device ID, IP, cookie, or anything that could link them to you." },
+      { h: "Anonymous site usage counts", tombol: true, p: [
+        "To learn which parts of the site are useful, we count a few events as per-day numbers: COPY buttons pressed (per game), homepage links clicked (per section), links clicked on game pages (per type, such as the Discord button or the table of contents), game and guide pages opened (per game, to build the Popular games and Most popular guides lists), Quick Search results chosen, and search text that found nothing (cut to 40 characters) so we know which games are missing.",
+        "For each page, we also add up how many times a real person (not a program) opened it, how many seconds it was viewed, how far it was scrolled, whether the screen is a touchscreen, and moves from one KodeGG page to the next. For visits that come from outside the site, we count the name of the site or app you came from (for example Google, never the full address or your search terms), the first page opened, the country of your connection (from Cloudflare), and whether a code was copied on that page.",
+        "Only the totals are stored, for example \"15 Dec · COPY · Blox Fruits · 37\" or \"2 Jan · Fisch guide · opened 40 times · viewed for 5,200 seconds\": no device ID, IP, cookie, or anything that could link them to you. Your visits from page to page are never joined into one history. If you still don't want to be counted, press the button below. That choice is kept in this browser only.",
+      ] },
       { h: "Homepage language", p: "When you open kodegg.com without a page address, we read the country of your connection (from Cloudflare) and your browser language to choose the Indonesian or English version. We don't record that choice." },
       { h: "Third parties", p: "Game cover images load from Apple's CDN, and fonts from a web-font provider. Push delivery goes through your browser's push service (e.g. Google/Mozilla/Apple) per web standards — we don't control their policies." },
       { h: "Contact", p: "Privacy questions, or want your data deleted? Email support@kodegg.com." },
@@ -65,9 +73,46 @@ if (adsOn) {
     sections.map((s) => (
       <section>
         <h2>{s.h}</h2>
-        <p>{s.p}</p>
+        {[s.p].flat().map((p) => <p>{p}</p>)}
+        {s.tombol && (
+          <p>
+            <button type="button" class="kg-btn" data-tak-dihitung data-ya={id ? "Jangan hitung kunjunganku" : "Don't count my visits"} data-batal={id ? "Hitung lagi kunjunganku" : "Count my visits again"}>
+              {id ? "Jangan hitung kunjunganku" : "Don't count my visits"}
+            </button>
+            <span data-tak-status role="status" data-teks={id ? "Kunjungan dari browser ini tidak dihitung." : "Visits from this browser are not counted."} />
+          </p>
+        )}
       </section>
     ))
   }
 </main>
 <Footer lang={lang} updatedAt={null} />
+
+<script>
+  // Pilihan "jangan hitung kunjunganku": dibaca HitungAnonim & AppHitung di halaman berikutnya.
+  import { TAK_DIHITUNG } from "../lib/tak-dihitung.mjs";
+
+  const tombol = document.querySelector<HTMLButtonElement>("[data-tak-dihitung]");
+  const status = document.querySelector<HTMLElement>("[data-tak-status]");
+  if (tombol && status) {
+    const tampil = () => {
+      const diam = localStorage.getItem(TAK_DIHITUNG) === "1";
+      tombol.textContent = (diam ? tombol.dataset.batal : tombol.dataset.ya) ?? "";
+      status.textContent = diam ? (status.dataset.teks ?? "") : "";
+    };
+    try {
+      tampil();
+      tombol.addEventListener("click", () => {
+        if (localStorage.getItem(TAK_DIHITUNG) === "1") localStorage.removeItem(TAK_DIHITUNG);
+        else localStorage.setItem(TAK_DIHITUNG, "1");
+        tampil();
+      });
+    } catch {
+      tombol.hidden = true; // browser menolak penyimpanan: pilihannya tak bisa diingat
+    }
+  }
+</script>
+
+<style>
+  [data-tak-status] { display: block; margin-top: 8px; font-size: 13.5px; }
+</style>
