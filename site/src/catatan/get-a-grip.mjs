@@ -1,7 +1,8 @@
 // Catatan KodeGG untuk Get A Grip (Roblox, grup Intermediate Studios 33026353). Bahan: #game-updates, #codes, dan #announcements Discord
 // resminya (14 Okt sampai 23 Des 2026, diekspor pemilik situs 24 Des 2026; kodenya di worker/src/pengumuman-manual.mjs), serta deskripsi,
 // badge, dan event resminya di Roblox (API publik, 24 Des 2026). Apartments Update dari #game-updates, 1 Jan 2027 17:11 UTC; entri Update-nya
-// ditulis bot.
+// ditulis bot. Patch Notes 02.01.2027 dari channel yang sama, 2 Jan 04:58 UTC; jamnya dipakai sebagai akhir event Natal karena developer menulis
+// cocoa hunt dan hadiahnya sudah berakhir di situ. Entri Update-nya juga ditulis bot.
 //
 // Harga yang dipakai selalu yang terakhir disebut: isi ulang peluru dari 2.000 (6 Nov) menjadi 1.000 Cash (4 Des); PU-1 dari gamepass menjadi
 // 2.500 Cash (24 Des). Hadiah streak: catatan 29 Nov menyebut 7, 14, dan 30 hari (Cash dan peluru), judul dan badge 7, 30, dan 100 hari.
@@ -24,8 +25,9 @@ export default {
   },
   gambarMilik: "Intermediate Studios",
   gambarAsal: t("dari halaman dan event resminya di Roblox", "comes from its official Roblox page and event"),
-  diperbarui: "2027-01-01T18:24:00Z",
+  diperbarui: "2027-01-02T05:25:00Z",
   revisi: [
+    { waktu: "2027-01-02T05:25:00Z", di: ["panduan"], id: "Dibetulkan: PU sekarang hanya berfungsi di luar ruangan, dan Hot Cocoa Hunt serta hadiah Natal sudah berakhir. Ditambah: Firework box seharga 1.500 Cash dan tombol angka untuk membuka aplikasi HP.", en: "Corrected: the PU now only works outside, and the Hot Cocoa Hunt and the Christmas gift are over. Added: the Firework box for 1,500 Cash and the number keys that open phone apps." },
     { waktu: "2027-01-01T18:24:00Z", di: ["panduan"], id: "Dibetulkan: bunker kedua butuh bolt cutters untuk pintu utama dan crowbar untuk ventilasi, dan tombol C sekarang untuk jongkok. Ditambah: harga apartment dan rumah, Carabiner, dan letak Industrial Area.", en: "Corrected: the second bunker needs bolt cutters for the main door and a crowbar for the vent, and the C key is now for crouching. Added: apartment and house prices, the Carabiner and where the Industrial Area is." },
   ],
   ringkas: t(
@@ -35,13 +37,13 @@ export default {
   mendatang: [],
   ejaan: [],
   ditolak: t(
-    "Kode Get A Grip biasanya cuma bertahan sampai update besar berikutnya, sekitar seminggu. Jadi tukar secepatnya, dan salin huruf besarnya apa adanya.",
-    "Get A Grip codes usually last only until the next big update, about a week. Redeem them quickly, and copy the capital letters exactly.",
+    "Kode Get A Grip biasanya cuma bertahan sampai update besar berikutnya, sekitar seminggu. Jadi tukar secepatnya, dan salin huruf besarnya apa adanya. NEWYEAR datang bersama patch 2 Januari, dan developer meminta pemain masuk ke server baru untuk mendapat patch itu.",
+    "Get A Grip codes usually last only until the next big update, about a week. Redeem them quickly, and copy the capital letters exactly. NEWYEAR came with the 2 January patch, and the developers say to join a new server to get that patch.",
   ),
   tabel: [
     {
       judul: t("Harga alat dan barang", "Tool and item prices"),
-      ket: t("Dalam Cash, menurut catatan update resmi sampai 2 Januari. Harganya bisa berubah.", "In Cash, from the official update notes up to 1 January. Prices can change."),
+      ket: t("Dalam Cash, menurut catatan update resmi sampai 2 Januari. Harganya bisa berubah.", "In Cash, from the official update notes up to 2 January. Prices can change."),
       kolom: { id: ["Barang", "Harga", "Kegunaan"], en: ["Item", "Price", "What it does"] },
       data: {
         id: [
@@ -49,6 +51,7 @@ export default {
           ["Rusty Bolt Cutters", "2.500", "Memotong gembok. Punya 5 poin durability, dengan peluang aus 10% tiap potongan"],
           ["PU-1", "2.500", "Pistol suar. Di shop sejak Christmas Update Part 2"],
           ["Peluru PU-1 atau PU-4", "1.000", "Sekali isi: 5 untuk PU-1, 4 untuk PU-4"],
+          ["Firework box", "1.500", "Kembang api 6 shot, di sebelah rockets. Jangan berdiri terlalu dekat, karena sedikit menyakitkan"],
           ["Backpack", "1.500", "Muat 9 scrap"],
           ["Action camera", "10.000", "Merekam dengan autofokus, dari sudut pandang pertama atau ketiga"],
           ["Headphone", "300", "Wajib untuk aplikasi Music, yang hanya ada di HP baru. Dijual di toko 24/7"],
@@ -62,6 +65,7 @@ export default {
           ["Rusty Bolt Cutters", "2,500", "Cuts padlocks. 5 durability points, with a 10% chance to wear per cut"],
           ["PU-1", "2,500", "A flare gun. In the shop since Christmas Update Part 2"],
           ["PU-1 or PU-4 ammo", "1,000", "One refill gives 5 for the PU-1 or 4 for the PU-4"],
+          ["Firework box", "1,500", "Fireworks with 6 shots, next to the rockets. Do not stand too close, because they hurt a little"],
           ["Backpack", "1,500", "Holds 9 scrap"],
           ["Action camera", "10,000", "Films with autofocus, in first or third person"],
           ["Headphones", "300", "Needed for the Music app, which only runs on the new phones. Sold at the 24/7 shop"],
@@ -156,11 +160,12 @@ export default {
     },
     {
       judul: t("Event Natal 2026", "Christmas event 2026"),
-      ket: t("Berjalan sejak 12 Desember. Tanggal berakhirnya belum diumumkan.", "Running since 11 December. No end date has been announced."),
+      selesai: "2027-01-02T04:58:00Z",
+      ket: t("Berjalan sejak 12 Desember. Catatan patch 2 Januari menulis Hot Cocoa Hunt dan hadiah Natalnya sudah berakhir.", "Ran from 11 December. The 2 January patch notes say the Hot Cocoa Hunt and the Christmas gift are over."),
       baris: [
-        { nama: "Hot Cocoa Hunt", id: "Temukan 5 cangkir hot cocoa di map untuk gelar terbatas Christmas 2026.", en: "Find 5 cups of hot cocoa around the map for the limited Christmas 2026 title." },
-        { nama: t("Hadiah saat masuk", "Gift when you join"), id: "Pilih satu emote yang belum kamu punya, atau 1.000 Cash.", en: "Pick an emote you do not have yet, or 1,000 Cash." },
-        { nama: t("Bola salju", "Snowballs"), id: "Ambil salju dan lempar ke pemain lain. Sedikit sakit, tapi tidak bisa membunuh.", en: "Pick up snow and throw it at others. It hurts a little but cannot kill." },
+        { nama: "Hot Cocoa Hunt", id: "Ada 5 cangkir hot cocoa di map. Yang menemukan semuanya mendapat gelar terbatas Christmas 2026.", en: "There were 5 cups of hot cocoa around the map. Finding them all gave the limited Christmas 2026 title." },
+        { nama: t("Hadiah saat masuk", "Gift when you join"), id: "Pemain memilih satu emote yang belum dipunya, atau 1.000 Cash.", en: "Players picked an emote they did not have yet, or 1,000 Cash." },
+        { nama: t("Bola salju", "Snowballs"), id: "Ambil salju dan lempar ke pemain lain. Sedikit sakit, tapi tidak bisa membunuh. Developer tidak menyebut apakah ini ikut berakhir.", en: "Pick up snow and throw it at others. It hurts a little but cannot kill. The developers have not said whether this ended too." },
         { nama: t("Kereta Natal", "Christmas train"), id: "Melintas sejak Christmas Update Part 2 sampai Apartments Update. Menurut developer, keretanya baru kembali musim dingin berikutnya.", en: "Ran from Christmas Update Part 2 until the Apartments Update. The developers say it is gone until next winter." },
       ],
     },
@@ -171,7 +176,8 @@ export default {
         { nama: "M", id: "Buka peta. Ada juga aplikasi Map gratis di HP.", en: "Opens the map. There is also a free Map app on the phone." },
         { nama: "C", id: "Jongkok. Di Settings kamu bisa memilih ditahan atau toggle. Jongkok sambil lari untuk slide.", en: "Crouches. Choose hold or toggle in the settings. Crouch while you sprint to slide." },
         { nama: "X", id: "Pasang Carabiner, tali yang menahanmu saat terpeleset, juga di kereta dan bus.", en: "Clips the Carabiner, a rope that catches you when you slip, also on trains and buses." },
-        { nama: "Space", id: "Di sistem memanjat baru: menarik badanmu ke tepian atau melewati pagar.", en: "With the new climbing: pulls you up a ledge or over a fence." },
+        { nama: "Space", id: "Di sistem memanjat baru: menarik badanmu ke tepian atau melewati pagar dan tembok tipis.", en: "With the new climbing: pulls you up a ledge or over fences and thin walls." },
+        { nama: t("1 sampai 0", "1 to 0"), id: "Buka aplikasi di HP. Nyalakan dulu di Settings, Gameplay.", en: "Open the apps on your phone. Turn this on first in Settings, Gameplay." },
         { nama: "F", id: "Nyalakan headlamp. Tombol ini juga menyalakan dan mematikan lantern di pinggangmu.", en: "Turns on the headlamp. It also turns the lantern on your hip on and off." },
         { nama: "T", id: "Cek sisa peluru PU-1.", en: "Checks your PU-1 ammo." },
         { nama: "B", id: "Buka emote. Ganti halamannya dengan roda mouse.", en: "Opens emotes. Switch pages with the mouse wheel." },
@@ -211,8 +217,8 @@ export default {
       en: ["Where is the Industrial Area?", "At the last station of the freight train. This big area to explore arrived in the Apartments Update."],
     },
     {
-      id: ["Apa beda PU-1, PU-2, dan PU-4?", "Ketiganya menembakkan suar. PU-1 dijual di shop dengan Cash. PU-2 punya dua laras, memakai peluru PU-1, dan gratis untuk pemilik pass PU-1. PU-4 menembakkan empat suar berwarna sekali isi."],
-      en: ["What is the difference between PU-1, PU-2 and PU-4?", "All three fire flares. The PU-1 is sold in the shop for Cash. The PU-2 has two barrels, uses PU-1 rounds and is free if you own the PU-1 pass. The PU-4 fires four coloured flares per load."],
+      id: ["Apa beda PU-1, PU-2, dan PU-4?", "Ketiganya menembakkan suar. PU-1 dijual di shop dengan Cash. PU-2 punya dua laras, memakai peluru PU-1, dan gratis untuk pemilik pass PU-1. PU-4 menembakkan empat suar berwarna sekali isi. Sejak patch 2 Januari, PU hanya berfungsi di luar ruangan."],
+      en: ["What is the difference between PU-1, PU-2 and PU-4?", "All three fire flares. The PU-1 is sold in the shop for Cash. The PU-2 has two barrels, uses PU-1 rounds and is free if you own the PU-1 pass. The PU-4 fires four coloured flares per load. Since the 2 January patch, the PU only works outside."],
     },
     {
       id: ["Kenapa foto dan video di HP rusak pinggirnya?", "Itu bug Roblox yang muncul saat FPS turun di HP dan tablet, bukan dari gamenya. Developer sudah melaporkannya ke Roblox."],
