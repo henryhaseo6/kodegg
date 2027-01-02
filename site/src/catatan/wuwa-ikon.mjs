@@ -50,7 +50,7 @@ export const BAHAN = [
 ];
 export const slug = (s) => s.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 /** Yang belum ada gambarnya: item baru 4.0 yang wikinya belum punya halamannya (dicek 1 Jan 2027). Nightmare's Desire dipotong dari gambar banner resminya, Bloom of Hearkening dari profil resmi Hsin (5492), karena gambar di wikinya bunga lain.
- * Ikon senjata dan Echo untuk halaman Jingran (Thousandfold Deliverance, Thunderflare Dominion, Verdant Summit, Rustfire Chassis, The False Sovereign, dua Picket, dua Kernel Puppet) dipotong dari gambar di pengumuman resmi Kuro Games; baris pertama di bawah belum punya gambar resmi yang bisa dipotong.
+ * Ikon senjata dan Echo untuk halaman Jingran (Thousandfold Deliverance, Thunderflare Dominion, Verdant Summit, Rustfire Chassis, The False Sovereign, dua Picket, dua Kernel Puppet) dipotong dari gambar di pengumuman resmi Kuro Games.
  * Ikon untuk halaman Iuno (empat senjata, Lady of the Sea, Crown of Valor, Gusts of Welkin, Windward Pilgrimage, dan empat bahan) juga dipotong dari pengumuman resminya (5557 dan 3071).
  * Ikon untuk halaman Lynae: senjata, Suncoveter's Reach, Rimewisp, dan Dreamless Feather dari Resonator Review-nya (5616), Phasic Homogenizer dari 3790, Rite of Gilded Revelation dari 5044, dan empat tingkat Combustor dari gambar bahan WW Echoes di Discord resminya.
  * Ikon untuk halaman Luuk Herssen: tiga senjata dan Edelschnee dari Resonator Review-nya (5044), Waveworn Shard dan Exoswarm Pendant dari gambar bahan WW Echoes, dan Twin Nova: Nebulous Cannon dari screenshot pemain di Discord resminya.
@@ -61,11 +61,9 @@ export const slug = (s) => s.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/
  * Ikon untuk halaman Sigrika: Solsworn Ciphers, Abyss Surges, Sound of True Name, dan Arithmetic Shell dari Resonator Review resminya (5737), Nightmare: Feilian Beringal dari gambar build Haruyuki Noheka di Discord resminya.
  * Ikon untuk halaman Qiuyuan: Commando of Conviction, Law of Harmony, Truth in Lies, Wintry Bell, dan Curse of the Abyss dari Resonator Review resminya (5757), Reminiscence: Fenrico dan Metallic Drip dari gambar build WW Echoes di Discord resminya.
  * Ikon untuk halaman Cartethyia: Defier's Thorn dan Guardian Sword dari Resonator Review resminya (4918), sisanya dari gambar build dan bahan Haruyuki Noheka, WW Echoes, Alex & Noela Gaming, dan Kanen di Discord resminya.
- * Ikon untuk halaman Phrolova: Dream of the Lost dari Resonator Review resminya (4690), sisanya dari gambar build dan bahan Haruyuki Noheka di Discord resminya. */
+ * Ikon untuk halaman Phrolova: Dream of the Lost dari Resonator Review resminya (4690), sisanya dari gambar build dan bahan Haruyuki Noheka di Discord resminya.
+ * Lamp of Nether Road, The Last Dance, Celestial Light, Blazing Justice, dan Hollow Mirage dari wikinya (2 Jan 2027). */
 export const TANPA = [
-  "Lamp of Nether Road",
-  "The Last Dance", "Celestial Light",
-  "Blazing Justice", "Hollow Mirage",
   "Polemos", "Thorns of Ambition", "Cagebreaker's Slough", "Blood and Marrow", "To Tomorrow", "Waveplate Crystal",
   ...KELUARGA.filter(([k]) => ["Warborn Core", "Etched Stone"].includes(k)).flatMap(([, t, f]) => t.map(f)),
 ];

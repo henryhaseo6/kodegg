@@ -311,7 +311,7 @@ const isi = {
       ],
     }),
     b("Perlu senjata khasnya?", "Do you need her signature?", "Tidak wajib, tapi ini peningkatan pertama yang layak. WW Echoes menaruhnya sebelum Resonance Chain pertama.", "It is not required, but it is the first upgrade worth getting. WW Echoes puts it before her first Resonance Chain node.", {
-      ikon: [["Solsworn Ciphers"], ["Pulsation Bracer"], ["Abyss Surges"], ["Zani"]],
+      ikon: [["Solsworn Ciphers"], ["Pulsation Bracer"], ["Abyss Surges"], ["Blazing Justice"]],
       butir: [
         ["Solsworn Ciphers: 118% di hitungan Kanen versi 3.2.", "Solsworn Ciphers: 118% in Kanen's version 3.2 figures."],
         ["Pulsation Bracer: 100%, patokannya.", "Pulsation Bracer: 100%, the baseline."],
