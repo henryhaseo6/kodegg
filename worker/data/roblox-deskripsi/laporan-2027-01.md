@@ -522,3 +522,56 @@ Catatan AI: 150K diambil karena diumumkan sebagai kode setelah target 150,000 li
 
 **Tanpa kode & tanpa catatan (2):** Asylum Life (berubah +1/−1 baris) · Kalye (game baru dipantau / potret pertama)
 
+## 2027-01-02 00:19 UTC — API (claude-haiku-5-5)
+Dibaca 2 deskripsi · 6 kode · 4 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **12MILLIONVISITS** · Steal A Sanrio Egg — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **HAPPYNEWYEAR** · Steal A Sanrio Egg — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **NEWAREAS** · Steal A Sanrio Egg — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **JARADISDAGOAT** · Steal A Sanrio Egg — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### Run a Paris Café · 5341 pemain · [deskripsi](https://www.roblox.com/games/82236686635291/)
+Versi 2027-01-02 00:02 UTC · berubah +12/−12 baris
+  + `☕ Grandma Sofia ran a little café in Paris for forty years. Now it's yours... and it's seen better days.`
+  + `🗝️ CHAPTER 2 IS OUT NOW!`
+  + `Hire your first staff, unlock Sofia's old stockroom and explore the street outside. Oh, and a big chain café just opened down the road and i`
+  + `✨ Grind, steam and pour your own latte art`
+  + `🍪 Bake by hand from Sofia's recipe book`
+  + `👩‍🍳 Hire Léa, Theo and grumpy chef Armand`
+  + `💐 Visit the flower shop and the grocer`
+  + `🔨 Fix up the café bit by bit`
+  + `💌 Live in the flat upstairs and find Sofia's letters`
+  + `🐈 Meet Minou the café cat and all the regulars`
+  + `No rush. Just you, the café and the smell of fresh bread 🥐`
+  + `Like & favourite the game <3`
+  − `☕ Grandma Sofia ran a little café in Paris for 42 years. Now it's yours... and it's seen better days.`
+  − `🎄 CHRISTMAS AT SOFIA'S: snow on the street, carol singers, an advent calendar and festive treats!`
+  − `🥣 NEW: mix Sofia's recipes by hand, plus lighter graphics to help lag`
+  − `🗝️ 1 JANUARY: Chapter 2! Hire your first staff and order stock`
+  − `✨ Grind, tamp, steam and pour your own latte art`
+  − `🍪 Bake from Sofia's handwritten recipe book`
+  − `🔨 Restore and decorate the café your way`
+  − `🏆 Earn achievements and closing-time stars`
+  − `🏠 Live in the flat upstairs and find Sofia's letters`
+  − `🐈 Meet Minou the café cat and the regulars`
+  − `Play hands-on, or keep it quick with Classic. No rush. Just you, the café, and the smell of fresh bread. 🥐`
+  − `Like & Favourite the game <3`
+Kode:
+- **1MVISITS** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+
+### Steal A Sanrio Egg · 3435 pemain · [deskripsi](https://www.roblox.com/games/104345297504500/)
+Versi 2027-01-02 00:02 UTC · berubah +4/−2 baris
+  + `12MILLIONVISITS`
+  + `HAPPYNEWYEAR`
+  + `NEWAREAS`
+  + `JARADISDAGOAT`
+  − `CHRISTMAS`
+  − `6MILVISITS`
+Kode:
+- **SANRIO** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- BARU · **12MILLIONVISITS** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **HAPPYNEWYEAR** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **NEWAREAS** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **JARADISDAGOAT** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+

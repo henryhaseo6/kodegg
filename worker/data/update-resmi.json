@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-02T00:11:52.714Z",
+ "updatedAt": "2027-01-02T00:20:08.432Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -4601,6 +4601,24 @@
     "isi": {
      "id": "Map baru City hadir dengan empat tingkat kesulitan, mode 4 pemain lewat DUO atau QUAD, tiga kendaraan baru, dan mode ENDLESS yang kini juga melewati City.",
      "en": "The new City map has four difficulties, with 4-player mode through DUO or QUAD, three new vehicles, and ENDLESS mode that now also runs through City."
+    }
+   }
+  ],
+  "dont-get-kicked": [
+   {
+    "id": "1588708593459471497",
+    "waktu": "2027-01-02T00:00:45.459Z",
+    "url": "https://www.roblox.com/events/7332453622466347658",
+    "jenis": "event",
+    "sampai": "2027-01-04",
+    "selesai": "2027-01-04T00:00:45.459Z",
+    "judul": {
+     "id": "Giant Hall Weekend: 2 guru di 1 lecture hall raksasa",
+     "en": "Giant Hall Weekend: 2 teachers in 1 giant lecture hall"
+    },
+    "isi": {
+     "id": "Event Giant Hall Weekend menghadirkan 1 giant lecture hall dengan 2 teachers dan pemain yang lebih banyak.",
+     "en": "The Giant Hall Weekend event features 1 giant lecture hall with 2 teachers and more players."
     }
    }
   ],
@@ -11151,6 +11169,39 @@
      "en": "This new side story is released on December 21 and is free for all players on launch day."
     },
     "selesai": "2027-01-03T20:00:45.961Z"
+   }
+  ],
+  "pixel-quest": [
+   {
+    "id": "1588708649830717874",
+    "waktu": "2027-01-02T00:00:58.899Z",
+    "url": "https://www.roblox.com/events/3940039359014765169",
+    "jenis": "event",
+    "sampai": "2027-01-03",
+    "selesai": "2027-01-03T00:00:58.899Z",
+    "judul": {
+     "id": "Double Clover Day: durasi clover jadi 2 kali lebih lama",
+     "en": "Double Clover Day: clovers last twice as long"
+    },
+    "isi": {
+     "id": "Semua clover yang dipakai selama event Double Clover Day bertahan 40 menit, bukan 20 menit.",
+     "en": "All clovers used during the Double Clover Day event last 40 minutes instead of 20."
+    }
+   },
+   {
+    "id": "1588708515827149842",
+    "waktu": "2027-01-02T00:00:26.950Z",
+    "url": "https://www.roblox.com/events/2089676188432859698",
+    "jenis": "event",
+    "sampai": "2027-01-08",
+    "judul": {
+     "id": "PQ Rewind: lihat rekap 2026 dan dapatkan title \"Rewind 2026\"",
+     "en": "PQ Rewind: see your 2026 recap and get the \"Rewind 2026\" title"
+    },
+    "isi": {
+     "id": "Tekan tombol PQ REWIND di Haven dan tonton sampai selesai untuk title \"Rewind 2026\". Berlangsung 1 Januari pukul 4PM PST sampai 8 Januari pukul 4PM PST.",
+     "en": "Press the PQ REWIND button in Haven and watch to the end for the \"Rewind 2026\" title. Runs from 1 January at 4PM PST to 8 January at 4PM PST."
+    }
    }
   ],
   "pixel-zombie-arena": [
@@ -18711,6 +18762,44 @@
  },
  "kodeNyasar": [
   {
+   "id": "1587428931093480886",
+   "waktu": "2026-12-29T11:15:50.176Z",
+   "game": "kalye",
+   "platform": "roblox",
+   "server": "Kalye [BETA] (grup Roblox)",
+   "url": "https://www.roblox.com/communities/35789213/x#!/announcements/1467e4e8-440f-4b1e-8f5e-47bce58691d2",
+   "situs": true,
+   "grup": true,
+   "cuplikan": "City Makeover and Rumble Mat The city has a new police station, and the boxing gym and hospital have new layouts! Try the gym's new Rumble Mat, where anyone standing on it can fight anyone else on it. The leaderboards at the hospital moved to San Jose Park, controller players can now choose their ow",
+   "kode": [],
+   "kandidat": [],
+   "ragu": [
+    {
+     "code": "PASYAL",
+     "alasan": "tertulis di pengumuman grup Roblox resmi developernya, belum ada di daftar kode kita"
+    }
+   ]
+  },
+  {
+   "id": "1586801826811842571",
+   "waktu": "2026-12-27T17:43:56.864Z",
+   "game": "kalye",
+   "platform": "roblox",
+   "server": "Kalye [BETA] (grup Roblox)",
+   "url": "https://www.roblox.com/communities/35789213/x#!/announcements/95b081b3-1ad3-4f29-9fe4-d0d6f7ced978",
+   "situs": true,
+   "grup": true,
+   "cuplikan": "Gang Flags and Smoother Fights Carry your gang's flag, raise it in a war cry and plant it in the ground, but watch out: rivals can tear it down! Everyone also gets a free whiteboard to write on and hold up. Fights are smoother, with opponents jumping around much less when you hit them, and we fixed ",
+   "kode": [],
+   "kandidat": [],
+   "ragu": [
+    {
+     "code": "WATAWAT",
+     "alasan": "tertulis di pengumuman grup Roblox resmi developernya, belum ada di daftar kode kita"
+    }
+   ]
+  },
+  {
    "id": "1588265113629085556",
    "waktu": "2026-12-31T18:38:31.628Z",
    "game": "motorcycle-mayhem",
@@ -18744,25 +18833,6 @@
    "ragu": [
     {
      "code": "ultrawdj",
-     "alasan": "tertulis di pengumuman grup Roblox resmi developernya, belum ada di daftar kode kita"
-    }
-   ]
-  },
-  {
-   "id": "1588681615344013332",
-   "waktu": "2027-01-01T22:13:33.375Z",
-   "game": "runaways",
-   "platform": "roblox",
-   "server": "[🎁] RUNAWAYS [beta] (grup Roblox)",
-   "url": "https://www.roblox.com/communities/32943081/x#!/announcements/0871352f-7999-4366-862d-8ec07d36a819",
-   "situs": true,
-   "grup": true,
-   "cuplikan": "FIREWORKS + QOL 🎆 HAPPY NEW YEAR CRIMINALS!! 🥳 New year, same crimes 😎 🎆 FIREWORKS: Now sold at the pawn shop! Light one up and try not to aim it at your friends. 🎉 ADMIN PARTY: We added a LOT of new stuff for the admin parties, come see it on Sunday! ⚙️ SETTINGS MENU: Change your music and sou",
-   "kode": [],
-   "kandidat": [],
-   "ragu": [
-    {
-     "code": "NEWYEAR",
      "alasan": "tertulis di pengumuman grup Roblox resmi developernya, belum ada di daftar kode kita"
     }
    ]
@@ -20722,7 +20792,13 @@
   "1588693233507237918": "90ed95c7ef59",
   "1588703189023195177": "c4eb58c545de",
   "1588708747734155435": "47000c9778bf",
-  "1588709795169312949": "afca96c66679"
+  "1588709795169312949": "afca96c66679",
+  "1588707246081873000": "e1a85155fd1f",
+  "1588708516959409982": "be33f745eaf9",
+  "1588708402790590769": "b249c37d2080",
+  "1588708593459471497": "ff5a6f06bb45",
+  "1588708649830717874": "050821ab620f",
+  "1588708515827149842": "26ba0ba3ba4f"
  },
  "grupPada": [
   "2027-01-01T11:07:11.545Z",

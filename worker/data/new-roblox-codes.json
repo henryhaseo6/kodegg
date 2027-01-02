@@ -1,26 +1,96 @@
 {
-  "generatedAt": "2027-01-01T23:01:45.453Z",
-  "codes": [],
-  "bulkGames": [
+  "generatedAt": "2027-01-02T00:02:14.081Z",
+  "codes": [
     {
-      "game": "kalye",
-      "count": 22,
-      "fresh": []
+      "game": "animeadventures",
+      "gameName": "Anime Adventures",
+      "source": "RoCodes.gg",
+      "sources": [
+        "RoCodes.gg"
+      ],
+      "sourceUrls": {
+        "RoCodes.gg": "https://rocodes.gg/codes/anime-adventures"
+      },
+      "code": "NEWYEAR27",
+      "reward": null,
+      "date": "2027-01-01T23:09:44.217Z",
+      "endsAt": null,
+      "verified": false,
+      "firstSeenAt": "2027-01-02T00:02:14.081Z",
+      "fetchedAt": "2027-01-02T00:02:14.081Z"
     },
     {
-      "game": "mogwarts",
-      "count": 0,
-      "fresh": []
+      "game": "rensselaer-county",
+      "gameName": "Rensselaer County",
+      "source": "RoCodes.gg",
+      "sources": [
+        "RoCodes.gg"
+      ],
+      "sourceUrls": {
+        "RoCodes.gg": "https://rocodes.gg/codes/rensselaer-county"
+      },
+      "code": "NEW26",
+      "reward": "20,000 Cash",
+      "date": "2027-01-01T23:10:04.563Z",
+      "endsAt": null,
+      "verified": false,
+      "firstSeenAt": "2027-01-02T00:02:14.081Z",
+      "fetchedAt": "2027-01-02T00:02:14.081Z"
     },
     {
-      "game": "anime-pixel-awakening",
-      "count": 0,
-      "fresh": []
+      "game": "hunty-zombies",
+      "gameName": "Hunty Zombies",
+      "source": "RoCodes.gg",
+      "sources": [
+        "RoCodes.gg"
+      ],
+      "sourceUrls": {
+        "RoCodes.gg": "https://rocodes.gg/codes/hunty-zombies"
+      },
+      "code": "Peak2027!",
+      "reward": "500 Christmas Token + 50 of each spin (lucky ones) + 250 traits",
+      "date": "2027-01-01T23:10:49.748Z",
+      "endsAt": null,
+      "verified": false,
+      "firstSeenAt": "2027-01-02T00:02:14.081Z",
+      "fetchedAt": "2027-01-02T00:02:14.081Z"
     },
     {
-      "game": "only-let-humans-in",
-      "count": 0,
-      "fresh": []
+      "game": "hunty-zombies",
+      "gameName": "Hunty Zombies",
+      "source": "RoCodes.gg",
+      "sources": [
+        "RoCodes.gg"
+      ],
+      "sourceUrls": {
+        "RoCodes.gg": "https://rocodes.gg/codes/hunty-zombies"
+      },
+      "code": "HappyNewYear!",
+      "reward": "500 of each spin (lucky ones) + 250 traits",
+      "date": "2027-01-01T23:10:49.602Z",
+      "endsAt": null,
+      "verified": false,
+      "firstSeenAt": "2027-01-02T00:02:14.081Z",
+      "fetchedAt": "2027-01-02T00:02:14.081Z"
+    },
+    {
+      "game": "anime-fighters-simulator",
+      "gameName": "Anime Fighters",
+      "source": "RoCodes.gg",
+      "sources": [
+        "RoCodes.gg"
+      ],
+      "sourceUrls": {
+        "RoCodes.gg": "https://rocodes.gg/codes/anime-fighters"
+      },
+      "code": "NEWYEAR2027",
+      "reward": null,
+      "date": "2027-01-01T23:09:23.510Z",
+      "endsAt": null,
+      "verified": false,
+      "firstSeenAt": "2027-01-02T00:02:14.081Z",
+      "fetchedAt": "2027-01-02T00:02:14.081Z"
     }
-  ]
+  ],
+  "bulkGames": []
 }
