@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-02T17:28:09.663Z",
+ "updatedAt": "2027-01-02T17:52:13.451Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -6486,7 +6486,7 @@
   ],
   "fisch": [
    {
-    "id": "1588968529065939077",
+    "id": "1588972320465092689",
     "waktu": "2027-01-02T17:13:07.795Z",
     "url": "https://discord.com/channels/1254502244926361620/1523751763981893793/1588968398446919791",
     "jenis": "update",
@@ -13181,30 +13181,42 @@
    {
     "id": "1588421829674926223",
     "waktu": "2027-01-01T05:00:50.188Z",
-    "url": "https://discord.com/channels/1515766175471112323/1515766176171561050/1588754273917735085",
+    "url": "https://discord.com/channels/1515766175471112323/1515766176624410861/1588976343184445472",
     "jenis": "update",
+    "kode": [
+     "2027PBL",
+     "ACEONTHAT",
+     "19.5MILL",
+     "PBLREVAMP"
+    ],
     "judul": {
-     "id": "NEW YEAR'S UPDATE",
-     "en": "NEW YEAR'S UPDATE"
+     "id": "Patch 3.2: NEW YEAR'S UPDATE",
+     "en": "Patch 3.2: NEW YEAR'S UPDATE"
     },
     "isi": {
-     "id": "NEW YEAR'S UPDATE dijadwalkan rilis pada 1 Januari sekitar pukul 8-10 PM EST, lalu mundur tambahan 2 sampai 4 jam. Isinya sekitar 10 motor baru.",
-     "en": "NEW YEAR'S UPDATE was scheduled for release on 1 January around 8-10 PM EST, and has since been delayed by an additional 2 to 4 hours. It includes about 10 new bikes."
+     "id": "Sudah rilis dengan lebih dari 15 fitur baru dan lebih dari 10 motor baru, plus revamp UI dan tiga map. Christmas Event dihapus.",
+     "en": "Now out with 15+ new features and 10+ new bikes, plus a UI revamp and three revamped maps. The Christmas Event was removed."
     },
     "rincian": {
      "id": [
-      "Waktu: 1 Januari, sekitar pukul 8-10 PM EST",
-      "Penundaan: mundur tambahan 2 sampai 4 jam",
-      "Fitur: lebih dari 20 fitur, perbaikan, dan peningkatan",
-      "Motor: sekitar 10 motor baru",
-      "Konten lain: masih banyak yang belum diumumkan"
+      "Revamp: semua UI, loading screen, spawning ala GTA V, map NYC, Baltimore, dan Country Trail, serta interior Dealership, Tire Shop, dan Cycle Gear",
+      "Motor baru: 2020 Yamaha YZ450F, Banshee 350 Pink Panther, Blue Bape, dan Supreme (LIMITED), 2027 New Years Husqvarna FC-450 dan Honda TRX-450R (LIMITED), Santa Raptor 700 dan Black Ice KX450F (LAST CHRISTMAS LIMITED)",
+      "Fitur: Private Servers, Admin Controls, Houses dan Garages yang bisa dibeli, Trading App, Realism Physics, Game Story, dan tutorial pertama kali",
+      "Pekerjaan: job Gas Station, DoorDash, dan PBL Express, serta misi NPC Lor Kurk dan Shop System",
+      "Polisi: AI Police dan traffic yang lebih pintar; Police Pay $750 arrest, $250 assist, $150 chase",
+      "Ekonomi: economy, riding pay, dan daily rewards diseimbangkan ulang; mileage rewards $500 sampai $25.000; escape rewards $400 sampai $1.000",
+      "Dihapus: Christmas Event, Replay Favorites, Booster Bike Reward, dan TCS/ABS dari motor biasa (police car tetap punya)",
+      "Perbaikan: banyak bug, optimasi, dan perubahan backend yang tidak dicantumkan satu per satu"
      ],
      "en": [
-      "Time: 1 January, around 8-10 PM EST",
-      "Delay: pushed back by an additional 2 to 4 hours",
-      "Features: more than 20 features, fixes, and improvements",
-      "Bikes: about 10 new bikes",
-      "Other content: much more has not been announced yet"
+      "Revamps: all UI, the loading screen, GTA V-style spawning, the NYC, Baltimore and Country Trail maps, and the Dealership, Tire Shop and Cycle Gear interiors",
+      "New bikes: 2020 Yamaha YZ450F, Banshee 350 Pink Panther, Blue Bape and Supreme (LIMITED), 2027 New Years Husqvarna FC-450 and Honda TRX-450R (LIMITED), Santa Raptor 700 and Black Ice KX450F (LAST CHRISTMAS LIMITED)",
+      "Features: Private Servers, Admin Controls, purchasable Houses and Garages, Trading App, Realism Physics, Game Story and first-time tutorials",
+      "Jobs: new Gas Station, DoorDash and PBL Express jobs, plus Lor Kurk NPC missions and a Shop System",
+      "Police: AI Police and smarter traffic; Police Pay is $750 arrest, $250 assist, $150 chase",
+      "Economy: the economy, riding pay and daily rewards were rebalanced; mileage rewards are $500 to $25,000; escape rewards are $400 to $1,000",
+      "Removed: Christmas Event, Replay Favorites, Booster Bike Reward, and TCS/ABS from regular bikes (police cars keep them)",
+      "Fixes: many bug fixes, optimizations and backend changes that are not listed individually"
      ]
     },
     "besar": true
@@ -22641,7 +22653,12 @@
   "1588966715620987074": "11b97aa231b7",
   "1588967065396707562": "a6f9e68a1033",
   "1588968529065939077": "c147c80a74fa",
-  "1588970098952245370": "0d1a586768db"
+  "1588970098952245370": "0d1a586768db",
+  "1588972320465092689": "c147c80a74fa",
+  "1588977289629016116": "0ffbdce40487",
+  "1588977247295901929": "20b80d54bbc7",
+  "1588977371975917750": "af83044702a1",
+  "1588977402300862668": "4e2b4031412a"
  },
  "grupPada": [
   "2027-01-02T11:59:50.926Z",
