@@ -3,21 +3,27 @@
 // di Roblox (API publik, 21 Des 2026). Ada game lain bernama sama yang sepi; lihat worker/src/ganti-game.mjs.
 //
 // Update yang tercatat baru sedikit, jadi catatannya tampil di halaman kode saja, tanpa halaman Update dan Panduan sendiri.
-// Letak kotak kodenya belum diketahui, jadi tidak ditulis. Sengaja TIDAK ditulis: giveaway, nama pemenang dan staf, serta
+// Letak kotak kodenya dari daftar kode resmi di Discord game ini, 1 Jan 2027. Wizard Update dari pengumuman 2 Jan 2027, serta event dan
+// jumlah kunjungan dari Roblox di hari yang sama. Sengaja TIDAK ditulis: giveaway, nama pemenang dan staf, serta
 // game studio itu yang lain. Tak ada yang diuji di dalam game.
 const t = (id, en) => ({ id, en });
 
 export default {
-  diperbarui: "2026-12-31T09:16:00Z",
+  diperbarui: "2027-01-02T15:24:00Z",
   ringkas: t(
-    "Build an Army! adalah game Roblox dari studio Guff Inco. Kamu roll untuk mendapat pasukan dan kendaraan langka, menyusunnya jadi pasukan besar, lalu maju sejauh mungkin ke wilayah musuh. Gamenya rilis 26 November 2026 dan sudah dikunjungi 4,7 juta kali.",
-    "Build an Army! is a Roblox game by the studio Guff Inco. You roll for rare troops and vehicles, build them into a big army, then march as far as you can into enemy territory. It was released on 26 November 2026 and has passed 4.7 million visits.",
+    "Build an Army! adalah game Roblox dari studio Guff Inco. Kamu roll untuk mendapat pasukan dan kendaraan langka, menyusunnya jadi pasukan besar, lalu maju sejauh mungkin ke wilayah musuh. Gamenya rilis 26 November 2026 dan sudah dikunjungi lebih dari 17 juta kali.",
+    "Build an Army! is a Roblox game by the studio Guff Inco. You roll for rare troops and vehicles, build them into a big army, then march as far as you can into enemy territory. It was released on 26 November 2026 and has passed 17 million visits.",
   ),
   mendatang: [
     {
-      sampai: "2027-01-02T14:00:00Z",
-      id: ["Update berikutnya 2 Januari, 20.00 WIB", "Menurut jadwal resminya di Roblox: zona baru, pasukan baru, pertarungan boss baru, dan Admin Abuse."],
-      en: ["The next update lands on 2 January, 13:00 UTC", "Its official Roblox event lists new zones, new troops, new boss battles and an Admin Abuse."],
+      sampai: "2027-01-06T15:00:00Z",
+      id: ["Admin Abuse, 6 Januari 20.00 sampai 22.00 WIB", "Terjadwal di halaman Roblox resminya, dengan keterangan \"Many rewards!\"."],
+      en: ["Admin Abuse, 6 January 13:00 to 15:00 UTC", "It is scheduled on the official Roblox page, with the note \"Many rewards!\"."],
+    },
+    {
+      sampai: "2027-01-16T23:59:59Z",
+      id: ["Event Wizard Update sampai 16 Januari", "Event terbatas ini terbuka tiap jam. Developer tidak menulis jam berakhirnya."],
+      en: ["The Wizard Update event runs until 16 January", "This limited-time event opens every hour. The developer did not say what time it ends."],
     },
   ],
   ejaan: [
@@ -25,10 +31,23 @@ export default {
     { kode: "10KLIKES", id: "cuma satu K: 10K lalu LIKES disambung", en: "10K and LIKES joined without a space" },
   ],
   ditolak: t(
-    "Pastikan kamu ada di game yang benar, karena ada game Roblox lain yang juga bernama Build an Army. Kode di halaman ini untuk yang dibuat grup Build the strongest Military.",
-    "Make sure you are in the right game, because another Roblox game is also called Build an Army. The codes on this page are for the one made by the group Build the strongest Military.",
+    "Kotak kodenya ada di Shop, paling bawah. Pastikan kamu ada di game yang benar, karena ada game Roblox lain yang juga bernama Build an Army. Kode di halaman ini untuk yang dibuat grup Build the strongest Military.",
+    "The code box is in the Shop, at the very bottom. Make sure you are in the right game, because another Roblox game is also called Build an Army. The codes on this page are for the one made by the group Build the strongest Military.",
   ),
   angka: [
+    {
+      judul: t("Wizard Update", "The Wizard Update"),
+      ket: t("Dari pengumuman 2 Januari 2027.", "From the announcement of 2 January 2027."),
+      baris: [
+        { nama: t("Event terbatas", "Limited-time event"), id: "Terbuka tiap jam sampai 16 Januari, dengan 15 magical zone baru dan 12 unit koleksi baru.", en: "Opens every hour until 16 January, with 15 new magical zones and 12 new collectible units." },
+        { nama: "Crowns", id: "Kumpulkan di event ini dan buka pasukan eksklusif.", en: "Earn them in the event and unlock exclusive troops." },
+        { nama: "Onyx", id: "Fuse 3 Master Sable untuk membukanya.", en: "Fuse 3 Master Sables to unlock it." },
+        { nama: "Campaign", id: "Bertambah 10 zona permanen serta 33 musuh dan boss baru.", en: "Gains 10 permanent zones and 33 new enemies and bosses." },
+        { nama: "Endless", id: "Sekarang mulai di Zone 88.", en: "Now starts at Zone 88." },
+        { nama: "Admin Abuse", id: "Ada event baru bernama Vault Break. Isinya tidak dijelaskan.", en: "There is a new event called Vault Break. What it does was not explained." },
+        { nama: "Settings", id: "Ada tombol baru untuk menyalakan atau mematikan VFX.", en: "There is a new VFX toggle." },
+      ],
+    },
     {
       judul: t("Cara memperkuat pasukanmu", "How to make your army stronger"),
       ket: t("Dari deskripsi resmi gamenya dan pengumuman 20 Desember 2026.", "From the official game description and the announcement of 20 December 2026."),
@@ -41,7 +60,7 @@ export default {
     },
     {
       judul: t("Event Natal", "The Christmas event"),
-      ket: t("Mulai 17 Desember 2026. Tanggal berakhirnya belum diumumkan.", "Started on 17 December 2026. No end date has been announced."),
+      ket: t("Mulai 17 Desember 2026. Tanggal berakhirnya belum diumumkan, dan pengumuman Wizard Update tidak menyebut event ini lagi.", "Started on 17 December 2026. No end date has been announced, and the Wizard Update announcement no longer mentions it."),
       baris: [
         { nama: "Snowflakes", id: "Kumpulkan untuk membeli pasukan terbatas. Kode XMASUPD langsung memberi 500.", en: "Collect them to buy limited troops. The code XMASUPD gives you 500 right away." },
         { nama: "War Mammoth", id: "Unit terbatas selama event.", en: "A limited unit for the event." },
@@ -57,9 +76,9 @@ export default {
   ],
   gambar: [],
   sumberUpdate: {
-    url: "https://discord.gg/uyVDZz5txh",
-    id: ["Dirangkum dari pengumuman di", "Discord resmi Guff Inco."],
-    en: ["Summarised from the announcements on the", "official Guff Inco. Discord"],
+    url: "https://discord.gg/grZ6MGnSfE",
+    id: ["Dirangkum dari pengumuman di", "Discord resmi Build An Army dan server lamanya, Guff Inco."],
+    en: ["Summarised from the announcements on the", "official Build An Army Discord and its old server, Guff Inco."],
   },
   update: [
     { waktu: "2026-12-20T12:00:00Z", besar: true, kode: ["10KLIKES"],

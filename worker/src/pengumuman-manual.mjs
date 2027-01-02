@@ -1610,6 +1610,8 @@ export const PENGUMUMAN_MANUAL = [
     { game: "raise-an-ant-colony", nama: "Raise an Ant Colony", event: "7249103602736824994", waktu: "2026-12-26T12:00:56Z", teks: 'Use code: "JUNGLE" for 400 DNA!', kode: [{ code: "JUNGLE", reward: "400 DNA" }] },
     // Dicocokkan dengan teks utuh event-nya 26 Des 2026: hadiah dan tanggal berakhir kodenya tak disebut. Bot cuma menemukan FROZENTHRONE; MERRYMONARCHS di kalimat yang sama juga kode.
     { game: "arise-crossover", nama: "Arise Crossover", event: "7463975132233597584", waktu: "2026-12-26T15:00:00Z", teks: "Codes FROZENTHRONE and MERRYMONARCHS. Join at 15:00 UTC!", kode: [{ code: "FROZENTHRONE" }, { code: "MERRYMONARCHS" }] },
+    // Dicocokkan dengan teks utuh event-nya 2 Jan 2027: hadiah dan tanggal berakhir kodenya tak disebut. Bot cuma menemukan FIRSTDAWN; HAPPYNEWYEAR di kalimat yang sama juga kode.
+    { game: "arise-crossover", nama: "Arise Crossover", event: "146329425198318161", waktu: "2027-01-02T15:00:00Z", teks: "Codes FIRSTDAWN and HAPPYNEWYEAR. Join at 15:00 UTC!", kode: [{ code: "FIRSTDAWN" }, { code: "HAPPYNEWYEAR" }] },
     // Dicocokkan dengan teks utuh event-nya 26 Des 2026: hadiahnya cuma ditulis "a GIFT", tanggal berakhir kodenya tak disebut.
     { game: "eat-1-million-cookies", nama: "Eat 1 Million Cookies", event: "1237325409656373841", waktu: "2026-12-25T16:00:23Z", teks: 'Use code "SANTA" & "10MVISITS" in the Shop for a GIFT!', kode: [{ code: "SANTA" }, { code: "10MVISITS" }] },
     // Dicocokkan dengan teks utuh event-nya 26 Des 2026: event-nya sampai 2 Jan 20:00 UTC, tanggal berakhir kodenya tak disebut.
@@ -1693,6 +1695,8 @@ export const PENGUMUMAN_MANUAL = [
   ...[
     // Situs pencatat menebak "300 Coins".
     { game: "ocean-life", nama: "Ocean Life", waktu: "2026-12-19T14:04:18Z", teks: "Redeem code RELEASE for 350 coins!", kode: [{ code: "RELEASE", reward: "350 coins" }] },
+    // Dicocokkan dengan teks utuh deskripsinya 30 Des 2026; versi 2 Jan 2027 menulis hadiah yang sama. Situs pencatat menebak "5 Lucky Spins and 5,000 Cash". `waktu` = pertama kali kodenya terbaca bot.
+    { game: "draw-to-score", nama: "Draw to Score!", waktu: "2026-12-30T15:01:44.703Z", teks: "USE CODE ”6KLIKES” & ”2V2” FOR FREE LUCKY SPINS!", kode: [{ code: "6KLIKES", reward: "FREE LUCKY SPINS" }] },
     // Satuannya ditulis sekali untuk dua kode, jadi bacaan bot untuk 2KLIKES cuma "1,000".
     { game: "ragdoll-craft-sandbox", nama: "Ragdoll Craft Sandbox", waktu: "2026-12-13T03:06:35Z", teks: "Use code 2.5KLIKES for 1,250 free coins and 2KLIKES for 1,000!", kode: [{ code: "2KLIKES", reward: "1,000 free coins" }] },
     // Dicocokkan dengan teks utuh deskripsinya 27 Des 2026. Situs pencatat menulis "2 Coins for (30 Minutes)".

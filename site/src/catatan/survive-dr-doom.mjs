@@ -28,13 +28,13 @@ export default {
   },
   gambarMilik: "Highlands St",
   gambarAsal: t("dari halaman dan event resminya di Roblox", "comes from its official Roblox page and events"),
-  diperbarui: "2027-01-01T06:24:00Z",
+  diperbarui: "2027-01-02T15:24:00Z",
   revisi: [
     { waktu: "2026-12-29T23:22:00Z", di: ["panduan"], id: "Dibetulkan: sejak Update 6.5, stun, cengkeraman, dan ragdoll tidak lagi menghentikan jurus Doom. Ditambah: tujuh jurus baru Doom, perubahan God of Stories dan Gamma Titan, serta harga slot class.", en: "Corrected: since Update 6.5, stuns, grabs and ragdolls no longer stop Doom's moves. Added: seven new Doom moves, the God of Stories and Gamma Titan changes, and class slot prices." },
   ],
   ringkas: t(
-    "Survive Dr Doom adalah game bertahan hidup di Roblox dari Highlands St. Tiap ronde satu pemain menjadi Dr. Doom, dan yang lain harus bertahan sampai waktunya habis dengan class pahlawan dari spin. Gamenya dibuat 6 November 2026 dan sudah dikunjungi lebih dari 3,1 juta kali. Kodenya memberi Lucky Spin.",
-    "Survive Dr Doom is a Roblox survival game by Highlands St. Each round one player becomes Dr. Doom and everyone else has to last until the timer runs out, using hero classes from spins. It was created on 6 November 2026 and has passed 3.1 million visits. Its codes give Lucky Spins.",
+    "Survive Dr Doom adalah game bertahan hidup di Roblox dari Highlands St. Tiap ronde satu pemain menjadi Dr. Doom, dan yang lain harus bertahan sampai waktunya habis dengan class pahlawan dari spin. Gamenya dibuat 6 November 2026 dan sudah dikunjungi lebih dari 4,4 juta kali. Kodenya memberi Lucky Spin.",
+    "Survive Dr Doom is a Roblox survival game by Highlands St. Each round one player becomes Dr. Doom and everyone else has to last until the timer runs out, using hero classes from spins. It was created on 6 November 2026 and has passed 4.4 million visits. Its codes give Lucky Spins.",
   ),
   mendatang: [
     {
@@ -43,16 +43,16 @@ export default {
       en: ["God of Stories and Allfather until 2 January, 19:00 UTC", "After that these two limited classes leave the spins, and the Mischief Crate and Thunder Crate go too. Anything you already have is yours to keep. The codes ODINBROTHERS and UPDATE6-15MIN end at the same time."],
     },
     {
-      sampai: "2027-01-02T19:00:00Z",
-      id: ["Mad Titan, mulai 3 Januari 02.00 WIB", "Event berikutnya sudah terjadwal di halaman Roblox resminya dengan nama ini. Isinya belum diumumkan."],
-      en: ["Mad Titan, from 2 January 19:00 UTC", "The next event is already scheduled on the official Roblox page under this name. Its contents have not been announced."],
+      sampai: "2027-01-09T19:00:00Z",
+      id: ["Mad Titan, 3 Januari 02.00 WIB sampai 10 Januari 02.00 WIB", "Itu jadwal event resminya di Roblox. Keterangannya cuma \"Thanos is coming\"."],
+      en: ["Mad Titan, 2 January 19:00 UTC to 9 January 19:00 UTC", "That is the schedule of its official Roblox event. The only note there is \"Thanos is coming\"."],
     },
   ],
   ejaan: [
     { kode: "ODINBROTHERS", id: "ODIN dan BROTHERS disambung tanpa spasi", en: "ODIN and BROTHERS joined with no space" },
     { kode: "UPDATE6-15MIN", id: "UPDATE6, tanda hubung, lalu 15MIN, tanpa spasi", en: "UPDATE6, a hyphen, then 15MIN, with no spaces" },
+    { kode: "21KLIKES", id: "angka 21, huruf K, lalu LIKES tanpa spasi", en: "the number 21, the letter K, then LIKES with no space" },
     { kode: "20KLIKES", id: "angka 20, huruf K, lalu LIKES tanpa spasi", en: "the number 20, the letter K, then LIKES with no space" },
-    { kode: "19KLIKES", id: "angka 19, huruf K, lalu LIKES tanpa spasi", en: "the number 19, the letter K, then LIKES with no space" },
   ],
   ditolak: t(
     "Kode like di game ini cepat mati: tiap kode berakhir begitu like-nya bertambah 2.000 dari angka di namanya. Sejak Update 6 kamu harus player level 5 dulu untuk menukar kode. UPDATE6-15MIN juga meminta kamu bertahan 15 menit di satu server, dan sebagian kode mengharuskan kamu bergabung dengan grup Roblox-nya.",
@@ -207,8 +207,8 @@ export default {
   lain: [
     {
       soal: "kode",
-      id: ["Kapan kode like berikutnya keluar?", "Developer mengeluarkan kode baru tiap target like tercapai, dan target berikutnya sesudah 20KLIKES adalah 21.000 like. Papan kode resminya menulis batas tiap kode: 19KLIKES berakhir di 21.000 like dan 20KLIKES di 22.000 like. Kami membaca jumlah like-nya tiap jam dan mengarsipkan kode yang sudah lewat batas."],
-      en: ["When does the next like code arrive?", "The developer releases a new code at every like goal, and the next goal after 20KLIKES is 21,000 likes. The official code board lists when each one ends: 19KLIKES at 21,000 likes and 20KLIKES at 22,000 likes. We read the like count every hour and archive codes that are past their limit."],
+      id: ["Kapan kode like berikutnya keluar?", "Developer mengeluarkan kode baru tiap target like tercapai, dan target berikutnya sesudah 21KLIKES adalah 22.000 like. Papan kode resminya menulis batas tiap kode: 20KLIKES berakhir di 22.000 like dan 21KLIKES di 23.000 like. Kami membaca jumlah like-nya tiap jam dan mengarsipkan kode yang sudah lewat batas."],
+      en: ["When does the next like code arrive?", "The developer releases a new code at every like goal, and the next goal after 21KLIKES is 22,000 likes. The official code board lists when each one ends: 20KLIKES at 22,000 likes and 21KLIKES at 23,000 likes. We read the like count every hour and archive codes that are past their limit."],
     },
     {
       id: ["Solstice hilang? Cek inventory class terbatas", "Developer menulis bahwa Solstice masuk ke Limited Classes, bukan ke daftar class biasa. Buka CLASSES di lobby, lalu tekan Limited Classes. Class terbatas tidak memakan slot biasa dan menjadi milikmu selamanya."],
