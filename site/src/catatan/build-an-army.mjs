@@ -41,9 +41,10 @@ export default {
       baris: [
         { nama: t("Event terbatas", "Limited-time event"), id: "Terbuka tiap jam sampai 16 Januari, dengan 15 magical zone baru dan 12 unit koleksi baru.", en: "Opens every hour until 16 January, with 15 new magical zones and 12 new collectible units." },
         { nama: "Crowns", id: "Kumpulkan di event ini dan buka pasukan eksklusif.", en: "Earn them in the event and unlock exclusive troops." },
-        { nama: "Onyx", id: "Gabungkan 3 Master Sable untuk membukanya.", en: "Fuse 3 Master Sables to unlock it." },
+        { nama: "Onyx", id: "Fuse 3 Master Sable untuk membukanya.", en: "Fuse 3 Master Sables to unlock it." },
         { nama: "Campaign", id: "Bertambah 10 zona permanen serta 33 musuh dan boss baru.", en: "Gains 10 permanent zones and 33 new enemies and bosses." },
         { nama: "Endless", id: "Sekarang mulai di Zone 88.", en: "Now starts at Zone 88." },
+        { nama: "Admin Abuse", id: "Ada event baru bernama Vault Break. Isinya tidak dijelaskan.", en: "There is a new event called Vault Break. What it does was not explained." },
         { nama: "Settings", id: "Ada tombol baru untuk menyalakan atau mematikan VFX.", en: "There is a new VFX toggle." },
       ],
     },
@@ -59,7 +60,7 @@ export default {
     },
     {
       judul: t("Event Natal", "The Christmas event"),
-      ket: t("Mulai 17 Desember 2026. Tanggal berakhirnya belum diumumkan.", "Started on 17 December 2026. No end date has been announced."),
+      ket: t("Mulai 17 Desember 2026. Tanggal berakhirnya belum diumumkan, dan pengumuman Wizard Update tidak menyebut event ini lagi.", "Started on 17 December 2026. No end date has been announced, and the Wizard Update announcement no longer mentions it."),
       baris: [
         { nama: "Snowflakes", id: "Kumpulkan untuk membeli pasukan terbatas. Kode XMASUPD langsung memberi 500.", en: "Collect them to buy limited troops. The code XMASUPD gives you 500 right away." },
         { nama: "War Mammoth", id: "Unit terbatas selama event.", en: "A limited unit for the event." },
@@ -75,9 +76,9 @@ export default {
   ],
   gambar: [],
   sumberUpdate: {
-    url: "https://discord.gg/uyVDZz5txh",
-    id: ["Dirangkum dari pengumuman di", "Discord resmi Guff Inco."],
-    en: ["Summarised from the announcements on the", "official Guff Inco. Discord"],
+    url: "https://discord.gg/grZ6MGnSfE",
+    id: ["Dirangkum dari pengumuman di", "Discord resmi Build An Army dan server lamanya, Guff Inco."],
+    en: ["Summarised from the announcements on the", "official Build An Army Discord and its old server, Guff Inco."],
   },
   update: [
     { waktu: "2026-12-20T12:00:00Z", besar: true, kode: ["10KLIKES"],
