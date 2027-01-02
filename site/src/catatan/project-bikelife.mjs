@@ -13,6 +13,7 @@
 // 27 Des 05.00 UTC menurut pemain. Daftar kode aktif resminya terakhir terlihat 29 Des 10.25 UTC, isinya tetap tiga kode.
 //
 // 1 Jan 2027: jam dan ringkasan isi update Tahun Baru dari #announcement (05.00 UTC): "January 1st, around 8–10 PM EST" = 2 Jan 01.00 sampai 03.00 UTC.
+// 2 Jan 2027: #announcement menundanya "an additional 2 to 4 hours". Jam 05.00 sampai 07.00 UTC = hitungan kita dari jam pengumumannya (sekitar 03.00 UTC).
 import { topik, g } from "./project-bikelife-topik.mjs";
 const t = (id, en) => ({ id, en });
 const gbr = (nama, tinggi, id, en) => ({ src: `/assets/catatan/project-bikelife/${nama}.webp`, lebar: 768, tinggi, id, en });
@@ -32,8 +33,11 @@ export default {
   },
   gambarMilik: "Project Bikelife",
   gambarAsal: t("dari pengumuman resmi dan screenshot pemain di Discord resminya", "comes from official announcements and player screenshots on its official Discord"),
-  diperbarui: "2027-01-01T05:27:00Z",
+  diperbarui: "2027-01-02T04:22:00Z",
   revisi: [
+    { waktu: "2027-01-02T04:22:00Z", di: ["panduan"],
+      id: "Dibetulkan: update Tahun Baru ditunda 2 sampai 4 jam lagi, jadi perkiraannya sekitar pukul 12.00 sampai 14.00 WIB pada 2 Januari.",
+      en: "Corrected: the New Year update is delayed by another 2 to 4 hours, so expect it around 05:00 to 07:00 UTC on 2 January." },
     { waktu: "2027-01-01T05:27:00Z", di: ["panduan"],
       id: "Ditambah: jam update Tahun Baru, sekitar pukul 08.00 sampai 10.00 WIB pada 2 Januari, dengan sekitar 10 motor baru.",
       en: "Added: the time of the New Year update, around 01:00 to 03:00 UTC on 2 January, with around 10 new bikes." },
@@ -52,9 +56,9 @@ export default {
       en: ["Advent Calendar until 31 December", "Open one free gift a day on the official site, apply.projectbikelife.com/advent. It resets at 05:00 UTC, and missed days cannot be claimed later."],
     },
     {
-      sampai: "2027-01-02T05:00:00Z",
-      id: ["Update Tahun Baru, 2 Januari sekitar 08.00 sampai 10.00 WIB", "Jamnya perkiraan dari developer. Isinya lebih dari 20 fitur, perbaikan, dan peningkatan, ditambah sekitar 10 motor baru. Belanjakan Candy Canes sebelum itu, karena pemain memperkirakan event Natal ikut berakhir."],
-      en: ["New Year update, 2 January around 01:00 to 03:00 UTC", "The time is the developer's estimate. It brings over 20 features, fixes and improvements, plus around 10 new bikes. Spend your Candy Canes before then, because players expect the Christmas event to end with it."],
+      sampai: "2027-01-02T09:00:00Z",
+      id: ["Update Tahun Baru, 2 Januari sekitar 12.00 sampai 14.00 WIB", "Developer menundanya 2 sampai 4 jam lagi, dan jam ini dihitung dari pengumuman tundanya. Isinya lebih dari 20 fitur, perbaikan, dan peningkatan, ditambah sekitar 10 motor baru. Belanjakan Candy Canes sebelum itu, karena pemain memperkirakan event Natal ikut berakhir."],
+      en: ["New Year update, 2 January around 05:00 to 07:00 UTC", "The developer delayed it by another 2 to 4 hours, and this time is counted from the delay announcement. It brings over 20 features, fixes and improvements, plus around 10 new bikes. Spend your Candy Canes before then, because players expect the Christmas event to end with it."],
     },
   ],
   ejaan: [
@@ -98,9 +102,9 @@ export default {
     },
     {
       judul: t("Update berikutnya", "The next update"),
-      ket: t("Jadwal dan ringkasan isinya dari developer pada 1 Januari. Dalam WIB, rilisnya 2 Januari sekitar pukul 08.00 sampai 10.00. Sisanya kabar dari pemain dan staf di chat, jadi bisa berubah.", "The date and summary come from the developer on 1 January. In UTC, the release is on 2 January, around 01:00 to 03:00. The rest is what players and staff said in chat, so it may change."),
+      ket: t("Ringkasan isinya dari developer pada 1 Januari. Sesudah ditunda, rilisnya diperkirakan 2 Januari sekitar pukul 12.00 sampai 14.00 WIB, dihitung dari pengumuman tundanya. Sisanya kabar dari pemain dan staf di chat, jadi bisa berubah.", "The summary comes from the developer on 1 January. After the delay, expect the release on 2 January, around 05:00 to 07:00 UTC, counted from the delay announcement. The rest is what players and staff said in chat, so it may change."),
       baris: [
-        { nama: t("Tanggal", "Date"), id: "1 Januari 2027, sekitar pukul 8 sampai 10 malam waktu EST. Beberapa update sebelumnya pernah mundur, jadi siapkan diri untuk itu.", en: "1 January 2027, around 8 to 10 PM EST. Earlier updates have been delayed, so be ready for that." },
+        { nama: t("Tanggal", "Date"), id: "Semula 1 Januari 2027, sekitar pukul 8 sampai 10 malam waktu EST. Developer lalu menundanya 2 sampai 4 jam lagi untuk menyelesaikan dan mengujinya.", en: "It was set for 1 January 2027, around 8 to 10 PM EST. The developer then delayed it by another 2 to 4 hours to finish and test it." },
         { nama: t("Yang diperkirakan ada", "What to expect"), id: "Lebih dari 20 fitur, perbaikan, dan peningkatan, serta sekitar 10 motor baru. Developer belum menerbitkan daftar rincinya. Ini yang disebut di chat:", en: "Over 20 new features, fixes and improvements, and around 10 new bikes. The developer has not published a detailed list yet. This is what came up in chat:",
           butir: { id: ["Quad baru, dan kemungkinan tidak ada dirt bike baru, kata beberapa pemain.", "Rumah yang bisa kamu isi perabot, kata seorang staf.", "Kamera di ponsel, cuci motor, motor yang bisa kotor dan rusak, serta cara baru mengisi bensin. Ini dari cuplikan yang dilihat pemain."], en: ["New quads, and probably no new dirt bikes, according to several players.", "Houses you can furnish, according to a staff member.", "A phone camera, a bike wash, bikes that get dirty and damaged, and a new way to refuel. These come from previews players saw."] } },
         { nama: t("Motor Natal susulan", "More Christmas bikes"), id: "Jangan ditunggu. Pada 20 Desember developer masih menjanjikannya, tapi pada 28 Desember seorang staf menulis bahwa sekitar dua motor yang direncanakan tidak jadi keluar.", en: "Do not wait for them. On 20 December the developer still promised more, but on 28 December a staff member wrote that the two or so planned bikes are not coming." },
