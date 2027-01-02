@@ -18,12 +18,14 @@
 ---
 
 <script>
+  import { asalKunjungan } from "../lib/asal-kunjungan.mjs";
   import { TAK_DIHITUNG } from "../lib/tak-dihitung.mjs";
 
   type Kejadian = [string, string];
   const PROD = import.meta.env.PROD;
-  /** Pengunjung ini memilih tak dihitung (halaman Privasi). */
+  /** Pengunjung ini memilih tak dihitung (halaman Privasi), atau aplikasi sedang beralih ke bahasa terakhirnya. */
   const DIAM = (() => {
+    if ((window as any).kgDialihkan) return true;
     try {
       return localStorage.getItem(TAK_DIHITUNG) === "1";
     } catch {
@@ -83,26 +85,16 @@
   }
 
   // ---------- Dari mana kunjungan ini datang ----------
-  /** Nama situs asal, "langsung", "aplikasi", "app:…", "utm:…"; "" bila bukan kunjungan baru dari luar. */
-  function asal(): string {
-    if (navigator.webdriver) return ""; // browser yang dikendalikan program
-    const nav = performance.getEntriesByType("navigation")[0] as PerformanceNavigationTiming | undefined;
-    if (nav?.type === "reload" || nav?.type === "back_forward") return ""; // halaman yang sama dibuka lagi
-    const polos = (h: string) => h.replace(/^www\./, "");
-    if (document.referrer) {
-      try {
-        const r = new URL(document.referrer);
-        if (r.protocol === "android-app:") return `app:${r.hostname}`;
-        return polos(r.hostname) === polos(location.hostname) ? "" : r.hostname;
-      } catch {
-        return "langsung";
-      }
-    }
-    if (matchMedia("(display-mode: standalone)").matches || (navigator as any).standalone === true) return "aplikasi";
-    const utm = new URLSearchParams(location.search).get("utm_source");
-    return utm ? `utm:${utm.slice(0, 60)}` : "langsung";
-  }
-  const ASAL = asal();
+  const NAV = performance.getEntriesByType("navigation")[0] as PerformanceNavigationTiming | undefined;
+  const ASAL = asalKunjungan({
+    jenis: NAV?.type,
+    program: navigator.webdriver, // browser yang dikendalikan program
+    referrer: document.referrer,
+    host: location.hostname,
+    aplikasi: ["standalone", "fullscreen"].some((m) => matchMedia(`(display-mode: ${m})`).matches) || (navigator as any).standalone === true,
+    pertama: history.length === 1,
+    utm: new URLSearchParams(location.search).get("utm_source"),
+  });
   if (ASAL) {
     const masuk = () => hitung("masuk", ASAL);
     // Browser bisa menyiapkan halaman sebelum dibuka orang: tunggu sampai benar-benar tampil.
@@ -113,7 +105,6 @@
   // ---------- Halaman game yang dibuka (untuk "Game populer" di beranda) ----------
   const gameDari = (t: string) => /^(game|roblox)\/[a-z0-9-]+/.exec(t)?.[0];
   const GAME = gameDari(tujuan(location.href));
-  const NAV = performance.getEntriesByType("navigation")[0] as PerformanceNavigationTiming | undefined;
   /** Halaman ini benar-benar dibuka sekarang: bukan muat ulang, bukan tombol kembali, bukan program. */
   const DIBUKA = !navigator.webdriver && NAV?.type !== "reload" && NAV?.type !== "back_forward";
   if (GAME && DIBUKA) {
