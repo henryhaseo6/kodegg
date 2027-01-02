@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T14:43:03.260Z",
+  "updatedAt": "2027-01-02T14:53:14.753Z",
   "counts": {
     "active": 62,
     "archived": 200
@@ -317,30 +317,6 @@
       "type": "event",
       "typeName": null,
       "title": {
-        "en": "[Zenless Zone Zero × Honkai: Star Rail Crossover] Special Discord Event Now Live!",
-        "id": "Event Spesial Discord \"Kolaborasi Zenless Zone Zero × Honkai: Star Rail\" Telah Dimulai!"
-      },
-      "subtitle": "",
-      "desc": {
-        "en": "Head to the official Zenless Zone Zero Discord and link your account to enter the giveaway for a chance to win Polychromes and merch! Join Now: https://hoyo.link/cFdjxhzIC [Account Link Reward] Link your account to receive Polychrome ×30 an",
-        "id": "Kunjungi Discord resmi Zenless Zone Zero dan hubungkan akunmu untuk mengikuti undian dengan kesempatan memenangkan hadiah Polychrome dan merchandise! Ikuti Sekarang: https://hoyo.link/cFdjxhzIC [Hadiah Penghubungan Akun]"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/23/4955aa035ee5bb82d0368368e02e7504_6901558561793704721.jpg",
-      "startsAt": "2026-12-23T11:00:00.000Z",
-      "endsAt": "2027-01-06T15:59:59.000Z",
-      "postedAt": "2026-12-23T11:00:07.000Z",
-      "characters": [],
-      "weapons": [],
-      "rewards": [],
-      "source": "HoYoLAB",
-      "url": "https://www.hoyolab.com/article/47918093"
-    },
-    {
-      "game": "zzz",
-      "gameName": "Zenless Zone Zero",
-      "type": "event",
-      "typeName": null,
-      "title": {
         "en": "Resounding Ridu, Celebration of Wishes",
         "id": "Perayaan Harapan dalam Semarak Ridu"
       },
@@ -358,6 +334,30 @@
       "rewards": [],
       "source": "HoYoLAB",
       "url": "https://www.hoyolab.com/article/48002249"
+    },
+    {
+      "game": "zzz",
+      "gameName": "Zenless Zone Zero",
+      "type": "event",
+      "typeName": null,
+      "title": {
+        "en": "[Zenless Zone Zero × Honkai: Star Rail Crossover] Special Discord Event Now Live!",
+        "id": "Event Spesial Discord \"Kolaborasi Zenless Zone Zero × Honkai: Star Rail\" Telah Dimulai!"
+      },
+      "subtitle": "",
+      "desc": {
+        "en": "Head to the official Zenless Zone Zero Discord and link your account to enter the giveaway for a chance to win Polychromes and merch! Join Now: https://hoyo.link/cFdjxhzIC [Account Link Reward] Link your account to receive Polychrome ×30 an",
+        "id": "Kunjungi Discord resmi Zenless Zone Zero dan hubungkan akunmu untuk mengikuti undian dengan kesempatan memenangkan hadiah Polychrome dan merchandise! Ikuti Sekarang: https://hoyo.link/cFdjxhzIC [Hadiah Penghubungan Akun]"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/23/4955aa035ee5bb82d0368368e02e7504_6901558561793704721.jpg",
+      "startsAt": "2026-12-23T11:00:00.000Z",
+      "endsAt": "2027-01-06T15:59:59.000Z",
+      "postedAt": "2026-12-23T11:00:07.000Z",
+      "characters": [],
+      "weapons": [],
+      "rewards": [],
+      "source": "HoYoLAB",
+      "url": "https://www.hoyolab.com/article/47918093"
     },
     {
       "game": "tot",
