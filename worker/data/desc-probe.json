@@ -51060,7 +51060,7 @@
   "hunters": {
    "tulis": "hunters",
    "pertama": 1785997647571,
-   "terakhir": "2026-12-26",
+   "terakhir": "2027-01-02",
    "awal": true
   },
   "hunted": {
@@ -70856,7 +70856,7 @@
   "heavier": {
    "tulis": "heavier",
    "pertama": 1786695454025,
-   "terakhir": "2026-11-25"
+   "terakhir": "2027-01-02"
   },
   "discipline": {
    "tulis": "discipline",
@@ -73444,7 +73444,7 @@
   "hunters": {
    "tulis": "Hunters",
    "pertama": 1787144935969,
-   "terakhir": "2026-12-26"
+   "terakhir": "2027-01-02"
   },
   "prehistoric": {
    "tulis": "prehistoric",
@@ -91065,6 +91065,31 @@
    "tulis": "Eastern",
    "pertama": 1798733194108,
    "terakhir": "2027-01-02"
+  },
+  "watcher": {
+   "tulis": "Watcher",
+   "pertama": 1798906019635,
+   "terakhir": "2027-01-02"
+  },
+  "sleeps": {
+   "tulis": "Sleeps",
+   "pertama": 1798906019635,
+   "terakhir": "2027-01-02"
+  },
+  "neon": {
+   "tulis": "Neon",
+   "pertama": 1798906019635,
+   "terakhir": "2027-01-02"
+  },
+  "nian": {
+   "tulis": "Nian",
+   "pertama": 1798906019635,
+   "terakhir": "2027-01-02"
+  },
+  "airship": {
+   "tulis": "Airship",
+   "pertama": 1798906019635,
+   "terakhir": "2027-01-02"
   }
  },
  "street-soccer-pro": {
@@ -94520,7 +94545,7 @@
   "heavier": {
    "tulis": "heavier",
    "pertama": 1793279173129,
-   "terakhir": "2026-11-25"
+   "terakhir": "2027-01-02"
   },
   "jetpacks": {
    "tulis": "jetpacks",
@@ -96957,7 +96982,7 @@
   "monarchs": {
    "tulis": "MONARCHS",
    "pertama": 1793462740998,
-   "terakhir": "2026-12-05"
+   "terakhir": "2027-01-02"
   },
   "falls": {
    "tulis": "Falls",
@@ -97320,6 +97345,53 @@
    "tulis": "MERRYMONARCHS",
    "pertama": 1798299266190,
    "terakhir": "2027-01-02"
+  },
+  "dawn": {
+   "tulis": "DAWN",
+   "pertama": 1798906019635,
+   "terakhir": "2027-01-02"
+  },
+  "capital": {
+   "tulis": "Capital",
+   "pertama": 1798906019635,
+   "terakhir": "2027-01-02"
+  },
+  "naga": {
+   "tulis": "Naga",
+   "pertama": 1798906019635,
+   "terakhir": "2027-01-02"
+  },
+  "greed": {
+   "tulis": "Greed",
+   "pertama": 1798906019635,
+   "terakhir": "2027-01-02"
+  },
+  "heir": {
+   "tulis": "Heir",
+   "pertama": 1798906019635,
+   "terakhir": "2027-01-02"
+  },
+  "calamity": {
+   "tulis": "Calamity",
+   "pertama": 1798906019635,
+   "terakhir": "2027-01-02"
+  },
+  "castles": {
+   "tulis": "castles",
+   "pertama": 1798906019635,
+   "terakhir": "2027-01-02"
+  },
+  "firstdawn": {
+   "tulis": "FIRSTDAWN",
+   "pertama": 1798906019635,
+   "terakhir": "2027-01-02",
+   "sudahPunya": true
+  },
+  "happynewyear": {
+   "tulis": "HAPPYNEWYEAR",
+   "pertama": 1798906019635,
+   "terakhir": "2027-01-02",
+   "sudahPunya": true
   }
  },
  "wheelie-a-kukirin-escooter-simulator": {
@@ -103134,6 +103206,11 @@
    "tulis": "FROSTFANG",
    "pertama": 1796155585843,
    "terakhir": "2027-01-02"
+  },
+  "update8": {
+   "tulis": "UPDATE8",
+   "pertama": 1798906019635,
+   "terakhir": "2027-01-02"
   }
  },
  "1-bow-forge": {
@@ -103699,7 +103776,7 @@
   "hunters": {
    "tulis": "hunters",
    "pertama": 1794582322854,
-   "terakhir": "2026-12-26"
+   "terakhir": "2027-01-02"
   },
   "anglers": {
    "tulis": "anglers",
@@ -108305,6 +108382,36 @@
    "tulis": "Heavier",
    "pertama": 1795151205052,
    "terakhir": "2026-11-25"
+  },
+  "dock": {
+   "tulis": "dock",
+   "pertama": 1798906019635,
+   "terakhir": "2027-01-02"
+  },
+  "fang": {
+   "tulis": "Fang",
+   "pertama": 1798906019635,
+   "terakhir": "2027-01-02"
+  },
+  "leviathan": {
+   "tulis": "Leviathan",
+   "pertama": 1798906019635,
+   "terakhir": "2027-01-02"
+  },
+  "magnets": {
+   "tulis": "Magnets",
+   "pertama": 1798906019635,
+   "terakhir": "2027-01-02"
+  },
+  "abyssal": {
+   "tulis": "Abyssal",
+   "pertama": 1798906019635,
+   "terakhir": "2027-01-02"
+  },
+  "cache": {
+   "tulis": "Cache",
+   "pertama": 1798906019635,
+   "terakhir": "2027-01-02"
   }
  },
  "slap-volleyball": {
@@ -111941,6 +112048,11 @@
   "value": {
    "tulis": "value",
    "pertama": 1795568791629,
+   "terakhir": "2027-01-02"
+  },
+  "heavier": {
+   "tulis": "heavier",
+   "pertama": 1798906019635,
    "terakhir": "2027-01-02"
   }
  },
@@ -122703,6 +122815,11 @@
   "glide": {
    "tulis": "glide",
    "pertama": 1798751500072,
+   "terakhir": "2027-01-02"
+  },
+  "stormy": {
+   "tulis": "Stormy",
+   "pertama": 1798906019635,
    "terakhir": "2027-01-02"
   }
  },

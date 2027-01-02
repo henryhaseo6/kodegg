@@ -980,3 +980,124 @@ Versi 2027-01-02 15:02 UTC · berubah +1/−1 baris
 Kode: tidak ada
 Catatan AI: Deskripsi tidak menyebut kode redeem apa pun; hanya berisi fitur update Hobbies dan ajakan untuk kembali setiap hari.
 
+## 2027-01-02 16:07 UTC — API (claude-haiku-5-5)
+Dibaca 7 deskripsi · 28 kode · 4 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **FIRSTDAWN** · Arise Crossover — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **HAPPYNEWYEAR** · Arise Crossover — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **UPDATE8** · Dragon Tower Defense — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **7.5KLIKES** · Draw to Score! — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### Arise Crossover · 2664 pemain · [deskripsi](https://www.roblox.com/games/87039211657390/)
+Versi 2027-01-02 16:02 UTC · berubah +8/−8 baris
+  + `ARISE CROSSOVER | MONARCHS' WINTER: FIRST DAWN 🌅`
+  + `⭐ FIRST DAWN (Part 4): the last update of the Christmas event! It ends on January 6`
+  + `⚡ x10 EXP for everyone, all week`
+  + `🏝️ NEW ISLAND: Crimson Capital`
+  + `⚔️ 5 NEW CHAMPION TRIALS: The Naga Abyss, Demon Castle Spire, Greed's Arena, Trial of the Heir and Calamity's Nest`
+  + `🏰 BOUNDLESS CASTLE: 4 new castles and 20 new bosses`
+  + `Turn your enemies into shadows 💜 that fight by your side! Do you have what it takes to become the SHADOW MONARCH? 👑`
+  + `🎁 CODES: FIRSTDAWN, HAPPYNEWYEAR, FROZENTHRONE, MERRYMONARCHS, KRAMPUSNIGHT, WINTERFALLS, HEAVENSGATE, FINALARISE, FINALMONARCH, ARCHITECT,`
+  − `ARISE CROSSOVER | THE FROZEN THRONE ❄️ + CHAMPIONS ⚔️`
+  − `❄️ THE FROZEN THRONE (Part 3): new raid for 1 to 4 hunters! Beat the FROST SOVEREIGN and claim his shadow`
+  − `⚔️ NEW: CHAMPION TRIALS: Stormblade Vermillion, Swarmlord Ziru and Frostbear`
+  − `🏰 NEW: BOUNDLESS CASTLE: a solo climb with no top floor`
+  − `🏝️ NEW ISLAND: Fallen Midland`
+  − `🎁 Free Christmas gift for every hunter until January 6`
+  − `You wake up and discover an incredible power: turn your enemies into shadows 💜 that fight by your side! Do you have what it takes to become`
+  − `🎁 CODES: FROZENTHRONE, MERRYMONARCHS, KRAMPUSNIGHT, WINTERFALLS, HEAVENSGATE, FINALARISE, FINALMONARCH, ARCHITECT, LABYRINTH, ECLIPSE, TOTA`
+Kode:
+- BARU · **FIRSTDAWN** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- BARU · **HAPPYNEWYEAR** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **FROZENTHRONE** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **MERRYMONARCHS** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **KRAMPUSNIGHT** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **WINTERFALLS** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **HEAVENSGATE** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **FINALARISE** — ada di ARSIP (expired) di sumber → tidak tampil
+- **FINALMONARCH** — ada di ARSIP (expired) di sumber → tidak tampil
+- **ARCHITECT** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **LABYRINTH** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **ECLIPSE** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **TOTALECLIPSE** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **BLOODMOON** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **BLOODMOONMANOR** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **NIGHTFALLS** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **PUMPKINHOLLOW** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **ARISECROSSOVER** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **WEAREBACK** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **1BGZIRU** — ada di ARSIP (expired) di sumber → tidak tampil
+Catatan AI: Deskripsi tidak menyebut hadiah untuk daftar kode ini.
+
+### Build a Flying Boat Car · 7569 pemain · [deskripsi](https://www.roblox.com/games/125364399108580/)
+Versi 2027-01-02 16:02 UTC · berubah +5/−4 baris
+  + `🌙 NEW LANDS UPDATE 🌙`
+  + `💎 Drive through a giant CRYSTAL CAVE`
+  + `🍭 Cross a chocolate river in CANDY LAND`
+  + `🚀 Jump across the MOON in low gravity and open the biggest treasure`
+  + `♾️ Then the road NEVER ends: Midnight, Frozen, Flooded, Floating, Stormy, Broken and Giant lands. A new road every day!`
+  − `📦 DELIVERY UPDATE 📦`
+  − `🚚 14 jobs, from a small parcel to a 5,000 kg SPACE ROCKET. Load it on YOUR car and don't drop it!`
+  − `💣 TNT, giant vases, flying balloons, a golden bear. Each one needs a smarter car`
+  − `🎁 Win Zappers, bonus coins and rare crates. New Package of the Day every day!`
+Kode:
+- **WINTER** — hadiah: 500 coins — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### Build an engine · 11243 pemain · [deskripsi](https://www.roblox.com/games/134447305906678/)
+Versi 2027-01-02 16:02 UTC · berubah +1/−0 baris
+  + `- Earn offline for up to 1 hour or up to 4 hours with the 2.5x offline income pass`
+Kode: tidak ada
+Catatan AI: Tidak ada kode redeem dalam deskripsi.
+
+### Cast a Magnet · 9 pemain · [deskripsi](https://www.roblox.com/games/103265940798818/)
+Versi 2027-01-02 16:02 UTC · berubah +9/−7 baris
+  + `🌊 OCEAN BOSSES 🧲`
+  + `Five monsters are rising from the deep! Finish the tutorial, then cast from your dock. Every catch during a boss fight deals damage.`
+  + `⚡ Team up to beat the boss in 3 minutes`
+  + `🎯 Time a perfect cast to counter attacks`
+  + `🦈 Hunt for the Shark Fang, Royal Claw and Leviathan Magnets`
+  + `🎁 Earn an Abyssal Cache every 3 boss wins`
+  + `💰 Sell treasure for Cash and upgrade your magnet`
+  + `🏠 Display your best finds at your base`
+  + `🎁 Join our Roblox community for 3 FREE Luck Potions!`
+  − `🌊 Cast your magnet and pull up random items`
+  − `⚖️ Heavier items are worth more`
+  − `💰 Sell your finds for Cash`
+  − `🧲 Upgrade your magnet to go further`
+  − `🏠 Display your best items at your base`
+  − `🎁Join our Roblox community for 3 FREE Luck Potions!🍀`
+  − `How rare can you get? 👀`
+Kode: tidak ada
+Catatan AI: Tidak ada kode yang ditulis; hanya ajakan bergabung ke komunitas Roblox.
+
+### Dragon Tower Defense · 459 pemain · [deskripsi](https://www.roblox.com/games/103076556916764/)
+Versi 2027-01-02 16:02 UTC · berubah +1/−1 baris
+  + `💪 Current Code: UPDATE8`
+  − `💪 Current Code: FROSTFANG`
+Kode:
+- BARU · **UPDATE8** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+Catatan AI: Hadiah untuk kode ini tidak disebutkan.
+
+### Draw to Score! · 2603 pemain · [deskripsi](https://www.roblox.com/games/79977242861563/)
+Versi 2027-01-02 16:02 UTC · berubah +2/−2 baris
+  + `NEW CODE AT 10000 LIKES! 💥`
+  + `USE CODES ”7.5KLIKES”, ”ABILITIES” & "NEWYEAR" FOR FREE LUCKY SPINS!`
+  − `NEW CODE AT 7500 LIKES! 💥`
+  − `USE CODES ”6KLIKES”, ”ABILITIES” & "NEWYEAR" FOR FREE LUCKY SPINS!`
+Kode:
+- BARU · **7.5KLIKES** — hadiah: FREE LUCKY SPINS — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **ABILITIES** — hadiah: FREE LUCKY SPINS — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **NEWYEAR** — hadiah: FREE LUCKY SPINS — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+Catatan AI: NEW CODE AT 10000 LIKES adalah target like, bukan kode. Ketiga kode memakai hadiah yang sama dari satu kalimat.
+
+### Cat Battles · 3406 pemain · [deskripsi](https://www.roblox.com/games/130906410042392/)
+Versi 2027-01-02 16:02 UTC · berubah +1/−1 baris
+  + `🆕 NEW YEAR'S CATS! Clock Watcher, City That Never Sleeps and Neon Nian are here, plus the Neon Egg and the new Airship map.`
+  − `🆕 HAPPY NEW YEAR! New cats arrive Saturday, January 2 at 11 AM Eastern.`
+Kode:
+- **RELEASE** — hadiah: free coins — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **NEWGAME** — hadiah: free coins — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **CATS** — hadiah: free coins — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+Catatan AI: Hadiah diambil dari kalimat 'Redeem them for free coins' dan berlaku untuk ketiga kode.
+
