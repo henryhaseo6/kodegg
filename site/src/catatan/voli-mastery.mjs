@@ -251,8 +251,8 @@ const spin = {
         en: ["IBARA: Updates 71-72. RIKU: 77-78.", "ROKETTO: Updates 82-83. SHIRO: 85-86.", "MAMORI: Updates 92-93. KORUTO: 98-99. IKASAMA: 102."],
       } },
     { nama: n("Tag pohon Natal 2026", "The 2026 Christmas tree tag"),
-      id: "Style yang kamu dapat selama kembalinya di event musim dingin ini memakai tag pohon Natal. Style dari acara Tahun Baru mendapat NEW YEARS tag. Pergantiannya pukul 23.30 WIB.",
-      en: "Styles you get while they are back during this winter event carry a Christmas tree tag. Styles from the New Year event get a NEW YEARS tag instead. The changeover is at 16:30 UTC.",
+      id: "Style yang kamu dapat selama kembalinya di event musim dingin ini memakai tag pohon Natal. Pergantiannya pukul 23.30 WIB. Style dari acara Tahun Baru mendapat NEW YEARS tag.",
+      en: "Styles you get while they are back during this winter event carry a Christmas tree tag. The changeover is at 16:30 UTC. Styles from the New Year event get a NEW YEARS tag instead.",
       butir: {
         id: ["FEIKO: 5 sampai 19 Desember. TIMESKIP HINTO: 12 sampai 23 Desember. TIMESKIP KYAMO: 19 sampai 23 Desember.", "KAZANA: 23 sampai 25 Desember. AKARI dan JINKO: 25 sampai 26 Desember.", "ENCHO dan HIDARI: 26 sampai 27 Desember. HAKKA dan YOGAN: 27 sampai 28 Desember.", "MAMORI dan MIKAGE: 28 sampai 29 Desember. RONIN dan THE TWINS: 29 sampai 30 Desember. KIJO: 30 sampai 31 Desember."],
         en: ["FEIKO: 5 to 19 December. TIMESKIP HINTO: 12 to 23 December. TIMESKIP KYAMO: 19 to 23 December.", "KAZANA: 23 to 25 December. AKARI and JINKO: 25 to 26 December.", "ENCHO and HIDARI: 26 to 27 December. HAKKA and YOGAN: 27 to 28 December.", "MAMORI and MIKAGE: 28 to 29 December. RONIN and THE TWINS: 29 to 30 December. KIJO: 30 to 31 December."],
