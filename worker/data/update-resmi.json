@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-02T02:06:41.820Z",
+ "updatedAt": "2027-01-02T02:11:55.036Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -11220,6 +11220,34 @@
   ],
   "pixel-zombie-arena": [
    {
+    "id": "1588739391977816139",
+    "waktu": "2027-01-02T02:02:32.826Z",
+    "url": "https://discord.com/channels/1575633135474057227/1575638168730992710/1588739242778034299",
+    "jenis": "update",
+    "judul": {
+     "id": "Update 8.0.2",
+     "en": "Update 8.0.2"
+    },
+    "isi": {
+     "id": "Clan Leader yang salah pilih bisa dikembalikan dalam 24 jam, dan Werewolf dengan Thick Hide menerima 15% lebih sedikit damage di wave.",
+     "en": "A wrongly picked Clan Leader can be undone within 24 hours, and a Werewolf with Thick Hide takes 15% less damage in waves."
+    },
+    "rincian": {
+     "id": [
+      "Clan Leader: salah memilih Clan Leader bisa dibatalkan selama 24 jam lewat bagian atas daftar Members",
+      "Werewolf: dengan Thick Hide, wolf menerima 15% lebih sedikit damage di wave; di phone, Q kini melompat searah jalanmu",
+      "Roblox menu: menampilkan kapan free egg atau crate berikutnya siap",
+      "Perbaikan: tombol dash yang hilang di sebagian phone, menyimpan outfit baru di slot penuh, pratinjau hair, dan bunker yang pecah sebelum mendarat kini mengembalikan diamond"
+     ],
+     "en": [
+      "Clan Leader: a wrong Clan Leader pick can be undone for 24 hours from the top of the Members list",
+      "Werewolf: with Thick Hide, your wolf takes 15% less damage in waves; on phones, Q now leaps the way you walk",
+      "Roblox menu: shows when your next free egg or crate is ready",
+      "Fixes: the missing dash button on some phones, saving a new outfit over a full slot, hair previews, and bunkers that break before they land now give your diamonds back"
+     ]
+    }
+   },
+   {
     "id": "1588708747734155435",
     "waktu": "2027-01-02T00:00:45.966Z",
     "url": "https://discord.com/channels/1575633135474057227/1575638168730992710/1588708595586043947",
@@ -20760,7 +20788,9 @@
   "1588708649830717874": "050821ab620f",
   "1588708515827149842": "26ba0ba3ba4f",
   "1588723661882310190": "f40abbf4ffde",
-  "1588735040333383565": "155deab23c09"
+  "1588735040333383565": "155deab23c09",
+  "1588741069343031348": "1d4c330078dd",
+  "1588739391977816139": "16f2da2934eb"
  },
  "grupPada": [
   "2027-01-01T11:07:11.545Z",
