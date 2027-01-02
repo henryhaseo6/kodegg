@@ -1,5 +1,5 @@
-// Catatan KodeGG untuk Pull a Seed (Roblox, Grows Underground). Bahan, dibaca 28 dan 30 Des 2026: 10 pengumuman resmi di grup Roblox
-// developernya (8 sampai 29 Des 2026), deskripsi game (versi 25, 27, dan 30 Des), dan event resminya. Discord resminya belum ditemukan.
+// Catatan KodeGG untuk Pull a Seed (Roblox, Grows Underground). Bahan, dibaca 28 dan 30 Des 2026 serta 2 Jan 2027: 11 pengumuman resmi di grup Roblox
+// developernya (8 Des 2026 sampai 2 Jan 2027), deskripsi game (versi 25, 27, dan 30 Des), dan event resminya. Discord resminya belum ditemukan.
 //
 // Catatannya tampil di halaman kode saja, tanpa halaman Update dan Panduan sendiri. LUCKY disebut "Old code" di deskripsi sejak
 // 27 Des, dan PULL menyusul 30 Des 22:39 UTC ("Old codes: LUCKY, PULL", bersama kode 2027), tapi developer tak menulis bahwa kodenya
@@ -8,7 +8,7 @@
 const t = (id, en) => ({ id, en });
 
 export default {
-  diperbarui: "2027-01-02T16:59:00Z",
+  diperbarui: "2027-01-02T17:02:00Z",
   ringkas: t(
     "Pull a Seed adalah game simulator di Roblox dari Grows Underground. Tanam benih misterius, biarkan tumbuh, lalu tarik untuk melihat hasilnya. Makin lama tumbuh, makin besar keberuntunganmu, sampai x10.000 Luck. Gamenya dibuat 3 Desember 2026.",
     "Pull a Seed is a simulator game on Roblox by Grows Underground. Plant a mystery seed, let it grow, then pull it out to see what you got. The longer it grows, the luckier you get, up to x10,000 Luck. The game was created on 3 December 2026.",
@@ -21,7 +21,7 @@ export default {
   angka: [
     {
       judul: t("Cara dapat tanaman yang lebih langka", "How to pull rarer plants"),
-      ket: t("Dari deskripsi dan pengumuman resminya, Desember 2026.", "From the official description and announcements, December 2026."),
+      ket: t("Dari deskripsi dan pengumuman resminya, sampai Update 3 pada 2 Januari 2027.", "From the official description and announcements, up to Update 3 on 2 January 2027."),
       baris: [
         { nama: t("Biarkan tumbuh lama", "Let it grow longer"), id: "Luck naik selama benih tumbuh, paling tinggi x10.000. Jangan buru-buru menariknya kalau mengejar yang langka.", en: "Luck rises while the seed grows, up to x10,000. Do not pull it early if you want something rare." },
         { nama: t("Siram benihnya", "Water the seed"), id: "Benih yang disiram tumbuh jauh lebih cepat. Seberapa cepat tergantung embermu, lihat tabel di bawah.", en: "A watered seed grows much faster. How much depends on your bucket, see the table below." },
@@ -46,11 +46,11 @@ export default {
       judul: t("Mutation dan event cuaca", "Mutations and weather events"),
       ket: t("Dari pengumuman Update 2, event Tahun Baru, dan Update 3.", "From the announcements of Update 2, the New Year event and Update 3."),
       baris: [
-        { nama: "Mutation", id: "Melipatgandakan nilai tanaman. Umumnya datang dari cuaca. Dazzled (x30) terbatas, dari percikan roket kembang api di event Tahun Baru yang sudah berakhir.", en: "Multiplies the value of a plant. Most come from the weather. Dazzled (x30) is limited and came from the sparks of the firework rocket in the New Year event, which is over." },
+        { nama: "Mutation", id: "Melipatgandakan nilai tanaman. Umumnya datang dari cuaca. Dazzled (x30) terbatas, dari percikan roket kembang api Tahun Baru. Event roketnya sudah selesai.", en: "Multiplies the value of a plant. Most come from the weather. Dazzled (x30) is limited and came from the sparks of the New Year firework rocket. The rocket event is over." },
         { nama: t("Event cuaca", "Weather events"), id: "Ada 16, satu untuk tiap cuaca yang membawa mutation. Contohnya melawan Sand Worm raksasa atau menunggangi lebah.", en: "There are 16, one for each weather that brings a mutation. Examples are fighting a giant Sand Worm and riding a bee." },
         { nama: "Mutation Fruit", id: "Hadiah kalau menang di event cuaca. Beri ke tanaman yang sedang tumbuh untuk peluang 25% sampai 50% mendapat mutation cuaca itu. Tiap tanaman bisa menerima 2. Sekarang buahnya juga bisa diberikan ke telur.", en: "The prize for winning a weather event. Feed it to a growing plant for a 25% to 50% chance at that weather's mutation. Each plant can take 2. You can now feed the fruit to your eggs too." },
         { nama: t("Buah dari kebun", "Fruit from gardens"), id: "Sejak Update 3, tanaman bermutasi yang kamu simpan akan berbuah. Buah matang bisa diberikan ke tanaman atau telur untuk peluang mendapat mutation-nya.", en: "Since Update 3, a mutated plant you keep grows a fruit. Feed ripe fruit to a plant or an egg for a chance at its mutation." },
-        { nama: t("Mencuri buah", "Stealing fruit"), id: "Ambil buah matang dari kebun pemain lain, lalu bawa lari ke kebunmu. Pukulan sekop bisa menjatuhkannya dari tanganmu. Kalau buahmu yang dicuri, tanaman dan telurmu yang sedang tumbuh mendapat Luck.", en: "Take ripe fruit from another player's garden and run it home. Shovels can knock it out of your hands. If someone takes yours, your growing plants and eggs gain Luck." },
+        { nama: t("Mencuri buah", "Stealing fruit"), id: "Ambil buah matang dari kebun pemain lain, lalu bawa lari ke kebunmu. Sekop bisa menjatuhkannya dari tanganmu. Kalau buahmu yang dicuri, tanaman dan telurmu yang sedang tumbuh mendapat Luck.", en: "Take ripe fruit from another player's garden and run it home. Shovels can knock it out of your hands. If someone takes yours, your growing plants and eggs gain Luck." },
       ],
     },
     {
@@ -90,12 +90,12 @@ export default {
       id: ["Update 3: buah yang bisa dicuri", "Tanaman bermutasi sekarang berbuah, dan pemain lain bisa mencuri buahnya."],
       en: ["Update 3: fruit you can steal", "Mutated plants now grow fruit, and other players can steal it."],
       rincian: {
-        id: ["Uranium Seed dan Black Opal Seed", "35x Water Bucket untuk F2P", "Gold Sprinkler dan Diamond Sprinkler", "3 sekop baru", "Pet bermutasi lebih kuat, dengan 4 loadout pet", "Panel peluang yang lebih rinci", "Seluruh inventory bisa dijual sekaligus", "Lucky Pull bisa disimpan untuk nanti", "Halaman Index baru untuk mutation dan gene", "Filter pet baru dan timer ability pet", "Tombol batal saat menetaskan telur", "Lake Axolotl tetap menyiram sesudah kamu berhenti"],
-        en: ["Uranium and Black Opal Seeds", "A 35x Water Bucket for F2P", "Gold and Diamond Sprinklers", "3 new shovels", "Stronger mutated pets, with 4 pet loadouts", "A more detailed odds panel", "Sell your whole inventory at once", "Lucky Pulls can be saved for later", "New Index pages for mutations and genes", "New pet filters and pet ability timers", "A cancel button when hatching eggs", "The Lake Axolotl keeps watering after you stop"],
+        id: ["Uranium Seed dan Black Opal Seed", "35x Water Bucket untuk F2P", "Gold Sprinkler dan Diamond Sprinkler", "3 sekop baru", "Pet bermutasi lebih kuat, dan 4 loadout pet", "Panel peluang yang lebih rinci", "Seluruh inventory bisa dijual sekaligus", "Lucky Pull bisa disimpan untuk nanti", "Halaman Index baru untuk mutation dan gene", "Filter pet baru dan timer ability pet", "Tombol batal saat menetaskan telur", "Lake Axolotl tetap menyiram sesudah kamu berhenti"],
+        en: ["Uranium and Black Opal Seeds", "A 35x Water Bucket for F2P", "Gold and Diamond Sprinklers", "3 new shovels", "Stronger mutated pets, and 4 pet loadouts", "A more detailed odds panel", "Sell your whole inventory at once", "Lucky Pulls can be saved for later", "New Index pages for mutations and genes", "New pet filters and pet ability timers", "A cancel button when hatching eggs", "The Lake Axolotl keeps watering after you stop"],
       } },
     { waktu: "2026-12-29T22:34:00Z", kode: [],
-      id: ["Event Tahun Baru: roket kembang api", "Semua pemain mengisi bahan bakar roket raksasa di tengah map sampai malam Tahun Baru, dengan firework shell sebagai hadiahnya. Ada 3 pet baru (Sparkler Raccoon, Rocket Rhino, dan Skyburst Peacock), mutation Dazzled, dan Mutation Fruit mulai bisa diberikan ke telur."],
-      en: ["New Year event: the firework rocket", "All players fueled a giant rocket in the middle of the map until New Year's Eve, with firework shells as rewards. It added 3 new pets (Sparkler Raccoon, Rocket Rhino and Skyburst Peacock), the Dazzled mutation, and Mutation Fruits that can be fed to eggs."] },
+      id: ["Event Tahun Baru: roket kembang api", "Semua pemain mengisi bahan bakar roket raksasa di tengah map sampai malam Tahun Baru, dengan firework shell sebagai hadiahnya. Ada 3 pet baru (Sparkler Raccoon, Rocket Rhino, dan Skyburst Peacock) dan mutation Dazzled. Sejak itu Mutation Fruit juga bisa diberikan ke telur."],
+      en: ["New Year event: the firework rocket", "All players fueled a giant rocket in the middle of the map until New Year's Eve, with firework shells as rewards. It added 3 new pets (Sparkler Raccoon, Rocket Rhino and Skyburst Peacock) and the Dazzled mutation. Since then, Mutation Fruits can also be fed to eggs."] },
     { waktu: "2026-12-26T16:22:00Z", besar: true, kode: ["PULL"],
       id: ["Update 2: event cuaca, Zeph, dan Sky Egg", "Tiap cuaca pembawa mutation sekarang punya event sendiri, dan Zeph datang membawa quest."],
       en: ["Update 2: weather events, Zeph and the Sky Egg", "Every weather that brings a mutation now has its own event, and Zeph arrives with quests."],
