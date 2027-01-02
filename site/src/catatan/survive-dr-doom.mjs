@@ -33,8 +33,8 @@ export default {
     { waktu: "2026-12-29T23:22:00Z", di: ["panduan"], id: "Dibetulkan: sejak Update 6.5, stun, cengkeraman, dan ragdoll tidak lagi menghentikan jurus Doom. Ditambah: tujuh jurus baru Doom, perubahan God of Stories dan Gamma Titan, serta harga slot class.", en: "Corrected: since Update 6.5, stuns, grabs and ragdolls no longer stop Doom's moves. Added: seven new Doom moves, the God of Stories and Gamma Titan changes, and class slot prices." },
   ],
   ringkas: t(
-    "Survive Dr Doom adalah game bertahan hidup di Roblox dari Highlands St. Tiap ronde satu pemain menjadi Dr. Doom, dan yang lain harus bertahan sampai waktunya habis dengan class pahlawan dari spin. Gamenya dibuat 6 November 2026 dan sudah dikunjungi lebih dari 3,1 juta kali. Kodenya memberi Lucky Spin.",
-    "Survive Dr Doom is a Roblox survival game by Highlands St. Each round one player becomes Dr. Doom and everyone else has to last until the timer runs out, using hero classes from spins. It was created on 6 November 2026 and has passed 3.1 million visits. Its codes give Lucky Spins.",
+    "Survive Dr Doom adalah game bertahan hidup di Roblox dari Highlands St. Tiap ronde satu pemain menjadi Dr. Doom, dan yang lain harus bertahan sampai waktunya habis dengan class pahlawan dari spin. Gamenya dibuat 6 November 2026 dan sudah dikunjungi lebih dari 4,4 juta kali. Kodenya memberi Lucky Spin.",
+    "Survive Dr Doom is a Roblox survival game by Highlands St. Each round one player becomes Dr. Doom and everyone else has to last until the timer runs out, using hero classes from spins. It was created on 6 November 2026 and has passed 4.4 million visits. Its codes give Lucky Spins.",
   ),
   mendatang: [
     {
@@ -43,9 +43,9 @@ export default {
       en: ["God of Stories and Allfather until 2 January, 19:00 UTC", "After that these two limited classes leave the spins, and the Mischief Crate and Thunder Crate go too. Anything you already have is yours to keep. The codes ODINBROTHERS and UPDATE6-15MIN end at the same time."],
     },
     {
-      sampai: "2027-01-02T19:00:00Z",
-      id: ["Mad Titan, mulai 3 Januari 02.00 WIB", "Event berikutnya sudah terjadwal di halaman Roblox resminya dengan nama ini. Isinya belum diumumkan."],
-      en: ["Mad Titan, from 2 January 19:00 UTC", "The next event is already scheduled on the official Roblox page under this name. Its contents have not been announced."],
+      sampai: "2027-01-09T19:00:00Z",
+      id: ["Mad Titan, 3 Januari 02.00 WIB sampai 10 Januari 02.00 WIB", "Itu jadwal event resminya di Roblox. Keterangannya cuma \"Thanos is coming\"."],
+      en: ["Mad Titan, 2 January 19:00 UTC to 9 January 19:00 UTC", "That is the schedule of its official Roblox event. The only note there is \"Thanos is coming\"."],
     },
   ],
   ejaan: [
