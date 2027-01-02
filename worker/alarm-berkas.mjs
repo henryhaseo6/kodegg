@@ -21,8 +21,8 @@ export function alarmBerkas(jumlah, issues, { mention = null } = {}) {
       "",
       mendesak ? "**Ini sudah mendesak.** Kalau batasnya lewat, situs tetap online tapi nggak bisa di-update lagi, termasuk kode baru." : "Belum mendesak, tapi sebaiknya mulai direncanakan. Kalau batasnya lewat, situs tetap online tapi nggak bisa di-update lagi.",
       "",
-      "Yang menambah jumlahnya: halaman game baru dan gambar baru, bukan seringnya deploy.",
-      "Pilihannya: pindahkan gambar ke penyimpanan terpisah, kurangi halaman yang tipis, atau naik paket. Bilang ke Claude \"file situs hampir penuh\".",
+      "Yang menambah jumlahnya: halaman game baru, dan gambar baru kalau gambarnya tidak sedang dipindah ke R2. Bukan seringnya deploy.",
+      "Yang dicek duluan: langkah \"Pindahkan gambar ke R2\" di deploy terakhir berhasil atau tidak. Sesudah itu pilihannya: kurangi halaman yang tipis, atau naik paket. Bilang ke Claude \"file situs hampir penuh\".",
       ...(mention ? ["", `@${mention}`] : []),
     ].join("\n"),
   };

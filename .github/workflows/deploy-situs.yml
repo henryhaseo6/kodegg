@@ -96,6 +96,16 @@ jobs:
           echo "SHA=$CF_PAGES_COMMIT_SHA" >> "$GITHUB_ENV"
           npm run build
 
+      # Gambar pindah ke R2 (img.kodegg.com) supaya situs tak menabrak batas 20.000 berkas Cloudflare Pages:
+      # lihat worker/pindah-gambar.mjs. Aktif di situs asli bila Variable GAMBAR_R2 = 1; pratinjau selalu mencobanya.
+      # Kosongkan variabel itu = gambar kembali ikut situs (hanya selama jumlah berkasnya masih muat).
+      - name: Pindahkan gambar ke R2
+        if: env.CABANG != 'main' || vars.GAMBAR_R2 == '1'
+        env:
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+        run: node worker/pindah-gambar.mjs site/dist
+
       # Hasil build yang tak lengkap tak boleh menimpa situs yang sehat.
       - name: Periksa hasil build
         id: periksa
