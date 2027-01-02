@@ -2292,6 +2292,73 @@
      "date": "2027-01-02T04:58:35.636Z"
     }
    ]
+  },
+  "roblox:survive-dr-doom": {
+   "nama": "Survive Dr Doom",
+   "slug": "survive-dr-doom",
+   "pemain": 2071,
+   "jenis": "baru",
+   "sejak": "2027-01-02T08:28:27.949Z",
+   "kode": [
+    {
+     "code": "21KLIKES",
+     "reward": "3 Lucky Spins",
+     "baru": true,
+     "resmi": true,
+     "s": "0c51dd8fe3",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "Survive Dr. Doom #codes",
+        "waktu": "2027-01-02T08:20:00.581Z",
+        "url": "https://discord.com/channels/1579728667465224235/1579749191628882000/1588834234347425926",
+        "teks": "<@&1579747315252592731> 🎉 We hit **21,000 likes**! New code: **`21KLIKES`** — 3 Lucky Spins\n🔑 ACTIVE CODES\n**`ODINBROTHERS`** — $5,000 Cash • 2 Lucky Spins • 10 Class Spins • 1 Daily Spin\n*ends <t:1798916400:R>*\n\n**`UPDATE6-15MIN`** — $5,000 Cash • 3 Lucky Spins • 15 Class Spins • 2 Daily Spins\n*stay 15 min in one server, ends <t…"
+       }
+      ]
+     }
+    },
+    {
+     "code": "20KLIKES",
+     "reward": "3 Lucky Spins",
+     "baru": true,
+     "resmi": true,
+     "s": "f8a7e82e12",
+     "putusan": "ok"
+    },
+    {
+     "code": "ODINBROTHERS",
+     "reward": "$5,000 Cash + 2 Lucky Spins + 10 Class Spins + 1 Daily Spin",
+     "endsAt": "2027-01-02T19:00:00.000Z",
+     "resmi": true,
+     "s": "ccd3b56193",
+     "putusan": "ok"
+    },
+    {
+     "code": "UPDATE6-15MIN",
+     "reward": "$5,000 Cash + 3 Lucky Spins + 15 Class Spins + 2 Daily Spins",
+     "endsAt": "2027-01-02T19:00:00.000Z",
+     "resmi": true,
+     "s": "71b8926dc9",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "code": "21KLIKES",
+     "reward": "3 Lucky Spins",
+     "sejak": "2027-01-02T08:20:00.581Z",
+     "resmi": true,
+     "date": "2027-01-02T08:20:00.581Z"
+    },
+    {
+     "code": "20KLIKES",
+     "reward": "3 Lucky Spins",
+     "sejak": "2027-01-02T08:20:00.581Z",
+     "resmi": true,
+     "date": "2027-01-02T08:20:00.581Z"
+    }
+   ]
   }
  }
 }

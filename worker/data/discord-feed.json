@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-02T08:01:17.324Z",
+ "updatedAt": "2027-01-02T08:22:23.533Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -34,9 +34,9 @@
   "1583710403215630387": "1588803755955196198",
   "1583839939781599292": "1588709795169312949",
   "1584088213268594859": "1588576024218701887",
-  "1584114733475438642": "1588828080200486954",
+  "1584114733475438642": "1588834432582815837",
   "1584467313623699549": "1588530647071326421",
-  "1584487925129805874": "1588789453655121993",
+  "1584487925129805874": "1588833337114628180",
   "1584636479571886150": "1588552454226710743",
   "1584951581517021235": "1588783435147771938",
   "1585613661584494734": "1588311497732259973",
@@ -3321,22 +3321,6 @@
    "kandidat": [],
    "cuplikan": "**🔥 DECEMBER 26 — GUILD REWORK** 🏰 Guilds - Guild progression up to Level 75 - 15 Guild Skills across three skill trees - Daily Guild Quests and improved check-in rewards - Guild-wide boosts and shared equipment - Weekly Guild Bosses and competitive rankings - Reworked Guild Sh",
    "ai": true
-  },
-  {
-   "id": "1586413736678264933",
-   "waktu": "2026-12-26T16:00:13.217Z",
-   "game": "tlon",
-   "platform": "mobile",
-   "server": "The Legend of Neverland Global",
-   "url": "https://discord.com/channels/961211379472293908/961501958223577178/1586413335077978252",
-   "channelAsal": "The Legend of Neverland Global #🔝▸official-news",
-   "kode": [],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "🌸 **Version 1.61 Sneak Peek** 🌸 Adventurers, does your favorite Flower Fairy Will have just the right attributes? In Version 1.61, you can keep them and give their levels another roll. ✨ Once your Will is eligible for Will Ascension, head to Will Generation and try Additional A",
-   "ai": true,
-   "dihapus": true
   },
   {
    "id": "1586417674823536712",
@@ -22966,23 +22950,13 @@
    "server": "NTE Global Official",
    "url": "https://discord.com/channels/1224197061889757204/1224241271481040936/1588826902779531275",
    "channelAsal": "NTE Global Official #gift-code",
-   "kode": [
-    {
-     "code": "MIRTH",
-     "reward": null,
-     "endsAt": "2027-01-30T15:59:00.000Z"
-    }
-   ],
+   "kode": [],
    "kanal": "1584114733475438642",
    "masuk": "forward",
-   "kandidat": [
-    {
-     "kode": "MIRTH",
-     "status": "aktif"
-    }
-   ],
+   "kandidat": [],
    "cuplikan": "`MIRTH` - <:Annulith:1496424845146193950> x50, <:SeniorHunterGuide:1496425899321589811> x3, <:Fons:1499352073073070200> x20000 Available until <t:1801324740:s> -# How to Redeem: > In-game Menu (ESC) -> (...) -> Redeem Code -# <@&1584822706744860816>",
-   "ai": true
+   "ai": true,
+   "dihapus": true
   },
   {
    "id": "1588828080200486954",
@@ -23022,6 +22996,83 @@
    "kode": [],
    "kandidat": [],
    "cuplikan": "Spread the word to your friends that balancing team applications are HERE!"
+  },
+  {
+   "id": "1588833337114628180",
+   "waktu": "2027-01-02T08:16:26.664000+00:00",
+   "game": "nte",
+   "platform": "mobile",
+   "server": "NTE Global Official",
+   "url": "https://discord.com/channels/1224197061889757204/1224241271481040936/1588826902779531275",
+   "channelAsal": "NTE Global Official #🏷┆gift-code",
+   "kode": [
+    {
+     "code": "MIRTH",
+     "reward": null,
+     "endsAt": "2027-01-30T15:59:00.000Z"
+    }
+   ],
+   "kandidat": [
+    {
+     "kode": "MIRTH",
+     "status": "aktif"
+    }
+   ],
+   "cuplikan": "`MIRTH` - <:Annulith:1496424845146193950> x50, <:SeniorHunterGuide:1496425899321589811> x3, <:Fons:1499352073073070200> x20000 Available until <t:1801324740:s> -# How to Redeem: > In-game Menu (ESC) -> (...) -> Redeem Code -# @Gift Code",
+   "ai": true
+  },
+  {
+   "id": "1588834432582815837",
+   "waktu": "2027-01-02T08:20:00.581Z",
+   "game": "survive-dr-doom",
+   "platform": "roblox",
+   "server": "Survive Dr. Doom",
+   "url": "https://discord.com/channels/1579728667465224235/1579749191628882000/1588834234347425926",
+   "channelAsal": "Survive Dr. Doom #codes",
+   "kode": [
+    {
+     "code": "21KLIKES",
+     "reward": "3 Lucky Spins",
+     "endsAt": null
+    },
+    {
+     "code": "ODINBROTHERS",
+     "reward": "$5,000 Cash + 2 Lucky Spins + 10 Class Spins + 1 Daily Spin",
+     "endsAt": "2027-01-02T19:00:00.000Z"
+    },
+    {
+     "code": "UPDATE6-15MIN",
+     "reward": "$5,000 Cash + 3 Lucky Spins + 15 Class Spins + 2 Daily Spins",
+     "endsAt": null
+    },
+    {
+     "code": "20KLIKES",
+     "reward": "3 Lucky Spins",
+     "endsAt": null
+    }
+   ],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [
+    {
+     "kode": "21KLIKES",
+     "status": "baru"
+    },
+    {
+     "kode": "ODINBROTHERS",
+     "status": "aktif"
+    },
+    {
+     "kode": "UPDATE6-15MIN",
+     "status": "aktif"
+    },
+    {
+     "kode": "20KLIKES",
+     "status": "baru"
+    }
+   ],
+   "cuplikan": "<@&1579747315252592731> 🎉 We hit **21,000 likes**! New code: **`21KLIKES`** — 3 Lucky Spins 🔑 ACTIVE CODES **`ODINBROTHERS`** — $5,000 Cash • 2 Lucky Spins • 10 Class Spins • 1 Daily Spin *ends <t:1798916400:R>* **`UPDATE6-15MIN`** — $5,000 Cash • 3 Lucky Spins • 15 Class Spins",
+   "ai": true
   }
  ]
 }
