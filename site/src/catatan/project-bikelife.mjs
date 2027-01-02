@@ -36,8 +36,8 @@ export default {
   diperbarui: "2027-01-02T04:22:00Z",
   revisi: [
     { waktu: "2027-01-02T04:22:00Z", di: ["panduan"],
-      id: "Dibetulkan: update Tahun Baru ditunda 2 sampai 4 jam lagi, jadi perkiraannya sekitar pukul 12.00 sampai 14.00 WIB pada 2 Januari.",
-      en: "Corrected: the New Year update is delayed by another 2 to 4 hours, so expect it around 05:00 to 07:00 UTC on 2 January." },
+      id: "Dibetulkan: update Tahun Baru ditunda 2 sampai 4 jam lagi, jadi perkiraannya sekitar pukul 12.00 sampai 14.00 WIB pada 2 Januari, dihitung dari pengumuman tundanya.",
+      en: "Corrected: the New Year update is delayed by another 2 to 4 hours, so expect it around 05:00 to 07:00 UTC on 2 January, counted from the delay announcement." },
     { waktu: "2027-01-01T05:27:00Z", di: ["panduan"],
       id: "Ditambah: jam update Tahun Baru, sekitar pukul 08.00 sampai 10.00 WIB pada 2 Januari, dengan sekitar 10 motor baru.",
       en: "Added: the time of the New Year update, around 01:00 to 03:00 UTC on 2 January, with around 10 new bikes." },

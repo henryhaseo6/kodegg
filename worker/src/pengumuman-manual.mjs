@@ -1666,7 +1666,8 @@ export const PENGUMUMAN_MANUAL = [
     { game: "kalye", nama: "Kalye", grup: "35789213", post: "1467e4e8-440f-4b1e-8f5e-47bce58691d2", waktu: "2026-12-29T11:15:50.176Z", teks: "City Makeover and Rumble Mat\nCode PASYAL: ₱5,000 and 2 rerolls.", kode: [{ code: "PASYAL", reward: "₱5,000 and 2 rerolls" }] },
     { game: "kalye", nama: "Kalye", grup: "35789213", post: "95b081b3-1ad3-4f29-9fe4-d0d6f7ced978", waktu: "2026-12-27T17:43:56.864Z", teks: "Gang Flags and Smoother Fights\nCode WATAWAT: ₱5,000 and 2 rerolls.", kode: [{ code: "WATAWAT", reward: "₱5,000 and 2 rerolls" }] },
     { game: "kalye", nama: "Kalye", grup: "35789213", post: "c5fb12a2-5d89-46f2-b349-7a485771323e", waktu: "2026-12-26T10:16:37.593Z", teks: "Combat Rework and New Finishers\nCode SUGOD: ₱5,000 and 2 rerolls.", kode: [{ code: "SUGOD", reward: "₱5,000 and 2 rerolls" }] },
-    // Bukan "SORRYFORDELAY!" (pakai tanda seru, 200 Christmas Shards) dari Beebom: itu kode lama dengan hadiah lain.
+    // Beebom sejak 28 Des mencatat "SORRYFORDELAY!" (pakai tanda seru, 200 Christmas Shards). Hadiahnya lain, jadi kemungkinan kode lain,
+    // tapi situs menyatukan keduanya karena tanda baca diabaikan. Yang dipakai ejaan dan hadiah resminya.
     { game: "anime-brawlers-simulator", nama: "Anime Brawlers Simulator", grup: "683639274", post: "e4baf9e3-ce1a-4535-bb3f-e1331a83cb39", waktu: "2027-01-02T02:13:39.859Z", teks: "Nihility Update is Out!\nCode: SORRYFORDELAY\n1,500 Christmas Shards + potions!", kode: [{ code: "SORRYFORDELAY", reward: "1,500 Christmas Shards + potions" }] },
     { game: "ishin", nama: "Ishin", grup: "125172787", post: "7113548c-5261-4498-9094-a78a8be5b593", waktu: "2026-12-31T16:52:19.969Z", teks: "HAPPY NEW YEAR\nCODE: NEWYEARS", kode: [{ code: "NEWYEARS" }] },
     // Den menulisnya "100million"; ejaan resminya huruf besar.
