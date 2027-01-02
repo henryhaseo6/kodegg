@@ -918,3 +918,30 @@ Kode:
 - **250KVISITS** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
 - **100KVISITS** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
 
+## 2027-01-02 14:18 UTC — API (claude-haiku-5-5)
+Dibaca 2 deskripsi · 5 kode · 2 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **NEWYEAR** · Dream Car Collection — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **2027** · Dream Car Collection — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### Dream Car Collection · 808 pemain · [deskripsi](https://www.roblox.com/games/76841016201110/)
+Versi 2027-01-02 14:13 UTC · berubah +2/−1 baris
+  + `🎉CODES: NEWYEAR + 2027`
+  + `🚨 Update Tomorrow!`
+  − `🔥UPDATE 12 -> 10 NEW CARS!`
+Kode:
+- BARU · **NEWYEAR** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **2027** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **LARP** — hadiah: a luck boost — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+Catatan AI: Tanda + di 'CODES: NEWYEAR + 2027' dianggap pemisah sehingga dipecah jadi dua kode. Hadiah untuk NEWYEAR dan 2027 tidak disebut. [ALPHA] dan [BETA] adalah label fase, bukan kode.
+
+### Real Table Tennis · 2924 pemain · [deskripsi](https://www.roblox.com/games/98104790311419/)
+Versi 2027-01-02 14:13 UTC · berubah +1/−1 baris
+  + `New code at 5000 likes!!!`
+  − `New code at 3000 likes!!!`
+Kode:
+- **RSC** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **1000LIKES** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+Catatan AI: RSC dan 1000LIKES berada dalam daftar di bawah '- CODES -'. 'New code at 5000 likes' adalah target like, bukan kode, sehingga tidak diambil.
+

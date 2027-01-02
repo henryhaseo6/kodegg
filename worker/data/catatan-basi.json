@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-02T14:07:58.779Z",
+ "updatedAt": "2027-01-02T14:18:51.860Z",
  "v": 1,
  "versi": 1,
  "temuan": [
@@ -50,11 +50,26 @@
      "alasan": "Catatan bilang Bon ganti target tiap 3 detik, tapi pengumuman ini menyebut sekarang Bon fokus satu target selama 6 detik."
     }
    ]
+  },
+  {
+   "id": "1588922425914163354",
+   "game": "half-punch",
+   "waktu": "2027-01-02T14:04:12.507Z",
+   "url": "https://discord.com/channels/1579919080624754788/1579948113358098512/1588920854803390515",
+   "poin": [
+    {
+     "no": "mendatang1",
+     "bagian": "Yang akan datang",
+     "teks": "Update berikutnya 3 Januari, 02.00 WIB — Developer menjanjikan dua map baru, emote, gear, dan kosmetik. Grab dilemahkan dengan cooldown lebih lama, dan damage dirombak.",
+     "jenis": "berubah",
+     "kutipan": "Update at : 2 January 2027 17:00 UTC",
+     "alasan": "Catatan bilang update berikutnya 3 Januari 02.00 WIB, tapi pengumuman menyebut 2 Januari 17:00 UTC, yaitu 3 Januari 00.00 WIB."
+    }
+   ]
   }
  ],
  "dibaca": {
   "1585665854669255431": "05e4a9305fbe",
-  "1585660470650605641": "518aeeecf3b9",
   "1585666591184392294": "0ac44a74f933",
   "1585670391349649551": "246ca5ef3f18",
   "1585670929055482120": "ca5646743292",
@@ -1209,6 +1224,10 @@
   "1588915681674399930": "202728d14cff",
   "1588915750431756298": "46270016c2e5",
   "1588919874657799293": "cd47c5e6c66f",
-  "1588915801740546110": "02d1e2cf5f6b"
+  "1588915801740546110": "02d1e2cf5f6b",
+  "1588921961613273862": "5d2e9370d3da",
+  "1588922425914163354": "bc1d339998a0",
+  "1588922456196915252": "9fb8721c3189",
+  "1588922523247186076": "14b54fe884aa"
  }
 }

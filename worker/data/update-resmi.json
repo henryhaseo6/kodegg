@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-02T14:12:24.448Z",
+ "updatedAt": "2027-01-02T14:18:51.848Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -4488,32 +4488,36 @@
    {
     "id": "1588753204345053350",
     "waktu": "2027-01-01T22:51:13.678Z",
-    "url": "https://discord.com/channels/1575988472617902331/1576008005982355509/1588691095741534451",
+    "url": "https://www.roblox.com/events/6713163939940795018",
     "jenis": "update",
     "judul": {
      "id": "The Ranked Update",
      "en": "The Ranked Update"
     },
     "isi": {
-     "id": "Ranked Mode dengan 8 rank dari Pawn sampai Deceiver, mata uang baru Diamonds, dan dua case baru berisi 28 pistol skin.",
-     "en": "Ranked Mode with 8 ranks from Pawn to Deceiver, a new currency called Diamonds, and two new cases with 28 pistol skins."
+     "id": "Ranked Mode dengan 8 rank dari Pawn sampai Deceiver, mata uang baru Diamonds, dan dua case baru berisi 28 pistol skin. Ranked bisa dimainkan mulai level 25.",
+     "en": "Ranked Mode with 8 ranks from Pawn to Deceiver, a new currency called Diamonds, and two new cases with 28 pistol skins. Ranked unlocks at level 25."
     },
     "rincian": {
      "id": [
       "Ranked Mode: naik 8 rank, dari Pawn, Witness, Suspect, Liar, Trickster, Manipulator, Mastermind sampai Deceiver",
+      "Cara main: capai level 25, lalu pergi ke RANKED hologram di lobby dan tekan PLAY RANKED",
+      "Placement: mainkan 5 placement match untuk mendapat rank pertama",
+      "ELO: menang menambah ELO, keluar dari match saat masih hidup mengurangi ELO",
+      "Suit: tiap rank yang dicapai membuka suit sendiri dan suit itu tetap dimiliki",
       "Hadiah: ada exclusive rewards dan leaderboard",
-      "Diamonds: mata uang baru yang bisa dikumpulkan dan dipakai untuk membeli item di dalam game",
-      "Cold Case: 16 pistol skin baru",
-      "Big Back Case: 12 pistol skin baru",
-      "Animasi: animasi monster diperbarui"
+      "Diamonds: mata uang baru untuk membeli item di dalam game",
+      "Case: Cold Case berisi 16 pistol skin dan Big Back Case berisi 12 pistol skin"
      ],
      "en": [
       "Ranked Mode: climb 8 ranks, from Pawn, Witness, Suspect, Liar, Trickster, Manipulator, Mastermind to Deceiver",
-      "Rewards: exclusive rewards and a leaderboard",
-      "Diamonds: a new currency you can collect and spend on items in-game",
-      "Cold Case: 16 new pistol skins",
-      "Big Back Case: 12 new pistol skins",
-      "Animations: monster animations have been updated"
+      "How to play: reach level 25, then go to the RANKED hologram in the lobby and press PLAY RANKED",
+      "Placement: play 5 placement matches to get your first rank",
+      "ELO: winning gains ELO, leaving a match while still alive loses some",
+      "Suit: every rank you reach unlocks its own suit, and you keep it",
+      "Rewards: there are exclusive rewards and a leaderboard",
+      "Diamonds: a new currency for buying items in the game",
+      "Cases: Cold Case has 16 pistol skins and Big Back Case has 12 pistol skins"
      ]
     },
     "besar": true
@@ -14871,6 +14875,22 @@
     "besar": true
    }
   ],
+  "skyfront-military-flight-sim": [
+   {
+    "id": "1588922557296957386",
+    "waktu": "2027-01-02T14:10:58.413Z",
+    "url": "https://www.roblox.com/events/805255522350662265",
+    "jenis": "update",
+    "judul": {
+     "id": "V.11: F-35B dengan VTOL dan mode Ranked",
+     "en": "V.11: F-35B with VTOL and Ranked modes"
+    },
+    "isi": {
+     "id": "F-35B dengan VTOL hadir bersama gelombang pertama pesawat remodel dengan cat baru. Ranked punya tiga mode: Air Battle 8v8, Dogfight 10v10, dan Versus 1v1 sampai 3v3.",
+     "en": "The F-35B with VTOL arrives alongside the first batch of remodeled aircraft with updated paint schemes. Ranked has three modes: Air Battle 8v8, Dogfight 10v10, and Versus 1v1 to 3v3."
+    }
+   }
+  ],
   "slap-battles": [
    {
     "id": "1588602846642311770",
@@ -19819,7 +19839,6 @@
   }
  ],
  "dibaca": {
-  "1585660470650605641": "518aeeecf3b9",
   "1585666591184392294": "0ac44a74f933",
   "1585670391349649551": "246ca5ef3f18",
   "1585670929055482120": "ca5646743292",
@@ -21802,7 +21821,9 @@
   "1588904800446806062": "4ebbbe9161ab",
   "1588922425914163354": "bc1d339998a0",
   "1588922456196915252": "9fb8721c3189",
-  "1588922523247186076": "14b54fe884aa"
+  "1588922523247186076": "14b54fe884aa",
+  "1588922557296957386": "e4ac7e437a57",
+  "1588921961613273862": "5d2e9370d3da"
  },
  "grupPada": [
   "2027-01-02T11:59:50.926Z",

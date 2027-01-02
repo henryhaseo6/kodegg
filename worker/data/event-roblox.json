@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-02T14:07:58.777Z",
+ "updatedAt": "2027-01-02T14:18:51.858Z",
  "v": 1,
  "jadwal": {
   "1-anime-destroy-planet": [
@@ -1020,14 +1020,6 @@
     "akhir": "2027-01-02T23:30:09.674Z"
    }
   ],
-  "deceive": [
-   {
-    "id": "6713163939940795018",
-    "judul": "Ranked Weekend",
-    "mulai": "2027-01-02T14:08:36.391Z",
-    "akhir": "2027-01-10T23:00:36.391Z"
-   }
-  ],
   "deep-clean-asmr": [
    {
     "id": "4409192161273315964",
@@ -1782,6 +1774,12 @@
     "judul": "ADMIN ABUSE",
     "mulai": "2027-01-02T19:00:25.036Z",
     "akhir": "2027-01-02T20:00:25.036Z"
+   },
+   {
+    "id": "2860778180386620066",
+    "judul": "QOL UPDATE",
+    "mulai": "2027-01-09T19:00:35.576Z",
+    "akhir": "2027-01-11T15:00:35.576Z"
    }
   ],
   "miraculous-rp": [
@@ -2517,12 +2515,6 @@
    }
   ],
   "skyfront-military-flight-sim": [
-   {
-    "id": "805255522350662265",
-    "judul": "TOP OF THE SKY",
-    "mulai": "2027-01-02T14:10:58.413Z",
-    "akhir": "2027-01-09T22:52:58.413Z"
-   },
    {
     "id": "4408335060485407498",
     "judul": "Master of the Skies",
@@ -4232,6 +4224,14 @@
     "judul": "OLYMPUS UPDATE",
     "mulai": "2027-01-02T14:00:57.629Z",
     "akhir": "2027-01-09T14:00:57.629Z"
+   }
+  ],
+  "deceive": [
+   {
+    "id": "6713163939940795018",
+    "judul": "Ranked Weekend",
+    "mulai": "2027-01-02T14:08:36.391Z",
+    "akhir": "2027-01-10T23:00:36.391Z"
    }
   ],
   "deep-clean-asmr": [
@@ -6228,6 +6228,14 @@
     "judul": "CHRISTMAS IS COMING!",
     "mulai": "2026-12-24T01:10:15.971Z",
     "akhir": "2027-01-24T01:10:15.971Z"
+   }
+  ],
+  "skyfront-military-flight-sim": [
+   {
+    "id": "805255522350662265",
+    "judul": "TOP OF THE SKY",
+    "mulai": "2027-01-02T14:10:58.413Z",
+    "akhir": "2027-01-09T22:52:58.413Z"
    }
   ],
   "slap-battles": [
