@@ -2,8 +2,9 @@
 // Pemula dan unit ada di skibidi-td-topik-2.mjs, event Tahun Baru di skibidi-td-topik-3.mjs.
 // Bahan: pengumuman resmi (#announcements, #update-log, #sub-news, #faq), jawaban dan screenshot pemain di #general-chat Discord resminya (30 Des 2026 sampai 2 Jan 2027),
 // data publik Roblox, dan wiki pemain (Fandom, lewat api.php). Tabel trait di wiki itu bertanggal 5 April 2025; Grandmaster, Master, dan Super Payday cocok dengan layar di dalam game.
-// Belum diketahui, jadi ditulis sebagai belum diketahui: isi persis misi Doomsday, resep key, dan tanggal akhir Doomsday. Developer (1 Jan 2027): Doomsday tidak berakhir
+// Belum diketahui, jadi ditulis sebagai belum diketahui: resep key, dan tanggal akhir Doomsday. Developer (1 Jan 2027): Doomsday tidak berakhir
 // di update ini, jadi bagiannya belum diberi `selesai`. Begitu tanggalnya diumumkan, isi `selesai` di halaman Watchman of Doom.
+// Misi Doomsday, 1% damage, dan stun 9 detik di boss wave 64 dari dua wiki fan (skibiditowerdefenses.wiki dan skibidi-tower-defense.wiki, akhir Des 2026), selalu disebut sumbernya.
 // Sengaja TIDAK ditulis: harga Robux, angka nilai trading, situs value list, macro, akun kedua. Tak ada yang diuji di dalam game.
 import { beginner, g, gambarTopik, ik, units } from "./skibidi-td-topik-2.mjs";
 import { tahunBaru } from "./skibidi-td-topik-3.mjs";
@@ -119,8 +120,8 @@ const traits = {
 const watchman = {
   judul: n("Membuka Doomsday dan membuat Watchman of Doom", "Unlocking Doomsday and crafting Watchman of Doom"),
   ket: n(
-    "Resep, hadiah, dan peluang dari layar di dalam game, sampai 2 Januari 2027. Waktu dan saran tim dari pemain.",
-    "Recipes, rewards and odds are from in-game screens, up to 2 January 2027. Times and team tips come from players.",
+    "Resep, hadiah, dan peluang dari layar di dalam game, sampai 2 Januari 2027. Waktu dan saran tim dari pemain, misi dan sebagian boss dari dua wiki fan.",
+    "Recipes, rewards and odds are from in-game screens, up to 2 January 2027. Times and team tips come from players, the missions and parts of the boss fights from two fan wikis.",
   ),
   baris: [
     { nama: n("Sampai kapan bisa dibuat?", "How long can you still craft him?"),
@@ -132,13 +133,20 @@ const watchman = {
       },
       foto: [g("doomsday-window", "Hitung mundur di bawah judul DOOMSDAY, dan keempat tab-nya", "The countdown below the DOOMSDAY title, and the four tabs")] },
     { nama: n("1. Buka Doomsday lewat misinya", "1. Unlock Doomsday through its missions"), kelas: "beginner",
-      id: "Datangi peti DOOMSDAY di lobby, di sebelah papan Top 50 Wins. Map-nya baru terbuka sesudah misi di sana selesai.",
-      en: "Go to the DOOMSDAY chest in the lobby, next to the Top 50 Wins board. The map only opens after you finish the missions there.",
+      id: "Datangi peti DOOMSDAY di lobby, di sebelah papan Top 50 Wins. Map-nya baru terbuka sesudah tiga misi. Menurut dua wiki fan, semuanya dimainkan di Endurance Hard, urutannya seperti ini, dan baru dihitung kalau kamu menang:",
+      en: "Go to the DOOMSDAY chest in the lobby, next to the Top 50 Wins board. The map only opens after three missions. According to two fan wikis, all of them are played in Endurance on Hard, in this order, and they only count if you win the match:",
       langkah: {
-        id: ["Baca misinya di tab Missions. Kalau bingung harus main mode apa, jawabannya tertulis di sana.", "Menangkan Endurance di Hard. Seorang pemain menyebut ini syarat misi pertama.", "Salah satu misi meminta sebuah map Resistance. Pemain yang mengerjakannya menyebut map yang di tengah.", "Seluruhnya ada 3 misi, kata dua pemain. Bawa teman kalau terlalu berat."],
-        en: ["Read the missions in the Missions tab. If you don't know which mode to play, the answer is written there.", "Win Endurance on Hard. One player names this as what the first mission needs.", "One of the missions asks for a Resistance map. A player working on it describes it as the one in the middle.", "There are 3 missions in all, two players say. Bring friends if one is too hard."],
+        id: ["Kalahkan 20 Astro toilet di wave 10, lalu menangkan pertandingannya.", "Kalahkan 10 Astro toilet berzirah di wave 20, lalu menangkan pertandingannya.", "Kalahkan 3 Astro Strider di wave 30, lalu menangkan pertandingannya."],
+        en: ["Defeat 20 Astro toilets on wave 10, then win the match.", "Defeat 10 armored Astro toilets on wave 20, then win the match.", "Defeat 3 Astro Striders on wave 30, then win the match."],
       },
       foto: [g("event-area", "Area DOOMSDAY di lobby, dari gambar resmi", "The DOOMSDAY area in the lobby, from the official picture")] },
+    { nama: n("Kalau misinya tidak selesai juga", "If a mission won't complete"),
+      id: "Siapkan tiga kemenangan, satu untuk tiap misi. Dua hal ini paling sering terlewat: kesulitannya harus Hard, dan pertandingannya harus dimenangkan sampai habis.",
+      en: "Plan for three wins, one per mission. Two things are easy to miss: the difficulty must be Hard, and you have to win the match to the end.",
+      butir: {
+        id: ["Sudah mengalahkan 20 Astro toilet tapi misi 1 belum selesai? Misinya baru selesai kalau pertandingan itu kamu menangkan. Map-nya sendiri baru terbuka sesudah misi 3.", "Normal tidak dihitung, tulis kedua wiki itu. Di Discord, seorang pemain yang bertanya soal misi ketiga juga dijawab: mainkan Endurance Hard.", "Map yang disarankan kedua wiki adalah Toilet Town. Di sana kamu cuma perlu menjaga satu pintu masuk musuh.", "Siapkan damage besar untuk akhir pertandingan. Boss terakhir di Hard punya 125 juta HP, menurut kedua wiki itu.", "Developer belum menerbitkan daftar misinya. Kalau tab Missions menulis hal lain, ikuti yang di game."],
+        en: ["Beat all 20 Astro toilets but mission 1 isn't done? It only completes once you win that match. The map itself opens after mission 3.", "Normal does not count, both wikis write. On Discord, a player who asked about the third mission was also told to play Endurance on Hard.", "Both wikis recommend Toilet Town. You only have one enemy entrance to guard there.", "Save up heavy damage for the end of the match. The last boss on Hard has 125 million HP, according to both wikis.", "The developer has not published the mission list. If the Missions tab says something else, follow the game."],
+      } },
     { nama: n("2. Kenali jendela Doomsday", "2. Know the Doomsday window"),
       id: "Semuanya ada di satu jendela dengan empat tab. Di atasnya terlihat jumlah key, kemenangan, dan XP-mu.",
       en: "Everything is in one window with four tabs. The top shows your keys, wins and XP.",
@@ -204,10 +212,24 @@ const watchman = {
       en: "Bring a stronger team than you needed in December. Several players say the map is harder since 1 January, because popular units were weakened.",
       pajang: [ik("King Scientist Clockman"), ik("Chief Scientist Cameraman"), ik("Samurai Cameraman")],
       butir: {
-        id: ["Tim di gambar pertama menang dalam 6 menit 44 detik: King Scientist, Chief Scientist, Santa Meddyson, Sinister Clockman, dan Samurai Cameraman. Jadi dua farm, satu pendukung yang mempercepat pertandingan, dan dua unit damage.", "Damage utama: Astro Prototype Titan Speakerman dengan Prime III. Sekarang hanya 1 yang bisa dipasang, jadi bawa satu unit damage lain.", "Boss: Astro Upgraded Titan Cameraman. Ia kebal stun dan ability-nya membidik boss.", "Hemat: Samurai Cameraman atau Icethrower di awal, lalu Upgraded Cinema Titan. Frozen Cameraman sendirian tidak cukup lagi."],
-        en: ["The team in the first picture won in 6 minutes 44 seconds: King Scientist, Chief Scientist, Santa Meddyson, Sinister Clockman and Samurai Cameraman. So two farms, one support unit that speeds up the match, and two damage units.", "Main damage: Astro Prototype Titan Speakerman with Prime III. You can only place 1 now, so bring a second damage unit.", "Boss: Astro Upgraded Titan Cameraman. He can't be stunned and his ability targets the boss.", "Budget: Samurai Cameraman or Icethrower at the start, then Upgraded Cinema Titan. Frozen Cameraman alone is no longer enough."],
+        id: ["Tim di gambar pertama menang dalam 6 menit 44 detik: King Scientist, Chief Scientist, Santa Meddyson, Sinister Clockman, dan Samurai Cameraman. Jadi dua farm, satu pendukung yang mempercepat pertandingan, dan dua unit damage.", "Damage utama: Astro Prototype Titan Speakerman dengan Prime III. Sekarang hanya 1 yang bisa dipasang, jadi bawa satu unit damage lain.", "Boss: Astro Upgraded Titan Cameraman. Ability-nya membidik boss, dan menurut kartunya ia kebal stun.", "Hemat: Samurai Cameraman atau Icethrower di awal, lalu Upgraded Cinema Titan. Frozen Cameraman sendirian tidak cukup lagi.", "Map-nya punya tiga jalur. Batas 3 Samurai Cameraman masih cukup untuk satu di tiap jalur, kata seorang pemain. Ketiganya bertemu tepat sebelum base, menurut wiki fan, jadi unit pembeku cocok di sana."],
+        en: ["The team in the first picture won in 6 minutes 44 seconds: King Scientist, Chief Scientist, Santa Meddyson, Sinister Clockman and Samurai Cameraman. So two farms, one support unit that speeds up the match, and two damage units.", "Main damage: Astro Prototype Titan Speakerman with Prime III. You can only place 1 now, so bring a second damage unit.", "Boss: Astro Upgraded Titan Cameraman. His ability targets the boss, and his card says he can't be stunned.", "Budget: Samurai Cameraman or Icethrower at the start, then Upgraded Cinema Titan. Frozen Cameraman alone is no longer enough.", "The map has three lanes. The limit of 3 Samurai Cameramen is still enough for one in each lane, says one player. The lanes meet just before the base, according to a fan wiki, so a freezing unit fits well there."],
       },
       foto: [g("endurance-win", "Kemenangan sesudah patch: 64 wave dalam 6 menit 44 detik", "A win after the patch: 64 waves in 6 minutes 44 seconds"), g("wod-team", "Tim dari Desember yang butuh 7 menit, dengan harga pasang waktu itu", "A team from December that needed 7 minutes, with the prices of that time")] },
+    { nama: n("Boss wave 50: Astro Duchess", "Wave 50 boss: Astro Duchess"),
+      id: "Ia punya 8 juta HP dan sebuah perisai. Kalau HP-nya tidak turun, itu normal: habiskan dulu bar biru tipis di bawah HP-nya.",
+      en: "She has 8 million HP and a shield. If her health doesn't move, that is normal: empty the thin blue bar below it first.",
+      butir: {
+        id: ["Biarkan unitmu di tempatnya dan terus menembak, saran dua wiki fan. HP dan perisainya juga disebut pemain di Discord, bar birunya hanya di wiki.", "Ia bisa menghancurkan unit, bahkan Sinister Clockman, kata dua pemain. Sisakan uang untuk memasang ulang.", "Simpan ability Astro Upgraded Titan Cameraman untuk dia dan boss terakhir, saran seorang pemain."],
+        en: ["Leave your units where they are and keep firing, two fan wikis advise. Players on Discord mention her HP and shield too, the blue bar is only on the wikis.", "She can destroy units, even Sinister Clockman, two players say. Keep some money to place them again.", "Save Astro Upgraded Titan Cameraman's ability for her and the final boss, one player advises."],
+      } },
+    { nama: n("Boss wave 64: Watchman of Doom", "Wave 64 boss: Watchman of Doom"),
+      id: "Ia punya 100 juta HP. Bersihkan dulu musuh lain, karena selama mereka hidup ia hanya menerima sekitar 1% damage, menurut dua wiki fan.",
+      en: "He has 100 million HP. Clear the other enemies first, because he only takes about 1% damage while they are alive, according to two fan wikis.",
+      langkah: {
+        id: ["Jangan pindahkan unit untuk mengejar boss. Biarkan tiap jalur menghabisi musuhnya.", "Kalau penghitung musuh menunjukkan 1, yang tersisa cuma boss-nya. Mulai saat itu ia menerima damage seperti biasa.", "Baru sekarang pakai ability terkuatmu.", "Di 50 juta HP ia membuat unitmu berhenti menyerang, sekitar 9 detik menurut kedua wiki. Itu bagian dari pertarungannya, jadi tunggu saja dan biarkan semua unit terpasang.", "Jangan mengandalkan kekebalan stun. Seorang pemain bilang Astro Upgraded Titan Cameraman miliknya tetap kena."],
+        en: ["Don't move units to chase the boss. Let each lane finish its own enemies.", "When the enemy counter shows 1, only the boss is left. From then on he takes normal damage.", "Only now use your strongest abilities.", "At 50 million HP he stops your units from attacking, for about 9 seconds according to both wikis. That is part of the fight, so wait it out and keep every unit placed.", "Don't rely on stun immunity. One player says their Astro Upgraded Titan Cameraman was hit anyway."],
+      } },
     { nama: n("Menyelesaikan lebih cepat", "Clearing it faster"),
       id: "Kamu akan mengulang mode ini ratusan kali, jadi tiap menit yang dihemat berarti.",
       en: "You will repeat this mode hundreds of times, so every minute you save counts.",

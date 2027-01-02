@@ -109,8 +109,8 @@ export const beginner = {
         en: ["Santa Titan TV Man is still named most often for high waves. He grows every wave, but there is a cap now: +80% damage, +30% range and 30% less time per attack.", "Samurai Cameraman: a small chance every 10 waves, says a staff member. Several players say he can't be obtained any more, so don't play Endless only for him.", "Bring a healer. Endless enemies stun a lot, according to the player wiki (March 2025).", "Also bring a booster and units that slow enemies."],
       } },
     { nama: n("Endurance dan Last Stand", "Endurance and Last Stand"), kelas: "watchman-of-doom",
-      id: "Keduanya punya kesulitan Brutal. Menangkan Endurance di Hard lebih dulu, karena misi pertama Doomsday memintanya, kata seorang pemain.",
-      en: "Both have a Brutal difficulty. Beat Endurance on Hard first, because the first Doomsday mission asks for it, says one player.",
+      id: "Keduanya punya kesulitan Brutal. Menangkan Endurance di Hard lebih dulu, karena ketiga misi Doomsday memintanya, menurut dua wiki fan.",
+      en: "Both have a Brutal difficulty. Beat Endurance on Hard first, because all three Doomsday missions ask for it, according to two fan wikis.",
       butir: {
         id: ["Last Stand Chapter 6 di Brutal dinilai sangat sulit. Musuh cepat sudah datang di wave 2 sampai 3, jadi pasang unit murah dulu, bukan farm.", "Ada tugas menang Brutal tanpa Godly dan Cosmic. Unit Exclusive boleh dipakai, kata seorang pemain, dan ia menyarankan Upgraded Large TV Man."],
         en: ["Last Stand Chapter 6 on Brutal is considered very hard. Fast enemies arrive on wave 2 to 3, so place cheap units before any farm.", "There is a task to win Brutal without Godly or Cosmic units. Exclusive units are allowed, says one player, who suggests Upgraded Large TV Man."],
@@ -132,6 +132,13 @@ export const beginner = {
       butir: {
         id: ["Menjual atau melepas unit utama. Kunci dengan tombol Lock di menu Units.", "Menghabiskan gem untuk trait di unit yang sebentar lagi diganti.", "Mengira semua istilah di chat berasal dari game ini. Summon memakai shard dan \"act -2\" adalah milik game Skibidi lain.", "Mencari mode PvP sekarang. Mode itu baru datang dengan Clockwork 2 pada 16 Januari."],
         en: ["Selling or giving away your main unit. Lock it with the Lock button in the Units menu.", "Spending gems on traits for a unit you will soon replace.", "Thinking every term in the chat is from this game. Summoning with shards and \"act -2\" belong to other Skibidi games.", "Looking for PvP now. It only arrives with Clockwork 2 on 16 January."],
+      } },
+    { nama: n("Semua 11 badge", "All 11 badges"),
+      id: "Badge resmi game ini di Roblox cocok dipakai sebagai daftar target. Tidak ada badge untuk Doomsday.",
+      en: "The game's official Roblox badges make a good checklist. There is no badge for Doomsday.",
+      butir: {
+        id: ["Otomatis: Hello! saat pertama main, dan Beat Tutorial sesudah tutorial.", "Map, dari yang paling banyak diraih: Beat Toilet Town!, Beat Camera Base!, Beat Scorching Desert!, Beat Turbulent Trains!", "Crate: Opened a Rookie Crate!, Opened an Epic Crate!, Opened a Legendary Crate!, Opened a Mythic Crate!", "Endless: Eternal Battler, untuk memainkan mode itu. Di data Roblox tanggal 2 Januari, tidak ada yang mendapatkannya dalam sehari terakhir, jadi mungkin badge ini sedang tidak diberikan."],
+        en: ["Automatic: Hello! the first time you play, and Beat Tutorial after the tutorial.", "Maps, starting with the one most players have: Beat Toilet Town!, Beat Camera Base!, Beat Scorching Desert!, Beat Turbulent Trains!", "Crates: Opened a Rookie Crate!, Opened an Epic Crate!, Opened a Legendary Crate!, Opened a Mythic Crate!", "Endless: Eternal Battler, for playing that mode. In Roblox's data of 2 January nobody had earned it in the past day, so it may not be given out at the moment."],
       } },
   ],
 };
@@ -187,8 +194,8 @@ export const units = {
       },
       foto: [g("aptsm-stats", "Tooltip Astro Prototype Titan Speakerman sesudah 0.2", "Astro Prototype Titan Speakerman's tooltip after 0.2")] },
     { nama: "Astro Upgraded Titan Cameraman",
-      id: "Cosmic untuk boss. Ia tidak bisa terkena stun sama sekali, dan ability-nya selalu membidik boss kalau ada.",
-      en: "The Cosmic for bosses. He can't be stunned at all, and his ability always targets a boss if there is one.",
+      id: "Cosmic untuk boss. Menurut kartunya ia kebal stun, tapi seorang pemain bilang miliknya tetap kena di Doomsday. Ability-nya selalu membidik boss kalau ada.",
+      en: "The Cosmic for bosses. His card says he can't be stunned, but one player says theirs still was in Doomsday. His ability always targets a boss if there is one.",
       butir: {
         id: ["DPS 6.667 sampai 100K, range 40 sampai 70, splash 10.", "Accumulation: sesudah menyerang 10 detik, ia beralih ke beam dengan kecepatan serang 2x. Pasang di tempat musuh terus lewat, supaya beam-nya tidak putus.", "Ability: memberi stun, lalu sampai 50 tembakan dalam 5 detik dengan 10x damage masing-masing.", "Total biayanya 80.300, jadi pasang sesudah farm-mu berjalan."],
         en: ["6,667 to 100K DPS, range 40 to 70, splash 10.", "Accumulation: after attacking for 10 seconds he switches to a beam with 2x attack speed. Place him where enemies keep coming, so the beam does not stop.", "Ability: a stun, then up to 50 shots in 5 seconds for 10x damage each.", "His total cost is 80,300, so place him once your farm is running."],

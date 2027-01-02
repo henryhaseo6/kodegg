@@ -68,9 +68,9 @@ export default {
   },
   gambarMilik: "SuperSkibidi Games",
   gambarAsal: t("dari halaman, event, dan Discord resminya, serta screenshot pemain di Discord itu", "comes from its official page, events and Discord, plus player screenshots posted there"),
-  diperbarui: "2027-01-02T10:01:00Z",
+  diperbarui: "2027-01-02T10:10:00Z",
   revisi: [
-    { waktu: "2027-01-02T10:01:00Z", di: ["panduan", "update"],
+    { waktu: "2027-01-02T10:10:00Z", di: ["panduan", "update"],
       id: "Enam halaman baru: event Tahun Baru, pemula, unit, trait, Watchman of Doom, dan trading. Ditambah tabel perubahan unit 1 Januari. Diperbaiki: kode butuh 5 kemenangan, dan King Scientist Clockman maksimal 3.",
       en: "Six new pages: the New Year event, beginner, units, traits, Watchman of Doom and trading. Also a table of the 1 January unit changes. Corrected: codes need 5 wins, and King Scientist Clockman is limited to 3." },
     { waktu: "2026-12-29T15:23:00Z", di: ["panduan"], id: "Ditambah: rencana penyeimbangan ulang unit dan tingkat kesulitan sesudah update Tahun Baru.", en: "Added: the plan to rebalance units and difficulties after the New Year's update." },
@@ -220,10 +220,13 @@ export default {
     },
   ],
   panduan: {
-    judul: t("Wiki pemain", "The player wiki"),
-    ket: t("Peluang dan efek sebagian besar trait di halaman trait berasal dari wiki ini. Tabelnya bertanggal April 2025.", "The odds and effects of most traits on the traits page come from this wiki. Its table dates from April 2025."),
+    judul: t("Wiki pemain", "Player wikis"),
+    ket: t("Peluang dan efek sebagian besar trait di halaman trait berasal dari wiki Fandom, yang tabelnya bertanggal April 2025. Misi Doomsday dan sebagian cara melawan boss-nya dari dua wiki lain. Semuanya tidak resmi.", "The odds and effects of most traits on the traits page come from the Fandom wiki, whose table dates from April 2025. The Doomsday missions and parts of the boss fights come from the two other wikis. None of them is official."),
     daftar: [
       { nama: "Skibidi Tower Defense Wiki", url: "https://skibidi-tower-defense.fandom.com/wiki/Traits", oleh: "Skibidi Tower Defense Wiki", waktu: "2025-04", kelas: ["traits", "beginner"], id: "wiki pemain dengan tabel trait dan saran untuk Endless", en: "a player wiki with a trait table and tips for Endless" },
+      { nama: "Doomsday Questline", url: "https://skibiditowerdefenses.wiki/guides/doomsday-questline/", oleh: "skibiditowerdefenses.wiki", waktu: "2026-12", kelas: ["watchman-of-doom", "beginner"], id: "wiki fan dengan ketiga misi Doomsday", en: "a fan wiki with the three Doomsday missions" },
+      { nama: "Skibidi Tower Defense Bosses", url: "https://skibiditowerdefenses.wiki/guides/bosses/", oleh: "skibiditowerdefenses.wiki", waktu: "2026-12", kelas: ["watchman-of-doom"], id: "halaman boss di wiki yang sama, dengan HP dan mekanik boss Doomsday", en: "the boss page of the same wiki, with the HP and mechanics of the Doomsday bosses" },
+      { nama: "Endurance, Endless & Doomsday", url: "https://skibidi-tower-defense.wiki/guides/endurance-and-doomsday/", oleh: "skibidi-tower-defense.wiki", kelas: ["watchman-of-doom", "beginner"], id: "wiki fan dengan misi yang sama dan cara melawan boss wave 50 dan 64", en: "a fan wiki with the same missions and how to fight the bosses of waves 50 and 64" },
     ],
   },
   lain: [
