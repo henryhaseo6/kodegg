@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T23:41:46.492Z",
+ "updatedAt": "2027-01-02T00:11:52.714Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -11155,6 +11155,21 @@
   ],
   "pixel-zombie-arena": [
    {
+    "id": "1588708747734155435",
+    "waktu": "2027-01-02T00:00:45.966Z",
+    "url": "https://discord.com/channels/1575633135474057227/1575638168730992710/1588708595586043947",
+    "jenis": "event",
+    "sampai": "2027-01-04",
+    "judul": {
+     "id": "Weekend Event: 2x Mastery XP",
+     "en": "Weekend Event: 2x Mastery XP"
+    },
+    "isi": {
+     "id": "Selama akhir pekan kamu dapat 2x Mastery XP (level class) dan 2x Camp XP dari match, raid, dan run Clan Boss, sampai 4 Januari 2027 pukul 08:00 UTC. Dengan 2x XP pass jadi 3x.",
+     "en": "All weekend you earn 2x Mastery XP (your class level) and 2x Camp XP from matches, raids and Clan Boss runs, until 4 January 2027 at 08:00 UTC. With the 2x XP pass it adds up to 3x."
+    }
+   },
+   {
     "id": "1588346407218319363",
     "waktu": "2027-01-01T00:00:53.753Z",
     "url": "https://discord.com/channels/1575633135474057227/1575638168730992710/1588346240381354017",
@@ -20705,7 +20720,9 @@
   "1588693303296038232": "c6b5d04de1e7",
   "1588693309672137015": "7fb52f3bd4ae",
   "1588693233507237918": "90ed95c7ef59",
-  "1588703189023195177": "c4eb58c545de"
+  "1588703189023195177": "c4eb58c545de",
+  "1588708747734155435": "47000c9778bf",
+  "1588709795169312949": "afca96c66679"
  },
  "grupPada": [
   "2027-01-01T11:07:11.545Z",
