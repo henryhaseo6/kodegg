@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-02T16:18:23.699Z",
+ "updatedAt": "2027-01-02T16:22:07.638Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -18512,6 +18512,42 @@
   ],
   "trench-decay": [
    {
+    "id": "1588954756863500453",
+    "waktu": "2027-01-02T16:18:31.611Z",
+    "url": "https://discord.com/channels/1435354354533273663/1522788650843373638/1588954866439684146",
+    "jenis": "update",
+    "kode": [
+     "NEWYEARDAY",
+     "NEWYEARSDAY"
+    ],
+    "judul": {
+     "id": "Bug fixes THE ETERNAL WAR",
+     "en": "Bug fixes THE ETERNAL WAR"
+    },
+    "isi": {
+     "id": "Eisenwald sudah dibebaskan, dan banyak bug dari laporan pemain diperbaiki. Title Victor bisa diklaim di War Table dalam 3 hari.",
+     "en": "Eisenwald has been liberated, and many bugs from player reports have been fixed. Victor titles can be claimed at the War Table within 3 days."
+    },
+    "rincian": {
+     "id": [
+      "Victor Of Eisenwald: login untuk mendapat medals, supply tokens, dan Title Victor Of Eisenwald",
+      "Victor Titles: ikut bertempur untuk sebuah region sebelum jatuh untuk mendapat title-nya, 300 medals, dan 25 supply tokens, klaim di War Table dalam 3 hari",
+      "Active Front dan Assault: Commander tidak lagi tersangkut, jalan ke commander fight tidak lagi terblokir, dan performa saat firefight membaik",
+      "Weapons dan Gear: modifier bisa dilepas dan ditukar lagi, senjata dari pass dan supply catalog tampil sebagai Anointed, dan gas mask New Order dibuat ulang",
+      "Menu: Chaplain's Story bisa dibuka lagi, dan EXIT di loadout langsung kembali ke deploy sheet",
+      "Dead Man's Hand: kartu tidak lagi mengunci semua aksi selain equip dan reload"
+     ],
+     "en": [
+      "Victor Of Eisenwald: log in to receive medals, supply tokens, and the Victor Of Eisenwald Title",
+      "Victor Titles: fight for a region before it falls to earn its title, 300 medals, and 25 supply tokens, claim at the War Table within 3 days",
+      "Active Front and Assault: the Commander no longer gets stuck, the way to the commander fight is no longer blocked, and performance during firefights is improved",
+      "Weapons and Gear: modifiers can be removed and swapped again, weapons from the pass and the supply catalog show as Anointed, and New Order gas masks were remade",
+      "Menus: Chaplain's Story can be opened again, and EXIT in the loadout takes you straight back to the deploy sheet",
+      "Dead Man's Hand: the cards no longer lock you out of everything except equipping and reloading"
+     ]
+    }
+   },
+   {
     "id": "1588754477857509450",
     "waktu": "2027-01-02T00:00:47.315Z",
     "url": "https://discord.com/channels/1435354354533273663/1435356607021191370/1588708601244160224",
@@ -22327,7 +22363,10 @@
   "1588950127270305977": "e75b8c5b9562",
   "1588950514039529707": "59d1fe95a5d7",
   "1588952250884038808": "5dd3b18077e6",
-  "1588951058275635282": "57257d52761b"
+  "1588951058275635282": "57257d52761b",
+  "1588954375416709292": "59d1fe95a5d7",
+  "1588954756863500453": "96594c96212b",
+  "1588955271697408182": "c03f4924190b"
  },
  "grupPada": [
   "2027-01-02T11:59:50.926Z",
