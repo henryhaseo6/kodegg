@@ -141,6 +141,138 @@
   },
   {
     "platform": "ROBLOX",
+    "id": "voxel-wars",
+    "name": "Voxel Wars",
+    "displayName": "Voxel Wars",
+    "slug": "voxel-wars",
+    "players": 40185,
+    "redeemNote": null,
+    "alias": null,
+    "rank": 40185,
+    "newCodes": [
+      {
+        "code": "2027",
+        "reward": "",
+        "sejak": "2027-01-02T03:10:44.946Z",
+        "resmi": true,
+        "date": "2027-01-02T03:10:44.946Z"
+      },
+      {
+        "code": "NEWYEAR",
+        "reward": "",
+        "sejak": "2027-01-02T03:10:49.410Z",
+        "resmi": true,
+        "date": "2027-01-02T03:10:49.410Z"
+      }
+    ],
+    "activeCount": 8,
+    "fetchedAt": "2027-01-02T04:01:51.345Z",
+    "kodeResmi": [
+      "NEWYEAR",
+      "2027",
+      "CHRISTMAS",
+      "HOLIDAY",
+      "CLANS",
+      "FREESCRAP",
+      "WARFRONT"
+    ],
+    "allCodes": [
+      "HOLIDAY",
+      "CLANS",
+      "CHRISTMAS",
+      "FREESCRAP",
+      "NEWFIT",
+      "WARFRONT",
+      "NEWYEAR",
+      "2027"
+    ],
+    "displayCodes": [
+      {
+        "code": "NEWYEAR",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "2027",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "CHRISTMAS",
+        "reward": "Voxel Wars Rewards",
+        "isNew": false
+      },
+      {
+        "code": "HOLIDAY",
+        "reward": "1 Holiday Crate",
+        "isNew": false
+      },
+      {
+        "code": "CLANS",
+        "reward": "1 Warcry Weapon Skin",
+        "isNew": false
+      },
+      {
+        "code": "FREESCRAP",
+        "reward": "500 Scrap",
+        "isNew": false
+      },
+      {
+        "code": "WARFRONT",
+        "reward": "1 Weapon Crate",
+        "isNew": false
+      },
+      {
+        "code": "NEWFIT",
+        "reward": "Outfit Crate",
+        "isNew": false
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "NEWYEAR",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "2027",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "CHRISTMAS",
+        "reward": "Voxel Wars Rewards",
+        "isNew": false
+      },
+      {
+        "code": "HOLIDAY",
+        "reward": "1 Holiday Crate",
+        "isNew": false
+      },
+      {
+        "code": "CLANS",
+        "reward": "1 Warcry Weapon Skin",
+        "isNew": false
+      },
+      {
+        "code": "FREESCRAP",
+        "reward": "500 Scrap",
+        "isNew": false
+      },
+      {
+        "code": "WARFRONT",
+        "reward": "1 Weapon Crate",
+        "isNew": false
+      },
+      {
+        "code": "NEWFIT",
+        "reward": "Outfit Crate",
+        "isNew": false
+      }
+    ]
+  },
+  {
+    "platform": "ROBLOX",
     "id": "build-a-monster-engine",
     "name": "Build a Monster Engine",
     "displayName": "[🦖 T. REX] Build a Monster Engine",
@@ -2418,6 +2550,214 @@
       {
         "code": "LEAVESSS",
         "reward": "26 Void Charms, 26 Shiny Charms and 26 Rainbow Charms",
+        "isNew": false
+      }
+    ]
+  },
+  {
+    "platform": "ROBLOX",
+    "id": "trench-decay",
+    "name": "Trench Decay",
+    "displayName": "[WAR UPD🗡️] TRENCH: DECAY",
+    "slug": "trench-decay",
+    "players": 1039,
+    "redeemNote": {
+      "en": "To use codes in TRENCH: DECAY, you must join the studio rook. Roblox Community. Most codes also need you to react to their post in #codes on the official Discord, so the Appy bot can verify you.",
+      "id": "Kamu harus bergabung dengan komunitas Roblox studio rook. Kebanyakan kode juga baru bisa dipakai sesudah kamu react di pengumumannya di #codes Discord resmi, supaya bot Appy bisa memverifikasi kamu.",
+      "links": [
+        {
+          "label": "studio rook. Roblox Community",
+          "url": "https://www.roblox.com/communities/680573053"
+        },
+        {
+          "label": "Discord TRENCH: DECAY",
+          "url": "https://discord.gg/trenchdecay"
+        }
+      ]
+    },
+    "alias": null,
+    "rank": 1039,
+    "newCodes": [
+      {
+        "code": "NEWYEARSDAY",
+        "reward": "The Midnight Watch",
+        "sejak": "2027-01-02T00:00:44.267Z",
+        "resmi": true,
+        "date": "2027-01-02T00:00:44.267Z"
+      },
+      {
+        "code": "ANEWWAR",
+        "reward": "2,000 medals",
+        "sejak": "2027-01-02T00:00:44.267Z",
+        "resmi": true,
+        "date": "2027-01-02T00:00:44.267Z"
+      },
+      {
+        "code": "ASPLENDIDPASS",
+        "reward": "30 supply tokens",
+        "sejak": "2027-01-02T00:00:44.267Z",
+        "resmi": true,
+        "date": "2027-01-02T00:00:44.267Z"
+      }
+    ],
+    "activeCount": 63,
+    "fetchedAt": "2027-01-02T04:01:51.345Z",
+    "kodeResmi": [
+      "NEWYEARSDAY",
+      "ANEWWAR",
+      "ASPLENDIDPASS",
+      "MERRYCHRISTMAS",
+      "VERFALLAGAIN",
+      "ATRIBUTETOTHEWEST",
+      "SANTASNICELIST",
+      "DONTOPENTOOSOON",
+      "MEDALSFORCHRISTMAS",
+      "NOTREALLYAWRAPPEDGIFT",
+      "DEADWESTISINTRENCHDECAYSUNIVERSE",
+      "BUGFIXER",
+      "ROADTOMEDALS",
+      "COSMETICALKINGDOM",
+      "OPERANDUSRELEASE",
+      "CODEWORKYPRIVATEPROPERTEH",
+      "THANKSGIVINGBOUNTY",
+      "THANKSGIVINGFEAST",
+      "THANKSGIVINGRAFFLE",
+      "THANKSGIVINGDANCE",
+      "THANKSGIVINGMANIFEST",
+      "10MVISITS"
+    ],
+    "allCodes": [
+      "VERFALLOPENTEST",
+      "VERFALLAGAIN",
+      "SANTASNICELIST",
+      "ATRIBUTETOTHEWEST",
+      "NOTREALLYAWRAPPEDGIFT",
+      "MEDALSFORCHRISTMAS",
+      "DONTOPENTOOSOON",
+      "ROADTOMEDALS",
+      "OPERANDUSRELEASE",
+      "DEADWESTISINTRENCHDECAYSUNIVERSE",
+      "COSMETICALKINGDOM",
+      "BUGFIXER",
+      "THANKFULRUSSIANTURKEY",
+      "CODEWORKYPRIVATEPROPERTEH",
+      "THANKSGIVINGBOUNTY",
+      "THANKSGIVINGDANCE",
+      "THANKSGIVINGFEAST",
+      "THANKSGIVINGMANIFEST",
+      "THANKSGIVINGRAFFLE",
+      "QOLFINALLYUPDATE",
+      "LIVEANDLETLIVE",
+      "10MVISITS",
+      "BOSSTOKENHEADSTART",
+      "20KENLISTEES",
+      "TARTARUSTARTARSAUCE",
+      "REGARDINGREGALIA",
+      "PUMPKINPLEASE",
+      "HEAVYMEDAL",
+      "OKAYONEMORECODE",
+      "WHATISMYFUTURE",
+      "LETSGETTHISPARTYSTARTED",
+      "GIVEMEMYHAND",
+      "FINALMEDALCODE",
+      "COSMETICSNEW",
+      "THECODEXBADGE",
+      "LIVESTREAMBADGEHUNT",
+      "ITSALLOURBIRTHDAYS",
+      "SOMEHOWSTANDOUT",
+      "FIXESAREDONE",
+      "PROTOTYPECLAIMCODE",
+      "SUPERCODE1000",
+      "BRAZILINDEP",
+      "STEELBOUNDSET",
+      "JMTDECAYERS",
+      "DEFENSEWEEKENDBASH",
+      "HERETICHAT",
+      "NEWYEARSDAY",
+      "ANEWWAR",
+      "ASPLENDIDPASS"
+    ],
+    "displayCodes": [
+      {
+        "code": "NEWYEARSDAY",
+        "reward": "The Midnight Watch",
+        "isNew": true
+      },
+      {
+        "code": "ANEWWAR",
+        "reward": "2,000 medals",
+        "isNew": true
+      },
+      {
+        "code": "ASPLENDIDPASS",
+        "reward": "30 supply tokens",
+        "isNew": true
+      },
+      {
+        "code": "VERFALLAGAIN",
+        "reward": "",
+        "isNew": false
+      },
+      {
+        "code": "ATRIBUTETOTHEWEST",
+        "reward": "free war bond to get his iconic outfit from The Good, The Bad, and The Ugly",
+        "isNew": false
+      },
+      {
+        "code": "SANTASNICELIST",
+        "reward": "+1 gift open",
+        "isNew": false
+      },
+      {
+        "code": "DONTOPENTOOSOON",
+        "reward": "+1 gift open",
+        "isNew": false
+      },
+      {
+        "code": "MEDALSFORCHRISTMAS",
+        "reward": "2,000 medals",
+        "isNew": false
+      },
+      {
+        "code": "NOTREALLYAWRAPPEDGIFT",
+        "reward": "one Cosmetics, one Charms and one Regalia crate",
+        "isNew": false
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "NEWYEARSDAY",
+        "reward": "The Midnight Watch",
+        "isNew": true
+      },
+      {
+        "code": "ANEWWAR",
+        "reward": "2,000 medals",
+        "isNew": true
+      },
+      {
+        "code": "ASPLENDIDPASS",
+        "reward": "30 supply tokens",
+        "isNew": true
+      },
+      {
+        "code": "VERFALLAGAIN",
+        "reward": "",
+        "isNew": false
+      },
+      {
+        "code": "ATRIBUTETOTHEWEST",
+        "reward": "free war bond to get his iconic outfit from The Good, The Bad, and The Ugly",
+        "isNew": false
+      },
+      {
+        "code": "SANTASNICELIST",
+        "reward": "+1 gift open",
+        "isNew": false
+      },
+      {
+        "code": "DONTOPENTOOSOON",
+        "reward": "+1 gift open",
         "isNew": false
       }
     ]
