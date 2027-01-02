@@ -1609,6 +1609,8 @@ export const PENGUMUMAN_MANUAL = [
     { game: "ragdoll-prison", nama: "Ragdoll Prison", event: "2284907914951000643", waktu: "2026-12-31T17:50:14.978Z", teks: "Use code UPDATE32 in Settings for free rewards.", kode: [{ code: "UPDATE32" }] },
     // Dicocokkan dengan teks utuh event-nya 1 Jan 2027: event-nya sampai 31 Mar 15:09 UTC, tanggal berakhir kodenya tak disebut.
     { game: "tiny-skies", nama: "Tiny Skies", event: "4714864112925016698", waktu: "2027-01-01T13:40:21.119Z", teks: "Use code HOLIDAY for 10,000 free credits (CODES tab in the hangar, once per player)", kode: [{ code: "HOLIDAY", reward: "10,000 free credits" }] },
+    // Dicocokkan dengan teks utuh event-nya 2 Jan 2027: event-nya sampai 29 Jan 17:00 UTC, hadiah dan tanggal berakhir kodenya tak disebut.
+    { game: "imposters-and-roles", nama: "Imposters & Roles", event: "1740812513825653346", waktu: "2027-01-01T17:00:38.785Z", teks: "Also, the new code: MIRAPLUS", kode: [{ code: "MIRAPLUS" }] },
   ].map(({ nama, event, ...e }) => ({ platform: "roblox", server: `${nama} (event Roblox)`, url: `https://www.roblox.com/events/${event}`, dariTeks: true, ...e })),
   // Pengumuman resmi di grup Roblox developernya, dibaca 28 Des 2026 (src/grup-roblox.mjs). Tanggal berakhir kodenya tak disebut, kecuali yang diberi `berlaku`.
   ...[
