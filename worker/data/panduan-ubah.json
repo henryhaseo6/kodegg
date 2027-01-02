@@ -2487,12 +2487,59 @@
    "pada": "2027-01-01T17:28:17.175Z",
    "sebab": "ditulis",
    "diputus": "2027-01-01T18:56:55.830Z"
+  },
+  {
+   "id": "181cf56b5d",
+   "kunci": [
+    "baris",
+    "Christmas event 2026",
+    "Hot Cocoa Hunt"
+   ],
+   "bagian": "Christmas event 2026",
+   "nama": "Hot Cocoa Hunt",
+   "jenis": "hapus",
+   "lama": {
+    "id": "Temukan 5 cangkir hot cocoa di map untuk gelar terbatas Christmas 2026.",
+    "en": "Find 5 cups of hot cocoa around the map for the limited Christmas 2026 title."
+   },
+   "kutipan": "`- The cocoa hunt and the Christmas gift are over`",
+   "alasan": "Hot Cocoa Hunt sudah berakhir, jadi barisnya dihapus.",
+   "baru": null,
+   "game": "get-a-grip",
+   "pesan": "1588783624889569351",
+   "waktu": "2027-01-02T04:58:35.636Z",
+   "url": "https://discord.com/channels/962331206509281310/1560314485917614150/1588783546414268511",
+   "status": "menunggu",
+   "kurang": "bukan perubahan angka di satu baris tabel",
+   "pada": "2027-01-02T05:08:54.249Z"
+  },
+  {
+   "id": "404b894ff0",
+   "kunci": [
+    "baris",
+    "Christmas event 2026",
+    "Gift when you join"
+   ],
+   "bagian": "Christmas event 2026",
+   "nama": "Gift when you join",
+   "jenis": "hapus",
+   "lama": {
+    "id": "Pilih satu emote yang belum kamu punya, atau 1.000 Cash.",
+    "en": "Pick an emote you do not have yet, or 1,000 Cash."
+   },
+   "kutipan": "`- The cocoa hunt and the Christmas gift are over`",
+   "alasan": "Hadiah Christmas saat masuk sudah berakhir, jadi barisnya dihapus.",
+   "baru": null,
+   "game": "get-a-grip",
+   "pesan": "1588783624889569351",
+   "waktu": "2027-01-02T04:58:35.636Z",
+   "url": "https://discord.com/channels/962331206509281310/1560314485917614150/1588783546414268511",
+   "status": "menunggu",
+   "kurang": "bukan perubahan angka di satu baris tabel",
+   "pada": "2027-01-02T05:08:54.249Z"
   }
  ],
  "dibaca": {
-  "1585510390601613384": "6dc73b0421b6",
-  "1585516895807995929": "5c2b5cb8647b",
-  "1585516772302397472": "4d7d3bf3bab4",
   "1585552099301654609": "277f183d18a2",
   "1585538524495745119": "396fb30710c7",
   "1585553174138191993": "3e7ca7529315",
@@ -3631,6 +3678,21 @@
   "1588755113282117679": "7934b96110f7",
   "1588754357925715989": "7e0759c51315",
   "1588754477857509450": "cd343be5bb97",
-  "1588761700075831429": "25f137e805fc"
+  "1588761700075831429": "25f137e805fc",
+  "1588783624889569351": "f5e9c4d38920",
+  "1588783435147771938": "67cbddc4d682",
+  "1588778285804953694": "edfc7fb0d7e0",
+  "1588778286404604008": "fab744e67cbd",
+  "1588778285641367626": "c4c176c64b18",
+  "1588778287658704967": "9391a6580b62",
+  "1588778397562048602": "51704bf27990",
+  "1588778284877881388": "c05d9327260e",
+  "1588776933678653562": "c673ba64ce31",
+  "1588771810076524678": "99154a7b637b",
+  "1588777103862796372": "f97c6e678799",
+  "1588771364117020763": "cdc2b15509b5",
+  "1588771501660971199": "b6f588d66991",
+  "1588771559449825341": "f24a60b9e1a8",
+  "1588775340245909557": "02d40a17b6c6"
  }
 }

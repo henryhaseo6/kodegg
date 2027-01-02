@@ -661,3 +661,15 @@ Kode:
 - BARU · **MAGNET** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
 Catatan AI: MAGNET diambil dari FAQ yang menyebutnya sebagai free code. Kata yang sama juga muncul sebagai nama buah di daftar, tetapi konteks FAQ menandainya sebagai kode. Hadiah tidak disebut.
 
+## 2027-01-02 05:07 UTC — API (claude-haiku-5-5)
+Dibaca 1 deskripsi · 0 kode · 0 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+### Anime Incursions · 10890 pemain · [deskripsi](https://www.roblox.com/games/98761131900777/)
+Versi 2027-01-02 05:02 UTC · berubah +2/−2 baris
+  + `💫  NEW CODE at 100K Likes 💫`
+  + `⭐ NEW CODE at 150k Favorites ⭐`
+  − `💫  NEW CODE at 30K Likes 💫`
+  − `⭐ NEW CODE at 60k Favorites ⭐`
+Kode: tidak ada
+Catatan AI: Teks hanya menyebut target like dan favorit ('NEW CODE at 100K Likes', 'NEW CODE at 150k Favorites') tanpa kode yang bisa diketik, dan ajakan 'join the community for exclusive codes' tidak menyebut kode, sehingga tidak ada kode yang diambil.
+

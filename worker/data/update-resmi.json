@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-02T04:42:01.954Z",
+ "updatedAt": "2027-01-02T05:08:04.084Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -6347,6 +6347,45 @@
   ],
   "get-a-grip": [
    {
+    "id": "1588783624889569351",
+    "waktu": "2027-01-02T04:58:35.636Z",
+    "url": "https://discord.com/channels/962331206509281310/1560314485917614150/1588783546414268511",
+    "jenis": "update",
+    "kode": [
+     "NEWYEAR"
+    ],
+    "judul": {
+     "id": "Patch Notes 02.01.2027",
+     "en": "Patch Notes 02.01.2027"
+    },
+    "isi": {
+     "id": "Firework box isi 6 shot dijual seharga 1.500 Cash di dekat rockets, dan tombol angka bisa dipakai untuk membuka app di phone. Cocoa hunt dan Christmas gift sudah selesai.",
+     "en": "A firework box with 6 shots is sold for 1,500 Cash next to the rockets, and number keys can now open apps on the phone. The cocoa hunt and the Christmas gift are over."
+    },
+    "rincian": {
+     "id": [
+      "Firework box: 6 shot seharga 1.500 Cash, di sebelah rockets",
+      "Tombol angka: aktifkan di Settings, Gameplay, lalu tombol 1 sampai 0 membuka app di phone",
+      "Suhu: di dalam rumah dan shop sudah hangat, tidak ada lagi napas dingin",
+      "PU: hanya berfungsi di luar ruangan",
+      "Kembang api: suaranya lebih bagus, tetapi sedikit menyakitkan kalau berdiri terlalu dekat",
+      "New climbing (WIP): tidak ada lagi lompat tak sengaja dari tembok, dan Space membawamu melewati lebih banyak pagar dan tembok tipis",
+      "Met a Developer badge: semua orang di server mendapatkannya selama developer ada di sana",
+      "Perbaikan: jatuh menembus tanah di spawn, lengan lemas saat membawa delivery berat, panah penutup app di phone, cat hilang di connected sapsan, dan pesan rank yang muncul saat pemain masuk"
+     ],
+     "en": [
+      "Firework box: 6 shots for 1,500 Cash, next to the rockets",
+      "Number keys: turn them on in Settings, Gameplay, then keys 1 to 0 open the apps on the phone",
+      "Warmth: it is warm inside homes and shops, no more cold breath",
+      "PU: only works outside",
+      "Fireworks: they sound better, but they hurt a little if you stand too close",
+      "New climbing (WIP): no more accident jumps from a wall, and Space takes you over many more fences and thin walls",
+      "Met a Developer badge: everyone on the server gets it while a developer is there",
+      "Fixes: falling through the ground at spawn, the limp arm on heavy deliveries, the arrow that closes apps on the phone, missing paint on connected sapsan, and the rank message shown when somebody joined"
+     ]
+    }
+   },
+   {
     "id": "1588606126415679590",
     "waktu": "2027-01-01T17:11:01.778Z",
     "url": "https://discord.com/channels/962331206509281310/1560314485917614150/1588605482027974677",
@@ -7945,16 +7984,14 @@
     "id": "1588602869005944106",
     "waktu": "2027-01-01T17:00:38.785Z",
     "url": "https://www.roblox.com/events/1740812513825653346",
-    "jenis": "event",
-    "sampai": "2027-01-29",
-    "selesai": "2027-01-29T17:00:38.785Z",
+    "jenis": "update",
     "judul": {
-     "id": "Map baru Mira Plus dijadwalkan rilis 1 Januari 2027",
-     "en": "New map Mira Plus is set for release on January 1, 2027"
+     "id": "Map Mira Plus rilis dengan Sky Rail dan first-person view",
+     "en": "Mira Plus map is out with Sky Rail and first-person view"
     },
     "isi": {
-     "id": "Berlokasi di kantor di atas awan tanpa fog, map ini punya room, sabotage, dan mekanik unik, Sky Rail, sistem vents baru, serta tempat khusus yang membuat dead body jatuh ke abyss.",
-     "en": "Set in an office above the clouds with no fog, it has unique rooms, sabotages and mechanics, Sky Rail, a new vents system and special spots where dead bodies drop into the abyss."
+     "id": "Map berlatar kantor di atas awan ini punya sabotage dan mekanik unik serta sistem vents yang terhubung di seluruh map. Membunuh di dekat jendela pecah atau saat crewmate menaiki Sky Rail membuat mayat jatuh ke jurang.",
+     "en": "Set in an office beyond the clouds, the map has unique sabotages and mechanics and vents connected across the map. Killing near the broken window or while the crewmate is sky railing drops the body into the abyss."
     }
    },
    {
@@ -10389,9 +10426,44 @@
   ],
   "nikki": [
    {
+    "id": "1588783979387949137",
+    "waktu": "2027-01-02T04:50:22.970Z",
+    "url": "https://discord.com/channels/1245702850340978751/1248178957258330173/1588781480023298080",
+    "jenis": "event",
+    "sampai": "2027-01-18",
+    "judul": {
+     "id": "Rerun Resonance \"Blossom on the Breeze\"",
+     "en": "Rerun Resonance \"Blossom on the Breeze\""
+    },
+    "isi": {
+     "id": "Outfit 5-star Rainfall & Blossoms dan outfit 4-star Grains of Yesterday tersedia lewat Limited-Time Rerun Resonance \"Blossom on the Breeze\" sampai 18 Januari 2027 pukul 18:59 (UTC-7).",
+     "en": "The 5-star outfit Rainfall & Blossoms and the 4-star outfit Grains of Yesterday are available through the Limited-Time Rerun Resonance \"Blossom on the Breeze\" until 18 January 2027, 18:59 (UTC-7)."
+    },
+    "rincian": {
+     "id": [
+      "Waktu: mulai setelah update Version 3.1 pada 5 Januari 2027 dan berakhir 18 Januari 2027 pukul 18:59 (UTC-7)",
+      "Resonance: pakai Rhythm Exclusive Revelation Gems, Limited-Time Revelation Crystals, Epiphany Crystals, Lingering Crystals, atau Revelation Crystals",
+      "Jaminan: setiap 10 Resonance pasti dapat satu piece 4-star atau lebih, setiap 20 Resonance satu piece 5-star, dan hitungan Resonance sebelumnya dibawa ke event ini",
+      "Ocean's Blessing: bisa dipakai sekali untuk memilih 1 piece Rainfall & Blossoms, yang menjadi piece 5-star pada 5 kali pertama didapat",
+      "Hadiah: selectable makeup box, Avatar Frame, dan Momo's Cloak sesuai jumlah Resonance, dan decoration Bottle of Blossoms setelah 160 Resonance",
+      "Rainfall & Blossoms: Main Attribute Elegant, membuka ability Floral Message: Floating, dan bisa dievolusi sampai Rainfall & Blossoms: Budding setelah glow up penuh",
+      "Grains of Yesterday: Main Attribute Cool, membuka ability Field's Call: Whimsicality, dan bisa dievolusi menjadi Grains of Yesterday: Distant Song lalu Grains of Yesterday: New Bud"
+     ],
+     "en": [
+      "Schedule: starts after the Version 3.1 update on 5 January 2027 and ends 18 January 2027, 18:59 (UTC-7)",
+      "Resonance: use Rhythm Exclusive Revelation Gems, Limited-Time Revelation Crystals, Epiphany Crystals, Lingering Crystals or Revelation Crystals",
+      "Guarantee: every 10 Resonances guarantees one 4-star or higher piece, every 20 Resonances one 5-star piece, and previous Resonance counts carry over to this event",
+      "Ocean's Blessing: can be used once to select 1 piece of Rainfall & Blossoms, which will be the 5-star piece for the first 5 times you obtain one",
+      "Rewards: selectable makeup boxes, an Avatar Frame and a Momo's Cloak based on Resonance attempts, and the decoration Bottle of Blossoms after 160 Resonances",
+      "Rainfall & Blossoms: Main Attribute Elegant, unlocks the ability Floral Message: Floating, and can be evolved up to Rainfall & Blossoms: Budding after a full glow up",
+      "Grains of Yesterday: Main Attribute Cool, unlocks the ability Field's Call: Whimsicality, and can be evolved into Grains of Yesterday: Distant Song then Grains of Yesterday: New Bud"
+     ]
+    }
+   },
+   {
     "id": "1588776933678653562",
     "waktu": "2027-01-02T04:30:22.877Z",
-    "url": "https://discord.com/channels/1245702850340978751/1248178957258330173/1588776446468423831",
+    "url": "https://discord.com/channels/1245702850340978751/1248178957258330173/1588778963269062746",
     "jenis": "update",
     "sampai": "2027-01-27",
     "judul": {
@@ -10400,20 +10472,22 @@
     },
     "isi": {
      "id": "Outfit Colorful Heart (Main Attribute: Fresh) membuka ability Starlight Strike: Whimsicality dan tersedia lewat Resonance \"Ride the Rhythm\" sampai 27 Januari 2027 pukul 12:49 (UTC-7).",
-     "en": "The Colorful Heart outfit (Main Attribute: Fresh) unlocks the ability Starlight Strike: Whimsicality and is available through the \"Ride the Rhythm\" Resonance until 27 January 2027, 12:49 (UTC-7)."
+     "en": "The Colorful Heart outfit (Main Attribute: Fresh) unlocks the ability Starlight Strike: Whimsicality and is available through the Resonance \"Ride the Rhythm\" until 27 January 2027 at 12:49 (UTC-7)."
     },
     "rincian": {
      "id": [
       "Waktu: mulai setelah update Version 3.1 pada 5 Januari 2027 dan berakhir 27 Januari 2027 pukul 12:49 (UTC-7)",
       "Evolusi: Colorful Heart bisa dievolusi menjadi Colorful Heart: Reverie, dan setelah glow up penuh menjadi Colorful Heart: Resolve",
+      "Ability: lengkapi outfit untuk membuka Starlight Strike: Whimsicality, Nikki memanggil punching bag lalu melancarkan rentetan pukulan",
       "Resonance: pakai Rhythm Exclusive Revelation Gems, Limited-Time Revelation Crystals, atau Revelation Crystals di \"Ride the Rhythm\"",
       "Jaminan: setiap 10 Resonance pasti dapat satu piece 4-star atau lebih"
      ],
      "en": [
-      "Timing: starts after the Version 3.1 update on 5 January 2027 and ends 27 January 2027, 12:49 (UTC-7)",
-      "Evolution: Colorful Heart can be evolved into Colorful Heart: Reverie, and into Colorful Heart: Resolve after a full glow up",
-      "Resonance: use Rhythm Exclusive Revelation Gems, Limited-Time Revelation Crystals or Revelation Crystals in \"Ride the Rhythm\"",
-      "Guarantee: every 10 Resonances guarantees one 4-star or higher piece"
+      "Timing: starts after the Version 3.1 update on 5 January 2027 and ends 27 January 2027 at 12:49 (UTC-7)",
+      "Evolution: Colorful Heart can be evolved into Colorful Heart: Reverie, and fully glowed up into Colorful Heart: Resolve",
+      "Ability: complete the outfit to unlock Starlight Strike: Whimsicality, where Nikki summons a punching bag and unleashes a flurry of punches",
+      "Resonance: use Rhythm Exclusive Revelation Gems, Limited-Time Revelation Crystals, or Revelation Crystals in \"Ride the Rhythm\"",
+      "Guarantee: every 10 Resonance guarantees one piece of 4-star or higher"
      ]
     }
    },
@@ -18985,21 +19059,21 @@
  },
  "kodeNyasar": [
   {
-   "id": "1588742040518011279",
-   "waktu": "2027-01-02T02:13:39.859Z",
-   "game": "anime-brawlers-simulator",
+   "id": "1588602869005944106",
+   "waktu": "2027-01-01T17:00:38.785Z",
+   "game": "imposters-and-roles",
    "platform": "roblox",
-   "server": "[🩸Nihility🩸] Anime Brawlers Simulator (grup Roblox)",
-   "url": "https://www.roblox.com/communities/683639274/x#!/announcements/e4baf9e3-ce1a-4535-bb3f-e1331a83cb39",
+   "server": "Imposters & Roles (event Roblox)",
+   "url": "https://www.roblox.com/events/1740812513825653346",
    "situs": true,
-   "grup": true,
-   "cuplikan": "Nihility Update is Out! 🩸 VOID EMANATOR UPDATE! 🌑 New raid every 1h 30m ⚔️ New brawler: Void Emanator 🗡️ Get her sword and AWAKEN her 🎁 Code: SORRYFORDELAY 1,500 Christmas Shards + potions!",
+   "event": true,
+   "cuplikan": "☁️ NEW MAP: MIRA PLUS ☁️ Click Join Event! 📢 Hey Imposters! The first of the 2 new maps is finally live: Mira Plus! ☁️ Completely new location: the office beyond the clouds, on the top of the skyscrapers! ☀️ No fog modificator: clear skies and clear view! 🔥 Unique rooms, sabotages and mechanics: n",
    "kode": [],
    "kandidat": [],
    "ragu": [
     {
-     "code": "SORRYFORDELAY",
-     "alasan": "tertulis di pengumuman grup Roblox resmi developernya, belum ada di daftar kode kita"
+     "code": "MIRAPLUS",
+     "alasan": "tertulis di event resmi gamenya di Roblox, belum ada di daftar kode kita"
     }
    ]
   },
@@ -19043,14 +19117,6 @@
   }
  ],
  "dibaca": {
-  "1585510690863587440": "037f3151e4bb",
-  "1585511083714809887": "094a92acc2ec",
-  "1585510390601613384": "6dc73b0421b6",
-  "1585513615488720908": "89fdbc8a65ca",
-  "1585513328212443161": "826a38360ce6",
-  "1585514761792004107": "1ec963194a34",
-  "1585516895807995929": "5c2b5cb8647b",
-  "1585516772302397472": "4d7d3bf3bab4",
   "1585538524495745119": "396fb30710c7",
   "1585537562871649347": "086d3b9d8829",
   "1585542281283239950": "8ca2a0277a55",
@@ -20904,7 +20970,7 @@
   "1588602909254800548": "bc589d797f99",
   "1588595210870257034": "b7e398a7cbb3",
   "1588602846642311770": "c849723c7c64",
-  "1588602869005944106": "41c82e0295b8",
+  "1588602869005944106": "042d73e8f2f6",
   "1588602945228988584": "41a333246ac3",
   "1588602830570079289": "229510f592fb",
   "1588595179626389440": "7a836655ac30",
@@ -21009,7 +21075,14 @@
   "1588778397562048602": "51704bf27990",
   "1588778284877881388": "c05d9327260e",
   "1588777103862796372": "f97c6e678799",
-  "1588776933678653562": "c673ba64ce31"
+  "1588776933678653562": "c673ba64ce31",
+  "1588781616132661359": "71591deeb6f8",
+  "1588615465092375370": "4bcded5cccde",
+  "1588615371303260797": "ff049c4877fb",
+  "1588783979387949137": "a40601b3d707",
+  "1588783511731703881": "c60a9074596a",
+  "1588783624889569351": "f5e9c4d38920",
+  "1588783435147771938": "67cbddc4d682"
  },
  "grupPada": [
   "2027-01-01T11:07:11.545Z",
