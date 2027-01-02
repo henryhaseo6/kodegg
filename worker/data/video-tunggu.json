@@ -1,6 +1,96 @@
 {
  "v": 1,
  "game": {
+  "roblox:animeadventures": {
+   "nama": "Anime Adventures",
+   "slug": "anime-adventures",
+   "pemain": 56745,
+   "jenis": "baru",
+   "sejak": "2027-01-02T00:20:27.658Z",
+   "kode": [
+    {
+     "code": "NEWYEAR27",
+     "reward": null,
+     "baru": true,
+     "s": "589dcdeac1",
+     "putusan": "ok"
+    },
+    {
+     "code": "CHRISTMAS26",
+     "reward": "Free 2000 Gems and 25 Star Remnants",
+     "s": "485438408f",
+     "putusan": "ok"
+    },
+    {
+     "code": "MATCHMAKINGFIX1226",
+     "reward": "rewards (level 20+)",
+     "s": "ca196ba194",
+     "putusan": "ok"
+    },
+    {
+     "code": "NIGHTMAREARENA",
+     "reward": "rewards (level 20+)",
+     "s": "9eef329a25",
+     "putusan": "ok"
+    },
+    {
+     "code": "SORRY4SHUTDOWN",
+     "reward": "rewards (level 20+)",
+     "s": "ee0caadfc5",
+     "putusan": "ok"
+    },
+    {
+     "code": "SWORDSMITH",
+     "reward": "rewards (level 20+)",
+     "s": "9a51e1e302",
+     "putusan": "ok"
+    },
+    {
+     "code": "2MILLIONFAVES",
+     "reward": "Star Remnant and 2,000 Gems",
+     "s": "0805ff9c22",
+     "putusan": "ok"
+    },
+    {
+     "code": "CELESTIALCOMPASSU21",
+     "reward": "Celestial Compass (Update 21)",
+     "s": "2b203db6a0",
+     "putusan": "ok"
+    },
+    {
+     "code": "SUMMERCOMEBACK",
+     "reward": "Rewards (Requires Level 20+)",
+     "s": "8dd702bced",
+     "putusan": "ok"
+    },
+    {
+     "code": "AACOMEBACK",
+     "reward": "25 Star Remnants, 5 Star Fruit Capsules",
+     "s": "fe0394eb3d",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "game": "animeadventures",
+     "gameName": "Anime Adventures",
+     "source": "RoCodes.gg",
+     "sources": [
+      "RoCodes.gg"
+     ],
+     "sourceUrls": {
+      "RoCodes.gg": "https://rocodes.gg/codes/anime-adventures"
+     },
+     "code": "NEWYEAR27",
+     "reward": "",
+     "date": "2027-01-01T23:09:44.217Z",
+     "endsAt": null,
+     "verified": false,
+     "firstSeenAt": "2027-01-02T00:02:14.081Z",
+     "fetchedAt": "2027-01-02T00:02:14.081Z"
+    }
+   ]
+  },
   "roblox:cat-heist": {
    "nama": "CAT HEIST",
    "slug": "cat-heist",
@@ -545,6 +635,81 @@
     }
    ]
   },
+  "roblox:runaways": {
+   "nama": "RUNAWAYS",
+   "slug": "runaways",
+   "pemain": 4927,
+   "jenis": "baru",
+   "sejak": "2027-01-02T00:20:27.658Z",
+   "kode": [
+    {
+     "code": "NEWYEAR",
+     "reward": "6,000 Credz",
+     "baru": true,
+     "resmi": true,
+     "s": "0cec91a12f",
+     "putusan": "ok"
+    },
+    {
+     "code": "HOHOHO",
+     "reward": "3,500 Credz",
+     "resmi": true,
+     "s": "8335ec6eb4",
+     "putusan": "ok"
+    },
+    {
+     "code": "FLORIDA",
+     "reward": "5,000 Credz",
+     "s": "33c0d80252",
+     "putusan": "ok"
+    },
+    {
+     "code": "DIG",
+     "reward": "3,000 Credz",
+     "s": "3e4ef6b26c",
+     "putusan": "ok"
+    },
+    {
+     "code": "PIZZA",
+     "reward": "2,000 Credz",
+     "s": "40311b50ad",
+     "putusan": "ok"
+    },
+    {
+     "code": "VROOM",
+     "reward": "3,000 Credz",
+     "s": "830e696559",
+     "putusan": "ok"
+    },
+    {
+     "code": "RECVEH",
+     "reward": "Sawed-Off",
+     "s": "3eb2272d07",
+     "putusan": "ok"
+    },
+    {
+     "code": "RUN",
+     "reward": "1,000 Credz",
+     "s": "5936b43693",
+     "putusan": "ok"
+    },
+    {
+     "code": "SUPERCAT",
+     "reward": "Light Pistol",
+     "s": "4f992286b1",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "code": "NEWYEAR",
+     "reward": "6,000 Credz",
+     "sejak": "2027-01-01T22:13:33.375Z",
+     "resmi": true,
+     "date": "2027-01-01T22:13:33.375Z"
+    }
+   ]
+  },
   "roblox:facecard-makeup-showdown": {
    "nama": "Facecard: Makeup Showdown",
    "slug": "facecard-makeup-showdown",
@@ -745,6 +910,84 @@
      "firstSeenAt": "2027-01-01T22:01:51.597Z",
      "resmi": true,
      "date": "2027-01-01T22:01:51.597Z"
+    }
+   ]
+  },
+  "roblox:steal-a-sanrio-egg": {
+   "nama": "Steal A Sanrio Egg",
+   "slug": "steal-a-sanrio-egg",
+   "pemain": 3435,
+   "jenis": "baru",
+   "sejak": "2027-01-02T00:20:27.658Z",
+   "kode": [
+    {
+     "code": "12MILLIONVISITS",
+     "reward": null,
+     "baru": true,
+     "resmi": true,
+     "s": "75e57c14ba",
+     "putusan": "ok"
+    },
+    {
+     "code": "HAPPYNEWYEAR",
+     "reward": null,
+     "baru": true,
+     "resmi": true,
+     "s": "81b2134dcf",
+     "putusan": "ok"
+    },
+    {
+     "code": "NEWAREAS",
+     "reward": null,
+     "baru": true,
+     "resmi": true,
+     "s": "535eb83e58",
+     "putusan": "ok"
+    },
+    {
+     "code": "JARADISDAGOAT",
+     "reward": null,
+     "baru": true,
+     "resmi": true,
+     "s": "0c3eb39425",
+     "putusan": "ok"
+    },
+    {
+     "code": "SANRIO",
+     "reward": "500 Speed",
+     "resmi": true,
+     "s": "14a0c1c32e",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "code": "12MILLIONVISITS",
+     "reward": "",
+     "firstSeenAt": "2027-01-02T00:02:14.081Z",
+     "resmi": true,
+     "date": "2027-01-02T00:02:14.081Z"
+    },
+    {
+     "code": "HAPPYNEWYEAR",
+     "reward": "",
+     "firstSeenAt": "2027-01-02T00:02:14.081Z",
+     "resmi": true,
+     "date": "2027-01-02T00:02:14.081Z"
+    },
+    {
+     "code": "NEWAREAS",
+     "reward": "",
+     "firstSeenAt": "2027-01-02T00:02:14.081Z",
+     "resmi": true,
+     "date": "2027-01-02T00:02:14.081Z"
+    },
+    {
+     "code": "JARADISDAGOAT",
+     "reward": "",
+     "firstSeenAt": "2027-01-02T00:02:14.081Z",
+     "resmi": true,
+     "date": "2027-01-02T00:02:14.081Z"
     }
    ]
   },
@@ -1072,339 +1315,6 @@
     }
    ]
   },
-  "roblox:tukang-parkir-simulator": {
-   "nama": "Tukang Parkir Simulator",
-   "slug": "tukang-parkir-simulator",
-   "pemain": 485,
-   "jenis": "baru",
-   "sejak": "2027-01-01T17:28:43.176Z",
-   "kode": [
-    {
-     "code": "2099",
-     "reward": null,
-     "baru": true,
-     "resmi": true,
-     "s": "4258bc9aed",
-     "putusan": "ok"
-    }
-   ],
-   "titip": [
-    {
-     "code": "2099",
-     "reward": "",
-     "firstSeenAt": "2027-01-01T17:23:13.031Z",
-     "resmi": true,
-     "date": "2027-01-01T17:23:13.031Z"
-    }
-   ]
-  },
-  "roblox:animeadventures": {
-   "nama": "Anime Adventures",
-   "slug": "anime-adventures",
-   "pemain": 56745,
-   "jenis": "baru",
-   "sejak": "2027-01-02T00:20:27.658Z",
-   "kode": [
-    {
-     "code": "NEWYEAR27",
-     "reward": null,
-     "baru": true,
-     "s": "589dcdeac1",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg"
-      ],
-      "resmi": []
-     }
-    },
-    {
-     "code": "CHRISTMAS26",
-     "reward": "Free 2000 Gems and 25 Star Remnants",
-     "s": "485438408f",
-     "putusan": "ok"
-    },
-    {
-     "code": "MATCHMAKINGFIX1226",
-     "reward": "rewards (level 20+)",
-     "s": "ca196ba194",
-     "putusan": "ok"
-    },
-    {
-     "code": "NIGHTMAREARENA",
-     "reward": "rewards (level 20+)",
-     "s": "9eef329a25",
-     "putusan": "ok"
-    },
-    {
-     "code": "SORRY4SHUTDOWN",
-     "reward": "rewards (level 20+)",
-     "s": "ee0caadfc5",
-     "putusan": "ok"
-    },
-    {
-     "code": "SWORDSMITH",
-     "reward": "rewards (level 20+)",
-     "s": "9a51e1e302",
-     "putusan": "ok"
-    },
-    {
-     "code": "2MILLIONFAVES",
-     "reward": "Star Remnant and 2,000 Gems",
-     "s": "0805ff9c22",
-     "putusan": "ok"
-    },
-    {
-     "code": "CELESTIALCOMPASSU21",
-     "reward": "Celestial Compass (Update 21)",
-     "s": "2b203db6a0",
-     "putusan": "ok"
-    },
-    {
-     "code": "SUMMERCOMEBACK",
-     "reward": "Rewards (Requires Level 20+)",
-     "s": "8dd702bced",
-     "putusan": "ok"
-    },
-    {
-     "code": "AACOMEBACK",
-     "reward": "25 Star Remnants, 5 Star Fruit Capsules",
-     "s": "fe0394eb3d",
-     "putusan": "ok"
-    }
-   ],
-   "titip": [
-    {
-     "game": "animeadventures",
-     "gameName": "Anime Adventures",
-     "source": "RoCodes.gg",
-     "sources": [
-      "RoCodes.gg"
-     ],
-     "sourceUrls": {
-      "RoCodes.gg": "https://rocodes.gg/codes/anime-adventures"
-     },
-     "code": "NEWYEAR27",
-     "reward": "",
-     "date": "2027-01-01T23:09:44.217Z",
-     "endsAt": null,
-     "verified": false,
-     "firstSeenAt": "2027-01-02T00:02:14.081Z",
-     "fetchedAt": "2027-01-02T00:02:14.081Z"
-    }
-   ]
-  },
-  "roblox:runaways": {
-   "nama": "RUNAWAYS",
-   "slug": "runaways",
-   "pemain": 4927,
-   "jenis": "baru",
-   "sejak": "2027-01-02T00:20:27.658Z",
-   "kode": [
-    {
-     "code": "NEWYEAR",
-     "reward": "6,000 Credz",
-     "baru": true,
-     "resmi": true,
-     "s": "0cec91a12f",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "RUNAWAYS (grup Roblox) (dimasukkan manual)",
-        "waktu": "2027-01-01T22:13:33.375Z",
-        "url": "https://www.roblox.com/communities/32943081/x#!/announcements/0871352f-7999-4366-862d-8ec07d36a819",
-        "teks": "SPECIAL CODE: NEWYEAR for 6,000 Credz"
-       }
-      ]
-     }
-    },
-    {
-     "code": "HOHOHO",
-     "reward": "3,500 Credz",
-     "resmi": true,
-     "s": "8335ec6eb4",
-     "putusan": "ok"
-    },
-    {
-     "code": "FLORIDA",
-     "reward": "5,000 Credz",
-     "s": "33c0d80252",
-     "putusan": "ok"
-    },
-    {
-     "code": "DIG",
-     "reward": "3,000 Credz",
-     "s": "3e4ef6b26c",
-     "putusan": "ok"
-    },
-    {
-     "code": "PIZZA",
-     "reward": "2,000 Credz",
-     "s": "40311b50ad",
-     "putusan": "ok"
-    },
-    {
-     "code": "VROOM",
-     "reward": "3,000 Credz",
-     "s": "830e696559",
-     "putusan": "ok"
-    },
-    {
-     "code": "RECVEH",
-     "reward": "Sawed-Off",
-     "s": "3eb2272d07",
-     "putusan": "ok"
-    },
-    {
-     "code": "RUN",
-     "reward": "1,000 Credz",
-     "s": "5936b43693",
-     "putusan": "ok"
-    },
-    {
-     "code": "SUPERCAT",
-     "reward": "Light Pistol",
-     "s": "4f992286b1",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "Light Pistol",
-      "resmi": []
-     }
-    }
-   ],
-   "titip": [
-    {
-     "code": "NEWYEAR",
-     "reward": "6,000 Credz",
-     "sejak": "2027-01-01T22:13:33.375Z",
-     "resmi": true,
-     "date": "2027-01-01T22:13:33.375Z"
-    }
-   ]
-  },
-  "roblox:steal-a-sanrio-egg": {
-   "nama": "Steal A Sanrio Egg",
-   "slug": "steal-a-sanrio-egg",
-   "pemain": 3435,
-   "jenis": "baru",
-   "sejak": "2027-01-02T00:20:27.658Z",
-   "kode": [
-    {
-     "code": "12MILLIONVISITS",
-     "reward": null,
-     "baru": true,
-     "resmi": true,
-     "s": "75e57c14ba",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "deskripsi game di Roblox",
-        "teks": "…ur base before you get caught!\n🐣 Hatch them into pets that make you money\n🏃 Train on your treadmill to get faster and unlock new areas\n💎 Bigger and rarer eggs are harder to get away with\n🏏 Hit other players with your bat to steal their egg\n\n-CODES-\nSANRIO\n12MILLIONVISITS\nHAPPYNEWYEAR\nNEWAREAS\nJARADISDAGOAT\n\n👍 Like the game for more updates!\n\nFan made game. All characters belong to their respective owners."
-       }
-      ]
-     }
-    },
-    {
-     "code": "HAPPYNEWYEAR",
-     "reward": null,
-     "baru": true,
-     "resmi": true,
-     "s": "81b2134dcf",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "deskripsi game di Roblox",
-        "teks": "…ou get caught!\n🐣 Hatch them into pets that make you money\n🏃 Train on your treadmill to get faster and unlock new areas\n💎 Bigger and rarer eggs are harder to get away with\n🏏 Hit other players with your bat to steal their egg\n\n-CODES-\nSANRIO\n12MILLIONVISITS\nHAPPYNEWYEAR\nNEWAREAS\nJARADISDAGOAT\n\n👍 Like the game for more updates!\n\nFan made game. All characters belong to their respective owners."
-       }
-      ]
-     }
-    },
-    {
-     "code": "NEWAREAS",
-     "reward": null,
-     "baru": true,
-     "resmi": true,
-     "s": "535eb83e58",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "deskripsi game di Roblox",
-        "teks": "…!\n🐣 Hatch them into pets that make you money\n🏃 Train on your treadmill to get faster and unlock new areas\n💎 Bigger and rarer eggs are harder to get away with\n🏏 Hit other players with your bat to steal their egg\n\n-CODES-\nSANRIO\n12MILLIONVISITS\nHAPPYNEWYEAR\nNEWAREAS\nJARADISDAGOAT\n\n👍 Like the game for more updates!\n\nFan made game. All characters belong to their respective owners."
-       }
-      ]
-     }
-    },
-    {
-     "code": "JARADISDAGOAT",
-     "reward": null,
-     "baru": true,
-     "resmi": true,
-     "s": "0c3eb39425",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "deskripsi game di Roblox",
-        "teks": "…h them into pets that make you money\n🏃 Train on your treadmill to get faster and unlock new areas\n💎 Bigger and rarer eggs are harder to get away with\n🏏 Hit other players with your bat to steal their egg\n\n-CODES-\nSANRIO\n12MILLIONVISITS\nHAPPYNEWYEAR\nNEWAREAS\nJARADISDAGOAT\n\n👍 Like the game for more updates!\n\nFan made game. All characters belong to their respective owners."
-       }
-      ]
-     }
-    },
-    {
-     "code": "SANRIO",
-     "reward": "500 Speed",
-     "resmi": true,
-     "s": "14a0c1c32e",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "500 Speed",
-      "resmi": [
-       {
-        "asal": "deskripsi game di Roblox",
-        "teks": "…k to your base before you get caught!\n🐣 Hatch them into pets that make you money\n🏃 Train on your treadmill to get faster and unlock new areas\n💎 Bigger and rarer eggs are harder to get away with\n🏏 Hit other players with your bat to steal their egg\n\n-CODES-\nSANRIO\n12MILLIONVISITS\nHAPPYNEWYEAR\nNEWAREAS\nJARADISDAGOAT\n\n👍 Like the game for more updates!\n\nFan made game. All characters belong to their respective owners."
-       }
-      ]
-     }
-    }
-   ],
-   "titip": [
-    {
-     "code": "12MILLIONVISITS",
-     "reward": "",
-     "firstSeenAt": "2027-01-02T00:02:14.081Z",
-     "resmi": true,
-     "date": "2027-01-02T00:02:14.081Z"
-    },
-    {
-     "code": "HAPPYNEWYEAR",
-     "reward": "",
-     "firstSeenAt": "2027-01-02T00:02:14.081Z",
-     "resmi": true,
-     "date": "2027-01-02T00:02:14.081Z"
-    },
-    {
-     "code": "NEWAREAS",
-     "reward": "",
-     "firstSeenAt": "2027-01-02T00:02:14.081Z",
-     "resmi": true,
-     "date": "2027-01-02T00:02:14.081Z"
-    },
-    {
-     "code": "JARADISDAGOAT",
-     "reward": "",
-     "firstSeenAt": "2027-01-02T00:02:14.081Z",
-     "resmi": true,
-     "date": "2027-01-02T00:02:14.081Z"
-    }
-   ]
-  },
   "roblox:hunty-zombies": {
    "nama": "Hunty Zombies",
    "slug": "hunty-zombies",
@@ -1417,26 +1327,14 @@
      "reward": "500 Christmas Token + 50 of each spin (lucky ones) + 250 traits",
      "baru": true,
      "s": "dd6baa1473",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg"
-      ],
-      "hadiahSumber": "500 Christmas Token + 50 of each spin (lucky ones) + 250 traits",
-      "resmi": []
-     }
+     "putusan": "ok"
     },
     {
      "code": "HappyNewYear!",
      "reward": "500 of each spin (lucky ones) + 250 traits",
      "baru": true,
      "s": "6ec86cd316",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg"
-      ],
-      "hadiahSumber": "500 of each spin (lucky ones) + 250 traits",
-      "resmi": []
-     }
+     "putusan": "ok"
     },
     {
      "code": "NewRates!",
@@ -1523,6 +1421,32 @@
      "verified": false,
      "firstSeenAt": "2027-01-02T00:02:14.081Z",
      "fetchedAt": "2027-01-02T00:02:14.081Z"
+    }
+   ]
+  },
+  "roblox:tukang-parkir-simulator": {
+   "nama": "Tukang Parkir Simulator",
+   "slug": "tukang-parkir-simulator",
+   "pemain": 485,
+   "jenis": "baru",
+   "sejak": "2027-01-01T17:28:43.176Z",
+   "kode": [
+    {
+     "code": "2099",
+     "reward": null,
+     "baru": true,
+     "resmi": true,
+     "s": "4258bc9aed",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "code": "2099",
+     "reward": "",
+     "firstSeenAt": "2027-01-01T17:23:13.031Z",
+     "resmi": true,
+     "date": "2027-01-01T17:23:13.031Z"
     }
    ]
   }

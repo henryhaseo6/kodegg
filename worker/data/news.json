@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T00:02:13.060Z",
+  "updatedAt": "2027-01-02T01:01:37.563Z",
   "counts": {
     "active": 102,
     "archived": 200
@@ -70,22 +70,6 @@
       "publishedAt": "2027-01-01T04:10:07.000Z"
     },
     {
-      "game": "zzz",
-      "gameName": "Zenless Zone Zero",
-      "title": {
-        "en": "Fresh Start 丨 Manifesting New Wishes",
-        "id": "Dimulai dari Awal | Mewujudkan Harapan Baru"
-      },
-      "excerpt": {
-        "en": "\"If I remember correctly... everyone's performance review should be completed by now, right?\" \"It's the first day of the new year, Eldreda! Even if it's not for work, we can still ",
-        "id": "\"Seingatku... evaluasi kinerja semua orang harusnya sudah selesai, kan?\" \"Ini hari pertama tahun baru, Eldreda. Bahkan kalau bukan untuk urusan kerja, kita tetap bisa mengadakan pe"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/31/0/d1a96f00506fb418bb738111d5d0be28_4209278649419130857.jpeg",
-      "url": "https://www.hoyolab.com/article/48012680",
-      "source": "HoYoLAB",
-      "publishedAt": "2027-01-01T04:00:06.000Z"
-    },
-    {
       "game": "gi",
       "gameName": "Genshin Impact",
       "title": {
@@ -98,6 +82,22 @@
       },
       "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/31/0/eefe1bdac81b2fe7af23b68784d70a17_4988357644645208866.jpeg",
       "url": "https://www.hoyolab.com/article/48012679",
+      "source": "HoYoLAB",
+      "publishedAt": "2027-01-01T04:00:06.000Z"
+    },
+    {
+      "game": "zzz",
+      "gameName": "Zenless Zone Zero",
+      "title": {
+        "en": "Fresh Start 丨 Manifesting New Wishes",
+        "id": "Dimulai dari Awal | Mewujudkan Harapan Baru"
+      },
+      "excerpt": {
+        "en": "\"If I remember correctly... everyone's performance review should be completed by now, right?\" \"It's the first day of the new year, Eldreda! Even if it's not for work, we can still ",
+        "id": "\"Seingatku... evaluasi kinerja semua orang harusnya sudah selesai, kan?\" \"Ini hari pertama tahun baru, Eldreda. Bahkan kalau bukan untuk urusan kerja, kita tetap bisa mengadakan pe"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/31/0/d1a96f00506fb418bb738111d5d0be28_4209278649419130857.jpeg",
+      "url": "https://www.hoyolab.com/article/48012680",
       "source": "HoYoLAB",
       "publishedAt": "2027-01-01T04:00:06.000Z"
     },
@@ -518,22 +518,6 @@
       "publishedAt": "2026-12-29T04:05:08.000Z"
     },
     {
-      "game": "hsr",
-      "gameName": "Honkai: Star Rail",
-      "title": {
-        "en": "Pom-Pom Gallery: Phone Wallpapers",
-        "id": "Galeri Pom-Pom | Wallpaper Ponsel"
-      },
-      "excerpt": {
-        "en": "After such a long adventure, maybe you've felt the urge to stop and look back. In the projections of time, what wonderful moments did you once share with them...",
-        "id": "Setelah melalui petualangan yang begitu panjang, mungkin sesekali kamu juga ingin berhenti sejenak dan menoleh ke belakang. Dalam bayang-bayang waktu, momen-momen indah apa yang pe"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/28/eec263684f938e3922b5544f2fca5437_4116608337556180415.jpg",
-      "url": "https://www.hoyolab.com/article/47979386",
-      "source": "HoYoLAB",
-      "publishedAt": "2026-12-29T04:00:07.000Z"
-    },
-    {
       "game": "gi",
       "gameName": "Genshin Impact",
       "title": {
@@ -546,6 +530,22 @@
       },
       "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/25/8ade88efb017b5cdf1ed4ec78af4aba7_5416471410696703039.jpg",
       "url": "https://www.hoyolab.com/article/47979385",
+      "source": "HoYoLAB",
+      "publishedAt": "2026-12-29T04:00:07.000Z"
+    },
+    {
+      "game": "hsr",
+      "gameName": "Honkai: Star Rail",
+      "title": {
+        "en": "Pom-Pom Gallery: Phone Wallpapers",
+        "id": "Galeri Pom-Pom | Wallpaper Ponsel"
+      },
+      "excerpt": {
+        "en": "After such a long adventure, maybe you've felt the urge to stop and look back. In the projections of time, what wonderful moments did you once share with them...",
+        "id": "Setelah melalui petualangan yang begitu panjang, mungkin sesekali kamu juga ingin berhenti sejenak dan menoleh ke belakang. Dalam bayang-bayang waktu, momen-momen indah apa yang pe"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/28/eec263684f938e3922b5544f2fca5437_4116608337556180415.jpg",
+      "url": "https://www.hoyolab.com/article/47979386",
       "source": "HoYoLAB",
       "publishedAt": "2026-12-29T04:00:07.000Z"
     },
