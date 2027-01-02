@@ -1,12 +1,15 @@
 // Catatan KodeGG untuk Skibidi Tower Defense (Roblox, grup SuperSkibidi Games 33397850). Bahan: #announcements, #sub-news, dan #update-log
 // Discord resminya (8 Mar 2024 sampai 25 Des 2026, diekspor pemilik situs 25 Des 2026; kodenya di worker/src/pengumuman-manual.mjs), serta
-// deskripsi, badge, dan event resminya di Roblox (API publik, 25 Des 2026). #codes belum diekspor.
+// deskripsi, badge, dan event resminya di Roblox (API publik, 25 Des 2026). #codes belum diekspor. Halaman topiknya di skibidi-td-topik.mjs dan
+// skibidi-td-topik-2.mjs dan -3.mjs, dari #general-chat 30 Des 2026 sampai 2 Jan 2027, layar di dalam game yang dikirim pemain di sana, dan wiki pemain.
 //
-// Gamenya berhenti di-update dari Januari sampai 20 Des 2026, jadi angka lama di panduan diberi tanggalnya. Syarat 5 kemenangan dari Den
-// (developer cuma menulis "a certain amount of wins", 2 Mar 2025). Kode "superbased" cuma ada di Story Instagram denisbased, yang
-// ditautkan developer di #sub-news; tulisannya dilihat pemilik situs 25 Des 2026.
+// Gamenya berhenti di-update dari Januari sampai 20 Des 2026, jadi angka lama di panduan diberi tanggalnya. Syarat 5 kemenangan untuk kode
+// resmi sejak catatan HERBERT'S VISION 0.2 (1 Jan 2027). Keempat kode di catatan itu masuk lewat bot, bukan pengumuman-manual.mjs. Kode "superbased"
+// cuma ada di Story Instagram denisbased, yang ditautkan developer di #sub-news; tulisannya dilihat pemilik situs 25 Des 2026. Tabel
+// penyeimbangan dari Update Log di dalam game (1 Jan 2027, screenshot pemain); bagian paling atasnya bisa jadi tidak lengkap.
 // Sengaja TIDAK ditulis: harga dan diskon Robux, lowongan dan nama staf, daftar pemain yang di-ban, situs value list pihak ketiga, giveaway.
 // Tak ada yang diuji di dalam game.
+import { topik, g } from "./skibidi-td-topik.mjs";
 const t = (id, en) => ({ id, en });
 const gambar = (nama, id, en) => ({ src: `/assets/catatan/skibidi-tower-defense/${nama}.webp`, lebar: 768, tinggi: 432, id, en });
 
@@ -30,22 +33,46 @@ const UNIT = [
   ...["Dragon Titan Drillman", "Rockstar Titan Speakerman", "Commander Cameraman", "FutureClockman"].map((u) => [u, "Update Juli 2024", "July 2024 update"]),
 ];
 
+// Penyeimbangan 1 Januari 2027: [unit, arah, perubahan]. Angka verbatim dari Update Log di dalam game; kolom ketiga sudah termasuk HERBERT'S VISION 0.2 (21:03 UTC).
+const IKON = (nama) => `/assets/catatan/skibidi-tower-defense/ikon/${nama.toLowerCase().replace(/[^a-z0-9]+/g, "-")}.webp`;
+const PATCH = [
+  ["Counter Titan", "Buff", "Damage 5,000 > 8,334"], ["Dominus Drillman", "Buff", "Damage 12,500 > 16,600"], ["Titan Computer Woman", "Buff", "Damage 50,000 > 65,000"],
+  ["Darkheart Clockwoman", "Buff", "Damage 14,000 > 16,667"], ["Doomsday Nukeman", "Buff", "Range 55 > 60"], ["Titan Clockwoman", "Buff", "Limit 1 > 2"], ["Titan Pencilwoman", "Buff", "Limit 1 > 2"],
+  ["Watchman of Doom", "Buff", "Damage 490,000 > 500,000"], ["Cloner", "Buff", "Limit 4 > 5"], ["Headless Cameraman", "Buff", "Damage 40,000 > 48,000, range 60 > 65"],
+  ["Upgraded Titan Cameraman", "Buff", "Damage 7,000 > 10,000"], ["Ultimate Titan TV Man", "Buff", "Damage 15,000 > 27,000"], ["Golden Chief Drillman", "Buff", "Cooldown 240s > 140s, limit 1 > 2"],
+  ["Chief Drillman", "Buff", "Cooldown 240s > 150s, limit 1 > 2"], ["Hammer Pencilman", "Buff", "Splash None > 6"], ["Speaker Large TV Man", "Buff", "Damage 500 > 700, range 32 > 36"],
+  ["Large TV Man", "Buff", "Damage 800 > 1,125, range 28 > 32"], ["Acid Gunner", "Buff", "Damage 400 > 600, lvl 1 dmg 50 > 375"],
+  ["Upgraded Cinema Titan", "0.2", "Range 50 > 60. In 0.2: total cost 23,875 > 19,100, hypnosis 1.5x > 1.75x"],
+  ["Astro Prototype Titan Speakerman", "0.2", "Range 60 > 62, lvl 4 dmg 216,000 > 144,000. In 0.2: 100k > 130k DPS"],
+  ["Astro Upgraded Titan Cameraman", "0.2", "Total cost 74,850 > 80,300. In 0.2: 75k > 100k DPS"],
+  ["Frozen Cameraman", "0.2", "Damage 5,000 > 2,500, total cost 26,000 > 36,500. In 0.2: total cost 36,500 > 30,000"],
+  ["Reindeer Speakerman", "0.2", "In 0.2: damage boost is back"],
+  ["Speaker Carrier 2.0", "Adjusted", "Damage 60,000 > 72,000, total cost 16,570 > 89,920"], ["King Scientist Clockman", "Adjusted", "Total cost 122,700 > 110,000, limit 4 > 3"],
+  ["2025 Firework Master Cameraman", "Nerf", "Cooldown 1.33s > 2s, total cost 8,100 > 9,700"], ["Chief Scientist Cameraman", "Nerf", "Total cost 32,250 > 63,750"],
+  ["Samurai Cameraman", "Nerf", "Total cost 32,750 > 34,000"], ["Camera Mech", "Nerf", "Lvl 1 range 45 > 32"], ["Icethrower", "Nerf", "Freeze 15s > 30s (cooldown between freezes)"],
+  ["Pablo", "Nerf", "Limit None > 8"], ["R1CH Pablo", "Nerf", "Limit 5 > 4"], ["Astro Large TV Man", "Nerf", "Limit None > 8"],
+];
+const ubahId = (x) => x.replace(/In 0\.2/g, "Di 0.2").replace("cooldown between freezes", "jeda antar pembekuan").replace(/damage boost is back/, "bonus damage kembali").replace(/(\d),(\d)/g, "$1.$2").replace(/1\.33s/, "1,33s").replace(/1\.5x/, "1,5x").replace(/1\.75x/, "1,75x");
+
 export default {
   halaman: {
-    topik: t("Unit, Mode & Map", "Units, Modes & Maps"),
+    topik: t("Event, Unit, Trait & Doomsday", "Event, Units & Traits"),
     update: t(
-      "Update Skibidi Tower Defense terbaru: Christmas Update, comeback Doomsday, penyeimbangan unit, dan riwayat sejak 2024.",
-      "The latest Skibidi Tower Defense updates: Christmas, the Doomsday comeback, unit balancing and the history since 2024.",
+      "Update Skibidi Tower Defense terbaru: Tahun Baru, HERBERT'S VISION 0.2, perubahan unit, dan jadwal Clockwork 2.",
+      "The latest Skibidi Tower Defense updates: New Year, HERBERT'S VISION 0.2, unit changes and the Clockwork 2 date.",
     ),
     panduan: t(
-      "Panduan Skibidi Tower Defense: kemampuan unit, mode Nightmare, map, critical, Executioner, dan aturan unit dupe.",
-      "Skibidi Tower Defense guide: unit abilities, Nightmare mode, maps, critical hits, Executioner and the duped unit rules.",
+      "Panduan Skibidi Tower Defense: event Tahun Baru, unit terbaik sesudah patch, trait, resep Watchman of Doom, dan trading.",
+      "Skibidi Tower Defense guide: the New Year event, best units after the patch, traits, Watchman of Doom and safe trading.",
     ),
   },
   gambarMilik: "SuperSkibidi Games",
-  gambarAsal: t("dari halaman, event, dan Discord resminya", "comes from its official page, events and Discord"),
-  diperbarui: "2026-12-31T07:51:00Z",
+  gambarAsal: t("dari halaman, event, dan Discord resminya, serta screenshot pemain di Discord itu", "comes from its official page, events and Discord, plus player screenshots posted there"),
+  diperbarui: "2027-01-02T10:10:00Z",
   revisi: [
+    { waktu: "2027-01-02T10:10:00Z", di: ["panduan", "update"],
+      id: "Enam halaman baru: event Tahun Baru, pemula, unit, trait, Watchman of Doom, dan trading. Ditambah tabel perubahan unit 1 Januari. Diperbaiki: kode butuh 5 kemenangan, dan King Scientist Clockman maksimal 3.",
+      en: "Six new pages: the New Year event, beginner, units, traits, Watchman of Doom and trading. Also a table of the 1 January unit changes. Corrected: codes need 5 wins, and King Scientist Clockman is limited to 3." },
     { waktu: "2026-12-29T15:23:00Z", di: ["panduan"], id: "Ditambah: rencana penyeimbangan ulang unit dan tingkat kesulitan sesudah update Tahun Baru.", en: "Added: the plan to rebalance units and difficulties after the New Year's update." },
   ],
   ringkas: t(
@@ -54,9 +81,9 @@ export default {
   ),
   mendatang: [
     {
-      sampai: "2027-01-01T18:00:28Z",
-      id: ["Update Tahun Baru, 2 Januari pukul 01.00 WIB", "Jadwal ini dari event resmi di Roblox, yang digeser satu hari pada 30 Desember. Event itu menyebut unit baru dan isi lainnya."],
-      en: ["New Year's update, 1 January at 18:00 UTC", "This comes from the official Roblox event, which was moved back by one day on 30 December. It promises new units and more."],
+      sampai: "2027-01-16T19:31:30Z",
+      id: ["Clockwork 2, 17 Januari pukul 02.31 WIB", "Developer menyebutnya update terbesar dalam sejarah game ini: PvP, banyak unit baru, perombakan unit besar, dan mode baru. Daftar di Upgraded Titan Clockman di lobby. Jadwalnya dari event resmi di Roblox."],
+      en: ["Clockwork 2, 16 January at 19:31 UTC", "The developer calls it the biggest update in the game's history: PvP, many new units, big unit reworks and new game modes. Sign up at Upgraded Titan Clockman in the lobby. The date comes from the official Roblox event."],
     },
   ],
   ejaan: [
@@ -64,10 +91,17 @@ export default {
     { kode: "CHRISTMAS2026", id: "pakai tahun 2026, bukan CHRISTMAS saja", en: "it ends in 2026, not just CHRISTMAS" },
   ],
   ditolak: t(
-    "Cek jumlah kemenanganmu dulu, karena kode baru bisa ditukar setelah kamu menang beberapa kali. Kode dari Desember 2025 seperti SORRY juga bisa saja sudah mati.",
-    "Check your win count first, because codes only work after you have won a few matches. Codes from December 2025, such as SORRY, may also be dead by now.",
+    "Cek jumlah kemenanganmu dulu. Kamu butuh 5 kemenangan sebelum bisa menukar kode, menurut catatan resmi 1 Januari 2027. Kode dari Desember 2025 seperti SORRY juga bisa saja sudah mati.",
+    "Check your win count first. You need 5 wins to redeem codes, according to the official notes of 1 January 2027. Codes from December 2025, such as SORRY, may also be dead by now.",
   ),
   tabel: [
+    {
+      judul: t("Perubahan unit sejak 1 Januari 2027", "Unit changes since 1 January 2027"),
+      ket: t("Dari Update Log di dalam game dan catatan HERBERT'S VISION 0.2. Beberapa batas pasang baru tidak ada di log, misalnya Samurai Cameraman yang sekarang maksimal 3.", "From the in-game Update Log and the HERBERT'S VISION 0.2 notes. Some new placement limits are not in the log, such as Samurai Cameraman, who is now limited to 3."),
+      kolom: { id: ["Unit", "Perubahan", "Jenis"], en: ["Unit", "Change", "Type"] },
+      ikon: { url: IKON, kolom: [0] },
+      data: { id: PATCH.map(([u, j, x]) => [u, ubahId(x), j === "0.2" ? "Diubah lagi di 0.2" : j === "Adjusted" ? "Disesuaikan" : j]), en: PATCH.map(([u, j, x]) => [u, x, j === "0.2" ? "Changed again in 0.2" : j]) },
+    },
     {
       judul: t("Daftar unit dan asalnya", "Units and where they came from"),
       ket: t("Dari pengumuman resmi Juli 2024 sampai Januari 2025, bukan semua unit di game ini. Crate dan event lama belum tentu masih dibuka.", "From the official announcements, July 2024 to January 2025. This is not every unit in the game, and old crates and events may no longer be open."),
@@ -95,12 +129,32 @@ export default {
       },
     },
   ],
+  // Halaman topik di /panduan/<slug>/ (skibidi-td-topik.mjs).
+  kelas: {
+    topik: true,
+    judul: t("Panduan per topik", "Guides by topic"),
+    ket: t("Halaman yang lebih rinci, dengan gambar dari dalam game.", "More detailed pages, with pictures from the game."),
+  },
   angka: [
+    ...topik,
+    // Tanggal akhirnya tidak diumumkan; hitung mundur di dalam game habis sekitar 7 Jan 2027. Isi `selesai` begitu event-nya ditutup.
+    {
+      judul: t("Yang bisa diambil dari event Natal", "What to get from the Christmas event"),
+      ket: t("Dari pengumuman resmi, layar di dalam game, dan jawaban pemain sampai 2 Januari 2027.", "From the official posts, in-game screens and player answers up to 2 January 2027."),
+      baris: [
+        { nama: t("Sampai kapan?", "Until when?"), id: "Hitung mundur di jendela event-nya habis sekitar 7 Januari. Developer belum menyebut tanggalnya sendiri. Habiskan Snowflakes sebelum hari itu.", en: "The countdown in the event window runs out around 7 January. The developer has not named a date. Spend your Snowflakes before that day." },
+        { nama: "Candy TriTitan", id: "Sekarang butuh 75K Snowflakes, naik dari 25K, dan turun dari Cosmic menjadi Godly. Tetap unit yang kuat: DPS 7.800 sampai 100K, range 40 sampai 75, dan tiga perisai tiap wave yang masing-masing menahan satu stun.", en: "He now takes 75K Snowflakes, up from 25K, and went from Cosmic to Godly. Still a strong unit: 7,800 to 100K DPS, range 40 to 75, and three shields every wave that each block one stun.", foto: [g("candy-stats", "Tooltip Candy TriTitan sesudah 1 Januari", "Candy TriTitan's tooltip since 1 January")] },
+        { nama: "Snowflakes", id: "Menangkan Endurance. Di Brutal beberapa pemain mendapat 1.000 tiap menang. Sejak 1 Januari Doomsday tidak lagi memberi Snowflakes, kata beberapa pemain.", en: "Win Endurance. On Brutal several players got 1,000 per win. Since 1 January Doomsday no longer pays Snowflakes, several players say." },
+        { nama: t("Christmas Crate lama atau baru?", "The old or the new Christmas Crate?"), id: "Lihat dulu isi keduanya, lalu buka crate yang memuat unit yang memang kamu cari. Jangan berharap unit terlangka cepat keluar: Santa Titan TV Man tertulis 0,062%, dan seorang pemain memakai 110 ribu Snowflakes tanpa mendapat satu Cosmic pun.", en: "Look at the contents of both, then open the one with the unit you really want. Don't count on the rarest units: Santa Titan TV Man is listed at 0.062%, and one player spent 110 thousand Snowflakes without getting a single Cosmic." },
+        { nama: "Mrs. Claus Clockwoman", id: "Unit farm dari Christmas pass. Naikkan pass-nya lewat quest di dalamnya, misalnya main satu kali bersama teman untuk 250 XP.", en: "A farm unit from the Christmas pass. Level the pass with the quests inside it, for example one game with friends for 250 XP.", foto: [g("quest", "Quest Natal: main satu kali bersama teman memberi 250 XP", "A Christmas quest: one game with friends pays 250 XP")] },
+        { nama: "Mr. Claus Clockman", id: "Hadiah hari ke-12 di advent calendar, menurut seorang pemain pada 31 Desember. Sesudah update 1 Januari seorang pemain lain tidak menemukan kalendernya lagi, jadi jangan mengandalkannya.", en: "The day 12 reward of the advent calendar, according to a player on 31 December. After the 1 January update another player could not find the calendar any more, so don't count on it." },
+      ],
+    },
     {
       judul: t("Kemampuan unit penting", "What key units do"),
       ket: t("Dari catatan update resmi, September 2024 sampai Juni 2025. Angkanya bisa sudah berubah sejak game ini kembali.", "From the official update notes, September 2024 to June 2025. Numbers may have changed since the game came back."),
       baris: [
-        { nama: "G-Toilet", id: "Menembak beberapa musuh sekaligus, 100k DPS ke 4 musuh. Ability Focus Switch mengubahnya jadi 200k DPS ke satu target. Musuh astro menerima 50% damage tambahan.", en: "Shoots several enemies at once, 100k DPS to 4 enemies. The Focus Switch ability turns that into 200k DPS on a single target. Astro enemies take 50% more damage." },
+        { nama: "G-Toilet", kelas: "units", id: "Menembak beberapa musuh sekaligus, 100k DPS ke 4 musuh. Ability Focus Switch mengubahnya jadi 200k DPS ke satu target. Musuh astro menerima 50% damage tambahan.", en: "Shoots several enemies at once, 100k DPS to 4 enemies. The Focus Switch ability turns that into 200k DPS on a single target. Astro enemies take 50% more damage." },
         { nama: "Speaker Strider 2.0", id: "Serangan jarak jauh dengan splash. Kalau dikepung terlalu banyak musuh, ability penahannya aktif sendiri.", en: "Long range attacks with splash. Its crowd control ability triggers by itself when too many enemies surround it." },
         { nama: "Larry", id: "Damage langsung yang sangat tinggi untuk harganya, tanpa splash. Bentuk astro-nya terbang mengitari map.", en: "Very high direct damage for its cost, without splash. Its astro form flies around the map." },
         { nama: "Upgraded Titan Cloverman", id: "Memberi berbagai efek ke musuh, dengan peluang kecil menghasilkan 100x damage.", en: "Hits enemies with a variety of effects, with a small chance of 100x damage." },
@@ -116,20 +170,20 @@ export default {
     },
     {
       judul: t("King Scientist Clockman setelah dirombak", "King Scientist Clockman after its rework"),
-      ket: t("Dari catatan penyeimbangan resmi 21 Desember 2026.", "From the official balance notes of 21 December 2026."),
+      ket: t("Dari catatan penyeimbangan resmi 21 Desember 2026 dan Update Log 1 Januari 2027.", "From the official balance notes of 21 December 2026 and the Update Log of 1 January 2027."),
       baris: [
-        { nama: t("Batas pasang", "Placement limit"), id: "4 unit. Sebelumnya tanpa batas.", en: "4 units. It used to be unlimited." },
+        { nama: t("Batas pasang", "Placement limit"), id: "3 unit sejak 1 Januari 2027. Pada 21 Desember masih 4, dan sebelumnya tanpa batas.", en: "3 units since 1 January 2027. It was 4 on 21 December, and unlimited before that." },
         { nama: "Ability", id: "Memberi 5% dari total uang yang dipakai untuk tower teman dalam jangkauannya, termasuk upgrade, sampai $50K sekali pakai.", en: "Gives 5% of the total spent on allied towers in range, upgrades included, up to $50K per use." },
         { nama: t("Passive damage", "Damage passive"), id: "Naik dari 10% menjadi 15%.", en: "Raised from 10% to 15%." },
-        { nama: t("Unit lain yang naik", "Other buffed units"), id: "Astro Upgraded Titan Speakerman, Astro Duchess, dan Watchman of Doom mendapat sedikit tambahan DPS.", en: "Astro Upgraded Titan Speakerman, Astro Duchess and Watchman of Doom got a slight DPS buff." },
+        { nama: t("Total biaya", "Total cost"), id: "Turun dari 122.700 menjadi 110.000 pada 1 Januari 2027.", en: "Lowered from 122,700 to 110,000 on 1 January 2027." },
       ],
     },
     {
       judul: t("Tag OG, unit dupe, dan aman saat trade", "OG tags, duped units and safe trading"),
       ket: t("Dari pengumuman resmi Februari 2025 sampai Desember 2026.", "From the official announcements, February 2025 to December 2026."),
       baris: [
-        { nama: t("Tag OG", "OG tag"), id: "Dipasang ke unit Christmas Crate lama yang didapat sebelum Christmas Update 2026, dan ke Glacier Titan TV Man lama sebelum patch 25 Desember.", en: "Given to old Christmas Crate units acquired before the 2026 Christmas Update, and to old Glacier Titan TV Man units from before the 25 December patch." },
-        { nama: t("Unit dupe", "Duped units"), id: "Tetap bisa dipakai bermain, tapi terkunci dan tidak bisa di-trade.", en: "You can still play with them, but they are locked and can't be traded." },
+        { nama: t("Tag OG", "OG tag"), kelas: "trading", id: "Dipasang ke unit Christmas Crate lama yang didapat sebelum Christmas Update 2026, dan ke Glacier Titan TV Man lama sebelum patch 25 Desember.", en: "Given to old Christmas Crate units acquired before the 2026 Christmas Update, and to old Glacier Titan TV Man units from before the 25 December patch." },
+        { nama: t("Unit dupe", "Duped units"), kelas: "trading", id: "Tetap bisa dipakai bermain, tapi terkunci dan tidak bisa di-trade.", en: "You can still play with them, but they are locked and can't be traded." },
         { nama: t("ID unit", "Unit IDs"), id: "Muncul di bagian bawah tooltip tiap unit sejak 22 Desember 2026.", en: "Shown at the bottom of each unit's tooltip since 22 December 2026." },
         { nama: "King Clockman", id: "Pada Januari 2026 developer meminta pemain tidak men-trade unit ini, karena hampir semua yang beredar adalah dupe.", en: "In January 2026 the developer asked players not to trade this unit, because almost all of the ones going around were duped." },
       ],
@@ -140,9 +194,9 @@ export default {
       baris: [
         { nama: "Nightmare", id: "60 wave dengan musuh baru dan boss Astro Duchess.", en: "60 waves with new enemies and the Astro Duchess boss." },
         { nama: "Insane", id: "Necromancer Toilet muncul di wave 50.", en: "The Necromancer Toilet appears on wave 50." },
-        { nama: "Endless", id: "Punya perk sendiri dan bisa dimainkan di semua map. Samurai Cameraman didapat sebagai drop dari sini.", en: "Has its own perks and works on every map. Samurai Cameraman is a drop from this mode." },
-        { nama: "Challenges", id: "2 tantangan baru tiap hari dengan aturan khusus. Hadiahnya Prisms untuk membuka Prism Crate.", en: "2 new challenges every day with custom rules. They pay Prisms, which open the Prism Crate." },
-        { nama: "Astro Shield", id: "Perisai musuh yang cuma berkurang 1 per pukulan, jadi unit dengan serangan cepat lebih berguna daripada satu pukulan besar.", en: "An enemy shield that only takes 1 damage per hit, so fast attackers do more than one big hit." },
+        { nama: "Endless", kelas: "beginner", id: "Bisa dimainkan di semua map. Samurai Cameraman didapat dari sini dengan peluang kecil tiap 10 wave, kata seorang anggota staf pada 2 Januari. Beberapa pemain meragukannya.", en: "Works on every map. Samurai Cameraman has a small chance to drop here every 10 waves, a staff member said on 2 January. Several players doubt it." },
+        { nama: "Challenges", id: "Sedang tidak bisa dimainkan: mode ini belum dirombak, kata seorang anggota staf pada 1 Januari. Karena itu Prism Crate juga belum bisa dibuka. Dulu ada 2 tantangan baru tiap hari dengan hadiah Prisms.", en: "Not playable right now: the mode has not been reworked yet, a staff member said on 1 January. That is why the Prism Crate can't be opened either. There used to be 2 new challenges every day that paid Prisms." },
+        { nama: "Astro Shield", kelas: "traits", id: "Perisai musuh yang cuma berkurang 1 per pukulan, jadi unit dengan serangan cepat lebih berguna daripada satu pukulan besar.", en: "An enemy shield that only takes 1 damage per hit, so fast attackers do more than one big hit." },
       ],
     },
     {
@@ -165,6 +219,16 @@ export default {
       ],
     },
   ],
+  panduan: {
+    judul: t("Wiki pemain", "Player wikis"),
+    ket: t("Peluang dan efek sebagian besar trait di halaman trait berasal dari wiki Fandom, yang tabelnya bertanggal April 2025. Misi Doomsday dan sebagian cara melawan boss-nya dari dua wiki lain. Semuanya tidak resmi.", "The odds and effects of most traits on the traits page come from the Fandom wiki, whose table dates from April 2025. The Doomsday missions and parts of the boss fights come from the two other wikis. None of them is official."),
+    daftar: [
+      { nama: "Skibidi Tower Defense Wiki", url: "https://skibidi-tower-defense.fandom.com/wiki/Traits", oleh: "Skibidi Tower Defense Wiki", waktu: "2025-04", kelas: ["traits", "beginner"], id: "wiki pemain dengan tabel trait dan saran untuk Endless", en: "a player wiki with a trait table and tips for Endless" },
+      { nama: "Doomsday Questline", url: "https://skibiditowerdefenses.wiki/guides/doomsday-questline/", oleh: "skibiditowerdefenses.wiki", waktu: "2026-12", kelas: ["watchman-of-doom", "beginner"], id: "wiki fan dengan ketiga misi Doomsday", en: "a fan wiki with the three Doomsday missions" },
+      { nama: "Skibidi Tower Defense Bosses", url: "https://skibiditowerdefenses.wiki/guides/bosses/", oleh: "skibiditowerdefenses.wiki", waktu: "2026-12", kelas: ["watchman-of-doom"], id: "halaman boss di wiki yang sama, dengan HP dan mekanik boss Doomsday", en: "the boss page of the same wiki, with the HP and mechanics of the Doomsday bosses" },
+      { nama: "Endurance, Endless & Doomsday", url: "https://skibidi-tower-defense.wiki/guides/endurance-and-doomsday/", oleh: "skibidi-tower-defense.wiki", kelas: ["watchman-of-doom", "beginner"], id: "wiki fan dengan misi yang sama dan cara melawan boss wave 50 dan 64", en: "a fan wiki with the same missions and how to fight the bosses of waves 50 and 64" },
+    ],
+  },
   lain: [
     {
       soal: "kode",
@@ -177,12 +241,12 @@ export default {
       en: ["Old Snowflakes were reset", "When the Christmas Update came out on 24 December 2026, the developer wrote that Snowflakes had been reset because this is a new event. Snowflake codes from last Christmas may no longer pay out."],
     },
     {
-      id: ["Unit akan diseimbangkan ulang sesudah update Tahun Baru", "Pengumuman 29 Desember menyebut unit dan tingkat kesulitannya sekarang belum seimbang. Perombakannya kemungkinan bertahap, supaya masukan pemain bisa dipakai untuk tahap berikutnya. Untuk unit, yang diubah yang sudah ada, bukan unit baru. Tanggalnya belum disebut."],
-      en: ["Units will be rebalanced after the New Year's update", "The 29 December announcement says units and difficulties are currently unbalanced. The rework will likely come in phases, so that player feedback can shape the next ones. For units, it covers the existing ones, not new ones. No date was given."],
+      id: ["Penyeimbangan unit belum selesai", "Tahap pertama keluar pada 1 Januari, lalu sebagian ditarik kembali di hari yang sama lewat 0.2. Seorang anggota tim balancing menulis bahwa patch berikutnya mengubah lebih dari 40 unit, sebagian besar dinaikkan. Perombakan besarnya datang bersama Clockwork 2 pada 16 Januari. Jangan buru-buru membuang unit yang baru dilemahkan."],
+      en: ["Unit balancing is not finished", "The first phase came out on 1 January and was partly undone the same day in 0.2. A member of the balancing team wrote that the next patch changes more than 40 units, mostly buffs. The big rework comes with Clockwork 2 on 16 January. Don't rush to give away a unit that was just weakened."],
     },
     {
-      id: ["Event Doomsday masih berjalan", "Staf Discord-nya menulis pada 23 Desember bahwa Doomsday tidak berakhir saat event Natal mulai. Tanggal berakhirnya kemungkinan diumumkan lebih dulu."],
-      en: ["The Doomsday event is still running", "Discord staff wrote on 23 December that Doomsday would not end when the Christmas event started. Its end date will likely be announced beforehand."],
+      id: ["Doomsday masih dibuka, tapi ada hitung mundur", "Developer menulis pada 1 Januari bahwa Doomsday tidak berakhir di update Tahun Baru dan rinciannya menyusul di hari lain. Hitung mundur di jendela event-nya habis sekitar 3 Januari. Apa yang tersisa sesudah itu belum dijelaskan, jadi ambil hadiah pass dan pakai key-mu sekarang."],
+      en: ["Doomsday is still open, but there is a countdown", "The developer wrote on 1 January that Doomsday would not end with the New Year's update, with details to follow on another date. The countdown in the event window runs out around 3 January. What stays after that has not been explained, so claim your pass rewards and use your keys now."],
     },
   ],
   gambar: [],
@@ -192,6 +256,21 @@ export default {
     en: ["Summarised from the announcements on the", "official Skibidi Tower Defense Discord"],
   },
   update: [
+    { waktu: "2027-01-01T21:03:00Z", besar: true, kode: ["SORRYFORDELAY", "HAPPY2027", "SORRYFORTHENERFS", "CLOCKWORK2"],
+      id: ["HERBERT'S VISION 0.2", "Kurang dari tiga jam sesudah update Tahun Baru, developer mengembalikan sebagian kekuatan 5 unit dan memberi 4 kode."],
+      en: ["HERBERT'S VISION 0.2", "Less than three hours after the New Year's update, the developer gave 5 units part of their strength back and released 4 codes."],
+      rincian: {
+        id: ["Astro Prototype Titan Speakerman: 100k menjadi 130k DPS", "Astro Upgraded Titan Cameraman: 75k menjadi 100k DPS", "Reindeer Speakerman: bonus damage-nya kembali", "Upgraded Cinema Titan: total biaya $23.875 menjadi $19.100, hypnosis 1,5x menjadi 1,75x", "Frozen Cameraman: total biaya $36.500 menjadi $30.000", "Di pertandingan: auto ability, auto upgrade, upgrade all, damage tracker, pratinjau range buff, auto replay, dan restart", "Lobby: daftar Clockwork di Upgraded Titan Clockman, title Content Creator, dan halaman PATCHES di update log", "Kode: SORRYFORDELAY 2.000 Coins (sampai 2 Januari), HAPPY2027 500 Fireworks (8 Januari), SORRYFORTHENERFS 1.000 Fireworks (8 Januari), CLOCKWORK2 1.000 Gems (15 Januari). Butuh 5 kemenangan", "Perbaikan: jendela party, teleporter lobby, morph yang membuat pemain tersangkut, tabrakan di sekitar retakan gem, dan jatuh dari map"],
+        en: ["Astro Prototype Titan Speakerman: 100k to 130k DPS", "Astro Upgraded Titan Cameraman: 75k to 100k DPS", "Reindeer Speakerman: his damage boost is back", "Upgraded Cinema Titan: total cost $23,875 to $19,100, hypnosis 1.5x to 1.75x", "Frozen Cameraman: total cost $36,500 to $30,000", "In matches: auto ability, auto upgrade, upgrade all, damage tracker, buff range preview, auto replay and restart", "Lobby: Clockwork sign-up at Upgraded Titan Clockman, a Content Creator title and a PATCHES page in the update log", "Codes: SORRYFORDELAY 2,000 Coins (until 2 January), HAPPY2027 500 Fireworks (8 January), SORRYFORTHENERFS 1,000 Fireworks (8 January), CLOCKWORK2 1,000 Gems (15 January). You need 5 wins", "Fixes: the party window, lobby teleporters, morphs that got players stuck, collisions around the gem cracks and falling out of the map"],
+      } },
+    { waktu: "2027-01-01T18:17:00Z", besar: true, kode: [],
+      gambar: gambar("atas-new-year", "Gambar resmi update Tahun Baru: Firecracker Cameraman membawa petasan di antara toilet yang beterbangan", "Official New Year's update image: Firecracker Cameraman holding firecrackers among flying toilets"),
+      id: ["Update Tahun Baru", "Event Tahun Baru dengan Fireworks dan resep Firecracker Cameraman, ditambah penyeimbangan lebih dari 30 unit."],
+      en: ["New Year's update", "A New Year event with Fireworks and the Firecracker Cameraman recipe, plus balance changes for more than 30 units."],
+      rincian: {
+        id: ["Event Tahun Baru: sampai 8 Januari, dengan New Year Crate dan resep terbatas", "Unit baru: Starflare Titan Speakerman, Firework Chief Scientist Cameraman, Jubilee TV Woman, dan Firecracker Cameraman", "Diperkuat: 19 unit di Update Log, antara lain Ultimate Titan TV Man, Titan Computer Woman, dan Watchman of Doom", "Dilemahkan: antara lain Frozen Cameraman, 2025 Firework Master Cameraman, dan Chief Scientist Cameraman", "Astro Upgraded Titan Speakerman: namanya menjadi Astro Prototype Titan Speakerman, dari Cosmic ke Godly", "Doomsday: crate yang berisi unit dihapus, Material Crate tetap ada"],
+        en: ["New Year event: until 8 January, with the New Year Crate and a limited recipe", "New units: Starflare Titan Speakerman, Firework Chief Scientist Cameraman, Jubilee TV Woman and Firecracker Cameraman", "Buffed: 19 units in the Update Log, including Ultimate Titan TV Man, Titan Computer Woman and Watchman of Doom", "Nerfed: among others Frozen Cameraman, 2025 Firework Master Cameraman and Chief Scientist Cameraman", "Astro Upgraded Titan Speakerman: now called Astro Prototype Titan Speakerman, from Cosmic to Godly", "Doomsday: the crate with units in it is gone, the Material Crate stays"],
+      } },
     { waktu: "2026-12-25T05:52:00Z", besar: true, kode: ["superbased"],
       id: ["Patch Hari Natal", "Glacier Titan TV Man kembali, tampilan trait roll baru, dan kode Snowflakes di Instagram developer."],
       en: ["Christmas Day patch", "Glacier Titan TV Man returns, trait rolls get a new look, and a Snowflakes code goes up on the developer's Instagram."],
