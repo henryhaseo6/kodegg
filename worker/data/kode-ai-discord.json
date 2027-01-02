@@ -13209,6 +13209,27 @@
    "kode": [],
    "mati": [],
    "ragu": []
+  },
+  "1588968529065939077": {
+   "sidik": "3c2fa9dac467",
+   "versi": 2,
+   "waktu": "2027-01-02T17:21:36.115Z",
+   "kode": [],
+   "mati": [],
+   "ragu": []
+  },
+  "1588970098952245370": {
+   "sidik": "2eb00daa6670",
+   "versi": 2,
+   "waktu": "2027-01-02T17:21:35.104Z",
+   "kode": [
+    "UPDATE298"
+   ],
+   "hadiah": {
+    "update298": "NEW YEAR CONTAINER"
+   },
+   "mati": [],
+   "ragu": []
   }
  }
 }
