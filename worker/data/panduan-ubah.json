@@ -2655,6 +2655,62 @@
    "pada": "2027-01-02T14:48:51.730Z",
    "sebab": "ditulis",
    "diputus": "2027-01-02T16:09:06.096Z"
+  },
+  {
+   "id": "ba34ac8400",
+   "kunci": [
+    "baris",
+    "Awakening Stones",
+    "Where to find the menu"
+   ],
+   "bagian": "Awakening Stones",
+   "nama": "Where to find the menu",
+   "jenis": "berubah",
+   "lama": {
+    "id": "Buka HEROES, lalu tab AWAKEN. Unit harus level 60 dulu, dan setelah awakening batas levelnya naik ke 80. Unit Secret dan Divine cuma punya satu bentuk, jadi tidak perlu awakening.",
+    "en": "Open HEROES, then the AWAKEN tab. A unit must reach level 60 first, and awakening raises its cap to 80. Secret and Divine units have only one form, so they don't need awakening."
+   },
+   "kutipan": "New max level for fighters: you voted yes, and with today's update they go from 80 to 100 with Limit Break.",
+   "alasan": "Batas level fighter naik dari 80 jadi 100 lewat Limit Break, jadi angka 80 di poin ini sudah salah.",
+   "baru": {
+    "id": "Buka HEROES, lalu tab AWAKEN. Unit harus level 60 dulu, dan setelah awakening batas levelnya naik ke 100. Unit Secret dan Divine cuma punya satu bentuk, jadi tidak perlu awakening.",
+    "en": "Open HEROES, then the AWAKEN tab. A unit must reach level 60 first, and awakening raises its cap to 100. Secret and Divine units have only one form, so they don't need awakening."
+   },
+   "game": "anime-pixel-legends",
+   "pesan": "1588964433441456210",
+   "waktu": "2027-01-02T16:57:08.452Z",
+   "url": "https://discord.com/channels/1571332677007704127/1571333424977944608/1588964374670741606",
+   "status": "menunggu",
+   "kurang": "baris itu tak menyebut namanya",
+   "pada": "2027-01-02T17:09:16.455Z"
+  },
+  {
+   "id": "e9eae4bb89",
+   "kunci": [
+    "baris",
+    "New Year Update",
+    "Do not order too many"
+   ],
+   "bagian": "New Year Update",
+   "nama": "Do not order too many",
+   "jenis": "berubah",
+   "lama": {
+    "id": "Pesanan besar datang sebagai kardus lepas, tanpa pallet. Seorang pemain yang memesan 2.000 menyarankan paling banyak 100 sekali pesan.",
+    "en": "Big orders arrive as loose boxes, without a pallet. One player who ordered 2,000 suggests 100 at most in one go."
+   },
+   "kutipan": "Big fireworks orders come on pallets instead of flooding your base",
+   "alasan": "Pesanan kembang api besar sekarang datang di pallet, bukan lagi kardus lepas tanpa pallet.",
+   "baru": {
+    "id": "Pesanan besar datang di atas pallet, tidak lagi sebagai kardus lepas. Seorang pemain yang memesan 2.000 menyarankan paling banyak 100 sekali pesan.",
+    "en": "Big orders arrive on pallets, no longer as loose boxes. One player who ordered 2,000 suggests 100 at most in one go."
+   },
+   "game": "build-an-ai",
+   "pesan": "1588965306917982249",
+   "waktu": "2027-01-02T17:00:05.137Z",
+   "url": "https://discord.com/channels/1578094177370243194/1578097667895197848/1588965115741478945",
+   "status": "menunggu",
+   "kurang": "kalimatnya ikut berubah",
+   "pada": "2027-01-02T17:09:16.455Z"
   }
  ],
  "dibaca": {
@@ -3833,6 +3889,15 @@
   "1588954756863500453": "96594c96212b",
   "1588955271697408182": "c03f4924190b",
   "1588959009061293194": "477bc58f182e",
-  "1588957657828540207": "f3f94fc22ae7"
+  "1588957657828540207": "f3f94fc22ae7",
+  "1588965334671952583": "ba77abcac098",
+  "1588964433441456210": "8cee38fa2dc3",
+  "1588965301091926095": "3a4aa3da81b3",
+  "1588965306917982249": "485873d86a35",
+  "1588964483173322978": "c8b96cdc2f16",
+  "1588964565138411541": "adde78f005ca",
+  "1588964638391926897": "c83f9171e38e",
+  "1588964830788714736": "09399c0be41f",
+  "1588964790586319000": "aa3764e26b57"
  }
 }

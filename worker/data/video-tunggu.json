@@ -1,153 +1,10 @@
 {
  "v": 1,
  "game": {
-  "roblox:anime-pixel-legends": {
-   "nama": "Anime Pixel Legends",
-   "slug": "anime-pixel-legends",
-   "pemain": 685074,
-   "jenis": "baru",
-   "sejak": "2027-01-02T16:09:08.541Z",
-   "kode": [
-    {
-     "code": "2027",
-     "reward": "250K gems + 25,000 ORE + 2,500 crest tokens. LEVEL REQ: 25",
-     "baru": true,
-     "resmi": true,
-     "s": "0654e92d7a",
-     "putusan": "ok"
-    },
-    {
-     "code": "MASKSANDREAPERS",
-     "reward": "100K Gems + 1,500 Awakening Stones",
-     "resmi": true,
-     "s": "cd86eba39c",
-     "putusan": "ok"
-    },
-    {
-     "code": "MERRYCHRISTMAS",
-     "reward": "250K gems, 25,000 ORE, 2,500 crest tokens. LEVEL REQ: 25",
-     "resmi": true,
-     "s": "ac226daa7f",
-     "putusan": "ok"
-    },
-    {
-     "code": "CONTRACTQUEEN",
-     "reward": "50K gems, 500 crest tokens. LEVEL REQ: 25",
-     "resmi": true,
-     "s": "98325cd692",
-     "putusan": "ok"
-    }
-   ],
-   "titip": [
-    {
-     "code": "2027",
-     "reward": "250K gems + 25,000 ORE + 2,500 crest tokens. LEVEL REQ: 25",
-     "denSejak": "2027-01-02T16:51:01.300Z",
-     "firstSeenAt": "2027-01-02T16:53:20.551Z",
-     "resmi": true,
-     "date": "2027-01-02T16:00:06.117Z"
-    }
-   ]
-  },
-  "roblox:superhero-doomsday-survival": {
-   "nama": "Superhero Doomsday Survival",
-   "slug": "superhero-doomsday-survival",
-   "pemain": 10607,
-   "jenis": "baru",
-   "sejak": "2027-01-02T16:29:39.607Z",
-   "kode": [
-    {
-     "code": "5000LIKES",
-     "reward": null,
-     "baru": true,
-     "resmi": true,
-     "s": "982c50ecfc",
-     "putusan": "ok"
-    },
-    {
-     "code": "1MVISITS",
-     "reward": null,
-     "resmi": true,
-     "s": "01709ecf95",
-     "putusan": "ok"
-    }
-   ],
-   "titip": [
-    {
-     "code": "5000LIKES",
-     "reward": "",
-     "firstSeenAt": "2027-01-02T16:23:40.147Z",
-     "resmi": true,
-     "date": "2027-01-02T16:23:40.147Z"
-    }
-   ]
-  },
-  "roblox:draw-to-score": {
-   "nama": "Draw to Score!",
-   "slug": "draw-to-score",
-   "pemain": 2353,
-   "jenis": "baru",
-   "sejak": "2027-01-02T14:49:16.103Z",
-   "kode": [
-    {
-     "code": "7.5KLIKES",
-     "reward": "FREE LUCKY SPINS",
-     "baru": true,
-     "resmi": true,
-     "s": "a58d15d059",
-     "putusan": "ok"
-    },
-    {
-     "code": "ABILITIES",
-     "reward": "FREE LUCKY SPINS",
-     "baru": true,
-     "resmi": true,
-     "s": "336aa8e55c",
-     "putusan": "ok"
-    },
-    {
-     "code": "NEWYEAR",
-     "reward": "FREE LUCKY SPINS",
-     "baru": true,
-     "resmi": true,
-     "s": "120e3b294a",
-     "putusan": "ok"
-    },
-    {
-     "code": "2V2",
-     "reward": "Likely rewards: 4 Lucky Spins",
-     "s": "1f82bcc209",
-     "putusan": "ok"
-    }
-   ],
-   "titip": [
-    {
-     "code": "7.5KLIKES",
-     "reward": "FREE LUCKY SPINS",
-     "firstSeenAt": "2027-01-02T16:02:26.188Z",
-     "resmi": true,
-     "date": "2027-01-02T16:02:26.188Z"
-    },
-    {
-     "code": "ABILITIES",
-     "reward": "FREE LUCKY SPINS",
-     "firstSeenAt": "2027-01-02T14:43:21.430Z",
-     "resmi": true,
-     "date": "2027-01-02T14:43:21.430Z"
-    },
-    {
-     "code": "NEWYEAR",
-     "reward": "FREE LUCKY SPINS",
-     "firstSeenAt": "2027-01-02T14:43:21.430Z",
-     "resmi": true,
-     "date": "2027-01-02T14:43:21.430Z"
-    }
-   ]
-  },
   "roblox:snipe-for-animals": {
    "nama": "Snipe For Animals",
    "slug": "snipe-for-animals",
-   "pemain": 101566,
+   "pemain": 100858,
    "jenis": "baru",
    "sejak": "2027-01-02T16:58:59.312Z",
    "kode": [
@@ -156,26 +13,14 @@
      "reward": "1x Lucky Snipe",
      "baru": true,
      "s": "dec2189f2e",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "1x Lucky Snipe",
-      "resmi": []
-     }
+     "putusan": "ok"
     },
     {
      "code": "RAINBOW2027",
      "reward": "1x Rainbow Egg",
      "baru": true,
      "s": "538ec9c2b1",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "1x Rainbow Egg",
-      "resmi": []
-     }
+     "putusan": "ok"
     },
     {
      "code": "PARADOX",
@@ -214,7 +59,7 @@
   "roblox:arise-crossover": {
    "nama": "Arise Crossover",
    "slug": "arise-crossover",
-   "pemain": 2433,
+   "pemain": 2409,
    "jenis": "baru",
    "sejak": "2027-01-02T16:09:08.541Z",
    "kode": [
@@ -239,21 +84,7 @@
      "reward": null,
      "resmi": true,
      "s": "18b65b024f",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "ARISE CROSSOVER (event Roblox) (dimasukkan manual)",
-        "waktu": "2026-12-19T15:00:00Z",
-        "url": "https://www.roblox.com/events/3965874490417742475",
-        "teks": "Christmas: Krampus Night\nCode: KRAMPUSNIGHT"
-       },
-       {
-        "asal": "deskripsi game di Roblox",
-        "teks": "…ew castles and 20 new bosses\n\nTurn your enemies into shadows 💜 that fight by your side! Do you have what it takes to become the SHADOW MONARCH? 👑\n\n🌍 Explore with SHIPS 🚢 and FLYING MOUNTS 🦇\n\n🎁 CODES: FIRSTDAWN, HAPPYNEWYEAR, FROZENTHRONE, MERRYMONARCHS, KRAMPUSNIGHT, WINTERFALLS, HEAVENSGATE, FINALARISE, FINALMONARCH, ARCHITECT, LABYRINTH, ECLIPSE, TOTALECLIPSE, BLOODMOON, BLOODMOONMANOR, NIGHTFALLS, PUMPKINHOLLOW, ARISECROSSOVER, WEAREBACK, 1BGZIRU\n\nInspired by the anime SOLO LEVELING."
-       }
-      ]
-     }
+     "putusan": "ok"
     },
     {
      "code": "WINTERFALLS",
@@ -324,10 +155,564 @@
     }
    ]
   },
+  "roblox:volleyballlegends": {
+   "nama": "Volleyball Legends",
+   "slug": "volleyball-legends",
+   "pemain": 135714,
+   "jenis": "baru",
+   "sejak": "2027-01-02T17:10:01.784Z",
+   "kode": [
+    {
+     "code": "UPDATE_103",
+     "reward": "5 Lucky Style Spins",
+     "endsAt": "2027-01-09T16:30:00.000Z",
+     "baru": true,
+     "resmi": true,
+     "s": "e1fd940b5b",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "resmi": [
+       {
+        "asal": "Volleyball Legends #codes",
+        "waktu": "2027-01-02T16:32:01.373Z",
+        "url": "https://discord.com/channels/1328110081136398427/1330373891402764338/1588958053523394601",
+        "teks": "# NEW CODES\n\nUPDATE_103 = 5 Lucky Style Spins\nKUMO_RETURNS = 5 Lucky Style Spins\nITS_CLOUDY = 5 Lucky Ability Spins\n-# (Lasts until <t:1799512200:F>)"
+       },
+       {
+        "asal": "Volleyball Legends #announcements",
+        "waktu": "2027-01-02T16:31:28.633Z",
+        "url": "https://discord.com/channels/1328110081136398427/1328110082226913470/1588957916201885839",
+        "teks": "…E DOUBLED: 0.5% -> **1%**\n\nHurry, this event only lasts **48 hours!**\n\n# LUCKY STYLE/ABILITY SPIN HANDOUT\nLUCKY STYLE/ABILITY SPINS ARE BEING HANDED OUT from **<t:1798907400:F>** to **<t:1798914600:t>**\nEvery 10 mins!!!\n13 lucky spins total... ❤️\n\n# NEW CODES\nUPDATE_103 = 5 Lucky Style Spins\nKUMO_RETURNS = 5 Lucky Style Spins\nITS_CLOUDY = 5 Lucky Ability Spins"
+       }
+      ]
+     }
+    },
+    {
+     "code": "KUMO_RETURNS",
+     "reward": "5 Lucky Style Spins",
+     "endsAt": "2027-01-09T16:30:00.000Z",
+     "baru": true,
+     "resmi": true,
+     "s": "67ddc4c107",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "resmi": [
+       {
+        "asal": "Volleyball Legends #codes",
+        "waktu": "2027-01-02T16:32:01.373Z",
+        "url": "https://discord.com/channels/1328110081136398427/1330373891402764338/1588958053523394601",
+        "teks": "# NEW CODES\n\nUPDATE_103 = 5 Lucky Style Spins\nKUMO_RETURNS = 5 Lucky Style Spins\nITS_CLOUDY = 5 Lucky Ability Spins\n-# (Lasts until <t:1799512200:F>)"
+       },
+       {
+        "asal": "Volleyball Legends #announcements",
+        "waktu": "2027-01-02T16:31:28.633Z",
+        "url": "https://discord.com/channels/1328110081136398427/1328110082226913470/1588957916201885839",
+        "teks": "…this event only lasts **48 hours!**\n\n# LUCKY STYLE/ABILITY SPIN HANDOUT\nLUCKY STYLE/ABILITY SPINS ARE BEING HANDED OUT from **<t:1798907400:F>** to **<t:1798914600:t>**\nEvery 10 mins!!!\n13 lucky spins total... ❤️\n\n# NEW CODES\nUPDATE_103 = 5 Lucky Style Spins\nKUMO_RETURNS = 5 Lucky Style Spins\nITS_CLOUDY = 5 Lucky Ability Spins"
+       }
+      ]
+     }
+    },
+    {
+     "code": "ITS_CLOUDY",
+     "reward": "5 Lucky Ability Spins",
+     "endsAt": "2027-01-09T16:30:00.000Z",
+     "baru": true,
+     "resmi": true,
+     "s": "f2d5e9847c",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "resmi": [
+       {
+        "asal": "Volleyball Legends #codes",
+        "waktu": "2027-01-02T16:32:01.373Z",
+        "url": "https://discord.com/channels/1328110081136398427/1330373891402764338/1588958053523394601",
+        "teks": "# NEW CODES\n\nUPDATE_103 = 5 Lucky Style Spins\nKUMO_RETURNS = 5 Lucky Style Spins\nITS_CLOUDY = 5 Lucky Ability Spins\n-# (Lasts until <t:1799512200:F>)"
+       },
+       {
+        "asal": "Volleyball Legends #announcements",
+        "waktu": "2027-01-02T16:31:28.633Z",
+        "url": "https://discord.com/channels/1328110081136398427/1328110082226913470/1588957916201885839",
+        "teks": "…*\n\n# LUCKY STYLE/ABILITY SPIN HANDOUT\nLUCKY STYLE/ABILITY SPINS ARE BEING HANDED OUT from **<t:1798907400:F>** to **<t:1798914600:t>**\nEvery 10 mins!!!\n13 lucky spins total... ❤️\n\n# NEW CODES\nUPDATE_103 = 5 Lucky Style Spins\nKUMO_RETURNS = 5 Lucky Style Spins\nITS_CLOUDY = 5 Lucky Ability Spins"
+       }
+      ]
+     }
+    }
+   ],
+   "titip": [
+    {
+     "code": "UPDATE_103",
+     "reward": "5 Lucky Style Spins",
+     "denSejak": "2027-01-01T14:03:15.092Z",
+     "firstSeenAt": "2027-01-02T17:02:15.502Z",
+     "endsAt": "2027-01-09T16:30:00.000Z",
+     "resmi": true,
+     "date": "2027-01-02T16:31:28.633Z"
+    },
+    {
+     "code": "KUMO_RETURNS",
+     "reward": "5 Lucky Style Spins",
+     "denSejak": "2027-01-01T14:03:15.092Z",
+     "firstSeenAt": "2027-01-02T17:02:15.502Z",
+     "endsAt": "2027-01-09T16:30:00.000Z",
+     "resmi": true,
+     "date": "2027-01-02T16:31:28.633Z"
+    },
+    {
+     "code": "ITS_CLOUDY",
+     "reward": "5 Lucky Ability Spins",
+     "denSejak": "2027-01-01T14:03:15.092Z",
+     "firstSeenAt": "2027-01-02T17:02:15.502Z",
+     "endsAt": "2027-01-09T16:30:00.000Z",
+     "resmi": true,
+     "date": "2027-01-02T16:31:28.633Z"
+    }
+   ]
+  },
+  "roblox:eat-1-million-cookies": {
+   "nama": "Eat 1 Million Cookies",
+   "slug": "eat-1-million-cookies",
+   "pemain": 9539,
+   "jenis": "baru",
+   "sejak": "2027-01-02T17:10:01.784Z",
+   "kode": [
+    {
+     "code": "2027",
+     "reward": "GIFT",
+     "baru": true,
+     "resmi": true,
+     "s": "82fd9b0000",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "🍪 Welcome to Eat 1 Million Cookies! \n\n🎁 Use code \"2027\" in the Shop for a GIFT!\n\n~ UPDATE 5 ~\n🏦 CHAPTER 2: Bank Heist - a brand new map!\n💎 3X ADMIN HOURS ALL SATURDAY: Live countdown in-game!\n🎉 NEW Chapter 2 Classes: Phantom, Skybreaker, Safecracker & Getaway Driver\n🛸 NEW Cookie Drone\n🎁 NEW Daily Rewards\n🔨…"
+       }
+      ]
+     }
+    },
+    {
+     "code": "SANTA",
+     "reward": "3 Christmas Rolls",
+     "resmi": true,
+     "s": "af5dbde975",
+     "putusan": "ok"
+    },
+    {
+     "code": "10MVISITS",
+     "reward": "100 Diamonds",
+     "resmi": true,
+     "s": "b6b1f14513",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "code": "2027",
+     "reward": "GIFT",
+     "firstSeenAt": "2027-01-02T17:02:15.502Z",
+     "resmi": true,
+     "date": "2027-01-02T17:02:15.502Z"
+    }
+   ]
+  },
+  "roblox:grow-wings": {
+   "nama": "Grow Wings!",
+   "slug": "grow-wings",
+   "pemain": 8128,
+   "jenis": "baru",
+   "sejak": "2027-01-02T17:10:01.784Z",
+   "kode": [
+    {
+     "code": "NEWYEAR32",
+     "reward": null,
+     "baru": true,
+     "resmi": true,
+     "s": "2e1e5c0c8b",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "Grow Wings! #patch-notes",
+        "waktu": "2027-01-02T16:22:25.697Z",
+        "url": "https://discord.com/channels/1577257228296003614/1579072736557408336/1588955638963372217",
+        "teks": "…AR'S DROP (72 HOURS ONLY)\nParty Popper, Firework and Golden Ball packs, with cash, koi, Rare Mutation Potions, and Mystery Eggs!\n\n## 📊 PROFILE STATS\nSee your top %, leaderboard places, 10 rarest pets and more. Find it at the bottom of Settings.\n\n## 🎁 CODE: `NEWYEAR32`\n\nTHANK YOU ALL FOR PLAYING, AND HAPPY NEW YEAR! ❤️\n[batas waktu/kuota di pesan yang sama] ## 🎉 NEW YEAR'S DROP (72 HOURS ONLY)"
+       }
+      ]
+     }
+    },
+    {
+     "code": "SKYHIGH59",
+     "reward": "2x Luck for 20 Minutes and 10k Cash",
+     "resmi": true,
+     "s": "5e1762576b",
+     "bukti": {
+      "sumber": [
+       "Beebom"
+      ],
+      "hadiahSumber": "2x Luck for 20 Minutes and 10k Cash",
+      "resmi": [
+       {
+        "asal": "Grow Wings! #patch-notes",
+        "waktu": "2026-12-22T22:25:57.952Z",
+        "url": "https://discord.com/channels/1577257228296003614/1579072736557408336/1585060859670167564",
+        "teks": "…__permanent__ training boosts, this should help with the midgame and lessening the Ascension grind  ⚡ \n- Stamina current AFK kick prevention (No need for autoclickers now) 🔄\n- Call feather merging! 🪶 \n- Reworked exclusives scaling (again)\n\nHere is a code: **SKYHIGH59** :D"
+       }
+      ]
+     }
+    },
+    {
+     "code": "THANKYOU78",
+     "reward": "2x Luck and Training 20mins / Money",
+     "resmi": true,
+     "s": "99316bbb44",
+     "bukti": {
+      "sumber": [
+       "Beebom"
+      ],
+      "hadiahSumber": "2x Luck for 20 Minutes and 10k Cash",
+      "resmi": [
+       {
+        "asal": "Grow Wings! #patch-notes (dimasukkan manual)",
+        "waktu": "2026-12-19T17:53:00Z",
+        "url": "https://discord.com/channels/1577257228296003614/1579072736557408336/1583905080392810567",
+        "teks": "Here is a code as apology: THANKYOU78"
+       }
+      ]
+     }
+    },
+    {
+     "code": "SHIMMER22",
+     "reward": "1x Mutation / 2x Luck 30mins / Money",
+     "resmi": true,
+     "s": "c501768999",
+     "bukti": {
+      "sumber": [
+       "Beebom"
+      ],
+      "hadiahSumber": "2x Luck for 20 Minutes and 10k Cash",
+      "resmi": [
+       {
+        "asal": "Grow Wings! #patch-notes (dimasukkan manual)",
+        "waktu": "2026-12-19T16:19:00Z",
+        "url": "https://discord.com/channels/1577257228296003614/1579072736557408336/1583881358030409959",
+        "teks": "CODES: SHIMMER22 & ENCHANT71"
+       }
+      ]
+     }
+    },
+    {
+     "code": "ENCHANT71",
+     "reward": "1x Mutation Potion / 2x Stamina 30mins / Money",
+     "resmi": true,
+     "s": "3399e1874b",
+     "bukti": {
+      "sumber": [
+       "Beebom"
+      ],
+      "hadiahSumber": "2x Luck for 20 Minutes and 10k Cash",
+      "resmi": [
+       {
+        "asal": "Grow Wings! #patch-notes (dimasukkan manual)",
+        "waktu": "2026-12-19T16:19:00Z",
+        "url": "https://discord.com/channels/1577257228296003614/1579072736557408336/1583881358030409959",
+        "teks": "CODES: SHIMMER22 & ENCHANT71"
+       }
+      ]
+     }
+    },
+    {
+     "code": "MIRACLE5",
+     "reward": "2 Mutation Potion / Money",
+     "resmi": true,
+     "s": "bb8375187f",
+     "bukti": {
+      "sumber": [
+       "Beebom"
+      ],
+      "hadiahSumber": "2x Luck for 20 Minutes and 10k Cash",
+      "resmi": [
+       {
+        "asal": "Grow Wings! #patch-notes (dimasukkan manual)",
+        "waktu": "2026-12-16T04:54:00Z",
+        "url": "https://discord.com/channels/1577257228296003614/1579072736557408336/1582621831163285607",
+        "teks": "Here is a super duper code as thanks: MIRACLE5"
+       }
+      ]
+     }
+    },
+    {
+     "code": "50KLIKES56",
+     "reward": "2x Luck and 2x stamina for 30mins / Money / Feather",
+     "resmi": true,
+     "s": "edbb33570c",
+     "bukti": {
+      "sumber": [
+       "Beebom"
+      ],
+      "hadiahSumber": "2x Luck for 20 Minutes and 10k Cash",
+      "resmi": [
+       {
+        "asal": "Grow Wings! #patch-notes (dimasukkan manual)",
+        "waktu": "2026-12-15T03:00:05Z",
+        "url": "https://discord.com/channels/1577257228296003614/1579072736557408336/1582230742648234075",
+        "teks": "Here is a code: 50KLIKES56"
+       }
+      ]
+     }
+    },
+    {
+     "code": "SNOWFALL55",
+     "reward": "2x Luck 15mins / Money",
+     "resmi": true,
+     "s": "b81721b5e5",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "Grow Wings! #codes (dimasukkan manual)",
+        "waktu": "2026-12-15T03:00:00Z",
+        "url": "https://discord.com/channels/1577257228296003614/1580169080932012133/1580169323258056779",
+        "teks": "SNOWFALL55 - 2x Luck 15mins / Money\n25KLIKES27 - 2x Stamina Training 20mins / Money / Feather\n5MVISITS8 - x2 Luck and stamina for 30 minutes"
+       }
+      ]
+     }
+    },
+    {
+     "code": "25KLIKES27",
+     "reward": "2x Stamina Training 20mins / Money / Feather",
+     "resmi": true,
+     "s": "736a6dd112",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "Grow Wings! #codes (dimasukkan manual)",
+        "waktu": "2026-12-15T03:00:00Z",
+        "url": "https://discord.com/channels/1577257228296003614/1580169080932012133/1580169323258056779",
+        "teks": "SNOWFALL55 - 2x Luck 15mins / Money\n25KLIKES27 - 2x Stamina Training 20mins / Money / Feather\n5MVISITS8 - x2 Luck and stamina for 30 minutes"
+       }
+      ]
+     }
+    },
+    {
+     "code": "5MVISITS8",
+     "reward": "x2 Luck and stamina for 30 minutes",
+     "resmi": true,
+     "s": "3b74db7fd1",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "Grow Wings! #codes (dimasukkan manual)",
+        "waktu": "2026-12-15T03:00:00Z",
+        "url": "https://discord.com/channels/1577257228296003614/1580169080932012133/1580169323258056779",
+        "teks": "SNOWFALL55 - 2x Luck 15mins / Money\n25KLIKES27 - 2x Stamina Training 20mins / Money / Feather\n5MVISITS8 - x2 Luck and stamina for 30 minutes"
+       }
+      ]
+     }
+    }
+   ],
+   "titip": [
+    {
+     "code": "NEWYEAR32",
+     "reward": "",
+     "sejak": "2027-01-02T16:22:25.697Z",
+     "resmi": true,
+     "date": "2027-01-02T16:22:25.697Z"
+    }
+   ]
+  },
+  "roblox:supes": {
+   "nama": "SUPES",
+   "slug": "supes",
+   "pemain": 5036,
+   "jenis": "baru",
+   "sejak": "2027-01-02T17:10:01.784Z",
+   "kode": [
+    {
+     "code": "missclick",
+     "reward": null,
+     "baru": true,
+     "resmi": true,
+     "s": "435444e07a",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "SUPES",
+        "waktu": "2027-01-02T16:58:11.328000+00:00",
+        "teks": "we been too busy on the update\nit might still drop later today but its not ready yet\nokey — 8:25 PM\nlikely will dw\nill announce when\nuse code missclick for ur troubles..\nalso the event time isnt accurate i just moved it ahead so it doesnt trigger automatically"
+       }
+      ]
+     }
+    },
+    {
+     "code": "15KLIKES",
+     "reward": "Likely rewards: 2 Roakakas",
+     "baru": true,
+     "resmi": true,
+     "s": "7517d196f6",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "Likely rewards: 2 Roakakas",
+      "resmi": [
+       {
+        "asal": "SUPES",
+        "waktu": "2027-01-01T03:02:45.523000+00:00",
+        "teks": "GOOOOOOOOO\noh yea 15k likes code dropping in a sec too\nOk like goal code is 15KLIKES\n\nNext goal is 25k likes THX\nChristmas event and winter map will be ending a few days after the new update so make sure to get whatever u need\nNew update should be on the weekend, saturday or sunday ill lyk"
+       },
+       {
+        "asal": "SUPES (deskripsi resmi di Roblox) (dimasukkan manual)",
+        "waktu": "2026-12-31T22:01:44Z",
+        "url": "https://www.roblox.com/games/83200528182906/",
+        "teks": "NEW CODES: NEWYEAR2027, 15KLIKES\nNew Code @ 25K LIKES (Previous: 15KLIKES)"
+       },
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "🎆 NEW CODES: NEWYEAR2027, 15KLIKES\nNew Code @ 25K LIKES (Previous: 15KLIKES)\n\nNEW UPDATE: Bomb Site & Storm powers, Vigil Express Train Heist, Raid Sub-Level 4, Prestige I-V, Gene Lab & Christmas Event!\n\nPowers are obtained by using Serum V\n\n<< WELCOME TO SUPES, This is a open world fighting g…"
+       }
+      ]
+     }
+    },
+    {
+     "code": "NEWYEAR2027",
+     "reward": "Likely rewards: 2 Roakakas",
+     "endsAt": "2027-01-07T21:25:52.245Z",
+     "baru": true,
+     "resmi": true,
+     "s": "368fde736d",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "Likely rewards: 2 Roakakas",
+      "resmi": [
+       {
+        "asal": "SUPES #announcements",
+        "waktu": "2026-12-31T21:25:52.245Z",
+        "url": "https://discord.com/channels/1571873730735382548/1574083738915315712/1588307227029147840",
+        "teks": "@everyone happy new year, NEW CODE `NEWYEAR2027` (expires in 7 days)"
+       },
+       {
+        "asal": "SUPES (deskripsi resmi di Roblox) (dimasukkan manual)",
+        "waktu": "2026-12-31T22:01:44Z",
+        "url": "https://www.roblox.com/games/83200528182906/",
+        "teks": "NEW CODES: NEWYEAR2027, 15KLIKES\nNew Code @ 25K LIKES (Previous: 15KLIKES)"
+       },
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "🎆 NEW CODES: NEWYEAR2027, 15KLIKES\nNew Code @ 25K LIKES (Previous: 15KLIKES)\n\nNEW UPDATE: Bomb Site & Storm powers, Vigil Express Train Heist, Raid Sub-Level 4, Prestige I-V, Gene Lab & Christmas Event!\n\nPowers are obtained by using Serum V\n\n<< WELCOME TO SUPES, This is a open world…"
+       }
+      ]
+     }
+    },
+    {
+     "code": "XMAS",
+     "reward": "$20,000, 40 Gems, 3 Rokakaka, 3 Pure V samples, 3 Stabilizers, 6 V vials, 1 Lump of Coal",
+     "resmi": true,
+     "s": "dead0024ee",
+     "putusan": "ok"
+    },
+    {
+     "code": "7000LIKES",
+     "reward": "$25,000, 50 Gems, 3 Rokakaka, 4 Pure V samples, 4 Stabilizers, 8 V vials",
+     "resmi": true,
+     "s": "64bfaf5121",
+     "putusan": "ok"
+    },
+    {
+     "code": "2500LIKES",
+     "reward": "$15,000, 30 Gems, 2 Rokakaka, 2 Pure V samples, 2 Stabilizers, 4 V vials",
+     "resmi": true,
+     "s": "01b44e8820",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "code": "15KLIKES",
+     "reward": "Likely rewards: 2 Roakakas",
+     "denSejak": "2027-01-01T03:27:38.324Z",
+     "firstSeenAt": "2027-01-01T04:01:55.338Z",
+     "resmi": true,
+     "date": "2026-12-31T22:01:44.000Z"
+    },
+    {
+     "code": "NEWYEAR2027",
+     "reward": "Likely rewards: 2 Roakakas",
+     "denSejak": "2027-01-01T03:27:38.324Z",
+     "firstSeenAt": "2027-01-01T04:01:55.338Z",
+     "endsAt": "2027-01-07T21:25:52.245Z",
+     "resmi": true,
+     "date": "2026-12-31T21:25:52.245Z"
+    },
+    {
+     "code": "missclick",
+     "reward": "",
+     "sejak": "2027-01-02T16:58:11.328Z",
+     "resmi": true,
+     "date": "2027-01-02T16:58:11.328Z"
+    }
+   ]
+  },
+  "roblox:midnight-chasers-highway-racing": {
+   "nama": "Midnight Chasers Highway Racing",
+   "slug": "midnight-chasers-highway-racing",
+   "pemain": 3033,
+   "jenis": "baru",
+   "sejak": "2027-01-02T17:10:01.784Z",
+   "kode": [
+    {
+     "code": "ThanksFor1M02",
+     "reward": null,
+     "baru": true,
+     "resmi": true,
+     "s": "16698d6be6",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "✨Thank you for 1,020,000! Next code at 1.03M Likes!\n✨Current Code: \"ThanksFor1M02\" \n\nWelcome to Midnight Chasers! This is a vehicle focused game where the goal is to swerve in and out of traffic with fast supercars, hyper-cars, or even regular cars! You can cut up through traffic, or go on a regular drive! We have a large choice of vehicle…"
+       }
+      ]
+     }
+    },
+    {
+     "code": "ThanksFor1M01",
+     "reward": null,
+     "s": "063a10ed62",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "resmi": []
+     }
+    }
+   ],
+   "titip": [
+    {
+     "code": "ThanksFor1M02",
+     "reward": "",
+     "firstSeenAt": "2027-01-02T17:02:15.502Z",
+     "resmi": true,
+     "date": "2027-01-02T17:02:15.502Z"
+    }
+   ]
+  },
   "roblox:trench-decay": {
    "nama": "Trench Decay",
    "slug": "trench-decay",
-   "pemain": 1010,
+   "pemain": 981,
    "jenis": "baru",
    "sejak": "2027-01-02T16:29:39.607Z",
    "kode": [

@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-02T16:58:30.081Z",
+ "updatedAt": "2027-01-02T17:08:41.025Z",
  "v": 1,
  "versi": 1,
  "temuan": [
@@ -84,6 +84,38 @@
    ]
   },
   {
+   "id": "1588964483173322978",
+   "game": "grow-wings",
+   "waktu": "2027-01-02T16:22:25.697Z",
+   "url": "https://discord.com/channels/1577257228296003614/1579072736557408336/1588955638963372217",
+   "poin": [
+    {
+     "no": "angka4.1",
+     "bagian": "Ascension dan farming Exalted",
+     "teks": "Apa itu Ascension?: Di Ascension Altar, sesudah The Cosmos, kamu mengorbankan stamina dan Cash untuk naik level, sampai level 14. Hanya jumlah yang diminta yang hilang. Sisanya, pet, dan upgrade-mu tetap.",
+     "jenis": "tambahan",
+     "kutipan": "ASCENSION 15, 16 & 17",
+     "alasan": "Catatan cuma sampai level 14, sekarang ada Ascension 15, 16, dan 17 juga."
+    },
+    {
+     "no": "angka4.5",
+     "bagian": "Ascension dan farming Exalted",
+     "teks": "Luck permanen: Tiap pet Exalted dan Primordial menambah luck selama petnya ada di inventory. Kamu tidak perlu memasangnya di pen atau memakai sayapnya. Batasnya 100% dari Exalted dan 50% dari Primordial. Totalmu terlihat di altar.",
+     "jenis": "berubah",
+     "kutipan": "Levels 16 and 17 make it stronger and raise your Exalted and Primordial luck caps.",
+     "alasan": "Catatan bilang batas luck Exalted 100% dan Primordial 50%, sekarang level 16 dan 17 menaikkan batas itu."
+    },
+    {
+     "no": "angka5.13",
+     "bagian": "Menambah stamina dan naik ke zona baru",
+     "teks": "Zona berikutnya: Halaman event Roblox-nya mengumumkan Huge Content Update untuk 2 Januari. Gambarnya menampilkan siluet tiga pulau, dan developer juga membagikan foto zona baru dengan gunung berkabut. Nama dan staminanya belum diumumkan.",
+     "jenis": "berubah",
+     "kutipan": "6 NEW ZONES, 24 NEW PETS",
+     "alasan": "Catatan bilang nama zona berikutnya belum diumumkan, sekarang sudah ada 6 zona baru dengan namanya."
+    }
+   ]
+  },
+  {
    "id": "1588957657828540207",
    "game": "volleyballlegends",
    "waktu": "2027-01-02T16:30:27.032Z",
@@ -106,10 +138,41 @@
      "alasan": "Catatan mencatat KUMO terakhir tersedia 13 sampai 27 Juni 2026, sekarang ada kembalinya lagi di awal Januari 2027."
     }
    ]
+  },
+  {
+   "id": "1588964638391926897",
+   "game": "supes",
+   "waktu": "2027-01-02T16:58:11.328Z",
+   "url": null,
+   "poin": [
+    {
+     "no": "mendatang1",
+     "bagian": "Yang akan datang",
+     "teks": "Update berikutnya kemungkinan 2 atau 3 Januari — Halaman event resminya di Roblox memasang 2 Januari pukul 23.05 WIB, tapi developer menulis update-nya seharusnya keluar Sabtu atau Minggu dan akan memberi kabar lagi. Isinya bukan cuma satu power baru. Ada juga sesuatu yang pada dasarnya mirip power.",
+     "jenis": "berubah",
+     "kutipan": "also the event time isnt accurate i just moved it ahead so it doesnt trigger automatically",
+     "alasan": "Catatan mencantumkan event 2 Januari pukul 23.05 WIB, tapi developer sekarang bilang jamnya tidak akurat karena event sudah dimajukan."
+    }
+   ]
+  },
+  {
+   "id": "1588965306917982249",
+   "game": "build-an-ai",
+   "waktu": "2027-01-02T17:00:05.137Z",
+   "url": "https://discord.com/channels/1578094177370243194/1578097667895197848/1588965115741478945",
+   "poin": [
+    {
+     "no": "angka17.ket",
+     "bagian": "New Year Update",
+     "teks": "Barang dan event tahun baru dari update 31 Desember 2026. Barangnya hilang 4 Januari 2027 pukul 15.00 WIB, sedangkan event-nya selesai lebih dulu.",
+     "jenis": "berubah",
+     "kutipan": "New Year items leave tomorrow (Sunday) at midnight PT, so grab your fireworks.",
+     "alasan": "Catatan bilang barang tahun baru hilang 4 Januari 2027 pukul 15.00 WIB, tapi pesan ini memajukannya ke Minggu tengah malam PT, yaitu 3 Januari."
+    }
+   ]
   }
  ],
  "dibaca": {
-  "1585703546501009595": "a8e3106debd1",
   "1585705986524713084": "05bbb57820cb",
   "1585706094045429825": "7aba60c87233",
   "1585706427312381965": "60733b8f6a42",
@@ -1288,6 +1351,15 @@
   "1588954756863500453": "96594c96212b",
   "1588955271697408182": "c03f4924190b",
   "1588959009061293194": "477bc58f182e",
-  "1588957657828540207": "f3f94fc22ae7"
+  "1588957657828540207": "f3f94fc22ae7",
+  "1588965334671952583": "ba77abcac098",
+  "1588964433441456210": "8cee38fa2dc3",
+  "1588965306917982249": "485873d86a35",
+  "1588965301091926095": "3a4aa3da81b3",
+  "1588964483173322978": "c8b96cdc2f16",
+  "1588964565138411541": "adde78f005ca",
+  "1588964638391926897": "c83f9171e38e",
+  "1588964830788714736": "09399c0be41f",
+  "1588964790586319000": "aa3764e26b57"
  }
 }
