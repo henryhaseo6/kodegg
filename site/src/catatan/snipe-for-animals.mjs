@@ -2,7 +2,8 @@
 // #official-links Discord resminya (21 Nov sampai 19 Des 2026, diekspor pemilik situs 21 Des 2026; kodenya di
 // worker/src/pengumuman-manual.mjs), serta deskripsi, event, dan badge resminya di Roblox (API publik, 21 Des 2026).
 // Ditambah #sub-announcements 23 Des, Candy Cane Drive dari #announcements 25 Des, serta Golden Week dari #announcements 27 Des
-// dan event resminya di Roblox (27 Des 2026), dan kode di #codes 26 dan 31 Des. Bagian Natal dibiarkan sebagai arsip, ditandai sudah selesai.
+// dan event resminya di Roblox (27 Des 2026), dan kode di #codes 26 dan 31 Des.
+// Ditambah The Timeless Update dari #announcements, PARADOX dari #codes, serta jadwal event resminya di Roblox (2 Jan 2027). Bagian Natal dibiarkan sebagai arsip, ditandai sudah selesai.
 //
 // Yang sudah selesai ditulis sebagai sudah selesai: Golden Sun digantikan Blizzard (Update 2), dan Frost Machine pergi 19 Des.
 // Nama hewan, senjata, telur, stage, dan rarity verbatim. "8 AM New York time" = 13.00 UTC di musim dingin = 20.00 WIB.
@@ -21,26 +22,34 @@ const jumlah = (n, l) => (n >= 1e6 ? `${(Math.floor(n / 1e5) / 10).toLocaleStrin
 export default {
   // Halaman /update/ dan /panduan/ (lib/halaman-game.mjs).
   halaman: {
-    topik: t("Golden Chest, Goblin Gold Mine & Daily Quest", "Golden Chest, Goblin Gold Mine & Daily Quests"),
+    topik: t("Timeless Dungeon, Goblin Gold Mine & Daily Quest", "Timeless Dungeon, Goblin Gold Mine & Daily Quests"),
     update: t(
-      "Semua update Snipe For Animals sejak dibuat November 2026: Alien Planet, Blizzard, Christmas Update, Candy Cane Drive, dan Golden Week, beserta kodenya.",
-      "Every Snipe For Animals update since it was created in November 2026: Alien Planet, Blizzard, the Christmas Update, the Candy Cane Drive and Golden Week, with the codes.",
+      "Semua update Snipe For Animals sejak dibuat November 2026: Alien Planet, Blizzard, Christmas Update, Golden Week, dan The Timeless Update, beserta kodenya.",
+      "Every Snipe For Animals update since it was created in November 2026: Alien Planet, Blizzard, the Christmas Update, Golden Week and The Timeless Update, with the codes.",
     ),
     panduan: t(
-      "Jadwal Golden Chest dan Goblin Gold Mine, Goblin Shop, Gold Eggs, Daily Quest, mutation, stage baru, dan arsip event Natal.",
-      "Golden Chest and Goblin Gold Mine times, Goblin Shop, Gold Eggs, Daily Quests, mutations, stages and the Christmas archive.",
+      "Cara masuk Timeless Dungeon, Clock Eggs, New Year Egg, jadwal Goblin Gold Mine, Daily Quest, mutation, stage, dan arsip event Natal.",
+      "How to enter the Timeless Dungeon, Clock Eggs, the New Year Egg, Goblin Gold Mine times, Daily Quests, mutations, stages and the Christmas archive.",
     ),
   },
-  diperbarui: "2026-12-31T17:27:00Z",
+  diperbarui: "2027-01-02T15:24:00Z",
+  revisi: [
+    { waktu: "2027-01-02T15:24:00Z", di: ["panduan"], id: "Ditambah: Timeless Dungeon, Clock Eggs, mutation TIMELESS, New Year Egg, dan stage Dusk & Dawn. Golden Chest sudah tidak ada di game.", en: "Added: the Timeless Dungeon, Clock Eggs, the TIMELESS mutation, the New Year Egg and the Dusk & Dawn stage. The Golden Chest is no longer in the game." },
+  ],
   ringkas: t(
-    "Snipe For Animals adalah simulator di Roblox dari Marde Studios. Kamu menembak hewan dari sejauh mungkin, menaruhnya di pen untuk menghasilkan uang, lalu membeli senjata yang lebih bagus. Gamenya dibuat 14 November 2026 dan sudah dikunjungi 335 juta kali. Kodenya memberi boost singkat, Lucky Snipe, atau Mystery Egg, dan kebanyakan cepat mati.",
-    "Snipe For Animals is a Roblox simulator by Marde Studios. You snipe animals from as far away as you can, keep them in your pen to earn money, then buy better guns. The game was created on 14 November 2026 and has passed 335 million visits. Its codes give a short boost, a Lucky Snipe or a Mystery Egg, and most of them expire quickly.",
+    "Snipe For Animals adalah simulator di Roblox dari Marde Studios. Kamu menembak hewan dari sejauh mungkin, menaruhnya di pen untuk menghasilkan uang, lalu membeli senjata yang lebih bagus. Gamenya dibuat 14 November 2026 dan sudah dikunjungi 384 juta kali. Kodenya memberi boost singkat, Lucky Snipe, atau Mystery Egg, dan kebanyakan cepat mati.",
+    "Snipe For Animals is a Roblox simulator by Marde Studios. You snipe animals from as far away as you can, keep them in your pen to earn money, then buy better guns. The game was created on 14 November 2026 and has passed 384 million visits. Its codes give a short boost, a Lucky Snipe or a Mystery Egg, and most of them expire quickly.",
   ),
   mendatang: [
     {
-      sampai: "2027-01-02T13:00:00Z",
-      id: ["Golden Chest pergi pada 2 Januari", "Developer tidak menulis jamnya, jadi ambil Gold Eggs sebelum tanggal itu. Event berikutnya di halaman Roblox-nya, Old Year + New Zone!, dijadwalkan mulai 2 Januari pukul 20.00 WIB."],
-      en: ["The Golden Chest leaves on 2 January", "The developer did not give a time, so get your Gold Eggs before that date. The next event on its Roblox page, Old Year + New Zone!, is scheduled to start on 2 January at 13:00 UTC."],
+      sampai: "2027-01-09T14:00:00Z",
+      id: ["New Mode + AA!, 9 Januari pukul 20.00 WIB", "Itu nama event berikutnya di halaman Roblox resminya, dan jadwalnya satu jam. Isi mode barunya belum diumumkan."],
+      en: ["New Mode + AA!, 9 January at 13:00 UTC", "That is the name of the next event on its official Roblox page, and it is scheduled for one hour. What the new mode is has not been announced."],
+    },
+    {
+      sampai: "2027-01-16T13:00:00Z",
+      id: ["New Year Egg pergi 16 Januari, 20.00 WIB", "Isinya 6 hewan eksklusif dengan efek kembang api masing-masing, termasuk Firework Kirin."],
+      en: ["The New Year Egg leaves on 16 January, 13:00 UTC", "It holds 6 exclusive animals, each with its own firework effect, including the Firework Kirin."],
     },
   ],
   ejaan: [
@@ -52,22 +61,44 @@ export default {
   ),
   angka: [
     {
-      judul: t("Jadwal yang berulang tiap 30 menit", "What repeats every 30 minutes"),
-      ket: t("Dari catatan Update 2 sampai 4 dan pengumuman Golden Week, 27 Desember 2026.", "From the notes of Update 2 to 4 and the Golden Week announcement, 27 December 2026."),
+      judul: t("Timeless Dungeon dan Clock Eggs", "The Timeless Dungeon and Clock Eggs"),
+      ket: t("Dari pengumuman The Timeless Update, 2 Januari 2027.", "From The Timeless Update announcement, 2 January 2027."),
       baris: [
-        { nama: "Golden Chest", id: "Terbuka di menit ke-15 dan ke-45 tiap jam. Pergi pada 2 Januari.", en: "Opens at :15 and :45 every hour. It leaves on 2 January." },
+        { nama: t("Cari kuncinya", "Get the key"), id: "Tembak Gilded Fang di Ocean untuk mendapat kunci. Hewan ini muncul sekitar tiap 30 menit.", en: "Snipe the Gilded Fang in Ocean to get a key. It appears about every 30 minutes." },
+        { nama: t("Cara masuk", "How to enter"), id: "Tembak salah satu clock gate untuk masuk.", en: "Shoot a clock gate to enter." },
+        { nama: "OLD YEAR", id: "Boss dungeon ini. Lewati para sniper dulu, lalu kalahkan dia.", en: "The boss of the dungeon. Get past the snipers first, then defeat him." },
+        { nama: "Clock Eggs", id: "Menang memberi 3 Clock Eggs, atau 4 kalau kamu tidak pernah mati di pertarungan boss. Ada 6 hewan baru, termasuk Paradox.", en: "A win gives 3 Clock Eggs, or 4 if you never die in the boss fight. There are 6 new animals, including Paradox." },
+        { nama: "TIMELESS", id: "Tiap kemenangan memberi peluang 50% untuk mengubah satu hewan jadi TIMELESS, dengan 9x Money.", en: "Every win gives a 50% chance to turn an animal TIMELESS, worth 9x Money." },
+      ],
+    },
+    {
+      judul: t("New Year Egg, Midnight Monarch, dan VIP", "The New Year Egg, Midnight Monarch and VIP"),
+      ket: t("Dari pengumuman The Timeless Update, 2 Januari 2027. Cara mendapatkannya tidak dijelaskan di sana.", "From The Timeless Update announcement, 2 January 2027. It does not explain how to get them."),
+      baris: [
+        { nama: "New Year Egg", id: "6 hewan eksklusif dengan efek kembang api masing-masing, termasuk Firework Kirin. Pergi 16 Januari, 20.00 WIB.", en: "6 exclusive animals, each with its own firework effect, including the Firework Kirin. It leaves on 16 January, 13:00 UTC." },
+        { nama: "Midnight Monarch", id: "Hewan terbatas. Hanya ada 2.500.", en: "A limited animal. Only 2,500 are available." },
+        { nama: "Timebreaker", id: "Skin senjata Legendary yang baru.", en: "A new Legendary gun skin." },
+        { nama: "VIP", id: "Token harian, VIP shop, 2x offline earnings, dan Velvet Lion.", en: "Daily tokens, a VIP shop, 2x offline earnings and the Velvet Lion." },
+      ],
+    },
+    {
+      judul: t("Jadwal yang berulang tiap 30 menit", "What repeats every 30 minutes"),
+      ket: t("Dari catatan Update 2 sampai 4, pengumuman Golden Week 27 Desember 2026, dan The Timeless Update 2 Januari 2027.", "From the notes of Update 2 to 4, the Golden Week announcement of 27 December 2026 and The Timeless Update of 2 January 2027."),
+      baris: [
+        { nama: "Gilded Fang", id: "Muncul di Ocean sekitar tiap 30 menit. Menit pastinya tidak disebut.", en: "Appears in Ocean about every 30 minutes. The exact minutes were not given." },
+        { nama: "Golden Chest", id: "Sudah tidak ada sejak The Timeless Update. Dulu terbuka di menit ke-15 dan ke-45 tiap jam.", en: "Gone since The Timeless Update. It used to open at :15 and :45 every hour." },
         { nama: "Goblin Gold Mine", id: "Terbuka di menit ke-00 dan ke-30 tiap jam. Di event Natal, jalan masuk ke tambang goblin adalah The Rift, retakan di langit di atas stage Snow yang harus ditembak. Pengumuman Golden Week tidak menyebut jalan masuknya.", en: "Opens at :00 and :30 every hour. During the Christmas event, the way into the goblins' mine was The Rift, a tear in the sky above the Snow stage that you had to shoot. The Golden Week announcement does not mention the entrance." },
-        { nama: "Arena Portal", id: "Di event Natal terbuka di menit ke-15 dan ke-45, selama 5 menit. Pengumuman Golden Week tidak menyebutnya lagi. Golden Chest terbuka di menit yang sama.", en: "During the Christmas event it opened at :15 and :45, for 5 minutes. The Golden Week announcement no longer mentions it. The Golden Chest opens at the same minutes." },
+        { nama: "Arena Portal", id: "Di event Natal terbuka di menit ke-15 dan ke-45, selama 5 menit. Pengumuman Golden Week tidak menyebutnya lagi.", en: "During the Christmas event it opened at :15 and :45, for 5 minutes. The Golden Week announcement no longer mentions it." },
         { nama: "Blizzard", id: "Tiap 30 menit selama 5 menit. 3 stage sesudah Snow membeku, dan chat menyebut stage mana yang kena.", en: "Every 30 minutes for 5 minutes. It freezes 3 stages past the Snow, and the chat says which ones got hit." },
         { nama: "Golden Sun", id: "Sudah digantikan Blizzard sejak Update 2.", en: "Replaced by the Blizzard since Update 2." },
       ],
     },
     {
       judul: t("Golden Week: Golden Chest, Goblin Shop, dan Gold Eggs", "Golden Week: the Golden Chest, Goblin Shop and Gold Eggs"),
-      ket: t("Dari pengumuman Golden Week, 27 Desember 2026.", "From the Golden Week announcement, 27 December 2026."),
+      ket: t("Dari pengumuman Golden Week, 27 Desember 2026. The Timeless Update menghapus Golden Chest, sedangkan Goblin Gold Mine tetap ada.", "From the Golden Week announcement, 27 December 2026. The Timeless Update removed the Golden Chest, while the Goblin Gold Mine stays."),
       baris: [
-        { nama: "Golden Chest", id: "Masuk dan curi harta karun naganya. Hancurkan tumpukan emas untuk menemukan Gold Eggs.", en: "Enter it and steal the dragon's treasure. Smash the gold piles to discover Gold Eggs." },
-        { nama: "Gold Eggs", id: "6 hewan baru dengan berbagai ukuran dan mutation, termasuk TITANICS. Salah satunya Golden Treasure Dragon.", en: "6 new animals in different sizes and mutations, including TITANICS. One of them is the Golden Treasure Dragon." },
+        { nama: "Golden Chest", id: "Sudah tidak ada sejak The Timeless Update. Dulu kamu masuk untuk mencuri harta karun naga, lalu menghancurkan tumpukan emas untuk menemukan Gold Eggs.", en: "Gone since The Timeless Update. You used to enter it to steal the dragon's treasure and smash the gold piles to discover Gold Eggs." },
+        { nama: "Gold Eggs", id: "6 hewan dengan berbagai ukuran dan mutation, termasuk TITANICS. Salah satunya Golden Treasure Dragon. Telur ini ditemukan di Golden Chest, dan The Timeless Update tidak menyebut cara lain untuk mendapatkannya.", en: "6 animals in different sizes and mutations, including TITANICS. One of them is the Golden Treasure Dragon. The eggs were found in the Golden Chest, and The Timeless Update does not mention another way to get them." },
         { nama: "Goblin Gold Mine", id: "Candy Cane di sini sudah diganti GOLD. Tambang ini memberimu Goblin Coins.", en: "Candy Canes here have been replaced with GOLD. The mine earns you Goblin Coins." },
         { nama: "Goblin Shop", id: "Toko baru untuk Goblin Coins yang kamu dapat dari tambang.", en: "A new shop for the Goblin Coins you earn from the mine." },
         { nama: "Goblin Dice", id: "Menyalin roll terbaikmu.", en: "Copies your best roll." },
@@ -138,8 +169,9 @@ export default {
         { nama: "Titanic", id: "Ukuran terbesar, x40. Hanya 1 dari 15.000 tangkapan.", en: "The biggest size, x40. Only 1 in 15,000 catches." },
         { nama: "Frost", id: "Mutation dengan x15 cash. Dulu hanya didapat dari Frost Machine.", en: "A mutation worth x15 cash. It only came from the Frost Machine." },
         { nama: "Peppermint", id: "Mutation dengan 15x Money, dari present yang dijatuhkan Santa di Candy Cane Drive. Event-nya sudah selesai.", en: "A mutation worth 15x Money, from the presents Santa dropped in the Candy Cane Drive. That event is over." },
+        { nama: "TIMELESS", id: "Mutation dengan 9x Money, dari kemenangan di Timeless Dungeon.", en: "A mutation worth 9x Money, from wins in the Timeless Dungeon." },
         { nama: "Goblin", id: "Mutation 7x yang dibuka dengan Goblin Potion.", en: "A 7x mutation, unlocked with the Goblin Potion." },
-        { nama: "ASCENDED & INFINITE", id: "Dua rarity terbaru. Ada 4 hewan seperti ini di Subzero.", en: "The two newest rarities. There are 4 such animals in Subzero." },
+        { nama: "ASCENDED & INFINITE", id: "Dua rarity dari Update 4. Ada 4 hewan seperti ini di Subzero.", en: "Two rarities from Update 4. There are 4 such animals in Subzero." },
       ],
     },
     {
@@ -156,8 +188,9 @@ export default {
       judul: t("Stage yang datang lewat update", "Stages added by updates"),
       ket: t("Stage terbuka begitu Range-mu mencapainya. Naikkan Range di dummy stand.", "A stage opens once your Range reaches it. Raise your Range at the dummy stands."),
       baris: [
+        { nama: "Dusk & Dawn", id: "Stage terbaru dari The Timeless Update: 12 hewan baru, satu hewan Mystery baru, senjata Dawnbreaker, dan 2 training dummy baru.", en: "The newest stage, from The Timeless Update: 12 new animals, a new Mystery animal, the Dawnbreaker gun and 2 new training dummies." },
         { nama: "Alien Planet", id: "Plasma Dragon, Acid Rex, dan Nebula Ray. Senjatanya Abductor, dan melengkapi Index-nya memberi Plasma Trail.", en: "Plasma Dragon, Acid Rex and Nebula Ray. Its gun is the Abductor, and completing its Index gives the Plasma Trail." },
-        { nama: "Subzero", id: "Stage es terbaru, tempat rarity ASCENDED dan INFINITE.", en: "The newest ice stage, home to the ASCENDED and INFINITE rarities." },
+        { nama: "Subzero", id: "Stage es dari Update 4, tempat rarity ASCENDED dan INFINITE.", en: "The ice stage from Update 4, home to the ASCENDED and INFINITE rarities." },
       ],
     },
     {
@@ -183,6 +216,16 @@ export default {
     en: ["Summarised from the announcements on the", "official Snipe For Animals Discord"],
   },
   update: [
+    { waktu: "2027-01-02T14:11:06Z", besar: true, kode: [], url: "https://discord.com/channels/1573670144268574863/1573674628704894986/1588922588577406986",
+      id: ["The Timeless Update", "Timeless Dungeon dengan boss OLD YEAR, Clock Eggs, stage Dusk & Dawn, dan New Year Egg. Golden Chest dihapus."],
+      en: ["The Timeless Update", "The Timeless Dungeon with the OLD YEAR boss, Clock Eggs, the Dusk & Dawn stage and the New Year Egg. The Golden Chest is gone."],
+      rincian: {
+        id: ["Timeless Dungeon: tembak Gilded Fang di Ocean untuk mendapat kunci, lalu tembak clock gate untuk masuk", "Clock Eggs: 3 tiap menang, atau 4 kalau tidak pernah mati di pertarungan boss, dengan 6 hewan baru termasuk Paradox", "TIMELESS: peluang 50% tiap menang untuk mengubah satu hewan, dengan 9x Money", "Dusk & Dawn: stage baru dengan 12 hewan, satu hewan Mystery, senjata Dawnbreaker, dan 2 training dummy", "New Year Egg: 6 hewan eksklusif, termasuk Firework Kirin, sampai 16 Januari", "Midnight Monarch: hewan terbatas, hanya ada 2.500", "Timebreaker: skin senjata Legendary baru", "VIP: token harian, VIP shop, 2x offline earnings, dan Velvet Lion", "Golden Chest: dihapus, sedangkan Goblin Gold Mine tetap ada"],
+        en: ["Timeless Dungeon: snipe the Gilded Fang in Ocean to get a key, then shoot a clock gate to enter", "Clock Eggs: 3 per win, or 4 if you never die in the boss fight, with 6 new animals including Paradox", "TIMELESS: a 50% chance per win to turn an animal, worth 9x Money", "Dusk & Dawn: a new stage with 12 animals, a Mystery animal, the Dawnbreaker gun and 2 training dummies", "New Year Egg: 6 exclusive animals, including the Firework Kirin, until 16 January", "Midnight Monarch: a limited animal, only 2,500 available", "Timebreaker: a new Legendary gun skin", "VIP: daily tokens, a VIP shop, 2x offline earnings and the Velvet Lion", "Golden Chest: removed, while the Goblin Gold Mine stays"],
+      } },
+    { waktu: "2027-01-02T14:04:00Z", kode: [], url: "https://discord.com/channels/1573670144268574863/1576250868943290388/1588920984973352961",
+      id: ["Kode PARADOX", "Memberi 2x Training selama 5 menit. Developer tidak menulis batas waktunya."],
+      en: ["The PARADOX code", "It gives 2x Training for 5 minutes. The developer did not give an end date."] },
     { waktu: "2026-12-31T16:15:00Z", kode: ["NEWYEAR"], url: "https://discord.com/channels/1573670144268574863/1576250868943290388/1588229166988398633",
       id: ["Kode NEWYEAR dan TIMELESS", "NEWYEAR memberi Mystery Egg dan berlaku 24 jam, sampai 1 Januari pukul 23.15 WIB. TIMELESS memberi 2x Money selama 5 menit, dan developer tidak menulis batas waktunya."],
       en: ["The NEWYEAR and TIMELESS codes", "NEWYEAR gives a Mystery Egg and lasts 24 hours, until 1 January at 16:15 UTC. TIMELESS gives 2x Money for 5 minutes, and the developer did not give an end date."] },
