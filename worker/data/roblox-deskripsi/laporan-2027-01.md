@@ -762,3 +762,36 @@ Versi 2027-01-02 08:23 UTC · berubah +0/−1 baris
 Kode: tidak ada
 Catatan AI: Tidak ada kode redeem. Ajakan bergabung ke grup NOYO dan bonus koin bukan kode yang bisa diketik; LIKE dan FAVORITE adalah kata kerja ajakan.
 
+## 2027-01-02 10:04 UTC — API (claude-haiku-5-5)
+Dibaca 1 deskripsi · 3 kode · 0 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+### TruckNg · 4978 pemain · [deskripsi](https://www.roblox.com/games/81307032316558/)
+Versi 2027-01-02 09:53 UTC · berubah +12/−11 baris
+  + `🗼 NEW MAP: TOKYO! Neon streets, a giant spiral and an expressway above the city`
+  + `🚗 NEW REALISTIC CARS in Tokyo that crumple, spin and roll over`
+  + `🌧️ PICK YOUR WEATHER: clear, rain, fog or snow`
+  + `🚚 DELIVERIES: haul fuel, logs and a rocket, or race tuna through Tokyo`
+  + `🎨 30 NEW VEHICLES FROM JAPAN: show trucks, sports cars and tiny pickups. Paint them!`
+  + `🚛 140+ VEHICLES: from a free Box Truck to fire trucks`
+  + `💥 REAL DAMAGE: cabs bend where they're hit, tankers explode`
+  + `🗺️ 7 MAPS and a sandbox. Invite friends to your own server`
+  + `🚓 Police chases, or CASUAL without`
+  + `🎁 Play 10 minutes for a free Monster Truck, 1 hour: Fire Engine`
+  + `Early development, so expect bugs. Tell us: SETTINGS > SEND FEEDBACK. We read it all!`
+  + `CODES: 100LIKES, TRUCKS, CRASH`
+  − `🚚 NEW DELIVERY MODE: haul fuel, logs, wind turbine blades and a rocket from the coast to the mountains, day and night, in rain and fog`
+  − `🆓 Try one big delivery truck for free`
+  − `🆕 27 NEW VEHICLES, like the hovering Mesa Hover`
+  − `🚛 110+ VEHICLES: from a free Box Truck to semis, fire trucks and supercars`
+  − `💥 REAL DAMAGE: cabs bend where they're hit, loads break loose, tankers explode`
+  − `🗺️ 6 MAPS, plus a sandbox to wreck trucks in`
+  − `👥 Make your own server and invite friends`
+  − `🚓 REALISTIC with police chases, or CASUAL without`
+  − `🎁 Play 10 minutes for a free Monster Truck, 1 hour for a Fire Engine`
+  − `Still in early development, so expect bugs. Tell us: SETTINGS > SEND FEEDBACK. We read every one!`
+  − `CODES: SNOWDAY, CHRISTMAS, 100LIKES, TRUCKS, CRASH`
+Kode:
+- **100LIKES** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **TRUCKS** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **CRASH** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+

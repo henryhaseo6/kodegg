@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-02T09:13:57.153Z",
+ "updatedAt": "2027-01-02T10:05:19.158Z",
  "v": 1,
  "versi": 1,
  "temuan": [
@@ -50,12 +50,25 @@
      "alasan": "Catatan bilang Bon ganti target tiap 3 detik, tapi pengumuman ini menyebut sekarang Bon fokus satu target selama 6 detik."
     }
    ]
+  },
+  {
+   "id": "1588845194709835868",
+   "game": "bee-swarm-simulator",
+   "waktu": "2027-01-02T00:10:00.761Z",
+   "url": "https://discord.com/channels/427553293862961153/427560506832715796/1588710922564804629",
+   "poin": [
+    {
+     "no": "angka10.5",
+     "bagian": "Yang sedang berlangsung",
+     "teks": "Quest Bee Bear: Baru 3 yang tersedia. Onett menulis sisanya sedang dikerjakan, tanpa tanggal.",
+     "jenis": "berubah",
+     "kutipan": "On servers version 631+, Bee Bear has quests 1-10.",
+     "alasan": "Catatan bilang baru 3 quest Bee Bear yang tersedia, sekarang quest 1-10 sudah ada di server versi 631+."
+    }
+   ]
   }
  ],
  "dibaca": {
-  "1585587607809826917": "f4dd1e5ce035",
-  "1585593068718137438": "97640a1675da",
-  "1585592602500145155": "baafccdd0323",
   "1585602933670551664": "ce31f7bb72ad",
   "1585601198558421136": "5f6d6d8806c8",
   "1585602791211139144": "ca39b03a52d9",
@@ -1215,6 +1228,10 @@
   "1588828847464255569": "e6148efbd0cb",
   "1588828857404751954": "8b06d68e4f4c",
   "1588833337114628180": "f9815252ce7b",
-  "1588834432582815837": "89823a6d4745"
+  "1588834432582815837": "89823a6d4745",
+  "1588845194709835868": "94bdab5fbd38",
+  "1588845883032600618": "ed2adf6d8d7d",
+  "1588845909775483035": "816b32a2abfe",
+  "1588848692910231629": "abc869536583"
  }
 }

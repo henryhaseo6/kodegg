@@ -1,144 +1,148 @@
 {
  "v": 1,
  "game": {
-  "roblox:tukang-parkir-simulator": {
-   "nama": "Tukang Parkir Simulator",
-   "slug": "tukang-parkir-simulator",
-   "pemain": 485,
+  "roblox:deceive": {
+   "nama": "Deceive",
+   "slug": "deceive",
+   "pemain": 1216,
    "jenis": "baru",
-   "sejak": "2027-01-01T17:28:43.176Z",
+   "sejak": "2027-01-02T10:05:42.373Z",
    "kode": [
     {
-     "code": "2099",
+     "code": "COLDCASE2027",
      "reward": null,
      "baru": true,
      "resmi": true,
-     "s": "4258bc9aed",
-     "putusan": "ok"
-    }
-   ],
-   "titip": [
-    {
-     "code": "2099",
-     "reward": "",
-     "firstSeenAt": "2027-01-01T17:23:13.031Z",
-     "resmi": true,
-     "date": "2027-01-01T17:23:13.031Z"
-    }
-   ]
-  },
-  "roblox:get-a-grip": {
-   "nama": "Get A Grip",
-   "slug": "get-a-grip",
-   "pemain": 352,
-   "jenis": "baru",
-   "sejak": "2027-01-02T05:09:33.693Z",
-   "kode": [
-    {
-     "code": "NEWYEAR",
-     "reward": "2,500 Cash + 8 PU rounds + 5 firework rockets",
-     "baru": true,
-     "resmi": true,
-     "s": "cadf929069",
-     "putusan": "ok"
-    },
-    {
-     "code": "APARTMENTS",
-     "reward": "1,000 Cash",
-     "baru": true,
-     "resmi": true,
-     "s": "e1cf91849c",
-     "putusan": "ok"
-    },
-    {
-     "code": "CHRISTMAS",
-     "reward": "1,000 Cash",
-     "resmi": true,
-     "s": "47abd8ea88",
-     "putusan": "ok"
-    }
-   ],
-   "titip": [
-    {
-     "code": "APARTMENTS",
-     "reward": "1,000 Cash",
-     "sejak": "2027-01-01T17:11:30.335Z",
-     "resmi": true,
-     "date": "2027-01-01T17:11:30.335Z"
-    },
-    {
-     "code": "NEWYEAR",
-     "reward": "2,500 Cash + 8 PU rounds + 5 firework rockets",
-     "sejak": "2027-01-02T04:58:35.636Z",
-     "resmi": true,
-     "date": "2027-01-02T04:58:35.636Z"
-    }
-   ]
-  },
-  "roblox:survive-dr-doom": {
-   "nama": "Survive Dr Doom",
-   "slug": "survive-dr-doom",
-   "pemain": 1814,
-   "jenis": "baru",
-   "sejak": "2027-01-02T08:28:27.949Z",
-   "kode": [
-    {
-     "code": "21KLIKES",
-     "reward": "3 Lucky Spins",
-     "baru": true,
-     "resmi": true,
-     "s": "0c51dd8fe3",
+     "s": "bf8130eabc",
      "bukti": {
       "sumber": [],
       "resmi": [
        {
-        "asal": "Survive Dr. Doom #codes",
-        "waktu": "2027-01-02T08:20:00.581Z",
-        "url": "https://discord.com/channels/1579728667465224235/1579749191628882000/1588834234347425926",
-        "teks": "<@&1579747315252592731> 🎉 We hit **21,000 likes**! New code: **`21KLIKES`** — 3 Lucky Spins\n🔑 ACTIVE CODES\n**`ODINBROTHERS`** — $5,000 Cash • 2 Lucky Spins • 10 Class Spins • 1 Daily Spin\n*ends <t:1798916400:R>*\n\n**`UPDATE6-15MIN`** — $5,000 Cash • 3 Lucky Spins • 15 Class Spins • 2 Daily Spins\n*stay 15 min in one server, ends <t…"
+        "asal": "Deceive #codes",
+        "waktu": "2027-01-02T09:42:37.320Z",
+        "url": "https://discord.com/channels/1575988472617902331/1577741723176534186/1588855024417509457",
+        "teks": "COLDCASE2027"
        }
       ]
      }
     },
     {
-     "code": "20KLIKES",
-     "reward": "3 Lucky Spins",
-     "baru": true,
+     "code": "3MDECEIVE",
+     "reward": null,
      "resmi": true,
-     "s": "f8a7e82e12",
-     "putusan": "ok"
+     "s": "00f9775c94",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "Deceive #codes (dimasukkan manual)",
+        "waktu": "2026-12-20T19:04:25Z",
+        "url": "https://discord.com/channels/1575988472617902331/1577741723176534186/1584285365601046649",
+        "teks": "3MDECEIVE"
+       }
+      ]
+     }
     },
     {
-     "code": "ODINBROTHERS",
-     "reward": "$5,000 Cash + 2 Lucky Spins + 10 Class Spins + 1 Daily Spin",
-     "endsAt": "2027-01-02T19:00:00.000Z",
+     "code": "COMMUNITY",
+     "reward": null,
      "resmi": true,
-     "s": "ccd3b56193",
-     "putusan": "ok"
+     "s": "ac8a1b4a4c",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "Deceive #codes (dimasukkan manual)",
+        "waktu": "2026-12-17T18:21:01Z",
+        "url": "https://discord.com/channels/1575988472617902331/1577741723176534186/1583187277029449769",
+        "teks": "COMMUNITY"
+       },
+       {
+        "asal": "Deceive #announcements",
+        "waktu": "2026-12-27T20:46:44.012Z",
+        "url": "https://discord.com/channels/1575988472617902331/1576008005982355509/1586847826363556014",
+        "teks": "…> \n\n## Colors!! 🌈\nColor roles have now been added to the server! They are the same eight colors you see in the game.\nIf you want a color head to __**Channels and Roles**__ to find them! Pick one of the eight colors and enjoy.\n\nThank you all for being a great community, this is my treat to all of you!"
+       }
+      ]
+     }
     },
     {
-     "code": "UPDATE6-15MIN",
-     "reward": "$5,000 Cash + 3 Lucky Spins + 15 Class Spins + 2 Daily Spins",
-     "endsAt": "2027-01-02T19:00:00.000Z",
+     "code": "Christmas2026",
+     "reward": "5 Christmas cases",
      "resmi": true,
-     "s": "71b8926dc9",
-     "putusan": "ok"
+     "s": "6d845f376d",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "Deceive #codes (dimasukkan manual)",
+        "waktu": "2026-12-03T17:24:04Z",
+        "url": "https://discord.com/channels/1575988472617902331/1577741723176534186/1578099516895268985",
+        "teks": "5 Christmas cases code - Christmas2026"
+       }
+      ]
+     }
+    },
+    {
+     "code": "BETA",
+     "reward": null,
+     "resmi": true,
+     "s": "43fca4355b",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "resmi": [
+       {
+        "asal": "Deceive #announcements (dimasukkan manual)",
+        "waktu": "2026-12-02T17:34:32Z",
+        "url": "https://discord.com/channels/1575988472617902331/1576008005982355509/1577739761177596010",
+        "teks": "Guys use code BETA and DECEIVE in shop/codes"
+       },
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "…he right one.\n\n><>-INFECTED-<><\n\"It's already inside.\"\n\nBlend in. Lie. Pick your moment, then transform and tear through them. In the dark every voice sounds the same, so nobody knows who's talking.\n\nHawthorn Asylum is waiting. Not everyone walks out.\n\nCODES: BETA, DECEIVE"
+       }
+      ]
+     }
+    },
+    {
+     "code": "DECEIVE",
+     "reward": null,
+     "resmi": true,
+     "s": "ed7a8b4c35",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "resmi": [
+       {
+        "asal": "Deceive #announcements (dimasukkan manual)",
+        "waktu": "2026-12-02T17:34:32Z",
+        "url": "https://discord.com/channels/1575988472617902331/1576008005982355509/1577739761177596010",
+        "teks": "Guys use code BETA and DECEIVE in shop/codes"
+       },
+       {
+        "asal": "Deceive #announcements",
+        "waktu": "2027-01-01T22:51:13.678Z",
+        "url": "https://discord.com/channels/1575988472617902331/1576008005982355509/1588691095741534451",
+        "teks": "# 🚨 THE RANKED UPDATE IS LIVE.\n\n<@&1576015162014699700> \n\nIt’s time to prove who actually runs the lobby. The **Ranked Update** for **Deceive** is officially out-packed with a brand-new grind, fresh currency, new cases, and upgraded monster animations.\n\n### 🏆 Ranked Mode\nClimb **8 ranks**, starting from **Pawn** all the way up to **Deceiver**:\n> Pawn → Witness → Suspect → Liar → Trickster → Manipu…"
+       },
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "><> GAME IS IN ALPHA, EXPECT BUGS AND CHANGES <><\nCaught a bug on video? Drop it in #bug-reports in our server!\n\nDeceive is a social deduction horror game. Someone among you is infected. They look like you. They talk like you. And when the lights go out, they hunt.\n\n><>-INNOCENT-<><\n\"Nobody remembers how they got here.\"\n\nFix the breaker boxes, pull the exit levers and make it t…"
+       }
+      ]
+     }
     }
    ],
    "titip": [
     {
-     "code": "21KLIKES",
-     "reward": "3 Lucky Spins",
-     "sejak": "2027-01-02T08:20:00.581Z",
+     "code": "COLDCASE2027",
+     "reward": "",
+     "sejak": "2027-01-02T09:42:37.320Z",
      "resmi": true,
-     "date": "2027-01-02T08:20:00.581Z"
-    },
-    {
-     "code": "20KLIKES",
-     "reward": "3 Lucky Spins",
-     "sejak": "2027-01-02T08:20:00.581Z",
-     "resmi": true,
-     "date": "2027-01-02T08:20:00.581Z"
+     "date": "2027-01-02T09:42:37.320Z"
     }
    ]
   }
