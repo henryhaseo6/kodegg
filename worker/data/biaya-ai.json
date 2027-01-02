@@ -193,15 +193,16 @@
    "discord-cepat:saring": 0.006231,
    "discord-cepat:entri": 0.457615,
    "discord-cepat:periksa": 0.116122,
-   "update-codes:deskripsi": 0.003384,
-   "update-codes:ringkasan": 0.045368,
-   "update-codes:periksa": 0.011466,
-   "update-codes:catatan": 0.03003,
-   "update-codes:saring": 0.022953,
+   "update-codes:deskripsi": 0.003956,
+   "update-codes:ringkasan": 0.061748,
+   "update-codes:periksa": 0.049202,
+   "update-codes:catatan": 0.055502,
+   "update-codes:saring": 0.040242,
    "discord-cepat:kode": 0.051352,
    "discord-cepat:ringkasan": 0.03141,
-   "update-codes:kode": 0.005698,
-   "update-codes:panduan": 0.083536
+   "update-codes:kode": 0.013792,
+   "update-codes:panduan": 0.158656,
+   "update-codes:entri": 0.06281
   }
  }
 }

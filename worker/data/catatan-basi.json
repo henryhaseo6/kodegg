@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-02T04:07:00.895Z",
+ "updatedAt": "2027-01-02T05:08:04.093Z",
  "v": 1,
  "versi": 1,
  "temuan": [
@@ -52,42 +52,55 @@
    ]
   },
   {
-   "id": "1588756312408334478",
-   "game": "project-bikelife",
-   "waktu": "2027-01-02T03:02:16.529Z",
-   "url": "https://discord.com/channels/1515766175471112323/1515766176171561050/1588754273917735085",
+   "id": "1588783979387949137",
+   "game": "nikki",
+   "waktu": "2027-01-02T04:50:22.970Z",
+   "url": "https://discord.com/channels/1245702850340978751/1248178957258330173/1588781480023298080",
    "poin": [
     {
-     "no": "mendatang2",
-     "bagian": "Yang akan datang",
-     "teks": "Update Tahun Baru, 2 Januari sekitar 08.00 sampai 10.00 WIB — Jamnya perkiraan dari developer. Isinya lebih dari 20 fitur, perbaikan, dan peningkatan, ditambah sekitar 10 motor baru. Belanjakan Candy Canes sebelum itu, karena pemain memperkirakan event Natal ikut berakhir.",
+     "no": "angka2.ket",
+     "bagian": "Outfit 5-star yang belum pernah rerun",
+     "teks": "Ada 22 outfit dari versi sebelum 3.0 yang belum kembali. Urut dari yang paling lama menunggu. Developer belum mengumumkan jadwal rerun berikutnya.",
      "jenis": "berubah",
-     "kutipan": "The upcoming Project Bikelife update has been delayed by an additional 2 to 4 hours.",
-     "alasan": "Catatan menulis update 2 Januari sekitar 08.00 sampai 10.00 WIB, tapi pengumuman ini menunda update 2 sampai 4 jam."
+     "kutipan": "to obtain the 5-star outfit Rainfall & Blossoms and the 4-star outfit Grains of Yesterday!",
+     "alasan": "Catatan bilang ada 22 outfit 5-star yang belum kembali dan belum ada jadwal rerun, tapi sekarang Rainfall & Blossoms sudah dijadwalkan rerun."
     },
+    {
+     "no": "angka2.5",
+     "bagian": "Outfit 5-star yang belum pernah rerun",
+     "teks": "Rainfall & Blossoms: Versi 1.10, September 2025. Floral Message: Floating.",
+     "jenis": "berubah",
+     "kutipan": "to obtain the 5-star outfit Rainfall & Blossoms and the 4-star outfit Grains of Yesterday!",
+     "alasan": "Catatan bilang Rainfall & Blossoms belum pernah rerun, sekarang sudah ada rerun di event Blossom on the Breeze."
+    },
+    {
+     "no": "angka3.6",
+     "bagian": "Cara kerja Resonance",
+     "teks": "Epiphany Crystal: Hanya bisa dipakai di banner 4-star terbatas. Yang belum terpakai tidak hangus.",
+     "jenis": "berubah",
+     "kutipan": "During the event, use Rhythm Exclusive Revelation Gems, Limited-Time Revelation Crystals, Epiphany Crystals, Lingering Crystals or Revelation Crystals to resonate in \"Blossom on the Breeze.\"",
+     "alasan": "Catatan bilang Epiphany Crystal hanya bisa dipakai di banner 4-star terbatas, tapi pengumuman ini memakainya di event rerun Blossom on the Breeze."
+    }
+   ]
+  },
+  {
+   "id": "1588783624889569351",
+   "game": "get-a-grip",
+   "waktu": "2027-01-02T04:58:35.636Z",
+   "url": "https://discord.com/channels/962331206509281310/1560314485917614150/1588783546414268511",
+   "poin": [
     {
      "no": "angka6.ket",
-     "bagian": "Update berikutnya",
-     "teks": "Jadwal dan ringkasan isinya dari developer pada 1 Januari. Dalam WIB, rilisnya 2 Januari sekitar pukul 08.00 sampai 10.00. Sisanya kabar dari pemain dan staf di chat, jadi bisa berubah.",
+     "bagian": "Event Natal 2026",
+     "teks": "Berjalan sejak 12 Desember. Tanggal berakhirnya belum diumumkan.",
      "jenis": "berubah",
-     "kutipan": "The upcoming Project Bikelife update has been delayed by an additional 2 to 4 hours.",
-     "alasan": "Catatan menulis rilis 2 Januari sekitar pukul 08.00 sampai 10.00 WIB, tapi sekarang jadwalnya mundur 2 sampai 4 jam."
-    },
-    {
-     "no": "angka6.1",
-     "bagian": "Update berikutnya",
-     "teks": "Tanggal: 1 Januari 2027, sekitar pukul 8 sampai 10 malam waktu EST. Beberapa update sebelumnya pernah mundur, jadi siapkan diri untuk itu.",
-     "jenis": "berubah",
-     "kutipan": "The upcoming Project Bikelife update has been delayed by an additional 2 to 4 hours.",
-     "alasan": "Catatan menulis sekitar pukul 8 sampai 10 malam EST, tapi jadwal update ini sekarang mundur 2 sampai 4 jam."
+     "kutipan": "The cocoa hunt and the Christmas gift are over",
+     "alasan": "Catatan bilang tanggal berakhir event Natal 2026 belum diumumkan, tapi sekarang pengumuman menyebut cocoa hunt dan hadiah Natal sudah berakhir."
     }
    ]
   }
  ],
  "dibaca": {
-  "1585510390601613384": "6dc73b0421b6",
-  "1585516895807995929": "5c2b5cb8647b",
-  "1585516772302397472": "4d7d3bf3bab4",
   "1585552099301654609": "277f183d18a2",
   "1585538524495745119": "396fb30710c7",
   "1585553174138191993": "3e7ca7529315",
@@ -1227,6 +1240,24 @@
   "1588755113282117679": "7934b96110f7",
   "1588754357925715989": "7e0759c51315",
   "1588754477857509450": "cd343be5bb97",
-  "1588761700075831429": "25f137e805fc"
+  "1588761700075831429": "25f137e805fc",
+  "1588783624889569351": "f5e9c4d38920",
+  "1588783435147771938": "67cbddc4d682",
+  "1588778285804953694": "edfc7fb0d7e0",
+  "1588778286404604008": "fab744e67cbd",
+  "1588778285641367626": "c4c176c64b18",
+  "1588778287658704967": "9391a6580b62",
+  "1588771810076524678": "99154a7b637b",
+  "1588778397562048602": "51704bf27990",
+  "1588778284877881388": "c05d9327260e",
+  "1588776933678653562": "c673ba64ce31",
+  "1588781616132661359": "71591deeb6f8",
+  "1588783979387949137": "a40601b3d707",
+  "1588783511731703881": "c60a9074596a",
+  "1588777103862796372": "f97c6e678799",
+  "1588771364117020763": "cdc2b15509b5",
+  "1588771501660971199": "b6f588d66991",
+  "1588771559449825341": "f24a60b9e1a8",
+  "1588775340245909557": "02d40a17b6c6"
  }
 }
