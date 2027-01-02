@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-02T16:29:00.358Z",
+ "updatedAt": "2027-01-02T16:58:30.081Z",
  "v": 1,
  "versi": 1,
  "temuan": [
@@ -80,6 +80,30 @@
      "jenis": "berubah",
      "kutipan": "35x Water Bucket for F2P",
      "alasan": "Catatan bilang ember gratis maksimal 25x, tapi pengumuman ini menyebut Water Bucket untuk F2P sampai 35x."
+    }
+   ]
+  },
+  {
+   "id": "1588957657828540207",
+   "game": "volleyballlegends",
+   "waktu": "2027-01-02T16:30:27.032Z",
+   "url": "https://www.roblox.com/events/5347638120422703767",
+   "poin": [
+    {
+     "no": "lain7",
+     "bagian": "KUMO paling lama tak terpilih",
+     "teks": "KUMO kalah di keempat voting yang diikutinya sejak November, dan belum pernah kembali sejak Juni 2026. Kalau kamu menunggunya, ikut voting di Discord resminya.",
+     "jenis": "berubah",
+     "kutipan": "KUMO IS BACK",
+     "alasan": "Catatan bilang KUMO belum kembali sejak Juni 2026, tapi pesan ini menyebut KUMO sudah kembali lagi."
+    },
+    {
+     "no": "angka8.23",
+     "bagian": "Kapan tiap style terakhir kembali",
+     "teks": "KUMO: 13 sampai 27 Juni 2026, rilis pertamanya.",
+     "jenis": "berubah",
+     "kutipan": "KUMO IS BACK",
+     "alasan": "Catatan mencatat KUMO terakhir tersedia 13 sampai 27 Juni 2026, sekarang ada kembalinya lagi di awal Januari 2027."
     }
    ]
   }
@@ -1262,6 +1286,8 @@
   "1588950514039529707": "59d1fe95a5d7",
   "1588953148708740767": "9b5a59ea2d6e",
   "1588954756863500453": "96594c96212b",
-  "1588955271697408182": "c03f4924190b"
+  "1588955271697408182": "c03f4924190b",
+  "1588959009061293194": "477bc58f182e",
+  "1588957657828540207": "f3f94fc22ae7"
  }
 }

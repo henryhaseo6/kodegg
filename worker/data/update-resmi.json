@@ -1,9 +1,25 @@
 {
- "updatedAt": "2027-01-02T16:22:07.638Z",
+ "updatedAt": "2027-01-02T16:58:30.070Z",
  "v": 1,
  "versi": 5,
  "update": {
   "1-anime-destroy-planet": [
+   {
+    "id": "1588957623125185118",
+    "waktu": "2027-01-02T16:30:18.758Z",
+    "url": "https://www.roblox.com/events/1270345518482064027",
+    "jenis": "event",
+    "sampai": "2027-01-02",
+    "selesai": "2027-01-02T18:15:18.758Z",
+    "judul": {
+     "id": "NEW WORLD dibuka bersama event ADMIN ABUSE",
+     "en": "NEW WORLD opens alongside an ADMIN ABUSE event"
+    },
+    "isi": {
+     "id": "ADMIN ABUSE dimulai 30 menit setelah NEW WORLD terbuka, dengan x2 WINS dan x2 POWER selama satu jam, BLACK HOLE raksasa, Alien INVASIONS, VOID HYDRA, LIVING PLANET, serta hadiah gratis bagi yang ikut bertarung.",
+     "en": "ADMIN ABUSE starts 30 minutes after the NEW WORLD opens, with x2 WINS and x2 POWER for a full hour, a giant BLACK HOLE, Alien INVASIONS, the VOID HYDRA, the LIVING PLANET, and free rewards for everyone who fights."
+    }
+   },
    {
     "id": "1585930238444469506",
     "waktu": "2026-12-25T08:00:34.004Z",
@@ -14436,34 +14452,35 @@
    {
     "id": "1588915750431756298",
     "waktu": "2027-01-02T13:33:31.244Z",
-    "url": "https://discord.com/channels/1561382357146144938/1561382360916688908/1588913131986493460",
-    "jenis": "jadwal",
+    "url": "https://www.roblox.com/events/2147257539834807039",
+    "jenis": "update",
     "judul": {
      "id": "Update 2.9.8: Community Requests & QoL 2",
      "en": "Update 2.9.8: Community Requests & QoL 2"
     },
     "isi": {
-     "id": "Dijadwalkan rilis 2 Januari 2027 pukul 16:33 UTC. Game akan mendukung 5 bahasa baru, dan Parking mendapat Sell All serta pengurutan yang lebih baik.",
-     "en": "Scheduled to release on 2 January 2027 at 16:33 UTC. The game will support 5 new languages, and Parking gets Sell All and improved sorting."
+     "id": "Update 2.9.8 sudah rilis dengan 5 bahasa baru, dan Parking mendapat Sell All serta pengurutan mobil yang lebih baik.",
+     "en": "Update 2.9.8 is out with 5 new languages, and Parking gets Sell All and better car sorting."
     },
     "rincian": {
      "id": [
-      "Bahasa: Español, Português, Русский, Bahasa Indonesia, dan ไทย, mengikuti bahasa akun Roblox. Nama mobil dan rarity tetap dalam bahasa Inggris",
-      "Sell All: jual beberapa mobil yang diparkir sekaligus. Mobil Legendary, Mythic, Limited, modified, locked, dan podium otomatis dilindungi",
-      "Sorting: mobil dengan pendapatan tertinggi diprioritaskan di podium",
-      "Pindah mobil: seret mobil ke nomor lantai untuk memindahkannya ke sana",
-      "Event Rewards: 30 menit pendapatan Cash untuk tiap event baru kalau notifikasi diaktifkan",
-      "Perbaikan: mobil tidak lagi tumpang tindih atau berkedip saat diurutkan atau pindah lantai, salah jual mobil, badge NEW yang muncul tiap masuk game, dan terjemahan otomatis nama mobil dan nama pemain"
+      "Bahasa: Spanish, Portuguese, Russian, Indonesian, dan Thai, dengan pemilihan bahasa otomatis",
+      "Sell All: tersedia di Parking dan di menu My Cars",
+      "Sorting: pengurutan mobil dan penempatan di podium lebih baik",
+      "Pindah mobil: memindahkan mobil antar lantai Parking lebih mudah",
+      "Event Rewards: Cash gratis kalau notifikasi event diaktifkan",
+      "Perbaikan: peningkatan Parking dan perbaikan bug"
      ],
      "en": [
-      "Languages: Español, Português, Русский, Bahasa Indonesia and ไทย, following your Roblox account language. Car names and rarities stay in English",
-      "Sell All: sell multiple parked cars at once. Legendary, Mythic, Limited, modified, locked and podium cars are automatically protected",
-      "Sorting: your highest-earning cars take priority on podiums",
-      "Moving cars: drag a car onto a floor number to move it there",
-      "Event Rewards: 30 minutes of Cash income for each new event when you enable notifications",
-      "Fixes: cars no longer overlap or flicker when sorting or switching floors, selling the wrong car, the NEW badge showing on every join, and automatic translation of car names and player nicknames"
+      "Languages: Spanish, Portuguese, Russian, Indonesian and Thai, with automatic language selection",
+      "Sell All: available in Parking and in the My Cars menu",
+      "Sorting: improved car sorting and podium placement",
+      "Car transfers: moving cars between parking floors is easier",
+      "Event Rewards: free Cash for enabling event notifications",
+      "Fixes: Parking improvements and bug fixes"
      ]
-    }
+    },
+    "besar": true
    },
    {
     "id": "1587908594890711194",
@@ -18992,6 +19009,20 @@
   ],
   "volleyballlegends": [
    {
+    "id": "1588957657828540207",
+    "waktu": "2027-01-02T16:30:27.032Z",
+    "url": "https://www.roblox.com/events/5347638120422703767",
+    "jenis": "update",
+    "judul": {
+     "id": "KUMO and New Years Bundle",
+     "en": "KUMO and New Years Bundle"
+    },
+    "isi": {
+     "id": "KUMO kembali dengan Masteries, disertai 2x Lucky Weekend dan New Years Bundle.",
+     "en": "KUMO is back with Masteries, alongside a 2x Lucky Weekend and a New Years Bundle."
+    }
+   },
+   {
     "id": "1588598803244650618",
     "waktu": "2027-01-01T16:30:34.868Z",
     "url": "https://discord.com/channels/1328110081136398427/1328110082226913470/1588595302829654238",
@@ -22366,7 +22397,12 @@
   "1588951058275635282": "57257d52761b",
   "1588954375416709292": "59d1fe95a5d7",
   "1588954756863500453": "96594c96212b",
-  "1588955271697408182": "c03f4924190b"
+  "1588955271697408182": "c03f4924190b",
+  "1588961903663775868": "78b63ef01c25",
+  "1588957689147604408": "a415c4c31b86",
+  "1588957623125185118": "79b30763274b",
+  "1588957657828540207": "f3f94fc22ae7",
+  "1588959009061293194": "477bc58f182e"
  },
  "grupPada": [
   "2027-01-02T11:59:50.926Z",

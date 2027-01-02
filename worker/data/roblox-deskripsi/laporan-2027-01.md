@@ -1172,3 +1172,15 @@ Kode:
 - BARU · **5000LIKES** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
 - **1MVISITS** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
 
+## 2027-01-02 16:58 UTC — API (claude-haiku-5-5)
+Dibaca 1 deskripsi · 2 kode · 0 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+### Superhero Doomsday Survival · 10607 pemain · [deskripsi](https://www.roblox.com/games/74102227094730/)
+Versi 2027-01-02 16:53 UTC · berubah +1/−1 baris
+  + `CODES (type them exactly like this in the SHOP):`
+  − `CODES:`
+Kode:
+- **5000LIKES** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **1MVISITS** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+Catatan AI: Hadiah kedua kode tidak disebutkan dalam deskripsi.
+

@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-02T16:23:05.229Z",
+ "updatedAt": "2027-01-02T16:52:41.636Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -37,7 +37,7 @@
   "1584114733475438642": "1588951058275635282",
   "1584467313623699549": "1588530647071326421",
   "1584487925129805874": "1588833337114628180",
-  "1584636479571886150": "1588948672413048985",
+  "1584636479571886150": "1588961903663775868",
   "1584951581517021235": "1588894256364257451",
   "1585613661584494734": "1588311497732259973",
   "1585708586577952921": "1588828857404751954",
@@ -3818,21 +3818,6 @@
     }
    ],
    "cuplikan": "@everyone <a:peepoChristmasGift:914124170110074890> Thanks to everyone that attended the **Christmas Auction** event. We hope you liked the Winter St. Moritz map! It's became evident you guys really love the special editions of cars so we're focused on expanding upon that & more ",
-   "ai": true
-  },
-  {
-   "id": "1586605730226507797",
-   "waktu": "2026-12-27T04:43:35.077Z",
-   "game": "steal-an-anime-pack",
-   "platform": "roblox",
-   "server": "Steal an Anime Pack",
-   "url": "https://discord.com/channels/1563463451089571970/1563855255832367184/1586605442002325597",
-   "channelAsal": null,
-   "kode": [],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "huge credits to : <@823912876892225548>",
    "ai": true
   },
   {
@@ -22903,38 +22888,12 @@
    "channelAsal": "Mobile Legends: Bang Bang #official-news",
    "kode": [],
    "kuota": 1,
-   "gambar": 1,
    "kanal": "1584114733475438642",
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "M8 Lucky Gift kicks off on 01/01! Exclusive M Championship rewards are up for grabs! Draw with Golden Tickets for a chance to win M6-exclusive skins: Claude \"Cosmic Blaze\" (PRIME), Claude \"Challenger's Spark\" (EPIC), and Claude \"Challenger's Flare\" (Painted Skin). You can also wi",
    "ai": true,
-   "gambarSejak": "2027-01-02T14:52:53.332Z",
-   "ocr": {
-    "selesai": true,
-    "versi": 2,
-    "tanpaKode": true,
-    "waktu": "2027-01-02T15:15:14.748Z",
-    "gambar": 1,
-    "jejak": [
-     "STA",
-     "MOBILE",
-     "VtEGENDS",
-     "MM8",
-     "WORLD CHAMPIONSHIP",
-     "WIN EXCLUSIVE",
-     "M CHAMPIONSHIP REWARDS",
-     "M8 LUCKY GIFT 01/01-02/07",
-     "SPRINE",
-     "FIGURINES RETURN",
-     "IN LIMITED QUANTITIES",
-     "OMBUL",
-     "°M62",
-     "TAND ABOVE",
-     "STAND ABOVE",
-     "STAND ABOVE"
-    ]
-   }
+   "dihapus": true
   },
   {
    "id": "1588932346709540949",
@@ -23322,6 +23281,23 @@
    "kandidat": [],
    "cuplikan": "# BUG FIXES | THE ETERNAL WAR Thank you to everyone who filled in the bug form. Here is what we fixed from your reports. **ACTIVE FRONT & ASSAULT** - Commander no longer gets stuck inside the main building - The way to the commander fight is no longer blocked - New Order soldiers",
    "ai": true
+  },
+  {
+   "id": "1588961903663775868",
+   "waktu": "2027-01-02T16:47:19.318000+00:00",
+   "game": "mlbb",
+   "platform": "mobile",
+   "server": "Mobile Legends: Bang Bang",
+   "url": "https://discord.com/channels/342452785658331137/499431303482179584/1588931153245765665",
+   "channelAsal": "Mobile Legends: Bang Bang #official-news",
+   "kode": [],
+   "kuota": 1,
+   "gambar": 1,
+   "kanal": "1584636479571886150",
+   "kandidat": [],
+   "cuplikan": "M8 Lucky Gift kicks off on 01/01! Exclusive M Championship rewards are up for grabs! Draw with Golden Tickets for a chance to win M6-exclusive skins: Claude \"Cosmic Blaze\" (PRIME), Claude \"Challenger's Spark\" (EPIC), and Claude \"Challenger's Flare\" (Painted Skin). You can also wi",
+   "ai": true,
+   "gambarSejak": "2027-01-02T16:52:41.602Z"
   }
  ]
 }
