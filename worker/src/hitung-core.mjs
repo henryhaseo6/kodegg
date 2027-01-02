@@ -79,7 +79,7 @@ export const POLA = {
   // rincian (hitung-halaman.mjs): dibentuk server dari alamat yang sudah dicocokkan
   "masuk-hal": /^[a-z]{1,20}>(id|en)[a-z0-9/-]{0,160}$/,
   pindah: /^(id|en)[a-z0-9/-]{0,160}>(id|en)[a-z0-9/-]{0,160}$/,
-  klik: new RegExp(`^${PATH}>(${BAGIAN.join("|")})$`),
+  klik: new RegExp(`^(id|en)[a-z0-9/-]{0,160}>(${BAGIAN.join("|")})$`),
 };
 export const JENIS = Object.keys(POLA);
 export const MAKS_EVENT = 20; // kejadian per kiriman
@@ -110,7 +110,7 @@ export const rapikanCari = (s) =>
  * bentuk kirimannya sendiri salah. `gameSah` (Set "roblox/fisch", …): bila
  * diberikan, kunci salin & cari-klik harus menunjuk game yang benar-benar ada.
  * `negara`: kode negara dari Cloudflare, ditempelkan ke kunci jenis sumber.
- * `jalur`: pemeriksa alamat halaman (jalurSah). Tanpa itu atau tanpa `gameSah`, rincian dibuang.
+ * `jalur`: pemeriksa alamat halaman (jalurSah). Tanpa itu, rincian dibuang.
  */
 export function saring(e, { gameSah = null, negara = null, jalur = null } = {}) {
   if (!Array.isArray(e) || e.length === 0 || e.length > MAKS_EVENT) return null;
@@ -121,7 +121,7 @@ export function saring(e, { gameSah = null, negara = null, jalur = null } = {}) 
     if (!JENIS.includes(j) || typeof k0 !== "string") continue;
     // Satu halaman dimasuki sekali, dari satu tempat.
     if (SEKALI.includes(j) && [...out.keys()].some((x) => x.startsWith(`${j}\u0000`))) continue;
-    const k = bentukKunci(j, k0, { negara, jalur, gameSah });
+    const k = bentukKunci(j, k0, { negara, jalur });
     if (!k || !POLA[j].test(k)) continue;
     if (gameSah && JENIS_GAME.includes(j) && !gameSah.has(pathGame(k))) continue;
     const kunci = `${j}\u0000${k}`;
@@ -132,7 +132,7 @@ export function saring(e, { gameSah = null, negara = null, jalur = null } = {}) 
 
 const SEKALI = [...JENIS_SUMBER, "masuk-hal", "pindah"];
 /** Kiriman browser → kunci yang disimpan; null bila tak sah. */
-function bentukKunci(j, k, { negara, jalur, gameSah }) {
+function bentukKunci(j, k, { negara, jalur }) {
   if (JENIS_SUMBER.includes(j)) {
     const s = namaSumber(k);
     return s && `${s}>${kodeNegara(negara)}`;
@@ -141,7 +141,7 @@ function bentukKunci(j, k, { negara, jalur, gameSah }) {
   if (!JENIS_RINCI.includes(j)) return k;
   const i = k.indexOf(">"), kiri = k.slice(0, i), kanan = k.slice(i + 1);
   if (i < 0 || !jalur) return null;
-  if (j === "klik") return gameSah?.has(kiri) ? k : null;
+  if (j === "klik") return jalur(kiri) && `${jalur(kiri)}>${kanan}`;
   const dari = j === "pindah" ? jalur(kiri) : sumberRingkas(kiri), ke = jalur(kanan);
   return dari && ke && dari !== ke ? `${dari}>${ke}` : null;
 }

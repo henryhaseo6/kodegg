@@ -13,8 +13,10 @@ import { DatabaseSync } from "node:sqlite";
 import { onRequestGet } from "../../functions/api/ringkasan.js";
 import { hariWIB, pastikanSkema as skemaApp } from "../src/app-hitung-core.mjs";
 import { pastikanSkema } from "../src/hitung-core.mjs";
+import { BAGIAN } from "../src/hitung-halaman.mjs";
 import { batasHari, ringkasHari } from "../src/ringkasan-hari.mjs";
-import { hariSebelum, penamaan, susunLaporan } from "../src/laporan-pengunjung.mjs";
+import { susunHalaman } from "../src/laporan-halaman.mjs";
+import { KLIK, MULAI, hariSebelum, jangkar, penamaan, susunLaporan } from "../src/laporan-pengunjung.mjs";
 
 const AKAR = resolve(dirname(fileURLToPath(import.meta.url)), "../..");
 function d1() {
@@ -72,7 +74,8 @@ const hariUji = (kali, tambahan = {}) => ({
     "masuk-salin": { "google>ID": 4 * kali },
     "masuk-hal": { "chatgpt>en/roblox/grimwilds/guide": 30 * kali },
     pindah: { "en/roblox/grimwilds/guide>en/roblox/grimwilds": 9 * kali },
-    klik: { "roblox/grimwilds>discord": 7 * kali, "roblox/fisch>discord": 2 * kali },
+    klik: { "en/roblox/grimwilds/guide>discord": 7 * kali, "en/roblox/grimwilds/guide>isi": 20 * kali, "id/roblox/fisch>discord": 2 * kali },
+    "cari-klik": { "roblox/fisch": 2 * kali, "kode:roblox/fisch": kali },
     buka: { "roblox/grimwilds": 100 * kali, "roblox/fisch": 10 },
     salin: { "roblox/fisch": 5 * kali, "semua:roblox/fisch": kali },
     ...tambahan,
@@ -121,6 +124,45 @@ test("laporan hari Minggu memuat ringkasan seminggu, dibanding minggu sebelumnya
   assert.match(teks, /## Seminggu: Datang dari mana/);
 });
 
+test("laporan per halaman: setiap halaman yang dibuka orang muncul, lengkap dengan asal, yang dipakai, dan lanjutannya", () => {
+  const isi = { "2027-01-12": hariUji(2), "2027-01-11": hariUji(1) };
+  isi["2027-01-12"].halaman["en"] = [3, 1, 1, 0, 30, 3];
+  isi["2027-01-12"].halaman["en/codes"] = [0, 0, 0, 0, 5, 0]; // cuma sisa detik dari kemarin
+  const teks = susunHalaman({ hari: "2027-01-12", data: (h) => isi[h] ?? null, nama: NAMA });
+  assert.match(teks, /^# Laporan per halaman, Selasa, 12 Januari 2027\n/);
+  assert.match(teks, /\*\*3 halaman\*\* dibuka orang, total \*\*143 kali\*\* \(sehari sebelumnya 70, naik 104%\)/);
+  assert.match(teks, /\| \[Grimwilds\]\(#grimwilds\) \| 120 \| 60 \| 1 \| 40 mnt 0 dtk \| 0 \| 0 \|\n\| \[Fisch\]\(#fisch\) \| 20 \| 10 \| 1 \| 30 mnt 0 dtk \| 12 \| 6 \|/);
+  const blok = teks.slice(teks.indexOf("### [Panduan (EN)](https://kodegg.com/en/roblox/grimwilds/guide/)"), teks.indexOf("## Fisch"));
+  assert.match(blok, /- \*\*Dibuka 120 kali\*\* \(sehari sebelumnya 60, naik 100%\), 25% dari HP atau tablet/);
+  assert.match(blok, /rata-rata 20 dtk, total 40 mnt 0 dtk\. 20% bertahan 30 detik atau lebih/);
+  assert.match(blok, /33% sampai separuh, 10% sampai habis/);
+  assert.match(blok, /- \*\*Datang dari:\*\* ChatGPT 60\n/);
+  assert.match(blok, /- \*\*Dipakai:\*\* Daftar isi 40 \(33%\), Discord 14 \(12%\)\n/);
+  assert.match(blok, /- \*\*Lanjut ke:\*\* kode \(EN\) 18\. 15% membuka halaman lain/);
+  assert.match(teks, /## Halaman lain\n\n1 halaman, dibuka 3 kali/);
+  assert.doesNotMatch(teks, /undefined|NaN|\bnull\b|—|kodegg\.com\/en\/codes/);
+  for (const [, j] of teks.matchAll(/\]\(#([^)]+)\)/g)) assert.ok([...teks.matchAll(/^## (.+)$/gm)].some((m) => jangkar(m[1]) === j), `tautan #${j} tak ada judulnya`);
+  assert.equal(susunHalaman({ hari: "2027-01-01", data: () => hariUji(1), nama: NAMA }), null, "belum ada data per halaman");
+  assert.equal(susunHalaman({ hari: "2027-01-12", data: () => null, nama: NAMA }), null);
+  assert.match(susunHalaman({ hari: "2027-01-03", data: () => hariUji(1), nama: NAMA, minggu: true }), /^# Laporan per halaman, 28 Des sampai Minggu, 3 Januari 2027\n[^]*baru tayang 2 Januari/);
+  assert.deepEqual(Object.keys(KLIK).sort(), [...BAGIAN].sort(), "tiap bagian punya nama di laporan");
+});
+
+test("tren game: dibanding rata-rata, yang melonjak ditandai, dan tertaut ke laporan lengkapnya", () => {
+  const isi = {}, akhir = "2027-01-20";
+  for (let i = 1; i < 8; i++) isi[hariSebelum(akhir, i)] = hariUji(1);
+  isi[akhir] = hariUji(1);
+  isi[akhir].halaman["id/roblox/fisch"] = [40, 8, 5, 5, 900, 10];
+  isi[akhir].halaman["en/roblox/the-woods"] = [25, 8, 5, 5, 900, 10];
+  const nama = new Map([...NAMA, ["roblox/the-woods", "The Woods"]]), opsi = { hari: akhir, data: (h) => isi[h] ?? null, nama };
+  const { teks } = susunLaporan({ ...opsi, arsip: "pemilik/privat" }), U = "https://github.com/pemilik/privat/blob/main/pengunjung/halaman/2027-01-20.md";
+  assert.ok(teks.includes(`**[Buka laporan lengkap per halaman](${U})**`));
+  assert.ok(teks.includes(`| [Fisch](${U}#fisch) | 40 | 10 | **naik 300%** | 3 | 6 |  |`));
+  assert.ok(teks.includes(`| [The Woods](${U}#the-woods) | 25 | 0 | **baru ramai** | 0 | 0 |  |`));
+  assert.ok(teks.includes(`| [Grimwilds](${U}#grimwilds) | 60 | 60 | sama | 0 | 0 | ChatGPT 30 |`));
+  assert.doesNotMatch(susunLaporan(opsi).teks, /github\.com/, "tanpa repo privat: tanpa tautan");
+});
+
 test("teks pencarian dan nama situs tak bisa menyebut orang atau merusak tabel; jatah database diperingatkan", () => {
   const { teks } = susun("2027-01-12", { "2027-01-12": hariUji(1, { "cari-kosong": { "a`b|c": 5 }, tulis: { d1: 52000 }, masuk: { "situs-aneh.com>US": 9 }, "masuk-asli": { "situs-aneh.com>XX": 9 } }) });
   assert.match(teks, /`a b c` 5/);
@@ -164,9 +206,10 @@ test("bot menyimpan laporan ke repo privat walau keduluan, sekali per hari, tanp
     const md = readFileSync(join(mac, "pengunjung", `${kemarin}.md`), "utf8");
     assert.match(md, /^# Pengunjung /);
     assert.match(md, /Grimwilds/);
+    assert.equal(existsSync(join(mac, "pengunjung", "halaman", `${kemarin}.md`)), kemarin >= MULAI.halaman, "laporan lengkap per halaman ikut tersimpan");
     const data = readdirSync(join(mac, "pengunjung", "data"));
     assert.ok(data.length >= 14 && data.length <= 15 && data.includes(`${kemarin}.json`), String(data.length));
-    for (const angka of ["777", "93.240", "46.620", "Pengunjung ", "rahasia"]) assert.ok(!a.log.includes(angka), `log memuat ${angka}: ${a.log}`);
+    for (const angka of ["777", "93.240", "46.620", "Pengunjung ", "Laporan per halaman", "rahasia"]) assert.ok(!a.log.includes(angka), `log memuat ${angka}: ${a.log}`);
 
     const b = await jalan(); // jadwal cadangan di hari yang sama
     assert.equal(b.kode, 0, b.log);

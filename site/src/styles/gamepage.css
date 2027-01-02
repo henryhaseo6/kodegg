@@ -8,8 +8,9 @@
 .gp-acts { display: flex; flex-wrap: wrap; gap: 8px; }
 .gp-acts:not(:has(*)) { display: none; }
 /* Gambar resmi di belakang judul halaman kode, update, panduan, dst. (GambarAtas.astro): kanan di komputer, di atas judul di HP. */
-.gp-hero.ada-gambar { position: relative; isolation: isolate; overflow: hidden; min-height: 260px; padding-bottom: 28px; align-items: flex-end; }
-.gp-gbr { position: absolute; z-index: -1; top: 0; right: 0; bottom: 0; width: min(60%, 768px); margin: 0; }
+/* Yang dipotong gambarnya saja, bukan kepalanya: menu Bagikan terbuka melewati tepi bawahnya. */
+.gp-hero.ada-gambar { position: relative; z-index: 1; min-height: 260px; padding-bottom: 28px; align-items: flex-end; }
+.gp-gbr { position: absolute; z-index: -1; top: 0; right: 0; bottom: 0; width: min(60%, 768px); margin: 0; overflow: hidden; }
 .gp-gbr img { display: block; width: 100%; height: 100%; object-fit: cover; -webkit-mask-image: linear-gradient(90deg, transparent, #000 45%); mask-image: linear-gradient(90deg, transparent, #000 45%); }
 .gp-gbr::after { content: ""; position: absolute; inset: 40% 0 -1px; background: linear-gradient(transparent, var(--bg)); }
 .gp-gbr figcaption { position: absolute; z-index: 1; right: 10px; bottom: 5px; padding-left: 10px; font-size: 9.5px; line-height: 1.3; text-align: right; color: var(--muted); text-shadow: 0 0 4px var(--bg), 0 0 2px var(--bg); }

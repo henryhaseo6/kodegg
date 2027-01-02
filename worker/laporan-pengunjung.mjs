@@ -2,12 +2,13 @@
 //   PUSH_SECRET=… node worker/laporan-pengunjung.mjs <folder repo privat>
 // Mengambil isi penghitung anonim tiap hari yang belum tersimpan (paling jauh 15 hari) dari
 // /api/ringkasan, menyimpannya di pengunjung/data/<hari>.json, lalu menulis laporan kemarin di
-// pengunjung/<hari>.md. Repo privatnya yang mengirim email (.github/workflows/laporan-pengunjung.yml di sana).
+// pengunjung/<hari>.md, dan rincian semua halaman di pengunjung/halaman/ (Minggu: sekalian seminggu). Repo privatnya yang mengirim email (.github/workflows/laporan-pengunjung.yml di sana).
 //
 // LOG INI PUBLIK: angka kunjungan, isi jawaban, dan judul laporan tak pernah dicetak.
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { hariWIB } from "./src/app-hitung-core.mjs";
+import { susunHalaman } from "./src/laporan-halaman.mjs";
 import { hariSebelum, susunLaporan } from "./src/laporan-pengunjung.mjs";
 
 const SITUS = process.env.SITE_URL || "https://kodegg.com", HARI = 15;
@@ -54,6 +55,13 @@ else {
     /* tanpa daftar nama: dipakai nama dari alamatnya */
   }
   const memo = new Map(), data = (h) => memo.get(h) ?? (memo.set(h, existsSync(berkas(h)) ? JSON.parse(readFileSync(berkas(h), "utf8")) : null), memo.get(h));
-  writeFileSync(tujuan, susunLaporan({ hari: kemarin, data, nama }).teks);
+  // Repo privatnya di sebelah repo ini, untuk tautan dari email ke laporan lengkapnya.
+  const arsip = process.env.GITHUB_REPOSITORY_OWNER && `${process.env.GITHUB_REPOSITORY_OWNER}/kodegg-arsip`;
+  mkdirSync(join(P, "halaman"), { recursive: true });
+  for (const minggu of new Date(`${kemarin}T00:00:00Z`).getUTCDay() === 0 ? [false, true] : [false]) {
+    const teks = susunHalaman({ hari: kemarin, data, nama, minggu });
+    if (teks) writeFileSync(join(P, "halaman", `${minggu ? "minggu-" : ""}${kemarin}.md`), teks);
+  }
+  writeFileSync(tujuan, susunLaporan({ hari: kemarin, data, nama, arsip }).teks);
   console.log(`Laporan ${kemarin} ditulis (${baru} hari data baru).`);
 }

@@ -4,29 +4,29 @@
 // masuk repo ini. Murni, dites di worker/test/laporan-pengunjung.test.mjs.
 
 /** Hari WIB pertama yang datanya utuh. Sebelum itu angkanya kosong atau cuma sebagian hari. */
-export const MULAI = { asli: "2027-01-03", masuk: "2026-12-27" };
+export const MULAI = { asli: "2027-01-03", masuk: "2026-12-27", halaman: "2027-01-02" }; // halaman: hari pertamanya baru dari 19.11 WIB
 const BATAS_TULIS = 100_000; // baris per hari, paket gratis D1
 
 const geser = (hari, n) => new Date(Date.parse(`${hari}T00:00:00Z`) + n * 864e5).toISOString().slice(0, 10);
 export const hariSebelum = (hari, n = 1) => geser(hari, -n);
 const tgl = (hari, opsi) => new Intl.DateTimeFormat("id-ID", { timeZone: "UTC", ...opsi }).format(new Date(`${hari}T00:00:00Z`));
-const panjang = (hari) => tgl(hari, { weekday: "long", day: "numeric", month: "long", year: "numeric" });
-const pendek = (hari) => tgl(hari, { day: "numeric", month: "short" });
-const ang = (n) => (n == null ? "belum ada" : Math.round(n).toLocaleString("id-ID"));
-const persen = (a, b) => (b ? `${Math.round((100 * a) / b)}%` : "0%");
-const lama = (d) => (d >= 60 ? `${Math.floor(d / 60)} mnt ${Math.round(d % 60)} dtk` : `${Math.round(d)} dtk`);
+export const panjang = (hari) => tgl(hari, { weekday: "long", day: "numeric", month: "long", year: "numeric" });
+export const pendek = (hari) => tgl(hari, { day: "numeric", month: "short" });
+export const ang = (n) => (n == null ? "belum ada" : Math.round(n).toLocaleString("id-ID"));
+export const persen = (a, b) => (b ? `${Math.round((100 * a) / b)}%` : "0%");
+export const lama = (d) => (d >= 3600 ? `${Math.floor(d / 3600)} jam ${Math.floor((d % 3600) / 60)} mnt` : d >= 60 ? `${Math.floor(d / 60)} mnt ${Math.floor(d % 60)} dtk` : `${Math.round(d)} dtk`);
 /** Teks dari luar (kata pencarian, nama situs): dalam kode, jadi tak bisa menyebut orang atau jadi tautan. */
 const mentah = (s) => `\`${String(s).replace(/[`|\n\r]/g, " ")}\``;
 const jumlah = (o) => Object.values(o ?? {}).reduce((a, b) => a + b, 0);
-const urut = (o, n = Infinity) => Object.entries(o ?? {}).sort((a, b) => b[1] - a[1] || (a[0] < b[0] ? -1 : 1)).slice(0, n);
-const tambah = (o, k, n) => ((o[k] = (o[k] ?? 0) + n), o);
+export const urut = (o, n = Infinity) => Object.entries(o ?? {}).sort((a, b) => b[1] - a[1] || (a[0] < b[0] ? -1 : 1)).slice(0, n);
+export const tambah = (o, k, n) => ((o[k] = (o[k] ?? 0) + n), o);
 /** Jumlahkan kunci menurut bagian tertentu: kelompok({ "google>US": 3 }, (k) => "google"). */
-const kelompok = (o, f) => Object.entries(o ?? {}).reduce((a, [k, n]) => { const g = f(k); return g == null ? a : tambah(a, g, n); }, {});
-const kiri = (k) => k.slice(0, k.indexOf(">")), kanan = (k) => k.slice(k.indexOf(">") + 1);
-const tabel = (kepala, baris) => [`| ${kepala.join(" | ")} |`, `|${kepala.map((_, i) => (i ? "--:" : "---")).join("|")}|`, ...baris.map((b) => `| ${b.join(" | ")} |`)].join("\n");
+export const kelompok = (o, f) => Object.entries(o ?? {}).reduce((a, [k, n]) => { const g = f(k); return g == null ? a : tambah(a, g, n); }, {});
+export const kiri = (k) => k.slice(0, k.indexOf(">")), kanan = (k) => k.slice(k.indexOf(">") + 1);
+export const tabel = (kepala, baris) => [`| ${kepala.join(" | ")} |`, `|${kepala.map((_, i) => (i ? "--:" : "---")).join("|")}|`, ...baris.map((b) => `| ${b.join(" | ")} |`)].join("\n");
 
 const SUMBER = { langsung: "Langsung", aplikasi: "Aplikasi KodeGG", chatgpt: "ChatGPT", google: "Google", bing: "Bing", youtube: "YouTube", duckduckgo: "DuckDuckGo", x: "X (Twitter)", tiktok: "TikTok", whatsapp: "WhatsApp", lain: "Situs lain" };
-const namaSumber = (s) => SUMBER[s] ?? (/[.:]/.test(s) ? mentah(s) : s[0].toUpperCase() + s.slice(1));
+export const namaSumber = (s) => SUMBER[s] ?? (/[.:]/.test(s) ? mentah(s) : s[0].toUpperCase() + s.slice(1));
 const NEGARA = new Intl.DisplayNames(["id"], { type: "region" });
 function namaNegara(k) {
   if (k === "XX") return "Tidak diketahui";
@@ -37,7 +37,7 @@ function namaNegara(k) {
     return k;
   }
 }
-const KLIK = { discord: "Discord", mainkan: "Main game", youtube: "YouTube", tukar: "Tukar kode", isi: "Daftar isi", "game-lain": "Game lain", bagikan: "Bagikan", luar: "Tautan luar lain" };
+export const KLIK = { discord: "Discord", mainkan: "Main game", youtube: "YouTube", tukar: "Tukar kode", isi: "Daftar isi", "game-lain": "Game lain", luar: "Tautan luar lain", salin: "Salin kode", vote: "Vote kode", lapor: "Lapor kode", cari: "Kotak pencarian", saring: "Saringan", buka: "Buka bagian terlipat atau lihat lagi", event: "Lihat event", bagikan: "Bagikan", favorit: "Favorit", notif: "Lonceng notifikasi", pasang: "Pasang aplikasi" };
 const BERANDA = { cari: "Pencarian", header: "Menu atas", navbawah: "Menu bawah", footer: "Kaki halaman", hero: "Bagian atas", chip: "Game populer di atas", stats: "Kotak angka", pop: "Game populer", baru: "Baru masuk", end: "Berakhir segera", hot: "Roblox teramai", mine: "Game kamu", panduan: "Panduan terpopuler", "panduan-baru": "Panduan terbaru", promo: "Kode promo Roblox", update: "Update game terbaru", lain: "Lainnya" };
 const JENIS_HAL = { panduan: "panduan", guide: "panduan", update: "update", updates: "update", event: "event", events: "event", hero: "hero", heroes: "hero", karakter: "karakter", characters: "karakter", riwayat: "riwayat", changelog: "riwayat" };
 const HAL = { "": "Beranda", "kode-redeem": "Daftar kode", codes: "Daftar kode", jelajah: "Jelajah game", discover: "Jelajah game", panduan: "Daftar panduan", guides: "Daftar panduan", berita: "Berita", news: "Berita", kalender: "Kalender", calendar: "Kalender", roblox: "Daftar Roblox" };
@@ -85,7 +85,7 @@ function pokok(d, dari) {
     laporan: d.laporan,
   };
 }
-const beda = (a, b) => (a == null || !b ? "" : a === b ? "sama" : `${a > b ? "naik" : "turun"} ${Math.round((100 * Math.abs(a - b)) / b)}%`);
+export const beda = (a, b) => (a == null || !b ? "" : a === b ? "sama" : `${a > b ? "naik" : "turun"} ${Math.round((100 * Math.abs(a - b)) / b)}%`);
 
 function tabelPokok(kolom) {
   const baris = [
@@ -103,10 +103,27 @@ function tabelPokok(kolom) {
   return tabel(["", ...kolom.map((k) => k.judul)], baris.map(([nama, k, f]) => [nama, ...kolom.map(({ p }) => (p[k] === undefined ? "belum ada" : f(p[k])))]));
 }
 
+/** "en/roblox/fisch/guide" → "roblox/fisch"; null untuk halaman yang bukan milik satu game. */
+export const gameHal = (h) => /^(?:id|en)\/((?:game|roblox)\/(?!(?:genre|promo-codes|codes-this-week)(?:\/|$))[a-z0-9-]+)/.exec(h)?.[1] ?? null;
 /** Kunjungan halaman per game: dari orang asli bila semua harinya sudah tercatat, kalau belum dari semua pembukaan. */
-function perGame(d, asli) {
-  return asli ? kelompok(Object.fromEntries(Object.entries(d.halaman).map(([h, v]) => [h, v[0]])), (h) => /^(?:id|en)\/((?:game|roblox)\/[a-z0-9-]+)/.exec(h)?.[1]) : (d.hitung.buka ?? {});
+const perGame = (d, asli) => (asli ? kelompok(Object.fromEntries(Object.entries(d.halaman).map(([h, v]) => [h, v[0]])), gameHal) : (d.hitung.buka ?? {}));
+const pathGame = (k) => k.replace(/^(semua|komunitas|kode):/, "");
+
+/**
+ * Game yang ramai dan yang naik, dari data situs sendiri (Bing dan GSC telat 2 sampai 3 hari).
+ * `rata`: rata-rata per hari sebelumnya (atau angka minggu sebelumnya), null bila belum cukup.
+ */
+function tren(d, { kini, rata, gerak, judulRata, nm, lengkap }) {
+  const dicari = kelompok(d.hitung["cari-klik"], pathGame), salin = kelompok(d.hitung.salin, pathGame), asal = {};
+  for (const [k, n] of Object.entries(d.hitung["masuk-hal"] ?? {})) { const g = gameHal(kanan(k)); if (g) tambah((asal[g] ??= {}), kiri(k), n); }
+  const pilih = [...new Set([...urut(kini, 15).map(([k]) => k), ...(gerak?.naik ?? []).map((x) => x.k), ...urut(dicari, 5).map(([k]) => k)])].sort((a, b) => (kini[b] ?? 0) - (kini[a] ?? 0));
+  if (!pilih.length) return null;
+  const ubah = (k) => { const a = kini[k] ?? 0, b = rata[k] ?? 0; return b < 3 ? (a >= 10 ? "**baru ramai**" : "") : a >= 20 && a >= 1.3 * b ? `**${beda(a, b)}**` : beda(a, b); };
+  return tabel(["Game", "Dibuka", ...(rata ? [judulRata, "Perubahan"] : []), "Dicari di situs", "Kode disalin", "Datang terutama dari"],
+    pilih.map((k) => [lengkap ? `[${nm.game(k)}](${lengkap}#${jangkar(nm.game(k))})` : nm.game(k), ang(kini[k] ?? 0), ...(rata ? [ang(rata[k] ?? 0), ubah(k)] : []), ang(dicari[k] ?? 0), ang(salin[k] ?? 0), urut(asal[k], 2).map(([s, n]) => `${namaSumber(s)} ${ang(n)}`).join(", ")]));
 }
+/** Jangkar judul buatan GitHub: "Honkai: Star Rail" → "honkai-star-rail". */
+export const jangkar = (s) => s.toLowerCase().replace(/[^\p{L}\p{N}\s_-]/gu, "").replace(/\s/g, "-");
 /** Yang naik dan turun paling banyak dibanding angka pembanding (sudah disamakan panjangnya). */
 function pergerakan(kini, dulu, { min = 20, rasio = 0.3, n = 5 } = {}) {
   const semua = [...new Set([...Object.keys(kini), ...Object.keys(dulu)])]
@@ -140,15 +157,16 @@ function rincian(d, { asli, nm, skala = 1 }) {
 
   bagian("Halaman pertama per sumber", daftar(baris(H["masuk-hal"] ?? {}, 10, ([k, n]) => `${namaSumber(kiri(k))} → ${nm.tautan(kanan(k))}: ${ang(n)}`)));
   bagian("Pindah dari halaman ke halaman", daftar(baris(H.pindah ?? {}, 10, ([k, n]) => `${nm.hal(kiri(k))} → ${nm.hal(kanan(k))}: ${ang(n)}`)));
-  const klik = per("klik", kanan), klikGame = (b) => urut(kelompok(H.klik, (k) => (kanan(k) === b ? kiri(k) : null)), 3).map(([g, n]) => `${nm.game(g)} ${ang(n)}`).join(", ");
-  bagian("Yang diklik di halaman game", daftar(baris(klik, 8, ([b, n]) => `${KLIK[b] ?? b}: ${ang(n)} (${klikGame(b)})`)));
+  // Sampai 2 Jan 2027 kuncinya per game ("roblox/fisch>discord"), sesudahnya per halaman.
+  const tempat = (p) => (/^(game|roblox)\//.test(p) ? nm.game(p) : gameHal(p) ? nm.game(gameHal(p)) : nm.hal(p));
+  const klik = per("klik", kanan), klikGame = (b) => urut(kelompok(H.klik, (k) => (kanan(k) === b ? tempat(kiri(k)) : null)), 3).map(([g, n]) => `${g} ${ang(n)}`).join(", ");
+  bagian("Yang dipakai di halaman", daftar(baris(klik, 18, ([b, n]) => `${KLIK[b] ?? b}: ${ang(n)} (${klikGame(b)})`)));
 
-  const game = (k) => k.replace(/^(semua|komunitas|kode):/, "");
-  const s2 = baris(per("salin", game), 10, ([g, n]) => `${nm.game(g)} ${ang(n)}`);
+  const s2 = baris(per("salin", pathGame), 10, ([g, n]) => `${nm.game(g)} ${ang(n)}`);
   bagian("Kode paling banyak disalin", s2 && s2.join(", "));
   const k1 = baris(H["cari-kosong"] ?? {}, 15, ([k, n]) => `${mentah(k)} ${ang(n)}`);
   bagian("Dicari tapi tidak ketemu", k1 && k1.join(", "));
-  const k2 = baris(per("cari-klik", game), 10, ([g, n]) => `${nm.game(g)} ${ang(n)}`);
+  const k2 = baris(per("cari-klik", pathGame), 10, ([g, n]) => `${nm.game(g)} ${ang(n)}`);
   bagian("Hasil pencarian yang dibuka", k2 && k2.join(", "));
   const b = baris(per("beranda", kiri), 10, ([k, n]) => `${BERANDA[k] ?? mentah(k)} ${ang(n)}`);
   bagian("Klik di beranda, per bagian", b && b.join(", "));
@@ -172,8 +190,9 @@ function menonjol(d, { asli, nm, gerak, dasar }) {
  * @param hari "2027-01-03" yang dilaporkan
  * @param data (hari) → isi berkas hari itu, atau null
  * @param nama Map path game → nama
+ * @param arsip "pemilik/repo" privat tempat laporan lengkap per halaman (laporan-halaman.mjs) disimpan
  */
-export function susunLaporan({ hari, data, nama }) {
+export function susunLaporan({ hari, data, nama, arsip }) {
   const nm = penamaan(nama), d = data(hari);
   if (!d) return null;
   const lalu = (n) => hariSebelum(hari, n), kini = pokok(gabung([d]), hari), kemarin = pokok(data(lalu(1)) && gabung([data(lalu(1))]), lalu(1)), pekan = pokok(data(lalu(7)) && gabung([data(lalu(7))]), lalu(7));
@@ -184,33 +203,40 @@ export function susunLaporan({ hari, data, nama }) {
   const tujuh = Array.from({ length: 7 }, (_, i) => lalu(i + 1)), ada = tujuh.filter((h) => data(h));
   const pakaiAsli = tujuh.every((h) => h >= MULAI.asli);
   const rata = ada.length >= 3 ? Object.fromEntries(Object.entries(perGame(gabung(ada.map(data)), pakaiAsli)).map(([k, n]) => [k, n / ada.length])) : null;
-  const gerak = rata && pergerakan(perGame(gabung([d]), pakaiAsli), rata);
+  const kiniGame = perGame(gabung([d]), pakaiAsli), gerak = rata && pergerakan(kiniGame, rata);
+  const berkas = (nama) => (arsip && hari >= MULAI.halaman ? `https://github.com/${arsip}/blob/main/pengunjung/halaman/${nama}.md` : null), lengkap = berkas(hari);
 
   const isi = [
     `# ${judul}`,
+    lengkap && `**[Buka laporan lengkap per halaman](${lengkap})**: tiap halaman dilihat berapa kali, berapa lama, datang dari mana, apa yang dipakai, dan lanjut ke mana.`,
     menonjol(gabung([d]), { asli, nm, gerak, dasar: `rata-rata ${ada.length} hari sebelumnya` }),
     tabelPokok([{ judul: pendek(hari), p: kini }, { judul: pendek(lalu(1)), p: kemarin }, { judul: `${pendek(lalu(7))} (minggu lalu)`, p: pekan }]),
   ];
+  const t = tren(gabung([d]), { kini: kiniGame, rata, gerak, judulRata: `Rata-rata ${ada.length} hari`, nm, lengkap });
+  if (t) isi.push("# Tren game hari ini", pakaiAsli ? "Dibuka oleh orang asli." : "Masih termasuk bot, sampai tujuh hari data orang asli terkumpul.", t);
   const tulis = jumlah(d.hitung.tulis);
   if (tulis > 0.4 * BATAS_TULIS) isi.push(`**Jatah database:** sekitar ${ang(tulis)} dari ${ang(BATAS_TULIS)} baris terpakai hari itu. Rincian halaman mulai dicontoh, jadi angkanya perkiraan.`);
 
   // Laporan hari Minggu dikirim Senin pagi: sekalian seminggu penuh, Senin sampai Minggu.
-  if (new Date(`${hari}T00:00:00Z`).getUTCDay() === 0) isi.push(...mingguan({ hari, data, nm }));
+  if (new Date(`${hari}T00:00:00Z`).getUTCDay() === 0) isi.push(...mingguan({ hari, data, nm, lengkap: berkas(`minggu-${hari}`) }));
   isi.push("# Rincian hari ini", ...rincian(gabung([d]), { asli, nm }));
   isi.push("---", "Hari dihitung memakai WIB. Orang asli = ada sentuhan, gerakan mouse, atau tombol yang ditekan. Semua angka anonim, jadi satu orang yang datang tiga kali terhitung tiga kunjungan.");
   return { judul, teks: `${isi.filter(Boolean).join("\n\n")}\n` };
 }
 
-function mingguan({ hari, data, nm }) {
+function mingguan({ hari, data, nm, lengkap }) {
   const pekan = Array.from({ length: 7 }, (_, i) => hariSebelum(hari, 6 - i)), dulu = pekan.map((h) => hariSebelum(h, 7));
   const a = gabung(pekan.map(data)), b = gabung(dulu.map(data)), adaDulu = dulu.filter((h) => data(h)).length, asli = pekan[0] >= MULAI.asli;
   const pa = pokok(a, pekan[0]), pb = adaDulu === 7 ? pokok(b, dulu[0]) : {};
-  const sama = asli && dulu[0] >= MULAI.asli, gerak = adaDulu === 7 ? pergerakan(perGame(a, sama), perGame(b, sama), { min: 100, n: 8 }) : null;
+  const sama = asli && dulu[0] >= MULAI.asli, kini = perGame(a, sama), rata = adaDulu === 7 ? perGame(b, sama) : null, gerak = rata && pergerakan(kini, rata, { min: 100, n: 8 });
+  const t = tren(a, { kini, rata, gerak, judulRata: "Minggu lalu", nm, lengkap });
   const label = (h) => `${pendek(h[0])} sampai ${pendek(h[6])}`, utama = asli && pb.asli != null ? "asli" : "masuk", naik = beda(pa[utama], pb[utama]);
   return [
     `# Ringkasan minggu, ${label(pekan)}`,
+    lengkap && `**[Buka laporan lengkap per halaman, seminggu](${lengkap})**`,
     [naik && `- ${utama === "asli" ? "Kunjungan orang asli" : "Semua kunjungan, termasuk bot,"} ${naik} dibanding minggu sebelumnya.`, menonjol(a, { asli, nm, gerak, dasar: "minggu sebelumnya" })].filter(Boolean).join("\n"),
     tabelPokok([{ judul: label(pekan), p: pa }, { judul: label(dulu), p: pb }]),
+    ...(t ? [`## Seminggu: Tren game${sama ? "" : " (termasuk bot)"}`, t] : []),
     ...rincian(a, { asli, nm, skala: 4 }).map((x) => x.replace(/^## /, "## Seminggu: ")),
   ];
 }
