@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-02T15:12:14.626Z",
+ "updatedAt": "2027-01-02T15:13:15.065Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -1475,6 +1475,21 @@
    }
   ],
   "arise-crossover": [
+   {
+    "id": "1588934895206419308",
+    "waktu": "2027-01-02T15:00:00.000Z",
+    "url": "https://www.roblox.com/events/146329425198318161",
+    "jenis": "update",
+    "sampai": "2027-01-06",
+    "judul": {
+     "id": "Christmas: First Dawn hadirkan Island 37: Quirk City",
+     "en": "Christmas: First Dawn brings Island 37: Quirk City"
+    },
+    "isi": {
+     "id": "Ada shadows baru, dungeon, Key Dungeon, dan 8 weapons baru. Online saat event The Star Returns di jam update memberi title Star Keeper, 1.000 Snowflakes, dan 25 Tickets. Winter Pass dibuka sampai season berakhir 6 Januari.",
+     "en": "It has new shadows, a dungeon, a Key Dungeon and 8 new weapons. Being online for The Star Returns at the update hour gives the Star Keeper title, 1,000 Snowflakes and 25 Tickets. The Winter Pass stays open until the season ends on 6 January."
+    }
+   },
    {
     "id": "1586398180147301303",
     "waktu": "2026-12-26T15:00:00.000Z",
@@ -3354,6 +3369,22 @@
     "isi": {
      "id": "Pembaruan Trailer Building menghadirkan storage baru. Update ini juga menambah New Destination.",
      "en": "The Trailer Building changes bring new storage. The update also adds a New Destination."
+    }
+   }
+  ],
+  "capybaras-vs-plants": [
+   {
+    "id": "1588934895835604669",
+    "waktu": "2027-01-02T15:00:00.150Z",
+    "url": "https://www.roblox.com/events/8164490350822023",
+    "jenis": "update",
+    "judul": {
+     "id": "Update 23: Dr Carrot Returns",
+     "en": "Update 23: Dr Carrot Returns"
+    },
+    "isi": {
+     "id": "Ancaman robotic-plant yang serba baru menyerbu kebunmu seiring kembalinya Dr Carrot.",
+     "en": "All new robotic-plant menaces invade your garden as the nefarious Dr Carrot makes a comeback."
     }
    }
   ],
@@ -7716,15 +7747,15 @@
    {
     "id": "1588934138831052881",
     "waktu": "2027-01-02T14:55:23.892Z",
-    "url": "https://discord.com/channels/1577257228296003614/1579075121274945668/1588933737125515367",
+    "url": "https://www.roblox.com/events/2527281369342673514",
     "jenis": "update",
     "judul": {
      "id": "Huge Content Update",
      "en": "Huge Content Update"
     },
     "isi": {
-     "id": "Huge Content Update dan Admin Abuse akan dimulai 5 menit setelah pengumuman ini dikirim.",
-     "en": "The Huge Content Update and an Admin Abuse are set to start 5 minutes after this announcement was sent."
+     "id": "Huge Content Update membawa zona baru, pet baru, dan konten lainnya, dan dibuka bersama Admin Abuse.",
+     "en": "The Huge Content Update adds new zones, new pets, and more, and it opens with an Admin Abuse."
     },
     "besar": true
    },
@@ -10124,6 +10155,20 @@
    }
   ],
   "mud-fishing": [
+   {
+    "id": "1588934955420251700",
+    "waktu": "2027-01-02T15:00:14.356Z",
+    "url": "https://www.roblox.com/events/8262811642868400915",
+    "jenis": "update",
+    "judul": {
+     "id": "AFTERLIFE Update 2: New Zone dan 5 New Fishes",
+     "en": "AFTERLIFE Update 2: New Zone and 5 New Fishes"
+    },
+    "isi": {
+     "id": "Ada juga 1 New Drink, 1 New Basket, 1 New Mutation, dan New Exclusive Event. Olympus Basket dan Olympus Nectar di-rework, begitu juga Mutation VFX.",
+     "en": "It also adds 1 New Drink, 1 New Basket, 1 New Mutation and a New Exclusive Event. Olympus Basket, Olympus Nectar and Mutation VFX have been reworked."
+    }
+   },
    {
     "id": "1586447448405617764",
     "waktu": "2026-12-26T18:15:46.468Z",
@@ -13517,26 +13562,34 @@
    {
     "id": "1588771364117020763",
     "waktu": "2027-01-02T03:52:43.496Z",
-    "url": "https://discord.com/channels/1567118206815051927/1567261147118440499/1588766969937662046",
-    "jenis": "jadwal",
+    "url": "https://www.roblox.com/events/4148798328838161007",
+    "jenis": "event",
+    "sampai": "2027-01-04",
+    "selesai": "2027-01-04T03:00:21.762Z",
     "judul": {
      "id": "Ragdoll Weekend League #2",
      "en": "Ragdoll Weekend League #2"
     },
     "isi": {
-     "id": "Ragdoll Weekend League #2 mulai 2 Januari 2027 pukul 15:00 UTC, dengan maksimal 30 match dan tanpa reset berbayar.",
-     "en": "Ragdoll Weekend League #2 starts on 2 January 2027 at 15:00 UTC, with a maximum of 30 matches and no paid resets."
+     "id": "Ragdoll Weekend League #2 mulai 2 Januari 2027 pukul 15:00 UTC, dengan 2x coins dari match dan quest. Maksimal 30 match dan tanpa reset berbayar.",
+     "en": "Ragdoll Weekend League #2 starts on 2 January 2027 at 15:00 UTC, with 2x coins from matches and quests. It is capped at 30 matches with no paid reset."
     },
     "rincian": {
      "id": [
       "Batas match: maksimal 30 match, dan tetap harus menang 15 kali berturut-turut untuk main lebih dari 15",
       "Seri: ditentukan oleh goal differential",
-      "Reset: tidak ada lagi paid reset"
+      "Reset: tidak ada lagi paid reset",
+      "2x coins: dari match dan quest",
+      "Hadiah: 50 klub teratas mendapat hadiah",
+      "Juara 1: 20.000 bank coin, 10.000 coin untuk tiap anggota, dan player card eksklusif"
      ],
      "en": [
-      "Match cap: a maximum of 30 matches, and you still need to win 15 in a row to play beyond 15",
+      "Match cap: up to 30 matches, and you still need to win 15 in a row to play more than 15",
       "Ties: decided by goal differential",
-      "Resets: no more paid resets"
+      "Reset: no more paid reset",
+      "2x coins: from matches and quests",
+      "Prizes: the top 50 clubs win prizes",
+      "1st place: 20,000 bank coins, 10,000 coins for every member, and an exclusive player card"
      ]
     }
    },
@@ -13668,6 +13721,20 @@
    }
   ],
   "raise-the-biggest-family": [
+   {
+    "id": "1588934958318752008",
+    "waktu": "2027-01-02T15:00:15.047Z",
+    "url": "https://www.roblox.com/events/4566978400641745568",
+    "jenis": "update",
+    "judul": {
+     "id": "Hobbies Update: anak-anak kini bisa punya hobi",
+     "en": "Hobbies Update: your kids can now have hobbies"
+    },
+    "isi": {
+     "id": "Bantu anak berlatih dan naikkan level hobinya untuk membuka hadiah khusus, entah menjadi football star, rock star, atau lainnya. Ada juga hal baru untuk rumahmu.",
+     "en": "Help your kids practice and level up their hobbies to unlock special rewards, whether you raise a football star, a rock star or something else. There are new things for your home too."
+    }
+   },
    {
     "id": "1586398345281212282",
     "waktu": "2026-12-26T15:00:39.371Z",
@@ -20038,6 +20105,25 @@
  },
  "kodeNyasar": [
   {
+   "id": "1588934895206419308",
+   "waktu": "2027-01-02T15:00:00.000Z",
+   "game": "arise-crossover",
+   "platform": "roblox",
+   "server": "Arise Crossover (event Roblox)",
+   "url": "https://www.roblox.com/events/146329425198318161",
+   "situs": true,
+   "event": true,
+   "cuplikan": "Christmas: First Dawn ⭐ The Star Returns live ⭐ Part 4 of 4 of Monarchs' Winter: First Dawn! ⭐ LIVE EVENT at the update hour: The Star Returns. The star goes back on the Yule Tree. Be online for the Star Keeper title and a last gift: 1,000 Snowflakes and 25 Tickets. 🦸 Island 37: Quirk City, with ne",
+   "kode": [],
+   "kandidat": [],
+   "ragu": [
+    {
+     "code": "FIRSTDAWN",
+     "alasan": "tertulis di event resmi gamenya di Roblox, belum ada di daftar kode kita"
+    }
+   ]
+  },
+  {
    "id": "1588265113629085556",
    "waktu": "2026-12-31T18:38:31.628Z",
    "game": "motorcycle-mayhem",
@@ -22069,7 +22155,14 @@
   "1588932579652927639": "7c99aa1ff0b8",
   "1588932613387849808": "d1a499ab5f54",
   "1588935074974269541": "d70d53337b33",
-  "1588934138831052881": "5472b560a4a5"
+  "1588934138831052881": "5472b560a4a5",
+  "1588935100178421563": "dfddb48a9557",
+  "1588934955420251700": "ac150fbb8cf6",
+  "1588934895206419308": "fc027ecbda08",
+  "1588934895835604669": "382d44b06818",
+  "1588934958318752008": "b3aa0338e257",
+  "1588934986483623892": "b3471caa20d4",
+  "1588934956695603469": "e1bb6963d37f"
  },
  "grupPada": [
   "2027-01-02T11:59:50.926Z",

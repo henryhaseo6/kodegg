@@ -970,3 +970,13 @@ Kode:
 - BARU · **NEWYEAR** — hadiah: FREE LUCKY SPINS — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
 Catatan AI: 7500 LIKES adalah target like, bukan kode. Hadiah FREE LUCKY SPINS berlaku untuk ketiga kode dalam satu kalimat.
 
+## 2027-01-02 15:12 UTC — API (claude-haiku-5-5)
+Dibaca 1 deskripsi · 0 kode · 0 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+### Raise The Biggest Family · 1031 pemain · [deskripsi](https://www.roblox.com/games/89537559330901/)
+Versi 2027-01-02 15:02 UTC · berubah +1/−1 baris
+  + `🎸 NEW: Hobbies update! Help your kids pick a hobby, practice together and level them up to earn new outfits, trophies and more!`
+  − `🎆 NEW: Fireworks update! Put on your own firework shows, New Year's countdown event, party outfits, New Year furniture and more!`
+Kode: tidak ada
+Catatan AI: Deskripsi tidak menyebut kode redeem apa pun; hanya berisi fitur update Hobbies dan ajakan untuk kembali setiap hari.
+

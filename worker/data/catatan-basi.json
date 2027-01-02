@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-02T14:58:50.282Z",
+ "updatedAt": "2027-01-02T15:13:15.075Z",
  "v": 1,
  "versi": 1,
  "temuan": [
@@ -50,10 +50,25 @@
      "alasan": "Catatan bilang Bon ganti target tiap 3 detik, tapi pengumuman ini menyebut sekarang Bon fokus satu target selama 6 detik."
     }
    ]
+  },
+  {
+   "id": "1588934986483623892",
+   "game": "ragdoll-soccer",
+   "waktu": "2027-01-02T15:00:21.762Z",
+   "url": "https://www.roblox.com/events/4148798328838161007",
+   "poin": [
+    {
+     "no": "angka2.1",
+     "bagian": "Ragdoll Weekend League",
+     "teks": "Format: Tiap klub main 15 pertandingan, atau berhenti begitu kalah. Klub yang menang 15-0 boleh lanjut. Batasnya 30 pertandingan per klub.",
+     "jenis": "berubah",
+     "kutipan": "For Ragdoll Weekend League, clubs play up to 15 matches over one weekend to climb the table.",
+     "alasan": "Catatan sekarang menyebut klub yang menang 15-0 boleh lanjut sampai 30 pertandingan, sedangkan pengumuman ini hanya menyebut sampai 15."
+    }
+   ]
   }
  ],
  "dibaca": {
-  "1585674962977423373": "80ea57e8886c",
   "1585690192508410204": "9a6ab2b4891b",
   "1585687131538329713": "a90e15c6fd5a",
   "1585684388899717291": "aa93e40fc782",
@@ -1220,6 +1235,10 @@
   "1588932346709540949": "bca5d08b7f51",
   "1588932376178982983": "da7b18e92e0d",
   "1588932579652927639": "7c99aa1ff0b8",
-  "1588932613387849808": "d1a499ab5f54"
+  "1588932613387849808": "d1a499ab5f54",
+  "1588934138831052881": "5472b560a4a5",
+  "1588934956695603469": "e1bb6963d37f",
+  "1588935074974269541": "d70d53337b33",
+  "1588934986483623892": "b3471caa20d4"
  }
 }
