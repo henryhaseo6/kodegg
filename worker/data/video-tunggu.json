@@ -4,21 +4,21 @@
   "roblox:fisch": {
    "nama": "Fisch",
    "slug": "fisch",
-   "pemain": 216212,
+   "pemain": 196267,
    "jenis": "baru",
    "sejak": "2027-01-02T18:00:09.540Z",
    "kode": [
     {
      "code": "SantaOvertime",
-     "reward": "2027 Coins, 27x 2027 Fireworks, 27x Firecracker, 2027 Title, and 500x Peppermints",
+     "reward": "30x Mistletoe Cluster, 30x Gingerbread Grub, 30x Candy Cane Cluster, New Title, and 500x Peppermints",
      "baru": true,
      "resmi": true,
-     "s": "a0a95083b8",
+     "s": "ab01482ff4",
      "bukti": {
       "sumber": [
-       "Beebom"
+       "RoCodes.gg"
       ],
-      "hadiahSumber": "2027 Coins, 27x 2027 Fireworks, 27x Firecracker, 2027 Title, and 500x Peppermints",
+      "hadiahSumber": "30x Mistletoe Cluster, 30x Gingerbread Grub, 30x Candy Cane Cluster, New Title, and 500x Peppermints",
       "resmi": [
        {
         "asal": "Fisch #updates",
@@ -94,23 +94,62 @@
    ],
    "titip": [
     {
+     "game": "fisch",
+     "gameName": "Fisch",
+     "source": "RoCodes.gg",
+     "sources": [
+      "RoCodes.gg"
+     ],
+     "sourceUrls": {
+      "RoCodes.gg": "https://rocodes.gg/codes/fisch"
+     },
      "code": "SantaOvertime",
-     "reward": "2027 Coins, 27x 2027 Fireworks, 27x Firecracker, 2027 Title, and 500x Peppermints",
-     "sejak": "2027-01-02T17:35:32.514Z",
-     "resmi": true,
+     "reward": "30x Mistletoe Cluster, 30x Gingerbread Grub, 30x Candy Cane Cluster, New Title, and 500x Peppermints",
      "date": "2027-01-02T17:35:32.514Z",
-     "firstSeenAt": "2027-01-02T17:53:31.000Z",
-     "bulk": true
+     "endsAt": null,
+     "verified": true,
+     "firstSeenAt": "2027-01-02T18:02:00.264Z",
+     "fetchedAt": "2027-01-02T18:02:00.264Z",
+     "resmi": true
     }
    ]
   },
   "roblox:volleyballlegends": {
    "nama": "Volleyball Legends",
    "slug": "volleyball-legends",
-   "pemain": 105830,
+   "pemain": 99541,
    "jenis": "baru",
    "sejak": "2027-01-02T17:10:01.784Z",
    "kode": [
+    {
+     "code": "UPDATE_103",
+     "reward": "5 Lucky Style Spins",
+     "endsAt": "2027-01-09T16:30:00.000Z",
+     "baru": true,
+     "resmi": true,
+     "s": "e1fd940b5b",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg",
+       "Roblox Den"
+      ],
+      "hadiahSumber": "5 Lucky Style Spins",
+      "resmi": [
+       {
+        "asal": "Volleyball Legends #codes",
+        "waktu": "2027-01-02T16:32:01.373Z",
+        "url": "https://discord.com/channels/1328110081136398427/1330373891402764338/1588958053523394601",
+        "teks": "# NEW CODES\n\nUPDATE_103 = 5 Lucky Style Spins\nKUMO_RETURNS = 5 Lucky Style Spins\nITS_CLOUDY = 5 Lucky Ability Spins\n-# (Lasts until <t:1799512200:F>)"
+       },
+       {
+        "asal": "Volleyball Legends #announcements",
+        "waktu": "2027-01-02T16:31:28.633Z",
+        "url": "https://discord.com/channels/1328110081136398427/1328110082226913470/1588957916201885839",
+        "teks": "…E DOUBLED: 0.5% -> **1%**\n\nHurry, this event only lasts **48 hours!**\n\n# LUCKY STYLE/ABILITY SPIN HANDOUT\nLUCKY STYLE/ABILITY SPINS ARE BEING HANDED OUT from **<t:1798907400:F>** to **<t:1798914600:t>**\nEvery 10 mins!!!\n13 lucky spins total... ❤️\n\n# NEW CODES\nUPDATE_103 = 5 Lucky Style Spins\nKUMO_RETURNS = 5 Lucky Style Spins\nITS_CLOUDY = 5 Lucky Ability Spins"
+       }
+      ]
+     }
+    },
     {
      "code": "KUMO_RETURNS",
      "reward": "5 Lucky Style Spins",
@@ -120,8 +159,10 @@
      "s": "67ddc4c107",
      "bukti": {
       "sumber": [
+       "RoCodes.gg",
        "Roblox Den"
       ],
+      "hadiahSumber": "5 Lucky Style Spins",
       "resmi": [
        {
         "asal": "Volleyball Legends #codes",
@@ -147,8 +188,10 @@
      "s": "f2d5e9847c",
      "bukti": {
       "sumber": [
+       "RoCodes.gg",
        "Roblox Den"
       ],
+      "hadiahSumber": "5 Lucky Ability Spins",
       "resmi": [
        {
         "asal": "Volleyball Legends #codes",
@@ -164,70 +207,42 @@
        }
       ]
      }
-    },
-    {
-     "code": "UPDATE_103",
-     "reward": "5 Lucky Style Spins",
-     "endsAt": "2027-01-09T16:30:00.000Z",
-     "baru": true,
-     "resmi": true,
-     "s": "e1fd940b5b",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "Likely rewards: 5 Lucky Style Spins",
-      "resmi": [
-       {
-        "asal": "Volleyball Legends #codes",
-        "waktu": "2027-01-02T16:32:01.373Z",
-        "url": "https://discord.com/channels/1328110081136398427/1330373891402764338/1588958053523394601",
-        "teks": "# NEW CODES\n\nUPDATE_103 = 5 Lucky Style Spins\nKUMO_RETURNS = 5 Lucky Style Spins\nITS_CLOUDY = 5 Lucky Ability Spins\n-# (Lasts until <t:1799512200:F>)"
-       },
-       {
-        "asal": "Volleyball Legends #announcements",
-        "waktu": "2027-01-02T16:31:28.633Z",
-        "url": "https://discord.com/channels/1328110081136398427/1328110082226913470/1588957916201885839",
-        "teks": "…E DOUBLED: 0.5% -> **1%**\n\nHurry, this event only lasts **48 hours!**\n\n# LUCKY STYLE/ABILITY SPIN HANDOUT\nLUCKY STYLE/ABILITY SPINS ARE BEING HANDED OUT from **<t:1798907400:F>** to **<t:1798914600:t>**\nEvery 10 mins!!!\n13 lucky spins total... ❤️\n\n# NEW CODES\nUPDATE_103 = 5 Lucky Style Spins\nKUMO_RETURNS = 5 Lucky Style Spins\nITS_CLOUDY = 5 Lucky Ability Spins"
-       }
-      ]
-     }
     }
    ],
    "titip": [
     {
-     "code": "KUMO_RETURNS",
+     "code": "UPDATE_103",
      "reward": "5 Lucky Style Spins",
+     "date": "2027-01-02T16:31:28.633Z",
      "denSejak": "2027-01-01T14:03:15.092Z",
      "firstSeenAt": "2027-01-02T17:02:15.502Z",
      "endsAt": "2027-01-09T16:30:00.000Z",
-     "resmi": true,
-     "date": "2027-01-02T16:31:28.633Z"
+     "resmi": true
+    },
+    {
+     "code": "KUMO_RETURNS",
+     "reward": "5 Lucky Style Spins",
+     "date": "2027-01-02T16:31:28.633Z",
+     "denSejak": "2027-01-01T14:03:15.092Z",
+     "firstSeenAt": "2027-01-02T17:02:15.502Z",
+     "endsAt": "2027-01-09T16:30:00.000Z",
+     "resmi": true
     },
     {
      "code": "ITS_CLOUDY",
      "reward": "5 Lucky Ability Spins",
+     "date": "2027-01-02T16:31:28.633Z",
      "denSejak": "2027-01-01T14:03:15.092Z",
      "firstSeenAt": "2027-01-02T17:02:15.502Z",
      "endsAt": "2027-01-09T16:30:00.000Z",
-     "resmi": true,
-     "date": "2027-01-02T16:31:28.633Z"
-    },
-    {
-     "code": "UPDATE_103",
-     "reward": "5 Lucky Style Spins",
-     "denSejak": "2027-01-01T14:03:15.092Z",
-     "firstSeenAt": "2027-01-02T17:02:15.502Z",
-     "endsAt": "2027-01-09T16:30:00.000Z",
-     "resmi": true,
-     "date": "2027-01-02T16:31:28.633Z"
+     "resmi": true
     }
    ]
   },
   "roblox:destroy-planets-for-powers": {
    "nama": "Destroy Planets for Powers!",
    "slug": "destroy-planets-for-powers",
-   "pemain": 12137,
+   "pemain": 11984,
    "jenis": "baru",
    "sejak": "2027-01-02T17:28:48.754Z",
    "kode": [
@@ -370,7 +385,7 @@
   "roblox:roll-for-cars": {
    "nama": "Roll for Cars",
    "slug": "roll-for-cars",
-   "pemain": 11164,
+   "pemain": 10309,
    "jenis": "baru",
    "sejak": "2027-01-02T17:28:48.754Z",
    "kode": [
@@ -458,7 +473,7 @@
   "roblox:eat-1-million-cookies": {
    "nama": "Eat 1 Million Cookies",
    "slug": "eat-1-million-cookies",
-   "pemain": 10417,
+   "pemain": 9964,
    "jenis": "baru",
    "sejak": "2027-01-02T17:10:01.784Z",
    "kode": [
@@ -495,7 +510,7 @@
   "roblox:grow-wings": {
    "nama": "Grow Wings!",
    "slug": "grow-wings",
-   "pemain": 7746,
+   "pemain": 7536,
    "jenis": "baru",
    "sejak": "2027-01-02T17:10:01.784Z",
    "kode": [
@@ -702,7 +717,7 @@
   "roblox:supes": {
    "nama": "SUPES",
    "slug": "supes",
-   "pemain": 4957,
+   "pemain": 4970,
    "jenis": "baru",
    "sejak": "2027-01-02T17:10:01.784Z",
    "kode": [
@@ -834,21 +849,136 @@
     }
    ]
   },
+  "roblox:jujutsu-civilization": {
+   "nama": "Jujutsu Civilization",
+   "slug": "jujutsu-civilization",
+   "pemain": 4360,
+   "jenis": "baru",
+   "sejak": "2027-01-02T18:13:31.039Z",
+   "kode": [
+    {
+     "code": "2MVISITS!",
+     "reward": null,
+     "baru": true,
+     "s": "b96e552567",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "resmi": []
+     }
+    },
+    {
+     "code": "HAPPYNEWYEARS!",
+     "reward": null,
+     "baru": true,
+     "s": "71683e0d3c",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "resmi": []
+     }
+    },
+    {
+     "code": "KINGOFCURSES!",
+     "reward": null,
+     "baru": true,
+     "s": "5903bf6883",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "resmi": []
+     }
+    },
+    {
+     "code": "NEWYEARS!",
+     "reward": null,
+     "baru": true,
+     "s": "8f624feec1",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "resmi": []
+     }
+    },
+    {
+     "code": "UPDATE3!",
+     "reward": "Likely rewards: 30 Gene Rerolls and 25 Pick Rerolls",
+     "baru": true,
+     "s": "32b631738c",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "Likely rewards: 30 Gene Rerolls and 25 Pick Rerolls",
+      "resmi": []
+     }
+    }
+   ],
+   "titip": [
+    {
+     "code": "HAPPYNEWYEARS!",
+     "reward": "",
+     "denSejak": "2027-01-01T02:38:49.316Z",
+     "firstSeenAt": "2027-01-02T18:02:00.264Z",
+     "lemah": true,
+     "date": "2027-01-01T02:38:49.316Z"
+    },
+    {
+     "code": "KINGOFCURSES!",
+     "reward": "",
+     "denSejak": "2027-01-01T02:38:49.316Z",
+     "firstSeenAt": "2027-01-02T18:02:00.264Z",
+     "lemah": true,
+     "date": "2027-01-01T02:38:49.316Z"
+    },
+    {
+     "code": "NEWYEARS!",
+     "reward": "",
+     "denSejak": "2027-01-01T02:38:49.316Z",
+     "firstSeenAt": "2027-01-02T18:02:00.264Z",
+     "lemah": true,
+     "date": "2027-01-01T02:38:49.316Z"
+    },
+    {
+     "code": "2MVISITS!",
+     "reward": "",
+     "denSejak": "2027-01-02T17:44:10.039Z",
+     "firstSeenAt": "2027-01-02T18:02:00.264Z",
+     "lemah": true,
+     "date": "2027-01-02T17:44:10.039Z"
+    },
+    {
+     "code": "UPDATE3!",
+     "reward": "Likely rewards: 30 Gene Rerolls and 25 Pick Rerolls",
+     "denSejak": "2027-01-01T02:38:49.316Z",
+     "firstSeenAt": "2027-01-01T16:01:41.146Z",
+     "lemah": true,
+     "date": "2027-01-01T02:38:49.316Z"
+    }
+   ]
+  },
   "roblox:volleyball-spike-evolved": {
    "nama": "Volleyball Spike Evolved",
    "slug": "volleyball-spike-evolved",
-   "pemain": 4100,
+   "pemain": 4060,
    "jenis": "baru",
    "sejak": "2027-01-02T17:28:48.754Z",
    "kode": [
     {
      "code": "HAPPY2027",
-     "reward": null,
+     "reward": "Likely rewards: 5 Lucky Spins",
      "baru": true,
      "resmi": true,
-     "s": "58ee899037",
+     "s": "0b28771e24",
      "bukti": {
-      "sumber": [],
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "Likely rewards: 5 Lucky Spins",
       "resmi": [
        {
         "asal": "deskripsi game di Roblox",
@@ -861,62 +991,17 @@
    "titip": [
     {
      "code": "HAPPY2027",
-     "reward": "",
-     "firstSeenAt": "2027-01-02T17:23:01.674Z",
+     "reward": "Likely rewards: 5 Lucky Spins",
+     "firstSeenAt": "2027-01-02T18:02:00.264Z",
      "resmi": true,
      "date": "2027-01-02T17:23:01.674Z"
-    }
-   ]
-  },
-  "roblox:midnight-chasers-highway-racing": {
-   "nama": "Midnight Chasers Highway Racing",
-   "slug": "midnight-chasers-highway-racing",
-   "pemain": 2804,
-   "jenis": "baru",
-   "sejak": "2027-01-02T17:10:01.784Z",
-   "kode": [
-    {
-     "code": "ThanksFor1M02",
-     "reward": null,
-     "baru": true,
-     "resmi": true,
-     "s": "16698d6be6",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "deskripsi game di Roblox",
-        "teks": "✨Thank you for 1,020,000! Next code at 1.03M Likes!\n✨Current Code: \"ThanksFor1M02\" \n\nWelcome to Midnight Chasers! This is a vehicle focused game where the goal is to swerve in and out of traffic with fast supercars, hyper-cars, or even regular cars! You can cut up through traffic, or go on a regular drive! We have a large choice of vehicle…"
-       }
-      ]
-     }
-    },
-    {
-     "code": "ThanksFor1M01",
-     "reward": null,
-     "s": "063a10ed62",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg"
-      ],
-      "resmi": []
-     }
-    }
-   ],
-   "titip": [
-    {
-     "code": "ThanksFor1M02",
-     "reward": "",
-     "firstSeenAt": "2027-01-02T17:02:15.502Z",
-     "resmi": true,
-     "date": "2027-01-02T17:02:15.502Z"
     }
    ]
   },
   "roblox:project-bikelife": {
    "nama": "Project Bikelife",
    "slug": "project-bikelife",
-   "pemain": 2799,
+   "pemain": 3346,
    "jenis": "baru",
    "sejak": "2027-01-02T18:00:09.540Z",
    "kode": [
@@ -1087,10 +1172,55 @@
     }
    ]
   },
+  "roblox:midnight-chasers-highway-racing": {
+   "nama": "Midnight Chasers Highway Racing",
+   "slug": "midnight-chasers-highway-racing",
+   "pemain": 2626,
+   "jenis": "baru",
+   "sejak": "2027-01-02T17:10:01.784Z",
+   "kode": [
+    {
+     "code": "ThanksFor1M02",
+     "reward": null,
+     "baru": true,
+     "resmi": true,
+     "s": "16698d6be6",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "✨Thank you for 1,020,000! Next code at 1.03M Likes!\n✨Current Code: \"ThanksFor1M02\" \n\nWelcome to Midnight Chasers! This is a vehicle focused game where the goal is to swerve in and out of traffic with fast supercars, hyper-cars, or even regular cars! You can cut up through traffic, or go on a regular drive! We have a large choice of vehicle…"
+       }
+      ]
+     }
+    },
+    {
+     "code": "ThanksFor1M01",
+     "reward": null,
+     "s": "063a10ed62",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "resmi": []
+     }
+    }
+   ],
+   "titip": [
+    {
+     "code": "ThanksFor1M02",
+     "reward": "",
+     "firstSeenAt": "2027-01-02T17:02:15.502Z",
+     "resmi": true,
+     "date": "2027-01-02T17:02:15.502Z"
+    }
+   ]
+  },
   "roblox:trench-decay": {
    "nama": "Trench Decay",
    "slug": "trench-decay",
-   "pemain": 895,
+   "pemain": 883,
    "jenis": "baru",
    "sejak": "2027-01-02T16:29:39.607Z",
    "kode": [

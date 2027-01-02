@@ -1,5 +1,24 @@
 {
-  "generatedAt": "2027-01-02T17:53:31.000Z",
-  "codes": [],
+  "generatedAt": "2027-01-02T18:02:00.264Z",
+  "codes": [
+    {
+      "game": "fisch",
+      "gameName": "Fisch",
+      "source": "RoCodes.gg",
+      "sources": [
+        "RoCodes.gg"
+      ],
+      "sourceUrls": {
+        "RoCodes.gg": "https://rocodes.gg/codes/fisch"
+      },
+      "code": "SantaOvertime",
+      "reward": "30x Mistletoe Cluster, 30x Gingerbread Grub, 30x Candy Cane Cluster, New Title, and 500x Peppermints",
+      "date": "2027-01-02T18:00:41.086Z",
+      "endsAt": null,
+      "verified": true,
+      "firstSeenAt": "2027-01-02T18:02:00.264Z",
+      "fetchedAt": "2027-01-02T18:02:00.264Z"
+    }
+  ],
   "bulkGames": []
 }
