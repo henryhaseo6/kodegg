@@ -96427,7 +96427,7 @@
   "merrychristmas": {
    "tulis": "MERRYCHRISTMAS",
    "pertama": 1797185221368,
-   "terakhir": "2027-01-01"
+   "terakhir": "2027-01-02"
   }
  },
  "punch-walls-to-escape": {
@@ -107778,7 +107778,7 @@
   "merrychristmas": {
    "tulis": "MERRYCHRISTMAS",
    "pertama": 1798228015365,
-   "terakhir": "2027-01-01"
+   "terakhir": "2027-01-02"
   },
   "valid": {
    "tulis": "Valid",
@@ -111921,6 +111921,11 @@
    "pertama": 1798787084242,
    "terakhir": "2027-01-01",
    "sudahPunya": true
+  },
+  "happy2027": {
+   "tulis": "HAPPY2027",
+   "pertama": 1798910854007,
+   "terakhir": "2027-01-02"
   }
  },
  "brick-a-house": {
@@ -123060,6 +123065,11 @@
   "battlepass1": {
    "tulis": "BATTLEPASS1",
    "pertama": 1798870487089,
+   "terakhir": "2027-01-02"
+  },
+  "merrychristmas": {
+   "tulis": "MERRYCHRISTMAS",
+   "pertama": 1798910854007,
    "terakhir": "2027-01-02"
   }
  },

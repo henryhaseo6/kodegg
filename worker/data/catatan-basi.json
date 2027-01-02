@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-02T17:08:41.025Z",
+ "updatedAt": "2027-01-02T17:28:09.691Z",
  "v": 1,
  "versi": 1,
  "temuan": [
@@ -68,22 +68,6 @@
    ]
   },
   {
-   "id": "1588953148708740767",
-   "game": "pull-a-seed",
-   "waktu": "2027-01-02T16:12:31.974Z",
-   "url": "https://www.roblox.com/communities/528251375/x#!/announcements/f266056f-a082-419c-a5cc-f2f822d99568",
-   "poin": [
-    {
-     "no": "angka2.1",
-     "bagian": "Kecepatan tumbuh tiap ember",
-     "teks": "Ember gratis: 5x sampai 25x",
-     "jenis": "berubah",
-     "kutipan": "35x Water Bucket for F2P",
-     "alasan": "Catatan bilang ember gratis maksimal 25x, tapi pengumuman ini menyebut Water Bucket untuk F2P sampai 35x."
-    }
-   ]
-  },
-  {
    "id": "1588964483173322978",
    "game": "grow-wings",
    "waktu": "2027-01-02T16:22:25.697Z",
@@ -112,30 +96,6 @@
      "jenis": "berubah",
      "kutipan": "6 NEW ZONES, 24 NEW PETS",
      "alasan": "Catatan bilang nama zona berikutnya belum diumumkan, sekarang sudah ada 6 zona baru dengan namanya."
-    }
-   ]
-  },
-  {
-   "id": "1588957657828540207",
-   "game": "volleyballlegends",
-   "waktu": "2027-01-02T16:30:27.032Z",
-   "url": "https://www.roblox.com/events/5347638120422703767",
-   "poin": [
-    {
-     "no": "lain7",
-     "bagian": "KUMO paling lama tak terpilih",
-     "teks": "KUMO kalah di keempat voting yang diikutinya sejak November, dan belum pernah kembali sejak Juni 2026. Kalau kamu menunggunya, ikut voting di Discord resminya.",
-     "jenis": "berubah",
-     "kutipan": "KUMO IS BACK",
-     "alasan": "Catatan bilang KUMO belum kembali sejak Juni 2026, tapi pesan ini menyebut KUMO sudah kembali lagi."
-    },
-    {
-     "no": "angka8.23",
-     "bagian": "Kapan tiap style terakhir kembali",
-     "teks": "KUMO: 13 sampai 27 Juni 2026, rilis pertamanya.",
-     "jenis": "berubah",
-     "kutipan": "KUMO IS BACK",
-     "alasan": "Catatan mencatat KUMO terakhir tersedia 13 sampai 27 Juni 2026, sekarang ada kembalinya lagi di awal Januari 2027."
     }
    ]
   },
@@ -170,34 +130,45 @@
      "alasan": "Catatan bilang barang tahun baru hilang 4 Januari 2027 pukul 15.00 WIB, tapi pesan ini memajukannya ke Minggu tengah malam PT, yaitu 3 Januari."
     }
    ]
+  },
+  {
+   "id": "1588965671650459779",
+   "game": "half-punch",
+   "waktu": "2027-01-02T17:01:22.311Z",
+   "url": "https://discord.com/channels/1579919080624754788/1579946549029634180/1588965439432827115",
+   "poin": [
+    {
+     "no": "angka3.4",
+     "bagian": "Senjata dan map",
+     "teks": "Map lainnya: Arena, Rooftops, dan Hell Cage.",
+     "jenis": "tambahan",
+     "kutipan": "TWO BRAND-NEW MAPS",
+     "alasan": "Catatan cuma mencatat Arena, Rooftops, dan Hell Cage sebagai map lainnya, sedangkan pengumuman ini menambahkan Cargo Plane dan War Ships."
+    }
+   ]
+  },
+  {
+   "id": "1588966715620987074",
+   "game": "fisch",
+   "waktu": "2027-01-02T17:06:26.578Z",
+   "url": null,
+   "poin": [
+    {
+     "no": "lain4",
+     "bagian": "Kapan Fisch update?",
+     "teks": "Hampir setiap Sabtu sekitar pukul 23.00 sampai 00.00 WIB. Update khusus kadang datang di hari lain, seperti Merrylight Meadow pada 24 Desember.",
+     "jenis": "berubah",
+     "kutipan": "this will be the last tiny weekend update we do",
+     "alasan": "Catatan menulis update hampir setiap Sabtu, tapi pengumuman ini menyebut update akhir pekan kecil terakhir sampai Natal tahun depan."
+    }
+   ]
   }
  ],
  "dibaca": {
-  "1585705986524713084": "05bbb57820cb",
-  "1585706094045429825": "7aba60c87233",
-  "1585706427312381965": "60733b8f6a42",
-  "1585706249662500962": "09f2ba6532d9",
-  "1585706284097732750": "f44965a28d7e",
-  "1585706369292439553": "74a82d98987b",
-  "1585706518622507062": "a6a1cef06f69",
-  "1585706631856005270": "90460208583e",
-  "1585706694556520551": "1f7a15e80631",
-  "1585707012891869286": "2796dc4ff125",
-  "1585707048270827652": "81a3f4f8076e",
-  "1585707089584459946": "e657519134e3",
-  "1585707121951903746": "bcc9801d4453",
-  "1585707162553032858": "f9128c664bcb",
-  "1585707197805891725": "fb9498c30e31",
-  "1585707248284340317": "f595aba6a643",
-  "1585707375770206218": "09ac26b27b0a",
-  "1585707499137405038": "753485628fbd",
-  "1585709077093286050": "5bde7bf1b1b2",
-  "1585706842989010995": "f227073d45b7",
   "1585713229978406983": "aa9ebe23fa0d",
   "1585713268289175655": "4d26b8ce80cc",
   "1585713790522228819": "7c11e194b7ec",
   "1585711480215572522": "70cde37ba684",
-  "1585709832617328750": "23eabcf68740",
   "1585715567904428092": "d6314ccc71c0",
   "1585719276927586384": "c493d9b1d13c",
   "1585724432314532031": "77b4f1c9fe01",
@@ -1360,6 +1331,12 @@
   "1588964565138411541": "adde78f005ca",
   "1588964638391926897": "c83f9171e38e",
   "1588964830788714736": "09399c0be41f",
-  "1588964790586319000": "aa3764e26b57"
+  "1588964790586319000": "aa3764e26b57",
+  "1588967065396707562": "a6f9e68a1033",
+  "1588966617725927497": "ad8fb628128b",
+  "1588966715620987074": "11b97aa231b7",
+  "1588968529065939077": "c147c80a74fa",
+  "1588965671650459779": "e661b0b80456",
+  "1588970098952245370": "0d1a586768db"
  }
 }

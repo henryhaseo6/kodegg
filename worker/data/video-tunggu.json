@@ -1,164 +1,10 @@
 {
  "v": 1,
  "game": {
-  "roblox:snipe-for-animals": {
-   "nama": "Snipe For Animals",
-   "slug": "snipe-for-animals",
-   "pemain": 100858,
-   "jenis": "baru",
-   "sejak": "2027-01-02T16:58:59.312Z",
-   "kode": [
-    {
-     "code": "LUCKY2027",
-     "reward": "1x Lucky Snipe",
-     "baru": true,
-     "s": "dec2189f2e",
-     "putusan": "ok"
-    },
-    {
-     "code": "RAINBOW2027",
-     "reward": "1x Rainbow Egg",
-     "baru": true,
-     "s": "538ec9c2b1",
-     "putusan": "ok"
-    },
-    {
-     "code": "PARADOX",
-     "reward": "2x Training for 5 min",
-     "baru": true,
-     "resmi": true,
-     "s": "4074146baa",
-     "putusan": "ok"
-    }
-   ],
-   "titip": [
-    {
-     "code": "PARADOX",
-     "reward": "2x Training for 5 min",
-     "denSejak": "2027-01-02T16:51:21.706Z",
-     "firstSeenAt": "2027-01-02T16:53:20.551Z",
-     "resmi": true,
-     "date": "2027-01-02T14:04:43.542Z"
-    },
-    {
-     "code": "LUCKY2027",
-     "reward": "1x Lucky Snipe",
-     "denSejak": "2027-01-02T16:51:21.706Z",
-     "firstSeenAt": "2027-01-02T16:53:20.551Z",
-     "date": "2027-01-02T16:51:21.706Z"
-    },
-    {
-     "code": "RAINBOW2027",
-     "reward": "1x Rainbow Egg",
-     "denSejak": "2027-01-02T16:51:21.706Z",
-     "firstSeenAt": "2027-01-02T16:53:20.551Z",
-     "date": "2027-01-02T16:51:21.706Z"
-    }
-   ]
-  },
-  "roblox:arise-crossover": {
-   "nama": "Arise Crossover",
-   "slug": "arise-crossover",
-   "pemain": 2409,
-   "jenis": "baru",
-   "sejak": "2027-01-02T16:09:08.541Z",
-   "kode": [
-    {
-     "code": "FIRSTDAWN",
-     "reward": null,
-     "baru": true,
-     "resmi": true,
-     "s": "35706c9950",
-     "putusan": "ok"
-    },
-    {
-     "code": "HAPPYNEWYEAR",
-     "reward": null,
-     "baru": true,
-     "resmi": true,
-     "s": "81b2134dcf",
-     "putusan": "ok"
-    },
-    {
-     "code": "KRAMPUSNIGHT",
-     "reward": null,
-     "resmi": true,
-     "s": "18b65b024f",
-     "putusan": "ok"
-    },
-    {
-     "code": "WINTERFALLS",
-     "reward": "Gems, Cash, Tickets, and more",
-     "resmi": true,
-     "s": "e390af2cb1",
-     "putusan": "ok"
-    },
-    {
-     "code": "HEAVENSGATE",
-     "reward": "Gems, Cash, 200 Tickets, 5 Spins, 3 Potion Bundles, 750 Soul Candy, 3 Halloween Raid Keys, 2 Legendary Cores",
-     "resmi": true,
-     "s": "c47779479a",
-     "putusan": "ok"
-    },
-    {
-     "code": "ARCHITECT",
-     "reward": "250 Tickets, 1,250 Soul Candy, 4 Legendary Cores, 4 Potion Bundles, 10 Spins, Gems Packs, and a Cash Pack",
-     "resmi": true,
-     "s": "024e8f97bc",
-     "putusan": "ok"
-    },
-    {
-     "code": "LABYRINTH",
-     "reward": "1,000 Soul Candy, 3 Ultimate Rank Up Runes, 150 Mythical Dust, 3 Arise Potions, and 3 Gems Pack 2",
-     "resmi": true,
-     "s": "b3d71b4285",
-     "putusan": "ok"
-    },
-    {
-     "code": "ECLIPSE",
-     "reward": "3 Halloween Keys, 1,000 Soul Candies, 1 Gems Pack 3, 1 Cash Pack 3, 3 Legendary Core, 1 Spin 5x, and 4 Potion Bundle",
-     "resmi": true,
-     "s": "6723944944",
-     "putusan": "ok"
-    },
-    {
-     "code": "TOTALECLIPSE",
-     "reward": "800 Soul Candies, 3 Double Dungeon Runes, 2 Gems Pack 2, 2 Cash pack 2, and 3 Weapon Potions",
-     "resmi": true,
-     "s": "677787029c",
-     "putusan": "ok"
-    },
-    {
-     "code": "BLOODMOON",
-     "reward": "Gems, Cash, 200 Tickets, 5 Spins, 3 Potion Bundles, 750 Soul Candy, 3 Halloween Raid Keys, 2 Legendary Cores",
-     "resmi": true,
-     "s": "cf8e5ad40a",
-     "putusan": "ok"
-    }
-   ],
-   "titip": [
-    {
-     "code": "FIRSTDAWN",
-     "reward": "",
-     "denSejak": "2027-01-02T15:44:01.639Z",
-     "firstSeenAt": "2027-01-02T16:02:26.188Z",
-     "resmi": true,
-     "date": "2027-01-02T15:00:00.000Z"
-    },
-    {
-     "code": "HAPPYNEWYEAR",
-     "reward": "",
-     "denSejak": "2027-01-02T15:44:01.639Z",
-     "firstSeenAt": "2027-01-02T16:02:26.188Z",
-     "resmi": true,
-     "date": "2027-01-02T15:00:00.000Z"
-    }
-   ]
-  },
   "roblox:volleyballlegends": {
    "nama": "Volleyball Legends",
    "slug": "volleyball-legends",
-   "pemain": 135714,
+   "pemain": 123498,
    "jenis": "baru",
    "sejak": "2027-01-02T17:10:01.784Z",
    "kode": [
@@ -274,10 +120,241 @@
     }
    ]
   },
+  "roblox:roll-for-cars": {
+   "nama": "Roll for Cars",
+   "slug": "roll-for-cars",
+   "pemain": 12157,
+   "jenis": "baru",
+   "sejak": "2027-01-02T17:28:48.754Z",
+   "kode": [
+    {
+     "code": "UPDATE298",
+     "reward": "NEW YEAR CONTAINER",
+     "endsAt": "2027-01-09T17:15:00.000Z",
+     "baru": true,
+     "resmi": true,
+     "s": "4f9457fe19",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "Roll for Cars #codes",
+        "waktu": "2027-01-02T17:18:32.778Z",
+        "url": "https://discord.com/channels/1561382357146144938/1578862621753479369/1588969761524686992",
+        "teks": "New code \n**UPDATE298** - NEW YEAR CONTAINER  | expire on: <t:1799514900:s> \n@everyone"
+       }
+      ]
+     }
+    },
+    {
+     "code": "HAPPYNEWYEAR",
+     "reward": "1x New Year Container",
+     "endsAt": "2027-01-08T07:41:19.000Z",
+     "baru": true,
+     "resmi": true,
+     "s": "da8ece60ab",
+     "putusan": "ok"
+    },
+    {
+     "code": "22MVISITS",
+     "reward": "5X cash for 10 mins",
+     "endsAt": "2027-01-02T18:30:00.000Z",
+     "resmi": true,
+     "s": "82e75ca34e",
+     "putusan": "ok"
+    },
+    {
+     "code": "UPDATE2POINT7",
+     "reward": "2x cash 10 Mins",
+     "resmi": true,
+     "s": "04dfc00a2c",
+     "putusan": "ok"
+    },
+    {
+     "code": "HESOYAM",
+     "reward": "Christmas Container",
+     "s": "b8b758b408",
+     "putusan": "ok"
+    },
+    {
+     "code": "ROCKETMAN",
+     "reward": "Christmas Container",
+     "s": "93bfcf822b",
+     "putusan": "ok"
+    },
+    {
+     "code": "AUTOMERGE",
+     "reward": "2x Garage 20 Min",
+     "s": "c0b66cbc81",
+     "putusan": "tahan"
+    }
+   ],
+   "titip": [
+    {
+     "code": "HAPPYNEWYEAR",
+     "reward": "1x New Year Container",
+     "sejak": "2027-01-01T07:40:38.856Z",
+     "endsAt": "2027-01-08T07:41:19.000Z",
+     "resmi": true,
+     "date": "2027-01-01T07:40:38.856Z"
+    },
+    {
+     "code": "UPDATE298",
+     "reward": "NEW YEAR CONTAINER",
+     "sejak": "2027-01-02T17:18:32.778Z",
+     "endsAt": "2027-01-09T17:15:00.000Z",
+     "resmi": true,
+     "date": "2027-01-02T17:18:32.778Z"
+    }
+   ]
+  },
+  "roblox:destroy-planets-for-powers": {
+   "nama": "Destroy Planets for Powers!",
+   "slug": "destroy-planets-for-powers",
+   "pemain": 12057,
+   "jenis": "baru",
+   "sejak": "2027-01-02T17:28:48.754Z",
+   "kode": [
+    {
+     "code": "HAPPYNEWYEAR",
+     "reward": null,
+     "baru": true,
+     "resmi": true,
+     "s": "81b2134dcf",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "Destroy Planets for Powers! (grup Roblox) (dimasukkan manual)",
+        "waktu": "2027-01-02T15:25:41.983Z",
+        "url": "https://www.roblox.com/communities/252738393/x#!/announcements/efb37d88-e1bd-41fd-b3aa-3d1f36aa460e",
+        "teks": "NEW CODES\nHAPPYNEWYEAR\n\nMUIGOKU"
+       }
+      ]
+     }
+    },
+    {
+     "code": "MUIGOKU",
+     "reward": null,
+     "baru": true,
+     "resmi": true,
+     "s": "a9cd89028e",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "Destroy Planets for Powers! (grup Roblox) (dimasukkan manual)",
+        "waktu": "2027-01-02T15:25:41.983Z",
+        "url": "https://www.roblox.com/communities/252738393/x#!/announcements/efb37d88-e1bd-41fd-b3aa-3d1f36aa460e",
+        "teks": "NEW CODES\nHAPPYNEWYEAR\n\nMUIGOKU"
+       }
+      ]
+     }
+    },
+    {
+     "code": "DOOMSDAY",
+     "reward": "x2 Power for 30 min",
+     "resmi": true,
+     "s": "89aeb7ad7f",
+     "bukti": {
+      "sumber": [
+       "Beebom"
+      ],
+      "hadiahSumber": "x2 Power for 30 min",
+      "resmi": [
+       {
+        "asal": "Destroy Planets for Powers! (grup Roblox) (dimasukkan manual)",
+        "waktu": "2026-12-29T14:49:34Z",
+        "url": "https://www.roblox.com/communities/252738393/x#!/announcements/4b8d0996-62c0-4245-9896-6dbf4fce5001",
+        "teks": "NEW CODES\nDOOMSDAY\nNEWBUGFIXES"
+       }
+      ]
+     }
+    },
+    {
+     "code": "NEWBUGFIXES",
+     "reward": "500 Trait Rerolls",
+     "resmi": true,
+     "s": "51e8f778a4",
+     "bukti": {
+      "sumber": [
+       "Beebom"
+      ],
+      "hadiahSumber": "500 Trait Rerolls",
+      "resmi": [
+       {
+        "asal": "Destroy Planets for Powers! (grup Roblox) (dimasukkan manual)",
+        "waktu": "2026-12-29T14:49:34Z",
+        "url": "https://www.roblox.com/communities/252738393/x#!/announcements/4b8d0996-62c0-4245-9896-6dbf4fce5001",
+        "teks": "NEW CODES\nDOOMSDAY\nNEWBUGFIXES"
+       }
+      ]
+     }
+    },
+    {
+     "code": "MERRYCHRISTMAS",
+     "reward": "3k snowflakes",
+     "resmi": true,
+     "s": "ea3b3a07db",
+     "putusan": "ok"
+    },
+    {
+     "code": "MIHUPD",
+     "reward": "300 trait rerolls",
+     "resmi": true,
+     "s": "eb523727b7",
+     "putusan": "ok"
+    },
+    {
+     "code": "MINIUPDATE",
+     "reward": "1 hour of 2x Power and 2x Ore and 100 trait rerolls and 100 star shards",
+     "resmi": true,
+     "s": "aa120455fc",
+     "putusan": "ok"
+    },
+    {
+     "code": "SORRYFORDELAY",
+     "reward": "696 Candy",
+     "resmi": true,
+     "s": "1a83edea76",
+     "putusan": "ok"
+    },
+    {
+     "code": "TYFOR15KCCU",
+     "reward": "30 min x2 Power and 30 min x2 Ore",
+     "resmi": true,
+     "s": "85df68002a",
+     "putusan": "ok"
+    },
+    {
+     "code": "TRAITS",
+     "reward": "500 Trait Rerolls",
+     "resmi": true,
+     "s": "5cd336af95",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "code": "HAPPYNEWYEAR",
+     "reward": "",
+     "sejak": "2027-01-02T15:25:41.983Z",
+     "resmi": true,
+     "date": "2027-01-02T15:25:41.983Z"
+    },
+    {
+     "code": "MUIGOKU",
+     "reward": "",
+     "sejak": "2027-01-02T15:25:41.983Z",
+     "resmi": true,
+     "date": "2027-01-02T15:25:41.983Z"
+    }
+   ]
+  },
   "roblox:eat-1-million-cookies": {
    "nama": "Eat 1 Million Cookies",
    "slug": "eat-1-million-cookies",
-   "pemain": 9539,
+   "pemain": 10269,
    "jenis": "baru",
    "sejak": "2027-01-02T17:10:01.784Z",
    "kode": [
@@ -325,7 +402,7 @@
   "roblox:grow-wings": {
    "nama": "Grow Wings!",
    "slug": "grow-wings",
-   "pemain": 8128,
+   "pemain": 7860,
    "jenis": "baru",
    "sejak": "2027-01-02T17:10:01.784Z",
    "kode": [
@@ -532,7 +609,7 @@
   "roblox:supes": {
    "nama": "SUPES",
    "slug": "supes",
-   "pemain": 5036,
+   "pemain": 4979,
    "jenis": "baru",
    "sejak": "2027-01-02T17:10:01.784Z",
    "kode": [
@@ -664,10 +741,44 @@
     }
    ]
   },
+  "roblox:volleyball-spike-evolved": {
+   "nama": "Volleyball Spike Evolved",
+   "slug": "volleyball-spike-evolved",
+   "pemain": 2944,
+   "jenis": "baru",
+   "sejak": "2027-01-02T17:28:48.754Z",
+   "kode": [
+    {
+     "code": "HAPPY2027",
+     "reward": null,
+     "baru": true,
+     "resmi": true,
+     "s": "58ee899037",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "🎁 CODES: HAPPY2027 \n👍 NEW CODES SOON!\n\n🏐 MAKE YOUR OWN SPIKER!\nStart as a rookie and build the spiker nobody can block.\n\n🎯 Roll traits & mix abilities to create your own build\n⚡ Play Solo Story mode, Coliseum Bosses, or Online PvP\n🏆 Grind Ranked matches and climb the global…"
+       }
+      ]
+     }
+    }
+   ],
+   "titip": [
+    {
+     "code": "HAPPY2027",
+     "reward": "",
+     "firstSeenAt": "2027-01-02T17:23:01.674Z",
+     "resmi": true,
+     "date": "2027-01-02T17:23:01.674Z"
+    }
+   ]
+  },
   "roblox:midnight-chasers-highway-racing": {
    "nama": "Midnight Chasers Highway Racing",
    "slug": "midnight-chasers-highway-racing",
-   "pemain": 3033,
+   "pemain": 2930,
    "jenis": "baru",
    "sejak": "2027-01-02T17:10:01.784Z",
    "kode": [
@@ -712,17 +823,16 @@
   "roblox:trench-decay": {
    "nama": "Trench Decay",
    "slug": "trench-decay",
-   "pemain": 981,
+   "pemain": 929,
    "jenis": "baru",
    "sejak": "2027-01-02T16:29:39.607Z",
    "kode": [
     {
      "code": "NEWYEARDAY",
      "reward": null,
-     "endsAt": "2027-01-05T16:20:58.134Z",
      "baru": true,
      "resmi": true,
-     "s": "c6f6be9088",
+     "s": "7974b78d8c",
      "bukti": {
       "sumber": [],
       "resmi": [
@@ -738,27 +848,10 @@
     {
      "code": "NEWYEARSDAY",
      "reward": "The Midnight Watch",
-     "endsAt": "2027-01-05T16:20:58.134Z",
      "baru": true,
      "resmi": true,
-     "s": "ac36b4e40b",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "TRENCH: DECAY #📝・update-log",
-        "waktu": "2027-01-02T16:20:58.134000+00:00",
-        "url": "https://discord.com/channels/1435354354533273663/1522788650843373638/1588954866439684146",
-        "teks": "…Pass accessories now change color\n***- New Order gas masks remade, full length and with balaclavas***\n\n**MENUS & CODES**\n- Chaplain's Story can be opened again\n- EXIT in the loadout takes you straight back to the deploy sheet\n- NEWYEARDAY now works as well as NEWYEARSDAY\n\n**DEAD MAN'S HAND**\n- Fixed the cards locking you out of everything except equipping and reloading\n\n**NEW: VICTOR TITLES**\nFight for a region before it falls and earn its title, 300 medals and 25 supply tokens. You have 3 days to claim at the War Table. Miss…"
-       },
-       {
-        "asal": "TRENCH: DECAY",
-        "waktu": "2027-01-02T00:00:44.267Z",
-        "url": "https://discord.com/channels/1435354354533273663/1514007778140618883/1588708588459925525",
-        "teks": "New Code Batch: React with ✅ to verify with <@853327905357561948> !\n\nNEWYEARSDAY\tThe Midnight Watch, for New Years!\nANEWWAR\t2,000 medals\nASPLENDIDPASS\t30 supply tokens"
-       }
-      ]
-     }
+     "s": "809498b046",
+     "putusan": "ok"
     },
     {
      "code": "ANEWWAR",
@@ -838,7 +931,6 @@
      "code": "NEWYEARDAY",
      "reward": "",
      "sejak": "2027-01-02T16:20:58.134Z",
-     "endsAt": "2027-01-05T16:20:58.134Z",
      "resmi": true,
      "date": "2027-01-02T16:20:58.134Z"
     },
@@ -846,7 +938,6 @@
      "code": "NEWYEARSDAY",
      "reward": "The Midnight Watch",
      "sejak": "2027-01-02T16:20:58.134Z",
-     "endsAt": "2027-01-05T16:20:58.134Z",
      "resmi": true,
      "date": "2027-01-02T16:20:58.134Z"
     }

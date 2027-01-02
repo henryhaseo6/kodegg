@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-02T17:01:23.622Z",
+ "updatedAt": "2027-01-02T17:22:28.305Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -34,7 +34,7 @@
   "1583710403215630387": "1588952282681057290",
   "1583839939781599292": "1588955271697408182",
   "1584088213268594859": "1588923388137701407",
-  "1584114733475438642": "1588965306917982249",
+  "1584114733475438642": "1588970098952245370",
   "1584467313623699549": "1588530647071326421",
   "1584487925129805874": "1588833337114628180",
   "1584636479571886150": "1588961903663775868",
@@ -3819,75 +3819,6 @@
    ],
    "cuplikan": "@everyone <a:peepoChristmasGift:914124170110074890> Thanks to everyone that attended the **Christmas Auction** event. We hope you liked the Winter St. Moritz map! It's became evident you guys really love the special editions of cars so we're focused on expanding upon that & more ",
    "ai": true
-  },
-  {
-   "id": "1586616400779415594",
-   "waktu": "2026-12-27T05:13:38.901Z",
-   "game": "steal-an-anime-pack",
-   "platform": "roblox",
-   "server": "Steal an Anime Pack",
-   "url": "https://discord.com/channels/1563463451089571970/1563855255832367184/1586613007788679421",
-   "channelAsal": null,
-   "kode": [],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "Big shoutout to <@823912876892225548> for making this website which is coming soon!",
-   "ai": true
-  },
-  {
-   "id": "1586616488259883100",
-   "waktu": "2026-12-27T05:00:57.079Z",
-   "game": "r1999",
-   "platform": "mobile",
-   "server": "Reverse: 1999",
-   "url": "https://discord.com/channels/928141101846650890/1130791835606982686/1586609812475740222",
-   "channelAsal": "Reverse: 1999 #twitter-feed",
-   "kode": [],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "<@&1132507262020227103> Hey Timekeeper! New tweet has been posted on the Pirate Radio board. Please check it out! [Tweeted](https://twitter.com/Reverse1999_GL/status/2137050853852803530) Camelot's Caramel Factory Today's special is ready! Refreshing matcha and sweet caramel come ",
-   "dihapus": true
-  },
-  {
-   "id": "1586616514356973691",
-   "waktu": "2026-12-27T05:00:58.001Z",
-   "game": "r1999",
-   "platform": "mobile",
-   "server": "Reverse: 1999",
-   "url": "https://discord.com/channels/928141101846650890/1130791835606982686/1586609816342757386",
-   "channelAsal": "Reverse: 1999 #twitter-feed",
-   "kode": [],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "[▻](https://video.twimg.com/amplify_video/2136400698732605442/vid/avc1/3840x2160/yFhKUU7TONLvuzXi.mp4)",
-   "dihapus": true
-  },
-  {
-   "id": "1586619547815776300",
-   "waktu": "2026-12-27T05:39:38.165000+00:00",
-   "game": "zzz",
-   "platform": "mobile",
-   "server": "Zenless Zone Zero Official",
-   "url": "https://discord.com/channels/951972846152859699/972767979752275988/1586599124470599683",
-   "channelAsal": "Zenless Zone Zero Official #twitter-feed",
-   "kode": [],
-   "kandidat": [],
-   "cuplikan": "https://vxtwitter.com/ZZZ_EN/status/2137039519891263956 Happy Birthday Lighter | Arms Down, Bottoms Up! \"Lighter, my man. Looks like you've been taking it easy on your training, huh?\" \"Victory all comes down to one split second, Billy. If I were you, I wouldn't be wasting it on c"
-  },
-  {
-   "id": "1586619552693882926",
-   "waktu": "2026-12-27T05:39:39.328000+00:00",
-   "game": "zzz",
-   "platform": "mobile",
-   "server": "Zenless Zone Zero Official",
-   "url": "https://discord.com/channels/951972846152859699/972767979752275988/1586595332937224242",
-   "channelAsal": "Zenless Zone Zero Official #twitter-feed",
-   "kode": [],
-   "kandidat": [],
-   "cuplikan": "https://vxtwitter.com/ZZZ_EN/status/2137035745072197747 Random Play | Holographic Trial - Kafka \"Caught in the net.\" \"...No escape for you.\" ``💖68 🔁9``"
   },
   {
    "id": "1586619685766439073",
@@ -20617,11 +20548,6 @@
    "channelAsal": null,
    "kode": [
     {
-     "code": "NEWYEARSDAY",
-     "reward": "The Midnight Watch",
-     "endsAt": null
-    },
-    {
      "code": "ANEWWAR",
      "reward": "2,000 medals",
      "endsAt": null
@@ -23188,18 +23114,7 @@
    "server": "TRENCH: DECAY",
    "url": "https://discord.com/channels/1435354354533273663/1522788650843373638/1588954866439684146",
    "channelAsal": "TRENCH: DECAY #📝・update-log",
-   "kode": [
-    {
-     "code": "NEWYEARDAY",
-     "reward": null,
-     "endsAt": "2027-01-05T16:20:58.134Z"
-    },
-    {
-     "code": "NEWYEARSDAY",
-     "reward": null,
-     "endsAt": "2027-01-05T16:20:58.134Z"
-    }
-   ],
+   "kode": [],
    "kandidat": [],
    "cuplikan": "# BUG FIXES | THE ETERNAL WAR Thank you to everyone who filled in the bug form. Here is what we fixed from your reports. **ACTIVE FRONT & ASSAULT** - Commander no longer gets stuck inside the main building - The way to the commander fight is no longer blocked - New Order soldiers",
    "ai": true
@@ -23428,6 +23343,102 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "## 🏭 THE QUANTUM FACTORY IS OUT NOW! * 🏭 Turn pod 3 of your big warehouse into a factory: your belts, your machines, your layout * 🔧 Make gold stages, qubit chips, wiring looms and shields, then build a quantum computer by hand * 💸 It earns and trains at the same time, on top",
+   "ai": true
+  },
+  {
+   "id": "1588965671650459779",
+   "waktu": "2027-01-02T17:01:22.311Z",
+   "game": "half-punch",
+   "platform": "roblox",
+   "server": "Half Punch",
+   "url": "https://discord.com/channels/1579919080624754788/1579946549029634180/1588965439432827115",
+   "channelAsal": "Half Punch #update",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "# 🔥 HALF PUNCH — THE BIGGEST UPDATE IS HERE! 🔥 ### 🚀 NEW GEARS - **Jet Pack** — Fly through the air using your very own Jet Pack! - **Air Booster** — DOUBLE JUMP and reach new heights! - **Web Shooter** — Shoot Webs! 2 Modes: Realistic & Arcade! - **Protection Gear** — Take 50",
+   "ai": true
+  },
+  {
+   "id": "1588966617725927497",
+   "waktu": "2027-01-02T17:03:48.427Z",
+   "game": "fisch",
+   "platform": "roblox",
+   "server": "Fisch",
+   "url": "https://discord.com/channels/1254502244926361620/1254504632114352239/1588966052287615027",
+   "channelAsal": "Fisch #updates",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "# Minor Update (QoL) ## 🎄🎅 Santa's Overtime Boost - This year's Fischmas is ending soon! - Relic and chaser chances are **doubled** for the final week of Fischmas! - Finish up your collection and quests before it's too late! ## 🖼️ Wall Furniture - Certain Personal Aquarium Fur",
+   "ai": true
+  },
+  {
+   "id": "1588966715620987074",
+   "waktu": "2027-01-02T17:06:26.578000+00:00",
+   "game": "fisch",
+   "platform": "roblox",
+   "server": "Fisch",
+   "url": null,
+   "channelAsal": null,
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "tempel",
+   "kandidat": [],
+   "cuplikan": "no ping calm update this will be the last tiny weekend update we do until christmas next yr...",
+   "ai": true
+  },
+  {
+   "id": "1588967065396707562",
+   "waktu": "2027-01-02T17:07:19.336Z",
+   "game": "build-an-ai",
+   "platform": "roblox",
+   "server": "Build an AI",
+   "url": "https://discord.com/channels/1578094177370243194/1578097667895197848/1588966936903950376",
+   "channelAsal": "Build an AI #announcements",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "Hi guys! To the people currently asking about \"where the update is\", **this is just an assumption** but please assume the update wasn't published or ROBLOX is taking its sweet time to publish it. Allow us a few more moments if you haven't received it yet. We'll try to bring it to",
+   "ai": true
+  },
+  {
+   "id": "1588968529065939077",
+   "waktu": "2027-01-02T17:13:07.795Z",
+   "game": "fisch",
+   "platform": "roblox",
+   "server": "Fisch",
+   "url": "https://discord.com/channels/1254502244926361620/1523751763981893793/1588968398446919791",
+   "channelAsal": "Fisch #qa-alerts",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "# 📝 Implemented Suggestions (Version 2.17) - Made enchanting much faster - The GPS is now toggleable - Added a rod sorting menu to the equipment bag - Added a setting to hide others companions - Fish from the deep now show the material you can obtain from them in the bestiary⁠ h",
+   "ai": true
+  },
+  {
+   "id": "1588970098952245370",
+   "waktu": "2027-01-02T17:18:32.778Z",
+   "game": "roll-for-cars",
+   "platform": "roblox",
+   "server": "Roll for Cars",
+   "url": "https://discord.com/channels/1561382357146144938/1578862621753479369/1588969761524686992",
+   "channelAsal": "Roll for Cars #codes",
+   "kode": [
+    {
+     "code": "UPDATE298",
+     "reward": "NEW YEAR CONTAINER",
+     "endsAt": "2027-01-09T17:15:00.000Z"
+    }
+   ],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "New code **UPDATE298** - NEW YEAR CONTAINER | expire on: <t:1799514900:s> @everyone",
    "ai": true
   }
  ]
