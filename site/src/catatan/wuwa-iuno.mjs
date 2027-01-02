@@ -154,7 +154,7 @@ const isi = {
       butir: [
         ["Moongazer's Sigil: 106%.", "Moongazer's Sigil: 106%."],
         ["Verity's Handle: 105%. Senjata Xiangli Yao.", "Verity's Handle: 105%. Xiangli Yao's weapon."],
-        ["Aether Strike rank 5: 101%. Cuma 4★, dari Pioneer Podcast versi 2.6.", "Aether Strike at rank 5: 101%. Only a 4★, from the version 2.6 Pioneer Podcast."],
+        ["Aether Strike rank 5: 101%. Cuma 4★, dari jalur berbayar Pioneer Podcast versi 2.6.", "Aether Strike at rank 5: 101%. Only a 4★, from the paid track of the version 2.6 Pioneer Podcast."],
         ["Abyss Surges: 100%, patokan hitungannya. Senjata 5★ standar.", "Abyss Surges: 100%, the baseline for these figures. A standard 5★ weapon."],
       ],
     }),
@@ -166,7 +166,7 @@ const isi = {
         ["Blazing Justice 105% dan Tragicomedy 103%: senjata Zani dan Roccia. Pakai kalau sedang menganggur.", "Blazing Justice 105% and Tragicomedy 103%: Zani's and Roccia's weapons. Use one if it is sitting idle."],
         ["Pulsation Bracer: 101% di kartu Kanen Januari 2026. Senjata 5★ standar dengan Crit. Rate, dan ini yang disarankan seorang pemain untuk pemilih senjata 5★.", "Pulsation Bracer: 101% on Kanen's January 2026 card. It is a standard 5★ weapon with Crit. Rate, and one player's pick for the 5★ weapon selector."],
         ["Aether Strike rank 5: 98%. Satu-satunya senjata 4★ yang dihitung Kanen.", "Aether Strike at rank 5: 98%. The only 4★ weapon Kanen calculated."],
-        ["Stonard: 4★ dengan Crit. Rate, dari Pioneer Podcast versi 1.0. Ada di rekomendasi resmi, dan cocok untuk pemain lama yang masih menyimpannya.", "Stonard: a 4★ with Crit. Rate, from the version 1.0 Pioneer Podcast. It is in the official recommendation, and suits veterans who still have one."],
+        ["Stonard: 4★ dengan Crit. Rate, dari jalur berbayar Pioneer Podcast versi 1.0. Ada di rekomendasi resmi, dan cocok untuk pemain lama yang masih menyimpannya.", "Stonard: a 4★ with Crit. Rate, from the paid track of the version 1.0 Pioneer Podcast. It is in the official recommendation, and suits veterans who still have one."],
       ],
     }),
     b("Echo terbaik", "Best Echoes", "Crown of Valor ×3 dengan set Aero ×2, untuk kedua peran. Shield dari Iuno sendiri yang mengisi bonusnya.", "Crown of Valor ×3 with an Aero set ×2, for both roles. Iuno's own Shields fill its bonus.", {
