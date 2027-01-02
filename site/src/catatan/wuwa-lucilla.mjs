@@ -252,7 +252,7 @@ const isi = {
         ["Anna: seorang pemain di chat menilai dia masih jauh di bawah Lucilla untuk Hiyuki.", "Anna: one player in chat still rates her well below Lucilla for Hiyuki."],
       ],
     }),
-    b("Lucilla atau Qiuyuan di tim Echo Skill?", "Lucilla or Qiuyuan on an Echo Skill team?", "Pemain di chat akhir Desember menilai keduanya kurang lebih setara. Kalau kamu punya Hiyuki, simpan Lucilla untuk dia.", "Players in late December chat call them about the same. If you own Hiyuki, save Lucilla for her.", {
+    b("Lucilla atau Qiuyuan di tim Echo Skill?", "Lucilla or Qiuyuan on an Echo Skill team?", "Seorang pemain di chat akhir Desember menilai keduanya kurang lebih setara. Kalau kamu punya Hiyuki, simpan Lucilla untuk dia.", "One player in late December chat calls them about the same. If you own Hiyuki, save Lucilla for her.", {
       ikon: [["Lucilla"], ["Qiuyuan"], ["Sigrika"]],
       butir: [
         ["Lucilla: rotasinya mudah. Kata pemain di chat, Photo-nya tidak hangus kalau kamu menunda.", "Lucilla: an easy rotation. Players in chat say her Photos do not expire if you wait."],
