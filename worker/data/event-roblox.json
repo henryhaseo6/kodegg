@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-02T12:15:00.472Z",
+ "updatedAt": "2027-01-02T12:36:15.962Z",
  "v": 1,
  "jadwal": {
   "1-anime-destroy-planet": [
@@ -118,7 +118,7 @@
    {
     "id": "5106503650077967117",
     "judul": "NEW WORLD",
-    "mulai": "2027-01-02T13:00:53.123Z",
+    "mulai": "2027-01-03T13:00:53.123Z",
     "akhir": "2027-01-04T23:48:53.123Z"
    }
   ],
@@ -829,18 +829,6 @@
    }
   ],
   "cast-a-magnet": [
-   {
-    "id": "6023411197701915403",
-    "judul": "Ocean Bosses Update",
-    "mulai": "2027-01-02T15:30:00.000Z",
-    "akhir": "2027-01-02T16:30:00.000Z"
-   },
-   {
-    "id": "4110944861604151895",
-    "judul": "Ocean Bosses Update",
-    "mulai": "2027-01-02T15:30:00.000Z",
-    "akhir": "2027-01-02T16:30:00.000Z"
-   },
    {
     "id": "3203170469526241914",
     "judul": "Ocean Bosses Update",
@@ -2297,7 +2285,7 @@
   "road-to-area-51": [
    {
     "id": "89793532757410466",
-    "judul": "SEASON 1: HARDCORE",
+    "judul": "CHAPTER 2: HARDCORE",
     "mulai": "2027-01-09T22:00:50.452Z",
     "akhir": "2027-01-16T22:00:50.452Z"
    }
