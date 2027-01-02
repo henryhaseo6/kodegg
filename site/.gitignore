@@ -5,3 +5,5 @@ scripts/fontcmp/
 # OG card per-game Roblox: di-generate `prebuild` (gen-og.mjs) tiap build.
 # 180+ game & auto-expand -> jangan commit (bloat). Fallback ke hub OG bila hilang.
 public/assets/og/roblox/
+# sidik bahan kartu di atas: yang tak berubah dipakai ulang (lib-og.mjs)
+.og-sidik.json

@@ -9,11 +9,17 @@
 // fillText andal) → Space Grotesk PERSIS cut Google yang dipakai situs.
 //
 // TTF di scripts/ogfonts/ (di-commit; instance dari variable Google, lihat README).
-import { writeFile } from "node:fs/promises";
+//
+// KECEPATAN (2 Jan 2027): 1.500 kartu digambar satu per satu = 63 dari 240 detik deploy, padahal hasilnya
+// sama dengan build sebelumnya. Kartu Roblox sekarang dipakai ulang selama sidik bahannya sama (lihat
+// lib-og.mjs; deploy-situs.yml menyimpan folder + sidiknya antar-build), sisanya digambar 4 sekaligus.
+// Tanpa simpanan (build pertama, build Cloudflare) semuanya digambar seperti biasa.
+import { appendFile, readdir, unlink, writeFile } from "node:fs/promises";
 import { mkdirSync, readFileSync } from "node:fs";
 import { resolve, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 import { createCanvas, loadImage, GlobalFonts } from "@napi-rs/canvas";
+import { bacaSidik, berkasUsang, pilahKartu, serentak, sidik } from "./lib-og.mjs";
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const FONTDIR = resolve(HERE, "ogfonts");
@@ -113,7 +119,7 @@ async function siteCard(d, favImg) {
     text(ctx, c, cx + w / 2, 556, { family: "SM", size: 18, fill: C.lime, align: "center" });
     cx += w + 14;
   }
-  return cv.toBuffer("image/png");
+  return cv.encode("png");
 }
 
 async function gameCard(id, favImg) {
@@ -144,11 +150,11 @@ async function gameCard(id, favImg) {
   while (fs > 30 && widthOf(ctx, name, "SG7", fs, -1.5) > 858) fs -= 2;
   text(ctx, name, 320, 330, { family: "SG7", size: fs, fill: C.white, ls: -1.5 });
   text(ctx, "Active codes + archive · updated hourly · kodegg.com", 320, 385, { family: "SM", size: 21, fill: C.faint });
-  return cv.toBuffer("image/png");
+  return cv.encode("png");
 }
 
 // --- Kartu ROBLOX (aksen UNGU, ikon /assets/roblox/<id>.png) ---
-async function robloxCard(id, name, players, favImg) {
+async function robloxCard(id, name, favImg) {
   const cv = createCanvas(1200, 630);
   const ctx = cv.getContext("2d");
   drawBg(ctx);
@@ -176,7 +182,7 @@ async function robloxCard(id, name, players, favImg) {
   // Subtitle STATIS (bukan player count) → kartu deterministik, aman di-commit &
   // di-cache crawler (player count berubah tiap jam).
   text(ctx, "Roblox codes + archive · updated hourly · kodegg.com", 320, 385, { family: "SM", size: 21, fill: C.faint });
-  return cv.toBuffer("image/png");
+  return cv.encode("png");
 }
 
 // Kartu hub/landing Roblox (heading dua-warna ungu, chips game populer).
@@ -202,30 +208,40 @@ async function robloxLandingCard(heading, accentWord, sub, chips, favImg) {
     text(ctx, c, cx + w / 2, 556, { family: "SM", size: 18, fill: C.acc2, align: "center" });
     cx += w + 14;
   }
-  return cv.toBuffer("image/png");
+  return cv.encode("png");
 }
 
 const favImg = await loadImage(resolve("public/assets/favicon-512.png"));
-await writeFile("public/assets/og.png", await siteCard(site.id, favImg));
-await writeFile("public/assets/og-en.png", await siteCard(site.en, favImg));
 mkdirSync("public/assets/og/games", { recursive: true });
-for (const id of Object.keys(GAMES)) {
-  await writeFile(`public/assets/og/games/${id}.png`, await gameCard(id, favImg));
-}
-
-// Roblox: per-game + hub + promo.
 mkdirSync("public/assets/og/roblox", { recursive: true });
-for (const [id, g] of Object.entries(robloxGames)) {
-  await writeFile(`public/assets/og/roblox/${id}.png`, await robloxCard(id, g.name, g.players ?? 0, favImg));
-}
-await writeFile(
-  "public/assets/og/roblox-hub.png",
-  await robloxLandingCard("Roblox ", "codes", ["Active codes for popular Roblox games —", "auto-updated & cross-checked. Blox Fruits,", "Blue Lock Rivals, Type Soul, and more."], ["Blox Fruits", "Blue Lock", "Type Soul", "+ more"], favImg),
-);
-await writeFile(
-  "public/assets/og/roblox-promo.png",
-  await robloxLandingCard("Roblox promo ", "codes", ["Free avatar item codes redeemed on", "roblox.com — verified from RoCodes &", "Roblox Den, updated hourly."], ["Free items", "roblox.com", "Verified"], favImg),
-);
 
-const nRoblox = Object.keys(robloxGames).length;
-console.log(`✓ OG regenerated: og.png, og-en.png + ${Object.keys(GAMES).length} game + ${nRoblox} Roblox + hub/promo`);
+// Kartu yang ikut ter-commit (situs, game mobile, hub): cuma puluhan, selalu digambar.
+const tetap = [
+  ["og.png", () => siteCard(site.id, favImg)],
+  ["og-en.png", () => siteCard(site.en, favImg)],
+  ...Object.keys(GAMES).map((id) => [`og/games/${id}.png`, () => gameCard(id, favImg)]),
+  ["og/roblox-hub.png", () => robloxLandingCard("Roblox ", "codes", ["Active codes for popular Roblox games —", "auto-updated & cross-checked. Blox Fruits,", "Blue Lock Rivals, Type Soul, and more."], ["Blox Fruits", "Blue Lock", "Type Soul", "+ more"], favImg)],
+  ["og/roblox-promo.png", () => robloxLandingCard("Roblox promo ", "codes", ["Free avatar item codes redeemed on", "roblox.com — verified from RoCodes &", "Roblox Den, updated hourly."], ["Free items", "roblox.com", "Verified"], favImg)],
+];
+await serentak(tetap, async ([nama, gambar]) => writeFile(`public/assets/${nama}`, await gambar()));
+
+// Kartu Roblox: pakai ulang yang bahannya (ikon, nama, huruf, skrip ini, versi penggambar) tak berubah.
+const DIR = "public/assets/og/roblox", CATATAN = ".og-sidik.json";
+const baca = (p) => { try { return readFileSync(p); } catch { return null; } };
+const umum = sidik(
+  baca(fileURLToPath(import.meta.url)), baca("public/assets/favicon-512.png"),
+  ...["SpaceGrotesk-700.ttf", "SpaceGrotesk-400.ttf", "SpaceMono-Bold.ttf"].map((f) => baca(resolve(FONTDIR, f))),
+  baca("node_modules/@napi-rs/canvas/package.json"),
+);
+const perlu = Object.fromEntries(Object.entries(robloxGames).map(([id, g]) => [id, sidik(umum, g.name, baca(`public/assets/roblox/${id}.png`))]));
+const berkas = await readdir(DIR);
+const { gambar, pakaiUlang } = pilahKartu(perlu, bacaSidik(baca(CATATAN)), berkas);
+// Simpanan lama bisa memuat game yang sudah tak terdaftar: jangan ikut terunggah.
+for (const f of berkasUsang(perlu, berkas)) await unlink(`${DIR}/${f}`);
+// Catatan dikosongkan selama menggambar: proses yang terputus tak meninggalkan kartu lama yang dikira baru.
+await writeFile(CATATAN, "{}");
+await serentak(gambar, async (id) => writeFile(`${DIR}/${id}.png`, await robloxCard(id, robloxGames[id].name, favImg)));
+await writeFile(CATATAN, JSON.stringify(perlu));
+if (process.env.GITHUB_OUTPUT) await appendFile(process.env.GITHUB_OUTPUT, `og_digambar=${gambar.length}\n`);
+
+console.log(`✓ OG: ${tetap.length} kartu tetap digambar; Roblox ${gambar.length} digambar, ${pakaiUlang.length} dipakai ulang`);
