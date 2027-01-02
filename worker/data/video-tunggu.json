@@ -1705,6 +1705,89 @@
     }
    ]
   },
+  "roblox:anime-brawlers-simulator": {
+   "nama": "Anime Brawlers Simulator",
+   "slug": "anime-brawlers-simulator",
+   "pemain": 853,
+   "jenis": "baru",
+   "sejak": "2027-01-02T05:09:33.693Z",
+   "kode": [
+    {
+     "code": "SORRYFORDELAY",
+     "reward": "1,500 Christmas Shards + potions",
+     "baru": true,
+     "resmi": true,
+     "s": "0743a7240e",
+     "putusan": "ok"
+    },
+    {
+     "code": "FalidoDev",
+     "reward": "1 2x Yen Potion and 1 +2 Luck Potion",
+     "s": "8400106dd8",
+     "putusan": "ok"
+    },
+    {
+     "code": "BalancePatch",
+     "reward": "30 Universal Crystal",
+     "s": "4b90bb4a06",
+     "putusan": "ok"
+    },
+    {
+     "code": "Upd3",
+     "reward": "1 2x Damage Potion (30 minutes), 1 2x Yen Potion (30 minutes), and 1 +2 Luck Potion (30 minutes)",
+     "s": "3e063c8aef",
+     "putusan": "ok"
+    },
+    {
+     "code": "TY8KCCU",
+     "reward": "1 2x Yen Potion (60 minutes), 1 +2 Luck Potion (60 minutes), and 1 2x Damage Potion (60 minutes)",
+     "s": "740a22ad51",
+     "putusan": "ok"
+    },
+    {
+     "code": "RIFTBUG",
+     "reward": "300 Oni Crystals and 300 Ghoul Crystals",
+     "s": "7ed22c2d7b",
+     "putusan": "ok"
+    },
+    {
+     "code": "8KMEMBERS",
+     "reward": "100 Ghoul Crystals",
+     "s": "6593c9a690",
+     "putusan": "ok"
+    },
+    {
+     "code": "1MVISITS",
+     "reward": "50 Universal Crystals",
+     "s": "58db73cadd",
+     "putusan": "ok"
+    },
+    {
+     "code": "TY6KCCU",
+     "reward": "1 2x Yen Potion (60 minutes), 1 +2 Luck Potion (60 minutes), and 1 2x Damage Potion (60 minutes)",
+     "s": "38c8ad68f4",
+     "putusan": "ok"
+    },
+    {
+     "code": "FlashRblx",
+     "reward": "20 Universal Crystals",
+     "s": "0df42d833e",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "code": "SORRYFORDELAY",
+     "reward": "1,500 Christmas Shards + potions",
+     "sejak": "2027-01-02T02:13:39.859Z",
+     "resmi": true,
+     "ejaan": "SORRYFORDELAY!",
+     "date": "2027-01-02T02:13:39.859Z",
+     "firstSeenAt": "2026-12-28T09:01:59.238Z",
+     "bulk": true
+    }
+   ]
+  },
   "roblox:hunty-zombies": {
    "nama": "Hunty Zombies",
    "slug": "hunty-zombies",
@@ -1840,211 +1923,6 @@
     }
    ]
   },
-  "roblox:drag-an-egg": {
-   "nama": "Drag An Egg",
-   "slug": "drag-an-egg",
-   "pemain": 4833,
-   "jenis": "baru",
-   "sejak": "2027-01-02T05:09:33.693Z",
-   "kode": [
-    {
-     "code": "CHRONOREX NEW",
-     "reward": null,
-     "baru": true,
-     "s": "ac2189d5c5",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "resmi": []
-     }
-    },
-    {
-     "code": "2MIL NEW",
-     "reward": null,
-     "baru": true,
-     "s": "96f164a7cd",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "resmi": []
-     }
-    },
-    {
-     "code": "WORLD2",
-     "reward": "3 FREE Instant Hatches and 2x Luck for 15 minutes",
-     "resmi": true,
-     "s": "3c47b54cb6",
-     "putusan": "ok"
-    }
-   ],
-   "titip": [
-    {
-     "code": "CHRONOREX NEW",
-     "reward": "",
-     "denSejak": "2026-12-31T10:32:00.881Z",
-     "firstSeenAt": "2027-01-02T05:02:16.888Z",
-     "lemah": true,
-     "date": "2026-12-31T10:32:00.881Z"
-    },
-    {
-     "code": "2MIL NEW",
-     "reward": "",
-     "denSejak": "2026-12-31T10:32:00.881Z",
-     "firstSeenAt": "2027-01-02T05:02:16.888Z",
-     "lemah": true,
-     "date": "2026-12-31T10:32:00.881Z"
-    }
-   ]
-  },
-  "roblox:anime-brawlers-simulator": {
-   "nama": "Anime Brawlers Simulator",
-   "slug": "anime-brawlers-simulator",
-   "pemain": 853,
-   "jenis": "baru",
-   "sejak": "2027-01-02T05:09:33.693Z",
-   "kode": [
-    {
-     "code": "SORRYFORDELAY",
-     "reward": "1,500 Christmas Shards + potions",
-     "baru": true,
-     "resmi": true,
-     "s": "0743a7240e",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "Anime Brawlers Simulator (grup Roblox) (dimasukkan manual)",
-        "waktu": "2027-01-02T02:13:39.859Z",
-        "url": "https://www.roblox.com/communities/683639274/x#!/announcements/e4baf9e3-ce1a-4535-bb3f-e1331a83cb39",
-        "teks": "Nihility Update is Out!\nCode: SORRYFORDELAY\n1,500 Christmas Shards + potions!"
-       }
-      ]
-     }
-    },
-    {
-     "code": "FalidoDev",
-     "reward": "1 2x Yen Potion and 1 +2 Luck Potion",
-     "s": "8400106dd8",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "1 2x Yen Potion and 1 +2 Luck Potion",
-      "resmi": []
-     }
-    },
-    {
-     "code": "BalancePatch",
-     "reward": "30 Universal Crystal",
-     "s": "4b90bb4a06",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "30 Universal Crystal",
-      "resmi": []
-     }
-    },
-    {
-     "code": "Upd3",
-     "reward": "1 2x Damage Potion (30 minutes), 1 2x Yen Potion (30 minutes), and 1 +2 Luck Potion (30 minutes)",
-     "s": "3e063c8aef",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "1 2x Damage Potion (30 minutes), 1 2x Yen Potion (30 minutes), and 1 +2 Luck Potion (30 minutes)",
-      "resmi": []
-     }
-    },
-    {
-     "code": "TY8KCCU",
-     "reward": "1 2x Yen Potion (60 minutes), 1 +2 Luck Potion (60 minutes), and 1 2x Damage Potion (60 minutes)",
-     "s": "740a22ad51",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "1 2x Yen Potion (60 minutes), 1 +2 Luck Potion (60 minutes), and 1 2x Damage Potion (60 minutes)",
-      "resmi": []
-     }
-    },
-    {
-     "code": "RIFTBUG",
-     "reward": "300 Oni Crystals and 300 Ghoul Crystals",
-     "s": "7ed22c2d7b",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "300 Oni Crystals and 300 Ghoul Crystals",
-      "resmi": []
-     }
-    },
-    {
-     "code": "8KMEMBERS",
-     "reward": "100 Ghoul Crystals",
-     "s": "6593c9a690",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "100 Ghoul Crystals",
-      "resmi": []
-     }
-    },
-    {
-     "code": "1MVISITS",
-     "reward": "50 Universal Crystals",
-     "s": "58db73cadd",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "50 Universal Crystals",
-      "resmi": []
-     }
-    },
-    {
-     "code": "TY6KCCU",
-     "reward": "1 2x Yen Potion (60 minutes), 1 +2 Luck Potion (60 minutes), and 1 2x Damage Potion (60 minutes)",
-     "s": "38c8ad68f4",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "1 2x Yen Potion (60 minutes), 1 +2 Luck Potion (60 minutes), and 1 2x Damage Potion (60 minutes)",
-      "resmi": []
-     }
-    },
-    {
-     "code": "FlashRblx",
-     "reward": "20 Universal Crystals",
-     "s": "0df42d833e",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "20 Universal Crystals",
-      "resmi": []
-     }
-    }
-   ],
-   "titip": [
-    {
-     "code": "SORRYFORDELAY",
-     "reward": "1,500 Christmas Shards + potions",
-     "sejak": "2027-01-02T02:13:39.859Z",
-     "resmi": true,
-     "ejaan": "SORRYFORDELAY!",
-     "date": "2027-01-02T02:13:39.859Z",
-     "firstSeenAt": "2026-12-28T09:01:59.238Z",
-     "bulk": true
-    }
-   ]
-  },
   "roblox:get-a-grip": {
    "nama": "Get A Grip",
    "slug": "get-a-grip",
@@ -2058,17 +1936,7 @@
      "baru": true,
      "resmi": true,
      "s": "cadf929069",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "Intermediate Studios #game-updates",
-        "waktu": "2027-01-02T04:58:35.636Z",
-        "url": "https://discord.com/channels/962331206509281310/1560314485917614150/1588783546414268511",
-        "teks": "…h the ground at spawn`\n`- Fixed the limp arm on heavy deliveries, your hand stays on the bag`\n`- Fixed the arrow that closes apps on the phone`\n`- Fixed missing paint on connected sapsan`\n`- Fixed the rank message everyone saw when somebody joined`\n\n## Codes\n`NEWYEAR` - 2,500 Cash, 8 PU rounds and 5 firework rockets\n\nJoin a new server to get it.\n<@&1587957215753412749>"
-       }
-      ]
-     }
+     "putusan": "ok"
     },
     {
      "code": "APARTMENTS",
@@ -2083,7 +1951,7 @@
      "reward": "1,000 Cash",
      "resmi": true,
      "s": "47abd8ea88",
-     "putusan": "tahan"
+     "putusan": "ok"
     }
    ],
    "titip": [
@@ -2100,6 +1968,197 @@
      "sejak": "2027-01-02T04:58:35.636Z",
      "resmi": true,
      "date": "2027-01-02T04:58:35.636Z"
+    }
+   ]
+  },
+  "roblox:anime-pixel-awakening": {
+   "nama": "Anime Pixel Awakening",
+   "slug": "anime-pixel-awakening",
+   "pemain": 7159,
+   "jenis": "baru",
+   "sejak": "2027-01-02T06:15:48.446Z",
+   "kode": [
+    {
+     "code": "SORRYFORDELAY",
+     "reward": null,
+     "baru": true,
+     "resmi": true,
+     "s": "565bb0dfbb",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "🎟️ NEW CODES: SORRYFORDELAY, 500KVISITS, 400KVISITS, PVPSEASON1, BATTLEPASS1\n🎄 CHRISTMAS CODE: MERRYCHRISTMAS\n🎁 60 FREE SUMMONS + a guaranteed MYTHIC when you join!\n⚔️ Summon anime fighters\n🔥 Awaken them into new forms\n💤 Earn even while OFFLINE\n🎄 CHRISTMAS EVENT: raids, Portals + a…"
+       }
+      ]
+     }
+    },
+    {
+     "code": "500KVISITS",
+     "reward": null,
+     "baru": true,
+     "resmi": true,
+     "s": "1f75ea49a8",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "🎟️ NEW CODES: SORRYFORDELAY, 500KVISITS, 400KVISITS, PVPSEASON1, BATTLEPASS1\n🎄 CHRISTMAS CODE: MERRYCHRISTMAS\n🎁 60 FREE SUMMONS + a guaranteed MYTHIC when you join!\n⚔️ Summon anime fighters\n🔥 Awaken them into new forms\n💤 Earn even while OFFLINE\n🎄 CHRISTMAS EVENT: raids, Portals + a special ban…"
+       }
+      ]
+     }
+    },
+    {
+     "code": "400KVISITS",
+     "reward": null,
+     "baru": true,
+     "resmi": true,
+     "s": "6545411302",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "🎟️ NEW CODES: SORRYFORDELAY, 500KVISITS, 400KVISITS, PVPSEASON1, BATTLEPASS1\n🎄 CHRISTMAS CODE: MERRYCHRISTMAS\n🎁 60 FREE SUMMONS + a guaranteed MYTHIC when you join!\n⚔️ Summon anime fighters\n🔥 Awaken them into new forms\n💤 Earn even while OFFLINE\n🎄 CHRISTMAS EVENT: raids, Portals + a special banner. Ends Ja…"
+       }
+      ]
+     }
+    },
+    {
+     "code": "PVPSEASON1",
+     "reward": null,
+     "baru": true,
+     "resmi": true,
+     "s": "d32580bbc5",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "🎟️ NEW CODES: SORRYFORDELAY, 500KVISITS, 400KVISITS, PVPSEASON1, BATTLEPASS1\n🎄 CHRISTMAS CODE: MERRYCHRISTMAS\n🎁 60 FREE SUMMONS + a guaranteed MYTHIC when you join!\n⚔️ Summon anime fighters\n🔥 Awaken them into new forms\n💤 Earn even while OFFLINE\n🎄 CHRISTMAS EVENT: raids, Portals + a special banner. Ends Jan 9!\n⭐ 200+…"
+       }
+      ]
+     }
+    },
+    {
+     "code": "BATTLEPASS1",
+     "reward": null,
+     "baru": true,
+     "resmi": true,
+     "s": "d73c320974",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "🎟️ NEW CODES: SORRYFORDELAY, 500KVISITS, 400KVISITS, PVPSEASON1, BATTLEPASS1\n🎄 CHRISTMAS CODE: MERRYCHRISTMAS\n🎁 60 FREE SUMMONS + a guaranteed MYTHIC when you join!\n⚔️ Summon anime fighters\n🔥 Awaken them into new forms\n💤 Earn even while OFFLINE\n🎄 CHRISTMAS EVENT: raids, Portals + a special banner. Ends Jan 9!\n⭐ 200+ forms to coll…"
+       }
+      ]
+     }
+    },
+    {
+     "code": "MERRYCHRISTMAS",
+     "reward": null,
+     "resmi": true,
+     "s": "86b9348cdf",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "code": "SORRYFORDELAY",
+     "reward": "",
+     "firstSeenAt": "2027-01-02T06:01:53.137Z",
+     "resmi": true,
+     "date": "2027-01-02T06:01:53.137Z"
+    },
+    {
+     "code": "500KVISITS",
+     "reward": "",
+     "firstSeenAt": "2027-01-02T06:01:53.137Z",
+     "resmi": true,
+     "date": "2027-01-02T06:01:53.137Z"
+    },
+    {
+     "code": "400KVISITS",
+     "reward": "",
+     "firstSeenAt": "2027-01-02T06:01:53.137Z",
+     "resmi": true,
+     "date": "2027-01-02T06:01:53.137Z"
+    },
+    {
+     "code": "PVPSEASON1",
+     "reward": "",
+     "firstSeenAt": "2027-01-02T06:01:53.137Z",
+     "resmi": true,
+     "date": "2027-01-02T06:01:53.137Z"
+    },
+    {
+     "code": "BATTLEPASS1",
+     "reward": "",
+     "firstSeenAt": "2027-01-02T06:01:53.137Z",
+     "resmi": true,
+     "date": "2027-01-02T06:01:53.137Z"
+    }
+   ]
+  },
+  "roblox:cars-overboard": {
+   "nama": "Cars Overboard",
+   "slug": "cars-overboard",
+   "pemain": 1915,
+   "jenis": "baru",
+   "sejak": "2027-01-02T06:15:48.446Z",
+   "kode": [
+    {
+     "code": "20,000LIKES",
+     "reward": null,
+     "baru": true,
+     "resmi": true,
+     "s": "205285cb2f",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "…on-packed car PvP survival game!\n\n🏆 Be the LAST CAR STANDING!\n💥 Smash rivals and knock them overboard!\n🚘 Unlock awesome cars and earn rewards!\n🔥 Challenge your friends in epic car battles!\n\n👍 LIKE & FAVORITE for new cars and updates!\n\nCODES: \n15,000LIKES\n20,000LIKES\n\n🌊 **DON'T FALL. PUSH THEM ALL!**"
+       }
+      ]
+     }
+    },
+    {
+     "code": "10000LIKES",
+     "reward": "10 Revives, 10 Wheel Spins, 10 Crates, and 7,500 Coins",
+     "s": "e0e09ad735",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "10 Revives, 10 Wheel Spins, 10 Crates, and 7,500 Coins",
+      "resmi": []
+     }
+    },
+    {
+     "code": "400LIKES",
+     "reward": "1,400 Coins, 3 Revives, and a Crate",
+     "s": "ed9f727e65",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "1,400 Coins, 3 Revives, and a Crate",
+      "resmi": []
+     }
+    }
+   ],
+   "titip": [
+    {
+     "code": "20,000LIKES",
+     "reward": "",
+     "firstSeenAt": "2027-01-02T06:01:53.137Z",
+     "resmi": true,
+     "date": "2027-01-02T06:01:53.137Z"
     }
    ]
   }

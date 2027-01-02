@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-02T05:08:04.093Z",
+ "updatedAt": "2027-01-02T06:15:29.416Z",
  "v": 1,
  "versi": 1,
  "temuan": [
@@ -50,59 +50,10 @@
      "alasan": "Catatan bilang Bon ganti target tiap 3 detik, tapi pengumuman ini menyebut sekarang Bon fokus satu target selama 6 detik."
     }
    ]
-  },
-  {
-   "id": "1588783979387949137",
-   "game": "nikki",
-   "waktu": "2027-01-02T04:50:22.970Z",
-   "url": "https://discord.com/channels/1245702850340978751/1248178957258330173/1588781480023298080",
-   "poin": [
-    {
-     "no": "angka2.ket",
-     "bagian": "Outfit 5-star yang belum pernah rerun",
-     "teks": "Ada 22 outfit dari versi sebelum 3.0 yang belum kembali. Urut dari yang paling lama menunggu. Developer belum mengumumkan jadwal rerun berikutnya.",
-     "jenis": "berubah",
-     "kutipan": "to obtain the 5-star outfit Rainfall & Blossoms and the 4-star outfit Grains of Yesterday!",
-     "alasan": "Catatan bilang ada 22 outfit 5-star yang belum kembali dan belum ada jadwal rerun, tapi sekarang Rainfall & Blossoms sudah dijadwalkan rerun."
-    },
-    {
-     "no": "angka2.5",
-     "bagian": "Outfit 5-star yang belum pernah rerun",
-     "teks": "Rainfall & Blossoms: Versi 1.10, September 2025. Floral Message: Floating.",
-     "jenis": "berubah",
-     "kutipan": "to obtain the 5-star outfit Rainfall & Blossoms and the 4-star outfit Grains of Yesterday!",
-     "alasan": "Catatan bilang Rainfall & Blossoms belum pernah rerun, sekarang sudah ada rerun di event Blossom on the Breeze."
-    },
-    {
-     "no": "angka3.6",
-     "bagian": "Cara kerja Resonance",
-     "teks": "Epiphany Crystal: Hanya bisa dipakai di banner 4-star terbatas. Yang belum terpakai tidak hangus.",
-     "jenis": "berubah",
-     "kutipan": "During the event, use Rhythm Exclusive Revelation Gems, Limited-Time Revelation Crystals, Epiphany Crystals, Lingering Crystals or Revelation Crystals to resonate in \"Blossom on the Breeze.\"",
-     "alasan": "Catatan bilang Epiphany Crystal hanya bisa dipakai di banner 4-star terbatas, tapi pengumuman ini memakainya di event rerun Blossom on the Breeze."
-    }
-   ]
-  },
-  {
-   "id": "1588783624889569351",
-   "game": "get-a-grip",
-   "waktu": "2027-01-02T04:58:35.636Z",
-   "url": "https://discord.com/channels/962331206509281310/1560314485917614150/1588783546414268511",
-   "poin": [
-    {
-     "no": "angka6.ket",
-     "bagian": "Event Natal 2026",
-     "teks": "Berjalan sejak 12 Desember. Tanggal berakhirnya belum diumumkan.",
-     "jenis": "berubah",
-     "kutipan": "The cocoa hunt and the Christmas gift are over",
-     "alasan": "Catatan bilang tanggal berakhir event Natal 2026 belum diumumkan, tapi sekarang pengumuman menyebut cocoa hunt dan hadiah Natal sudah berakhir."
-    }
-   ]
   }
  ],
  "dibaca": {
   "1585552099301654609": "277f183d18a2",
-  "1585538524495745119": "396fb30710c7",
   "1585553174138191993": "3e7ca7529315",
   "1585585315681275994": "eee435d8dcfd",
   "1585587607809826917": "f4dd1e5ce035",
@@ -1258,6 +1209,9 @@
   "1588771364117020763": "cdc2b15509b5",
   "1588771501660971199": "b6f588d66991",
   "1588771559449825341": "f24a60b9e1a8",
-  "1588775340245909557": "02d40a17b6c6"
+  "1588775340245909557": "02d40a17b6c6",
+  "1588789453655121993": "3f292cb1bf14",
+  "1588790034624938005": "9a614ed0df60",
+  "1588799244330864691": "ab375bfb7f82"
  }
 }

@@ -673,3 +673,38 @@ Versi 2027-01-02 05:02 UTC · berubah +2/−2 baris
 Kode: tidak ada
 Catatan AI: Teks hanya menyebut target like dan favorit ('NEW CODE at 100K Likes', 'NEW CODE at 150k Favorites') tanpa kode yang bisa diketik, dan ajakan 'join the community for exclusive codes' tidak menyebut kode, sehingga tidak ada kode yang diambil.
 
+## 2027-01-02 06:15 UTC — API (claude-haiku-5-5)
+Dibaca 3 deskripsi · 8 kode · 6 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **SORRYFORDELAY** · Anime Pixel Awakening — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **500KVISITS** · Anime Pixel Awakening — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **400KVISITS** · Anime Pixel Awakening — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **PVPSEASON1** · Anime Pixel Awakening — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **BATTLEPASS1** · Anime Pixel Awakening — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **20,000LIKES** · Cars Overboard — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### Anime Pixel Awakening · 7159 pemain · [deskripsi](https://www.roblox.com/games/71936878188369/)
+Versi 2027-01-02 06:01 UTC · berubah +1/−1 baris
+  + `🎟️ NEW CODES: SORRYFORDELAY, 500KVISITS, 400KVISITS, PVPSEASON1, BATTLEPASS1`
+  − `🎟️ CODES: 300KVISITS, 250KVISITS, 200KVISITS`
+Kode:
+- BARU · **SORRYFORDELAY** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **500KVISITS** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **400KVISITS** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **PVPSEASON1** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **BATTLEPASS1** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **MERRYCHRISTMAS** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+Catatan AI: Hadiah '60 FREE SUMMONS' hanya disebut untuk bergabung (join), bukan untuk kode, sehingga hadiah kode dikosongkan.
+
+### Cars Overboard · 1915 pemain · [deskripsi](https://www.roblox.com/games/110920665538163/)
+Versi 2027-01-02 06:01 UTC · berubah +1/−1 baris
+  + `20,000LIKES`
+  − `10,000LIKES`
+Kode:
+- **15,000LIKES** — TERKONFIRMASI — sumber lain menulisnya 15000LIKES → Kode resmi, 15000LIKES jadi ejaan lain
+- BARU · **20,000LIKES** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+Catatan AI: Kedua kode dicatat karena dicantumkan di bawah label CODES, meskipun berbentuk target like; tidak ada hadiah yang disebut untuk kode ini.
+
+**Tanpa kode & tanpa catatan (1):** SCP Architect X (berubah +1/−1 baris)
+
