@@ -1,9 +1,7 @@
 {
  "date": "2027-01-02",
- "todayCount": 30,
+ "todayCount": 32,
  "posted": {
-  "project-baki-3:DBZDELAY2": true,
-  "project-baki-3:BAKIBALLZ": true,
   "project-baki-3:CELLSTYLEMAYBE": true,
   "project-baki-3:DBZDELAY": true,
   "project-baki-3:ILOVEYAKUZA": true,
@@ -4001,9 +3999,27 @@
   "anime-brawlers-simulator:SORRYFORDELAY!": true,
   "anime-brawlers-simulator:SORRYFORDELAY": true,
   "hunty-zombies:Peak2027!": true,
-  "hunty-zombies:HappyNewYear!": true
+  "hunty-zombies:HappyNewYear!": true,
+  "tukang-parkir-simulator:2099": true,
+  "get-a-grip:NEWYEAR": true
  },
  "log": [
+  {
+   "at": "2027-01-02T09:15:29.432Z",
+   "game": "get-a-grip",
+   "name": "Get A Grip",
+   "videoId": "V0Lg5U2KAV0",
+   "title": "Get A Grip Codes (January 2027) 🎁 New Codes — Updated January 2, 2027 | KodeGG",
+   "mode": "upload"
+  },
+  {
+   "at": "2027-01-02T09:15:29.432Z",
+   "game": "tukang-parkir-simulator",
+   "name": "Tukang Parkir Simulator",
+   "videoId": "pfLUGXdWr2Q",
+   "title": "Tukang Parkir Simulator Codes (January 2027) 🎁 Kode Terbaru Update 2 Januari 2027 — KodeGG",
+   "mode": "upload"
+  },
   {
    "at": "2027-01-02T08:32:52.473Z",
    "game": "hunty-zombies",
@@ -6389,22 +6405,6 @@
    "name": "Arm Wrestle Simulator",
    "videoId": "FOiFo0xgmMk",
    "title": "Arm Wrestle Simulator Codes (December 2026) 🎁 Kode Terbaru Update 28 Desember 2026 — KodeGG",
-   "mode": "upload"
-  },
-  {
-   "at": "2026-12-28T09:30:31.693Z",
-   "game": "universal-tower-defense-z",
-   "name": "Universal Tower Defense Z",
-   "videoId": "Ea_rxCyToyo",
-   "title": "Universal Tower Defense Z Codes (December 2026) 🎁 New Codes — Updated December 28, 2026 | KodeGG",
-   "mode": "upload"
-  },
-  {
-   "at": "2026-12-28T09:13:53.450Z",
-   "game": "diesel-n-steel",
-   "name": "Diesel n' Steel",
-   "videoId": "Afl4C6zzqjM",
-   "title": "Diesel n' Steel Codes (December 2026) 🎁 New Codes — Updated December 28, 2026 | KodeGG",
    "mode": "upload"
   }
  ],
