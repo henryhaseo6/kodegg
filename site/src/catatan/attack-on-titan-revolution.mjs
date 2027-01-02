@@ -28,7 +28,7 @@ export default {
       en: "How to shift, level up fast and use Prestige, plus Waves Market prices and Divine perks in Attack on Titan Revolution.",
     },
   },
-  diperbarui: "2026-12-31T05:24:00Z",
+  diperbarui: "2027-01-02T03:22:00Z",
   ringkas: {
     id: "Attack on Titan Revolution adalah game aksi di Roblox dari AoTR [PI]. Kamu melawan titan dengan ODM gear, menamatkan misi dan raid, lalu merebut kemampuan berubah menjadi titan. Demonya keluar Oktober 2023, versi penuhnya Mei 2024, dan sekarang sudah dikunjungi 1,3 miliar kali. Developer sudah membagikan 190 kode di Discord resminya. CHRISTMAS2026 habis 31 Desember 2026, jadi sekarang tinggal dua yang masih berlaku: TERRA70K dan WZINS.",
     en: "Attack on Titan Revolution is an action game on Roblox by AoTR [PI]. You fight titans with ODM gear, clear missions and raids, and earn the power to turn into a titan yourself. The demo came out in October 2023, the full release in May 2024, and it has now passed 1.3 billion visits. The developers have shared 190 codes on their official Discord. CHRISTMAS2026 ran out on 30 December 2026, so only two still work: TERRA70K and WZINS.",
@@ -45,9 +45,9 @@ export default {
       en: ["CHRISTMAS2026 ends on 30 December at 17:00 UTC", "It also gives 3,000 Canes and 5 Winter Crates [2], so redeem it while the Winter Event is still on."],
     },
     {
-      sampai: "2027-01-03T17:00:00Z",
-      id: ["Winter Event sampai 4 Januari, 00.00 WIB", "Kumpulkan Canes dari titan bertopi elf dan Santa, lalu belanjakan di event market sebelum event-nya selesai."],
-      en: ["The Winter Event runs until 3 January, 17:00 UTC", "Collect Canes from titans in elf and Santa hats, then spend them in the event market before it closes."],
+      sampai: "2027-01-03T20:00:00Z",
+      id: ["Winter Event sampai 4 Januari, 03.00 WIB", "Kumpulkan Canes dari titan bertopi elf dan Santa, lalu belanjakan di event market sebelum event-nya selesai."],
+      en: ["The Winter Event runs until 3 January, 20:00 UTC", "Collect Canes from titans in elf and Santa hats, then spend them in the event market before it closes."],
     },
     {
       sampai: "2027-01-20T00:00:00Z",
@@ -206,7 +206,7 @@ export default {
     },
     {
       judul: { id: "Canes di Winter Event", en: "Canes in the Winter Event" },
-      selesai: "2027-01-03T17:00:00Z",
+      selesai: "2027-01-03T20:00:00Z",
       ket: { id: "Canes per titan menurut difficulty, dari dokumen resmi 20 Desember. Titan bertopi elf muncul dengan peluang 20%. Yang bertopi Santa 4%, dan nilainya 3 kali lipat.", en: "Canes per titan by difficulty, from the official document of 20 December. Elf hat titans have a 20% chance to spawn. Santa hat titans have 4%, and they are worth 3 times as much." },
       tautan: { url: { id: DOK.natal, en: DOK.natal }, id: "Baca dokumennya", en: "Read the document" },
       baris: [
