@@ -2711,14 +2711,65 @@
    "status": "menunggu",
    "kurang": "kalimatnya ikut berubah",
    "pada": "2027-01-02T17:09:16.455Z"
+  },
+  {
+   "id": "f04dca07b4",
+   "kunci": [
+    "baris",
+    "Levels, XP and cash",
+    "Stuck at level 0"
+   ],
+   "bagian": "Levels, XP and cash",
+   "nama": "Stuck at level 0",
+   "jenis": "berubah",
+   "lama": {
+    "id": "Sebagian pemain tetap di level 0 meski XP-nya sudah puluhan ribu. Seorang pemain yang membantu di chat bilang bug ini akan diperbaiki di update perbaikan berikutnya. Belum ada solusi lain, jadi laporkan di channel bug-reports di Discord resminya.",
+    "en": "Some players stay at level 0 even with tens of thousands of XP. A player who helps out in chat says this bug will be fixed in the next bug-fix update. There is no other fix yet, so report it in the bug-reports channel on the official Discord."
+   },
+   "kutipan": "Fixed disappearing leaderboards and Level 0 progression.",
+   "alasan": "Bug level 0 yang tadinya menunggu perbaikan sekarang sudah diperbaiki di Patch 3.2.",
+   "baru": {
+    "id": "Sebagian pemain tetap di level 0 meski XP-nya sudah puluhan ribu. Bug ini sudah diperbaiki di Patch 3.2. Kalau masih terjadi, laporkan di channel bug-reports di Discord resminya.",
+    "en": "Some players stay at level 0 even with tens of thousands of XP. This bug was fixed in Patch 3.2. If it still happens, report it in the bug-reports channel on the official Discord."
+   },
+   "game": "project-bikelife",
+   "pesan": "1588977402300862668",
+   "waktu": "2027-01-02T17:44:41.968Z",
+   "url": "https://discord.com/channels/1515766175471112323/1515766176624410861/1588976343184445472",
+   "status": "menunggu",
+   "kurang": "kalimatnya ikut berubah",
+   "pada": "2027-01-02T17:59:31.035Z"
+  },
+  {
+   "id": "15d2deca6e",
+   "kunci": [
+    "baris",
+    "What players ask most",
+    "PBL Realism"
+   ],
+   "bagian": "What players ask most",
+   "nama": "PBL Realism",
+   "jenis": "berubah",
+   "lama": {
+    "id": "Belum bisa dinyalakan, dan belum ada tanggal rilisnya.",
+    "en": "You cannot turn it on yet, and there is no release date."
+   },
+   "kutipan": "Added Realism Physics and throwable world props.",
+   "alasan": "PBL Realism yang tadinya belum bisa dinyalakan dan belum ada tanggal rilis kini sudah ditambahkan di Patch 3.2.",
+   "baru": {
+    "id": "Sudah ditambahkan di Patch 3.2.",
+    "en": "It was added in Patch 3.2."
+   },
+   "game": "project-bikelife",
+   "pesan": "1588977402300862668",
+   "waktu": "2027-01-02T17:44:41.968Z",
+   "url": "https://discord.com/channels/1515766175471112323/1515766176624410861/1588976343184445472",
+   "status": "menunggu",
+   "kurang": "kalimatnya ikut berubah",
+   "pada": "2027-01-02T17:59:31.035Z"
   }
  ],
  "dibaca": {
-  "1585713229978406983": "aa9ebe23fa0d",
-  "1585713268289175655": "4d26b8ce80cc",
-  "1585713790522228819": "7c11e194b7ec",
-  "1585711480215572522": "70cde37ba684",
-  "1585715567904428092": "d6314ccc71c0",
   "1585719276927586384": "c493d9b1d13c",
   "1585724432314532031": "77b4f1c9fe01",
   "1585724607242178641": "205ca5ffefc5",
@@ -3882,6 +3933,10 @@
   "1588968529065939077": "c147c80a74fa",
   "1588966715620987074": "11b97aa231b7",
   "1588965671650459779": "e661b0b80456",
-  "1588970098952245370": "0d1a586768db"
+  "1588970098952245370": "0d1a586768db",
+  "1588977289629016116": "0ffbdce40487",
+  "1588977247295901929": "20b80d54bbc7",
+  "1588977371975917750": "af83044702a1",
+  "1588977402300862668": "4e2b4031412a"
  }
 }

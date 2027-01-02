@@ -1,40 +1,116 @@
 {
  "v": 1,
  "game": {
-  "roblox:volleyballlegends": {
-   "nama": "Volleyball Legends",
-   "slug": "volleyball-legends",
-   "pemain": 123498,
+  "roblox:fisch": {
+   "nama": "Fisch",
+   "slug": "fisch",
+   "pemain": 216212,
    "jenis": "baru",
-   "sejak": "2027-01-02T17:10:01.784Z",
+   "sejak": "2027-01-02T18:00:09.540Z",
    "kode": [
     {
-     "code": "UPDATE_103",
-     "reward": "5 Lucky Style Spins",
-     "endsAt": "2027-01-09T16:30:00.000Z",
+     "code": "SantaOvertime",
+     "reward": "2027 Coins, 27x 2027 Fireworks, 27x Firecracker, 2027 Title, and 500x Peppermints",
      "baru": true,
      "resmi": true,
-     "s": "e1fd940b5b",
+     "s": "a0a95083b8",
      "bukti": {
       "sumber": [
-       "Roblox Den"
+       "Beebom"
       ],
+      "hadiahSumber": "2027 Coins, 27x 2027 Fireworks, 27x Firecracker, 2027 Title, and 500x Peppermints",
       "resmi": [
        {
-        "asal": "Volleyball Legends #codes",
-        "waktu": "2027-01-02T16:32:01.373Z",
-        "url": "https://discord.com/channels/1328110081136398427/1330373891402764338/1588958053523394601",
-        "teks": "# NEW CODES\n\nUPDATE_103 = 5 Lucky Style Spins\nKUMO_RETURNS = 5 Lucky Style Spins\nITS_CLOUDY = 5 Lucky Ability Spins\n-# (Lasts until <t:1799512200:F>)"
-       },
-       {
-        "asal": "Volleyball Legends #announcements",
-        "waktu": "2027-01-02T16:31:28.633Z",
-        "url": "https://discord.com/channels/1328110081136398427/1328110082226913470/1588957916201885839",
-        "teks": "…E DOUBLED: 0.5% -> **1%**\n\nHurry, this event only lasts **48 hours!**\n\n# LUCKY STYLE/ABILITY SPIN HANDOUT\nLUCKY STYLE/ABILITY SPINS ARE BEING HANDED OUT from **<t:1798907400:F>** to **<t:1798914600:t>**\nEvery 10 mins!!!\n13 lucky spins total... ❤️\n\n# NEW CODES\nUPDATE_103 = 5 Lucky Style Spins\nKUMO_RETURNS = 5 Lucky Style Spins\nITS_CLOUDY = 5 Lucky Ability Spins"
+        "asal": "Fisch #updates",
+        "waktu": "2027-01-02T17:35:32.514Z",
+        "url": "https://discord.com/channels/1254502244926361620/1254504632114352239/1588974038607470673",
+        "teks": "code `SantaOvertime`"
        }
       ]
      }
     },
+    {
+     "code": "Happy2027",
+     "reward": "2027 Coins, 27x 2027 Fireworks, 27x Firecracker, 2027 Title, and 500x Peppermints",
+     "endsAt": "2027-01-09T17:00:00Z",
+     "resmi": true,
+     "s": "bab2ae396d",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "2027 Coins, 27x 2027 Fireworks, 27x Firecracker, 2027 Title, and 500x Peppermints",
+      "resmi": [
+       {
+        "asal": "Fisch #updates",
+        "waktu": "2026-12-31T17:00:32.706Z",
+        "url": "https://discord.com/channels/1254502244926361620/1254504632114352239/1588240455642914929",
+        "teks": "…ewood docks!\n- It'll wash back up **next New Year's**... and your fish might come back a little different.\n- You can only send one, so choose wisely!\n\n## ✨ Misc. Changes\n- Added the ability to appraise for several existing unique Fischmas mutations\n\nUse code `Happy2027` asap!!!\n\nLeaks for Voyages and more otw soon; alongside a new roadmap... ⛵"
+       }
+      ]
+     }
+    },
+    {
+     "code": "Chess",
+     "reward": "the chess table",
+     "resmi": true,
+     "s": "c0e4e2756b",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "x1 Chess Table Furniture",
+      "resmi": [
+       {
+        "asal": "Fisch #sub-announcements (dimasukkan manual)",
+        "waktu": "2026-12-19T22:10:34Z",
+        "url": "https://discord.com/channels/1254502244926361620/1292973659341983848/1583969823233409096",
+        "teks": "Fisch\nCODE: Chess - the chess table"
+       }
+      ]
+     }
+    },
+    {
+     "code": "MerryFischmas3",
+     "reward": "250 peppermints, 15 Northstar bait, 25 gingerbread grub, 25 mistletoe clusters, 25 candy cane clusters, and a title (requires level 25+)",
+     "endsAt": "2027-01-09T17:00:00Z",
+     "resmi": true,
+     "s": "a76cf6fcb6",
+     "bukti": {
+      "sumber": [
+       "RoCodes.gg"
+      ],
+      "hadiahSumber": "250 peppermints, 15 Northstar bait, 25 gingerbread grub, 25 mistletoe clusters, 25 candy cane clusters, and a title (requires level 25+)",
+      "resmi": [
+       {
+        "asal": "Fisch #〃updates",
+        "waktu": "2026-12-28T08:12:19.003000+00:00",
+        "url": "https://discord.com/channels/1254502244926361620/1254504632114352239/1581354942004985947",
+        "teks": "…elp **Freezy the Snowman** find his hat and show snowmen across the North Pole some love!\n- Visit the **Northern Librarian**, **Northern Toymaker**, and the **Northern Baker** around town!\n- And get ready for **Santa's Wish** later this month... 🎁\n\nUse code `MerryFischmas3` asap!!!\n\nMerry Fischmas everyone! Christmas means the world to me, so I hope everyone can enjoy it as much as I do this year... ❤️🎄"
+       }
+      ]
+     }
+    }
+   ],
+   "titip": [
+    {
+     "code": "SantaOvertime",
+     "reward": "2027 Coins, 27x 2027 Fireworks, 27x Firecracker, 2027 Title, and 500x Peppermints",
+     "sejak": "2027-01-02T17:35:32.514Z",
+     "resmi": true,
+     "date": "2027-01-02T17:35:32.514Z",
+     "firstSeenAt": "2027-01-02T17:53:31.000Z",
+     "bulk": true
+    }
+   ]
+  },
+  "roblox:volleyballlegends": {
+   "nama": "Volleyball Legends",
+   "slug": "volleyball-legends",
+   "pemain": 105830,
+   "jenis": "baru",
+   "sejak": "2027-01-02T17:10:01.784Z",
+   "kode": [
     {
      "code": "KUMO_RETURNS",
      "reward": "5 Lucky Style Spins",
@@ -88,18 +164,37 @@
        }
       ]
      }
-    }
-   ],
-   "titip": [
+    },
     {
      "code": "UPDATE_103",
      "reward": "5 Lucky Style Spins",
-     "denSejak": "2027-01-01T14:03:15.092Z",
-     "firstSeenAt": "2027-01-02T17:02:15.502Z",
      "endsAt": "2027-01-09T16:30:00.000Z",
+     "baru": true,
      "resmi": true,
-     "date": "2027-01-02T16:31:28.633Z"
-    },
+     "s": "e1fd940b5b",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "Likely rewards: 5 Lucky Style Spins",
+      "resmi": [
+       {
+        "asal": "Volleyball Legends #codes",
+        "waktu": "2027-01-02T16:32:01.373Z",
+        "url": "https://discord.com/channels/1328110081136398427/1330373891402764338/1588958053523394601",
+        "teks": "# NEW CODES\n\nUPDATE_103 = 5 Lucky Style Spins\nKUMO_RETURNS = 5 Lucky Style Spins\nITS_CLOUDY = 5 Lucky Ability Spins\n-# (Lasts until <t:1799512200:F>)"
+       },
+       {
+        "asal": "Volleyball Legends #announcements",
+        "waktu": "2027-01-02T16:31:28.633Z",
+        "url": "https://discord.com/channels/1328110081136398427/1328110082226913470/1588957916201885839",
+        "teks": "…E DOUBLED: 0.5% -> **1%**\n\nHurry, this event only lasts **48 hours!**\n\n# LUCKY STYLE/ABILITY SPIN HANDOUT\nLUCKY STYLE/ABILITY SPINS ARE BEING HANDED OUT from **<t:1798907400:F>** to **<t:1798914600:t>**\nEvery 10 mins!!!\n13 lucky spins total... ❤️\n\n# NEW CODES\nUPDATE_103 = 5 Lucky Style Spins\nKUMO_RETURNS = 5 Lucky Style Spins\nITS_CLOUDY = 5 Lucky Ability Spins"
+       }
+      ]
+     }
+    }
+   ],
+   "titip": [
     {
      "code": "KUMO_RETURNS",
      "reward": "5 Lucky Style Spins",
@@ -117,101 +212,22 @@
      "endsAt": "2027-01-09T16:30:00.000Z",
      "resmi": true,
      "date": "2027-01-02T16:31:28.633Z"
-    }
-   ]
-  },
-  "roblox:roll-for-cars": {
-   "nama": "Roll for Cars",
-   "slug": "roll-for-cars",
-   "pemain": 12157,
-   "jenis": "baru",
-   "sejak": "2027-01-02T17:28:48.754Z",
-   "kode": [
+    },
     {
-     "code": "UPDATE298",
-     "reward": "NEW YEAR CONTAINER",
-     "endsAt": "2027-01-09T17:15:00.000Z",
-     "baru": true,
+     "code": "UPDATE_103",
+     "reward": "5 Lucky Style Spins",
+     "denSejak": "2027-01-01T14:03:15.092Z",
+     "firstSeenAt": "2027-01-02T17:02:15.502Z",
+     "endsAt": "2027-01-09T16:30:00.000Z",
      "resmi": true,
-     "s": "4f9457fe19",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "Roll for Cars #codes",
-        "waktu": "2027-01-02T17:18:32.778Z",
-        "url": "https://discord.com/channels/1561382357146144938/1578862621753479369/1588969761524686992",
-        "teks": "New code \n**UPDATE298** - NEW YEAR CONTAINER  | expire on: <t:1799514900:s> \n@everyone"
-       }
-      ]
-     }
-    },
-    {
-     "code": "HAPPYNEWYEAR",
-     "reward": "1x New Year Container",
-     "endsAt": "2027-01-08T07:41:19.000Z",
-     "baru": true,
-     "resmi": true,
-     "s": "da8ece60ab",
-     "putusan": "ok"
-    },
-    {
-     "code": "22MVISITS",
-     "reward": "5X cash for 10 mins",
-     "endsAt": "2027-01-02T18:30:00.000Z",
-     "resmi": true,
-     "s": "82e75ca34e",
-     "putusan": "ok"
-    },
-    {
-     "code": "UPDATE2POINT7",
-     "reward": "2x cash 10 Mins",
-     "resmi": true,
-     "s": "04dfc00a2c",
-     "putusan": "ok"
-    },
-    {
-     "code": "HESOYAM",
-     "reward": "Christmas Container",
-     "s": "b8b758b408",
-     "putusan": "ok"
-    },
-    {
-     "code": "ROCKETMAN",
-     "reward": "Christmas Container",
-     "s": "93bfcf822b",
-     "putusan": "ok"
-    },
-    {
-     "code": "AUTOMERGE",
-     "reward": "2x Garage 20 Min",
-     "s": "c0b66cbc81",
-     "putusan": "tahan"
-    }
-   ],
-   "titip": [
-    {
-     "code": "HAPPYNEWYEAR",
-     "reward": "1x New Year Container",
-     "sejak": "2027-01-01T07:40:38.856Z",
-     "endsAt": "2027-01-08T07:41:19.000Z",
-     "resmi": true,
-     "date": "2027-01-01T07:40:38.856Z"
-    },
-    {
-     "code": "UPDATE298",
-     "reward": "NEW YEAR CONTAINER",
-     "sejak": "2027-01-02T17:18:32.778Z",
-     "endsAt": "2027-01-09T17:15:00.000Z",
-     "resmi": true,
-     "date": "2027-01-02T17:18:32.778Z"
+     "date": "2027-01-02T16:31:28.633Z"
     }
    ]
   },
   "roblox:destroy-planets-for-powers": {
    "nama": "Destroy Planets for Powers!",
    "slug": "destroy-planets-for-powers",
-   "pemain": 12057,
+   "pemain": 12137,
    "jenis": "baru",
    "sejak": "2027-01-02T17:28:48.754Z",
    "kode": [
@@ -351,10 +367,98 @@
     }
    ]
   },
+  "roblox:roll-for-cars": {
+   "nama": "Roll for Cars",
+   "slug": "roll-for-cars",
+   "pemain": 11164,
+   "jenis": "baru",
+   "sejak": "2027-01-02T17:28:48.754Z",
+   "kode": [
+    {
+     "code": "UPDATE298",
+     "reward": "NEW YEAR CONTAINER",
+     "endsAt": "2027-01-09T17:15:00.000Z",
+     "baru": true,
+     "resmi": true,
+     "s": "4f9457fe19",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "Roll for Cars #codes",
+        "waktu": "2027-01-02T17:18:32.778Z",
+        "url": "https://discord.com/channels/1561382357146144938/1578862621753479369/1588969761524686992",
+        "teks": "New code \n**UPDATE298** - NEW YEAR CONTAINER  | expire on: <t:1799514900:s> \n@everyone"
+       }
+      ]
+     }
+    },
+    {
+     "code": "HAPPYNEWYEAR",
+     "reward": "1x New Year Container",
+     "endsAt": "2027-01-08T07:41:19.000Z",
+     "baru": true,
+     "resmi": true,
+     "s": "da8ece60ab",
+     "putusan": "ok"
+    },
+    {
+     "code": "22MVISITS",
+     "reward": "5X cash for 10 mins",
+     "endsAt": "2027-01-02T18:30:00.000Z",
+     "resmi": true,
+     "s": "82e75ca34e",
+     "putusan": "ok"
+    },
+    {
+     "code": "UPDATE2POINT7",
+     "reward": "2x cash 10 Mins",
+     "resmi": true,
+     "s": "04dfc00a2c",
+     "putusan": "ok"
+    },
+    {
+     "code": "HESOYAM",
+     "reward": "Christmas Container",
+     "s": "b8b758b408",
+     "putusan": "ok"
+    },
+    {
+     "code": "ROCKETMAN",
+     "reward": "Christmas Container",
+     "s": "93bfcf822b",
+     "putusan": "ok"
+    },
+    {
+     "code": "AUTOMERGE",
+     "reward": "2x Garage 20 Min",
+     "s": "c0b66cbc81",
+     "putusan": "tahan"
+    }
+   ],
+   "titip": [
+    {
+     "code": "HAPPYNEWYEAR",
+     "reward": "1x New Year Container",
+     "sejak": "2027-01-01T07:40:38.856Z",
+     "endsAt": "2027-01-08T07:41:19.000Z",
+     "resmi": true,
+     "date": "2027-01-01T07:40:38.856Z"
+    },
+    {
+     "code": "UPDATE298",
+     "reward": "NEW YEAR CONTAINER",
+     "sejak": "2027-01-02T17:18:32.778Z",
+     "endsAt": "2027-01-09T17:15:00.000Z",
+     "resmi": true,
+     "date": "2027-01-02T17:18:32.778Z"
+    }
+   ]
+  },
   "roblox:eat-1-million-cookies": {
    "nama": "Eat 1 Million Cookies",
    "slug": "eat-1-million-cookies",
-   "pemain": 10269,
+   "pemain": 10417,
    "jenis": "baru",
    "sejak": "2027-01-02T17:10:01.784Z",
    "kode": [
@@ -365,7 +469,9 @@
      "resmi": true,
      "s": "82fd9b0000",
      "bukti": {
-      "sumber": [],
+      "sumber": [
+       "Roblox Den"
+      ],
       "resmi": [
        {
         "asal": "deskripsi game di Roblox",
@@ -373,27 +479,14 @@
        }
       ]
      }
-    },
-    {
-     "code": "SANTA",
-     "reward": "3 Christmas Rolls",
-     "resmi": true,
-     "s": "af5dbde975",
-     "putusan": "ok"
-    },
-    {
-     "code": "10MVISITS",
-     "reward": "100 Diamonds",
-     "resmi": true,
-     "s": "b6b1f14513",
-     "putusan": "ok"
     }
    ],
    "titip": [
     {
      "code": "2027",
      "reward": "GIFT",
-     "firstSeenAt": "2027-01-02T17:02:15.502Z",
+     "denSejak": "2027-01-02T17:36:27.506Z",
+     "firstSeenAt": "2027-01-02T17:53:31.000Z",
      "resmi": true,
      "date": "2027-01-02T17:02:15.502Z"
     }
@@ -402,7 +495,7 @@
   "roblox:grow-wings": {
    "nama": "Grow Wings!",
    "slug": "grow-wings",
-   "pemain": 7860,
+   "pemain": 7746,
    "jenis": "baru",
    "sejak": "2027-01-02T17:10:01.784Z",
    "kode": [
@@ -609,7 +702,7 @@
   "roblox:supes": {
    "nama": "SUPES",
    "slug": "supes",
-   "pemain": 4979,
+   "pemain": 4957,
    "jenis": "baru",
    "sejak": "2027-01-02T17:10:01.784Z",
    "kode": [
@@ -744,7 +837,7 @@
   "roblox:volleyball-spike-evolved": {
    "nama": "Volleyball Spike Evolved",
    "slug": "volleyball-spike-evolved",
-   "pemain": 2944,
+   "pemain": 4100,
    "jenis": "baru",
    "sejak": "2027-01-02T17:28:48.754Z",
    "kode": [
@@ -778,7 +871,7 @@
   "roblox:midnight-chasers-highway-racing": {
    "nama": "Midnight Chasers Highway Racing",
    "slug": "midnight-chasers-highway-racing",
-   "pemain": 2930,
+   "pemain": 2804,
    "jenis": "baru",
    "sejak": "2027-01-02T17:10:01.784Z",
    "kode": [
@@ -820,10 +913,184 @@
     }
    ]
   },
+  "roblox:project-bikelife": {
+   "nama": "Project Bikelife",
+   "slug": "project-bikelife",
+   "pemain": 2799,
+   "jenis": "baru",
+   "sejak": "2027-01-02T18:00:09.540Z",
+   "kode": [
+    {
+     "code": "2027PBL",
+     "reward": "10 In-Game Levels",
+     "baru": true,
+     "resmi": true,
+     "s": "92f7c58f26",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "Project Bikelife #update-log",
+        "waktu": "2027-01-02T17:44:41.968Z",
+        "url": "https://discord.com/channels/1515766175471112323/1515766176624410861/1588976343184445472",
+        "teks": "…y Double XP and free repair bonuses.\n- Added Wallet gift confirmations and Plead Guilty for 25% less time.\n- Added Trading App, Guide Touch tab and controller shortcuts.\n- Added Andi Fat / Andi Strong characters and millionaire PBL Tax.\n```\n\n🎁 NEW CODE\nCode: 2027PBL\nReward: 10 In-Game Levels\n\n🎁 NEW CODE\nCode: ACEONTHAT\nReward: $10,000 In-Game Cash\n\n🎁 NEW CODE\nCode: 19.5MILL\nReward: $10,000 In-Game Cash\n\n🎁 NEW CODE\nCode: PBLREVAMP\nReward: $5,000 In-Game Cash\n\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\nPATCH 3.2 includes many addit…"
+       }
+      ]
+     }
+    },
+    {
+     "code": "ACEONTHAT",
+     "reward": "$10,000 In-Game Cash",
+     "baru": true,
+     "resmi": true,
+     "s": "6494c40fcf",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "Project Bikelife #update-log",
+        "waktu": "2027-01-02T17:44:41.968Z",
+        "url": "https://discord.com/channels/1515766175471112323/1515766176624410861/1588976343184445472",
+        "teks": "…ift confirmations and Plead Guilty for 25% less time.\n- Added Trading App, Guide Touch tab and controller shortcuts.\n- Added Andi Fat / Andi Strong characters and millionaire PBL Tax.\n```\n\n🎁 NEW CODE\nCode: 2027PBL\nReward: 10 In-Game Levels\n\n🎁 NEW CODE\nCode: ACEONTHAT\nReward: $10,000 In-Game Cash\n\n🎁 NEW CODE\nCode: 19.5MILL\nReward: $10,000 In-Game Cash\n\n🎁 NEW CODE\nCode: PBLREVAMP\nReward: $5,000 In-Game Cash\n\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\nPATCH 3.2 includes many additional backend changes,\nbug fixes, optimizations, and mi…"
+       }
+      ]
+     }
+    },
+    {
+     "code": "19.5MILL",
+     "reward": "$10,000 In-Game Cash",
+     "baru": true,
+     "resmi": true,
+     "s": "1919fa7f4e",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "Project Bikelife #update-log",
+        "waktu": "2027-01-02T17:44:41.968Z",
+        "url": "https://discord.com/channels/1515766175471112323/1515766176624410861/1588976343184445472",
+        "teks": "…ded Trading App, Guide Touch tab and controller shortcuts.\n- Added Andi Fat / Andi Strong characters and millionaire PBL Tax.\n```\n\n🎁 NEW CODE\nCode: 2027PBL\nReward: 10 In-Game Levels\n\n🎁 NEW CODE\nCode: ACEONTHAT\nReward: $10,000 In-Game Cash\n\n🎁 NEW CODE\nCode: 19.5MILL\nReward: $10,000 In-Game Cash\n\n🎁 NEW CODE\nCode: PBLREVAMP\nReward: $5,000 In-Game Cash\n\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\nPATCH 3.2 includes many additional backend changes,\nbug fixes, optimizations, and miscellaneous script\nupdates that are not individually list…"
+       }
+      ]
+     }
+    },
+    {
+     "code": "PBLREVAMP",
+     "reward": "$5,000 In-Game Cash",
+     "baru": true,
+     "resmi": true,
+     "s": "5ed72cdd3f",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "Project Bikelife #update-log",
+        "waktu": "2027-01-02T17:44:41.968Z",
+        "url": "https://discord.com/channels/1515766175471112323/1515766176624410861/1588976343184445472",
+        "teks": "….\n- Added Andi Fat / Andi Strong characters and millionaire PBL Tax.\n```\n\n🎁 NEW CODE\nCode: 2027PBL\nReward: 10 In-Game Levels\n\n🎁 NEW CODE\nCode: ACEONTHAT\nReward: $10,000 In-Game Cash\n\n🎁 NEW CODE\nCode: 19.5MILL\nReward: $10,000 In-Game Cash\n\n🎁 NEW CODE\nCode: PBLREVAMP\nReward: $5,000 In-Game Cash\n\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\nPATCH 3.2 includes many additional backend changes,\nbug fixes, optimizations, and miscellaneous script\nupdates that are not individually listed above.\n\nMore updates soon.\n\n* Project Bikelife Developm…"
+       }
+      ]
+     }
+    },
+    {
+     "code": "Mr2MuchMotion",
+     "reward": "10 Free Levels",
+     "resmi": true,
+     "s": "5d7e98909c",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "Project Bikelife #codes (dimasukkan manual)",
+        "waktu": "2026-12-21T17:42:00Z",
+        "url": "https://discord.com/channels/1515766175471112323/1545434511632769024/1553168093264740413",
+        "teks": "Project Bikelife • Active Codes\n17MVISITS\nMERRYCHRISTMAS\nMr2MuchMotion"
+       }
+      ]
+     }
+    },
+    {
+     "code": "17MVISITS",
+     "reward": "$20,000 In-Game Cash",
+     "resmi": true,
+     "s": "831e3f7586",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "Project Bikelife #update-log (dimasukkan manual)",
+        "waktu": "2026-12-13T14:43:00Z",
+        "url": "https://discord.com/channels/1515766175471112323/1515766176624410861/1581682866188976260",
+        "teks": "NEW CODE\nCode: 17MVISITS\nReward: $20,000 In-Game Cash\nCode: MERRYCHRISTMAS\nReward: 5 Ingame Levels"
+       },
+       {
+        "asal": "Project Bikelife #codes (dimasukkan manual)",
+        "waktu": "2026-12-21T17:42:00Z",
+        "url": "https://discord.com/channels/1515766175471112323/1545434511632769024/1553168093264740413",
+        "teks": "Project Bikelife • Active Codes\n17MVISITS\nMERRYCHRISTMAS\nMr2MuchMotion"
+       }
+      ]
+     }
+    },
+    {
+     "code": "MERRYCHRISTMAS",
+     "reward": "5 Ingame Levels",
+     "resmi": true,
+     "s": "177e8750a7",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "Project Bikelife #update-log (dimasukkan manual)",
+        "waktu": "2026-12-13T14:43:00Z",
+        "url": "https://discord.com/channels/1515766175471112323/1515766176624410861/1581682866188976260",
+        "teks": "NEW CODE\nCode: 17MVISITS\nReward: $20,000 In-Game Cash\nCode: MERRYCHRISTMAS\nReward: 5 Ingame Levels"
+       },
+       {
+        "asal": "Project Bikelife #codes (dimasukkan manual)",
+        "waktu": "2026-12-21T17:42:00Z",
+        "url": "https://discord.com/channels/1515766175471112323/1545434511632769024/1553168093264740413",
+        "teks": "Project Bikelife • Active Codes\n17MVISITS\nMERRYCHRISTMAS\nMr2MuchMotion"
+       }
+      ]
+     }
+    }
+   ],
+   "titip": [
+    {
+     "code": "2027PBL",
+     "reward": "10 In-Game Levels",
+     "sejak": "2027-01-02T17:44:41.968Z",
+     "resmi": true,
+     "date": "2027-01-02T17:44:41.968Z"
+    },
+    {
+     "code": "ACEONTHAT",
+     "reward": "$10,000 In-Game Cash",
+     "sejak": "2027-01-02T17:44:41.968Z",
+     "resmi": true,
+     "date": "2027-01-02T17:44:41.968Z"
+    },
+    {
+     "code": "19.5MILL",
+     "reward": "$10,000 In-Game Cash",
+     "sejak": "2027-01-02T17:44:41.968Z",
+     "resmi": true,
+     "date": "2027-01-02T17:44:41.968Z"
+    },
+    {
+     "code": "PBLREVAMP",
+     "reward": "$5,000 In-Game Cash",
+     "sejak": "2027-01-02T17:44:41.968Z",
+     "resmi": true,
+     "date": "2027-01-02T17:44:41.968Z"
+    }
+   ]
+  },
   "roblox:trench-decay": {
    "nama": "Trench Decay",
    "slug": "trench-decay",
-   "pemain": 929,
+   "pemain": 895,
    "jenis": "baru",
    "sejak": "2027-01-02T16:29:39.607Z",
    "kode": [

@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-02T17:22:28.305Z",
+ "updatedAt": "2027-01-02T17:52:56.836Z",
  "versi": 2,
  "channel": [
   "1582806347139907654",
@@ -34,13 +34,13 @@
   "1583710403215630387": "1588952282681057290",
   "1583839939781599292": "1588955271697408182",
   "1584088213268594859": "1588923388137701407",
-  "1584114733475438642": "1588970098952245370",
+  "1584114733475438642": "1588977402300862668",
   "1584467313623699549": "1588530647071326421",
   "1584487925129805874": "1588833337114628180",
   "1584636479571886150": "1588961903663775868",
   "1584951581517021235": "1588894256364257451",
   "1585613661584494734": "1588311497732259973",
-  "1585708586577952921": "1588828857404751954",
+  "1585708586577952921": "1588972320465092689",
   "1586003492919709857": "1588139930901684319",
   "1587042077743775836": "1588427498838949990",
   "1587800388726427859": "1588886410901856317"
@@ -3819,39 +3819,6 @@
    ],
    "cuplikan": "@everyone <a:peepoChristmasGift:914124170110074890> Thanks to everyone that attended the **Christmas Auction** event. We hope you liked the Winter St. Moritz map! It's became evident you guys really love the special editions of cars so we're focused on expanding upon that & more ",
    "ai": true
-  },
-  {
-   "id": "1586619685766439073",
-   "waktu": "2026-12-27T05:39:30.269Z",
-   "game": "deceive",
-   "platform": "roblox",
-   "server": "Deceive",
-   "url": "https://discord.com/channels/1575988472617902331/1576008005982355509/1586619514697818177",
-   "channelAsal": "Deceive #announcements",
-   "kode": [],
-   "kanal": "1584114733475438642",
-   "masuk": "forward",
-   "kandidat": [],
-   "cuplikan": "<@&1576015162014699700> 📢 DECEIVE Small Update Hellooo! Today there has been a new update to DECEIVE! In case you didn’t notice, here is the new lil changes 👀: * New loading screen with logo * You can now gift paid Items/game passes to your friends * Added mini quick chat panel",
-   "ai": true
-  },
-  {
-   "id": "1586626666698903675",
-   "waktu": "2026-12-27T06:07:55.439000+00:00",
-   "jenis": "follow",
-   "game": null,
-   "platform": null,
-   "server": "Meme Defense #「📢」announcements",
-   "kandidat": []
-  },
-  {
-   "id": "1586626715315339275",
-   "waktu": "2026-12-27T06:08:07.030000+00:00",
-   "jenis": "follow",
-   "game": null,
-   "platform": null,
-   "server": "Meme Defense #「📣」sub-news",
-   "kandidat": []
   },
   {
    "id": "1586626748546547715",
@@ -23418,7 +23385,8 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "# 📝 Implemented Suggestions (Version 2.17) - Made enchanting much faster - The GPS is now toggleable - Added a rod sorting menu to the equipment bag - Added a setting to hide others companions - Fish from the deep now show the material you can obtain from them in the bestiary⁠ h",
-   "ai": true
+   "ai": true,
+   "dihapus": true
   },
   {
    "id": "1588970098952245370",
@@ -23439,6 +23407,127 @@
    "masuk": "forward",
    "kandidat": [],
    "cuplikan": "New code **UPDATE298** - NEW YEAR CONTAINER | expire on: <t:1799514900:s> @everyone",
+   "ai": true
+  },
+  {
+   "id": "1588972320465092689",
+   "waktu": "2027-01-02T17:28:42.877000+00:00",
+   "game": "fisch",
+   "platform": "roblox",
+   "server": "Fisch",
+   "url": "https://discord.com/channels/1254502244926361620/1523751763981893793/1588968398446919791",
+   "channelAsal": "Fisch #〃qa-alerts",
+   "kode": [],
+   "kandidat": [],
+   "cuplikan": "# 📝 Implemented Suggestions (Version 2.17) - Made enchanting much faster - The GPS is now toggleable - Added a rod sorting menu to the equipment bag - Added a setting to hide others companions - Fish from the deep now show the material you can obtain from them in the bestiary⁠ h"
+  },
+  {
+   "id": "1588977247295901929",
+   "waktu": "2027-01-02T17:35:39.169Z",
+   "game": "fisch",
+   "platform": "roblox",
+   "server": "Fisch",
+   "url": "https://discord.com/channels/1254502244926361620/1254504632114352239/1588974066520432774",
+   "channelAsal": "Fisch #updates",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "only in version 2.17.1",
+   "ai": true
+  },
+  {
+   "id": "1588977289629016116",
+   "waktu": "2027-01-02T17:35:32.514Z",
+   "game": "fisch",
+   "platform": "roblox",
+   "server": "Fisch",
+   "url": "https://discord.com/channels/1254502244926361620/1254504632114352239/1588974038607470673",
+   "channelAsal": "Fisch #updates",
+   "kode": [
+    {
+     "code": "SantaOvertime",
+     "reward": null,
+     "endsAt": null
+    }
+   ],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [
+    {
+     "kode": "SantaOvertime",
+     "status": "baru"
+    }
+   ],
+   "cuplikan": "code `SantaOvertime`",
+   "ai": true
+  },
+  {
+   "id": "1588977371975917750",
+   "waktu": "2027-01-02T17:44:40.008Z",
+   "game": "project-bikelife",
+   "platform": "roblox",
+   "server": "Project Bikelife",
+   "url": "https://discord.com/channels/1515766175471112323/1515766176171561050/1588976334963745011",
+   "channelAsal": "Project Bikelife #announcement",
+   "kode": [],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [],
+   "cuplikan": "🚨 **THE WAIT IS FINALLY OVER — PBL REVAMP / NEW YEAR'S UPDATE IS LIVE!** 🚨 The long-awaited **Project Bikelife Revamp / New Year's Update** is officially out! 🏍️🔥 Thank y'all for being patient with us. We know we delayed the update by a couple of hours, but once y'all get in-",
+   "ai": true
+  },
+  {
+   "id": "1588977402300862668",
+   "waktu": "2027-01-02T17:44:41.968Z",
+   "game": "project-bikelife",
+   "platform": "roblox",
+   "server": "Project Bikelife",
+   "url": "https://discord.com/channels/1515766175471112323/1515766176624410861/1588976343184445472",
+   "channelAsal": "Project Bikelife #update-log",
+   "kode": [
+    {
+     "code": "2027PBL",
+     "reward": "10 In-Game Levels",
+     "endsAt": null
+    },
+    {
+     "code": "ACEONTHAT",
+     "reward": "$10,000 In-Game Cash",
+     "endsAt": null
+    },
+    {
+     "code": "19.5MILL",
+     "reward": "$10,000 In-Game Cash",
+     "endsAt": null
+    },
+    {
+     "code": "PBLREVAMP",
+     "reward": "$5,000 In-Game Cash",
+     "endsAt": null
+    }
+   ],
+   "kanal": "1584114733475438642",
+   "masuk": "forward",
+   "kandidat": [
+    {
+     "kode": "2027PBL",
+     "status": "baru"
+    },
+    {
+     "kode": "ACEONTHAT",
+     "status": "baru"
+    },
+    {
+     "kode": "19.5MILL",
+     "status": "baru"
+    },
+    {
+     "kode": "PBLREVAMP",
+     "status": "baru"
+    }
+   ],
+   "cuplikan": "```PROJECT BIKELIFE — PATCH 3.2 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ / PATCHED / Patched bike performance, rendering and replay stability. / Patched controller/mobile compatibility. / FIXED / Fixed disappearing leaderboards and Level 0 progression. / Fixed passengers unable to get off ",
    "ai": true
   }
  ]

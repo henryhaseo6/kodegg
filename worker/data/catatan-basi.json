@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-02T17:28:09.691Z",
+ "updatedAt": "2027-01-02T17:58:53.412Z",
  "v": 1,
  "versi": 1,
  "temuan": [
@@ -162,14 +162,41 @@
      "alasan": "Catatan menulis update hampir setiap Sabtu, tapi pengumuman ini menyebut update akhir pekan kecil terakhir sampai Natal tahun depan."
     }
    ]
+  },
+  {
+   "id": "1588977402300862668",
+   "game": "project-bikelife",
+   "waktu": "2027-01-02T17:44:41.968Z",
+   "url": "https://discord.com/channels/1515766175471112323/1515766176624410861/1588976343184445472",
+   "poin": [
+    {
+     "no": "angka14.1",
+     "bagian": "PBL Realism",
+     "teks": "Cara menyalakannya: Belum bisa. Pengaturannya belum ada di game, dan motor Realism tidak dijual.",
+     "jenis": "berubah",
+     "kutipan": "Added Realism Physics and throwable world props.",
+     "alasan": "Catatan bilang PBL Realism belum bisa dinyalakan karena pengaturannya belum ada di game, tapi patch ini sudah menambahkan Realism Physics."
+    },
+    {
+     "no": "lain5",
+     "bagian": "Untuk apa Candy Canes?",
+     "teks": "Itu mata uang event Natal. Kumpulkan lewat Christmas Event, lalu tukarkan dengan Elf Racing atau Gingerbread. Jangan disimpan terlalu lama, karena seorang staf bilang motor Natal lain tidak jadi datang. Saat Halloween sistemnya sama, dengan Soul Coins.",
+     "jenis": "berubah",
+     "kutipan": "Removed Christmas Event and Replay Favorites.",
+     "alasan": "Catatan bilang Candy Canes dikumpulkan lewat Christmas Event, sekarang event Natal itu sudah dihapus di patch ini."
+    },
+    {
+     "no": "angka13.3",
+     "bagian": "Motor Limited dan event",
+     "teks": "GasGas MC 250 Elf Racing: Dibeli dengan Candy Canes selama event Natal.",
+     "jenis": "berubah",
+     "kutipan": "Removed Christmas Event and Replay Favorites.",
+     "alasan": "Catatan bilang Elf Racing dibeli pakai Candy Canes selama event Natal, padahal event Natal sekarang sudah dihapus."
+    }
+   ]
   }
  ],
  "dibaca": {
-  "1585713229978406983": "aa9ebe23fa0d",
-  "1585713268289175655": "4d26b8ce80cc",
-  "1585713790522228819": "7c11e194b7ec",
-  "1585711480215572522": "70cde37ba684",
-  "1585715567904428092": "d6314ccc71c0",
   "1585719276927586384": "c493d9b1d13c",
   "1585724432314532031": "77b4f1c9fe01",
   "1585724607242178641": "205ca5ffefc5",
@@ -1337,6 +1364,10 @@
   "1588966715620987074": "11b97aa231b7",
   "1588968529065939077": "c147c80a74fa",
   "1588965671650459779": "e661b0b80456",
-  "1588970098952245370": "0d1a586768db"
+  "1588970098952245370": "0d1a586768db",
+  "1588977289629016116": "0ffbdce40487",
+  "1588977247295901929": "20b80d54bbc7",
+  "1588977371975917750": "af83044702a1",
+  "1588977402300862668": "4e2b4031412a"
  }
 }
