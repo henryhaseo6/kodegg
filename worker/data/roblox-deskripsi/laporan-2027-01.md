@@ -857,3 +857,28 @@ Versi 2027-01-02 11:01 UTC · berubah +15/−16 baris
 Kode: tidak ada
 Catatan AI: Tidak ada kode yang ditulis. Ajakan gabung grup untuk hadiah gratis tidak menyebut kode, jadi tidak diambil.
 
+## 2027-01-02 11:59 UTC — API (claude-haiku-5-5)
+Dibaca 1 deskripsi · 5 kode · 1 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **halloween** · Forgotten — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### Forgotten · 268 pemain · [deskripsi](https://www.roblox.com/games/79332922783695/)
+Versi 2027-01-02 11:53 UTC · berubah +4/−6 baris
+  + `🎃🎅 An endless Spookymas`
+  + `🐤Use codes: halloween, steve, 1mil, whiplash, sorryfordelay`
+  + `🎃 New Killer: Pumpkinstein`
+  + `13 New skins (3 Variant Skins)`
+  − `🐤Use codes: steve, 1mil, whiplash, sorryfordelay`
+  − `👁️ Reworked Killer: Herobrine`
+  − `⚖️ Changes: Su Tart, Stickmasterluke, RDG, Guest, John Doe, c00lkidd`
+  − `18 New Skins`
+  − `New LMS: Self-Reflection (Steve vs Herobrine), Statuses Legend (Classic Steve vs Classic Herobrine)`
+  − `Emote: Death Bed`
+Kode:
+- BARU · **halloween** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **steve** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **1mil** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **whiplash** — TERKONFIRMASI — sumber lain menulisnya Whiplash → Kode resmi, Whiplash jadi ejaan lain
+- **sorryfordelay** — TERKONFIRMASI — sumber lain menulisnya Sorryfordelay → Kode resmi, Sorryfordelay jadi ejaan lain
+

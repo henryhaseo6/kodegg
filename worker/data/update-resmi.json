@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-02T11:52:12.068Z",
+ "updatedAt": "2027-01-02T11:59:50.932Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -2686,6 +2686,22 @@
     "isi": {
      "id": "Update Echo menghadirkan mutasi baru yang bisa di-roll dan Guild Hall yang didesain ulang. The Fracture memuat kilatan terang, tetapi efeknya bisa disembunyikan dengan boost tetap aktif.",
      "en": "The Echo update adds a new mutation to roll and a redesigned Guild Hall. The Fracture contains bright flashes, but the effects can be hidden while keeping the boosts."
+    }
+   }
+  ],
+  "build-a-flying-boat-car": [
+   {
+    "id": "1587591957701028962",
+    "waktu": "2026-12-29T22:03:38.748Z",
+    "url": "https://www.roblox.com/communities/478107912/x#!/announcements/d2691ad2-c591-4aa5-9dfb-2373786f0a66",
+    "jenis": "update",
+    "judul": {
+     "id": "DELIVERY hadir: antar paket dengan kendaraanmu",
+     "en": "DELIVERY arrives: carry packages on your car"
+    },
+    "isi": {
+     "id": "Lewat DELIVERY, pemain bisa memuat paket ke car lalu membawanya ke drop-off.",
+     "en": "With DELIVERY, players can load a package on their car and bring it to the drop-off."
     }
    }
   ],
@@ -5444,6 +5460,21 @@
    }
   ],
   "emergency-response-liberty-county": [
+   {
+    "id": "1588333469112038259",
+    "waktu": "2026-12-31T23:10:08.845Z",
+    "url": "https://www.roblox.com/communities/4328109/x#!/announcements/b2354686-3a9e-4299-a4cf-b5aad23e7486",
+    "jenis": "update",
+    "sampai": "2027-01-03",
+    "judul": {
+     "id": "NEW YEAR'S UPDATE: plaza baru dengan ball drop",
+     "en": "NEW YEAR'S UPDATE: new plaza with a ball drop"
+    },
+    "isi": {
+     "id": "Ball drop di plaza baru juga digelar 1-3 Januari pukul 12 PM, 4 PM, dan 8 PM ET. Secret Limited Vehicle hilang setelah 3 Januari, dan ada Window Tint, Custom Rims, serta Performance Mode.",
+     "en": "The new plaza's ball drop also runs January 1-3 at 12 PM, 4 PM and 8 PM ET. The Secret Limited Vehicle is gone after January 3, and there are Window Tint, Custom Rims and Performance Mode."
+    }
+   },
    {
     "id": "1585386542854907024",
     "waktu": "2026-12-23T20:00:06.874Z",
@@ -8368,6 +8399,50 @@
     }
    }
   ],
+  "kalye": [
+   {
+    "id": "1588437090579569437",
+    "waktu": "2027-01-01T06:01:54.128Z",
+    "url": "https://www.roblox.com/communities/35789213/x#!/announcements/a40e7fcd-0ca0-477f-b964-db05443a4a99",
+    "jenis": "update",
+    "judul": {
+     "id": "Kota dibangun ulang dan kini bisa ledge grab",
+     "en": "City rebuilt and ledge grabs added"
+    },
+    "isi": {
+     "id": "Hampir semua jalan dibangun ulang, dengan tempat baru seperti church, palengke, old cinema, dan town hall. Pemain bisa meraih tepian di udara lalu memanjat, serta Muay Thai dan Jeet Kune Do kini lebih kuat.",
+     "en": "Almost every street has been rebuilt, with new places like a church, palengke, old cinema and town hall. You can grab ledges mid-air and climb up, and Muay Thai and Jeet Kune Do are stronger."
+    }
+   },
+   {
+    "id": "1587428931093480886",
+    "waktu": "2026-12-29T11:15:50.176Z",
+    "url": "https://www.roblox.com/communities/35789213/x#!/announcements/1467e4e8-440f-4b1e-8f5e-47bce58691d2",
+    "jenis": "update",
+    "judul": {
+     "id": "Rumble Mat di gym dan perombakan kota",
+     "en": "Rumble Mat at the gym and a city makeover"
+    },
+    "isi": {
+     "id": "Ada police station baru serta tata letak baru boxing gym dan hospital. Siapa pun di Rumble Mat bisa saling bertarung, leaderboards pindah ke San Jose Park, dan damage YawYan serta Karate berkurang.",
+     "en": "There is a new police station, plus new boxing gym and hospital layouts. Anyone on the Rumble Mat can fight each other, leaderboards moved to San Jose Park, and YawYan and Karate do less damage."
+    }
+   },
+   {
+    "id": "1586801826811842571",
+    "waktu": "2026-12-27T17:43:56.864Z",
+    "url": "https://www.roblox.com/communities/35789213/x#!/announcements/95b081b3-1ad3-4f29-9fe4-d0d6f7ced978",
+    "jenis": "update",
+    "judul": {
+     "id": "Gang Flags hadir dan pertarungan lebih mulus",
+     "en": "Gang Flags arrive and fights are smoother"
+    },
+    "isi": {
+     "id": "Bendera gang bisa dibawa dan ditancapkan, tetapi rival bisa merobohkannya. Semua pemain dapat whiteboard gratis, lawan tidak banyak melompat saat dipukul, dan bug \"Opponent didn't show\" di ranked diperbaiki.",
+     "en": "You can carry and plant your gang's flag, but rivals can tear it down. Everyone gets a free whiteboard, opponents jump around less when hit, and the ranked \"Opponent didn't show\" bug is fixed."
+    }
+   }
+  ],
   "kawaii-anime-rng": [
    {
     "id": "1583891678862653492",
@@ -10129,6 +10204,21 @@
    }
   ],
   "my-kpop-shop": [
+   {
+    "id": "1588635352511265203",
+    "waktu": "2027-01-01T19:09:43.456Z",
+    "url": "https://www.roblox.com/communities/886777899/x#!/announcements/7895dd3a-1a2a-40a2-a1cb-292ab803b9f6",
+    "jenis": "event",
+    "sampai": "2027-01-05",
+    "judul": {
+     "id": "WINTER EVENT My KPOP Shop segera berakhir",
+     "en": "My KPOP Shop WINTER EVENT is ending"
+    },
+    "isi": {
+     "id": "Event ini berakhir pada 5 Januari. Pakai Snowflakes milikmu di Santa's workshop sebelum meleleh.",
+     "en": "The event ends on 5 January. Spend your Snowflakes in Santa's workshop before they melt."
+    }
+   },
    {
     "id": "1588632994892108667",
     "waktu": "2027-01-01T19:00:21.356Z",
@@ -18070,6 +18160,20 @@
   ],
   "untitled-wheelie-game": [
    {
+    "id": "1588696929867885742",
+    "waktu": "2027-01-01T23:14:24.642Z",
+    "url": "https://www.roblox.com/communities/84540135/x#!/announcements/d2f611da-26c4-4774-a5dc-3adc991903b7",
+    "jenis": "update",
+    "judul": {
+     "id": "Map baru rilis, map lama tetap bisa dipilih",
+     "en": "New map is out, old map remains an option"
+    },
+    "isi": {
+     "id": "Map lama dan kontrol console lama juga dikembalikan sebagai opsi.",
+     "en": "The old map and old console controls have also been added back as options."
+    }
+   },
+   {
     "id": "1588678401547191632",
     "waktu": "2027-01-01T22:00:47.146Z",
     "url": "https://www.roblox.com/events/7375728475856044595",
@@ -19465,15 +19569,8 @@
   }
  ],
  "dibaca": {
-  "1585615428485644388": "9f01063543ff",
-  "1585615892325077186": "469cfd36154c",
-  "1585615950336491641": "f11b88f8647f",
-  "1585619894697857056": "7ca3f4677459",
-  "1585622669364039747": "76eceef9ab4b",
-  "1585625650167943259": "8e1539f9febf",
   "1585628264234360934": "14718dae722d",
   "1585628113798073233": "85dd9fac02e4",
-  "1585620648183893168": "02ce245a7dc3",
   "1585633210539442210": "1c37baa5c8f9",
   "1585631782206963848": "a67011e03493",
   "1585631864893214754": "e7739e66ddca",
@@ -21451,21 +21548,33 @@
   "1588885668262580314": "0a47933f29f8",
   "1588885710444691468": "b5bc97851bba",
   "1588885847778922517": "b752c08a4ba0",
-  "1588886550077374596": "ee44497c62f3"
+  "1588886550077374596": "ee44497c62f3",
+  "1588666005725659506": "9f202a44335a",
+  "1588656575768629753": "22b3a146032b",
+  "1588587940094437073": "a4a81d06132c",
+  "1588681615344013332": "955e9409ad23",
+  "1586900870593941543": "f291f4bd2bc0",
+  "1588696929867885742": "f5ef4ef2c246",
+  "1587591957701028962": "7768b3ddeddc",
+  "1588635352511265203": "cdb3e76e0de7",
+  "1588333469112038259": "c20a04902605",
+  "1586801826811842571": "cb937b36318f",
+  "1587428931093480886": "ae789c0e39fc",
+  "1588437090579569437": "d7884ee5e9ff"
  },
  "grupPada": [
-  "2027-01-01T11:07:11.545Z",
-  "2027-01-01T11:07:11.546Z",
-  "2027-01-01T11:07:11.547Z",
-  "2027-01-01T11:07:11.548Z",
-  "2027-01-01T11:07:11.549Z",
-  "2027-01-01T11:07:11.550Z",
-  "2027-01-01T11:07:11.551Z",
-  "2027-01-01T11:07:11.552Z",
-  "2027-01-01T11:07:11.553Z",
-  "2027-01-01T11:07:11.554Z",
-  "2027-01-01T11:07:11.555Z",
-  "2027-01-01T11:07:11.556Z"
+  "2027-01-02T11:59:50.926Z",
+  "2027-01-02T11:59:50.927Z",
+  "2027-01-02T11:59:50.928Z",
+  "2027-01-02T11:59:50.929Z",
+  "2027-01-02T11:59:50.930Z",
+  "2027-01-02T11:59:50.931Z",
+  "2027-01-02T11:59:50.932Z",
+  "2027-01-02T11:59:50.933Z",
+  "2027-01-02T11:59:50.934Z",
+  "2027-01-02T11:59:50.935Z",
+  "2027-01-02T11:59:50.936Z",
+  "2027-01-02T11:59:50.937Z"
  ],
  "ditahan": [
   {

@@ -1,406 +1,61 @@
 {
  "v": 1,
  "game": {
-  "roblox:anime-expeditions": {
-   "nama": "Anime Expeditions",
-   "slug": "anime-expeditions",
-   "pemain": 5620,
+  "roblox:blind-but-dangerous": {
+   "nama": "Blind But Dangerous",
+   "slug": "blind-but-dangerous",
+   "pemain": 2025,
    "jenis": "baru",
-   "sejak": "2027-01-02T11:07:34.617Z",
+   "sejak": "2027-01-02T12:00:13.776Z",
    "kode": [
     {
-     "code": "morewinterfixes!",
-     "reward": "50 Trait Crystals",
+     "code": "hatespinball",
+     "reward": null,
      "baru": true,
-     "s": "bfc3244f83",
+     "resmi": true,
+     "s": "c55ea95996",
      "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "50 Trait Crystals",
-      "resmi": []
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "nexus #codes",
+        "waktu": "2027-01-02T11:47:05.919Z",
+        "url": "https://discord.com/channels/1562633089761415239/1562986352641970276/1588886349992165417",
+        "teks": "hatespinball"
+       }
+      ]
      }
     },
     {
-     "code": "letitsnow",
-     "reward": "100 Trait RR",
+     "code": "HAPPYNEWYEAR",
+     "reward": null,
      "baru": true,
-     "s": "e7a846bb1e",
+     "resmi": true,
+     "s": "81b2134dcf",
      "putusan": "ok"
     },
     {
-     "code": "staygoldsunshine",
-     "reward": "500 Snowflakes, 50 Trait RR",
-     "baru": true,
-     "s": "198e344f04",
-     "putusan": "ok"
-    },
-    {
-     "code": "winterishere",
-     "reward": "100 Trait RR, 20 Equipment RR, 20 Stat RR",
-     "baru": true,
-     "s": "259c31fa1b",
-     "putusan": "ok"
-    },
-    {
-     "code": "Winterbreak",
-     "reward": "150 Trait RRs",
-     "s": "741c20be86",
-     "putusan": "ok"
-    },
-    {
-     "code": "animeexpectations",
-     "reward": "150 Trait RRs",
-     "s": "ecd9009fd3",
-     "putusan": "ok"
-    },
-    {
-     "code": "sorryforrestarting",
-     "reward": "200 Trait Crystals",
-     "s": "31163b8cf6",
-     "putusan": "ok"
-    },
-    {
-     "code": "sevengardens",
-     "reward": "50 Trait Crystals",
-     "s": "54d6e400ca",
-     "putusan": "ok"
-    },
-    {
-     "code": "levelzero",
-     "reward": "100 Trait Crystals and 2,500 Gems",
-     "s": "05e60dafd8",
-     "putusan": "ok"
-    },
-    {
-     "code": "happyhalloween",
-     "reward": "750 Candy Corns, 150 Trait Crystals, 20 Equipment Rerolls, 10 Equipment Locks, and 10 Stat Locks",
-     "s": "f348b3bfc2",
+     "code": "UPDATEYIPEE",
+     "reward": "1,000 Tix",
+     "resmi": true,
+     "s": "7f90e87bef",
      "putusan": "ok"
     }
    ],
    "titip": [
     {
-     "code": "letitsnow",
-     "reward": "100 Trait RR",
-     "date": "2026-12-31T15:55:14.729Z",
-     "firstSeenAt": "2026-12-31T16:01:47.779Z"
-    },
-    {
-     "code": "staygoldsunshine",
-     "reward": "500 Snowflakes, 50 Trait RR",
-     "date": "2026-12-31T15:55:14.115Z",
-     "denSejak": "2026-12-31T10:56:54.524Z",
-     "firstSeenAt": "2026-12-31T11:01:42.840Z"
-    },
-    {
-     "code": "winterishere",
-     "reward": "100 Trait RR, 20 Equipment RR, 20 Stat RR",
-     "date": "2026-12-31T15:55:13.263Z",
-     "denSejak": "2026-12-31T10:56:54.524Z",
-     "firstSeenAt": "2026-12-31T11:01:42.840Z"
-    },
-    {
-     "code": "morewinterfixes!",
-     "reward": "50 Trait Crystals",
-     "denSejak": "2027-01-02T10:56:52.896Z",
-     "firstSeenAt": "2027-01-02T11:01:58.230Z",
-     "date": "2027-01-02T10:56:52.896Z"
-    }
-   ]
-  },
-  "roblox:azure-latch": {
-   "nama": "Azure Latch",
-   "slug": "azure-latch",
-   "pemain": 5329,
-   "jenis": "baru",
-   "sejak": "2027-01-02T11:07:34.617Z",
-   "kode": [
-    {
-     "code": "MERRYCHRISSMASSU",
-     "reward": null,
-     "baru": true,
-     "s": "a0415a1be2",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "resmi": []
-     }
-    },
-    {
-     "code": "BRANDONCLAUSE",
-     "reward": null,
-     "baru": true,
-     "s": "f4e7252c58",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "resmi": []
-     }
-    },
-    {
-     "code": "JOLLYLATCH",
-     "reward": null,
-     "baru": true,
-     "s": "2031f44fa2",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "resmi": []
-     }
-    },
-    {
-     "code": "AARIN2",
-     "reward": "200 Candies",
-     "s": "634e97f953",
-     "putusan": "ok"
-    },
-    {
-     "code": "SIKEE",
-     "reward": "300 Candies",
-     "s": "f03c3eb8ed",
-     "putusan": "ok"
-    },
-    {
-     "code": "AARIN67",
-     "reward": "400 Candies",
-     "s": "b10dafe09f",
-     "putusan": "ok"
-    },
-    {
-     "code": "WOOOPY",
-     "reward": "500 Candies",
-     "s": "9f61d7df7c",
-     "putusan": "ok"
-    },
-    {
-     "code": "BambamBoom",
-     "reward": "2,000 Candies",
-     "s": "f326ac3898",
-     "putusan": "ok"
-    },
-    {
-     "code": "10MOREMINS",
-     "reward": "Random MVP",
-     "s": "a34d00ee73",
-     "putusan": "ok"
-    },
-    {
-     "code": "WOWZIE",
-     "reward": "1,000 Candies",
-     "s": "32df386612",
-     "putusan": "ok"
-    }
-   ],
-   "titip": [
-    {
-     "code": "MERRYCHRISSMASSU",
+     "code": "HAPPYNEWYEAR",
      "reward": "",
-     "denSejak": "2026-12-31T16:46:31.264Z",
-     "firstSeenAt": "2027-01-02T11:01:58.230Z",
-     "lemah": true,
-     "date": "2026-12-31T16:46:31.264Z"
+     "sejak": "2027-01-01T05:47:01.840Z",
+     "resmi": true,
+     "date": "2027-01-01T05:47:01.840Z"
     },
     {
-     "code": "BRANDONCLAUSE",
+     "code": "hatespinball",
      "reward": "",
-     "denSejak": "2026-12-31T16:46:31.264Z",
-     "firstSeenAt": "2027-01-02T11:01:58.230Z",
-     "lemah": true,
-     "date": "2026-12-31T16:46:31.264Z"
-    },
-    {
-     "code": "JOLLYLATCH",
-     "reward": "",
-     "denSejak": "2026-12-31T16:46:31.264Z",
-     "firstSeenAt": "2027-01-02T11:01:58.230Z",
-     "lemah": true,
-     "date": "2026-12-31T16:46:31.264Z"
-    }
-   ]
-  },
-  "roblox:the-woods": {
-   "nama": "The Woods",
-   "slug": "the-woods",
-   "pemain": 2846,
-   "jenis": "baru",
-   "sejak": "2027-01-02T10:38:52.095Z",
-   "kode": [
-    {
-     "code": "NEWYEARS",
-     "reward": null,
-     "baru": true,
+     "sejak": "2027-01-02T11:47:05.919Z",
      "resmi": true,
-     "s": "729b5bb4e4",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "The Woods #codes",
-        "waktu": "2027-01-01T18:24:40.190Z",
-        "url": "https://discord.com/channels/1563026875016544287/1579264971148234752/1588624014191104053",
-        "teks": "Also New Year code is ``NEWYEARS``"
-       }
-      ]
-     }
-    },
-    {
-     "code": "5KLIKES",
-     "reward": "2,000 credits + Gun Skin Crate + Color Crate",
-     "baru": true,
-     "resmi": true,
-     "s": "4c14fd51bf",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "The Woods #codes",
-        "waktu": "2027-01-01T17:40:22.213Z",
-        "url": "https://discord.com/channels/1563026875016544287/1579264971148234752/1588612865827274753",
-        "teks": "NEW CODES\n- `5KLIKES`: thank you for 5,000 likes! \n- `MAGNETISM`: for this update.\n- Next code at **8K likes**!\n- Psst... something secret is hidden somewhere in the facility. Find it for 1,000 credits."
-       },
-       {
-        "asal": "The Woods #announcements",
-        "waktu": "2027-01-01T17:40:09.923Z",
-        "url": "https://discord.com/channels/1563026875016544287/1563044810145931364/1588612814279545085",
-        "teks": "@everyone <@&1580323066016309328> NEW CODES: \n\n**CODES** (CODES tab in the menu)\n- `5KLIKES`: thank you for 5,000 likes! \n- `MAGNETISM`: for this update.\n- Next code at **8K likes**!\n- Psst... something secret is hidden somewhere in the facility. Find it for 1,000 credits."
-       }
-      ]
-     }
-    },
-    {
-     "code": "MAGNETISM",
-     "reward": "1,500 credits + Gun Skin Crate + Color Crate",
-     "baru": true,
-     "resmi": true,
-     "s": "1156cd2384",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "The Woods #codes",
-        "waktu": "2027-01-01T17:40:22.213Z",
-        "url": "https://discord.com/channels/1563026875016544287/1579264971148234752/1588612865827274753",
-        "teks": "NEW CODES\n- `5KLIKES`: thank you for 5,000 likes! \n- `MAGNETISM`: for this update.\n- Next code at **8K likes**!\n- Psst... something secret is hidden somewhere in the facility. Find it for 1,000 credits."
-       },
-       {
-        "asal": "The Woods #announcements",
-        "waktu": "2027-01-01T17:40:09.923Z",
-        "url": "https://discord.com/channels/1563026875016544287/1563044810145931364/1588612814279545085",
-        "teks": "@everyone <@&1580323066016309328> NEW CODES: \n\n**CODES** (CODES tab in the menu)\n- `5KLIKES`: thank you for 5,000 likes! \n- `MAGNETISM`: for this update.\n- Next code at **8K likes**!\n- Psst... something secret is hidden somewhere in the facility. Find it for 1,000 credits."
-       },
-       {
-        "asal": "deskripsi game di Roblox",
-        "teks": "…lity, Shapeshift, Warp Speed, Sonic Scream and more\n🧪 SERUMS - Temp V, Compound V, Cloned V and V1. Stronger serums override weaker ones.\n🚨 Breaches, lockdowns, rampaging supes and gate repairs\n🏆 Team quests, ranks, credits and global leaderboards\n\n🆕 NEW: MAGNETISM + TELEKINESIS + TELEPORT\n\n🎁 Codes in the CODES tab - like the game for more!\n👥 Join The Woods Community [V] for updates\n\nBased on Gen V from The Boys universe.\n\nLike and Favorite the game, It helps alot!"
-       }
-      ]
-     }
-    },
-    {
-     "code": "3KLIKES",
-     "reward": "1,000 credits",
-     "baru": true,
-     "resmi": true,
-     "s": "34276ecef0",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "The Woods official wiki (dimasukkan manual)",
-        "waktu": "2027-01-01T16:52:32Z",
-        "url": "https://the-woods-roblox.fandom.com/wiki/Codes",
-        "teks": "Active codes: 3KLIKES 1,000 credits"
-       }
-      ]
-     }
-    },
-    {
-     "code": "3k",
-     "reward": "1,000 credits",
-     "resmi": true,
-     "s": "93b2f6a6ad",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "The Woods #announcements (dimasukkan manual)",
-        "waktu": "2026-12-24T17:45:31Z",
-        "url": "https://discord.com/channels/1563026875016544287/1563044810145931364/1585715058447614268",
-        "teks": "New Code: 3k and this is the final one"
-       }
-      ]
-     }
-    },
-    {
-     "code": "2K6K",
-     "reward": "2,000 Credits + Color Crate + Gun Skin Crate",
-     "resmi": true,
-     "s": "9282a3184c",
-     "putusan": "ok"
-    },
-    {
-     "code": "TELEKINESIS",
-     "reward": "1,000 Credits + Gun Skin Crate",
-     "resmi": true,
-     "s": "9a67b9844d",
-     "putusan": "ok"
-    },
-    {
-     "code": "XMAS",
-     "reward": "1,500 Credits + Color Crate + Gun Skin Crate",
-     "endsAt": "2027-01-03T23:59:59Z",
-     "resmi": true,
-     "s": "308772c6ba",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "The Woods #codes",
-        "waktu": "2026-12-24T17:00:43.474Z",
-        "url": "https://discord.com/channels/1563026875016544287/1579264971148234752/1585703785747980360",
-        "teks": "NEW CODES\n``2K6K`` - 2,000 Credits + Color Crate + Gun Skin Crate\n``XMAS`` - 1,500 Credits + Color Crate + Gun Skin Crate\n``TELEKINESIS`` - 1,000 Credits + Gun Skin Crate\nRedeem in Menu > Codes\n\nHAPPY CHRISTMAS EVERYONE!"
-       }
-      ]
-     }
-    },
-    {
-     "code": "WHOA2KLIKES!",
-     "reward": "Likely rewards: 1 Color Crate, 7,500 Credits and 1 Gun Skin Crate",
-     "s": "3a9f657f9c",
-     "putusan": "ok"
-    }
-   ],
-   "titip": [
-    {
-     "code": "3KLIKES",
-     "reward": "1,000 credits",
-     "sejak": "2027-01-01T16:52:32.000Z",
-     "resmi": true,
-     "date": "2027-01-01T16:52:32.000Z"
-    },
-    {
-     "code": "5KLIKES",
-     "reward": "2,000 credits + Gun Skin Crate + Color Crate",
-     "sejak": "2027-01-01T17:40:54.000Z",
-     "resmi": true,
-     "date": "2027-01-01T17:40:54.000Z"
-    },
-    {
-     "code": "MAGNETISM",
-     "reward": "1,500 credits + Gun Skin Crate + Color Crate",
-     "sejak": "2027-01-01T17:40:54.000Z",
-     "resmi": true,
-     "date": "2027-01-01T17:40:54.000Z"
-    },
-    {
-     "code": "NEWYEARS",
-     "reward": "",
-     "sejak": "2027-01-01T18:24:40.190Z",
-     "resmi": true,
-     "date": "2027-01-01T18:24:40.190Z"
+     "date": "2027-01-02T11:47:05.919Z"
     }
    ]
   }
