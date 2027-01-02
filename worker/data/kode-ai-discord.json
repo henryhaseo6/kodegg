@@ -12820,6 +12820,49 @@
    "kode": [],
    "mati": [],
    "ragu": []
+  },
+  "1588922359794901063": {
+   "sidik": "4f55ed3461de",
+   "versi": 2,
+   "waktu": "2027-01-02T14:12:06.615Z",
+   "kode": [
+    "NEWYEAR"
+   ],
+   "hadiah": {},
+   "mati": [],
+   "ragu": [],
+   "tinjau": {
+    "newyear": "kode"
+   }
+  },
+  "1588922425914163354": {
+   "sidik": "40bf9c126330",
+   "versi": 2,
+   "waktu": "2027-01-02T14:12:07.850Z",
+   "kode": [],
+   "mati": [],
+   "ragu": []
+  },
+  "1588922456196915252": {
+   "sidik": "9fb8721c3189",
+   "versi": 2,
+   "waktu": "2027-01-02T14:12:07.850Z",
+   "kode": [],
+   "mati": [],
+   "ragu": []
+  },
+  "1588922523247186076": {
+   "sidik": "da0d2b758353",
+   "versi": 2,
+   "waktu": "2027-01-02T14:12:06.615Z",
+   "kode": [
+    "PARADOX"
+   ],
+   "hadiah": {
+    "paradox": "2x Training for 5 min"
+   },
+   "mati": [],
+   "ragu": []
   }
  }
 }
