@@ -4,7 +4,7 @@
 // Angka wiki dipakai apa adanya, kalimatnya tulisan sendiri. Klaim pemain ditulis sebagai klaim, dan yang bertentangan ditulis dua-duanya.
 // Wiki menang atas pemain, kecuali kalau screenshot membantahnya: stat V1 (wiki 11-15, screenshot 2/12/3) dan Warp Speed (wiki "dijamin" di Speed 10, screenshot
 // Overheat dengan Speed 13). Syarat V1 untuk Nuke tak ditulis di wiki, tetapi diumumkan 19 Des 2026 dan tampil di dalam game.
-// Graphite: angka sesudah pelemahan 2 Jan 2027 (log update di wiki), bukan angka penguatan 1 Jan.
+// Graphite: angka sesudah pelemahan 2 Jan 2027 (#updates, 05:32 UTC), bukan angka penguatan 1 Jan.
 // Sengaja tidak ditulis: harga Robux, trik serum bertumpuk yang gagal saat dicoba pemain, dan nama pemain. Tak ada yang diuji di dalam game.
 const n = (id, en) => ({ id, en });
 const G = "/assets/catatan/the-woods";
@@ -43,8 +43,8 @@ const powers = {
   ),
   baris: [
     { nama: n("Cara kerja power", "How powers work"), kelas: "serums",
-      id: "Hanya prisoner dan Geneticist yang bisa punya power. Serum V membangunkan satu power secara acak, dan beberapa power punya syarat khusus. Power dan stat dari serum hilang saat kamu mati, reset, atau keluar.",
-      en: "Only prisoners and the Geneticist can have powers. A V serum awakens one power at random, and a few powers have special requirements. You lose your powers and serum stats when you die, reset or leave.",
+      id: "Hanya prisoner dan Geneticist yang bisa punya power. Orang dengan power disebut supe. Serum V membangunkan satu power secara acak, dan beberapa power punya syarat khusus. Power dan stat dari serum hilang saat kamu mati, reset, atau keluar.",
+      en: "Only prisoners and the Geneticist can have powers. Someone with a power is called a supe. A V serum awakens one power at random, and a few powers have special requirements. You lose your powers and serum stats when you die, reset or leave.",
       butir: {
         id: ["Paling mudah: ikut seorang scientist. Ia mengotorisasi kamu, lalu menyuntikmu di area injeksi.", "Sendirian: curi V dari V Fridge dengan keycard, atau beli Bootleg V. Peluang Bootleg membunuhmu besar.", "Kartu Index di menu menunjukkan efek, tombol, dan syarat tiap power yang sudah kamu temukan."],
         en: ["The easy way: work with a scientist. They authorize you, then inject you in the injection area.", "On your own: steal V from the V Fridge with a keycard, or buy Bootleg V. Bootleg has a big chance of killing you.", "The Index in the menu shows the effect, controls and requirement of every power you have discovered."],
@@ -64,8 +64,8 @@ const powers = {
         en: ["Sonic Scream, Size Manipulation, Telekinesis, Light and Frost.", "Stormfront, Laser Vision, Pyrokinesis, Teleportation and Barrier.", "Hold on to Size Manipulation and Pyrokinesis: V1 can turn them into the Rampager and Overheat."],
       } },
     { nama: "Magnetism",
-      id: "Power langka baru di Update 5. Ia bisa keluar dari serum V mana pun, tanpa syarat lain, jadi semuanya soal keberuntungan. Dua scientist mengaku sudah menyuntik paling sedikit 200 kali tanpa mendapatkannya.",
-      en: "A rare new power in Update 5. It can come from any V serum with no other requirement, so it is all luck. Two scientists say they did at least 200 injections without getting it.",
+      id: "Power langka baru di Update 5. Ia bisa keluar dari serum V mana pun, tanpa syarat lain, jadi semuanya soal keberuntungan. Satu pemain bilang ia dan temannya sudah menyuntik paling sedikit 200 kali tanpa mendapatkannya.",
+      en: "A rare new power in Update 5. It can come from any V serum with no other requirement, so it is all luck. One player says they and a friend did at least 200 injections without getting it.",
       butir: {
         id: ["Pakai Compound V, bukan V1, untuk mencoba banyak kali. Risikonya jauh lebih kecil.", "Jalan pintas: Geneticist bisa menyalinnya dari orang yang sudah punya. Satu pemain bilang ia sudah melakukannya.", "Untuk membunuh, dua pemain menilainya lemah. Nilainya ada di merebut senjata, menahan peluru, dan membuka gate."],
         en: ["Use Compound V, not V1, for many attempts. The risk is much lower.", "A shortcut: a Geneticist can copy it from someone who already has it. One player says they did.", "Two players find it weak for killing. Its value is in taking guns away, stopping bullets and opening gates."],
@@ -141,8 +141,8 @@ const abilities = {
   ),
   baris: [
     { nama: n("Cara membaca halaman ini", "How to read this page"), kelas: "powers",
-      id: "Peringkat adalah kekuatan ability saat scientist mengklasifikasimu. Peringkat 1 paling kuat, 24 paling lemah. Omega Beams dan X-Ray Vision tidak punya peringkat. Tombolnya untuk PC.",
-      en: "The rank is how strong an ability counts when a scientist classifies you. Rank 1 is the strongest, 24 the weakest. Omega Beams and X-Ray Vision have no rank. Controls are for PC.",
+      id: "Peringkat adalah kekuatan ability saat scientist mengklasifikasimu. Peringkat 1 paling kuat, 24 paling lemah. Omega Beams dan X-Ray Vision tidak punya peringkat. Tombolnya untuk PC, dan studs adalah satuan jarak di Roblox.",
+      en: "The rank is how strong an ability counts when a scientist classifies you. Rank 1 is the strongest, 24 the weakest. Omega Beams and X-Ray Vision have no rank. Controls are for PC, and studs are the distance unit in Roblox.",
       butir: {
         id: ["Power utama biasanya dinyalakan dengan V, power kedua dengan F.", "Dengan Wings, power keduamu pindah ke B. Kalau kamu memegang senjata yang punya mode tembak, power kedua Rock Hard, Wings, dan Blood pindah ke N.", "Kamu tidak bisa memakai ability saat terjaring, pingsan, atau dipegang Telekinesis."],
         en: ["Main abilities usually switch on with V, secondaries with F.", "With Wings your secondary moves to B. If you hold a gun with fire modes, the secondary ability of Rock Hard, Wings and Blood moves to N.", "You can't use abilities while netted, knocked out or held by Telekinesis."],
@@ -226,8 +226,8 @@ const nuke = {
       id: "Masih diperdebatkan. Beberapa pemain menyuntik 3 sampai 4 dosis Compound V sebelum V1 dan yakin stat-nya lebih tinggi. Yang lain bilang V1 mengacak ulang semuanya, jadi percuma. Tak ada yang menghitungnya. Tiap dosis tambahan bisa membunuhmu, jadi mulai dari V1 saja.",
       en: "Still disputed. Some players take 3 to 4 doses of Compound V before V1 and are sure it gives higher stats. Others say V1 rolls everything again, so it's pointless. Nobody has counted. Every extra dose can kill you, so start with V1 alone." },
     { nama: n("2. Latih Resistance ke 15", "2. Train Resistance to 15"), kelas: "training",
-      id: "Pakai bench press di Supe Training Room, di belakang pintu besar aula injeksi. Tiap 8 repetisi berat memberi 1 Resistance, sampai 3 kali.",
-      en: "Use the bench press in the Supe Training Room, behind the blast door in the injection hall. Every 8 heavy reps give 1 Resistance, up to 3 times.",
+      id: "Pakai bench press di Gym wing Prison kalau Strength-mu di bawah 10, atau di Supe Training Room di belakang pintu besar aula injeksi kalau 10 atau lebih. Tiap 8 repetisi berat memberi 1 Resistance, sampai 3 kali.",
+      en: "Use the bench press in the Prison wing's Gym if your Strength is under 10, or in the Supe Training Room behind the injection hall's blast door if it is 10 or more. Every 8 heavy reps give 1 Resistance, up to 3 times.",
       butir: {
         id: ["Minta teman berdiri di belakangmu dan menekan Spot. Repetisinya jauh lebih cepat.", "Beban terlalu berat akan menimpamu. Pilih satu tingkat di bawah batasmu."],
         en: ["Have a friend stand behind you and press Spot. Your reps go much faster.", "Too much weight comes down on you. Pick one step below your limit."],
@@ -265,8 +265,8 @@ const nuke = {
       id: "Turunkan stat-nya dulu, baru menembak. Cara yang paling sering disebut pemain adalah Supe Virus.",
       en: "Bring its stats down first, then shoot. The method players name most is the Supe Virus.",
       butir: {
-        id: ["Jaring Nuke-nya, lalu tembakkan Supe Virus dari 40mm Launcher tepat di atasnya.", "Railgun sesudah itu: 3 sampai 5 tembakan, kata beberapa pemain.", "Supe Gravity atau Frost, masing-masing saran satu pemain.", "Jangan memborgolnya sendirian saat ia sadar, karena power-nya tetap jalan."],
-        en: ["Net the Nuke, then fire a Supe Virus from the 40mm Launcher right on top of it.", "The railgun after that: 3 to 5 shots, several players say.", "A Gravity or Frost supe, each suggested by one player.", "Don't cuff it alone while it is conscious, because its powers keep working."],
+        id: ["Jaring Nuke-nya, lalu tembakkan Supe Virus dari 40mm Launcher tepat di atasnya.", "Railgun sesudah jaringnya lepas, karena target yang terjaring menerima damage 70% lebih sedikit: 3 sampai 5 tembakan, kata beberapa pemain.", "Supe Gravity, kata dua pemain, atau Frost, kata satu pemain.", "Jangan memborgolnya sendirian saat ia sadar, karena power-nya tetap jalan."],
+        en: ["Net the Nuke, then fire a Supe Virus from the 40mm Launcher right on top of it.", "The railgun once the net is off, because netted targets take 70% less damage: 3 to 5 shots, several players say.", "A Gravity supe, two players say, or a Frost supe, one player says.", "Don't cuff it alone while it is conscious, because its powers keep working."],
       } },
     { nama: n("Yang sering membuat gagal", "Why it often fails"),
       id: "Periksa empat hal ini dulu.",
@@ -296,8 +296,8 @@ const serums = {
       id: "Pilih dari tujuanmu. Serum yang lebih kuat menimpa yang lebih lemah, tulis halaman game-nya.",
       en: "Choose by your goal. Stronger serums override weaker ones, the game page says.",
       butir: {
-        id: ["Power pertama atau mengejar power langka: Compound V.", "Nuke, Rampager, Overheat, Wings, Blood, Rock Hard, atau Gravity: V1.", "Power yang pasti tanpa risiko: Stabilised V atau Cloned Serum dari Geneticist.", "Sendirian tanpa scientist: Bootleg V, kalau kamu siap mati.", "Mulai lagi dari nol: Gene Cleanser."],
-        en: ["Your first power, or hunting for a rare one: Compound V.", "Nuke, Rampager, Overheat, Wings, Blood, Rock Hard or Gravity: V1.", "A certain power without risk: Stabilised V or a Cloned Serum from a Geneticist.", "On your own without a scientist: Bootleg V, if you are ready to die.", "Starting over: the Gene Cleanser."],
+        id: ["Power pertama atau mengejar power langka: Compound V.", "Nuke, Rampager, Overheat, Wings, Blood, Rock Hard, atau Gravity: V1.", "Pasti mendapat power tanpa risiko: Stabilised V untuk power acak, atau Cloned Serum untuk power pilihan, dari Geneticist.", "Sendirian tanpa scientist: Bootleg V, kalau kamu siap mati.", "Mulai lagi dari nol: Gene Cleanser."],
+        en: ["Your first power, or hunting for a rare one: Compound V.", "Nuke, Rampager, Overheat, Wings, Blood, Rock Hard or Gravity: V1.", "A guaranteed power without risk: Stabilised V for a random one, or a Cloned Serum for the one you want, from a Geneticist.", "On your own without a scientist: Bootleg V, if you are ready to die.", "Starting over: the Gene Cleanser."],
       } },
     { nama: n("Cara disuntik scientist", "Getting injected by a scientist"), pajang: [IK.izin, IK.injector],
       id: "Ini jalan paling aman untuk prisoner. Scientist hanya boleh menyuntik orang yang mereka otorisasi, di area injeksi.",
@@ -313,8 +313,8 @@ const serums = {
       id: "Power acak yang bertahan sampai kamu mati. Ini serum standar: cukup stabil, diambil dari V Fridge, dan boleh diulang untuk menambah stat.",
       en: "A random power that stays until you die. This is the standard serum: fairly stable, taken from the V Fridge, and repeatable for more stats." },
     { nama: n("Dosis Compound V tambahan", "Extra Compound V doses"), kelas: "training",
-      id: "Sesudah dosis pertama, kamu bisa menerima sampai 3 dosis lagi. Masing-masing menambah 1 ke semua stat, kata panduan pemain. Empat pemain melihat orang mati karenanya, dengan pesan \"their body rejected the extra dose\".",
-      en: "After your first dose you can take up to 3 more. Each one adds 1 to every stat, a player guide says. Four players have seen people die from it, with the message \"their body rejected the extra dose\".",
+      id: "Sesudah dosis pertama, kamu bisa menerima sampai 3 dosis lagi. Masing-masing menambah 1 ke semua stat, kata panduan pemain. Beberapa pemain melihat orang mati karenanya, dan satu di antaranya mengutip pesan \"their body rejected the extra dose\".",
+      en: "After your first dose you can take up to 3 more. Each one adds 1 to every stat, a player guide says. Several players have seen people die from it, and one of them quotes the message \"their body rejected the extra dose\".",
       butir: {
         id: ["Risikonya naik tiap dosis. Dosis tambahan ketiga paling berbahaya.", "Power-mu sudah bagus? Berhenti. Mati berarti mulai dari nol."],
         en: ["The risk goes up with every dose. The third extra one is the most dangerous.", "Already happy with your power? Stop. Dying means starting from zero."],
@@ -346,8 +346,8 @@ const serums = {
       id: "Hitungan kami dari angka resminya: 40% selamat dari RH-Null, lalu 50% dari V1, jadi 20% sampai ke undian power. Dengan Medical Specialist 32%. Dan di undian itu, Wings masih bersaing dengan power lain.",
       en: "Our sum from the official numbers: 40% survive RH-Null, then 50% survive V1, so 20% even reach the power roll. With a Medical Specialist it is 32%. And in that roll, Wings still competes with other powers." },
     { nama: "Stabilised V", kelas: "roles", pajang: [IK.geneticist],
-      id: "Dibuat Geneticist dengan mode Stabilise di Gene Sequencer. Power-nya pasti keluar dan tidak pernah membunuh. Soal stat, pemain tidak sepakat: lima bilang tidak ada tambahan, satu bilang hasilnya seperti V1.",
-      en: "Made by the Geneticist with the Stabilise mode of the Gene Sequencer. It always gives a power and never kills. Players disagree on stats: five say you get none, one says the result is like V1." },
+      id: "Dibuat Geneticist dengan mode Stabilise di Gene Sequencer. Power-nya pasti keluar dan tidak pernah membunuh. Soal stat, pemain tidak sepakat: lima bilang tidak ada tambahan, dua bilang cara kerjanya seperti V1.",
+      en: "Made by the Geneticist with the Stabilise mode of the Gene Sequencer. It always gives a power and never kills. Players disagree on stats: five say you get none, two say it works like V1." },
     { nama: "Cloned Serum", pajang: [IK.geneticist],
       id: "Salinan power yang sama persis dari satu supe. Ini satu-satunya cara memilih power-mu. Stat-nya tidak ikut, dan Nuke serta Rampager tidak bisa disalin.",
       en: "An exact copy of one supe's power. It is the only way to choose your power. Stats don't come along, and the Nuke and Rampager can't be copied." },
@@ -367,8 +367,8 @@ const serums = {
         en: ["Use it to redo a V1 with bad results.", "Where from? One player names the Head Scientist or the Serum Processor for scientists, but it isn't on the Head Scientist's price list. Try the Serum Processor first."],
       } },
     { nama: n("Urutan lengkap untuk power khusus", "The full order for a special power"),
-      id: "Lewati langkah yang tidak kamu perlukan. Untuk Rock Hard, Gravity, atau Nuke, langkah 3 saja cukup.",
-      en: "Skip the steps you don't need. For Rock Hard, Gravity or the Nuke, step 3 alone is enough.",
+      id: "Lewati langkah yang tidak kamu perlukan. Untuk Rock Hard atau Gravity, langkah 3 saja cukup. Untuk Nuke, lanjutkan dengan langkah 4 dan Radiation Chamber.",
+      en: "Skip the steps you don't need. For Rock Hard or Gravity, step 3 alone is enough. For the Nuke, go on with step 4 and the Radiation Chamber.",
       langkah: {
         id: ["Compound V sampai kamu punya power dasarnya: Size Manipulation untuk Rampager, Pyrokinesis untuk Overheat.", "RH-Null atau Decay Genome, hanya untuk Wings, Blood, atau Tendrils.", "V1 dari Medical Specialist.", "Baru latihan, sesudah semua suntikan selesai."],
         en: ["Compound V until you have the base power: Size Manipulation for the Rampager, Pyrokinesis for Overheat.", "RH-Null or Decay Genome, only for Wings, Blood or Tendrils.", "V1 from a Medical Specialist.", "Train last, when all the injections are done."],
@@ -409,8 +409,8 @@ const roles = {
         en: ["Authorize a prisoner and claim an injection room.", "Take a serum from the V Fridge, then hold E next to your subject.", "Test their Strength, Speed and Resistance.", "Classify them, then pick the next one. You can handle up to 3 at once."],
       } },
     { nama: "Geneticist", pajang: [IK.geneticist],
-      id: "22.500 credit, darah 100, paling banyak 2 per server. Satu-satunya staf yang bisa memberi power ke dirinya sendiri. Yang kamu dapat hanya power, tanpa tambahan stat.",
-      en: "22,500 credits, 100 health, at most 2 per server. The only staff class that can give powers to itself. You only get the power, without extra stats.",
+      id: "22.500 credit, darah 100, paling banyak 2 per server. Satu-satunya staf yang bisa memberi power ke dirinya sendiri. Cloned Serum hanya memberi power, tanpa tambahan stat. Untuk Stabilised V, pemain belum sepakat.",
+      en: "22,500 credits, 100 health, at most 2 per server. The only staff class that can give powers to itself. A Cloned Serum only gives the power, without extra stats. Players don't agree about Stabilised V.",
       langkah: {
         id: ["Buat subject-mu punya power dulu.", "Tekan R untuk mengganti mode Gene Sequencer. Di HP ada tombol di layar.", "Klik subject-mu, dan minta ia diam beberapa detik. Stabilise menghasilkan Stabilised V, dan Gene Cloner menghasilkan Cloned Serum dengan power yang sama.", "Pindah ke Self inject dan suntik dirimu. T memilih serum yang dipakai."],
         en: ["Give your subject a power first.", "Press R to switch the Gene Sequencer's mode. On a phone there is a button on the screen.", "Click your subject and have them stand still for a few seconds. Stabilise makes Stabilised V, and the Gene Cloner makes a Cloned Serum with the same power.", "Switch to Self inject and use it on yourself. T picks the serum."],
@@ -419,8 +419,8 @@ const roles = {
       id: "V biasa dan V1 tidak bisa disuntikkan ke dirimu. Nuke dan Rampager tidak bisa disalin.",
       en: "You can't inject yourself with normal V or V1. The Nuke and Rampager can't be copied.",
       butir: {
-        id: ["Kamu membawa sampai 6 vial, dan bisa mengambil 4 dosis Compound V serta 4 dosis V1 sebelum menunggu, kata pemain.", "Sejak Update 5 kamu bisa menyimpan 2 vial salinan di Serum Cabinet.", "Darahmu hanya 100, tanpa pengurangan damage. Jangan ikut bertarung sebelum punya power."],
-        en: ["You carry up to 6 vials, and can take 4 doses of Compound V and 4 of V1 before the cooldown, players say.", "Since Update 5 you can keep 2 cloned vials in the Serum Cabinet.", "You only have 100 health and no damage reduction. Stay out of fights until you have a power."],
+        id: ["Kamu membawa paling banyak 2 vial salinan. Sebelum Update 5, pemain menyebut batas 6 vial seluruhnya, serta 4 dosis Compound V dan 4 dosis V1 sebelum menunggu.", "Sejak Update 5 kamu bisa menyimpan 2 vial salinan di Serum Cabinet.", "Darahmu hanya 100, tanpa pengurangan damage. Jangan ikut bertarung sebelum punya power."],
+        en: ["You carry at most 2 cloned vials. Before Update 5, players named a limit of 6 vials in all, and 4 doses of Compound V and 4 of V1 before the cooldown.", "Since Update 5 you can keep 2 cloned vials in the Serum Cabinet.", "You only have 100 health and no damage reduction. Stay out of fights until you have a power."],
       } },
     { nama: "Medical Specialist",
       id: "15.000 credit, darah 150, damage masuk turun 10%, dan 10% lebih cepat. Paling banyak 3 per server. V1 yang kamu suntikkan selamat 80%, padahal biasanya 50%, jadi semua orang yang mengejar Nuke mencarimu.",
@@ -437,8 +437,8 @@ const roles = {
         en: ["Click a prisoner right next to you to lock a collar on.", "Z: shock every collared subject within 150 studs, 12 second cooldown. X: detonate their collars, 20 second cooldown.", "The third dart in a row puts a target to sleep. After waking they can't be put to sleep again for 20 seconds.", "Since Update 5 you can only collar prisoners you authorized, or ones who are armed or rogue."],
       } },
     { nama: "Security Officer", pajang: [IK.security, IK.m16, IK.glock, IK.taser, IK.borgol], kelas: "quests",
-      id: "Kamu mendapat credit untuk tiap rogue yang kamu kalahkan, dan lebih banyak saat alarm berbunyi. Guard tidak bisa punya power.",
-      en: "You earn credits for every rogue you take down, and more while an alert is active. Guards can't have powers.",
+      id: "Kamu mendapat credit untuk tiap rogue yang kamu kalahkan, yaitu prisoner yang melanggar aturan atau berkeliaran tanpa otorisasi, dan lebih banyak saat alarm berbunyi. Guard tidak bisa punya power.",
+      en: "You earn credits for every rogue you take down, meaning a prisoner who broke the rules or roams without authorization, and more while an alert is active. Guards can't have powers.",
       butir: {
         id: ["Pakai net atau taser, lalu borgol. Menembak target yang terjaring kurang berguna, karena damage-nya turun 70%.", "Sejak Update 5, tahanan yang sudah diborgol sama sekali tidak bisa dilukai staf, kecuali ia menyerang lebih dulu.", "Taser butuh 8 detik untuk diisi ulang, naik dari 3 detik. Jangan bergantung padanya untuk dua target.", "Isi ulang borgol di Security Department, Security Lockers, atau Armory."],
         en: ["Use a net or taser, then cuff them. Shooting a netted target does little, because they take 70% less damage.", "Since Update 5, staff can't hurt a cuffed prisoner at all, unless the prisoner attacks first.", "The taser takes 8 seconds to reload, up from 3. Don't rely on it for two targets.", "Restock handcuffs at the Security Department, Security Lockers or Armory."],
@@ -498,8 +498,8 @@ const roles = {
       },
       foto: [g("admin", "Seragam The Administrator", "The Administrator's uniform")] },
     { nama: n("Menjadi rekrutan Administrator", "Being recruited by the Administrator"),
-      id: "Administrator bisa merekrut 2 supe. Menerima tawarannya menyelesaikan quest Inside man, 200 credit. Rekrutan mendapat rebreather otomatis saat gas dilepas, dan ada rak seragam di ruang admin.",
-      en: "The Administrator can recruit 2 supes. Accepting the offer completes the Inside man quest, 200 credits. Recruits get a rebreather automatically when gas is released, and there is a clothing rack in the admin room.",
+      id: "Administrator bisa merekrut 2 supe. Menerima tawarannya menyelesaikan quest Inside man, 200 credit. Administrator bisa mengatur supaya rekrutan otomatis mendapat rebreather saat gas dilepas, dan ada rak seragam di ruang admin.",
+      en: "The Administrator can recruit 2 supes. Accepting the offer completes the Inside man quest, 200 credits. The Administrator can set recruits to get a rebreather automatically when gas is released, and there is a clothing rack in the admin room.",
       butir: {
         id: ["Terus menyerang staf atau merusak gate membuatmu menjadi traitor.", "Traitor boleh ditembak staf, dan tidak bisa direkrut lagi selama 10 menit."],
         en: ["Keep attacking staff or break a gate, and you become a traitor.", "Staff may shoot traitors, and nobody can recruit you for 10 minutes."],
@@ -546,8 +546,8 @@ const training = {
       id: "Latihan saja membawamu ke Strength 6, Speed 4, dan Resistance 6. Kalau angkamu berhenti di situ, itu bukan bug. Kamu butuh serum. Guard, scientist, dan Administrator tidak bisa melewatinya.",
       en: "Training alone takes you to 6 Strength, 4 Speed and 6 Resistance. If your numbers stop there, it isn't a bug. You need a serum. Guards, scientists and the Administrator can't go past it." },
     { nama: n("Staf pun sebaiknya latihan", "Staff should train too"), pajang: [IK.security, IK.graphite],
-      id: "Guard, termasuk Graphite, bisa mendapat 6/4/6 dari gym yang sama. Luangkan beberapa menit sesudah spawn. Stat ini hilang saat kamu mati.",
-      en: "Guards, Graphite included, can reach 6/4/6 in the same gym. Take a few minutes after you spawn. You lose these stats when you die." },
+      id: "Guard, termasuk Graphite, bisa mendapat 6/4/6 dari gym yang sama. Luangkan beberapa menit sesudah spawn. Apakah stat ini bertahan sesudah mati belum pasti: dua pemain bilang ya sejak Update 5, asal kamu tidak memakai V, sedangkan satu pemain mengeluh kehilangannya sebelum itu.",
+      en: "Guards, Graphite included, can reach 6/4/6 in the same gym. Take a few minutes after you spawn. Whether these stats survive death isn't certain: two players say yes since Update 5, as long as you didn't take V, while one player complained about losing them before that." },
     { nama: n("Dosis Compound V tambahan", "Extra Compound V doses"), kelas: "serums",
       id: "Sesudah dosis pertama, kamu bisa menerima sampai 3 dosis lagi. Masing-masing menambah 1 ke semua stat, tetapi peluang matinya naik tiap kali. Stat hasil latihanmu tidak lagi terhapus sejak 24 Desember.",
       en: "After your first dose you can take up to 3 more. Each one adds 1 to every stat, but the risk of dying goes up every time. Since 24 December they no longer wipe the stats you trained." },
@@ -573,23 +573,23 @@ const training = {
         en: ["The subject's power has to be revealed first.", "One subject can be reclassified up to 2 times.", "The Nuke and Rampager are always Omega.", "Since Update 5 Rock Hard and Blood are ranked properly. Before that they came out as the weakest class."],
       } },
     { nama: n("Klasifikasi: Delta sampai Omega", "Classification: Delta to Omega"),
-      id: "Arti tiap kelas dari wiki resminya, patokan stat dari panduan pemain. Delta dan Beta cukup pasti, sedangkan batas Alpha dan Omega masih berbeda-beda.",
-      en: "The meaning of each class is official, the stat guide comes from players. Delta and Beta are fairly certain, while players disagree on the limits for Alpha and Omega.",
+      id: "Arti tiap kelas dari wiki resminya, patokan stat dari panduan pemain. Patokan Delta dan Beta sama di semua panduan, walau satu pemain pernah gagal dengan Beta di angka 5. Batas Alpha dan Omega masih berbeda-beda.",
+      en: "The meaning of each class is official, the stat guide comes from players. The guides agree on Delta and Beta, although one player failed with Beta at a stat of 5. They disagree on the limits for Alpha and Omega.",
       butir: {
         id: ["Delta, ancaman paling kecil: semua stat di bawah 5.", "Beta, ancaman sedang: paling sedikit satu stat 5 atau lebih.", "Alpha, ancaman tinggi: satu stat 9 atau 10 ke atas.", "Omega, ancaman ekstrem: satu panduan menulis 15 ke atas, yang lain 25 atau hampir."],
         en: ["Delta, minimal threat: every stat is under 5.", "Beta, moderate threat: at least one stat is 5 or more.", "Alpha, high threat: one stat of 9 or 10 and up.", "Omega, extreme threat: one guide says 15 and up, another says 25 or close to it."],
       } },
     { nama: n("Kenapa klasifikasiku salah?", "Why was my classification wrong?"),
-      id: "Biasanya karena kamu hanya melihat stat. Power peringkat 1 sampai 6 menaikkan kelas, sedangkan Teleportation atau Barrier di peringkat 23 dan 24 tidak banyak membantu. Di angka perbatasan dengan power kuat, coba satu kelas di atasnya. Yang salah tetap membayar 38 credit, kata satu pemain.",
-      en: "Usually because you only looked at the stats. Powers ranked 1 to 6 push the class up, while Teleportation or Barrier at rank 23 and 24 add little. With borderline numbers and a strong power, try one class higher. A wrong one still pays 38 credits, one player says." },
+      id: "Biasanya karena kamu hanya melihat stat. Makin kuat peringkat power-nya, makin tinggi kelasnya: Rampager di peringkat 1 selalu Omega, sedangkan Barrier di peringkat 24 paling sedikit menaikkan. Di angka perbatasan dengan power kuat, coba satu kelas di atasnya. Yang salah tetap membayar 38 credit, kata satu pemain.",
+      en: "Usually because you only looked at the stats. The stronger the rank of the power, the higher the class: the Rampager at rank 1 is always Omega, while Barrier at rank 24 adds the least. With borderline numbers and a strong power, try one class higher. A wrong one still pays 38 credits, one player says." },
   ],
 };
 
 const quests = {
   judul: n("Semua quest dan hadiahnya", "Every quest and its reward"),
   ket: n(
-    "Semua 34 quest dengan tujuan dan bayarannya dari wiki resminya, sesudah Update 5 (1 Januari 2027). Tips dari catatan update dan pemain.",
-    "All 34 quests with their goals and pay from the official wiki, after Update 5 (1 January 2027). Tips come from the update notes and players.",
+    "Semua 34 quest per tim, dengan tujuan dan bayarannya dari wiki resminya, sesudah Update 5 (1 Januari 2027). Dua di antaranya sama untuk Scientist dan Security. Tips dari catatan update dan pemain.",
+    "All 34 quests by team, with their goals and pay from the official wiki, after Update 5 (1 January 2027). Two of them are the same for Scientists and Security. Tips come from the update notes and players.",
   ),
   baris: [
     { nama: n("Cara kerja quest", "How quests work"),
@@ -601,8 +601,8 @@ const quests = {
       },
       foto: [g("quest-cards", "Dua kartu quest Security", "Two Security quest cards")] },
     { nama: n("Quest dengan bayaran terbesar", "The best paid quests"),
-      id: "Kalau tujuanmu credit, ambil yang ini dan tukar sisanya.",
-      en: "If you are here for credits, take these and swap the rest.",
+      id: "Kalau tujuanmu credit, utamakan yang ini. Empat quest lain juga membayar 250: Proof of concept dan Containment untuk Scientist, serta Lockdown dan Containment escort untuk Security.",
+      en: "If you are here for credits, go for these first. Four more quests also pay 250: Proof of concept and Containment for Scientists, Lockdown and Containment escort for Security.",
       butir: {
         id: ["350: Thorough workup, Scientist.", "300: Data collection, Scientist. Priority transfer, Security.", "250 tanpa bertarung: Shift change, untuk Scientist dan Security. Cukup hidup 10 menit.", "250 untuk Prisoner: Lab rat dan Gate breaker."],
         en: ["350: Thorough workup, Scientist.", "300: Data collection, Scientist. Priority transfer, Security.", "250 without a fight: Shift change, for Scientists and Security. Just stay alive for 10 minutes.", "250 for Prisoners: Lab rat and Gate breaker."],
@@ -697,8 +697,8 @@ const kabur = {
   ),
   baris: [
     { nama: n("Tombol rahasia 1.000 credit", "The secret 1,000 credit button"), kelas: "map",
-      id: "Hadiah rahasia dari Update 5 adalah tombol merah, tidak ada kodenya. Sembilan pemain menemukannya di tempat yang sama: library di wing Prison, di pojok, di balik tanaman pot.",
-      en: "The secret gift from Update 5 is a red button, there is no code for it. Nine players found it in the same place: the library in the Prison wing, in the corner, behind the potted plant.",
+      id: "Developer mengumumkan sebuah \"secret code\" yang tersembunyi di dalam game. Yang ditemukan pemain adalah tombol merah, jadi kamu tidak perlu mengetik kode apa pun. Sembilan pemain menyebut library di wing Prison, dan screenshot menunjukkan tempat persisnya: di pojok, di balik tanaman pot.",
+      en: "The developer announced a \"secret code\" hidden in the game. What players found is a red button, so there is no code to type. Nine players name the library in the Prison wing, and screenshots show the exact spot: in the corner, behind the potted plant.",
       langkah: {
         id: ["Dari meja makan di Mess Hall, cari pintu kaca dengan rak buku di belakangnya.", "Masuk, lalu jalan ke pojok yang ada tanaman potnya.", "Lihat dinding di sebelah pot, dan tekan tombol merahnya.", "Pesan \"You found a secret button! +1000 Credits\" muncul."],
         en: ["From the tables in the Mess Hall, look for the glass door with bookshelves behind it.", "Go in and walk to the corner with the potted plant.", "Look at the wall next to the pot and press the red button.", "The message \"You found a secret button! +1000 Credits\" appears."],
@@ -708,8 +708,8 @@ const kabur = {
       id: "Bermain sebagai Scientist, kejar quest-nya, dan klasifikasi tanpa jeda. Lebih dari sembilan pemain sepakat soal ini.",
       en: "Play Scientist, chase the quests and keep classifying. More than nine players agree on this.",
       butir: {
-        id: ["Bawa 3 prisoner sekaligus. Tiap klasifikasi yang benar membayar 150.", "Pemain yang fokus menyebut sekitar 10.000 sampai 20.000 credit per jam tanpa bonus.", "Security membayar sedikit, kata satu pemain. Prisoner paling lambat, kecuali kamu hanya mengambil quest mudah.", "Quest yang tidak cocok bisa ditukar dengan RE-DEAL."],
-        en: ["Work with 3 prisoners at once. Each correct classification pays 150.", "Focused players report about 10,000 to 20,000 credits an hour without a boost.", "Security pays little, one player says. Prisoner is the slowest, unless you only take the easy quests.", "Use RE-DEAL to swap a quest that doesn't suit you."],
+        id: ["Bawa 3 prisoner sekaligus. Tiap klasifikasi yang benar membayar 150.", "Pemain yang fokus menyebut sekitar 10.000 sampai 20.000 credit per jam, tanpa menulis apakah mereka memakai bonus 2x.", "Tentang Security pemain tidak sepakat: satu bilang bayarannya kecil, beberapa lainnya menyebutnya cara yang cepat atau mudah. Prisoner paling lambat, kecuali kamu hanya mengambil quest mudah.", "Quest yang tidak cocok bisa ditukar dengan RE-DEAL."],
+        en: ["Work with 3 prisoners at once. Each correct classification pays 150.", "Focused players report about 10,000 to 20,000 credits an hour, without saying whether they had a 2x boost.", "Players disagree about Security: one says it pays little, several others call it a fast or easy way. Prisoner is the slowest, unless you only take the easy quests.", "Use RE-DEAL to swap a quest that doesn't suit you."],
       } },
     { nama: n("Bonus yang sering terlewat", "Bonuses people miss"), kelas: "quests",
       id: "Semuanya sekali klik atau sambil jalan.",
@@ -764,15 +764,15 @@ const kabur = {
       en: "Getting out completes the Escape the holding cells quest, 100 credits. Teleportation can't drag your friend out, so bring a Thermite Charge or a power that breaks gates.",
       foto: [g("holding", "Holding Cells, dengan Gym dan Yard di belakangnya", "The Holding Cells, with the Gym and Yard behind them")] },
     { nama: n("Lima cara membuka gate", "Five ways through a gate"), kelas: "abilities",
-      id: "Semuanya membuatmu armed, jadi jangan lakukan kalau kamu masih butuh scientist.",
-      en: "All of them make you armed, so don't do this while you still need a scientist.",
+      id: "Semuanya membuatmu armed: guard selalu boleh memborgolmu, dan scientist tidak bisa mengotorisasimu sampai kamu mati, menyerah, atau dikurung. Jadi jangan lakukan kalau kamu masih butuh scientist.",
+      en: "All of them make you armed: guards may always cuff you, and scientists can't authorize you until you die, surrender or get locked up. So don't do this while you still need a scientist.",
       butir: {
         id: ["Thermite Charge, 100 credit: paling cepat, dan menyelesaikan Lights out.", "Tinju dengan Strength tinggi: menyelesaikan Gate breaker, 250 credit.", "Rampager: stomp atau shoulder bash.", "Rock Hard: satu Eruption penuh melelehkan lubang.", "Magnetism: X, lalu tekan cepat sampai robek."],
         en: ["Thermite Charge, 100 credits: the quickest, and it completes Lights out.", "Punching with high Strength: completes Gate breaker, 250 credits.", "Rampager: stomp or shoulder bash.", "Rock Hard: one full Eruption melts a hole.", "Magnetism: X, then press fast until it tears."],
       } },
     { nama: n("Lepas dari borgol", "Breaking out of handcuffs"), pajang: [IK.borgol],
-      id: "Tekan Space berulang, atau A di controller. Guard mendapat peringatan di tengah jalan.",
-      en: "Spam Space, or A on a controller. The guard gets a warning halfway.",
+      id: "Dengan Strength 10 atau lebih, tekan Space berulang, atau A di controller. Di bawah itu kamu harus menunggu sekitar 45 detik, tulis dua panduan pemain dari sebelum 27 Desember. Guard mendapat peringatan di tengah jalan.",
+      en: "With 10 Strength or more, spam Space, or A on a controller. Below that you have to wait about 45 seconds, say two player guides from before 27 December. The guard gets a warning halfway.",
       butir: {
         id: ["Strength 10: sekitar 10 detik. Strength 15: sekitar 6 detik.", "Dua kali lebih lama selama guard memegangmu.", "Sesudah lepas, kamu tidak bisa diborgol lagi selama 10 detik.", "Selama diborgol, staf tidak bisa melukaimu sejak Update 5. Itu berakhir kalau kamu menyerang.", "Teman dengan Bolt Cutters, 100 credit, bisa memotong borgolmu."],
         en: ["10 Strength: about 10 seconds. 15 Strength: about 6 seconds.", "Twice as long while a guard is holding you.", "After breaking free you can't be cuffed again for 10 seconds.", "While you are cuffed, staff can't hurt you since Update 5. That ends if you attack someone.", "A friend with Bolt Cutters, 100 credits, can cut you free."],
@@ -875,13 +875,13 @@ const gear = {
       id: "Semua scientist mulai dengan Drone Remote. Upgrade-nya dibayar credit dan tersimpan selamanya, sedangkan senjata dan skin drone memakai Research Points (RP).",
       en: "Every scientist starts with a Drone Remote. Upgrades cost credits and are saved forever, while drone weapons and skins use Research Points (RP).",
       butir: {
-        id: ["Level 1 untuk Range, Damage, atau Accuracy: 600 credit masing-masing. Level 2: 2.000.", "Range: 32, 38, lalu 44 studs. Damage: 7, 8, lalu 9,5. Peluang kena: 55%, 63%, lalu 70%.", "Senjata: es, Tesla, stun, laser, dan flamethrower, di Menu > Customize > Drones. Tesla seharga 300 RP, tulis satu pemain.", "Es dan Tesla paling sering disarankan pemain."],
-        en: ["Level 1 for Range, Damage or Accuracy: 600 credits each. Level 2: 2,000.", "Range: 32, 38, then 44 studs. Damage: 7, 8, then 9.5. Hit chance: 55%, 63%, then 70%.", "Weapons: ice, Tesla, stun, laser and a flamethrower, in Menu > Customize > Drones. Tesla costs 300 RP, one player writes.", "Players recommend ice and Tesla most often."],
+        id: ["Range, Damage, dan Accuracy punya 5 level. Level 1: 600 credit masing-masing. Level 2: 2.000. Harga level berikutnya belum kami lihat.", "Range: 32, 38, lalu 44 studs. Damage: 7, 8, lalu 9,5. Peluang kena: 55%, 63%, lalu 70%.", "Senjata: es, Tesla, stun, laser, dan flamethrower, di Menu > Customize > Drones. Tesla seharga 300 RP, tulis satu pemain.", "Es dan Tesla paling sering disarankan pemain."],
+        en: ["Range, Damage and Accuracy have 5 levels. Level 1: 600 credits each. Level 2: 2,000. We haven't seen the later prices.", "Range: 32, 38, then 44 studs. Damage: 7, 8, then 9.5. Hit chance: 55%, 63%, then 70%.", "Weapons: ice, Tesla, stun, laser and a flamethrower, in Menu > Customize > Drones. Tesla costs 300 RP, one player writes.", "Players recommend ice and Tesla most often."],
       },
       foto: [g("drone-upgrades", "Upgrade drone di toko Head Scientist", "Drone upgrades in the Head Scientist's shop")] },
     { nama: n("Granat dan barang lempar", "Grenades and throwables"),
-      id: "Kamu bisa membawa 5 barang lempar sekaligus, dan semuanya hilang saat kamu mati. Jadi jangan menimbun: pakai sebelum bertarung sampai habis.",
-      en: "You can carry 5 throwables at a time, and you lose them all when you die. So don't hoard them: use them up before a big fight.",
+      id: "Kamu bisa membawa 5 barang lempar sekaligus, dan semuanya hilang saat kamu mati. Jadi jangan menimbun: pakai saat bertarung, sebelum kamu mati.",
+      en: "You can carry 5 throwables at a time, and you lose them all when you die. So don't hoard them: use them during the fight, before you die.",
       butir: {
         id: ["Cryo Grenade, 50: lawan terbaik untuk Warp Speed. Ia menjadi ranjau, dan semua yang kena tidak bisa warp atau terbang selama 10 detik.", "Smoke Bomb, 100: menutup pandangan selama 8 detik, kecuali dari thermal.", "Molotov, 100: api juga menghentikan Regeneration."],
         en: ["Cryo Grenade, 50: the best counter to Warp Speed. It arms as a mine, and everyone it catches can't warp or fly for 10 seconds.", "Smoke Bomb, 100: blocks vision for 8 seconds, except for thermal goggles.", "Molotov, 100: fire also stops Regeneration."],
@@ -905,8 +905,8 @@ const gear = {
       id: "Ini menentukan apa yang layak dibeli mahal.",
       en: "This decides what is worth paying a lot for.",
       butir: {
-        id: ["Tetap: class, gadget staf, senjata permanen, goggles, upgrade, skin, dan isi stash.", "Hilang: power dan stat, barang lempar, senjata berat kecuali untuk Nu-7, dan Glock dari Head Scientist.", "Stash biasa berisi 6 barang."],
-        en: ["You keep: classes, staff gadgets, permanent guns, goggles, upgrades, skins and your stash.", "You lose: powers and stats, throwables, heavy weapons unless you are Nu-7, and the Head Scientist's Glock.", "A normal stash holds 6 items."],
+        id: ["Tetap: class, gadget staf, senjata permanen, goggles, upgrade, skin, dan isi stash.", "Hilang: power dan stat dari serum, barang lempar, senjata berat kecuali untuk Nu-7, dan Glock dari Head Scientist.", "Stash biasa berisi 6 barang."],
+        en: ["You keep: classes, staff gadgets, permanent guns, goggles, upgrades, skins and your stash.", "You lose: powers and stats from serums, throwables, heavy weapons unless you are Nu-7, and the Head Scientist's Glock.", "A normal stash holds 6 items."],
       } },
   ],
 };
@@ -991,7 +991,7 @@ export const topik = [
     fakta: [[n("Wings, Blood", "Wings, Blood"), n("RH-Null, lalu V1", "RH-Null, then V1")], [n("Tendrils", "Tendrils"), n("Decay Genome, lalu V1", "Decay Genome, then V1")], [n("Rampager", "Rampager"), n("Size Manipulation, lalu V1", "Size Manipulation, then V1")]],
   }),
   halaman("abilities", "All Abilities", abilities, {
-    judul: n("Daftar Semua Ability The Woods", "The Woods: All 26 Abilities"), topik: n("Tombol dan Kelemahan", "Controls & Counters"),
+    judul: n("Daftar Semua Ability The Woods", "All 26 Abilities in The Woods"), topik: n("Tombol dan Kelemahan", "Controls & Counters"),
     kartu: n("Tombol, angka, dan peringkat 26 ability", "Controls, numbers and ranks of 26 abilities"),
     ringkas: n("Tombol, damage, jeda, dan kelemahan semua 26 ability, dari Rampager sampai Barrier dan Magnetism.", "Controls, damage, cooldowns and counters for all 26 abilities, from Rampager to Barrier and Magnetism."),
     utama: { posisi: 50, id: "Kubah Barrier", en: "The Barrier dome" },
@@ -1047,7 +1047,7 @@ export const topik = [
     fakta: [[n("Gun Skin Crate", "Gun Skin Crate"), n("3.000 credit", "3,000 credits")], [n("Senjata berat", "Heavy weapon"), n("3.000, satu nyawa", "3,000, one life")], [n("Upgrade penuh", "Full upgrade"), n("7.750 per senjata", "7,750 per gun")]],
   }),
   halaman("map", "Map", map, {
-    judul: n("Peta The Woods: Semua Wing dan Ruangan", "The Woods Map: Every Wing and Room"), topik: n("Letak Barang Penting", "Where to Find Things"),
+    judul: n("Peta The Woods dengan Semua Ruangan", "The Woods Map with Every Room"), topik: n("Letak Barang Penting", "Where to Find Things"),
     kartu: n("Enam wing, ruangannya, dan letak barang", "Six wings, their rooms and where things are"),
     ringkas: n("Enam wing dengan semua ruangannya, dan letak Job Board, V Fridge, Serum Cabinet, serta tombol rahasia.", "All six wings with their rooms, and where to find the Job Board, V Fridge, Serum Cabinet and secret button."),
     utama: { posisi: 50, id: "Injection Hall", en: "The Injection Hall" },
