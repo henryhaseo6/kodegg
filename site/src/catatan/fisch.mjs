@@ -29,7 +29,7 @@ export default {
   },
   gambarMilik: "Fisching",
   gambarAsal: t("dari event dan galeri resminya di Roblox", "comes from its official Roblox events and gallery"),
-  diperbarui: "2026-12-28T14:00:00Z",
+  diperbarui: "2027-01-02T04:50:00Z",
   revisi: [
     { waktu: "2026-12-28T14:00:00Z", di: ["panduan"],
       id: "Bagian Fischmas 3 disesuaikan: Santa's Wish dan Santa's Stocking sudah lewat, dan Halibut Harpoon ditandai tidak bisa didapat lagi. Rod penahan dingin dari update 26 Desember ditambahkan, dan nomor versi balancing 24 Desember dibetulkan.",
@@ -212,8 +212,8 @@ export default {
   lain: [
     {
       soal: "kode",
-      id: ["Apa kode Miku's Melody di Fisch?", "Pada 24 Desember 2026 developer menulis bahwa kode Miku's Melody hanya diumumkan di dalam game. Ejaan yang beredar adalah SuperSecretMikuCode249, tapi developer belum menuliskannya di Discord, jadi kami belum menandainya sebagai kode resmi."],
-      en: ["What is the Miku's Melody code in Fisch?", "On 24 December 2026 the developers wrote that the Miku's Melody code would only be announced in-game. The spelling going around is SuperSecretMikuCode249, but the developers have not posted it on Discord, so we don't list it as an official code yet."],
+      id: ["Apa kode Miku's Melody di Fisch?", "Kodenya SuperSecretMikuCode249, tapi sudah tidak bisa dipakai. Wiki resmi Fisch mencatatnya habis pada 25 Desember 2026 pukul 17.00 UTC, dengan syarat level 25. Sehari sebelumnya developer menulis di Discord bahwa kode ini hanya diumumkan di dalam game."],
+      en: ["What is the Miku's Melody code in Fisch?", "The code was SuperSecretMikuCode249, but it no longer works. The official Fisch wiki lists it as expired on 25 December 2026 at 17:00 UTC, with a level 25 requirement. The day before, the developers wrote on Discord that they would only announce it in-game."],
     },
     {
       soal: "kode",
