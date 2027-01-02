@@ -1663,7 +1663,7 @@
   "roblox:voxel-wars": {
    "nama": "Voxel Wars",
    "slug": "voxel-wars",
-   "pemain": 40297,
+   "pemain": 40185,
    "jenis": "baru",
    "sejak": "2027-01-02T03:37:22.063Z",
    "kode": [
@@ -1784,7 +1784,7 @@
   "roblox:trench-decay": {
    "nama": "Trench Decay",
    "slug": "trench-decay",
-   "pemain": 1035,
+   "pemain": 1039,
    "jenis": "baru",
    "sejak": "2027-01-02T03:37:22.063Z",
    "kode": [
@@ -1913,6 +1913,33 @@
      "sejak": "2027-01-02T00:00:44.267Z",
      "resmi": true,
      "date": "2027-01-02T00:00:44.267Z"
+    }
+   ]
+  },
+  "roblox:divine-fruits": {
+   "nama": "Divine Fruits",
+   "slug": "divine-fruits",
+   "pemain": 8788,
+   "jenis": "susulan",
+   "sejak": "2027-01-02T04:07:17.209Z",
+   "kode": [
+    {
+     "code": "MAGNET",
+     "reward": "Dual Dark Blade Sword",
+     "resmi": true,
+     "s": "d3d6b3e04f",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "Dual Dark Blade Sword",
+      "resmi": [
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "Welcome to Divine Fruits!\n\nCurrent level cap: 3000\n\nCurrent fruits in the game:\nRocket, Kilo, Portal, Door, Creation, Lightning, T-Rex, Dough, Gas, Spirit, Soul, Yeti, Tiger, Fiend, Kitsune, Emypren, Magnet, Dragon\n\nCurrent Swords in the game:\nCursed Dual Katana, Shark Anchor, Dual Shark Anchor, Triple Shark Anchor, Dark Blade, Dual Dark Blade, Triple Dark Blade, Dragon Heart, Spikey Trident, True Triple Katana\n\nCurrent Fighting Styles in the game:\nDivine Art, C…"
+       }
+      ]
+     }
     }
    ]
   }

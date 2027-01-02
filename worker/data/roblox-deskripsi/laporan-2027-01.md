@@ -649,3 +649,15 @@ Versi 2027-01-02 03:01 UTC · berubah +0/−1 baris
 Kode: tidak ada
 Catatan AI: 'NEXT CODE AT 350K LIKES' adalah target like, bukan kode, sehingga tidak diambil.
 
+## 2027-01-02 04:06 UTC — API (claude-haiku-5-5)
+Dibaca 1 deskripsi · 1 kode · 1 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **MAGNET** · Divine Fruits — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+
+### Divine Fruits · 8788 pemain · [deskripsi](https://www.roblox.com/games/135658482799046/)
+Versi 2027-01-02 04:01 UTC · game baru dipantau / potret pertama
+Kode:
+- BARU · **MAGNET** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+Catatan AI: MAGNET diambil dari FAQ yang menyebutnya sebagai free code. Kata yang sama juga muncul sebagai nama buah di daftar, tetapi konteks FAQ menandainya sebagai kode. Hadiah tidak disebut.
+
