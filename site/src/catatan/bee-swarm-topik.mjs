@@ -19,7 +19,7 @@ export const topik = [
     kartu: n("Urutan quest, letak Gift Box, dan belanja katalog", "Quest order, Gift Box locations and catalog picks"),
     ringkas: n("Panduan Beesmas 2026: syarat semua quest, letak Gift Box, Present, katalog Bee Bear, Snowbear, dan Samovar.", "Beesmas 2026 guide: every quest, Gift Box locations, Presents, Bee Bear's Catalog, Snowbear and the Samovar."),
     utama: { posisi: 50, id: "Gambar resmi Beesmas 2026", en: "The official Beesmas 2026 art" },
-    fakta: [[n("Mulai", "Started"), n("25 Desember 2026", "25 December 2026")], [n("Aura x2", "x2 aura"), n("2 dan 3 Januari 2027", "2 and 3 January 2027")], [n("Mythic Egg gratis", "Free Mythic Egg"), n("Gift Box untuk 12 quest", "Gift Box for 12 quests")]],
+    fakta: [[n("Mulai", "Started"), n("25 Desember 2026", "25 December 2026")], [n("Honeyday x2", "x2 Honeyday"), n("Sampai 4 Januari 2027", "Until 4 January 2027")], [n("Mythic Egg gratis", "Free Mythic Egg"), n("Gift Box untuk 12 quest", "Gift Box for 12 quests")]],
   }),
   halaman("hive-combos", "Hive Combos", combos, {
     judul: n("Hive Combo di Bee Swarm Simulator", "Bee Swarm Simulator Hive Combos"),

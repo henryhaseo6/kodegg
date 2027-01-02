@@ -22,9 +22,10 @@ export const beesmas = {
       ],
       foto: [g("gift-box", "Flamingo Gift Box bergaris di area awal", "The striped Flamingo Gift Box in the starting area")],
     }),
-    b("Honeyday x2 sampai 4 Januari", "x2 Honeyday until 4 January", "Honeyday x2 sudah aktif sejak 2 Januari: Pollen dan Convert Rate x2 untuk semua orang di waktu yang sama. Kamu tidak bisa menyimpannya untuk nanti. Onett menulis event ini berlangsung sampai Minggu tengah malam waktu CST, yang jatuh pada 4 Januari.", "x2 Honeyday has been live since 2 January: x2 Pollen and Convert Rate for everyone at the same time. You can't save it for later. Onett wrote that it lasts until midnight on Sunday, CST, which falls on 4 January.", {
+    b("Honeyday x2 sampai 4 Januari", "x2 Honeyday until 4 January", "Honeyday x2 sudah aktif sejak 2 Januari: Pollen dan Convert Rate x2 untuk semua orang di waktu yang sama. Onett menulis event ini berlangsung sampai Minggu tengah malam waktu CST, yang jatuh pada 4 Januari.", "x2 Honeyday has been live since 2 January: x2 Pollen and Convert Rate for everyone at the same time. Onett wrote that it lasts until midnight on Sunday, CST, which falls on 4 January.", {
       butir: [
         ["Kerjakan sekarang quest yang meminta pollen dalam jumlah besar, misalnya milik Bucko Bee, Riley Bee, dan Dapper Bear.", "Work now on the quests that want a lot of pollen, such as Bucko Bee's, Riley Bee's and Dapper Bear's."],
+        ["Aura-nya tidak bergantung pada kapan kamu klaim hive, jadi tidak bisa disimpan untuk nanti.", "The aura doesn't depend on when you claim your hive, so you can't save it for later."],
       ],
     }),
     b("Quest yang mudah", "The easy quests", "Kerjakan tiga ini di hari pertama. Syaratnya ringan, bahkan untuk hive kecil.", "Do these three on your first day. The requirements are light, even for a small hive.", {

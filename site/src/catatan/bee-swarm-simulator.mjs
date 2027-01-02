@@ -6,7 +6,7 @@
 // Tahun lalu: Beesmas 25 Des 2025 sampai 8 Jun 2026. Akhir Beesmas 2026 belum diumumkan di #game-news; hitung mundur di dalam game
 // pada 1 Jan 2027 17:38:52 UTC menunjukkan 58:12:21:08 = 1 Mar 2027 06.00 UTC (Honeyday Blessing 2:12:21:07 = 4 Jan 06.00 UTC). Onett biasa memperpanjangnya.
 // Lima kode dicoba pemilik situs di dalam game 1 Jan 2027: worker/data/uji-lapangan.json.
-// Honeyday x2 (aura x2) aktif sejak 2 Jan 2027, sampai 4 Jan 06.00 UTC ("Midnight on Sunday, CST"): sesudah itu ubah bagian "Yang sedang berlangsung" dan baris Honeyday di halaman Beesmas.
+// Honeyday x2 (aura x2) aktif sejak 2 Jan 2027, sampai 4 Jan 06.00 UTC ("Midnight on Sunday, CST"): sesudah itu ubah bagian "Yang sedang berlangsung" baris Honeyday di halaman Beesmas, dan fakta ringkasnya di bee-swarm-topik.mjs.
 import { g, n } from "./bee-swarm-alat.mjs";
 import { topik } from "./bee-swarm-topik.mjs";
 const t = n;
@@ -30,7 +30,7 @@ export default {
   diperbarui: "2027-01-02T10:22:00Z",
   revisi: [
     { waktu: "2027-01-02T10:22:00Z", di: ["panduan"], id: "Dibetulkan: Bee Bear sekarang punya quest 1 sampai 10 di server versi 631 ke atas, bukan 3 lagi.", en: "Corrected: Bee Bear now has quests 1 to 10 on servers version 631 and up, no longer just 3." },
-    { waktu: "2027-01-02T10:22:00Z", di: ["beesmas"], id: "Dibetulkan: quest Bee Bear sudah sampai nomor 10. Ditambah: Honeyday x2 sedang aktif, dan Onett memberi Present saat kamu klaim hive.", en: "Corrected: Bee Bear's quests now go up to number 10. Added: x2 Honeyday is active, and Onett gives you a Present when you claim your hive." },
+    { waktu: "2027-01-02T10:22:00Z", di: ["beesmas"], id: "Dibetulkan: quest Bee Bear sudah sampai nomor 10. Ditambah: Honeyday x2 sedang aktif, dan NPC Onett memberi Present saat kamu klaim hive.", en: "Corrected: Bee Bear's quests now go up to number 10. Added: x2 Honeyday is active, and the Onett NPC gives you a Present when you claim your hive." },
     { waktu: "2027-01-01T17:56:00Z", di: ["panduan"], id: "Kode tersembunyi dicoba langsung di dalam game: Connoisseur dan Wax masih jalan, fourtunate sudah habis.", en: "Hidden codes tried in the game: Connoisseur and Wax still work, fourtunate has expired." },
     { waktu: "2027-01-01T17:56:00Z", di: ["beesmas"], id: "Akhir Beesmas menurut hitung mundur di dalam game: 1 Maret 2027.", en: "End of Beesmas according to the in-game timer: 1 March 2027." },
   ],
@@ -206,8 +206,8 @@ export default {
   },
   update: [
     { waktu: "2027-01-02T07:39:11Z", kode: [], url: `${NEWS}/1588823960571617281`,
-      id: ["Honeyday x2 aktif", "Honeyday x2 yang dijanjikan Onett sudah berjalan untuk semua pemain, sampai Minggu tengah malam waktu CST."],
-      en: ["x2 Honeyday is live", "The x2 Honeyday that Onett promised is running for all players, until midnight on Sunday, CST."] },
+      id: ["Honeyday x2 aktif", "Honeyday x2 yang dijanjikan Onett sudah berjalan untuk semua pemain, sampai Minggu tengah malam waktu CST. Di WIB itu sudah 4 Januari."],
+      en: ["x2 Honeyday is live", "The x2 Honeyday that Onett promised is running for all players, until midnight on Sunday, CST. In UTC that is already 4 January."] },
     { waktu: "2027-01-02T06:42:48Z", kode: [], url: `${NEWS}/1588809774806466561`,
       id: ["Present dari Onett saat klaim hive", "Di server versi 632 ke atas, NPC Onett memberimu Present dan beberapa hal lain saat kamu klaim hive."],
       en: ["A Present from Onett when you claim your hive", "On servers version 632 and up, the Onett NPC gives you a Present and some other things when you claim your hive."] },
