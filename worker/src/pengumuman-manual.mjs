@@ -914,6 +914,14 @@ export const PENGUMUMAN_MANUAL = [
     teks: "Here is the code: THEFIRSTWAR (400 Playtest slots)\n\nYou will simply need to navigate to the three dashed menu button and click on War Table. From there, you can play as you wish!",
     kode: [{ code: "THEFIRSTWAR", batas: 400 }],
   },
+  // Trench Decay — "You have 3 days to claim" di #update-log 2 Jan 2027 itu untuk Victor Titles, tapi bot menempelkannya ke dua kode ini
+  // sebagai tanggal berakhir → permanen (= tanpa tanggal; developernya tak menulis batas). Jamnya sama dengan salinan pesan ini di feed.
+  {
+    game: "trench-decay", platform: "roblox", waktu: "2027-01-02T16:20:58.134Z", server: "TRENCH: DECAY #📝・update-log", dariTeks: true,
+    url: "https://discord.com/channels/1435354354533273663/1522788650843373638/1588954866439684146",
+    teks: "MENUS & CODES\n- NEWYEARDAY now works as well as NEWYEARSDAY",
+    kode: [{ code: "NEWYEARDAY", permanen: true }, { code: "NEWYEARSDAY", reward: "The Midnight Watch", permanen: true }],
+  },
   // Zenless Zone Zero — kode siaran Versi 3.5. Kodenya HANYA di gambar, di bawah "REDEMPTION CODE | VALID UNTIL
   // JANUARY 1 23:59:59 (UTC+8)"; terbaca OCR (issue 201) dan sama dengan lima situs pencatat. Hadiahnya tak disebut.
   // Jamnya jam salinan pesan ini di feed (terbit aslinya 12.33.17 UTC).
