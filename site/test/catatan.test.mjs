@@ -1584,10 +1584,10 @@ test("The Woods: kode di update ada di daftar resmi, lima halaman topik, tiap ga
   const { pesanManual } = await import("../../worker/src/pengumuman-manual.mjs");
   const { kodeDiscord } = await import("../../worker/src/sources/discord-resmi.mjs");
   const id = "the-woods", c = catatanGame(id), manual = pesanManual().filter((p) => p.game === id), resmi = manual.flatMap((p) => p.kode.map((k) => k.code));
-  assert.equal(resmi.length, 11);
+  assert.equal(resmi.length, 15);
   for (const k of c.update.flatMap((u) => u.kode)) assert.ok(resmi.includes(k), k);
   for (const e of c.ejaan) assert.ok(resmi.includes(e.kode), e.kode);
-  const aktif = kodeDiscord({ pesan: [] }, { platform: "roblox", now: Date.parse("2026-12-28T11:00:00Z"), manual }).aktif.get(id).map((k) => k.code);
+  const aktif = kodeDiscord({ pesan: [] }, { platform: "roblox", now: Date.parse("2026-12-28T11:00:00Z"), manual: manual.filter((p) => p.waktu < "2026-12-28") }).aktif.get(id).map((k) => k.code);
   assert.deepEqual([...aktif].sort(), ["2K6K", "3k", "TELEKINESIS", "XMAS"]);
   const { gambarTopik } = await import("../src/catatan/woods-topik.mjs"), sharp = (await import("sharp")).default;
   assert.deepEqual(c.angka.filter((a) => a.soal === "kelas").map((a) => a.kelas.slug), ["powers", "nuke", "roles", "training", "credits-escape"]);
