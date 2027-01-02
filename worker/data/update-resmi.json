@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-02T17:58:53.400Z",
+ "updatedAt": "2027-01-02T18:12:21.731Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -6045,6 +6045,38 @@
   ],
   "escape-huss-valley": [
    {
+    "id": "1588982769466351830",
+    "waktu": "2027-01-02T18:07:48.666Z",
+    "url": "https://discord.com/channels/1551684901907210300/1551691084508307609/1588982159417417864",
+    "jenis": "update",
+    "sampai": "2027-01-09",
+    "judul": {
+     "id": "Anime vs. Superheroes: pekan terakhir",
+     "en": "Anime vs. Superheroes: final week"
+    },
+    "isi": {
+     "id": "Dua bundle baru, Explosive Bundle dan Bat Bundle, tersedia sampai 9 Januari, dengan 2x Luck di spin wheel sepanjang akhir pekan. Map baru dari Wizardry Update menyusul pada 9 Januari.",
+     "en": "Two new bundles, the Explosive Bundle and the Bat Bundle, are available until 9 January, with 2x Luck on spin wheels all weekend. The Wizardry Update brings a new map on 9 January."
+    },
+    "rincian": {
+     "id": [
+      "Boost: 2x Luck di spin wheel sepanjang akhir pekan",
+      "Explosive Bundle: Blast Knuckles (Legendary), cutscene hero dan crossing eksklusif, dan 500 gems. Sampai 9 Januari",
+      "Bat Bundle: Batarang (Mythical) dengan capenya, cutscene hero, crossing, dan caught eksklusif, dan 500 gems. Sampai 9 Januari",
+      "MOST POPULAR dan Advent Calendar: MOST POPULAR diperpanjang sampai 5 Januari pukul 12 PM PST di lobby stand. Advent Calendar juga diperpanjang",
+      "Wizardry Update: map baru pada 9 Januari"
+     ],
+     "en": [
+      "Boost: 2x Luck on spin wheels all weekend",
+      "Explosive Bundle: Blast Knuckles (Legendary), exclusive hero and crossing cutscenes, and 500 gems. Until 9 January",
+      "Bat Bundle: Batarang (Mythical) and its cape, exclusive hero, crossing and caught cutscenes, and 500 gems. Until 9 January",
+      "MOST POPULAR and Advent Calendar: MOST POPULAR is extended until 5 January, 12 PM PST, at the lobby stand. The Advent Calendar is extended too",
+      "Wizardry Update: a new map on 9 January"
+     ]
+    },
+    "besar": true
+   },
+   {
     "id": "1587562870072148079",
     "waktu": "2026-12-29T20:07:04.846Z",
     "url": "https://discord.com/channels/1551684901907210300/1551691084508307609/1587562623149412615",
@@ -8205,6 +8237,20 @@
    }
   ],
   "half-punch": [
+   {
+    "id": "1588981174921854988",
+    "waktu": "2027-01-02T17:58:30.178Z",
+    "url": "https://discord.com/channels/1579919080624754788/1579948113358098512/1588979816948826364",
+    "jenis": "update",
+    "judul": {
+     "id": "No-gear mode: game OG dengan map, aura, dan emote baru",
+     "en": "No-gear mode: the OG game with new maps, aura, and emotes"
+    },
+    "isi": {
+     "id": "No-gear mode menyajikan game OG dengan tambahan map, aura, dan emote baru saja. OG respawn juga akan segera hadir di mode ini.",
+     "en": "No-gear mode offers the OG game with just new maps, aura, and emotes added. OG respawn is also coming to the mode soon."
+    }
+   },
    {
     "id": "1588965671650459779",
     "waktu": "2027-01-02T17:01:22.311Z",
@@ -18491,6 +18537,41 @@
   ],
   "toilet-tower-defense": [
    {
+    "id": "1588982703192277185",
+    "waktu": "2027-01-02T18:07:28.529Z",
+    "url": "https://discord.com/channels/1130182472924147854/1130183204666626128/1588982074956579044",
+    "jenis": "update",
+    "judul": {
+     "id": "Raids V2 Update",
+     "en": "Raids V2 Update"
+    },
+    "isi": {
+     "id": "Raids dirombak: kecepatan 1.5x dan 2x kini ada di raid, hadiah sedikit di-buff, dan Sinister Titan Cameraman (Exclusive) hadir.",
+     "en": "Raids were revamped: 1.5x and 2x speed are now in raids, rewards were slightly buffed, and Sinister Titan Cameraman (Exclusive) is added."
+    },
+    "rincian": {
+     "id": [
+      "Easy Raid: 500 Coins, 50 Gems, 3 Toilet Shards, 5 Evo Shards, 15 Raid Tickets, dan 25% peluang Raid Crate",
+      "Hard Raid: 1.000 Coins, 100 Gems, 5 Toilet Shards, 15 Evo Shards, 30 Raid Tickets, dan Raid Crate yang pasti didapat",
+      "Menu: Raids Shop dan Evolve menu baru",
+      "Sinister Titan Cameraman: Exclusive, 160.000 DPS di level maksimal, setiap hit ke-5 memberi AoE 360°, dan 20% Crit Chance",
+      "PVP Shop: timer ditambahkan ke Gladiator crate dan Golden Gladiator crate",
+      "Layar akhir match: kartu individual diganti kotak agar semua hadiah lebih mudah dilihat",
+      "Perbaikan: exist count banyak unit langka diperbaiki, unit duplikat yang ditukar ke clone crate kini ikut dikurangi dari exist count"
+     ],
+     "en": [
+      "Easy Raid: 500 Coins, 50 Gems, 3 Toilet Shards, 5 Evo Shards, 15 Raid Tickets and a 25% chance for a Raid Crate",
+      "Hard Raid: 1,000 Coins, 100 Gems, 5 Toilet Shards, 15 Evo Shards, 30 Raid Tickets and a guaranteed Raid Crate",
+      "Menus: new Raids Shop and Evolve menus",
+      "Sinister Titan Cameraman: Exclusive, 160,000 DPS at max level, every 5th hit has 360° AoE, and 20% Crit Chance",
+      "PVP Shop: a timer was added to the Gladiator and Golden Gladiator crates",
+      "Match end screen: individual cards were changed to squares so everything you got is easier to see",
+      "Fixes: exist counts for many rare units were fixed, and duped units traded in for clone crates are now removed from the exist count"
+     ]
+    },
+    "besar": true
+   },
+   {
     "id": "1588275128582799441",
     "waktu": "2026-12-31T19:18:09.285Z",
     "url": "https://discord.com/channels/1130182472924147854/1130183204666626128/1588275086245236878",
@@ -22661,7 +22742,10 @@
   "1588977247295901929": "20b80d54bbc7",
   "1588977371975917750": "af83044702a1",
   "1588977402300862668": "4e2b4031412a",
-  "1588979289956270908": "a1b4293ed93d"
+  "1588979289956270908": "a1b4293ed93d",
+  "1588981174921854988": "f0a2490ddf19",
+  "1588982703192277185": "b63d64f9e438",
+  "1588982769466351830": "ed24cbec481e"
  },
  "grupPada": [
   "2027-01-02T11:59:50.926Z",
