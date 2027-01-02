@@ -4,19 +4,25 @@
   "roblox:anime-pixel-legends": {
    "nama": "Anime Pixel Legends",
    "slug": "anime-pixel-legends",
-   "pemain": 399353,
+   "pemain": 499527,
    "jenis": "baru",
    "sejak": "2027-01-02T16:09:08.541Z",
    "kode": [
     {
      "code": "2027",
-     "reward": "250K gems + 25,000 ORE + 2,500 crest tokens",
+     "reward": "250K gems + 25,000 ORE + 2,500 crest tokens. LEVEL REQ: 25",
      "baru": true,
      "resmi": true,
-     "s": "eb876e3502",
+     "s": "0654e92d7a",
      "bukti": {
       "sumber": [],
       "resmi": [
+       {
+        "asal": "Anime Pixel Legends #codes",
+        "waktu": "2027-01-02T16:03:47.037Z",
+        "url": "https://discord.com/channels/1571332677007704127/1571333509480587365/1588950946963263563",
+        "teks": "2027 - 250K gems, 25,000 ORE, 2,500 crest tokens. LEVEL REQ: 25"
+       },
        {
         "asal": "Anime Pixel Legends #update-log",
         "waktu": "2027-01-02T16:00:06.117Z",
@@ -70,17 +76,122 @@
    "titip": [
     {
      "code": "2027",
-     "reward": "250K gems + 25,000 ORE + 2,500 crest tokens",
-     "sejak": "2027-01-02T16:00:06.117Z",
+     "reward": "250K gems + 25,000 ORE + 2,500 crest tokens. LEVEL REQ: 25",
+     "sejak": "2027-01-02T16:03:47.037Z",
      "resmi": true,
-     "date": "2027-01-02T16:00:06.117Z"
+     "date": "2027-01-02T16:03:47.037Z"
+    }
+   ]
+  },
+  "roblox:draw-to-score": {
+   "nama": "Draw to Score!",
+   "slug": "draw-to-score",
+   "pemain": 2706,
+   "jenis": "baru",
+   "sejak": "2027-01-02T14:49:16.103Z",
+   "kode": [
+    {
+     "code": "7.5KLIKES",
+     "reward": "FREE LUCKY SPINS",
+     "baru": true,
+     "resmi": true,
+     "s": "a58d15d059",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "NEW CODE AT 10000 LIKES! 💥\nUSE CODES ”7.5KLIKES”, ”ABILITIES” & \"NEWYEAR\" FOR FREE LUCKY SPINS!\nFREE GIFT FOR LIKING, FAVOURITING AND JOINING OUR GROUP!\n\n- Online 1v1, 2v2 and ranked matches!\n- Unique footballer styles!\n- Ball skins & goal explosions!\n\n⚽ Draw your own shots and bend the ball into the net!…"
+       }
+      ]
+     }
+    },
+    {
+     "code": "ABILITIES",
+     "reward": "FREE LUCKY SPINS",
+     "baru": true,
+     "resmi": true,
+     "s": "336aa8e55c",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "NEW CODE AT 10000 LIKES! 💥\nUSE CODES ”7.5KLIKES”, ”ABILITIES” & \"NEWYEAR\" FOR FREE LUCKY SPINS!\nFREE GIFT FOR LIKING, FAVOURITING AND JOINING OUR GROUP!\n\n- Online 1v1, 2v2 and ranked matches!\n- Unique footballer styles!\n- Ball skins & goal explosions!\n\n⚽ Draw your own shots and bend the ball into the net!  \n🥅 Take tur…"
+       }
+      ]
+     }
+    },
+    {
+     "code": "NEWYEAR",
+     "reward": "FREE LUCKY SPINS",
+     "baru": true,
+     "resmi": true,
+     "s": "120e3b294a",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "deskripsi game di Roblox",
+        "teks": "NEW CODE AT 10000 LIKES! 💥\nUSE CODES ”7.5KLIKES”, ”ABILITIES” & \"NEWYEAR\" FOR FREE LUCKY SPINS!\nFREE GIFT FOR LIKING, FAVOURITING AND JOINING OUR GROUP!\n\n- Online 1v1, 2v2 and ranked matches!\n- Unique footballer styles!\n- Ball skins & goal explosions!\n\n⚽ Draw your own shots and bend the ball into the net!  \n🥅 Take turns shooting…"
+       }
+      ]
+     }
+    },
+    {
+     "code": "6KLIKES",
+     "reward": "Likely rewards: 5 Lucky Spins and 5,000 Cash",
+     "resmi": true,
+     "s": "c6e02ab386",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "Likely rewards: 5 Lucky Spins and 5,000 Cash",
+      "resmi": [
+       {
+        "asal": "Draw to Score! (deskripsi game di Roblox) (dimasukkan manual)",
+        "waktu": "2026-12-30T15:01:44.703Z",
+        "teks": "USE CODE ”6KLIKES” & ”2V2” FOR FREE LUCKY SPINS!"
+       }
+      ]
+     }
+    },
+    {
+     "code": "2V2",
+     "reward": "Likely rewards: 4 Lucky Spins",
+     "s": "1f82bcc209",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "code": "7.5KLIKES",
+     "reward": "FREE LUCKY SPINS",
+     "firstSeenAt": "2027-01-02T16:02:26.188Z",
+     "resmi": true,
+     "date": "2027-01-02T16:02:26.188Z"
+    },
+    {
+     "code": "ABILITIES",
+     "reward": "FREE LUCKY SPINS",
+     "firstSeenAt": "2027-01-02T14:43:21.430Z",
+     "resmi": true,
+     "date": "2027-01-02T14:43:21.430Z"
+    },
+    {
+     "code": "NEWYEAR",
+     "reward": "FREE LUCKY SPINS",
+     "firstSeenAt": "2027-01-02T14:43:21.430Z",
+     "resmi": true,
+     "date": "2027-01-02T14:43:21.430Z"
     }
    ]
   },
   "roblox:arise-crossover": {
    "nama": "Arise Crossover",
    "slug": "arise-crossover",
-   "pemain": 2664,
+   "pemain": 2610,
    "jenis": "baru",
    "sejak": "2027-01-02T16:09:08.541Z",
    "kode": [
@@ -229,111 +340,6 @@
      "firstSeenAt": "2027-01-02T16:02:26.188Z",
      "resmi": true,
      "date": "2027-01-02T15:00:00.000Z"
-    }
-   ]
-  },
-  "roblox:draw-to-score": {
-   "nama": "Draw to Score!",
-   "slug": "draw-to-score",
-   "pemain": 2603,
-   "jenis": "baru",
-   "sejak": "2027-01-02T14:49:16.103Z",
-   "kode": [
-    {
-     "code": "7.5KLIKES",
-     "reward": "FREE LUCKY SPINS",
-     "baru": true,
-     "resmi": true,
-     "s": "a58d15d059",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "deskripsi game di Roblox",
-        "teks": "NEW CODE AT 10000 LIKES! 💥\nUSE CODES ”7.5KLIKES”, ”ABILITIES” & \"NEWYEAR\" FOR FREE LUCKY SPINS!\nFREE GIFT FOR LIKING, FAVOURITING AND JOINING OUR GROUP!\n\n- Online 1v1, 2v2 and ranked matches!\n- Unique footballer styles!\n- Ball skins & goal explosions!\n\n⚽ Draw your own shots and bend the ball into the net!…"
-       }
-      ]
-     }
-    },
-    {
-     "code": "ABILITIES",
-     "reward": "FREE LUCKY SPINS",
-     "baru": true,
-     "resmi": true,
-     "s": "336aa8e55c",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "deskripsi game di Roblox",
-        "teks": "NEW CODE AT 10000 LIKES! 💥\nUSE CODES ”7.5KLIKES”, ”ABILITIES” & \"NEWYEAR\" FOR FREE LUCKY SPINS!\nFREE GIFT FOR LIKING, FAVOURITING AND JOINING OUR GROUP!\n\n- Online 1v1, 2v2 and ranked matches!\n- Unique footballer styles!\n- Ball skins & goal explosions!\n\n⚽ Draw your own shots and bend the ball into the net!  \n🥅 Take tur…"
-       }
-      ]
-     }
-    },
-    {
-     "code": "NEWYEAR",
-     "reward": "FREE LUCKY SPINS",
-     "baru": true,
-     "resmi": true,
-     "s": "120e3b294a",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "deskripsi game di Roblox",
-        "teks": "NEW CODE AT 10000 LIKES! 💥\nUSE CODES ”7.5KLIKES”, ”ABILITIES” & \"NEWYEAR\" FOR FREE LUCKY SPINS!\nFREE GIFT FOR LIKING, FAVOURITING AND JOINING OUR GROUP!\n\n- Online 1v1, 2v2 and ranked matches!\n- Unique footballer styles!\n- Ball skins & goal explosions!\n\n⚽ Draw your own shots and bend the ball into the net!  \n🥅 Take turns shooting…"
-       }
-      ]
-     }
-    },
-    {
-     "code": "6KLIKES",
-     "reward": "Likely rewards: 5 Lucky Spins and 5,000 Cash",
-     "resmi": true,
-     "s": "c6e02ab386",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "Likely rewards: 5 Lucky Spins and 5,000 Cash",
-      "resmi": [
-       {
-        "asal": "Draw to Score! (deskripsi game di Roblox) (dimasukkan manual)",
-        "waktu": "2026-12-30T15:01:44.703Z",
-        "teks": "USE CODE ”6KLIKES” & ”2V2” FOR FREE LUCKY SPINS!"
-       }
-      ]
-     }
-    },
-    {
-     "code": "2V2",
-     "reward": "Likely rewards: 4 Lucky Spins",
-     "s": "1f82bcc209",
-     "putusan": "ok"
-    }
-   ],
-   "titip": [
-    {
-     "code": "7.5KLIKES",
-     "reward": "FREE LUCKY SPINS",
-     "firstSeenAt": "2027-01-02T16:02:26.188Z",
-     "resmi": true,
-     "date": "2027-01-02T16:02:26.188Z"
-    },
-    {
-     "code": "ABILITIES",
-     "reward": "FREE LUCKY SPINS",
-     "firstSeenAt": "2027-01-02T14:43:21.430Z",
-     "resmi": true,
-     "date": "2027-01-02T14:43:21.430Z"
-    },
-    {
-     "code": "NEWYEAR",
-     "reward": "FREE LUCKY SPINS",
-     "firstSeenAt": "2027-01-02T14:43:21.430Z",
-     "resmi": true,
-     "date": "2027-01-02T14:43:21.430Z"
     }
    ]
   }

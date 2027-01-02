@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-02T16:08:30.137Z",
+ "updatedAt": "2027-01-02T16:18:23.718Z",
  "v": 1,
  "jadwal": {
   "1-anime-destroy-planet": [
@@ -508,8 +508,8 @@
    {
     "id": "4394750240861848210",
     "judul": "OG BLADE BALL",
-    "mulai": "2027-01-02T17:00:58.207Z",
-    "akhir": "2027-01-02T18:00:58.207Z"
+    "mulai": "2027-01-02T20:00:58.207Z",
+    "akhir": "2027-01-02T21:00:58.207Z"
    }
   ],
   "blast-through-buildings": [
@@ -1220,6 +1220,14 @@
     "judul": "NEW FIREWORKS UPDATE!",
     "mulai": "2027-01-07T17:00:30.029Z",
     "akhir": "2027-01-14T16:45:30.029Z"
+   }
+  ],
+  "fish-for-space-animals": [
+   {
+    "id": "3883827287075980045",
+    "judul": "UPD 4 - INTO THE UNKNOWN",
+    "mulai": "2027-01-09T15:00:21.327Z",
+    "akhir": "2027-01-11T15:00:21.327Z"
    }
   ],
   "fishies": [
@@ -2486,6 +2494,14 @@
     "judul": "UPDATE 7 + WELCOME 2027!",
     "mulai": "2027-01-03T15:30:38.206Z",
     "akhir": "2027-01-09T12:17:38.206Z"
+   }
+  ],
+  "steal-with-spider-arms": [
+   {
+    "id": "1659130022698549809",
+    "judul": "ADMIN ABUSE",
+    "mulai": "2027-01-09T16:00:30.735Z",
+    "akhir": "2027-01-09T16:15:30.735Z"
    }
   ],
   "strafe-fps": [
@@ -5176,14 +5192,6 @@
     "judul": "New map, new weapons",
     "mulai": "2026-12-24T09:50:05.904Z",
     "akhir": "2027-02-01T11:45:05.904Z"
-   }
-  ],
-  "moodeng-fruit": [
-   {
-    "id": "1083052892377711241",
-    "judul": "Christmas Update",
-    "mulai": "2026-12-28T12:30:22.066Z",
-    "akhir": "2027-01-02T16:10:22.066Z"
    }
   ],
   "murder-infinite": [
