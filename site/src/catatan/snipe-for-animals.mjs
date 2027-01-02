@@ -28,8 +28,8 @@ export default {
       "Every Snipe For Animals update since it was created in November 2026: Alien Planet, Blizzard, the Christmas Update, Golden Week and The Timeless Update, with the codes.",
     ),
     panduan: t(
-      "Cara masuk Timeless Dungeon, Clock Eggs, New Year Egg, jadwal Goblin Gold Mine, Daily Quest, mutation, stage, dan arsip event Natal.",
-      "How to enter the Timeless Dungeon, Clock Eggs, the New Year Egg, Goblin Gold Mine times, Daily Quests, mutations, stages and the Christmas archive.",
+      "Cara masuk Timeless Dungeon, Clock Eggs, New Year Egg, jam Goblin Gold Mine, Daily Quest, mutation, stage, dan arsip Natal.",
+      "The Timeless Dungeon, Clock Eggs, New Year Egg, Goblin Gold Mine times, Daily Quests, mutations, stages and past events.",
     ),
   },
   diperbarui: "2027-01-02T15:24:00Z",
@@ -66,7 +66,7 @@ export default {
       baris: [
         { nama: t("Cari kuncinya", "Get the key"), id: "Tembak Gilded Fang di Ocean untuk mendapat kunci. Hewan ini muncul sekitar tiap 30 menit.", en: "Snipe the Gilded Fang in Ocean to get a key. It appears about every 30 minutes." },
         { nama: t("Cara masuk", "How to enter"), id: "Tembak salah satu clock gate untuk masuk.", en: "Shoot a clock gate to enter." },
-        { nama: "OLD YEAR", id: "Boss dungeon ini. Lewati para sniper dulu, lalu kalahkan dia.", en: "The boss of the dungeon. Get past the snipers first, then defeat him." },
+        { nama: "OLD YEAR", id: "Boss dungeon ini. Lewati para sniper dulu, lalu kalahkan dia.", en: "The boss of the dungeon. Get past the snipers first, then defeat it." },
         { nama: "Clock Eggs", id: "Menang memberi 3 Clock Eggs, atau 4 kalau kamu tidak pernah mati di pertarungan boss. Ada 6 hewan baru, termasuk Paradox.", en: "A win gives 3 Clock Eggs, or 4 if you never die in the boss fight. There are 6 new animals, including Paradox." },
         { nama: "TIMELESS", id: "Tiap kemenangan memberi peluang 50% untuk mengubah satu hewan jadi TIMELESS, dengan 9x Money.", en: "Every win gives a 50% chance to turn an animal TIMELESS, worth 9x Money." },
       ],
@@ -75,7 +75,7 @@ export default {
       judul: t("New Year Egg, Midnight Monarch, dan VIP", "The New Year Egg, Midnight Monarch and VIP"),
       ket: t("Dari pengumuman The Timeless Update, 2 Januari 2027. Cara mendapatkannya tidak dijelaskan di sana.", "From The Timeless Update announcement, 2 January 2027. It does not explain how to get them."),
       baris: [
-        { nama: "New Year Egg", id: "6 hewan eksklusif dengan efek kembang api masing-masing, termasuk Firework Kirin. Pergi 16 Januari, 20.00 WIB.", en: "6 exclusive animals, each with its own firework effect, including the Firework Kirin. It leaves on 16 January, 13:00 UTC." },
+        { nama: "New Year Egg", id: "6 hewan eksklusif dengan efek kembang api masing-masing, termasuk Firework Kirin. Pergi 16 Januari.", en: "6 exclusive animals, each with its own firework effect, including the Firework Kirin. It leaves on 16 January." },
         { nama: "Midnight Monarch", id: "Hewan terbatas. Hanya ada 2.500.", en: "A limited animal. Only 2,500 are available." },
         { nama: "Timebreaker", id: "Skin senjata Legendary yang baru.", en: "A new Legendary gun skin." },
         { nama: "VIP", id: "Token harian, VIP shop, 2x offline earnings, dan Velvet Lion.", en: "Daily tokens, a VIP shop, 2x offline earnings and the Velvet Lion." },
