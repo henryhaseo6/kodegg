@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-02T03:16:33.619Z",
+ "updatedAt": "2027-01-02T03:21:51.889Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -17174,6 +17174,33 @@
   ],
   "trench-decay": [
    {
+    "id": "1588754477857509450",
+    "waktu": "2027-01-02T00:00:47.315Z",
+    "url": "https://discord.com/channels/1435354354533273663/1435356607021191370/1588708601244160224",
+    "jenis": "update",
+    "judul": {
+     "id": "THE ETERNAL WAR",
+     "en": "THE ETERNAL WAR"
+    },
+    "isi": {
+     "id": "War Table baru menampilkan perang yang aktif, dengan front, tingkat kesulitan, dan musuh yang berubah sesuai keberhasilan pemain dalam perang.",
+     "en": "The new War Table features an active war, with fronts, difficulties and enemies that change based on how well players are doing in the war effort."
+    },
+    "rincian": {
+     "id": [
+      "War Table: perang aktif dengan front, difficulty, dan musuh yang berubah sesuai keberhasilan atau kekalahan pemain",
+      "Event modifier: modifier baru muncul di sebuah front setiap 3 jam, tergantung keberhasilan atau kekalahan pemain",
+      "Major Order: sudah dimulai"
+     ],
+     "en": [
+      "War Table: an active war with fronts, difficulties and enemies that change based on player success or defeat",
+      "Event modifier: a new modifier is released on a front every 3 hours, depending on player success or defeat",
+      "Major Order: has started"
+     ]
+    },
+    "besar": true
+   },
+   {
     "id": "1587168995088539821",
     "waktu": "2026-12-28T18:01:26.162Z",
     "url": "https://discord.com/channels/1435354354533273663/1435356607021191370/1587168615751483533",
@@ -20867,7 +20894,11 @@
   "1588753270178848872": "6bacc7a4f6df",
   "1588753305738158292": "017653871f65",
   "1588753471425740824": "6f8f16e9cf5c",
-  "1588754016232542429": "086da6b70ac1"
+  "1588754016232542429": "086da6b70ac1",
+  "1588754477857509450": "cd343be5bb97",
+  "1588754046351577100": "d1d85c102d38",
+  "1588755113282117679": "7934b96110f7",
+  "1588754357925715989": "7e0759c51315"
  },
  "grupPada": [
   "2027-01-01T11:07:11.545Z",
