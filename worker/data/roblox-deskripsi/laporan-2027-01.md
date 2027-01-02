@@ -945,3 +945,28 @@ Kode:
 - **1000LIKES** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
 Catatan AI: RSC dan 1000LIKES berada dalam daftar di bawah '- CODES -'. 'New code at 5000 likes' adalah target like, bukan kode, sehingga tidak diambil.
 
+## 2027-01-02 14:48 UTC — API (claude-haiku-5-5)
+Dibaca 2 deskripsi · 4 kode · 3 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **DRAGONFIRE** · +1 Bow Forge — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **ABILITIES** · Draw to Score! — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **NEWYEAR** · Draw to Score! — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### +1 Bow Forge · 1354 pemain · [deskripsi](https://www.roblox.com/games/85664262792712/)
+Versi 2027-01-02 14:43 UTC · berubah +1/−1 baris
+  + `🎁 CODE: DRAGONFIRE`
+  − `🎁 CODE: EVERFROST`
+Kode:
+- BARU · **DRAGONFIRE** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### Draw to Score! · 3042 pemain · [deskripsi](https://www.roblox.com/games/79977242861563/)
+Versi 2027-01-02 14:43 UTC · berubah +1/−1 baris
+  + `USE CODES ”6KLIKES”, ”ABILITIES” & "NEWYEAR" FOR FREE LUCKY SPINS!`
+  − `USE CODE ”6KLIKES” & ”2V2” FOR FREE LUCKY SPINS!`
+Kode:
+- **6KLIKES** — hadiah: FREE LUCKY SPINS — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- BARU · **ABILITIES** — hadiah: FREE LUCKY SPINS — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **NEWYEAR** — hadiah: FREE LUCKY SPINS — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+Catatan AI: 7500 LIKES adalah target like, bukan kode. Hadiah FREE LUCKY SPINS berlaku untuk ketiga kode dalam satu kalimat.
+

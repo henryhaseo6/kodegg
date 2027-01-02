@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-02T01:01:22.987Z",
+ "updatedAt": "2027-01-02T14:42:56.725Z",
  "mati": {
   "grimwilds:5klikes": {
    "game": "grimwilds",
@@ -27,6 +27,15 @@
    "jaringan": 10,
    "jalan": 3,
    "at": "2027-01-02T01:01:22.985Z"
+  },
+  "mechanic-legends-wffi:thebestgift": {
+   "game": "mechanic-legends-wffi",
+   "code": "TheBestGift",
+   "dari": "discord",
+   "perangkat": 10,
+   "jaringan": 10,
+   "jalan": 5,
+   "at": "2027-01-02T14:42:56.724Z"
   }
  }
 }

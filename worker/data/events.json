@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T14:13:18.125Z",
+  "updatedAt": "2027-01-02T14:43:03.260Z",
   "counts": {
     "active": 62,
     "archived": 200
@@ -317,30 +317,6 @@
       "type": "event",
       "typeName": null,
       "title": {
-        "en": "Resounding Ridu, Celebration of Wishes",
-        "id": "Perayaan Harapan dalam Semarak Ridu"
-      },
-      "subtitle": "",
-      "desc": {
-        "en": "Send in your wishes for a chance to win an Astra Yao figure and other merch! \"Long time no see, Proxies. Cecilia here.\" \"It's that time of year again — Gilded Carrot Day. This time, Astra and I want to sing 'Shining' to welcome in the new y",
-        "id": "Ikuti pengumpulan ucapan dan menangkan figurin Astra Yao serta merchandise lainnya! \"Proxy, lama tidak berjumpa. Aku Cecilia.\" \"Hari Carrot Emas sudah tiba lagi. Kali ini, aku dan Astra akan menyanyikan lagu berjudul \"Shining\" bersama kalia"
-      },
-      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/31/acb2d3a54005718b990d3b241c58206e_7947151716507918073.jpg",
-      "startsAt": "2026-12-31T10:00:00.000Z",
-      "endsAt": "2027-01-06T15:59:59.000Z",
-      "postedAt": "2026-12-31T10:00:06.000Z",
-      "characters": [],
-      "weapons": [],
-      "rewards": [],
-      "source": "HoYoLAB",
-      "url": "https://www.hoyolab.com/article/48002249"
-    },
-    {
-      "game": "zzz",
-      "gameName": "Zenless Zone Zero",
-      "type": "event",
-      "typeName": null,
-      "title": {
         "en": "[Zenless Zone Zero × Honkai: Star Rail Crossover] Special Discord Event Now Live!",
         "id": "Event Spesial Discord \"Kolaborasi Zenless Zone Zero × Honkai: Star Rail\" Telah Dimulai!"
       },
@@ -358,6 +334,30 @@
       "rewards": [],
       "source": "HoYoLAB",
       "url": "https://www.hoyolab.com/article/47918093"
+    },
+    {
+      "game": "zzz",
+      "gameName": "Zenless Zone Zero",
+      "type": "event",
+      "typeName": null,
+      "title": {
+        "en": "Resounding Ridu, Celebration of Wishes",
+        "id": "Perayaan Harapan dalam Semarak Ridu"
+      },
+      "subtitle": "",
+      "desc": {
+        "en": "Send in your wishes for a chance to win an Astra Yao figure and other merch! \"Long time no see, Proxies. Cecilia here.\" \"It's that time of year again — Gilded Carrot Day. This time, Astra and I want to sing 'Shining' to welcome in the new y",
+        "id": "Ikuti pengumpulan ucapan dan menangkan figurin Astra Yao serta merchandise lainnya! \"Proxy, lama tidak berjumpa. Aku Cecilia.\" \"Hari Carrot Emas sudah tiba lagi. Kali ini, aku dan Astra akan menyanyikan lagu berjudul \"Shining\" bersama kalia"
+      },
+      "image": "https://upload-os-bbs.hoyolab.com/upload/2026/12/31/acb2d3a54005718b990d3b241c58206e_7947151716507918073.jpg",
+      "startsAt": "2026-12-31T10:00:00.000Z",
+      "endsAt": "2027-01-06T15:59:59.000Z",
+      "postedAt": "2026-12-31T10:00:06.000Z",
+      "characters": [],
+      "weapons": [],
+      "rewards": [],
+      "source": "HoYoLAB",
+      "url": "https://www.hoyolab.com/article/48002249"
     },
     {
       "game": "tot",

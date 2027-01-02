@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-02T14:42:11.940Z",
+ "updatedAt": "2027-01-02T14:48:38.592Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -312,6 +312,32 @@
    }
   ],
   "1-power-fruit-evolution": [
+   {
+    "id": "1588927534543282547",
+    "waktu": "2027-01-02T14:30:45.081Z",
+    "url": "https://www.roblox.com/events/7155205896491106922",
+    "jenis": "update",
+    "judul": {
+     "id": "New Content + Admin Abuse",
+     "en": "New Content + Admin Abuse"
+    },
+    "isi": {
+     "id": "Event ADMIN ABUSE hadir dengan New Content, admin power, dan surprise di dalam game, disertai Bug Fixes.",
+     "en": "The ADMIN ABUSE event arrives with New Content, admin powers, and surprises in the game, along with Bug Fixes."
+    },
+    "rincian": {
+     "id": [
+      "New Content: konten baru, isinya belum dirinci",
+      "Admin Abuse: event dengan admin power dan surprise",
+      "Bug Fixes: perbaikan bug"
+     ],
+     "en": [
+      "New Content: new content, details not yet given",
+      "Admin Abuse: an event with admin powers and surprises",
+      "Bug Fixes: bug fixes"
+     ]
+    }
+   },
    {
     "id": "1588202754080377367",
     "waktu": "2026-12-31T14:30:43.953Z",
@@ -5024,6 +5050,22 @@
    }
   ],
   "draw-to-score": [
+   {
+    "id": "1588927545230412474",
+    "waktu": "2027-01-02T14:30:47.629Z",
+    "url": "https://www.roblox.com/events/1219958355882279475",
+    "jenis": "event",
+    "sampai": "2027-01-04",
+    "selesai": "2027-01-04T14:30:47.629Z",
+    "judul": {
+     "id": "X2 LUCK untuk STYLES dan ABILITIES di akhir pekan",
+     "en": "X2 LUCK weekend for STYLES and ABILITIES"
+    },
+    "isi": {
+     "id": "Event ABILITIES+X2 LUCK WEEKEND memberi X2 LUCK untuk STYLES dan ABILITIES, jadi ada peluang lebih untuk mengejar abilities terbaik.",
+     "en": "The ABILITIES+X2 LUCK WEEKEND event gives X2 LUCK for both STYLES and ABILITIES, a boosted chance to go after the best abilities."
+    }
+   },
    {
     "id": "1586390744200885187",
     "waktu": "2026-12-26T14:30:27.132Z",
@@ -19920,8 +19962,6 @@
   }
  ],
  "dibaca": {
-  "1585666591184392294": "0ac44a74f933",
-  "1585670391349649551": "246ca5ef3f18",
   "1585670929055482120": "ca5646743292",
   "1585674962977423373": "80ea57e8886c",
   "1585677400606429501": "0a526f7b4323",
@@ -19930,7 +19970,6 @@
   "1585673482254761927": "a301c842d70a",
   "1585673632892932809": "2e0a3e66bdf4",
   "1585673463895729619": "d22dc55bb06e",
-  "1585665854669255431": "05e4a9305fbe",
   "1585682304607719425": "daf8c768135c",
   "1585682334009786399": "4f0808e9ff7f",
   "1585684388899717291": "aa93e40fc782",
@@ -20783,9 +20822,6 @@
   "1587032716921151509": "4f1597b9bc32",
   "1587041531100008531": "d194246d44ce",
   "1587041093986549831": "8d9574fa6f9d",
-  "1585670335964123269": "5fe1c9d3ee0b",
-  "1585670336995786847": "d37964b4dadf",
-  "1585670338895679554": "4fa9433a30b2",
   "1585678023129170021": "0e05c050104e",
   "1585832962186805248": "a90e15c6fd5a",
   "1585711849549074493": "2796dc4ff125",
@@ -21911,7 +21947,9 @@
   "1588928769534722331": "1030874c1eeb",
   "1588929037093576705": "0ba60fba5151",
   "1588928908043096164": "219222afcb19",
-  "1588928937529180244": "cc4563cbbafd"
+  "1588928937529180244": "cc4563cbbafd",
+  "1588927545230412474": "d927c8e0f08a",
+  "1588927534543282547": "0fcbb18fede2"
  },
  "grupPada": [
   "2027-01-02T11:59:50.926Z",

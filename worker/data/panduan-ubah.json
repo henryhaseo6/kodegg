@@ -2623,15 +2623,39 @@
    "pesan": "1588915681674399930",
    "waktu": "2027-01-02T13:30:02.693Z",
    "url": "https://discord.com/channels/1576877261209206834/1576877880351391764/1588912257260068973",
-   "status": "menunggu",
+   "status": "basi",
    "kurang": "kalimatnya ikut berubah",
-   "pada": "2027-01-02T14:08:23.985Z"
+   "pada": "2027-01-02T14:08:23.985Z",
+   "sebab": "ditulis",
+   "diputus": "2027-01-02T14:49:14.327Z"
+  },
+  {
+   "id": "512bed0e36",
+   "kunci": [
+    "baris",
+    "What repeats every 30 minutes",
+    "Golden Chest"
+   ],
+   "bagian": "What repeats every 30 minutes",
+   "nama": "Golden Chest",
+   "jenis": "hapus",
+   "lama": {
+    "id": "Terbuka di menit ke-15 dan ke-45 tiap jam. Pergi pada 2 Januari.",
+    "en": "Opens at :15 and :45 every hour. It leaves on 2 January."
+   },
+   "kutipan": "⛏️ The Golden Chest is gone, but the Goblin Gold Mine is here to stay!",
+   "alasan": "Golden Chest sudah dihapus dari game, jadi baris jadwalnya tidak berlaku lagi.",
+   "baru": null,
+   "game": "snipe-for-animals",
+   "pesan": "1588924236003549247",
+   "waktu": "2027-01-02T14:11:05.871Z",
+   "url": "https://discord.com/channels/1573670144268574863/1573674628704894986/1588922588577406986",
+   "status": "menunggu",
+   "kurang": "bukan perubahan angka di satu baris tabel",
+   "pada": "2027-01-02T14:48:51.730Z"
   }
  ],
  "dibaca": {
-  "1585665854669255431": "05e4a9305fbe",
-  "1585666591184392294": "0ac44a74f933",
-  "1585670391349649551": "246ca5ef3f18",
   "1585670929055482120": "ca5646743292",
   "1585674962977423373": "80ea57e8886c",
   "1585690192508410204": "9a6ab2b4891b",
@@ -3784,6 +3808,13 @@
   "1588921961613273862": "5d2e9370d3da",
   "1588922456196915252": "9fb8721c3189",
   "1588922425914163354": "bc1d339998a0",
-  "1588922523247186076": "14b54fe884aa"
+  "1588922523247186076": "14b54fe884aa",
+  "1588927534543282547": "0fcbb18fede2",
+  "1588926148065362057": "863411877ac0",
+  "1588928769534722331": "1030874c1eeb",
+  "1588929037093576705": "0ba60fba5151",
+  "1588928908043096164": "219222afcb19",
+  "1588928937529180244": "cc4563cbbafd",
+  "1588924236003549247": "c3eadb32b6f7"
  }
 }
