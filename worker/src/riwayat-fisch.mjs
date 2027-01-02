@@ -1,9 +1,10 @@
 // Riwayat kode Fisch (Fisching) dari tiga channel Discord resminya: #updates, #announcements, dan #sub-announcements, ekspor pemilik
-// situs 24 Des 2026 (Oktober 2024 sampai 24 Des 2026). Hadiah verbatim; null = pengumumannya tidak menyebut hadiah (hampir selalu
+// situs 24 Des 2026 (Oktober 2024 sampai 24 Des 2026), ditambah Happy2027 dari feed (31 Des 2026). Hadiah verbatim; null = pengumumannya tidak menyebut hadiah (hampir selalu
 // begitu di Fisch: rinciannya datang dari situs pembanding lewat bot).
 //
-// Developernya tak pernah menulis kapan kodenya habis. Enam kode terbaru dibiarkan tanpa tanda mati di RIWAYAT; yang sudah habis
-// dimatikan VONIS_WIKI di bawah, dengan jam habis dari wiki resminya. Chess tercantum aktif di wiki itu (Expires: Never).
+// Developernya tak pernah menulis kapan kodenya habis. Tujuh kode terbaru dibiarkan tanpa tanda mati di RIWAYAT; yang sudah habis
+// dimatikan VONIS_WIKI di bawah, dengan jam habis dari wiki resminya. Chess tercantum aktif di wiki itu (Expires: Never); yang
+// masih aktif tapi sudah punya jam habis ada di HABIS_WIKI.
 // TurkeyTime dan yang lebih lama kedaluwarsa di Den dan Beebom. TemporarySubmarine diganti quest Dr. Glimmerfin (19 Okt 2026).
 //
 // Tidak masuk karena tidak pernah ditulis di channel ini: CARBON, scarlet, SaintNick, dan kode rod Miku's Melody. Untuk yang terakhir
@@ -128,6 +129,7 @@ const RIWAYAT = [
   ["u", "2026-12-19T17:02:13Z", "1583892224792465700", "ImFreezing", null],
   ["s", "2026-12-19T22:10:34Z", "1583969823233409096", "Chess", "the chess table"],
   ["u", "2026-12-24T17:01:22Z", "1585703948164005921", "MerryChristmas", null],
+  ["u", "2026-12-31T17:00:32Z", "1588240455642914929", "Happy2027", null],
 ];
 
 const KANAL = {
@@ -135,11 +137,17 @@ const KANAL = {
   a: ["announcements", "1254504608676581376"],
   s: ["sub-announcements", "1292973659341983848"],
 };
-const BELUM_MATI = new Set(["MerryChristmas", "Chess", "MerryFischmas3", "ImFreezing", "NorthstarCrashed", "AdventSoon"]);
+const BELUM_MATI = new Set(["Happy2027", "MerryChristmas", "Chess", "MerryFischmas3", "ImFreezing", "NorthstarCrashed", "AdventSoon"]);
 
 // Daftar kode di wiki resmi Fisch (fischipedia.org/wiki/Codes), dibaca 2 Jan 2027: satu-satunya sumber resmi yang menulis jam habisnya.
 const WIKI = "https://fischipedia.org/wiki/Codes", WIKI_DIBACA = "2027-01-02T04:30:00Z";
 const MASIH_AKTIF = new Set(["Chess"]);
+// Masih aktif waktu wikinya dibaca; pindah ke arsip sendiri begitu jamnya lewat. Developernya menulis perayaannya berakhir 9 Januari.
+// Hadiahnya seperti yang sudah tampil di kartunya (RoCodes, Beebom, Techwiser), supaya tak hilang waktu kodenya masuk arsip: pengumumannya tak menyebutnya.
+const HABIS_WIKI = {
+  MerryFischmas3: { endsAt: "2027-01-09T17:00:00Z", reward: "250 peppermints, 15 Northstar bait, 25 gingerbread grub, 25 mistletoe clusters, 25 candy cane clusters, and a title (requires level 25+)" },
+  Happy2027: { endsAt: "2027-01-09T17:00:00Z", reward: "2027 Coins, 27x 2027 Fireworks, 27x Firecracker, 2027 Title, and 500x Peppermints" },
+};
 
 export const RIWAYAT_FISCH = RIWAYAT.map(([kanal, waktu, id, code, reward]) => ({
   game: "fisch", platform: "roblox", server: `Fisch #${KANAL[kanal][0]}`, waktu, dariTeks: true,
@@ -147,7 +155,7 @@ export const RIWAYAT_FISCH = RIWAYAT.map(([kanal, waktu, id, code, reward]) => (
   ...(MASIH_AKTIF.has(code) ? { masihAktif: WIKI_DIBACA } : {}),
   url: `https://discord.com/channels/1254502244926361620/${KANAL[kanal][1]}/${id}`,
   teks: `Fisch\nCODE: ${code}${reward ? ` - ${reward}` : ""}`,
-  kode: [{ code, ...(reward ? { reward } : {}) }],
+  kode: [{ code, ...(reward ? { reward } : {}), ...HABIS_WIKI[code] }],
 }));
 
 // Kode yang ditulis habis di wiki itu, tapi masih tercatat aktif di RoCodes, di Den, atau di feed kita. Hadiahnya dari tabel yang sama.
