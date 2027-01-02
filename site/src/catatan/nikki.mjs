@@ -30,7 +30,10 @@ export default {
       en: "Which 5-star outfits have had a rerun, how Resonance works, the 3.0 weapons and the phone specs.",
     },
   },
-  diperbarui: "2027-01-01T15:25:00Z",
+  diperbarui: "2027-01-02T05:25:00Z",
+  revisi: [
+    { waktu: "2027-01-02T05:25:00Z", di: ["panduan"], id: "Ditambah: Rainfall & Blossoms akan rerun di versi 3.1. Dibetulkan: Epiphany Crystal juga bisa dipakai di banner rerun itu, bukan cuma di banner 4-star terbatas.", en: "Added: Rainfall & Blossoms gets a rerun in version 3.1. Corrected: Epiphany Crystals also work on that rerun banner, not only on limited 4-star banners." },
+  ],
   // Gambar utama dari App Store (21 Des 2026).
   gambarAtas: { src: "/assets/catatan/nikki-atas.webp", besar: "/assets/catatan/nikki-atas-1200.webp", lebar: 768, tinggi: 353 },
   gambarMilik: "Infold",
@@ -51,8 +54,13 @@ export default {
     },
     {
       sampai: "2027-01-06T06:59:00Z",
-      id: ["Versi 3.1, The Music Within, rilis 5 Januari (UTC-7)", "Limited-Time Resonance Ride the Rhythm membawa outfit 5-star Nighttime Encore. Semua piece-nya kecuali makeup bisa berganti detail antara Starlight Form dan Nightshadow Form. Event-nya antara lain Setting the Record Straight, A Page of Wonders, dan Day & Night Rogue Mission."],
-      en: ["Version 3.1, The Music Within, launches on 5 January (UTC-7)", "The Limited-Time Resonance Ride the Rhythm brings the 5-star outfit Nighttime Encore. All of its pieces except makeup can switch details between Starlight Form and Nightshadow Form. Events include Setting the Record Straight, A Page of Wonders and Day & Night Rogue Mission."],
+      id: ["Versi 3.1, The Music Within, rilis 5 Januari (UTC-7)", "Limited-Time Resonance Ride the Rhythm membawa outfit 5-star Nighttime Encore. Semua piece-nya kecuali makeup bisa berganti detail antara Starlight Form dan Nightshadow Form. Event-nya antara lain Setting the Record Straight, A Page of Wonders, dan Day & Night Rogue Mission. Ride the Rhythm selesai 28 Januari jam 02.49 WIB."],
+      en: ["Version 3.1, The Music Within, launches on 5 January (UTC-7)", "The Limited-Time Resonance Ride the Rhythm brings the 5-star outfit Nighttime Encore. All of its pieces except makeup can switch details between Starlight Form and Nightshadow Form. Events include Setting the Record Straight, A Page of Wonders and Day & Night Rogue Mission. Ride the Rhythm ends on 27 January at 19:49 UTC."],
+    },
+    {
+      sampai: "2027-01-19T01:59:00Z",
+      id: ["Rerun Rainfall & Blossoms sampai 19 Januari, 08.59 WIB", "Lewat Resonance Blossom on the Breeze, mulai sesudah update versi 3.1 pada 5 Januari (UTC-7). Outfit 4-star Grains of Yesterday juga ada di sana, dan hitungan Resonance lamamu dilanjutkan."],
+      en: ["Rainfall & Blossoms rerun until 19 January, 01:59 UTC", "In the Resonance Blossom on the Breeze, starting after the version 3.1 update on 5 January (UTC-7). The 4-star outfit Grains of Yesterday is there too, and your earlier Resonance count carries over."],
     },
   ],
   ejaan: [
@@ -87,15 +95,15 @@ export default {
     {
       judul: { id: "Outfit 5-star yang belum pernah rerun", en: "5-star outfits with no rerun yet" },
       ket: {
-        id: "Ada 22 outfit dari versi sebelum 3.0 yang belum kembali. Urut dari yang paling lama menunggu. Developer belum mengumumkan jadwal rerun berikutnya.",
-        en: "22 outfits from versions before 3.0 have not returned. Listed from the longest wait. The developer has not announced the next rerun.",
+        id: "Ada 22 outfit dari versi sebelum 3.0 yang belum kembali. Urut dari yang paling lama menunggu. Yang kembali berikutnya Rainfall & Blossoms, mulai versi 3.1.",
+        en: "22 outfits from versions before 3.0 have not returned. Listed from the longest wait. The next to return is Rainfall & Blossoms, from version 3.1.",
       },
       baris: [
         { nama: "Crimson Feather", id: "Versi 1.5, April 2025. Default: Winged Hover.", en: "Version 1.5, April 2025. Default: Winged Hover." },
         { nama: "Snowy Ballad", id: "Versi 1.5, April 2025. Default: Water Walking.", en: "Version 1.5, April 2025. Default: Water Walking." },
         { nama: "Tide of Tears", id: "Versi 1.7, Juli 2025. Tidal Lament: World Rhythms.", en: "Version 1.7, July 2025. Tidal Lament: World Rhythms." },
         { nama: "Clouded Loong", id: "Versi 1.8, Juli 2025. Default: Roaming Loong.", en: "Version 1.8, July 2025. Default: Roaming Loong." },
-        { nama: "Rainfall & Blossoms", id: "Versi 1.10, September 2025. Floral Message: Floating.", en: "Version 1.10, September 2025. Floral Message: Floating." },
+        { nama: "Rainfall & Blossoms", id: "Versi 1.10, September 2025. Floral Message: Floating. Rerun di versi 3.1, mulai 5 Januari (UTC-7).", en: "Version 1.10, September 2025. Floral Message: Floating. Rerun in version 3.1, from 5 January (UTC-7)." },
         { nama: "Nameless, Selfless", id: "Versi 1.11, Oktober 2025. Candlelit Echoes.", en: "Version 1.11, October 2025. Candlelit Echoes." },
         { nama: "Born Flawless", id: "Versi 2.0, November 2025. Astral Tides: Archery.", en: "Version 2.0, November 2025. Astral Tides: Archery." },
         { nama: "Forest Ripple", id: "Versi 2.1, Januari 2026. Flourish Walk.", en: "Version 2.1, January 2026. Flourish Walk." },
@@ -124,7 +132,7 @@ export default {
         { nama: { id: "Hadiah 160 dan 230 kali", en: "160 and 230 attempts" }, id: "160 kali memberi dekorasi atau dance move khas banner itu. 230 kali memberi Ocean's Glowing Gift Box, isinya item Heartshine dan material Radiance atau Illusory Dance.", en: "160 attempts gives the banner's own decoration or dance move. 230 attempts gives Ocean's Glowing Gift Box with a Heartshine item and a Radiance or Illusory Dance material." },
         { nama: { id: "Hitungan saat rerun", en: "Counts during a rerun" }, id: "Jumlah Resonance dari banner pertamanya dilanjutkan, bukan mulai dari nol. Jadi hadiah 160 kali bisa langsung diklaim kalau dulu sudah tercapai.", en: "The number of attempts from the first banner carries over instead of starting at zero. If you already reached 160 back then, you can claim that reward right away." },
         { nama: "Star Crown", id: "Jenis baru di 3.0. Where Stars Shine Again memberi satu piece tambahan di 50, 110, 200, dan 240 kali. Lewat Ocean's Blessing kamu memilih satu piece yang pasti keluar di 5 perolehan Star Crown pertama.", en: "A new type in 3.0. Where Stars Shine Again gives one extra piece at 50, 110, 200 and 240 attempts. With Ocean's Blessing you pick one piece that you will get for the first 5 Star Crown drops." },
-        { nama: "Epiphany Crystal", id: "Hanya bisa dipakai di banner 4-star terbatas. Yang belum terpakai tidak hangus.", en: "Can only be used on limited 4-star banners. Unused ones do not expire." },
+        { nama: "Epiphany Crystal", id: "Untuk banner 4-star terbatas. Di versi 3.1 juga bisa dipakai di banner rerun Blossom on the Breeze. Yang belum terpakai tidak hangus.", en: "For limited 4-star banners. In version 3.1 they also work on the Blossom on the Breeze rerun banner. Unused ones do not expire." },
         { nama: "Lingering Crystal", id: "Ada sejak 16 Desember 2026, hanya untuk banner rerun 5-star dan Star Crown.", en: "Available since 16 December 2026, only for 5-star and Star Crown rerun banners." },
         { nama: { id: "Jumlah piece", en: "Number of pieces" }, id: "Sesudah masukan pemain di versi 1.5, developer berjanji satu outfit 5-star tidak akan punya lebih dari 11 piece.", en: "After player feedback in version 1.5, the developer promised that a 5-star outfit will never have more than 11 pieces." },
       ],
