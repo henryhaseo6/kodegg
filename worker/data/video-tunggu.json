@@ -4,7 +4,7 @@
   "roblox:the-woods": {
    "nama": "The Woods",
    "slug": "the-woods",
-   "pemain": 2920,
+   "pemain": 2841,
    "jenis": "baru",
    "sejak": "2027-01-02T10:38:52.095Z",
    "kode": [
@@ -28,10 +28,10 @@
     },
     {
      "code": "5KLIKES",
-     "reward": null,
+     "reward": "2,000 credits + Gun Skin Crate + Color Crate",
      "baru": true,
      "resmi": true,
-     "s": "c076268a5f",
+     "s": "4c14fd51bf",
      "bukti": {
       "sumber": [],
       "resmi": [
@@ -52,10 +52,10 @@
     },
     {
      "code": "MAGNETISM",
-     "reward": null,
+     "reward": "1,500 credits + Gun Skin Crate + Color Crate",
      "baru": true,
      "resmi": true,
-     "s": "353132d0d9",
+     "s": "1156cd2384",
      "bukti": {
       "sumber": [],
       "resmi": [
@@ -79,11 +79,39 @@
      }
     },
     {
-     "code": "3k",
-     "reward": null,
+     "code": "3KLIKES",
+     "reward": "1,000 credits",
+     "baru": true,
      "resmi": true,
-     "s": "fbc0040bd5",
-     "putusan": "ok"
+     "s": "34276ecef0",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "The Woods official wiki (dimasukkan manual)",
+        "waktu": "2027-01-01T16:52:32Z",
+        "url": "https://the-woods-roblox.fandom.com/wiki/Codes",
+        "teks": "Active codes: 3KLIKES 1,000 credits"
+       }
+      ]
+     }
+    },
+    {
+     "code": "3k",
+     "reward": "1,000 credits",
+     "resmi": true,
+     "s": "93b2f6a6ad",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "The Woods #announcements (dimasukkan manual)",
+        "waktu": "2026-12-24T17:45:31Z",
+        "url": "https://discord.com/channels/1563026875016544287/1563044810145931364/1585715058447614268",
+        "teks": "New Code: 3k and this is the final one"
+       }
+      ]
+     }
     },
     {
      "code": "2K6K",
@@ -102,9 +130,20 @@
     {
      "code": "XMAS",
      "reward": "1,500 Credits + Color Crate + Gun Skin Crate",
+     "endsAt": "2027-01-03T23:59:59Z",
      "resmi": true,
-     "s": "3ff38c55f9",
-     "putusan": "ok"
+     "s": "308772c6ba",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "The Woods #codes",
+        "waktu": "2026-12-24T17:00:43.474Z",
+        "url": "https://discord.com/channels/1563026875016544287/1579264971148234752/1585703785747980360",
+        "teks": "NEW CODES\n``2K6K`` - 2,000 Credits + Color Crate + Gun Skin Crate\n``XMAS`` - 1,500 Credits + Color Crate + Gun Skin Crate\n``TELEKINESIS`` - 1,000 Credits + Gun Skin Crate\nRedeem in Menu > Codes\n\nHAPPY CHRISTMAS EVERYONE!"
+       }
+      ]
+     }
     },
     {
      "code": "WHOA2KLIKES!",
@@ -115,18 +154,25 @@
    ],
    "titip": [
     {
-     "code": "5KLIKES",
-     "reward": "",
-     "sejak": "2027-01-01T17:40:22.213Z",
+     "code": "3KLIKES",
+     "reward": "1,000 credits",
+     "sejak": "2027-01-01T16:52:32.000Z",
      "resmi": true,
-     "date": "2027-01-01T17:40:22.213Z"
+     "date": "2027-01-01T16:52:32.000Z"
+    },
+    {
+     "code": "5KLIKES",
+     "reward": "2,000 credits + Gun Skin Crate + Color Crate",
+     "sejak": "2027-01-01T17:40:54.000Z",
+     "resmi": true,
+     "date": "2027-01-01T17:40:54.000Z"
     },
     {
      "code": "MAGNETISM",
-     "reward": "",
-     "sejak": "2027-01-01T17:40:22.213Z",
+     "reward": "1,500 credits + Gun Skin Crate + Color Crate",
+     "sejak": "2027-01-01T17:40:54.000Z",
      "resmi": true,
-     "date": "2027-01-01T17:40:22.213Z"
+     "date": "2027-01-01T17:40:54.000Z"
     },
     {
      "code": "NEWYEARS",
