@@ -925,6 +925,136 @@
   },
   {
     "platform": "ROBLOX",
+    "id": "anime-pixel-awakening",
+    "name": "Anime Pixel Awakening",
+    "displayName": "[⚔️PVP] Anime Pixel Awakening",
+    "slug": "anime-pixel-awakening",
+    "players": 7159,
+    "redeemNote": null,
+    "alias": null,
+    "rank": 7159,
+    "newCodes": [
+      {
+        "code": "SORRYFORDELAY",
+        "reward": "",
+        "firstSeenAt": "2027-01-02T06:01:53.137Z",
+        "resmi": true,
+        "date": "2027-01-02T06:01:53.137Z"
+      },
+      {
+        "code": "500KVISITS",
+        "reward": "",
+        "firstSeenAt": "2027-01-02T06:01:53.137Z",
+        "resmi": true,
+        "date": "2027-01-02T06:01:53.137Z"
+      },
+      {
+        "code": "400KVISITS",
+        "reward": "",
+        "firstSeenAt": "2027-01-02T06:01:53.137Z",
+        "resmi": true,
+        "date": "2027-01-02T06:01:53.137Z"
+      },
+      {
+        "code": "PVPSEASON1",
+        "reward": "",
+        "firstSeenAt": "2027-01-02T06:01:53.137Z",
+        "resmi": true,
+        "date": "2027-01-02T06:01:53.137Z"
+      },
+      {
+        "code": "BATTLEPASS1",
+        "reward": "",
+        "firstSeenAt": "2027-01-02T06:01:53.137Z",
+        "resmi": true,
+        "date": "2027-01-02T06:01:53.137Z"
+      }
+    ],
+    "activeCount": 6,
+    "fetchedAt": "2027-01-02T06:01:53.137Z",
+    "kodeResmi": [
+      "SORRYFORDELAY",
+      "500KVISITS",
+      "400KVISITS",
+      "PVPSEASON1",
+      "BATTLEPASS1",
+      "MERRYCHRISTMAS"
+    ],
+    "allCodes": [
+      "SORRYFORDELAY",
+      "500KVISITS",
+      "400KVISITS",
+      "PVPSEASON1",
+      "BATTLEPASS1",
+      "MERRYCHRISTMAS"
+    ],
+    "displayCodes": [
+      {
+        "code": "SORRYFORDELAY",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "500KVISITS",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "400KVISITS",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "PVPSEASON1",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "BATTLEPASS1",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "MERRYCHRISTMAS",
+        "reward": "",
+        "isNew": false
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "SORRYFORDELAY",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "500KVISITS",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "400KVISITS",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "PVPSEASON1",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "BATTLEPASS1",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "MERRYCHRISTMAS",
+        "reward": "",
+        "isNew": false
+      }
+    ]
+  },
+  {
+    "platform": "ROBLOX",
     "id": "basketballzero",
     "name": "Basketball Zero",
     "displayName": "[🎆NEW YEARS] Basketball: Zero",
@@ -2281,6 +2411,59 @@
       {
         "code": "WELCOME",
         "reward": "1,000 Credits",
+        "isNew": false
+      }
+    ]
+  },
+  {
+    "platform": "ROBLOX",
+    "id": "cars-overboard",
+    "name": "Cars Overboard",
+    "displayName": "[UPD🎄] Cars Overboard",
+    "slug": "cars-overboard",
+    "players": 1915,
+    "redeemNote": null,
+    "alias": null,
+    "rank": 1915,
+    "newCodes": [
+      {
+        "code": "20,000LIKES",
+        "reward": "",
+        "firstSeenAt": "2027-01-02T06:01:53.137Z",
+        "resmi": true,
+        "date": "2027-01-02T06:01:53.137Z"
+      }
+    ],
+    "activeCount": 2,
+    "fetchedAt": "2027-01-02T06:01:53.137Z",
+    "kodeResmi": [
+      "20,000LIKES"
+    ],
+    "allCodes": [
+      "400LIKES",
+      "20,000LIKES"
+    ],
+    "displayCodes": [
+      {
+        "code": "20,000LIKES",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "400LIKES",
+        "reward": "1,400 Coins, 3 Revives, and a Crate",
+        "isNew": false
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "20,000LIKES",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "400LIKES",
+        "reward": "1,400 Coins, 3 Revives, and a Crate",
         "isNew": false
       }
     ]
