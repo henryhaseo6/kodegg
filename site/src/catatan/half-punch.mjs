@@ -5,21 +5,23 @@
 // Update 3.0 (map Secret Lab, voting map): #update dan #codes, 26 Des 2026 19.33 dan 20.02 UTC. Developer menyebut update 19 Des
 // "Update 3" dan yang ini "Update 3.0". Isi map-nya (senjata khusus atau tidak) belum disebut.
 //
+// Jam update berikutnya dimajukan jadi 2 Jan 17:00 UTC: #announcement 2 Jan 2027 14.04 UTC, sama dengan event resminya di Roblox.
+//
 // Baru tiga update yang tercatat, jadi catatannya tampil di halaman kode saja, tanpa halaman Update dan Panduan sendiri.
 // Sengaja TIDAK ditulis: harga Robux dan giveaway. Tak ada yang diuji di dalam game.
 const t = (id, en) => ({ id, en });
 
 export default {
-  diperbarui: "2027-01-01T15:25:00Z",
+  diperbarui: "2027-01-02T14:23:00Z",
   ringkas: t(
     "Half Punch adalah game bertarung berbasis fisika di Roblox dari The Big G Studio, terinspirasi dari Half Sword. Gamenya dibuat 26 Oktober 2026 dan sudah dikunjungi 152 juta kali. Kodenya memberi token: X2 Token menggandakan pendapatanmu, dan Ultra Token bisa dipakai untuk upgrade apa saja.",
     "Half Punch is a physics-based fighting game on Roblox by The Big G Studio, inspired by Half Sword. The game was created on 26 October 2026 and has passed 152 million visits. Its codes give tokens: X2 Tokens double your earnings, and an Ultra Token can be used for any upgrade.",
   ),
   mendatang: [
     {
-      sampai: "2027-01-02T19:00:00Z",
-      id: ["Update berikutnya 3 Januari, 02.00 WIB", "Developer menjanjikan dua map baru, emote, gear, dan kosmetik. Grab dilemahkan dengan cooldown lebih lama, dan damage dirombak."],
-      en: ["The next update is on 2 January at 19:00 UTC", "The developer promises two new maps, emotes, gears and cosmetics. Grab gets a nerf with a longer cooldown, and damage is reworked."],
+      sampai: "2027-01-02T17:00:00Z",
+      id: ["Update berikutnya 3 Januari, 00.00 WIB", "Isinya dua map baru, emote, gear, dan perbaikan bug besar. Grab dilemahkan, begitu juga kematian seketika karena mendarat dengan kepala."],
+      en: ["The next update is on 2 January at 17:00 UTC", "It brings two new maps, emotes, gears and major bug fixes. Grabbing is nerfed, and so are instant deaths from landing on your head."],
     },
     {
       sampai: "2027-01-10T19:00:00Z",
@@ -60,7 +62,7 @@ export default {
       ket: t("Senjata datang di Update 3. Map dipilih lewat voting, dan sejak Update 3.0 pilihannya 3 map acak.", "Weapons arrived in Update 3. Maps are picked by vote, from 3 random maps since Update 3.0."),
       baris: [
         { nama: t("Mode senjata", "Weapons mode"), id: "Sword, Longsword, War Hammer, Mace, dan Battle Axe.", en: "Sword, Longsword, War Hammer, Mace and Battle Axe." },
-        { nama: "Secret Lab", id: "Map terbaru, dari Update 3.0.", en: "The newest map, from Update 3.0." },
+        { nama: "Secret Lab", id: "Map dari Update 3.0, 26 Desember 2026.", en: "A map from Update 3.0, 26 December 2026." },
         { nama: "Penthouse", id: "Map dengan senjata khusus: Frying Pan, Kitchen Knife, Broom, Rolling Pin, dan Plunger.", en: "A map with its own weapons: Frying Pan, Kitchen Knife, Broom, Rolling Pin and Plunger." },
         { nama: t("Map lainnya", "Other maps"), id: "Arena, Rooftops, dan Hell Cage.", en: "Arena, Rooftops and Hell Cage." },
         { nama: "Private server", id: "Semua senjata bisa dicoba di mode Sandbox, dan di sini juga kamu bisa melawan bot.", en: "Every weapon can be tried in Sandbox mode, and this is also where you can fight bots." },
