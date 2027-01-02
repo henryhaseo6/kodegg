@@ -411,3 +411,241 @@ Catatan AI: Ajakan 'join Drift and Have Fun!' adalah nama grup, bukan kode.
 
 **Tanpa kode & tanpa catatan (3):** Dig the Desert (berubah +9/−7 baris) · Dragon Adventures (berubah +1/−1 baris) · Greenville (berubah +2/−2 baris)
 
+## 2027-01-01 22:07 UTC — API (claude-haiku-5-5)
+Dibaca 6 deskripsi · 13 kode · 12 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **300KVISITS** · anime-pixel-awakening — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **250KVISITS** · anime-pixel-awakening — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **200KVISITS** · anime-pixel-awakening — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **MERRYCHRISTMAS** · anime-pixel-awakening — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **RAIDS** · Jujutsu Ragdoll — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **NEWYEAR2027** · Jujutsu Ragdoll — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **SKYBREAKER** · Jujutsu Ragdoll — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **RELEASE** · mogwarts — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **SNOWDAY** · mogwarts — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **NEWYEARS** · mogwarts — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **13kccu** · mogwarts — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **CHAPTER2** · only-let-humans-in — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### anime-pixel-awakening · 0 pemain
+Versi 2027-01-01 22:01 UTC · game baru dipantau / potret pertama
+Kode:
+- BARU · **300KVISITS** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **250KVISITS** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **200KVISITS** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **MERRYCHRISTMAS** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+Catatan AI: 300KVISITS, 250KVISITS, dan 200KVISITS diambil karena dicantumkan di baris berlabel CODES, meski bentuknya mirip target kunjungan. Hadiah untuk kode tidak disebut secara spesifik.
+
+### Asylum Life · 5597 pemain · [deskripsi](https://www.roblox.com/games/132352755769957/)
+Versi 2027-01-01 22:01 UTC · berubah +4/−4 baris
+  + `❗ Update | Januart 1st, 2027 ❗`
+  + `🔹 Nordic Pack!`
+  + `🔹 New Monthly Gacha!`
+  + `🔹 New Year Ball Drop`
+  − `❗ Update | December 25th, 2026 ❗`
+  − `🔹 Santa Changes!`
+  − `🔹 Christmas Shop!`
+  − `🔹 Anomalous Santa Gacha!`
+Kode: tidak ada
+Catatan AI: Deskripsi tidak mencantumkan kode redeem.
+
+### Jujutsu Ragdoll · 4170 pemain · [deskripsi](https://www.roblox.com/games/73856467901047/)
+Versi 2027-01-01 22:01 UTC · berubah +10/−11 baris
+  + `RAIDS : $500 + 2x XP & cash, 15 min`
+  + `NEWYEAR2027 : Firework weapon`
+  + `SKYBREAKER : $400 + 2x XP & cash, 15 min`
+  + `🔥 NEW UPDATE: RAIDS`
+  + `🪓 3 raid weapons: Crow Axe, Veiled Glaive, Broken Tri-Staff`
+  + `👼 ANGEL`
+  + `👔 THE SALARYMAN(3,000 KOs)`
+  + `🌌 SKY BREAKER(10,000 KOs)`
+  + `🎆 New Year item: the Firework Gun`
+  + `👊 24 fighters and 15 weapons`
+  − `STRAWDOLL : $600`
+  − `LIVINGVOLCANO : $400 + 2x XP & cash, 15 min`
+  − `STRONGEST : $500 + 2x XP & cash, 15 min`
+  − `🔥 NEW UPDATE: 3 NEW FIGHTERS`
+  − `⛓️ HIRED HUNTER: a blade on a chain and a silent step`
+  − `🔨 STRAW DOLL: hammer, nails and Resonance (Early Access)`
+  − `🌋 LIVING VOLCANO: lava, firebugs and a giant meteor (Early Access)`
+  − `🌀 BLACK HOLE and SWITCHER are out for everyone`
+  − `💰 More cash from bosses and the Night Parade`
+  − `🎁 Day 2 gift: the TEN SHADOWS fighter`
+  − `👊 21 fighters, plus weapons like the tri-staff and cleaver`
+Kode:
+- BARU · **RAIDS** — hadiah: $500 + 2x XP & cash, 15 min — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **NEWYEAR2027** — hadiah: Firework weapon — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **SKYBREAKER** — hadiah: $400 + 2x XP & cash, 15 min — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **HIREDHUNTER** — hadiah: $500 + 2x XP & cash, 15 min — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+
+### mogwarts · 0 pemain
+Versi 2027-01-01 22:01 UTC · game baru dipantau / potret pertama
+Kode:
+- BARU · **RELEASE** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **SNOWDAY** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **NEWYEARS** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **13kccu** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+Catatan AI: Kode diambil dari daftar ACTIVE CODES. Hadiah tidak disebut untuk kode-kode tersebut.
+
+### only-let-humans-in · 0 pemain
+Versi 2027-01-01 22:01 UTC · game baru dipantau / potret pertama
+Kode:
+- BARU · **CHAPTER2** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+Catatan AI: Kode diambil dari baris CODES. Hadiah untuk kode tidak disebut.
+
+### The Presentation Experience · 3584 pemain · [deskripsi](https://www.roblox.com/games/7772810845/)
+Versi 2027-01-01 22:01 UTC · berubah +4/−5 baris
+  + `Update 145:`
+  + `🐦 New Robux action: Pigeon attack`
+  + `❄️ New action: Throw mega snowball`
+  + `🤹 New action: Juggle`
+  − `Update 144:`
+  − `🔥 New Robux action: Go to nether for 1 minute`
+  − `🔥 New Robux action: Bring everyone to nether for 1 minute`
+  − `🏀 New action: Huss huss huss`
+  − `🟦 New action Blue Gigabart`
+Kode: tidak ada
+Catatan AI: Deskripsi tidak mencantumkan kode redeem.
+
+## 2027-01-01 23:06 UTC — API (claude-haiku-5-5)
+Dibaca 3 deskripsi · 1 kode · 0 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+### Corsa Legends · 1329 pemain · [deskripsi](https://www.roblox.com/games/122720857080780/)
+Versi 2027-01-01 23:01 UTC · berubah +1/−2 baris
+  + `🚗 Collect over 100+ different detailed cars and trims.`
+  − `🚗 Collect over 80 different detailed cars and trims.`
+  − `This game is still in ALPHA, so expect BUGS. Any feedback is appreciated.`
+Kode:
+- **150K** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+Catatan AI: 150K diambil karena diumumkan sebagai kode setelah target 150,000 likes tercapai. Target 160,000 likes bukan kode dan tidak dicatat.
+
+**Tanpa kode & tanpa catatan (2):** Asylum Life (berubah +1/−1 baris) · Kalye (game baru dipantau / potret pertama)
+
+## 2027-01-02 00:19 UTC — API (claude-haiku-5-5)
+Dibaca 2 deskripsi · 6 kode · 4 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **12MILLIONVISITS** · Steal A Sanrio Egg — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **HAPPYNEWYEAR** · Steal A Sanrio Egg — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **NEWAREAS** · Steal A Sanrio Egg — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **JARADISDAGOAT** · Steal A Sanrio Egg — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### Run a Paris Café · 5341 pemain · [deskripsi](https://www.roblox.com/games/82236686635291/)
+Versi 2027-01-02 00:02 UTC · berubah +12/−12 baris
+  + `☕ Grandma Sofia ran a little café in Paris for forty years. Now it's yours... and it's seen better days.`
+  + `🗝️ CHAPTER 2 IS OUT NOW!`
+  + `Hire your first staff, unlock Sofia's old stockroom and explore the street outside. Oh, and a big chain café just opened down the road and i`
+  + `✨ Grind, steam and pour your own latte art`
+  + `🍪 Bake by hand from Sofia's recipe book`
+  + `👩‍🍳 Hire Léa, Theo and grumpy chef Armand`
+  + `💐 Visit the flower shop and the grocer`
+  + `🔨 Fix up the café bit by bit`
+  + `💌 Live in the flat upstairs and find Sofia's letters`
+  + `🐈 Meet Minou the café cat and all the regulars`
+  + `No rush. Just you, the café and the smell of fresh bread 🥐`
+  + `Like & favourite the game <3`
+  − `☕ Grandma Sofia ran a little café in Paris for 42 years. Now it's yours... and it's seen better days.`
+  − `🎄 CHRISTMAS AT SOFIA'S: snow on the street, carol singers, an advent calendar and festive treats!`
+  − `🥣 NEW: mix Sofia's recipes by hand, plus lighter graphics to help lag`
+  − `🗝️ 1 JANUARY: Chapter 2! Hire your first staff and order stock`
+  − `✨ Grind, tamp, steam and pour your own latte art`
+  − `🍪 Bake from Sofia's handwritten recipe book`
+  − `🔨 Restore and decorate the café your way`
+  − `🏆 Earn achievements and closing-time stars`
+  − `🏠 Live in the flat upstairs and find Sofia's letters`
+  − `🐈 Meet Minou the café cat and the regulars`
+  − `Play hands-on, or keep it quick with Classic. No rush. Just you, the café, and the smell of fresh bread. 🥐`
+  − `Like & Favourite the game <3`
+Kode:
+- **1MVISITS** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+
+### Steal A Sanrio Egg · 3435 pemain · [deskripsi](https://www.roblox.com/games/104345297504500/)
+Versi 2027-01-02 00:02 UTC · berubah +4/−2 baris
+  + `12MILLIONVISITS`
+  + `HAPPYNEWYEAR`
+  + `NEWAREAS`
+  + `JARADISDAGOAT`
+  − `CHRISTMAS`
+  − `6MILVISITS`
+Kode:
+- **SANRIO** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- BARU · **12MILLIONVISITS** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **HAPPYNEWYEAR** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **NEWAREAS** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **JARADISDAGOAT** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+## 2027-01-02 01:06 UTC — API (claude-haiku-5-5)
+Dibaca 2 deskripsi · 3 kode · 1 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **2027** · Skyfront: Military Flight Sim — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+
+### Fleet Empire · 39 pemain · [deskripsi](https://www.roblox.com/games/128776499486135/)
+Versi 2027-01-02 01:01 UTC · berubah +0/−1 baris
+  − `This game is currently in ALPHA testing, minor bugs are to be expected.`
+Kode:
+- **RELEASE** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **ALPHA** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+Catatan AI: Baris 'Code: RELEASE & ALPHA' dipecah menjadi dua kode. 'ALPHA TESTING' di akhir deskripsi hanya label status dan tidak dihitung sebagai kode tambahan.
+
+### Skyfront: Military Flight Sim · 2352 pemain · [deskripsi](https://www.roblox.com/games/127124970157336/)
+Versi 2027-01-02 01:01 UTC · berubah +2/−2 baris
+  + `🎆Enter code 2027 in the store for a free $10,000 ✈️`
+  + `👍Next code at 30,000 Likes!`
+  − `Enter code XMAS + NUKE in the store for a free $20,000 + 500 XP ✈️`
+  − `⚠️ This project is currently in BETA.`
+Kode:
+- BARU · **2027** — hadiah: free $10,000 — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+Catatan AI: Hadiah 'a free $10,000' dipotong menjadi 'free $10,000'. 'Next code at 30,000 Likes' adalah target like, bukan kode, sehingga tidak diambil.
+
+## 2027-01-02 03:16 UTC — API (claude-haiku-5-5)
+Dibaca 3 deskripsi · 2 kode · 2 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **50KCCU** · Build a Monster Engine — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **2MVISITS** · Build a Monster Engine — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### Build a Monster Engine · 36408 pemain · [deskripsi](https://www.roblox.com/games/94210758541141/)
+Versi 2027-01-02 03:01 UTC · berubah +15/−15 baris
+  + `☄️ UPDATE 1: A meteor crashes down every 15 minutes`
+  + `🗺️ New on the map: Landmark City and a fairground`
+  + `Start with a lawn mower. Build an engine that can drag the Titanic.`
+  + `How to play:`
+  + `🚗 Drag cars to the crusher`
+  + `🔧 Grab the engine parts that fall out`
+  + `⚙️ Put up to 4 engines on one vehicle`
+  + `🗼 Drag bigger stuff, like the Eiffel Tower`
+  + `🏁 Race other players`
+  + `🏛️ Build a museum that pays you while you're offline`
+  + `🛸 Limited vehicles are numbered and never restock`
+  + `🎄 Christmas event ends January 3`
+  − `New: red against blue tug of war. New Year ball drop December 31 at 2 PM EST.`
+  − `Crush cars, grab the engine parts that fall out and build an engine strong enough to drag the Titanic.`
+  − `🕰️ New: Big Ben, the Tower of Pisa and a frozen mammoth`
+  − `🎄 Christmas event until January 3`
+  − `🎅 Santa crashed his sleigh. Find it, drag it home and fix it to drive it`
+  − `🎁 Crush anything to get presents. Trade them for lights, antlers and more`
+  − `🗼 A free mini statue for your vehicle every day`
+  − `You start on a lawn mower with 13 hp. Crush something and parts fall out. Put them on your engine and go drag something bigger.`
+  − `52 things to drag, from a crate to the Statue of Liberty and the Titanic`
+  − `21 vehicles, from a lawn mower to a couch, and 10 engines. Put 4 on one vehicle`
+  − `Race other players`
+  − `Rare loot drops every few minutes. The first one to hook it keeps it`
+Kode:
+- BARU · **50KCCU** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **2MVISITS** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+Catatan AI: Kode diambil dari baris 'Codes:' dengan pemisah koma. Hadiah tidak disebutkan.
+
+### Southwest Florida · 1143 pemain · [deskripsi](https://www.roblox.com/games/5104202731/)
+Versi 2027-01-02 03:01 UTC · berubah +0/−1 baris
+  − `✨Merry Christmas, Happy Holidays, and Happy New Year! Enjoy a 20% discount sale on ALL gamepasses and in-game money purchases until January `
+Kode: tidak ada
+Catatan AI: Deskripsi tidak memuat kode redeem.
+
+### STAND OUT · 40236 pemain · [deskripsi](https://www.roblox.com/games/128828638194450/)
+Versi 2027-01-02 03:01 UTC · berubah +0/−1 baris
+  − `STEEL BLOCK RUN! UPDATE 3!`
+Kode: tidak ada
+Catatan AI: 'NEXT CODE AT 350K LIKES' adalah target like, bukan kode, sehingga tidak diambil.
+

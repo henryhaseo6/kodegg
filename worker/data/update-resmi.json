@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T21:35:07.349Z",
+ "updatedAt": "2027-01-02T03:21:51.889Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -835,6 +835,20 @@
    }
   ],
   "anime-brawlers-simulator": [
+   {
+    "id": "1588678262749295548",
+    "waktu": "2027-01-01T22:00:14.054Z",
+    "url": "https://www.roblox.com/events/1044231729350574712",
+    "jenis": "update",
+    "judul": {
+     "id": "New Years Raid Update dengan unit EVOLVEABLE",
+     "en": "New Years Raid Update with an EVOLVEABLE unit"
+    },
+    "isi": {
+     "id": "Pemain mendapat New Years raid serta satu unit baru yang EVOLVEABLE.",
+     "en": "Players get a New Years raid as well as a new unit that is EVOLVEABLE."
+    }
+   },
    {
     "id": "1583574577807447827",
     "waktu": "2026-12-18T20:00:00.742Z",
@@ -3272,6 +3286,20 @@
   ],
   "carolina-leaners": [
    {
+    "id": "1588735040333383565",
+    "waktu": "2027-01-02T01:45:50.885Z",
+    "url": "https://www.roblox.com/events/6373094155641553546",
+    "jenis": "update",
+    "judul": {
+     "id": "Customization Overhaul membawa 100+ wheels dan opsi modifikasi",
+     "en": "Customization Overhaul brings 100+ wheels and modification options"
+    },
+    "isi": {
+     "id": "Tersedia alur kustomisasi baru, Paint Everything, Active Suspension baru, Starlights Update, Tunes, dan Exhaust Modifications.",
+     "en": "It includes a new customization flow, Paint Everything, a new Active Suspension, Starlights Update, Tunes, and Exhaust Modifications."
+    }
+   },
+   {
     "id": "1586213335341763483",
     "waktu": "2026-12-26T02:45:29.564Z",
     "url": "https://www.roblox.com/events/4526831039793988212",
@@ -4265,6 +4293,39 @@
   ],
   "deceive": [
    {
+    "id": "1588753204345053350",
+    "waktu": "2027-01-01T22:51:13.678Z",
+    "url": "https://discord.com/channels/1575988472617902331/1576008005982355509/1588691095741534451",
+    "jenis": "update",
+    "judul": {
+     "id": "The Ranked Update",
+     "en": "The Ranked Update"
+    },
+    "isi": {
+     "id": "Ranked Mode dengan 8 rank dari Pawn sampai Deceiver, mata uang baru Diamonds, dan dua case baru berisi 28 pistol skin.",
+     "en": "Ranked Mode with 8 ranks from Pawn to Deceiver, a new currency called Diamonds, and two new cases with 28 pistol skins."
+    },
+    "rincian": {
+     "id": [
+      "Ranked Mode: naik 8 rank, dari Pawn, Witness, Suspect, Liar, Trickster, Manipulator, Mastermind sampai Deceiver",
+      "Hadiah: ada exclusive rewards dan leaderboard",
+      "Diamonds: mata uang baru yang bisa dikumpulkan dan dipakai untuk membeli item di dalam game",
+      "Cold Case: 16 pistol skin baru",
+      "Big Back Case: 12 pistol skin baru",
+      "Animasi: animasi monster diperbarui"
+     ],
+     "en": [
+      "Ranked Mode: climb 8 ranks, from Pawn, Witness, Suspect, Liar, Trickster, Manipulator, Mastermind to Deceiver",
+      "Rewards: exclusive rewards and a leaderboard",
+      "Diamonds: a new currency you can collect and spend on items in-game",
+      "Cold Case: 16 new pistol skins",
+      "Big Back Case: 12 new pistol skins",
+      "Animations: monster animations have been updated"
+     ]
+    },
+    "besar": true
+   },
+   {
     "id": "1586619685766439073",
     "waktu": "2026-12-27T05:39:30.269Z",
     "url": "https://discord.com/channels/1575988472617902331/1576008005982355509/1586619514697818177",
@@ -4587,6 +4648,24 @@
     "isi": {
      "id": "Map baru City hadir dengan empat tingkat kesulitan, mode 4 pemain lewat DUO atau QUAD, tiga kendaraan baru, dan mode ENDLESS yang kini juga melewati City.",
      "en": "The new City map has four difficulties, with 4-player mode through DUO or QUAD, three new vehicles, and ENDLESS mode that now also runs through City."
+    }
+   }
+  ],
+  "dont-get-kicked": [
+   {
+    "id": "1588708593459471497",
+    "waktu": "2027-01-02T00:00:45.459Z",
+    "url": "https://www.roblox.com/events/7332453622466347658",
+    "jenis": "event",
+    "sampai": "2027-01-04",
+    "selesai": "2027-01-04T00:00:45.459Z",
+    "judul": {
+     "id": "Giant Hall Weekend: 2 guru di 1 lecture hall raksasa",
+     "en": "Giant Hall Weekend: 2 teachers in 1 giant lecture hall"
+    },
+    "isi": {
+     "id": "Event Giant Hall Weekend menghadirkan 1 giant lecture hall dengan 2 teachers dan pemain yang lebih banyak.",
+     "en": "The Giant Hall Weekend event features 1 giant lecture hall with 2 teachers and more players."
     }
    }
   ],
@@ -8190,6 +8269,32 @@
   ],
   "kingshot": [
    {
+    "id": "1588742755671089334",
+    "waktu": "2027-01-02T02:00:52.405Z",
+    "url": "https://discord.com/channels/1260478586188730398/1260536696110448690/1588738821581971467",
+    "jenis": "update",
+    "judul": {
+     "id": "Kingdom Progress Optimization 13 Januari",
+     "en": "Kingdom Progress Optimization, 13 January"
+    },
+    "isi": {
+     "id": "Pada 13 Januari 2027 (UTC), progres Kingdoms 1936~1993 disamakan dengan Kingdoms 1994~2050. Ini bukan Kingdom Merger.",
+     "en": "On 13 January 2027 (UTC), the progression of Kingdoms 1936~1993 will be aligned with Kingdoms 1994~2050. This is not a Kingdom Merger."
+    },
+    "rincian": {
+     "id": [
+      "Tujuan: kingdom di progres yang sama mengikuti event dan konten berikutnya dengan tempo yang sama",
+      "Neighboring Kingdom Leaderboards: Kingdoms 1936~2050 masuk ke satu neighboring kingdom group",
+      "Calendar: sebagian event yang sudah tampil bisa disesuaikan dengan jadwal progres baru, jadi cek event yang tersedia di dalam game setelah optimisasi selesai"
+     ],
+     "en": [
+      "Purpose: kingdoms at the same progression take part in later events and gameplay content at a unified pace",
+      "Neighboring Kingdom Leaderboards: Kingdoms 1936~2050 will be grouped into the same neighboring kingdom group",
+      "Calendar: some events already shown may be adjusted to the new progress schedule, so check the events available in the game after the optimization is completed"
+     ]
+    }
+   },
+   {
     "id": "1588169325800464416",
     "waktu": "2026-12-31T12:02:37.385Z",
     "url": "https://discord.com/channels/1260478586188730398/1260536696110448690/1588165481112543357",
@@ -9611,6 +9716,22 @@
    }
   ],
   "murderers-vs-sheriffs": [
+   {
+    "id": "1588693309672137015",
+    "waktu": "2027-01-01T23:00:01.520Z",
+    "url": "https://www.roblox.com/events/2470828867819012754",
+    "jenis": "event",
+    "sampai": "2027-01-04",
+    "selesai": "2027-01-04T04:55:01.520Z",
+    "judul": {
+     "id": "X2 SNOWFLAKE WEEKEND",
+     "en": "X2 SNOWFLAKE WEEKEND"
+    },
+    "isi": {
+     "id": "Pemain mendapat x2 Snowflakes untuk menutup holiday event, dan bonus ini hanya berlaku satu akhir pekan.",
+     "en": "Players earn x2 Snowflakes to finish off the holiday event, available for one weekend only."
+    }
+   },
    {
     "id": "1588134761753457321",
     "waktu": "2026-12-31T10:00:33.319Z",
@@ -11123,7 +11244,83 @@
     "selesai": "2027-01-03T20:00:45.961Z"
    }
   ],
+  "pixel-quest": [
+   {
+    "id": "1588708649830717874",
+    "waktu": "2027-01-02T00:00:58.899Z",
+    "url": "https://www.roblox.com/events/3940039359014765169",
+    "jenis": "event",
+    "sampai": "2027-01-03",
+    "selesai": "2027-01-03T00:00:58.899Z",
+    "judul": {
+     "id": "Double Clover Day: durasi clover jadi 2 kali lebih lama",
+     "en": "Double Clover Day: clovers last twice as long"
+    },
+    "isi": {
+     "id": "Semua clover yang dipakai selama event Double Clover Day bertahan 40 menit, bukan 20 menit.",
+     "en": "All clovers used during the Double Clover Day event last 40 minutes instead of 20."
+    }
+   },
+   {
+    "id": "1588708515827149842",
+    "waktu": "2027-01-02T00:00:26.950Z",
+    "url": "https://www.roblox.com/events/2089676188432859698",
+    "jenis": "event",
+    "sampai": "2027-01-08",
+    "judul": {
+     "id": "PQ Rewind: lihat rekap 2026 dan dapatkan title \"Rewind 2026\"",
+     "en": "PQ Rewind: see your 2026 recap and get the \"Rewind 2026\" title"
+    },
+    "isi": {
+     "id": "Tekan tombol PQ REWIND di Haven dan tonton sampai selesai untuk title \"Rewind 2026\". Berlangsung 1 Januari pukul 4PM PST sampai 8 Januari pukul 4PM PST.",
+     "en": "Press the PQ REWIND button in Haven and watch to the end for the \"Rewind 2026\" title. Runs from 1 January at 4PM PST to 8 January at 4PM PST."
+    }
+   }
+  ],
   "pixel-zombie-arena": [
+   {
+    "id": "1588739391977816139",
+    "waktu": "2027-01-02T02:02:32.826Z",
+    "url": "https://discord.com/channels/1575633135474057227/1575638168730992710/1588739242778034299",
+    "jenis": "update",
+    "judul": {
+     "id": "Update 8.0.2",
+     "en": "Update 8.0.2"
+    },
+    "isi": {
+     "id": "Clan Leader yang salah pilih bisa dikembalikan dalam 24 jam, dan Werewolf dengan Thick Hide menerima 15% lebih sedikit damage di wave.",
+     "en": "A wrongly picked Clan Leader can be undone within 24 hours, and a Werewolf with Thick Hide takes 15% less damage in waves."
+    },
+    "rincian": {
+     "id": [
+      "Clan Leader: salah memilih Clan Leader bisa dibatalkan selama 24 jam lewat bagian atas daftar Members",
+      "Werewolf: dengan Thick Hide, wolf menerima 15% lebih sedikit damage di wave; di phone, Q kini melompat searah jalanmu",
+      "Roblox menu: menampilkan kapan free egg atau crate berikutnya siap",
+      "Perbaikan: tombol dash yang hilang di sebagian phone, menyimpan outfit baru di slot penuh, pratinjau hair, dan bunker yang pecah sebelum mendarat kini mengembalikan diamond"
+     ],
+     "en": [
+      "Clan Leader: a wrong Clan Leader pick can be undone for 24 hours from the top of the Members list",
+      "Werewolf: with Thick Hide, your wolf takes 15% less damage in waves; on phones, Q now leaps the way you walk",
+      "Roblox menu: shows when your next free egg or crate is ready",
+      "Fixes: the missing dash button on some phones, saving a new outfit over a full slot, hair previews, and bunkers that break before they land now give your diamonds back"
+     ]
+    }
+   },
+   {
+    "id": "1588708747734155435",
+    "waktu": "2027-01-02T00:00:45.966Z",
+    "url": "https://discord.com/channels/1575633135474057227/1575638168730992710/1588708595586043947",
+    "jenis": "event",
+    "sampai": "2027-01-04",
+    "judul": {
+     "id": "Weekend Event: 2x Mastery XP",
+     "en": "Weekend Event: 2x Mastery XP"
+    },
+    "isi": {
+     "id": "Selama akhir pekan kamu dapat 2x Mastery XP (level class) dan 2x Camp XP dari match, raid, dan run Clan Boss, sampai 4 Januari 2027 pukul 08:00 UTC. Dengan 2x XP pass jadi 3x.",
+     "en": "All weekend you earn 2x Mastery XP (your class level) and 2x Camp XP from matches, raids and Clan Boss runs, until 4 January 2027 at 08:00 UTC. With the 2x XP pass it adds up to 3x."
+    }
+   },
    {
     "id": "1588346407218319363",
     "waktu": "2027-01-01T00:00:53.753Z",
@@ -11768,30 +11965,33 @@
    {
     "id": "1588421829674926223",
     "waktu": "2027-01-01T05:00:50.188Z",
-    "url": "https://discord.com/channels/1515766175471112323/1515766176171561050/1588421722900799672",
-    "jenis": "jadwal",
+    "url": "https://discord.com/channels/1515766175471112323/1515766176171561050/1588754273917735085",
+    "jenis": "update",
     "judul": {
      "id": "NEW YEAR'S UPDATE",
      "en": "NEW YEAR'S UPDATE"
     },
     "isi": {
-     "id": "NEW YEAR'S UPDATE dijadwalkan rilis pada 1 Januari sekitar pukul 8-10 PM EST, dengan sekitar 10 motor baru.",
-     "en": "The NEW YEAR'S UPDATE is scheduled to drop on January 1 around 8-10 PM EST, with around 10 new bikes."
+     "id": "NEW YEAR'S UPDATE dijadwalkan rilis pada 1 Januari sekitar pukul 8-10 PM EST, lalu mundur tambahan 2 sampai 4 jam. Isinya sekitar 10 motor baru.",
+     "en": "NEW YEAR'S UPDATE was scheduled for release on 1 January around 8-10 PM EST, and has since been delayed by an additional 2 to 4 hours. It includes about 10 new bikes."
     },
     "rincian": {
      "id": [
       "Waktu: 1 Januari, sekitar pukul 8-10 PM EST",
+      "Penundaan: mundur tambahan 2 sampai 4 jam",
       "Fitur: lebih dari 20 fitur, perbaikan, dan peningkatan",
       "Motor: sekitar 10 motor baru",
       "Konten lain: masih banyak yang belum diumumkan"
      ],
      "en": [
-      "Time: January 1, around 8-10 PM EST",
-      "Features: over 20 new features, fixes, and improvements",
-      "Bikes: around 10 new bikes",
-      "More content: a lot more that hasn't been revealed yet"
+      "Time: 1 January, around 8-10 PM EST",
+      "Delay: pushed back by an additional 2 to 4 hours",
+      "Features: more than 20 features, fixes, and improvements",
+      "Bikes: about 10 new bikes",
+      "Other content: much more has not been announced yet"
      ]
-    }
+    },
+    "besar": true
    }
   ],
   "project-delta": [
@@ -13384,6 +13584,20 @@
    }
   ],
   "runaways": [
+   {
+    "id": "1588678222756458627",
+    "waktu": "2027-01-01T22:00:04.519Z",
+    "url": "https://www.roblox.com/events/6651658796169036561",
+    "jenis": "update",
+    "judul": {
+     "id": "FIREWORKS, SETTINGS MENU, dan buka 3 case sekaligus",
+     "en": "FIREWORKS, SETTINGS MENU, and opening 3 cases at once"
+    },
+    "isi": {
+     "id": "FIREWORKS dijual di pawn shop, SETTINGS MENU mengatur volume dan ALWAYS RUN, dan 3 case bisa dibuka sekaligus. MAD SCIENTIST kini lebih kuat, delay REPLAY BUTTON diperbaiki, serta ada 44 perbaikan bug.",
+     "en": "FIREWORKS are sold at the pawn shop, the SETTINGS MENU controls volume and ALWAYS RUN, and you can open 3 cases at once. MAD SCIENTIST is stronger, the REPLAY BUTTON delay is fixed, and there are 44 bug fixes."
+    }
+   },
    {
     "id": "1586066187471726270",
     "waktu": "2026-12-25T17:00:46.778Z",
@@ -16960,6 +17174,33 @@
   ],
   "trench-decay": [
    {
+    "id": "1588754477857509450",
+    "waktu": "2027-01-02T00:00:47.315Z",
+    "url": "https://discord.com/channels/1435354354533273663/1435356607021191370/1588708601244160224",
+    "jenis": "update",
+    "judul": {
+     "id": "THE ETERNAL WAR",
+     "en": "THE ETERNAL WAR"
+    },
+    "isi": {
+     "id": "War Table baru menampilkan perang yang aktif, dengan front, tingkat kesulitan, dan musuh yang berubah sesuai keberhasilan pemain dalam perang.",
+     "en": "The new War Table features an active war, with fronts, difficulties and enemies that change based on how well players are doing in the war effort."
+    },
+    "rincian": {
+     "id": [
+      "War Table: perang aktif dengan front, difficulty, dan musuh yang berubah sesuai keberhasilan atau kekalahan pemain",
+      "Event modifier: modifier baru muncul di sebuah front setiap 3 jam, tergantung keberhasilan atau kekalahan pemain",
+      "Major Order: sudah dimulai"
+     ],
+     "en": [
+      "War Table: an active war with fronts, difficulties and enemies that change based on player success or defeat",
+      "Event modifier: a new modifier is released on a front every 3 hours, depending on player success or defeat",
+      "Major Order: has started"
+     ]
+    },
+    "besar": true
+   },
+   {
     "id": "1587168995088539821",
     "waktu": "2026-12-28T18:01:26.162Z",
     "url": "https://discord.com/channels/1435354354533273663/1435356607021191370/1587168615751483533",
@@ -17314,6 +17555,20 @@
    }
   ],
   "untitled-wheelie-game": [
+   {
+    "id": "1588678401547191632",
+    "waktu": "2027-01-01T22:00:47.146Z",
+    "url": "https://www.roblox.com/events/7375728475856044595",
+    "jenis": "update",
+    "judul": {
+     "id": "Map San Diego raksasa akan ditambahkan",
+     "en": "A giant San Diego map is on the way"
+    },
+    "isi": {
+     "id": "Gambar yang ditampilkan di thumbnail event baru sekitar 20% dari keseluruhan map. Banyak hal lain juga akan ditambahkan.",
+     "en": "The image shown in the event thumbnail is only around 20% of the full map. Many other things are being added as well."
+    }
+   },
    {
     "id": "1586156799592458164",
     "waktu": "2026-12-25T23:00:50.391Z",
@@ -18330,6 +18585,20 @@
   ],
   "young-street-ontario": [
    {
+    "id": "1588617845292864345",
+    "waktu": "2027-01-01T18:00:09.410Z",
+    "url": "https://www.roblox.com/events/4449283004377989792",
+    "jenis": "update",
+    "judul": {
+     "id": "Update Tahun Baru: 7 supercar, lokasi rumah, dan firework",
+     "en": "New Year's Update: 7 supercars, house locations and fireworks"
+    },
+    "isi": {
+     "id": "Ada banyak lokasi rumah baru di map, convertible roof, firework RP props, camera app, dan balapan buatan sendiri lewat RP menu. Mod di customization shop cukup dibeli sekali per kendaraan, lalu bisa diganti gratis.",
+     "en": "There are loads of new house locations on the map, convertible roofs, firework RP props, a camera app and self-hosted races from the RP menu. Customization shop mods are bought once per vehicle, then switched for free."
+    }
+   },
+   {
     "id": "1586487729255136693",
     "waktu": "2026-12-26T20:55:50.171Z",
     "url": "https://www.roblox.com/events/9206390313992716916",
@@ -18663,37 +18932,6 @@
   }
  ],
  "dibaca": {
-  "1585386568645458834": "042f7d5aff67",
-  "1585386579022112983": "9db935357d8b",
-  "1585386756055144716": "f5b8d5c0d865",
-  "1585386542854907024": "796890ee6f4f",
-  "1585386750577079261": "ac5225721636",
-  "1585373524124958466": "bc216dc0c93e",
-  "1585388649946554451": "573a389ca8d3",
-  "1585391818957262952": "6e753631d88f",
-  "1585392023202955417": "586956a879a7",
-  "1585391900544729220": "5e5585defbab",
-  "1585392055658741832": "667ff9b34ab0",
-  "1585392088034578643": "1a786ec88c58",
-  "1585401787690145841": "ef7a675ca412",
-  "1585401629552345421": "456e4638fdf7",
-  "1585404224735332356": "cea1931933fb",
-  "1585399276740548934": "c633c1ee3292",
-  "1585416948215723685": "0f110aa5ccd0",
-  "1585416898555031025": "5b066b6cb1a5",
-  "1585416758465710625": "4c673b0712b7",
-  "1585431812506060572": "299b0e5ae712",
-  "1585434196678156308": "d44f33f06ade",
-  "1585441527994523774": "0b58378d9b18",
-  "1585443987584450754": "d8c34190b3de",
-  "1585445732562181348": "3f7b665e93ad",
-  "1585439368259713392": "442d37d11fee",
-  "1585439479958306326": "13d9b6ace5ff",
-  "1585446999619492736": "4df671c9c6e0",
-  "1585454661463627896": "37e226bd96e5",
-  "1585464279006576644": "7ae116ee9452",
-  "1585477353214981002": "48017b907b78",
-  "1585477196301986733": "6664169f6cba",
   "1585481774274715825": "de23b3ebdab9",
   "1585487029242957845": "7b61d3c425b6",
   "1585486710123397152": "d553cdbf56ba",
@@ -18729,7 +18967,6 @@
   "1585552099301654609": "277f183d18a2",
   "1585553174138191993": "3e7ca7529315",
   "1585567847689305170": "5d1301d3eeb4",
-  "1585462078696295547": "b47a813aba5f",
   "1585569841538932872": "bdb06c049789",
   "1585583422703800422": "bc2333c4b5a5",
   "1585584531400822866": "aeb32445523c",
@@ -19000,7 +19237,6 @@
   "1585902055355056170": "e2d3a6054662",
   "1585902086795690179": "517a7090d497",
   "1585901836643082312": "aa13abc65332",
-  "1585432046539754680": "81799dae24a7",
   "1585897380249630065": "e714af5ee535",
   "1585899896832248834": "37bbb926fe52",
   "1585507635434817061": "77e469163ff1",
@@ -19061,7 +19297,6 @@
   "1585989457037889589": "96f8833d7ead",
   "1585990593341988545": "12c818936374",
   "1585864672031437226": "c14b1a0ca24e",
-  "1585378459659473245": "870a40ffa443",
   "1585990685566517371": "5cc6f615938d",
   "1585994721267028081": "0503d5dca706",
   "1585995111521587294": "0159b2c74a61",
@@ -19824,14 +20059,10 @@
   "1586443478631329740": "31d129a13f36",
   "1586066070300064520": "21e346c18424",
   "1586066001769582980": "b4ef59811cc6",
-  "1585416713011611334": "39ec4c7ae75d",
   "1586050988757558299": "e11d1c4cefac",
   "1585779128567908508": "1431be610187",
   "1587374373617016916": "9bf65f790dbb",
   "1587374374573310023": "3639f2eaca00",
-  "1585416803445058900": "f5d166a4b0e1",
-  "1585463369589164938": "93eb67a83a0c",
-  "1585447006405535681": "a784401f8bfa",
   "1585729334323934009": "2f238d77e00a",
   "1586050891663693651": "3682404b1d25",
   "1586034115290404692": "2bf5fa31a8cd",
@@ -19840,7 +20071,6 @@
   "1585740381504242581": "5319875840c9",
   "1586419001738411114": "75b449e8323c",
   "1585870422682342153": "5710ea4d245d",
-  "1585450390819552015": "f5114d11a1c8",
   "1585725763431190516": "f206910c159a",
   "1586423096398433109": "8d2ab2157c84",
   "1586089678946892725": "c422eb0f4cb8",
@@ -19851,13 +20081,11 @@
   "1587400498527469724": "1686f321ce53",
   "1587400497747460119": "d95b733a9128",
   "1586111313527390035": "abc59140f310",
-  "1585386573044828417": "760502d13dc1",
   "1585672306075619914": "92712a758710",
   "1587410019257810946": "661cf49d1fb0",
   "1587409964127887441": "1ed071b673e7",
   "1587410287445680140": "ed5655cd26c8",
   "1587412028904185949": "53d8a57d5aa3",
-  "1585397695828010823": "3b7dfd3b6b59",
   "1587432214587510795": "b2cf10b5acaf",
   "1587430405018091613": "f9d11845d201",
   "1587432165027872820": "8b4a48a0d2b6",
@@ -20011,7 +20239,6 @@
   "1587546252391038062": "ed9d74ddf4dd",
   "1586133428536639949": "35916a79bb54",
   "1587552602801870296": "82556f191cb4",
-  "1585440448619903866": "fd127844b1be",
   "1586352774562661807": "c3971829ca68",
   "1585817858192242810": "6a521b612f7f",
   "1585818035523096061": "de88ce69f0d3",
@@ -20592,7 +20819,7 @@
   "1588595179626389440": "7a836655ac30",
   "1588606126415679590": "cc96499f7dac",
   "1588618016328317677": "cf2bb84c80a3",
-  "1588617845292864345": "6249ae2d8d4f",
+  "1588617845292864345": "63f100ee2141",
   "1588621692220630276": "1d48165d8e8f",
   "1588610373186916408": "2c90077cb94d",
   "1588617952705045996": "b7dd46f7eb38",
@@ -20632,7 +20859,46 @@
   "1588640587157445883": "d9329979f09b",
   "1588664442290334844": "899a054cab2d",
   "1588663155251440083": "2071efa0fc65",
-  "1588670855381056387": "d15a92ccd482"
+  "1588670855381056387": "d15a92ccd482",
+  "1588672114129387142": "98d07698aaa7",
+  "1588678401547191632": "de1fdfdea95f",
+  "1588678222756458627": "f14f7e860425",
+  "1588678262749295548": "a1c14758bb5a",
+  "1588693303296038232": "c6b5d04de1e7",
+  "1588693309672137015": "7fb52f3bd4ae",
+  "1588693233507237918": "90ed95c7ef59",
+  "1588703189023195177": "c4eb58c545de",
+  "1588708747734155435": "47000c9778bf",
+  "1588709795169312949": "afca96c66679",
+  "1588707246081873000": "e1a85155fd1f",
+  "1588708516959409982": "be33f745eaf9",
+  "1588708402790590769": "b249c37d2080",
+  "1588708593459471497": "ff5a6f06bb45",
+  "1588708649830717874": "050821ab620f",
+  "1588708515827149842": "26ba0ba3ba4f",
+  "1588723661882310190": "f40abbf4ffde",
+  "1588735040333383565": "155deab23c09",
+  "1588741069343031348": "1d4c330078dd",
+  "1588739391977816139": "16f2da2934eb",
+  "1588742755671089334": "e5e7f2d20464",
+  "1588744092781781042": "68f0b2d620a4",
+  "1588747445993480193": "c4bfa504300e",
+  "1588753744005304391": "04ce3daf66f2",
+  "1588753519853314049": "616afb1df922",
+  "1588753204345053350": "dad5fcdbbde3",
+  "1588756312408334478": "63ca288cbda2",
+  "1588755389975892065": "7695d63c22e4",
+  "1588753707221258294": "79f004db60e2",
+  "1588753159252213871": "d91e3933d5b4",
+  "1588753090914287728": "5761167170e6",
+  "1588753270178848872": "6bacc7a4f6df",
+  "1588753305738158292": "017653871f65",
+  "1588753471425740824": "6f8f16e9cf5c",
+  "1588754016232542429": "086da6b70ac1",
+  "1588754477857509450": "cd343be5bb97",
+  "1588754046351577100": "d1d85c102d38",
+  "1588755113282117679": "7934b96110f7",
+  "1588754357925715989": "7e0759c51315"
  },
  "grupPada": [
   "2027-01-01T11:07:11.545Z",

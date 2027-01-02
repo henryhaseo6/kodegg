@@ -439,7 +439,7 @@
    }
   },
   "roblox:anime-expeditions": {
-   "pada": "2027-01-01T09:21:31.641Z",
+   "pada": "2027-01-01T23:21:43.850Z",
    "ok": [
     "ecd9009fd3",
     "741c20be86",
@@ -451,7 +451,8 @@
     "d1d618ff3c",
     "e7a846bb1e",
     "198e344f04",
-    "259c31fa1b"
+    "259c31fa1b",
+    "af684a4676"
    ],
    "tahan": {}
   },
@@ -539,6 +540,16 @@
    ],
    "tahan": {}
   },
+  "roblox:anime-pixel-awakening": {
+   "pada": "2027-01-01T23:21:43.850Z",
+   "ok": [
+    "c75b5426ec",
+    "4a2769f99a",
+    "4af3fef1ad",
+    "86b9348cdf"
+   ],
+   "tahan": {}
+  },
   "roblox:anime-pixel-defense": {
    "pada": "2026-12-31T10:23:11.438Z",
    "ok": [
@@ -592,7 +603,7 @@
    }
   },
   "roblox:animeadventures": {
-   "pada": "2026-12-31T14:21:16.904Z",
+   "pada": "2027-01-02T00:20:57.554Z",
    "ok": [
     "485438408f",
     "ca196ba194",
@@ -608,7 +619,8 @@
     "5a856b4395",
     "0b3a02d4b6",
     "54e3273975",
-    "c41fa32d9e"
+    "c41fa32d9e",
+    "589dcdeac1"
    ],
    "tahan": {}
   },
@@ -765,7 +777,7 @@
    "tahan": {}
   },
   "roblox:basketballzero": {
-   "pada": "2026-12-26T02:27:02.073Z",
+   "pada": "2027-01-01T23:21:43.850Z",
    "ok": [
     "db6af260ce",
     "ad5b9ec9b9",
@@ -774,9 +786,14 @@
     "dee37f20f9",
     "64f224a966",
     "b6bdb536b7",
-    "216d6a5643"
+    "216d6a5643",
+    "4fd1ed3aed",
+    "5e72ab7964",
+    "01e60ce9cd"
    ],
-   "tahan": {}
+   "tahan": {
+    "2d0be0b2cc": "GRINCH"
+   }
   },
   "roblox:be-a-basketball-manager": {
    "pada": "2026-12-29T03:21:27.978Z",
@@ -937,11 +954,13 @@
    "tahan": {}
   },
   "roblox:build-a-monster-engine": {
-   "pada": "2026-12-31T19:21:18.132Z",
+   "pada": "2027-01-02T03:20:53.775Z",
    "ok": [
     "990c544abd",
     "be100323b2",
-    "37e0ce5abc"
+    "37e0ce5abc",
+    "02691c14c9",
+    "54e16f9b37"
    ],
    "tahan": {}
   },
@@ -1225,6 +1244,14 @@
     "549bc37592",
     "8686c95abc",
     "ce9e179827"
+   ],
+   "tahan": {}
+  },
+  "roblox:climb-keyboard-dumpling-tower": {
+   "pada": "2027-01-02T02:20:58.517Z",
+   "ok": [
+    "126ee927b8",
+    "55a9d143aa"
    ],
    "tahan": {}
   },
@@ -2144,7 +2171,7 @@
    }
   },
   "roblox:hunty-zombies": {
-   "pada": "2026-12-28T22:21:47.301Z",
+   "pada": "2027-01-02T00:20:57.554Z",
    "ok": [
     "3de5229af9",
     "0062e82ddf",
@@ -2168,7 +2195,9 @@
     "e73f207ea8",
     "179eef2c45",
     "2637d19859",
-    "29c41ebac9"
+    "29c41ebac9",
+    "dd6baa1473",
+    "6ec86cd316"
    ],
    "tahan": {
     "8e60c5c227": "DormeoGotFired",
@@ -2290,14 +2319,23 @@
    "tahan": {}
   },
   "roblox:jujutsu-ragdoll": {
-   "pada": "2026-12-27T15:20:59.334Z",
+   "pada": "2027-01-01T22:21:17.961Z",
    "ok": [
     "74a502a8a9",
     "90707377c7",
     "2b6d2b218e",
     "76c7291166",
     "16a4b0b365",
-    "3fca23fdfc"
+    "3fca23fdfc",
+    "10d01a4713",
+    "2adb9401f6",
+    "2258e50bf7",
+    "f51ed74b76",
+    "3efc2d1d85",
+    "7b998d59bb",
+    "9308fcd2ae",
+    "6ff9c48295",
+    "e035f4c5eb"
    ],
    "tahan": {}
   },
@@ -2339,6 +2377,16 @@
     "96a2ce66a9",
     "d46bb4d77f",
     "9a045e87ec"
+   ],
+   "tahan": {}
+  },
+  "roblox:kalye": {
+   "pada": "2027-01-02T02:20:58.517Z",
+   "ok": [
+    "5050ca4bb8",
+    "ddb1f83073",
+    "3338ef7fd6",
+    "00089f310d"
    ],
    "tahan": {}
   },
@@ -2474,6 +2522,16 @@
     "ab8b969342": "DataRecover"
    }
   },
+  "roblox:mogwarts": {
+   "pada": "2027-01-01T23:21:43.850Z",
+   "ok": [
+    "be100323b2",
+    "d5bd67e9f1",
+    "729b5bb4e4",
+    "ff26235208"
+   ],
+   "tahan": {}
+  },
   "roblox:mojave-valley": {
    "pada": "2026-12-31T10:23:11.438Z",
    "ok": [
@@ -2579,6 +2637,15 @@
    ],
    "tahan": {}
   },
+  "roblox:my-kpop-shop": {
+   "pada": "2027-01-01T22:21:17.961Z",
+   "ok": [
+    "24777f60b4",
+    "737587ed0f",
+    "874364e76a"
+   ],
+   "tahan": {}
+  },
   "roblox:native-southerner": {
    "pada": "2026-12-31T19:21:18.132Z",
    "ok": [
@@ -2679,6 +2746,13 @@
    "tahan": {
     "eada5132c1": "KINGLOUIE"
    }
+  },
+  "roblox:only-let-humans-in": {
+   "pada": "2027-01-01T23:21:43.850Z",
+   "ok": [
+    "a6f66e856b"
+   ],
+   "tahan": {}
   },
   "roblox:operation-z-day": {
    "pada": "2026-12-27T16:55:45.008Z",
@@ -3214,7 +3288,7 @@
    "tahan": {}
   },
   "roblox:runaways": {
-   "pada": "2026-12-31T10:23:11.438Z",
+   "pada": "2027-01-02T00:20:57.554Z",
    "ok": [
     "0c1757c6bd",
     "8335ec6eb4",
@@ -3225,7 +3299,9 @@
     "40311b50ad",
     "830e696559",
     "3eb2272d07",
-    "5936b43693"
+    "5936b43693",
+    "0cec91a12f",
+    "4f992286b1"
    ],
    "tahan": {}
   },
@@ -3320,10 +3396,14 @@
    "tahan": {}
   },
   "roblox:skibidi-tower-defense": {
-   "pada": "2026-12-25T12:21:17.264Z",
+   "pada": "2027-01-01T22:21:17.961Z",
    "ok": [
     "2de646fa4c",
-    "d158bcd7d8"
+    "d158bcd7d8",
+    "6607e182dd",
+    "b1d3056d69",
+    "fc42ca7cb3",
+    "c44f678165"
    ],
    "tahan": {
     "543af73059": "SORRY",
@@ -3362,7 +3442,7 @@
    "tahan": {}
   },
   "roblox:slayers-2": {
-   "pada": "2026-12-27T19:22:14.374Z",
+   "pada": "2027-01-01T22:21:17.961Z",
    "ok": [
     "ee3a9dde74",
     "062aa64c79",
@@ -3371,7 +3451,12 @@
     "b4506b87d0",
     "bb41657171",
     "8201d888da",
-    "c843ed98ea"
+    "c843ed98ea",
+    "81b2134dcf",
+    "bf8a4d012e",
+    "25a04c7ede",
+    "d194ee2d9f",
+    "02ea1dea32"
    ],
    "tahan": {
     "58edfab4d0": "WINTERCUSTOM -5 Customization Tickets",
@@ -3498,6 +3583,17 @@
    ],
    "tahan": {}
   },
+  "roblox:steal-a-sanrio-egg": {
+   "pada": "2027-01-02T00:20:57.554Z",
+   "ok": [
+    "75e57c14ba",
+    "81b2134dcf",
+    "535eb83e58",
+    "0c3eb39425",
+    "14a0c1c32e"
+   ],
+   "tahan": {}
+  },
   "roblox:steal-an-anime-pack": {
    "pada": "2026-12-27T19:22:14.374Z",
    "ok": [
@@ -3617,7 +3713,7 @@
    "tahan": {}
   },
   "roblox:survive-zombie-arena": {
-   "pada": "2026-12-26T02:36:57.602Z",
+   "pada": "2027-01-02T02:20:58.517Z",
    "ok": [
     "fbe1a9e681",
     "ca44b458a3",
@@ -3628,7 +3724,9 @@
     "99474f79b8",
     "1a18c2d4ed",
     "0c057b0d91",
-    "0df26bfb8f"
+    "0df26bfb8f",
+    "79130e4af9",
+    "81b2134dcf"
    ],
    "tahan": {}
   },
