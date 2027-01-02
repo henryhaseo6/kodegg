@@ -32,7 +32,7 @@ export default {
   },
   diperbarui: "2027-01-02T05:25:00Z",
   revisi: [
-    { waktu: "2027-01-02T05:25:00Z", di: ["panduan"], id: "Ditambah: Rainfall & Blossoms akan rerun di versi 3.1. Dibetulkan: Epiphany Crystal juga bisa dipakai di banner rerun itu, bukan cuma di banner 4-star terbatas.", en: "Added: Rainfall & Blossoms gets a rerun in version 3.1. Corrected: Epiphany Crystals also work on that rerun banner, not only on limited 4-star banners." },
+    { waktu: "2027-01-02T05:25:00Z", di: ["panduan"], id: "Ditambah: Rainfall & Blossoms akan rerun di versi 3.1. Dibetulkan: Epiphany Crystal juga berlaku di banner rerun itu, dan Lingering Crystal juga di banner rerun 4-star.", en: "Added: Rainfall & Blossoms gets a rerun in version 3.1. Corrected: Epiphany Crystals also work on that rerun banner, and Lingering Crystals also work on 4-star rerun banners." },
   ],
   // Gambar utama dari App Store (21 Des 2026).
   gambarAtas: { src: "/assets/catatan/nikki-atas.webp", besar: "/assets/catatan/nikki-atas-1200.webp", lebar: 768, tinggi: 353 },
@@ -59,8 +59,8 @@ export default {
     },
     {
       sampai: "2027-01-19T01:59:00Z",
-      id: ["Rerun Rainfall & Blossoms sampai 19 Januari, 08.59 WIB", "Lewat Resonance Blossom on the Breeze, mulai sesudah update versi 3.1 pada 5 Januari (UTC-7). Outfit 4-star Grains of Yesterday juga ada di sana, dan hitungan Resonance lamamu dilanjutkan."],
-      en: ["Rainfall & Blossoms rerun until 19 January, 01:59 UTC", "In the Resonance Blossom on the Breeze, starting after the version 3.1 update on 5 January (UTC-7). The 4-star outfit Grains of Yesterday is there too, and your earlier Resonance count carries over."],
+      id: ["Rerun Rainfall & Blossoms sampai 19 Januari, 08.59 WIB", "Lewat Resonance Blossom on the Breeze, mulai sesudah update versi 3.1 pada 5 Januari (UTC-7). Outfit 4-star Grains of Yesterday juga ada di sana. Dua outfit 4-star lain, Starry Nocturne dan Formless Truth, rerun di jadwal yang sama lewat Starbound Road dan Unshrouded Splendor. Hitungan Resonance lamamu dilanjutkan."],
+      en: ["Rainfall & Blossoms rerun until 19 January, 01:59 UTC", "In the Resonance Blossom on the Breeze, starting after the version 3.1 update on 5 January (UTC-7). The 4-star outfit Grains of Yesterday is there too. Two other 4-star outfits, Starry Nocturne and Formless Truth, rerun on the same schedule in Starbound Road and Unshrouded Splendor. Your earlier Resonance count carries over."],
     },
   ],
   ejaan: [
@@ -75,8 +75,8 @@ export default {
     {
       judul: { id: "Outfit 5-star yang sudah pernah rerun", en: "5-star outfits that have had a rerun" },
       ket: {
-        id: "Sampai versi 3.0 ada 11 outfit yang kembali, masing-masing sekali, dan selalu di paruh kedua versi. Sejak 2026 jaraknya sekitar 12 sampai 20 bulan dari debutnya.",
-        en: "Up to version 3.0, 11 outfits have returned, once each and always in the second half of a version. Since 2026 the gap has been about 12 to 20 months after the debut.",
+        id: "Sampai versi 3.0 ada 11 outfit yang kembali, masing-masing sekali, dan selalu di paruh kedua versi. Sejak 2026 jaraknya sekitar 12 sampai 20 bulan dari debutnya. Di versi 3.1, rerun-nya mulai bersama versi itu.",
+        en: "Up to version 3.0, 11 outfits have returned, once each and always in the second half of a version. Since 2026 the gap has been about 12 to 20 months after the debut. In version 3.1 the rerun starts with the version itself.",
       },
       baris: [
         { nama: "Echoed Dreams", id: "Debut 1.9, rerun 3.0 (masih berjalan). Ability: Dance of Verses.", en: "Debut 1.9, rerun 3.0 (running now). Ability: Dance of Verses." },
@@ -133,7 +133,7 @@ export default {
         { nama: { id: "Hitungan saat rerun", en: "Counts during a rerun" }, id: "Jumlah Resonance dari banner pertamanya dilanjutkan, bukan mulai dari nol. Jadi hadiah 160 kali bisa langsung diklaim kalau dulu sudah tercapai.", en: "The number of attempts from the first banner carries over instead of starting at zero. If you already reached 160 back then, you can claim that reward right away." },
         { nama: "Star Crown", id: "Jenis baru di 3.0. Where Stars Shine Again memberi satu piece tambahan di 50, 110, 200, dan 240 kali. Lewat Ocean's Blessing kamu memilih satu piece yang pasti keluar di 5 perolehan Star Crown pertama.", en: "A new type in 3.0. Where Stars Shine Again gives one extra piece at 50, 110, 200 and 240 attempts. With Ocean's Blessing you pick one piece that you will get for the first 5 Star Crown drops." },
         { nama: "Epiphany Crystal", id: "Untuk banner 4-star terbatas. Di versi 3.1 juga bisa dipakai di banner rerun Blossom on the Breeze. Yang belum terpakai tidak hangus.", en: "For limited 4-star banners. In version 3.1 they also work on the Blossom on the Breeze rerun banner. Unused ones do not expire." },
-        { nama: "Lingering Crystal", id: "Ada sejak 16 Desember 2026, hanya untuk banner rerun 5-star dan Star Crown.", en: "Available since 16 December 2026, only for 5-star and Star Crown rerun banners." },
+        { nama: "Lingering Crystal", id: "Ada sejak 16 Desember 2026, untuk banner rerun 5-star dan Star Crown. Di versi 3.1 juga bisa dipakai di banner rerun 4-star Starbound Road dan Unshrouded Splendor.", en: "Available since 16 December 2026, for 5-star and Star Crown rerun banners. In version 3.1 they also work on the 4-star rerun banners Starbound Road and Unshrouded Splendor." },
         { nama: { id: "Jumlah piece", en: "Number of pieces" }, id: "Sesudah masukan pemain di versi 1.5, developer berjanji satu outfit 5-star tidak akan punya lebih dari 11 piece.", en: "After player feedback in version 1.5, the developer promised that a 5-star outfit will never have more than 11 pieces." },
       ],
     },
