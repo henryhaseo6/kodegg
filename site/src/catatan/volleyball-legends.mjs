@@ -4,7 +4,7 @@
 // statistik di situs resminya vbl.gg (dibaca 19 Des 2026, filter bawaan). Nama style, ability, dan mode
 // verbatim. Update 67 (25 Apr 2026) tak ada di salinan Discord, jadi isinya dari event Roblox-nya.
 // TSO = TIMESKIP OKAZU, TSK = TIMESKIP KYAMO, TSH = TIMESKIP HINTO. Harga Robux, nama staf, dan pemenang
-// tak ditulis. Tak ada yang kami uji di dalam game. Ditambah #announcements, #sub-announcements, dan #codes 23 sampai 26 Des 2026, serta event Roblox "AKARI AND JINKO!!!" dan "ENCHO AND HIDARI RETURN". Pengumuman IKASAMA (27 Des 2026) dan event Roblox "HAKKA AND YOGAN" menyusul, lalu Santa dan Elves yang lebih sering datang (#sub-announcements, 28 Des 2026) dan MIKAGE & MAMORI (#announcements, 28 Des 2026). RONIN & THE TWINS dari event Roblox "RONIN AND TWINS" (29 Des 2026). KIJO dari #announcements dan event Roblox "KIJO RETURNS!" (30 Des 2026). KORUTO dari #announcements dan event Roblox "KORUTO IS BACK!" (1 Jan 2027), COAL MAN dan stok AKARI dari #sub-announcements (31 Des 2026). Semua style kembali bersamaan dari #announcements (31 Des 2026), KUMO dari event Roblox "KUMO IS BACK" (2 Jan 2027).
+// tak ditulis. Tak ada yang kami uji di dalam game. Ditambah #announcements, #sub-announcements, dan #codes 23 sampai 26 Des 2026, serta event Roblox "AKARI AND JINKO!!!" dan "ENCHO AND HIDARI RETURN". Pengumuman IKASAMA (27 Des 2026) dan event Roblox "HAKKA AND YOGAN" menyusul, lalu Santa dan Elves yang lebih sering datang (#sub-announcements, 28 Des 2026) dan MIKAGE & MAMORI (#announcements, 28 Des 2026). RONIN & THE TWINS dari event Roblox "RONIN AND TWINS" (29 Des 2026). KIJO dari #announcements dan event Roblox "KIJO RETURNS!" (30 Des 2026). KORUTO dari #announcements dan event Roblox "KORUTO IS BACK!" (1 Jan 2027), COAL MAN dan stok AKARI dari #sub-announcements (31 Des 2026). Semua style kembali bersamaan dari #announcements (31 Des 2026), KUMO dari event Roblox "KUMO IS BACK" dan Update 103 dari #announcements (2 Jan 2027).
 import { topik } from "./voli-topik.mjs";
 
 export default {
@@ -22,9 +22,12 @@ export default {
   },
   gambarMilik: "Volleyball Game Group",
   gambarAsal: { id: "dari Discord resminya", en: "comes from its official Discord" },
-  diperbarui: "2027-01-02T17:10:00Z",
+  diperbarui: "2027-01-02T17:14:00Z",
   revisi: [
-    { waktu: "2027-01-02T17:10:00Z", di: ["panduan"], id: "Dibetulkan: KUMO sudah kembali sejak 2 Januari, bersama Masteries-nya. Ditambah: semua style sempat kembali bersamaan di acara Tahun Baru.", en: "Corrected: KUMO has been back since 2 January, along with Masteries. Added: every style returned at once during the New Year event." },
+    { waktu: "2027-01-02T17:14:00Z", di: ["panduan"], id: "Dibetulkan: KUMO sudah kembali sejak 2 Januari. Ditambah: Masteries KUMO, 2X Lucky sampai 4 Januari, 23.30 WIB, dan semua style yang sempat kembali bersamaan di acara Tahun Baru.", en: "Corrected: KUMO has been back since 2 January. Added: KUMO's Masteries, 2X Lucky until 4 January, 16:30 UTC, and every style returning at once during the New Year event." },
+    { waktu: "2027-01-02T17:14:00Z", di: ["masteries"], id: "Ditambah: KUMO punya Masteries sejak Update 103, dengan hadiah lucky spin, rain emote, dan jersey.", en: "Added: KUMO has had Masteries since Update 103, with lucky spins, a rain emote and a jersey as rewards." },
+    { waktu: "2027-01-02T17:14:00Z", di: ["spins-pity"], id: "Ditambah: style dari acara Tahun Baru mendapat NEW YEARS tag. Dibetulkan: KUMO sudah kembali lewat update biasa.", en: "Added: styles from the New Year event get a NEW YEARS tag. Corrected: KUMO has now returned in a normal update." },
+    { waktu: "2027-01-02T17:14:00Z", di: ["ikasama"], id: "Dibetulkan: RONIN juga sempat kembali di acara Tahun Baru, dan kode lucky spin yang masih berlaku sekarang UPDATE_103 dan KUMO_RETURNS.", en: "Corrected: RONIN also returned during the New Year event, and the lucky spin codes that still work are now UPDATE_103 and KUMO_RETURNS." },
     { waktu: "2027-01-01T17:31:00Z", di: ["panduan"], id: "Ditambah: KORUTO kembali selama 24 jam, sampai 2 Januari, 23.30 WIB, dan COAL MAN dari acara Tahun Baru. Dibetulkan: update mingguan berikutnya 2 Januari, bukan 1 Januari.", en: "Added: KORUTO is back for 24 hours, until 2 January, 16:30 UTC, and COAL MAN from the New Year event. Corrected: the next weekly update is on 2 January, not 1 January." },
     { waktu: "2026-12-30T17:22:00Z", di: ["panduan"], id: "Ditambah: KIJO kembali selama 24 jam, sampai 31 Desember, 23.30 WIB, dengan hadiah harian yang baru.", en: "Added: KIJO is back for 24 hours, until 31 December, 16:30 UTC, with a new daily gift." },
     { waktu: "2026-12-29T17:15:00Z", di: ["panduan"], id: "Ditambah: RONIN dan THE TWINS (AKUTO dan OKURO) kembali selama 24 jam, sampai 30 Desember, 23.30 WIB, dengan hadiah harian yang baru.", en: "Added: RONIN and THE TWINS (AKUTO and OKURO) are back for 24 hours, until 30 December, 16:30 UTC, with a new daily gift." },
@@ -40,6 +43,11 @@ export default {
     en: "Volleyball Legends is a volleyball game on Roblox by Volleyball Game Group. You use spins to get styles and abilities, then play casual matches or Ranked. It launched in January 2025 as Haikyuu Legends and has passed 4.3 billion visits. Its codes give lucky spins, and you need level 15 to use them.",
   },
   mendatang: [
+    {
+      sampai: "2027-01-04T16:30:00Z",
+      id: ["2X Lucky sampai 4 Januari, 23.30 WIB", "Pity SECRET turun dari 200 ke 100, dan peluang style serta ability SECRET naik dari 0,5% ke 1%. KUMO juga sedang kembali."],
+      en: ["2X Lucky until 4 January, 16:30 UTC", "SECRET pity drops from 200 to 100, and the chance of a SECRET style or ability goes from 0.5% to 1%. KUMO is back too."],
+    },
     {
       sampai: "2027-01-05T16:30:00Z",
       id: ["Style masih berganti sampai 5 Januari", "Berikutnya 3 dan 5 Januari. Namanya dirahasiakan."],
@@ -86,10 +94,11 @@ export default {
         { nama: "Update 102", id: "26 Desember, 23.30 WIB. Membawa ENCHO, HIDARI, 3 bundle baru, dan kode baru.", en: "26 December, 16:30 UTC. It brought ENCHO, HIDARI, 3 new bundles and new codes." },
         { nama: { id: "Hadiah harian", en: "Daily gifts" }, id: "Satu hadiah gratis dan satu hadiah quest tiap hari, 25 sampai 31 Desember.", en: "One free gift and one quest gift every day, 25 to 31 December." },
         { nama: { id: "Style rahasia berikutnya", en: "The next secret styles" }, id: "3 dan 5 Januari. Tingkatnya belum diumumkan.", en: "3 and 5 January. No rarity has been announced yet." },
-        { nama: "2X Lucky", id: "Sampai 1 Januari, 12.00 WIB, tanpa jeda.", en: "Until 1 January, 05:00 UTC, without a break." },
+        { nama: "2X Lucky", id: "Sampai 1 Januari, 14.00 WIB, tanpa jeda. Ada lagi dari 2 sampai 4 Januari, 23.30 WIB.", en: "Until 1 January, 07:00 UTC, without a break. It is back from 2 to 4 January, 16:30 UTC." },
         { nama: "Gingerbread Bundle", id: "Sampai 31 Desember, 23.30 WIB.", en: "Until 31 December, 16:30 UTC." },
         { nama: "Nutcracker Bundle", id: "Stoknya cuma 5k. Tanggal berakhirnya tidak disebut.", en: "Only 5k in stock. No end date was given." },
         { nama: "The Classics Revisited Bundle", id: "Sampai 9 Januari, 23.30 WIB. Stoknya cuma 5k.", en: "Until 9 January, 16:30 UTC. Only 5k in stock." },
+        { nama: "New Year Bundle", id: "Sampai 9 Januari, 23.30 WIB.", en: "Until 9 January, 16:30 UTC." },
         { nama: "Krampus Bundle", id: "Tetap ada sesudah Update 102. Tanggal berakhirnya tidak disebut.", en: "Stays after Update 102. No end date was given." },
         { nama: "LEAD FEET", id: "Ada di daftar ability sampai 9 Januari, menggantikan MAGNETIC PULL.", en: "In the ability pool until 9 January, replacing MAGNETIC PULL." },
       ],
@@ -111,7 +120,7 @@ export default {
       judul: { id: "Kapan tiap style terakhir kembali", en: "When each style was last available" },
       ket: { id: "Style terbatas kembali bergiliran, biasanya 1 atau 2 minggu. Style yang sudah kamu dapat tetap jadi milikmu. Di luar tanggal di bawah, semua style sempat kembali bersamaan di acara Tahun Baru, 31 Desember 2026, 23.30 WIB sampai 1 Januari 2027, 14.00 WIB.", en: "Limited styles return in turns, usually for 1 or 2 weeks. Once you have a style, you keep it. Besides the dates below, every style returned at once during the New Year event, from 31 December 2026, 16:30 UTC to 1 January 2027, 07:00 UTC." },
       baris: [
-        { nama: "KUMO", id: "Sejak 2 Januari 2027, bersama Masteries-nya. Tanggal perginya belum diumumkan. Sebelumnya 13 sampai 27 Juni 2026, rilis pertamanya.", en: "Since 2 January 2027, along with Masteries. No leaving date has been announced. Before that, 13 to 27 June 2026, its first release." },
+        { nama: "KUMO", id: "Sejak 2 Januari 2027, dan sekarang punya Masteries sendiri. Tanggal perginya belum diumumkan. Sebelumnya 13 sampai 27 Juni 2026, rilis pertamanya.", en: "Since 2 January 2027, now with his own Masteries. No leaving date has been announced. Before that, 13 to 27 June 2026, its first release." },
         { nama: "KORUTO", id: "1 sampai 2 Januari 2027, selama 24 jam. Sebelumnya 28 November sampai 12 Desember 2026, rilis pertamanya.", en: "1 to 2 January 2027, for 24 hours. Before that, 28 November to 12 December 2026, its first release." },
         { nama: "IKASAMA", id: "27 Desember 2026 sampai 1 Januari 2027, rilis pertamanya.", en: "27 December 2026 to 1 January 2027, its first release." },
         { nama: "KIJO", id: "30 sampai 31 Desember 2026, selama 24 jam. Sebelumnya 24 Oktober sampai 7 November 2026.", en: "30 to 31 December 2026, for 24 hours. Before that, 24 October to 7 November 2026." },
@@ -258,13 +267,14 @@ export default {
     },
     {
       judul: { id: "Hadiah Mastery", en: "Mastery rewards" },
-      ket: { id: "Selesaikan tantangan satu style untuk menaikkannya sampai level 5. Semua tantangannya ada di halaman Masteries.", en: "Complete a style's challenges to raise it to level 5. The Masteries page lists every challenge." },
+      ket: { id: "Selesaikan tantangan satu style untuk menaikkannya sampai level 5. Tantangannya ada di halaman Masteries, kecuali milik KUMO yang masih baru.", en: "Complete a style's challenges to raise it to level 5. The Masteries page lists the challenges, except for KUMO's, which are new." },
       baris: [
         { nama: "HAKKA", kelas: "masteries", id: "Level 1 klon terisi 10% lebih cepat, level 2 klon dengan blok maksimal, level 3 playercard, level 4 klon dengan spike maksimal, level 5 klon kedua.", en: "Level 1 clones charge 10% faster, level 2 clones get max block, level 3 a playercard, level 4 clones get max spike, level 5 a 2nd clone." },
         { nama: "MAMORI", kelas: "masteries", id: "Level 1 PERFECT PARRY, level 2 kecepatan +15%, level 3 PARRY DASH, level 4 blok +10%, level 5 waktu parry 15% lebih longgar.", en: "Level 1 PERFECT PARRY, level 2 +15% speed, level 3 PARRY DASH, level 4 +10% block, level 5 a 15% longer parry window." },
         { nama: "AKARI", kelas: "masteries", id: "Level 1 dan 2 charge speed +15%, level 3 tambahan tenaga spike dari dash yang tepat waktu, level 4 charge speed +10%, level 5 Double Dash.", en: "Levels 1 and 2 +15% charge speed, level 3 a spike boost from a well-timed dash, level 4 +10% charge speed, level 5 Double Dash." },
         { nama: "RONIN", kelas: "masteries", id: "Level 1 servis lebih kuat, level 2 kecepatan +5%, level 3 katana bisa disarungkan, level 4 spike biasa lebih kuat, level 5 spike lebih kuat lagi.", en: "Level 1 a stronger serve, level 2 +5% speed, level 3 lets you sheathe the katana, level 4 a stronger base spike, level 5 an even stronger spike." },
         { nama: { id: "9 style SECRET", en: "9 SECRET styles" }, kelas: "masteries", id: "KAZANA, JINKO, HIDARI, YOGAN, TAICHOU, SHIRO, ROKETTO, TIMESKIP HINTO, dan TIMESKIP OKAZU memberi lucky spin, kosmetik, player card, dan title.", en: "KAZANA, JINKO, HIDARI, YOGAN, TAICHOU, SHIRO, ROKETTO, TIMESKIP HINTO and TIMESKIP OKAZU give lucky spins, cosmetics, player cards and titles." },
+        { nama: "KUMO", kelas: "masteries", id: "Baru di Update 103: lucky spin, rain emote, dan jersey KUMO.", en: "New in Update 103: lucky spins, a rain emote and KUMO's own jersey." },
       ],
     },
     {
@@ -814,8 +824,8 @@ export default {
     },
     {
       soal: "update",
-      id: ["Update biasanya keluar Sabtu malam", "Jamnya 23.30 WIB, atau 22.30 WIB saat Amerika memakai jam musim panas. Update 103 keluar 2 Januari, bersama kembalinya KUMO."],
-      en: ["Updates usually arrive on Saturday", "They come out at 16:30 UTC, or 15:30 UTC during US daylight saving time. Update 103 came out on 2 January, along with the return of KUMO."],
+      id: ["Update biasanya keluar Sabtu malam", "Jamnya 23.30 WIB, atau 22.30 WIB saat Amerika memakai jam musim panas. Update 103 keluar 2 Januari. Isinya Masteries untuk KUMO, 2X Lucky, dan kode baru."],
+      en: ["Updates usually arrive on Saturday", "They come out at 16:30 UTC, or 15:30 UTC during US daylight saving time. Update 103 came out on 2 January with Masteries for KUMO, 2X Lucky and new codes."],
     },
     {
       id: ["Pilih targetmu sebelum memutar", "Di menu spin kamu bisa memilih style SECRET yang diincar. Mengganti pilihan tidak menghapus pity yang sudah terkumpul. SECRET yang kamu dapat sebelum pity juga ikut dihitung sebagai Coinflip."],
@@ -830,8 +840,8 @@ export default {
       en: ["Free spins around the update", "Around almost every update the developer hands out lucky spins every 10 minutes, from an hour before to an hour after. Update 101 gave 13 in total. Waiting in an AFK server counts too."],
     },
     {
-      id: ["KUMO akhirnya kembali", "KUMO kalah di keempat voting yang diikutinya sejak November, tapi tetap kembali pada 2 Januari bersama Masteries-nya. Tanggal perginya belum diumumkan."],
-      en: ["KUMO is finally back", "KUMO lost all four polls it was in since November, but still returned on 2 January along with Masteries. No leaving date has been announced."],
+      id: ["KUMO akhirnya kembali", "KUMO kalah di keempat voting yang diikutinya sejak November, tapi tetap kembali pada 2 Januari. Sekarang KUMO juga punya Masteries sendiri. Tanggal perginya belum diumumkan."],
+      en: ["KUMO is finally back", "KUMO lost all four polls it was in since November, but still returned on 2 January. He now has his own Masteries too. No leaving date has been announced."],
     },
     {
       id: ["Latihan tanpa tekanan", "Practice Mode punya mesin bola dan bot dengan tingkat kesulitan yang bisa diatur. Antrean casual dari 1v1 sampai 4v4 juga tidak mengubah ELO-mu."],

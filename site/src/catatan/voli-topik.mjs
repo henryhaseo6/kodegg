@@ -20,8 +20,8 @@ const ikasama = {
       en: "IKASAMA was available from 27 December 2026 to 1 January 2027, 16:30 UTC. That was his first release, and no return date has been announced. He was not part of the daily Christmas change.",
       foto: [g("poster-ikasama", "Poster resmi IKASAMA", "The official IKASAMA poster")] },
     { nama: n("Peluang dan pity-nya", "Odds and pity"),
-      id: "Selama 27 Desember sampai 1 Januari, IKASAMA satu-satunya EVO di jadwal resminya. Untuk EVO, putar Lucky Style Spins, bukan spin biasa.",
-      en: "From 27 December to 1 January, IKASAMA was the only EVO on the official schedule. For an EVO, use Lucky Style Spins, not regular spins.",
+      id: "Selama 27 Desember sampai 1 Januari, IKASAMA satu-satunya EVO di jadwal resminya, kecuali di acara Tahun Baru saat semua style kembali. Untuk EVO, putar Lucky Style Spins, bukan spin biasa.",
+      en: "From 27 December to 1 January, IKASAMA was the only EVO on the official schedule, except during the New Year event, when every style was back. For an EVO, use Lucky Style Spins, not regular spins.",
       butir: {
         id: ["Selama 2X Lucky: peluang 0,5% per lucky spin, dan pasti dapat di spin ke-200.", "Sesudah 2X Lucky selesai: 0,25%, dan pity-nya kembali ke 400.", "Dengan 50 lucky spin selama 2X Lucky, peluangnya sekitar 22%. Dengan 100, sekitar 39%.", "Di bawah level 15, peluangnya tertulis 0%. Simpan spin-mu sampai level itu."],
         en: ["During 2X Lucky: a 0.5% chance per lucky spin, and a guarantee at spin 200.", "After 2X Lucky: 0.25%, and the pity goes back to 400.", "With 50 lucky spins during 2X Lucky you have about a 22% chance. With 100, about 39%.", "Below level 15, the game shows a 0% chance. Save your spins until then."],
@@ -132,8 +132,8 @@ const ikasama = {
         en: ["He moves slowly, so you have to stand in the right place from the start.", "Many players feel his serve is slower than other styles with a full serve bar.", "His cards do not work while serving.", "Revenge and Spike Robbery need a successful receive first."],
       } },
     { nama: n("Apakah layak dikejar?", "Is he worth it?"),
-      id: "Kalau IKASAMA kembali, ia layak kalau pity EVO-mu sudah hampir penuh dan kamu suka bermain tipuan. Kalau masih jauh, beberapa penjawab dan pemain menyarankan menyimpan spin untuk RONIN. RONIN terakhir tersedia selama 24 jam, dari 29 sampai 30 Desember, 23.30 WIB. Tanggal kembalinya belum diumumkan.",
-      en: "If IKASAMA returns: yes, if your EVO pity is almost full and you enjoy tricking people. If you are far away, several helpers and players would save their spins for RONIN. RONIN was last available for 24 hours, from 29 to 30 December, 16:30 UTC. His next return has not been announced.",
+      id: "Kalau IKASAMA kembali, ia layak kalau pity EVO-mu sudah hampir penuh dan kamu suka bermain tipuan. Kalau masih jauh, beberapa penjawab dan pemain menyarankan menyimpan spin untuk RONIN. RONIN kembali dari 29 sampai 30 Desember, 23.30 WIB, lalu sekali lagi bersama semua style di acara Tahun Baru. Belum ada tanggal kembali berikutnya.",
+      en: "If IKASAMA returns: yes, if your EVO pity is almost full and you enjoy tricking people. If you are far away, several helpers and players would save their spins for RONIN. RONIN was back from 29 to 30 December, 16:30 UTC, and once more with every other style during the New Year event. His next return has not been announced.",
       butir: {
         id: ["Statistik resmi 29 Desember: menang 52,13% dan MVP 40,19%.", "ENCHO, EVO satunya, lebih tinggi: menang 58,68% dan MVP 43,28%.", "IKASAMA baru dipakai 0,04% pemain, jadi angkanya masih gampang berubah."],
         en: ["Official statistics on 29 December: 52.13% wins and 40.19% MVP.", "ENCHO, the other EVO, is higher: 58.68% wins and 43.28% MVP.", "Only 0.04% of players use IKASAMA so far, so his numbers can still move easily."],
@@ -142,8 +142,8 @@ const ikasama = {
       id: "Simpan spin-nya untuk style berikutnya. Kode baru bisa dipakai mulai level 15.",
       en: "Save the spins for the next style. Codes only work from level 15.",
       butir: {
-        id: ["Kode DAILY_RETURNS dan ENCHO_IS_BACK, masing-masing 5 Lucky Style Spins, sampai 2 Januari.", "Level Rewards: 1 Lucky Style Spin di level 5, 10, 20, 25, 35, dan 40.", "Kode kilat di Discord resminya saat acara malam. Biasanya cuma berlaku 10 menit sampai sekitar 2 jam."],
-        en: ["The codes DAILY_RETURNS and ENCHO_IS_BACK, 5 Lucky Style Spins each, until 2 January.", "Level Rewards: 1 Lucky Style Spin at levels 5, 10, 20, 25, 35 and 40.", "Flash codes on the official Discord during its events. They usually last only 10 minutes to about 2 hours."],
+        id: ["Kode UPDATE_103 dan KUMO_RETURNS, masing-masing 5 Lucky Style Spins, sampai 9 Januari.", "Level Rewards: 1 Lucky Style Spin di level 5, 10, 20, 25, 35, dan 40.", "Kode kilat di Discord resminya saat acara malam. Biasanya cuma berlaku 10 menit sampai sekitar 2 jam."],
+        en: ["The codes UPDATE_103 and KUMO_RETURNS, 5 Lucky Style Spins each, until 9 January.", "Level Rewards: 1 Lucky Style Spin at levels 5, 10, 20, 25, 35 and 40.", "Flash codes on the official Discord during its events. They usually last only 10 minutes to about 2 hours."],
       } },
   ],
 };
