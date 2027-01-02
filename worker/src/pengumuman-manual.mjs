@@ -1660,6 +1660,7 @@ export const PENGUMUMAN_MANUAL = [
     // Tanpa batas waktu untuk kodenya: "WINTER EVENT ENDS JANUARY 5" di pengumuman yang sama cuma untuk event Snowflakes-nya.
     { game: "my-kpop-shop", nama: "My KPOP Shop", grup: "886777899", post: "7895dd3a-1a2a-40a2-a1cb-292ab803b9f6", waktu: "2027-01-01T19:09:43.456Z", teks: "UPDATE IS LIVE!\nCODE: HAPPY2027 FOR 2X 30M LUCK", kode: [{ code: "HAPPY2027", reward: "2X 30M LUCK" }] },
     { game: "runaways", nama: "RUNAWAYS", grup: "32943081", post: "0871352f-7999-4366-862d-8ec07d36a819", waktu: "2027-01-01T22:13:33.375Z", teks: "SPECIAL CODE: NEWYEAR for 6,000 Credz", kode: [{ code: "NEWYEAR", reward: "6,000 Credz" }] },
+    { game: "climb-keyboard-dumpling-tower", nama: "Climb Keyboard Dumpling Tower", grup: "1102401090", post: "baa4cb5f-bbed-49a9-87de-bcc34919f85c", waktu: "2027-01-01T20:34:03.475Z", teks: "Code NEWYEAR2027 = FREE Classic World Crate!", kode: [{ code: "NEWYEAR2027", reward: "FREE Classic World Crate" }] },
     { game: "ishin", nama: "Ishin", grup: "125172787", post: "7113548c-5261-4498-9094-a78a8be5b593", waktu: "2026-12-31T16:52:19.969Z", teks: "HAPPY NEW YEAR\nCODE: NEWYEARS", kode: [{ code: "NEWYEARS" }] },
     // Den menulisnya "100million"; ejaan resminya huruf besar.
     { game: "sail-and-sink-simulator", nama: "Sail and Sink Simulator", grup: "32500444", post: "88a3cd99-2c04-4435-917a-e0e5231e119e", waktu: "2026-11-23T20:18:24Z", teks: "As a little thank you, I added a new code: 100MILLION\nFeel free to redeem it for a bonus reward!", kode: [{ code: "100MILLION" }] },
