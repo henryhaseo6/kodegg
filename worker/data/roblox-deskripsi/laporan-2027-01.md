@@ -599,3 +599,53 @@ Kode:
 - BARU · **2027** — hadiah: free $10,000 — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
 Catatan AI: Hadiah 'a free $10,000' dipotong menjadi 'free $10,000'. 'Next code at 30,000 Likes' adalah target like, bukan kode, sehingga tidak diambil.
 
+## 2027-01-02 03:16 UTC — API (claude-haiku-5-5)
+Dibaca 3 deskripsi · 2 kode · 2 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **50KCCU** · Build a Monster Engine — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **2MVISITS** · Build a Monster Engine — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### Build a Monster Engine · 36408 pemain · [deskripsi](https://www.roblox.com/games/94210758541141/)
+Versi 2027-01-02 03:01 UTC · berubah +15/−15 baris
+  + `☄️ UPDATE 1: A meteor crashes down every 15 minutes`
+  + `🗺️ New on the map: Landmark City and a fairground`
+  + `Start with a lawn mower. Build an engine that can drag the Titanic.`
+  + `How to play:`
+  + `🚗 Drag cars to the crusher`
+  + `🔧 Grab the engine parts that fall out`
+  + `⚙️ Put up to 4 engines on one vehicle`
+  + `🗼 Drag bigger stuff, like the Eiffel Tower`
+  + `🏁 Race other players`
+  + `🏛️ Build a museum that pays you while you're offline`
+  + `🛸 Limited vehicles are numbered and never restock`
+  + `🎄 Christmas event ends January 3`
+  − `New: red against blue tug of war. New Year ball drop December 31 at 2 PM EST.`
+  − `Crush cars, grab the engine parts that fall out and build an engine strong enough to drag the Titanic.`
+  − `🕰️ New: Big Ben, the Tower of Pisa and a frozen mammoth`
+  − `🎄 Christmas event until January 3`
+  − `🎅 Santa crashed his sleigh. Find it, drag it home and fix it to drive it`
+  − `🎁 Crush anything to get presents. Trade them for lights, antlers and more`
+  − `🗼 A free mini statue for your vehicle every day`
+  − `You start on a lawn mower with 13 hp. Crush something and parts fall out. Put them on your engine and go drag something bigger.`
+  − `52 things to drag, from a crate to the Statue of Liberty and the Titanic`
+  − `21 vehicles, from a lawn mower to a couch, and 10 engines. Put 4 on one vehicle`
+  − `Race other players`
+  − `Rare loot drops every few minutes. The first one to hook it keeps it`
+Kode:
+- BARU · **50KCCU** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **2MVISITS** — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+Catatan AI: Kode diambil dari baris 'Codes:' dengan pemisah koma. Hadiah tidak disebutkan.
+
+### Southwest Florida · 1143 pemain · [deskripsi](https://www.roblox.com/games/5104202731/)
+Versi 2027-01-02 03:01 UTC · berubah +0/−1 baris
+  − `✨Merry Christmas, Happy Holidays, and Happy New Year! Enjoy a 20% discount sale on ALL gamepasses and in-game money purchases until January `
+Kode: tidak ada
+Catatan AI: Deskripsi tidak memuat kode redeem.
+
+### STAND OUT · 40236 pemain · [deskripsi](https://www.roblox.com/games/128828638194450/)
+Versi 2027-01-02 03:01 UTC · berubah +0/−1 baris
+  − `STEEL BLOCK RUN! UPDATE 3!`
+Kode: tidak ada
+Catatan AI: 'NEXT CODE AT 350K LIKES' adalah target like, bukan kode, sehingga tidak diambil.
+

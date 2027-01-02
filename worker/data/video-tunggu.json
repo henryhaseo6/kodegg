@@ -364,6 +364,39 @@
     }
    ]
   },
+  "roblox:climb-keyboard-dumpling-tower": {
+   "nama": "Climb Keyboard Dumpling Tower",
+   "slug": "climb-keyboard-dumpling-tower",
+   "pemain": 14043,
+   "jenis": "baru",
+   "sejak": "2027-01-02T02:06:53.126Z",
+   "kode": [
+    {
+     "code": "NEWYEAR2027",
+     "reward": "FREE Classic World Crate",
+     "baru": true,
+     "resmi": true,
+     "s": "126ee927b8",
+     "putusan": "ok"
+    },
+    {
+     "code": "RELEASE",
+     "reward": "1,000 Stars",
+     "resmi": true,
+     "s": "55a9d143aa",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "code": "NEWYEAR2027",
+     "reward": "FREE Classic World Crate",
+     "sejak": "2027-01-01T20:34:03.475Z",
+     "resmi": true,
+     "date": "2027-01-01T20:34:03.475Z"
+    }
+   ]
+  },
   "roblox:skibidi-tower-defense": {
    "nama": "Skibidi Tower Defense",
    "slug": "skibidi-tower-defense",
@@ -811,6 +844,142 @@
      "sejak": "2027-01-01T19:09:43.456Z",
      "resmi": true,
      "date": "2027-01-01T19:09:43.456Z"
+    }
+   ]
+  },
+  "roblox:survive-zombie-arena": {
+   "nama": "Survive Zombie Arena",
+   "slug": "survive-zombie-arena",
+   "pemain": 4722,
+   "jenis": "baru",
+   "sejak": "2027-01-02T02:06:53.126Z",
+   "kode": [
+    {
+     "code": "2026OG",
+     "reward": null,
+     "baru": true,
+     "s": "79130e4af9",
+     "putusan": "ok"
+    },
+    {
+     "code": "HAPPYNEWYEAR",
+     "reward": null,
+     "baru": true,
+     "s": "81b2134dcf",
+     "putusan": "ok"
+    },
+    {
+     "code": "SZA1YEAR",
+     "reward": "Double Anniversary Crates",
+     "s": "ca44b458a3",
+     "putusan": "ok"
+    },
+    {
+     "code": "JINGLE",
+     "reward": "Double Snowflakes",
+     "s": "9bb0d83c54",
+     "putusan": "ok"
+    },
+    {
+     "code": "CYBER",
+     "reward": "2x Credits Boost for (24 Hours)",
+     "s": "9acf5dac9d",
+     "putusan": "ok"
+    },
+    {
+     "code": "DUNGEONS",
+     "reward": "2x Spooky Free Spins",
+     "s": "f5f2ac897e",
+     "putusan": "ok"
+    },
+    {
+     "code": "SPOOKY",
+     "reward": "2x Candy Corn XP for (12 Hours)",
+     "s": "bd85fe29df",
+     "putusan": "ok"
+    },
+    {
+     "code": "UPDATEDAYSWAG",
+     "reward": "1069 Credits, Bloodmoon Crate",
+     "s": "99474f79b8",
+     "putusan": "ok"
+    },
+    {
+     "code": "DELAY",
+     "reward": "2500 Credits, Bloodmoon Crate",
+     "s": "1a18c2d4ed",
+     "putusan": "ok"
+    },
+    {
+     "code": "GALACTIC",
+     "reward": "2x Void Shard (24 Hours)",
+     "s": "0c057b0d91",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "code": "2026OG",
+     "reward": "",
+     "denSejak": "2027-01-01T23:01:09.365Z",
+     "firstSeenAt": "2027-01-02T02:01:47.388Z",
+     "lemah": true,
+     "date": "2027-01-01T23:01:09.365Z"
+    },
+    {
+     "code": "HAPPYNEWYEAR",
+     "reward": "",
+     "denSejak": "2027-01-01T23:01:09.365Z",
+     "firstSeenAt": "2027-01-02T02:01:47.388Z",
+     "lemah": true,
+     "date": "2027-01-01T23:01:09.365Z"
+    }
+   ]
+  },
+  "roblox:kalye": {
+   "nama": "Kalye",
+   "slug": "kalye",
+   "pemain": 4280,
+   "jenis": "baru",
+   "sejak": "2027-01-02T02:06:53.126Z",
+   "kode": [
+    {
+     "code": "AKYAT",
+     "reward": "₱5,000 and 2 rerolls",
+     "baru": true,
+     "resmi": true,
+     "s": "5050ca4bb8",
+     "putusan": "ok"
+    },
+    {
+     "code": "PASYAL",
+     "reward": "₱5,000 and 2 rerolls",
+     "resmi": true,
+     "s": "ddb1f83073",
+     "putusan": "ok"
+    },
+    {
+     "code": "WATAWAT",
+     "reward": "₱5,000 and 2 rerolls",
+     "resmi": true,
+     "s": "3338ef7fd6",
+     "putusan": "ok"
+    },
+    {
+     "code": "SUGOD",
+     "reward": "₱5,000 and 2 rerolls",
+     "resmi": true,
+     "s": "00089f310d",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "code": "AKYAT",
+     "reward": "₱5,000 and 2 rerolls",
+     "sejak": "2027-01-01T06:01:54.128Z",
+     "resmi": true,
+     "date": "2027-01-01T06:01:54.128Z"
     }
    ]
   },
@@ -1450,234 +1619,41 @@
     }
    ]
   },
-  "roblox:climb-keyboard-dumpling-tower": {
-   "nama": "Climb Keyboard Dumpling Tower",
-   "slug": "climb-keyboard-dumpling-tower",
-   "pemain": 14043,
+  "roblox:build-a-monster-engine": {
+   "nama": "Build a Monster Engine",
+   "slug": "build-a-monster-engine",
+   "pemain": 36408,
    "jenis": "baru",
-   "sejak": "2027-01-02T02:06:53.126Z",
+   "sejak": "2027-01-02T03:17:24.769Z",
    "kode": [
     {
-     "code": "NEWYEAR2027",
-     "reward": "FREE Classic World Crate",
+     "code": "50KCCU",
+     "reward": null,
      "baru": true,
      "resmi": true,
-     "s": "126ee927b8",
+     "s": "02691c14c9",
      "bukti": {
       "sumber": [],
-      "resmi": [
-       {
-        "asal": "Climb Keyboard Dumpling Tower (grup Roblox) (dimasukkan manual)",
-        "waktu": "2027-01-01T20:34:03.475Z",
-        "url": "https://www.roblox.com/communities/1102401090/x#!/announcements/baa4cb5f-bbed-49a9-87de-bcc34919f85c",
-        "teks": "Code NEWYEAR2027 = FREE Classic World Crate!"
-       }
-      ]
-     }
-    },
-    {
-     "code": "RELEASE",
-     "reward": "1,000 Stars",
-     "resmi": true,
-     "s": "55a9d143aa",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "hadiahSumber": "1,000 Stars",
       "resmi": [
        {
         "asal": "deskripsi game di Roblox",
-        "teks": "…for free\n👑 WIN to become King of the tower and top the Wins leaderboard\n\n😌 A cozy, chill keyboard tower obby. Play alone or with friends!\n\n🎁 Free gifts every day, more gifts the longer you play, and codes!\n📱💻🎮 Phone, PC, tablet and console\n\n🎟 Use code RELEASE\n❓ Where do I redeem codes? Tap the Codes button, top right."
+        "teks": "…l out\n⚙️ Put up to 4 engines on one vehicle\n🗼 Drag bigger stuff, like the Eiffel Tower\n🏁 Race other players\n🏛️ Build a museum that pays you while you're offline\n\n🛸 Limited vehicles are numbered and never restock\n🎄 Christmas event ends January 3\n🎁 Codes: 50KCCU, 2MVISITS\n📱 Phone, tablet and PC\n\n⚠️ Exploiting can get you banned"
        }
       ]
      }
-    }
-   ],
-   "titip": [
+    },
     {
-     "code": "NEWYEAR2027",
-     "reward": "FREE Classic World Crate",
-     "sejak": "2027-01-01T20:34:03.475Z",
-     "resmi": true,
-     "date": "2027-01-01T20:34:03.475Z"
-    }
-   ]
-  },
-  "roblox:survive-zombie-arena": {
-   "nama": "Survive Zombie Arena",
-   "slug": "survive-zombie-arena",
-   "pemain": 4722,
-   "jenis": "baru",
-   "sejak": "2027-01-02T02:06:53.126Z",
-   "kode": [
-    {
-     "code": "2026OG",
+     "code": "2MVISITS",
      "reward": null,
      "baru": true,
-     "s": "79130e4af9",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "resmi": []
-     }
-    },
-    {
-     "code": "HAPPYNEWYEAR",
-     "reward": null,
-     "baru": true,
-     "s": "81b2134dcf",
-     "bukti": {
-      "sumber": [
-       "Roblox Den"
-      ],
-      "resmi": []
-     }
-    },
-    {
-     "code": "SZA1YEAR",
-     "reward": "Double Anniversary Crates",
-     "s": "ca44b458a3",
-     "putusan": "ok"
-    },
-    {
-     "code": "JINGLE",
-     "reward": "Double Snowflakes",
-     "s": "9bb0d83c54",
-     "putusan": "ok"
-    },
-    {
-     "code": "CYBER",
-     "reward": "2x Credits Boost for (24 Hours)",
-     "s": "9acf5dac9d",
-     "putusan": "ok"
-    },
-    {
-     "code": "DUNGEONS",
-     "reward": "2x Spooky Free Spins",
-     "s": "f5f2ac897e",
-     "putusan": "ok"
-    },
-    {
-     "code": "SPOOKY",
-     "reward": "2x Candy Corn XP for (12 Hours)",
-     "s": "bd85fe29df",
-     "putusan": "ok"
-    },
-    {
-     "code": "UPDATEDAYSWAG",
-     "reward": "1069 Credits, Bloodmoon Crate",
-     "s": "99474f79b8",
-     "putusan": "ok"
-    },
-    {
-     "code": "DELAY",
-     "reward": "2500 Credits, Bloodmoon Crate",
-     "s": "1a18c2d4ed",
-     "putusan": "ok"
-    },
-    {
-     "code": "GALACTIC",
-     "reward": "2x Void Shard (24 Hours)",
-     "s": "0c057b0d91",
-     "putusan": "ok"
-    }
-   ],
-   "titip": [
-    {
-     "code": "2026OG",
-     "reward": "",
-     "denSejak": "2027-01-01T23:01:09.365Z",
-     "firstSeenAt": "2027-01-02T02:01:47.388Z",
-     "lemah": true,
-     "date": "2027-01-01T23:01:09.365Z"
-    },
-    {
-     "code": "HAPPYNEWYEAR",
-     "reward": "",
-     "denSejak": "2027-01-01T23:01:09.365Z",
-     "firstSeenAt": "2027-01-02T02:01:47.388Z",
-     "lemah": true,
-     "date": "2027-01-01T23:01:09.365Z"
-    }
-   ]
-  },
-  "roblox:kalye": {
-   "nama": "Kalye",
-   "slug": "kalye",
-   "pemain": 4280,
-   "jenis": "baru",
-   "sejak": "2027-01-02T02:06:53.126Z",
-   "kode": [
-    {
-     "code": "AKYAT",
-     "reward": "₱5,000 and 2 rerolls",
-     "baru": true,
      "resmi": true,
-     "s": "5050ca4bb8",
+     "s": "54e16f9b37",
      "bukti": {
       "sumber": [],
       "resmi": [
        {
-        "asal": "Kalye (grup Roblox) (dimasukkan manual)",
-        "waktu": "2027-01-01T06:01:54.128Z",
-        "url": "https://www.roblox.com/communities/35789213/x#!/announcements/a40e7fcd-0ca0-477f-b964-db05443a4a99",
-        "teks": "City Redesign and Ledge Grabs\nCode AKYAT: ₱5,000 and 2 rerolls."
-       }
-      ]
-     }
-    },
-    {
-     "code": "PASYAL",
-     "reward": "₱5,000 and 2 rerolls",
-     "resmi": true,
-     "s": "ddb1f83073",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "Kalye (grup Roblox) (dimasukkan manual)",
-        "waktu": "2026-12-29T11:15:50.176Z",
-        "url": "https://www.roblox.com/communities/35789213/x#!/announcements/1467e4e8-440f-4b1e-8f5e-47bce58691d2",
-        "teks": "City Makeover and Rumble Mat\nCode PASYAL: ₱5,000 and 2 rerolls."
-       }
-      ]
-     }
-    },
-    {
-     "code": "WATAWAT",
-     "reward": "₱5,000 and 2 rerolls",
-     "resmi": true,
-     "s": "3338ef7fd6",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "Kalye (grup Roblox) (dimasukkan manual)",
-        "waktu": "2026-12-27T17:43:56.864Z",
-        "url": "https://www.roblox.com/communities/35789213/x#!/announcements/95b081b3-1ad3-4f29-9fe4-d0d6f7ced978",
-        "teks": "Gang Flags and Smoother Fights\nCode WATAWAT: ₱5,000 and 2 rerolls."
-       }
-      ]
-     }
-    },
-    {
-     "code": "SUGOD",
-     "reward": "₱5,000 and 2 rerolls",
-     "resmi": true,
-     "s": "00089f310d",
-     "bukti": {
-      "sumber": [
-       "Beebom"
-      ],
-      "hadiahSumber": "5,000 and 2 Rerolls",
-      "resmi": [
-       {
-        "asal": "Kalye (grup Roblox) (dimasukkan manual)",
-        "waktu": "2026-12-26T10:16:37.593Z",
-        "url": "https://www.roblox.com/communities/35789213/x#!/announcements/c5fb12a2-5d89-46f2-b349-7a485771323e",
-        "teks": "Combat Rework and New Finishers\nCode SUGOD: ₱5,000 and 2 rerolls."
+        "asal": "deskripsi game di Roblox",
+        "teks": "…Put up to 4 engines on one vehicle\n🗼 Drag bigger stuff, like the Eiffel Tower\n🏁 Race other players\n🏛️ Build a museum that pays you while you're offline\n\n🛸 Limited vehicles are numbered and never restock\n🎄 Christmas event ends January 3\n🎁 Codes: 50KCCU, 2MVISITS\n📱 Phone, tablet and PC\n\n⚠️ Exploiting can get you banned"
        }
       ]
      }
@@ -1685,11 +1661,18 @@
    ],
    "titip": [
     {
-     "code": "AKYAT",
-     "reward": "₱5,000 and 2 rerolls",
-     "sejak": "2027-01-01T06:01:54.128Z",
+     "code": "50KCCU",
+     "reward": "",
+     "firstSeenAt": "2027-01-02T03:01:51.823Z",
      "resmi": true,
-     "date": "2027-01-01T06:01:54.128Z"
+     "date": "2027-01-02T03:01:51.823Z"
+    },
+    {
+     "code": "2MVISITS",
+     "reward": "",
+     "firstSeenAt": "2027-01-02T03:01:51.823Z",
+     "resmi": true,
+     "date": "2027-01-02T03:01:51.823Z"
     }
    ]
   }

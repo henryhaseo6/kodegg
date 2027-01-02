@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-02T02:06:41.829Z",
+ "updatedAt": "2027-01-02T03:16:33.640Z",
  "v": 1,
  "versi": 1,
  "temuan": [
@@ -50,23 +50,29 @@
      "alasan": "Catatan bilang Bon ganti target tiap 3 detik, tapi pengumuman ini menyebut sekarang Bon fokus satu target selama 6 detik."
     }
    ]
+  },
+  {
+   "id": "1588753159252213871",
+   "game": "attack-on-titan-revolution",
+   "waktu": "2027-01-01T21:48:14.995Z",
+   "url": "https://discord.com/channels/1035306790222561414/1156739228235993088/1588675246796574921",
+   "poin": [
+    {
+     "no": "mendatang3",
+     "bagian": "Yang akan datang",
+     "teks": "Winter Event sampai 4 Januari, 00.00 WIB — Kumpulkan Canes dari titan bertopi elf dan Santa, lalu belanjakan di event market sebelum event-nya selesai.",
+     "jenis": "berubah",
+     "kutipan": "Event will be removed at 3 January 2027 20:00 UTC",
+     "alasan": "Catatan menulis Winter Event sampai 4 Januari 00.00 WIB, tapi pengumuman ini menunda penghapusannya ke 3 Januari 20.00 UTC (4 Januari 03.00 WIB)."
+    }
+   ]
   }
  ],
  "dibaca": {
-  "1585481774274715825": "de23b3ebdab9",
-  "1585486710123397152": "d553cdbf56ba",
-  "1585486746014056581": "b9e0605a8fff",
-  "1585487029242957845": "7b61d3c425b6",
-  "1585486975312466042": "83083964425d",
-  "1585487109274206381": "0a7bef8dda21",
-  "1585487393249820755": "6a4d5b5b4884",
-  "1585487478259978311": "fa1e69fa5f4e",
-  "1585491058236723292": "91688ab5c285",
   "1585504502201712723": "368085b4e9e0",
   "1585506595599810652": "9c84ff08fa6c",
   "1585496597742096438": "06439ccf035e",
   "1585502871649001476": "229f41221c37",
-  "1585493776900825169": "e5585f07f07c",
   "1585510390601613384": "6dc73b0421b6",
   "1585508845852299356": "9fb0e00ddd8d",
   "1585516895807995929": "5c2b5cb8647b",
@@ -1188,6 +1194,20 @@
   "1588693233507237918": "90ed95c7ef59",
   "1588708747734155435": "47000c9778bf",
   "1588703189023195177": "c4eb58c545de",
-  "1588709795169312949": "afca96c66679"
+  "1588709795169312949": "afca96c66679",
+  "1588753090914287728": "5761167170e6",
+  "1588753159252213871": "d91e3933d5b4",
+  "1588753204345053350": "dad5fcdbbde3",
+  "1588753270178848872": "6bacc7a4f6df",
+  "1588753305738158292": "017653871f65",
+  "1588753744005304391": "04ce3daf66f2",
+  "1588742755671089334": "e5e7f2d20464",
+  "1588753471425740824": "6f8f16e9cf5c",
+  "1588753519853314049": "616afb1df922",
+  "1588739391977816139": "16f2da2934eb",
+  "1588741069343031348": "1d4c330078dd",
+  "1588744092781781042": "68f0b2d620a4",
+  "1588747445993480193": "c4bfa504300e",
+  "1588753707221258294": "79f004db60e2"
  }
 }
