@@ -8,6 +8,7 @@ const TINGKAT = ["LF", "MF", "HF", "FF"];
 export const KELUARGA = [
   ...["Mech Core", "Exoswarm Core", "Warborn Core", "Autopuppet Kernel", "Howler Core", "Carved Crystal", "Waveworn Shard"].map((k) => [k, TINGKAT, (t) => `${t} ${k}`]),
   ["Polarizer", ["Broken Wing", "Monowing", "Polywing", "Layered Wing"], (t) => `${t} Polarizer`],
+  ["Metallic Drip", ["Inert", "Reactive", "Polarized", "Heterized"], (t) => `${t} Metallic Drip`],
   ["String", ["Spliced", "Broken", "Solidified", "Melodic"], (t) => `${t} String`],
   ["Whisperin Core", TINGKAT, (t) => `${t} Whisperin Core`],
   ["Helix", ["Lento", "Adagio", "Andante", "Presto"], (t) => `${t} Helix`],
@@ -26,25 +27,25 @@ export const SENJATA = [
   "Moongazer's Sigil", "Verity's Handle", "Aether Strike", "Stonard",
   "Spectrum Blaster", "Static Mist", "Phasic Homogenizer", "The Last Dance", "Solar Flame", "Relativistic Jet",
   "Daybreaker's Spine", "Pulsation Bracer", "Celestial Spiral", "Abyss Surges", "Blazing Justice", "Hollow Mirage",
-  "Firstlight's Herald", "Kumokiri", "Wildfire Mark", "Meditations on Mercy", "Lullaby", "Cadenza", "Freeze Frame", "Solsworn Ciphers",
+  "Firstlight's Herald", "Kumokiri", "Wildfire Mark", "Meditations on Mercy", "Lullaby", "Cadenza", "Freeze Frame", "Solsworn Ciphers", "Commando of Conviction",
 ];
 export const ECHO = [
   "Polemos", "Hyvatia", "Voidwing Moth", "Nameless Explorer", "Impermanence Heron", "Reactor Husk", "Fallacy of No Return", "Sigillum", "Inferno Rider",
   "Reminiscence: Denia", "Calamity Effigy", "Reminiscence: Threnodian - Voidborne Construct",
   "Thousand-Puppet Pavilion", "Nightmare: Crownless", "Reminiscence: Suhsin the Inevitable", "Nightmare: Tempest Mephis", "Bell-Borne Geochelone",
   "Myriad Snare: Rustfire Chassis", "The False Sovereign", "Porcelain Picket", "Stone Picket", "Kernel Puppet: Grief", "Kernel Puppet: Fright",
-  "Lady of the Sea", "Twin Nova: Nebulous Cannon", "Forbidden Bastion", "Reminiscence: Threnodian - Leviathan", "Formrender", "Skywatch Lancer", "Glommoth", "Nightmare: Feilian Beringal",
+  "Lady of the Sea", "Twin Nova: Nebulous Cannon", "Forbidden Bastion", "Reminiscence: Threnodian - Leviathan", "Formrender", "Skywatch Lancer", "Glommoth", "Nightmare: Feilian Beringal", "Reminiscence: Fenrico",
 ];
 export const SONATA = [
   "Thorns of Ambition", "Pact of Neonlight Leap", "Reel of Spliced Memories", "Moonlit Clouds", "Halo of Starry Radiance", "Rejuvenating Glow", "Trailblazing Star",
   "Molten Rift", "Chromatic Foam", "Heart of Evil's Purge", "Sierra Gale", "Wishes of Quiet Snowfall", "Lingering Tunes",
   "Song of Feathered Trace", "Havoc Eclipse", "Heart of Sworn Vigil", "Void Thunder", "Flash of Electric Reflection",
-  "Lamp of Nether Road", "Crown of Valor", "Gusts of Welkin", "Windward Pilgrimage", "Rite of Gilded Revelation", "Celestial Light", "Thread of Severed Fate", "Midnight Veil", "Flower of Tinged Yearning", "Sound of True Name",
+  "Lamp of Nether Road", "Crown of Valor", "Gusts of Welkin", "Windward Pilgrimage", "Rite of Gilded Revelation", "Celestial Light", "Thread of Severed Fate", "Midnight Veil", "Flower of Tinged Yearning", "Sound of True Name", "Law of Harmony",
 ];
 export const BAHAN = [
   "Suncoveter's Reach", "Rimewisp", "Dreamless Feather", "Edelschnee", "Flowborne Dream",
   "Cagebreaker's Slough", "Blood and Marrow", "To Tomorrow", "Burning Judgment", "Gemini Spore", "The Netherworld's Stare", "Our Choice", "Moss Amber", "Gold in Memory",
-  "Dream of Stars", "We Who Question", "Forged Empyrean's Sigh", "Blade Blossom", "Redbell", "Solidarity's Loneflame", "Cloudperch Seed", "Skyward Glazed Heart", "Bloom of Hearkening", "Remnant of the Wheel", "Miasmic Branch", "Topological Confinement", "Nova", "Sentinel's Dagger", "Abyssal Husk", "Sliverglow Bloom", "Polygon Core", "Cadence Seed", "Summer Flower", "Waveworn Residue", "When Irises Bloom", "Reverie Lily", "Forget-Me-Not", "Arithmetic Shell", ...KELUARGA.flatMap(([, t, f]) => t.map(f)),
+  "Dream of Stars", "We Who Question", "Forged Empyrean's Sigh", "Blade Blossom", "Redbell", "Solidarity's Loneflame", "Cloudperch Seed", "Skyward Glazed Heart", "Bloom of Hearkening", "Remnant of the Wheel", "Miasmic Branch", "Topological Confinement", "Nova", "Sentinel's Dagger", "Abyssal Husk", "Sliverglow Bloom", "Polygon Core", "Cadence Seed", "Summer Flower", "Waveworn Residue", "When Irises Bloom", "Reverie Lily", "Forget-Me-Not", "Arithmetic Shell", "Truth in Lies", "Wintry Bell", "Curse of the Abyss", ...KELUARGA.flatMap(([, t, f]) => t.map(f)),
   "Shell Credit", "Astrite", "Radiant Tide", "Forging Tide", "Lustrous Tide", "Waveplate", "Waveplate Crystal", "Premium Tuner", "Premium Sealed Tube",
 ];
 export const slug = (s) => s.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
@@ -57,7 +58,8 @@ export const slug = (s) => s.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/
  * Ikon untuk halaman Chisa: senjata, dua Sonata, dan tiga bahan dari Resonator Review-nya (5498); Wildfire Mark, Aureate Zenith, dan Leviathan dari gambar build WW Echoes di Discord resminya.
  * Ikon untuk halaman Lily: Reverie Lily dari profil resminya (5725); dua senjata, dua Echo, dan Sonatanya dari gambar build WW Echoes dan Haruyuki Noheka di Discord resminya.
  * Ikon untuk halaman Lucilla: Freeze Frame dan Forget-Me-Not dari Resonator Review resminya (5626), Glommoth dari gambar build di Discord resminya.
- * Ikon untuk halaman Sigrika: Solsworn Ciphers, Abyss Surges, Sound of True Name, dan Arithmetic Shell dari Resonator Review resminya (5737), Nightmare: Feilian Beringal dari gambar build Haruyuki Noheka di Discord resminya. */
+ * Ikon untuk halaman Sigrika: Solsworn Ciphers, Abyss Surges, Sound of True Name, dan Arithmetic Shell dari Resonator Review resminya (5737), Nightmare: Feilian Beringal dari gambar build Haruyuki Noheka di Discord resminya.
+ * Ikon untuk halaman Qiuyuan: Commando of Conviction, Law of Harmony, Truth in Lies, Wintry Bell, dan Curse of the Abyss dari Resonator Review resminya (5757), Reminiscence: Fenrico dan Metallic Drip dari gambar build WW Echoes di Discord resminya. */
 export const TANPA = [
   "Lamp of Nether Road",
   "The Last Dance", "Celestial Light",

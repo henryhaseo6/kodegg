@@ -289,7 +289,7 @@ const isi = {
       pajang: ["Lily", "Qiuyuan", "Sigrika"],
       langkah: [
         ["Lily: rotasi mudah di atas.", "Lily: the easy rotation above."],
-        ["Qiuyuan: Intro Skill, Echo Skill, Resonance Liberation, Resonance Skill, 2 Basic Attack, lalu tahan Basic Attack sampai ketiga Heavy Attack-nya selesai.", "Qiuyuan: Intro Skill, Echo Skill, Resonance Liberation, Resonance Skill, 2 Basic Attacks, then hold Basic Attack until all three Heavy Attacks are done."],
+        ["Qiuyuan: Intro Skill, Echo Skill, Resonance Liberation, tahan Resonance Skill, 2 Basic Attack, lalu tahan Basic Attack sampai ketiga Heavy Attack-nya selesai.", "Qiuyuan: Intro Skill, Echo Skill, Resonance Liberation, hold Resonance Skill, 2 Basic Attacks, then hold Basic Attack until all three Heavy Attacks are done."],
         ["Sigrika: Intro Skill, 3 Basic Attack, Basic Attack yang diperkuat, Echo Skill, tahan Basic Attack.", "Sigrika: Intro Skill, 3 Basic Attacks, empowered Basic Attack, Echo Skill, hold Basic Attack."],
         ["Masih Sigrika: Resonance Liberation, 3 Basic Attack, Basic Attack yang diperkuat, tahan Basic Attack, lalu tahan Resonance Skill.", "Still Sigrika: Resonance Liberation, 3 Basic Attacks, empowered Basic Attack, hold Basic Attack, then hold Resonance Skill."],
         ["Jangan menekan atau bergerak selama serangan terakhir Sigrika. Kalau terpotong, DMG-nya turun jauh, kata rolang.", "Do not press anything or move during Sigrika's last attack. If it gets cut, the damage drops sharply, says rolang."],

@@ -18,9 +18,10 @@ import { chisa } from "./wuwa-chisa.mjs";
 import { lily } from "./wuwa-lily.mjs";
 import { lucilla } from "./wuwa-lucilla.mjs";
 import { sigrika } from "./wuwa-sigrika.mjs";
+import { qiuyuan } from "./wuwa-qiuyuan.mjs";
 import { versi } from "./wuwa-versi.mjs";
 import { dadu } from "./wuwa-dadu.mjs";
 import { matriks } from "./wuwa-matrix.mjs";
 import { pemula } from "./wuwa-pemula.mjs";
 
-export const topik = [anna, mornye, aemeath, denia, qingxiao, hiyuki, xuanling, hsin, suoming, shorekeeper, jingran, iuno, lynae, luuk, suisui, chisa, lily, lucilla, sigrika, dadu, matriks, versi, pemula];
+export const topik = [anna, mornye, aemeath, denia, qingxiao, hiyuki, xuanling, hsin, suoming, shorekeeper, jingran, iuno, lynae, luuk, suisui, chisa, lily, lucilla, sigrika, qiuyuan, dadu, matriks, versi, pemula];
