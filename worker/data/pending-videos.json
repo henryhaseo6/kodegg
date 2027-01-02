@@ -141,6 +141,67 @@
   },
   {
     "platform": "ROBLOX",
+    "id": "build-a-monster-engine",
+    "name": "Build a Monster Engine",
+    "displayName": "[🦖 T. REX] Build a Monster Engine",
+    "slug": "build-a-monster-engine",
+    "players": 36408,
+    "redeemNote": null,
+    "alias": null,
+    "rank": 36408,
+    "newCodes": [
+      {
+        "code": "50KCCU",
+        "reward": "",
+        "firstSeenAt": "2027-01-02T03:01:51.823Z",
+        "resmi": true,
+        "date": "2027-01-02T03:01:51.823Z"
+      },
+      {
+        "code": "2MVISITS",
+        "reward": "",
+        "firstSeenAt": "2027-01-02T03:01:51.823Z",
+        "resmi": true,
+        "date": "2027-01-02T03:01:51.823Z"
+      }
+    ],
+    "activeCount": 2,
+    "fetchedAt": "2027-01-02T03:01:51.823Z",
+    "kodeResmi": [
+      "50KCCU",
+      "2MVISITS"
+    ],
+    "allCodes": [
+      "50KCCU",
+      "2MVISITS"
+    ],
+    "displayCodes": [
+      {
+        "code": "50KCCU",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "2MVISITS",
+        "reward": "",
+        "isNew": true
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "50KCCU",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "2MVISITS",
+        "reward": "",
+        "isNew": true
+      }
+    ]
+  },
+  {
+    "platform": "ROBLOX",
     "id": "cat-heist",
     "name": "CAT HEIST",
     "displayName": "CAT HEIST [Horror] [BETA]",
