@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-02T14:58:50.250Z",
+ "updatedAt": "2027-01-02T15:12:14.626Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -7713,6 +7713,21 @@
    }
   ],
   "grow-wings": [
+   {
+    "id": "1588934138831052881",
+    "waktu": "2027-01-02T14:55:23.892Z",
+    "url": "https://discord.com/channels/1577257228296003614/1579075121274945668/1588933737125515367",
+    "jenis": "update",
+    "judul": {
+     "id": "Huge Content Update",
+     "en": "Huge Content Update"
+    },
+    "isi": {
+     "id": "Huge Content Update dan Admin Abuse akan dimulai 5 menit setelah pengumuman ini dikirim.",
+     "en": "The Huge Content Update and an Admin Abuse are set to start 5 minutes after this announcement was sent."
+    },
+    "besar": true
+   },
    {
     "id": "1585130638602666015",
     "waktu": "2026-12-22T22:25:57.952Z",
@@ -22052,7 +22067,9 @@
   "1588932346709540949": "bca5d08b7f51",
   "1588932376178982983": "da7b18e92e0d",
   "1588932579652927639": "7c99aa1ff0b8",
-  "1588932613387849808": "d1a499ab5f54"
+  "1588932613387849808": "d1a499ab5f54",
+  "1588935074974269541": "d70d53337b33",
+  "1588934138831052881": "5472b560a4a5"
  },
  "grupPada": [
   "2027-01-02T11:59:50.926Z",
