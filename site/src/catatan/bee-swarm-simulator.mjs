@@ -1,4 +1,4 @@
-// Catatan KodeGG untuk Bee Swarm Simulator (Roblox, Onett; place 1537690962). Bahan: #game-news di Discord resminya (sampai 1 Jan 2027 06.12 UTC) dan wiki yang ditunjuk
+// Catatan KodeGG untuk Bee Swarm Simulator (Roblox, Onett; place 1537690962). Bahan: #game-news di Discord resminya (sampai 2 Jan 2027 07.39 UTC) dan wiki yang ditunjuk
 // Discord itu sebagai wiki resminya (bee-swarm-simulator.fandom.com, dibaca lewat api.php 1 Jan 2027, fakta ditulis ulang dengan kalimat sendiri).
 // Halaman topiknya di bee-swarm-topik.mjs, gambar susunan combo dari site/scripts/gambar-combo.mjs.
 //
@@ -6,7 +6,7 @@
 // Tahun lalu: Beesmas 25 Des 2025 sampai 8 Jun 2026. Akhir Beesmas 2026 belum diumumkan di #game-news; hitung mundur di dalam game
 // pada 1 Jan 2027 17:38:52 UTC menunjukkan 58:12:21:08 = 1 Mar 2027 06.00 UTC (Honeyday Blessing 2:12:21:07 = 4 Jan 06.00 UTC). Onett biasa memperpanjangnya.
 // Lima kode dicoba pemilik situs di dalam game 1 Jan 2027: worker/data/uji-lapangan.json.
-// Aura x2 berlaku 2 dan 3 Jan 2027: sesudah itu ubah bagian "Yang sedang berlangsung" dan baris aura di halaman Beesmas.
+// Honeyday x2 (aura x2) aktif sejak 2 Jan 2027, sampai 4 Jan 06.00 UTC ("Midnight on Sunday, CST"): sesudah itu ubah bagian "Yang sedang berlangsung" baris Honeyday di halaman Beesmas, dan fakta ringkasnya di bee-swarm-topik.mjs.
 import { g, n } from "./bee-swarm-alat.mjs";
 import { topik } from "./bee-swarm-topik.mjs";
 const t = n;
@@ -27,8 +27,10 @@ export default {
   },
   gambarMilik: "Onett",
   gambarAsal: t("dari halaman resminya di Roblox, serta screenshot pemain di Discord resminya", "comes from its official Roblox page and player screenshots on its official Discord"),
-  diperbarui: "2027-01-01T17:56:00Z",
+  diperbarui: "2027-01-02T10:22:00Z",
   revisi: [
+    { waktu: "2027-01-02T10:22:00Z", di: ["panduan"], id: "Dibetulkan: Bee Bear sekarang punya quest 1 sampai 10 di server versi 631 ke atas, bukan 3 lagi.", en: "Corrected: Bee Bear now has quests 1 to 10 on servers version 631 and up, no longer just 3." },
+    { waktu: "2027-01-02T10:22:00Z", di: ["beesmas"], id: "Dibetulkan: quest Bee Bear sudah sampai nomor 10. Ditambah: Honeyday x2 sedang aktif, dan NPC Onett memberi Present saat kamu klaim hive.", en: "Corrected: Bee Bear's quests now go up to number 10. Added: x2 Honeyday is active, and the Onett NPC gives you a Present when you claim your hive." },
     { waktu: "2027-01-01T17:56:00Z", di: ["panduan"], id: "Kode tersembunyi dicoba langsung di dalam game: Connoisseur dan Wax masih jalan, fourtunate sudah habis.", en: "Hidden codes tried in the game: Connoisseur and Wax still work, fourtunate has expired." },
     { waktu: "2027-01-01T17:56:00Z", di: ["beesmas"], id: "Akhir Beesmas menurut hitung mundur di dalam game: 1 Maret 2027.", en: "End of Beesmas according to the in-game timer: 1 March 2027." },
   ],
@@ -39,8 +41,8 @@ export default {
   mendatang: [
     {
       sampai: "2027-01-04T06:00:00Z",
-      id: ["Aura x2 Pollen dan Convert Rate, 2 dan 3 Januari", "Onett mengumumkan aura ini untuk Sabtu dan Minggu, serentak untuk semua pemain. Hitung mundur di dalam game berakhir 4 Januari pukul 13.00 WIB. Simpan quest pollen besar untuk dua hari itu."],
-      en: ["x2 Pollen and Convert Rate aura, 2 and 3 January", "Onett announced this aura for Saturday and Sunday, for all players at once. The in-game timer ends on 4 January at 06:00 UTC. Save your big pollen quests for those two days."],
+      id: ["Honeyday x2 sedang aktif", "Pollen dan Convert Rate x2 untuk semua pemain. Onett menulis event ini berlangsung sampai Minggu tengah malam waktu CST, yaitu 4 Januari pukul 13.00 WIB. Kerjakan quest pollen besar sebelum itu."],
+      en: ["x2 Honeyday is active", "x2 Pollen and Convert Rate for all players. Onett wrote that it lasts until midnight on Sunday, CST, which is 4 January at 06:00 UTC. Work on your big pollen quests before then."],
     },
   ],
   ejaan: [],
@@ -99,13 +101,14 @@ export default {
     ...topik,
     {
       judul: t("Yang sedang berlangsung", "What's going on now"),
-      ket: t("Keadaan per 1 Januari 2027, diurutkan dari yang paling mendesak.", "The state of things on 1 January 2027, most urgent first."),
+      ket: t("Keadaan per 2 Januari 2027, diurutkan dari yang paling mendesak.", "The state of things on 2 January 2027, most urgent first."),
       baris: [
-        { nama: t("Aura x2 di akhir pekan ini", "An x2 aura this weekend"), kelas: "beesmas", id: "Pollen dan Convert Rate menjadi x2 untuk semua orang pada 2 dan 3 Januari. Aura-nya tidak bergantung pada kapan kamu klaim hive, jadi tidak bisa disimpan untuk nanti.", en: "Pollen and Convert Rate go to x2 for everyone on 2 and 3 January. The aura doesn't depend on when you claim your hive, so you can't save it for later." },
+        { nama: t("Honeyday x2 sedang aktif", "x2 Honeyday is active"), kelas: "beesmas", id: "Pollen dan Convert Rate x2 untuk semua orang, sampai 4 Januari. Aura-nya tidak bergantung pada kapan kamu klaim hive, jadi tidak bisa disimpan untuk nanti.", en: "x2 Pollen and Convert Rate for everyone, until 4 January. The aura doesn't depend on when you claim your hive, so you can't save it for later." },
+        { nama: t("Present dari Onett", "A Present from Onett"), kelas: "beesmas", id: "Di server versi 632 ke atas, NPC Onett memberimu Present dan beberapa hal lain saat kamu klaim hive.", en: "On servers version 632 and up, the Onett NPC gives you a Present and some other things when you claim your hive." },
+        { nama: t("Quest Bee Bear 1 sampai 10", "Bee Bear's quests 1 to 10"), kelas: "beesmas", id: "Sekarang tersedia di server versi 631 ke atas. Waktu Beesmas dimulai, Bee Bear baru punya 3 quest.", en: "Now available on servers version 631 and up. When Beesmas started, Bee Bear had only 3 quests." },
         { nama: "Beesmas 2026", kelas: "beesmas", id: "Bantu NPC menyelesaikan dekorasinya, lalu buka Gift Box. Kotak pertama terbuka di 3 quest, dan kotak untuk 12 quest berisi Mythic Egg.", en: "Help the NPCs finish their decorations, then open Gift Boxes. The first opens at 3 quests, and the one for 12 quests holds a Mythic Egg." },
         { nama: "Hive Combo", kelas: "hive-combos", id: "Susunan bee tertentu sekarang memberi bonus. Ada 204, dan beberapa quest Beesmas memintanya. Mulai dari combo yang bee-nya sudah kamu punya.", en: "Certain bee layouts now give bonuses. There are 204, and several Beesmas quests ask for them. Start with one whose bees you already own." },
         { nama: "Anomaly", kelas: "anomalies", id: "Tiga minigame di Bamboo, Sunflower, dan Rose Field. Hadiahnya Slot-Swapper, item yang kamu butuhkan untuk menyusun combo berikutnya.", en: "Three minigames in the Bamboo, Sunflower and Rose Fields. They pay Slot-Swappers, the item you need to arrange your next combo." },
-        { nama: t("Quest Bee Bear", "Bee Bear's quests"), id: "Baru 3 yang tersedia. Onett menulis sisanya sedang dikerjakan, tanpa tanggal.", en: "Only 3 are out. Onett wrote that more are being worked on, without giving a date." },
       ],
     },
     {
@@ -167,7 +170,7 @@ export default {
       ket: t("Diambil dari pertanyaan yang berulang di Discord resminya.", "Taken from questions that keep coming back on the official Discord."),
       baris: [
         { nama: t("Kapan Beesmas berakhir?", "When does Beesmas end?"), kelas: "beesmas", id: "Hitung mundur di dalam game berakhir pada 1 Maret 2027. Onett bisa memperpanjangnya: Beesmas sebelumnya baru selesai 8 Juni 2026.", en: "The in-game timer runs out on 1 March 2027. Onett may extend it: the previous Beesmas only ended on 8 June 2026." },
-        { nama: t("Kapan quest Bee Bear berikutnya?", "When do the next Bee Bear quests come?"), id: "Belum diumumkan. Di musim lalu quest-nya keluar dalam tiga gelombang: 27 Desember, 16 Januari, dan 23 April.", en: "Not announced. Last season they came in three waves: 27 December, 16 January and 23 April." },
+        { nama: t("Kapan quest Bee Bear berikutnya?", "When do the next Bee Bear quests come?"), id: "Quest 1 sampai 10 sudah ada sejak 2 Januari 2027, di server versi 631 ke atas. Quest sesudah itu belum diumumkan. Di musim lalu quest-nya keluar dalam tiga gelombang: 27 Desember, 16 Januari, dan 23 April.", en: "Quests 1 to 10 have been out since 2 January 2027, on servers version 631 and up. Nothing is announced beyond those. Last season they came in three waves: 27 December, 16 January and 23 April." },
         { nama: t("Bisakah satu bee dipakai di dua combo?", "Can one bee be in two combos?"), kelas: "hive-combos", id: "Tidak. Tiap bee hanya dihitung untuk satu combo.", en: "No. Each bee counts for one combo only." },
         { nama: t("Kenapa goo tidak bisa critical?", "Why doesn't goo crit?"), id: "Memang begitu sejak Mei 2018, kata Onett pada 30 Desember, dan tidak ada yang diubah. Keterangannya akan ditambahkan di System stats.", en: "It has worked that way since May 2018, Onett said on 30 December, and nothing was changed. A note will be added to the System stats." },
         { nama: t("Apa yang hilang saat mati?", "What do I lose when I die?"), id: "Mati membuat pollen di tasmu hilang, tapi Honey, item, dan bee-mu aman.", en: "You lose the pollen in your bag, but your Honey, items and bees are safe." },
@@ -202,6 +205,19 @@ export default {
     en: ["Summarised from Onett's announcements on the", "official Bee Swarm Simulator Discord"],
   },
   update: [
+    { waktu: "2027-01-02T07:39:11Z", kode: [], url: `${NEWS}/1588823960571617281`,
+      id: ["Honeyday x2 aktif", "Honeyday x2 yang dijanjikan Onett sudah berjalan untuk semua pemain, sampai Minggu tengah malam waktu CST. Di WIB itu sudah 4 Januari."],
+      en: ["x2 Honeyday is live", "The x2 Honeyday that Onett promised is running for all players, until midnight on Sunday, CST. In UTC that is already 4 January."] },
+    { waktu: "2027-01-02T06:42:48Z", kode: [], url: `${NEWS}/1588809774806466561`,
+      id: ["Present dari Onett saat klaim hive", "Di server versi 632 ke atas, NPC Onett memberimu Present dan beberapa hal lain saat kamu klaim hive."],
+      en: ["A Present from Onett when you claim your hive", "On servers version 632 and up, the Onett NPC gives you a Present and some other things when you claim your hive."] },
+    { waktu: "2027-01-02T00:10:00Z", kode: [], url: `${NEWS}/1588710922564804629`,
+      id: ["Quest Bee Bear 1 sampai 10", "Di server versi 631 ke atas, Bee Bear punya quest 1 sampai 10."],
+      en: ["Bee Bear's quests 1 to 10", "On servers version 631 and up, Bee Bear has quests 1 to 10."],
+      rincian: {
+        id: ["Beequip Case Slot: naik menjadi 15 kalau kamu sudah menamatkan quest ke-16 Dapper Bear", "Quest Dapper Bear berikutnya: 2 slot itu nanti berasal dari quest barunya, dan kamu mendapat hadiah yang berbeda dari pemain baru"],
+        en: ["Beequip Case Slots: brought up to 15 if you have completed Dapper Bear's 16th quest", "Future Dapper Bear quests: those 2 slots will come from the new quests instead, and you'll get a different reward from new players"],
+      } },
     { waktu: "2026-12-30T22:36:00Z", kode: [], url: `${NEWS}/1587962542007787735`,
       id: ["Goo tidak terkena critical, dan itu tetap", "Onett menjawab laporan pemain: goo tidak bertambah dari critical hit, dan begitu sejak Mei 2018. Mengubahnya akan membuat hive goo mendadak terlalu kuat."],
       en: ["Goo doesn't crit, and that stays", "Onett answered player reports: goo isn't increased by critical hits, and hasn't been since May 2018. Changing that would make goo hives suddenly far too strong."],
