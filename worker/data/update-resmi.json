@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-02T02:41:36.023Z",
+ "updatedAt": "2027-01-02T03:12:10.223Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -4292,6 +4292,39 @@
    }
   ],
   "deceive": [
+   {
+    "id": "1588753204345053350",
+    "waktu": "2027-01-01T22:51:13.678Z",
+    "url": "https://discord.com/channels/1575988472617902331/1576008005982355509/1588691095741534451",
+    "jenis": "update",
+    "judul": {
+     "id": "The Ranked Update",
+     "en": "The Ranked Update"
+    },
+    "isi": {
+     "id": "Ranked Mode dengan 8 rank dari Pawn sampai Deceiver, mata uang baru Diamonds, dan dua case baru berisi 28 pistol skin.",
+     "en": "Ranked Mode with 8 ranks from Pawn to Deceiver, a new currency called Diamonds, and two new cases with 28 pistol skins."
+    },
+    "rincian": {
+     "id": [
+      "Ranked Mode: naik 8 rank, dari Pawn, Witness, Suspect, Liar, Trickster, Manipulator, Mastermind sampai Deceiver",
+      "Hadiah: ada exclusive rewards dan leaderboard",
+      "Diamonds: mata uang baru yang bisa dikumpulkan dan dipakai untuk membeli item di dalam game",
+      "Cold Case: 16 pistol skin baru",
+      "Big Back Case: 12 pistol skin baru",
+      "Animasi: animasi monster diperbarui"
+     ],
+     "en": [
+      "Ranked Mode: climb 8 ranks, from Pawn, Witness, Suspect, Liar, Trickster, Manipulator, Mastermind to Deceiver",
+      "Rewards: exclusive rewards and a leaderboard",
+      "Diamonds: a new currency you can collect and spend on items in-game",
+      "Cold Case: 16 new pistol skins",
+      "Big Back Case: 12 new pistol skins",
+      "Animations: monster animations have been updated"
+     ]
+    },
+    "besar": true
+   },
    {
     "id": "1586619685766439073",
     "waktu": "2026-12-27T05:39:30.269Z",
@@ -11932,30 +11965,33 @@
    {
     "id": "1588421829674926223",
     "waktu": "2027-01-01T05:00:50.188Z",
-    "url": "https://discord.com/channels/1515766175471112323/1515766176171561050/1588421722900799672",
-    "jenis": "jadwal",
+    "url": "https://discord.com/channels/1515766175471112323/1515766176171561050/1588754273917735085",
+    "jenis": "update",
     "judul": {
      "id": "NEW YEAR'S UPDATE",
      "en": "NEW YEAR'S UPDATE"
     },
     "isi": {
-     "id": "NEW YEAR'S UPDATE dijadwalkan rilis pada 1 Januari sekitar pukul 8-10 PM EST, dengan sekitar 10 motor baru.",
-     "en": "The NEW YEAR'S UPDATE is scheduled to drop on January 1 around 8-10 PM EST, with around 10 new bikes."
+     "id": "NEW YEAR'S UPDATE dijadwalkan rilis pada 1 Januari sekitar pukul 8-10 PM EST, lalu mundur tambahan 2 sampai 4 jam. Isinya sekitar 10 motor baru.",
+     "en": "NEW YEAR'S UPDATE was scheduled for release on 1 January around 8-10 PM EST, and has since been delayed by an additional 2 to 4 hours. It includes about 10 new bikes."
     },
     "rincian": {
      "id": [
       "Waktu: 1 Januari, sekitar pukul 8-10 PM EST",
+      "Penundaan: mundur tambahan 2 sampai 4 jam",
       "Fitur: lebih dari 20 fitur, perbaikan, dan peningkatan",
       "Motor: sekitar 10 motor baru",
       "Konten lain: masih banyak yang belum diumumkan"
      ],
      "en": [
-      "Time: January 1, around 8-10 PM EST",
-      "Features: over 20 new features, fixes, and improvements",
-      "Bikes: around 10 new bikes",
-      "More content: a lot more that hasn't been revealed yet"
+      "Time: 1 January, around 8-10 PM EST",
+      "Delay: pushed back by an additional 2 to 4 hours",
+      "Features: more than 20 features, fixes, and improvements",
+      "Bikes: about 10 new bikes",
+      "Other content: much more has not been announced yet"
      ]
-    }
+    },
+    "besar": true
    }
   ],
   "project-delta": [
@@ -20819,7 +20855,19 @@
   "1588739391977816139": "16f2da2934eb",
   "1588742755671089334": "e5e7f2d20464",
   "1588744092781781042": "68f0b2d620a4",
-  "1588747445993480193": "c4bfa504300e"
+  "1588747445993480193": "c4bfa504300e",
+  "1588753744005304391": "04ce3daf66f2",
+  "1588753519853314049": "616afb1df922",
+  "1588753204345053350": "dad5fcdbbde3",
+  "1588756312408334478": "63ca288cbda2",
+  "1588755389975892065": "7695d63c22e4",
+  "1588753707221258294": "79f004db60e2",
+  "1588753159252213871": "d91e3933d5b4",
+  "1588753090914287728": "5761167170e6",
+  "1588753270178848872": "6bacc7a4f6df",
+  "1588753305738158292": "017653871f65",
+  "1588753471425740824": "6f8f16e9cf5c",
+  "1588754016232542429": "086da6b70ac1"
  },
  "grupPada": [
   "2027-01-01T11:07:11.545Z",
