@@ -914,6 +914,14 @@ export const PENGUMUMAN_MANUAL = [
     teks: "Here is the code: THEFIRSTWAR (400 Playtest slots)\n\nYou will simply need to navigate to the three dashed menu button and click on War Table. From there, you can play as you wish!",
     kode: [{ code: "THEFIRSTWAR", batas: 400 }],
   },
+  // Trench Decay — "You have 3 days to claim" di #update-log 2 Jan 2027 itu untuk Victor Titles, tapi bot menempelkannya ke dua kode ini
+  // sebagai tanggal berakhir → permanen (= tanpa tanggal; developernya tak menulis batas). Jamnya sama dengan salinan pesan ini di feed.
+  {
+    game: "trench-decay", platform: "roblox", waktu: "2027-01-02T16:20:58.134Z", server: "TRENCH: DECAY #📝・update-log", dariTeks: true,
+    url: "https://discord.com/channels/1435354354533273663/1522788650843373638/1588954866439684146",
+    teks: "MENUS & CODES\n- NEWYEARDAY now works as well as NEWYEARSDAY",
+    kode: [{ code: "NEWYEARDAY", permanen: true }, { code: "NEWYEARSDAY", reward: "The Midnight Watch", permanen: true }],
+  },
   // Zenless Zone Zero — kode siaran Versi 3.5. Kodenya HANYA di gambar, di bawah "REDEMPTION CODE | VALID UNTIL
   // JANUARY 1 23:59:59 (UTC+8)"; terbaca OCR (issue 201) dan sama dengan lima situs pencatat. Hadiahnya tak disebut.
   // Jamnya jam salinan pesan ini di feed (terbit aslinya 12.33.17 UTC).
@@ -1638,6 +1646,7 @@ export const PENGUMUMAN_MANUAL = [
     { game: "destroy-planets-for-powers", nama: "Destroy Planets for Powers!", grup: "252738393", post: "b1d9cc9e-3473-4c3b-b9e4-f5da93bf79ee", waktu: "2026-12-22T06:45:15Z", teks: "CODES\nCurrent codes are:\nMINIUPDATE - 1 hour of 2x Power and 2x Ore and 100 trait rerolls and 100 star shards\nSORRYFORDELAY - 696 Candy\nTYFOR15KCCU - 30 min x2 Power and 30 min x2 Ore\nTRAITS - 500 Trait Rerolls", kode: [{ code: "MINIUPDATE", reward: "1 hour of 2x Power and 2x Ore and 100 trait rerolls and 100 star shards" }, { code: "SORRYFORDELAY", reward: "696 Candy" }, { code: "TYFOR15KCCU", reward: "30 min x2 Power and 30 min x2 Ore" }, { code: "TRAITS", reward: "500 Trait Rerolls" }] },
     { game: "destroy-planets-for-powers", nama: "Destroy Planets for Powers!", grup: "252738393", post: "7c1540eb-6d22-4cca-8307-794219edccbd", waktu: "2026-12-25T16:28:22Z", teks: "NEW CODES\nMERRYCHRISTMAS - 3k snowflakes\nMIHUPD - 300 trait rerolls", kode: [{ code: "MERRYCHRISTMAS", reward: "3k snowflakes" }, { code: "MIHUPD", reward: "300 trait rerolls" }] },
     { game: "destroy-planets-for-powers", nama: "Destroy Planets for Powers!", grup: "252738393", post: "4b8d0996-62c0-4245-9896-6dbf4fce5001", waktu: "2026-12-29T14:49:34Z", teks: "NEW CODES\nDOOMSDAY\nNEWBUGFIXES", kode: [{ code: "DOOMSDAY" }, { code: "NEWBUGFIXES" }] },
+    { game: "destroy-planets-for-powers", nama: "Destroy Planets for Powers!", grup: "252738393", post: "efb37d88-e1bd-41fd-b3aa-3d1f36aa460e", waktu: "2027-01-02T15:25:41.983Z", teks: "NEW CODES\nHAPPYNEWYEAR\n\nMUIGOKU", kode: [{ code: "HAPPYNEWYEAR" }, { code: "MUIGOKU" }] },
     { game: "cookie-playground", nama: "Cookie Playground", grup: "1003345830", post: "3b0ddb76-7ee1-4cda-b3f6-e3ad3bad3c94", waktu: "2026-12-25T04:02:52Z", teks: "FREE CODE: HOTCOCOA for 2 spins", kode: [{ code: "HOTCOCOA", reward: "2 spins" }] },
     { game: "arm-wrestle-simulator", nama: "Arm Wrestle Simulator", grup: "32004490", post: "dc547854-67c3-43cb-91a8-a038547f3e51", waktu: "2026-12-26T16:39:00Z", teks: 'Use code "xmaseventrip" for a 3x Stat Boost for 3 days!', kode: [{ code: "xmaseventrip", reward: "3x Stat Boost for 3 days" }] },
     // Satu pengumuman, dua entri: "until January 7" cuma untuk SANTAHATS. Jamnya tak disebut: dianggap sampai akhir 7 Januari UTC.
