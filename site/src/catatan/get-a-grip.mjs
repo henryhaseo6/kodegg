@@ -37,8 +37,8 @@ export default {
   mendatang: [],
   ejaan: [],
   ditolak: t(
-    "Kode Get A Grip biasanya cuma bertahan sampai update besar berikutnya, sekitar seminggu. Jadi tukar secepatnya, dan salin huruf besarnya apa adanya. Untuk NEWYEAR, developer meminta pemain masuk ke server baru dulu.",
-    "Get A Grip codes usually last only until the next big update, about a week. Redeem them quickly, and copy the capital letters exactly. For NEWYEAR, the developers say to join a new server first.",
+    "Kode Get A Grip biasanya cuma bertahan sampai update besar berikutnya, sekitar seminggu. Jadi tukar secepatnya, dan salin huruf besarnya apa adanya. NEWYEAR datang bersama patch 2 Januari, dan developer meminta pemain masuk ke server baru untuk mendapat patch itu.",
+    "Get A Grip codes usually last only until the next big update, about a week. Redeem them quickly, and copy the capital letters exactly. NEWYEAR came with the 2 January patch, and the developers say to join a new server to get that patch.",
   ),
   tabel: [
     {
