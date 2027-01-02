@@ -36,6 +36,8 @@ concurrency:
 jobs:
   laporan:
     runs-on: ubuntu-latest
+    env:
+      ADA_ARSIP: ${{ secrets.ARSIP_KUNCI != '' }}
     steps:
       - uses: actions/checkout@v5
         with:
@@ -67,3 +69,23 @@ jobs:
           git add worker/data/laporan-riwayat.json || true
           git diff --cached --quiet || git commit -m "chore: riwayat laporan harian [skip ci]"
           git push || echo "push gagal (tak fatal)"
+
+      # LAPORAN PENGUNJUNG (worker/laporan-pengunjung.mjs): angka penghitung anonim kemarin, disimpan di
+      # repo PRIVAT kodegg-arsip, yang lalu mengirim emailnya. Log ini publik, jadi angkanya tak pernah
+      # dicetak. Di langkah terakhir supaya kegagalannya tak menghentikan laporan proyek di atas, tapi
+      # run-nya tetap merah dan pemilik situs mendapat email dari GitHub.
+      - name: Ambil repo privat
+        if: env.ADA_ARSIP == 'true'
+        uses: actions/checkout@v5
+        with:
+          repository: ${{ github.repository_owner }}/kodegg-arsip
+          ssh-key: ${{ secrets.ARSIP_KUNCI }}
+          ref: main
+          fetch-depth: 1
+          sparse-checkout: pengunjung
+          path: arsip
+      - name: Laporan pengunjung
+        if: env.ADA_ARSIP == 'true'
+        env:
+          PUSH_SECRET: ${{ secrets.PUSH_SECRET }}
+        run: bash .github/skrip/simpan-laporan.sh arsip
