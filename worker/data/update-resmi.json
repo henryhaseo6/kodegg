@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-02T17:08:41.012Z",
+ "updatedAt": "2027-01-02T17:12:09.965Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -6486,6 +6486,20 @@
   ],
   "fisch": [
    {
+    "id": "1588966617725927497",
+    "waktu": "2027-01-02T17:03:48.427Z",
+    "url": "https://discord.com/channels/1254502244926361620/1254504632114352239/1588966052287615027",
+    "jenis": "update",
+    "judul": {
+     "id": "Peluang Relic dan chaser di Fischmas digandakan, ada perbaikan QoL",
+     "en": "Fischmas Relic and chaser chances doubled, plus QoL changes"
+    },
+    "isi": {
+     "id": "Peluang ganda ini berlaku pada pekan terakhir Fischmas. Equipment bag kini punya tombol sort, GPS bisa di-toggle seperti Fish Radar, dan bug pada sebagian besar passive Harpoon Gun sudah diperbaiki.",
+     "en": "The doubled chances apply for the final week of Fischmas. The equipment bag now has a sort button, the GPS can be toggled like the Fish Radar, and a bug affecting most Harpoon Gun passives is fixed."
+    }
+   },
+   {
     "id": "1588249268123205804",
     "waktu": "2026-12-31T17:18:52.625Z",
     "url": "https://discord.com/channels/1254502244926361620/1523751763981893793/1588245069037568061",
@@ -8161,6 +8175,20 @@
    }
   ],
   "half-punch": [
+   {
+    "id": "1588965671650459779",
+    "waktu": "2027-01-02T17:01:22.311Z",
+    "url": "https://discord.com/channels/1579919080624754788/1579946549029634180/1588965439432827115",
+    "jenis": "update",
+    "judul": {
+     "id": "Jet Pack, Web Shooter, serta map Cargo Plane dan War Ships hadir",
+     "en": "Jet Pack, Web Shooter, Cargo Plane and War Ships maps are live"
+    },
+    "isi": {
+     "id": "Ada juga gear Air Booster dan Protection Gear, mode NO GEAR MODE, Air Dropkick, serta 12 emote baru. Grab Cooldown kena nerf, dan Respawn Lag sudah diperbaiki.",
+     "en": "The update also adds the Air Booster and Protection Gear, NO GEAR MODE, Air Dropkick, and 12 new emotes. Grab Cooldown has been nerfed, and Respawn Lag is fixed."
+    }
+   },
    {
     "id": "1588262449948131383",
     "waktu": "2026-12-31T18:26:46.986Z",
@@ -22632,7 +22660,11 @@
   "1588964483173322978": "c8b96cdc2f16",
   "1588964790586319000": "aa3764e26b57",
   "1588964565138411541": "adde78f005ca",
-  "1588964638391926897": "c83f9171e38e"
+  "1588964638391926897": "c83f9171e38e",
+  "1588965671650459779": "e661b0b80456",
+  "1588966617725927497": "ad8fb628128b",
+  "1588966715620987074": "11b97aa231b7",
+  "1588967065396707562": "a6f9e68a1033"
  },
  "grupPada": [
   "2027-01-02T11:59:50.926Z",
