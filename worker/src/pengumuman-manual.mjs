@@ -1695,7 +1695,7 @@ export const PENGUMUMAN_MANUAL = [
   ...[
     // Situs pencatat menebak "300 Coins".
     { game: "ocean-life", nama: "Ocean Life", waktu: "2026-12-19T14:04:18Z", teks: "Redeem code RELEASE for 350 coins!", kode: [{ code: "RELEASE", reward: "350 coins" }] },
-    // Dicocokkan dengan teks utuh deskripsinya 2 Jan 2027. Situs pencatat menebak "5 Lucky Spins and 5,000 Cash". `waktu` = pertama kali kodenya terbaca bot.
+    // Dicocokkan dengan teks utuh deskripsinya 30 Des 2026; versi 2 Jan 2027 menulis hadiah yang sama. Situs pencatat menebak "5 Lucky Spins and 5,000 Cash". `waktu` = pertama kali kodenya terbaca bot.
     { game: "draw-to-score", nama: "Draw to Score!", waktu: "2026-12-30T15:01:44.703Z", teks: "USE CODE ”6KLIKES” & ”2V2” FOR FREE LUCKY SPINS!", kode: [{ code: "6KLIKES", reward: "FREE LUCKY SPINS" }] },
     // Satuannya ditulis sekali untuk dua kode, jadi bacaan bot untuk 2KLIKES cuma "1,000".
     { game: "ragdoll-craft-sandbox", nama: "Ragdoll Craft Sandbox", waktu: "2026-12-13T03:06:35Z", teks: "Use code 2.5KLIKES for 1,250 free coins and 2KLIKES for 1,000!", kode: [{ code: "2KLIKES", reward: "1,000 free coins" }] },
