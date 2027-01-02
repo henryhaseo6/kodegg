@@ -1,8 +1,8 @@
 // Catatan KodeGG untuk TRENCH: DECAY (Roblox, studio rook.). Bahan: 22 event resmi gamenya di Roblox (12 Jul
 // 2026 sampai yang dijadwalkan 2 Jan 2027), 137 badge resminya beserta jumlah pemain yang mendapatkannya, dan
 // deskripsi resminya (API publik Roblox, 20 Des 2026), serta #codes dan #update-log Discord resminya (disalin
-// pemilik situs 20 Des 2026; #update-log sampai 11 Des 2026, kodenya di worker/src/riwayat-trench.mjs). Tiap tabel
-// menyebut tanggal bahannya. Sengaja TIDAK ditulis karena sudah diubah sesudahnya: bayaran Medals per leg (17 Jul),
+// pemilik situs 20 Des 2026; #update-log sampai 11 Des 2026, kodenya di worker/src/riwayat-trench.mjs). THE ETERNAL WAR dari
+// #announcements dan #codes, 2 Jan 2027 00:00 UTC; entri Update-nya ditulis bot. Tiap tabel menyebut tanggal bahannya. Sengaja TIDAK ditulis karena sudah diubah sesudahnya: bayaran Medals per leg (17 Jul),
 // jarak pandang musuh (31 Jul, AI-nya dirombak 10 Nov), aturan Lieutenant (26 Jul), berat senjata (7 Jul), area lewat
 // The Ironworks dan Rothenberg (dihapus 3 Des), serta mode Hold The Line, Infection, Juggernaut Twins (ditarik 12 Sep). Nama boss, mode, faction, class, warbond, dan badge
 // verbatim. Beberapa event cuma menulis "TBD"; isinya tidak ditebak, dan halamannya menyebut begitu. Badge
@@ -214,28 +214,15 @@ export default {
       en: "Road to Vostokoslavia tips, class stats, armor and Pierce, every boss, Tartarus rewards and campaign areas.",
     },
   },
-  diperbarui: "2026-12-24T05:18:00Z",
+  diperbarui: "2027-01-02T05:25:00Z",
+  revisi: [
+    { waktu: "2027-01-02T05:25:00Z", di: ["panduan"], id: "Ditambah: War Table sejak THE ETERNAL WAR, dengan front, tingkat kesulitan, dan musuh yang berubah, ditambah event modifier baru tiap 3 jam.", en: "Added: the War Table since THE ETERNAL WAR, with fronts, difficulties and enemies that change, plus a new event modifier every 3 hours." },
+  ],
   ringkas: {
     id: "TRENCH: DECAY adalah squad PvE roguelite shooter di Roblox dari studio rook. Tiap permainan membawamu lewat campaign yang berbeda dan ikut mengisi peta dunia yang dipakai semua pemain. Gamenya dibuat Juli 2026, masih BETA, dan sudah dikunjungi 12,9 juta kali. Kodenya kebanyakan memberi Medals dan crate.",
     en: "TRENCH: DECAY is a squad PvE roguelite shooter on Roblox by studio rook. Every playthrough takes you through a different campaign and adds to a world map all players share. It was created in July 2026, is still in BETA, and has passed 12.9 million visits. Most of its codes give Medals and crates.",
   },
-  mendatang: [
-    {
-      sampai: "2026-12-26T08:00:00Z",
-      id: ["Kalahkan Krampus tepat di hari Natal", "Ada badge khusus bernama Krampus on Christmas Day untuk yang mengalahkannya di Christmas Crash pada 25 Desember. Developer tidak menyebut zona waktunya."],
-      en: ["Beat Krampus on Christmas Day itself", "A special badge called Krampus on Christmas Day goes to players who defeat him in Christmas Crash on 25 December. The developer does not name a time zone."],
-    },
-    {
-      sampai: "2027-01-01T21:43:00Z",
-      id: ["Event Natal sampai 2 Januari, 04.43 WIB", "Itu jam berakhirnya event di halaman Roblox resminya, dengan mode Christmas Crash dan Christmas Pass 20 tier."],
-      en: ["The Christmas event runs until 1 January, 21:43 UTC", "That is when the event ends on its official Roblox page. It includes the Christmas Crash mode and a 20 tier Christmas Pass."],
-    },
-    {
-      sampai: "2027-01-02T02:00:00Z",
-      id: ["The New Order, 2 Januari 07.00 WIB", "Update besar berikutnya sudah dijadwalkan. Developer cuma menulis bahwa mereka akan kembali."],
-      en: ["The New Order, 2 January 00:00 UTC", "The next major update is already scheduled. All the developer says is that they shall return."],
-    },
-  ],
+  mendatang: [],
   ejaan: [
     { kode: "ATRIBUTETOTHEWEST", id: "A, TRIBUTE, TO, THE, dan WEST disambung, jadi cuma satu huruf T sesudah A", en: "A, TRIBUTE, TO, THE and WEST joined together, so only one T after the A" },
     { kode: "SANTASNICELIST", id: "SANTAS, NICE, dan LIST disambung, tanpa apostrof", en: "SANTAS, NICE and LIST joined together, no apostrophe" },
@@ -450,8 +437,8 @@ export default {
     },
     {
       soal: "kode",
-      id: ["Kode harian Natal cuma berlaku beberapa jam", "Kode hari pertama, FREEGIFTDAYONE dan STANDOUTAGAIN, habis dalam 10 jam. Keduanya memberi Medals dan jatah membuka kado di bawah pohon, jadi cek lagi setiap hari selama event Natal."],
-      en: ["Daily Christmas codes only last a few hours", "The first day's codes, FREEGIFTDAYONE and STANDOUTAGAIN, ran out after 10 hours. Both gave Medals and extra gift opens under the tree, so check back every day during the Christmas event."],
+      id: ["Kode harian Natal cuma berlaku beberapa jam", "Kode hari pertama, FREEGIFTDAYONE dan STANDOUTAGAIN, habis dalam 10 jam. Keduanya memberi Medals dan jatah membuka kado di bawah pohon, dan event Natalnya sudah berakhir."],
+      en: ["Daily Christmas codes only last a few hours", "The first day's codes, FREEGIFTDAYONE and STANDOUTAGAIN, ran out after 10 hours. Both gave Medals and extra gift opens under the tree, and the Christmas event is over now."],
     },
     {
       soal: "kode",
@@ -460,8 +447,8 @@ export default {
     },
     {
       soal: "kode",
-      id: ["Kode baru keluar bersama update", "Di #codes, kode biasanya muncul beberapa menit sebelum atau sesudah update besar dimulai. Update besar berikutnya, The New Order, dijadwalkan 2 Januari pukul 07.00 WIB."],
-      en: ["New codes arrive with updates", "In #codes they usually appear within minutes of a big update. The next major one, The New Order, is scheduled for 2 January, 00:00 UTC."],
+      id: ["Kode baru keluar bersama update", "Di #codes, kode biasanya muncul beberapa menit sebelum atau sesudah update besar dimulai. Yang terakhir NEWYEARSDAY, ANEWWAR, dan ASPLENDIDPASS, bersama THE ETERNAL WAR pada 2 Januari pukul 07.00 WIB."],
+      en: ["New codes arrive with updates", "In #codes they usually appear within minutes of a big update. The latest are NEWYEARSDAY, ANEWWAR and ASPLENDIDPASS, which came with THE ETERNAL WAR on 2 January, 00:00 UTC."],
     },
     {
       soal: "kode",
@@ -482,6 +469,10 @@ export default {
       soal: "update",
       id: ["Flamethrower sudah hadir sejak 24 Desember", "Yang pertama bernama The Brazier. Developer menyebutnya flamethrower sungguhan pertama di gamenya, dan bisa dipakai di story maupun Campaign Mode."],
       en: ["Flamethrowers have been in the game since 24 December", "The first one is called The Brazier. The developer calls it the first real flamethrower weapon, and it works in both the story and Campaign Mode."],
+    },
+    {
+      id: ["War Table sekarang menampilkan perang yang aktif", "Sejak THE ETERNAL WAR, front, tingkat kesulitan, dan musuhnya berubah sesuai keberhasilan pemain. Tiap 3 jam ada event modifier baru di sebuah front, dan Major Order-nya sudah dimulai."],
+      en: ["The War Table now shows an active war", "Since THE ETERNAL WAR, its fronts, difficulties and enemies change based on how well players are doing. Every 3 hours a front gets a new event modifier, and the Major Order has started."],
     },
     {
       id: ["Nyalakan Aim Assist dan Auto Shoot kalau main di HP", "Keduanya ada di Preferences Menu, bersama FOV, Brightness, Sensitivity, dan Gamma. Daftar kontrolnya juga di menu itu."],
