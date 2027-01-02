@@ -72,6 +72,10 @@ const platforms = [
 
     const setOpen = (open) => {
       menu.style.display = open ? "block" : "none";
+      // Di layar sempit tombolnya bisa di kiri: geser supaya menunya tak keluar layar.
+      menu.style.transform = "";
+      const kiri = open ? menu.getBoundingClientRect().left : 8;
+      if (kiri < 8) menu.style.transform = `translateX(${8 - kiri}px)`;
       btn.setAttribute("aria-expanded", String(open));
     };
     btn.addEventListener("click", (e) => {
