@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-02T13:07:43.903Z",
+ "updatedAt": "2027-01-02T13:32:19.537Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -3130,6 +3130,21 @@
    }
   ],
   "build-an-army": [
+   {
+    "id": "1588911115826499618",
+    "waktu": "2027-01-02T13:20:35.204Z",
+    "url": "https://discord.com/channels/1584761099834757211/1587161313467961446/1588909877038948505",
+    "jenis": "update",
+    "sampai": "2027-01-16",
+    "judul": {
+     "id": "Wizard Update: magical zones, collectible units, dan campaign baru",
+     "en": "Wizard Update: new magical zones, collectible units and campaign"
+    },
+    "isi": {
+     "id": "Limited-Time Event dibuka tiap jam hingga 16 Januari, berisi 15 magical zones dan 12 collectible units baru. Campaign bertambah 10 permanent zones serta 33 enemies dan bosses baru, dan Endless kini mulai di Zone 88.",
+     "en": "The Limited-Time Event opens every hour until 16 January, with 15 new magical zones and 12 new collectible units. The Campaign adds 10 permanent zones and 33 new enemies and bosses, and Endless now starts at Zone 88."
+    }
+   },
    {
     "id": "1588904871129241911",
     "waktu": "2027-01-02T13:00:41.702Z",
@@ -21666,7 +21681,8 @@
   "1588904871129241911": "423348c7c001",
   "1588904879715051586": "92be5c8c9ab9",
   "1588904696217737902": "2f3f1c057c39",
-  "1588904908441125008": "d3d874c7649a"
+  "1588904908441125008": "d3d874c7649a",
+  "1588911115826499618": "35e064a7ff21"
  },
  "grupPada": [
   "2027-01-02T11:59:50.926Z",
