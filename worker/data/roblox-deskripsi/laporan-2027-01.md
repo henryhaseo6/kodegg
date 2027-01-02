@@ -800,3 +800,28 @@ Dibaca 1 deskripsi · 0 kode · 0 kode baru · 0 ragu · ditolak pagar 0 · dile
 
 **Tanpa kode & tanpa catatan (1):** hyper-realistic-tanks (game baru dipantau / potret pertama)
 
+## 2027-01-02 10:38 UTC — API (claude-haiku-5-5)
+Dibaca 1 deskripsi · 6 kode · 2 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+**Kode baru putaran ini:**
+- **UPDATE12** · My Sari-Sari Store — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **BALIK** · My Sari-Sari Store — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+
+### My Sari-Sari Store · 95 pemain · [deskripsi](https://www.roblox.com/games/135837745814150/)
+Versi 2027-01-02 10:33 UTC · berubah +4/−4 baris
+  + `🎁 UPDATE 12: WELCOME BACK! Your store now earns while you're away. Gone for a week? A welcome-back gift is waiting!`
+  + `🏠 Decorate your own house and compete for Best Home of the Week`
+  + `UPDATE12 - ₱5,000 (NEW)`
+  + `BALIK - Double Cash potion (NEW)`
+  − `🏠 UPDATE 10: HOME! Get your own house in Kapitbahay Village, decorate every room and upgrade it to two floors!`
+  − `🎄 Pasko Countdown until Dec 24, and a Ski Race every 30 minutes`
+  − `UPDATE10 - ₱5,000 (NEW)`
+  − `KAPITBAHAY - 100 Parol Tokens (NEW)`
+Kode:
+- BARU · **UPDATE12** — hadiah: ₱5,000 — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- BARU · **BALIK** — hadiah: Double Cash potion — BELUM ADA di sumber lain → Kode resmi, badge DESKRIPSI RESMI saja
+- **650KVISITS** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **SALAMAT** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+- **SUKI** — ada di ARSIP (expired) di sumber → tidak tampil
+- **GRANDOPENING** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
+

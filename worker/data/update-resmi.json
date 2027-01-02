@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-02T10:21:52.276Z",
+ "updatedAt": "2027-01-02T10:38:16.321Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -16632,6 +16632,75 @@
     }
    }
   ],
+  "the-woods": [
+   {
+    "id": "1588866480240464006",
+    "waktu": "2027-01-02T05:32:51.808Z",
+    "url": "https://discord.com/channels/1563026875016544287/1563044836703998003/1588792170624847903",
+    "jenis": "update",
+    "judul": {
+     "id": "Graphite Balance",
+     "en": "Graphite Balance"
+    },
+    "isi": {
+     "id": "Graphite di-balance setelah buff terakhir, dan tetap memegang senjata dan kedua knife. Perubahan sudah aktif di server baru.",
+     "en": "Graphite has been balanced after the last buff and keeps his guns and both knives. The change is live in new servers."
+    },
+    "rincian": {
+     "id": [
+      "Health: 200 jadi 175",
+      "Damage taken: 60% jadi 70%",
+      "Speed: +20% jadi +10%",
+      "Knife combo: 26 / 26 / 40 jadi 22 / 22 / 34, backstab tetap x1.5",
+      "Throwing knives: damage 30 jadi 24, recharge 6s jadi 8s, tetap 3 knife",
+      "Leap: damage 25 jadi 15, cooldown 8s jadi 10s",
+      "Slam: damage 35 jadi 28",
+      "Self-heal: mulai setelah 7s (sebelumnya 5s), lebih lambat, dan berhenti di 75% health (sebelumnya penuh)"
+     ],
+     "en": [
+      "Health: 200 to 175",
+      "Damage taken: 60% to 70%",
+      "Speed: +20% to +10%",
+      "Knife combo: 26 / 26 / 40 to 22 / 22 / 34, backstabs still x1.5",
+      "Throwing knives: damage 30 to 24, recharge 6s to 8s, still 3 knives",
+      "Leap: damage 25 to 15, cooldown 8s to 10s",
+      "Slam: damage 35 to 28",
+      "Self-heal: starts after 7s (was 5s), is slower, and stops at 75% health (was full)"
+     ]
+    }
+   },
+   {
+    "id": "1588866561857552387",
+    "waktu": "2027-01-01T17:36:49.167Z",
+    "url": "https://discord.com/channels/1563026875016544287/1563044810145931364/1588611972247716144",
+    "jenis": "update",
+    "judul": {
+     "id": "4 ability baru dan 1 class baru",
+     "en": "4 new abilities and 1 new class"
+    },
+    "isi": {
+     "id": "Update ini menambah 4 NEW ABILITIES dan 1 NEW CLASS, disertai konten baru, perbaikan, dan rework. Class baru sudah di-buff agar lebih pas di dalam game.",
+     "en": "This update adds 4 NEW ABILITIES and 1 NEW CLASS, along with new content, fixes and reworks. The new class has been buffed to fit better into the game."
+    },
+    "rincian": {
+     "id": [
+      "Ability: 4 NEW ABILITIES ditambahkan",
+      "Class: 1 NEW CLASS ditambahkan, lalu di-buff setelah rilis",
+      "Konten lain: konten baru, perbaikan, dan rework, daftar lengkapnya ada di update log",
+      "Secret code: ada satu kode rahasia yang harus ditemukan di dalam game",
+      "Admin Abuse: akan dimulai segera, pengumumannya disampaikan di dalam game"
+     ],
+     "en": [
+      "Abilities: 4 NEW ABILITIES added",
+      "Class: 1 NEW CLASS added, then buffed after release",
+      "Other changes: new content, fixes and reworks, with the full list in the update log",
+      "Secret code: a secret code is hidden in-game to be found",
+      "Admin Abuse: starting soon, with announcements made in-game"
+     ]
+    },
+    "besar": true
+   }
+  ],
   "thrift-off": [
    {
     "id": "1588346106335841447",
@@ -21330,7 +21399,14 @@
   "1588862472281137175": "1875af3ed2cf",
   "1588863907177693237": "e28a78e64f3a",
   "1588863933073195062": "f04a5f943f31",
-  "1588863957974913157": "cd98c8b870e6"
+  "1588863957974913157": "cd98c8b870e6",
+  "1588866480240464006": "0005b3fe1705",
+  "1588866594908536866": "f0270807fee6",
+  "1588866304939397142": "2d0e78061bf7",
+  "1588866265529851925": "5ac294633600",
+  "1588866561857552387": "750d14b9859e",
+  "1588866615901032490": "bfab9ca7c7d8",
+  "1588866670745755819": "a7010d8eba06"
  },
  "grupPada": [
   "2027-01-01T11:07:11.545Z",

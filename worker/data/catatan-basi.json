@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-02T10:12:24.269Z",
+ "updatedAt": "2027-01-02T10:38:16.343Z",
  "v": 1,
  "versi": 1,
  "temuan": [
@@ -50,34 +50,10 @@
      "alasan": "Catatan bilang Bon ganti target tiap 3 detik, tapi pengumuman ini menyebut sekarang Bon fokus satu target selama 6 detik."
     }
    ]
-  },
-  {
-   "id": "1588845194709835868",
-   "game": "bee-swarm-simulator",
-   "waktu": "2027-01-02T00:10:00.761Z",
-   "url": "https://discord.com/channels/427553293862961153/427560506832715796/1588710922564804629",
-   "poin": [
-    {
-     "no": "angka10.5",
-     "bagian": "Yang sedang berlangsung",
-     "teks": "Quest Bee Bear: Baru 3 yang tersedia. Onett menulis sisanya sedang dikerjakan, tanpa tanggal.",
-     "jenis": "berubah",
-     "kutipan": "On servers version 631+, Bee Bear has quests 1-10.",
-     "alasan": "Catatan bilang baru 3 quest Bee Bear yang tersedia, sekarang quest 1-10 sudah ada di server versi 631+."
-    }
-   ]
   }
  ],
  "dibaca": {
-  "1585602933670551664": "ce31f7bb72ad",
-  "1585601198558421136": "5f6d6d8806c8",
-  "1585602791211139144": "ca39b03a52d9",
-  "1585601371967856642": "cbe3563e9ed6",
-  "1585605312634192627": "aa481b29d95b",
-  "1585604797766307923": "0ff6b3828aa7",
   "1585607853132218472": "d4eb4493024b",
-  "1585606978099486864": "bcae059cd68e",
-  "1585607465217695925": "b75f4aaf3752",
   "1585613280481910825": "28e79925075f",
   "1585615892325077186": "469cfd36154c",
   "1585622669364039747": "76eceef9ab4b",
@@ -1232,6 +1208,17 @@
   "1588845883032600618": "ed2adf6d8d7d",
   "1588845909775483035": "816b32a2abfe",
   "1588848692910231629": "abc869536583",
-  "1588859619751497749": "997cf4567c1e"
+  "1588859619751497749": "997cf4567c1e",
+  "1588862472281137175": "1875af3ed2cf",
+  "1588866670745755819": "a7010d8eba06",
+  "1588866561857552387": "750d14b9859e",
+  "1588866594908536866": "f0270807fee6",
+  "1588866304939397142": "2d0e78061bf7",
+  "1588866615901032490": "bfab9ca7c7d8",
+  "1588866265529851925": "5ac294633600",
+  "1588866480240464006": "0005b3fe1705",
+  "1588863907177693237": "e28a78e64f3a",
+  "1588863933073195062": "f04a5f943f31",
+  "1588863957974913157": "cd98c8b870e6"
  }
 }
