@@ -68,12 +68,9 @@ let berubah = [];
     // run yang bertabrakan sama-sama benar-benar mengunggah.
     if (String(b.date) > String(a.date)) { a.date = b.date; a.todayCount = b.todayCount ?? 0; }
     else if (String(b.date) === String(a.date)) a.todayCount = Math.max(a.todayCount ?? 0, b.todayCount ?? 0);
-    // PLAFON UPLOAD (batas channel yang dipelajari). Kalau kedua sisi punya,
-    // yang TERENDAH menang: satu-satunya cara plafon turun adalah YouTube benar
-    // -benar menolak, jadi angka lebih rendah selalu berarti bukti yang lebih
-    // baru. Kalau cuma remote yang punya, ambil — tanpa ini penolakan yang
-    // dipelajari run lain lenyap, dan run ini kembali menabrak batas yang sama.
-    if (b.plafon && (!a.plafon || (b.plafon.nilai ?? Infinity) < (a.plafon.nilai ?? Infinity))) a.plafon = b.plafon;
+    // PLAFON UPLOAD (batas channel dari penolakan YouTube): penolakan TERBARU yang menang. Dulu angka terendah
+    // yang menang, jadi batas lama selalu kembali tiap digabung dan tak pernah bisa naik lagi.
+    if (b.plafon && !(Date.parse(a.plafon?.at) >= Date.parse(b.plafon.at))) a.plafon = b.plafon;
     a.posted = { ...(b.posted ?? {}), ...(a.posted ?? {}) };
     // Cap 4000 dipertahankan: buang yang paling lama DISISIPKAN (urutan kunci
     // objek = urutan sisip), bukan acak.
