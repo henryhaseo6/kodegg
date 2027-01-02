@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-02T03:16:33.640Z",
+ "updatedAt": "2027-01-02T03:36:44.242Z",
  "v": 1,
  "versi": 1,
  "temuan": [
@@ -66,12 +66,43 @@
      "alasan": "Catatan menulis Winter Event sampai 4 Januari 00.00 WIB, tapi pengumuman ini menunda penghapusannya ke 3 Januari 20.00 UTC (4 Januari 03.00 WIB)."
     }
    ]
+  },
+  {
+   "id": "1588756312408334478",
+   "game": "project-bikelife",
+   "waktu": "2027-01-02T03:02:16.529Z",
+   "url": "https://discord.com/channels/1515766175471112323/1515766176171561050/1588754273917735085",
+   "poin": [
+    {
+     "no": "mendatang2",
+     "bagian": "Yang akan datang",
+     "teks": "Update Tahun Baru, 2 Januari sekitar 08.00 sampai 10.00 WIB — Jamnya perkiraan dari developer. Isinya lebih dari 20 fitur, perbaikan, dan peningkatan, ditambah sekitar 10 motor baru. Belanjakan Candy Canes sebelum itu, karena pemain memperkirakan event Natal ikut berakhir.",
+     "jenis": "berubah",
+     "kutipan": "The upcoming Project Bikelife update has been delayed by an additional 2 to 4 hours.",
+     "alasan": "Catatan menulis update 2 Januari sekitar 08.00 sampai 10.00 WIB, tapi pengumuman ini menunda update 2 sampai 4 jam."
+    },
+    {
+     "no": "angka6.ket",
+     "bagian": "Update berikutnya",
+     "teks": "Jadwal dan ringkasan isinya dari developer pada 1 Januari. Dalam WIB, rilisnya 2 Januari sekitar pukul 08.00 sampai 10.00. Sisanya kabar dari pemain dan staf di chat, jadi bisa berubah.",
+     "jenis": "berubah",
+     "kutipan": "The upcoming Project Bikelife update has been delayed by an additional 2 to 4 hours.",
+     "alasan": "Catatan menulis rilis 2 Januari sekitar pukul 08.00 sampai 10.00 WIB, tapi sekarang jadwalnya mundur 2 sampai 4 jam."
+    },
+    {
+     "no": "angka6.1",
+     "bagian": "Update berikutnya",
+     "teks": "Tanggal: 1 Januari 2027, sekitar pukul 8 sampai 10 malam waktu EST. Beberapa update sebelumnya pernah mundur, jadi siapkan diri untuk itu.",
+     "jenis": "berubah",
+     "kutipan": "The upcoming Project Bikelife update has been delayed by an additional 2 to 4 hours.",
+     "alasan": "Catatan menulis sekitar pukul 8 sampai 10 malam EST, tapi jadwal update ini sekarang mundur 2 sampai 4 jam."
+    }
+   ]
   }
  ],
  "dibaca": {
   "1585504502201712723": "368085b4e9e0",
   "1585506595599810652": "9c84ff08fa6c",
-  "1585496597742096438": "06439ccf035e",
   "1585502871649001476": "229f41221c37",
   "1585510390601613384": "6dc73b0421b6",
   "1585508845852299356": "9fb0e00ddd8d",
@@ -1208,6 +1239,13 @@
   "1588741069343031348": "1d4c330078dd",
   "1588744092781781042": "68f0b2d620a4",
   "1588747445993480193": "c4bfa504300e",
-  "1588753707221258294": "79f004db60e2"
+  "1588753707221258294": "79f004db60e2",
+  "1588756312408334478": "63ca288cbda2",
+  "1588755389975892065": "7695d63c22e4",
+  "1588754016232542429": "086da6b70ac1",
+  "1588754046351577100": "d1d85c102d38",
+  "1588755113282117679": "7934b96110f7",
+  "1588754357925715989": "7e0759c51315",
+  "1588754477857509450": "cd343be5bb97"
  }
 }
