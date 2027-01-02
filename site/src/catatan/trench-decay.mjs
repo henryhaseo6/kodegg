@@ -442,8 +442,8 @@ export default {
     },
     {
       soal: "kode",
-      id: ["Kode lama mungkin sudah mati", "Pada 21 November 2026 developer menulis bahwa kode lama sudah diarsipkan, tanpa menyebut yang mana. Situs lain masih mencatat banyak di antaranya sebagai aktif, jadi kami beri label CEK DULU. Mulailah dari kode Desember."],
-      en: ["Older codes may be dead", "On 21 November 2026 the developer wrote that old codes had been archived, without naming them. Other sites still list many of them as active, so we mark those CHECK FIRST. Start with the December codes."],
+      id: ["Kode lama mungkin sudah mati", "Pada 21 November 2026 developer menulis bahwa kode lama sudah diarsipkan, tanpa menyebut yang mana. Situs lain masih mencatat banyak di antaranya sebagai aktif, jadi kami beri label CEK DULU. Mulailah dari kode Januari dan Desember."],
+      en: ["Older codes may be dead", "On 21 November 2026 the developer wrote that old codes had been archived, without naming them. Other sites still list many of them as active, so we mark those CHECK FIRST. Start with the January and December codes."],
     },
     {
       soal: "kode",
