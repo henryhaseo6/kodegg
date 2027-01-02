@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-02T08:27:56.241Z",
+ "updatedAt": "2027-01-02T09:12:08.293Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -2053,6 +2053,56 @@
    }
   ],
   "bee-swarm-simulator": [
+   {
+    "id": "1588845909775483035",
+    "waktu": "2027-01-02T07:39:11.122Z",
+    "url": "https://discord.com/channels/427553293862961153/427560506832715796/1588823960571617281",
+    "jenis": "event",
+    "judul": {
+     "id": "x2 Honeyday",
+     "en": "x2 Honeyday"
+    },
+    "isi": {
+     "id": "x2 Honeyday sudah aktif dan berlangsung sampai tengah malam hari Minggu, CST (UTC−6).",
+     "en": "x2 Honeyday is active and lasts until midnight on Sunday, CST (UTC−6)."
+    }
+   },
+   {
+    "id": "1588845883032600618",
+    "waktu": "2027-01-02T06:42:48.972Z",
+    "url": "https://discord.com/channels/427553293862961153/427560506832715796/1588809774806466561",
+    "jenis": "update",
+    "judul": {
+     "id": "Present dari Onett NPC saat klaim hive",
+     "en": "Present from Onett NPC when claiming hive"
+    },
+    "isi": {
+     "id": "Di server versi 632+, Onett NPC memberi Present dan beberapa hal lain saat kamu klaim hive.",
+     "en": "In servers version 632+, Onett NPC gives you a Present and some other things when you claim the hive."
+    }
+   },
+   {
+    "id": "1588845194709835868",
+    "waktu": "2027-01-02T00:10:00.761Z",
+    "url": "https://discord.com/channels/427553293862961153/427560506832715796/1588710922564804629",
+    "jenis": "update",
+    "judul": {
+     "id": "Quest Bee Bear 1-10 dan Beequip Case Slot",
+     "en": "Bee Bear quests 1-10 and Beequip Case Slots"
+    },
+    "isi": {
+     "id": "Di server versi 631+, Bee Bear punya quest 1-10. Yang sudah menamatkan quest ke-16 Dapper Bear naik ke 15 Beequip Case Slot.",
+     "en": "On servers version 631+, Bee Bear has quests 1-10. Players who finished Dapper Bear's 16th quest are brought up to 15 Beequip Case Slots."
+    },
+    "rincian": {
+     "id": [
+      "Case slot: saat quest Dapper Bear yang baru ditambahkan nanti, 2 slot itu akan datang dari quest tersebut, dan kamu mendapat hadiah yang berbeda dari pemain baru"
+     ],
+     "en": [
+      "Case slots: when new Dapper Bear quests are added later, those 2 slots will come from them instead, and you'll receive a different reward from new players"
+     ]
+    }
+   },
    {
     "id": "1586599972332380224",
     "waktu": "2026-12-26T21:32:09.949Z",
@@ -6581,6 +6631,21 @@
    }
   ],
   "gov": [
+   {
+    "id": "1588845722869043273",
+    "waktu": "2027-01-02T09:00:55.198Z",
+    "url": "https://discord.com/channels/946719263866101821/946719766758973460/1588844529757331478",
+    "jenis": "event",
+    "sampai": "2027-01-31",
+    "judul": {
+     "id": "Kostum Demon Lord di January Mission Pass",
+     "en": "Demon Lord costume in the January Mission Pass"
+    },
+    "isi": {
+     "id": "Kostum baru Demon Lord untuk Drake: Great Villain bisa didapat dari January Mission Pass, berlangsung 1 sampai 31 Januari 2027 (UTC+9).",
+     "en": "The new Demon Lord costume for Drake: Great Villain can be obtained from the January Mission Pass, running 1 to 31 January 2027 (UTC+9)."
+    }
+   },
    {
     "id": "1588475991792296143",
     "waktu": "2027-01-01T08:00:49.148Z",
@@ -21217,7 +21282,11 @@
   "1588828847464255569": "e6148efbd0cb",
   "1588828857404751954": "8b06d68e4f4c",
   "1588834432582815837": "89823a6d4745",
-  "1588833337114628180": "f9815252ce7b"
+  "1588833337114628180": "f9815252ce7b",
+  "1588845722869043273": "abc869536583",
+  "1588845194709835868": "94bdab5fbd38",
+  "1588845883032600618": "ed2adf6d8d7d",
+  "1588845909775483035": "816b32a2abfe"
  },
  "grupPada": [
   "2027-01-01T11:07:11.545Z",
