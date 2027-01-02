@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-02T14:48:38.592Z",
+ "updatedAt": "2027-01-02T14:52:16.160Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -9752,6 +9752,104 @@
   ],
   "mlbb": [
    {
+    "id": "1588932613387849808",
+    "waktu": "2027-01-02T14:46:42.503Z",
+    "url": "https://discord.com/channels/342452785658331137/499431303482179584/1588931550261547170",
+    "jenis": "event",
+    "sampai": "2027-01-31",
+    "judul": {
+     "id": "M Championship Returning Gift",
+     "en": "M Championship Returning Gift"
+    },
+    "isi": {
+     "id": "Dari 1 Januari sampai 31 Januari, event item didapat dari total login dan bisa ditukar gratis dengan skin SPECIAL M6 Baxia \"Dauntless Shield\".",
+     "en": "From 1 January to 31 January, event items are earned from your total logins and can be redeemed for free for the M6 SPECIAL skin Baxia \"Dauntless Shield\"."
+    },
+    "rincian": {
+     "id": [
+      "Item M6 lain: Battle Emote, Avatar Border, dan Spawn Effect juga bisa ditukar gratis"
+     ],
+     "en": [
+      "Other M6 items: Battle Emote, Avatar Border, and Spawn Effect can also be redeemed for free"
+     ]
+    }
+   },
+   {
+    "id": "1588932579652927639",
+    "waktu": "2027-01-02T14:46:26.837Z",
+    "url": "https://discord.com/channels/342452785658331137/499431303482179584/1588931484553580587",
+    "jenis": "event",
+    "sampai": "2027-01-23",
+    "judul": {
+     "id": "M8 Guess",
+     "en": "M8 Guess"
+    },
+    "isi": {
+     "id": "Ikut M8 Guess dari 1 Januari sampai 23 Januari untuk mendapat M8 Pass EXP. Champion Guess dibuka 1 sampai 3 Januari untuk menebak tim juara.",
+     "en": "Join M8 Guess from 1 January to 23 January to earn M8 Pass EXP. Champion Guess is open from 1 to 3 January, where you pick the championship team."
+    },
+    "rincian": {
+     "id": [
+      "Champion Guess: dibuka 1 sampai 3 Januari, pilih tim yang menurutmu juara untuk dapat hadiah"
+     ],
+     "en": [
+      "Champion Guess: open from 1 to 3 January, lock in the team you think will win to earn rewards"
+     ]
+    }
+   },
+   {
+    "id": "1588932376178982983",
+    "waktu": "2027-01-02T14:46:06.770Z",
+    "url": "https://discord.com/channels/342452785658331137/499431303482179584/1588931400386740356",
+    "jenis": "event",
+    "sampai": "2027-02-07",
+    "judul": {
+     "id": "M8 Support Chest",
+     "en": "M8 Support Chest"
+    },
+    "isi": {
+     "id": "M8 Support Chest dijual 50 Diamonds dari 1 Januari sampai 7 Februari, dan pembelian pertama diskon 50% jadi 25 Diamonds.",
+     "en": "The M8 Support Chest costs 50 Diamonds from 1 January to 7 February, and your first purchase is 50% OFF at 25 Diamonds."
+    },
+    "rincian": {
+     "id": [
+      "Isi: banyak Pass EXP dan peluang mendapat Basic M8 Pass",
+      "Basic M8 Pass: dipakai untuk mengaktifkan M8 Pass dan langsung membuka skin Freya \"Ardent Blaze\""
+     ],
+     "en": [
+      "Contents: plenty of Pass EXP and a chance to get a Basic M8 Pass",
+      "Basic M8 Pass: used to activate your M8 Pass and instantly unlock the Freya \"Ardent Blaze\" skin"
+     ]
+    }
+   },
+   {
+    "id": "1588932346709540949",
+    "waktu": "2027-01-02T14:45:48.680Z",
+    "url": "https://discord.com/channels/342452785658331137/499431303482179584/1588931324511522917",
+    "jenis": "event",
+    "sampai": "2027-02-07",
+    "judul": {
+     "id": "M8 Pass Growth Fund",
+     "en": "M8 Pass Growth Fund"
+    },
+    "isi": {
+     "id": "Dari 1 Januari sampai 7 Februari, kamu bisa membeli fund dengan Diamonds dan mengklaim hadiahnya saat mencapai level Pass yang ditentukan.",
+     "en": "From 1 January to 7 February, you can buy a fund with Diamonds and claim its rewards as you reach the required Pass levels."
+    },
+    "rincian": {
+     "id": [
+      "Upgraded Rebate Fund: 50 Diamonds, semua 50 Diamonds kembali dan dapat banyak Pass EXP",
+      "Banner of Morale Fund: 40 Diamonds, sampai 14 Banners of Morale dan 6 M8 Card Tokens",
+      "Lucky Gift Fund: 20 Diamonds, sampai 700 Golden Tickets (M8 Draw Coins) dan 6 M8 Card Tokens"
+     ],
+     "en": [
+      "Upgraded Rebate Fund: 50 Diamonds, get all 50 Diamonds back plus plenty of Pass EXP",
+      "Banner of Morale Fund: 40 Diamonds, up to 14 Banners of Morale and 6 M8 Card Tokens",
+      "Lucky Gift Fund: 20 Diamonds, up to 700 Golden Tickets (M8 Draw Coins) and 6 M8 Card Tokens"
+     ]
+    }
+   },
+   {
     "id": "1588928908043096164",
     "waktu": "2027-01-02T14:30:04.665Z",
     "url": "https://discord.com/channels/342452785658331137/499431303482179584/1588927365025767634",
@@ -9841,7 +9939,7 @@
    {
     "id": "1588071005308321917",
     "waktu": "2026-12-31T04:15:07.245Z",
-    "url": "https://discord.com/channels/342452785658331137/499431303482179584/1588047830298140732",
+    "url": "https://discord.com/channels/342452785658331137/499431303482179584/1588931153245765665",
     "jenis": "event",
     "sampai": "2027-02-07",
     "judul": {
@@ -9849,21 +9947,23 @@
      "en": "M8 Lucky Gift"
     },
     "isi": {
-     "id": "Event M8 Lucky Gift berlangsung 1 Januari sampai 7 Februari. Golden Tickets dipakai untuk draw di Lucky Treasure demi kesempatan mendapat bagian dari prize pool Draw Coin.",
-     "en": "The M8 Lucky Gift event runs from 1 January to 7 February. Golden Tickets are used to draw in Lucky Treasure for a chance to share in the Draw Coin prize pool."
+     "id": "Event M8 Lucky Gift berlangsung 1 Januari sampai 7 Februari. Golden Tickets dipakai untuk draw, dan Power Supply bisa ditukar di Lucky Gift Shop dengan skin Freya \"Ethereal Blaze\".",
+     "en": "The M8 Lucky Gift event runs from 1 January to 7 February. Golden Tickets are used to draw, and Power Supply can be redeemed in the Lucky Gift Shop for the Freya \"Ethereal Blaze\" skin."
     },
     "rincian": {
      "id": [
-      "Freya \"Ethereal Blaze\": Painted Skin EPIC baru untuk Freya",
-      "Skin eksklusif M6 kembali: Claude \"Cosmic Blaze\", Claude \"Challenger's Spark\", dan Claude \"Challenger's Flare\"",
-      "Kembali untuk waktu terbatas: M3, M5, dan M6 Figurine Fragment Selection (Tradable) serta beberapa in-match battle effect",
+      "Draw: Golden Tickets dipakai untuk draw demi kesempatan mendapat skin eksklusif M6, Power Supply, atau bagian dari prize pool M8 Golden Ticket",
+      "Freya \"Ethereal Blaze\": Painted Skin baru M8, ditukar dengan Power Supply di Lucky Gift Shop",
+      "Skin eksklusif M6: Claude \"Cosmic Blaze\" (PRIME), Claude \"Challenger's Spark\" (EPIC), dan Claude \"Challenger's Flare\" (Painted Skin), juga bisa ditukar dengan Power Supply",
+      "Kembali untuk waktu terbatas: item eksklusif M6 serta M3, M5, dan M6 Figurine Fragment Selection (Tradable) dalam jumlah terbatas, beserta beberapa in-match battle effect",
       "Golden Tickets: 400 untuk pembeli basic Pass, 700 untuk pembeli Pass Plus, dan naik level Pass memberi lebih banyak lagi"
      ],
      "en": [
-      "Freya \"Ethereal Blaze\": a new EPIC Painted Skin for Freya",
-      "Returning M6-exclusive skins: Claude \"Cosmic Blaze\", Claude \"Challenger's Spark\", and Claude \"Challenger's Flare\"",
-      "Also returning for a limited time: M3, M5, and M6 Figurine Fragment Selection (Tradable) and a range of in-match battle effects",
-      "Golden Tickets: 400 when you buy the basic Pass, 700 with Pass Plus, and leveling up your Pass earns more"
+      "Draw: Golden Tickets are used to draw for a chance at M6-exclusive skins, Power Supply, or a share of the M8 Golden Ticket prize pool",
+      "Freya \"Ethereal Blaze\": new M8 Painted Skin, redeemed with Power Supply in the Lucky Gift Shop",
+      "M6-exclusive skins: Claude \"Cosmic Blaze\" (PRIME), Claude \"Challenger's Spark\" (EPIC), and Claude \"Challenger's Flare\" (Painted Skin), also redeemable with Power Supply",
+      "Returning for a limited time: M6-exclusive items and the M3, M5, and M6 Figurine Fragment Selection (Tradable) in limited quantities, plus some in-match battle effects",
+      "Golden Tickets: 400 for basic Pass buyers, 700 for Pass Plus buyers, and leveling up the Pass gives more"
      ]
     }
    },
@@ -21949,7 +22049,12 @@
   "1588928908043096164": "219222afcb19",
   "1588928937529180244": "cc4563cbbafd",
   "1588927545230412474": "d927c8e0f08a",
-  "1588927534543282547": "0fcbb18fede2"
+  "1588927534543282547": "0fcbb18fede2",
+  "1588932319253762061": "78b63ef01c25",
+  "1588932346709540949": "bca5d08b7f51",
+  "1588932376178982983": "da7b18e92e0d",
+  "1588932579652927639": "7c99aa1ff0b8",
+  "1588932613387849808": "d1a499ab5f54"
  },
  "grupPada": [
   "2027-01-02T11:59:50.926Z",
