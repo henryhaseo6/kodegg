@@ -5,6 +5,9 @@
 // 30 Des 2026: obrolan pemain 29 dan 30 Des beserta screenshot-nya, dan angka zona dari papan di dalam game. Halaman topiknya di
 // chop-a-tree-topik.mjs, bersama catatan mana yang dihitung dari screenshot.
 //
+// 2 Jan 2027: Eternal Dunes & New Year's Update dari #announcements (13.30 UTC), dan event NEXT UPDATE 9 Jan 13:00 UTC dari Roblox.
+// Entri Update-nya dari bot. Jam berakhir New Year's Party (16 Jan) dan Christmas Shop (7 Jan) tidak disebut, jadi bagiannya tanpa `selesai`.
+//
 // Yang berubah ditulis versi terakhirnya: cash dihapus dari Market 14 Des (Update 14 masih menyebut Cash or Points), dan
 // akhir event Natal jadi 2 Jan di pengumuman 19 Des, sedangkan deskripsi gamenya dan hitungan mundur Christmas Shop (30 Des) menunjuk 7 Jan.
 // Angka peluang dan boost mutation dari #tips-and-guides, terakhir diedit 7 Des. Bloom dari papan di dalam game. Nebula, Candy Cane,
@@ -14,7 +17,7 @@ import { topik } from "./chop-a-tree-topik.mjs";
 const t = (id, en) => ({ id, en });
 /** [mutation, boost, peluang]. Developer menulis angka Inggris. */
 const MUTASI = [
-  ["Aurora", "150x", "–"], ["Glitched", "100x", "–"], ["Jolly", "75x", "–"], ["Divine", "50x", "1/23,040"], ["Nebula", "45x", "–"], ["Astral", "40x", "1/11,520"], ["Void", "20x", "1/960"],
+  ["Aurora", "150x", "–"], ["Glitched", "100x", "–"], ["Skyburst", "100x", "–"], ["Jolly", "75x", "–"], ["Divine", "50x", "1/23,040"], ["Nebula", "45x", "–"], ["Astral", "40x", "1/11,520"], ["Rocket", "25x", "–"], ["Void", "20x", "1/960"],
   ["Frozen", "12x", "1/300"], ["Dark Matter", "10x", "1/733"], ["Volcanic", "10x", "1/250"], ["Rainbow", "6x", "1/600"], ["Diamond", "4x", "1/300"], ["Candy Cane", "3x", "–"], ["Toxic", "2.5x", "1/100"],
   ["Gold", "2x", "1/125"], ["Chocolate", "1.9x", "1/62"], ["Electric", "1.8x", "1/75"], ["Bloom", "1.6x", "1/65"], ["Shiny", "1.4x", "1/50"], ["Wet", "1.4x", "1/60"], ["Sugarplum", "1.1x", "–"], ["Giant", "2.4x – 10x", "1/33"],
 ];
@@ -32,20 +35,22 @@ const ZONA = [
 export default {
   // Halaman /update/ dan /panduan/ (lib/halaman-game.mjs).
   halaman: {
-    topik: t("29 Zona, Mutation & Telur", "29 Zones, Mutations & Eggs"),
+    topik: t("Zona, Mutation & Telur", "Zones, Mutations & Eggs"),
     update: t(
-      "Update Chop a Tree and Grow an Egg sejak event Natal dimulai: Update 12, 13, 14, Christmas Update, Galaxy Graveyard, dan patch di antaranya, beserta kodenya.",
-      "Chop a Tree and Grow an Egg updates since the Christmas event began: Updates 12, 13 and 14, the Christmas Update, Galaxy Graveyard and the patches in between, with codes.",
+      "Update Chop a Tree and Grow an Egg sejak event Natal dimulai: Update 12, 13, 14, Christmas Update, Galaxy Graveyard, dan New Year's Update, beserta kodenya.",
+      "Chop a Tree and Grow an Egg updates since the Christmas event began: Updates 12, 13 and 14, the Christmas Update, Galaxy Graveyard and the New Year's Update, with codes.",
     ),
     panduan: t(
-      "XP dan Strength 29 zona, pengali semua mutation, telur level 29, Primal Titan, harga di Market, dan event Natal.",
-      "XP and Strength for all 29 zones, every mutation multiplier, level 29 eggs, Primal Titans, Market prices and Christmas.",
+      "XP dan Strength zona 1 sampai 29, pengali mutation, telur level 29, Primal Titan, harga di Market, dan event Tahun Baru.",
+      "XP and Strength for zones 1 to 29, mutation multipliers, level 29 eggs, Primal Titans, Market prices and New Year's.",
     ),
   },
   gambarMilik: "CloudyHouse Studio",
   gambarAsal: t("dari halaman Roblox dan Discord resminya", "comes from its Roblox page and official Discord"),
-  diperbarui: "2027-01-01T10:07:00Z",
+  diperbarui: "2027-01-02T14:23:00Z",
   revisi: [
+    { waktu: "2027-01-02T14:23:00Z", di: ["panduan"], id: "Ditambah: event New Year's Party, Mystery Balloons, dan Wishing Grove dari update 2 Januari, mutation Skyburst (100x) dan Rocket (25x), serta zona Eternal Dunes.", en: "Added: the New Year's Party event, Mystery Balloons and the Wishing Grove from the 2 January update, the Skyburst (100x) and Rocket (25x) mutations, and the Eternal Dunes zone." },
+    { waktu: "2027-01-02T14:23:00Z", di: ["zones-strength", "eggs-xp", "mutations"], id: "Ditambah: isi update 2 Januari, yaitu zona Eternal Dunes, Hourglass Egg, dan mutation baru.", en: "Added: what the 2 January update brought, meaning the Eternal Dunes zone, the Hourglass Egg and the new mutations." },
     { waktu: "2027-01-01T10:07:00Z", di: ["panduan"], id: "Panduan event Save the Snowman dikembalikan. Event-nya sudah selesai, jadi tempatnya di bagian Event yang sudah selesai.", en: "The Save the Snowman guide is back. The event is over, so it now sits under Past events." },
     { waktu: "2026-12-30T07:29:00Z", di: ["panduan"], id: "Ditambah: lima halaman topik (mutation, telur, Strength, Primal Titan, Points), tabel 29 zona, dan pengali Glitched, Nebula, dan Candy Cane. Cara menyelesaikan Save the Snowman dilepas karena event-nya selesai.", en: "Added: five topic pages (mutations, eggs, Strength, Primal Titans, Points), a table of 29 zones, and the Glitched, Nebula and Candy Cane multipliers. The Save the Snowman steps are gone because that event is over." },
   ],
@@ -55,14 +60,19 @@ export default {
   ),
   mendatang: [
     {
-      sampai: "2027-01-02T13:00:00Z",
-      id: ["Update berikutnya mulai 2 Januari, 20.00 WIB", "Halaman event Roblox-nya cuma bertuliskan NEXT UPDATE! dan menampilkan jam 2x P. Isinya belum diumumkan."],
-      en: ["The next update starts on 2 January, 13:00 UTC", "Its Roblox event page only says NEXT UPDATE! and shows a 2x P hour. The content has not been announced."],
+      sampai: "2027-01-09T13:00:00Z",
+      id: ["Update berikutnya mulai 9 Januari, 20.00 WIB", "Jadwalnya dari event NEXT UPDATE di halaman Roblox-nya. Isinya belum diumumkan."],
+      en: ["The next update starts on 9 January, 13:00 UTC", "The time comes from the NEXT UPDATE event on its Roblox page. The content has not been announced."],
     },
     {
       sampai: "2027-01-06T23:00:00Z",
-      id: ["Christmas Shop tutup sekitar 7 Januari", "Itu hitungan mundur di tokonya dan tanggal di deskripsi game. Lucky Wheel berakhir lebih dulu, sekitar 2 Januari malam WIB. Habiskan cokelatmu sebelum itu."],
-      en: ["The Christmas Shop closes around 7 January", "That matches the shop's own countdown and the game description. The Lucky Wheel ends earlier, on 2 January. Spend your chocolate before then."],
+      id: ["Christmas Shop tutup sekitar 7 Januari", "Developer menyebut tanggal ini lagi di update 2 Januari. Cokelat yang tersisa otomatis berubah jadi Cash."],
+      en: ["The Christmas Shop closes around 7 January", "The developer repeated this date in the 2 January update. Leftover chocolate automatically turns into Cash."],
+    },
+    {
+      sampai: "2027-01-16T23:59:00Z",
+      id: ["New Year's Party sampai 16 Januari", "Giant Rocket jatuh tiap 30 menit, dan Party Popper-nya dari Rocket Tree. Jam berakhirnya belum disebut."],
+      en: ["The New Year's Party runs until 16 January", "Giant Rockets crash every 30 minutes, and Rocket Trees give Party Poppers. The exact end time has not been given."],
     },
   ],
   ejaan: [
@@ -82,14 +92,14 @@ export default {
   },
   tabel: [
     {
-      judul: t("Semua 29 zona: Strength dan XP buah", "All 29 zones: Strength and fruit XP"),
-      ket: t("Strength adalah angka di gerbangnya, bukan kunci: kamu tetap bisa masuk. XP untuk buah tanpa mutation, sebagian kami hitung dari buah bermutasi di screenshot pemain. Tanda – berarti gerbangnya tidak menulis angka atau kami belum melihatnya.", "Strength is the number on the gate, not a lock: you can still walk in. XP is for fruit without mutations, and we worked some of it out from mutated fruit in player screenshots. A – means the gate shows no number or we have not seen it."),
+      judul: t("Zona 1 sampai 29: Strength dan XP buah", "Zones 1 to 29: Strength and fruit XP"),
+      ket: t("Strength adalah angka di gerbangnya, bukan kunci: kamu tetap bisa masuk. XP untuk buah tanpa mutation, sebagian kami hitung dari buah bermutasi di screenshot pemain. Tanda – berarti gerbangnya tidak menulis angka atau kami belum melihatnya. Eternal Dunes dari update 2 Januari belum masuk tabel.", "Strength is the number on the gate, not a lock: you can still walk in. XP is for fruit without mutations, and we worked some of it out from mutated fruit in player screenshots. A – means the gate shows no number or we have not seen it. Eternal Dunes from the 2 January update is not in the table yet."),
       kolom: { id: ["Zona", "Nama", "Buah", "Strength", "XP"], en: ["Zone", "Name", "Fruit", "Strength", "XP"] },
       data: ZONA,
     },
     {
       judul: t("Semua mutation, boost, dan peluangnya", "Every mutation, its boost and its odds"),
-      ket: t("Peluang dari channel tips resmi (7 Desember 2026), Bloom dari papan di dalam game. Boost Glitched, Nebula, dan Candy Cane kami hitung dari screenshot, dan Sugarplum menurut pemain. Tanda – berarti peluangnya belum diumumkan atau mutation-nya tidak muncul di pohon.", "Odds come from the official tips channel (7 December 2026), Bloom from a board in the game. We worked out Glitched, Nebula and Candy Cane from screenshots, and Sugarplum is what players say. A – means the odds are not announced or the mutation does not appear on trees."),
+      ket: t("Peluang dari channel tips resmi (7 Desember 2026), Bloom dari papan di dalam game. Boost Glitched, Nebula, dan Candy Cane kami hitung dari screenshot, dan Sugarplum menurut pemain. Tanda – berarti peluangnya belum diumumkan atau mutation-nya tidak muncul di pohon. Starlit, Moonlit, Comet, dan Miracle belum masuk tabel karena boost-nya belum disebut.", "Odds come from the official tips channel (7 December 2026), Bloom from a board in the game. We worked out Glitched, Nebula and Candy Cane from screenshots, and Sugarplum is what players say. A – means the odds are not announced or the mutation does not appear on trees. Starlit, Moonlit, Comet and Miracle are not in the table because their boosts have not been given."),
       kolom: { id: ["Mutation", "Boost", "Peluang"], en: ["Mutation", "Boost", "Odds"] },
       data: MUTASI,
     },
@@ -105,6 +115,35 @@ export default {
         { nama: t("Apa yang harus di-upgrade dulu?", "What should I upgrade first?"), id: "Log latihan, lalu trail. Semua pengali Strength saling dikalikan.", en: "The training log, then the trail. All Strength multipliers multiply each other.", kelas: "zones-strength" },
         { nama: t("Kenapa Titan-ku $0/s?", "Why does my Titan show $0/s?"), id: "Cuma satu Titan yang bekerja di tiap pen, yaitu yang terbaik.", en: "Only one Titan works in each pen, the best one.", kelas: "primal-titans" },
         { nama: t("Berapa harga buahku?", "What is my fruit worth?"), id: "XP fruit laku sekitar 750-1.500P per 1Dd. Belum ada daftar harga resmi.", en: "XP fruit goes for about 750-1,500P per 1Dd. There is no official price list.", kelas: "points-market" },
+      ],
+    },
+    {
+      judul: t("Isi event New Year's Party", "What the New Year's Party has"),
+      ket: t("Dari pengumuman update 2 Januari 2027. Ini Part 1, dan event-nya berlangsung sampai 16 Januari.", "From the 2 January 2027 update announcement. This is Part 1, and the event runs until 16 January."),
+      baris: [
+        { nama: "Giant Rockets", id: "Jatuh di 6 zona acak tiap 30 menit.", en: "They crash into 6 random zones every 30 minutes." },
+        { nama: "Party Poppers", id: "Tebang Rocket Trees untuk mengumpulkannya.", en: "Chop Rocket Trees to collect them." },
+        { nama: "Rocket & Skyburst", id: "Dua mutation baru: Rocket 25x dan Skyburst 100x.", en: "Two new mutations: Rocket at 25x and Skyburst at 100x." },
+        { nama: t("Hadiah milestone", "Milestone rewards"), id: "Salah satunya Cosmic Superstar Moose. Jumlah yang dibutuhkan belum disebut.", en: "One of them is the Cosmic Superstar Moose. The amounts you need have not been given." },
+        { nama: "New Year's Shop", id: "Berisi pet, mount, kapak, base skin, dan mutation Cupcakes.", en: "It has pets, mounts, an axe, a base skin and mutation Cupcakes." },
+      ],
+    },
+    {
+      judul: t("Mystery Balloons dan New Year's Wheel", "Mystery Balloons and the New Year's Wheel"),
+      ket: t("Juga dari update 2 Januari 2027. Tanggal berakhirnya tidak disebut.", "Also from the 2 January 2027 update. No end date was given."),
+      baris: [
+        { nama: "Mystery Balloons", id: "Balloon Pump menggantikan Holiday Goblin. Satu balon butuh 12 jam untuk mengembang, juga saat kamu offline. Ada 6 pet eksklusif yang bisa membawa mutation.", en: "The Balloon Pump replaces the Holiday Goblin. A balloon takes 12 hours to inflate, even while you are offline. There are 6 exclusive pets that can come with mutations." },
+        { nama: "New Year's Wheel", id: "Tetap ada putaran gratis tiap jam. Mount barunya Disco Ball dan Firework Chariot, dan Firework Chariot dijamin sesudah 150 putaran.", en: "You still get a free spin every hour. The new mounts are the Disco Ball and Firework Chariot, and the Firework Chariot is guaranteed after 150 spins." },
+      ],
+    },
+    {
+      judul: t("Wishing Grove: cara kerjanya", "How the Wishing Grove works"),
+      ket: t("Dari pengumuman update 2 Januari 2027. Ini questline permanen, bukan bagian dari event.", "From the 2 January 2027 update announcement. This is a permanent questline, not part of the event."),
+      baris: [
+        { nama: t("1. Buka grove-nya", "1. Unlock the grove"), id: "Ikuti questline-nya untuk membuka grove rahasia ini.", en: "Follow the questline to unlock this secret grove." },
+        { nama: t("2. Kumpulkan Stars", "2. Collect Stars"), id: "Tebang Grove Trees untuk mendapat Stars, lalu pakai untuk membuat wish.", en: "Chop Grove Trees to get Stars, then use them to make wishes." },
+        { nama: t("3. Wish kelima", "3. The fifth wish"), id: "Tiap wish kelima menjamin Comet Fruit atau yang lebih baik.", en: "Every fifth wish guarantees a Comet Fruit or better." },
+        { nama: t("Mutation barunya", "Its new mutations"), id: "Starlit, Moonlit, Comet, dan Miracle. Boost-nya belum disebut.", en: "Starlit, Moonlit, Comet and Miracle. Their boosts have not been given." },
       ],
     },
     {
@@ -152,13 +191,13 @@ export default {
     },
     {
       judul: t("Isi event Natal", "What the Christmas event has"),
-      ket: t("Dari catatan update resmi dan layar di dalam game per 30 Desember 2026. Christmas Shop tutup sekitar 7 Januari.", "From the official update notes and in-game screens as of 30 December 2026. The Christmas Shop closes around 7 January."),
+      ket: t("Dari catatan update resmi dan layar di dalam game per 30 Desember 2026. Developer menulis event ini berjalan sampai 2 Januari, dan update hari itu membuang dekorasi Natal dan Christmas Egg. Christmas Shop tetap buka sampai sekitar 7 Januari.", "From the official update notes and in-game screens as of 30 December 2026. The developer listed this event until 2 January, and that day's update removed the Christmas decorations and the Christmas Egg. The Christmas Shop stays open until around 7 January."),
       baris: [
-        { nama: "Lucky Wheel", id: "Satu putaran gratis tiap jam sampai sekitar 2 Januari. Hadiahnya antara lain 2 sleigh mount dan Goblin Key, yang peluangnya 2%.", en: "One free spin every hour until about 2 January. Prizes include 2 sleigh mounts and the Goblin Key, which has a 2% chance." },
-        { nama: "Giant Christmas Tree", id: "Pohon besar di tengah map. Selama Santa's Night, seluruh server memukulnya sampai 500 kali, dan semua orang mendapat hadiah.", en: "The big tree in the middle of the map. During Santa's Night the whole server hits it until the counter reaches 500, and everyone gets a present." },
-        { nama: "Sleigh Crash & Santa's Night", id: "Salah satunya muncul tiap 3 jam.", en: "One of them happens every 3 hours." },
+        { nama: "Lucky Wheel", id: "Berjalan sampai sekitar 2 Januari, lalu datang New Year's Wheel. Hadiahnya waktu itu antara lain 2 sleigh mount dan Goblin Key, yang peluangnya 2%.", en: "It ran until about 2 January, when the New Year's Wheel arrived. Its prizes included 2 sleigh mounts and the Goblin Key, which had a 2% chance." },
+        { nama: "Giant Christmas Tree", id: "Pohon besar di tengah map. Selama Santa's Night, seluruh server memukulnya sampai 500 kali, dan semua orang mendapat hadiah.", en: "The big tree in the middle of the map. During Santa's Night the whole server hit it until the counter reached 500, and everyone got a present." },
+        { nama: "Sleigh Crash & Santa's Night", id: "Selama event, salah satunya muncul tiap 3 jam.", en: "During the event, one of them happened every 3 hours." },
         { nama: "Gift", id: "Datang dari Sleigh Crash dan Santa's Night. Buka di pen untuk mendapat Chestnut yang bermutasi.", en: "They come from Sleigh Crash and Santa's Night. Open them in your pen for a mutated Chestnut." },
-        { nama: "The Goblin", id: "Masukkan Goblin Key ke potnya, dan kamu mendapat pet yang menaikkan cash. Yang terbaik Crystal Fox, +50%.", en: "Put a Goblin Key in his pot to get a pet that raises your cash. The best one is the Crystal Fox, +50%." },
+        { nama: "The Goblin", id: "Digantikan Balloon Pump di update 2 Januari. Sebelumnya, Goblin Key di potnya memberi pet yang menaikkan cash. Yang terbaik Crystal Fox, +50%.", en: "Replaced by the Balloon Pump in the 2 January update. Before that, a Goblin Key in his pot gave a pet that raises your cash. The best one was the Crystal Fox, +50%." },
         { nama: "Christmas Shop", id: "Tukarkan cokelat dari pohon Chocolate dengan Yule Reindeer (250), Christmas Skin (150), Candy Cane Axe (100), dan Chestnut.", en: "Trade chocolate from Chocolate trees for the Yule Reindeer (250), Christmas Skin (150), Candy Cane Axe (100) and Chestnuts." },
       ],
     },
@@ -186,7 +225,7 @@ export default {
     },
     {
       judul: t("Zona dan pet yang datang belakangan", "Later zones and pets"),
-      ket: t("Dari catatan Update 13, 14, Christmas Update, dan update 25 Desember.", "From the notes of Update 13, 14, the Christmas Update and the 25 December update."),
+      ket: t("Dari catatan Update 13, 14, Christmas Update, serta update 25 Desember dan 2 Januari.", "From the notes of Update 13, 14, the Christmas Update, and the 25 December and 2 January updates."),
       baris: [
         { nama: "Update 13", id: "Thunder Peaks, Abyssal Reef, Ember Wastes, Frozen Throne, dan Cosmic Gate, masing-masing dengan buah dan telur baru.", en: "Thunder Peaks, Abyssal Reef, Ember Wastes, Frozen Throne and Cosmic Gate, each with a new fruit and egg." },
         { nama: "Cosmic", id: "Rarity baru dengan Void Megalodon, Nebula Serpent, Solar Scarab, Eclipse Dragon, Aurora Mantis, dan Galaxy Colossus.", en: "A new rarity with Void Megalodon, Nebula Serpent, Solar Scarab, Eclipse Dragon, Aurora Mantis and Galaxy Colossus." },
@@ -194,7 +233,8 @@ export default {
         { nama: "Christmas Update", id: "3 zona lagi, 3 buah dan telur, 18 pet Gen 2, dan incubator sampai level 45.", en: "3 more zones, 3 fruits and eggs, 18 Gen 2 pets, and incubators up to level 45." },
         { nama: "Primal Altar", id: "Tetaskan salah satu dari 6 Primal Titan. Yang paling umum setara pet terbaikmu, dan yang terlangka 5x.", en: "Hatch one of 6 Primal Titans. The most common one equals your best pet, and the rarest earns 5x.", kelas: "primal-titans" },
         { nama: "Galaxy Graveyard", id: "Zona sesudah Quantum Core, dengan buah Gravity Papaya. Quantum Egg berevolusi jadi Black Hole Egg, dan ada 6 pet baru, termasuk Planetback Turtle, Starlure Anglerfish, dan Cosmic Black Hole Cyclops.", en: "The zone beyond Quantum Core, with the Gravity Papaya fruit. The Quantum Egg evolves into the Black Hole Egg, and there are 6 new pets, including the Planetback Turtle, Starlure Anglerfish and Cosmic Black Hole Cyclops." },
-        { nama: t("Latihan dan incubator", "Training and incubator"), id: "Sejak 25 Desember ada 2 level latihan baru, Planet Crusher dan Galaxy Breaker, dan incubator bisa sampai Level 46.", en: "Since 25 December there are 2 new training levels, Planet Crusher and Galaxy Breaker, and the incubator goes up to Level 46." },
+        { nama: "Eternal Dunes", id: "Zona baru dari update 2 Januari, dengan Hourglass Fig, Hourglass Egg, 6 pet baru, dan koleksi Pet Index baru.", en: "A new zone from the 2 January update, with the Hourglass Fig, the Hourglass Egg, 6 new pets and a new Pet Index collection." },
+        { nama: t("Latihan dan incubator", "Training and incubator"), id: "Update 25 Desember menambah 2 level latihan, Planet Crusher dan Galaxy Breaker, dan incubator sampai Level 46. Update 2 Januari menambah 2 level latihan dan 1 level incubator lagi.", en: "The 25 December update added 2 training levels, Planet Crusher and Galaxy Breaker, and incubators up to Level 46. The 2 January update added 2 more training levels and 1 more incubator level." },
       ],
     },
     {
