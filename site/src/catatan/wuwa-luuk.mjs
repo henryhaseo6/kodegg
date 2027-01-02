@@ -279,6 +279,7 @@ const isi = {
       ],
     }),
     b("Echo sementara", "Echoes to start with", "Belum punya set-nya? Celestial Light ×5, set Spectro yang lama, sudah cukup untuk mulai.", "No full set yet? Celestial Light ×5, the older Spectro set, is enough to start with.", {
+      pajang: ["Celestial Light"],
       butir: [
         ["Slot utama, kali ini COST 4: Jué menurut WW Echoes, atau Mourning Aix menurut Haruyuki Noheka.", "Main slot, COST 4 this time: Jué according to WW Echoes, or Mourning Aix according to Haruyuki Noheka."],
         ["Jangan habiskan banyak bahan di sini. Kamu akan menggantinya.", "Do not spend much on these. You will replace them."],

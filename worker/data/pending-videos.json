@@ -2764,6 +2764,157 @@
   },
   {
     "platform": "ROBLOX",
+    "id": "anime-brawlers-simulator",
+    "name": "Anime Brawlers Simulator",
+    "displayName": "[🩸Nihility🩸] Anime Brawlers Simulator",
+    "slug": "anime-brawlers-simulator",
+    "players": 853,
+    "redeemNote": null,
+    "alias": null,
+    "rank": 853,
+    "newCodes": [
+      {
+        "code": "SORRYFORDELAY",
+        "reward": "1,500 Christmas Shards + potions",
+        "sejak": "2027-01-02T02:13:39.859Z",
+        "resmi": true,
+        "ejaan": "SORRYFORDELAY!",
+        "date": "2027-01-02T02:13:39.859Z",
+        "firstSeenAt": "2026-12-28T09:01:59.238Z",
+        "bulk": true
+      }
+    ],
+    "activeCount": 26,
+    "fetchedAt": "2027-01-02T05:02:16.888Z",
+    "kodeResmi": [
+      "SORRYFORDELAY"
+    ],
+    "allCodes": [
+      "FalidoDev",
+      "BalancePatch",
+      "Upd3",
+      "TY8KCCU",
+      "RIFTBUG",
+      "8KMEMBERS",
+      "1MVISITS",
+      "TY6KCCU",
+      "FlashRblx",
+      "SammucssDev",
+      "OkiyoDelay",
+      "SorryForCastle",
+      "Milkshake",
+      "SORRYDELAY3",
+      "UPD2",
+      "THX1KLIKES",
+      "ROLL",
+      "DELAY",
+      "RIFT",
+      "SORRYCODEBUG",
+      "50KVISIT",
+      "SORRYFORSHUTDOWN",
+      "1KCCU",
+      "SORRYDELAY2",
+      "SORRYDELAY1",
+      "SORRYFORDELAY!",
+      "SORRYFORDELAY"
+    ],
+    "displayCodes": [
+      {
+        "code": "SORRYFORDELAY",
+        "reward": "1,500 Christmas Shards + potions",
+        "isNew": true
+      },
+      {
+        "code": "FalidoDev",
+        "reward": "1 2x Yen Potion and 1 +2 Luck Potion",
+        "isNew": false
+      },
+      {
+        "code": "BalancePatch",
+        "reward": "30 Universal Crystal",
+        "isNew": false
+      },
+      {
+        "code": "Upd3",
+        "reward": "1 2x Damage Potion (30 minutes), 1 2x Yen Potion (30 minutes), and 1 +2 Luck Potion (30 minutes)",
+        "isNew": false
+      },
+      {
+        "code": "TY8KCCU",
+        "reward": "1 2x Yen Potion (60 minutes), 1 +2 Luck Potion (60 minutes), and 1 2x Damage Potion (60 minutes)",
+        "isNew": false
+      },
+      {
+        "code": "RIFTBUG",
+        "reward": "300 Oni Crystals and 300 Ghoul Crystals",
+        "isNew": false
+      },
+      {
+        "code": "8KMEMBERS",
+        "reward": "100 Ghoul Crystals",
+        "isNew": false
+      },
+      {
+        "code": "1MVISITS",
+        "reward": "50 Universal Crystals",
+        "isNew": false
+      },
+      {
+        "code": "TY6KCCU",
+        "reward": "1 2x Yen Potion (60 minutes), 1 +2 Luck Potion (60 minutes), and 1 2x Damage Potion (60 minutes)",
+        "isNew": false
+      },
+      {
+        "code": "FlashRblx",
+        "reward": "20 Universal Crystals",
+        "isNew": false
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "SORRYFORDELAY",
+        "reward": "1,500 Christmas Shards + potions",
+        "isNew": true
+      },
+      {
+        "code": "FalidoDev",
+        "reward": "1 2x Yen Potion and 1 +2 Luck Potion",
+        "isNew": false
+      },
+      {
+        "code": "BalancePatch",
+        "reward": "30 Universal Crystal",
+        "isNew": false
+      },
+      {
+        "code": "Upd3",
+        "reward": "1 2x Damage Potion (30 minutes), 1 2x Yen Potion (30 minutes), and 1 +2 Luck Potion (30 minutes)",
+        "isNew": false
+      },
+      {
+        "code": "TY8KCCU",
+        "reward": "1 2x Yen Potion (60 minutes), 1 +2 Luck Potion (60 minutes), and 1 2x Damage Potion (60 minutes)",
+        "isNew": false
+      },
+      {
+        "code": "RIFTBUG",
+        "reward": "300 Oni Crystals and 300 Ghoul Crystals",
+        "isNew": false
+      },
+      {
+        "code": "8KMEMBERS",
+        "reward": "100 Ghoul Crystals",
+        "isNew": false
+      },
+      {
+        "code": "1MVISITS",
+        "reward": "50 Universal Crystals",
+        "isNew": false
+      }
+    ]
+  },
+  {
+    "platform": "ROBLOX",
     "id": "hunty-zombies",
     "name": "Hunty Zombies",
     "displayName": "[CHRISTMAS!] Hunty Zombie",
@@ -2965,6 +3116,79 @@
         "code": "2099",
         "reward": "",
         "isNew": true
+      }
+    ]
+  },
+  {
+    "platform": "ROBLOX",
+    "id": "get-a-grip",
+    "name": "Get A Grip",
+    "displayName": "Get A Grip [UPDATE] [BETA]",
+    "slug": "get-a-grip",
+    "players": 352,
+    "redeemNote": null,
+    "alias": null,
+    "rank": 352,
+    "newCodes": [
+      {
+        "code": "APARTMENTS",
+        "reward": "1,000 Cash",
+        "sejak": "2027-01-01T17:11:30.335Z",
+        "resmi": true,
+        "date": "2027-01-01T17:11:30.335Z"
+      },
+      {
+        "code": "NEWYEAR",
+        "reward": "2,500 Cash + 8 PU rounds + 5 firework rockets",
+        "sejak": "2027-01-02T04:58:35.636Z",
+        "resmi": true,
+        "date": "2027-01-02T04:58:35.636Z"
+      }
+    ],
+    "activeCount": 3,
+    "fetchedAt": "2027-01-02T05:02:16.888Z",
+    "kodeResmi": [
+      "NEWYEAR",
+      "APARTMENTS",
+      "CHRISTMAS"
+    ],
+    "allCodes": [
+      "NEWYEAR",
+      "APARTMENTS",
+      "CHRISTMAS"
+    ],
+    "displayCodes": [
+      {
+        "code": "NEWYEAR",
+        "reward": "2,500 Cash + 8 PU rounds + 5 firework rockets",
+        "isNew": true
+      },
+      {
+        "code": "APARTMENTS",
+        "reward": "1,000 Cash",
+        "isNew": true
+      },
+      {
+        "code": "CHRISTMAS",
+        "reward": "1,000 Cash",
+        "isNew": false
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "NEWYEAR",
+        "reward": "2,500 Cash + 8 PU rounds + 5 firework rockets",
+        "isNew": true
+      },
+      {
+        "code": "APARTMENTS",
+        "reward": "1,000 Cash",
+        "isNew": true
+      },
+      {
+        "code": "CHRISTMAS",
+        "reward": "1,000 Cash",
+        "isNew": false
       }
     ]
   }

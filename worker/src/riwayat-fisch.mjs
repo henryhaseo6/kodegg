@@ -2,10 +2,8 @@
 // situs 24 Des 2026 (Oktober 2024 sampai 24 Des 2026). Hadiah verbatim; null = pengumumannya tidak menyebut hadiah (hampir selalu
 // begitu di Fisch: rinciannya datang dari situs pembanding lewat bot).
 //
-// Yang tidak ditandai mati cuma enam, semuanya tanpa tanggal akhir dari developer:
-//  - MerryChristmas (24 Des), MerryFischmas3, dan Chess: aktif di situs pembanding; dua yang terakhir dilaporkan jalan oleh pengunjung;
-//  - ImFreezing, NorthstarCrashed, dan AdventSoon `cek`: masih aktif di RoCodes dan Techwiser, tapi Beebom mencatatnya kedaluwarsa,
-//    dan ImFreezing serta AdventSoon dilaporkan gagal oleh pengunjung.
+// Developernya tak pernah menulis kapan kodenya habis. Enam kode terbaru dibiarkan tanpa tanda mati di RIWAYAT; yang sudah habis
+// dimatikan VONIS_WIKI di bawah, dengan jam habis dari wiki resminya. Chess tercantum aktif di wiki itu (Expires: Never).
 // TurkeyTime dan yang lebih lama kedaluwarsa di Den dan Beebom. TemporarySubmarine diganti quest Dr. Glimmerfin (19 Okt 2026).
 //
 // Tidak masuk karena tidak pernah ditulis di channel ini: CARBON, scarlet, SaintNick, dan kode rod Miku's Melody. Untuk yang terakhir
@@ -138,12 +136,34 @@ const KANAL = {
   s: ["sub-announcements", "1292973659341983848"],
 };
 const BELUM_MATI = new Set(["MerryChristmas", "Chess", "MerryFischmas3", "ImFreezing", "NorthstarCrashed", "AdventSoon"]);
-const CEK = new Set(["ImFreezing", "NorthstarCrashed", "AdventSoon"]);
+
+// Daftar kode di wiki resmi Fisch (fischipedia.org/wiki/Codes), dibaca 2 Jan 2027: satu-satunya sumber resmi yang menulis jam habisnya.
+const WIKI = "https://fischipedia.org/wiki/Codes", WIKI_DIBACA = "2027-01-02T04:30:00Z";
+const MASIH_AKTIF = new Set(["Chess"]);
 
 export const RIWAYAT_FISCH = RIWAYAT.map(([kanal, waktu, id, code, reward]) => ({
   game: "fisch", platform: "roblox", server: `Fisch #${KANAL[kanal][0]}`, waktu, dariTeks: true,
   ...(BELUM_MATI.has(code) ? {} : { mati: true }),
+  ...(MASIH_AKTIF.has(code) ? { masihAktif: WIKI_DIBACA } : {}),
   url: `https://discord.com/channels/1254502244926361620/${KANAL[kanal][1]}/${id}`,
   teks: `Fisch\nCODE: ${code}${reward ? ` - ${reward}` : ""}`,
-  kode: [{ code, ...(reward ? { reward } : {}), ...(CEK.has(code) ? { cek: true } : {}) }],
+  kode: [{ code, ...(reward ? { reward } : {}) }],
+}));
+
+// Kode yang ditulis habis di wiki itu, tapi masih tercatat aktif di RoCodes, di Den, atau di feed kita. Hadiahnya dari tabel yang sama.
+// Kode dari Discord bertanggal saat wikinya dibaca, bukan tanggal kodenya: salinan pengumumannya masuk feed lagi pada 28 Des 2026, sesudah
+// kodenya habis, dan pengumuman yang lebih baru menghidupkan kode (kodeDiscord). Tiga kode yang tak pernah ditulis di Discord bertanggal
+// saat kita pertama melihatnya di Roblox Den.
+// [kode, habis UTC, hadiah, pertama terlihat]
+export const VONIS_WIKI_FISCH = [
+  ["AdventSoon", "2026-12-01T17:00:00Z", "50 Mini Pinecones, 50 Pumpkin Pie Bits, 50 Stuffing Pieces, and the Jolly Elf Companion Hat"],
+  ["NorthstarCrashed", "2026-12-07T17:00:00Z", "Snowflake Bobber, 15 Candy Cane Cluster, 15 Gingerbread Grub, 15 Mistletoe Cluster, and 10 Northstar Bait"],
+  ["ImFreezing", "2026-12-21T17:00:00Z", "250 Peppermints and 30 minutes of Lucky+ IV"],
+  ["MerryChristmas", "2026-12-27T17:00:00Z", "500 Peppermints, Santa skin for the Him companion, a Title, Lucky+ IV and Insight IV for 1 hour, 30 Candy Cane Cluster, 30 Gingerbread Grub, 30 Mistletoe Cluster, and 15 Northstar Bait"],
+  ["SuperSecretMikuCode249", "2026-12-25T17:00:00Z", "Miku's Melody, 30 Candy Cane Cluster, 30 Gingerbread Grub, 30 Mistletoe Cluster, and 15 Northstar Bait", "2026-12-24T20:01:45Z"],
+  ["ImSoGreen", "2026-12-31T17:00:00Z", "Spectral Nevermoor skin", "2026-12-25T20:02:06Z"],
+  ["ImSoRed", "2026-12-31T17:00:00Z", "Fire Nevermoor skin", "2026-12-25T20:02:06Z"],
+].map(([code, endsAt, reward, waktu = WIKI_DIBACA]) => ({
+  game: "fisch", platform: "roblox", server: "Fisch Wiki resmi (fischipedia.org)", waktu, dariTeks: true, mati: true, url: WIKI,
+  teks: `Inactive Codes: ${code}`, kode: [{ code, reward, endsAt }],
 }));

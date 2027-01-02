@@ -91,6 +91,88 @@
     }
    ]
   },
+  "roblox:voxel-wars": {
+   "nama": "Voxel Wars",
+   "slug": "voxel-wars",
+   "pemain": 40185,
+   "jenis": "baru",
+   "sejak": "2027-01-02T03:37:22.063Z",
+   "kode": [
+    {
+     "code": "NEWYEAR",
+     "reward": null,
+     "baru": true,
+     "resmi": true,
+     "s": "096a37da28",
+     "putusan": "ok"
+    },
+    {
+     "code": "2027",
+     "reward": null,
+     "baru": true,
+     "resmi": true,
+     "s": "4db1c84cc6",
+     "putusan": "ok"
+    },
+    {
+     "code": "CHRISTMAS",
+     "reward": "Voxel Wars Rewards",
+     "resmi": true,
+     "s": "c280014fb2",
+     "putusan": "ok"
+    },
+    {
+     "code": "HOLIDAY",
+     "reward": "1 Holiday Crate",
+     "resmi": true,
+     "s": "b6add23316",
+     "putusan": "ok"
+    },
+    {
+     "code": "CLANS",
+     "reward": "1 Warcry Weapon Skin",
+     "resmi": true,
+     "s": "6fb91d0d9a",
+     "putusan": "ok"
+    },
+    {
+     "code": "FREESCRAP",
+     "reward": "500 Scrap",
+     "resmi": true,
+     "s": "b3cbba5a53",
+     "putusan": "ok"
+    },
+    {
+     "code": "WARFRONT",
+     "reward": "1 Weapon Crate",
+     "resmi": true,
+     "s": "b3f7e0d616",
+     "putusan": "ok"
+    },
+    {
+     "code": "NEWFIT",
+     "reward": "Outfit Crate",
+     "s": "6e496bcaa9",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "code": "2027",
+     "reward": "",
+     "sejak": "2027-01-02T03:10:44.946Z",
+     "resmi": true,
+     "date": "2027-01-02T03:10:44.946Z"
+    },
+    {
+     "code": "NEWYEAR",
+     "reward": "",
+     "sejak": "2027-01-02T03:10:49.410Z",
+     "resmi": true,
+     "date": "2027-01-02T03:10:49.410Z"
+    }
+   ]
+  },
   "roblox:build-a-monster-engine": {
    "nama": "Build a Monster Engine",
    "slug": "build-a-monster-engine",
@@ -1525,6 +1607,104 @@
     }
    ]
   },
+  "roblox:trench-decay": {
+   "nama": "Trench Decay",
+   "slug": "trench-decay",
+   "pemain": 1039,
+   "jenis": "baru",
+   "sejak": "2027-01-02T03:37:22.063Z",
+   "kode": [
+    {
+     "code": "NEWYEARSDAY",
+     "reward": "The Midnight Watch",
+     "baru": true,
+     "resmi": true,
+     "s": "809498b046",
+     "putusan": "ok"
+    },
+    {
+     "code": "ANEWWAR",
+     "reward": "2,000 medals",
+     "baru": true,
+     "resmi": true,
+     "s": "30cd9a8501",
+     "putusan": "ok"
+    },
+    {
+     "code": "ASPLENDIDPASS",
+     "reward": "30 supply tokens",
+     "baru": true,
+     "resmi": true,
+     "s": "94ac9ec654",
+     "putusan": "ok"
+    },
+    {
+     "code": "VERFALLAGAIN",
+     "reward": null,
+     "resmi": true,
+     "s": "a1a08043f8",
+     "putusan": "ok"
+    },
+    {
+     "code": "ATRIBUTETOTHEWEST",
+     "reward": "free war bond to get his iconic outfit from The Good, The Bad, and The Ugly",
+     "resmi": true,
+     "s": "eae50f7a32",
+     "putusan": "ok"
+    },
+    {
+     "code": "SANTASNICELIST",
+     "reward": "+1 gift open",
+     "resmi": true,
+     "s": "ae1db887db",
+     "putusan": "ok"
+    },
+    {
+     "code": "DONTOPENTOOSOON",
+     "reward": "+1 gift open",
+     "resmi": true,
+     "s": "8a979bfffe",
+     "putusan": "ok"
+    },
+    {
+     "code": "MEDALSFORCHRISTMAS",
+     "reward": "2,000 medals",
+     "resmi": true,
+     "s": "1265cf960c",
+     "putusan": "ok"
+    },
+    {
+     "code": "NOTREALLYAWRAPPEDGIFT",
+     "reward": "one Cosmetics, one Charms and one Regalia crate",
+     "resmi": true,
+     "s": "0bca472b9f",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "code": "NEWYEARSDAY",
+     "reward": "The Midnight Watch",
+     "sejak": "2027-01-02T00:00:44.267Z",
+     "resmi": true,
+     "date": "2027-01-02T00:00:44.267Z"
+    },
+    {
+     "code": "ANEWWAR",
+     "reward": "2,000 medals",
+     "sejak": "2027-01-02T00:00:44.267Z",
+     "resmi": true,
+     "date": "2027-01-02T00:00:44.267Z"
+    },
+    {
+     "code": "ASPLENDIDPASS",
+     "reward": "30 supply tokens",
+     "sejak": "2027-01-02T00:00:44.267Z",
+     "resmi": true,
+     "date": "2027-01-02T00:00:44.267Z"
+    }
+   ]
+  },
   "roblox:hunty-zombies": {
    "nama": "Hunty Zombies",
    "slug": "hunty-zombies",
@@ -1660,286 +1840,266 @@
     }
    ]
   },
-  "roblox:voxel-wars": {
-   "nama": "Voxel Wars",
-   "slug": "voxel-wars",
-   "pemain": 40185,
+  "roblox:drag-an-egg": {
+   "nama": "Drag An Egg",
+   "slug": "drag-an-egg",
+   "pemain": 4833,
    "jenis": "baru",
-   "sejak": "2027-01-02T03:37:22.063Z",
+   "sejak": "2027-01-02T05:09:33.693Z",
    "kode": [
     {
-     "code": "NEWYEAR",
+     "code": "CHRONOREX NEW",
      "reward": null,
      "baru": true,
-     "resmi": true,
-     "s": "096a37da28",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "Voxel Wars #codes",
-        "waktu": "2027-01-02T03:10:49.410Z",
-        "url": "https://discord.com/channels/1568452897853677630/1570934295105904660/1588756425096699926",
-        "teks": "NEWYEAR"
-       }
-      ]
-     }
-    },
-    {
-     "code": "2027",
-     "reward": null,
-     "baru": true,
-     "resmi": true,
-     "s": "4db1c84cc6",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "Voxel Wars #codes",
-        "waktu": "2027-01-02T03:10:44.946Z",
-        "url": "https://discord.com/channels/1568452897853677630/1570934295105904660/1588756406373453866",
-        "teks": "2027"
-       },
-       {
-        "asal": "Voxel Wars #announcements",
-        "waktu": "2026-12-31T21:22:42.842Z",
-        "url": "https://discord.com/channels/1568452897853677630/1568453075440635954/1588306432615522376",
-        "teks": "🎆 HAPPY NEW YEAR, VOXEL WARS COMMUNITY! 🎆\n\nAs we welcome 2027, the entire Staff Team wants to say a massive THANK YOU to everyone who has been part of this amazing community!\n\nThank you for the laughs, the memories, the support, and for making Voxel Wars such an enjoyable place. We truly appreciate every single one of y…"
-       }
-      ]
-     }
-    },
-    {
-     "code": "CHRISTMAS",
-     "reward": "Voxel Wars Rewards",
-     "resmi": true,
-     "s": "c280014fb2",
-     "bukti": {
-      "sumber": [
-       "RoCodes.gg"
-      ],
-      "hadiahSumber": "Voxel Wars Rewards",
-      "resmi": [
-       {
-        "asal": "Voxel Wars #codes",
-        "waktu": "2026-12-25T16:28:29.296Z",
-        "url": "https://discord.com/channels/1568452897853677630/1570934295105904660/1586058061083181109",
-        "teks": "CHRISTMAS"
-       }
-      ]
-     }
-    },
-    {
-     "code": "HOLIDAY",
-     "reward": "1 Holiday Crate",
-     "resmi": true,
-     "s": "b6add23316",
-     "putusan": "ok"
-    },
-    {
-     "code": "CLANS",
-     "reward": "1 Warcry Weapon Skin",
-     "resmi": true,
-     "s": "6fb91d0d9a",
-     "putusan": "ok"
-    },
-    {
-     "code": "FREESCRAP",
-     "reward": "500 Scrap",
-     "resmi": true,
-     "s": "b3cbba5a53",
-     "putusan": "ok"
-    },
-    {
-     "code": "WARFRONT",
-     "reward": "1 Weapon Crate",
-     "resmi": true,
-     "s": "b3f7e0d616",
-     "putusan": "ok"
-    },
-    {
-     "code": "NEWFIT",
-     "reward": "Outfit Crate",
-     "s": "6e496bcaa9",
-     "putusan": "ok"
-    }
-   ],
-   "titip": [
-    {
-     "code": "2027",
-     "reward": "",
-     "sejak": "2027-01-02T03:10:44.946Z",
-     "resmi": true,
-     "date": "2027-01-02T03:10:44.946Z"
-    },
-    {
-     "code": "NEWYEAR",
-     "reward": "",
-     "sejak": "2027-01-02T03:10:49.410Z",
-     "resmi": true,
-     "date": "2027-01-02T03:10:49.410Z"
-    }
-   ]
-  },
-  "roblox:trench-decay": {
-   "nama": "Trench Decay",
-   "slug": "trench-decay",
-   "pemain": 1039,
-   "jenis": "baru",
-   "sejak": "2027-01-02T03:37:22.063Z",
-   "kode": [
-    {
-     "code": "NEWYEARSDAY",
-     "reward": "The Midnight Watch",
-     "baru": true,
-     "resmi": true,
-     "s": "809498b046",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "TRENCH: DECAY",
-        "waktu": "2027-01-02T00:00:44.267Z",
-        "url": "https://discord.com/channels/1435354354533273663/1514007778140618883/1588708588459925525",
-        "teks": "New Code Batch: React with ✅ to verify with <@853327905357561948> !\n\nNEWYEARSDAY\tThe Midnight Watch, for New Years!\nANEWWAR\t2,000 medals\nASPLENDIDPASS\t30 supply tokens"
-       }
-      ]
-     }
-    },
-    {
-     "code": "ANEWWAR",
-     "reward": "2,000 medals",
-     "baru": true,
-     "resmi": true,
-     "s": "30cd9a8501",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "TRENCH: DECAY",
-        "waktu": "2027-01-02T00:00:44.267Z",
-        "url": "https://discord.com/channels/1435354354533273663/1514007778140618883/1588708588459925525",
-        "teks": "New Code Batch: React with ✅ to verify with <@853327905357561948> !\n\nNEWYEARSDAY\tThe Midnight Watch, for New Years!\nANEWWAR\t2,000 medals\nASPLENDIDPASS\t30 supply tokens"
-       }
-      ]
-     }
-    },
-    {
-     "code": "ASPLENDIDPASS",
-     "reward": "30 supply tokens",
-     "baru": true,
-     "resmi": true,
-     "s": "94ac9ec654",
-     "bukti": {
-      "sumber": [],
-      "resmi": [
-       {
-        "asal": "TRENCH: DECAY",
-        "waktu": "2027-01-02T00:00:44.267Z",
-        "url": "https://discord.com/channels/1435354354533273663/1514007778140618883/1588708588459925525",
-        "teks": "New Code Batch: React with ✅ to verify with <@853327905357561948> !\n\nNEWYEARSDAY\tThe Midnight Watch, for New Years!\nANEWWAR\t2,000 medals\nASPLENDIDPASS\t30 supply tokens"
-       }
-      ]
-     }
-    },
-    {
-     "code": "MERRYCHRISTMAS",
-     "reward": "2500 medals + 1000 snowflakes",
-     "resmi": true,
-     "s": "0f49bb618d",
-     "putusan": "tahan"
-    },
-    {
-     "code": "VERFALLAGAIN",
-     "reward": null,
-     "resmi": true,
-     "s": "a1a08043f8",
-     "putusan": "ok"
-    },
-    {
-     "code": "ATRIBUTETOTHEWEST",
-     "reward": "free war bond to get his iconic outfit from The Good, The Bad, and The Ugly",
-     "resmi": true,
-     "s": "eae50f7a32",
-     "putusan": "ok"
-    },
-    {
-     "code": "SANTASNICELIST",
-     "reward": "+1 gift open",
-     "resmi": true,
-     "s": "ae1db887db",
-     "putusan": "ok"
-    },
-    {
-     "code": "DONTOPENTOOSOON",
-     "reward": "+1 gift open",
-     "resmi": true,
-     "s": "8a979bfffe",
-     "putusan": "ok"
-    },
-    {
-     "code": "MEDALSFORCHRISTMAS",
-     "reward": "2,000 medals",
-     "resmi": true,
-     "s": "1265cf960c",
-     "putusan": "ok"
-    },
-    {
-     "code": "NOTREALLYAWRAPPEDGIFT",
-     "reward": "one Cosmetics, one Charms and one Regalia crate",
-     "resmi": true,
-     "s": "0bca472b9f",
-     "putusan": "ok"
-    }
-   ],
-   "titip": [
-    {
-     "code": "NEWYEARSDAY",
-     "reward": "The Midnight Watch",
-     "sejak": "2027-01-02T00:00:44.267Z",
-     "resmi": true,
-     "date": "2027-01-02T00:00:44.267Z"
-    },
-    {
-     "code": "ANEWWAR",
-     "reward": "2,000 medals",
-     "sejak": "2027-01-02T00:00:44.267Z",
-     "resmi": true,
-     "date": "2027-01-02T00:00:44.267Z"
-    },
-    {
-     "code": "ASPLENDIDPASS",
-     "reward": "30 supply tokens",
-     "sejak": "2027-01-02T00:00:44.267Z",
-     "resmi": true,
-     "date": "2027-01-02T00:00:44.267Z"
-    }
-   ]
-  },
-  "roblox:divine-fruits": {
-   "nama": "Divine Fruits",
-   "slug": "divine-fruits",
-   "pemain": 8788,
-   "jenis": "susulan",
-   "sejak": "2027-01-02T04:07:17.209Z",
-   "kode": [
-    {
-     "code": "MAGNET",
-     "reward": "Dual Dark Blade Sword",
-     "resmi": true,
-     "s": "d3d6b3e04f",
+     "s": "ac2189d5c5",
      "bukti": {
       "sumber": [
        "Roblox Den"
       ],
-      "hadiahSumber": "Dual Dark Blade Sword",
+      "resmi": []
+     }
+    },
+    {
+     "code": "2MIL NEW",
+     "reward": null,
+     "baru": true,
+     "s": "96f164a7cd",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "resmi": []
+     }
+    },
+    {
+     "code": "WORLD2",
+     "reward": "3 FREE Instant Hatches and 2x Luck for 15 minutes",
+     "resmi": true,
+     "s": "3c47b54cb6",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "code": "CHRONOREX NEW",
+     "reward": "",
+     "denSejak": "2026-12-31T10:32:00.881Z",
+     "firstSeenAt": "2027-01-02T05:02:16.888Z",
+     "lemah": true,
+     "date": "2026-12-31T10:32:00.881Z"
+    },
+    {
+     "code": "2MIL NEW",
+     "reward": "",
+     "denSejak": "2026-12-31T10:32:00.881Z",
+     "firstSeenAt": "2027-01-02T05:02:16.888Z",
+     "lemah": true,
+     "date": "2026-12-31T10:32:00.881Z"
+    }
+   ]
+  },
+  "roblox:anime-brawlers-simulator": {
+   "nama": "Anime Brawlers Simulator",
+   "slug": "anime-brawlers-simulator",
+   "pemain": 853,
+   "jenis": "baru",
+   "sejak": "2027-01-02T05:09:33.693Z",
+   "kode": [
+    {
+     "code": "SORRYFORDELAY",
+     "reward": "1,500 Christmas Shards + potions",
+     "baru": true,
+     "resmi": true,
+     "s": "0743a7240e",
+     "bukti": {
+      "sumber": [],
       "resmi": [
        {
-        "asal": "deskripsi game di Roblox",
-        "teks": "Welcome to Divine Fruits!\n\nCurrent level cap: 3000\n\nCurrent fruits in the game:\nRocket, Kilo, Portal, Door, Creation, Lightning, T-Rex, Dough, Gas, Spirit, Soul, Yeti, Tiger, Fiend, Kitsune, Emypren, Magnet, Dragon\n\nCurrent Swords in the game:\nCursed Dual Katana, Shark Anchor, Dual Shark Anchor, Triple Shark Anchor, Dark Blade, Dual Dark Blade, Triple Dark Blade, Dragon Heart, Spikey Trident, True Triple Katana\n\nCurrent Fighting Styles in the game:\nDivine Art, C…"
+        "asal": "Anime Brawlers Simulator (grup Roblox) (dimasukkan manual)",
+        "waktu": "2027-01-02T02:13:39.859Z",
+        "url": "https://www.roblox.com/communities/683639274/x#!/announcements/e4baf9e3-ce1a-4535-bb3f-e1331a83cb39",
+        "teks": "Nihility Update is Out!\nCode: SORRYFORDELAY\n1,500 Christmas Shards + potions!"
        }
       ]
      }
+    },
+    {
+     "code": "FalidoDev",
+     "reward": "1 2x Yen Potion and 1 +2 Luck Potion",
+     "s": "8400106dd8",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "1 2x Yen Potion and 1 +2 Luck Potion",
+      "resmi": []
+     }
+    },
+    {
+     "code": "BalancePatch",
+     "reward": "30 Universal Crystal",
+     "s": "4b90bb4a06",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "30 Universal Crystal",
+      "resmi": []
+     }
+    },
+    {
+     "code": "Upd3",
+     "reward": "1 2x Damage Potion (30 minutes), 1 2x Yen Potion (30 minutes), and 1 +2 Luck Potion (30 minutes)",
+     "s": "3e063c8aef",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "1 2x Damage Potion (30 minutes), 1 2x Yen Potion (30 minutes), and 1 +2 Luck Potion (30 minutes)",
+      "resmi": []
+     }
+    },
+    {
+     "code": "TY8KCCU",
+     "reward": "1 2x Yen Potion (60 minutes), 1 +2 Luck Potion (60 minutes), and 1 2x Damage Potion (60 minutes)",
+     "s": "740a22ad51",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "1 2x Yen Potion (60 minutes), 1 +2 Luck Potion (60 minutes), and 1 2x Damage Potion (60 minutes)",
+      "resmi": []
+     }
+    },
+    {
+     "code": "RIFTBUG",
+     "reward": "300 Oni Crystals and 300 Ghoul Crystals",
+     "s": "7ed22c2d7b",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "300 Oni Crystals and 300 Ghoul Crystals",
+      "resmi": []
+     }
+    },
+    {
+     "code": "8KMEMBERS",
+     "reward": "100 Ghoul Crystals",
+     "s": "6593c9a690",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "100 Ghoul Crystals",
+      "resmi": []
+     }
+    },
+    {
+     "code": "1MVISITS",
+     "reward": "50 Universal Crystals",
+     "s": "58db73cadd",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "50 Universal Crystals",
+      "resmi": []
+     }
+    },
+    {
+     "code": "TY6KCCU",
+     "reward": "1 2x Yen Potion (60 minutes), 1 +2 Luck Potion (60 minutes), and 1 2x Damage Potion (60 minutes)",
+     "s": "38c8ad68f4",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "1 2x Yen Potion (60 minutes), 1 +2 Luck Potion (60 minutes), and 1 2x Damage Potion (60 minutes)",
+      "resmi": []
+     }
+    },
+    {
+     "code": "FlashRblx",
+     "reward": "20 Universal Crystals",
+     "s": "0df42d833e",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "20 Universal Crystals",
+      "resmi": []
+     }
+    }
+   ],
+   "titip": [
+    {
+     "code": "SORRYFORDELAY",
+     "reward": "1,500 Christmas Shards + potions",
+     "sejak": "2027-01-02T02:13:39.859Z",
+     "resmi": true,
+     "ejaan": "SORRYFORDELAY!",
+     "date": "2027-01-02T02:13:39.859Z",
+     "firstSeenAt": "2026-12-28T09:01:59.238Z",
+     "bulk": true
+    }
+   ]
+  },
+  "roblox:get-a-grip": {
+   "nama": "Get A Grip",
+   "slug": "get-a-grip",
+   "pemain": 352,
+   "jenis": "baru",
+   "sejak": "2027-01-02T05:09:33.693Z",
+   "kode": [
+    {
+     "code": "NEWYEAR",
+     "reward": "2,500 Cash + 8 PU rounds + 5 firework rockets",
+     "baru": true,
+     "resmi": true,
+     "s": "cadf929069",
+     "bukti": {
+      "sumber": [],
+      "resmi": [
+       {
+        "asal": "Intermediate Studios #game-updates",
+        "waktu": "2027-01-02T04:58:35.636Z",
+        "url": "https://discord.com/channels/962331206509281310/1560314485917614150/1588783546414268511",
+        "teks": "…h the ground at spawn`\n`- Fixed the limp arm on heavy deliveries, your hand stays on the bag`\n`- Fixed the arrow that closes apps on the phone`\n`- Fixed missing paint on connected sapsan`\n`- Fixed the rank message everyone saw when somebody joined`\n\n## Codes\n`NEWYEAR` - 2,500 Cash, 8 PU rounds and 5 firework rockets\n\nJoin a new server to get it.\n<@&1587957215753412749>"
+       }
+      ]
+     }
+    },
+    {
+     "code": "APARTMENTS",
+     "reward": "1,000 Cash",
+     "baru": true,
+     "resmi": true,
+     "s": "e1cf91849c",
+     "putusan": "ok"
+    },
+    {
+     "code": "CHRISTMAS",
+     "reward": "1,000 Cash",
+     "resmi": true,
+     "s": "47abd8ea88",
+     "putusan": "tahan"
+    }
+   ],
+   "titip": [
+    {
+     "code": "APARTMENTS",
+     "reward": "1,000 Cash",
+     "sejak": "2027-01-01T17:11:30.335Z",
+     "resmi": true,
+     "date": "2027-01-01T17:11:30.335Z"
+    },
+    {
+     "code": "NEWYEAR",
+     "reward": "2,500 Cash + 8 PU rounds + 5 firework rockets",
+     "sejak": "2027-01-02T04:58:35.636Z",
+     "resmi": true,
+     "date": "2027-01-02T04:58:35.636Z"
     }
    ]
   }

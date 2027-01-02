@@ -147,7 +147,7 @@ const isi = {
       ],
     }),
     b("Lynae sebagai DPS utama", "Lynae as main DPS", "Bisa, tapi cuma kalau kamu memang suka memainkannya. Dia lebih bernilai di belakang DPS lain.", "It works, but only if you really enjoy playing her. She is worth more behind another DPS.", {
-      ikon: [["Lynae", "Sanhua", "Mornye"], ["Lynae"], ["Rite of Gilded Revelation"]],
+      ikon: [["Lynae", "Sanhua", "Mornye"], ["Lynae"], ["Rite of Gilded Revelation", "Celestial Light"]],
       butir: [
         ["Hitungan Alex & Noela Gaming (Januari 2026, versi 3.0): Lynae, Sanhua, dan Mornye memberi sekitar 1,40 juta DMG per putaran. Iuno, Lynae, dan Mornye 1,82 juta.", "Alex & Noela Gaming's figures (January 2026, version 3.0): Lynae, Sanhua and Mornye deal about 1.40 million DMG per rotation. Iuno, Lynae and Mornye deal 1.82 million."],
         ["Di tim itu, 83% DMG datang dari Lynae. Jadi senjata dan Echo-nya harus bagus.", "On that team, 83% of the damage comes from Lynae. So she needs a good weapon and good Echoes."],
@@ -163,7 +163,7 @@ const isi = {
       foto: [senjata("Spectrum Blaster", "Spectrum Blaster, Pistols 5★", "Spectrum Blaster, 5★ Pistols")],
     }),
     b("Senjata lain yang bagus", "Other good weapons", "Dua hitungan berbeda, jadi jangan dicampur. Kanen menghitungnya sebagai sub-DPS, Alex & Noela Gaming menghitung DMG Lynae sendiri.", "These are two different sets of figures, so do not mix them. Kanen rates her as a sub-DPS, Alex & Noela Gaming count only Lynae's own damage.", {
-      ikon: [["Spectrum Blaster", "Static Mist", "Phasic Homogenizer"], ["Spectrum Blaster", "Phasic Homogenizer", "Static Mist"], ["Static Mist"], ["Phasic Homogenizer"]],
+      ikon: [["Spectrum Blaster", "Static Mist", "Phasic Homogenizer"], ["Spectrum Blaster", "Phasic Homogenizer", "The Last Dance", "Static Mist"], ["Static Mist"], ["Phasic Homogenizer"]],
       butir: [
         ["Kanen (Januari 2026): Static Mist 100%, Spectrum Blaster 107%, Phasic Homogenizer 98%.", "Kanen (January 2026): Static Mist 100%, Spectrum Blaster 107%, Phasic Homogenizer 98%."],
         ["DMG Lynae (Alex & Noela Gaming, Januari 2026): Spectrum Blaster 100%, Phasic Homogenizer sekitar 92%, The Last Dance sekitar 88%, Static Mist 85%.", "Lynae's damage (Alex & Noela Gaming, January 2026): Spectrum Blaster 100%, Phasic Homogenizer about 92%, The Last Dance about 88%, Static Mist 85%."],

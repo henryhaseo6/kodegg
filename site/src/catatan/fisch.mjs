@@ -1,9 +1,10 @@
 // Catatan KodeGG untuk Fisch (Roblox, Fisching). Bahan: #updates, #announcements, #sub-announcements, dan #qa-alerts Discord resminya
-// (sampai 24 Des 2026, diekspor pemilik situs 24 Des 2026, ditambah #updates 26 Des 2026; kodenya di worker/src/riwayat-fisch.mjs), serta event dan galeri resminya di
+// (sampai 24 Des 2026, diekspor pemilik situs 24 Des 2026, ditambah #updates dan #qa-alerts sampai 31 Des 2026; kodenya di worker/src/riwayat-fisch.mjs), serta event dan galeri resminya di
 // Roblox (API publik, 24 Des 2026).
 //
-// Chat #fisch dan #general (sampai 28 Des 2026, ekspor 28 Des 2026) dan wiki resminya jadi bahan lima halaman topik di fisch-topik.mjs.
-// Wiki resminya (fischipedia.org, dibaca 28 Des 2026): robots.txt-nya melarang /w/, Special:, dan parameter ?action= dan sejenisnya, sedangkan halaman /wiki/ biasa
+// Chat #fisch dan #general (sampai 2 Jan 2027, ekspor 28 Des 2026 dan 2 Jan 2027) dan wiki resminya jadi bahan enam halaman topik di fisch-topik.mjs
+// dan fisch-nessie.mjs.
+// Wiki resminya (fischipedia.org, dibaca 28 Des 2026 dan 2 Jan 2027): robots.txt-nya melarang /w/, Special:, dan parameter ?action= dan sejenisnya, sedangkan halaman /wiki/ biasa
 // boleh dibaca. Lisensinya CC BY-NC-SA, jadi cuma faktanya yang dipakai, ditulis ulang dan ditaut; teks, tabel, dan gambarnya tidak disalin.
 // Harga dan stat di file ini berasal dari catatan patch resminya. Batas waktu Santa's Wish cuma ditulis "before December 27th" tanpa
 // zona waktu. Waktu mulai Bounty Showdown sejak 1 Des 2026 juga tidak disebut, cuma jaraknya (4 jam).
@@ -17,20 +18,23 @@ const gambar = (nama, id, en) => ({ src: `/assets/catatan/fisch/${nama}.webp`, l
 
 export default {
   halaman: {
-    topik: t("Fischmas 3, Nevermoor & Enchant", "Fischmas 3, Nevermoor & Enchants"),
+    topik: t("New Year Nessie, Fischmas 3 & Nevermoor", "New Year Nessie, Fischmas 3 & Nevermoor"),
     update: t(
-      "Semua update besar Fisch 2026: Fischmas 3, FischFright 3, Skycrest, The Deep, Harpoon Guns, Companions, dan Tidefall.",
-      "Every big 2026 Fisch update: Fischmas 3, FischFright 3, Skycrest, The Deep, Harpoon Guns, Companions and Tidefall.",
+      "Semua update besar Fisch: New Year Nessie, Fischmas 3, FischFright 3, Skycrest, The Deep, Harpoon Guns, dan Companions.",
+      "Every big Fisch update: the New Year Nessie, Fischmas 3, FischFright 3, Skycrest, The Deep, Harpoon Guns and Companions.",
     ),
     panduan: t(
-      "Fischmas 3, Merrylight Meadow, jawaban quest Nevermoor, enchant terbaik, rute level, Companion, dan lokasi Harpoon Gun.",
-      "Fischmas 3, Merrylight Meadow, Nevermoor quest answers, the best enchants, a leveling route, Companions and Harpoon Guns.",
+      "New Year Nessie, Merrylight Meadow, jawaban quest Nevermoor, enchant terbaik, rute level, Companion, dan Harpoon Gun.",
+      "New Year Nessie, Merrylight Meadow, Nevermoor quest answers, best enchants, a leveling route, Companions and Harpoon Guns.",
     ),
   },
   gambarMilik: "Fisching",
   gambarAsal: t("dari event dan galeri resminya di Roblox", "comes from its official Roblox events and gallery"),
-  diperbarui: "2026-12-28T14:00:00Z",
+  diperbarui: "2027-01-02T04:50:00Z",
   revisi: [
+    { waktu: "2027-01-02T04:50:00Z", di: ["panduan", "update"],
+      id: "Halaman baru New Year Nessie: tujuh quest Boomer, letak Launch Tube dan banner, Celebration, dan hadiah tahun baru. Peluang Twinkling Shark kini dari wiki resminya. Di Nevermoor, beban Yorick kembali kalau kamu mati, dan Cryolash jadi sumber Glacial.",
+      en: "New page for the New Year Nessie: Boomer's seven quests, Launch Tube and banner spots, Celebration and the New Year rewards. Twinkling Shark odds now come from the official wiki. On Nevermoor, dying returns Yorick's burden, and the Cryolash gives Glacial." },
     { waktu: "2026-12-28T14:00:00Z", di: ["panduan"],
       id: "Bagian Fischmas 3 disesuaikan: Santa's Wish dan Santa's Stocking sudah lewat, dan Halibut Harpoon ditandai tidak bisa didapat lagi. Rod penahan dingin dari update 26 Desember ditambahkan, dan nomor versi balancing 24 Desember dibetulkan.",
       en: "The Fischmas 3 sections are up to date: Santa's Wish and Santa's Stocking are over, and Halibut Harpoon is marked as no longer obtainable. We added the warm rods from the 26 December update and corrected the version number of the 24 December balancing." },
@@ -41,25 +45,28 @@ export default {
     ket: t("Halaman yang lebih rinci, dengan langkah quest dan gambar dari dalam game.", "More detailed pages, with quest steps and pictures from the game."),
   },
   ringkas: t(
-    "Fisch adalah game memancing dan petualangan di Roblox dari Fisching. Kamu menangkap ikan langka, mengumpulkan rod, dan menjelajahi pulau sampai dasar laut. Game ini genap berusia dua tahun pada Oktober 2026, sudah melewati 5,3 miliar kunjungan, dan mendapat update hampir setiap Sabtu. Event yang sedang berjalan adalah Fischmas 3.",
-    "Fisch is a fishing and adventure game on Roblox by Fisching. You catch rare fish, collect rods and explore everything from islands to the sea floor. It turned two in October 2026, has passed 5.3 billion visits and gets an update almost every Saturday. The current event is Fischmas 3.",
+    "Fisch adalah game memancing dan petualangan di Roblox dari Fisching. Kamu menangkap ikan langka, mengumpulkan rod, dan menjelajahi pulau sampai dasar laut. Game ini genap berusia dua tahun pada Oktober 2026, sudah melewati 5,3 miliar kunjungan, dan mendapat update hampir setiap Sabtu. Event yang sedang berjalan adalah Fischmas 3 dan perayaan tahun baru dengan New Year Nessie.",
+    "Fisch is a fishing and adventure game on Roblox by Fisching. You catch rare fish, collect rods and explore everything from islands to the sea floor. It turned two in October 2026, has passed 5.3 billion visits and gets an update almost every Saturday. The current events are Fischmas 3 and the New Year celebration with the New Year Nessie.",
   ),
   mendatang: [
     {
       sampai: "2027-01-09T17:00:00Z",
-      id: ["Fischmas 3 berakhir 10 Januari 00.00 WIB", "Itu batas di event resminya di Roblox. Habiskan Peppermint dan selesaikan limited bestiary sebelum itu."],
-      en: ["Fischmas 3 ends 9 January, 17:00 UTC", "That is the end time on the official Roblox event. Spend your Peppermints and finish the limited bestiary before then."],
+      id: ["Fischmas 3 berakhir 10 Januari 00.00 WIB", "Perayaan tahun baru dan New Year Nessie berakhir bersamaan. Habiskan Peppermint dan selesaikan limited bestiary sebelum itu."],
+      en: ["Fischmas 3 ends 9 January, 17:00 UTC", "The New Year celebration and the New Year Nessie end at the same time. Spend your Peppermints and finish the limited bestiary before then."],
     },
   ],
   ejaan: [],
   tabel: [
     {
       judul: t("Jadwal Fischmas 3", "Fischmas 3 schedule"),
+      selesai: "2027-01-09T17:00:00Z",
       ket: t("Dari pengumuman update resmi dan event resminya di Roblox, Desember 2026.", "From the official update posts and the official Roblox event, December 2026."),
       kolom: { id: ["Acara", "Kapan"], en: ["Activity", "When"] },
       data: {
         id: [
-          ["Advent Calendar", "1 sampai 31 Desember, login tiap hari"],
+          ["New Year Nessie dan quest Boomer", "31 Desember sampai 9 Januari"],
+          ["2027 Glasses", "Sudah lewat, 31 Desember sampai 1 Januari"],
+          ["Advent Calendar", "Sudah lewat, 1 sampai 31 Desember"],
           ["Santa's Relic Exchange", "Sudah buka, tanpa batas penukaran"],
           ["Santa's Wish", "Sudah lewat, 24 sampai 26 Desember"],
           ["Santa's Stocking", "Sudah lewat, 25 sampai 26 Desember"],
@@ -67,7 +74,9 @@ export default {
           ["Akhir Fischmas 3", "9 Januari pukul 12 siang EST"],
         ],
         en: [
-          ["Advent Calendar", "1 to 31 December, log in every day"],
+          ["New Year Nessie and Boomer's quests", "31 December to 9 January"],
+          ["2027 Glasses", "Over, ran 31 December to 1 January"],
+          ["Advent Calendar", "Over, ran 1 to 31 December"],
           ["Santa's Relic Exchange", "Open now, no limit on trades"],
           ["Santa's Wish", "Over, ran 24 to 26 December"],
           ["Santa's Stocking", "Over, ran 25 to 26 December"],
@@ -105,7 +114,21 @@ export default {
   angka: [
     ...topik,
     {
+      judul: t("Event tahun baru 2027", "New Year 2027 event"),
+      selesai: "2027-01-09T17:00:00Z",
+      ket: t("Dari pengumuman resmi 31 Desember 2026.", "From the official 31 December 2026 post."),
+      baris: [
+        { nama: "New Year Nessie", kelas: "new-year-nessie", id: "Selesaikan quest Boomer, lalu tangkap ia di air mana pun. Ia jauh lebih mudah ditemukan sampai kamu menangkapnya untuk pertama kali.", en: "Finish helping Boomer, then catch her in any water. She is much easier to find until you catch her for the first time." },
+        { nama: "Countdown Caster", id: "Rod hadiah dari Boomer the Pyrotechnician di Moosewood. Cari perlengkapannya yang hilang, lewati uji peluncuran, lalu nyalakan sumbu utama.", en: "The reward rod from Boomer the Pyrotechnician at Moosewood. Track down his missing supplies, survive a test launch and light the main fuse." },
+        { nama: "Celebration", id: "Memancinglah di dekat pemain lain. Kelompok yang cukup besar memberi sampai 3x Luck, +10% Progress Speed, dan peluang Nessie yang jauh lebih baik.", en: "Fish near other players. A big enough group gives up to 3x Luck, +10% Progress Speed and a much better chance at Nessie." },
+        { nama: "New Year's Exclusives", id: "Satu putaran 1.000 Peppermint, dengan hat, skin, dan lentera sebagai hadiahnya.", en: "One spin costs 1,000 Peppermints, with hats, skins and a lantern as rewards." },
+        { nama: "Message in a Bottle", id: "Kirim satu ikan dan pesan dari dermaga Moosewood. Botolnya kembali di tahun baru berikutnya, dan kamu hanya bisa mengirim satu.", en: "Send one fish and a message from the Moosewood docks. The bottle returns next New Year's, and you can only send one." },
+        { nama: t("Appraise mutasi Fischmas", "Appraising Fischmas mutations"), id: "Beberapa mutasi khas Fischmas kini bisa didapat dari Appraiser. Wiki resminya menyebut antara lain Candied, Icicled, Merrylit, Northstar, dan Ribboned.", en: "The Appraiser can now give several Fischmas mutations. The official wiki lists Candied, Icicled, Merrylit, Northstar and Ribboned, among others." },
+      ],
+    },
+    {
       judul: t("Yang perlu dilakukan di Fischmas 3", "What to do in Fischmas 3"),
+      selesai: "2027-01-09T17:00:00Z",
       ket: t("Urutan dari pengumuman 12, 19, dan 24 Desember 2026.", "In order, from the 12, 19 and 24 December 2026 posts."),
       baris: [
         { nama: "Northstar Express", id: "Naik kereta ini ke North Pole. Buka semua tujuannya untuk mendapat Magical Snowglobe, yang membawamu ke mana saja tanpa kereta.", en: "Board the train to the North Pole. Unlock every destination to get the Magical Snowglobe, which takes you anywhere without the train." },
@@ -113,7 +136,7 @@ export default {
         { nama: "Merrylight Meadow", kelas: "merrylight-meadow", id: "Temui Lamplighter Elf di dekat stasiun North Pole, cari Lantern Pieces yang hilang, lalu nyalakan lagi sumbunya. Kamu mendapat Lamplighter's Lantern dan akses ke Meadow.", en: "Meet the Lamplighter Elf by the North Pole station, recover the missing Lantern Pieces and relight the wick. You get the Lamplighter's Lantern and access to the Meadow." },
         { nama: "Fairylight Line", id: "Tangkap semua ikan di Merrylight Meadow, lalu beli rod ini di Lamplighter's Cottage seharga 6.000 Peppermint.", en: "Catch every fish in Merrylight Meadow, then buy this rod at the Lamplighter's Cottage for 6,000 Peppermints." },
         { nama: "Merrylight Whale", id: "Paling sering terlihat di sekitar Ornament Pond.", en: "Most commonly seen around the Ornament Pond." },
-        { nama: "Twinkling Shark", id: "Peluangnya lebih baik kalau kamu memakai rod Fischmas apa pun. Northstar Shark juga dua kali lebih sering muncul di Meadow.", en: "Your chances are better with any Fischmas rod. Northstar Sharks are also twice as common in the Meadow." },
+        { nama: "Twinkling Shark", kelas: "merrylight-meadow", id: "Peluangnya lebih baik kalau kamu memakai rod Fischmas apa pun: 40%, bukan 20%, menurut wiki resminya. Northstar Shark juga dua kali lebih sering muncul di Meadow.", en: "Your chances are better with any Fischmas rod: 40% instead of 20%, according to the official wiki. Northstar Sharks are also twice as common in the Meadow." },
         { nama: "Santa's Relic Exchange", id: "Tukar Merrylight Whale atau Twinkling Shark dengan Yuletide Relic. Relic ini dipakai untuk enchant Keeperbound.", en: "Trade Merrylight Whales or Twinkling Sharks for Yuletide Relics. You use these relics for Keeperbound enchants." },
         { nama: "Ornament Rush", id: "Santa sesekali menjatuhkan ornamen di laut. Kumpulkan bersama satu server sebelum waktunya habis.", en: "Santa sometimes drops ornaments across the sea. Track them down with your server before time runs out." },
       ],
@@ -212,8 +235,13 @@ export default {
   lain: [
     {
       soal: "kode",
-      id: ["Apa kode Miku's Melody di Fisch?", "Pada 24 Desember 2026 developer menulis bahwa kode Miku's Melody hanya diumumkan di dalam game. Ejaan yang beredar adalah SuperSecretMikuCode249, tapi developer belum menuliskannya di Discord, jadi kami belum menandainya sebagai kode resmi."],
-      en: ["What is the Miku's Melody code in Fisch?", "On 24 December 2026 the developers wrote that the Miku's Melody code would only be announced in-game. The spelling going around is SuperSecretMikuCode249, but the developers have not posted it on Discord, so we don't list it as an official code yet."],
+      id: ["Apa isi kode Happy2027 di Fisch?", "Hadiahnya antara lain 500 Peppermint, 27 Firecracker Bait, 27 kembang api 2027, 2.027 C$, dan title 2027. Wiki resminya menulis syarat level 25 dan masa berlaku sampai 9 Januari 2027."],
+      en: ["What does the Fisch code Happy2027 give?", "It includes 500 Peppermints, 27 Firecracker Bait, 27 of the 2027 fireworks, C$2,027 and the 2027 title. The official wiki lists a level 25 requirement and an expiry on 9 January 2027."],
+    },
+    {
+      soal: "kode",
+      id: ["Apa kode Miku's Melody di Fisch?", "Kodenya SuperSecretMikuCode249, tapi sudah tidak bisa dipakai. Wiki resmi Fisch mencatatnya habis pada 25 Desember 2026 pukul 17.00 UTC, dengan syarat level 25. Sehari sebelumnya developer menulis di Discord bahwa kode ini hanya diumumkan di dalam game."],
+      en: ["What is the Miku's Melody code in Fisch?", "The code was SuperSecretMikuCode249, but it no longer works. The official Fisch wiki lists it as expired on 25 December 2026 at 17:00 UTC, with a level 25 requirement. The day before, the developers wrote on Discord that they would only announce it in-game."],
     },
     {
       soal: "kode",
@@ -229,6 +257,12 @@ export default {
       soal: "update",
       id: ["Kapan admin abuse di Fisch?", "Biasanya saat update keluar, tapi developer bisa menjalankannya kapan saja."],
       en: ["When is admin abuse in Fisch?", "Normally during updates, but the developers can run it whenever they see fit."],
+    },
+    {
+      soal: "panduan",
+      selesai: "2027-01-09T17:00:00Z",
+      id: ["Kapan New Year Nessie hilang dari Fisch?", "Perayaannya berakhir bersama Fischmas 3 pada 9 Januari 2027 pukul 12 PM EST. Apakah Nessie kembali tahun depan belum diumumkan."],
+      en: ["When does the New Year Nessie leave Fisch?", "The celebration ends together with Fischmas 3 on 9 January 2027 at 12 PM EST. Whether Nessie returns next year hasn't been announced."],
     },
     {
       soal: "panduan",
@@ -248,7 +282,11 @@ export default {
       "We checked the numbers on the topic pages against the official wiki, and the quest steps against these guides.",
     ),
     daftar: [
-      { nama: "Fischipedia, the official Fisch wiki", url: "https://fischipedia.org/wiki/Fisch_Wiki", oleh: "Fischipedia", waktu: "2026-12", kelas: ["merrylight-meadow", "nevermoor", "quest-rods", "enchants-relics", "money-levels"], id: "stat tiap rod, ikan, relic, dan enchant", en: "stats for every rod, fish, relic and enchant" },
+      { nama: "Fischipedia, the official Fisch wiki", url: "https://fischipedia.org/wiki/Fisch_Wiki", oleh: "Fischipedia", waktu: "2027-01", kelas: ["new-year-nessie", "merrylight-meadow", "nevermoor", "quest-rods", "enchants-relics", "money-levels"], id: "stat tiap rod, ikan, relic, dan enchant", en: "stats for every rod, fish, relic and enchant" },
+      { nama: "Countdown Caster and Boomer's quests", url: "https://cixgaming.com/articles/fisch-countdown-caster/", oleh: "cixgaming", waktu: "2027-01", kelas: ["new-year-nessie"], id: "ketujuh quest Boomer dengan screenshot", en: "all seven of Boomer's quests with screenshots" },
+      { nama: "All 6 Launch Tube locations", url: "https://techwiser.com/fisch-launch-tube-locations/", oleh: "TechWiser", waktu: "2027-01", kelas: ["new-year-nessie"], id: "gambar dan koordinat tiap tabung", en: "a picture and coordinates for each tube" },
+      { nama: "All 8 Festival Banner locations", url: "https://techwiser.com/fisch-festival-banner-hanging-locations/", oleh: "TechWiser", waktu: "2027-01", kelas: ["new-year-nessie"], id: "gambar dan koordinat tiap banner", en: "a picture and coordinates for each banner" },
+      { nama: "New Years Message in a Bottle", url: "https://fischipedia.org/wiki/New_Years_Message_in_a_Bottle", oleh: "Fischipedia", waktu: "2027-01", kelas: ["new-year-nessie"], id: "aturan botol di wiki resminya", en: "the bottle's rules on the official wiki" },
       { nama: "Merrylight Meadow guide", url: "https://bloxodes.com/articles/fisch-merrylight-meadow-guide", oleh: "Bloxodes", waktu: "2026-12", kelas: ["merrylight-meadow"], id: "pecahan lentera dan quest sampingan di Meadow", en: "Lantern Pieces and the Meadow's side quests" },
       { nama: "How to get the Fairylight Line", url: "https://www.ofzenandcomputing.com/how-to-get-the-fairylight-line-rod-in-fisch", oleh: "ofzenandcomputing", waktu: "2026-12", kelas: ["merrylight-meadow"], id: "bestiary Meadow dan rod-nya", en: "the Meadow bestiary and its rod" },
       { nama: "How to get Rod of the Nevermoor", url: "https://beebom.com/how-to-get-rod-of-the-nevermoor-in-fisch/", oleh: "Beebom", waktu: "2026-12", kelas: ["nevermoor"], id: "semua teka-teki Yorick dengan screenshot", en: "all of Yorick's riddles with screenshots" },
@@ -259,6 +297,21 @@ export default {
   gambar: [],
   sumberUpdate: { url: "https://discord.gg/fisch", id: ["Sumber: channel update di", "Discord resmi Fisch"], en: ["Source: the update channels on", "the official Fisch Discord"] },
   update: [
+    { waktu: "2026-12-31T17:00:00Z", diumumkan: "2026-12-31T17:19:00Z", besar: true, kode: ["Happy2027"],
+      id: ["New Years Update", "Moosewood merayakan 2027 sampai 9 Januari dengan quest Boomer, New Year Nessie, dan buff Celebration."],
+      en: ["New Years Update", "Moosewood rings in 2027 until 9 January, with Boomer's quests, the New Year Nessie and the Celebration buff."],
+      gambar: gambar("new-year", "Art resmi ikon tahun baru Fisch: New Year Nessie bertopi pesta di depan kembang api dan papan 2027", "Official Fisch New Year icon art: the New Year Nessie in a party hat, with fireworks and a 2027 sign"),
+      rincian: {
+        id: ["Countdown Caster: rod hadiah quest Boomer the Pyrotechnician", "New Year Nessie: bisa ditangkap di mana saja sesudah quest Boomer", "Celebration: sampai 3x Luck dan +10% Progress Speed saat memancing bersama", "Fisch Fireworks: 2.500 C$ per buah, ditambah Firecracker Bait", "New Year's Exclusives: 1.000 Peppermint per putaran", "Message in a Bottle: kirim satu ikan ke tahun baru berikutnya", "2027 Glasses: companion hat untuk yang masuk ke game sampai akhir 1 Januari (EST)", "Terminus: ada opsi untuk keluar dari challenge-nya"],
+        en: ["Countdown Caster: the reward rod from Boomer the Pyrotechnician's quests", "New Year Nessie: can be caught anywhere after Boomer's quests", "Celebration: up to 3x Luck and +10% Progress Speed when you fish together", "Fisch Fireworks: C$2,500 each, plus the new Firecracker Bait", "New Year's Exclusives: 1,000 Peppermints per spin", "Message in a Bottle: send one fish to next New Year's", "2027 Glasses: a companion hat for anyone in the game up to the end of 1 January (EST)", "Terminus: there is an option to leave the challenge"],
+      } },
+    { waktu: "2026-12-26T17:05:00Z", kode: [],
+      id: ["Affix Keeperbound baru dan Companion Him", "Relic FischFright 3 dan Fischmas 3 mendapat Keeperbound Affix. Serahkan ikan \"Him\" ke Divine Hunter untuk membuka Companion-nya."],
+      en: ["New Keeperbound Affixes and the Him companion", "FischFright 3 and Fischmas 3 relics got Keeperbound Affixes. Offer the \"Him\" fish to the Divine Hunter to unlock its companion."],
+      rincian: {
+        id: ["Keepers Guidance: Sovereign Supply: cooldown turun dari 60 menjadi 30 menit", "Rod hangat: sembilan rod kini menahan dingin, termasuk Masterline Rod dan Nevermoor", "Hades' Soul-Scythe: peluang Soultouched 40% menjadi 50%, dan 75% saat malam"],
+        en: ["Keepers Guidance: Sovereign Supply: the cooldown went from 60 to 30 minutes", "Warm rods: nine rods now count as warmth-producing, including the Masterline Rod and Nevermoor", "Hades' Soul-Scythe: the Soultouched chance went from 40% to 50%, and 75% at night"],
+      } },
     { waktu: "2026-12-24T17:01:00Z", besar: true, kode: ["MerryChristmas"],
       id: ["Merrylight Meadow", "Tujuan baru Northstar Express: padang salju yang selalu malam, lengkap dengan limited bestiary dan rod baru."],
       en: ["Merrylight Meadow", "A new Northstar Express stop: a snowy meadow where it's always night, with a limited bestiary and a new rod."],

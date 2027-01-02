@@ -1,7 +1,7 @@
 // Kode Fisch dari Discord resminya (src/riwayat-fisch.mjs) dan hadiah dari artikel editorial (hadiahEditorial).
 import test from "node:test";
 import assert from "node:assert/strict";
-import { RIWAYAT_FISCH } from "../src/riwayat-fisch.mjs";
+import { RIWAYAT_FISCH, VONIS_WIKI_FISCH } from "../src/riwayat-fisch.mjs";
 import { pesanManual } from "../src/pengumuman-manual.mjs";
 import { kodeDiscord, batasSemuaMati } from "../src/sources/discord-resmi.mjs";
 import { bacaKetat, hadiahEditorial } from "../src/kode-editorial.mjs";
@@ -22,13 +22,31 @@ test("117 kode resmi, urut waktu, tanpa kembar, waktunya cocok dengan ID pesanny
   }
 });
 
-test("tiga kode aktif, tiga diragukan, sisanya arsip", () => {
-  const { aktif, mati } = kodeDiscord({ pesan: [] }, { platform: "roblox", now: NOW, manual: pesanManual(RIWAYAT_FISCH) });
-  const a = aktif.get("fisch");
-  assert.deepEqual(nama(a.filter((k) => !k.cekKuota)).sort(), ["Chess", "MerryChristmas", "MerryFischmas3"]);
-  assert.deepEqual(nama(a.filter((k) => k.cekKuota)).sort(), ["AdventSoon", "ImFreezing", "NorthstarCrashed"]);
+test("menurut Discord saja enam kode terbaru belum mati, sisanya arsip", () => {
+  const { aktif, lama, mati } = kodeDiscord({ pesan: [] }, { platform: "roblox", now: NOW, manual: pesanManual(RIWAYAT_FISCH) });
+  assert.deepEqual(nama([...aktif.get("fisch"), ...(lama.get("fisch") ?? [])]).sort(), ["AdventSoon", "Chess", "ImFreezing", "MerryChristmas", "MerryFischmas3", "NorthstarCrashed"]);
   assert.equal(mati.length, 111);
   assert.equal(batasSemuaMati({ platform: "roblox", manual: pesanManual(RIWAYAT_FISCH) }).size, 0);
+});
+
+test("wiki resmi 2 Jan 2027: tujuh kode mati pada jam habisnya, juga kalau pengumumannya masuk feed lagi sesudah itu", () => {
+  const ulang = (id, waktu, code) => ({ id, waktu, game: "fisch", platform: "roblox", server: "Fisch", kode: [{ code, reward: null, endsAt: null }] });
+  const feed = { pesan: [ulang("1", "2026-12-28T08:12:25.202Z", "NorthstarCrashed"), ulang("2", "2026-12-28T08:12:25.797Z", "ImFreezing"), ulang("3", "2026-12-28T08:12:46.912Z", "MerryChristmas"),
+    ulang("4", "2026-12-28T08:12:19.003Z", "MerryFischmas3"), ulang("5", "2026-12-31T17:00:32.706Z", "Happy2027")] };
+  const manual = pesanManual([...RIWAYAT_FISCH, ...VONIS_WIKI_FISCH]);
+  const { aktif, lama, mati } = kodeDiscord(feed, { platform: "roblox", now: Date.parse("2027-01-02T05:00:00Z"), manual });
+  assert.deepEqual(nama(aktif.get("fisch")).sort(), ["Chess", "Happy2027", "MerryFischmas3"]);
+  assert.equal(aktif.get("fisch").find((k) => k.code === "Chess").masihAktif, true);
+  assert.deepEqual(nama(lama.get("fisch")), []);
+  const habis = Object.fromEntries(mati.filter((k) => k.endsAt).map((k) => [k.code, k.endsAt]));
+  assert.deepEqual(habis, {
+    AdventSoon: "2026-12-01T17:00:00Z", NorthstarCrashed: "2026-12-07T17:00:00Z", ImFreezing: "2026-12-21T17:00:00Z", MerryChristmas: "2026-12-27T17:00:00Z",
+    SuperSecretMikuCode249: "2026-12-25T17:00:00Z", ImSoGreen: "2026-12-31T17:00:00Z", ImSoRed: "2026-12-31T17:00:00Z",
+  });
+  assert.ok(mati.filter((k) => k.endsAt).every((k) => k.reward));
+  // Developer mengumumkan kode yang sama lagi sesudah wikinya dibaca → hidup lagi.
+  const lagi = kodeDiscord({ pesan: [...feed.pesan, ulang("6", "2027-01-03T17:00:00Z", "MerryChristmas")] }, { platform: "roblox", now: Date.parse("2027-01-03T18:00:00Z"), manual });
+  assert.ok(nama(lagi.aktif.get("fisch")).includes("MerryChristmas"));
 });
 
 test("kode yang tak pernah ditulis developer di channel ini tidak ikut", () => {

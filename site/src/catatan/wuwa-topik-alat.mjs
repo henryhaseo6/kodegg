@@ -1,7 +1,7 @@
 // Alat bantu halaman topik Wuthering Waves (/panduan/<slug>/): teks dua bahasa, baris, gambar, animasi skill, dan kepala halamannya.
 // Gambar kepala, kartu, dan animasinya karya Kuro Games, dari pengumuman karakter di situs resminya (wutheringwaves.kurogames.com). Animasinya dipotong dari GIF
 // skill resmi ke bagian yang bergerak, lalu diubah ke MP4 tanpa suara (libx264, lebar 352-560 px). Lucy dan Rebecca (kolaborasi) tidak digambar.
-// Gambar senjata khas (senjata-*.webp): dari pengumuman banner senjatanya (6027, 5830, 5689, 5332, 5318, 5310, 5056, 4894, 5754, 3861, 3623, 3501, 3274, 3178; Blooming Jadehaven dan Unspoken Rue lewat wiki komunitasnya), dipotong tanpa logo dan tulisan.
+// Gambar senjata khas (senjata-*.webp): dari pengumuman banner senjatanya (6027, 5830, 5689, 5332, 5318, 5310, 5056, 4894, 5754, 3861, 3623, 3501, 2943, 3274, 3178; Blooming Jadehaven dan Unspoken Rue lewat wiki komunitasnya), dipotong tanpa logo dan tulisan.
 // Ikon di daftar, di dalam teks, dan di deretan gambar: namanya dicocokkan dengan wuwa-ikon.mjs dan daftar Resonator, jadi teksnya tidak ditulis dua kali.
 import { GAMBAR, KELUARGA, NAMA, SENJATA, potret, slug } from "./wuwa-ikon.mjs";
 import { KOLAB } from "./wuwa-karakter.mjs";
@@ -31,6 +31,7 @@ const KLIP = {
   "sigrika-normal": [500, 250], "sigrika-skill": [460, 236], "sigrika-soliskin": [460, 230], "sigrika-schemata": [460, 230], "sigrika-true-name": [460, 226], "sigrika-liberation": [460, 238], "sigrika-intro": [500, 278], "sigrika-outro": [460, 256],
   "qiuyuan-normal": [480, 230], "qiuyuan-inkwash": [480, 230], "qiuyuan-heavy": [480, 230], "qiuyuan-skill": [480, 230], "qiuyuan-skill-tahan": [480, 230], "qiuyuan-liberation": [480, 230], "qiuyuan-intro": [480, 230], "qiuyuan-outro": [480, 230],
   "cartethyia-basic": [506, 246], "cartethyia-three-swords": [506, 246], "cartethyia-heavy": [506, 246], "cartethyia-skill": [506, 242], "cartethyia-intro": [506, 246], "cartethyia-final": [506, 246], "fleurdelys-basic": [506, 244], "fleurdelys-skill": [506, 244],
+  "phrolova-basic": [506, 244], "phrolova-scarlet-coda": [506, 244], "phrolova-skill": [506, 244], "phrolova-forte": [506, 244], "phrolova-liberation": [506, 244], "phrolova-hecate": [506, 244], "phrolova-intro": [506, 244], "phrolova-outro": [506, 244],
 };
 export const animasi = Object.keys(KLIP);
 export const n = (id, en) => ({ id, en });
@@ -48,7 +49,7 @@ export const LAYAR = {
 };
 export const layar = (nama, id, en) => ({ src: `${G}/${nama}.webp`, lebar: LAYAR[nama][0], tinggi: LAYAR[nama][1], id, en, penuh: LAYAR[nama][2] });
 /** Senjata khas, dari gambar banner resminya: [nama, tinggi gambar]. */
-export const SENJATA_BESAR = { "Nightmare's Desire": 464, "Everbright Polestar": 400, "Starfield Calibrator": 400, Frostburn: 400, "Forged Dwarf Star": 450, "Glint of Clouds": 400, "Azure Oath": 360, "Blooming Jadehaven": 432, "Unspoken Rue": 400, "Stellar Symphony": 432, "Thousandfold Deliverance": 335, "Moongazer's Sigil": 466, "Spectrum Blaster": 433, "Daybreaker's Spine": 423, "Firstlight's Herald": 439, Kumokiri: 420, Lullaby: 379, "Freeze Frame": 520, "Solsworn Ciphers": 501, "Emerald Sentence": 400, "Defier's Thorn": 402 };
+export const SENJATA_BESAR = { "Nightmare's Desire": 464, "Everbright Polestar": 400, "Starfield Calibrator": 400, Frostburn: 400, "Forged Dwarf Star": 450, "Glint of Clouds": 400, "Azure Oath": 360, "Blooming Jadehaven": 432, "Unspoken Rue": 400, "Stellar Symphony": 432, "Thousandfold Deliverance": 335, "Moongazer's Sigil": 466, "Spectrum Blaster": 433, "Daybreaker's Spine": 423, "Firstlight's Herald": 439, Kumokiri: 420, Lullaby: 379, "Freeze Frame": 520, "Solsworn Ciphers": 501, "Emerald Sentence": 400, "Defier's Thorn": 402, "Lethean Elegy": 448 };
 export const senjata = (nama, id, en) => ({ src: `${G}/senjata-${slug(nama.replace("'", ""))}.webp`, lebar: 640, tinggi: SENJATA_BESAR[nama], id, en, penuh: 440 });
 
 const gambar = (nama) => (GAMBAR.includes(nama) ? { src: `${I}/${slug(nama)}.webp`, nama } : NAMA.includes(nama) && potret(nama) ? { src: potret(nama), nama, potret: true } : null);

@@ -157,7 +157,7 @@ const isi = {
       ],
     }),
     b("Echo terbaik", "Best Echoes", "Lamp of Nether Road ×5, set yang dibuat untuk Shield. Susunannya 4-4-1-1-1, bukan 4-3-3-1-1 seperti kebanyakan karakter.", "Lamp of Nether Road ×5, a set made for Shields. The layout is 4-4-1-1-1, not 4-3-3-1-1 like most characters.", {
-      ikon: [[], ["Myriad Snare: Rustfire Chassis"], ["Calamity Effigy"], ["Porcelain Picket", "Stone Picket", "Kernel Puppet: Grief", "Kernel Puppet: Fright"], ["The False Sovereign"]],
+      ikon: [["Lamp of Nether Road"], ["Myriad Snare: Rustfire Chassis"], ["Calamity Effigy"], ["Porcelain Picket", "Stone Picket", "Kernel Puppet: Grief", "Kernel Puppet: Fright"], ["Lamp of Nether Road", "Crown of Valor", "The False Sovereign"]],
       butir: [
         ["Efek set: HP 10%, Crit. Rate sampai 20% dari Shield, lalu Fusion DMG Bonus 15% saat tumpukannya penuh. Jingran mencapainya dalam sekitar 2 detik.", "Set effect: 10% HP, up to 20% Crit. Rate from Shields, then 15% Fusion DMG Bonus at full stacks. Jingran gets there in about 2 seconds."],
         ["Echo utama: Myriad Snare: Rustfire Chassis. Memberi Fusion DMG dan Heavy Attack DMG 12% di tempat utama.", "Main Echo: Myriad Snare: Rustfire Chassis. It gives 12% to both Fusion DMG and Heavy Attack DMG in the main slot."],
