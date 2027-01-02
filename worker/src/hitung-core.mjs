@@ -1,6 +1,6 @@
 // Penghitung anonim pemakaian situs (Des 2026) — pelengkap Cloudflare Web
 // Analytics, yang hanya melihat HALAMAN mana yang dibuka, bukan apa yang terjadi
-// di dalamnya. Delapan hal yang ingin diketahui pemilik situs:
+// di dalamnya. Yang ingin diketahui pemilik situs:
 //   cari-kosong  pencarian Cari Cepat yang TAK menemukan apa pun (teks yang
 //                diketik, dirapikan, ≤40 huruf) → game/kode yang dicari orang
 //                tapi belum ada di situs
@@ -24,6 +24,10 @@
 //                Yang pindah halaman dulu baru menyalin TIDAK terhitung: untuk
 //                tahu itu asalnya harus disimpan di browser, dan itu sengaja
 //                tidak dilakukan.
+//   masuk-asli   kunjungan "masuk" yang ada gerakan orangnya (sentuh, mouse, roda,
+//                tombol), sejak Jan 2027. Dibagi "masuk" = berapa persen sumber itu
+//                manusia; sisanya kebanyakan bot yang menjalankan browser.
+//   masuk-hal, pindah, klik dan tabel `halaman`: lihat hitung-halaman.mjs.
 //
 // SENGAJA anonim total, sama dengan app-hitung-core.mjs: hanya angka per hari
 // per kunci. Tanpa ID perangkat, tanpa IP (bahkan hash), tanpa cookie — tak
@@ -51,11 +55,12 @@
 //   sumber (14 hari), dengan persen yang menyalin:
 //   SELECT substr(kunci, 1, instr(kunci, '>') - 1) sumber, SUM(CASE jenis WHEN 'masuk' THEN n ELSE 0 END) masuk, SUM(CASE jenis WHEN 'masuk-salin' THEN n ELSE 0 END) salin, ROUND(100.0 * SUM(CASE jenis WHEN 'masuk-salin' THEN n ELSE 0 END) / MAX(1, SUM(CASE jenis WHEN 'masuk' THEN n ELSE 0 END)), 1) persen FROM hitung WHERE jenis IN ('masuk', 'masuk-salin') AND hari >= date('now','-14 days') GROUP BY sumber ORDER BY masuk DESC LIMIT 50;
 //   negara: sama, dengan substr(kunci, instr(kunci, '>') + 1) negara … GROUP BY negara
-//   (AM = pemilik situs sendiri; Singapura "langsung" kebanyakan bot)
+//   orang sungguhan per sumber: sama, dengan jenis 'masuk-asli' di tempat 'masuk-salin'
 //   SELECT hari, jenis, SUM(n) n, COUNT(*) kunci FROM hitung GROUP BY hari, jenis ORDER BY hari DESC LIMIT 60;
 
 import { hariWIB } from "./app-hitung-core.mjs";
-import { namaSumber, kodeNegara } from "./sumber-kunjungan.mjs";
+import { namaSumber, kodeNegara, sumberRingkas } from "./sumber-kunjungan.mjs";
+import { BAGIAN, SKEMA_HALAMAN, barisTulis } from "./hitung-halaman.mjs";
 export { hariWIB };
 
 const PATH = "(game|roblox)\\/[a-z0-9-]{1,80}";
@@ -70,6 +75,11 @@ export const POLA = {
   // dibentuk server: nama sumber + negara dari Cloudflare
   masuk: /^[a-z0-9:._-]{1,70}>[A-Z][A-Z0-9]$/,
   "masuk-salin": /^[a-z0-9:._-]{1,70}>[A-Z][A-Z0-9]$/,
+  "masuk-asli": /^[a-z0-9:._-]{1,70}>[A-Z][A-Z0-9]$/,
+  // rincian (hitung-halaman.mjs): dibentuk server dari alamat yang sudah dicocokkan
+  "masuk-hal": /^[a-z]{1,20}>(id|en)[a-z0-9/-]{0,160}$/,
+  pindah: /^(id|en)[a-z0-9/-]{0,160}>(id|en)[a-z0-9/-]{0,160}$/,
+  klik: new RegExp(`^${PATH}>(${BAGIAN.join("|")})$`),
 };
 export const JENIS = Object.keys(POLA);
 export const MAKS_EVENT = 20; // kejadian per kiriman
@@ -77,7 +87,9 @@ export const MAKS_KUNCI = 1000; // kunci BARU per jenis per hari (jenis tanpa da
 /** Jenis yang kuncinya path game → divalidasi ke daftar game, tanpa jatah kunci. */
 export const JENIS_GAME = ["salin", "cari-klik", "buka", "panduan"];
 /** Jenis yang kuncinya "sumber>negara". Satu halaman hanya bisa dimasuki sekali → paling banyak satu per kiriman. */
-export const JENIS_SUMBER = ["masuk", "masuk-salin"];
+export const JENIS_SUMBER = ["masuk", "masuk-salin", "masuk-asli"];
+/** Jenis yang disimpan di tabel `rinci`: kuncinya banyak, direm lebih dulu (hitung-halaman.mjs). */
+export const JENIS_RINCI = ["masuk-hal", "pindah", "klik"];
 /** "semua:roblox/fisch" → "roblox/fisch" */
 const pathGame = (k) => k.replace(/^(semua|komunitas|kode):/, "");
 
@@ -85,6 +97,7 @@ export const SKEMA = [
   `CREATE TABLE IF NOT EXISTS hitung (
      hari TEXT NOT NULL, jenis TEXT NOT NULL, kunci TEXT NOT NULL, n INTEGER NOT NULL DEFAULT 0,
      PRIMARY KEY (hari, jenis, kunci))`,
+  ...SKEMA_HALAMAN,
 ];
 
 /** Teks pencarian → huruf kecil, spasi rapi, ≤40 karakter. */
@@ -97,23 +110,40 @@ export const rapikanCari = (s) =>
  * bentuk kirimannya sendiri salah. `gameSah` (Set "roblox/fisch", …): bila
  * diberikan, kunci salin & cari-klik harus menunjuk game yang benar-benar ada.
  * `negara`: kode negara dari Cloudflare, ditempelkan ke kunci jenis sumber.
+ * `jalur`: pemeriksa alamat halaman (jalurSah). Tanpa itu atau tanpa `gameSah`, rincian dibuang.
  */
-export function saring(e, { gameSah = null, negara = null } = {}) {
+export function saring(e, { gameSah = null, negara = null, jalur = null } = {}) {
   if (!Array.isArray(e) || e.length === 0 || e.length > MAKS_EVENT) return null;
   const out = new Map();
   for (const x of e) {
     if (!Array.isArray(x) || x.length !== 2) continue;
     const [j, k0] = x;
     if (!JENIS.includes(j) || typeof k0 !== "string") continue;
-    const sumber = JENIS_SUMBER.includes(j) ? namaSumber(k0) : null;
-    if (JENIS_SUMBER.includes(j) && (!sumber || [...out.keys()].some((x) => x.startsWith(`${j}\u0000`)))) continue;
-    const k = sumber ? `${sumber}>${kodeNegara(negara)}` : j === "cari-kosong" ? rapikanCari(k0) : k0;
-    if (!POLA[j].test(k)) continue;
+    // Satu halaman dimasuki sekali, dari satu tempat.
+    if (SEKALI.includes(j) && [...out.keys()].some((x) => x.startsWith(`${j}\u0000`))) continue;
+    const k = bentukKunci(j, k0, { negara, jalur, gameSah });
+    if (!k || !POLA[j].test(k)) continue;
     if (gameSah && JENIS_GAME.includes(j) && !gameSah.has(pathGame(k))) continue;
     const kunci = `${j}\u0000${k}`;
     out.set(kunci, (out.get(kunci) ?? 0) + 1);
   }
   return out;
+}
+
+const SEKALI = [...JENIS_SUMBER, "masuk-hal", "pindah"];
+/** Kiriman browser → kunci yang disimpan; null bila tak sah. */
+function bentukKunci(j, k, { negara, jalur, gameSah }) {
+  if (JENIS_SUMBER.includes(j)) {
+    const s = namaSumber(k);
+    return s && `${s}>${kodeNegara(negara)}`;
+  }
+  if (j === "cari-kosong") return rapikanCari(k);
+  if (!JENIS_RINCI.includes(j)) return k;
+  const i = k.indexOf(">"), kiri = k.slice(0, i), kanan = k.slice(i + 1);
+  if (i < 0 || !jalur) return null;
+  if (j === "klik") return gameSah?.has(kiri) ? k : null;
+  const dari = j === "pindah" ? jalur(kiri) : sumberRingkas(kiri), ke = jalur(kanan);
+  return dari && ke && dari !== ke ? `${dari}>${ke}` : null;
 }
 
 const siap = new WeakMap();
@@ -138,15 +168,28 @@ const berubah = (r) => Number(r?.meta?.changes ?? r?.changes ?? 0); // D1 vs nod
  * `tanpaBatas`: jenis yang bebas dari MAKS_KUNCI — HANYA bila kuncinya sudah
  * divalidasi ke daftar game (saring dengan gameSah), kalau tidak spam bisa
  * membuat kunci tanpa batas.
+ * `bobot`: pengali untuk JENIS_RINCI (bobotRinci); 0 = rinciannya tak dicatat.
+ * `tulis`: bila diberikan, `tulis.n` ditambah baris database yang tertulis.
  * @returns jumlah kejadian tercatat
  */
-export async function catat(db, peta, now = Date.now(), { tanpaBatas = [] } = {}) {
+export async function catat(db, peta, now = Date.now(), { tanpaBatas = [], bobot = 1, tulis = { n: 0 } } = {}) {
   const hari = hariWIB(now);
   let n = 0;
   for (const [kunci, tambah] of peta) {
     const [j, k] = kunci.split("\u0000");
+    if (JENIS_RINCI.includes(j)) {
+      if (!bobot) continue;
+      const r = await db
+        .prepare(`INSERT INTO rinci (hari, jenis, kunci, n) VALUES (?, ?, ?, ?) ON CONFLICT (hari, jenis, kunci) DO UPDATE SET n = n + excluded.n`)
+        .bind(hari, j, k, tambah * bobot)
+        .run();
+      tulis.n += barisTulis(r);
+      n += tambah;
+      continue;
+    }
     const u = await db.prepare(`UPDATE hitung SET n = n + ? WHERE hari = ? AND jenis = ? AND kunci = ?`).bind(tambah, hari, j, k).run();
     if (berubah(u)) {
+      tulis.n += barisTulis(u);
       n += tambah;
       continue;
     }
@@ -160,7 +203,10 @@ export async function catat(db, peta, now = Date.now(), { tanpaBatas = [] } = {}
       )
       .bind(hari, j, k, tambah, hari, j, tanpaBatas.includes(j) ? Number.MAX_SAFE_INTEGER : MAKS_KUNCI)
       .run();
-    if (berubah(i)) n += tambah;
+    if (berubah(i)) {
+      tulis.n += barisTulis(i, 2);
+      n += tambah;
+    }
   }
   return n;
 }

@@ -24,6 +24,9 @@ export function bahasaApp(w) {
       if (a && sah(a.hreflang)) try { w.localStorage.setItem(kunci, a.hreflang); } catch {}
     });
     const di = /^\/(id|en)\/$/.exec(w.location.pathname), mau = w.localStorage.getItem(kunci);
-    if (pertama && di && sah(mau) && mau !== di[1] && n.onLine !== false) w.location.replace("/" + mau + "/" + w.location.search);
+    if (pertama && di && sah(mau) && mau !== di[1] && n.onLine !== false) {
+      w.kgDialihkan = true; // halaman ini tak dihitung (HitungAnonim), yang dituju yang dihitung
+      w.location.replace("/" + mau + "/" + w.location.search);
+    }
   } catch {}
 }

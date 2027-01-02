@@ -68,5 +68,12 @@ export function namaSumber(s) {
   return SITUS.test(h) ? (cariSitus(h) ?? h) : null;
 }
 
+const NAMA = new Set(["langsung", "aplikasi", ...DIKENAL.map(([nama]) => nama)]);
+/** Sama, tapi situs yang tak ada di daftar di atas menjadi "lain" (kunci rincian jumlahnya harus terbatas). */
+export function sumberRingkas(s) {
+  const n = namaSumber(s);
+  return n && (NAMA.has(n) ? n : "lain");
+}
+
 /** Kode negara dari Cloudflare (dua huruf; T1 = Tor), "XX" bila tak diketahui. */
 export const kodeNegara = (c) => (typeof c === "string" && /^[A-Z][A-Z0-9]$/.test(c) ? c : "XX");

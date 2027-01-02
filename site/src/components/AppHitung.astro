@@ -7,6 +7,16 @@
 
 <script>
   import { hariWIB } from "../../../worker/src/app-hitung-core.mjs";
+  import { TAK_DIHITUNG } from "../lib/tak-dihitung.mjs";
+
+  // Pengunjung yang memilih tak dihitung (halaman Privasi) juga tak dihitung di sini.
+  const diam = (() => {
+    try {
+      return localStorage.getItem(TAK_DIHITUNG) === "1";
+    } catch {
+      return false;
+    }
+  })();
 
   const modeAplikasi = () =>
     matchMedia("(display-mode: standalone)").matches ||
@@ -14,6 +24,7 @@
     (navigator as Navigator & { standalone?: boolean }).standalone === true; // iOS
 
   const kirim = (j: string[]) =>
+    !diam &&
     fetch("/api/app", {
       method: "POST",
       headers: { "content-type": "application/json" },

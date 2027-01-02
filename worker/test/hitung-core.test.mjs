@@ -24,7 +24,8 @@ function d1() {
     },
   };
 }
-const isi = (db) => db.raw.prepare(`SELECT hari, jenis, kunci, n FROM hitung ORDER BY jenis, kunci`).all().map((r) => ({ ...r }));
+// Tanpa baris rem harian (jenis "tulis", hitung-halaman.mjs): itu ditulis acak, 1 dari 10 kiriman.
+const isi = (db) => db.raw.prepare(`SELECT hari, jenis, kunci, n FROM hitung WHERE jenis <> 'tulis' ORDER BY jenis, kunci`).all().map((r) => ({ ...r }));
 const NOW = Date.parse("2026-12-15T10:00:00Z"); // 17.00 WIB → hari 2026-12-15
 
 test("rapikanCari: huruf kecil, spasi rapi, ≤40", () => {
