@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-02T12:55:52.809Z",
+ "updatedAt": "2027-01-02T13:07:43.903Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -3130,6 +3130,20 @@
    }
   ],
   "build-an-army": [
+   {
+    "id": "1588904871129241911",
+    "waktu": "2027-01-02T13:00:41.702Z",
+    "url": "https://www.roblox.com/events/63435242830168658",
+    "jenis": "update",
+    "judul": {
+     "id": "New Zones, New Troops, dan New Boss Battles hadir",
+     "en": "New Zones, New Troops and New Boss Battles arrive"
+    },
+    "isi": {
+     "id": "Update ini membawa banyak konten, termasuk Admin Abuse, New Zones, New Troops, dan New Boss Battles.",
+     "en": "This update brings lots of content, including Admin Abuse, New Zones, New Troops and New Boss Battles."
+    }
+   },
    {
     "id": "1588342354002968757",
     "waktu": "2026-12-31T23:45:27.168Z",
@@ -6302,6 +6316,20 @@
    }
   ],
   "for-glory": [
+   {
+    "id": "1588904879715051586",
+    "waktu": "2027-01-02T13:00:43.749Z",
+    "url": "https://www.roblox.com/events/8054827724321194542",
+    "jenis": "update",
+    "judul": {
+     "id": "Reforging hadirkan trait untuk weapon dan armor",
+     "en": "Reforging brings traits to weapons and armor"
+    },
+    "isi": {
+     "id": "Buka Reforging dengan clear Stage 20 untuk roll trait seperti Brutal, Swift, Vampiric, atau Sovereign yang langka. Trait berlaku di Campaign, Dungeons, dan World Boss, tidak di PvP. Dungeons juga dipoles.",
+     "en": "Clear Stage 20 to unlock Reforging and roll traits such as Brutal, Swift, Vampiric or the rare Sovereign. Traits work in Campaign, Dungeons and World Boss, never in PvP. Dungeons were also polished."
+    }
+   },
    {
     "id": "1586217018750297661",
     "waktu": "2026-12-26T03:00:07.757Z",
@@ -10298,28 +10326,34 @@
    {
     "id": "1588900427083026621",
     "waktu": "2027-01-02T12:42:35.792Z",
-    "url": "https://discord.com/channels/1570993525959565333/1574132486311645345/1588900316491813145",
+    "url": "https://discord.com/channels/1570993525959565333/1574132486311645345/1588904757727072358",
     "jenis": "update",
     "judul": {
      "id": "Patch: komponen mesin diskon 30%",
      "en": "Patch: engine parts 30% off"
     },
     "isi": {
-     "id": "Komponen mesin perahu turun 30%. Yang sudah membeli dengan harga penuh mendapat selisihnya di kotak surat dalam game.",
-     "en": "Boat engine parts are 30% off. If you paid full price, the difference is in your in-game mailbox."
+     "id": "Komponen mesin perahu turun 30%. Yang membeli dengan harga penuh dari 1 Jan 05:30 sampai 2 Jan 00:30 (waktu Thailand, GMT+7) mendapat selisihnya di kotak surat dalam game.",
+     "en": "Boat engine parts are 30% cheaper. Players who paid full price from 1 Jan 05:30 to 2 Jan 00:30 (Thailand time, GMT+7) get the difference in the in-game mailbox."
     },
     "rincian": {
      "id": [
+      "Refund: hanya untuk komponen mesin perahu yang dibeli dengan harga penuh. Yang membeli setelah waktu itu sudah membayar harga 30% lebih murah",
+      "Tidak direfund: mesin dan cat tidak diturunkan harganya, jadi tidak ada refund",
+      "Belum dapat surat: tetap di dalam game sekitar 10 menit. Kalau masih belum ada, kirim username, nama komponen, dan waktu pembelian",
       "Tampilan: joran Natal dan kristal salju punya tampilan baru",
       "Kapsul paus: menampilkan sisa sampai hadiah pasti",
       "Misi menanam: memanen sayur sekarang dihitung",
       "Perbaikan: data tidak dimuat setelah upgrade rakit, error 267, perahu menumpuk di bengkel, asap hitam tanpa henti, dan cahaya joran yang hilang di grafik rendah"
      ],
      "en": [
-      "Look: the Christmas and Snow crystal rods have a new look",
-      "Whale capsules: show how many are left until a sure prize",
-      "Planting mission: picking vegetables now counts",
-      "Fixed: data not loading after a raft upgrade, error 267, boats stacked at the yard, endless black smoke, and no rod glow on low graphics"
+      "Refunds: only for boat engine parts bought at full price. If you bought after that time, you already paid the 30% lower price",
+      "Not refunded: engines and paint were not reduced, so they are not refunded",
+      "No letter yet: stay in the game for about 10 minutes. If there is still nothing, send your username, the part and when you bought it",
+      "Looks: the Christmas rod and snow crystal rod have new looks",
+      "Whale capsule: shows the remaining count until the guaranteed prize",
+      "Planting mission: harvesting vegetables now counts",
+      "Fixed: data not loading after a raft upgrade, error 267, boats stacking at the boat yard, endless black smoke, and rod glow missing on low graphics"
      ]
     }
    },
@@ -13817,6 +13851,24 @@
     "isi": {
      "id": "Festive Event dengan 4 presen tersembunyi, 2 boss baru, dan subkelas Water Elementalist Snow. Update ini juga menambah perbaikan dan penyeimbangan.",
      "en": "The Festive Event features 4 hidden presents, 2 new bosses, and the new Water Elementalist subclass Snow. The update also adds improvements and balance changes."
+    }
+   }
+  ],
+  "roblox-go-fishing": [
+   {
+    "id": "1588904696217737902",
+    "waktu": "2027-01-02T13:00:00.000Z",
+    "url": "https://www.roblox.com/events/5094835506989105933",
+    "jenis": "event",
+    "sampai": "2027-01-16",
+    "selesai": "2027-01-16T17:00:00.000Z",
+    "judul": {
+     "id": "XMAS PART 3: THE TOYWORKS buka hall Toyworks",
+     "en": "XMAS PART 3: THE TOYWORKS opens the Toyworks hall"
+    },
+    "isi": {
+     "id": "Terbuka pada 100 catches dan berakhir 16 Januari. Cari key bersama Tunnel Keeper untuk naik Sled Lift ke Toyworks, buru Secret fish Glacier Nelly, dan isi Naughty or Nice book untuk x2 Luck.",
+     "en": "Unlocks at 100 catches and ends 16 January. Find the key with the Tunnel Keeper to ride the Sled Lift into the Toyworks, hunt the Secret fish Glacier Nelly, and sign the Naughty or Nice book for x2 Luck."
     }
    }
   ],
@@ -19603,25 +19655,6 @@
      "alasan": "tertulis di pengumuman grup Roblox resmi developernya, belum ada di daftar kode kita"
     }
    ]
-  },
-  {
-   "id": "1586366775288082459",
-   "waktu": "2026-12-26T12:55:12.498Z",
-   "game": "restaurant-tycoon-2",
-   "platform": "roblox",
-   "server": "[🎅] Restaurant Tycoon 2 (grup Roblox)",
-   "url": "https://www.roblox.com/communities/5018665/x#!/announcements/d1d2674c-a5f2-45a0-b041-13eddef74193",
-   "situs": true,
-   "grup": true,
-   "cuplikan": "DJ Update - RT3 🎧ULTRAW DJ UPDATE Book the Ultraw DJ for your stage from the Music menu for $17,500! 4 brand new tracks: Wavetable, Galaxy, Stardust and Astro The DJ dances behind his own deck with speakers on either side 🎉BAND SHOWS Once a day, start a 5 minute show on the Ultraw DJ for a 1.25x c",
-   "kode": [],
-   "kandidat": [],
-   "ragu": [
-    {
-     "code": "ultrawdj",
-     "alasan": "tertulis di pengumuman grup Roblox resmi developernya, belum ada di daftar kode kita"
-    }
-   ]
   }
  ],
  "dibaca": {
@@ -21629,7 +21662,11 @@
   "1588895220496334972": "dccc567aa52a",
   "1588896618760110135": "df6bd124f246",
   "1588898254018580561": "df6bd124f246",
-  "1588900427083026621": "6496d3e8b648"
+  "1588900427083026621": "6496d3e8b648",
+  "1588904871129241911": "423348c7c001",
+  "1588904879715051586": "92be5c8c9ab9",
+  "1588904696217737902": "2f3f1c057c39",
+  "1588904908441125008": "d3d874c7649a"
  },
  "grupPada": [
   "2027-01-02T11:59:50.926Z",
