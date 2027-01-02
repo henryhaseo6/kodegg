@@ -1,6 +1,146 @@
 [
   {
     "platform": "ROBLOX",
+    "id": "animeadventures",
+    "name": "Anime Adventures",
+    "displayName": "[❄️DUNGEON🪷] Anime Adventures",
+    "slug": "anime-adventures",
+    "players": 56745,
+    "redeemNote": null,
+    "alias": null,
+    "rank": 56745,
+    "newCodes": [
+      {
+        "game": "animeadventures",
+        "gameName": "Anime Adventures",
+        "source": "RoCodes.gg",
+        "sources": [
+          "RoCodes.gg"
+        ],
+        "sourceUrls": {
+          "RoCodes.gg": "https://rocodes.gg/codes/anime-adventures"
+        },
+        "code": "NEWYEAR27",
+        "reward": "",
+        "date": "2027-01-01T23:09:44.217Z",
+        "endsAt": null,
+        "verified": false,
+        "firstSeenAt": "2027-01-02T00:02:14.081Z",
+        "fetchedAt": "2027-01-02T00:02:14.081Z"
+      }
+    ],
+    "activeCount": 10,
+    "fetchedAt": "2027-01-02T00:02:14.081Z",
+    "kodeResmi": [],
+    "allCodes": [
+      "NEWYEAR27",
+      "CHRISTMAS26",
+      "MATCHMAKINGFIX1226",
+      "NIGHTMAREARENA",
+      "SORRY4SHUTDOWN",
+      "SWORDSMITH",
+      "2MILLIONFAVES",
+      "CELESTIALCOMPASSU21",
+      "SUMMERCOMEBACK",
+      "AACOMEBACK"
+    ],
+    "displayCodes": [
+      {
+        "code": "NEWYEAR27",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "CHRISTMAS26",
+        "reward": "Free 2000 Gems and 25 Star Remnants",
+        "isNew": false
+      },
+      {
+        "code": "MATCHMAKINGFIX1226",
+        "reward": "rewards (level 20+)",
+        "isNew": false
+      },
+      {
+        "code": "NIGHTMAREARENA",
+        "reward": "rewards (level 20+)",
+        "isNew": false
+      },
+      {
+        "code": "SORRY4SHUTDOWN",
+        "reward": "rewards (level 20+)",
+        "isNew": false
+      },
+      {
+        "code": "SWORDSMITH",
+        "reward": "rewards (level 20+)",
+        "isNew": false
+      },
+      {
+        "code": "2MILLIONFAVES",
+        "reward": "Star Remnant and 2,000 Gems",
+        "isNew": false
+      },
+      {
+        "code": "CELESTIALCOMPASSU21",
+        "reward": "Celestial Compass (Update 21)",
+        "isNew": false
+      },
+      {
+        "code": "SUMMERCOMEBACK",
+        "reward": "Rewards (Requires Level 20+)",
+        "isNew": false
+      },
+      {
+        "code": "AACOMEBACK",
+        "reward": "25 Star Remnants, 5 Star Fruit Capsules",
+        "isNew": false
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "NEWYEAR27",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "CHRISTMAS26",
+        "reward": "Free 2000 Gems and 25 Star Remnants",
+        "isNew": false
+      },
+      {
+        "code": "MATCHMAKINGFIX1226",
+        "reward": "rewards (level 20+)",
+        "isNew": false
+      },
+      {
+        "code": "NIGHTMAREARENA",
+        "reward": "rewards (level 20+)",
+        "isNew": false
+      },
+      {
+        "code": "SORRY4SHUTDOWN",
+        "reward": "rewards (level 20+)",
+        "isNew": false
+      },
+      {
+        "code": "SWORDSMITH",
+        "reward": "rewards (level 20+)",
+        "isNew": false
+      },
+      {
+        "code": "2MILLIONFAVES",
+        "reward": "Star Remnant and 2,000 Gems",
+        "isNew": false
+      },
+      {
+        "code": "CELESTIALCOMPASSU21",
+        "reward": "Celestial Compass (Update 21)",
+        "isNew": false
+      }
+    ]
+  },
+  {
+    "platform": "ROBLOX",
     "id": "cat-heist",
     "name": "CAT HEIST",
     "displayName": "CAT HEIST [Horror] [BETA]",
@@ -828,6 +968,132 @@
   },
   {
     "platform": "ROBLOX",
+    "id": "runaways",
+    "name": "RUNAWAYS",
+    "displayName": "RUNAWAYS [beta]",
+    "slug": "runaways",
+    "players": 4927,
+    "redeemNote": null,
+    "alias": null,
+    "rank": 4927,
+    "newCodes": [
+      {
+        "code": "NEWYEAR",
+        "reward": "6,000 Credz",
+        "sejak": "2027-01-01T22:13:33.375Z",
+        "resmi": true,
+        "date": "2027-01-01T22:13:33.375Z"
+      }
+    ],
+    "activeCount": 9,
+    "fetchedAt": "2027-01-02T00:02:14.081Z",
+    "kodeResmi": [
+      "NEWYEAR",
+      "HOHOHO"
+    ],
+    "allCodes": [
+      "FLORIDA",
+      "DIG",
+      "PIZZA",
+      "VROOM",
+      "RECVEH",
+      "RUN",
+      "SUPERCAT",
+      "NEWYEAR",
+      "HOHOHO"
+    ],
+    "displayCodes": [
+      {
+        "code": "NEWYEAR",
+        "reward": "6,000 Credz",
+        "isNew": true
+      },
+      {
+        "code": "HOHOHO",
+        "reward": "3,500 Credz",
+        "isNew": false
+      },
+      {
+        "code": "FLORIDA",
+        "reward": "5,000 Credz",
+        "isNew": false
+      },
+      {
+        "code": "DIG",
+        "reward": "3,000 Credz",
+        "isNew": false
+      },
+      {
+        "code": "PIZZA",
+        "reward": "2,000 Credz",
+        "isNew": false
+      },
+      {
+        "code": "VROOM",
+        "reward": "3,000 Credz",
+        "isNew": false
+      },
+      {
+        "code": "RECVEH",
+        "reward": "Sawed-Off",
+        "isNew": false
+      },
+      {
+        "code": "RUN",
+        "reward": "1,000 Credz",
+        "isNew": false
+      },
+      {
+        "code": "SUPERCAT",
+        "reward": "Light Pistol",
+        "isNew": false
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "NEWYEAR",
+        "reward": "6,000 Credz",
+        "isNew": true
+      },
+      {
+        "code": "HOHOHO",
+        "reward": "3,500 Credz",
+        "isNew": false
+      },
+      {
+        "code": "FLORIDA",
+        "reward": "5,000 Credz",
+        "isNew": false
+      },
+      {
+        "code": "DIG",
+        "reward": "3,000 Credz",
+        "isNew": false
+      },
+      {
+        "code": "PIZZA",
+        "reward": "2,000 Credz",
+        "isNew": false
+      },
+      {
+        "code": "VROOM",
+        "reward": "3,000 Credz",
+        "isNew": false
+      },
+      {
+        "code": "RECVEH",
+        "reward": "Sawed-Off",
+        "isNew": false
+      },
+      {
+        "code": "RUN",
+        "reward": "1,000 Credz",
+        "isNew": false
+      }
+    ]
+  },
+  {
+    "platform": "ROBLOX",
     "id": "facecard-makeup-showdown",
     "name": "Facecard: Makeup Showdown",
     "displayName": "[❄️] Facecard: Makeup Showdown",
@@ -1155,6 +1421,117 @@
       {
         "code": "OLDERBROTHER",
         "reward": "600 Cash",
+        "isNew": false
+      }
+    ]
+  },
+  {
+    "platform": "ROBLOX",
+    "id": "steal-a-sanrio-egg",
+    "name": "Steal A Sanrio Egg",
+    "displayName": "[🎉] Steal A Sanrio Egg",
+    "slug": "steal-a-sanrio-egg",
+    "players": 3435,
+    "redeemNote": null,
+    "alias": null,
+    "rank": 3435,
+    "newCodes": [
+      {
+        "code": "12MILLIONVISITS",
+        "reward": "",
+        "firstSeenAt": "2027-01-02T00:02:14.081Z",
+        "resmi": true,
+        "date": "2027-01-02T00:02:14.081Z"
+      },
+      {
+        "code": "HAPPYNEWYEAR",
+        "reward": "",
+        "firstSeenAt": "2027-01-02T00:02:14.081Z",
+        "resmi": true,
+        "date": "2027-01-02T00:02:14.081Z"
+      },
+      {
+        "code": "NEWAREAS",
+        "reward": "",
+        "firstSeenAt": "2027-01-02T00:02:14.081Z",
+        "resmi": true,
+        "date": "2027-01-02T00:02:14.081Z"
+      },
+      {
+        "code": "JARADISDAGOAT",
+        "reward": "",
+        "firstSeenAt": "2027-01-02T00:02:14.081Z",
+        "resmi": true,
+        "date": "2027-01-02T00:02:14.081Z"
+      }
+    ],
+    "activeCount": 5,
+    "fetchedAt": "2027-01-02T00:02:14.081Z",
+    "kodeResmi": [
+      "12MILLIONVISITS",
+      "HAPPYNEWYEAR",
+      "NEWAREAS",
+      "JARADISDAGOAT",
+      "SANRIO"
+    ],
+    "allCodes": [
+      "SANRIO",
+      "12MILLIONVISITS",
+      "HAPPYNEWYEAR",
+      "NEWAREAS",
+      "JARADISDAGOAT"
+    ],
+    "displayCodes": [
+      {
+        "code": "12MILLIONVISITS",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "HAPPYNEWYEAR",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "NEWAREAS",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "JARADISDAGOAT",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "SANRIO",
+        "reward": "500 Speed",
+        "isNew": false
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "12MILLIONVISITS",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "HAPPYNEWYEAR",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "NEWAREAS",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "JARADISDAGOAT",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "SANRIO",
+        "reward": "500 Speed",
         "isNew": false
       }
     ]
@@ -1709,6 +2086,170 @@
       {
         "code": "LEAVESSS",
         "reward": "26 Void Charms, 26 Shiny Charms and 26 Rainbow Charms",
+        "isNew": false
+      }
+    ]
+  },
+  {
+    "platform": "ROBLOX",
+    "id": "hunty-zombies",
+    "name": "Hunty Zombies",
+    "displayName": "[CHRISTMAS!] Hunty Zombie",
+    "slug": "hunty-zombies",
+    "players": 851,
+    "redeemNote": {
+      "en": "To use codes in Hunty Zombie, you must first have reached at least level 5 in-game.",
+      "links": [],
+      "kind": "syarat"
+    },
+    "alias": null,
+    "rank": 851,
+    "newCodes": [
+      {
+        "game": "hunty-zombies",
+        "gameName": "Hunty Zombies",
+        "source": "RoCodes.gg",
+        "sources": [
+          "RoCodes.gg"
+        ],
+        "sourceUrls": {
+          "RoCodes.gg": "https://rocodes.gg/codes/hunty-zombies"
+        },
+        "code": "Peak2027!",
+        "reward": "500 Christmas Token + 50 of each spin (lucky ones) + 250 traits",
+        "date": "2027-01-01T23:10:49.748Z",
+        "endsAt": null,
+        "verified": false,
+        "firstSeenAt": "2027-01-02T00:02:14.081Z",
+        "fetchedAt": "2027-01-02T00:02:14.081Z"
+      },
+      {
+        "game": "hunty-zombies",
+        "gameName": "Hunty Zombies",
+        "source": "RoCodes.gg",
+        "sources": [
+          "RoCodes.gg"
+        ],
+        "sourceUrls": {
+          "RoCodes.gg": "https://rocodes.gg/codes/hunty-zombies"
+        },
+        "code": "HappyNewYear!",
+        "reward": "500 of each spin (lucky ones) + 250 traits",
+        "date": "2027-01-01T23:10:49.602Z",
+        "endsAt": null,
+        "verified": false,
+        "firstSeenAt": "2027-01-02T00:02:14.081Z",
+        "fetchedAt": "2027-01-02T00:02:14.081Z"
+      }
+    ],
+    "activeCount": 12,
+    "fetchedAt": "2027-01-02T00:02:14.081Z",
+    "kodeResmi": [],
+    "allCodes": [
+      "Peak2027!",
+      "HappyNewYear!",
+      "NewRates!",
+      "Patch74!",
+      "MerryChristmas",
+      "KCEvo",
+      "GambitXPERSONA",
+      "ChristmasSwordRework",
+      "HappyChristmasHuntyZombies!",
+      "WinterStar!",
+      "NewCampaign!",
+      "NewEndless!"
+    ],
+    "displayCodes": [
+      {
+        "code": "Peak2027!",
+        "reward": "500 Christmas Token + 50 of each spin (lucky ones) + 250 traits",
+        "isNew": true
+      },
+      {
+        "code": "HappyNewYear!",
+        "reward": "500 of each spin (lucky ones) + 250 traits",
+        "isNew": true
+      },
+      {
+        "code": "NewRates!",
+        "reward": "100 Christmas Tokens + extras",
+        "isNew": false
+      },
+      {
+        "code": "Patch74!",
+        "reward": "100 Christmas Tokens + extras",
+        "isNew": false
+      },
+      {
+        "code": "MerryChristmas",
+        "reward": "200 Lucky Spins of each, 100 Traits",
+        "isNew": false
+      },
+      {
+        "code": "KCEvo",
+        "reward": "200 Lucky Spins of each, 100 Traits",
+        "isNew": false
+      },
+      {
+        "code": "GambitXPERSONA",
+        "reward": "200 Lucky Spins of each, 100 Traits",
+        "isNew": false
+      },
+      {
+        "code": "ChristmasSwordRework",
+        "reward": "200 Lucky Spins of each, 100 Traits",
+        "isNew": false
+      },
+      {
+        "code": "HappyChristmasHuntyZombies!",
+        "reward": "200 Spins, 200 Traits",
+        "isNew": false
+      },
+      {
+        "code": "WinterStar!",
+        "reward": "30 Weapon Spins, 20 Lucky Perk Spins, 20 Traits",
+        "isNew": false
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "Peak2027!",
+        "reward": "500 Christmas Token + 50 of each spin (lucky ones) + 250 traits",
+        "isNew": true
+      },
+      {
+        "code": "HappyNewYear!",
+        "reward": "500 of each spin (lucky ones) + 250 traits",
+        "isNew": true
+      },
+      {
+        "code": "NewRates!",
+        "reward": "100 Christmas Tokens + extras",
+        "isNew": false
+      },
+      {
+        "code": "Patch74!",
+        "reward": "100 Christmas Tokens + extras",
+        "isNew": false
+      },
+      {
+        "code": "MerryChristmas",
+        "reward": "200 Lucky Spins of each, 100 Traits",
+        "isNew": false
+      },
+      {
+        "code": "KCEvo",
+        "reward": "200 Lucky Spins of each, 100 Traits",
+        "isNew": false
+      },
+      {
+        "code": "GambitXPERSONA",
+        "reward": "200 Lucky Spins of each, 100 Traits",
+        "isNew": false
+      },
+      {
+        "code": "ChristmasSwordRework",
+        "reward": "200 Lucky Spins of each, 100 Traits",
         "isNew": false
       }
     ]
