@@ -825,3 +825,35 @@ Kode:
 - **SUKI** — ada di ARSIP (expired) di sumber → tidak tampil
 - **GRANDOPENING** — TERKONFIRMASI — juga dicatat sumber lain → Kode resmi (badge sumber ikut tampil)
 
+## 2027-01-02 11:07 UTC — API (claude-haiku-5-5)
+Dibaca 1 deskripsi · 0 kode · 0 kode baru · 0 ragu · ditolak pagar 0 · dilewati 0 · sisa antrean 0
+
+### Build an engine · 7243 pemain · [deskripsi](https://www.roblox.com/games/134447305906678/)
+Versi 2027-01-02 11:01 UTC · berubah +15/−16 baris
+  + `Start with a tiny 50cc engine and build your way up to a monster!`
+  + `NEW UPDATE`
+  + `- New engine: the Radial-9, 9 cylinders in a circle`
+  + `- New Fit best button: put your best parts on with one tap`
+  + `HOW TO PLAY`
+  + `- Rev your engine to earn coins`
+  + `- Open crates and merge parts to make them better`
+  + `- Tune your engine and test it on the dyno, but push it too far and it breaks`
+  + `- Unlock 29 engines: inline, V, W, 2-stroke, diesel, rotary, jet engines and more`
+  + `- Find Celestial parts and merge them for stars`
+  + `RACE`
+  + `- Beat 20 rivals in drag races to earn coins`
+  − `Build your own engine, start it up and rev it to the limit!`
+  − `Watch the pistons, valves and sparks inside your engine. The faster it runs, the more coins you earn. Spend them on better parts and bigger `
+  − `NEW: 3D circuit races! Drive your own car on 3 tracks, solo or against players`
+  − `NEW: W12, Diesel V10 and Diesel V12`
+  − `CODE: HAPPYHOLIDAYS for 2x coins (Settings)`
+  − `- 28 engines: single to W16, 2-strokes, diesels, rotaries and jets`
+  − `- Top 3 times on each track win coins and a title every season`
+  − `- Drag race players or beat 72 rivals in the race career`
+  − `- Upgrade your race car in the Car Shop`
+  − `- Open crates, 8 rarities up to Celestial`
+  − `- Tune boost, timing and rev limiter. Push too far and it breaks!`
+  − `- Top the dyno, top speed and race leaderboards`
+Kode: tidak ada
+Catatan AI: Tidak ada kode yang ditulis. Ajakan gabung grup untuk hadiah gratis tidak menyebut kode, jadi tidak diambil.
+

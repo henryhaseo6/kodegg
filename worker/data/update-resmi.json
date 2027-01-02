@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-02T10:47:45.328Z",
+ "updatedAt": "2027-01-02T11:07:19.635Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -2054,7 +2054,7 @@
   ],
   "bee-swarm-simulator": [
    {
-    "id": "1588845909775483035",
+    "id": "1588872421593845790",
     "waktu": "2027-01-02T07:39:11.122Z",
     "url": "https://discord.com/channels/427553293862961153/427560506832715796/1588823960571617281",
     "jenis": "event",
@@ -3147,6 +3147,20 @@
    }
   ],
   "build-an-engine": [
+   {
+    "id": "1588874497229483960",
+    "waktu": "2027-01-02T11:00:00.000Z",
+    "url": "https://www.roblox.com/events/3349040364880265865",
+    "jenis": "update",
+    "judul": {
+     "id": "Radial Engine akan hadir di Build an Engine",
+     "en": "Radial Engine is coming to Build an Engine"
+    },
+    "isi": {
+     "id": "Pada layout baru ini, cylinders membentuk ring mengelilingi satu crankshaft. Pemain bisa merakit, menyalakan, dan menguji tenaganya di dyno.",
+     "en": "In this new layout, the cylinders form a ring around a single crankshaft. Players can build it, fire it up and test its power on the dyno."
+    }
+   },
    {
     "id": "1588149721497653605",
     "waktu": "2026-12-31T11:00:00.000Z",
@@ -8123,6 +8137,22 @@
    }
   ],
   "inazuma-strikers": [
+   {
+    "id": "1588874630180087741",
+    "waktu": "2027-01-02T11:00:31.698Z",
+    "url": "https://www.roblox.com/events/8612067643947614987",
+    "jenis": "event",
+    "sampai": "2027-01-05",
+    "selesai": "2027-01-05T17:00:31.698Z",
+    "judul": {
+     "id": "Inazuma Strikers 2 Open Tournament di Strikers Park",
+     "en": "Inazuma Strikers 2 Open Tournament at Strikers Park"
+    },
+    "isi": {
+     "id": "Mulai 2 Januari 2027, Strikers Park dibuka selama tiga hari untuk kompetisi. Pemain bisa mengumpulkan rekan tim dan menantang pemain lain.",
+     "en": "Starting 2 January 2027, Strikers Park opens for three days of competition. Players can gather teammates and challenge other players."
+    }
+   },
    {
     "id": "1585643328849158517",
     "waktu": "2026-12-24T13:00:29.426Z",
@@ -13512,6 +13542,22 @@
      "en": "A new Christmas event in Ride Storm will bring limited edition motorcycles, exclusive Christmas rewards, and limited-time items and cosmetics. Some rewards will only be available during the event."
     },
     "selesai": "2027-01-05T18:00:28.334Z"
+   }
+  ],
+  "rise-piece": [
+   {
+    "id": "1588864734882059276",
+    "waktu": "2027-01-02T10:21:12.475Z",
+    "url": "https://www.roblox.com/events/8244116287897338465",
+    "jenis": "update",
+    "judul": {
+     "id": "Update 14: Saber Alter & Clans",
+     "en": "Update 14: Saber Alter & Clans"
+    },
+    "isi": {
+     "id": "Update 14 membawa Saber Alter & Clans. Selain itu, 2x Luck di Santa Shop dihapus.",
+     "en": "Update 14 brings Saber Alter & Clans. In addition, 2x Luck has been removed from the Santa Shop."
+    }
    }
   ],
   "rivals": [
@@ -19419,10 +19465,7 @@
   }
  ],
  "dibaca": {
-  "1585613006439321866": "8585488da69b",
-  "1585613280481910825": "28e79925075f",
   "1585615428485644388": "9f01063543ff",
-  "1585614656817602803": "73b3cd6420c1",
   "1585615892325077186": "469cfd36154c",
   "1585615950336491641": "f11b88f8647f",
   "1585619894697857056": "7ca3f4677459",
@@ -21397,7 +21440,11 @@
   "1588866265529851925": "5ac294633600",
   "1588866561857552387": "750d14b9859e",
   "1588866615901032490": "bfab9ca7c7d8",
-  "1588866670745755819": "a7010d8eba06"
+  "1588866670745755819": "a7010d8eba06",
+  "1588872421593845790": "816b32a2abfe",
+  "1588874497229483960": "9bb2dd5b1846",
+  "1588864734882059276": "5cc4cf543d2c",
+  "1588874630180087741": "18dafcfe5b15"
  },
  "grupPada": [
   "2027-01-01T11:07:11.545Z",

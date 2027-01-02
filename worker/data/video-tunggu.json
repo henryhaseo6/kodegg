@@ -1,10 +1,231 @@
 {
  "v": 1,
  "game": {
+  "roblox:anime-expeditions": {
+   "nama": "Anime Expeditions",
+   "slug": "anime-expeditions",
+   "pemain": 5620,
+   "jenis": "baru",
+   "sejak": "2027-01-02T11:07:34.617Z",
+   "kode": [
+    {
+     "code": "morewinterfixes!",
+     "reward": "50 Trait Crystals",
+     "baru": true,
+     "s": "bfc3244f83",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "hadiahSumber": "50 Trait Crystals",
+      "resmi": []
+     }
+    },
+    {
+     "code": "letitsnow",
+     "reward": "100 Trait RR",
+     "baru": true,
+     "s": "e7a846bb1e",
+     "putusan": "ok"
+    },
+    {
+     "code": "staygoldsunshine",
+     "reward": "500 Snowflakes, 50 Trait RR",
+     "baru": true,
+     "s": "198e344f04",
+     "putusan": "ok"
+    },
+    {
+     "code": "winterishere",
+     "reward": "100 Trait RR, 20 Equipment RR, 20 Stat RR",
+     "baru": true,
+     "s": "259c31fa1b",
+     "putusan": "ok"
+    },
+    {
+     "code": "Winterbreak",
+     "reward": "150 Trait RRs",
+     "s": "741c20be86",
+     "putusan": "ok"
+    },
+    {
+     "code": "animeexpectations",
+     "reward": "150 Trait RRs",
+     "s": "ecd9009fd3",
+     "putusan": "ok"
+    },
+    {
+     "code": "sorryforrestarting",
+     "reward": "200 Trait Crystals",
+     "s": "31163b8cf6",
+     "putusan": "ok"
+    },
+    {
+     "code": "sevengardens",
+     "reward": "50 Trait Crystals",
+     "s": "54d6e400ca",
+     "putusan": "ok"
+    },
+    {
+     "code": "levelzero",
+     "reward": "100 Trait Crystals and 2,500 Gems",
+     "s": "05e60dafd8",
+     "putusan": "ok"
+    },
+    {
+     "code": "happyhalloween",
+     "reward": "750 Candy Corns, 150 Trait Crystals, 20 Equipment Rerolls, 10 Equipment Locks, and 10 Stat Locks",
+     "s": "f348b3bfc2",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "code": "letitsnow",
+     "reward": "100 Trait RR",
+     "date": "2026-12-31T15:55:14.729Z",
+     "firstSeenAt": "2026-12-31T16:01:47.779Z"
+    },
+    {
+     "code": "staygoldsunshine",
+     "reward": "500 Snowflakes, 50 Trait RR",
+     "date": "2026-12-31T15:55:14.115Z",
+     "denSejak": "2026-12-31T10:56:54.524Z",
+     "firstSeenAt": "2026-12-31T11:01:42.840Z"
+    },
+    {
+     "code": "winterishere",
+     "reward": "100 Trait RR, 20 Equipment RR, 20 Stat RR",
+     "date": "2026-12-31T15:55:13.263Z",
+     "denSejak": "2026-12-31T10:56:54.524Z",
+     "firstSeenAt": "2026-12-31T11:01:42.840Z"
+    },
+    {
+     "code": "morewinterfixes!",
+     "reward": "50 Trait Crystals",
+     "denSejak": "2027-01-02T10:56:52.896Z",
+     "firstSeenAt": "2027-01-02T11:01:58.230Z",
+     "date": "2027-01-02T10:56:52.896Z"
+    }
+   ]
+  },
+  "roblox:azure-latch": {
+   "nama": "Azure Latch",
+   "slug": "azure-latch",
+   "pemain": 5329,
+   "jenis": "baru",
+   "sejak": "2027-01-02T11:07:34.617Z",
+   "kode": [
+    {
+     "code": "MERRYCHRISSMASSU",
+     "reward": null,
+     "baru": true,
+     "s": "a0415a1be2",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "resmi": []
+     }
+    },
+    {
+     "code": "BRANDONCLAUSE",
+     "reward": null,
+     "baru": true,
+     "s": "f4e7252c58",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "resmi": []
+     }
+    },
+    {
+     "code": "JOLLYLATCH",
+     "reward": null,
+     "baru": true,
+     "s": "2031f44fa2",
+     "bukti": {
+      "sumber": [
+       "Roblox Den"
+      ],
+      "resmi": []
+     }
+    },
+    {
+     "code": "AARIN2",
+     "reward": "200 Candies",
+     "s": "634e97f953",
+     "putusan": "ok"
+    },
+    {
+     "code": "SIKEE",
+     "reward": "300 Candies",
+     "s": "f03c3eb8ed",
+     "putusan": "ok"
+    },
+    {
+     "code": "AARIN67",
+     "reward": "400 Candies",
+     "s": "b10dafe09f",
+     "putusan": "ok"
+    },
+    {
+     "code": "WOOOPY",
+     "reward": "500 Candies",
+     "s": "9f61d7df7c",
+     "putusan": "ok"
+    },
+    {
+     "code": "BambamBoom",
+     "reward": "2,000 Candies",
+     "s": "f326ac3898",
+     "putusan": "ok"
+    },
+    {
+     "code": "10MOREMINS",
+     "reward": "Random MVP",
+     "s": "a34d00ee73",
+     "putusan": "ok"
+    },
+    {
+     "code": "WOWZIE",
+     "reward": "1,000 Candies",
+     "s": "32df386612",
+     "putusan": "ok"
+    }
+   ],
+   "titip": [
+    {
+     "code": "MERRYCHRISSMASSU",
+     "reward": "",
+     "denSejak": "2026-12-31T16:46:31.264Z",
+     "firstSeenAt": "2027-01-02T11:01:58.230Z",
+     "lemah": true,
+     "date": "2026-12-31T16:46:31.264Z"
+    },
+    {
+     "code": "BRANDONCLAUSE",
+     "reward": "",
+     "denSejak": "2026-12-31T16:46:31.264Z",
+     "firstSeenAt": "2027-01-02T11:01:58.230Z",
+     "lemah": true,
+     "date": "2026-12-31T16:46:31.264Z"
+    },
+    {
+     "code": "JOLLYLATCH",
+     "reward": "",
+     "denSejak": "2026-12-31T16:46:31.264Z",
+     "firstSeenAt": "2027-01-02T11:01:58.230Z",
+     "lemah": true,
+     "date": "2026-12-31T16:46:31.264Z"
+    }
+   ]
+  },
   "roblox:the-woods": {
    "nama": "The Woods",
    "slug": "the-woods",
-   "pemain": 2841,
+   "pemain": 2846,
    "jenis": "baru",
    "sejak": "2027-01-02T10:38:52.095Z",
    "kode": [
