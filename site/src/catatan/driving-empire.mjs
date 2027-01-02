@@ -2,137 +2,161 @@
 // 23 Des 2026, diekspor pemilik situs 24 Des 2026; kodenya di worker/src/riwayat-driving-empire.mjs), event, badge, dan deskripsi
 // resminya di Roblox (API publik, 24 Des 2026), serta forum pemain #performance-tunes di server yang sama.
 //
-// Waktu Drag, tune, dan arti stat berasal dari forum pemain, bukan developer: disebut begitu di tabelnya. Daftar Highway, Circuit, dan
-// Cross Country di forum itu sudah ditandai usang atau terakhir diedit Januari 2026: sengaja tidak disalin.
+// Halaman topiknya (uang, mobil, tuning, tune, balapan, Delivery, pesawat) di driving-empire-topik.mjs, dari ekspor forum dan channel
+// bantuan Discord resminya sampai 1 Jan 2027. Waktu balapan, harga, tune, dan arti stat = kata pemain, bukan developer: disebut begitu.
+// Pos pembuka daftar Drag, Highway, dan Circuit di forum itu ditandai usang: tabelnya disusun ulang dari balasan terbaru yang bertanggal.
 // Harga Tuning Kit dan syarat fuse berasal dari bagan resmi Mei 2025, belum ada pengumuman yang mengubahnya.
 // Kendaraan baru 23 Des 2026 (Huayra R Evo) cuma terlihat di forum pemain, tidak ditulis di #updates.
 // Sengaja TIDAK ditulis: harga Robux, giveaway, nama pemenang dan staf, lelucon April Mop, art kendaraan Batman (lisensi pihak ketiga).
 // Mobil Noble keluar dari dealership: #announcements 25 Des 2026. Kode Tahun Baru dan kembang api: #updates 31 Des 2026, 19:32 UTC.
 // Tak ada yang diuji di dalam game.
+import { g } from "./driving-empire-alat.mjs";
+import { topik } from "./driving-empire-topik.mjs";
 const t = (id, en) => ({ id, en });
+/** Status jual per 2 Jan 2027. Track Pass = #changelog 30 Jan 2026 dan sesudahnya; limited dan event = #updates. */
+const ST = {
+  gratis: ["Bisa, gratis lewat kode", "Yes, free with a code"], beli: ["Bisa, uang game", "Yes, in-game cash"], track: ["Bisa, dengan Track Pass", "Yes, with the Track Pass"], jual: ["Limited, kembali 31 Des", "Limited, back since 31 Dec"],
+  limited: ["Tidak, limited", "No, was a limited"], halloween: ["Tidak, Halloween 2026", "No, Halloween 2026"], winter: ["Tidak, Winterfest 2026", "No, Winterfest 2026"], kode: ["Tidak, kodenya mati", "No, the code expired"], luxury: ["Bisa, dengan Luxury Pass", "Yes, with the Luxury Pass"], keluar: ["Tidak, keluar 4 Sep 2026", "No, left 4 Sep 2026"],
+};
+const LAMA = ["Daftar lama", "Old list"], DES6 = ["6 Des 2026", "6 Dec 2026"];
+/** [mobil, detik, tanggal (string = sama di dua bahasa), status] jadi tabel ID dan EN dengan angka yang sama. */
+const waktuMobil = (baris) => Object.fromEntries(["id", "en"].map((b, i) => [b, baris.map(([mobil, detik, tgl, st]) => [mobil, i ? detik : detik.replace(".", ","), typeof tgl === "string" ? tgl : tgl[i], ST[st][i]])]));
+const KOLOM = { id: ["Mobil", "Detik", "Tanggal", "Masih bisa didapat?"], en: ["Car", "Seconds", "Date", "Can you still get it?"] };
 const gambar = (nama, id, en) => ({ src: `/assets/catatan/driving-empire/${nama}.webp`, lebar: 768, tinggi: 432, id, en });
 
 export default {
   halaman: {
-    topik: t("Job, Tuning Kit & Mobil Tercepat", "Jobs, Tuning Kits & Fastest Cars"),
+    topik: t("Uang, Tuning & Mobil Tercepat", "Money, Tuning & Fastest Cars"),
     update: t(
       "Semua update Driving Empire 2026: Winterfest, Air Update, Spookfest, Custom Servers, Offroading, Military, dan Bank Heist.",
       "Every 2026 Driving Empire update: Winterfest, the Air Update, Spookfest, Custom Servers, Offroading, Military and Bank Heist.",
     ),
     panduan: t(
-      "Cara dapat uang dari job, cara kerja Tuning Kit, tune dari pemain, mobil tercepat di Drag Race, dan Custom Servers.",
-      "How to earn cash from jobs, how Tuning Kits work, player tunes, the fastest Drag Race cars and Custom Servers.",
+      "Cara dapat uang, upgrade mobil, tune per mobil, mobil tercepat di Drag, Highway, dan Circuit, Delivery, dan pesawat.",
+      "How to earn cash and upgrade cars, tunes for each car, the fastest Drag, Highway and Circuit cars, Delivery and planes.",
     ),
   },
   gambarMilik: "Voldex",
-  gambarAsal: t("dari pengumuman resminya di Discord dan event resminya di Roblox", "comes from its official Discord announcements and Roblox events"),
-  diperbarui: "2026-12-31T20:26:00Z",
+  gambarAsal: t("dari pengumuman resminya di Discord, event resminya di Roblox, dan dari dalam gamenya", "comes from its official Discord announcements, its Roblox events and the game itself"),
+  diperbarui: "2027-01-02T05:54:00Z",
   revisi: [
+    { waktu: "2027-01-02T05:54:00Z", di: ["panduan"], id: "Panduannya ditulis ulang, dengan 7 halaman baru: uang, mobil yang layak dibeli, tuning, tune terbaik, mobil balap, Delivery, dan pesawat. Tabel Highway dan Circuit juga baru, dan mobil Noble dihapus dari saran pemula.", en: "The guide was rewritten, with 7 new pages: money, cars to buy, tuning, best tunes, race cars, Delivery and planes. Highway and Circuit tables are new too, and Noble cars are gone from the beginner picks." },
     { waktu: "2026-12-31T20:26:00Z", di: ["panduan"], id: "Ditambah: kode HAPPYNEWYEAR2027 di daftar kendaraan gratis, dengan hadiah 2027 Driving Empire Firework Car.", en: "Added: the code HAPPYNEWYEAR2027 in the list of free vehicles, which gives the 2027 Driving Empire Firework Car." },
   ],
   ringkas: t(
     "Driving Empire adalah game balap dan simulasi mengemudi di Roblox dari Voldex, dengan lebih dari 300 mobil dan kapal di kota Wayfort. Kamu mengumpulkan uang lewat balapan dan job, membeli kendaraan, lalu menyetelnya dengan part dari Tuning Kit. Game ini rilis tahun 2019, sudah melewati 3,5 miliar kunjungan, dan mencetak rekor 104 ribu pemain bersamaan saat Winterfest 2026.",
     "Driving Empire is a racing and driving simulation game on Roblox by Voldex, with more than 300 cars and boats in the city of Wayfort. You earn cash from races and jobs, buy vehicles and tune them with parts from Tuning Kits. It launched in 2019, has passed 3.5 billion visits and set a record of 104K concurrent players during Winterfest 2026.",
   ),
-  mendatang: [
-    {
-      sampai: "2027-01-01T08:00:00Z",
-      id: ["Mobil Noble dijual sampai 31 Desember", "Mulai 1 Januari 2027 mobil Noble tidak bisa dibeli lagi. Yang sudah kamu punya tetap ada di inventory. Developer tidak menyebut zona waktunya."],
-      en: ["Noble cars are sold until 31 December", "From 1 January 2027 you can no longer buy Noble cars. The ones you already own stay in your inventory. The developers did not name a time zone."],
-    },
-    {
-      sampai: "2027-01-01T18:00:00Z",
-      id: ["Winterfest 2026 sampai 2 Januari", "Event resminya di Roblox berakhir 2 Januari pukul 01.00 WIB. Kumpulkan dan tukarkan present sebelum itu."],
-      en: ["Winterfest 2026 until 1 January", "The official Roblox event ends on 1 January, 18:00 UTC. Collect and spend your presents before then."],
-    },
-  ],
   ejaan: [],
+  kelas: {
+    topik: true,
+    judul: t("Panduan per topik", "Guides by topic"),
+    ket: t("Halaman yang lebih rinci, dengan gambar dari dalam game.", "More detailed pages, with pictures from the game."),
+  },
   tabel: [
     {
       judul: t("Mobil tercepat di Drag Race", "Fastest Drag Race cars"),
-      ket: t("Waktu terbaik menurut pemain di forum Discord resminya per 6 Desember 2026, dengan mobil yang sudah maksimal. Belum memuat mobil Winterfest.", "Best times according to players on the official Discord forum as of 6 December 2026, with maxed cars. Winterfest cars are not included yet."),
-      kolom: { id: ["Mobil", "Detik"], en: ["Car", "Seconds"] },
-      data: {
-        id: [
-          ["Dodge Challenger SRT Demon 170", "3,681"],
-          ["Devel Sixteen DE Edition", "3,815"],
-          ["LEGO Hotdog Kart", "4,030"],
-          ["Hennessey Venom F5 Revolution", "4,031"],
-          ["Porsche 956", "4,073"],
-          ["Devel Sixteen", "4,099"],
-          ["Lamborghini Fenomeno", "4,163"],
-          ["DE Rocket Car", "4,166"],
-          ["Bentley Batur Convertible", "4,182"],
-          ["SSC Tuatara Aggressor", "4,195"],
-          ["SSC Tuatara Striker DE Edition", "4,198"],
-          ["Ford GT DE Edition", "4,214"],
-          ["Porsche 99X Electric (GEN3 Evo)", "4,230"],
-          ["Ultima EVO Coupe", "4,243"],
-          ["Koenigsegg Sadair's Spear", "4,243"],
-          ["Porsche 919 Hybrid Evo", "4,262"],
-        ],
-        en: [
-          ["Dodge Challenger SRT Demon 170", "3.681"],
-          ["Devel Sixteen DE Edition", "3.815"],
-          ["LEGO Hotdog Kart", "4.030"],
-          ["Hennessey Venom F5 Revolution", "4.031"],
-          ["Porsche 956", "4.073"],
-          ["Devel Sixteen", "4.099"],
-          ["Lamborghini Fenomeno", "4.163"],
-          ["DE Rocket Car", "4.166"],
-          ["Bentley Batur Convertible", "4.182"],
-          ["SSC Tuatara Aggressor", "4.195"],
-          ["SSC Tuatara Striker DE Edition", "4.198"],
-          ["Ford GT DE Edition", "4.214"],
-          ["Porsche 99X Electric (GEN3 Evo)", "4.230"],
-          ["Ultima EVO Coupe", "4.243"],
-          ["Koenigsegg Sadair's Spear", "4.243"],
-          ["Porsche 919 Hybrid Evo", "4.262"],
-        ],
-      },
+      ket: t("Waktu terbaik dari pemain di forum Discord resminya, dengan mobil yang sudah maksimal. Yang bertanggal 6 Desember berasal dari daftar terakhir, sebelum part Winterfest. Dua mobil dari daftar itu tidak ditampilkan, karena kami tidak tahu apakah masih bisa didapat: LEGO Hotdog Kart (4,030) dan Ultima EVO Coupe (4,243).", "Best times from players on the official Discord forum, with maxed cars. Times dated 6 December come from the last full list, before Winterfest parts. Two cars from that list are left out, because we do not know if you can still get them: the LEGO Hotdog Kart (4.030) and the Ultima EVO Coupe (4.243)."),
+      kolom: KOLOM,
+      data: waktuMobil([
+        ["2027 Driving Empire Firework Car", "3.482", ["1 Jan 2027", "1 Jan 2027"], "gratis"],
+        ["Dodge Challenger SRT Demon 170", "3.681", DES6, "beli"],
+        ["Devel Sixteen DE Edition", "3.782", ["26 Des 2026", "26 Dec 2026"], "halloween"],
+        ["Hennessey Venom F5 Revolution", "4.031", DES6, "track"],
+        ["Porsche 956", "4.073", DES6, "limited"],
+        ["Devel Sixteen", "4.099", DES6, "beli"],
+        ["Lamborghini Aventador SVJ DE Edition", "4.149", ["23 Des 2026", "23 Dec 2026"], "winter"],
+        ["Lamborghini Fenomeno", "4.163", DES6, "beli"],
+        ["DE Rocket Car", "4.166", DES6, "kode"],
+        ["Bentley Batur Convertible", "4.182", DES6, "limited"],
+        ["SSC Tuatara Aggressor", "4.195", DES6, "track"],
+        ["SSC Tuatara Striker DE Edition", "4.198", DES6, "limited"],
+        ["Ford GT DE Edition", "4.208", ["31 Des 2026", "31 Dec 2026"], "limited"],
+        ["Porsche 99X Electric (GEN3 Evo)", "4.230", DES6, "keluar"],
+        ["Koenigsegg Sadair's Spear", "4.243", DES6, "track"],
+        ["Porsche 919 Hybrid Evo", "4.262", DES6, "beli"],
+      ]),
+    },
+    {
+      judul: t("Mobil tercepat di Highway", "Fastest Highway cars"),
+      ket: t("Waktu dari pemain. \"Daftar lama\" berarti daftar forum yang sudah ditandai usang oleh penulisnya, jadi dengan part sekarang waktunya bisa lebih cepat.", "Times from players. \"Old list\" means the forum list that its author has marked as outdated, so today's parts can beat those times."),
+      kolom: KOLOM,
+      data: waktuMobil([
+        ["Devel Sixteen DE Edition", "22.765", ["18 Nov 2026", "18 Nov 2026"], "halloween"],
+        ["Koenigsegg Sadair's Spear", "22.995", ["26 Des 2026", "26 Dec 2026"], "track"],
+        ["2027 Driving Empire Firework Car", "23.248", ["28 Des 2026", "28 Dec 2026"], "gratis"],
+        ["SSC Tuatara Striker DE Edition", "24.348", ["5 Des 2026", "5 Dec 2026"], "limited"],
+        ["Devel Sixteen", "24.524", LAMA, "beli"],
+        ["Hennessey Venom F5 Revolution", "24.629", LAMA, "track"],
+        ["SSC Tuatara Aggressor", "25.713", LAMA, "track"],
+        ["Lamborghini Aventador SVJ DE Edition", "25.932", ["19 Des 2026", "19 Dec 2026"], "winter"],
+        ["Hennessey Venom F5", "26.647", LAMA, "beli"],
+        ["Zenvo Aurora Agil", "26.864", LAMA, "beli"],
+        ["Koenigsegg Jesko", "27.196", LAMA, "beli"],
+        ["Lamborghini Fenomeno", "27.344", LAMA, "beli"],
+        ["2025 Czinger 21C Blackbird", "27.897", ["1 Jan 2027", "1 Jan 2027"], "jual"],
+      ]),
+    },
+    {
+      judul: t("Mobil tercepat di Circuit", "Fastest Circuit cars"),
+      ket: t("Dua putaran, dari balasan bertanggal di forum. Waktu Aggressor dibuat dengan mobil lama yang \"double upgraded\", jadi tidak bisa dicapai mobil yang dibeli sekarang. Venom F5 Revolution disebut setara, tapi tanpa waktu. Waktu SVJ DE Edition dari pemain baru dengan part murah: penulis daftarnya menaruh mobil itu di 3 besar.", "Two laps, from dated replies on the forum. The Aggressor time was set with an old \"double upgraded\" car, so one bought today cannot match it. The Venom F5 Revolution is called its equal, but without a time. The SVJ DE Edition time is from a new player with cheap parts: the list's author puts that car in the top 3."),
+      kolom: KOLOM,
+      data: waktuMobil([
+        ["SSC Tuatara Aggressor", "131", ["24 Des 2026", "24 Dec 2026"], "track"],
+        ["Lamborghini Fenomeno", "133", ["24 Des 2026", "24 Dec 2026"], "beli"],
+        ["Aston Martin Valkyrie", "134", ["29 Nov 2026", "29 Nov 2026"], "beli"],
+        ["SSC Tuatara Striker DE Edition", "136", ["5 Des 2026", "5 Dec 2026"], "limited"],
+        ["Porsche Mission R", "137", ["3 Des 2026", "3 Dec 2026"], "beli"],
+        ["Pagani Huayra R Evo Roadster", "138", ["23 Des 2026", "23 Dec 2026"], "winter"],
+        ["Aston Martin DBX S", "139", ["22 Nov 2026", "22 Nov 2026"], "luxury"],
+        ["Aston Martin V12 Vantage", "140", ["20 Nov 2026", "20 Nov 2026"], "beli"],
+        ["Lamborghini Aventador SVJ DE Edition", "141", ["26 Des 2026", "26 Dec 2026"], "winter"],
+        ["2023 Ford GT Mk IV", "143", ["20 Des 2026", "20 Dec 2026"], "winter"],
+      ]),
     },
     {
       judul: t("Contoh tune per jenis balapan", "Sample tunes for each race type"),
-      ket: t("Tune pemain untuk Ford GT DE Edition, 23 Oktober 2026. Semua part versi emas. Slot Nitrous ke-7 butuh gamepass Premium Boost.", "A player's tunes for the Ford GT DE Edition, 23 October 2026. All parts are gold. The 7th Nitrous socket needs the Premium Boost gamepass."),
+      ket: t("Tune pemain untuk Ford GT DE Edition, 23 Oktober 2026. Semua part versi emas (Ultra Rare). Pembuatnya memakai 1 Quad Turbo merah dari NASCAR, dan 1 Piston merah untuk Highway, tapi versi emas juga bisa. Tune untuk 15 mobil lain ada di halaman tune terbaik. Slot Nitrous ke-7 butuh gamepass Premium Boost.", "A player's tunes for the Ford GT DE Edition, 23 October 2026. All parts are gold (Ultra Rare). Its maker used 1 red NASCAR Quad Turbo, and 1 red Piston for Highway, but gold ones work too. Tunes for 15 other cars are on the best tunes page. The 7th Nitrous socket needs the Premium Boost gamepass."),
       kolom: { id: ["Balapan", "Part"], en: ["Race", "Parts"] },
       data: {
         id: [
-          ["Drag", "6 Air Filter, 6 Quad Turbo, 6 Regen Alternator, 4 Duration, 3 Boost"],
-          ["Highway", "6 Piston, 6 Quad Turbo, 6 Regen Alternator, 7 Duration"],
-          ["Circuit", "6 Air Filter, 6 Quad Turbo, 6 Regen Alternator, 2 Steering Kit, 2 Slick, 2 Stock Tires, 4 Duration, 3 Boost"],
-          ["Offroad", "6 Air Filter, 6 Quad Turbo, 6 Regen Alternator, 2 Steering Kit, 1 Slick, 3 Offroad, 4 Duration, 3 Boost"],
+          ["Drag", "6 Air Filter, 6 Quad Turbo, 6 Regen Alternator, 4 Dual System, 3 Boost System"],
+          ["Highway", "6 Piston, 6 Quad Turbo, 6 Regen Alternator, 7 Dual System"],
+          ["Circuit", "6 Air Filter, 6 Quad Turbo, 6 Regen Alternator, 2 Steering Kit, 2 Slick, 2 Stock Tires, 4 Dual System, 3 Boost System"],
+          ["Offroad", "6 Air Filter, 6 Quad Turbo, 6 Regen Alternator, 2 Steering Kit, 1 Slick, 3 Offroad, 4 Dual System, 3 Boost System"],
         ],
         en: [
-          ["Drag", "6 Air Filters, 6 Quad Turbos, 6 Regen Alternators, 4 Duration, 3 Boost"],
-          ["Highway", "6 Pistons, 6 Quad Turbos, 6 Regen Alternators, 7 Duration"],
-          ["Circuit", "6 Air Filters, 6 Quad Turbos, 6 Regen Alternators, 2 Steering Kits, 2 Slicks, 2 Stock Tires, 4 Duration, 3 Boost"],
-          ["Offroad", "6 Air Filters, 6 Quad Turbos, 6 Regen Alternators, 2 Steering Kits, 1 Slick, 3 Offroad, 4 Duration, 3 Boost"],
+          ["Drag", "6 Air Filters, 6 Quad Turbos, 6 Regen Alternators, 4 Dual System, 3 Boost System"],
+          ["Highway", "6 Pistons, 6 Quad Turbos, 6 Regen Alternators, 7 Dual System"],
+          ["Circuit", "6 Air Filters, 6 Quad Turbos, 6 Regen Alternators, 2 Steering Kits, 2 Slicks, 2 Stock Tires, 4 Dual System, 3 Boost System"],
+          ["Offroad", "6 Air Filters, 6 Quad Turbos, 6 Regen Alternators, 2 Steering Kits, 1 Slick, 3 Offroad, 4 Dual System, 3 Boost System"],
         ],
       },
     },
   ],
   angka: [
+    ...topik,
     {
       judul: t("Cara dapat uang dari job", "How to earn cash from jobs"),
       ket: t("Aturan dari pengumuman update resminya, Desember 2025 sampai Desember 2026.", "Rules from the official update posts, December 2025 to December 2026."),
       baris: [
-        { nama: "Outlaw", id: "Bobol ATM untuk menaikkan bounty. Tiap ATM menambah multiplier dan satu bintang, sampai 5. Uangnya masuk setelah timer habis.", en: "Bust ATMs to build a bounty. Each ATM adds a multiplier and a star, up to 5. You get the cash when the timer runs out." },
+        { nama: "Outlaw", id: "Bobol ATM untuk menaikkan bounty. Tiap ATM menambah multiplier dan satu bintang, sampai 5. Uangnya masuk setelah timer habis.", en: "Bust ATMs to build a bounty. Each ATM adds a multiplier and a star, up to 5. You get the cash when the timer runs out.", kelas: "make-money" },
         { nama: t("Outlaw 5 bintang", "5-star Outlaw"), id: "Bisa mengantar uangnya ke Outlaw Hideout supaya langsung cair. Kalau tertangkap Security, bounty hilang.", en: "You can take the money to the Outlaw Hideout for an instant payout. If Security arrests you, the bounty is gone." },
         { nama: "Security", id: "Mendapat penghasilan pasif, dan mengambil bounty Outlaw yang ditangkap.", en: "Earns passive income, plus the bounty of every Outlaw you catch." },
-        { nama: "Delivery", id: "Ambil paket lalu antar ke titik tujuan. Outlaw bisa merampasnya, jadi teman yang menjadi Security bisa mengawal.", en: "Pick up packages and race to the drop-off. Outlaws can rob you, so a friend on Security can escort you." },
-        { nama: "Off-road Easy Mode", id: "Delivery di wilayah off-road dengan bayaran lebih rendah, tapi Outlaw tidak bisa merampas.", en: "Off-road Delivery with lower cash rewards, but Outlaws can't take from you." },
+        { nama: "Delivery", id: "Ambil paket lalu antar ke titik tujuan. Outlaw bisa merampasnya, jadi teman yang menjadi Security bisa mengawal.", en: "Pick up packages and race to the drop-off. Outlaws can rob you, so a friend on Security can escort you.", kelas: "delivery" },
+        { nama: "Off-road Easy Mode", id: "Delivery di wilayah off-road dengan bayaran lebih rendah, tapi Outlaw tidak bisa merampas.", en: "Off-road Delivery with lower cash rewards, but Outlaws can't take from you.", kelas: "delivery" },
         { nama: "Off-road Hard Mode", id: "Bayaran lebih tinggi, tapi Outlaw bisa merampas. Trailer menambah kapasitas angkut di jalur off-road.", en: "Higher cash rewards, but Outlaws can take from you. A trailer raises your carrying capacity on off-road runs." },
-        { nama: "Bank Heist", id: "Susuri 3 lantai Bank of Wayfort sambil mengambil isinya. Security baru boleh masuk setelah alarm berbunyi.", en: "Sneak through the 3 floors of the Bank of Wayfort and grab the loot. Security can only enter once the alarm goes off." },
+        { nama: "Bank Heist", id: "Susuri 3 lantai Bank of Wayfort sambil mengambil isinya. Security baru boleh masuk setelah alarm berbunyi.", en: "Sneak through the 3 floors of the Bank of Wayfort and grab the loot. Security can only enter once the alarm goes off.", kelas: "make-money" },
         { nama: t("Pangkalan militer", "Military Base"), id: "Rebut kendaraan di dalam Military Base untuk bounty tunai.", en: "Capture vehicles inside the Military Base for cash bounties." },
         { nama: t("Memancing", "Fishing"), id: "Ambil pancing dari nelayan di Wayfort Boat Dealership, lalu jual ikannya di stan.", en: "Get a rod from the fisherman at the Wayfort Boat Dealership and sell your catch at the stand." },
       ],
     },
     {
-      judul: t("Cara kerja Tuning Kit dan part", "How Tuning Kits and parts work"),
-      ket: t("Dari bagan dan FAQ resmi Performance Customization, Mei 2025.", "From the official Performance Customization chart and FAQ, May 2025."),
+      judul: t("Cara upgrade mobil di Driving Empire", "How to upgrade cars in Driving Empire"),
+      ket: t("Langkahnya dari bagan dan FAQ resmi Performance Customization, Mei 2025. Daftar semua part ada di halaman tuning.", "The steps are from the official Performance Customization chart and FAQ, May 2025. Every part is listed on the tuning page."),
       baris: [
-        { nama: t("1. Buka slot", "1. Unlock sockets"), id: "Upgrade Engine, Aspiration, Brakes, Tires, dan Nitrous. Tiap upgrade membuka satu slot part, sampai 6 per komponen.", en: "Upgrade the Engine, Aspiration, Brakes, Tires and Nitrous. Each upgrade opens one part socket, up to 6 per component." },
-        { nama: t("2. Cari Tuning Kit", "2. Get Tuning Kits"), id: "$20.000 per kit atau $200.000 untuk 10 di Store. Ada juga dari Daily Quests, Playtime Rewards, dan kode.", en: "$20,000 each or $200,000 for 10 in the Store. They also come from Daily Quests, Playtime Rewards and codes." },
+        { nama: t("1. Buka slot", "1. Unlock sockets"), id: "Upgrade Engine, Aspiration, Brakes, Tires, dan Nitrous. Tiap upgrade membuka satu slot part, sampai 6 per komponen.", en: "Upgrade the Engine, Aspiration, Brakes, Tires and Nitrous. Each upgrade opens one part socket, up to 6 per component.", kelas: "tuning" },
+        { nama: t("2. Cari Tuning Kit", "2. Get Tuning Kits"), id: "$20.000 per kit atau $200.000 untuk 10 di Store. Ada juga dari Playtime Rewards dan kode.", en: "$20,000 each or $200,000 for 10 in the Store. They also come from Playtime Rewards and codes." },
         { nama: t("3. Buka kit", "3. Open the kit"), id: "Satu kit berisi 5 part acak.", en: "One kit holds 5 random parts." },
         { nama: "4. Fuse", id: "Gabungkan part yang sama untuk menaikkan rarity, gratis. Contohnya, 8 Supercharger Common menjadi 1 Rare.", en: "Combine copies of a part to raise its rarity, free of charge. For example, 8 Common Superchargers become 1 Rare." },
         { nama: t("5. Pasang part", "5. Equip parts"), id: "Memasang, melepas, dan mengganti part gratis, jadi satu set part bisa dipakai bergantian di banyak mobil.", en: "Installing, removing and replacing parts is free, so one set can move between cars." },
@@ -152,11 +176,39 @@ export default {
       ],
     },
     {
-      judul: t("Mobil murah pilihan pemain", "Budget cars players recommend"),
-      ket: t("Dari thread tune 21 Desember 2026. Keduanya bisa dibeli dengan uang game tanpa pass.", "From a tuning thread on 21 December 2026. Both cost in-game cash and need no pass."),
+      judul: t("Mobil pertama yang layak dibeli", "Good first cars"),
+      ket: t("Pilihan pemain di Discord resminya, akhir Desember 2026. Semuanya masih dijual dan tidak butuh pass.", "Players' picks on the official Discord, late December 2026. All are still for sale and need no pass."),
       baris: [
-        { nama: "Noble M500", id: "$220.000. Disebut cocok untuk pemula karena grip dan durasi nitronya bagus. Kelemahannya rem. Bisa dipakai juga untuk Delivery. Hanya bisa dibeli sampai 31 Desember 2026.", en: "$220,000. Called great for beginners thanks to its grip and nitro duration. The brakes are its weak spot. Works for Delivery too. Only on sale until 31 December 2026." },
-        { nama: "De Tomaso P72", id: "$1.100.000. Lebih cepat di jalan lurus, tapi rem dan kecepatannya di tikungan di bawah Noble.", en: "$1,100,000. Faster on straights, but its brakes and cornering speed are behind the Noble." },
+        { nama: "Toyota Supra Mk4", id: "$80.000. Mobil terbaik di bawah $100.000 menurut seorang pengetes, dengan nitro yang sangat panjang.", en: "$80,000. The best car under $100,000 according to one tester, with very long nitro.", kelas: "cars-to-buy" },
+        { nama: "Porsche Cayenne Turbo GT", id: "Sekitar $200.000. Pilihan kalau kamu mau mengejar uang lewat Delivery.", en: "About $200,000. The pick if you want to earn money with Delivery.", kelas: "delivery" },
+        { nama: "Dodge Demon 170", id: "$845.000. Raja Drag yang selalu dijual. Jangan dipakai di Circuit.", en: "$845,000. The Drag king that is always for sale. Keep it out of Circuit.", kelas: "best-tunes" },
+        { nama: "De Tomaso P72", id: "$1.100.000. Menurut pembuat tune-nya lebih cepat di jalan lurus daripada Noble M500, dengan rem yang biasa saja.", en: "$1,100,000. Its tuner finds it quicker on the straights than the Noble M500, with average brakes." },
+        { nama: "Zenvo Aurora Agil", id: "Sekitar $9,5 juta, ditambah $5-$6 juta untuk membuka slotnya. Jawaban paling sering untuk \"mobil terbaik tanpa pass\".", en: "About $9.5 million, plus $5-$6 million to open its sockets. The most common answer to \"best car without a pass\".", kelas: "race-cars" },
+      ],
+    },
+    {
+      judul: t("Motor", "Motorcycles"),
+      ket: t("Motor punya part sendiri. Pemain belum pernah menyepakati motor terbaik, jadi kami tidak membuat peringkatnya.", "Motorcycles have their own parts. Players have never settled on a best bike, so we do not rank them."),
+      baris: [
+        { nama: t("Part khusus motor", "Bike-only parts"), id: "Tujuh part hanya cocok untuk motor, sejak 10 Oktober 2025. Kalau part ini tidak muncul di mobilmu, itu bukan bug.", en: "Seven parts only fit motorcycles, since 10 October 2025. If one does not show up on your car, that is not a bug.",
+          butir: { id: ["Exhaust Pipe dan Gear Sprocket", "Bolt-on S-Charger dan Gearbox", "Fuel Injector, Engine Block, dan Crankshaft"], en: ["Exhaust Pipe and Gear Sprocket", "Bolt-on S-Charger and Gearbox", "Fuel Injector, Engine Block and Crankshaft"] },
+          foto: [g("motor-mekanik", "Art resmi Driving Empire: mekanik memperbaiki motor.", "Official Driving Empire art: a mechanic working on a motorcycle.", 768)] },
+        { nama: t("Motor yang ada", "Which bikes there are"), id: "KTM, lalu Aprilia RS 660 dan Tuono V4 sejak 27 Februari 2026. Seorang pemain menyebut KTM Super Duke R paling cepat di Drag.", en: "KTM, then the Aprilia RS 660 and Tuono V4 since 27 February 2026. One player names the KTM Super Duke R as the fastest in Drag.",
+          foto: [g("motor-ktm", "Art resmi Driving Empire: tiga motor KTM.", "Official Driving Empire art: three KTM motorcycles.", 768)] },
+        { nama: t("Uang dari motor", "Cash from bikes"), id: "Semua motor memberi uang saat dikendarai sejak 7 Januari 2026.", en: "All motorcycles earn cash while you ride since 7 January 2026.", kelas: "make-money" },
+      ],
+    },
+    {
+      judul: t("Masalah yang sering terjadi", "Common problems"),
+      ket: t("Pertanyaan yang paling sering muncul di channel bantuan, Desember 2026, dengan jawaban yang paling banyak didukung.", "The questions asked most in the help channel, December 2026, with the best supported answers."),
+      baris: [
+        { nama: t("Mobilku selip atau berputar", "My car slides or spins"), id: "Pasang Offroad Tires, kurangi Steering Kit, rem dengan S, dan jangan memakai nitro di tikungan.", en: "Fit Offroad Tires, use fewer Steering Kits, brake with S and keep nitro out of corners.", kelas: "tuning" },
+        { nama: t("Mobil atau pesawat event hilang", "An event car or plane is gone"), id: "Masuk ulang beberapa kali. Kalau tetap hilang, buka tiket di Discord resminya dengan bukti pembelian.", en: "Rejoin a few times. If it stays gone, open a ticket on the official Discord with proof of purchase." },
+        { nama: t("Balapan melempar ke lobby", "A race throws me back to the lobby"), id: "Belum ada perbaikan yang pasti. Antre lagi, atau ganti server.", en: "There is no sure fix yet. Queue again or change servers." },
+        { nama: t("Layar loading tidak selesai", "Stuck on the loading screen"), id: "Masuk ulang, atau coba server lain.", en: "Rejoin, or try another server." },
+        { nama: t("Drawbridge Sprint dan Rush Hour hilang", "Drawbridge Sprint and Rush Hour are missing"), id: "Keduanya sudah dihapus. Daily Quests kadang masih memintanya, jadi lewati quest itu.", en: "Both races were removed. Daily Quests sometimes still ask for them, so skip that quest." },
+        { nama: t("Merek tertentu tidak bisa dibeli", "I cannot buy some brands"), id: "Lisensinya tidak berlaku di negaramu. Masuk ulang tidak membantu.", en: "The license does not cover your country. Rejoining does not help.", kelas: "cars-to-buy" },
+        { nama: t("Memindahkan gigi sendiri", "Shifting gears yourself"), id: "Di PC tekan M, lalu E untuk naik dan Q untuk turun. Tidak semua HP punya opsi ini.", en: "On PC press M, then E to shift up and Q to shift down. Not every phone has the option.", kelas: "race-cars" },
       ],
     },
     {
@@ -179,6 +231,16 @@ export default {
         { nama: "Track Pass", id: "Pass ini hanya membuka akses. Mobil track-nya tetap dibeli dengan uang game.", en: "The pass only unlocks access. You still buy its track cars with in-game cash." },
       ],
     },
+    {
+      judul: t("Winterfest 2026", "Winterfest 2026"),
+      selesai: "2027-01-01T18:00:00Z",
+      ket: t("Event 18 Desember 2026 sampai 1 Januari 2027. Harga present-nya dari pemain.", "An event from 18 December 2026 to 1 January 2027. Present prices are from players."),
+      baris: [
+        { nama: t("Mobil utamanya", "The main cars"), id: "SVJ DE Edition sekitar 8.000-8.500 present, dan Huayra R Evo Roadster sekitar 12.000. Keduanya tidak bisa didapat lagi.", en: "The SVJ DE Edition cost about 8,000-8,500 presents and the Huayra R Evo Roadster about 12,000. You can no longer get either.", kelas: "best-tunes" },
+        { nama: t("Part yang tetap berguna", "Parts that stay useful"), id: "Cheerful Caliper, Merry Muffler, dan Candy Cane Canister masih bisa dipakai di semua mobil, jadi jangan di-Fuse tanpa pikir panjang.", en: "Cheerful Calipers, Merry Mufflers and Candy Cane Canisters still work on every car, so think twice before you fuse them.", kelas: "tuning" },
+        { nama: t("Sisa present", "Leftover presents"), id: "Tidak bisa ditukar dengan uang. Developer belum bilang apa yang terjadi dengan sisanya.", en: "You cannot turn them into cash. The developers have not said what happens to the rest." },
+      ],
+    },
   ],
   lain: [
     {
@@ -198,8 +260,8 @@ export default {
     },
     {
       soal: "panduan",
-      id: ["Kendaraan apa yang gratis?", "Kapal Lumina Solara 24X gratis di dealership dan Lumina Racing Tide Jetski sudah ada di inventory sejak update air. Kode SPOILER memberi pesawat rahasia, HAPPYNEWYEAR2027 memberi 2027 Driving Empire Firework Car, dan buggy untuk Airport Buggy Race bisa diambil gratis di titik mulainya."],
-      en: ["Which vehicles are free?", "The Lumina Solara 24X boat is free in the dealership and the Lumina Racing Tide Jetski is already in your inventory since the water update. The code SPOILER gives a secret plane, HAPPYNEWYEAR2027 gives the 2027 Driving Empire Firework Car, and you can grab a free buggy at the Airport Buggy Race pad."],
+      id: ["Kendaraan apa yang gratis?", "Kapal Lumina Solara 24X gratis di dealership dan Lumina Racing Tide Jetski sudah ada di inventory sejak update air. Porsche Boxster S juga gratis di dealership. Kode SPOILER memberi 2026 DEV AirCouch, HAPPYNEWYEAR2027 memberi 2027 Driving Empire Firework Car, dan buggy untuk Airport Buggy Race bisa diambil gratis di titik mulainya."],
+      en: ["Which vehicles are free?", "The Lumina Solara 24X boat is free in the dealership and the Lumina Racing Tide Jetski is already in your inventory since the water update. The Porsche Boxster S is free in the dealership as well. The code SPOILER gives the 2026 DEV AirCouch, HAPPYNEWYEAR2027 gives the 2027 Driving Empire Firework Car, and you can grab a free buggy at the Airport Buggy Race pad."],
     },
     {
       soal: "panduan",
@@ -207,11 +269,34 @@ export default {
       en: ["The plane controls feel inverted. Can I change them?", "Open Settings and look for Inverted Flight Controls. The option arrived with the Air Update."],
     },
     {
+      soal: "panduan",
+      id: ["Bagaimana cara upgrade mobil di Driving Empire?", "Buka mobilmu di garasi, pilih Performance, lalu buka slot di Engine, Aspiration, Brakes, Tires, dan Nitrous. Isi slotnya dengan part dari Tuning Kit, dan gabungkan part yang sama lewat Fuse. Membuka semua slot butuh sekitar 60% dari harga mobilnya."],
+      en: ["How do you upgrade cars in Driving Empire?", "Open your car in the garage, choose Performance and unlock sockets for the Engine, Aspiration, Brakes, Tires and Nitrous. Fill them with parts from Tuning Kits, and fuse copies of a part into better ones. Opening every socket costs about 60% of the car's price."],
+    },
+    {
+      soal: "panduan",
+      id: ["Apa mobil terbaik di Driving Empire?", "Dengan Track Pass, Hennessey Venom F5 Revolution. Tanpa pass, Zenvo Aurora Agil atau Koenigsegg Regera. Untuk Drag saja, 2027 Driving Empire Firework Car yang gratis atau Dodge Demon 170. Ini pendapat pemain di Discord resminya, per 1 Januari 2027."],
+      en: ["What is the best car in Driving Empire?", "With the Track Pass, the Hennessey Venom F5 Revolution. Without a pass, the Zenvo Aurora Agil or Koenigsegg Regera. For Drag only, the free 2027 Driving Empire Firework Car or the Dodge Demon 170. That is the view of players on the official Discord, as of 1 January 2027."],
+    },
+    {
       soal: "update",
-      id: ["Kapan Driving Empire update?", "Hampir setiap Jumat, biasanya antara pukul 23.00 dan 01.30 WIB."],
-      en: ["When does Driving Empire update?", "Almost every Friday, usually between 16:00 and 18:30 UTC."],
+      id: ["Kapan Driving Empire update?", "Hampir setiap Jumat. Sejak November 2026 biasanya Sabtu dini hari, antara pukul 01.00 dan 02.00 WIB."],
+      en: ["When does Driving Empire update?", "Almost every Friday. Since November 2026 it usually lands between 18:00 and 19:00 UTC."],
     },
   ],
+  panduan: {
+    judul: t("Video dari pemain", "Videos from players"),
+    ket: t("Video YouTube berbahasa Inggris dengan bahasan yang sama. Kami tidak berafiliasi dengan pembuatnya. Video lama bisa berbeda dari stat sekarang.", "YouTube videos in English on the same subjects. We are not affiliated with their author. Older videos can differ from today's stats."),
+    daftar: [
+      { nama: "ranking every tuning parts In Driving Empire!", oleh: "Silentjugller", waktu: "2026-12", url: "https://www.youtube.com/watch?v=UXBSTyMFXO0", id: "video 23 menit yang menilai tiap part", en: "a 23-minute video that rates every part", kelas: ["tuning"] },
+      { nama: "The Best Delivery Cars In Driving Empire!", oleh: "Silentjugller", waktu: "2026-09", url: "https://www.youtube.com/watch?v=Z8b172JnUl8", id: "perbandingan mobil Delivery dengan trailer", en: "Delivery cars with trailers compared", kelas: ["delivery", "make-money"] },
+      { nama: "Driving Empire Manual Overboost ShowCase And Explainations", oleh: "Silentjugller", waktu: "2026-06", url: "https://www.youtube.com/watch?v=FZ_ulGueyRI", id: "cara memakai overboost dengan gigi manual", en: "how overboost with manual gears works", kelas: ["race-cars"] },
+      { nama: "New Best Car In Driving Empire! F5 Revolution Review!", oleh: "Silentjugller", waktu: "2026-10", url: "https://www.youtube.com/watch?v=_yHkg6dkCXM", id: "review Venom F5 Revolution", en: "a review of the Venom F5 Revolution", kelas: ["race-cars", "cars-to-buy"] },
+      { nama: "Zenvo Aurora Agil Review In Driving Empire!", oleh: "Silentjugller", waktu: "2026-09", url: "https://www.youtube.com/watch?v=TuMwKCfdhIQ", id: "review mobil tanpa pass yang paling sering disarankan", en: "a review of the car suggested most without a pass", kelas: ["cars-to-buy"] },
+      { nama: "Dodge Demon 170 Review in Driving Empire!", oleh: "Silentjugller", waktu: "2026-09", url: "https://www.youtube.com/watch?v=DfDlujeJcps", id: "review Demon 170", en: "a review of the Demon 170", kelas: ["best-tunes"] },
+      { nama: "The Huayra R Evo Is A Beast!", oleh: "Silentjugller", waktu: "2026-12", url: "https://www.youtube.com/watch?v=NlyQRoi_n7M", id: "review Huayra R Evo Roadster", en: "a review of the Huayra R Evo Roadster", kelas: ["best-tunes"] },
+    ],
+  },
   gambar: [],
   sumberUpdate: { url: "https://discord.gg/driving", id: ["Sumber: channel update di", "Discord resmi Driving Empire"], en: ["Source: the update channels on", "the official Driving Empire Discord"] },
   update: [
@@ -222,8 +307,8 @@ export default {
       id: ["Mobil Noble keluar dari dealership", "Mulai 1 Januari 2027 mobil Noble tidak bisa dibeli lagi, baik di dealership maupun lewat Noble Pack. Yang sudah kamu punya tetap ada di inventory."],
       en: ["Noble cars leave the dealership", "From 1 January 2027 Noble cars can no longer be bought, either in the dealership or through the Noble Pack. The ones you already own stay in your inventory."] },
     { waktu: "2026-12-23T19:06:00Z", kode: [],
-      id: ["Rekor 104 ribu pemain", "Winterfest 2026 mencetak rekor pemain bersamaan. Event di Roblox berlanjut sampai 2 Januari, dan developer menjanjikan kode kejutan di sekitar Tahun Baru. Pemain di forum juga sudah memakai Pagani Huayra R Evo mulai hari itu."],
-      en: ["A record 104K players", "Winterfest 2026 set a new concurrent player record. The Roblox event continues until 1 January, and the developers promised a surprise code around New Year's. Players on the forum have also been driving a Pagani Huayra R Evo since that day."] },
+      id: ["Rekor 104 ribu pemain", "Winterfest 2026 mencetak rekor pemain bersamaan. Event di Roblox berakhir 2 Januari pukul 01.00 WIB, dan kode kejutan yang dijanjikan developer keluar pada malam Tahun Baru. Pemain di forum juga sudah memakai Pagani Huayra R Evo mulai hari itu."],
+      en: ["A record 104K players", "Winterfest 2026 set a new concurrent player record. The Roblox event ended on 1 January, 18:00 UTC, and the surprise code the developers promised came on New Year's Eve. Players on the forum have also been driving a Pagani Huayra R Evo since that day."] },
     { waktu: "2026-12-18T21:44:00Z", kode: [],
       id: ["Hadiah balapan Winterfest dikoreksi", "Kelebihan uang dari Winterfest 2026 Race dan Retro Race ditarik lagi. Kendaraan yang dibeli dengan uang itu umumnya tetap milikmu, dan developer memastikan tidak ada ban."],
       en: ["Winterfest race rewards corrected", "Surplus cash from the Winterfest 2026 Race and Retro Race was taken back. Vehicles bought with it mostly stay yours, and the developers said there would be no bans."] },

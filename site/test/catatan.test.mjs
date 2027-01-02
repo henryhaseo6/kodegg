@@ -1037,6 +1037,36 @@ test("CAT HEIST: enam halaman topik, tautannya ada, gambarnya pas, rumus cans-ny
   assert.equal(new Set(foto.map((f) => f.src)).size, gambarTopik.length);
 });
 
+test("Driving Empire: tujuh halaman topik, tautannya ada, gambarnya pas, angkanya sama di dua bahasa", async () => {
+  const c = catatanGame("driving-empire"), topik = c.angka.filter((a) => a.soal === "kelas"), slug = topik.map((a) => a.kelas.slug);
+  const { gambarTopik } = await import("../src/catatan/driving-empire-alat.mjs"), sharp = (await import("sharp")).default;
+  assert.deepEqual(slug, ["make-money", "cars-to-buy", "tuning", "best-tunes", "race-cars", "delivery", "planes"]);
+  for (const a of topik) { assert.ok(a.baris.length >= 10, a.kelas.slug); assert.equal(typeof a.kelas.nama, "string", "nama di kartu topik = satu teks"); }
+  const n = (s) => (s.match(/\d[\d.,:]*\d|\d/g) ?? []).map((x) => x.replace(/[.,:]/g, "")).sort().join(" ");
+  const baris = c.angka.flatMap((a) => a.baris), foto = baris.flatMap((b) => b.foto ?? []);
+  for (const b of baris) {
+    if (b.kelas) assert.ok(slug.includes(b.kelas), b.nama.en ?? b.nama);
+    assert.equal(n(b.id), n(b.en), b.nama.en ?? b.nama);
+    for (const l of [b.butir, b.langkah]) { assert.equal(l?.id.length, l?.en.length); (l?.id ?? []).forEach((x, i) => assert.equal(n(x), n(l.en[i]), x)); }
+    if (b.ikonButir) assert.equal(b.ikonButir.length, b.butir.en.length, b.nama.en ?? b.nama);
+  }
+  for (const f of foto) assert.equal(n(f.id), n(f.en), f.en);
+  for (const v of c.panduan.daftar) for (const k of v.kelas) assert.ok(slug.includes(k), k);
+  const ukuran = async (src) => { const m = await sharp(new URL(`../public${src}`, import.meta.url).pathname).metadata(); return [m.width, m.height]; };
+  for (const f of foto) assert.deepEqual(await ukuran(f.src), [f.lebar, f.tinggi], f.src);
+  for (const a of topik) { assert.deepEqual(await ukuran(a.kelas.utama.src), [768, 432]); assert.deepEqual(await ukuran(a.kelas.gambar), [480, 270]); }
+  // Tiap foto dipakai sekali, dan tak ada berkas yatim di foldernya.
+  assert.equal(new Set(foto.map((f) => f.src)).size, foto.length);
+  assert.deepEqual(foto.map((f) => f.src.split("/").at(-1).slice(0, -5)).sort(), [...gambarTopik].sort());
+  const { readdirSync } = await import("node:fs"), dir = new URL("../public/assets/catatan/driving-empire/", import.meta.url);
+  const semua = new Set(JSON.stringify(c).match(/\/assets\/catatan\/driving-empire\/[a-z0-9-]+\.webp/g).map((x) => x.split("/").at(-1)));
+  assert.deepEqual(readdirSync(dir).filter((x) => !semua.has(x)), [], "tak ada gambar yatim");
+  // Waktu mobil di tabel utama sama dengan yang disebut di halaman mobil balap.
+  const teks = topik.find((a) => a.kelas.slug === "race-cars").baris.flatMap((b) => [b.en, ...(b.butir?.en ?? [])]).join(" ");
+  for (const [judul, mobil] of [["Fastest Drag Race cars", ["2027 Driving Empire Firework Car", "Dodge Challenger SRT Demon 170", "Devel Sixteen DE Edition"]], ["Fastest Highway cars", ["Devel Sixteen DE Edition", "Koenigsegg Sadair's Spear", "2027 Driving Empire Firework Car", "Zenvo Aurora Agil"]]])
+    for (const m of mobil) assert.ok(teks.includes(c.tabel.find((x) => x.judul.en === judul).data.en.find((x) => x[0] === m)[1]), m);
+});
+
 test("Reverse: 1999: dua halaman topik, tautannya ada, gambarnya pas, angkanya sama di dua bahasa", async () => {
   const c = catatanGame("r1999"), topik = c.angka.filter((a) => a.soal === "kelas"), slug = topik.map((a) => a.kelas.slug);
   const { gambarTopik } = await import("../src/catatan/reverse-1999-topik.mjs"), sharp = (await import("sharp")).default;
