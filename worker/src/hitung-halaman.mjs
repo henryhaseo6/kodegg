@@ -15,7 +15,8 @@
 // Tabel `rinci`: (hari, jenis, kunci, n), jenis JENIS_RINCI di hitung-core.mjs:
 //   masuk-hal  "chatgpt>en/roblox/fisch/guide"                 halaman pertama per sumber
 //   pindah     "en/roblox/fisch>en/roblox/fisch/guide"         dari halaman mana ke halaman mana
-//   klik       "roblox/fisch>discord"                          yang diklik di halaman game (BAGIAN)
+//   klik       "en/roblox/fisch/guide>discord"                 yang dipakai di halaman itu (BAGIAN), sekali
+//              per bagian per kunjungan halaman. Sampai 2 Jan 2027 kuncinya per game: "roblox/fisch>discord"
 //
 // Ukurannya dijaga dengan dua cara:
 //   - semua kunci dicocokkan ke daftar halaman dan game yang benar-benar ada (jalurSah), jadi
@@ -50,8 +51,11 @@ export const SKEMA_HALAMAN = [
 export const KOLOM = ["asli", "baca", "g50", "g90", "detik", "hp"];
 export const MAKS_DETIK = 1800; // per kunjungan halaman
 
-/** Yang bisa diklik di halaman game. Daftar tertutup: yang lain dibuang. */
-export const BAGIAN = ["discord", "mainkan", "youtube", "tukar", "isi", "game-lain", "bagikan", "luar"];
+/** Yang bisa dipakai di sebuah halaman: tautan, lalu tombol. Daftar tertutup: yang lain dibuang. */
+export const BAGIAN = [
+  "discord", "mainkan", "youtube", "tukar", "isi", "game-lain", "luar",
+  "salin", "vote", "lapor", "cari", "saring", "buka", "event", "bagikan", "favorit", "notif", "pasang",
+];
 
 /** "/en/roblox/genre/rpg/2/" → "en/roblox/genre/rpg"; null bila bukan bentuk alamat halaman kita. */
 export function rapikanJalur(p) {

@@ -51,8 +51,8 @@ test("sumberRingkas: yang dikenal tetap, situs lain jadi 'lain', bentuk aneh dit
 test("saring rincian: halaman pertama per sumber, perpindahan, dan klik; yang karangan dibuang", () => {
   const opsi = { gameSah: GAME, jalur: sah, negara: "US" };
   assert.deepEqual(
-    kunci(saring([["masuk-asli", "chatgpt.com"], ["masuk-hal", "chatgpt.com>/en/roblox/fisch/guide/"], ["klik", "roblox/fisch>discord"], ["klik", "roblox/fisch>isi"]], opsi)),
-    ["masuk-asli chatgpt>US 1", "masuk-hal chatgpt>en/roblox/fisch/guide 1", "klik roblox/fisch>discord 1", "klik roblox/fisch>isi 1"],
+    kunci(saring([["masuk-asli", "chatgpt.com"], ["masuk-hal", "chatgpt.com>/en/roblox/fisch/guide/"], ["klik", "/en/roblox/fisch/guide/>discord"], ["klik", "/en/roblox/fisch/guide/>salin"]], opsi)),
+    ["masuk-asli chatgpt>US 1", "masuk-hal chatgpt>en/roblox/fisch/guide 1", "klik en/roblox/fisch/guide>discord 1", "klik en/roblox/fisch/guide>salin 1"],
   );
   assert.deepEqual(kunci(saring([["pindah", "/en/roblox/fisch/>/en/roblox/fisch/guide/"]], opsi)), ["pindah en/roblox/fisch>en/roblox/fisch/guide 1"]);
   assert.deepEqual(kunci(saring([["masuk-hal", "blog.contoh.com>/en/"]], opsi)), ["masuk-hal lain>en 1"]);
@@ -61,12 +61,11 @@ test("saring rincian: halaman pertama per sumber, perpindahan, dan klik; yang ka
   const buang = [
     ["pindah", "/en/codes/>/en/codes/"], ["pindah", "/en/karangan/>/en/"], ["pindah", "/en/"], ["pindah", ">"], ["pindah", "/en/>https://jahat.example/"],
     ["masuk-hal", "chatgpt.com>/en/karangan/"], ["masuk-hal", "<b>>/en/"], ["masuk-hal", "/en/"],
-    ["klik", "roblox/karangan>discord"], ["klik", "roblox/fisch>karangan"], ["klik", "roblox/fisch"],
+    ["klik", "/en/roblox/karangan/>discord"], ["klik", "/en/roblox/fisch/>karangan"], ["klik", "/en/roblox/fisch/"], ["klik", "roblox/fisch>discord"],
   ];
   for (const x of buang) assert.equal(saring([x], opsi).size, 0, x.join(" "));
-  // tanpa daftar halaman, atau tanpa daftar game: tak ada rincian sama sekali
-  for (const o of [{ gameSah: GAME }, { jalur: sah }]) assert.equal(saring([["klik", "roblox/fisch>discord"]], o).size, 0);
-  assert.equal(saring([["pindah", "/en/>/en/codes/"]], { gameSah: GAME }).size, 0);
+  // tanpa daftar halaman: tak ada rincian sama sekali
+  for (const x of [["klik", "/en/roblox/fisch/>discord"], ["pindah", "/en/>/en/codes/"]]) assert.equal(saring([x], { gameSah: GAME }).size, 0);
 });
 
 test("saringHalaman: angkanya wajar atau dibuang seluruhnya", () => {
@@ -120,7 +119,7 @@ const kirim = async (env, body, ua = "Mozilla/5.0 (Windows NT 10.0) Chrome/159")
 test("endpoint: kunjungan lengkap dari ChatGPT tercatat; kueri di komentar jalan dan benar", async () => {
   const env = { DB: d1(), ASSETS };
   assert.deepEqual(await kirim(env, { e: [["masuk", "chatgpt.com"], ["buka", "roblox/fisch"], ["panduan", "roblox/fisch"], ["masuk-asli", "chatgpt.com"], ["masuk-hal", "chatgpt.com>/en/roblox/fisch/guide/"]] }), [200, 5]);
-  assert.deepEqual(await kirim(env, { e: [["klik", "roblox/fisch>discord"]], h: ["/en/roblox/fisch/guide/", 1, 1, 1, 0, 90, 1] }), [200, 2]);
+  assert.deepEqual(await kirim(env, { e: [["klik", "/en/roblox/fisch/guide/>discord"]], h: ["/en/roblox/fisch/guide/", 1, 1, 1, 0, 90, 1] }), [200, 2]);
   assert.deepEqual(await kirim(env, { h: ["/en/roblox/fisch/guide/", 1, 0, 0, 0, 10, 0] }), [200, 1]); // tanpa kejadian lain
   assert.deepEqual(await kirim(env, { h: ["/en/karangan/", 1, 0, 0, 0, 10, 0] }), [200, 0]);
   assert.deepEqual(await kirim(env, {}), [400, undefined]);
@@ -129,7 +128,7 @@ test("endpoint: kunjungan lengkap dari ChatGPT tercatat; kueri di komentar jalan
   assert.deepEqual(await kirim(env, { e: [["masuk", "langsung"]] }, "Mozilla/5.0 (Linux; Android 13; CUBOT X70) Mobile"), [200, 1]);
 
   assert.deepEqual(baris(env.DB, "SELECT jenis, kunci, n FROM rinci ORDER BY jenis"), [
-    { jenis: "klik", kunci: "roblox/fisch>discord", n: 1 },
+    { jenis: "klik", kunci: "en/roblox/fisch/guide>discord", n: 1 },
     { jenis: "masuk-hal", kunci: "chatgpt>en/roblox/fisch/guide", n: 1 },
   ]);
   assert.deepEqual(baris(env.DB, "SELECT jenis || ' ' || kunci k FROM hitung WHERE jenis <> 'tulis' ORDER BY k").map((x) => x.k), ["buka roblox/fisch", "masuk chatgpt>US", "masuk langsung>US", "masuk-asli chatgpt>US", "panduan roblox/fisch"]);
@@ -145,7 +144,7 @@ test("endpoint: mendekati jatah D1, rincian berhenti dulu, lalu semuanya", async
     const env = { DB: d1(), ASSETS };
     await pastikanSkema(env.DB);
     env.DB.raw.prepare("INSERT INTO hitung (hari, jenis, kunci, n) VALUES (?, 'tulis', 'd1', ?)").run(hariUTC, n);
-    const r = await kirim(env, { e: [["salin", "roblox/fisch"], ["klik", "roblox/fisch>discord"]], h: ["/en/codes/", 1, 0, 0, 0, 10, 0] });
+    const r = await kirim(env, { e: [["salin", "roblox/fisch"], ["klik", "/en/roblox/fisch/>discord"]], h: ["/en/codes/", 1, 0, 0, 0, 10, 0] });
     const n1 = (t) => baris(env.DB, `SELECT COUNT(*) n FROM ${t}`)[0].n;
     return [...r, baris(env.DB, "SELECT COUNT(*) n FROM hitung WHERE jenis = 'salin'")[0].n, n1("rinci"), n1("halaman")];
   };
@@ -168,8 +167,8 @@ test("daftar halaman gagal dimuat: hitungan dasar tetap jalan, rincian tidak", a
 test("skrip halaman memakai urutan kolom dan nama bagian yang sama dengan server", () => {
   const s = readFileSync(new URL("../../site/src/components/HitungAnonim.astro", import.meta.url), "utf8");
   assert.match(s, new RegExp(`let terkirim = \\[${KOLOM.map(() => "0").join(", ")}\\]; // ${KOLOM.join(", ")} `));
-  const badan = s.slice(s.indexOf("function bagianGame"), s.indexOf("// ---------- Klik di BERANDA"));
-  const dipakai = new Set([...badan.matchAll(/(?:return|\?) "([a-z-]+)"/g)].map((m) => m[1]));
-  assert.deepEqual([...dipakai].sort(), [...BAGIAN].sort());
+  const badan = s.slice(s.indexOf("function bagianTautan"), s.indexOf("// ---------- Klik di BERANDA"));
+  const dipakai = [/return "([a-z-]+)";/g, /\? "([a-z-]+)" :/g, /pakai\("([a-z-]+)"\)/g, /", "([a-z-]+)"\],/g].flatMap((p) => [...badan.matchAll(p)].map((m) => m[1]));
+  assert.deepEqual([...new Set(dipakai)].sort(), [...BAGIAN].sort());
   for (const j of JENIS_RINCI) assert.match(s, new RegExp(`hitung\\("${j}"`), j);
 });

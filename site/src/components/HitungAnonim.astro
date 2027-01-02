@@ -180,16 +180,18 @@
     addEventListener("pageshow", tampil); // kembali lewat tombol back: halaman yang sama dilanjutkan
   }
 
-  // ---------- Klik di halaman GAME, per bagian ----------
-  /** Bagian yang diklik (BAGIAN di hitung-halaman.mjs). "" = tak dicatat di sini; pindah halaman sudah tercatat di halaman tujuannya. */
-  function bagianGame(a: HTMLAnchorElement): string {
+  // ---------- Yang dipakai di halaman ini, per bagian (BAGIAN di hitung-halaman.mjs) ----------
+  // Sekali per bagian per halaman dibuka: angkanya "berapa kunjungan yang memakainya".
+  const pakai = (bagian: string) => bagian && hitung("klik", `${location.pathname}>${bagian}`);
+  /** Tautan. "" = tak dicatat di sini; pindah halaman sudah tercatat di halaman tujuannya. */
+  function bagianTautan(a: HTMLAnchorElement): string {
     if (a.hasAttribute("data-copy")) return "tukar"; // TUKAR ↗ ke situs resmi game mobile
     const u = new URL(a.href, location.href);
     if (!/^https?:$/.test(u.protocol)) return "";
     if (u.origin === location.origin) {
       if (u.pathname === location.pathname) return u.hash && a.closest("main") ? "isi" : ""; // daftar isi
       const g = gameDari(tujuan(a.href));
-      return g && g !== GAME && !/^roblox\/(genre|promo-codes|codes-this-week)$/.test(g) ? "game-lain" : "";
+      return GAME && g && g !== GAME && !/^roblox\/(genre|promo-codes|codes-this-week)$/.test(g) ? "game-lain" : "";
     }
     const h = u.hostname.replace(/^www\./, "");
     if (/^(wa\.me|t\.me|api\.whatsapp\.com)$/.test(h) || /\/(sharer|share|intent)\b/.test(u.pathname)) return "bagikan";
@@ -198,19 +200,36 @@
     if (/(^|\.)youtube\.com$|^youtu\.be$/.test(h)) return "youtube";
     return "luar";
   }
+  /** Tombol → bagiannya. Urutannya penting: yang khusus di atas. */
+  const TOMBOL: [string, string][] = [
+    ["[data-copy], [data-copy-all]", "salin"],
+    ["[data-vote-g] [data-v]", "vote"],
+    ["[data-share-root] button", "bagikan"],
+    ["[data-fav]", "favorit"],
+    ["[data-notify-btn]", "notif"],
+    ["[data-pasang]", "pasang"],
+    ["[data-event], [data-feed], [data-i]", "event"],
+    [".sr-grup .sr-b, [data-game-btn]", "saring"],
+    ["[data-pd-lagi] button, [data-lagi]", "buka"],
+  ];
   document.addEventListener(
     "click",
     (ev) => {
-      const a = (ev.target as Element).closest?.("a[href]") as HTMLAnchorElement | null;
-      if (!a) return;
-      // Di daftar kode, gamenya ada di kartunya.
-      const kartu = (a.closest("[data-code-card][data-href]") as HTMLElement | null)?.dataset.href;
-      const game = GAME ?? (kartu && a.hasAttribute("data-copy") ? gameDari(tujuan(kartu)) : undefined);
-      const bagian = game && bagianGame(a);
-      if (bagian) hitung("klik", `${game}>${bagian}`);
+      if (!ev.isTrusted) return; // ditekan program, misalnya tombol saring yang ikut daftar pilihannya
+      const t = ev.target as Element;
+      const el = t.closest?.("a[href], button, summary");
+      if (!el) return;
+      if (el.matches("[data-cari-buka]")) return pakai("cari");
+      if (el.matches("[data-more]")) return pakai("buka");
+      if (el instanceof HTMLAnchorElement) return pakai(el.matches(".sr-grup .sr-b") ? "saring" : bagianTautan(el));
+      if (el.tagName === "SUMMARY") return !(el.parentElement as HTMLDetailsElement).open && pakai("buka");
+      pakai(TOMBOL.find(([pola]) => el.matches(pola))?.[1] ?? "");
     },
     true,
   );
+  document.addEventListener("submit", (ev) => ev.isTrusted && (ev.target as Element).matches("[data-lk-form]") && pakai("lapor"), true);
+  document.addEventListener("change", (ev) => ev.isTrusted && (ev.target as Element).matches(".sr-pilih select") && pakai("saring"), true);
+  document.addEventListener("focusin", (ev) => (ev.target as Element).matches?.('input[type="search"]:not([data-notify-root] *)') && pakai("cari"), true);
 
   // ---------- Klik di BERANDA, per bagian ----------
   const BERANDA = /^\/(id|en)\/?$/.test(location.pathname);
