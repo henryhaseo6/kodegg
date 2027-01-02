@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-02T10:05:19.150Z",
+ "updatedAt": "2027-01-02T10:11:43.269Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -12618,6 +12618,29 @@
   ],
   "r1999": [
    {
+    "id": "1588859619751497749",
+    "waktu": "2027-01-02T10:00:15.407Z",
+    "url": "https://discord.com/channels/928141101846650890/1130791835606982686/1588859462356312137",
+    "jenis": "event",
+    "sampai": "2027-01-28",
+    "judul": {
+     "id": "Character Story | Drake: The Unsworn",
+     "en": "Character Story | Drake: The Unsworn"
+    },
+    "isi": {
+     "id": "Character Story Drake berjudul The Unsworn berlaku dari 7 Januari 2027 pukul 05:00 sampai 28 Januari 2027 pukul 04:59 (UTC-5). Kamu memandu Drake mencari jalan keluar atau memburu targetnya.",
+     "en": "The Drake Character Story, titled The Unsworn, runs from 7 January 2027 at 05:00 until 28 January 2027 at 04:59 (UTC-5). You guide Drake to find the way out or track down his objective."
+    },
+    "rincian": {
+     "id": [
+      "Cara main: pakai kemampuan Drake untuk membuka jalan saat diperlukan"
+     ],
+     "en": [
+      "How to play: use Drake's abilities to clear a path when necessary"
+     ]
+    }
+   },
+   {
     "id": "1588394472394330279",
     "waktu": "2027-01-01T03:01:03.405Z",
     "url": "https://discord.com/channels/928141101846650890/1130791835606982686/1588391579347849301",
@@ -21300,7 +21323,8 @@
   "1588845909775483035": "816b32a2abfe",
   "1588844317517243419": "71cbff909d70",
   "1588848692910231629": "abc869536583",
-  "1588848105926052225": "466ac2c1d67e"
+  "1588848105926052225": "466ac2c1d67e",
+  "1588859619751497749": "997cf4567c1e"
  },
  "grupPada": [
   "2027-01-01T11:07:11.545Z",
