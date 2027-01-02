@@ -30,7 +30,7 @@ export default {
   },
   gambarMilik: "SSAMPPONG GAMES",
   gambarAsal: t("dari halaman Roblox dan Discord resminya, serta dari dalam gamenya", "comes from its Roblox page, its official Discord and the game itself"),
-  diperbarui: "2027-01-01T17:41:00Z",
+  diperbarui: "2027-01-02T05:25:00Z",
   revisi: [
     { waktu: "2027-01-01T17:41:00Z", di: ["panduan", "cats", "weapons", "cans"], id: "Semua harga di toko sekarang lengkap, termasuk 2 kucing yang sebelumnya belum tercatat, Silver dan Smiley. Jolly ternyata emote, bukan kucing. Hadiah harian gratis dan 12 emote juga ditambahkan.", en: "Every shop price is now listed, including 2 cats we were missing details for, Silver and Smiley. Jolly turned out to be an emote, not a cat. The free daily reward and all 12 emotes were added too." },
   ],
@@ -52,6 +52,7 @@ export default {
   ],
   ejaan: [
     { kode: "CHRISTMASCANS", id: "berakhiran CANS. Pengumuman pertamanya salah ketik tanpa huruf S", en: "ends in CANS. The first announcement had a typo without the final S" },
+    { kode: "20KCCU", id: "angka 20, lalu KCCU dengan dua huruf C", en: "the number 20, then KCCU with a double C" },
     { kode: "10KCCU", id: "angka 10, lalu KCCU dengan dua huruf C", en: "the number 10, then KCCU with a double C" },
     { kode: "THANKYOUFORPLAYING", id: "empat kata disambung tanpa spasi", en: "four words joined without spaces" },
   ],
@@ -189,6 +190,9 @@ export default {
   },
   // Entri 31 dan 26 Des dari tulisan developer di #heist-chat dan #general, bukan dari channel pengumuman.
   update: [
+    { waktu: "2027-01-01T19:42:00Z", besar: true, kode: ["20KCCU"], url: "https://discord.com/channels/1584964518705111112/1584981745382588566/1588643479779680399",
+      id: ["20K pemain sekaligus", "Kode baru 20KCCU untuk merayakannya, berlaku sampai 9 Januari (UTC). Hadiahnya tidak disebut. Developer sedang merencanakan update berikutnya dari ratusan saran pemain."],
+      en: ["20K players at once", "A new code, 20KCCU, marks the milestone and is valid until 9 January (UTC). Its reward is not named. The developer is planning the next update from hundreds of player suggestions."] },
     { waktu: "2026-12-31T05:02:00Z", kode: [],
       id: ["Cuplikan mode Nightmare", "Di obrolan Discord, developer menulis bahwa Easy dan Nightmare kemungkinan besar keluar minggu depannya. Belum ada tanggal pasti."],
       en: ["First look at Nightmare mode", "In the Discord chat, the developer wrote that Easy and Nightmare will most likely come out the following week. There is no fixed date."],
