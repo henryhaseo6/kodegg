@@ -159,7 +159,7 @@ const isi = {
       ],
     }),
     b("Senjata lain untuk Iuno DPS utama", "Other weapons for main DPS Iuno", "Di sini pilihannya terasa. Patokannya tetap Abyss Surges di 100%, kali ini bersama Ciaccona dan Aero Rover.", "Here the choice matters. The baseline is still Abyss Surges at 100%, this time with Ciaccona and Aero Rover.", {
-      ikon: [["Moongazer's Sigil"], ["Verity's Handle"], [], [], ["Aether Strike"], ["Stonard"]],
+      ikon: [["Moongazer's Sigil"], ["Verity's Handle"], ["Blazing Justice"], ["Pulsation Bracer"], ["Aether Strike"], ["Stonard"]],
       butir: [
         ["Moongazer's Sigil: 119%.", "Moongazer's Sigil: 119%."],
         ["Verity's Handle: 109%. Pengganti terbaik kalau kamu sudah punya.", "Verity's Handle: 109%. The best substitute if you already own it."],
