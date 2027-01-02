@@ -548,6 +548,60 @@
   },
   {
     "platform": "ROBLOX",
+    "id": "climb-keyboard-dumpling-tower",
+    "name": "Climb Keyboard Dumpling Tower",
+    "displayName": "Climb Keyboard Dumpling Tower 🥟 Cute Squishy ASMR",
+    "slug": "climb-keyboard-dumpling-tower",
+    "players": 14043,
+    "redeemNote": null,
+    "alias": null,
+    "rank": 14043,
+    "newCodes": [
+      {
+        "code": "NEWYEAR2027",
+        "reward": "FREE Classic World Crate",
+        "sejak": "2027-01-01T20:34:03.475Z",
+        "resmi": true,
+        "date": "2027-01-01T20:34:03.475Z"
+      }
+    ],
+    "activeCount": 2,
+    "fetchedAt": "2027-01-02T02:01:47.388Z",
+    "kodeResmi": [
+      "NEWYEAR2027",
+      "RELEASE"
+    ],
+    "allCodes": [
+      "RELEASE",
+      "NEWYEAR2027"
+    ],
+    "displayCodes": [
+      {
+        "code": "NEWYEAR2027",
+        "reward": "FREE Classic World Crate",
+        "isNew": true
+      },
+      {
+        "code": "RELEASE",
+        "reward": "1,000 Stars",
+        "isNew": false
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "NEWYEAR2027",
+        "reward": "FREE Classic World Crate",
+        "isNew": true
+      },
+      {
+        "code": "RELEASE",
+        "reward": "1,000 Stars",
+        "isNew": false
+      }
+    ]
+  },
+  {
+    "platform": "ROBLOX",
     "id": "skibidi-tower-defense",
     "name": "Skibidi Tower Defense",
     "displayName": "[🎉NEW YEARS] Skibidi Tower Defense",
@@ -1265,6 +1319,223 @@
       {
         "code": "250LIKES",
         "reward": "2x Cash for 30m",
+        "isNew": false
+      }
+    ]
+  },
+  {
+    "platform": "ROBLOX",
+    "id": "survive-zombie-arena",
+    "name": "Survive Zombie Arena",
+    "displayName": "[NEW YEARS!] Survive Zombie Arena",
+    "slug": "survive-zombie-arena",
+    "players": 4722,
+    "redeemNote": null,
+    "alias": null,
+    "rank": 4722,
+    "newCodes": [
+      {
+        "code": "2026OG",
+        "reward": "",
+        "denSejak": "2027-01-01T23:01:09.365Z",
+        "firstSeenAt": "2027-01-02T02:01:47.388Z",
+        "lemah": true,
+        "date": "2027-01-01T23:01:09.365Z"
+      },
+      {
+        "code": "HAPPYNEWYEAR",
+        "reward": "",
+        "denSejak": "2027-01-01T23:01:09.365Z",
+        "firstSeenAt": "2027-01-02T02:01:47.388Z",
+        "lemah": true,
+        "date": "2027-01-01T23:01:09.365Z"
+      }
+    ],
+    "activeCount": 11,
+    "fetchedAt": "2027-01-02T02:01:47.388Z",
+    "kodeResmi": [],
+    "allCodes": [
+      "SZA1YEAR",
+      "JINGLE",
+      "CYBER",
+      "DUNGEONS",
+      "SPOOKY",
+      "UPDATEDAYSWAG",
+      "DELAY",
+      "GALACTIC",
+      "Zombies",
+      "2026OG",
+      "HAPPYNEWYEAR"
+    ],
+    "displayCodes": [
+      {
+        "code": "2026OG",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "HAPPYNEWYEAR",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "SZA1YEAR",
+        "reward": "Double Anniversary Crates",
+        "isNew": false
+      },
+      {
+        "code": "JINGLE",
+        "reward": "Double Snowflakes",
+        "isNew": false
+      },
+      {
+        "code": "CYBER",
+        "reward": "2x Credits Boost for (24 Hours)",
+        "isNew": false
+      },
+      {
+        "code": "DUNGEONS",
+        "reward": "2x Spooky Free Spins",
+        "isNew": false
+      },
+      {
+        "code": "SPOOKY",
+        "reward": "2x Candy Corn XP for (12 Hours)",
+        "isNew": false
+      },
+      {
+        "code": "UPDATEDAYSWAG",
+        "reward": "1069 Credits, Bloodmoon Crate",
+        "isNew": false
+      },
+      {
+        "code": "DELAY",
+        "reward": "2500 Credits, Bloodmoon Crate",
+        "isNew": false
+      },
+      {
+        "code": "GALACTIC",
+        "reward": "2x Void Shard (24 Hours)",
+        "isNew": false
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "2026OG",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "HAPPYNEWYEAR",
+        "reward": "",
+        "isNew": true
+      },
+      {
+        "code": "SZA1YEAR",
+        "reward": "Double Anniversary Crates",
+        "isNew": false
+      },
+      {
+        "code": "JINGLE",
+        "reward": "Double Snowflakes",
+        "isNew": false
+      },
+      {
+        "code": "CYBER",
+        "reward": "2x Credits Boost for (24 Hours)",
+        "isNew": false
+      },
+      {
+        "code": "DUNGEONS",
+        "reward": "2x Spooky Free Spins",
+        "isNew": false
+      },
+      {
+        "code": "SPOOKY",
+        "reward": "2x Candy Corn XP for (12 Hours)",
+        "isNew": false
+      },
+      {
+        "code": "UPDATEDAYSWAG",
+        "reward": "1069 Credits, Bloodmoon Crate",
+        "isNew": false
+      }
+    ]
+  },
+  {
+    "platform": "ROBLOX",
+    "id": "kalye",
+    "name": "Kalye",
+    "displayName": "Kalye [BETA]",
+    "slug": "kalye",
+    "players": 4280,
+    "redeemNote": null,
+    "alias": null,
+    "rank": 4280,
+    "newCodes": [
+      {
+        "code": "AKYAT",
+        "reward": "₱5,000 and 2 rerolls",
+        "sejak": "2027-01-01T06:01:54.128Z",
+        "resmi": true,
+        "date": "2027-01-01T06:01:54.128Z"
+      }
+    ],
+    "activeCount": 4,
+    "fetchedAt": "2027-01-02T02:01:47.388Z",
+    "kodeResmi": [
+      "AKYAT",
+      "PASYAL",
+      "WATAWAT",
+      "SUGOD"
+    ],
+    "allCodes": [
+      "SUGOD",
+      "AKYAT",
+      "PASYAL",
+      "WATAWAT"
+    ],
+    "displayCodes": [
+      {
+        "code": "AKYAT",
+        "reward": "₱5,000 and 2 rerolls",
+        "isNew": true
+      },
+      {
+        "code": "PASYAL",
+        "reward": "₱5,000 and 2 rerolls",
+        "isNew": false
+      },
+      {
+        "code": "WATAWAT",
+        "reward": "₱5,000 and 2 rerolls",
+        "isNew": false
+      },
+      {
+        "code": "SUGOD",
+        "reward": "₱5,000 and 2 rerolls",
+        "isNew": false
+      }
+    ],
+    "descCodes": [
+      {
+        "code": "AKYAT",
+        "reward": "₱5,000 and 2 rerolls",
+        "isNew": true
+      },
+      {
+        "code": "PASYAL",
+        "reward": "₱5,000 and 2 rerolls",
+        "isNew": false
+      },
+      {
+        "code": "WATAWAT",
+        "reward": "₱5,000 and 2 rerolls",
+        "isNew": false
+      },
+      {
+        "code": "SUGOD",
+        "reward": "₱5,000 and 2 rerolls",
         "isNew": false
       }
     ]
