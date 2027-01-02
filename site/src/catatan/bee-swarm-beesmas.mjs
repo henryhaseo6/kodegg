@@ -22,10 +22,9 @@ export const beesmas = {
       ],
       foto: [g("gift-box", "Flamingo Gift Box bergaris di area awal", "The striped Flamingo Gift Box in the starting area")],
     }),
-    b("Aura x2 di 2 dan 3 Januari", "The x2 aura on 2 and 3 January", "Onett mengumumkan aura x2 Pollen dan Convert Rate untuk Sabtu dan Minggu ini. Aura ini berlaku untuk semua orang di waktu yang sama, jadi tidak bisa disimpan seperti Honeyday biasa. Hitung mundurnya di dalam game berakhir pada 4 Januari.", "Onett announced an aura of x2 Pollen and Convert Rate for this Saturday and Sunday. It runs for everyone at the same time, so you can't save it like a normal Honeyday. The in-game timer ends on 4 January.", {
+    b("Honeyday x2 sampai 4 Januari", "x2 Honeyday until 4 January", "Honeyday x2 sudah aktif sejak 2 Januari: Pollen dan Convert Rate x2 untuk semua orang di waktu yang sama. Kamu tidak bisa menyimpannya untuk nanti. Onett menulis event ini berlangsung sampai Minggu tengah malam waktu CST, yang jatuh pada 4 Januari.", "x2 Honeyday has been live since 2 January: x2 Pollen and Convert Rate for everyone at the same time. You can't save it for later. Onett wrote that it lasts until midnight on Sunday, CST, which falls on 4 January.", {
       butir: [
-        ["Simpan quest yang meminta pollen dalam jumlah besar untuk dua hari itu, misalnya milik Bucko Bee, Riley Bee, dan Dapper Bear.", "Keep the quests that want a lot of pollen for those two days, such as Bucko Bee's, Riley Bee's and Dapper Bear's."],
-        ["Sampai saat itu ada aura x1,25 Pollen dan Convert Rate, yang aktif sejak 26 Desember selama seminggu.", "Until then there is an aura of x1.25 Pollen and Convert Rate, active since 26 December for a week."],
+        ["Kerjakan sekarang quest yang meminta pollen dalam jumlah besar, misalnya milik Bucko Bee, Riley Bee, dan Dapper Bear.", "Work now on the quests that want a lot of pollen, such as Bucko Bee's, Riley Bee's and Dapper Bear's."],
       ],
     }),
     b("Quest yang mudah", "The easy quests", "Kerjakan tiga ini di hari pertama. Syaratnya ringan, bahkan untuk hive kecil.", "Do these three on your first day. The requirements are light, even for a small hive.", {
@@ -126,6 +125,7 @@ export const beesmas = {
     }),
     b("Present: siapa yang diberi dulu", "Presents: who gets one first", "Tiap NPC hanya menerima satu Present, dan membalasnya dengan Ornament di Beesmas Tree plus item. Ornament memberi bonus selama event, jadi beri lebih awal ke NPC yang fieldnya kamu pakai.", "Each NPC takes only one Present and pays you back with an Ornament on the Beesmas Tree plus items. Ornaments give bonuses during the event, so give early to the NPC whose field you use.", {
       butir: [
+        ["NPC Onett memberimu Present dan beberapa hal lain saat kamu klaim hive, di server versi 632 ke atas.", "The Onett NPC gives you a Present and some other things when you claim your hive, on servers version 632 and up."],
         ["Black Bear: +25% Convert Rate, +25% kapasitas di Sunflower Field, dan +5% Honey Per Pollen.", "Black Bear: +25% Convert Rate, +25% capacity in the Sunflower Field and +5% Honey Per Pollen."],
         ["Spirit Bear: +25% Convert Rate, +25% kapasitas di Stump Field, dan +5% Bee Ability Pollen, plus 3 Glitter dan 3 Bloom Shaker.", "Spirit Bear: +25% Convert Rate, +25% capacity in the Stump Field and +5% Bee Ability Pollen, plus 3 Glitter and 3 Bloom Shakers."],
         ["Bucko Bee: +25% Convert Rate, kapasitas +25% di Blue Flower Field dan Pine Tree Forest, serta +15% Bubble Pollen. Cocok untuk hive biru.", "Bucko Bee: +25% Convert Rate, +25% capacity in the Blue Flower Field and Pine Tree Forest, and +15% Bubble Pollen. A good fit for blue hives."],
@@ -213,7 +213,7 @@ export const beesmas = {
       butir: [
         ["Sebagai gambaran, Beesmas sebelumnya berjalan dari 25 Desember 2025 sampai 8 Juni 2026, dan quest terakhir Bee Bear baru keluar 23 April.", "For comparison, the last Beesmas ran from 25 December 2025 to 8 June 2026, and Bee Bear's final quests only came out on 23 April."],
         ["Jangan menganggap tahun ini pasti sama panjangnya. Dahulukan yang hanya ada selama event: Snowflake, Ornament, dan Gift Box.", "Don't count on this year being just as long. Put the event-only things first: Snowflakes, Ornaments and Gift Boxes."],
-        ["Quest Bee Bear dirilis bertahap. Waktu event mulai 25 Desember, Onett menulis baru ada 3, dan sisanya menyusul. Per 1 Januari pemain masih melaporkan 3.", "Bee Bear's quests come out in parts. When the event started on 25 December, Onett wrote that there were only 3, with more to follow. As of 1 January players still report 3."],
+        ["Quest Bee Bear dirilis bertahap. Waktu event mulai 25 Desember, Onett menulis baru ada 3. Sejak 2 Januari ada quest 1 sampai 10, di server versi 631 ke atas.", "Bee Bear's quests come out in parts. When the event started on 25 December, Onett wrote that there were only 3. Since 2 January there are quests 1 to 10, on servers version 631 and up."],
       ],
       foto: [g("beesmas-timer", "Hitung mundur Beesmas (hari, jam, menit, detik) dan Honeyday Blessing pada 1 Januari", "The Beesmas timer (days, hours, minutes, seconds) and the Honeyday Blessing on 1 January")],
     }),
