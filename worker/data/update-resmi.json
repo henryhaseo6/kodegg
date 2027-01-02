@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-02T17:12:09.965Z",
+ "updatedAt": "2027-01-02T17:21:49.478Z",
  "v": 1,
  "versi": 5,
  "update": {
@@ -6485,6 +6485,36 @@
    }
   ],
   "fisch": [
+   {
+    "id": "1588968529065939077",
+    "waktu": "2027-01-02T17:13:07.795Z",
+    "url": "https://discord.com/channels/1254502244926361620/1523751763981893793/1588968398446919791",
+    "jenis": "update",
+    "judul": {
+     "id": "Implemented Suggestions (Version 2.17)",
+     "en": "Implemented Suggestions (Version 2.17)"
+    },
+    "isi": {
+     "id": "Enchanting kini jauh lebih cepat, dan GPS bisa di-toggle. Equipment bag juga punya menu untuk mengurutkan rod.",
+     "en": "Enchanting is now much faster and the GPS is toggleable. The equipment bag also has a rod sorting menu."
+    },
+    "rincian": {
+     "id": [
+      "Enchanting: dibuat jauh lebih cepat",
+      "GPS: sekarang bisa di-toggle",
+      "Equipment bag: ada menu untuk mengurutkan rod",
+      "Companion: ada setting untuk menyembunyikan companion pemain lain",
+      "Bestiary: ikan dari deep kini menampilkan material yang bisa didapat darinya"
+     ],
+     "en": [
+      "Enchanting: made much faster",
+      "GPS: now toggleable",
+      "Equipment bag: added a rod sorting menu",
+      "Companion: added a setting to hide others' companions",
+      "Bestiary: fish from the deep now show the material you can obtain from them"
+     ]
+    }
+   },
    {
     "id": "1588966617725927497",
     "waktu": "2027-01-02T17:03:48.427Z",
@@ -22664,7 +22694,9 @@
   "1588965671650459779": "e661b0b80456",
   "1588966617725927497": "ad8fb628128b",
   "1588966715620987074": "11b97aa231b7",
-  "1588967065396707562": "a6f9e68a1033"
+  "1588967065396707562": "a6f9e68a1033",
+  "1588968529065939077": "c147c80a74fa",
+  "1588970098952245370": "0d1a586768db"
  },
  "grupPada": [
   "2027-01-02T11:59:50.926Z",
